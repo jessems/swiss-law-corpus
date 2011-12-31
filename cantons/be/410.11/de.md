@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "410.11"
 title: "Gesetz über die bernischen Landeskirchen"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/118950/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118966/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21560"
 format: "pdf"
 ---
@@ -13,7 +13,8 @@ format: "pdf"
 6. Mai 1945
 
 Gesetz
-über die bernischen Landeskirchen [Titel Fassung vom 12. 9. 1995]
+über die bernischen Landeskirchen
+(Kirchengesetz, KG) [Titel Fassung vom 5. 4. 2011]
 Der Grosse Rat des Kantons Bern,
 auf Antrag des Regierungsrates,
 beschliesst:
@@ -59,10 +60,10 @@ Art. 5
 ... [Aufgehoben am 12. 9. 1995]
 Art. 6
 Zugehörigkeit zu den Landeskirchen
+
 1 Die Zugehörigkeit zu einer Landeskirche richtet sich nach deren kirchlichen Ordnung, soweit diese nicht
 
 mit Bestimmungen staatlicher Gesetze unvereinbar ist.
-
 2 Niemand darf gleichzeitig mehreren Landeskirchen angehören.
 3 Über die Fälle, in denen die Zugehörigkeit zu einer Landeskirche streitig ist, entscheidet die Justiz-,
 
@@ -120,9 +121,9 @@ Gesamtkirchgemeinden
 1 Mehrere Kirchgemeinden der nämlichen Landeskirche können sich mit Genehmigung des Amtes für
 
 Gemeinden und Raumordnung zur Verwaltung ihrer gemeinsamen Angelegenheiten, wie insbesondere zur
+
 Vermögensverwaltung und zur Erhebung der Kirchensteuern, zu einer Gesamtkirchgemeinde
 zusammenschliessen.
-
 2 Die Organe der Gesamtkirchgemeinde und ihre Befugnisse werden durch ein Reglement bestimmt, das
 
 der Genehmigung durch das Amt für Gemeinden und Raumordnung unterliegt.
@@ -144,14 +145,10 @@ Art. 15 [Fassung vom 12. 9. 1995]
 Stimmrecht
 Die Landeskirchen ordnen in ihren Verfassungen das Stimmrecht ihrer Mitglieder in ihren eigenen sowie
 in den Angelegenheiten ihrer Kirchgemeinden.
-Art. 16
+Art. 16 [Fassung vom 5. 4. 2011]
 Wählbarkeit
-1 Wählbar in die Behörden und zu den Ämtern der Kirchgemeinde sind die nach Artikel 15
-
-Stimmberechtigten. [Fassung vom 5. 11. 1980]
-2 Auf die angemessene Vertretung der kirchlichen Richtungen und Gruppen ist gebührend Rücksicht zu
-
-nehmen.
+Die Landeskirchen regeln die Wählbarkeit der Mitglieder von Behörden und Kommissionen ihrer
+Kirchgemeinden.
 Art. 17
 Kirchliche Obliegenheiten und Befugnisse der Kirchgemeinden
 1 Neben den ihnen durch das Kirchengesetz, das Gemeindegesetz und das Kirchgemeindereglement
@@ -281,24 +278,27 @@ Zur Aufnahme in den bernischen Kirchendienst hat sich der Bewerber auszuweisen
 4. über die Ordination oder unbefristete missio canonica durch die jeweilige kirchliche Oberbehörde.
 Art. 25
 ... [Aufgehoben am 12. 9. 1995]
-Art. 26 [Fassung vom 23. 2. 2005]
-Wählbarkeit
-Die Aufnahme in den bernischen Kirchendienst ist die Voraussetzung zur Wählbarkeit an eine vom
-Kanton besoldete Pfarrstelle.
+Art. 26 [Fassung vom 5. 4. 2011]
+Voraussetzung zur Anstellung
+Die Aufnahme in den bernischen Kirchendienst ist die Voraussetzung zur Anstellung an eine vom Kanton
+entlöhnte Pfarrstelle.
 Art. 27
 ... [Aufgehoben am 12. 9. 1995]
 Art. 28
 ... [Aufgehoben am 12. 9. 1995]
-Art. 29 [ [Fassung vom 16. 9. 2004]]
+Art. 29 [Fassung vom 5. 4. 2011]
 Streichung aus dem Kirchendienst
-Werden Geistliche durch Verfügung der Justiz-, Gemeinde- und Kirchendirektion des Amtes enthoben,
-kann der Regierungsrat die Streichung aus dem bernischen Kirchendienst verfügen.
+Die Justiz-, Gemeinde- und Kirchendirektion kann auf begründeten Antrag der kirchlichen Oberbehörde
+die Streichung aus dem bernischen Kirchendienst verfügen, wenn einer Inhaberin oder einem Inhaber
+einer Pfarrstelle gestützt auf Artikel 25 oder 26 des Personalgesetzes vom 16. September 2004 (PG)
+[BSG 153.01] gekündigt worden ist oder die Voraussetzungen gemäss Artikel 24 Ziffer 4 nicht mehr erfüllt
+sind.
 Art. 30
-Rechte und Pflichten [Fassung vom 12. 9. 1995]
-1 Die an öffentlichen Pfarrstellen tätigen Geistlichen und die Regionalpfarrer unterstehen im übrigen
+Rechtliche Grundlagen für das Arbeitsverhältnis der Geistlichen [Fassung vom 5. 4. 2011]
+1 Für das Arbeitsverhältnis der Inhaberinnen und Inhaber von Pfarrstellen und Hilfspfarrstellen finden die
 
-hinsichtlich ihrer Rechte, Pflichten und Verantwortlichkeit und vorbehältlich der kirchlichen Ordnung den
-Bestimmungen der Personalgesetzgebung. [Fassung vom 12. 9. 1995]
+Bestimmungen der Personalgesetzgebung vorbehältlich der kirchlichen Ordnung und der Bestimmungen
+dieses Gesetzes Anwendung. [Fassung vom 5. 4. 2011]
 2 Der Regierungsrat regelt durch Verordnung die Gewährung von Studienurlauben für Geistliche und
 
 Hilfsgeistliche sowie deren Beteiligung an den daraus entstehenden Stellvertretungskosten in ihren
@@ -306,103 +306,106 @@ Kirchgemeinden. [Fassung vom 23. 2. 2005]
 3 Die zuständigen kirchlichen Organe erlassen Richtlinien über die Arbeitszeit und die Freizeit nach
 
 Massgabe der Personalgesetzgebung. [Eingefügt am 12. 9. 1995]
+4 Der Regierungsrat kann die Entschädigungen für Leitungsaufgaben durch Verordnung regeln. [Eingefügt
+
+am 5. 4. 2011]
+
 Art. 30a
 [Eingefügt am 28. 2. 1965] Für die Evangelisch-reformierte Landeskirche finden alle Bestimmungen dieses
 Gesetzes sowie anderer gesetzlicher Erlasse, die Bezeichnungen wie Geistlicher, Pfarrer, Vikar,
 Hilfsgeistlicher, Verweser, Inhaber, Bewerber, Regionalpfarrer [Fassung vom 11. 12. 1985] enthalten, auf
 Pfarrerinnen sinngemäss Anwendung.
 
-IV. Die Pfarrwahl
-Art. 31 [Fassung vom 12. 9. 1995]
-Zuständigkeit für die Wahl
-1 Die Kirchgemeinden wählen ihre Geistlichen. Zuständiges Wahlorgan ist die Gesamtheit der
+IV. Begründung und Beendigung des Arbeitsverhältnisses von Inhaberinnen und Inhabern von
+Pfarr- und Hilfspfarrstellen [Titel Fassung vom 5. 4. 2011]
+Art. 31 [Fassung vom 5. 4. 2011]
+Anstellung der Geistlichen der Kirchgemeinden
+1 Der Kirchgemeinderat stellt die vom Kanton entlöhnten Inhaberinnen und Inhaber von Pfarrstellen sowie
 
-Stimmberechtigten.
-2 Der Regierungsrat ernennt die Geistlichen für die kantonal besoldeten Pfarrstellen an den öffentlichen
+Hilfspfarrstellen der Kirchgemeinde mit unbefristetem Vertrag nach Massgabe der Personalgesetzgebung
+an. Absatz 2 bleibt vorbehalten.
+2 Bei Inhaberinnen und Inhabern von Pfarrstellen hat die Kirchgemeindeversammlung einer Anstellung
 
-Anstalten, für die Regionalpfarrämter und für besondere Aufgaben.
-3 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion schreibt alle zu besetzenden kantonal
+vor Abschluss des Arbeitsvertrages zuzustimmen. Die Kirchgemeinden können in ihren
+Organisationsreglementen festlegen, dass Anstellungen ohne Zustimmung der
+Kirchgemeindeversammlung erfolgen.
+3 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion kann eine Anstellung ablehnen, wenn
 
-besoldeten Pfarrstellen im Amtsblatt des Kantons Bern zur freien Bewerbung aus.
+die gesetzlichen Voraussetzungen dazu nicht erfüllt sind oder begründete Einwände vorliegen.
+4 Die kirchliche Oberbehörde kann für Inhaberinnen und Inhaber von Pfarrstellen Mindestpensen
+
+festlegen.
 Art. 32
-Amtsdauer, Wiederwahl [Fassung vom 23. 2. 2005]
-1 Die gemäss Artikel 31 Absatz 1 gewählten Geistlichen werden auf eine für alle Geistlichen im Kanton
+Anstellung an Regional- und Spezialpfarrämter und Verweserstellen [Fassung vom 5. 4. 2011]
+1 Die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion stellt Inhaberinnen und Inhaber von
 
-einheitliche Amtsdauer von sechs Jahren gewählt. Sie sind nach Ablauf der Amtsdauer wieder wählbar.
-[Fassung vom 23. 2. 2005]
-2 ... [Aufgehoben am 23. 2. 2005]
+regionalen Stellen, Spezialpfarrstellen und Verweserstellen auf Antrag des zuständigen Organs an.
+[Fassung vom 5. 4. 2011]
+2 Zuständiges Organ für den Antrag auf Anstellung von Inhaberinnen und Inhabern von regionalen Stellen
+
+oder Spezialpfarrstellen ist die kirchliche Oberbehörde. Das zuständige Organ für den Antrag auf
+Anstellung von Verweserinnen und Verwesern wird durch Verordnung des Regierungsrates bestimmt.
+[Fassung vom 5. 4. 2011]
 3 ... [Aufgehoben am 12. 9. 1995]
-4 Wahlen während der laufenden Amtsperiode sind für den Rest derselben vorzunehmen. [Eingefügt am
+4 und 5 ... [Aufgehoben am 5. 4. 2011]
 
-12. 9. 1995]
-5 Die Wiederwahlen der Geistlichen erfolgen im ganzen Kanton auf den gleichen Zeitpunkt. Sie müssen
-
-spätestens am 30. Juni vor Ablauf der Amtsperiode vollzogen sein. [Eingefügt am 12. 9. 1995]
-Art. 33 [Fassung vom 23. 6. 1993]
-Vikare. Hilfsgeistliche und Pfarrverweser
-1 Vikariats-, Hilfsgeistlichen- und Pfarrverweserstellen werden mit Genehmigung der zuständigen Stelle
-
-der Justiz-, Gemeinde- und Kirchendirektion auf eine von Fall zu Fall bestimmte Amtsdauer vom
-zuständigen Kirchgemeinderat besetzt.
-2 Die Verfügung der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion unterliegt der
-
-Beschwerde [Fassung vom 29. 10. 2008] an diese Direktion. [Fassung vom 10. 4. 2008]
+Art. 33 [Fassung vom 5. 4. 2011]
+Probezeit
+Der Regierungsrat regelt durch Verordnung, unter welchen Voraussetzungen auf eine Probezeit verzichtet
+werden kann.
 Art. 33a [Eingefügt am 9. 12. 1985]
-Altersgrenze
+Rücktritt bei Erreichen der Altersgrenze [Fassung vom 5. 4. 2011]
 1 Die vom Staat besoldeten Geistlichen gemäss Artikel 31–33 treten auf Ende des Monats, in dem sie das
 
 65. Altersjahr vollenden, zurück.
 2 Erfordern es die Verhältnisse, können zurückgetretene Geistliche als Verweser gewählt werden,
 
 längstens jedoch bis zum Ende des Monats, in dem sie das 70. Altersjahr vollenden. In besonderen Fällen
-kann der Regierungsrat das Überschreiten dieser Altersgrenze ausnahmsweise gestatten.
-3 Vorbehalten bleibt die Versetzung in den Ruhestand auf eigenes Begehren entsprechend den
+kann die zuständige Stelle der Justiz-, Gemeinde- und Kirchendirektion [Fassung vom 5. 4. 2011] das
+Überschreiten dieser Altersgrenze ausnahmsweise gestatten.
+3 ... [Aufgehoben am 5. 4. 2011]
 
-Bestimmungen über die Beamtenversicherungskasse oder des Gesetzes vom 11. Juni 1922 betreffend die
-Pensionierung der Geistlichen [Überholt] .
-Art. 34
-Arten des Wahlverfahrens
-1 Die Kirchgemeinden bestimmen in ihren Reglementen, ob und in welchen Fällen die Wahl der Pfarrer in
+Art. 34 [Fassung vom 5. 4. 2011]
+Kündigung des Arbeitsverhältnisses
+1 Kündigungsbehörde ist der Kirchgemeinderat.
+2 Bevor der Kirchgemeinderat einer Inhaberin oder einem Inhaber einer Pfarrstelle oder Hilfspfarrstelle
 
-der Kirchgemeindeversammlung oder nach dem Urnensystem vorzunehmen sei. Im letzteren Falle ist die
-Einrichtung mehrerer Wahllokale zulässig.
-2 Wo die Ausübung des Stimmrechts in der Kirchgemeindeversammlung mit besondern Schwierigkeiten
+kündigt, hat er die kirchliche Oberbehörde zur Mitwirkung beizuziehen.
 
-verbunden ist, kann der Regierungsstatthalter nach Anhörung der zuständigen kirchlichen Oberbehörde
-die Einführung des Urnensystems, allgemein oder für eine bestimmte Wahl, vorschreiben. [Fassung vom
-23. 6. 1993]
-3 Die kirchliche Oberbehörde und der Kirchgemeinderat haben das Recht, dem Regierungsstatthalter in
+Art. 34a [Eingefügt am 5. 4. 2011]
+Genehmigung der Kündigung durch die Kirchgemeindeversammlung
+1 Erfolgt die Kündigung eines durch Genehmigung der Kirchgemeindeversammlung begründeten
 
-diesem Sinne Antrag zu stellen. [Fassung vom 23. 6. 1993]
+Anstellungsverhältnisses, hat der Kirchgemeinderat auf Antrag der von der Kündigung betroffenen Person
+vor der Eröffnung der Verfügung die Zustimmung der Kirchgemeindeversammlung einzuholen. Das
+Mitwirkungsrecht der Kirchgemeindeversammlung entfällt bei Stellenaufhebung durch den Kanton.
+2 Frühestens vier Jahre nach Dienstantritt einer durch Genehmigung der Kirchgemeindeversammlung
 
-Art. 35
-Gemeindetausch der Pfarrer
-1 Im Einverständnis der beteiligten Pfarrer können zwei Kirchgemeinden auf Antrag ihrer
+angestellten Person kann beim Kirchgemeinderat das Begehren gestellt werden, an der
+Kirchgemeindeversammlung über deren Entlassung zu befinden. Das Begehren muss von mindestens fünf
+Prozent der stimmberechtigten Mitglieder der Kirchgemeinde, jedoch von mindestens zehn
+Stimmberechtigten, unterzeichnet sein.
+3 Der Kirchgemeinderat hat ein Begehren gemäss Absatz 2 innerhalb von sechs Monaten nach dessen
 
-Kirchgemeinderäte beschliessen, dass die Pfarrstellen zwischen den zwei Pfarrern ausgetauscht werden.
-2 Die Ausschreibung der Pfarrstellen hat in diesem Falle zu unterbleiben.
-3 Der Austauschbeschluss der beiden Kirchgemeinden bedarf der Zustimmung der kirchlichen
+Erhalt der Kirchgemeindeversammlung zu unterbreiten.
+Art. 35 [Fassung vom 5. 4. 2011]
+Unverschuldete Entlassung
+1 Bei Entlassungen obliegt die Verschuldensfeststellung gemäss Artikel 34 und 35 PG der Justiz-,
 
-Oberbehörde und unterliegt der Genehmigung des Regierungsrates.
+Gemeinde- und Kirchendirektion nach Anhörung der kirchlichen Oberbehörde, im Einvernehmen mit der
+Finanzdirektion.
+2 Erwachsen Ansprüche infolge unverschuldeter Entlassung, erstattet die Kirchgemeinde dem Kanton die
+
+gemäss Artikel 32 PG ausgerichtete Abgangsentschädigung oder den von ihm gemäss Artikel 36 PG
+geleisteten Ersatz der Mehrleistungen der Bernischen Pensionskasse ganz oder teilweise zurück. Der
+Regierungsrat verfügt den durch die Kirchgemeinde dem Kanton zu erstattenden Anteil.
+3 Eine Rückzahlung durch die Kirchgemeinde gemäss Absatz 2 entfällt, wenn die unverschuldete
+
+Entlassung auf einen Stellenabbau durch den Kanton zurückzuführen ist.
 Art. 36–50
 ... [Aufgehoben am 12. 9. 1995]
-Art. 51 [Fassung vom 12. 9. 1995]
-Verfahrensvorschriften
-1 Die Pfarrwahl kann an der Urne, an einer Kirchgemeindeversammlung oder still vorgenommen werden.
-
-Der Regierungsrat regelt das Verfahren durch Verordnung.
-2 Ein öffentlicher Wahlgang kann schriftlich beim Kirchgemeinderat verlangt werden
-
-a
-
-für die Wiederwahl: von fünf Prozent der stimmberechtigten Mitglieder einer Kirchgemeinde,
-jedoch mindestens zehn Stimmberechtigten;
-
-b
-
-für freie Wahlvorschläge bei Neuwahlen: von mindestens 20 Stimmberechtigten bzw. von zehn
-Stimmberechtigten, wenn die Kirchgemeinde weniger als 200 Stimmberechtigte zählt.
-
+Art. 51
+... [Aufgehoben am 5. 4. 2011]
 Art. 52
 ... [Aufgehoben am 12. 9. 1995]
 Art. 53 [Fassung vom 10. 4. 2008]
@@ -420,30 +423,37 @@ Kanton besoldet.
 2 Der Kanton wahrt dabei insbesondere wohlerworbene Rechte aufgrund historischer Rechtstitel.
 3 Jegliche Zuschläge mit Gehaltscharakter seitens anderer Körperschaften sind ausgeschlossen.
 
-Art. 54 a [Eingefügt am 12. 9. 1995]
+Art. 54a [Fassung vom 5. 4. 2011]
 Dienstwohnung der Geistlichen
-1 Die Kirchgemeinden stellen ihren Geistlichen eine angemessene Dienstwohnung gegen eine
+1 Jede Kirchgemeinde stellt innerhalb des Gemeindegebietes für mindestens eine Inhaberin oder einen
 
-entsprechende Entschädigung zur Verfügung. In Kirchgemeinden, in denen der Kanton Eigentümer eines
-Pfarrhauses ist, stellt er dieses den Geistlichen als Dienstwohnung gegen eine entsprechende
-Entschädigung zur Verfügung. Für die Amtsräume in diesen Pfarrhäusern stellt der Kanton den
-Kirchgemeinden direkt Rechnung.
-2 Die Entschädigung für die Beanspruchung der Dienstwohnungen wird nach den Bestimmungen der
+Inhaber einer Pfarrstelle eine Dienstwohnung (Wohn- und Amtsräume im gleichen Gebäude) gegen eine
+entsprechende Entschädigung zur Verfügung. Wo mehrere Kirchgemeinden die pfarramtliche Versorgung
 
-Personalgesetzgebung festgesetzt, direkt vom Gehalt der Geistlichen in Abzug gebracht und,
-entsprechend den Eigentumsverhältnissen, der zuständigen Stelle des Kantons oder derjenigen der
-Kirchgemeinde vergütet.
-3 Die Geistlichen sind verpflichtet, die ihnen von der Kirchgemeinde oder dem Kanton zur Verfügung
+gemeinsam und koordiniert organisieren, kann die zuständige Stelle der Justiz-, Gemeinde- und
+Kirchendirektion auf Antrag der kirchlichen Oberbehörde die Verpflichtung, eine Dienstwohnung zur
+Verfügung zu stellen, auf eine Pfarrstelle der Region beschränken.
+2 Ist der Kanton Eigentümer des Pfarrhauses, übernimmt er die Verpflichtungen der Kirchgemeinde
 
-gestellte Dienstwohnung während ihrer Amtszeit zu bewohnen. Ausnahmen können von der zuständigen
-Stelle der Justiz-, Gemeinde- und Kirchendirektion nach Anhörung der Kirchgemeinde aus wichtigen
-Gründen bewilligt werden.
+gemäss Absatz 1.
+3 Die Inhaberinnen und Inhaber von Pfarrstellen sind verpflichtet, die ihnen von der Kirchgemeinde oder
 
-4 Befindet sich das Pfarrhaus im Eigentum des Kantons, entscheidet nach erteilter Ausnahmebewilligung
+dem Kanton zur Verfügung gestellte Dienstwohnung während der Dauer ihrer Anstellung zu bewohnen.
+Ausnahmen können von der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion nach
+Anhörung der Kirchgemeinde aus wichtigen Gründen bewilligt werden. Wo der Kanton eine
+Dienstwohnung zur Verfügung stellt, erlischt nach erteilter Ausnahmebewilligung dessen Verpflichtung
+gemäss Absatz 2.
+4 Die Entschädigung für die Dienstwohnung wird nach den Bestimmungen der Personalgesetzgebung
 
-die zuständige Stelle der Bau-, Verkehrs- und Energiedirektion [Fassung vom 19. 4. 2004] nach Anhörung
-der Kirchgemeinde und der zuständigen Stelle der Justiz-, Gemeinde- und Kirchendirektion über dessen
-weitere Verwendung.
+festgesetzt, der Inhaberin oder dem Inhaber der Pfarrstelle direkt vom Gehalt in Abzug gebracht und der
+Kirchgemeinde oder dem Kanton vergütet. Wo der Kanton die Dienstwohnung zur Verfügung stellt, stellt er
+der Kirchgemeinde für die Benutzung der Amtsräume Rechnung.
+5 Für Inhaberinnen und Inhaber von Pfarrstellen ohne Dienstwohnungspflicht stellt die Kirchgemeinde die
+
+erforderlichen Amtsräume innerhalb des Gemeindegebietes zur Verfügung.
+6 Werden die Bestimmungen von Absatz 1 bis 5 nicht erfüllt, kann die Justiz-, Gemeinde- und
+
+Kirchendirektion den Anspruch der betroffenen Kirchgemeinde auf Pfarrstellenprozente reduzieren.
 Art. 55 [Fassung vom 17. 9. 1992]
 Leistungen von Korporationen
 Naturalleistungen oder entsprechende Barentschädigungen von Kirchgemeinden und andern
@@ -482,6 +492,7 @@ Leistungspflicht entscheidet das Verwaltungsgericht [Fassung vom 12. 9. 1995] .
 3 Der Grosse Rat kann auf Begehren einer Landeskirche durch Dekret den Finanzausgleich unter deren
 
 Kirchgemeinden einführen. [Eingefügt am 12. 9. 1995]
+
 Art. 59a [Eingefügt am 12. 9. 1995]
 Staatsbeiträge
 Der Kanton kann die Erfüllung für ihn besonders wichtiger Aufgaben der Landeskirchen mit Beiträgen
@@ -542,7 +553,9 @@ Kirchensynode
 1 Oberste Vertretung der evangelisch-reformierten Landeskirche ist die kantonale Kirchensynode. Sie wird
 
 jeweils auf eine Amtsdauer von vier Jahren durch die in kirchlichen Angelegenheiten Stimmberechtigten
+
 gewählt.
+Wählbarkeit [Randtitel eingefügt am 11. 12. 1985]
 2 Wählbar in die Kirchensynode sind alle in kirchlichen Angelegenheiten Stimmberechtigten. [Fassung
 
 vom 12. 9. 1995]
@@ -558,7 +571,6 @@ zwischen den Ständen Bern und Solothurn [BSG 411.232.12] mit den seitherigen Er
 
 letztinstanzlich über Beschwerden gegen die Wahl von Abgeordneten. [Fassung vom 10. 4. 2008]
 Art. 65
-
 Synodalrat
 1 Oberste Vollzugs-, Aufsichts- und Verwaltungsbehörde der evangelisch-reformierten Landeskirche ist
 
@@ -577,9 +589,9 @@ Gebiete:
 1. Ordnung aller innern Angelegenheiten der evangelisch-reformierten Landeskirche.
 2. Antragstellung und Vorberatung in äussern Kirchenangelegenheiten. Dieses Recht wird
 ausgeübt:
-a. von der Kirchensynode, wenn es sich um den Erlass oder die Abänderung allgemein
+a) von der Kirchensynode, wenn es sich um den Erlass oder die Abänderung allgemein
 verbindlicher staatlicher Erlasse auf kirchlichem Gebiet handelt;
-b. vom Synodalrat in allen andern, namentlich in allen Verwaltungsangelegenheiten.
+b) vom Synodalrat in allen andern, namentlich in allen Verwaltungsangelegenheiten.
 Art. 67
 Kirchenverfassung und Volksrechte
 1 Die kantonale Kirchensynode erlässt auf Grund der kantonalen Gesetzgebung und zur Ordnung der
@@ -617,7 +629,6 @@ Stellung zum Bistum Basel
 
 Herstellung und neuen Umschreibung des Bistums Basel [BSG 410.331] diejenige der hohen Stände
 Luzern, Bern, Solothurn und Zug vom 28. März/24. April/2. Mai 1828 für die Organisation des Bistums
-
 Basel [BSG 410.332] die Übereinkunft vom 11./12. Juni 1864/28. Juli 1865 betreffend die Einverleibung
 des alten Kantonsteils Bern in das Bistum Basel [BSG 410.334] sowie alle seither ergangenen, in Kraft
 stehenden Beschlüsse der Diözesankonferenz des Bistums Basel, soweit ihnen der Kanton Bern
@@ -662,6 +673,7 @@ Stimmberechtigten zu unterstellen (Referendum).
 3 Einer in der Kirchenverfassung festzusetzenden Zahl von kirchlich Stimmberechtigten oder
 
 Kirchgemeinden steht das Recht zu, bei der kantonalen Synode den Erlass, die Aufhebung oder
+
 Abänderung eines die Angelegenheiten der römisch-katholischen Landeskirche betreffenden Erlasses
 oder Beschlusses zu beantragen (Vorschlagsrecht). Solche Begehren können in der Form der einfachen
 Anregung oder des ausgearbeiteten Entwurfs gestellt werden.
@@ -677,7 +689,6 @@ der kantonalen Synode oder vom Synodalrat ausgeübt werden.
 Art. 73 [Fassung vom 12. 9. 1995]
 Zugehörigkeit
 Angehörige der christkatholischen Landeskirche sind alle Einwohner des Kantons Bern, welche die von
-
 dieser Landeskirche aufgestellten kirchlichen Erfordernisse erfüllen. Vorbehalten bleiben die
 Bestimmungen von Artikel 6.
 Art. 74
@@ -714,6 +725,7 @@ Art. 78a [Eingefügt am 5. 11. 1980]
 Erste Verfassung der römisch-katholischen Landeskirche
 Die erstmalige Ausarbeitung der Verfassung der römisch-katholischen Landeskirche sowie die Regelung
 der Abstimmung über deren Annahme ist Sache der bisherigen römisch-katholischen Kommission.
+
 Art. 79
 Reglemente der Kirchgemeinden
 Die Kirchgemeinden haben ihre Reglemente innert einer Frist von drei Jahren diesem Gesetz anzupassen
@@ -728,7 +740,6 @@ Inkrafttreten des Gesetzes. Aufhebung von Erlassen
 1 Dieses Gesetz tritt nach Annahme durch das Volk auf den 1. Januar 1946 in Kraft. Auf diesen Zeitpunkt
 
 werden aufgehoben:
-
 1. das Gesetz vom 18. Januar 1874 über die Organisation des Kirchenwesens im Kanton Bern;
 2. das Gesetz vom 3. November 1929 über die Pfarrwahlen und die Erweiterung des kirchlichen
 Frauenstimmrechtes;
@@ -764,6 +775,7 @@ GS 1983/323, in Kraft am 1. 9. 1984
 GS 1986/38, in Kraft am 1. 7. 1986
 11.12.1985 G
 GS 1986/40, in Kraft am 1. 7. 1986
+
 26.11.1989 G
 GS 1989/449, in Kraft am 1. 1. 1990
 17.9.1992 D
@@ -780,7 +792,6 @@ Kirchenwesens (BSG 410.11) wird mit Ausnahme von Artikel 54 und Ziffer 4 der Üb
 in Kraft gesetzt.]
 
 Übergangsbestimmungen
-
 1. Bis zum Inkrafttreten einer Regelung des Stimmrechts (Art. 15) durch die Landeskirchen sind in
 kirchlichen Angelegenheiten stimmberechtigt die seit drei Monaten in der Kirchgemeinde
 wohnhaften, in kantonalen Angelegenheiten stimmberechtigten Männer und Frauen, die der
@@ -822,6 +833,7 @@ Pflegeanstalten Waldau und Münsingen.
 19.4.2004 G
 BAG 04–72, in Kraft am 1. 1. 2005
 16.9.2004 G
+
 Personalgesetz, BAG 05–45 (Art. 117), in Kraft am 1. 7. 2005
 23.2.2005 G
 BAG 05–107, in Kraft am 1. 1. 2006
@@ -834,3 +846,12 @@ BAG 05–107, in Kraft am 1. 1. 2006
 BAG 08–123, in Kraft am 1. 1. 2009
 24.3.2010 G
 Gemeindegesetz, BAG 10–75 (II.), in Kraft am 1. 11. 2010
+5.4.2011 G
+BAG 11–95, in Kraft am 1. 1. 2012
+Übergangsbestimmung
+Für Inhaberinnen und Inhaber von Pfarrstellen, welche bis zum 31. Dezember 2013 gewählt sind,
+entscheidet der Kirchgemeinderat bis zum 30. Juni 2013 über die Weiterführung der Anstellung ab 1.
+Januar 2014 gemäss den Bestimmungen dieses Gesetzes. Bei Weiterführung der Anstellung ist die
+Genehmigung durch die Kirchgemeindeversammlung nicht erforderlich. Sollte der Kirchgemeinderat das
+Arbeitsverhältnis nicht weiterführen wollen, hat er gemäss den Bestimmungen von Artikel 34 und 34a KG
+vorzugehen.
