@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "290.100"
 title: "Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen und Anwälte"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.100/versions/957/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/290.100/versions/1417/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/593"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Freizügigkeit der Anwältinnen un
 
 (EG BGFA)
 
-Vom 02.11.2004 (Stand 01.01.2011)
+Vom 02.11.2004 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -68,7 +68,7 @@ beschliesst:
 
 ###### § 6 Organisation
 
-<sup>1</sup> Das Obergericht wählt als Aufsichtsbehörde über die Anwältinnen und Anwälte auf vier Jahre eine Anwaltskommission und bestimmt eine vorsitzende sowie eine sie stellvertretende Person. Die Amtsperiode beginnt am 1. Oktober desjenigen Jahrs, in dem die Amtsperiode des Grossen Rats und des Regierungsrats beginnt.
+<sup>1</sup> Das Obergericht wählt als Aufsichtsbehörde über die Anwältinnen und Anwälte auf vier Jahre eine Anwaltskommission und bestimmt eine vorsitzende sowie eine sie stellvertretende Person. Die Amtsperiode beginnt 24 Monate nach derjenigen des Grossen Rats und des Regierungsrats. \*
 
 <sup>2</sup> Die Anwaltskommission setzt sich zusammen aus zwei Oberrichterinnen oder Oberrichtern, zwei in einem kantonalen Anwaltsregister eingetragenen Anwältinnen oder Anwälten und einer weiteren Person mit Fähigkeitsausweis als Anwältin oder Anwalt sowie einer gleichen Zahl von Ersatzmitgliedern mit entsprechender beruflicher Tätigkeit beziehungsweise Fähigkeitsausweis.
 
@@ -191,11 +191,11 @@ beschliesst:
 
 *Text im betreffenden Erlass eingefügt.*
 
-###### § 21 Neubestellung der Anwaltskommission; hängige Verfahren
+###### § 21 Verlängerung der Amtsperiode der Anwaltskommission; anwendbares Recht \*
 
-<sup>1</sup> Die Anwaltskommission wird auf den Zeitpunkt des Inkrafttretens dieses Gesetzes für den Rest der laufenden Amtsdauer neu bestellt.
+<sup>1</sup> Die am 1. Oktober 2013 beginnende Amtsperiode der Anwaltskommission wird um 15 Monate bis 31. Dezember 2018 verlängert. Die nachfolgende Amtsperiode beginnt am 1. Januar 2019. \*
 
-<sup>2</sup> Die in diesem Zeitpunkt bei der Anwaltskommission hängigen Verfahren werden in alter Besetzung nach den Bestimmungen des neuen Rechts zu Ende geführt. Tatbestände, die vor dem Inkrafttreten dieses Gesetzes eingetreten sind, werden nach bisherigem Recht beurteilt, sofern dies für die betroffene Person das mildere ist.
+<sup>2</sup> Tatbestände, die vor dem Inkrafttreten dieses Gesetzes eingetreten sind, werden nach bisherigem Recht beurteilt, sofern dies für die betroffene Person das mildere ist. \*
 
 ###### § 22 Inkrafttreten
 
@@ -227,6 +227,10 @@ i.V. Meier
 | 04.12.2007 | 01.01.2009 | § 9 | totalrevidiert | 2008 S. 362 |
 | 23.03.2010 | 01.01.2011 | § 5a | eingefügt | 2010/5-07 |
 | 23.03.2010 | 01.01.2011 | § 20 Abs. 3 | geändert | 2010/5-07 |
+| 03.05.2011 | 01.01.2012 | § 6 Abs. 1 | geändert | 2011/6-05 |
+| 03.05.2011 | 01.01.2012 | § 21 | Titel geändert | 2011/6-05 |
+| 03.05.2011 | 01.01.2012 | § 21 Abs. 1 | geändert | 2011/6-05 |
+| 03.05.2011 | 01.01.2012 | § 21 Abs. 2 | geändert | 2011/6-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -234,8 +238,12 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 02.11.2004 | 01.07.2005 | Erstfassung | 2005 S. 168 |
 | § 5a | 23.03.2010 | 01.01.2011 | eingefügt | 2010/5-07 |
+| § 6 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 | § 9 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 362 |
 | § 20 Abs. 3 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
+| § 21 | 03.05.2011 | 01.01.2012 | Titel geändert | 2011/6-05 |
+| § 21 Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
+| § 21 Abs. 2 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 
 [^1]: SR 935.61
 [^2]: AGS Bd. 12 S. 419; 1997 S. 355
