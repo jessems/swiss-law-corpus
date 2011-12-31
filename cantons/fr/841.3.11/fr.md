@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "841.3.11"
 title: "Ausführungsverordnung zum Gesetz vom 16. November 1965 über die Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung, abgeändert durch das Gesetz vom 11. November 1970"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/23676/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/23678/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5362"
 format: "pdf"
 ---
@@ -49,7 +49,6 @@ tiers ou une autorité qui l’assistent régulièrement ou s’occupent de ses
 affaires en permanence.
 2 Pour exercer son droit, le requérant doit remettre une formule
 d’inscription officielle, dûment remplie et accompagnée des pièces
-
 1
 
 Prestations complémentaires à l'AVS/AI – A
@@ -85,11 +84,8 @@ fortune ;
 c) tout changement de domicile avec indication du nouveau domicile, le
 cas échéant, de l’établissement hospitalier ou du lieu de séjour.
 Art. 3
-
 Décision de la Caisse AVS
-
 1 La Caisse AVS examine la requête et rend une décision. Elle la notifie par
-
 écrit en indiquant les moyens de droit :
 a) au requérant ou à son représentant légal ;
 b) à la personne ou à l’autorité qui a présenté la requête ou à qui la
@@ -119,7 +115,6 @@ Paiement
 
 ou à son représentant légal mensuellement par la poste.
 2 Lorsque la rente AVS ou AI d’un requérant est versée par la Caisse AVS,
-
 la prestation complémentaire est payée, en principe, conjointement avec
 cette rente, au moyen d’une assignation unique.
 3 Les dispositions fédérales en matière d’assurance-vieillesse et survivants
@@ -144,8 +139,8 @@ loi, le montant laissé à la disposition des pensionnaires de homes pour leurs
 dépenses personnelles est fixé à 320 francs par mois et par personne.
 Art. 5quater Frais de séjour en établissement
 1 Les taxes journalières sont prises en considération jusqu’à concurrence
-
 des maxima suivants :
+
 Fr.
 
 a) Etablissements médico-sociaux pour personnes
@@ -155,7 +150,7 @@ b) Institutions spécialisées pour personnes
 handicapées ou inadaptées
 140.–
 c) Autres établissements
-110.–
+111.–
 2 Dans les limites maximales fixées à l’alinéa 1 ci-dessus, les critères
 suivants sont également applicables :
 
@@ -167,12 +162,7 @@ Prestations complémentaires à l'AVS/AI – A
 
 a) pour les EMS reconnus au sens de l’article 5 LEMS, les frais de
 pension sont admis jusqu’à concurrence d’une taxe journalière de
-référence s’élevant à :
-– 99 francs pour les personnes indépendantes et celles qui requièrent
-un niveau de soins A ;
-– 100 francs pour les personnes requérant un niveau de soins B ;
-– 101 francs pour les personnes requérant un niveau de soins C ;
-– 102 francs pour les personnes requérant un niveau de soins D.
+référence s’élevant à 102 fr. 50 pour l’ensemble des niveaux de soins.
 Les frais d’accompagnement sont pris en considération jusqu’à
 concurrence du montant fixé selon les critères définis à l’article 22
 LEMS ;
@@ -185,15 +175,15 @@ soins facturés pour les pensionnaires bénéficiant d’une allocation pour
 impotent de l’AVS, de l’AI ou de l’AA peuvent être pris en compte, en
 plus de la limite fixée, jusqu’à concurrence du montant de ladite
 allocation.
-Part de fortune prise en compte
 Art. 5quinquies
+
+Part de fortune prise en compte
+
 Pour les bénéficiaires de rentes de vieillesse séjournant dans un home ou un
 établissement hospitalier, la fortune nette dépassant le montant non
 imputable est prise en compte à raison d’un cinquième.
 Art. 6
-
 Restitution de prestations touchées indûment
-
 Les prestations complémentaires touchées indûment doivent être restituées
 par la personne respectivement le tiers qui les a reçues. Toutefois, la
 restitution peut être demandée à la commune, s’il apparaît que le conseil
@@ -202,17 +192,12 @@ dû avoir connaissance en lui prêtant l’attention voulue, a attesté une requ
 incomplète ou inexacte ou n’a pas signalé en temps opportun des
 modifications énumérées à l’article 2 al. 2 du présent arrêté.
 Art. 7
+
 Instructions aux organes communaux
+
 La Caisse AVS peut émettre des prescriptions d’application d’ordre
 administratif, qui lient les organes communaux.
-
-4
-
-Prestations complémentaires à l'AVS/AI – A
-
 Art. 8
-
-841.3.11
 
 Comptabilité, révision et rapport de gestion
 
@@ -220,10 +205,17 @@ Comptabilité, révision et rapport de gestion
 
 complémentaires, conformément aux dispositions fédérales.
 2 L’organe de révision de la Caisse AVS fonctionne également pour le
-
 contrôle des prestations complémentaires, qui a lieu une fois par année,
 conformément aux dispositions fédérales.
+
+4
+
+Prestations complémentaires à l'AVS/AI – A
+
+841.3.11
+
 3 La Caisse AVS présente chaque année un rapport de gestion au Conseil
+
 d’Etat à l’intention du Grand Conseil et à l’Office fédéral des assurances
 sociales.
 Art. 9
@@ -263,15 +255,9 @@ janvier 1966, modifié par les arrêtés des 15 juillet 1966, 30 septembre
 1966, 3 novembre 1967 et 7 février 1969. Il sera publié dans la Feuille
 officielle, inséré au Bulletin des lois et imprimé en livrets.
 
-5
-
-Prestations complémentaires à l'AVS/AI – A
-
-841.3.11
-
 Approbation
 Cet arrêté a été approuvé par le Conseil fédéral le 16.4.1971.
 La modification du 12.5.1975 a été approuvée par le Département fédéral
 de l’intérieur le 30.6.1975.
 
-6
+5
