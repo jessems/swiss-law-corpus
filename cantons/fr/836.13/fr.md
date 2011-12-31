@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "836.13"
-title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen für das Jahr 2011"
+title: "Verordnung über den Beitragsansatz der Kantonalen Ausgleichskasse für Familienzulagen für das Jahr 2012"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/19016/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/19018/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4420"
 format: "pdf"
 ---
 
 836.13
 Ordonnance
-du 6 décembre 2010
+du 6 décembre 2011
 
 fixant le taux des contributions dues à la Caisse cantonale
 de compensation pour allocations familiales pour l’année
-2011
+2012
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 26 septembre 1990 sur les allocations familiales ;
@@ -31,15 +31,14 @@ Sur la proposition de la Direction de la santé et des affaires sociales,
 Arrête :
 Art. 1
 1 Le taux des contributions dues par les employeurs affiliés à la Caisse
-
 cantonale de compensation pour allocations familiales est fixé, pour l’année
-2011, à 0,60 % des salaires pour l’agriculture et à 2,35 % des salaires pour
+2012, à 0,60 % des salaires pour l’agriculture et à 2,35 % des salaires pour
 toutes les autres branches économiques.
 2 Le taux des contributions dues à la Caisse cantonale de compensation
 pour allocations familiales pour les salariés dont l’employeur n’est pas tenu
 de payer des cotisations est égal au taux des contributions versées par les
 employeurs des branches non agricoles affiliés à cette Caisse.
 Art. 2
-Cette ordonnance entre en vigueur le 1er janvier 2011.
+Cette ordonnance entre en vigueur le 1er janvier 2012.
 
 1
