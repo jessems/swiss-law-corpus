@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.112"
 title: "Mittel- und Berufsschullehrervollzugsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/413.112-071.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/413.112-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22028"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -95,11 +95,9 @@ Lehrpersonen, die mit «Ungenügend» qualifiziert werden, können durch die Bil
 | – Deutsch, Moderne Fremdsprachen; | 22 | 24 |
 | – Alte Sprachen, Mathematik/Angewandte Mathematik, Informatik, Naturwissenschaften, Geschichte/Staatskunde, Geografie, Wirtschaft und Recht sowie alle nicht in einer andern Kategorie aufgeführten Fächer; | 23 | 25 |
 | – Musik (Klassenunterricht), Chor, Orchester; | 25 | 28 |
-| – Sport (Rhythmik, Ausdruck und Gestaltung), Musik (Individualunterricht), Bildnerisches Gestalten, Handarbeit/Werken, Tastaturschreiben, Textverarbeitung/Bürokommunikation. b. an Berufsmittelschulen und Kaufmännischen Berufsschulen: | 26 | 29 |
-
-- Deutsch, Moderne Fremdsprachen, Mathe- 25 matik, Informatik, Naturwissenschaften, Geschichte/Staatskunde, Geografie/Wirt-schaftsgeografie, Wirtschaft und Recht sowie alle nicht in einer andern Kategorie aufgeführten Fächer.
-  - c. an Gewerblich-Industriellen und Kaufmännischen Berufsschulen:
-- Berufskundliche Fächer, Technisches 26 Englisch, Allgemeinbildung, Textverarbeitung und Bürokommunikation, Korrespondenz, Turnen und Sport.
+| – Sport (Rhythmik, Ausdruck und Gestaltung), Musik (Individualunterricht), Bildnerisches Gestalten, Handarbeit/Werken, Tastaturschreiben, Textverarbeitung/Bürokommunikation. | 26 | 29 |
+| b. an Berufsmittelschulen und Kaufmännischen Berufsschulen: – Deutsch, Moderne Fremdsprachen, Mathematik, Informatik, Naturwissenschaften, Geschichte/Staatskunde, Geografie/Wirt- schaftsgeografie, Wirtschaft und Recht sowie alle nicht in einer andern Kategorie aufgeführten Fächer. c. an Gewerblich-Industriellen und Kaufmännischen Berufsschulen: | 25 |  |
+| – Berufskundliche Fächer, Technisches Englisch, Allgemeinbildung, Textverarbeitung und Bürokommunikation, Korrespondenz, Turnen und Sport. | 26 |  |
 
 <sup>2</sup> Die §§ 116–134 der Vollzugsverordnung[^5] zum Personalgesetz[^3] betreffend die Arbeitszeit sind nicht anwendbar.
 
@@ -168,6 +166,10 @@ Zur Erteilung einer Bewilligung sind zuständig:
 
 Die Bildungsdirektion regelt den Ersatz von Auslagen für Reisen mit Schülergruppen und Schulklassen.
 
+###### § 25a[^8] Verpflegungszulage
+
+Bietet eine Schule keine Verpflegungsmöglichkeit an, erhalten die dort tätigen Lehrpersonen, Vikarinnen und Vikare monatlich einen Beitrag an die Mittagsverpflegung. Dieser bemisst sich nach dem Umfang ihres Pensums und beträgt bei einem Vollpensum Fr. 100.
+
 ###### § 26 Auslandreisen
 
 Die Schulleitungen bewilligen die dienstlichen Reisen von Lehrpersonen ins Ausland.
@@ -181,7 +183,8 @@ Die Mitglieder der Schulleitungen und die Abteilungsleiterinnen und Abteilungsle
 | Rektorin und Rektor | 6 |
 |---|---|
 | Prorektorin und Prorektor | 10 |
-| Abteilungsleiterin und Abteilungsleiter Stellvertreterin und Stellvertreter der Abteilungsleitungen an Gewerblich- Industriellen Berufsschulen | 10 12 |
+| Abteilungsleiterin und Abteilungsleiter | 10 |
+| Stellvertreterin und Stellvertreter der Abteilungsleitungen an Gewerblich- Industriellen Berufsschulen | 12 |
 
 ###### § 28 Entlastungen für Präsidien und Aktuariate
 
@@ -189,7 +192,7 @@ Für die Präsidien der Schulleiterkonferenzen und der Lehrerinnen- und Lehrerko
 
 # VII. Übergangs- und Schlussbestimmungen
 
-###### § 29[^8]
+###### § 29[^9]
 
 ###### § 30 Überführung
 
@@ -205,15 +208,16 @@ Die Bildungsdirektion regelt für die Schuljahre 1999/2000 bis 2001/2002 das Ver
 
 ###### § 32 Inkrafttreten
 
-Diese Verordnung tritt unter Vorbehalt der Genehmigung der Mittel- und Berufsschullehrerverordnung vom 7. April 1999[^4] durch den Kantonsrat[^9] auf Beginn des Herbstsemesters 1999/2000 in Kraft.
+Diese Verordnung tritt unter Vorbehalt der Genehmigung der Mittel- und Berufsschullehrerverordnung vom 7. April 1999[^4] durch den Kantonsrat[^10] auf Beginn des Herbstsemesters 1999/2000 in Kraft.
 
 [^1]: Fassung gemäss RRB vom 5. Mai 2010 (OS 65, 890; ABl 2010, 2623). In Kraft seit 1. Januar 2011.
 [^2]: OS 55, 327.
 [^3]: LS 177.10.
-[^4]: LS 413.111.
+[^4]: LS 413.111; heute: Mittelschul- und Berufsschullehrerverordnung (MBVO).
 [^5]: LS 177.111.
 [^6]: Aufgehoben durch RRB vom 5. Mai 2010 (OS 65, 890; ABl 2010, 2623). In Kraft seit 1. Januar 2011.
 [^7]: Fassung gemäss RRB vom 29. Januar 2003 (OS 58, 19). In Kraft seit Beginn des Schuljahres 2003/2004.
-[^8]: Aufgehoben durch RRB vom 5. Juli 2000 (OS 56, 186). In Kraft seit Beginn des Schuljahres 2000/2001.
-[^9]: Genehmigt am 7. Juni 1999.
-[^10]: LS 177.11.
+[^8]: Eingefügt durch RRB vom 7. Dezember 2011 (OS 66, 1015; ABl 2011, 3626). In Kraft seit 1. Januar 2012.
+[^9]: Aufgehoben durch RRB vom 5. Juli 2000 (OS 56, 186). In Kraft seit Beginn des Schuljahres 2000/2001.
+[^10]: Genehmigt am 7. Juni 1999.
+[^11]: LS 177.11.
