@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "400.111"
 title: "Vollzugsverordnung zum Planungs- und Baugesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/85682/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/85685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17415"
 format: "pdf"
 ---
@@ -26,13 +26,13 @@ I. Allgemeine Bestimmungen
 
 Geltungsbereich
 
-1
 Diese Verordnung bezeichnet die zuständigen kantonalen Behörden für die
 Planung und Bewilligung raumwirksamer Tätigkeiten, legt die Mindestanforderungen an die Planungs- und Baubewilligungsverfahren fest und bestimmt die
 Zuständigkeiten zum Erlass von Weisungen und technischen Richtlinien.
 2
 Sie gilt für alle Planungs- und Baubewilligungsverfahren nach dem Bundesgesetz über die Raumplanung vom 22. Juni 1979 (RPG)4 und dem Planungs- und
 Baugesetz vom 14. Mai 1987 (PBG).
+1
 
 §25
 
@@ -52,7 +52,6 @@ der Erlass eines kantonalen Gesamtentscheids sichergestellt.
 
 Fach- und Koordinationsstelle
 
-1
 Das Amt für Raumentwicklung ist die kantonale Fachstelle für Raumplanung
 (Art. 31 RPG). Für die Abwicklung der Planungs- und Baubewilligungsverfahren
 ist die ihm unterstellte Baugesuchszentrale zuständig.
@@ -62,8 +61,9 @@ befassen.
 3
 Das Volkswirtschaftsdepartement erlässt für alle Planungs- und Baubewilligungsverfahren generelle Weisungen, die für alle Verfahrensbeteiligten verbindlich sind. Im Einzelfall kann das Amt für Raumentwicklung die erforderlichen
 Anordnungen treffen (Art. 25a RPG).
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 1
 
@@ -107,7 +107,6 @@ B. Nutzungsplanung
 
 Zuständigkeiten
 
-1
 Das Volkswirtschaftsdepartement erlässt die kantonalen Nutzungspläne (§ 10
 und 11 PBG) und Planungszonen (§ 12 PBG), soweit mehrere Sachgebiete
 betroffen sind oder nicht eine andere Stelle gemäss Abs. 2 und 3 zuständig ist.
@@ -118,6 +117,7 @@ gemäss der Strassengesetzgebung.
 3
 Das Umweltdepartement erlässt kantonale Nutzungspläne und Planungszonen
 gemäss der Natur- und Heimatschutzgesetzgebung.
+1
 
 § 7 10
 Das nach § 6 zuständige Departement erarbeitet die Planentwürfe und sorgt für
@@ -175,15 +175,15 @@ nötigenfalls anzupassen.
 
 Verfahren
 
-1
 Sofern die Gemeinde keine andere Zuständigkeit festlegt, erlässt der Gemeinderat den Richtplan.
 2
 Die zuständige Behörde erarbeitet den Richtplanentwurf und zieht die Versorgungswerke frühzeitig zur Planung bei. Der Entwurf kann dem Amt für Raumentwicklung zur Vorprüfung unterbreitet werden.
 3
 Der Richtplanentwurf ist während mindestens 30 Tagen öffentlich bekannt zu
 machen. Jedermann kann sich dazu schriftlich äussern.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 3
 
@@ -212,7 +212,6 @@ den Auflageakten beizulegen.
 
 Abtrennung
 
-1
 Will der Gemeinderat der Gemeindeversammlung Gebiete vorzeitig zur Beschlussfassung vorlegen, so sind in einem Bericht ans Amt für Raumentwicklung
 nachzuweisen, dass
 a) gegen diese Gebiete keine Einsprachen eingereicht wurden oder die Einsprachen rechtskräftig erledigt sind, und
@@ -223,6 +222,7 @@ Neben einem Bericht sind die Pläne des Auflageverfahrens mit den zugehörigen V
 Reglemente einzureichen.
 3
 Die Stellungnahme des Amtes für Raumentwicklung ist öffentlich.
+1
 
 § 15 16
 
@@ -238,18 +238,19 @@ Im Bericht ist zudem das Ergebnis des Auflageverfahrens darzustellen.
 
 2. Zonenpläne: Bau-, Landwirtschafts- und Schutzzonen
 
-1
 Die Gemeinden legen im Baureglement fest, welche Zonen zu den Bauzonen
 gemäss § 18 PBG gehören.
 2
 Ist ein Gebiet weder einer Bau-, Landwirtschafts- noch Schutzzone zugeordnet,
 so gilt es als übriges Gebiet, das den Bestimmungen über das Bauen ausserhalb
 der Bauzonen unterliegt.
+1
 
 4
 
 400.111
 Wird Land neu einer Bauzone zugewiesen oder die bisherige Nutzung wesentlich erhöht, so ist nötigenfalls der Erschliessungsplan gleichzeitig anzupassen.
+
 3
 
 § 17
@@ -287,7 +288,6 @@ Für das Verfahren gelten die §§ 25 ff. PBG.
 
 Ausgabenbewilligung
 
-1
 Sollen zusammen mit dem Erschliessungsplan die Ausgaben einzelner Ausbauetappen bewilligt werden, so ist der Gemeindeversammlung für jede Etappe
 vorzulegen:
 a) ein Grobprojekt mit Angabe der notwendigen Ausgaben,
@@ -300,16 +300,18 @@ einen einzigen Verpflichtungskredit (Rahmenkredit) bewilligen.
 3
 Im übrigen gelten die Vorschriften des Gesetzes über den Finanzhaushalt der
 Bezirke und Gemeinden vom 27. Januar 1994.19
+1
 
 § 21
 
 Enteignungswirkung
 
-1
 Für Land, das im Erschliessungsplan für Anlagen der Groberschliessung bestimmt ist, gelten die Abtretungspflicht und Eigentumsbeschränkungen gemäss
 § 32 ff. PBG.
 
-SRSZ 1.2.2011
+1
+
+SRSZ 1.1.2015
 
 5
 
@@ -343,13 +345,13 @@ gegenüber Dritten verbindlich.
 
 Aufhebung
 
-1
 Ein Gestaltungsplan kann auf Antrag einzelner Grundeigentümer aufgehoben
 werden, wenn bereits erstellte Bauten und Anlagen dem geltenden Planungsund Baurecht entsprechen und berechtigtes Vertrauen in den Plan nicht verletzt
 wird.
 2
 Das Gesuch um Aufhebung ist gemäss § 30 Abs. 2 PBG öffentlich aufzulegen.
 Die Aufhebung bedarf der Genehmigung des Regierungsrates.
+1
 
 § 25
 
@@ -378,7 +380,6 @@ A. Durchführung der Erschliessung
 
 Groberschliessungsanlagen
 
-1
 Anlagen der Groberschliessung sind in der Regel ins Eigentum der Gemeinde
 oder eines konzessionierten Versorgungswerkes zu übernehmen.
 2
@@ -390,6 +391,7 @@ Gemeinde vorgesehen werden.
 Kommt der Dritte seinen Verpflichtungen nicht zeitgerecht nach, so ist die
 Gemeinde ermächtigt, anstelle des Dritten den Ausbau vorzunehmen. Sie legt
 die Kostenbeteiligung des Dritten und allenfalls die Bedingungen der Übernahme der Anlage fest.
+1
 
 § 28
 
@@ -410,26 +412,26 @@ B. Konzessionen mit Versorgungswerken
 
 Fakultative Vorprüfung
 
-1
 Der Gemeinderat kann Reglemente zur Erteilung von Konzessionsverträgen und
 einzelne Konzessionsverträge dem Volkswirtschaftsdepartement zur Vorprüfung
 einreichen.
 2
 Der Konzessionär kann zur Stellungnahme eingeladen werden.
+1
 
 § 30
 
 Beschlussfassung und Genehmigung
 
-1
 Die Gemeindeversammlung beschliesst über:
 a) Reglemente zur Erteilung von Konzessionsverträgen,
 b) Konzessionsverträge, die sich nicht auf ein Reglement stützen.
 2
 Reglemente und Konzessionsverträge gemäss Abs. 1 Bst. b bedürfen zu ihrer
 Verbindlichkeit der Genehmigung des Regierungsrates.
+1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 7
 
@@ -441,17 +443,16 @@ A. Abstandsvorschriften
 
 Gültigkeit der kantonalen Messweisen
 
-1
 Die im Gesetz geregelten Messweisen sind für den Erlass kommunaler Bauvorschriften verbindlich
 2
 Sieht das Baureglement der Gemeinde weitere Nutzungsmasse wie Firsthöhen
 usw. vor, sind für deren Messweise kantonal bereits bestimmte Vorgaben (Messpunkte usw.) zu verwenden.
+1
 
 § 32 22
 
 Abweichungen von kantonalen Mindestvorschriften
 
-1
 Begründete Fälle im Sinne von § 52 Abs. 2 Bst. b PBG liegen namentlich vor,
 wenn
 a) bereits bestehende Bauten die kantonalen Mindestvorschriften unterschreiten;
@@ -462,6 +463,7 @@ Das Volkswirtschaftsdepartement prüft alle Abweichungen von kantonalen
 Mindestvorschriften im Rahmen der Vorprüfung und hört die zuständigen kantonalen Amtsstellen oder Bezirke an.
 3
 Der Regierungsrat genehmigt die Abweichungen zusammen mit dem Zonenplan und den zugehörigen Vorschriften (§§ 25 und 28 PBG).
+1
 
 § 33
 
@@ -477,7 +479,6 @@ Für Vordächer zu Hauseingängen und Balkone, die mit Stützen auf den gewachse
 
 Gewässerabstand
 
-1
 Für die Bemessung der Gewässerabstände gegenüber Seen und fliessenden
 Gewässern ist § 59 PBG sinngemäss anwendbar.
 2
@@ -488,6 +489,7 @@ Meer als Grenze der Wasserzone (§ 66 PBG).
 3
 Gegenüber eingedolten Gewässern ist der Gewässerabstand mittels Baulinien
 festzulegen. Fehlen Baulinien, so beträgt der Abstand 3 m gegenüber der Mittelachse der Eindolung.
+1
 
 8
 
@@ -496,7 +498,6 @@ festzulegen. Fehlen Baulinien, so beträgt der Abstand 3 m gegenüber der Mittel
 
 Waldabstand
 
-1
 Die Waldgrenzen werden gemäss den Bestimmungen der Waldgesetzgebung
 festgestellt. Das Verfahren erfolgt im Einzelfall auf Gesuch hin oder generell
 beim Erlass von Zonenplänen.
@@ -507,30 +508,31 @@ vermessenen Stockgrenze.
 In den Grundbuchplänen und in den Zonenplänen werden in der Regel die
 Stock- und Waldgrenze eingetragen. In den Zonenplänen kann zusätzlich eine
 Waldabstandslinie eingezeichnet werden.
+1
 
 B. Besondere Anforderungen an Bauten
 § 36 24
 
 Behindertengerechtes Bauen
 
-1
 Beim behindertengerechten Bauen sind insbesondere die Bedürfnisse der
 Körper-, Hör- und Sehbehinderten zu berücksichtigen.
 2
 Für die baulichen Anforderungen gelten die Normen über behindertengerechtes Bauen als Richtlinien.
 3
 Das Volkswirtschaftsdepartement bezeichnet die Normen.
+1
 
 § 37
 
 Hochhäuser
 
-1
 Jedem Baugesuch für ein Hochhaus ist eine Darstellung des Schattenwurfes
 (Schattendiagramm) beizulegen.
 2
 Das Schattendiagramm hat den Schattenwurf auf die umliegenden Grundstücke und Bauten zwischen 9.00 und 16.00 Uhr zur Tag- und Nachtgleiche
 (21. März und 23. September) darzustellen.
+1
 
 C. Ausnahmen ausserhalb der Bauzonen 25
 § 37a 26
@@ -548,7 +550,7 @@ Inventar der geschützten Bauten und Objekte (KIGBO) aufgeführt sind
 (Art. 24d Abs. 2 RPG).
 2
 Bewilligungen nach Absatz 1 dürfen nur erteilt werden, wenn die Voraussetzungen gemäss Art. 24d Abs. 3 RPG kumulativ erfüllt sind.
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 9
 
@@ -585,7 +587,6 @@ Baugesuchszentrale weiterleitet.
 
 Stellungnahmen der Fachstellen
 
-1
 Die kantonalen Fachstellen beurteilen ein Bauvorhaben auf die Vereinbarkeit
 mit jenen öffentlich-rechtlichen Vorschriften, für die sie zuständig sind.
 2
@@ -596,6 +597,7 @@ c) eine Ausnahmebewilligung erteilt werden kann.
 3
 Für Bereiche, die in die Zuständigkeit der Gemeinde fallen, kann eine kantonale Fachstelle die Aufnahme einer Bestimmung in die kommunale Baubewilligung
 beantragen.
+1
 
 § 41 31
 
@@ -653,13 +655,13 @@ B. Meldeverfahren 35
 
 Meldeverfahren
 
-1
 Der Gemeinde gemeldete, geringfügige Bauvorhaben sind umgehend der Baugesuchszentrale weiterzuleiten.
 2
 Ein einer unzuständigen Bewilligungsbehörde gemeldetes, geringfügiges Bauvorhaben ist unverzüglich an die zuständige Stelle weiterzuleiten mit dem Hinweis an den Gesuchsteller, dass dadurch die Widerspruchsfrist gemäss § 75
 Abs. 6 PBG verlängert wird.
 3
 Im Widerspruch ist dem Gesuchsteller mitzuteilen, ob das Bauvorhaben materielle Bauvorschriften verletzt oder in welches andere Verfahren das Bauvorhaben verwiesen wird.
+1
 
 C. Kantonale Zuständigkeiten 37
 § 46 38
@@ -674,7 +676,7 @@ und das Amt für Wasserbau für Bauvorhaben in und an fliessenden Gewässern.
 Das Amt für Raumentwicklung ist zuständig für alle übrigen Bauvorhaben.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 11
 
@@ -715,7 +717,9 @@ Die Bauabnahme (§ 88 Abs. 1 PBG) hat innert sechs Monaten nach Bauvollendung st
 2
 Die Frist wird mit dem Bezug der Baute ausgelöst.
 3
-Die Gemeinden sind für eine koordinierte Bauabnahme besorgt.
+Die Gemeinden sind für eine koordinierte Bauabnahme besorgt. Sie stellen das
+Protokoll der Schnurgerüstabnahme und der Abnahme nach Bauvollendung
+umgehend der Baugesuchszentrale zu.
 1
 
 VII. Schlussbestimmungen
@@ -731,6 +735,9 @@ Sie sind spätestens innert zwei Jahren nach Inkrafttreten dieser Verordnung
 dem Regierungsrat zur Genehmigung einzureichen.
 1
 
+12
+
+400.111
 § 50 45
 
 Aufhebung von Erlassen
@@ -738,9 +745,6 @@ Aufhebung von Erlassen
 Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 a) Regierungsratsbeschluss über die Errichtung einer kantonalen Baukontrolle
 vom 18. September 1972;46
-12
-
-400.111
 b) Verordnung zum Schutz der Seeufer im Kanton Schwyz vom 16. August
 1978.47
 § 51 48
@@ -749,12 +753,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1998 in Kraft.49
 Sie wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
 1
 2
 
 Übergangsbestimmung zur Änderung vom 18. Juni 2008
 Die beim Inkrafttreten dieser Änderung hängigen kantonalen Nutzungsplanverfahren werden von den neu zuständigen Departementen gemäss § 6 fortgeführt.
-
 Anhang 50
 
 Aufteilung der Zuständigkeiten für die Stellungnahme zu Baugesuchen ausserhalb der Bauzonen gemäss § 46, insbesondere zwischen Amt für Landwirtschaft
@@ -784,7 +788,7 @@ Nutzung (Wohnraum, Tierhaltung usw.)
 - Landwirtschaftliche Gebäude zu teilweise nichtlandwirtschaftlicher Nutzung (innere Aufstockung)
 - Landwirtschaftliche Gebäude zu vollständig
 nichtlandwirtschaftlicher Nutzung
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 x
 x
@@ -825,8 +829,8 @@ Gewerbebetriebe und nichtlandwirtschaftliche Wohnbauten
 - Bodenveränderungen (eindeutig nichtlandwirtschaftlich)
 - Bodenveränderungen (übrige)
 - Panzersperren beseitigen:
-• landwirtschaftliche Nutzung
-• nichtlandwirtschaftliche Nutzung (Lagerplatz usw.)
+ landwirtschaftliche Nutzung
+ nichtlandwirtschaftliche Nutzung (Lagerplatz usw.)
 
 x
 x
@@ -857,10 +861,11 @@ x
 
 400.111
 1
+
 GS 19-253 mit Änderungen vom 3. Juli 2001 (mit USG-VV; GS 20-157), vom 7. Januar 2002
 (mit VV Aufgaben und Gliederung der Departemente, GS 20-196), vom 23. September 2003 (GS
-20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19) und vom 31.
-August 2010 (GS 22-113).
+20-424, vom 21. Dezember 2004 (GS 20-625), vom 18. Juni 2008 (GS 22-19), vom 31.
+August 2010 (GS 22-113) und vom 21. Dezember 2011 (GS 23-24).
 2
 Ingress in der Fassung vom 18. Juni 2008.
 3
@@ -944,33 +949,32 @@ Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966, SR 451.
 42
 Neu eingefügt am 31. August 2010.
 43
-Neu eingefügt am 31. August 2010.
+Neu eingefügt am 31. August 2010. Abs. 3 in der Fassung vom 21. Dezember 2011.
 44
 Fassung vom 18. Juni 2008 (bisheriger § 47 wird zu § 49).
 45
 Fassung vom 18. Juni 2008 (bisheriger § 48 wird zu § 50).
-46
-GS 16-161.
-
-SRSZ 1.2.2011
+SRSZ 1.1.2015
 
 15
 
 400.111
-47
+46
 
+GS 16-161.
 GS 17-72, 788, 18-124, 256.
+48
 Fassung vom 18. Juni 2008 (bisheriger § 49 wird zu § 51).
 49
 Änderungen vom 3. Juli 2001 sind am 1. Juli 2001 (Abl 2001 1197), vom 7. Januar 2002
 am 1. Januar 2002 (Abl 2002 54), vom 23. September 2003 am 3. Oktober 2003 (Abl 2003
 1538), vom 21. Dezember 2004 am 1. Januar 2005 (Abl 2004 2194, vom 18. Juni 2008 am
-1. Juli 2008 (Abl 2008 1323) und vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034)
-in Kraft getreten.
+1. Juli 2008 (Abl 2008 1323), vom 31. August 2010 am 1. Januar 2011 (Abl 2010 2034) und
+vom 21. Dezember 2011 am 1. Januar 2012 (Abl 2011 2739) in Kraft getreten.
 50
 Fassung vom 18. Juni 2008.
 51
 Bundesgesetz über das bäuerliche Bodenrecht vom 4. Oktober 1991, SR 211.412.11.
-48
+47
 
 16
