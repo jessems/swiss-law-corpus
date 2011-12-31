@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Verordnung vom 14. November 2007 über die Tierzucht (Tierzuchtverordnung, TZV)"
 short: "TZV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.310
 
 (Tierzuchtverordnung, TZV)
-vom 14. November 2007 (Stand am 1. Januar 2011)
+vom 14. November 2007 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10, 144 Absatz 2, 146 und 177 des Landwirtschaftsgesetzes
@@ -867,9 +867,8 @@ Fohlens.25
 5 Der
 
 Schweizerische Freibergerzuchtverband entscheidet auf Gesuch über die
-Beitragsberechtigung und richtet die Beiträge direkt oder über die jeweilige Pferdezuchtgenossenschaft an den Züchter oder die Züchterin aus. Die Pferdezuchtgenossenschaft muss die Beiträge innerhalb von 30 Arbeitstagen weiterleiten. Der
-Verband kann für die Kontrolle die Kantone oder die von diesen beigezogenen
-Organisationen beiziehen; dann richtet sich die Kontrolle nach der Inspektionskoordinationsverordnung vom 14. November 200726.27
+Beitragsberechtigung und richtet die Beiträge direkt oder über die jeweilige Pferdezuchtgenossenschaft an den Züchter oder die Züchterin aus. Die Pferdezuchtgenossenschaft muss die Beiträge innerhalb von 30 Arbeitstagen weiterleiten. Der Verband kann für die Kontrolle die Kantone oder die von diesen beigezogenen
+Organisationen beiziehen; die Kontrolle richtet sich nach der Kontrollkoordinationsverordnung vom 26. Oktober 201126.27
 
 22
 23
@@ -889,8 +888,8 @@ Fassung des zweiten Satzes gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft sei
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5871).
 SR 910.15
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6365).
+Fassung gemäss Anhang 2 Ziff. 7 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
 
 Tierzuchtverordnung
 
@@ -1353,10 +1352,10 @@ mit Orientierung der Züchterin oder des Züchters ausbezahlt.
 Tier Gebühren erheben; diese müssen durch das Departement genehmigt werden.
 6 Das BLW überwacht die Tätigkeit der Zuchtorganisationen und führt stichproben-
 
-weise Inspektionen an der Grenze durch.
+weise Kontrollen an der Grenze durch.39
 
 5. Kapitel: Schlussbestimmungen
-Art. 3139
+Art. 3140
 
 Vollzug
 
@@ -1374,34 +1373,41 @@ Art. 33
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 199840 über die Tierzucht wird aufgehoben.
+Die Verordnung vom 7. Dezember 199841 über die Tierzucht wird aufgehoben.
 Art. 34
 
 Übergangsbestimmung für anerkannte Zuchtorganisationen
 
 Die Anerkennung der nach bisherigem Recht anerkannten Zuchtorganisationen gilt
 bis zum 31. Dezember 2009.
-Art. 3541
+
+39
+40
+41
+
+Fassung gemäss Anhang 2 Ziff. 7 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 5871).
+[AS 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 Ziff. III 4861]
+
+17
+
+916.310
+
+Landwirtschaft
+
+Art. 3542
 Art. 36
 
 Inkrafttreten
 
 1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. Januar 2008 in Kraft.
 2 Artikel 13 Absatz 1 tritt am 1. Januar 2009 in Kraft.
-39
-40
-41
 
-Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 5871).
-[AS 1999 95, 2000 2639, 2003 4931, 2005 5565, 2006 2535 Ziff. III 4861]
-Aufgehoben durch Ziff. I der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
-(AS 2009 6365).
-
-17
-
-916.310
+42
 
 18
 
-Landwirtschaft
+Aufgehoben durch Ziff. I der V vom 18. Nov. 2009, mit Wirkung seit 1. Jan. 2010
+(AS 2009 6365).

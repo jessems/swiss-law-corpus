@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/837"
 title: "Ordinanza del 14 novembre 2007 sull'allevamento di animali (OAlle)"
 short: "OAlle"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/837/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-837-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’allevamento di animali
 916.310
 
 (OAlle)
-del 14 novembre 2007 (Stato 1° gennaio 2011)
+del 14 novembre 2007 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10, 144 capoverso 2, 146 e 177 della legge federale del
@@ -799,9 +799,11 @@ Non sono versati contributi se gli animali sono legati.25
 5 La
 
 Federazione svizzera d’allevamento della razza delle Franches Montagnes
-decide del diritto ai contributi su domanda dell’allevatore e versa il relativo importo
-all’allevatore, direttamente o per il tramite della rispettiva cooperativa di allevamento equino. La cooperativa di allevamento equino trasmette i contributi all’allevatore entro 30 giorni lavorativi. Per i controlli, la Federazione può far capo ai Cantoni
-o alle organizzazioni designate dai Cantoni; in tal caso il controllo è retto dall’ordinanza del 14 novembre 200727 sul coordinamento dei controlli.28
+decide, su domanda, del diritto ai contributi e versa il relativo importo all’allevatore,
+direttamente o per il tramite della rispettiva cooperativa di allevamento equino. La
+cooperativa di allevamento equino trasmette i contributi entro 30 giorni lavorativi.
+Per i controlli, la Federazione può far capo ai Cantoni o alle organizzazioni designate dai Cantoni; in tal caso il controllo è retto dall’ordinanza del 26 ottobre 201127 sul
+coordinamento dei controlli.28
 
 22
 23
@@ -823,8 +825,8 @@ Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5871).
 RS 910.15
-Nuovo testo giusta il n. I dell’O del 18 nov. 2009, in vigore dal 1° gen. 2010
-(RU 2009 6365).
+Nuovo testo giusta il n. 7 dell’all. 2 all’O del 26 ott. 2011 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2012 (RU 2011 5297).
 
 Allevamento di animali
 
@@ -944,9 +946,9 @@ all’ordinanza del 16 giugno 200636 sulle tasse UFAG.
 
 12
 
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica
-è stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
+mod. è tenuto conto in tutto il presente testo.
 RS 910.11
 
 Allevamento di animali
@@ -1300,12 +1302,12 @@ informato.
 5 Per coprire i loro costi, le organizzazioni di allevamento possono, per ogni animale
 
 esportato, riscuotere tasse; queste necessitano dell’approvazione da parte del Dipartimento.
-6 L’UFAG sorveglia l’attività delle organizzazioni di allevamento ed esegue ispe-
+6 L’UFAG sorveglia l’attività delle organizzazioni di allevamento ed esegue con-
 
-zioni per campionatura al confine.
+trolli per campionatura al confine. 41
 
 Capitolo 5: Disposizioni finali
-Art. 3141
+Art. 3142
 
 Esecuzione
 
@@ -1316,26 +1318,30 @@ Vigilanza sulle organizzazioni
 
 Le organizzazioni di allevamento che ottengono contributi in virtù della presente
 ordinanza presentano annualmente all’UFAG un rapporto sull’attività svolta. Nella
-misura in cui concernono l’applicazione della presente ordinanza, la gestione e la
-contabilità di dette organizzazioni sono sottoposte alla vigilanza dell’UFAG.
 40
 41
+42
 
 Per. introdotto dal n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5871).
+Nuovo testo giusta il n. 7 dell’all. 2 all’O del 26 ott. 2011 sul coordinamento dei controlli,
+in vigore dal 1° gen. 2012 (RU 2011 5297).
 Nuovo testo giusta il n. I dell’O del 12 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5871).
 
 17
 
 916.310
-Art. 33
 
 Agricoltura
 
+misura in cui concernono l’applicazione della presente ordinanza, la gestione e la
+contabilità di dette organizzazioni sono sottoposte alla vigilanza dell’UFAG.
+Art. 33
+
 Diritto previgente: abrogazione
 
-L’ordinanza del 7 dicembre 199842 concernente l’allevamento di animali è abrogata.
+L’ordinanza del 7 dicembre 199843 concernente l’allevamento di animali è abrogata.
 Art. 34
 
 Disposizione transitoria relativa alle organizzazioni di allevamento
@@ -1343,7 +1349,7 @@ riconosciute
 
 Il riconoscimento delle organizzazione di allevamento secondo il diritto previgente
 resta valido fino al 31 dicembre 2009.
-Art. 3543
+Art. 3544
 Art. 36
 
 Entrata in vigore
@@ -1351,8 +1357,8 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° gennaio 2008.
 2 L’articolo 13 capoverso 1 entra in vigore il 1° gennaio 2009.
 
-42
 43
+44
 
 18
 
