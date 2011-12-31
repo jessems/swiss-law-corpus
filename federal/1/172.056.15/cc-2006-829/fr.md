@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/829"
 title: "Ordonnance du 22 novembre 2006 sur l'organisation des marchés publics de la Confédération (Org-OMP)"
 short: "Org-OMP"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20100801-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/829/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-829-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la Confédération
 172.056.15
 
 (Org-OMP)
-du 22 novembre 2006 (Etat le 1er août 2010)
+du 22 novembre 2006 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2 et 3, et 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du
@@ -66,12 +66,12 @@ RS 172.056.1
 3
 RS 172.010.1
 4
-Nouvelle teneur selon le ch. 3 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 3 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 5
 [RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047
 annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2007 2819 5957 annexe 4 ch. II 1.
-RO 2008 6279 art. 42]. Voir actuellement l'O du 5 déc. 2008 (RS 172.010.21).
+RO 2008 6279 art. 42]. Voir actuellement l’O du 5 déc. 2008 (RS 172.010.21).
 
 1
 
@@ -137,6 +137,12 @@ soumet une demande au secrétariat de la Commission des achats de la Confédéra
 
 DFF, qui se prononce.
 
+2
+
+Organisation des marchés publics de la Confédération
+
+172.056.15
+
 Section 2
 
 Tâches et compétences des services d’achat centraux
@@ -150,16 +156,10 @@ des acquisitions. A cette fin, ils accomplissent en particulier les tâches suiv
 dans leur domaine de compétence:
 a.
 
-2
-
 ils acquièrent si possible des biens courants, normalisés. A cette fin, ils peuvent établir, d’entente avec les services spécialisés (art. 19 à 21), des catalogues de produits qui lient les services demandeurs. Lors de l’acquisition de
-
-Organisation des marchés publics de la Confédération
-
-172.056.15
-
 technologies de l’information pour l’administration, ils tiennent compte des
 directives de l’organe de normalisation interne;
+
 b.
 
 ils prennent en compte les besoins des services demandeurs dans les catalogues de produits, proposent en règle générale un choix de produits différents
@@ -210,7 +210,12 @@ c.
 
 des achats de biens et de services à l’étranger pour les représentations suisses à l’étranger.
 
+3
+
+172.056.15
 Art. 8
+
+Règlements pour l'administration
 
 Moyens d’informatique et de télécommunication
 
@@ -225,18 +230,11 @@ télécommunication destinés aux systèmes de conduite et d’intervention de l
 pour l’informatique et la télécommunication qui relèvent de sa compétence dans la
 mesure où les conditions de l’art. 7, al. 1, sont remplies et que l’organe chargé de
 définir les normes de la Confédération accepte le procédé.
-
-3
-
-172.056.15
-
-Règlements pour l'administration
-
 4 Il peut confier aux services demandeurs les achats de services informatiques qui
 
 relèvent de sa compétence si les conditions de l’art. 7, al. 1, sont remplies et que le
 montant des achats ne dépasse pas la valeur seuil déterminante appliquée aux appels
-d’offres. Dans un tel cas, il assume, en collaboration avec l’Unité de stratégie informatique de la Confédération, le rôle de service de coordination, conformément aux
+d’offres. Dans un tel cas, il assume, en collaboration avec l’Unité de pilotage informatique de la Confédération6, le rôle de service de coordination, conformément aux
 art. 12 à 15.
 
 Section 3
@@ -268,6 +266,16 @@ d’achat central s’il s’agit d’une acquisition centralisée selon l’art
 
 s’entendre sur une acquisition concrète, le DFF tranche après avoir consulté la CA.
 
+6
+
+4
+
+Nouvelle expression selon le ch. 2 de l’annexe à l’O du 9 déc. 2011 sur l’informatique
+dans l’administration fédérale, en vigueur depuis le 1er janv. 2012 (RO 2011 6093). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+Organisation des marchés publics de la Confédération
+
 Chapitre 3
 
 Acquisition décentralisée de services
@@ -275,6 +283,8 @@ Acquisition décentralisée de services
 Art. 11
 
 Organisation et compétence
+
+172.056.15
 
 Les services demandeurs peuvent acquérir eux-mêmes des services qui ne figurent
 pas dans l’annexe, notamment les prestations de conseils et les études scientifiques.
@@ -289,9 +299,6 @@ façon dont les services d’achat sont perçus de l’extérieur.
 2 Les services de coordination élaborent des échelles de tarifs qui servent de règles
 
 générales:
-
-4
-
 a.
 
 pour la fixation des prix en cas d’acquisition adjugée de gré à gré;
@@ -299,10 +306,6 @@ pour la fixation des prix en cas d’acquisition adjugée de gré à gré;
 b.
 
 pour les négociations avec les soumissionnaires.
-
-Organisation des marchés publics de la Confédération
-
-172.056.15
 
 3 Les services de coordination établissent des contrats-types avec la collaboration du
 
@@ -347,6 +350,12 @@ Compétences, processus et système de contrôle interne
 pétences et les processus applicables aux acquisitions de services soient clairs.
 2 Ils appliquent un système de contrôle interne approprié à l’acquisition de services.
 
+5
+
+172.056.15
+
+Règlements pour l'administration
+
 Chapitre 4
 
 Commission des achats de la Confédération
@@ -372,12 +381,6 @@ c.
 
 elle encourage l’emploi des technologies modernes dans les marchés
 publics;
-
-5
-
-172.056.15
-
-Règlements pour l'administration
 
 d.
 
@@ -406,7 +409,7 @@ Organisation
 2 Ses
 
 membres se recrutent en particulier dans les services d’achat centraux, à
-l’Unité de stratégie informatique de la Confédération, à l’Office fédéral de l’environnement, au secrétariat de la Commission de la concurrence, au Secrétariat d’Etat
+l’Unité de pilotage informatique de la Confédération, à l’Office fédéral de l’environnement, au secrétariat de la Commission de la concurrence, au Secrétariat d’Etat
 à l’économie, à la Direction du développement et de la coopération et au Contrôle
 fédéral des finances.
 
@@ -426,8 +429,14 @@ Comités
 La CA peut mettre en place des comités et leur confier des tâches de son domaine de
 responsabilité, soit pour examen préalable, soit pour liquidation.
 
+6
+
+Organisation des marchés publics de la Confédération
+
 Chapitre 5
 Section 1
+
+172.056.15
 
 Services de soutien
 Centre de compétence des marchés publics
@@ -439,14 +448,8 @@ centraux et les services demandeurs dans l’acquisition de biens et de services
 exerce notamment les tâches suivantes:
 a.
 
-6
-
 il conseille les services d’achat centraux et les services demandeurs dans les
 questions juridiques ayant trait aux acquisitions et aux contrats;
-
-Organisation des marchés publics de la Confédération
-
-172.056.15
 
 b.
 
@@ -513,6 +516,11 @@ f.
 il encourage l’harmonisation de leurs instruments et de leurs normes avec
 ceux des autres services de la Confédération, des cantons, des communes et
 des particuliers.
+7
+
+172.056.15
+
+Règlements pour l'administration
 
 2 Il est rattaché à l’Office fédéral de l’environnement.
 
@@ -528,12 +536,6 @@ a.
 
 il répond aux questions des services en matière de technologies de
 l’information dans le cadre des procédures liées aux marchés publics;
-
-7
-
-172.056.15
-
-Règlements pour l'administration
 
 b.
 
@@ -551,7 +553,7 @@ il élabore, avec la collaboration des services d’achat centraux, la stratégi
 matière d’application des technologies de l’information dans les marchés
 publics et la soumet aux comités compétents pour décision.
 
-2 Ce service est rattaché à l’Unité de stratégie informatique de la Confédération.
+2 Ce service est rattaché à l’Unité de pilotage informatique de la Confédération.
 
 Chapitre 6
 
@@ -583,31 +585,27 @@ Obligation d’annonce en cas d’entrave à la libre concurrence
 Si les services d’achat, les services demandeurs ou les services de coordination
 considèrent que la libre concurrence est entravée dans leur secteur d’activité, ils le
 signalent à la Commission de la concurrence.
+
+8
+
+Organisation des marchés publics de la Confédération
+
 Art. 25
+
+172.056.15
 
 Emploi des moyens
 
 Les engagements financiers ne peuvent être conclus que si les crédits requis sont
 accordés.
-Art. 266
+Art. 267
 
 Conservation des documents
 
 En l’absence de dispositions plus rigoureuses, les services d’achat et les services
 demandeurs conservent tous les documents liés à une procédure d’adjudication
 pendant au moins trois ans à compter de la clôture définitive de cette dernière.
-6
-
-8
-
-Nouvelle teneur selon le ch. III 2 de l'O du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6149).
-
-Organisation des marchés publics de la Confédération
-
 Art. 27
-
-172.056.15
 
 Instructions du DFF pour les acquisitions en cas d’absence
 de concurrence
@@ -640,32 +638,24 @@ Abrogation et modification du droit en vigueur
 
 1 Sont abrogés:
 
-a.
-
-l’ordonnance du Département fédéral des finances du 1er octobre 1999 sur la
-coordination des marchés de services à l’aide d’échelles de tarifs7;
-
-b.
-
-la liste des centres d’achat de l’administration fédérale du 1er janvier 1990,
-publiée par le DFF8.
-
-2 Les règlements ci-après sont modifiés comme suit:
-
-...9
-Art. 31
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er janvier 2007.
-
 7
 8
 9
 
+a.
+
+l’ordonnance du Département fédéral des finances du 1er octobre 1999 sur la
+coordination des marchés de services à l’aide d’échelles de tarifs8;
+
+b.
+
+la liste des centres d’achat de l’administration fédérale du 1er janvier 1990,
+publiée par le DFF9.
+
+Nouvelle teneur selon le ch. III 2 de l’O du 18 nov. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6149).
 Non publiée au RO.
 Non publiée au RO.
-Les modifications peuvent être consultées au RO 2006 5613.
 
 9
 
@@ -673,7 +663,26 @@ Les modifications peuvent être consultées au RO 2006 5613.
 
 Règlements pour l'administration
 
-Annexe10
+2 Les règlements ci-après sont modifiés comme suit:
+
+...10
+Art. 31
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2007.
+
+10
+
+10
+
+Les mod. peuvent être consultées au RO 2006 5613.
+
+172.056.15
+
+Organisation des marchés publics de la Confédération
+
+Annexe11
 (art. 3, 4, al. 1, et 5, al. 1)
 
 Biens et services acquis par les services d’achat centraux
@@ -749,27 +758,27 @@ Informatique et moyens de télécommunication
 
 x
 
+Centrale
+des voyages
+de la Confédération
+
 x
 Informatique et moyens de télécommunication
 pour les systèmes de conduite et d’intervention de
 l’armée
 Services informatiques
 
-10
-
-10
-
-RO 2007 2547
+11
 
 x
 
-Centrale
-des voyages
-de la Confédération
+RO 2007 2547
+
+11
 
 172.056.15
 
-Organisation des marchés publics de la Confédération
+Règlements pour l'administration
 
 Groupe
 armasuisse
@@ -783,6 +792,8 @@ d’hôtellerie et réservations d’hôtel, notamment par
 des tiers; acquisition de prestations, telles que la
 réservation et la location de voitures et de services
 de limousine
+
+12
 
 Office fédéral
 des constructions et de la
@@ -800,11 +811,3 @@ domaine domaine
 de compé- de compétence
 tence
 x
-
-11
-
-172.056.15
-
-12
-
-Règlements pour l'administration
