@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/468"
 title: "Verordnung vom 31. Oktober 2001 über die Überwachung des Post- und Fernmeldeverkehrs (VÜPF)"
 short: "VÜPF"
 lang: "de"
-version: "2007-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20070901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20070901-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/468/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-468-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Post- und Fernmeldeverkehrs
 780.11
 
 (VÜPF)
-vom 31. Oktober 2001 (Stand am 1. September 2007)
+vom 31. Oktober 2001 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 17 des Bundesgesetzes vom 6. Oktober 20001 betreffend die
@@ -50,115 +50,32 @@ d.
 
 die Anbieterinnen von Postdiensten;
 
-e.
-
-die Anbieterinnen von Fernmeldediensten, einschliesslich die InternetAnbieterinnen;
-
+e.2 die Anbieterinnen von Fernmeldediensten, einschliesslich die Internetzugangsanbieterinnen;
 f.
+Art. 23
 
 die Betreiberinnen von internen Fernmeldenetzen oder Hauszentralen.
+Begriffe und Abkürzungen
 
-Art. 2
-
-Definitionen
-
-Die folgenden Ausdrücke bedeuten in dieser Verordnung:
-a.
-
-Internet-Anbieterin: Fernmeldedienstanbieterin oder der Teil einer Fernmeldedienstanbieterin, die der Öffentlichkeit fernmeldetechnische Übertragungen von Informationen auf der Basis der IP-Technologien (Netzprotokoll im
-Internet [Internet Protocol]) unter Verwendung öffentlicher IP-Adressen
-anbietet;
+Die in dieser Verordnung verwendeten Begriffe und Abkürzungen sind im Anhang
+definiert.
 
 AS 2001 3111
 1
 SR 780.1
+2
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+3
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
 
 1
 
 780.11
+Art. 3
 
 Überwachung
-
-b.
-
-Betreiberinnen von internen Fernmeldenetzen oder Hauszentralen: die Personen, die über die Beschaffung, die Erstellung und den Betrieb dieser Einrichtungen entscheiden;
-
-c.
-
-Echtzeit-Überwachung: Das Abfangen in Echtzeit und die simultane, leicht
-verzögerte oder periodische Übertragung der Post- oder Fernmeldeverkehrsdaten, inklusive der Nutzinformationen, durch die Anbieterinnen von Postoder Fernmeldediensten gemäss den Angaben der Überwachungsanordnung;
-
-d.
-
-rückwirkende Überwachung: die Herausgabe der Verkehrs- und Rechnungsdaten der zurückliegenden sechs Monate durch die Anbieterinnen von Postoder Fernmeldediensten;
-
-e.
-
-Direktschaltung: direkte Übertragung des Fernmeldeverkehrs der überwachten Person vom Dienst an die anordnende Behörde, welche diese Daten
-selbst aufzeichnet;
-
-f.
-
-Nutzinformationen: der Anteil des zu überwachenden Fernmeldeverkehrs,
-welcher die zwischen Benutzenden bzw. zwischen deren Endeinrichtungen
-ausgetauschten Informationen (z.B. Laute, Telefax, E-mails) enthält;
-
-g.
-
-Verkehrs- und Rechnungsdaten: die Informationen, die von der Anbieterin
-über den Post- oder Fernmeldeverkehr von Teilnehmerinnen und Teilnehmern aufgezeichnet werden, um die Tatsache der Postsendung oder der
-Kommunikation und die Rechnungsstellung zu belegen;
-
-h.
-
-Adressierungselemente: Kommunikationsparameter sowie Nummerierungselemente, wie Kennzahlen, Rufnummern und Kurznummern (Art. 3 Bst. f
-des Fernmeldegesetzes vom 30. April 19972 – FMG);
-
-i.
-
-Kommunikationsparameter: die Elemente zur Identifikation von Personen,
-Computerprozessen, Maschinen, Geräten oder Fernmeldeanlagen, die an
-einem fernmeldetechnischen Kommunikationsvorgang beteiligt sind (Art. 3
-Bst. g FMG);
-
-j.
-
-Umschlaginformationen: Adressierungselemente, die den Datagrammen
-eines E-mail angehängt werden;
-
-k.
-
-Kopf-Informationen: Informationen, die dem Inhalt einer Meldung vorangestellt sind;
-
-l.
-
-SMTP Protokoll: das Protokoll für die elektronische Post zur Übermittlung
-von Meldungen auf Internet (Simple Mail Transfer Protocol);
-
-m. SIM-Nummer: die Nummer des Moduls mit den Identitätsdaten der Teilnehmerin oder des Teilnehmers der Mobiltelefonie (Subscriber Identity
-Module);
-n.
-
-2
-
-2
-
-IMSI-Nummer: die internationale Nummer zur Identifikation der Teilnehmerin oder des Teilnehmers der Mobiltelefonie (International Mobile Subscribers Identity);
-
-SR 784.10
-
-Post- und Fernmeldeverkehr - V
-
-o.
-
-780.11
-
-IMEI-Nummer: Internationale Nummer zur Identifizierung eines Gerätes der
-Mobiltelefonie (International Mobile Equipment Identity);
-
-p.3 Prepaid-SIM-Karte: SIM-Karte, bei welcher die Kundenbeziehung für
-Mobiltelefone nicht über ein Abonnementsverhältnis aufgenommen wird.
-Art. 3
 
 Dienst
 
@@ -216,19 +133,17 @@ Art. 6
 Mitteilung des Entscheids der Genehmigungsbehörde
 
 Die Genehmigungsbehörde teilt dem Dienst ihren Entscheid mit den allfälligen
-zusätzlichen Vorkehren zum Schutz der Persönlichkeit umgehend, schriftlich mit.
-3
+zusätzlichen Vorkehren zum Schutz der Persönlichkeit umgehend schriftlich mit.
+
 4
 
-Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
-(AS 2004 3383).
+2
+
 Fassung gemäss Ziff. I der V vom 22. Aug. 2007 (AS 2007 4029).
 
-3
+Post- und Fernmeldeverkehr. V
 
 780.11
-
-Überwachung
 
 2. Abschnitt:
 Bearbeitung von Personendaten im Rahmen der Überwachung
@@ -256,7 +171,7 @@ Verarbeitungszentrum
 
 1 Der Dienst errichtet und betreibt ein Verarbeitungszentrum für die Daten aus der
 
-Überwachung des Fernmeldeverkehrs, inklusive die Überwachung der InternetZugänge.
+Überwachung des Fernmeldeverkehrs.5
 2 Das Verarbeitungszentrum muss rund um die Uhr einsatzfähig sein, um:
 
 a.
@@ -274,32 +189,38 @@ die Daten für die betroffene Strafverfolgungsbehörde bereitzustellen.
 Empfängerin der Überwachungsdaten vorgesehen ist.
 4 Der Dienst kann dieser Behörde die Daten auch in einer anderen Form übermitteln.
 
-Art. 9
+Art. 96
 
-Datensicherheit
+Datenschutz und Datensicherheit
 
 1 Für die Gewährleistung der Datensicherheit gelten die Verordnung vom 14. Juni
 
-19935 zum Bundesgesetz über den Datenschutz und die Artikel 14 und 15 der Verordnung vom 23. Februar 20006 über die Informatik und Telekommunikation in der
-Bundesverwaltung.
+19937 zum Bundesgesetz über den Datenschutz und die Bestimmungen zur IKTSicherheit in der Bundesinformatikverordnung vom 26. September 20038.
 2 Die Anbieterinnen von Post- oder Fernmeldediensten folgen den Anweisungen des
 
 Dienstes für die Datensicherheit bezüglich der Übertragung der Überwachungsdaten.
+Sie sind für die Datensicherheit bis zum Übergabepunkt der Daten an den Dienst
+verantwortlich.
 
 5
 6
+7
+8
 
-4
-
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
 SR 235.11
-[AS 2000 1227. AS 2003 3687 Anhang Ziff. I 1]. Siehe heute: die V vom 26. Sept. 2003
-(SR 172.010.58).
+SR 172.010.58
 
-Post- und Fernmeldeverkehr - V
-
-Art. 10
+3
 
 780.11
+
+Überwachung
+
+Art. 10
 
 Vernichtung der Daten
 
@@ -310,7 +231,7 @@ Einstellung der Überwachung.
 2 Er vernichtet die Daten aus der Geschäftskontrolle ein Jahr nach Einstellung der
 
 Überwachung.
-3 Der Artikel 962 des Obligationenrechts7 und die Gesetzgebung über die Archivie-
+3 Der Artikel 962 des Obligationenrechts9 und die Gesetzgebung über die Archivie-
 
 rung bleiben vorbehalten.
 
@@ -332,11 +253,9 @@ c.
 
 soweit diese Daten bekannt sind: die Namen, Adressen und Berufe der tatverdächtigen Personen und der allenfalls zu überwachenden weiteren Personen;
 
-d.
-
-im Fall von Personen, die einem Berufsgeheimnis nach Artikel 4 Absatz 3
-BÜPF unterstehen: einen Vermerk über diese Besonderheit;
-
+d.10 im Fall von Personen, die einem Berufsgeheimnis nach Artikel 271 Absatz 1
+der Strafprozessordnung11 (StPO) unterstehen: einen Vermerk über diese
+Besonderheit;
 e.
 
 die Straftat, die mit der Überwachung aufgeklärt werden soll;
@@ -365,7 +284,11 @@ Art. 12
 
 Folgende Überwachungstypen können angeordnet werden:
 
-7
+9
+10
+11
+
+4
 
 a.
 
@@ -374,20 +297,23 @@ das Abfangen der Postsendungen (Echtzeit-Überwachung);
 b.
 
 die Lieferung folgender Daten über den Postverkehr (Echtzeit-Überwachung), soweit diese Daten verfügbar sind:
-1. die Identität der Empfängerinnen und Empfänger der Postsendungen,
-2. die Identität der Absenderinnen und Absender der Postsendungen,
 
 SR 220
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+SR 312.0
 
-5
+Post- und Fernmeldeverkehr. V
 
-780.11
-
-Überwachung
-
+1.
+2.
 3.
 4.
 
+780.11
+
+die Identität der Empfängerinnen und Empfänger der Postsendungen,
+die Identität der Absenderinnen und Absender der Postsendungen,
 die Art der Postsendungen,
 den Zustellungsstand der Postsendungen;
 
@@ -438,14 +364,13 @@ nach Artikel 12 auszuführen, die durch sie angebotene Dienste betreffen.
 nungen auch ausserhalb der Dienstzeit entgegenzunehmen und sie so rasch wie
 möglich auszuführen. Sie meldet dem Dienst den Namen der Kontaktpersonen.
 
-6
-
-Post- und Fernmeldeverkehr - V
+5
 
 780.11
 
-4. Abschnitt:
-Überwachung des Fernmeldeverkehrs mit Ausnahme von Internet
+Überwachung
+
+4. Abschnitt: Überwachung der Telefondienste12
 Art. 15
 
 Überwachungsanordnung
@@ -465,11 +390,9 @@ c.
 
 soweit diese Daten bekannt sind: die Namen, Adressen und Berufe der tatverdächtigen Personen und der allenfalls zu überwachenden weiteren Personen;
 
-d.
-
-im Fall von Personen, die einem Berufsgeheimnis nach Artikel 4 Absatz 3
-BÜPF unterstehen: einen Vermerk über diese Besonderheit;
-
+d.13 im Fall von Personen, die einem Berufsgeheimnis nach Artikel 271 Absatz 1
+der Strafprozessordnung14 (StPO) unterstehen: einen Vermerk über diese
+Besonderheit;
 e.
 
 die Straftat, die mit der Überwachung aufgeklärt werden soll;
@@ -490,9 +413,9 @@ i.
 
 wenn nötig, die Anträge:
 1. auf die Bewilligung einer Direktschaltung,
-2. auf die allgemeine Genehmigung für die Überwachung von mehreren
-Anschlüssen ohne Genehmigung im Einzelfall (Art. 4 Abs. 4 BÜPF),
-und
+2.15 auf die allgemeine Genehmigung für die Überwachung von mehreren
+Anschlüssen ohne Genehmigung im Einzelfall (Art. 272 Abs. 2 und 3
+StPO), und
 3. auf die zusätzlichen Vorkehren zum Schutz der Persönlichkeit;
 
 j.
@@ -509,20 +432,81 @@ BÜPF.
 die Durchführung gewisser Überwachungstypen es erfordert, kann das
 Departement vorsehen, dass die dem Dienst eingereichte Überwachungsanordnung
 weitere technische Angaben enthalten soll.
-Art. 16
 
-Überwachungstypen
+12
+13
+14
+15
+
+6
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+SR 312.0
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+Post- und Fernmeldeverkehr. V
+
+Art. 1616
+
+780.11
+
+Überwachungstypen (Echtzeit und rückwirkend)
 
 Folgende Überwachungstypen können angeordnet werden:
+
+16
+
 a.
 
 die Übertragung des Fernmeldeverkehrs (Echtzeit-Überwachung der Nutzinformationen);
 
 b.
 
-die Bestimmung und die periodische Übertragung des Standortes und der
-Hauptstrahlungsrichtung der Antenne der Mobiltelefonie, mit der die eingeschaltete Fernmeldeanlage der überwachten Person momentan verbunden ist
-(Echtzeit-Überwachung);
+bei Mobiltelefonie: die Bestimmung und die simultane oder periodische
+Übertragung des Zell-Identifikators (Cell ID), des Standortes und der Hauptstrahlungsrichtung der Antenne, mit der das Endgerät der überwachten Person momentan verbunden ist (Echtzeit-Überwachung);
+
+c.
+
+die Bereitstellung und die simultane oder periodische Übertragung folgender
+Angaben, selbst wenn es nicht zum Aufbau einer Kommunikation kommt,
+(Echtzeit-Überwachung):
+1. die verfügbaren Adressierungselemente (Rufnummern der abgehenden
+und ankommenden Kommunikationsvorgänge),
+2. die tatsächliche bekannte Zielrufnummer und die zwischengeschalteten
+verfügbaren Rufnummern, falls der Anruf um- oder weitergeleitet wurde,
+3. die erzeugten Signale, einschliesslich der Zeichengabe für den Bereitschaftszustand, die Parameter der Fernmeldeanlagen (z.B. IMSI-Nummer, IMEI-Nummer) und die erzeugten Signale für die Aktivierung der
+Konferenzschaltung oder der Anrufumleitung,
+4. bei Mobiltelefonie: den Zell-Identifikator (Cell ID), den Standort und
+die Hauptstrahlungsrichtung der Antenne, mit der das Endgerät der
+überwachten Person zum Zeitpunkt der Kommunikation verbunden ist,
+5. das Datum und die Uhrzeit;
+
+d.
+
+die Lieferung folgender Daten, sofern es zum Aufbau einer Kommunikation
+gekommen ist (rückwirkende Überwachung):
+1. die verfügbaren Adressierungselemente (Rufnummern der abgehenden
+und eingehenden Kommunikationsvorgänge, sofern diese der Fernmeldedienstanbieterin bekannt sind),
+2. die Kommunikationsparameter des Endgerätes der Mobiltelefonie und
+die Parameter zur Teilnehmeridentifikation (wie die IMSI-Nummer und
+die IMEI-Nummer),
+3. bei Mobiltelefonie: den Zell-Identifikator (Cell ID), den Standort und
+die Hauptstrahlungsrichtung der Antenne, mit der das Endgerät der
+überwachten Person zum Zeitpunkt der Kommunikation verbunden ist,
+4. das Datum, die Zeit und die Dauer der Verbindung;
+
+e.
+
+der Antennensuchlauf: rückwirkende Eruierung aller an einem bestimmten
+Standort angefallenen mobilen Kommunikationsvorgänge während eines
+bestimmten Zeitraumes, sofern es zum Aufbau einer Kommunikation
+gekommen ist.
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
 
 7
 
@@ -530,82 +514,106 @@ Hauptstrahlungsrichtung der Antenne der Mobiltelefonie, mit der die eingeschalte
 
 Überwachung
 
-c.
+Art. 16a17
 
-die Bereitstellung und die simultane oder periodische Übertragung folgender
-Auskünfte, selbst wenn es nicht zum Aufbau einer Kommunikation kommt,
-(Echtzeit-Überwachung):
-1. die verfügbaren Adressierungselemente (Rufnummern der abgehenden
-und ankommenden Kommunikationen),
-2. die tatsächliche bekannte Zielrufnummer und die zwischengeschalteten
-verfügbaren Rufnummern, falls der Anruf um- oder weitergeleitet wurde,
-3. die erzeugten Signale, einschliesslich die Zeichengabe für den Bereitschaftszustand, die Parameter der Fernmeldeeinrichtungen (z. B. SIMNummer, IMSI-Nummer, IMEI-Nummer) und die erzeugten Signale
-für die Aktivierung von Konferenzschaltung oder Anrufumleitung,
-4. den Standort und die Hauptstrahlungsrichtung der Antenne der Mobiltelefonie, mit der die Fernmeldeanlage der überwachten Person zum
-Zeitpunkt der Kommunikation verbunden ist,
-5. das Datum, die Zeit und die Dauer der Verbindung;
+Suche und Rettung vermisster Personen
 
-d.
+Für die Suche und Rettung vermisster Personen gemäss Artikel 3 BÜPF können nur
+die folgenden Überwachungstypen angeordnet werden:
+a.
 
-die Lieferung folgender Daten, wenn es zum Aufbau einer Kommunikation
-gekommen ist (rückwirkende Überwachung):
-1. die verfügbaren Adressierungselemente (Rufnummern der abgehenden
-und ankommenden Kommunikationen, sofern diese der Anbieterin von
-Fernmeldediensten bekannt sind),
-2. die Parameter der Fernmeldeeinrichtungen der Mobiltelefonie (wie die
-SIM-Nummer, die IMSI-Nummer und die IMEI-Nummer),
-3. den Standort und die Hauptstrahlungsrichtung der Antenne der Mobiltelefonie mit der die Fernmeldeanlage der überwachten Person zum
-Zeitpunkt der Kommunikation verbunden ist,
-4. das Datum, die Zeit und die Dauer der Verbindung.
+die Überwachungstypen nach Artikel 16 Buchstaben b, c und d;
 
+b.
+
+soweit möglich die Bestimmung der letzten aktiven Position des mobilen
+Endgerätes der vermissten Person und die Lieferung aller zur Standortbestimmung notwendigen Angaben, wie:
+1. Zell-Identifikator (Cell ID),
+2. Standort,
+3. Hauptstrahlungsrichtung und Frequenzband der Antenne der Mobiltelefonie.
+
+Art. 16b18
+
+Überwachungsmassnahmen mit Auslandsbezug
+
+1 Ziel der Überwachungsmassnahmen nach Artikel 16 Buchstabe a, Buchstabe c
+
+Ziffern 1, 2, 3 und 5 und Buchstabe d Ziffern 1, 2 und 4 kann jedes Adressierungselement sein, unabhängig vom Standort des Endgeräts, von der Landeskennzahl der
+Rufnummer und von der Netzzugehörigkeit.
+2 Ziel der Überwachungsmassnahmen nach Artikel 16 Buchstabe a, Buchstabe b,
+
+Buchstabe c Ziffer 4 und Buchstabe d Ziffer 3 und nach Artikel 16a kann auch ein
+ausländisches Adressierungselement sein, welches sich im Netzwerk einer schweizerischen Fernmeldedienstanbieterin befindet.
 Art. 17
 
 Durchführung der Überwachung
 
-1 Der Dienst bestimmt im Einzellfall, wenn nötig nach Absprache mit der anordnen-
+1 Der Dienst bestimmt im Einzelfall, wenn nötig nach Absprache mit der anordnen-
 
 den Behörde, die technischen und organisatorischen Massnahmen für die Durchführung der Überwachung.
 2 Wenn der Dienst feststellt, dass die angeordnete Überwachung den Anschluss von
 
-Berufsgeheimnisträgerinnen und -trägern betrifft, ohne dass spezielle Vorkehren
-nach Artikel 4 Absatz 5 und 6 BÜPF angeordnet worden sind, zeichnet der Dienst
-den Fernmeldeverkehr auf und benachrichtigt die Genehmigungsbehörde.
+Trägerinnen und Trägern von Berufsgeheimnissen betrifft, ohne dass Vorkehren
+nach Artikel 271 Absatz 1 der Strafprozessordnung19 (StPO) angeordnet worden
+sind, so zeichnet der Dienst den Fernmeldeverkehr auf und benachrichtigt die
+Genehmigungsbehörde.20
 3 Jede Anbieterin von Fernmeldediensten meldet dem Dienst die Ausführung der
 
 angeordneten Massnahmen.
-4 Sie stellt dem Dienst jene Schnittstellen zur Verfügung, von denen aus der Fern-
+4 Sie leitet dem Dienst auf Verlangen die Daten zu. Der Dienst regelt in seinen
 
-meldeverkehr der überwachten Person in Echtzeit und permanent zum Verarbeitungszentrum übertragen werden kann. Das Departement bestimmt die Spezifikation
-dieser Schnittstellen nach Anhören der Anbieterinnen unter Berücksichtigung der
-Standards des Europäischen Institutes für Telekommunikationsnormen (ETSI).
+Richtlinien nach Anhörung der Anbieterinnen die Spezifikationen dieser Zuleitung
+17
+18
+19
+20
+
 8
 
-Post- und Fernmeldeverkehr - V
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+SR 312.0
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+Post- und Fernmeldeverkehr. V
 
 780.11
 
-5 Ist infolge technischer oder anderer Pannen eine Anbieterin von Fernmeldediensten
+unter Berücksichtigung der Standards des Europäischen Institutes für Telekommunikationsnormen (ETSI).21
+5 Bei Überwachungsmassnahmen, die nicht explizit in dieser Verordnung aufgeführt
+
+sind, stellt sie dem Dienst jene bereits vorhandenen Schnittstellen zur Verfügung,
+von denen aus der Fernmeldeverkehr der überwachten Person in Echtzeit und permanent zum Verarbeitungszentrum übertragen werden kann. Der Dienst regelt die
+Überwachungsmodalitäten im Einzelfall.22
+6 Ist infolge technischer oder anderer Pannen eine Anbieterin von Fernmeldediensten
 
 vorübergehend nicht in der Lage, ihre Pflichten bei aktiven Überwachungen oder
-zum Vollzug neuer Überwachungsanordnungen wahrzunehmen, muss sie dies dem
-Dienst unverzüglich mitteilen. Die Verkehrsdaten, welche nicht dem Dienst übertragen werden konnten, sind nachzuliefern.
-6 Die Überwachung ist so durchzuführen, dass weder die überwachte Person noch
+zum Vollzug neuer Überwachungsanordnungen wahrzunehmen, so muss sie dies
+dem Dienst unverzüglich mitteilen. Die Verkehrsdaten, die nicht dem Dienst übertragen werden konnten, sind nachzuliefern.23
+7 Die Überwachung ist so durchzuführen, dass weder die überwachte Person noch
 
-andere Teilnehmerinnen und Teilnehmer davon Kenntnis erhalten. Sie ist so zu planen, dass eine unbefugte oder unsachgemässe Verwendung der erfassten Informationen verhindert wird.
+andere Teilnehmerinnen und Teilnehmer davon Kenntnis erhalten. Sie ist so zu
+planen, dass eine unbefugte oder unsachgemässe Verwendung der erfassten Informationen verhindert wird.24
 Art. 18
 
 Pflichten der Anbieterinnen von Fernmeldediensten
 
-1 Jede Anbieterin von Fernmeldediensten muss in der Lage sein, die Überwachungs-
+1 Jede
 
-typen nach Artikel 16 auszuführen, die durch sie angebotene Dienste betreffen.
+Anbieterin von Fernmeldediensten muss in der Lage sein, die Überwachungstypen nach diesem Abschnitt, die durch sie angebotene Dienste betreffen,
+auszuführen oder durch Dritte ausführen zu lassen.25
+
 2 Die Überwachung des Fernmeldeverkehrs ist von der Aufnahme des Kunden-
 
 betriebes eines Fernmeldedienstes an sicherzustellen.
 3 Jede Anbieterin von Fernmeldediensten muss sicherstellen, dass sie die Über-
 
-wachungsanordnungen ausserhalb der Dienstzeit entgegennehmen kann und sie so
-rasch wie möglich ausführen kann. Sie meldet dem Dienst die Namen der Kontaktpersonen.
+wachungsanordnungen auch ausserhalb der Dienstzeit entgegennehmen und so rasch
+wie möglich ausführen kann. Sie meldet dem Dienst schriftlich die Kontaktangaben
+der verantwortlichen Personen.26
 4 Sie muss eine durch den Dienst im Verhältnis der Zahl ihrer Teilnehmerinnen und
 
 Teilnehmer festgelegte Anzahl Anschlüsse gleichzeitig überwachen können.
@@ -613,8 +621,32 @@ Teilnehmer festgelegte Anzahl Anschlüsse gleichzeitig überwachen können.
 
 bestimmten Zeitraumes die Überwachung des gesamten über ihre eigene Infrastruktur geführten Fernmeldeverkehrs ermöglicht wird:
 a.
+21
+22
+23
+24
+25
+26
 
 wenn er über den überwachten Anschluss abgewickelt wird;
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+9
+
+780.11
+
+Überwachung
 
 b.
 
@@ -629,17 +661,16 @@ wenn er aus solchen abgerufen wird.
 
 verpflichten, um die Überwachung des Fernmeldeverkehrs zu vollziehen, der zwischen verschiedenen Netzen übermittelt wird oder von verschiedenen Anbieterinnen
 verarbeitet wird.
-7 Die Anbieterinnen von Fernmeldediensten haben Mitarbeitenden des Dienstes zur
+7 Zur
 
-Prüfung der Ausführung der verschiedenen Überwachungstypen die vorübergehende
-Benutzung ihrer Fernmeldedienste unentgeltlich zu gewähren. Wenn nötig, unterstützen sie den Dienst, um sicherzustellen, dass die übergebenen Informationen mit
-dem Fernmeldeverkehr aus den Anschlüssen der überwachten Personen im Zusammenhang stehen.
+Überprüfung der Überwachungsbereitschaft haben die Anbieterinnen von
+Fernmeldediensten dem Dienst die Benutzung ihrer Fernmeldedienste unentgeltlich
+zu gewähren.27
 
-9
+8 Wenn nötig unterstützen die Anbieterinnen von Fernmeldediensten den Dienst, um
 
-780.11
-
-Überwachung
+sicherzustellen, dass die übermittelten Überwachungsdaten tatsächlich mit dem
+Fernmeldeverkehr der überwachten Personen übereinstimmen.28
 
 5. Abschnitt:
 Auskünfte über Fernmeldeanschlüsse mit Ausnahme von Internet
@@ -675,17 +706,27 @@ durch die Weiterleitung des Auskunftsgesuches an die Anbieterin von Fernmeldedie
 
 der Frist beantworten, die das Departement für die betreffende Dringlichkeitsstufe
 festlegt.
-4 Die
+4 Die Anbieterinnen von Fernmeldediensten müssen die Informationen nach Ab-
 
-Anbieterinnen von Fernmeldediensten müssen die Informationen nach
-Absatz 1 laufend nachführen. Nach Ausschalten eines Anschlusses müssen die
-diesbezüglichen Daten noch während sechs Monaten zur Auskunftserteilung zur
-Verfügung stehen.
+satz 1 laufend nachführen. Nach Ausschalten eines Anschlusses müssen die diesbe27
+28
 
+10
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+Post- und Fernmeldeverkehr. V
+
+780.11
+
+züglichen Daten noch während sechs Monaten zur Auskunftserteilung zur Verfügung stehen.
 5 Die Anbieterinnen von Fernmeldediensten übernehmen die Kosten der Infrastruk-
 
 tur, die sie für die Behandlung der Auskunftsgesuche brauchen; der Dienst übernimmt die Installations- und Betriebskosten für das Vermittlungssystem.
-Art. 19a8
+Art. 19a29
 
 Erfassung von Personendaten beim Verkauf
 von Prepaid-SIM-Karten
@@ -693,19 +734,7 @@ von Prepaid-SIM-Karten
 Die Anbieterinnen von Fernmeldediensten müssen sicherstellen, dass beim Verkauf
 von Prepaid-SIM-Karten die Personalien der Kundinnen und Kunden (Name, Vorname, Adresse, Geburtsdatum) anhand eines gültigen Reisepasses, einer Identitätskarte oder eines anderen für den Grenzübertritt in die Schweiz zulässigen Reisedokumentes erfasst werden. Ausserdem sind die Art des Ausweises und die
 Ausweisnummer zu erfassen.
-
-8
-
-10
-
-Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
-(AS 2004 3383).
-
-Post- und Fernmeldeverkehr - V
-
 Art. 20
-
-780.11
 
 Benützung des Vermittlungssystems
 
@@ -748,11 +777,23 @@ Auskunftserteilung durch den Dienst
 kunft über die Fernmeldeanschlüsse verlangen. Sie reichen ihre Auskunftsbegehren
 per Post, per Telefax oder mit einem anderen durch das Departement zugelassenen
 sicheren Übertragungsmittel ein.
+
+29
+
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3383).
+
+11
+
+780.11
+
+Überwachung
+
 2 Der Dienst bewahrt die Auskunftsgesuche und die erteilten Antworten während
 
 eines Jahres auf. Er vernichtet diese Daten nach Ablauf der Aufbewahrungsfrist.
 
-6. Abschnitt: Überwachung der Internet-Zugänge
+6. Abschnitt: Überwachung des Internets30
 Art. 23
 
 Überwachungsanordnung
@@ -770,32 +811,33 @@ c.
 
 soweit diese Daten bekannt sind: die Namen, Adressen und Berufe der tatverdächtigen Personen und der allenfalls zu überwachenden weiteren Personen;
 
-d.
-
-im Fall von Personen, die einem Berufsgeheimnis nach Artikel 4 Absatz 3
-BÜPF unterstehen: einen Vermerk über diese Besonderheit;
-
+d.31 im Fall von Personen, die einem Berufsgeheimnis nach Artikel 271 Absatz 1
+der Strafprozessordnung32 (StPO) unterstehen: einen Vermerk über diese
+Besonderheit;
 e
 
 die Straftat, die mit der Überwachung aufgeklärt werden soll;
-11
 
-780.11
+f.33
 
-Überwachung
+den Namen der Internetzugangsanbieterin, wenn sie bekannt ist;
 
-f.
-
-den Namen der Internet-Anbieterin, wenn sie bekannt ist;
-
-g.
-
-die angeordneten Überwachungstypen, inklusiv:
-1. die bekannten Adressierungselemente (E-mail-, Mailbox-, Rechnerund/oder IP-Adresse),
-2. die verwendeten bekannten Anmeldungsdaten (Login),
-3. die Bewilligung einer Direktschaltung,
-4. die Anträge von zusätzlichen Vorkehren zum Schutz nicht beteiligter
+g.34 die angeordneten Überwachungstypen, einschliesslich:
+1. der bekannten Adressierungselemente (z.B. E-Mail-, elektronische
+Postfach-, Rechner- und IP-Adresse, Benutzername, MAC-Adresse,
+E.164-Nummer, IMSI-Nummer, IMEI-Nummer ),
+2. der bekannten Anmeldungsdaten (Log-in),
+3. der Bewilligung einer Direktschaltung,
+4. der Anträge auf zusätzliche Vorkehren zum Schutz nicht beteiligter
 Benützerinnen und Benützer;
+
+30
+31
+32
+33
+34
+
+12
 
 h.
 
@@ -806,99 +848,181 @@ i.
 die vom Dienst gewünschten Zusatzaufgaben gemäss Artikel 13 Absatz 2
 BÜPF.
 
-Art. 24
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+SR 312.0
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
 
-Überwachungstypen
+Post- und Fernmeldeverkehr. V
 
-Folgende Überwachungstypen können angeordnet werden:
-
-12
-
-a.
-
-die Übertragung folgender Nutzinformationen über die auf eine von der
-Internet-Anbieterin für Kunden betriebene Mailbox eingehenden E-Mails
-(Echtzeit-Überwachung):
-1. das Datum und die Zeit des Empfangs in der Mailbox,
-2. den Inhalt,
-3. die Kopf-Informationen,
-4. die Anhänge;
-
-b.
-
-die Bereitstellung und die simultane oder periodische Übertragung von Listen mit den folgenden Kommunikationsparametern aus der Echtzeit-Überwachung der E-Mails, die auf eine von der Internet-Anbieterin für Kunden
-betriebene Mailbox eingegangen sind:
-1. das Datum und die Zeit des Empfanges auf der Mailbox,
-2. die Umschlaginformationen gemäss SMTP-Protokoll,
-3. die IP-Adresse der sendenden E-Mail-Einrichtung;
-
-c.
-
-die Bereitstellung und die simultane oder periodische Übertragung von Listen mit den folgenden Kommunikationsparametern aus der Echtzeit-Überwachung der abrufenden Zugriffe auf eine von der Internet-Anbieterin für
-Kunden betriebene Mailbox an den Dienst:
-1. das Datum und die Zeit des Abrufes auf der Mailbox,
-2. die IP-Adresse der Quelle,
-3. das verwendete Protokoll des Abrufes;
-
-d.
-
-die Übertragung folgender Nutzinformationen über die von einer von der
-Internet-Anbieterin für Kunden betriebene Mailbox ausgehenden E-Mails
-(Echtzeit-Überwachung):
-1. das Datum und die Zeit des Versands von der Mailbox,
-2. den Inhalt,
-
-Post- und Fernmeldeverkehr - V
-
-3.
-4.
+Art. 2435
 
 780.11
 
-die Kopf-Informationen,
-die Anhänge;
+Überwachbare Internetzugänge und Anwendungen
+
+1 Folgende Internetzugänge können überwacht werden:
+
+a.
+
+Zugang durch eine Wählverbindung zu einem Network Access Server;
+
+b.
+
+Breitbandzugang (z.B. xDSL, Kabelmodem);
+
+c.
+
+Zugang mittels Mobile Packet Data Technologie (z.B. über GPRS oder
+LTE);
+
+d.
+
+kabelloser Zugang (z.B. Wi-Fi, Wimax, WLL);
 
 e.
 
-die Bereitstellung und die simultane oder periodische Übertragung von Listen, mit den folgenden Kommunikationsparametern aus der Echtzeit-Überwachung der E-Mails, die von einer E-Mail-Adresse über die von der Internet-Anbieterin für Kunden betriebene E-Mail-Einrichtung versandt wurden:
-1. das Datum und die Zeit des Versandes,
-2. die Umschlaginformationen gemäss SMTP-Protokoll,
-3. die IP-Adresse des Senders oder der sendenden und empfangenden
-E-Mail-Einrichtung;
+andere Zugänge zum Netz via OSI-Schicht 2 (z.B. Ethernet über
+FTTH-Zugang);
 
 f.
 
-die Auskunfterteilung über folgende Verkehrs- und Rechnungsdaten bei der
-dynamischen Zuteilung von IP-Adressen (rückwirkende Überwachung):
-1. die Art des Anschlusses oder der Verbindung,
-2. sofern der Zeitpunkt der fraglichen Verbindung hinreichend genau
-bekannt ist: die verwendeten Anmeldedaten (Login),
-3. sofern der Internet-Anbieterin bekannt: die Adressierungselemente des
-Ursprungs,
-4. soweit diese Daten bekannt sind: den Namen, die Adresse und den
-Beruf der Teilnehmerinnen und Teilnehmer;
+andere Zugänge zum Netz via OSI-Schicht 3 (z.B. IP-Broadband-Zugang).
 
-g.
+2 Folgende Anwendungen können überwacht werden:
 
-die Lieferung folgender Verkehrs- und Rechnungsdaten bei Zugang über ein
-öffentliches Fernmeldenetz (rückwirkende Überwachung):
-1. das Datum und die Zeit des Beginns und des Endes der Verbindung,
-2. die verwendeten Anmeldedaten (Login),
-3. die Art der Verbindung,
-4. sofern der Internet-Anbieterin bekannt: die Adressierungselemente des
-Ursprungs im öffentlichen Fernmeldenetz;
+a.
 
-h.
+synchrone und asynchrone elektronische Postdienste (z.B. Instant Messaging, E-Mail);
 
-die Lieferung folgender Verkehrs- und Rechnungsdaten bei Versand oder
-Empfang von E-Mails über zur Nutzung durch Kunden bestimmte E-MailEinrichtungen (rückwirkende Überwachung):
-1. das Datum und die Zeit des Versandes oder Empfanges des E-Mails bei
-der Internet-Anbieterin,
-2. die Umschlaginformationen gemäss SMTP-Protokoll,
-3. die IP-Adresse des Senders oder der sendenden und empfangenden
-E-Mail-Einrichtungen.
+b.
 
-Art. 25
+auf digitalen Medien basierende Fernmeldedienste (z.B. VoIP, Audio- und
+Videoübertragungen).
+
+Art. 24a36
+
+Überwachungstypen (Echtzeit)
+
+Als Echtzeitüberwachung können folgende Überwachungstypen angeordnet werden:
+
+35
+36
+
+a.
+
+die Übermittlung sämtlicher Daten, die über den überwachten Zugang
+gesendet oder empfangen werden;
+
+b.
+
+die Bereitstellung und die simultane oder periodische Übermittlung der folgenden Angaben über den Internetzugang:
+1. das Datum und die Uhrzeit, zu der die Datenverbindung hergestellt und
+getrennt wird,
+2. die Art der Datenverbindung oder des Anschlusses,
+3. die verwendeten Anmeldungsdaten (Log-in),
+4. die verfügbaren Adressierungselemente, insbesondere des Ursprungs
+der Kommunikation,
+5. die Kommunikationsparameter der Endgeräte und die Parameter zur
+Teilnehmeridentifikation (z.B. MAC-Adresse, IMEI-Nummer, IMSINummer),
+6. bei Zugang über ein Mobilfunknetz: die Bestimmung und die periodische Übertragung des Zell-Identifikators (Cell ID), des Standortes und
+der Hauptstrahlungsrichtung der Antenne, mit der das Endgerät der
+überwachten Person momentan verbunden ist,
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+13
+
+780.11
+
+Überwachung
+
+7.
+
+die technischen Änderungen, die während der Verbindung stattfinden,
+und, falls bekannt, ihre Ursachen;
+
+c.
+
+die Übermittlung der Nutzinformationen, die über die überwachte Anwendung gesendet oder empfangen werden;
+
+d.
+
+die Bereitstellung und die simultane oder periodische Übermittlung folgender Angaben über die überwachte Anwendung:
+1. das Datum und die Uhrzeit der Kommunikation (Beginn und Ende),
+2. die verfügbaren Adressierungselemente, insbesondere diejenigen des
+Ursprungs und des Ziels der Kommunikation,
+3. die verwendeten Anmeldungsdaten (Log-in),
+4. bei der Überwachung von E-Mail-Verkehr: die Umschlaginformationen
+gemäss dem benutzten Protokoll,
+5. die anderen verfügbaren Kommunikationsparameter,
+6. die technischen Änderungen während der Kommunikation und ihre
+Ursachen, falls bekannt.
+
+Art. 24b37
+
+Überwachungstypen (rückwirkend)
+
+Als rückwirkende Überwachung können folgende Überwachungstypen angeordnet
+werden:
+
+37
+
+14
+
+a.
+
+die Übermittlung der folgenden Angaben über den überwachten Zugang:
+1. das Datum und die Uhrzeit, zu der die Datenverbindung hergestellt und
+getrennt wurde,
+2. die Art der Datenverbindung oder des Anschlusses,
+3. die verwendeten Anmeldungsdaten (Log-in),
+4. die verfügbaren Adressierungselemente, insbesondere des Ursprungs
+der Kommunikation,
+5. die Kommunikationsparameter der Endgeräte und die Parameter zur
+Teilnehmeridentifikation (z.B. MAC-Adresse, IMEI-Nummer, IMSINummer),
+6. bei Zugang über ein Mobilfunknetz: den Zell-Identifikator (Cell ID),
+den Standort und die Hauptstrahlungsrichtung der Antenne, mit der das
+Endgerät der überwachten Person zum Zeitpunkt der Kommunikation
+verbunden ist,
+
+b.
+
+die Übermittlung der folgenden Angaben bei Versand oder Empfang von
+Meldungen durch einen asynchronen elektronischen Postdienst:
+1. das Datum und die Uhrzeit des Versands oder des Empfangs von Mitteilungen bei der Internetzugangsanbieterin,
+2. bei der Überwachung von E-Mail-Verkehr: die Umschlaginformationen
+gemäss benutztem Protokoll,
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+Post- und Fernmeldeverkehr. V
+
+3.
+4.
+Art. 24c38
+
+780.11
+
+die IP-Adressen der sendenden und empfangenden Fernmeldeanlagen
+der asynchronen elektronischen Postdienste,
+die anderen verfügbaren Adressierungselemente.
+Überwachungsmassnahmen mit Auslandsbezug
+
+Ziel der Überwachungsmassnahmen nach Artikel 24a Buchstaben a und b und 24b
+Buchstabe a können auch Anschlüsse nach Artikel 24 Absatz 1 Buchstaben c und d
+sein, die ein ausländisches Adressierungselement haben, welches sich im Netzwerk
+einer schweizerischen Fernmeldedienstanbieterin befindet.
+Art. 2539
 
 Durchführung der Überwachung
 
@@ -910,88 +1034,124 @@ die technischen und organisatorischen Massnahmen für die Durchführung
 der Überwachung, wenn nötig im Einvernehmen mit der anordnenden
 Behörde;
 
-13
+b.
+
+die zu verwendenden Datenträger, die Art und Weise der Übermittlung und
+die zulässigen Datenformate, wenn nötig nach Anhörung der Internetzugangsanbieterinnen.
+
+2 Wenn der Dienst feststellt, dass die angeordnete Überwachung Trägerinnen und
+
+Träger von Berufsgeheimnissen betrifft, ohne dass Vorkehren nach Artikel 271
+Absatz 1 der Strafprozessordnung40 (StPO) angeordnet worden sind, zeichnet der
+Dienst die Daten auf und benachrichtigt die Genehmigungsbehörde.
+3 Die Internetzugangsanbieterinnen melden dem Dienst die Ausführung der ange-
+
+ordneten Massnahmen.
+4 Sie leiten dem Dienst auf Verlangen die Daten zu. Der Dienst regelt in seinen
+
+Richtlinien nach Anhörung der Anbieterinnen die Spezifikation dieser Zuleitung
+unter Berücksichtigung der Standards des Europäischen Institutes für Telekommunikationsnormen (ETSI).
+5 Bei Überwachungsmassnahmen, die nicht explizit in dieser Verordnung aufgeführt
+
+sind, stellen sie dem Dienst jene bereits vorhandenen Schnittstellen zur Verfügung,
+von denen aus der Fernmeldeverkehr der überwachten Person in Echtzeit und permanent zum Verarbeitungszentrum übertragen werden kann. Der Dienst regelt die
+Überwachungsmodalitäten im Einzelfall.
+6 Ist infolge technischer oder anderer Pannen eine Internetzugangsanbieterin vorü-
+
+bergehend nicht in der Lage, ihre Pflichten bei Echtzeit-Überwachungen oder zum
+Vollzug neuer Überwachungsanordnungen wahrzunehmen, muss sie es dem Dienst
+unverzüglich mitteilen. Die Verkehrsdaten, die nicht dem Dienst übertragen werden
+konnten, sind nachzuliefern.
+38
+39
+40
+
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+SR 312.0
+
+15
 
 780.11
-b.
 
 Überwachung
 
-die zu verwendenden Datenträger, die Art und Weise der Echtzeitübermittlung und die zulässigen Datenformate nach Anhörung der Internet-Anbieterin.
+7 Die Überwachung ist so durchzuführen, dass weder die überwachte Person noch
 
-2 Wenn der Dienst feststellt, dass die angeordnete Überwachung den E-mail-Verkehr
+andere Teilnehmerinnen und Teilnehmer davon Kenntnis erhalten. Sie ist so zu
+planen, dass eine unbefugte oder unsachgemässe Verwendung der erfassten Informationen verhindert wird.
+Art. 2641
 
-von Berufsgeheimnisträgerinnen und –trägern betrifft, ohne dass spezielle Vorkehren nach Artikel 4 Absätze 5 und 6 BÜPF angeordnet worden sind, zeichnet der
-Dienst den E-Mail-Verkehr auf und benachrichtigt die Genehmigungsbehörde.
-3 Die Internet-Anbieterinnen melden dem Dienst die Ausführung der angeordneten
-Massnahmen.
-4 Ist infolge technischer oder anderer Pannen eine Internet-Anbieterin vorüberge-
+Pflichten der Internetzugangsanbieterinnen
 
-hend nicht in der Lage, ihre Pflichten bei Echtzeit-Überwachungen oder zum Vollzug neuer Überwachungsanordnungen wahrzunehmen, muss sie es dem Dienst
-unverzüglich mitteilen. Die Verkehrsdaten, welche nicht dem Dienst übertragen
-werden konnten, sind nachzuliefern.
-5 Die Überwachung ist so durchzuführen, dass weder die überwachte Person noch
+1 Jede Internetzugangsanbieterin muss in der Lage sein, die Überwachungstypen
 
-andere Teilnehmerinnen und Teilnehmer davon Kenntnis erhalten. Sie ist so zu planen, dass eine unbefugte oder unsachgemässe Verwendung der erfassten Informationen verhindert wird.
-Art. 26
-
-Pflichten der Internet-Anbieterinnen
-
-1 Jede
-
-Internet-Anbieterin muss in der Lage sein, die Überwachungstypen nach
-Artikel 24 auszuführen, die durch sie angebotene Dienste betreffen.
-
+nach diesem Abschnitt, die durch sie angebotene Dienste betreffen, auszuführen
+oder durch Dritte ausführen zu lassen.
 2 Die Überwachung des Fernmeldeverkehrs ist von der Aufnahme des Kunden-
 
 betriebes eines Internet-Dienstes an sicherzustellen.
-3 Jede Internet-Anbieterin muss sicherstellen, dass sie die Überwachungsanordnun-
+3 Jede Internetzugangsanbieterin muss sicherstellen, dass sie die Überwachungsan-
 
-gen so rasch wie möglich ausführen kann. Sie meldet dem Dienst die Namen der
-Kontaktpersonen.
-4 Sie hat zu gewährleisten, dass innerhalb des durch die Überwachungsanordnung
+ordnungen auch ausserhalb ihrer Bürozeiten empfangen und so rasch wie möglich
+ausführen kann. Sie meldet dem Dienst schriftlich die Kontaktangaben der verantwortlichen Personen.
+4 Jede Internetzugangsanbieterin hat die Überwachung des gesamten von der Über-
 
-bestimmten Zeitraumes die Überwachung des gesamten über ihre eigene Infrastruktur geführten und den Überwachungen gemäss Artikel 24 unterliegenden InternetVerkehrs ermöglicht wird, der von überwachten IP- und E-mail-Adressen ausgeht,
-oder für diese bestimmt ist.
-5 Sie müssen gewährleisten, dass alle an einer Überwachung beteiligten Systeme
+wachungsanordnung erfassten Internetverkehrs zu ermöglichen, der über ihre eigene
+Infrastruktur geführt wird und der den Überwachungen gemäss Artikel 24–24c
+unterliegt.
+5 Der Dienst kann die Internetzugangsanbieterinnen zur Zusammenarbeit verpflich-
 
-nicht mehr als fünf Sekunden vom über das Internet verfügbaren offiziellen Schweizer Zeitnormal abweichen.
+ten, um die Überwachung des Fernmeldeverkehrs zu vollziehen, der durch mehr als
+ein Netzwerk führt.
+6 Zur Überprüfung der Überwachungsbereitschaft haben die Internetzugangsanbiete-
 
-14
+rinnen dem Dienst die Benutzung ihrer Dienste unentgeltlich zu gewähren.
+7 Wenn nötig unterstützen die Internetzugangsanbieterinnen den Dienst, um sicher-
 
-Post- und Fernmeldeverkehr - V
-
+zustellen, dass die übermittelten Überwachungsdaten tatsächlich mit dem Fernmeldeverkehr der überwachten Personen übereinstimmen.
 Art. 27
-1 Die
-
-780.11
 
 Auskünfte über Internet-Teilnehmerinnen und -Teilnehmer
 
-zuständige Internet-Anbieterin meldet dem Dienst auf Anfrage folgende
+1 Die
 
-Daten:
+zuständige Internetzugangsanbieterin übermittelt dem Dienst auf Anfrage
+folgende Angaben:
+
+41
+
+16
+
 a.
 
-bei fest zugeteilten IP-Adressen: die Art des Anschlusses und das Datum der
-Inbetriebsetzung, den Namen, die Adresse und, sofern bekannt, den Beruf
-der Teilnehmerin oder des Teilnehmers, sowie weitere IP-Adressen, die die
-Internet-Anbieterin dieser zugeteilt hat;
+bei IP-Adressen: die Art des Anschlusses, das Datum und die Uhrzeit der
+Zuteilung oder das Datum und die Uhrzeit des Anfangs und gegebenenfalls
+des Endes des Zuteilungszeitraumes, den Namen, die Adresse, die Anmeldungsdaten (Log-in) und, soweit bekannt, den Beruf der Teilnehmerin oder
+des Teilnehmers, sowie weitere IP-Adressen, die die Internetzugangsanbieterin dieser oder diesem zugeteilt hat;
 
 b.
 
-bei EDV-Systemen: sofern verfügbar, zusätzlich die Domainnamen und weitere Adressierungselemente unter denen diese der Internet-Anbieterin
+bei EDV-Systemen: sofern verfügbar, zusätzlich die Domainnamen und weitere Adressierungselemente unter denen diese der Internetzugangsanbieterin
 bekannt sind;
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+Post- und Fernmeldeverkehr. V
 
 c.
 
-bei E-Mail-Adressen, sofern sie auf zur Nutzung durch Kunden bestimmten
-E-Mail-Einrichtungen der Internet-Anbieter eingerichtet sind: soweit diese
-Daten bekannt sind, den Namen, die Adresse und den Beruf der Teilnehmerin oder des Teilnehmers.
+780.11
+
+bei elektronischen Postdiensten, sofern sie von den Internetzugangsanbieterin zur Nutzung durch Kunden eingerichtet sind: soweit bekannt, den
+Namen, die Adresse und den Beruf der Teilnehmerin oder des Teilnehmers.42
 
 2 Der Dienst sucht über die öffentlich zugänglichen Datenbanken die zuständige
 
-Internet-Anbieterin für Auskunftsgesuche und Überwachungen der InternetZugänge.
+Internetzugangsanbieterin für Auskunftsgesuche und Überwachungen der InternetZugänge.43
 3 Er
 
 bewahrt die Auskunftsgesuche und die erteilten Antworten während eines
@@ -1020,21 +1180,32 @@ diese einverstanden ist und über die angemessenen Einrichtungen verfügt.
 
 für die Datensicherheit im Auftrag enthalten sein.
 
-15
-
-780.11
-
-Überwachung
-
 8. Abschnitt: Gebühren und Rechtsschutz
 Art. 30
 
 Gebühren und Entschädigungen
 
-1–2 ...9
+1–2 ...44
 3 Die anordnende Behörde kann vom Dienst verlangen, dass er ihr die zu erwarten-
 
 den Kosten für eine bestimmte Überwachung mitteilt.
+
+42
+43
+44
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (AS 2004 2021).
+
+17
+
+780.11
+
+Überwachung
+
 Art. 31
 
 Rechnungsstellung
@@ -1045,7 +1216,7 @@ Rechnung für die gesamten erbrachten Dienstleistungen.
 2 Die Anbieterinnen von Post- oder Fernmeldediensten übermitteln dem Dienst ihre
 
 Abrechnungen spätestens zwei Monate nach Abschluss der Überwachung.
-Art. 3210
+Art. 3245
 
 Rechtsschutz
 
@@ -1066,8 +1237,7 @@ die zugelassenen Übertragungsmittel zur Einreichung der Überwachungsanordnunge
 
 b.
 
-die Fristen für die Beantwortung der Auskunftsgesuche nach Artikel 19
-Absatz 3 in Funktion der verschiedenen Dringlichkeitsstufen;
+die Fristen für die Beantwortung der Auskunftsgesuche nach Artikel 19 Absatz 3 in Funktion der verschiedenen Dringlichkeitsstufen;
 
 c.
 
@@ -1075,37 +1245,21 @@ die Anforderungen an die Auskunftsgesuche nach den Artikeln 22 und 27;
 
 d.
 
-wenn nötig, die technischen ergänzenden Angaben, die in Artikel 15
-Absatz 2 erwähnt sind;
+wenn nötig, die technischen ergänzenden Angaben, die in Artikel 15 Absatz 2 erwähnt sind;
 
 e.
 
-...11
+...46
 
-1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzel-
-
-heiten der einzelnen Überwachungstypen.12
-
-9
-10
-
-11
-12
-
-16
-
-Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und
-Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
-Fassung gemäss Ziff. II 77 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
-(AS 2006 4705).
-Aufgehoben durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
-Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
-
-Post- und Fernmeldeverkehr - V
-
-780.11
-
+1bis Der Dienst regelt durch Richtlinien die technischen und administrativen Einzelheiten der einzelnen Überwachungstypen.47
 2 Er legt Form und Inhalt folgender Formulare fest:
+
+45
+
+46
+47
+
+18
 
 a.
 
@@ -1122,6 +1276,15 @@ c.
 die durch die Behörden nach Artikel 14 Absatz 2 BÜPF zu verwendenden
 Formulare, um vom Dienst die Auskünfte nach den Artikeln 22 und 27 einzuholen.
 
+Fassung gemäss Ziff. II 77 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
+(AS 2006 4705).
+Aufgehoben durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
+Eingefügt durch Ziff. I der V vom 12. März 2004 (AS 2004 1431).
+
+Post- und Fernmeldeverkehr. V
+
+780.11
+
 3 Das Departement räumt den Anbieterinnen von Post- und Fernmeldediensten beim
 
 Erlass von technischen Vorschriften angemessene Übergangsfristen für die Umsetzung ein.
@@ -1129,16 +1292,13 @@ Art. 34
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 1. Dezember 199713 über den Dienst für die Überwachung des
+Die Verordnung vom 1. Dezember 199748 über den Dienst für die Überwachung des
 Post- und Fernmeldeverkehrs wird aufgehoben.
 Art. 35
 
 Änderung bisherigen Rechts
 
-Die Verordnung vom 6. Oktober 199714 über Fernmeldedienste wird wie folgt
-geändert:
-Art. 50 Abs. 1
-...
+...49
 Art. 36
 
 Übergangsbestimmungen
@@ -1157,19 +1317,6 @@ Dienstleistungsangebots, die sie nicht imstande sind auszuführen. Sie treffen d
 notwendigen Massnahmen, um diese Überwachungstypen innerhalb der durch den
 Dienst im Einzelfall festgesetzten Frist ausführen zu können und melden es dem
 Dienst, sobald sie dazu in der Lage sind.
-
-13
-14
-
-[AS 1997 3022]
-[AS 1997 2833, 2000 1044. AS 2001 2759 Art. 83]
-
-17
-
-780.11
-
-Überwachung
-
 4 Spätestens vom 1. April 2004 an übertragen die Anbieterinnen von Fernmelde-
 
 diensten die Daten aus jeder Überwachung des Fernmeldeverkehrs gemäss den
@@ -1179,14 +1326,29 @@ von Anbieterinnen, die diese Daten schon zwischen dem 1. April 2003 und dem
 Mehrkosten werden nicht auf die anordnenden Behörden überwälzt. Es kann mit
 einer Anbieterin einen späteren Beginn der Datenübertragung vereinbaren. Dieser
 richtet sich nach den technischen Möglichkeiten der Anbieterin und kann spätestens
-auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.15
+auf den Zeitpunkt der Aufhebung der regionalen Dienststellen festgelegt werden.50
+
+48
+49
+50
+
+[AS 1997 3022]
+Die Änderung kann unter AS 2001 3111 konsultiert werden.
+Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1431).
+
+19
+
+780.11
+
+Überwachung
+
 5 Die Internet-Anbieterinnen übertragen vom 1. April 2003 an die Daten aus jeder
 
 Überwachung dem Dienst. Vorher müssen sie die Auskünfte nach Artikel 14 BÜPF
 erteilen und vorhandene Verkehrsdaten des E-Mail-Verkehrs übermitteln.
-6 ...16
+6 ...51
 
-Art. 36a17
+Art. 36a52
 
 Übergangsbestimmung zur Änderung vom 23. Juni 2004
 
@@ -1194,38 +1356,166 @@ Anbieterinnen von Fernmeldediensten müssen von ihren Kundinnen und Kunden,
 deren Prepaid-SIM-Karte nach dem 1. November 2002 in Betrieb genommen worden ist, bis zum 31. Oktober 2004 die Daten nach Artikel 19a erfassen. Nach Ablauf
 dieser Frist sind die Nummern der nicht registrierten Kundinnen und Kunden ausser
 Betrieb zu nehmen.
+Art. 36b53
+
+Übergangsbestimmung zur Änderung vom 23. November 2011
+
+Anbieterinnen von Festnetzinternetzugängen und mobilen Internetzugängen müssen
+zwölf Monate nach Inkrafttreten dieser Änderung in der Lage sein, die neu in den
+6. Abschnitt dieser Verordnung aufgenommenen Überwachungsmassnahmen auszuführen. Die bereits vorhandenen Schnittstellen nach Artikel 25 Absatz 5 müssen
+hingegen ab dem Inkrafttreten dieser Änderung zur Verfügung gestellt werden.
 Art. 37
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-15
-16
-17
-
-18
-
-Fassung gemäss Ziff. I der V vom 12. März 2004 (AS 2004 1431).
-Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und
-Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
-Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
-(AS 2004 3383).
-
-Post- und Fernmeldeverkehr - V
-
-780.11
-Anhang18
-
-18
-
-Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und
-Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (SR 780.115.1).
-
-19
-
-780.11
+51
+52
+53
 
 20
+
+Aufgehoben durch Art. 7 der V vom 7. April 2004 über die Gebühren und Entschädigungen für die Überwachung des Post- und Fernmeldeverkehrs (AS 2004 2012).
+Eingefügt durch Ziff. I der V vom 23. Juni 2004, in Kraft seit 1. Aug. 2004
+(AS 2004 3383).
+Eingefügt durch Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+
+Post- und Fernmeldeverkehr. V
+
+780.11
+Anhang54
+(Art. 2)
+
+Begriffe und Abkürzungen
+1.
+
+Internetzugangsanbieterin: Fernmeldedienstanbieterin oder der Teil einer
+Fernmeldedienstanbieterin, die der Öffentlichkeit fernmeldetechnische
+Übertragungen von Informationen auf der Basis der IP-Technologien (Netzprotokoll im Internet [Internet Protocol]) unter Verwendung von IP-Adressen anbietet;
+
+2.
+
+Betreiberinnen von internen Fernmeldenetzen oder Hauszentralen: die
+Personen, die über die Beschaffung, die Erstellung und den Betrieb dieser
+Einrichtungen entscheiden;
+
+3.
+
+Echtzeit-Überwachung: das Abfangen in Echtzeit und die simultane, leicht
+verzögerte oder periodische Übertragung der Post- oder Fernmeldeverkehrsdaten, inklusive der Nutzinformationen, durch die Anbieterinnen von Postoder Fernmeldediensten gemäss den Angaben der Überwachungsanordnung;
+
+4.
+
+rückwirkende Überwachung: die Herausgabe der Verkehrs- und Rechnungsdaten der zurückliegenden sechs Monate durch die Anbieterinnen von Postoder Fernmeldediensten;
+
+5.
+
+Direktschaltung: direkte Übertragung des Fernmeldeverkehrs der überwachten Person vom Dienst an die anordnende Behörde;
+
+6.
+
+Nutzinformationen: der Anteil des zu überwachenden Fernmeldeverkehrs,
+der die zwischen Benutzenden bzw. zwischen deren Endeinrichtungen ausgetauschten Informationen (z.B. Laute, Telefax, E-Mails und Daten) enthält;
+
+7.
+
+Verkehrs- und Rechnungsdaten: die Informationen, die von der Anbieterin
+über den Post- oder Fernmeldeverkehr von Teilnehmerinnen und Teilnehmern aufgezeichnet werden, um die Tatsache der Postsendung oder der
+Kommunikation und die Rechnungsstellung zu belegen;
+
+8.
+
+Adressierungselemente: Kommunikationsparameter sowie Nummerierungselemente, wie Kennzahlen, Rufnummern und Kurznummern (Art. 3 Bst. f
+des Fernmeldegesetzes vom 30. April 199755; FMG);
+
+9.
+
+Kommunikationsparameter: die Elemente zur Identifikation von Personen,
+Computerprozessen, Maschinen, Geräten oder Fernmeldeanlagen, die an
+einem fernmeldetechnischen Kommunikationsvorgang beteiligt sind (Art. 3
+Bst. g FMG);
+
+10. E.164-Nummer: Adressierungselement des Nummerierungsplans E.164 (vgl.
+das 2. Kapitel der Verordnung vom 6. Oktober 199756 über die Adressierungselemente im Fernmeldebereich);
+54
+55
+56
+
+Fassung gemäss Ziff. I der V vom 23. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5955).
+SR 784.10
+SR 784.104
+
+21
+
+780.11
+
+Überwachung
+
+11. IMEI-Nummer (IMEI: International Mobile Equipment Identity): internationale Nummer zur Identifizierung von Mobiltelefonie-Geräten;
+12. IMSI-Nummer (IMSI: International Mobile Subscribers Identity): internationale Nummer, die zur Identifikation der Teilnehmerin oder des Teilnehmers
+in einem Mobilfunknetz dient;
+13. IP-Adresse (Internet-Protokoll-Adresse): Adresse, die alle verbundenen
+Geräte in einem Informatiknetzwerk identifiziert, die das Internet-Protokoll
+benutzen;
+14. MAC-Adresse (Media Access Control Address): Hardware-Adresse, die in
+einer Netzwerkkarte- oder einem Netzwerkadapter hinterlegt ist und als eindeutige Adresse auf der Ebene der OSI-Schicht 2 gebraucht wird;
+15. SIM-Nummer (SIM: Subscriber Identity Module): Serien-Nummer der SIM
+Karte, die die Karte eindeutig identifiziert;
+16. Cell ID: unveränderter Zell-Identifikator (Cell Global Identification) der
+Mobiltelefonie;
+17. Umschlaginformationen: Adressierungselemente, die den Datagrammen
+eines E-Mail angehängt werden;
+18. DSL (Digital Subscriber Line): Breitband-Internetzugang mittels Bitübertragungsschicht auf einer Teilnehmeranschlussleitung, der einen hohen Datenfluss erlaubt;
+19. xDSL: Gruppe von Techniken, die mit der DSL-Technologie verwandt sind.
+Der Buchstabe «x» steht für diverse Abkürzungen, mit denen die verschiedenen DSL-Technologien bezeichnet werden;
+20. FTTH (Fiber To The Home): Glasfaserleitung bis zur Wohnung des Teilnehmers;
+21. Kabelmodem: Modemtyp, der es erlaubt, sich mit dem Internet über ein
+Kabelfernsehnetz zu verbinden;
+22. SIM-Karte (SIM Subscriber Identity Module): Chipkarte, die zur Identifikation der Teilnehmerin oder des Teilnehmers in einem Mobilfunknetz dient;
+23. Prepaid SIM-Karte: SIM-Karte, bei welcher die Kundenbeziehung für
+Mobiltelefone nicht über ein Abonnementsverhältnis aufgenommen wird;
+24. GPRS (General Packet Radio Service): Mobiltelefoniedienst, der die paketvermittelte Datenübertragung über GSM erlaubt;
+25. GSM (Global System for Mobile Communications): Standard der zweiten
+Mobilfunk-Generation;
+26. UMTS (Universal Mobile Telecommunications System): Standard der dritten
+Mobilfunk-Generation;
+27. LTE (Long Term Evolution): Standard der vierten Mobilfunk-Generation;
+28. OSI-Referenzmodell (Open Systems Interconnection): Modell nach ISONorm 7498, welches zur Beschreibung offener Kommunikationsarchitekturen in Computernetzen dient;
+22
+
+Post- und Fernmeldeverkehr. V
+
+780.11
+
+29. OSI-Schicht 2: (engl. Data Link Layer) nach dem OSI-Referenzmodell;
+30. OSI-Schicht 3: (engl. Network Layer) nach dem OSI-Referenzmodell;
+31. Ethernet: Familie von Netzwerktechnologien der OSI-Schichten 1 und 2 auf
+der Basis der IEEE-Norm 802.3;
+32. Network Access Server (NAS): Server, der von einer Internetzugangsanbieterin betrieben wird und den Kunden den Zugang zum Internet ermöglicht;
+33. Instant Messaging (sofortige Nachrichtenübermittlung): synchrone Echtzeitkommunikation zwischen zwei oder mehr Teilnehmern. Es gibt eine Vielzahl von Instant Messaging Diensten und es werden zum Teil proprietäre
+Protokolle verwendet. Neben Textnachrichten können häufig auch Multimedia-Inhalte übertragen werden.
+34. VoIP (Voice over IP auch IP-Telefonie oder Internet-Telefonie): Technik,
+die es erlaubt, über das IP Protokoll zu telefonieren;
+35. Wi-Fi: Standard für kabellose Netzwerke nach der IEEE-Norm 802.11;
+36. Wimax (Worldwide Interoperability for Microwave Access): Standard für
+kabellose Netzwerke nach der IEEE-Norm 802.16;
+37. WLL (Wireless Local Loop): drahtloser Teilnehmeranschluss, der eine Alternative zum leitungsgebundenen Anschlussnetz darstellt;
+38. IEEE (Institute of Electrical and Electronics Engineers): gemeinnützige
+Organisation, die die Veröffentlichung der Normen, die von den Mitgliedern
+der Organisation verfasst werden, sicherstellt;
+39. IETF (Internet Engineering Task Force): internationale, informelle Organisation, die die meisten Internetstandards erarbeitet;
+40. ISO (International Organization for Standardization): weltweite Organisation für die Erarbeitung und Veröffentlichung internationaler Normen;
+41. ITU (International Telecommunication Union): internationale Organisation
+der Vereinten Nationen, die sich dem Wachstum und der nachhaltigen Entwicklung von Telekommunikations- und Informationstechnologie widmet;
+42. ITU-T: Bereich der ITU, der Empfehlungen im Bereich der Telekommunikationsstandardisierung herausgibt.
+
+23
+
+780.11
+
+24
 
 Überwachung
