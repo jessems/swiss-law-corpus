@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/388_388_388"
 title: "Verordnung des VBS vom 12. Dezember 1995 über die Verwaltung der Armee (VVA-VBS)"
 short: "VVA-VBS"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/388_388_388/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-388_388_388-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS1
 510.301.1
 
 (VVA-VBS)
-vom 12. Dezember 1995 (Stand am 1. Januar 2011)
+vom 12. Dezember 1995 (Stand am 1. Januar 2012)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 171 der Verordnung vom 29. November 19952
@@ -80,78 +80,60 @@ Kirchliche Mitarbeiter, die nicht Feldprediger sind, sowie Organisten und Sigris
 (Art. 40 VVA)
 
 Art. 4a
-1 Die Soldzulage pro Tag für alle Angehörigen der Armee in den nachstehenden
+1 Die Soldzulage beträgt:
 
-Kader-Grundausbildungsdiensten beträgt unabhängig vom Grad in:6
-a.7 den Unteroffiziersschulen, Küchencheflehrgängen, Lehrgängen für höhere
-Unteroffiziere und Ausbildungslehrgängen zum Oberwachtmeister 5 Franken;
-b.8 den Technischen Lehrgängen für Technische Feldweibel, Ausbildungslehrgängen zum Logistikzugführer, Offizierslehrgängen, Kadervorkursen zu
-Praktika und den Praktika als Unteroffiziere 10 Franken;
-c.
+a.
 
-den Kadervorkursen zu Praktika und den Praktika als höhere Unteroffiziere
-20 Franken;
+für angehende Unteroffiziere, angehende höhere Unteroffiziere und angehende Offiziere in einem Grundausbildungsdienst für Kader oder in einem
+Kadervorkurs zu einem Praktikum oder zu einem Praktischen Dienst pro
+Person und Tag: 23 Franken;
 
-d.9 den Offiziersschulen, einschliesslich der dazugehörigen Praktika, bis am
-Freitag der zwölften Woche 10 Franken, anschliessend 25 Franken;
-e.10 den Kadervorkursen zu Praktischen Diensten sowie den Praktischen Diensten als Korporal und Wachtmeister 40 Franken;
-f.11 den Kadervorkursen zu Praktischen Diensten und den Praktischen Diensten
-als Adjutantunteroffizier und Leutnant 50 Franken;
-g.
+b.
 
-den Grundausbildungsdiensten als höherer Unteroffizier oder als Subalternoffizier im Hinblick auf die Funktion eines Einheitskommandanten oder eines Führungsgehilfen Stufe Truppenkörper 80 Franken;
-
-h.12 den Kadervorkursen zu Praktischen Diensten sowie den Praktischen Diensten als Feldweibel, Fourier und Hauptfeldweibel 45 Franken.
-5
-6
-7
-8
-9
-10
-11
-12
-
-2
-
-Eingefügt durch Ziff. I der V des VBS vom 25. Juni 2004, in Kraft seit 1. Jan. 2004
-(AS 2004 3515).
-Fassung gemäss Ziff. I der V des VBS vom 17. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4273).
-Fassung gemäss Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825).
-Fassung gemäss Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825).
-Fassung gemäss Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825).
-Fassung gemäss Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825).
-Fassung gemäss Ziff. I der V des VBS vom 17. Okt. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4273).
-Eingefügt durch Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825).
-
-Verwaltung der Armee - V des VBS
-
-510.301.1
+für höhere Unteroffiziere oder Subalternoffiziere in einem Grundausbildungsdienst zum Einheitskommandanten oder zum Führungsgehilfen Truppenkörper pro Person und Tag: 80 Franken.6
 
 2 Für die Wochenenden zwischen zwei Grundausbildungsdiensten gemäss Artikel 13
 
-Absatz 1 der Verordnung vom 19. November 200313 über die Militärdienstpflicht
+Absatz 1 der Verordnung vom 19. November 20037 über die Militärdienstpflicht
 (MDV) besteht das Anrecht auf die Soldzulage des nachfolgenden Grundausbildungsdienstes.
 3 Während den längeren allgemeinen Urlauben gemäss Artikel 40 MDV besteht kein
 
 Anrecht auf Soldzulage.
 
 3. Kapitel: Naturalverpflegung
-Art. 514
+Art. 58
 
 Serviceentschädigung
 (Art. 70 VVA)
 
 Bei Truppenverpflegung beträgt die Serviceentschädigung (Bedienung, Gedeck,
 Tischwäsche und kleine Zutaten) an die Kantiniers je Offizier oder höheren Unteroffizier, inklusive Mehrwertsteuer zum Normalsatz, maximal 8 Franken pro Tag.
-Art. 615
+
+5
+6
+7
+8
+
+2
+
+Eingefügt durch Ziff. I der V des VBS vom 25. Juni 2004, in Kraft seit 1. Jan. 2004
+(AS 2004 3515).
+Fassung gemäss Ziff. I der V des VBS vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5015).
+SR 512.21
+Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 1999 (AS 2000 67).
+
+Verwaltung der Armee - V des VBS
+
+Art. 69
+
+510.301.1
 
 Verpflegung der Angestellten der Bundesverwaltung
 (Art. 71 Abs. 1 Bst. b VVA)
 
 Für die bei Nachweis eines dienstlichen Interesses vom Truppenhaushalt bezogene
-Verpflegung haben Angestellte der Bundesverwaltung, mit Einschluss der Berufsund Zeitmilitärs nach Artikel 47 des Militärgesetzes vom 3. Februar 199516, pro
+Verpflegung haben Angestellte der Bundesverwaltung, mit Einschluss der Berufsund Zeitmilitärs nach Artikel 47 des Militärgesetzes vom 3. Februar 199510, pro
 Frühstück 7 Franken und pro Mittag- und Nachtessen 10 Franken zu bezahlen.
 Art. 7
 
@@ -176,37 +158,18 @@ b.
 Ab 21 Personen jedoch höchstens pro Tag:
 (Frühstück Fr. 24.–, Mittag- und Nachtessen je Fr. 48.–)
 
-120.–17
+120.–11
 
 2 In besonderen Fällen kann das Bundesamt für Betriebe des Heeres die Ansätze
 
 angemessen erhöhen.
-
-13
-14
-15
-16
-17
-
-SR 512.21
-Fassung gemäss Ziff. I der V des VBS vom 6. Dez. 1999 (AS 2000 67).
-Fassung gemäss Ziff. I der V des VBS vom 20. Dez. 2004 (AS 2004 5295).
-SR 510.10
-Fassung gemäss Ziff. I der V des VBS vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2978).
-
-3
-
-510.301.1
-
-Organisation und Verwaltung
 
 4. Kapitel: Unterkunft
 1. Abschnitt: Kantonnemente
 Art. 8
 
 Strohberechtigung
-(Art. 42 Abs. 2 des BB vom 30. März 1949 über die Verwaltung der Armee, BVA18)
+(Art. 42 Abs. 2 des BB vom 30. März 1949 über die Verwaltung der Armee, BVA12)
 
 1 Die Truppe hat Anrecht auf folgende Mengen Stroh:
 
@@ -227,7 +190,24 @@ wieder 8 kg.
 
 säcken. Hält sich die Truppe bis zu einem Monat am gleichen Ort auf, so erhöht sich
 dieser Anspruch auf höchstens 12 kg.
+
+9
+10
+11
+12
+
+Fassung gemäss Ziff. I der V des VBS vom 20. Dez. 2004 (AS 2004 5295).
+SR 510.10
+Fassung gemäss Ziff. I der V des VBS vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2978).
+SR 510.30. Heute: V der BVers (VBVA).
+
+3
+
+510.301.1
 Art. 9
+
+Organisation und Verwaltung
 
 Strohverrechnung
 (Art. 42 Abs. 2 BVA)
@@ -255,16 +235,6 @@ wie für das Kantonnement.
 
 Gebrauch bestmöglich zu verwerten. Der Erlös ist in der Dienstkasse zu verbuchen.
 
-18
-
-4
-
-SR 510.30. Heute: V der BVers (VBVA).
-
-Verwaltung der Armee - V des VBS
-
-510.301.1
-
 3. Abschnitt: Besondere Fälle
 Art. 11
 
@@ -285,27 +255,30 @@ Schiessanlage
 gesellschaften ausgerichtet:
 a.
 
-Fr.
-
 Einmalige Entschädigung
 für Bereitstellung, Übernahme und Übergabe der Anlage,
 sofern keine Stundenentschädigung nach Buchstabe b
 gefordert wird
 
-b.19
+4
 
-Stundenentschädigung
+Fr.
+
+50.—
+
+Verwaltung der Armee - V des VBS
+
+510.301.1
+Fr.
+
+b.13 Stundenentschädigung
 für die Aufsicht während des Schiessens auf elektrischen
 Transportscheiben- und Duellanlagen sowie elektronischen
 Trefferanzeigeanlagen pro Stunde
 
-c.20
-
-50.—
-
 25.—
 
-Schussentschädigung
+c.14 Schussentschädigung
 für die Benützung der Schiessanlage, des Scheiben- und
 Zeigermaterials inkl. Aufziehen von neuen Scheibenbildern,
 Verbrauch an Kleister, Schusslochkleber, Strom usw.
@@ -320,26 +293,11 @@ pro Schuss
 
 2 Der Zeiger- und Sicherungsdienst hat durch die Truppe selbst zu erfolgen.
 
-4. Abschnitt:21 …
-Art. 13
-19
-20
-21
+…
+Art. 1315
 
-Fassung gemäss Ziff. I der V des VBS vom 21. Okt. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2623).
-Fassung gemäss Ziff. I der V des VBS vom 14. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 4923).
-Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
-
-5
-
-510.301.1
-
-Organisation und Verwaltung
-
-5. Kapitel:22 …
-Art. 14
+5. Kapitel: …
+Art. 1416
 
 6. Kapitel: Sanitätsdienst
 Art. 15
@@ -350,9 +308,29 @@ Inkonvenienzentschädigung
 1 Für die Inkonvenienzen beim Einsatz von Angehörigen der Sanitätstruppen in
 
 Zivilspitälern wird folgende Pauschalentschädigung pro Person und Tag bezahlt:
-a.23 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch den Führungsstab der Armee angeordnet bzw. bewilligt
+a.17 2 Franken, wenn der fachtechnische Einsatz bei Dienstleistungen im Truppenverband durch den Führungsstab der Armee angeordnet bzw. bewilligt
 wird;
+13
+14
+15
+16
+17
+
+Fassung gemäss Ziff. I der V des VBS vom 21. Okt. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2623).
+Fassung gemäss Ziff. I der V des VBS vom 14. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 4923).
+Aufgehoben durch Ziff. I der V des VBS vom 8. Dez. 1998 (AS 1999 882).
+Aufgehoben durch Ziff. I der V des VBS vom 21. Nov. 2002 (AS 2002 4203).
+Fassung gemäss Ziff. I der V des VBS vom 28. Okt. 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4059).
+
+5
+
+510.301.1
 b.
+
+Organisation und Verwaltung
 
 3 Franken bei Fachausbildung zu Spezialisten der Sanitätstruppen und bei
 Spitalpraktika während den Sanitätsrekrutenschulen (Einzeldienstleistungen).
@@ -361,7 +339,7 @@ Spitalpraktika während den Sanitätsrekrutenschulen (Einzeldienstleistungen).
 
 gung der verschiedenen Arbeitsräume, Abgabe, Reinigung und Instandstellung der
 Spitalwäsche und sonstige Nebenauslagen sowie in der Regel die Haftpflichtversicherung inbegriffen.
-Art. 1624
+Art. 1618
 
 Gästebeitrag
 (Art. 128 VVA)
@@ -371,33 +349,15 @@ Behinderte beträgt 18 Franken pro Person und Tag.
 
 7. Kapitel: Armeetiere
 1. Abschnitt: Pferde und Maultiere
-Art. 17
+Art. 1719
 
-Stallstroh
-(Art. 42 Abs. 2 BVA)
+Strohration
+(Art. 42 Abs. 2 VBVA)
 
-1 Die Strohration je Tag beträgt 4 kg pro Pferd und Maultier und 1 kg pro Stück
-
-Schlachtvieh.
-2 Für den Entlassungs- bzw. Schlachttag besteht kein Anspruch auf eine Strohration.
-
-22
-23
-24
-
-6
-
-Aufgehoben durch Ziff. I der V des VBS vom 21. Nov. 2002 (AS 2002 4203).
-Fassung gemäss Ziff. I der V des VBS vom 28. Okt. 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4059).
-Fassung gemäss Ziff. I der V des VBS vom 29. Okt. 2001, in Kraft seit 1. Jan. 2002
-(AS 2001 2708).
-
-Verwaltung der Armee - V des VBS
+1 Die Strohration pro Pferd und Maultier beträgt pro Tag 4 kg.
+2 Für den Entlassungstag besteht kein Anspruch auf eine Strohration.
 
 Art. 18
-
-510.301.1
 
 Verrechnung
 (Art. 42 Abs. 2 BVA)
@@ -411,6 +371,20 @@ Strohration bei Biwaks
 
 Im Biwak kann Stroh für Pferde und Maultiere nötigenfalls auf Befehl des Truppenkommandanten abgegeben werden. Dieses geht zu 100 Prozent zu Lasten des Bundes. Die Truppe hat dieses nach Gebrauch bestmöglich zu verwerten. Der Erlös ist in
 der Dienstkasse zu verbuchen.
+
+18
+19
+
+6
+
+Fassung gemäss Ziff. I der V des VBS vom 29. Okt. 2001, in Kraft seit 1. Jan. 2002
+(AS 2001 2708).
+Fassung gemäss Ziff. I der V des VBS vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5015).
+
+510.301.1
+
+Verwaltung der Armee - V des VBS
 
 2. Abschnitt: Militärhunde
 Art. 20
@@ -435,16 +409,13 @@ Für die ausserdienstliche Tätigkeit mit den Militärhunden wird den Militärhu
 von 200 Franken ausgerichtet.
 
 8. Kapitel: Fahrzeuge
-Art. 2325
+Art. 2320
 
 Kilometerentschädigung
 (Art. 146 VVA)
 
 Die Kilometerentschädigung für die dienstliche Verwendung privater Fahrzeuge
 beträgt:
-
-25
-
 a.
 
 70 Rappen für Personenwagen;
@@ -453,30 +424,11 @@ b.
 
 30 Rappen für Motorräder und Roller.
 
-Fassung gemäss Ziff. I der V des VBS vom 30. Okt. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5557).
-
-7
-
-510.301.1
 Art. 24
-
-Organisation und Verwaltung
 
 Garageeinrichtungen
 
 1 Für die Benützung von privaten Garageeinrichtungen werden bezahlt:
-
-a.
-
-einmalige Benützung von Waschplatz inkl. Schlauchmaterial und
-Wasser
-Zuschlag für:
-– Benützung des Liftes
-– Verwendung einer Hochdruckwasserpumpe
-
-b.
-
 Motorrad
 Motorfahrzeug
 Anhänger
@@ -485,9 +437,21 @@ nenwagen
 Fr.
 Fr.
 
+a.
+b.
+
+20
+
+einmalige Benützung von Waschplatz inkl. Schlauchmaterial und
+Wasser
+Zuschlag für:
+– Benützung des Liftes
+– Verwendung einer Hochdruckwasserpumpe
+
 Motorfahrzeug
 über 3,5 t
 Gesamtgewicht
+Fr.
 
 2.—
 
@@ -507,37 +471,54 @@ Gesamtgewicht
 
 3.—
 
-Fr.
+Fassung gemäss Ziff. I der V des VBS vom 30. Okt. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5557).
+
+7
+
+510.301.1
+
+Organisation und Verwaltung
 
 2 Die Benützung von Hochdruckschmieranlagen sowie von Abdampfgeräten darf
 
 von der Truppe nicht entschädigt werden.
-Art. 2526
+Art. 2521
 
 9. Kapitel: Schlussbestimmungen
 Art. 26
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EMD vom 15. August 198627 über die Verwaltung der Armee
+Die Verordnung des EMD vom 15. August 198622 über die Verwaltung der Armee
 wird aufgehoben.
-Art. 26a28
+Art. 26a23
+Art. 26b24
 
-Übergangsbestimmung zur Änderung vom 4. Juni 2007
+Übergangsbestimmung zur Änderung vom 7. November 2011
 
-Angehörige der Armee, welche Kader-Grundausbildungsdienste nach dem bisherigen Ausbildungsmodell leisten, erhalten Soldzulagen nach dem bisherigen Recht.
+Angehörige der Armee, die bis zum Inkrafttreten der Änderung vom 7. November
+2011 dieser Verordnung einen Grundausbildungsdienst für Kader begonnen haben
+und die diesen am Stück leisten, erhalten bis zum 31. Dezember 2012 Soldzulagen
+nach bisherigem Recht.
 Art. 27
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-26
-27
-28
+21
+22
+23
+
+24
 
 8
 
 Aufgehoben durch Ziff. I der V des VBS vom 22. Nov. 2000 (AS 2000 2978).
 [AS 1986 1774, 1989 2501, 1990 1745, 1991 2578, 1992 2207, 1993 2827, 1994 2438]
-Eingefügt durch Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825).
+Eingefügt durch Ziff. I der V des VBS vom 4. Juni 2007 (AS 2007 2825). Aufgehoben
+durch Ziff. I der V des VBS vom 7. Nov. 2011, mit Wirkung seit 1. Jan. 2012
+(AS 2011 5015).
+Eingefügt durch Ziff. I der V des VBS vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5015).
