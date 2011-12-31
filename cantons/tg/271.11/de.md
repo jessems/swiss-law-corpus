@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "271.11"
 title: "Verordnung des Obergerichts über die Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/92809/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/92810/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18510"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ das Amt
 
 1) SR 151.1
 
-1/2011
+1/2012
 
 1
 
@@ -72,6 +72,9 @@ Anordnungen des Konkursamts und Betreibungsinspektorats.
 
 Berichte und
 Statistik
+
+Weiterbildung
+der Gerichte
 
 § 4
 1
@@ -101,20 +104,20 @@ Schlichtungsbehörde gemäss Gleichstellungsgesetz sowie das Konkursamt und Betr
 Zahlen über ihre Tätigkeit im Vorjahr. Die massgebenden statistischen
 Angaben werden vom Obergerichtspräsidium nach Absprache mit der
 oder dem Informatikbeauftragten des Obergerichts festgelegt.
-
-1) SR 151.1
-
-2
-
-1/2011
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
 § 6
 1
 Die Berufsrichterinnen und Berufsrichter sowie die Gerichtsschreiberinnen und Gerichtsschreiber haben jedes Jahr mindestens eine
 Weiterbildungsveranstaltung zu besuchen.
+1) SR 151.1
+
 2
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
+271.11
+
 Neu gewählte Berufsrichterinnen und Berufsrichter haben nach
 Absprache mit dem Obergerichtspräsidium innert drei Jahren nach
 Amtsantritt einen geeigneten Einführungskurs zu besuchen.
@@ -131,6 +134,8 @@ Jahr ist eine Bewilligung des Obergerichtspräsidiums einzuholen.
 Das Präsidium des Obergerichts ist zuständig zur Anordnung
 obligatorischer und zur Bewilligung freiwilliger Weiterbildung bezüglich
 der Mitarbeiterinnen und Mitarbeiter des Obergerichts.
+2
+
 § 7
 Das Präsidium des Bezirksgerichts sorgt für eine geeignete
 Weiterbildung der Friedensrichterinnen und Friedensrichter sowie der
@@ -152,14 +157,15 @@ entsprechenden Einsatz.
 2
 Das Obergerichtspräsidium kann das Dolmetscherregister im Intranet des
 Kantons publizieren.
+3
+Als Dolmetscher in Zivil- und Strafsachen sind Personen einzusetzen,
+die im Dolmetscherregister oder in einem entsprechenden Register eines
+anderen Kantons eingetragen sind. Ist keine solche Person verfügbar,
+können andere Personen eingesetzt werden, sofern die fachlichen und
+persönlichen Voraussetzungen als gegeben erscheinen.
 1
 
-1/2011
-
-271.11
-
-Weiterbildung
-der Gerichte
+1/2012
 
 Weiterbildung der
 übrigen Behörden
@@ -172,18 +178,14 @@ Dolmetscherregister
 
 Zivil- und Strafrechtspflege - V des Obergerichts
 
-3
-Als Dolmetscher in Zivil- und Strafsachen sind Personen einzusetzen,
-die im Dolmetscherregister oder in einem entsprechenden Register eines
-anderen Kantons eingetragen sind. Ist keine solche Person verfügbar,
-können andere Personen eingesetzt werden, sofern die fachlichen und
-persönlichen Voraussetzungen als gegeben erscheinen.
+Verspätetes
+Erscheinen
+
+§ 8a 1)
+Als weggeblieben wird betrachtet, wer eine Viertelstunde nach dem in der
+Vorladung für die Verhandlung angesetzten Zeitpunkt noch nicht erschienen ist.
 
 Rechtskraftbescheinigungen
-
-Nachträgliche
-Ausfertigung von
-Entscheiden
 
 § 9
 1
@@ -192,7 +194,7 @@ bei den Entscheiden, in welchen das Gericht endgültig entschieden hat.
 2
 Die Schlichtungsbehörden und Friedensrichterämter bescheinigen die
 Rechtskraft bei angenommenen Urteilsvorschlägen. In den Fällen von
-Artikel 211 Absatz 3 der Zivilprozessordnung (ZPO) 1) wird die Rechtskraftbescheinigung durch die Bezirksgerichtskanzlei ausgestellt.
+Artikel 211 Absatz 3 der Zivilprozessordnung (ZPO) 2) wird die Rechtskraftbescheinigung durch die Bezirksgerichtskanzlei ausgestellt.
 3
 Die Obergerichtskanzlei stellt Rechtskraftbescheinigungen für die
 Entscheide des Obergerichts und des Bundesgerichts sowie für erstinstanzliche Entscheide aus, welche der Berufung oder der Beschwerde
@@ -209,24 +211,27 @@ der Rechtsmittelfrist zuzüglich fünf Tagen ausgestellt werden.
 7
 Rechtskraftbescheinigungen mit präzisem Rechtskraftdatum werden nur
 auf Verlangen und gegen Gebühr ausgestellt.
-8
-Teilrechtskraftbescheinigungen gegenüber erstinstanzlichen Entscheiden
-werden nur vom Obergericht ausgestellt.
+1)8 Teilrechtskraftbescheinigungen gegenüber erstinstanzlichen Entscheiden werden nur vom Obergericht und auf Verlangen ausgestellt. In Ehescheidungsverfahren wird die Teilrechtskraft gegenüber den Parteien und
+der Vorinstanz von Amtes wegen bescheinigt, sobald die Anträge feststehen.
+
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+2) SR 272
+
+4
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 § 10
 Bei Gesuchen um eine nachträgliche Ausfertigung eines Entscheids
 dürfen den Parteien nur Kopien des ursprünglichen Entscheids herausgegeben werden, mit einer Bestätigung, dass die Kopie mit dem Original
 übereinstimmt. Aus triftigen Gründen kann eine neue Ausfertigung im
 Dispositiv erfolgen; daraus muss indessen klar hervorgehen, dass es sich
 um eine nachträgliche Ausfertigung handelt.
-
-1) SR 272
-
-4
-
-1/2011
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
 § 11
 1
 Bei den Gerichten hinterlegte oder einbezahlte Barbeträge wie Kostenvorschüsse oder Kautionen oder andere Sicherheiten werden nicht
@@ -241,36 +246,28 @@ zu übergeben.
 4
 Kautionsverfügungen sind nur kostenpflichtig, wenn sie auf Begehren
 einer Partei erlassen werden.
-§ 12
-Das Inkasso im Bereich der Zivilrechtspflege obliegt den Gerichten
-sowie den Friedensrichterämtern und Schlichtungsbehörden.
+§ 12 1)
+1
+Das Inkasso im Bereich der Zivilrechtspflege obliegt den Gerichten sowie den Friedensrichterämtern und Schlichtungsbehörden.
 2
-Das Inkasso im Bereich der Strafrechtspflege erfolgt durch die
-zuständige Staatsanwaltschaft, auch hinsichtlich der von den Gerichten
-verhängten Ordnungsbussen. Der Bezug von Kosten und Ordnungsbussen
-wird hingegen in Verfahren, an welchen die Staatsanwaltschaft nicht
-beteiligt ist, durch die Gerichte vorgenommen.
-3
 Die Rechtsmittelinstanz regelt in ihrem Entscheid, welche Kosten durch
 welche Instanz bezogen werden.
+§ 12a 1)
 1
-
-§ 13
-Für Gerichtskosten und Ordnungsbussen besteht keine Verzugszinspflicht.
+Das Inkasso im Bereich der Strafrechtspflege erfolgt grundsätzlich durch
+die zuständige Staatsanwaltschaft, auch hinsichtlich der von den Gerichten verhängten Ordnungsbussen. Die Gerichte halten im Dispositiv der
+Entscheide für die Staatsanwaltschaft gegebenenfalls ausdrücklich fest,
+welche Kosten durch Verrechnung mit den erhobenen Kostenvorschüssen
+bereits bezahlt sind.
 2
-Solche Forderungen des Staates verjähren innert zehn Jahren nach
-Abschluss des Verfahrens.
-1
-
-§ 14
-1
-Für Kanzleigebühren gilt § 5 der Verordnung des Regierungsrates über
-die Gebühren der kantonalen Verwaltungsbehörden 1).
-2
-Von in- und ausländischen Behörden werden für Aktenkopien in der
-Regel keine Gebühren erhoben.
+Ist die Staatsanwaltschaft an einem Verfahren nicht beteiligt, werden die
+Kosten und Ordnungsbussen durch die Gerichte bezogen.
 
 271.11
+
+Nachträgliche
+Ausfertigung von
+Entscheiden
 
 Kostenvorschüsse
 und Sicherheiten
@@ -279,7 +276,32 @@ Wertsachen
 
 Inkasso von
 Gebühren und
-Bussen
+Bussen in Zivilsachen
+
+Inkasso von
+Gebühren und
+Bussen in Strafsachen
+
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+1/2012
+
+5
+
+271.11
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
+Das Zwangsmassnahmengericht besorgt das Inkasso der von ihm ausgesprochenen Gebühren und Bussen selbst.
+3
+
+Auszahlung von
+Parteientschädigungen
+
+Stundung und
+Erlass
 
 Verzinsung und
 Verjährung von
@@ -288,22 +310,51 @@ und Ordnungsbussen
 
 Kanzleigebühren
 
-1) 631.11
+§ 12b 1)
+Die Auszahlung von Parteientschädigungen oder Honoraren für Offizialmandate erfolgt in gerichtlichen Verfahren durch die Gerichtskasse, in
+Verfahren vor Friedensrichteramt oder Schlichtungsbehörde durch die Bezirksgerichtskasse.
+§ 12c 1)
+In Strafsachen entscheidet die zuständige Staatsanwaltschaft über Stundung, Reduktion und Erlass von Verfahrenskosten.
+2
+In Zivilsachen sowie in den Fällen von § 12a Absatz 2 entscheidet der
+oder die Vorsitzende des Gerichts, das kantonal letztinstanzlich mit der
+Sache befasst war, über die Stundung und den Erlass der Verfahrenskosten. Der Entscheid wird von der leitenden Gerichtsschreiberin oder
+vom leitenden Gerichtsschreiber getroffen, soweit der Betrag von
+Fr. 500.– nicht überschritten wird.
+3
+Über die Stundung und den Erlass der von ihnen gesprochenen Gebühren entscheiden die Friedensrichterämter und die Schlichtungsbehörden je
+für ihren Bereich.
+1
 
-1/2011
+§ 13
+1
+Für Gerichtskosten und Ordnungsbussen besteht keine Verzugszinspflicht.
+2
+Solche Forderungen des Staates verjähren innert zehn Jahren nach
+Abschluss des Verfahrens.
+§ 14
+1
+Für Kanzleigebühren gilt § 5 der Verordnung des Regierungsrates über
+die Gebühren der kantonalen Verwaltungsbehörden 2).
+2
+Von in- und ausländischen Behörden werden für Aktenkopien in der
+Regel keine Gebühren erhoben.
+1)3 Für die Erstellung von Kopien umfangreicher Akten kann ein Kostenvorschuss einverlangt werden.
 
-5
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
 
-271.11
+auf den 1. Januar 2012.
 
-Amtsgeheimnis
+2) 631.11
 
-Subsidiäre
-Aufsichtsbeschwerde
+6
+
+1/2012
 
 Zivil- und Strafrechtspflege - V des Obergerichts
 
 § 15
+1
 Das Obergericht entscheidet über die Entbindung vom Amtsgeheimnis
 bei den Mitgliedern und Ersatzmitgliedern sowie den Mitarbeiterinnen
 und Mitarbeitern des Obergerichts und der Schlichtungsbehörde gemäss
@@ -320,8 +371,6 @@ und Friedensrichtern sowie den Betreibungsbeamtinnen und Betreibungsbeamten und 
 3
 Das Zwangsmassnahmengericht entscheidet über die Entbindung vom
 Amtsgeheimnis bei seinen Mitarbeiterinnen und Mitarbeitern.
-1
-
 § 16
 1
 Soweit nicht die Beschwerde oder die Berufung offen steht, kann wegen
@@ -340,18 +389,29 @@ besteht.
 Bei mutwilliger oder leichtfertiger Beschwerdeführung können Kosten
 auferlegt werden.
 
+271.11
+
+Amtsgeheimnis
+
+Subsidiäre
+Aufsichtsbeschwerde
+
 1) SR 272
 
-6
+1/2012
 
-1/2011
-
-Zivil- und Strafrechtspflege - V des Obergerichts
+7
 
 271.11
 
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 II. Organisation der Behörden
 A. Friedensrichterämter
+Stellvertretung
+der Friedensrichterämter und
+Ausstand
+
 § 17
 1
 Das Obergericht regelt die Stellvertretung der Friedensrichterämter
@@ -362,11 +422,13 @@ Internet publiziert.
 3
 Das Präsidium des Bezirksgerichts entscheidet über strittige Ausstandsbegehren gegen Friedensrichterinnen und Friedensrichter.
 
-Stellvertretung
-der Friedensrichterämter und
+B. Schlichtungsbehörden
+Aktuariat
+
+Verschwiegenheit
+
 Ausstand
 
-B. Schlichtungsbehörden
 § 18
 1
 Die Schlichtungsbehörden können eine Aktuarin oder einen Aktuar
@@ -379,6 +441,7 @@ Mitglieder und Ersatzmitglieder sowie Aktuarinnen und Aktuare der
 Schlichtungsbehörden sind gegenüber Dritten zur Verschwiegenheit verpflichtet. Diese Pflicht bleibt auch nach dem Ausscheiden aus der
 Behörde bestehen.
 § 20
+1
 Für die Mitglieder, die Ersatzmitglieder und die Aktuarin oder den
 Aktuar der Schlichtungsbehörden gelten die Ausstandsregeln gemäss der
 ZPO 1).
@@ -386,41 +449,23 @@ ZPO 1).
 Über strittige Ausstandsbegehren entscheidet das Präsidium des
 Bezirksgerichts, bei der Schlichtungsbehörde gemäss Gleichstellungsgesetz 2) das Obergerichtspräsidium. Dieses bezeichnet nötigenfalls auch
 eine Ersatzbehörde.
-1
-
-Aktuariat
-
-Verschwiegenheit
-
-Ausstand
 
 1) SR 272
 2) SR 151.1
 
-1/2011
+8
 
-7
-
-271.11
-
-Rechtsberatung
-
-Bekanntgabe der
-Zusammensetzung
-
-Streitige
-Zusammensetzung
+1/2012
 
 Zivil- und Strafrechtspflege - V des Obergerichts
 
 § 21
+1
 Der Beratungsdienst der Schlichtungsbehörde kann auch ausserhalb von
 hängigen Verfahren in Anspruch genommen werden.
 2
 Die Politische Gemeinde und die Schlichtungsbehörde gemäss Gleichstellungsgesetz 1) geben die entsprechende Kontaktstelle auf ihrer
 Webseite im Internet bekannt.
-1
-
 § 22
 1
 Die Politischen Gemeinden haben die Zusammensetzung der
@@ -435,9 +480,17 @@ Die Politische Gemeinde meldet die Zusammensetzung der Schlichtungsbehörde und 
 der Schlichtungsbehörden in Mietsachen entscheidet das Präsidium des
 Bezirksgerichts endgültig.
 
-C. Allgemeine Bestimmungen für die Gerichte
-Geschäftsordnung
+271.11
 
+Rechtsberatung
+
+Bekanntgabe der
+Zusammensetzung
+
+Streitige
+Zusammensetzung
+
+C. Allgemeine Bestimmungen für die Gerichte
 § 24
 1
 Die Bezirksgerichte regeln in ihrer Geschäftsordnung in den
@@ -452,20 +505,29 @@ grundsätzliche Verteilung der Aufgaben.
 3
 Die Geschäftsordnung ist auf der Webseite des Gerichts im Internet zu
 publizieren.
+
+Geschäftsordnung
+
 1) SR 151.1
 
-8
+1/2012
 
-1/2011
-
-Zivil- und Strafrechtspflege - V des Obergerichts
+9
 
 271.11
 
+Zivil- und Strafrechtspflege - V des Obergerichts
+
+4
 Ist die Aufgabenverteilung innerhalb des Gerichts strittig, vermittelt das
 Obergerichtspräsidium. Kommt keine Einigung zustande, entscheidet das
 Obergericht.
-4
+
+Plenum
+
+Präsidium
+
+10
 
 § 25
 1
@@ -499,6 +561,11 @@ Das Präsidium wird bei Verhinderung durch das Vizepräsidium vertreten.
 Ist auch dieses verhindert, ist die amtsälteste Berufsrichterin oder der
 amtsälteste Berufsrichter zuständig. Beim Zwangsmassnahmengericht
 erfolgt die Vertretung durch ein anderes Mitglied des Gerichts.
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 § 27
 1
 Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber
@@ -506,44 +573,13 @@ führt die Gerichtskanzlei und ist unter der Verantwortung des Präsidiums
 zuständig für das Rechnungswesen und das Inkasso, das Budget, die
 Mobiliar- und Materialbeschaffung, das Archiv und die Bibliothek sowie
 die Sicherheit des Gerichts.
-2
-Die leitende Gerichtsschreiberin oder der leitende Gerichtsschreiber
-entscheidet über die Stundung und den Erlass von Verfahrenskosten,
-soweit der Betrag von Fr. 500.– nicht überschritten wird.
-
-1/2011
-
-Plenum
-
-Präsidium
-
-Leitende Gerichtsschreiberin
-oder leitender
-Gerichtsschreiber
-des Obergerichts
-und der Bezirksgerichte
-
-9
-
-271.11
-
-Visumsberechtigung
-
-Informatik
-
-Fachliteratur
-
-Nebenbeschäftigung
-
-10
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
+1)2 ...
 § 28
 Visumsberechtigt in finanzrechtlicher Hinsicht ist neben der Rechnungsführerin oder dem Rechnungsführer das Präsidium, beim Obergericht und
 den Bezirksgerichten zudem die leitende Gerichtsschreiberin oder der
 leitende Gerichtsschreiber.
 § 29
+1
 Die Bezirksgerichte und das Zwangsmassnahmengericht bestimmen eine
 Informatikbeauftragte oder einen Informatikbeauftragten, die oder der für
 die Anwendung der elektronischen Geschäftsverwaltung und die
@@ -557,13 +593,42 @@ in Absprache mit dem Obergerichtspräsidium verbindliche Weisungen
 über die EDV-Anwendung erlassen, insbesondere über die Gestaltung von
 Vorladungen und Standardbriefen mit Fristansetzungen sowie von
 Entscheiden.
-1
-
 § 30
 Die Präsidien der Gerichte bestimmen im Rahmen ihres Budgets
 selbstständig über die Anschaffung von Fachliteratur sowie von Fachzeitschriften und den Anschluss an entsprechende elektronische Medien.
+
+271.11
+
+Leitende Gerichtsschreiberin
+oder leitender
+Gerichtsschreiber
+des Obergerichts
+und der Bezirksgerichte
+
+Visumsberechtigung
+
+Informatik
+
+Fachliteratur
+
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+1/2012
+
+11
+
+271.11
+
+Nebenbeschäftigung
+
+Nebenamtliche
+Tätigkeiten
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 § 31
-1
 Als wesentlicher Nebenerwerb gilt bei vollamtlich beschäftigten Berufsrichterinnen und Berufsrichtern jede Tätigkeit, mit welcher mehr als ein
 Zehntel der beim Kanton bezogenen Jahresbesoldung angestrebt oder
 erzielt wird.
@@ -576,21 +641,22 @@ Expertenkommissionen.
 Das Obergerichtspräsidium kann von den Berufsrichterinnen und
 Berufsrichtern mit Bezug auf ihre nebenamtliche Tätigkeit Auskunft über
 die zeitliche Beanspruchung und die erhaltene Entschädigung verlangen.
-
-1/2011
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
-271.11
-
+4
 Die Bewilligung der Nebenbeschäftigung kann verweigert werden, wenn
 sie die Aufgabenerfüllung beeinträchtigt, zu Interessenkollisionen führen
 kann oder mit der Unabhängigkeit oder dem Ansehen der Justiz nicht vereinbar ist.
 5
 Die Bezirksgerichte wenden dieselben Grundsätze auf ihre Gerichtsschreiberinnen und Gerichtsschreiber an.
-4
+1
+
+§ 31a 1)
+Ist ein Gerichtsmitglied nebenamtlich tätig, hat es seine weitere berufliche
+oder politische Tätigkeit so auszuüben, dass diese die richterliche Unabhängigkeit nicht beeinträchtigen kann.
 
 D. Bezirksgerichte
+Einsatz der
+Gerichtsmitglieder
+
 § 32
 1
 Alle nebenamtlichen Mitglieder der Bezirksgerichte sind möglichst
@@ -601,6 +667,17 @@ Es ist auf einen genügenden Einsatz der Ersatzmitglieder zu achten.
 Ersatzmitglieder dürfen nicht als ständige Mitglieder einer Gerichtsabteilung eingesetzt werden.
 4
 Nach Möglichkeit ist im selben Verfahren nicht mehr als ein Ersatzmitglied einzusetzen.
+
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+12
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 § 33
 Wo die kantonale Gesetzgebung in Angelegenheiten des Zivilgesetzbuchs
 und des Obligationenrechts die zuständige Behörde nicht bezeichnet, ist
@@ -620,29 +697,8 @@ ausserordentlichen Gerichtsschreibers für länger als drei Monate bedarf
 einer Bewilligung des Obergerichtspräsidiums.
 § 35
 Die Bezirksgerichte führen ihre Verhandlungen in der Regel am Bezirkshauptort durch.
-
-1/2011
-
-Einsatz der
-Gerichtsmitglieder
-
-Einzelgericht in
-Zivilsachen
-
-Ausserordentliche Gerichtsschreiberinnen
-und Gerichtsschreiber
-
-Sitzungsorte
-
-11
-
-271.11
-
-Ersatzgerichte
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
 § 36
+1
 Das Bezirksgericht Frauenfeld ist in der Regel Ersatzgericht für das
 Bezirksgericht Münchwilen, das Bezirksgericht Münchwilen für das
 Bezirksgericht Weinfelden, das Bezirksgericht Weinfelden für das
@@ -659,14 +715,33 @@ abgewichen werden soll.
 Diese Regeln gelten sinngemäss auch, wenn für eine besondere
 Zusammensetzung ein Mitglied eines Bezirksgerichts als ausserordentliches Ersatzmitglied eines anderen Bezirksgerichts bezeichnet
 werden muss. Die Reihenfolge des Einsatzes von solchen Ersatzmitgliedern richtet sich nach dem Dienstalter.
-1
+
+1/2012
+
+271.11
+
+Einzelgericht in
+Zivilsachen
+
+Ausserordentliche Gerichtsschreiberinnen
+und Gerichtsschreiber
+
+Sitzungsorte
+
+Ersatzgerichte
+
+13
+
+271.11
+
+Zivil- und Strafrechtspflege - V des Obergerichts
 
 E. Zwangsmassnahmengericht
 Verhandlungen
 
 Ersatzgericht
 
-12
+Notsuche
 
 § 37
 Das Zwangsmassnahmengericht führt seine Verhandlungen in der Regel
@@ -681,14 +756,13 @@ kann er vom Obergerichtspräsidium bewilligt werden. In den übrigen
 Fällen entscheidet das Obergericht. Ebenso entscheidet das Obergericht,
 wenn im Einzelfall auf Antrag einer Partei von der Regelung in Absatz 1
 abgewichen werden soll.
-
-1/2011
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
-271.11
+§ 38a 1)
+Das Zwangsmassnahmengericht ist zuständig für die Genehmigung der
+Überwachung des Fernmeldeverkehrs zur Suche nach vermissten Personen. Das Obergericht ist Beschwerdeinstanz.
 
 F. Obergericht
+Plenum
+
 § 39
 Das Obergericht entscheidet im Plenum über den jährlichen
 Rechenschaftsbericht an das Parlament, über seine Geschäftsordnung und
@@ -697,6 +771,17 @@ des Zwangsmassnahmengerichts sowie über den Erlass und die Änderung
 von Verordnungen, den Erlass von wichtigen Weisungen und über
 Stellungnahmen zu wichtigen Gesetzesvorhaben. § 29 Absatz 2 bleibt
 vorbehalten.
+
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+14
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 § 40
 1
 Das Obergericht bildet zwei Abteilungen.
@@ -723,7 +808,7 @@ Bezirksgerichtspräsident den Vorsitz. Sie oder er kann für das Ersatzobergeric
 einen ausserordentlichen Gerichtschreiber benennen.
 1
 
-Plenum
+271.11
 
 Abteilungen
 
@@ -732,26 +817,25 @@ Berufsrichter
 
 Ausserordentliche Ersatzmitglieder
 
+G. Lugano-Übereinkommen 2)
+§ 43 3)
+Vollstreckungsgericht ist die Einzelrichterin oder der Einzelrichter des Bezirksgerichts. Rechtsbehelfe sind beim Obergericht einzureichen.
+
+Zuständigkeit
+
 1) SR 312.0
+2) SR 0.275.11
+3) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
 
-1/2011
+auf den 1. Januar 2012.
 
-13
+1/2012
+
+15
 
 271.11
 
 Zivil- und Strafrechtspflege - V des Obergerichts
-
-G. Lugano-Übereinkommen 1)
-Zuständigkeit
-
-§ 43
-Vollstreckungsgericht im Sinn von Artikel 32 Absatz 1 des
-Übereinkommens ist die Einzelrichterin oder der Einzelrichter des
-Bezirksgerichts. Die örtliche Zuständigkeit richtet sich nach Artikel 32
-Absatz 2 des Übereinkommens. Zuständiges Gericht im Sinn von
-Artikel 37 Absatz 1 und Artikel 40 Absatz 1 des Übereinkommens ist das
-Obergericht.
 
 H. Rechtshilfe
 Rechtshilfe in
@@ -781,20 +865,12 @@ A. Friedensrichterämter
 Aktenführung
 und Archivierung
 
+16
+
 § 45
 1
 Die Friedensrichterämter führen für jedes Jahr eine chronologisch
-geordnete Sammlung der Protokolle der Schlichtungsverfahren ein1) SR 0.275.11
-
-14
-
-1/2011
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
-271.11
-
-schliesslich Klagebewilligungen, Urteilsvorschlägen und Entscheiden
+geordnete Sammlung der Protokolle der Schlichtungsverfahren einschliesslich Klagebewilligungen, Urteilsvorschlägen und Entscheiden
 (Vorstandsprotokoll). Sie sorgen für eine saubere Ordnung der übrigen
 Akten und Korrespondenzen gemäss dem vom Staatsarchiv erarbeiteten
 Registraturplan.
@@ -808,56 +884,110 @@ Absätze 2 und 3 sinngemäss. Die Abgabe von Unterlagen an das
 Staatsarchiv erfolgt aufgrund des Registraturplans und der entsprechenden
 Ablieferungsvereinbarung.
 
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
+§ 45a 1)
+Ist das Schlichtungsverfahren nach elf Monaten noch nicht abgeschlossen,
+wird den Parteien eine kurze Frist angesetzt, innert welcher die Klägerin
+oder der Kläger eine abschliessende Verhandlung oder gegebenenfalls die
+Ausstellung der Klagebewilligung verlangen kann. Erfolgt keine Antwort,
+wird das Verfahren als erledigt abgeschrieben.
+§ 45b 1)
+Über die Gewährung der unentgeltlichen Prozessführung entscheidet die
+Friedensrichterin oder der Friedensrichter selbstständig.
+2
+Wird die Bestellung einer Offizialvertretung verlangt, sind die Akten
+zum Entscheid an die Einzelrichterin oder den Einzelrichter des Bezirksgerichts zu überweisen. Die Einzelrichterin oder der Einzelrichter legt
+auch die Höhe der Entschädigung für das Offizialmandat fest, wenn die
+Streitsache keinen Fortgang vor Gericht nimmt.
+1
+
+§ 45c 1)
+Die Parteiakten dürfen den Parteien nach Abschluss des Verfahrens erst
+nach Ablauf der Rechtsmittel- beziehungsweise Weiterzugsfrist zuzüglich
+14 Tagen zurückgegeben werden.
+§ 45d 1)
+Für allfällige Ordnungsbussen gilt Artikel 128 ZPO 2).
+
+271.11
+
+Verfahrensdauer
+
+Unentgeltliche
+Prozessführung
+
+Rückgabe der
+Parteiakten
+
+Ordnungsbussen
+
 B. Schlichtungsbehörden
-§ 46
+§ 46 1)
 1
 Die Schlichtungsbehörde hat über die bei ihr eingehenden Begehren und
 die Art der Erledigung eine Kontrolle zu führen.
 2
-Die Parteiakten sind nach Abschluss des Verfahrens den Parteien
-zurückzugeben.
-3
 Für die Archivierung der Unterlagen der Schlichtungsbehörde nach
-Gleichstellungsgesetz 1) gilt § 55 Absätze 2 und 3 sinngemäss. Die Abgabe
+Gleichstellungsgesetz 3) gilt § 55 Absätze 2 und 3 sinngemäss. Die Abgabe
 von Unterlagen an das Staatsarchiv erfolgt aufgrund der entsprechenden
 Ablieferungsvereinbarung.
-4
-Die Schlichtungsbehörden in Mietsachen archivieren ihre Kontrollen
-und Akten im Archiv der Politischen Gemeinde.
-§ 47
-Allfällige Gebühren der Schlichtungsbehörden in Mietsachen für das
-Entscheidverfahren richten sich sinngemäss nach denjenigen für die
-Friedensrichterämter gemäss der Verordnung des Grossen Rates über die
-Gebühren der Strafuntersuchungs- und Gerichtsbehörden 2). Die Gebühreneinnahmen fallen der Politischen Gemeinde zu.
 
-Aktenführung
-und Archivierung
+Geschäftskontrolle und
+Archivierung
 
-Verfahrenskosten
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
 
-1) SR 151.1
-2) 638.1
+auf den 1. Januar 2012.
 
-1/2011
+2) SR 272
+3) SR 151.1
 
-15
+1/2012
+
+17
 
 271.11
 
 Zivil- und Strafrechtspflege - V des Obergerichts
 
+3
+Die Schlichtungsbehörden in Mietsachen archivieren ihre Kontrollen
+und Akten im Archiv der Politischen Gemeinde.
+
+Schlichtungskonto
+
+Verfahrenskosten
+
+Verfahrensdauer
+und unentgeltliche Prozessführung
+
+Streitigkeiten aus
+Pacht
+
+§ 46a 1)
+1
+Die Schlichtungsbehörden richten für Mietzinshinterlegungen auf ihren
+Namen ein Schlichtungskonto bei einer Bank ein. Die Abrechnung über
+dieses Konto erfolgt durch die Schlichtungsbehörde.
+2
+Die Schlichtungsbehörde kann das entsprechende Konto auch bei einer
+Gemeindekasse führen.
+§ 47
+Allfällige Gebühren der Schlichtungsbehörden in Mietsachen für das
+Entscheidverfahren richten sich sinngemäss nach denjenigen für die
+Friedensrichterämter gemäss der Verordnung des Grossen Rates über die
+Gebühren der Strafuntersuchungs- und Gerichtsbehörden 2). Die Gebühreneinnahmen fallen der Politischen Gemeinde zu.
+§ 47a 1)
+Die §§ 45a, 45b, 45c und 45d finden für das Schlichtungsverfahren in
+Mietsachen sinngemäss Anwendung.
+§ 47b 1)
+Sämtliche Streitigkeiten betreffend Pachtverhältnisse fallen in die Zuständigkeit der Schlichtungsbehörden in Mietsachen.
+
 C. Geschäftsführung der Gerichte
 Register und
 Manuale
-
-Einschreibungsregister
-
-Gerichtsmanual
-
-Sammlung der
-Entscheide
-
-16
 
 § 48
 1
@@ -868,12 +998,22 @@ Sammlung der Urteile und die Sammlung der Verfügungen im
 summarischen Verfahren.
 2
 Das Präsidium des Zwangsmassnahmengerichts führt ein Einschreibungsregister und ein Gerichtsmanual.
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+2) 638.1
+
+18
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 § 49
 Das Einschreibungsregister wird elektronisch geführt. Es enthält mit
-fortlaufenden Fallnummern den Tag des Posteingangs und der
-Einschreibung des Verfahrens, die Angaben über die Parteien und den
-Streitgegenstand sowie die Daten der Zwischenentscheide und des
-verfahrenserledigenden Entscheids sowie von dessen Rechtskraft.
+fortlaufenden Fallnummern den Tag des Posteingangs und der Einschreibung des Verfahrens, die Angaben über die Parteien und den
+Streitgegenstand sowie die Daten der Zwischenentscheide und des verfahrenserledigenden Entscheids sowie von dessen Rechtskraft.
 § 50
 Im Gerichtsmanual werden für die Fünferbesetzung und die
 Dreierbesetzung sowie das Einzelgericht in chronologischer Reihenfolge
@@ -892,21 +1032,42 @@ Die Sammlung der Entscheide umfasst alle Verfahrensarten mit
 Ausnahme des summarischen Verfahrens; sie ist gemäss den Weisungen
 des Staatsarchivs zu binden. Die Einbände sind mit einem alphabetischen
 Namensregister zu versehen.
-
-1/2011
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
 § 52
 Die Verfügungen im summarischen Verfahren sind chronologisch nach
 Entscheiddatum zu ordnen.
 § 53
-1
-Die Mitglieder und Mitarbeiterinnen und Mitarbeiter des Gerichts haben
-sich jeder Meinungsäusserung über hängige Prozesse gegenüber Parteien
-oder Dritten zu enthalten. Es ist ihnen untersagt, Mitteilungen oder
-Empfehlungen zu hängigen Verfahren entgegenzunehmen.
-2
+1)1 Die Mitglieder und Mitarbeiterinnen und Mitarbeiter des Gerichts haben sich jeder Meinungsäusserung über hängige oder bevorstehende Prozesse gegenüber Parteien oder Dritten sowie in der Öffentlichkeit zu enthalten. Es ist ihnen untersagt, Mitteilungen oder Empfehlungen zu hängigen Verfahren entgegenzunehmen.
+
+271.11
+
+Einschreibungsregister
+
+Gerichtsmanual
+
+Sammlung der
+Entscheide
+
+Sammlung der
+Verfügungen im
+summarischen
+Verfahren
+
+Kontakte mit
+Parteien oder
+Dritten
+
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+1/2012
+
+19
+
+271.11
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 Vorbehalten bleiben Kontakte mit den Parteien im Rahmen der
 Prozessleitung oder zu Vergleichsgesprächen oder Empfehlungen, die
 Klage oder das Rechtsmittel zurückzuziehen, wenn diese aussichtslos sind
@@ -914,7 +1075,17 @@ und die Rechtslage klar ist.
 3
 Vorbehalten bleiben ausserdem Äusserungen gegenüber Dritten, welche
 sich auf die Informationsverordnung stützen.
+2
+
+Zuständigkeit zur
+Archivierung
+
+Gerichtsarchiv
+
+20
+
 § 54
+1
 Die Bezirksgerichte archivieren die Verfahrensakten sämtlicher von
 ihnen behandelter Zivil- und Strafprozesse.
 2
@@ -927,8 +1098,6 @@ geführten Zwischen- und Sonderverfahren.
 Die Akten von Schiedsgerichten mit Sitz im Kanton Thurgau können
 nach Rechtskraft des Endentscheids in das Archiv des Obergerichts
 eingeliefert werden.
-1
-
 § 55
 1
 Jedes Gericht führt ein eigenes Archiv. Beim Obergericht und bei den
@@ -943,31 +1112,6 @@ bietet.
 3
 Die Archivbehältnisse wie Schachteln und gebundene Bücher sind von
 aussen gut lesbar zu beschriften.
-
-1/2011
-
-271.11
-
-Sammlung der
-Verfügungen im
-summarischen
-Verfahren
-
-Kontakte mit
-Parteien oder
-Dritten
-
-Zuständigkeit zur
-Archivierung
-
-Gerichtsarchiv
-
-17
-
-271.11
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
 4
 Für die Aufbewahrung der Sammlungen und Akten der Bezirksgerichte
 gelten der vom Staatsarchiv erarbeitete Registraturplan und die
@@ -978,23 +1122,20 @@ Das Obergerichtspräsidium und das Präsidium des Zwangsmassnahmengerichts schli
 6
 Akten, welche nach Registraturplan und Ablieferungsvereinbarung nicht
 weiter aufbewahrt werden müssen, sind nach Ablauf der Aufbewahrungsfrist zu vernichten.
-7
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
+271.11
+
 Über die Übernahme von Archivmaterial durch das Staatsarchiv und die
 Vernichtung von Akten ist ein Protokoll zu erstellen, welches im Archiv
 des Gerichts verbleibt.
 
-Ausleihe
-von Akten
-
-Ordnung im
-Gerichtsgebäude
-
-Schutzschriften
-
-18
+7
 
 § 56
-1
 Über die Benützung des Gerichtsarchivs ist eine Benutzer- und
 Ausleihekontrolle zu führen.
 2
@@ -1002,6 +1143,8 @@ Archivakten werden nur gegen Empfangsbescheinigung ausser Haus
 gegeben. Alsdann ist am entsprechenden Archivplatz ein Hinweis
 einzulegen, der mit Datum und Namen die Entnahme und die Benutzerin
 oder den Benutzer verzeichnet.
+1
+
 § 57
 1
 Die oder der Gerichtsvorsitzende sorgt während der Verhandlung dafür,
@@ -1021,19 +1164,32 @@ Die oder der Gerichtsvorsitzende entscheidet nach Absprache mit den
 begleitenden Polizeibeamten darüber, ob und wie Angeklagte in der
 Verhandlung gefesselt werden.
 § 58
-1
 Schutzschriften sind nach Ablauf von sechs Monaten samt den damit
 eingereichten Akten der betroffenen Partei zurückzugeben.
+2
+Für die Entgegennahme und die Aufbewahrung der Schutzschrift werden
+keine Kosten erhoben.
+1
 
-1/2011
+1/2012
 
-Zivil- und Strafrechtspflege - V des Obergerichts
+Ausleihe
+von Akten
+
+Ordnung im
+Gerichtsgebäude
+
+Schutzschriften
+
+21
 
 271.11
 
-Für die Entgegennahme und die Aufbewahrung der Schutzschrift werden
-keine Kosten erhoben.
-2
+Erlass von
+dauernden
+Verkehrsanordnungen
+
+Zivil- und Strafrechtspflege - V des Obergerichts
 
 § 59
 Zum Erlass von dauernden Verkehrsanordnungen auf öffentlichen
@@ -1043,12 +1199,15 @@ Verkehrsflächen im Privatbesitz befinden. Die Gerichte sind nur für
 diejenigen Fälle zuständig, in denen eine Anordnung für ein Grundstück
 zu treffen ist, dessen Verkehrsflächen nicht unter das Strassenverkehrsgesetz fallen.
 
-Erlass von
-dauernden
-Verkehrsanordnungen
-
 D. Verfahren vor den Gerichten
 1. Kosten und Entschädigungen
+
+Entschädigung
+von Zeuginnen
+und Zeugen
+sowie weiteren
+Personen
+
 § 60
 1
 Zeuginnen und Zeugen erhalten bis zu einer Beanspruchung von einem
@@ -1072,26 +1231,16 @@ werden.
 5
 Dritten, welche von Beweismassnahmen betroffen sind, oder Auskunftspersonen kann für ihre Umtriebe ein Zeugengeld ausgerichtet werden.
 
-Entschädigung
-von Zeuginnen
-und Zeugen
-sowie weiteren
-Personen
-
 1) SR 741.1
 
-1/2011
+22
 
-19
-
-271.11
-
-Entschädigung
-von Sachverständigen
+1/2012
 
 Zivil- und Strafrechtspflege - V des Obergerichts
 
 § 61
+1
 Sachverständige werden in der Regel nach Aufwand entschädigt. Der
 Ansatz richtet sich nach den erforderlichen Fachkenntnissen und dem
 Schwierigkeitsgrad des Gutachtens. Massgebend sind soweit möglich und
@@ -1107,18 +1256,14 @@ der Parteien oder von Amtes wegen herabgesetzt werden.
 4
 Die Auszahlung der Entschädigung erfolgt über das Lohnbüro der
 Finanzverwaltung.
-1
+
+271.11
+
+Entschädigung
+von Sachverständigen
 
 2. Vertretung der Parteien
-
-Parteivertretung
-
-Praktikantinnen
-und Praktikanten
-
-20
-
-§ 62
+§ 62 1)
 1
 Zur berufsmässigen Vertretung im Zivilprozess sind nur Anwältinnen
 und Anwälte zugelassen, die nach Anwaltsrecht berechtigt sind, Parteien
@@ -1126,37 +1271,46 @@ vor schweizerischen Gerichten zu vertreten. Patentierte Sachwalterinnen
 und Sachwalter sowie Rechtsagentinnen und Rechtsagenten oder andere
 gewerbsmässige Vertreterinnen oder Vertreter sind nicht zugelassen.
 2
-Die Parteien können sich in arbeits- und mietrechtlichen Verfahren durch
-Mitarbeitende einer Arbeitnehmerorganisation oder einer Organisation für
-Behinderte oder ähnlicher Institutionen mit weitgehend gemeinnütziger
-Ausrichtung vertreten lassen.
-3
-Im Mieterausweisungsverfahren ist die Vertretung durch Liegenschaftenverwaltungen zulässig.
-§ 63
-1
-Praktikantinnen und Praktikanten der Staatsanwaltschaft sind im
-gerichtlichen Verfahren nur unterschriftsberechtigt, wenn die Eingabe
-zusätzlich von der zuständigen Staatsanwältin oder vom zuständigen
-Staatsanwalt visiert wird. Die Staatsanwaltschaft kann sich an
-Gerichtsverhandlungen durch die Praktikantin oder den Praktikanten
-vertreten lassen; vorbehalten bleiben die Fälle von Absatz 3.
-2
-Praktikantinnen und Praktikanten von Anwältinnen und Anwälten sind
-im gerichtlichen Verfahren vertretungsberechtigt, sofern eine entsprechende schriftliche Substitutionsvollmacht vorliegt.
+Ausgenommen bleiben:
+1. die Vertretung bei Konkursbegehren der Gläubiger;
+2. die Vertretung in arbeits- und mietrechtlichen Verfahren durch Mitarbeitende einer Arbeitnehmerorganisation oder einer Organisation für
+Behinderte oder ähnlicher Institutionen mit weitgehend gemeinnütziger Ausrichtung;
+3. die Vertretung durch Liegenschaftenverwaltungen in Mieterausweisungsverfahren.
 
-1/2011
+Parteivertretung
 
-Zivil- und Strafrechtspflege - V des Obergerichts
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+1/2012
+
+23
 
 271.11
 
+Praktikantinnen
+und Praktikanten
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
+§ 63
+Praktikantinnen und Praktikanten der Staatsanwaltschaft sind im gerichtlichen Verfahren nur unterschriftsberechtigt, wenn die Eingabe zusätzlich
+von der zuständigen Staatsanwältin oder vom zuständigen Staatsanwalt visiert wird. Die Staatsanwaltschaft kann sich an Gerichtsverhandlungen
+durch die Praktikantin oder den Praktikanten vertreten lassen; vorbehalten
+bleiben die Fälle von Absatz 3.
+1)2 Anwaltspraktikantinnen und Anwaltspraktikanten, die über eine entsprechende Bewilligung der Anwaltskommission verfügen, sind im gerichtlichen Verfahren vertretungsberechtigt, sofern seitens des verantwortlichen Anwalts oder der verantwortlichen Anwältin eine schriftliche Vollmacht mit Substitutionsbefugnis vorliegt.
+3
 Praktikantinnen und Praktikanten von Anwältinnen und Anwälten dürfen
 zur Offizialverteidigung in Strafsachen nicht eingesetzt werden, wenn der
 angeschuldigten Person eine Freiheitsstrafe oder freiheitsentziehende
 Massnahme von mehr als drei Jahren droht.
-3
+1
 
 3. Akten und Verfügungen
+
+Parteiakten
+
 § 64
 1
 Die Akten der Parteien sind geordnet und zusammen mit einem
@@ -1170,14 +1324,25 @@ Parteiakten, welche den Anforderungen von Absatz 1 und 2 nicht
 entsprechen, werden den betroffenen Parteien oder ihrer Vertretung zur
 Verbesserung zurückgegeben. Im Übrigen werden allfällige Mängel der
 eingereichten Parteiakten durch die Gerichtskanzlei beseitigt.
-4
-Die Parteiakten dürfen den Parteien in allen Verfahren erst nach
-rechtskräftiger Erledigung der Streitsache zurückgegeben werden.
+1)4 Die Parteiakten dürfen den Parteien in allen Verfahren erst nach Ablauf
+der Rechtsmittelfrist zuzüglich 14 Tagen zurückgegeben werden.
 5
 Die Verfahrensleitung kann in Einzelfällen aus triftigen Gründen
 ausnahmsweise eine frühere Aktenrückgabe bewilligen, insbesondere
 wenn diese Akten für ein weiteres Verfahren benötigt werden.
+
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+24
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 § 65
+1
 Zu den Verfahrensakten gehören alle im Verfahren hergestellten
 Urkunden, wie Aktenverzeichnisse, Verfahrens- und Verhandlungsprotokolle, Gutachten, Amtsberichte, prozessleitende Verfügungen sowie
 die getroffenen Entscheide, die von den Parteien eingereichten Eingaben
@@ -1192,29 +1357,8 @@ mit Aktennotizen zu dokumentieren.
 4
 Briefumschläge und ähnliche Zustellungsbelege werden nur aufbewahrt,
 sofern sie für die Kontrolle der Fristwahrung von Bedeutung sind.
-1
-
-1/2011
-
-Parteiakten
-
-Verfahrensakten
-
-21
-
-271.11
-
-Beigezogene
-Akten
-
-Führung der
-Verfahrensakten
-
-22
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
 § 66
+1
 In Abänderungsverfahren sind die Akten des ursprünglichen
 Hauptverfahrens und früherer Abänderungsverfahren zu den Verfahrensakten zu ziehen.
 2
@@ -1228,8 +1372,6 @@ sofern es sich beim neuen Strafverfahren um einen leichten Fall handelt.
 Bei schweren Fällen müssen die Akten der betreffenden Strafverfahren
 beigezogen werden. Dasselbe gilt, wenn für ein früheres Strafverfahren
 der Entscheid nur im Dispositiv vorliegt.
-1
-
 § 67
 1
 Die Akten werden bei Zivilprozessen und im Verfahren vor dem
@@ -1241,6 +1383,25 @@ geführt werden. In Strafsachen werden die Strafuntersuchungsakten
 Die Dossiers werden mit den wichtigsten Falldaten beschriftet,
 insbesondere mit der zuständigen Instanz, der Fallnummer und dem Streitgegenstand sowie den Namen und Adressen der Parteien und ihrer
 Vertretung.
+
+1/2012
+
+271.11
+
+Verfahrensakten
+
+Beigezogene
+Akten
+
+Führung der
+Verfahrensakten
+
+25
+
+271.11
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 3
 Die Verfahrensakten sind chronologisch so zu führen, dass der
 Verfahrensablauf jederzeit nachvollzogen werden kann.
@@ -1255,11 +1416,11 @@ Berichtigung und die Erläuterung. Wird ein Verfahren von der
 Rechtsmittelinstanz zurückgewiesen, wird mit der Aktenführung neu
 begonnen.
 
-1/2011
-
-Zivil- und Strafrechtspflege - V des Obergerichts
+Prozessleitende
+Verfügungen
 
 § 68
+1
 Für einfache prozessleitende Verfügungen wie Fristansetzungen können
 Standardbriefe verwendet werden, mit welchen die Kanzlei den
 Betroffenen mitteilt, welche Verfügung die Verfahrensleitung getroffen
@@ -1271,14 +1432,15 @@ Fristwahrung anstelle der Angabe der Dauer der Frist der Endtermin
 angegeben werden; alsdann sind bei der Berechnung dieses Endtermins
 die siebentägige postalische Abholfrist sowie zwei Tage für die
 Postzustellung einzurechnen.
-1
-
-271.11
-
-Prozessleitende
-Verfügungen
 
 4. Befragungen
+
+Befragungen im
+Zivil- und
+Strafprozess
+
+26
+
 § 69
 1
 Die befragte Person ist zunächst zu veranlassen, in zusammenhängender
@@ -1295,9 +1457,18 @@ sind zu protokollieren. Der äussere Gang der Vernehmung, wie
 wesentliche Reaktionen der befragten Person, Unterbrüche der Befragung
 und besondere Vorfälle sowie die Ablehnung von Ergänzungsfragen, sind
 im Protokoll festzuhalten.
-4
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
+271.11
+
 Die Gerichtsschreiberin oder der Gerichtsschreiber ist berechtigt, bei
 Befragungen wie die Gerichtsmitglieder Ergänzungsfragen zu stellen.
+
+4
+
 § 70
 Die Anhörung von Ehegatten in Familiensachen erfolgt durch die
 Verfahrensleitung. Sie kann ein anderes Mitglied des Gerichts damit
@@ -1309,30 +1480,10 @@ Gerichts oder eine Gerichtschreiberin oder einen Gerichtsschreiber
 betrauen.
 1
 
-1/2011
-
-Befragungen im
-Zivil- und
-Strafprozess
-
 Anhörung in
 Familiensachen
 
-23
-
-271.11
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
 5. Verhandlungen
-
-Mitteilung
-der Gerichtsbesetzung
-
-Protokolle
-
-24
-
 § 71
 1
 Mit der Vorladung sind den Parteien die Besetzung des Gerichts und
@@ -1358,6 +1509,20 @@ Das Ergebnis von Augenscheinen und Tatrekonstruktionen ist nach
 Ermessen der oder des Gerichtsvorsitzenden soweit möglich durch
 Beschreibung, Zeichnungen, Pläne, Fotografien und andere Datenträger
 festzuhalten. Zu protokollieren sind insbesondere die wichtigsten Hinweise der Parteien zu den besichtigten Örtlichkeiten oder Gegenständen.
+
+1/2012
+
+Mitteilung
+der Gerichtsbesetzung
+
+Protokolle
+
+27
+
+271.11
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 5
 Bei Referentenaudienzen und in Verhandlungsabschnitten, die
 Vergleichsgesprächen dienen, braucht kein Protokoll geführt zu werden.
@@ -1375,13 +1540,15 @@ Allfällige ergänzende Ton- oder Bildaufzeichnungen sind durch die
 Gerichtskanzlei bis zur Rechtskraft des Entscheids aufzubewahren;
 anschliessend sind sie zu vernichten.
 
-1/2011
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
-271.11
-
 6. Beratung und Entscheid
+
+Urteilsberatung
+
+Ausfertigung der
+Entscheide
+
+28
+
 § 73
 1
 Die Urteilsberatung wird unmittelbar nach Abschluss der Verhandlung
@@ -1393,6 +1560,7 @@ Werden an der Verhandlung Beweise abgenommen oder in den
 Parteivorträgen neue rechtliche Aspekte vorgetragen, ist die Beratung zu
 verschieben, wenn ein Mitglied des Gerichts es verlangt.
 § 74
+1
 Das Rubrum der Entscheide beginnt mit dem Kantonswappen und der
 Bezeichnung des Gerichts. Im Rubrum sind ausserdem die Besetzung des
 Gerichts, Ort und Datum des Entscheids, der Prozessgegenstand und die
@@ -1410,9 +1578,14 @@ Einsprachesachen eine Kopie des Strafbefehls beizufügen.
 Ausländische Staatsangehörige sind in Scheidungssachen in geeigneter
 Form darauf hinzuweisen, dass sie selbst für den Registereintrag in ihrer
 Heimat besorgt sein müssen.
-5
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
+271.11
+
 In jedem Entscheid ist das Datum der Spedition anzugeben.
-6
 Die Entscheide werden von der oder dem Gerichtsvorsitzenden und von
 der Gerichtsschreiberin oder vom Gerichtsschreiber unterzeichnet. Die
 Unterzeichnung
@@ -1427,31 +1600,8 @@ erfolgen.
 7
 Entscheidet eine Behörde endgültig, hat sie im Rechtsmittelvermerk auf
 die Möglichkeit der Verfassungsbeschwerde hinzuweisen.
-1
-
-1/2011
-
-Urteilsberatung
-
-Ausfertigung der
-Entscheide
-
-25
-
-271.11
-
-Begründung
-der Entscheide
-
-Zirkularentscheide
-
-Zustellung und
-Publikation der
-Entscheide
-
-26
-
-Zivil- und Strafrechtspflege - V des Obergerichts
+5
+6
 
 § 75
 Die Gerichtsschreiberin oder der Gerichtsschreiber verfasst möglichst
@@ -1480,102 +1630,102 @@ mit Rücksicht auf die Interessen der Gegenpartei, insbesondere in
 Familiensachen, in abgekürzter Form erfolgen. Alsdann ist in der
 Publikation zu vermerken, dass der vollständige Wortlaut des Dispositivs
 bei der Gerichtskanzlei eingesehen oder von der betroffenen Partei angefordert werden kann, und dass die Rechtskraft des Urteilsspruchs eintritt,
-wenn innert zehn Tagen nach Publikation kein schriftlich begründetes
-Urteil verlangt wird.
-5
-Bei der Publikation von Urteilen in Strafsachen sind die Namen der
-Opfer zu anonymisieren.
-6
-Die Mitteilung rechtskräftiger Strafentscheide an die Strafvollzugsbehörde erfolgt durch die zuständige Staatsanwaltschaft.
 1
 
-1/2011
+1/2012
 
-Zivil- und Strafrechtspflege - V des Obergerichts
+Begründung
+der Entscheide
 
-§ 78
-Die Gerichtsschreiberinnen und Gerichtsschreiber sorgen für eine
-ordnungsgemässe Zustellung der Entscheide entsprechend den
-Bestimmungen des Bundesrechts und der Informationsverordnung des
-Obergerichts 1).
-2
-Die Bezirksgerichte teilen den Friedensrichterämtern und der
-Schlichtungsbehörde gemäss Gleichstellungsgesetz 2), wenn diese im Verfahren die Vermittlung durchgeführt haben, materielle Entscheide in
-geeigneter Form mit.
-1
+Zirkularentscheide
+
+Zustellung und
+Publikation der
+Entscheide
+
+29
 
 271.11
 
+Zivil- und Strafrechtspflege - V des Obergerichts
+
+wenn innert zehn Tagen nach Publikation kein schriftlich begründetes
+Urteil verlangt wird.
+1)5 Die Publikation von Urteilen in Strafsachen kann aus triftigen Gründen
+in abgekürzter Form erfolgen; Absatz 4 findet sinngemäss Anwendung. In
+jedem Fall sind die Namen der Opfer zu anonymisieren.
+6
+Die Mitteilung rechtskräftiger Strafentscheide an die Strafvollzugsbehörde erfolgt durch die zuständige Staatsanwaltschaft.
+
 Mitteilungen
 
+§ 78
+1
+Die Gerichtsschreiberinnen und Gerichtsschreiber sorgen für eine
+ordnungsgemässe Zustellung der Entscheide entsprechend den
+Bestimmungen des Bundesrechts und der Informationsverordnung des
+Obergerichts 2).
+2
+Die Bezirksgerichte teilen den Friedensrichterämtern und der
+Schlichtungsbehörde gemäss Gleichstellungsgesetz 3), wenn diese im Verfahren die Vermittlung durchgeführt haben, materielle Entscheide in
+geeigneter Form mit.
+
 7. Rechtsmittelverfahren
+
+Aktenüberweisung
+an die Rechtsmittelinstanz
+
 § 79
 1
-Der Rechtsmittelinstanz sind die Verfahrensakten mit einem
-Aktenverzeichnis und einem Vermerk über die für die Wahrung der
-Rechtsmittelfrist massgebenden Daten zu übersenden.
-2
-Der Berufungsinstanz ist gleichzeitig in einem Schnellhefter eine in
-chronologischer Reihenfolge gefasste Zusammenstellung aller in der
-Sache ergangenen Verhandlungsprotokolle und Entscheide sowie des
-motivierten verfahrenserledigenden Entscheids zu übersenden, zusammen
-mit der allfälligen Berufungsanmeldung und mit einem zusätzlichen
-Vermerk über den Streitwert und allfällige Gründe für eine
-Sicherheitsleistung.
+Der Rechtsmittelinstanz sind die Verfahrensakten mit einem Aktenverzeichnis und einem Vermerk über die für die Wahrung der Rechtsmittelfrist massgebenden Daten zu übersenden.
+1)2 Der Berufungsinstanz ist im ordentlichen und vereinfachten Verfahren
+gleichzeitig in einem Schnellhefter eine in chronologischer Reihenfolge
+gefasste Zusammenstellung aller in der Sache ergangenen Verhandlungsprotokolle und Entscheide sowie des motivierten verfahrenserledigenden
+Entscheids zu übersenden, in Strafsachen zusammen mit der allfälligen
+Berufungsanmeldung und in Zivilsachen mit einem zusätzlichen Vermerk
+über den Streitwert und allfällige Gründe für eine Sicherheitsleistung.
+
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+2) 271.1
+3) SR 151.1
+
+30
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
+271.11
+
+Verfahrens- oder Parteiakten, die aus Geheimhaltungsgründen einer Partei oder den Parteien nicht zugänglich gemacht werden dürfen, wie Unterlagen über Geschäftsgeheimnisse oder Kindesanhörungen, sind deutlich
+als solche zu beschriften und der Rechtsmittelinstanz als separates Faszikel zu überweisen.
 3
-Verfahrens- oder Parteiakten, die aus Geheimhaltungsgründen einer
-Partei oder den Parteien nicht zugänglich gemacht werden dürfen, wie
-Unterlagen über Geschäftsgeheimnisse oder Kindesanhörungen, sind
-deutlich als solche zu beschriften und der Rechtsmittelinstanz als
-separates Faszikel zu überweisen.
+
 § 80
 Die Rechtsmittelinstanz gibt nach Rechtskraft ihres Entscheids die
 erstinstanzlichen Verfahrensakten an die Vorinstanz zurück. Die Rückgabe
 kann aus triftigen Gründen früher erfolgen, insbesondere bei Rückweisungen und wenn die Akten dringend für andere Verfahren benötigt
 werden.
-
-Aktenüberweisung
-an die Rechtsmittelinstanz
-
-Aktenrückgabe
-durch die Rechtsmittelinstanz
-
-1) 271.1
-2) SR 151.1
-
-1/2011
-
-27
-
-271.11
-
-Entscheide
-oberer Instanzen
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
 § 81
 Die Präsidien der Gerichte informieren die Mitglieder und
 Ersatzmitglieder sowie die Gerichtschreiberinnen und Gerichtsschreiber
 ihres Gerichts in angemessener Form über die Entscheide der oberen
 Instanzen.
 
+Aktenrückgabe
+durch die Rechtsmittelinstanz
+
+Entscheide
+oberer Instanzen
+
 IV. Praktikum bei den Gerichten
-Zweck
-
-Dauer
-
-Praktikumsstellen
-
-Einsatz
-
-28
-
 § 82
 1
 Das Gerichtspraktikum soll Personen, die sich auf die Anwaltsprüfung
-vorbereiten, eine möglichst umfassende Einarbeitung in die
-Amtsgeschäfte der Gerichte ermöglichen.
+vorbereiten, eine möglichst umfassende Einarbeitung in die Amtsgeschäfte der Gerichte ermöglichen.
 2
 Personen, welche noch nicht über einen Abschluss der Master-Stufe
 verfügen, dürfen nur mit Einwilligung des Obergerichtspräsidiums in
@@ -1585,13 +1735,38 @@ Das Gerichtspraktikum soll in der Regel nicht weniger als sechs Monate
 und nicht länger als ein Jahr dauern. Ferien und andere Abwesenheiten
 werden nicht eingerechnet.
 § 84
-1
 Die Zahl der Praktikantinnen und Praktikanten eines Gerichts darf die
 Anzahl der Berufsrichterinnen und Berufsrichter nicht übersteigen; das
 Obergerichtspräsidium kann Ausnahmen bewilligen.
+1
+
+1/2012
+
+Zweck
+
+Dauer
+
+Praktikumsstellen
+
+31
+
+271.11
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 2
 Über die Anstellung von Praktikantinnen und Praktikanten ist dem
 Obergericht Kenntnis zu geben.
+
+Einsatz
+
+Stellung
+
+Besoldung
+und Arbeitsbestätigung
+
+32
+
 § 85
 1
 Das Präsidium des Gerichts bestimmt die Person, welche in erster Linie
@@ -1602,13 +1777,7 @@ Praktikantinnen oder Praktikanten sind in allen Verfahrensarten mit der
 Vorbereitung von Entscheiden zu betrauen. Die ausbildende Person leitet
 sie dabei an, prüft die abgelieferten Entwürfe und Arbeiten und bespricht
 sie mit ihnen.
-
-1/2011
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
-271.11
-
+3
 Den Praktikantinnen und Praktikanten ist nach Studium der
 entsprechenden Prozessakten die Teilnahme an den Verhandlungen und
 Beratungen des Gerichts zu gestatten. Alsdann haben sie beratende
@@ -1616,9 +1785,8 @@ Stimme.
 4
 Sofern Praktikantinnen und Praktikanten bereits über genügend
 Erfahrung verfügen, können sie als ausserordentliche Gerichtsschreiberinnen oder Gerichtsschreiber eingesetzt werden.
-3
-
 § 86
+1
 Die Praktikantinnen und Praktikanten unterstehen dem Amtsgeheimnis;
 sie sind auf die entsprechenden Pflichten ausdrücklich aufmerksam zu
 machen.
@@ -1628,9 +1796,8 @@ ausserordentliche Gerichtsschreiberinnen oder Gerichtschreiber eingesetzt
 werden, nicht unterschriftsberechtigt.
 3
 Für ihre Rechtsstellung gelten die personalrechtlichen Bestimmungen.
-1
-
 § 87
+1
 Die Besoldung der Praktikantinnen und Praktikanten richtet sich nach
 den Bestimmungen der Besoldungsverordnung.
 2
@@ -1640,7 +1807,10 @@ Obergerichtspräsidiums abgewichen werden.
 Beim Austritt ist der Praktikantin oder dem Praktikanten eine
 Bescheinigung über die Art und Dauer der Tätigkeit auszustellen. Auf
 Wunsch hat sich die Bescheinigung über Leistung und Verhalten auszusprechen.
-1
+
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
 
 § 88
 1
@@ -1657,22 +1827,7 @@ Gerichts zu gestatten. Es können ihnen Rechtsfragen zur Abklärung und
 einfache Fälle zur Vorbereitung von Referaten oder Entscheiden
 aufgegeben werden. Zu ihrer Betreuung kann eine erfahrene Praktikantin
 oder ein erfahrener Praktikant eingesetzt werden.
-
-1/2011
-
-Stellung
-
-Besoldung
-und Arbeitsbestätigung
-
-Volontariate
-
-29
-
-271.11
-
-Zivil- und Strafrechtspflege - V des Obergerichts
-
+4
 Volontärinnen und Volontäre sind über einen Pool bei der Finanzverwaltung gegen Unfall versichert.
 5
 Volontärinnen und Volontäre unterstehen dem Amtsgeheimnis; sie sind
@@ -1680,18 +1835,12 @@ auf die entsprechenden Pflichten ausdrücklich aufmerksam zu machen.
 6
 Beim Austritt ist der Volontärin oder dem Volontär eine Bescheinigung
 über Art und Dauer der Tätigkeit auszustellen.
-4
+
+271.11
+
+Volontariate
 
 V. Betreibungs- und Konkurswesen
-Durchführung der
-Konkurse
-
-Weitere Aufgaben
-des Konkursamts
-und Betreibungsinspektorats
-
-30
-
 § 89
 1
 Die Konkurse werden vom Konkursamt und Betreibungsinspektorat
@@ -1700,12 +1849,28 @@ durchgeführt. Dieses führt ein Verzeichnis über sämtliche Konkurse.
 Das Konkursamt und Betreibungsinspektorat kann ausnahmsweise zur
 Besorgung einzelner Arbeiten im Konkursverfahren Betreibungsbeamtinnen oder Betreibungsbeamte sowie Substitutinnen oder Substituten einsetzen. Sie sind in diesem Umfang für das Konkursamt und Betreibungsinspektorat unterschriftsberechtigt.
 § 90
-1
 Das Konkursamt und Betreibungsinspektorat ist den Betreibungsämtern
 bei komplizierten Amtsgeschäften behilflich.
 2
 Es kann der Aufsichtsbehörde im Betreibungswesen den Erlass
 allgemeiner Weisungen vorschlagen.
+1
+
+1/2012
+
+Durchführung der
+Konkurse
+
+Weitere Aufgaben
+des Konkursamts
+und Betreibungsinspektorats
+
+33
+
+271.11
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 3
 Es kann von der Aufsichtsbehörde zur Begutachtung betreibungsrechtlicher Probleme und zur Vernehmlassung bei Beschwerden gegen die
 Betreibungsämter sowie zur Beratung bei allen mit dem
@@ -1720,18 +1885,25 @@ Register über die Eigentumsvorbehalte und das Register über die Viehverschreib
 der Buchhaltung mit den laufenden Geschäften und den Belegen
 kontrollieren. Die Aufgaben der Finanzkontrolle bleiben vorbehalten.
 
-1/2011
+Stellvertretung
+der Betreibungsämter
 
-Zivil- und Strafrechtspflege - V des Obergerichts
+Praktikanten
+
+Existenzminimum
+
+Gewerbsmässige
+Vertretung
+
+34
 
 § 91
+1
 Das Obergericht regelt die Stellvertretung der Betreibungsämter durch
 Beschluss.
 2
 Die Stellvertretungsregelung wird auf der Webseite des Obergerichts im
 Internet publiziert.
-1
-
 § 92
 Das Obergerichtspräsidium bezeichnet jene Betreibungsämter, welche
 berechtigt und verpflichtet sind, Praktikantinnen und Praktikanten zu Ausbildungszwecken zu beschäftigen.
@@ -1746,35 +1918,42 @@ Vertretungstätigkeit verbieten, wenn sie wegen Vermögensdelikten
 vorbestraft ist, erfolglos betrieben wurde oder mutwillig oder leichtfertig
 Beschwerden einreichte.
 
+1/2012
+
+Zivil- und Strafrechtspflege - V des Obergerichts
+
 271.11
-
-Stellvertretung
-der Betreibungsämter
-
-Praktikanten
-
-Existenzminimum
-
-Gewerbsmässige
-Vertretung
 
 VI. Ausführungs- und Schlussbestimmungen
 § 95
 Weisungen, welche das Obergericht zur Sicherung einer einheitlichen
 Rechtsanwendung im Bereich der Prozessordnungen erlässt, werden auf
 der Webseite des Obergerichts im Internet publiziert.
+§ 95a 1)
+Die Präsidien der Bezirksgerichte visieren die Statistik der Geschäftsfälle
+der Friedensrichterämter, welche nicht mit einem Betreibungsamt kombiniert sind.
 
 Weisungen des
 Obergerichts
 
-§ 96 1)
+Nicht
+kombinierte
+Ämter
+
+§ 96 2)
 § 97
 Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
 
 Inkrafttreten
 
-1) Aufhebung bisherigen Rechtes, ABl. 2010, Seite 1494.
+1) Fassung gemäss V des Obergerichts vom 23. November 2011, in Kraft gesetzt
 
-1/2011
+auf den 1. Januar 2012.
 
-31
+2) Aufhebung bisherigen Rechtes, ABl. 2010, Seite 1494 und ABl. 2011, Seite
+
+3000.
+
+1/2012
+
+35
