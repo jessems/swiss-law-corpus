@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1955/871_893_899"
 title: "Bundesgesetz vom 25. Juni 1954 über die Erfindungspatente (Patentgesetz, PatG)"
 short: "PatG"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20110701-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1955/871_893_899/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1955-871_893_899-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 232.14
 
 (Patentgesetz, PatG)1
-vom 25. Juni 1954 (Stand am 1. Juli 2011)
+vom 25. Juni 1954 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 64 und 64bis der Bundesverfassung2,3
@@ -117,8 +117,7 @@ die guten Sitten verstossen würde. Insbesondere werden keine Patente
 erteilt für:
 a.
 
-Verfahren zum Klonen menschlicher Lebewesen und die
-damit gewonnenen Klone;
+Verfahren zum Klonen menschlicher Lebewesen und die damit gewonnenen Klone;
 
 b.
 
@@ -173,9 +172,9 @@ menschlichen oder am tierischen Körper angewendet werden;
 b.
 
 Pflanzensorten und Tierrassen und im Wesentlichen biologische Verfahren zur Züchtung von Pflanzen und Tieren; unter
-Vorbehalt von Absatz 1 patentierbar sind jedoch mikrobiologische oder sonstige technische Verfahren und die damit
-gewonnenen Erzeugnisse sowie Erfindungen, deren Gegenstand Pflanzen oder Tiere sind und deren Ausführung technisch nicht auf eine bestimmte Pflanzensorte oder Tierrasse
-beschränkt ist.
+Vorbehalt von Absatz 1 patentierbar sind jedoch mikrobiologische oder sonstige technische Verfahren und die damit gewonnenen Erzeugnisse sowie Erfindungen, deren Gegenstand
+Pflanzen oder Tiere sind und deren Ausführung technisch
+nicht auf eine bestimmte Pflanzensorte oder Tierrasse beschränkt ist.
 
 Art. 3
 C. Recht auf
@@ -311,14 +310,12 @@ Ist die Erfindung innerhalb von sechs Monaten vor dem Anmeldeoder dem Priorität
 sie unmittelbar oder mittelbar zurückgeht:20
 a.
 
-auf einen offensichtlichen Missbrauch zum Nachteil des
-Patentbewerbers oder seines Rechtsvorgängers oder
+auf einen offensichtlichen Missbrauch zum Nachteil des Patentbewerbers oder seines Rechtsvorgängers oder
 
 b.
 
-auf die Tatsache, dass der Patentbewerber oder sein Rechtsvorgänger die Erfindung auf einer offiziellen oder offiziell
-anerkannten internationalen Ausstellung im Sinne des Übereinkommens vom 22. November 192821 über die internationalen Ausstellungen zur Schau gestellt hat, und er dies bei der
-Einreichung des Patentgesuches erklärt und durch einen genügenden Ausweis rechtzeitig belegt hat.
+auf die Tatsache, dass der Patentbewerber oder sein Rechtsvorgänger die Erfindung auf einer offiziellen oder offiziell anerkannten internationalen Ausstellung im Sinne des Übereinkommens vom 22. November 192821 über die internationalen
+Ausstellungen zur Schau gestellt hat, und er dies bei der Einreichung des Patentgesuches erklärt und durch einen genügenden Ausweis rechtzeitig belegt hat.
 
 SR 0.232.142.2
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
@@ -458,8 +455,7 @@ Zwecken vorgenommen werden;
 b.
 
 Handlungen zu Forschungs- und Versuchszwecken, die der
-Gewinnung von Erkenntnissen über den Gegenstand der
-Erfindung einschliesslich seiner Verwendungen dienen; insbesondere ist jede wissenschaftliche Forschung am Gegenstand
+Gewinnung von Erkenntnissen über den Gegenstand der Erfindung einschliesslich seiner Verwendungen dienen; insbesondere ist jede wissenschaftliche Forschung am Gegenstand
 der Erfindung frei;
 
 c.
@@ -494,8 +490,7 @@ die Benützung biologischen Materials zum Zweck der Züchtung oder der Entdeckun
 
 f.
 
-biologisches Material, das im Bereich der Landwirtschaft
-zufällig oder technisch nicht vermeidbar gewonnen wird.
+biologisches Material, das im Bereich der Landwirtschaft zufällig oder technisch nicht vermeidbar gewonnen wird.
 
 2 Abreden, welche die Befugnisse nach Absatz 1 einschränken oder
 
@@ -527,9 +522,8 @@ eine weitere Vermehrung verwendet werden. Artikel 35a bleibt vorbehalten.
 
 Europäischen Wirtschaftsraums in Verkehr gebracht oder ihrem
 Inverkehrbringen ausserhalb des Europäischen Wirtschaftsraums
-zugestimmt und hat der Patentschutz für die funktionelle Beschaffenheit der Ware nur untergeordnete Bedeutung, so darf die Ware
-gewerbsmässig eingeführt werden. Die untergeordnete Bedeutung
-wird vermutet, wenn der Patentinhaber nicht das Gegenteil glaubhaft
+zugestimmt und hat der Patentschutz für die funktionelle Beschaffenheit der Ware nur untergeordnete Bedeutung, so darf die Ware gewerbsmässig eingeführt werden. Die untergeordnete Bedeutung wird
+vermutet, wenn der Patentinhaber nicht das Gegenteil glaubhaft
 macht.
 5 Ungeachtet der Absätze 1–4 bleibt die Zustimmung des Patentinha-
 
@@ -641,8 +635,7 @@ wenn der Inhaber in schriftlicher Eingabe an das Institut darauf verzichtet;
 
 b.
 
-wenn eine fällig gewordene Jahresgebühr nicht rechtzeitig
-bezahlt wird.41
+wenn eine fällig gewordene Jahresgebühr nicht rechtzeitig bezahlt wird.41
 
 2 …42
 
@@ -1637,8 +1630,7 @@ einen oder mehrere Patentansprüche;
 
 d.
 
-die Zeichnungen, auf die sich die Beschreibung oder die
-Patentansprüche beziehen;
+die Zeichnungen, auf die sich die Beschreibung oder die Patentansprüche beziehen;
 
 e.
 
@@ -1687,12 +1679,10 @@ von traditionellem Wissen indigener oder lokaler Gemeinschaften über genetische
 oder der Patentbewerber Zugang hatte, sofern die Erfindung
 direkt auf solchem Wissen beruht.
 
-2 Ist
+2 Ist die Quelle weder dem Erfinder noch dem Patentbewerber be-
 
-die Quelle weder dem Erfinder noch dem Patentbewerber
-bekannt, so muss der Patentbewerber dies schriftlich bestätigen.
+kannt, so muss der Patentbewerber dies schriftlich bestätigen.
 Art. 50
-
 B. Offenbarung
 der Erfindung
 I. Im
@@ -1893,8 +1883,7 @@ wenn das frühere Gesuch zur Zeit der Einreichung des Teilgesuches noch hängig 
 
 c.
 
-soweit sein Gegenstand nicht über den Inhalt des früheren
-Gesuches in der ursprünglich eingereichten Fassung hinausgeht.
+soweit sein Gegenstand nicht über den Inhalt des früheren Gesuches in der ursprünglich eingereichten Fassung hinausgeht.
 
 2 …128
 
@@ -2120,8 +2109,7 @@ die Löschung des Patents im Patentregister;
 
 d.
 
-die im Register eingetragenen Änderungen im Bestand des
-Patents und im Recht am Patent.147
+die im Register eingetragenen Änderungen im Bestand des Patents und im Recht am Patent.147
 
 2 …148
 3 Das Institut bestimmt das Publikationsorgan.149
@@ -2247,8 +2235,7 @@ A. Haftungstatbestände
 Gemäss den nachfolgenden Bestimmungen kann zivil- und strafrechtlich zur Verantwortung gezogen werden:
 a.
 
-wer die patentierte Erfindung widerrechtlich benützt; als
-Benützung gilt auch die Nachahmung;
+wer die patentierte Erfindung widerrechtlich benützt; als Benützung gilt auch die Nachahmung;
 
 b.157 wer sich weigert, der zuständigen Behörde Herkunft und
 Menge der in seinem Besitz befindlichen Erzeugnisse, die widerrechtlich hergestellt oder in Verkehr gebracht worden sind,
@@ -2437,8 +2424,7 @@ begangen hat;
 4.169 dass ein bestimmtes Patent gegenüber dem Kläger kraft Gesetzes unwirksam ist;
 5.
 
-dass für zwei bestimmte Patente die Voraussetzungen von
-Artikel 36 für die Erteilung einer Lizenz vorliegen oder nicht
+dass für zwei bestimmte Patente die Voraussetzungen von Artikel 36 für die Erteilung einer Lizenz vorliegen oder nicht
 vorliegen;
 
 6.
@@ -2489,20 +2475,59 @@ Art. 77173
 E. Vorsorgliche
 Massnahmen
 
-Ersucht eine Person um die Anordnung vorsorglicher Massnahmen, so
+1 Ersucht eine Person um Anordnung vorsorglicher Massnahmen, so
+
 kann sie insbesondere verlangen, dass das Gericht anordnet:
+a.
+
+Massnahmen zur Beweissicherung, zur Wahrung des bestehenden Zustandes oder zur vorläufigen Vollstreckung von Unterlassungs- und Beseitigungsansprüchen;
+
 a.
 
 eine genaue Beschreibung:
 1. der angeblich widerrechtlich angewendeten Verfahren,
-2. der hergestellten Erzeugnisse und der zur Herstellung
-dienenden Einrichtungen und Geräte; oder
+2. der angeblich widerrechtlich hergestellten Erzeugnisse
+sowie der zur Herstellung dienenden Hilfsmittel; oder
 
 b.
 
 die Beschlagnahme dieser Gegenstände.
 
+2 Beantragt eine Partei eine Beschreibung, so hat sie glaubhaft zu
+
+machen, dass ein ihr zustehender Anspruch verletzt ist oder eine
+Verletzung zu befürchten ist.
+3 Macht die Gegenpartei geltend, dass es sich um Fabrikations- oder
+
+Geschäftsgeheimnisse handelt, so trifft das Gericht die erforderlichen
+Massnahmen zu deren Wahrung. Es kann die antragstellende Partei
+von der Teilnahme an der Durchführung der Beschreibung ausschliessen.
+4 Die Beschreibung mit oder ohne Beschlagnahme wird von einem
+
+Mitglied des Bundespatentgerichts durchgeführt, nötigenfalls unter
+Beizug einer sachverständigen Person. Soweit erforderlich, erfolgt sie
+in Zusammenarbeit mit den zuständigen kantonalen Instanzen.
+5 Bevor
+
+die antragstellende Partei vom Ergebnis der Beschreibung
+Kenntnis nimmt, erhält die Gegenpartei Gelegenheit zur Stellungnahme.
 Art. 78174
+
+172
+
+Aufgehoben durch Anhang 1 Ziff. II 12 der Zivilprozessordnung vom 19. Dez. 2008,
+mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+173 Fassung gemäss Anhang Ziff. 4 des Patentgerichtsgesetzes vom 20. März 2009, in Kraft
+seit 1. Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
+174 Aufgehoben durch Anhang Ziff. 11 des Gerichtsstandsgesetzes vom 24. März 2000
+(AS 2000 2355; BBl 1999 2829).
+
+38
+
+Erfindungspatente. BG
+
+232.14
+
 Art. 79 und 80175
 
 3. Abschnitt:
@@ -2521,32 +2546,6 @@ Tag, an welchem dem Verletzten der Täter bekannt wurde.
 
 der Täter gewerbsmässig, so wird er von Amtes wegen
 verfolgt. Die Strafe ist Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe. Mit der Freiheitsstrafe ist eine Geldstrafe zu verbinden.177
-
-172
-173
-174
-175
-176
-177
-
-38
-
-Aufgehoben durch Anhang 1 Ziff. II 12 der Zivilprozessordnung vom 19. Dez. 2008,
-mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Fassung gemäss Anhang 1 Ziff. II 12 der Zivilprozessordnung vom 19. Dez. 2008,
-in Kraft seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Aufgehoben durch Anhang Ziff. 11 des Gerichtsstandsgesetzes vom 24. März 2000
-(AS 2000 2355; BBl 1999 2829).
-Aufgehoben durch Anhang 1 Ziff. II 12 der Zivilprozessordnung vom 19. Dez. 2008,
-mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-
-Erfindungspatente. BG
-
-232.14
 
 Art. 81a178
 II. Falsche
@@ -2568,15 +2567,39 @@ Patentschutz für die Erzeugnisse oder Waren besteht, wird mit Busse
 bestraft. 180
 2 Der Richter kann die Veröffentlichung des Urteils anordnen.
 
+175
+176
+177
+178
+179
+180
+
+Aufgehoben durch Anhang 1 Ziff. II 12 der Zivilprozessordnung vom 19. Dez. 2008,
+mit Wirkung seit 1. Jan. 2011 (AS 2010 1739; BBl 2006 7221).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551; BBl 2006 1).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551; BBl 2006 1).
+Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551; BBl 2006 1).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551; BBl 2006 1).
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551; BBl 2006 1).
+
+39
+
+232.14
+
+Gewerblicher Rechtsschutz
+
 Art. 83
 B. Anwendbarkeit der
 allgemeinen
 Bestimmungen
 des StGB
 
-Die allgemeinen Bestimmungen des Strafgesetzbuches181 sind
-anwendbar, soweit dieses Gesetz keine abweichenden Vorschriften
-enthält.
+Die allgemeinen Bestimmungen des Strafgesetzbuches181 sind anwendbar, soweit dieses Gesetz keine abweichenden Vorschriften enthält.
 
 C. Gerichtsstand
 
@@ -2600,32 +2623,21 @@ allgemeinen
 
 1 Die Verfolgung und Beurteilung einer strafbaren Handlung ist Sache
 
-der kantonalen Behörden.
-2 Urteile, Strafbescheide der Verwaltungsbehörden und Einstellungs-
-
-beschlüsse sind ohne Verzug in vollständiger Ausfertigung unentgeltlich der Bundesanwaltschaft mitzuteilen.
-
-178
-
-Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-179 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-180 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-181 SR 311.0
-
-39
-
-232.14
-
-Gewerblicher Rechtsschutz
-
-Art. 86
 II. Einrede der
 Patentnichtigkeit
 
 1 Erhebt der Angeschuldigte die Einrede der Nichtigkeit des Patents,
+
+der kantonalen Behörden.
+2 Urteile, Strafbescheide der Verwaltungsbehörden und Einstellungs-
+
+beschlüsse sind ohne Verzug in vollständiger Ausfertigung unentgeltlich der Bundesanwaltschaft mitzuteilen.
+Art. 86
+
+181
+182
+
+40
 
 so kann ihm der Richter eine angemessene Frist zur Anhebung der
 Nichtigkeitsklage unter geeigneter Androhung für den Säumnisfall
@@ -2635,6 +2647,15 @@ Patents, oder hat der Angeschuldigte Umstände glaubhaft gemacht,
 welche die Nichtigkeitseinrede als begründet erscheinen lassen, so
 kann der Richter dem Verletzten eine angemessene Frist zur Anhebung der Klage auf Feststellung der Rechtsbeständigkeit des Patents,
 ebenfalls unter geeigneter Androhung für den Säumnisfall, ansetzen.182
+
+SR 311.0
+Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551; BBl 2006 1).
+
+Erfindungspatente. BG
+
+232.14
+
 2 Wird daraufhin die Klage rechtzeitig angehoben, so ist das Strafver-
 
 fahren bis zum endgültigen Entscheid über die Klage einzustellen;
@@ -2659,8 +2680,6 @@ Art. 86b
 B. Antrag auf
 Hilfeleistung
 
-182
-
 1 Hat
 
 der Patentinhaber oder der klageberechtigte Lizenznehmer
@@ -2668,19 +2687,6 @@ konkrete Anhaltspunkte dafür, dass die Ein-, Aus- oder Durchfuhr von
 Waren bevorsteht, die ein in der Schweiz gültiges Patent verletzen, so
 kann er bei der Zollverwaltung schriftlich beantragen, die Freigabe der
 Waren zu verweigern.
-
-Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-183 Aufgehoben durch Anhang Ziff. 11 des Gerichtsstandsgesetzes vom 24. März 2000
-(AS 2000 2355; BBl 1999 2829).
-184 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
-(AS 2008 2551; BBl 2006 1).
-
-40
-
-Erfindungspatente. BG
-
-232.14
 
 2 Der Antragsteller muss alle ihm zur Verfügung stehenden Angaben
 
@@ -2700,6 +2706,20 @@ Absatz 1 den begründeten Verdacht, dass eine zur Ein-, Aus- oder
 Durchfuhr bestimmte Ware ein in der Schweiz gültiges Patent verletzt,
 so teilt sie dies einerseits dem Antragsteller und andererseits dem
 Anmelder, Besitzer oder Eigentümer der Ware mit.
+
+183
+
+Aufgehoben durch Anhang Ziff. 11 des Gerichtsstandsgesetzes vom 24. März 2000
+(AS 2000 2355; BBl 1999 2829).
+184 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
+(AS 2008 2551; BBl 2006 1).
+
+41
+
+232.14
+
+Gewerblicher Rechtsschutz
+
 2 Sie behält die Ware bis höchstens zehn Werktage vom Zeitpunkt der
 
 Mitteilung nach Absatz 1 an zurück, damit der Antragsteller vorsorgliche Massnahmen erwirken kann.
@@ -2741,13 +2761,6 @@ rung seiner Fabrikations- oder Geschäftsgeheimnisse bei der Besichtigung anwese
 
 Besitzers oder Eigentümers die Übergabe von Proben oder Mustern
 verweigern.
-
-41
-
-232.14
-
-Gewerblicher Rechtsschutz
-
 Art. 86f
 F. Antrag
 auf Vernichtung
@@ -2767,6 +2780,13 @@ der Mitteilung nach Artikel 86c Absatz 1 mit.
 3 Der Antrag auf Vernichtung führt nicht dazu, dass die Fristen nach
 
 Artikel 86c Absätze 2 und 3 zur Erwirkung vorsorglicher Massnahmen verlängert werden.
+
+42
+
+Erfindungspatente. BG
+
+232.14
+
 Art. 86g
 II. Zustimmung
 
@@ -2802,13 +2822,6 @@ V. Kosten
 2 Über die Kosten für die Entnahme und Aufbewahrung von Proben
 
 oder Mustern nach Artikel 86h entscheidet das Gericht im Zusammenhang mit der Beurteilung der Schadenersatzansprüche nach Artikel 86i Absatz 1.
-
-42
-
-Erfindungspatente. BG
-
-232.14
-
 Art. 86k
 G. Haftungserklärung und
 Schadenersatz
@@ -2823,6 +2836,12 @@ deren Stelle kann die Zollverwaltung vom Antragsteller in begründeten Fällen e
 der Ware und die Entnahme von Proben oder Mustern entstanden ist,
 ersetzen, wenn vorsorgliche Massnahmen nicht angeordnet werden
 oder sich als unbegründet erweisen.
+
+43
+
+232.14
+
+Gewerblicher Rechtsschutz
 
 Vierter Titel: …
 Art. 8790185
@@ -2844,6 +2863,8 @@ Art. 107–108192
 
 192
 
+44
+
 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008
 (AS 2008 2551; BBl 2006 1).
 Aufgehoben durch Anhang Ziff. 10 des BG vom 4. Okt. 1991 (AS 1992 288;
@@ -2859,11 +2880,9 @@ Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008
 (AS 2008 2551; BBl 2006 1).
 Aufgehoben durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 
-43
+Erfindungspatente. BG
 
 232.14
-
-Gewerblicher Rechtsschutz
 
 Fünfter Titel:
 Europäische Patentanmeldungen und europäische
@@ -2905,8 +2924,6 @@ I. Wirkungen199
 198
 199
 
-44
-
 Die europäische Patentanmeldung, für die der Anmeldetag feststeht,
 und das europäische Patent haben in der Schweiz dieselbe Wirkung
 wie ein beim Institut vorschriftsmässig eingereichtes Patentgesuch und
@@ -2929,9 +2946,11 @@ Fassung gemäss Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte z
 Revision des Europäischen Patentübereinkommens und über die Änderung des
 Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479, BBl 2005 3773).
 
-Erfindungspatente. BG
+45
 
 232.14
+
+Gewerblicher Rechtsschutz
 
 Art. 110a200
 II. Änderungen
@@ -2978,6 +2997,8 @@ B. Veröffentlichungen
 204
 205
 
+46
+
 Die Eintragungen im schweizerischen Register für europäische Patente werden vom Institut veröffentlicht.
 
 Eingefügt durch Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte zur
@@ -2995,11 +3016,9 @@ Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 Fassung gemäss Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997; BBl 1976 II 1).
 
-45
-
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente. BG
 
 Art. 119206
 Art. 120207
@@ -3016,8 +3035,7 @@ Patentgesuch umgewandelt werden:
 a.210 im Falle von Artikel 135 Absatz 1 Buchstabe a des Europäischen Patentübereinkommens;
 b.
 
-bei Versäumnis der Frist nach Artikel 14 Absatz 2 des Europäischen Patentübereinkommens, wenn die Anmeldung
-ursprünglich in italienischer Sprache eingereicht worden ist;
+bei Versäumnis der Frist nach Artikel 14 Absatz 2 des Europäischen Patentübereinkommens, wenn die Anmeldung ursprünglich in italienischer Sprache eingereicht worden ist;
 
 c.
 
@@ -3050,8 +3068,6 @@ der europäischen Patentanmeldung oder des europäischen Patentes, die beim Euro
 212
 213
 
-46
-
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 Aufgehoben durch Anhang Ziff. 4 des BG vom 24. März 1995 über Statut und Aufgaben
 des Eidgenössischen Instituts für Geistiges Eigentum (AS 1995 5050; BBl 1994 III 964).
@@ -3072,9 +3088,11 @@ Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997; BBl 1976 II 1).
 
+47
+
 232.14
 
-Erfindungspatente. BG
+Gewerblicher Rechtsschutz
 
 3 Die mit der europäischen Patentanmeldung erworbenen Rechte blei-
 
@@ -3136,11 +3154,11 @@ Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 217 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997; BBl 1976 II 1).
 
-47
+48
 
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente. BG
 
 Art. 126218
 II. Vorrang des
@@ -3160,15 +3178,13 @@ I. Beschränkung
 des Teilverzichts
 
 Ein teilweiser Verzicht auf das europäische Patent kann nicht beantragt werden, solange beim Europäischen Patentamt gegen dieses
-Patent ein Einspruch möglich oder über einen Einspruch, eine
-Beschränkung oder einen Widerruf noch nicht rechtskräftig entschieden worden ist.
+Patent ein Einspruch möglich oder über einen Einspruch, eine Beschränkung oder einen Widerruf noch nicht rechtskräftig entschieden
+worden ist.
 Art. 128220
 
 II. Aussetzen
 des Verfahrens
 a. Zivilrechtsstreitigkeiten
-
-218
 
 Der Richter kann das Verfahren, insbesondere das Urteil aussetzen,
 wenn:
@@ -3187,9 +3203,9 @@ rechtskräftig entschieden worden ist;
 c.
 
 das Europäische Patentamt über einen Antrag auf Überprüfung
-einer Entscheidung nach Artikel 112a des Europäischen
-Patentübereinkommens noch nicht rechtskräftig entschieden
-hat.
+einer Entscheidung nach Artikel 112a des Europäischen Patentübereinkommens noch nicht rechtskräftig entschieden hat.
+
+218
 
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997; BBl 1976 II 1).
@@ -3202,11 +3218,11 @@ Fassung gemäss Art. 2 des BB vom 16. Dez. 2005 über die Genehmigung der Akte z
 Revision des Europäischen Patentübereinkommens und über die Änderung des
 Patentgesetzes, in Kraft seit 13. Dez. 2007 (AS 2007 6479; BBl 2005 3773).
 
-48
-
-Erfindungspatente. BG
+49
 
 232.14
+
+Gewerblicher Rechtsschutz
 
 Art. 129221
 b. Strafverfahren
@@ -3254,6 +3270,8 @@ trages geht diesem Gesetz vor.
 227
 228
 
+50
+
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997; BBl 1976 II 1).
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
@@ -3270,11 +3288,9 @@ SR 0.232.141.1
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879; BBl 1993 III 706).
 
-49
+Erfindungspatente. BG
 
 232.14
-
-Gewerblicher Rechtsschutz
 
 2. Abschnitt: In der Schweiz eingereichte Anmeldungen229
 Art. 132230
@@ -3287,11 +3303,9 @@ Art. 133231
 
 B. Verfahren
 
-1 Für
+1 Für das Verfahren vor dem Institut als Anmeldeamt gelten der Zu-
 
-das Verfahren vor dem Institut als Anmeldeamt gelten der
-Zusammenarbeitsvertrag und ergänzend dieses Gesetz.
-
+sammenarbeitsvertrag und ergänzend dieses Gesetz.
 2 Für die internationale Anmeldung ist ausser den Gebühren nach dem
 
 Zusammenarbeitsvertrag noch eine Übermittlungsgebühr an das Institut zu bezahlen.
@@ -3309,8 +3323,6 @@ A. Bestimmungs- und ausgewähltes Amt
 232
 
 233
-
-50
 
 Das Institut ist Bestimmungs- und ausgewähltes Amt im Sinne von
 Artikel 2 des Zusammenarbeitsvertrages für internationale Anmeldungen, mit denen der Schutz von Erfindungen in der Schweiz beantragt
@@ -3330,9 +3342,11 @@ Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 Fassung gemäss Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
 (AS 1995 2879; BBl 1993 III 706).
 
+51
+
 232.14
 
-Erfindungspatente. BG
+Gewerblicher Rechtsschutz
 
 Art. 135234
 B. Wirkungen
@@ -3390,6 +3404,8 @@ D. …
 
 238
 
+52
+
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997, 1978 550; BBl 1976 II 1).
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
@@ -3403,11 +3419,9 @@ Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008
 (AS 2008 2551; BBl 2006 1).
 
-51
-
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente. BG
 
 Art. 140239
 E. Verbot des
@@ -3460,8 +3474,6 @@ der Schweiz eine behördliche Genehmigung vorliegt.
 242
 243
 
-52
-
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Juni 1978
 (AS 1977 1997, 1978 550; BBl 1976 II 1).
 Eingefügt durch Ziff. I des BG vom 3. Febr. 1995, in Kraft seit 1. Sept. 1995
@@ -3473,9 +3485,11 @@ Titel eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 199
 Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 (AS 1999 1363; BBl 1998 1633).
 
+53
+
 232.14
 
-Erfindungspatente. BG
+Gewerblicher Rechtsschutz
 
 Art. 140c
 C. Anspruch
@@ -3541,11 +3555,11 @@ Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 245 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 (AS 1999 1363; BBl 1998 1633).
 
-53
+54
 
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente. BG
 
 Art. 140g
 G. Erteilung des
@@ -3600,8 +3614,6 @@ a.248 es entgegen Artikel 140b, 140c Absatz 2, 146 Absatz 1 oder
 147 Absatz 1 erteilt worden ist;
 b.
 
-246
-
 das Patent vor Ablauf seiner Höchstdauer erlischt (Art. 15);
 
 c.
@@ -3614,6 +3626,8 @@ das Patent derart eingeschränkt wird, dass dessen Ansprüche
 das Erzeugnis, für welches das Zertifikat erteilt wurde, nicht
 mehr erfassen;
 
+246
+
 Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
 (AS 2008 2551; BBl 2006 1).
 247 Aufgehoben durch Ziff. I des BG vom 22. Juni 2007, mit Wirkung seit 1. Juli 2008
@@ -3621,11 +3635,11 @@ Fassung gemäss Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
 248 Fassung gemäss Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 (AS 1999 1363; BBl 1998 1633).
 
-54
+55
 
 232.14
 
-Erfindungspatente. BG
+Gewerblicher Rechtsschutz
 
 e.
 
@@ -3665,12 +3679,12 @@ Schlusstitel: Schluss- und Übergangsbestimmungen250
 Art. 141251
 A. Ausführungsmassnahmen
 
+249
+
 1 Der
 
 Bundesrat trifft die zur Ausführung dieses Gesetzes nötigen
 Massnahmen.
-
-249
 
 Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 (AS 1999 1363; BBl 1998 1633).
@@ -3679,11 +3693,11 @@ Eingefügt durch Ziff. I des BG vom 9. Okt. 1998, in Kraft seit 1. Mai 1999
 251 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 (AS 1977 1997; BBl 1976 II 1).
 
-55
+56
 
 232.14
 
-Gewerblicher Rechtsschutz
+Erfindungspatente. BG
 
 2 Er kann insbesondere Vorschriften aufstellen über die Bildung der
 
@@ -3738,8 +3752,6 @@ Gesetzes abgeschlossen oder bestätigt worden sind.258
 257
 258
 
-56
-
 Fassung gemäss Anhang Ziff. 23 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
 in Kraft seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
 Eingefügt durch Ziff. I des BG vom 17. Dez. 1976 (AS 1977 1997; BBl 1976 II 1).
@@ -3758,9 +3770,11 @@ Eingefügt durch Ziff. I des BG vom 17. Dez. 1976, in Kraft seit 1. Jan. 1978
 Eingefügt durch Ziff. I des BG vom 22. Juni 2007, in Kraft seit 1. Juli 2008
 (AS 2008 2551; BBl 2006 1).
 
-Erfindungspatente. BG
+57
 
 232.14
+
+Gewerblicher Rechtsschutz
 
 Art. 146259
 C. Ergänzende
@@ -3814,6 +3828,8 @@ D. Übergangsbestimmung zur
 
 264
 
+58
+
 1 Für europäische Patente, die nicht in einer schweizerischen Amts-
 
 sprache veröffentlicht werden, braucht keine Übersetzung der Patentschrift nach Artikel 113 Absatz 1264 eingereicht zu werden, wenn die
@@ -3833,11 +3849,9 @@ Patentübereinkommens und über die Änderung des Patentgesetzes, in Kraft seit
 1. Mai 2008 (AS 2008 1739; BBl 2005 3773).
 AS 1977 1997
 
-57
+Erfindungspatente. BG
 
 232.14
-
-Gewerblicher Rechtsschutz
 
 mit geändertem Umfang, die Veröffentlichung des Hinweises auf die
 Entscheidung über einen Einspruch oder, im Falle der Beschränkung
@@ -3858,11 +3872,17 @@ Art. 89 Abs. 2, 90 Abs. 2 und 3, 91 Abs. 2 und 3, 96 Abs. 1 und 3, 101 Abs. 1,
 269
 270
 
-58
-
 AS 1977 1997, 1999 1363
 AS 1977 1997
 AS 1977 1997, 1999 1363
 AS 1977 1997, 1995 2879, 2007 6479
 BRB vom 18. Okt. 1955
 BRB vom 8. Sept. 1959 (AS 1959 861)
+
+59
+
+232.14
+
+60
+
+Gewerblicher Rechtsschutz
