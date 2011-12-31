@@ -4,8 +4,8 @@ sr: "172.220.113.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/747"
 title: "Ordonnance du Conseil des EPF du 18 septembre 2003 concernant les professeurs des écoles polytechniques fédérales (Ordonnance concernant les professeurs des EPF)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/747/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-747-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des écoles polytechniques fédérales
 172.220.113.40
 
 (Ordonnance sur le corps professoral des EPF)
-du 18 septembre 2003 (Etat le 1er janvier 2011)
+du 18 septembre 2003 (Etat le 1er janvier 2012)
 Approuvée par le Conseil fédéral le 26 novembre 2003
 
 Le Conseil des EPF,
@@ -402,19 +402,19 @@ Salaire
 1 Le salaire initial convenu à l’entrée en fonctions est compris entre le salaire mini-
 
 mum et le salaire maximum de la catégorie dont relève le professeur concerné.
-2 Les salaires minimums et maximums sont (état 2011):
+2 Les salaires minimums et maximums sont (état 2012):
 
 a.
 
-de 206 166 francs et 271 270 francs pour les professeurs ordinaires;
+de 206 991 francs et 272 355 francs pour les professeurs ordinaires;
 
 b.
 
-de 176 338 francs et 241 441 francs pour les professeurs associés;
+de 177 043 francs et 242 407 francs pour les professeurs associés;
 
 c.
 
-de 146 474 francs et 211 578 francs pour les professeurs assistants.15
+de 147 060 francs et 212 424 francs pour les professeurs assistants. 15
 
 3 Le salaire initial convenu tient dûment compte de l’expérience professionnelle de
 
@@ -462,8 +462,8 @@ L’art. 28 de l’ordonnance du 15 mars 2001 sur le personnel du domaine des EP
 
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
 le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
-Nouvelle teneur selon le ch. III de l'O du Conseil des EPF du 7 déc. 2010, approuvée par
-le CF le 23 fév. 2011 et en vigueur depuis le 1er janv. 2011 (RO 2011 929).
+Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 1er déc. 2011, approuvée
+par le CF le 15 fév. 2012 et en vigueur depuis le 1er janv. 2012 (RO 2012 917).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
 le Conseil fédéral le 23 sept. 2005 et en vigueur depuis le 1er janv. 2006 (RO 2005 4811).
 Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 29 juin 2005, approuvée par
@@ -695,16 +695,16 @@ Allocations complétant l’allocation familiale
 est inférieure aux montants annuels suivants:
 a.
 
-4366 francs pour le premier enfant donnant droit aux allocations;
+4383 francs pour le premier enfant donnant droit aux allocations;
 
 b.
 
-2819 francs pour tout enfant supplémentaire donnant droit aux allocations;
+2830 francs pour tout enfant supplémentaire donnant droit aux allocations;
 
 c.
 
-3186 francs pour tout enfant supplémentaire donnant droit aux allocations
-qui a atteint l’âge de 16 ans et qui suit une formation ou présente une incapacité de gain.26
+3199 francs pour tout enfant supplémentaire donnant droit aux allocations
+qui a atteint l’âge de 16 ans et qui suit une formation ou présente une incapacité de gain. 26
 
 2 Le montant des allocations complétant l’allocation familiale correspond à la diffé-
 
@@ -746,8 +746,8 @@ d’exercer une activité lucrative pour cause de maladie grave.
 RS 830.1
 Introduit par le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
-Nouvelle teneur selon le ch. III de l'O du Conseil des EPF du 7 déc. 2010, approuvée par
-le CF le 23 fév. 2011 et en vigueur depuis le 1er janv. 2011 (RO 2011 929).
+Nouvelle teneur selon le ch. III de l’O du Conseil des EPF du 1er déc. 2011, approuvée
+par le CF le 15 fév. 2012 et en vigueur depuis le 1er janv. 2012 (RO 2012 917).
 RS 836.2
 Introduit par le ch. III de l’O du Conseil des EPF du 11 déc. 2008, approuvée par le CF le
 18 fév. 2009 et en vigueur depuis le 1er janv. 2009 (RO 2009 809).
