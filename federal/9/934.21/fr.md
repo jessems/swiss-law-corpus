@@ -5,197 +5,101 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1202_1202_1202"
 title: "Loi fédérale du 10 octobre 1997 sur les entreprises d'armement de la Confédération (LEAC)"
 short: "LEAC"
 lang: "fr"
-version: "2003-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1202_1202_1202/20030201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1202_1202_1202-20030201-fr-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1202_1202_1202/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-1202_1202_1202-20120101-fr-xml-8.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur les entreprises d’armement de la Confédération
-
 934.21
+
+Loi fédérale<br>sur les entreprises d’armement de la Confédération
 
 (LEAC)
-du 10 octobre 1997 (Etat le 28 janvier 2003)
+
+du 10 octobre 1997 (État le 1<sup>er</sup> janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 64 de la constitution fédérale1;2
-vu le message du Conseil fédéral du 16 avril 19973,
+
+vu l’art. 64 de la constitution fédérale[^1];[^2]<br>vu le message du Conseil fédéral du 16 avril 1997[^3],
+
 arrête:
-Art. 1
 
-Entreprises d’armement
+###### Art. 1 Entreprises d’armement
 
-1 Pour garantir l’équipement de l’armée, dans la mesure où il ne relève pas de la
+<sup>1</sup> Pour garantir l’équipement de l’armée, dans la mesure où il ne relève pas de la compétence des cantons, la Confédération peut exploiter des entreprises d’armement, créer des sociétés anonymes de droit privé ou y prendre des participations.
 
-compétence des cantons, la Confédération peut exploiter des entreprises d’armement, créer des sociétés anonymes de droit privé ou y prendre des participations.
-2 Le Conseil fédéral est habilité à créer des sociétés anonymes de droit privé au nom
+<sup>2</sup> Le Conseil fédéral est habilité à créer des sociétés anonymes de droit privé au nom de la Confédération, à y prendre des participations et à les vendre. Il règle les modalités.
 
-de la Confédération, à y prendre des participations et à les vendre. Il règle les modalités.
-Art. 2
+###### Art. 2 Activités
 
-Activités
+Les entreprises d’armement exécutent les commandes du Département fédéral de la défense, de la protection de la population et des sports[^4] (DDPS) et de tiers en respectant les principes de l’économie de marché.
 
-Les entreprises d’armement exécutent les commandes du Département fédéral de la
-défense, de la protection de la population et des sports4 (DDPS) et de tiers en respectant les principes de l’économie de marché.
-Art. 3
+###### Art. 3 Société de participation financière
 
-Société de participation financière
+<sup>1</sup> Une société de participation financière sous forme de société anonyme gère les participations de la Confédération aux sociétés anonymes.
 
-1 Une société de participation financière sous forme de société anonyme gère les
+<sup>1bis</sup> Le Conseil fédéral fixe pour quatre ans les objectifs de la société.[^5]
 
-participations de la Confédération aux sociétés anonymes.
-2 Le Conseil fédéral désigne le département qui exerce les droits de la Confédération
+<sup>1ter</sup> Le conseil d’administration veille à la réalisation des objectifs stratégiques. Il établit un rapport annuel à l’intention du Conseil fédéral sur le respect des objectifs qui lui ont été assignés et fournit les informations nécessaires pour en contrôler la réalisation.[^6]
 
-en tant qu’actionnaire après la fondation de cette société; ce département respecte la
-stratégie du Conseil fédéral fondée sur le rapport de propriété.5
-3 La cession de la majorité du capital ou des voix de la Confédération à des tiers est
+<sup>2</sup> …[^7]
 
-soumise à l’approbation de l’Assemblée fédérale.
+<sup>3</sup> La cession de la majorité du capital ou des voix de la Confédération à des tiers est soumise à l’approbation de l’Assemblée fédérale.
 
-RO 1998 1202
-1
-[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 122, al. 1 de la Cst.
-du 18 avril 1999 (RS 101).
-2
-Nouvelle teneur selon le ch. I de la LF du 6 oct. 2000, en vigueur depuis
-le 1er juillet 2001 (RO 2001 1582 1583; FF 2000 2151).
-3
-FF 1997 III 708
-4
-Nouvelle dénomination selon le ch. I de l’ACF du 19 déc. 1997 (non publié). Il a été tenu
-compte de cette modification dans tout le présent texte.
-5
-Nouvelle teneur selon le ch. II 12 de l'annexe à la LF du 22 mars 2002 sur l’adaptation de
-dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
+###### Art. 4 Représentation au conseil d’administration
 
-1
+<sup>1</sup> La Confédération est représentée au conseil d’administration de la société de participation financière en fonction de ses intérêts.
 
-934.21
+<sup>2</sup> La société de participation financière est représentée dans les conseils d’administration des entreprises d’armement en fonction de ses intérêts.
 
-Art. 4
+###### Art. 5 Transformation des entreprises d’armement actuelles
 
-Industrie manufacturière
+<sup>1</sup> Les entreprises d’armement actuelles du Groupement de l’armement sont transformées en sociétés anonymes de droit privé.
 
-Représentation au conseil d’administration
+<sup>2</sup> Les actifs et les passifs ainsi que les droits et les obligations contractuels des entreprises d’armement actuelles sont transférés dans ces sociétés anonymes dans le respect des principes d’évaluation reconnus.
 
-1 La Confédération est représentée au conseil d’administration de la société de parti-
+<sup>3</sup> Le Conseil fédéral règle les modalités.
 
-cipation financière en fonction de ses intérêts.
-2 La société de participation financière est représentée dans les conseils d’admi-
+###### Art. 5a[^8] Recapitalisation
 
-nistration des entreprises d’armement en fonction de ses intérêts.
-Art. 5
+<sup>1</sup> La Confédération assure la dotation appropriée en capital propre des entreprises d’armement actuelles lors de leur transformation en sociétés anonymes.
 
-Transformation des entreprises d’armement actuelles
+<sup>2</sup> Le Conseil fédéral fixe les modalités, le calendrier et le montant de la recapitalisation nécessaire. La charge qui en résulte pour la Confédération est portée au compte capital et amortie sur plusieurs exercices dans le compte de résultats.
 
-1 Les entreprises d’armement actuelles du Groupement de l’armement sont transfor-
+###### Art. 5b[^9] Augmentation ultérieure du capital de couverture
 
-mées en sociétés anonymes de droit privé.
-2 Les actifs et les passifs ainsi que les droits et les obligations contractuels des entreprises d’armement actuelles sont transférés dans ces sociétés anonymes dans le respect des principes d’évaluation reconnus.
-3 Le Conseil fédéral règle les modalités.
+<sup>1</sup> Si le capital de couverture prescrit dans les statuts des entreprises d’armement augmente par suite de l’épuration des dossiers effectuée auprès de la Caisse fédérale de pensions, la Confédération prend à sa charge le supplément de couverture qui en découle. A cette fin, le DDPS, avec l’autorisation du Conseil fédéral, dépose une lettre de garantie allant en ce sens. Est considérée comme épuration de dossiers toute modification apportée à l’effectif des assurés et aux champs de données.
 
-Art. 5a6
+<sup>2</sup> En cas d’augmentation du capital de couverture prévue à l’al. 1, la Confédération assure la dotation appropriée des entreprises d’armement en capital propre. Sont déterminantes les normes comptables applicables à la fin de la procédure d’épuration de dossiers. Le Conseil fédéral fixe les modalités, le calendrier et le montant de la recapitalisation nécessaire.
 
-Recapitalisation
+<sup>3</sup> La charge qui résulte des al. 1 et 2 pour la Confédération est portée au compte capital et amortie sur plusieurs exercices dans le compte de résultats.
 
-1 La Confédération assure la dotation appropriée en capital propre des entreprises
+###### Art. 6 Rapports de service
 
-d’armement actuelles lors de leur transformation en sociétés anonymes.
-2 Le Conseil fédéral fixe les modalités, le calendrier et le montant de la recapitalisa-
+<sup>1</sup> Les rapports de service de droit public du personnel des entreprises d’armement actuelles du Groupement de l’armement sont remplacés par des rapports de service de droit privé au moment de la transformation de ces entreprises en sociétés anonymes.
 
-tion nécessaire. La charge qui en résulte pour la Confédération est portée au compte
-capital et amortie sur plusieurs exercices dans le compte de résultats.
-Art. 5b7
+<sup>2</sup> Après avoir entendu les associations de personnel, le Conseil fédéral édicte une réglementation transitoire qui sera en vigueur jusqu’à la fin de la période administrative en cours.
 
-Augmentation ultérieure du capital de couverture
+###### Art. 7 Modification du droit en vigueur
 
-1 Si le capital de couverture prescrit dans les statuts des entreprises d’armement
+…[^10]
 
-augmente par suite de l’épuration des dossiers effectuée auprès de la Caisse fédérale
-de pensions, la Confédération prend à sa charge le supplément de couverture qui en
-découle. A cette fin, le DDPS, avec l’autorisation du Conseil fédéral, dépose une
-lettre de garantie allant en ce sens. Est considérée comme épuration de dossiers toute
-modification apportée à l’effectif des assurés et aux champs de données.
-2 En cas d’augmentation du capital de couverture prévue à l’al. 1, la Confédération
-assure la dotation appropriée des entreprises d’armement en capital propre. Sont
-déterminantes les normes comptables applicables à la fin de la procédure d’épuration de dossiers. Le Conseil fédéral fixe les modalités, le calendrier et le montant de
-la recapitalisation nécessaire.
-3 La charge qui résulte des al. 1 et 2 pour la Confédération est portée au compte ca-
+###### Art. 8 Référendum et entrée en vigueur
 
-pital et amortie sur plusieurs exercices dans le compte de résultats.
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-6
-7
+<sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-2
+Date de l’entrée en vigueur: 1<sup>er</sup> mai 1998[^11]
 
-Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1582 1583; FF 2000 2151).
-Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er juillet 2001
-(RO 2001 1582 1583; FF 2000 2151).
-
-LF sur les entreprises d’armement de la Confédération
-
-Art. 6
-
-934.21
-
-Rapports de service
-
-1 Les rapports de service de droit public du personnel des entreprises d’armement
-
-actuelles du Groupement de l’armement sont remplacés par des rapports de service
-de droit privé au moment de la transformation de ces entreprises en sociétés anonymes.
-2 Après avoir entendu les associations de personnel, le Conseil fédéral édicte une
-
-réglementation transitoire qui sera en vigueur jusqu’à la fin de la période administrative en cours.
-Art. 7
-
-Modification du droit en vigueur
-
-1. La loi sur l’organisation de l’administration8 est modifiée comme suit:
-Art. 58, al. 1, let. C
-...
-2. La loi sur l’armée et l’administration militaire9 est modifiée comme suit:
-Art. 123, al. 2, let. a
-...
-3. La loi fédérale sur les finances de la Confédération10 est modifiée comme suit:
-Art. 37, titre médian
-Abrogé
-Art. 38
-Abrogé
-
-8
-
-9
-10
-
-[RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
-1990 3 art. 1er 1530 ch. II 1 1587 art. 1er, 1991 362, 1992 2 art. 1er 288 annexe ch. 2 510
-581 appendice ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1er 5050 annexe
-ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1. RO 1997 2022 art. 63].
-RS 510.10. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 611.0
-
-3
-
-934.21
-
-Art. 8
-
-Industrie manufacturière
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er mai 199811
-
-11
-
-4
-
-ACF du 25 mars 1998 (RO 1998 1204).
+[^1]: [RS 1 3]. A la disp. mentionnée correspond actuellement l’art. 122, al. 1 de la Cst. du 18 avr. 1999 (RS 101).
+[^2]: Nouvelle teneur selon le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er juil. 2001 (RO 2001 1582; FF 2000 2151).
+[^3]: FF 1997 III 708
+[^4]: Nouvelle dénomination selon le ch. I de l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de cette mod. dans tout le texte.
+[^5]: Introduit par le ch. I 5 de la LF du 17 déc. 2010 relative à la participation de l’Ass. féd. au pilotage des entités devenues autonomes, en vigueur depuis le 1er janv. 2012 (RO 2011 5859; FF 2010 3057, 3095).
+[^6]: Introduit par le ch. I 5 de la LF du 17 déc. 2010 relative à la participation de l’Ass. féd. au pilotage des entités devenues autonomes, en vigueur depuis le 1er janv. 2012 (RO 2011 5859; FF 2010 3057, 3095).
+[^7]: Abrogé par le ch. I 5 de la LF du 17 déc. 2010 relative à la participation de l’Ass. féd. au pilotage des entités devenues autonomes, avec effet au 1er janv. 2012 (RO 2011 5859; FF 2010 3057, 3095).
+[^8]: Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er juil. 2001 (RO 2001 1582; FF 2000 2151).
+[^9]: Introduit par le ch. I de la LF du 6 oct. 2000, en vigueur depuis le 1er juil. 2001 (RO 2001 1582; FF 2000 2151).
+[^10]: Les mod. peuvent être consultées au RO 1998 1202.
+[^11]: ACF du 25 mars 1998
