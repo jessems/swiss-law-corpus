@@ -3,1256 +3,2392 @@ jurisdiction: "BE"
 number: "761.111"
 title: "Strassenverkehrsverordnung"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/106640/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/106667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20260"
 format: "pdf"
 ---
 
+1
+
 761.111
-20 octobre 2004
 
-Ordonnance cantonale
-sur la circulation routière (OCCR)
+Ordonnance
+cantonale sur la circulation routière (OCCR)
+du 20.10.2004 (état au 01.01.2012)
+
 Le Conseil-exécutif du canton de Berne,
-vu l’article 19 de la loi cantonale du 27 mars 2006 sur la circulation routière (LCCR) [RSB 761.11], [Teneur
-du 17. 5. 2006]
-
-sur proposition de la Direction de la police et des affaires militaires,
+vu les articles 2, alinéa 2, 10, alinéa 3, 11, alinéa 5 et 19 de la loi cantonaledu
+27 mars 2006 sur la circulation routière (LCCR)1),
+sur proposition de la Direction de la police et des affaires militaires, *
 arrête:
-1. Dispositions générales
+
+1 Dispositions générales
 Art. 1
 But
-1 La présente ordonnance régit l’application du droit fédéral et du droit cantonal sur la circulation routière
+1
+La présente ordonnance régit l’application du droit fédéral et du droit cantonal
+sur la circulation routière et établit le régime des compétences.
+2
 
-et établit le régime des compétences.
-2 Les législations fédérale et cantonale sur la construction des routes, la législation sur la signalisation
-
-routière et la législation sur la police sont réservées.
+Les législations fédérale et cantonale sur la construction des routes, la
+législation sur la signalisation routière et la législation sur la police sont
+réservées.
 Art. 2
 Champ d’application
-La présente ordonnance s’applique à toutes les aires de circulation qui sont effectivement destinées à
-l’usage commun. Elle régit aussi l’utilisation des véhicules hors de la voie publique.
+1
+La présente ordonnance s’applique à toutes les aires de circulation qui sont
+effectivement destinées à l’usage commun. Elle régit aussi l’utilisation des
+véhicules hors de la voie publique.
 Art. 3
 Autorité compétente
-1 L’Office de la circulation routière et de la navigation est l’autorité compétente en matière de circulation
+1
+L’Office de la circulation routière et de la navigation est l’autorité compétente
+en matière de circulation routière.
+2
 
-routière.
-2 L’autorité compétente en matière de circulation routière peut émettre des instructions et des directives
+L’autorité compétente en matière de circulation routière peut émettre des
+instructions et des directives concernant la mise en œuvre de la présente
+ordonnance.
 
-concernant la mise en œuvre de la présente ordonnance.
-3 Les prestations fournies par l’autorité compétente en matière de circulation routière relèvent de la
+1)
 
-convention de prestations conclue avec la Direction de la police et des affaires militaires. L’organisation
-repose sur les normes qu’implique un système de gestion certifié.
+RSB 761.11
+* Tableaux des modifications à la fin du document
+04-84
+
+761.111
+
+2
+
+3
+
+Les prestations fournies par l’autorité compétente en matière de circulation
+routière relèvent de la convention de prestations conclue avec la Direction de
+la police et des affaires militaires. L’organisation repose sur les normes
+qu’implique un système de gestion certifié.
 Art. 4
 Police
-Les organes de police du canton et des communes soutiennent la mise en œuvre du droit fédéral et du
-droit cantonal sur la circulation routière dans le cadre de leur domaine d’activité.
-Art. 4a [Introduit le 17. 5. 2006]
+1
+Les organes de police du canton et des communes soutiennent la mise en
+œuvre du droit fédéral et du droit cantonal sur la circulation routière dans le
+cadre de leur domaine d’activité.
+Art. 4a *
 Surveillance
-La Direction de la police et des affaires militaires exerce la surveillance sur l’exécution du droit de la
-circulation routière dans le cadre de la présente ordonnance.
-2. Compétences de la police
+1
+La Direction de la police et des affaires militaires exerce la surveillance sur
+l’exécution du droit de la circulation routière dans le cadre de la présente
+ordonnance.
+
+2 Compétences de la police
 Art. 5
 Information sur la circulation routière
-La Police cantonale est chargée d’assurer une information d’actualité appropriée, en collaboration avec
-des tiers.
+1
+La Police cantonale est chargée d’assurer une information d’actualité
+appropriée, en collaboration avec des tiers.
 Art. 6
-
 Contrôle
-Toute action de nature à empêcher la police, en particulier les organes de contrôle, d’accomplir leur
-tâche, est interdite.
+1
+Toute action de nature à empêcher la police, en particulier les organes de
+contrôle, d’accomplir leur tâche, est interdite.
 Art. 7
 Constats effectués sur des véhicules
-1 Si des véhicules en circulation présentent des défauts de peu de gravité, la Police cantonale [Teneur du
+1
+Si des véhicules en circulation présentent des défauts de peu de gravité, la
+Police cantonale peut agir selon une procédure simplifiée pour contrôler s’il y a
+eu réparation. Tous les autres cas doivent être annoncés à l’autorité
+compétente en matière de circulation routière qui assurera le contrôle des
+réparations. *
+2
 
-17. 10. 2007] peut agir selon une procédure simplifiée pour contrôler s’il y a eu réparation. Tous les autres
+La Police cantonale peut ordonner la saisie ou la destruction de véhicules, de
+composants de véhicules ou d'objets d’équipement s'ils contreviennent aux
+prescriptions, sont utilisés de manière abusive ou n’ont pas été remis en état
+dans les délais impartis. *
 
-cas doivent être annoncés à l’autorité compétente en matière de circulation routière qui assurera le
-contrôle des réparations.
-2 La Police cantonale [Teneur du 17. 10. 2007] peut ordonner la saisie ou la destruction de véhicules, de
+3
 
-composants de véhicules ou d'objets d’équipement s'ils contreviennent aux prescriptions, sont utilisés de
-manière abusive ou n’ont pas été remis en état dans les délais impartis.
+761.111
+
 Art. 8
 Stationnement non conforme de véhicules
-Les organes de police du canton et des communes sont autorisés [Teneur du 17. 10. 2007] de faire
-enlever, aux frais des contrevenants, des véhicules stationnés en infraction sur la voie publique. Si
-l’identité du contrevenant ou de la contrevenante ne peut pas être établie, les frais seront mis à la charge
-du détenteur ou de la détentrice.
-3. Admission des personnes à la circulation routière
+1
+Les organes de police du canton et des communes sont autorisés de faire
+enlever, aux frais des contrevenants, des véhicules stationnés en infraction sur
+la voie publique. Si l’identité du contrevenant ou de la contrevenante ne peut
+pas être établie, les frais seront mis à la charge du détenteur ou de la
+détentrice. *
+
+3 Admission des personnes à la circulation routière
 Art. 9
 Examens de conduite et courses de contrôle
-1 Les examens de conduite et les courses de contrôle sont organisés par l’autorité compétente en matière
+1
+Les examens de conduite et les courses de contrôle sont organisés par
+l’autorité compétente en matière de circulation routière, qui désigne aussi
+l’endroit où ils ont lieu.
+2
 
-de circulation routière, qui désigne aussi l’endroit où ils ont lieu.
-2 Les examens de conduite et les courses de contrôle se déroulent conformément aux prescriptions
+Les examens de conduite et les courses de contrôle se déroulent
+conformément aux prescriptions fédérales et aux directives intercantonales en
+la matière.
+3
 
-fédérales et aux directives intercantonales en la matière.
-3 Pour assurer la qualité des examens de conduite et des courses de contrôle, l’autorité compétente en
-
-matière de circulation routière peut faire accompagner le candidat ou la candidate et l’expert ou l’experte
-d'une tierce personne à titre d’observateur ou d’observatrice.
+Pour assurer la qualité des examens de conduite et des courses de contrôle,
+l’autorité compétente en matière de circulation routière peut faire accompagner
+le candidat ou la candidate et l’expert ou l’experte d'une tierce personne à titre
+d’observateur ou d’observatrice.
 Art. 10
 Examen théorique de conduite
-1 L’examen théorique de conduite a lieu en principe sur ordinateur ou par écrit. L’autorité compétente en
+1
+L’examen théorique de conduite a lieu en principe sur ordinateur ou par écrit.
+L’autorité compétente en matière de circulation routière peut, tout à fait
+exceptionnellement, prévoir un examen oral.
+2
 
-matière de circulation routière peut, tout à fait exceptionnellement, prévoir un examen oral.
-2 L’autorité compétente en matière de circulation routière détermine les langues usitées pour l’examen
+L’autorité compétente en matière de circulation routière détermine les langues
+usitées pour l’examen théorique de conduite. Cet examen doit, au moins, se
+dérouler dans les deux langues officielles du canton.
+3
 
-théorique de conduite. Cet examen doit, au moins, se dérouler dans les deux langues officielles du canton.
-3 Les résultats obtenus lors d’un examen théorique de conduite effectué sur ordinateur (CUT) restent
-
-enregistrés durant dix ans comme données personnelles. Elles sont analysées dans un but statistique. La
-transmission des données à des tiers ne peut se faire que sous forme anonyme.
+Les résultats obtenus lors d’un examen théorique de conduite effectué sur
+ordinateur (CUT) restent enregistrés durant dix ans comme données
+personnelles. Elles sont analysées dans un but statistique. La transmission des
+données à des tiers ne peut se faire que sous forme anonyme.
 Art. 11
 Examen pratique de conduite
-1 L’autorité compétente en matière de circulation routière désigne les experts et expertes responsables
+1
+L’autorité compétente en matière de circulation routière désigne les experts et
+expertes responsables des examens pratiques de conduite. Lorsqu’un examen
+doit être répété, le candidat ou la candidate peut demander à être examinée
+par un autre expert ou une autre experte.
 
-des examens pratiques de conduite. Lorsqu’un examen doit être répété, le candidat ou la candidate peut
-demander à être examinée par un autre expert ou une autre experte.
-2 La personne responsable de la formation d’un élève conducteur ou d’une élève conductrice peut être
+761.111
 
-autorisée ou tenue par l’autorité compétente en matière de circulation routière à participer à titre
-d’observateur ou d’observatrice à l’examen. Si cette personne essaie d’influencer le déroulement de
-l’examen, elle pourra être exclue de la participation à un examen pratique de conduite pour une durée
-déterminée.
-3 Les examens de conduite pour les cyclistes et les voituriers relèvent de la compétence de la police ou
+4
 
-d’un autre organe désigné par l’autorité compétente en matière de circulation routière.
+2
 
-4. Contrôle médical et examen psychologique
+La personne responsable de la formation d’un élève conducteur ou d’une
+élève conductrice peut être autorisée ou tenue par l’autorité compétente en
+matière de circulation routière à participer à titre d’observateur ou
+d’observatrice à l’examen. Si cette personne essaie d’influencer le déroulement
+de l’examen, elle pourra être exclue de la participation à un examen pratique
+de conduite pour une durée déterminée.
+3
+
+Les examens de conduite pour les cyclistes et les voituriers relèvent de la
+compétence de la police ou d’un autre organe désigné par l’autorité
+compétente en matière de circulation routière.
+
+4 Contrôle médical et examen psychologique
 Art. 12
-Autorité de désignation [Teneur du 17. 5. 2006]
-1 L’autorité compétente en matière de circulation routière désigne les médecins-conseils chargés
+Autorité de désignation *
+1
+L’autorité compétente en matière de circulation routière désigne les
+médecins-conseils chargés d’effectuer les contrôles médicaux. *
+2
 
-d’effectuer les contrôles médicaux. [Teneur du 17. 5. 2006]
-2 Elle désigne les organes responsables des examens psychologiques et des contrôles médicaux qui
+Elle désigne les organes responsables des examens psychologiques et des
+contrôles médicaux qui permettent de déterminer l’aptitude à la conduite.
+Art. 12a *
 
-permettent de déterminer l’aptitude à la conduite.
-Art. 12a [Introduit le 17. 5. 2006]
 Médecin-conseil
 1. Critères
-1 Une personne peut être désignée, conformément à l’article 12, alinéa 1, comme médecin-conseil chargé
-
-des contrôles médicaux, si elle remplit au moins les conditions suivantes:
+1
+Une personne peut être désignée, conformément à l’article 12, alinéa 1,
+comme médecin-conseil chargé des contrôles médicaux, si elle remplit au
+moins les conditions suivantes:
 a
 
-elle possède le titre de médecin spécialisé en médecine générale ou en médecine interne;
-
+elle possède le titre de médecin spécialisé en médecine générale ou en
+médecine interne;
 b
-
-elle bénéficie de plusieurs années d’expérience en médecine générale ou en médecine interne;
-
+elle bénéficie de plusieurs années d’expérience en médecine générale ou
+en médecine interne;
 c
-
-elle est autorisée à pratiquer la profession de médecin dans le canton de Berne;
-
+elle est autorisée à pratiquer la profession de médecin dans le canton de
+Berne;
 d
-
-elle dispose des locaux et de l’équipement médical appropriés pour assurer le déroulement des
-examens selon les prescriptions en vigueur.
-
-2 Comme critère de sélection des médecins-conseils, l’autorité compétente en matière de circulation
-
-routière retient également, en plus des qualifications professionnelles:
+elle dispose des locaux et de l’équipement médical appropriés pour
+assurer le déroulement des examens selon les prescriptions en vigueur.
+2
+Comme critère de sélection des médecins-conseils, l’autorité compétente en
+matière de circulation routière retient également, en plus des qualifications
+professionnelles:
 a
-
-le manque de tels médecins pour une agglomération ou une région donnée;
-
 b
-
-les connaissances particulières en médecine de la circulation routière;
-
 c
 
+le manque de tels médecins pour une agglomération ou une région
+donnée;
+les connaissances particulières en médecine de la circulation routière;
 les peines prononcées contre la personne en question;
 
+5
+
+761.111
+
 d
 
-les mesures administratives prononcées contre la personne en question dans le domaine de la
-circulation routière;
-
-e
-
+les mesures administratives prononcées contre la personne en question
+dans le domaine de la circulation routière;
 les poursuites dont elle aurait fait l’objet;
-
-f
-
 la possession d’un permis de conduire.
 
-Art. 12b [Introduit le 17. 5. 2006]
-2. Candidature
-1 Si la désignation d’un médecin-conseil est requise, l’autorité compétente en matière de circulation
+e
+f
 
-routière procèdera à un appel d’offres sur son site Internet.
-2 Les candidats devront lui adresser une demande écrite, en attestant des points suivants: formation,
+Art. 12b * 2. Candidature
+1
+Si la désignation d’un médecin-conseil est requise, l’autorité compétente en
+matière de circulation routière procèdera à un appel d’offres sur son site
+Internet.
+2
 
-activités médicales, autorisation de pratiquer, connaissances particulières en médecine de la circulation
-routière, locaux et équipements appropriés, extraits du casier judiciaire et du registre des poursuites.
-3 L’autorité compétente en matière de circulation routière peut s’enquérir d’autres informations sur la
+Les candidats devront lui adresser une demande écrite, en attestant des
+points suivants: formation, activités médicales, autorisation de pratiquer,
+connaissances particulières en médecine de la circulation routière, locaux et
+équipements appropriés, extraits du casier judiciaire et du registre des
+poursuites.
+3
 
-personne candidate, après l’en avoir informée.
-Art. 12c [Introduit le 17. 5. 2006]
-3. Désignation et surveillance
-1 La désignation se fait par le biais d’une décision.
-2 La désignation est limitée à cinq ans. Elle est renouvelée d’office pour cinq ans, si l’autorité ne procède
+L’autorité compétente en matière de circulation routière peut s’enquérir
+d’autres informations sur la personne candidate, après l’en avoir informée.
+Art. 12c * 3. Désignation et surveillance
+1
+La désignation se fait par le biais d’une décision.
+2
 
-pas à la révocation.
-3 L’autorité compétente en matière de circulation routière peut en tout temps soumettre à une inspection
+La désignation est limitée à cinq ans. Elle est renouvelée d’office pour cinq
+ans, si l’autorité ne procède pas à la révocation.
+3
 
-l’activité des médecins-conseils. Elle peut édicter des directives sur la confirmation des résultats des
-examens effectués par les médecins-conseils.
-4 Si, après désignation, les conditions préalables ne sont plus réunies, l’autorité compétente en matière
+L’autorité compétente en matière de circulation routière peut en tout temps
+soumettre à une inspection l’activité des médecins-conseils. Elle peut édicter
+des directives sur la confirmation des résultats des examens effectués par les
+médecins-conseils.
+4
 
-de circulation routière doit en être avisée immédiatement.
-5 La liste des médecins-conseils est publiée.
+Si, après désignation, les conditions préalables ne sont plus réunies, l’autorité
+compétente en matière de circulation routière doit en être avisée
+immédiatement.
+5
 
-Art. 12d [Introduit le 17. 5. 2006]
-4. Déroulement de l’examen
-1 Les médecins-conseils s’engagent à respecter les prescriptions légales qui s’appliquent aux examens
+La liste des médecins-conseils est publiée.
 
-médicaux pour les contrôles qu’ils pratiquent.
-2 Ils sont tenus d’informer immédiatement l’autorité compétente en matière de circulation routière de cas
+Art. 12d * 4. Déroulement de l’examen
+1
+Les médecins-conseils s’engagent à respecter les prescriptions légales qui
+s’appliquent aux examens médicaux pour les contrôles qu’ils pratiquent.
+2
 
-de personnes qui ne sont plus aptes à conduire sans risque un véhicule à moteur en raison de trouble
-physique ou psychologique, d’infirmité ou d’une dépendance.
-3 La personne examinée est tenue d’informer le médecin-conseil d’un examen similaire précédent subi
+Ils sont tenus d’informer immédiatement l’autorité compétente en matière de
+circulation routière de cas de personnes qui ne sont plus aptes à conduire sans
+risque un véhicule à moteur en raison de trouble physique ou psychologique,
+d’infirmité ou d’une dépendance.
 
-chez un autre médecin, ainsi que du résultat de cet examen. Elle indiquera le nom du médecin en
-question et coopérera à la réunion des pièces requises concernant les traitements et leurs résultats.
-Art. 12e [Introduit le 17. 5. 2006]
-5. Frais d’examen
-1 Les frais de l’examen médical font l’objet d’un décompte présenté par le médecin-conseil à la personne
+761.111
 
-examinée, selon le tarif médical en vigueur.
-2 Les honoraires d’examen et les frais accessoires requis sont pris en charge par la personne examinée,
+6
 
-sauf disposition contraire.
-Art. 12f [Introduit le 17. 5. 2006]
-6. Perfectionnement
-Les médecins-conseils peuvent être tenus de se perfectionner à leurs frais en médecine, et notamment
-sur les thèmes essentiels de la médecine de la circulation routière.
-Art. 12g [Introduit le 17. 5. 2006]
-7. Récusation
-1 II est interdit aux médecins-conseils de procéder aux contrôles médicaux pour des personnes qui
+3
 
-appartiennent à leur clientèle, à leur entourage proche ou à leur parenté. Sont autorisés les contrôles
-médicaux effectués par le médecin traitant selon l'article 27, alinéa 1, lettres b et c de l'ordonnance
-fédérale du 27 octobre 1976 réglant l'admission des personnes et des véhicules à la circulation routière
-(OAC) [RS 741.51]. [Teneur du 18. 6. 2008]
-2 Si un médecin-conseil connaît la personne concernée par le contrôle en raison d’une autre activité, il ne
+La personne examinée est tenue d’informer le médecin-conseil d’un examen
+similaire précédent subi chez un autre médecin, ainsi que du résultat de cet
+examen. Elle indiquera le nom du médecin en question et coopérera à la
+réunion des pièces requises concernant les traitements et leurs résultats.
+Art. 12e * 5. Frais d’examen
+1
+Les frais de l’examen médical font l’objet d’un décompte présenté par le
+médecin-conseil à la personne examinée, selon le tarif médical en vigueur.
+2
 
-peut procéder au contrôle que dans la mesure où il ne peut apparaître comme prévenu en faveur de cette
-personne.
-Art. 12h [Introduit le 17. 5. 2006]
-8. Documentation obligatoire
-La documentation obligatoire est réglée à l’article 26 de la loi du 2 décembre 1984 sur la santé publique
-(LSP) [RSB 811.01].
-Art. 12i [Introduit le 17. 5. 2006]
-9. Fin de l’activité
-1 L’activité de médecin-conseil se termine
+Les honoraires d’examen et les frais accessoires requis sont pris en charge
+par la personne examinée, sauf disposition contraire.
+Art. 12f * 6. Perfectionnement
+1
+Les médecins-conseils peuvent être tenus de se perfectionner à leurs frais en
+médecine, et notamment sur les thèmes essentiels de la médecine de la
+circulation routière.
+Art. 12g * 7. Récusation
+1
+II est interdit aux médecins-conseils de procéder aux contrôles médicaux pour
+des personnes qui appartiennent à leur clientèle, à leur entourage proche ou à
+leur parenté. Sont autorisés les contrôles médicaux effectués par le médecin
+traitant selon l'article 27, alinéa 1, lettres b et c de l'ordonnance fédérale du 27
+octobre 1976 réglant l'admission des personnes et des véhicules à la
+circulation routière (OAC)1). *
+2
 
+Si un médecin-conseil connaît la personne concernée par le contrôle en
+raison d’une autre activité, il ne peut procéder au contrôle que dans la mesure
+où il ne peut apparaître comme prévenu en faveur de cette personne.
+Art. 12h * 8. Documentation obligatoire
+1
+La documentation obligatoire est réglée à l’article 26 de la loi du 2 décembre
+1984 sur la santé publique (LSP)2).
+Art. 12i * 9. Fin de l’activité
+1
+L’activité de médecin-conseil se termine
 a
+
+1)
+2)
 
 lorsque le médecin-conseil donne sa démission;
 
+RS 741.51
+RSB 811.01
+
+7
+
+761.111
+
 b
 
-lorsque l’autorité de la circulation routière révoque pour de justes motifs sa désignation,
-notamment si les conditions préalables ne sont plus réunies;
-
+lorsque l’autorité de la circulation routière révoque pour de justes motifs
+sa désignation, notamment si les conditions préalables ne sont plus
+réunies;
 c
+à la fin de l’année pendant laquelle le médecin-conseil atteint l’âge de 70
+ans.
+2
+Un médecin peut résilier sa fonction de médecin-conseil en tout temps, par
+écrit, moyennant l’observation d’un délai de six mois.
+Art. 12k * Transmission des résultats d’examen
+1
+Les cabinets médicaux chargés d’établir des expertises médicales ainsi que
+les instituts spéciaux de médecine et de psychologie routières peuvent être
+tenus de transmettre leurs résultats directement à l’autorité compétente en
+matière de circulation routière.
 
-à la fin de l’année pendant laquelle le médecin-conseil atteint l’âge de 70 ans.
-
-2 Un médecin peut résilier sa fonction de médecin-conseil en tout temps, par écrit, moyennant
-
-l’observation d’un délai de six mois.
-5. Moniteurs et monitrices de conduite, écoles de conduite
-Art. 13 [Teneur du 18. 6. 2008]
+5 Moniteurs et monitrices de conduite, écoles de conduite
+Art. 13 *
 Admission à la profession
+1
+La demande d'autorisation d'enseigner la conduite doit être présentée à
+l'autorité compétente en matière de circulation routière.
+2
 
-1 La demande d'autorisation d'enseigner la conduite doit être présentée à l'autorité compétente en matière
+L'autorité compétente en matière de circulation routière examine si le
+requérant ou la requérante remplit les conditions requises selon l'ordonnance
+fédérale du 28 septembre 2007 sur l'admission des moniteurs de conduite et
+sur l'exercice de leur profession (ordonnance sur les moniteurs de conduite,
+OMCo)1). Une décision est prononcée si les conditions requises ne sont pas
+remplies.
+3
 
-de circulation routière.
-2 L'autorité compétente en matière de circulation routière examine si le requérant ou la requérante remplit
-
-les conditions requises selon l'ordonnance fédérale du 28 septembre 2007 sur l'admission des moniteurs
-de conduite et sur l'exercice de leur profession (ordonnance sur les moniteurs de conduite, OMCo) [RS
-741.522]. Une décision est prononcée si les conditions requises ne sont pas remplies.
-3 L'autorité compétente en matière de circulation routière délivre les autorisations d'enseigner la conduite.
-
+L'autorité compétente en matière de circulation routière délivre les
+autorisations d'enseigner la conduite.
 Art. 14
 Surveillance
-1 L'autorité compétente en matière de circulation routière, ou les tiers qu'elle aura désignés, contrôle,
+1
+L'autorité compétente en matière de circulation routière, ou les tiers qu'elle
+aura désignés, contrôle, entre autres par le biais d'inspections, l'enseignement
+pratique et théorique dispensé par les moniteurs et monitrices de conduite
+enregistrés ainsi que l'équipement utilisé par ces derniers, notamment s'il y a
+présomption d'irrégularités. *
 
-entre autres par le biais d'inspections, l'enseignement pratique et théorique dispensé par les moniteurs et
-monitrices de conduite enregistrés ainsi que l'équipement utilisé par ces derniers, notamment s'il y a
-présomption d'irrégularités. [Teneur du 18. 6. 2008]
-2 ... [Abrogé le 18. 6. 2008]
-3 Avant de commencer ou de cesser leurs activités professionnelles, les moniteurs et monitrices de
+1)
 
-conduite qui travaillent principalement dans le canton de Berne sont tenus de s'annoncer auprès de
-l'autorité compétente en matière de circulation routière. Le transfert d'un lieu à un autre des locaux d'une
-école de conduite existante ou l'engagement d'un moniteur ou d'une monitrice de conduite doit être signalé
-sans délai. [Teneur du 18. 6. 2008]
-Art. 15 [Teneur du 18. 6. 2008]
+RS 741.522
+
+761.111
+
+8
+
+2
+
+L’organisation des cours de théorie de la circulation et de l’instruction pratique
+de base par les écoles de conduite et par les moniteurs et monitrices de
+conduite est soumise à la surveillance régulière de l’autorité compétente en
+matière de circulation routière ou des tiers qu’elle aura désignés. *
+3
+
+L’autorité compétente en matière de circulation routière veille à ce que la
+fréquence et l’étendue des contrôles fassent l’objet d’une planification. Les
+inspections en dehors de cette planification sont réservées. *
+4
+
+Avant de commencer ou de cesser leurs activités professionnelles, les
+moniteurs et monitrices de conduite qui travaillent principalement dans le
+canton de Berne sont tenus de s'annoncer auprès de l'autorité compétente en
+matière de circulation routière. Le transfert d'un lieu à un autre des locaux
+d'une école de conduite existante ou l'engagement d'un moniteur ou d'une
+monitrice de conduite doit être signalé sans délai.1)
+Art. 14a * Collaboration
+1
+Les détenteurs et détentrices d’écoles de conduite ainsi que les moniteurs et
+monitrices de conduite peuvent être tenus par l’autorité compétente en matière
+de circulation routière d’annoncer les leçons qu’ils proposent pour les cours de
+théorie de la circulation ainsi que l’instruction pratique de base en vue de la
+planification et de l’organisation des mesures de contrôle.
+2
+
+Ils sont tenus d’annoncer à l’autorité compétente en matière de circulation
+routière les changements survenant à court terme dans leur offre. L’annonce se
+fait selon les exigences de l’autorité compétente en matière de circulation
+routière.
+3
+
+Les coûts et émoluments liés à la surveillance et aux contrôles sont
+également dus lorsque les détenteurs et détentrices d’écoles de conduite ou
+les moniteurs et monitrices de conduite n’ont pas, ou pas de manière
+suffisante, rempli leurs obligations d’annonce et de collaboration.
+Art. 15 *
 Liste des moniteurs et monitrices de conduite
-L'autorité compétente en matière de circulation routière établit la liste des titulaires d'une autorisation
-d'enseigner la conduite. Leurs adresses peuvent être transmises aux organisateurs et organisatrices de
-cours afin qu'ils puissent communiquer leurs offres de cours de formation continue.
-6. Mesures permettant d’augmenter la sécurité routière
-Art. 16 [Teneur du 18. 6. 2008]
+1
+L'autorité compétente en matière de circulation routière établit la liste des
+titulaires d'une autorisation d'enseigner la conduite. Leurs adresses peuvent
+être transmises aux organisateurs et organisatrices de cours afin qu'ils
+puissent communiquer leurs offres de cours de formation continue.
+
+1)
+
+Ancien alinéa 3
+
+9
+
+761.111
+
+6 Mesures permettant d’augmenter la sécurité routière
+Art. 16 *
 Mesures administratives
-L'autorité compétente en matière de circulation routière ordonne les mesures prévues par la législation
-fédérale à ('encontre des détenteurs et détentrices et des conducteurs et conductrices de véhicules, de
-même qu'à rencontre des moniteurs et monitrices de conduite.
+1
+L'autorité compétente en matière de circulation routière ordonne les mesures
+prévues par la législation fédérale à ('encontre des détenteurs et détentrices et
+des conducteurs et conductrices de véhicules, de même qu'à rencontre des
+moniteurs et monitrices de conduite.
 Art. 17
 Cours d’éducation routière
-L’autorité compétente en matière de circulation routière assure l’organisation des cours d’éducation
-routière pour les conducteurs et conductrices de véhicules qui ont commis des infractions.
-Art. 17a [Introduit le 18. 6. 2008]
-Tâches d'exécution relatives aux autorisations et certificats de capacité particuliers
-1 L'autorité compétente en matière de circulation routière exerce la surveillance, prévue par la législation
+1
+L’autorité compétente en matière de circulation routière assure l’organisation
+des cours d’éducation routière pour les conducteurs et conductrices de
+véhicules qui ont commis des infractions.
+Art. 17a *
 
-fédérale, sur les titulaires d'autorisations et de certificats de capacité particuliers relevant du droit de la
-circulation routière, sur les organisateurs et organisatrices des cours de formation et de formation continue
-dans ces domaines, ainsi que sur le déroulement des cours.
-2 Elle assume les tâches mentionnées à l'article 26 de l'ordonnance fédérale du 15 juin 2007 réglant
+Tâches d'exécution relatives aux autorisations et certificats de
+capacité particuliers
+1
+L'autorité compétente en matière de circulation routière exerce la
+surveillance, prévue par la législation fédérale, sur les titulaires d'autorisations
+et de certificats de capacité particuliers relevant du droit de la circulation
+routière, sur les organisateurs et organisatrices des cours de formation et de
+formation continue dans ces domaines, ainsi que sur le déroulement des cours.
+2
 
-l'admission des conducteurs au transport de personnes et de marchandises par route (ordonnance réglant
-l'admission des chauffeurs, OACP) [RS 741.521].
-3 L'autorité compétente en matière de circulation routière peut, dans les limites des prescriptions
+Elle assume les tâches mentionnées à l'article 26 de l'ordonnance fédérale du
+15 juin 2007 réglant l'admission des conducteurs au transport de personnes et
+de marchandises par route (ordonnance réglant l'admission des chauffeurs,
+OACP)1).
+3
 
-fédérales, déléguer ces activités à des tiers. La délégation repose sur une autorisation attribuée par
-l'autorité compétente en matière de circulation routière ou sur un accord contractuel.
+L'autorité compétente en matière de circulation routière peut, dans les limites
+des prescriptions fédérales, déléguer ces activités à des tiers. La délégation
+repose sur une autorisation attribuée par l'autorité compétente en matière de
+circulation routière ou sur un accord contractuel.
 Art. 18
 Mesures de prévention des accidents
-L’autorité compétente en matière de circulation routière soutient, de manière appropriée et dans le cadre
+1
+L’autorité compétente en matière de circulation routière soutient, de manière
+appropriée et dans le cadre des possibilités financières et du personnel à
+disposition, toutes les mesures qui permettent d’améliorer la sécurité routière
+et de prévenir les accidents.
 
-des possibilités financières et du personnel à disposition, toutes les mesures qui permettent d’améliorer la
-sécurité routière et de prévenir les accidents.
-7. Admission des véhicules à la circulation routière
+1)
+
+RS 741.521
+
+761.111
+
+10
+
+7 Admission des véhicules à la circulation routière
 Art. 19
 Immatriculation des véhicules
-1 Les véhicules qui doivent être pourvus d’un permis de circulation et de plaques de contrôles doivent être
+1
+Les véhicules qui doivent être pourvus d’un permis de circulation et de
+plaques de contrôles doivent être immatriculés auprès de l’autorité compétente
+en matière de circulation routière.
+2
 
-immatriculés auprès de l’autorité compétente en matière de circulation routière.
-2 L’autorité compétente en matière de circulation routière peut convenir des accords forfaitaires en vue de
-
-l’immatriculation de véhicules qui font partie d’un grand parc de véhicules et dont le lieu de stationnement
-ne peut être établi qu’au prix d'un très important travail administratif en raison de leur mise en service au
-niveau intercantonal ou international.
+L’autorité compétente en matière de circulation routière peut convenir des
+accords forfaitaires en vue de l’immatriculation de véhicules qui font partie d’un
+grand parc de véhicules et dont le lieu de stationnement ne peut être établi
+qu’au prix d'un très important travail administratif en raison de leur mise en
+service au niveau intercantonal ou international.
 Art. 20
 Contrôle des véhicules
-L’autorité compétente en matière de circulation routière est responsable de l’organisation correcte des
-contrôles de véhicules.
+1
+L’autorité compétente en matière de circulation routière est responsable de
+l’organisation correcte des contrôles de véhicules.
 Art. 21
 Contrôle des véhicules par des tiers
-1 L’autorité compétente en matière de circulation routière peut, dans le cadre des prescriptions fédérales,
+1
+L’autorité compétente en matière de circulation routière peut, dans le cadre
+des prescriptions fédérales, charger des tiers de contrôler des véhicules.
+2
 
-charger des tiers de contrôler des véhicules.
-2 La délégation du contrôle des véhicules à des tiers repose sur une autorisation ou un accord
-
-contractuel. L’autorité compétente en matière de circulation routière doit assurer que les activités de
-contrôle sont accomplies de manière correcte en surveillant leur déroulement et en édictant des charges
+La délégation du contrôle des véhicules à des tiers repose sur une
+autorisation ou un accord contractuel. L’autorité compétente en matière de
+circulation routière doit assurer que les activités de contrôle sont accomplies de
+manière correcte en surveillant leur déroulement et en édictant des charges
 appropriées.
-8. Permis, plaques de contrôle et autorisations
+
+8 Permis, plaques de contrôle et autorisations
 Art. 22
 Permis et autorisations
-L’autorité compétente en matière de circulation routière délivre et retire les permis d’élèves conducteurs,
-les permis de conduire et de circulation ainsi que les autres permis et autorisations prévus selon les
-dispositions fédérales et cantonales dans le domaine de la circulation routière, à moins qu'un autre organe
-n’en soit mandaté de manière générale de par la loi ou dans des cas individuels pour des motifs
-particuliers. L’autorité compétente en matière de circulation routière peut, dans l’intérêt des tâches à
-accomplir, mandater des tiers dans des cas particuliers.
+1
+L’autorité compétente en matière de circulation routière délivre et retire les
+permis d’élèves conducteurs, les permis de conduire et de circulation ainsi que
+les autres permis et autorisations prévus selon les dispositions fédérales et
+cantonales dans le domaine de la circulation routière, à moins qu'un autre
+organe n’en soit mandaté de manière générale de par la loi ou dans des cas
+individuels pour des motifs particuliers. L’autorité compétente en matière de
+circulation routière peut, dans l’intérêt des tâches à accomplir, mandater des
+tiers dans des cas particuliers.
+
+11
+
+761.111
+
 Art. 23
 Saisie de permis, d’autorisations et de plaques de contrôle
-L’autorité compétente en matière de circulation routière charge la police de la saisie des permis, des
-autorisations et des plaques de contrôle ayant fait l’objet d’une décision de retrait ou de restitution à
-laquelle son destinataire n'a pas donné suite. La police peut aussi être chargée de notifier les décisions de
+1
+L’autorité compétente en matière de circulation routière charge la police de la
+saisie des permis, des autorisations et des plaques de contrôle ayant fait l’objet
+d’une décision de retrait ou de restitution à laquelle son destinataire n'a pas
+donné suite. La police peut aussi être chargée de notifier les décisions de
 retrait qui n’ont pas pu être notifiées par la voie ordinaire.
 Art. 24
 Plaques de contrôle trouvées
-Les plaques de contrôle trouvées doivent être remises immédiatement à l’autorité compétente en matière
-de circulation routière ou à la police.
+1
+Les plaques de contrôle trouvées doivent être remises immédiatement à
+l’autorité compétente en matière de circulation routière ou à la police.
 Art. 25
+
 Plaques de contrôle
 1. Délivrance et restitution
-1 Les plaques de contrôle sont délivrées à titre de prêt. Elles ne doivent être ni endommagées ni
+1
+Les plaques de contrôle sont délivrées à titre de prêt. Elles ne doivent être ni
+endommagées ni modifiées. Elles doivent être restituées propres et sans
+encadrement.
+2
 
-modifiées. Elles doivent être restituées propres et sans encadrement.
-2 Il n’existe aucun droit à l’attribution d’un numéro d’immatriculation déterminé. Un numéro
+Il n’existe aucun droit à l’attribution d’un numéro d’immatriculation déterminé.
+Un numéro d’immatriculation est transmissible selon les dispositions des
+articles 27 à 29. Un numéro particulier peut être attribué selon les dispositions
+de l’article 26. L’alinéa 3 est réservé dans les deux cas.
+3
 
-d’immatriculation est transmissible selon les dispositions des articles 27 à 29. Un numéro particulier peut
-être attribué selon les dispositions de l’article 26. L’alinéa 3 est réservé dans les deux cas.
-3 Lorsqu’une série de numéros d’immatriculation est destinée à des véhicules déterminés, les plaques de
+Lorsqu’une série de numéros d’immatriculation est destinée à des véhicules
+déterminés, les plaques de contrôle correspondantes ne sont délivrées que
+pour les véhicules qui remplissent les conditions requises. Les plaques
+interchangeables ne sont possibles que si tous les véhicules concernés
+remplissent les conditions. *
+4
 
-contrôle correspondantes ne sont délivrées que pour les véhicules qui remplissent les conditions requises.
-Les plaques interchangeables ne sont possibles que si tous les véhicules concernés remplissent les
-conditions. [Teneur du 17. 5. 2006]
-4 L’autorité compétente en matière de circulation routière peut exclure de l’attribution, selon l’article 26,
+L’autorité compétente en matière de circulation routière peut exclure de
+l’attribution, selon l’article 26, certaines séries de numéros ou certains numéros
+d’immatriculation afin de les réserver pour la vente aux enchères. L’attribution
+peut aussi s’effectuer par voie électronique, selon un système similaire à une
+vente aux enchères.
 
-certaines séries de numéros ou certains numéros d’immatriculation afin de les réserver pour la vente aux
-enchères. L’attribution peut aussi s’effectuer par voie électronique, selon un système similaire à une vente
-aux enchères.
+761.111
+
+12
+
 Art. 26
-2. Procédure d’attribution d’un numéro d’immatriculation déterminé
-1 Le détenteur ou la détentrice d’un véhicule peut demander que lui soient attribuées des plaques de
 
-contrôle portant un numéro d’immatriculation déterminé. La demande doit être adressée, par écrit et à
-l’aide du formulaire officiel, à l’autorité compétente en matière de circulation routière. Les formulaires qui
-ne sont pas remplis correctement ou qui ne sont pas annexés des documents nécessaires ne sont pas
-admis.
-2 En cas d’attribution d’un numéro d’immatriculation déterminé, une taxe supplémentaire est perçue pour
+2. Procédure d’attribution d’un numéro d’immatriculation
+déterminé
+1
+Le détenteur ou la détentrice d’un véhicule peut demander que lui soient
+attribuées des plaques de contrôle portant un numéro d’immatriculation
+déterminé. La demande doit être adressée, par écrit et à l’aide du formulaire
+officiel, à l’autorité compétente en matière de circulation routière. Les
+formulaires qui ne sont pas remplis correctement ou qui ne sont pas annexés
+des documents nécessaires ne sont pas admis.
+2
 
-une attribution particulière au sens de l’article 11, alinéa 3 LCCR [RSB 761.11], outre l’émolument prévu
-pour la délivrance d’un permis de circulation et des plaques de contrôle. [Teneur du 17. 5. 2006]
-3 Par l’apposition de sa signature sur le formulaire de demande ou l’acceptation des conditions de la
+En cas d’attribution d’un numéro d’immatriculation déterminé, une taxe
+supplémentaire est perçue pour une attribution particulière au sens de l’article
+11, alinéa 3 LCCR1), outre l’émolument prévu pour la délivrance d’un permis de
+circulation et des plaques de contrôle. *
+3
 
-procédure de vente aux enchères, le requérant ou la requérante déclare accepter la perception de
-l’émolument ordinaire ainsi que de la taxe supplémentaire prévue à l’alinéa 2. [Teneur du 17. 5. 2006]
-4 Un nouveau numéro d’immatriculation est attribué lorsque des plaques de contrôle ont été déposées ou
+Par l’apposition de sa signature sur le formulaire de demande ou l’acceptation
+des conditions de la procédure de vente aux enchères, le requérant ou la
+requérante déclare accepter la perception de l’émolument ordinaire ainsi que
+de la taxe supplémentaire prévue à l’alinéa 2. *
+4
 
-demeurent retirées durant plus d’une année. Le numéro d’immatriculation devenu libre peut être attribué à
-un nouveau détenteur ou à une nouvelle détentrice de véhicule. [Introduit le 17. 5. 2006]
-5 L’autorité compétente en matière de circulation routière peut prévoir la possibilité pour le détenteur ou la
+Un nouveau numéro d’immatriculation est attribué lorsque des plaques de
+contrôle ont été déposées ou demeurent retirées durant plus d’une année. Le
+numéro d’immatriculation devenu libre peut être attribué à un nouveau
+détenteur ou à une nouvelle détentrice de véhicule. *
+5
 
-détentrice de demander, contre émolument, la prolongation de la durée de réservation. Elle définit la
-procédure et les exceptions. Il n’y a pas de droit à la prolongation. [Introduit le 17. 5. 2006]
-Art. 26a [Introduit le 17. 5. 2006]
-3. Taxe pour attribution d’un numéro d’immatriculation particulier
-1 L’autorité compétente en matière de circulation routière fixe selon le cadre suivant la taxe
-
-supplémentaire due pour l’attribution d’un numéro particulier. Ce faisant, elle peut tenir compte de la
-combinaison particulière de chiffres. La taxe est comprise dans les limites suivantes.
-CHF
+L’autorité compétente en matière de circulation routière peut prévoir la
+possibilité pour le détenteur ou la détentrice de demander, contre émolument,
+la prolongation de la durée de réservation. Elle définit la procédure et les
+exceptions. Il n’y a pas de droit à la prolongation. *
+Art. 26a * 3. Taxe pour attribution d’un numéro d’immatriculation particulier
+1
+L’autorité compétente en matière de circulation routière fixe selon le cadre
+suivant la taxe supplémentaire due pour l’attribution d’un numéro particulier. Ce
+faisant, elle peut tenir compte de la combinaison particulière de chiffres. La
+taxe est comprise dans les limites suivantes: *
 a
 
+1)
+
 Automobiles
+1. Immatriculation par nombre à un chiffre: CHF 30'000 à 100'000
+2. Immatriculation par nombre à deux chiffres: CHF 20'000 à 60'000
+3. Immatriculation par nombre à trois chiffres: CHF 10'000 à 30'000
+4. Immatriculation par nombre à quatre chiffres: CHF 1000 à 10'000
+5. * Immatriculation par nombre à cinq chiffres: CHF 200 à 3000
+RSB 761.11
 
-1.
+13
 
-Immatriculation par nombre à un 30 000.– à 100 000. –
-chiffre
+761.111
 
-2.
-
-Immatriculation par nombre à
-deux chiffres
-
-20 000.– à 60 000. –
-
-3.
-
-Immatriculation par nombre à
-trois chiffres
-
-10 000.– à 30 000. –
-
-4.
-
-Immatriculation par nombre à
-quatre chiffres
-
-1000.– à 10 000. –
-
-5.
-
-Immatriculation par nombre à
-cinq chiffres
-
-300.– à 5 000. –
-
-6.
-
-Immatriculation par nombre à six 100.– à 3 000. –
-chiffres
-
+6. Immatriculation par nombre à six chiffres: CHF 100 à 3000
+Motocycles
+1. Immatriculation par nombre à un chiffre: CHF 1000 à 5000
+2. Immatriculation par nombre à deux chiffres: CHF 400 à 4000
+3. Immatriculation par nombre à trois chiffres: CHF 300 à 3000
+4. Immatriculation par nombre à quatre chiffres: CHF 200 à 2000
+5. * Immatriculation par nombre à cinq chiffres: CHF 50 à 500
+6. * Immatriculation par nombre à six chiffres: CHF 30 à 300
+c
+Autres véhicules: CHF 100 à 1000
+2
+L’attribution au plus offrant par vente aux enchères au sens de l’article 25,
+alinéa 4 est réservée.
 b
 
-Motocycles
+Art. 26b *
 
-1.
-
-Immatriculation par nombre à un 1 000.– à 5 000. –
-chiffre
-
-2.
-
-Immatriculation par nombre à
-deux chiffres
-
-400.– à 4 000. –
-
-3.
-
-Immatriculation par nombre à
-trois chiffres
-
-300.– à 3 000. –
-
-4.
-
-Immatriculation par nombre à
-quatre chiffres
-
-200.– à 2 000. –
-
-5.
-
-Immatriculation par nombre à
-cinq chiffres
-
-100.– à 1 000. –
-
-c
-
-Autres véhicules
-
-100.– à 1 000. –
-
-2 L’attribution au plus offrant par vente aux enchères au sens de l’article 25, alinéa 4 est réservée.
-
-Art. 26b [Introduit le 4. 4. 2007]
-4. Retrait d’un numéro d’immatriculation pour nouvelle attribution illimitée
-L’autorité compétente en matière de circulation routière peut retirer des plaques de contrôle pour effectuer
-une nouvelle attribution illimitée et échanger gratuitement ces plaques contre des plaques portant un autre
-numéro. Le retrait de plaques de contrôle pour nouvelle attribution peut être indemnisé par un montant
-maximal de 2000 francs. La condition en est qu’il y ait entente sur les conditions du retrait et que le
-détenteur ou la détentrice renonce à ses plaques par écrit.
+4. Retrait d’un numéro d’immatriculation pour nouvelle attribution
+illimitée
+1
+L’autorité compétente en matière de circulation routière peut retirer des
+plaques de contrôle pour effectuer une nouvelle attribution illimitée et échanger
+gratuitement ces plaques contre des plaques portant un autre numéro. Le
+retrait de plaques de contrôle pour nouvelle attribution peut être indemnisé par
+un montant maximal de 2000 francs. La condition en est qu’il y ait entente sur
+les conditions du retrait et que le détenteur ou la détentrice renonce à ses
+plaques par écrit.
 Art. 27
+
 Transfert de plaques de contrôle
 1. Principes
-1 Le détenteur ou la détentrice de plaques de contrôle déposées peut renoncer à son numéro
+1
+Le détenteur ou la détentrice de plaques de contrôle déposées peut renoncer
+à son numéro d’immatriculation en faveur d’un tiers avant l’expiration du délai
+de réservation.
+2
 
-d’immatriculation en faveur d’un tiers avant l’expiration du délai de réservation.
-2 En cas de décès du détenteur ou de la détentrice de plaques de contrôle déposées, le représentant ou
+En cas de décès du détenteur ou de la détentrice de plaques de contrôle
+déposées, le représentant ou la représentante de la communauté d'héritiers
+peut renoncer au numéro d’immatriculation en faveur d’un tiers.
+3
 
-la représentante de la communauté d'héritiers peut renoncer au numéro d’immatriculation en faveur d’un
-tiers.
-3 L’authenticité de la signature de la personne qui a renoncé à son numéro d’immatriculation peut être
+L’authenticité de la signature de la personne qui a renoncé à son numéro
+d’immatriculation peut être contrôlée. La qualité de représentant doit être
+prouvée sur demande.
 
-contrôlée. La qualité de représentant doit être prouvée sur demande.
-Art. 28 [Teneur du 17. 5. 2006]
+761.111
+
+14
+
+Art. 28 *
 2. Véhicules soumis à des conditions particulières
-1 Si le transfert à un nouveau détenteur ou à un nouveau véhicule concerne des plaques de contrôle
+1
+Si le transfert à un nouveau détenteur ou à un nouveau véhicule concerne
+des plaques de contrôle prévues pour des véhicules soumis à certaines
+conditions (par exemple les véhicules affectés au transport de personnes), le
+numéro d’immatriculation ne pourra être attribué qu’à des véhicules du même
+genre. Les plaques interchangeables ne sont possibles que si tous les
+véhicules concernés remplissent les conditions. Le nouveau détenteur ou la
+nouvelle détentrice est soumise aux mêmes restrictions lors d’un transfert
+ultérieur des plaques de contrôle.
+2
 
-prévues pour des véhicules soumis à certaines conditions (par exemple les véhicules affectés au transport
-de personnes), le numéro d’immatriculation ne pourra être attribué qu’à des véhicules du même genre.
-Les plaques interchangeables ne sont possibles que si tous les véhicules concernés remplissent les
-conditions. Le nouveau détenteur ou la nouvelle détentrice est soumise aux mêmes restrictions lors d’un
-transfert ultérieur des plaques de contrôle.
-2 L’autorité compétente en matière de circulation routière peut admettre le transfert à un véhicule ne
-
-remplissant pas ou plus les conditions définies à l’alinéa 1. Ce processus est assimilé à une nouvelle
-attribution, et l’ancien ou le nouveau détenteur ou l’ancienne ou la nouvelle détentrice doit s’acquitter de la
+L’autorité compétente en matière de circulation routière peut admettre le
+transfert à un véhicule ne remplissant pas ou plus les conditions définies à
+l’alinéa 1. Ce processus est assimilé à une nouvelle attribution, et l’ancien ou le
+nouveau détenteur ou l’ancienne ou la nouvelle détentrice doit s’acquitter de la
 taxe supplémentaire prévue à l’article 26a.
 Art. 29
 3. Procédure
-1 La déclaration de renonciation doit être présentée, par écrit et à l’aide du formulaire officiel, à l’autorité
+1
+La déclaration de renonciation doit être présentée, par écrit et à l’aide du
+formulaire officiel, à l’autorité compétente en matière de circulation routière.
+Les formulaires qui ne sont pas remplis correctement ou qui ne sont pas
+annexés de tous les documents nécessaires ne sont pas admis.
+2
 
-compétente en matière de circulation routière. Les formulaires qui ne sont pas remplis correctement ou qui
-ne sont pas annexés de tous les documents nécessaires ne sont pas admis.
-2 Le transfert peut avoir lieu sitôt qu’il a été autorisé.
-3 La compensation d'un montant au crédit de l’ancien détenteur ou de l’ancienne détentrice avec des
+Le transfert peut avoir lieu sitôt qu’il a été autorisé.
 
-factures du nouveau détenteur ou de la nouvelle détentrice est exclue, à l’exception d’un transfert effectué
-à la suite du décès de l’ancien détenteur ou de l’ancienne détentrice.
-4 En plus des émoluments ordinaires dus pour l’établissement du permis de circulation, la remise des
+3
 
-plaques de contrôle et le transfert administratif du numéro d’immatriculation, une taxe supplémentaire est
+La compensation d'un montant au crédit de l’ancien détenteur ou de
+l’ancienne détentrice avec des factures du nouveau détenteur ou de la nouvelle
+détentrice est exclue, à l’exception d’un transfert effectué à la suite du décès
+de l’ancien détenteur ou de l’ancienne détentrice.
+4
 
-perçue selon l’article 29a pour le transfert d’un numéro d’immatriculation particulier. Par l’apposition de sa
-signature sur le formulaire de demande, le requérant ou la requérante déclare accepter la perception de
-l’émolument ordinaire ainsi que de la taxe supplémentaire. [Teneur du 17. 5. 2006]
-Art. 29a [Introduit le 17. 5. 2006]
-4. Taxe pour transfert d’un numéro d’immatriculation particulier
-L’autorité compétente en matière de circulation routière fixe selon le cadre suivant la taxe supplémentaire
-due pour le transfert d’un numéro d’immatriculation particulier. Ce faisant, elle peut tenir compte de la
-combinaison particulière de chiffres. La taxe est comprise dans les limites suivantes.
-CHF
+En plus des émoluments ordinaires dus pour l’établissement du permis de
+circulation, la remise des plaques de contrôle et le transfert administratif du
+numéro d’immatriculation, une taxe supplémentaire est perçue selon l’article
+29a pour le transfert d’un numéro d’immatriculation particulier. Par l’apposition
+de sa signature sur le formulaire de demande, le requérant ou la requérante
+déclare accepter la perception de l’émolument ordinaire ainsi que de la taxe
+supplémentaire. *
+
+15
+
+761.111
+
+Art. 29a * 4. Taxe pour transfert d’un numéro d’immatriculation particulier
+1
+L’autorité compétente en matière de circulation routière fixe selon le cadre
+suivant la taxe supplémentaire due pour le transfert d’un numéro
+d’immatriculation particulier. Ce faisant, elle peut tenir compte de la
+combinaison particulière de chiffres. La taxe est comprise dans les limites
+suivantes.
 a
-
-Automobiles
-
-1.
-
-Immatriculation par nombre à un 500.– à 10 000. –
-chiffre
-
-2.
-
-Immatriculation par nombre à
-deux ou trois chiffres
-
 b
 
+Automobiles
+1. Immatriculation par nombre à un chiffre: CHF 500 à 10'000
+2. Immatriculation par nombre à deux chiffres: CHF 200 à 5000
 Motocycles
-
-1.
-
-Immatriculation par nombre à un 200.– à 2 000. –
-chiffre
-
-2.
-
-Immatriculation par nombre à
-deux chiffres
-
-200.– à 5 000. –
-
-100.– à 1 000. –
+1. Immatriculation par nombre à un chiffre: CHF 200 à 2000
+2. Immatriculation par nombre à deux chiffres: CHF 100 à 1000
 
 Art. 30
 Permis à court terme
-1 L’autorité compétente en matière de circulation routière peut exiger le versement d’une caution
-
-appropriée de la part de la personne demandant la délivrance d’un permis à court terme. Ce montant
-revient au canton si les plaques de contrôle correspondantes ne sont pas rendues ou si elles ont été
+1
+L’autorité compétente en matière de circulation routière peut exiger le
+versement d’une caution appropriée de la part de la personne demandant la
+délivrance d’un permis à court terme. Ce montant revient au canton si les
+plaques de contrôle correspondantes ne sont pas rendues ou si elles ont été
 utilisées de manière abusive.
-2 Le canton contracte une assurance-responsabilité civile qui permet de couvrir les dommages causés par
+2
 
-des véhicules circulant avec un permis à court terme.
+Le canton contracte une assurance-responsabilité civile qui permet de couvrir
+les dommages causés par des véhicules circulant avec un permis à court
+terme.
 Art. 31
 Permis de circulation collectifs et plaques professionnelles
-1 L’autorité compétente en matière de circulation routière examine périodiquement, en collaboration avec
+1
+L’autorité compétente en matière de circulation routière examine
+périodiquement, en collaboration avec d’autres autorités intéressées, si les
+détenteurs et détentrices de plaques professionnelles remplissent encore les
+conditions liées à la délivrance de celles-ci.
+2
 
-d’autres autorités intéressées, si les détenteurs et détentrices de plaques professionnelles remplissent
-encore les conditions liées à la délivrance de celles-ci.
-2 Le ou la titulaire d’un permis de circulation collectif doit collaborer au contrôle et permettre la
+Le ou la titulaire d’un permis de circulation collectif doit collaborer au contrôle
+et permettre la consultation de tous les documents nécessaires au contrôle.
+3
 
-consultation de tous les documents nécessaires au contrôle.
-3 Lors de la reprise, de la transformation ou de la création d’une entreprise, le nouveau détenteur ou la
+Lors de la reprise, de la transformation ou de la création d’une entreprise, le
+nouveau détenteur ou la nouvelle détentrice peut reprendre les plaques
+professionnelles pour autant que les conditions requises pour l’usage de telles
+plaques soient remplies.
 
-nouvelle détentrice peut reprendre les plaques professionnelles pour autant que les conditions requises
-pour l’usage de telles plaques soient remplies.
-9. Cycles et véhicules qui leur sont assimilés
+761.111
+
+16
+
+9. Cyclomoteurs *
 Art. 32
 Assurance-responsabilité civile
-1 Le canton contracte une assurance-responsabilité civile collective pour les cycles et les véhicules qui
+1
+Le canton contracte une assurance-responsabilité civile collective pour les
+cyclomoteurs. *
+2
 
-leur sont assimilés.
-2 Toute personne peut adhérer à l’assurance-responsabilité civile collective contre versement des primes
+Toute personne peut adhérer à l’assurance-responsabilité civile collective
+contre versement des primes annuelles, des émoluments et autres taxes. *
+3
 
-annuelles, des émoluments et autres taxes.
-3 Si une assurance individuelle ou associative a été contractée, l’assuré ou l’assurée n'a à prendre en
+Si une assurance individuelle ou associative a été contractée, l’assuré ou
+l’assurée n'a à prendre en charge que les émoluments et autres taxes qu’il ou
+qu’elle a occasionnés.
+4
 
-charge que les émoluments et autres taxes qu’il ou qu’elle a occasionnés.
-4 La totalité de la prime d’assurance, des émoluments et des autres taxes doit être payée pour les
-
-véhicules qui sont mis en circulation après le 31 mai.
-
+La totalité de la prime d’assurance, des émoluments et des autres taxes doit
+être payée pour les véhicules qui sont mis en circulation après le 31 mai.
 Art. 33
-Distribution des vignettes pour cycles et des marques de contrôle pour cyclomoteurs
-1 L’autorité compétente en matière de circulation routière peut conclure des contrats avec des tiers pour
+Distribution des marques de contrôle pour cyclomoteurs *
+1
+L’autorité compétente en matière de circulation routière peut conclure des
+contrats avec des tiers pour l’exécution des prescriptions fédérales, notamment
+en ce qui concerne l’organisation de la distribution à grande échelle des
+marques de contrôle pour cyclomoteurs. *
+2
 
-l’exécution des prescriptions fédérales, notamment en ce qui concerne l’organisation d’un réseau de
-distribution à grande échelle des vignettes pour cycles.
-2 La commune propose les points de distribution prévus sur son territoire pour la délivrance des marques
+La commune propose les points de distribution prévus sur son territoire pour
+la délivrance des marques de contrôle pour cyclomoteurs.
+3
 
-de contrôle pour cyclomoteurs.
-3 L’autorité compétente en matière de circulation routière désigne les points de distribution des marques
+L’autorité compétente en matière de circulation routière désigne les points de
+distribution des marques de contrôle pour cyclomoteurs.
+4
 
-de contrôle pour cyclomoteurs.
-4 Les points de distribution doivent être en mesure d’assurer la sécurité de l’argent et des marques de
+Les points de distribution doivent être en mesure d’assurer la sécurité de
+l’argent et des marques de contrôle pour cyclomoteurs qui leur sont confiés.
+L’autorité compétente en matière de circulation routière peut faire dépendre la
+désignation ou le maintien d’un point de distribution de garanties appropriées,
+du versement de sûretés et d’un système de décompte ordonné.
+5
 
-contrôle pour cyclomoteurs qui leur sont confiés. L’autorité compétente en matière de circulation routière
-peut faire dépendre la désignation ou le maintien d’un point de distribution de garanties appropriées, du
-versement de sûretés et d’un système de décompte ordonné.
-5 Il n’existe aucun droit à la désignation ou au maintien d’un point de distribution.
-
+Il n’existe aucun droit à la désignation ou au maintien d’un point de
+distribution.
 Art. 34
 Indemnisation
-1 Une indemnité est allouée aux points de distribution chargés de la délivrance des marques de contrôle
+1
+Une indemnité est allouée aux points de distribution chargés de la délivrance
+des marques de contrôle pour cyclomoteurs ainsi que du décompte. *
+2
 
-pour cyclomoteurs et des vignettes pour cycles.
-2 L’autorité compétente en matière de circulation routière fixe le montant de l’indemnité.
+L’autorité compétente en matière de circulation routière fixe le montant de
+l’indemnité.
+Art. 35 *
 
-Art. 35
-Information
-L’autorité compétente en matière de circulation routière informe chaque année de manière appropriée les
-intéressés sur les modalités d'acquisition des marques de contrôle pour cyclomoteurs.
-Art. 36
-Registre des cycles
-Des organisations privées peuvent tenir un registre sur les données techniques relatives aux cycles à
-l’intention des propriétaires de cycles intéressés.
-10. Traitement et transmission des données
+…
+
+17
+Art. 36 *
+
+761.111
+…
+
+10 Traitement et transmission des données
 Art. 37
 Traitement et transmission des données
-Le traitement des données dans les registres relatifs à la circulation routière et la transmission de celles-ci
-à des tiers relèvent des prescriptions fédérales sur la circulation routière et de la législation cantonale sur
-la protection des données. La transmission des données à des fins commerciales, notamment
+1
+Le traitement des données dans les registres relatifs à la circulation routière
+et la transmission de celles-ci à des tiers relèvent des prescriptions fédérales
+sur la circulation routière et de la législation cantonale sur la protection des
+données. La transmission des données à des fins commerciales, notamment
 publicitaires, est exclue.
 Art. 38
 Communication des données à la police
-Les autorités pénales, la police et les autorités communales assumant des tâches de police [Teneur du 4.
-4. 2007] peuvent consulter les données de l’autorité compétente en matière de circulation routière par
-procédure d’appel électronique afin de contrôler si les conducteurs et conductrices de véhicules sont
-titulaires d’une autorisation de circuler et si les véhicules sont admis à la circulation, de même que pour
-identifier les détenteurs et détentrices de véhicules.
-Art. 38a [Introduit le 18. 6. 2008]
-Communication de données aux services d'aide sociale
-Les services d'aide sociale peuvent consulter par procédure d'appel électronique les données relatives
-aux véhicules auprès de l'autorité compétente en matière de circulation routière, afin de contrôler la
-légitimité de prestations d'aide sociale.
+1
+Les autorités pénales, la police et les autorités communales assumant des
+tâches de police peuvent consulter les données de l’autorité compétente en
+matière de circulation routière par procédure d’appel électronique afin de
+contrôler si les conducteurs et conductrices de véhicules sont titulaires d’une
+autorisation de circuler et si les véhicules sont admis à la circulation, de même
+que pour identifier les détenteurs et détentrices de véhicules. *
+Art. 38a * Communication de données aux services d'aide sociale
+1
+Les services d'aide sociale peuvent consulter par procédure d'appel
+électronique les données relatives aux véhicules auprès de l'autorité
+compétente en matière de circulation routière, afin de contrôler la légitimité de
+prestations d'aide sociale.
+Art. 38b *
+
+Communication de données aux offices des poursuites et des
+faillites
+1
+Les offices des poursuites et des faillites du canton de Berne peuvent
+consulter par une procédure d’appel informatisée les données dont dispose
+l’autorité compétente en matière de circulation routière concernant les
+véhicules, afin d’établir la valeur des biens réalisables des créanciers ou
+créancières dans le cadre d’une procédure de poursuite et de faillite.
 Art. 39
-
 Communication des données pour des raisons de contrôle
-L’autorité compétente en matière de circulation routière peut permettre à des centres d’expertises privés
-ou extra-cantonaux qui effectuent le contrôle officiel des véhicules de consulter les données nécessaires
-par procédure d’appel électronique.
-Art. 40
-Communication des données aux assureurs
-1. Habilitation
-1 Afin de diminuer le travail administratif dû à la communication des données au sens des articles 5 et 11
+1
+L’autorité compétente en matière de circulation routière peut permettre à des
+centres d’expertises privés ou extra-cantonaux qui effectuent le contrôle officiel
+des véhicules de consulter les données nécessaires par procédure d’appel
+électronique.
+Art. 40 *
 
-de la loi du 19 février 1986 sur la protection des données (LPD) [RSB 152.04], l’autorité compétente en
-matière de circulation routière peut permettre aux compagnies d’assurance-responsabilité civile de
-consulter les données concernant leurs assurés par procédure d’appel électronique dans la mesure où
-cela sert le traitement correct des cas d'assurance-responsabilité civile.
-2 Elle peut aussi, dans le cadre des prescriptions fédérales et cantonales, charger des tiers de la
+…
 
-communication des données. La communication des données est réglée par voie de contrat.
-3 L’autorité compétente en matière de circulation routière accorde par voie de décision l’autorisation
+761.111
 
-d’accès aux données aux compagnies d’assurance-responsabilité civile ou le retrait d’une telle
-autorisation. La validité des contrats conclus individuellement par des tiers avec des compagnies
-d’assurances dépend des termes de cette décision.
-Art. 41
-2. Transmission des données
-1 L’autorité compétente en matière de circulation routière détermine par écrit le contenu et le volume des
+18
 
-données transmises ainsi que leur but d’utilisation, de même que les personnes habilitées à accéder aux
-données.
-2 La transmission des données porte sur la teneur du permis de circulation ou des banques de données
+Art. 41 *
 
-(permis de circulation, données relatives aux véhicules et aux plaques de contrôle) qui concernent les
-assurés d’une compagnie d’assurances. L’accès aux données inclut aussi le blocage des données,
-conformément à l’article 13 LPD [RSB 152.04].
-3 Ne sont pas transmises les remarques internes, les décisions notifiées par l’autorité, les remarques
+…
 
-faites par la police ou les experts ainsi que les données relatives à l'imposition.
-Art. 42
-3. Surveillance
-1 L’autorité compétente en matière de circulation routière surveille la mise en place de la procédure
+Art. 42 *
 
-d’appel électronique et le traitement des données par les intervenants et les personnes habilitées à
-consulter les données.
-2 En cas d'usage abusif des données (utilisation à des fins publicitaires, pour d’autres conventions
+…
 
-contractuelles que celles prévues, pour des analyses non conformes au but prévu, etc.) ou de modification
-des conditions légales, l’autorisation de consulter les données peut être révoquée en tout temps et avec
-effet immédiat.
-3 Tous les intervenants sont tenus de fournir des renseignements complets lors de contrôles. Les organes
-
-de contrôle permettent à tout moment la consultation des documents, des contrats et des fichiers journaux
-électroniques.
-10a. Parrainage et publicité [Introduit le 17. 5. 2006]
-Art. 42a [Introduit le 17. 5. 2006]
-Directives
-L’autorité de surveillance édicte des directives pour le parrainage et la publicité.
-Art. 42b [Introduit le 17. 5. 2006]
-Concept
-La conclusion de contrats de parrainage et de publicité au sens de l’article 2 LCCR [RSB 761.11]
-présuppose un concept écrit évaluant préalablement les facteurs de risque et aspects suivants:
+10a Parrainage et publicité *
+Art. 42a * Directives
+1
+L’autorité de surveillance édicte des directives pour le parrainage et la
+publicité.
+Art. 42b * Concept
+1
+La conclusion de contrats de parrainage et de publicité au sens de l’article 2
+LCCR1) présuppose un concept écrit évaluant préalablement les facteurs de
+risque et aspects suivants:
 a
-
-compatibilité avec les objectifs et les lignes politiques,
-
 b
-
-compatibilité avec les tâches et les objectifs de l’autorité compétente,
-
 c
-
-incidences sur l’image de l’autorité compétente et de l’administration publique dans la population,
-
 d
-
-influence sur les organes décisionnels,
-
 e
-
-création de rapports de dépendance,
-
 f
-
-risque de corruption ou de favoritisme,
-
 g
-
-neutralité lors de l’adjudication,
-
 h
-
-relation contraignante avec un produit ou avec des acquisitions ultérieures,
-
 i
 
+compatibilité avec les objectifs et les lignes politiques,
+compatibilité avec les tâches et les objectifs de l’autorité compétente,
+incidences sur l’image de l’autorité compétente et de l’administration
+publique dans la population,
+influence sur les organes décisionnels,
+création de rapports de dépendance,
+risque de corruption ou de favoritisme,
+neutralité lors de l’adjudication,
+relation contraignante avec un produit ou avec des acquisitions
+ultérieures,
 frais consécutifs.
 
-Art. 42c [Introduit le 17. 5. 2006]
-Contenu du contrat
-1 L’autorité d’exécution responsable est compétente pour conclure le contrat. Les prescriptions de la
+Art. 42c * Contenu du contrat
+1
+L’autorité d’exécution responsable est compétente pour conclure le contrat.
+Les prescriptions de la législation sur les finances cantonales s’appliquent,
+notamment celles portant sur les compétences en matière de dépenses.
+2
 
-législation sur les finances cantonales s’appliquent, notamment celles portant sur les compétences en
-matière de dépenses.
-2 Les contrats de parrainage et de publicité doivent être écrits et contenir au moins les éléments suivants:
-
+Les contrats de parrainage et de publicité doivent être écrits et contenir au
+moins les éléments suivants:
 a
+b
+c
+d
+e
+1)
 
 description précise et concrète des prestations échangées,
-
-b
-
 dépendances réciproques s’il y a plusieurs prestataires,
-
-c
-
 durée de l’échange des prestations,
-
-d
-
 modalités de paiement (échéances, tranches, etc.),
-
-e
-
 réglementation de la résiliation anticipée (restitution de prestations, etc.).
+RSB 761.11
 
-Art. 42d [Introduit le 17. 5. 2006]
-Information
-1 Le concept et les contrats doivent être transmis à l’autorité de surveillance pour information.
-2 Les contrats portant sur un grand volume de prestations doivent être commentés en conséquence dans
+19
 
-le rapport de gestion. L’autorité de surveillance peut prévoir d’autres mesures, dans le cadre de l’article
-42a, pour garantir une plus grande transparence.
-11. Véhicules à traction animale
+761.111
+
+Art. 42d * Information
+1
+Le concept et les contrats doivent être transmis à l’autorité de surveillance
+pour information.
+2
+
+Les contrats portant sur un grand volume de prestations doivent être
+commentés en conséquence dans le rapport de gestion. L’autorité de
+surveillance peut prévoir d’autres mesures, dans le cadre de l’article 42a, pour
+garantir une plus grande transparence.
+
+11 Véhicules à traction animale
 Art. 43
 Sécurité
-1 Les véhicules tractés par un seul animal doivent être pourvus d’un brancard. Ceux tractés par plusieurs
+1
+Les véhicules tractés par un seul animal doivent être pourvus d’un brancard.
+Ceux tractés par plusieurs animaux doivent être équipés d’un timon.
+2
 
-animaux doivent être équipés d’un timon.
-2 Les animaux qui compromettent la sécurité routière ne peuvent pas être affectés à la traction de
+Les animaux qui compromettent la sécurité routière ne peuvent pas être
+affectés à la traction de véhicules. Les animaux qui mordent doivent porter une
+muselière ou un autre dispositif du même genre.
+3
 
-véhicules. Les animaux qui mordent doivent porter une muselière ou un autre dispositif du même genre.
-3 La conduite d’un véhicule tracté par un seul animal est effectuée à l’aide d’une longe et à l’aide d’un
+La conduite d’un véhicule tracté par un seul animal est effectuée à l’aide
+d’une longe et à l’aide d’un guide lorsque le véhicule est tracté par plusieurs
+animaux. Une longe suffit pour conduire un véhicule tracté par deux animaux
+s'il s’agit de routes à faible trafic et si les animaux sont habitués à l’attelage.
+4
 
-guide lorsque le véhicule est tracté par plusieurs animaux. Une longe suffit pour conduire un véhicule
-tracté par deux animaux s'il s’agit de routes à faible trafic et si les animaux sont habitués à l’attelage.
-4 Lorsque la voie est enneigée, le harnais doit être muni de clochettes ou de grelots.
-
+Lorsque la voie est enneigée, le harnais doit être muni de clochettes ou de
+grelots.
 Art. 44
 Protection des animaux
-1 Le harnais ou les éléments de l’attelage ne doivent pas entraver les animaux. Ils ne doivent pas non
+1
+Le harnais ou les éléments de l’attelage ne doivent pas entraver les animaux.
+Ils ne doivent pas non plus mettre en danger leur santé ni les blesser.
+2
+3
 
-plus mettre en danger leur santé ni les blesser.
-2 Des animaux blessés, malades ou déficients ne doivent pas être attelés.
-3 La pression spécifique des roues du véhicule à traction animale ne doit pas dépasser 100 kilogrammes
+Des animaux blessés, malades ou déficients ne doivent pas être attelés.
 
-par centimètre de largeur de roue lorsqu’il s’agit de bandages en fer ou de caoutchouc plein. Elle ne doit
-pas dépasser 200 kilogrammes par centimètre de largeur de roue lorsqu’il s’agit de pneumatiques à
-chambre à air ou de bandages élastiques pleins. La charge tractée doit être en juste proportion par rapport
+La pression spécifique des roues du véhicule à traction animale ne doit pas
+dépasser 100 kilogrammes par centimètre de largeur de roue lorsqu’il s’agit de
+bandages en fer ou de caoutchouc plein. Elle ne doit pas dépasser 200
+kilogrammes par centimètre de largeur de roue lorsqu’il s’agit de pneumatiques
+à chambre à air ou de bandages élastiques pleins. La charge tractée doit être
+en juste proportion par rapport à la force de l'attelage.
 
-à la force de l'attelage.
-4 Les entreprises de transport en calèche doivent faire en sorte que les animaux soient dételés durant une
+761.111
 
-période de repos suffisamment longue après une période d’attelage de six heures au maximum. Les aires
-de repos doivent être ombragées et pourvues d’un abreuvoir, ou un abreuvoir doit se trouver à proximité.
-12. Manifestations sportives
+20
+
+4
+
+Les entreprises de transport en calèche doivent faire en sorte que les
+animaux soient dételés durant une période de repos suffisamment longue
+après une période d’attelage de six heures au maximum. Les aires de repos
+doivent être ombragées et pourvues d’un abreuvoir, ou un abreuvoir doit se
+trouver à proximité.
+
+12 Manifestations sportives
 Art. 45
 Autorisation
-1 Les manifestations de sport motorisé et de sport cycliste sont soumises à autorisation, qu’elles soient
+1
+Les manifestations de sport motorisé et de sport cycliste sont soumises à
+autorisation, qu’elles soient organisées sur la voie publique ou hors de la voie
+publique. Une autorisation est aussi requise pour les manifestations de course
+à pied ou de marche si elles ont lieu sur la voie publique.
+2
 
-organisées sur la voie publique ou hors de la voie publique. Une autorisation est aussi requise pour les
-manifestations de course à pied ou de marche si elles ont lieu sur la voie publique.
-2 Les autorisations sont délivrées par l’autorité compétente en matière de circulation routière qui
+Les autorisations sont délivrées par l’autorité compétente en matière de
+circulation routière qui détermine aussi les conditions et les charges après
+consultation d’autres autorités intéressées.
+3
 
-détermine aussi les conditions et les charges après consultation d’autres autorités intéressées.
-3 L’approbation des communes concernées est requise lorsque les manifestations ou compétitions
+L’approbation des communes concernées est requise lorsque les
+manifestations ou compétitions sportives se déroulent sur des routes
+communales.
+4
 
-sportives se déroulent sur des routes communales.
-4 L’octroi d’autorisations supplémentaires par d’autres autorités, qui s’avèrent requises sur la base de
+L’octroi d’autorisations supplémentaires par d’autres autorités, qui s’avèrent
+requises sur la base de prescriptions légales particulières, est réservé.
+5
 
-prescriptions légales particulières, est réservé.
-5 Il n’existe aucun droit à l’octroi d’une autorisation pour des manifestations ou compétitions sportives ou
+Il n’existe aucun droit à l’octroi d’une autorisation pour des manifestations ou
+compétitions sportives ou d'autres manifestations similaires qui ont lieu sur la
+voie publique ou hors de la voie publique.
+Art. 45a * Concept de circulation
+1
+Si la manifestation entraîne une importante concentration de trafic,
+l’organisateur doit remettre lors du dépôt de sa demande d’autorisation un
+concept montrant les mesures prises pour garantir la circulation, les déviations
+requises, le service d’ordre et la gestion du stationnement.
 
-d'autres manifestations similaires qui ont lieu sur la voie publique ou hors de la voie publique.
-Art. 45a [Introduit le 17. 5. 2006]
-Concept de circulation
-Si la manifestation entraîne une importante concentration de trafic, l’organisateur doit remettre lors du
-dépôt de sa demande d’autorisation un concept montrant les mesures prises pour garantir la circulation,
-les déviations requises, le service d’ordre et la gestion du stationnement.
+21
+
+761.111
+
 Art. 46
 Manifestations sportives
-1 Sont considérées comme manifestations sportives celles qui présentent un aspect de compétition et
+1
+Sont considérées comme manifestations sportives celles qui présentent un
+aspect de compétition et pour lesquelles la performance des participants et
+participantes est jugée selon des critères définis et pour lesquelles une liste de
+classement est établie (courses, rallyes, concours de consommation, courses
+de fiabilité, d’orientation, de ralliement, d’adresse, pour lesquels une liste de
+classement est établie en fonction de l’octroi de points de tolérance, ainsi que
+pour les courses de trial, de tracteurs, etc.).
+2
 
-pour lesquelles la performance des participants et participantes est jugée selon des critères définis et pour
-lesquelles une liste de classement est établie (courses, rallyes, concours de consommation, courses de
-fiabilité, d’orientation, de ralliement, d’adresse, pour lesquels une liste de classement est établie en
-fonction de l’octroi de points de tolérance, ainsi que pour les courses de trial, de tracteurs, etc.).
-2 Les manifestations ci-après sont aussi considérées comme manifestations sportives en ce qui concerne
-
-l’obligation d’autorisation:
+Les manifestations ci-après sont aussi considérées comme manifestations
+sportives en ce qui concerne l’obligation d’autorisation:
 a
-
-démonstrations à l’aide de véhicules automobiles si la vitesse maximale effectuée est supérieure
-à 50 km/h;
-
 b
-
-manifestations assimilées à des manifestations de sport motorisé qui présentent un caractère de
-compétition, même si aucune liste de classement n’est établie;
-
 c
-
-manifestations lors desquelles des tentatives de record sont effectuées avec des véhicules
-automobiles;
-
 d
 
+démonstrations à l’aide de véhicules automobiles si la vitesse maximale
+effectuée est supérieure à 50 km/h;
+manifestations assimilées à des manifestations de sport motorisé qui
+présentent un caractère de compétition, même si aucune liste de
+classement n’est établie;
+manifestations lors desquelles des tentatives de record sont effectuées
+avec des véhicules automobiles;
 courses cyclistes populaires.
 
 Art. 47
 Critères d’appréciation et procédure d’autorisation
-1 L’autorité délivrant les autorisations tient compte, outre les conditions prévues à l’article 52, alinéa 3 de
+1
+L’autorité délivrant les autorisations tient compte, outre les conditions prévues
+à l’article 52, alinéa 3 de la loi fédérale du 19 décembre 1958 sur la circulation
+routière (LCR)1), notamment des intérêts de la protection de la nature, de
+l’environnement, du patrimoine et de la santé publique.
+2
 
-la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR) [RS 741.01], notamment des intérêts
-de la protection de la nature, de l’environnement, du patrimoine et de la santé publique.
-2 La procédure d’autorisation pour les manifestations de sport motorisé, cyclistes, de course à pied ou de
-
-marche est régie par l’article 95 de l’ordonnance du 13 novembre 1962 sur les règles de la circulation
-routière (OCR) [RS 741.11] et les directives intercantonales.
+La procédure d’autorisation pour les manifestations de sport motorisé,
+cyclistes, de course à pied ou de marche est régie par l’article 95 de
+l’ordonnance du 13 novembre 1962 sur les règles de la circulation routière
+(OCR)2) et les directives intercantonales.
 Art. 48
-
 Manifestations de sport motorisé
-1 Une manifestation de sport motorisé ne peut être autorisée que si elle présente un caractère traditionnel
+1
+Une manifestation de sport motorisé ne peut être autorisée que si elle
+présente un caractère traditionnel ou si elle a pour objet la sécurité ou
+l’éducation routières.
+2
 
-ou si elle a pour objet la sécurité ou l’éducation routières.
-2 Une manifestation présente un caractère traditionnel lorsqu’elle a été organisée régulièrement sur
+Une manifestation présente un caractère traditionnel lorsqu’elle a été
+organisée régulièrement sur plusieurs années.
+1)
+2)
 
-plusieurs années.
-3 Si, une année, une manifestation à caractère traditionnel n’est pas organisée, une autre manifestation
+RS 741.01
+RS 741.11
 
-peut être autorisée à sa place si la durée de celle-ci est comparable à celle de la manifestation qu'elle
-remplace.
-4 Les manifestations à grand risque ou qui présentent un caractère destructif ne sont pas autorisées.
+761.111
 
+22
+
+3
+
+Si, une année, une manifestation à caractère traditionnel n’est pas organisée,
+une autre manifestation peut être autorisée à sa place si la durée de celle-ci
+est comparable à celle de la manifestation qu'elle remplace.
+4
+
+Les manifestations à grand risque ou qui présentent un caractère destructif
+ne sont pas autorisées.
 Art. 49
 Licence sportive
-1 L’autorité compétente en matière de circulation routière peut exempter des participants ou participantes
+1
+L’autorité compétente en matière de circulation routière peut exempter des
+participants ou participantes de l’obligation d’être titulaires d’un permis de
+conduire pour autant que leur capacité de conduire ait été certifiée lors d’une
+procédure de licence par les associations sportives concernées.
+2
 
-de l’obligation d’être titulaires d’un permis de conduire pour autant que leur capacité de conduire ait été
-certifiée lors d’une procédure de licence par les associations sportives concernées.
-2 Il incombe à l’organisateur ou à l’organisatrice d’une manifestation de prouver que les conditions
+Il incombe à l’organisateur ou à l’organisatrice d’une manifestation de prouver
+que les conditions requises sont remplies.
+3
 
-requises sont remplies.
-3 L’organisateur ou l’organisatrice d’une manifestation doit présenter toutes les indications relatives à la
-
-licence requise pour les catégories autorisées et concernant l’âge minimal exigé de la part des participants
-et participantes.
+L’organisateur ou l’organisatrice d’une manifestation doit présenter toutes les
+indications relatives à la licence requise pour les catégories autorisées et
+concernant l’âge minimal exigé de la part des participants et participantes.
 Art. 50
 Manifestations de karts
-1 L’utilisation de karts équipés d’un moteur à combustion n’est autorisée qu’en dehors des zones habitées
+1
+L’utilisation de karts équipés d’un moteur à combustion n’est autorisée qu’en
+dehors des zones habitées et sur des pistes spécialement construites ou
+aménagées à cet effet.
+2
 
-et sur des pistes spécialement construites ou aménagées à cet effet.
-2 L’exploitation des pistes de karts en plein air est soumise à autorisation. L’autorité compétente en
+L’exploitation des pistes de karts en plein air est soumise à autorisation.
+L’autorité compétente en matière de circulation routière détermine les principes
+concernant les mesures de sécurité ainsi que l’horaire d’exploitation.
+3
 
-matière de circulation routière détermine les principes concernant les mesures de sécurité ainsi que
-l’horaire d’exploitation.
-3 Les conducteurs et conductrices de karts non licenciés doivent être âgés d’au moins dix ans. Ils doivent
+Les conducteurs et conductrices de karts non licenciés doivent être âgés d’au
+moins dix ans. Ils doivent être capables, physiquement et psychiquement, de
+piloter ces véhicules avec assurance. Les exploitants et les exploitantes des
+pistes de karts sont tenus de vérifier si ces conditions sont remplies.
+4
 
-être capables, physiquement et psychiquement, de piloter ces véhicules avec assurance. Les exploitants
-et les exploitantes des pistes de karts sont tenus de vérifier si ces conditions sont remplies.
-4 Les conducteurs et conductrices de karts doivent porter l’équipement de sécurité nécessaire. Les
+Les conducteurs et conductrices de karts doivent porter l’équipement de
+sécurité nécessaire. Les débutants et débutantes doivent être soigneusement
+initiés à la conduite des véhicules et aux règles de conduite et de
+comportement.
+5
 
-débutants et débutantes doivent être soigneusement initiés à la conduite des véhicules et aux règles de
-conduite et de comportement.
-5 Ne sont admis aux courses que les conducteurs et conductrices de karts titulaires d’une licence valable,
+Ne sont admis aux courses que les conducteurs et conductrices de karts
+titulaires d’une licence valable, établie par l’association sportive responsable.
+L’aptitude à la course doit préalablement être examinée par une personne
+compétente en la matière lorsqu’il s’agit de licences à court terme.
 
-établie par l’association sportive responsable. L’aptitude à la course doit préalablement être examinée par
-une personne compétente en la matière lorsqu’il s’agit de licences à court terme.
+23
+
+761.111
+
 Art. 51
 Courses d’entraînement
-1 L’autorité compétente en matière de circulation routière peut autoriser des courses d’entraînement de
+1
+L’autorité compétente en matière de circulation routière peut autoriser des
+courses d’entraînement de sport motorisé aux endroits appropriés qu’elle
+détermine hors de la voie publique.
+2
 
-sport motorisé aux endroits appropriés qu’elle détermine hors de la voie publique.
-2 Le requérant ou la requérante d’une autorisation doit présenter préalablement le corapport des
-
-communes, des propriétaires fonciers et autres personnes intéressées.
+Le requérant ou la requérante d’une autorisation doit présenter préalablement
+le corapport des communes, des propriétaires fonciers et autres personnes
+intéressées.
 Art. 52
 Espaces clos
-Pour l’organisation d’une manifestation de sport motorisé dans un espace clos ou couvert, l’autorisation
-écrite de la commune concernée suffit.
+1
+Pour l’organisation d’une manifestation de sport motorisé dans un espace
+clos ou couvert, l’autorisation écrite de la commune concernée suffit.
 Art. 53
 Manifestations de course à pied et de marche
-1 L’autorité compétente en matière de circulation routière délivre l’autorisation requise pour les
+1
+L’autorité compétente en matière de circulation routière délivre l’autorisation
+requise pour les manifestations de course à pied et de marche qui se déroulent
+sur les routes cantonales. Si d’autres routes sont également empruntées,
+l’autorisation des communes concernées doit être annexée à la demande.
+2
 
-manifestations de course à pied et de marche qui se déroulent sur les routes cantonales. Si d’autres
-
-routes sont également empruntées, l’autorisation des communes concernées doit être annexée à la
-demande.
-2 Pour toutes les autres manifestations de course à pied et de marche qui ont lieu sur une autre surface,
-
-l’autorisation est délivrée par la commune dont le territoire est emprunté. La commune détermine aussi les
-conditions et les charges qui doivent être remplies, en collaboration avec la Police cantonale.
+Pour toutes les autres manifestations de course à pied et de marche qui ont
+lieu sur une autre surface, l’autorisation est délivrée par la commune dont le
+territoire est emprunté. La commune détermine aussi les conditions et les
+charges qui doivent être remplies, en collaboration avec la Police cantonale.
 Art. 54
-Manifestations sportives avec des engins assimilés à des véhicules
-Pour les manifestations sportives disputées avec des engins assimilés à des véhicules les compétences
-sont régies par l’article 53 qui s'applique par analogie.
-13. Autorisations spéciales pour les véhicules participant à des cortèges
+
+Manifestations sportives avec des engins assimilés à des
+véhicules
+1
+Pour les manifestations sportives disputées avec des engins assimilés à des
+véhicules les compétences sont régies par l’article 53 qui s'applique par
+analogie.
+
+13 Autorisations spéciales pour les véhicules participant à des
+cortèges
 Art. 55
-1 Lors de cortèges folkloriques (carnaval, etc.) ne peuvent être autorisés que des véhicules pour lesquels
+1
+Lors de cortèges folkloriques (carnaval, etc.) ne peuvent être autorisés que
+des véhicules pour lesquels une sécurité de fonctionnement suffisante peut
+être garantie.
 
-une sécurité de fonctionnement suffisante peut être garantie.
-2 Les autorisations spéciales ne sont délivrées que pour les véhicules dont les dimensions maximales ne
+761.111
 
-dépassent pas celles prévues ci-après:
+24
+
+2
+
+Les autorisations spéciales ne sont délivrées que pour les véhicules dont les
+dimensions maximales ne dépassent pas celles prévues ci-après:
 a
 
-La hauteur du véhicule, superstructure ou chargement compris, ne doit pas excéder 4,50 mètres.
-Lorsqu’il s’agit d’un véhicule à moteur et de sa remorque, la hauteur ne peut dépasser deux fois
-et demie la distance comprise entre les flancs extérieurs des pneumatiques.
-
+La hauteur du véhicule, superstructure ou chargement compris, ne doit
+pas excéder 4,50 mètres. Lorsqu’il s’agit d’un véhicule à moteur et de sa
+remorque, la hauteur ne peut dépasser deux fois et demie la distance
+comprise entre les flancs extérieurs des pneumatiques.
 b
-
-Le long du parcours du cortège, certains petits éléments de la superstructure ou du chargement,
-de construction légère, peuvent dépasser la hauteur déterminée sous la lettre a. Elle peut
-atteindre le triple de la distance comprise entre les flancs extérieurs des pneumatiques, mais au
-maximum 7,50 mètres.
-
+Le long du parcours du cortège, certains petits éléments de la
+superstructure ou du chargement, de construction légère, peuvent
+dépasser la hauteur déterminée sous la lettre a. Elle peut atteindre le
+triple de la distance comprise entre les flancs extérieurs des
+pneumatiques, mais au maximum 7,50 mètres.
 c
-
-La largeur de la superstructure ou du chargement ne doit pas dépasser de 50 centimètres, de
-chaque côté, la largeur initiale du véhicule. La largeur maximale du véhicule ne doit cependant
-pas excéder 3,50 mètres.
-
+La largeur de la superstructure ou du chargement ne doit pas dépasser
+de 50 centimètres, de chaque côté, la largeur initiale du véhicule. La
+largeur maximale du véhicule ne doit cependant pas excéder 3,50 mètres.
 d
+Le centre de gravité du véhicule, superstructure et chargement compris,
+ne doit pas dépasser, à partir du sol, 110 pour cent de la distance
+comprise entre les flancs extérieurs des pneumatiques.
+3
+L’autorité compétente en matière de circulation routière délivre les
+autorisations spéciales pour les véhicules qui participent à des cortèges.
 
-Le centre de gravité du véhicule, superstructure et chargement compris, ne doit pas dépasser, à
-partir du sol, 110 pour cent de la distance comprise entre les flancs extérieurs des pneumatiques.
-
-3 L’autorité compétente en matière de circulation routière délivre les autorisations spéciales pour les
-
-véhicules qui participent à des cortèges.
-14. Utilisation de véhicules hors de la voie publique ou sur des routes qui ne sont pas destinées à
-la circulation routière
+14 Utilisation de véhicules hors de la voie publique ou sur des
+routes qui ne sont pas destinées à la circulation routière
 Art. 56
 Droit applicable
-La LCR et les ordonnances y relatives s’appliquent par analogie à l’utilisation hors de la voie publique des
-véhicules considérés dans ce chapitre, pour autant que la présente ordonnance ne prévoie pas
-d’exceptions ou de prescriptions complémentaires.
+1
+La LCR et les ordonnances y relatives s’appliquent par analogie à l’utilisation
+hors de la voie publique des véhicules considérés dans ce chapitre, pour
+autant que la présente ordonnance ne prévoie pas d’exceptions ou de
+prescriptions complémentaires.
 Art. 57
 Conditions
-1 L’autorité compétente en matière de circulation routière n’autorise l’utilisation des véhicules automobiles
-
-hors de la voie publique que
+1
+L’autorité compétente en matière de circulation routière n’autorise l’utilisation
+des véhicules automobiles hors de la voie publique que
 a
-
-si des bâtiments situés à l’écart ne peuvent pas être atteints par la voie publique (bordiers) ou
-
 b
 
-s’il y a un besoin réel et qu’un autre mode de transport s’avère inapproprié.
+si des bâtiments situés à l’écart ne peuvent pas être atteints par la voie
+publique (bordiers) ou
+s’il y a un besoin réel et qu’un autre mode de transport s’avère
+inapproprié.
 
-2 Le conducteur ou la conductrice d’un véhicule automobile doit être titulaire du permis de conduire de la
+25
 
-catégorie correspondante et le véhicule doit être admis à circuler sur la voie publique conformément au
-droit fédéral sur la circulation routière. La délivrance de l’autorisation peut être soumise à l'obligation de
-conclure une assurance-responsabilité civile particulière.
-3 L’article 47 s'applique par analogie à l’examen des critères qui doivent être observés pour l’octroi d’une
+761.111
 
-autorisation.
+2
 
+Le conducteur ou la conductrice d’un véhicule automobile doit être titulaire du
+permis de conduire de la catégorie correspondante et le véhicule doit être
+admis à circuler sur la voie publique conformément au droit fédéral sur la
+circulation routière. La délivrance de l’autorisation peut être soumise à
+l'obligation de conclure une assurance-responsabilité civile particulière.
+3
+
+L’article 47 s'applique par analogie à l’examen des critères qui doivent être
+observés pour l’octroi d’une autorisation.
 Art. 58
 Sentiers pédestres et de randonnées, pistes de ski
-Les sentiers pédestres et de randonnées étroits ainsi que les pistes de ski alpin, de ski de fond et de luge
-ne sont pas destinés au trafic public.
-Art. 58a [Introduit le 17. 5. 2006]
-Espaces verts
-Il est interdit de rouler ou de stationner sur les espaces verts ou d’autres surfaces non destinées au trafic
-motorisé (îlots, prés, champs). L’approbation du propriétaire est réservée.
+1
+Les sentiers pédestres et de randonnées étroits ainsi que les pistes de ski
+alpin, de ski de fond et de luge ne sont pas destinés au trafic public.
+Art. 58a * Espaces verts
+1
+Il est interdit de rouler ou de stationner sur les espaces verts ou d’autres
+surfaces non destinées au trafic motorisé (îlots, prés, champs). L’approbation
+du propriétaire est réservée.
 Art. 59
 Préparation des pistes
-1 Les véhicules à moteur destinés à la préparation des pistes de ski alpin et de ski de fond ne peuvent
+1
+Les véhicules à moteur destinés à la préparation des pistes de ski alpin et de
+ski de fond ne peuvent circuler que s’ils répondent aux exigences de l’article
+57, alinéa 2.
+2
 
-circuler que s’ils répondent aux exigences de l’article 57, alinéa 2.
-2 Les véhicules à moteur considérés ne peuvent circuler que s’il y a suffisamment de neige.
-
+Les véhicules à moteur considérés ne peuvent circuler que s’il y a
+suffisamment de neige.
 Art. 60
 Motoneiges et véhicules qui leur sont assimilés
-L’autorité compétente en matière de circulation routière peut fixer des critères d’autorisation restrictifs
-pour les motoneiges et les véhicules qui leur sont assimilés (quadricycles, etc.) qui peuvent porter atteinte
-de manière sensible à la nature et à l’environnement (émission de bruit, de gaz d’échappement, etc.).
+1
+L’autorité compétente en matière de circulation routière peut fixer des critères
+d’autorisation restrictifs pour les motoneiges et les véhicules qui leur sont
+assimilés (quadricycles, etc.) qui peuvent porter atteinte de manière sensible à
+la nature et à l’environnement (émission de bruit, de gaz d’échappement, etc.).
 Art. 61
 Cycles et véhicules qui leur sont assimilés
-Les communes peuvent, en collaboration avec les organisations touristiques locales, émettre des
-directives de comportement applicables aux cycles et aux véhicules qui leur sont assimilés. Elles peuvent
-aussi publier des parcours recommandés, de même que désigner et signaler des parcours spéciaux. Les
+1
+Les communes peuvent, en collaboration avec les organisations touristiques
+locales, émettre des directives de comportement applicables aux cycles et aux
+véhicules qui leur sont assimilés. Elles peuvent aussi publier des parcours
+recommandés, de même que désigner et signaler des parcours spéciaux. Les
 instances cantonales concernées doivent être entendues.
-15. Haut-parleurs
+
+761.111
+
+26
+
+15 Haut-parleurs
 Art. 62
 Autorisation
-L’utilisation de haut-parleurs externes aux véhicules est soumise à autorisation.
+1
+L’utilisation de haut-parleurs externes aux véhicules est soumise à
+autorisation.
 Art. 63
 Véhicules automobiles et remorques
-L’autorité compétente en matière de circulation routière peut autoriser exceptionnellement l’utilisation de
-haut-parleurs externes aux véhicules automobiles et sur leurs remorques sur demande préalable et si des
-conditions particulières l’exigent.
+1
+L’autorité compétente en matière de circulation routière peut autoriser
+exceptionnellement l’utilisation de haut-parleurs externes aux véhicules
+automobiles et sur leurs remorques sur demande préalable et si des conditions
+particulières l’exigent.
 Art. 64
 Véhicules sans moteur
-Les communes délivrent les autorisations pour l’utilisation de haut-parleurs externes aux véhicules sans
-moteur lorsque ceux-ci empruntent leur territoire.
-15a. Stationnement facilité [Introduit le 17. 5. 2006]
-Art. 64a [Introduit le 17. 5. 2006]
+1
+Les communes délivrent les autorisations pour l’utilisation de haut-parleurs
+externes aux véhicules sans moteur lorsque ceux-ci empruntent leur territoire.
+
+15a Stationnement facilité *
+Art. 64a *
+
 Mobilité réduite
 1. Compétence
-1 L’autorité compétente en matière de circulation routière facilite sur demande le stationnement des
+1
+L’autorité compétente en matière de circulation routière facilite sur demande
+le stationnement des personnes à mobilité réduite ou de celles qui les
+transportent fréquemment.
+2
 
-personnes à mobilité réduite ou de celles qui les transportent fréquemment.
-2 Les autorités compétentes des communes de domicile soutiennent l’autorité cantonale en tant
+Les autorités compétentes des communes de domicile soutiennent l’autorité
+cantonale en tant qu’intermédiaires entre cette dernière et les personnes
+concernées.
+3
 
-qu’intermédiaires entre cette dernière et les personnes concernées.
+L’autorité compétente en matière de circulation routière règle les détails et
+édicte les directives qui s’imposent.
+Art. 64b * 2. Autorisation
+1
+Les prescriptions fédérales s’appliquent au stationnement facilité pour ce qui
+concerne les conditions préalables et l’étendue de l’autorisation ainsi que
+l’établissement et le retrait des cartes de stationnement. L’autorité prend en
+compte les directives de la Commission intercantonale de la circulation
+routière.
+2
 
-3 L’autorité compétente en matière de circulation routière règle les détails et édicte les directives qui
+Pour être agréée, la demande doit être adressée sous forme écrite et
+accompagnée d’un certificat médical. Dans tous les cas, l’autorité peut exiger
+un examen supplémentaire avec rapport médical établi par un médecinconseil.
 
-s’imposent.
-Art. 64b [Introduit le 17. 5. 2006]
-2. Autorisation
-1 Les prescriptions fédérales s’appliquent au stationnement facilité pour ce qui concerne les conditions
+27
+3
 
-préalables et l’étendue de l’autorisation ainsi que l’établissement et le retrait des cartes de stationnement.
-L’autorité prend en compte les directives de la Commission intercantonale de la circulation routière.
-2 Pour être agréée, la demande doit être adressée sous forme écrite et accompagnée d’un certificat
+761.111
 
-médical. Dans tous les cas, l’autorité peut exiger un examen supplémentaire avec rapport médical établi
-par un médecin-conseil.
-3 La durée de validité de l’autorisation est fixée au cas par cas.
+La durée de validité de l’autorisation est fixée au cas par cas.
 
-Art. 64c [Introduit le 17. 5. 2006]
-3. Traitement des demandes
-1 L’autorité qui délivre l’autorisation peut, dans le cadre du traitement de la demande ou de la procédure
+Art. 64c * 3. Traitement des demandes
+1
+L’autorité qui délivre l’autorisation peut, dans le cadre du traitement de la
+demande ou de la procédure de contrôle, demander d’autres informations aux
+requérants ainsi qu’à d’autres personnes concernées et exiger des documents
+complémentaires.
+2
 
-de contrôle, demander d’autres informations aux requérants ainsi qu’à d’autres personnes concernées et
-exiger des documents complémentaires.
-2 La demande n’est traitée qu’une fois que les documents exigés ont tous été remis et sont complets.
+La demande n’est traitée qu’une fois que les documents exigés ont tous été
+remis et sont complets.
+Art. 64d * Service médical à domicile
+1
+L’autorité communale compétente au siège du cabinet médical ou de la
+société peut faciliter sur demande le stationnement des personnes ou des
+membres d’organisations dispensant des soins médicaux à titre professionnel
+au domicile des patients.
+2
 
-Art. 64d [Introduit le 17. 5. 2006]
-Service médical à domicile
-1 L’autorité communale compétente au siège du cabinet médical ou de la société peut faciliter sur
+L’autorité prend en compte les directives de la Commission intercantonale de
+la circulation routière pour ce qui concerne les conditions préalables et
+l’étendue de l’autorisation ainsi que l’établissement et le retrait des cartes de
+stationnement.
+3
 
-demande le stationnement des personnes ou des membres d’organisations dispensant des soins
-médicaux à titre professionnel au domicile des patients.
-2 L’autorité prend en compte les directives de la Commission intercantonale de la circulation routière pour
+La validité de l’autorisation est généralement limitée au territoire de la
+commune qui l’a délivrée. Une validité dépassant ce cadre devra dans tous les
+cas faire l’objet d’une élucidation par le ou la titulaire de l’autorisation.
+4
 
-ce qui concerne les conditions préalables et l’étendue de l’autorisation ainsi que l’établissement et le retrait
-des cartes de stationnement.
-3 La validité de l’autorisation est généralement limitée au territoire de la commune qui l’a délivrée. Une
+Il n’existe pas de droit au stationnement facilité pour dispenser des soins
+médicaux au domicile des patients.
 
-validité dépassant ce cadre devra dans tous les cas faire l’objet d’une élucidation par le ou la titulaire de
-l’autorisation.
-4 Il n’existe pas de droit au stationnement facilité pour dispenser des soins médicaux au domicile des
-
-patients.
-16. Utilisation des routes au-delà de l’usage commun
+16 Utilisation des routes au-delà de l’usage commun
 Art. 65
 Prescriptions de police
-Les communes peuvent édicter des prescriptions de police relatives à l’usage commun accru des routes
-et places publiques.
+1
+Les communes peuvent édicter des prescriptions de police relatives à l’usage
+commun accru des routes et places publiques.
 Art. 66
 Autorisation
-1 L’utilisation des voies publiques pour des manifestations et des opérations qui dépassent le cadre de
+1
+L’utilisation des voies publiques pour des manifestations et des opérations qui
+dépassent le cadre de l’usage commun est soumise à autorisation.
 
-l’usage commun est soumise à autorisation.
-2 La Police cantonale délivre les autorisations requises pour l’utilisation des routes cantonales, en accord
+761.111
 
-avec d’autres autorités intéressées. Est réservée la délivrance d’autorisations par l’Office cantonal des
-ponts et chaussées, propriétaire de ces routes. Les autorisations pour les autres routes sont délivrées par
-les communes concernées.
-3 Les manifestations ou les opérations qui ne sont pas soumises à autorisation selon le chapitre 12 de la
+28
 
-présente ordonnance doivent être autorisées par les communes concernées si des véhicules automobiles
-sont utilisés hors de la voie publique. Les communes déterminent les conditions et les charges requises,
-en collaboration avec la Police cantonale. L’article 48, alinéa 4 est réservé.
-4 Une autorisation n'est pas requise s’il s’agit de manifestations sportives pour lesquelles une autorisation
+2
 
-a été accordée conformément aux articles 45ss.
+La Police cantonale délivre les autorisations requises pour l’utilisation des
+routes cantonales, en accord avec d’autres autorités intéressées. Est réservée
+la délivrance d’autorisations par l’Office cantonal des ponts et chaussées,
+propriétaire de ces routes. Les autorisations pour les autres routes sont
+délivrées par les communes concernées.
+3
 
+Les manifestations ou les opérations qui ne sont pas soumises à autorisation
+selon le chapitre 12 de la présente ordonnance doivent être autorisées par les
+communes concernées si des véhicules automobiles sont utilisés hors de la
+voie publique. Les communes déterminent les conditions et les charges
+requises, en collaboration avec la Police cantonale. L’article 48, alinéa 4 est
+réservé.
+4
+
+Une autorisation n'est pas requise s’il s’agit de manifestations sportives pour
+lesquelles une autorisation a été accordée conformément aux articles 45ss.
 Art. 67
 Conditions
-L’autorisation n’est délivrée que si les autorités responsables ont déterminé préalablement les mesures
-nécessaires en matière de circulation et de sécurité routières. Les restrictions relatives à l’utilisation des
-véhicules routiers et à la circulation routière doivent être observées. Les autorisations spéciales prévues
+1
+L’autorisation n’est délivrée que si les autorités responsables ont déterminé
+préalablement les mesures nécessaires en matière de circulation et de sécurité
+routières. Les restrictions relatives à l’utilisation des véhicules routiers et à la
+circulation routière doivent être observées. Les autorisations spéciales prévues
 par d'autres prescriptions sont réservées.
 Art. 68
 Usage en matière de construction
-L’usage particulier des routes pour des installations, des objets ou autres aménagements, de même que
-pour le dépôt de matériel ou les travaux de terrassement, est soumis à la loi sur la construction.
-17. Voies de droit
+1
+L’usage particulier des routes pour des installations, des objets ou autres
+aménagements, de même que pour le dépôt de matériel ou les travaux de
+terrassement, est soumis à la loi sur la construction.
+
+17 Voies de droit
 Art. 69
 Voies de droit
-1 Une opposition peut être formée contre les décisions rendues par l’autorité compétente en matière de
+1
+Une opposition peut être formée contre les décisions rendues par l’autorité
+compétente en matière de circulation routière. La procédure d’opposition est
+régie par la loi du 23 mai 1989 sur la procédure et la juridiction administratives
+(LPJA)1).
+2
 
-circulation routière. La procédure d’opposition est régie par la loi du 23 mai 1989 sur la procédure et la
-juridiction administratives (LPJA) [RSB 155.21].
-2 Aucune opposition ne peut être formée contre le retrait d’un permis de conduire.
+Aucune opposition ne peut être formée contre le retrait d’un permis de
+conduire.
+
+1)
+
+RSB 155.21
+
+29
+
+761.111
 
 Art. 70
 Dispositions pénales
-1 Sous réserve de dispositions légales particulières, les infractions aux dispositions de la présente
+1
+Sous réserve de dispositions légales particulières, les infractions aux
+dispositions de la présente ordonnance ou aux conditions et charges
+ordonnées dans une autorisation sont punies de l'amende.
+2
 
-ordonnance ou aux conditions et charges ordonnées dans une autorisation sont punies de l'amende.
-2 La négligence est punissable.
+La négligence est punissable.
 
-18. Dispositions finales
+18 Dispositions finales
 Art. 71
 Modification d’actes législatifs
+1
 Les actes législatifs suivants sont modifiés:
-1. Ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (OEmo)
-[RSB 154.21]:
-2. Ordonnance du 28 octobre 1998 sur l’imposition des véhicules routiers (OIV) [RSB 761.611.1] :
+1.
+2.
+
+Ordonnance du 22 février 1995 fixant les émoluments de l’administration
+cantonale (OEmo)1):
+Ordonnance du 28 octobre 1998 sur l’imposition des véhicules routiers
+(OIV)2):
+
 Art. 72
 Abrogation d’actes législatifs
+1
 Les actes législatifs suivants sont abrogés:
-1. ordonnance du 11 janvier 1978 sur la police des routes et la signalisation routière (ordonnance
-sur la police des routes) (RSB 761.151),
-2. ordonnance du 12 juin 1991 sur les manifestations relevant de la circulation routière et sur
-l’utilisation de véhicules hors de la voie publique (OMUV) (RSB 761.171),
-3. ordonnance du 29 novembre 1989 sur l’assurance-responsabilité civile des cycles et des
-véhicules qui leur sont assimilés (RSB 761.421.1).
+1.
+2.
+3.
+
+ordonnance du 11 janvier 1978 sur la police des routes et la signalisation
+routière (ordonnance sur la police des routes) (RSB 761.151),
+ordonnance du 12 juin 1991 sur les manifestations relevant de la
+circulation routière et sur l’utilisation de véhicules hors de la voie publique
+(OMUV) (RSB 761.171),
+ordonnance du 29 novembre 1989 sur l’assurance-responsabilité civile
+des cycles et des véhicules qui leur sont assimilés (RSB 761.421.1).
+
 Art. 73
 Entrée en vigueur
+1
 La présente ordonnance entre en vigueur le 1er janvier 2005.
+
+T1 Disposition transitoire et entrée en vigueur de la modication du
+17.5.2006 *
+Art. T1-1 *
+1
+Les rapports de médecins-conseils déjà établis sont maintenus. Le
+renouvellement est soumis à l'article 12c, alinéa 2.
+
+1)
+2)
+
+RSB 154.21
+RSB 761.611.1
+
+761.111
+
+30
+
+2
+
+les dispositions suivantes entrent en vigueur le 1 er août 2006: les articles 4a,
+12 à 12i, 25, 45a, 58a, 64a à 64d ainsi que les modifications de l'OCAO et de
+l'OCSR;
+3
+
+les dispositions suivantes entrent en vigueur le 1 er janvier 2007: les articles
+26, 26a, 28, 29, 29a, 42a à 42d ainsi que les modifications de l'OEmo
+
 Berne, le 20 octobre 2004
 
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
 le chancelier: Nuspliger
-Appendice
-20.10.2004 O
-ROB 04–84; en vigueur dès le 1. 1. 2005
-Modifications
-17.5.2006 O
-ROB 06–66; en vigueur dès le 1. 8. 2006 et le 1. 1. 2007
-Dispositions transitoires
-Les rapports de médecins-conseils déjà établis sont maintenus. Le renouvellement est soumis à l’article
-12c, alinéa 2.
-Entrée en vigueur
-a
 
-les dispositions suivantes entrent en vigueur le 1er août 2006: les articles 4a, 12 à 12i, 25, 45a,
-58a, 64a à 64d ainsi que les modifications de l’OCAO et de l’OCSR;
+31
 
-b
+761.111
 
-les dispositions suivantes entrent en vigueur le 1er janvier 2007: les articles 26, 26a, 28, 29, 29a,
-42a à 42d ainsi que les modifications de l’OEmo.
+Tableau des modifications par date de décision
+Décision
+20.10.2004
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+04.04.2007
+04.04.2007
+04.04.2007
+17.10.2007
+17.10.2007
 
-4.4.2007 O
-ROB 07–44; en vigueur dès le 1. 7. 2007
-17.10.2007 O
-ROB 07–107 (art. 17); O sur la police (OPol); en vigueur dès le 1. 1. 2008
-18.6.2008 O
-ROB 08–77; en vigueur dès le 1. 9. 2008
+Entrée en
+vigueur
+01.01.2005
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.07.2007
+01.07.2007
+01.07.2007
+01.01.2008
+01.01.2008
+
+Elément
+
+Modification
+
+Référence ROB
+
+Texte législatif
+Art. 4a
+Art. 12
+Art. 12 al. 1
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Art. 12f
+Art. 12g
+Art. 12h
+Art. 12i
+Art. 25 al. 3
+Art. 26 al. 2
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 26 al. 5
+Art. 26a
+Art. 28
+Art. 29 al. 4
+Art. 29a
+Titre 10a
+Art. 42a
+Art. 42b
+Art. 42c
+Art. 42d
+Art. 45a
+Art. 58a
+Titre 15a
+Art. 64a
+Art. 64b
+Art. 64c
+Art. 64d
+Titre T1
+Art. T1-1
+Préambule
+Art. 26b
+Art. 38 al. 1
+Art. 7 al. 1
+Art. 7 al. 2
+
+première version
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+
+04-84
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+07-44
+07-44
+07-44
+07-107
+07-107
+
+761.111
+Décision
+
+32
+
+17.10.2007
+18.06.2008
+18.06.2008
+18.06.2008
+18.06.2008
+18.06.2008
+18.06.2008
+18.06.2008
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+
+Entrée en
+vigueur
+01.01.2008
+01.09.2008
+01.09.2008
+01.09.2008
+01.09.2008
+01.09.2008
+01.09.2008
+01.09.2008
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+21.09.2011
+
+01.01.2012
+
+21.09.2011
+
+01.01.2012
+
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 8 al. 1
+Art. 12g al. 1
+Art. 13
+Art. 14 al. 1
+Art. 15
+Art. 16
+Art. 17a
+Art. 38a
+Art. 12k
+Art. 14 al. 2
+Art. 14 al. 3
+Art. 14a
+Art. 26a al. 1
+Art. 26a al. 1, a,
+5.
+Art. 26a al. 1, b,
+5.
+Art. 26a al. 1, b,
+6.
+Titre 9.
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 33
+Art. 33 al. 1
+Art. 34 al. 1
+Art. 35
+Art. 36
+Art. 38b
+Art. 40
+Art. 41
+Art. 42
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+
+07-107
+08-77
+08-77
+08-77
+08-77
+08-77
+08-77
+08-77
+11-109
+11-109
+11-109
+11-109
+11-109
+11-109
+
+modifié
+
+11-109
+
+introduit
+
+11-109
+
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+introduit
+abrogé
+abrogé
+abrogé
+
+11-109
+11-109
+11-109
+11-109
+11-109
+11-109
+11-109
+11-109
+11-109
+11-109
+11-109
+11-109
+
+33
+
+761.111
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Modification
+
+Référence ROB
+
+20.10.2004
+04.04.2007
+17.05.2006
+17.10.2007
+17.10.2007
+17.10.2007
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+18.06.2008
+17.05.2006
+17.05.2006
+21.09.2011
+18.06.2008
+18.06.2008
+21.09.2011
+21.09.2011
+21.09.2011
+18.06.2008
+18.06.2008
+18.06.2008
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+21.09.2011
+21.09.2011
+
+Entrée en
+vigueur
+01.01.2005
+01.07.2007
+01.08.2006
+01.01.2008
+01.01.2008
+01.01.2008
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.09.2008
+01.08.2006
+01.08.2006
+01.01.2012
+01.09.2008
+01.09.2008
+01.01.2012
+01.01.2012
+01.01.2012
+01.09.2008
+01.09.2008
+01.09.2008
+01.08.2006
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2012
+01.01.2012
+
+Texte législatif
+Préambule
+Art. 4a
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 8 al. 1
+Art. 12
+Art. 12 al. 1
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Art. 12f
+Art. 12g
+Art. 12g al. 1
+Art. 12h
+Art. 12i
+Art. 12k
+Art. 13
+Art. 14 al. 1
+Art. 14 al. 2
+Art. 14 al. 3
+Art. 14a
+Art. 15
+Art. 16
+Art. 17a
+Art. 25 al. 3
+Art. 26 al. 2
+Art. 26 al. 3
+Art. 26 al. 4
+Art. 26 al. 5
+Art. 26a
+Art. 26a al. 1
+Art. 26a al. 1, a,
+5.
+Art. 26a al. 1, b,
+5.
+Art. 26a al. 1, b,
+6.
+Art. 26b
+
+première version
+modifié
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+
+04-84
+07-44
+06-66
+07-107
+07-107
+07-107
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+08-77
+06-66
+06-66
+11-109
+08-77
+08-77
+11-109
+11-109
+11-109
+08-77
+08-77
+08-77
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+11-109
+11-109
+
+21.09.2011
+
+01.01.2012
+
+modifié
+
+11-109
+
+21.09.2011
+
+01.01.2012
+
+introduit
+
+11-109
+
+04.04.2007
+
+01.07.2007
+
+introduit
+
+07-44
+
+761.111
+
+34
+
+Elément
+
+Décision
+
+Art. 28
+Art. 29 al. 4
+Art. 29a
+Titre 9.
+Art. 32 al. 1
+Art. 32 al. 2
+Art. 33
+Art. 33 al. 1
+Art. 34 al. 1
+Art. 35
+Art. 36
+Art. 38 al. 1
+Art. 38a
+Art. 38b
+Art. 40
+Art. 41
+Art. 42
+Titre 10a
+Art. 42a
+Art. 42b
+Art. 42c
+Art. 42d
+Art. 45a
+Art. 58a
+Titre 15a
+Art. 64a
+Art. 64b
+Art. 64c
+Art. 64d
+Titre T1
+Art. T1-1
+
+17.05.2006
+17.05.2006
+17.05.2006
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+04.04.2007
+18.06.2008
+21.09.2011
+21.09.2011
+21.09.2011
+21.09.2011
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+17.05.2006
+
+Entrée en
+vigueur
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.07.2007
+01.09.2008
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.01.2007
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+01.08.2006
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+abrogé
+abrogé
+modifié
+introduit
+introduit
+abrogé
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+
+06-66
+06-66
+06-66
+11-109
+11-109
+11-109
+11-109
+11-109
+11-109
+11-109
+11-109
+07-44
+08-77
+11-109
+11-109
+11-109
+11-109
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
+06-66
