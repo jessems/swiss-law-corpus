@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.512"
 title: "Gebührentarif für Notare und Grundbuchverwalter sowie freiberufliche Urkundspersonen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/81646/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/81648/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16564"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ In Verfahren, die besonders viel Zeit und Arbeit in Anspruch nehmen, namentlich 
 höchstens auf das Doppelte des höchsten Ansatzes festgesetzt werden, ebenso,
 wenn eine Amtshandlung ausserhalb der üblichen Arbeitszeit vorzunehmen ist.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 1
 
@@ -139,15 +139,33 @@ bis
 
 20.-
 
-4
-
-Ausfertigung von Schuldbriefen, je Seite
+Ausfertigung von Papier-Schuldbriefen, je
+Seite
 
 8.-
 
 bis
 
 20.-
+
+Umwandlung von Papier-Schuldbriefen in
+Register-Schuldbriefe
+
+50.-
+
+bis
+
+100.-
+
+4b
+
+Gläubigerwechsel bei Register-Schuldbriefen
+
+20.-
+
+bis
+
+50.-
 
 5
 
@@ -156,35 +174,30 @@ Bemerkungen und Löschungen im Grundbuch
 
 8.-
 
-6
-
 Neuanlage (Beschrieb) oder Löschung eines
 Grundbuchblattes
 
 35.-
 
+4
+4a
+
+6
 7
 
-Beurkundung von öffentlichen letztwilligen
-Verfügungen, Eheverträgen, Erbverträgen,
-Verpfründungsverträgen und ähnlichen
-Rechtsgeschäften
-
 8
+
 9
 
 10
 
 11
 12
-13
 
-Beurkundung und Gründung einer Aktiengesellschaft oder einer anderen juristischen
-Person
-Beurkundung von andern Vorgängen bei Aktiengesellschaften und anderen juristischen
-Personen
-Bürgschaft, pro Beurkundungsakt vom verbürgten Höchstbetrag
-im Rahmen von
+Beurkundung von öffentlichen letztwilligen
+Verfügungen, Eheverträgen, Erbverträgen,
+Verpfründungsverträgen und ähnlichen
+Rechtsgeschäften
 
 50.-
 
@@ -192,17 +205,26 @@ bis
 
 800.-
 
+Beurkundung und Gründung einer Aktiengesellschaft oder einer anderen juristischen
+Person
+
 200.-
 
 bis
 
 1300.-
 
+Beurkundung von andern Vorgängen bei Aktiengesellschaften und anderen juristischen
+Personen
+
 100.-
 
 bis
 
 1000.-
+
+Bürgschaft, pro Beurkundungsakt vom verbürgten Höchstbetrag
+im Rahmen von
 
 50.-
 
@@ -217,29 +239,18 @@ oder ähnliche Verrichtungen je Seite (A 4)
 3.-
 
 Eintrag oder Löschung in den Hilfsregistern
-gemäss Art. 108 der Grundbuchverordnung
+gemäss Art. 11 ff. der Grundbuchverordnung
 
 7.-
 
-Neben den Gebühren gemäss Nrn. 1, 2, 7, 8,
-9 und 10 wird der Arbeitsaufwand, welcher
-die Dauer von zwei Stunden übersteigt, je
-nach Schwierigkeit und Verantwortung berechnet und zwar pro Stunde
-Diese Gebühren kommen auch zur Anwendung für Geschäfte und Amtshandlungen, die
-im Tarif nicht besonders genannt sind.
-
-SRSZ 1.2.2011
-
-50.-
-
-bis
-
-200.-
+SRSZ 1.2.2012
 
 3
 
 213.512
 Nr.
+
+13
 
 14
 
@@ -250,6 +261,17 @@ Nr.
 18
 
 Fr.
+
+Neben den Gebühren gemäss Nrn. 1, 2, 7, 8,
+9 und 10 wird der Arbeitsaufwand, welcher
+die Dauer von zwei Stunden übersteigt, je
+nach Schwierigkeit und Verantwortung berechnet und zwar pro Stunde
+Diese Gebühren kommen auch zur Anwendung für Geschäfte und Amtshandlungen, die
+im Tarif nicht besonders genannt sind.
+
+50.-
+
+bis
 
 Aufbewahrung und Ausrichtung von Depositen aller Art, je Ein- oder Auszahlung:
 bis Fr. 50 000.über Fr. 50 000.Veröffentlichung der Eigentumsübertragung
@@ -264,6 +286,8 @@ ohne Beglaubigung pro Grundstück
 
 Zugriffe elektronisch über einen InternetgeoDatenserver (mit Passwort)
 Dauerbezug elektronischer Grundbuchauszüge pro Jahr und Grundbuchamt
+
+200.-
 
 5.500.- bis
 
@@ -286,11 +310,14 @@ Dieser Tarif wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgeno
 2
 Er tritt mit der Veröffentlichung in Kraft. 12
 
+4
+
+213.512
 1
 GS 16-653 mit Änderungen vom 10. Juli 1984 (GS 17-498), vom 7. August 1990 (GS 18-66),
 vom 30. November 1993 (GS 18-373), vom 1. Juni 1999 (GS 19-398), vom 20. Dezember
-2005 (GS 21-52), vom 23. Juni 2009 (GS 22-68) und vom 7. Dezember 2010 (Umsetzung JV,
-GS 22-129d).
+2005 (GS 21-52), vom 23. Juni 2009 (GS 22-68), vom 7. Dezember 2010 (Umsetzung JV, GS
+22-129d) und vom 13. Dezember 2011 (Umsetzung Teilrevision ZGB, GS 23-23d).
 2
 Titel in der Fassung vom 1. Juni 1999.
 3
@@ -299,17 +326,14 @@ Ingress in der Fassung vom 7. Dezember 2010.
 Abs. 1 in der Fassung vom und Abs. 2 und 3 neu eingefügt am 1. Juni 1999.
 5
 SRSZ 173.111.
-
-4
-
-213.512
 6
 Abs. 1 in der Fassung vom 1. Juni 1999. Abs. 2 neu eingefügt am 20. Dezember 2005; bisheriger Abs. 2 wird zu Abs. 3.
 7
 Abs. 2 neu eingefügt am 7. August 1990.
 8
 Abs. 1 Nrn. 1, 2 und 13 und Abs. 2 in der Fassung vom 23. Juni 2009. Abs. 1 Nrn. 16 - 18 in
-der Fassung vom 20. Dezember 2005.
+der Fassung vom 20. Dezember 2005. Abs. 1 Nrn. 4 und 12 in der Fassung vom und Nrn. 4a
+und 4b neu eingefügt am 13. Dezember 2011.
 9
 Neu eingefügt am 1. Juni 1999.
 10
@@ -319,8 +343,8 @@ In der Fassung vom 1. Juni 1999 wird der bisherige § 6 zu § 7.
 12
 31. Januar 1975; Änderungen vom 1. Juni 1999 am 1. Juli 1999 (Abl 1999 855), vom 20.
 Dezember 2005 am 1. Januar 2006 (Abl 2005 2085), vom 23. Juni 2009 am 1. Juli 2009 (Abl
-2009 1466) und vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719) in Kraft gesetzt.
+2009 1466), vom 7. Dezember 2010 am 1. Januar 2011 (Abl 2010 2719) und vom 13. Dezember 2011 am 1. Januar 2012 (Abl 2011 2676) in Kraft gesetzt.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 5
