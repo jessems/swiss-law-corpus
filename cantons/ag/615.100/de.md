@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "615.100"
 title: "Gesetz über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.100/versions/855/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.100/versions/1458/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1118"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Finanz- und Lastenausgleich \*
 
 (Finanzausgleichsgesetz, FLAG)
 
-Vom 29.06.1983 (Stand 01.01.2010)
+Vom 29.06.1983 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -59,7 +59,7 @@ beschliesst:
 - b) einen jährlichen Zuschlag von 5–15 % auf der einfachen Gewinn- und Kapitalsteuer gemäss Steuergesetz,
 - c) die Ausgleichsabgaben der Gemeinden.
 
-<sup>2</sup> Der Grosse Rat beschliesst über die Höhe der Zuschläge gemäss Absatz 1 lit. a und b bei der Beschlussfassung über das Budget.
+<sup>2</sup> Der Grosse Rat beschliesst über die Höhe der Zuschläge gemäss Absatz 1 lit. a und b bei der Beschlussfassung über das Budget. Er legt diese Zuschläge so fest, dass der Finanz- und Lastenausgleich die Verpflichtungen aus diesem Gesetz erfüllen kann. Der Fonds soll in der Regel einen Bestand aufweisen, welcher der Summe der Ausgleichsbeiträge der beiden vorangegangenen Zahlungsjahre entspricht. \*
 
 <sup>3</sup> Weist der Fonds einen Bestand auf, der die Summe der in den vier vorangehenden Zahlungsjahren ausgerichteten Beiträge übersteigt, entfällt der Zuschlag nach Absatz 1 lit. b.
 
@@ -128,23 +128,34 @@ beschliesst:
 
 ###### § 13a \* Regelung bei Gemeindezusammenschlüssen \*
 
-<sup>1</sup> Die Beiträge an die Projektkosten für Gemeindezusammenschlüsse gemäss § 8a des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^2] werden dem Finanzausgleichsfonds entnommen, sofern die Mittel dies erlauben.
+<sup>1</sup> Die Beiträge gemäss § 8a Abs. 1 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^2] werden dem Finanzausgleichsfonds entnommen. \*
 
-<sup>2</sup> Der Regierungsrat kann auf Antrag von Gemeinden, die sich zusammenschliessen, Beiträge zur Senkung der Verschuldung zulasten des Finanzausgleichsfonds gewähren. Der Grosse Rat bestimmt die Voraussetzungen. \*
+<sup>2</sup> Der Regierungsrat entrichtet sich zusammenschliessenden Gemeinden eine Zusammenschlusspauschale und bei unterdurchschnittlicher Steuerkraft einen Zusammenschlussbeitrag. Dieser Beitrag berechnet sich nach der Steuerkraft und der Bevölkerungszahl der Gemeinden. Der Grosse Rat regelt die Höhe der Zusammenschlusspauschale und die Berechnung des Zusammenschlussbeitrags durch Dekret. \*
 
 <sup>3</sup> Haben sich Gemeinden zusammengeschlossen, werden die auf Grund der Basisjahre vor dem Zusammenschluss berechneten Ausgleichsbeiträge und Ausgleichsabgaben ausbezahlt beziehungsweise eingefordert. \*
 
-<sup>4</sup> In den ersten zwei Basisjahren nach einem Gemeindezusammenschluss werden die Grundbeiträge der zusammengeschlossenen Gemeinden angerechnet. \*
+<sup>4</sup> In den ersten acht Jahren nach einem Gemeindezusammenschluss wird ein jährlicher Ausgleichsbeitrag garantiert, der dem Durchschnitt der in den drei Jahren vor dem Zusammenschluss ausbezahlten Ausgleichsbeiträge entspricht. \*
+
+<sup>5</sup> Kommt es innert vier Jahren zum Zusammenschluss mit einer weiteren Gemeinde, erhält nur diese eine Zusammenschlusspauschale und einen Zusammenschlussbeitrag gemäss Absatz 2. \*
 
 ###### § 14 Ausrichtung
 
-<sup>1</sup> Für Ausgleichsbeiträge wird vom Regierungsrat ein Anteil von 50–100 % der dem Finanzausgleichsfonds im Basisjahr zufliessenden Mittel ausgeschieden. Weist der Fonds einen Bestand auf, welcher das Total der ausgerichteten Beiträge der beiden vorangehenden Zahlungsjahre übersteigt, kann der Regierungsrat den darüber liegenden Anteil für die Ausrichtung von Ausgleichsbeiträgen verwenden. Ein allfälliger Restanteil und die aus Vorjahren nicht ausgeschöpften Mittel sind für Beiträge gemäss den §§ 13 und 13a bestimmt. \*
+<sup>1</sup> Aus dem Finanzausgleichsfonds sind nach folgender Prioritätenordnung auszurichten: \*
 
-<sup>2</sup> Übersteigen die nach §§ 9–12 ermittelten Ausgleichsbeiträge die dafür ausgeschiedenen Mittel, so werden diese anteilsmässig gekürzt.
+- 1. \* Ausgleichsbeiträge gemäss den §§ 9 ff.,
+- 2. \* zusätzliche Beiträge gemäss § 13,
+- 3. \* Ausgleichsbeiträge gemäss § 13a Abs. 4,
+- 4. \* Projektkostenbeiträge gemäss § 8a Abs. 1 lit. a des Gemeindegesetzes,
+- 5. \* Zusammenschlusspauschalen gemäss § 8a Abs. 1 lit. b des Gemeindegesetzes und § 13a Abs. 2,
+- 6. \* Zusammenschlussbeiträge gemäss § 8a Abs. 1 lit. c des Gemeindegesetzes und § 13a Abs. 2.
 
-<sup>3</sup> Der Ausgleichsbeitrag wird um die Hälfte der zusätzlichen Abschreibungen und der Reservebildung gekürzt.
+<sup>2</sup> Übersteigen die auszurichtenden Ausgleichsbeiträge gemäss Absatz 1 Ziff. 1 die Mittel des Fonds, werden sie anteilsmässig gekürzt. \*
 
-<sup>4</sup> Die Beiträge werden den Gemeinden im Zahlungsjahr je zur Hälfte im Mai und November gutgeschrieben.
+<sup>3</sup> Die Ausgleichsbeiträge gemäss Absatz 1 Ziff. 1 werden um die Hälfte der zusätzlichen Abschreibungen und der Reservebildung gekürzt. \*
+
+<sup>4</sup> Die Ausgleichsbeiträge gemäss Absatz 1 Ziff. 1 und 3 werden den Gemeinden im Zahlungsjahr je zur Hälfte im Mai und November gutgeschrieben. \*
+
+<sup>5</sup> Übersteigen die Beiträge gemäss Absatz 1 Ziff. 2–6 die Mittel des Fonds, werden sie unverzinst ausgerichtet, wenn dieser wieder über genügend Mittel verfügt. Die Auszahlungen erfolgen nach der Prioritätenordnung gemäss Absatz 1 und anschliessend in der Reihenfolge der Entstehung der Anspruchsberechtigung. \*
 
 ###### § 15 Rückzahlung
 
@@ -181,6 +192,12 @@ beschliesst:
 ###### § 20 \* Übergangsbestimmung der Änderung vom 22. Februar 2005
 
 <sup>1</sup> Die Ausgleichsbeiträge und Ausgleichsabgaben für die ersten zwei Zahlungsjahre nach Inkrafttreten werden nach altem Recht berechnet und ausgerichtet beziehungsweise eingefordert.
+
+###### § 21 \* Übergangsbestimmung der Änderung vom 8. November 2011
+
+<sup>1</sup> Zusammenschlusspauschalen und Zusammenschlussbeiträge gemäss § 13a Abs. 2 sowie Ausgleichsbeiträge gemäss § 13a Abs. 4 werden bei Gemeindezusammenschlüssen gewährt, die am 1. Januar 2012 oder später in Kraft treten.
+
+<sup>2</sup> Für Gemeindezusammenschlüsse, die vor dem 1. Januar 2012 in Kraft traten, gilt der bisherige § 13a Abs. 4.
 
 Aarau, den 29. Juni 1983
 
@@ -224,6 +241,23 @@ Bd. 11 S. 81
 | 22.02.2005 | 01.01.2006 | § 14 Abs. 1 | geändert | 2005 S. 572 |
 | 22.02.2005 | 01.01.2006 | § 20 | totalrevidiert | 2005 S. 572 |
 | 17.03.2009 | 01.01.2010 | § 6 | totalrevidiert | 2009 S. 274 |
+| 08.11.2011 | 01.01.2012 | § 6 Abs. 2 | geändert | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 13a Abs. 1 | geändert | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 13a Abs. 2 | geändert | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 13a Abs. 4 | geändert | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 13a Abs. 5 | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 1 | geändert | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 1, lit. 1. | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 1, lit. 2. | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 1, lit. 3. | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 1, lit. 4. | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 1, lit. 5. | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 1, lit. 6. | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 2 | geändert | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 3 | geändert | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 4 | geändert | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 5 | eingefügt | 2012/3-01 |
+| 08.11.2011 | 01.01.2012 | § 21 | eingefügt | 2012/3-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -238,6 +272,7 @@ Bd. 11 S. 81
 | § 3 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 570 |
 | § 4 Abs. 2 | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 570 |
 | § 6 | 17.03.2009 | 01.01.2010 | totalrevidiert | 2009 S. 274 |
+| § 6 Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-01 |
 | § 7 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 570 |
 | § 10 Abs. 3 | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 571 |
 | § 10 Abs. 4 | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 571 |
@@ -248,11 +283,27 @@ Bd. 11 S. 81
 | § 13 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 571 |
 | § 13a | 20.05.2003 | 01.01.2004 | eingefügt | 2003 S. 301 |
 | § 13a | 18.01.2005 | 01.01.2006 | Titel geändert | 2005 S. 550 |
+| § 13a Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-01 |
 | § 13a Abs. 2 | 18.01.2005 | 01.01.2006 | geändert | 2005 S. 550 |
+| § 13a Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-01 |
 | § 13a Abs. 3 | 18.01.2005 | 01.01.2006 | geändert | 2005 S. 550 |
 | § 13a Abs. 4 | 18.01.2005 | 01.01.2006 | geändert | 2005 S. 550 |
+| § 13a Abs. 4 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-01 |
+| § 13a Abs. 5 | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
 | § 14 Abs. 1 | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 572 |
+| § 14 Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-01 |
+| § 14 Abs. 1, lit. 1. | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
+| § 14 Abs. 1, lit. 2. | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
+| § 14 Abs. 1, lit. 3. | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
+| § 14 Abs. 1, lit. 4. | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
+| § 14 Abs. 1, lit. 5. | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
+| § 14 Abs. 1, lit. 6. | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
+| § 14 Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-01 |
+| § 14 Abs. 3 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-01 |
+| § 14 Abs. 4 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-01 |
+| § 14 Abs. 5 | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
 | § 20 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 572 |
+| § 21 | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-01 |
 
 [^1]: SAR 651.100
 [^2]: SAR 171.100
