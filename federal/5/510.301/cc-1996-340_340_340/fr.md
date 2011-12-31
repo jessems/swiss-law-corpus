@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/340_340_340"
 title: "Ordonnance du 29 novembre 1995 sur l'administration de l'armée (OAA)"
 short: "OAA"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20100101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/340_340_340/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-340_340_340-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’administration de l’armée
 510.301
 
 (OAA)
-du 29 novembre 1995 (Etat le 1er janvier 2010)
+du 29 novembre 1995 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 167, al. 3, de l’arrêté fédéral du 30 mars 1949 concernant l’administration
@@ -51,8 +51,7 @@ RS 510.30. Actuellement «O de l’Ass. féd.».
 RS 510.10
 3
 Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette modification
-dans tout le présent texte.
+le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette mod. dans tout le texte.
 4
 Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
 (RO 1996 2752).
@@ -128,10 +127,10 @@ service du commissariat de l’étatmajor supérieur.8
 2 Le directeur de la Base logistique de l’armée peut ordonner des contrôles dans les
 
 écoles de recrues et les écoles de cadres.
+
 5
 6
 7
-
 8
 
 2
@@ -141,12 +140,11 @@ Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
 Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette modification
-dans tout le présent texte.
+le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 Art. 5
 
@@ -279,7 +277,7 @@ Introduit par le ch. I de l’O du 22 nov. 2000 (RO 2000 2976). Nouvelle teneur 
 ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4007).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 Art. 13
 
@@ -398,7 +396,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1
 (RO 2006 4269).
 Abrogés par le ch. I de l’O du 20 nov. 2002, avec effet au 1er janv. 2004 (RO 2002 4201).
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 510.301
 
@@ -524,14 +522,14 @@ le lendemain du licenciement seulement, ont droit à la solde les jours de voyag
 
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
-Nouvelle teneur selon le ch. 2 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. 2 de l’appendice à l’O du 19 août 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 4291 5887).
-Nouvelle teneur selon le ch. 2 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. 2 de l’appendice à l’O du 19 août 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 4291 5887).
 
 510.301
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 Art. 37
 
@@ -687,7 +685,7 @@ Nouvelle teneur selon le ch. I de l’O du 23 juin 2004, en vigueur depuis le 1e
 (RO 2004 3197).
 Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 Chapitre 4
 
@@ -757,7 +755,7 @@ b.
 
 à l’indemnité de subsistance en pension;
 
-Nouvelle teneur selon le ch. 2 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. 2 de l’appendice à l’O du 19 août 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 4291 5887).
 RS 510.10
 Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
@@ -830,14 +828,14 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1e
 (RO 2003 4007).
 Abrogé par le ch. I de l’O du 20 nov. 2002 (RO 2002 4201).
 Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
-Nouvelle teneur selon le ch. 2 de l'appendice à l’O du 19 août 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. 2 de l’appendice à l’O du 19 août 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 4291 5887).
-Abrogé par le ch. 2 de l'appendice à l’O du 19 août 2009, avec effet au 1er janv. 2010
+Abrogé par le ch. 2 de l’appendice à l’O du 19 août 2009, avec effet au 1er janv. 2010
 (RO 2009 4291 5887).
-Abrogé par le ch. 2 de l'appendice à l’O du 19 août 2009, avec effet au 1er janv. 2010
+Abrogé par le ch. 2 de l’appendice à l’O du 19 août 2009, avec effet au 1er janv. 2010
 (RO 2009 4291 5887).
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 510.301
 
@@ -969,7 +967,7 @@ Introduit par le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 Art. 64
 
@@ -1013,12 +1011,18 @@ Art. 6754
 
 Exigences
 
-L’ordinaire de la troupe doit être simple, équilibré et adapté aux exigences du service.
+La subsistance est de la troupe est simple, bonne, saine et suffisante.
 Art. 68
 
 Ordinaire
 
-La subsistance est de la troupe est simple, bonne, saine et suffisante.
+1 L’ordinaire de la troupe doit être simple, équilibré et adapté aux exigences du ser-
+
+vice.
+2 En général, chaque unité (état-major) tient un ordinaire. Les états-majors, unités et
+
+détachements où il n'est pas possible, ni indiqué de tenir un ordinaire doivent être
+rattachés à celui d'une autre unité (état-major).
 
 51
 52
@@ -1076,11 +1080,12 @@ pension:
 
 part correspondante de l’indemnité
 de subsistance en pension touchée;
-prix fixé par le DDPS;
 
 b.
 
 agents de la Confédération:
+
+prix fixé par le DDPS;
 
 c.
 
@@ -1114,7 +1119,7 @@ Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1
 (RO 2006 4269).
 Abrogée par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 Section 3
 
@@ -1137,7 +1142,7 @@ Art. 74
 1 S’il n’est pas possible de servir la subsistance en nature, la subsistance en pension
 
 peut être ordonnée dans les cas fixés par la Base logistique de l’armée.58
-2 …59
+2 ...59
 3 La Base logistique de l’armée fixe les indemnités de subsistance en pension. Elles
 
 se montent au plus à 50 francs par personne et par jour. Seuls les repas effectivement
@@ -1247,7 +1252,7 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1e
 Introduite par le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 Section 2
 
@@ -1326,9 +1331,6 @@ prescriptions de la Base logistique de l’armée.
 logistique.
 
 Section 4
-
-…
-
 Art. 8970
 
 Section 5
@@ -1366,7 +1368,7 @@ Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 Chapitre 2
 
@@ -1492,7 +1494,7 @@ Introduit par le ch. I de l’O du 24 oct. 2001, en vigueur depuis le 1er janv. 
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4007).
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 510.301
 
@@ -1622,10 +1624,9 @@ Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1e
 (RO 2003 4007).
 Nouvelle teneur selon le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
 Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette modification
-dans tout le présent texte.
+le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette mod. dans tout le texte.
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 Art. 10980
 
@@ -1744,9 +1745,6 @@ Entrée au service pour les autres services d’instruction
 
 vice d’instruction sont à leur charge, de leur domicile à l’étranger jusqu’à la gare
 frontière ou à l’aéroport. Il en est de même lors du licenciement.
-2 Lorsqu’un commandant considère que la mise sur pied d’un militaire bénéficiant
-
-d’un congé pour l’étranger est indispensable pour un service d’instruction qui souffre d’une carence de cadres, et que le militaire est prêt à faire du service volontaire,
 
 83
 84
@@ -1763,10 +1761,13 @@ Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 4269).
 
-Administration de l’armée – O
+Administration de l’armée. O
 
 510.301
 
+2 Lorsqu’un commandant considère que la mise sur pied d’un militaire bénéficiant
+
+d’un congé pour l’étranger est indispensable pour un service d’instruction qui souffre d’une carence de cadres, et que le militaire est prêt à faire du service volontaire,
 la Base logistique de l’armée peut, sur la base d’une demande dûment justifiée et
 adressée avant le service, autoriser le remboursement du billet pour le parcours aller
 et retour à l’étranger.87
@@ -1802,9 +1803,6 @@ factures sont transmises à la Base logistique de l’armée pour paiement.
 L’autorisation est jointe à la facture.89
 
 Chapitre 3
-
-…
-
 Art. 12090
 
 87
@@ -1875,20 +1873,6 @@ de rapports médicaux peuvent être convoqués au siège de l’Etat-major de co
 de l’armée par le médecin en chef de l’armée, en vue d’établir ou de compléter ces
 rapports, de donner des renseignements ou d’effectuer d’autres travaux complémentaires. Ces convocations ne donnent droit ni à la solde ni à aucune autre indemnité.
 
-91
-
-92
-
-28
-
-Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette modification
-dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
-(RO 2002 4201).
-
-Administration de l’armée – O
-
 Chapitre 2
 
 Médicaments et matériel sanitaire
@@ -1897,11 +1881,23 @@ Art. 125
 
 Médicaments
 
-510.301
-
 En général, les médicaments sont fournis par la Pharmacie de l’armée; les achats
 dans le commerce sont autorisés s’ils sont minimes.
+91
+92
+
+28
+
+Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 20 nov. 2002, en vigueur depuis le 1er janv. 2003
+(RO 2002 4201).
+
+Administration de l’armée. O
+
 Art. 126
+
+510.301
 
 Matériel sanitaire
 
@@ -1929,17 +1925,6 @@ caisse de service pour la subsistance et le logement. A la fin du service, le so
 éventuel de la comptabilité des hôtes est versé au fonds des camps pour personnes
 handicapées.
 
-93
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-29
-
-510.301
-
-Organisation et administration
-
 Titre 7
 Chapitre 1
 Section 1
@@ -1958,6 +1943,18 @@ cubes et de 8 kg de foin.
 2 Les commandants peuvent autoriser une compensation entre le fourrage en cubes
 
 et le foin, 1 kg de fourrage en cubes équivalant à 2 kg de foin.
+
+93
+
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+29
+
+510.301
+
+Organisation et administration
+
 3 La troupe peut, dans des cas exceptionnels et avec l’accord de la Base logistique de
 
 l’armée94, remplacer la ration journalière normale par d’autres fourrages (p. ex:
@@ -1993,23 +1990,8 @@ Approvisionnement en fourrages
 Art. 13395
 Les art. 82 à 88 et l’art. 90 concernant l’approvisionnement en subsistances sont
 applicables par analogie à l’approvisionnement en fourrages.
-94
-
-95
-
-30
-
-Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette modification
-dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-Administration de l’armée – O
 
 Section 3
-
-510.301
 
 Indemnité de fourrage
 
@@ -2018,6 +2000,18 @@ Lorsque le militaire reçoit la subsistance sous forme de pension, et que son ch
 selle ne peut être nourri par la troupe, il a droit à une indemnité de fourrage de
 5 francs par jour (la paille d’écurie comprise).
 
+94
+95
+
+30
+
+Nouvelle expression selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis
+le 1er janv. 2004 (RO 2003 4007). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+Administration de l’armée. O
+
 Chapitre 2
 
 Chiens militaires
@@ -2025,6 +2019,8 @@ Chiens militaires
 Art. 135
 
 Louage
+
+510.301
 
 1 Les chiens nécessaires au service d’instruction et au service d’appui peuvent être
 
@@ -2059,17 +2055,6 @@ En règle générale, les médicaments pour les animaux d’armée sont command�
 auprès du service vétérinaire de l’armée; ils peuvent être acquis dans le commerce
 s’il s’agit de petites quantités.
 
-96
-
-Introduit par le ch. I de l’O du 30 sept. 1996 (RO 1996 2752). Nouvelle teneur selon le
-ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4007).
-
-31
-
-510.301
-
-Organisation et administration
-
 Titre 897
 Chapitre 1
 
@@ -2085,8 +2070,22 @@ Principes
 toute situation, demander des ressources civiles à condition:
 a.
 
+96
+97
+
 que les moyens attribués ne suffisent pas pour l’exécution de la mission ou
 ne soient pas adaptés;
+
+Introduit par le ch. I de l’O du 30 sept. 1996 (RO 1996 2752). Nouvelle teneur selon le
+ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4007).
+Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
+(RO 1999 3532).
+
+31
+
+510.301
+
+Organisation et administration
 
 b.
 
@@ -2129,18 +2128,7 @@ du véhicule concerné, un contrat de bail régi par le droit civil.
 3 Les véhicules loués circulent avec leurs plaques de contrôle cantonales. Les véhicules exceptionnels qui ne peuvent circuler sur les routes publiques ne doivent pas
 être immatriculés.
 
-97
-
-32
-
-Nouvelle teneur selon le ch. I de l’O du 24 nov. 1999, en vigueur depuis le 1er janv. 2000
-(RO 1999 3532).
-
-Administration de l’armée – O
-
 Art. 142
-
-510.301
 
 Utilisateurs de véhicules exceptionnels
 
@@ -2151,6 +2139,17 @@ conduire militaire correspondant.
 2 La Base logistique de l’armée est responsable de l’engagement, en collaboration
 
 avec l’Etat-major de conduite de l’armée et les autorités cantonales compétentes.98
+
+98
+
+32
+
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+Administration de l’armée. O
+
+510.301
 
 Chapitre 3
 Mandat de transport ou travail confié à des entreprises civiles
@@ -2191,19 +2190,9 @@ Autorisation
 dée pour huit jours au maximum si les moyens de transport publics ne permettent
 pas d’atteindre le même but dans un délai raisonnable et si aucun véhicule militaire
 adapté n’est disponible.
-
-98
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-33
-
-510.301
-
-Organisation et administration
-
 2 Sont compétents pour accorder l’autorisation:
+
+99
 
 a.
 
@@ -2220,7 +2209,15 @@ au service actif:
 2. les chefs du service des transports des Grandes Unités, pour les troupes
 qui leur sont techniquement subordonnées.99
 
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+33
+
+510.301
 Art. 146
+
+Organisation et administration
 
 Indemnité
 
@@ -2248,20 +2245,7 @@ Utilisation sans autorisation
 L’utilisation de voitures civiles sans autorisation ne donne droit à aucune indemnité.
 La Confédération ne répond pas des dommages.
 
-99
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-100 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
-(RO 2000 2976).
-
-34
-
-Administration de l’armée – O
-
 Chapitre 5
-
-510.301
 
 …
 
@@ -2280,7 +2264,20 @@ Consommation
 Les commandants, ainsi que les cadres et la troupe responsables du service automobile et du soutien en matière de carburants répondent de l’utilisation économique des
 carburants. Le DDPS peut ordonner un contingentement des carburants destinés à
 l’armée.
+
+100
+
+Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
+(RO 2000 2976).
+101 Abrogé par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+
+34
+
+Administration de l’armée. O
+
 Art. 153
+
+510.301
 
 Acquisition
 
@@ -2305,21 +2302,6 @@ la Base logistique de l’armée.
 l’approvisionnement économique du pays, ordonner le recours aux ressources pour
 certaines troupes.103
 
-101
-102
-
-Abrogé par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-103 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-35
-
-510.301
-
-Organisation et administration
-
 Titre 10
 Service de la poste, du téléphone et du télégraphe
 Chapitre 1 Service postal à la troupe
@@ -2330,6 +2312,23 @@ bataillon ou du groupe.104 Il règle le soutien postal dans son domaine, en se f
 sur les directives concernant le service postal et après entente avec le sous-officier
 de la poste de campagne et tous les autres organes intéressés.105
 2 Le comptable est responsable de l’organisation du service postal au sein de l’unité.
+
+102
+
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+103 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+104 Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
+105 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+35
+
+510.301
+
+Organisation et administration
 
 Chapitre 2
 
@@ -2359,30 +2358,7 @@ l’abonné, militariser son raccordement civil.
 
 compteur avant la militarisation et communique l’état du compteur ainsi que le
 moment du relevé à l’abonné et à la troupe.108
-
-104
-105
-106
-107
-108
-
-36
-
-Nouvelle teneur selon le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4269).
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-Abrogé par le ch. II 26 de l’O du 1er déc. 1997 (RO 1997 2779).
-Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-
-Administration de l’armée – O
-
 Art. 160109
-
-510.301
 
 Raccordements militaires
 
@@ -2403,6 +2379,22 @@ Conversations téléphoniques
 Les conversations téléphoniques militaires pendant le service ou hors de celui-ci
 doivent être limitées au strict minimum. La Base logistique de l’armée peut demander que les frais de téléphone particulièrement élevés des unités et des états-majors
 soient justifiés; elle peut facturer à la troupe les conversations inutiles.
+
+106
+
+Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+107 Abrogé par le ch. II 26 de l’O du 1er déc. 1997 (RO 1997 2779).
+108 Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+109 Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+
+36
+
+Administration de l’armée. O
+
+510.301
 
 Chapitre 3
 
@@ -2427,22 +2419,7 @@ Raccordements télex civils
 
 Les raccordements télex civils ne peuvent être militarisés au service d’instruction ou
 au service d’appui.
-
-109
-
-Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-110 Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-111 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-37
-
-510.301
 Art. 164
-
-Organisation et administration
 
 Installations de transmission de données
 
@@ -2468,7 +2445,24 @@ Achat
 Pour des besoins spéciaux ou supplémentaires, les états-majors et les unités achètent
 le matériel de bureau dans le commerce, à la charge du crédit du commandant.
 
+110
+
+Nouvelle teneur selon le ch. II 26 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+111 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+112 Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
+(RO 1996 2752).
+113 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+37
+
+510.301
+
 Titre 12
+
+Organisation et administration
 
 …
 
@@ -2484,9 +2478,10 @@ Compétence
 
 1 Sont compétents pour statuer en première instance sur les prétentions pécuniaires:
 
-a.
+114
+115
 
-112
+a.
 
 le Secrétariat général du DDPS (centre des sinistres) pour:
 1. les actions en dommages et intérêts d’un tiers visées aux art. 134 à 136
@@ -2495,27 +2490,7 @@ LAAM, si aucun autre service n’est compétent,
 des militaires aux véhicules de l’armée (véhicules à moteur et bicyclettes) et aux bateaux militaires selon l’art. 139, al. 1 LAAM,
 3. les indemnités en cas de perte ou de détérioration d’objets personnels
 des militaires selon l’art. 137 LAAM,
-
-Nouvelle teneur selon le ch. I de l’O du 30 sept. 1996, en vigueur depuis le 1er janv. 1997
-(RO 1996 2752).
-113 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-114 Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
-115 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-38
-
-Administration de l’armée – O
-
-4.
-
-116
-117
-
-510.301
-
-le droit de recours contre les militaires selon l’art. 138 LAAM, si aucun
+4. le droit de recours contre les militaires selon l’art. 138 LAAM, si aucun
 autre service n’est compétent;
 
 b.
@@ -2538,12 +2513,27 @@ officiers,
 8. la remise de chevaux de selle appartenant à la Confédération pour le
 sport, les activités hors du service et les manifestations spéciales;
 
+Abrogé par le ch. I de l’O du 22 oct. 2003, avec effet au 1er janv. 2004 (RO 2003 4007).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+116 Abrogé par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
+
+38
+
+Administration de l’armée. O
+
+117
+
+510.301
+
 c.
 
 les Forces aériennes pour:
 1. les actions en dommages et intérêts à la suite de dommages causés à des
 aéronefs par des militaires,
-2. …117
+2.117 les prétentions financières élevées par la Confédération ou celles qui
+sont élevées contre elle en relation avec la sélection des candidats pilotes militaires, des pilotes professionnels, des moniteurs de vol ou des
+éclaireurs parachutistes,
 3. les primes, les indemnités et les suppléments alloués à des militaires
 pour le service de vol militaire;
 
@@ -2558,19 +2548,7 @@ de logement et de subsistance de la troupe ou découlant d’autres prestations 
 4. les actions en dommages et intérêts à la suite des dommages dus à la
 négligence dans la tenue et le contrôle des comptes,
 5. les frais d’inhumation des militaires décédés,
-
-Abrogé par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
-Abrogé par le ch. I de l’O du 29 sept. 2006, avec effet au 1er janv. 2007 (RO 2006 4269).
-
-39
-
-510.301
-
-Organisation et administration
-
-6.
-
-les actions en dommages et intérêts découlant des dommages dus à la
+6. les actions en dommages et intérêts découlant des dommages dus à la
 perte ou à la dilapidation de munitions, d’explosifs et de leur matériel
 d’emballage,
 7. les actions en dommages et intérêts découlant des dommages dus à la
@@ -2584,6 +2562,16 @@ détérioration ou au manque d’entretien des bâtiments et des installations, 
 malades ou accidentés,
 13. les prétentions financières résultant de la location, de la perte ou de la
 détérioration de matériel sanitaire ou d’installations sanitaires,
+
+Nouvelle teneur selon le ch. I 4.3 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+
+39
+
+510.301
+
+Organisation et administration
+
 14.118 les prétentions financières résultant du traitement de chevaux et de
 chiens militaires malades ou blessés,
 15.119 les actions en dommages et intérêts résultant de la perte, de la détérioration et du manque d’entretien du matériel spécial ainsi que des installations de l’infrastructure permanente des Forces aériennes;
@@ -2605,22 +2593,6 @@ concertent pour déterminer la compétence.
 3 En cas de doute, le DDPS désigne l’organe compétent pour statuer en première
 
 instance.
-
-118
-
-Introduit par le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4269).
-119 Introduit par le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 4269).
-120 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-40
-
-Administration de l’armée – O
-
-510.301
-
 4 Le Secrétariat général du DDPS (centre des sinistres) peut déléguer, au moyen de
 
 directives particulières, le règlement de petits sinistres aux unités administratives du
@@ -2631,7 +2603,36 @@ Art. 169123
 Procédure
 
 Les services compétents visés à l’art. 168 traitent les prétentions financières et statuent. Ils sont autorisés à faire appel à des experts pour l’examen du sinistre et à verser une indemnisation au moyen du crédit prévu à cet effet. Pour le reste, la procédure est régie par l’art. 142 LAAM.
+
+118
+119
+120
+121
+122
+
+123
+
+40
+
+Introduit par le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
+Introduit par le ch. I de l’O du 29 sept. 2006, en vigueur depuis le 1er janv. 2007
+(RO 2006 4269).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+Introduit par le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+Introduits par le ch. I de l’O du 5 déc. 2003 (RO 2003 5097). Abrogés par le ch. 2 de
+l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes d’information de l’armée, avec effet
+au 1er janv. 2010 (RO 2006 6667).
+Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4007).
+
+Administration de l’armée. O
+
 Art. 170
+
+510.301
 
 Procédure en cas de responsabilité de l’unité
 
@@ -2656,22 +2657,6 @@ Art. 171
 Le DDPS fixe les indemnités figurant dans la présente ordonnance en accord avec le
 Département fédéral des finances.
 
-121
-
-Introduit par le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-122 Introduits par le ch. I de l’O du 5 déc. 2003 (RO 2003 5097). Abrogés par le ch. 2 de
-l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information de l'armée, avec effet au
-1er janv. 2010 (RS 510.911).
-123 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4007).
-
-41
-
-510.301
-
-Organisation et administration
-
 Titre 15
 
 Dispositions finales
@@ -2694,11 +2679,11 @@ La présente ordonnance entre en vigueur le 1er janvier 1996.
 1992 2200 ch. I et II, 1993 815, 1994 2434 ch. I et II]
 125 Abrogé par le ch. I de l’O du 7 déc. 1998 (RO 1999 878).
 
-42
+41
 
 510.301
 
-Administration de l’armée – O
+Organisation et administration
 
 Annexe 1126
 (art. 96)
@@ -2725,6 +2710,8 @@ Cantonnements
 1.2.5.
 
 126
+
+42
 
 Cantonnements
 Indemnités forfaitaires
@@ -2809,11 +2796,9 @@ Anciennement annexe. Mise à selon le ch. II des O du 30 sept. 1996 (RO 1996 275
 du 20 nov. 2002 (RO 2002 4201) et du 15 oct. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4871).
 
-43
-
 510.301
 
-Organisation et administration
+Administration de l’armée. O
 
 Par personne
 et par jour
@@ -2859,8 +2844,8 @@ par jour
 (fourneau, batterie de cuisine et autres
 ustensiles, combustible et éclairage
 40.––
-40.––
 compris)
+40.––
 20.––
 20.––
 1.4.2. Utilisation pour réchauffer des mets
@@ -2894,11 +2879,11 @@ a.
 b.
 10 centimes pour les déchets de cuisine.
 
-44
+43
 
 510.301
 
-Administration de l’armée – O
+Organisation et administration
 
 Par
 personne
@@ -2946,6 +2931,8 @@ Par
 3.2.
 
 3.3.
+
+44
 
 Bureaux, locaux de poste,
 de travail, salles de théorie,
@@ -3014,11 +3001,9 @@ jour
 1.50
 1.50
 
-45
-
 510.301
 
-Organisation et administration
+Administration de l’armée. O
 
 Par
 
@@ -3105,8 +3090,6 @@ ce nombre/jour
 6.
 6.1.
 
-46
-
 Ecuries
 Indemnité forfaitaire
 Cette indemnité comprend toutes
@@ -3124,18 +3107,20 @@ fraction de
 ce nombre/jour
 1.––
 
+5.––
+
+1.––
+
 cheval ou
 mulet et par
 jour
 3.––
 
-5.––
-
-1.––
+45
 
 510.301
 
-Administration de l’armée – O
+Organisation et administration
 
 Par
 
@@ -3198,6 +3183,8 @@ utilisation de l’eau compris)
 nuits
 – dès la 11e nuit
 
+46
+
 12 francs
 
 Selon les tarifs locaux
@@ -3242,18 +3229,21 @@ Fr.
 
 3.75
 
-47
+Administration de l’armée. O
 
 510.301
-
-Organisation et administration
-
 Annexes 2 et 3127
 
 127
 
+Introduites par le ch. II al. 1 de l’O du 5 déc. 2003 (RO 2003 5097). Abrogées par le ch. 2
+de l’annexe 36 à l’O du 16 déc. 2009 sur les systèmes d’information de l’armée,
+avec effet au 1er janv. 2010 (RO 2006 6667).
+
+47
+
+510.301
+
 48
 
-Introduites par le ch. II al. 1 de l’O du 5 déc. 2003 (RO 2003 5097). Abrogées par le ch. 2
-de l'annexe 36 à l'O du 16 déc. 2009 sur les systèmes d'information de l'armée,
-avec effet au 1er janv. 2010 (RS 510.911).
+Organisation et administration
