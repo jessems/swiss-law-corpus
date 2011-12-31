@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.41"
 title: "Grossratsbeschluss betreffend die Umschreibung der christkatholischen Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118287/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21483"
 format: "pdf"
 ---
@@ -23,14 +23,14 @@ arrête:
 Art. 1
 L'Eglise nationale catholique chrétienne comprend, dans le canton de Berne, les paroisses de Berne,
 Bienne, St-Imier et Thoune qui couvrent les territoires suivants:
-Paroisse de Berne [Teneur du 5. 8. 2008]
-Les districts de Berne, Aarwangen, Berthoud, Fraubrunnen, Laupen, Schwarzenbourg, Signau,
-Trachselwald, Wangen, ainsi que les communes de Allmendingen bei Bern, Arni, Biglen, Bowil,
+Paroisse de Berne [Teneur du 14. 12. 2011]
+Les districts de Berne, Aarwangen, Berthoud, Fraubrunnen, Laupen, Schwarzenburg, Signau,
+Trachselwald, Wangen ainsi que les communes de Allmendingen b. Bern, Arni, Biglen, Bowil,
 Freimettigen, Grosshöchstetten, Häutligen, Konolfingen, Landiswil, Mirchel, Münsingen, Niederhünigen,
 Oberhünigen, Oberthal, Rubigen, Schlosswil, Tägertschi, Trimstein, Walkringen, Worb, Zäziwil du district
-de Konolfingen et Belp, Belpberg, Gelterfingen, Gerzensee, Kaufdorf, Kehrsatz, Kirchenthurnen,
-Lohnstorf, Mühledorf, Mühlethurnen, Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen, Toffen et Wald
-(BE) du district de Seftigen.
+de Konolfingen et Belp, Gelterfingen, Gerzensee, Kaufdorf, Kehrsatz, Kirchenthurnen, Lohnstorf,
+Mühledorf, Mühlethurnen, Niedermuhlern, Riggisberg, Rüeggisberg, Rümligen, Toffen et Wald (BE) du
+district de Seftigen.
 Paroisse de Bienne
 Les districts de Bienne, Aarberg, Büren, Cerlier, La Neuveville et Nidau.
 Paroisse de St-Imier
@@ -71,3 +71,6 @@ Riggisberg en une commune municipale du nom de Riggisberg; en vigueur dès le 1.
 5.8.2008 AGC
 ROB 08–104 (ch. 5); AGC concernant la fusion des communes municipales de Aeschlen et de
 Oberdiessbach en une commune municipale du nom de Oberdiessbach; en vigueur dès le 1. 1. 2010
+14.12.2011 L
+ROB 12–7 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
+vigueur dès le 1. 1. 2012
