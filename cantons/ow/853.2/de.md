@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "853.2"
 title: "Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/65562/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/65566/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12697"
 format: "pdf"
 ---
@@ -13,91 +13,143 @@ format: "pdf"
 Gesetz
 über Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung
-vom 25. Oktober 20071
-
+vom 25. Oktober 2007 (Stand 1. Januar 2012)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung der Artikel 2, 14, 16, 21 und 28 des Bundesgesetzes über
-Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung (ELG) vom 6. Oktober 20062,
-gestützt auf Artikel 25 und 60 der Kantonsverfassung vom 19. Mai 19683,
+Ergänzungsleistungen
+zur
+Alters-,
+Hinterlassenenund
+Invalidenversicherung (ELG) vom 6. Oktober 20061),
+gestützt auf Artikel 25 und 60 der Kantonsverfassung vom 19. Mai 1968 2),
 beschliesst:
-
-I. Allgemeine Bestimmungen
+1. Allgemeine Bestimmungen
 Art. 1
 
 Grundsatz
 
+1
+
 Der Kanton richtet Ergänzungsleistungen im Sinne von Art. 2 Abs. 1 und
-Art. 3 ELG4 aus.
+Art. 3 ELG3) aus.
 Art. 2
+1
 
 Anspruchsberechnung bei in Heimen oder Spitälern
 lebenden Personen
-
-1
 
 Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital
 leben, entsprechen die höchstens zulässigen jährlichen Kosten für
 Tagestaxen nach Abzug der Kantons- und Gemeindebeiträge folgendem
 Prozentsatz des Betrags für den allgemeinen Lebensbedarf für
 Alleinstehende gemäss Art. 10 Abs. 1 Bst. a Ziff. 1 ELG:
-a. bei einem Aufenthalt in einem vom Kanton anerkannten Pflegeheim,
-Spital oder Behindertenwohnheim 500 Prozent,
-b. in den übrigen Fällen 160 Prozent.
+a.
+bei einem Aufenthalt in einem vom Kanton anerkannten Pflegeheim,
+Spital oder Behindertenwohnheim 500 Prozent;
+b.
+in den übrigen Fällen 160 Prozent.
+
+1
+2
+3
+
+SR 831.30
+GDB 101.0
+SR 831.30
+
+OGS 2007, 66
+
+853.2
 2
 
 Der Betrag für persönliche Auslagen für in Heimen wohnende Personen
 beträgt:
-a. 17 Prozent des Betrags für den allgemeinen Lebensbedarf für
-Alleinstehende (Art. 10 Abs. 1 Bst. a Ziff. 1 ELG) bei einem Aufenthalt in
-einem Spital oder Pflegeheim,
-b. 27 Prozent des Betrags für den allgemeinen Lebensbedarf für
-Alleinstehende (Art. 10 Abs. 1 Bst. a Ziff. 1 ELG) bei einem Aufenthalt in
-einem andern Heim.
+a.
+17 Prozent des Betrags für den allgemeinen Lebensbedarf für
+Alleinstehende (Art. 10 Abs. 1 Bst. a Ziff. 1 ELG) bei einem
+Aufenthalt in einem Spital oder Pflegeheim;
+b.
+27 Prozent des Betrags für den allgemeinen Lebensbedarf für
+Alleinstehende (Art. 10 Abs. 1 Bst. a Ziff. 1 ELG) bei einem
+Aufenthalt in einem andern Heim.
 Art. 3
 
 Anrechenbare Einnahmen
 
+1
+
 Bei Personen, die dauernd oder längere Zeit in einem Heim oder Spital
-leben, wird ein Fünftel des Reinvermögens, welches die Freibeträge gemäss
-Art. 11 Abs. 1 Bst. c ELG übersteigt, als Einnahme angerechnet.
+leben, wird ein Fünftel des Reinvermögens, welches die Freibeträge
+gemäss Art. 11 Abs. 1 Bst. c ELG übersteigt, als Einnahme angerechnet.
 Art. 4
 
 Bewertung von Liegenschaften
 
 1
 
-Grundstücke, die von anspruchsberechtigten Personen oder von Personen
-bewohnt werden, die in die Berechnung der Ergänzungsleistungen
-einbezogen werden, werden nach dem Steuerwert angerechnet.
+Grundstücke, die von anspruchsberechtigten Personen oder von
+Personen
+bewohnt
+werden,
+die
+in
+die
+Berechnung
+der
+Ergänzungsleistungen einbezogen werden, werden nach dem Steuerwert
+angerechnet.
 2
 
 Grundstücke, die nicht von anspruchsberechtigten Personen oder von
-Personen bewohnt werden, die in die Berechnung der Ergänzungsleistungen einbezogen sind, werden nach dem Repartitionswert
-
-Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung
-
-853.2
-
-angerechnet, der für die interkantonale Steuerausscheidung massgebend
-ist.
+Personen
+bewohnt
+werden,
+die
+in
+die
+Berechnung
+der
+Ergänzungsleistungen
+einbezogen
+sind,
+werden
+nach
+dem
+Repartitionswert
+angerechnet,
+der
+für
+die
+interkantonale
+Steuerausscheidung massgebend ist.
 Art. 5
 
 Vergütung von Krankheits- und Behinderungskosten
 
 1
 
-Für die zusätzlich zur jährlichen Ergänzungsleistung vergüteten Krankheitsund Behinderungskosten gelten die Mindestsätze von Art. 14 Abs. 3 bis 6
-ELG.
+Für die zusätzlich zur jährlichen Ergänzungsleistung vergüteten
+Krankheits- und Behinderungskosten gelten die Mindestsätze von Art. 14
+Abs. 3 bis 6 ELG.
 2
+
 Diese Kosten werden vergütet, wenn sie wirtschaftlich und zweckmässig
 sind und nicht von Versicherungen oder Dritten übernommen werden.
 3
-Der Regierungsrat kann in Ausführungsbestimmungen auf der Grundlage
-der Verordnung über die Vergütung von Krankheits- und Behinderungskosten bei den Ergänzungsleistungen (ELKV)5 die ausgewiesenen
-Krankheits-, Behinderungs- und Hilfsmittelkosten für Leistungen
-umschreiben.
 
-II. Vollzug
+Der Regierungsrat kann in Ausführungsbestimmungen auf der
+Grundlage der Verordnung über die Vergütung von Krankheits- und
+Behinderungskosten bei den Ergänzungsleistungen (ELKV) 4) die
+ausgewiesenen Krankheits-, Behinderungs- und Hilfsmittelkosten für
+Leistungen umschreiben.
+4
+
+2
+
+SR 831.301.1
+
+853.2
+2. Vollzug
 Art. 6
 
 Aufsicht und Durchführung
@@ -105,26 +157,23 @@ Aufsicht und Durchführung
 1
 
 Der Vollzug dieses Gesetzes wird unter der Aufsicht des
-Volkswirtschaftsdepartements der Ausgleichskasse Obwalden übertragen.
+Volkswirtschaftsdepartements
+der
+Ausgleichskasse
+Obwalden
+übertragen.
 2
 
-Die Einwohnergemeinden unterstützen den Kanton beim Vollzug des ELG.
-
+Die Einwohnergemeinden unterstützen den Kanton beim Vollzug des
+ELG.
 Art. 7
 
 Auszahlung
 
 1
 
-Die Auszahlung der Ergänzungsleistungen
+Die Auszahlung der Ergänzungsleistungen erfolgt soweit möglich
 gemeinsam mit der Rente der AHV oder der IV.
-
-erfolgt
-
-soweit
-
-möglich
-
 2
 
 Die Rückvergütung der Krankheits- und Behinderungskosten erfolgt mit
@@ -133,78 +182,147 @@ Art. 8
 
 Verwaltungskosten
 
-Der Kanton trägt die aus der Durchführung des ELG entstehenden
-Verwaltungskosten nach Abzug der Beiträge des Bundes nach Art. 24 ELG.
+1
 
-III. Schlussbestimmungen
+Der Kanton trägt die aus der Durchführung des ELG entstehenden
+Verwaltungskosten nach Abzug der Beiträge des Bundes nach Art. 24
+ELG.
+3. Schlussbestimmungen
 Art. 9
 
 Subsidiäres Recht
 
+1
+
 Soweit dieses Gesetz nichts Abweichendes bestimmt, finden die
 Vorschriften der Bundesgesetzgebung über Ergänzungsleistungen zur
-der
-Alters-,
-Hinterlassenenund
-Invalidenversicherung
-(ELG)6,
+Alters-, Hinterlassenen- und Invalidenversicherung (ELG) 5), der
 Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung
-(AHVG)7 sowie der kantonalen Gesetzgebung zum Bundesgesetz über den
-Allgemeinen Teil des Sozialversicherungsrechts (ATSG) sinngemäss
-Anwendung.
+(AHVG)6) sowie der Bundesgesetzgebung über den Allgemeinen Teil des
+Sozialversicherungsrechts (ATSG)7) sinngemäss Anwendung. *
+
+5
+6
+7
+
+SR 831.30
+SR 831.10
+SR 830.1
+3
+
+853.2
 Art. 10
 
 Übergangsbestimmungen
 
+1
+
 Solange der Regierungsrat keine Ausführungsbestimmungen nach Art. 5
 Abs. 3 dieses Gesetzes erlassen hat, werden die Krankheits- und
 Behinderungskosten nach den Bestimmungen der Verordnung über die
-Vergütung von Krankheits- und Behinderungskosten
-bei den
-Ergänzungsleistungen (ELKV)8 ausgerichtet.
-
-Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung
+Vergütung von Krankheits- und Behinderungskosten bei den
+Ergänzungsleistungen (ELKV)8) ausgerichtet.
 Art. 11
-
-853.2
 
 Aufhebung bisherigen Rechts
 
+1
+
 Es werden aufgehoben:
-a. das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
-Invalidenversicherung vom 15. Mai 19669,
-b. die Vollziehungsverordnung über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung vom 29. Januar 199810.
+a.
+das Gesetz über Ergänzungsleistungen zur Alters-, Hinterlassenenund Invalidenversicherung vom 15. Mai 19669);
+b.
+die Vollziehungsverordnung über Ergänzungsleistungen zur Alters-,
+Hinterlassenen- und Invalidenversicherung vom 29. Januar 1998 10).
 Art. 12
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt nach der Genehmigung durch den Bund11,
-wann das Gesetz in Kraft tritt.12 Es unterliegt dem fakultativen Referendum.
-
 1
-2
-3
-4
-5
-6
-7
+
+Der Regierungsrat bestimmt nach der Genehmigung durch den Bund 11),
+wann das Gesetz in Kraft tritt. 12) Es unterliegt dem fakultativen
+Referendum.
+
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2007, 66 und 76
+geändert durch
+- Nachtrag vom 3. November 2011, genehmigt vom Eidgenössischen
+Departement des Innern EDI am 12. Dezember 2011, in Kraft seit 1.
+Januar 2012 (OGS 2011, 60 und 74)
+
 8
 9
 10
 11
+
 12
 
-ABl 2007, 1762
-SR 831.30
-GDB 101
-SR 831.30
+4
+
 SR 831.301.1
-SR 831.30
-SR 831.10
-SR 831.301.1
-LB XI, 365
-LB XXV, 31
+OGS 1966, 105
+OGS 1999, 6
 Art. 29 Abs. 1 ELG (SR 831.30); vom Eidgenössischen Departement des Innern
 genehmigt am 19. Dezember 2007
-Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt (ABl 2007, 1974)
+Vom Regierungsrat auf 1. Januar 2008 in Kraft gesetzt (OGS 2007, 76)
+
+853.2
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+25.10.2007
+03.11.2011
+
+01.01.2008
+01.01.2012
+
+Erlass
+Art. 9 Abs. 1
+
+Erstfassung
+geändert
+
+OGS 2007, 66
+OGS 2011, 60
+
+5
+
+853.2
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+Art. 9 Abs. 1
+
+25.10.2007
+03.11.2011
+
+01.01.2008
+01.01.2012
+
+Erstfassung
+geändert
+
+OGS 2007, 66
+OGS 2011, 60
+
+6
