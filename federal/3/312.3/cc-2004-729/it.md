@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Ordinanza del 10 novembre 2004 concernente la comunicazione di decisioni penali cantonali"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ penali cantonali1
 
 312.3
 
-del 10 novembre 2004 (Stato 1° gennaio 2011)
+del 10 novembre 2004 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 445 del Codice di diritto processuale penale svizzero2 (CPP),3
@@ -312,14 +312,14 @@ capoverso 3 (RS 531);
 12. Legge federale del 23 settembre 1953 sulla navigazione marittima sotto bandiera svizzera, articolo 15 capoverso 3 (RS 747.30);
 13. Legge federale del 3 ottobre 1951 sugli stupefacenti, articolo 28 capoverso 2
 (RS 812.121);
-14. Legge federale del 20 dicembre 1946 sull’assicurazione per la vecchiaia e per
-i superstiti, articolo 90 capoverso 2 LAVS (RS 831.10);
-15. Legge federale del 19 giugno 1959 sull’assicurazione per l’invalidità, articolo
-70 (RS 831.20), in combinazione con l’articolo 90 capoverso 2 LAVS;
-
+14. a 18. ...
+19. Legge del 29 aprile 1998 sull’agricoltura, articolo 166 capoverso 4
+(RS 910.1);
+20. Legge del 20 giugno 1986 sulla caccia, articolo 22 capoverso 1 (RS 922.0);
 16
 
-Aggiornato dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989).
+Aggiornato dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RU 2007 3989) e dal
+n. 4 dell’all. all’O del 19 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4759).
 
 5
 
@@ -327,29 +327,19 @@ Aggiornato dal n. II 4 dell’all. all’O del 22 ago. 2007 sui revisori (RU 200
 
 Procedura penale federale
 
-16. Legge federale del 19 marzo 1965 sulle prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità, articolo 16 capoverso 3
-[RU 1965 535]17, in combinazione con l’articolo 90 capoverso 2 LAVS;
-17. Legge del 25 settembre 1952 sulle indennità di perdita di guadagno, articolo 25 (RS 834.1), in combinazione con l’articolo 90 capoverso 2 LAVS;
-18. Legge federale del 20 giugno 1952 sugli assegni familiari nell’agricoltura,
-articolo 23 (RS 836.1), in combinazione con l’articolo 90 capoverso 2 LAVS;
-19. Legge del 29 aprile 1998 sull’agricoltura, articolo 166 capoverso 4
-(RS 910.1);
-20. Legge del 20 giugno 1986 sulla caccia, articolo 22 capoverso 1 (RS 922.0);
 21. Legge federale dell’8 giugno 1923 concernente le lotterie e le scommesse
 professionalmente organizzate, articolo 52 capoverso 1 (RS 935.51);
 21bis. Legge del 16 dicembre 2005 sui revisori, articolo 24 (RS 221.302);
 22. Legge federale del 26 settembre 1958 concernente la garanzia dei rischi delle
-esportazioni, articolo 16 capoverso 5 [RU 1959 385]18;
-23. Legge del 10 ottobre 1997 sul riciclaggio di denaro, articolo 29 capoverso 219
+esportazioni, articolo 16 capoverso 5 [RU 1959 385]17;
+23. Legge del 10 ottobre 1997 sul riciclaggio di denaro, articolo 29 capoverso 218
 (RS 955.0).
 
 17
 18
-19
 
 6
 
-Vedi ora la LF del 6 ott. 2006 (RS 831.30).
 Vedi ora la LF del 16 dic. 2005 sull’assicurazione contro i rischi delle esportazioni
 (RS 946.10).
 Vedi ora l’art. 29a cpv. 1 e 2.

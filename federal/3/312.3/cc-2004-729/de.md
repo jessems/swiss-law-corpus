@@ -4,8 +4,8 @@ sr: "312.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/729"
 title: "Verordnung vom 10. November 2004 über die Mitteilung kantonaler Strafentscheide"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/729/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-729-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 312.3
 
-vom 10. November 2004 (Stand am 1. Januar 2011)
+vom 10. November 2004 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 445 der Strafprozessordnung2 (StPO),3
@@ -63,8 +63,7 @@ das Bundesamt für Verkehr und an die Unfalluntersuchungsstelle nach Artikel 15 
 AS 2004 4865
 1
 Kurztitel aufgehoben durch Ziff. II 1 der V vom 3. Dez. 2010 über die Anpassung des
-Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, mit
-Wirkung seit 1. Jan. 2011 (AS 2010 5999).
+Verordnungsrechts im Hinblick auf das Inkrafttreten der Strafprozessordnung, mit Wirkung seit 1. Jan. 2011 (AS 2010 5999).
 2
 SR 312.0
 3
@@ -89,9 +88,8 @@ oder amtlichen Wertzeichen ohne Fälschungsabsicht, Einführen, Erwerben,
 Lagern falschen Geldes, Fälschungsgeräte; unrechtmässiger Gebrauch von
 Geräten): Einsendung an das Bundesamt für Polizei;
 
-9.6 Artikel 259, 260, 261, 261bis und 285 (öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit, Landfriedensbruch, Störung der Glaubensund Kultusfreiheit, Rassendiskriminierung, Gewalt und Drohung gegen
-Behörden und Beamte): Einsendung an das Bundesamt für Polizei und an
-den Nachrichtendienst des Bundes;
+9.6 Artikel 259, 260, 261, 261bis und 285 (öffentliche Aufforderung zu Verbrechen oder zur Gewalttätigkeit, Landfriedensbruch, Störung der Glaubensund Kultusfreiheit, Rassendiskriminierung, Gewalt und Drohung gegen Behörden und Beamte): Einsendung an das Bundesamt für Polizei und an den
+Nachrichtendienst des Bundes;
 10. Artikel 322ter–322septies (Bestechen, sich bestechen lassen, Vorteilsgewährung, Vorteilsannahme, Bestechung fremder Amtsträger): Einsendung an das
 Bundesamt für Polizei.
 Art. 2
@@ -157,8 +155,7 @@ Mitteilungsverordnung
 
 7.
 
-Bundesgesetz vom 5. Juni 1931 zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen (SR 232.21): Einsendung an das Eidgenössische
-Institut für Geistiges Eigentum;
+Bundesgesetz vom 5. Juni 1931 zum Schutz öffentlicher Wappen und anderer öffentlicher Zeichen (SR 232.21): Einsendung an das Eidgenössische Institut für Geistiges Eigentum;
 
 8.
 
@@ -226,8 +223,7 @@ Art. 4
 
 Mitteilung der Entscheide
 
-Die Strafentscheide sind nach ihrem Erlass ohne Verzug in vollständiger Ausfertigung und unentgeltlich jener Stelle der Bundesverwaltung mitzuteilen, deren
-Geschäftskreis sie betreffen.
+Die Strafentscheide sind nach ihrem Erlass ohne Verzug in vollständiger Ausfertigung und unentgeltlich jener Stelle der Bundesverwaltung mitzuteilen, deren Geschäftskreis sie betreffen.
 Art. 5
 
 Inkrafttreten
@@ -297,8 +293,7 @@ Bundesgesetz vom 22. März 1974 über das Verwaltungsstrafrecht, Artikel 79 Absa
 
 9.
 
-Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002, Artikel 70
-Absatz 2 (SR 520.1);
+Bevölkerungs- und Zivilschutzgesetz vom 4. Oktober 2002, Artikel 70 Absatz 2 (SR 520.1);
 
 10. Landesversorgungsgesetz vom 8. Oktober 1982, Artikel 50 Absatz 3
 (SR 531);
@@ -308,13 +303,14 @@ Absatz 2 (SR 520.1);
 (SR 747.30);
 13. Betäubungsmittelgesetz vom 3. Oktober 1951, Artikel 28 Absatz 2
 (SR 812.121);
-14. Bundesgesetz vom 20. Dezember 1946 über die Alters- und Hinterlassenenversicherung, Artikel 90 Absatz 2 AHVG (SR 831.10);
-15. Bundesgesetz vom 19. Juni 1959 über die Invalidenversicherung, Artikel 70
-in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 831.20);
+14.–18. …
+19. Landwirtschaftsgesetz vom 29. April 1998, Artikel 166 Absatz 4 (SR 910.1);
+20. Jagdgesetz vom 20. Juni 1986, Artikel 22 Absatz 1 (SR 922.0);
 17
 
 Bereinigt gemäss Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug. 2007
-(AS 2007 3989).
+(AS 2007 3989) und Anhang Ziff. 4 der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
 
 5
 
@@ -322,25 +318,16 @@ Bereinigt gemäss Anhang Ziff. II 4 der Revisionsaufsichtsverordnung vom 22. Aug
 
 Bundesstrafprozess
 
-16. Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen zur Alters-,
-Hinterlassenen- und Invalidenversicherung, Artikel 16 Absatz 3 in Verbindung mit Artikel 90 Absatz 2 AHVG [AS 1965 537]18;
-17. Erwerbsersatzgesetz vom 25. September 1952, Artikel 25 in Verbindung mit
-Artikel 90 Absatz 2 AHVG (SR 834.1);
-18. Bundesgesetz vom 20. Juni 1952 über die Familienzulagen in der Landwirtschaft, Artikel 23 in Verbindung mit Artikel 90 Absatz 2 AHVG (SR 836.1);
-19. Landwirtschaftsgesetz vom 29. April 1998, Artikel 166 Absatz 4 (SR 910.1);
-20. Jagdgesetz vom 20. Juni 1986, Artikel 22 Absatz 1 (SR 922.0);
 21. Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen Wetten, Artikel 52 Absatz 1 (SR 935.51);
 21bis. Revisionsaufsichtsgesetz vom 16. Dezember 2005, Artikel 24 (SR 221.302);
-22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 [AS 1959 391]19;
-23. Geldwäschereigesetz vom 10. Oktober 1997, Artikel 29 Absatz 220
+22. Bundesgesetz vom 26. September 1958 über die Exportrisikogarantie, Artikel 16 Absatz 5 [AS 1959 391]18;
+23. Geldwäschereigesetz vom 10. Oktober 1997, Artikel 29 Absatz 219
 (SR 955.0).
 
 18
 19
-20
 
 6
 
-Heute: Art. 31 Abs. 3 des BG vom 6. Okt. 2006 (SR 831.30).
 Heute: Art. 36 Abs. 4 des BG vom 16. Dez. 2005 über die Schweizerische Exportrisikoversicherung (SR 946.10).
 Heute: Art. 29a Abs. 1 und 2.
