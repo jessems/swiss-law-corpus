@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Verordnung vom 14. Februar 2007 über genetische Untersuchungen beim Menschen (GUMV)"
 short: "GUMV"
 lang: "de"
-version: "2010-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20100915/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20100915-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 810.122.1
 
 (GUMV)
-vom 14. Februar 2007 (Stand am 15. September 2010)
+vom 14. Februar 2007 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 Absätze 2 und 3 Buchstabe b, 12 Absatz 4 und 35 Absatz 1
@@ -763,16 +763,14 @@ Art. 34
 Finanzierung
 
 1 Die Tätigkeiten der Expertenkommission werden vom EDI finanziert.
-2 Die
+2 Die Mitglieder der Expertenkommission werden nach der Regierungs- und Ver-
 
-Mitglieder der Expertenkommission werden nach der Verordnung vom
-12. Dezember 199629 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen entschädigt.
-Art. 35
+waltungsorganisationsverordnung vom 25. November 199829 entschädigt.30
+Art. 3531
 
 Anwendbares Recht
 
-Im Übrigen gelten die Bestimmungen der Kommissionenverordnung vom 3. Juni
-199630.
+Im Übrigen gelten die Bestimmungen der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 199832.
 
 7. Kapitel: Schlussbestimmungen
 Art. 36
@@ -787,15 +785,18 @@ Art. 37
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…31
+…33
 
 29
 30
 31
+32
+33
 
-[AS 1997 167. AS 2009 6137 Ziff. II 2]. Siehe heute: die die Art. 8l-8t der Regierungsund Verwaltungsorganisationsverordnung vom vom 25. Nov. 1998 (SR 172.010.1).
-[AS 1996 1651, 2000 1157, 2008 5949 Ziff. II. AS 2009 6137 Ziff. II 1]. Siehe heute: die
-Art. 8a ff. RVOV (SR 172.010.1).
+SR 172.010.1
+Fassung gemäss Ziff. I 2.6 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+Fassung gemäss Ziff. I 2.6 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+SR 172.010.1
 Die Änderungen können unter AS 2007 651 konsultiert werden.
 
 11
@@ -811,7 +812,7 @@ Das BAG kann Laboratorien, die vor Inkrafttreten dieser Verordnung genetische
 Untersuchungen durchgeführt haben und die Anforderungen nach Artikel 6 Absätze
 1–3 und Artikel 7 nicht erfüllen, für höchstens drei Jahre eine Bewilligung erteilen,
 sofern sie den weiteren Bewilligungsvoraussetzungen genügen.
-Art. 38a32
+Art. 38a34
 
 Übergangsbestimmungen zur Änderung vom 18. August 2010
 
@@ -838,7 +839,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2007 in Kraft.
 
-32
+34
 
 12
 
@@ -848,15 +849,15 @@ Eingefügt durch Ziff. I der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 Genetische Untersuchungen beim Menschen. V
 
 810.122.1
-Anhang 133
+Anhang 135
 (Art. 15 Abs. 1)
 
 Qualitätsmanagementsystem
 Europäische Norm ISO/IEC 17025:2005 (Allgemeine Anforderungen an die Kompetenz von Prüf- und Kalibrierlaboratorien) oder ISO 15189:2007 (Medizinische
-Laboratorien – besondere Anforderungen an die Qualität und Kompetenz).34
+Laboratorien – besondere Anforderungen an die Qualität und Kompetenz).36
 
-33
-34
+35
+36
 
 Fassung gemäss Ziff. II der V vom 18. Aug. 2010, in Kraft seit 15. Sept. 2010
 (AS 2010 3829).
@@ -870,15 +871,15 @@ Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 Medizin und Menschenwürde
 
-Anhang 235
+Anhang 237
 (Art. 15 Abs. 2)
 
 Externe Qualitätskontrolle
 Konzept QUALAB für Qualitätssicherung im medizinischen Labor (Version 1.1,
-1999)36 oder eine gleichwertige externe Qualitätskontrolle.
+1999)38 oder eine gleichwertige externe Qualitätskontrolle.
 
-35
-36
+37
+38
 
 14
 
