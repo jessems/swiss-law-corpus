@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.3.11"
 title: "Ausführungsbeschluss zur Verordnung des Bundesrates über die Verhütung von Unfällen und Berufskrankheiten (BVUV)"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18811/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4384"
 format: "pdf"
 ---
@@ -63,11 +63,8 @@ travail ; les informations sont fournies gratuitement.
 organisations représentatives des employeurs et des travailleurs sur les
 aspects essentiels de son activité.
 Art. 3
-
 Autorité cantonale d’entraide administrative (art. 68 OPA)
-
 1 Le Service est l’autorité cantonale compétente au sens des articles 86
-
 LAA et 68 OPA, à laquelle les organes d’exécution de la Confédération et
 des cantons doivent adresser leurs demandes d’entraide administrative
 lorsqu’ils recourent à la force publique en vue de l’exécution de leurs
@@ -78,11 +75,8 @@ cantonal ou fédéral à la police cantonale.
 de la Confédération et des cantons ; elle répond uniquement de l’exécution
 correcte des ordres qu’elle reçoit.
 Art. 4
-
 Organisme de coordination
-
 1 En vue d’assurer la collaboration entre les autorités et les organisations
-
 représentatives des employeurs et des travailleurs, il est institué une
 Commission cantonale pour la promotion de la sécurité et de l’hygiène dans
 les entreprises (CPSHE).
@@ -114,9 +108,9 @@ et de l’emploi. Le Service en assure le secrétariat.
 4 Elle est convoquée au moins une fois par année par son président. Deux
 membres de la Commission peuvent demander une réunion extraordinaire.
 5 Les membres et les experts sont nommés par le Conseil d’Etat. Ils sont
-soumis à la loi du 22 septembre 1982 réglant la durée des fonctions
-publiques accessoires et à l’arrêté du 28 novembre 1983 sur les indemnités
-dues aux membres des commissions de l’Etat.
+soumis à la loi réglant la durée des fonctions publiques accessoires et à
+l’ordonnance concernant la rémunération des membres des commissions de
+l’Etat.
 Art. 5
 
 Avis en cas d’accidents
@@ -125,7 +119,6 @@ Avis en cas d’accidents
 
 dont elle a connaissance.
 2 L’avis n’est soumis à aucune forme.
-
 Art. 6
 
 Voies de droit (art. 105 LAA)
@@ -134,7 +127,6 @@ Voies de droit (art. 105 LAA)
 
 son adresse, par la voie de l’opposition.
 2 Demeurent réservés les articles 105 al. 2 et 110 LAA ainsi que l’article
-
 102 OPA.
 Art. 7
 Devoir de discrétion
@@ -150,12 +142,9 @@ compétente chargée de recevoir les avis d’accidents et de procéder aux
 enquêtes de la Caisse nationale suisse d’assurance en cas d’accidents,
 Lucerne, est abrogé.
 Art. 9
-
 Mise en vigueur
-
 1 Cet arrêté entre en vigueur le 1er janvier 1991.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-
 imprimé en livrets.
 
 3

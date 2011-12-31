@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "842.3.11"
 title: "Ausführungsbeschluss zur Verordnung des Bundesrates über die Verhütung von Unfällen und Berufskrankheiten (BVUV)"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/18811/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4384"
 format: "pdf"
 ---
@@ -60,11 +60,8 @@ einzuholen. Diese Auskünfte sind unentgeltlich.
 sowie die Arbeitgeber- und Arbeitnehmerorganisationen über die
 wichtigsten Aspekte ihres Tätigkeitsbereiches.
 Art. 3
-
 Kantonale Rechtshilfebehörde (Art. 68 VUV)
-
 1 Das Amt ist die gemäss den Artikeln 86 UVG und 68 VUV für den
-
 Verwaltungszwang zuständige Behörde. Die Rechtshilfegesuche der
 eidgenössischen und kantonalen Durchführungsorgane zur Vollstreckung
 rechtskräftiger Verfügungen sind an das Amt zu richten.
@@ -117,26 +114,17 @@ Sekretariat der Kommission.
 Zwei Mitglieder der Kommission können eine ausserordentliche
 Zusammenkunft verlangen.
 5 Die Mitglieder der Kommission und die Experten werden durch den
-Staatsrat ernannt. Das Gesetz vom 22. September 1982 betreffend die
-Dauer der öffentlichen Nebenämter und der Beschluss vom 28. November
-1983 betreffend die Entschädigungen der Mitglieder der Kommissionen der
-Staatsverwaltung sind auf sie anwendbar.
+Staatsrat ernannt. Das Gesetz betreffend die Dauer der öffentlichen
+Nebenämter und die Verordnung über die Entschädigung der Mitglieder der
+Kommissionen des Staates sind auf sie anwendbar.
 Art. 5
-
 Anzeige bei Unfällen
-
 1 Erfährt die Kantonspolizei, dass sich ein Arbeitsunfall ereignet hat, so hat
-
 sie unverzüglich das Amt davon zu unterrichten.
 2 Die Mitteilung ist an keine Form gebunden.
-
 Art. 6
-
 Rechtsmittel (Art. 105 UVG)
-
-1
-
-Gegen Verfügungen des Amtes kann innert 30 Tagen beim Amt
+1 Gegen Verfügungen des Amtes kann innert 30 Tagen beim Amt
 Einsprache erhoben werden.
 2 Die Artikel 105 Abs. 2 und 110 UVG sowie der Artikel 102 VUV bleiben
 vorbehalten.
@@ -160,12 +148,9 @@ Schweizerischen
 Unfallversicherungsanstalt in Luzern entgegenzunehmen und die
 Untersuche vorzunehmen hat, wird aufgehoben.
 Art. 9
-
 Inkrafttreten
-
 1 Dieser Beschluss tritt am 1. Januar 1991 in Kraft.
 2
-
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
 
