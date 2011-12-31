@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "722.2"
 title: "Einführungsgesetz zum Nationalstrassengesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/722.2-069.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/722.2-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22845"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -112,9 +112,9 @@ Zur Erteilung der Rechte für den Bau, die Erweiterung und den Betrieb der Neben
 
 ###### § 18 Bau und Verbesserung; Kostentragung
 
-<sup>1</sup> An die Kosten des Neu- oder Ausbaues der Zufahrtsstrassen zu den Nationalstrassen leisten die angeschlossenen Gemeinden nach Massgabe ihres Interesses und ihrer finanziellen Leistungsfähigkeit einen Beitrag von 10 bis 35% Prozent der gesamten Aufwendungen für die Strassenzüge. In besonderen Fällen kann der Mindestansatz unterschritten werden. Die Festsetzung der Beiträge ist Sache des Regierungsrates.
+<sup>1</sup> An die Kosten des Neu- oder Ausbaues der Zufahrtsstrassen zu den Nationalstrassen leisten die angeschlossenen Gemeinden nach Massgabe ihres Interesses einen Beitrag von höchstens 10% der gesamten Aufwendungen für die Strassenzüge. Der Regierungsrat setzt die Beiträge fest.[^14]
 
-<sup>2</sup> Für die Städte Zürich und Winterthur finden die Bestimmungen des Strassengesetzes[^14] über den Bau und den Unterhalt von Strassen mit überkommunaler Bedeutung Anwendung.[^15]
+<sup>2</sup> Für die Städte Zürich und Winterthur finden die Bestimmungen des Strassengesetzes[^15] über den Bau und den Unterhalt von Strassen mit überkommunaler Bedeutung Anwendung.[^16]
 
 # VI. Strafbestimmungen
 
@@ -122,9 +122,7 @@ Zur Erteilung der Rechte für den Bau, die Erweiterung und den Betrieb der Neben
 
 Wer vorsätzlich ohne Bewilligung der zuständigen Behörde in einer Projektierungszone oder innerhalb der Baulinien bewilligungspflichtige bauliche Massnahmen trifft,
 
-wer vorsätzlich durch unrichtige Angaben, Verschweigen erheblicher Tatsachen oder Vorlegen falscher Pläne die Bewilligung zur Ausführung derartiger baulicher Massnahmen erschleicht,
-
-wird mit Busse bis zu 5000 Franken bestraft.
+wer vorsätzlich durch unrichtige Angaben, Verschweigen erheblicher Tatsachen oder Vorlegen falscher Pläne die Bewilligung zur Ausführung derartiger baulicher Massnahmen erschleicht, wird mit Busse bis zu 5000 Franken bestraft.
 
 ###### § 20 Verantwortlichkeit für Geschäftsbetriebe
 
@@ -140,13 +138,13 @@ Die Verpflichtung, vorschriftswidrig ausgeführte Bauten oder Bauteile zu beseit
 
 ###### § 22 Vollzug
 
-<sup>1</sup> Der Regierungsrat erlässt auf dem Verordnungsweg die ergänzenden Vorschriften[^16] und trifft die Anordnungen für den Vollzug des Bundesgesetzes über die Nationalstrassen[^17] und des Einführungsgesetzes.
+<sup>1</sup> Der Regierungsrat erlässt auf dem Verordnungsweg die ergänzenden Vorschriften[^17] und trifft die Anordnungen für den Vollzug des Bundesgesetzes über die Nationalstrassen[^18] und des Einführungsgesetzes.
 
-<sup>2</sup> Die Verordnung[^16] ist vom Kantonsrat zu genehmigen.
+<sup>2</sup> Die Verordnung[^17] ist vom Kantonsrat zu genehmigen.
 
 ###### § 23 Inkrafttreten
 
-Das Gesetz tritt nach Annahme durch die Stimmberechtigten und nach der Genehmigung durch den Bundesrat[^18] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^19].
+Das Gesetz tritt nach Annahme durch die Stimmberechtigten und nach der Genehmigung durch den Bundesrat[^19] auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^20].
 
 [^1]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 568; ABl 2007, 851). In Kraft seit 1. Januar 2008.
 [^2]: OS 41, 523 und GS V, 443.
@@ -161,9 +159,10 @@ Das Gesetz tritt nach Annahme durch die Stimmberechtigten und nach der Genehmigu
 [^11]: Aufgehoben durch RRB vom 10. März 1996. In Kraft seit 1. Januar 1997 (OS 53, 414).
 [^12]: Aufgehoben durch G vom 1. Oktober 2007 (OS 62, 568; ABl 2007, 851). In Kraft seit 1. Januar 2008.
 [^13]: Aufgehoben durch das Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
-[^14]: LS 722.1.
-[^15]: Fassung gemäss Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
-[^16]: LS 722.21.
-[^17]: SR 725.11.
-[^18]: Vom Bundesrat genehmigt am 27. September 1963.
-[^19]: In Kraft seit 1. Januar 1964 (OS 41, 635).
+[^14]: Fassung gemäss Finanzausgleichsgesetz vom 12. Juli 2010 (OS 66, 747; ABl 2009, 172). In Kraft seit 1. Januar 2012.
+[^15]: LS 722.1.
+[^16]: Fassung gemäss Strassengesetz vom 27. September 1981 (OS 48, 273). In Kraft seit 1. Januar 1983 (OS 48, 618).
+[^17]: LS 722.21.
+[^18]: SR 725.11.
+[^19]: Vom Bundesrat genehmigt am 27. September 1963.
+[^20]: In Kraft seit 1. Januar 1964 (OS 41, 635).
