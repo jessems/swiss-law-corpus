@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/3782/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/3883/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern[^1]
 
-Vom 28.01.1986 (Stand 01.01.2011)
+Vom 28.01.1986 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -409,7 +409,7 @@ beschliesst:[^3]
 
 <sup>2</sup> Das Kantonale Steueramt bestimmt, bis zu welchem Zeitpunkt Fristerstreckungsgesuche stillschweigend bewilligt werden. Weiter gehende Fristerstreckungen werden dem Gesuchsteller gegen eine Gebühr von 30 Franken je Steuerpflichtigen bestätigt.
 
-<sup>3</sup> Steuerpflichtige, welche die ordnungsgemässe Steuererklärung nicht fristgerecht eingereicht haben, werden gemahnt. Je Mahnung wird eine Gebühr von 50 Franken erhoben.
+<sup>3</sup> Steuerpflichtige, welche die ordnungsgemässe Steuererklärung nicht fristgerecht eingereicht haben, werden gemahnt. Je Mahnung wird eine Gebühr von 60 Franken erhoben.\*
 
 <sup>4</sup> Das Kantonale Steueramt bezieht die Gebühren für Fristerstreckungen und Mahnungen.\*
 
@@ -720,6 +720,7 @@ GS 90, 355
 | 28.09.2010 | 01.01.2011 | § 63<sup>bis</sup> | eingefügt | - |
 | 28.09.2010 | 01.01.2011 | § 71 | Sachüberschrift geändert | - |
 | 28.09.2010 | 01.01.2011 | § 71 Abs. 1<sup>bis</sup> | eingefügt | - |
+| 22.08.2011 | 01.01.2012 | § 52 Abs. 3 | geändert | GS 2011, 39 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -810,6 +811,7 @@ GS 90, 355
 | § 51 Abs. 3 | 11.01.2005 | 01.01.2006 | geändert | - |
 | § 52 | 19.10.1998 | 01.01.1999 | totalrevidiert | - |
 | § 52 Abs. 1 | 11.01.2005 | 01.01.2006 | geändert | - |
+| § 52 Abs. 3 | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 39 |
 | § 52 Abs. 4 | 11.01.2005 | 01.01.2006 | geändert | - |
 | § 52 Abs. 5 | 11.01.2005 | 01.01.2006 | geändert | - |
 | § 53 | 11.01.2005 | 01.01.2006 | aufgehoben | - |
