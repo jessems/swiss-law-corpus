@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/72184/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/72186/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14283"
 format: "pdf"
 ---
@@ -104,9 +104,9 @@ Der Regierungsrat regelt die Verhältnisse zwischen den Gemeinden eines Schulkre
 
 Schaffhauser Rechtsbuch 1997
 
-410.100
-
 Schulgesetz
+
+410.100
 
 Art. 7
 1 Gemeinden können ihre Schulen in einer gemeinsamen Schule Gemeinsame
@@ -219,9 +219,9 @@ durch Verordnung des Regierungsrates geregelt.
 
 Schaffhauser Rechtsbuch 1997
 
-410.100
-
 Schulgesetz
+
+410.100
 
 Art. 14
 Die Schulträger versichern die Schüler der öffentlichen Schulen Schülergegen die Folgen von Unfällen auf dem Schulweg, während des versicherung
@@ -318,7 +318,8 @@ Die Kindergarten- bzw. Schulpflicht kann auch durch Besuch bewilligter privater 
 werden.
 Art. 19
 1 Die beiden Geschlechter haben Anspruch auf gleiche Bildungsmöglichkeiten.
-2 Die Schüler mit tatsächlichem Aufenthalt im Kanton haben Anspruch darauf, dass sie, im Rahmen der gesetzlichen Bestimmungen und Vorschriften, an den öffentlichen Schulen unterrichtet werden.
+2 Die Schüler mit tatsächlichem Aufenthalt im Kanton haben Anspruch darauf, dass sie, im Rahmen der gesetzlichen Bestimmungen und Vorschriften, an den öffentlichen Schulen unterrichtet
+werden.
 3
 Nach Erfüllen der Schulpflicht oder beim Besuch einer Mittelschule haben die im Kanton wohnhaften Schüler Anspruch auf Ausbil12)
 dungsbeiträge im Rahmen des Stipendiendekretes
@@ -326,9 +327,9 @@ dungsbeiträge im Rahmen des Stipendiendekretes
 wirtschaftlichen Verhältnisse und die persönliche Eignung die Gewährung solcher Beiträge rechtfertigen.
 Schaffhauser Rechtsbuch 1997
 
-410.100
-
 Schulgesetz
+
+410.100
 
 III. Die Schulen
 A.
@@ -435,15 +436,15 @@ Art. 26
 Jeder Schule steht ein Schulleiter vor.
 2 Der Schulleiter (Schulvorsteher, Rektor) vertreten die Schule gegenüber den Eltern und den Schulbehörden; sie sind dafür beSchaffhauser Rechtsbuch 1997
 
+Schulgesetz
+
 410.100
 
-Schulgesetz
 sorgt, dass der Unterricht den organisatorischen Bestimmungen
 entspricht, welche das Gesetz und dessen Ausführungsbestimmungen vorschreiben.
 50)
 3
 ...
-
 Art. 27
 Der Erziehungsrat kann nach Anhörung der Schulbehörde, Lehrer Schulversuche,
 und Eltern die Bewilligung erteilen, neue Möglichkeiten der Schul- Versuchsklassen
@@ -473,9 +474,10 @@ ein Bestand von mindestens 16 Kindern gesichert ist. Sie können
 bei geringerer Schülerzahl mit Bewilligung des Erziehungsdepar6)
 tementes die Führung eines Kindergartens beschliessen.
 Art. 31
-1 Die Gemeinden können die Einrichtung und die Führung eines Private
+Die Gemeinden können die Einrichtung und die Führung eines Private
 Kindergartens an Vereine oder an Private übertragen. Solche Kin- Kindergärten
 dergärten sind den gleichen Bedingungen und der gleichen Aufsicht unterstellt wie die Kindergärten der Gemeinden.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -538,9 +540,10 @@ Schüler.
 
 Schaffhauser Rechtsbuch 1997
 
+Schulgesetz
+
 410.100
 
-Schulgesetz
 2
 Sie fördert die Schüler darin, Sachverhalte und Probleme zu erkennen, sich mit ihnen auseinanderzusetzen und Entscheidungen
 zu treffen.
@@ -592,13 +595,13 @@ Schaffhauser Rechtsbuch 1997
 410.100
 
 Schulgesetz
-2
 Zur Gewährleistung der Vorbereitung auf die weiterführenden Mittelschulen und auf Bildungsgänge mit erhöhten Anforderungen
 wird besonderer Vorbereitungsunterricht erteilt.
 3
 Die Organisation des besonderen Vorbereitungsunterrichtes wird
 durch Verordnung des Erziehungsrates geregelt.
 4 Der Unterricht wird in der Regel von Lehrern mit besonderer Ausbildung in bestimmten Fächergruppen erteilt.
+2
 
 Realschule
 
@@ -644,9 +647,9 @@ Dauer und die Aufnahmebedingungen an der Kantonsschule. Einzelheiten regelt der 
 
 Schaffhauser Rechtsbuch 1997
 
-410.100
-
 Schulgesetz
+
+410.100
 
 Art. 47
 Die Höchstzahl der Schüler in einer Klasse darf nach Ablauf der Schülerzahl
@@ -755,9 +758,9 @@ b) der hauswirtschaftlichen Ausbildung, soweit sie nicht im Rahmen der neunjähr
 c) der freiwilligen hauswirtschaftlichen Weiterbildung.
 Schaffhauser Rechtsbuch 1997
 
-410.100
-
 Schulgesetz
+
+410.100
 
 Art. 54
 1 Der Kanton und die Gemeinden fördern die Erwachsenenbildung Erwachsenenbildung und
@@ -795,8 +798,9 @@ Diplomstudium zusammen.
 sowie der Stufenorientierung und schliesst mit einer Prüfung ab.
 4 Das Diplomstudium vermittelt die für die gewählte Ausbildung erforderlichen Kenntnisse und Fähigkeiten.
 5
-Der Kantonsrat regelt durch Dekret die Organisation und die Dau51)
-er der Pädagogischen Hochschule.
+Der Kantonsrat regelt durch Dekret die Organisation und die
+51)
+Dauer der Pädagogischen Hochschule.
 38)
 
 Art. 54c
@@ -878,9 +882,9 @@ Die Erziehungs- und die Schulbehörden fördern die Fortbildung
 und die Weiterbildung der Lehrer.
 Schaffhauser Rechtsbuch 1997
 
-410.100
-
 Schulgesetz
+
+410.100
 
 Art. 65
 1 Fortbildung ist dazu bestimmt:
@@ -896,8 +900,8 @@ die erweiterte, besondere oder zusätzliche Kenntnisse und Fähigkeiten vorausse
 Art. 67
 6)
 Das Erziehungsdepartement
-kann im Einverständnis mit dem UrlaubsSchulträger Lehrer von ihrer Unterrichtsverpflichtung entlasten o- gewährung
-der beurlauben.
+kann im Einverständnis mit dem UrlaubsSchulträger Lehrer von ihrer Unterrichtsverpflichtung entlasten gewährung
+oder beurlauben.
 Art. 68
 
 46)
@@ -975,7 +979,7 @@ durch die Gemeinde gewählt.
 Sie besteht aus mindestens fünf Mitgliedern. Ein Mitglied des Gemeinderates ist als Schulreferent von Amtes wegen Mitglied der
 Schulbehörde.
 Art. 73
-In Schulkreisen haben die Gemeinden, die nicht Schulort sind,
+1 In Schulkreisen haben die Gemeinden, die nicht Schulort sind,
 zusammen Anspruch auf mindestens einen Vertreter in der Schulbehörde der Schulträgergemeinde. Die Vertreter der Gemeinden,
 die nicht Schulort sind, haben in der Schulbehörde der Schulträgergemeinde lediglich in Belangen des Schulkreises Stimmrecht.
 2
@@ -985,13 +989,12 @@ nicht Schulort sind.
 3 Die Zusammensetzung der Schulbehörde einer gemeinsamen
 Schule und deren Wahl sind in der Vereinbarung des Verbandes
 zu regeln.
-1
 
 Schaffhauser Rechtsbuch 1997
 
-410.100
-
 Schulgesetz
+
+410.100
 
 Art. 74
 Für die Kantonsschule besteht eine Aufsichtskommission; sie be- Aufsichts6)
@@ -1014,8 +1017,9 @@ kommission eine Vertretung einzuräumen.
 2 Zahl, Wahlart und Stellung der Vertreter der Lehrerschaft werden
 durch den Schulträger geregelt.
 Art. 76
-Im Auftrag des Erziehungsrates beaufsichtigen Inspektoren die Inspektorat
-Schulen der Gemeinden, die Sonderschulen, den Unterricht an Privatschulen und den privaten Unterricht.
+1 Im Auftrag des Erziehungsrates beaufsichtigen Inspektoren die Inspektorat
+Schulen der Gemeinden, die Sonderschulen, den Unterricht an
+Privatschulen und den privaten Unterricht.
 2
 Die Pädagogische Hochschule und die Kantonsschule werden
 39)
@@ -1025,16 +1029,14 @@ Aufgaben und Stellung der Inspektoren und der Aufsichtskom48)
 39)
 missionen werden durch Dekret des Kantonsrates
 geregelt.
-1
-
 Art. 77
 Erziehungs- und Schulbehörden sind verpflichtet, Eltern und Leh- Informationsrer über wichtige Vorgänge im Schulwesen zu unterrichten und ih- pflicht
 nen die Möglichkeit zur Mitsprache zu geben.
 
 VI. Die Schullasten
 Art. 78
-1 Die Erstellung und der Unterhalt der Schulgebäude und der Turn- Schulanlagen
-anlagen mit allen erforderlichen Einrichtungen sind Sache des
+1 Die Erstellung und der Unterhalt der Schulgebäude und der Schulanlagen
+Turnanlagen mit allen erforderlichen Einrichtungen sind Sache des
 Schulträgers.
 
 Schaffhauser Rechtsbuch 1997
@@ -1099,9 +1101,10 @@ Der Regierungsrat erlässt auf dem Verordnungsweg die notwendigen ergänzenden B
 
 Schaffhauser Rechtsbuch 1997
 
+Schulgesetz
+
 410.100
 
-Schulgesetz
 3
 Der Kanton haftet subsidiär für die Verbindlichkeiten der Schaffhauser Sonderschulen.
 4
@@ -1209,9 +1212,9 @@ geregelt.
 
 Schaffhauser Rechtsbuch 1997
 
-410.100
-
 Schulgesetz
+
+410.100
 
 Art. 89
 Der Kanton kann durch Stipendien, soweit notwendig, Beiträge an Stipendien
@@ -1241,50 +1244,34 @@ Schulbauten und deren Verzinsung und Abschreibung.
 2 Die betroffenen Gemeinden können abweichende Vereinbarungen abschliessen.
 3 Ausnahmsweise kann der Regierungsrat auf Antrag einer Gemeinde, unter Berücksichtigung der konkreten örtlichen, insbesondere der finanziellen Verhältnisse, das Schulgeld gemäss Absatz 1
 um höchstens 20 Prozent reduzieren oder erhöhen.
-Art. 92
-1
-Der Anteil des Kantons an den Ausgaben für die Kindergärten, Beitragsleistung
-die Primar- und die Orientierungsschulen, deren Träger die Ge- des Kantons
-meinden sind, beträgt 40-60 Prozent der Aufwendungen für die
-47)
-Lehrerbesoldungen gemäss kantonalen Ansätzen , eingeschlos26)
-sen die Arbeitgeberbeiträge für Sozialversicherungen.
-2
-Die Verteilung der Schullasten zwischen Gemeinden und Kanton
-wird durch Dekret geregelt. Der Ansatz wird durch den Regierungsrat periodisch überprüft und falls erforderlich gestützt darauf vom
-48)
-26)
-Kantonsrat
-neu festgelegt.
-3 In Härtefällen kann der Regierungsrat auf Gesuch hin ausnahmsweise und vorübergehend den Kantonsbeitrag für einzelne
-Gemeinden erhöhen.
-4 Die
-Beiträge an gemeindeeigene Schulzahnkliniken werden
-durch Verordnung des Regierungsrates geregelt. Sie dürfen die
+58)
 
+Art. 92
+Der Anteil des Kantons an den Ausgaben für die Kindergärten, die Beitragsleistung
+Primar- und die Orientierungsschulen, deren Träger die Gemein- des Kantons
+den sind, beträgt 41 Prozent der Aufwendungen für die Lehrerbesoldungen gemäss kantonalen Ansätzen, eingeschlossen die Arbeitgeberbeiträge für Sozialversicherungen.
+
+VII. Beschwerde- und Rekurswesen
+Art. 93
+1
+Der Erziehungsrat entscheidet alle Rekurse und Beschwerden in BeschwerdeRekursSchulangelegenheiten, die bereits von einer untergeordneten Be- und
+instanzen
+hörde beurteilt worden sind, in letzter Instanz. Vorbehalten bleibt
+die Möglichkeit des Weiterzugs durch Verwaltungsgerichtsbeschwerde an das Obergericht.
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2012
 
 23
 
 410.100
 
 Schulgesetz
-durchschnittlichen Kosten der kantonalen Schulzahnklinik nicht
-übersteigen.
-
-VII. Beschwerde- und Rekurswesen
-
-Beschwerdeund Rekursinstanzen
-
-Art. 93
-1 Der Erziehungsrat entscheidet alle Rekurse und Beschwerden in
-Schulangelegenheiten, die bereits von einer untergeordneten Behörde beurteilt worden sind, in letzter Instanz. Vorbehalten bleibt
-die Möglichkeit des Weiterzugs durch Verwaltungsgerichtsbeschwerde an das Obergericht.
-2 Fälle, die der Erziehungsrat in erster Instanz behandelt, können
+2
+Fälle, die der Erziehungsrat in erster Instanz behandelt, können
 in zweiter Instanz an den Regierungsrat gebracht werden.
-3 Die Frist für sämtliche Rekurse und Beschwerden beträgt 20 Tage.
+3
+Die Frist für sämtliche Rekurse und Beschwerden beträgt 20 Tage.
 
 VIII. Schulkoordination
 
@@ -1308,7 +1295,9 @@ Ersatzmassnahmen
 
 Ausführungsbestimmungen
 
-24
+Aufhebung
+bisherigen
+Rechts
 
 Art. 95
 In Gemeinden, deren Schulwesen nicht den gesetzlichen Vorschriften entspricht, ordnet der Erziehungsrat auf Kosten der
@@ -1316,47 +1305,49 @@ Schulträger die nötigen Massnahmen an.
 Art. 96
 Der Kantonsrat regelt in Dekreten Einzelheiten des Schulwe44)
 sens.
-
-Schaffhauser Rechtsbuch 1997
-
-410.100
-
-Schulgesetz
-
 Art. 97
-Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Wi- Aufhebung
-derspruch stehenden Erlasse aufgehoben, insbesondere das bisherigen
-Rechts
+Mit dem Inkrafttreten dieses Gesetzes werden alle mit ihm in Widerspruch stehenden Erlasse aufgehoben, insbesondere das
 Schulgesetz vom 5. Oktober 1925 sowie Art. 23 lit. a Ziffer 6 des
 33)
 Gemeindegesetzes .
 Art. 98
 
+Inkrafttreten
+
+24
+
 34)
 
 Art. 99
-Dieses Gesetz wird nach der Annahme durch das Volk durch den Inkrafttreten
+Dieses Gesetz wird nach der Annahme durch das Volk durch den
 35)
 Regierungsrat stufenweise in Kraft gesetzt . Es ist im Amtsblatt
 36)
 zu veröffentlichen
 und in die kantonale Gesetzessammlung aufzunehmen.
-2 Sofern das gleichzeitig mit diesem Gesetz der Volksabstimmung
-unterbreitete Verfassungsgesetz vom 23. Februar 1981 über die
-Änderung der Art. 47 und 48 der Verfassung des Kantons Schaff37)
-hausen
-verworfen wird, fällt dieses Gesetz dahin.
 1
 
+Schaffhauser Rechtsbuch 1997
+
+Schulgesetz
+
+410.100
+
+2
+Sofern das gleichzeitig mit diesem Gesetz der Volksabstimmung
+unterbreitete Verfassungsgesetz vom 23. Februar 1981 über die
+Änderung der Art. 47 und 48 der Verfassung des Kantons Schaff37)
+hausen verworfen wird, fällt dieses Gesetz dahin.
+
 Fussnoten:
-1) Fassung gemäss G vom 5. November 1990, in Kraft getreten am 1.
-Januar 1991 (Amtsblatt 1991, S. 117).
+1) Fassung gemäss G vom 5. November 1990, in Kraft getreten am
+1. Januar 1991 (Amtsblatt 1991, S. 117).
 2) SR 412.10.
 3) SHR 412.100.
 4) SHR 411.111.
 5) Fassung gemäss D vom 24. März 1986, in Kraft getreten am 1. Januar 1989 (Amtsblatt 1986, S. 303).
-6) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am 1.
-Januar 1987 (Amtsblatt 1986, S. 1043).
+6) Fassung gemäss V vom 9. Dezember 1986, in Kraft getreten am
+1. Januar 1987 (Amtsblatt 1986, S. 1043).
 7) Fassung gemäss G vom 20. September 1993, in Kraft getreten am
 1. Mai 1994 (Amtsblatt 1994, S. 275).
 8) SHR 410.611.
@@ -1364,100 +1355,78 @@ Januar 1987 (Amtsblatt 1986, S. 1043).
 11) SHR 410.110.
 12) SHR 416.010.
 13) SHR 411.121.
-14) Lehrpläne und Stundentafeln werden nicht mehr im Amtsblatt veröffentlicht und in die kantonale Gesetzessammlung und ins Rechtsbuch aufgenommen. Sie können beim Erziehungssekretariat eingesehen werden (Amtsblatt 1985, S. 104).
-15) Fassung gemäss G vom 19. Dezember 1988, in Kraft getreten am 1.
-Januar 1990 (Amtsblatt 1988, S. 1373; 1989, S. 806).
+14) Lehrpläne und Stundentafeln werden nicht mehr im Amtsblatt veröffentlicht und in die kantonale Gesetzessammlung und ins Rechtsbuch aufgenommen. Sie können auf dem Internet unter
+www.schule.sh.ch oder beim Erziehungsdepartement eingesehen
+werden (vgl. Amtsblatt 1985, S. 104).
+15) Fassung gemäss G vom 19. Dezember 1988, in Kraft getreten am
+1. Januar 1990 (Amtsblatt 1988, S. 1373; 1989, S. 806).
+16) SHR 411.101, 413.101.
+17) SHR 413.521.
+18) SHR 413.510.
+19) SHR 411.222.
+20) SHR 180.100.
+23) SHR 160.100.
+24) SHR 410.500.
+25) SHR 180.110.
+26) Fassung gemäss GRB vom 18. Mai 1998, in Kraft getreten am
+1. Januar 1999 (Amtsblatt 1998, S. 1804).
+27) Eingefügt durch GRB vom 18. Mai 1998, in Kraft getreten am 1. Januar 1999 (Amtsblatt 1998, S. 1804).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2005
+1/2013
 
 25
 
 410.100
 
 Schulgesetz
-16)
-17)
-18)
-19)
-20)
-23)
-24)
-25)
-26)
-27)
-28)
-29)
-30)
-31)
-32)
-33)
-34)
-
-35)
-36)
-37)
-38)
-39)
-
-40)
-
-41)
-42)
-
-26
-
-SHR 411.101, 413.101.
-SHR 413.521.
-SHR 413.510.
-SHR 411.222.
-SHR 180.100.
-SHR 160.100.
-SHR 410.500.
-SHR 180.110.
-Fassung gemäss GRB vom 18. Mai 1998, in Kraft getreten am 1.
-Januar 1999 (Amtsblatt 1998, S. 1804).
-Eingefügt durch GRB vom 18. Mai 1998, in Kraft getreten am 1. Januar 1999 (Amtsblatt 1998, S. 1804).
-Fassung gemäss G vom 20. Februar 1995, in Kraft getreten am 1.
-August 1995 (Amtsblatt 1995, S. 901).
-Fassung gemäss G vom 27. September 1993, in Kraft getreten am
+28) Fassung gemäss G vom 20. Februar 1995, in Kraft getreten am
+1. August 1995 (Amtsblatt 1995, S. 901).
+29) Fassung gemäss G vom 27. September 1993, in Kraft getreten am
 1. Mai 1994 (Amtsblatt 1994, S. 275).
-SHR 410.620.
-SHR 410.113.
-Fassung gemäss G vom 20. März 1995, in Kraft getreten am 1. August 1995 Amtsblatt 1995, S. 903).
-SHR 120.100.
-Aufgehoben durch das EG zum Berufsbildungsgesetz vom 28. März
+30) SHR 410.620.
+31) SHR 410.113.
+32) Fassung gemäss G vom 20. März 1995, in Kraft getreten am 1. August 1995 Amtsblatt 1995, S. 903).
+33) SHR 120.100.
+34) Aufgehoben durch das EG zum Berufsbildungsgesetz vom 28. März
 1983 (SHR 412.100.), in Kraft getreten am 1. April 1984 (Amtsblatt
 1983, S. 727).
-SHR 410.101.
-Amtsblatt 1981, S. 829.
-SHR 101.000.
-Eingefügt durch GRB vom 17. Juni 2002, in Kraft getreten am 1. Januar 2003 (Amtsblatt 2002, S. 1917).
-Fassung gemäss GRB vom 17. Juni 2002, in Kraft getreten am 1.
-Januar 2003 (Amtsblatt 2002, S. 1917). Die aufgehobenen und geänderten Bestimmungen bezüglich des Oberseminars und des Kindergärnterinnenseminars bleiben bis zur endgültigen Aufhebung der
-beiden Seminare weiterhin anwendbar.
-Aufgehoben durch GRB vom 17. Juni 2002, in Kraft getreten am 1.
-Januar 2003 (Amtsblatt 2002, S. 1917). Die aufgehobenen und geänderten Bestimmungen bezüglich des Oberseminars und des Kindergärnterinnenseminars bleiben bis zur endgültigen Aufhebung der
-beiden Seminare weiterhin anwendbar.
-Fassung gemäss G vom 17. Februar 2003, in Kraft getreten am 1.
-August 2003 (Amtsblatt 2003, S. 265, S. 992).
-Fassung gemäss G vom 22. September 2003, in Kraft getreten am
+35) SHR 410.101.
+36) Amtsblatt 1981, S. 829.
+37) SHR 101.000.
+38) Eingefügt durch GRB vom 17. Juni 2002, in Kraft getreten am 1. Januar 2003 (Amtsblatt 2002, S. 1917).
+39) Fassung gemäss GRB vom 17. Juni 2002, in Kraft getreten am
+1. Januar 2003 (Amtsblatt 2002, S. 1917). Die aufgehobenen und
+geänderten Bestimmungen bezüglich des Oberseminars und des
+Kindergärnterinnenseminars bleiben bis zur endgültigen Aufhebung
+der beiden Seminare weiterhin anwendbar.
+40) Aufgehoben durch GRB vom 17. Juni 2002, in Kraft getreten am
+1. Januar 2003 (Amtsblatt 2002, S. 1917). Die aufgehobenen und
+geänderten Bestimmungen bezüglich des Oberseminars und des
+Kindergärnterinnenseminars bleiben bis zur endgültigen Aufhebung
+der beiden Seminare weiterhin anwendbar.
+41) Fassung gemäss G vom 17. Februar 2003, in Kraft getreten am
+1. August 2003 (Amtsblatt 2003, S. 265, S. 992).
+42) Fassung gemäss G vom 22. September 2003, in Kraft getreten am
 1. Januar 2004 (Amtsblatt 2003, S. 1387; 2004 S. 33).
-
-Schaffhauser Rechtsbuch 1997
-
-410.100
-
-Schulgesetz
 43) Fassung gemäss G vom 1. März 2004, in Kraft getreten am 1. August 2004 (Amtsblatt 2004, S. 303, S. 882).
-44) Fassung gemäss G vom 19. Januar 2004, in Kraft getreten am 1.
-Januar 2005 (Amtsblatt 2004, S. 1317, S. 1320).
+44) Fassung gemäss G vom 19. Januar 2004, in Kraft getreten am
+1. Januar 2005 (Amtsblatt 2004, S. 1317, S. 1320).
 45) Eingefügt durch G vom 19. Januar 2004, in Kraft getreten am 1. Januar 2005 (Amtsblatt 2004, S. 1317, S. 1320).
 46) Aufgehoben durch G vom 3. Mai 2004, in Kraft getreten am 1. Januar 2005 (Amtsblatt 2004, S. 1825, S. 1875).
 47) Fassung gemäss G vom 3. Mai 2004, in Kraft getreten am 1. Januar
 2005 (Amtsblatt 2004, S. 1825, S. 1875).
 48) Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
+
+26
+
+Schaffhauser Rechtsbuch 1997
+
+Schulgesetz
+
+410.100
+
 49) Sonderschulen, die bis anhin nach Art. 15a dieses Gesetzes Gelder
 der öffentlichen Hand beanspruchen konnten, wird dieser Anspruch
 auf den 31. Juli 2005 entzogen, wenn bis zu diesem Zeitpunkt keine
@@ -1467,8 +1436,8 @@ Leistungsvereinbarung zustande gekommen ist (Übergangsbestimmung gemäss G vom 
 2007 (Amtsblatt 2006, S. 611, S. 1160).
 52) Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar
 2007 (Amtsblatt 2006, S. 913, S. 1545).
-53) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1.
-Juli 2007 (Amtsblatt 2007, S. 115, S. 900).
+53) Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am
+1. Juli 2007 (Amtsblatt 2007, S. 115, S. 900).
 54) Fassung gemäss G vom 8. Mai 2006, in Kraft getreten am 1. August
 2007 (Amtsblatt 2006, S. 611, S. 1160).
 55) Fassung gemäss V vom 10. Juli 2007, in Kraft getreten am 1. Januar 2008 (Amtsblatt 2007, S. 1025).
@@ -1476,17 +1445,11 @@ Juli 2007 (Amtsblatt 2007, S. 115, S. 900).
 1. Januar 2008 (Amtsblatt 2007, S. 1025).
 57) Fassung gemäss RRB vom 15. Dezember 2009, in Kraft getreten
 am 1. Februar 2010 (Amtsblatt 2009, S. 1922).
+58) Fassung gemäss G vom 4. Juli 2011, in Kraft getreten am 1. Januar
+2012 (Amtsblatt 2011, S. 905, S. 1470).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2010
+1/2012
 
 27
-
-410.100
-
-28
-
-Schulgesetz
-
-Schaffhauser Rechtsbuch 1997
