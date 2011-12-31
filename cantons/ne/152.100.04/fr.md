@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.04"
 title: "Règlement d'organisation du Département de l'économie publique"
 lang: "fr"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/54811/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/54812/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10313"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'organisation du Département de l'économie
 
 Etat au
 er
-1 mai 2011
+1 janvier 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -33,29 +33,28 @@ CHAPITRE I
 Généralités
 Tâches
 
-Article premier 1Le Département de l'économie (ci-après: le département)
+Article premier3) 1Le Département de l'économie (ci-après: le département)
 assume les tâches dévolues à l'Etat dans le domaine du développement et de
-la promotion de l'économie et du tourisme, de la politique régionale et des
-affaires extérieures, de la statistique, de l'emploi et de la lutte contre le
-chômage, de l'intégration professionnelle, des migrations, de l'intégration des
-étrangers et de la prévention du racisme, de la police du commerce et des
-établissements publics, de la protection des travailleurs, des assurances
-sociales fédérales AVS, AI, et APG, des allocations familiales, ainsi que dans
-ceux relatifs à l'agriculture, à la viticulture, à l'approvisionnement économique,
-à la consommation, aux affaires vétérinaires, aux poursuites et faillites et au
+la promotion de l'économie et du tourisme, de la politique régionale, de la
+statistique, de l'emploi et de la lutte contre le chômage, de l'intégration
+professionnelle, des migrations, de l'intégration des étrangers et de la
+prévention du racisme, de la police du commerce et des établissements
+publics, de la protection des travailleurs, des assurances sociales fédérales
+AVS, AI, et APG, des allocations familiales, ainsi que dans ceux relatifs à
+l'agriculture, à la viticulture, à l'approvisionnement économique, à la
+consommation, aux affaires vétérinaires, aux poursuites et faillites et au
 registre du commerce.
 2
 
-Le département exerce la surveillance des institutions de prévoyance, des
-fondations, des caisses de compensations pour allocations familiales et du
-registre du commerce.
+Le département exerce la surveillance des caisses de compensation pour
+allocations familiales et du registre du commerce.
 3
 
 Le département est autorité cantonale inférieure de surveillance des offices
 des poursuites et des faillites.
 Organisation
 
-Art. 23) Le département est composé d'un secrétariat général et de services
+Art. 24) Le département est composé d'un secrétariat général et de services
 et autres entités administratives regroupés par secteurs:
 a) secrétariat général;
 b) secteur économie:
@@ -76,6 +75,9 @@ RSN 152.100
 2)
 RSN 152.100.0
 3)
+er
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+4)
 Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 28 mars 2011 (FO 2011
 N° 13)
 
@@ -112,7 +114,7 @@ réunissent régulièrement sous la présidence de ce dernier.
 Structures et
 compétences
 
-Art. 44) 1Les compétences des services et des autres entités administratives
+Art. 45) 1Les compétences des services et des autres entités administratives
 sont fixées par le présent règlement.
 2
 
@@ -120,7 +122,7 @@ L'attribution de tâches ou de mandats spéciaux est réservée.
 
 CHAPITRE II
 Secrétariat général
-Secrétariat général Art. 55)
+Secrétariat général Art. 56)
 
 1
 
@@ -145,9 +147,9 @@ g) de veiller à la communication et à l'information interne et externe.
 
 Par ailleurs, il gère la cellule transport.
 
-4)
-
 5)
+
+6)
 
 2
 
@@ -162,7 +164,7 @@ Secteur économie
 Service de
 l'économie
 
-Art. 66)
+Art. 67)
 
 1
 
@@ -171,9 +173,7 @@ Le service de l'économie a pour missions de:
 a) favoriser le développement du canton en participant à l’élaboration, la mise
 en œuvre et l’évaluation de ses politiques économique, touristique et
 régionale;
-b) contribuer de manière significative au rayonnement et à la valorisation des
-intérêts économiques du canton en participant à l'élaboration, la mise en
-œuvre et l'évaluation de sa politique extérieure;
+b) abrogé;
 c) favoriser un développement économique durable du canton;
 d) abrogé;
 e) abrogé.
@@ -184,7 +184,7 @@ Le registre du commerce relève administrativement du service de l'économie.
 Service de
 statistique
 
-Art. 6a7)
+Art. 6a8)
 
 1
 
@@ -220,7 +220,7 @@ Le Conseil d'Etat arrête les principales tâches et compétences du service.
 
 Evologia
 
-Art. 88) Evologia est un pôle de développement du secteur primaire voué à la
+Art. 89) Evologia est un pôle de développement du secteur primaire voué à la
 formation et à la sensibilisation à la terre et à la nature.
 
 Développement
@@ -228,16 +228,18 @@ Développement
 canton de
 Neuchâtel
 
-Art. 99)
+Art. 910)
 
-6)
 7)
-8)
-9)
 
-Teneur selon A du 28 mars 2011 (FO 2011 N° 13) et A du 28 mars 2011 (FO 2011 N° 13)
-Introduit par A du 28 mars 2011 (FO 2011 N° 13)
+Teneur selon A du 28 mars 2011 (FO 2011 N 13) et A du 28 mars 2011 (FO 2011 N° 13) et
+er
+A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
+8)
+Introduit par A du 28 mars 2011 (FO 2011 N°13)
+9)
 Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
+10)
 Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
 
 3
@@ -246,24 +248,23 @@ Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
 Tourisme
 neuchâtelois
 
-Art. 1010)
+Art. 1011)
 
 Réseau urbain
 neuchâtelois
 
-Art. 1111)
+Art. 1112)
 
 CHAPITRE IV
 Secteur emploi
-Service de l'emploi Art. 1212)
+Service de l'emploi Art. 1213)
 
 Le service de l'emploi est chargé des missions suivantes:
 
 a) appliquer la législation en matière d'assurance-chômage et de protection de
 la santé des travailleurs;
 b) appliquer la législation de lutte contre le travail au noir et le jeu illicite;
-c) surveiller l'application des législations en matière de fondations et
-d'institutions de prévoyance professionnelle, d'allocations familiales et
+c) surveiller l'application des législations en matière d'allocations familiales et
 d'agences de placement et de location de services;
 d) exécuter les prescriptions de contrôle à l'égard des bénéficiaires de
 prestations de l'assurance-chômage;
@@ -298,22 +299,25 @@ neuchâtelois
 d'intégration
 professionnelle
 
-Art. 1313)
-Art. 1414) 1Le Centre neuchâtelois d'intégration professionnelle (CNIP) est un
+Art. 1314)
+Art. 1415) 1Le Centre neuchâtelois d'intégration professionnelle (CNIP) est un
 établissement de droit public doté de la personnalité juridique qui a pour but la
 mise en place d'un outil d'aide à la réinsertion professionnelle destiné à des
 adultes peu pas qualifiés.
-10)
+
+11)
 
 Abrogé par A du 28 mars 2011 (FO 2011 N° 13)
 Abrogé par A du 28 mars 2011 (FO 2011 N° 13)
-12)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
 13)
-Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 21 décembre 2011 (FO 2011
+er
+N° 51) avec effet au 1 janvier 2012
 14)
+Abrogé par A du 22 décembre 2008 (FO 2008 N° 58)
+15)
 Teneur selon A du 28 mars 2011 (FO 2011 N° 13)
-11)
+12)
 
 4
 
@@ -368,7 +372,7 @@ Secteur agriculture et consommation
 Service de
 l'agriculture
 
-Art. 1815)
+Art. 1816)
 
 1
 
@@ -393,7 +397,7 @@ protégées (IGP).
 
 Il constitue l'antenne neuchâteloise du service intercantonal BE-FR-NE de
 consultation en économie fromagère (Casei).
-15)
+16)
 
 Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
 
@@ -415,7 +419,7 @@ consommation et
 des affaires
 vétérinaires
 
-Art. 1916) 1Le service de la consommation et des affaires vétérinaires est
+Art. 1917) 1Le service de la consommation et des affaires vétérinaires est
 chargé de l'application des législations fédérale et cantonale en matière de:
 a) protection des consommateurs dans les domaines de la sécurité
 alimentaire, des eaux de baignade, du contrôle de la vendange, de la
@@ -448,7 +452,7 @@ Service de la
 cohésion
 multiculturelle
 
-Art. 2117) Le service de la cohésion multiculturelle est chargé de l'application
+Art. 2118) Le service de la cohésion multiculturelle est chargé de l'application
 des législations fédérale et cantonale concernant l'intégration des étrangers,
 de la lutte contre le racisme, la xénophobie et les discriminations ainsi que de
 toute action favorisant la cohésion multiculturelle.
@@ -458,15 +462,15 @@ Dispositions finales
 Abrogation
 
 Art. 22 Le règlement d'organisation du Département de l'économie publique,
-du 13 février 200218), est abrogé.
+du 13 février 200219), est abrogé.
 
-16)
+17)
 
 Teneur selon A du 28 mars 2011 (FO 2011 N° 13)
 Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
-18)
+19)
 FO 2002 N° 14
-17)
+18)
 
 6
 
