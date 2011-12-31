@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/746"
 title: "Ordonnance du DDPS du 9 décembre 2003 sur le personnel militaire (O pers mil)"
 short: "O pers mil"
 lang: "fr"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20110201-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/746/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-746-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le personnel militaire
 172.220.111.310.2
 
 (O pers mil)
-du 9 décembre 2003 (Etat le 1er février 2011)
+du 9 décembre 2003 (Etat le 1er janvier 2012)
 
 Le Département fédéral de la défense, de la protection de la population et des sports
 (DDPS),
@@ -42,13 +42,14 @@ Définitions
 1 Les officiers généraux à titre principal ou à titre accessoire dont les rapports de tra-
 
 vail sont motivés selon l’art. 2, al. 1, OPers sont des officiers de carrière.
-2 Les officiers de carrière spécialistes et les sous-officiers de carrière spécialistes
+2 Les
 
-sont des officiers de carrière et des sous-officiers de carrière qui sont spécialement
-prévus pour être engagés dans les formations professionnelles de la Formation
-d’application de la sécurité militaire, du détachement d’exploration de l’armée ou de
-la compagnie d’intervention d’aide en cas de catastrophe (art. 7, al. 2, let. b, ch. 2 à
-4, de l’organisation de l’armée, du 4 oct. 20022).
+officiers et sous-officiers de carrière spécialistes sont respectivement des
+officiers et sous-officiers de carrière spécialement prévus pour être engagés dans les
+formations professionnelles de la sécurité militaire, du commandement des forces
+spéciales ou de la compagnie d’intervention d’aide en cas de catastrophe (art. 7,
+al. 2, let. b, ch. 2 à 4, de l’Organisation de l’armée du 4 octobre 20022).3
+
 3 Pendant l’instruction de base, les officiers de carrière et les sous-officiers de car-
 
 rière sont considérés comme candidats.
@@ -58,7 +59,7 @@ Champ d’application
 
 1 La présente ordonnance s’applique au personnel militaire selon l’art. 47, al. 1 à 3,
 
-de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire3.
+de la loi fédérale du 3 février 1995 sur l’armée et l’administration militaire4.
 
 RO 2003 5015
 1
@@ -66,6 +67,9 @@ RS 172.220.111.3
 2
 RS 513.1
 3
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6109).
+4
 RS 510.10
 
 1
@@ -112,23 +116,24 @@ Art. 5
 
 Exigences liées à la fonction des officiers de carrière
 
-1 Peuvent être engagées au début de l’instruction de base comme officiers de carrière
+1 A l’exception des pilotes militaires de carrière, des opérateurs de bord de carrière,
 
-à l’exclusion des pilotes militaires de carrière, des opérateurs de bord de carrière, des
-opérateurs FLIR de carrière et des photographes de bord de carrière, les personnes
-qui:
-a.4 présentent un diplôme d’une université ou un diplôme d’une école technique
-supérieure reconnue par la Confédération, qui remplissent les conditions
-d’admission de l’EPFZ pour les études menant au diplôme de bachelor
-d’officier de carrière ou qui présentent un certificat fédéral d’apprentissage
-de trois ans au minimum au sens de la loi fédérale du 13 décembre 2002 sur
-la formation professionnelle (LFPr)5;
-b.
+des opérateurs FLIR de carrière ainsi que des photographes de bord de carrière,
+peuvent être engagées en qualité d’officiers de carrière dès le début de l’instruction
+de base les personnes qui:5
+a.6 présentent un diplôme universitaire ou d’une école technique supérieure
+reconnue par la Confédération, qui remplissent les conditions d’admission
+de l’EPFZ pour les études menant au diplôme de bachelor d’officier de
+carrière ou qui présentent un certificat fédéral de capacité couronnant un
+apprentissage de trois ans au moins au sens de la loi fédérale du 13 décembre 2002 sur la formation professionnelle (LFPr)7;
 
-4
 5
+6
+7
 
 2
+
+b.
 
 ont des connaissances d’une deuxième langue nationale;
 
@@ -136,11 +141,20 @@ c.
 
 ont réussi l’examen d’aptitude pour officiers de carrière;
 
-d.
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6109).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6109).
+RS 412.10
 
-ont obtenu le grade de premier-lieutenant et accompli le stage de formation
-de commandement I ou le stage de formation d’état-major I;
+Personnel militaire
 
+172.220.111.310.2
+
+d.8 ont obtenu le grade:
+1. de premier-lieutenant et accompli le stage de formation de commandement I ou le stage de formation d’état-major I, ou
+2. de lieutenant auquel donne droit le diplôme de bachelor d’officier de
+carrière de l’EPFZ;
 e.
 
 ont obtenu de bonnes qualifications lors de prestations de service militaires
@@ -150,16 +164,9 @@ f.
 
 jouissent d’une réputation irréprochable;
 
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 déc. 2006 (RO 2006 5273).
-RS 412.10
-
-Personnel militaire
-
-172.220.111.310.2
-
 g.
 
-ont été déclarés aptes pour l’assurance professionnelle de l’assurance militaire, et
+ont été déclarés aptes pour l’assurance professionnelle de l’assurance militaire; et
 
 h.
 
@@ -172,16 +179,21 @@ de l’al. 1, let. a, ainsi que d’autres conditions militaires.
 3 Les exigences liées à la fonction des pilotes militaires de carrière, des opérateurs
 
 de bord de carrière, des opérateurs FLIR de carrière et des photographes de bord de
-carrière sont régies par l’ordonnance du 19 novembre 2003 sur le service de vol militaire (OSV)6.
+carrière sont régies par l’ordonnance du 19 novembre 2003 sur le service de vol militaire (OSV)9.
 Art. 6
 
 Exigences liées à la fonction des officiers de carrière spécialistes
 
 Peuvent être engagés comme officiers de carrière spécialistes les personnes qui:
+
+8
+9
+10
+
 a.
 
 présentent un certificat d’aptitude obtenu à la fin d’un apprentissage professionnel de trois ans au moins selon la loi fédérale du 13 décembre 2002 sur
-la formation professionnelle (LFPr)7 ou un diplôme au moins équivalent
+la formation professionnelle (LFPr)10 ou un diplôme au moins équivalent
 d’une école reconnue par l’Etat;
 
 b.
@@ -208,11 +220,22 @@ jouissent d’une réputation irréprochable;
 
 g.
 
-ont été déclarés aptes pour l’assurance professionnelle de l’assurance militaire, et
+ont été déclarés aptes pour l’assurance professionnelle de l’assurance militaire; et
 
 h.
 
 sont titulaires du permis de conduire de la catégorie B.
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6109).
+RS 512.271
+RS 412.10
+
+3
+
+172.220.111.310.2
+
+Personnel fédéral
 
 Section 2
 
@@ -225,21 +248,7 @@ Exigences liées à la fonction des sous-officiers de carrière
 1 Peuvent être engagés comme sous-officiers de carrière, dès le début de l’ins-
 
 truction de base, les personnes qui:
-a. présentent un certificat d’aptitude obtenu à la fin d’un apprentissage professionnel de trois ans au moins selon la LFPr8 ou un diplôme au moins équivalent d’une école reconnue par l’Etat;
-6
-7
-8
-
-RS 512.271
-RS 412.10
-RS 412.10
-
-3
-
-172.220.111.310.2
-
-Personnel fédéral
-
+a. présentent un certificat d’aptitude obtenu à la fin d’un apprentissage professionnel de trois ans au moins selon la LFPr11 ou un diplôme au moins équivalent d’une école reconnue par l’Etat;
 b.
 
 ont des connaissances d’une deuxième langue nationale;
@@ -248,7 +257,7 @@ c.
 
 ont réussi l’examen d’aptitude pour sous-officiers de carrière;
 
-d.9
+d.12
 
 revêtent un grade de sous-officier;
 
@@ -263,7 +272,7 @@ jouissent d’une réputation irréprochable;
 
 g.
 
-ont été déclarées aptes pour l’assurance professionnelle de l’assurance militaire, et
+ont été déclarées aptes pour l’assurance professionnelle de l’assurance militaire; et
 
 h.
 
@@ -280,9 +289,16 @@ spécialistes
 
 Peuvent être engagés comme sous-officiers de carrière spécialistes les personnes
 qui:
+
+11
+12
+13
+
+4
+
 a.
 
-présentent un certificat d’aptitude obtenu à la fin d’un apprentissage professionnel de trois ans au moins selon la LFPr10 ou un diplôme au moins équivalent d’une école reconnue par l’Etat;
+présentent un certificat d’aptitude obtenu à la fin d’un apprentissage professionnel de trois ans au moins selon la LFPr13 ou un diplôme au moins équivalent d’une école reconnue par l’Etat;
 
 b.
 
@@ -306,9 +322,17 @@ f.
 
 jouissent d’une réputation irréprochable;
 
+RS 412.10
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 déc. 2006 (RO 2006 5273).
+RS 412.10
+
+Personnel militaire
+
+172.220.111.310.2
+
 g.
 
-ont été déclarées aptes pour l’assurance professionnelle de l’assurance militaire, et
+ont été déclarées aptes pour l’assurance professionnelle de l’assurance militaire; et
 
 h.
 
@@ -320,22 +344,9 @@ Soldats de carrière
 
 Art. 9
 Peuvent être engagées comme soldats de carrière les personnes qui:
-
-9
-10
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 déc. 2006 (RO 2006 5273).
-RS 412.10
-
-Personnel militaire
-
-172.220.111.310.2
-
 a.
 
-présentent un certificat d’aptitude obtenu à la fin d’un apprentissage professionnel de trois ans au moins selon la LFPr11 ou un diplôme au moins équivalent d’une école reconnue par l’Etat;
+présentent un certificat d’aptitude obtenu à la fin d’un apprentissage professionnel de trois ans au moins selon la LFPr14 ou un diplôme au moins équivalent d’une école reconnue par l’Etat;
 
 b.
 
@@ -357,7 +368,7 @@ jouissent d’une réputation irréprochable;
 
 f.
 
-ont été déclarées aptes pour l’assurance professionnelle de l’assurance militaire, et
+ont été déclarées aptes pour l’assurance professionnelle de l’assurance militaire; et
 
 g.
 
@@ -367,12 +378,16 @@ Section 4
 
 Militaires contractuels
 
-Art. 1012
+Art. 1015
 1 Peuvent être engagées comme militaires contractuels les personnes qui:
+
+14
+15
+16
 
 a.
 
-présentent un certificat d’aptitude obtenu à la fin d’un apprentissage professionnel de trois ans au moins selon la LFPr13 ou un diplôme au moins équivalent d’une école reconnue par l’Etat;
+présentent un certificat d’aptitude obtenu à la fin d’un apprentissage professionnel de trois ans au moins selon la LFPr16 ou un diplôme au moins équivalent d’une école reconnue par l’Etat;
 
 b.
 
@@ -391,20 +406,6 @@ e.
 
 ont été déclarées aptes au sens de l’assurance professionnelle de l’assurance
 militaire;
-
-f.
-
-ont passé avec succès l’examen d’aptitude pour militaires contractuels.
-
-2 Dans des cas exceptionnels dûment motivés et lorsque l’employeur atteste un
-
-besoin, le chef de l’armée peut reconnaître d’autres qualifications professionnelles
-au sens de l’al. 1, let. a.
-
-11
-12
-13
-
 RS 412.10
 Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
 1er fév. 2011 (RO 2011 271).
@@ -413,8 +414,16 @@ RS 412.10
 5
 
 172.220.111.310.2
+f.
 
 Personnel fédéral
+
+ont passé avec succès l’examen d’aptitude pour militaires contractuels.
+
+2 Dans des cas exceptionnels dûment motivés et lorsque l’employeur atteste un
+
+besoin, le chef de l’armée peut reconnaître d’autres qualifications professionnelles
+au sens de l’al. 1, let. a.
 
 Chapitre 3
 Instruction de base et développement des ressources humaines
@@ -432,15 +441,15 @@ photographes de bord de carrière, comprend le cycle d’étude menant au diplô
 bachelor d’officier de carrière à l’EPF de Zurich, ou le stage de formation menant au
 diplôme, ou les écoles militaires 1 et 2 de l’Académie militaire à l’EPF de Zurich,
 selon l’ordonnance du 24 septembre 2004 concernant l’Académie militaire à l’EPF
-de Zurich14. Le chef de l’armée peut déroger à cette règle dans des cas exceptionnels
-dûment motivés. 15
+de Zurich17. Le chef de l’armée peut déroger à cette règle dans des cas exceptionnels
+dûment motivés. 18
 2 L’instruction de base des pilotes militaires de carrière, des opérateurs de bord de
 
 carrière, des opérateurs FLIR de carrière et des photographes de bord de carrière est
-réglée dans l’OSV16.
+réglée dans l’OSV19.
 3 L’instruction de base des sous-officiers de carrière comprend le stage de formation
 
-de base selon l’ordonnance du 9 décembre 1996 concernant l’Ecole des sous-officiers de carrière de l’armée17. Dans des cas exceptionnels dûment motivés, le chef
+de base selon l’ordonnance du 9 décembre 1996 concernant l’Ecole des sous-officiers de carrière de l’armée20. Dans des cas exceptionnels dûment motivés, le chef
 de l’armée peut accorder une dérogation à cette règle.
 4 Les instructions de base des officiers de carrière spécialistes et des sous-officiers
 de carrière spécialistes et des soldats de carrière tiennent compte des besoins et des
@@ -451,23 +460,10 @@ les modalités.
 fonctions. Elle a lieu durant la durée de l’engagement. Le chef de l’armée règle les
 modalités.
 
-Section 2
-
-Développement des ressources humaines
-
-Art. 12
-
-Attribution de fonctions
-
-1 Une fonction est attribuée aux officiers de carrière et aux sous-officiers de carrière
-
-en raison du besoin de leur employeur ainsi que de leurs aptitudes personnelles, de
-leurs prestations et de leur goût.
-
-14
-15
-16
 17
+18
+19
+20
 
 6
 
@@ -480,8 +476,20 @@ RS 512.271
 
 Personnel militaire
 
+Section 2
+
+Développement des ressources humaines
+
+Art. 12
+
+Attribution de fonctions
+
 172.220.111.310.2
 
+1 Une fonction est attribuée aux officiers de carrière et aux sous-officiers de carrière
+
+en raison du besoin de leur employeur ainsi que de leurs aptitudes personnelles, de
+leurs prestations et de leur goût.
 2 Exceptionnellement des officiers de carrière et des sous-officiers de carrière peu-
 
 vent être transférés dans un poste rangé dans une classe inférieure dans le cadre du
@@ -492,7 +500,7 @@ d’engagement pour trois ans au plus.
 personnel militaire de la Défense, de chef Gestion engagement et carrière de la
 Défense, de chef Gestion engagement et carrière des Forces terrestres ou de chef
 Gestion engagement et carrière des Forces aériennes, conservent leurs conditions
-d’engagement tant qu’ils exercent leur nouvelle fonction.18
+d’engagement tant qu’ils exercent leur nouvelle fonction.21
 Art. 13
 
 Groupes d’engagement
@@ -524,7 +532,19 @@ tâches dans un groupe d’engagement ou une fonction supérieure.
 
 ou dans des organisations internationales ou par un diplôme postgrade.
 
+21
+
+Introduit par le ch. I de l’O du DDPS du 5 juillet 2005 (RO 2005 2693). Nouvelle teneur
+selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
+(RO 2011 271).
+
+7
+
+172.220.111.310.2
+
 Chapitre 4
+
+Personnel fédéral
 
 Engagements, transferts et domicile
 
@@ -538,25 +558,12 @@ Engagements
 
 conformément aux besoins du service. Lorsqu’il y a des motifs importants, on peut y
 renoncer dans certains cas.
-
-18
-
-Introduit par le ch. I de l’O du DDPS du 5 juillet 2005 (RO 2005 2693). Nouvelle teneur
-selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
-(RO 2011 271).
-
-7
-
-172.220.111.310.2
-
-Personnel fédéral
-
 2 Les instructions à la troupe, les services de promotion de la paix et les services
 
-d’appui font partie des engagements à l’étranger.19
+d’appui font partie des engagements à l’étranger.22
 3 Les engagements en faveur de la promotion de la paix ont lieu selon l’ordonnance
 
-du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire20.21
+du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire23.24
 Art. 17
 
 Transferts
@@ -566,7 +573,7 @@ Transferts
 généraux compris, et aux sous-officiers de carrière. L’employeur peut en tout temps
 modifier l’affectation; la communication du changement d’affectation doit être faite
 par écrit. Il faut veiller à ce que la fonction puisse être exercée durant quatre à six
-ans.22
+ans.25
 2 Un nouveau lieu de travail est assigné aux officiers de carrière et aux sous-officiers
 
 de carrière s’il y a lieu de penser qu’ils y exerceront leur fonction plus d’une année.
@@ -580,27 +587,16 @@ occupent un poste non militaire perdent le statut d’officier de carrière et d
 4 Les transferts d’officiers de carrière et de sous-officiers de carrière dans le cadre
 
 d’un projet approuvé par le chef de l’armée ou d’un perfectionnement professionnel
-ne doivent pas durer plus de trois ans. 23
+ne doivent pas durer plus de trois ans. 26
 5 Un transfert à un poste situé en dehors du domaine de la défense ne peut avoir lieu
 
 qu’avec l’assentiment du secrétariat général du DDPS.
-Art. 18
 
-Domicile
-
-1 En
-
-règle générale, les officiers de carrière et les sous-officiers de carrière, à
-l’exception des candidats, doivent élire domicile à une heure de voyage au plus du
-lieu de travail.
-
-2 Dans des cas dûment motivés, l’autorité compétente peut autoriser des exceptions.
-
-19
-20
-21
 22
 23
+24
+25
+26
 
 8
 
@@ -614,9 +610,21 @@ Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur dep
 
 Personnel militaire
 
-Chapitre 5
+Art. 18
 
 172.220.111.310.2
+
+Domicile
+
+1 En
+
+règle générale, les officiers de carrière et les sous-officiers de carrière, à
+l’exception des candidats, doivent élire domicile à une heure de voyage au plus du
+lieu de travail.
+
+2 Dans des cas dûment motivés, l’autorité compétente peut autoriser des exceptions.
+
+Chapitre 5
 
 Temps de travail et heures supplémentaires
 
@@ -639,18 +647,39 @@ est compensé par du temps libre.
 
 rière spécialistes et des soldats de carrière est régi par le droit du personnel de la
 Confédération.
-Art. 20
+Art. 2027
 
 Militaires contractuels
 
-1 Les dispositions du droit du personnel de la Confédération sur l’horaire à l’année
+1 Le temps de travail hebdomadaire des militaires contractuels est régi par le besoin.
 
-s’appliquent pour l’horaire de travail des militaires contractuels.
-2 Le temps de travail hebdomadaire est régi par le besoin. Il comprend 45 heures en
+Il comprend 45 heures en moyenne annuelle.
+2 Le temps de travail hebdomadaire qui dépasse 41 heures donne lieu à une semaine
 
-moyenne annuelle.
+de compensation par année civile.
+3 Les heures de travail effectuées en sus du temps de travail hebdomadaire de 45 heu-
+
+res peuvent être reconnues comme heures supplémentaires. Les heures supplémentaires doivent être compensées par des congés d’une durée correspondante.
+4 Un total de 50 heures au maximum peut être reporté sur l’année civile suivante au
+
+titre des heures supplémentaires. Les heures effectuées en sus sont perdues sans
+donner droit à un dédommagement.
+5 Lorsque les rapports de travail prennent fin, les heures supplémentaires peuvent
+
+être payées au comptant sur la base de 100 % du salaire converti en salaire horaire.
+
+27
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6109).
+
+9
+
+172.220.111.310.2
 
 Chapitre 6
+
+Personnel fédéral
 
 Vacances
 
@@ -667,13 +696,7 @@ tenant compte de ses souhaits.
 au moins 2 semaines de vacances pendant les vacances scolaires.
 4 Les candidats prennent leurs vacances selon les contraintes de leur école.
 
-9
-
-172.220.111.310.2
-
 Chapitre 7
-
-Personnel fédéral
 
 Remboursement des frais
 
@@ -704,11 +727,22 @@ militaire, de maladie ou d’accident, le logement inoccupé selon l’al. 1 est
 pendant trois mois au plus s’il est réservé et qu’il doit être payé.
 4 Après l’affectation à un nouveau lieu de travail, à l’exception du premier lieu de
 travail qui suit l’instruction de base, les personnes mentionnées à l’al. 1 ont droit à
-une indemnité supplémentaire pendant six ans au plus. 24
+une indemnité supplémentaire pendant six ans au plus. 28
 5 Le montant de l’indemnité est fixé dans l’appendice 1.
 6 Les candidats n’ont droit qu’à l’indemnité mentionnée à l’al. 1.
 
+28
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
+1er fév. 2011 (RO 2011 271).
+
+Personnel militaire
+
 Art. 23
+
+172.220.111.310.2
 
 Logement en caserne ou dans d’autres bâtiments de la Confédération
 
@@ -724,22 +758,8 @@ Indemnité de repas pour travail de nuit
 
 Les officiers de carrière, officiers généraux compris, et les sous-officiers de carrière
 ont droit à une indemnité de repas aux conditions fixées dans l’appendice 1 lorsqu’ils sont en service commandé dans une école ou dans un cours au moins trois
-heures entre 20 h 00 et 06 h 30.25
-
-24
-25
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
-1er fév. 2011 (RO 2011 271).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631).
-
-Personnel militaire
-
-Art. 24a26
-
-172.220.111.310.2
+heures entre 20 h 00 et 06 h 30.29
+Art. 24a30
 
 Indemnité de repas en cas de travail tôt le matin ou tard le soir
 
@@ -765,7 +785,28 @@ enfants de moins de 18 ans.
 reçoit une indemnité de logement au lieu de travail n’a droit par
 semaine, en sus des trajets en fin de semaine, qu’à un déplacement de service supplémentaire au domicile ou à un voyage payé pour son conjoint, ou sa compagne ou
 son compagnon, et ses enfants de moins de 18 ans.
+
+4 Les candidats officier de carrière, les candidats sous-officier de carrière et les sous-
+
+officiers de carrière du groupe d’engagement 1 peuvent utiliser la 1re classe des
+transports publics pour les trajets effectués entre leur lieu de travail et leur lieu
+d’engagement, ainsi qu’entre leurs lieux d’engagement. Demeurent réservées les
+dispositions de l’art. 35, al. 4.31
+29
+30
+31
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631).
+Introduit par le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631).
+Introduit par le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6109).
+
+11
+
+172.220.111.310.2
 Art. 26
+
+Personnel fédéral
 
 Indemnités pour l’utilisation de véhicules à moteur privés des
 officiers de carrière du personnel navigant des Forces aériennes
@@ -789,27 +830,34 @@ Art. 27
 
 soldats de carrière ont le droit de loger dans des casernes ou dans d’autres bâtiments
 de la Confédération si le service l’exige et pour autant qu’il y ait de la place.
-26
-
-Introduit par le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631).
-
-11
-
-172.220.111.310.2
-
-Personnel fédéral
-
 2bis Les officiers de carrière spécialistes, les sous-officiers de carrière spécialistes et
 les soldats de carrière ont droit à une indemnité de repas aux conditions fixées dans
 l’appendice 1 lorsqu’ils sont en service commandé dans une école, un cours ou un
 stage avant 05 h 30 ou après 20 h 30. Aucune indemnité n’est accordée pendant
-l’instruction de base.27
+l’instruction de base.32
+2ter Les officiers de carrière spécialistes et les sous-officiers supérieurs de carrière
+
+spécialistes peuvent utiliser la 1re classe des transports publics pour les trajets effectués entre leur lieu de travail et leur lieu d’engagement, ainsi qu’entre leurs lieux
+d’engagement.33
 2 Une indemnité selon l’appendice 1 est versée pour le logement en caserne et dans
 
 d’autres bâtiments de la Confédération.
 3 Les autres indemnités pour la couverture des frais sont régies par l’OPers.
 
+32
+33
+
+12
+
+Introduit par le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631).
+Introduit par le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6109).
+
+Personnel militaire
+
 Section 3
+
+172.220.111.310.2
 
 Militaires contractuels
 
@@ -825,11 +873,15 @@ l’appendice 1.
 l’instruction de base et du perfectionnement, l’employeur attribue un logement approprié et règle la subsistance.
 3 Pour les repas nécessités par le service et pris à la troupe, les coûts effectifs selon
 
-l’ordonnance du DDPS du 12 décembre 1995 sur l’administration de l’armée (OAADDPS)28 sont remboursés.
+l’ordonnance du DDPS du 12 décembre 1995 sur l’administration de l’armée (OAADDPS)34 sont remboursés.
 3bis Les militaires contractuels ont droit à une indemnité de repas aux conditions
 fixées dans l’appendice 1 lorsqu’ils sont en service commandé dans une école, un
 cours ou un stage avant 05 h 30 ou après 20 h 30. Aucune indemnité n’est accordée
-pendant l’instruction de base.29
+pendant l’instruction de base.35
+3ter Les officiers contractuels et les sous-officiers supérieurs contractuels peuvent
+
+utiliser la 1re classe des transports publics pour les trajets effectués entre leur lieu de
+travail et leur lieu d’engagement, ainsi qu’entre leurs lieux d’engagement.36
 4 Les autres indemnités pour la couverture des frais sont régies par l’OPers.
 
 Chapitre 8
@@ -846,29 +898,32 @@ Principe
 
 tions de service. Il reste la propriété de la Confédération. Le possesseur est détenteur
 au sens de la législation sur la circulation routière.
-27
-28
-29
+2 Le détenteur doit se servir du véhicule d’une manière économique et écologique. Il
 
-12
+peut l’utiliser à des fins privées contre une indemnité forfaitaire.
 
-Introduit par le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631).
+34
+35
+
+36
+
 RS 510.301.1
 Introduit par le ch. I de l’O du DDPS du 6 déc. 2007 (RO 2007 6631). Nouvelle teneur
 selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
 (RO 2011 271).
+Introduit par le ch. I de l’O du DDPS du 6 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6109).
 
-Personnel militaire
+13
 
 172.220.111.310.2
 
-2 Le détenteur doit se servir du véhicule d’une manière économique et écologique. Il
+Personnel fédéral
 
-peut l’utiliser à des fins privées contre une indemnité forfaitaire.
 3 L’utilisation de véhicules officiels est régie par les art. 14 à 16 de l’ordonnance du
 
 23 février 2005 concernant les véhicules automobiles de la Confédération et leurs
-conducteurs30.31
+conducteurs37.38
 Art. 30
 
 Attribution de véhicules de service personnels
@@ -924,20 +979,21 @@ Aucune nouvelle voiture n’est acquise pour les candidats ayants droit.
 
 al. 1, peuvent choisir leur véhicule. Ce véhicule doit correspondre aux taux fixés à
 l’art. 32 ainsi qu’aux exigences minimales du SPA.
-30
-31
+3 Le détenteur n’a pas le droit d’effectuer des modifications sur son véhicule.
+
+37
+38
+
+14
 
 RS 514.31
-Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
-1er fév. 2011 (RO 2011 271).
+Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
+(RO 2011 271).
 
-13
+Personnel militaire
 
 172.220.111.310.2
 
-Personnel fédéral
-
-3 Le détenteur n’a pas le droit d’effectuer des modifications sur son véhicule.
 4 Lors d’utilisation incorrecte ou de transformation du véhicule, de violation des
 
 prescriptions ou de manquement d’obligations financières, le SPA, en accord avec le
@@ -984,24 +1040,22 @@ l’Administration fédérale des finances.
 4 Le véhicule de service personnel doit être utilisé pour les déplacements de service.
 
 Les transports publics peuvent cependant être utilisés lorsque cela est approprié et
-que les besoins du service le permettent. 32
-
-32
-
-14
-
-Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
-1er fév. 2011 (RO 2011 271).
-
-Personnel militaire
-
-172.220.111.310.2
-
+que les besoins du service le permettent. 39
 5 Le véhicule de service personnel doit être utilisé pour les trajets effectués entre le
 domicile et le lieu de travail ou d’engagement. Le temps nécessaire à ces trajets n’est
-pas considéré comme temps de travail au sens de l’art. 19. 33
+pas considéré comme temps de travail au sens de l’art. 19. 40
 
-Art. 35a34
+39
+
+Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
+(RO 2011 271).
+
+15
+
+172.220.111.310.2
+Art. 35a41
+
+Personnel fédéral
 
 Autorisation de conduire lors de déplacements de service
 
@@ -1026,7 +1080,7 @@ Autorisation de conduire à titre privé
 
 1 En plus du détenteur, tous les membres de la famille vivant en ménage avec le
 
-détenteur, compagnon ou compagne compris, sont autorisés à effectuer des déplacements privés selon l’art. 35, al 2. 35
+détenteur, compagnon ou compagne compris, sont autorisés à effectuer des déplacements privés selon l’art. 35, al 2. 42
 2 Les déplacements en vacances et les courses d’auto-école de membres de la famille
 
 ne sont autorisés qu’en compagnie du détenteur.
@@ -1042,41 +1096,44 @@ nement et sur le plan militaire. En cas de renonciation d’utiliser le véhicul
 4 Les plaques de contrôle ne peuvent pas servir de plaques interchangeables pour
 
 d’autres véhicules.
-
-33
-34
-35
-
-Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
-1er fév. 2011 (RO 2011 271).
-Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
-1er fév. 2011 (RO 2011 271).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
-1er fév. 2011 (RO 2011 271).
-
-15
-
-172.220.111.310.2
 Art. 38
-
-Personnel fédéral
 
 Responsabilité
 
 1 La responsabilité du détenteur en cas d’utilisation du véhicule de service personnel
 
 à titre privé est régie par les dispositions de la loi fédérale du 19 décembre 1958 sur
-la circulation routière36.
+la circulation routière43.
+
+40
+41
+42
+43
+
+16
+
+Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
+(RO 2011 271).
+Introduit par le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le 1er fév. 2011
+(RO 2011 271).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 12 janv. 2011, en vigueur depuis le
+1er fév. 2011 (RO 2011 271).
+RS 741.01
+
+Personnel militaire
+
+172.220.111.310.2
+
 2 La Confédération assume le risque lié à la responsabilité civile et à la casco pour
 
 les déplacements de service et les déplacements privés.
 3 Lorsque le véhicule de service personnel est utilisé à titre professionnel, le déten-
 
-teur est responsable en vertu des dispositions de la loi du 14 mars 1958 sur la responsabilité37.
+teur est responsable en vertu des dispositions de la loi du 14 mars 1958 sur la responsabilité44.
 4 Pendant le service militaire, la responsabilité du détenteur envers la Confédération
 
 est régie par les dispositions de la loi fédérale du 3 février 1995 sur l’armée et
-l’administration militaire38.
+l’administration militaire45.
 
 Chapitre 9
 
@@ -1090,76 +1147,39 @@ Les ordonnances suivantes sont abrogées:
 1.
 
 Ordonnance du DDPS du 24 octobre 2001 sur le Corps des instructeurs
-(OI-DDPS)39
+(OI-DDPS)46
 
 2.
 
 Ordonnance du DDPS du 3 décembre 1991 sur l’escadre de surveillance
-(O esca surv)40
+(O esca surv)47
 
 3.
 
 Ordonnance du DDPS du 30 novembre 1995 concernant les voitures
-d’instructeurs (OVI-DDPS)41
+d’instructeurs (OVI-DDPS)48
 
-Art. 40
-
-Disposition transitoire pour le versement d’indemnités en cas de
-logement au lieu de travail avant le 1er janvier 2004
-
-Les droits résultant de l’art. 22, al. 4, sont également valables pour les personnes qui
-ont été affectées au nouveau lieu de travail avant l’entrée en vigueur de la présente
-ordonnance.
-Art. 41
-
-Dispositions transitoires pour l’attribution de véhicules de service
-personnels
-
-1 Lorsque le terme de la durée de garde selon l’art. 34, al. 1, n’est pas atteint au mo-
-
-ment de l’entrée en vigueur de la présente ordonnance, le détenteur conserve son
-
-36
-37
-38
-39
-40
-41
-
-16
-
-RS 741.01
-RS 170.32
-RS 510.10
-[RO 2002 49]
-[RO 1992 21]
-[RO 1996 573, 2002 2833]
-
-Personnel militaire
-
-172.220.111.310.2
-
-véhicule même si son degré d’attribution change. Par ailleurs, le nouveau droit
-s’applique.
-2 Les pilotes militaires de carrière qui ont un statut d’instructeur et qui détiennent un
-
-véhicule personnel de service, d’occasion ou de location et qui, le 1er janvier 2004,
-ne se voient plus attribuer un véhicule de service personnel selon l’art. 30, al. 1, restent détenteurs d’un véhicule de service personnel jusqu’au 31 décembre 2005. S’ils
-sont retraités avant le 31 décembre 2007, l’attribution est maintenue jusqu’à cette
-date.
-Art. 42
-
-Disposition transitoire relative au maintien en vigueur de l’ancien
-droit pour les militaires contractuels
-
-Les contrats militaires contractuels conclus avec une validité s’étendant au maximum jusqu’au 31 décembre 2004 sont exécutés conformément à l’ancien droit, à
-moins que les parties ne les soumettent par un contrat de travail écrit aux rapports de
-travail selon le nouveau droit.
+Art. 40 à 4249
 Art. 43
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
+
+44
+45
+46
+47
+48
+49
+
+RS 170.32
+RS 510.10
+[RO 2002 49]
+[RO 1992 21]
+[RO 1996 573, 2002 2833]
+Abrogés par le ch. I de l’O du DDPS du 6 déc. 2011, avec effet au 1er janv. 2012
+(RO 2011 6109).
 
 17
 
@@ -1167,7 +1187,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 Personnel fédéral
 
-Appendice 142
+Appendice 150
 (art. 22 à 24a, 26 à 28)
 
 Montant des indemnités
@@ -1233,12 +1253,12 @@ de service selon l’art. 26 s’élève à un montant forfaitaire annuel de:
 5040.—
 
 Pour les autres frais, les art. 41 ss de l’ordonnance du DFF du 6 décembre 2001
-concernant l’ordonnance sur le personnel de la Confédération (O-Opers)43
+concernant l’ordonnance sur le personnel de la Confédération (O-Opers)51
 s’applique, notamment:
 
-42
+50
 
-43
+51
 
 18
 
@@ -1255,7 +1275,7 @@ le remboursement des nuits d’hôtel selon l’art. 44;
 le remboursement des frais de déménagement pour des raison de service
 selon l’art. 49.
 
-Mis à jour selon le ch. II de l’O du DDPS du 6 déc. 2007 (RO 2007 6631), le ch. I des O
+Mis à jour selon le ch. II de l’O du DDPS du 6 déc. 2007 (RO 2007 6631) et le ch. I des O
 du DDPS du 15 oct. 2008 (RO 2008 4957) et du 23 sept. 2009, en vigueur depuis le
 1er janv. 2009 (RO 2009 5171).
 RS 172.220.111.31
