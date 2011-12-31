@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "826.11"
 title: "Spitalgesetz"
 lang: "de"
-version: "2009-03-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/826.11/versions/347/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/826.11/versions/348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20193"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Spitalgesetz
 
-Vom 29. Oktober 1998 (Stand 1. März 2009)
+Vom 29. Oktober 1998 (Stand 1. Januar 2012)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -37,26 +37,35 @@ beschliesst:
 
 ###### § 3 Definitionen
 
-<sup>1</sup> Spitäler sind alle Einrichtungen, die der stationären Behandlung akuter Krankheiten oder der stationären Durchführung von Massnahmen der medizinischen Rehabilitation dienen und als Leistungserbringer gemäss Bundesgesetz über die Krankenversicherung (KVG) vom 18. März 1994 anerkannt sind[^2].
+<sup>1</sup> Spitäler sind alle Einrichtungen, die der stationären Behandlung akuter Krankheiten oder der stationären Durchführung von Massnahmen der medizinischen Rehabilitation dienen, unter Einschluss der angegliederten ambulanten Untersuchungs- und Behandlungsstrukturen. \*
 
-<sup>2</sup> Die stationäre Langzeitpflege schliesst ein:
+<sup>2</sup> Listenspitäler sind Spitäler oder Geburtshäuser, die auf der Spitalliste des Kantons Zug aufgeführt sind. \*
 
-- a) Altersheime mit Pflegeabteilungen,
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+
+<sup>3</sup> Vertragsspitäler sind Nichtlistenspitäler, die mit den Krankenversicherern Verträge über die Vergütung von Leistungen der obligatorischen Krankenpflegeversicherung abgeschlossen haben. \*
+
+<sup>4</sup> Die stationäre Langzeitpflege schliesst ein: \*
+
+- a) Altersheime mit Pflegeabteilung,
 - b) Altersheime mit dezentraler Pflege,
-- c) Pflegeheime mit regionalem Leistungsprogramm,
-- d) Pflegewohnungen.
+- c) Pflegeheime,
+- d) Pflegewohnungen
 
-<sup>3</sup> Im Übrigen gilt die Terminologie gemäss KVG.
+<sup>5</sup> Im Übrigen gilt die Terminologie gemäss KVG. \*
 
 # 2. Aufgabenteilung
 
 ###### § 4 Kanton und Gemeinden
 
-<sup>1</sup> Der Kanton stellt die Versorgung der Bevölkerung in den Bereichen Akutmedizin und Rehabilitation (Spitäler) sicher; hiefür trägt er die gemäss diesem Gesetz und kraft zwingenden Bundesrechts anfallenden Kostenanteile. Vorbehalten bleibt die Regelung gemäss Einführungsgesetz zum Bundesgesetz über die Betäubungsmittel vom 6. September 1979[^3].
+<sup>1</sup> Der Kanton stellt die Versorgung der Bevölkerung in den Bereichen Akutmedizin und Rehabilitation (Spitäler) sicher; hiefür trägt er die gemäss diesem Gesetz und kraft zwingenden Bundesrechts anfallenden Kostenanteile. Vorbehalten bleibt die Regelung gemäss Einführungsgesetz zum Bundesgesetz über die Betäubungsmittel vom 6. September 1979[^2].
 
-<sup>2</sup> Der Kanton stellt im Bereich der stationären Langzeitpflege die Schwerpunktversorgung durch Pflegeheime mit regionalem Leistungsprogramm sicher. Die Gemeinden übernehmen die ungedeckten Pflegekosten und die Kosten der Finanzierung und Abschreibung der Investitionen.
+<sup>2</sup> Die Gemeinden stellen für ihre Wohnbevölkerung die Versorgung in der stationären Langzeitpflege und in der spitalexternen Gesundheits- und Krankenpflege sicher. Sie übernehmen die ungedeckten Pflegekosten, die nach Abzug der Krankenversicherungsbeiträge, der Patientenbeteiligung und allfälliger Vergütungen Dritter verbleiben. Sie sorgen durch eigene Beiträge dafür, dass die Kostenanteile für die betroffenen Personen finanziell tragbar sind. \*
 
-<sup>3</sup> Die Gemeinden stellen im übrigen Bereich der stationären Langzeitpflege und in der spitalexternen Gesundheits- und Krankenpflege die Versorgung sicher; sie sorgen durch eigene Beiträge dafür, dass die Kostenanteile für die betroffenen Personen finanziell tragbar sind.
+<sup>3</sup> Die Gemeinden stellen die Versorgung in der ambulanten und stationären Akut- und Übergangspflege sicher; hier für tragen sie die gemäss diesem Gesetz und kraft zwingenden Bundesrechts anfallenden Kostenanteile. \*
 
 <sup>4</sup> Der Kanton nimmt im stationären und ambulanten Pflegebereich eine beratende Aufgabe wahr.
 
@@ -64,43 +73,79 @@ beschliesst:
 
 ###### § 5 Kantonsrat
 
-<sup>1</sup> Der Kantonsrat bestimmt die Spitäler, die im Kanton Zug öffentlich subventioniert werden.
+<sup>1</sup> Der Kantonsrat kann durch einfachen Beschluss den Listenspitälern Darlehen und Garantien ab 10 Mio. Franken gewähren. \*
 
-<sup>2</sup> Er bestimmt die Pflegeheime mit regionalem Leistungsprogramm.
+<sup>2</sup> … \*
 
-<sup>3</sup> Er beschliesst unter Vorbehalt des Referendums Investitionsbeiträge ab 5 Mio. Franken an öffentlich subventionierte Spitäler und an Pflegeheime mit regionalem Leistungsprogramm im Kanton Zug.
+<sup>3</sup> … \*
 
 ###### § 6 Regierungsrat
 
-<sup>1</sup> Der Regierungsrat ist bei den öffentlich subventionierten Spitälern und den Pflegeheimen mit regionalem Leistungsprogramm im Kanton Zug zuständig,
+<sup>1</sup> Der Regierungsrat ist bei Listenspitälern zuständig, \*
 
-- a) das Leistungsprogramm festzulegen;
-- b) Investitionsbeiträge bis 5 Mio. Franken zu gewähren.
+- a) \* die Leistungsaufträge festzulegen;
+- b) \* die gemeinwirtschaftlichen Leistungen und deren Vergütung zu bestimmen;
+- c) \* als finanzielles Steuerungsinstrument ein Globalbudget oder degressive Tarife vorzusehen;
+- d) \* abschliessend Darlehen und Garantien bis 10 Mio. Franken zu gewähren.
 
-<sup>2</sup> Er genehmigt den zwischen der Gesundheitsdirektion und den Krankenversicherern vereinbarten Kostenteiler betreffend die Spitaltarife.
+<sup>2</sup> Der Regierungsrat setzt jeweils für das Kalenderjahr den kantonalen Anteil an den Spitaltarifen fest. Der Kostenteiler gilt auch für die Vergütung von Leistungen der Akut- und Übergangspflege durch die Gemeinden. \*
 
 <sup>3</sup> Zudem kann er
 
-- a) zur Sicherstellung der Versorgung Leistungsvereinbarungen mit Privatspitälern im Kanton Zug und mit ausserkantonalen Spitälern abschliessen;
+- a) \* zur Sicherstellung der Versorgung mit inner- und ausserkantonalen Vertragsspitälern Leistungsvereinbarungen abschliessen;
 - b) zur Optimierung der Versorgung Vereinbarungen mit den Krankenversicherern und ambulanten Leistungserbringern abschliessen.
 
 ###### § 7 Gesundheitsdirektion
 
 <sup>1</sup> Die Gesundheitsdirektion nimmt alle Aufgaben wahr, welche nicht einem anderen Organ übertragen sind.
 
+<sup>2</sup> Die Gesundheitsdirektion ist insbesondere zuständig, mit Listenspitälern Vereinbarungen über die Modalitäten der Leistungserbringung wie die Qualität, die Zulässigkeit der Untervergabe von Supportleistungen, die Bereitstellung von Daten und Teilzahlungen zu treffen. Kommt keine Einigung zustande, setzt sie die Modalitäten in einer Verfügung fest. \*
+
+###### § 7a \* Gemeinden
+
+<sup>1</sup> Die Gemeinden sorgen für eine einheitliche Taxberechnung in der Langzeitpflege. Solange die effektiven Kosten nicht ausgewiesen werden können, gelten die von der Lehre und Rechtsprechung entwickelten normativen Ansätze.
+
+<sup>2</sup> Die Gemeinden legen gemeinsam die Leistungsaufträge für die spezialisierte Langzeitpflegeversorgung und für die Akut- und Übergangspflege fest und bestimmen deren Abgeltungen. Sie setzen gemeinsam im Rahmen des Bundesrechts die Höhe der Patientenbeteiligung für ambulante und stationäre Pflegeleistungen für das Kantonsgebiet einheitlich fest. Kommen sie diesen Aufgaben nicht zeitgerecht nach, handelt der Regierungsrat an ihrer Stelle.
+
+<sup>3</sup> Die Standortgemeinden sind im übrigen Bereich der Langzeitpflege zuständig,
+
+- a) die Leistungsaufträge festzulegen;
+- b) die gemeinwirtschaftlichen Leistungen und deren Vergütung zu bestimmen;
+- c) mit den Leistungserbringern die Pflege-, Betreuungs- und Pensionstaxen zu vereinbaren. Kommt keine tarifliche Einigung zustande, so setzt die Gemeinde die Taxen in einer Verfügung fest.
+
+<sup>4</sup> Anknüpfungstatbestand für die Kostenübernahmeverpflichtung der Gemeinde bildet der zivilrechtliche Wohnsitz bzw. bei der stationären Langzeitpflege der zivilrechtliche Wohnsitz der pflegebedürftigen Person im Zeitpunkt des Eintritts in die Pflegeinstitution.
+
 # 4. Vergütungssysteme
 
-###### § 8 Öffentlich subventionierte Spitäler im Kanton Zug
+###### § 8 Listenspitäler – Leistungsabgeltung \*
 
-<sup>1</sup> Die öffentlich subventionierten Spitäler im Kanton Zug vereinbaren mit den Krankenversicherern im Rahmen der obligatorischen Krankenpflegeversicherung ihre Tarife.
+<sup>1</sup> Die Listenspitäler vereinbaren mit den Krankenversicherern im Rahmen der obligatorischen Krankenpflege ihre Tarife in Form von leistungsbezogenen Pauschalen. In den Pauschalen eingeschlossen sind die Kosten der Finanzierung und Abschreibung der Investitionen. \*
 
-<sup>2</sup> Der Kanton übernimmt jenen Anteil des Tarifes, den er gemäss vereinbartem Kostenteiler zu tragen hat.
+<sup>2</sup> Der Kanton übernimmt für die stationäre Behandlung und Untersuchung von Zuger Patientinnen und Patienten jenen Anteil am Tarif, den er gemäss festgesetztem Kostenteiler zu tragen hat. \*
 
-<sup>3</sup> Er vergütet dem Spital die gemäss Leistungsprogramm anfallenden Kosten für gemeinwirtschaftliche Leistungen, für Lehre und Forschung und für Investitionen gemäss § 6 Abs. 1 Bst. b. Der Regierungsrat regelt das Nähere.
+<sup>3</sup> Der Kanton kann in begründeten Fällen an Stelle der leistungsbezogenen Finanzierung eine Abgeltung mittels Globalbudget vorsehen. Der Regierungsrat regelt das Nähere. \*
 
-###### § 9 Regionale Pflegeheime
+###### § 9 Listenspitäler – Gemeinwirtschaftliche Leistungen \*
 
-<sup>1</sup> Die Gemeinden haben die ungedeckten Pflegekosten und die Kosten der Finanzierung und Abschreibung der Investitionen der Pflegeheime mit regionalem Leistungsprogramm nach Massgabe der von ihren Einwohnern und Einwohnerinnen beanspruchten Pflegetage zu übernehmen.
+<sup>1</sup> Der Kanton vergütet den Listenspitälern die gemäss Leistungsauftrag anfallenden ungedeckten Kosten für gemeinwirtschaftliche Leistungen. Die Kosten sind separat zu erfassen und auszuweisen. \*
+
+<sup>2</sup> Die Vergütung der gemeinwirtschaftlichen Leistungen erfolgt in der Regel über leistungsbezogene Pauschalen. \*
+
+###### § 9a \* Listenspitäler – Anlagefinanzierung
+
+<sup>1</sup> Der Kanton kann den Listenspitälern Darlehen gewähren für die Beschaffung von Anlagen, die für die Erfüllung der Leistungsaufträge notwendig sind.
+
+<sup>2</sup> Ein Darlehen wird nur gewährt, wenn
+
+- a) das Spital seinen Standort im Kanton Zug hat;
+- b) das Spital die erforderlichen Mittel nicht selbst aufbringen oder von Dritten beschaffen kann;
+- c) der Darlehensbetrag mindestens 1 Mio. Franken beträgt.
+
+<sup>3</sup> Anstelle von Darlehen kann der Kanton die Aufnahme von Fremdkapital bei privaten Geldgebern mit Garantien oder Bürgschaften erleichtern.
+
+<sup>4</sup> Darlehen sind angemessen zu verzinsen; Garantien sind zu entschädigen und zu befristen.
+
+<sup>5</sup> Darlehen sind angemessen zu sichern. Kann ein Darlehen nicht gesichert werden, kann der Regierungsrat eine kantonale Beteiligung an der Eigentümerschaft verlangen.
 
 ###### § 10 Stationäre Langzeitpflege und spitalexterne Gesundheits- und Krankenpflege
 
@@ -115,31 +160,43 @@ beschliesst:
 
 <sup>3</sup> Die Institutionen der stationären Langzeitpflege und die spitalexternen Dienstleistenden müssen sich an die vertraglich und behördlich festgelegten Tarife und Preise halten und dürfen den betroffenen Personen für darin inbegriffene Leistungen keine weitergehenden Vergütungen berechnen. \*
 
-<sup>4</sup> Über Leistungen und Forderungen, mit denen die betroffenen Personen nicht einverstanden sind, haben Institutionen und Dienstleistende Verfügungen zu erlassen. Gegen die Verfügungen kann beim Regierungsrat Beschwerde erhoben werden. Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^4]. \*
+<sup>4</sup> Der Regierungsrat regelt das Nähere. \*
 
-###### § 10a \* Abschreibung von Verwaltungsvermögen
+<sup>5</sup> Über Leistungen und Forderungen, mit denen die betroffenen Personen nicht einverstanden sind, haben Institutionen und Dienstleistende Verfügungen zu erlassen. Gegen die Verfügungen kann beim Regierungsrat Beschwerde erhoben werden. Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^3]. \*
 
-<sup>1</sup> Der Regierungsrat legt den Abschreibungsmodus und die Abschreibungssätze des Verwaltungsvermögens für die öffentlich subventionierten Spitäler und die stationären Institutionen der Langzeitpflege nach Massgabe der Nutzungsdauer der abzuschreibenden Objekte fest. Er berücksichtigt dabei die Empfehlungen der Verbände.
+###### § 10a \* …
 
 # 5. Übergangs- und Schlussbestimmungen
 
 ###### § 11 Übergangsbestimmung
 
-<sup>1</sup> Die Finanzierung allfälliger Projektierungs- und Baukosten für den Neubau oder die Sanierung des Pflegezentrums Baar und den Neubau des Pflegezentrums Ennetsee, Cham, erfolgt nach §§ 5 und 11 des Gesetzes über das Spitalwesen vom 20. Februar 1975[^5].
+<sup>1</sup> Die Finanzierung allfälliger Projektierungs- und Baukosten für den Neubau oder die Sanierung des Pflegezentrums Baar und den Neubau des Pflegezentrums Ennetsee, Cham, erfolgt nach §§ 5 und 11 des Gesetzes über das Spitalwesen vom 20. Februar 1975[^4].
 
-<sup>2</sup> ...[^6]
+<sup>2</sup> ...[^5]
+
+###### § 11a \* Übergangsbestimmung zur Änderung vom 29. September 2011 betr. Neuordnung der Spitalfinanzierung und -planung
+
+<sup>1</sup> Um die vor In-Kraft-Treten dieses Gesetzes geleisteten Kantonsbeiträge an Investitionen auszugleichen, werden bei Listenspitälern auf den Zeitpunkt des In-Kraft-Tretens der neuen Spitalliste die Restbuchwerte der subventionierten Anlageteile zu einem Betrag zusammengefasst und in eine Darlehensverpflichtung zulasten der Eigentümer der Anlagen umgewandelt. Der Regierungsrat legt die Höhe der Darlehensschuld und die weiteren Modalitäten unter Berücksichtigung der wirtschaftlichen Tragbarkeit fest. Vorbehalten bleibt das besondere Konkordatsrecht.
+
+<sup>2</sup> Anstelle der Umwandlung in ein Darlehen wird auf Antrag eines Spitals ein prozentualer Abschlag vom Kantonsanteil nach § 8 Abs. 2 in Abzug gebracht. Der Regierungsrat setzt den Abschlagssatz fest. Abs. 1 findet sinngemäss Anwendung.
+
+<sup>3</sup> Die Gemeinden übernehmen die Aufgaben in der Langzeitpflege und der Akut- und Übergangspflege vom Kanton gemäss der neuen Regelung nach § 4 Abs. 2 und 3 spätestens auf den 1. Januar 2014.
+
+<sup>4</sup> Bis zum Zeitpunkt des Übergangs nach Abs. 3 richtet sich die Aufgabenteilung in der Langzeitpflege und der Akut- und Übergangspflege nach bisherigem Recht.
+
+<sup>5</sup> In Abweichung zum bisherigen Recht gewähren der Kanton und die Gemeinden an Investitionen für Gebäulichkeiten (baulichen Investitionen) von Pflegeheimen mit regionalem Leistungsprogramm Investitionsbeiträge von je 30 Prozent der anrechenbaren Kosten. Von der Beitragsleistung ausgeschlossen sind Erweiterungsinvestitionen. Die einzelnen Gemeinden beteiligen sich am Beitrag nach Massgabe der von ihrer Wohnbevölkerung in den Jahren 2006 bis 2010 in Pflegeheimen mit regionalem Leistungsprogramm beanspruchten stationären Pflegetage. Gesuche um Projektgenehmigung und Beitragszusicherung sind dem Kanton bis spätestens 31. Dezember 2012 vollständig einzureichen.
 
 ###### § 12 Aufgehobene Erlasse
 
-<sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden – mit Ausnahme der Übergangsbestimmung in § 11 dieses Gesetzes – alle widersprechenden Erlasse aufgehoben, so das Gesetz über das Spitalwesen vom 20. Februar 1975[^7], der Kantonsratsbeschluss betreffend Spitalplanung vom 29. September 1994[^8], der Kantonsratsbeschluss betreffend Aufgabenbereich der subventionierten Krankenhäuser vom 29. September 1994[^9] und der Kantonsratsbeschluss über die Ausrichtung von Beiträgen zugunsten psychischkranker Patienten vom 27. November 1980[^10].
+<sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden – mit Ausnahme der Übergangsbestimmung in § 11 dieses Gesetzes – alle widersprechenden Erlasse aufgehoben, so das Gesetz über das Spitalwesen vom 20. Februar 1975[^6], der Kantonsratsbeschluss betreffend Spitalplanung vom 29. September 1994[^7], der Kantonsratsbeschluss betreffend Aufgabenbereich der subventionierten Krankenhäuser vom 29. September 1994[^8] und der Kantonsratsbeschluss über die Ausrichtung von Beiträgen zugunsten psychischkranker Patienten vom 27. November 1980[^9].
 
 ###### § 13 Änderungen bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über das Gesundheitswesen im Kanton Zug vom 21. Mai 1970[^11] wird wie folgt geändert:[^12]
+<sup>1</sup> Das Gesetz über das Gesundheitswesen im Kanton Zug vom 21. Mai 1970[^10] wird wie folgt geändert:[^11]
 
 ###### § 14 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt unter Vorbehalt des Referendums nach § 34 der Kantonsverfassung[^13] am 1. Januar 1999 in Kraft.
+<sup>1</sup> Dieses Gesetz tritt unter Vorbehalt des Referendums nach § 34 der Kantonsverfassung[^12] am 1. Januar 1999 in Kraft.
 
 GS 26, 283
 
@@ -151,26 +208,95 @@ GS 26, 283
 | 31.08.2006 | 01.01.2007 | § 10a | eingefügt | GS 28, 819 |
 | 30.10.2008 | 01.03.2009 | § 10 Abs. 3 | eingefügt | GS 30, 1 |
 | 30.10.2008 | 01.03.2009 | § 10 Abs. 4 | eingefügt | GS 30, 1 |
+| 29.09.2011 | 01.01.2012 | § 3 Abs. 1 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 3 Abs. 2 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 3 Abs. 2, a) | aufgehoben | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 3 Abs. 2, b) | aufgehoben | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 3 Abs. 2, c) | aufgehoben | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 3 Abs. 2, d) | aufgehoben | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 3 Abs. 3 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 3 Abs. 4 | eingefügt | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 3 Abs. 5 | eingefügt | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 4 Abs. 2 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 4 Abs. 3 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 5 Abs. 1 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 5 Abs. 2 | aufgehoben | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 5 Abs. 3 | aufgehoben | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 6 Abs. 1 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 6 Abs. 1, a) | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 6 Abs. 1, b) | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 6 Abs. 1, c) | eingefügt | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 6 Abs. 1, d) | eingefügt | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 6 Abs. 2 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 6 Abs. 3, a) | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 7 Abs. 2 | eingefügt | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 7a | eingefügt | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 8 | Titel geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 8 Abs. 1 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 8 Abs. 2 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 8 Abs. 3 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 9 | Titel geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 9 Abs. 1 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 9 Abs. 2 | eingefügt | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 9a | eingefügt | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 10 Abs. 4 | geändert | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 10 Abs. 5 | eingefügt | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 10a | aufgehoben | GS 31, 319 |
+| 29.09.2011 | 01.01.2012 | § 11a | eingefügt | GS 31, 319 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.10.1998 | 01.01.1999 | Erstfassung | GS 26, 283 |
+| § 3 Abs. 1 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 3 Abs. 2 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 3 Abs. 2, a) | 29.09.2011 | 01.01.2012 | aufgehoben | GS 31, 319 |
+| § 3 Abs. 2, b) | 29.09.2011 | 01.01.2012 | aufgehoben | GS 31, 319 |
+| § 3 Abs. 2, c) | 29.09.2011 | 01.01.2012 | aufgehoben | GS 31, 319 |
+| § 3 Abs. 2, d) | 29.09.2011 | 01.01.2012 | aufgehoben | GS 31, 319 |
+| § 3 Abs. 3 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 3 Abs. 4 | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
+| § 3 Abs. 5 | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
+| § 4 Abs. 2 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 4 Abs. 3 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 5 Abs. 1 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 5 Abs. 2 | 29.09.2011 | 01.01.2012 | aufgehoben | GS 31, 319 |
+| § 5 Abs. 3 | 29.09.2011 | 01.01.2012 | aufgehoben | GS 31, 319 |
+| § 6 Abs. 1 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 6 Abs. 1, a) | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 6 Abs. 1, b) | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 6 Abs. 1, c) | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
+| § 6 Abs. 1, d) | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
+| § 6 Abs. 2 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 6 Abs. 3, a) | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 7 Abs. 2 | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
+| § 7a | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
+| § 8 | 29.09.2011 | 01.01.2012 | Titel geändert | GS 31, 319 |
+| § 8 Abs. 1 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 8 Abs. 2 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 8 Abs. 3 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 9 | 29.09.2011 | 01.01.2012 | Titel geändert | GS 31, 319 |
+| § 9 Abs. 1 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 9 Abs. 2 | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
+| § 9a | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
 | § 10 Abs. 3 | 30.10.2008 | 01.03.2009 | eingefügt | GS 30, 1 |
 | § 10 Abs. 4 | 30.10.2008 | 01.03.2009 | eingefügt | GS 30, 1 |
+| § 10 Abs. 4 | 29.09.2011 | 01.01.2012 | geändert | GS 31, 319 |
+| § 10 Abs. 5 | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
 | § 10a | 31.08.2006 | 01.01.2007 | eingefügt | GS 28, 819 |
+| § 10a | 29.09.2011 | 01.01.2012 | aufgehoben | GS 31, 319 |
+| § 11a | 29.09.2011 | 01.01.2012 | eingefügt | GS 31, 319 |
 
 [^1]: BGS 111.1
-[^2]: SR 832.10
-[^3]: BGS 823.5
-[^4]: BGS 162.1
-[^5]: GS 20, 545
-[^6]: Hinfällige Übergangsbestimmung
-[^7]: GS 20, 545
-[^8]: GS 24, 583
-[^9]: GS 24, 587
-[^10]: GS 22, 3
-[^11]: GS 19, 749
-[^12]: Die Änderungen sind im Gesetz über das Gesundheitswesen aufgenommen; sie werden hier nicht abgedruckt.
-[^13]: BGS 111.1
+[^2]: BGS 823.5
+[^3]: BGS 162.1
+[^4]: GS 20, 545
+[^5]: Hinfällige Übergangsbestimmung
+[^6]: GS 20, 545
+[^7]: GS 24, 583
+[^8]: GS 24, 587
+[^9]: GS 22, 3
+[^10]: GS 19, 749
+[^11]: Die Änderungen sind im Gesetz über das Gesundheitswesen aufgenommen; sie werden hier nicht abgedruckt.
+[^12]: BGS 111.1
