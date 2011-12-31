@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "171.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/122749/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/122752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22118"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ nachfolgende Ersatzmitglied zu bezeichnen beziehungsweise eine Nachwahl anzuordn
 leitung die Wahlakten. Der Rat erwahrt die Ergebnisse der Wahlen Wahlakten
 aufgrund des Berichts und Antrages des Regierungsrates.
 2 Mitglieder, deren Wahl angefochten ist, treten bei der Behandlung des Rekurses in den Ausstand.
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 1
 
@@ -133,7 +133,7 @@ kann Einschränkungen anordnen.22
 kann wegen Äusserungen in den Verhandlungen des Rates, der Geschäftsleitung oder einer Kommission strafrechtlich nicht verfolgt werden. Der Kantonsrat kann indessen die Immunität im Verfahren gemäss
 § 37 aufheben.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 3
 
@@ -184,8 +184,9 @@ Kantonsratsgesetz (KRG)
 geführt:45
 a. das Präsidium und die Vizepräsidien des Kantonsrates,
 b. die Mitglieder des Obergerichts, des Verwaltungsgerichts, des
-Sozialversicherungsgerichts und des Landwirtschaftsgerichts,
-c.46 die Mitglieder des Bankpräsidiums der Kantonalbank,
+Sozialversicherungsgerichts und des . . .48,
+46
+c. die Mitglieder des Bankpräsidiums der Kantonalbank,
 d.46 die Mitglieder und Ersatzmitglieder des Baurekursgerichts und
 des Steuerrekursgerichts.
 2 Sofern mehr Vorschläge gemacht werden, als Sitze zu vergeben
@@ -218,7 +219,7 @@ des Kantonsrates ab.
 und Antrag
 sammen mit seinem Bericht und Antrag.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 5
 
@@ -316,7 +317,7 @@ eine Behandlungsfrist von höchstens sechs Monaten zu.26
 3 Liegt der Bericht vor, kann der Kantonsrat das Postulat abschreiben oder vom Regierungsrat einen innert angemessener Frist zu erstellenden Ergänzungsbericht verlangen. Der Kantonsrat kann eine vom
 Bericht abweichende Stellungnahme abgeben. Das Verfahren ist damit beendet.22
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 7
 
@@ -407,7 +408,7 @@ zu Bericht und Antrag.
 innert 50 Tagen nach dem Beschluss über die vorläufige Unterstützung
 durch den Kantonsrat oder nach Einreichung des Begehrens des
 Regierungsrates.
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 9
 
@@ -499,7 +500,7 @@ d. im Einvernehmen mit dem für die Dienstaufsicht zuständigen
 Organ in der Verwaltung Besichtigungen vornehmen,
 e.22 Sachverständige zu Befragungen beiziehen oder bei ihnen Gutachten in Auftrag geben sowie Augenscheine vornehmen,
 f.22 Vertretungen interessierter Kreise anhören,
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 11
 
@@ -582,7 +583,7 @@ des § 34 i dieses Gesetzes nach den Bestimmungen der Zivilprozessordnung13.
 forderlich, dass die Mitglieder des Regierungsrates und die Personen
 aus der Verwaltung vom Amtsgeheimnis entbunden werden. Aktenherausgabe und Aussagen können nicht mit dem Hinweis auf das
 Amtsgeheimnis verweigert werden.
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 13
 
@@ -668,7 +669,7 @@ der anwesenden Mitglieder die Immunität aufgehoben hat.
 des Regierungsrates stellen.
 3 Die geschädigte Person kann ein entsprechendes Begehren einreichen, das dem Rat mit einem Antrag der Geschäftsleitung unterbreitet wird.22
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 15
 
@@ -750,7 +751,7 @@ rungsrates.
 Petitionen, Aufsichtseingaben über die kantonale Verwaltung und die AufsichtsRechtspflege sowie Ausstandsbegehren gegen Mitglieder des Regie- eingaben;
 Ausstandsrungsrates, des Verwaltungsgerichts und des Sozialversicherungsgerichts begehren
 entgegen.45
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 17
 
@@ -828,7 +829,7 @@ Auswirkungen oder ein Globalbudget berät, informiert die Finanzkommission über
 zustimmen, geht das Geschäft mit den Bemerkungen der Finanzkommission an die zuständige Kommission zurück. Hält diese an ihren
 Anträgen fest, berät der Kantonsrat beide Anträge.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 19
 
@@ -919,7 +920,7 @@ ihrer Tätigkeit. Dieser setzt sich zusammen aus einem Grundbetrag
 und einem Zuschlag für jedes Fraktionsmitglied.
 2 Der Rat setzt die Entschädigung fest6.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 21
 
@@ -1028,7 +1029,7 @@ seit 1. April 2008.
 39 Fassung gemäss G über die Information und den Datenschutz vom 12. Februar 2007 (OS 62, 121; ABl 2005, 1283). In Kraft seit 1. Oktober 2008 (OS 63,
 317).
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 23
 
@@ -1054,5 +1055,6 @@ In Kraft seit 1. Januar 2011.
 der Baurekurskommissionen unter das Verwaltungsgericht vom 13. September 2010 (OS 65, 953; ABl 2010, 266). In Kraft seit 1. Januar 2011.
 47 Eingefügt durch G vom 17. Januar 2011 (OS 66, 325; ABl 2010, 2348). In Kraft
 seit 1. Mai 2011.
+48 Aufgehoben durch G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Januar 2012.
 
 24
