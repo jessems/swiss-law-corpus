@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "833.311"
 title: "Verordnung über die berufliche Vorsorge"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/833.311/versions/753/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/833.311/versions/1137/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1006"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die berufliche Vorsorge
 
-Vom 19.12.1983 (Stand 01.09.2005)
+Vom 19.12.1983 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -23,23 +23,23 @@ beschliesst:
 
 ###### § 1 \*
 
-<sup>1</sup> Die Aufsicht über Personalvorsorgeeinrichtungen, die von Bundesrechts wegen (Art. 61 Abs. 1 BVG, Art. 89<sup>bis</sup> Abs. 6 ZGB) der kantonalen Aufsicht unterliegen, wird durch das kantonale Amt für berufliche Vorsorge und Stiftungsaufsicht (Amt) ausgeübt.
+<sup>1</sup> Die Aufsicht über Personalvorsorgeeinrichtungen, die von Bundesrechts wegen (Art. 61 Abs. 1 BVG, Art. 89<sup>bis</sup> Abs. 6 ZGB) der kantonalen Aufsicht unterliegen, wird durch die BVG- und Stiftungsaufsicht Aargau (BVSA) ausgeübt. \*
 
 ###### § 2
 
-<sup>1</sup> Das Amt ist dem Departement Volkswirtschaft und Inneres angegliedert. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Es erfüllt die der kantonalen Aufsichtsbehörde im BVG, seinen Ausführungsbestimmungen und im ZGB übertragenen Aufgaben und führt das kantonale Register für die berufliche Vorsorge.
+<sup>2</sup> Die BVSA erfüllt die der kantonalen Aufsichtsbehörde im BVG und seinen Ausführungsbestimmungen sowie im ZGB übertragenen Aufgaben und führt das kantonale Register für die berufliche Vorsorge. \*
 
 ###### § 3
 
 <sup>1</sup> Die Vorsorgeeinrichtungen haben der kantonalen Aufsichtsbehörde spätestens sechs Monate nach Abschluss des Geschäftsjahres unaufgefordert den jährlichen Bericht mit den notwendigen Unterlagen zur Kontrolle einzureichen.
 
-<sup>2</sup> Das Amt kann für die Berichterstattung die Verwendung bestimmter Formulare vorschreiben. \*
+<sup>2</sup> Die BVSA kann für die Berichterstattung die Verwendung bestimmter Formulare vorschreiben. \*
 
 ###### § 4
 
-<sup>1</sup> Das Amt erhebt für seine Tätigkeit nach Massgabe des Aufwandes folgende Gebühren: \*
+<sup>1</sup> Die BVSA erhebt für ihre Tätigkeit nach Massgabe des Aufwandes folgende Gebühren: \*
 
 - a) \* eine jährliche Grundgebühr für die Ausübung der Aufsicht bei einem Bruttovermögen (ohne Rückkaufswerte von Versicherungen)
   -  bis Fr. 100'000.–
@@ -104,6 +104,11 @@ Bd. 11 S. 127
 | 25.09.2002 | 01.01.2003 | Ingress | geändert | 2002 S. 425 |
 | 25.09.2002 | 01.01.2003 | § 1 | totalrevidiert | 2002 S. 425 |
 | 10.08.2005 | 01.09.2005 | § 2 Abs. 1 | geändert | 2005 S. 444 |
+| 29.06.2011 | 01.01.2012 | § 1 Abs. 1 | geändert | 2011/4-05 |
+| 29.06.2011 | 01.01.2012 | § 2 Abs. 1 | aufgehoben | 2011/4-05 |
+| 29.06.2011 | 01.01.2012 | § 2 Abs. 2 | geändert | 2011/4-05 |
+| 29.06.2011 | 01.01.2012 | § 3 Abs. 2 | geändert | 2011/4-05 |
+| 29.06.2011 | 01.01.2012 | § 4 Abs. 1 | geändert | 2011/4-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -112,9 +117,14 @@ Bd. 11 S. 127
 | Erlass | 19.12.1983 | 01.01.1984 | Erstfassung | Bd. 11 S. 127 |
 | Ingress | 25.09.2002 | 01.01.2003 | geändert | 2002 S. 425 |
 | § 1 | 25.09.2002 | 01.01.2003 | totalrevidiert | 2002 S. 425 |
+| § 1 Abs. 1 | 29.06.2011 | 01.01.2012 | geändert | 2011/4-05 |
 | § 2 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 444 |
+| § 2 Abs. 1 | 29.06.2011 | 01.01.2012 | aufgehoben | 2011/4-05 |
+| § 2 Abs. 2 | 29.06.2011 | 01.01.2012 | geändert | 2011/4-05 |
 | § 3 Abs. 2 | 14.07.1999 | 01.09.1999 | eingefügt | 1999 S. 175 |
+| § 3 Abs. 2 | 29.06.2011 | 01.01.2012 | geändert | 2011/4-05 |
 | § 4 Abs. 1 | 14.07.1999 | 01.09.1999 | geändert | 1999 S. 175 |
+| § 4 Abs. 1 | 29.06.2011 | 01.01.2012 | geändert | 2011/4-05 |
 | § 4 Abs. 1, lit. a) | 14.07.1999 | 01.09.1999 | geändert | 1999 S. 175 |
 | § 4 Abs. 1, lit. a<sup>bis</sup>) | 14.07.1999 | 01.09.1999 | geändert | 1999 S. 175 |
 | § 4 Abs. 1, lit. b) | 14.07.1999 | 01.09.1999 | geändert | 1999 S. 175 |
