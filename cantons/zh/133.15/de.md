@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "133.15"
 title: "Verordnung über die Abschreibungen nach betriebswirtschaftlichen Gesichtspunkten"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/120671/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/120675/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21841"
 format: "pdf"
 ---
@@ -14,36 +14,33 @@ Abschreibung nach betriebswirtschaftlichen Gesichtspunkten
 133.15
 
 Verordnung
-über die Abschreibungen nach betriebswirtschaftlichen Gesichtspunkten (BAV)10
+über die Abschreibungen nach betriebswirtschaftlichen Gesichtspunkten (BAV)12
 (vom 30. Juli 1999)1
 Die Direktion der Justiz und des Innern,
 gestützt auf § 137 Abs. 2 des Gemeindegesetzes vom 6. Juni 19262,
 verfügt:
 § 1. 1 Für die in den Anhängen aufgeführten Aufgabenbereiche Geltungsbereich
 können planmässige lineare Abschreibungen vorgenommen werden.
-Die Abschreibungen richten sich unter Vorbehalt dieser Verordnung10
-nach den in den Anhängen aufgeführten Regelungen in der jeweils geltenden Fassung.8
-2 Gemeindebetriebe, die nach dieser Verordnung10 linear abschreiben wollen, bedürfen der Führung eines Spezialfinanzierungskontos.
+Die Abschreibungen richten sich unter Vorbehalt dieser Verordnung12
+nach den in den Anhängen aufgeführten Regelungen in der jeweils geltenden Fassung.10
+2 Gemeindebetriebe, die nach dieser Verordnung12 linear abschreiben wollen, bedürfen der Führung eines Spezialfinanzierungskontos.
 Vorbehalten bleiben die Aufgabenbereiche gemäss Anhang 3.
-3 Zweckverbände, die nach dieser Verordnung10 linear abschreiben
+3 Zweckverbände, die nach dieser Verordnung12 linear abschreiben
 wollen, müssen die Voraussetzungen nach § 131 Abs. 3 des Gemeindegesetzes2 erfüllen und das Verwaltungsvermögen mindestens teilweise
 mit Fremdkapital finanziert haben.
-§ 2. 1 Abschreibungsbasis bilden unter Vorbehalt übergeordneten BemessungsRechts die Nettoinvestitionen der einzelnen Anlagen oder Anlagen- grundlage
+§ 2. 1 Abschreibungsbasis bilden unter Vorbehalt übergeordneten BemessungsRechts die Nettoinvestitionen der einzelnen Anlagen oder Anlagenteile. grundlage
 linearen
-teile. Die Nettoinvestitionen entsprechen den um die Investitions- der
+Die Nettoinvestitionen entsprechen den um die Investitionseinnahmen der
 Abschreibungen
-einnahmen gekürzten Bruttoinvestitionen. Die Anschaffungs- oder
-Herstellungskosten bilden die Bruttoinvestitionen. Nachträgliche Investitionseinnahmen sind jährlich auf die Anlagen oder Anlagenteile
-aufzuteilen, wobei grundsätzlich die Abschreibungsbasis massgebend
-ist.
+gekürzten Bruttoinvestitionen. Die Anschaffungs- oder Herstellungskosten bilden die Bruttoinvestitionen. Nachträgliche Investitionseinnahmen sind jährlich auf die Anlagen oder Anlagenteile aufzuteilen,
+wobei grundsätzlich die Abschreibungsbasis massgebend ist.
 2 Der jährliche Abschreibungsbetrag ergibt sich aus der gleichmässigen Verteilung des Wertes der Abschreibungsbasis auf die Nutzungsdauer nach den in den Anhängen aufgeführten Regelungen.
 3 Soweit nach übergeordnetem Recht die Substanzerhaltung von
 Anlagen vorgeschrieben wird und in der Vergangenheit ausgerichtete
-Investitionsbeiträge künftig entfallen, sind im Umfang des dadurch
-entstehenden Finanzierungsbedarfs Reserven zu bilden und als solche
-zu kennzeichnen.
+Investitionsbeiträge künftig entfallen, sind im Umfang des dadurch entstehenden Finanzierungsbedarfs Reserven zu bilden und als solche zu
+kennzeichnen.
 
-1. 1. 10 - 67
+1. 1. 12 - 75
 
 1
 
@@ -86,16 +83,8 @@ aktuellen Restbuchwert auszuscheiden und linear abzuschreiben. Die
 verbleibenden Restbuchwerte können je zum halben Abschreibungssatz gemäss § 137 Abs. 2 des Gemeindegesetzes2 linear oder weiterhin
 degressiv abgeschrieben werden.
 3 Über den Wechsel der Abschreibungsmethode ist Beschluss zu
-fassen und dem Gemeindeamt9 sowie dem Bezirksrat Mitteilung zu
+fassen und dem Gemeindeamt11 sowie dem Bezirksrat Mitteilung zu
 machen.
-
-Neubewertung
-von Verteilanlagen der
-Elektrizitätsversorgung
-
-§ 5 a.7 1 Für Verteilanlagen der Elektrizitätsversorgung kann beim
-Wechsel der Abschreibungsmethode eine Neubewertung der Anlagen
-und Anlagenteile erfolgen.
 
 2
 
@@ -103,38 +92,37 @@ Abschreibung nach betriebswirtschaftlichen Gesichtspunkten
 
 133.15
 
-2 An Stelle des Restbuchwertes nach § 137 Abs. 2 des Gemeindegesetzes2 können die Anlagen und Anlagenteile zu dem Wert bewertet
+§ 5 a.9 1 Für Verteilanlagen der Elektrizitätsversorgung kann beim Neubewertung
+Wechsel der Abschreibungsmethode eine Neubewertung der Anlagen von Verteilanlagen der
+und Anlagenteile erfolgen.
+Elektrizitäts2 An Stelle des Restbuchwertes nach § 137 Abs. 2 des Gemeinde- versorgung
+gesetzes2 können die Anlagen und Anlagenteile zu dem Wert bewertet
 werden, der sich ergibt, wenn an Stelle der degressiven oder der bewilligten linearen Abschreibung seit Anschaffung oder Erstellung der
-Anlagen und Anlagenteile betriebswirtschaftliche Abschreibungen
-vorgenommen worden wären.
-
-§ 5 b.11 1 Als Anlagen im Sinne dieses Paragrafen gelten kommu- Wohnbaunale Bauten der Wohnbauförderung sowie Land, das die Gemeinde förderung
-zur Erstellung solcher Bauten im Baurecht erhalten oder abgegeben
-hat.
-2 Die Gemeinden erfassen Anlagen in folgenden Fällen als Verwaltungsvermögen und schreiben die Erstellungskosten gemäss § 23
-Abs. 3 Satz 1 der Wohnbauförderungsverordnung vom 1. Juni 2005
-(WBFV)4 ab:
+Anlagen und Anlagenteile betriebswirtschaftliche Abschreibungen vorgenommen worden wären.
+§ 5 b.13 1 Als Anlagen im Sinne dieses Paragrafen gelten kommu- Wohnbaunale Bauten der Wohnbauförderung sowie Land, das die Gemeinde zur förderung
+Erstellung solcher Bauten im Baurecht erhalten oder abgegeben hat.
+2 Die Gemeinden erfassen Anlagen in folgenden Fällen als Verwaltungsvermögen und schreiben die Erstellungskosten gemäss § 23 Abs. 3
+Satz 1 der Wohnbauförderungsverordnung vom 1. Juni 2005 (WBFV)6
+ab:
 a. Der Kanton gewährte für die Anlage gestützt auf § 8 des Gesetzes
 über die Wohnbau- und Wohneigentumsförderung vom 7. Juni 2004
-(WBFG)3 einen Staatsbeitrag.
+(WBFG)5 einen Staatsbeitrag.
 b. Die Gemeinde erbringt für die Anlage Leistungen in einem Umfang, der die Mietzinse in einer lit. a vergleichbaren Wirkung vergünstigt.
 3 Hat ein Dritter der Gemeinde Land im Baurecht abgegeben und
 erstellt die Gemeinde darauf als Bauberechtigte Bauten der Wohnbauförderung, werden die Erstellungskosten nach § 23 Abs. 3 Satz 3
-WBFV4 abgeschrieben. Ist ein Grundstück der Gemeinde mit einem
+WBFV6 abgeschrieben. Ist ein Grundstück der Gemeinde mit einem
 Baurecht belastet, das der Wohnbauförderung dient, so entfallen nach
-§ 23 Abs. 1 WBFV4 in Verbindung mit Art. 957–964 OR5 die Abschreibungen.
+§ 23 Abs. 1 WBFV6 in Verbindung mit Art. 957–964 OR7 die Abschreibungen.
 4 Bei der buchungsmässigen Erfassung der Anlagen können neben
-den Anforderungen gemäss WBFG3 und WBFV4 insbesondere die Bestimmungen dieser Verordnung über die Führung eines Spezialfinanzierungskontos gemäss § 1 Abs. 2 und der Verbuchung gemäss §§ 2 ff.
+den Anforderungen gemäss WBFG5 und WBFV6 insbesondere die Bestimmungen dieser Verordnung über die Führung eines Spezialfinanzierungskontos gemäss § 1 Abs. 2 und der Verbuchung gemäss §§ 2 ff.
 angewendet werden. In diesem Fall gilt als Zinssatz gemäss § 27 Abs. 3
-der Verordnung über den Gemeindehaushalt vom 26. September 19842
+der Verordnung über den Gemeindehaushalt vom 26. September 19843
 der Referenzzinssatz des eidgenössischen Mietrechts.
 5 Die Gemeinde führt über die Anlagen ein Verzeichnis mit allen
 wesentlichen Angaben, insbesondere über den Beschluss des zuständigen Gemeindeorgans sowie Art, Höhe, Gegenstand und Wirkungen
 der Leistungen.
-§ 6. Die einzelnen Anlagen oder Anlagenteile sind in einer An- Anlagekartei
-lagekartei zu führen. Die Anlagekartei enthält alle für eine ordnungsgemässe Abschreibung erforderlichen Angaben. Das Gemeindeamt9
-regelt die Einzelheiten.
-1. 1. 10 - 67
+
+1. 1. 12 - 75
 
 3
 
@@ -142,38 +130,49 @@ regelt die Einzelheiten.
 
 Abschreibung nach betriebswirtschaftlichen Gesichtspunkten
 
+Neubewertung
+der Anlagen der
+Alters- und
+Pflegeheime
+
+§ 5 c.14 1 Für Anlagen der Alters- und Pflegeheime kann beim
+Wechsel der Abschreibungsmethode eine Neubewertung der Anlagen
+und Anlagenteile erfolgen.
+2 Anstelle des Restbuchwertes nach § 137 Abs. 2 des Gemeindegesetzes2 können die Anlagen und Anlagenteile zu dem Wert bewertet
+werden, der sich ergibt, wenn seit Anschaffung oder Erstellung betriebswirtschaftliche Abschreibungen vorgenommen worden wären. In diesem Fall ist für die seit 1986 erstellten Anlagen die Neubewertung nach
+effektiven Anschaffungs- und Herstellkosten zwingend.
+
+Neubewertung
+der Anlagen der
+Spitäler
+
+§ 5 d.14 1 Für Anlagen der Spitäler kann beim Wechsel der Abschreibungsmethode eine Neubewertung der Anlagen und Anlagenteile erfolgen.
+2 Anstelle des Restbuchwertes nach § 137 Abs. 2 des Gemeindegesetzes2 können die Anlagen und Anlagenteile zu dem Wert bewertet
+werden,
+a. der sich für die Kostenanteile des Kantons und der Gemeinden
+gemäss §§ 29 und 30 Spitalplanungs- und -finanzierungsgesetz vom
+2. Mai 20114 ergibt, oder
+b. der sich ergibt, wenn seit Anschaffung oder Erstellung betriebswirtschaftliche Abschreibungen vorgenommen worden wären. In
+diesem Fall ist für die seit 1986 erstellten Anlagen die Neubewertung nach effektiven Anschaffungs- und Herstellkosten zwingend.
+
+Anlagekartei
+
+§ 6. Die einzelnen Anlagen oder Anlagenteile sind in einer Anlagekartei zu führen. Die Anlagekartei enthält alle für eine ordnungsgemässe Abschreibung erforderlichen Angaben. Das Gemeindeamt11
+regelt die Einzelheiten.
+
 Abschreibungstabelle
 
 § 7. Die Ergebnisse der Abschreibung sind für jeden in den Anhängen aufgeführten Bereich in einer Abschreibungstabelle darzustellen, welche im Anhang zur Jahresrechnung wiederzugeben ist. Das
-Gemeindeamt9 regelt die Einzelheiten.
+Gemeindeamt11 regelt die Einzelheiten.
 
 Übergangsbestimmungen
 
 § 8. Die von der Direktion des Innern erteilten Bewilligungen zur
-Vornahme betriebswirtschaftlicher Abschreibungen und die darin
-festgelegten Ansätze gelten weiterhin. Sie treten per 31. Dezember
-2004 ausser Kraft.
-§ 9. Diese Verordnung10 tritt am 1. Januar 2000 in Kraft.
+Vornahme betriebswirtschaftlicher Abschreibungen und die darin festgelegten Ansätze gelten weiterhin. Sie treten per 31. Dezember 2004
+ausser Kraft.
+§ 9. Diese Verordnung12 tritt am 1. Januar 2000 in Kraft.
 
 Inkrafttreten
-
-Übergangsbestimmung zur Änderung vom 10. Februar 2006
-(OS 61, 72)
-Wurde bei Alterswohnungen bereits vor Inkrafttreten dieser Verordnungsänderung begonnen, sie nach betriebswirtschaftlichen Gesichtspunkten abzuschreiben, so sind die Abschreibungssätze des neuen Anhangs 3 erstmals im Rechnungsjahr 2007 anzuwenden.
-
-Übergangsbestimmung zur Änderung vom 9. Dezember 2009
-(OS 64, 897)
-Die Gemeinden ordnen die Anlagen der Wohnbauförderung spätestens per 1. Januar 2011 gemäss § 5 b Abs. 2 dieser Verordnung dem
-Verwaltungsvermögen zu.
-
-1
-
-OS 55, 513.
-LS 131.1.
-3 LS 841.
-4 LS 841.1.
-5 SR 220.
-2
 
 4
 
@@ -181,19 +180,41 @@ Abschreibung nach betriebswirtschaftlichen Gesichtspunkten
 
 133.15
 
-6
+Übergangsbestimmung zur Änderung vom 10. Februar 2006
+(OS 61, 72; ABl 2006, 213)
+Wurde bei Alterswohnungen bereits vor Inkrafttreten dieser Verordnungsänderung begonnen, sie nach betriebswirtschaftlichen Gesichtspunkten abzuschreiben, so sind die Abschreibungssätze des neuen Anhangs 3 erstmals im Rechnungsjahr 2007 anzuwenden.
 
-Fassung gemäss Vfg. vom 5. Dezember 2000 (OS 56, 432). In Kraft seit 1. Januar 2001.
-7 Eingefügt durch Vfg. vom 8. März 2001 (OS 56, 499). In Kraft seit 1. Januar
+Übergangsbestimmung zur Änderung vom 9. Dezember 2009
+(OS 64, 897)
+Die Gemeinden ordnen die Anlagen der Wohnbauförderung spätestens per 1. Januar 2011 gemäss § 5b Abs. 2 dieser Verordnung dem
+Verwaltungsvermögen zu.
+
+1
+
+OS 55, 513.
+LS 131.1.
+3 LS 133.1.
+4 LS 813.20.
+5 LS 841.
+6 LS 841.1.
+7 SR 220.
+8 Fassung gemäss Vfg. vom 5. Dezember 2000 (OS 56, 432). In Kraft seit 1. Januar 2001.
+9 Eingefügt durch Vfg. vom 8. März 2001 (OS 56, 499). In Kraft seit 1. Januar
 2001.
-8 Fassung gemäss Vfg. vom 8. März 2001 (OS 56, 499). In Kraft seit 1. Januar
+10 Fassung gemäss Vfg. vom 8. März 2001 (OS 56, 499). In Kraft seit 1. Januar
 2001.
-9 Fassung gemäss Vfg. vom 9. April 2003 (OS 58, 90). In Kraft seit 1. Mai 2003.
-10 Fassung gemäss Vfg. vom 10. Februar 2006 (OS 61, 72; ABl 2006, 213). In
+11 Fassung gemäss Vfg. vom 9. April 2003 (OS 58, 90). In Kraft seit 1. Mai 2003.
+12 Fassung gemäss Vfg. vom 10. Februar 2006 (OS 61, 72; ABl 2006, 213). In
 Kraft seit 1. März 2006.
-11 Eingefügt durch Vfg. vom 9. Dezember 2009 (OS 64, 897; ABl 2009, 2480). In
+13 Eingefügt durch Vfg. vom 9. Dezember 2009 (OS 64, 897; ABl 2009, 2480). In
 Kraft seit 1. Januar 2009.
-1. 1. 10 - 67
+14 Eingefügt durch Vfg. vom 26. August 2011 (OS 66, 851; ABl 2011, 2852). In
+Kraft seit 1. Januar 2012.
+15 Fassung gemäss Vfg. vom 26. August 2011 (OS 66, 851; ABl 2011, 2852). In
+Kraft seit 1. Januar 2012.
+2
+
+1. 1. 12 - 75
 
 5
 
@@ -201,27 +222,30 @@ Kraft seit 1. Januar 2009.
 
 Abschreibung nach betriebswirtschaftlichen Gesichtspunkten
 
-Anhang 1
+Anhang 115
+Spezialfinanzierte Aufgabenbereiche mit Branchenregelung
+(§ 1 Abs. 1 und 2)
 Aufgrund der nachfolgend aufgeführten Branchenregelungen können
 lineare Abschreibungen erfolgen:
-Abwasserentsorgung
+1. Abwasserentsorgung15
 Fachorganisation für Entsorgung und Strassenunterhalt, FES
-Richtlinie 3.04.01, Ausgabe 1991, Anhang 3.1
-Hinweise zur kalkulatorischen Einsatz- und Nutzungsdauer von Bauten, Maschinen und Mobilien.
-Elektrizitätsversorgung
+Verband Schweizer Abwasser- und Gewässerschutzfachleute, VSA
+Richtlinie über die Finanzierung auf Gemeinde- und Verbandsebene
+(Erläuterungen, Modul 1, Punkt C), VSA/FES, 1994.
+2. Elektrizitätsversorgung15
 Verband Schweizerischer Elektrizitätswerke, VSE
-Handbuch für das betriebliche Rechnungswesen von Elektrizitätswerken, 2.6d-99, 1. Auflage 1999.
-Gasversorgung
+Handbuch für das betriebliche Rechnungswesen von Elektrizitätsunternehmen, Auflage 2.1, 2004.
+3. Gasversorgung
 Auf die Abschreibung von Anlagen der Gasversorgung findet die
 Branchenregelung der Wasserversorgung sinngemäss Anwendung.
-Verkehrsbetriebe und Transportunternehmungen im Rahmen
+4. Verkehrsbetriebe und Transportunternehmungen im Rahmen
 des Ortsverkehrs
 Verordnung des EVED über das Rechnungswesen der konzessionierten Transportunternehmungen vom 18. Dezember 1995 (REVO),
 SR 742.221.
-Wasserversorgung
+5. Wasserversorgung15
 Schweizerischer Verein des Gas- und Wasserfaches, SVGW
-Wegleitung für die Gestaltung des Rechnungswesens von Wasserversorgungen, 23 d/f, Ausgabe 1981; Zürich, 16. Oktober 1980, Anhang 4,
-Abschreibungen für Wasserversorgungsanlagen.
+Empfehlung zur Finanzierung der Wasserversorgung; W1006 (in Kraft
+seit 1. Januar 2009, Kapitel 4.2.2.1).
 
 6
 
@@ -229,23 +253,24 @@ Abschreibung nach betriebswirtschaftlichen Gesichtspunkten
 
 133.15
 
-Anhang 2
+Anhang 215
+Spezialfinanzierte Aufgabenbereiche ohne Branchenregelung
+(§ 1 Abs. 1 und 2)
 Mangels Branchenregelungen sind folgende Vorgaben entsprechend
 anzuwenden:
 Fernwärmeversorgung
 Die Abschreibungen richten sich nach den Vorgaben des Kantons
-Zürich, Baudirektion; AWEL, Amt für Abfall, Wasser, Energie und Luft
-(Anhang 2.1).
+Zürich, Baudirektion; AWEL, Amt für Abfall, Wasser, Energie und
+Luft (Anhang 2.1).
 Anlagen der Kehrichtverbrennung und der Kehrichtentsorgung
 Die Abschreibungen richten sich nach den Vorgaben des Kantons
-Zürich, Baudirektion; AWEL, Amt für Abfall, Wasser, Energie und Luft:
-Einheitliches Rechnungsmodell für Kehrichtverbrennungsanlagen,
-Schlussbericht, September 1997 (Anhang 2.2).
+Zürich, Baudirektion; AWEL, Amt für Abfall, Wasser, Energie und
+Luft: Einheitliches Rechnungsmodell für Kehrichtverbrennungsanlagen, Schlussbericht, September 1997 (Anhang 2.2).
 Parkhäuser
 Parkhäuser sind entsprechend einer Nutzungsdauer von 25 Jahren
 abzuschreiben. Für Grundstücke gilt § 2 Abs. 5 BAV.
 
-1. 1. 10 - 67
+1. 1. 12 - 75
 
 7
 
@@ -281,7 +306,6 @@ Abschreibungssatz
 2%
 
 Anhang 2.23
-
 Anlagen der Kehrichtverbrennung und Kehrichtentsorgung
 Anlagekategorie
 
@@ -313,117 +337,17 @@ bis 5 Jahre
 5 bis 10 Jahre 10%
 über 10 Jahre 6%
 
-133.15
-
 Abschreibung nach betriebswirtschaftlichen Gesichtspunkten
-
-Anhang 37
-1. Alterswohnungen, Alters- und Pflegeheime
-Die Gemeinden legen Aktivierungsgrenzen wie folgt fest:
-a. für Einzelgüterinvestitionen bei höchstens Fr. 5 000,
-b. für Massgüterinvestitionen bei höchstens Fr. 20 000.
-Anlagekategorie
-
-Nutzungsdauer
-
-1.1 Grundstücke
-100 Jahre
-1.2 Gebäude
-33 Jahre
-1.3 Immobile Kulturgüter,
-Kunst am Bau
-33 Jahre
-1.4 Umgebungsarbeiten,
-Gartenanlagen
-20 Jahre
-1.5 Energieverteilungsanlagen
-20 Jahre
-1.6 Heizung und Sanitärinstallationen
-20 Jahre
-1.7 Notstrom- und
-Brandschutzanlagen
-10 Jahre
-1.8 Glasfasernetze
-10 Jahre
-1.9 Lagereinrichtungen
-10 Jahre
-1.10 Laboreinrichtungen
-10 Jahre
-1.11 Mobiliar (Möbel, mobile
-Beleuchtungskörper usw.)
-10 Jahre
-1.12 Maschinen, Instrumente,
-Apparate, Werkzeuge
-10 Jahre
-1.13 Medizinische Geräte
-10 Jahre
-1.14 Last- und Nutzfahrzeuge
-über 3,5 t
-10 Jahre
-1.15 Mobile Kulturgüter
-10 Jahre
-1.16 Büromaschinen
-(z. B. Fotokopierer)
-5 Jahre
-1.17 Telekommunikationseinrichtungen
-5 Jahre
-1.18 Server
-5 Jahre
-1.19 Personenwagen, Last- und
-Nutzfahrzeuge bis 3,5 t
-5 Jahre
-1.20 Personalcomputer einschliesslich
-Zubehör und Peripherie
-3 Jahre
-1. 1. 10 - 67
-
-Abschreibungssatz
-
-1%
-3%
-3%
-5%
-5%
-5%
-10%
-10%
-10%
-10%
-10%
-10%
-10%
-10%
-10%
-20%
-20%
-20%
-20%
-33,3%
-9
 
 133.15
 
-Abschreibung nach betriebswirtschaftlichen Gesichtspunkten
-
-Anlagekategorie
-
-1.21 Software
-1.22 Mietwäsche, Textilien
-1.23 Geschirr
-
-Nutzungsdauer
-
-3 Jahre
-3 Jahre
-3 Jahre
-
-Abschreibungssatz
-
-33,3%
-33,3%
-33,3%
-
-2. Anlagen der Informatik und Telekommunikation
+Anhang 315
+Weitere Aufgabenbereiche
+(§ 1 Abs. 1 und 2)
+1. Alters- und Pflegeheime, Alterswohnungen15
+Koordinationsgruppe Langzeitpflege Schweiz (KGL)
+Handbuch Anlagebuchhaltung für Alters- und Pflegeheime 2011.
+2. Informatikanlagen der Verwaltung15
 Anlagekategorie
 
 Nutzungsdauer
@@ -444,9 +368,53 @@ Abschreibungssatz
 
 20%
 
-Übergangsbestimmung zur Änderung vom 10. Februar 2006
-(OS 61, 72; ABl 2006, 213)
-Wurde bei Alterswohnungen bereits vor Inkrafttreten dieser Verordnungsänderung begonnen, sie nach betriebswirtschaftlichen Gesichtspunkten abzuschreiben, so sind die Abschreibungssätze des neuen
-Anhangs 3 erstmals im Rechnungsjahr 2007 anzuwenden.
+3. Telekommunikationsversorgung14
+Anlagekategorie
+
+Nutzungsdauer
+
+Abschreibungssatz
+
+3.1
+3.2
+3.3
+3.4
+3.5
+
+15 Jahre
+5 Jahre
+20 Jahre
+25 Jahre
+50 Jahre
+
+6,67%
+20,00%
+5,00%
+4,00%
+2,00%
+
+Glasfaserleitungen
+Informatikanlagen (Elektronik)
+Betriebseinrichtungen
+Gebäude
+Leitungsnetze
+(Kabelkanäle, Rohranlagen)
+
+4. Spitäler14
+H+ Die Spitäler der Schweiz (vormals VESKA)
+Kosten- und Leistungsrechnung der schweizerischen Krankenhäuser,
+3. Auflage 1992.
+
+1. 1. 12 - 75
+
+9
+
+133.15
+
+Abschreibung nach betriebswirtschaftlichen Gesichtspunkten
+
+5. Spitex14
+Spitex Verband Schweiz
+Finanzmanual – Das Handbuch zum Rechnungswesen, 3., überarbeitete Auflage, 2011.
 
 10
