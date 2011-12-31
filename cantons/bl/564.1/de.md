@@ -3,89 +3,81 @@ jurisdiction: "BL"
 number: "564.1"
 title: "Verordnung über den Vollzug der eidgenössischen Preisvorschriften"
 lang: "de"
-version: "1987-05-01"
-source: "https://www.lexfind.ch/tolv/7841/de"
+version: "2012-01-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/564.1/versions/566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2149"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 564.1
 
-Verordnung
-über den Vollzug der eidgenössischen Preisvorschriften
-Vom 31. März 1987
+Verordnung<br>über den Vollzug der eidgenössischen Preisvorschriften
+
+Vom 31.03.1987 (Stand 01.01.2012)
+
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1], beschliesst:
+
+###### § 1 Gegenstand
+
+<sup>1</sup> Diese Verordnung regelt den Vollzug der folgenden Bundesvorschriften im Kanton:
+
+- a. Vorschriften über geschützte Warenpreise des Bundesgesetzes vom 21. Dezember 1960[^2] über geschützte Warenpreise und die Preisausgleichskasse für Eier und Eiprodukte,
+- b. Preisüberwachungsgesetz vom 20. Dezember 1985[^3];
+- c. Vorschriften über die Preisbekanntgabe des Bundesgesetzes vom 19. Dezember 1986[^4] gegen den unlauteren Wettbewerb;
+- d. Verordnung vom 11. Dezember 1978[^5] über die Bekanntgabe von Preisen.
+
+###### § 2 Kantonale Preiskontrollstelle
+
+<sup>1</sup> Das Amt für Gewerbe, Handel und Industrie[^6] übt die Funktion der kantonalen Preiskontrollstelle aus. Es sorgt für die Verbindung zwischen den eidgenössischen und kommunalen Stellen und vollzieht die Vorschriften gemäss § 1 Buchstaben c und d.
+
+###### § 3 Aufgaben der Gemeinden
+
+<sup>1</sup> Die Gemeinden unterhalten örtliche Kontrollstellen. Diese führen die von der eidgenössischen Preiskontrollstelle angeordneten Erhebungen durch und wirken bei den vom Preisüberwacher verlangten Abklärungen mit.
+
+###### § 4 Auskunftspflicht
+
+<sup>1</sup> Den kommunalen Preiskontrolleuren ist der Zutritt zu den Geschäfts- und Lagerräumen zu gewähren. Es sind ihnen alle erforderlichen Auskünfte zu erteilen und die notwendigen Unterlagen zur Verfügung zu stellen.
+
+###### § 5 Schweigepflicht
+
+<sup>1</sup> Die kommunalen Preiskontrolleure unterstehen dem Amtsgeheimnis.
+
+###### § 6 Strafverfolgung
+
+<sup>1</sup> Soweit nicht das Bundesgesetz vom 22. März 1974[^7] über das Verwaltungsstrafrecht anwendbar ist, werden Widerhandlungen gegen die eidgenössischen Preisvorschriften nach den Bestimmungen der Schweizerischen Strafprozessordnung[^8] verfolgt. \*
+
+<sup>2</sup> Die Kontrollorgane der Gemeinden melden Widerhandlungen dem Kantonalen Amt für Industrie, Gewerbe und Arbeit (KIGA). Dieses erstattet Strafanzeige bei der Staatsanwaltschaft. \*
+
+<sup>3</sup> Ist das Verschulden des Täters besonders gering oder sind die Folgen der Tat ganz unbedeutend, so kann das Amt für Gewerbe, Handel und Industrie[^9] von einer Verzeigung Umgang nehmen und eine Verwarnung aussprechen.
+
+###### § 7 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Mai 1987 in Kraft.
 
 GS 29.404
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841, beschliesst:
-§1
-Gegenstand
-Diese Verordnung regelt den Vollzug der folgenden Bundesvorschriften im Kanton:
-a. Vorschriften über geschützte Warenpreise des Bundesgesetzes vom 21. Dezember 19602 über geschützte Warenpreise und die Preisausgleichskasse für
-Eier und Eiprodukte,
-b. Preisüberwachungsgesetz vom 20. Dezember 19853;
-c. Vorschriften über die Preisbekanntgabe des Bundesgesetzes vom 19. Dezember 19864 gegen den unlauteren Wettbewerb;
-d. Verordnung vom 11. Dezember 19785 über die Bekanntgabe von Preisen.
 
-2
+# Änderungstabelle - Nach Beschlussdatum
 
-564.1
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 31.03.1987 | 01.05.1987 | Erlass | Erstfassung | GS 29.404 |
+| 08.11.2011 | 01.01.2012 | § 6 Abs. 1 | geändert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 6 Abs. 2 | geändert | mit GS 37.681 |
 
-§4
-Auskunftspflicht
-Den kommunalen Preiskontrolleuren ist der Zutritt zu den Geschäfts- und Lagerräumen zu gewähren. Es sind ihnen alle erforderlichen Auskünfte zu erteilen
-und die notwendigen Unterlagen zur Verfügung zu stellen.
-§5
-Schweigepflicht
-Die kommunalen Preiskontrolleure unterstehen dem Amtsgeheimnis.
-§6
-Strafverfolgung
-1
-Soweit nicht das Bundesgesetz vom 22. März 19741 über das Verwaltungsstrafrecht anwendbar ist, werden Widerhandlungen gegen die eidgenössischen Preisvorschriften nach den Bestimmungen des Gesetzes vom 30. Oktober 19412 betreffend die Strafprozessordnung (StPO) verfolgt.
-2
-Die Kontrollorgane der Gemeinden melden Widerhandlungen dem Amt für Gewerbe, Handel und Industrie3. Dieses erstattet Strafanzeige beim zuständigen
-Statthalteramt.
-3
-Ist das Verschulden des Täters besonders gering oder sind die Folgen der Tat
-ganz unbedeutend, so kann das Amt für Gewerbe, Handel und Industrie4 von einer Verzeigung Umgang nehmen und eine Verwarnung aussprechen.
-§7
-Inkrafttreten
-Diese Verordnung tritt am 1. Mai 1987 in Kraft.
+# Änderungstabelle - Nach Paragraf
 
-§2
-Kantonale Preiskontrollstelle
-Das Amt für Gewerbe, Handel und Industrie6 übt die Funktion der kantonalen
-Preiskontrollstelle aus. Es sorgt für die Verbindung zwischen den eidgenössischen und kommunalen Stellen und vollzieht die Vorschriften gemäss § 1 Buchstaben c und d.
-§3
-Aufgaben der Gemeinden
-Die Gemeinden unterhalten örtliche Kontrollstellen. Diese führen die von der
-eidgenössischen Preiskontrollstelle angeordneten Erhebungen durch und wirken
-bei den vom Preisüberwacher verlangten Abklärungen mit.
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 31.03.1987 | 01.05.1987 | Erstfassung | GS 29.404 |
+| § 6 Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 6 Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
 
-1
-2
-3
-4
-5
-6
-
-GS 29.276, SGS 100
-SR 942.30
-SR 942.20
-SR 241
-SR 942.211
-Heute: Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA).
-
-44 - 1.5.1990
-
-1
-2
-3
-4
-
-SR 313.0
-GS 21.303, SGS 251
-Heute: Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA).
-Heute: Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA).
+[^1]: GS 29.276, SGS 100
+[^2]: SR 942.30
+[^3]: SR 942.20
+[^4]: SR 241
+[^5]: SR 942.211
+[^6]: Heute: Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA).
+[^7]: SR 313.0
+[^8]: 312.0
+[^9]: Heute: Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA).
