@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "320.2"
 title: "Gesetz über die Spitalverbunde"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/77460/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/77462/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15537"
 format: "pdf"
 ---
@@ -36,42 +36,39 @@ Art. 2bis.6
 1 Der Kantonsrat legt die Spitalstandorte fest.
 Aufgaben
 a) allgemein
-Art. 3.
-1 Der Spitalverbund stellt sicher:
-a) die bedarfsgerechte Spitalversorgung;
-b) die Notfallversorgung bei Krankheit und Unfall;
-c) die Aus- und Weiterbildung in den Berufen des Gesundheitswesens.
-2 Dem Spitalverbund können durch Leistungsauftrag weitere Aufgaben
-übertragen werden.
+Art. 3.7
+1 Der Spitalverbund trägt bei:
+a) zur bedarfsgerechten Spitalversorgung;
+b) zur Notfallversorgung bei Krankheit und Unfall;
+c) zur Aus- und Weiterbildung in den Berufen des Gesundheitswesens.
 b) Leistungsauftrag
-Art. 4.7
-1 Die Regierung konkretisiert die Aufgaben des Spitalverbunds im
+Art. 4.8
+1 Die Regierung konkretisiert die Aufgaben des Spitalverbundes im
 Leistungsauftrag.
-2
-Der Leistungsauftrag kann das Leistungsangebot an Spitalstandorten
+2 Der Leistungsauftrag kann das Leistungsangebot an Spitalstandorten
 vorgeben.
-3 Er bedarf der Genehmigung des Kantonsrates.
 
 II. Organe
 Verwaltungsrat
 a) Zusammensetzung
-Art. 5.8
-1 Die Regierung wählt einen Verwaltungsrat, der für die vier Spitalverbunde
+Art. 5.9
+1
+Die Regierung wählt einen Verwaltungsrat, der für die vier Spitalverbunde
 zuständig ist. Sie wählt nach fachlichen Kriterien und legt die
 Entschädigungen fest. Sie kann Verwaltungsratsmitglieder aus wichtigen
 Gründen jederzeit abberufen.
-2 Der Verwaltungsrat zählt höchstens neun Mitglieder. Die Vorsteherin oder
+2
+Der Verwaltungsrat zählt höchstens neun Mitglieder. Die Vorsteherin oder
 der Vorsteher des zuständigen Departementes hat den Vorsitz. Im Übrigen
 konstituiert sich der Verwaltungsrat selbst.
 b) Aufgaben
-Art. 6.9
+Art. 6.10
 1 Der Verwaltungsrat regelt Organisation, Sitz und Firma des Spitalverbunds
 durch Statut. Dieses bedarf der Genehmigung der Regierung.
-
 2 Der Verwaltungsrat führt die Geschäfte des Spitalverbunds, soweit er die
-
 Geschäftsführung nicht übertragen hat. Insbesondere:
 a) hat er die Oberleitung der Anstalt und erteilt er die nötigen Weisungen;
+
 b) gestaltet er das Rechnungswesen, die interne Finanzkontrolle sowie die
 Finanzplanung;
 c) stellt er der Regierung Antrag über die Gewinn- und Verlustverteilung und
@@ -91,157 +88,101 @@ Art. 7.
 Statutes und nimmt alle Aufgaben wahr, die ihr der Verwaltungsrat überträgt.
 Revisionsstelle
 Art. 8.
-1 Die Finanzkontrolle ist Revisionsstelle.
+1
+Die Finanzkontrolle ist Revisionsstelle.
 2 Sie prüft Rechnungswesen und Jahresrechnung des Spitalverbunds.
 
 III. Finanzhaushalt
 Dotationskapital
-Art. 9.10
-1 Der Spitalverbund verfügt über ein Dotationskapital des Kantons.
-Finanzierung
-Art. 10.11
+Art. 9.11
 1
-Der Spitalverbund finanziert seine Aufgaben durch:
-a) Entgelt für Dienstleistungen;
-b) Kantonsbeitrag;
-c) weitere Einnahmen.
-2 Der Kantonsbeitrag wird als Globalkredit gewährt.
-3 Der Kanton kann dem Spitalverbund verzinsliche Kredite gewähren.
-Globalkredit
-Art. 11.12
-1
-Der Globalkredit dient dem Spitalverbund:
-a) zur Mitfinanzierung der mit dem Leistungsauftrag übertragenen
-gemeinwirtschaftlichen Aufgaben;
-b) zur Abgeltung von Spitalleistungen, für die Dritte aufgrund gesetzlicher
-Vorschriften oder behördlicher Anordnung keinen kostendeckenden Preis
-bezahlen.
-2 Der Kantonsrat beschliesst den Globalkredit mit dem Voranschlag.
-3
-Eine Nachkalkulation des Globalkredits erfolgt jährlich:
-1. auf Grund der tatsächlich erbrachten Spitalleistungen;
-2. wenn exogene Faktoren bei gemeinwirtschaftlichen Leistungen oder bei
-der Abgeltung von Spitalleistungen zu Abweichungen von den
-veranschlagten Kosten oder Erträgen führen.
+Der Spitalverbund verfügt über ein Dotationskapital des Kantons.
+Art. 10.12
+Art. 11.13
 Pflichtreserve
-Art. 12.13
-1
-Bleibt nach der Nachkalkulation ein Gewinn und ist ein Verlustvortrag
-abgetragen, wird ein Fünftel der Pflichtreserve zugewiesen, bis diese einen
-Fünftel des Dotationskapitals erreicht.
-2 Die Pflichtreserve dient der Deckung von Verlusten und für Massnahmen,
-die geeignet sind, die Folgen schlechten Geschäftsgangs zu mildern.
+Art. 12.14
+1 Erzielt der Spitalverbund einen Gewinn und ist ein Verlustvortrag
+abgetragen, wird ein Fünftel des Gewinns der Pflichtreserve zugewiesen, bis
+diese einen Fünftel des Dotationskapitals erreicht.
+2
+Die Pflichtreserve dient der Deckung von Verlusten und für Massnahmen,
+die geeignet sind, die Folgen schlechten Geschäftsganges zu mildern.
 Gewinn- und Verlustverteilung
 Art. 13.
 1
 Die Regierung beschliesst mit der Rechnungsabnahme über die Gewinnund Verlustverteilung.
-2
-Der dem Spitalverbund verbleibende Gewinn darf nur für Zwecke, die der
+2 Der dem Spitalverbund verbleibende Gewinn darf nur für Zwecke, die der
 Erfüllung des Leistungsauftrags dienen, verwendet werden.
 
 IV. Aufsicht
-Controlling
-Art. 14.14
-1 Die Regierung sorgt dafür, dass die Erfüllung des Leistungsauftrags
-periodisch auf Quantität und Qualität sowie Effektivität und Effizienz
-überprüft wird.
-2
-Der Kantonsrat nimmt die Oberaufsicht wahr.
-Berichterstattung
-Art. 15.15
-1
-Der Spitalverbund erstattet der Regierung periodisch und nach ihren
-Vorgaben Bericht über die Erfüllung des Leistungsauftrags und die
-Verwendung der Mittel.
-2
-Die Berichterstattung an den Kantonsrat erfolgt durch die Regierung.
+Art. 14.15
+Art. 15.16
 Geschäftsbericht
-Art. 16.16
-1
-Der Spitalverbund erstattet über jedes Geschäftsjahr Bericht.
+Art. 16.17
+1 Der Spitalverbund erstattet über jedes Geschäftsjahr Bericht.
 2
 Der Geschäftsbericht umfasst Jahresrechnung und Jahresbericht nach
 Vorgaben der Regierung.
-3 Die Regierung genehmigt den Geschäftsbericht. Der Kantonsrat nimmt ihn
+3
+Die Regierung genehmigt den Geschäftsbericht. Der Kantonsrat nimmt ihn
 zur Kenntnis.
 
 V. Immobilien
 Nutzung
-Art. 17.17
-1 Der Kanton stellt dem Spitalverbund die dem Spitalbetrieb dienenden
+Art. 17.18
+1
+Der Kanton stellt dem Spitalverbund die dem Spitalbetrieb dienenden
 Immobilien zur Verfügung.
-2
-Der Spitalverbund entrichtet eine Abgeltung für deren Nutzung auf der
+2 Der Spitalverbund entrichtet eine Abgeltung für deren Nutzung auf der
 Grundlage einer betriebswirtschaftlichen Vollkostenrechnung.
+
 Unterhalt
-Art. 18.
+Art. 18.19
 1
 Der Spitalverbund sorgt für den Unterhalt der Immobilien.
-2 Die Unterhaltskosten werden bei der Bemessung des Globalkredits
-angemessen berücksichtigt.
 
 VI. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) Staatsverwaltungsgesetz
 Art. 19.
-Das Staatsverwaltungsgesetz vom 16. Juni 1994 18 wird wie folgt geändert:
-Wahlbehörden
-a) Regierung
+Das Staatsverwaltungsgesetz vom 16. Juni 1994 20 wird wie folgt geändert:
 
-Art. 90.19
-1
-Die Regierung wählt:
-a)die Generalsekretäre;
-b)die Leiter von Ämtern und Anstalten;
-c)...;
-d)den Leiter des Dienstes für politische Planung und
-Controlling;
-e)... .
-2 Sie kann sich weitere Wahlen vorbehalten.
+Art. 90.21
 b) Gesundheitsgesetz
 Art. 20.
-Das Gesundheitsgesetz vom 28. Juni 1979 20 wird wie folgt geändert:
+Das Gesundheitsgesetz vom 28. Juni 1979 22 wird wie folgt geändert:
 Organe des Staates
 a) Regierung
 
-Art. 2.21
-
-1
-
-Der Regierung steht die oberste Leitung und Aufsicht zu.
+Art. 2.23
+1 Der Regierung steht die oberste Leitung und Aufsicht zu.
+2
 Sie wählt:
 a)den Gesundheitsrat;
 b)...;
 c)...;
-d)die Vertretungen des Staates in Aufsichtsorganen von
-Spitälern und psychiatrischen Diensten, wenn eine
-Vertretung durch Beschluss des Grossen Rates,
-Stiftungsurkunde oder Vereinbarung vorgesehen ist.
-
-2
-
-Art. 11.22
+d)die Vertretung des Staates in Organen von Spitälern und
+psychiatrischen Diensten, wenn eine Vertretung durch
+Beschluss des Grossen Rates, Stiftungsurkunde oder
+Vereinbarung vorgesehen ist.
+Art. 11.24
 Staatliche Einrichtungen
 a) Bestand
 
-Art. 29.23
-1
-Der Staat führt das Kantonale Laboratorium.
-Art. 30.24
-Art. 32.25
+Art. 29.25
+1 Der Staat führt das Kantonale Laboratorium.
+Art. 30.26
+Art. 32.27
 Patientenrechte und -pflichten
 
-Art. 32bis.26
+Art. 32bis.28
 1
 Die Regierung regelt durch Verordnung Rechte und Pflichten
-der Patienten der staatlichen und der vom Staat durch Bau- oder
-Betriebsbeiträge unterstützten Spitäler und psychiatrischen
-Dienste.
+der Patienten von Spitälern auf der Spitalliste des Kantons.
 Rechtsgültigkeit
 Art. 21.
-1
-Dieses Gesetz wird mit dem Grossratsbeschluss über die Schaffung von
-Spitalverbunden27 rechtsgültig.
+1 Dieses Gesetz wird mit dem Grossratsbeschluss über die Schaffung von
+Spitalverbunden29 rechtsgültig.
 Vollzugsbeginn
 Art. 22.
 1
@@ -251,10 +192,11 @@ Dipl. Ing. ETH Fritz Lüdi
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 Die Regierung des Kantons St.Gallen
-erklärt:28
+erklärt:30
 Das Gesetz über die Spitalverbunde wurde am 21. Juni 2002 rechtsgültig,
 nachdem innerhalb der Referendumsfrist vom 22. Mai bis 20. Juni 2002 kein
-Begehren um Anordnung einer Volksabstimmung gestellt worden ist.29
+
+Begehren um Anordnung einer Volksabstimmung gestellt worden ist.31
 St.Gallen, 25. Juni 2002
 Die Präsidentin der Regierung:
 lic. phil. Kathrin Hilber
@@ -270,33 +212,37 @@ lic. iur. Martin Gehrer
 1 Vom Grossen Rat erlassen am 7. Mai 2002; nach unbenützter
 Referendumsfrist bzw. mit dem Grossratsbeschluss über die Spitalverbunde
 rechtsgültig geworden am 22. September 2002; in Vollzug ab 1. Januar 2003.
-Geändert durch Nachtrag vom 22. November 2005, nGS 41-7.
+Geändert durch Nachtrag vom 22. November 2005, nGS 41-7; Art. 27 des G
+über die Spitalplanung und -finanzierung vom 31. Januar 2012, nGS 47-44
+(sGS 320.1).
 2 ABl 2001, 2671 ff.
 3 sGS 111.1.
 4 Fassung gemäss Nachtrag.
 5 Fassung gemäss Nachtrag.
 6 Eingefügt durch Nachtrag.
-7 Fassung gemäss Nachtrag.
-8 Fassung gemäss Nachtrag.
+7 Geändert durch G über die Spitalplanung und -finanzierung.
+8 Geändert durch G über die Spitalplanung und -finanzierung.
 9 Fassung gemäss Nachtrag.
 10 Fassung gemäss Nachtrag.
 11 Fassung gemäss Nachtrag.
-12 Fassung gemäss Nachtrag.
-13 Fassung gemäss Nachtrag.
-14 Fassung gemäss Nachtrag.
-15 Fassung gemäss Nachtrag.
-16 Fassung gemäss Nachtrag.
+12 Aufgehoben durch G über die Spitalplanung und -finanzierung.
+13 Aufgehoben durch G über die Spitalplanung und -finanzierung.
+14 Geändert durch G über die Spitalplanung und -finanzierung.
+15 Aufgehoben durch G über die Spitalplanung und -finanzierung.
+16 Aufgehoben durch G über die Spitalplanung und -finanzierung.
 17 Fassung gemäss Nachtrag.
-18 sGS 140.1.
-19 Geändert durch G über die Psychiatrieverbunde.
-20 311.1.
-21 Geändert durch G über die Spitalverbunde (sGS 320.5).
-22 Aufgehoben durch Nachtrag zum EG zur eidgenössischen
+18 Fassung gemäss Nachtrag.
+19 Geändert durch G über die Spitalplanung und -finanzierung.
+20 sGS 140.1.
+21 Aufgehoben durch Personalgesetz.
+22 311.1.
+23 Geändert durch G über die Spitalplanung und -finanzierung.
+24 Aufgehoben durch Nachtrag zum EG zur eidgenössischen
 Lebensmittelgesetzgebung.
-23 Geändert durch G über die Psychiatrieverbunde (sGS 320.5).
-24 Aufgehoben durch G über die Psychiatrieverbunde (sGS 320.5).
-25 Aufgehoben durch G über die Psychiatrieverbunde (sGS 320.5).
-26 Eingefügt durch G über die Spitalverbunde.
-27 sGS 320.20.
-28 Siehe ABl 2002, 1366 f. und 2283.
-29 Referendumsvorlage siehe ABl 2002, 1009 ff.
+25 Geändert durch G über die Psychiatrieverbunde (sGS 320.5).
+26 Aufgehoben durch G über die Psychiatrieverbunde (sGS 320.5).
+27 Aufgehoben durch G über die Psychiatrieverbunde (sGS 320.5).
+28 Geändert durch G über die Spitalplanung und -finanzierung.
+29 sGS 320.20.
+30 Siehe ABl 2002, 1366 f. und 2283.
+31 Referendumsvorlage siehe ABl 2002, 1009 ff.
