@@ -4,8 +4,8 @@ sr: "817.022.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/799"
 title: "Verordnung des EDI vom 23. November 2005 über Speisepilze und Hefe"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20080401-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EDI
 
 817.022.106
 
-vom 23. November 2005 (Stand am 1. April 2008)
+vom 23. November 2005 (Stand am 1. Januar 2012)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 4 Absatz 2, 26 Absätze 2 und 5 und 27 Absatz 3
@@ -95,7 +95,7 @@ und ausgereift sein, sodass sie ohne besonderen Aufwand identifiziert werden kö
 2. Abschnitt: Positivliste2
 Art. 3
 1 Als Speisepilze sind nur die in Anhang 1 aufgeführten Pilze zulässig.
-2 und 3 ... 3
+2 und 3 …3
 
 3. Abschnitt: Besondere Anforderungen
 Art. 4
@@ -131,12 +131,16 @@ frische Speisepilze luftdurchlässig gelagert werden.5
 
 2
 
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008, mit Wirkung seit
+1. April 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
 
-Speisepilze und Hefe
+Speisepilze und Hefe. V des EDI
 
 817.022.106
 
@@ -145,9 +149,9 @@ Art. 6
 
 Getrocknete Speisepilze
 
-1 und 2 ... 7
+1 und 2 …7
 3 Getrocknete Speisepilze müssen in ihrer Art makroskopisch erkennbar bleiben.8
-4 Der Anteil an Pilzteilen, der ein Sieb von 5 (±0,25) mm Maschenweite passiert
+4 Der Anteil an Pilzteilen, der ein Sieb von 5 (0,25) mm Maschenweite passiert
 
 (Pilzbruch), darf 6 Massenprozent nicht überschreiten.
 5 Der Wassergehalt von getrockneten Speisepilzen darf folgende Werte nicht über-
@@ -186,7 +190,33 @@ die gemäss Zusatzstoffverordnung vom 23. November 200510 zugelassenen
 Zusatzstoffe.
 
 Art. 9 und 1011
+
+6
+7
+8
+9
+10
+11
+
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008, mit Wirkung seit
+1. April 2008 (AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008, mit Wirkung seit
+1. April 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
+[AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute: die V vom 22. Juni 2007
+(SR 817.022.31).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008, mit Wirkung seit
+1. April 2008 (AS 2008 995).
+
+3
+
+817.022.106
 Art. 11
+
+Lebensmittel und Gebrauchsgegenstände
 
 Jus de truffes
 
@@ -196,30 +226,7 @@ ganzen Trüffeln oder Trüffelteilen der Tuber-Arten gemäss Anhang 1 entsteht.1
 2 Der Zusatz von Kochsalz (höchstens 5 Massenprozent), Gewürzen oder Brannt-
 
 wein ist erlaubt.
-
-6
-7
-8
-9
-10
-11
-12
-
-Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-[AS 2005 6191. AS 2007 2977 Art. 7]. Siehe heute: die V vom 22. Juni 2007
-(SR 817.022.31).
-Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-
-3
-
-817.022.106
 Art. 12
-
-Lebensmittel und Gebrauchsgegenstände
 
 Pilzextrakte und Pilzkonzentrate
 
@@ -229,13 +236,13 @@ Speisepilzen. Sie können mit Kochsalz haltbar gemacht werden.
 2 Pilzkonzentrate sind Auszüge von Speisepilzen, die durch Eindicken bis zu einem
 
 zähflüssigen Zustand, auch unter Verwendung von Kochsalz, haltbar gemacht worden sind.
-3−6 ... 13
+36 …13
 
 Art. 13
 
 Küchenfertige Lebensmittel mit Speisepilzen
 
-1 ... 14
+1 …14
 2 Für die Zubereitung von Speisepilzen für küchenfertige Lebensmittel gelten die
 
 Anforderungen von Artikel 2 Absatz 4 sowie die Artikel 4–8 sinngemäss.15
@@ -265,6 +272,25 @@ Fehlertoleranzen
 
 Für den gewerbsmässigen Handel mit Speisepilzen gelten die Fehlertoleranzen nach
 Anhang 2.
+12
+13
+14
+15
+
+4
+
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008, mit Wirkung seit
+1. April 2008 (AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008, mit Wirkung seit
+1. April 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
+
+Speisepilze und Hefe. V des EDI
+
+817.022.106
 
 4. Abschnitt: Kennzeichnung
 Art. 16
@@ -278,29 +304,15 @@ muss die lateinische Bezeichnung angegeben werden.
 1bis Als «Steinpilz» dürfen die fünf Arten Boletus aereus, Boletus aestivalis (Boletus
 
 reticulatus), Boletus edulis, Boletus mamorensis und Boletus pinophilus bezeichnet
-13
-14
-15
-
-4
-
-Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-
-Speisepilze und Hefe
-
-817.022.106
-
 werden. Wird als Sachbezeichnung eine dieser Arten angegeben, so darf nur diese
 Art vorhanden sein.16
-2 ... 17
+2 …17
 3 Bei
 
 vorverpackten Speisepilzen, die als ganze Hüte allein abgegeben werden,
 lautet die Sachbezeichnung «X-Hüte» (X = Pilzart).
 
-4 ... 18
+4 …18
 5 Die Sachbezeichnung von Pilzextrakten und Pilzkonzentraten lautet: «X-Extrakt»
 
 oder «X-Konzentrat» (X = Pilzart).19
@@ -321,6 +333,13 @@ b.21 die Bezeichnung «Kulturpilz» oder «kultivierter Speisepilz» bei kultivi
 frischen Speisepilzen.
 2 Getrüffelte Lebensmittel sind wie folgt zu kennzeichnen:
 
+16
+17
+18
+19
+20
+21
+
 a.
 
 «getrüffelt», «truffé» oder «mit Trüffeln», wenn der Anteil an Trüffeln mindestens 3 Massenprozent, bezogen auf das Endprodukt, beträgt;
@@ -330,11 +349,29 @@ b.
 «getrüffelt zu X %», «truffé à X %» oder «mit X % Trüffeln», wenn der Anteil an Trüffeln mindestens 1 Massenprozent, bezogen auf das Endprodukt,
 beträgt.
 
+Eingefügt durch Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008, mit Wirkung seit
+1. April 2008 (AS 2008 995).
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008, mit Wirkung seit
+1. April 2008 (AS 2008 995).
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
+SR 817.022.21
+Fassung gemäss Ziff. I der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
+
+5
+
+817.022.106
+
+Lebensmittel und Gebrauchsgegenstände
+
 3 Lebensmittel, deren Anteil an Trüffeln weniger als 1 Massenprozent, bezogen auf
 
 das Endprodukt, beträgt, dürfen nicht mit einem besonderen Hinweis auf Trüffel
 gekennzeichnet werden.
-4 ... 22
+4 …22
 
 3. Kapitel: Hefe
 Art. 18
@@ -344,28 +381,6 @@ Definitionen
 1 Backhefe ist obergärige Kulturhefe (Saccharomyces cerevisiae und deren Hybri-
 
 den), die zur Teiglockerung verwendet wird.
-16
-17
-18
-19
-20
-21
-22
-
-Eingefügt durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-SR 817.022.21
-Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008 (AS 2008 995).
-
-5
-
-817.022.106
-
-Lebensmittel und Gebrauchsgegenstände
-
 2 Presshefe ist von Wasser teilweise befreite Backhefe. Sie muss eine homogene,
 
 feuchte, teigartige oder bröcklige Masse von graugelblicher Farbe bilden, darf sich
@@ -399,40 +414,48 @@ der als solcher an Konsumentinnen und Konsumenten abgegeben
 wird, darf nicht mehr als 25 Massenprozent Wasser und nicht mehr als 15 Massenprozent Speisesalz enthalten. Der Gehalt an Aminosäure-Stickstoff muss mindestens
 3 Massenprozent betragen.
 
+22
+
+6
+
+Aufgehoben durch Ziff. I der V des EDI vom 7. März 2008, mit Wirkung seit
+1. April 2008 (AS 2008 995).
+
+Speisepilze und Hefe. V des EDI
+
+817.022.106
+
 4. Kapitel: Anpassung der Anhänge
 Art. 20
-Das Bundesamt für Gesundheit passt die Anhänge dieser Verordnung regelmässig
-dem Stand von Wissenschaft und Technik sowie dem Recht der wichtigsten Handelspartner der Schweiz an.
+Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen23 passt die Anhänge
+dieser Verordnung regelmässig dem Stand von Wissenschaft und Technik sowie
+dem Recht der wichtigsten Handelspartner der Schweiz an.
 
 5. Kapitel: Schlussbestimmungen
 Art. 21
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 26. Juni 199523 über Speisepilze wird aufgehoben.
+Die Verordnung vom 26. Juni 199524 über Speisepilze wird aufgehoben.
 Art. 22
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-23
-
-6
-
-[AS 1995 3337, 1997 1483, 2002 781, 2004 1099]
-
-Speisepilze und Hefe
-
-817.022.106
-
-Übergangsbestimmungen der Änderung vom 7. März 200824
+Übergangsbestimmungen der Änderung vom 7. März 200825
 Die von den Änderungen vom 7. März 2008 dieser Verordnung betroffenen Lebensmittel dürfen noch bis zum 31. März 2009 nach bisherigem Recht eingeführt,
 hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur Erschöpfung der
 Bestände an Konsumentinnen und Konsumenten abgegeben werden.
 
-24
+23
 
+24
+25
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2014 angepasst.
+[AS 1995 3337, 1997 1483, 2002 781, 2004 1099]
 AS 2008 995
 
 7
@@ -441,7 +464,7 @@ AS 2008 995
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 125
+Anhang 126
 (Art. 3 und 11 Abs. 1)
 
 Liste der als Speisepilze zulässigen Pilze (Positivliste)
@@ -472,13 +495,19 @@ Agaricus campestris L.
 Agaricus haemorrhoidarius Schulzer
 Agaricus silvaticus
 Schaeff.
-Agaricus silvicola (Vittad.)
-Peck
+Agaricus silvicola
+(Vittad.) Peck
 Agaricus urinascens
 (Jul. Schäff. &
 F.H. Møller) Singer
 
 Synonyme Pilznamen lateinisch
+
+26
+
+8
+
+Bemerkungen
 
 Champignons, Egerlinge
 Schafchampignon,
@@ -491,40 +520,32 @@ Mandel-Champignon,
 Mandel-Egerling
 Wiesen-Champignon,
 Feld-Champignon
-Wird oft als Synonym
-Grosser Waldvon Agaricus silvaticus
-Champignon, Blutangesehen
+Grosser WaldWird oft als Synonym
+von Agaricus silvatiChampignon, Blutcus angesehen
 Champignon
 Kleiner oder Blasser
 Wald-Champignon
 Dünnfleischiger AnisChampignon
-Agaricus macrosporus
 Grosssporiger
-(Moell et Schaeff.)
+Agaricus macrosporus
 Champignon
+(Moell et Schaeff.)
 Pilat
 Agaricus albertii Bon
 
 Agrocybe
 Agrocybe cylindracea
-(DC) Gillet
-
-25
-
-8
 
 Pilzname deutsch
 
 Agrocybe aegerita
-(Brig.) Sing.
 
 Ackerlinge,
 Erdschüpplinge
 Südlicher Ackerling
 
-Fassung gemäss Ziff. II der V des EDI vom 7. März 2008 (AS 2008 995).
-
-Bemerkungen
+Fassung gemäss Ziff. II der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
 
 A
 
@@ -535,20 +556,23 @@ A
 
 817.022.106
 
-Speisepilze und Hefe
+Speisepilze und Hefe. V des EDI
 
 Pilzname lateinisch
 
+(DC) Gillet
 Albatrellus
 Albatrellus ovinus
 (Schaeff.) Kotl.& Pouzar
 
 Synonyme Pilznamen lateinisch
 
+Pilzname deutsch
+
+(Brig.) Sing.
+
 Scutiger ovinus
 (Schaeff.) Murrill
-
-Pilzname deutsch
 
 Porlinge
 Schafporling
@@ -570,8 +594,7 @@ Honiggelber
 Hallimasch
 
 Auricularia
-Auricularia auricula-judae
-(Fr.) Quél.
+Auricularia auriculajudae (Fr.) Quél.
 Auricularia polytricha
 (Mont.) Sacc.
 
@@ -623,7 +646,8 @@ A
 A
 
 Röhrlinge
-Schwarzhütiger Steinpilz,
+Schwarzhütiger
+Steinpilz,
 Bronzeröhrling
 Sommer-Steinpilz
 Anhängsel-Röhrling,
@@ -642,14 +666,14 @@ Handkea utriformis
 (Bull.) Kreisel
 Cantharellus lutescens
 (Pers.: Fr.) Fr.
-Cantharellus xanthopus (Pers.) Duby
+Cantharellus xan-
 
 Bauchpilze
 Hasenstäubling
 Leistlinge, Pfifferlinge
 Starkriechender
 Pfifferling, Gelbe
-Kraterelle, Goldstieliger Leistling
+Kraterelle, Gold-
 
 9
 
@@ -657,20 +681,22 @@ Kraterelle, Goldstieliger Leistling
 
 Pilzname lateinisch
 
+Lebensmittel und Gebrauchsgegenstände
+
+Synonyme Pilznamen lateinisch
+
+thopus (Pers.) Duby
 Cantharellus cibarius Fr.
 Cantharellus cinereus
 Pers.
 Cantharellus tubaeformis
 (Bull.) Fr.
 
-Lebensmittel und Gebrauchsgegenstände
-
-Synonyme Pilznamen lateinisch
-
 Pilzname deutsch
 
 Bemerkungen
 
+stieliger Leistling
 Eierschwamm,
 Pfifferling
 Grauer Leistling
@@ -694,8 +720,8 @@ Trichterlinge
 Mönchskopf
 
 Clitopilus
-Clitopilus prunulus (Scop.)
-P. Kumm.
+Clitopilus prunulus
+(Scop.) P. Kumm.
 
 Räslinge
 Mehl-Räsling
@@ -715,8 +741,7 @@ Schleierlinge
 Schleiereule
 
 Craterellus
-Craterellus cornucopioides
-(L.) Pers.
+Craterellus cornucopioides (L.) Pers.
 
 Trompeten
 Herbst-Trompete,
@@ -762,7 +787,7 @@ B
 
 817.022.106
 
-Speisepilze und Hefe
+Speisepilze und Hefe. V des EDI
 
 Pilzname lateinisch
 
@@ -777,8 +802,8 @@ Pilzname deutsch
 Klapperschwamm
 
 Hericium
-Hericium erinaceus (Bull.)
-Pers.
+Hericium erinaceus
+(Bull.) Pers.
 
 Stachelbart
 Igel-Stachelbart
@@ -816,7 +841,8 @@ Lactarius sanguifluus
 (Paulet) Fr.
 Lactarius semisanguifluus
 R. Heim & Leclair
-Lactarius volemus (Fr.) Fr.
+Lactarius volemus (Fr.)
+Fr.
 
 A
 
@@ -845,8 +871,7 @@ Bläulinge,
 Lacktrichterlinge
 Violetter Lacktrichterling, Amethystfarbiger
 Lacktrichterling
-Zweifarbiger
-Lacktrichterling
+Zweifarbiger Lacktrichterling
 Rötlicher Lacktrichterling
 Milchlinge
 Edel-Reizker
@@ -878,17 +903,11 @@ Leccinum duriusculum
 (Schulzer) Singer
 Leccinum scabrum (Bull.
 Gray
-Leccinum versipelle (Fr. &
-Hök) Snell
+Leccinum versipelle (Fr.
+& Hök) Snell
 Lentinula
 Lentinula edodes (Berk.)
 Pegler
-Lepista
-Lepista irina (Fr.) H.E.
-Bigelow
-Lepista nuda (Bull.) Cooke
-Lepista saeva (Fr.) P.D.
-Orton
 
 Lebensmittel und Gebrauchsgegenstände
 
@@ -906,39 +925,49 @@ Lyophyllum ulmarium
 
 12
 
-Bemerkungen
-
 Riesenbovist
 Rauhstielröhrling
 Espen-Rotkappe
-HainbuchenRauhstielröhrling
+
 (Brauner) PappelRauhstielröhrling
 Birkenpilz, BirkenRauhstielröhrling
 Birken-Rotkappe,
 Heide-Rotkappe
-
 Lentinus edodes
 (Berk.) Singer
 
-Shiitakepilz
-Shiitake-Pilz
-
-Rötelritterlinge
-VeilchenRötelritterling
-Violetter Rötelritterling, Nackter Rötelritterling
-Lepista personata (Fr.)
-MaskennCooke
-Rötelritterling, Lilastiel-Rötelritterling
+Lepista personata
+(Fr.) Cooke
 
 Lycoperdon
-Lycoperdon perlatum Pers.
+Lycoperdon perlatum
+Pers.
 Lycoperdon pyriforme
 Schaeff.
 Lyophyllum
 Lyophyllum decastes (Fr.)
 Singer
 
+Bemerkungen
+
+HainbuchenRauhstielröhrling
+
+Lepista
+Lepista irina (Fr.) H.E.
+Bigelow
+Lepista nuda (Bull.)
+Cooke
+Lepista saeva (Fr.) P.D.
+Orton
+
 Pilzname deutsch
+
+Shiitakepilz
+Shiitake-Pilz
+Rötelritterlinge
+VeilchenRötelritterling
+Violetter Rötelritterling, Nackter Rötelritterling
+MaskennRötelritterling, Lilastiel-Rötelritterling
 
 A
 
@@ -970,7 +999,7 @@ A
 
 817.022.106
 
-Speisepilze und Hefe
+Speisepilze und Hefe. V des EDI
 
 Pilzname lateinisch
 
@@ -982,6 +1011,19 @@ Macrolepiota rhacodes
 
 Synonyme Pilznamen lateinisch
 
+Macrolepiota rachodes
+Chlorophyllum
+rhacodes (Vittad.) Vellinga
+
+Marasmius
+Marasmius oreades
+(Bolton) Fr.
+Morchella
+Morchella conica Krombh..
+Morchella esculenta (L.:
+Fr.) Pers. (et varietates)
+Morchella semilibera
+DC.: Fr.
 Pholiota
 Pholiota nameko (T. Itô)
 S. Ito & S. Imai
@@ -1004,28 +1046,14 @@ Russula integra L. Fr.
 Russula mustelina Fr.
 Russula vesca Fr.
 Russula virescens
-(Schaeff.) Fr.
+
+Pilzname deutsch
 
 Bemerkungen
 
 Riesenschirmlinge
 Parasolpilz, Riesenschirmling
-Macrolepiota rachodes
-SafranChlorophyllum rhacoRiesenschirmling
-des (Vittad.) Vellinga
-
-Marasmius
-Marasmius oreades
-(Bolton) Fr.
-Morchella
-Morchella conica
-Krombh..
-Morchella esculenta (L.:
-Fr.) Pers. (et varietates)
-Morchella semilibera DC.:
-Fr.
-
-Pilzname deutsch
+SafranRiesenschirmling
 
 Schwindlinge
 Nelken-Schwindling,
@@ -1070,7 +1098,6 @@ Brauner LederTäubling
 Wiesel-Täubling
 Fleischroter SpeiseTäubling
 Grüngefelderter
-Täubling
 
 13
 
@@ -1082,19 +1109,22 @@ Lebensmittel und Gebrauchsgegenstände
 
 Synonyme Pilznamen lateinisch
 
-Sarcodon
-Sarcodon imbricatus
-(L.: Fr.) P. Karst.
+(Schaeff.) Fr.
 
 Pilzname deutsch
 
 Bemerkungen
 
+Täubling
+
+Sarcodon
+Sarcodon imbricatus
+(L.: Fr.) P. Karst.
+
 Habichtspilz
 
 Sparassis
-Sparassis brevipes
-Krombh.
+Sparassis brevipes Krombh.
 Sparassis crispa (Wulfen)
 Fr.
 
@@ -1108,8 +1138,7 @@ Krause Glucke
 A
 
 Stropharia
-Stropharia rugosoannulata
-Farl. ex Murrill.
+Stropharia rugosoannulata Farl. ex Murrill.
 
 Träuschlinge
 Rotbrauner
@@ -1170,9 +1199,6 @@ Tricholoma matsutake
 
 Tricholoma portentosum
 (Fr.) Quél.
-Tuber
-Tuber aestivum Vittad.
-Tuber borchii Vittad.
 
 14
 
@@ -1180,32 +1206,30 @@ Boudiers Wüstentrüffel
 
 Tricholoma caligatum
 (Viv.) Ricken;
-Tricholoma nauseosum
-(Blytt) Kytövuori;
+Tricholoma nauseosum (Blytt) Kytövuori;
 Tricholoma dulciolens
 Kytövuori
 
-Tuber albidum Pico
-
 Schwarzfaseriger
 Ritterling
-Trüffel
-Sommer-Trüffel
-Weisslicher Trüffel,
-Weisse Frühlingstrüffel
 
 817.022.106
 
-Speisepilze und Hefe
+Speisepilze und Hefe. V des EDI
 
 Pilzname lateinisch
 
+Tuber
+Tuber aestivum Vittad.
+Tuber borchii Vittad.
 Tuber brumale Vittad.
 Tuber indicum Cooke &
 Massee
 Tuber magnatum Pico
 
 Synonyme Pilznamen lateinisch
+
+Tuber albidum Pico
 
 Tuber himalayense
 Zhang & Minter
@@ -1233,11 +1257,15 @@ Pilzname deutsch
 
 Bemerkungen
 
+Trüffel
+Sommer-Trüffel
+Weisslicher Trüffel,
+Weisse Frühlingstrüffel
 Winter-Trüffel
 Chinesische Trüffel
 Piemont-Trüffel, AlbaTrüffel
-Perigord-Trüffel, Echte
-schwarze Trüffel
+Perigord-Trüffel,
+Echte schwarze Trüffel
 Teer-Trüffel, PetrolTrüffel, BagnoliTrüffel
 Herbst-Trüffel,
 Burgunder Trüffel
@@ -1264,7 +1292,7 @@ Ziegenlippe
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 226
+Anhang 227
 (Art. 15)
 
 Fehlertoleranzen für Pilze
@@ -1276,9 +1304,9 @@ Mineralische
 Verunreinigung
 
 Organische Verkohlte
-Verunreioder
+oder
+Verunreiangekohlte
 nigunga)
-angekohlte
 Pilze
 
 Verschimmelte
@@ -1294,51 +1322,65 @@ Pilze
 Total
 
 Frische Speisepilze
-– aus Kulturen stammende 0,5
+– aus Kulturen stammende
 – wild gewachsene
-1
+
+0,5
 
 8b)
+
+–
+
+–
+
+1
+
+1
+
 0,3
 
 –
-–
 
 –
-–
 
-1
 6/10c)
 
-Tiefgefrorene Speisepilze
-– aus Kulturen stammende 0,2
-– wild gewachsene
 0,2
 
 0,02
+
+–
+
+–
+
+1
+
+0,2
+
 0,02
 
 –
-–
 
 –
-–
 
-1
 6/10c)
 
-Getrocknete Speisepilze
-– aus Kulturen stammende 2
-– wild gewachsene
 2
 
 1
+
+2
+
+2
+
+0,5
+
+2
+
 1
 
 2
-2
 
-2
 2
 
 d)
@@ -1355,23 +1397,35 @@ Pilzgranulat und Pilzpulver 2
 
 Pilze in Nasskonserven
 inkl. Pilzpasten
-– aus Kulturen stammende 0,2
+– aus Kulturen stammende
 – wild gewachsene
+
 0,2
 
 0,02
-0,02
 
 –
-–
 
-–
 –
 
 1
+
+0,2
+
+0,02
+
+–
+
+–
+
 6/10c)
 
-0,5
+Tiefgefrorene Speisepilze
+– aus Kulturen stammende
+– wild gewachsene
+Getrocknete Speisepilze
+– aus Kulturen stammende
+– wild gewachsene
 
 a)
 b)
@@ -1383,8 +1437,9 @@ inkl. anhaftender Kompost
 Gattung Boletus (Steinpilze)
 Differenz zu 15 Prozent Gesamtfehler
 
-26
+27
 
-Fassung gemäss Ziff. II der V des EDI vom 7. März 2008 (AS 2008 995).
+Fassung gemäss Ziff. II der V des EDI vom 7. März 2008, in Kraft seit 1. April 2008
+(AS 2008 995).
 
 16

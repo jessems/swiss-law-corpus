@@ -4,8 +4,8 @@ sr: "817.022.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/799"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente i funghi commestibili e il lievito"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20080401-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/799/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-799-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente i funghi commestibili e il lievito
 
 817.022.106
 
-del 23 novembre 2005 (Stato 1° aprile 2008)
+del 23 novembre 2005 (Stato 1° gennaio 2012)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 4 capoverso 2, 26 capoversi 2 e 5 e 27 capoverso 3 dell’ordinanza del
@@ -133,12 +133,16 @@ essere sistemati in modo tale da essere aerati.5
 
 2
 
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Abrogati dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 995).
+Abrogati dal n. I dell’O del DFI del 7 mar. 2008, con effetto dal 1° apr. 2008
+(RU 2008 995).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 995).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 995).
 
-Funghi commestibili e lievito
+Funghi commestibili e lievito. O del DFI
 
 817.022.106
 
@@ -149,7 +153,7 @@ Funghi commestibili secchi
 
 1 e 2 ...7
 3 I funghi commestibili secchi devono rimanere riconoscibili macroscopicamente.
-4 La parte dei frammenti di funghi che attraversano un setaccio a maglie di 5 (±0,25)
+4 La parte dei frammenti di funghi che attraversano un setaccio a maglie di 5 (0,25)
 
 mm, non deve superare il 6 per cento in massa.
 5 Il tenore d’acqua dei funghi commestibili secchi non deve superare i valori seguen-
@@ -197,9 +201,6 @@ Succo di tartufi
 
 zione dei tartufi interi oppure di parti di tartufi delle specie Tuber che figurano
 nell’allegato 1.11
-2 È permessa un’aggiunta di sale da cucina (non superiore al 5 per cento in massa),
-
-di spezie o di acquavite.
 
 6
 7
@@ -208,20 +209,29 @@ di spezie o di acquavite.
 10
 11
 
-Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Abrogati dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-[RU 2005 6191. RU 2007 2977 art. 7]. Vedi ora l'O del DFI del 22 giu. 2007 sugli
+Abrogato dal n. I dell’O del DFI del 7 mar. 2008, con effetto dal 1° apr. 2008
+(RU 2008 995).
+Abrogati dal n. I dell’O del DFI del 7 mar. 2008, con effetto dal 1° apr. 2008
+(RU 2008 995).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 995).
+[RU 2005 6191. RU 2007 2977 art. 7]. Vedi ora l’O del DFI del 22 giu. 2007 sugli
 additivi ammessi nelle derrate alimentari (RS 817.022.31).
-Abrogati dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Abrogati dal n. I dell’O del DFI del 7 mar. 2008, con effetto dal 1° apr. 2008
+(RU 2008 995).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 995).
 
 3
 
 817.022.106
-Art. 12
 
 Derrate alimentari e oggetti d'uso
+
+2 È permessa un’aggiunta di sale da cucina (non superiore al 5 per cento in massa),
+
+di spezie o di acquavite.
+Art. 12
 
 Estratti di funghi e concentrati di funghi
 
@@ -269,6 +279,23 @@ Tolleranze di difetti
 Per il commercio professionale con funghi commestibili valgono le tolleranze di
 difetti di cui all’allegato 2.
 
+12
+13
+14
+
+4
+
+Abrogati dal n. I dell’O del DFI del 7 mar. 2008, con effetto dal 1° apr. 2008
+(RU 2008 995).
+Abrogato dal n. I dell’O del DFI del 7 mar. 2008, con effetto dal 1° apr. 2008
+(RU 2008 995).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 995).
+
+Funghi commestibili e lievito. O del DFI
+
+817.022.106
+
 Sezione 4: Caratterizzazione
 Art. 16
 
@@ -277,31 +304,16 @@ Denominazione specifica
 1 Sui contenitori e gli imballaggi di funghi commestibili deve figurare la denomina-
 
 zione della specie. Se non esiste una denominazione della specie nella lingua ufficiale oppure se essa non è chiara, deve essere indicata la denominazione latina.
-
-12
-13
-14
-
-4
-
-Abrogati dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-
-Funghi commestibili e lievito
-
-817.022.106
-
-1bis Possono essere designati come «funghi porcini» le cinque specie Boletus aereus,
-Boletus aestivalis (Boletus reticulatus), Boletus edulis, Boletus mamorensis e Boletus pinophilus. Se una di queste specie è indicata come denominazione specifica,
-essa sola deve essere presente.15
-2 ...16
+1bis Possono essere designati come «funghi porcini» o «boleti» le cinque specie
+Boletus aereus, Boletus aestivalis (Boletus reticulatus), Boletus edulis, Boletus
+mamorensis e Boletus pinophilus.15 Se una di queste specie è indicata come denominazione specifica, essa sola deve essere presente.16
+2 ...17
 3 Nel caso dei funghi commestibili preimballati consegnati esclusivamente come
 cappelli interi, la denominazione specifica è «cappelli di X» (X = nome della specie).
-4 ...17
+4 ...18
 5 La denominazione specifica degli estratti e dei concentrati di funghi è: «estratto di
 
-X» o «concentrato di X» (X = nome della specie).18
+X» o «concentrato di X» (X = nome della specie).19
 Art. 17
 
 Ulteriore caratterizzazione
@@ -313,9 +325,17 @@ a.
 
 l’indicazione «preparato con funghi secchi» per i prodotti preparati con funghi commestibili secchi;
 
-b.19 la denominazione «fungo coltivato» o «fungo commestibile coltivato » per i
+b.20 la denominazione «fungo coltivato» o «fungo commestibile coltivato » per i
 funghi commestibili freschi coltivati.
 2 Le derrate alimentari tartufate devono essere caratterizzate come segue:
+
+15
+16
+17
+18
+19
+3
+20
 
 a.
 
@@ -326,33 +346,31 @@ b.
 «trifolato al X %», «tartufato al X %» oppure «con X % di tartufi», se la
 quota di tartufi è di almeno 1 per cento in massa, riferita al prodotto finito.
 
-3 Le derrate alimentari, il cui tenore di tartufi è inferiore all’1 per cento in massa,
-
-riferito al prodotto finito, non devono essere designate con denominazioni che
-ricordino i tartufi.
-4 ...20
-
-15
-16
-17
-18
-3
-19
-20
-
-Introdotto dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Nuovo testo giusta il n. I dell’O del DFI del 25 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 4847).
+Introdotto dal n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 995).
+Abrogato dal n. I dell’O del DFI del 7 mar. 2008, con effetto dal 1° apr. 2008
+(RU 2008 995).
+Abrogato dal n. I dell’O del DFI del 7 mar. 2008, con effetto dal 1° apr. 2008
+(RU 2008 995).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 995).
 RS 817.022.21
-Nuovo testo giusta il n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
-Abrogato dal n. I dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Nuovo testo giusta il n. I dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 995).
 
 5
 
 817.022.106
 
 Derrate alimentari e oggetti d'uso
+
+3 Le derrate alimentari, il cui tenore di tartufi è inferiore all’1 per cento in massa,
+
+riferito al prodotto finito, non devono essere designate con denominazioni che
+ricordino i tartufi.
+4 ...21
 
 Capitolo 3: Lievito
 Art. 18
@@ -394,17 +412,22 @@ contenere più di 25 per cento in massa di acqua e non più di 15 per cento in m
 sale commestibile. Il tenore di azoto da aminoacidi deve essere di almeno il 3 per
 cento in massa.
 
-Sezione 4: Adeguamento degli allegati
-Art. 20
-L’UFSP adegua regolarmente gli allegati della presente ordinanza allo stato attuale
-della tecnica e della scienza nonché al diritto dei più importanti partner commerciali
-della Svizzera.
+21
 
 6
 
-Funghi commestibili e lievito
+Abrogato dal n. I dell’O del DFI del 7 mar. 2008, con effetto dal 1° apr. 2008
+(RU 2008 995).
+
+Funghi commestibili e lievito. O del DFI
 
 817.022.106
+
+Capitolo 4: Adeguamento degli allegati
+Art. 20
+L’Ufficio federale della sicurezza alimentare e di veterinaria22 adegua regolarmente
+gli allegati della presente ordinanza allo stato attuale della tecnica e della scienza
+nonché al diritto dei più importanti partner commerciali della Svizzera.
 
 Capitolo 5: Disposizioni finali
 Art. 21
@@ -415,15 +438,20 @@ L’ordinanza del 26 giugno 19955 sui funghi commestibili è abrogata.
 Art. 22
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-Disposizioni transitorie della modifica del 7 marzo 200821
+Disposizioni transitorie della modifica del 7 marzo 200823
 Le derrate alimentari interessate dalle modifiche del 7 marzo 2008 della presente
 ordinanza possono essere importate, fabbricate e caratterizzate secondo il diritto
 anteriore ancora sino al 31 marzo 2009. Possono essere consegnate ai consumatori
 fino a esaurimento delle scorte.
 
-5
-21
+22
 
+5
+23
+
+La designazione dell’unità amministrativa è stata adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2014.
 [RU 1995 3337, 1997 1483, 2002 781]
 RU 2008 995
 
@@ -433,7 +461,7 @@ RU 2008 995
 
 Derrate alimentari e oggetti d'uso
 
-Allegato 122
+Allegato 124
 (art. 3 e 11 cpv. 1)
 
 Lista dei funghi ammessi come funghi commestibili
@@ -520,7 +548,7 @@ Albatrellus ovinus
 Scutiger ovinus
 (Schaeff.) Murrill
 
-22
+24
 
 8
 
@@ -529,13 +557,14 @@ Osservazioni
 Poliporo
 Poliporo ovino
 
-Nuovo testo giusta il n. II dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Nuovo testo giusta il n. II dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 995).
 
 A
 
 817.022.106
 
-Funghi commestibili e lievito
+Funghi commestibili e lievito. O del DFI
 
 Nome latino
 
@@ -759,7 +788,7 @@ Steccherino dorato
 
 817.022.106
 
-Funghi commestibili e lievito
+Funghi commestibili e lievito. O del DFI
 
 Nome latino
 
@@ -903,13 +932,13 @@ Agarico violetto
 Lyophyllum loricatum
 (Fr.) Kuehner
 Lyophyllum aggregatum (Schaeff.) Kühner
+A
+
 Hypsizygus ulmarius
 (Bull.) Redhead, Hypsizygus tessulatus
 
 Macrolepiota rachodes
 Chlorophyllum rhacodes (Vittad.) Vellinga
-
-A
 
 Mazza di tamburo,
 Parasole
@@ -979,17 +1008,11 @@ B
 
 817.022.106
 
-Funghi commestibili e lievito
+Funghi commestibili e lievito. O del DFI
 
 Nome latino
 
 Sinonimi del nome latino
-
-Pleurotus eryngii
-(DC.: Fr.) Gillet
-Pleurotus ostreatus
-(Jacq.: Fr.) P. Kumm.
-(et varietates)
 
 Nome italiano
 
@@ -997,6 +1020,11 @@ Cardoncello, Cardarello
 Gelone, Agarico
 Ostreato, Orecchione
 
+Pleurotus eryngii
+(DC.: Fr.) Gillet
+Pleurotus ostreatus
+(Jacq.: Fr.) P. Kumm.
+(et varietates)
 Rozites
 Rozites caperatus (Pers.)
 P. Karst.
@@ -1166,9 +1194,9 @@ Boleto subtomentoso
 
 817.022.106
 
-Funghi commestibili e lievito
+Funghi commestibili e lievito. O del DFI
 
-Allegato 223
+Allegato 225
 (art. 15)
 
 Tolleranze di difetti dei funghi
@@ -1253,7 +1281,7 @@ essiccati
 2
 2
 
-0,5
+d)
 
 2
 
@@ -1287,7 +1315,7 @@ comprese le paste di funghi
 – coltivati
 – selvatici
 
-d)
+0,5
 
 a)
 b)
@@ -1299,9 +1327,10 @@ compreso il composto aderente
 genere Boletus (porcini)
 differenza fino al 15 per cento dei difetti totali
 
-23
+25
 
-Nuovo testo giusta il n. II dell'O del DFI del 7 mar. 2008 (RU 2008 995).
+Nuovo testo giusta il n. II dell’O del DFI del 7 mar. 2008, in vigore dal 1° apr. 2008
+(RU 2008 995).
 
 15
 
