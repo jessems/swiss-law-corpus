@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/734"
 title: "Verordnung vom 4. November 2009 über die sicherheitsrelevanten Tätigkeiten im Eisenbahnbereich (STEBV)"
 short: "STEBV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/734/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-734-20100101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/734/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-734-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ im Eisenbahnbereich
 742.141.2
 
 (STEBV)
-vom 4. November 2009 (Stand am 1. Januar 2010)
+vom 4. November 2009 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 16 Absatz 5, 17 Absatz 2, 80, 85, 86a Buchstabe e und 97
@@ -133,8 +133,7 @@ sichere Ausübung der Tätigkeit im jeweiligen Bereich ausweisen.
 über die Qualifikation der Person aus.
 3 Der
 
-Umfang der Prüfung kann auf einen Tätigkeits- oder Einsatzbereich
-beschränkt werden. In diesem Fall nennt die Bescheinigung des Eisenbahnunternehmens den Bereich.
+Umfang der Prüfung kann auf einen Tätigkeits- oder Einsatzbereich beschränkt werden. In diesem Fall nennt die Bescheinigung des Eisenbahnunternehmens den Bereich.
 
 4 Bestehen Bedenken über die Eignung einer Person, so muss sie eine Prüfung
 
@@ -263,8 +262,7 @@ Ausländische Ausweise und Bescheinigungen
 
 1 Das BAV kann ausländische Ausweise und Bescheinigungen für das Führen von
 
-Triebfahrzeugen anerkennen, die mit einem entsprechenden Zusatzeintrag der
-zuständigen ausländischen Behörde versehen sind.
+Triebfahrzeugen anerkennen, die mit einem entsprechenden Zusatzeintrag der zuständigen ausländischen Behörde versehen sind.
 2 Es kann mit der zuständigen ausländischen Behörde eine Vereinbarung über den
 
 Zusatzeintrag abschliessen.
@@ -502,25 +500,13 @@ b.
 
 nach einer Mundspülung unter Beachtung allfälliger Angaben des Geräteherstellers.
 
-2 Atem-Alkoholproben sind mit Geräten durchzuführen, die:
+2 Für die Geräte, mit denen die Atem-Alkoholprobe durchgeführt wird, gelten die
 
-a.
+Strassenverkehrskontrollverordnung vom 28. März 20073, die Messmittelverordnung vom 15. Februar 20064 und die entsprechenden Ausführungsvorschriften des
+Eidgenössischen Justiz- und Polizeidepartements.5
+3 Das BAV regelt in einer Richtlinie die Handhabung der Geräte zur Durchführung
 
-Atem-Alkoholmessungen mindestens in einem Bereich vornehmen können,
-der einer Blutalkoholkonzentration von 0,10–3,00 Promille entspricht;
-
-b.
-
-in einem Bereich, der einer Blutalkoholkonzentration von 0,02–1,00 Promille entspricht, eine Messungenauigkeit von höchstens 0,05 Promille aufweisen; und
-
-c.
-
-die gemessene Atem-Alkoholkonzentration (mg/l) mit einem Faktor von
-2000 in den Blutalkoholgehalt (g/kg) umrechnen.
-
-3 Das BAV regelt in einer Richtlinie die Anforderungen an die Geräte zur Durchfüh-
-
-rung von Atem-Alkoholkontrollen und ihre Handhabung.
+von Atem-Alkoholproben.6
 4 Für die Probe sind zwei Messungen erforderlich. Weichen diese um mehr als
 
 0,10 Promille voneinander ab, so sind zwei neue Messungen vorzunehmen. Ergeben
@@ -531,6 +517,18 @@ Hinweise auf eine Alkoholisierung, so ist eine Blutuntersuchung anzuordnen.
 sungen einer Blutalkoholkonzentration von 0,10 Promille und mehr, aber weniger
 als 0,50 Promille entspricht und die betroffene Person diesen Wert unterschriftlich
 anerkennt.
+
+3
+4
+5
+6
+
+SR 741.013
+SR 941.210
+Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 2357).
+Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 2357).
 
 7
 
@@ -660,8 +658,7 @@ erfolgreich abgeschlossen haben; und
 b.
 
 sich über umfassende theoretische Kenntnisse und praktische Erfahrungen
-für die Interpretation chemischer Analyseergebnisse hinsichtlich ihrer
-Bedeutung für die Dienstfähigkeit ausweisen können.
+für die Interpretation chemischer Analyseergebnisse hinsichtlich ihrer Bedeutung für die Dienstfähigkeit ausweisen können.
 
 9
 
@@ -718,7 +715,7 @@ missachtet oder die Voraussetzungen nach Artikel 8 nicht erfüllt.
 2 Sie
 
 verhindert die Ausübung einer sicherheitsrelevanten Tätigkeit auch, wenn
-dabei die Arbeits- und Ruhezeitvorschriften nach den Artikeln 4–11 des Arbeitszeitgesetzes vom 8. Oktober 19713 in schwerwiegender Weise verletzt werden.
+dabei die Arbeits- und Ruhezeitvorschriften nach den Artikeln 4–11 des Arbeitszeitgesetzes vom 8. Oktober 19717 in schwerwiegender Weise verletzt werden.
 
 Art. 27
 
@@ -730,7 +727,7 @@ der Bescheinigung
 Bescheinigung (Zulassungsdokumente) auf der Stelle ab, wenn eine Person bei der
 Ausübung der entsprechenden Tätigkeit:
 
-3
+7
 
 10
 
@@ -848,8 +845,7 @@ ihre körperliche und geistige Leistungsfähigkeit nicht oder nicht mehr ausreic
 
 b.
 
-sie an einer Sucht leidet, welche die Eignung zur sicherheitsrelevanten
-Tätigkeit ausschliesst;
+sie an einer Sucht leidet, welche die Eignung zur sicherheitsrelevanten Tätigkeit ausschliesst;
 
 c.
 
@@ -928,15 +924,13 @@ wurden, wird mit Freiheitsstrafe bis zu drei Jahren oder mit Geldstrafe bestraft
 a.
 
 bei der Ausübung einer sicherheitsrelevanten Tätigkeit im Eisenbahnbereich
-wiederholt oder in schwerwiegender Weise die gestützt auf Artikel 17
-Absatz 3 EBG vom BAV erlassenen Fahrdienstvorschriften oder auf in der
+wiederholt oder in schwerwiegender Weise die gestützt auf Artikel 17 Absatz 3 EBG vom BAV erlassenen Fahrdienstvorschriften oder auf in der
 Schweiz gelegene Strecken vom BAV als anwendbar erklärte ausländische
 Fahrdienstvorschriften verletzt;
 
 b.
 
-ohne die erforderlichen Zulassungsdokumente eine sicherheitsrelevante
-Tätigkeit ausübt;
+ohne die erforderlichen Zulassungsdokumente eine sicherheitsrelevante Tätigkeit ausübt;
 
 c.
 
