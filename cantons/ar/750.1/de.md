@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "750.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/7188/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/7194/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1992"
 format: "pdf"
 ---
@@ -12,9 +12,10 @@ format: "pdf"
 750.1
 
 Energiegesetz
-vom 24. September 2001 (Stand 1. Januar 2011)
+(kEnG)
+vom 24. September 2001 (Stand 1. Januar 2012)
 
-Der Kantonsrat des Kantons Appenzell A.Rh.,
+Der Kantonsrat von Appenzell Ausserrhoden,
 gestützt auf das eidgenössische Energiegesetz vom 26. Juni 19981) sowie
 Art. 34 der Verfassung des Kantons Appenzell A.Rh.2) vom 30. April 1995,
 beschliesst:
@@ -50,12 +51,12 @@ Abhängigkeit von einzelnen Energieträgern ist zu vermeiden.
 Die Energie ist wirtschaftlich und umweltverträglich bereitzustellen und zuverteilen.
 
 1)
-2)
 
 SR 730.0
 KV (bGS 111.1)
-
-761
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 761
+2)
 
 1
 
@@ -65,6 +66,7 @@ Art. 3
 Ausserrhodische Gesetzessammlung
 
 Energiepolitik
+a) Kanton *
 
 1
 
@@ -96,6 +98,67 @@ sind zur Mitwirkung verpflichtet. Sie sind anzuhören.
 
 Das Energiekonzept bedarf der Genehmigung durch den Kantonsrat.
 
+Art. 3a *
+1
+
+b) Gemeinden
+
+Die Gemeinden können für ihr Gebiet ein Energiekonzept erstellen.
+
+2
+
+Die Gemeinden berücksichtigen das kantonale Energiekonzept sowie
+Energiekonzepte und -planungen der Nachbargemeinden. Sie koordinieren
+ihre Planungen im Energiebereich.
+3
+
+Das Energiekonzept enthält insbesondere Angaben über:
+
+a)
+b)
+c)
+d)
+
+den gegenwärtigen und künftigen Wärmebedarf;
+die vorhandenen und erschliessbaren Wärmequellen;
+die angestrebte Wärmeversorgung;
+die notwendigen Massnahmen.
+
+4
+
+Das Energiekonzept kann für das Angebot der Wärmeversorgung mit leitungsgebundenen Energieträgern Gebietsausscheidungen enthalten, die
+insbesondere bei Massnahmen der Raumplanung als Entscheidungsgrundlage dienen.
+5
+
+Das Energiekonzept ist behördenverbindlich und bei einer Revision der
+kommunalen Richt- und Nutzungsplanung in diese aufzunehmen.
+
+2
+
+Ausserrhodische Gesetzessammlung
+
+750.1
+
+6
+
+Wenn eine im öffentlichen Interesse liegende Fernwärmeversorgung lokale
+Abwärme oder erneuerbare Energien nutzt, die Wärme zu technisch und
+wirtschaftlich zumutbaren Bedingungen anbietet und gemäss Abs. 4 ausgeschiedene Gebiete versorgt, kann die Gemeinde Grundeigentümerinnen und
+Grundeigentümer verpflichten, ihre Gebäude innert angemessener Frist an
+das Leitungsnetz anzuschliessen; ausgenommen sind bereits sanierte Wärmeanlagen und Anlagen, die mit erneuerbarer Energie betrieben werden.
+7
+
+Grundeigentümerinnen und Grundeigentümer können durch die Gemeinde
+verpflichtet werden, für das Leitungsnetz für Fernwärmeversorgungen im
+Sinne von Abs. 6 Durchleitungsrechte zu gewähren.
+Art. 3b *
+
+c) Auskunftspflicht
+
+1
+
+Energieversorgungsunternehmen erteilen Kanton und Gemeinden die für
+den Vollzug dieses Gesetzes erforderlichen Auskünfte.
 Art. 4
 
 Aufsicht
@@ -111,38 +174,45 @@ Das Departement Bau und Umwelt kann Weisungen erlassen.
 Art. 5
 1
 
-Die Gemeinden vollziehen die Vorschriften über die
+Die Gemeinden vollziehen die Vorschriften über: *
 
-a)
-b)
-c)
+a) *
+b) *
+c) *
+d) *
+e) *
+f) *
+g) *
 2
 
-Anforderungen an den Wärme- und Kälteschutz sowie die Haustechnik
-von Bauten (Art. 10);
-verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
-(Art. 11);
-Anlagen zur Kühlung oder Befeuchtung (Art. 12).
+Vollzug
+
+den Wärme- und Kälteschutz von Bauten;
+den Höchstanteil an nicht erneuerbaren Energien;
+die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung;
+den Elektrizitätsbedarf für Beleuchtung und Belüftung;
+haustechnische Anlagen;
+ortsfeste elektrische Widerstandsheizungen;
+Heizungen im Freien und beheizte Freiluftbäder.
 
 Das Amt für Umwelt
 
 a)
 b)
-c)
-2
-
-Vollzug
 
 vollzieht die übrigen bundesrechtlichen und kantonalen Vorschriften,
 soweit nichts anderes bestimmt ist;
 unterstützt die Gemeinden beim Vollzug;
-ist Kontaktstelle zum zuständigen Bundesamt.
+3
+
+750.1
+c)
 
 Ausserrhodische Gesetzessammlung
 
-Art. 6
+ist Kontaktstelle zum zuständigen Bundesamt.
 
-750.1
+Art. 6
 
 Übertragung und gemeinsame Erfüllung von Vollzugsaufgaben *
 
@@ -176,12 +246,20 @@ einzelnen Vorschriften gewähren, wenn dadurch keine überwiegenden öffentliche
 2
 
 Wer eine Ausnahmebewilligung beanspruchen will, hat dafür ein Gesuch
-einzureichen. Von der Gesuchstellerin oder vom Gesuchsteller können spezifischeNachweise verlangt werden.
+einzureichen. Von der Gesuchstellerin oder vom Gesuchsteller können
+spezifischeNachweise verlangt werden.
 3
 
 Die Ausnahmebewilligung kann mit Bedingungen oder Auflagen verknüpft
 oder befristet werden.
+
+4
+
+Ausserrhodische Gesetzessammlung
+
 Art. 8
+
+750.1
 
 Nachweis
 
@@ -190,13 +268,6 @@ Nachweis
 Ist nach diesem Gesetz oder den Ausführungsbestimmungen ein Nachweis
 erforderlich, so ist dieser vor Baubeginn einzureichen. Die zuständige Behörde kann weitere Unterlagen verlangen, soweit sie für die Beurteilung des
 Nachweises notwendig sind.
-
-3
-
-750.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Mit dem Nachweis ist zu belegen, dass die energierelevanten Vorschriften
@@ -208,83 +279,203 @@ Die zuständige Behörde überprüft den Nachweis. Mit den entsprechenden
 Arbeiten darf erst begonnen werden, wenn die zuständige Behörde den
 Nachweis genehmigt hat.
 
-II. Energiesparmassnahmen
+II. Grundsatz *
 Art. 9
 
 (2.)
 
-Grundsatz
+*
 
 1
 
 Bauten, Anlagen oder Teile davon sowie damit zusammenhängende Ausstattungen und Ausrüstungen (Haustechnik) sind derart zu erstellen, zu betreiben und zu unterhalten, dass eine sparsame und rationelle Energieverwendung gewährleistet ist.
 2
 
-Energierelevante Massnahmen haben sich dabei am Stand der Technik zu
-orientieren. Soweit nichts anderes bestimmt ist, gelten als Stand der Technik
-die Anforderungen und Rechenmethoden der geltenden Normen und Empfehlungen der Fachorganisationen.
-Art. 10
-
-Anforderungen an den Wärme- und Kälteschutz sowie die
-Haustechnik von Bauten
-
-1
-
-Neubauten und einem Neubau gleichzustellende Umbauten und Anbauten
-sind derart zu erstellen und auszurüsten, dass sie hinsichtlich des Wärmeund Kälteschutzes sowie der Haustechnik dem Stand der Technik entsprechen und dass höchstens 80% des zulässigen Wärmebedarfs für Heizung
-und Warmwasser mit nichterneuerbaren Energien gedeckt werden.
-2
-
-Dem Stand der Technik haben im Weiteren energierelevante Umbauten
-und Umnutzungen von bestehenden Bauten sowie Neuinstallationen von
-haustechnischen Anlagen (Haustechnik), deren Änderung, Erneuerung und
-Umbauzu entsprechen.
+Der Regierungsrat regelt die Anforderungen und deren Nachweis. Er orientiert sich dabei am Stand der Technik und der Wirtschaftlichkeit. Er kann insbesondere Energiekennzahlen vorschreiben sowie Normen, Empfehlungen
+und Richtlinien von Fachorganisationen verbindlich erklären. *
 3
 
+Soweit nichts anderes bestimmt ist, gelten als Stand der Technik die Anforderungen und Rechenmethoden der geltenden Normen, Empfehlungen und
+Richtlinien der Fachorganisationen. *
 4
 
-Die Bauenden haben die Einhaltung der Anforderungen nachzuweisen.
+In Sondernutzungsplänen können für Neubauten weitergehende energetische Anforderungen verbindlich erklärt werden. *
+
+5
+
+750.1
 
 Ausserrhodische Gesetzessammlung
 
-Art. 11
+IIa. Bauten *
+Art. 10
 
-750.1
+(2a.)
+
+Höchstanteil an nicht erneuerbaren Energien *
+
+1
+
+Neubauten sowie einem Neubau gleichzustellende Umbauten und Anbauten sind so zu erstellen und auszurüsten, dass höchstens 80 Prozent des
+zulässigen Wärmebedarfs für Heizung und Warmwasser mit nicht erneuerbaren Energien gedeckt werden. *
+2
+
+Der Regierungsrat regelt die Einzelheiten und die Ausnahmen, insbesondere für Um- und Anbauten mit geringer neu geschaffener Energiebezugsfläche. *
+3
+
+…*
+
+Art. 11
 
 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
 
 1
 
-Neue Bauten, welche zentral beheizt werden und fünf oder mehr Nutzeinheiten umfassen, sind durch die Eigentümerinnen oder Eigentümer mit den
-notwendigen Geräten zur Erfassung des Wärmeverbrauchs für Heizenergie
-und Warmwasser auszurüsten. Die Kosten für den Wärmeverbrauch sind
-überwiegend anhand des gemessenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen.
+Mit den nötigen Geräten zur Erfassung des individuellen Wärmeverbrauchs
+für Heizung und Warmwasser sind auszurüsten: *
+a) * neue Bauten und Gebäudegruppen mit zentraler Wärmeversorgung für
+fünf oder mehr Nutzeinheiten;
+b) * bestehende Bauten mit zentraler Wärmeversorgung für fünf oder mehr
+Nutzeinheiten bei der Gesamterneuerung des Heizungs- und/oder
+Warmwassersystems.
 2
 
-Neue Bauten mit besonders tiefem Energieverbrauch, hohem Anteil an erneuerbarer Energie am Energiebedarf für Warmwasser und Heizung oder einer geringen installierten Wärmeerzeugerleistung können von der Ausrüstungs- und Abrechnungspflicht befreit werden.
-Art. 12
+Bestehende Gebäudegruppen mit zentraler Wärmeversorgung sind mit den
+nötigen Geräten zur Erfassung des Wärmeverbrauchs für Heizung pro Gebäude auszurüsten, wenn an einem oder mehreren Gebäuden die Gebäudehülle zu über 75 Prozent saniert wird. *
+3
 
-Anlagen zur Kühlung oder Befeuchtung
+In Bauten und Gebäudegruppen, für die eine Ausrüstungspflicht besteht,
+sind die Kosten für den Wärmeverbrauch (Heizenergie und evtl. Warmwasser) zum überwiegenden Teil anhand des gemessenen Verbrauchs der einzelnen Nutzeinheiten abzurechnen. *
+4
 
+Der Regierungsrat regelt die Einzelheiten und die Ausnahmen von der Ausrüstungs- und Abrechnungspflicht für Bauten und Gebäudegruppen mit besonders tiefem Energieverbrauch oder geringer installierter Wärmeerzeugerleistung. *
+
+6
+
+Ausserrhodische Gesetzessammlung
+
+IIb. Anlagen *
+Art. 12 *
+
+750.1
+(2b.)
+
+…
+
+Art. 12a * Bewilligungspflicht
 1
 
-Für den Einbau von Anlagen zur Kühlung oder Befeuchtung von Räumen
-ist ein Bedarfsnachweis zu erbringen.
+Bewilligungspflichtig nach diesem Gesetz sind die Erstellung, die Änderung
+sowie der Ersatz von:
+a)
+b)
+c)
+d)
+
+thermischen Elektrizitätserzeugungsanlagen;
+ortsfesten elektrischen Widerstandsheizungen;
+ortsfesten Heizungen im Freien;
+beheizten Freiluftbädern mit mehr als 8 m³ Inhalt.
+
 2
 
-Anlagen mit geringer Leistung können von der Nachweispflicht befreit werden.
-Art. 13
-
-Weitere Massnahmen
-
+Der Regierungsrat regelt die Ausnahmen, insbesondere für Anlagen mit geringer Betriebsdauer.
+Art. 12b * Thermische Elektrizitätserzeugungsanlagen
 1
 
-Der Kantonsrat kann den Regierungsrat ermächtigen, weitere Massnahmen zur sparsamen und rationellen Energienutzung einzuführen.
+Mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen werden bewilligt, wenn die im Betrieb entstehende Wärme fachgerecht und vollständig genutzt wird.
 2
 
-Er kann insbesondere die Erstellung, den Ersatz oder die wesentliche Änderung bestimmter energietechnischer Einrichtungen, Anlagen oder dergleichen als bewilligungspflichtig erklären oder der Nachweispflicht unterstellen
-und die Erteilung der Bewilligung oder das Gelingen des Nachweises unter
-anderem vom Gebrauch erneuerbarer Energien, von baulichen oder betrieblichen Massnahmen oder der Verfügbarkeit anderer Energien abhängig machen.
+Mit erneuerbaren Brennstoffen betriebene Elektrizitätserzeugungsanlagen
+werden bewilligt, wenn die Wärme fachgerecht und weitgehend genutzt wird.
+3
+
+Der Regierungsrat regelt die Ausnahmen, insbesondere für Anlagen mit geringer Betriebsdauer und für Anlagen, die nicht durch das öffentliche Verteilnetz erschlossen sind.
+Art. 12c * Ortsfeste elektrische Widerstandsheizungen
+1
+
+Ortsfeste elektrische Widerstandsheizungen zur Gebäudebeheizung sind
+grundsätzlich verboten. Dies gilt namentlich für:
+a)
+b)
+
+c)
+
+die Neuinstallation ortsfester elektrischer Widerstandsheizungen;
+den Ersatz von ortsfesten elektrischen Widerstandsheizungen mit
+Wasserverteilsystem durch eine ortsfeste elektrische Widerstandsheizung;
+den Einsatz einer ortsfesten elektrischen Widerstandsheizung als Zusatzheizung.
+
+7
+
+750.1
+
+Ausserrhodische Gesetzessammlung
+
+2
+
+Der Regierungsrat regelt die Ausnahmen, insbesondere für elektrische Widerstandsheizungen ohne Wasserverteilsystem und Notheizungen.
+Art. 12d * Ortsfeste Heizungen im Freien
+1
+
+Heizungen im Freien werden bewilligt, wenn sie ausschliesslich mit erneuerbarer Energie oder nicht anders nutzbarer Abwärme betrieben werden.
+2
+
+Mit nicht erneuerbarer Energie betriebene Heizungen im Freien werden bewilligt, wenn
+a)
+b)
+c)
+
+die Sicherheit von Personen und Sachen oder der Schutz von technischen Einrichtungen den Betrieb einer Heizung im Freien erfordert,
+bauliche und betriebliche Massnahmen nicht ausführbar oder unverhältnismässig sind, und
+die Heizungen mit einer temperatur- und feuchteabhängigen Regelung
+ausgerüstet sind.
+
+Art. 12e * Beheizte Freiluftbäder
+1
+
+Beheizte Freiluftbäder werden bewilligt, wenn sie ausschliesslich mit erneuerbaren Energien oder mit nicht anderweitig nutzbarer Abwärme betrieben werden.
+2
+
+Elektrische Wärmepumpen dürfen zur Beheizung von Freiluftbädern eingesetzt werden, wenn eine Abdeckung der Wasserfläche gegen Wärmeverluste vorhanden ist.
+
+IIc. Besondere Bestimmungen *
+Art. 12f *
+1
+
+(2c.)
+
+Grossverbraucher
+
+Grossverbraucher mit einem jährlichen Wärmeverbrauch von mehr als 5
+GWh oder einem jährlichen Elektrizitätsverbrauch von mehr als 0.5 GWh
+können vom Departement Bau und Umwelt verpflichtet werden, ihren Energieverbrauch zu analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung zu realisieren.
+
+8
+
+Ausserrhodische Gesetzessammlung
+
+750.1
+
+2
+
+Abs. 1 gilt nicht für Grossverbraucher, die sich verpflichten, individuell oder
+in einer Gruppe Verbrauchsziele einzuhalten, welche das Departement Bau
+und Umwelt für die Entwicklung des Energieverbrauchs vorgibt. In diesem
+Fall können Grossverbraucher von der Einhaltung von Vorschriften nach diesem Gesetz entbunden werden. Der Regierungsrat regelt die Einzelheiten.
+3
+
+Das Departement Bau und Umwelt schliesst Vereinbarungen nach Abs. 2
+ab. Es kann Vereinbarungen aufheben, wenn die Verbrauchsziele nicht eingehalten werden.
+Art. 12g * Gebäudeenergieausweis
+1
+
+Der Kanton führt einen freiwilligen Gebäudeenergieausweis ein.
+
+Art. 13 *
+
+…
+
 Art. 14
 
 Vorbild der öffentlichen Hand
@@ -297,50 +488,23 @@ Energie sowie den Einsatz erneuerbarer Energieträger vor.
 
 Der Regierungsrat kann für den kantonalen Bereich Weisungen und für
 den kommunalen Bereich Empfehlungen erlassen.
-5
+
+III. Energieversorgung
+Art. 15 *
+
+…
+
+Art. 16 *
+
+…
+
+(3.)
+
+9
 
 750.1
 
 Ausserrhodische Gesetzessammlung
-
-III. Energieversorgung
-Art. 15
-
-(3.)
-
-Anschlussbedingungen für Eigenproduzentinnen oder Eigenproduzenten
-
-1
-
-Die Unternehmungen der öffentlichen Energieversorgung sind im Rahmendes Bundesrechts verpflichtet, die von Eigenproduzentinnen oder Eigenproduzenten angebotene Überschussenergie abzunehmen und zu vergüten.
-2
-
-In Streitfällen setzt das Departement Bau und Umwelt die Anschlussbedingungen für Eigenproduzentinnen oder Eigenproduzenten fest. Es berücksichtigt dabei insbesondere das Verhältnis zwischen Produktionskosten und
-Übernahmepreis.
-3
-
-Der Kantonsrat ist befugt, bei Bedarf einen Ausgleichsfonds zu schaffen.
-
-Art. 16
-
-Mit fossilen Brennstoffen betriebene Elektrizitätserzeugungsanlagen
-
-1
-
-Die Erstellung, der Ersatz, die wesentliche Änderung und der Betrieb von
-Elektrizitätserzeugungsanlagen, welche mit fossilen Brennstoffen betrieben
-werden, bedürfen einer Bewilligung des Amtes für Umweltschutz.
-2
-
-Keiner Bewilligung bedürfen:
-
-a)
-b)
-c)
-
-Anlagen für den Betrieb zur Notstromversorgung bei Netzausfall;
-Probeläufe von geringer Dauer;
-kleinere Anlagen, welche nicht ganzjährig betrieben werden, für Bauten, die nicht durch das Verteilnetz erschlossen sind.
 
 IV. Förderung
 Art. 17
@@ -357,40 +521,58 @@ Energieverwendung sowie über die Nutzung erneuerbarer Energien.
 2
 
 Es kann gemäss den Weisungen des Departements Bau und Umwelt private Fachleute oder Organisationen zur Mitarbeit beiziehen.
-
-6
-
-Ausserrhodische Gesetzessammlung
-
 Art. 18
 
-750.1
-
-Förderungsprogramme
+Förderprogramme
 
 1
 
-Der Kanton fördert im Rahmen seiner Möglichkeiten mittels Förderungsprogrammen:
-a)
-b)
-c)
+Der Kanton fördert im Rahmen seiner Möglichkeiten mittels Förderprogrammen oder einzelfallweise: *
+a) *
+b) *
+c) *
+d) *
 
-Massnahmen zur sparsamen und rationellen Energienutzung sowie
-zur Nutzung von erneuerbaren Energien und Abwärme;
-die Aus- und Weiterbildung, insbesondere von Fachleuten;
-die Information, Beratung und das Marketing im Energiebereich.
-
-Förderungsleistungen zur rationellen Energienutzung sowie zur Nutzung von
-erneuerbaren Energien und Abwärme richten sich nach der eingesparten respektive nach der absetzbaren Energiemenge. Die Beitragshöhe kann zur
+Massnahmen zur sparsamen und rationellen Energienutzung;
+Massnahmen zur Nutzung von erneuerbaren Energien;
+Massnahmen zur Abwärmenutzung;
+energiebezogene Aus- und Weiterbildung, Information, Beratung und
+Marketing;
+e) * Forschung, Entwicklung und Demonstration neuer Energietechnologien, insbesondere im Bereich der sparsamen und rationellen Energienutzung sowie der Nutzung erneuerbarer Energien.
+Förderungsleistungen nach lit. a-c richten sich nach der eingesparten respektive nach der absetzbaren Energiemenge. Die Beitragshöhe kann zur
 Vereinfachung aufgrund von Flächen oder der installierten Leistung bestimmt werden.
 2
 
-Das Departement Bau und Umwelt erarbeitet die Förderungsprogramme.
-Der Regierungsrat beschliesst über die Förderungsprogramme und sorgt für
-die Bereitstellung der notwendigen finanziellen Mittel als Rahmenkredit.
+Das Departement Bau und Umwelt erarbeitet die Förderprogramme. Der
+Regierungsrat beschliesst die Förderprogramme und entscheidet über Förderleistungen im Einzelfall. *
 3
 
-Auf Förderungsleistungen besteht kein Anspruch.
+Auf Förderleistungen besteht kein Anspruch.
+
+Art. 18a * Energiefonds
+1
+
+Der Kanton errichtet einen Fonds zur Finanzierung von Massnahmen nach
+Art. 18 Abs. 1.
+
+10
+
+Ausserrhodische Gesetzessammlung
+
+750.1
+
+2
+
+Der Fonds wird geäufnet mit einem Drittel der Erträge aus Beteiligungen an
+Energiegesellschaften sowie aus allgemeinen Staatsmitteln bis zu einer maximalen Höhe von 4,5 Millionen Franken.
+3
+
+Der Kantonsrat legt den Beitrag des Kantons im Voranschlag so fest, dass
+der Fonds für das Voranschlagsjahr eine minimale Höhe von 1,5 Millionen
+Franken aufweist.
+4
+
+Der Fonds ist Bestandteil der Staatsrechnung.
 
 V. Schlussbestimmungen
 Art. 19
@@ -409,7 +591,8 @@ Jede Person ist verpflichtet, den Behörden die für den Vollzug erforderlichen 
 zu dulden.
 3
 
-Die Gemeinden informieren das Amt für Umwelt auf Anfrage über ihre Vollzugsmassnahmen.
+Die Gemeinden informieren das Amt für Umwelt auf Anfrage über ihre
+Vollzugsmassnahmen.
 Art. 20
 
 Rechtsschutz
@@ -419,13 +602,6 @@ Rechtsschutz
 Gegen Verfügungen des Amtes für Umweltschutz und der Gemeinderäte
 kann an das Departement Bau und Umwelt rekurriert werden. Gegen
 Rechtsmittelentscheide des Departements Bau und Umwelt kann Beschwerde an das Verwaltungsgericht erhoben werden.
-
-7
-
-750.1
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Gegen erstinstanzliche Verfügungen des Departements Bau und Umwelt
@@ -441,8 +617,19 @@ Kantonale Behörden erheben Gebühren nach dem Gesetz über die Gebühren in Ver
 
 Die Gemeinden erheben Gebühren nach dem Gesetz über die Gebühren
 der Gemeinden2).
+1)
+2)
+
+bGS 233.2
+bGS 153.2
+
+11
+
+750.1
 Art. 22
 1
+
+Ausserrhodische Gesetzessammlung
 
 Übergangsbestimmung
 
@@ -454,8 +641,8 @@ Aufhebung bisherigen Rechts
 
 1
 
-Die Verordnung über die vorläufige Einführung der Energiegesetzgebung 3)
-wird aufgehoben.
+Die Verordnung über die vorläufige Einführung der Energiegesetzgebung 1)
+wird aufgehoben. *
 Art. 24
 1
 
@@ -474,75 +661,323 @@ fahrlässig oder vorsätzlich zuwiderhandelt, wird mit Busse bis zu
 Fr. 40 000.– bestraft.
 2
 
-Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung4). *
+Zuständigkeit und Verfahren richten sich nach der Schweizerischen Strafprozessordnung2). *
 Art. 26
-1
-
-1)
 
 Referendum und Inkrafttreten
 
-Das Gesetz untersteht dem fakultativen Referendum5).
+1
 
-bGS 233.2
-bGS 153.2
-bGS 750.1
-4)
-Strafprozessordnung (StPO; SR 312.0)
-5)
-Die Referendumsfrist ist am 27. November 2001 unbenützt abgelaufen (vgl. RRB
-vom18. Dezember 2001)
-2)
-3)
-
-8
-
-Ausserrhodische Gesetzessammlung
+Das Gesetz untersteht dem fakultativen Referendum3).
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten6).
+Der Regierungsrat bestimmt das Inkrafttreten4).
 
-6)
+1)
 
+bGS 750.1
+Strafprozessordnung (StPO; SR 312.0)
+3)
+Die Referendumsfrist ist am 27. November 2001 unbenützt abgelaufen (vgl. RRB
+vom18. Dezember 2001)
+4)
 1. Januar 2002 (RRB vom 18. Dezember 2001)
+2)
 
-750.1
-
-9
-
-750.1
+12
 
 Ausserrhodische Gesetzessammlung
+
+750.1
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 26.06.2006
 26.06.2006
 13.09.2010
-
-10
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
 
 Inkrafttreten
 01.10.2006
 01.10.2006
 01.01.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 
 Element
 Art. 6
 Art. 6 Abs. 4
 Art. 25 Abs. 2
+Art. 3
+Art. 3a
+Art. 3b
+Art. 5 Abs. 1
+Art. 5 Abs. 1, a)
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 1, e)
+Art. 5 Abs. 1, f)
+Art. 5 Abs. 1, g)
+Titel 2.
+Art. 9
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 9 Abs. 4
+Titel 2a.
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a)
+Art. 11 Abs. 1, b)
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
+Titel 2b.
+Art. 12
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Titel 2c.
+Art. 12f
+Art. 12g
+Art. 13
+Art. 15
+Art. 16
+Art. 18 Abs. 1
+Art. 18 Abs. 1, a)
+Art. 18 Abs. 1, b)
+Art. 18 Abs. 1, c)
+Art. 18 Abs. 1, d)
+Art. 18 Abs. 1, e)
 
 Änderung
 Titel geändert
 eingefügt
 geändert
+Titel geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 
-Fundstelle
-943
-943
-1173 / Abl.
-2010, S. 1124
+Lf. Nr. / Abl.
+943 / 2006, S. 122
+943 / 2006, S. 122
+1173 / 2010, S. 1124
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+
+13
+
+750.1
+Beschluss
+21.02.2011
+21.02.2011
+21.02.2011
+
+14
+
+Ausserrhodische Gesetzessammlung
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+
+Element
+Art. 18 Abs. 2
+Art. 18a
+Art. 23 Abs. 1
+
+Änderung
+geändert
+eingefügt
+geändert
+
+Lf. Nr. / Abl.
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
 
 Ausserrhodische Gesetzessammlung
 
@@ -550,29 +985,288 @@ Ausserrhodische Gesetzessammlung
 
 Änderungstabelle - Nach Artikel
 Element
+Art. 3
+Art. 3a
+Art. 3b
+Art. 5 Abs. 1
+Art. 5 Abs. 1, a)
+Art. 5 Abs. 1, b)
+Art. 5 Abs. 1, c)
+Art. 5 Abs. 1, d)
+Art. 5 Abs. 1, e)
+Art. 5 Abs. 1, f)
+Art. 5 Abs. 1, g)
 Art. 6
 Art. 6 Abs. 4
-Art. 25 Abs. 2
+Titel 2.
+Art. 9
+Art. 9 Abs. 2
+Art. 9 Abs. 3
+Art. 9 Abs. 4
+Titel 2a.
+Art. 10
+Art. 10 Abs. 1
+Art. 10 Abs. 2
+Art. 10 Abs. 3
+Art. 11 Abs. 1
+Art. 11 Abs. 1, a)
+Art. 11 Abs. 1, b)
+Art. 11 Abs. 2
+Art. 11 Abs. 3
+Art. 11 Abs. 4
+Titel 2b.
+Art. 12
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Titel 2c.
+Art. 12f
+Art. 12g
+Art. 13
+Art. 15
+Art. 16
+Art. 18 Abs. 1
+Art. 18 Abs. 1, a)
+Art. 18 Abs. 1, b)
+Art. 18 Abs. 1, c)
+Art. 18 Abs. 1, d)
+Art. 18 Abs. 1, e)
+Art. 18 Abs. 2
 
 Beschluss
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
 26.06.2006
 26.06.2006
-13.09.2010
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
+21.02.2011
 
 Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 01.10.2006
 01.10.2006
-01.01.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
 
 Änderung
 Titel geändert
 eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+eingefügt
+geändert
+Titel geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+Titel geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 
-Fundstelle
-943
-943
-1173 / Abl.
-2010, S. 1124
+Lf. Nr. / Abl.
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+943 / 2006, S. 122
+943 / 2006, S. 122
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1196 / 2011, S. 248
 
-11
+15
+
+750.1
+Element
+Art. 18a
+Art. 23 Abs. 1
+Art. 25 Abs. 2
+
+16
+
+Ausserrhodische Gesetzessammlung
+
+Beschluss
+21.02.2011
+21.02.2011
+13.09.2010
+
+Inkrafttreten
+01.01.2012
+01.01.2012
+01.01.2011
+
+Änderung
+eingefügt
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1196 / 2011, S. 248
+1196 / 2011, S. 248
+1173 / 2010, S. 1124
