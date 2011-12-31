@@ -4,351 +4,202 @@ sr: "784.409"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/178"
 title: "Geschäftsreglement vom 1. März 2007 der Unabhängigen Beschwerdeinstanz für Radio und Fernsehen (Geschäftsreglement UBI)"
 lang: "de"
-version: "2007-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/178/20070401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-178-20070401-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/178/20120101/de/xml/fedlex-data-admin-ch-eli-cc-2007-178-20120101-de-xml-6.xml"
+format: "akn"
 ---
-
-Geschäftsreglement
-der Unabhängigen Beschwerdeinstanz
-für Radio und Fernsehen
 
 784.409
 
+Geschäftsreglement <br>der Unabhängigen Beschwerdeinstanz für Radio und Fernsehen
+
 (Geschäftsreglement UBI)
-vom 1. März 2007 (Stand am 1. April 2007)
+
+vom 1. März 2007 (Stand am 1. Januar 2012)
+
 Vom Bundesrat genehmigt am 16. März 2007
 
 Die Unabhängige Beschwerdeinstanz für Radio und Fernsehen,
-gestützt auf Artikel 85 Absatz 2 des Bundesgesetzes vom 24. März 20061 über
-Radio und Fernsehen (RTVG)
+
+gestützt auf Artikel 85 Absatz 2 des Bundesgesetzes vom 24. März 2006[^1] über Radio und Fernsehen (RTVG)
+
 verordnet:
 
-1. Abschnitt: Organisation
-Art. 1
+# 1. Abschnitt: Organisation
 
-Sitz, Vizepräsidium und Ausschüsse
+###### Art. 1 Sitz, Vizepräsidium und Ausschüsse
 
-1 Die Unabhängige Beschwerdeinstanz für Radio und Fernsehen (UBI) hat ihren Sitz
+<sup>1</sup> Die Unabhängige Beschwerdeinstanz für Radio und Fernsehen (UBI) hat ihren Sitz in Bern.
 
-in Bern.
-2 Sie bestimmt ihren Vizepräsidenten oder ihre Vizepräsidentin.
-3 Sie kann Ausschüsse bilden.
+<sup>2</sup> Sie bestimmt ihren Vizepräsidenten oder ihre Vizepräsidentin.
 
-Art. 2
+<sup>3</sup> Sie kann Ausschüsse bilden.
 
-Präsident oder Präsidentin
+###### Art. 2 Präsident oder Präsidentin
 
-1 Der Präsident oder die Präsidentin hat folgende Aufgaben. Er oder sie:
+<sup>1</sup>
 
-a.
+Der Präsident oder die Präsidentin hat folgende Aufgaben. Er oder sie:
 
-leitet die Sitzungen der UBI;
+- a. leitet die Sitzungen der UBI;
+- b. beaufsichtigt die Geschäftsführung des Sekretariats;
+- c. ist verantwortlich für die Öffentlichkeitsarbeit sowie die Pflege von Kontakten mit in- und ausländischen Behörden;
+- d. nimmt die in diesem Geschäftsreglement genannten Aufgaben wahr.
 
-b.
+<sup>2</sup> Bei Verhinderung übernimmt der Vizepräsident oder die Vizepräsidentin die Vertretung.
 
-beaufsichtigt die Geschäftsführung des Sekretariats;
+###### Art. 3 Wahl des Sekretariats
 
-c.
+<sup>1</sup> Der Leiter oder die Leiterin des Sekretariats wird vom Präsidenten oder der Präsidentin nach Anhörung der übrigen Mitglieder bestimmt.
 
-ist verantwortlich für die Öffentlichkeitsarbeit sowie die Pflege von Kontakten mit in- und ausländischen Behörden;
+<sup>2</sup> Der Präsident oder die Präsidentin und der Leiter oder die Leiterin des Sekretariats bestimmen das übrige Sekretariatspersonal.
 
-d.
+###### Art. 4 Aufgaben des Sekretariats
 
-nimmt die in diesem Geschäftsreglement genannten Aufgaben wahr.
+<sup>1</sup> Das Sekretariat begleitet die Geschäfte der Instanz fachlich und administrativ.
 
-2 Bei
+<sup>2</sup>
 
-Verhinderung übernimmt der Vizepräsident oder die Vizepräsidentin die
-Vertretung.
+Dem Sekretariat obliegen insbesondere folgende Aufgaben. Es:
 
-AS 2007 1059
-1
-SR 784.40
+- a. instruiert die Beschwerdeverfahren;
+- b. organisiert die Sitzungen und führt die Protokolle;
+- c. verfasst die Entscheidbegründungen und eröffnet die Entscheide;
+- d. erstellt den Tätigkeitsbericht;
+- e. führt die Geschäftskontrolle;
+- f. unterhält die Web-Site;
+- g. entscheidet in Absprache mit dem Präsidenten oder der Präsidentin über Gesuche um den Zugang zu amtlichen Dokumenten im Sinne von Artikel 10 ff. des Öffentlichkeitsgesetzes vom 17. Dezember 2004[^2].
 
-1
+<sup>3</sup> Das Sekretariat vertritt die UBI gegenüber der Bundesverwaltung und ist Ansprechpartner für die Öffentlichkeit.
 
-784.409
-Art. 3
+###### Art. 5 Sitzungen
 
-Fernmeldeverkehr
+<sup>1</sup> Der Präsident oder die Präsidentin lädt in Absprache mit dem Sekretariat zu den Sitzungen ein. Die Traktandenliste ist den Mitgliedern in der Regel 14 Tage im Voraus zuzustellen.
 
-Wahl des Sekretariats
+<sup>2</sup> Die Unterlagen der zu behandelnden Geschäfte werden in der Regel mit der Einladung zugestellt.
 
-1 Der Leiter oder die Leiterin des Sekretariats wird vom Präsidenten oder der Präsi-
+###### Art. 6 Voranschlag und Rechnungswesen[^3]
 
-dentin nach Anhörung der übrigen Mitglieder bestimmt.
-2 Der Präsident oder die Präsidentin und der Leiter oder die Leiterin des Sekretariats
+<sup>1</sup> Die UBI erstellt ihren Voranschlag und reicht diesen dem Generalsekretariat des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation (UVEK) ein.[^4]
 
-bestimmen das übrige Sekretariatspersonal.
-Art. 4
+<sup>2</sup> Das Rechnungswesen der UBI wird vom Generalsekretariat des Departements für Umwelt, Verkehr, Energie und Kommunikation besorgt.
 
-Aufgaben des Sekretariats
-
-1 Das Sekretariat begleitet die Geschäfte der Instanz fachlich und administrativ.
-2 Dem Sekretariat obliegen insbesondere folgende Aufgaben. Es:
-
-a.
-
-instruiert die Beschwerdeverfahren;
-
-b.
-
-organisiert die Sitzungen und führt die Protokolle;
-
-c.
-
-verfasst die Entscheidbegründungen und eröffnet die Entscheide;
-
-d.
-
-erstellt den Tätigkeitsbericht;
-
-e.
-
-führt die Geschäftskontrolle;
-
-f.
-
-unterhält die Web-Site;
-
-g.
-
-entscheidet in Absprache mit dem Präsidenten oder der Präsidentin über
-Gesuche um den Zugang zu amtlichen Dokumenten im Sinne von Artikel 10 ff. des Öffentlichkeitsgesetzes vom 17. Dezember 20042.
-
-3 Das
-
-Sekretariat vertritt die UBI gegenüber der Bundesverwaltung und ist
-Ansprechpartner für die Öffentlichkeit.
-Art. 5
-
-Sitzungen
-
-1 Der Präsident oder die Präsidentin lädt in Absprache mit dem Sekretariat zu den
-
-Sitzungen ein. Die Traktandenliste ist den Mitgliedern in der Regel 14 Tage im
-Voraus zuzustellen.
-2 Die Unterlagen der zu behandelnden Geschäfte werden in der Regel mit der Einla-
-
-dung zugestellt.
-Art. 6
-
-Finanzierung und Rechnungswesen
-
-1 Die für die Erfüllung der Aufgaben der UBI notwendigen Personal- und Sachmittel
-
-werden im Voranschlag des Generalsekretariats des Departements für Umwelt,
-Verkehr, Energie und Kommunikation eingestellt.
-2 Das Rechnungswesen der UBI wird vom Generalsekretariat des Departements für
-Umwelt, Verkehr, Energie und Kommunikation besorgt.
-
-Art. 7
-
-Amtsgeheimnis
+###### Art. 7 Amtsgeheimnis
 
 Die Mitglieder der UBI und ihres Sekretariats wahren das Amtsgeheimnis.
-2
 
-2
+# 2. Abschnitt: Beschwerdeverfahren
 
-SR 152.3
+###### Art. 8 Arbeitsverteilung
 
-Geschäftsreglement UBI
+<sup>1</sup> Der Präsident oder die Präsidentin bestimmt eine Referentin oder einen Referenten für jede Beschwerde.
 
-784.409
+<sup>2</sup> Diese erstatten Bericht und stellen Antrag.
 
-2. Abschnitt: Beschwerdeverfahren
-Art. 8
+<sup>3</sup> Das Sekretariat kann zur Mitarbeit bei der Berichterstattung beigezogen werden.
 
-Arbeitsverteilung
+###### Art. 9 Ausstand
 
-1 Der Präsident oder die Präsidentin bestimmt eine Referentin oder einen Referenten
+Die Mitglieder informieren die UBI über allfällige Ausstandsgründe. Ist der Ausstand streitig, so entscheidet darüber die UBI unter Ausschluss des betroffenen Mitglieds gemäss Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^5] über das Verwaltungsverfahren (VwVG).
 
-für jede Beschwerde.
-2 Diese erstatten Bericht und stellen Antrag.
-3 Das Sekretariat kann zur Mitarbeit bei der Berichterstattung beigezogen werden.
-
-Art. 9
-
-Ausstand
-
-Die Mitglieder informieren die UBI über allfällige Ausstandsgründe. Ist der Ausstand streitig, so entscheidet darüber die UBI unter Ausschluss des betroffenen
-Mitglieds gemäss Artikel 10 des Bundesgesetzes vom 20. Dezember 19683 über das
-Verwaltungsverfahren (VwVG).
-Art. 10
-
-Expertinnen und Experten
+###### Art. 10 Expertinnen und Experten
 
 Die UBI kann Expertinnen oder Experten beiziehen.
-Art. 11
 
-Öffentliche Beratung
+###### Art. 11 Öffentliche Beratung
 
-1 Die UBI beschliesst, ob schützenswerte Privatinteressen einer öffentlichen Bera-
+<sup>1</sup> Die UBI beschliesst, ob schützenswerte Privatinteressen einer öffentlichen Beratung gemäss Artikel 97 Absatz 1 RTVG entgegenstehen.
 
-tung gemäss Artikel 97 Absatz 1 RTVG entgegenstehen.
-2 Mindestens zehn Tage vor der Sitzung publiziert die UBI die Verhandlungsgegen-
+<sup>2</sup> Mindestens zehn Tage vor der Sitzung publiziert die UBI die Verhandlungsgegenstände, über welche öffentlich beraten wird, auf ihrer Web-Site.
 
-stände, über welche öffentlich beraten wird, auf ihrer Web-Site.
-3 Für Medienvertreterinnen und Medienvertreter sowie für die Verfahrensbeteiligten
+<sup>3</sup> Für Medienvertreterinnen und Medienvertreter sowie für die Verfahrensbeteiligten sind Sitzplätze reserviert.
 
-sind Sitzplätze reserviert.
-4 Bild- und Tonaufnahmen sind nicht gestattet. Der Präsident oder die Präsidentin
+<sup>4</sup> Bild- und Tonaufnahmen sind nicht gestattet. Der Präsident oder die Präsidentin kann in Absprache mit den übrigen Mitgliedern Ausnahmen vorsehen.
 
-kann in Absprache mit den übrigen Mitgliedern Ausnahmen vorsehen.
-Art. 12
+###### Art. 12 Abstimmungen
 
-Abstimmungen
+<sup>1</sup> Die UBI ist beschlussfähig, wenn mindestens sechs Mitglieder anwesend sind. Sie fasst ihre Beschlüsse mit dem einfachen Mehr der anwesenden Mitglieder. Bei Stimmengleichheit hat der Präsident oder die Präsidentin den Stichentscheid.
 
-1 Die UBI ist beschlussfähig, wenn mindestens sechs Mitglieder anwesend sind. Sie
+<sup>2</sup> Die Mitglieder sind zur Stimmabgabe verpflichtet.
 
-fasst ihre Beschlüsse mit dem einfachen Mehr der anwesenden Mitglieder. Bei
-Stimmengleichheit hat der Präsident oder die Präsidentin den Stichentscheid.
-2 Die Mitglieder sind zur Stimmabgabe verpflichtet.
+###### Art. 13 Abweichende Meinung
 
-3
+<sup>1</sup> Eine vom Mehrheitsbeschluss abweichende Meinung kann im Anhang zum Entscheid veröffentlicht werden, wenn sie mindestens von drei Mitgliedern vertreten wird. Sie ist knapp zu halten und hat sich auf zentrale Punkte der Entscheidbegründung zu beschränken.
 
-SR 172.021
+<sup>2</sup> Der Präsident oder die Präsidentin kann eine Frist zur Redaktion von abweichenden Meinungen setzen.
 
-3
-
-784.409
-Art. 13
-
-Fernmeldeverkehr
-
-Abweichende Meinung
-
-1 Eine vom Mehrheitsbeschluss abweichende Meinung kann im Anhang zum Ent-
-
-scheid veröffentlicht werden, wenn sie mindestens von drei Mitgliedern vertreten
-wird. Sie ist knapp zu halten und hat sich auf zentrale Punkte der Entscheidbegründung zu beschränken.
-2 Der Präsident oder die Präsidentin kann eine Frist zur Redaktion von abweichen-
-
-den Meinungen setzen.
-Art. 14
-
-Entscheidbegründungen
+###### Art. 14 Entscheidbegründungen
 
 Die UBI genehmigt die schriftlichen Entscheidbegründungen.
-Art. 15
 
-Beschlussfassung auf dem Zirkularweg
+###### Art. 15 Beschlussfassung auf dem Zirkularweg
 
-1 Eintretensentscheide,
+<sup>1</sup> Eintretensentscheide, die Genehmigung von Entscheidbegründungen und Entscheide über den Ausschluss der Öffentlichkeit von Beratungen gemäss Artikel 11 Absatz 1 können nach Ermessen des Präsidenten oder der Präsidentin auf dem Zirkulationsweg beschlossen werden.
 
-die Genehmigung von Entscheidbegründungen und Entscheide über den Ausschluss der Öffentlichkeit von Beratungen gemäss Artikel 11
-Absatz 1 können nach Ermessen des Präsidenten oder der Präsidentin auf dem
-Zirkulationsweg beschlossen werden.
+<sup>2</sup> Auf Antrag eines Mitglieds oder des Sekretariats wird im Rahmen einer ordentlichen Sitzung über das Geschäft beraten und beschlossen.
 
-2 Auf Antrag eines Mitglieds oder des Sekretariats wird im Rahmen einer ordent-
+###### Art. 16 Sprache der Entscheide
 
-lichen Sitzung über das Geschäft beraten und beschlossen.
-Art. 16
+Die Entscheide werden in der Landessprache verfasst, in der die beanstandete Sendung ausgestrahlt worden ist, oder in der im Ausstrahlungsgebiet des Veranstalters vorherrschenden Landessprache.
 
-Sprache der Entscheide
+###### Art. 17 Mutwillige Beanstandungen
 
-Die Entscheide werden in der Landessprache verfasst, in der die beanstandete Sendung ausgestrahlt worden ist, oder in der im Ausstrahlungsgebiet des Veranstalters
-vorherrschenden Landessprache.
-Art. 17
+Soweit eine Ombudsstelle oder ein Veranstalter der UBI nach Abschluss des Ombudsverfahrens Antrag stellt, einer Person Verfahrenskosten wegen mutwilliger Beanstandung aufzuerlegen (Art. 93 Abs. 5 RTVG), sind die Bestimmungen über das Beschwerdeverfahren nach den Artikeln 8, 9 und 12–16 sinngemäss anwendbar.
 
-Mutwillige Beanstandungen
+# 3. Abschnitt: Sprachregionale Ombudsstellen
 
-Soweit eine Ombudsstelle oder ein Veranstalter der UBI nach Abschluss des
-Ombudsverfahrens Antrag stellt, einer Person Verfahrenskosten wegen mutwilliger
-Beanstandung aufzuerlegen (Art. 93 Abs. 5 RTVG), sind die Bestimmungen über
-das Beschwerdeverfahren nach den Artikeln 8, 9 und 12–16 sinngemäss anwendbar.
+###### Art. 18 Wahl der Ombudsstellen
 
-3. Abschnitt: Sprachregionale Ombudsstellen
-Art. 18
+<sup>1</sup> Die UBI bezeichnet einen Ausschuss, welcher die Wahl der drei sprachregionalen Ombudsstellen gemäss Artikel 91 Absatz 1 RTVG vorbereitet und Antrag zur Wahl der einzelnen Mitglieder stellt.
 
-Wahl der Ombudsstellen
+<sup>2</sup> Die Mitglieder der Ombudsstellen werden von der UBI auf vier Jahre gewählt. Wiederwahl ist zulässig. Frei gewordene Stellen werden für den Rest der Amtsdauer wieder besetzt.
 
-1 Die UBI bezeichnet einen Ausschuss, welcher die Wahl der drei sprachregionalen
+<sup>3</sup> Die Beschlussfähigkeit und die Beschlussfassung richten sich nach Artikel 12 Absatz 1.
 
-Ombudsstellen gemäss Artikel 91 Absatz 1 RTVG vorbereitet und Antrag zur Wahl
-der einzelnen Mitglieder stellt.
+###### Art. 19 Aufgaben
 
-4
+<sup>1</sup> Die Ombudsstellen erledigen Beanstandungsverfahren im Sinne der Artikel 92 und 93 RTVG.
 
-Geschäftsreglement UBI
+<sup>2</sup> Sie erstatten der UBI jährlich einen Tätigkeitsbericht.
 
-784.409
+<sup>3</sup> Sie informieren die Öffentlichkeit über ihre Funktion und über ihre Tätigkeiten.
 
-2 Die Mitglieder der Ombudsstellen werden von der UBI auf vier Jahre gewählt.
+###### Art. 20 Aufsicht
 
-Wiederwahl ist zulässig. Frei gewordene Stellen werden für den Rest der Amtsdauer
-wieder besetzt.
-3 Die Beschlussfähigkeit und die Beschlussfassung richten sich nach Artikel 12
+<sup>1</sup> Die UBI beaufsichtigt die Ombudsstellen von Amtes wegen und auf Beschwerde hin.
 
-Absatz 1.
-Art. 19
+<sup>2</sup> Aufsichtsbeschwerden gegen die Ombudsstellen beurteilt die UBI gemäss Artikel 71 VwVG[^6].
 
-Aufgaben
+<sup>3</sup> Die Verfahrensregeln nach den Artikeln 8, 9 und 12–16 sind sinngemäss anwendbar.
 
-1 Die Ombudsstellen erledigen Beanstandungsverfahren im Sinne der Artikel 92 und
+# 4. Abschnitt: Information
 
-93 RTVG.
-2 Sie erstatten der UBI jährlich einen Tätigkeitsbericht.
-3 Sie informieren die Öffentlichkeit über ihre Funktion und über ihre Tätigkeiten.
+###### Art. 21 Informationsgrundsatz
 
-Art. 20
+<sup>1</sup> Die UBI informiert die Öffentlichkeit über ihre Funktion und ihre Tätigkeiten.
 
-Aufsicht
+<sup>2</sup> Sie publiziert ihre Entscheide ungekürzt und in anonymisierter Form in einer Datenbank auf ihrer Web-Site. Der Zugang zu dieser Entscheiddatenbank ist kostenlos.
 
-1 Die UBI beaufsichtigt die Ombudsstellen von Amtes wegen und auf Beschwerde
+###### Art. 22 Jahresbericht
 
-hin.
-2 Aufsichtsbeschwerden gegen die Ombudsstellen beurteilt die UBI gemäss Arti-
+<sup>1</sup> Die UBI verabschiedet den Tätigkeitsbericht zuhanden des Bundesrates.
 
-kel 71 VwVG4.
-3 Die Verfahrensregeln nach den Artikeln 8, 9 und 12–16 sind sinngemäss anwend-
+<sup>2</sup> Nach der Kenntnisnahme durch den Bundesrat wird dieser in den vier Landessprachen veröffentlicht.
 
-bar.
+# 5. Abschnitt: Schlussbestimmungen
 
-4. Abschnitt: Information
-Art. 21
+###### Art. 23 Aufhebung bisherigen Rechts
 
-Informationsgrundsatz
+Das Geschäftsreglement der Unabhängigen Beschwerdeinstanz für Radio und Fernsehen vom 5. November 1993[^7] wird aufgehoben.
 
-1 Die UBI informiert die Öffentlichkeit über ihre Funktion und ihre Tätigkeiten.
-2 Sie publiziert ihre Entscheide ungekürzt und in anonymisierter Form in einer
-Datenbank auf ihrer Web-Site. Der Zugang zu dieser Entscheiddatenbank ist kostenlos.
-
-Art. 22
-
-Jahresbericht
-
-1 Die UBI verabschiedet den Tätigkeitsbericht zuhanden des Bundesrates.
-2 Nach der Kenntnisnahme durch den Bundesrat wird dieser in den vier Landesspra-
-
-chen veröffentlicht.
-
-4
-
-SR 172.021
-
-5
-
-784.409
-
-Fernmeldeverkehr
-
-5. Abschnitt: Schlussbestimmungen
-Art. 23
-
-Aufhebung bisherigen Rechts
-
-Das Geschäftsreglement der Unabhängigen Beschwerdeinstanz für Radio und Fernsehen vom 5. November 19935 wird aufgehoben.
-Art. 24
-
-Inkrafttreten
+###### Art. 24 Inkrafttreten
 
 Dieses Reglement tritt am 1. April 2007 in Kraft.
 
-5
-
-6
-
-[AS 1994 3085]
+[^1]: SR 784.40
+[^2]: SR 152.3
+[^3]: Fassung gemäss Ziff. I der V des UBI vom 2. Dez. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6249).
+[^4]: Fassung gemäss Ziff. I der V des UBI vom 2. Dez. 2011, vom Bundesrat genehmigt am 9. Dez. 2011 und in Kraft seit 1. Jan. 2012 (AS 2011 6249).
+[^5]: SR 172.021
+[^6]: SR 172.021
+[^7]: [AS 1994 3085]
