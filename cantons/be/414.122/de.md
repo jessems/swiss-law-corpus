@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "414.122"
 title: "Verordnung über das Staatsexamen für den Dienst in der evangelisch-reformierten Landeskirche des Kantons Bern"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118102/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118105/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21457"
 format: "pdf"
 ---
@@ -345,7 +345,7 @@ Prüfungskommission die Gesuchstellerin oder den Gesuchsteller im Rahmen des Ent
 Aufnahme in den bernischen Kirchendienst orientiert.
 7. Gebühren
 Art. 23
-1 Die Gebühr für die Prüfungen des Staatsexamens beträgt 600 Franken.
+1 Die Gebühr für die Prüfungen des Staatsexamens beträgt 700 Franken [Fassung vom 9. 11. 2011] .
 2 Wer die Anmeldung vor Prüfungsbeginn zurückzieht, hat eine Gebühr von 100 Franken zu entrichten.
 3 Für die Beurteilung der Gleichwertigkeit auswärtiger Ausbildungen und Abschlüsse zur Aufnahme in den
 
@@ -382,3 +382,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 9.9.2009 V
 BAG 09–103, in Kraft am 1. 1. 2010
+Änderungen
+9.11.2011 V
+über die Gebühren der Kantonsverwaltung, BAG 11–134 (II.), in Kraft am 1. 1. 2012
