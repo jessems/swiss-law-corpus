@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "832.01"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/130624/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/130629/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23217"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ det über Ausnahmen von der Versicherungspflicht.
 
 Versicherungspflicht
 
-1. 10. 11 - 74
+1. 1. 12 - 75
 
 1
 
@@ -63,10 +63,7 @@ und die Zuteilung von Personen mit Wohnsitz in einem Mitgliedstaat
 der Europäischen Gemeinschaft, in Island oder in Norwegen.
 
 III. Ausserkantonale Hospitalisation
-Zuständigkeit
-
-§ 6. Die für das Gesundheitswesen zuständige Direktion überprüft
-die Voraussetzungen für die vom Wohnkanton zu übernehmenden Kosten für ausserkantonale Hospitalisationen und veranlasst die entsprechenden Zahlungen.
+§ 6.15
 
 IV. Tarifschutz
 Ausstandserklärung
@@ -91,15 +88,17 @@ Versicherten und mindestens 30% der Haushalte mit Kindern anspruchsberechtigt si
 3 Personen, die sich freiwillig dem Versicherungsobligatorium unterstellen oder davon befreien lassen, sowie Personen, deren Prämien vom
 Bund übernommen werden, haben keinen Anspruch auf Prämienverbilligung.
 
+Massgebende
+Verhältnisse
+
+§ 9.12 1 Wohnsitz und Aufenthalt bestimmen sich nach den persönlichen Verhältnissen am 1. Januar des dem Auszahlungsjahr vorangehenden Jahres.
+
 2
 
 Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
 
 832.01
 
-§ 9.12 1 Wohnsitz und Aufenthalt bestimmen sich nach den per- Massgebende
-sönlichen Verhältnissen am 1. Januar des dem Auszahlungsjahr voran- Verhältnisse
-gehenden Jahres.
 2 Die wirtschaftlichen Verhältnisse beurteilen sich nach dem für die
 Ermittlung des Steuersatzes massgebenden steuerbaren Gesamteinkommen und steuerbaren Gesamtvermögen. Die Berechnung erfolgt
 aufgrund der aktuellsten definitiven Steuerfaktoren, die am 1. Januar
@@ -109,6 +108,7 @@ sind.
 ab oder verändern sich die persönlichen Verhältnisse, kann bei der
 Gemeinde ein Antrag auf Prämienverbilligung gestellt werden.
 4 Der Regierungsrat regelt die Einzelheiten durch Verordnung.
+
 § 10.13
 § 11.12 1 Für Neugeborene beginnt die Berechtigung am 1. Januar Sonderfälle
 des der Geburt folgenden Jahres. Der Anspruch entsteht bereits mit a. Personen bis
@@ -130,15 +130,6 @@ ten 18. und dem vollendeten 25. Altersjahr erhalten auf Antrag an die Erwachsene
 Sozialversicherungsanstalt eine Prämienverbilligung von mindestens Ausbildung
 50% der regionalen Durchschnittsprämie für junge Erwachsene, sofern
 sie gemäss §§ 8 und 9 anspruchsberechtigt sind.
-
-1. 10. 11 - 74
-
-3
-
-832.01
-
-Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
-
 2 Besteht keine Anspruchsberechtigung und hat eine solche Person
 auch in keinem anderen Kanton Anspruch auf Prämienverbilligung, so
 erhalten ihre Eltern oder einer ihrer Elternteile auf Antrag an die
@@ -146,6 +137,14 @@ Wohngemeinde die genannte Prämienverbilligung, wenn
 a. die Eltern bzw. der Elternteil am 1. Januar des Auszahlungsjahres
 steuerrechtlichen Aufenthalt oder Wohnsitz sowie zivilrechtlichen
 Wohnsitz im Kanton haben bzw. hat,
+1. 1. 12 - 75
+
+3
+
+832.01
+
+Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
+
 b. ihnen bzw. ihm für die Person ein Kinderabzug nach § 34 Abs. 1 lit. a
 des Steuergesetzes3 zusteht,
 c. das steuerbare Gesamteinkommen und -vermögen der Eltern bzw.
@@ -153,7 +152,6 @@ des Elternteils und der Person die Einkommens- und Vermögensgrenzen gemäss § 
 3 Als Ausbildung gilt jeder berufliche Erstausbildungsgang, für den
 ein Kinderabzug im Sinne von § 34 Abs. 1 lit. a des Steuergesetzes3
 geltend gemacht werden kann.
-
 d. Personen,
 die Ergänzungsleistungen und
 Beihilfen zur
@@ -181,24 +179,30 @@ quellensteuerpflichtigen Personen des Vorjahres. Die Gemeinden ermitteln aufgrun
 Steueramt keine Quellensteuerdaten vorliegen, können bei der Gemeinde im Auszahlungsjahr einen Antrag auf Prämienverbilligung
 stellen. Die Gemeinde informiert diese Personen über diese Möglichkeit.
 
+f. Asylsuchende
+
+§ 16. Der Regierungsrat bestimmt über die Anspruchsberechtigung von Personen, welche der Asylgesetzgebung5 unterstehen.
+
+g. Versicherte,
+die in einem
+Mitgliedstaat
+der EG, in
+Island oder
+in Norwegen
+wohnen
+
+§ 16 a.11 1 Zum Bezug einer Prämienverbilligung berechtigt sind
+Personen,
+a. die Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder in Norwegen haben,
+b. die aufgrund eines zwischenstaatlichen Abkommens in der Schweiz
+obligatorisch für Krankenpflege versichert sind,
+
 4
 
 Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
 
 832.01
 
-§ 16. Der Regierungsrat bestimmt über die Anspruchsberechti- f. Asylsuchende
-gung von Personen, welche der Asylgesetzgebung5 unterstehen.
-§ 16 a.11 1 Zum Bezug einer Prämienverbilligung berechtigt sind g. Versicherte,
-die in einem
-Personen,
-Mitgliedstaat
-a. die Wohnsitz in einem Mitgliedstaat der Europäischen Gemein- der EG, in
-Island oder
-schaft, in Island oder in Norwegen haben,
-in Norwegen
-b. die aufgrund eines zwischenstaatlichen Abkommens in der Schweiz wohnen
-obligatorisch für Krankenpflege versichert sind,
 c. deren im In- und Ausland erzieltes Gesamteinkommen sowie deren
 im In- und Ausland liegendes Gesamtvermögen die vom Regierungsrat nach § 8 Abs. 2 festgesetzten Grenzen nicht überschreiten.
 2 Die Prämien werden um so viel verbilligt, als die Durchschnittsprämie 8% des massgebenden Einkommens übersteigt. Beträge unter
@@ -226,15 +230,6 @@ nicht gewährleistet ist.
 2 Der Versicherer kann Prämien von versicherten Personen und
 deren Familienangehörigen bei der Gemeinde geltend machen, wenn
 a. er nachweist, dass die Prämien auf dem Betreibungsweg nicht einbringlich waren,
-
-1. 10. 11 - 74
-
-5
-
-832.01
-
-Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
-
 b. die versicherte Person im Zeitpunkt der Geltendmachung des
 Anspruchs gegenüber der Gemeinde steuerrechtlichen Aufenthalt
 oder Wohnsitz und zivilrechtlichen Wohnsitz in der Gemeinde hat.
@@ -242,6 +237,15 @@ oder Wohnsitz und zivilrechtlichen Wohnsitz in der Gemeinde hat.
 doppelt bezahlt werden. Stehen Prämienzahlungen aus, können sie die
 Beiträge direkt dem Versicherer zukommen lassen.
 4 Die entsprechenden Aufwendungen gehen zulasten des Gesamtbetrages der Prämienverbilligung.
+
+1. 1. 12 - 75
+
+5
+
+832.01
+
+Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
+
 6. Verfahren
 a. Vollzug
 
@@ -273,20 +277,26 @@ von fünf Jahren seit Ausrichtung der Beiträge.12
 2 Der Anspruch auf Prämienverbilligung verjährt innert zweier
 Jahre ab Beginn des für die Prämienverbilligung massgebenden Auszahlungsjahres.
 
+Zahlungen12
+
+§ 22. Der Kanton stellt der Sozialversicherungsanstalt die notwendigen finanziellen Mittel für die Prämienverbilligung durch Vorschüsse zur Verfügung.
+
+Abrechnung12
+
+§ 23. Die Sozialversicherungsanstalt erstellt zuhanden der für das
+Gesundheitswesen zuständigen Direktion bis spätestens Ende März
+eine Abrechnung über die ausgerichteten Prämienverbilligungen des
+vergangenen Jahres.
+
+Entschädigung12
+
+§ 24. Die Sozialversicherungsanstalt erhält für die Durchführung
+der Prämienverbilligung eine kostendeckende Entschädigung.
 6
 
 Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
 
 832.01
-
-§ 22. Der Kanton stellt der Sozialversicherungsanstalt die not- Zahlungen12
-wendigen finanziellen Mittel für die Prämienverbilligung durch Vorschüsse zur Verfügung.
-§ 23. Die Sozialversicherungsanstalt erstellt zuhanden der für das Abrechnung12
-Gesundheitswesen zuständigen Direktion bis spätestens Ende März
-eine Abrechnung über die ausgerichteten Prämienverbilligungen des
-vergangenen Jahres.
-§ 24. Die Sozialversicherungsanstalt erhält für die Durchführung Entschädigung12
-der Prämienverbilligung eine kostendeckende Entschädigung.
 
 VI. Datenerhebung und Datenschutz
 § 25. 1 Die für das Gesundheitswesen zuständige Direktion kann Statistiken
@@ -311,21 +321,20 @@ keine aufschiebende Wirkung zu.
 Wirkung
 
 § 29.10
-1. 10. 11 - 74
-
-7
-
-832.01
-Kosten und
+§ 29 a.9 Kosten und Entschädigung im Rechtsmittelverfahren von Kosten und
 Entschädigung
-
-Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
-
-§ 29 a.9 Kosten und Entschädigung im Rechtsmittelverfahren von
 Versicherten richten sich nach Art. 61 lit. a und g ATSG6.
 
 VIII. Schluss- und Übergangsbestimmungen
 § 30. Die Bestimmungen über die Prämienverbilligung der Einführungsverordnung zum Krankenversicherungsgesetz vom 6. Dezember 19954 gehen im ersten Jahr nach Inkrafttreten dieses Gesetzes vor.
+
+1. 1. 12 - 75
+
+7
+
+832.01
+
+Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
 
 IX. Änderung bisherigen Rechts
 § 31. Das Gesundheitsgesetz vom 4. November 1962 wird wie
@@ -348,17 +357,7 @@ ABl 1998, 783.
 6 SR 830.1.
 7 SR 832.10.
 8 Text siehe OS 55, 442.
-2
-
-8
-
-Einführungsgesetz zum Krankenversicherungsgesetz (EG KVG)
-
-832.01
-
-9
-
-Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar
+9 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar
 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
 10 Aufgehoben durch G über die Anpassung des kantonalen Rechts an das
 Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom
@@ -371,6 +370,8 @@ seit 1. Januar 2008.
 Kraft seit 1. Januar 2008.
 14 Fassung gemäss G vom 17. Januar 2011 (OS 66, 431; ABl 2010, 2259). In Kraft
 seit 1. September 2011.
-1. 10. 11 - 74
+15 Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011
+(OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+2
 
-9
+8
