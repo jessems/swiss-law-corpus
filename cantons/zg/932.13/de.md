@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "932.13"
 title: "Reglement über die Jagdprüfung"
 lang: "de"
-version: "2000-06-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/932.13/versions/313/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/932.13/versions/314/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20719"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Jagdprüfung
 
-Vom 9. Mai 2000 (Stand 1. Juni 2000)
+Vom 9. Mai 2000 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -128,7 +128,7 @@ beschliesst:
 
 ###### § 12 Anmeldung
 
-<sup>1</sup> Wer das 17. Altersjahr zurückgelegt hat, kann sich während der publizierten Frist beim Amt für Fischerei und Jagd für die Jagdprüfung anmelden.
+<sup>1</sup> Wer das 17. Altersjahr zurückgelegt hat, kann sich während der publizierten Frist beim Amt für Wald und Wild für die Jagdprüfung anmelden. \*
 
 <sup>2</sup> Die Anmeldung hat zu umfassen:
 
@@ -147,7 +147,7 @@ beschliesst:
 
 <sup>1</sup> Die Prüfungskommission legt den Prüfungsstoff fest und führt die Prüfungen durch.
 
-<sup>2</sup> Die Leiterin oder der Leiter des Amtes für Fischerei und Jagd ist von Amtes wegen Präsidentin/Präsident der Prüfungskommission und organisiert die Prüfungen.
+<sup>2</sup> Die Leiterin oder der Leiter des Amtes für Wald und Wild ist von Amtes wegen Präsidentin/Präsident der Prüfungskommission und organisiert die Prüfungen. \*
 
 ###### § 15 Aufhebung bisherigen Rechts
 
@@ -170,12 +170,16 @@ GS 26, 655
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 09.05.2000 | 01.06.2000 | Erlass | Erstfassung | GS 26, 655 |
+| 08.03.2011 | 01.01.2012 | § 12 Abs. 1 | geändert | GS 31, 71 |
+| 08.03.2011 | 01.01.2012 | § 14 Abs. 2 | geändert | GS 31, 71 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.05.2000 | 01.06.2000 | Erstfassung | GS 26, 655 |
+| § 12 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
+| § 14 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 
 [^1]: BGS 932.1
 [^2]: GS 21, 335
