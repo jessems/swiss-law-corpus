@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "270.11"
 title: "CODE de procédure civile"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128747/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/128754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22911"
 format: "pdf"
 ---
 
-entrée en vigueur le 01.09.1971 - Etat au 01.01.2011 (en vigueur)
+entrée en vigueur le 01.09.1971 - Etat au 01.01.2012 (en vigueur)
 
 CODE
 de procédure civile
@@ -125,7 +125,7 @@ interdire. L'article 85 de la loi fédérale sur le droit international privé A
 Les dénonciations doivent être faites par écrit et indiquer le motif légal d'interdiction sur lequel elles sont fondées.
 
 Art. 380
-Enquête{13} 25
+Enquête{13} 25, 33
 1
 Le juge de paix procède, avec l'assistance du greffier, à une enquête afin de préciser et de vérifier les faits qui peuvent
 provoquer l'interdiction. A ce titre, il recueille toutes les preuves utiles.
@@ -135,17 +135,22 @@ Il entend la partie dénonçante et le dénoncé qui peuvent requérir des mesur
 toute personne dont le témoignage lui paraît utile. Les dépositions sont résumées au procès-verbal de l'audience dans ce
 qu'elles ont d'utile à retenir.
 3
-4
 
 Le juge de paix sollicite le préavis de la municipalité du domicile du dénoncé.
 
-Si, bien que régulièrement assigné, le dénoncé ne comparaît pas, le juge de paix peut décerner contre lui un mandat
-d'amener.
+3bis
+
+Les autorités administratives cantonales et communales sont tenues de fournir sans frais aux autorités tutélaires les
+renseignements et documents qu'elles sollicitent.
 
 Procédure civile en général
 
 270.11
 
+4
+
+Si, bien que régulièrement assigné, le dénoncé ne comparaît pas, le juge de paix peut décerner contre lui un mandat
+d'amener.
 5
 
 Si l'interdiction est demandée pour cause de maladie mentale ou de faiblesse d'esprit, le juge ordonne, après avoir, sauf
@@ -855,7 +860,7 @@ Tableau des modifications ( CPC )
 270.11
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.01.2012
 
 Code de procédure civile (CPC)
 du 14.12.1966
