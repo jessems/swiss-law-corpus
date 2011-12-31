@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/18"
 title: "Ordonnance du 8 décembre 2006 sur la coordination de la politique de la Confédération en faveur des petites et moyennes entreprises (OCPPME)"
 short: "OCPPME"
 lang: "fr"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20070201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-18-20070201-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-18-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance
 sur la coordination de la politique de la Confédération
 en faveur des petites et moyennes entreprises
 (OCPPME)
-du 8 décembre 2006 (Etat le 16 janvier 2007)
+du 8 décembre 2006 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 55 et 57 de la loi du 21 mars 1997 sur l’organisation du gouvernement
@@ -157,7 +157,7 @@ autorisée. En cas d’égalité des voix, le vote du président compte double.
 
 2
 
-en faveur des petites et moyennes entreprises
+En faveur des petites et moyennes entreprises
 
 Art. 8
 
@@ -216,9 +216,8 @@ d.
 
 d’un représentant des centres de création d’entreprises.
 
-2 Les membres du Forum PME et ses deux co-présidents sont nommés par le Dépar-
+2 Le Conseil fédéral nomme les membres du Forum PME et ses deux co-présidents.2
 
-tement fédéral de l’économie.
 Art. 11
 
 Réunions et co-présidence
@@ -231,6 +230,11 @@ issu de la direction du SECO.
 
 des représentants d’organisations économiques peuvent être appelés à participer aux
 réunions du Forum PME.
+
+2
+
+Nouvelle teneur selon le ch. I 6.1 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 
 3
 
@@ -273,10 +277,7 @@ Section 5
 
 Modification du droit en vigueur
 
-Art. 15
-L’ordonnance du 14 juin 1999 sur l’organisation du Département fédéral de l’économie2 est modifiée comme suit:
-Art. 5, al. 2, let. l
-...
+Art. 153
 
 Section 6
 
@@ -285,8 +286,8 @@ Entrée en vigueur
 Art. 16
 La présente ordonnance entre en vigueur le 1er février 2007.
 
-2
+3
 
 4
 
-RS 172.216.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+La mod. peut être consultée au RO 2007 73.

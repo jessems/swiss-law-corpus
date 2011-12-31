@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/18"
 title: "Verordnung vom 8. Dezember 2006 über die Koordination der Politik des Bundes zugunsten der kleinen und mittleren Unternehmen (VKP-KMU)"
 short: "VKP-KMU"
 lang: "de"
-version: "2007-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20070201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-18-20070201-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/18/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-18-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ zugunsten der kleinen und mittleren Unternehmen
 172.091
 
 (VKP-KMU)
-vom 8. Dezember 2006 (Stand am 16. Januar 2007)
+vom 8. Dezember 2006 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8, 55 und 57 des Regierungs- und
@@ -145,19 +145,18 @@ Beschlussfassung
 Einvernehmen und einstimmig die notwendigen Massnahmen für eine effiziente
 Zusammenarbeit und Koordination und setzen diese um. Dossiers, über die keine
 Einigung erzielt werden kann, unterbreiten sie unverzüglich dem Bundesrat.
-
-2
-
-Zugunsten der kleinen und mittleren Unternehmen
-
-172.091
-
 2 Über nicht verbindliche Empfehlungen an die Verwaltungseinheiten entscheidet
 
 die Stimmenmehrheit der permanenten Mitglieder des KP-KMU. Stimmenthaltung
 ist zulässig. Bei Stimmengleichheit zählt die Stimme des oder der Vorsitzenden
 doppelt.
+2
+
+Zugunsten der kleinen und mittleren Unternehmen
+
 Art. 8
+
+172.091
 
 Sekretariat
 
@@ -202,16 +201,14 @@ Wirtschaftszweigen;
 
 c.
 
-einem Vertreter oder einer Vertreterin der Konferenz der kantonalen Volkswirtschafts-direktoren;
+einem Vertreter oder einer Vertreterin der Konferenz der kantonalen Volkswirtschaftsdirektoren;
 
 d.
 
 einem Vertreter oder einer Vertreterin der Gründerzentren für Unternehmen.
 
-2 Das
+2 Der Bundesrat ernennt die Mitglieder des KMU-Forums und das Präsidium.2
 
-Eidgenössische Volkswirtschaftsdepartement ernennt die Mitglieder des
-KMU-Forums und das Präsidium.
 Art. 11
 
 Sitzungen und Ko-Präsidium
@@ -220,18 +217,21 @@ Sitzungen und Ko-Präsidium
 2 Es wird gemeinsam von einem Mitglied aus dem Kreis der Unternehmer und
 
 Unternehmerinnen sowie dem Direktionsmitglied des SECO präsidiert.
-
-3
-
-172.091
-
-Koordination der Politik des Bundes
-
 3 Je nach behandelten Themen können Vertreter und Vertreterinnen anderer Verwal-
 
 tungseinheiten sowie der Wirtschaftsorganisationen aufgefordert werden, an den
 Sitzungen des KMU-Forums teilzunehmen.
+
+2
+
+Fassung gemäss Ziff. I 6.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+
+3
+
+172.091
 Art. 12
+
+Koordination der Politik des Bundes
 
 Aufgaben des SECO
 
@@ -262,15 +262,14 @@ des Parlaments.
 
 5. Abschnitt: Änderungen des geltenden Rechts
 Art. 15
-Die Organisationsverordnung vom 14. Juni 19992 für das Eidgenössische Volkswirtschaftsdepartement wird wie folgt geändert:
-Art. 5 Abs. 2 Einleitungssatz und Bst. l
-...
+…3
 
 6. Abschnitt: Inkrafttreten
 Art. 16
 Diese Verordnung tritt am 1. Februar 2007 in Kraft.
-2
+
+3
 
 4
 
-SR 172.216.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderung kann unter AS 2007 73 konsultiert werden.
