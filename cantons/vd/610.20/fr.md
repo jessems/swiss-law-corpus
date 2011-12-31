@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "610.20"
 title: "LOI sur les participations de l'Etat et des communes à des personnes morales"
 lang: "fr"
-version: "2006-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4d8573da-f22f-4566-bc29-168c7347fde7/html"
+version: "2012-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/9f1d4f9e-a923-4af4-9016-9e975bda638c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18993"
 format: "portal-html"
 ---
@@ -124,13 +124,13 @@ décrète
 
 <sup>1</sup> Toute rémunération versée par la personne morale concernée au représentant lui reste acquise. Sauf disposition contractuelle contraire, l'Etat ne s'acquitte d'aucune rémunération complémentaire en faveur du représentant.
 
-<sup>2</sup> Si le représentant de l'Etat est un magistrat ou un collaborateur de l'administration cantonale, la rémunération versée par la personne morale doit être rétrocédée à l'Etat. Sont réservés les montants versés en remboursement de frais. L'article 54 du règlement d'application de la loi sur le personnel est réservé.
+<sup>2</sup> Si le représentant de l'Etat est un magistrat ou un collaborateur de l'administration cantonale, la rémunération versée par la personne morale doit être rétrocédée à l'Etat. Sont réservés les montants versés en remboursement de frais.
 
 ###### Art. 13 Liste des représentants et registre des lettres de missions ou d'avenants au cahier des charges[^5]
 
-<sup>1</sup> La Chancellerie d'Etat tient à jour la liste des représentants de l'Etat au sein de la haute direction de personnes morales. Cette liste mentionne le département et le service concernés, elle est accessible au public.
+<sup>1</sup> Le département en charge des finances tient à jour la liste des représentants de l'Etat au sein de la haute direction de personnes morales. Cette liste mentionne le département et le service concernés, elle est accessible au public.
 
-<sup>2</sup> Sur la base des informations transmises par les départements, la Chancellerie d'Etat tient également à jour le registre des lettres de mission, respectivement des avenants aux cahiers des charges, de ces représentants.
+<sup>2</sup> Sur la base des informations transmises par les départements, le département en charge des finances tient également à jour le registre des lettres de missions, respectivement des avenants aux cahiers des charges, de ces représentants.
 
 ## Section III Représentation de l'Etat au sein des assemblées générales des personnes morales auxquelles il participe
 
