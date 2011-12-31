@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "632.1"
 title: "Gesetz über die Gemeindesteuern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/18508/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4329"
 format: "pdf"
 ---
@@ -33,12 +33,8 @@ Schulkreisen wird das Besteuerungsrecht zuerkannt.
 Kantonssteuern sind sinngemäss anwendbar; vorbehalten bleiben die
 Bussenverfügungen und die besonderen Bestimmungen dieses Gesetzes.
 Art. 2
-
 Steuerbefreiung
-
-1
-
-Die Befreiung von der Kantonssteuer zieht die Befreiung von der
+1 Die Befreiung von der Kantonssteuer zieht die Befreiung von der
 Gemeindesteuer nach sich; nachfolgende Bestimmungen bleiben
 vorbehalten.
 2 Der Staat, die Gemeinden und ihre Anstalten sowie die kirchlichen
@@ -86,11 +82,8 @@ Schulgemeindesteuern.
 II. KAPITEL
 Ordentliche Gemeindesteuern
 Art. 3
-
 Ordentliche Steuern
-
 1 Die ordentlichen Gemeindesteuern sind:
-
 1. für die natürlichen Personen:
 a) die Einkommenssteuer;
 b) die Vermögenssteuer;
@@ -129,7 +122,6 @@ b) der Gewinn- und Kapitalsteuer
 
 Artikels 4 Abs. 1 festgesetzt.
 2 Die Steuerfüsse der Gewinn- und Kapitalsteuer dürfen nicht verschieden
-
 sein.
 Art. 6–8
 ...
@@ -165,7 +157,6 @@ wird.
 Gemeinden durch Betriebsstätten aus, so werden die jährlichen
 Einkommens- und Vermögenssteuern oder die Steuern der Steuerperiode
 auf dem Gewinn und Kapital dieser Unternehmung auf die Gemeinden nach
-
 3
 
 Gemeindesteuern – G
@@ -273,7 +264,6 @@ Feuerwehrpflichtersatz
 
 Massgabe der Bestimmungen des Gesetzes über die Feuerpolizei erheben.
 2 Diese Abgabe kann so lange erhoben werden, als die Feuerwehrpflicht
-
 besteht.
 Art. 22
 
@@ -464,15 +454,15 @@ Vollstreckbarkeit
 
 Art. 47
 
-Gesetzliches Pfandrecht
+Gesetzliches Grundpfandrecht
 
 1 Auf den der Steuer unterliegenden Grundstücken besteht ein gesetzliches
 
-Grundpfandrecht gleich wie bei den entsprechenden Kantonssteuern.
-2 Die Bezahlung der Liegenschaftssteuer wird für die 2 vorangehenden und
-
-für das laufende Steuerjahr durch ein gesetzliches Pfandrecht gemäss
-Artikel 324 EGZGB sichergestellt.
+Grundpfandrecht (Art. 324 EGZGB) gleich wie bei den entsprechenden
+Kantonssteuern.
+2 Die Bezahlung der Liegenschaftssteuer wird für die zwei vorangehenden
+Steuerjahre und für das laufende Steuerjahr durch ein gesetzliches
+Grundpfandrecht sichergestellt (Art. 324 EGZGB).
 Art. 47a
 
 Übergangsbestimmungen
@@ -480,7 +470,10 @@ a) Wechsel zur jährlichen Besteuerung
 Der massgebende Steuerwert für die Erhebung der von den natürlichen
 Personen für das Jahr 2001 geschuldeten Liegenschaftssteuer entspricht
 dem für die Steuerperiode 1999/2000 geltenden Steuerwert.
-Art. 47b b) Steuerbezug
+Art. 47b
+
+b) Steuerbezug
+
 Der Gemeinderat kann bestimmen, dass die vor dem 1. Januar 2001
 geltende Regelung über den Bezug der ordentlichen Steuern längstens bis
 zum 31. Dezember 2002 anwendbar bleibt.
@@ -490,12 +483,12 @@ Aufhebung bisheriger Bestimmungen
 
 Es sind sämtliche diesem Gesetz zuwiderlaufenden Bestimmungen
 aufgehoben und insbesondere:
-– der Artikel 56 des Gesetzes vom 17. Mai 1884 über den
-Primarschulunterricht;
+
 9
 
 Gemeindesteuern – G
 
+–
 –
 –
 
@@ -506,6 +499,8 @@ Gemeindesteuern – G
 
 632.1
 
+der Artikel 56 des Gesetzes vom 17. Mai 1884 über den
+Primarschulunterricht;
 das Gesetz vom 2. Mai 1922 über die Gemeinde- und Pfarreisteuern,
 abgeändert durch Gesetz vom 7. Mai 1926;
 das Gesetz vom 8. Mai 1930 zur Revision des Artikels 14 des
@@ -521,12 +516,24 @@ Einregistrierungsgebühren vom 4. Mai 1934.
 
 Art. 49
 1 Der Staatsrat ist mit der Veröffentlichung und der Promulgierung dieses
+
 Gesetzes beauftragt. 1)
 2 Das Gesetz kann rückwirkend in Kraft gesetzt werden.
+
 1) Datum des Inkrafttretens: 1. Januar 1964; ausgenommen sind die Artikel 1 bis
 
 11 und 34 bis 37, die am 1. Januar 1963 in Kraft getreten sind (StRB
 26.7.1963). Für den Artikel 4 Abs. 3, Datum auf den 1.1.1964 verschoben
 (StRB 18.10.1963).
 
+Genehmigung
+Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 21.12.2011 genehmigt worden.
+
 10
+
+Gemeindesteuern – G
+
+632.1
+
+11
