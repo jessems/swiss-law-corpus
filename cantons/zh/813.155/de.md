@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.155"
 title: "Taxordnung des Universitätsspitals Zürich"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/813.155-065.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/813.155-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23649"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -27,14 +27,14 @@ beschliesst:
 <sup>1</sup> Das Universitätsspital Zürich erhebt für seine Leistungen Gebühren nach dieser Verordnung. Vorbehalten bleiben:
 
 - a. Regelungen im Bereich der obligatorischen Sozialversicherungsgesetzgebung des Bundes,
-- b. Vereinbarungen zwischen dem Spital und Versicherern, Amtsstellen oder anderen Taxgaranten
-- c. Vereinbarungen gemäss § 4 Abs. 2 USZG und/oder § 9 Ziff. 8 USZG.
+- b. Vereinbarungen zwischen dem Spital und Versicherern, Amtsstellen oder anderen Taxgaranten.
+- c. [^3]
 
-<sup>2</sup> Die Gebührenordnung für die Verwaltungsbehörden[^3] kommt ergänzend zur Anwendung.
+<sup>2</sup> Die Gebührenordnung für die Verwaltungsbehörden[^4] kommt ergänzend zur Anwendung.
 
 ###### § 2 Patientinnen und Patienten
 
-<sup>1</sup> Patientinnen und Patienten im Sinne dieser Verordnung sind Personen, die im Spital behandelt werden. Ihnen gleichgestellt sind Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung im Spital aufhalten oder dort im Rahmen eines Massnahmenvollzugs gemäss StGB[^4] behandelt werden.
+<sup>1</sup> Patientinnen und Patienten im Sinne dieser Verordnung sind Personen, die im Spital behandelt werden. Ihnen gleichgestellt sind Personen, die sich aufgrund einer fürsorgerischen Freiheitsentziehung im Spital aufhalten oder dort im Rahmen eines Massnahmenvollzugs gemäss StGB[^5] behandelt werden.
 
 <sup>2</sup> Als Behandlung gelten alle medizinischen, pflegerischen und betreuerischen Massnahmen zur Untersuchung und Therapie.
 
@@ -42,8 +42,8 @@ beschliesst:
 
 <sup>1</sup> Die Patientinnen und Patienten werden nach ihrem Wohnsitz wie folgt unterschieden:
 
-- a. Zürcherische Patientinnen und Patienten sind Personen, die zivilrechtlichen Wohnsitz im Kanton haben oder die wirtschaftliche Hilfe gemäss dem Sozialhilfegesetz[^5] des Kantons Zürich beanspruchen können.
-- b. Schweizerische Patientinnen und Patienten sind Personen mit zivilrechtlichem Wohnsitz in anderen Kantonen. Diesen gleichgestellt sind Personen im Geltungsbereich von Art. 95a KVG[^6]. Die Gleichstellung erfolgt nur für die in der genannten Bestimmung vorgesehenen Leistungen und nur so weit, als sie im Anwendungsbereich dieser Verordnung liegen.
+- a. Zürcherische Patientinnen und Patienten sind Personen, die zivilrechtlichen Wohnsitz im Kanton haben oder die wirtschaftliche Hilfe gemäss dem Sozialhilfegesetz[^6] des Kantons Zürich beanspruchen können.
+- b. Schweizerische Patientinnen und Patienten sind Personen mit zivilrechtlichem Wohnsitz in anderen Kantonen. Diesen gleichgestellt sind Personen im Geltungsbereich von Art. 95a KVG[^7]. Die Gleichstellung erfolgt nur für die in der genannten Bestimmung vorgesehenen Leistungen und nur so weit, als sie im Anwendungsbereich dieser Verordnung liegen.
 - c. Ausländische Patientinnen und Patienten sind Personen mit zivilrechtlichem Wohnsitz im Ausland, die nicht unter lit. b Satz 2 fallen.
 
 <sup>2</sup> Massgebend ist der Wohnsitz zu Beginn der ambulanten Behandlung oder des Aufenthaltes im Spital.
@@ -117,15 +117,13 @@ In den Bereichen der ambulanten und stationären Versorgung können weitere Leis
 
 <sup>3</sup> Die Rechnungsstellung für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes richtet sich nach § 16.
 
-###### § 12 Stationäre Behandlung – a. Grundsatz
+###### § 12[^8] Stationäre Behandlung – a. Grundsatz
 
-<sup>1</sup> Für stationäre Behandlungen werden in der Regel Pauschalen verrechnet.
+<sup>1</sup> Für stationäre Behandlungen werden die Taxen nach dem Tarifsystem SwissDRG ermittelt und verrechnet.
 
-<sup>2</sup> Die Taxen können nach Abteilungen innerhalb des Spitals, medizinischen Fachgebieten, Fallgruppen sowie nach Patientengruppen gemäss § 3 abgestuft werden.
+<sup>2</sup> Die Fallpauschalen können nach Patientengruppen gemäss § 3 abgestuft werden.
 
-<sup>3</sup> Die Kosten für Behandlungen auf einer Intensivpflegestation, der Verbrennungsstation, der Sterilpflegestation, für Implantate, für Medikamente sowie für weitere besondere diagnostische, pflegerische oder therapeutische Leistungen können getrennt in Rechnung gestellt werden, soweit sie nicht in den Pauschalen enthalten sind.
-
-<sup>4</sup> Bei Behandlungen, deren Kosten wesentlich von den durchschnittlichen Fallkosten abweichen, können ganz oder teilweise Einzelleistungen nach den Regeln und Grundsätzen von §§ 10 und 11 verrechnet oder Spezialpauschalen festgelegt werden.
+<sup>3</sup> Bei Behandlungen, deren Kosten wesentlich von den durchschnittlichen Fallkosten abweichen, können ganz oder teilweise Einzelleistungen nach den Regeln und Grundsätzen von §§ 10 und 11 verrechnet oder Spezialpauschalen festgelegt werden.
 
 ###### § 13 b. Grundtaxe
 
@@ -151,7 +149,7 @@ Die Taxen für Leistungen gemäss § 9 werden vom Spital nach marktwirtschaftlic
 
 <sup>1</sup> Ambulante Privatpatientinnen und Privatpatienten sowie stationäre Patientinnen und Patienten der Halbprivat- und Privatabteilungen schulden für die Beanspruchung einer honorarberechtigten Ärztin oder eines honorarberechtigten Arztes ein Zusatzhonorar.
 
-<sup>2</sup> Die Spitaldirektion erlässt eine Honorarordnung.
+<sup>2</sup> Es gelten weiterhin die Empfehlungen der Gesundheitsdirektion des Kantons Zürich zur Verrechnung der ärztlichen Zusatzhonorare. Die Spitaldirektion kann bei Bedarf eine Honorarordnung erlassen.[^8]
 
 ###### § 17 Sonderleistungen
 
@@ -159,7 +157,7 @@ Für Sonderleistungen wie besondere Transporte oder Berichte und Gutachten für 
 
 ###### § 18 Besondere Patientengruppen
 
-<sup>1</sup> Das Spital verrechnet für gesunde Neugeborene auf der Wöchnerinnenabteilung keine Taxen.
+<sup>1</sup> Das Spital verrechnet für jedes Neugeborene (ob krank oder gesund) eine eigene Fallpauschale. Die Rechnungsstellung erfolgt sowohl beim gesunden als auch beim kranken Neugeborenen an die Mutter.[^8]
 
 <sup>2</sup> Für Pflegepatientinnen und -patienten werden neben den Taxen für die Behandlung kostendeckende Taxen für Unterkunft, Verpflegung und Betreuung erhoben.
 
@@ -170,19 +168,17 @@ Für Sonderleistungen wie besondere Transporte oder Berichte und Gutachten für 
 - c. sich während der Ferien der sie sonst betreuenden Personen im Spital aufhalten,
 - d. Patientinnen oder Patienten begleiten.
 
-###### § 19 Ein- und Austrittstag
+###### § 19[^8] Aufenthalt
 
-Das Spital stellt die Ein- und Austrittstage bei stationärer Behandlung zu vollen Ansätzen in Rechnung.
+Das Spital stellt für den stationären Spitalaufenthalt Rechnung gemäss den Regeln und Definitionen zur Fallabrechnung unter SwissDRG.
 
 ###### § 20 Übertritt
 
 Beim Übertritt einer Patientin oder eines Patienten in die Halbprivat- oder Privatabteilung verrechnet das Spital die für die neue Leistungskategorie geltenden Taxen inkl. Arzthonorare vom Übertrittstag an. Die Taxen der höheren Kategorie werden angemessen ermässigt, soweit die Zusatzleistungen aus betrieblichen Gründen erst mit Verspätung zur Verfügung gestellt werden.
 
-###### § 21 Verzug und Urlaub
+###### § 21[^8] Urlaub
 
-<sup>1</sup> Tritt eine Patientin oder ein Patient die vereinbarte Behandlung nicht termingerecht an oder nimmt sie oder er während des Spitalaufenthalts Urlaub, so verrechnet das Spital die Taxen für die versicherte Kategorie für höchstens drei Tage.
-
-<sup>2</sup> Bei Urlaub werden Aus- und Wiedereintrittstag zu vollen Ansätzen verrechnet.
+Wenn ein Patient während eines Aufenthaltes das Spital für 24 Stunden oder länger verlässt, gilt dies als administrativer Urlaub. Die relevante Urlaubsdauer ermittelt sich gemäss den Regeln und Definitionen zur Fallabrechnung unter SwissDRG.
 
 ###### § 22 Taxermässigung
 
@@ -192,7 +188,7 @@ Das Spital kann die Taxen angemessen ermässigen, wenn sie für eine Patientin o
 
 ###### § 23 Grundsatz
 
-<sup>1</sup> Das Spital gewährt zürcherischen Patientinnen oder Patienten sowie Patientinnen und Patienten mit Wohnsitz in einem Kanton, dem gegenüber sich der Kanton Zürich vertraglich zur Versorgung seiner Bevölkerung verpflichtet hat, bei der Aufnahme den Vorrang. Vorbehalten bleibt die Aufnahmepflicht nach dem Gesundheitsgesetz[^7].
+<sup>1</sup> Das Spital gewährt zürcherischen Patientinnen oder Patienten sowie Patientinnen und Patienten mit Wohnsitz in einem Kanton, dem gegenüber sich der Kanton Zürich vertraglich zur Versorgung seiner Bevölkerung verpflichtet hat, bei der Aufnahme den Vorrang. Vorbehalten bleibt die Aufnahmepflicht nach dem Gesundheitsgesetz[^9].
 
 <sup>2</sup> Es nimmt andere Patientinnen oder Patienten auf, soweit es die räumlichen und personellen Verhältnisse gestatten.
 
@@ -232,13 +228,13 @@ Neben der Patientin oder dem Patienten haften dem Spital solidarisch:
 
 ###### § 27 Fälligkeit, Verrechnung und Verjährung
 
-<sup>1</sup> Die Fälligkeit der Taxforderung und die Verzugszinse richten sich nach § 29 a des Verwaltungsrechtspflegegesetzes[^8].
+<sup>1</sup> Die Fälligkeit der Taxforderung und die Verzugszinse richten sich nach § 29 a des Verwaltungsrechtspflegegesetzes[^10].
 
 <sup>2</sup> Die Taxschuldnerin oder der Taxschuldner darf eine Forderung nicht mit der Taxforderung des Spitals verrechnen.
 
 <sup>3</sup> Die Taxforderung verjährt mit Ablauf von zehn Jahren ab dem Datum der Rechnungsstellung, jedenfalls aber mit dem Ablauf von zehn Jahren nach Abschluss der Behandlung.
 
-<sup>4</sup> Die Bestimmungen des Obligationenrechts[^9] über Abtretung und Schuldübernahme sind anwendbar.
+<sup>4</sup> Die Bestimmungen des Obligationenrechts[^11] über Abtretung und Schuldübernahme sind anwendbar.
 
 # F. Verschiedene Bestimmungen
 
@@ -262,10 +258,12 @@ Diese Taxordnung tritt am 1. Juli 2009 in Kraft.
 
 [^1]: OS 64, 222.
 [^2]: LS 813.15.
-[^3]: LS 682.
-[^4]: SR 311.0.
-[^5]: LS 851.1.
-[^6]: SR 832.10.
-[^7]: LS 810.1.
-[^8]: LS 175.2.
-[^9]: SR 220.
+[^3]: Aufgehoben durch B vom 28. Oktober 2011 (OS 66, 942; ABl 2011, 3200). In Kraft seit 1. Januar 2012.
+[^4]: LS 682.
+[^5]: SR 311.0.
+[^6]: LS 851.1.
+[^7]: SR 832.10.
+[^8]: Fassung gemäss B vom 28. Oktober 2011 (OS 66, 942; ABl 2011, 3200). In Kraft seit 1. Januar 2012.
+[^9]: LS 810.1.
+[^10]: LS 175.2.
+[^11]: SR 220.
