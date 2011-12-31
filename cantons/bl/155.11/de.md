@@ -3,504 +3,774 @@ jurisdiction: "BL"
 number: "155.11"
 title: "Verordnung über die Vergütungen während der Ausbildung"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/11853/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/11867/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3031"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Verordnung
-über die Vergütungen während der Ausbildung
-
 1
 
-SGS-Nr.
-
 155.11
-
-GS-Nr.
-
-36.1044
 
 Verordnung
 über die Vergütungen während der Ausbildung
+Vom 24. März 2009 (Stand 1. Januar 2012)
 
-Erlass-Datum
-
-24. März 2009
-
-In Kraft seit
-
-1. August 2009
-
-Inkrafttreten der
-letzten Änderung
-
-1. Mai 2011
-
-155.11
-
-Vom 24. März 2009
-
-GS 36.1044
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 11 Absatz 4 des
-Dekrets vom 8. Juni 20001 zum Personalgesetz (Personaldekret), beschliesst:
-§1
+Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 11 Absatz 4
+des Dekrets vom 8. Juni 20001) zum Personalgesetz (Personaldekret), beschliesst:
+§ 1
 Geltungsbereich
+1
 Diese Verordnung regelt die Vergütung für:
-a. dem Personalgesetz unterstellte Mitarbeiterinnen und Mitarbeiter in Ausbildung,
-b. für Praktikantinnen und Praktikanten,
-c. für Volontärinnen und Volontäre,
+a.
+dem Personalgesetz unterstellte Mitarbeiterinnen und Mitarbeiter in Ausbildung,
+b.
+für Praktikantinnen und Praktikanten,
+c.
+für Volontärinnen und Volontäre,
 sofern kein Vertrag zwischen den in Ausbildung Stehenden und einer Schule
 besteht.
-§2
+§ 2
 Vergütung
 1
-Die Vergütung der Mitarbeiterinnen und Mitarbeiter in Ausbildung wird in den
-Anhängen I und II dieser Verordnung festgelegt.
+Die Vergütungsansätze werden im Anhang dieser Verordnung festgelegt. *
 2
 Eine Anpassung der Vergütungen an die Teuerung gemäss § 49 des Personaldekrets erfolgt nicht.
-§3
+3
+Bei verkürzten Studiengängen gelten, sofern keine besonderen Ansätze festgelegt worden sind, die ordentlichen Ansätze des entsprechenden Ausbildungsjahrs zurückgerechnet auf den Abschlusszeitpunkt. *
+4
+Geben Schulen für die Entschädigung der von ihnen entsandten Praktikantinnen und Praktikanten Empfehlungen ab, so können die Entschädigungen entsprechend angepasst werden, sofern sie nicht höher als die üblichen Ansätze
+des Kantons Basel-Landschaft sind. *
+§ 3
 Vergütungsfindung für Praktika
 1
-Sowohl ein Bachelor- als auch ein Masterstudium führen jeweils zu einer
-abgeschlossenen Ausbildung. Sieht ein Studiengang am Ende zwingend ein
+Sowohl ein Bachelor- als auch ein Masterstudium führen jeweils zu einer abgeschlossenen Ausbildung. Sieht ein Studiengang am Ende zwingend ein
 Praktikum vor, um den Abschluss zu erreichen, so ist dieses ein Praktikum
 während des Studiums.
+
+1) GS 33.1248, SGS 150.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1044
+
 2
+
+155.11
+
+2
+
 Praktika, die nach einem bestandenen Bachlor- oder Masterstudium ohne
 Notwendigkeit gemacht werden, gelten als Praktikum nach einem Studium.
 Vertiefung der Ausbildung und Kennenlernen der Praxis stehen im Vordergrund.
 3
 Notwendige Praktika innerhalb eines Masterstudiums, stellen immer Praktika
 während des Studiums dar, auch dann, wenn vorgängig ein Bachelorstudium
-1
-
-GS 33.1248, SGS 150.1
-
-87 - 1.9.2011
-
-2
-
-155.11
-
 abgeschlossen wurde. Dies, weil das Praktikum für den Abschluss des Masterstudiums vorgeschrieben und somit Ausbildungsbestandteil ist.
 4
-Juristische Volontariate: Nach einem abgeschlossen juristischem Studium sind
-Praktika notwendig, wenn eine Advokatsprüfung angestrebt wird. Ausbildung und
-Kennenlernen der Praxis stehen im Vordergrund.
-§4
+Juristische Volontariate: Nach einem abgeschlossen juristischem Studium
+sind Praktika notwendig, wenn eine Advokatsprüfung angestrebt wird. Ausbildung und Kennenlernen der Praxis stehen im Vordergrund.
+§ 4
 Familiäre Verpflichtungen
-Entschliesst sich jemand mit familiären Verpflichtungen zu einem Ausbildungsverhältnis, so kann ihm die Anstellungsbehörde, für Lehrpersonen die Bildungs-,
-Kultur- und Sportdirektion, eine von den obgenannten Beträgen abweichende
-Vergütung gewähren.
-§5
+1
+Entschliesst sich jemand mit familiären Verpflichtungen zu einem Ausbildungsverhältnis, so kann ihm die Anstellungsbehörde, für Lehrpersonen die
+Bildungs-, Kultur- und Sportdirektion, eine von den obgenannten Beträgen abweichende Vergütung gewähren.
+§ 4a *
+Personen in Zweitausbildung
+1
+Für Personen, die bereits über mehrjährige Berufserfahrung in einem anderen
+Bereich verfügen und eine Zweitausbildung absolvieren, kann sich der Ausbildungslohn an der Einreihung der Zielfunktion orientieren.
+2
+Die Berechnung des Ausbildungslohns nach Absatz 1 erfolgt auf Basis der
+am tiefsten eingereihten Modellumschreibung für diese Funktion abzüglich 2
+Lohnklassen und der Anlaufstufe A ohne Stufenanstieg.
+3
+Bei Ausbildungslöhnen gemäss Absatz 1 muss eine schriftliche Vereinbarung
+entsprechend den Bestimmungen für Weiterbildungen abgeschlossen werden.
+§ 5
 13. Monatslohn
+1
 Der 13. Monatslohn wird gemäss § 20 und 21 des Personaldekrets ausgerichtet.
-§6
-Lehrmittel und Schulungskosten
+§ 6
+Lehrmittel und Schulungskosten in der Berufslehre *
+1
 Der Lehrbetrieb übernimmt die Kosten für die obligatorischen Lehrmittel der
 Lehranstalten. Er trägt die Schulungs- und Kurskosten der entsprechenden
 Lehranstalten, falls vertraglich nichts anderes festgelegt wurde. Bei angeordneten Änderungen des Einsatzortes leistet er Beiträge an die Reise, Verpflegung
 und Unterkunft.
-2
-Die in Ausbildung Stehenden tragen die Kosten für Arbeits- und Schulwege. Sie
-sind ihrem Lehrbetrieb für gewährte Unterkunft und Verpflegung entschädigungspflichtig. Abweichende Regelungen bei einem Schulort ausserhalb der Region
-sind individuell zu verabreden.
 
-3
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1044
 
 155.11
 
-§ 101
+3
+2
+
+Die in Ausbildung Stehenden tragen die Kosten für Arbeits- und Schulwege.
+Sie sind ihrem Lehrbetrieb für gewährte Unterkunft und Verpflegung entschädigungspflichtig. Abweichende Regelungen bei einem Schulort ausserhalb der
+Region sind individuell zu verabreden.
+§ 7*
+Sozialzulagen
+1
+Die Sozialzulagen berechnen sich gemäss § 29 des Personaldekrets.
+§ 8
+Ferienanspruch
+1
+Der Ferienanspruch berechnet sich gemäss §§ 6 bis 8 des Personaldekrets,
+soweit nicht spezialrechtliche Bestimmungen für die einzelnen Lehrberufe vorgehen.
+§ 9
+Öffentlichkeitsdienste
+1
+Die Lohnansprüche während der Einsätze im Rahmen von Öffentlichkeitsdiensten richten sich nach der Verordnung vom 13. Juni 20001) über die Lohnzahlung beim Einsatz im Rahmen von öffentlichen Dienstleistungen (Öffentlichkeitsdiensten).
+§ 10 *
 Lohnansprüche infolge Mutterschaft, Vaterschaft und Adoption
-Die Ansprüche im Rahmen von Mutterschaft, Vaterschaft und Adoption richten
-sich nach der Verordnung vom 11. Januar 2011 2 über den Elternurlaub.
+1
+Die Ansprüche im Rahmen von Mutterschaft, Vaterschaft und Adoption richten sich nach der Verordnung vom 11. Januar 2011 2) über den Elternurlaub.
 § 11
 Lohnansprüche bei Krankheit oder Unfall
-Die Lohnansprüche bei Krankheit oder Unfall richten sich nach der Verordnung
-vom 27. Juni 2000 3 über die Lohnansprüche der Mitarbeiterinnen und Mitarbeiter
-bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls.
+1
+Die Lohnansprüche bei Krankheit oder Unfall richten sich nach der Verordnung vom 27. Juni 2000 3) über die Lohnansprüche der Mitarbeiterinnen und
+Mitarbeiter bei Arbeitsunfähigkeit infolge Krankheit oder Unfalls.
 § 12
 Treueprämie
+1
 Eine Treueprämie wird nicht ausgerichtet.
 § 13
 Vorsorge
+1
 Sofern die in Ausbildung Stehenden nicht der Vollversicherung der Basellandschaftlichen Pensionskasse unterstehen, haben sie der Risikoversicherung
 beizutreten.
+§ 14 *
 
-1
+…
 
-§7
-Sozialzulagen
-Die Sozialzulagen berechnen sich gemäss §§ 26 bis 29 des Personaldekrets.
-§8
-Ferienanspruch
-Der Ferienanspruch berechnet sich gemäss §§ 6 bis 8 des Personaldekrets,
-soweit nicht spezialrechtliche Bestimmungen für die einzelnen Lehrberufe vorgehen.
-§9
-Öffentlichkeitsdienste
-Die Lohnansprüche während der Einsätze im Rahmen von Öffentlichkeitsdiensten richten sich nach der Verordnung vom 13. Juni 2000 1 über die Lohnzahlung
-beim Einsatz im Rahmen von öffentlichen Dienstleistungen (Öffentlichkeitsdiensten).
-1
+1) GS 33.1281, SGS 153.17
+2) GS 37.370, SGS 153.13
+3) GS 33.1289, SGS 153.12
 
-GS 331281, SGS 153.17
+* Änderungstabellen am Schluss des Erlasses
 
-§ 14
+GS 36.1044
 
-Weiterbeschäftigung unmittelbar nach Beendigung der
-Ausbildung beim Kanton
-Die Anstellungsbehörde kann eine Weiterbeschäftigung unmittelbar nach der
-Ausbildung beim Kanton in der Regel für maximal sechs Monate zusätzlich zum
-Stellenplan vornehmen:
-a. Ausbildungsdauer 1 Jahr: 3'250 Fr.
-b. Ausbildungsdauer 2 Jahre: 3'500 Fr.
-c. Ausbildungsdauer 3 oder 4 Jahre: 3'750 Fr.
-Massgeblich ist die vorgesehene Ausbildungsdauer eines Ausbildungsberufs.
-§ 15
-Übergangsbestimmung
-Für die laufenden Ausbildungen im Gesundheits- und Pflegebereich werden bis
-zum Auslauf der Ausbildungsgänge folgende Vergütungen ausgerichtet:
-Gesundheitsberufe
-Lehrjahr:
-a. Gesundheits- und Krankenpflege (Diplom I
-und II)
-b. nach abgeschlossener Berufsausbildung oder
-Haushaltsführung mit Erziehungsaufgaben
-c. Hebamme/Entbindungspfleger und Technische/r Operationsassistent/in
-d. Pflegeassistent/in (EBA s. Anhang I)
-1
-2
-3
-
-1.
-1'020 Fr.
-
-2.
-3.
-4.
-1'120 Fr. 1'325 Fr. 1'630 Fr.
-
-1'720 Fr.
-
-1'820 Fr. 2'025 Fr. 2'330 Fr.
-
-1'430 Fr.
-
-1'650 Fr. 2'015 Fr.
-
-1'430 Fr.
-
-Fassung vom 11. Januar 2011 (GS 37.373), in Kraft seit 1. Mai 2011.
-GS 37.370, SGS 153.13
-GS 33.1289, SGS 153.12
-
-87 - 1.9.2011
+155.11
 
 4
+§ 15 *
 
-155.11
-
-e. Medizinisch-technische Angestellte Radiologie und Labor
-Weitere Berufe (1 Jahr)
-f. Sozialarbeiter/innen post graduate (P.G.)
-g. Psychologinnen und Psychologen post graduate (P.G)
-
-1'430 Fr.
-
-1'650 Fr. 2'015 Fr.
-
-5
-
-155.11
-
-Anhang I1
-Monatliche Vergütungen für Personen in Beruflicher Grundbildung
-Kat. Bezeichnung
-
-LK 16.A abzüglich 40%
-LK 11.A abzüglich 50%
+…
 
 § 16
 Aufhebung bestehenden Rechts
-Die Verordnung vom 22. Mai 2001 1 über die Vergütung während der Ausbildung
-wird aufgehoben.
-
 1
-2
-3
-
-Lehrjahr
-
-Infrastruktur/Hauswirtschaft
-Administration/Verwaltung
-Handwerk/Technik
-Verkehrswegbauer/in
-alle weiteren Berufe
-Pflege/Therapie/Medizin
-Hebamme/Entbindungspfleger
-Gesundheits- und Krankenpflege
-(Diplomniveau I und II)
-Pflegeassistent/in
-(nicht EBA, sondern 1-jährig)
-Technische/r Operationsassistent/in
-Medizinisch-technische Angestellte:
-Radiologie und Labor
-alle weiteren Berufe
-Vorlehren
-
-4
-
+Die Verordnung vom 22. Mai 2001 1) über die Vergütung während der Ausbildung wird aufgehoben.
 § 17
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. August 2009 in Kraft.
+
+1) GS 34.118, SGS 155.11
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1044
+
+155.11
 
 5
 
-1.
-2.
-3.
-4.
-Brutto-Monatslohn in CHF bei 100% Anstellung
-680
-680
+Änderungstabelle - Nach Beschluss
+Beschluss
 
-875
-875
+Inkraft seit
 
-1'225
-1'225
+Element
 
-1'425
+Wirkung
 
-1'100
-680
+Publiziert mit
 
-1'450
-875
+24.03.2009
 
-1'835
-1'225
+01.08.2009
 
-1'425
+Erlass
 
-s. § 15 Übergangsbestimmungen
-s. § 15 Übergangsbestimmungen
-s. § 15 Übergangsbestimmungen
-s. § 15 Übergangsbestimmungen
-s. § 15 Übergangsbestimmungen
-680
-500
+Erstfassung
 
-875
+GS 36.1044
 
-1'225
+11.01.2011
 
-Das Personalamt gibt in Zusammenarbeit mit der Kommission Berufsbildung
-jährlich eine Detailliste zu Händen der Personaldienste heraus.
+01.05.2011
 
-Anhang II2
-Vergütungen für weitere in Ausbildung stehende Personen
-(Bruttobeträge bei 100% Anstellung und 100% Praxiseinsatz)
-A:
-Kat.
-1
+§ 10
 
-1
+totalrevidiert
 
-GS 34.118, SGS 155.11
+GS 37.373
 
-1
-2
+20.09.2011
 
-Ferienbeschäftigungen
-Bezeichnung
-Ferienbeschäftigungen:
-sind erst im Alter ab 15 Jahren möglich
-– 15 Jahre
-– 16 Jahre
-– 17 Jahre
-– 18 Jahre und älter
+01.01.2012
 
-Fassung vom 28. April 2009 (GS 36.1091), in Kraft seit 1. August 2009.
-Fassung vom 28. April 2009 (GS 36.1091), in Kraft seit 1. August 2009.
+§ 2 Abs. 1
 
-87 - 1.9.2011
+geändert
 
-pro 5 Arbeitstage in CHF
+GS 37.637
 
-300
-400
-500
-600
+20.09.2011
+
+01.01.2012
+
+§ 2 Abs. 3
+
+eingefügt
+
+GS 37.637
+
+20.09.2011
+
+01.01.2012
+
+§ 2 Abs. 4
+
+eingefügt
+
+GS 37.637
+
+20.09.2011
+
+01.01.2012
+
+§ 4a
+
+eingefügt
+
+GS 37.637
+
+20.09.2011
+
+01.01.2012
+
+§6
+
+Titel geändert
+
+GS 37.637
+
+20.09.2011
+
+01.01.2012
+
+§7
+
+totalrevidiert
+
+GS 37.637
+
+20.09.2011
+
+01.01.2012
+
+§ 14
+
+aufgehoben
+
+GS 37.637
+
+20.09.2011
+
+01.01.2012
+
+§ 15
+
+aufgehoben
+
+GS 37.637
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1044
+
+155.11
 
 6
-B:
 
-155.11
-Praktikanten und Volontäre der Sekundarstufe II,
-Berufsmaturität und Tertiärstufe
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+24.03.2009
+
+01.08.2009
+
+Erstfassung
+
+GS 36.1044
+
+§ 2 Abs. 1
+
+20.09.2011
+
+01.01.2012
+
+geändert
+
+GS 37.637
+
+§ 2 Abs. 3
+
+20.09.2011
+
+01.01.2012
+
+eingefügt
+
+GS 37.637
+
+§ 2 Abs. 4
+
+20.09.2011
+
+01.01.2012
+
+eingefügt
+
+GS 37.637
+
+§ 4a
+
+20.09.2011
+
+01.01.2012
+
+eingefügt
+
+GS 37.637
+
+§6
+
+20.09.2011
+
+01.01.2012
+
+Titel geändert
+
+GS 37.637
+
+§7
+
+20.09.2011
+
+01.01.2012
+
+totalrevidiert
+
+GS 37.637
+
+§ 10
+
+11.01.2011
+
+01.05.2011
+
+totalrevidiert
+
+GS 37.373
+
+§ 14
+
+20.09.2011
+
+01.01.2012
+
+aufgehoben
+
+GS 37.637
+
+§ 15
+
+20.09.2011
+
+01.01.2012
+
+aufgehoben
+
+GS 37.637
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 36.1044
+
+1
+
+Anhang zu SGS 155.11, Stand 01.09.2012
+
+Anhang1
+
+2
+
+Anhang zu SGS 155.11, Stand 01.09.2012
+
+Kat.
 
 Kat.
 
 Bezeichnung
 
-2
+A:
 
-Praktika in Sekundarstufe II (gemäss Detailliste)
-(notwendige Praktika zur Anerkennung eines Ausbildungsabschlusses/notwendige Praktika im Rahmen
-einer Ausbildung)
-– Nutzen eher gering, wenig Vorkenntnisse
-– kurze Einsatzdauer (bis 12 W ochen)
---> (bei einem 4 Wochenpraktikum gilt der gleiche
-Vergütungssatz)
-– erheblicher Nutzen, Vorkenntnisse vorhanden
-– längere Einsatzdauer (ab 12 W ochen)
-Praktika vor Aufnahme einer Ausbildung im Tertiärbereich
-– die ersten 2 Monate (unabhängig von der Gesamtpraktikumsdauer)
-– ab dem 3. Monat (unabhängig von der Gesamtpraktikumsdauer)
-Praktika während eines Bachelor- oder Master-Studiums
-(vgl. § 3 Vergütungsfindung für Praktika)
-– unabhängig von der Dauer
-– unabhängig von der Anzahl vorgängiger Praktika
-Juristische Volontariate und Praktika nach einem
-Bachelor- oder Masterstudium
-(vgl. § 3 Vergütungsfindung für Praktika)
-– unabhängig von der Dauer
-Ausbildungspraktika der Pädagogischen Hochschule (FH NW)
+Ferienbeschäftigungen (erst im Alter ab 15
+Jahren möglich)
 
-3
+Bezeichnung
 
-3
+Vergütung in Fr. bei
+100% Pensum
 
-3
+Vergütung in Fr. bei
+100% Pensum
 
-4
+1. Lehrjahr
 
-7
+735 pro Monat2
 
-155.11
+2. Lehrjahr
+
+930 pro Monat2
+
+1. Lehrjahr
+
+1'100 pro Monat
+
+Verkehrswegbauer/in
+
+Ferienbeschäftigungen von Schüler/innen
+15 Jährige
+
+7.14 pro Std.
+
+2. Lehrjahr
+
+1'450 pro Monat
+
+16 Jährige
+
+9.52 pro Std.
+
+3. Lehrjahr
+
+1'835 pro Monat
+
+17 Jährige
+
+11.90 pro Std.
+
+Pflegeassistent/in (nicht EBA, sondern 1-jährig)
+
+18 Jährige und älter
+
+14.29 pro Std.
+
+Vorlehren
+
+Ferienbeschäftigungen von Studierenden auf
+Tertiärstufe
+ohne Berufsabschluss (EFZ) im Einsatzgebiet
+
+14.29 pro Std.
+
+mit Berufsabschluss (EFZ) im Einsatzgebiet
+
+17.80 pro Std.
+
+1'430 pro Monat
+500 pro Monat
+
+Praxiseinsatz zur Berufsvorbereitung (bis ein
+Jahr)
+
+1'000 pro Monat
+
+Diätköche und -köchinnen
+1 Jahr berufsbegleitend während der Tätigkeit
+als Koch/Köchin
+
+LK 20/indiv. ES (ohne ES-Anstieg für
+ein Jahr)
+
+Polizeiaspiranten/Polizeiaspirantinnen
+B:
+
+Berufs- & andere Ausbildungen auf Sekundarstufe II
+Regelansatz für Berufslehren
+(Eidgenössisches Fähigkeitszeugnis, EFZ)
+
+LK 19/ES A
+
+2. Jahr
+
+LK 18/indiv. ES
+
+3. Jahr
+
+LK 17/indiv. ES
+
+1. Lehrjahr
+
+735 pro Monat
+
+2. Lehrjahr
+
+930 pro Monat
+
+3. Lehrjahr
+
+1'380 pro Monat
+
+4. Lehrjahr
+
+1'725 pro Monat
+
+Notwendiges Praktikum zur Anerkennung eines
+Ausbildungsabschlusses/notwendige Praktika im
+Rahmen der Ausbildung
+
+1. Lehrjahr
+
+1'380 pro Monat
+
+- Nutzen eher gering, wenig Vorkenntnisse
+und/oder
+- kurze Einsatzdauer (bis 3 Monate)
+
+2. Lehrjahr
+
+1'725 pro Monat
 
 C:
 
-Monatl. Vergütung
-in CHF
+Verkürzte Zusatzlehre nach Erstausbildung
+(EFZ)
 
-650
+Fassung vom 20. September 2011 (GS 37.637), in Kraft seit 1. Januar 2012.
 
-1'300
+Praktika auf Sekundarstufe II
 
-1'000
+- erheblicher Nutzen, Vorkenntnisse vorhanden
+und
+- längere Einsatzdauer (mehr als 12 W ochen)
 
-Praktikanten und Lernende in Gesundheits- und Sozialberufen
-auf Tertiärebene
-HF = Höhere Fachschule; FH = Fachhochschule
-(Bruttobeträge bei 100% Anstellung)
-Kat. Bezeichnung
-5
-Pflegefachfrauen/-männer HF
-Biomedizinische Analytik HF
-Medizinisch-technische Radiologie HF bis einschliesslich Ausbildungsbeginn 2008
-5
-Pflegefachfrauen/-männer HF /männer HF, verkürzter Ausbildungsgang 2 Jahre bis einschliesslich Ausbildungsbeginn
-2008
-5
-Ausbildungsberufe im Bereich
-Gesundheit HF ab Ausbildungsbeginn 2009
+Regelansatz für Attestausbildungen/-lehren
+(Eidgenössisches Berufsattest, EBA)
 
-1'500
+1
 
-5
+1. Jahr
 
-Sozialpädagogik/-arbeit HF
-oder
-berufsbegleitend Sozialarbeit/
--pädagogik, Soziokultur, Aktivierungstherapie FH
+1
+2
 
-5
+Fassung vom 10. Januar 2012 (GS 37.810), rückwirkend in Kraft seit 1. Januar 2012.
+Fassung vom 10. Januar 2012 (GS 37.810), rückwirkend in Kraft seit 1. Januar 2012.
 
-Arbeitsagogik HFP (höhere
-Fachprüfung mit eidgenössischem Diplom)
+650 pro Monat
 
-1'700
+1'300 pro Monat
 
-2'700
-keine Vergütung
+3
 
-87 - 1.9.2011
+Anhang zu SGS 155.11, Stand 01.09.2012
 
-Ergänzung
-Fortlaufende monatliche Vergütung ab dem
-ersten langen Praktikum bis zum Ende der
-Ausbildung
+Kat.
 
-1.
-2.
-3.
-1'150 1'150 1'700
+Bezeichnung
 
-Zahlungsbeginn ab
-dem ersten Ausbildungstag
+Vergütung in Fr. bei
+100% Pensum
 
-1'150 1'700
-
-Zahlungsbeginn ab
-dem ersten Ausbildungstag; bei verkürzten Studiengängen
-erfolgt die Lohnzahlung gemäss dem Eintritt in das entsprechende Ausbildungsjahr
-Fortlaufende monatliche Vergütung. Lohnansatz bei 100%. Die
-konkrete Vergütung
-wird nach jeweiligem
-Praxiseinsatz berechnet.
-Fortlaufende monatliche Vergütung. Lohnansatz bei 100%. Die
-konkrete Vergütung
-wird nach jeweiligem
-Praxiseinsatz berechnet.
-
-4.
-
-800 1'000 1'250
-
-3'875 4'125 4'357 4'625
-
-3'875 4'125 4'357 4'625
-
-8
 D:
 
-155.11
-Weitere in Ausbildung stehende Personen
+Praxiseinsatz nach Ausbildungen auf Sekundarstufe II
+Praktika vor Aufnahme einer Ausbildung im Tertiärbereich
 
-Kat. Bezeichnung
-6
-Diätköche und -köchinnen
-6
+4
+Kat.
 
-6
+W eiterbeschäftigung unmittelbar nach Beendigung der Ausbildung beim Kanton in der Regel
+für maximal zwölf Monate.1
+Für den Ansatz ist die ordentliche Ausbildungsdauer massgeblich.
 
-6
+E:
 
-Ergänzung
-1.
-2.
-3. 4.
-1 Jahr berufsbegleitend während
-LK 20
-der Tätigkeit als Koch/Köchin
-(ohne ES-Anstieg für ein Jahr)
-Polizeiaspiranim 2. und 3. Jahr mit individuelLK 19A L K 18L K 17
-ten/Polizeiaspirantin ler ES-Berechnung
-nen
-Sozialpädagogik/1 jähriges Berufspraktikum nach s. § 15 Übergangsbestimmungen
-arbeit post graduate Diplomprüfung während der letz(P.G.)
-ten beiden Semester
-Psychologie post
-Anerkennungsjahr ist für den
-s. § 15 Übergangsbestimmungen
-graduate (P.G)
-Abschluss der Ausbildung notwendig.
+2
 
-Das Personalamt gibt in Zusammenarbeit mit der Kommission Berufsbildung
-jährlich eine Detailliste zu Händen der Personaldienste heraus.
+3'250 pro Monat
+
+b. Berufe mit Ausbildungsdauer 2 Jahre
+
+3'500 pro Monat
+
+c. Berufe mit Ausbildungsdauer 3 oder 4 Jahre
+
+3'750 pro Monat
+
+Ausbildungen und Praxiseinsätze während
+Ausbildungen auf Tertiärstufe
+
+F:
+
+Praktika während eines Bachelor-Studiums (unabhängig von der Dauer und der Anzahl vorgängiger Praktika)
+
+1'700 pro Monat
+
+Praktika während eines Master-Studiums (unabhängig von der Dauer und der Anzahl vorgängiger Praktika)
+
+2'000 pro Monat
+
+Vergütung in Fr. bei
+100% Pensum
+
+1. Ausbildungsjahr
+
+3'544 pro Monat
+
+2. Ausbildungsjahr
+
+3'675 pro Monat
+
+3. Ausbildungsjahr
+
+3'814 pro Monat
+
+4. Ausbildungsjahr
+
+3'942 pro Monat
+
+Ausbildungspraktika der Pädagogischen Hochschule (FHNW )
+
+keine Vergütung
+
+Anerkennungspraktika für Personen mit nicht
+anerkannten ausländischem Abschluss
+
+3 LK unterZiel-LK,
+ES 1
+
+Praktika nach Abschluss auf Tertiärstufe
+Praktika nach einem Bachelorstudium
+- für Praktika vor Absolvieren von insgesamt
+sechs Monaten Praktikum
+
+2'200 pro Monat
+
+- für Praktika nach Absolvieren von insgesamt
+sechs und mehr Monaten Praktikum
+
+2'800 pro Monat
+
+Pflegepraktikum Medizinstudium ("Häfeli"-Prakti- 1'000 pro Monat
+kum) in den Spitälern
+
+Praktika nach einem Masterstudium
+(inkl. juristische Volontariate für die Anwaltsprüfung)
+
+Med. Unterassistenten/-innen, Apotheker/-innen
+i.A. in den Spitälern.
+
+- für Praktika vor Absolvieren von insgesamt
+sechs Monaten Praktikum
+
+2'700 pro Monat
+
+- für Praktika nach Absolvieren von insgesamt
+sechs und mehr Monaten Praktikum
+
+3'300 pro Monat
+
+1'700 pro Monat
+
+Ausbildungsberufe im Bereich Gesundheit HF
+(Entlöhnung erfolgt unabhängig von den Praxispensum)
+
+1
+2
+
+Bezeichnung
+
+Sozialpädagogik/-arbeit HF, berufsbegleitend
+Sozialarbeit/ -pädagogik, Soziokultur, Aktivierungstherapie FH, Arbeitsagogik HFP (Entlöhnung erfolgt unabhängig vom Praxispensum)
+
+1'500 pro Monat
+
+a. Berufe mit Ausbildungsdauer 1 Jahr
+
+Anhang zu SGS 155.11, Stand 01.09.2012
+
+1. Ausbildungsjahr
+
+800 pro Monat
+
+2. Ausbildungsjahr
+
+1'000 pro Monat
+
+3. Ausbildungsjahr
+
+1'250 pro Monat
+
+Fassung vom 10. Januar 2012 (GS 37.810), rückwirkend in Kraft seit 1. Januar 2012.
+Fassung vom 20. Dezember 2011 (GS 37.773), in Kraft seit 1. Januar 2012.
+
+Psychologie P.G. (post graduate, Anerkennungspraktikum für den Ausbildungsabschluss)
+1. Praktikumsjahr
+
+LK 11.A abzgl.50%
+
+ab 2. Praktikumsjahr
+
+LK 11.4 abzgl.50%
+
+5
+Kat.
+
+Anhang zu SGS 155.11, Stand 01.09.2012
+Bezeichnung
+
+Pädagogisch-/didaktische Zusatzausbildung
+zum/zur dipl. Berufsfachschullehrer/in (Lohn
+während der bewilligten Ausbildungszeit )
+
+Vergütung in Fr. bei
+100% Pensum
+
+LK 13.C
+
+Doktorandinnen und Doktoranden in Forschungsprojekten
+(Mitarbeit an Forschungsprojekten, welche im
+Zusammenhang mit der Dissertation stehen.)
+Die Ansätze orientieren sich den Richtlinien des
+Schweizerischen Nationalfonds (SNF).
+
+SNF-Ansatz
+
+Post-Doktorandinnen und -Doktoranden in Forschungsprojekten
+(Mitarbeit an Forschungsprojekten, welche im
+Zusammenhang mit der Habilitation bzw. wissenschaftlichen W eiterqualifikation stehen.)Die
+Ansätze orientieren sich den Richtlinien des
+Schweizerischen Nationalfonds (SNF).
+
+SNF-Ansatz
