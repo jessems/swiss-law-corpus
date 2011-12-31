@@ -5,335 +5,182 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773"
 title: "Loi fédérale du 18 décembre 1992 sur la Bibliothèque nationale suisse (Loi sur la Bibliothèque nationale, LBNS)"
 short: "LBNS"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20110101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20120101/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20120101-fr-xml-1.xml"
+format: "akn"
 ---
 
-Loi fédérale
-sur la Bibliothèque nationale suisse
-
 432.21
+
+Loi fédérale<br>sur la Bibliothèque nationale suisse
 
 (Loi sur la Bibliothèque nationale, LBNS)
-du 18 décembre 1992 (Etat le 1er janvier 2011)
+
+du 18 décembre 1992 (Etat le 1<sup>er</sup> janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu le message du Conseil fédéral du 19 février 19921,
+
+vu le message du Conseil fédéral du 19 février 1992[^1],
+
 arrête:
 
-Section 1
+# Section 1 Objet
 
-Objet
+###### Art. 1
 
-Art. 1
-La présente loi règle les tâches et l’organisation de la Bibliothèque nationale suisse
-(Bibliothèque nationale).
+La présente loi règle les tâches et l’organisation de la Bibliothèque nationale suisse (Bibliothèque nationale).
 
-Section 2
+# Section 2 Activités de la Bibliothèque nationale
 
-Activités de la Bibliothèque nationale
+###### Art. 2 Mandat
 
-Art. 2
+<sup>1</sup> La Bibliothèque nationale a pour mandat de collectionner, de répertorier, de conserver, de rendre accessible et de faire connaître les informations imprimées ou conservées sur d’autres supports que le papier, ayant un lien avec la Suisse.
 
-Mandat
+<sup>2</sup> Elle dresse et tient à jour la liste des banques de données qui ont un lien avec la Suisse et qui sont accessibles au public.
 
-1 La Bibliothèque nationale a pour mandat de collectionner, de répertorier, de con-
+<sup>3</sup> Elle contribue au développement de la bibliothéconomie au niveau national et au niveau international.
 
-server, de rendre accessible et de faire connaître les informations imprimées ou conservées sur d’autres supports que le papier, ayant un lien avec la Suisse.
-2 Elle dresse et tient à jour la liste des banques de données qui ont un lien avec la
+###### Art. 3 Mandat de collection
 
-Suisse et qui sont accessibles au public.
-3 Elle contribue au développement de la bibliothéconomie au niveau national et au
+<sup>1</sup>
 
-niveau international.
-Art. 3
+La Bibliothèque nationale collectionne les informations imprimées ou conservées sur d’autres supports que le papier, qui:
 
-Mandat de collection
+- a. paraissent en Suisse;
+- b. se rapportent à la Suisse, à ses ressortissants ou à ses habitants ou
+- c. sont créés, en partie ou en totalité, par des auteurs suisses ou par des auteurs étrangers liés à la Suisse.
 
-1 La Bibliothèque nationale collectionne les informations imprimées ou conservées
+<sup>2</sup> Dans l’accomplissement de son mandat de collection, la Bibliothèque nationale travaille en collaboration avec les associations d’éditeurs et de producteurs. Elle conclut si possible avec ces associations des accords garantissant l’acquisition des imprimés et des autres supports d’information.
 
-sur d’autres supports que le papier, qui:
-a.
+###### Art. 4 Définition du mandat de collection
 
-paraissent en Suisse;
+<sup>1</sup> Le Conseil fédéral définit en détail le mandat de collection de la Bibliothèque nationale et l’adapte aux évolutions nouvelles.
 
-b.
+<sup>2</sup>
 
-se rapportent à la Suisse, à ses ressortissants ou à ses habitants ou
+Il peut exclure du mandat les imprimés et autres supports d’information:
 
-RO 1993 1773
-1
-FF 1992 II 1421
+- a. qui sont collectionnés et rendus accessibles au public par une autre institution;
+- b. qui sont d’importance mineure pour la Suisse;
+- c. qui ne s’adressent qu’à un cercle restreint de personnes ou sont destinés à un usage essentiellement privé.
 
-1
+###### Art. 5 Accès aux collections
 
-432.21
-c.
+La Bibliothèque nationale facilite l’accès public de ses collections, notamment de ses salles de lecture ainsi que par le service du prêt.
 
-Archives. Bibliothèques. Musées
+###### Art. 6 Archives littéraires suisses
 
-sont créés, en partie ou en totalité, par des auteurs suisses ou par des auteurs
-étrangers liés à la Suisse.
+<sup>1</sup> La Bibliothèque nationale gère les Archives littéraires suisses.
 
-2 Dans l’accomplissement de son mandat de collection, la Bibliothèque nationale tra-
+<sup>2</sup> Les Archives littéraires suisses ont pour tâche d’acquérir, de collectionner, de répertorier et de rendre accessibles au public les fonds et les archives personnelles des personnes qui sont de nationalité suisse ou qui sont liées à la Suisse et dont l’œuvre est importante pour la vie culturelle et intellectuelle du pays.
 
-vaille en collaboration avec les associations d’éditeurs et de producteurs. Elle conclut
-si possible avec ces associations des accords garantissant l’acquisition des imprimés
-et des autres supports d’information.
-Art. 4
+###### Art. 7 Liste des banques de données
 
-Définition du mandat de collection
+La Bibliothèque nationale dresse et tient à jour la liste des banques de données accessibles au public:
 
-1 Le Conseil fédéral définit en détail le mandat de collection de la Bibliothèque
+- a. qui sont gérées en Suisse;
+- b. qui sont gérées à l’étranger, mais qui contiennent des données ayant une importance particulière pour la Suisse.
 
-nationale et l’adapte aux évolutions nouvelles.
-2 Il peut exclure du mandat les imprimés et autres supports d’information:
+###### Art. 8 Prestations
 
-a.
+La Bibliothèque nationale fournit des prestations dans le domaine de la diffusion de l’information. Elle peut accepter des mandats de documentation ou de recherche en bibliothéconomie.
 
-qui sont collectionnés et rendus accessibles au public par une autre institution;
+###### Art. 8a[^2] Prestations commerciales
 
-b.
+<sup>1</sup>
 
-qui sont d’importance mineure pour la Suisse;
+La Bibliothèque nationale peut fournir des prestations commerciales à des tiers pour autant que ces prestations remplissent les conditions suivantes:
 
-c.
+- a. elles sont liées étroitement à ses tâches principales;
+- b. elles n’entravent pas l’exécution de ses tâches principales;
+- c. elles n’exigent pas d’importantes ressources matérielles et humaines supplémentaires.
 
-qui ne s’adressent qu’à un cercle restreint de personnes ou sont destinés à un
-usage essentiellement privé.
+<sup>2</sup> Les prestations commerciales sont fournies à des prix permettant au moins de couvrir les coûts calculés sur la base d’une comptabilité analytique. Le Département fédéral de l’intérieur peut autoriser des dérogations pour certaines prestations à condition qu’elles n’entrent pas en concurrence avec le secteur privé.
 
-Art. 5
+###### Art. 9 Autres activités
 
-Accès aux collections
+Le Conseil fédéral peut charger la Bibliothèque nationale d’autres activités qui entrent dans le cadre de son mandat.
 
-La Bibliothèque nationale facilite l’accès public de ses collections, notamment de ses
-salles de lecture ainsi que par le service du prêt.
-Art. 6
+###### Art. 10 Coopération et coordination
 
-Archives littéraires suisses
+<sup>1</sup> Dans l’accomplissement de ses tâches, la Bibliothèque nationale travaille en collaboration avec d’autres institutions, suisses ou étrangères, qui exercent une activité similaire; ce faisant, elle tient tout particulièrement compte des institutions qui sont actives dans les domaines de l’audiovisuel et des autres nouveaux supports d’information.
 
-1 La Bibliothèque nationale gère les Archives littéraires suisses.
-2 Les Archives littéraires suisses ont pour tâche d’acquérir, de collectionner, de
+<sup>2</sup> Elle s’efforce d’instaurer une répartition des tâches.
 
-répertorier et de rendre accessibles au public les fonds et les archives personnelles
-des personnes qui sont de nationalité suisse ou qui sont liées à la Suisse et dont
-l’œuvre est importante pour la vie culturelle et intellectuelle du pays.
-Art. 7
+<sup>3</sup> En étroite collaboration avec d’autres grandes bibliothèques publiques, elle assure des tâches de coordination, en particulier dans le domaine de l’automatisation des bibliothèques.
 
-Liste des banques de données
+# Section 3 Emoluments
 
-La Bibliothèque nationale dresse et tient à jour la liste des banques de données
-accessibles au public:
-a.
+###### Art. 11
 
-qui sont gérées en Suisse;
+<sup>1</sup> La Bibliothèque nationale peut percevoir des émoluments en contrepartie des prestations qu’elle fournit.
 
-b.
+<sup>2</sup> Le Conseil fédéral fixe l’objet et le montant des émoluments.
 
-qui sont gérées à l’étranger, mais qui contiennent des données ayant une
-importance particulière pour la Suisse.
+# Section 4 Aides financières et rapports avec d’autres institutions
 
-Art. 8
+###### Art. 12 Aides financières
 
-Prestations
+<sup>1</sup>
 
-La Bibliothèque nationale fournit des prestations dans le domaine de la diffusion de
-l’information. Elle peut accepter des mandats de documentation ou de recherche en
-bibliothéconomie.
+La Confédération peut allouer des aides financières aux institutions publiques des cantons et des communes qui travaillent en collaboration avec la Bibliothèque nationale et qui:
 
-2
+- a. ...[^3]
+- b. possèdent et complètent d’importants stocks d’imprimés ou d’autres supports d’information tombant sous le coup du mandat.
 
-Loi sur la Bibliothèque nationale
+<sup>2</sup> Le versement des aides financières peut être subordonné à l’obligation de rendre accessibles au public les informations imprimées ou conservées sur d’autres supports que le papier acquises ou produites avec l’aide de la Confédération.
 
-Art. 8a2
+<sup>3</sup> Des aides financières peuvent aussi être accordées en vertu d’un contrat de prestations conformément à l’art. 16, al. 2, de la loi du 5 octobre 1990 sur les subventions[^4].[^5]
 
-432.21
+###### Art. 13 Rattachement d’institutions
 
-Prestations commerciales
+<sup>1</sup> La Confédération peut exceptionnellement reprendre et rattacher à la Bibliothèque nationale, sur leur demande, les institutions qui possèdent d’importantes collections d’informations imprimées ou conservées sur d’autres supports que le papier, répondant au mandat de collection.
 
-1 La Bibliothèque nationale peut fournir des prestations commerciales à des tiers
+<sup>2</sup> Le Conseil fédéral décide de la reprise.
 
-pour autant que ces prestations remplissent les conditions suivantes:
-a.
+# Section 5 Commission
 
-elles sont liées étroitement à ses tâches principales;
+###### Art. 14
 
-b.
+<sup>1</sup> Le Conseil fédéral nomme une commission de la Bibliothèque nationale suisse (commission) comprenant neuf membres.
 
-elles n’entravent pas l’exécution de ses tâches principales;
+<sup>2</sup>
 
-c.
+La commission:
 
-elles n’exigent pas d’importantes ressources matérielles et humaines supplémentaires.
+- a. …[^6]
+- b. suit le développement de la bibliothéconomie;
+- c. peut faire des propositions au Département fédéral de l’intérieur en matière de bibliothéconomie;
+- d. donne son avis sur des projets d’actes législatifs ayant trait aux activités de la Bibliothèque nationale ou étant de nature à les influencer;
+- e. encourage la coopération en matière de bibliothéconomie.
 
-2 Les prestations commerciales sont fournies à des prix permettant au moins de
+<sup>3</sup> La commission doit être consultée avant que ne soient prises des décisions importantes en matière de bibliothéconomie.
 
-couvrir les coûts calculés sur la base d’une comptabilité analytique. Le Département
-fédéral de l’intérieur peut autoriser des dérogations pour certaines prestations à
-condition qu’elles n’entrent pas en concurrence avec le secteur privé.
-Art. 9
+# Section 6 Dispositions finales
 
-Autres activités
+###### Art. 15 Exécution
 
-Le Conseil fédéral peut charger la Bibliothèque nationale d’autres activités qui
-entrent dans le cadre de son mandat.
-Art. 10
+<sup>1</sup> Le Conseil fédéral applique la présente loi. Il édicte les dispositions d’exécution.
 
-Coopération et coordination
+<sup>2</sup> Il peut conclure des accords de coopération internationale relatifs aux activités de la Bibliothèque nationale.
 
-1 Dans l’accomplissement de ses tâches, la Bibliothèque nationale travaille en colla-
+###### Art. 16 Abrogation du droit en vigueur
 
-boration avec d’autres institutions, suisses ou étrangères, qui exercent une activité
-similaire; ce faisant, elle tient tout particulièrement compte des institutions qui sont
-actives dans les domaines de l’audiovisuel et des autres nouveaux supports d’information.
-2 Elle s’efforce d’instaurer une répartition des tâches.
-3 En étroite collaboration avec d’autres grandes bibliothèques publiques, elle assure
+La loi fédérale du 29 septembre 1911 sur la Bibliothèque nationale suisse[^7] est abrogée.
 
-des tâches de coordination, en particulier dans le domaine de l’automatisation des
-bibliothèques.
+###### Art. 17 Référendum et entrée en vigueur
 
-Section 3
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-Emoluments
+<sup>2</sup> Le Conseil fédéral fixe la date de son entrée en vigueur.
 
-Art. 11
-1 La
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 1993[^8]
 
-Bibliothèque nationale peut percevoir des émoluments en contrepartie des
-prestations qu’elle fournit.
-
-2 Le Conseil fédéral fixe l’objet et le montant des émoluments.
-
-2
-
-Introduit par le ch. 2 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le
-1er janv. 2011 (RO 2010 5003; FF 2009 6525).
-
-3
-
-432.21
-
-Archives. Bibliothèques. Musées
-
-Section 4
-
-Aides financières et rapports avec d’autres institutions
-
-Art. 12
-
-Aides financières
-
-1 La Confédération peut allouer des aides financières aux institutions publiques des
-
-cantons et des communes qui travaillent en collaboration avec la Bibliothèque nationale et qui:
-a.
-
-fournissent des prestations dans le domaine du traitement de l’information ou
-de la bibliothéconomie ou
-
-b.
-
-possèdent et complètent d’importants stocks d’imprimés ou d’autres supports
-d’information tombant sous le coup du mandat.
-
-2 Le versement des aides financières peut être subordonné à l’obligation de rendre
-accessibles au public les informations imprimées ou conservées sur d’autres supports
-que le papier acquises ou produites avec l’aide de la Confédération.
-
-Art. 13
-
-Rattachement d’institutions
-
-1 La Confédération peut exceptionnellement reprendre et rattacher à la Bibliothèque
-
-nationale, sur leur demande, les institutions qui possèdent d’importantes collections
-d’informations imprimées ou conservées sur d’autres supports que le papier, répondant au mandat de collection.
-2 Le Conseil fédéral décide de la reprise.
-
-Section 5
-
-Commission
-
-Art. 14
-1 Le Conseil fédéral nomme une commission de la Bibliothèque nationale suisse
-
-(commission) comprenant neuf membres.
-2 La commission:
-
-3
-
-4
-
-a.
-
-…3
-
-b.
-
-suit le développement de la bibliothéconomie;
-
-c.
-
-peut faire des propositions au Département fédéral de l’intérieur en matière
-de bibliothéconomie;
-
-d.
-
-donne son avis sur des projets d’actes législatifs ayant trait aux activités de la
-Bibliothèque nationale ou étant de nature à les influencer;
-
-e.
-
-encourage la coopération en matière de bibliothéconomie.
-
-Abrogée par le ch. II 21 de la LF du 20 mars 2008 relative à la mise à jour formelle du
-droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-
-Loi sur la Bibliothèque nationale
-
-432.21
-
-3 La commission doit être consultée avant que ne soient prises des décisions impor-
-
-tantes en matière de bibliothéconomie.
-
-Section 6
-
-Dispositions finales
-
-Art. 15
-
-Exécution
-
-1 Le Conseil fédéral applique la présente loi. Il édicte les dispositions d’exécution.
-2 Il peut conclure des accords de coopération internationale relatifs aux activités de la
-
-Bibliothèque nationale.
-Art. 16
-
-Abrogation du droit en vigueur
-
-La loi fédérale du 29 septembre 1911 sur la Bibliothèque nationale suisse4 est abrogée.
-Art. 17
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de son entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er juin 19935
-
-4
-5
-
-[RS 4 193 204 art. 3 al. 2]
-ACF du 21 mai 1993
-
-5
-
-432.21
-
-6
-
-Archives. Bibliothèques. Musées
+[^1]: FF 1992 II 1421
+[^2]: Introduit par le ch. 2 de l'annexe à la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5003; FF 2009 6525).
+[^3]: Abrogée par le ch. II 1 de l’annexe à la LF du 11 déc. 2009 sur l’encouragement de la culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^4]: RS 616.1
+[^5]: Introduit par le ch. II 1 de l’annexe à la LF du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^6]: Abrogée par le ch. II 21 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^7]: [RS 4 193 204 art. 3 al. 2]
+[^8]: ACF du 21 mai 1993
