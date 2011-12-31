@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "543.111"
 title: "Ausführungsbestimmungen über den Zivilschutz"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/68525/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/68530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13368"
 format: "pdf"
 ---
@@ -12,55 +12,91 @@ format: "pdf"
 543.111
 Ausführungsbestimmungen
 über den Zivilschutz
-vom 7. Dezember 20041
-
+vom 7. Dezember 2004 (Stand 1. Januar 2012)
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 4 Absatz 1 des Zivilschutzgesetzes (ZSG) vom
-22. Oktober 20042,
+22. Oktober 20041),
 beschliesst:
-
-I. Aufgaben und Organisation
+1. Aufgaben und Organisation
 Art. 1
 
-Sicherheits- und Justizdepartement 3
+Sicherheits- und Justizdepartement 2)
+
+1
 
 Neben den in Art. 5 ZSG genannten Aufgaben ist das Sicherheits- und
 Justizdepartement zuständig:
-a. für die Genehmigung der Zuteilungsquoten nach Art. 6 Abs. 3 dieser
+a.
+für die Genehmigung der Zuteilungsquoten nach Art. 6 Abs. 3 dieser
 Ausführungsbestimmungen;
-b. für die Koordinierung der Ausbildung mit den Kantonen der
+b.
+für die Koordinierung der Ausbildung mit den Kantonen der
 Zentralschweiz, unter Vorbehalt der Genehmigung interkantonaler
-Ausbildungsvereinbarungen durch den Regierungsrat (Art. 4 Abs. 2 Bst. c
-ZSG);
-c. für den Entscheid über Gesuche um Vornahme von Instandstellungsarbeiten und vorbeugenden Massnahmen nach Art. 10 dieser Ausführungsbestimmungen;
-d. für den Entscheid über Begehren für Einsätze zu Gunsten der
+Ausbildungsvereinbarungen durch den Regierungsrat (Art. 4 Abs. 2
+Bst. c ZSG);
+c.
+für den Entscheid über Gesuche um Vornahme von
+Instandstellungsarbeiten und vorbeugenden Massnahmen nach Art.
+10 dieser Ausführungsbestimmungen;
+d.
+für den Entscheid über Begehren für Einsätze zu Gunsten der
 Gemeinschaft nach Art. 11 dieser Ausführungsbestimmungen;
-e. für den Entscheid über Gesuche um Leistung des Zivilschutzdienstes in
-der Zivilschutzverwaltung nach Art. 12 dieser Ausführungsbestimmungen;
-f. für die Vergabe von Aufträgen zum Erstellen von Schutzanlagen an Dritte
-nach Art. 21 dieser Ausführungsbestimmungen.
+e.
+für den Entscheid über Gesuche um Leistung des
+Zivilschutzdienstes in der Zivilschutzverwaltung nach Art. 12 dieser
+Ausführungsbestimmungen;
+f.
+für die Vergabe von Aufträgen zum Erstellen von Schutzanlagen an
+Dritte nach Art. 21 dieser Ausführungsbestimmungen.
+
+1
+2
+
+GDB 543.1
+Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
+Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung
+wurde im ganzen Erlass vorgenommen
+
+OGS 2004, 85
+
+543.111
 Art. 2
 
 Abteilung Militär und Bevölkerungsschutz
 
+1
+
 Die Abteilung Militär und Bevölkerungsschutz:
-a. ernennt das Kader ab Stufe Hauptmann;
-b. verfügt die vorzeitige Entlassung und den Ausschluss aus der
-Schutzdienstpflicht (Art. 16 und 17 dieser Ausführungsbestimmungen);
-c. regelt die Belegung der Schutzanlagen durch Partnerorganisationen
+a.
+ernennt das Kader ab Stufe Hauptmann;
+b.
+verfügt die vorzeitige Entlassung und den Ausschluss aus der
+Schutzdienstpflicht
+(Art.
+16
+und
+17
+dieser
+Ausführungsbestimmungen);
+c.
+regelt die Belegung der Schutzanlagen durch Partnerorganisationen
 (Art. 23 dieser Ausführungsbestimmungen);
-d. genehmigt die von der Dienststelle Zivilschutz erlassenen Weisungen
-(Art. 3 Abs. 2 Bst. g dieser Ausführungsbestimmungen);
-e. stellt dem Sicherheits- und Justizdepartement Antrag zu Begehren um
-Einsätze zu Gunsten der Gemeinschaft (Art. 11 dieser Ausführungsbestimmungen);
-f. erlässt Verwarnungen nach Art. 68 Abs. 2 des Bundesgesetzes über den
-Bevölkerungsschutz und den Zivilschutz4.
-
-AB über den Zivilschutz
-
+d.
+genehmigt die von der Dienststelle Zivilschutz erlassenen
+Weisungen (Art. 3 Abs. 2 Bst. g dieser Ausführungsbestimmungen);
+e.
+stellt dem Sicherheits- und Justizdepartement Antrag zu Begehren
+um Einsätze zu Gunsten der Gemeinschaft (Art. 11 dieser
+Ausführungsbestimmungen);
+f. * erlässt Verwarnungen nach Art. 68 Abs. 5 des Bundesgesetzes über
+den Bevölkerungsschutz und den Zivilschutz3);
+g. * entscheidet über die Anordnung von Schutzräumen bei weniger als
+38 Zimmern nach Art. 17 Abs. 6 der Verordnung über den
+Zivilschutz (ZSV)4);
+h. * legt ein oder mehrere Beurteilungsgebiete nach Art. 20 Abs. 2 ZSV
+fest;
+i. * entscheidet über die Erneuerung privater Schutzräume.
 Art. 3
-
-543.111
 
 Dienststelle Zivilschutz
 
@@ -72,30 +108,62 @@ Justizdepartement durch das Zivilschutzgesetz übertragenen Aufgaben
 2
 
 Die Dienststelle Zivilschutz:
-a. stellt ferner die Einsatzbereitschaft der kantonalen Zivilschutzorganisation
-(ZSO) für die Bewältigung von grossen Schadenereignissen,
-Katastrophen und Notlagen nach den Vorgaben des Bundes und des
-Kantons sicher;
-b. stellt die Einsatzbereitschaft und den Unterhalt der Schutzanlagen und
-des Materials der ZSO sicher;
-c. führt die allgemeine und fachbezogene Grund- und Kaderausbildung
-sowie die Wiederholungs- und Weiterbildungskurse nach den Leitlinien
-des Bundes und in Koordination mit der Arbeitsgemeinschaft
-Innerschweiz durch;
-d. besorgt die Kontrollführung für Anlagen und Material sowie für das
+a.
+stellt
+ferner
+die
+Einsatzbereitschaft
+der
+kantonalen
+Zivilschutzorganisation (ZSO) für die Bewältigung von grossen
+Schadenereignissen, Katastrophen und Notlagen nach den
+Vorgaben des Bundes und des Kantons sicher;
+b.
+stellt die Einsatzbereitschaft und den Unterhalt der Schutzanlagen
+und des Materials der ZSO sicher;
+c. * führt die Grund- und Kaderausbildung sowie die Wiederholungs- und
+Weiterbildungskurse nach den Leitlinien des Bundes und in
+Koordination mit der Arbeitsgemeinschaft Innerschweiz durch;
+3
+4
+
+2
+
+SR 520.1
+SR 520.11
+
+543.111
+d.
+e.
+f.
+
+g.
+
+h.
+i.
+
+besorgt die Kontrollführung für Anlagen und Material sowie für das
 Aufgebots- und Dispensationswesen;
-e. erstellt die Zuteilungsquoten unter Vorbehalt der Genehmigung durch das
-Sicherheits- und Justizdepartement;
-f. besorgt die Schutzraumbausteuerung und erteilt die erforderlichen
-Bewilligungen nach der Bevölkerungs- und Zivilschutzgesetzgebung für
-Zivilschutzräumlichkeiten im Baubewilligungsverfahren;
-g. erlässt Weisungen administrativer und technischer Art unter Vorbehalt
-der Genehmigung durch die Abteilung Militär und Bevölkerungsschutz;
-h. bestimmt die Vertretung des Zivilschutzes in den Gemeindeführungsorganen;
-i. erledigt weitere ihr durch das Sicherheits- und Justizdepartement
+erstellt die Zuteilungsquoten unter Vorbehalt der Genehmigung
+durch das Sicherheits- und Justizdepartement;
+besorgt die Schutzraumbausteuerung und erteilt die erforderlichen
+Bewilligungen nach der Bevölkerungs- und Zivilschutzgesetzgebung
+für Zivilschutzräumlichkeiten im Baubewilligungsverfahren;
+erlässt Weisungen administrativer und technischer Art unter
+Vorbehalt der Genehmigung durch die Abteilung Militär und
+Bevölkerungsschutz;
+bestimmt
+die
+Vertretung
+des
+Zivilschutzes
+in
+den
+Gemeindeführungsorganen;
+erledigt weitere ihr durch das Sicherheits- und Justizdepartement
 übertragene Aufgaben.
 
-II. Kantonale Zivilschutzorganisation
+2. Kantonale Zivilschutzorganisation
 Art. 4
 
 Gliederung
@@ -103,158 +171,182 @@ Gliederung
 1
 
 Die kantonale Zivilschutzorganisation ist wie folgt gegliedert:
-a. Kommando,
-b. Ausbildungsstab,
-c. Task Force,
-d. Stabseinheit,
-e. Pioniereinheit,
-f. Kulturgüterschutz-Einsatzformation,5
-g. Einheit Engelberg,
-h. Personalreserve.
-
+a.
+Kommando;
+b.
+Ausbildungsstab;
+c.
+Task Force;
+d.
+Stabseinheit;
+e.
+Pioniereinheit;
+f. * Kulturgüterschutz-Einsatzformation;
+g. * Einheit Engelberg;
+h. * Personalreserve.
 2
-Die Funktionen und Grade werden nach der Verordnung über die
-Funktionen, die Grade und den Sold im Zivilschutz6 durch die Dienststelle
-Zivilschutz festgelegt.
 
+Die Funktionen und Grade werden nach der Verordnung über die
+Funktionen, die Grade und den Sold im Zivilschutz 5) durch die Dienststelle
+Zivilschutz festgelegt.
 Art. 5
 
 Personelle Besetzung
 
-Die Dienststelle Zivilschutz:
-a. stellt den notwendigen Personalbestand der ZSO sicher;
-b. teilt die Schutzdienstpflichtigen ein;
-c. ernennt die Kader bis und mit Stufe Oberleutnant (Zugführer).
-
-AB über den Zivilschutz
-
-Art. 6
 1
 
+Die Dienststelle Zivilschutz:
+a.
+stellt den notwendigen Personalbestand der ZSO sicher;
+b.
+teilt die Schutzdienstpflichtigen ein;
+5
+
+SR 520.112
+3
+
 543.111
+c.
+
+ernennt die Kader bis und mit Stufe Oberleutnant (Zugführer).
+
+Art. 6
 
 Ausbildung
 
-Die Ausbildung dauert je Jahr für:
+1
 
+Die Ausbildung dauert je Jahr für: *
 a.
-b.
-c.
-d.
-
-die allgemeine und fachtechnische Grundausbildung
-die Zusatzausbildung
-die Kaderausbildung je nach Funktion zwischen
-die Wiederholungskurse:
-1. Mannschaft
-mindestens
-bis längstens
-2. Kader und Spezialisten/Spezialistinnen zusätzlich bis
-
+die Grundausbildung
 2 Wochen
+b.
+die Zusatzausbildung
 1 Woche
-1 – 2 Wochen
-2 Tage
-1 Woche
-1 Woche
-
+c.
+die Kaderausbildung für Kommandanten/Kommandantinnen
+3–4
+Wochen
+d.
+die Kaderausbildung für weitere Kaderfunktionäre
+1–2 Wochen
+e.
+die Wiederholungskurse:
+1.
+Mannschaft
+mindestens 2 Tage bis längstens 1 Woche
+2.
+Kader und Spezialisten/Spezialistinnenzusätzlich bis 2 Wochen
+3.
+Kommandanten/Kommandantinnen
+zusätzlich bis 3 Wochen
 2
+
 Innerhalb von vier Jahren dürfen die Weiterbildungskurse insgesamt
 längstens zwei Wochen dauern.
 3
 
-Die Dienststelle Zivilschutz legt jährlich die Zuteilungsquoten für sämtliche
-Dienstleistungen, unter Vorbehalt der Genehmigung durch das Sicherheitsund Justizdepartement, fest.
+Die Dienststelle Zivilschutz legt jährlich die Zuteilungsquoten für
+sämtliche Dienstleistungen, unter Vorbehalt der Genehmigung durch das
+Sicherheits- und Justizdepartement, fest.
 Art. 7
 
 Ausrüstung, Material, Fahrzeuge
 
+1
+
 Die Dienststelle Zivilschutz:
-a. beantragt die notwendigen Mittel, die nicht vom Bund beschafft und
+a.
+beantragt die notwendigen Mittel, die nicht vom Bund beschafft und
 finanziert werden;
-b. stellt den Unterhalt und die Einsatzbereitschaft von Material, Gerätschaften und Fahrzeugen sicher;
-c. regelt die Verwendung von Zivilschutzmaterial durch Partnerorganisationen.
-Art. 8
+b.
+stellt den Unterhalt und die Einsatzbereitschaft von Material,
+Gerätschaften und Fahrzeugen sicher;
+c.
+regelt
+die
+Verwendung
+von
+Zivilschutzmaterial
+durch
+Partnerorganisationen.
+Art. 8 *
+1
 
 Aufgebot
 a. Art und Weise
 
-Das Zivilschutzkommando erlässt das Aufgebot:
-a. bei Ernstfalleinsätzen per Telefon oder SMT (Selektive Mobilisation mit
-Telefon),
-b. für die Ausbildung und Einsätze im Rahmen der ordentlichen Ausbildung
-schriftlich.
+Die Dienststelle Zivilschutz erlässt das Aufgebot:
+a.
+bei Ernstfalleinsätzen per Telefon oder über die Alarmierungsanlage
+des Kantons;
+b.
+für weitere Dienstleistungen und Einsätze im Rahmen der
+ordentlichen Ausbildung schriftlich.
+4
+
+543.111
 Art. 9
 
 b. Kompetenzen
 
+1
+
 Bei grossen Schadenereignissen, Katastrophen und Notlagen gelten
 folgende Aufgebotskompetenzen:
-a. Kanton
-Stabschef/Stabschefin KFS
+Gebiet
+Kanton
 
-gesamte Task Force
-
-höchstens
-3 Einsatztage
-
-Kommandant/Kommandantin ZSO
-
-gesamte ZSO
-
-höchstens
-3 Einsatztage
-
-Einsatzleiter/Einsatzleiterin
-Polizei
-
-gesamte Task Force
-
-höchstens
-3 Einsatztage
-
-Sicherheits- und Justizdepartement
-
-gesamte ZSO
-
-höchstens
-7 Tage
-
-Regierungsrat (Art. 4 Abs. 2
-Bst. a ZSG)
-
-gesamte ZSO
-
-über
-7 bis 20 Tage
-
-Kantonsrat (Art. 3 ZSG)
-
-gesamte ZSO
-
-über 20 Tage
-
-AB über den Zivilschutz
-
-543.111
-
-b. Gemeinden des Sarneraatals
-Einsatzleiter (Gemeindefeuerwehr)
-
-Pionierzüge, Unterstützung Task Force
-
-höchstens
-3 Einsatztage
-
-Einheit Engelberg
-
-höchstens
-3 Einsatztage
-
-c. Gemeinde Engelberg
-Einwohnergemeinderat
+Gemeinden des
+Sarneraatals
+Gemeinde
+Engelberg
 
 Art. 10
+
+Aufbietende
+Aufgebotene
+Stelle
+Organisation
+Stabschef/Stabsc gesamte Task
+hefin KFS
+Force
+Kommandant/Ko gesamte ZSO
+mmandantin ZSO
+Einsatzleiter/Eins gesamte Task
+atzleiterin Polizei Force
+Sicherheits- und gesamte ZSO
+Justizdepartement
+Regierungsrat
+gesamte ZSO
+(Art. 4 Abs. 2 Bst.
+a ZSG)
+Kantonsrat (Art. 3 gesamte ZSO
+ZSG)
+Einsatzleiter
+Pionierzüge,
+(Gemeindefeuerw Unterstützung
+ehr)
+Task Force
+Einwohnergemein Einheit Engelberg
+derat
+
+Einsatzdauer
+höchstens 3
+Einsatztage
+höchstens 3
+Einsatztage
+höchstens 3
+Einsatztage
+höchstens 7 Tage
+
+über 7 bis 20
+Tage
+über 20 Tage
+höchstens 3
+Einsatztage
+höchstens 3
+Einsatztage
 
 Einsatz für Instandstellungsarbeiten und vorbeugende
 Massnahmen ausserhalb der ordentlich geplanten
@@ -262,91 +354,132 @@ Dienstleistungen
 
 1
 
-Instandstellungsarbeiten sind Tätigkeiten zur Behebung von Ereignisschäden, vorbeugende Massnahmen sind Massnahmen, welche die
-Auswirkungen von Naturkatastrophen mildern sollen.
+Instandstellungsarbeiten sind Tätigkeiten zur Behebung von
+Ereignisschäden, vorbeugende Massnahmen sind Massnahmen, welche
+die Auswirkungen von Naturkatastrophen mildern sollen.
 2
+
 Gesuche um Einsätze für Instandstellungsarbeiten und vorbeugende
-Massnahmen ausserhalb der ordentlich geplanten Dienstleistungen sind an
-die Dienststelle Zivilschutz zu richten. Diese stellt eine Musterdisposition zur
-Verfügung.
+Massnahmen ausserhalb der ordentlich geplanten Dienstleistungen sind
+an die Dienststelle Zivilschutz zu richten. Diese stellt eine
+Musterdisposition zur Verfügung.
 3
 
 Die Dienststelle Zivilschutz erlässt auf Grund des Entscheids des
 Sicherheits- und Justizdepartementes die nötigen Anordnungen.
+
+5
+
+543.111
 Art. 11
 
 Einsatz zu Gunsten der Gemeinschaft
 
-Begehren um Einsätze zu Gunsten der Gemeinschaft nach der Verordnung
-über Einsätze des Zivilschutzes zu Gunsten der Gemeinschaft7 sind an die
-Abteilung Militär und Bevölkerungsschutz zu richten. Diese stellt eine
-Musterdisposition zur Verfügung und stellt dem Sicherheits- und
-Justizdepartement Antrag.
+1
+
+Begehren um Einsätze zu Gunsten der Gemeinschaft nach der
+Verordnung über Einsätze des Zivilschutzes zu Gunsten der
+Gemeinschaft6) sind an die Abteilung Militär und Bevölkerungsschutz zu
+richten. Diese stellt eine Musterdisposition zur Verfügung und stellt dem
+Sicherheits- und Justizdepartement Antrag.
 Art. 12
 
 Dienst in der Zivilschutzverwaltung
 
 1
-Gesuche um Leistung des Zivilschutzdienstes in der Zivilschutzverwaltung
-sind an das Sicherheits- und Justizdepartement zu richten.
-2
-Die Dienststelle Zivilschutz kann Schutzdienstpflichtige im Rahmen des
-ordentlichen Ausbildungsdienstes zur Leistung des Zivilschutzdienstes in der
-Zivilschutzverwaltung verpflichten.
 
+Gesuche
+um
+Leistung
+des
+Zivilschutzdienstes
+in
+der
+Zivilschutzverwaltung sind an das Sicherheits- und Justizdepartement zu
+richten.
+2
+
+Die Dienststelle Zivilschutz kann Schutzdienstpflichtige im Rahmen des
+ordentlichen Ausbildungsdienstes zur Leistung des Zivilschutzdienstes in
+der Zivilschutzverwaltung verpflichten.
 Art. 13
 
 Kontrollführung, Meldewesen
 
+1
+
 Die Dienststelle Zivilschutz:
-a. meldet den Rekrutierungsbedarf an das zuständige Rekrutierungszentrum der Armee;
-b. ist zuständig für die Kontrollführung;
-c. regelt mit den Einwohnerkontrollen das Meldewesen.
+a.
+meldet
+den
+Rekrutierungsbedarf
+an
+das
+Rekrutierungszentrum der Armee;
+b.
+ist zuständig für die Kontrollführung;
+c.
+regelt mit den Einwohnerkontrollen das Meldewesen.
 Art. 14
+
+zuständige
 
 Dienstverschiebungen, Urlaub
 
 1
 
-Gesuche um Dienstverschiebung und Urlaube sind der aufbietenden Stelle
-(Zivilschutzkommando) spätestens drei Wochen vor dem Einrücken
-einzureichen. Sie sind zu begründen und vom Nutzniesser oder von der
-Nutzniesserin (Arbeitgeber/Arbeitgeberin usw.) mit zu unterzeichnen.
+Gesuche um Dienstverschiebung und Urlaube sind der aufbietenden
+Stelle (Dienststelle Zivilschutz) spätestens zwei Wochen vor dem
+Einrücken einzureichen. Sie sind zu begründen und vom Nutzniesser
+oder von der Nutzniesserin (Arbeitgeber/Arbeitgeberin usw.) mit zu
+unterzeichnen. *
 2
 
 Wer aus gesundheitlichen Gründen nicht einrücken kann, hat die
-aufbietende Stelle (Zivilschutzkommando) unverzüglich zu orientieren und ihr
-das Dienstbüchlein und ein ärztliches Zeugnis in verschlossenem Umschlag
-zuzustellen. Die Unterlagen müssen spätestens am Einrückungstag im
-Besitz der aufbietenden Stelle sein.
+aufbietende Stelle (Zivilschutzkommando) unverzüglich zu orientieren und
+ihr das Dienstbüchlein und ein ärztliches Zeugnis in verschlossenem
+Umschlag zuzustellen. Die Unterlagen müssen spätestens am
+Einrückungstag im Besitz der aufbietenden Stelle sein.
 
-AB über den Zivilschutz
+6
 
-Art. 15
+6
+
+SR 520.14
 
 543.111
+Art. 15
 
 Freiwillige Übernahme der Schutzdienstleistung
 
-Wer den Schutzdienst freiwillig übernehmen will, reicht bei der Dienststelle
-für Zivilschutz ein schriftliches Gesuch ein, welche darüber entscheidet.
+1
+
+Wer den Schutzdienst freiwillig übernehmen will, reicht bei der
+Dienststelle für Zivilschutz ein schriftliches Gesuch ein, welche darüber
+entscheidet.
 Art. 16
 
 Vorzeitige Entlassung aus der Schutzdienstpflicht
 
-Gesuche um vorzeitige Entlassung von Angehörigen der Partnerorganisationen sind durch die entsprechenden Vorgesetzten der Abteilung
-Militär und Bevölkerungsschutz einzureichen.
+1
+
+Gesuche um vorzeitige Entlassung von Angehörigen der
+Partnerorganisationen sind durch die entsprechenden Vorgesetzten der
+Abteilung Militär und Bevölkerungsschutz einzureichen.
 Art. 17
 
 Ausschluss von der Schutzdienstleistung
 
+1
+
 Die Dienststelle für Zivilschutz stellt der Abteilung Militär und
 Bevölkerungsschutz in begründeten Fällen Antrag auf Ausschluss von der
 Schutzdienstleistung.
+3. Schutzmassnahmen
+3.1. Allgemeines
+Art. 18 *
 
-III. Schutzmassnahmen
-A. Allgemeines
-Art. 188
+…
 
 Art. 19
 
@@ -357,52 +490,70 @@ a. Begriffe
 
 Der bauliche Zivilschutz umfasst die Erstellung, die Erneuerung, den
 Unterhalt und die Nutzung von:
-a. Schutzanlagen (Kommandoposten, Bereitstellungsanlagen, geschütztes
-Spital, geschützte Sanitätsstellen),
-b. privaten Schutzräumen,
-c. öffentlichen Schutzräumen (Belegung gemäss Zuweisungsplanung) in
-kantonalen und kommunalen Gebäuden sowie in anderen Gebäuden.
+a.
+Schutzanlagen
+(Kommandoposten,
+Bereitstellungsanlagen,
+geschütztes Spital, geschützte Sanitätsstellen);
+b.
+privaten Schutzräumen;
+c.
+öffentlichen Schutzräumen (Belegung gemäss Zuweisungsplanung)
+in kantonalen und kommunalen Gebäuden sowie in anderen
+Gebäuden.
 2
 
 Die Ausrüstung ist integraler Bestandteil der Schutzbauten.
 
+7
+
+543.111
 Art. 20
 
 b. Zuständigkeiten
 
+1
+
 Es gelten folgende Zuständigkeiten:
-a. Schutzanlagen allgemein: Kanton;
-b. geschütztes Spital: Spitalträgerschaft;
-c. private Schutzräume: Hauseigentümer/Hauseigentümerin;
-d. öffentliche Schutzräume: Kanton.
-B. Schutzanlagen
+a.
+Schutzanlagen allgemein: Kanton;
+b.
+geschütztes Spital: Spitalträgerschaft;
+c.
+private Schutzräume: Hauseigentümer/Hauseigentümerin;
+d.
+öffentliche Schutzräume: Kanton.
+3.2. Schutzanlagen
 Art. 21
 
 Erstellung
 
 1
 
-Der Regierungsrat bestimmt nach Absprache mit den Einwohnergemeinden
-den Standort von Schutzanlagen (Art. 4 Abs. 2 Bst. b ZSG).
+Der
+Regierungsrat
+bestimmt
+nach
+Absprache
+mit
+den
+Einwohnergemeinden den Standort von Schutzanlagen (Art. 4 Abs. 2
+Bst. b ZSG).
 2
 
 Die Dienststelle Zivilschutz bestimmt das Verfahren. Sie holt die
 Baubewilligung ein und kontrolliert den Bauablauf. Das Sicherheits- und
-Justizdepartement als ausführendes Organ des Bundes kann den Bau von
-Schutzanlagen an Dritte vergeben.
-
-AB über den Zivilschutz
-
+Justizdepartement als ausführendes Organ des Bundes kann den Bau
+von Schutzanlagen an Dritte vergeben.
 Art. 22
-
-543.111
 
 Erneuerung, Unterhalt, Kontrolle
 
 1
 
-Die Dienststelle Zivilschutz sorgt im Auftrag des Bundes für die Erneuerung
-der Schutzanlagen und kontrolliert diese. Sie bestimmt das Verfahren.
+Die Dienststelle Zivilschutz sorgt im Auftrag des Bundes für die
+Erneuerung der Schutzanlagen und kontrolliert diese. Sie bestimmt das
+Verfahren.
 2
 
 Sie sorgt ferner für den Unterhalt und die Kontrolle. Sie setzt dafür
@@ -421,25 +572,31 @@ Die Dienststelle Zivilschutz bewilligt die Begehren, wenn keine Gründe
 entgegenstehen und die Dritten für die Kosten aufkommen (Art. 13 Abs. 2
 ZSG). Die Einzelheiten werden in einer Vereinbarung geregelt.
 3
-Die Belegung durch Partnerorganisationen wird durch die Abteilung Militär
-und Bevölkerungsschutz geregelt.
 
+Die Belegung durch Partnerorganisationen wird durch die Abteilung
+Militär und Bevölkerungsschutz geregelt.
+
+8
+
+543.111
 Art. 24
 
 Finanzierung
 
 1
-Die Dienststelle Zivilschutz beantragt den jährlichen Pauschalbeitrag des
-Bundes an die Unterhaltskosten der Schutzanlagen.
+
+Die Dienststelle Zivilschutz beantragt den jährlichen Pauschalbeitrag
+des Bundes an die Unterhaltskosten der Schutzanlagen.
 2
-Nicht gedeckte Unterhaltskosten sind, sofern keine besondere Regelung in
-einer Nutzungsvereinbarung vorliegt, durch den Kanton zu finanzieren. Er
-kann dafür Ersatzbeiträge verwenden.
+
+Nicht gedeckte Unterhaltskosten sind, sofern keine besondere Regelung
+in einer Nutzungsvereinbarung vorliegt, durch den Kanton zu finanzieren.
+Er kann dafür Ersatzbeiträge verwenden.
 3
 
 Bestehende Amortisationskosten sind durch den bisherigen Eigentümer
 bzw. die bisherige Eigentümerin zu bezahlen.
-C. Schutzräume
+3.3. Schutzräume
 Art. 25
 
 Erstellung öffentlicher und privater Schutzräume
@@ -454,38 +611,43 @@ Die Dienststelle Zivilschutz kann in Absprache mit der Bauherrschaft
 anordnen, dass Schutzräume für einzelne Gebäude zu gemeinsamen
 Schutzräumen zusammengelegt werden.
 3
+
 Die Einwohnergemeinden beantragen den Standort öffentlicher
-Schutzräume. Der Regierungsrat legt den Standort fest (Art. 4 Abs. 2 Bst. b
-ZSG). Die Dienststelle Zivilschutz regelt in Absprache mit den Gemeinden
-das Baubewilligungsverfahren und kontrolliert den Bauablauf.
+Schutzräume. Der Regierungsrat legt den Standort fest (Art. 4 Abs. 2
+Bst. b ZSG). Die Dienststelle Zivilschutz regelt in Absprache mit den
+Gemeinden das Baubewilligungsverfahren und kontrolliert den Bauablauf.
 4
 
 Für private schutzraumpflichtige Neu- und Anbauten sowie für solche
 Bauvorhaben, bei denen freiwillig Schutzräume erstellt werden, sind vor
 Baubeginn Pläne und Mehrkostenberechnung der kantonalen Dienststelle
-Zivilschutz zur Prüfung einzureichen. Bei Um- und Aufbauten ist nebst den
-erwähnten Unterlagen eine Kostenzusammenstellung des Bauvorhabens
-getrennt nach Arbeitsgattungen vorzulegen, auch wenn unter normalen
-Bedingungen kein Schutzraum erstellt werden kann.
+Zivilschutz zur Prüfung einzureichen. Bei Um- und Aufbauten ist nebst
+den erwähnten Unterlagen eine Kostenzusammenstellung des
+Bauvorhabens getrennt nach Arbeitsgattungen vorzulegen, auch wenn
+unter normalen Bedingungen kein Schutzraum erstellt werden kann.
 5
+
 Die Gemeinden dürfen die Baubewilligung für Bauvorhaben gemäss
-Absatz 3 erst erteilen, wenn Pläne und Mehrkostenvoranschlag genehmigt
-sind.
-
-AB über den Zivilschutz
-
+Absatz 3 erst erteilen, wenn Pläne und Mehrkostenvoranschlag
+genehmigt sind.
 Art. 26
 
-543.111
-
 Erneuerung öffentlicher Schutzräume
+
+1
 
 Die Dienststelle Zivilschutz sorgt nach den Vorgaben des Bundes für die
 Erneuerung öffentlicher Schutzräume und kontrolliert diese. Sie bestimmt
 das Verfahren.
+
+9
+
+543.111
 Art. 27
 
 Unterhalt und Kontrolle öffentlicher Schutzräume
+
+1
 
 Die Dienststelle Zivilschutz sorgt für den Unterhalt und die Kontrolle der
 öffentlichen Schutzräume. Sie setzt dafür Zivilschutzangehörige ein.
@@ -493,32 +655,44 @@ Art. 28
 
 Zuweisungsplanung und Schutzraumbausteuerung
 
-Die Dienststelle Zivilschutz erstellt die Zuweisungsplanung und Schutzraumbausteuerung.
+1
+
+Die Dienststelle Zivilschutz
+Schutzraumbausteuerung.
 Art. 29
+
+erstellt
+
+die
+
+Zuweisungsplanung
+
+und
 
 Nutzung öffentlicher Schutzräume
 
 1
 
-Begehren um zivilschutzfremde Nutzung öffentlicher Schutzräume sind an
-die Dienststelle Zivilschutz zu richten.
+Begehren um zivilschutzfremde Nutzung öffentlicher Schutzräume sind
+an die Dienststelle Zivilschutz zu richten.
 2
 
 Die Dienststelle Zivilschutz entscheidet über die Begehren und regelt die
 Einzelheiten der Nutzung in einer Vereinbarung.
-Art. 30
+Art. 30 *
 
 Finanzierung
 
 1
 
-Erstellung und Erneuerung privater Schutzräume sind vom Eigentümer
-bzw. von der Eigentümerin zu finanzieren.
+Die Erstellung privater Schutzräume ist vom Eigentümer bzw. von der
+Eigentümerin zu finanzieren.
 2
 
-Nicht gedeckte Unterhaltskosten öffentlicher Schutzräume sind durch den
-Kanton zu finanzieren.
-D. Ersatzbeiträge, Sicherheitsleistungen
+Die Erneuerung privater Schutzräume und nicht gedeckte
+Unterhaltskosten öffentlicher Schutzräume sind durch den Kanton zu
+finanzieren.
+3.4. Ersatzbeiträge, Sicherheitsleistungen
 Art. 31
 
 Ersatzbeiträge
@@ -526,54 +700,41 @@ Ersatzbeiträge
 1
 
 Die von den Hauseigentümern und Hauseigentümerinnen zu leistenden
-Ersatzbeiträge gemäss Anhang sowie die aufgelaufenen Ersatzbeiträge der
-Gemeinden gemäss Art. 16 ZSG werden von der Dienststelle Zivilschutz
-eingezogen und verwaltet.
-2
-
-Der Kanton stellt die Finanzierung der öffentlichen Schutzräume langfristig
-über Ersatzbeiträge sicher. Dafür wird eine Rückstellung von mindestens
-Fr. 500 000.– gebildet, welche ohne Zustimmung des Regierungsrates nicht
-unterschritten werden darf.
-3
-
-Die Verwendung von Ersatzbeiträgen für weitere Zivilschutzmassnahmen
-wird im Rahmen des Staatsvoranschlags festgelegt.
-Art. 32
-
-Sicherheitsleistungen
-
-Die von den Hauseigentümern und Hauseigentümerinnen erhobenen
-Sicherheitsleistungen werden von der Dienststelle Zivilschutz eingezogen,
-verwaltet und zur Verwendung freigegeben.
-
-AB über den Zivilschutz
-
-543.111
-
-IV. Schlussbestimmungen
-Art. 33
-
-Aufhebung bisherigen Rechts
-
-Die Ausführungsbestimmungen zum Bundesgesetz über den Bevölkerungsschutz und den Zivilschutz (übergangsrechtliche Sofortmassnahmen) vom
-2. Dezember 20039 werden aufgehoben.
-Art. 34
-
-Inkrafttreten
-
-Diese Ausführungsbestimmungen treten am 1. Januar 2005 in Kraft.
-
-Anhang10
-Ersatzbeiträge nach Art. 31 Abs. 1
-Anzahl
-Preis pro
-PflichtSchutzSchutzplätze
-platz
-
+Ersatzbeiträge
+gemäss
+nachfolgender
+Auflistung 7)
+sowie
+die
+aufgelaufenen Ersatzbeiträge der Gemeinden gemäss Art. 16 ZSG
+werden von der Dienststelle Zivilschutz eingezogen und verwaltet. *
+Anzahl PflichtSchutzplätze
 1
 2
 3
+7
+
+10
+
+Preis pro Schutzplatz
+
+Totalbetrag in Fr.
+
+800.–
+800.–
+800.–
+
+800.–
+1 600.–
+2 400.–
+
+Die ursprünglich in einem Anhang aufgelisteten Ersatzbeiträge werden aus
+technischen Gründen bei Art. 31 Abs. 1 aufgeführt; die Änderungshinweise zu Abs.
+1 beziehen sich auf die Liste der Ersatzbeiträge
+
+543.111
+
+Anzahl PflichtSchutzplätze
 4
 5
 6
@@ -596,72 +757,6 @@ platz
 23
 24
 25
-
-1
-
-2
-3
-
-910.–
-910.–
-910.–
-910.–
-910.–
-820.–
-820.–
-820.–
-750.–
-695.–
-640.–
-620.–
-600.–
-600.–
-610.–
-595.–
-580.–
-565.–
-555.–
-545.–
-530.–
-510.–
-495.–
-485.–
-480.–
-
-Totalbetrag
-in Fr.
-
-910.–
-1 820.–
-2 730.–
-3 640.–
-4 550.–
-4 920.–
-5 740.–
-6 560.–
-6 750.–
-6 950.–
-7 040.–
-7 440.–
-7 800.–
-8 400.–
-9 150.–
-9 520.–
-9 860.–
-10 170.–
-10 545.–
-10 900.–
-11 130.–
-11 220.–
-11 385.–
-11 640.–
-12 000.–
-
-Anzahl
-Preis pro
-PflichtSchutzSchutzplätze
-platz
-
 26
 27
 28
@@ -680,14 +775,33 @@ platz
 41
 42
 43
-44
-45
-46
-47
-48
-49
-ab 50
 
+Preis pro Schutzplatz
+
+Totalbetrag in Fr.
+
+800.–
+800.–
+800.–
+800.–
+800.–
+750.–
+695.–
+640.–
+620.–
+600.–
+600.–
+610.–
+595.–
+580.–
+565.–
+555.–
+545.–
+530.–
+510.–
+495.–
+485.–
+480.–
 475.–
 475.–
 470.–
@@ -706,17 +820,29 @@ ab 50
 415.–
 415.–
 405.–
-405.–
-395.–
-390.–
-380.–
-380.–
-370.–
-350.–
 
-Totalbetrag
-in Fr.
-
+3 200.–
+4 000.–
+4 800.–
+5 600.–
+6 400.–
+6 750.–
+6 950.–
+7 040.–
+7 440.–
+7 800.–
+8 400.–
+9 150.–
+9 520.–
+9 860.–
+10 170.–
+10 545.–
+10 900.–
+11 130.–
+11 220.–
+11 385.–
+11 640.–
+12 000.–
 12 350.–
 12 825.–
 13 160.–
@@ -735,38 +861,286 @@ in Fr.
 17 015.–
 17 430.–
 17 415.–
-17 820.–
-17 775.–
-17 940.–
-17 860.–
-18 240.–
-18 130.–
-
-ABl 2004, 1531; geändert durch Nachtrag vom 14. Oktober 2008, in Kraft seit
-1. November 2008 (ABl 2008, 1688), die Ausführungsbestimmungen über den
-Kulturgüterschutz vom 10. Mai 2010, in Kraft seit 1. Juni 2010 (ABl 2010, 979)
-GDB 543.1
-Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des
-Publikationsgesetzes (GDB 131.1) auf 1. Juli 2008 angepasst. Die Anpassung wurde
-im ganzen Erlass vorgenommen
-
-AB über den Zivilschutz
-
-4
-5
-6
-7
-8
-9
-10
+11
 
 543.111
 
-SR 520.1
-Eingefügt durch AB über den Kulturgüterschutz (Art. 14 Abs. 1), Absatzbezeichnungen
-Bst. g und h angepasst
-SR 520.112
-SR 520.14
-Aufgehoben durch AB über den Kulturgüterschutz (Art. 14 Abs. 1)
-ABl 2003, 1451
-Fassung gemäss Nachtrag vom 14. Oktober 2008
+Anzahl PflichtSchutzplätze
+44
+ab 45
+
+Preis pro Schutzplatz
+
+Totalbetrag in Fr.
+
+405.–
+400.–
+
+17 820.–
+
+2
+
+Der Kanton stellt die Finanzierung der öffentlichen Schutzräume
+langfristig über Ersatzbeiträge sicher. Dafür wird eine Rückstellung von
+mindestens Fr. 500 000.– gebildet, welche ohne Zustimmung des
+Regierungsrates nicht unterschritten werden darf.
+3
+
+Die
+Verwendung
+Zivilschutzmassnahmen
+festgelegt.
+Art. 32
+
+von
+Ersatzbeiträgen
+für
+weitere
+wird im Rahmen des Staatsvoranschlags
+
+Sicherheitsleistungen
+
+1
+
+Die von den Hauseigentümern und Hauseigentümerinnen erhobenen
+Sicherheitsleistungen werden von der Dienststelle Zivilschutz eingezogen,
+verwaltet und zur Verwendung freigegeben.
+4. Schlussbestimmungen
+Art. 33
+
+Aufhebung bisherigen Rechts
+
+1
+
+Die Ausführungsbestimmungen zum Bundesgesetz über den
+Bevölkerungsschutz
+und
+den
+Zivilschutz
+(übergangsrechtliche
+Sofortmassnahmen) vom 2. Dezember 20038) werden aufgehoben.
+Art. 34
+1
+
+Inkrafttreten
+
+Diese Ausführungsbestimmungen treten am 1. Januar 2005 in Kraft.
+
+8
+
+12
+
+OGS 2003, 53
+
+543.111
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 2004, 85
+geändert durch
+- Nachtrag vom 14. Oktober 2008, in Kraft seit 1. November 2008 (OGS
+2008, 77),
+- die Ausführungsbestimmungen über den Kulturgüterschutz vom 10. Mai
+2010, in Kraft seit 1. Juni 2010 (OGS 2010, 28),
+- Nachtrag vom 13. Dezember 2011, in Kraft seit 1. Januar 2012 (OGS
+2011, 81)
+
+13
+
+543.111
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+07.12.2004
+14.10.2008
+10.05.2010
+10.05.2010
+10.05.2010
+10.05.2010
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+
+01.01.2005
+01.11.2008
+01.06.2010
+01.06.2010
+01.06.2010
+01.06.2010
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+
+Erlass
+Art. 31 Abs. 1
+Art. 4 Abs. 1, f.
+Art. 4 Abs. 1, g.
+Art. 4 Abs. 1, h.
+Art. 18
+Art. 2 Abs. 1, f.
+Art. 2 Abs. 1, g.
+Art. 2 Abs. 1, h.
+Art. 2 Abs. 1, i.
+Art. 3 Abs. 2, c.
+Art. 6 Abs. 1
+Art. 8
+Art. 14 Abs. 1
+Art. 30
+Art. 31 Abs. 1
+
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+
+OGS 2004, 85
+OGS 2008, 77
+OGS 2010, 28
+OGS 2010, 28
+OGS 2010, 28
+OGS 2010, 28
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+
+14
+
+543.111
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+Art. 2 Abs. 1, f.
+Art. 2 Abs. 1, g.
+Art. 2 Abs. 1, h.
+Art. 2 Abs. 1, i.
+Art. 3 Abs. 2, c.
+Art. 4 Abs. 1, f.
+Art. 4 Abs. 1, g.
+Art. 4 Abs. 1, h.
+Art. 6 Abs. 1
+Art. 8
+Art. 14 Abs. 1
+Art. 18
+Art. 30
+Art. 31 Abs. 1
+Art. 31 Abs. 1
+
+07.12.2004
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+10.05.2010
+10.05.2010
+10.05.2010
+13.12.2011
+13.12.2011
+13.12.2011
+10.05.2010
+13.12.2011
+14.10.2008
+13.12.2011
+
+01.01.2005
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.06.2010
+01.06.2010
+01.06.2010
+01.01.2012
+01.01.2012
+01.01.2012
+01.06.2010
+01.01.2012
+01.11.2008
+01.01.2012
+
+Erstfassung
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+
+OGS 2004, 85
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+OGS 2010, 28
+OGS 2010, 28
+OGS 2010, 28
+OGS 2011, 81
+OGS 2011, 81
+OGS 2011, 81
+OGS 2010, 28
+OGS 2011, 81
+OGS 2008, 77
+OGS 2011, 81
+
+15
