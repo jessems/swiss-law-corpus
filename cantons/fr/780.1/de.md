@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "780.1"
 title: "Verkehrsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28019/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/28022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5988"
 format: "pdf"
 ---
@@ -21,22 +21,26 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
+
 Geltungsbereich
-1 Dieses Gesetz regelt die Planung, den Bau und den Betrieb aller
+
+Dieses Gesetz regelt die Planung, den Bau und den Betrieb aller
 Verkehrsträger im Kanton.
+
+1
+
 2 Es gilt für den privaten und öffentlichen Personenverkehr.
+
 Art. 2
-
 Ziele
-
 1 Ziel dieses Gesetzes ist die Organisation eines Gesamtverkehrssystems
-
 zur Sicherstellung der Mobilität von Personen und Waren; dabei soll
 insbesondere den Bedürfnissen der Wirtschaft, den finanziellen
 Möglichkeiten der Gemeinwesen, den Anforderungen an den
 Umweltschutz, der wirtschaftlichen Nutzung von Boden und Energie sowie
 der Sicherheit der Verkehrsteilnehmer Rechnung getragen werden.
 2 Das Gesetz soll insbesondere:
+
 a) durch die Bereitstellung eines entsprechenden Leistungsangebots, im
 Rahmen der finanziellen Möglichkeiten der Gemeinwesen, die
 Benutzung der öffentlichen Verkehrsmittel fördern;
@@ -59,6 +63,7 @@ Art. 3
 
 Zuständigkeit
 a) des Grossen Rats
+
 Der Grosse Rat:
 a) verabschiedet die Ziele der kantonalen Verkehrspolitik;
 b) gewährt die für Anwendung dieses Gesetzes notwendigen Kredite.
@@ -86,8 +91,10 @@ Koordinationsgruppe für Verkehr;
 i) wählt die Vertreter des Kantons in den Organen der
 Transportunternehmen.
 Art. 5
-c) des Amtes für Verkehr und Energie
-Das Amt für Verkehr und Energie (das Amt) hat folgende Befugnisse:
+
+c) des Amtes für Mobilität
+
+Das Amt für Mobilität (das Amt) hat folgende Befugnisse:
 a) Es erstellt den kantonalen Verkehrsplan.
 b) Es gibt nach Anhören der betroffenen kantonalen Organe die
 Stellungnahme des Kantons zuhanden der Bundesbehörden ab zu:
@@ -107,12 +114,13 @@ Schifffahrtslinien sowie für Seilbahnen;
 
 Verkehrsgesetz
 
-780.1
-
 –
+
+780.1
 
 den Bauvorhaben der Transportunternehmen, die vom Bund
 genehmigt werden müssen;
+
 – der Erstellung der Fahrpläne.
 c) Es erteilt die technische Bau- und Betriebsbewilligung von Seilbahnund Skiliftanlagen, die der Zuständigkeit des Kantons unterstehen.
 d) Es nimmt im Rahmen der im Raumplanungs- und Baugesetz
@@ -123,14 +131,10 @@ Personen- und Warenverkehr haben können.
 e) Es übernimmt im Verkehrsbereich alle Aufgaben, die nicht von
 Gesetzes wegen einer anderen Behörde übertragen werden.
 Art. 6
-
 d) der beratenden Verkehrskommission
-
 1 Es wird eine beratende Verkehrskommission eingesetzt; diese prüft die
-
 allgemeinen Probleme im Zusammenhang mit dem Verkehr.
 2 Sie setzt sich aus höchstens 17 Mitgliedern zusammen, die die Regionen,
-
 die Verkehrsträger und die von den Verkehrsfragen betroffenen Kreise
 vertreten; sechs Mitglieder ernennt der Grosse Rat aus den eigenen Reihen.
 3 Sie ernennt aus ihren Reihen höchstens sieben Mitglieder, die als
@@ -140,12 +144,12 @@ Art. 7
 
 e) der Koordinationsgruppe für Verkehr
 
-1
-
 Eine Koordinationsgruppe für Verkehr (Koordinationsgruppe) wird
 eingesetzt, um Vorschläge für die Verkehrspolitik auszuarbeiten.
 2 Sie setzt sich aus Vertretern der direkt von Verkehrsfragen betroffenen
 Dienststellen des Staates zusammen.
+1
+
 Art. 8
 f) der anderen Behörden
 Die Oberamtmänner, die Gemeinden und die anderen von Verkehrsfragen
@@ -170,18 +174,15 @@ kantonaler Verkehrsplan (Verkehrsplan) ausgearbeitet. Mit der
 Genehmigung durch den Staatsrat wird er für Kantons- und
 Gemeindebehörden verbindlich.
 2 Er bezweckt:
+
 a) die Ziele der kantonalen Verkehrspolitik umzusetzen;
 b) die Kriterien zu bestimmen, die als Entscheidungsgrundlage für
 Verkehrsfragen dienen;
 c) sämtliche allgemeinen Massnahmen aufzuzeigen, die zu treffen sind,
 damit die Ziele nach Artikel 2 erreicht werden.
 Art. 10
-
 b) Erarbeitung
-
-1
-
-Der Verkehrsplan wird mit Unterstützung der Koordinationsgruppe
+1 Der Verkehrsplan wird mit Unterstützung der Koordinationsgruppe
 erarbeitet; die Gemeinden und die betroffenen Kreise werden angehört.
 2 Das Amt sorgt für die Koordination des Verkehrsplans mit den Plänen der
 benachbarten Kantone.
@@ -227,11 +228,8 @@ Transportunternehmen werden in die Arbeiten einbezogen.
 1
 
 Art. 14
-
 Untersuchungen
-
 1 Zur Lösung besonderer Probleme auf regionaler Ebene kann das Amt
-
 geeignete Untersuchungen veranlassen.
 2 Der Artikel 13 Abs. 2 ist anwendbar.
 
@@ -243,9 +241,7 @@ a) Koordination
 Die Gemeinderichtpläne müssen auf den Verkehrsplan und, sofern
 vorhanden, auf die Regionalpläne abgestimmt werden.
 Art. 16
-
 b) Anpassung
-
 Wenn ein bedeutendes regionales Interesse es erfordert, kann der Staatsrat
 eine Gemeinde dazu verpflichten, ihren Gemeinderichtplan den
 Erfordernissen des Verkehrsplans und der Regionalpläne anzupassen.
@@ -253,7 +249,9 @@ Erfordernissen des Verkehrsplans und der Regionalpläne anzupassen.
 Regionale Verkehrsverbunde
 1. Grundsatz und Form
 Art. 17
+
 Grundsatz
+
 Zur Lösung besonderer Verkehrsprobleme innerhalb eines bestimmten
 Perimeters können regionale Verkehrsverbunde (Regionalverbunde)
 gebildet werden.
@@ -269,10 +267,11 @@ Verkehrsgesetz
 
 780.1
 
-2
-
 Die Bestimmungen über Gemeindeverbände des Gesetzes über die
 Gemeinden sind unter Vorbehalt der nachstehenden Artikel anwendbar.
+
+2
+
 2. Gründung
 Art. 19
 
@@ -322,15 +321,11 @@ Staatsrat angefochten werden; die Frist läuft ab dem Versammlungstag.
 
 Verkehrsgesetz
 
-Art. 23
-
 780.1
 
+Art. 23
 Statuten
-
-1
-
-Der Statutenentwurf des Regionalverbunds wird dem Amt sowie dem
+1 Der Statutenentwurf des Regionalverbunds wird dem Amt sowie dem
 Amt für Gemeinden zur Stellungnahme vorgelegt.
 2 Anschliessend wird er der Gemeindeversammlung oder dem Generalrat
 der innerhalb des Perimeters liegenden Gemeinden zur Annahme vorgelegt.
@@ -339,9 +334,7 @@ unterbreitet.
 4 Dasselbe Verfahren wird im Falle wichtiger Änderungen der Statuten
 angewandt.
 Art. 24
-
 Beitrittspflicht
-
 Der Staatsrat kann, sofern ein bedeutendes regionales Interesse es erfordert,
 das Gebiet einer Gemeinde, die sich weigert, einem Regionalverbund
 beizutreten, ganz oder teilweise in den von der konstituierenden
@@ -358,7 +351,9 @@ der betroffenen Gemeinden vorgelegt werden.
 eine Änderung des Perimeters verfügen.
 3. Pflichten
 Art. 26
+
 Verteilerschlüssel der Ausgaben
+
 Die Statuten eines Regionalverbundes legen den Verteilerschlüssel der
 Ausgaben, die zu Lasten der beteiligten Gemeinden gehen, fest.
 Art. 27
@@ -391,9 +386,7 @@ Verkehrsgesetz
 verschiedenen Realisierungsetappen und der entsprechende Kostenaufwand
 hervorgehen.
 Art. 29
-
 b) Genehmigung
-
 Jede Realisierungsetappe ist von der Delegiertenversammlung des
 Regionalverbunds zu genehmigen. Die Genehmigung gilt als Bewilligung
 des Verpflichtungskredits für die Finanzierung der betreffenden Etappe.
@@ -401,8 +394,11 @@ des Verpflichtungskredits für die Finanzierung der betreffenden Etappe.
 Finanzierung und Beiträge
 1. Allgemeines
 Art. 30
+
 Grundsätze
+
 1 Die Kosten der Investitionen und des Transportbetriebs werden von den
+
 Verkehrsbetrieben
 des
 Bundes
@@ -419,7 +415,9 @@ Dienstleistungen im Sinne dieses Gesetzes sicherzustellen und namentlich
 ein Leistungsangebot der öffentlichen Verkehrsmittel, das den
 wirtschaftlichen und sozialpolitischen Belangen genügt, bereitzustellen.
 Art. 31
+
 Gegenstand
+
 Der Beitrag kann gewährt werden:
 a) für Investitionen;
 b) für den Betrieb.
@@ -437,15 +435,11 @@ e) Beiträge à fonds perdu.
 
 Verkehrsgesetz
 
-Art. 33
-
 780.1
 
+Art. 33
 Voraussetzungen für Beiträge an die Transportunternehmen
-
-1
-
-Der Staat gewährt Beiträge an Transportunternehmen nur dann, wenn
+1 Der Staat gewährt Beiträge an Transportunternehmen nur dann, wenn
 diese effizient geführt werden und über ein den Zielen der Verkehrspolitik
 angepasstes Tarifsystem verfügen.
 2
@@ -465,7 +459,9 @@ Das Ausführungsreglement legt die Voraussetzungen und das Verfahren für
 die Gewährung des Beitrags fest.
 2. Investitionshilfe
 Art. 35
+
 Investitionen
+
 Als Investitionen (Neu- und Ersatzinvestitionen) gelten vor allem:
 a) die Untersuchungen, die für die Erstellung des Rahmenentwurfs gemäss
 Artikel 28 und die Verwirklichung der nachstehend unter c, f und g
@@ -500,19 +496,19 @@ Eisenbahnen gewährt.
 
 Verkehrsgesetz
 
-Art. 37
-
 780.1
 
+Art. 37
 Regionalverbunde
-
 Der Beitrag für Investitionen, die ein Regionalverbund, ausgehend von
 einem Rahmenentwurf gemäss Artikel 28, vorsieht, beträgt höchstens 50 %
 des Saldos der Gesamtausgaben nach Abzug der Bundesbeiträge und
 gegebenenfalls der kantonalen Beiträge aufgrund von anderen Gesetzen.
 3. Unterstützung des Betriebs
 Art. 38
+
 Betrieb
+
 Beiträge können in den folgenden Fällen gewährt werden:
 a) Betriebsdefizite;
 b) vom Staat verlangte Leistungen;
@@ -550,7 +546,6 @@ Der Staat kann für den Betrieb einer Linie durch ein
 Transportunternehmen mit einem Leistungsauftrag eines Regionalverbunds
 einen Beitrag gewähren, sofern der Auftrag es erlaubt, die Ziele des
 Regionalplans zu verwirklichen.
-
 1
 
 10
@@ -561,6 +556,7 @@ Verkehrsgesetz
 
 2 Die Höhe des Beitrags kann die gesamten ungedeckten Kosten umfassen.
 3 Der Staat kann verlangen, dass die subventionierten Transportleistungen
+
 ausgeschrieben werden.
 
 Art. 41a
@@ -591,11 +587,8 @@ Interkantonale Tarifverbunde
 1 Der Staat kann an interkantonale Tarifverbunde einen finanziellen Beitrag
 
 gewähren.
-Dieser Betrag darf 30 % der Kosten zu Lasten der im Verbund
+2 Dieser Betrag darf 30 % der Kosten zu Lasten der im Verbund
 eingeschlossenen freiburgischen Gemeinden nicht übersteigen.
-
-2
-
 Art. 43
 
 Behindertentransport
@@ -604,7 +597,6 @@ Behindertentransport
 
 stehen, einen Beitrag zur Anschaffung von Spezialfahrzeugen gewähren.
 2 Das Ausführungsreglement regelt die Voraussetzungen für die Hilfe und
-
 deren Höhe.
 5. KAPITEL
 Rechtsmittel
@@ -612,11 +604,11 @@ Art. 44
 
 Beschwerde gegen Entscheide
 
-1
-
 Die in Anwendung dieses Gesetzes getroffenen Entscheide sind mit
 Beschwerde gemäss dem Gesetz über die Verwaltungsrechtspflege
 anfechtbar.
+1
+
 11
 
 Verkehrsgesetz
@@ -637,9 +629,7 @@ Sofern die Bundesgesetzgebung nichts anderes vorschreibt, werden die
 notwendigen Grundstücke und Rechte aufgrund des kantonalen Gesetzes
 über die Enteignung erworben.
 Art. 47
-
 Öffentlicher Nutzen
-
 Als Fälle öffentlichen Nutzens gelten Bauten und Anlagen im
 Zusammenhang mit dem Bau und dem Betrieb der Verkehrsträger im
 Kanton,
@@ -659,7 +649,9 @@ Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird wie
 folgt geändert:
 ...
 Art. 49
+
 Aufhebung
+
 Es werden aufgehoben:
 a) das Gesetz vom 11. Mai 1904 über die Beteiligung des Staates und der
 Gemeinden am Bau von Eisenbahnen (SGF 782.1);
@@ -674,12 +666,10 @@ Automobil (SGF 783.1).
 
 Verkehrsgesetz
 
-Art. 50
-
 780.1
 
+Art. 50
 Vollzug und Inkrafttreten
-
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt das Datum des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 1995 (StRB 24.1.1995).
