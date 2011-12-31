@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/78000/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/78001/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15661"
 format: "pdf"
 ---
@@ -186,15 +186,17 @@ Die Träger wählen die Berufsfachschulkommissionen von
 Berufsfachschulen nach Art. 9 Abs. 3 dieses Erlasses.
 3 Die Organisationen der Arbeitswelt sind angemessen vertreten.
 b) Aufgaben
-Art. 18.
-1 Die Berufsfachschulkommission übt die unmittelbare Aufsicht über die
+Art. 18.12
+1
+Die Berufsfachschulkommission übt die unmittelbare Aufsicht über die
 Berufsfachschule aus.
 2
 Sie erlässt ein Schulreglement sowie ein Benützungsreglement, legt die
 Schulorganisation fest und stellt die Qualitätsentwicklung sicher.
-3
-Sie wählt die Rektorin oder den Rektor und die Lehrpersonen. Die Wahl der
-Lehrpersonen kann im Schulreglement an untere Organe delegiert werden.
+3 Sie wählt die Rektorin oder den Rektor und ist für die Begründung des
+Arbeitsverhältnisses der Lehrpersonen zuständig. Die Zuständigkeit für die
+Begründung des Arbeitsverhältnisses der Lehrpersonen kann im
+Schulreglement an untere Organe delegiert werden.
 4
 Schulreglement, Benützungsreglement und Wahl der Rektorin oder des
 Rektors bedürfen der Genehmigung durch das zuständige Departement.
@@ -216,21 +218,20 @@ Art. 20.
 Private Anbieterinnen und Anbieter der schulisch organisierten
 Grundbildung, die Lernende auf das Qualifikationsverfahren zum
 eidgenössischen Fähigkeitszeugnis oder Berufsattest vorbereiten, bedürfen
-einer Anerkennung12 der zuständigen Stelle des Kantons.
-2 Die Anerkennung setzt voraus, dass bundesrechtliche Vorgaben,
+einer Anerkennung13 der zuständigen Stelle des Kantons.
+2
+Die Anerkennung setzt voraus, dass bundesrechtliche Vorgaben,
 insbesondere die Anforderungen an die Berufsbildungsverantwortlichen und
 an das Bildungsangebot, eingehalten werden und die Mitwirkung im
 Qualifikationsverfahren sichergestellt ist.
 
-5. Abschlussprüfung13
+5. Abschlussprüfung14
 Übertragung
-
 Art. 21.
 1
-Die Regierung kann die Durchführung von Abschlussprüfungen 14 Dritten
+Die Regierung kann die Durchführung von Abschlussprüfungen 15 Dritten
 übertragen.
-2
-Diese erlassen ein Reglement über die Organisation der Prüfungen. Das
+2 Diese erlassen ein Reglement über die Organisation der Prüfungen. Das
 Reglement bedarf der Genehmigung durch das zuständige Departement.
 3
 Der Kanton trägt die Kosten für Organisation und Durchführung von
@@ -243,15 +244,15 @@ Art. 22.
 1
 Eine nicht bestandene Abschlussprüfung kann:
 a) frühestens nach einem halben Jahr wiederholt werden;
-b) frühestens nach einem weiteren Jahr 15 ein zweites Mal wiederholt werden.
+b) frühestens nach einem weiteren Jahr 16 ein zweites Mal wiederholt werden.
 2
-Vorbehalten bleibt die eidgenössische Berufsmaturitätsverordnung 16.
+Vorbehalten bleibt die eidgenössische Berufsmaturitätsverordnung 17.
 
 III. Höhere Berufsbildung und Weiterbildung
 Höhere Berufsbildung
 Art. 23.
 1
-Der Kanton kann Institutionen führen, die höhere Berufsbildung 17 anbieten.
+Der Kanton kann Institutionen führen, die höhere Berufsbildung 18 anbieten.
 2
 Die Regierung legt das Angebot fest.
 Weiterbildung
@@ -272,8 +273,7 @@ Das zuständige Departement kann für jeden Beratungskreis einen Beirat
 wählen, wenn die regionale Vernetzung nicht anderweitig sichergestellt ist.
 Unentgeltlichkeit und Gebühren
 Art. 27.
-1
-Berufsinformation, Beratung von Personen bis zum 25. Altersjahr und
+1 Berufsinformation, Beratung von Personen bis zum 25. Altersjahr und
 Beratung von Personen ohne anerkannten Abschluss auf der Sekundarstufe II
 sind unentgeltlich.
 2
@@ -284,10 +284,9 @@ V. Finanzierung
 Kostentragung
 a) private Berufsfachschulen
 Art. 28.
-1
-Der Kanton trägt nach Abzug der Einnahmen und eines angemessenen
+1 Der Kanton trägt nach Abzug der Einnahmen und eines angemessenen
 Trägerbeitrags die Kosten für den Pflichtunterricht sowie die Stütz- und
-Freikurse an privaten Berufsfachschulen18.
+Freikurse an privaten Berufsfachschulen19.
 b) ausserkantonale Angebote
 Art. 29.
 1
@@ -297,10 +296,10 @@ Fachkursen.
 Beiträge
 a) Grundbildung
 Art. 30.
-1
-Der Kanton leistet nach Massgabe der vom Kantonsrat bewilligten Kredite
-Beiträge an:
 
+1 Der Kanton leistet nach Massgabe der vom Kantonsrat bewilligten Kredite
+
+Beiträge an:
 a) ausserkantonale Lehrwerkstätten, wenn im Kanton kein gleichwertiges
 Angebot besteht und der Beruf nicht in einer Betriebslehre erlernt werden
 kann. Die zuständige Stelle des Kantons bezeichnet die
@@ -321,12 +320,12 @@ eidgenössische höhere Fachprüfungen. Ein Beitrag beträgt höchstens 50
 Prozent der Kosten;
 b) Bildungsgänge an Höheren Fachschulen. Ein Beitrag beträgt höchstens 90
 Prozent der Kosten.
-2 Beiträge an ausserkantonale Angebote werden geleistet, wenn im Kanton
+2
+Beiträge an ausserkantonale Angebote werden geleistet, wenn im Kanton
 kein gleichwertiges Angebot besteht. Massgebend ist der stipendienrechtliche
-Wohnsitz19 der Lernenden. Die zuständige Stelle des Kantons bezeichnet die
+Wohnsitz20 der Lernenden. Die zuständige Stelle des Kantons bezeichnet die
 beitragsberechtigten Angebote.
-3
-Vorbehalten bleiben interkantonale Vereinbarungen.
+3 Vorbehalten bleiben interkantonale Vereinbarungen.
 c) Weiterbildung
 Art. 32.
 1
@@ -340,8 +339,7 @@ b) zum Ausgleich regionaler Unterschiede beim Weiterbildungsangebot.
 Ein Beitrag beträgt höchstens 90 Prozent der Kosten.
 d) Ausbildung von Lehrpersonen
 Art. 33.
-1
-Der Kanton kann Beiträge an die Ausbildung einer Lehrperson einer
+1 Der Kanton kann Beiträge an die Ausbildung einer Lehrperson einer
 Berufsfachschule im Kanton leisten, wenn ein Mangel an Lehrpersonen es
 erfordert und der Lehrperson durch die Anstellung an einer kantonalen
 Berufsfachschule kein finanzieller Vorteil im Vergleich zur bisherigen
@@ -357,18 +355,18 @@ zweckgemäss verwendet.
 Ein Beitrag beträgt höchstens 60 Prozent der Kosten.
 Verweigerung, Kürzung, Rückforderung
 Art. 35.
-1
-Die Kostenbeteiligung kann verweigert oder gekürzt werden, wenn
+1 Die Kostenbeteiligung kann verweigert oder gekürzt werden, wenn
 Auflagen nicht erfüllt werden.
-2 Zu Unrecht ausgerichtete oder zweckentfremdete Kostenbeteiligung wird
+2
+Zu Unrecht ausgerichtete oder zweckentfremdete Kostenbeteiligung wird
 zurückgefordert.
 
 2. Gebühren
 Gebühren zwischen 10 und 20 Prozent der Kosten
-Art. 36.
+Art. 36.21
 1
 Der Kanton erhebt Gebühren zwischen 10 und 20 Prozent der Kosten für:
-a) kantonale Brückenangebote;
+a) ...;
 b) kantonale Lehrwerkstätten;
 c) Aufnahmeverfahren für den Berufsmaturitätsunterricht;
 d) Angebote an kantonalen Höheren Fachschulen. In begründeten Fällen
@@ -376,16 +374,19 @@ kann auf die Erhebung einer Gebühr verzichtet werden.
 2
 Für Frei- und Stützkurse kann er im Ausnahmefall Gebühren zwischen 10
 und 20 Prozent der Kosten erheben.
+
+Gebühren zwischen 15 und 30 Prozent der Kosten
+Art. 36a.22
+1
+Der Kanton erhebt Gebühren zwischen 15 und 30 Prozent der Kosten für
+kantonale Brückenangebote.
 Gebühren von höchstens 50 Prozent der Kosten
 Art. 37.
-
 1
-
 Der Kanton erhebt Gebühren von höchstens 50 Prozent der Kosten für:
 a) die Wiederholung der Abschlussprüfung;
 b) andere Qualifikationsverfahren;
 c) weitere Angebote der Berufs-, Studien- und Laufbahnberatung.
-
 Kostendeckende Gebühren
 Art. 38.
 1
@@ -401,33 +402,35 @@ Art. 39.
 1 Der Kanton erhebt vom Wohnortskanton oder von den Lernenden ein
 kostendeckendes Schulgeld für Lernende an kantonalen Lehrwerkstätten mit
 ausserkantonalem Wohnsitz.
-2
-Vorbehalten bleiben interkantonale Vereinbarungen.
+2 Vorbehalten bleiben interkantonale Vereinbarungen.
 
 VI. Rechtspflege
 Grundsatz
 Art. 40.
-1 Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über
-die Verwaltungsrechtspflege vom 16. Mai 196520, soweit dieser Erlass nichts
+1
+Verwaltungsverfahren und Rechtsschutz richten sich nach dem Gesetz über
+die Verwaltungsrechtspflege vom 16. Mai 196523, soweit dieser Erlass nichts
 anderes bestimmt.
 Rekurs
 a) Rektorin oder Rektor
 Art. 41.
-1
-Verfügungen unterer Organe der Berufsfachschule können mit Rekurs bei
+1 Verfügungen unterer Organe der Berufsfachschule können mit Rekurs bei
 der Rektorin oder beim Rektor angefochten werden.
 b) Berufsfachschulkommission
 Art. 42.
-1 Verfügungen und Entscheide der Rektorin oder des Rektors können mit
+1
+Verfügungen und Entscheide der Rektorin oder des Rektors können mit
 Rekurs bei der Berufsfachschulkommission angefochten werden, soweit
 dieser Erlass nicht die Anfechtung beim zuständigen Departement vorsieht.
-2 Die Berufsfachschulkommission entscheidet endgültig über:
+2
+Die Berufsfachschulkommission entscheidet endgültig über:
 a) Zeugnisnoten;
 b) Disziplinarmassnahmen der Lehrpersonen gegen Lernende;
 c) Urlaub von Lernenden.
 c) Departement
 Art. 43.
-1 Mit Rekurs beim zuständigen Departement können angefochten werden:
+1
+Mit Rekurs beim zuständigen Departement können angefochten werden:
 a) Verfügungen und Entscheide der Berufsfachschulkommission;
 b) Verfügungen über die Aufnahme in die Berufsmittelschule und den
 Ausschluss davon;
@@ -442,41 +445,41 @@ Akteneinsicht im Strafverfahren
 Art. 45.
 1 Die Strafbehörden gewähren der zuständigen Stelle des Kantons
 Akteneinsicht in Strafverfahren nach Art. 62 oder 63 des eidgenössischen
-Berufsbildungsgesetzes 21.
+
+Berufsbildungsgesetzes 24.
 
 VII. Schlussbestimmungen
 Änderung bisherigen Rechts
 a) Volksschulgesetz
 Art. 46.
-
-Das Volksschulgesetz vom 13. Januar 1983 22 wird wie folgt geändert:
+Das Volksschulgesetz vom 13. Januar 1983 25 wird wie folgt geändert:
 
 Art. 42 wird aufgehoben.
 b) Mittelschulgesetz
 Art. 47.
-Das Mittelschulgesetz vom 12. Juni 1980 23 wird wie folgt geändert:
+Das Mittelschulgesetz vom 12. Juni 1980 26 wird wie folgt geändert:
 
 Art. 38 wird aufgehoben.
 Aufhebung bisherigen Rechts
 Art. 48.
 1 Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung
-vom 19. Juni 198324 wird aufgehoben.
+vom 19. Juni 198327 wird aufgehoben.
 Vollzugsbeginn
 Art. 49.
 1 Die Regierung bestimmt den Vollzugsbeginn dieses Erlasses.
 Referendum
 Art. 50.
 1
-Dieser Beschluss untersteht dem obligatorischen Finanzreferendum. 25
+Dieser Beschluss untersteht dem obligatorischen Finanzreferendum. 28
 Der Präsident des Kantonsrates:
 Paul Meier
 Der Staatssekretär:
 lic. iur. Martin Gehrer
 Die Regierung des Kantons St.Gallen
-erklärt:26
-Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung 27 ist
+erklärt:29
+Das Einführungsgesetz zur Bundesgesetzgebung über die Berufsbildung 30 ist
 in der Volksabstimmung vom 23. September 2007 mit 54 845 Ja- gegen 8714
-Nein-Stimmen angenommen worden28 und demnach am 23. September 2007
+Nein-Stimmen angenommen worden31 und demnach am 23. September 2007
 rechtsgültig geworden.
 Der Erlass wird ab 1. Januar 2008 angewendet.
 St.Gallen, 23. Oktober 2007
@@ -487,46 +490,40 @@ lic. iur. Martin Gehrer
 
 1 Vom Kantonsrat erlassen am 24. April 2007, in der Volksabstimmung
 angenommen und rechtsgültig geworden am 23. September 2007; in Vollzug
-ab 1. Januar 2008.
+ab 1. Januar 2008. Geändert durch Art. 99 des Personalgesetzes vom
+25. Januar 2011, nGS 47-31 (sGS 143.1); Nachtrag vom 31. Januar 2012,
+nGS 47-43.
 2 ABl 2006, 2733 ff.
-3 Bundesgesetz über die Berufsbildung vom 13. Dezember 2002, SR 412.10
-(BBG); eidgenössische Verordnung über die Berufsbildung vom
-19. November 2003, SR 412.101 (BBV).
+3 Bundesgesetz über die Berufsbildung vom 13. Dezember 2002 (SR
+412.10; abgekürzt BBG); eidgenössische Verordnung über die Berufsbildung
+vom 19. November 2003 (SR 412.101; abgekürzt BBV).
 4 Vgl. Art. 17 Abs. 2 BBG.
 5 Vgl. Art. 12 BBG.
 6 sGS 213.1.
 7 Vgl. Art. 16 Abs. Bst. a und Art. 20 BBG.
 8 Vgl. Art. 20 Abs. 2 BBG.
 9 Vgl. Art. 32 BBV.
+
 10 Vgl. Art. 22 Abs. 3 und 4 BBG.
 11 Vgl. Art. 24 Abs. 5 Bst. b BBG.
-12 Vgl. Art. 16 Abs. 2 Bst. a BBG.
-13 Vgl. Art. 33 ff. BBG.
-14 Vgl. Art. 37 ff. BBG.
-15 Vgl. Art. 33 BBV.
-16 Vgl. Art. 29 Abs. 1 der eidgenössischen Berufsmaturitätsverordnung
+12 Geändert durch Personalgesetz.
+13 Vgl. Art. 16 Abs. 2 Bst. a BBG.
+14 Vgl. Art. 33 ff. BBG.
+15 Vgl. Art. 37 ff. BBG.
+16 Vgl. Art. 33 BBV.
+17 Vgl. Art. 29 Abs. 1 der eidgenössischen Berufsmaturitätsverordnung
 vom 30. November 1998 (SR 412.103.1).
-17 Vgl. Art. 42 ff. BBG, Art. 23 ff. BBV.
-18 Art. 9 Abs. 3 dieses Erlasses.
-
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-
-Vgl. Art. 6 ff. StipG, sGS 211.5.
-sGS 951.1.
-SR 412.10.
-sGS 213.1.
-sGS 215.1.
-nGS 36-76 (sGS 231.1)
-Art. 6 RIG, sGS 125.1.
-Siehe ABl 2007, 3052.
-Abstimmungsvorlage siehe ABl 2007, 2454 ff.
-Abstimmungsergebnis siehe ABl 2007, 2796 ff.
+18 Vgl. Art. 42 ff. BBG, Art. 23 ff. BBV.
+19 Art. 9 Abs. 3 dieses Erlasses.
+20 Vgl. Art. 6 ff. StipG, sGS 211.5.
+21 Fassung gemäss Nachtrag.
+22 Eingefügt durch Nachtrag.
+23 sGS 951.1.
+24 SR 412.10.
+25 sGS 213.1.
+26 sGS 215.1.
+27 nGS 36-76 (sGS 231.1)
+28 Art. 6 RIG, sGS 125.1.
+29 Siehe ABl 2007, 3052.
+30 Abstimmungsvorlage siehe ABl 2007, 2454 ff.
+31 Abstimmungsergebnis siehe ABl 2007, 2796 ff.
