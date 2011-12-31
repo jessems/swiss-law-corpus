@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.30"
 title: "Loi cantonale sur la protection de la personnalité"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/55765/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/55768/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10504"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur la protection des données (LCPD)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2012
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 11 de la Constitution de la République et Canton de Neuchâtel (Cst.
@@ -446,7 +446,7 @@ CHAPITRE 4
 Archivage et destruction
 Principe
 
-Art. 24 1Conformément à la loi sur les archives de l'Etat, du 9 octobre 19893),
+Art. 243) 1Conformément à la loi sur l’archivage (LArch), du 22 février 20114),
 les autorités proposent à l’office des archives de l'Etat de reprendre toutes les
 données dont elles n'ont plus besoin.
 2
@@ -458,9 +458,17 @@ b) ne doivent être conservées à titre de preuve ou par mesure de sûreté.
 
 3)
 
+4)
+
 6
 
+Teneur selon L du 22 février 2011 (RSN 442.20; FO 2011 N° 10) avec effet au 1
+2012
 RSN 442.20
+
+er
+
+janvier
 
 150.30
 CHAPITRE 5
@@ -645,7 +653,7 @@ données.
 Il assigne les parties à une audience de conciliation et les invite à produire
 toutes les pièces dont elles entendent faire état; il peut prendre les mesures
 provisionnelles prévues par la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19794).
+administratives (LPJA), du 27 juin 19795).
 3
 
 Si elles l'estiment nécessaire, les parties requises peuvent produire, au plus
@@ -690,7 +698,7 @@ Le Conseil d'Etat fixe le tarif des émoluments.
 
 Recours
 
-Art. 415) 1La décision du préposé est sujette à recours auprès du Tribunal
+Art. 416) 1La décision du préposé est sujette à recours auprès du Tribunal
 cantonal.
 2
 
@@ -705,8 +713,8 @@ La procédure de recours est régie par la LPJA.
 
 L'autorité dont la décision a été rejetée par le préposé peut recourir au
 Tribunal cantonal, puis au Tribunal fédéral dans les limites du droit fédéral.
-4)
 5)
+6)
 
 RSN 152.130
 er
@@ -734,7 +742,7 @@ administrativement à la chancellerie d’Etat.
 3
 
 Pour le surplus, le statut du préposé est régi par la loi sur le statut de la
-fonction publique, du 28 juin 19956).
+fonction publique, du 28 juin 19957).
 2. Ressources
 humaines
 
@@ -767,7 +775,7 @@ Il présente au Conseil d’Etat son budget et ses comptes.
 2
 
 Il assume les tâches qui lui sont conférées par la loi sur la transparence des
-activités étatiques (LTAE), du 28 juin 20067).
+activités étatiques (LTAE), du 28 juin 20068).
 3
 
 Chaque année, le préposé adresse au Grand Conseil, par le biais de la
@@ -799,8 +807,8 @@ protection des données, en particulier ceux prévoyant l’installation de
 systèmes de vidéosurveillance;
 d) assiste et conseille les particuliers et les autorités en matière de protection
 des données.
-6)
 7)
+8)
 
 10
 
@@ -916,7 +924,7 @@ Art. 57 La modification du droit en vigueur est réglée en annexe.
 Abrogation
 
 Art. 58 La loi cantonale sur la protection de la personnalité (LCPP), du
-14 décembre 19828), est abrogée.
+14 décembre 19829), est abrogée.
 
 Publication et
 entrée en vigueur
@@ -937,7 +945,7 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par le Conseil d'Etat le 12 novembre 2008.
 
-8)
+9)
 
 12
 
@@ -947,37 +955,34 @@ RLN XI 472
 Annexe
 (art. 57)
 Les actes législatifs ci-après sont modifiés comme suit:
-Loi sur le contrôle des habitants (LCdH), du 3 février 19989)
-Art. 3110)
-Art. 3511)
-Loi sur la transparence des activités étatiques (LTAE) 12)
-Art. 29, al. 313)
-Art. 3014)
-Art. 31, al. 3bis (nouveau)15)
-Titre précédant l'art. 3616)
-Art. 3617)
-Art. 36a (nouveau)18)
-Art. 36b (nouveau)19)
-Art. 36c (nouveau)20)
-Art. 36d (nouveau)21)
-Art. 36e (nouveau)22)
-Art. 36f (nouveau)23)
-Art. 36g (nouveau)24)
-Art. 36h (nouveau)25)
-Loi cantonale sur les marchés publics (LCMP), du 23 mars 199926)
-Art. 6a, al. 227)
-Loi sur la prostitution et la pornographie (LProst), du 29 juin 200528)
-Art. 4, al. 329)
-9)
+Loi sur le contrôle des habitants (LCdH), du 3 février 199810)
+Art. 3111)
+Art. 3512)
+Loi sur la transparence des activités étatiques (LTAE) 13)
+Art. 29, al. 314)
+Art. 3015)
+Art. 31, al. 3bis (nouveau)16)
+Titre précédant l'art. 3617)
+Art. 3618)
+Art. 36a (nouveau)19)
+Art. 36b (nouveau)20)
+Art. 36c (nouveau)21)
+Art. 36d (nouveau)22)
+Art. 36e (nouveau)23)
+Art. 36f (nouveau)24)
+Art. 36g (nouveau)25)
+Art. 36h (nouveau)26)
+Loi cantonale sur les marchés publics (LCMP), du 23 mars 199927)
+Art. 6a, al. 228)
+
+10)
 
 RSN 132.0
 Texte inséré dans ladite L
-11)
-Texte inséré dans ladite L
 12)
-RSN 150.50
-13)
 Texte inséré dans ladite L
+13)
+RSN 150.50
 14)
 Texte inséré dans ladite L
 15)
@@ -1003,13 +1008,23 @@ Texte inséré dans ladite L
 25)
 Texte inséré dans ladite L
 26)
-RSN 601.72
+Texte inséré dans ladite L
 27)
-Texte inséré dans ladite L
+RSN 601.72
 28)
-RSN 941.70
-29)
 Texte inséré dans ladite L
-10)
+11)
 
 13
+
+150.30
+Loi sur la prostitution et la pornographie (LProst), du 29 juin 200529)
+Art. 4, al. 330)
+
+29)
+30)
+
+14
+
+RSN 941.70
+Texte inséré dans ladite L
