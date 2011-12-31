@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132407/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/132408/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -132,12 +132,18 @@ Art. 8
 Anrechnung Lastenausgleich
 Die Sozialhilfekosten für Personen nach Artikel 3 Absatz 1 Buchstabe d werden dem Lastenausgleich
 Sozialhilfe zugeführt.
+Art. 8a [Eingefügt am 24. 1. 2011]
+Schweigepflicht, Mitteilungen an Dritte und Auskunftspflichten
+Die Bestimmungen des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz,
+SHG) [BSG 860.1] über die Schweigepflicht, Mitteilungen an Behörden und Private sowie
+Auskunftspflichten gelten beim Vollzug der Sozialhilfe nach diesem Gesetz sinngemäss.
 4. Nothilfe
 Art. 9
 1 Personen mit rechtskräftigem negativem Asyl- und Wegweisungsentscheid, deren Ausreisefrist
 
 abgelaufen ist, sind von der Sozialhilfe ausgeschlossen. Sie haben bei Bedarf Anspruch auf Nothilfe.
 2 Die Behörde nach Artikel 3 Absatz 1 ist für die Gewährung der Nothilfe zuständig.
+
 3 Sie kann die Gewährung der Nothilfe mit einem Leistungsvertrag an öffentliche oder private Trägerinnen
 
 oder Träger übertragen.
@@ -212,11 +218,11 @@ Behörde nach Artikel 2 in der Regel per Rechnung.
 sie per Nachnahme erheben.
 7. Übergangs- und Schlussbestimmungen
 Art. 14
+
 Übergangsbestimmung
 Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die bis spätestens 31. Dezember
 2003 in die Schweiz eingereist sind, auf die ordentliche Bemessung nach Artikel 31 ff. des Gesetzes vom
 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG [BSG 860.1]) erfolgt bis spätestens
-
 31. Dezember 2010.
 Art. 15
 Änderung eines Erlasses
@@ -238,3 +244,5 @@ BAG 09–78, in Kraft am 1. 1. 2010
 11.6.2009 G
 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
 am 1. 1. 2011
+24.1.2011 G
+über die öffentliche Sozialhilfe, BAG 11–104 (II.), in Kraft am 1. 1. 2012

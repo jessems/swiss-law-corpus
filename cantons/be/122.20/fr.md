@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/132407/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/132408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
@@ -133,11 +133,17 @@ Art. 8
 Compensation des charges
 Les frais de l’aide sociale aux personnes selon l’article 3, alinéa 1, lettre d sont imputés à la compensation
 des charges de l’aide sociale.
+Art. 8a [Introduit le 24. 1. 2011]
+Obligation de garder le secret, communications à des tiers et obligation de renseigner
+Les dispositions de la loi du 11 juin 2001 sur l'aide sociale (LASoc) [RSB 860.1] sur l'obligation de garder
+le secret, la transmission de renseignements à des autorités et des particuliers ainsi que l'obligation de
+renseigner sont applicables par analogie pour l'exécution de l'aide sociale dans le cadre de la présente loi.
 4. Aide d'urgence
 Art. 9
 1 Lorsqu’une décision négative en matière d’asile et une décision de renvoi sont exécutoires et que le
 
 délai de départ est échu, la personne concernée est exclue de l’aide sociale. Elle a droit, si nécessaire, à
+
 l’aide d’urgence.
 2 L’aide d’urgence est octroyée par l’autorité mentionnée à l’article 3, alinéa 1.
 3 L’autorité peut déléguer à un organisme responsable public ou privé, par le biais d’un contrat de
@@ -213,12 +219,12 @@ menées selon la présente loi.
 2 Elle peut percevoir contre remboursement les émoluments pour les procédures relatives à des mesures
 
 d’éloignement.
+
 7. Disposition transitoire et dispositions finales
 Art. 14
 Disposition transitoire
 Pour l’aide sociale des personnes admises provisoirement entrées en Suisse le 31 décembre 2003 au
 plus tard, l’application du calcul prévu aux articles 31 et suivants de la loi du 11 juin 2001 sur l’aide sociale
-
 (LASoc) [RSB 860.1] commence le 31 décembre 2010 au plus tard.
 Art. 15
 Modification d’un acte législatif
@@ -235,7 +241,9 @@ entrée en vigueur le 1er janvier 2010
 Appendice
 20.1.2009 Li
 ROB 09–78; en vigueur dès le 1. 1. 2010
-Modification
+Modifications
 11.6.2009 L
 ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
 vigueur dès le 1. 1. 2011 [ [ACE no 591 du 21. 4. 2010; ROB 10–44]]
+24.1.2011 L
+ROB 11–104 (II.); L sur l'aide sociale (LASoc); en vigueur dès le 1. 1. 2012
