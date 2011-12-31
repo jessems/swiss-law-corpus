@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102"
 title: "Verordnung vom 29. Juni 1988 über die Förderung der Ausbildung junger Auslandschweizerinnen und Auslandschweizer (Auslandschweizer-Ausbildungsverordnung, AAV)"
 short: "AAV"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1102_1102_1102-20080701-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1102_1102_1102-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Auslandschweizerinnen und Auslandschweizer
 418.01
 
 (Auslandschweizer-Ausbildungsverordnung, AAV)
-vom 29. Juni 1988 (Stand am 1. Juli 2008)
+vom 29. Juni 1988 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 14 des Auslandschweizer-Ausbildungsgesetzes vom
@@ -28,8 +28,7 @@ verordnet:
 Art. 1
 1 Als Sekundarstufe I wird jener Teil der obligatorischen Schulzeit bezeichnet, der
 
-auf die Primarschule folgt. Als Sekundarstufe II wird die an die Sekundarstufe I
-anschliessende Schulstufe bezeichnet, die auf einen Beruf oder ein Studium vorbereitet.
+auf die Primarschule folgt. Als Sekundarstufe II wird die an die Sekundarstufe I anschliessende Schulstufe bezeichnet, die auf einen Beruf oder ein Studium vorbereitet.
 2 Als schweizerische Lehrkräfte gelten Lehrerinnen und Lehrer, die einen schwei-
 
 zerischen Lehrausweis (Patent, Diplom) besitzen. Das Bundesamt für Kultur (Bundesamt) kann mit Zustimmung des Patronatskantons auch Lehrerinnen und Lehrer,
@@ -47,7 +46,6 @@ Anerkennungsgesuch
 1 Schweizerschulen im Ausland (Schulen), die vom Bund anerkannt werden möchten
 
 oder die um die Anerkennung der Sekundarstufe II nachsuchen, müssen über die
-zuständige schweizerische Vertretung dem Eidgenössischen Departement des Innern
 
 AS 1988 1102
 1
@@ -63,6 +61,7 @@ Neuzuordnung von Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit
 
 Schweizerschulen im Ausland
 
+zuständige schweizerische Vertretung dem Eidgenössischen Departement des Innern
 (Departement) ein entsprechendes Gesuch einreichen.3 Die Vertretung nimmt zum
 Gesuch Stellung.
 2 Das Gesuch muss alle Angaben enthalten, die für die Beurteilung nötig sind, ob die
@@ -131,7 +130,7 @@ Fassung gemäss Ziff. I 23 der V vom 26. Juni 1996 über die Neuzuordnung von
 Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 (AS 1996 2243).
 
-Auslandschweizer – Ausbildungsverordnung
+Auslandschweizer-Ausbildungsverordnung
 
 418.01
 
@@ -160,8 +159,7 @@ berufliche Alters-, Hinterlassenen- und Invalidenvorsorge entspricht.
 2 Lehrkräfte, die nicht einer kantonalen Pensionskasse angeschlossen bleiben kön-
 
 nen, werden bei PUBLICA versichert. Die Schulen sind Arbeitgeber nach Artikel 4
-Absatz 2 des PUBLICA-Gesetzes vom 20. Dezember 20067 und erfüllen die
-gesetzlichen und reglementarischen Arbeitgeberpflichten.
+Absatz 2 des PUBLICA-Gesetzes vom 20. Dezember 20067 und erfüllen die gesetzlichen und reglementarischen Arbeitgeberpflichten.
 3 Das Departement legt den versicherten Verdienst der Lehrkräfte nach Absatz 2 fest.
 
 Art. 8
@@ -202,8 +200,7 @@ Art. 10
 Grundsatz
 
 Das Departement legt im Einvernehmen mit dem Eidgenössischen Departement für
-auswärtige Angelegenheiten und dem Eidgenössischen Finanzdepartement die
-Finanzhilfen je Schweizer Schüler und je beitragsberechtigte Lehrstelle fest. Es kann
+auswärtige Angelegenheiten und dem Eidgenössischen Finanzdepartement die Finanzhilfen je Schweizer Schüler und je beitragsberechtigte Lehrstelle fest. Es kann
 die Finanzhilfen nach den Lebenshaltungskosten und der steuerrechtlichen Situation
 in den Gastländern abstufen sowie den Dienstjahren der schweizerischen Lehrkräfte,
 den Schulstufen und den höheren Reisekosten für die Schulen in Übersee Rechnung
@@ -222,10 +219,8 @@ Art. 12
 
 Besondere Ereignisse
 
-Als besondere Ereignisse im Sinne von Artikel 5 Absatz 3 des Gesetzes gelten
-namentlich politische und wirtschaftliche Veränderungen sowie Naturkatastrophen,
-die den Schulbetrieb vorübergehend beeinträchtigen oder die Schliessung der Schule
-erforderlich machen.
+Als besondere Ereignisse im Sinne von Artikel 5 Absatz 3 des Gesetzes gelten namentlich politische und wirtschaftliche Veränderungen sowie Naturkatastrophen, die
+den Schulbetrieb vorübergehend beeinträchtigen oder die Schliessung der Schule erforderlich machen.
 Art. 13
 
 Festsetzung und Auszahlung der Finanzhilfen
@@ -238,10 +233,9 @@ zuständige schweizerische Vertretung spätestens drei Monate nach Beginn des
 Schuljahres den Voranschlag für das neue sowie Bericht, Rechnung und Bilanz für
 das abgelaufene Schuljahr ein.8
 
-3 Das
+3 Das Bundesamt setzt aufgrund des eingereichten Voranschlags die Höhe der Fi-
 
-Bundesamt setzt aufgrund des eingereichten Voranschlags die Höhe der
-Finanzhilfen fest und zahlt diese im Verlaufe des Schuljahres in zwei Raten aus.
+nanzhilfen fest und zahlt diese im Verlaufe des Schuljahres in zwei Raten aus.
 
 8
 
@@ -251,7 +245,7 @@ Fassung gemäss Ziff. I 23 der V vom 26. Juni 1996 über die Neuzuordnung von
 Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 (AS 1996 2243).
 
-Auslandschweizer – Ausbildungsverordnung
+Auslandschweizer-Ausbildungsverordnung
 
 418.01
 
@@ -265,8 +259,7 @@ Gesuch um Finanzhilfe
 zung im Sinne von Artikel 10 Absatz 2 des Gesetzes begehren, stellen dem Bundesamt ein Gesuch mit den erforderlichen Angaben namentlich über:
 a.
 
-den Betrag der gewünschten Finanzhilfe des Bundes mit ausführlicher
-Begründung;
+den Betrag der gewünschten Finanzhilfe des Bundes mit ausführlicher Begründung;
 
 b.
 
@@ -372,11 +365,13 @@ k.
 
 schweizerische Wirtschaftsorganisationen mit einem Mitglied.
 
-2 Das Departement wählt den Präsidenten bzw. die Präsidentin.
+2 …9
 3 Das Bundesamt führt das Sekretariat.
 4 Die Kommission steht dem Departement insbesondere für folgende Aufgaben zur
 
 Verfügung:
+
+9
 
 6
 
@@ -387,8 +382,7 @@ der Erarbeitung entsprechender Verfügungen;
 
 b.
 
-Stellungnahme zu Gesuchen um Anerkennung von Schulen und um die
-zusätzliche Anerkennung der Sekundarstufe II;
+Stellungnahme zu Gesuchen um Anerkennung von Schulen und um die zusätzliche Anerkennung der Sekundarstufe II;
 
 c.
 
@@ -399,20 +393,20 @@ d.
 
 Stellungnahme zu Gesuchen um Unterstützung für die Ausbildung ausserhalb von Schweizerschulen im Ausland.
 
-Auslandschweizer – Ausbildungsverordnung
+Aufgehoben durch Ziff. I 2.2 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), mit Wirkung seit 1. Jan. 2012 (AS 2011 5227).
+
+Auslandschweizer-Ausbildungsverordnung
 
 418.01
 
 7. Abschnitt: Schlussbestimmungen
 Art. 19
-1 Die Verordnung vom 2. September 19819 über die Unterstützung von Schweizer-
-
-schulen im Ausland wird aufgehoben.
-2 und 3 …10
+1 Die Verordnung vom 2. September 198110 über die Unterstützung von Schweizerschulen im Ausland wird aufgehoben.
+2 und 3 …11
 4 Diese Verordnung tritt am 1. Juli 1988 in Kraft.
 
-9
 10
+11
 
 [AS 1981 1606, 1987 438]
 Aufgehoben durch Ziff. IV 10 der V vom 22. Aug. 2007 zur formellen Bereinigung des

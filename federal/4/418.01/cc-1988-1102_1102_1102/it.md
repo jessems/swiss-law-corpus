@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102"
 title: "Ordinanza del 29 giugno 1988 concernente il promovimento dell'istruzione dei giovani Svizzeri all'estero (Ordinanza sull'istruzione degli Svizzeri all'estero, OISE)"
 short: "OISE"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1102_1102_1102-20080701-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1102_1102_1102/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1102_1102_1102-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dei giovani Svizzeri all’estero
 418.01
 
 (Ordinanza sull’istruzione degli Svizzeri all’estero, OISE)
-del 29 giugno 1988 (Stato 1° luglio 2008)
+del 29 giugno 1988 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 14 della legge del 9 ottobre 19871
@@ -136,7 +136,7 @@ Nuovo testo giusta il n. I 23 dell’O del 26 giu. 1996 sulla nuova attribuzione
 competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
 (RU 1996 2243).
 
-Istruzione dei giovani Svizzeri all’estero – O
+Istruzione dei giovani Svizzeri all’estero. O
 
 418.01
 
@@ -191,13 +191,11 @@ quella di cui agli articoli 6 a 8. Le scuole, come datori di lavoro, versano pre
 almeno paragonabili.
 
 5
-
 6
 7
 
-Nuovo testo giusta il n. II 7 dell’O del 21 mag. 2008 concernente modifiche del diritto
-federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal
-1° lug. 2008 (RU 2008 2181).
+Nuovo testo giusta il n. II 7 dell’O del 21 mag. 2008 (cambiamento di primato presso
+PUBLICA), in vigore dal 1° lug. 2008 (RU 2008 2181).
 RS 831.40
 RS 172.222.1
 
@@ -264,7 +262,7 @@ Nuovo testo giusta il n. I 23 dell’O del 26 giu. 1996 sulla nuova attribuzione
 competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
 (RU 1996 2243).
 
-Istruzione dei giovani Svizzeri all’estero – O
+Istruzione dei giovani Svizzeri all’estero. O
 
 418.01
 
@@ -376,7 +374,7 @@ k.
 
 le organizzazioni economiche svizzere, con un membro.
 
-2 Il Dipartimento nomina il presidente.
+2 ...9
 3 L’Ufficio gestisce il segretariato.
 4 La Commissione è a disposizione del Dipartimento per svolgere, in particolare, i
 
@@ -402,17 +400,20 @@ Sezione 7: Disposizioni finali
 Art. 19
 1 L’ordinanza
 
-del 2 settembre 19819 concernente l’aiuto alle scuole svizzere
+del 2 settembre 198110 concernente l’aiuto alle scuole svizzere
 all’estero è abrogata.
 
-2 e 3 …10
+2 e 3 …11
 4 La presente ordinanza entra in vigore il 1° luglio 1988.
 
 9
 10
+11
 
 6
 
+Abrogato dal n. I 2.2 dell’O del 9 nov. 2011 (verifica delle commissioni extra
+parlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
 [RU 1981 1606, 1987 438]
 Abrogati dal n. IV 10 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
