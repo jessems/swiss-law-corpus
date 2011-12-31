@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.25"
 title: "Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/127024/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127027/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22696"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ Abs. 2 der Personalverordnung der Evangelisch-reformierten Landeskirche des Kant
 beschliesst:
 
 1. Allgemeines
-§ 1. Die Entschädigungen für Sitzungen, Abordnungen, Beauf- Entschädiguntragungen und Reisekosten betragen, soweit dieses Reglement keine gen
+§ 1. Die Entschädigungen für Sitzungen, Abordnungen, Beauf- Entschäditragungen und Reisekosten betragen, soweit dieses Reglement keine gungen
 Abweichungen enthält:
 a. Sitzungen:
 – für eine Ganztagessitzung
@@ -50,7 +50,7 @@ c. Spesen:
 Fr. 125
 – als Reiseentschädigung die Reisekosten 2. Klasse für die Benützung öffentlicher Verkehrsmittel
 
-1. 10. 11 - 74
+1. 1. 12 - 75
 
 1
 
@@ -147,7 +147,7 @@ Fr. 135
 Fr. 440
 – Sitzungsprotokoll und Ausfertigung des Rekursentscheids Fr. 330
 
-1. 10. 11 - 74
+1. 1. 12 - 75
 
 3
 
@@ -180,12 +180,11 @@ a. Entschädigungen
 
 § 17. 1 Die Mitglieder der Bezirkskirchenpflegen erhalten für Visitationen und Sitzungen die Entschädigungen gemäss § 1.
 2 Jeder Bezirkskirchenpflege steht für das Präsidium und weitere
-Funktionen eine jährliche Pauschale zur Verfügung. Sie beträgt:
-– für die kirchlichen Bezirke Winterthur, Zürich rechts
-und links der Limmat
-Fr. 4500
-– für die übrigen kirchlichen Bezirke
-Fr. 3500
+Funktionen eine jährliche Pauschale zur Verfügung. Sie beträgt6
+a. für Bezirkskirchenpflegen mit 5 Mitgliedern Fr. 7000,
+b. für Bezirkskirchenpflegen mit 7 Mitgliedern Fr. 10 000,
+c. für Bezirkskirchenpflegen mit 9 Mitgliedern Fr. 14 000,
+d. für Bezirkskirchenpflegen mit 11 und mehr Mitgliedern Fr. 20 000.
 3 Die Bezirkskirchenpflege entscheidet zu Beginn jeder Amtsdauer
 über die Aufteilung der Pauschale. Sie meldet den Verteilerschlüssel
 dem Kirchenrat.
@@ -222,8 +221,10 @@ LS 181.10.
 seit 1. Oktober 2011.
 5 Aufgehoben durch B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft
 seit 1. Oktober 2011.
+6 Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft
+seit 1. Januar 2012.
 2
 
-1. 10. 11 - 74
+1. 1. 12 - 75
 
 5
