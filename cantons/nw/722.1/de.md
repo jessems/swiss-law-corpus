@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "722.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/64391/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/64392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12339"
 format: "pdf"
 ---
 
 722.1 Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer
-(Kantonales Gewässerschutzgesetz, kGSchG)
+(Kantonales Gewässerschutzgesetz, kGSchG) 20
 vom 1. April 2009 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 45 des Bundesgesetzes vom 24. Januar 1991 über
@@ -334,10 +334,11 @@ Untersuchungen auf dem Grundstück sowie in und um die Anlagen zu dulden.
 
 Art. 29
 
-Anmerkung im Grundbuch
+Anmerkung im Grundbuch 20
 
-Gestützt auf die Gewässerschutzgesetzgebung verfügte Nutzungsbeschränkungen, Bedingungen und Auflagen können
-auf Kosten der oder des Belasteten im Grundbuch angemerkt werden.
+Gestützt auf die Gewässerschutzgesetzgebung verfügte oder vereinbarte öffentlich-rechtliche
+Eigentumsbeschränkungen gemäss Art. 20 Abs. 1 des Gesetzes über das Grundbuch 21 sind im Grundbuch anmerken
+zu lassen.
 Art. 30
 
 Gesetzliches Grundpfandrecht
@@ -490,36 +491,36 @@ Art. 44
 1. Gemeindegesetz
 
 Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz) 6 wird wie folgt
-geändert: ...
+geändert: …
 Art. 45
 
 2. Baugesetz
 
 Das Gesetz vom 24. April 1988 über die Raumplanung und das öffentliche Baurecht (Baugesetz) 10 wird wie folgt
-geändert: ...
+geändert: …
 Art. 46
 
 3. Strassengesetz
 
 Das Gesetz vom 24. April 1966 über den Bau und Unterhalt von Strassen (Strassengesetz) 13 wird wie folgt geändert:
-...
+…
 Art. 47
 
 4. Wasserrechtsgesetz
 
-Das Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz) 4 wird wie folgt geändert: ...
+Das Gesetz vom 30. April 1967 über die Rechte am Wasser (Wasserrechtsgesetz) 4 wird wie folgt geändert: …
 Art. 48
 
 5. Wasserrechtsverordnung
 
 Die Vollziehungsverordnung vom 6. Juli 1968 zum Gesetz über die Rechte am Wasser (Wasserrechtsverordnung) 14
-wird wie folgt geändert: ...
+wird wie folgt geändert: …
 Art. 49
 
 6. Kantonales Umweltschutzgesetz
 
 Das Einführungsgesetz vom 26. Januar 2005 zum Bundesgesetz über den Umweltschutz (kantonales
-Umweltschutzgesetz) 15 wird wie folgt geändert: ...
+Umweltschutzgesetz) 15 wird wie folgt geändert: …
 Art. 50
 
 Aufhebung bisherigen Rechts
@@ -619,3 +620,12 @@ NG 722.11; A 1974, 1631
 19
 
 SR 210
+
+20
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
+vom Bund genehmigt am 25. Mai 2012
+
+21
+
+NG 214.1
