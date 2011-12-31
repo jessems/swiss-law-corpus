@@ -4,8 +4,8 @@ sr: "512.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/754"
 title: "Ordonnance du 5 décembre 2003 sur le tir hors du service (Ordonnance sur le tir)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/754/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-754-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le tir hors du service
 512.31
 
 (Ordonnance sur le tir)
-du 5 décembre 2003 (Etat le 1er janvier 2011)
+du 5 décembre 2003 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 63, al. 3 et 4, 125, al. 3, et 150, al. 1, de la loi fédérale du 3 février 1995
@@ -142,7 +142,7 @@ armes portatives:
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6795).
 
-Tir hors du service - O
+Tir hors du service. O
 
 b.
 
@@ -212,7 +212,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1e
 (RO 2007 6795).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 6795).
-Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6497).
 
 3
@@ -230,13 +230,13 @@ Art. 68
 
 Remise en propriété d’armes en prêt
 
-1 Quiconque possède un fusil d’assaut 57 depuis au moins six ans à titre d’arme
+1 Quiconque possède un fusil d’assaut 57 à titre d’arme personnelle en prêt peut en
 
-personnelle en prêt peut le recevoir en propriété.
+recevoir la propriété.9
 2 L’art. 11, al. 1, let. c et d, 2, let. a, 3, et les art. 14 et 15 de l’ordonnance du
 
-5 décembre 2003 concernant l’équipement personnel des militaires9 s’appliquent par
-analogie.
+5 décembre 2003 concernant l’équipement personnel des militaires10 s’appliquent
+par analogie.
 Art. 7
 
 Commerce des munitions d’ordonnance
@@ -274,20 +274,22 @@ a.
 7
 8
 9
+10
 
 4
 
 aux exercices fédéraux pour les militaires et les participants aux cours pour
 jeunes tireurs;
-
 RS 514.54
-Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6497).
-Nouvelle teneur selon le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6497).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
 RS 514.10
 
-Tir hors du service - O
+Tir hors du service. O
 
 b.
 
@@ -313,26 +315,27 @@ Tir obligatoire des officiers subalternes
 
 une société de tir conformément aux prescriptions, ils doivent accomplir leur tir
 obligatoire avec le fusil d’assaut dans un cours pour retardataires.
-Art. 10a10
+Art. 10a11
 
 Exemption du tir obligatoire
 
-Sont exemptés du tir obligatoire les officiers subalternes:
+Sont exemptés du tir obligatoire:
 a.
 
-du Service psychologique et pédagogique de l’armée (SPP);
+les officiers subalternes du Service psychologique et pédagogique de
+l’armée;
 
 b.
 
-de la justice militaire;
+les officiers subalternes de la justice militaire;
 
 c.
 
-du personnel militaire professionnel de la Sécurité militaire;
+les militaires qui n’ont pas été instruits au fusil d’assaut;
 
 d.
 
-qui n’ont pas été instruits au fusil d’assaut.
+le personnel militaire de la Sécurité militaire.
 
 Art. 11
 
@@ -357,7 +360,6 @@ Participation volontaire
 
 1 Peuvent être autorisés à participer à des exercices fédéraux:
 
-10
 11
 
 a.
@@ -369,14 +371,8 @@ b.
 des étrangers titulaires d’un permis d’établissement dans la mesure où la
 société de tir concernée a reçu de l’autorité militaire cantonale une autorisation pour leur participation;
 
-c.
-
-les étrangers sans permis d’établissement s’ils ont présenté à l’autorité militaire cantonale une attestation officielle selon l’art. 12, al. 3, de la loi du
-20 juin 1997 sur les armes11 et si cette autorité a octroyé à la société de tir
-concernée une autorisation pour leur participation.
-Introduit par le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6795).
-RS 514.54
+Introduit par le ch. I de l’O du 21 nov. 2007 (RO 2007 6795). Nouvelle teneur selon le
+ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6191).
 
 5
 
@@ -384,10 +380,14 @@ RS 514.54
 
 Instruction
 
-2 Les ressortissants des États mentionnés à l’art. 9, al. 1, de l’ordonnance du 21 sep-
+c.12 les étrangers sans permis d’établissement s’ils ont présenté à l’autorité cantonale compétente une attestation officielle selon l’art. 9a, al. 1bis, de la loi
+du 20 juin 1997 sur les armes13 et si cette autorité a octroyé à la société de tir
+concernée une autorisation pour leur participation.
+2 Les
 
-tembre 1998 sur les armes12 doivent en outre être titulaires d’une autorisation de
-l’Office central des armes (art. 9, al. 2, de l’O du 21 sept. 1998 sur les armes).
+ressortissants des Etats mentionnés à l’art. 12, al. 1, de l’ordonnance du
+2 juillet 2008 sur les armes14 doivent en plus être titulaires d’une autorisation de
+l’autorité cantonale compétente.15
 
 Section 3
 
@@ -427,11 +427,9 @@ b.
 s’ils ont une autorisation cantonale de participer à des exercices fédéraux
 selon l’art. 12, et
 
-c.
-
-s’ils ont une autorisation cantonale exceptionnelle selon l’art. 5, al. 3, de la
-loi du 20 juin 1997 sur les armes13.
-
+c.16 s’ils disposent d’une autorisation cantonale leur permettant de posséder des
+armes à feu automatiques et de tirer avec des armes à feu automatiques
+conformément à l’art. 5, al 4, de la loi du 20 juin 1997 sur les armes17.
 Art. 14
 
 Cours de répétition pour moniteurs de tir et pour moniteurs de tir de
@@ -439,7 +437,31 @@ jeunes tireurs
 
 Le DDPS édicte des prescriptions relatives à la réalisation de cours de répétition
 pour moniteurs de tir et de cours de répétition pour moniteurs de tir de jeunes tireurs.
+
+12
+13
+14
+15
+16
+17
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
+RS 514.54
+RS 514.541
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
+RS 514.54
+
+Tir hors du service. O
+
 Art. 15
+
+512.31
 
 Cours pour jeunes tireurs
 
@@ -450,20 +472,7 @@ des sociétés de tir reconnues.
 
 révolus jusqu’au moment de leur entrée à l’école de recrues, mais au plus tard
 jusqu’à l’année de leurs 20 ans révolus.
-
-12
-13
-
-6
-
-RS 514.541
-RS 514.54
-
-Tir hors du service - O
-
 Art. 16
-
-512.31
 
 Cours pour retardataires
 
@@ -491,7 +500,7 @@ Reconnaissance et devoirs des associations nationales de tir
 
 a.
 
-qui ont une forme juridique conforme aux art. 60 ss du code civil14;
+qui ont une forme juridique conforme aux art. 60 ss du code civil18;
 
 b.
 
@@ -515,6 +524,8 @@ qui ont une représentation dans plusieurs parties du pays.
 
 2 Les associations nationales de tir reconnues surveillent l’exécution:
 
+18
+
 a.
 
 du tir en campagne;
@@ -527,7 +538,14 @@ c.
 
 des manifestations de tir volontaires.
 
+RS 210
+
+7
+
+512.31
 Art. 19
+
+Instruction
 
 Reconnaissance des sociétés de tir
 
@@ -535,22 +553,11 @@ Reconnaissance des sociétés de tir
 
 nance que si elles ont été reconnues par les autorités militaires cantonales; celles-ci
 prennent préalablement l’avis de la commission cantonale de tir et des officiers fédéraux de tir concernés.
-
-14
-
-RS 210
-
-7
-
-512.31
-
-Instruction
-
 2 Seules peuvent être reconnues les sociétés:
 
 a.
 
-qui ont une forme juridique conforme aux art. 60 ss du code civil15;
+qui ont une forme juridique conforme aux art. 60 ss du code civil19;
 
 b.
 
@@ -606,33 +613,30 @@ Art. 21
 
 Obligation d’accepter les tireurs
 
-1 Les sociétés de tir reconnues sont tenues d’accorder la participation gratuite aux
+1 Les sociétés de tir reconnues sont tenues d’accorder aux militaires la participation
 
-exercices fédéraux aux militaires habitant dans la commune.
+gratuite aux exercices fédéraux.20
 2 Dans des cas justifiés, notamment lorsque la capacité de l’installation de tir est
 
 limitée en raison de la protection contre le bruit, elles peuvent refuser la participation à des militaires astreints au tir domiciliés dans une autre commune.
-3 Pour des raisons importantes, notamment lorsqu’ils ne se soumettent pas aux pres-
-
-criptions des organes compétents de la société et de la surveillance, les militaires
-astreints au tir peuvent être exclus durablement ou momentanément de la participation aux exercices de tir au sein de la société.
-
-15
+19
+20
 
 8
 
 RS 210
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
 
-Tir hors du service - O
-
-Art. 22
+Tir hors du service. O
 
 512.31
 
-Collaboration des militaires astreints au tir
+3 Pour des raisons importantes, notamment lorsqu’ils ne se soumettent pas aux pres-
 
-Les militaires astreints au tir peuvent être engagés comme secrétaires; aucune autre
-obligation ne peut leur être imposée.
+criptions des organes compétents de la société et de la surveillance, les militaires
+astreints au tir peuvent être exclus durablement ou momentanément de la participation aux exercices de tir au sein de la société.
+Art. 2221
 
 Section 5
 
@@ -649,7 +653,7 @@ formément aux prescriptions et à ce que les travaux administratifs soient acco
 
 les de stand, de l’inscription des résultats dans le livret de performances ou de tir et
 de l’établissement des rapports.
-Art. 2416
+Art. 2422
 
 Armes et munitions
 
@@ -676,6 +680,20 @@ de tir.
 3 La direction de l’organisation des tirs ne peut être confiée qu’à des moniteurs de
 
 tir.
+
+21
+22
+
+Abrogé par le ch. I de l’O du 16 nov. 2011, avec effet au 1er janv. 2012 (RO 2011 6191).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 6795).
+
+9
+
+512.31
+
+Instruction
+
 Art. 27
 
 Réglementation chronologique des demi-journées de tir
@@ -686,17 +704,6 @@ pour le programme obligatoire
 le 31 août. Sur demande, en cas de retard dans la construction ou la transformation
 d’installations de tir, en cas d’épidémie ou pour d’autres raisons de force majeure, le
 DDPS peut accorder un report de ce délai.
-16
-
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6795).
-
-9
-
-512.31
-
-Instruction
-
 2 Les sociétés de tir doivent fixer au minimum une demi-journée de tir avant et après
 
 le mois de juillet pour l’exécution du programme obligatoire. Elles doivent se charger des publications conformément aux usages en vigueur dans la région.
@@ -753,7 +760,13 @@ Groupement Défense
 1 Le tir hors du service est subordonné, au DDPS, au Groupement Défense.
 2 Le Groupement Défense contrôle les tirs hors du service.
 
-Art. 32
+10
+
+Tir hors du service. O
+
+Art. 3223
+
+512.31
 
 Officiers fédéraux de tir
 
@@ -761,26 +774,15 @@ Officiers fédéraux de tir
 
 chaque arrondissement de tir un officier fédéral de tir qui est subordonné au chef de
 l’armée.
+2 Les officiers fédéraux de tir supervisent les commissions cantonales de tir, exami-
 
-10
+nent les installations de tir et veillent à leur surveillance. Le DDPS règle dans une
+ordonnance la question des tâches, des indemnités et des frais des officiers fédéraux
+de tir.
+3 Les officiers fédéraux de tir sont engagés sur la base d’un contrat de travail. Pour
 
-Tir hors du service - O
-
-512.31
-
-2 La période administrative des officiers fédéraux de tir est de quatre ans, et le man-
-
-dat est limité à 12 ans au total. Dans des cas fondés, l’autorité qui nomme peut prolonger le mandat jusqu’à 16 ans au maximum.
-3 Les officiers fédéraux de tir peuvent exercer leur activité jusqu’à la fin de l’année
-
-où ils ont 70 ans révolus.
-4 Ils contrôlent les commissions cantonales de tir, vérifient les installations de tir et
-
-assurent leur surveillance. Le DDPS règle les tâches des officiers fédéraux de tir
-dans une ordonnance particulière.
-5 Ils constituent la Commission fédérale de tir, en tant qu’organe consultatif du
-Groupement Défense.
-
+les employés de la Confédération, les engagements entrent dans le cadre de
+l’exercice d’une charge publique.
 Art. 33
 
 Expert fédéral des installations de tir
@@ -835,6 +837,10 @@ Art. 35
 Arrondissements cantonaux de tir
 
 Les cantons fixent les arrondissements cantonaux de tir.
+23
+
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
 
 11
 
@@ -915,20 +921,18 @@ les montants des indemnités et des rémunérations versées aux participants et
 aux commissaires des cours d’instruction et des cours de répétition pour
 moniteurs de tir ainsi que pour moniteurs de tir de jeunes tireurs.
 
-Tir hors du service - O
+Tir hors du service. O
 
 512.31
 
 2 Les indemnités selon l’al. 1, let. a, sont calculées sur la base du nombre:
 
-a.
-
-de participants au programme obligatoire à 25/50/300 m, à savoir:
-1. les militaires,
-2. les membres des commissions de tir,
-3. les participants aux cours pour jeunes tireurs à 300 m,
-4. les participants à des cours au pistolet pour juniors;
-
+a.24 de participants au programme obligatoire à 25/50/300 m, à savoir:
+1. les militaires, sauf les personnes attribuées à l’armée,
+2. les officiers fédéraux de tir,
+3. les membres des commissions cantonales de tir,
+4. les participants aux cours pour jeunes tireurs à 300 m,
+5. les participants à des cours de tir au pistolet pour juniors;
 b.
 
 de participants de nationalité suisse au tir en campagne;
@@ -952,9 +956,10 @@ supportée par la Confédération pour assurer l’approvisionnement de ses stoc
 qu’à une partie des coûts d’amortissement. Celle-ci correspond à la part des coûts
 d’amortissement imputables aux tirs hors du service, y compris les intérêts du capital
 d’exploitation nécessaire à la fabrication des munitions.
-2 Le DDPS fixe, pour une durée de trois ans, un prix unitaire pour les munitions
+2 Le prix pour les munitions d’ordonnance pour les armes portatives et les armes de
 
-d’ordonnance pour les armes portatives et les armes de poing.
+poing est fixé dans l'annexe. Le DDPS peut adapter ce prix au plus tôt au bout de
+deux ans.25
 Art. 42
 
 Couverture d’assurance
@@ -962,21 +967,22 @@ Couverture d’assurance
 1 Les participants aux exercices fédéraux et aux exercices préparatoires correspon-
 
 dants ainsi qu’aux cours de tir sont assurés conformément à la loi fédérale du 19 juin
-1992 sur l’assurance militaire17.
+1992 sur l’assurance militaire26.
 2 Les participants aux exercices fédéraux et aux exercices préparatoires correspon-
 
 dants ainsi qu’aux cours de tir (à l’exclusion des cours pour retardataires et des cours
 pour restés) sont couverts par l’assurance-accident des sociétés de tir contre les suites de dommages matériels et les prétentions relevant de la responsabilité civile.
 Pour cette couverture, les sociétés de tir reçoivent de la Confédération une indemnité
 correspondante conformément aux art. 38, let. c, et 40, al. 2.
-Art. 43
 
-Exonération de taxe
+24
+25
+26
 
-Pour les décisions concernant le tir hors du service, aucune taxe ne doit être perçue.
-
-17
-
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
 RS 833.1
 
 13
@@ -984,6 +990,12 @@ RS 833.1
 512.31
 
 Instruction
+
+Art. 43
+
+Exonération de taxe
+
+Pour les décisions concernant le tir hors du service, aucune taxe ne doit être perçue.
 
 Section 9
 
@@ -1010,14 +1022,14 @@ DDPS. La facturation d’une taxe par coup n’est admise qu’à la condition q
 tireur soit informé de son existence et du prix des munitions.
 2 Le montant maximum de la taxe par coup est fixé dans l’ordonnance du DDPS du
 
-12 décembre 1995 sur l’administration de l’armée18.
+12 décembre 1995 sur l’administration de l’armée27.
 
 Section 10
 
 Procédures administratives
 
-Art. 46 et 4719
-Art. 4820
+Art. 46 et 4728
+Art. 4829
 Le Groupement Défense statue sur les demandes litigieuses de nature financière
 formulées par ou contre la Confédération dans le domaine du tir hors du service.
 
@@ -1031,33 +1043,30 @@ Mesures contre des tireurs et des membres du comité
 
 1 L’autorité militaire cantonale statue sur:
 
-18
-19
+a.
 
-20
+27
+28
+29
 
 14
-
-a.
 
 l’accomplissement des tirs obligatoires dans un cours pour retardataires
 (art. 16) pour un tireur ne respectant pas les prescriptions;
 
+RS 510.301.1
+Abrogés par le ch. II 37 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
+avec effet au 1er janv. 2007 (RO 2006 4705).
+Nouvelle teneur selon le ch. II 37 de l’O du 8 nov. 2006 (Révision totale de la procédure
+fédérale), en vigueur depuis le 1er janv. 2007 (RO 2006 4705).
+
+Tir hors du service. O
+
+512.31
+
 b.
 
 la convocation à un cours pour restés (art. 17);
-
-RS 510.301.1
-Abrogés par le ch. II 37 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
-Nouvelle teneur selon le ch. II 37 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-
-Tir hors du service - O
-
-512.31
 
 c.
 
@@ -1117,37 +1126,43 @@ Groupement Défense.
 2 Le Groupement Défense peut ordonner la rétention ou le retrait de prestations de la
 
 Confédération.
-Art. 53
+Art. 5330
 
 Mesures contre des officiers fédéraux de tir ainsi que contre des
 présidents et des membres de commissions cantonales de tir
 
-L’indemnité forfaitaire versée aux officiers fédéraux de tir ainsi qu’aux présidents et
-aux membres des commissions cantonales de tir pour les travaux administratifs peut
-être réduite ou supprimée par le Groupement Défense lorsque les travaux administratifs sont mal effectués ou lorsque les délais ne sont pas respectés.
+L’indemnité journalière versée aux officiers fédéraux de tir ainsi qu’aux présidents
+et aux membres des commissions cantonales de tir pour les travaux administratifs
+30
+
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
 
 15
 
 512.31
-Art. 53a21
 
 Instruction
+
+peut être réduite ou supprimée par le Groupement Défense lorsque les travaux
+administratifs sont mal effectués ou lorsque les délais ne sont pas respectés.
+Art. 53a31
 
 Mesures contre les détenteurs d’une arme en prêt
 
 1 Si des éléments donnent à penser que le détenteur d’une arme en prêt pourrait
 
-constituer un danger pour lui-même ou pour autrui, ou s’il y a d’autres indications
-d’un usage abusif de son arme, le commandant d’arrondissement ordonne la reprise
-à titre préventif de l’arme. Il peut charger le corps de police cantonal de s’en saisir
-pour la lui remettre.
+constituer un danger pour lui-même ou pour autrui, ou qu’il pourrait faire un usage
+abusif de son arme, le commandant d’arrondissement ordonne la reprise de l’arme
+en prêt à titre préventif. Il peut charger le corps de police cantonale de procéder à la
+confiscation de l’arme en prêt.32
 2 Les autorités fédérales, cantonales et communales ainsi que les médecins et psy-
 
 chologues traitants ou experts peuvent, s’ils ont connaissance d’éléments ou
 d’indications tels que ceux visés à l’al. 1, en informer l’Etat-major de conduite de
 l’armée ou le Service médico-militaire. Les tireurs qui ont connaissance d’une telle
 situation peuvent s’adresser au comité de leur société de tir. Dans les cas avérés,
-celui-ci prend immédiatement les mesures qui s’imposent.22
+celui-ci prend immédiatement les mesures qui s’imposent.33
 3 L’Etat-major de conduite de l’armée peut, s’il a connaissance d’éléments tels que
 
 ceux visés à l’al. 1, ordonner au commandant d’arrondissement de procéder à la
@@ -1180,46 +1195,61 @@ Art. 55
 Exécution
 
 Le DDPS est chargé de l’exécution de la présente ordonnance et édicte les dispositions d’exécution nécessaires.
-Art. 56
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 27 février 1991 sur le tir hors du service23 est abrogée.
-21
-22
-23
+31
+32
+33
 
 16
 
-Introduit par le ch. I de l'O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6497).
+Nouvelle teneur selon le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
 Nouvelle teneur selon le ch. I 11 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv.
 2011 (RO 2010 5971).
-[RO 1991 662, 1996 759, 1997 2624]
 
-Tir hors du service - O
+Tir hors du service. O
 
-Art. 57
+Art. 56
 
 512.31
 
+Abrogation du droit en vigueur
+
+L’ordonnance du 27 février 1991 sur le tir hors du service34 est abrogée.
+Art. 57
+
 Modification du droit en vigueur
 
-...24
+...35
 Art. 58
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-24
+34
+35
 
-La modification peut être consultée au RO 2003 5119.
+[RO 1991 662, 1996 759, 1997 2624]
+La mod. peut être consultée au RO 2003 5119.
 
 17
 
 512.31
 
+Instruction
+
+Annexe36
+(art. 41, al. 2)
+
+Prix de vente des munitions d’ordonnance
+Le prix de vente des munitions d’ordonnance pour les armes portatives et les armes
+de poing est de 30 centimes par cartouche.
+
+36
+
 18
 
-Instruction
+Introduite par le ch. I de l’O du 16 nov. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6191).
