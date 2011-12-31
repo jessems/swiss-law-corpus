@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "831.0.12"
 title: "Verordnung über die Richtsätze für die Bemessung der materiellen Hilfe nach dem Sozialhilfegesetz"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/18890/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18893/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4398"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 2 mai 2006
 
 fixant les normes de calcul de l’aide matérielle de la loi sur
 l’aide sociale
-
 Le Conseil d’Etat du canton de Fribourg
 Vu l’article 22a de la loi du 14 novembre 1991 sur l’aide sociale (LASoc) ;
 Vu les concepts et les normes de calcul de l’aide sociale de la Conférence
@@ -52,92 +51,93 @@ Aide sociale, calcul de l'aide matérielle – O
 
 Art. 1
 1 Toute personne dans le besoin vivant à domicile et tenant son ménage a
-
 droit à un montant forfaitaire pour son entretien.
-Les postes de dépenses qui composent le forfait pour l’entretien font
+2 Les postes de dépenses qui composent le forfait pour l’entretien font
 l’objet d’une directive émise par la Direction de la santé et des affaires
 sociales (ci-après : la Direction).
 3 Le forfait mensuel pour l’entretien est déterminé en fonction du nombre
 de personnes faisant ménage commun.
-2
 
 Art. 2
 Les montants forfaitaires mensuels pour l’entretien sont les suivants :
-Nombre de personnes
+Nombre
+de personnes
 dans le ménage
 
 Forfait
 par mois
 
-Echelle d’équivalence :
+Echelle
+d’équivalence :
 coefficient
 
 Fr.
 
-Forfait par mois par
-personne (arrondi)
+Forfait par mois
+par personne
+(arrondi)
 Fr.
 
 1 personne
 
-960.–
+977.–
 
 1,00
 
-960.–
+977.–
 
 2 personnes
 
-1 469.–
+1 495.–
 
 1,53
 
-735.–
+748.–
 
 3 personnes
 
-1 786.–
+1 818.–
 
 1,86
 
-595.–
+606.–
 
 4 personnes
 
-2 054.–
+2 090.–
 
 2,14
 
-514.–
+523.–
 
 5 personnes
 
-2 323.–
+2 364.–
 
 2,42
 
-465.–
+473.–
 
 6 personnes
 
-2 592.–
+2 638.–
 
 2,70
 
-432.–
+440.–
 
 7 personnes
 
-2 861.–
+2 912.–
 
 2,98
 
-409.–
+416.–
 
 par personne
 supplémentaire
 
-+ 269.–
++ 274.–
 
 + 0,28
 
@@ -149,18 +149,16 @@ condition de participer à une mesure d’insertion sociale.
 Art. 4
 Un supplément incitatif d’intégration de 250 francs par mois est alloué à la
 personne sans activité lucrative, ayant 16 ans révolus, qui conclut un
-contrat d’insertion sociale dans lequel est définie la mesure d’insertion
-sociale reconnue comme contre-prestation.
-
 2
 
 Aide sociale, calcul de l'aide matérielle – O
 
 831.0.12
 
+contrat d’insertion sociale dans lequel est définie la mesure d’insertion
+sociale reconnue comme contre-prestation.
 Art. 5
 1 Une franchise de 400 francs par mois sur les revenus provenant d’une
-
 activité lucrative est accordée à la personne ayant 16 ans révolus et
 exerçant une activité lucrative à plein temps durant un mois complet au
 minimum.
@@ -193,31 +191,24 @@ montant forfaitaire mensuel de 300 francs destiné à couvrir ses dépenses
 personnelles non comprises dans le prix de pension, soit l’argent de poche,
 les vêtements, les chaussures, le coiffeur, les frais de téléphone.
 Art. 10
-1
-
-L’aide matérielle minimale pour l’entretien (minimum vital absolu)
+1 L’aide matérielle minimale pour l’entretien (minimum vital absolu)
 prévue à l’article 4a al. 2 LASoc est de 15 % inférieure aux montants
 forfaitaires fixés à l’article 2 de la présente ordonnance.
-2 En cas de manquements graves, les montants forfaitaires fixés à l’article 2
-de la présente ordonnance sont réduits de 15 %.
-
 3
 
 Aide sociale, calcul de l'aide matérielle – O
 
 831.0.12
 
-3
+2 En cas de manquements graves, les montants forfaitaires fixés à l’article 2
 
-La suppression de la couverture des besoins fondamentaux (entretien,
+de la présente ordonnance sont réduits de 15 %.
+3 La suppression de la couverture des besoins fondamentaux (entretien,
 logement, santé) est exceptionnellement possible, si le bénéficiaire refuse
 de manière expresse et répétée de prendre un emploi raisonnablement
 acceptable qui lui est fourni ou de faire valoir un droit à un revenu de
 substitution.
 Art. 11
-
-1
-
 La couverture des besoins fondamentaux comprend, outre le montant
 forfaitaire mensuel pour l’entretien, les frais de logement (y compris les
 charges courantes) et les frais médicaux de base (y compris les frais
@@ -225,6 +216,8 @@ dentaires de maintien).
 2 Le Service de l’action sociale prend en considération la situation du
 marché du logement de la région pour fixer les montants maximaux de
 loyer.
+1
+
 Art. 12
 Les prestations circonstancielles couvrent certains besoins propres dus à
 l’état de santé, à la situation économique et familiale particulière du
@@ -243,9 +236,6 @@ d) les dettes ;
 e) les frais de sépulture ;
 f) les dépenses découlant de l’exécution de peines privatives de liberté et
 d’autres mesures pénales.
-Art. 15
-Les frais non couverts par l’assurance-maladie obligatoire, à savoir les
-participations aux coûts (quote-part), les franchises, les intérêts moratoires
 
 4
 
@@ -253,12 +243,13 @@ Aide sociale, calcul de l'aide matérielle – O
 
 831.0.12
 
+Art. 15
+Les frais non couverts par l’assurance-maladie obligatoire, à savoir les
+participations aux coûts (quote-part), les franchises, les intérêts moratoires
 et les frais de poursuite, sont considérés comme des prestations d’aide
 sociale pour les personnes dans le besoin au sens de la LASoc.
 Art. 16
-1
-
-Ne sont pas concernés par les normes de calcul de la présente
+1 Ne sont pas concernés par les normes de calcul de la présente
 ordonnance :
 a) les demandeurs d’asile ;
 b) les personnes admises à titre provisoire ;
@@ -274,21 +265,19 @@ Les concepts et les normes de calcul de l’aide sociale de la CSIAS
 s’appliquent à toutes les matières qui ne sont pas réglées spécifiquement
 dans la présente ordonnance, sous réserve des législations spéciales.
 Art. 18
-1
-
 La Direction émet des directives sur l’application de la présente
 ordonnance et sur les normes de la CSIAS.
 2 Elle établit pour fin juin 2008, à l’intention du Conseil d’Etat, un rapport
 d’évaluation sur les effets financiers induits par l’application des nouvelles
 normes de calcul de l’aide matérielle.
+1
+
 3 Elle peut déléguer certaines tâches au Service de l’action sociale.
+
 Art. 19
 Le règlement du 30 novembre 1999 d’exécution de la loi sur l’aide sociale
 (RELASoc ; RSF 831.0.11) est modifié comme il suit :
 …
-Art. 20
-L’ordonnance du 8 septembre 2003 fixant les normes de calcul de l’aide
-matérielle de la loi sur l’aide sociale (RSF 831.0.12) est abrogée.
 
 5
 
@@ -296,6 +285,9 @@ Aide sociale, calcul de l'aide matérielle – O
 
 831.0.12
 
+Art. 20
+L’ordonnance du 8 septembre 2003 fixant les normes de calcul de l’aide
+matérielle de la loi sur l’aide sociale (RSF 831.0.12) est abrogée.
 Art. 21
 La présente ordonnance entre en vigueur le 1er janvier 2007, à l’exception
 de l’article 15 qui entre en vigueur avec effet rétroactif au 1er janvier 2006.
