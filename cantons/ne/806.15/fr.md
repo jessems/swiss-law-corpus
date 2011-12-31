@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.15"
 title: "Arrêté fixant les émoluments perçus par le service de la consommation et des affaires vétérinaires (SCAV)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/55391/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/55393/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10426"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ consommation et des affaires vétérinaires (SCAV)
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les denrées alimentaires (LDAl), du 9 octobre 19921);
@@ -205,21 +205,51 @@ Fr.
 100.–
 60.–
 20.–
+er
 
-Teneur selon A du 18 avril 2007 (FO 2007 N° 30), A du 22 février 2010 (FO 2010 N° 8) avec
+Teneur selon A du 22 février 2010 (FO 2010 N° 8) avec effet rétroactif au 1 janvier 2010, A
 er
-effet rétroactif au 1 janvier 2010 et A du 17 novembre 2010 (FO 2010 N° 46) avec effet au
+du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011 et A du 21 décembre
 er
-1 janvier 2011
+2011 (FO 2011 N° 51) avec effet au 1 janvier 2011
 
 806.15
 – autorisation d'organiser une exposition ou un
-marché de bétail
+marché de bétail, frais de traitement
 – autorisation de pratiquer la transhumance
 – autorisation d'exploitation d'un centre
 collecteur de sous-produits animaux
 – autres autorisations
 2.3.
+
+selon le tarif horaire
+(art. 1)
+Fr.
+100.–
+Fr.
+Fr.
+
+300.– à 600.–
+60.– à 200.–
+
+Fr.
+
+400.– / tonne
+
+– autorisation d'exploiter une animalerie
+
+Fr.
+
+300.– à 500.–
+
+Examen d'une demande d'expérience sur
+animaux
+– octroi d'une autorisation de pratiquer
+l'expérimentation animale
+
+Fr.
+
+100.–
 
 Elimination de sous-produits animaux:
 – prise en charge des sous-produits animaux en
@@ -234,30 +264,7 @@ Protection des animaux
 
 3.1
 
-Examen d'une demande d'expérience sur
-animaux
-– octroi d'une autorisation de pratiquer
-l'expérimentation animale
-
-Fr.
-Fr.
-
-60.– à 200.–
-100.–
-
-Fr.
-Fr.
-
-300.– à 600.–
-60.– à 200.–
-
-Fr.
-
-400.– / tonne
-
-Fr.
-
-100.–
+Autorisation d'exploiter une animalerie:
 
 – frais de traitement selon convention avec le
 SCAV VD
@@ -269,9 +276,7 @@ SCAV VD
 
 3.5.
 
-4.
-
-Rédaction d'une décision administrative:
+Contrôle ayant donné lieu à contestation:
 – frais d'enquête et de traitement
 – frais administratifs
 – frais de déplacement
@@ -306,13 +311,12 @@ Animaux trouvés:
 – frais d'enquête et de traitement
 – frais administratifs
 – frais de déplacement
-– émolument téléphonique
 
 tarif spécial
 
 Fr.
 
-100.–
+100.– à 300.–
 
 Fr.
 Fr.
@@ -353,14 +357,19 @@ Fr.
 30.–
 Fr.
 1.– / km
-Fr.
-2,30 / minute
-
-Vérifications métrologiques
-
 3
 
 806.15
+– émolument téléphonique
+
+2,30 / minute
+
+4.
+
+Vérifications métrologiques
+
+4.1.
+
 Émoluments de vérification
 
 4.2.
@@ -411,6 +420,10 @@ lors du contrôle des stations essence:
 
 4.2.3
 
+selon l'ordonnance sur les
+émoluments de vérification,
+du 23 novembre 2005
+
 Pour le déplacement, le transport du matériel et
 l'emploi des gaz de référence et d'étalonnage
 ainsi que l'utilisation de l'appareil mesureur de
@@ -453,26 +466,23 @@ Pour l'utilisation de la jauge étalon de 60 litres:
 
 4
 
-selon l'ordonnance sur les
-émoluments de vérification,
-du 23 novembre 2005
-
-4.1.
+Fr.
 
 Pour tous autres travaux, instruments et
 matériels nécessaires à la vérification:
-a. travaux
-b. frais de déplacement (véhicule léger)
 
 Fr.
 
 30.-
 
+806.15
+a. travaux
+b. frais de déplacement (véhicule léger)
+
 selon le tarif horaire (art. 1)
 Fr.
 1.– / km
 
-806.15
 c. frais de déplacement (véhicule lourd)
 
 Fr.
@@ -496,7 +506,7 @@ Police des chiens
 Intervention en cas d'agression et autres
 interventions en relation avec la dangerosité des
 chiens:
-– frais d'intervention
+– frais d'enquête et d'intervention
 selon le tarif horaire (art. 1)
 – frais de déplacement
 Fr.
@@ -602,20 +612,15 @@ Fr.
 Autorisations:
 – autorisation de pratiquer en qualité de
 médecin-vétérinaire
-– autorisation de pratiquer en qualité d'assistant
-avec diplôme étranger non reconnu équivalent
 
 Fr.
 
 400.– à 600.–
-
-Fr.
-
-150.–
-
 5
 
 806.15
+– autorisation de pratiquer en qualité d'assistant
+avec diplôme étranger non reconnu équivalent
 – autorisation de pratiquer en qualité de
 professionnel paravétérinaire
 – prolongation ou renouvellement d'une
@@ -628,6 +633,28 @@ vétérinaire
 pharmacie privée de vétérinaire
 – autorisation de remise de médicaments
 vétérinaires à des apiculteurs
+7.4.
+
+Blocs d'ordonnances vétérinaires:
+
+8.
+
+Importation
+
+8.1
+
+Importation d'animaux nécessitant des mesures
+de surveillance, mise en quarantaine:
+
+8.2.
+
+6
+
+Fr.
+
+150.–
+
+Fr.
 
 100.– à 300.–
 
@@ -653,66 +680,16 @@ Fr.
 
 15.– la pièce
 
-7.4.
-
-Blocs d'ordonnances vétérinaires:
-
-8.
-
-Importation
-
-8.1
-
-Mise en quarantaine annuelle pour l'importation
-de volaille, y compris les frais administratifs
-
-Fr.
-
-180.–
-
-Mise en quarantaine pour l'importation d'autres
-oiseaux:
-a. le mille
-b. mais au minimum
-c. frais administratifs
-
-Fr.
-Fr.
-Fr.
-
-10.60.30.-
-
-Importation d'animaux vivants nécessitant des
-mesures de surveillance:
-a. le premier animal
-b. les animaux suivants
-c. frais administratifs
-
-Fr.
-Fr.
-Fr.
-
-60.–
-10.–
-30.–
-
-8.2.
-
-8.3.
-
-6
-
-Fr.
-
-8.4.
-
-Contrôle vétérinaire officiel en cas d'importation:
 a. frais de traitement
 selon le tarif horaire (art. 1)
 b. frais administratifs
 Fr.
-30.–
-c. frais de déplacement
+30.Contrôle vétérinaire officiel en cas d'importation:
+a. frais de traitement
+selon le tarif horaire (art. 1)
+b. frais administratifs
+Fr.
+30.c. frais de déplacement
 Fr.
 1.– / km
 d. frais de prélèvement et de port
@@ -721,8 +698,12 @@ Fr.
 e. frais d'analyse
 selon tarif spécial
 
+8.3.
+8.4.
 9.
 
+Abrogé
+Abrogé
 Exportation:
 
 9.1
@@ -732,23 +713,28 @@ l'exportation de bovins
 
 Fr.
 
-16.-
-
 9.2
 
 établissement d'un certificat pour l'exportation
 
 Fr.
+Fr.
 
-60.-
+60.–
 
 9.3
 
+a. premier certificat
+b. certificats ultérieurs pour une même
+entreprise, ne nécessitant pas de nouveaux
+contrôles
 copie signée d'un certificat pour l'exportation
 
 Fr.
+Fr.
 
-10.-
+30.–
+10.–
 
 9.4
 
@@ -756,7 +742,7 @@ validation d'un certificat pour l'exportation
 
 Fr.
 
-30.-
+30.–
 
 9.5
 
@@ -779,6 +765,8 @@ selon tarif spécial
 
 Divers mandats pour tiers
 
+16.–
+
 806.15
 – frais d'analyse
 
@@ -786,7 +774,7 @@ Divers mandats pour tiers
 – frais administratifs
 – frais de déplacement
 
-Réductions
+Exceptions
 
 selon les tarifs pour le contrôle officiel des
 denrées alimentaires de l’Association des
@@ -815,8 +803,8 @@ contrôles ordinaires
 selon chiffre
 1.2
 
-Art. 3 Les émoluments fixés aux articles 1 et 2 peuvent être réduits selon les
-règles suivantes:
+Art. 316) 1Les émoluments fixés aux articles 1 et 2 peuvent être réduits selon
+les règles suivantes:
 – Lorsqu'un consommateur présente à l'analyse une marchandise dont il
 doute sérieusement de la qualité, le service décide des analyses à effectuer
 et facture un émolument compris entre 30 et 100 francs. Une appréciation
@@ -825,18 +813,22 @@ globale est communiquée, sans le détail des résultats d'analyse.
 prestations effectuées pour des associations de consommateurs, des
 institutions reconnues d'utilité publique ou dans d'autres situations
 particulières.
+2
 
+Les tarifs pour frais d'analyse mentionnés aux articles premier et 2 peuvent
+être majorés jusqu'à concurrence de 50% au cas où l'analyse présente des
+difficultés particulières en raison de la nature de l'échantillon.
 Abrogation du droit Art. 4
 en vigueur
 
 Sont abrogées les dispositions légales suivantes:
 
 - l'arrêté fixant les émoluments et les contributions perçus par le laboratoire
-cantonal, du 22 janvier 200316);
+cantonal, du 22 janvier 200317);
 - l'arrêté concernant les émoluments perçus par le service vétérinaire
-cantonal, du 12 novembre 200317);
+cantonal, du 12 novembre 200318);
 - le règlement concernant l'office de vérification en métrologie, du 23
-décembre 199818).
+décembre 199819).
 Entrée en vigueur
 
 Art. 5
@@ -852,9 +844,13 @@ neuchâteloise.
 
 16)
 
+er
+
+Teneur selon A du 21 décembre 2011 (FO 2011 N° 51) avec effet au 1 janvier 2012
 FO 2003 N° 8
-FO 2003 N° 88
 18)
+FO 2003 N° 88
+19)
 FO 1999 N° 1
 17)
 
