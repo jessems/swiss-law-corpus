@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "933.21"
 title: "Gesetz über die Fischerei"
 lang: "de"
-version: "2007-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/933.21/versions/315/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/933.21/versions/316/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19811"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Fischerei
 
-Vom 26. Januar 1995 (Stand 1. Januar 2007)
+Vom 26. Januar 1995 (Stand 1. Januar 2012)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -73,7 +73,7 @@ beschliesst:
 
 ###### § 8 Besatzmassnahmen
 
-<sup>1</sup> Besatzmassnahmen sind vorgängig dem Amt für Fischerei und Jagd zumelden. Vorbehalten bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder Fische und Krebse.
+<sup>1</sup> Besatzmassnahmen sind vorgängig dem Amt für Wald und Wild zu melden. Vorbehalten bleibt die Bewilligung des Bundes für das Einsetzen landes- oder standortfremder Fische und Krebse. \*
 
 <sup>2</sup> Ausserhalb des bundesrechtlichen Bewilligungsverfahrens ist der Einsatz einzuschränken oder zu verbieten, wenn dies zur Erhaltung lokaler Rassen oder zur Wahrung der nachhaltigen Nutzung notwendig ist.
 
@@ -81,11 +81,11 @@ beschliesst:
 
 ###### § 9 Grundlagenbeschaffung
 
-<sup>1</sup> Wer den Fisch- oder Krebsfang ausübt, hat seine Fangergebnisse, nach Gewässern und nach Fisch- und Krebsarten getrennt, dem Amt für Fischerei und Jagd mitzuteilen.
+<sup>1</sup> Wer den Fisch- oder Krebsfang ausübt, hat seine Fangergebnisse, nach Gewässern und nach Fisch- und Krebsarten getrennt, dem Amt für Wald und Wild mitzuteilen. \*
 
 <sup>2</sup> Keine Mitteilungspflicht besteht für die Freiangelfischerei, die Fischerei mit Tageskarte sowie die Fischerei in privaten Fischgewässern mit einer Nutzfläche von weniger als einer Hektare.
 
-<sup>3</sup> Die Markierung von Fischen und Krebsen bedarf einer Bewilligung des Amtes für Fischerei und Jagd. Der Fang markierter Tiere ist dem Amt umgehend zu melden.
+<sup>3</sup> Die Markierung von Fischen und Krebsen bedarf einer Bewilligung des Amtes für Wald und Wild. Der Fang markierter Tiere ist dem Amt umgehend zu melden. \*
 
 ###### § 10 Örtliche und zeitliche Fangeinschränkungen
 
@@ -164,7 +164,7 @@ beschliesst:
 
 <sup>2</sup> Die Eigentümer privater Fischereirechte an einem vom Kanton bewirtschafteten Gewässer haben sich nach Massgabe der Nutzfläche an den Betriebsaufwändungen der kantonalen Fischbrut- und Aufzuchtanlagen zu beteiligen. Eigene Vorleistungen sind angemessen zu berücksichtigen.
 
-<sup>3</sup> Private Fischbrut- und Aufzuchtanlagen werden vom Amt für Fischerei und Jagd beaufsichtigt.
+<sup>3</sup> Private Fischbrut- und Aufzuchtanlagen werden vom Amt für Wald und Wild beaufsichtigt. \*
 
 # 5. Vollzug
 
@@ -177,7 +177,7 @@ beschliesst:
 - c) die Bewilligung technischer Eingriffe im Sinne von Art. 8 des Bundesgesetzes sowie die Anordnung von Massnahmen für technische Anlagen im Sinne der Art. 9 und 10 des Bundesgesetzes;
 - d) die Information der Bevölkerung über die Pflanzen- und Tierwelt in Gewässern.
 
-<sup>2</sup> Das Amt für Fischerei und Jagd vollzieht die weitere Fischereigesetzgebung, sofern die Zuständigkeit nicht ausdrücklich einer anderen Behörde übertragen ist.
+<sup>2</sup> Das Amt für Wald und Wild vollzieht die weitere Fischereigesetzgebung, sofern die Zuständigkeit nicht ausdrücklich einer anderen Behörde übertragen ist. \*
 
 ###### § 19 Fischereikommission
 
@@ -214,7 +214,7 @@ wird mit Busse bestraft.
 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>3</sup> Jede rechtskräftige Verurteilung wegen Verletzung fischereirechtlicher Vorschriften ist dem Amt für Fischerei und Jagd mitzuteilen.
+<sup>3</sup> Jede rechtskräftige Verurteilung wegen Verletzung fischereirechtlicher Vorschriften ist dem Amt für Wald und Wild mitzuteilen. \*
 
 # 6. Schlussbestimmungen
 
@@ -244,19 +244,31 @@ GS 25, 77
 | 22.12.1998 | 01.01.1999 | § 19 Abs. 2 | geändert | GS 26, 191 |
 | 23.11.1999 | 01.01.2000 | § 19 Abs. 1 | geändert | GS 26, 471 |
 | 22.12.2006 | 01.01.2007 | § 22 Abs. 1 | geändert | GS 28, 635 |
+| 08.03.2011 | 01.01.2012 | § 8 Abs. 1 | geändert | GS 31, 77 |
+| 08.03.2011 | 01.01.2012 | § 9 Abs. 1 | geändert | GS 31, 77 |
+| 08.03.2011 | 01.01.2012 | § 9 Abs. 3 | geändert | GS 31, 77 |
+| 08.03.2011 | 01.01.2012 | § 17 Abs. 3 | geändert | GS 31, 77 |
+| 08.03.2011 | 01.01.2012 | § 18 Abs. 2 | geändert | GS 31, 77 |
+| 08.03.2011 | 01.01.2012 | § 22 Abs. 3 | geändert | GS 31, 77 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.01.1995 | 01.01.1995 | Erstfassung | GS 25, 77 |
+| § 8 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
+| § 9 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
+| § 9 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 14 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 14 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 16 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 17 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 18 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 18 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 19 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
 | § 19 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 22 Abs. 1 | 22.12.2006 | 01.01.2007 | geändert | GS 28, 635 |
+| § 22 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 
 [^1]: SR 923.0
 [^2]: BGS 111.1
