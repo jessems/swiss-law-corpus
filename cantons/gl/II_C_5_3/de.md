@@ -3,51 +3,67 @@ jurisdiction: "GL"
 number: "II C/5/3"
 title: "Beschluss über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/32832/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/32834/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6725"
 format: "pdf"
 ---
 
-Kanton Glarus
-1995
-
 II C/5/3
-
 Beschluss über die Entschädigung des Kantonsarztes,
 des Kantonsapothekers, des Dienstchefs des
 Koordinierten Sanitätsdienstes und der Bezirksärzte
-(Erlassen vom Regierungsrat am 24. August 2010)
+Vom 6. September 2011 (Stand 1. Januar 2012)
 
+(Erlassen vom Regierungsrat am 6. September 2011)
 Art. 1
+
 Grundsatz
+
 1
 
-Der Kantonsarzt, der Dienstchef des Koordinierten Sanitätsdienstes (DC
-KSD) und die Bezirksärzte beziehen für ihre amtlichen Tätigkeiten eine Entschädigung.
-2 Die Entschädigung der amtlichen Tätigkeiten des Kantonsapothekers richtet sich nach der geltenden Verwaltungsvereinbarung mit dem Kanton
-Schwyz betreffend Aufträge an die Schwyzer Kantonsapothekerin oder
-deren Stellvertreter/Stellvertreterin im Bereich der Heilmittelkontrolle.
-Art. 2
-Entschädigung
-1 Die Entschädigung des Kantonsarztes beträgt jährlich 80 000 Franken. Die
-
-Bezirksärzte beziehen eine jährliche Entschädigung von je 2300 Franken.
-2 Die Entschädigung des DC KSD beträgt jährlich 13 700 Franken.
-3 Ist der Kantonsarzt zugleich Bezirksarzt oder DC KSD, so bezieht er beide
-
-Entschädigungen.
-Art. 3
-Spesen
-Bezüglich Spesenentschädigung gilt die Personalverordnung.
-Art. 4
-Teuerungszulagen
-Die in Artikel 2 festgesetzten Entschädigungen basieren auf dem Landesindex der Konsumentenpreise von 100 Punkten (Basis: Jahresdurchschnitt
-2009).
-Art. 5
-Inkrafttreten, Aufhebung bisherigen Rechts
-1 Dieser Beschluss tritt rückwirkend auf den 1. Januar 2010 in Kraft.
+Die Entschädigung der amtlichen Tätigkeiten des Kantonsarztes sowie des
+Dienstchefs des Koordinierten Sanitätsdienstes (DC KSD) richtet sich nach
+der Vereinbarung zwischen dem Kanton Graubünden und dem Kanton Glarus betreffend die Aufgabenerfüllung des Graubündner Kantonsarztes für
+das Hoheitsgebiet des Kantons Glarus im Bereich des Vollzugs der Krankenversicherungsgesetzgebung, der Bewilligungen von Substitutionstherapien, in gesundheitspolizeilichen und epidemiologischen Angelegenheiten
+und als Verantwortlicher für den Glarner Koordinierten Sanitätsdienst.
 2
+Die Bezirksärzte beziehen für ihre amtlichen Tätigkeiten eine Entschädigung.
+3
+Die Entschädigung der amtlichen Tätigkeiten des Kantonsapothekers richtet sich nach der Verwaltungsvereinbarung mit dem Kanton Schwyz betreffend Aufträge an die Schwyzer Kantonsapothekerin oder deren Stellvertreter
+/ Stellvertreterin im Bereich der Heilmittelkontrolle.
+Art. 2
 
-Der Beschluss vom 24. Oktober 1994 über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte wird damit aufgehoben.
-24. 8. 2010 – 35
+Entschädigung
+
+1
+
+Die Bezirksärzte beziehen eine jährliche Entschädigung von je 2300 Franken.
+Art. 3
+
+Spesen
+
+1
+
+Bezüglich Spesenentschädigung für die Tätigkeit gemäss Artikel 1 Absatz 2 gilt die Personalverordnung.
+Art. 4
+
+Teuerungszulagen
+
+1
+
+Die in Artikel 2 festgesetzte Entschädigung basiert auf dem Landesindex
+der Konsumentenpreise von 100 Punkten (Basis: Jahresdurchschnitt 2009).
+Art. 5
+
+Inkrafttreten, Aufhebung bisherigen Rechts
+
+1
+
+Dieser Beschluss tritt am 1. Januar 2012 in Kraft.
+2
+Der Beschluss vom 24. August 2010 über die Entschädigung des Kantonsarztes, des Kantonsapothekers, des Dienstchefs des Koordinierten Sanitätsdienstes und der Bezirksärzte wird damit aufgehoben.
+
+SBE XII/3 186
+
+1
