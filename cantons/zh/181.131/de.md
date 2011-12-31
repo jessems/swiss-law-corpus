@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/181.131-071.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/181.131-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -768,7 +768,9 @@ Die Kirchenpflegen und der Kirchenrat erstellen ihre Jahresberichte über das Ja
 
 <sup>3</sup> Die zu Beginn des Jahres 2012 bestehenden Restbuchwerte von der Abschreibung unterstehenden Positionen des Verwaltungsvermögens werden linear abgeschrieben. Die Abschreibung erfolgt über eine Dauer von mindestens fünf und höchstens acht Jahren. Kirchenpflegen und Kirchenrat legen die Dauer im Einzelfall fest.
 
-<sup>4</sup> Die Anlagebuchhaltung gemäss § 19 Abs. 2 und § 48 Abs. 2 ist bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung zu erstellen.
+<sup>4</sup> Ergibt die Abschreibung nach Abs. 3 eine übermässige Belastung für eine Kirchgemeinde, für den Finanzausgleichsfonds, soweit eine Kirchgemeinde aus diesem Leistungen bezieht, oder für die Zentralkasse, so kann der Kirchenrat die Abschreibungsdauer im Einzelfall auf höchstens 20 Jahre verlängern.[^6]
+
+<sup>5</sup> Die Anlagebuchhaltung gemäss § 19 Abs. 2 und § 48 Abs. 2 ist bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung zu erstellen.
 
 ###### § 86 Beiträge an die Zentralkasse
 
@@ -796,7 +798,7 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 ###### § 91 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2011 in Kraft[^6].
+Diese Verordnung tritt am 1. Januar 2011 in Kraft[^7].
 
 <sup>2226</sup>
 
@@ -805,4 +807,5 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft[^6].
 [^3]: LS 181.10.
 [^4]: LS 180.1.
 [^5]: LS 180.11.
-[^6]: ABl 2010, 2204 und.
+[^6]: Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl 2011, 3423). In Kraft seit 1. Januar 2012.
+[^7]: ABl 2010, 2204 und.
