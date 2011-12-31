@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/127497/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ festgelegt:
 a. Höhe der Arbeitslosigkeit in der Gemeinde,
 b. Ausländeranteil der Gemeinde,
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 1
 
@@ -130,7 +130,7 @@ für die Abfindungsdauer,
 c. die Weiterausrichtung des Lohnes gemäss § 99 Abs. 4 und 5 der
 Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)3,
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 3
 
@@ -216,7 +216,7 @@ den, gelten als Mehrlektionen. Es dürfen höchstens sechs Mehrlektionen pro Woc
 2 Die Vergütung für Mehrlektionen darf pro Jahreslektion 1/28 des
 Jahresgrundlohns der unterrichteten Schulstufe nicht übersteigen.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 5
 
@@ -299,7 +299,7 @@ Haus-, Erziehungs- und Betreuungsarbeit, sofern dieselbe Zeitspanne nicht bereit
 den Schuldienst geltend gemacht werden. Spätere Eingaben werden
 nicht mehr berücksichtigt.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 7
 
@@ -354,6 +354,11 @@ Lehrpersonalverordnung (LPVO)
 
 412.311
 
+§ 19 a.39 1 Lehrpersonen sowie Schulleiterinnen und Schulleiter Verpflegungserhalten entsprechend ihrem Beschäftigungsgrad als Beitrag an die zulage
+Mittagsverpflegung bei einem Vollpensum eine monatliche Zulage
+von Fr. 100. Die Regelungen des Regierungsrates auf der Grundlage
+von § 69 Abs. 3 VVO gelten sinngemäss.
+2 Vikarinnen und Vikare erhalten die Zulage anteilmässig.
 § 20. 1 Die Gemeinden vergüten den Lehrpersonen sowie Schul- Dienstliche
 leiterinnen und Schulleitern den Ersatz notwendiger dienstlicher Aus- Auslagen
 lagen.34
@@ -381,16 +386,17 @@ im Schuljahr statt, in dem die Lehrperson in der Stufe 3 oder höher
 eingestuft ist. Sie kann ausnahmsweise früher durchgeführt werden.
 Im letzten Schuljahr vor der Alterspensionierung kann die Lehrperson
 auf die Mitarbeiterbeurteilung verzichten.35
-2 Eine Mitarbeiterbeurteilung mit der Qualifikation «Ungenügend» wird spätestens nach einem Jahr überprüft.
-3 Die Schulpflege16 kann für die Mitarbeiterbeurteilung Fachpersonen beiziehen.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 9
 
 412.311
 
 Lehrpersonalverordnung (LPVO)
+
+2 Eine Mitarbeiterbeurteilung mit der Qualifikation «Ungenügend» wird spätestens nach einem Jahr überprüft.
+3 Die Schulpflege16 kann für die Mitarbeiterbeurteilung Fachpersonen beiziehen.
 
 Lohnerhöhung
 und
@@ -429,7 +435,6 @@ statt. Über Abweichungen vom Stundenplan und die Einstellung des
 Unterrichts sowie über den Abtausch von Unterrichtslektionen zwischen Lehrpersonen entscheidet
 a. die Schulpflege auf Gesuch ganzer Schulen,
 b. die Schulleitung auf Gesuch einzelner Lehrpersonen.
-2 Die Gesuche sind in der Regel spätestens 14 Tage vor der geplanten Abweichung einzureichen.
 
 10
 
@@ -437,6 +442,7 @@ Lehrpersonalverordnung (LPVO)
 
 412.311
 
+2 Die Gesuche sind in der Regel spätestens 14 Tage vor der geplanten Abweichung einzureichen.
 3 Fehlt eine Lehrperson unvorhergesehen an einer Klasse, übernehmen die anderen Lehrpersonen oder die Schulleitung im Rahmen
 ihres Pensums die Stellvertretung, bis ein Ersatz zur Verfügung steht.
 Die Wochenlektionenzahl der betroffenen Klasse kann angemessen
@@ -469,11 +475,8 @@ a. Urlaub von mehr als einer Woche auf Antrag der Schulpflege,
 b. Urlaub gemäss §§ 87–90 und 98 VVO35 auf Antrag der Gemeinde.
 3 Die Bildungsdirektion entscheidet auf Antrag der Gemeinde über
 die Auferlegung der Stellvertretungskosten.
-§ 29.16 1 Für die Bewilligung von unbezahltem Urlaub ist die Unbezahlter
-Urlaub
-Gemeinde zuständig. Die Stellvertretung muss gewährleistet sein.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 11
 
@@ -481,6 +484,11 @@ Gemeinde zuständig. Die Stellvertretung muss gewährleistet sein.
 
 Lehrpersonalverordnung (LPVO)
 
+Unbezahlter
+Urlaub
+
+§ 29.16 1 Für die Bewilligung von unbezahltem Urlaub ist die
+Gemeinde zuständig. Die Stellvertretung muss gewährleistet sein.
 2 Der auf den unbezahlten Urlaub entfallende Schulferienanteil
 gemäss § 18 wird auf ganze Besoldungstage abgerundet und an die
 Dauer der Lohnsistierung angerechnet.35
@@ -570,7 +578,7 @@ den monatlichen Lohn für kürzere Einsätze bewilligen. Vikarinnen
 und Vikare ohne Lehrdiplom für die Volksschule erhalten den monatlichen Lohn37
 a. zu 100% mit Lehrdiplom für die Sekundarstufe II,
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 13
 
@@ -645,7 +653,7 @@ einen halben Monat. Die Lohnnachzahlung berechnet sich auf der
 Grundlage des aktuellen Lohns und des Beschäftigungsgrads am
 31. Juli 2011 und ist BVK-versichert, sofern ein Versicherungsverhältnis besteht.
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 15
 
@@ -738,7 +746,11 @@ Kraft seit 1. August 2011.
 Kraft seit 1. August 2011.
 38 Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731).
 In Kraft seit 1. August 2011.
-1. 7. 11 - 73
+39 Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
+Kraft seit 1. Januar 2012.
+40 Fassung gemäss RRB vom 2. November 2011 (OS 67, 11; ABl 2011, 3236). In
+Kraft seit 1. Januar 2012.
+1. 1. 12 - 75
 
 17
 
@@ -746,8 +758,8 @@ In Kraft seit 1. August 2011.
 
 Lehrpersonalverordnung (LPVO)
 
-Anhang zur Lehrpersonalverordnung33
-A. Lohnskala (§§ 14–29 d)
+Anhang zur Lehrpersonalverordnung
+A. Lohnskala (§§ 14–29 d)40
 
 2. Lohnmaximum
 
@@ -802,187 +814,173 @@ in Franken
 2
 1
 
-118 081
-116 916
-115 750
-114 586
-113 420
-112 651
-111 881
-110 714
-109 550
-108 383
-107 220
-106 051
-104 887
-103 722
-102 558
-101 392
-100 226
-97 509
-95 580
-92 860
-90 142
-87 422
-84 704
-81 983
-79 265
-76 547
-73 828
-
-135 723
-134 385
-133 046
-131 708
-130 370
-129 030
-127 691
-126 351
-125 010
-123 673
-122 334
-120 993
-119 654
-118 315
-116 974
-115 636
-114 297
-111 962
-108 836
-105 711
-102 584
-99 459
-96 336
-93 999
-90 873
-87 746
-84 624
-
-145 010
-143 578
-142 147
-140 716
-139 284
-137 853
-136 424
-134 992
-133 560
-132 130
-130 698
-129 267
-127 835
-126 407
-124 975
-123 544
-122 112
-118 772
-115 433
-112 095
-109 547
-106 208
-102 868
-99 530
-96 191
-93 641
-90 302
-
-155 105
-153 575
-152 046
-150 515
-148 985
-147 453
-145 922
-144 392
-142 859
-141 329
-139 799
-138 269
-136 738
-135 207
-133 678
-132 147
-130 617
-127 045
-123 472
-119 899
+118 671
+117 501
 116 329
-112 758
-109 977
-106 404
-102 836
-99 262
-95 690
+115 159
+113 987
+113 214
+112 440
+111 268
+110 098
+108 925
+107 756
+106 581
+105 411
+104 241
+103 071
+101 899
+100 727
+97 997
+96 058
+93 324
+90 593
+87 859
+85 128
+82 393
+79 661
+76 930
+74 197
 
-166 062
-164 422
-162 782
-161 143
-159 504
-157 868
-156 229
-154 589
-152 949
-151 311
-149 673
-148 034
-146 395
-144 758
-143 118
-141 479
-139 839
-136 017
-132 191
-128 369
-124 546
-120 721
-116 898
-113 076
-110 040
-106 218
-102 393
+136 402
+135 057
+133 711
+132 367
+131 022
+129 675
+128 329
+126 983
+125 635
+124 291
+122 946
+121 598
+120 252
+118 907
+117 559
+116 214
+114 868
+112 522
+109 380
+106 240
+103 097
+99 956
+96 818
+94 469
+91 327
+88 185
+85 047
 
-alt 332
-alt 231
-alt 130
+145 735
+144 296
+142 858
+141 420
+139 980
+138 542
+137 106
+135 667
+134 228
+132 791
+131 351
+129 913
+128 474
+127 039
+125 600
+124 162
+122 723
+119 366
+116 010
+112 655
+110 095
+106 739
+103 382
+100 028
+96 672
+94 109
+90 754
 
-71 110
-68 393
-65 672
+155 881
+154 343
+152 806
+151 268
+149 730
+148 190
+146 652
+145 114
+143 573
+142 036
+140 498
+138 960
+137 422
+135 883
+134 346
+132 808
+131 270
+127 680
+124 089
+120 499
+116 911
+113 322
+110 527
+106 936
+103 350
+99 758
+96 168
 
-81 500
-78 377
-75 254
+166 892
+165 244
+163 596
+161 949
+160 302
+158 657
+157 010
+155 362
+153 714
+152 068
+150 421
+148 774
+147 127
+145 482
+143 834
+142 186
+140 538
+136 697
+132 852
+129 011
+125 169
+121 325
+117 482
+113 641
+110 590
+106 749
+102 905
 
-86 963
-83 627
-80 287
+–1
 
-92 116
-88 544
+71 466
 
-98 570
-94 745
+81 908
+
+87 398
 
 412.311
 
 Lehrpersonalverordnung (LPVO)
 
-B. Zulagen, Ansätze33
+B. Zulagen, Ansätze40
 1
 
 Es werden folgende Zulagen ausgerichtet:
 a. An Lehrpersonen, die auf der Primarstufe zweiklassige Klassen
 mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung unterrichten, und an Lehrpersonen, die auf der
 Sekundarstufe mehrklassige Klassen mit mindestens einem Drittel der Klassengrösse gemäss Volksschulverordnung unterrichten,
-jährlich Fr. 3339,
+jährlich Fr. 3356,
 b. an Lehrpersonen, die auf der Primarstufe mindestens dreiklassige
 Klassen mit mindestens einem Drittel der Klassengrösse gemäss
-Volksschulverordnung unterrichten, jährlich Fr. 6678,
-c. an Handarbeitslehrpersonen mit Unterricht an zwei- oder mehrklassigen Klassen, je Jahreslektion Fr. 119.25.
+Volksschulverordnung unterrichten, jährlich Fr. 6712,
+c. an Handarbeitslehrpersonen mit Unterricht an zwei- oder mehrklassigen Klassen, je Jahreslektion Fr. 119.85.
 2 Vikarinnen und Vikare erhalten die Zulagen anteilmässig.
 
-C. Vikariate, Lektionenansatz33
+C. Vikariate, Lektionenansatz40
 1
 
 Vikarinnen und Vikare mit Lehrdiplom erhalten folgenden Lohn:
@@ -1002,58 +1000,23 @@ f. Lehrperson und Fachlehrperson
 an Aufnahmeklassen der Primarstufe
 g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie
 Fachlehrpersonen an Einschulungs- und Kleinklassen der Primarstufe
-1. 7. 11 - 73
+
+1. 1. 12 - 75
 
 Lohn pro Unterrichtslektion
 in Franken
 Jahr
-Jahr
-ab Jahr
-2011
 2012
-2013
 
-80.08*
+83.68*
+78.78
+84.06
+81.16
+84.06
+84.06
 
-83.27*
+84.06
 
-86.45*
-
-75.39
-
-78.39
-
-81.39
-
-80.44
-
-83.64
-
-86.86
-
-77.66
-
-80.76
-
-83.86
-
-80.44
-
-83.64
-
-86.86
-
-80.44
-
-83.64
-
-86.86
-
-80.44
-
-83.64
-
-86.86
 19
 
 412.311
@@ -1075,41 +1038,15 @@ in Schulischer Heilpädagogik
 Lohn pro Unterrichtslektion
 in Franken
 Jahr
-Jahr
-ab Jahr
-2011
 2012
-2013
 
-88.60
+92.50
+92.50
+92.50
 
-92.04
+92.50
 
-92.04
-
-88.60
-
-92.04
-
-92.04
-
-88.60
-
-92.04
-
-92.04
-
-88.60
-
-92.04
-
-92.04
-
-94.81
-
-98.49
-
-98.49
+98.98
 
 * Lohn pro Unterrichtsstunde
 2 Vikarinnen und Vikare ohne Lehrdiplom für die Volksschule erhalten den Lektionenansatz gemäss Abs. 137
