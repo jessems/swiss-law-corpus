@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10"
 title: "Loi sur les allocations familiales"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170641/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/170642/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30966"
 format: "pdf"
 ---
@@ -109,19 +109,17 @@ pour enfant est versée jusqu'à l'âge de 20 ans.
 Art. 7A (13) L'allocation de formation professionnelle
 L'allocation de formation professionnelle est une prestation mensuelle; elle est octroyée à partir du mois qui suit celui au cours duquel l'enfant atteint l'âge de 16 ans jusqu'à la fin de sa
 formation, mais au plus tard jusqu'à la fin du mois au cours duquel il atteint l'âge de 25 ans.
-Art. 8 (13) Montants des allocations
-1 L'allocation de naissance ou d'accueil est de 1 000 F.
+Art. 8 (18) Montants des allocations
+1 L'allocation de naissance ou d'accueil est de 2 000 F.
 2 L'allocation pour enfant est de :
-a) 200 F par mois pour l'enfant jusqu'à 16 ans;
-b) 250 F par mois pour l'enfant de 16 à 20 ans.
-3 L'allocation de formation professionnelle est de 250 F par mois.
+a) 300 F par mois pour l'enfant jusqu'à 16 ans;
+b) 400 F par mois pour l'enfant de 16 à 20 ans.
+3 L'allocation de formation professionnelle est de 400 F par mois.
 4 Pour le troisième enfant donnant droit aux allocations et chacun des enfants suivants :
 a) le montant figurant à l'alinéa 1 est augmenté de 1 000 F;
 b) les montants figurant aux alinéas 2 et 3 sont augmentés de 100 F.
 5 Le Conseil d'Etat précise par règlement la prise en considération des enfants donnant droit aux augmentations prévues à l'alinéa 4.
-6 En application de l'article 5, alinéa 3, de la loi fédérale, le Conseil d'Etat indexe par règlement les montants des alinéas 2 et 3 au même terme que le Conseil fédéral adapte les rentes
-de l'assurance-vieillesse et survivants (AVS), à condition que l'indice suisse des prix à la consommation ait augmenté d'au moins 5 points depuis la date à laquelle les montants ont été
-fixés pour la dernière fois.
+6 Les montants des alinéas 1, 2 et 3 sont indexés chaque année en fonction de l’indice genevois des prix à la consommation.
 Art. 9 (13)
 Art. 10(13) Début et fin du droit
 1 Les allocations sont versées dès le premier jour du mois au cours duquel le droit a pris naissance et jusqu'à la fin du mois dans lequel le droit s'éteint.
@@ -174,8 +172,8 @@ Art. 13(6) Organes d’application
 La loi sur les allocations familiales est appliquée par les différentes caisses d’allocations familiales et par le fonds cantonal de compensation des allocations familiales.
 
 Chapitre II Caisses d’allocations familiales privées
-
 Art. 14 Caisses professionnelles et interprofessionnelles
+
 1 Une caisse d’allocations familiales professionnelle ou interprofessionnelle est autorisée à appliquer la présente loi :
 a) si elle est créée par une ou plusieurs associations professionnelles ou interprofessionnelles organisées corporativement selon les règles du code civil ou du code des
 obligations suisses;
@@ -263,6 +261,7 @@ Dans la mesure où l’article 24 n’en dispose pas autrement, le changement de
 survivants, applicable par analogie.
 
 Titre V Couverture financière
+
 Art. 26(13) Principe
 1 A l'exclusion des prestations versées par la caisse d'allocations familiales pour personnes sans activité, les allocations familiales sont financées par :
 a) les contributions des employeurs;
@@ -273,9 +272,9 @@ Art. 27(6) Contributions
 personnes dépendantes de l’établissement stable qu’ils possèdent dans le canton.
 2 Les personnes de condition indépendante et les salariés d’un employeur non tenu de cotiser à l’assurance-vieillesse et survivants paient la contribution fixée en pour-cent des revenus
 soumis à cotisations dans l’assurance-vieillesse et survivants jusqu’à un montant maximum de 243 000 F par année.
-3 Le taux de contribution est identique pour les employeurs, les indépendants et les salariés d'un employeur exempt de l'AVS, qu'ils soient affiliés auprès d'une caisse d'allocations
-familiales privée ou publique. Ce taux est fixé chaque année, en novembre, par le Conseil d'Etat, de manièreà couvrir, l'année suivante, les frais découlant de l'application de la
-présente loi. Il correspond au moins à 1,3% et au plus à 2,5% des revenus soumis à cotisation.(13)
+3 Le taux de contribution est identique pour les employeurs, les indépendants et les salariés d’un employeur exempt de l’AVS, qu’ils soient affiliés auprès d’une caisse d’allocations
+familiales privée ou publique. Ce taux est fixé chaque année, en novembre, par le Conseil d’Etat, de manière à couvrir l’année suivante, les frais découlant de l’application de la
+présente loi. Il correspond au moins à 1,3% et au plus à 3% des revenus soumis à cotisation.(18)
 4 Les contributions versées aux caisses d'allocations familiales sont affectées exclusivement :
 a) au paiement des allocations familiales, à l'exception des prestations versées aux personnes sans activité lucrative et aux personnes dans le besoin;
 b) à la compensation des charges effectuée par le fonds cantonal de compensation des allocations familiales;
@@ -342,8 +341,8 @@ de la procédure.
 Art. 38A(16) Recours et action
 1 Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de
 la Cour de justice, dans un délai de 30 jours à partir de leur notification.
-
 2 La chambre des assurances sociales de la Cour de justice, saisie par la voie d’action directe, statue sur les différends entre caisses d’allocations familiales relatifs à l’application de la
+
 présente loi.
 Art. 38B(9) Révision et reconsidération
 1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si le bénéficiaire ou les caisses, respectivement le fonds cantonal de
@@ -467,11 +466,13 @@ L sur les allocations familiales
 02.07.2010
 26.09.2010
 01.01.2011
+23.06.2011
 
 01.01.2011
 31.08.2010
 01.01.2011
 01.01.2011
+01.01.2012
 
 Modifications et commentaire :
 a. ad 2/1b, 28 : (entrée en vigueur différée)
@@ -496,3 +497,4 @@ a. : 9, 31/7, 42
 15. n.t. : 15, 16/1, 16/2, 17/3
 16. n.t. : 38A, 38D/3
 17. n.t. : rectification selon 7C/1, B 2 05 (15/2, 16/2)
+18. n.t. : 8, 27/3
