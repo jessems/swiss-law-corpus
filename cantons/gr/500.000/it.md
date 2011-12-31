@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "500.000"
 title: "Gesetz über das Gesundheitswesen des Kantons Graubünden"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/45915/it"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/45916/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8571"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ nosciuti della scienza, dell'etica e dell'economicità.
 
 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
 in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.1.2011
+1.1.2012
 
 1
 
@@ -108,7 +108,7 @@ in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 2
 
-1.1.2011
+1.1.2012
 
 Legge sull'igiene pubblica
 
@@ -161,7 +161,7 @@ in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 5) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.1.2011
+1.1.2012
 
 3
 
@@ -226,7 +226,7 @@ vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 4
 
-1.1.2011
+1.1.2012
 
 Legge sull'igiene pubblica
 
@@ -274,7 +274,7 @@ vigore il 1° apr. 2006 con DG del 14 mar. 2006
 5) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° lug. 2006 con DG del 14 mar. 2006
-1.1.2011
+1.1.2012
 
 5
 
@@ -333,7 +333,7 @@ referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
 
 6
 
-1.1.2011
+1.1.2012
 
 Legge sull'igiene pubblica
 
@@ -374,6 +374,8 @@ curante. E' garantito il diritto alla protezione della loro personalità.
 Essi hanno diritto di essere informati in modo opportuno e adeguato dal
 medico curante circa lo stato patologico, il significato terapeutico delle
 misure previste e le prospettive di guarigione.
+3 5)
+Essi hanno diritto a un'adeguata assistenza spirituale ospedaliera.
 1
 
 1) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
@@ -386,15 +388,20 @@ in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 popolare è riuscito; il Popolo grigionese ha accettato la legge il 25 nov. 2007;
 posto in vigore il 1° mar. 2008 con DG del 29 gen. 2008
 4) Abrogazione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
-1.1.2011
+5) Introduzione giusta art. 47, n. 2 della legge sulla cura degli ammalati;
+CSC 506.000; entrata in vigore il 1° gennaio 2012
+1.1.2012
 
 7
 
 500.000
 
-Autopsia
-
 Legge sull'igiene pubblica
+4 1)
+I malati incurabili e le persone in fin di vita hanno diritto a una cura e
+un accompagnamento adeguati.
+
+Autopsia
 
 Art. 21
 1
@@ -404,7 +411,7 @@ prossimi vi si sono opposti.
 2
 Restano riservate speciali disposizioni del Dipartimento e del medico
 cantonale in caso di sospetto di malattia trasmissibile nonché l'autopsia
-secondo le norme della legge sulla giustizia penale 1) e dei suoi atti
+secondo le norme della legge sulla giustizia penale 2) e dei suoi atti
 legislativi accessori.
 Art.
 
@@ -419,16 +426,16 @@ b) Assegnazione
 o ritenzione contro la volontà del
 colpito
 
-22 2)
+22 3)
 
-Art. 22a 3)
+Art. 22a 4)
 1
 Il presidente del tribunale distrettuale giudica l'ammissibilità del prelievo
 di tessuti e cellule rigenerabili da persone incapaci di discernimento o
 minorenni.
-2 4)
+2 5)
 Per la procedura fanno stato le disposizioni Codice di procedura
-civile 5) concernenti la procedura sommaria.
+civile 6) concernenti la procedura sommaria.
 Art. 23
 Il ricovero volontario in una clinica psichiatrica richiede un certificato
 medico e il consenso scritto del paziente.
@@ -436,35 +443,38 @@ Art. 24
 1
 Contro la loro volontà i malati psichici possono essere assegnati o trattenuti soltanto giusta le disposizioni sulla privazione della libertà a scopo
 di assistenza.
-2
-Restano riservate le norme del codice penale 6) e la legge sulla giustizia
-penale nonché i suoi atti legislativi accessori.
 
-1) CSC 350.000
-2) Abrogazione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
+1) Introduzione
 
+giusta art. 47, n. 2 della legge sulla cura degli ammalati;
+CSC 506.000; entrata in vigore il 1° gennaio 2012
+2) CSC 350.000
+3) Abrogazione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
 referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
 25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
-3) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
+4) Introduzione giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il
 referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
 25 nov. 2007; posta in vigore il 1° mar. 2008 con DG del 29 gen. 2008
-4) Testo giusta numero 4 dell'appendice LACPC, FUC 2010, 2524; entrato in
+5) Testo giusta numero 4 dell'appendice LACPC, FUC 2010, 2524; entrato in
 vigore il 1° gennaio 2011
-5) RS 272
-6) RS 311.0
+6) RS 272
 
 8
 
-1.1.2011
+1.1.2012
 
 Legge sull'igiene pubblica
 
 500.000
 
+Restano riservate le norme del codice penale 1) e la legge sulla giustizia
+penale nonché i suoi atti legislativi accessori.
+
+2
+
 Art. 25
-1 2)
-L'esercizio di cliniche e ospedali pubblici e privati richiede Obbligo di 1)
-autorizzazione
+3)L'esercizio di cliniche e ospedali pubblici e privati richiede Obbligo di
+autorizzazione 2)
 un'autorizzazione.
 2
 L'autorizzazione viene rilasciata se la direzione e i collaboratori comprovano di possedere le necessarie capacità professionali, se sono disponibili
@@ -473,13 +483,15 @@ durante l'orario di apertura.
 3
 Se questi presupposti non esistono più, l'autorizzazione viene revocata
 dopo ammonimento infruttuoso.
+1
+
 Art. 26
 In casi urgenti le cliniche e gli ospedali privati sono obbligati a prestare Obbligo di assistenza di cliniche
 assistenza medica a chiunque.
-e ospedali privati 3)
+e ospedali privati 4)
 
 Art. 27
-1 4)
+1 5)
 Laboratori
 In caso di necessità il Cantone può costruire e gestire laboratori.
 pubblici
@@ -487,39 +499,40 @@ pubblici
 Esso può partecipare a simili istituzioni oppure appoggiarne con sussidi
 la costruzione e l'esercizio.
 Art. 28
-1 5)
+1 6)
 La costruzione e l'esercizio di laboratori privati, nonché di istituti di Istituzioni private
 medicina richiedono un'autorizzazione.
 2
 L'autorizzazione viene rilasciata, se la direzione e i collaboratori comprovano di essere in possesso delle necessarie capacità professionali, se
-sono a disposizione le attrezzature richieste e se è garantita un'impeccabile
-conduzione dell'esercizio.
-3
-Se questi presupposti vengono meno, l'autorizzazione viene revocata
-dopo ammonimento infruttuoso.
 
-1) Testo giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il referendum
-
-popolare è riuscito; il Popolo grigionese ha accettato la legge il 25 nov. 2007;
-posto in vigore il 1° mar. 2008 con DG del 29 gen. 2008
+1) RS 311.0
 2) Testo giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il referendum
+
 popolare è riuscito; il Popolo grigionese ha accettato la legge il 25 nov. 2007;
 posto in vigore il 1° mar. 2008 con DG del 29 gen. 2008
 3) Testo giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il referendum
 popolare è riuscito; il Popolo grigionese ha accettato la legge il 25 nov. 2007;
 posto in vigore il 1° mar. 2008 con DG del 29 gen. 2008
-4) Testo giusta art. 25 n. 1 della legge sugli istituti di formazione in campo
+4) Testo giusta DGC del 19 apr. 2007, 1737; PGC 2006/2007, 1038; il referendum
+popolare è riuscito; il Popolo grigionese ha accettato la legge il 25 nov. 2007;
+posto in vigore il 1° mar. 2008 con DG del 29 gen. 2008
+5) Testo giusta art. 25 n. 1 della legge sugli istituti di formazione in campo
 sanitario e sociale; CSC 432.000
-5) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
+6) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.1.2011
+1.1.2012
 
 9
 
 500.000
 
 Legge sull'igiene pubblica
+sono a disposizione le attrezzature richieste e se è garantita un'impeccabile
+conduzione dell'esercizio.
+3
+Se questi presupposti vengono meno, l'autorizzazione viene revocata
+dopo ammonimento infruttuoso.
 
 V.
 
@@ -532,7 +545,6 @@ revoca
 
 Rinnovo
 dell'autorizzazione
-Annotazioni
 
 Offerte di servizi stazionari per la cura e l'assistenza di
 pazienti lungodegenti e persone anziane nonché per la
@@ -564,8 +576,6 @@ L'autorità competente per il rilascio dell'autorizzazione può verificare in
 qualsiasi momento l'adempimento dei presupposti per l'autorizzazione.
 Art. 28c 4)
 Il rinnovo dell'autorizzazione può essere vincolato a condizioni.
-Art. 28d 5)
-Per ogni persona bisognosa di cure i responsabili della cura e dell'assistenza devono fare delle annotazioni, le quali contengano l'essenziale
 
 1) Introduzione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
 2) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
@@ -574,28 +584,30 @@ Per ogni persona bisognosa di cure i responsabili della cura e dell'assistenza d
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
 3) Introduzione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
 4) Introduzione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
-5) Introduzione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
 
 10
 
-1.1.2011
+1.1.2012
 
 Legge sull'igiene pubblica
 
 500.000
 
+Art. 28d 1)
+Per ogni persona bisognosa di cure i responsabili della cura e dell'assi- Annotazioni
+stenza devono fare delle annotazioni, le quali contengano l'essenziale
 circa la cura e l'assistenza. Le annotazioni devono essere conservate per
 almeno 10 anni.
 
 VI.
 
-Professioni dell'igiene pubblica 1)
+Professioni dell'igiene pubblica 2)
 
 1.
 
-DISPOSIZIONI GENERALI 2)
+DISPOSIZIONI GENERALI 3)
 
-Art. 29 3)
+Art. 29 4)
 1
 Il trattamento secondo la medicina tradizionale di malattie, ferite, handi- Obbligo di
 cap o altri disturbi della salute a proprio rischio o, assumendosi la autorizzazione
@@ -619,35 +631,32 @@ n) infermiera;
 o) fisioterapista;
 p) podologo;
 q) psicoterapeuta.
-3
-Per la protezione della salute pubblica il Governo può sottoporre all'obbligo di autorizzazione altre attività di medicina tradizionale o altre attività dell'igiene pubblica con campo di attività chiaramente definito e con
-un proprio profilo professionale.
-1) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
+1) Introduzione giusta art. 47 della legge sulla cura degli ammalati; CSC 506.000
+2) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-2) Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
+3) Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
 in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-3) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
+4) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.1.2011
+1.1.2012
 
 11
 
 500.000
 
+Legge sull'igiene pubblica
+Per la protezione della salute pubblica il Governo può sottoporre all'obbligo di autorizzazione altre attività di medicina tradizionale o altre attività dell'igiene pubblica con campo di attività chiaramente definito e con
+un proprio profilo professionale.
+
+3
+
 Attività di
 medicina
 alternativa
-
-Supplenza
-
-Presupposti per
-l'autorizzazione
-
-Legge sull'igiene pubblica
 
 Art. 29a 1)
 1
@@ -670,6 +679,14 @@ un'autorizzazione.
 L'autorizzazione viene rilasciata se la supplenza soddisfa i presupposti
 per l'autorizzazione secondo l'articolo 30 capoverso 1. L'autorizzazione
 può essere limitata nel tempo.
+
+Supplenza
+
+1
+
+Presupposti per
+l'autorizzazione
+
 1
 
 Art. 30 3)
@@ -678,11 +695,6 @@ a) è in possesso di un corrispondente diploma federale, riconosciuto
 dalla Confederazione o a livello nazionale oppure di un
 corrispondente attestato di capacità,
 b) ha l'esercizio dei diritti civili,
-c) ha stipulato un'assicurazione di responsabilità civile professionale
-sufficiente, qualora l'attività lo richieda,
-d) non ha commesso nessuna azione punibile inerente l'esercizio della
-professione e
-1
 
 1) Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
 
@@ -697,12 +709,16 @@ vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 12
 
-1.1.2011
+1.1.2012
 
 Legge sull'igiene pubblica
 
 500.000
 
+c) ha stipulato un'assicurazione di responsabilità civile professionale
+sufficiente, qualora l'attività lo richieda,
+d) non ha commesso nessuna azione punibile inerente l'esercizio della
+professione e
 e) non soffre di un'infermità psichica o fisica tale da compromettere
 seriamente l'esercizio della professione.
 2
@@ -735,9 +751,6 @@ c) l'autorizzazione ad esercitare la professione è stata revocata in un
 altro Cantone;
 d) una persona è affetta da deficienze intellettuali o fisiche, che sono
 incompatibili con l'esercizio della professione.
-2
-L'autorizzazione all'esercizio della professione può essere revocata totalmente o parzialmente per un tempo determinato o indeterminato.
-
 1) Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
 
 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
@@ -748,17 +761,19 @@ vigore il 1° apr. 2006 con DG del 14 mar. 2006
 3) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.1.2011
+1.1.2012
 
 13
 
 500.000
 
 Legge sull'igiene pubblica
+L'autorizzazione all'esercizio della professione può essere revocata totalmente o parzialmente per un tempo determinato o indeterminato.
 3 1)
 Se sussiste un fondato sospetto che vi sia un motivo di revoca
 dell'autorizzazione all'esercizio della professione conformemente al capoverso 1, l'autorizzazione può essere revocata a titolo cautelativo per la
 protezione dell'integrità fisica e della vita.
+2
 
 Limitazioni delle
 attività che non
@@ -801,7 +816,7 @@ inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar
 
 14
 
-1.1.2011
+1.1.2012
 
 Legge sull'igiene pubblica
 
@@ -855,7 +870,7 @@ inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar
 3) Introduzione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
 in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.1.2011
+1.1.2012
 
 15
 
@@ -879,12 +894,15 @@ prestare assistenza professionale in casi urgenti.
 2
 Sono tenuti a collaborare ad un servizio regionale di pronto soccorso e a
 provvedere per farsi supplire durante una prolungata assenza.
-Art. 35 2)
+3 2)
+Gli ospedali pubblici possono venire coinvolti nei servizi di guardia
+medica regionali.
+Art. 35 3)
 1
 Le persone ammesse all'esercizio della professione ed il loro personale
 ausiliario sono vincolate al segreto professionale. Esse non possono rivelare alcun segreto che è stato loro confidato per via della loro professione
 o di cui sono venute a conoscenza nell'esercizio della loro professione.
-2 3)
+2 4)
 Sono per legge liberate dal segreto professionale:
 a) qualora si tratti di imporre pretese derivanti dal rapporti di cura o
 b) se comunicano alle autorità competenti osservazioni dalle quali si
@@ -892,11 +910,11 @@ può dedurre un crimine o un delitto contro l'integrità fisica o la vita,
 la salute pubblica o l'integrità sessuale oppure se appare indicata una
 misura di protezione di un minore o una misura di tutela ai sensi
 dell'articolo 369 o 370 CC.
-3 4)
+3 5)
 I medici sono inoltre per legge liberati dal segreto professionale se
 redigono per le autorità penali un certificato o un rapporto medico
 tendente a chiarire se sia stato commesso un reato.
-4 5)
+4 6)
 L'Ufficio è competente per la liberazione dal segreto professionale,
 qualora il paziente stesso non abbia fornito il suo consenso alla
 liberazione dal segreto professionale.
@@ -905,18 +923,20 @@ liberazione dal segreto professionale.
 
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-2) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
+2) Introduzione giusta art. 47, n. 2 della legge sulla cura degli ammalati;
+CSC 506.000; entrata in vigore il 1° gennaio 2012
+3) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-3) Testo giusta numero 8 dell'appendice LACPP, FUC 2010, 2464; entrato in
+4) Testo giusta numero 8 dell'appendice LACPP, FUC 2010, 2464; entrato in
 vigore il 1° gennaio 2011
-4) Introduzione giusta numero 8 dell'appendice LACPP, FUC 2010, 2464; entrata
+5) Introduzione giusta numero 8 dell'appendice LACPP, FUC 2010, 2464; entrata
 in vigore il 1° gennaio 2011
-5) Nuova numerazione del capoverso, a seguito dell'introduzione del capoverso 3
+6) Nuova numerazione del capoverso, a seguito dell'introduzione del capoverso 3
 
 16
 
-1.1.2011
+1.1.2012
 
 Legge sull'igiene pubblica
 
@@ -970,7 +990,7 @@ inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar
 4) Testo giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu. 2005,
 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posto in
 vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.1.2011
+1.1.2012
 
 17
 
@@ -1029,7 +1049,7 @@ referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
 
 18
 
-1.1.2011
+1.1.2012
 
 Legge sull'igiene pubblica
 
@@ -1077,7 +1097,7 @@ inutilizzato il 25 gen. 2006; posti in vigore il 1° apr. 2006 con DG del 14 mar
 vigore il 1° gennaio 2011
 7) Nuova numerazione del capoverso a seguito dell'introduzione del cpv. 3
 conformemente alla DGC del 19 apr. 2007, 1737
-1.1.2011
+1.1.2012
 
 19
 
@@ -1141,7 +1161,7 @@ referendum popolare è riuscito; il Popolo grigionese ha accettato la legge il
 
 20
 
-1.1.2011
+1.1.2012
 
 Legge sull'igiene pubblica
 
@@ -1194,7 +1214,7 @@ dichiarato in vigore per il 1o lug. 1986
 7) Abrogazione giusta DGC del 19 ott. 2005, PGC 2005/2006, 551; M del 28 giu.
 2005, 789; il termine di referendum è scaduto inutilizzato il 25 gen. 2006; posta
 in vigore il 1° apr. 2006 con DG del 14 mar. 2006
-1.1.2011
+1.1.2012
 
 21
 
@@ -1235,4 +1255,4 @@ in vigore il 1° apr. 2006 con DG del 14 mar. 2006
 
 22
 
-1.1.2011
+1.1.2012
