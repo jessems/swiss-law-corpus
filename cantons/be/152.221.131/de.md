@@ -3,13 +3,12 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/127253/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127257/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
 
-152.221
 18. Oktober 1995
 
 Verordnung
@@ -18,7 +17,7 @@ Verordnung
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 21, Artikel 25, Artikel 29 und Artikel 50 Buchstabe b des Gesetzes vom 20. Juni 1995 über die Organisation de
-Regierungsrates und der Verwaltung (Organisationsgesetz, OrG [BSG 152.01]),
+der Verwaltung (Organisationsgesetz, OrG [BSG 152.01]),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion
 beschliesst:
 I. Aufgaben der Justiz-, Gemeinde- und Kirchendirektion
@@ -123,7 +122,7 @@ Rechtsamt (RA JGK),
 
 e
 
-Amt für Sozialversicherung und Stiftungsaufsicht (ASVS).
+Amt für Sozialversicherungen (ASV). [Fassung vom 26. 10. 2011]
 
 2 Das Generalsekretariat und die Ämter gliedern sich nach Bedarf in Stäbe, Abteilungen, Unterabteilungen und Dienststellen.
 3 Für die folgenden Sachgebiete werden dezentralisierte Amtsstellen gebildet: [Fassung vom 14. 10. 2009]
@@ -153,16 +152,20 @@ Ausgleichskasse des Kantons Bern (AKB),
 
 b
 
-IV-Stelle Bern (IVB).
+IV-Stelle Bern (IVB),
+
+c
+
+Bernische BVG- und Stiftungsaufsicht (BBSA). [Eingefügt am 26. 10. 2011]
 
 2 Die Justiz-, Gemeinde- und Kirchendirektion vertritt den Kanton als Träger gegenüber diesen Anstalten. Sie sorgt für die rechtz
 
-Information des Regierungsrates über wesentliche Fragen und stellt die notwendigen Anträge.
+Regierungsrates über wesentliche Fragen und stellt die notwendigen Anträge.
 Art. 5
 Kommissionen
-1 Der Justiz-, Gemeinde- und Kirchendirektion sind die folgenden, durch die besondere Gesetzgebung eingesetzten ständigen
 
-Kommissionen zugeordnet:
+1 Der Justiz-, Gemeinde- und Kirchendirektion sind die folgenden, durch die besondere Gesetzgebung eingesetzten ständigen K
+
 a
 
 die theologischen Prüfungskommissionen für die drei Landeskirchen,
@@ -197,17 +200,18 @@ die Familienzulagenkommission. [Fassung vom 17. 9. 2008]
 
 2 Die Kantonale Jugendkommission hat ein Antragsrecht betreffend alle jugendpolitisch massgebenden Fragen (Art. 4 Bst.
 
-vom 19. Januar 1994 über Jugendhilfe und Koordination durch die Kantonale Jugendkommission [JKG]).
-3 Der Regierungsrat und die Justiz-, Gemeinde- und Kirchendirektion können weitere beratende Kommissionen einsetzen oder
+über Jugendhilfe und Koordination durch die Kantonale Jugendkommission [JKG]).
 
-externe Sachverständige beiziehen. Die Einsetzung ständiger Kommissionen erfolgt durch Verordnung.
+3 Der Regierungsrat und die Justiz-, Gemeinde- und Kirchendirektion können weitere beratende Kommissionen einsetzen oder e
+
+beiziehen. Die Einsetzung ständiger Kommissionen erfolgt durch Verordnung.
 III. Führung
 Art. 6
 Direktorin oder Direktor
-1 Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen im Aufgabengebiet der Direktion, soweit die
 
-Entscheidungsbefugnis nicht durch die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat, einem Amt oder einer
-anderen Organisationseinheit übertragen ist.
+1 Die Direktorin oder der Direktor führt die Direktion und entscheidet alle Fragen im Aufgabengebiet der Direktion, soweit die Ents
+
+durch die Gesetzgebung oder die Geschäftsordnung dem Generalsekretariat, einem Amt oder einer anderen Organisationseinhei
 2 Sie oder er erlässt eine Geschäftsordnung und regelt die Organisation der Direktion im einzelnen, insbesondere
 
 a
@@ -230,23 +234,23 @@ e
 
 das Beratungskonzept der Direktion.
 
-3 Die Direktorin oder der Direktor erlässt die Stellenbeschreibungen aller ihr oder ihm direkt unterstellten Mitarbeiterinnen und
+3 Die Direktorin oder der Direktor erlässt die Stellenbeschreibungen aller ihr oder ihm direkt unterstellten Mitarbeiterinnen und Mi
 
-Mitarbeiter und genehmigt die Reglemente gemäss Artikel 7 Absatz 2.
+die Reglemente gemäss Artikel 7 Absatz 2.
 Art. 7
 Generalsekretärin oder Generalsekretär, Vorsteherinnen und Vorsteher
-1 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und Vorsteher der Ämter sorgen für die Erfüllung der
 
-Aufgaben ihrer Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Direktion
-der Verwaltung sowie mit verwaltungexternen Stellen zusammen.
+1 Die Generalsekretärin oder der Generalsekretär und die Vorsteherinnen und Vorsteher der Ämter sorgen für die Erfüllung der A
+
+Organisationseinheit. Sie arbeiten dabei, soweit erforderlich, mit den übrigen Organisationseinheiten der Direktion und der Verwa
+verwaltungexternen Stellen zusammen.
 
 2 Sie legen Aufgaben, Kompetenzen und Verantwortung der Mitarbeiterinnen und Mitarbeiter schriftlich fest und umschreiben die
 
-Organisation und die wichtigsten Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Geschäftsordnung der Ergän
-bedarf.
-3 Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben und Abteilungen und von
+wichtigsten Abläufe ihrer Organisationseinheit in einem Reglement, soweit die Geschäftsordnung der Ergänzung bedarf.
 
-dezentralisierten Zweigstellen.
+3 Diese Bestimmungen gelten sinngemäss für die Vorsteherinnen und Vorsteher von Stäben und Abteilungen und von dezentrali
+
 IV. Aufgaben des Generalsekretariats und der Ämter
 Art. 8
 Generalsekretariat (GS JGK)
@@ -258,18 +262,16 @@ berät und unterstützt die Direktorin oder den Direktor bei der Erfüllung ihre
 
 b
 
-koordiniert die Tätigkeit innerhalb der Direktion, namentlich auch die Gesetzgebung und das Mitberichtsverfahren und legt
-für alle Gechäfte, die mehrere Ämter betreffen, die Federführung fest;
+koordiniert die Tätigkeit innerhalb der Direktion, namentlich auch die Gesetzgebung und das Mitberichtsverfahren und legt fü
+mehrere Ämter betreffen, die Federführung fest;
 
 c
 
-prüft alle Vorlagen und Anträge, welche die Ämter der Direktion unterbreiten, sofern die Geschäftsordnung nichts anderes
-bestimmt;
+prüft alle Vorlagen und Anträge, welche die Ämter der Direktion unterbreiten, sofern die Geschäftsordnung nichts anderes be
 
 d
 
-sorgt zusammen mit den zuständigen Ämtern für die Bearbeitung aller Fragen, die für die Direktion von grundsätzlicher
-Bedeutung sind;
+sorgt zusammen mit den zuständigen Ämtern für die Bearbeitung aller Fragen, die für die Direktion von grundsätzlicher Bede
 
 e
 
@@ -313,12 +315,10 @@ e
 bereitet die Gesetzgebung in ihrem oder seinem Aufgabenbereich vor.
 
 Art. 10
-
 Amt für Betriebswirtschaft und Aufsicht (ABA)
 1. Ämterübergreifende Aufgaben
-1 Das Amt für Betriebswirtschaft und Aufsicht betreut die Bereiche Finanz und Rechnungswesen, Personal, Organisation und
 
-Informatik der Direktion.
+1 Das Amt für Betriebswirtschaft und Aufsicht betreut die Bereiche Finanz und Rechnungswesen, Personal, Organisation und Info
 2 Die Geschäftsordnung kann diese Aufgaben anderen Organisationseinheiten übertragen.
 
 Art. 11
@@ -327,9 +327,9 @@ Art. 11
 
 a
 
-nimmt durch seine Abteilung Aufsicht die Aufgaben wahr, welche die Verordnung vom 9. September 2009 über die
-Organisation und Steuerung der dezentralen Verwaltung der Justiz-, Gemeinde- und Kirchendirektion (OSDV) [BSG
-152.322.1] nicht ausdrücklich einer anderen Verwaltungseinheit zuweist; [Fassung vom 14. 10. 2009]
+nimmt durch seine Abteilung Aufsicht die Aufgaben wahr, welche die Verordnung vom 9. September 2009 über die Organisa
+der dezentralen Verwaltung der Justiz-, Gemeinde- und Kirchendirektion (OSDV) [BSG 152.322.1] nicht ausdrücklich einer an
+Verwaltungseinheit zuweist; [Fassung vom 14. 10. 2009]
 
 b
 
@@ -363,18 +363,17 @@ i
 
 ... [Aufgehoben am 27. 10. 2010]
 
-2 Greift die Abteilung Informatik auf Daten der Gerichtsverwaltung zu, sind ihre Zugriffe dem Obergericht mit einer Begründung
+2 Greift die Abteilung Informatik auf Daten der Gerichtsverwaltung zu, sind ihre Zugriffe dem Obergericht mit einer Begründung s
 
-schriftlich zu melden. Die Abteilung Informatik führt ihrerseits eine Kontrolle der Zugriffe auf die Daten der dezentralen Gerichts- u
-Justizverwaltung. [Fassung vom 18. 10. 2000]
+Abteilung Informatik führt ihrerseits eine Kontrolle der Zugriffe auf die Daten der dezentralen Gerichts- und Justizverwaltung.
 Art. 12
 Amt für Gemeinden und Raumordnung (AGR)
 Das Amt für Gemeinden und Raumordnung
 a
 
-koordiniert das Gemeindewesen in der kantonalen Verwaltung und besorgt die Geschäfte, welche die
-Gemeindeorganisation, die Gemeindereformen, die Gemeindefinanzen, das Gemeinderecht und die Oberaufsicht über die
-Gemeinden betreffen, soweit sie nicht einer anderen Verwaltungsstelle zugewiesen sind; [Fassung vom 25. 8. 2010]
+koordiniert das Gemeindewesen in der kantonalen Verwaltung und besorgt die Geschäfte, welche die Gemeindeorganisation
+Gemeindereformen, die Gemeindefinanzen, das Gemeinderecht und die Oberaufsicht über die Gemeinden betreffen, soweit
+anderen Verwaltungsstelle zugewiesen sind; [Fassung vom 25. 8. 2010]
 
 b
 
@@ -387,12 +386,12 @@ erfüllt die Aufgaben betreffend die Niederlassung und den Aufenthalt der Schwei
 d
 
 besorgt die Geschäfte im Bereich der Raumplanung und der Beratung im Baubewilligungswesen [Fassung vom 25. 5. 2005]
-soweit sie nicht einer andern Verwaltungsstelle übertragen sind;
+einer andern Verwaltungsstelle übertragen sind;
 
 e
 
-entscheidet über die Zonenkonformität in der Landwirtschaftszone und über Ausnahmebewilligungen nach den Artikeln 24
-bis 24d sowie Artikel 37a RPG [SR 700] ; [Fassung vom 25. 5. 2005]
+entscheidet über die Zonenkonformität in der Landwirtschaftszone und über Ausnahmebewilligungen nach den Artikeln 24 bi
+37a RPG [SR 700] ; [Fassung vom 25. 5. 2005]
 
 f
 
@@ -404,33 +403,30 @@ führt das Sekretariat der Kommission zur Pflege der Orts- und Landschaftsbilder
 
 h
 
-erfüllt die Aufgaben im Bereich der Pärke von nationaler Bedeutung und des Weltnaturerbes, soweit sie nicht einer anderen
-Verwaltungsstelle zugewiesen sind; [Fassung vom 25. 8. 2010]
+erfüllt die Aufgaben im Bereich der Pärke von nationaler Bedeutung und des Weltnaturerbes, soweit sie nicht einer anderen V
+zugewiesen sind; [Fassung vom 25. 8. 2010]
 
 i
 
-bereitet die Gesetzgebung in seinem Aufgabenbereich vor; [Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h
-bis k]
+bereitet die Gesetzgebung in seinem Aufgabenbereich vor; [Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis
 
 k
 
-besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel; [Die
-Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k]
+besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel; [Die Buchstaben
+den bisherigen Buchstaben h bis k]
 
 l
 
-bereitet den Antrag an den Regierungsrat betreffend die prioritären Verfahren nach Artikel 2a des Koordinationsgesetzes
-vom 21. März 1994 (KoG [BSG 724.1]) vor. [Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k]
+bereitet den Antrag an den Regierungsrat betreffend die prioritären Verfahren nach Artikel 2a des Koordinationsgesetzes vom
+(KoG [BSG 724.1]) vor. [Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k]
 
 Art. 13
 Kantonales Jugendamt (KJA)
-
 Das Kantonale Jugendamt
 a
 
 fördert und koordiniert die Bestrebungen und Einrichtungen der öffentlichen und privaten Jugend- und Familienhilfe, arbeitet
-zu diesem Zweck mit andern Organisationen zusammen und sichert die Zusammenarbeit in der Jugendhilfe gemäss Artikel
-317 ZGB [SR 210];
+mit andern Organisationen zusammen und sichert die Zusammenarbeit in der Jugendhilfe gemäss Artikel 317 ZGB [SR 210]
 
 b
 
@@ -439,13 +435,12 @@ b
 c
 
 ist Bewilligungs- und Aufsichtsbehörde für das Pflegekinder- und Heimpflegebetriebswesen gemäss Artikel 316 ZGB;
-[Fassung vom 3. 12. 2003]
 
 d
 
-ist einzige kantonale Behörde gemäss Artikel 316 Absatz 1bis ZGB zur Bewilligung der Aufnahme von Pflegekindern zum
-Zweck der späteren Adoption, instruiert das Adoptionsverfahren und führt das Nachforschungsverfahren Adoptierter nach
-ihren leiblichen Eltern gemäss Artikel 268c ZGB; [Fassung vom 9. 4. 2008]
+ist einzige kantonale Behörde gemäss Artikel 316 Absatz 1bis ZGB zur Bewilligung der Aufnahme von Pflegekindern zum Zw
+Adoption, instruiert das Adoptionsverfahren und führt das Nachforschungsverfahren Adoptierter nach ihren leiblichen Eltern g
+ZGB; [Fassung vom 9. 4. 2008]
 
 e
 
@@ -469,8 +464,8 @@ i
 
 k
 
-führt die Sekretariate der Kantonalen Jugendkommission, der Kantonalen Kindesschutzkommission und des Vereins
-Elternbildung Bern (VEB); [Fassung vom 9. 4. 2008]
+führt die Sekretariate der Kantonalen Jugendkommission, der Kantonalen Kindesschutzkommission und des Vereins Elternbi
+[Fassung vom 9. 4. 2008]
 
 l
 
@@ -479,21 +474,19 @@ bereitet die Gesetzgebung in seinem Aufgabenbereich vor;
 m besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel;
 n
 
-erteilt die Zustimmung zur Einsetzung besonderer Vormundschaftskommissionen und genehmigt die Schaffung von
-Vormundschaftskreisen sowie die bezüglichen Reglemente (Art. 27 Abs. 1–3 EG ZGB [BSG 211.1]); [Eingefügt am 29. 10.
-1997]
+erteilt die Zustimmung zur Einsetzung besonderer Vormundschaftskommissionen und genehmigt die Schaffung von Vormund
+sowie die bezüglichen Reglemente (Art. 27 Abs. 1–3 EG ZGB [BSG 211.1]); [Eingefügt am 29. 10. 1997]
 
 o
 
-genehmigt die Gemeindereglemente im Sinne von Artikel 7 Absatz 2 des Gesetzes vom 22. November 1989 über die
-fürsorgerische Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge [BSG 213.316]; [Eingefügt am 29.
-10. 1997]
+genehmigt die Gemeindereglemente im Sinne von Artikel 7 Absatz 2 des Gesetzes vom 22. November 1989 über die fürsorg
+Freiheitsentziehung und andere Massnahmen der persönlichen Fürsorge [BSG 213.316]; [Eingefügt am 29. 10. 1997]
 
 p
 
-ist Zentrale Behörde gemäss Artikel 2 Absatz 1 des Bundesgesetzes über internationale Kindesentführungen und die
-Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) und einzige kantonale Behörde gemäss
-Artikel 12 Absatz 1 BG-KKE bei Kindesrückführungen. [Eingefügt am 8. 4. 2009]
+ist Zentrale Behörde gemäss Artikel 2 Absatz 1 des Bundesgesetzes über internationale Kindesentführungen und die Haager
+zum Schutz von Kindern und Erwachsenen (BG-KKE) und einzige kantonale Behörde gemäss Artikel 12 Absatz 1 BG-KKE b
+Kindesrückführungen. [Eingefügt am 8. 4. 2009]
 
 Art. 14
 Rechtsamt (RA JGK)
@@ -505,9 +498,8 @@ instruiert die Beschwerdeverfahren zuhanden des Regierungsrates und der Direktio
 
 b
 
-bereitet in Zusammenarbeit mit den betroffenen Stellen die Verfügungen der Direktion über streitige Ansprüche gegen den
-Kanton auf Schadenersatz oder Genugtuung vor (Art. 104 des Personalgesetzes vom 16. September 2004, PG [BSG
-153.01]); [Fassung vom 29. 10. 2008]
+bereitet in Zusammenarbeit mit den betroffenen Stellen die Verfügungen der Direktion über streitige Ansprüche gegen den K
+Schadenersatz oder Genugtuung vor (Art. 104 des Personalgesetzes vom 16. September 2004, PG [BSG 153.01]); [Fassung
 
 c
 
@@ -515,13 +507,11 @@ bereitet die Gesetzgebung vor, soweit sie nicht in den Aufgabenbereich eines and
 
 d
 
-bereitet die Regierungsratsbeschlüsse bei Meinungsverschiedenheiten zwischen einer andern Direktion und der
-Finanzkontrolle vor;
+bereitet die Regierungsratsbeschlüsse bei Meinungsverschiedenheiten zwischen einer andern Direktion und der Finanzkontr
 
 e
 
-steht dem Regierungsrat für rechtliche Begutachtungen zur Verfügung, soweit dafür nicht andere Amtsstellen zuständig
-sind;
+steht dem Regierungsrat für rechtliche Begutachtungen zur Verfügung, soweit dafür nicht andere Amtsstellen zuständig sind;
 
 f
 
@@ -538,64 +528,41 @@ h
 Art. 15 [Fassung vom 22. 10 .2008]
 2. Koordinationsstelle für Gesetzgebung
 1 Die Koordinationsstelle für Gesetzgebung ist administrativ dem Rechtsamt angegliedert.
-
 2 Sie erfüllt die ihr obliegenden Aufgaben fachlich selbstständig und unabhängig.
 
 Art. 16
-Amt für Sozialversicherung und Stiftungsaufsicht (ASVS)
-Das Amt für Sozialversicherung und Stiftungsaufsicht
-a
+Amt für Sozialversicherungen (ASV) [Fassung vom 26. 10. 2011]
+Das Amt für Sozialversicherungen (ASV) [Fassung vom 26. 10. 2011]
 
-ist die Aufsichtbehörde über die Vorsorgeeinrichtung nach Artikel 62 des Bundesgetzes vom 25. Juni 1982 über die
-berufliche Alters-, Hinterlassenen- und Invalidenvorsorge [SR 831.40] (BVG) sowie nach Artikel 89bis Absatz 6 ZGB [SR
-210];
-
-b
-
-ist Aufsichtsbehörde über die Stiftungen nach Artikel 84 ZGB, die nicht auf dem Gebiet der beruflichen Vorsorge tätig sind,
-ihrer Bestimmung nach aber dem Kanton Bern angehören, soweit der Regierungsrat die Aufsicht nicht einer andern Stelle
-überträgt;
-
+a – ... [Aufgehoben am 26. 10. 2011]
 c
-
-ist Umwandlungsbehörde für Stiftungen nach Artikel 84 ZGB, die nicht auf dem Gebiet der beruflichen Alters-,
-Hinterlassenen- und Invalidenvorsorge tätig sind, ihrer Bestimmung nach aber einer Gemeinde angehören, [Fassung vom
-21. 10. 2009]
-
-d
-
-vollzieht das Versicherungsobligatorium in der Krankenversicherung nach Artikel 6 des Bundesgesetzes vom 18. März 1994
-über die Krankenversicherung [SR 832.10] (KVG) und die Verbilligung von Krankenkassenprämien nach Artikel 65 KVG;
-[Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h]
+d vollzieht das Versicherungsobligatorium in der Krankenversicherung nach Artikel 6 des Bundesgesetzes vom 18. März 1994
+Krankenversicherung [SR 832.10] (KVG) und die Verbilligung von Krankenkassenprämien nach Artikel 65 KVG; [Die Buchsta
+entsprechen den bisherigen Buchstaben c bis h]
 
 e
 
-ist Aufsichtsbehörde über die Familienausgleichskassen nach Artikel 19 Absatz 1 des kantonalen Gesetzes vom 11. Juni
-2008 über die Familienzulagen [BSG 832.71] (KFamZG), [Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis
-h]
+... [Aufgehoben am 26. 10. 2011]
 
 f
 
-bereitet die Geschäfte im Bereich Sozialversicherung für die Direktion vor; [Die Buchstaben d bis i entsprechen den bisherigen
-Buchstaben c bis h]
+bereitet die Geschäfte im Bereich Sozialversicherung für die Direktion vor; [Die Buchstaben d bis i entsprechen den bisherigen B
 
 g
 
-bereitet die Gesetzgebung in seinem Aufgabenbereich vor; [Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c
-bis h]
+bereitet die Gesetzgebung in seinem Aufgabenbereich vor; [Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis
 
 h
 
-besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel; [Die
-Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h]
+besorgt die Planung, den Vollzug und das Berichtswesen in seinem Bereich betreffend Aufgaben und Mittel; [Die Buchstaben
+den bisherigen Buchstaben c bis h]
 
 i
 
-vollzieht die Aufgaben des Kantons im Bereich der Alters-, Hinterlassenen- und Invalidenversicherung, der
-Ergänzungsleistungen zur AHV und zur IV sowie der landwirtschaftlichen Familienzulagen, soweit die Aufgaben nicht durch
-die Gesetzgebung der Ausgleichskasse des Kantons Bern oder der IV-Stelle des Kantons Bern übertragen worden sind,
-und stellt die Mittel bereit, um der Ausgleichskasse des Kantons Bern die ihr übertragenen Aufgaben zu entschädigen.
-Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h]
+vollzieht die Aufgaben des Kantons im Bereich der Alters-, Hinterlassenen- und Invalidenversicherung, der Ergänzungsleistun
+zur IV sowie der landwirtschaftlichen Familienzulagen, soweit die Aufgaben nicht durch die Gesetzgebung der Ausgleichskas
+Bern oder der IV-Stelle des Kantons Bern übertragen worden sind, und stellt die Mittel bereit, um der Ausgleichskasse des K
+übertragenen Aufgaben zu entschädigen. [Die Buchstaben d bis i entsprechen den bisherigen Buchstaben c bis h]
 
 V. Personal
 Art. 17
@@ -635,16 +602,15 @@ VI. Schlussbestimmungen
 Art. 18
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 18. März 1987 über die Aufsichtskommision der Kantonalen Beobachtungsstation Bolligen wird aufgehoben
+Die Verordnung vom 18. März 1987 über die Aufsichtskommission der Kantonalen Beobachtungsstation Bolligen wird aufgehobe
 Art. 19
-
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 Bern, 18. Oktober 1995
 Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
-Anhang I:
+Anhang I: [Fassung vom 26. 10. 2011]
 Organigramm
 
 Anhang II
@@ -662,10 +628,10 @@ BAG 00–8, in Kraft am 1. 4. 2000
 18.10.2000 V
 BAG 00–90, in Kraft am 1. 1. 2001
 18.9.2002 V
-
 BAG 02–57, in Kraft am 22. 8. 2002
 II.
 Art. 12 lit. e ist auf 5 Jahre befristet
+
 27.8.2003 V
 BAG 03–83, in Kraft am 1. 11. 2003
 22.10.2003 EV
@@ -694,3 +660,5 @@ BAG 09–119, in Kraft am 1. 1. 2010
 Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
 27.10.2010 V
 BAG 10–108, in Kraft am 1. 1. 2011
+26.10.2011 V
+BAG 11–129, in Kraft am 1. 1. 2012
