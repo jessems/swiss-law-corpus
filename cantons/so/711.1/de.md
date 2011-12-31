@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "711.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/711.1/versions/3281/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/711.1/versions/3908/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15094"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Planungs- und Baugesetz\*
 
-Vom 03.12.1978 (Stand 01.01.2010)
+Vom 03.12.1978 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -382,7 +382,7 @@ beschliesst:
 
 <sup>1</sup> Bauliche Massnahmen ausserhalb der Bauzone bedürfen der Bewilligung durch das Bau- und Justizdepartement. Dieses entscheidet nach der ordentlichen Baupublikation und nach der Stellungnahme der Baubehörde über die Zonenkonformität, die Ausnahmebewilligung und die damit zusammenhängenden Einsprachen.\*
 
-<sup>2</sup> Um die Zweckbestimmung einer bewilligten Baute oder Anlage sicherzustellen, können mit der Bewilligung Bedingungen und Auflagen verbunden und als öffentlich-rechtliche Eigentumsbeschränkungen im Grundbuch angemerkt werden. Insbesondere kann die Zerstückelung der Grundstücke oder die Errichtung eines selbständigen und dauernden Baurechts untersagt werden.
+<sup>2</sup> Um die Zweckbestimmung einer bewilligten Baute oder Anlage sicherzustellen, können mit der Bewilligung Bedingungen und Auflagen verbunden und als öffentlich-rechtliche Eigentumsbeschränkungen im Grundbuch angemerkt werden. Insbesondere kann die Zerstückelung der Grundstücke oder die Errichtung eines selbständigen und dauernden Baurechts untersagt werden. Im Übrigen gilt für die Anmerkung § 299 EG ZGB.\*
 
 ###### § 39\* D. Erschliessungsplan 1. Inhalt
 
@@ -776,7 +776,7 @@ beschliesst:
 
 <sup>2</sup> Die durchführende Behörde kann Abschlagszahlungen festsetzen.
 
-<sup>3</sup> Für die Kostenanteile der Grundeigentümer kann die durchführende Behörde nach den Vorschriften des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches[^8] innert 3 Monaten seit Fälligkeit im Grundbuch ein gesetzliches Pfandrecht eintragen lassen.
+<sup>3</sup> Für die Kostenanteile der Grundeigentümer kann die durchführende Behörde im Grundbuch ein gesetzliches Pfandrecht (§ 284 EG ZGB) eintragen lassen.\*
 
 <sup>4</sup> …\*
 
@@ -834,7 +834,7 @@ beschliesst:
 
 <sup>1</sup> Die Bestimmungen dieses Abschnittes gelten für Erstellung (Bau, Ausbau und Korrektion), Unterhalt, Benützung und Finanzierung von Erschlies-sungsanlagen, namentlich von Anlagen des Verkehrs, der Versorgung und des Gewässerschutzes.
 
-<sup>2</sup> In der kantonalen Verordnung über Grundeigentümerbeiträge und -gebühren[^9] und in den Reglementen der Einwohnergemeinden können insbesondere auch Fernheizungen und Gemeinschaftsantennen den gleichen Bestimmungen unterstellt werden.
+<sup>2</sup> In der kantonalen Verordnung über Grundeigentümerbeiträge und -gebühren[^8] und in den Reglementen der Einwohnergemeinden können insbesondere auch Fernheizungen und Gemeinschaftsantennen den gleichen Bestimmungen unterstellt werden.
 
 ## 4.2. Erschliessung
 
@@ -904,7 +904,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde hat in der Bauzone private Erschliessungsanlagen, die in den Nutzungsplänen zu öffentlichen Erschliessungsanlagen bestimmt sind, innert 15 Jahren zu übernehmen und soweit erforderlich auszubauen.
 
-<sup>2</sup> Die Entschädigung richtet sich nach den Grundsätzen des Enteignungsrechts[^10].
+<sup>2</sup> Die Entschädigung richtet sich nach den Grundsätzen des Enteignungsrechts[^9].
 
 <sup>3</sup> § 101 Absatz 4 ist sinngemäss anzuwenden.
 
@@ -964,11 +964,11 @@ beschliesst:
 
 <sup>3</sup> Zahlungspflichtig ist der Eigentümer des Grundstückes im Zeitpunkt der Fälligkeit. Mit ihm haftet der frühere Eigentümer während 5 Jahren solidarisch, wenn seit der Auflage des Beitragsplanes das Eigentum gewechselt hat.
 
-<sup>4</sup> Für fällige Beiträge kann nach den Bestimmungen des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches[^11] innert 3 Monaten seit Fälligkeit ein gesetzliches Grundpfandrecht errichtet werden.
+<sup>4</sup> Für fällige Beiträge kann ein gesetzliches Grundpfandrecht (§ 284 EG ZGB) eingetragen werden.\*
 
 ###### § 113\* Anlagen des Kantons
 
-<sup>1</sup> Erhebt der Kanton für den Bau von Kantonsstrassen gemäss § 14 des Strassengesetzes vom 24. September 2000[^12] Erschliessungsbeiträge, so richtet sich die Bemessung des einzelnen Beitrages nach dem Anteil der kostenpflichtigen Unternehmung am Verkehrsaufkommen.
+<sup>1</sup> Erhebt der Kanton für den Bau von Kantonsstrassen gemäss § 14 des Strassengesetzes vom 24. September 2000[^10] Erschliessungsbeiträge, so richtet sich die Bemessung des einzelnen Beitrages nach dem Anteil der kostenpflichtigen Unternehmung am Verkehrsaufkommen.
 
 <sup>2</sup> Kostenpflichtig sind Unternehmungen, welche den Ausbau der Kantonsstrassen durch ein Bauvorhaben unmittelbar verursachen (Änderung von Ein- und Ausfahrten, Einlenker, Verbreiterung der Strassenanlage usw.) oder - zusammen mit andern Dritten - durch ihren überdurchschnittlichen Beitrag am Verkehrsaufkommen den Bau oder Ausbau der Kantonsstrasse verursachen (Verbreiterung der Strasse, Ausbau von Kreiseln, Beseitigung von Engpässen usw.).
 
@@ -1010,7 +1010,7 @@ beschliesst:
 
 ###### § 117 1. Verordnung über Grundeigentümerbeiträge und -gebühren
 
-<sup>1</sup> Der Kantonsrat erlässt eine Verordnung über Grundeigentümerbeiträge und -gebühren[^13], welche unter Vorbehalt von § 118 für alle Gemeinden gilt.
+<sup>1</sup> Der Kantonsrat erlässt eine Verordnung über Grundeigentümerbeiträge und -gebühren[^11], welche unter Vorbehalt von § 118 für alle Gemeinden gilt.
 
 ###### § 118 2. Reglemente der Gemeinden
 
@@ -1074,7 +1074,7 @@ beschliesst:
 
 <sup>2</sup> Sie können namentlich in Bau- und Veränderungsverboten, in Bauvorschriften ästhetischer Art und in Leistungspflichten der Grundeigentümer und Bewirtschafter bestehen.\*
 
-<sup>3</sup> Sie sind öffentlich-rechtliche Eigentumsbeschränkungen und können auf Anmeldung der verfügenden Behörde im Grundbuch angemerkt werden.
+<sup>3</sup> Sie sind öffentlich-rechtliche Eigentumsbeschränkungen und können auf Anmeldung der verfügenden Behörde im Grundbuch angemerkt werden. Im Übrigen gilt für die Anmerkung § 299 EG ZGB.\*
 
 ###### § 124 c) vorläufiger Schutz
 
@@ -1090,10 +1090,10 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat regelt durch Verordnung namentlich:
 
-- a) den Natur- und Heimatschutz im allgemeinen[^14]
+- a) den Natur- und Heimatschutz im allgemeinen[^12]
 - b) die Rechtswirkungen der kantonalen Schutzgebiete nach § 121;
 - c)\* …
-- d) den Schutz von Altertümern und historischen Kunstdenkmälern[^15];
+- d) den Schutz von Altertümern und historischen Kunstdenkmälern[^13];
 - e) den Schutz von Pflanzen und Tieren und ihres natürlichen Lebensraumes.
 
 ###### § 127\* 5. Finanzielle Bestimmungen a) Kostentragung
@@ -1133,7 +1133,7 @@ beschliesst:
 
 ###### § 131 2. Kantonale Bauverordnung
 
-<sup>1</sup> Der Kantonsrat erlässt eine kantonale Bauverordnung[^16], die unter Vorbehalt von § 133 für alle Gemeinden gilt.
+<sup>1</sup> Der Kantonsrat erlässt eine kantonale Bauverordnung[^14], die unter Vorbehalt von § 133 für alle Gemeinden gilt.
 
 <sup>2</sup> Er regelt darin im Rahmen der §§ 134–148 namentlich:
 
@@ -1150,7 +1150,7 @@ beschliesst:
 
 ###### § 132 3. Technische Vorschriften
 
-<sup>1</sup> Der Regierungsrat kann zur kantonalen Bauverordnung[^17] technische Vorschriften und Ausführungsbestimmungen erlassen.
+<sup>1</sup> Der Regierungsrat kann zur kantonalen Bauverordnung[^15] technische Vorschriften und Ausführungsbestimmungen erlassen.
 
 <sup>2</sup> Er fördert die Vereinheitlichung der Bauvorschriften und die Rationalisierung im Bauwesen.
 
@@ -1209,7 +1209,7 @@ beschliesst:
 
 <sup>3</sup> Ausnahmebewilligungen können mit Bedingungen und Auflagen verbunden werden, insbesondere mit den Auflagen, dass der Grundeigentümer auf erstes Verlangen der zuständigen Behörde den vorschriftsgemäs-sen Zustand herstellt oder dass für wertvermehrende Aufwendungen, die auf der Ausnahmebewilligung beruhen, im Enteignungsfall keine Entschädigung zu leisten ist.
 
-<sup>4</sup> Die Bedingungen und Auflagen, die mit Bewilligungen verbunden werden, sind öffentlich-rechtliche Eigentumsbeschränkungen und können auf Anmeldung der Baubehörde im Grundbuch angemerkt werden.
+<sup>4</sup> Die Bedingungen und Auflagen, die mit Bewilligungen verbunden werden, sind öffentlich-rechtliche Eigentumsbeschränkungen und können auf Anmeldung der Baubehörde im Grundbuch angemerkt werden. Im Übrigen gilt für die Anmerkung § 299 EG ZGB.\*
 
 ###### § 139 C. Materielle Bauvorschriften 1. Baureife
 
@@ -1241,7 +1241,7 @@ beschliesst:
 
 <sup>1</sup> Von der Nachbargrenze ist ein Abstand einzuhalten. Dieser richtet sich, wo nichts anderes bestimmt wird, nach Geschosszahl und Gebäudelänge und wird durch die kantonale Bauverordnung festgelegt.\*
 
-<sup>2</sup> Die kantonale Bauverordnung[^18] regelt die besonderen Grenzabstände, die Möglichkeiten der Unterschreitung der Grenz- und Gebäudeabstände und das Zusammenbauen von Gebäuden.
+<sup>2</sup> Die kantonale Bauverordnung[^16] regelt die besonderen Grenzabstände, die Möglichkeiten der Unterschreitung der Grenz- und Gebäudeabstände und das Zusammenbauen von Gebäuden.
 
 ###### § 143 3. Sicherheit und Gesundheit
 
@@ -1259,11 +1259,11 @@ beschliesst:
 
 <sup>2</sup> Bei Mehrfamilienhäusern ab 6 Wohneinheiten müssen alle Wohnungen eines Geschosses behindertengerecht zugänglich sein. Sämtliche Wohnungen müssen so konzipiert sein, dass sie ohne grossen baulichen Aufwand den Bedürfnissen von Menschen mit Behinderungen angepasst werden können.
 
-<sup>3</sup> Im Übrigen gilt die Bundesgesetzgebung über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen[^19], insbesondere deren Grundsätze über die Verhältnismässigkeit bei der Erneuerung von Bauten.
+<sup>3</sup> Im Übrigen gilt die Bundesgesetzgebung über die Beseitigung von Benachteiligungen von Menschen mit Behinderungen[^17], insbesondere deren Grundsätze über die Verhältnismässigkeit bei der Erneuerung von Bauten.
 
 ###### § 144\* 5. Ausnützung der Energie
 
-<sup>1</sup> Der Wärme- und Kälteschutz richtet sich nach der Energiegesetzgebung[^20].
+<sup>1</sup> Der Wärme- und Kälteschutz richtet sich nach der Energiegesetzgebung[^18].
 
 ###### § 145\* 6. Gestaltung
 
@@ -1288,7 +1288,7 @@ beschliesst:
 <sup>5</sup> Können oder dürfen die erforderlichen Abstellflächen nicht in geeigneter Lage erstellt werden, so hat der Grundeigentümer nach Vorschrift der Gemeinde
 
 - a) sich entweder an einem Gemeinschaftsunternehmen zur Schaffung von Parkraum zu beteiligen;
-- b) a)oder nach § 43 der Verordnung über Grundeigentümerbeiträge und -gebühren vom 3. Juli 1978[^21] für die Gemeinden des Kantons Solothurn eine Ersatzabgabe zu entrichten, welche von der Gemeinde für öffentliche Abstellflächen und den öffentlichen Verkehr zu verwenden ist.
+- b) a)oder nach § 43 der Verordnung über Grundeigentümerbeiträge und -gebühren vom 3. Juli 1978[^19] für die Gemeinden des Kantons Solothurn eine Ersatzabgabe zu entrichten, welche von der Gemeinde für öffentliche Abstellflächen und den öffentlichen Verkehr zu verwenden ist.
 
 ###### § 148 9. Kinderspielplätze und Aufenthaltsräume
 
@@ -1298,7 +1298,7 @@ beschliesst:
 
 ###### § 149 D. Vollstreckung und Bestrafung 1. Vollstreckung a) anwendbares Recht
 
-<sup>1</sup> Die Vollstreckung richtet sich, unter Vorbehalt der nachstehenden Bestimmungen, nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^22].
+<sup>1</sup> Die Vollstreckung richtet sich, unter Vorbehalt der nachstehenden Bestimmungen, nach dem Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^20].
 
 ###### § 150 b) Einstellung von Bauarbeiten
 
@@ -1390,7 +1390,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft.
 
-<sup>2</sup> Mit dem Inkrafttreten sind alle widersprechenden Vorschriften, insbesondere das Gesetz über das Bauwesen vom 10. Juni 1906[^23], aufgehoben.
+<sup>2</sup> Mit dem Inkrafttreten sind alle widersprechenden Vorschriften, insbesondere das Gesetz über das Bauwesen vom 10. Juni 1906[^21], aufgehoben.
 
 Inkrafttreten am 1. Juli 1979. § 110 Absatz 2 am 1. November 1980.
 
@@ -1564,6 +1564,11 @@ GS 87, 644
 | 29.10.2008 | 01.01.2009 | § 5<sup>bis</sup> | eingefügt | - |
 | 29.10.2008 | 01.01.2009 | § 16 Abs. 1 | geändert | - |
 | 04.03.2009 | 01.01.2010 | § 110 Abs. 4 | eingefügt | - |
+| 24.08.2011 | 01.01.2012 | § 38<sup>bis</sup> Abs. 2 | geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 92 Abs. 3 | geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 112 Abs. 4 | geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 123 Abs. 3 | geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 138 Abs. 4 | geändert | GS 2011, 19 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1629,6 +1634,7 @@ GS 87, 644
 | § 38 | 08.11.2000 | 01.03.2001 | totalrevidiert | - |
 | § 38<sup>bis</sup> | 08.11.2000 | 01.03.2001 | Sachüberschrift geändert | - |
 | § 38<sup>bis</sup> Abs. 1 | 08.11.2000 | 01.03.2001 | geändert | - |
+| § 38<sup>bis</sup> Abs. 2 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
 | § 39 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
 | § 39 Abs. 3, g) | 26.06.2007 | 01.01.2008 | eingefügt | - |
 | § 39 Abs. 3, h) | 26.06.2007 | 01.01.2008 | eingefügt | - |
@@ -1677,6 +1683,7 @@ GS 87, 644
 | § 83 Abs. 3 | 17.05.1992 | 01.07.1992 | eingefügt | - |
 | § 83 Abs. 4 | 17.05.1992 | 01.07.1992 | eingefügt | - |
 | § 83<sup>bis</sup> | 17.05.1992 | 01.07.1992 | eingefügt | - |
+| § 92 Abs. 3 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
 | § 92 Abs. 4 | 27.09.1998 | 01.01.1999 | aufgehoben | - |
 | § 95 Abs. 2 | 17.05.1992 | 01.07.1992 | geändert | - |
 | § 100 Abs. 3 | 17.05.1992 | 01.07.1992 | eingefügt | - |
@@ -1692,6 +1699,7 @@ GS 87, 644
 | § 110 Abs. 3 | 26.06.2007 | 01.01.2008 | geändert | - |
 | § 110 Abs. 4 | 04.03.2009 | 01.01.2010 | eingefügt | - |
 | § 111 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | - |
+| § 112 Abs. 4 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
 | § 113 | 26.06.2007 | 01.01.2008 | totalrevidiert | - |
 | § 115 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
 | § 119 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
@@ -1700,6 +1708,7 @@ GS 87, 644
 | § 120 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
 | § 121 Abs. 1, b) | 17.05.1992 | 01.07.1992 | geändert | - |
 | § 123 Abs. 2 | 17.05.1992 | 01.07.1992 | geändert | - |
+| § 123 Abs. 3 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
 | § 125 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
 | § 126 Abs. 1, c) | 17.05.1992 | 01.07.1992 | aufgehoben | - |
 | § 127 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
@@ -1712,6 +1721,7 @@ GS 87, 644
 | § 136 Abs. 2 | 17.05.1992 | 01.07.1992 | geändert | - |
 | § 137 Abs. 3 | 22.09.1996 | 01.01.1997 | geändert | - |
 | § 138 Abs. 2 | 22.09.1996 | 01.01.1997 | aufgehoben | - |
+| § 138 Abs. 4 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
 | § 139 Abs. 2 | 22.09.1996 | 01.01.1997 | geändert | - |
 | § 140 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | - |
 | § 141 | 17.05.1992 | 01.07.1992 | totalrevidiert | - |
@@ -1739,19 +1749,17 @@ GS 87, 644
 [^5]: BGS 211.1; vgl. §§ 228 ff. EG ZGB.
 [^6]: BGS 923.12.
 [^7]: Vgl. Art. 802 ff. ZGB.
-[^8]: Vgl. § 284 EG ZGB; BGS 211.1.
-[^9]: Fassung vom 17. Mai 1992; GS 92, 475.
-[^10]: SR 711.
-[^11]: BGS 211.1; vgl. §§ 228ff. EG ZGB.
-[^12]: BGS 725.11.
-[^13]: Fassung vom 17. Mai 1992; GS 92, 475.
-[^14]: BGS 435.141.
-[^15]: BGS 436.11.
-[^16]: Fassung vom 17. Mai 1992; GS 92, 475. Vgl. BGS 711.61.
-[^17]: Fassung vom 17. Mai 1992; GS 92, 475. Vgl. BGS 711.61.
-[^18]: Fassung vom 17. Mai 1992.
-[^19]: SR 151.3 und SR 151.31.
-[^20]: BGS 941.21.
-[^21]: BGS 711.41.
-[^22]: BGS 124.111.
-[^23]: GS 64, 72.
+[^8]: Fassung vom 17. Mai 1992; GS 92, 475.
+[^9]: SR 711.
+[^10]: BGS 725.11.
+[^11]: Fassung vom 17. Mai 1992; GS 92, 475.
+[^12]: BGS 435.141.
+[^13]: BGS 436.11.
+[^14]: Fassung vom 17. Mai 1992; GS 92, 475. Vgl. BGS 711.61.
+[^15]: Fassung vom 17. Mai 1992; GS 92, 475. Vgl. BGS 711.61.
+[^16]: Fassung vom 17. Mai 1992.
+[^17]: SR 151.3 und SR 151.31.
+[^18]: BGS 941.21.
+[^19]: BGS 711.41.
+[^20]: BGS 124.111.
+[^21]: GS 64, 72.
