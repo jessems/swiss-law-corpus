@@ -3,13 +3,13 @@ jurisdiction: "BS"
 number: "162.800"
 title: "Verordnung betreffend die Anstellungsbedingungen der Hilfsassistentinnen bzw. Hilfsassistenten sowie der Assistentinnen und Assistenten in der Kantonalen Verwaltung Basel-Stadt"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/17929/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/17931/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4179"
 format: "pdf"
 ---
 
-Assistenten in der kant. Verwaltung: V
+Assistenten in der kant. Verwaltung: Verordnung
 
 162.800
 
@@ -17,7 +17,7 @@ Verordnung betreffend die Anstellungsbedingungen der
 Hilfsassistentinnen bzw. Hilfsassistenten sowie der
 Assistentinnen und Assistenten in der Kantonalen Verwaltung
 Basel-Stadt
-Vom 13. Mai 2003 (Stand 1. Januar 2011)
+Vom 13. Mai 2003 (Stand 1. Januar 2012)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 3 Abs. 1 des Personalgesetzes vom 17. November
 1999 1) sowie auf § 1 Abs. 3 des Lohngesetzes vom 18. Januar 1995 2),
@@ -38,7 +38,6 @@ Grundsatz sind die Psychiatrische Universitätsklinik sowie die Öffentlichen Za
 Soweit diese Verordnung nichts anderes bestimmt, finden auf die
 Arbeitsverhältnisse die Bestimmungen des Personalgesetzes vom 17.
 November 1999 Anwendung.
-
 1
 
 § 2.
@@ -46,27 +45,21 @@ November 1999 Anwendung.
 Assistentenkategorien
 
 Als Hilfsassistentinnen bzw. -assistenten gelten Honorarpsychologinnen bzw. -psychologen, welche noch keinen Studienabschluss aufweisen und im Stundenlohn arbeiten.
-
 1
 
 § 3.
-1
-Aufgrund ihrer durch Examina festgestellten Ausbildung werden
-folgende Assistentenkategorien unterschieden:
+Aufgrund ihrer durch Examina festgestellten Ausbildung werden folgende Assistentenkategorien unterschieden:
 a)
 Assistentinnen bzw. Assistenten der zahnmedizinischen Fachrichtung sind Ärztinnen bzw. Ärzte der Zahnmedizin, die
 nach erworbenem Staatsexamen bzw. Doktorexamen an den
 Öffentlichen Zahnkliniken eine Weiterbildung absolvieren.
+1
 
 1)
 2)
 
 SG 162.100.
 SG 164.100.
-
-1.1.2011
-
-86
 
 1
 
@@ -104,7 +97,6 @@ Nach Ablauf von fünf Jahren endet das Arbeitsverhältnis ohne weiteres. Die Dep
 kann das Arbeitsverhältnis in Ausnahmefällen um 1 bis maximal 2
 Jahre verlängern. Diese Kompetenz kann an die Anstellungsbehörde
 delegiert werden.
-
 1
 
 § 6.
@@ -112,8 +104,8 @@ delegiert werden.
 Arbeitszeit
 
 Die tägliche Arbeitszeit der Assistentinnen bzw. Assistenten richtet
-sich nach den für die kantonale Verwaltung geltenden Bestimmungen. Allfällige davon abweichende Regelungen der Öffentlichen
-Zahnkliniken bzw. der Psychiatrischen Universitätsklinik gehen vor.
+sich nach den für die kantonale Verwaltung geltenden Bestimmungen.
+Allfällige davon abweichende Regelungen der Öffentlichen Zahnkliniken bzw. der Psychiatrischen Universitätsklinik gehen vor.
 2
 Angeordnete Überstunden sind unter Berücksichtigung der betrieblichen Erfordernisse durch Gewährung entsprechender Freizeit auszugleichen. Eine Barentschädigung wird nicht gewährt.
 3
@@ -124,8 +116,9 @@ Hilfsassistentinnen bzw. -assistenten werden nur stundenweise beschäftigt.
 
 Vorsorge
 
-Die Assistentinnen bzw. Assistenten der zahnmedizinischen Fachrichtung haben sich unmittelbar bei Stellenantritt definitiv für die
-Versicherung bei der Vorsorgestiftung VSAO (Verband Schweizerischer Assistenz- und Oberärzte) oder für den Eintritt in die Pensionskasse Basel-Stadt zu entscheiden. 3)
+Die Assistentinnen bzw. Assistenten der zahnmedizinischen Fachrichtung haben sich unmittelbar bei Stellenantritt definitiv für die Versicherung bei der Vorsorgestiftung VSAO (Verband Schweizerischer
+Assistenz- und Oberärzte) oder für den Eintritt in die Pensionskasse
+Basel-Stadt zu entscheiden. 3)
 1
 
 3)
@@ -136,24 +129,22 @@ Versicherung bei der Vorsorgestiftung VSAO (Verband Schweizerischer Assistenz- u
 
 162.800
 
-Assistenten in der kant. Verwaltung: V
+Assistenten in der kant. Verwaltung: Verordnung
 
-2
 Die Hilfsassistentinnen bzw. -assistenten bzw. Assistenten der übrigen Fachrichtungen werden bei der Pensionskasse Basel-Stadt versichert.
+2
 
 III. Kündigung des Arbeitsverhältnisses
 § 8.
 
 Kündigung
 
-Die Kündigungsfrist des Arbeitsverhältnisses für Assistentinnen
-bzw. Assistenten beträgt für beide Vertragsparteien einen Monat.
-Von der ersten Vertragserneuerung an verlängert sie sich auf drei
-Monate.
+Die Kündigungsfrist des Arbeitsverhältnisses für Assistentinnen bzw.
+Assistenten beträgt für beide Vertragsparteien einen Monat. Von der
+ersten Vertragserneuerung an verlängert sie sich auf drei Monate.
 2
 Die Kündigungsfrist des Arbeitsverhältnisses für Hilfsassistentinnen
 bzw. -assistenten beträgt für beide Vertragsparteien einen Monat.
-
 1
 
 IV. Lohn
@@ -169,15 +160,15 @@ Bruttolohn/Jahr
 
 inkl. 13. Monatslohn
 
-Im 1. halben Dienst- CHF 63'765
-jahr
-(Jahresansatz)
+Im 1. halben Dienstjahr (Jahresansatz)
+
+CHF 63'765
 
 CHF 69'078.75
 
-Im 2. halben Dienst- CHF 70'530
-jahr
-(Jahresansatz)
+Im 2. halben Dienstjahr (Jahresansatz)
+
+CHF 70'530
 
 CHF 76'407.50
 
@@ -205,30 +196,21 @@ CHF 90'441
 
 CHF 97'977.75
 
-§ 10. 5)
-Die Assistentinnen und Assistenten mit Doktor- bzw. Staatsexamen
-in Zahnheilkunde werden an den Öffentlichen Zahnkliniken wie folgt
-entlöhnt (Wert 1. Januar 2011 6)):
-
-1
-
-§ 9 in der Fassung des RRB vom 14. 12. 2010 (wirksam seit 1. 1. 2011).
-§ 10 in der Fassung des RRB vom 14. 12. 2010 (wirksam seit 1. 1. 2011).
-6)
-§ 10: Jahreszahl redaktionell berichtigt.
 4)
 
-5)
-
-1.1.2011
-
-86
+§ 9 in der Fassung des RRB vom 14. 12. 2010 (wirksam seit 1. 1. 2011).
 
 3
 
 162.800
 
 Dienstverhältnis
+
+§ 10. 5)
+Die Assistentinnen und Assistenten mit Doktor- bzw. Staatsexamen
+in Zahnheilkunde werden an den Öffentlichen Zahnkliniken wie folgt
+entlöhnt (Wert 1. Januar 2011 6)):
+1
 
 Ansatz
 
@@ -270,7 +252,9 @@ CHF 105'638.00
 
 Anwendung des Lohngesetzes
 
-Den Assistentinnen bzw. Assistenten werden die den Mitarbeitenden des Kantons Basel-Stadt zustehenden Kinder- und Unterhaltszulagen ausgerichtet.
+Den Assistentinnen bzw. Assistenten werden die den Mitarbeitenden
+des Kantons Basel-Stadt zustehenden Kinder- und Unterhaltszulagen
+ausgerichtet.
 2
 Die sinngemässe Anwendung von § 24 des Lohngesetzes ist auf die
 Weiterzahlung des Lohnes im Todesfall für die Dauer der massgeblichen Kündigungsfrist beschränkt.
@@ -284,7 +268,6 @@ Lohnfestsetzung
 
 Die Lohnfestsetzung der Assistentinnen bzw. Assistenten erfolgt
 durch die zuständigen dezentralen Personaldienste.
-
 1
 
 § 13. 7)
@@ -292,11 +275,23 @@ durch die zuständigen dezentralen Personaldienste.
 Entlöhnung der Hilfsassistentinnen bzw. -assistenten
 
 Die Hilfsassistentinnen bzw. -assistenten erhalten einen Stundenlohn
-von CHF 20.38 (Wert 1. Januar 2011) zuzüglich Ferienentschädigung
-9,24% CHF 1.88 und Anteil 13. Monatslohn 8,33% CHF 1.85. Total
-CHF 24.11. Dazu kommen allfällige Familien- sowie Unterhaltszulagen.
-
+von CHF 20.38 (Wert 1. Januar 2012) zuzüglich Ferienentschädigung
+10,64% CHF 2.17 und Anteil 13. Monatslohn 8,33% CHF 1.88, Total
+CHF 24.43. Dazu kommen allfällige Familien- sowie Unterhaltszulagen.
 1
+
+§ 10 in der Fassung des RRB vom 14. 12. 2010 (wirksam seit 1. 1. 2011).
+§ 10: Jahreszahl redaktionell berichtigt.
+7)
+§ 13 in der Fassung des RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+5)
+6)
+
+4
+
+Assistenten in der kant. Verwaltung: Verordnung
+
+162.800
 
 V. Schlussbestimmungen
 § 14.
@@ -306,34 +301,18 @@ gemäss den Bestimmungen dieser Verordnung eine frankenmässige
 Besserstellung erfolgt.
 1
 
-7)
-
-4
-
-§ 13 in der Fassung des RRB vom 14. 12. 2010 (wirksam seit 1. 1. 2011).
-
-Assistenten in der kant. Verwaltung: V
-
-162.800
-
 § 15.
 Alle Verträge, welche ab dem Zeitpunkt des Inkrafttretens dieser
 Verordnung abgeschlossen werden, unterstehen den Bestimmungen
 dieser Verordnung.
-
 1
 
 § 16.
-Diese Verordnung ist zu publizieren; sie wird per 1. Januar 2003
-wirksam. 8)
+Diese Verordnung ist zu publizieren; sie wird per 1. Januar 2003 wirksam. 8)
 1
 
 8)
 
 Publiziert am 10. 1. 2004.
-
-1.1.2011
-
-86
 
 5
