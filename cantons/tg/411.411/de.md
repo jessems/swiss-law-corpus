@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "411.411"
 title: "Verordnung des Regierungsrates über die Sonderschulung, Heilpädagogische Früherziehung, Spitalschulung und spezielle Unterstützungsangebote"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/87186/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/87187/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17697"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ Kostengutsprachen
 1) 850.71
 2) 411.111
 
-1/2011
+1/2012
 
 1
 
@@ -113,7 +113,7 @@ Belange gewährleistet sind:
 
 2
 
-1/2011
+1/2012
 
 Sonderschulverordnung - RRV
 
@@ -170,7 +170,7 @@ Eintritt, dass Daten an Nachfolgeinstitutionen weitergegeben werden
 dürfen.
 1
 
-1/2011
+1/2012
 
 Personal
 
@@ -188,19 +188,14 @@ Sonderschulverordnung - RRV
 § 10
 Die Sonderschulen erheben bei den Eltern einen Beitrag an die Kosten
 für Betreuung, Unterkunft und Verpflegung entsprechend dem Amtsentscheid über die Sonderschulung.
-2
-Bei Externatsplatzierungen werden Fr. 1800.– und bei Internatsplatzierungen Fr. 3600.– pro Jahr erhoben. Die Abrechnung erfolgt pro
-Kalendertag. Die Sonderschule kann anstelle einer Jahrespauschale eine
-Abrechnung pro beanspruchte Leistung vornehmen. Pro Mittagessen gilt
-eine Pauschale von Fr. 10.–, bei Unterkunft und Verpflegung Fr. 20.–.
+1)2 Bei Externatsplatzierungen werden Fr. 1 440.– und bei Internatsplatzierungen Fr. 2 880.– pro Jahr erhoben. Die Abrechnung erfolgt pro Kalendertag. Die Sonderschule kann anstelle einer Jahrespauschale eine Abrechnung pro beanspruchte Leistung vornehmen. Pro Mittagessen gilt eine
+Pauschale von Fr. 10.–, bei Unterkunft und Verpflegung Fr. 20.–.
 1
 
 2. Entscheid über Sonderschulungsmassnahmen
 Sonderschulbedarf
 
 Berichterstattung
-
-4
 
 § 11
 1
@@ -226,10 +221,16 @@ Das Amt entscheidet bei einer integrativen Sonderschulung über:
 3. die Finanzierung.
 § 12
 Das Amt ist jährlich über den Stand der Umsetzung der Massnahmen bei
-Sonderschülerinnen und Sonderschülern mit dem kantonalen
-Förderbericht zu informieren.
+Sonderschülerinnen und Sonderschülern mit dem kantonalen Förderbericht zu informieren.
 
-1/2011
+1) Fassung
+
+gemäss RRV vom 29. November 2011, in Kraft gesetzt auf den
+1. Januar 2012.
+
+4
+
+1/2012
 
 Sonderschulverordnung - RRV
 
@@ -289,7 +290,7 @@ Leistungen
 
 1) 411.11
 
-1/2011
+1/2012
 
 5
 
@@ -352,7 +353,7 @@ einem Monat keine Leistungen erbracht hat; vorbehalten bleiben
 Schulferien, notwendige Spitalaufenthalte und weitere Spezialfälle. Das
 Departement kann ergänzende Richtlinien erlassen.
 
-1/2011
+1/2012
 
 Sonderschulverordnung - RRV
 
@@ -395,7 +396,7 @@ ungenügend begründeten oder dokumentierten Gesuchen wird der
 Zuschlag gekürzt oder verweigert.
 1
 
-1/2011
+1/2012
 
 411.411
 
@@ -461,7 +462,7 @@ die Kinder mit Wohnsitz im Kanton Thurgau aufgewendeten Betreuungsstunden.
 3
 Für Transport-, Verwaltungs- und Betriebskosten wird ein Zuschlag gewährt.
 
-1/2011
+1/2012
 
 Sonderschulverordnung - RRV
 
@@ -504,7 +505,7 @@ ein abweichender Entscheid erlassen.
 2
 Die Finanzierung der Spitalschulung nach den §§ 26 und 27 gilt ab 2012.
 
-1/2011
+1/2012
 
 411.411
 
@@ -539,4 +540,4 @@ Diese Verordnung tritt auf den 1. Januar 2011 in Kraft.
 
 10
 
-1/2011
+1/2012
