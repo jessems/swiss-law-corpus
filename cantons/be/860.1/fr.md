@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.1"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/102764/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/102798/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19876"
 format: "pdf"
 ---
@@ -92,27 +92,262 @@ Pilotage
 communes.
 2 Il veille à ce que les prestations nécessaires soient mises sur pied en collaboration avec les communes
 
-ainsi qu'avec des organes responsables publics et privés.
+ainsi qu'avec des organismes [Teneur du 24. 1. 2011] responsables publics et privés.
 Art. 7
 Egalité entre hommes et femmes
 L'aide sociale respecte le principe de l'égalité entre la femme et l'homme.
-Art. 8
-Secret professionnel
+Art. 8 [Teneur du 24. 1. 2011]
+Secret en matière d'aide sociale, obligations et droits de dénoncer [Teneur du 24. 1. 2011]
 1 Les personnes chargées de l'exécution de la présente loi sont tenues de taire les faits dont elles
 
-prennent connaissance dans le cadre de leur activité et qui, de par leur nature ou en vertu d'une
-disposition spéciale, doivent être gardés secrets.
-2 Elles sont autorisées à transmettre des informations aux autorités ou à des particuliers à condition que
+prennent connaissance dans le cadre de leur activité.
+2 L'obligation de garder le secret en matière d'aide sociale disparaît si
 
-les personnes concernées donnent leur consentement expresse ou si ces informations sont
-indispensables à l'exécution des tâches relevant de l'aide sociale.
-3 Les obligations et les droits d'informer prévus par la législation spéciale sont réservés.
-4 Les personnes chargées de l'exécution de la présente loi sont libérées de l'obligation de dénoncer au
+a
 
-Ministère public les crimes poursuivis d'office qui est inscrite à l'article 48 alinéa 1 de la loi du 11 juin 2009
+la personne concernée a donné son autorisation pour la transmission de renseignements;
+
+b
+
+le service auquel sont subordonnées les personnes chargées de l'exécution de la présente loi
+leur a donné son autorisation pour la transmission de renseignements;
+
+c
+
+un acte punissable est dénoncé ou
+
+d
+
+une disposition légale prévoit une obligation ou un droit de renseigner.
+
+3 Les personnes chargées de l'exécution de la présente loi sont tenues de dénoncer au Ministère public
+
+les faits qu'elles apprennent dans l'exercice de leur activité et qui les conduisent à soupçonner
+a
+
+qu'un crime poursuivi d'office a été commis;
+
+b
+
+qu'un délit poursuivi d'office a été commis en relation avec la perception de prestations d'aide
+sociale ou
+
+c
+
+qu'une infraction au sens de l'article 85 a été commise, sauf si elle était manifestement
+involontaire.
+
+4 Les obligations de dénoncer au Ministère public figurant à l'article 48, alinéa 1 de la loi du 11 juin 2009
+
 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la procédure
-pénale applicable aux mineurs (LiCPM) [RSB 271.1], pour autant qu'il ne s'agisse pas de crimes en
-relation avec la perception de prestations d'aide sociale. [Teneur du 11. 6. 2009]
+pénale applicable aux mineurs (LiCPM) [RSB 271.1] et à l'alinéa 3 disparaissent, si
+a
+
+les informations proviennent de la victime;
+
+b
+
+les informations proviennent de l'époux ou de l'épouse, du partenaire enregistré ou de la
+partenaire enregistrée, du concubin ou de la concubine, du père ou de la mère, d'un frère ou
+d'une soeur ou de l'enfant de la victime ou que
+
+c
+
+la victime soit l'époux ou l'épouse, le partenaire enregistré ou la partenaire enregistrée, le
+concubin ou la concubine, le père ou la mère, le frère ou la soeur ou l'enfant de l'auteur présumé
+ou de l'auteure présumée de l'infraction.
+
+Art. 8a [Introduit le 24. 1. 2011]
+Transmission d'informations à des autorités et à des particuliers
+1 Les personnes chargées de l'exécution de la présente loi sont autorisées à transmettre des informations
+
+sur des faits dont elles prennent connaissance au sens de l'article 8, alinéa 1 si
+a
+
+les données fournies ne font pas référence à des personnes;
+
+b
+
+les personnes concernées donnent leur consentement exprès;
+
+c
+
+l'exécution des tâches relevant de l'aide sociale le requiert impérativement ou
+
+d
+
+une base légale expresse l'exige ou l'autorise.
+
+2 Les informations peuvent en particulier être transmises en vertu de l'alinéa 1, lettre d
+
+a
+
+aux autorités compétentes en matière d'étrangers, sur demande conformément à l'article 97,
+alinéa 2 de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr) [RS 142.20], et
+spontanément conformément à l'article 97, alinéa 3, lettre d LEtr en vertu des dispositions
+d'exécution du Conseil fédéral;
+
+b
+
+aux autorités fiscales du canton et des communes conformément à l'article 155 de la loi du 21
+mai 2000 sur les impôts (LI) [RSB 661.11];
+
+c
+
+aux autorités compétentes en matière de poursuite et de faillite conformément à l'article 91,
+alinéa 5 et à l'article 222, alinéa 5 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes
+et la faillite (LP) [RS 281.1];
+
+d
+
+aux autorités tutélaires conformément à l'article 364 du Code pénal suisse du 21 décembre 1937
+(CP) [RS 311.0] et à l'article 25 de la loi du 28 mai 1911 sur l'introduction du Code civil suisse
+(LiCCS) [RSB 211.1];
+
+e
+
+aux autorités compétentes pour ordonner des mesures conformément à la loi du 22 novembre
+1989 sur la privation de liberté à des fins d'assistance et sur d'autres mesures de l'assistance
+personnelle (LPLA) [RSB 213.316];
+
+f
+
+aux organes de police du canton et des communes conformément à l'article 50, alinéa 4 de la loi
+du 8 juin 1997 sur la police (LPol) [RSB 551.1] nonobstant l'obligation particulière de garder le
+secret;
+
+g
+
+aux institutions et aux organes des assurances sociales, pour autant que le droit fédéral le
+prévoie;
+
+h
+
+aux autres autorités du canton et des communes chargées de l'aide sociale individuelle au sens
+de la présente loi conformément à l'article 2 de la loi du 16 mars 1998 sur les communes (LCo)
+[RSB 170.11];
+
+i
+
+aux autorités de la Confédération et d'autres cantons chargées de l'exécution de l'aide sociale,
+pour autant que les informations soient indispensables à l'exécution de tâches relevant de l'aide
+sociale et que l'autorité qui en fait la demande soit habilitée à les traiter sur la base de
+dispositions légales particulières.
+
+3 Les informations peuvent être transmises uniquement si les autorités et les particuliers qui les ont
+
+demandées décrivent précisément l'objet de leur souhait ou de leur exigence et prouvent leur légitimité à
+les obtenir.
+4 Pour autant que les conditions citées à l'alinéa 1 soient remplies, les personnes chargées de l'exécution
+
+de la présente loi sont également autorisées à transmettre des informations à des autorités et à des
+particuliers qui ne sont soumis à aucune obligation particulière de garder le secret.
+5 La mise en place d'une procédure d'appel électronique ou automatisée requiert une base expresse dans
+
+une loi.
+Art. 8b [Introduit le 24. 1. 2011]
+Acquisition d'informations
+1 Les informations sont en principe recueillies auprès de la personne concernée dans le cadre de
+
+l'obligation de collaborer au sens de l'article 28.
+2 Si cela s'avère impossible ou inapproprié, elles peuvent être obtenues directement auprès de tiers,
+
+conformément aux dispositions de la présente loi.
+3 Pour les informations ne pouvant être obtenues selon ces dispositions, les personnes chargées de
+
+l'exécution de la présente loi demandent une procuration à la personne concernée lorsqu'elle dépose sa
+demande d'aide sociale.
+Art. 8c [Introduit le 24. 1. 2011]
+Obligations de renseigner et droit d'informer
+1 Sont tenus de fournir aux services chargés de l'exécution de la présente loi les renseignements écrits ou
+
+oraux requis à cette fin:
+a
+
+les autorités du canton et des communes conformément à l'article 2 de la loi du 23 mai 1989 sur
+la procédure et la juridiction administratives (LPJA) [RSB 155.21];
+
+b
+
+les personnes et les organisations de droit public ou de droit privé, dans la mesure où elles sont
+chargées d'accomplir des tâches publiques;
+
+c
+
+les personnes vivant en communauté domestique avec une personne qui perçoit ou sollicite des
+prestations d'aide sociale ou ayant à son égard une obligation d'entretien ou d'assistance;
+
+d
+
+les employeurs de personnes percevant ou sollicitant des prestations d'aide sociale;
+
+e
+
+les bailleurs louant des logements à des personnes percevant ou sollicitant des prestations d'aide
+sociale.
+
+2 Sauf dispositions contraires du droit fédéral et dans la mesure où les informations sont nécessaires pour
+
+examiner de manière complète le droit à des prestations au sens de la présente loi, sont en particulier
+tenues de fournir des renseignements:
+a
+
+les autorités du contrôle des habitants;
+
+b
+
+les autorités compétentes en matière d'étrangers pour ce qui concerne le statut des personnes
+relevant du droit des étrangers qui perçoivent des prestations d'aide sociale;
+
+c
+
+les autorités compétentes en matière de circulation routière conformément à l'article 104, alinéa 5
+de la loi fédérale du 19 décembre 1958 sur la circulation routière (LCR) [RS 741.01];
+
+d
+
+les organes de police du canton et des communes;
+
+e
+
+les autorités fiscales pour les données fiscales des personnes percevant, sollicitant ou ayant
+perçu des prestations de l'aide sociale individuelle ou institutionnelle;
+
+f
+
+les institutions et les organes des assurances sociales.
+
+3 Les personnes et les autorités citées aux alinéas 1 et 2 sont notamment tenues de fournir les
+
+renseignements permettant d'examiner
+a
+
+les conditions personnelles et économiques des personnes percevant des prestations d'aide
+sociale;
+
+b
+
+les droits de ces personnes à l'égard de tiers;
+
+c
+
+l'intégration du ou de la bénéficiaire de prestations;
+
+d
+
+l'existence d'une obligation de rembourser au sens de la présente loi ou
+
+e
+
+la situation financière des personnes qui perçoivent des prestations de l'aide sociale
+institutionnelle ainsi que celle de leurs parents ou de leur représentation légale si cela s'avère
+nécessaire pour fixer la participation aux coûts des bénéficiaires de ces prestations.
+
+4 Les personnes et les autorités citées aux alinéas 1 et 2 peuvent de leur propre chef fournir des
+
+informations aux autorités compétentes pour l'exécution de la présente loi si elles savent de source sûre
+que les personnes visées perçoivent l'aide sociale et si les informations sont indispensables pour
+examiner le droit à des prestations au sens de la présente loi.
 Art. 9
 Subsidiarité
 1 L'aide sociale respecte le principe de subsidiarité.
@@ -130,6 +365,7 @@ La procédure et les voies de recours sont régies par la loi du 23 mai 1989 sur
 administratives (LPJA) [RSB 155.21] pour autant que la présente loi n'en dispose autrement.
 II. Organisation et compétences
 Art. 11
+
 Principe
 L'aide sociale est assurée conjointement par le canton et les communes à moins que la présente loi n'en
 dispose autrement.
@@ -139,7 +375,6 @@ Canton
 2 Il veille à ce que les prestations requises soient mises sur pied, financées, coordonnées et contrôlées.
 
 Art. 13
-
 Conseil-exécutif
 Le Conseil-exécutif
 a
@@ -189,7 +424,7 @@ contrôle régulièrement l'efficacité et la qualité des prestations offertes;
 
 f
 
-surveille l'activité des communes dans le domaine de l'aide sociale;
+... [Abrogée le 24. 1. 2011]
 
 g
 
@@ -215,42 +450,71 @@ objectifs cantonaux et en contrôlent régulièrement l'efficacité.
 2 Elles aident la Direction de la santé publique et de la prévoyance sociale à mettre sur pied des
 
 prestations d'aide sociale institutionnelle et les proposent avec l'autorisation de cette dernière.
-3 Elles peuvent financer elles-mêmes des prestations de l'aide sociale institutionnelle n'entrant pas dans
+3 Elles peuvent financer elles-mêmes des prestations de l'aide sociale institutionnelle non admises à la
 
-le cadre des objectifs cantonaux ou avec l'autorisation de la Direction de la santé publique et de la
-prévoyance sociale.
+compensation des charges par la Direction de la santé publique et de la prévoyance sociale. [Teneur du
+24. 1. 2011]
+
 Art. 16
 Autorités sociales
 1. Organisation
 1 Toutes les communes municipales et les communes mixtes sont dotées d'une autorité sociale.
-2 Les communes peuvent constituer une autorité sociale régionale avec d'autres communes.
-3 Le conseil communal fait office d'autorité sociale à moins que la commune n'en dispose autrement.
+2 Le conseil communal fait office d'autorité sociale à moins que la commune n'en dispose autrement.
 
-Art. 17
+[Teneur du 24. 1. 2011]
+3 Les communes peuvent constituer une autorité sociale conjointe avec d'autres communes. [Teneur du
+
+24. 1. 2011]
+4 Les communes qui administrent un service social conjoint constituent une autorité sociale unique.
+
+[Introduit le 24. 1. 2011]
+
+Art. 17 [Teneur du 24. 1. 2011]
 2. Tâches
-Les autorités sociales
+1 L'autorité sociale définit l'orientation stratégique du service social.
+2 Elle surveille le service social, en particulier
+
 a
 
-évaluent les problèmes fondamentaux liés à l'aide sociale;
+en contrôlant l'organisation qu'il a mise en place pour la réglementation des compétences, le
+déroulement des activités et les mesures adoptées pour prévenir la perception illicite de
+prestations;
 
 b
 
-surveillent le service social et le soutiennent dans l'exécution de ses tâches;
+en examinant régulièrement des dossiers de personnes percevant ou ayant perçu l'aide sociale
+afin de s'assurer que les dispositions légales sont respectées; à cette fin, elle peut exiger que le
+service social lui remette une liste nominative des cas;
 
 c
 
-inventorient les besoins de la commune en matière de prestations;
+en prenant des mesures si elle constate des manquements, pour autant qu'elle y soit habilitée;
 
 d
 
-élaborent des bases de planification à l'intention de la Direction de la santé publique et de la
-prévoyance sociale;
+en exigeant du service social qu'il remédie aux manquements constatés ou en proposant à
+l'organe communal compétent de prendre des mesures si elle n'y est pas habilitée.
 
-e
+3 Elle soutient le service social dans l'exécution de ses tâches
 
-assurent les prestations de l'aide sociale institutionnelle avec l'autorisation de la Direction de la
-santé publique et de la prévoyance sociale.
+a
 
+en évaluant les problèmes fondamentaux liés au versement de l'aide matérielle et en prenant les
+décisions y relatives;
+
+b
+
+en se prononçant à titre consultatif sur des questions relevant de la compétence du service
+social.
+
+4 Elle assume des tâches de controlling et de planification en inventoriant les besoins en prestations dans
+
+la commune et en rendant compte à la Direction de la santé publique et de la prévoyance sociale de ses
+activités et du travail du service social.
+5 Les communes peuvent déléguer à l'autorité sociale des tâches relevant de l'aide sociale institutionnelle.
+6 Elles sont régulièrement informées par leur autorité sociale compétente de tous les événements
+
+importants touchant le domaine dont elle assume la responsabilité.
 Art. 18
 Service social
 1. Organisation
@@ -258,9 +522,27 @@ Service social
 
 administrent un conjointement avec d'autres communes ou s'affilient au service social d'une autre
 commune.
-2 Le Conseil-exécutif édicte des prescriptions sur la taille minimale ainsi que sur l'effectif en personnel
+2 Les communes veillent à ce que leur service social soit organisé de manière appropriée et efficiente.
 
-spécialisé des services sociaux.
+[Teneur du 1. 2. 2011]
+3 Le Conseil-exécutif édicte des prescriptions sur [Introduit le 1. 2. 2011]
+
+a
+
+la taille minimale des services sociaux,
+
+b
+
+l'effectif en personnel des services sociaux,
+
+c
+
+les tâches incombant au personnel spécialisé et
+
+d
+
+les exigences auxquelles doit satisfaire le personnel spécialisé.
+
 Art. 19
 2. Tâches
 1 Les services sociaux exécutent l'aide sociale individuelle et en particulier, à ce titre,
@@ -291,34 +573,67 @@ fixent le montant de l'aide et octroient les prestations.
 
 2 Ils remplissent des tâches relevant de la législation spéciale, notamment en matière de tutelle et de
 
-protection de l'enfance, ou d'un contrat de prestations passé entre l'organe responsable et la Direction de
-la santé publique et de la prévoyance sociale.
-3 Les organes responsables des services sociaux rendent régulièrement compte à la Direction de la santé
+protection de l'enfance, ou d'un contrat de prestations passé entre l'organisme [Teneur du 24. 1. 2011]
+responsable et la Direction de la santé publique et de la prévoyance sociale.
+3 Les organismes [Teneur du 24. 1. 2011] responsables des services sociaux rendent régulièrement
 
-publique et de la prévoyance sociale et lui fournissent les données requises.
-Art. 20
-Commission de consultation
+compte à la Direction de la santé publique et de la prévoyance sociale et lui fournissent les données
+requises.
+Art. 19a [Introduit le 1. 2. 2011]
+Service d'inspection sociale
+1 La Direction de la santé publique et de la prévoyance sociale veille à ce que tous les services sociaux
+
+du canton aient, dans des cas dûment motivés, la possibilité de faire appel à un inspecteur social ou à une
+inspectrice sociale pour établir des faits spécifiques.
+2 Les communes peuvent mettre sur pied des services d'inspection sociale chargés d'effectuer des
+
+enquêtes au sens des articles 50a ss ou charger des tiers d'effectuer de telles enquêtes.
+3 La Direction de la santé publique et de la prévoyance sociale peut engager elle-même des inspecteurs
+
+sociaux et des inspectrices sociales ou charger des tiers de mener des inspections sociales au sens des
+articles 50a ss en concluant avec eux des contrats de prestations qui règlent la nature, la quantité et la
+qualité des prestations ainsi que leur rétribution et les modalités d'assurance-qualité.
+4 Le canton et les communes peuvent instituer des organismes de droit privé chargés d'effectuer des
+
+inspections sociales au sens des articles 50a ss sur mandat des services sociaux.
+Art. 19b [Introduit le 24. 1. 2011]
+Collaboration interinstitutionnelle
+1 Les services sociaux collaborent avec d'autres institutions, notamment avec les organes de l'assurance-
+
+chômage, de l'assurance-invalidité et de l'orientation professionnelle et personnelle, afin de favoriser
+l'insertion des personnes tributaires de l'aide sociale ainsi que leur autonomie financière.
+2 Dans la mesure du possible, les institutions participantes coordonnent leurs offres de mesures
+
+d'insertion.
+3 Le Conseil-exécutif règle les détails par voie d'ordonnance.
+
+Art. 20 [Teneur du 24. 1. 2011]
+Collaboration entre le canton et les communes [Teneur du 24. 1. 2011]
 1 La collaboration entre le canton et les communes et la discussion de problèmes communs sont assurés
 
-par le Groupe de contact entre le canton et les communes et par une commission de consultation.
-2 Le Groupe de contact s'occupe des questions de principe, la commission de consultation des questions
+par le Groupe de contact entre le canton et les communes et par une commission consultative.
+2 Le Groupe de contact traite en particulier des questions relatives à la répartition des tâches entre le
 
-spécifiques.
-3 Le Conseil-exécutif désigne la commission de consultation et en définit les tâches et l'organisation. Il
+canton et les communes.
+3 La commission consultative conseille le Conseil-exécutif, l'administration et les communes pour la mise
 
-peut lui adjoindre une ou plusieurs personnes ayant voix consultative représentant les fournisseurs de
-prestations et les organisations spécialisées.
+en oeuvre de la présente loi, en particulier en vue de promouvoir une politique cantonale globale de
+couverture du minimum vital.
+4 Le Conseil-exécutif désigne la commission consultative et en définit les tâches et l'organisation. Il peut
+
+lui adjoindre une ou plusieurs personnes représentant les fournisseurs de prestations et les organisations
+spécialisées.
 Art. 21
 Organes de médiation
 La Direction de la santé publique et de la prévoyance sociale peut encourager la mise sur pied d'organes
 de médiation dans le domaine de l'aide sociale institutionnelle et les soutenir.
+
 III. Aide sociale individuelle
 1. Dispositions générales
 Art. 22
 Prestations
 L'aide sociale individuelle comprend des prestations d'aide personnelle et d'aide matérielle.
 Art. 23
-
 Droit aux prestations
 1 Toutes les personnes dans le besoin ont droit à l'aide sociale personnelle et matérielle.
 2 Sont considérées comme telles les personnes qui ne peuvent pas subvenir à leurs besoins, que ce soit
@@ -381,13 +696,13 @@ L'aide personnelle est octroyée sous forme de conseil, d'encadrement, de média
 3. Aide matérielle
 Art. 30
 Principe
-
 1 L'aide matérielle couvre les besoins de première nécessité des bénéficiaires et leur permet de participer
 
 à la vie sociale.
-2 Les réductions au sens de l'article 36 ainsi que les restrictions pour les personnes de passage dans le
+2 Sont en particulier réservées les restrictions frappant les personnes qui ne peuvent pas prétendre à
 
-canton ou y séjournant illégalement sont réservées.
+l'aide sociale en vertu de réglementations internationales, qui sont de passage en Suisse ou qui y
+séjournent illégalement, ainsi que les réductions au sens de l'article 36. [Teneur du 24. 1. 2011]
 3 Les fonds propres et les créances de tiers sont pris en compte dans une mesure équitable dans le calcul
 
 de l'aide.
@@ -456,18 +771,28 @@ Aide particulière
 
 allocations spéciales aux personnes dans le besoin ayant droit aux prestations de l'assurance-vieillesse et
 survivants ou à l'assurance-invalidité.
+
 2 Le Grand Conseil règle les détails par voie de décret.
 
 Art. 34
-Aide en cas de fortune
-1 A titre exceptionnel, l'aide matérielle peut également être versée lorsque la personne qui en fait la
+Aide en cas de fortune ou de prestations de tiers en suspens [Teneur du 24. 1. 2011]
+1 A titre exceptionnel, l'aide matérielle peut également être versée lorsqu'une personne dispose de
 
-demande dispose de valeurs dont la réalisation n'est pas possible ou ne peut pas être exigée au moment
-de la demande.
+valeurs dont la réalisation n'est pas possible ou ne peut pas être exigée au moment de la demande ou
+lorsqu'elle est en attente de prestations de tiers auxquelles elle a droit. [Teneur du 24. 1. 2011]
 2 L'octroi de l'aide peut être subordonné à la cession de créances à la commune.
+3 Si le service social a fourni des avances de prestations d'assurances sociales, il peut exiger de
+
+l'assureur qu'il lui verse directement le montant dû. [Introduit le 24. 1. 2011]
+4 Les organismes responsables des services sociaux sont tenus de faire inscrire au registre foncier les
+
+hypothèques légales au sens de l'article 109b, lettre b [Teneur du 16. 6. 2011] LiCCS. [Introduit le 24. 1.
+2011]
+5 Le Conseil-exécutif règle les exceptions à l'obligation d'inscription selon l'alinéa 4 par voie d'ordonnance.
+
+[Introduit le 24. 1. 2011]
 
 Art. 35
-
 Aide en cas de mesures d'insertion
 1 Le service social examine avec les bénéficiaires de l'aide sociale les mesures qui peuvent contribuer à
 
@@ -510,6 +835,7 @@ fournir.
 
 Art. 39
 Usage réservé
+
 1 Le service social peut verser l'aide matérielle à des tiers afin de s'assurer que les bénéficiaires en font
 
 l'usage prévu.
@@ -519,20 +845,18 @@ pas être créditée à la commune à titre de compensation.
 4. Remboursement
 Art. 40
 Bénéficiaires
-1 Les personnes ayant bénéficié de l'aide matérielle sont tenues de la rembourser lorsque leurs conditions
+1 Les personnes ayant bénéficié de l'aide matérielle sont tenues de la rembourser dès que leurs
 
-économiques s'améliorent notablement et que le remboursement peut être exigé.
-2 Les personnes ayant bénéficié de l'aide matérielle en possédant de la fortune sont tenues de la
+conditions économiques se sont sensiblement améliorées. [Teneur du 24. 1. 2011]
+2 Les personnes bénéficiant de l'aide matérielle en possédant de la fortune sont tenues de la rembourser
 
-rembourser lorsque tout ou partie de leur fortune est réalisable ou a été réalisée et que le remboursement
-peut être exigé.
-3 Les personnes ayant bénéficié de l'aide matérielle en attendant de toucher des prestations d'assurances
+dès que leurs biens ont été réalisés ou sont réalisables. [Teneur du 24. 1. 2011]
+3 Les personnes ayant bénéficié de l'aide matérielle en attendant de toucher des prestations de tiers sont
 
-sont tenues de la rembourser dès que les prestations sont exigibles. En pareil cas, le service social peut
-demander à l'assureur de lui verser directement le montant dû.
+tenues de la rembourser dès que leurs prestations peuvent être réalisées. [Teneur du 24. 1. 2011]
 4 Les personnes s'étant trouvées dans le dénuement par une faute grave de leur part doivent rembourser
 
-l'aide matérielle dont elles ont bénéficié dès qu'elles sont en mesure de le faire.
+l'aide matérielle qu'il a fallu leur verser en raison de cette situation. [Teneur du 24. 1. 2011]
 5 Les personnes ayant indûment bénéficié de l'aide matérielle sont tenues de la rembourser avec intérêts.
 
 Art. 41 [Teneur du 8. 9. 2005]
@@ -547,56 +871,114 @@ découlent du droit de la famille ou de l’article 13 de la loi fédérale du 1
 enregistré entre personnes du même sexe (loi sur le partenariat enregistré, LPart) [RS 211.231].
 Art. 42
 Tierces personnes
-1 Lorsque des héritiers ou d'autres personnes ont tiré profit de la succession ou touché des prestations
+1 L'aide matérielle dont a bénéficié une personne avant son décès doit être remboursée [Teneur du 24. 1.
 
-d'assurances-vie, ils sont tenus de rembourser l'aide matérielle dont a bénéficié la personne défunte.
-2 Il convient de tenir compte de la situation personnelle de celui ou celle qui a tiré profit de la succession
-
-et de ses relations avec la personne défunte.
-Art. 43
-Libération de l'obligation de rembourser
-1 L'aide matérielle ne doit pas être remboursée
+2011]
 
 a
 
-lorsqu'elle a été légitimement allouée pendant que la personne était encore mineure ou n'avait
-pas terminé sa formation initiale, à l'exception des avances de prestations d'assurances sociales,
-des bourses, des allocations pour enfants et autres prestations de même nature destinées à
-l'entretien d'un enfant;
+par les héritiers et héritières ou les légataires si la succession n'est pas surendettée et dès lors
+qu'ils en tirent profit;
 
 b
 
-lorsqu'elle a été allouée pendant que la personne participait à une mesure d'insertion convenue
-par contrat.
+par les bénéficiaires d'une prestation d'assurance-vie versée suite au décès de la personne.
 
-2 Il est possible de renoncer totalement ou partiellement au remboursement dans les cas de rigueur ou
+2 Il convient de tenir compte de la situation personnelle de celui ou celle qui a tiré profit de la succession
 
-pour des motifs d'équité.
+et de ses relations avec la personne défunte.
+Art. 43 [Teneur du 24. 1. 2011]
+Libération de l'obligation de rembourser
+1 La part de l'aide matérielle allouée pour couvrir les coûts inhérents à des prestations de l'aide sociale
+
+institutionnelle ne doit pas être remboursée dans la mesure où elle dépasse le montant octroyé pour
+couvrir les besoins de première nécessité.
+2 Le droit au remboursement au sens de l'article 40, alinéa 1 ne peut pas prendre naissance lorsque l'aide
+
+matérielle
+a
+
+a été perçue licitement pendant que la personne était mineure ou n'avait pas encore terminé sa
+formation initiale, à l'exception des avances de prestations d'assurances sociales, des bourses,
+des allocations familiales et autres prestations de même nature destinées à l'entretien d'un
+enfant;
+
+b
+
+a été perçue pendant que la personne participait à une mesure d'insertion au sens de l'article 72,
+à l'exception des avances de prestations d'assurances sociales, des bourses, des allocations
+familiales et autres prestations de même nature destinées à l'entretien.
+
+3 Sur demande, il est possible de renoncer totalement ou partiellement au remboursement dans les cas
+
+de rigueur.
+4 Le Conseil-exécutif définit les critères caractérisant les cas de rigueur selon l'alinéa 3 par voie
+
+d'ordonnance.
 Art. 44
 Procédure
-1 Le service social ayant octroyé l'aide matérielle examine si les conditions de remboursement sont
+1 Le service social ayant octroyé l'aide matérielle examine régulièrement si les conditions de
 
-remplies et informe tous les services sociaux du canton de Berne qui ont droit à un remboursement.
-2 Si les conditions de remboursement sont remplies, le service social conclut dans la mesure du possible
+remboursement sont remplies. [Teneur du 24. 1. 2011]
+2 Si les conditions sont remplies, le service social est tenu de faire valoir son droit au remboursement. Il
 
-avec la personne concernée une convention fixant les modalités de remboursement.
+conclut dans la mesure du possible avec la personne concernée une convention fixant les modalités du
+remboursement. [Teneur du 24. 1. 2011]
 3 Lorsqu'aucune convention ne peut être conclue, le service social ordonne le remboursement par voie de
 
 décision.
+4 Le service social informe les services sociaux du canton de Berne ayant également droit à un
+
+remboursement. [Introduit le 24. 1. 2011]
+Art. 44a [Introduit le 1. 2. 2011]
+Encaissement
+1 Les communes se voient allouer une provision d'encaissement afin d'inciter leurs services sociaux à
+
+procéder à des actes de recouvrement.
+2 Le Conseil-exécutif détermine le montant de la provision d'encaissement ainsi que les revenus sur la
+
+base desquels elle est allouée. Ceux-ci peuvent notamment englober
+a
+
+les prestations d'entretien de droit familial,
+
+b
+
+les avances de prestations d'assurances,
+
+c
+
+les remboursements.
+
+Art. 44b [Introduit le 24. 1. 2011]
+Compensation
+1 Le service social peut compenser ses créances en remboursement au sens de l'article 44 avec des
+
+prestations exigibles, moyennant le respect des principes énoncés à l'article 36, alinéa 2.
+2 Les personnes soumises à remboursement en raison d'un dénuement consécutif à une faute grave de
+
+leur part ou de violations d'obligations liées au versement de l'aide matérielle se voient tout d'abord
+sanctionnées par une réduction des prestations, pour autant que les conditions de l'article 36 soient
+remplies.
 Art. 45
 Prescription
-1 Le droit au remboursement se prescrit par un an à compter du jour où le service social en a pris
+1 Le droit au remboursement se prescrit par un an à compter du jour où le service social a pris
 
-connaissance, mais dans tous les cas par dix ans à partir du jour de la naissance du droit.
-2 Le délai de prescription d'un an est interrompu par toute action en recouvrement. Il est suspendu aussi
+connaissance de faits le justifiant, mais au plus tard dans les dix ans suivant le versement de chaque
+prestation. [Teneur du 24. 1. 2011]
+2 Si le remboursement fait l'objet d'une convention ou d'une décision, un nouveau délai de prescription de
 
-longtemps que la personne tenue au remboursement ne peut pas être poursuivie en Suisse.
-3 Si le remboursement est convenu d'entente entre les parties ou ordonné par voie de décision, un
+cinq ans remplace les délais prévus à l'alinéa 1 dès que la convention a été signée ou la décision rendue.
+[Teneur du 24. 1. 2011]
+3 Les délais de prescription d'un an au sens de l'alinéa 1 et de cinq ans au sens de l'alinéa 2 sont
 
-nouveau délai de prescription de cinq ans commence de courir.
-4 Le droit au remboursement ne peut plus prendre naissance 15 ans après la date du dernier versement
+interrompus par tout acte de recouvrement ainsi que par des versements partiels de la personne tenue au
+remboursement. Ils sont suspendus aussi longtemps que cette dernière ne peut pas être mise aux
+poursuites en Suisse. [Teneur du 24. 1. 2011]
+4 Si l'obligation de remboursement résulte d'une infraction pour laquelle le droit pénal prévoit un délai de
 
-de l'aide matérielle.
+prescription plus long, celui-ci est également applicable à la créance en remboursement. [Teneur du 24. 1.
+2011]
 5 Le remboursement garanti par un gage immobilier est imprescriptible.
 
 5. Compétence
@@ -612,39 +994,52 @@ dans laquelle la personne a son domicile civil.
 le canton de Berne ou qu'elle a besoin d'une aide immédiate en dehors de sa commune de domicile.
 3 Les conflits de compétence entre communes sont tranchés en procédure d'action par le préfet ou la
 
-préfète de l’arrondissement administratif [Teneur du 28. 3. 2006] de la commune défenderesse.
-4 Les compétences accordées au canton en vertu de la législation spéciale sont réservées.
+préfète de l'arrondissement administratif [Teneur du 28. 3. 2006] de la commune défenderesse.
+4 ... [Abrogé le 24. 1. 2011]
 
 Art. 46a [Introduit le 20. 1. 2009]
-2. Asile
-1 Les compétences définies à l’article 46, alinéas 1 et 2 s’appliquent également aux
+2. Personnes relevant du droit d'asile et apatrides [Teneur du 24. 1. 2011]
+1 Les compétences définies à l'article 46, alinéas 1 et 2 s'appliquent également aux
 
 a
 
-réfugiés pour lesquels la Confédération ne verse plus de subvention à l’aide sociale;
+réfugiés et apatrides reconnus pour lesquels la Confédération ne verse plus de subvention à
+l'aide sociale; [Teneur du 24. 1. 2011]
 
 b
 
-personnes à protéger au bénéfice d’une autorisation de séjour pour lesquelles la Confédération
-ne verse plus de subvention à l’aide sociale;
+personnes à protéger au bénéfice d'une autorisation de séjour pour lesquelles la Confédération
+ne verse plus de subvention à l'aide sociale;
 
 c
 
 personnes admises provisoirement séjournant en Suisse de manière conforme au droit depuis
 plus de sept ans.
 
-2 La Direction de la santé publique et de la prévoyance sociale est compétente pour ce qui concerne les
+2 L'article 3 de la loi du 20 janvier 2009 portant introduction de la loi fédérale sur l'asile et de la loi fédérale
 
-réfugiés et les personnes à protéger au bénéfice d’une autorisation de séjour tant que la Confédération
-verse des subventions à l’aide sociale en faveur de ces personnes.
-3 La Direction de la santé publique et de la prévoyance sociale et les communes peuvent, dans leur
+sur les étrangers (LiLFAE) [RSB 122.20] est réservé. [Teneur du 24. 1. 2011]
+3 ... [Abrogé le 24. 1. 2011]
+4 ... [Abrogé le 24. 1. 2011]
 
-domaine de compétence, déléguer l’octroi de l’aide sociale à des organismes responsables publics ou
-privés par le biais de contrats de prestations. Ces organismes peuvent rendre des décisions dans le cadre
-des compétences déléguées.
-4 Le Conseil-exécutif peut fixer par voie d’ordonnance des conditions minimales pour la conclusion d’un
+Art. 46b [Introduit le 24. 1. 2011]
+Canton
+1 La Direction de la santé publique et de la prévoyance sociale est compétente pour les réfugiés, les
 
-tel contrat de prestations.
+apatrides reconnus et les personnes à protéger au bénéfice d'une autorisation de séjour tant que la
+Confédération verse des subventions à l'aide sociale en leur faveur.
+2 Au surplus, l'octroi de l'aide sociale aux personnes relevant du droit d'asile est régi par la LiLFAE.
+3 Les compétences accordées au canton en vertu de la législation spéciale sont réservées.
+
+Art. 46c [Introduit le 24. 1. 2011]
+Délégation à des tiers
+1 La Direction de la santé publique et de la prévoyance sociale et les communes peuvent déléguer l'octroi
+
+de l'aide sociale au sens des articles 46a et 46b relevant de leur compétence à des organismes
+responsables publics ou privés par le biais de contrats de prestations. Ces organismes peuvent rendre des
+décisions dans les limites des compétences qui leur sont déléguées.
+2 Les articles 62 à 64 sont applicables par analogie.
+
 Art. 47
 Communes bourgeoises
 1. Aide sociale bourgeoise
@@ -658,6 +1053,7 @@ au canton les coûts de l'aide sociale accordée à ses ressortissants.
 3 Les communes bourgeoises peuvent en tout temps renoncer à exercer l'aide sociale bourgeoise pour la
 
 fin d'une année civile. Le Conseil-exécutif règle la procédure.
+
 Art. 48
 2. Contribution des biens de bourgeoisie
 1 Les communes et les corporations bourgeoises qui n'exercent pas l'aide sociale bourgeoise sont tenues
@@ -673,7 +1069,6 @@ titre des recettes.
 biens de bourgeoisie, la procédure à suivre ainsi que la libération de l'obligation de verser une
 contribution.
 6. Procédure
-
 Art. 49
 Demande
 1 Sauf cas exceptionnels où la procédure d'octroi de l'aide sociale est ouverte d'office, il est nécessaire de
@@ -690,8 +1085,120 @@ pour évaluer la demande.
 2 Lorsque des mesures tutélaires sont indiquées, il adresse un rapport à l'autorité tutélaire et lui soumet
 
 une proposition.
+3 Si des examens médicaux supplémentaires sont nécessaires en ce qui concerne l'intégration d'une
+
+personne dans le besoin dans le monde du travail, le service social peut les ordonner. [Introduit le 1. 2.
+2011]
+4 Il passe les contrats nécessaires avec des médecins. [Introduit le 1. 2. 2011]
+5 Il est habilité à transmettre les données nécessaires à ces médecins. [Introduit le 1. 2. 2011]
+
+Art. 50a [Introduit le 1. 2. 2011]
+Inspections sociales
+1. Définition et conditions
+Les inspections sociales ont pour objet d'enquêter sur des faits spécifiques. Elles peuvent être effectuées
+uniquement
+a
+
+s'il y a de sérieuses raisons de soupçonner qu'une personne perçoit, a perçu ou tente de
+percevoir des prestations de manière illicite et
+
+b
+
+si le service social a utilisé tous les moyens à sa disposition pour établir les faits.
+
+Art. 50b [Introduit le 1. 2. 2011]
+2. Enquêtes
+Les inspecteurs sociaux et les inspectrices sociales enquêtent sur la situation des personnes concernées,
+en particulier en ce qui concerne
+a
+
+leur activité lucrative,
+
+b
+
+leur situation de logement,
+
+c
+
+leur capacité de travail,
+
+d
+
+leur revenu et leur fortune.
+
+Art. 50c [Introduit le 1. 2. 2011]
+
+3. Administration des preuves
+1 Les inspecteurs sociaux et les inspectrices sociales procèdent à l'administration des preuves
+
+conformément à l'article 19 LPJA [RSB 155.21].
+2 Si nécessaire, ils peuvent également recourir aux moyens de preuve suivants:
+
+a
+
+surveillance de la personne concernée à son insu,
+
+b
+
+visite inopinée sur son lieu de travail,
+
+c
+
+visite inopinée à son domicile.
+
+3 Ils ne sont pas autorisés à se rendre sur le lieu de travail ou au domicile de la personne concernée sans
+
+le consentement des ayants droit.
+Art. 50d [Introduit le 1. 2. 2011]
+4. Surveillance
+1 Les personnes concernées peuvent être surveillées uniquement pendant une durée limitée et sur le
+
+domaine public ou sur une portion du domaine privé, visibles de tout un chacun du domaine public. Elles
+doivent être reconnaissables sans recours à des moyens techniques.
+2 Les inspecteurs sociaux et les inspectrices sociales ne doivent pas influencer le comportement des
+
+personnes qu'ils surveillent.
+3 La surveillance peut inclure l'usage de moyens d'enregistrement d'images.
+4 Les services sociaux sont tenus de demander l'accord de l'autorité sociale avant d'ordonner une
+
+surveillance.
+Art. 50e [Introduit le 1. 2. 2011]
+5. Inspecteurs sociaux et inspectrices sociales
+1 Les inspections sociales peuvent être effectuées uniquement par des personnes qualifiées.
+2 Le Conseil-exécutif édicte par voie d'ordonnance des prescriptions sur les exigences auxquelles doivent
+
+satisfaire les inspecteurs sociaux et les inspectrices sociales.
+Art. 50f [Introduit le 1. 2. 2011]
+6. Mandat d'inspection sociale
+1 L'inspection sociale est ordonnée par la direction du service social et inscrite au dossier de procédure de
+
+la personne concernée avec indication des faits motivant les soupçons.
+2 Le mandat d'inspection stipule notamment les moyens de preuve pouvant être utilisés par les
+
+inspecteurs sociaux et les inspectrices sociales.
+3 Les inspecteurs sociaux et les inspectrices sociales reçoivent avec le mandat les données requises pour
+
+procéder à leur enquête.
+4 Le Conseil-exécutif peut édicter d'autres prescriptions concernant le contenu des mandats d'inspection
+
+sociale.
+Art. 50g [Introduit le 1. 2. 2011]
+7. Résultats des enquêtes
+1 Les inspecteurs sociaux et les inspectrices sociales rendent compte au service social, lui remettent les
+
+moyens de preuves exploitables et détruisent immédiatement celles qui ne sont pas utilisables.
+2 Les données recueillies dans le cadre de l'inspection sociale sont versées au dossier de la personne
+
+concernée.
+3 Au terme de l'inspection sociale, le service social informe la personne concernée de l'administration des
+
+preuves.
+4 Les services sociaux rendent compte chaque année à la Direction de la santé publique et de la
+
+prévoyance sociale des inspections effectuées ainsi que des résultats obtenus.
 Art. 51
 Décision
+
 1 En principe, le service social rédige et notifie ses décisions sous forme de décisions susceptibles de
 
 recours.
@@ -699,14 +1206,19 @@ recours.
 
 service social est toutefois tenu de rendre une décision susceptible de recours.
 Art. 52
-Recours
-1 Le préfet ou la préfète connaît des recours formés contre les décisions rendues par un service social.
+Protection juridique [Teneur du 24. 1. 2011]
+1 Les décisions émanant d'un service social ou d'un organisme responsable public ou privé relevant de la
+
+compétence d'une commune peuvent faire l'objet d'un recours auprès du préfet ou de la préfète. La
+Direction de la santé publique et de la prévoyance sociale connaît pour sa part des recours formés contre
+les décisions rendues par un organisme responsable public ou privé qui relève de sa compétence. [Teneur
+du 24. 1. 2011]
 2 Les décisions émanant des autorités sociales de la commune bourgeoise de Berne ou de ses abbayes
 
 et sociétés peuvent faire l'objet d'un recours auprès de la Chambre des orphelins.
-3 Les décisions rendues par le préfet ou la préfète ou par la Chambre des orphelins sont susceptibles de
+3 Les décisions sur recours sont susceptibles de recours devant le Tribunal administratif. [Teneur du 24. 1.
 
-recours devant le Tribunal administratif.
+2011]
 4 Le recourant ou la recourante est libre de choisir les personnes et les organisations chargées de sa
 
 représentation en justice.
@@ -728,15 +1240,14 @@ IV. Aide sociale institutionnelle
 1. Dispositions générales
 Art. 58
 Prestations
+1 L'aide sociale institutionnelle désigne les prestations fournies en mode ambulatoire, semi-résidentiel et
 
-1 L'aide sociale institutionnelle désigne les prestations fournies en mode résidentiel ou ambulatoire,
+résidentiel dans les domaines d'activité énumérés à l'article 2. [Teneur du 1. 2. 2011]
+2 Les prestations sont fournies par le canton, les communes, des organismes responsables privés ou des
 
-notamment dans les domaines de la prévention, des conseils et de l'encadrement, des soins et de la
-thérapie, de l'hébergement, de l'éducation et de la formation, de l'occupation et de l'insertion.
-2 Les prestations sont fournies par des organes publics ou privés (fournisseurs de prestations).
-3 Sous réserve de la preuve du besoin, les prestations de l'aide sociale institutionnelle sont accessibles à
+particuliers (fournisseurs de prestations). [Teneur du 1. 2. 2011]
+3 ... [Abrogé le 1. 2. 2011]
 
-toutes les personnes domiciliées ou séjournant dans le canton.
 Art. 59
 Inventaire des besoins et planification
 1 La Direction de la santé publique et de la prévoyance sociale inventorie et analyse régulièrement les
@@ -746,16 +1257,40 @@ besoins en prestations.
 3 Ce faisant, elle tient compte des bases de planification, des rapports et des données remis par les
 
 communes et les fournisseurs de prestations.
-Art. 60
+
+Art. 60 [Teneur du 1. 2. 2011]
 Mise sur pied
-1 Dans les limites des ressources disponibles et des directives stratégiques du Conseil-exécutif au sens
+1 Dans les limites des ressources disponibles et des directives stratégiques du Conseil-exécutif, la
 
-de l'article 13, la Direction de la santé publique et de la prévoyance sociale met sur pied les prestations
-relevant de l'aide sociale institutionnelle.
-2 A cette fin, elle attribue des mandats de prestations aux fournisseurs de prestations ou conclut avec eux
+Direction de la santé publique et de la prévoyance socialemet sur pied les prestations nécessaires.
+2 A cette fin,
 
-des contrats de prestations ou autorise les communes à mettre sur pied des prestations dans certains
-domaines. A titre exceptionnel, elle peut fournir elle-même des prestations.
+a
+
+le service compétent de la Direction de la santé publique et de la prévoyance sociale conclut des
+contrats de prestations avec les fournisseurs de prestations;
+
+b
+
+le service compétent de la Direction de la santé publique et de la prévoyance sociale autorise les
+communes à mettre sur pied des prestations au sens de l'article 71a;
+
+c
+
+le canton, à titre exceptionnel, fournit lui-même des prestations.
+
+Art. 60a [Introduit le 1. 2. 2011]
+Accessibilité des prestations
+1 Sous réserve de la preuve du besoin, les prestations mises sur pied par le canton sont accessibles à
+
+toutes les personnes domiciliées sur son territoire.
+2 Sous réserve de la preuve du besoin, les prestations mises sur pied par une commune sont accessibles
+
+à toutes les personnes domiciliées sur son territoire.
+3 Elles sont également accessibles aux personnes domiciliées dans une autre commune si celle-ci a
+
+conclu avec la commune qui les a mises sur pied un contrat stipulant que ses habitants peuvent en
+bénéficier.
 Art. 61
 Collaboration intercantonale
 1 La Direction de la santé publique et de la prévoyance sociale et les communes peuvent faire appel à
@@ -792,74 +1327,220 @@ nécessaires.
 4 Dans la mesure du possible, ils fixent des objectifs qualitatifs et quantitatifs susceptibles de permettre un
 
 contrôle ultérieur des résultats.
-
 Art. 64
+
 Contrôles de résultats
-1 L'efficacité des prestations de l'aide sociale institutionnelle et des prestations fournies fait l'objet de
+1 L'efficacité des prestations [Teneur du 1. 2. 2011] et des prestations fournies fait l'objet de contrôles
 
-contrôles réguliers.
-2 Si les objectifs fixés ne sont pas atteints, le mandat ou le contrat de prestations doit être adapté ou
+réguliers.
+2 Si les objectifs fixés ne sont pas atteints, le contrat de prestations doit être adapté ou résilié en fonction
 
-résilié en fonction des besoins à couvrir. Les éventuelles sanctions prévues dans le contrat sont
-réservées.
-2. Fournisseurs de prestations
-Art. 65
-Autorisation d'exploiter
-1 Les fournisseurs de prestations qui exploitent une institution résidentielle offrant à ses pensionnaires
+des besoins à couvrir. [Teneur du 1. 2. 2011]
+2. Surveillance et autorisation [Teneur du 24. 1. 2011]
+Art. 65 [Teneur du 24. 1. 2011]
+Surveillance [Teneur du 24. 1. 2011]
+1 Quiconque propose des prestations mises sur pied par le canton ou doit requérir une autorisation
 
-logement, nourriture, encadrement et soins doivent être titulaires d'une autorisation d'exploiter délivrée par
-le service compétent de la Direction de la santé publique et de la prévoyance sociale.
-2 Les fournisseurs de prestations ne bénéficiant pas d'un mandat de prestations des pouvoirs publics sont
+cantonale pour les fournir est soumis à la surveillance du canton.
+2 Les communes surveillent les fournisseurs des prestations qu'elles mettent sur pied et peuvent porter à
 
-également soumis à autorisation.
-3 L'autorisation d'exploiter est délivrée lorsque le fournisseur de prestations offre les garanties
+la compensation des charges moyennant approbation de la Direction de la santé publique et de la
+prévoyance sociale ou qui requièrent une autorisation communale.
+3 Le service compétent de la Direction de la santé publique et de la prévoyance sociale contrôle
 
-nécessaires sur les plans personnel et professionnel pour la prise en charge des pensionnaires et
-l'exploitation de l'institution résidentielle.
-4 Le Conseil-exécutif édicte des dispositions concernant les conditions d'octroi de l'autorisation, la
+périodiquement si les fournisseurs de prestations remplissent les exigences légales requises pour
+l'exercice de leur activité et si leurs prestations sont de bonne qualité.
+Art. 66 [Teneur du 24. 1. 2011]
+Autorisation obligatoire [Teneur du 24. 1. 2011]
+1 Les fournisseurs de prestations qui exploitent une institution résidentielle offrant aux pensionnaires
 
-procédure à suivre ainsi que l'exploitation de l'établissement.
-Art. 66
-Surveillance
-1 La Direction de la santé publique et de la prévoyance sociale assure la surveillance des fournisseurs de
+logement, nourriture, prise en charge et soins doivent disposer d'une autorisation d'exploiter du service
+compétent de la Direction de la santé publique et de la prévoyance sociale.
+2 Les écoles spécialisées doivent disposer d'une autorisation d'exploiter du service compétent de la
 
-prestations soumis à autorisation. Elle peut en déléguer l'exercice à des tiers.
-2 Les fournisseurs de prestations soumis à autorisation sont tenus de remettre à la Direction de la santé
+Direction de la santé publique et de la prévoyance sociale.
+3 Le Conseil-exécutif peut déléguer aux communes la compétence de délivrer les autorisations aux
 
-publique et de la prévoyance sociale les données nécessaires pour la surveillance et le pilotage relatives à
-l'exploitation, aux prestations et à la qualité.
+ménages privés prenant en charge des personnes tributaires de soins.
+Art. 66a [Introduit le 24. 1. 2011]
+Conditions d'octroi
+1 Le service compétent de la Direction de la santé publique et de la prévoyance sociale délivre
+
+l'autorisation lorsque le fournisseur de prestations
+a
+
+décrit son offre dans un programme d'exploitation;
+
+b
+
+dispose des locaux et des équipements nécessaires à l'exploitation;
+
+c
+
+garantit que les pensionnaires bénéficient d'une prise en charge et de soins professionnels;
+
+d
+
+dispose d'une direction qualifiée et de personnel spécialisé et auxiliaire en suffisance;
+
+e
+
+a adapté l'organisation, le programme et la méthode d'enseignement ainsi que l'organisation des
+loisirs de l'école spécialisée aux handicaps et aux besoins thérapeutiques des enfants et des
+adolescents.
+
+2 Le Conseil-exécutif règle les modalités de détail concernant les conditions et la procédure d'octroi de
+
+l'autorisation par voie d'ordonnance.
+Art. 66b [Introduit le 24. 1. 2011]
+Restrictions à l'autorisation
+L'autorisation peut être assortie de conditions ou de charges ou délivrée pour une durée limitée.
+Art. 66c [Introduit le 24. 1. 2011]
+Retrait et extinction de l'autorisation
+1 Le service compétent de la Direction de la santé publique et de la prévoyance sociale retire l'autorisation
+
+d'exploiter lorsque les conditions d'octroi ne sont plus remplies ou s'il constate, ultérieurement, que celle-ci
+n'aurait pas dû être délivrée.
+
+2 L'autorisation s'éteint avec la cessation des activités de prise en charge, de soins ou de formation du
+
+fournisseur de prestations.
+Art. 66d [Introduit le 24. 1. 2011]
+Mesures à l'encontre du ou de la titulaire d'une autorisation
+1 En cas de violation du devoir de diligence lié à l'entreprise, de non-respect des charges ou des
+
+conditions dont est assortie l'autorisation ou d'infraction à la présente loi ou à ses disposition d'exécution,
+le service compétent de la Direction de la santé publique et de la prévoyance sociale peut prononcer à
+l'encontre du ou de la titulaire de l'autorisation d'exploiter les mesures suivantes:
+a
+
+un avertissement,
+
+b
+
+une amende de 50 000 francs au plus,
+
+c
+
+le retrait de l'autorisation.
+
+2 L'autorisation peut être entièrement ou partiellement retirée pour une période déterminée ou
+
+indéterminée ou convertie en une autorisation limitée dans le temps.
+Art. 66e [Introduit le 24. 1. 2011]
+Obligation de collaborer
+1 Les fournisseurs de prestations remettent les renseignements nécessaires au service compétent de la
+
+Direction de la santé publique et de la prévoyance sociale ou de la commune, lui donnent accès aux
+dossiers ainsi qu'aux locaux et aux équipements et la soutiennent dans tous les domaines dans la mesure
+nécessaire pour qu'il puisse assumer son mandat de surveillance.
+2 Leurs organes et leurs auxiliaires ne peuvent pas invoquer d'obligations légales de garder le secret vis-
+
+à-vis du service compétent de la Direction de la santé publique et de la prévoyance sociale ou de la
+commune.
+3 Les fournisseurs de prestations sont tenus de remettre à la Direction de la santé publique et de la
+
+prévoyance sociale les données relatives à l'exploitation, aux prestations et à la qualité nécessaires pour
+la surveillance et le pilotage.
+Art. 66f [Introduit le 24. 1. 2011]
+Assistance administrative
+Les autorités judiciaires et administratives annoncent sans retard au service compétent de la Direction de
+la santé publique et de la prévoyance sociale les faits susceptibles de constituer une violation du devoir de
+diligence lié à l'entreprise.
+Art. 66g [Introduit le 24. 1. 2011]
+Prescription
+1 La poursuite administrative se prescrit par deux ans à compter de la date à laquelle le service
+
+compétent de la Direction de la santé publique et de la prévoyance sociale a eu connaissance des faits
+incriminés.
+2 Le délai de prescription est interrompu par tout acte d'instruction ou de procédure que le service
+
+compétent de la Direction de la santé publique et de la prévoyance sociale, une autorité de poursuite
+pénale ou un tribunal opère en rapport avec les faits incriminés.
+3 La poursuite administrative se prescrit en tout cas par dix ans à compter du jour où les faits incriminés
+
+se sont produits.
 3. Détail des prestations
 Art. 67
-Personnes handicapées
+Besoin de soins et d'encadrement des adultes dû à un handicap ou à l'âge [Teneur du 1. 2. 2011]
 1 La Direction de la santé publique et de la prévoyance sociale assure les prestations requises en faveur
 
-des personnes handicapées.
-2 Il s'agit notamment des prestations fournies par les centres de consultation et d'information, les foyers
+des adultes nécessitant des soins et un encadrement en raison d'un handicap ou de l'âge. [Teneur du 1. 2.
+2011]
+2 Il s'agit notamment des prestations fournies par [Teneur du 1. 2. 2011]
 
-d'hébergement, les foyers pour enfants et adolescents, les ateliers protégés, les ateliers d'occupation et
-les établissements d'occupation à la journée, les écoles spécialisées ainsi que les services d'assistance et
-de transport.
-3 Les prestations sont assurées dans le respect des principes et des exigences posés par la législation
+a
 
-fédérale et par la législation cantonale sur l'école obligatoire.
+les centres de consultation et d'information,
+
+b
+
+les foyers d'hébergement et les foyers médicalisés,
+
+c
+
+les organisations d'aide et de soins à domicile,
+
+d
+
+les ateliers protégés,
+
+e
+
+les ateliers d'occupation et les établissements d'occupation à la journée,
+
+f
+
+les services d'assistance,
+
+g
+
+les services de transport.
+
+3 ... [Abrogé le 1. 2. 2011]
+
 Art. 68
-Personnes nécessitant des soins ou un encadrement et personnes âgées
-1 En collaboration avec les communes, la Direction de la santé publique et de la prévoyance sociale
+Besoin de soins, d'encadrement ou de formation particulière des enfants et adolescents dû à un handicap
+[Teneur du 1. 2. 2011]
+1 La Direction de la santé publique et de la prévoyance sociale assure les prestations requises en faveur
 
-assure les prestations requises en faveur des personnes nécessitant des soins ou un encadrement ainsi
-que des personnes âgées.
-2 Il s'agit notamment des prestations fournies par les centres de consultation et d'information, les services
+des enfants et des adolescents nécessitant des soins, un encadrement ou une formation particulière en
+raison d'un handicap ou d'un autre trouble. [Teneur du 1. 2. 2011]
+2 Il s'agit notamment des prestations fournies par [Teneur du 1. 2. 2011]
 
-d'aide et de soins à domicile, les foyers pour personnes âgées, les foyers médicalisés, les foyers pour
-malades chroniques et les divisions de soins des hôpitaux.
+a
+
+les centres de consultation et d'information,
+
+b
+
+les foyers pour enfants et adolescents,
+
+c
+
+les organisations d'aide et de soins à domicile,
+
+d
+
+les écoles spécialisées,
+
+e
+
+les services d'assistance,
+
+f
+
+les services de transport.
+
+3 Les prestations sont mises sur pied en tenant compte de l'offre proposée dans le cadre de l'école
+
+obligatoire. [Introduit le 1. 2. 2011]
 Art. 69
 Promotion de la santé et aide aux toxicomanes
-
 1. Prestations
-1 En collaboration avec les communes, la Direction de la santé publique et de la prévoyance sociale
+1 La Direction de la santé publique et de la prévoyance sociale assure les prestations requises pour la
 
-assure les prestations requises pour la promotion de la santé, la prévention de la toxicomanie et l'aide aux
-toxicomanes.
+promotion de la santé, la prévention de la toxicomanie et l'aide aux toxicomanes. [Teneur du 1. 2. 2011]
 2 Il s'agit notamment des prestations fournies par les institutions de prévention, de consultation et
 
 d'information, de diagnostic précoce, de prise en charge et de traitement.
@@ -878,41 +1559,82 @@ conformément à l'article 24a, alinéa 5 de la loi du 4 novembre 1992 sur le co
 3 Les ressources du Fonds sont utilisées pour financer des mesures et des institutions relevant de la
 
 promotion de la santé en général, de la prévention de la toxicomanie et de l'aide aux toxicomanes.
-Art. 71
+Art. 71 [Teneur du 1. 2. 2011]
 Insertion sociale
-1 En collaboration avec les communes, la Direction de la santé publique et de la prévoyance sociale
-
-assure les prestations requises pour l'insertion sociale.
-2 Il s'agit notamment des prestations fournies par
+1. Prestations assurées par le canton [Teneur du 1. 2. 2011]
+La Direction de la santé publique et de la prévoyance sociale assure les prestations requises pour
+l'insertion sociale, en particulier dans les domaines suivants:
 
 a
 
-les structures d'accueil de la petite enfance (crèches, garderies, écoles de jour, etc.),
+centres de puériculture,
 
 b
 
-les institutions de prévention et d'aide à la famille (associations de quartier, centres de
-puériculture, centres de consultation conjugale et familiale, etc.),
+centres de consultation conjugale, partenariale et familiale,
 
 c
 
-les maisons pour femmes en détresse.
+centres de désendettement,
 
-3 Le Conseil-exécutif règle les modalités de détail. Il peut en particulier fixer le montant global maximum
+d
 
-des coûts admis à la compensation des charges et veiller à répartir équitablement les prestations à
-l'échelle régionale.
-Art. 72
-Insertion professionnelle
-1 En collaboration avec les communes, la Direction de la santé publique et de la prévoyance sociale
+foyers d'accueil pour femmes.
 
-assure les prestations requises en vue de l'occupation, du placement et de la réinsertion professionnelle
-des chômeurs qui n'ont pas ou plus droit à des indemnités de l'assurance-chômage.
-2 Elle veille à la coordination avec les prestations proposées par les autorités du marché du travail.
-3 Le Conseil-exécutif règle les modalités de détail. Il peut en particulier fixer le montant global maximum
+Art. 71a [Introduit le 1. 2. 2011]
+2. Prestations assurées par les communes
+1 Les communes assurent les prestations requises pour l'insertion sociale, en particulier dans les
 
-des coûts admis à la compensation des charges et veiller à répartir équitablement les prestations à
-l'échelle régionale.
+domaines suivants:
+a
+
+structures d'accueil extrafamilial, dans la mesure où elles ne sont pas régies par la législation sur
+l'école obligatoire;
+
+b
+
+animation de jeunesse;
+
+c
+
+centres communautaires;
+
+d
+
+hébergement des sans-abri.
+
+2 Le Conseil-exécutif peut fixer le montant global maximum des coûts admis à la compensation des
+
+charges et édicter des prescriptions sur
+a
+
+l'admission des prestations à la compensation des charges,
+
+b
+
+la garantie d'une répartition équitable des prestations à l'échelle régionale et
+
+c
+
+les exigences minimales auxquelles doivent satisfaire les prestations.
+
+Art. 72 [Teneur du 1. 2. 2011]
+Insertion professionnelle et programmes d'occupation [Teneur du 1. 2. 2011]
+1 La Direction de la santé publique et de la prévoyance sociale assure les prestations requises en vue de
+
+l'occupation, du placement et de la réinsertion professionnelle des chômeurs et chômeuses qui n'ont pas
+droit à des indemnités de l'assurance-chômage.
+2 Elle veille à répartir équitablement les prestations à l'échelle régionale lors de la conclusion des contrats
+
+de prestations.
+3 Elle fixe chaque année le montant global maximum des coûts pouvant être portés à la compensation des
+
+charges pour les programmes d'occupation.
+4 Elle peut octroyer des contributions aux communes mettant sur pied des prestations additionnelles à
+
+leurs frais.
+5 Elle veille à la coordination avec les prestations proposées par les autorités du marché du travail.
+
 Art. 73
 Mesures particulières
 1 La Direction de la santé publique et de la prévoyance sociale peut prendre des mesures particulières
@@ -926,28 +1648,65 @@ des contributions à des organisations sociales.
 
 sur le développement et la mise en œuvre de nouveaux modèles de prévention et d'insertion, systèmes
 d'incitation et modes de rétribution.
-
-4. Rétribution des prestations
+4. Financement [Teneur du 1. 2. 2011]
 Art. 74
-Octroi de contributions
-1 Les prestations des fournisseurs de prestations sont rétribuées par le canton ou les communes sous
+Rétribution des prestations [Teneur du 1. 2. 2011]
+1 Les prestations sont rétribuées par le canton ou les communes sous forme de contributions allouées à
 
-forme de contributions.
+leurs fournisseurs ou à leurs bénéficiaires. [Teneur du 1. 2. 2011]
 2 Les contributions sont octroyées par contrat ou par décision. Elles sont admises à la compensation des
 
 charges conformément aux dispositions des articles 78 ss.
-3 Le canton ou, moyennant l’autorisation de la Direction de la santé publique et de la prévoyance sociale,
+3 ... [Abrogé le 1. 2. 2011]
+4 ... [Abrogé le 1. 2. 2011]
 
-les communes peuvent verser aux fournisseurs des contributions destinées à financer la liquidation
-d’institutions sociales ou un plan social en cas de suppression de postes. [Teneur du 5. 6. 2005]
-4 Le Conseil-exécutif peut édicter des prescriptions concernant les coûts pris en compte pour l’octroi des
+Art. 74a [Introduit le 1. 2. 2011]
+Contributions aux fournisseurs de prestations
+1 Les contributions peuvent être allouées aux fournisseurs de prestations sous forme de subventions
 
-contributions. [Introduit le 5. 6. 2005]
+d'exploitation ou d'investissement. Le Conseil-exécutif peut édicter des prescriptions concernant les coûts
+pris en compte pour l'octroi des contributions.
+2 La Direction de la santé publique et de la prévoyance sociale ou, moyennant son autorisation, les
+
+communes peuvent verser aux fournisseurs de prestations des contributions aux coûts de liquidation
+d'institutions sociales ou d‘un plan social en cas de suppression de postes.
+Art. 74b [Introduit le 1. 2. 2011]
+Contributions aux bénéficiaires de prestations
+1. Conditions d'octroi
+1 La Direction de la santé publique et de la prévoyance sociale alloue des contributions aux personnes
+
+devant recourir à des prestations de l'aide sociale institutionnelle, pour autant qu'elles ne puissent pas être
+financées par des subventions d'exploitation de la Direction de la santé publique et de la prévoyance
+sociale, des prestations de tiers ou des prestations personnelles des bénéficiaires.
+2 Elle octroie les contributions par voie de décision après évaluation des besoins des personnes
+
+concernées.
+3 Le Conseil-exécutif peut édicter des prescriptions sur
+
+a
+
+la procédure d'évaluation des besoins et
+
+b
+
+les coûts pris en compte pour l'octroi des contributions.
+
+Art. 74c [Introduit le 1. 2. 2011]
+2. Usage réservé et remboursement
+1 La Direction de la santé publique et de la prévoyance sociale s'assure que les bénéficiaires des
+
+contributions en font l'usage prévu et peut, à cette fin, les verser à des tiers.
+2 Les personnes ayant perçu des contributions de manière illicite ou n'en ayant pas fait l'usage prévu sont
+
+tenues de les rembourser avec intérêts.
+3 L'article 39, alinéa 2 et l'article 45 sont applicables par analogie.
+
 Art. 75
 Montant des contributions
-1 Les contributions versées aux fournisseurs de prestations sont axées sur les prestations et, si possible,
+1 Les contributions versées aux fournisseurs et aux bénéficiaires de prestations sont axées sur les
 
-fixées de manière prospective sur la base de coûts normatifs.
+prestations et, si possible, fixées de manière prospective sur la base de coûts normatifs. [Teneur du 1. 2.
+2011]
 2 Le calcul de la contribution tient compte des recettes tarifaires et des contributions des assurances
 
 sociales dans leur intégralité, et des fonds propres dans une mesure équitable.
@@ -955,6 +1714,18 @@ sociales dans leur intégralité, et des fonds propres dans une mesure équitabl
 
 contribution, la tarification des prestations et la prise en compte des fonds propres des fournisseurs de
 prestations.
+Art. 75a [Introduit le 1. 2. 2011]
+Financement des soins
+1 Conformément à l'article 25a de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) [RS
+
+832.10], la Direction de la santé publique et de la prévoyance sociale rémunère les fournisseurs de
+
+prestations pour les coûts des soins qui ne sont pas pris en charge par les assurances sociales et les
+bénéficiaires de prestations.
+
+2 Le Conseil-exécutif peut fixer des forfaits et règle par voie d'ordonnance la participation aux coûts des
+
+bénéficiaires de prestations.
 Art. 76
 Contributions cantonales
 1 Le canton verse des contributions aux fournisseurs que la Direction de la santé publique et de la
@@ -968,6 +1739,10 @@ Art. 77
 Contributions communales
 Les communes versent des contributions aux fournisseurs qu'elles ont mandatés pour fournir des
 prestations.
+4a. Rapport juridique [Introduit le 24. 1. 2011]
+Art. 77a [Introduit le 24. 1. 2011]
+Le rapport juridique entre les fournisseurs et les bénéficiaires de prestations se fonde sur un contrat de
+droit public.
 V. Compensation des charges
 Art. 78
 Principe
@@ -981,8 +1756,9 @@ Charges du canton
 
 a
 
-les contributions versées aux fournisseurs de prestations dans le domaine de l'aide sociale
-institutionnelle, à l'exception des prestations en faveur des personnes handicapées;
+les dépenses occasionnées par le financement de prestations de l'aide sociale institutionnelle, à
+l'exception des prestations de soins et d'encadrement au sens de l'article 67; [Teneur du 1. 2.
+2011]
 
 b
 
@@ -990,54 +1766,198 @@ les dépenses pour d'autres mesures;
 
 c
 
-les dépenses découlant de la législation spéciale.
+les dépenses découlant de la législation spéciale;
+
+d
+
+les dépenses imputables engagées pour les inspections sociales. [Introduite le 1. 2. 2011]
 
 2 Le Conseil-exécutif règle les modalités de détail concernant les dépenses admissibles.
 
-Art. 80
+Art. 80 [Teneur du 1. 2. 2011]
 Charges des communes
-1 Les charges suivantes des communes sont admises à la compensation des charges:
-
+1. Principe [Teneur du 1. 2. 2011]
+Les charges suivantes des communes sont admises à la compensation des charges:
 a
 
 l'aide matérielle accordée aux personnes dans le besoin;
 
 b
 
-les frais de traitement et de perfectionnement du personnel spécialisé employé par les services
-sociaux dans le domaine de l'aide sociale individuelle et des tâches attribuées par la législation
-spéciale ainsi que du personnel spécialisé dans l'animation de jeunesse;
+les frais imputables de traitement et de perfectionnement du personnel spécialisé et du personnel
+administratif employés par les services sociaux dans le domaine de l'aide sociale individuelle et
+des tâches attribuées par la législation spéciale;
 
 c
 
-les frais de traitement du personnel administratif subordonné au personnel spécialisé des
-services sociaux;
+les traitements des stagiaires employés par les services sociaux;
 
 d
 
-les traitements des stagiaires employés par les services sociaux;
+80 pour cent des contributions imputables versées aux fournisseurs de prestations dans le
+domaine de l'aide sociale institutionnelle, à condition qu'elles aient été accordées conformément
+aux dispositions légales et avec l'autorisation du service compétent de la Direction de la santé
+publique et de la prévoyance sociale;
 
 e
 
-les contributions versées aux fournisseurs de prestations dans le domaine de l'aide sociale
-institutionnelle, à condition qu'elles aient été accordées avec l'autorisation ou sur mandat de la
-Direction de la santé publique et de la prévoyance sociale;
+les dépenses imputables engagées pour les prestations fournies conformément à l'article 71a,
+alinéa 1, lettre d;
 
 f
 
-les dépenses découlant de la législation spéciale.
+les dépenses découlant de la législation spéciale;
 
-2 Le Conseil-exécutif édicte des prescriptions réglant plus précisément les dépenses des communes qui
+g
 
-sont admises à la compensation des charges. Il fixe la part des recettes à déduire, définit les qualifications
-du personnel spécialisé et détermine les frais de traitement et de perfectionnement imputables.
-3 Il peut fixer des forfaits ou prévoir des formes de rétribution axée sur les prestations pour l'admission
+les dépenses imputables engagées pour les inspections sociales et d'autres mesures de
+recherche de preuves;
+
+h
+
+les frais engagés pour garantir les prétentions en remboursement.
+
+Art. 80a [Introduit le 1. 2. 2011]
+2. Prescriptions de détail
+1 Le Conseil-exécutif édicte des prescriptions de détail réglant les dépenses des communes qui sont
+
+admises à la compensation des charges. Il détermine en particulier
+a
+
+la part des recettes à déduire,
+
+b
+
+les frais de traitement et de perfectionnement imputables du personnel spécialisé et du personnel
+administratif,
+
+c
+
+les coûts imputables des services d'inspection sociale et des inspections sociales ainsi que
+d'autres mesures de recherche de preuves.
+
+2 Il peut fixer des forfaits ou prévoir des formes de rétribution axée sur les prestations pour l'admission
 
 des frais de traitement et de perfectionnement à la compensation des charges.
-4 Il peut, par une décision particulière, imposer le versement d'une taxe de compensation aux communes
+Art. 80b [Introduit le 1. 2. 2011]
+Taxe de compensation
+1 Le service compétent de la Direction de la santé publique et de la prévoyance sociale peut exiger des
 
-qui ne remplissent pas les obligations légales ou exclure temporairement tout ou partie de leurs dépenses
-de la compensation des charges.
+communes n'ayant pas satisfait à l'obligation d'exploiter un service social le versement d'une taxe de
+compensation.
+2 Le montant de la taxe est calculé en fonction des dépenses engagées par le canton dès lors qu'il doit
+
+mettre sur pied les prestations d'un service social pour les habitants et habitantes de la commune
+concernée.
+Art. 80c [Introduit le 1. 2. 2011]
+Sanctions contre les communes
+1 Si une commune ou l'organisme responsable d'un service social lui fournit, pour l'établissement du
+
+décompte de compensation des charges, des données incomplètes ou fausses ou ne lui remet pas ou pas
+dans les délais les rapports et statistiques nécessaires, le service compétent de la Direction de la santé
+publique et de la prévoyance sociale peut
+a
+
+exclure de la compensation des charges tout ou partie des dépenses de la commune concernée
+ou
+
+b
+
+retenir des paiements dus à cette dernière jusqu'à ce qu'elle ait remis les données complétées
+ou corrigées.
+
+2 Si le service social contrevient systématiquement aux normes de calcul de l'aide matérielle, le service
+
+compétent de la Direction de la santé publique et de la prévoyance sociale peut exclure les dépenses de la
+commune de la compensation des charges pendant la période concernée.
+3 La préfecture prend les mesures de surveillance requises.
+
+Art. 80d [Introduit le 1. 2. 2011]
+Charges imputables des communes
+1. Bonus et malus
+1 Le service compétent de la Direction de la santé publique et de la prévoyance sociale évalue chaque
+
+année l'efficacité et les prestations des services sociaux.
+
+2 L'évaluation porte en particulier sur le rapport coûts–efficacité du versement de l'aide matérielle.
+3 Le canton octroie un bonus aux communes dont les services sociaux affichent pendant trois ans des
+
+dépenses d'aide sociale par habitant inférieures de plus de 30 pour cent à la moyenne cantonale (valeur
+de comparaison).
+4 Il inflige un malus aux communes dont les services sociaux affichent pendant trois ans des dépenses
+
+d'aide sociale par habitant supérieures de plus de 30 pour cent à la moyenne cantonale (valeur de
+comparaison).
+Art. 80e [Introduit le 1. 2. 2011]
+2. Evaluation de l'efficience
+1 Le rapport coûts–efficacité de l'aide matérielle est déterminé en comparant les dépenses effectives par
+
+habitant avec les dépenses corrigées des facteurs structurels (valeur de comparaison).
+2 Le Conseil-exécutif détermine par voie d'ordonnance quels facteurs structurels sont inclus dans le calcul
+
+et comment les résultats sont établis.
+3 Les services sociaux et les communes peuvent faire appel aux conseils de la Direction de la santé
+
+publique et de la prévoyance sociale pour améliorer leur situation.
+Art. 80f [Introduit le 1. 2. 2011]
+3. Calcul et notification
+1 Le bonus est égal à dix pour cent de la différence positive entre la valeur de comparaison extrapolée au
+
+nombre total d'habitants et les dépenses effectives, mais ne dépasse pas 20 francs par habitant.
+2 Le malus est égal à dix pour cent du montant de la différence négative entre la valeur de comparaison
+
+extrapolée au nombre total d'habitants et les dépenses effectives, mais ne dépasse pas 20 francs par
+habitant.
+3 Le bonus ou le malus est respectivement crédité ou débité à toutes les communes affiliées au service
+
+social concerné.
+4 La Direction de la santé publique et de la prévoyance sociale notifie sa décision de verser un bonus ou
+
+d'infliger un malus aux organismes responsables des services sociaux avec le décompte de compensation
+des charges.
+Art. 80g [Introduit le 24. 1. 2011]
+Livraison de données par les communes
+1 Les communes sont tenues de remettre régulièrement au service compétent de la Direction de la santé
+
+publique et de la prévoyance sociale les données requises pour pouvoir contrôler les dépenses qu'elles
+ont portées à la compensation des charges.
+2 Les données relevant de l'aide sociale individuelle doivent permettre au service compétent d'évaluer
+
+individuellement chaque dossier.
+3 Les données fournies doivent permettre de procéder à des évaluations sur les dépenses et les revenus
+
+générés par la mise à disposition des prestations ainsi que sur l'ampleur de ces dernières.
+4 Le service compétent de la Direction de la santé publique et de la prévoyance sociale veille à ce que les
+
+données transmises par voie électronique soient pseudonymisées. L'attribution des pseudonymes est du
+ressort exclusif de la commune et ceux-ci peuvent être utilisés uniquement avec le logiciel géré par la
+Direction de la santé publique et de la prévoyance sociale au sens de l'alinéa 5.
+5 Le service compétent de la Direction de la santé publique et de la prévoyance sociale traite les données
+
+avec un logiciel exploité par cette dernière, qui permet
+a
+
+une révision des dossiers axée sur les risques,
+
+b
+
+une évaluation en série des données saisies,
+
+c
+
+l'établissement d'un benchmarking,
+
+d
+
+le calcul des bonus et des malus des services sociaux.
+
+6 La responsabilité de la protection des données au sens de l'article 8, alinéa 2 de la loi du 19 février 1986
+
+sur la protection des données (LCPD) [RSB 152.04] incombe au service compétent de la Direction de la
+santé publique et de la prévoyance sociale.
+7 Les communes remettent une fois par année au service compétent de la Direction de la santé publique
+
+et de la prévoyance sociale les informations requises relatives aux allocations.
 Art. 81
 Répartition
 1 Le service compétent de la Direction de la santé publique et de la prévoyance sociale détermine chaque
@@ -1052,15 +1972,22 @@ Parts des communes
 1 Le service compétent de la Direction des finances calcule la part de chaque commune selon les
 
 dispositions de la LPFC.
-2 Lorsque la part d'une commune est plus faible que le montant de ses dépenses admissibles à la
+2 La Direction de la santé publique et de la prévoyance sociale détermine les communes recevant un
+
+bonus et celles frappées d'un malus selon les articles 80d à 80f et détermine le solde positif ou négatif
+devant être imputé à la compensation des charges conformément à l'article 3. [Teneur du 1. 2. 2011]
+3 Le solde résultant du paiement d'un bonus ou d'un malus est porté au décompte de compensation des
+
+charges de l'exercice suivant. [Teneur du 1. 2. 2011]
+4 Lorsque la part d'une commune est plus faible que le montant de ses dépenses admissibles à la
 
 compensation des charges, la Direction de la santé publique et de la prévoyance sociale rembourse la
 différence. Lorsque la part d'une commune est plus élevée que le montant de ses dépenses admissibles à
 la compensation des charges, la commune rembourse la différence à la Direction de la santé publique et
-de la prévoyance sociale.
-3 Le service compétent de la Direction de la santé publique et de la prévoyance sociale notifie aux
+de la prévoyance sociale. [Ancien alinéa 2]
+5 Le service compétent de la Direction de la santé publique et de la prévoyance sociale notifie aux
 
-communes par voie de décision les parts dues et les différences de montant.
+communes par voie de décision les parts dues et les différences de montant. [Ancien alinéa 3]
 Art. 83
 Procédure
 Le Conseil-exécutif règle les modalités de détail concernant la procédure et en particulier l'octroi
@@ -1068,7 +1995,6 @@ d'avances aux communes ou au canton.
 VI. Dispositions transitoires et dispositions finales
 Art. 84
 Dispositions d'exécution
-
 1 Le Conseil-exécutif édicte les dispositions d'exécution nécessaires.
 2 Il peut déléguer tout ou partie de cette compétence à la Direction de la santé publique et de la
 
@@ -1090,6 +2016,7 @@ favorables à la personne tenue de rembourser.
 3 Les dépenses enregistrées par le canton et les communes en 2001 sont prises en compte pour la
 
 compensation des charges 2002 en vertu des dispositions de la présente loi. Les corrections se référant à
+
 l'an 2000 sont comptabilisées selon l'ancien droit.
 4 En attendant que les prestations de l'aide sociale institutionnelle soient fournies conformément aux
 
@@ -1127,7 +2054,6 @@ la procédure pénale applicable aux mineurs (LiCPM); RSB 271.1]
 
 5. Loi du 8 juin 1997 sur la police (LPol) [RSB 551.1]
 Art. 89
-
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
 1. loi du 3 décembre 1961 sur les œuvres sociales (LOS) (RSB 860.1),
@@ -1144,6 +2070,7 @@ institutions particulières de prévoyance et d'aide sociale (RSB 862.2),
 Art. 90
 Entrée en vigueur
 La présente loi entre en vigueur le 1er janvier 2002.
+
 Berne, le 11 juin 2001
 Au nom du Grand Conseil,
 la présidente: Egger-Jenzer
@@ -1173,3 +2100,15 @@ ROB 09–78 (art. 15); L portant introduction de la loi fédérale sur l'asile e
 ROB 09–148 (art. 97); L portant introduction du code de procédure civile, du code de procédure pénale et
 de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur dès le 1. 1. 2011 [ [ACE no
 591 du 21. 4. 2010; ROB 10–44]]
+
+24.1.2011 L
+ROB 11–104; en vigueur dès le 1. 1. 2012
+Dispositions transitoires
+Les communes qui administrent un service social conjoint et qui n'avaient jusqu'ici pas d'autorité sociale
+unique adaptent leur organisation dans les trois ans suivant l'entrée en vigueur de la présente
+modification.
+1.2.2011 L
+ROB 11–105 (II.); L sur la péréquation financière et la compensation des charges (LPFC); en vigueur dès
+le 1. 1. 2012
+16.6.2011 L
+ROB 11–116 (II.); L sur l'introduction du Code civil suisse (LiCCS); en vigueur dès le 1. 1. 2012
