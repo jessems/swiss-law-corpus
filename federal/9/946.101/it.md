@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordinanza del 25 ottobre 2006 concernente l'Assicurazione svizzera contro i rischi delle esportazioni (OARE)"
 short: "OARE"
 lang: "it"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20111101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ contro i rischi delle esportazioni
 946.101
 
 (OARE)1
-del 25 ottobre 2006 (Stato 1° novembre 2011)
+del 25 ottobre 2006 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 11 capoverso 2, 17 capoverso 2, 29 capoverso 5 e 31 capoverso 5
@@ -73,12 +73,11 @@ preferenziale delle merci (RU 2008 1833).
 
 946.101
 
-Commercio con l’estero
+Commercio con l'estero
 
-3 Per valore aggiunto s’intende la differenza tra il valore della commessa del con-
+3 Per valore aggiunto s’intende la differenza tra il valore della commessa del contrat-
 
-tratto di esportazione e le forniture complementari estere nonché le forniture di
-subappaltatori esteri o prestazioni estere.
+to di esportazione e le forniture complementari estere nonché le forniture di subappaltatori esteri o prestazioni estere.
 Art. 4
 
 Saggio di garanzia massimo
@@ -137,8 +136,8 @@ L’ASRE può prolungarlo su richiesta.
 
 2
 
-Non è applicabile dal 1° mag. 2009 sino al 31 dic. 2015 (n. II delle mod. del 22 apr. 2009
-e del 12 ott. 2011 - RU 2009 1625, 2011 4601).
+Non applicabile dal 1° mag. 2009 sino al 31 dic. 2015 (n. II delle mod. del 22 apr. 2009 e
+del 12 ott. 2011 - RU 2009 1625, 2011 4601
 Introdotto dal n. I dell’O del 22 apr. 2009 (RU 2009 1625). Abrogato dal n. I dell’O del
 12 ott. 2011, con effetto dal 1° nov. 2011 (RU 2011 4601).
 
@@ -215,7 +214,7 @@ negozio di base (rischio documentale), al diritto applicabile e al foro prorogat
 946.101
 Art. 12
 
-Commercio con l’estero
+Commercio con l'estero
 
 Valuta
 
@@ -272,8 +271,9 @@ gli obblighi dello stipulante e le conseguenze della loro violazione.
 3 L’ASRE definisce le condizioni generali di contratto applicabili ai propri prodotti
 
 assicurativi. Le condizioni generali costituiscono parte integrante del contratto.
-4 Nel contratto può essere previsto l’obbligo per lo stipulante di istituire speciali
+4 Nel contratto può essere
 
+previsto l’obbligo per lo stipulante di istituire speciali
 misure di sorveglianza per il negozio assicurato e di informare in merito all’andamento del negozio.
 Art. 14
 
@@ -368,7 +368,7 @@ le competenze e gli obblighi relativi all’esercizio dei diritti;
 946.101
 f.
 
-Commercio con l’estero
+Commercio con l'estero
 
 i diritti dell’ASRE relativi all’incasso di crediti assicurati in caso di conversione del debito e di ristrutturazione.
 
@@ -420,8 +420,8 @@ il riferimento a norme contabili riconosciute e i valori di riferimento per le v
 
 6
 
-[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora l’O del 25 nov.
-1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
+[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora l'O del 25 nov.
+1998 sull'organizzazione del Governo e dell'Amministrazione (RS 172.010.1).
 
 Assicurazione svizzera contro i rischi delle esportazioni
 
@@ -485,7 +485,7 @@ conversione dei debiti ai sensi dell’articolo 7 capoverso 1 LARE.
 
 946.101
 
-Commercio con l’estero
+Commercio con l'estero
 
 Sezione 9: Vigilanza
 Art. 26
@@ -573,7 +573,7 @@ ordinanza del DFE dell’8 marzo 199913 concernente la riscossione di una
 tassa minima per le garanzie dei rischi delle esportazioni.
 Modifica del diritto previgente
 
-…14
+...14
 Art. 31
 
 Disposizioni transitorie
@@ -610,10 +610,10 @@ La presente ordinanza entra in vigore il 1° gennaio 2007.
 15
 
 [RU 1999 1543]
-Le mod. possono essere consultate alla RU 2006 4403.
+Le mod. possono essere consultate alla RU 2006 4403 e 4703.
 [RU 1959 385, 1973 1024, 1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444.
 RU 2006 1801 art. 37 cpv. 1]. Vedi ora la LF del 16 dic. 2005 sull’assicurazione contro i
-rischi delle esportazioni (RU 2006 1801).
+rischi delle esportazioni (RS 946.10).
 
 9
 
@@ -621,4 +621,4 @@ rischi delle esportazioni (RU 2006 1801).
 
 10
 
-Commercio con l’estero
+Commercio con l'estero
