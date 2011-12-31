@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/163"
 title: "Disposizioni esecutive del 7 giugno 1999 dell'ordinanza sull'accesso alla rete ferroviaria (DE-OARF)"
 short: "DE-OARF"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20100101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/163/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-163-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ dell’ordinanza sull’accesso alla rete ferroviaria
 742.122.4
 
 (DE-OARF)
-del 7 giugno 1999 (Stato 1° gennaio 2010)
+del 7 giugno 1999 (Stato 1° gennaio 2012)
 
-L’Ufficio federale dei trasporti (Ufficio federale),
+L’Ufficio federale dei trasporti (UFT),
 visti gli articoli 10 e 19 dell’ordinanza del 25 novembre 19981 sull’accesso alla rete
 ferroviaria (OARF),
 ordina:
@@ -29,12 +29,13 @@ Prezzo minimo
 1 Il prezzo minimo comprende:
 
 a.2 la parte relativa al consumo di energia, calcolata nel modo seguente:
-1. 11,9 ct./kWh per il prelievo dell’energia dalla linea di contatto tra le
-ore 6 e le ore 22 (tariffa alta); tra le ore 22 e le ore 6 la tariffa è moltiplicata per 0,64 (tariffa bassa),
+1.3 13,1 ct./kWh per il prelievo dell’energia dalla linea di contatto tra le ore
+6 e le ore 22 (tariffa alta); tra le ore 22 e le ore 6 la tariffa è moltiplicata
+per 0,64 (tariffa bassa),
 2. 0,3 ct./tonnellata-chilometro lorda (tkmL) per i treni a trazione termica
 circolanti su tratte elettrificate, fatta eccezione per le corse di prova, le
 corse con veicoli d’epoca e per i treni di servizio dei gestori dell’infrastruttura;
-b.3 la parte relativa alla manutenzione commisurata alle prestazioni del binario,
+b.4 la parte relativa alla manutenzione commisurata alle prestazioni del binario,
 calcolata nel modo seguente:
 1. 0,2 ct./tkmL per le ferrovie dotate di sovrastruttura leggera,
 2. 0,25 ct./tkmL per tutte le altre ferrovie;
@@ -57,6 +58,9 @@ RS 742.122
 Nuovo testo giusta il n. I dell’O dell’UFT del 27 ott. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5815).
 3
+Nuovo testo giusta il n. I dell’O dell’UFT del 4 mar. 2011, in vigore dal 1° gen. 2012
+(RU 2011 1249).
+4
 Nuovo testo giusta il n. I dell’O dell’UFT del 14 nov. 2006 (RU 2006 4801).
 
 1
@@ -65,22 +69,22 @@ Nuovo testo giusta il n. I dell’O dell’UFT del 14 nov. 2006 (RU 2006 4801).
 
 Ferrovie
 
-e.4 la parte relativa alla manutenzione commisurata alle prestazioni degli
+e.5 la parte relativa alla manutenzione commisurata alle prestazioni degli
 impianti elettrici, che ammonta a 13 ct. per treno/km e che non si applica ai
 treni a trazione termica;
-f.5
+f.6
 
 la parte relativa alla manutenzione commisurata alle prestazioni degli
 impianti legati all’esercizio, alla manutenzione, al sistema d’allarme e di
 salvataggio nella galleria ferroviaria, su un tratto di almeno 30 chilometri. La
 tariffa ammonta a fr. 2.– per treno/km;
 
-g.6 il supplemento per i treni intermodali che circolano sull'asse del Sempione
+g.7 il supplemento per i treni intermodali che circolano sull'asse del Sempione
 (treni SIM) e che presentano un profilo superiore. Il supplemento ammonta a
-fr. 300.00 per ogni treno.7
-2 L’Ufficio federale può approvare un prezzo diverso dell’energia per le ferrovie a
+fr. 300.00 per ogni treno.8
+2 L’UFT può approvare un prezzo diverso dell’energia per le ferrovie a corrente
 
-corrente continua qualora sia attestata la differenza dei costi.
+continua qualora sia attestata la differenza dei costi.
 3 Il consumo dell’energia viene rilevato dall’utente della rete. Quest’ultimo deve
 
 garantire la calibrazione e la sorveglianza dei dispositivi di misurazione installati sui
@@ -90,7 +94,7 @@ Per i treni che circolano più volte con la stessa composizione e agli stessi or
 sufficiente procedere a misurazioni di riferimento durante il servizio normale. In
 mancanza di misurazioni, il gestore dell’infrastruttura determina i tassi di consumo
 di energia per ogni categoria di treno in funzione delle tkmL. Può determinare un
-tasso unico per categoria di treno e per utente della rete, che tenga conto della ripartizione tra le fasce orarie a tariffa alta e bassa.8
+tasso unico per categoria di treno e per utente della rete, che tenga conto della ripartizione tra le fasce orarie a tariffa alta e bassa.9
 Art. 2
 
 Stazioni nodali
@@ -117,11 +121,11 @@ stazione autonoma o di telecomando.
 di circolazione, essa è considerata una grande stazione nodale.
 3 La classificazione delle grandi stazioni nodali è elencata nell’allegato 1.
 
-4
 5
 6
 7
 8
+9
 
 2
 
@@ -168,23 +172,24 @@ possono essere consultate nella sede dell’impresa; e
 
 b.
 
-presso l’Ufficio federale; e
+presso l’UFT; e
 
 c.
 
 a richiesta degli interessati, devono essere loro inviate o messe a disposizione su un sito Internet da parte dell’impresa.
 
-2 Gli indirizzi dei siti devono essere comunicati all’Ufficio federale, che li pubblicherà come links nel proprio sito.
+2 Gli indirizzi dei siti devono essere comunicati all’UFT, che li pubblicherà come
+links nel proprio sito.
 3 Deve essere resa nota la base per il calcolo dei prezzi che devono essere fissati dal
 
 gestore dell’infrastruttura.
-Art. 4a9
+Art. 4a10
 
 Disposizioni transitorie della modifica del 9 ottobre 2001
 
 La modifica del 9 ottobre 2001 si applica dal 1° gennaio 2002; per le prestazioni del
-traffico viaggiatori commissionate ai sensi dell’articolo 6 dell’ordinanza del 18 dicembre 199510 sulle indennità, dal 1° gennaio 2003.
-Art. 4b11
+traffico viaggiatori commissionate ai sensi dell’articolo 6 dell’ordinanza del 18 dicembre 199511 sulle indennità, dal 1° gennaio 2003.
+Art. 4b12
 
 Disposizione transitoria relativa alla modifica del 3 settembre 2007
 
@@ -196,13 +201,13 @@ Entrata in vigore
 Le presenti disposizioni esecutive entrano in vigore con effetto retroattivo il
 1° gennaio 1999.
 
-9
 10
 11
+12
 
 Introdotto dal n. I dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2002 196).
-RS 742.101.1
+[RU 1996 443 2747, 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a].
 Introdotto n. I dell’O dell’UFT del 24 set. 2007, in vigore dal 1° nov. 2007
 (RU 2007 4801).
 
@@ -212,7 +217,7 @@ Introdotto n. I dell’O dell’UFT del 24 set. 2007, in vigore dal 1° nov. 200
 
 Ferrovie
 
-Allegato 112
+Allegato 113
 (art. 2 cpv. 3)
 Si considerano grandi stazioni nodali ai sensi dell’articolo 2 capoverso 2:
 Scartamento normale:
@@ -221,7 +226,7 @@ Basel RB
 Basel Badischer Bahnhof
 Bellinzona
 Bern
-Biel (PB/RB) (N)
+Biel/Bienne (PB/RB) (N)
 Brugg AG
 Chiasso (PB/RB)
 Effretikon
@@ -242,7 +247,7 @@ Thun
 Wil (N)
 Winterthur
 Zürich Altstetten
-Zürich Hauptbahnhof
+Zürich HB
 Zürich Oerlikon
 Zürich RBL
 Scartamento ridotto:
@@ -279,13 +284,12 @@ Langenthal (N)
 Langnau
 Lugano (N)
 Lyss
-Martigny
-12
+13
 
 4
 
+Martigny (N)
 Morges (N)
-Oberwinterthur
 Payerne
 Pfäffikon SZ
 Pratteln
@@ -315,8 +319,8 @@ Zug
 Zürich Giesshübel
 Zweisimmen (N)
 
-Nuovo testo giusta il n. II dell’O dell’UFT del 27 ott. 2009, in vigore dal 1° gen. 2010
-(RU 2009 5815).
+Nuovo testo giusta il n. II dell’O dell’UFT del 4 mar. 2011, in vigore dal 1° gen. 2012
+(RU 2011 1249).
 
 Disposizioni esecutive dell’O sull’accesso alla rete ferroviaria
 
@@ -335,7 +339,7 @@ Samedan (S)
 
 Ferrovie
 
-Allegato 213
+Allegato 214
 (art. 3 cpv. 1)
 Si considerano stazioni di smistamento:
 Basel RB
@@ -346,7 +350,7 @@ Däniken
 Lausanne Triage
 RB Limmattal (compreso l’impianto di smistamento di Zürich Mülligen)
 
-13
+14
 
 6
 
@@ -356,7 +360,7 @@ Nuovo testo giusta il n. II dell’O dell’UFT del 27 ott. 2009, in vigore dal 
 Disposizioni esecutive dell’O sull’accesso alla rete ferroviaria
 
 742.122.4
-Allegato 314
+Allegato 315
 (art. 3 cpv. 3)
 
 Il servizio si effettua 24 ore su 24 sulle tratte seguenti:
@@ -369,7 +373,7 @@ Basel (frontiera) – Bözberg – Othmarsingen – Rotkreuz – Giubiasco – C
 (frontiera)
 Giubiasco – Pino (frontiera)
 
-14
+15
 
 Nuovo testo giusta il n. II dell’O dell’UFT del 9 ott. 2001, in vigore dal 1° gen. 2002,
 fatta salva la riserva dell’art. 4a (RU 2002 196).
