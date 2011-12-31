@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.106"
 title: "Verordnung über die Finanzierung der Sonderschulung"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/412.106-067.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/412.106-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23485"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -57,38 +57,21 @@ Sind Primar- und Oberstufenschulgemeinden getrennt, trägt die Oberstufenschulge
 - a. die Einrichtung in die kantonale Angebotsstruktur passt und
 - b. nicht genügend Plätze in vergleichbaren, beitragsberechtigten Sonderschulen oder Schulheimen vorhanden sind.
 
-###### § 6 Kostenanteile an die auswärtige Sonderschulung
-
-<sup>1</sup> Die Kostenanteile an die auswärtige Sonderschulung berechnen sich aus den Kosten der bewilligten Sonderschulen und Schulheime abzüglich der Beiträge von Eltern und Dritten.
-
-<sup>2</sup> Die Beitragssätze betragen bei auswärtiger Sonderschulung nach Finanzkraft der Gemeinden gemäss Anhang mindestens 3% und höchstens 75% der Kosten.
-
-###### § 7 Kostenanteile an die schulpsychologischen Dienste
-
-<sup>1</sup> Die Kostenanteile an die schulpsychologischen Dienste berechnen sich auf der Grundlage der für die Lehrerbesoldung geltenden Beitragssätze gemäss § 3 der Finanzverordnung zum Volksschulgesetz[^3].
-
-<sup>2</sup> Die Höhe der Kostenanteile bemisst sich nach der Schülerzahl des Vorjahres.
+§§ 6 und 7.[^3]
 
 # B. Sonderschulen
 
-###### § 8 Beitragsberechtigte Betriebskosten
+###### § 8[^4] Beitragsberechtigte Betriebskosten
 
-<sup>1</sup> Der Kanton richtet Beiträge aus für:
+<sup>1</sup> Bei kommunalen Sonderschulen trägt der Kanton 50% der beitragsberechtigten Personalkosten.
 
-- a. Personalkosten,
-- b. weitere Betriebskosten, die für die Sonderschulung notwendig sind und im Rahmen einer wirtschaftlich zweckmässigen Betriebsführung anfallen.
+<sup>2</sup> Bei Sonderschulen mit privater Trägerschaft richtet der Kanton Beiträge an die beitragsberechtigten Personalkosten aus. Er beteiligt sich an weiteren Betriebskosten, die für die Sonderschulung notwendig sind und im Rahmen einer wirtschaftlich zweckmässigen Betriebsführung anfallen.
 
-<sup>2</sup> Die Bildungsdirektion legt die Zahl der beitragsberechtigten Stellen im Rahmen des Pensenpools fest. Die Personalkosten werden nur so weit vergütet, als die Besoldungen gemäss Lehrpersonalverordnung[^4] und Personalverordnung[^5] für die entsprechenden Lehr- und Fachpersonen nicht überschritten werden.
+<sup>3</sup> Die Bildungsdirektion legt die Zahl der beitragsberechtigten Stellen im Rahmen des Pensenpools fest. Die Personalkosten werden nur so weit vergütet, als die Besoldungen gemäss Lehrpersonalverordnung[^5] und Personalverordnung[^6] für die entsprechenden Lehr- und Fachpersonen nicht überschritten werden.
 
-<sup>3</sup> Die Bildungsdirektion erlässt Richtlinien zur Berechnung der beitragsberechtigten Betriebskosten und der von ihr geleisteten Kostenanteile sowie zur einheitlichen Rechnungslegung und zur Berichterstattung.
+<sup>4</sup> Die Bildungsdirektion erlässt Richtlinien zur Berechnung der beitragsberechtigten Betriebskosten und der von ihr geleisteten Kostenanteile sowie zur einheitlichen Rechnungslegung und zur Berichterstattung.
 
-###### § 9 Beitragssätze für kommunale Sonderschulen
-
-Die Beitragssätze für kommunale Sonderschulen betragen nach Finanzkraft der Gemeinden gemäss Anhang:
-
-- a. mindestens 50% und höchstens 75% für die Personalkosten,
-- b. mindestens 3% und höchstens 75% für die übrigen Kosten,
-- c. mindestens 2% und höchstens 50% für Gebäude und Landerwerb.
+###### § 9[^3]
 
 ###### § 10 Beiträge an Sonderschulen mit privater Trägerschaft – a. Versorgertaxe
 
@@ -104,11 +87,13 @@ Die Beitragssätze für kommunale Sonderschulen betragen nach Finanzkraft der Ge
 
 <sup>3</sup> Die private Trägerschaft trägt die nicht beitragsberechtigten Kosten und übernimmt in der Regel die Vorfinanzierung des Betriebs. Das Volksschulamt kann Teilzahlungen gewähren.
 
-###### § 12 Investitionsbeiträge
+###### § 12[^4] c. Investitionsbeiträge
 
-<sup>1</sup> Für die Beitragsberechtigung der Kosten für Gebäude und Landerwerb gelten die §§ 7–13 der Finanzverordnung zum Volksschulgesetz[^3] sinngemäss.
+<sup>1</sup> Als beitragsberechtigte Investitionen gelten Schulhausanlagen mit Schulhäusern einschliesslich die für den Schulbetrieb notwendigen Nebengebäude und die für den Schulunterricht erforderlichen Aussenanlagen.
 
-<sup>2</sup> Investitionsbeiträge an private Trägerschaften können auch an bewegliche Einrichtungen ausgerichtet werden.
+<sup>2</sup> Die Bildungsdirektion und die Baudirektion erlassen gemeinsame Richtlinien über die Mindestanforderungen, Richtraumflächen und weitere Erfordernisse an Schulhausanlagen, über das Verfahren und die Bemessung der Staatsbeiträge.
+
+<sup>3</sup> Investitionsbeiträge können auch für bewegliche Einrichtungen ausgerichtet werden.
 
 # C. Schulheime
 
@@ -143,7 +128,7 @@ Die kalkulierten beitragsberechtigten Bruttotageskosten berechnen sich aus dem k
 
 Die Bildungsdirektion legt für jedes Angebot den zur Umsetzung des bewilligten Rahmenkonzeptes erforderlichen Personal-, Liegenschaften- und Sachaufwand einschliesslich Fremdkapitalkosten fest. Aus diesem Betrag, abzüglich der anrechenbaren Erträge und Aufwandminderungen, ergibt sich der kalkulierte anrechenbare Nettoaufwand.
 
-###### § 18[^6] c. Sollauslastung
+###### § 18[^7] c. Sollauslastung
 
 <sup>1</sup> Die Sollauslastung beträgt:
 
@@ -191,11 +176,11 @@ Das Schulheim erstattet dem Volksschulamt jährlich Bericht.
 
 Die Bildungsdirektion erlässt Richtlinien zur Berechnung der beitragsberechtigten Bruttotageskosten und der Kostenanteile sowie zur einheitlichen Rechnungslegung und -prüfung und zur Berichterstattung.
 
-###### § 25 Investitionsbeiträge
+###### § 25[^4] Investitionsbeiträge
 
-<sup>1</sup> Für die Beitragsberechtigung der Kosten für Gebäude und Landerwerb gelten die §§ 7–13 der Finanzverordnung zum Volksschulgesetz[^3] sinngemäss.
+<sup>1</sup> Für die Beitragsberechtigung gilt § 12.
 
-<sup>2</sup> Investitionsbeiträge an private Trägerschaften können auch an bewegliche Einrichtungen ausgerichtet werden.
+<sup>2</sup> Die Beitragsberechtigung für Wohnbauten richtet sich nach der Regelung für Jugendheime.
 
 # D. Schlussbestimmung
 
@@ -203,26 +188,13 @@ Die Bildungsdirektion erlässt Richtlinien zur Berechnung der beitragsberechtigt
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-# Anhang
-
-# Beitragssätze für Sonderschulung (§ 6 Abs. 2, § 9)
-
-| Finanzkraftindex | Staatsanteil % § 9 lit. a | (Beitragssätze) § 9 lit. b § 6 Abs. 2 | § 9 lit. c |
-|---|---|---|---|
-| bis 103 | 75 | 75 | 50 |
-| 104–105 | 66 | 40 | 20 |
-| 106–107 | 62 | 20 | 15 |
-| 108–109 | 58 | 14 | 12 |
-| 110–111 | 55 | 11 | 9 |
-| 112–113 | 54 | 9 | 7 |
-| 114–115 | 53 | 7 | 5 |
-| 116–117 | 52 | 5 | 4 |
-| 118–119 | 51 | 4 | 3 |
-| 120 und mehr | 50 | 3 | 2 |
+# Anhang[^3]
 
 [^1]: OS 62, 550; Begründung siehe ABl 2007, 2280.
 [^2]: LS 412.100.
-[^3]: LS 412.105.
-[^4]: LS 412.311; heute: Lehrpersonalverordnung.
-[^5]: LS 177.11.
-[^6]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 727; ABl 2009, 2395). In Kraft seit 1. Januar 2010.
+[^3]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^4]: Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 898; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^5]: LS 412.311; heute: Lehrpersonalverordnung.
+[^6]: LS 177.11.
+[^7]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 727; ABl 2009, 2395). In Kraft seit 1. Januar 2010.
+[^8]: LS 412.105.
