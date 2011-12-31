@@ -5,308 +5,182 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773"
 title: "Legge federale del 18 dicembre 1992 sulla Biblioteca nazionale svizzera (Legge sulla Biblioteca nazionale, LBNS)"
 short: "LBNS"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20110101-it-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1773_1773_1773/20120101/it/xml/fedlex-data-admin-ch-eli-cc-1993-1773_1773_1773-20120101-it-xml-1.xml"
+format: "akn"
 ---
 
-Legge federale
-sulla Biblioteca nazionale svizzera
-
 432.21
+
+Legge federale<br>sulla Biblioteca nazionale svizzera
 
 (Legge sulla Biblioteca nazionale, LBNS)
-del 18 dicembre 1992 (Stato 1° gennaio 2011)
+
+del 18 dicembre 1992 (Stato 1° gennaio 2012) (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto il messaggio del Consiglio federale del 19 febbraio 19921,
+
+visto il messaggio del Consiglio federale del 19 febbraio 1992[^1],
+
 decreta:
 
-Sezione 1: Oggetto
-Art. 1
-La presente legge disciplina i compiti e l’organizzazione della Biblioteca nazionale
-svizzera (Biblioteca nazionale).
+# Sezione 1: Oggetto
 
-Sezione 2: Attività della Biblioteca nazionale
-Art. 2
+###### Art. 1
 
-Compito
+La presente legge disciplina i compiti e l’organizzazione della Biblioteca nazionale svizzera (Biblioteca nazionale).
 
-1 La Biblioteca nazionale ha lo scopo di collezionare, inventariare, conservare, ren-
+# Sezione 2: Attività della Biblioteca nazionale
 
-dere accessibili e far conoscere gli stampati o altri supporti d’informazione che
-hanno un legame con la Svizzera.
-2 Allestisce e aggiorna l’elenco delle banche dati che hanno un legame con la Svizzera e che sono accessibili al pubblico.
-3 Contribuisce allo sviluppo della biblioteconomia a livello nazionale e internazio-
+###### Art. 2 Compito
 
-nale.
-Art. 3
+<sup>1</sup> La Biblioteca nazionale ha lo scopo di collezionare, inventariare, conservare, rendere accessibili e far conoscere gli stampati o altri supporti d’informazione che hanno un legame con la Svizzera.
 
-Collezioni
+<sup>2</sup> Allestisce e aggiorna l’elenco delle banche dati che hanno un legame con la Svizzera e che sono accessibili al pubblico.
 
-1 La Biblioteca nazionale colleziona gli stampati o gli altri supporti d’informazione
+<sup>3</sup> Contribuisce allo sviluppo della biblioteconomia a livello nazionale e internazio-nale.
 
-che:
-a.
+###### Art. 3 Collezioni
 
-sono pubblicati in Svizzera;
+<sup>1</sup>
 
-b.
+La Biblioteca nazionale colleziona gli stampati o gli altri supporti d’informazione che:
 
-si riferiscono alla Svizzera, ai suoi cittadini o ai suoi abitanti;
+- a. sono pubblicati in Svizzera;
+- b. si riferiscono alla Svizzera, ai suoi cittadini o ai suoi abitanti;
+- c. sono creati, in parte o interamente, da autori svizzeri o legati alla Svizzera.
 
-c.
+<sup>2</sup> Per svolgere il proprio incarico di collezione, la Biblioteca nazionale collabora con le associazioni di editori e di produttori. Conclude con queste associazioni, a seconda delle possibilità, accordi che garantiscano l’acquisto di tutti gli stampati e altri supporti d’informazione.
 
-sono creati, in parte o interamente, da autori svizzeri o legati alla Svizzera.
+###### Art. 4 Definizione dell’incarico di collezione
 
-RU 1993 1773
-1
-FF 1992 II 1205
+<sup>1</sup> Il Consiglio federale definisce in dettaglio l’incarico di collezione della Biblioteca nazionale e lo adegua ai nuovi sviluppi.
 
-1
+<sup>2</sup>
 
-432.21
+Può escludere dall’incarico di collezione gli stampati e gli altri supporti d’informazione che:
 
-Archivi. Biblioteca. Musei
+- a. sono collezionati e resi accessibili al pubblico da parte di un’altra istituzione;
+- b. rivestono importanza trascurabile per la Svizzera;
+- c. si rivolgono a una cerchia ristretta di persone o sono essenzialmente destinati ad usi privati.
 
-2 Per svolgere il proprio incarico di collezione, la Biblioteca nazionale collabora con
+###### Art. 5 Accesso alle collezioni
 
-le associazioni di editori e di produttori. Conclude con queste associazioni, a
-seconda delle possibilità, accordi che garantiscano l’acquisto di tutti gli stampati e
-altri supporti d’informazione.
-Art. 4
+La Biblioteca nazionale permette al pubblico un facile accesso alle sue collezioni, segnatamente alle sale di lettura e mediante il prestito.
 
-Definizione dell’incarico di collezione
+###### Art. 6 Archivio letterario svizzero
 
-1 Il Consiglio federale definisce in dettaglio l’incarico di collezione della Biblioteca
+<sup>1</sup> La Biblioteca nazionale gestisce l’Archivio letterario svizzero.
 
-nazionale e lo adegua ai nuovi sviluppi.
-2 Può escludere dall’incarico di collezione gli stampati e gli altri supporti d’informa-
+<sup>2</sup> L’Archivio letterario svizzero ha lo scopo di acquistare, collezionare, repertoriare e rendere accessibile al pubblico i fondi e gli archivi personali di cittadini svizzeri o di persone legate alla Svizzera e la cui opera è importante per la vita culturale e intellettuale del Paese.
 
-zione che:
-a.
+###### Art. 7 Elenco delle banche dati
 
-sono collezionati e resi accessibili al pubblico da parte di un’altra istituzione;
+La Biblioteca nazionale elabora e aggiorna l’elenco delle banche dati accessibili al pubblico che:
 
-b.
+- a. sono gestite in Svizzera;
+- b. sono gestite all’estero, ma contengono dati che hanno un’importanza particolare per la Svizzera.
 
-rivestono importanza trascurabile per la Svizzera;
-
-c.
-
-si rivolgono a una cerchia ristretta di persone o sono essenzialmente destinati
-ad usi privati.
-
-Art. 5
-
-Accesso alle collezioni
-
-La Biblioteca nazionale permette al pubblico un facile accesso alle sue collezioni,
-segnatamente alle sale di lettura e mediante il prestito.
-Art. 6
-
-Archivio letterario svizzero
-
-1 La Biblioteca nazionale gestisce l’Archivio letterario svizzero.
-2 L’Archivio letterario svizzero ha lo scopo di acquistare, collezionare, repertoriare e
-
-rendere accessibile al pubblico i fondi e gli archivi personali di cittadini svizzeri o di
-persone legate alla Svizzera e la cui opera è importante per la vita culturale e intellettuale del Paese.
-Art. 7
-
-Elenco delle banche dati
-
-La Biblioteca nazionale elabora e aggiorna l’elenco delle banche dati accessibili al
-pubblico che:
-a.
-
-sono gestite in Svizzera;
-
-b.
-
-sono gestite all’estero, ma contengono dati che hanno un’importanza particolare per la Svizzera.
-
-Art. 8
-
-Servizi
+###### Art. 8 Servizi
 
 La Biblioteca nazionale fornisce prestazioni nell’ambito della diffusione dell’informazione. Può accettare mandati di documentazione o di ricerca in biblioteconomia.
 
-2
+###### Art. 8a[^2] Prestazioni commerciali
 
-Legge sulla Biblioteca nazionale
+<sup>1</sup>
 
-Art. 8a2
+La Biblioteca nazionale può fornire a terzi prestazioni commerciali se queste:
 
-432.21
+- a. sono strettamente correlate ai compiti principali;
+- b. non pregiudicano l’adempimento dei compiti principali; e
+- c. non richiedono considerevoli risorse materiali o di personale supplementari.
 
-Prestazioni commerciali
+<sup>2</sup> Le prestazioni commerciali sono fornite sulla base di una contabilità analitica, a prezzi che consentano almeno di coprire i costi. Il Dipartimento federale dell’interno può concedere deroghe per singole prestazioni, a condizione di non entrare in tal modo in concorrenza con l’economia privata.
 
-1 La Biblioteca nazionale può fornire a terzi prestazioni commerciali se queste:
+###### Art. 9 Altri compiti
 
-a.
+Il Consiglio federale può incaricare la Biblioteca nazionale di svolgere altre attività nell’ambito dei compiti di cui all’articolo 2.
 
-sono strettamente correlate ai compiti principali;
+###### Art. 10 Collaborazione e coordinamento
 
-b.
+<sup>1</sup> Per svolgere i propri compiti, la Biblioteca nazionale collabora con altre istituzioni, svizzere o estere, che hanno un’attività analoga; in questo ambito, tiene conto particolarmente delle istituzioni attive nel settore dell’audiovisivo e degli altri nuovi supporti d’informazione.
 
-non pregiudicano l’adempimento dei compiti principali; e
+<sup>2</sup> Essa persegue una ripartizione dei compiti.
 
-c.
+<sup>3</sup> Garantisce il coordinamento in stretta collaborazione con le grandi biblioteche pubbliche, segnatamente nell’ambito dell’automazione delle biblioteche.
 
-non richiedono considerevoli risorse materiali o di personale supplementari.
+# Sezione 3: Emolumenti
 
-2 Le prestazioni commerciali sono fornite sulla base di una contabilità analitica, a
+###### Art. 11
 
-prezzi che consentano almeno di coprire i costi. Il Dipartimento federale dell’interno
-può concedere deroghe per singole prestazioni, a condizione di non entrare in tal
-modo in concorrenza con l’economia privata.
-Art. 9
+<sup>1</sup> La Biblioteca nazionale può riscuotere emolumenti per le proprie prestazioni.
 
-Altri compiti
+<sup>2</sup> Il Consiglio federale stabilisce le prestazioni soggette ad emolumento ed il relativo ammontare.
 
-Il Consiglio federale può incaricare la Biblioteca nazionale di svolgere altre attività
-nell’ambito dei compiti di cui all’articolo 2.
-Art. 10
+# Sezione 4: Aiuti finanziari e rapporti con altre istituzioni
 
-Collaborazione e coordinamento
+###### Art. 12 Aiuti finanziari
 
-1 Per svolgere i propri compiti, la Biblioteca nazionale collabora con altre istituzioni,
+<sup>1</sup>
 
-svizzere o estere, che hanno un’attività analoga; in questo ambito, tiene conto particolarmente delle istituzioni attive nel settore dell’audiovisivo e degli altri nuovi supporti d’informazione.
-2 Essa persegue una ripartizione dei compiti.
-3 Garantisce il coordinamento in stretta collaborazione con le grandi biblioteche
+La Confederazione può accordare aiuti finanziari a istituzioni pubbliche dei Cantoni e dei Comuni se collaborano con la Biblioteca nazionale e se:
 
-pubbliche, segnatamente nell’ambito dell’automazione delle biblioteche.
+- a. ...[^3]
+- b. possiedono e completano importanti fondi di stampati o di altri supporti d’informazione che rientrano nell’incarico di collezione.
 
-Sezione 3: Emolumenti
-Art. 11
-1 La Biblioteca nazionale può riscuotere emolumenti per le proprie prestazioni.
-2 Il Consiglio federale stabilisce le prestazioni soggette ad emolumento ed il relativo
+<sup>2</sup> Il versamento degli aiuti finanziari può avere come condizione che gli stampati o gli altri supporti d’informazione acquistati o prodotti con l’aiuto della Confederazione siano resi accessibili al pubblico.
 
-ammontare.
+<sup>3</sup> Gli aiuti finanziari possono essere accordati anche mediante un contratto di prestazioni ai sensi dell’articolo 16 capoverso 2 della legge del 5 ottobre 1990[^4] sui sussidi.[^5]
 
-Sezione 4: Aiuti finanziari e rapporti con altre istituzioni
-Art. 12
+###### Art. 13 Annessione di istituzioni
 
-Aiuti finanziari
+<sup>1</sup> La Confederazione può eccezionalmente, su richiesta, rilevare ed annettere alla Biblioteca nazionale le istituzioni che possiedono importanti collezioni di stampati o di altri supporti d’informazione che rientrano nell’incarico di collezione.
 
-1 La Confederazione può accordare aiuti finanziari a istituzioni pubbliche dei Can-
+<sup>2</sup> Il Consiglio federale decide in merito alla rilevazione.
 
-toni e dei Comuni se collaborano con la Biblioteca nazionale e se:
+# Sezione 5: Commissione
 
-2
+###### Art. 14
 
-Introdotto dal n. 2 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5003; FF 2009 6281).
+<sup>1</sup> Il Consiglio federale nomina una commissione della Biblioteca nazionale svizzera (commissione) composta di nove membri.
 
-3
+<sup>2</sup>
 
-432.21
+La commissione:
 
-Archivi. Biblioteca. Musei
+- a. …[^6]
+- b. segue lo sviluppo della biblioteconomia;
+- c. può fare proposte al Dipartimento federale dell’interno in materia di biblioteconomia;
+- d. dà il suo parere su progetti di atti legislativi che riguardano o potrebbero influire sull’attività della Biblioteca nazionale;
+- e. promuove la collaborazione in materia di biblioteconomia.
 
-a.
+<sup>3</sup> La commissione deve essere consultata prima di prendere decisioni importanti in materia di biblioteconomia.
 
-forniscono prestazioni nell’ambito dell’informazione o della biblioteconomia oppure
+# Sezione 6: Disposizioni finali
 
-b.
+###### Art. 15 Esecuzione
 
-possiedono e completano importanti fondi di stampati o di altri supporti
-d’informazione che rientrano nell’incarico di collezione.
+<sup>1</sup> Il Consiglio federale esegue la presente legge. Esso emana le disposizioni d’esecuzione.
 
-2 Il versamento degli aiuti finanziari può avere come condizione che gli stampati o
+<sup>2</sup> Può concludere accordi di collaborazione internazionale relativi alle attività della Biblioteca nazionale.
 
-gli altri supporti d’informazione acquistati o prodotti con l’aiuto della Confederazione siano resi accessibili al pubblico.
-Art. 13
+###### Art. 16 Diritto vigente: abrogazione
 
-Annessione di istituzioni
+La legge federale del 29 settembre 1911[^7] sulla Biblioteca nazionale svizzera è abrogata.
 
-1 La Confederazione può eccezionalmente, su richiesta, rilevare ed annettere alla
+###### Art. 17 Referendum ed entrata in vigore
 
-Biblioteca nazionale le istituzioni che possiedono importanti collezioni di stampati o
-di altri supporti d’informazione che rientrano nell’incarico di collezione.
-2 Il Consiglio federale decide in merito alla rilevazione.
+<sup>1</sup> La presente legge sottostà al referendum facoltativo.
 
-Sezione 5: Commissione
-Art. 14
-1 Il Consiglio federale nomina una commissione della Biblioteca nazionale svizzera
+<sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-(commissione) composta di nove membri.
-2 La commissione:
+Data dell’entrata in vigore: 1°giugno 1993[^8]
 
-a.
-
-…3
-
-b.
-
-segue lo sviluppo della biblioteconomia;
-
-c.
-
-può fare proposte al Dipartimento federale dell’interno in materia di biblioteconomia;
-
-d.
-
-dà il suo parere su progetti di atti legislativi che riguardano o potrebbero
-influire sull’attività della Biblioteca nazionale;
-
-e.
-
-promuove la collaborazione in materia di biblioteconomia.
-
-3 La commissione deve essere consultata prima di prendere decisioni importanti in
-
-materia di biblioteconomia.
-
-Sezione 6: Disposizioni finali
-Art. 15
-
-Esecuzione
-
-1 Il Consiglio federale esegue la presente legge. Esso emana le disposizioni d’ese-
-
-cuzione.
-
-3
-
-4
-
-Abrogata dal n. II 21 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-
-Legge sulla Biblioteca nazionale
-
-432.21
-
-2 Può concludere accordi di collaborazione internazionale relativi alle attività della
-
-Biblioteca nazionale.
-Art. 16
-
-Diritto vigente: abrogazione
-
-La legge federale del 29 settembre 19114 sulla Biblioteca nazionale svizzera è abrogata.
-Art. 17
-
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà al referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1°giugno 19935
-
-4
-5
-
-[CS 4 187 197 art. 3 cpv. 2]
-DCF del 21 mag. 1993.
-
-5
-
-432.21
-
-6
-
-Archivi. Biblioteca. Musei
+[^1]: FF 1992 II 1205
+[^2]: Introdotto dal n. 2 dell'all. alla LF del 18 giu. 2010, in vigore dal 1° gen. 2011 (RU 2010 5003; FF 2009 6281).
+[^3]: Abrogata dal n. II 1 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura, con effetto dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^4]: RS 616.1
+[^5]: Introdotto dal n. II 1 dell’all. alla LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^6]: Abrogata dal n. II 21 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^7]: [CS 4 187 197 art. 3 cpv. 2]
+[^8]: DCF del 21 mag. 1993.
