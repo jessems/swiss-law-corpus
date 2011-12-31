@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "723.100"
 title: "Legge sui Consorzi"
 lang: "it"
-version: "2009-01-27"
-source: "https://www.lexfind.ch/tolv/106276/it"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/106279/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20224"
 format: "pdf"
 ---
@@ -169,12 +169,11 @@ delegazione, salva approvazione governativa.
 8
 
 Art. 20
-È riconosciuta senz’obbligo di inscrizione nel registro fondiario l’ipoteca legale sopra tutti
-i beni soggetti al consorzio per il pagamento dei rispettivi contributi (art. 836 CCS).
-Se l’ipoteca viene inscritta, la inscrizione si fa finché il consuntivo non è accertato, in base al riparto
-preventivo dei contributi approvato dall’autorità competente.
-Il credito dipendente dai contributi, col diritto di ipoteca che l’assiste, può essere ceduto o costituito
-in pegno.
+È riconosciuta un’ipoteca legale sopra tutti i beni soggetti al consorzio per il pagamento
+dei rispettivi contributi. Essa non richiede per la sua validità l’iscrizione nel registro fondiario.
+L’eventuale iscrizione viene effettuata in base al riparto preventivo dei contributi approvato
+dall’autorità competente, finché il consuntivo non è accertato. Il credito dipendente dai contributi,
+col diritto di ipoteca che l’assiste, può essere ceduto o costituito in pegno.
 Art. 21
 Le parcelle emesse dalla delegazione consortile sono parificate alle sentenze esecutive
 nel senso dell’art. 80 Legge federale esecuzioni e fallimenti.
@@ -231,7 +230,9 @@ Consorzio per altri scopi di utilità pubblica
 
 8
 
-Art. modificato dal DL 27.12.1920; in vigore dal 25.2.1921 - BU 1921, 117.
+Art. modificato dalla L 27.6.2012; in vigore dal 1.1.2012 - BU 2012, 474; precedente modifica: BU 1921,
+117.
+9
 Art. modificato dalla L 19.4.1966; in vigore dal 1.7.1966 - BU 1966, 253.
 10
 Cpv. modificato dal DL 27.12.1920; in vigore dal 25.2.1921 - BU 1921, 117.
@@ -239,7 +240,6 @@ Cpv. modificato dal DL 27.12.1920; in vigore dal 25.2.1921 - BU 1921, 117.
 Cpv. introdotto dalla L 19.4.1966; in vigore dal 1.7.1966 - BU 1966, 253.
 12
 Cpv. privato della validità dalla L 6.3.1945; in vigore dal 24.4.1945 - BU 1945, 85.
-9
 
 3
 
