@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.2_Anhang_2"
 title: "Gesetz über die kantonale Pensionskasse (Anhang 2: Einlagen für maximale Altersleistungen bei ordentlichem Altersrücktritt)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/68822/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/68823/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13440"
 format: "pdf"
 ---
@@ -12,190 +12,192 @@ format: "pdf"
 165.2_Anhang_2 Einlagen für maximale Altersleistungen bei ordentlichem
 Altersrücktritt
 Die maximal mögliche Einlage entspricht dem Betrag gemäss nachstehender Tabelle, reduziert um das vorhandene
-Sparkapital und allfälligem Vorbezug.
+Sparguthaben und allfällige Vorbezüge.
 Alter bei
 Einlage
 
 Maximal mögliches
-Sparkapital in % des
-versicherten
-Jahreslohnes
+Sparguthaben in % des
+versicherten Jahreslohnes
 
-Alter bei
-Einlage
+Alter bei Einlage
 
 Maximal mögliches
-Sparkapital in % des
+Sparguthaben in % des
 versicherten Jahreslohnes
 
 25
 
 10
 
-45
+46
 
-333
+357
 
 26
 
 20
 
-46
+47
 
-357
+382
 
 27
 
 31
 
-47
+48
 
-382
+408
 
 28
 
 41
 
-48
+49
 
-408
+434
 
 29
 
 52
 
-49
+50
 
-434
+463
 
 30
 
 65
 
-50
+51
 
-463
+493
 
 31
 
 78
 
-51
+52
 
-493
+524
 
 32
 
 92
 
-52
+53
 
-524
+555
 
 33
 
 106
 
-53
+54
 
-555
+587
 
 34
 
 120
 
-54
+55
 
-587
+621
 
 35
 
 136
 
-55
+56
 
-623
+655
 
 36
 
 153
 
-56
+57
 
-659
+690
 
 37
 
 170
 
-57
+58
 
-696
+725
 
 38
 
 187
 
-58
+59
 
-734
+762
 
 39
 
 205
 
-59
+60
 
-772
+799
 
 40
 
 225
 
-60
+61
 
-807
+836
 
 41
 
 245
 
-61
+62
 
-843
+875
 
 42
 
 266
 
-62
+63
 
-879
+914
 
 43
 
 287
 
-63
+64
 
-917
+954
 
 44
 
 309
 
-64
+65
 
-955
+994
+
+45
+
+333
 
 Beispiel für freiwillige Einlagen
 Peter Muster, 51 Jahre, versicherter Jahreslohn
 
 Fr.
 
-70’000
+70'000
 
-Vorhandenes Sparkapital per 1. Januar
+Vorhandenes Sparguthaben per 1. Januar
 
 Fr.
 
@@ -205,7 +207,7 @@ Tabellenwert für Alter 51:
 
 493 %
 
-Maximales Sparkapital:
+Maximales Sparguthaben:
 Maximale Einlage
 
 Fr.
@@ -220,7 +222,7 @@ Fr.
 
 345'100
 
-345’100 ./.
+345'100 ./.
 
 Fr.
 
@@ -228,6 +230,6 @@ Fr.
 
 Fr.
 
-70’100
+70'100
 
 Die freiwillige Einlage je Kalenderjahr hat in einer einmaligen Zahlung zu erfolgen.
