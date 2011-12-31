@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/46959/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/46960/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -2032,97 +2032,114 @@ Surveillance des fondations
 4.
 
 7.1.
-7.2.
+7.2.19)
 
-Acceptation ou transfert de la surveillance,
-ouverture du dossier
-Examen des comptes annuels :
-a) des fondations
-b) des institutions de prévoyance
+Acceptation ou transfert de la
+surveillance, ouverture du dossier
+Examen des comptes annuels des
+fondations
+Dans cette fourchette, l'émolument est
+fixé en tenant compte des critères de la
+loi sur les émoluments ainsi que du
+montant de la fortune de la fondation.
 
 50
 100
-200
 
-à
 à
 
 1 500
-3 000
 
 14
 
 176.21
 
 7.3.
-
-Dans ces fourchettes, l'émolument est fixé
-en tenant compte des critères de la loi sur
-les émoluments, ainsi que du montant de
-la fortune de l'institution et, cas échéant,
-du nombre de salariés concernés.
-Registre des fondations de prévoyance
-professionnelle
-a) Enregistrement
-b) Modification ou radiation d'une
-mention
-c) Remise d'un extrait
-
-300
-300
-20
-
 7.4.
 7.5.
 
-Approbation d'une modification des statuts
-100
-à
-500
-Examen ou approbation d'un règlement,
-d'une modification de règlement, de
-contrat et de convention
-100
-à
-500
-7.6. Décisions relatives à des mesures
-propres à éliminer des insuffisances
-constatées, notamment nomination d'un
-commissaire
-400
-à
-1 500
-7.7. Approbation d'un plan de répartition
-200
-à
-2 000
-7.8. Décision en matière de dispense d'organe
-de révision
-30
-7.9. Frais de rappel et de sommation
-concernant notamment les comptes
-annuels, les rapports de l'organe de
-contrôle, les rapports d'activité ou d'autres
-documents, décision avec commination
-d'amende
-50
-à
-200
-7.10. Décision sur plainte
-200
-à
-2 000
-7.11. Décision ordonnant la mise en liquidation
-300
-7.12. En dérogation aux articles 18 de la loi sur les émoluments et 222
-du Code de procédure administrative, la renonciation ou la
-remise de l'émolument ne peut intervenir pour une fondation que
-si elle reçoit dans l'année concernée des subventions de la
-Confédération, du canton ou d'une commune.
+7.6.
+
+7.7.
+7.8.
+7.9.
+
+7.10.
+
+1
+
+9)
+
+7.11.
+9)
+
+7.12.
+
 8.
 
 9.
 10.
+
+1
+
+…20)
+Approbation d'une modification des
+statuts
+Examen ou approbation d'un règlement,
+d'une modification de règlement, de
+contrat et de convention
+Décisions relatives à des mesures
+propres à éliminer des insuffisances
+constatées, notamment nomination d'un
+commissaire
+…20)
+Décision en matière de dispense
+d'organe de révision
+Frais de rappel et de sommation
+concernant notamment les comptes
+annuels, les rapports de l'organe de
+contrôle, les rapports d'activité ou
+d'autres documents, décision avec
+commination d'amende
+Décisions ordonnant la mise en
+liquidation et la radiation
+Autres décisions
+
+100
+
+à
+
+500
+
+100
+
+à
+
+500
+
+400
+
+à
+
+1 500
+
+30
+
+50
+
+à
+
+200
+300
+
+50
+à
+300
+En dérogation aux articles 18 de la loi sur les émoluments et
+222 du Code de procédure administrative, la renonciation ou la
+remise de l'émolument ne peut intervenir pour une fondation
+que si elle reçoit dans l'année concernée des subventions de la
+Confédération, du canton ou d'une commune.
 
 Décision en matière d'exécution des peines et
 des mesures, sous réserve de cas particuliers
@@ -4492,6 +4509,11 @@ RSJU 752.461
 RSJU 188.11
 18)
 RSJU 170.41
+19)
+Nouvelle teneur selon le ch. I du décret du 22 juin 2011, en vigueur depuis le 1er janvier
+2012
+20)
+Abrogé par le ch. I du décret du 22 juin 2011, en vigueur depuis le 1er janvier 2012
 2)
 
 38
