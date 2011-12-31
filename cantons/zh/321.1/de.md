@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.1"
 title: "Verordnung über die Zuständigkeit der Gemeinden im Übertretungsstrafrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/321.1-071.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/321.1-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22644"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -58,6 +58,20 @@ Gemeinden, denen die Verfolgung und Beurteilung von Übertretungen des Bundesrec
 
 Hält die zuständige Behörde eine ihre Kompetenz übersteigende Busse für angemessen, überweist sie die Akten dem Statthalteramt. Eine Rückweisung findet nicht statt.
 
+# Anhang[^4]
+
+Gemeinden mit Befugnis zur Verfolgung und Beurteilung von Übertretungen:
+
+- 1. Dübendorf
+- 2. Kloten
+- 3. Uster
+- 4. Winterthur
+- 5. Zürich
+- 6. [^5] Dietikon
+- 7. [^5] Schlieren
+
 [^1]: OS 65, 761; Begründung siehe ABl 2010, 2429.
 [^2]: Inkrafttreten: 1. Januar 2011.
 [^3]: LS 211.1.
+[^4]: Eingefügt durch RRB vom 2. November 2011 (OS 66, 954; ABl 2011, 3213). In Kraft seit 1. Januar 2012.
+[^5]: Eingefügt durch RRB vom 30. November 2011 (OS 66, 984; ABl 2011, 3524). In Kraft seit 1. Januar 2012.
