@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "175.11"
 title: "LOI sur les communes"
 lang: "fr"
-version: "2011-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/45b8d5ab-9f0d-403a-af21-56cf37566ff5/html"
+version: "2012-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6d76b670-c304-4dc8-8cb3-cae7e842f74c/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21448"
 format: "portal-html"
 ---
@@ -505,11 +505,7 @@ décrète
 
 <sup>2</sup> Est réservée la représentation, selon le droit civil, de la commune agissant comme personne de droit privé (art. 32 et ss CO)[^60] .
 
-###### Art. 68a Corps de police[^61]
-
-<sup>1</sup> Les municipalités peuvent constituer un corps de police formé d'un ou plusieurs agents.
-
-<sup>2</sup> Ceux-ci doivent être de nationalité suisse au plus tard au moment de leur assermentation, jouir de l'exercice des droits civils, bénéficier d'une bonne réputation et ne pas avoir été condamnés pour des actes contraires à la probité ou à l'honneur.
+###### Art. 68a …[^61]
 
 ###### Art. 69 Rapports et dénonciations[^62]
 
