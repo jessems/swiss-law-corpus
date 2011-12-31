@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "211.1"
 title: "Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/3296/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/211.1/versions/3924/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15678"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über die Einführung des Schweizerischen Zivilgesetzbuches
 
-Vom 04.04.1954 (Stand 01.01.2011)
+Vom 04.04.1954 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -360,7 +360,7 @@ beschliesst:
 
 ###### § 45 E. Grundbuchliche Behandlung der Rechtsamen
 
-<sup>1</sup> Die Rechtsameanteile bestehen auf unbestimmte Zeit und sind vererblich und frei übertragbar. Sie sind den Grundstücken im Sinne von Artikel 655 Ziffer 2 ZGB gleichgestellt und nach den Weisungen des Obergerichtes im Grundbuch aufzunehmen.
+<sup>1</sup> Die Rechtsameanteile bestehen auf unbestimmte Zeit und sind vererblich und frei übertragbar. Sie sind den Grundstücken im Sinne von Artikel 655 Absatz 2 Ziffer 2 ZGB gleichgestellt und nach den Weisungen des Obergerichtes im Grundbuch aufzunehmen.\*
 
 ###### § 46 F. Auflösung von Rechtsamekorporationen
 
@@ -380,41 +380,19 @@ beschliesst:
 
 <sup>2</sup> Für die Anhebung der auf Auflösung eines Vereins gehenden Klagen von Amtes wegen ist der Regierungsrat zuständig.
 
-### 2.2.3. Dritter Abschnitt: Die Stiftungen
+### 2.2.3. …\*
 
-###### § 49\* A. Aufsicht Art. 84 ZGB, Art. 61 BVG I. Zuständigkeit
+###### § 49\* …
 
-<sup>1</sup> Die Aufsicht über Stiftungen wird vom zuständigen Departement ausgeübt.
+###### § 50\* …
 
-<sup>2</sup> …\*
+###### § 51\* …
 
-###### § 50 II. Ausübung
+###### § 52\* …
 
-<sup>1</sup> Über die Ausübung der Aufsicht erlässt der Regierungsrat die erforderlichen Bestimmungen. Die Aufsichtsbehörde kann Stiftungsorgane, die ihren Pflichten nicht nachkommen oder die sich ihren Anordnungen widersetzen, mit Verwaltungsbusse bis 2000 Franken belegen.\*
+###### § 53\* …
 
-<sup>2</sup> …\*
-
-###### § 51\* III. Beschwerderecht
-
-<sup>1</sup> Gegen Verfügungen der Aufsichtsbehörde kann beim Verwaltungsgericht Beschwerde geführt werden, soweit Bundesrecht nichts anderes vorschreibt.
-
-###### § 52 B. Änderung an Organisation, Zweck, Auflage und Bedingung, Aufhebung, Art. 85, 86 und 88 ZGB
-
-<sup>1</sup> Über die Änderung der Organisation oder des Zweckes einer Stiftung sowie über Aufhebung oder Änderung von Auflagen oder Bedingungen, die an eine Stiftung geknüpft sind, entscheidet der Regierungsrat. Dieser stellt auch die Aufhebung der Stiftung nach Artikel 88 Absatz 1 ZGB fest. Gegen Entscheide des Regierungsrates kann beim Verwaltungsgericht Beschwerde geführt werden.\*
-
-<sup>2</sup> Die Aufhebung der Stiftung erfolgt durch das Verwaltungsgericht, wenn der Zweck widerrechtlich oder unsittlich geworden ist.\*
-
-<sup>3</sup> Für Personalfürsorgestiftungen und Vorsorgeeinrichtungen ist das Bundesrecht vorbehalten.\*
-
-###### § 53 C. Öffentlich-rechtliche Stiftungen
-
-<sup>1</sup> Die Artikel 83-86, 88 Absatz 1 und 89<sup>bis</sup> ZGB[^16] und die §§ 49-52 dieses Gesetzes gelten sinngemäss auch für die öffentlich-rechtlichen Stiftungen des kantonalen Rechtes. Ist der Zweck einer solchen Stiftung widerrechtlich oder unsittlich geworden, so erfolgt ihre Aufhebung durch den Regierungsrat.
-
-<sup>2</sup> Über die Ausübung der Aufsicht kann der Regierungsrat die erforderlichen Bestimmungen erlassen. Für die von einer Gemeinde verwalteten öffentlich-rechtlichen Stiftungen greift die ordentliche Gemeindeaufsicht nach den Bestimmungen des Gemeindegesetzes Platz. Für die übrigen öffentlich-rechtlichen Stiftungen ist die Aufsicht dem nach § 49 zuständigen Departement übertragen.\*
-
-###### § 54 D. Familienstiftungen, kirchliche Stiftungen, Art. 87 ZGB
-
-<sup>1</sup> Für die Familienstiftungen und die kirchlichen Stiftungen wird das öffentliche Recht des Kantons vorbehalten.
+###### § 54\* …
 
 # 3. Zweiter Teil: Das Familienrecht
 
@@ -428,7 +406,7 @@ beschliesst:
 
 <sup>1</sup> Entmündigte Personen können gegen die Weigerung des gesetzlichen Vertreters, der Eheschliessung zuzustimmen, den Gerichtspräsidenten anrufen.
 
-<sup>2</sup> Absatz 1 gilt sinngemäss für die Eingehung einer eingetragenen Partnerschaft (Art. 3 Abs. 2 PartG[^17]).\*
+<sup>2</sup> Absatz 1 gilt sinngemäss für die Eingehung einer eingetragenen Partnerschaft (Art. 3 Abs. 2 PartG[^16]).\*
 
 #### 3.1.1.2. Dritter Abschnitt: Vorbereitung der Eheschliessung und Trauung\*
 
@@ -477,7 +455,7 @@ beschliesst:
 
 ###### § 62\* B. Ehe- und Familienberatungsstellen, Art. 171 ZGB
 
-<sup>1</sup> Die Einwohnergemeinden[^18] sorgen dafür, dass den Eheleuten in allen Regionen des Kantons private oder öffentliche Beratungsstellen zur Verfügung stehen.
+<sup>1</sup> Die Einwohnergemeinden[^17] sorgen dafür, dass den Eheleuten in allen Regionen des Kantons private oder öffentliche Beratungsstellen zur Verfügung stehen.
 
 <sup>2</sup> Die Gesamtheit der Einwohnergemeinden trägt die Kosten. Die Einwohnergemeinden können eine gemeinsame Organisation damit betrauen die Aufgabe und die Abrechnung durchzuführen.\*
 
@@ -502,15 +480,7 @@ beschliesst:
 - c) Zustimmung zur Ausschlagung und Annahme von Erbschaften (Art. 230 Abs. 2 ZGB);
 - d) Durchsetzung des Anspruchs auf Inventaraufnahme (Art. 195 a Abs. 1 ZGB, Art. 20 Abs. 1 PartG).
 
-###### § 68 B. Güterrechtliche Auseinandersetzung, Art. 192, 204, 236 ZGB, Art. 25 PartG\*
-
-<sup>1</sup> Die Gerichtsschreibereien haben alle Gütertrennungs-, Ehescheidungs- und Ehetrennungsurteile dem Amtschreiber des Wohnsitzes der Ehegatten zu übermitteln. Bei getrennten Wohnsitzen der Ehegatten innerhalb des Kantons ist der Amtschreiber am Wohnsitz des klagenden Ehegatten zuständig. Massgebend ist der Wohnsitz im Zeitpunkt der Rechtskraft des Urteils.\*
-
-<sup>2</sup> Der Amtschreiber hat, wenn die Ehegatten im Kanton wohnhaft sind, die Güterausscheidung von Amtes wegen vorzunehmen, sofern die güterrechtliche Auseinandersetzung nicht bereits vor dem Richter erfolgt ist oder die Ehegatten nach der Ehescheidung nicht eine übereinstimmende Erklärung abgegeben haben, dass sie güterrechtlich auseinandergesetzt sind.
-
-<sup>3</sup> Wenn nicht beide Ehegatten im Kanton Solothurn Wohnsitz haben, so ist die Güterausscheidung nur vorzunehmen, sofern der Ehegatte, der zur Zeit des Scheidungsurteils im Kanton Solothurn wohnt, dies ausdrücklich verlangt.\*
-
-<sup>4</sup> Die Absätze 1-3 gelten sinngemäss bei der Auflösung einer eingetragenen Partnerschaft, wenn die Partner einen Vermögensvertrag abgeschlossen haben (Art. 25 PartG).\*
+###### § 68\* …\*
 
 ###### § 69\* C. Eheverträge, Art. 182 ff. ZGB, und Vermögensverträge, Art. 25 PartG
 
@@ -554,17 +524,17 @@ beschliesst:
 
 ###### § 77\* Zuständigkeit Art. 268-269 c ZGB
 
-<sup>1</sup> Das Departement[^19] ist zuständig, eine Adoption im Sinne von Artikel 268 Absatz 1 ZGB auszusprechen und die Aufsicht über die Vermittlung von Adoptivkindern im Sinne von Artikel 269 c ZGB auszuüben.
+<sup>1</sup> Das Departement[^18] ist zuständig, eine Adoption im Sinne von Artikel 268 Absatz 1 ZGB auszusprechen und die Aufsicht über die Vermittlung von Adoptivkindern im Sinne von Artikel 269 c ZGB auszuüben.
 
 ###### § 78\* Verfahren
 
 <sup>1</sup> Die Untersuchung im Sinne von Artikel 268 a ZGB obliegt dem zuständigen Vorsteher des Oberamtes.
 
-<sup>2</sup> Das Departement[^20] kann von sich aus ergänzende Erhebungen vornehmen.
+<sup>2</sup> Das Departement[^19] kann von sich aus ergänzende Erhebungen vornehmen.
 
 ###### § 79\* Beschwerderecht
 
-<sup>1</sup> Gegen die Verfügungen des Departementes[^21] nach § 77 kann beim Verwaltungsgericht Beschwerde erhoben werden.
+<sup>1</sup> Gegen die Verfügungen des Departementes[^20] nach § 77 kann beim Verwaltungsgericht Beschwerde erhoben werden.
 
 ### 3.2.2. Achter Titel: Die Wirkungen des Kindesverhältnisses\*
 
@@ -610,7 +580,7 @@ beschliesst:
 
 <sup>1</sup> Die Vormundschaftsbehörde kann bei der Durchführung geeigneter Massnahmen öffentliche oder gemeinnützige Institutionen, geeignete Privatpersonen und letztlich die Polizei beiziehen.
 
-<sup>2</sup> Die Beamten, Angestellten sowie die Behörden des Kantons und der Gemeinden, namentlich der Jugendanwalt, die Lehrer, die Gerichts-, Sozialhilfe-[^22] und Gesundheitsbehörden, sind verpflichtet, die Vormundschaftsbehörden zu benachrichtigen, wenn ihnen Missstände zur Kenntnis gelangen, die ein Einschreiten zum Zwecke des Kinderschutzes und der Jugendfürsorge erheischen.
+<sup>2</sup> Die Beamten, Angestellten sowie die Behörden des Kantons und der Gemeinden, namentlich der Jugendanwalt, die Lehrer, die Gerichts-, Sozialhilfe-[^21] und Gesundheitsbehörden, sind verpflichtet, die Vormundschaftsbehörden zu benachrichtigen, wenn ihnen Missstände zur Kenntnis gelangen, die ein Einschreiten zum Zwecke des Kinderschutzes und der Jugendfürsorge erheischen.
 
 ###### § 89\* Aufhebung der elterlichen Obhut, Art. 310 ZGB
 
@@ -618,7 +588,7 @@ beschliesst:
 
 <sup>2</sup> Bei der Wahl des Versorgungsortes ist auf die Konfession des Kindes Rücksicht zu nehmen.
 
-<sup>3</sup> Die Vormundschaftsbehörde kann die Durchführung dieser Massnahmen den Sozialhilfebehörden[^23], den Jugendfürsorgevereinen oder andern gemeinnützigen und wohltätigen Institutionen übertragen. Die Vormundschaftsbehörde hat die Pflicht, sich selber über die Eignung des Versorgungsortes zu vergewissern, sich über die geistige und körperliche Entwicklung des Kindes auf dem laufenden zu halten und sich regelmässig, mindestens einmal jährlich, Bericht erstatten zu lassen.
+<sup>3</sup> Die Vormundschaftsbehörde kann die Durchführung dieser Massnahmen den Sozialhilfebehörden[^22], den Jugendfürsorgevereinen oder andern gemeinnützigen und wohltätigen Institutionen übertragen. Die Vormundschaftsbehörde hat die Pflicht, sich selber über die Eignung des Versorgungsortes zu vergewissern, sich über die geistige und körperliche Entwicklung des Kindes auf dem laufenden zu halten und sich regelmässig, mindestens einmal jährlich, Bericht erstatten zu lassen.
 
 <sup>4</sup> …\*
 
@@ -753,13 +723,13 @@ beschliesst:
 
 ###### § 119 A. Vormundschaft für Unmündige, Art. 368 ZGB
 
-<sup>1</sup> Sobald der Vormundschaftsbehörde zur Kenntnis gelangt, dass eine unmündige Person sich nicht unter elterlicher Sorge[^24] befindet, hat sie ihr einen Vormund zu bestellen oder die zuständige Behörde zu benachrichtigen.
+<sup>1</sup> Sobald der Vormundschaftsbehörde zur Kenntnis gelangt, dass eine unmündige Person sich nicht unter elterlicher Sorge[^23] befindet, hat sie ihr einen Vormund zu bestellen oder die zuständige Behörde zu benachrichtigen.
 
 <sup>2</sup> Ein Vormund ist zu bestellen, auch wenn kein Vermögen vorhanden ist.
 
 ###### § 120 B. Entmündigungsverfahren Art. 373-375 und 371 Abs. 2 ZGB I. Antragstellung Art. 369 und 370 ZGB
 
-<sup>1</sup> Sobald eine Vormundschaftsbehörde vom Vorhandensein eines solchen Entmündigungsgrundes in der Gemeinde Kenntnis erhält, hat sie das Recht und die Pflicht, beim Amtsgericht[^25] die Entmündigung zu beantragen, oder, falls ihr die Zuständigkeit fehlt, der zuständigen Vormundschaftsbehörde Kenntnis zu geben.
+<sup>1</sup> Sobald eine Vormundschaftsbehörde vom Vorhandensein eines solchen Entmündigungsgrundes in der Gemeinde Kenntnis erhält, hat sie das Recht und die Pflicht, beim Amtsgericht[^24] die Entmündigung zu beantragen, oder, falls ihr die Zuständigkeit fehlt, der zuständigen Vormundschaftsbehörde Kenntnis zu geben.
 
 <sup>2</sup> Das Recht, in den Fällen von Geisteskrankheit oder Geistesschwäche, Verschwendung, Trunksucht, lasterhaftem Lebenswandel oder Misswirtschaft beim Amtsgericht Entmündigungsklage einzureichen oder das Entmündigungsgesuch zu stellen, steht ausserdem den Verwandten und dem Ehegatten des zu Bevormundenden, der Vormundschaftsbehörde und dem Vorsteher des Oberamtes seines Wohnortes zu.\*
 
@@ -878,7 +848,7 @@ beschliesst:
 
 <sup>2</sup> Die Aufwendungen Dritter für Massnahmen, Untersuchungen und Auslagen werden vom sozialhilfepflichtigen Gemeinwesen subsidiär beglichen.
 
-<sup>3</sup> Das sozialhilfepflichtige Gemeinwesen klärt in jedem Fall die Sozialhilfebedürftigkeit ab und überwälzt die Kosten nach § 58 des Gesetzes über die öffentlichen Sozialhilfe vom 2. Juli 1989[^26] auf die betroffene Person. Nicht überwälzbare Kosten gelten als Sozialhilfekosten.
+<sup>3</sup> Das sozialhilfepflichtige Gemeinwesen klärt in jedem Fall die Sozialhilfebedürftigkeit ab und überwälzt die Kosten nach § 58 des Gesetzes über die öffentlichen Sozialhilfe vom 2. Juli 1989[^25] auf die betroffene Person. Nicht überwälzbare Kosten gelten als Sozialhilfekosten.
 
 ### 3.3.2. Elfter Titel: Die Führung der Vormundschaft
 
@@ -1052,7 +1022,7 @@ beschliesst:
 
 <sup>2</sup> Das Ergebnis der Liquidation solcher Erbschaften fliesst je zur Hälfte an den Kanton und an diejenige Gemeinde, der die vormundschaftlichen Massnahmen für den Erblasser zustanden. Die Teilung zwischen Kanton und Gemeinde erfolgt nach Abzug aller Kosten für die Liquidation des Nachlasses und für die Durchführung eines allfälligen Verschollenheitsverfahrens.
 
-<sup>3</sup> Der staatliche Anteil an solchen Erbschaften wird zur Finanzierung der Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung verwendet.[^27]\*
+<sup>3</sup> Der staatliche Anteil an solchen Erbschaften wird zur Finanzierung der Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung verwendet.[^26]\*
 
 <sup>4</sup> …\*
 
@@ -1247,7 +1217,7 @@ beschliesst:
 
 <sup>1</sup> Bis zur Unterzeichnung des Inventars durch die Erben und den Amtschreiber kann der Amtschreiber auf Antrag der Erben anstelle der Schätzung des Gemeindepräsidenten eine neue Schätzung anordnen.
 
-<sup>2</sup> Grundstücke sind in jedem Falle durch die Bezirksschätzungskommission nach dem Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 24. September 1972[^28], die Wertschriften und Beweglichkeiten durch einen oder mehrere vom Amtschreiber bezeichnete Experten neu zu schätzen.
+<sup>2</sup> Grundstücke sind in jedem Falle durch die Bezirksschätzungskommission nach dem Gesetz über die Gebäudeversicherung, Brandverhütung, Feuerwehr und Elementarschadenhilfe vom 24. September 1972[^27], die Wertschriften und Beweglichkeiten durch einen oder mehrere vom Amtschreiber bezeichnete Experten neu zu schätzen.
 
 <sup>3</sup> Können sich die Erben über den Wert trotz neuer Schätzung nicht einigen, sind sie durch den Amtschreiber an den Richter zu weisen.
 
@@ -1255,7 +1225,7 @@ beschliesst:
 
 ###### § 192<sup>bis</sup>\* 7. Errichtungsgebühr
 
-<sup>1</sup> Der Kantonsrat bestimmt im Gebührentarif die Gebühr für die Errichtung des Inventars.[^29]
+<sup>1</sup> Der Kantonsrat bestimmt im Gebührentarif die Gebühr für die Errichtung des Inventars.[^28]
 
 ###### § 193 8. Schätzungsgrundsätze
 
@@ -1321,7 +1291,7 @@ beschliesst:
 
 ###### § 205 A. Bewilligung Art. 580 ZGB
 
-<sup>1</sup> Das Begehren um Bewilligung eines öffentlichen Inventars ist innert der bundesrechtlichen[^30] Monatsfrist beim zuständigen Amtschreiber einzureichen.
+<sup>1</sup> Das Begehren um Bewilligung eines öffentlichen Inventars ist innert der bundesrechtlichen[^29] Monatsfrist beim zuständigen Amtschreiber einzureichen.
 
 <sup>2</sup> Der Amtschreiber teilt seinen Entscheid den Erben und der Vormundschaftsbehörde des Wohnsitzes des Erblassers mit.
 
@@ -1405,7 +1375,7 @@ beschliesst:
 
 <sup>1</sup> Der Amtschreiber hat Verträge über angefallene Erbanteile, die bei ihm angemeldet werden, in den betreffenden Inventaren anzumerken. Dem Erwerber, soweit er nicht selbst Erbe ist, hat der Amtschreiber den Tag einer allfälligen Teilung anzuzeigen.
 
-###### § 221 D. Ortsgebrauch Art. 5, 611, 613 und 621[^31] ZGB
+###### § 221 D. Ortsgebrauch Art. 5, 611, 613 und 621[^30] ZGB
 
 <sup>1</sup> Es gilt als Ortsgebrauch, dass aus dem elterlichen Nachlass die Söhne die Waffen, Kleider und Kleinodien des Vaters, die Töchter die Kleider und Kleinodien der Mutter erhalten. Ihr Wert ist anzurechnen, wenn die Anrechnung von einem der Erben verlangt wird.
 
@@ -1463,7 +1433,7 @@ beschliesst:
 - d) bei einer zum Betrieb einer Fabrik oder eines Gewerbes dienenden Liegenschaft die ihr eigens und dauernd dienenden Gegenstände, wie insbesondere Transmissionen, Kraft- und Lichtanlagen, soweit diese Sachen nicht Bestandteile sind, sowie Maschinen, Werkzeuge und Gerätschaften;
 - e) das zum Betrieb der Hotels und der Wirtschaften notwendige Mobiliar mit Einschluss des Koch-, Ess- und Tischgeschirres sowie der Wäsche.
 
-###### § 227<sup>bis</sup>\* C. Miteigentum 1. Anordnung notwendiger Verwaltungshandlungen Art. 647 Abs. 2 Ziff. 2 ZGB
+###### § 227<sup>bis</sup>\* C. Miteigentum 1. Anordnung notwendiger Verwaltungshandlungen Art. 647 Abs. 2 Ziff. 1 ZGB\*
 
 <sup>1</sup> Die Anordnung notwendiger Verwaltungshandlungen auf Begehren eines Miteigentümers erfolgt durch den Amtsgerichtspräsidenten.
 
@@ -1495,7 +1465,7 @@ beschliesst:
 
 ###### § 231 IV. Entschädigung 1. Arten
 
-<sup>1</sup> Die Enteigneten haben Anspruch auf volle Entschädigung, die mangels Verständigung durch die Kantonale Schätzungskommission, im Rekursfall durch das Obergericht[^32] ausgemittelt wird.
+<sup>1</sup> Die Enteigneten haben Anspruch auf volle Entschädigung, die mangels Verständigung durch die Kantonale Schätzungskommission, im Rekursfall durch das Obergericht[^31] ausgemittelt wird.
 
 <sup>2</sup> Die Enteignungsentschädigung soll in der Regel in Geld bestehen. Anstelle der Geldleistung kann mit Zustimmung des Enteigneten ganz oder teilweise eine Sachleistung treten. Über die Pflicht zur Leistung von Realersatz und über den Anrechnungswert entscheiden die kantonalen Schätzungsorgane.
 
@@ -1560,7 +1530,7 @@ beschliesst:
 
 <sup>4</sup> Der Anspruch auf Rückübertragung des Eigentums verjährt ein Jahr nach Ablauf der Frist, im Falle von Absatz 1 litera b in einem Jahr, nachdem der Enteignete von der geplanten Zweckentfremdung Kenntnis erhalten hat.
 
-<sup>5</sup> Über die Rückübertragung und Fristverlängerung entscheidet diejenige Behörde, die die Enteignung bewilligt hat[^33].
+<sup>5</sup> Über die Rückübertragung und Fristverlängerung entscheidet diejenige Behörde, die die Enteignung bewilligt hat[^32].
 
 ###### § 237\* VIII. Materielle Enteignung 1. Grundsatz
 
@@ -1696,7 +1666,7 @@ beschliesst:
 
 ###### § 257 b) Bestehende Waldungen
 
-<sup>1</sup> Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits bestehender Waldungen durch das Bau- und Justizdepartement[^34] verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und bei Gemeidestrassen der Gemeinderat.\*
+<sup>1</sup> Bei Strassen I. und II. Klasse können die Eigentümer angrenzender, bereits bestehender Waldungen durch das Bau- und Justizdepartement[^33] verpflichtet werden, im Rahmen der in § 256 genannten Abstände für eine angemessene Durchlichtung zu sorgen, soweit dies im Interesse der Verkehrssicherheit oder des Strassenunterhaltes notwendig ist. Zuständig zur Anordnung ist bei Kantonsstrassen das Bau- und Justizdepartement und bei Gemeidestrassen der Gemeinderat.\*
 
 <sup>2</sup> Der Strasseneigentümer hat für allfälligen Schaden eine Entschädigung zu entrichten, die mangels Einigung im Schätzungsverfahren festgelegt wird.\*
 
@@ -1862,19 +1832,27 @@ beschliesst:
 
 #### 5.2.2.2. Zweiter Abschnitt: Die Grundpfandverschreibung
 
-###### § 282 A. Verteilung der Pfandhaft bei Veräusserung und Zerstückelung Art. 833, 846 und 852 ZGB
+###### § 282 A. Verteilung der Pfandhaft bei Veräusserung und Zerstückelung Art. 792, 833, 846 und 852 ZGB\*
 
 <sup>1</sup> Die Verteilung der Pfandhaft bei Veräusserung eines Teiles des mit einem Grundpfand belasteten Grundstückes oder eines von mehreren verpfändeten Grundstücken desselben Eigentümers oder bei Zerstückelung des Unterpfandes wird, wenn sich die Beteiligten nicht einigen, durch den Amtschreiber vorgenommen.
 
-###### § 283\* B. Gesetzliche Pfandrechte des kantonalen Rechtes I. Ohne Eintragung Art. 836 ZGB
+###### § 283\* B. Gesetzliche Pfandrechte des kantonalen Rechtes I. Ohne Eintragung Art. 836 Abs. 2 ZGB 1. Fälle\*
 
-<sup>1</sup> Nach kantonalem Recht besteht ohne Eintragung in das Grundbuch ein gesetzliches Pfandrecht, das jeder eingetragenen Belastung vorgeht:
+<sup>1</sup> Nach kantonalem Recht entsteht mit Fälligkeit der zugrunde liegenden Forderung ohne Eintragung in das Grundbuch ein gesetzliches Pfandrecht, das jeder eingetragenen Belastung vorgeht:\*
 
-- a) zugunsten des Staates für die Handänderungssteuer[^35], die staatlichen Verurkundungs- und Grundbuchgebühren sowie für die Kosten der Grundbuchvermessung und der Katasterschätzung, soweit sie rechtskräftig dem Grundeigentümer auferlegt sind;
+- a)\* zugunsten des Staates für die Handänderungssteuer[^34], die staatlichen Verurkundungs- und Grundbuchgebühren sowie für die Kosten der Grundbuchvermessung und der Katasterschätzung;
 - b) zugunsten der Gemeinden und ihrer Wasserversorgungsunternehmen für den letzten verfallenen Jahreswasserzins;
 - c) in den von der Spezialgesetzgebung bezeichneten Fällen.
 
-###### § 284 II. Mit Eintragung Art. 836 ZGB 1. Fälle
+###### § 283<sup>bis</sup>\* 2. Verfahren
+
+<sup>1</sup> Entstehen gesetzliche Pfandrechte im Betrag von über 1000 Franken nach § 283 ohne Eintragung im Grundbuch und werden sie nicht innert vier Monaten nach der Fälligkeit der zugrunde liegenden Forderung, spätestens jedoch innert zwei Jahren seit der Entstehung der Forderung in das Grundbuch eingetragen, so können sie nach Ablauf der Eintragungsfrist Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht mehr entgegengehalten werden.
+
+<sup>2</sup> Das Begehren um Eintragung ist von der zuständigen Behörde an das Grundbuchamt zu richten.
+
+<sup>3</sup> Besondere Verfahrensvorschriften der Spezialgesetzgebung bleiben vorbehalten.
+
+###### § 284 II. Mit Eintragung Art. 836 Abs. 1 ZGB 1. Fälle\*
 
 <sup>1</sup> Der Anspruch auf Errichtung eines gesetzlichen Grundpfandes mit Eintragung besteht:
 
@@ -1889,47 +1867,35 @@ beschliesst:
 
 <sup>1</sup> Das Pfandrecht nach § 284 folgt im Range den gesetzlichen Pfandrechten ohne Eintragung.
 
-<sup>2</sup> Die Eintragung des Pfandrechtes muss spätestens 3 Monate nach Fälligkeit der Forderung erfolgen.
+<sup>2</sup> Die Eintragung des Pfandrechtes muss spätestens vier Monate nach Fälligkeit der Forderung erfolgen.\*
 
 <sup>3</sup> Das Begehren um Eintragung ist an das Grundbuchamt zu richten.
 
-<sup>4</sup> Verweigert der Eigentümer seine Mitwirkung, so entscheidet der Amtsgerichtspräsident über die vorläufige Eintragung.
+<sup>4</sup> Verweigert der Eigentümer seine Mitwirkung, so entscheidet der Amtsgerichtspräsident über die Eintragung.\*
 
 ###### § 286 III. Sicherung bei Pfandrecht der Handwerker und Unternehmer Art. 839 Abs. 3 ZGB
 
 <sup>1</sup> Der Amtsgerichtspräsident entscheidet, ob der Eigentümer für die angemeldete Forderung hinreichend Sicherheit geleistet hat.
 
-#### 5.2.2.3. Dritter Abschnitt: Schuldbrief und Gült
+#### 5.2.2.3. Dritter Abschnitt: Schuldbrief\*
 
-###### § 287 A. Schuldbrief Art. 844 Abs. 2 ZGB
+###### § 287\* …
 
-<sup>1</sup> Die Unkündbarkeit der Schuldbriefe darf in keinem Falle für länger als 10 Jahre vereinbart werden.
+###### § 288\* …
 
-###### § 288 B. Gült, Amtliche Schätzung Art. 848 ZGB
+###### § 289\* …
 
-<sup>1</sup> Die zur Ermittlung der Belastungsgrenze bei Errichtung von Gülten erforderlichen Schätzungen von nicht landwirtschaftlichen Grundstücken werden durch die Organe der Katasterschätzung vorgenommen.
+###### § 290\* …
 
-###### § 289\* C. Bestimmungen für Schuldbrief und Gült I. Unterzeichnung Art. 857 ZGB
-
-<sup>1</sup> Schuldbrief und Gült sind vom Amtschreiber zu unterzeichnen.
-
-###### § 290 II. Stellvertreter des Gläubigers Art. 860 Abs. 3 ZGB
-
-<sup>1</sup> Fällt die Vollmacht eines bei Errichtung eines Schuldbriefes oder einer Gült bestellten Bevollmächtigten dahin, so trifft, wenn sich die Parteien nicht vereinbaren, der Amtsgerichtspräsident die nötigen Anordnungen.
-
-###### § 291 III. Zahlungsort Art. 861 ZGB
+###### § 291 III. Zahlungsort Art. 851 ZGB\*
 
 <sup>1</sup> Zur Entgegennahme der Zahlungshinterlegung des Pfandschuldners bei unbekannten oder zum Nachteil des Schuldners verlegtem Wohnsitz des Gläubigers ist die Amtschreiberei des Wohnsitzes des Schuldners oder des früheren Wohnsitzes des Gläubigers zuständig.
 
-###### § 292 IV. Kraftloserklärung von Titeln und Coupons Art. 870 und 871 ZGB
+###### § 292\* …
 
-<sup>1</sup> Zur Kraftloserklärung von Pfandtiteln oder Zinscoupons ist der Amtsgerichtspräsident zuständig.
+#### 5.2.2.4. …\*
 
-#### 5.2.2.4. Vierter Abschnitt: Ausgabe von Anleihenstiteln mit Grundpfandrecht
-
-###### § 293 Auslosung und Tilgung von Serientiteln Art. 882 ZGB
-
-<sup>1</sup> Die Auslosung von in Serientiteln ausgegebenen Gülten geschieht unter der Aufsicht des Amtsgerichtspräsidenten, der auch die Tilgung der ausgelosten Titel überwacht.
+###### § 293\* …
 
 ### 5.2.3. Dreiundzwanzigster Titel: Das Fahrnispfand
 
@@ -1955,6 +1921,8 @@ beschliesst:
 
 <sup>1</sup> Für jede Gemeinde besteht ein eigenes Grundbuch.
 
+<sup>2</sup> Bei Gemeindezusammenschlüssen bleiben die jeweiligen Grundbücher bestehen.\*
+
 ###### § 297 B. Grundbuchkreise und -ämter Art. 951 und 953 ZGB
 
 <sup>1</sup> Grundbuchverwalter ist der Amtschreiber.
@@ -1967,13 +1935,19 @@ beschliesst:
 
 <sup>5</sup> …\*
 
-###### § 298\* C. Aufsichtsbehörde Art. 953 und 956 ZGB
+###### § 298\* C. Aufsichtsbehörde und Beschwerdeinstanz Art. 953, 956 und 956a-b ZGB\*
 
 <sup>1</sup> Die Geschäftsführung der Grundbuchämter unterliegt der Aufsicht des Obergerichtes.
 
-###### § 299 D. Anmerkung Öffentlich-rechtlicher Beschränkungen Art. 962 ZGB
+<sup>2</sup> Gegen eine vom Grundbuchamt erlassene Verfügung kann innert 30 Tagen seit Zustellung Beschwerde beim Obergericht erhoben werden.\*
+
+<sup>3</sup> Das Beschwerdeverfahren richtet sich unter Vorbehalt abweichender Vorschriften des Bundesrechts nach den Bestimmungen des Verwaltungsrechtspflegegesetzes vom 15. November 1970[^35] über das Verfahren vor den Verwaltungsgerichtsbehörden.\*
+
+###### § 299 D. Anmerkung öffentlich-rechtlicher Beschränkungen Art. 962 ZGB\*
 
 <sup>1</sup> Öffentlich-rechtliche Eigentumsbeschränkungen, die nach Gesetz oder Verordnung durch die zuständige Behörde des Staates oder der Gemeinde verfügt werden, insbesondere Bedingungen und Auflagen, die an eine Bewilligung oder an einen Beitrag des Staates oder der Gemeinde geknüpft werden, können auf Begehren der Behörde im Grundbuch angemerkt werden.
+
+<sup>2</sup> Eine für ein bestimmtes Grundstück verfügte öffentlich-rechtliche Eigentumsbeschränkung, die dem Eigentümer eine dauerhafte Nutzungs- oder Verfügungsbeschränkung oder grundstücksbezogene Pflicht auferlegt, ist im Grundbuch anzumerken.\*
 
 ###### § 300 E. Anmeldung von Amtes wegen Art. 963 ZGB
 
@@ -2121,9 +2095,7 @@ beschliesst:
 
 <sup>1</sup> Zur Anhebung der Klage auf eine im öffentlichen Interesse liegende Vollziehung von Schenkungsauflagen nach dem Tod des Schenkers ist, wenn es sich um ein Interesse der Gemeinde handelt, der Einwohnergemeinderat, wenn das Interesse mehrerer Gemeinden, eines Bezirks, mehrerer Bezirke oder des Kantons in Frage steht, der Regierungsrat zuständig.
 
-###### § 326<sup>bis</sup>\* B. Erstreckung des Mietverhältnisses Art. 267 a-f OR
-
-<sup>1</sup> Für die Erstreckung des Mietverhältnisses nach Artikel 267 a-f OR ist der Amtsgerichtspräsident zuständig.
+###### § 326<sup>bis</sup>\* …
 
 ### 6.2.3. Dritter Abschnitt: Die Leihe (Neunter Titel des OR)
 
@@ -2459,6 +2431,12 @@ beschliesst:
 
 <sup>2</sup> Die wegen der Neuregelung des Finanzausgleichs zwischen Bund und Kantonen wegfallenden Bundesbeiträge an die Ersterhebung der amtlichen Vermessung Meltingen und an die Erneuerungen der amtlichen Vermessung Balm bei Messen, Biezwil, Lüterswil-Gächliwil und Messen werden vom Kanton übernommen.
 
+### 7.1.7 Zur Revision vom 24. August 2011\*
+
+###### § 368<sup>novies</sup>\* Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen
+
+<sup>1</sup> Die Rechtswirkungen der vor dem Inkrafttreten dieser Revision rechtskräftig verfügten öffentlich-rechtlichen Eigentumsbeschränkungen im Sinne von § 299 Absatz 2 bleiben auch ohne Anmerkung gegenüber jedermann bestehen.
+
 ## 7.2. Zweite Abteilung: Schlussbestimmungen
 
 ###### § 369\* …
@@ -2790,6 +2768,42 @@ GS 79, 186
 | 10.03.2010 | 01.01.2011 | § 356 Abs. 1, a) | aufgehoben | - |
 | 10.03.2010 | 01.01.2011 | § 356 Abs. 1, b) | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 362 | totalrevidiert | - |
+| 24.08.2011 | 01.01.2012 | § 45 Abs. 1 | geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 68 | aufgehoben | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 227<sup>bis</sup> | Sachüberschrift geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 282 | Sachüberschrift geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 283 | Sachüberschrift geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 283 Abs. 1 | geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 283 Abs. 1, a) | geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 283<sup>bis</sup> | eingefügt | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 284 | Sachüberschrift geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 285 Abs. 2 | geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 285 Abs. 4 | geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | Titel 5.2.2.3. | geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 287 | aufgehoben | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 288 | aufgehoben | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 289 | aufgehoben | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 290 | aufgehoben | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 291 | Sachüberschrift geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 292 | aufgehoben | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | Titel 5.2.2.4. | aufgehoben | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 293 | aufgehoben | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 296 Abs. 2 | eingefügt | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 298 | Sachüberschrift geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 298 Abs. 2 | eingefügt | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 298 Abs. 3 | eingefügt | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 299 | Sachüberschrift geändert | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 299 Abs. 2 | eingefügt | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 326<sup>bis</sup> | aufgehoben | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | Titel 7.1.7 | eingefügt | GS 2011, 19 |
+| 24.08.2011 | 01.01.2012 | § 368<sup>novies</sup> | eingefügt | GS 2011, 19 |
+| 08.11.2011 | 01.01.2012 | Titel 2.2.3. | aufgehoben | GS 2011, 23 |
+| 08.11.2011 | 01.01.2012 | § 49 | aufgehoben | GS 2011, 23 |
+| 08.11.2011 | 01.01.2012 | § 50 | aufgehoben | GS 2011, 23 |
+| 08.11.2011 | 01.01.2012 | § 51 | aufgehoben | GS 2011, 23 |
+| 08.11.2011 | 01.01.2012 | § 52 | aufgehoben | GS 2011, 23 |
+| 08.11.2011 | 01.01.2012 | § 53 | aufgehoben | GS 2011, 23 |
+| 08.11.2011 | 01.01.2012 | § 54 | aufgehoben | GS 2011, 23 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -2834,16 +2848,24 @@ GS 79, 186
 | § 38 | 07.09.1999 | 01.01.2000 | totalrevidiert | - |
 | § 39 | 07.09.1999 | 01.01.2000 | Sachüberschrift geändert | - |
 | § 40 | 07.09.1999 | 01.01.2000 | aufgehoben | - |
+| § 45 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
 | § 47 | 06.12.1987 | 01.01.1988 | totalrevidiert | - |
+| Titel 2.2.3. | 08.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 23 |
 | § 49 | 04.05.1997 | 01.07.1997 | totalrevidiert | - |
+| § 49 | 08.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 23 |
 | § 49 Abs. 2 | 31.01.2007 | 01.01.2008 | aufgehoben | - |
+| § 50 | 08.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 23 |
 | § 50 Abs. 1 | 04.05.1997 | 01.07.1997 | geändert | - |
 | § 50 Abs. 2 | 05.04.1981 | 01.01.1982 | aufgehoben | - |
 | § 51 | 04.05.1997 | 01.07.1997 | totalrevidiert | - |
+| § 51 | 08.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 23 |
+| § 52 | 08.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 23 |
 | § 52 Abs. 1 | 04.05.1997 | 01.07.1997 | geändert | - |
 | § 52 Abs. 2 | 04.05.1997 | 01.07.1997 | geändert | - |
 | § 52 Abs. 3 | 04.05.1997 | 01.07.1997 | eingefügt | - |
+| § 53 | 08.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 23 |
 | § 53 Abs. 2 | 04.05.1997 | 01.07.1997 | geändert | - |
+| § 54 | 08.11.2011 | 01.01.2012 | aufgehoben | GS 2011, 23 |
 | Titel 3.1.1.1. | 07.09.1999 | 01.01.2000 | geändert | - |
 | § 55 | 07.09.1999 | 01.01.2000 | totalrevidiert | - |
 | § 55 Abs. 2 | 28.06.2006 | 01.01.2007 | eingefügt | - |
@@ -2870,6 +2892,7 @@ GS 79, 186
 | § 66 | 06.12.1987 | 01.01.1988 | aufgehoben | - |
 | § 67 | 28.06.2006 | 01.01.2007 | totalrevidiert | - |
 | § 68 | 28.06.2006 | 01.01.2007 | Sachüberschrift geändert | - |
+| § 68 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
 | § 68 Abs. 1 | 06.12.1987 | 01.01.1988 | geändert | - |
 | § 68 Abs. 3 | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 68 Abs. 4 | 28.06.2006 | 01.01.2007 | eingefügt | - |
@@ -2977,6 +3000,7 @@ GS 79, 186
 | § 223 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 223 Abs. 2 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 227<sup>bis</sup> | 20.05.1979 | 01.01.1980 | eingefügt | - |
+| § 227<sup>bis</sup> | 24.08.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 19 |
 | § 227<sup>ter</sup> | 20.05.1979 | 01.01.1980 | eingefügt | - |
 | § 227<sup>quater</sup> | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 230 | 04.05.1997 | 01.07.1997 | totalrevidiert | - |
@@ -3017,24 +3041,48 @@ GS 79, 186
 | § 269 | 11.05.2004 | 01.04.2004 | Sachüberschrift geändert | - |
 | § 276 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 280 | 20.05.1979 | 01.01.1980 | totalrevidiert | - |
+| § 282 | 24.08.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 19 |
 | § 283 | 20.05.1979 | 01.01.1980 | totalrevidiert | - |
+| § 283 | 24.08.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 19 |
+| § 283 Abs. 1 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
+| § 283 Abs. 1, a) | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
+| § 283<sup>bis</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 19 |
+| § 284 | 24.08.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 19 |
 | § 284 Abs. 1, c) | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 284 Abs. 1, d) | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 284 Abs. 1, e) | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 284 Abs. 1, f) | 20.05.1979 | 01.01.1980 | geändert | - |
+| § 285 Abs. 2 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
+| § 285 Abs. 4 | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
+| Titel 5.2.2.3. | 24.08.2011 | 01.01.2012 | geändert | GS 2011, 19 |
+| § 287 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
+| § 288 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
 | § 289 | 04.05.1997 | 01.07.1997 | totalrevidiert | - |
+| § 289 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
+| § 290 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
+| § 291 | 24.08.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 19 |
+| § 292 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
+| Titel 5.2.2.4. | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
+| § 293 | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
+| § 296 Abs. 2 | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 19 |
 | § 297 Abs. 3 | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 297 Abs. 4 | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 297 Abs. 4 | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 297 Abs. 4 | 01.12.1985 | 01.01.1986 | geändert | - |
 | § 297 Abs. 5 | 01.12.1985 | 01.01.1986 | aufgehoben | - |
 | § 298 | 07.02.1999 | 01.08.1999 | totalrevidiert | - |
+| § 298 | 24.08.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 19 |
+| § 298 Abs. 2 | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 19 |
+| § 298 Abs. 3 | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 19 |
+| § 299 | 24.08.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 19 |
+| § 299 Abs. 2 | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 19 |
 | § 302 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 305 Abs. 2 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 312 Abs. 1 | 20.05.1979 | 01.01.1980 | geändert | - |
 | § 312 Abs. 2 | 20.05.1979 | 01.01.1980 | aufgehoben | - |
 | § 318 | 20.05.1979 | 01.01.1980 | totalrevidiert | - |
 | § 326<sup>bis</sup> | 20.05.1979 | 01.01.1980 | eingefügt | - |
+| § 326<sup>bis</sup> | 24.08.2011 | 01.01.2012 | aufgehoben | GS 2011, 19 |
 | Titel 6.2.6<sup>bis</sup>. | 07.09.1999 | 01.01.2000 | eingefügt | - |
 | § 337<sup>bis</sup> | 07.09.1999 | 01.01.2000 | eingefügt | - |
 | § 346 | 20.05.1979 | 01.01.1980 | totalrevidiert | - |
@@ -3078,6 +3126,8 @@ GS 79, 186
 | § 368<sup>septies</sup> | 10.05.2000 | 01.01.2001 | eingefügt | - |
 | Titel 7.1.6. | 10.12.2008 | 01.07.2009 | eingefügt | - |
 | § 368<sup>octies</sup> | 10.12.2008 | 01.07.2009 | eingefügt | - |
+| Titel 7.1.7 | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 19 |
+| § 368<sup>novies</sup> | 24.08.2011 | 01.01.2012 | eingefügt | GS 2011, 19 |
 | § 369 | 20.05.1979 | 01.01.1980 | aufgehoben | - |
 | § 371 | 10.05.2000 | 01.01.2001 | totalrevidiert | - |
 | § 372 | 10.05.2000 | 01.01.2001 | totalrevidiert | - |
@@ -3085,7 +3135,7 @@ GS 79, 186
 [^1]: SR 210.
 [^2]: SR 220.
 [^3]: SR 272.
-[^4]: BGS 124. 11.
+[^4]: BGS 124.11.
 [^5]: Neue Zuständigkeit vom 28. September 2010.
 [^6]: Neue Zuständigkeit vom 28. September 2010.
 [^7]: Neue Zuständigkeit vom 28. September 2010.
@@ -3097,26 +3147,26 @@ GS 79, 186
 [^13]: Fassung vom 20. Mai 1979; GS 88, 102.
 [^14]: Neue Zuständigkeit vom 28. September 2010.
 [^15]: Fassung vom 20. Mai 1979; GS 88, 102.
-[^16]: Fassung vom 20. Mai 1979; GS 88, 102.
-[^17]: SR 211.231.
-[^18]: Fassung vom 7. Juni 1998.
+[^16]: SR 211.231.
+[^17]: Fassung vom 7. Juni 1998.
+[^18]: Bezeichnung Fassung vom 12. Juli 2005.
 [^19]: Bezeichnung Fassung vom 12. Juli 2005.
 [^20]: Bezeichnung Fassung vom 12. Juli 2005.
-[^21]: Bezeichnung Fassung vom 12. Juli 2005.
+[^21]: Fassung vom 29. Januar 1995; GS 93, 462.
 [^22]: Fassung vom 29. Januar 1995; GS 93, 462.
-[^23]: Fassung vom 29. Januar 1995; GS 93, 462.
-[^24]: Fassung vom 7. September 1999.
-[^25]: Fassung vom 20. Mai 1979. GS 88, 102.
-[^26]: BGS 835.221.
-[^27]: Vgl. § 20 Absatz 2 G über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und die allgemeine Sozialfürsorge vom 12. Dezember 1965; BGS 831.31.
-[^28]: BGS 618.111.
-[^29]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185. Die am 20. Mai 1979 eingefügten §§ 192<sup>bis</sup> und 192<sup>quater</sup> wurden durch § 260 Absatz 2 StG am 1. Dezember 1985 aufgehoben.
-[^30]: Fassung vom 20. Mai 1979; GS 88, 102.
-[^31]: Art. 621 ZGB lässt in der Neufassung vom 6. Oktober 1972 keinen Raum mehr für den Ortsgebrauch, so dass die Verweisung auf die Bestimmung hinfällig geworden ist.
-[^32]: Heute das Verwaltungsgericht.
-[^33]: Heute das Verwaltungsgericht; vgl. § 48 Absatz 1 litera d GO.
-[^34]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
-[^35]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
+[^23]: Fassung vom 7. September 1999.
+[^24]: Fassung vom 20. Mai 1979. GS 88, 102.
+[^25]: BGS 835.221.
+[^26]: Vgl. § 20 Absatz 2 G über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung und die allgemeine Sozialfürsorge vom 12. Dezember 1965; BGS 831.31.
+[^27]: BGS 618.111.
+[^28]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185. Die am 20. Mai 1979 eingefügten §§ 192<sup>bis</sup> und 192<sup>quater</sup> wurden durch § 260 Absatz 2 StG am 1. Dezember 1985 aufgehoben.
+[^29]: Fassung vom 20. Mai 1979; GS 88, 102.
+[^30]: Art. 621 ZGB lässt in der Neufassung vom 6. Oktober 1972 keinen Raum mehr für den Ortsgebrauch, so dass die Verweisung auf die Bestimmung hinfällig geworden ist.
+[^31]: Heute das Verwaltungsgericht.
+[^32]: Heute das Verwaltungsgericht; vgl. § 48 Absatz 1 litera d GO.
+[^33]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
+[^34]: Fassung nach § 260 Absatz 2 StG vom 1. Dezember 1985; GS 90, 185.
+[^35]: BGS 124.11
 [^36]: Aufgehoben durch Art. 227 a-i OR.
 [^37]: Fassung vom 20. Mai 1979.
 [^38]: Vgl. BG über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September 1956 (SR 221.215.311).
