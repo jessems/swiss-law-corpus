@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.12"
 title: "Verordnung über die Kommission für die Integration der Migrantinnen und Migranten und gegen Rassismus"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/29006/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/29008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6126"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ Statut
 et contre le racisme (ci-après : la Commission).
 1
 
-Commission pour l'intégration des migrants - O
+Commission pour l'intégration des migrants – O
 
 114.22.12
 
@@ -72,11 +72,8 @@ la Constitution et à la loi ;
 d) d'être l’organe consultatif du Conseil d’Etat et de lui soumettre toute
 proposition utile en matière d’intégration et de lutte contre le racisme.
 Art. 3
-
 Composition
-
 1 La Commission est composée des membres suivants :
-
 a) le président ou la présidente, qui est choisi-e à l'extérieur de
 l'administration cantonale et des organisations représentées dans la
 Commission ;
@@ -99,7 +96,7 @@ i) une personne représentant la Direction de l’économie et de l’emploi ;
 
 2
 
-Commission pour l'intégration des migrants - O
+Commission pour l'intégration des migrants – O
 
 114.22.12
 
@@ -135,9 +132,9 @@ fonctionnement interne.
 2 Elle peut constituer en son sein une ou plusieurs sous-commissions.
 Art. 6
 Indemnisation
-Les membres de la Commission sont indemnisés conformément à l’arrêté
-du 28 novembre 1983 sur les indemnités dues aux membres des
-commissions de l’Etat.
+Les membres de la Commission sont indemnisés conformément à
+l’ordonnance concernant la rémunération des membres des commissions de
+l’Etat.
 Art. 7
 
 Entrée en vigueur
@@ -146,7 +143,7 @@ Cette ordonnance entre en vigueur le 1er janvier 2004.
 
 3
 
-Commission pour l'intégration des migrants - O
+Commission pour l'intégration des migrants – O
 
 114.22.12
 
