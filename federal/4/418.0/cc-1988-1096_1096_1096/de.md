@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096"
 title: "Bundesgesetz vom 9. Oktober 1987 über die Förderung der Ausbildung junger Auslandschweizerinnen und Auslandschweizer (Auslandschweizer-Ausbildungsgesetz, AAG)"
 short: "AAG"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20080801-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ junger Auslandschweizerinnen und Auslandschweizer
 418.0
 
 (Auslandschweizer-Ausbildungsgesetz, AAG)
-vom 9. Oktober 1987 (Stand am 1. August 2008)
+vom 9. Oktober 1987 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 45bis der Bundesverfassung1,
@@ -50,10 +50,6 @@ Voraussetzungen für die Anerkennung
 1 Der Bundesrat anerkennt eine Schule nach Anhören des Patronatskantons als bei-
 
 tragsberechtigt, wenn sie:
-a.
-
-politisch und konfessionell neutral und auf gemeinnütziger Grundlage
-geführt wird;
 
 AS 1988 1096
 1
@@ -66,6 +62,10 @@ BBl 1987 I 119
 418.0
 
 Schweizerschulen im Ausland
+
+a.
+
+politisch und konfessionell neutral und auf gemeinnütziger Grundlage geführt wird;
 
 b.
 
@@ -95,8 +95,7 @@ die Unterrichtsbewilligung des Gastlandes besitzt;
 
 h.
 
-jungen Auslandschweizern bei Bedarf das Schulgeld ganz oder teilweise
-erlässt.
+jungen Auslandschweizern bei Bedarf das Schulgeld ganz oder teilweise erlässt.
 
 2 Mindestens 30 Prozent der Unterrichteten müssen Schweizer sein. Beträgt die Zahl
 
@@ -135,21 +134,22 @@ b.
 
 im Lehrprogramm mindestens zwei schweizerische Landessprachen anbieten;
 
+Auslandschweizer-Ausbildungsgesetz
+
+418.0
+
 c.
 
 zu einer kantonalen oder eidgenössischen Maturität, zu den schweizerischen
 Vorbereitungskursen auf das Hochschulstudium oder zu einem eidgenössisch
 anerkannten Handelsdiplom führen; und
 
-Auslandschweizer – Ausbildungsgesetz
-
 d.
+
+wenn möglich zu einem Mittelschulabschluss führen, der im Gastland anerkannt ist.
 
 Art. 5
 
-418.0
-
-wenn möglich zu einem Mittelschulabschluss führen, der im Gastland anerkannt ist.
 Art und Bemessung der Finanzhilfen
 
 1 Das Departement richtet den Schulen im Rahmen der bewilligten Kredite jährliche
@@ -208,18 +208,18 @@ Aufsicht
 Über die Einhaltung dieses Gesetzes hat die zuständige schweizerische Vertretung
 die Aufsicht, das Departement die Oberaufsicht. Für pädagogische Fragen obliegt die
 Aufsicht dem Patronatskanton.
+
+3
+
+418.0
 Art. 9
+
+Schweizerschulen im Ausland
 
 Entzug der Anerkennung
 
 Der Bundesrat kann nach Anhören oder auf Antrag des Patronatskantons einer Schule die Anerkennung ganz oder für die Sekundarstufe II entziehen, wenn sie die
 Voraussetzungen dieses Gesetzes nicht mehr erfüllt.
-
-3
-
-418.0
-
-Schweizerschulen im Ausland
 
 3. Abschnitt: Ausbildung ausserhalb der Schweizerschulen im Ausland
 Art. 10
@@ -267,27 +267,31 @@ Art. 11
 
 Kommission
 
-1 Das Departement bestellt eine Kommission, in welcher die wichtigsten interessier-
+1 Der Bundesrat bestellt eine Kommission, in welcher die wichtigsten interessierten
 
-ten Behörden und Organisationen vertreten sind.
+Behörden und Organisationen vertreten sind.3
 2 Die
 
 Kommission steht dem Departement als beratendes Organ für Fragen des
 Gesetzesvollzugs zur Verfügung.
+
+3
+
+4
+
+Fassung gemäss Ziff. I 2.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+
+Auslandschweizer-Ausbildungsgesetz
+
 Art. 12
+
+418.0
 
 Vorbehalt ausländischen Rechts
 
 Das Departement kann Abweichungen von diesem Gesetz zulassen, wenn dies
 wegen zwingender Vorschriften des Gastlandes notwendig ist.
-
-4
-
-Auslandschweizer – Ausbildungsgesetz
-
-418.0
-
-Art. 133
+Art. 134
 
 5. Abschnitt: Schlussbestimmungen
 Art. 14
@@ -299,8 +303,8 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 4. Oktober 19744 über die Unterstützung von Schweizerschulen im Ausland wird aufgehoben.
-Art. 165
+Das Bundesgesetz vom 4. Oktober 19745 über die Unterstützung von Schweizerschulen im Ausland wird aufgehoben.
+Art. 166
 Art. 17
 
 Referendum und Inkrafttreten
@@ -308,19 +312,19 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 19886
+Datum des Inkrafttretens: 1. Juli 19887
 
-3
 4
 5
 6
+7
 
 Aufgehoben durch Anhang Ziff. 38 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 [AS 1975 2385]
 Aufgehoben durch Ziff. II 19 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-BRB vom 29. Juni 1988 (AS 1988 1101)
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+BRB vom 29. Juni 1988
 
 5
 
