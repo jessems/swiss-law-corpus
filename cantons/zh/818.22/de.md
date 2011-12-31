@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "818.22"
 title: "Verordnung über die Schul- und Volkszahnpflege"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/818.22-071.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/818.22-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22884"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -72,7 +72,7 @@ In den kantonalen Schulen und Anstalten sorgen die Gesundheitsdirektion und die 
 
 ###### § 8 Behandlung
 
-<sup>1</sup> Erweist sich auf Grund der Untersuchung eine Behandlung der Zähne als notwendig, sind die Eltern oder Besorger hievon zu unterrichten.
+<sup>1</sup> Erweist sich aufgrund der Untersuchung eine Behandlung der Zähne als notwendig, sind die Eltern oder Besorger hievon zu unterrichten.
 
 <sup>2</sup> Die Behandlung ist nicht obligatorisch.
 
@@ -124,15 +124,7 @@ Beiträge zur Verbilligung der Krankenkassenprämien erhalten.
 
 Soweit die Volkszahnpflege nicht durch amtliche Zahnärzte erfolgt, schliessen die Gemeinden Verträge mit privaten Zahnärzten oder deren Berufsorganisation.
 
-###### § 27[^3] Subventionen
-
-Die Subventionen bei der Volkszahnpflege, insbesondere für Leistungen an die Patienten sowie für Bau, Einrichtung und Betrieb allfälliger Volkszahnkliniken, werden nach dem Finanzkraftindex der Gemeinden wie folgt bemessen.
-
-| Finanzkraftindex | Kostenanteil % |
-|---|---|
-| bis 105 | 33 |
-| 106–114 | 15 |
-| 115 und mehr | 3 |
+###### § 27[^7]
 
 # IV. Allgemeine Vorbeugungsmassnahmen
 
@@ -204,7 +196,7 @@ Von Volkszahnkliniken[^3], die mit amtlichem Personal geführt werden, sind der 
 
 <sup>3</sup> ...[^6]
 
-###### § 38[^7]
+###### § 38[^8]
 
 ###### § 39 Inhalt der Verträge mit privaten Zahnärzten
 
@@ -224,15 +216,16 @@ Die Gesundheitsdirektion[^1] kann im Rahmen dieser Verordnung weitere Ausführun
 
 ###### § 42 Inkrafttreten
 
-<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat[^8] am Tage nach ihrer Veröffentlichung im Amtsblatt in Kraft.
+<sup>1</sup> Diese Verordnung tritt nach der Genehmigung durch den Kantonsrat[^9] am Tage nach ihrer Veröffentlichung im Amtsblatt in Kraft.
 
 <sup>2</sup> Die Staatsbeiträge werden erstmals für das Jahr 1965 ausgerichtet.
 
-[^1]: Fassung gemäss RRB vom 6. Okober 2010 (OS 65, 749; ABl 2010, 2181). In Kraft seit 1. Januar 2011.
+[^1]: Fassung gemäss RRB vom 6. Oktober 2010 (OS 65, 749; ABl 2010, 2181). In Kraft seit 1. Januar 2011.
 [^2]: OS 42, 143 und GS VI, 242. Vom Regierungsrat erlassen.
-[^3]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 383).
+[^3]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 383). In Kraft seit 1. Januar 1991.
 [^4]: LS 832.1.
 [^5]: Fassung gemäss RRB vom 3. April 1996 (OS 53, 339). In Kraft seit 1. Januar 1996.
-[^6]: Aufgehoben durch RRB vom 19. Dezember 1990 (OS 51, 383).
-[^7]: Aufgehoben durch RRB vom 2. Dezember 1987 (OS 50, 256).
-[^8]: Vom Kantonsrat genehmigt am 15. November 1965.
+[^6]: Aufgehoben durch RRB vom 19. Dezember 1990 (OS 51, 383). In Kraft seit 1. Januar 1991.
+[^7]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 903; ABl 2011, 2886). In Kraft seit 1. Januar 2012.
+[^8]: Aufgehoben durch RRB vom 2. Dezember 1987 (OS 50, 256). In Kraft seit 1. Januar 1988.
+[^9]: Vom Kantonsrat genehmigt am 15. November 1965.
