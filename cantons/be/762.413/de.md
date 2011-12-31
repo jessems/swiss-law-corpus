@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.413"
 title: "Verordnung über die regionalen Verkehrskonferenzen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/131122/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/131126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23313"
 format: "pdf"
 ---
@@ -650,7 +650,7 @@ Emmental]
 
 63. Mühlethurnen
 
-10. Belpberg
+10. ... [Aufgehoben am 14. 12. 2011]
 
 64. Mülchi
 
@@ -719,7 +719,6 @@ RVK Emmental]
 
 26. Freimettigen (spätestens ab 1.1.2010) [bisher: 80. Rapperswil (BE) (bis spätestens 31.12.2009)
 RVK Emmental]
-
 27. Gelterfingen
 
 81. Riggisberg
@@ -1025,3 +1024,5 @@ Kraft am 1. 1. 2009 bzw. 1. 1. 2010
 über die Regionalkonferenzen, BAG 10–105 (II.), in Kraft am 1. 1. 2011
 22.12.2010 V
 über die Regionalkonferenzen, BAG 11–6 (II.), in Kraft am 1. 1. 2011
+14.12.2011 V
+über die Regionalkonferenzen, BAG 12–8 (II.), in Kraft am 1. 1. 2012
