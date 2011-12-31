@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Verordnung vom 30. Oktober 2002 über die Ausdehnung der Selbsthilfemassnahmen von Branchen- und Produzentenorganisationen (Verordnung über die Branchen- und Produzentenorganisationen, VBPO)"
 short: "VBPO"
 lang: "de"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20111001-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 von Branchen- und Produzentenorganisationen
 (Verordnung über die Branchen- und
 Produzentenorganisationen, VBPO1)
-vom 30. Oktober 2002 (Stand am 1. Oktober 2011)
+vom 30. Oktober 2002 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 9 und 177 Absatz 1 des Landwirtschaftsgesetzes vom
@@ -152,8 +152,7 @@ mindestens drei Viertel der Vertreter der Produzenten, Verarbeiter und gegebenen
 
 e.
 
-die Vertreter an der Versammlung der Branchenorganisation von der Versammlung ihrer Organisation oder von der Gesamtheit der Mitglieder auf
-ihrer Stufe ernannt werden.
+die Vertreter an der Versammlung der Branchenorganisation von der Versammlung ihrer Organisation oder von der Gesamtheit der Mitglieder auf ihrer Stufe ernannt werden.
 
 Art. 5
 
@@ -182,8 +181,7 @@ der Organisation persönlich in der Produktion des Produkts oder der Produktegru
 
 e.
 
-die Vertreter an der Versammlung der Produzentenorganisation von der Versammlung ihrer Gemeinschaft oder von der Gesamtheit der Mitglieder
-ernannt werden.
+die Vertreter an der Versammlung der Produzentenorganisation von der Versammlung ihrer Gemeinschaft oder von der Gesamtheit der Mitglieder ernannt werden.
 
 Art. 6
 
@@ -257,8 +255,7 @@ an der Versammlung anzugeben;
 d.
 
 Protokoll der Vertreterversammlung, mit dem nachgewiesen wird, dass die
-Massnahme klar dargelegt und auf jeder Stufe mit Zweidrittelmehrheit
-genehmigt wurde, mit Angabe des Resultats der Abstimmung über das Ausdehnungsgesuch;
+Massnahme klar dargelegt und auf jeder Stufe mit Zweidrittelmehrheit genehmigt wurde, mit Angabe des Resultats der Abstimmung über das Ausdehnungsgesuch;
 
 e.
 
@@ -279,8 +276,7 @@ Branchen- und Produzentenorganisationen
 
 3 Begehren um Ausdehnung von Massnahmen zur Förderung der Qualität oder des
 
-Absatzes können sich auf einen Zeitraum von höchstens vier Jahren beziehen.
-Begehren, die Massnahmen zur Anpassung der Produktion und des Angebots an die
+Absatzes können sich auf einen Zeitraum von höchstens vier Jahren beziehen. Begehren, die Massnahmen zur Anpassung der Produktion und des Angebots an die
 Erfordernisse des Marktes betreffen, können sich auf einen Zeitraum von höchstens
 zwei Jahren beziehen. Die Branchen- und Produzentenorganisationen können beim
 Bundesrat eine Weiterführung der Ausdehnung nach einer erneuten Prüfung beantragen.5
@@ -354,9 +350,12 @@ reduziert sich der Beitrag der Nichtmitglieder entsprechend. Die Organisation in
 
 den, deren Ertrag den Mitgliedern der Branchen- und Produzentenorganisationen
 vorbehalten ist.
-4 Die Branchen- und Produzentenorganisationen führen ein separates Konto, dessen
+4 Die
 
-Kontrolle einem unabhängigen Revisionsorgan übertragen wird.
+Branchen- oder Produzentenorganisationen beauftragen ein unabhängiges
+Revisionsorgan mit der Kontrolle der korrekten Verwendung der Beiträge der
+Nichtmitglieder. Die Ergebnisse der Kontrolle sind Bestandteil der Berichterstattung
+nach Artikel 13.8
 Art. 12
 
 Durchführung der Massnahmen
@@ -392,11 +391,14 @@ Produzentenorganisationen auf Anfrage die für den Vollzug der Massnahmen erford
 wendet werden.
 
 7
+8
 
 6
 
 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5581).
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft vom 1. Jan. 2012
+(AS 2011 5481)
 
 Branchen- und Produzentenorganisationen
 
@@ -407,7 +409,7 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 7. Dezember 19988 über die Branchen- und Produzentenorganisationen wird aufgehoben.
+Die Verordnung vom 7. Dezember 19989 über die Branchen- und Produzentenorganisationen wird aufgehoben.
 Art. 16
 
 Übergangsbestimmungen
@@ -420,7 +422,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-8
+9
 
 [AS 1999 459, 2000 2239, 2001 3574]
 
@@ -430,112 +432,20 @@ Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 Landwirtschaft
 
-Anhang 19
+Anhang 110
 (Art. 10)
 
-A. Branchenorganisation Interprofession du Gruyère
-1. Markierung
-Anlässlich der Produktion muss jeder Käselaib auf seinem Umfang (järbseitig) mit
-einer Markierung versehen werden, bestehend mindestens aus der Zulassungsnummer des Produktionsstandortes sowie aus der Bezeichnung Gruyère oder Gruyère
-d’alpage.
-2. Sanktionssystem
-2.1. Hersteller von Gruyère, die Nichtmitglieder der Interprofession du Gruyère
-sind und die Anforderungen des Pflichtenheftes des AOC-Gruyère in Bezug auf
-Wassergehalt, Fettgehalt oder Taxation nicht erfüllen, haben Beträge gemäss der
-nachfolgenden Tabelle zu bezahlen.
-Fr./100 kg
-
-Mittlerer Wassergehalt der Posten über dem Maximum (in g/kg Käse)
-370 g/kg–374 g/kg
-375 g/kg–379 g/kg
-+379 g/kg
-
-25.–
-40.–
-70.–
-
-Mittlerer Fettgehalt der Posten ausserhalb der Grenze
-450 g/kg–464 g/kg
-465 g/kg–479 g/kg
-480 g/kg–489 g/kg
-
-60.–
-40.–
-20.–
-
-Taxation
-17.5 Punkte
-17.0 Punkte
-16.5 Punkte
-
-50.–
-100.–
-150.–
-
-2.2. Die Beträge sind von der Interprofession du Gruyère einzuziehen.
-2.3. Nach Abzug der Kosten für das Inkasso sind die Beträge dem Bund zu überweisen.
-3. Informationen über den in Gruyère Käsereien hergestellten anderen Käse
-Im Fall eines Rechtsverfahrens melden die Gruyère-Hersteller der Interprofession du
-Gruyère auf Anfrage die Mengen an anderem fabriziertem Käse, den Namen des
-Käufers und die Bezeichnung des Produkts.
-
-9
-
-8
-
-Bereinigt durch Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465) und Ziff. I der V vom
-31. Aug. 2011, in Kraft vom 1. Okt. 2011 bis 30. April 2013 (AS 2011 4347).
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
-4. Weitergabe von Daten
-4.1. Die TSM Treuhand GmbH übermittelt der Interprofession du Gruyère auf
-Anfrage folgende Daten von jedem Betrieb, der Gruyère oder «übrige Hartkäse
-vollfett» gemäss Produkteliste der Administrationsstelle Milchbeihilfen (ASMB)
-nach Buchstabe d herstellt:
-a.
-
-die Adressen der Hersteller und, falls vorhanden, der Affineure;
-
-b.
-
-die hergestellte Menge Gruyère (Grüngewicht) und Anzahl Laibe;
-
-c.
-
-die zu Gruyère verarbeitete Milchmenge;
-
-d.
-
-die hergestellte Menge «übrige Hartkäse vollfett» mit einem Laibgewicht
-von 15 bis 62 Kilogramm (Grüngewicht) und Anzahl Laibe;
-
-e.
-
-die zu «übrige Hartkäse vollfett» mit einem Laibgewicht von 15 bis 62 Kilogramm verarbeitete Milchmenge.
-
-4.2. Die Interprofession du Gruyère kann den regionalen milchwirtschaftlichen
-Beratungsdiensten und der Agroscope Liebefeld Posieux (ALP) die nötigen Daten
-und Ergebnisse von Analysen weiterleiten.
-5. Geltungsdauer
-Die Massnahmen gelten bis zum 31. Dezember 2011.
-
+A. …
 B. Branchenorganisation Milch
 1. Geltungsbereich
 Die Bestimmungen über Standardverträge gelten für Milchproduzentinnen, Milchproduzenten, Produzentenorganisationen, Produzentengemeinschaften, Milchhändler
 und Milchverwerter, die Nichtmitglieder der Branchenorganisation Milch (BO
 Milch) sind.
 2. Begriffe
-
-10
-11
-
 a.
 
 Produzentenorganisation: Organisation nach Artikel 4 der bis am 30. April
-2009 geltenden Verordnung vom 10. November 200410 über den Ausstieg
+2009 geltenden Verordnung vom 10. November 200411 über den Ausstieg
 aus der Milchkontingentierung;
 
 b.
@@ -551,26 +461,36 @@ wieder verkauft;
 d.
 
 Milchverwerter: Milchverwerter nach Artikel 4 der landwirtschaftlichen
-Begriffsverordnung vom 7. Dezember 199811.
-
-[AS 2004 4915, 2006 895, 2008 373]
-SR 910.91
-
-9
-
-919.117.72
-
-Landwirtschaft
+Begriffsverordnung vom 7. Dezember 199812.
 
 3. Milchkaufvertrag
 3.1 Die Milchkaufverträge nach Artikel 36b Absatz 2 des Landwirtschaftsgesetzes
-vom 29. April 199812 (LwG) der Milchproduzentinnen und Milchproduzenten mit
+vom 29. April 199813 (LwG) der Milchproduzentinnen und Milchproduzenten mit
 einem Milchverwerter, einer Produzentenorganisation oder einer Produzentengemeinschaft müssen:
 a.
 
+10
+
+11
+12
+13
+
+8
+
 schriftlich abgeschlossen werden; und
 
+Bereinigt durch Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
+31. Aug. 2011 (AS 2011 4347) und Ziff. II der V vom 26. Okt. 2011, in Kraft seit
+1. Jan. 2012 (AS 2011 5481).
+[AS 2004 4915, 2006 895, 2008 373]
+SR 910.91
+SR 910.1
+
+Branchen- und Produzentenorganisationen
+
 b.
+
+919.117.72
 
 die Milchmenge in die folgenden Segmente unterteilen:
 Segment
@@ -623,23 +543,19 @@ C
 sich die übrigen Anforderungen nach Ziffer 3.1 oder 3.2 aus Statuten oder Reglementen einer Vertragspartei ergeben.
 4.2 Die Statuten oder Reglemente müssen betreffend Ziffer 3.2 die minimale einjährige Milchliefer- bzw. Milchabnahmepflicht auch bei einem Austritt oder Ausschluss aus der Organisation garantieren, sofern beiden Parteien die Einhaltung der
 Pflichten auch nach dem Austritt oder Ausschluss weiterhin zugemutet werden kann.
-
-12
-
-10
-
-SR 910.1
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
 5. Meldepflicht an die BO Milch
 Jede Vertragspartei mit einer jährlich vereinbarten Milchmenge von mehr als
 10 Mio. kg muss der Geschäftsstelle der BO Milch quartalsweise, bis zum 20. Tag
 des folgenden ersten Quartalsmonats, die für die einzelnen Segmente vertraglich
 vereinbarten Milchmengen melden. Die Bestimmungen von Artikel 43 Absatz 3
 LwG bleiben vorbehalten.
+
+9
+
+919.117.72
+
+Landwirtschaft
+
 6. Informationspflichten
 6.1 Der Milchverwerter muss den Milchverkäufer auf Anfrage darüber informieren,
 in welchen Segmenten und zu welchen Produkten seine gelieferte Milch verarbeitet
@@ -684,85 +600,25 @@ pro Kilogramm Milch bezogen auf die betroffene Menge.
 
 8.3 Die Sanktionen werden von der BO Milch vollzogen.
 8.4 Die Beträge sind dem Bund zu überweisen.
-
-11
-
-919.117.72
-
-Landwirtschaft
-
 9. Geltungsdauer
 Die Pflicht zur Einhaltung der Bestimmungen für Nichtmitglieder gilt bis zum
 30. April 2013.
 
-12
+10
 
 Branchen- und Produzentenorganisationen
 
 919.117.72
-Anhang 213
+Anhang 214
 (Art. 11)
 
 A. Produzentenorganisation Schweizer Milchproduzenten
-1. Höhe der Beiträge
-Nichtmitglieder müssen folgende Beiträge an den Verband der Schweizer Milchproduzenten (SMP) als Produzentenorganisation nach Artikel 2 Absatz 2 leisten:
-a.
-
-1 Rappen je Kilogramm vermarktete Milch zugunsten der Massnahmen nach
-Ziffer 2.1;
-
-b.
-
-0,725 Rappen je Kilogramm vermarktete Milch zugunsten der Massnahmen
-nach Ziffer 2.6.
-
+1. Höhe des Beitrages
+Nichtmitglieder müssen 0,725 Rappen je Kilogramm vermarktete Milch an den
+Verband der Schweizer Milchproduzenten (SMP) als Produzentenorganisation nach
+Artikel 2 Absatz 2 leisten.
 2. Verwendung der Beiträge
-2.1 Der gemäss Ziffer 1 Buchstabe a geleistete Beitrag muss für folgende zeitlich
-befristete Massnahmen eingesetzt werden:
-a.
-
-Intervention bei Veredelungsverkehrsbegehren;
-
-b.
-
-Intervention zur Förderung des Absatzes von Butter zur Verwendung in Gewerbe und Industrie im Inland;
-
-c.
-
-Intervention beim Absatz von Rahm im Speiseeis;
-
-d.
-
-Intervention zugunsten von Rahmexporten.
-
-Ende Jahr nicht aufgebrauchte Mittel können im nächsten Jahr für dieselben Massnahmen verwendet werden.
-2.2 Bevor Massnahmen nach Ziffer 2.1 getroffen werden, sind die Organisation der
-gewerblichen Milchverarbeiter (Fromarte), die Vereinigung der Schweizer Milchindustrie (VMI), die Branchenorganisation Butter (BOB) und der Verein Schweizer
-Milch (VSM) zu konsultieren. Die Konsultation betrifft die Notwendigkeit der
-Intervention, die Art und die Dauer der Massnahmen sowie die eingesetzten Mittel.
-2.3 Der SMP informiert die konsultierten Organisationen und das Bundesamt umgehend über die beschlossenen Massnahmen, die Zeitdauer der Massnahmen und,
-nach deren Umsetzung, über den eingesetzten Betrag (Menge × Ansatz = Betrag)
-pro Massnahme.
-2.4 Wenn es technisch möglich ist, muss für Massnahmen nach Ziffer 2.1 eine
-Ausschreibung stattfinden.
-
-13
-
-Bereinigt gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
-25. Febr. 2009 (AS 2009 883), vom 18. Nov. 2009 (AS 2009 5883), vom 25. Mai 2011
-(AS 2011 2417) und vom 31. Aug. 2011, in Kraft vom 1. Okt. 2011 bis 30. April 2013
-(AS 2011 4347).
-
-13
-
-919.117.72
-
-Landwirtschaft
-
-2.5 Mit dem Jahresbericht nach Artikel 13 sind die eingesetzten Mittel pro Firma
-zuhanden der Verwaltung mitzuteilen.
-2.6 Der gemäss Ziffer 1 Buchstabe b geleistete Beitrag muss für folgende internationale, nationale oder regionale Selbsthilfemassnahmen zur markenneutralen
-Absatzförderung im In- und Ausland eingesetzt werden:
+Der geleistete Beitrag muss für folgende Massnahmen zur markenneutralen Absatzförderung im In- und Ausland eingesetzt werden:
 a.
 
 Marktforschung;
@@ -782,16 +638,15 @@ Qualität von Milch und Milchprodukten;
 
 e.
 
-branchenübergreifende Massnahmen in Zusammenarbeit mit der AgroMarketing Suisse (AMS);
+branchenübergreifende Massnahmen in Zusammenarbeit mit der Agro-Marketing Suisse (AMS);
 
 f.
 
-Marketingmassnahmen der Switzerland Cheese Marketing (SCM) zugunsten
-des Schweizer Käses.
+Marketing der Switzerland Cheese Marketing (SCM) zugunsten von
+Schweizer Käse.
 
 3. Weitergabe von Daten
-Die Administrationsstellen Milchkontingentierung und die TSM Treuhand GmbH
-übermitteln dem SMP auf Anfrage folgende Daten:
+Die TSM Treuhand GmbH übermittelt dem SMP auf Anfrage folgende Daten:
 a.
 
 die Adressen der Milchverwerter und der Direktvermarkter;
@@ -801,22 +656,25 @@ b.
 die Milchmenge, welche die Produzentinnen und Produzenten den Milchverwertern verkauft haben.
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt:
-a.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
 
-für den Beitrag nach Ziffer 1 Buchstabe a bis zum 31. Dezember 2009;
+14
 
-b.
+Bereinigt gemäss Ziff. II der V vom 14. Nov. 2007 (AS 2007 6465), Ziff. I der V vom
+25. Febr. 2009 (AS 2009 883), vom 18. Nov. 2009 (AS 2009 5883), vom 25. Mai 2011
+(AS 2011 2417), vom 31. Aug. 2011 (AS 2011 4347) und Ziff. II der V vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5481).
 
-für den Beitrag nach Ziffer 1 Buchstabe b bis zum 31. Dezember 2011.
+11
+
+919.117.72
+
+Landwirtschaft
 
 B. Produzentenorganisation Schweizerischer Bauernverband
 1. Höhe der Beiträge
 Nichtmitglieder müssen folgende Beiträge an den Schweizerischen Bauernverband
 (SBV) als Produzentenorganisation nach Artikel 2 Absatz 2 leisten:
-
-14
-
 a.
 
 9 Rappen pro geborenes Tier der Rindergattung;
@@ -833,18 +691,14 @@ d.
 
 1 Rappen pro geborenes Tier der Ziegengattung.
 
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
 2. Verwendung der Beiträge
 Die gemäss Ziffer 1 geleisteten Beiträge müssen für die Marketing-Kommunikation
-Schweizer Landwirtschaft gestützt auf Artikel 1 der Landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 199814 eingesetzt werden.
+Schweizer Landwirtschaft gestützt auf Artikel 1 der Landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 199815 eingesetzt werden.
 3. Weitergabe von Daten
 Das Bundesamt übermittelt dem SBV auf Anfrage die Adressen der Tierhalter sowie
 deren Tierbestände.
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
 
 C. Produzentenorganisation GalloSuisse
 1. Höhe der Beiträge
@@ -862,6 +716,18 @@ Legelinien) oder 500 Legehennen halten.
 2. Verwendung der Beiträge
 Die gemäss Ziffer 1 geleisteten Beiträge müssen für die Marketing-Kommunikation
 Schweizer Ei gestützt auf Artikel 1 der Landwirtschaftlichen Absatzförderungsverordnung vom 7. Dezember 1998 eingesetzt werden.
+
+15
+
+12
+
+[AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415. AS 2006 2695
+Art. 19]. Siehe heute: die V vom 9. Juni 2006 (SR 916.010).
+
+Branchen- und Produzentenorganisationen
+
+919.117.72
+
 3. Weitergabe von Daten
 Das Bundesamt übermittelt dem GalloSuisse auf Anfrage folgende Daten:
 a.
@@ -874,18 +740,7 @@ die Adressen der Importeure von Bruteiern, Küken und Junghennen sowie
 die von ihnen eingeführten Mengen.
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
-
-14
-
-[AS 1998 3205, 2000 187 Art. 22 Abs. 1 Ziff. 23, 2002 4311, 2003 5415. AS 2006 2695
-Art. 19]. Siehe heute: die V vom 9. Juni 2006 (SR 916.010).
-
-15
-
-919.117.72
-
-Landwirtschaft
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
 
 D. Branchenorganisation Emmentaler Switzerland
 1. Höhe der Beiträge
@@ -934,6 +789,12 @@ e.
 die zu «übrige Hartkäse vollfett» mit einem Laibgewicht von mehr als
 70 Kilogramm verarbeitete Milchmenge;
 
+13
+
+919.117.72
+
+Landwirtschaft
+
 f.
 
 die hergestellte Menge «Hartkäse Schmelzrohware vollfett» mit einem Laibgewicht von mehr als 70 Kilogramm (Grüngewicht) und Anzahl Laibe;
@@ -944,13 +805,7 @@ die zu «Hartkäse Schmelzrohware vollfett» mit einem Laibgewicht von
 mehr als 70 Kilogramm verarbeitete Milchmenge.
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
-
-16
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
 
 E. Branchenorganisation Interprofession du Vacherin Fribourgeois
 1. Höhe der Beiträge
@@ -1000,20 +855,19 @@ die zu «übrige Halbhartkäse vollfett» mit einem Laibgewicht von 5 bis
 12 Kilogramm verarbeitete Milchmenge.
 
 4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
+Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2015.
+
+14
+
+Branchen- und Produzentenorganisationen
+
+919.117.72
 
 F. Branchenorganisation Milch
 1. Höhe der Beiträge
 Milchproduzentinnen und Milchproduzenten, die Nichtmitglieder sind, müssen
 1 Rappen je Kilogramm vermarktete Milch an die Branchenorganisation Milch
 (BO Milch) als Branchenorganisation nach Artikel 2 Absatz 1 leisten.
-
-17
-
-919.117.72
-
-Landwirtschaft
-
 2. Verwendung der Beiträge
 Die nach Ziffer 1 geleisteten Beiträge müssen zur zeitlich befristeten Förderung des
 Absatzes von Butter, Vollmilchpulver, Rahm und Milch (mit mehr als 3,0 % Fettgehalt) eingesetzt werden.
@@ -1027,34 +881,7 @@ unabhängigen Stelle kontrolliert.
 5. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 30. April 2013.
 
-G. Produzentenorganisation Schweizer Rindviehproduzenten SRP
-1. Höhe des Beitrages
-Nichtmitglieder müssen 2011 einen Beitrag von 1.50 Franken je gehaltenes Tier der
-Rindergattung an den Verband der Schweizer Rindviehproduzenten SRP als Produzentenorganisation nach Artikel 2 Absatz 2 leisten. Massgebend ist die durchschnittliche Anzahl der Tiere. Die Nichtmitglieder sind von der Beitragspflicht befreit,
-wenn von der kantonalen Tierseuchenkasse ein ordentlicher Jahresbeitrag von mehr
-als 1.50 Franken je Tier der Rindergattung erhoben wird und der Kanton den Beitrag
-für Nichtmitglieder leistet.
-2. Verwendung der Beiträge
-Die nach Ziffer 1 geleisteten Beiträge müssen für die Ausrottung der Bovinen VirusDiarrhoe (BVD) eingesetzt werden. Ende Jahr nicht aufgebrauchte Mittel können für
-dieselben Massnahmen aufs nächste Jahr übertragen werden.
-3. Weitergabe von Daten
-Der Betreiber der Tierverkehrsdatenbank übermittelt den Schweizer Rindviehproduzenten SRP auf Anfrage folgende Daten:
-a.
-
-die Adressen der Rindviehhalter;
-
-b.
-
-die durchschnittlich gehaltene Anzahl Tiere der Rindergattung eines Rindviehhalters in der Periode vom 1. Mai 2010 bis zum 30. April 2011.
-
-4. Geltungsdauer
-Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
-18
-
-Branchen- und Produzentenorganisationen
-
-919.117.72
-
+G. …
 H. …
 I. Branchenverband Schweizer Reben und Weine
 1. Höhe der Beiträge
@@ -1063,7 +890,15 @@ Absatz 2 leisten. Massgebend ist die im Jahr 2009 im Rebbaukataster eingetragene
 Fläche.
 1.2 Einkellerer, die Nichtmitglieder sind, müssen pro Kilogramm eingekellerter
 Trauben einen Jahresbeitrag von 0,55 Rappen an den Branchenverband Schweizer
-Reben und Weine als Branchenorganisation nach Artikel 2 Absatz 2 leisten. Massgebend ist die für das Jahr 2009 eingereichte Einkellerungsmeldung gemäss Artikel 29 Absatz 6 der Weinverordnung vom 14. November 200715.
+Reben und Weine als Branchenorganisation nach Artikel 2 Absatz 2 leisten. Mass-
+
+15
+
+919.117.72
+
+Landwirtschaft
+
+gebend ist die für das Jahr 2009 eingereichte Einkellerungsmeldung gemäss Artikel 29 Absatz 6 der Weinverordnung vom 14. November 200716.
 1.3 Die Nichtmitglieder sind von der Beitragspflicht befreit, wenn der Kanton, eine
 Branchenorganisation oder eine kantonale Organisation bei allen Akteuren Förderbeiträge erhebt und die Beiträge der Nichtmitglieder selber leistet.
 1.4 Der Branchenverband Schweizer Reben und Weine kann die Beitragserhebung
@@ -1083,20 +918,13 @@ Flächen und den eingekellerten Mengen pro Produzent bzw. pro Einkellerer.
 3.2 Die für die Weinwirtschaft und die Weinlesekontrolle zuständigen kantonalen
 Stellen übermitteln dem Branchenverband Schweizer Reben und Weine oder den
 kantonalen oder überkantonalen Branchenverbänden, die dem Branchenverband
-
-15
-
-SR 916.140
-
-19
-
-919.117.72
-
-Landwirtschaft
-
 Schweizer Reben und Weine angeschlossen sind, auf Anfrage die Adressen der
 Produzenten und Einkellerer.
 4. Geltungsdauer
 Die Beitragspflicht für Nichtmitglieder gilt bis zum 31. Dezember 2011.
 
-20
+16
+
+16
+
+SR 916.140

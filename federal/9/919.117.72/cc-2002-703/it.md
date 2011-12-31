@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordinanza del 30 ottobre 2002 concernente l'estensione delle misure di solidarietà delle organizzazioni di categoria e delle organizzazioni di produttori (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni di produttori, OOCOP)"
 short: "OOCOP"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20111001-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle organizzazioni di categoria e delle organizzazioni
 di produttori
 (Ordinanza sulle organizzazioni di categoria e sulle organizzazioni
 di produttori, OOCOP)
-del 30 ottobre 2002 (Stato 1° ottobre 2011)
+del 30 ottobre 2002 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 9 e 177 capoverso 1 della legge del 29 aprile 19981 sull’agricoltura
@@ -361,9 +361,10 @@ Nuovo testo giusta il n. I dell’O del 23 nov. 2005, in vigore dal 1° gen. 200
 
 Agricoltura
 
-4 Le organizzazioni di categoria e le organizzazioni di produttori tengono un conto
+4 Le organizzazioni di categoria e le organizzazioni di produttori affidano a un
 
-separato il cui controllo è affidato ad un organo di revisione indipendente.
+organo di revisione indipendente il controllo della corretta utilizzazione dei contributi dei non membri. I risultati del controllo sono parte integrante del rapporto di cui
+all’articolo 13.7
 Art. 12
 
 Esecuzione delle misure
@@ -403,7 +404,7 @@ Art. 15
 
 Diritto previgente: abrogazione del
 
-L’ordinanza del 7 dicembre 19987 concernente le organizzazioni di categoria e le
+L’ordinanza del 7 dicembre 19988 concernente le organizzazioni di categoria e le
 organizzazioni di produttori è abrogata.
 Art. 16
 
@@ -411,11 +412,13 @@ Disposizioni transitorie
 
 Il nuovo diritto si applica alle domande pendenti al momento dell’entrata in vigore
 della presente ordinanza.
-
 7
+8
 
 6
 
+Nuovo testo giusta il n. I dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5481).
 [RU 1999 459, 2000 2239, 2001 3574, 2002 3577].
 
 O sulle organizzazioni di categoria e sulle organizzazioni di produttori
@@ -434,102 +437,10 @@ La presente ordinanza entra in vigore il 1º gennaio 2003.
 
 Agricoltura
 
-Allegato 18
+Allegato 19
 (art. 10)
 
-A. Organizzazione di categoria Interprofession du Gruyère
-1. Marcatura
-In occasione della fabbricazione ogni forma di formaggio deve essere marchiata
-sullo scalzo (superficie laterale) con un marchio comprendente almeno il numero di
-ammissione del luogo di fabbricazione e le denominazioni Gruyère o Gruyère
-d’alpage.
-2 Sistema di sanzioni
-2.1 I produttori di Gruyère che non sono membri dell’Interprofession du Gruyère e
-non soddisfano le esigenze dell’elenco degli obblighi della DOC-Gruyère per quanto
-concerne il tenore d’acqua o di materia grassa o la tassazione devono pagare i
-seguenti importi.
-fr./100 kg
-
-Tenore medio di acqua delle partite superiore al massimo
-(in g/kg di formaggio)
-370 g/kg–374 g/kg
-375 g/kg–379 g/kg
-+379 g/kg
-
-25.–
-40.–
-70.–
-
-Tenore medio di materia grassa delle partite oltre il limite
-450 g/kg–464 g/kg
-465 g/kg–479 g/kg
-480 g/kg–489 g/kg
-
-60.–
-40.–
-20.–
-
-Tassazione
-17,5 punti
-17,0 punti
-16,5 punti
-
-50.–
-100.–
-150.–
-
-2.2 L’Interprofession du Gruyère è incaricata di incassare gli importi.
-2.3 Dopo deduzione delle spese per l’incasso, gli importi sono versati alla Confederazione.
-
-8
-
-8
-
-Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465) e dal n. I dell’O del 31 ago.
-2011, in vigore dal 1° ott. 2011 al 30 apr. 2013 (RU 2011 4347).
-
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
-919.117.72
-
-3. Informazioni concernenti gli altri formaggi fabbricati nei caseifici che
-producono Gruyère
-In caso di procedimento legale, i produttori di Gruyère indicano, su richiesta, all’
-Interprofession du Gruyère i quantitativi di altro formaggio fabbricati, il nome
-dell’acquirente e la denominazione con la quale è venduto il prodotto.
-4. Trasmissione di dati
-4.1. Per ogni produttore di Gruyère o di «altro formaggio a pasta dura, grasso»
-(lettera d), giusta la lista dei prodotti SAAL, la TSM Fiduciaria sagl (TSM) trasmette
-all’ Interprofession du Gruyère, su richiesta, i seguenti dati:
-a.
-
-gli indirizzi dei produttori e, se disponibili, quelli degli affinatori;
-
-b.
-
-i quantitativi di Gruyère fabbricati (peso dopo la pressatura) e il numero di
-forme;
-
-c.
-
-il quantitativo di latte trasformato in Gruyère;
-
-d.
-
-il quantitativo di «altro formaggio a pasta dura, grasso», le cui forme hanno
-un peso compreso fra 15 e 62 chilogrammi (peso dopo la pressatura) e il
-numero di forme;
-
-e.
-
-il quantitativo di latte trasformato in «altro formaggio a pasta dura, grasso»,
-le cui forme hanno un peso compreso fra 15 e 62 chilogrammi.
-
-4.2. L’Interprofession du Gruyère può trasmettere ai servizi regionali di consulenza
-in materia di economia lattiera nonché alla Stazione di ricerca Agroscope LiebefeldPosieux (ALP) i dati necessari e i risultati di analisi.
-5. Validità
-Le misure sono applicabili fino al 31 dicembre 2011.
-
+A. ...
 B. Organizzazione di categoria Interprofessione Latte
 1. Campo d’applicazione
 Le disposizioni concernenti i contratti standard si applicano ai produttori di latte, alle
@@ -538,17 +449,7 @@ valorizzatori di latte che non sono membri dell’Interprofessione Latte (IP Lat
 2. Definizioni
 a.
 
-9
-
-Organizzazione di produttori: organizzazione secondo l’articolo 4 dell’ordinanza del 10 novembre 20049 concernente l’abbandono del contingentamento lattiero, in vigore fino al 30 aprile 2009.
-
-RU 2004 4915, 2006 895, 2008 373
-
-9
-
-919.117.72
-
-Agricoltura
+Organizzazione di produttori: organizzazione secondo l’articolo 4 dell’ordinanza del 10 novembre 200410 concernente l’abbandono del contingentamento lattiero, in vigore fino al 30 aprile 2009.
 
 b.
 
@@ -561,12 +462,21 @@ crudo.
 
 d.
 
-Valorizzatore di latte: valorizzatore di latte secondo l’articolo 4 dell’ordinanza del 7 dicembre 199810 sulla terminologia agricola.
+Valorizzatore di latte: valorizzatore di latte secondo l’articolo 4 dell’ordinanza del 7 dicembre 199811 sulla terminologia agricola.
 
 3. Contratto di acquisto di latte
 3.1 I contratti di acquisto di latte secondo l’articolo 36b capoverso 2 della legge del
-29 aprile 199811 sull’agricoltura (LAgr) stipulati dai produttori di latte con un valorizzatore di latte, un’organizzazione di produttori o una comunità di produttori
+29 aprile 199812 sull’agricoltura (LAgr) stipulati dai produttori di latte con un valorizzatore di latte, un’organizzazione di produttori o una comunità di produttori
 devono:
+
+9
+
+10
+11
+12
+
+8
+
 a.
 
 essere conclusi per scritto; e
@@ -585,8 +495,23 @@ A
 B
 
 – Latticini con valore aggiunto limitato o esposti a una concorrenza elevata (non protetti e non sostenuti, incluso il latte
-trasformato in formaggio per progetti speciali)
 
+Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dal n. I dell’O del 31 ago.
+2011 (RU 2011 4347) e dal n. II dell’O del 26 ott. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5481).
+RU 2004 4915, 2006 895, 2008 373
+RS 910.91
+RS 910.1
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+
+Segmento
+
+919.117.72
+
+Latte destinato alla produzione di:
+
+trasformato in formaggio per progetti speciali)
 C
 
 – Prodotti di regolazione o di sgombero senza aiuto
@@ -620,19 +545,6 @@ C
 4. Statuti o regolamenti
 4.1 Non occorre concludere un contratto scritto se le altre esigenze di cui ai numeri
 3.1 e 3.2 risultano da statuti o da regolamenti di una parte contraente.
-
-10
-11
-
-10
-
-RS 910.91
-RS 910.1
-
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
-919.117.72
-
 4.2 Con riferimento al numero 3.2, gli statuti o i regolamenti devono garantire la
 consegna e il ritiro del latte per almeno un anno anche in caso di uscita o esclusione
 dall’organizzazione, a condizione che da entrambe le parti si possa ragionevolmente
@@ -649,6 +561,13 @@ segmenti e sui prodotti in cui è stato trasformato il latte da esso fornito.
 segmenti e sui prodotti in cui è stato trasformato l’intero quantitativo di latte da essi
 fornito.
 6.3 Il rivenditore di latte deve informare su richiesta l’acquirente di latte sul quantitativo di latte da esso fornito, per ciascun segmento, ai diversi acquirenti di latte.
+
+9
+
+919.117.72
+
+Agricoltura
+
 7. Applicazione
 Le disposizioni concernenti i contratti di acquisto di latte devono essere applicate
 immediatamente nel caso di nuovi contratti e alla prima scadenza di disdetta possibile nel caso di contratti esistenti.
@@ -675,12 +594,6 @@ a.
 
 prima diffida con termine di 30 giorni: 200 franchi;
 
-11
-
-919.117.72
-
-Agricoltura
-
 b.
 
 seconda diffida con termine di 30 giorni: 500 franchi;
@@ -695,81 +608,27 @@ terza diffida con termine di 30 giorni: 20 000 franchi e al massimo 20 centesimi
 L’obbligo per i non membri di rispettare le disposizioni è applicabile fino al
 30 aprile 2013.
 
-12
+10
 
 O sulle organizzazioni di categoria e sulle organizzazioni di produttori
 
 919.117.72
-Allegato 212
+Allegato 213
 (art. 11)
 
 A. Organizzazione di produttori Produttori Svizzeri di Latte
-1. Importo dei contributi
+1. Importo del contributo
 I non membri devono versare alla Federazione Produttori Svizzeri di Latte (PSL),
-quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, i seguenti
-contributi:
-a.
-
-1 centesimo per chilogrammo di latte commercializzato a favore delle
-misure di cui al numero 2.1;
-
-b.
-
-0,725 centesimi per chilogrammo di latte commercializzato a favore delle
-misure di cui al numero 2.6.
-
+quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, 0,725 centesimi per chilogrammo di latte commercializzato.
 2. Utilizzazione dei contributi
-2.1 Il contributo versato conformemente al numero 1 lettera a deve essere impiegato
-per le misure temporanee seguenti:
-a.
-
-intervento nel quadro di richieste di traffico di perfezionamento;
-
-b.
-
-intervento nel quadro della promozione dello smercio di burro per uso artigianale e industriale a livello nazionale;
-
-c.
-
-intervento nel quadro dello smercio di panna nel gelato;
-
-d.
-
-intervento a favore delle esportazioni di panna.
-
-Alla fine dell’anno, i mezzi non impiegati possono essere riportati all’anno successivo per le stesse misure.
-2.2 L’adozione di misure di cui al numero 2.1 è vincolata alla preventiva consultazione dell’Organizzazione Artigiani svizzeri del formaggio (Fromarte), dell’Associazione dell’industria svizzera del latte (AIL), dell’Organizzazione settoriale Burro
-(OSB) e dell’Associazione latte svizzero (ALS). La consultazione verte sulla necessità dell’intervento, sul tipo e sulla durata delle misure e sui mezzi impiegati.
-2.3 La PSL informa immediatamente le organizzazioni consultate e l’Ufficio federale sulle misure decise e sulla rispettiva durata e, dopo la loro attuazione,
-sull’importo impiegato (quantitativo × aliquota = importo) per ogni singola misura.
-2.4 Per le misure di cui al numero 2.1 occorre, per quanto tecnicamente possibile,
-indire un bando di concorso.
-2.5 Nel rapporto annuale di cui all’articolo 13 devono essere illustrati all’attenzione
-dell’Amministrazione i mezzi impiegati per ogni singola azienda.
-
-12
-
-Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dal n. I delle O del 25 feb.
-2009 (RU 2009 883), del 18 nov. 2009 (RU 2009 5883), dal n. I delle O del 25 mag. 2011
-(RU 2011 2417) e del 31 ago. 2011, in vigore dal 1° ott. 2011 al 30 apr. 2013 (RU 2011
-4347).
-
-13
-
-919.117.72
-
-Agricoltura
-
-2.6 Il contributo versato conformemente al numero 1 lettera b deve essere impiegato
-per le seguenti misure di solidarietà internazionali, nazionali o regionali intese a
-promuovere lo smercio in Svizzera e all’estero indipendentemente dalla marca:
+Il contributo versato deve essere impiegato per le seguenti misure intese a promuovere lo smercio in Svizzera e all’estero indipendentemente dalla marca:
 a.
 
 ricerche di marketing;
 
 b.
 
-pubblicità di base generica;
+pubblicità generica di base;
 
 c.
 
@@ -777,8 +636,8 @@ misure generiche di promozione delle vendite;
 
 d.
 
-campagna informativa sul valore nutritivo, la freschezza e la qualità del latte
-e dei latticini;
+campagna informativa sul valore nutritivo, sulla freschezza e sulla qualità
+del latte e dei latticini;
 
 e.
 
@@ -790,7 +649,7 @@ misure di marketing adottate da Switzerland Cheese Marketing (SCM) a
 favore dei formaggi svizzeri.
 
 3. Trasmissione di dati
-I servizi amministrativi incaricati del contingentamento lattiero e la TSM trasmettono su richiesta alla PSL i seguenti dati:
+La TSM trasmette su richiesta alla PSL i seguenti dati:
 a.
 
 gli indirizzi degli addetti alla valorizzazione del latte e dei commercianti
@@ -801,21 +660,24 @@ b.
 i quantitativi di latte che i produttori hanno venduto agli addetti alla valorizzazione del latte.
 
 4. Validità
-L’obbligo contributivo per i non membri si applica:
-a.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2015.
 
-per l’importo di cui al numero 1 lettera a, fino al 31 dicembre 2009;
+13
 
-b.
+Aggiornato dal n. II dell’O del 14 nov. 2007 (RU 2007 6465), dal n. I delle O del 25 feb.
+2009 (RU 2009 883), del 18 nov. 2009 (RU 2009 5883), del 25 mag. 2011 (RU 2011
+2417), del 31 ago. 2011 (RU 2011 4347) e dal n. II dell’O del 26 ott. 2011, in vigore
+dal 1° gen. 2012 (RU 2011 5481).
 
-per l’importo di cui al numero 1 lettera b, fino al 31 dicembre 2011.
+11
+
+919.117.72
+
+Agricoltura
 
 B. Organizzazione di produttori Unione svizzera dei contadini
 1. Importo dei contributi
 I non membri devono versare all’Unione svizzera dei contadini (USC), quale organizzazione di produttori ai sensi dell’articolo 2 capoverso 2, i seguenti contributi:
-
-14
-
 a.
 
 9 centesimi per ogni animale nato della specie bovina;
@@ -832,19 +694,15 @@ d.
 
 1 centesimo per ogni animale nato della specie caprina.
 
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
-919.117.72
-
 2. Utilizzazione dei contributi
 I contributi versati conformemente al numero 1 devono essere impiegati nel settore
 marketing/comunicazione per l’agricoltura svizzera secondo l’articolo 1
-dell’ordinanza del 7 dicembre 199813 sulla promozione dello smercio.
+dell’ordinanza del 7 dicembre 199814 sulla promozione dello smercio.
 3. Trasmissione di dati
 L’Ufficio federale trasmette su richiesta all’USC gli indirizzi dei detentori di animali
 nonché i rispettivi effettivi di bestiame.
 4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2015.
 
 C. Organizzazione di produttori GalloSuisse
 1. Importo dei contributi
@@ -860,15 +718,25 @@ b.
 
 1. Soltanto gli acquirenti che detengono almeno 500 galline da allevamento delle
 razze ovaiole o 500 galline ovaiole soggiacciono all’obbligo contributivo.
+
+14
+
+12
+
+[RU 1998 3205, 2000 187 art. 22 cpv. 1 n. 23, 2002 4311, 2003 5415. RU 2006 2695
+art. 19]. Vedi ora l’O del 9 giu. 2006 concernente il sostegno alla promozione dello
+smercio di prodotti agricoli (RS 916.010).
+
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+
+919.117.72
+
 2. Utilizzazione dei contributi
 I contributi versati conformemente al numero 1 devono essere impiegati nel settore
 marketing/comunicazione per le uova svizzere secondo l’articolo 1 dell’ordinanza
 del 7 dicembre 1998 sulla promozione dello smercio.
 3. Trasmissione dei dati
 L’Ufficio federale trasmette a GalloSuisse, su richiesta, i seguenti dati:
-
-13
-
 a.
 
 gli indirizzi dei produttori svizzeri che detengono almeno 500 galline da
@@ -880,18 +748,8 @@ b.
 gli indirizzi degli importatori di uova da cova, pulcini e pollastrelle, nonché i
 rispettivi quantitativi importati.
 
-[RU 1998 3205, 2000 187 art. 22 cpv. 1 n. 23, 2002 4311, 2003 5415. RU 2006 2695 art.
-19]. Vedi ora l’O del 9 giu. 2006 concernente il sostegno alla promozione dello smercio
-di prodotti agricoli (RS 916.010).
-
-15
-
-919.117.72
-
-Agricoltura
-
 4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2015.
 
 D. Organizzazione di categoria Emmentaler Switzerland
 1. Importo dei contributi
@@ -919,9 +777,6 @@ fiere ed esposizioni.
 Per ogni produttore di Emmentaler o di «altro formaggio a pasta dura, grasso»
 (lettera d), giusta la lista dei prodotti SAAL, la TSM trasmette all’ES, su richiesta, i
 seguenti dati:
-
-16
-
 a.
 
 gli indirizzi dei produttori e, se disponibili, quelli degli affinatori;
@@ -930,6 +785,11 @@ b.
 
 i quantitativi di Emmentaler fabbricati (peso dopo la pressatura) e il numero
 di forme;
+13
+
+919.117.72
+
+Agricoltura
 
 c.
 
@@ -956,14 +816,11 @@ g.
 il quantitativo di latte trasformato in «formaggio a pasta dura, materia prima
 per formaggio fuso, grasso» le cui forme pesano di più di 70 chilogrammi.
 
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
-
-919.117.72
-
 4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2015.
 
-E. Organizzazione di categoria del Vacherin Fribourgeois
+E. Organizzazione di categoria Interprofession du Vacherin
+Fribourgeois
 1. Importo dei contributi
 1. I produttori non membri devono versare all’organizzazione di categoria del
 Vacherin Fribourgeois, quale organizzazione di categoria ai sensi dell’articolo 2
@@ -988,6 +845,9 @@ fiere ed esposizioni.
 3. Trasmissione dei dati
 Per ogni produttore di Vacherin Fribourgeois o di «altro formaggio a pasta dura,
 grasso» (lettera d), giusta la lista dei prodotti SAAL, la TSM trasmette all’organizzazione di categoria del Vacherin Fribourgeois, su richiesta, i seguenti dati:
+
+14
+
 a.
 
 gli indirizzi dei produttori e, se disponibili, quelli degli affinatori;
@@ -1001,6 +861,10 @@ c.
 
 il quantitativo di latte trasformato in Vacherin fribourgeois;
 
+O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+
+919.117.72
+
 d.
 
 il quantitativo di «altro formaggio a pasta dura, grasso», le cui forme hanno
@@ -1013,13 +877,7 @@ il quantitativo di latte trasformato in «altro formaggio a pasta dura, grasso»
 le cui forme hanno un peso compreso fra 5 e 12 chilogrammi.
 
 4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
-
-17
-
-919.117.72
-
-Agricoltura
+L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2015.
 
 F. Organizzazione di categoria Interprofessione Latte
 1. Importo dei contributi
@@ -1044,41 +902,15 @@ L’applicazione delle misure di cui al numero 2 è controllata da un servizio i
 5. Validità
 L’obbligo contributivo per i non membri si applica fino al 30 aprile 2013.
 
-G. Organizzazione di produttori Produttori svizzeri di bestiame bovino
-PSBB
-1. Importo del contributo
-I non membri devono versare per il 2011 alla Federazione Produttori svizzeri di
-bestiame bovino (PSBB), quale organizzazione di produttori ai sensi dell’articolo 2
-capoverso 2, un contributo di 1,5 franchi per ogni animale della specie bovina detenuto. È determinante il numero medio di animali. I non membri sono esentati
-dall’obbligo contributivo se la cassa cantonale delle epizoozie riscuote una quota
-annua ordinaria superiore a 1,5 franchi per ogni animale della specie bovina e il
-Cantone si prende a carico il contributo per i non membri.
-2. Utilizzazione dei contributi
-Il contributo versato conformemente al numero 1 deve essere utilizzato per eradicare
-la diarrea virale bovina (DVB). Alla fine dell’anno, i mezzi non impiegati possono
-essere riportati all’anno successivo per le stesse misure.
+G. ...
+H. …
 
-18
-
-O sulle organizzazioni di categoria e sulle organizzazioni di produttori
+15
 
 919.117.72
 
-3. Trasmissione di dati
-Il gestore della banca dati sul traffico di animali trasmette su richiesta ai Produttori
-svizzeri di bestiame bovino PSBB i seguenti dati:
-a.
+Agricoltura
 
-gli indirizzi dei detentori di bovini;
-
-b.
-
-il numero di animali della specie bovina detenuto mediamente da un detentore di bovini nel periodo dal 1° maggio 2010 al 30 aprile 2011.
-
-4. Validità
-L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
-
-H. …
 I. Organizzazione di categoria Interprofessione della vite
 e del vino svizzeri
 1. Importo dei contributi
@@ -1089,7 +921,7 @@ nel 2009.
 1.2 I vinificatori che non sono membri devono versare allʼInterprofessione della vite
 e del vino svizzeri, quale organizzazione di categoria ai sensi dell’articolo 2 capoverso 2, un contributo annuale di 0,55 centesimi per kilogrammo di uva incantinata.
 È determinante la dichiarazione di incantinamento presentata per il 2009 secondo
-l’articolo 29 capoverso 6 dell’ordinanza del 14 novembre 200714 sul vino.
+l’articolo 29 capoverso 6 dell’ordinanza del 14 novembre 200715 sul vino.
 1.3 I non membri sono esentati dall’obbligo contributivo se il Cantone, un’organizzazione di categoria o un’organizzazione cantonale riscuote contributi d’incentivazione presso tutti gli attori e si prende a carico i contributi dei non membri.
 1.4 Lʼorganizzazione di categoria Interprofessione della vite e del vino svizzeri può
 delegare la riscossione dei contributi alle organizzazioni di categoria cantonali o
@@ -1100,16 +932,6 @@ sono esentati dall’obbligo contributivo secondo i numeri 1.1 e 1.2.
 2. Misure di solidarietà
 Il contributo da versare secondo il numero 1 può essere impiegato solo per le campagne pubblicitarie del 2011 di promozione dei vini svizzeri. I fondi non utilizzati
 nel 2011 possono essere riportati a nuovo per finanziare le stesse misure.
-14
-
-RS 916.140
-
-19
-
-919.117.72
-
-Agricoltura
-
 3. Trasmissione di dati
 3.1 Su domanda, i servizi cantonali competenti della vitivinicoltura e del controllo
 della vendemmia trasmettono all’Interprofessione della vite e del vino svizzeri o alle
@@ -1122,4 +944,8 @@ indirizzi dei produttori e dei vinificatori.
 4. Validità
 L’obbligo contributivo per i non membri si applica fino al 31 dicembre 2011.
 
-20
+15
+
+16
+
+RS 916.140
