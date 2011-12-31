@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von Wein (Weinverordnung)"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20100801-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 916.140
 
 (Weinverordnung)
-vom 14. November 2007 (Stand am 1. August 2010)
+vom 14. November 2007 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 60 Absatz 4, 63 Absätze 2, 4 und 5, 64 Absätze 1, 2 und 4,
@@ -1204,11 +1204,6 @@ Art. 43
 Ausnahmen von der Einfuhrbewilligungspflicht
 
 Keiner Generaleinfuhrbewilligung (GEB) bedürfen:
-
-18
-
-16
-
 a.
 
 Einfuhren von Naturweinen der Zolltarifnummern 2204.2921, 2922, 2931
@@ -1218,12 +1213,16 @@ b.
 
 Einfuhren aus dem eigenen Rebberg gemäss Artikel 46;
 
-c.
+c.19 Einfuhren von Süssweinen, Weinspezialitäten und Mistellen der Zolltarifnummer 2204.2150.
+18
+19
 
-Einfuhren von Süssweinen, Weinspezialitäten und Mistellen der Zolltarifnummer 2204.2150, ausgenommen Portwein im Rahmen des präferenziellen
-Kontingents Nr. 115.
+16
+
 Fassung gemäss Ziff. I der V vom 12. Nov. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5843).
+Fassung gemäss Anhang 7 Ziff. 8 der Agrareinfuhrverordnung vom 26. Okt. 2011, in
+Kraft seit 1. Jan. 2012 (AS 2011 5325).
 
 916.140
 
@@ -1271,7 +1270,7 @@ Rotwein (ohne das «contingent particulier» nach Absatz 3) werden in der Reihen
 3 Zollkontingentsanteile für das «contingent particulier» im Umfang von jährlich
 
 10 000 hl werden gemäss dem Französisch-Schweizerischen Protokoll vom 11. Juni
-196519 betreffend die Verwaltung des für die Belieferung der schweizerischen
+196520 betreffend die Verwaltung des für die Belieferung der schweizerischen
 Privatkundschaft mit französischen Weinen bestimmten Kontingentes zugeteilt. Die
 Einfuhren werden dem Zollkontingent nicht angerechnet.
 Art. 46
@@ -1293,7 +1292,7 @@ dem Bundesamt mit dem Gesuch um Einfuhren zum KZA ein amtlich beglaubigter Eigen
 
 2 Die Einfuhren werden dem Zollkontingent nicht angerechnet.
 
-19
+20
 
 SR 0.946.293.492.1
 
@@ -1334,16 +1333,16 @@ Art. 49
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 28. Mai 199720 über die Kontrolle des Handels mit Wein und
-die Weinverordnung vom 7. Dezember 199821 werden aufgehoben.
+Die Verordnung vom 28. Mai 199721 über die Kontrolle des Handels mit Wein und
+die Weinverordnung vom 7. Dezember 199822 werden aufgehoben.
 Art. 50
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-20
 21
+22
 
 18
 
@@ -1355,7 +1354,7 @@ Ziff. II 102]
 
 Weinverordnung
 
-Anhang 122
+Anhang 123
 (Art. 19 Abs. 1)
 
 Weinspezifische Begriffe
@@ -1412,7 +1411,7 @@ enthält. Jede Anreicherung bzw. Konzentration ist
 verboten. Bezeichnungen wie mi-flétri, semi-flétri usw.
 sind nicht gestattet.
 
-22
+23
 
 Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 (AS 2010 733).
@@ -1519,7 +1518,7 @@ ist verboten.
 
 Landwirtschaft
 
-Anhang 223
+Anhang 224
 (Art. 21 Abs. 5)
 
 Tabelle zur Umrechnung von Brixgraden und Oechslegraden
@@ -1789,7 +1788,7 @@ Referenztemperatur: 20 °C
 128.1
 129.1
 
-23
+24
 
 22
 
@@ -1800,7 +1799,7 @@ Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 
 Weinverordnung
 
-Anhang 324
+Anhang 325
 (Art. 23 Abs. 1 Bst. b)
 
 Traditionelle Bezeichnungen
@@ -1816,7 +1815,7 @@ Nostrano (TI und Misox)
 Salvagnin (VD)
 Païen oder Heida (VS)
 
-24
+25
 
 Fassung gemäss Ziff. II der V vom 4. Nov. 2009, in Kraft seit 1. Aug. 2010
 (AS 2010 733).

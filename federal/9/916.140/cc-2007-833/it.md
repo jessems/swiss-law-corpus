@@ -4,8 +4,8 @@ sr: "916.140"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/833"
 title: "Ordinanza del 14 novembre 2007 concernente la viticoltura e l'importazione di vino (Ordinanza sul vino)"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20100801-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/833/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-833-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ concernente la viticoltura e l’importazione di vino
 916.140
 
 (Ordinanza sul vino)
-del 14 novembre 2007 (Stato 1° agosto 2010)
+del 14 novembre 2007 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 60 capoverso 4, 63 capoversi 2, 4 e 5, 64 capoversi 1, 2 e 4, 170
@@ -1216,11 +1216,8 @@ b.
 
 importazioni provenienti dai vigneti propri secondo l’articolo 46;
 
-c.
-
-importazioni di vini dolci, di specialità e di mistelle della voce di tariffa
-2204.2150, escluso il Porto importato nell’ambito del contingente preferenziale n. 115.
-
+c.22 importazioni di vini dolci, di specialità e di mistelle della voce di tariffa
+2204.2150.
 Art. 44
 
 Condizioni speciali per l’assegnazione di quote del contingente
@@ -1258,8 +1255,12 @@ base all’ordine di accettazione delle dichiarazioni doganali d’importazione.
 2 Si rinuncia a disciplinare la ripartizione del contingente doganale per il succo
 
 d’uva.
+22
 
 16
+
+Nuovo testo giusta il n. 8 dell’all. 7 all’O del 26 ott. 2011 sulle importazioni agricole,
+in vigore dal 1° gen. 2012 (RU 2011 5325).
 
 Ordinanza sul vino
 
@@ -1267,7 +1268,7 @@ Ordinanza sul vino
 
 3 Le quote del «contingent particulier» sono assegnate ogni anno per un volume di
 
-10 000 hl secondo il protocollo franco-svizzero dell’11 giugno 196522 concernente
+10 000 hl secondo il protocollo franco-svizzero dell’11 giugno 196523 concernente
 l’amministrazione di vini francesi destinati alla clientela particolare svizzera. Le
 importazioni non sono computate nel contingente doganale.
 Art. 46
@@ -1318,12 +1319,12 @@ Art. 49
 
 Diritto vigente: abrogazione
 
-L’ordinanza del 28 maggio 199723 sul controllo del commercio dei vini e
-l’ordinanza del 7 dicembre 199824 sul vino sono abrogate.
+L’ordinanza del 28 maggio 199724 sul controllo del commercio dei vini e
+l’ordinanza del 7 dicembre 199825 sul vino sono abrogate.
 
-22
 23
 24
+25
 
 RS 0.946.293.492.1
 [RU 1997 1182, 1999 303 n. I 9, 2002 1382, 2003 1761, 2004 4911, 2006 4705
@@ -1347,7 +1348,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 
 Ordinanza sul vino
 
-Allegato 125
+Allegato 126
 (art. 19 cpv. 1)
 
 Termini vinicoli specifici
@@ -1412,7 +1413,7 @@ Vino bianco a denominazione di origine controllata prodotto in Vallese, affinato
 la tradizione locale, elaborato con vini di uno o più vitigni,
 di diverse annate e con tendenza all’ossidazione.
 
-25
+26
 
 Nuovo testo giusta il n. II dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
 (RU 2010 733).
@@ -1500,7 +1501,7 @@ e la concentrazione sono vietati.
 
 Ordinanza sul vino
 
-Allegato 226
+Allegato 227
 (art. 21 cpv. 5)
 
 Tavola di conversione dei gradi Brix e dei gradi Oechslé
@@ -1770,7 +1771,7 @@ Temperatura di riferimento: 20 °C
 128.1
 129.1
 
-26
+27
 
 Nuovo testo giusta il n. II dell’O del 4 nov. 2009, in vigore dal 1° ago. 2010
 (RU 2010 733).
@@ -1781,7 +1782,7 @@ Nuovo testo giusta il n. II dell’O del 4 nov. 2009, in vigore dal 1° ago. 201
 
 Agricoltura
 
-Allegato 327
+Allegato 328
 (art. 23 cpv. 1 lett. b)
 
 Denominazioni tradizionali
@@ -1797,7 +1798,7 @@ Nostrano (TI e Mesolcina)
 Salvagnin (VD)
 Païen o Heida (VS)
 
-27
+28
 
 22
 
