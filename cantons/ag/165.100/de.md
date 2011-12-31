@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "165.100"
 title: "Gesetz über die Grundzüge des Personalrechts"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/837/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/840/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/234"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Grundzüge des Personalrechts (Personalgesetz,
 PersG)
-Vom 16. Mai 2000 (Stand 1. März 2010)
+Vom 16. Mai 2000 (Stand 1. Januar 2012)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 94 Abs. 1 der Kantonsverfassung,
@@ -39,11 +39,9 @@ Kantons;
 b)
 die Personalführung und die Personalentwicklung;
 c)
-die Umsetzung der Grundsätze der Gleichberechtigung und der
-Chancengleichheit der Mitarbeiterinnen und Mitarbeiter;
+die Umsetzung der Grundsätze der Gleichberechtigung und der Chancengleichheit der Mitarbeiterinnen und Mitarbeiter;
 d)
-die Realisierung der Partnerschaft zwischen dem Kanton und den
-Mitarbeiterinnen und Mitarbeitern;
+die Realisierung der Partnerschaft zwischen dem Kanton und den Mitarbeiterinnen und Mitarbeitern;
 e)
 die betriebliche Aus-, Fort- und Weiterbildung;
 f)
@@ -51,6 +49,7 @@ die Beschäftigung und Eingliederung von Menschen mit Behinderungen.
 
 1
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2000 S. 228
 
 1
@@ -60,42 +59,32 @@ AGS 2000 S. 228
 
 Er legt dem Grossen Rat das Leitbild mindestens einmal pro Amtsdauer zur
 Kenntnisnahme vor. Der Grosse Rat kann abweichende Vorstellungen formulieren
-und den Regierungsrat mit der Abklärung zusätzlicher Fragen beauftragen. 1)
+und den Regierungsrat mit der Abklärung zusätzlicher Fragen beauftragen. *
 
 § 3
 Arbeitsverhältnisse
-1
 Angestellte sind Mitarbeiterinnen und Mitarbeiter, deren Arbeitsverhältnis durch
-öffentlich-rechtlichen Anstellungsvertrag auf unbefristete oder befristete Dauer
-begründet wird. Befristete Anstellungsverhältnisse dürfen insgesamt höchstens
-5 Jahre dauern.
+öffentlich-rechtlichen Anstellungsvertrag auf unbefristete oder befristete Dauer begründet wird. Befristete Anstellungsverhältnisse dürfen insgesamt höchstens 5 Jahre
+dauern.
 2
 Beamtinnen und Beamte sind vom Volk oder vom Grossen Rat auf Amtsdauer
 gewählte Mitarbeiterinnen und Mitarbeiter. Die Einstellungsbedingungen können in
 diesen Fällen durch öffentlich-rechtlichen Vertrag oder durch Verfügung bestimmt
 werden.
 3
-Der Regierungsrat legt die bei Anstellungs- und Beamtenverhältnissen durch
-Verfügung zu regelnden Personal- und Lohnfragen fest, soweit diese nicht durch
-Dekret bestimmt sind.
+Der Regierungsrat legt die bei Anstellungs- und Beamtenverhältnissen durch Verfügung zu regelnden Personal- und Lohnfragen fest, soweit diese nicht durch Dekret
+bestimmt sind.
+1
+
 § 4
 Inhaltliche Ausgestaltung
-Der Regierungsrat erlässt ergänzende und vollziehende Vorschriften über die
-inhaltliche Ausgestaltung der Verträge und Verfügungen.
+Der Regierungsrat erlässt ergänzende und vollziehende Vorschriften über die inhaltliche Ausgestaltung der Verträge und Verfügungen.
 2
-Erweist es sich bei Anstellungsverhältnissen als sachlich notwendig, kann der
-Regierungsrat
-besondere
-Vorschriften
-festlegen,
-namentlich
-längere
-Kündigungsfristen, zusätzliche Treuepflichten oder die Möglichkeit von
-Disziplinarmassnahmen im Sinne von § 36.
+Erweist es sich bei Anstellungsverhältnissen als sachlich notwendig, kann der Regierungsrat besondere Vorschriften festlegen, namentlich längere Kündigungsfristen, zusätzliche Treuepflichten oder die Möglichkeit von Disziplinarmassnahmen im
+Sinne von § 36.
 3
-Die Minimalansprüche zum Schutz der Mitarbeiterinnen und Mitarbeiter
-entsprechen denjenigen des Schweizerischen Obligationenrechts 2) und sind in
-jedem Fall einzuhalten. Vorbehalten bleiben Bestimmungen in diesem Gesetz.
+Die Minimalansprüche zum Schutz der Mitarbeiterinnen und Mitarbeiter entsprechen denjenigen des Schweizerischen Obligationenrechts 1) und sind in jedem Fall
+einzuhalten. Vorbehalten bleiben Bestimmungen in diesem Gesetz.
 1
 
 § 5
@@ -105,34 +94,26 @@ Zuständigkeit fällt, mit Personalverbänden Gesamtarbeitsverträge für die ga
 Verwaltung oder für einzelne Berufs- oder Funktionsgruppen abschliessen.
 2
 Er kann die vereinbarten Bestimmungen für die den entsprechenden Verbänden
-nicht angeschlossenen Mitarbeiterinnen und Mitarbeiter im sachlichen
-Geltungsbereich der Gesamtarbeitsverträge verbindlich erklären.
+nicht angeschlossenen Mitarbeiterinnen und Mitarbeiter im sachlichen Geltungsbereich der Gesamtarbeitsverträge verbindlich erklären.
 3
-Die Bestimmungen der Gesamtarbeitsverträge werden zu Bestandteilen der
-einzelnen Anstellungsverhältnisse.
+Die Bestimmungen der Gesamtarbeitsverträge werden zu Bestandteilen der einzelnen Anstellungsverhältnisse.
+4
+Soweit der Inhalt der Gesamtarbeitsverträge und einer allfälligen allgemeinen Verbindlicherklärung den Kompetenzbereich des Regierungsrates überschreitet, bedarf
+es der vorgängigen Zustimmung des Grossen Rates.
 1
 
 1)
 
-2)
-
 2
 
-Fassung gemäss Gesetz über die Organisation des Grossen Rates und über den Verkehr
-zwischen dem Grossen Rat, dem Regierungsrat und dem Obergericht
-(Geschäftsverkehrsgesetz [GVG]) vom 11. Januar 2005, in Kraft seit 1. August 2005
-(AGS 2005 S. 210).
 SR 220
 
 165.100
-4
-
-Soweit der Inhalt der Gesamtarbeitsverträge und einer allfälligen allgemeinen
-Verbindlicherklärung den Kompetenzbereich des Regierungsrates überschreitet,
-bedarf es der vorgängigen Zustimmung des Grossen Rates.
 5
+
 In jedem Fall müssen sich die Gesamtarbeitsverträge im Rahmen von Gesetz und
 Dekret bewegen.
+
 § 6
 Zuständigkeiten
 Der Regierungsrat regelt die Zuständigkeiten, soweit nicht Gesetz oder Dekret
@@ -145,22 +126,18 @@ Arbeitsverhältnisses
 § 7
 Vorschriften des Obligationenrechts (OR)
 1
-Soweit dieses Gesetz nichts anderes bestimmt, gelten für den Abschluss eines
-befristeten oder unbefristeten Anstellungsverhältnisses, für die Probezeit, für die
-ordentliche Auflösung, für die fristlose Auflösung, für den Kündigungsschutz und
-für das Verfahren bei Entlassung ganzer Gruppen die Vorschriften von Art. 334–
-337d des Schweizerischen Obligationenrechts (Stand 1. Januar 1998; vgl. Anhang)
-als kantonales öffentliches Recht.
+Soweit dieses Gesetz nichts anderes bestimmt, gelten für den Abschluss eines befristeten oder unbefristeten Anstellungsverhältnisses, für die Probezeit, für die ordentliche Auflösung, für die fristlose Auflösung, für den Kündigungsschutz und für
+das Verfahren bei Entlassung ganzer Gruppen die Vorschriften von Art. 334–337d
+des Schweizerischen Obligationenrechts (Stand 1. Januar 1998; vgl. Anhang) als
+kantonales öffentliches Recht.
 § 8
 Inpflichtnahme
-1
-Mit der Unterzeichnung des Anstellungsvertrages verpflichten sich die
-Mitarbeiterinnen und Mitarbeiter auf Verfassung und Gesetz.
+Mit der Unterzeichnung des Anstellungsvertrages verpflichten sich die Mitarbeiterinnen und Mitarbeiter auf Verfassung und Gesetz.
 2
 Bei den Beamtinnen und Beamten erfolgt die Inpflichtnahme in mündlicher Form
-vor der Wahlbehörde, bei Volkswahlen vor der Aufsichtsbehörde. Für die
-Inpflichtnahmen vor dem Grossen Rat legt dieser die Form fest, für die übrigen
-Inpflichtnahmen der Regierungsrat.
+vor der Wahlbehörde, bei Volkswahlen vor der Aufsichtsbehörde. Für die Inpflichtnahmen vor dem Grossen Rat legt dieser die Form fest, für die übrigen Inpflichtnahmen der Regierungsrat.
+1
+
 § 9
 
 Auflösung des Anstellungsverhältnisses
@@ -175,27 +152,23 @@ bei Erreichen der durch Dekret festgelegten Altersgrenze;
 b)
 mit Ablauf eines befristeten Vertrages.
 3
-Bei unbefristeten Verträgen gelten für die ordentliche Kündigung folgende
-beidseitigen Mindestfristen:
+Bei unbefristeten Verträgen gelten für die ordentliche Kündigung folgende beidseitigen Mindestfristen:
 a)
 im ersten Anstellungsjahr 1 Monat;
 b)
 ab dem zweiten Anstellungsjahr 3 Monate.
+4
+Im Anstellungsvertrag kann eine längere Kündigungsfrist vereinbart werden.
 
 3
 
 165.100
-4
-
-Im Anstellungsvertrag kann eine längere Kündigungsfrist vereinbart werden.
-Werden aus organisatorischen oder wirtschaftlichen Gründen ganze
-Verwaltungseinheiten aufgehoben oder andere Umstrukturierungen vorgenommen,
-wird ein Sozialplan ausgearbeitet.
-
 5
 
+Werden aus organisatorischen oder wirtschaftlichen Gründen ganze Verwaltungseinheiten aufgehoben oder andere Umstrukturierungen vorgenommen, wird ein Sozialplan ausgearbeitet.
 § 10
 b) Ordentliche Kündigung
+1
 Die Kündigung durch den Kanton kann nur ausgesprochen werden, wenn sachlich
 zureichende Gründe vorliegen, namentlich:
 a)
@@ -206,20 +179,15 @@ und Erfahrungen entspricht;
 b)
 mangelnde Eignung für die im Anstellungsvertrag vereinbarte Arbeit;
 c)
-Mängel in der Leistung oder im Verhalten, die sich trotz schriftlicher
-Mahnung während der angesetzten Bewährungszeit fortsetzen;
+Mängel in der Leistung oder im Verhalten, die sich trotz schriftlicher Mahnung während der angesetzten Bewährungszeit fortsetzen;
 d)
-mangelnde Bereitschaft während oder nach der Bewährungszeit, die im
-Anstellungsvertrag vereinbarte Arbeit oder eine zumutbare andere Arbeit zu
-verrichten.
+mangelnde Bereitschaft während oder nach der Bewährungszeit, die im Anstellungsvertrag vereinbarte Arbeit oder eine zumutbare andere Arbeit zu verrichten.
 2
 Vorbehalten bleiben die verfassungsrechtlichen Grundsätze, namentlich das Verbot
 der Willkür, das Gebot von Treu und Glauben und der Grundsatz der rechtsgleichen
 Behandlung.
 3
 Die Kündigung durch den Kanton erfolgt mit schriftlicher Begründung.
-1
-
 § 11
 c) Fristlose Auflösung
 Als Grund für die fristlose Auflösung gilt für beide Parteien jeder Umstand, der
@@ -230,55 +198,41 @@ nach Schweizerischem Obligationenrecht als wichtig gilt.
 § 12
 Folgen bei Verletzung der Bestimmungen über die Auflösung
 Erweist sich eine Kündigung nachträglich als widerrechtlich, hat die Mitarbeiterin
-oder der Mitarbeiter Anspruch auf Entschädigung. Diese bemisst sich nach den
-Bestimmungen über die missbräuchliche Kündigung des Schweizerischen
-Obligationenrechts.
+oder der Mitarbeiter Anspruch auf Entschädigung. Diese bemisst sich nach den Bestimmungen über die missbräuchliche Kündigung des Schweizerischen Obligationenrechts.
 2
-Ein Anspruch auf Wiedereinstellung besteht nicht. 1)
+Ein Anspruch auf Wiedereinstellung besteht nicht. *
 1
 
 § 13
 Vorzeitiger Ruhestand
-1
 Das Dekret kann festlegen, dass Mitarbeiterinnen und Mitarbeiter vor Erreichen
 der Altersgrenze auf eigenes Gesuch hin oder auf Veranlassung des Kantons ganz
 oder teilweise in den vorzeitigen Ruhestand versetzt werden können.
-1)
-
-4
-
-Eingefügt durch Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 357).
-
-165.100
 2
-
 Bei Versetzung in den vorzeitigen Ruhestand mit oder ohne eigenes Gesuch kann
 eine dadurch bedingte Kürzung der ordentlichen Rentenansprüche der beruflichen
 Vorsorge ganz oder teilweise ausgeglichen werden.
 3
-Der Grosse Rat regelt die Voraussetzungen, die Höhe und die nähere
-Ausgestaltung der Leistungen.
+Der Grosse Rat regelt die Voraussetzungen, die Höhe und die nähere Ausgestaltung der Leistungen.
+1
 
+4
+
+165.100
 3. Rechte der Mitarbeiterinnen und Mitarbeiter
 § 14
 Schutz der Persönlichkeit
 1
-Der Kanton achtet und schützt die Persönlichkeit der Mitarbeiterinnen und
-Mitarbeiter.
+Der Kanton achtet und schützt die Persönlichkeit der Mitarbeiterinnen und Mitarbeiter.
 2
-Der Kanton und alle für ihn handelnden Stellen treffen die erforderlichen
-Massnahmen zum Schutz von Leben, Gesundheit und persönlicher Integrität der
-Mitarbeiterinnen und Mitarbeiter.
+Der Kanton und alle für ihn handelnden Stellen treffen die erforderlichen Massnahmen zum Schutz von Leben, Gesundheit und persönlicher Integrität der Mitarbeiterinnen und Mitarbeiter.
 3
 Mitarbeiterinnen und Mitarbeiter haben hinsichtlich ihrer Personendaten Anspruch
 auf Auskunft, Einsicht und Berichtigung im Rahmen der Datenschutzgesetzgebung.
 Die Daten dürfen nicht an Dritte oder an andere Behörden herausgegeben werden.
 4
-Im Umgang mit Personendaten gelten die Vorschriften des Gesetzes über die
-Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
-24. Oktober 2006 1). 2)
+Im Umgang mit Personendaten gelten die Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG) vom
+24. Oktober 2006 1). *
 § 15
 Schutz vor ungerechtfertigten Angriffen
 1
@@ -293,40 +247,35 @@ des Rechtsweges als notwendig erweist.
 Lohn
 1
 Der Anspruch auf Lohn, Lohnfortzahlungen, Entschädigungen und Vorsorgeleistungen richtet sich nach den Dekreten des Grossen Rates.
-
-1)
-2)
-
-SAR 150.700
-Fassung gemäss Ziff. II./5. des Gesetzes über die Information der Öffentlichkeit, den
-Datenschutz und das Archivwesen (IDAG) vom 24. Oktober 2006, in Kraft seit 1. Juli 2008
-(AGS 2008 S. 67).
-
-5
-
-165.100
 § 17
 Arbeitszeugnis
-1
 Die Mitarbeiterinnen und Mitarbeiter können jederzeit ein Zeugnis verlangen, das
 sich über Art und Dauer des Arbeitsverhältnisses sowie über Leistung und Verhalten
 ausspricht.
 2
-Auf Verlangen der Mitarbeiterinnen und Mitarbeiter hat sich das Zeugnis auf
-Angaben über Art und Dauer des Arbeitsverhältnisses zu beschränken.
+Auf Verlangen der Mitarbeiterinnen und Mitarbeiter hat sich das Zeugnis auf Angaben über Art und Dauer des Arbeitsverhältnisses zu beschränken.
+1
+
 § 18
 Mitarbeiterinnen- und Mitarbeitergespräch
 Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf periodische Gespräche
 über Leistung, Fähigkeiten, Eignung und Verhalten.
+
+1
+
+1)
+
+SAR 150.700
+
+5
+
+165.100
 2
-Die periodischen Gespräche bilden die Grundlage für Standortbestimmung,
-Beurteilung der Entwicklungsmöglichkeiten sowie Festlegung der Aus- und
-Weiterbildungsbedürfnisse.
+
+Die periodischen Gespräche bilden die Grundlage für Standortbestimmung, Beurteilung der Entwicklungsmöglichkeiten sowie Festlegung der Aus- und Weiterbildungsbedürfnisse.
 3
 Der wesentliche Inhalt der Gespräche ist in einem gemeinsam unterzeichneten,
 vertraulichen Kurzprotokoll festzuhalten.
-1
-
 § 19
 Betriebliche Bildung
 Der Regierungsrat schafft die Voraussetzungen für eine nachhaltige Personalentwicklung und regelt die entsprechende Aus-, Fort- und Weiterbildung.
@@ -338,9 +287,8 @@ Sozialkompetenz.
 
 § 20
 Einschränkung von verfassungsmässigen Rechten
-Wenn es deren Tätigkeit erfordert, kann der Regierungsrat für bestimmte
-Mitarbeiterinnen und Mitarbeiter oder für einzelne Gruppen in Abweichung vom
-Recht auf freien Wohnsitz ausnahmsweise eine Wohnsitzpflicht festlegen.
+Wenn es deren Tätigkeit erfordert, kann der Regierungsrat für bestimmte Mitarbeiterinnen und Mitarbeiter oder für einzelne Gruppen in Abweichung vom Recht auf
+freien Wohnsitz ausnahmsweise eine Wohnsitzpflicht festlegen.
 2
 Soweit es zur Aufrechterhaltung der öffentlichen Ordnung oder lebenswichtiger
 Dienstleistungen geboten ist, kann der Regierungsrat das Streikrecht beschränken
@@ -355,43 +303,37 @@ im Zusammenhang mit ihrer Aufgabenerfüllung erwachsen ist.
 2
 Für die Verjährungsfristen gilt § 31 Abs. 4.
 
-6
-
-165.100
 4. Pflichten der Mitarbeiterinnen und Mitarbeiter
 § 22
 Sorgfalts-, Interessenwahrungs- und Weiterbildungspflicht
 1
 Die Mitarbeiterinnen und Mitarbeiter haben die Rechte der Bevölkerung zu achten,
-die ihnen übertragenen Aufgaben sorgfältig, gewissenhaft und wirtschaftlich
-auszuführen und die Interessen des Kantons in guten Treuen zu wahren.
+die ihnen übertragenen Aufgaben sorgfältig, gewissenhaft und wirtschaftlich auszuführen und die Interessen des Kantons in guten Treuen zu wahren.
 2
 Sie haben sich persönlich um berufliche Weiterbildung zu bemühen.
+
+6
+
+165.100
 § 23
 Amtsgeheimnis
+1
 Die Mitarbeiterinnen und Mitarbeiter sind zur Verschwiegenheit verpflichtet über
-Angelegenheiten, die ihnen in amtlicher oder dienstlicher Stellung anvertraut
-worden sind oder die sie in dieser Stellung wahrgenommen haben und die ihrer
-besonderen Natur nach wegen höheren öffentlichen oder privaten Interessen nicht
-für Dritte bestimmt sind. Das Gleiche gilt zum Schutz von Persönlichkeitsrechten
-oder bei Vorliegen einer besonderen Vorschrift. Der Regierungsrat kann in
-einzelnen Fällen entsprechende Anordnungen treffen.
+Angelegenheiten, die ihnen in amtlicher oder dienstlicher Stellung anvertraut worden sind oder die sie in dieser Stellung wahrgenommen haben und die ihrer besonderen Natur nach wegen höheren öffentlichen oder privaten Interessen nicht für
+Dritte bestimmt sind. Das Gleiche gilt zum Schutz von Persönlichkeitsrechten oder
+bei Vorliegen einer besonderen Vorschrift. Der Regierungsrat kann in einzelnen
+Fällen entsprechende Anordnungen treffen.
 2
 Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 3
 Der Regierungsrat regelt die Entbindung vom Amtsgeheimnis.
 4
 Eine Verletzung des Amtsgeheimnisses liegt nicht vor, wenn schwerwiegende
-Missstände, nach Ausschöpfung des Dienstweges, der Präsidentin oder dem
-Präsidenten des Grossen Rates gemeldet werden.
-1
-
+Missstände, nach Ausschöpfung des Dienstweges, der Präsidentin oder dem Präsidenten des Grossen Rates gemeldet werden.
 § 24
 Annahme von Geschenken
-Die Mitarbeiterinnen und Mitarbeiter dürfen keine Geschenke oder andere
-Vergünstigungen, die im Zusammenhang mit dem Arbeitsverhältnis stehen oder
-stehen könnten, für sich oder für andere fordern, annehmen oder sich versprechen
-lassen.
+Die Mitarbeiterinnen und Mitarbeiter dürfen keine Geschenke oder andere Vergünstigungen, die im Zusammenhang mit dem Arbeitsverhältnis stehen oder stehen
+könnten, für sich oder für andere fordern, annehmen oder sich versprechen lassen.
 2
 Ausgenommen ist die Annahme von Höflichkeitsgeschenken von geringem Wert.
 1
@@ -399,8 +341,7 @@ Ausgenommen ist die Annahme von Höflichkeitsgeschenken von geringem Wert.
 § 25
 Arbeits- und Freizeit; Betriebszeit
 1
-Der Regierungsrat regelt die Arbeitszeit, Ferien, Ruhe- und Freizeit der
-Mitarbeiterinnen und Mitarbeiter sowie die Betriebszeit.
+Der Regierungsrat regelt die Arbeitszeit, Ferien, Ruhe- und Freizeit der Mitarbeiterinnen und Mitarbeiter sowie die Betriebszeit.
 2
 Massgebliche Kriterien für die Arbeitszeit sind namentlich
 a)
@@ -413,13 +354,8 @@ die personalpolitischen Ziele.
 3
 Die Mitarbeiterinnen und Mitarbeiter können auch ausserhalb der ordentlichen
 Betriebszeit und über die Sollarbeitszeit hinaus in Anspruch genommen werden,
-wenn es die Aufgabe erfordert und soweit es im Hinblick auf Gesundheit und
-familienrechtliche Verpflichtungen zumutbar ist.
-7
-
-165.100
+wenn es die Aufgabe erfordert und soweit es im Hinblick auf Gesundheit und familienrechtliche Verpflichtungen zumutbar ist.
 4
-
 Vorbehalten bleiben die bundesrechtlichen Minimalbestimmungen zum Schutz der
 Arbeitnehmerinnen und Arbeitnehmer.
 § 26
@@ -428,8 +364,13 @@ Zuweisung anderer Arbeit
 Den Mitarbeiterinnen und Mitarbeitern kann vorübergehend eine ihren Fähigkeiten
 entsprechende, zumutbare Arbeit zugewiesen werden, auch wenn diese nicht zu
 ihren ursprünglichen Aufgaben gemäss Anstellungsvertrag gehört.
+
+7
+
+165.100
 § 27
 Nebenbeschäftigungen
+1
 Nebenbeschäftigungen dürfen die Erfüllung der Pflichten aus dem Arbeitsverhältnis nicht beeinträchtigen.
 2
 Sie bedürfen der Bewilligung des zuständigen Departementes beziehungsweise des
@@ -442,13 +383,10 @@ die Nebenbeschäftigung entgeltlich ist und zusammen mit der Beschäftigung
 beim Kanton mehr als ein Vollpensum ergibt oder
 c)
 dafür Arbeitszeit in Anspruch genommen wird.
-1
-
 § 28
 Öffentliche Ämter
 Die Bewerbung für ein öffentliches Amt bedarf der Bewilligung des zuständigen
-Departementes beziehungsweise des Obergerichtes beziehungsweise des
-zuständigen Organs der selbstständigen Anstalt.
+Departementes beziehungsweise des Obergerichtes beziehungsweise des zuständigen Organs der selbstständigen Anstalt.
 2
 Die Bewilligung wird verbunden mit einer Regelung bezüglich Inanspruchnahme
 von Arbeitszeit, Kompensation beanspruchter Arbeitszeit und Verwendung von
@@ -462,27 +400,26 @@ Interessenkollision entstehen könnte.
 § 29
 Vertrauensärztliche Untersuchung
 1
-Die Mitarbeiterinnen und Mitarbeiter können in begründeten Fällen zu einer
-vertrauensärztlichen Untersuchung verpflichtet werden. Die Verpflichtung kann für
+Die Mitarbeiterinnen und Mitarbeiter können in begründeten Fällen zu einer vertrauensärztlichen Untersuchung verpflichtet werden. Die Verpflichtung kann für
 einzelne Personen oder für eine Berufs- oder Funktionsgruppe festgelegt werden.
 2
 Es müssen mehrere Ärztinnen und Ärzte wahlweise zur Verfügung stehen.
 § 30
 Geistiges Eigentum
 Für die Rechte an Erfindungen, gewerblichen Mustern und Modellen sowie an
-weiterem geistigen Eigentum gelten die Bestimmungen des Schweizerischen
-Obligationenrechts und der übrigen Bundesgesetzgebung.
+weiterem geistigen Eigentum gelten die Bestimmungen des Schweizerischen Obligationenrechts und der übrigen Bundesgesetzgebung.
+2
+Werke, die von Mitarbeiterinnen und Mitarbeitern in Erfüllung der dienstlichen
+Pflichten geschaffen werden, können vom Kanton im Rahmen der Urheberrechtsgesetzgebung des Bundes 1) entschädigungslos und ohne zeitliche und räumliche Beschränkung verwendet, verändert oder veräussert werden.
 1
+
+1)
 
 8
 
-165.100
-2
+SR 231.1
 
-Werke, die von Mitarbeiterinnen und Mitarbeitern in Erfüllung der dienstlichen
-Pflichten geschaffen werden, können vom Kanton im Rahmen der
-Urheberrechtsgesetzgebung des Bundes 1) entschädigungslos und ohne zeitliche und
-räumliche Beschränkung verwendet, verändert oder veräussert werden.
+165.100
 § 31
 Haftung
 1
@@ -508,11 +445,10 @@ Für die auf Amtsdauer gewählten Mitarbeiterinnen und Mitarbeiter entspricht di
 Dauer des Arbeitsverhältnisses der jeweiligen Amtsperiode.
 2
 Soweit Verfassung, Gesetz oder ein darauf gestütztes Dekret keine abweichende
-Regelung vorsehen, beginnt die ordentliche Amtsperiode am 1. Oktober desjenigen
-Jahres, in dem die Amtsperiode des Grossen Rates und des Regierungsrates beginnt.
+Regelung vorsehen, beginnt die ordentliche Amtsperiode 24 Monate nach derjenigen
+des Grossen Rates und des Regierungsrates. *
 3
-Für die vom Volk gewählten Mitarbeiterinnen und Mitarbeiter beginnt die
-Amtsperiode mit derjenigen des Grossen Rates.
+Für die vom Volk gewählten Mitarbeiterinnen und Mitarbeiter beginnt die Amtsperiode mit derjenigen des Grossen Rates.
 § 33
 Beendigung mit Ablauf der Amtsdauer
 Das Beamtenverhältnis endet ohne weiteres mit Ablauf der Amtsperiode.
@@ -527,25 +463,23 @@ der Aufsichtsbehörde mit einer angemessenen Frist entlassen werden.
 
 1
 
-1)
-
-SR 231.1
-
-9
-
-165.100
 § 35
 Beendigung aus wichtigen Gründen
-1
 Die Aufsichtsbehörde kann das Arbeitsverhältnis in folgenden Fällen vor Ablauf
 der Amtsperiode auflösen:
 a)
 mit Ansetzung einer Übergangsfrist bei Wegfall der Stelle,
 b)
-fristlos bei Vorliegen eines wichtigen Grundes gemäss Schweizerischem
-Obligationenrecht.
+fristlos bei Vorliegen eines wichtigen Grundes gemäss Schweizerischem Obligationenrecht.
+
+1
+
+9
+
+165.100
 § 36
 Disziplinarmassnahmen
+1
 Bei pflicht- oder vorschriftswidrigem Verhalten oder wenn eine vorausgegangene
 Mahnung erfolglos war, stehen der Aufsichtsbehörde folgende Disziplinarmassnahmen zur Verfügung:
 a)
@@ -560,53 +494,38 @@ werden.
 3
 Ist ein Disziplinarverfahren eingeleitet, kann in schwerwiegenden Fällen während
 dessen Dauer eine vorsorgliche Sistierung in der Amtstätigkeit angeordnet werden.
-1
 
 6. Rechtsschutz
 § 37
-Schlichtungsverfahren 1)
+Schlichtungsverfahren *
 1
 Vor Einreichung einer gerichtlichen Klage nach § 39 oder einer Beschwerde nach
 § 40 sind alle Streitigkeiten, einschliesslich derjenigen nach Bundesgesetz über die
 Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März
-1995 2), der Schlichtungskommission vorzulegen. Bei Verfügungen und
-Vertragsauflösungen ist eine Frist von 30 Tagen nach Zustellung einzuhalten. 3)
+1995 1), der Schlichtungskommission vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist von 30 Tagen nach Zustellung einzuhalten. *
 2
-Die Schlichtungskommission gibt eine Empfehlung ab. Innert 30 Tagen nach
-Zustellung der Empfehlung stellt die zuständige Stelle einen neuen Entscheid zu.
-Die betroffene Person kann innert 30 Tagen eine gerichtliche Klage nach § 39
-einreichen beziehungsweise gerichtliche Beschwerde nach § 40 führen. Der
-Klageanspruch verwirkt 6 Monate ab Zustellung des neuen Entscheids. 4)
+Die Schlichtungskommission gibt eine Empfehlung ab. Innert 30 Tagen nach Zustellung der Empfehlung stellt die zuständige Stelle einen neuen Entscheid zu. Die
+betroffene Person kann innert 30 Tagen eine gerichtliche Klage nach § 39 einreichen
+beziehungsweise gerichtliche Beschwerde nach § 40 führen. Der Klageanspruch
+verwirkt 6 Monate ab Zustellung des neuen Entscheids. *
+3
+Die Schlichtungskommission besteht aus mindestens einer unabhängigen, nicht
+beim Kanton in einem Arbeitsverhältnis stehenden Person und zwei weiteren Mitgliedern sowie zwei bis sechs Ersatzpersonen. Sie wird im Einvernehmen mit dem
+Obergericht und nach Anhörung der Personalverbände und der Arbeitgeber gewählt.
+Beide Geschlechter müssen genügend vertreten sein. Der Regierungsrat regelt das
+Verfahren. *
+§ 38 *
+
 1)
-
-2)
-3)
-
-4)
 
 10
 
-Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember
-2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
+…
+
 SR 151.1
-Fassung gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 357).
-Fassung gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 357).
 
 165.100
-3
 
-Die Schlichtungskommission besteht aus mindestens einer unabhängigen, nicht
-beim Kanton in einem Arbeitsverhältnis stehenden Person und zwei weiteren
-Mitgliedern sowie zwei bis sechs Ersatzpersonen. Sie wird im Einvernehmen mit
-dem Obergericht und nach Anhörung der Personalverbände und der Arbeitgeber
-gewählt. Beide Geschlechter müssen genügend vertreten sein. Der Regierungsrat
-regelt das Verfahren. 1)
-
-§ 38 2) ...
 § 39
 Gerichtliche Klage
 1
@@ -617,8 +536,8 @@ vertragliche Streitigkeiten aus dem Arbeitsverhältnis,
 b)
 Schadenersatzforderungen des Kantons gegen seine Mitarbeiterinnen und
 Mitarbeiter und dieser gegen den Kanton,
-c) 3) ...
-§ 40 4) Gerichtliche Beschwerde
+c) * …
+§ 40 * Gerichtliche Beschwerde
 1
 Gegen Verfügungen in Personal- und Lohnfragen kann nach durchgeführtem
 Schlichtungsverfahren beim Personalrekursgericht Beschwerde erhoben werden. Die
@@ -627,7 +546,7 @@ Frist beträgt 30 Tage ab Zustellung des neuen Entscheids.
 Verfahrenskosten
 Das Schlichtungsverfahren ist kostenlos. Im Übrigen gelten die Bestimmungen des
 Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 9. Juli 1968 5).
+vom 9. Juli 1968 1).
 
 1
 
@@ -635,46 +554,15 @@ vom 9. Juli 1968 5).
 Personalrekursgericht
 Der Grosse Rat wählt das Personalrekursgericht. Es besteht aus einer Präsidentin
 oder einem Präsidenten, zwei Mitgliedern und zwei Ersatzpersonen.
-
-1
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-
-Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember
-2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
-Aufgehoben durch Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 357).
-Aufgehoben durch Ziff. II./2. des Haftungsgesetzes (HG) vom 24. März 2009, in Kraft seit
-1. März 2010 (AGS 2010 S. S. 17).
-Fassung gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 357).
-Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 4. Dezember 2008, SAR 271.200
-
-11
-
-165.100
 2
-
-Für die Organisation und das Verfahren sind die für das Verwaltungsgericht
-geltenden Vorschriften anwendbar, soweit keine abweichenden Vorschriften
-bestehen. Die Rüge der Unangemessenheit ist zulässig. 1)
+Für die Organisation und das Verfahren sind die für das Verwaltungsgericht geltenden Vorschriften anwendbar, soweit keine abweichenden Vorschriften bestehen.
+Die Rüge der Unangemessenheit ist zulässig. *
 3
-In allen Streitsachen müssen beide Geschlechter mit mindestens einer Person
-vertreten sein.
+In allen Streitsachen müssen beide Geschlechter mit mindestens einer Person vertreten sein.
 4
 Die Entscheide des Rekursgerichts sind endgültig im Sinne der letzten kantonalen
 Instanz.
+1
 
 7. Mitwirkungsrechte
 § 43
@@ -682,61 +570,49 @@ Information und Mitsprache
 1
 Vor dem Erlass und vor der Änderung von Bestimmungen des Personal- und
 Lohnrechts ist dem Personal die Möglichkeit einer Stellungnahme zu geben.
-2
-Die Vorgesetzten informieren das Personal nach Möglichkeit im Voraus über
-Entwicklungen und Vorhaben, die für seine Tätigkeit oder seine Stellung von
-Bedeutung sind.
-3
-Der Regierungsrat regelt das Recht auf Information und die Mitwirkungsrechte der
-Mitarbeiterinnen und Mitarbeiter in Fragen der Arbeitssicherheit und des
-Gesundheitsschutzes.
-§ 44
-Personalkommission
-1
-Das Personal kann eine Personalkommission bilden, in der das Personal der
-Departemente beziehungsweise des Obergerichtes beziehungsweise der
-selbstständigen Anstalten gleichmässig vertreten sein soll. Für die Zusammenarbeit
-zwischen Personalkommission und Kanton gelten die entsprechenden
-Bestimmungen des Bundesgesetzes über die Information und Mitsprache der
-Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz) vom
-17. Dezember 1993 2) sinngemäss.
-2
-Die Personalkommission nimmt gegenüber dem Kanton die gemeinsamen
-Interessen der Mitarbeiterinnen und Mitarbeiter wahr. Besondere Mitwirkungsrechte
-stehen ihr in Fragen der Arbeitssicherheit und des Gesundheitsschutzes sowie bei
-Entlassung ganzer Gruppen gemäss Art. 335d–335g des Schweizerischen
-Obligationenrechts (Stand 1. Januar 1998; vgl. Anhang) zu.
-3
-Grösse, Zusammensetzung und Wahlverfahren richten sich nach den
-Bestimmungen des Mitwirkungsgesetzes.
 
 1)
 
-2)
+Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
+vom 4. Dezember 2008 (SAR 271.200)
+
+11
+
+165.100
+2
+
+Die Vorgesetzten informieren das Personal nach Möglichkeit im Voraus über Entwicklungen und Vorhaben, die für seine Tätigkeit oder seine Stellung von Bedeutung sind.
+3
+Der Regierungsrat regelt das Recht auf Information und die Mitwirkungsrechte der
+Mitarbeiterinnen und Mitarbeiter in Fragen der Arbeitssicherheit und des Gesundheitsschutzes.
+§ 44
+Personalkommission
+1
+Das Personal kann eine Personalkommission bilden, in der das Personal der Departemente beziehungsweise des Obergerichtes beziehungsweise der selbstständigen
+Anstalten gleichmässig vertreten sein soll. Für die Zusammenarbeit zwischen Personalkommission und Kanton gelten die entsprechenden Bestimmungen des Bundesgesetzes über die Information und Mitsprache der Arbeitnehmerinnen und Arbeitnehmer in den Betrieben (Mitwirkungsgesetz) vom 17. Dezember 1993 1) sinngemäss.
+2
+Die Personalkommission nimmt gegenüber dem Kanton die gemeinsamen Interessen der Mitarbeiterinnen und Mitarbeiter wahr. Besondere Mitwirkungsrechte stehen
+ihr in Fragen der Arbeitssicherheit und des Gesundheitsschutzes sowie bei Entlassung ganzer Gruppen gemäss Art. 335d–335g des Schweizerischen Obligationenrechts (Stand 1. Januar 1998; vgl. Anhang) zu.
+3
+Grösse, Zusammensetzung und Wahlverfahren richten sich nach den Bestimmungen des Mitwirkungsgesetzes.
+§ 45
+Personalverbände
+Der Regierungsrat anerkennt Personal- oder Berufsverbände, die einen erheblichen
+Teil des kantonalen Personals oder ihrer Berufsgruppe dauernd vertreten, als Verhandlungspartner in personalpolitischen Fragen.
+2
+Den Verbänden sind die gleichen Vernehmlassungsmöglichkeiten wie dem Personal (§ 43 Abs. 1) zu gewähren. Zudem sind sie vor wichtigen Veränderungen in der
+Verwaltungsorganisation und bei grossen Stellenverschiebungen rechtzeitig zu informieren.
+3
+Die Verbände sind zur Vertretung ihrer Mitglieder im Rechtsmittelverfahren berechtigt.
+1
+
+1)
 
 12
 
-Fassung gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 357).
 SR 822.14
 
 165.100
-§ 45
-Personalverbände
-1
-Der Regierungsrat anerkennt Personal- oder Berufsverbände, die einen erheblichen
-Teil des kantonalen Personals oder ihrer Berufsgruppe dauernd vertreten, als
-Verhandlungspartner in personalpolitischen Fragen.
-2
-Den Verbänden sind die gleichen Vernehmlassungsmöglichkeiten wie dem
-Personal (§ 43 Abs. 1) zu gewähren. Zudem sind sie vor wichtigen Veränderungen
-in der Verwaltungsorganisation und bei grossen Stellenverschiebungen rechtzeitig
-zu informieren.
-3
-Die Verbände sind zur Vertretung ihrer Mitglieder im Rechtsmittelverfahren
-berechtigt.
-
 8. Besondere Bestimmungen
 § 46
 Selbstständige kantonale Anstalten
@@ -744,46 +620,27 @@ Selbstständige kantonale Anstalten
 Das oberste Organ einer selbstständigen Anstalt kann in einem Reglement, das der
 Genehmigung durch den Regierungsrat unterliegt, vom Personalgesetz abweichende
 Bestimmungen festlegen oder das Privatrecht für anwendbar erklären. Dabei ist das
-Gebot der Rechtsgleichheit zu beachten und ein genügender Rechtsschutz
-sicherzustellen. Die Minimalvorschriften des Schweizerischen Obligationenrechts
-dürfen nicht zu Ungunsten der Mitarbeiterinnen und Mitarbeiter unterschritten
-werden.
+Gebot der Rechtsgleichheit zu beachten und ein genügender Rechtsschutz sicherzustellen. Die Minimalvorschriften des Schweizerischen Obligationenrechts dürfen
+nicht zu Ungunsten der Mitarbeiterinnen und Mitarbeiter unterschritten werden.
 2
 Soweit öffentliches Recht anwendbar erklärt wird, gelten die Bestimmungen über
 das gerichtliche Klage- und Beschwerdeverfahren gemäss §§ 39 und 40. Die Frist
 für die Beschwerde an das Personalrekursgericht beträgt 30 Tage nach Zustellung
-des Entscheids des letztinstanzlich zuständigen Anstaltsorgans. 1)
+des Entscheids des letztinstanzlich zuständigen Anstaltsorgans. *
 § 47
 Weitere diesem Gesetz unterstehende Personen
+Andere Mitarbeiterinnen und Mitarbeiter von Gemeinden oder anderen öffentlichrechtlichen Körperschaften, soweit sie vom Kanton direkt entlöhnt werden, unterstehen diesem Gesetz insoweit, als es zur Anwendung des Lohnrechts notwendig ist
+und nicht Spezialgesetze besondere Vorschriften enthalten. *
+
 1
-Andere Mitarbeiterinnen und Mitarbeiter von Gemeinden oder anderen öffentlichrechtlichen Körperschaften, soweit sie vom Kanton direkt entlöhnt werden,
-unterstehen diesem Gesetz insoweit, als es zur Anwendung des Lohnrechts
-notwendig ist und nicht Spezialgesetze besondere Vorschriften enthalten. 2)
 
-1)
+§ 48 *
 
-2)
-
-Fassung gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 357).
-Fassung gemäss Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember
-2002, in Kraft seit 1. Januar 2005 (AGS 2004 S. 159).
-
-13
-
-165.100
-§ 48 1) Rechtsschutz für Personal von Gemeinden und anderen öffentlichrechtlichen Körperschaften
+Rechtsschutz für Personal von Gemeinden und anderen öffentlichrechtlichen Körperschaften
 1
-Bei Streitigkeiten aus einem öffentlich-rechtlichen Arbeitsverhältnis von
-Gemeinden,
-Gemeindeverbänden
-oder
-anderen
-öffentlich-rechtlichen
-Körperschaften mit Ausnahme der Landeskirchen gelten die Bestimmungen über
-das gerichtliche Klage- und Beschwerdeverfahren gemäss §§ 39 und 40. Das
-Schlichtungsverfahren nach § 37 entfällt.
+Bei Streitigkeiten aus einem öffentlich-rechtlichen Arbeitsverhältnis von Gemeinden, Gemeindeverbänden oder anderen öffentlich-rechtlichen Körperschaften mit
+Ausnahme der Landeskirchen gelten die Bestimmungen über das gerichtliche Klageund Beschwerdeverfahren gemäss §§ 39 und 40. Das Schlichtungsverfahren nach
+§ 37 entfällt.
 2
 Die Frist für die Beschwerde an das Personalrekursgericht beträgt 30 Tage nach
 Zustellung des Entscheids des letztinstanzlich zuständigen Organs der Gemeinde
@@ -796,67 +653,40 @@ anwendbar.
 § 49
 Publikation und Inkrafttreten
 1
-Dieses Gesetz wird nach Annahme durch das Volk in der Gesetzessammlung
-publiziert und vom Regierungsrat in Kraft gesetzt.
-§ 50
-Aufhebung und Anpassung geltenden Rechts
-Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a)
-die §§ 1–17 und § 34 des Dekrets über das Dienstverhältnis und die
-Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 2),
-unter Vorbehalt von § 51 Abs. 5;
-b)
-das
-Gesetz
-über
-Teuerungszulagen
-an
-Rentenbezüger
-der
-Beamtenpensionskasse vom 10. Juli 1961 3);
-c)
-§ 40 des Schulgesetzes vom 17. März 1981 4);
-d)
-§ 3 des Gesetzes über die Organisation der Kantonspolizei vom 8. März
-1955 5).
-1
+Dieses Gesetz wird nach Annahme durch das Volk in der Gesetzessammlung publiziert und vom Regierungsrat in Kraft gesetzt.
 
-1)
-
-2)
-3)
-4)
-
-5)
-
-14
-
-Fassung gemäss Ziff. II./7. des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, in Kraft seit 1. Januar
-2009 (AGS 2008 S. 357).
-AGS Bd. 7 S. 728; aufgehoben (AGS 1999 S. 408)
-AGS Bd. 5 S. 216
-AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142; 1997 S. 283;
-1998 S. 175, 191; 1999 S. 119 (SAR 401.100)
-AGS Bd. 4 S. 260; aufgehoben (AGS 2006 S. 96)
+13
 
 165.100
+§ 50
+Aufhebung und Anpassung geltenden Rechts
+1
+Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
+a)
+die §§ 1–17 und § 34 des Dekrets über das Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November 1971 1), unter
+Vorbehalt von § 51 Abs. 5;
+b)
+das Gesetz über Teuerungszulagen an Rentenbezüger der Beamtenpensionskasse vom 10. Juli 1961 2);
+c)
+§ 40 des Schulgesetzes vom 17. März 1981 3);
+d)
+§ 3 des Gesetzes über die Organisation der Kantonspolizei vom 8. März
+1955 4).
 2
-
 Das Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
-VRPG) vom 9. Juli 1968 1) wird wie folgt geändert:
+VRPG) vom 9. Juli 1968 5) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 3
 Das Gerichtsorganisationsgesetz (Gesetz über die Organisation der ordentlichen
-richterlichen Behörden, GOG) vom 11. Dezember 1984 2) wird wie folgt geändert:
+richterlichen Behörden, GOG) vom 11. Dezember 1984 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 4
 Das Gesetz über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember
-1978 3) wird wie folgt geändert:
+1978 7) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 5
 Das Gesetz über die Gebäudeversicherung (Gebäudeversicherungsgesetz, GebVG)
-vom 15. Januar 1934 4) wird wie folgt geändert:
+vom 15. Januar 1934 8) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 6
 Anpassungen oder Aufhebungen von Dekreten und Verordnungen im Rahmen des
@@ -866,18 +696,6 @@ Vollzugs haben innerhalb von 6 Monaten zu erfolgen.
 Im Zeitpunkt des Inkrafttretens bestehende und nach diesem Gesetz nicht mehr
 vorgesehene Beamtenverhältnisse laufen am 31. März 2001 aus. Sie werden auf den
 1. April 2001 durch Anstellungsverhältnisse nach diesem Gesetz abgelöst.
-2
-Soweit die bestehenden durch neue Beamtenverhältnisse abgelöst werden, gilt
-zunächst für die bisherigen Amtsinhaberinnen und -inhaber eine Verlängerung der
-Amtsperiode bis 30. September 2001. Anschliessend beginnt die erste ordentliche
-Amtsperiode nach neuem Recht.
-3
-Im Zeitpunkt des Inkrafttretens bestehende Lehr- und Praktikumsverhältnisse
-werden vom neuen Recht nicht betroffen.
-4
-Im Zeitpunkt des Inkrafttretens bestehende Anstellungsverhältnisse sowie andere
-besondere Arbeitsverhältnisse nach altem Recht sind spätestens bis 1. April 2001
-durch Anstellungsverträge nach neuem Recht zu ersetzen.
 1
 
 1)
@@ -885,22 +703,46 @@ durch Anstellungsverträge nach neuem Recht zu ersetzen.
 3)
 
 4)
+5)
+6)
+7)
 
+8)
+
+14
+
+AGS Bd. 7 S. 728; aufgehoben (AGS 1999 S. 408)
+AGS Bd. 5 S. 216
+AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142; 1997 S. 283;
+1998 S. 175, 191; 1999 S. 119 (SAR 401.100)
+AGS Bd. 4 S. 260; aufgehoben (AGS 2006 S. 96)
 AGS Bd. 7 S. 199; aufgehoben (AGS 2008 S. 375)
 AGS Bd. 12 S. 273; 1997 S. 352 (SAR 155.100)
 AGS Bd. 10 S. 169, 214; Bd. 11 S. 216; Bd. 12 S. 685; Bd. 14 S. 189, 508; 1997 S. 349
 (SAR 171.100)
 AGS Bd. 2 S. 509; aufgehoben (AGS 2007 S. 156)
 
-15
-
 165.100
-5
+2
 
-Für die Übergangszeit bis 30. September 2001 gelten für altrechtliche
-Beamtenverhältnisse die bisherigen §§ 1–17 und § 34 des Dekrets über das
-Dienstverhältnis und die Besoldung der Staatsbeamten (Besoldungsdekret) vom
-24. November 1971 1).
+Soweit die bestehenden durch neue Beamtenverhältnisse abgelöst werden, gilt
+zunächst für die bisherigen Amtsinhaberinnen und -inhaber eine Verlängerung der
+Amtsperiode bis 30. September 2001. Anschliessend beginnt die erste ordentliche
+Amtsperiode nach neuem Recht.
+3
+Im Zeitpunkt des Inkrafttretens bestehende Lehr- und Praktikumsverhältnisse werden vom neuen Recht nicht betroffen.
+4
+Im Zeitpunkt des Inkrafttretens bestehende Anstellungsverhältnisse sowie andere
+besondere Arbeitsverhältnisse nach altem Recht sind spätestens bis 1. April 2001
+durch Anstellungsverträge nach neuem Recht zu ersetzen.
+5
+Für die Übergangszeit bis 30. September 2001 gelten für altrechtliche Beamtenverhältnisse die bisherigen §§ 1–17 und § 34 des Dekrets über das Dienstverhältnis
+und die Besoldung der Staatsbeamten (Besoldungsdekret) vom 24. November
+1971 1).
+6
+Die am 1. Oktober 2013 beginnende Amtsperiode der in § 32 Abs. 2 genannten
+Personen wird um 15 Monate bis 31. Dezember 2018 verlängert. Die nachfolgende
+vierjährige Amtsperiode beginnt am 1. Januar 2019. *
 
 Aarau, 16. Mai 2000
 
@@ -917,9 +759,199 @@ VRPG), 50 Abs. 3 (Änderung der §§ 40 und 62 GOG) sowie 51 Abs. 1, 3 und 4:
 
 1)
 
+AGS. Bd. 7 S. 728; aufgehoben (AGS 1999 S. 408)
+
+15
+
+165.100
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+17.12.2002
+17.12.2002
+17.12.2002
+11.01.2005
+24.10.2006
+04.12.2007
+04.12.2007
+04.12.2007
+04.12.2007
+04.12.2007
+04.12.2007
+04.12.2007
+04.12.2007
+24.03.2009
+03.05.2011
+03.05.2011
+
 16
 
-AGS. Bd. 7 S. 728; aufgehoben (AGS 1999 S. 408)
+Inkrafttreten
+01.01.2005
+01.01.2005
+01.01.2005
+01.08.2005
+01.07.2008
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.03.2010
+01.01.2012
+01.01.2012
+
+Element
+§ 37
+§ 37 Abs. 3
+§ 47 Abs. 1
+§ 2 Abs. 2
+§ 14 Abs. 4
+§ 12 Abs. 2
+§ 37 Abs. 1
+§ 37 Abs. 2
+§ 38
+§ 40
+§ 42 Abs. 2
+§ 46 Abs. 2
+§ 48
+§ 39 Abs. 1, lit. c)
+§ 32 Abs. 2
+§ 51 Abs. 6
+
+Änderung
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+aufgehoben
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 2004 S. 159
+AGS 2004 S. 159
+AGS 2004 S. 159
+AGS 2005 S. 210
+AGS 2008 S. 67
+AGS 2008 S. 357
+AGS 2008 S. 357
+AGS 2008 S. 357
+AGS 2008 S. 357
+AGS 2008 S. 357
+AGS 2008 S. 357
+AGS 2008 S. 357
+AGS 2008 S. 357
+AGS 2010 S. S. 17
+AGS 2011/6-5
+AGS 2011/6-5
+
+165.100
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 2 Abs. 2
+§ 12 Abs. 2
+§ 14 Abs. 4
+§ 32 Abs. 2
+§ 37
+§ 37 Abs. 1
+§ 37 Abs. 2
+§ 37 Abs. 3
+§ 38
+§ 39 Abs. 1, lit. c)
+§ 40
+§ 42 Abs. 2
+§ 46 Abs. 2
+§ 47 Abs. 1
+§ 48
+§ 51 Abs. 6
+
+Beschluss
+11.01.2005
+04.12.2007
+24.10.2006
+03.05.2011
+17.12.2002
+04.12.2007
+04.12.2007
+17.12.2002
+04.12.2007
+24.03.2009
+04.12.2007
+04.12.2007
+04.12.2007
+17.12.2002
+04.12.2007
+03.05.2011
+
+Inkrafttreten
+01.08.2005
+01.01.2009
+01.07.2008
+01.01.2012
+01.01.2005
+01.01.2009
+01.01.2009
+01.01.2005
+01.01.2009
+01.03.2010
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2005
+01.01.2009
+01.01.2012
+
+Änderung
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+eingefügt
+
+AGS Fundstelle
+AGS 2005 S. 210
+AGS 2008 S. 357
+AGS 2008 S. 67
+AGS 2011/6-5
+AGS 2004 S. 159
+AGS 2008 S. 357
+AGS 2008 S. 357
+AGS 2004 S. 159
+AGS 2008 S. 357
+AGS 2010 S. S. 17
+AGS 2008 S. 357
+AGS 2008 S. 357
+AGS 2008 S. 357
+AGS 2004 S. 159
+AGS 2008 S. 357
+AGS 2011/6-5
+
+17
 
 Anhang
 
