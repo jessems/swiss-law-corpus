@@ -1,125 +1,194 @@
 ---
 jurisdiction: "OW"
 number: "641.422"
-title: "Ausführungsbestimmungen über die Beseitigung der Folgen der kalten Progression"
+title: "Ausführungsbestimmungen über den Steuerstrategieausgleich 2012 bis 2015"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/67213/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/67216/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13096"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-641.422
-Ausführungsbestimmungen
-über die Beseitigung der Folgen der kalten
-Progression
-vom 4. Februar 20031
+Ausführungsbestimmungen über den Steuerstrategieausgleich 2012 bis 2015
+
+vom 22. November 20111
 
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 59 Absatz 2 und Artikel 165 Absatz 2 des Steuergesetzes vom 30. Oktober 19942 sowie Artikel 37 Buchstabe d der Vollziehungsverordnung zum Steuergesetz vom 18. November 19943,
+
+gestützt auf Artikel 318a Abs. 3 des Steuergesetzes vom 30. Oktober 19942,
+
 beschliesst:
 
-I.
-Die Frankenbeträge in den nachstehenden Artikeln des Steuergesetzes
-(StG) vom 30. Oktober 19944 werden mit Wirkung ab der Steuerperiode
-2003 wie folgt neu festgesetzt:
-Art. 35 Abs. 1 Bst. g
-Abzug für Einlagen, Prämien und Beiträge für Lebens-,
-Kranken- und Unfallversicherungen:
-Ehepaare
-Übrige Steuerpflichtige
-Pro Kind
+###### Art. 1 Steuerstrategieausgleich a. maximale Beiträge
 
-Fr.
-3 540.–
-1 770.–
-520.–
+Der Kanton leistet zur Minderung der Steuerausfälle der Gemeinden in den Jahren 2012 bis 2015 folgende maximale jährliche Beiträge an die Gemeinwesen:
 
-Art. 35 Abs. 2
-Abzug für Ehegatten
+|  |  | Jahr | Fr. |
+|---|---|---|---|
+| a. | Gemeinde Sarnen |  |  |
+|  | – Einwohnergemeinde | 2012 | 880 000 |
+|  |  | 2013 | 660 000 |
+|  |  | 2014 | 440 000 |
+|  |  | 2015 | 220 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 90 000 |
+|  |  | 2013 | 68 000 |
+|  |  | 2014 | 45 000 |
+|  |  | 2015 | 23 000 |
+| b. | Gemeinde Kerns |  |  |
+|  | – Einwohnergemeinde | 2012 | 650 000 |
+|  |  | 2013 | 488 000 |
+|  |  | 2014 | 325 000 |
+|  |  | 2015 | 163 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 75 000 |
+|  |  | 2013 | 56 000 |
+|  |  | 2014 | 38 000 |
+|  |  | 2015 | 19 000 |
+| c. | Gemeinde Sachseln |  |  |
+|  | – Einwohnergemeinde | 2012 | 490 000 |
+|  |  | 2013 | 368 000 |
+|  |  | 2014 | 245 000 |
+|  |  | 2015 | 123 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 60 000 |
+|  |  | 2013 | 45 000 |
+|  |  | 2014 | 30 000 |
+|  |  | 2015 | 15 000 |
 
-1 670.–
+| d. | Gemeinde Alpnach |  |  |
+|---|---|---|---|
+|  | – Einwohnergemeinde | 2012 | 560 000 |
+|  |  | 2013 | 420 000 |
+|  |  | 2014 | 280 000 |
+|  |  | 2015 | 140 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 70 000 |
+|  |  | 2013 | 53 000 |
+|  |  | 2014 | 35 000 |
+|  |  | 2015 | 18 000 |
+| e. | Gemeinde Giswil |  |  |
+|  | – Einwohnergemeinde | 2012 | 470 000 |
+|  |  | 2013 | 353 000 |
+|  |  | 2014 | 235 000 |
+|  |  | 2015 | 118 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 55 000 |
+|  |  | 2013 | 41 000 |
+|  |  | 2014 | 28 000 |
+|  |  | 2015 | 14 000 |
+| f. | Gemeinde Lungern |  |  |
+|  | – Einwohnergemeinde | 2012 | 265 000 |
+|  |  | 2013 | 199 000 |
+|  |  | 2014 | 133 000 |
+|  |  | 2015 | 66 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 30 000 |
+|  |  | 2013 | 23 000 |
+|  |  | 2014 | 15 000 |
+|  |  | 2015 | 8 000 |
+| g. | Einwohnergemeinde Engelberg | 2012 | 380 000 |
+|  |  | 2013 | 285 000 |
+|  |  | 2014 | 190 000 |
+|  |  | 2015 | 95 000 |
+| h. | Evangelisch-reformierte | 2012 | 25 000 |
+|  | Kirchgemeinden Obwalden | 2013 | 19 000 |
+|  |  | 2014 | 13 000 |
+|  |  | 2015 | 6 000 |
 
-Art. 37 Abs. 1
-Abzüge vom Reineinkommen:
-Bst.a
+###### Art. 2 b. Voraussetzung
 
-Ehepaare und Personen, die allein mit Kindern oder
-Unterstützungspflichtigen im gleichen Haushalt leben:
-mindestens
-höchstens
+1 Die in Art. 1 dieser Ausführungsbestimmungen aufgeführten Beiträge kommen zur Auszahlung, sofern der Steuerertrag des Gemeinwesens unter der in Absatz 2 genannten Limite liegt. Es wird dabei soviel ausbezahlt, bis der in Absatz 2 genannte Beitrag erreicht wird, höchstens jedoch der in Art. 1 dieser Ausführungsbestimmungen aufgeführte Beitrag.
 
-4 260.–
-9 980.–
+2 Als Limite gilt der im entsprechenden Rechnungsjahr erzielte Steuerertrag von:
 
-Bst. b Kinderabzug
+|  |  | Jahr | Fr. |
+|---|---|---|---|
+| a. | Gemeinde Sarnen |  |  |
+|  | – Einwohnergemeinde | 2012 | 31 881 000 |
+|  |  | 2013 | 32 678 000 |
+|  |  | 2014 | 33 495 000 |
+|  |  | 2015 | 34 332 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 2 852 000 |
+|  |  | 2013 | 2 923 000 |
+|  |  | 2014 | 2 996 000 |
+|  |  | 2015 | 3 071 000 |
+| b. | Gemeinde Kerns |  |  |
+|  | – Einwohnergemeinde | 2012 | 13 184 000 |
+|  |  | 2013 | 13 514 000 |
+|  |  | 2014 | 13 852 000 |
+|  |  | 2015 | 14 198 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 1 419 000 |
+|  |  | 2013 | 1 454 000 |
+|  |  | 2014 | 1 490 000 |
+|  |  | 2015 | 1 527 000 |
+| c. | Gemeinde Sachseln |  |  |
+|  | – Einwohnergemeinde | 2012 | 13 401 000 |
+|  |  | 2013 | 13 736 000 |
+|  |  | 2014 | 14 079 000 |
+|  |  | 2015 | 14 431 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 1 397 000 |
+|  |  | 2013 | 1 432 000 |
+|  |  | 2014 | 1 468 000 |
+|  |  | 2015 | 1 505 000 |
 
-3 950.–
+| d. | Gemeinde Alpnach |  |  |
+|---|---|---|---|
+|  | – Einwohnergemeinde | 2012 | 14 282 000 |
+|  |  | 2013 | 14 639 000 |
+|  |  | 2014 | 15 005 000 |
+|  |  | 2015 | 15 380 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 1 522 000 |
+|  |  | 2013 | 1 560 000 |
+|  |  | 2014 | 1 599 000 |
+|  |  | 2015 | 1 639 000 |
+| e. | Gemeinde Giswil |  |  |
+|  | – Einwohnergemeinde | 2012 | 8 281 000 |
+|  |  | 2013 | 8 488 000 |
+|  |  | 2014 | 8 700 000 |
+|  |  | 2015 | 8 918 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 885 000 |
+|  |  | 2013 | 907 000 |
+|  |  | 2014 | 930 000 |
+|  |  | 2015 | 953 000 |
+| f. | Gemeinde Lungern |  |  |
+|  | – Einwohnergemeinde | 2012 | 5 705 000 |
+|  |  | 2013 | 5 848 000 |
+|  |  | 2014 | 5 994 000 |
+|  |  | 2015 | 6 144 000 |
+|  | – römisch-katholische Kirchgemeinde | 2012 | 617 000 |
+|  |  | 2013 | 632 000 |
+|  |  | 2014 | 648 000 |
+|  |  | 2015 | 664 000 |
+| g. | Einwohnergemeinde Engelberg | 2012 | 18 270 000 |
+|  |  | 2013 | 18 727 000 |
+|  |  | 2014 | 19 195 000 |
+|  |  | 2015 | 19 675 000 |
+| h. | Evangelisch-reformierte | 2012 | 937 000 |
+|  | Kirchgemeinden Obwalden | 2013 | 960 000 |
+|  |  | 2014 | 984 000 |
+|  |  | 2015 | 1 009 000 |
 
-Bst. c Kinderabzug für Kinder in Vollzeit-Schulausbildung:
-pauschal
-Erhöhung pro Kind
+###### Art. 3 c. Ausschluss- bzw. Anpassungsgründe
 
-1 560.–
-5 720.–
+1 Die in Art. 1 dieser Ausführungsbestimmungen aufgeführten Beiträge basieren auf den Steuerfüssen der Gemeinden des Jahres 2011.
 
-Bst. d Unterstützungsabzug
+2 Muss eine Gemeinde den Gemeindesteuerfuss anheben, so werden die Limiten gemäss Art. 2 Abs. 2 dieser Ausführungsbestimmungen durch den Regierungsrat entsprechend angehoben.
 
-2 390.–
+###### Art. 4 d. Berechnungsgrundlage
 
-II.
-Die Stufen des Einkommenssteuertarifs gemäss Art. 38 Abs. 1 StG5 werden
-mit Wirkung ab der Steuerperiode 2003 wie folgt neu festgesetzt:
-Art. 38 Abs. 1
-1
+1 Als Berechnungsgrundlage für den erzielten Steuerertrag gilt der von der kantonalen Finanzverwaltung für die Gemeinden ermittelte Steuerertrag des jeweiligen Rechnungsjahres. Er umfasst:
 
-Die einfache Steuer vom steuerbaren Einkommen für ein Steuerjahr
-beträgt:
+- a. die Einkommens- und Vermögenssteuern der natürlichen Personen;
+- b. die Kapitalabfindungen;
+- c. die Ertrags- und Kapitalsteuern der juristischen Personen;
+- d. die Grundstückgewinnsteuern;
+- e. die Handänderungssteuern;
+- f. die Erbschafts- und Schenkungssteuern;
+- g. die Steuerbussen.
 
-AB über die Beseitigung der Folgen der kalten Progression
+2 Die Berechnung erfolgt bis Mitte Februar des dem Rechnungsjahr folgenden Jahres.
 
-641.422
+###### Art. 5 e. Auszahlung
 
-Fr.
-0,0
-0,8
-1,3
-1,8
-2,2
-2,4
-2,47
-2,4
+Die Beiträge sind den Körperschaften bis Ende des ersten Quartales des dem Rechnungsjahr folgenden Jahres zu überweisen.
 
-Prozent für die ersten
-Prozent für die weitern
-Prozent für die weitern
-Prozent für die weitern
-Prozent für die weitern
-Prozent für die weitern
-Prozent für die weitern
-Prozent für Einkommensteile über
+###### Art. 6 Inkrafttreten
 
-3 200.–
-7 300.–
-5 200.–
-7 300.–
-9 400.–
-45 800.–
-26 000.–
-104 200.–
+Diese Ausführungsbestimmungen treten am 1. Januar 2012 in Kraft.
 
-III.
-Diese Ausführungsbestimmungen treten rückwirkend auf den 1. Januar
-2003 in Kraft.
-
-1
-2
-3
-4
-5
-
-ABl 2003, 167
-GDB 641.4
-GDB 641.41
-GDB 641.4
-GDB 641.4
+[^1]: OGS 2011, 69 2 GDB 641.4
