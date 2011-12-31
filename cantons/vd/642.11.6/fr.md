@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.6"
 title: "RÈGLEMENT concernant la perception des contributions"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/130073/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/130083/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23120"
 format: "pdf"
 ---
 
-Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2011 (en vigueur)
+Adopté le 16.03.2005, entrée en vigueur le 01.01.2005 - Etat au 01.01.2013 (en vigueur)
 
 RÈGLEMENT
 concernant la perception des contributions
@@ -34,7 +34,7 @@ Art. 1
 
 Les dettes fiscales définitives et exécutoires d'un montant inférieur à 20 francs ne sont pas perçues. L'article 2 est réservé.
 
-Art. 2 3, 5
+Art. 2 3, 5, 7
 1
 
 L'intérêt rémunératoire sur les montants versés avant les échéances fixées par les règlements du Conseil d'Etat relatifs à la
@@ -47,14 +47,15 @@ taux de :
 – 1,5 % l'an dès le 1er janvier 2008 ;
 – 1 % l'an dès le 1er janvier 2010.
 2
-L'intérêt moratoire sur les tranches qui n'ont pas été acquittées à temps (art. 217, al. 1, 218, al.2, 220, al. 1, 221,
-al. 2 et 223 LI), est calculé au taux de :
-– 4 % l'an dès le 1er janvier 2001 ;
-– 4,5 % l'an dès le 1er mars 2001 ;
-– 4 % l'an dès le 1er mars 2002 ;
-– 3,5 % l'an dès le 1er janvier 2004 ;
-– 4 % l'an dès le 1er janvier 2008 ;
-– 3,5 % l'an dès le 1er janvier 2010.
+L'intérêt moratoire sur les tranches qui n'ont pas été acquittées à temps (art. 217, al. 1, 218, al. 2, 220, al. 1, 221,
+al. 2 et 223 LI) est calculé au taux de :
+– 4% l'an dès le 1er janvier 2001 ;
+– 4,5% l'an dès le 1er mars 2001 ;
+– 4% l'an dès le 1er mars 2002 ;
+– 3,5% l'an dès le 1er janvier 2004 ;
+– 4% l'an dès le 1er janvier 2008 ;
+– 3,5% l'an dès le 1er janvier 2010 ;
+– 3% l'an dès le 1er janvier 2012.
 3
 L'intérêt compensatoire (art. 220, al. 4 et 221, al. 2 LI) en faveur du contribuable (personne morale) ou de la collectivité
 créancière est calculé aux taux prévus à l'alinéa 1.
@@ -80,20 +81,19 @@ L'intérêt compensatoire en faveur de la collectivité créancière se calcule 
 immeuble ou l'obtention d'une prestation en capital provenant de la prévoyance (art. 218, al. 3 LI A) au taux de :
 –
 –
-–
 
 1 % l'an dès le 1er janvier 2004 ;
 1,5 % l'an dès le 1er janvier 2008 ;
-1 % l'an dès le 1er janvier 2010.
 
 642.11.6
 
 R. perception des contributions
 
-1bis
-
+– 1 % l'an dès le 1er janvier 2010.
 L'alinéa 1 s'applique dès le 1er janvier 2011 à l'impôt sur les gains immobiliers des personnes morales (art. 221,
 al. 3 LI).
+1bis
+
 2
 
 Les montants de l'intérêt compensatoire en faveur de la collectivité créancière inférieurs à 20 francs ne sont pas perçus.
@@ -133,7 +133,7 @@ Art. 9
 
 L'escompte en cas de remboursement d'avances (art. 226, al. 1 LI A) est égal à la moitié de l'intérêt rémunératoire versé sur
 les avances remboursées. Il est au minimum de 20 francs.
-Art. 10 1, 2, 3, 4, 5, 6
+Art. 10 1, 2, 3, 4, 5, 6, 7
 1
 
 Pour la période fiscale 2003, le montant des tranches fixé sur la base de l'impôt 2002 est indexé de 8 % pour l'impôt sur le
@@ -170,6 +170,10 @@ et la fortune.
 
 Pour le calcul des tranches 2011, l'indexation se rapportant à la période fiscale 2011 est de 1% pour l'impôt sur le revenu
 des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
+10
+
+Pour le calcul des tranches 2012, l'indexation se rapportant à la période fiscale 2012 est de 2% pour l'impôt sur le revenu
+des personnes physiques. Il n'y a pas d'indexation pour l'impôt sur la fortune.
 Art. 11 1
 
 …
@@ -179,14 +183,14 @@ Art. 12
 
 Il n'est pas effectué de remboursement inférieur à 20 francs.
 
+Impôts cantonaux sur le revenu et la fortune
+
+642.11.6
+
 Art. 13
 1
 
 La procédure de remise est gratuite.
-
-Impôts cantonaux sur le revenu et la fortune
-
-642.11.6
 
 2
 
@@ -246,7 +250,7 @@ Tableau des modifications ( RPerc )
 642.11.6
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.01.2013
 
 Règlement concernant la perception des contributions (RPerc)
 
@@ -460,8 +464,78 @@ historique
 
 9
 
+642.11.6-07
+
 Introduction
 
+modif. en
+
+(RA/FAO 27/30.12.2011)
+
+historique
+
+ev le 01.01.2012
+
+(RA/FAO 27/30.12.2011)
+
+bloc le 19.12.2011
+Actes liés
+Art.
+2
+10
+
+Alinéa(s)
+2
+10
+
+642.11.6-08
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+Introduction
+
+(RA/FAO 14.12.2012)
+
+historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 14.12.2012)
+
+bloc le 05.12.2012
+Actes liés
+Art.
+2
+3
+4
+5
+10
+
+Alinéa(s)
+1
+1
+1
+1
+11
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Introduction
+
+historique
+historique
+historique
+historique
 historique
 
 642.11.6
