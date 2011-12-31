@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "173.1"
 title: "Bezirksverwaltungsgesetz"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/173.1-069.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/173.1-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22831"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,7 +28,7 @@ Bezirksverwaltungsgesetz (BezVG)[^1]
 
 ###### § 2[^4] Bezirksverwaltungsbehörden
 
-Bezirksbehörden sind insbesondere die Bezirksräte, die Statthalterämter, die Bezirksschulpflegen und die Bezirksjugendkommissionen.
+Bezirksbehörden sind insbesondere die Bezirksräte und die Statthalterämter.
 
 ###### § 3 Unabhängigkeit
 
@@ -36,11 +36,11 @@ Die Bezirksbehörden sind beim Entscheid über eine Strafsache oder ein Rechtsmi
 
 ###### § 4 Geschäftsordnung
 
-<sup>1</sup> Die Bezirksbehörden konstituieren sich selbst. Für die Konstituierung und die Geschäftsordnung gelten §§ 57, 58, 62 Abs. 1, 65– 68 des Gemeindegesetzes[^5] sinngemäss.
+<sup>1</sup> Die Bezirksbehörden konstituieren sich selbst. Für die Konstituierung und die Geschäftsordnung gelten §§ 57, 58, 62 Abs. 1, 65–68 des Gemeindegesetzes[^5] sinngemäss.
 
 <sup>2</sup> Die Bezirksbehörden können Kontroll- und Aufsichtsbefugnisse einzelnen Angestellten übertragen.[^6]
 
-§§ 5–6.[^7]
+§§ 5 und 6.[^7]
 
 ###### § 7 Amtsräume
 
@@ -134,9 +134,9 @@ Hauptort Uster. Zugehörige Gemeinden: Dübendorf, Egg, Fällanden, Greifensee, 
 
 Hauptort Pfäffikon. Zugehörige Gemeinden: Bauma, Fehraltorf, Hittnau, Illnau-Effretikon, Kyburg, Lindau, Pfäffikon, Russikon, Sternenberg, Weisslingen, Wila und Wildberg.
 
-## Bezirk Winterthur:
+## Bezirk Winterthur:[^13]
 
-Hauptort Winterthur. Zugehörige Gemeinden: Altikon, Bertschikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hettlingen, Hofstetten, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell.
+Hauptort Winterthur. Zugehörige Gemeinden: Altikon, Brütten, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hettlingen, Hofstetten, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach, Turbenthal, Wiesendangen, Winterthur und Zell.
 
 ## Bezirk Andelfingen:
 
@@ -157,7 +157,7 @@ Hauptort Dietikon. Zugehörige Gemeinden: Aesch, Birmensdorf, Dietikon, Geroldsw
 [^1]: Fassung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
 [^2]: OS 49, 363.
 [^3]: LS 173.4.
-[^4]: Fassung gemäss Kirchengesetz vom 9. Juli 2007 (OS 62, 482; ABl 2006, 573). In Kraft seit 1. Januar 2010 (OS 63, 152).
+[^4]: Fassung gemäss Kinder- und Jugendhilfegesetz vom 14. März 2011 (OS 66, 991; ABl 2010, 17). In Kraft seit 1. Januar 2012.
 [^5]: LS 131.1.
 [^6]: Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
 [^7]: Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli 1999 (OS 55, 62).
@@ -166,4 +166,5 @@ Hauptort Dietikon. Zugehörige Gemeinden: Aesch, Birmensdorf, Dietikon, Geroldsw
 [^10]: Text siehe OS 49, 363.
 [^11]: In Kraft seit 1. Juli 1985 (OS 49, 369).
 [^12]: Fassung gemäss G Bildung Bezirk Dietikon vom 10. März 1985 (OS 49, 406). In Kraft seit 1. Juli 1989 (OS 50, 455).
-[^13]: LS 177.1.
+[^13]: Die Gemeinde Bertschikon wurde nach dem Zusammenschluss mit der Gemeinde Wiesendangen auf 1. Januar 2014 aus der Liste entfernt.
+[^14]: Streichung der Marginalnummerierung gemäss G über die politischen Rechte vom 14. September 2009 (OS 64, 693; ABl 2008, 2069). In Kraft seit 1. Januar 2010.
