@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ sur la géoinformation
 510.620
 
 (OGéo)
-du 21 mai 2008 (Etat le 1er janvier 2011)
+du 21 mai 2008 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
-vu les art. 3, al. 2, 5, 6, 9, al. 2, 12, al. 2, 13, al. 1 à 4, 14, al. 2, 15, al. 3, et
-46, al. 1 et 4, de la loi du 5 octobre 2007 sur la géoinformation (LGéo)1,
+vu les art. 3 al. 2, 5, 6, 9, al. 2, 12, al. 2, 13, al. 1 à 4, 14, al. 2, 15, al. 3, et
+46, al. 1 et 4, de la loi du 5 octobre 2007 sur la géoinformation (LGéo)1,2
 arrête:
 
 Section 1
@@ -72,6 +72,9 @@ documentation;
 RO 2008 2809
 1
 RS 510.62
+2
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 23 sept. 2011 sur le registre foncier,
+en vigueur depuis le 1er janv. 2012 (RO 2011 4659).
 
 1
 
@@ -340,7 +343,7 @@ Archivage
 1 Si
 
 un service fédéral est compétent au sens prévu par l’art. 8, al. 1, LGéo,
-l’archivage s’effectue dans le respect de la loi sur l’archivage du 26 juin 19982 et de
+l’archivage s’effectue dans le respect de la loi sur l’archivage du 26 juin 19983 et de
 ses dispositions d’exécution.
 
 2 Si
@@ -357,7 +360,7 @@ Concept d’archivage
 1 Si
 
 un service fédéral est compétent au sens prévu par l’art. 8, al. 1, LGéo,
-l’archivage s’effectue dans le respect de la loi sur l’archivage du 26 juin 19983 et de
+l’archivage s’effectue dans le respect de la loi sur l’archivage du 26 juin 19984 et de
 ses dispositions d’exécution.
 
 2 Si la compétence relève du canton, le service chargé de l’archivage élabore un
@@ -365,8 +368,8 @@ ses dispositions d’exécution.
 concept d’archivage valant pour toutes les géodonnées de base concernées. Ce
 concept doit au moins comprendre les éléments suivants:
 
-2
 3
+4
 
 a.
 
@@ -465,7 +468,7 @@ géodonnées de base accessibles au public: niveau A;
 
 b.
 
-géodonnées de base partiellement accessible au public: niveau B;
+géodonnées de base partiellement accessibles au public: niveau B;
 
 c.
 
@@ -613,7 +616,7 @@ Art. 28
 
 Usage privé
 
-Les dispositions de la loi du 9 octobre 1992 sur le droit d’auteur4 régissant l’usage
+Les dispositions de la loi du 9 octobre 1992 sur le droit d’auteur5 régissant l’usage
 privé des œuvres s’appliquent également aux géodonnées de base.
 Art. 29
 
@@ -633,7 +636,7 @@ Indication de la source
 Les géodonnées de base ne peuvent être reproduites qu’avec l’indication de la
 source.
 
-4
+5
 
 8
 
@@ -841,7 +844,7 @@ c.
 
 estimation des émoluments perçus.
 
-Art. 42a5
+Art. 42a6
 
 Organisations internationales
 
@@ -853,9 +856,9 @@ données entre autorités.
 
 international public.
 
-5
+6
 
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 11
@@ -866,7 +869,7 @@ Organisation et administration
 
 Section 11
 Principes régissant la perception d’émolument par la Confédération
-Art. 436
+Art. 437
 
 Champ d’application
 
@@ -877,13 +880,13 @@ tions de service qui aux termes de la présente ordonnance donnent lieu à la pe
 
 l’art. 14 LGéo, ni à leur utilisation par des autorités dans le cadre de leurs tâches
 légales. L’art. 41 est réservé.
-Art. 43a7
+Art. 43a8
 
 Applicabilité de l’ordonnance générale sur les émoluments
 
-L’ordonnance générale du 8 septembre 2004 sur les émoluments8 est applicable,
+L’ordonnance générale du 8 septembre 2004 sur les émoluments9 est applicable,
 sauf disposition contraire prévue par la présente ordonnance.
-Art. 449
+Art. 4410
 
 Composition et calcul des émoluments
 
@@ -923,19 +926,19 @@ résultat obtenu par le nombre de produits transmis dans le cadre de l’utilisa
 3 Quiconque utilise des géodonnées de base à des fins commerciales est redevable de
 
 l’émolument de base dû pour une telle utilisation, que les géodonnées de base utilisées soient obtenues auprès de l’office fédéral compétent ou d’un tiers.
-6
 7
 8
 9
+10
 
 12
 
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 RS 172.041.1
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 Ordonnance sur la géoinformation
@@ -945,7 +948,7 @@ Ordonnance sur la géoinformation
 4 Quiconque est titulaire d’une autorisation d’utilisation à des fins commerciales et
 ne présente aucun produit final dans un délai de douze mois ou d’une durée supérieure fixée par contrat, est redevable de l’émolument de base prévu par l’al. 2, let. a.
 
-Art. 4510
+Art. 4511
 
 Rabais
 
@@ -975,7 +978,7 @@ le chiffre d’affaires réalisé.
 
 rabais. Ils peuvent être cumulés, sauf s’il s’agit de plusieurs rabais consentis pour
 des genres particuliers d’utilisation différents.
-Art. 45a11
+Art. 45a12
 
 Rabais pour usage privé
 
@@ -984,7 +987,7 @@ Rabais pour usage privé
 est réduite du fait de l’intensité de leur utilisation à des fins privées ou de leur transformation.
 2 Un coefficient de rabais particulier est appliqué aux abonnés.
 
-Art. 45b12
+Art. 45b13
 
 Rabais pour utilisation à des fins commerciales
 
@@ -995,9 +998,9 @@ données de base est réduite dans le produit final du fait de l’intensité de
 
 tion à des fins commerciales concernée. Ainsi, si l’utilisateur:
 
-10
 11
 12
+13
 
 a.
 
@@ -1020,17 +1023,17 @@ utilise les données comme matériel d’enseignement: 0,5;
 e.
 
 utilise les données pour les transmettre à des abonnés: 0,3.
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 13
 
 510.620
-Art. 45c13
+Art. 45c14
 
 Organisation et administration
 
@@ -1055,7 +1058,7 @@ du nombre de transactions.
 revente de produits d’édition.
 3 Les rabais prévus par l’al. 1, let. a et c, ne peuvent être cumulés.
 
-Art. 45d14
+Art. 45d15
 
 Frais fixes de préparation
 
@@ -1071,7 +1074,7 @@ préparation sous forme numérique, connectée à un réseau (en ligne):
 30 francs au plus pour chaque commande enregistrée ou 3000 francs au plus
 par an pour chaque connexion.
 
-Art. 45e15
+Art. 45e16
 
 Frais variables de préparation
 
@@ -1099,22 +1102,22 @@ ration est connectée à un réseau (en ligne), dont le montant est fixé selon 
 fins commerciales pour un nombre fixe ou illimité d’unités d’information ou pour un
 nombre d’utilisations d’un géoservice.
 
-13
 14
 15
+16
 
 14
 
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 Ordonnance sur la géoinformation
 
-Art. 45f16
+Art. 45f17
 
 510.620
 
@@ -1125,7 +1128,7 @@ Frais de transport
 
 répondre au souhait exprimé par l’auteur de la commande, le transport est pris en
 charge par d’autres prestataires de services de transport.
-Art. 4617
+Art. 4618
 
 Emoluments forfaitaires
 
@@ -1184,7 +1187,7 @@ les frais de transport prévus par l’art. 45f.
 
 3 Les autres dispositions des art. 44 à 45f ne s’appliquent pas.
 
-Art. 46a18
+Art. 46a19
 
 Tarifs des émoluments
 
@@ -1197,15 +1200,15 @@ Exemption
 1 Sont exemptés de tout émolument pour l’utilisation des géodonnées de base de la
 
 Confédération, à l’exception des frais de préparation et de distribution:
-16
 17
 18
+19
 
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Nouvelle teneur selon le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 15
@@ -1251,7 +1254,7 @@ Organe de coordination
 
 1 Un organe de coordination au sens de l’art. 55 de la loi du 21 mars 1997 sur
 
-l’organisation du gouvernement et de l’administration19 est instauré pour coordonner
+l’organisation du gouvernement et de l’administration20 est instauré pour coordonner
 le domaine de la géoinformation au niveau fédéral.
 2 Il accomplit les tâches suivantes:
 
@@ -1290,7 +1293,7 @@ Identificateur
 Un identificateur numérique unique est affecté à toutes les géodonnées de base.
 L’identificateur est défini dans l’annexe 1.
 
-19
+20
 
 16
 
@@ -1359,13 +1362,13 @@ disponibles lors de l’entrée en vigueur de la présente ordonnance, le délai
 1bis Pour les géodonnées de base reproduisant des restrictions de droit public à la
 
 propriété foncière, les art. 25 à 30 de l’ordonnance du 2 septembre 2009 sur le
-cadastre des restrictions de droit public à la propriété foncière20 s’appliquent.21
+cadastre des restrictions de droit public à la propriété foncière21 s’appliquent.22
 2 Les délais de transition ci-après sont fixés pour le passage des systèmes et cadres
 
 de référence planimétriques de CH1903/MN03 à CH1903+/MN95:
 
-20
 21
+22
 
 RS 510.622.4
 Introduit par le ch. 2 de l’annexe à l’O du 2 sept. 2009 sur le cadastre des restrictions de
@@ -1388,7 +1391,7 @@ pour la conversion des autres géodonnées de base, jusqu’au 31 décembre
 
 3 L’art. 4, al. 1, let. a cesse d’être en vigueur le 1er janvier 2021.
 
-Art. 53a22
+Art. 53a23
 
 Dispositions transitoires pour la modification du 18 novembre 2009
 
@@ -1404,18 +1407,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2008.
 
-22
+23
 
 18
 
-Introduit par le ch. I de l'O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
+Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
 510.620
 
 Ordonnance sur la géoinformation
 
-Annexe 123
+Annexe 124
 (art. 1, al. 2)
 
 Service
@@ -1471,16 +1474,10 @@ annexes 11 et 15
 RS 0.748.0
 art. 37, annexe 15
 RS 210 art. 949a,
-al. 3, 970
+al. 3, 970, al. 2
 RS 211.432.1
-art. 106a
-RS 210 art. 949a
-al. 3, 970
-RS 211.432.1
-art. 6 ss.
-RS 431.01 art. 10
-RS 431.841
-art. 1 ss.
+art. 26, al. 1,
+let. a, 27
 
 ARE
 OFAC
@@ -1519,22 +1516,24 @@ B
 
 8
 
-OFS
-
-B
-
 Données aéronautiques
 Données électroniques sur
 les obstacles et le terrain
-Registre foncier: informations accessibles au public
-
+Registre foncier: désignation de l’immeuble,
+descriptif de l’immeuble,
+propriétaire, forme de
+propriété, date
+d’acquisition
 Registre foncier: autres
 données selon eGRISDM
 
-Registre fédéral des
-bâtiments et des logements
+24
 
-23
+RS 210 art. 949a
+al. 3, 970
+RS 211.432.1
+art. 26, al. 1, let. b
+et c, 98, 101 ss.
 
 Cadastre RDPPF
 
@@ -1550,16 +1549,13 @@ d’accès
 
 Catalogue des géodonnées de base relevant du droit fédéral
 
-X
-
-9
-
-Mise à jour selon le ch. II de l'O du 6 mai 2009 (RO 2009 1835), le ch. 2 de l'annexe à l'O
-du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière
-(RO 2009 4723), le ch. I de l'O du 14 avril 2010 (RO 2010 1649), le ch. 4 de l’annexe à
-l’O du 14 avril 2010 concernant l’inventaire fédéral des voies de communication historiques de la Suisse (RO 2010 1593), le ch III de l'O du 30 juin 2010 (RO 2010 3223) et
-l'art. 20 ch. 6 de l'O du 20 oct. 2010 sur la protection d'urgence, en vigueur depuis le
-1er janv. 2011 (RO 2010 5191 5445).
+Mise à jour selon le ch. II de l’O du 6 mai 2009 (RO 2009 1835), le ch. 2 de l’annexe à
+l’O du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière
+(RO 2009 4723), le ch. I de l’O du 14 avril 2010 (RO 2010 1649), le ch. 4 de l’annexe à
+l’O du 14 avril 2010 concernant l’inventaire fédéral des voies de communication historiques de la Suisse (RO 2010 1593), le ch III de l’O du 30 juin 2010 (RO 2010 3223),
+l’art. 20 ch. 6 de l’O du 20 oct. 2010 sur la protection d’urgence (RO 2010 5191 5445) et
+le ch. 3 de l’annexe à l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le
+1er janv. 2012 (RO 2011 4659).
 
 19
 
@@ -1577,9 +1573,12 @@ Service de téléchargement
 
 Identificateur
 
-Registre des entreprises et
-des établissements
+Registre fédéral des
+bâtiments et des logements
 
+RS 431.01 art. 10
+RS 431.841
+art. 1 ss.
 RS 431.01 art. 10
 RS 431.903
 art. 1 ss.
@@ -1591,6 +1590,14 @@ RS 431.012.1
 annexe
 RS 431.012.1
 annexe
+
+OFS
+
+B
+
+X
+
+9
 
 OFS
 
@@ -1690,14 +1697,8 @@ X
 
 21
 
-OFEV
-
-A
-
-X
-
-22
-
+Registre des entreprises et
+des établissements
 Recensements fédéraux
 des entreprises
 Statistique de la superficie
@@ -1747,12 +1748,6 @@ marais d’importance
 RS 451.33
 nationale
 art. 1 ss.
-Inventaire fédéral des sites RS 451 art. 18a
-de reproduction de
-RS 451.34
-batraciens d’importance
-art. 1 ss.
-nationale
 
 20
 
@@ -1783,6 +1778,23 @@ Confédération]
 Service de téléchargement
 
 Identificateur
+
+Inventaire fédéral des sites
+de reproduction de
+batraciens d’importance
+nationale
+
+RS 451 art. 18a
+RS 451.34
+art. 1 ss.
+
+OFEV
+
+A
+
+X
+
+22
 
 Biotopes d’importance
 régionale et locale
@@ -1882,11 +1894,6 @@ RS 510.626
 art. 1 ss. et 7
 RS 510.620
 art. 4 s.
-RS 510.62 art. 22
-ss. RS 510.626
-art. 1 ss. et 7
-RS 510.620
-art. 4 s.
 
 OFEV
 DDPS
@@ -1899,6 +1906,12 @@ X
 
 31
 32
+
+A
+
+X
+
+33
 
 Inventaire fédéral des sites
 marécageux d’une beauté
@@ -1930,10 +1943,9 @@ Systèmes de référence
 géodésiques
 (mensuration nationale)
 
-Cadres de référence
-géodésiques (points fixes
-et réseaux permanents –
-mensuration nationale)
+swisstopo
+
+X
 
 Cadastre RDPPF
 
@@ -1951,26 +1963,6 @@ Ordonnance sur la géoinformation
 
 25
 
-swisstopo
-
-X
-
-A
-
-X
-
-33
-
-swisstopo
-
-X
-
-A
-
-X
-
-34
-
 21
 
 510.620
@@ -1987,9 +1979,16 @@ Service de téléchargement
 
 Identificateur
 
-Orthophotos
-(mensuration nationale)
+Cadres de référence
+géodésiques (points fixes
+et réseaux permanents –
+mensuration nationale)
 
+RS 510.62 art. 22
+ss. RS 510.626
+art. 1 ss. et 7
+RS 510.620
+art. 4 s.
 RS 510.62
 art. 22 ss.
 RS 510.626 art. 7
@@ -2026,10 +2025,16 @@ RS 510.62
 art. 22 ss.
 RS 510.626
 art. 23
-RS 510.62
-art. 22 ss.
-RS 510.626
-art. 23
+
+swisstopo
+
+X
+
+A
+
+X
+
+34
 
 swisstopo
 
@@ -2107,6 +2112,8 @@ X
 
 42
 
+Orthophotos
+(mensuration nationale)
 Photos aériennes
 (Mensuration nationale)
 Images satellite
@@ -2128,8 +2135,6 @@ Atlas hydrologique
 
 Atlas climatologique de
 la Suisse
-
-Cartes géologiques
 
 22
 
@@ -2167,71 +2172,26 @@ A
 
 45
 
-swisstopo
-
-A
-
-X
-
-46
-
 510.620
 
-Ordonnance sur la géoinformation
+Service
+compétent
+(RS 510.62,
+art. 8, al. 1)
+[Service
+spécialisé de la
+Confédération]
 
-swisstopo
-
-A
-
-47
-
-swisstopo
-
-A
-
-48
-
-A
-
-49
-
-A
-
-50
-
-Cartes géotechniques
-
-Cartes historiques
-
-Géologie nationale
-(données de base)
-
-Plan du registre foncier
-(mensuration officielle)
-
-Plan de base – MO - CH
-(mensuration officielle)
-
-Points fixes (PFP1, PFA1)
-(mensuration nationale )
-
-Points fixes (PFP2, PFA2,
-PFP3, PFA3)
-(mensuration officielle)
-Couverture du sol
-(mensuration officielle)
-
-Objets divers
-(mensuration officielle)
-
-swisstopo
-
-X
-
-swisstopo
+Service de téléchargement
 
 Identificateur
 
+Cartes géologiques
+
+RS 510.62
+art. 22 ss.
+RS 510.626
+art. 23
 RS 510.62
 art. 22 ss.
 RS 510.626
@@ -2266,29 +2226,70 @@ RS 510.62
 art. 29 ss.
 RS 211.432.2
 art. 6
+
+swisstopo
+
+A
+
+X
+
+46
+
+swisstopo
+
+A
+
+47
+
+swisstopo
+
+A
+
+48
+
+A
+
+49
+
+A
+
+50
+
 RS 510.62,
 art. 29 ss.
 RS 211.432.2
 art. 6
-RS 510.62
-art. 29 ss.
-RS 211.432.2
-art. 6
-
-Service de téléchargement
 
 Cartes géophysiques
 
-Niveau d’autorisation
-d’accès
+Cartes géotechniques
 
-Service
-compétent
-(RS 510.62,
-art. 8, al. 1)
-[Service
-spécialisé de la
-Confédération]
+Cartes historiques
+
+Géologie nationale
+(données de base)
+
+Plan du registre foncier
+(mensuration officielle)
+
+Plan de base – MO - CH
+(mensuration officielle)
+
+Points fixes (PFP1, PFA1)
+(mensuration nationale )
+
+Points fixes (PFP2, PFA2,
+PFP3, PFA3)
+(mensuration officielle)
+
+Couverture du sol
+(mensuration officielle)
+
+swisstopo
+
+X
+
+swisstopo
 
 Cadastre RDPPF
 
@@ -2298,6 +2299,11 @@ Géodonnées
 de référence
 
 Désignation
+
+Niveau d’autorisation
+d’accès
+
+Ordonnance sur la géoinformation
 
 Cantons
 [D+M]
@@ -2353,17 +2359,6 @@ X
 
 55
 
-Cantons
-[D+M]
-
-X
-
-A
-
-X
-
-56
-
 23
 
 510.620
@@ -2380,7 +2375,7 @@ Service de téléchargement
 
 Identificateur
 
-Altimétrie
+Objets divers
 (mensuration officielle)
 
 RS 510.62
@@ -2415,8 +2410,23 @@ RS 510.62
 art. 29 ss.
 RS 211.432.2
 art. 6
+RS 510.62
+art. 29 ss.
+RS 211.432.2
+art. 6
 RS 746.1 art. 1
 RS 520.31 art. 3
+
+Cantons
+[D+M]
+
+X
+
+A
+
+X
+
+56
 
 Cantons
 [D+M]
@@ -2505,6 +2515,9 @@ A
 X
 
 64
+
+Altimétrie
+(mensuration officielle)
 
 Nomenclature
 (mensuration officielle)
@@ -3004,7 +3017,7 @@ art. 18q
 OFT
 
 RS 742.121
-art. 524
+art. 525
 RS 743.011
 art. 10
 RS 747.201
@@ -3052,7 +3065,7 @@ télévision
 Sites des installations
 (données de service)
 
-24
+25
 
 X
 
@@ -4299,10 +4312,10 @@ Annexe 2
 
 Modifications du droit en vigueur
 Les ordonnances suivantes sont modifiées comme suit:
-...25
+...26
 
-25
+26
 
 34
 
-Les modifications peuvent être consultées au RO 2008 2809.
+Les mod. peuvent être consultées au RO 2008 2809.
