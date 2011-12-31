@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "711.41"
 title: "Kantonale Verordnung über Grundeigentümerbeiträge und -gebühren"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/77636/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/77639/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15585"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 Kantonale Verordnung über
 Grundeigentümerbeiträge und
 -gebühren*
-Vom 3. Juli 1978 (Stand 1. September 2010)
+Vom 3. Juli 1978 (Stand 1. Januar 2012)
 
 Der Kantonsrat von Solothurn
-gestützt auf § 117 des Planungs- und Baugesetzes (PBG) vom 3. Juli 19781)
+gestützt auf § 117 des Planungs- und Baugesetzes (PBG) vom 3. Juli 1978 1)
 und §§ 117 bis 121 des Gesetzes über Wasser, Boden und Abfall (GWBA)
 vom 4. März 20092)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
@@ -135,7 +135,7 @@ b)
 für Anlagen, die nicht der unmittelbaren Erschliessung des Grundstückes dienen (Basiserschliessung).
 2
 Die Gemeinden können die Beitragspflicht auch für die Basiserschliessung
-und für Kosten einführen, die ihnen aus der Beteiligung an den Erschliessungskosten einer anderen Gemeinde erwachsen.*
+und für Kosten einführen, die ihnen aus der Beteiligung an den Erschlies sungskosten einer anderen Gemeinde erwachsen.*
 § 9*
 2. Beitragsplan
 1
@@ -274,17 +274,19 @@ Vollendung der Erschliessungsanlage Sondervorteile oder Mehrwerte erwachsen.
 § 21* b) Vorzeitige Erstellung- überbaute Grundstücke
 1
 Erstellt die Gemeinde Erschliessungsanlagen früher als im Erschliessungsprogramm vorgesehen, wird das Beitragsverfahren ebenfalls durchgeführt.
-2
-Der erste Bauinteressent, der den Bau der Erschliessungsanlage veranlasst, hat seinen Erschliessungsbeitrag zu leisten und die gesamten Erstellungskosten zu bevorschussen. Jeder weitere Bauinteressent hat seinen Er5
+
+5
 
 711.41
-schliessungsbeitrag zu leisten. Der Gemeinderat erhebt die Beiträge vor Erteilung der Baubewilligung und überweist sie der Person, die den Kostenvorschuss geleistet hat.
+Der erste Bauinteressent, der den Bau der Erschliessungsanlage veranlasst, hat seinen Erschliessungsbeitrag zu leisten und die gesamten Erstellungskosten zu bevorschussen. Jeder weitere Bauinteressent hat seinen Erschliessungsbeitrag zu leisten. Der Gemeinderat erhebt die Beiträge vor Erteilung der Baubewilligung und überweist sie der Person, die den Kostenvorschuss geleistet hat.
 3
 Der Kostenvorschuss ist - unter Abzug des geschuldeten Beitrages - spätestens nach 15 Jahren ohne Zins zurückzuerstatten. Eine frühere Rückerstattung ist zulässig.
 4
 Die Beitragspflicht ist eine öffentlich-rechtliche Eigentumsbeschränkung.
 Sie ist für gestundete Beiträge auf Anmeldung des Gemeinderates im
 Grundbuch anzumerken.
+2
+
 § 22
 - unüberbaute Grundstücke
 1
@@ -313,11 +315,9 @@ besteht die ordentliche Beitragspflicht. Für die Festlegung der massgebenden Fl
 § 24
 7. Grundpfandrecht
 1
-Die Gemeinde kann für nicht bezahlte Beiträge innerhalb von 3 Monaten
-seit Fälligkeit ein gesetzliches Grundpfandrecht (§ 284 lit. a und § 285 EG
-ZGB) eintragen lassen.
+Die Gemeinde kann für nicht bezahlte Beiträge ein gesetzliches Grundpfandrecht (§ 284 EG ZGB) eintragen lassen.*
 2
-Im Falle der Weigerung des Eigentümers hat die Gemeinde beim Amtsgerichtspräsidenten die vorläufige Eintragung (§ 285 Abs.4 EG ZGB) zu verlangen, welche innert derselben Frist zu erfolgen hat.
+…*
 § 25
 
 8. Härtefälle
@@ -351,7 +351,8 @@ Diese dienen zur Finanzierung von Betrieb und Unterhalt der Erschliessungsanlage
 erhalten (Deckung der Kosten von Verwaltung, Unterhalt, Abschreibung,
 Verzinsung usw.).*
 3
-Anschlussgebühren können auch für die Finanzierung der nicht durch Beiträge (§ 6) gedeckten Erstellungskosten erhoben werden.
+Anschlussgebühren können auch für die Finanzierung der nicht durch
+Beiträge (§ 6) gedeckten Erstellungskosten erhoben werden.
 § 29
 
 2. Anschlussgebühren
@@ -376,10 +377,7 @@ wenn die Fälligkeit durch die Ergreifung eines Rechtsmittels hinausgeschoben wi
 3
 Zahlungspflichtig ist der Eigentümer des angeschlossenen Gebäudes im
 Zeitpunkt des Anschlusses.
-§ 31
-c) Ausnahmefälle
-1
-Führt die Bemessung der Gebühren auf der Grundlage von § 29 im Einzelfall zu offensichtlich unangemessenen Beträgen, weicht insbesondere die
+
 1)
 
 SR 281.1.
@@ -387,6 +385,10 @@ SR 281.1.
 7
 
 711.41
+§ 31
+c) Ausnahmefälle
+1
+Führt die Bemessung der Gebühren auf der Grundlage von § 29 im Einzelfall zu offensichtlich unangemessenen Beträgen, weicht insbesondere die
 Höhe der geforderten Gebühr zu weit von der tatsächlichen Leistung der
 Gemeinde ab, so hat der Gemeinderat die Gebühr zu ermässigen.
 § 32
@@ -435,7 +437,6 @@ Im übrigen gelten die Bestimmungen der Gemeindereglemente.
 1
 Als beitragspflichtige Verkehrsanlagen gelten Strassen, Fusswege und
 Trottoirs.
-
 8
 
 711.41
@@ -500,6 +501,8 @@ Einkaufszentren, Lagerhäuser, Industrieanlagen, Deponien und Ausbeutungen gehen
 voll zulasten des Verursachers.
 5
 …*
+6
+…*
 1)
 
 Fassung vom 17. Mai 1992; BGS 711.11.
@@ -507,10 +510,6 @@ Fassung vom 17. Mai 1992; BGS 711.11.
 9
 
 711.41
-6
-
-…*
-
 § 43* 6. Ersatzabgabe für Abstellplätze
 1
 Kann oder darf der Grundeigentümer die erforderlichen Abstellflächen
@@ -546,7 +545,7 @@ Meteorwasser und einem solchen von 200 mm Durchmesser für Schmutzwasser auszuge
 § 46
 2. Anschlussgebühr
 1
-Die Anschlussgebühr berechnet sich nach § 29 dieser Verordnung1), sofern
+Die Anschlussgebühr berechnet sich nach § 29 dieser Verordnung 1), sofern
 die Gemeinde nicht eine andere Berechnungsgrundlage beschliesst.
 § 47
 3. Benützungsgebühr
@@ -558,6 +557,9 @@ Für laufende Brunnen, die von einer privaten Quelle gespiesen werden
 und an die öffentliche Kanalisationsleitung angeschlossen werden dürfen,
 ist vom Grundeigentümer zusätzlich eine jährliche Benützungsgebühr nach
 Tarifordnung zu entrichten.
+3
+Bei privaten Wasserversorgungen wird auf den Wasserzins abgestellt, der
+anhand des geschätzten oder gemessenen Verbrauchs zu bezahlen wäre.
 1)
 
 10
@@ -565,16 +567,13 @@ Tarifordnung zu entrichten.
 Fassung vom 26. Februar 1992.
 
 711.41
-Bei privaten Wasserversorgungen wird auf den Wasserzins abgestellt, der
-anhand des geschätzten oder gemessenen Verbrauchs zu bezahlen wäre.
-4
 Bei besonders grosser Verschmutzung der Abwasser kann der Gemeinderat die Gebühren angemessen erhöhen.
 5
 Sofern bei Industrie- und Gewerbebetrieben nur ein kleiner Teil des bezogenen Frischwassers als Abwasser anfällt, erfolgt unter Berücksichtigung
 der tatsächlich eingeleiteten Abwassermengen eine angemessene Reduktion der Gebühr (z.B. bei Gärtnereien, Landwirtschaftsbetrieben, Kühlwasser
 mit direkter Ableitung in ein Gewässer u. ä.). Der erforderliche Nachweis
 ist vom Benützer zu erbringen.
-3
+4
 
 2.3. Wasserversorgungsanlagen
 § 48*
@@ -595,7 +594,7 @@ eine Normalwasserleitung von 125 mm Durchmesser.
 § 50
 2. Anschlussgebühr
 1
-Die Anschlussgebühr berechnet sich nach § 29 dieser Verordnung1), sofern
+Die Anschlussgebühr berechnet sich nach § 29 dieser Verordnung 1), sofern
 die Gemeinde nicht eine andere Berechnungsgrundlage beschliesst.
 § 51* 3. Benützungsgebühr
 1
@@ -656,7 +655,7 @@ Fassung vom 26. Februar 1992; GS 92, 406.
 Fassung vom 26. Februar 1992; GS 92, 406.
 
 711.41
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 26.02.1992
 26.02.1992
@@ -688,6 +687,8 @@ Beschluss
 17.03.2010
 17.03.2010
 17.03.2010
+24.08.2011
+24.08.2011
 
 Inkrafttreten
 01.09.1992
@@ -720,6 +721,8 @@ Inkrafttreten
 01.09.2010
 01.09.2010
 01.09.2010
+01.01.2012
+01.01.2012
 
 Element
 Erlasstitel
@@ -752,6 +755,8 @@ Ingress
 § 2 Abs. 1, c)
 § 47 Abs. 1
 § 51
+§ 24 Abs. 1
+§ 24 Abs. 2
 
 Änderung
 geändert
@@ -784,14 +789,17 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
+aufgehoben
 
 GS Fundstelle
--
+GS 2011, 20
+GS 2011, 20
 
 13
 
 711.41
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 Erlasstitel
 Ingress
@@ -810,6 +818,8 @@ Ingress
 § 14 Abs. 2, a)
 § 21
 § 22 Abs. 1
+§ 24 Abs. 1
+§ 24 Abs. 2
 § 26
 § 28 Abs. 2
 § 29 Abs. 2
@@ -844,6 +854,8 @@ Beschluss
 26.02.1992
 26.02.1992
 26.02.1992
+24.08.2011
+24.08.2011
 26.02.1992
 26.06.2007
 26.06.2007
@@ -876,6 +888,8 @@ Inkrafttreten
 01.09.1992
 01.09.1992
 01.09.1992
+01.01.2012
+01.01.2012
 01.09.1992
 01.01.2008
 01.01.2008
@@ -908,6 +922,8 @@ aufgehoben
 geändert
 totalrevidiert
 geändert
+geändert
+aufgehoben
 aufgehoben
 geändert
 geändert
@@ -923,12 +939,26 @@ totalrevidiert
 totalrevidiert
 
 GS Fundstelle
+GS 2011, 20
+GS 2011, 20
 -
 
 711.41
+Anhang I
+
+1
 
 711.41
+Anhang II
+
+1
 
 711.41
+Anhang III
+
+1
 
 711.41
+Anhang IV
+
+1
