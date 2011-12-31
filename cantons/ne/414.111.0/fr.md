@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.0"
 title: "Règlement d'exécution de la loi concernant la création d'un fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60010/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/60012/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11357"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ mai
 2000
 
 Règlement d'exécution
-de la loi concernant la création d'un fonds
-pour la formation et le perfectionnement professionnels
+de la loi concernant la création d'un fonds pour la
+formation et le perfectionnement professionnels
 
 Etat au
 er
-1 janvier 2011
+1 janvier 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -32,25 +32,18 @@ publique et des affaires culturelles,
 arrête:
 
 l. Modalités de perception
-4) 1
 Période et
-Article premier
-La contribution due au fonds par un employeur est
+Article premier4) 1La contribution due au fonds par un employeur est
 modalités de
-calculée
-sur
-la
-base
-de la masse salariale versée pour une année civile et
+calculée sur la base de la masse salariale versée pour une année civile et
 relevés de l'effectif
 déclarée à sa propre caisse de compensation pour allocations familiales.
 des personnes
 assujetties
 2
 
-Les employeurs ayant à leur service uniquement du personnel de maison,
-affecté exclusivement aux soins du ménage, sont libérés du paiement de la
-contribution.
+Abrogé
+
 3
 
 Abrogé
@@ -67,7 +60,8 @@ fixation de la cotisation est taxé d'office par les caisses.
 Perception des
 Art. 35) 1Les caisses facturent la contribution durant toute l'année.
 contributions et
-transferts au fonds 2Les montants perçus sont transférés régulièrement à l'administration
+2
+transferts au fonds Les montants perçus sont transférés régulièrement à l'administration
 
 du
 fonds, en principe dans le mois qui suit l'encaissement, déduction faite des
@@ -77,6 +71,10 @@ Contentieux
 
 Art. 46) 1Sur demande, les caisses informent l'administration du fonds du
 volume du contentieux.
+2
+
+Les caisses délivrent aux entreprises qui le sollicitent une attestation du
+paiement des contributions.
 
 o
 
@@ -89,8 +87,9 @@ RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
 RSN 414.111
 4)
 er
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13) avec effet rétroactif au 1 janvier 2009 et
-A du 21 mai 2010 (FO 2010 N° 21)
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13) avec effet rétroactif au 1 janvier 2009, A
+er
+du 21 mai 2010 (FO 2010 N° 21) et A du 5 décembre 2011 avec effet au 1 janvier 2012
 5)
 Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
 6)
@@ -99,22 +98,14 @@ Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
 1
 
 414.111.0
-2
-
-Les caisses délivrent aux entreprises qui le sollicitent une attestation du
-paiement des contributions.
-Frais administratifs Art. 57)
+Frais administratifs Art. 57) 1Les caisses perçoivent pour leurs tâches une indemnisation
 des caisses
+forfaitaire correspondant à 3% de la totalité des montants facturés au titre de la
 
-1
-
-Les caisses perçoivent pour leurs tâches une indemnisation
-forfaitaire correspondant à 3% de la totalité des montants facturés au titre de
-la contribution du fonds.
+contribution du fonds.
 2
 
 Abrogé
-8)
 
 Restitution aux
 entreprises de la
@@ -123,7 +114,7 @@ relative à du
 personnel occupé
 à titre accessoire
 
-Art. 6
+Art. 68)
 
 Restitution
 partielle
@@ -142,12 +133,7 @@ lI. Conditions de prise en charge des actions
 Prestations du
 fonds
 
-12)
-
-1
-
-Art. 9
-Le fonds contribue au financement d'actions en principe
+Art. 912) 1Le fonds contribue au financement d'actions en principe
 innovatrices, de caractère général et touchant le maximum de bénéficiaires
 dans la profession ou le secteur concerné.
 2
@@ -156,9 +142,7 @@ Peuvent bénéficier des prestations du fonds les entreprises domiciliées dans
 le canton et leurs salariés.
 Principe
 
-1
-
-Art. 10 Le fonds participe aux actions mais ne prend pas totalement en
+Art. 10 1Le fonds participe aux actions mais ne prend pas totalement en
 charge les frais y afférent.
 2
 
@@ -175,6 +159,11 @@ En ce qui concerne l'organisation de cours, sont en particulier pris en compte
 les postes suivants:
 a) salaires et frais liés à l'enseignement;
 b) frais liés à l'occupation de salles;
+c) matériel didactique.
+Cas particulier
+
+Art. 1213)
+
 7)
 
 er
@@ -197,13 +186,6 @@ Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
 2
 
 414.111.0
-c) matériel didactique.
-Cas particulier
-
-13)
-
-Art. 12
-
 lII. Demande de participation aux actions
 Procédure de
 dépôt des
@@ -248,8 +230,8 @@ En cas d'action durable, des versements partiels sont possibles.
 Retrait de la
 participation
 
-Art. 18 1La participation du fonds est annulée ou fait l'objet d'une demande
-de remboursement dans les deux cas alternatifs suivants:
+Art. 18 1La participation du fonds est annulée ou fait l'objet d'une demande de
+remboursement dans les deux cas alternatifs suivants:
 a) son bénéficiaire en modifie la destination;
 b) son bénéficiaire l'a obtenue en fournissant de fausses indications ou en
 omettant volontairement de signaler certains faits.
@@ -273,7 +255,6 @@ Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
 3
 
 414.111.0
-
 VI. Conseil de direction
 Nomination et
 composition
@@ -340,8 +321,8 @@ Le conseil se constitue lui-même.
 2
 
 Il désigne pour un an son président et son vice-président choisis
-successivement parmi les représentants des employeurs, des travailleurs et
-de l'Etat.
+successivement parmi les représentants des employeurs, des travailleurs et de
+l'Etat.
 Indemnités
 
 Art. 25 Les membres du conseil reçoivent une indemnité.
@@ -414,6 +395,8 @@ employeurs assujettis au fonds, le transfert de 800.000 francs du fonds pour
 l'encouragement des études et de la formation professionnelle permet le
 financement du dispositif et la prise en charge d'actions.
 
+Recours
+
 16)
 
 Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
@@ -421,11 +404,8 @@ Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
 5
 
 414.111.0
-Recours
-
 Art. 32 Les décisions du conseil peuvent faire l'objet d'un recours au Conseil
 d'Etat, dans les trente jours dès leur communication.
-
 Entrée en vigueur
 
 Art. 33 Le présent règlement entre en vigueur immédiatement.
