@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "74"
 title: "Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/59978/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/184672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11354"
 format: "pdf"
 ---
@@ -13,20 +13,27 @@ Nr. 74
 Besoldungsordnung
 für die Lehrpersonen und die Fachpersonen
 der schulischen Dienste
-vom 2. Mai 2005* (Stand 1. August 2006)
+(BOL)
+vom 2. Mai 2005 (Stand 1. Januar 2012)
 
 Der Grosse Rat des Kantons Luzern,
 gestützt auf § 32 Absatz 1 des Personalgesetzes vom 26. Juni 20011,
-nach Einsicht in die Botschaft des Regierungsrates vom 23. November 20042,
+nach Einsicht in die Botschaft des Regierungsrates vom 23. November 2004 2,
 beschliesst:
 
-I. Besoldungsordnung
-§1
-1
+1 Besoldungsordnung
+§ 1*
 
 Lohnklassen
-Es bestehen folgende Lohnklassen der Jahresbesoldung:
+Der Lohn wird im Rahmen der folgenden Lohnklassen festgelegt:
+
+1
+
 Klasse
+
+Minimum
+
+Maximum
 
 1
 2
@@ -38,187 +45,179 @@ Klasse
 8
 9
 10
-11
-12
 
-Minimum
+Fr. 40 688.–
+Fr. 42 316.–
+Fr. 43 943.–
+Fr. 45 701.–
+Fr. 47 459.–
+Fr. 49 358.–
+Fr. 51 257.–
+Fr. 53 307.–
+Fr. 55 357.–
+Fr. 57 491.–
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+Fr. 60 919.–
+Fr. 63 357.–
+Fr. 65 793.–
+Fr. 68 425.–
+Fr. 71 057.–
+Fr. 73 900.–
+Fr. 76 744.–
+Fr. 79 813.–
+Fr. 82 882.–
+Fr. 86 077.–
 
-39 000.–
-40 560.–
-42 120.–
-43 805.–
-45 490.–
-47 310.–
-49 130.–
-51 095.–
-53 060.–
-55 105.–
-57 150.–
-59 350.–
-
-* K 2005 1122 und G 2005 117; Abkürzung BOL
 1
-SRL Nr. 51
 2
+
+*
+
+SRL Nr. 51
 GR 2005 611
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+K 2005 1122 | G 2005 117
+
+2
+Klasse
+
+Nr. 74
+Minimum
 
 Maximum
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
-58 391.–
-60 727.–
-63 063.–
-65 585.–
-68 108.–
-70 833.–
-73 559.–
-76 501.–
-79 443.–
-82 505.–
-85 566.–
-88 860.–
-
-2
-
-Nr. 74
+11
+Fr. 59 624.–
+Fr. 89 271.–
+12
+Fr. 61 919.–
+Fr. 92 707.–
 13
+Fr. 64 214.–
+Fr. 96 143.–
 14
+Fr. 66 683.–
+Fr. 99 840.–
 15
+Fr. 69 149.–
+Fr. 103 532.–
 16
+Fr. 71 816.–
+Fr. 107 525.–
 17
+Fr. 74 480.–
+Fr. 111 514.–
 18
+Fr. 77 349.–
+Fr. 115 809.–
 19
+Fr. 80 218.–
+Fr. 120 105.–
 20
+Fr. 83 301.–
+Fr. 124 721.–
 21
+Fr. 86 384.–
+Fr. 129 337.–
 22
+Fr. 89 712.–
+Fr. 134 319.–
 23
+Fr. 93 040.–
+Fr. 139 302.–
 24
+Fr. 96 529.–
+Fr. 144 526.–
 25
+Fr. 100 019.–
+Fr. 149 751.–
 26
+Fr. 103 770.–
+Fr. 155 367.–
 27
+Fr. 107 523.–
+Fr. 160 986.–
 28
+Fr. 111 551.–
+Fr. 167 017.–
 29
+Fr. 115 579.–
+Fr. 173 048.–
 30
+Fr. 119 858.–
+Fr. 179 455.–
 31
+Fr. 124 136.–
+Fr. 185 860.–
 32
+Fr. 128 729.–
+Fr. 192 736.–
 33
+Fr. 133 320.–
+Fr. 199 610.–
 34
+Fr. 138 184.–
+Fr. 206 893.–
 35
-
-Fr. 61 550.–
-Fr. 63 916.–
-Fr. 66 282.–
-Fr. 68 836.–
-Fr. 71 390.–
-Fr. 74 140.–
-Fr. 76 890.–
-Fr. 79 845.–
-Fr. 82 800.–
-Fr. 85 990.–
-Fr. 89 180.–
-Fr. 92 524.–
-Fr. 95 869.–
-Fr. 99 465.–
-Fr. 103 062.–
-Fr. 106 923.–
-Fr. 110 784.–
-Fr. 114 885.–
-Fr. 118 986.–
-Fr. 123 388.–
-Fr. 127 789.–
-Fr. 132 451.–
-Fr. 137 113.–
-
-Fr. 92 154.–
-Fr. 95 694.–
-Fr. 99 235.–
-Fr. 103 060.–
-Fr. 106 886.–
-Fr. 111 003.–
-Fr. 115 121.–
-Fr. 119 545.–
-Fr. 123 970.–
-Fr. 128 746.–
-Fr. 133 522.–
-Fr. 138 529.–
-Fr. 143 537.–
-Fr. 148 921.–
-Fr. 154 306.–
-Fr. 160 087.–
-Fr. 165 868.–
-Fr. 172 008.–
-Fr. 178 148.–
-Fr. 184 738.–
-Fr. 191 329.–
-Fr. 198 309.–
-Fr. 205 289.–
-
+Fr. 143 048.–
+Fr. 214 175.–
 2
+Der minimal ausgerichtete Lohn für in Klassen eingereihte Funktionen beträgt grundsätzlich 44 850 Franken.
+3
 
-Diese Besoldungen entsprechen einem Indexstand von 101,4 Punkten (November
-2001) gemäss dem Landesindex der Konsumentenpreise (Mai 2000 = 100).
+Die Minimal- und die Maximalwerte der Lohnklassen entsprechen dem Stand im Jahr
+2011. Diese Werte erhöhen sich durch die ab 2012 gewährten generellen Lohnanpassungen.
 
-§2
+§ 2*
 
 Funktionsgruppen
-Die Lohnklassen, die Funktionen und die Funktionsgruppen werden einander wie folgt
-zugeordnet:
+Die Lohnklassen, die Funktionen und Schulstufen und die Funktionsgruppen werden
+einander unter Vorbehalt von Absatz 2 wie folgt zugeordnet:
+1
+
 Funktionsgruppe
 
+Funktionen und Schulstufen
+
 A
+
+Schulleiterinnen / Schullei- 22–35
+ter
+Tertiärstufe
+26–31
+Sekundarstufe II
+21–26
+
 B
 C
-D
-
-Stufe
 
 Lohnklassen
-
-Schulleiterinnen/Schulleiter
-Tertiärstufe
-Sekundarstufe II
-obligatorische Schulzeit
-
-22–35
-26–31
-21–24
-8–24
-
-§3
-Auszahlung der Besoldung
-Die Jahresbesoldung wird in 13 gleichen Teilbeträgen ausbezahlt. An jedem Monatsende wird ein Teilbetrag und im Monat November zusätzlich ein Teilbetrag als 13. Monatsbesoldung ausbezahlt.
 
 Nr. 74
 
 3
 
-II. Schlussbestimmungen
-§4
+Funktionsgruppe
+
+Funktionen und Schulstufen
+
+Lohnklassen
+
+D
+obligatorische Schulzeit
+8–24
+2
+An der Universität sind der Rektor oder die Rektorin, die Dekaninnen und Dekane, die
+Professorinnen und Professoren und die weiteren Dozierenden den Lohnklassen 26–35
+zugeordnet. Der Regierungsrat regelt auf Antrag des Universitätsrates das Nähere.
+
+§ 3*
+
+…
+
+2 Schlussbestimmungen
+§ 4
 
 Umstellung vom bisherigen zum neuen Besoldungsrecht
 Bei der Anwendung des neuen Rechts ist der Besoldungsbesitzstand grundsätzlich gewahrt.
@@ -233,25 +232,94 @@ längstens zweier Jahre um maximal 5 Prozent tiefer angesetzt werden.
 
 Der Regierungsrat regelt das Nähere.
 
-§5
+§ 5
+1
 
-Aufhebung bisherigen Rechts
-Die Besoldungsordnung für die Lehrpersonen vom 23. März 19993 wird aufgehoben.
-
-§6
-Inkrafttreten
-Der Regierungsrat bestimmt das Inkrafttreten. 4 Der Beschluss ist zu veröffentlichen.
-
-Luzern, 2. Mai 2005
-Im Namen des Grossen Rates
-Die Präsidentin: Bernadette Schaller-Kurmann
-Der Staatsschreiber: Viktor Baumeler
+§ 6
+1
 
 3
+4
+
+Aufhebung bisherigen Rechts
+
+Die Besoldungsordnung für die Lehrpersonen vom 23. März 19993 wird aufgehoben.
+Inkrafttreten
+
+Der Regierungsrat bestimmt das Inkrafttreten. 4 Der Beschluss ist zu veröffentlichen.
 
 G 1999 68 (SRL Nr. 74)
 Der Regierungsrat setzte die Besoldungsordnung mit Beschluss vom 17. Juni 2005 in Kraft, und zwar
-für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den
-1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den
-1. August 2006 (K 2005 1593).
+für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf
+den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste
+auf den 1. August 2006 (K 2005 1593).
+
 4
+
+Nr. 74
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§1
+§2
+§3
+
+Beschlussdatum
+02.05.2005
+12.09.2011
+12.09.2011
+12.09.2011
+
+Inkrafttreten
+01.08.2006
+01.01.2012
+01.01.2012
+01.01.2012
+
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+
+Fundstelle G
+K 2005 1122 | G 2005 117
+G 2011 287
+G 2011 287
+G 2011 287
+
+Nr. 74
+
+5
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+02.05.2005
+12.09.2011
+12.09.2011
+12.09.2011
+
+Inkrafttreten
+01.08.2006
+01.01.2012
+01.01.2012
+01.01.2012
+
+Element
+Erlass
+§1
+§2
+§3
+
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+
+Fundstelle G
+K 2005 1122 | G 2005 117
+G 2011 287
+G 2011 287
+G 2011 287
