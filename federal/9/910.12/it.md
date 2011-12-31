@@ -4,8 +4,8 @@ sr: "910.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198"
 title: "Ordinanza del 28 maggio 1997 sulla protezione delle denominazioni di origine e delle indicazioni geografiche dei prodotti agricoli, dei prodotti agricoli trasformati, dei prodotti silvicoli e dei prodotti silvicoli trasformati (Ordinanza DOP/IGP)"
 lang: "it"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20080101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20080101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1198_1198_1198/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1198_1198_1198-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e dei prodotti agricoli trasformati
 910.12
 
 (Ordinanza DOP/IGP)
-del 28 maggio 1997 (Stato 1° gennaio 2008)
+del 28 maggio 1997 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 14 capoverso 1 lettera d, 16 e 177 della legge del 29 aprile 19981
@@ -723,21 +723,12 @@ organismi di certificazione e ai raggruppamenti le irregolarità constatate.33
 
 prevista dall’ordinanza del 17 giugno 199634 sull’accreditamento e sulla designazione. Esso può emanare istruzioni.
 
-Sezione 5: Disposizioni finali
-Art. 22
-
-Commissione delle denominazioni di origine e delle indicazioni
-geografiche
-
-1 Il Dipartimento federale dell’economia35 istituisce una Commissione delle denominazioni di origine e delle indicazioni geografiche.
-
 29
 30
 31
 32
 33
 34
-35
 
 10
 
@@ -751,12 +742,20 @@ Nuovo testo giusta il n. I dell’O del 26 nov. 2003, in vigore dal 1° gen. 200
 Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6109).
 RS 946.512
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
 Protezione delle denominazioni di origine e delle indicazioni geografiche
 
 910.12
 
+Sezione 5: Disposizioni finali
+Art. 22
+
+Commissione delle denominazioni di origine e delle indicazioni
+geografiche
+
+1 Il Consiglio federale istituisce una Commissione delle denominazioni di origine e
+
+delle indicazioni geografiche.35
 2 La Commissione consiglia l’Ufficio nell’esecuzione della presente ordinanza.
 3 ...36
 
@@ -781,36 +780,7 @@ Art. 24
 
 Modifica del diritto previgente
 
-L’ordinanza del 1° marzo 199538 sulle derrate alimentari (ODerr) è modificata come
-segue:
-Art. 75 cpv. 1 e 2
-...
-Art. 84 cpv. 2 e 3
-Abrogati
-Art. 123 cpv. 4 terza frase
-...
-Art. 204 cpv. 4 lett. b
-...
-Art. 428 cpv. 2 seconda frase
-...
-
-36
-37
-38
-
-Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6109).
-Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
-(RU 2007 6109).
-[RU 1995 1491, 1996 1211, 1997 292 1145, 1998 108, 1999 303 I 8 1848 2748 all. 5 n. 2,
-2002 573, 2003 4793 I 4 4915, 2004 457 3035 3065 3553, 2005 1057 1063 2695 II 15.
-RU 2005 5451 all. 2 I 1].
-
-11
-
-910.12
-
-Agricoltura
-
+... 38
 Art. 2539
 Art. 2640
 
@@ -818,29 +788,33 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 1997.
 
+35
+36
+37
+38
 39
 40
 
-12
-
+Nuovo testo giusta il n. I 6.6 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Abrogato dal n. I dell’O del 14 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6109).
+Nuovo testo giusta il n. I dell’O del 14 nov. 2007, in vigore dal 1° gen. 2008
+(RU 2007 6109).
+La mod. può essere consultata alla RU 1997 1198.
 Abrogato dal n. I dell’O del 12 gen. 2000 (RU 2000 379).
 Nuovo testo giusta il n. III cpv. 2 n. 1 dell’O del 27 mar. 2002, in vigore dal 1° mag. 2002
 (RU 2002 573).
 
-Protezione delle denominazioni di origine e delle indicazioni geografiche
+11
 
 910.12
+
+Agricoltura
+
 Allegato41
 (art. 15)
 
 41
 
+12
+
 Abrogato dal n. I 10 dell’O del 7 dic. 1998 (RU 1999 303).
-
-13
-
-910.12
-
-14
-
-Agricoltura
