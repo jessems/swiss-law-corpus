@@ -3,111 +3,73 @@ jurisdiction: "OW"
 number: "830.511"
 title: "Regierungsratsbeschluss über den Erlass der Spitalliste"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/65505/de"
+version: "2012-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/830.511/versions/739/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12686"
-format: "pdf"
+format: "lexwork"
 ---
 
 830.511
-Regierungsratsbeschluss
-über den Erlass der Spitalliste
-vom 18. November 19971
 
-Der Regierungsrat des Kantons Obwalden
-gestützt auf Artikel 39 des Bundesgesetzes über die Krankenversicherung
-(KVG) vom 18. März 19942 und Artikel 1 Buchstabe b der Verordnung zum
-Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 19993,4
+Regierungsratsbeschluss<br>über den Erlass der Spitalliste
+
+vom 12.04.2011 (Stand 01.01.2012)
+
+Der Regierungsrat des Kantons Obwalden,
+
+in Ausführung von Artikel 39 des Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März 1994[^1],
+
+gestützt auf Artikel 1 Absatz 1 Buchstabe b der Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 1999[^2],
+
 beschliesst:
-1.
 
-Es wird folgende Spitalliste erlassen:
+###### Ziff. 1
 
-1.1 Öffentliche und öffentlich subventionierte Spitäler des Kantons
-Obwalden5
-Name des Spitals:
+<sup>1</sup> Es wird folgende Spitalliste erlassen:
 
-Leistungsauftrag:
+| Name des Spitals: | Leistungsauftrag: |
+|---|---|
+| Kantonsspital Obwalden | Gemäss Art. 16 des Gesundheitsgesetzes[^3]: Innere Medizin, Chirurgie, Gynäkologie/Geburtshilfe, Anästhesie und Psychiatrie |
+| Kantonsspital Nidwalden | Grundversorgung für Engelberger Patientinnen und Patienten |
+| Luzerner Kantonsspital | Zentrumsversorgung (ausser Psychiatrie) |
+| Universitätsspital Basel | Herzchirurgie |
+| Kantonsspital Aarau | Neurochirurgie |
+| Psychiatrische Klinik Zugersee | Psychiatrie |
+| Privatklinik Meiringen | Psychiatrie |
+| Klinik St. Anna, Luzern | Neurochirurgie |
+| Inselspital Bern | Spitzenmedizin |
 
-Kantonsspital Obwalden,
-Sarnen
+Grundsatz: Die versicherte Person kann für die stationäre Behandlung unter den Spitälern frei wählen, die auf der Spitalliste ihres Wohnkantons oder jener des Standortkantons aufgeführt sind (Listenspital). Der Versicherer und der Wohnkanton übernehmen bei stationärer Behandlung in einem Listenspital die Vergütung anteilsmässig nach Artikel 49a KVG höchstens nach dem Tarif, der in einem Listenspital des Wohnkantons für die betreffende Behandlung gilt.
 
-Gemäss Art. 16 des Gesundheitsgesetzes6: Innere Medizin, Chirurgie,
-Gynäkologie/Geburtshilfe, Anästhesie und
-Psychiatrie
+Beansprucht die versicherte Person bei einer stationären Behandlung aus medizinischen Gründen ein nicht auf der Spitalliste des Wohnkantons aufgeführtes Spital, so übernehmen der Versicherer und der Wohnkanton die Vergütung anteilsmässig nach Artikel 49a KVG. Mit Ausnahme des Notfalls ist dafür eine Bewilligung des Wohnkantons notwendig.
 
-1.2 Ausserkantonale Spitäler7
-Grundsatz: Ausserkantonale, sowohl private als auch öffentliche und
-öffentlich subventionierte Spitäler sind für die Verrechnung von Leistungen
-für Patientinnen und Patienten aus dem Kanton Obwalden zulasten der
-obligatorischen Grundversicherung in dem Umfang zugelassen, als sie auf
-der Spitalliste der Standortkantone aufgeführt sind. Für eine Kostenbeteiligung des Kantons Obwalden ist vorausgesetzt, dass die Behandlung
-nicht im Kantonsspital Obwalden angeboten wird und eine Kostengutsprache der zuständigen Ärzte vorliegt (Art. 41 Abs. 3 KVG). Die Kostengutsprache wird vorab für jene Spitäler erteilt, mit denen der Kanton
-Obwalden einen Vertrag oder ein Abkommen abgeschlossen hat. Zur Zeit
-hat der Kanton Obwalden mit folgenden Spitälern und Einrichtungen einen
-Vertrag oder ein Abkommen:
-Name des Spitals:
+###### Ziff. 2
 
-Leistungsauftrag:
+<sup>1</sup> Rechtsmittelbelehrung: Gegen diesen Beschluss kann gemäss Art. 53 KVG innerhalb von 30 Tagen seit der Veröffentlichung im Amtsblatt beim Bundesverwaltungsgericht, Postfach, 3000 Bern 14, Beschwerde erhoben werden. Die Beschwerdeschrift ist im Doppel einzureichen.
 
-Kantonsspital Nidwalden
+###### Ziff. 3
 
-Grundversorgung für Engelberger
-Patientinnen und Patienten
+<sup>1</sup> Der Regierungsratsbeschluss über den Erlass der Spitalliste vom 18. November 1997[^4] wird aufgehoben.
 
-Kantonsspital Luzern
+###### Ziff. 4
 
-Zentrumsversorgung (ausser Psychiatrie)
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2012 in Kraft.
 
-Kantonsspital Basel
+OGS 2011, 21
 
-Herzchirurgie
+# Änderungstabelle - Nach Beschluss
 
-Kantonsspital Aarau
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 12.04.2011 | 01.01.2012 | Erlass | Erstfassung | OGS 2011, 21 |
 
-Neurochirurgie
+# Änderungstabelle - Nach Artikel
 
-Psychiatrische Klinik, Oberwil
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 12.04.2011 | 01.01.2012 | Erstfassung | OGS 2011, 21 |
 
-Psychiatrie
-
-Private Nervenklinik Meiringen
-
-Psychiatrie
-
-Klinik St. Anna, Luzern
-
-Neurochirurgie
-
-Inselspital Bern
-
-Spitzenmedizin
-
-2. Rechtsmittelbelehrung: Gegen diesen Beschluss kann gemäss Art. 53
-KVG innerhalb von 30 Tagen seit der Veröffentlichung im Amtsblatt beim
-Schweizerischen Bundesrat, Bundeshaus, 3003 Bern, Beschwerde
-erhoben werden. Die Beschwerdeschrift ist im Doppel einzureichen.
-3. Dieser Beschluss tritt auf den 1. Januar 1998 in Kraft.
-
-Regierungsratsbeschluss über den Erlass der Spitalliste
-
-1
-
-2
-3
-4
-5
-6
-7
-
-830.511
-
-ABl 1997, 1435; geändert durch Nachtrag vom 1. Juli 2003, in Kraft rückwirkend ab
-1. Januar 2003 (ABl 2003, 817), und Nachtrag vom 29. Juni 2004, in Kraft seit
-1. Januar 2005 (ABl 2004, 838)
-SR 832.10
-GDB 851.11
-Geändert durch Nachtrag vom 1. Juli 2003
-Fassung von Ziff. 1.1 gemäss Nachtrag vom 29. Juni 2004
-GDB 810.1
-Fassung von Ziff. 1.2 gemäss Nachtrag vom 1. Juli 2003
+[^1]: SR 832.10
+[^2]: GDB 851.11
+[^3]: GDB 810.1
+[^4]: ABl 1997, 1435, OGS 2003, 27, OGS 2004, 46
