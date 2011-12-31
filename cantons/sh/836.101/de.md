@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "836.101"
 title: "Verordnung zum Gesetz über Familien- und Sozialzulagen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/72274/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/72275/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14303"
 format: "pdf"
 ---
@@ -27,10 +27,10 @@ I.
 Allgemeine Bestimmungen
 
 §1
-1 Gesuche für die Anerkennung einer beruflichen oder zwischenbe- Anerkennung
-Auflösung
-ruflichen Familienausgleichskasse sind beim Departement des In- und
-von Familiennern einzureichen. Dem Gesuch sind die Kassen- und Verbands- ausgleichsstatuten, das Geschäftsreglement, das Verzeichnis der Mitglieder kassen
+1 Gesuche für die Anerkennung einer beruflichen oder zwischenbeAnerkennung
+ruflichen Familienausgleichskasse sind beim Departement des In- und Auflösung
+Familiennern einzureichen. Dem Gesuch sind die Kassen- und Verbands- von
+ausgleichsstatuten, das Geschäftsreglement, das Verzeichnis der Mitglieder kassen
 des Gründerverbandes, das Verzeichnis der Kassenmitglieder mit
 Angabe der Zahl der von diesen beschäftigten Arbeitnehmenden
 sowie die schriftliche Erklärung, für einen ordnungsgemässen Vollzug der gesetzlichen Bestimmungen zu sorgen, beizulegen.
@@ -127,8 +127,8 @@ senen Mitgliedern Arbeitgeberkontrollen durchführen.
 Für die Führung der kantonalen Familienausgleichskasse verant- Kantonale
 Familienwortlich ist die Leitung der kantonalen AHV-Ausgleichskasse.
 ausgleichs2
-kasse
 Die Leitung kann Vollzugsaufgaben delegieren.
+kasse
 3 Als Geschäftsjahr der kantonalen Familienausgleichskassen gilt
 das Kalenderjahr.
 
@@ -140,13 +140,13 @@ ausgleichskasse
 
 II. Familienzulagen für Arbeitnehmende
 §8
-1 Die Auszahlung der Familienzulagen an die Arbeitnehmenden er- Auszahlung
+1 Die Auszahlung der Familienzulagen an die Arbeitnehmenden erAuszahlung
 folgt in der Regel durch die Arbeitgebenden.
 2 Die Familienausgleichskasse kann die Familienzulagen auch direkt den anspruchsberechtigten Personen ausrichten.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2012
 
 3
 
@@ -170,8 +170,6 @@ erstmaligen Teilnahme am Lastenausgleichsverfahren.
 § 10
 Lastenausgleichsverfahren
 
-5)
-
 1 Das Lastenausgleichsverfahren wird bis 30. September des Folgejahres durchgeführt.
 2 Die Familienausgleichskassen melden der kantonalen Familienausgleichskasse bis zum 30. Juni das Total der beitragspflichtigen
 Lohnsumme und das Total der geleisteten gesetzlichen Familienzulagen des Vorjahres. Die gemeldeten Zahlen sind durch die Revisionsstelle der jeweiligen Familienausgleichskasse zu bestätigen.
@@ -180,10 +178,15 @@ Lohnsumme und das Total der geleisteten gesetzlichen Familienzulagen des Vorjahr
 Kosten des
 Verfahrens
 
-1 Die Kosten, die der kantonalen Familienausgleichskasse für die
-Durchführung des Lastenausgleichsverfahrens entstehen, werden
-separat ausgewiesen.
-2 Diese Kosten werden ihr aus dem Zinsertrag des Lastenausgleichsfonds jährlich entschädigt.
+5)
+
+6)
+
+1 Die Kosten, die aus der Durchführung des Lastenausgleichsverfahrens entstehen, trägt die kantonale Familienausgleichskasse.
+2
+Der Zinsertrag des Lastenausgleichsfonds geht an die kantonale
+Familienausgleichskasse als Beitrag an die Durchführungskosten
+des Lastenausgleichsverfahrens.
 
 III. Familienzulagen für Nichterwerbstätige
 § 12
@@ -237,7 +240,8 @@ Die Verwaltungskosten sind von den Abrechnungsstellen zu tragen.
 
 V. Sozialzulagen
 § 18
-1 Als alleinerziehend gilt, wer nicht mit dem anderen Elternteil zu- Anspruchsvoraussammenwohnt. Massgebend ist der Wohnsitz.
+1 Als alleinerziehend gilt, wer nicht mit dem anderen Elternteil zuAnspruchsvoraussammenwohnt. Massgebend ist der Wohnsitz.
+
 setzungen
 
 Schaffhauser Rechtsbuch 1997
@@ -302,10 +306,9 @@ V zum Gesetz über Familien- und Sozialzulagen
 § 22
 1
 Die bisherige Zugehörigkeit von Arbeitgebenden zu einer berufli- Unterstellung
-altem
-chen oder zwischenberuflichen Familienausgleichskasse oder zu nach
-Recht
-einer durch eine AHV-Ausgleichskasse geführten Familienausgleichskasse bleibt bestehen.
+chen oder zwischenberuflichen Familienausgleichskasse oder zu nach altem
+einer durch eine AHV-Ausgleichskasse geführten Familienaus- Recht
+gleichskasse bleibt bestehen.
 2 Die Arbeitgebenden können einen Wechsel der Familienausgleichskasse gemäss Art. 10 des Gesetzes vornehmen.
 
 § 23
@@ -313,9 +316,10 @@ Die Verordnung zum Gesetz über Familien- und Sozialzulagen vom Aufhebung
 bisherigen
 9. November 1999 wird aufgehoben.
 Rechts
+
 § 24
-Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 2009 in Kraft.
+Inkrafttreten
 4)
 Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
 1
@@ -327,10 +331,11 @@ Fussnoten:
 3) SR 831.30 und SHR 831.300.
 4) Amtsblatt 2008, S. 1869.
 5) Fassung gemäss RRB vom 21. Dezember 2010, in Kraft getreten am 1. Januar 2011 (Amtsblatt 2010, S. 1896).
+6) Fassung gemäss RRB vom 22. November 2011, in Kraft getreten am 1. Januar 2012 (Amtsblatt 2011, S. 1606).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2012
 
 7
 
