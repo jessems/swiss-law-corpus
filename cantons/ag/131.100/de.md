@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.100"
 title: "Gesetz über die politischen Rechte"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/1097/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.100/versions/1408/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1043"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die politischen Rechte
 
 (GPR)
 
-Vom 10.03.1992 (Stand 01.07.2011)
+Vom 10.03.1992 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -89,7 +89,7 @@ beschliesst:
 
 <sup>2</sup> Er leitet die Verhandlung bei der Durchführung dieser Wahl in der Gemeindeversammlung.
 
-<sup>3</sup> Sind beide durch zwingende Gründe an der Ausübung des Amtes verhindert, bezeichnet das Bezirksamt den Friedensrichter oder Statthalter eines anderen Kreises als Vorsitzenden.
+<sup>3</sup> Sind beide durch zwingende Gründe an der Ausübung des Amtes verhindert, bezeichnet das zuständige Departement den Friedensrichter oder den Statthalter eines anderen Kreises als vorsitzende Person. \*
 
 ###### § 10 c) Entschädigung
 
@@ -129,14 +129,16 @@ beschliesst:
   -  die periodischen Wahlen in Kanton, Bezirken, Kreisen und Gemeinden;
   -  die Ersatzwahlen für Behörden und Beamte des Kantons und der Bezirke;
   -  die Abstimmungen in kantonalen Angelegenheiten.
-- 2. Vom Bezirksamt
-  -  die Ersatzwahlen für Behörden und Beamte der Kreise;
+- 2. \* Vom zuständigen Departement
+  -  die Ersatzwahlen für Behörden der Kreise;
   -  die Ersatzwahlen für Gemeinderäte.
 - 3. Vom Gemeinderat
   -  die Ersatzwahlen für die Schulpflege und die von der Gemeinde zu wählenden Kommissionen;
   -  die Wahlen von Abgeordneten in die Gemeindeverbände gemäss Gemeindeordnung;
   -  die Abstimmungen in Gemeindeangelegenheiten.
 - 4. Vom zuständigen Verbandsorgan die im Verbandsgebiet eines Gemeindeverbandes durchzuführenden Wahlen und Abstimmungen.
+
+<sup>2</sup> Die Gesamterneuerungswahlen des Grossen Rates und des Regierungsrates finden am gleichen Tag statt. \*
 
 ###### § 14 Bekanntgabe
 
@@ -253,18 +255,22 @@ beschliesst:
 
 <sup>1</sup> Über jede Wahl und Abstimmung ist vom Wahlbüro ein Protokoll zu führen, das vom Präsidenten und vom Aktuar zu unterzeichnen ist.
 
-###### § 25 Genehmigung
+###### § 25 Genehmigung und Prüfung \*
 
 <sup>1</sup> Für die Genehmigung des Protokolls sind zuständig
 
 - a) der Grosse Rat bei Regierungsrats- und Grossratswahlen;
-- b) der Regierungsrat bei Ständeratswahlen und kantonalen Abstimmungen;
-- c) \* das zuständige Departement bei den übrigen Wahlen vorbehältlich litera d;
-- d) \* das Bezirksamt bei im Verbandsgebiet eines Gemeindeverbandes durchzuführenden Wahlen und Abstimmungen sowie bei der Wahl des Gemeinderates, der Schulpflege und der Stimmenzähler, bei Kommissionswahlen und Urnenabstimmungen der Gemeinde.
+- b) \* der Regierungsrat bei Ständeratswahlen und kantonalen Abstimmungen.
+- c) \* …
+- d) \* …
+
+<sup>2</sup> Bei den übrigen Wahlen und Abstimmungen entfällt die Genehmigung. Das zuständige Departement kann durch Stichproben die Ergebnisse in den Gemeinden überprüfen. \*
 
 ###### § 26 Veröffentlichung der Ergebnisse
 
-<sup>1</sup> Die Ergebnisse der eidgenössischen und kantonalen Wahlen und Abstimmungen sind durch die Staatskanzlei, die Ergebnisse der Bezirks- und Kreiswahlen durch die Bezirksämter im Amtsblatt zu veröffentlichen. Die Veröffentlichung der Ergebnisse der Gemeindewahlen und ‑abstimmungen ist von den Wahlbüros im durch die Gemeindeordnung bezeichneten Publikationsorgan vorzunehmen.
+<sup>1</sup> Die Ergebnisse der eidgenössischen und kantonalen Wahlen und Abstimmungen sowie die Ergebnisse der Bezirks- und Kreiswahlen sind durch die Staatskanzlei im Amtsblatt zu veröffentlichen. \*
+
+<sup>2</sup> Die Veröffentlichung der Ergebnisse der Gemeindewahlen und Gemeindeabstimmungen ist von den Wahlbüros im durch die Gemeindeordnung bezeichneten Publikationsorgan vorzunehmen. \*
 
 # 3. Besondere Bestimmungen für Wahlen
 
@@ -310,7 +316,7 @@ beschliesst:
 
 ###### § 29a \* 4. Erster Wahlgang a) Wahlvorschläge
 
-<sup>1</sup> Die Wahlvorschläge sind von 10 Stimmberechtigten des betreffenden Wahlkreises zu unterzeichnen und müssen bis am 58. Tag vor dem Hauptwahltag bis spätestens 12.00 Uhr bei der zuständigen Behörde eintreffen. Nach Ablauf dieser Frist ist ein Rückzug der Anmeldung nicht mehr zulässig. \*
+<sup>1</sup> Die Wahlvorschläge sind von 10 Stimmberechtigten des betreffenden Wahlkreises zu unterzeichnen und müssen bei Kantons-, Bezirks- und Kreiswahlen bis zum 58., bei den übrigen Wahlen bis zum 44. Tag vor dem Hauptwahltag jeweils bis spätestens 12.00 Uhr bei der zuständigen Behörde eintreffen. Nach Ablauf dieser Frist ist ein Rückzug der Anmeldung nicht mehr zulässig. \*
 
 <sup>2</sup> Dem Wahlvorschlag sind ein Wahlfähigkeitsausweis und eine schriftliche Wahlannahmeerklärung beizulegen.
 
@@ -346,7 +352,7 @@ beschliesst:
 
 <sup>2</sup> Der Anmeldung sind ein Wahlfähigkeitsausweis und eine schriftliche Wahlannahmeerklärung beizulegen.
 
-<sup>3</sup> Bei kantonalen Wahlen müssen die Anmeldungen bei der Staatskanzlei, bei den Gemeindewahlen bei der Gemeindekanzlei zuhanden des Wahlbüros und bei den übrigen Wahlen beim Bezirksamt jeweils bis spätestens 12.00 Uhr eintreffen. \*
+<sup>3</sup> Die Anmeldungen müssen bei Gemeindewahlen bei der Gemeindekanzlei zuhanden des Wahlbüros und bei übrigen Wahlen bei der Staatskanzlei jeweils bis spätestens 12.00 Uhr eintreffen. \*
 
 <sup>4</sup> Ein Rückzug der Anmeldung ist nicht zulässig.
 
@@ -358,7 +364,7 @@ beschliesst:
 
 <sup>2</sup> Übertrifft die Anzahl der Anmeldungen nach dieser Frist die Anzahl der noch zu vergebenden Sitze nicht, werden die Vorgeschlagenen von der anordnenden Behörde beziehungsweise vom Wahlbüro als in stiller Wahl gewählt erklärt.
 
-<sup>3</sup> Für allenfalls noch zu vergebende Sitze ist innert 4 Monaten seit dem ersten Wahlgang eine Ergänzungswahl nach den Regeln für den ersten Wahlgang durchzuführen.
+<sup>3</sup> Für allenfalls noch zu vergebende Sitze ist innert 6 Monaten seit dem ersten Wahlgang eine Ergänzungswahl nach den Regeln für den ersten Wahlgang durchzuführen. In begründeten Fällen kann das zuständige Departement auf Gesuch hin eine Fristverlängerung gewähren. \*
 
 ###### § 34 6. Losentscheid
 
@@ -367,8 +373,8 @@ beschliesst:
 <sup>2</sup> Die Ziehung des Loses obliegt
 
 - a) bei kantonalen Wahlen dem Präsidenten des Grossen Rates;
-- b) \* bei Bezirkswahlen der Vorsteherin oder dem Vorsteher des zuständigen Departements;
-- c) bei Kreiswahlen dem Bezirksamtmann;
+- b) \* bei Bezirks- und Kreiswahlen der Vorsteherin oder dem Vorsteher des zuständigen Departements;
+- c) \* …
 - d) bei Gemeindewahlen dem Präsidenten des Wahlbüros.
 
 ###### § 35 7. Wahl
@@ -379,7 +385,7 @@ beschliesst:
 
 ###### § 36 8. Rücktritt während der Amtsdauer
 
-<sup>1</sup> Will ein Gewählter während der Amtsdauer zurücktreten, hat er dies der für die Genehmigung des Wahlprotokolls zuständigen Behörde schriftlich und begründet bekannt zu geben.
+<sup>1</sup> Will eine gewählte Person während der Amtsdauer zurücktreten, hat sie dies der für die Genehmigung des Wahlprotokolls zuständigen Behörde oder dem zuständigen Departement schriftlich und begründet bekannt zu geben. \*
 
 <sup>2</sup> Ein vorzeitiger Rücktritt wird auf den Zeitpunkt der Ersetzung wirksam.
 
@@ -628,7 +634,7 @@ beschliesst:
 
 <sup>1</sup> Jede stimmberechtigte Person kann bis spätestens 3 Tage nach einer Wahl oder Abstimmung unter Angabe der Gründe beim zuständigen Departement das Gesuch um Prüfung und Nachzählung der Wahl- oder Stimmzettel ihres Wahl- oder Abstimmungskreises stellen.
 
-<sup>2</sup> Erweist sich das Gesuch als gerechtfertigt, wird die Nachprüfung und Nachzählung vom zuständigen Departement selbst vorgenommen oder dem mit der Genehmigung des Protokolls befassten Bezirksamt übertragen. Das Untersuchungsergebnis ist für die Ermittlung des betreffenden Wahl- oder Abstimmungsresultats massgebend und wird den Gesuchstellenden mitgeteilt.
+<sup>2</sup> Erweist sich das Gesuch als gerechtfertigt, erfolgt die Nachprüfung und Nachzählung durch das zuständige Departement. Das Untersuchungsergebnis ist für die Ermittlung des betreffenden Wahl- oder Abstimmungsresultats massgebend und wird den Gesuchstellerinnen und Gesuchstellern mitgeteilt. \*
 
 ###### § 64 Untersuchung von Amtes wegen
 
@@ -825,7 +831,25 @@ Bd. 14 S. 169
 | 01.07.2008 | 01.01.2009 | § 65 Abs. 1 | geändert | 2008 S. 477 |
 | 01.07.2008 | 01.01.2009 | § 68 | totalrevidiert | 2008 S. 477 |
 | 01.07.2008 | 01.01.2009 | § 73 Abs. 1 | geändert | 2008 S. 477 |
+| 16.03.2010 | 01.01.2012 | § 9 Abs. 3 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 13 Abs. 1, lit. 2. | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 13 Abs. 1, lit. 2., a) | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 25 | Titel geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 25 Abs. 1, lit. b) | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 25 Abs. 1, lit. c) | aufgehoben | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 25 Abs. 1, lit. d) | aufgehoben | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 25 Abs. 2 | eingefügt | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 26 Abs. 1 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 26 Abs. 2 | eingefügt | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 32 Abs. 3 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 34 Abs. 2, lit. b) | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 34 Abs. 2, lit. c) | aufgehoben | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 36 Abs. 1 | geändert | 2010/5-03 |
+| 16.03.2010 | 01.01.2012 | § 63 Abs. 2 | geändert | 2010/5-03 |
+| 03.05.2011 | 01.01.2012 | § 13 Abs. 2 | eingefügt | 2011/6-05 |
+| 03.05.2011 | 01.01.2012 | § 29a Abs. 1 | geändert | 2011/6-05 |
 | 03.05.2011 | 01.07.2011 | § 32 Abs. 1 | geändert | 2011/3-23 |
+| 03.05.2011 | 01.01.2012 | § 33 Abs. 3 | geändert | 2011/6-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -833,11 +857,15 @@ Bd. 14 S. 169
 |---|---|---|---|---|
 | Erlass | 10.03.1992 | 01.01.1993 | Erstfassung | Bd. 14 S. 169 |
 | § 1 Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
+| § 9 Abs. 3 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 11 | 07.03.2000 | 01.07.2000 | Titel geändert | 2000 S. 84 |
 | § 11 Abs. 2 | 07.03.2000 | 01.07.2000 | aufgehoben | 2000 S. 84 |
 | § 12 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
 | § 12a | 07.03.2000 | 01.07.2000 | eingefügt | 2000 S. 84 |
 | § 12b | 01.07.2008 | 01.01.2010 | eingefügt | 2008 S. 477 |
+| § 13 Abs. 1, lit. 2. | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
+| § 13 Abs. 1, lit. 2., a) | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
+| § 13 Abs. 2 | 03.05.2011 | 01.01.2012 | eingefügt | 2011/6-05 |
 | § 15a | 01.07.2008 | 01.01.2009 | eingefügt | 2008 S. 477 |
 | § 16 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
 | § 16 Abs. 2 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
@@ -847,24 +875,37 @@ Bd. 14 S. 169
 | § 20 | 01.07.2008 | 01.01.2009 | totalrevidiert | 2008 S. 477 |
 | § 21 Abs. 3 | 01.07.2008 | 01.01.2009 | eingefügt | 2008 S. 477 |
 | § 22 | 07.03.2000 | 01.07.2000 | totalrevidiert | 2000 S. 84 |
+| § 25 | 16.03.2010 | 01.01.2012 | Titel geändert | 2010/5-03 |
+| § 25 Abs. 1, lit. b) | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 25 Abs. 1, lit. c) | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
+| § 25 Abs. 1, lit. c) | 16.03.2010 | 01.01.2012 | aufgehoben | 2010/5-03 |
 | § 25 Abs. 1, lit. d) | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
+| § 25 Abs. 1, lit. d) | 16.03.2010 | 01.01.2012 | aufgehoben | 2010/5-03 |
+| § 25 Abs. 2 | 16.03.2010 | 01.01.2012 | eingefügt | 2010/5-03 |
+| § 26 Abs. 1 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
+| § 26 Abs. 2 | 16.03.2010 | 01.01.2012 | eingefügt | 2010/5-03 |
 | § 27 Abs. 1, lit. 4., a) | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
 | § 27a | 07.03.2000 | 01.07.2000 | eingefügt | 2000 S. 84 |
 | § 27a Abs. 2 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 29a | 07.03.2000 | 01.07.2000 | eingefügt | 2000 S. 84 |
 | § 29a Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
+| § 29a Abs. 1 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 | § 30 | 07.03.2000 | 01.07.2000 | totalrevidiert | 2000 S. 84 |
 | § 30a | 01.07.2008 | 01.01.2009 | totalrevidiert | 2008 S. 477 |
 | § 30b | 07.03.2000 | 01.07.2000 | eingefügt | 2000 S. 84 |
 | § 32 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
 | § 32 Abs. 1 | 03.05.2011 | 01.07.2011 | geändert | 2011/3-23 |
 | § 32 Abs. 3 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
+| § 32 Abs. 3 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 32 Abs. 5 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
 | § 33 | 01.07.2008 | 01.01.2009 | totalrevidiert | 2008 S. 477 |
+| § 33 Abs. 3 | 03.05.2011 | 01.01.2012 | geändert | 2011/6-05 |
 | § 34 Abs. 1 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
 | § 34 Abs. 2, lit. b) | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
+| § 34 Abs. 2, lit. b) | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
+| § 34 Abs. 2, lit. c) | 16.03.2010 | 01.01.2012 | aufgehoben | 2010/5-03 |
 | § 35 Abs. 2 | 07.03.2000 | 01.07.2000 | geändert | 2000 S. 84 |
+| § 36 Abs. 1 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | Titel 4. | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | Titel 4.1. | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 40 Abs. 2 | 18.12.2001 | 01.01.2003 | geändert | 2002 S. 339 |
@@ -895,6 +936,7 @@ Bd. 14 S. 169
 | § 62f | 01.07.2008 | 01.01.2009 | eingefügt | 2008 S. 477 |
 | § 62g | 01.07.2008 | 01.01.2009 | eingefügt | 2008 S. 477 |
 | § 63 | 01.07.2008 | 01.01.2009 | totalrevidiert | 2008 S. 477 |
+| § 63 Abs. 2 | 16.03.2010 | 01.01.2012 | geändert | 2010/5-03 |
 | § 64 Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 65 Abs. 1 | 01.07.2008 | 01.01.2009 | geändert | 2008 S. 477 |
 | § 68 | 01.07.2008 | 01.01.2009 | totalrevidiert | 2008 S. 477 |
