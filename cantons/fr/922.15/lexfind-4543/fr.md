@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.15"
 title: "Verordnung über die Ausübung der Jagd in den Jahren 2009, 2010 und 2011"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/19647/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/19648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4543"
 format: "pdf"
 ---
@@ -31,11 +31,8 @@ forêts,
 Arrête :
 1. PERMIS DE CHASSE
 Art. 1
-
 Prix
-
 1 Les prix des permis sont les suivants :
-
 a) Permis A
 – taxe de base obligatoire
 – le chamois
@@ -125,11 +122,13 @@ Date de délivrance
 1 Les permis A, B, C et pour la chasse du cerf sont délivrés jusqu’au 1er
 
 septembre de l’année en cours.
-2 Passé ce délai, ces permis ne peuvent plus être modifiés. Leur
+Passé ce délai, ces permis ne peuvent plus être modifiés. Leur
 remboursement aux conditions fixées par l’article 22 al. 4 LCha demeure
 réservé.
 3 Les permis D, E, E cormoran, F, G et H sont délivrés jusqu’au 31
 décembre de l’année en cours.
+2
+
 Art. 4
 
 Territoires de montagne
@@ -271,7 +270,6 @@ un chevreuil mâle de 13 kg ou plus, un chevreuil femelle de 13 kg ou
 plus (sauf la chevrette suitée) et un chevreuil pesant moins de 13 kg, si
 son titulaire a payé le prix de trois chevreuils. Les chevreuils de 13 kg
 ou plus peuvent être remplacés par des chevreuils pesant moins de 13
-
 5
 
 Exercice de la chasse en 2009, 2010 et 2011 – O
@@ -419,11 +417,8 @@ sur l’interruption du tir des cerfs portant des bois. Un répondeur
 téléphonique (026 305 23 53) renseignant sur le déroulement de la chasse
 du cerf est mis à la disposition des chasseurs par le Service.
 Art. 9
-
 Chasses complémentaires
-
 1 Si, eu égard à l’équilibre entre la forêt et le gibier ainsi qu’aux dégâts
-
 causés aux cultures agricoles, la régulation des populations d’ongulés par la
 chasse prévue par la présente ordonnance est insuffisante, le Service
 organise des chasses complémentaires.
@@ -547,7 +542,7 @@ rayés).
 3 La chasse des sangliers est autorisée :
 – du 2 novembre au 31 décembre 2009,
 – du 2 novembre au 30 décembre 2010, 1)
-– du 2 novembre au 31 décembre 2011,
+– du 2 novembre au 31 décembre 2011, 2)
 à l’exclusion des vendredis. Si le nombre de sangliers abattus durant ces
 périodes est insuffisant, la Direction des institutions, de l’agriculture et
 des forêts peut prolonger cette chasse jusqu’à la fin du mois de février.
@@ -569,6 +564,10 @@ est autorisé.
 1) Chasse prolongée jusqu’au 31.1.2011 par ordonnance du 17.12.2010 (ROF
 
 2010_148).
+
+2 )Chasse prolongée jusqu’au 31.1.2012, à l’exception des réserves et réserves
+
+partielles, par ordonnance du 30.11.2011 (ROF 2011_133).
 
 Art. 14
 
@@ -601,9 +600,6 @@ recherche du gibier blessé.
 8 Le tir des laies qui conduisent des marcassins rayés est interdit.
 9 L’agrainage avec au plus 10 kg de maïs par semaine et par chasseur est
 autorisé.
-10 Les chasseurs ne peuvent pénétrer dans la réserve qu’une heure au
-maximum avant l’heure d’ouverture de la chasse. Ils doivent en sortir au
-plus tard trente minutes après l’heure de fermeture de la chasse.
 
 12
 
@@ -611,6 +607,11 @@ Exercice de la chasse en 2009, 2010 et 2011 – O
 
 922.15
 
+10
+
+Les chasseurs ne peuvent pénétrer dans la réserve qu’une heure au
+maximum avant l’heure d’ouverture de la chasse. Ils doivent en sortir au
+plus tard trente minutes après l’heure de fermeture de la chasse.
 Art. 15
 
 Chasse d’hiver du gibier d’eau sur les bords des cours d’eau,
@@ -643,21 +644,19 @@ de Morat, de Schiffenen et de la Gruyère.
 5 Le permis E cormoran confère à son titulaire le droit de tirer en plaine
 les cormorans exclusivement, selon les dispositions du présent article.
 Art. 16
-
 Chasse sur le lac de Neuchâtel
-
 Le permis F confère à son titulaire le droit de tirer le gibier d’eau, en
 bateau, sur le lac de Neuchâtel, dans les limites fixées par le concordat du
-19 février 1998 concernant la chasse sur le lac de Neuchâtel, du 1er octobre
-au 31 janvier.
 
 13
 
 Exercice de la chasse en 2009, 2010 et 2011 – O
 
-Art. 17
-
 922.15
+
+19 février 1998 concernant la chasse sur le lac de Neuchâtel, du 1er octobre
+au 31 janvier.
+Art. 17
 
 Chasse sur le lac de Morat
 
@@ -682,7 +681,6 @@ Schiffenen.
 2. CHIENS
 Art. 19
 1 Aux conditions fixées par l’article 28 RExCha, les essais de chiens sont
-
 autorisés :
 – du 2 au 19 septembre 2009,
 – du 1er au 18 septembre 2010,
@@ -692,28 +690,20 @@ autorisés :
 chiens (moins de 3 ans) en formation ou des chiens annoncés aux examens
 peuvent commencer à partir du 15 août, à l’exclusion des mardis et des
 vendredis.
-3. CONTRÔLE DU GIBIER ABATTU
-Art. 20
-
-Formules et marques de contrôle
-
-1 Avec le permis A, il est délivré, selon les taxes payées :
 
 14
 
 Exercice de la chasse en 2009, 2010 et 2011 – O
 
-–
-
 922.15
 
-une marque de contrôle (bracelet) pour le chamois.
-
+3. CONTRÔLE DU GIBIER ABATTU
+Art. 20
+Formules et marques de contrôle
+1 Avec le permis A, il est délivré, selon les taxes payées :
+– une marque de contrôle (bracelet) pour le chamois.
 2 Avec le permis B, il est délivré, selon les taxes payées :
-
-–
-
-une ou deux marques de contrôle (bracelet) pour chevreuil de 13 kg ou
+– une ou deux marques de contrôle (bracelet) pour chevreuil de 13 kg ou
 plus ;
 – une marque de contrôle (bracelet) pour chevreuil de moins de 13 kg.
 3 Avec le permis pour la chasse du cerf, il est délivré :
@@ -747,18 +737,21 @@ muni d’un appareil émetteur ou de localisation, l’animal est séquestré.
 3 En cas de tir d’un harle bièvre ou d’un canard protégé selon le droit
 cantonal (notamment sarcelle d’été, canard chipeau, canard siffleur, canard
 pilet, canard souchet, garrot à œil d’or), l’animal doit être remis à un gardefaune ; il est séquestré. Le chasseur doit payer une indemnité de 30 francs.
-4 Le Service fixe les indemnités à payer en cas de tir par erreur lors des
-chasses complémentaires.
-
 15
 
 Exercice de la chasse en 2009, 2010 et 2011 – O
 
 922.15
 
+4 Le Service fixe les indemnités à payer en cas de tir par erreur lors des
+
+chasses complémentaires.
+
 4. DISPOSITIONS PÉNALES ET FINALES
 Art. 22
+
 Contraventions
+
 Les infractions aux dispositions de la présente ordonnance constituent des
 contraventions au sens de l’article 54 al. 1 let. b et al. 3 LCha.
 Art. 23
