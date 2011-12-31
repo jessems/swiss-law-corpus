@@ -4,8 +4,8 @@ sr: "944.021.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/380"
 title: "Ordinanza del DEFR del 7 giugno 2010 sulla dichiarazione concernente il legno e i prodotti del legno"
 lang: "it"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20101001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20101001-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/380/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-380-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ i prodotti del legno
 
 944.021.1
 
-del 7 giugno 2010 (Stato 1° ottobre 2010)
+del 7 giugno 2010 (Stato 1° gennaio 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 1 capoverso 2 e 2 capoverso 2 dell’ordinanza del 4 giugno 20101
@@ -53,8 +53,7 @@ RS 944.021
 L’elenco può essere consultato sul sito Internet www.konsum.admin.ch.
 3
 Il testo di tale norma può essere richiesto al Centro svizzero d’informazione sulle regole
-tecniche (switec), Bürglistrasse 29, 8400 Winterthur; telefono 052 224 54 54,
-Internet: www.snv.ch.
+tecniche (switec), Bürglistrasse 29, 8400 Winterthur, Internet: www.snv.ch
 
 1
 
@@ -62,7 +61,7 @@ Internet: www.snv.ch.
 
 Protezione dei consumatori
 
-Allegato
+Allegato4
 (art. 1)
 
 Legno e prodotti del legno per i quali vale l’obbligo
@@ -73,7 +72,8 @@ Voce di tariffa
 Designazione degli articoli
 
 4401 senza
-4401.3000
+4401.3100 e
+4401.3900
 
 Legna da ardere in tondelli, ceppi, ramaglie, fascine o in forme
 simili; legno in piccole placche o in particelle
@@ -133,6 +133,20 @@ Pali e travi in legno massiccio
 
 Mobili per sedersi con parti principali in legno massiccio
 
+4
+
+2
+
+Aggiornato dal n. I dell’O del DFE del 2 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6267).
+
+Dichiarazione concernente il legno e i prodotti del legno. O del DFE
+
+Voce di tariffa
+(VT)
+
+Designazione degli articoli
+
 9403.3000
 9403.4000
 9403.5000
@@ -140,4 +154,12 @@ Mobili per sedersi con parti principali in legno massiccio
 
 Altri mobili con parti principali in legno massiccio
 
-2
+944.021.1
+
+3
+
+944.021.1
+
+4
+
+Protezione dei consumatori
