@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "944.1"
 title: "Tourismusgesetz"
 lang: "de"
-version: "2010-02-06"
-source: "https://bgs.zg.ch/api/de/texts_of_law/944.1/versions/327/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/944.1/versions/328/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20219"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Tourismusgesetz
 
-Vom 27. März 2003 (Stand 6. Februar 2010)
+Vom 27. März 2003 (Stand 1. Januar 2012)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -30,7 +30,7 @@ beschliesst:
 <sup>1</sup> Der Kanton kann Beiträge ausrichten an:
 
 - a) Kantonale, regionale oder schweizerische Tourismus- und Tourismusmarketingorganisationen und -institutionen;
-- b) eidgenössisch konzessionierte Transportunternehmungen an die Deckung der Betriebsdefizite im Tourismusbereich;
+- b) \* eidgenössisch konzessionierte Transportunternehmungen an die ungedeckten Kosten von Angeboten im Tourismusbereich;
 - c) Betreiberinnen und Betreiber von öffentlich zugänglichen Einrichtungen und Angeboten im kantonalen Tourismusbereich;
 - d) Organisatorinnen und Organisatoren von Tourismusanlässen mit zumindest kantonaler Ausstrahlung.
 
@@ -68,12 +68,14 @@ GS 27, 763
 |---|---|---|---|---|
 | 27.03.2003 | 01.01.2004 | Erlass | Erstfassung | GS 27, 763 |
 | 26.11.2009 | 06.02.2010 | § 7 Abs. 1 | geändert | GS 30, 427 |
+| 25.11.2010 | 01.01.2012 | § 2 Abs. 1, b) | geändert | GS 31, 41 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.03.2003 | 01.01.2004 | Erstfassung | GS 27, 763 |
+| § 2 Abs. 1, b) | 25.11.2010 | 01.01.2012 | geändert | GS 31, 41 |
 | § 7 Abs. 1 | 26.11.2009 | 06.02.2010 | geändert | GS 30, 427 |
 
 [^1]: BGS 111.1
