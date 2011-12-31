@@ -3,271 +3,119 @@ jurisdiction: "SH"
 number: "837.302"
 title: "Vertrag zwischen dem Kanton Schaffhausen und der Einwohnergemeinde Neuhausen am Rheinfall betreffend die Delegation des Arbeitsamtes der Gemeinde Neuhausen am Rheinfall an den Kanton"
 lang: "de"
-version: "1993-01-01"
-source: "https://www.lexfind.ch/tolv/72692/de"
+version: "2012-01-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/837.302/versions/1651/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14390"
-format: "pdf"
+format: "lexwork"
 ---
 
 837.302
 
-Vertrag
-zwischen dem Kanton Schaffhausen
-und der Einwohnergemeinde Neuhausen am
-Rheinfall
-betreffend die Delegation des Arbeitsamtes
-der Einwohnergemeinde Neuhausen am Rheinfall
-an den Kanton
-vom 14. Dezember 1993
+Vertrag zwischen dem Kanton Schaffhausen und der Einwohnergemeinde Neuhausen am Rheinfall betreffend die Delegation des Arbeitsamtes der Gemeinde Neuhausen am Rheinfall an den Kanton
 
-Gestützt auf Art. 93 Abs. 2 der Kantonsverfassung 1) schliessen der Kanton Schaffhausen (Kanton) und die Einwohnergemeinde Neuhausen am
-Rheinfall (Gemeinde) folgenden Vertrag:
-I.
-Die Gemeinde überträgt dem Kanton die Führung des Arbeitsamtes, insbesondere
- die Arbeitsvermittlung im Nahbereich
- die Durchführung der Stempelkontrolle
- Beratungsgespräche inkl. Präventivmassnahmen
- die Koordination mit den städt. Beschäftigungsprogrammen
- das Erstellen von Statistiken.
-II.
-Die Gemeinde entschädigt den Kanton nach den im Anhang festgelegten
-Bedingungen und dort aufgeführten Entschädigungsansätzen.
-2
-Anhang I und II gelten als integrierende Bestandteile dieses Vertrages.
-3
-Der Kanton übernimmt in eigener Verantwortung die Anstellung der
-Mitarbeiter des kantonalen Arbeitsamtes.
-4
-Dabei verpflichtet er sich, die Anzahl Betreuer nach den im Anhang
-festgelegten Berechnungswerten zu beschäftigen. Kommt er dieser Verpflichtung nicht nach, reduziert sich die Entschädigung durch die Gemeinde im gleichen Verhältnis, wobei diese Reduktion erst nach Überschreiten einer Toleranzgrenze von zehn Prozent angerechnet wird.
-1
+Vom 17.09.2012 (Stand 01.01.2012)
 
-Amtsblatt 1994, S. 73; Rechtsbuch 1964, Nr. 200c.
-Schaffhauser Rechtsbuch 1997
+Der Kanton Schaffhausen (Kanton) und die Einwohnergemeinde Neuhausen am Rheinfall (Gemeinde),
 
-1
+gestützt auf Art. 107 Abs. 1 der Kantonsverfassung,
 
-837.302
+beschliessen:
 
-Gemeindearbeitsamt Neuhausen a. Rhf. Delegation an den Kanton
-III.
-Die Entschädigung beinhaltet auch die Abgeltung für das Zurverfügungstellen der geeigneten Räumlichkeiten durch den Kanton und die mit
-der Tätigkeit verbundenen infrastrukturellen und administrativen Kosten.
-IV.
-Die Gemeinde anerkennt die im Arbeitslosenversicherungsgesetz
-(AVIG) 2) festgelegten Datenschutzbestimmungen.
-V.
-Dieser Vertrag gilt auf unbeschränkte Dauer.
-Eine Kündigung kann unter Beachtung einer einjährigen Kündigungsfrist auf das Ende eines Jahres erfolgen.
-3
-Bei einer Änderung der eidg. Gesetzgebung über die Arbeitslosenversicherung ist der Vertrag und/oder der Anhang zu überprüfen.
-4
-Eine Änderung oder Aufhebung des Vertrages und/oder des Anhanges in
-gegenseitigem Einvernehmen ist jederzeit möglich.
-5
-Vorschläge für Änderungen des Vertrages und/oder des Anhanges sind
-dem Vertragspartner bis jeweils Ende Februar vor dem folgenden Budgetjahr zu unterbreiten.
-1
-2
+###### Art. 1
 
-VI.
-1
-Dieser Vertrag tritt rückwirkend auf den 1. Januar 1993 in Kraft 3).
-2
-Er ersetzt die Vereinbarung vom 10. August 1983 sowie die Zusatzvereinbarung vom 4. Juni/23. Oktober 1984.
+<sup>1</sup> Die Gemeinde überträgt dem Kanton die Führung des Arbeitsamtes, insbesondere:
 
-2
+- a) die Erstberatung
+- b) das Erteilen von Informationen zum Thema Arbeitslosigkeit
+- c) die rechtliche Koordination von Fragestellungen zur Kündigung
+- d) das Ausfüllen der Wohnsitzbescheinigung
+- e) das Bereitstellen notwendiger Unterlagen und Dokumente
 
-Schaffhauser Rechtsbuch 1997
+###### Art. 2
 
-Gemeindearbeitsamt Neuhausen a. Rhf. Delegation an den Kanton
+<sup>1</sup> Die Gemeinde entschädigt den Kanton nach den im Anhang festgelegten Bedingungen und dort aufgeführten Entschädigungsansätzen.
 
-837.302
+<sup>2</sup> Anhang 1 gilt als integrierender Bestandteil dieses Vertrages.
 
-Anhang I
-zum Vertrag
-zwischen dem Kanton Schaffhausen und der
-Einwohnergemeinde Neuhausen am Rheinfall
-betreffend die Delegation des Arbeitsamtes
-der Gemeinde Neuhausen am Rheinfall
-an den Kanton vom 14. Dezember 1993
-1. Die Grundentschädigung für eine durchschnittliche Zahl von bis zu
-200 Stellensuchenden (Arbeitslose und eingeschriebene Stellensuchende gemäss BIGA-Statistik) beträgt für die Stadt Schaffhausen und
-die Gemeinde Neuhausen am Rheinfall zusammen Fr. 135'660.—pro
-Jahr. Die Gemeinden tragen die Grundentschädigung unabhängig von
-der Zahl der Stellensuchenden je zur Hälfte.
-Für eine durchschnittliche Zahl der Stellensuchenden beider Gemeinden
-von über 200 wird die zusätzliche Entschädigung wie folgt berechnet:
-Das Total der Stellensuchenden beider Gemeinden ergibt die entsprechende Entschädigungskategorie bzw. den Entschädigungsansatz gemäss Tabelle Ziff. 2. Davon wird die Grundentschädigung abgezogen.
-Der Restbetrag wird durch den Mittelwert der entsprechenden Entschädigungskategorie dividiert. Daraus resultiert eine Pro-KopfEntschädigung. Diese wird mit der Durchschnittszahl der Stellensuchenden pro Jahr der entsprechenden Gemeinde multipliziert. Zu diesem Zwischentotal wird die Grundentschädigung der Gemeinde dazugezählt. Dies ergibt die geschuldete Gesamtentschädigung pro Gemeinde und Jahr.
-Die Entschädigungen basieren auf einer Durchschnittszahl von 200 Stellensuchenden pro volles Betreuer- bzw. Vermittlerpensum. Die
-Grundentschädigung ist auch geschuldet, wenn die Zahl der Stellensuchenden unter 200 fällt.
+<sup>3</sup> Der Kanton übernimmt in Eigenverantwortung die Anstellung der Mitarbeiter des kantonalen Arbeitsamtes.
 
-2. Entschädigungsansätze
-EntschädigungsEntschädigungsSchaffhauser Rechtsbuch 1997
+<sup>4</sup> Dabei verpflichtet er sich, die Ressourcen nach den im Anhang festgelegten Berechnungswerten bereitzustellen.
 
-Grundentschädigung
-3
+###### Art. 3
 
-837.302
+<sup>1</sup> Die Entschädigung beinhaltet auch die Abgeltung für die Zurverfügungstellung der geeigneten Räumlichkeiten durch den Kanton und mit der Tätigkeit verbundenen infrastrukturellen und administrativen Kosten.
 
-Gemeindearbeitsamt Neuhausen a. Rhf. Delegation an den Kanton
-kategorie
-(Zahl der Stellensuchenden)
-0-
+###### Art. 4
 
-200
+<sup>1</sup> Die Gemeinde anerkennt die im Arbeitslosenversicherungsgesetz (AVIG) festgelegten Datenschutzbestimmungen.
 
-201 301 401 501 601 701 801 901 1'001 1'101 1'201 1'301 1'401 1'501 -
+###### Art. 5
 
-300
-400
-500
-600
-700
-800
-900
-1’000
-1'100
-1'200
-1'300
-1'400
-1'500
-1'600
-usw.
+<sup>1</sup> Dieser Vertrag gilt auf unbeschränkte Dauer.
 
-ansatz
-Total
+<sup>2</sup> Eine Kündigung kann unter Beachtung einer einjährigen Kündigungsfrist auf das Ende eines Jahres erfolgen.
 
-Schaff- Neuhausen
-hausen: a.Rhf.:
+<sup>3</sup> Bei einer Änderung der Bundesgesetzgebung über die Arbeitslosenversicherung sind der Vertrag und/oder der Anhang zu überprüfen.
 
-= 135'660.00
+<sup>4</sup> Eine Änderung oder Aufhebung des Vertrages und/oder des Anhanges ist in gegenseitigem Einvernehmen jederzeit möglich.
 
-67'830.00 67'830.00
+<sup>5</sup> Vorschläge für Änderungen des Vertrages und/oder des Anhanges sind dem Vertragspartner jeweils bis Ende Februar vor dem folgenden Budgetjahr zu unterbreiten.
 
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
-=
-+
+###### Art. 6
 
-Zusatzentschädigung:
-variabel gemäss Ziff. 1
+<sup>1</sup> Dieser Vertrag tritt rückwirkend auf den 1. Januar 2012 in Kraft[^1].
 
-180'880.00
-226'100.00
-271'320.00
-316'540.00
-361'760.00
-406'980.00
-452'200.00
-497'420.00
-542'640.00
-587'860.00
-633'080.00
-678'300.00
-723'520.00
-768'740.00
-45'220.00
+<sup>2</sup> Er ersetzt den Vertrag vom 14. Dezember 1993.
 
-Berechnungsbeispiel siehe Anhang II
-3. Diese Ansätze basieren auf dem Indexstand November 1992 von
-135.8 Punkten.
-4. Eine Anpassung derselben erfolgt jährlich nach dem Stand des Landesindexes der Konsumentenpreise (BIGA) per 30. September des
-Rechnungsjahres.
-5. Massgebend für die Festlegung der Zahl der Stellensuchenden ist der
-Durchschnitt der letzten 12 Monate (von Oktober bis September).
-Die Zahl der Stellensuchenden der Stadt Schaffhausen und der Gemeinde Neuhausen am Rheinfall wird für die Berechnung der entsprechenden Entschädigungskategorie zusammengezählt und unter den
-Gemeinden gemäss Ziff. 1 Abs. 3 aufgeteilt.
-6. Die Rechnungsstellung durch den Kanton erfolgt jeweils spätestens
-bis 30. November des laufenden Jahres für das ganze Jahr. Die Gemeinden verpflichten sich, die Rechnungen bis spätestens Ende des
-gleichen Jahres zu bezahlen.
+# A1 Anhang 1: Entschädigungsansätze
 
-4
+###### Art. A1-1
 
-Schaffhauser Rechtsbuch 1997
+<sup>1</sup> Die Entschädigung wird nach dem effektiven Aufwand anhand der Anzahl Anmeldungen (Neuzugänge) berechnet. Dabei wird mit durchschnittlich 30 Minuten Zeitaufwand pro stellensuchender Person (STES) gerechnet. Der entsprechende Zeitaufwand wird mit einem internen Stundensatz, welcher auf den Vollzugskosten RAV/LAM/KAST und den geleisteten Pensen basiert, verrechnet. Dieser Stundensatz wird alle fünf Jahre überprüft und wenn nötig angepasst.
 
-837.302
+###### Art. A1-2
 
-Gemeindearbeitsamt Neuhausen a. Rhf. Delegation an den Kanton
+<sup>1</sup> Der interne Stundensatz berechnet sich wie folgt:
 
-Anhang II
-zum Vertrag
-zwischen dem Kanton Schaffhausen und der
-Einwohnergemeinde Neuhausen am Rheinfall
-betreffend die Delegation des Arbeitsamtes
-der Gemeinde Neuhausen am Rheinfall
-an den Kanton vom 14. Dezember 1993
+- a) Eff. Aufwand RAV/LAM/KAST 2011: Fr. 5'044'898.75 / Pensen: 40.23 = Kosten pro Pensum: Fr. 125'401.40
+- b) Jahressollzeit 2011: 2100 Std. - Ferien (24 Tage) = Netto Arbeitszeit: 1900 Std.
+- c) Kosten pro Pensum (gerundet) (Fr. 125'400.00) / Netto Arbeitszeit (1900 Std.) = Kosten pro Std.: Fr. 66.00
+- d) Kosten pro STES (Zeitaufwand 30 Minuten): Fr. 33.00
 
-Berechnungsbeispiel
-Ermitteln der Entschädigungskategorie:
-Total Stellensuchende Stadt Schaffhausen
-im Jahresmittel
-Total Stellensuchende Neuhausen a. Rhf. Im Jahresmittel
+###### Art. A1-3
 
-970
-290
+<sup>1</sup> Die Höhe der Entschädigung berechnet sich wie folgt: Anzahl Anmeldungen (Neuzugänge) x Kosten pro STES = Entschädigungszahlung.
 
-Total
+###### Art. A1-4
 
-1'260
+<sup>1</sup> Massgebend für die Festlegung der Zahl der Anmeldungen (Neuzugänge) ist die Zahl der Anmeldungen der letzten zwölf Monate (von Oktober bis September) gemäss SECO-Statistik.
 
-Entschädigungskategorie = 1201 - 1'300
-Ansatz gemäss Tabelle
-./. Grundentschädigung
+###### Art. A1-5
 
-633'080.—
-135'660.—
+<sup>1</sup> Für das Jahr 2011 hätten sich nach diesem Berechnungsmodell folgende Entschädigungen ergeben:
 
-Berechnungsgrundlage für die Pro-Kopf-Belastung
-dividiert durch den Mittelwert der
-Kategorie (1'201 - 1'300) 1'250
-pro Kopf Belastung pro Stellensuchenden/Jahr 397.90
+| Gemeinde | Anmeldungen (Neuzugänge) 10/2010–09/2011 | Kosten pro STES | Entschädigung |
+|---|---|---|---|
+| Schaffhausen | 1'297 | Fr. 33.00 | Fr. 42'801.00 |
+| Neuhausen | 486 | Fr. 33.00 | Fr. 16'038.00 |
+| Total | 1'783 | Fr. 33.00 | Fr. 58'839.00 |
 
-497'420.—
+###### Art. A1-6
 
-Belastung Stadt Schaffhausen 970 x 397.90 =
-zuzüglich Grundentschädigung
+<sup>1</sup> Die Rechnungsstellung durch den Kanton erfolgt jeweils für das ganze Jahr und spätestens bis 30. November des laufenden Jahres. Die Gemeinde verpflichtet sich, die Rechnung bis spätestens Ende des gleichen Jahres zu bezahlen.
 
-385'963.—
-67'830.—
+Abl. 2013, S. 241
 
-Total Belastung Stadt Schaffhausen
-Belastung Neuhausen a.Rhf.
-290 x 397.90 =
-zuzüglich Grundentschädigung
+# Änderungstabelle - Nach Beschluss
 
-453'793.—
-115'391.—
-67'830.—
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 17.09.2012 | 01.01.2012 | Erlass | Erstfassung | Abl. 2013, S. 241 |
 
-Total Belastung Neuhausen a.Rhf.
+# Änderungstabelle - Nach Artikel
 
-183'221.--
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.09.2012 | 01.01.2012 | Erstfassung | Abl. 2013, S. 241 |
 
-Fussnoten:
-1) SHR 101.000.
-2) SR 837.0
-3) Amtsblatt 1994, S. 73.
-Schaffhauser Rechtsbuch 1997
-
-5
-
-837.302
-
-6
-
-Gemeindearbeitsamt Neuhausen a. Rhf. Delegation an den Kanton
-
-Schaffhauser Rechtsbuch 1997
+[^1]: Amtsblatt 2013, S. 241.
