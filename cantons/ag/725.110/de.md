@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "725.110"
 title: "Dekret über die Grundbuchgebühren"
 lang: "de"
-version: "2009-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.110/versions/481/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/725.110/versions/1363/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/742"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dekret<br>über die Grundbuchgebühren
 
-Vom 07.05.1980 (Stand 01.07.2009)
+Vom 07.05.1980 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -76,6 +76,10 @@ beschliesst:
 <sup>4</sup> Löschungen im Gläubigerregister sind gebührenfrei. \*
 
 <sup>5</sup> … \*
+
+###### § 6a \* Umwandlung bestehender Grundpfandrechte
+
+<sup>1</sup> Für die Umwandlung bestehender Grundpfandrechte beträgt die Gebühr Fr. 90.– für ein einzelnes Grundstück. Für jedes weitere Grundstück beträgt die Gebühr Fr. 30.–.
 
 ###### § 7 \* Nachgangserklärungen von Dienstbarkeits- und Vormerkungsberechtigten
 
@@ -210,6 +214,7 @@ Bd. 10 S. 251
 | 25.11.2008 | 01.07.2009 | § 4a | eingefügt | 2009 S. 107 |
 | 25.11.2008 | 01.07.2009 | § 6 Abs. 4 | geändert | 2009 S. 107 |
 | 25.11.2008 | 01.07.2009 | § 6 Abs. 5 | aufgehoben | 2009 S. 107 |
+| 24.05.2011 | 01.01.2012 | § 6a | eingefügt | 2011/6-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -225,6 +230,7 @@ Bd. 10 S. 251
 | § 6 Abs. 3 | 13.01.2004 | 01.05.2004 | geändert | 2004 S. 29 |
 | § 6 Abs. 4 | 25.11.2008 | 01.07.2009 | geändert | 2009 S. 107 |
 | § 6 Abs. 5 | 25.11.2008 | 01.07.2009 | aufgehoben | 2009 S. 107 |
+| § 6a | 24.05.2011 | 01.01.2012 | eingefügt | 2011/6-09 |
 | § 7 | 13.01.2004 | 01.05.2004 | totalrevidiert | 2004 S. 29 |
 | § 8 | 13.01.2004 | 01.05.2004 | totalrevidiert | 2004 S. 29 |
 | § 9 Abs. 1 | 13.01.2004 | 01.05.2004 | geändert | 2004 S. 29 |
