@@ -1,138 +1,317 @@
 ---
 jurisdiction: "FR"
 number: "122.8.41"
-title: "Beschluss betreffend die Entschädigungen der Mitglieder der Kommissionen der Staatsverwaltung"
+title: "Verordnung über die Entschädigung der Mitglieder der Kommissionen des Staates"
 lang: "fr"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/25784/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/25787/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5683"
 format: "pdf"
 ---
 
 122.8.41
-Arrêté
-du 28 novembre 1983
+Ordonnance
+du 16 novembre 2010
 
-sur les indemnités dues aux membres des commissions de
-l’Etat
-
+concernant la rémunération des membres des commissions
+de l’Etat
 Le Conseil d’Etat du canton de Fribourg
-Considérant :
-L’arrêté du 28 décembre 1981 fixant les indemnités des membres des
-commissions de l’administration de l’Etat a suscité certaines difficultés
-d’application.
-Des notions doivent être précisées et des adjonctions apportées.
-Par la même occasion, il y a lieu de tenir compte, pour la fixation des
-indemnités, de l’évolution de l’indice des prix à la consommation depuis
-octobre 1981.
-Sur la proposition de la Direction des finances,
+Vu les articles 53 et 64 de la loi sur l’organisation du Conseil d’Etat et de
+l’administration (LOCEA) ;
+Vu le règlement du 31 octobre 2005 sur l’organisation et le fonctionnement
+des commissions de l’Etat (ROFC) ;
+Sur la proposition de la Direction de la sécurité et de la justice et de la
+Direction des finances,
 
 Arrête :
 Art. 1
-Champ d’application
-1 Le présent arrêté s’applique aux membres des commissions ci-après :
-a) les commissions de l’Etat prévues par une loi, un règlement ou un
-arrêté de portée générale ;
-b) les commissions ad hoc instituées par le Conseil d’Etat ;
-c) les organes des établissements et autres institutions de l’Etat, à
-l’exclusion de la Banque cantonale de Fribourg, des Entreprises
-électriques fribourgeoises, de l’Etablissement cantonal d’assurance des
-bâtiments et de l’Etablissement d’assurance des animaux de rente.
-2 Les groupes de travail ou d’étude institués par une Direction ne sont
-rémunérés que sur décision du Conseil d’Etat.
-Art. 2
 
-Indemnités de séance
-a) En général
-1 Les membres des commissions reçoivent une indemnité de séance de 140
-francs par journée et de 90 francs par demi-journée ; le président et le
+Champ d’application
+
+La présente ordonnance règle la rémunération des membres des
+commissions de l’Etat et des membres des groupes de travail institués par
+le Conseil d’Etat.
+2 Par commission, on entend les commissions instituées par un acte
+législatif (commissions permanentes) ou par une décision du Conseil d’Etat
+(commissions non permanentes), telles qu'elles sont définies dans le
+règlement sur l’organisation et le fonctionnement des commissions de
+l’Etat.
+3 Par groupe de travail, on entend les groupes d’étude et les autres
+structures appropriées institués par le Conseil d’Etat pour une tâche
+déterminée.
+4 Les commissions administratives et les commissions de surveillance des
+établissements de l’Etat dotés de la personnalité juridique sont soumises à
+la présente ordonnance dans la mesure où la législation spéciale n’en
+dispose pas autrement.
 1
 
-Commissions de l'Etat, indemnités des membres – A
+1
+
+Commissions de l'Etat, rémunération – O
 
 122.8.41
 
-secrétaire reçoivent une indemnité de 180 francs par journée et de 110
-francs par demi-journée.
-2 Toutefois, si la durée de la séance est inférieure à cinq heures pour une
-journée et à deux heures pour une demi-journée, l’indemnité est diminuée
-de 25 francs par heure en moins ; pour les fractions d’heure, l’heure est
-comptée en plein dès la demi-heure.
+Art. 2
+
+Rémunération pour les séances
+a) Principes
+1 Les membres des commissions sont rémunérés pour les travaux qu’ils
+effectuent en séance.
+2 Les membres des groupes de travail institués par le Conseil d’Etat pour un
+mandat déterminé peuvent être rémunérés si l’importance et la spécificité
+de la tâche le justifient. La rémunération est décidée par le Conseil d’Etat,
+après consultation du Service du personnel et d’organisation.
+3 Les magistrats ou magistrates ainsi que le personnel de l’Etat et de ses
+établissements reçoivent la moitié de l’indemnité de membre, de président
+ou présidente ou de secrétaire. Il en va de même des institutions
+subventionnées par l’Etat appliquant les mêmes normes salariales que
+celui-ci.
+4 Le Conseil d’Etat adapte les indemnités à l’évolution de l’indice des prix
+à la consommation. Cette adaptation est calculée à la fin de la période
+administrative, en novembre (indice de base : décembre 2005 = 100 pts) ;
+elle prend effet pour la période suivante.
 Art. 3
+b) Indemnités de base
+1 Les membres des commissions et des groupes de travail qui ont droit à
+une rémunération perçoivent les indemnités de base suivantes :
+Fr.
 
-b) Magistrats et personnel de l’Etat ainsi que des institutions
-subventionnées
-1 Les magistrats, le personnel de l’Etat et de ses établissements reçoivent la
-moitié de l’indemnité de membre, de président ou de secrétaire.
-2 Il en est de même des institutions subventionnées par l’Etat appliquant les
-mêmes normes salariales que celui-ci.
+a) Président ou présidente, secrétaire
+–
+
+la journée
+
+240.–
+
+–
+
+la demi-journée
+
+150.–
+
+b) Membres
+–
+
+la journée
+
+190.–
+
+–
+
+la demi-journée
+
+120.–
+
+2 La rémunération comprend les travaux préparatoires aux séances.
+3 Le montant de l’indemnité est calculé sur une journée si la séance dure
+
+plus de quatre heures et sur une demi-journée si la séance dure quatre
+heures et moins.
 Art. 4
-Arrêtés de nomination
-Les arrêtés de nomination des commissions précisent le droit à
-l’indemnisation. Ils sont soumis à la Direction des finances pour préavis.
-Art. 5
-Travaux particuliers
-Pour des travaux particuliers dûment ordonnés et exécutés hors séance, une
-indemnité de 30 à 60 francs par heure est accordée en fonction de la
-difficulté et de la nature du travail, sur la base d’un décompte détaillé.
-L’indemnité est fixée par la Direction dont relève la commission, en accord
-avec la Direction des finances.
-Art. 6
-Autre mode de rémunération
-Si l’ampleur de l’activité exercée le justifie ou que d’autres circonstances
-spéciales l’exigent, le Conseil d’Etat peut fixer, dans l’arrêté de
-nomination, un autre mode de rémunération que celui qui est prévu aux
-articles 2, 3 et 5, notamment pour le président ou le secrétaire de la
-commission.
-Art. 7
-Indemnité de subsistance et de logement
-Les articles 128 à 131 du règlement du 17 décembre 2002 du personnel de
-l’Etat sont applicables par analogie à l’indemnité de subsistance et de
-logement des membres des commissions.
-Art. 8
 
-Indemnité de déplacement
+c) Autre mode de rémunération
 
-Les articles 119 à 127 du règlement du 17 décembre 2002 du personnel de
-l’Etat sont applicables par analogie aux membres des commissions pour
-l’indemnité par kilomètre parcouru sur le trajet le plus direct ou au
-remboursement du prix des transports publics. Le déplacement est compté
+1 Si la nature de l’activité, le degré de difficulté de celle-ci, ou si d’autres
+
+circonstances spéciales le justifient, le Conseil d’Etat fixe dans l’acte de
+nomination ou dans un acte séparé un autre mode de rémunération. Pour les
+
 2
 
-Commissions de l'Etat, indemnités des membres – A
+Commissions de l'Etat, rémunération – O
 
 122.8.41
 
-du lieu de travail au lieu de la séance, à moins qu’il ne soit fait directement
-du domicile.
+groupes de travail, cette compétence appartient au Conseil d’Etat, après
+consultation du Service du personnel et d’organisation.
+2 Par circonstances spéciales, on entend notamment la perte de gain ainsi
+que l’expérience et les qualifications spécifiques exigées.
+3 Le tarif des indemnités forfaitaires horaires figure dans l'annexe 1 à la
+présente ordonnance.
+Art. 5
+Rémunération pour travaux spéciaux hors séance
+Pour des travaux particuliers hors séance dûment ordonnés par la
+commission ou le groupe de travail, ou leur président ou présidente, une
+indemnité forfaitaire horaire, couvrant aussi les débours, est accordée.
+
+1
+
+2 Le tarif de ces indemnités figure dans l'annexe 1 à la présente ordonnance.
+
+L’indemnité est fixée par la Direction concernée, en accord avec le
+Service du personnel et d’organisation.
+3
+
+Art. 6
+
+Indemnités spéciales
+
+Les dispositions du règlement du personnel de l’Etat s’appliquent par
+analogie aux indemnités de subsistance, aux indemnités de transport et aux
+indemnités en cas de dommages.
+Art. 7
+Paiement
+Le paiement des indemnités est ordonné par les Directions ou les services
+dont relèvent les commissions et les groupes de travail.
+Art. 8
+Contrôle
+La Direction des finances est chargée du contrôle de l’application de la
+présente ordonnance.
 Art. 9
 
-Paiement des indemnités
+Abrogations
 
-Le paiement des indemnités est ordonnancé par les Directions ou les
-services dont relèvent les commissions.
+1 Sont abrogés :
+
+a) l’arrêté du 28 novembre 1983 sur les indemnités dues aux membres des
+commissions de l’Etat (RSF 122.8.41) ;
+b) l’arrêté du 28 décembre 1984 fixant la rémunération horaire pour les
+travaux hors séance des membres de certaines commissions de l’Etat et
+les travaux de personnes chargées d’exécuter un mandat (RSF
+122.8.42).
+2 Tous les arrêtés du Conseil d’Etat non publiés fixant la rémunération de
+membres de commissions de l’Etat sont en outre abrogés.
+
+3
+
+Commissions de l'Etat, rémunération – O
+
+122.8.41
+
 Art. 10
+Modifications
+Les textes suivants sont modifiés selon les dispositions figurant dans
+l'annexe 2, qui fait partie intégrante de la présente ordonnance.
+1. ordonnance du 25 novembre 2003 instituant une Commission pour
+l’intégration des migrants et contre le racisme (RSF 114.22.12) ;
+2. arrêté du 7 février 1994 fixant les modalités de fonctionnement du
+comité de la Caisse de prévoyance du personnel de l’Etat (RSF
+122.73.13) ;
+3. règlement du 28 décembre 1984 concernant la Commission
+d’acquisition des immeubles (RSF 122.93.12) ;
+4. tarif du 16 septembre 1996 des frais et honoraires perçus par la
+Commission d’acquisition des immeubles (RSF 122.93.16) ;
+5. règlement du 9 décembre 1986 d’exécution de la loi sur le registre
+foncier (RSF 214.5.11) ;
+6. règlement du 22 mars 2005 sur la mensuration officielle (RMO) (RSF
+214.6.11) ;
+7. ordonnance du 24 mai 2005 concernant les taxes d’examens finals et les
+indemnités pour le cours préparatoire à la Haute Ecole pédagogique
+(RSF 412.2.15) ;
+8. ordonnance du 4 mai 2009 instituant un Conseil cantonal de prévention
+et de sécurité (RSF 551.12) ;
+9. règlement du 17 décembre 1996 concernant l’organe d’estimation en
+matière d’impôt destiné à compenser la diminution de l’aire agricole et
+en matière de droits de mutation (RSF 635.6.12) ;
+10. arrêté du 2 juillet 1968 fixant l’organisation et les attributions de la
+Commission cantonale pour la protection de la nature et du paysage
+(RSF 721.0.12) ;
+11. règlement du 14 juin 2004 concernant la promotion de la santé et la
+prévention (RSF 821.0.11) ;
+12. arrêté du 28 novembre 2000 sur le Conseil de santé et la Commission
+de planification sanitaire (RSF 821.0.13) ;
+13. ordonnance du 9 mars 2010 sur la Commission d’éthique de recherche
+(RSF 821.20.22) ;
+14. arrêté du 18 décembre 1990 d’exécution de l’ordonnance fédérale sur la
+prévention des accidents et des maladies professionnelles (AOPA)
+(RSF 842.3.11) ;
 
-Contrôle
+4
 
-La Direction des finances est chargée du contrôle de l’application du
-présent arrêté.
+Commissions de l'Etat, rémunération – O
+
+122.8.41
+
+15. règlement du 5 février 1990 d’exécution de la loi instituant un Office de
+conciliation en matière de conflits collectifs de travail (RSF 862.21).
 Art. 11
-
-Abrogation
-
-Sont abrogés :
-a) l’arrêté du 28 décembre 1981 fixant les indemnités des membres des
-commissions de l’Etat ;
-b) l’article 4 du règlement d’exécution du 30 décembre 1975 de la loi du
-22 mai 1975 sur la Caisse de prévoyance du personnel de l’Etat.
-Art. 12
 
 Entrée en vigueur
 
-1 Cet arrêté entre en vigueur le 1er janvier 1984.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+La présente ordonnance entre en vigueur le 1er janvier 2012.
 
-imprimé en livrets.
+5
 
-3
+122.8.41
+
+Commissions de l'Etat, rémunération – O
+
+ANNEXE 1
+Tarif des indemnités forfaitaires horaires
+(art. 4 al. 3 et art. 5 al. 2 de l’ordonnance)
+La rémunération par heure de travail est fixée dans les limites du tarif
+horaire suivant :
+Tarif horaire en francs
+Minimum
+
+Maximum
+
+92.–
+92.–
+92.–
+69.–
+69.–
+31.–
+
+154.–
+154.–
+154.–
+100.–
+100.–
+54.–
+
+54.–
+54.–
+54.–
+46.–
+38.–
+
+84.–
+84.–
+84.–
+69.–
+61.–
+
+38.–
+23.–
+
+61.–
+38.–
+
+Personnes du secteur privé et extérieures
+à l’administration cantonale
+Avocat avec étude
+Architecte et ingénieur avec bureau privé
+Médecin
+Ingénieur et architecte
+Economiste, juriste et avocat
+Secrétariat
+Personnel de l’Etat ou de ses établissements
+Professeur d’université
+Magistrat de l’ordre judiciaire
+Médecin
+Chef de service et avocat
+Juriste, économiste, ingénieur et
+architecte EPF
+Ingénieur et architecte HES
+Secrétariat
+
+Ces indemnités comprennent les débours (frais de déplacement, frais de
+subsistance, frais administratifs).
+La rémunération par heure de travail des personnes exerçant une autre
+profession que celles qui sont prévues ci-dessus est fixée par le Conseil
+d’Etat, en accord avec le Service du personnel et d’organisation.
+
+6
+
+Commissions de l'Etat, rémunération – O
+
+122.8.41
+
+ANNEXE 2
+Modifications de textes de rang réglementaire
+Les textes mentionnés à l’article 10 de l'ordonnance sont modifiés comme il
+suit :
+...
+
+7
