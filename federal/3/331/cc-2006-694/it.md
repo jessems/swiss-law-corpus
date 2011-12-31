@@ -4,8 +4,8 @@ sr: "331"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/694"
 title: "Ordinanza del 29 settembre 2006 sul casellario giudiziale (Ordinanza VOSTRA)"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20110401-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/694/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-694-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sul casellario giudiziale
 331
 
 (Ordinanza VOSTRA)
-del 29 settembre 2006 (Stato 1° aprile 2011)
+del 29 settembre 2006 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 367 capoversi 3 e 6 del Codice penale1 (CP) e
@@ -753,7 +753,7 @@ RS 101
 Abrogata dal n. 13 dell’all. all’O del 12 dic. 2008, con effetto dal 1° gen. 2009
 (RU 2008 6305).
 Introdotto dal n. I dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008 (RU 2008 51).
-Nuovo testo giusta il n. II 13 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
+Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
 informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 Introdotto dal n. 13 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6305).
@@ -824,10 +824,39 @@ sussistono indizi secondo cui potrebbero costituire un pericolo per persone
 degne di protezione giusta l’articolo 22
 capoverso 1 LMSI.
 
-2 A tale scopo presentano richiesta scritta all’UFG o al servizio di coordinamento
+1bis L’autorità cantonale secondo l’articolo 316 capoverso 1bis del Codice civile24
 
-cantonale.
+può richiedere, sotto forma di un estratto di VOSTRA, i dati concernenti sentenze e
+procedimenti penali pendenti ai fini della verifica dell’idoneità dei futuri genitori
+adottivi secondo l’articolo 5 capoverso 6 dell’ordinanza del 29 giugno 201125
+sull’adozione.26
+2 A tale scopo le autorità presentano richiesta scritta all’UFG o al servizio di coordi-
+
+namento cantonale.27
+
+22
+23
+24
+25
+26
+27
+
+RS 120
+Abrogata dal n. I dell’O del n. I dell’O del 14 dic. 2007, con effetto dal 15 feb. 2008
+(RU 2008 51).
+RS 210
+RS 211.221.36
+Introdotto dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal
+1° gen. 2012 (RU 2011 3637).
+Nuovo testo giusta il n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal
+1° gen. 2012 (RU 2011 3637).
+
+11
+
+331
 Art. 23
+
+Casellario giudiziale
 
 Estratti rilasciati ad autorità estere
 
@@ -842,20 +871,6 @@ Art. 24
 Estratti rilasciati a privati
 
 1 Soltanto l’UFG è abilitato al rilascio di estratti a privati.
-
-22
-23
-
-RS 120
-Abrogata dal n. I dell’O del n. I dell’O del 14 dic. 2007, con effetto dal 15 feb. 2008
-(RU 2008 51).
-
-11
-
-331
-
-Casellario giudiziale
-
 2 Il privato deve comprovare la propria identità.
 3 Un privato può ottenere un estratto su terzi unicamente se questi danno il loro
 
@@ -927,6 +942,12 @@ durata del periodo di prova (n. 4.15);
 11. in caso di interdizione all’esercizio di una professione: durata, tipo di attività
 vietata nonché portata dell’interdizione (interdizione totale dell’esercizio
 dell’attività o interdizione di esercitare autonomamente l’attività) (n. 4.17);
+12
+
+Ordinanza VOSTRA
+
+331
+
 12. menzione di un’eventuale norma di condotta o assistenza riabilitativa
 (n. 4.19);
 13. pene accessorie (n. 4.20);
@@ -934,12 +955,6 @@ dell’attività o interdizione di esercitare autonomamente l’attività) (n. 4
 15. autorità giudicante (n. 5.3);
 16. tipo di decisione (n. 5.4);
 17. data della liberazione (n. 5.5);
-12
-
-Ordinanza VOSTRA
-
-331
-
 18. pena eseguita, non eseguita (n. 5.6);
 19. misura (revoca, modifica o nuova misura) (n. 5.7);
 20. durata del periodo di prova prorogato (n. 5.8);
@@ -962,7 +977,7 @@ Art. 26
 
 conto. All’occorrenza può consultare l’iscrizione completa che la concerne; sono
 fatte salve le restrizioni del diritto d’accesso secondo l’articolo 9 della legge federale
-del 19 giugno 199224 sulla protezione dei dati (LPD).
+del 19 giugno 199228 sulla protezione dei dati (LPD).
 2 Chi intende far valere il proprio diritto all’informazione deve comprovare la pro-
 
 pria identità e presentare una domanda scritta.
@@ -970,11 +985,8 @@ pria identità e presentare una domanda scritta.
 
 allo schermo del computer o alle singole parti del programma di VOSTRA. Se registrata, la persona interessata può consultare integralmente allo sportello un estratto
 con tutte le iscrizioni. Tale documento scritto non può essere rilasciato.
-4 Se la persona in questione constata che l’estratto integrale contiene dati errati, può
 
-fare valere le sue pretese secondo l’articolo 25 LPD.
-
-24
+28
 
 RS 235.1
 
@@ -983,6 +995,10 @@ RS 235.1
 331
 
 Casellario giudiziale
+
+4 Se la persona in questione constata che l’estratto integrale contiene dati errati, può
+
+fare valere le sue pretese secondo l’articolo 25 LPD.
 
 Sezione 8: Sicurezza dei dati ed esigenze tecniche
 Art. 27
@@ -993,12 +1009,12 @@ Sicurezza dei dati
 
 a.
 
-l’ordinanza del 26 settembre 200325 sull’informatica nell’Amministrazione
+l’ordinanza del 26 settembre 200329 sull’informatica nell’Amministrazione
 federale;
 
 b.
 
-l’ordinanza del 14 giugno 199326 relativa alla legge federale sulla protezione
+l’ordinanza del 14 giugno 199330 relativa alla legge federale sulla protezione
 dei dati.
 
 2 Le autorità collegate prendono, nel proprio settore, provvedimenti adeguati d’or-
@@ -1037,26 +1053,25 @@ riscosso per ogni estratto.
 4 Nell’emolumento sono compresi gli esborsi, segnatamente i costi per la consulta-
 
 zione di terzi, le prestazioni in relazione al traffico dei pagamenti e all’incasso
-nonché nell’ambito della trasmissione, della comunicazione e del trattamento delle
-ordinazioni.
-5 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200427 sugli emo-
 
-lumenti.
-25
-26
-27
+29
+30
 
 14
 
 RS 172.010.58
 RS 235.11
-RS 172.041.1
 
 Ordinanza VOSTRA
 
-Art. 31
-
 331
+
+nonché nell’ambito della trasmissione, della comunicazione e del trattamento delle
+ordinazioni.
+5 Per il resto è applicabile l’ordinanza generale dell’8 settembre 200431 sugli emo-
+
+lumenti.
+Art. 31
 
 Ripartizione dei costi tra Confederazione e Cantoni
 
@@ -1076,7 +1091,7 @@ Art. 32
 
 Diritto applicabile
 
-Il trattamento di dati personali rilevati da VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 22 della LPD28.
+Il trattamento di dati personali rilevati da VOSTRA per scopi di ricerca, pianificazione e statistica è retto dall’articolo 22 della LPD32.
 Art. 33
 
 Comunicazione dei dati ’
@@ -1095,16 +1110,17 @@ Art. 34
 
 Abrogazione del diritto previgente
 
-L’ordinanza del 1° dicembre 199929 sul casellario giudiziale informatizzato è abrogata.
+L’ordinanza del 1° dicembre 199933 sul casellario giudiziale informatizzato è abrogata.
 Art. 35
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
+31
+32
+33
 
-28
-29
-
+RS 172.041.1
 RS 235.1
 [RU 1999 3509, 2000 2964, 2003 3669 all. n. 7 5267 all. n. 1, 2004 4813 all. n. 9,
 2006 939]
@@ -1416,134 +1432,41 @@ Autorità estera richiesta
 
 18
 
-19
+VOSTRA. O
 
-30
+331
+Allegato 234
+(art. 8 cpv. 3 e 10 cpv. 2)
 
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
+Diritto di trattamento dei dati del casellario giudiziale da parte di autorità federali
+A = Consultazione
+E = Iscrizione (prima iscrizione o mutazione), consultazione inclusa
+M = Comunicazione senza consultazione
+Nome del campo
+di dati
 
-Casellario giudiziale
-
-A
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Cittadinanza
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Autorità
-competente in
-materia
-di grazia
-
-–
-
-–
-
-Autorità
-competente in
-materia
-di
-amnistia
-
-Nuovo testo giusta il n. II 13 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione (RU 2009 6937). Aggiornato dal n. 3
-dell'all. 3 dell'O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
-
-A
-
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
+con accesso diretto (on line)
 Ufficio
 federale
 di
 giustizia
+Casellario giudiziale
+
+1. Dati personali
+Numero attribui- A
+to ai dati personali (numero
+sistematico
+progressivo)
+Cognome,
+E
+cognome di
+nascita, nome
+
+34
+
+19
+
+previa richiesta scritta
 
 Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
@@ -1562,34 +1485,254 @@ sicurezza
 relativi alle
 persone
 
-331
-Allegato 230
-(art. 8 cpv. 3 e 10 cpv. 2)
+Ufficio
+federale
+della
+migrazione
 
-con accesso diretto (on line)
+Ufficio
+federale
+della
+migrazione
 
-1. Dati personali
-Numero attribui- A
-to ai dati personali (numero
-sistematico
-progressivo)
-Cognome,
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 E
-cognome di
-nascita, nome
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
+
+Autorità
+competente in
+materia
+di grazia
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+Nuovo testo giusta il n. II 13 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione (RU 2009 6937). Aggiornato dal n. 3
+dell’all. 3 dell’O del 4 mar. 2011 sui controlli di sicurezza relativi alle persone, in vigore dal 1° apr. 2011 (RU 2011 1031).
+
+331
+
+Casellario giudiziale
 
 Nome del campo
 di dati
 
-A = Consultazione
-E = Iscrizione (prima iscrizione o mutazione), consultazione inclusa
-M = Comunicazione senza consultazione
+con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
 
-Diritto di trattamento dei dati del casellario giudiziale da parte di autorità federali
+Ufficio
+federale
+della
+migrazione
 
-VOSTRA. O
+Ufficio
+federale
+della
+migrazione
 
-20
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+E
+E
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+E
+
+E
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+Casellario giudiziale
 
 Cognomi
 precedenti
@@ -1612,254 +1755,9 @@ supplementari
 per l’identificazione di
 persone)
 
-Nome del campo
-di dati
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-A
-
-E
-
-E
-E
-
-E
-E
-
-E
-
-A
-
-E
-
-E
-
-E
-E
-
-E
-E
-
-E
-
-E
-
-Casellario giudiziale
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-E
-
-E
-E
-
-E
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-Cittadinanza
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-E
-
-E
-E
-
-E
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
+20
 
 previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-di
-giustizia
 
 Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
@@ -1878,42 +1776,29 @@ sicurezza
 relativi alle
 persone
 
-con accesso diretto (on line)
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
 
-Casellario giudiziale
-
-A
-
-A
-
-A
-A
-
-A
-A
-
-A
-
-A
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
 
 Autorità
 competente in
 materia
 di grazia
-
-–
-
-–
-
-–
-–
-
-–
-–
-
-–
-
-–
 
 Autorità
 competente in
@@ -1921,208 +1806,149 @@ materia
 di
 amnistia
 
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+VOSTRA. O
+
+Nome del campo
+di dati
+
 331
-
-21
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Casellario giudiziale
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-A
-
-–
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Cittadinanza
-
-A
-
-–
-
-–
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
+con accesso diretto (on line)
 Ufficio
 federale
 di
 giustizia
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
-delle
-giustizia di polizia
-cito (J1) della
-attività
-penale
-Confedera- informatizione
-ve della
-competenti Confedeper i
-razione
-controlli di
-sicurezza
-relativi alle
-persone
-
-con accesso diretto (on line)
+Casellario giudiziale
 
 Statuto di
 E
@@ -2151,10 +1977,94 @@ prima iscrizione
 e dell’ultima
 mutazione
 
-Nome del campo
-di dati
+21
 
-VOSTRA. O
+previa richiesta scritta
+
+Autorità Ufficio Giustizia Personale Autorità di Servizio
+della
+federale militare dell’eser- controllo
+delle
+giustizia di polizia
+cito (J1) della
+attività
+penale
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+E
+
+A
+
+E
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
 
 A
 
@@ -2165,21 +2075,38 @@ A
 A
 
 A
+
+A
+
+A
+
+A
+
+A
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
 
 Autorità
 competente in
 materia
 di grazia
-
-–
-
-–
-
-–
-
-–
-
-–
 
 Autorità
 competente in
@@ -2187,10 +2114,115 @@ materia
 di
 amnistia
 
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+–
+
+–
+
+–
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
 331
 
 Casellario giudiziale
 
+Nome del campo
+di dati
+
+con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
+Casellario giudiziale
+
+2. Dati concernenti false identità
+Cognome, nome E
+E
+A
+Data di nascita E
+E
+A
 3. Dati su procedimenti penali pendenti
 Numero attribui- A
 A
@@ -2222,195 +2254,7 @@ A
 
 22
 
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-A
-
-A
-A
-A
-
-A
-
-E
-
-E
-
-E
-
-E
-
-A
-A
-
-A
-
-E
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-Cittadinanza
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-A
-
-E
-
-E
-
-E
-
-E
-
-A
-
-E
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-A
-
 previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-di
-giustizia
 
 Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
@@ -2429,51 +2273,53 @@ sicurezza
 relativi alle
 persone
 
-con accesso diretto (on line)
+Ufficio
+federale
+della
+migrazione
 
-2. Dati concernenti false identità
-Cognome, nome E
-E
-A
-Data di nascita E
-E
-A
+Ufficio
+federale
+della
+migrazione
 
-Nome del campo
-di dati
+Ufficio
+federale
+della
+migrazione
 
-Casellario giudiziale
+Settore
+dell’asilo
 
-–
+Settore
+degli
+stranieri
 
-–
+Cittadinanza
 
-–
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
 
-–
-
-–
-
-A
-A
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
 
 Autorità
 competente in
 materia
 di grazia
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-–
 
 Autorità
 competente in
@@ -2481,182 +2327,187 @@ materia
 di
 amnistia
 
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+A
+
+A
+
+–
+
+–
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+E
+
+A
+
+–
+
+–
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+E
+
+A
+
+–
+
+–
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+E
+
+A
+
+–
+
+–
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+E
+
+A
+
+–
+
+–
+
+–
+
+VOSTRA. O
+
+Nome del campo
+di dati
+
 331
-
-23
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Casellario giudiziale
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-A
-
-A
-
-A
-
-A
-
-Cittadinanza
-
-A
-
-A
-
-A
-
-A
-
-E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
+con accesso diretto (on line)
 Ufficio
 federale
 di
 giustizia
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
-delle
-giustizia di polizia
-cito (J1) della
-attività
-penale
-Confedera- informatizione
-ve della
-competenti Confedeper i
-razione
-controlli di
-sicurezza
-relativi alle
-persone
-
-con accesso diretto (on line)
+Casellario giudiziale
 
 4. Dati su sentenze
 A
@@ -2683,274 +2534,9 @@ utilizzato
 dall’autorità
 giudicante
 
-Nome del campo
-di dati
-
-VOSTRA. O
-
-A
-
-A
-
-A
-
-A
-
-Autorità
-competente in
-materia
-di grazia
-
-–
-
-–
-
-–
-
-–
-
-Autorità
-competente in
-materia
-di
-amnistia
-
-331
-
-24
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Casellario giudiziale
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Cittadinanza
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+23
 
 previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-di
-giustizia
 
 Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
@@ -2969,7 +2555,193 @@ sicurezza
 relativi alle
 persone
 
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
+
+Autorità
+competente in
+materia
+di grazia
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+331
+
+Casellario giudiziale
+
+Nome del campo
+di dati
+
 con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
+Casellario giudiziale
 
 Cantone d’ese- E
 cuzione (sentenza militare)
@@ -2996,129 +2768,9 @@ Tipo e durata
 della pena
 principale
 
-Nome del campo
-di dati
-
-Casellario giudiziale
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Autorità
-competente in
-materia
-di grazia
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-Autorità
-competente in
-materia
-di
-amnistia
-
-331
-
-25
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Casellario giudiziale
-
-E
-
-A
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-A
-
-Cittadinanza
-
-A
-
-E
-
-A
-
-A
+24
 
 previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-di
-giustizia
 
 Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
@@ -3137,7 +2789,282 @@ sicurezza
 relativi alle
 persone
 
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+E
+
+A
+
+E
+
+E
+
+A
+
+E
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
+
+Autorità
+competente in
+materia
+di grazia
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+VOSTRA. O
+
+Nome del campo
+di dati
+
+331
 con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
+Casellario giudiziale
 
 nonché forma
 dell’esecuzione
@@ -3154,184 +3081,9 @@ ammontare
 singola aliquota
 giornaliera
 
-Nome del campo
-di dati
-
-VOSTRA. O
-
-A
-
-Autorità
-competente in
-materia
-di grazia
-
-–
-
-Autorità
-competente in
-materia
-di
-amnistia
-
-331
-
-26
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Casellario giudiziale
-
-A
-
-A
-
-A
-
-A
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-A
-
-A
-
-A
-
-A
-
-Cittadinanza
-
-A
-
-A
-
-A
-
-A
-
-E
-
-E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+25
 
 previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-di
-giustizia
 
 Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
@@ -3350,7 +3102,103 @@ sicurezza
 relativi alle
 persone
 
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+E
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
+
+Autorità
+competente in
+materia
+di grazia
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+A
+
+E
+
+A
+
+–
+
+A
+
+A
+
+331
+
+Casellario giudiziale
+
+Nome del campo
+di dati
+
 con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
+Casellario giudiziale
 
 In caso di pena E
 con la sospensione condizionale parziale,
@@ -3368,143 +3216,9 @@ E
 periodo di prova
 Tipo di misura E
 
-Nome del campo
-di dati
-
-Casellario giudiziale
-
-A
-
-A
-
-A
-
-A
-
-Autorità
-competente in
-materia
-di grazia
-
-–
-
-–
-
-–
-
-–
-
-Autorità
-competente in
-materia
-di
-amnistia
-
-331
-
-27
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Casellario giudiziale
-
-A
-
-A
-
-E
-
-E
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-A
-
-A
-
-Cittadinanza
-
-A
-
-A
-
-E
-
-E
-
-A
-
-A
-
-A
-
-A
+26
 
 previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-di
-giustizia
 
 Autorità Ufficio Giustizia Personale Autorità di Servizio
 della
@@ -3523,7 +3237,192 @@ sicurezza
 relativi alle
 persone
 
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
+
+Autorità
+competente in
+materia
+di grazia
+
+Autorità
+competente in
+materia
+di
+amnistia
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+VOSTRA. O
+
+Nome del campo
+di dati
+
+331
 con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
+Casellario giudiziale
 
 E
 In caso di
@@ -3544,23 +3443,106 @@ del carcere
 preventivo
 computato
 
-Nome del campo
-di dati
+27
 
-VOSTRA. O
+previa richiesta scritta
+
+Autorità Ufficio Giustizia Personale Autorità di Servizio
+della
+federale militare dell’eser- controllo
+delle
+giustizia di polizia
+cito (J1) della
+attività
+penale
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+E
+
+A
+
+E
 
 A
 
 A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
 
 Autorità
 competente in
 materia
 di grazia
-
-–
-
-–
 
 Autorità
 competente in
@@ -3568,26 +3550,140 @@ materia
 di
 amnistia
 
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
 331
 
 Casellario giudiziale
 
+Nome del campo
+di dati
+
+con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
+Casellario giudiziale
+
+Menzione di
+E
+un’eventuale
+norma di condotta o assistenza riabilitativa
+Pene accessorie E
+Regole relative E
+alla commisurazione della pena
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia Personale Autorità di Servizio
+della
+federale militare dell’eser- controllo
+delle
+giustizia di polizia
+cito (J1) della
+attività
+penale
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
 A
 
 A
 A
 
-E
-
-E
-E
-
-E
-E
-
-E
+A
+A
 
 A
+A
+
+A
+
+A
+
 A
 
 A
@@ -3627,120 +3723,6 @@ all’esecuzione del
 servizio
 civile
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-Cittadinanza
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-E
-
-E
-
-A
-
-E
-E
-
-E
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-
 Autorità
 Ufficio Servizio
 amminifederale federale
@@ -3754,79 +3736,10 @@ za giudecisioni
 diziaria
 penali
 
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-di
-giustizia
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
-delle
-giustizia di polizia
-cito (J1) della
-attività
-penale
-Confedera- informatizione
-ve della
-competenti Confedeper i
-razione
-controlli di
-sicurezza
-relativi alle
-persone
-
-con accesso diretto (on line)
-
-Menzione di
-E
-un’eventuale
-norma di condotta o assistenza riabilitativa
-Pene accessorie E
-Regole relative E
-alla commisurazione della pena
-
-Nome del campo
-di dati
-
-Casellario giudiziale
-
-E
-
-E
-
-A
-
-A
-A
-
-A
-
 Autorità
 competente in
 materia
 di grazia
-
-M
-
-M
-
-–
-
-–
-–
-
-–
 
 Autorità
 competente in
@@ -3834,273 +3747,114 @@ materia
 di
 amnistia
 
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+VOSTRA. O
+
+Nome del campo
+di dati
+
 331
-
-29
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Casellario giudiziale
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-E
-
-E
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-Cittadinanza
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-E
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-E
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
+con accesso diretto (on line)
 Ufficio
 federale
 di
 giustizia
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
-delle
-giustizia di polizia
-cito (J1) della
-attività
-penale
-Confedera- informatizione
-ve della
-competenti Confedeper i
-razione
-controlli di
-sicurezza
-relativi alle
-persone
-
-con accesso diretto (on line)
+Casellario giudiziale
 
 Tipo di
 E
@@ -4125,45 +3879,149 @@ Ammonimento E
 Menzione se vi è E
 stata o no revoca
 
-Nome del campo
-di dati
+29
 
-VOSTRA. O
+previa richiesta scritta
+
+Autorità Ufficio Giustizia Personale Autorità di Servizio
+della
+federale militare dell’eser- controllo
+delle
+giustizia di polizia
+cito (J1) della
+attività
+penale
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+A
+
+E
+
+A
+
+E
+
+A
+
+E
+
+A
+
+E
 
 E
 E
 
-E
+A
+A
 
 E
-
 E
 
-E
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
 
-E
-
-E
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
 
 Autorità
 competente in
 materia
 di grazia
-
-M
-M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-M
 
 Autorità
 competente in
@@ -4171,34 +4029,234 @@ materia
 di
 amnistia
 
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+E
+E
+
+M
+M
+
 331
 
 Casellario giudiziale
 
-A
+Nome del campo
+di dati
 
-A
-A
+con accesso diretto (on line)
+Ufficio
+federale
+di
+giustizia
+Casellario giudiziale
+
+Menzione se vi E
+è stato o no un
+ripristino della
+misura
+Pena residua
+E
+E
+Esecuzione
+successiva della
+pena con la
+condizionale
+Grazia e
+E
+amnistia
+
+previa richiesta scritta
+
+Autorità Ufficio Giustizia Personale Autorità di Servizio
+della
+federale militare dell’eser- controllo
+delle
+giustizia di polizia
+cito (J1) della
+attività
+penale
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+E
 
 A
 
 E
 
-E
-E
-
-E
-
-E
-
-E
-E
-
-E
-
-A
-
-A
 A
 
 A
@@ -4206,6 +4264,38 @@ A
 A
 
 A
+
+A
+
+E
+E
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+
+A
+
+E
+
+A
+
 A
 
 A
@@ -4242,116 +4332,6 @@ all’esecuzione del
 servizio
 civile
 
-A
-
-A
-A
-
-A
-
-E
-E
-E
-
-E
-E
-
-A
-
-A
-A
-
-A
-
-E
-
-A
-
-A
-A
-
-A
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-–
-
-–
-
-–
-
-A
-
-A
-A
-
-A
-
-Cittadinanza
-
-–
-
-–
-
-–
-
-A
-
-A
-A
-
-A
-
-–
-
-–
-
-–
-
-E
-
-E
-E
-
-E
-
-–
-
-–
-
-–
-
-A
-
-A
-A
-
-A
-
-–
-
-–
-
-–
-
-A
-
-A
-A
-
-A
-
-previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-
 Autorità
 Ufficio Servizio
 amminifederale federale
@@ -4364,218 +4344,140 @@ Assistenciano
 za giudecisioni
 diziaria
 penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-di
-giustizia
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
-delle
-giustizia di polizia
-cito (J1) della
-attività
-penale
-Confedera- informatizione
-ve della
-competenti Confedeper i
-razione
-controlli di
-sicurezza
-relativi alle
-persone
-
-con accesso diretto (on line)
-
-Menzione se vi E
-è stato o no un
-ripristino della
-misura
-Pena residua
-E
-E
-Esecuzione
-successiva della
-pena con la
-condizionale
-Grazia e
-E
-amnistia
-
-Nome del campo
-di dati
-
-Casellario giudiziale
-
-–
-
-–
-
-–
-
-E
-
-E
-E
-
-E
 
 Autorità
 competente in
 materia
 di grazia
 
-–
-
-–
-
-–
-
-M
-
-M
-M
-
-M
-
 Autorità
 competente in
 materia
 di
 amnistia
 
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+A
+A
+
+A
+A
+
+E
+E
+
+M
+M
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+A
+
+E
+
+M
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+VOSTRA. O
+
+Nome del campo
+di dati
+
 331
-
-31
-
-Organo
-preposto
-all’esecuzione del
-servizio
-civile
-
-Casellario giudiziale
-
-–
-
-–
-
-E
-
-E
-
-E
-
-E
-
-–
-
-–
-
-–
-
-–
-
-E
-
-E
-
-E
-
-E
-
-Settore
-degli
-stranieri
-
-Settore
-dell’asilo
-
-–
-
-–
-
-Cittadinanza
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-previa richiesta scritta
-Ufficio
-federale
-della
-migrazione
-Autorità
-Ufficio Servizio
-amminifederale federale
-strative
-di
-di sicufederali
-giustizia rezza
-che pronun(SFS)
-Assistenciano
-za giudecisioni
-diziaria
-penali
-
-Ufficio
-federale
-della
-migrazione
-
-Ufficio
-federale
-della
-migrazione
-
+con accesso diretto (on line)
 Ufficio
 federale
 di
 giustizia
-
-Autorità Ufficio Giustizia Personale Autorità di Servizio
-della
-federale militare dell’eser- controllo
-delle
-giustizia di polizia
-cito (J1) della
-attività
-penale
-Confedera- informatizione
-ve della
-competenti Confedeper i
-razione
-controlli di
-sicurezza
-relativi alle
-persone
-
-con accesso diretto (on line)
+Casellario giudiziale
 
 Autorità
 E
@@ -4585,23 +4487,102 @@ richiesta
 Autorità stranie- E
 ra richiesta
 
-Nome del campo
-di dati
+31
 
-VOSTRA. O
+previa richiesta scritta
+
+Autorità Ufficio Giustizia Personale Autorità di Servizio
+della
+federale militare dell’eser- controllo
+delle
+giustizia di polizia
+cito (J1) della
+attività
+penale
+Confedera- informatizione
+ve della
+competenti Confedeper i
+razione
+controlli di
+sicurezza
+relativi alle
+persone
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Ufficio
+federale
+della
+migrazione
+
+Settore
+dell’asilo
+
+Settore
+degli
+stranieri
+
+Cittadinanza
+
+E
+
+–
+
+E
 
 –
 
 –
+
+E
+
+E
+
+E
+
+–
+
+E
+
+–
+
+–
+
+E
+
+E
+
+Organo
+preposto
+all’esecuzione del
+servizio
+civile
+
+Autorità
+Ufficio Servizio
+amminifederale federale
+strative
+di
+di sicufederali
+giustizia rezza
+che pronun(SFS)
+Assistenciano
+za giudecisioni
+diziaria
+penali
 
 Autorità
 competente in
 materia
 di grazia
-
-–
-
-–
 
 Autorità
 competente in
@@ -4609,80 +4590,48 @@ materia
 di
 amnistia
 
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
 331
 
-32
+Casellario giudiziale
 
-31
-32
+Allegato 335
+(art. 8 cpv. 3 e 10 cpv. 2)
 
-A
-A
-A
-A
-
-E
-
-A
-E
-
-E
-
-A
-
-A
-A
-
-A
-
-A
-
-Polizia degli
-stranieri
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-Autorità
-Uffici della
-competenti
-circolazione
-per la naturalizzazione
-a livello
-cantonale
-
-Nuovo testo giusta il n. II dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008 (RU 2008 51).
-RS 120
-
-A
-
-Autorità
-preposte
-all’esecuzione penale
-
-A
-
-Autorità
-della
-giustizia
-penale
-
+Diritto di trattamento dei dati del casellario giudiziale da parte di autorità cantonali
+A = Consultazione
+E = Iscrizione (prima iscrizione o mutazione), consultazione inclusa
+M = Comunicazione senza consultazione
 Con accesso diretto (on line)
+Nome del campo
+di dati
 
 Servizi di
 coordinamento
@@ -4701,55 +4650,43 @@ E
 nascita
 Sesso
 E
+35
+36
 
-Nome del campo
-di dati
-
-A = Consultazione
-E = Iscrizione (prima iscrizione o mutazione), consultazione inclusa
-M = Comunicazione senza consultazione
-
-A
-
-A
-A
-
-A
-
-A
-
-Autorità
-tutorie
-
-A
-
-A
-A
-
-A
-
-A
-
-Autorità
-competenti
-per la privazione della
-libertà personale a fini
-assistenziali
+32
 
 Previa richiesta scritta
 
-Diritto di trattamento dei dati del casellario giudiziale da parte di autorità cantonali
+Autorità
+della
+giustizia
+penale
 
-Casellario giudiziale
+Autorità
+preposte
+all’esecuzione penale
 
-A
+Polizia degli
+stranieri
 
-A
-A
+Autorità
+Uffici della
+competenti
+circolazione
+per la naturalizzazione
+a livello
+cantonale
 
-A
-
-A
+Autorità
+Autorità
+tutorie e
+competenti
+autorità
+per la privacompetenti in zione della
+materia di
+libertà peradozione
+sonale a fini
+assistenziali
 
 Autorità
 competenti
@@ -4759,76 +4696,176 @@ di sicurezza
 relativi alle
 persone
 secondo la
-LMSI32
-
-A
-
-A
-A
-
-A
-
-A
+LMSI36
 
 Autorità
 competente
 in materia
 di grazia
 
-–
-
-–
-–
-
-–
-
-–
-
 Autorità
 competente
 in materia
 di amnistia
 
-Allegato 331
-(art. 8 cpv. 3 e 10 cpv. 2)
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+Nuovo testo giusta il n. II dell’O del 14 dic. 2007 (RU 2008 51). Aggiornato dal n. II 2 dell’all. all’O del 29 giu. 2011 sull’adozione, in vigore dal 1° gen. 2012
+(RU 2011 3637).
+RS 120
+
+VOSTRA. O
 
 331
+Con accesso diretto (on line)
 
-A
+Previa richiesta scritta
 
-E
+Nome del campo
+di dati
 
-A
+Servizi di
+coordinamento
+(SCC)
 
-A
+Autorità
+della
+giustizia
+penale
 
-A
+Autorità
+preposte
+all’esecuzione penale
 
-A
+Polizia degli
+stranieri
 
-A
+Autorità
+Uffici della
+competenti
+circolazione
+per la naturalizzazione
+a livello
+cantonale
 
-E
+Autorità
+Autorità
+tutorie e
+competenti
+autorità
+per la privacompetenti in zione della
+materia di
+libertà peradozione
+sonale a fini
+assistenziali
 
-A
+Autorità
+competenti
+in materia
+di controlli
+di sicurezza
+relativi alle
+persone
+secondo la
+LMSI
 
-A
+Autorità
+competente
+in materia
+di grazia
 
-A
-
-A
-
-33
-
-E
-E
-E
-E
-
-E
-E
-E
-E
+Autorità
+competente
+in materia
+di amnistia
 
 Attinenza, nazionalità
 Genitori
@@ -4851,165 +4888,238 @@ straniero
 Data della prima iscrizione
 e dell’ultima mutazione
 
-Autorità
-della
-giustizia
-penale
+E
+E
+E
+E
+
+E
+E
+E
+E
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+A
+A
+A
+A
+
+–
+–
+–
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+E
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+–
+
+A
+
+–
+
+–
+
+–
+
+A
+
+–
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+33
+
+331
+
+Casellario giudiziale
 
 Con accesso diretto (on line)
+Nome del campo
+di dati
 
 Servizi di
 coordinamento
 (SCC)
 
-Nome del campo
-di dati
-
-VOSTRA. O
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
+2. Dati concernenti false identità
+Cognome, nome
+E
+Data di nascita
+E
 
 Autorità
 preposte
 all’esecuzione penale
 
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
 Polizia degli
 stranieri
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-–
-
-–
-
-A
-
-–
-
-A
-
-A
-A
-A
-A
-
-Autorità
 Uffici della
+Autorità
 competenti
 circolazione
 per la naturalizzazione
 a livello
 cantonale
 
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
 Autorità
+Autorità
+tutorie e
 competenti
-per la privazione della
-libertà personale a fini
+autorità
+per la privacompetenti in zione della
+materia di
+libertà peradozione
+sonale a fini
 assistenziali
-
-Previa richiesta scritta
-Autorità
-tutorie
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
 
 Autorità
 competenti
@@ -5021,62 +5131,153 @@ persone
 secondo la
 LMSI
 
-A
-
-A
-
-–
-
-A
-
-A
-
-A
-
-A
-A
-A
-A
-
 Autorità
 competente
 in materia
 di grazia
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-–
-–
-–
 
 Autorità
 competente
 in materia
 di amnistia
 
-331
+E
+E
 
-34
+E
+E
 
-4. Dati su sentenze
-Numero della sentenza
-(numero sistematico
-progressivo)
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+A
+
+–
+
+A
+
+–
+
+–
+
+–
+
+A
+
+–
+
+–
+
+A
+
+–
+
+A
+
+–
+
+–
+
+–
+
+A
+
+–
+
+–
+
+E
+
+–
+
+A
+
+–
+
+–
+
+–
+
+A
+
+–
+
+–
+
+A
+
+–
+
+A
+
+–
+
+–
+
+–
+
+A
+
+–
+
+–
+
+E
+
+–
+
+A
+
+–
+
+–
+
+–
+
+A
+
+–
+
+–
 
 A
 
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
 
 3. Dati su procedimenti penali pendenti
 Numero d’identità giusta
@@ -5098,251 +5299,31 @@ utilizzato dall’autorità
 responsabile del procedimento
 Imputazioni
 E
+4. Dati su sentenze
+Numero della sentenza
+(numero sistematico
+progressivo)
 
-E
-E
+34
+
+A
+
+Previa richiesta scritta
 
 Autorità
 della
 giustizia
 penale
 
+A
+
+VOSTRA. O
+
+331
 Con accesso diretto (on line)
-
-Servizi di
-coordinamento
-(SCC)
-
-2. Dati concernenti false identità
-Cognome, nome
-E
-Data di nascita
-E
 
 Nome del campo
 di dati
-
-Casellario giudiziale
-
-–
-–
-
-–
-
-E
-A
-
-E
-A
-
-–
-
-A
-
-A
-
-–
-
-A
-A
-
-Polizia degli
-stranieri
-
-A
-
-E
-E
-
-Autorità
-preposte
-all’esecuzione penale
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-A
-
-Uffici della
-Autorità
-competenti
-circolazione
-per la naturalizzazione
-a livello
-cantonale
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-A
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-A
-
-Autorità
-competenti
-per la privazione della
-libertà personale a fini
-assistenziali
-
-Previa richiesta scritta
-Autorità
-tutorie
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-Autorità
-competenti
-in materia
-di controlli
-di sicurezza
-relativi alle
-persone
-secondo la
-LMSI
-
-A
-
-–
-
-–
-
-–
-
-–
-
-–
-
-A
-A
-
-Autorità
-competente
-in materia
-di grazia
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-–
-
-Autorità
-competente
-in materia
-di amnistia
-
-331
-
-35
-
-E
-
-E
-A
-A
-A
-A
-A
-A
-E
-
-E
-
-E
-
-A
-
-E
-
-E
-
-E
-
-E
-E
-
-Autorità
-preposte
-all’esecuzione penale
-
-E
-
-Autorità
-della
-giustizia
-penale
-
-Con accesso diretto (on line)
 
 Servizi di
 coordinamento
@@ -5378,64 +5359,21 @@ Data della perpetrazione
 E
 (data o periodo)
 
-Nome del campo
-di dati
+35
 
-VOSTRA. O
+Previa richiesta scritta
 
-A
-A
+Autorità
+della
+giustizia
+penale
 
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
+Autorità
+preposte
+all’esecuzione penale
 
 Polizia degli
 stranieri
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 Autorità
 Uffici della
@@ -5445,66 +5383,16 @@ per la naturalizzazione
 a livello
 cantonale
 
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 Autorità
+Autorità
+tutorie e
 competenti
-per la privazione della
-libertà personale a fini
+autorità
+per la privacompetenti in zione della
+materia di
+libertà peradozione
+sonale a fini
 assistenziali
-
-Previa richiesta scritta
-Autorità
-tutorie
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
 
 Autorità
 competenti
@@ -5516,85 +5404,193 @@ persone
 secondo la
 LMSI
 
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-
 Autorità
 competente
 in materia
 di grazia
-
-–
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
-
-–
 
 Autorità
 competente
 in materia
 di amnistia
 
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+E
+
+A
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
 331
 
-36
-
-A
-
-A
-
-A
-
-A
-A
-A
-
-E
-
-E
-
-E
-
-E
-E
-
-Autorità
-preposte
-all’esecuzione penale
-
-E
-
-Autorità
-della
-giustizia
-penale
+Casellario giudiziale
 
 Con accesso diretto (on line)
+Nome del campo
+di dati
 
 Servizi di
 coordinamento
@@ -5626,46 +5622,21 @@ Durata del periodo di prova E
 Tipo di misura
 E
 
-Nome del campo
-di dati
+36
 
-Casellario giudiziale
+Previa richiesta scritta
 
-A
-A
+Autorità
+della
+giustizia
+penale
 
-A
-
-A
-
-A
-
-A
+Autorità
+preposte
+all’esecuzione penale
 
 Polizia degli
 stranieri
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
 
 Uffici della
 Autorità
@@ -5675,48 +5646,16 @@ per la naturalizzazione
 a livello
 cantonale
 
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
 Autorità
+Autorità
+tutorie e
 competenti
-per la privazione della
-libertà personale a fini
+autorità
+per la privacompetenti in zione della
+materia di
+libertà peradozione
+sonale a fini
 assistenziali
-
-Previa richiesta scritta
-Autorità
-tutorie
-
-A
-A
-
-A
-
-A
-
-A
-
-A
 
 Autorità
 competenti
@@ -5728,47 +5667,273 @@ persone
 secondo la
 LMSI
 
-A
-A
-
-A
-
-A
-
-A
-
-A
-
 Autorità
 competente
 in materia
 di grazia
-
-–
-–
-
-–
-
-–
-
-–
-
-–
 
 Autorità
 competente
 in materia
 di amnistia
 
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
+
+VOSTRA. O
+
 331
+Con accesso diretto (on line)
+
+Nome del campo
+di dati
+
+Servizi di
+coordinamento
+(SCC)
+
+Previa richiesta scritta
+
+Autorità
+della
+giustizia
+penale
+
+Autorità
+preposte
+all’esecuzione penale
+
+Polizia degli
+stranieri
+
+Autorità
+Uffici della
+competenti
+circolazione
+per la naturalizzazione
+a livello
+cantonale
+
+Autorità
+Autorità
+tutorie e
+competenti
+autorità
+per la privacompetenti in zione della
+materia di
+libertà peradozione
+sonale a fini
+assistenziali
+
+Autorità
+competenti
+in materia
+di controlli
+di sicurezza
+relativi alle
+persone
+secondo la
+LMSI
+
+Autorità
+competente
+in materia
+di grazia
+
+E
 
 A
 
 A
+
+A
+
+A
+
+A
+
+A
+
+A
+
 A
 
 E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
 E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+–
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+–
+–
 
 5. Dati su decisioni successive e decisioni d’esecuzione
 A
@@ -5778,14 +5943,11 @@ Numero della decisione
 (numero sistematico
 progressivo)
 
-37
-
-A
 A
 
 A
 
-E
+A
 
 A
 
@@ -5793,31 +5955,9 @@ A
 
 A
 
-E
-
 A
 
-Polizia degli
-stranieri
-
-A
-
-Autorità
-preposte
-all’esecuzione penale
-
-E
-
-Autorità
-della
-giustizia
-penale
-
-Con accesso diretto (on line)
-
-Servizi di
-coordinamento
-(SCC)
+–
 
 In caso di interdizione
 E
@@ -5840,118 +5980,7 @@ Regole relative alla
 E
 commisurazione della pena
 
-Nome del campo
-di dati
-
-VOSTRA. O
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-Autorità
-Uffici della
-competenti
-circolazione
-per la naturalizzazione
-a livello
-cantonale
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-Autorità
-competenti
-per la privazione della
-libertà personale a fini
-assistenziali
-
-Previa richiesta scritta
-Autorità
-tutorie
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-Autorità
-competenti
-in materia
-di controlli
-di sicurezza
-relativi alle
-persone
-secondo la
-LMSI
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-
-Autorità
-competente
-in materia
-di grazia
-
-–
-
-–
-–
-
-–
-
-–
+37
 
 Autorità
 competente
@@ -5960,50 +5989,11 @@ di amnistia
 
 331
 
-38
-
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-E
-
-E
-E
-E
-E
-E
-
-E
-
-E
-
-E
-E
-
-E
-
-E
-
-Autorità
-preposte
-all’esecuzione penale
-
-E
-
-Autorità
-della
-giustizia
-penale
+Casellario giudiziale
 
 Con accesso diretto (on line)
+Nome del campo
+di dati
 
 Servizi di
 coordinamento
@@ -6039,70 +6029,21 @@ un ripristino della misura
 Pena residua
 E
 
-Nome del campo
-di dati
+38
 
-Casellario giudiziale
+Previa richiesta scritta
 
-A
+Autorità
+della
+giustizia
+penale
 
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
+Autorità
+preposte
+all’esecuzione penale
 
 Polizia degli
 stranieri
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
 
 Uffici della
 Autorità
@@ -6112,72 +6053,16 @@ per la naturalizzazione
 a livello
 cantonale
 
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
-
 Autorità
+Autorità
+tutorie e
 competenti
-per la privazione della
-libertà personale a fini
+autorità
+per la privacompetenti in zione della
+materia di
+libertà peradozione
+sonale a fini
 assistenziali
-
-Previa richiesta scritta
-Autorità
-tutorie
-
-A
-
-A
-
-A
-A
-
-A
-
-A
-
-A
-A
-A
-A
-A
-
-A
 
 Autorità
 competenti
@@ -6189,69 +6074,382 @@ persone
 secondo la
 LMSI
 
-E
-
-E
-
-E
-E
-
-E
-
-E
-
-E
-E
-E
-E
-E
-
-E
-
 Autorità
 competente
 in materia
 di grazia
-
-M
-
-M
-
-M
-M
-
-M
-
-M
-
-M
-M
-M
-M
-M
-
-M
 
 Autorità
 competente
 in materia
 di amnistia
 
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+M
+
+E
+E
+E
+E
+E
+
+E
+E
+E
+E
+E
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+A
+A
+A
+A
+A
+
+E
+E
+E
+E
+E
+
+M
+M
+M
+M
+M
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+M
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+M
+
+E
+E
+
+E
+E
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+A
+A
+
+E
+E
+
+M
+M
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+M
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+M
+
+VOSTRA. O
+
 331
+Con accesso diretto (on line)
 
-A
+Previa richiesta scritta
 
-E
+Nome del campo
+di dati
 
-A
+Servizi di
+coordinamento
+(SCC)
 
-E
+Autorità
+della
+giustizia
+penale
 
 Autorità
 preposte
 all’esecuzione penale
 
-39
+Polizia degli
+stranieri
+
+Autorità
+Uffici della
+competenti
+circolazione
+per la naturalizzazione
+a livello
+cantonale
+
+Autorità
+Autorità
+tutorie e
+competenti
+autorità
+per la privacompetenti in zione della
+materia di
+libertà peradozione
+sonale a fini
+assistenziali
+
+Autorità
+competenti
+in materia
+di controlli
+di sicurezza
+relativi alle
+persone
+secondo la
+LMSI
+
+Autorità
+competente
+in materia
+di grazia
+
+Autorità
+competente
+in materia
+di amnistia
+
+Esecuzione successiva
+della pena con la condizionale
+Grazia e amnistia
+
+E
+
+E
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+M
+
+E
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+M
+
+E
+E
+E
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+E
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
+
+–
 
 6. Dati concernenti richieste a casellari giudiziali stranieri
 Dati personali giusta il n. 1 E
@@ -6274,165 +6472,7 @@ Autorità straniera richiesta E
 E
 E
 
-E
-
-E
-
-Esecuzione successiva
-della pena con la condizionale
-Grazia e amnistia
-
-Autorità
-della
-giustizia
-penale
-
-Con accesso diretto (on line)
-
-Servizi di
-coordinamento
-(SCC)
-
-Nome del campo
-di dati
-
-VOSTRA. O
-
-–
-–
-–
-–
-–
-
-E
-E
-
-A
-
-A
-
-–
-
-–
-
-–
-–
-–
-
-A
-
-A
-
-Autorità
-Uffici della
-competenti
-circolazione
-per la naturalizzazione
-a livello
-cantonale
-
-E
-E
-E
-
-A
-
-A
-
-Polizia degli
-stranieri
-
-–
-
-–
-
-–
-–
-–
-
-A
-
-A
-
-–
-
-–
-
-–
-–
-–
-
-A
-
-A
-
-Autorità
-competenti
-per la privazione della
-libertà personale a fini
-assistenziali
-
-Previa richiesta scritta
-Autorità
-tutorie
-
-–
-
-–
-
-–
-–
-–
-
-A
-
-A
-
-Autorità
-competenti
-in materia
-di controlli
-di sicurezza
-relativi alle
-persone
-secondo la
-LMSI
-
-–
-
-–
-
-–
-–
-–
-
-E
-
-E
-
-Autorità
-competente
-in materia
-di grazia
-
-–
-
-–
-
-–
-–
-–
-
-M
-
-M
-
-Autorità
-competente
-in materia
-di amnistia
-
-331
+39
 
 331
 
