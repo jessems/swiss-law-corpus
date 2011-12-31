@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "414.142"
 title: "Verordnung über die Prüfung der Kandidatinnen und Kandidaten für den Dienst in der christkatholischen Landeskirche des Kantons Bern"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118054/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118063/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21451"
 format: "pdf"
 ---
@@ -315,7 +315,7 @@ Le candidat ou la candidate a réussi l'examen lorsque la moyenne des notes dans
 notes insuffisantes. Les actes pastoraux doivent eux aussi obtenir la note minimale de 4,0.
 7. Emoluments
 Art. 22
-1 L'émolument dû pour l'examen d'Etat est de 600 francs.
+1 L'émolument dû pour l'examen d'Etat est de 700 [Teneur du 9. 11. 2011] francs.
 2 Quiconque retire son inscription avant le début de l'examen verse un émolument de 100 francs.
 3 Un émolument peut en outre être perçu pour
 
@@ -378,6 +378,9 @@ le chancelier: Nuspliger
 Appendice
 29.1.2003 O
 ROB 03–23; en vigueur dès le 1. 3. 2003
-Modification
+Modifications
 21.10.2009 O
 ROB 09–128; en vigueur dès le 1. 1. 2010
+9.11.2011 O
+ROB 11–134 (II.); O fixant les émoluments de l'administration cantonale (O sur les émoluments; OEmo);
+en vigueur dès le 1. 1. 2012

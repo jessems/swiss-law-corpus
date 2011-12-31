@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "414.142"
 title: "Verordnung über die Prüfung der Kandidatinnen und Kandidaten für den Dienst in der christkatholischen Landeskirche des Kantons Bern"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/118054/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118063/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21451"
 format: "pdf"
 ---
@@ -301,7 +301,7 @@ Praxisvollzüge mindestens 4,0 beträgt und nicht mehr als zwei ungenügende Bew
 Dabei müssen auch die Praxisvollzüge mindestens mit Note 4,0 bewertet sein.
 7. Gebühren
 Art. 22
-1 Die Gebühr für das Staatsexamen beträgt 600 Franken.
+1 Die Gebühr für das Staatsexamen beträgt 700 Franken. [Fassung vom 9. 11. 2011]
 2 Wer die Anmeldung vor Prüfungsbeginn zurückzieht, hat eine Gebühr von 100 Franken zu entrichten.
 3 Zusätzlich können folgende Gebühren erhoben werden:
 
@@ -364,3 +364,5 @@ BAG 03–23, in Kraft am 1. 3. 2003
 Änderungen
 21.10.2009 V
 BAG 09–128, in Kraft am 1. 1. 2010
+9.11.2011 V
+über die Gebühren der Kantonsverwaltung, BAG 11–134 (II.), in Kraft am 1. 1. 2012
