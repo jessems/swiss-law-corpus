@@ -3,14 +3,14 @@ jurisdiction: "NW"
 number: "721.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/64464/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/64467/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12355"
 format: "pdf"
 ---
 
 721.1 Einführungsgesetz zum Bundesgesetz über den Umweltschutz (Kantonales
-Umweltschutzgesetz)
+Umweltschutzgesetz, kUSG) 19
 vom 26. Januar 2005 1
 Der Landrat von Nidwalden,
 gestützt auf Art. 60 der Kantonsverfassung, in Ausführung von Art. 36 und Art. 65 des Bundesgesetzes vom 7. Oktober
@@ -321,11 +321,11 @@ und 15 der Lärmschutz-Verordnung; LSV 6 ).
 
 1.
 
-... 18
+… 18
 
 2.
 
-... 18
+… 18
 
 3. 18
 
@@ -377,12 +377,12 @@ Mehrbeanspruchung von Verkehrsanlagen (Art. 9 LSV);
 3.
 
 ordnen, gestützt auf die generelle Verpflichtung durch die zuständige Instanz, gegenüber Gebäudeeigentümerinnen
-und -eigentümern konkrete Schallschutzmassnahmen an bestehenden Gebäuden an (Art. 10 und 15 LSV);
+und –eigentümern konkrete Schallschutzmassnahmen an bestehenden Gebäuden an (Art. 10 und 15 LSV);
 
 4.
 
 sorgen unter Vorbehalt von Art. 30 und Art. 31 Abs. 2 LSV für den Lärm- und Schallschutz bei neuen und
-geänderten Gebäuden (Art. 29–35 LSV);
+geänderten Gebäuden (Art. 29 – 35 LSV);
 
 5.
 
@@ -405,7 +405,7 @@ der Erschliessung bestehender Bauzonen in lärmbelasteten Gebieten (Art. 30 LSV)
 
 3.
 
-der Genehmigung von Gestaltungs- und Bebauungsplänen (Art. 7 und Art. 29–31 LSV);
+der Genehmigung von Gestaltungs- und Bebauungsplänen (Art. 7 und Art. 29 – 31 LSV);
 
 4.
 
@@ -424,7 +424,7 @@ Schutz vor Schalleinwirkungen und Laserstrahlen bei Veranstaltungen
 
 Art. 30
 
-... 16
+… 16
 
 Art. 31
 
@@ -690,10 +690,15 @@ Untersuchungen auf dem Grundstück sowie in und um die Anlagen zu dulden.
 
 Art. 52
 
-Anmerkung im Grundbuch
+Anmerkung im Grundbuch 19
 
-Gestützt auf die Umweltschutzgesetzgebung verfügte Nutzungsbeschränkungen, Bedingungen und Auflagen können auf
-Kosten der oder des Belasteten im Grundbuch angemerkt werden.
+1 Gestützt auf die Umweltschutzgesetzgebung verfügte oder vereinbarte öffentlich-rechtliche
+
+Eigentumsbeschränkungen gemäss Art. 20 Abs. 1 des Gesetzes über das Grundbuch 20 sind im Grundbuch anmerken
+zu lassen.
+2 Nicht anzumerken sind öffentlich-rechtliche Eigentumsbeschränkungen, die Altlasten oder belastete Standorte
+betreffen.
+
 Art. 53
 
 Gesetzliche Grundpfandrechte
@@ -730,7 +735,6 @@ Art. 56
 1 Polizeirapporte sowie rechtskräftige Erledigungsverfügungen, Strafbefehle und Urteile der Strafinstanzen, die sich auf
 Umweltschutzrecht stützen, sind der kantonalen Umweltschutzfachstelle und dem betreffenden Gemeinwesen
 mitzuteilen.
-
 2 Die kantonale Umweltschutzfachstelle kann im Strafverfahren Parteirechte ausüben.
 
 Art. 57
@@ -785,13 +789,13 @@ Art. 62
 
 Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz) 10 wird wie folgt
 geändert:
-Art. 204 Abs. 1 Ziff. 1 ...
+Art. 204 Abs. 1 Ziff. 1 …
 Art. 63
 
 2. Feuerschutzgesetz
 
 Das Gesetz vom 29. April 1973 über den Feuerschutz (Feuerschutzgesetz) 3 wird wie folgt geändert:
-Art. 10d Abs. 3 ...
+Art. 10d Abs. 3 …
 Art. 64
 
 Aufhebung bisherigen Rechts
@@ -899,3 +903,12 @@ SR 814.49
 
 Fassung gemäss Landratsbeschluss vom 1. April 2009, A 2009, 517, 1288; in Kraft seit 1. August 2009; vom Bund
 genehmigt am 10. Juli 2009
+
+19
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
+vom Bund genehmigt am 25. Mai 2012
+
+20
+
+NG 214.1
