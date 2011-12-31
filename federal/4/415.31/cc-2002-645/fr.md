@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/645"
 title: "Ordonnance du DDPS du 7 novembre 2002 concernant Jeunesse+Sport (O J+S)"
 short: "O J+S"
 lang: "fr"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/645/20050101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-645-20050101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/645/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-645-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant Jeunesse+Sport
 415.31
 
 (O J+S)
-du 7 novembre 2002 (Etat le 30 novembre 2004)
+du 7 novembre 2002 (Etat le 1er janvier 2012)
 
 Le Département fédéral de la défense, de la protection de la population et des sports,
 vu les art. 11, al. 2, 15, 20, al. 3, 20a, al. 3, 20b, al. 3, 23k, 23l et 23m
@@ -47,9 +47,9 @@ Art. 2
 
 Conception de J+S
 
-1 L’Office fédéral du sport (OFSPO) élabore, en collaboration avec la commission
+1 L’Office fédéral du sport (OFSPO) élabore une conception de J+S et la soumet à
 
-fédérale de sport (CFS), une conception de J+S qui fait l’objet d’un contrôle périodique.
+un contrôle périodique.2
 2 La conception définit le sport selon J+S, les objectifs de la formation des jeunes, de
 la formation et de la formation continue des moniteurs, des coachs, des formateurs,
 ainsi que des experts J+S.
@@ -67,6 +67,9 @@ Les disciplines sportives J+S sont mentionnées dans l’annexe 1.
 RO 2002 4040
 1
 RS 415.01
+2
+Nouvelle teneur selon le ch. I de l’O du DDPS du 21 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5627).
 
 1
 
@@ -146,16 +149,19 @@ Jeunesse+Sport
 concernant l’engagement de moniteurs J+S; ces dispositions sont mentionnées dans
 l’annexe 2.
 
-Art. 102
+Art. 10
 
 Nombre de participants
 
-Un cours J+S doit compter au moins trois participants en âge J+S.
+1 Un cours J+S doit compter au moins trois participants en âge J+S.3
+2 Les cours J+S du GU 7 doivent compter au moins deux participants au niveau
+
+d’encouragement 3.
 Art. 11
 
 Taille des groupes et engagement des moniteurs
 
-1 La taille des groupes est fixée pour chaque discipline sportive dans l’annexe 2.
+La taille des groupes est fixée pour chaque discipline sportive dans l’annexe 2.
 2 Les différents groupes d’un cours doivent être dirigés par un moniteur J+S.
 
 Art. 12
@@ -166,10 +172,10 @@ Durée d’un cours et d’une leçon
 
 30 heures (GU 2 et GU 7).
 2 L’enseignement est dispensé sous forme de leçons de 60 ou de 90 minutes.
-3 Les GU 1 et 5 ne peuvent comptabiliser qu’une leçon par jour avec le même
+3 Les GU 1 et 5 ne peuvent comptabiliser qu’une leçon par jour avec le même grou-
 
-groupe. Les GU 2 et 7 ne peuvent comptabiliser que cinq heures maximum par jour
-avec le même groupe.
+pe. Les GU 2 et 7 ne peuvent comptabiliser que cinq heures maximum par jour avec
+le même groupe.
 Art. 13
 
 Contenus des cours
@@ -195,9 +201,9 @@ dans la discipline concernée.
 concernant l’engagement de moniteurs J+S; ces dispositions sont mentionnées dans
 l’annexe 2.
 
-2
+3
 
-Nouvelle teneur selon le ch. I de l'O du DDPS du 18 nov. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DDPS du 18 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4667).
 
 3
@@ -396,7 +402,7 @@ Formation et formation continue
 
 1 La formation et la formation continue des coachs J+S sont dispensées sous forme
 
-de cours et de modules axés sur la tâche spécifique des intéressés.3
+de cours et de modules axés sur la tâche spécifique des intéressés.4
 2 Sont admises à suivre la formation de coach J+S les personnes:
 
 a.
@@ -420,11 +426,11 @@ Tâches
 1 Les coachs J+S conseillent, soutiennent et surveillent les moniteurs J+S relevant de
 
 leur organisateur dans la mise en œuvre des cours et des camps J+S.
-3
+4
 
 6
 
-Nouvelle teneur selon le ch. I de l'O du DDPS du 18 nov. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DDPS du 18 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4667).
 
 415.31
@@ -603,7 +609,7 @@ Art. 41
 Logement
 
 Des bâtiments de l’armée peuvent être mis à la disposition d’activités J+S, conformément à l’ordonnance du 21 décembre 1990 sur les taxes et les émoluments du
-DDPS4.
+DDPS5.
 
 Chapitre 6
 
@@ -615,7 +621,7 @@ Gestion des données
 
 La gestion des données relatives à la formation des jeunes et à la formation des
 cadres est réglée par l’ordonnance du 30 octobre 2002 sur la banque de données
-nationale pour le sport (OBDNS)5.
+nationale pour le sport (OBDNS)6.
 Art. 43
 
 Formation des jeunes
@@ -627,11 +633,11 @@ de la formation des jeunes, les gère et prépare les versements.
 
 dossiers à l’OFSPO.
 3 L’OFSPO vérifie les données.
-
-4
 5
+6
 
-RS 510.46
+[RO 1991 91, 1997 2779 ch. II 27, 1998 2653, 2002 127. RO 2006 4647 art. 8]. Voir
+actuellement l’O du 8 nov. 2006 (RS 172.045.103).
 RS 415.051.1
 
 9
@@ -662,7 +668,7 @@ Versement des subventions
 1 Les subventions fédérales sont versées après la réception du décompte. Celui-ci
 
 doit être présenté à l’instance délivrant les autorisations dans le mois qui suit la
-clôture de l’offre.6
+clôture de l’offre.7
 2 Il est possible, pour les cours annuels relevant de la formation des jeunes, de verser
 
 après six mois 40 % au maximum du montant provisoire de la subvention.
@@ -696,70 +702,23 @@ une liste des bons remis pour le transport de personnes.
 
 Chapitre 7
 
-Commissions consultatives
+...
 
-Art. 49
+Art. 49 à 548
 
-Conférence des chefs des services cantonaux J+S
-
-1 La conférence des chefs des services cantonaux J+S conseille l’OFSPO au sujet du
-
-développement, de la planification et de l’organisation des offres de la formation des
-jeunes et de la formation des cadres.
-6
+7
+8
 
 10
 
-Nouvelle teneur selon le ch. I de l'O du DDPS du 18 nov. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DDPS du 18 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4667).
+Abrogés par le ch. I de l’O du DDPS du 21 nov. 2011, avec effet au 1er janv. 2012
+(RO 2011 5627).
 
 415.31
 
 Jeunesse+Sport
-
-2 Une conférence des présidents régionaux J+S peut être convoquée pour élaborer
-
-les bases de décision et préparer la conférence des chefs des services cantonaux.
-Art. 50
-
-Conférence des représentants des fédérations
-
-La conférence des représentants des fédérations conseille l’OFSPO au sujet du
-développement, de la planification et de l’organisation de la formation des cadres.
-Art. 51
-
-Conférence des directions des disciplines sportives
-
-La conférence des directions des disciplines sportives conseille l’OFSPO sur des
-questions touchant à la théorie et à la pratique du sport, ainsi que sur des questions
-touchant à la formation des cadres.
-Art. 52
-
-Commission de la discipline sportive ou du groupe de disciplines
-sportives J+S
-
-La commission de la discipline sportive J+S ou du groupe de disciplines sportives
-J+S conseille la direction de la discipline sportive J+S au sujet du développement et
-de la gestion des disciplines sportives concernées.
-Art. 53
-
-Groupes de travail J+S
-
-1 Les groupes de travail J+S conseillent l’OFSPO sur des questions de fond et de
-
-procédure dans des domaines particuliers.
-2 Ils sont constitués par l’OFSPO en fonction des besoins.
-
-Art. 54
-
-Mode de fonctionnement
-
-1 L’OFSPO invite les commissions consultatives à s’exprimer sur toutes les ques-
-
-tions importantes.
-2 Les commissions consultatives sont convoquées par l’OFSPO. L’OFSPO ou son
-
-représentant assume la présidence des séances.
 
 Chapitre 8
 
@@ -769,14 +728,14 @@ Art. 55
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 10 novembre 1980 concernant Jeunesse + Sport7 est abrogée.
+L’ordonnance du 10 novembre 1980 concernant Jeunesse + Sport9 est abrogée.
 Art. 56
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-7
+9
 
 [RO 1980 1749, 1984 1021, 1988 52, 1990 1079, 1993 12 3185, 1994 101 1462,
 1995 1402 4842, 1996 3115, 1997 1381, 2000 2974]
@@ -787,7 +746,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2003.
 
 Gymnastique et sport
 
-Annexe 18
+Annexe 110
 (art. 3)
 
 Disciplines sportives J+S
@@ -806,18 +765,18 @@ Rugby, Saut à skis, Ski, Ski de fond, Snowboard, Sport de camp/Trekking, Sports
 équestres Voltige, Squash, Street-hockey, Tchoukball, Tennis, Tennis de table, Tir
 sportif, Trampoline, Trial, Triathlon, Unihockey, Voile, Volleyball, VTT, Waterpolo.
 
-8
+10
 
 12
 
-Nouvelle teneur selon le ch. II de l'O du DDPS du 18 nov. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. II de l’O du DDPS du 18 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4667).
 
 415.31
 
 Jeunesse+Sport
 
-Annexe 29
+Annexe 211
 (art. 9, al. 2, 11, al. 1, 14, al. 3)
 
 Dispositions spécifiques pour l’engagement de moniteurs J+S
@@ -849,9 +808,9 @@ Dans les camps J+S des GU 3 et 5, il est possible d’engager des personnes maje
 sans reconnaissance J+S en lieu et place de moniteurs J+S supplémentaires.
 L’indemnité forfaitaire est calculée sur la base du nombre de moniteurs J+S engagés.
 
-9
+11
 
-Nouvelle teneur selon le ch. II de l'O du DDPS du 18 nov. 2004, en vigueur depuis le
+Nouvelle teneur selon le ch. II de l’O du DDPS du 18 nov. 2004, en vigueur depuis le
 1er janv. 2005 (RO 2004 4667).
 
 13

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/645"
 title: "Ordinanza del DDPS del 7 novembre 2002 concernente Gioventù e Sport (O G+S)"
 short: "O G+S"
 lang: "it"
-version: "2005-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/645/20050101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-645-20050101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/645/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-645-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente Gioventù e Sport
 415.31
 
 (O G+S)
-del 7 novembre 2002 (Stato 30 novembre 2004)
+del 7 novembre 2002 (Stato 1° gennaio 2012)
 
 Il Dipartimento federale della difesa, della protezione della popolazione
 e dello sport,
@@ -41,14 +41,14 @@ b.
 preparare i monitori G+S, offrendo una formazione specifica ai loro compiti
 e un perfezionamento conforme alle loro necessità e coadiuvarli nell’esercizio della loro funzione.
 
-Art. 2
+Art. 22
 
-Concezione di G+S
+Piano direttivo di G+S
 
-1 L’Ufficio federale dello sport (UFSPO) elabora, in collaborazione con la Commis-
+1 L’Ufficio federale dello sport (UFSPO) elabora un piano direttivo di G+S e lo veri-
 
-sione federale dello sport (CFS), una concezione di G+S e la verifica periodicamente.
-2 La concezione definisce lo sport secondo G+S, gli obiettivi della formazione dei
+fica periodicamente.
+2 Il piano direttivo definisce lo sport secondo G+S, gli obiettivi della formazione dei
 
 giovani e gli obiettivi della formazione e del perfezionamento dei monitori, dei
 coach, dei formatori e degli esperti G+S.
@@ -63,6 +63,9 @@ Le discipline sportive G+S sono elencate nell’allegato 1.
 RU 2002 4040
 1
 RS 415.01
+2
+Nuovo testo giusta il n. I dell’O del DDPS del 21 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5627).
 
 1
 
@@ -140,7 +143,7 @@ Art. 10
 
 Numero di partecipanti
 
-1 Un corso G+S deve contare almeno tre partecipanti in età G+S.2
+1 Un corso G+S deve contare almeno tre partecipanti in età G+S.3
 2 I corsi G+S del gruppo d’utenti 7 contano almeno due partecipanti al livello di
 
 promovimento 3.
@@ -186,9 +189,9 @@ formati nella pertinente disciplina sportiva.
 
 nenti l’impiego di monitori G+S che figurano nell’allegato 2.
 
-2
+3
 
-Nuovo testo giusta il n. I dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4667).
 
 3
@@ -361,7 +364,7 @@ la possibilità di esaminare il loro lavoro.
 
 2 I documenti relativi ai corsi e ai campi sono conservati per un periodo di tre anni e,
 
-su richiesta, consegnati all’organo che accorda l’autorizzazione o all’UFSPO.3
+su richiesta, consegnati all’organo che accorda l’autorizzazione o all’UFSPO.4
 
 Sezione 3: Coach G+S
 Art. 27
@@ -370,7 +373,7 @@ Formazione e perfezionamento
 
 1 La formazione e il perfezionamento dei coach G+S avvengono sotto forma di corsi
 
-e moduli orientati ai loro compiti specifici.4
+e moduli orientati ai loro compiti specifici.5
 2 Sono ammesse alla formazione di coach G+S le persone che:
 
 a.
@@ -389,14 +392,14 @@ allo scopo di rinnovare il loro riconoscimento.
 cantonali G+S o dall’UFSPO, in collaborazione con le federazioni sportive e le
 associazioni giovanili.
 
-3
 4
+5
 
 6
 
-Nuovo testo giusta il n. I dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4667).
-Nuovo testo giusta il n. I dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4667).
 
 415.31
@@ -572,7 +575,7 @@ Art. 41
 
 Alloggio
 
-Per le attività G+S possono essere messi a disposizione edifici dell’esercito conformemente all’ordinanza sugli emolumenti del DDPS del 21 dicembre 19905.
+Per le attività G+S possono essere messi a disposizione edifici dell’esercito conformemente all’ordinanza sugli emolumenti del DDPS del 21 dicembre 19906.
 
 Capitolo 6: Amministrazione
 Art. 42
@@ -580,7 +583,7 @@ Art. 42
 Gestione dei dati
 
 La gestione dei dati concernenti la formazione dei giovani e dei quadri è disciplinata
-dall’ordinanza del 30 ottobre 20026 sulla banca dati nazionale per lo sport
+dall’ordinanza del 30 ottobre 20027 sulla banca dati nazionale per lo sport
 (OBDNS).
 Art. 43
 
@@ -593,19 +596,20 @@ te G+S di formazione dei giovani, le gestisce e prepara i versamenti.
 
 menti all’UFSPO.
 3 L’UFSPO verifica i dati.
-
-5
 6
+7
 
-RS 510.46
+[RU 1991 91, 1997 2779 n. II 27, 1998 2653, 2002 127. RU 2006 4647 art. 8]. Vedi ora
+l’O dell’8 nov. 2006 (RS 172.045.103).
 RS 415.051.1
 
 9
 
 415.31
-Art. 44
 
 Ginnastica e sport
+
+Art. 44
 
 Formazione dei quadri
 
@@ -627,7 +631,7 @@ Versamento dei sussidi
 1 I sussidi federali sono versati dopo il ricevimento del conteggio. Quest’ultimo deve
 
 essere trasmesso all’organo che accorda l’autorizzazione al più tardi un mese dopo
-la chiusura dell’offerta.7
+la chiusura dell’offerta.8
 2 Per i corsi annuali destinati alla formazione dei giovani, è possibile versare dopo
 
 sei mesi fino al 40 per cento dell’importo provvisorio del sussidio.
@@ -657,78 +661,36 @@ un elenco dei buoni per il trasporto di persone consegnati.
 
 2 I documenti sono conservati per tre anni.
 
-Capitolo 7: Commissioni consultive
-Art. 49
+Capitolo 7: ...
+Art. 49 a 549
 
-Conferenza dei capi degli uffici cantonali G+S
-
-1 La conferenza dei capi degli uffici cantonali G+S offre consulenza all’UFSPO su
-
-questioni concernenti lo sviluppo, la pianificazione e l’organizzazione delle offerte
-di formazione dei giovani e dei quadri.
-7
+8
+9
 
 10
 
-Nuovo testo giusta il n. I dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. I dell’O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4667).
+Abrogati dal n. I dell’O del DDPS del 21 nov. 2011, con effetto dal 1° gen. 2012
+(RU 2011 5627).
 
 415.31
 
 Gioventù e Sport
-
-2 Per l’elaborazione delle basi decisionali e la preparazione della conferenza dei capi
-
-degli uffici cantonali può essere convocata una conferenza dei presidenti regionali G+S.
-Art. 50
-
-Conferenza dei rappresentanti delle federazioni
-
-La conferenza dei rappresentanti delle federazioni offre consulenza all’UFSPO su
-questioni concernenti lo sviluppo, la pianificazione e l’organizzazione della formazione dei quadri.
-Art. 51
-
-Conferenza delle direzioni delle discipline sportive
-
-La conferenza delle direzioni delle discipline sportive offre consulenza all’UFSPO
-su questioni concernenti la teoria e la pratica dello sport, come pure su questioni
-inerenti alla formazione dei quadri.
-Art. 52
-
-Commissione della disciplina sportiva o del gruppo di discipline
-sportive G+S
-
-La commissione della disciplina sportiva G+S o del gruppo di discipline sportive
-G+S offre consulenza alla direzione della disciplina sportiva G+S su questioni
-concernenti lo sviluppo e la gestione delle pertinenti discipline sportive.
-Art. 53
-
-Gruppi di lavoro G+S
-
-1 I gruppi di lavoro G+S offrono consulenza all’UFSPO su questioni di fondo e di
-
-procedura inerenti a settori particolari.
-2 Sono istituiti dall’UFSPO in funzione dei bisogni.
-
-Art. 54
-
-Modalità di lavoro
-
-1 L’UFSPO invita le commissioni consultive interessate a esprimere il proprio parere
-
-su tutte le questioni importanti.
-2 Le commissioni consultive sono convocate dall’UFSPO. L’UFSPO o il suo rappre-
-
-sentante assume la presidenza delle sedute.
 
 Capitolo 8: Disposizioni finali
 Art. 55
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 10 novembre 19808 concernente Gioventù e Sport è abrogata.
+L’ordinanza del 10 novembre 198010 concernente Gioventù e Sport è abrogata.
+Art. 56
 
-8
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° gennaio 2003.
+
+10
 
 [RU 1980 1749, 1984 1021, 1988 52, 1990 1079, 1993 12 3185, 1994 1462,
 1995 1402 4842, 1996 3115, 1997 1381, 2000 2974]
@@ -736,20 +698,10 @@ L’ordinanza del 10 novembre 19808 concernente Gioventù e Sport è abrogata.
 11
 
 415.31
-Art. 56
 
 Ginnastica e sport
 
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° gennaio 2003.
-
-12
-
-Gioventù e Sport
-
-415.31
-Allegato 19
+Allegato 111
 (art. 3)
 
 Discipline sportive G+S
@@ -765,18 +717,17 @@ rampichino, regata, rock’n’roll, rugby, ruota di Rhön, salto con gli sci, s
 sci di fondo, sci-escursionismo, snowboard, sport di campo/trekking, squash, streethockey, surf a vela, tchoukball, tennis, tennistavolo, tiro sportivo, trampolino, trial,
 triathlon, tuffi, unihockey, vela, volteggio.
 
-9
+11
 
-Nuovo testo giusta il n. II dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+12
+
+Nuovo testo giusta il n. II dell’O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4667).
 
-13
+Gioventù e Sport
 
 415.31
-
-Ginnastica e sport
-
-Allegato 210
+Allegato 212
 (art. 9 cpv. 2, 11 cpv. 1, 14 cpv. 3)
 
 Disposizioni specifiche concernenti l’impiego di monitori G+S
@@ -807,16 +758,16 @@ supplementare di al massimo 6, rispettivamente 12 partecipanti.
 Nei campi G+S dei gruppi d’utenti 3 e 5 è consentito impiegare persone maggiorenni prive di un riconoscimento G+S al posto di monitori G+S supplementari.
 L’indennità forfetaria è stabilita sulla base del numero di monitori G+S impiegati.
 
-10
+12
 
-14
-
-Nuovo testo giusta il n. II dell'O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
+Nuovo testo giusta il n. II dell’O del DDPS del 18 nov. 2004, in vigore dal 1° gen. 2005
 (RU 2004 4667).
 
-Gioventù e Sport
+13
 
 415.31
+
+Ginnastica e sport
 
 Nelle discipline sportive alpinismo, arrampicata sportiva, sci-escursionismo e nello
 sport di campo/trekking la persona responsabile deve possedere la qualificazione di
@@ -829,6 +780,9 @@ Nella disciplina sportiva della vela, soltanto i monitori G+S adeguatamente qual
 G+S.
 Per motivi di sicurezza, nella disciplina sportiva della vela sono inoltre applicabili le
 due regole seguenti:
+
+14
+
 a.
 
 al livello d’insegnamento 1, ogni monitore è autorizzato a occuparsi al massimo di 6 imbarcazioni e/o 12 partecipanti;
@@ -837,11 +791,3 @@ b.
 
 ai livelli d’insegnamento 2–5, ogni monitore è autorizzato a occuparsi al
 massimo di 8 imbarcazioni e/o 12 partecipanti.
-
-15
-
-415.31
-
-16
-
-Ginnastica e sport
