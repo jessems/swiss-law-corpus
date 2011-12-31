@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/349"
 title: "Verordnung vom 27. April 2005 über Massnahmen zur Bekämpfung einer Influenza-Pandemie (Influenza-Pandemieverordnung, IPV)"
 short: "IPV"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20070701-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ einer Influenza-Pandemie
 818.101.23
 
 (Influenza-Pandemieverordnung, IPV)
-vom 27. April 2005 (Stand am 1. Juli 2007)
+vom 27. April 2005 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 und 38 Absatz 1 des Epidemiengesetzes
@@ -98,14 +98,19 @@ und beim Medizinalpersonal.
 Grippeimpfung durch.
 Art. 7
 
-Pandemieplan
+Kommission und Pandemieplan3
 
-1 Eine vom Departement eingesetzte Expertengruppe erstellt und aktualisiert regel-
+1 Der Bundesrat setzt für die Pandemievorbereitung und -bewältigung eine Kommis-
 
-mässig einen Bericht mit Empfehlungen für Massnahmen bei einer Pandemie (Pandemieplan). Die Expertengruppe setzt sich insbesondere aus Vertreterinnen und
-Vertretern des Bundes und der Kantone sowie aus Fachleuten der Ärzteschaft, des
-Nationalen Zentrums für Influenza und der Wirtschaft zusammen.
+sion ein, die sich insbesondere aus Vertreterinnen und Vertretern des Bundes und
+der Kantone sowie aus Fachleuten der Ärzteschaft, des Nationalen Zentrums für
+Influenza und der Wirtschaft zusammensetzt.4
+1bis Die Kommission erstellt und aktualisiert regelmässig einen Bericht mit Empfehlungen für Massnahmen bei einer Pandemie (Pandemieplan).5
 2 Der Pandemieplan enthält insbesondere:
+
+3
+4
+5
 
 2
 
@@ -121,15 +126,18 @@ Empfehlungen für Massnahmen zur generellen Influenzaprävention;
 c.
 
 Empfehlungen für die Information der Bevölkerung;
+Fassung gemäss Ziff. I 2.9 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+Fassung gemäss Ziff. I 2.9 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+Eingefügt durch Ziff. I 2.9 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+
+Influenza-Pandemieverordnung
+
+818.101.23
 
 d.
 
 Empfehlungen für Massnahmen zur Versorgung der Bevölkerung mit Influenza-Impfstoffen (Impfstoffe), mit spezifisch gegen Influenza wirkenden
 Medikamenten (antivirale Medikamente) und anderen geeigneten Arzneimitteln gegen Influenza sowie über deren Vorratshaltung;
-
-Influenza-Pandemieverordnung
-
-818.101.23
 
 e.
 
@@ -155,7 +163,7 @@ Massnahmen
 
 Das Departement trifft auf der Grundlage des Pandemieplans Massnahmen im
 Hinblick auf eine Pandemiebedrohung oder Pandemie.
-Art. 93
+Art. 96
 Art. 10
 
 Vorräte an antiviralen Medikamenten und anderen geeigneten
@@ -175,7 +183,17 @@ Der Bundesrat kann im Fall einer Pandemiebedrohung oder Pandemie die Ausfuhr
 von Impfstoffen, antiviralen Medikamenten oder anderen geeigneten Arzneimitteln
 gegen Influenza beschränken oder verbieten, sofern Mängel in der Versorgung mit
 solchen Arzneimitteln auftreten oder absehbar sind.
+
+6
+
+Aufgehoben durch Ziff. I der V vom 15. Juni 2007 (AS 2007 2941).
+
+3
+
+818.101.23
 Art. 12
+
+Krankheitsbekämpfung
 
 Prioritätenliste
 
@@ -185,16 +203,6 @@ ralen Medikamenten oder anderen geeigneten Arzneimitteln gegen Influenza der
 Bedrohungslage angemessen mit einer Prioritätenliste und einem Verteilerschlüssel
 regeln. Es arbeitet dabei mit den Kantonen zusammen und berücksichtigt nach
 Möglichkeit ihre Anliegen.
-3
-
-Aufgehoben durch Ziff. I der V vom 15. Juni 2007 (AS 2007 2941).
-
-3
-
-818.101.23
-
-Krankheitsbekämpfung
-
 2 Mit der Zuteilung ist der grösstmögliche Nutzen für die Gesundheit der Bevölke-
 
 rung anzustreben, insbesondere sollen eine angemessene Gesundheitsversorgung
@@ -216,7 +224,7 @@ Personen, für die eine Influenzaerkrankung ein erhöhtes Sterberisiko darstellt
 3 Im Übrigen richtet sich die Zuteilung nach anerkannten medizinischen und ethi-
 
 schen Kriterien. Wirtschaftliche Bedürfnisse sind zu berücksichtigen.
-Art. 134
+Art. 137
 
 Übernahme der Kosten für die Verteilung von Impfstoffen
 
@@ -225,30 +233,23 @@ für die Verteilung von Präpandemie- und Pandemie-Impfstoffen.
 
 4. Abschnitt:
 Massnahmen nach einer Pandemiebedrohung oder Pandemie
-Art. 145
+Art. 148
 
 Auskunft
 
 Das Schweizerische Heilmittelinstitut (Institut) gibt dem Bundesamt auf Anfrage
 Auskunft über unerwünschte Wirkungen und Vorkommnisse, die auf Impfstoffe,
 antivirale Medikamente oder andere geeignete Arzneimittel gegen Influenza zurückzuführen sind oder zurückgeführt werden könnten.
-Art. 156
+Art. 159
 
 Beurteilung von Arzneimittelwirkungen
 
 Das Bundesamt stellt nach Anhörung der Kantone und des Instituts bei einer Pandemiebedrohung oder Pandemie Empfehlungen auf für die medizinische Beurteilung
 unerwünschter Wirkungen und Vorkommnisse, die auf Impfstoffe, antivirale Medikamente oder andere geeignete Arzneimittel gegen Influenza zurückzuführen sind
 oder zurückgeführt werden könnten.
-Art. 16
-
-Ende der Massnahmen
-
-Mit der Bekanntgabe des Endes der Pandemiebedrohung oder Pandemie legt der
-Bundesrat fest, welche angeordneten Massnahmen zu welchem Zeitpunkt dahinfallen oder aufzuheben sind.
-
-4
-5
-6
+7
+8
+9
 
 4
 
@@ -258,9 +259,15 @@ Fassung gemäss Ziff. I der V vom 15. Juni 2007 (AS 2007 2941).
 
 Influenza-Pandemieverordnung
 
-Art. 17
+Art. 16
 
 818.101.23
+
+Ende der Massnahmen
+
+Mit der Bekanntgabe des Endes der Pandemiebedrohung oder Pandemie legt der
+Bundesrat fest, welche angeordneten Massnahmen zu welchem Zeitpunkt dahinfallen oder aufzuheben sind.
+Art. 17
 
 Berichterstattung
 

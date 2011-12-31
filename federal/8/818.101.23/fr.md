@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/349"
 title: "Ordonnance du 27 avril 2005 sur les mesures de lutte contre une pandémie d'influenza (Ordonnance sur la pandémie d'influenza, OPI)"
 short: "OPI"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20070701-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les mesures de lutte contre une pandémie d’influenza
 (Ordonnance sur la pandémie d’influenza, OPI)
-du 27 avril 2005 (Etat le 1er juillet 2007)
+du 27 avril 2005 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 10 et 38, al. 1, de la loi du 18 décembre 1970 sur les épidémies1,
@@ -55,7 +55,7 @@ RO 2005 2137
 1
 RS 818.101
 2
-Nouvelle teneur selon le ch. I de l'O du 15 juin 2007 (RO 2007 2941).
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2007 (RO 2007 2941).
 
 1
 
@@ -98,17 +98,34 @@ la population et chez le personnel soignant.
 tion contre l’influenza.
 Art. 7
 
-Plan en cas de pandémie
+Commission et plan en cas de pandémie3
 
-1 Un groupe d’experts institué par le département élabore et met à jour régulièrement
+1 Dans le but d’assurer la préparation et la gestion en cas de pandémie, le Conseil
 
-un rapport formulant des recommandations sur les mesures à prendre en cas de
-pandémie (plan en cas de pandémie). Ce groupe d’experts est composé notamment
-de représentants de la Confédération et des cantons, ainsi que de spécialistes du
-corps médical, du Centre national Influenza et de l’économie.
-2 Le plan en cas de pandémie comprend en particulier:
+fédéral institue une commission composée notamment de représentants de la Confédération et des cantons et de spécialistes du corps médical, du Centre national
+Influenza et de l’économie.4
+1bis La commission élabore et met à jour régulièrement un rapport formulant des
+recommandations sur les mesures à prendre en cas de pandémie (plan en cas de
+pandémie).5
+
+3
+4
+5
 
 2
+
+Nouvelle teneur selon le ch. I 2.9 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2011 (RO 2011 5227).
+Nouvelle teneur selon le ch. I 2.9 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2011 (RO 2011 5227).
+Introduit par le ch. I 2.9 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2011 (RO 2011 5227).
+
+Ordonnance sur la pandémie d'influenza
+
+818.101.23
+
+2 Le plan en cas de pandémie comprend en particulier:
 
 a.
 
@@ -131,14 +148,11 @@ population en vaccins contre l’influenza (vaccins), en médicaments ayant
 une action spécifique contre l’influenza (médicaments antiviraux) et autres
 médicaments appropriés contre l’influenza et à la constitution de réserves;
 
-Ordonnance sur la pandémie d'influenza
-
-818.101.23
-
 e.
 
 des critères permettant d’établir un ordre de priorité des personnes auxquelles les vaccins, les médicaments antiviraux et autres médicaments
-appropriés contre l’influenza sont distribués en cas de problèmes d’approvisionnement;
+appropriés contre l’influenza sont distribués en cas de problèmes
+d’approvisionnement;
 
 f.
 
@@ -159,7 +173,7 @@ Mesures
 
 Le département établit, en se fondant sur le plan en cas de pandémie, des mesures à
 prendre en vue d’une menace de pandémie ou d’une pandémie.
-Art. 93
+Art. 96
 Art. 10
 
 Réserves de médicaments antiviraux et autres médicaments
@@ -168,6 +182,16 @@ appropriés contre l’influenza
 Les cantons peuvent obliger des hôpitaux et d’autres institutions à maintenir un
 stock de médicaments antiviraux et autres médicaments appropriés contre l’influenza pour un premier approvisionnement adéquat de leur personnel et de leurs
 patients en vue d’une menace de pandémie ou d’une pandémie.
+
+6
+
+Abrogé par le ch. I de l’O du 15 juin 2007 (RO 2007 2941).
+
+3
+
+818.101.23
+
+Lutte contre les maladies
 
 Section 3
 Mesures à prendre en cas de menace de pandémie ou de pandémie
@@ -178,17 +202,7 @@ Exportation de médicaments
 En cas de menace de pandémie ou de pandémie, le Conseil fédéral peut limiter ou
 interdire l’exportation de vaccins, de médicaments antiviraux ou d’autres médicaments appropriés contre l’influenza, face à, ou en prévision d’une pénurie de ces
 médicaments.
-
-3
-
-Abrogé par le ch. I de l'O du 15 juin 2007 (RO 2007 2941).
-
-3
-
-818.101.23
 Art. 12
-
-Lutte contre les maladies
 
 Ordre de priorité
 
@@ -220,23 +234,33 @@ les personnes présentant un risque de mortalité élevé en cas d’influenza.
 3 Au demeurant, l’attribution s’applique selon des critères médicaux et éthiques
 
 reconnus. Les besoins économiques doivent être pris en considération.
-Art. 134
+Art. 137
 
 Prise en charge des coûts de distribution des vaccins
 
 Les cantons prennent en charge, pendant une menace de pandémie ou pendant la
 pandémie, les coûts de la distribution des vaccins prépandémiques et pandémiques.
 
+7
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2007 (RO 2007 2941).
+
+Ordonnance sur la pandémie d'influenza
+
+818.101.23
+
 Section 4
 Mesures à prendre après une menace de pandémie ou une pandémie
-Art. 145
+Art. 148
 
 Renseignements
 
 Sur demande de l’office, l’Institut suisse des produits thérapeutiques (institut) lui
 fournit des renseignements sur les effets indésirables ou les incidents qui sont dus ou
 peuvent être dus aux vaccins, aux médicaments antiviraux et aux autres médicaments appropriés contre l’influenza.
-Art. 156
+Art. 159
 
 Appréciation des effets des médicaments
 
@@ -245,22 +269,7 @@ l’avis des cantons et de l'institut, des recommandations concernant l’appré
 médicale des effets indésirables ou des incidents qui sont dus ou peuvent être dus
 aux vaccins, aux médicaments antiviraux et aux autres médicaments appropriés
 contre l’influenza.
-
-4
-5
-6
-
-4
-
-Nouvelle teneur selon le ch. I de l'O du 15 juin 2007 (RO 2007 2941).
-Nouvelle teneur selon le ch. I de l'O du 15 juin 2007 (RO 2007 2941).
-Nouvelle teneur selon le ch. I de l'O du 15 juin 2007 (RO 2007 2941).
-
-Ordonnance sur la pandémie d'influenza
-
 Art. 16
-
-818.101.23
 
 Fin des mesures
 
@@ -280,6 +289,12 @@ Entrée en vigueur
 
 Art. 18
 La présente ordonnance entre en vigueur le 1er juin 2005.
+
+8
+9
+
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2007 (RO 2007 2941).
+Nouvelle teneur selon le ch. I de l’O du 15 juin 2007 (RO 2007 2941).
 
 5
 

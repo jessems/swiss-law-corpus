@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/349"
 title: "Ordinanza del 27 aprile 2005 sui provvedimenti per lottare contro una pandemia d'influenza (Ordinanza sulla pandemia di influenza, OPI)"
 short: "OPI"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20070701-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/349/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-349-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza
 sui provvedimenti per lottare contro una pandemia
 d’influenza
 (Ordinanza sulla pandemia d’influenza, OPI)
-del 27 aprile 2005 (Stato 1° luglio 2007)
+del 27 aprile 2005 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 e 38 capoverso 1 della legge del 18 dicembre 19701
@@ -96,15 +96,18 @@ esposti al pericolo e presso il personale medico.
 l’influenza.
 Art. 7
 
-Piano in caso di pandemia
+Commissione e piano in caso di pandemia3
 
-1 Un gruppo peritale istituito dal Dipartimento elabora e aggiorna regolarmente un
+1 Il Consiglio federale nomina una commissione incaricata di organizzare i preparativi
 
-rapporto con raccomandazioni sui provvedimenti in caso di pandemia (piano in caso
-di pandemia). Il gruppo peritale è composto segnatamente di rappresentanti della
-Confederazione e dei Cantoni, del corpo dei medici, del Centro nazionale per
-l’influenza e dell’economia.
+e i provvedimenti da adottare in caso di pandemia, composta segnatamente di rappresentanti della Confederazione e dei Cantoni, dei medici, del Centro nazionale per
+l’influenza e dell’economia.4
+1bis La commissione elabora e aggiorna regolarmente un rapporto con raccomandazioni sui provvedimenti in caso di pandemia (piano in caso di pandemia).5
 2 Il piano in caso di pandemia contiene in particolare:
+
+3
+4
+5
 
 2
 
@@ -120,16 +123,22 @@ raccomandazioni per provvedimenti di profilassi generale dell’influenza;
 c.
 
 raccomandazioni per l’informazione della popolazione;
+Nuovo testo giusta il n. I 2.9 dell’O del 9 nov. 2011 (Verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Nuovo testo giusta il n. I 2.9 dell’O del 9 nov. 2011 (Verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Introdotto dal n. I 2.9 dell’O del 9 nov. 2011 (Verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+
+Ordinanza sulla pandemia d’influenza
+
+818.101.23
 
 d.
 
 raccomandazioni per provvedimenti concernenti l’approvvigionamento della
 popolazione con vaccini antinfluenzali (vaccini), con medicamenti specificamente efficaci contro l’influenza (medicamenti antivirali) e con altri
 medicamenti adeguati contro l’influenza e concernenti la tenuta di scorte;
-
-Ordinanza sulla pandemia d’influenza
-
-818.101.23
 
 e.
 
@@ -156,7 +165,7 @@ Provvedimenti
 
 Fondandosi sul piano in caso di pandemia, il Dipartimento stabilisce i provvedimenti
 da adottare in caso di minaccia di pandemia e in caso di pandemia.
-Art. 93
+Art. 96
 Art. 10
 
 Scorte di medicamenti antivirali e di altri medicamenti adeguati
@@ -184,11 +193,7 @@ Ordine di priorità
 1 In caso di penuria, il Dipartimento può disciplinare la distribuzione dei vaccini, dei
 
 medicamenti antivirali e di altri medicamenti adeguati contro l’influenza in funzione
-della minaccia e applicando un ordine di priorità e una chiave di ripartizione. A tal
-fine collabora con i Cantoni e tiene per quanto possibile conto delle loro esigenze.
-2 La distribuzione persegue la massima utilità per la salute della popolazione e in
-particolare mira a salvaguardare un adeguato approvvigionamento sanitario nonché i
-3
+6
 
 Abrogato dal n. I dell'O del 15 giu. 2007 (RU 2007 2941).
 
@@ -198,7 +203,12 @@ Abrogato dal n. I dell'O del 15 giu. 2007 (RU 2007 2941).
 
 Lotta contro le malattie
 
+della minaccia e applicando un ordine di priorità e una chiave di ripartizione. A tal
+fine collabora con i Cantoni e tiene per quanto possibile conto delle loro esigenze.
+2 La distribuzione persegue la massima utilità per la salute della popolazione e in
+particolare mira a salvaguardare un adeguato approvvigionamento sanitario nonché i
 servizi importanti. Può segnatamente essere accordata la priorità alle seguenti categorie di persone:
+
 a.
 
 il personale medico e di cura;
@@ -216,7 +226,7 @@ le persone che presentano un rischio elevato di mortalità in caso di influenza.
 3 Del rimanente, la distribuzione è retta da criteri medici ed etici riconosciuti. Le
 
 esigenze economiche vanno considerate.
-Art. 134
+Art. 137
 
 Assunzione dei costi per la distribuzione dei vaccini
 
@@ -225,12 +235,12 @@ distribuzione dei vaccini prepandemici e pandemici.
 
 Sezione 4:
 Provvedimenti dopo una minaccia di pandemia o una pandemia
-Art. 145
+Art. 148
 Su domanda, l’Istituto svizzero per gli agenti terapeutici (Istituto) fornisce all’Ufficio
 informazioni sugli effetti e sugli eventi indesiderati che sono o che possono essere
 dovuti ai vaccini, ai medicamenti antivirali o ad altri medicamenti appropriati contro
 l’influenza.
-Art. 156
+Art. 159
 
 Valutazione degli effetti dei medicinali
 
@@ -245,10 +255,9 @@ Fine dei provvedimenti
 Quando annuncia la fine della minaccia di pandemia o della pandemia il Consiglio
 federale stabilisce quando e quali provvedimenti ordinati si estinguono o vanno
 abrogati.
-
-4
-5
-6
+7
+8
+9
 
 4
 
