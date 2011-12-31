@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/680"
 title: "Verordnung vom 19. November 2003 über die Militärdienstpflicht (MDV)"
 short: "MDV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/680/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-680-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/680/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-680-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 512.21
 
 (MDV)
-vom 19. November 2003 (Stand am 1. Januar 2011)
+vom 19. November 2003 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Militärgesetz vom 3. Februar 19951 (MG)
@@ -223,7 +223,8 @@ b.
 
 2 Leisten sie andere, längere oder kürzere Dienstleistungen als die in Absatz 1 fest-
 
-gelegten, beträgt ihre Gesamtdienstleistungspflicht 260 Diensttage.
+gelegten, so beträgt die Gesamtdienstleistungspflicht 260 Diensttage, für Grenadiere
+285 Diensttage.7
 3 Für Unteroffiziere und höhere Unteroffiziere beträgt die Gesamtdienstleistungs-
 
 pflicht:
@@ -234,6 +235,21 @@ Korporal: 260 Tage;
 b.
 
 Wachtmeister: 400 Tage;
+
+bbis.8Grenadier-Wachtmeister, ohne Grenadieraufklärer-Wachtmeister: 425 Tage;
+7
+8
+
+Fassung gemäss Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6183).
+Eingefügt durch Ziff. I der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6183).
+
+3
+
+512.21
+
+Ausbildung
 
 c.
 
@@ -251,14 +267,8 @@ f.
 
 Adjutantunteroffizier: 620 Tage;
 
-3
-
-512.21
-
-Ausbildung
-
-g.7 Stabsadjutant: 630 Tage;
-h.8 Hauptadjutant und Chefadjutant: 730 Tage.
+g.9 Stabsadjutant: 630 Tage;
+h.10 Hauptadjutant und Chefadjutant: 730 Tage.
 4 Subalternoffiziere leisten 600 Tage Ausbildungsdienst.
 5 Für Angehörige der Armee, die ihre Rekrutenschule vor dem 31. Dezember 2003
 
@@ -278,7 +288,7 @@ c.
 Fouriere, Feldweibel, Hauptfeldweibel, Adjutantunteroffiziere und Subalternoffiziere leisten höchstens 200 Tage in Fortbildungsdiensten der Truppe.
 Die Ausbildungsdienstpflicht darf insgesamt für Fouriere 570 Tage, für
 Feldweibel, Hauptfeldweibel und Adjutantunteroffiziere 590 Tage und für
-Subalternoffiziere 770 Tage nicht überschreiten.9
+Subalternoffiziere 770 Tage nicht überschreiten.11
 
 5bis Für Angehörige der Armee, die vor dem 1. Januar 2008 zum entsprechenden
 Grad befördert wurden, gelten folgende Ausnahmen:
@@ -289,7 +299,7 @@ Stabsadjutanten leisten 670 Tage Ausbildungsdienst;
 
 b.
 
-Hauptadjutanten und Chefadjutanten leisten 770 Tage Ausbildungsdienst.10
+Hauptadjutanten und Chefadjutanten leisten 770 Tage Ausbildungsdienst.12
 
 6 Die Ausbildungsdienstpflicht der Hauptleute und Stabsoffiziere richtet sich nach
 
@@ -302,17 +312,11 @@ dungsdiensten der Truppe höchstens 300 Tage Ausbildungsdienst.
 
 höchstens 60 Tagen Ausbildungsdienst innerhalb zweier aufeinander folgender Jahre
 aufgeboten werden. Die Dienste können auch tageweise geleistet werden.
-9 Militärdienstpflichtige der Betriebsdetachemente sowie Militärdienstpflichtige, die
 
-nach Artikel 60 MG nicht in Formationen der Armee eingeteilt sind, werden im
-Rahmen von Fortbildungsdiensten der Truppe zu jährlich zu mindestens 10 Tagen
-aufgeboten. Das Aufgebot richtet sich nach dem dienstlichen Bedarf. Die Diensttage
-können auch tageweise geleistet werden.11
-7
-8
 9
 10
 11
+12
 
 4
 
@@ -324,14 +328,18 @@ Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4291 5887).
 Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4291 5887).
-Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4291 5887).
 
 Militärdienstpflicht
 
-Art. 10
-
 512.21
+
+9 Militärdienstpflichtige der Betriebsdetachemente sowie Militärdienstpflichtige, die
+
+nach Artikel 60 MG nicht in Formationen der Armee eingeteilt sind, werden im
+Rahmen von Fortbildungsdiensten der Truppe zu jährlich zu mindestens 10 Tagen
+aufgeboten. Das Aufgebot richtet sich nach dem dienstlichen Bedarf. Die Diensttage
+können auch tageweise geleistet werden.13
+Art. 10
 
 Durchdiener
 
@@ -341,10 +349,10 @@ a.
 
 Angehörige der Armee mit Mannschaftsgraden: an 300 aufeinander folgenden Tagen;
 
-b.12 Wachtmeister und Oberwachtmeister: an 430 aufeinander folgenden Tagen;
-c.13 Feldweibel, Hauptfeldweibel und Fouriere: an 500 aufeinander folgenden
+b.14 Wachtmeister und Oberwachtmeister: an 430 aufeinander folgenden Tagen;
+c.15 Feldweibel, Hauptfeldweibel und Fouriere: an 500 aufeinander folgenden
 Tagen;
-d.14 Subalternoffiziere: an 600 aufeinander folgenden Tagen.
+d.16 Subalternoffiziere: an 600 aufeinander folgenden Tagen.
 Art. 11
 
 Ausbildungsdienstpflicht von militärischem Personal
@@ -355,7 +363,7 @@ Ausbildungsdiensten der Formationen aufgeboten werden kann, wird pro Kalenderjah
 2 Grundausbildungsdienste gemäss Anhang 4 werden als anrechenbare Ausbildungs-
 
 dienste geleistet.
-Art. 1215
+Art. 1217
 
 Anrechnung von Diensttagen
 
@@ -374,16 +382,15 @@ die Regelungen dieser Verordnung über die Anrechnung von Urlaub.
 
 zur festgesetzten Zeit einrücken zu können, oder die erst am Tage nach der Entlassung den Wohnort ordentlich erreichen können, werden diese Reisetage an die
 Ausbildungsdienstpflicht angerechnet.
-3 Werden Angehörige der Armee während eines Ausbildungsdienstes auf Anord-
 
-nung der zuständigen militärgerichtlichen Stelle in Untersuchungshaft versetzt, so
-werden die bis und mit dem Tag der Verhaftung geleisteten Diensttage an die Ausbildungsdienstpflicht angerechnet. Wird das Verfahren eingestellt oder der Beschuldigte freigesprochen, so werden ihm auch die Tage der Haft bis und mit dem Entlassungstag seiner Truppe angerechnet.
-
-12
 13
 14
 15
+16
+17
 
+Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4291 5887).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6751).
 Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5319).
@@ -397,7 +404,11 @@ Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 
 Ausbildung
 
-Art. 1316
+3 Werden Angehörige der Armee während eines Ausbildungsdienstes auf Anord-
+
+nung der zuständigen militärgerichtlichen Stelle in Untersuchungshaft versetzt, so
+werden die bis und mit dem Tag der Verhaftung geleisteten Diensttage an die Ausbildungsdienstpflicht angerechnet. Wird das Verfahren eingestellt oder der Beschuldigte freigesprochen, so werden ihm auch die Tage der Haft bis und mit dem Entlassungstag seiner Truppe angerechnet.
+Art. 1318
 
 Anrechnung von Wochenenden zwischen zwei Ausbildungsdiensten
 
@@ -429,52 +440,42 @@ Ausbildungsdienstarten
 Die Ausbildungsdienste gliedern sich in Grundausbildungsdienste und Fortbildungsdienste der Truppe. Die detaillierten Bezeichnungen sind im Anhang 3 geregelt.
 Art. 15
 
-Dienst in der Militärverwaltung17
+Zu bestehende Ausbildungsdienste
 
 1 Die während der Dauer der Militärdienstpflicht zu bestehenden Grundausbildungs-
 
 dienste, Trainingskurse, Umschulungskurse, Vorkurse, Fachdienstkurse und Zusatzausbildungsdienste sind im Anhang 4 aufgeführt.
-2 Zur Militärverwaltung nach Artikel 59 Absatz 2 MG zählen:
+2 Höhere
 
-a.
-
-die Verwaltungseinheiten der Gruppe Verteidigung; und
-
-b.
-
-die Verwaltungseinheiten der Kantone, die Militärrecht des Bundes vollziehen.18
+Unteroffiziere und Subalternoffiziere leisten acht Wiederholungskurse,
+sowie, entsprechend ihrer Einteilung, ihrem Grad und ihrer Funktion, weitere Ausbildungsdienste, bis sie die Ausbildungsdienstpflicht erfüllt haben.
 
 3 Hauptleute und Stabsoffiziere der aktiven Armee bestehen alle Ausbildungsdienste
 
 ihrer Formation.
 4 Ausbildungsdienste für Offiziere der Reserve dauern:
 
-16
-17
+a.
 18
 
 6
 
-a.
-
 für Subalternoffiziere: höchstens zwei Tage pro Jahr;
-
-b.
-
-für Hauptleute und Stabsoffiziere: höchstens fünf Tage pro Jahr;
-
 Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6751).
-Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
 
 Militärdienstpflicht
 
 512.21
 
-c.19 für Hauptleute und Stabsoffiziere in Brigadestäben: höchstens 30 Tage innerhalb von zwei Jahren;
+b.
+
+für Hauptleute und Stabsoffiziere: höchstens fünf Tage pro Jahr;
+
+c.19
+
+für Hauptleute und Stabsoffiziere in Brigadestäben: höchstens 30 Tage innerhalb von zwei Jahren;
+
 d.20 für Generalstabsoffiziere in Brigadestäben: höchstens 40 Tage innerhalb von
 zwei Jahren.
 5 Militärdienstpflichtige können im Rahmen der Ausbildungsdienste der Formatio-
@@ -535,15 +536,10 @@ Dienst in der Militärverwaltung22
 
 tung und deren Betrieben gilt:
 a.23 als ausserordentliche Mehrbelastung: eine Mehrbelastung, die mit dem ordentlichen Personal nicht zeitgerecht bewältigbar ist;
-b.
-
 19
 20
 21
 22
-23
-
-als besonderes Fachwissen: militärisches, technisches oder wissenschaftliches Fachwissen:
 
 Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4291 5887).
@@ -552,22 +548,18 @@ Eingefügt durch Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5319).
 Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5971).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6751).
 
 7
 
 512.21
+b.
 
 Ausbildung
 
-1.
-2.
-3.
-
-das auf dem Markt nicht beschafft werden kann;
-das in einem zeitlichen Umfang gebraucht wird, für den sich eine Anstellung in einer Voll- oder Teilzeitstelle nicht rechtfertigen lässt; oder
-das in einem klassifizierten Projekt im Bereich der inneren oder der
+als besonderes Fachwissen: militärisches, technisches oder wissenschaftliches Fachwissen:
+1. das auf dem Markt nicht beschafft werden kann;
+2. das in einem zeitlichen Umfang gebraucht wird, für den sich eine Anstellung in einer Voll- oder Teilzeitstelle nicht rechtfertigen lässt; oder
+3. das in einem klassifizierten Projekt im Bereich der inneren oder der
 äusseren Sicherheit benötigt wird, bei dem der Zugang zu klassifizierten Informationen, Materialien oder Anlagen eröffnet wird.
 
 2 Zur Militärverwaltung nach Artikel 59 Absatz 2 MG zählen:
@@ -615,6 +607,7 @@ entscheidet über die Verkürzung oder über die Verlängerung von Ausbildungsdi
 
 de Zuständigkeiten; er:25
 
+23
 24
 25
 
@@ -629,6 +622,17 @@ b.
 bestimmt jährlich, wann die Grundausbildungsdienste und Fortbildungsdienste der Truppe stattfinden und wer sie durchführt; er veröffentlicht dies
 im Militärischen Aufgebotstableau;
 
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+Eingefügt durch Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4291 5887).
+
+Militärdienstpflicht
+
+512.21
+
 c.
 
 ordnet in Ausnahmefällen die Teilung von Grundausbildungsdiensten an,
@@ -639,23 +643,11 @@ d.
 kann Offiziere der Reserve in bestimmten Stäben und Funktionen teilweise
 oder ganz vom Bestehen der Ausbildungsdienste befreien;
 
-Eingefügt durch Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4291 5887).
-
-Militärdienstpflicht
-
-512.21
-
 e.
 
 bestimmt, wer eine Umschulung leitet;
 
-f.26
-
-erlässt Weisungen über die Ausbildungsdienste, die für eine Funktionsübernahme oder eine Beförderung erforderlich sind.
-
+f.26 erlässt Weisungen über die Ausbildungsdienste, die für eine Funktionsübernahme oder eine Beförderung erforderlich sind.
 3 Der Führungsstab der Armee hat ausser den weiteren in dieser Verordnung erteilten folgende Zuständigkeiten; er:27
 
 a.28 erlässt Weisungen über die administrativen und dienstlichen Einzelheiten für
@@ -703,12 +695,6 @@ Internet veröffentlicht.
 
 öffentliche militärische Aufgebot gilt für die Militärdienstpflichtigen als
 Einberufung zur Absolvierung der Dienstleistung mit ihrer Einteilungsformation;
-den Arbeitgebern dient es als Orientierung über militärdienstliche Abwesenheiten
-von Arbeitnehmern.
-
-3 Es verpflichtet die Angehörigen der Armee, den Dienst in ihre zivile Tätigkeit ein-
-
-zuplanen.
 
 26
 27
@@ -727,6 +713,11 @@ Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
 
 Ausbildung
 
+den Arbeitgebern dient es als Orientierung über militärdienstliche Abwesenheiten
+von Arbeitnehmern.
+3 Es verpflichtet die Angehörigen der Armee, den Dienst in ihre zivile Tätigkeit ein-
+
+zuplanen.
 Art. 19
 
 Persönlicher Marschbefehl
@@ -781,16 +772,12 @@ g.30 zur Bewältigung von Katastrophen im Inland zusätzlich zu den Bereitschaft
 2 Angehörige der Armee, deren Ausbildungsdienst der Formationen im öffentlichen
 
 militärischen Aufgebot aufgeführt ist, erhalten 20 Wochen vor Beginn der Dienstleistung eine Dienstanzeige.31
-
 29
 30
-31
 
 10
 
 SR 513.11
-Eingefügt durch Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5099).
 Eingefügt durch Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5099).
 
@@ -844,6 +831,7 @@ jährlich aufgeboten, bis sie ihre Dienstleistungspflicht erfüllt haben.
 viel Diensttage aufzubieten, wie der Dienst in der eigenen Formation dauern würde.33
 4 Ausbildungsdienste können in Teilen geleistet werden:
 
+31
 32
 33
 
@@ -855,6 +843,8 @@ b.
 
 wenn das private Interesse der Militärdienstpflichtigen oder deren Arbeitgeber das öffentliche Interesse überwiegt.
 
+Eingefügt durch Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5099).
 Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5971).
 Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
@@ -1077,10 +1067,6 @@ nem Praktischen Dienst als Leutnant erfolgen.
 6 Zu den Stabslehrgängen I und II können nur Offiziere und Unteroffiziere mit
 
 bestandenem Technischen Lehrgang aufgeboten werden; über Ausnahmen entscheidet das Kommando Höhere Kaderausbildung der Armee.46
-7 Angehende Kommandanten absolvieren den Technischen Lehrgang spätestens vor
-
-dem dazugehörigen Praktischen Dienst. Über begründete Ausnahmen entscheidet
-der Führungsstab der Armee.47
 
 44
 45
@@ -1098,6 +1084,11 @@ Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
 Militärdienstpflicht
 
 512.21
+
+7 Angehende Kommandanten absolvieren den Technischen Lehrgang spätestens vor
+
+dem dazugehörigen Praktischen Dienst. Über begründete Ausnahmen entscheidet
+der Führungsstab der Armee.47
 
 4. Abschnitt: Dienstverschiebung
 Art. 29
@@ -1348,15 +1339,12 @@ Anrechnung des Urlaubs60
 1 Tage des allgemeinen Urlaubs im Rahmen des Wochenendurlaubs werden an die
 
 Ausbildungsdienstpflicht angerechnet.
-2 Längere allgemeine Urlaube, die während oder zwischen Grundausbildungsdiens-
 
-ten angeordnet werden, werden nicht an die Ausbildungsdienstpflicht angerechnet.61
 56
 57
 58
 59
 60
-61
 
 18
 
@@ -1370,13 +1358,14 @@ Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5099).
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4291 5887).
-Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4291 5887).
 
 Militärdienstpflicht
 
 512.21
 
+2 Längere allgemeine Urlaube, die während oder zwischen Grundausbildungsdiens-
+
+ten angeordnet werden, werden nicht an die Ausbildungsdienstpflicht angerechnet.61
 3 Bei persönlichen Urlauben werden nur die Reisetage an die Ausbildungsdienst-
 
 pflicht angerechnet.62
@@ -1428,10 +1417,13 @@ schlag erforderlich.
 
 dung oder die Funktionsübernahme nicht mehr erfüllt.
 
+61
 62
 63
 64
 
+Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 4291 5887).
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4291 5887).
 Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5319).
@@ -1489,23 +1481,16 @@ Einteilung
 
 die Einteilung eines Angehörigen der Armee in eine bestimmte Funktion
 müssen folgende Voraussetzungen erfüllt sein:
+a.
 
 65
 66
 67
 68
-69
 
 20
 
-a.
-
 Der entsprechende Bedarf der Armee muss ausgewiesen sein.
-
-b.69
-
-Der Angehörige der Armee muss zur Ausübung dieser Funktion fähig und
-geeignet sein sowie insbesondere über die dafür erforderlichen mündlichen
 
 Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5971).
@@ -1514,13 +1499,13 @@ Eingefügt durch Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5319).
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4291 5887).
-Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
 
 Militärdienstpflicht
 
 512.21
 
+b.69 Der Angehörige der Armee muss zur Ausübung dieser Funktion fähig und
+geeignet sein sowie insbesondere über die dafür erforderlichen mündlichen
 und schriftlichen Kenntnisse einer zweiten Amtssprache verfügen. Vorgesetzte müssen sich in den Amtssprachen der Unterstellten verständigen können.
 c.
 
@@ -1564,6 +1549,9 @@ Kader in Ausbildung
 Ausbildung als Kader in Ausbildung eingeteilt. Sie stehen zur Verfügung des Truppenkörpers oder Grossen Verbandes, in dem sie bisher eingeteilt waren.
 2 Vorbehalten bleibt:
 
+69
+70
+
 a.
 
 ein zwingendes militärisches Bedürfnis;
@@ -1573,25 +1561,23 @@ b.
 der freiwillige Verbleib im Truppenkörper oder Grossen Verband, in dem sie
 bisher eingeteilt waren.
 
-Art. 48
-
-Ausübung einer Funktion in Vertretung
-
-1 Kann eine Funktion durch einen Angehörigen der Armee vorübergehend nicht
-
-ausgeübt werden, so bestimmt die zuständige Stelle einen Stellvertreter.
-
-70
-
+Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6751).
 
 21
 
 512.21
+Art. 48
 
 Ausbildung
 
+Ausübung einer Funktion in Vertretung
+
+1 Kann eine Funktion durch einen Angehörigen der Armee vorübergehend nicht
+
+ausgeübt werden, so bestimmt die zuständige Stelle einen Stellvertreter.
 2 Mit der Stellvertretung ist kein Anspruch auf endgültige Übertragung oder auf
 
 Einberufung zum Ausbildungsdienst für einen höheren Grad verbunden.
@@ -1633,6 +1619,11 @@ für einen höheren Grad oder für eine neue Funktion verbunden.
 
 kann die Funktion als Unterstabschef ad interim unter
 folgenden Umständen übertragen werden:
+
+71
+
+22
+
 a.
 
 Generalstabsoffiziere, die den Generalstabslehrgang IV absolviert haben,
@@ -1646,25 +1637,18 @@ dem Kommandanten des Grossen Verbandes oder dem ihm gleichgestellten
 Vorgesetzten schriftlich verpflichten, den Generalstabslehrgang IV innert
 zwei Jahren ab Funktionsübernahme zu absolvieren.71
 
-Art. 5072
-
-Dauer der Ausübung einer Funktion
-
-1 Die Ausübung einer bestimmten Funktion in der aktiven Armee dauert:
-
-71
-72
-
-22
-
 Eingefügt durch Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6751).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6751).
 
 Militärdienstpflicht
 
+Art. 5072
+
 512.21
+
+Dauer der Ausübung einer Funktion
+
+1 Die Ausübung einer bestimmten Funktion in der aktiven Armee dauert:
 
 a.
 
@@ -1714,11 +1698,14 @@ ziere mindestens vier Jahre, ausser sie erreichen vorher die Altersgrenze nach A
 Betroffenen wieder in die aktive Armee eingeteilt werden.75
 6 Dieser Artikel gilt nicht für Fachoffiziere.76
 
+72
 73
 74
 75
 76
 
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
 SR 510.10
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4291 5887).
@@ -1936,13 +1923,12 @@ befördert werden.
 2 In Ausbildungsdiensten der Formationen können sehr gut oder hervorragend quali-
 
 fizierte Soldaten oder Gefreite mit folgenden Funktionen zum Obergefreiten befördert werden:
-a.
+
 81
 82
 
 26
 
-Spezialist auf Stufe Einheit (Chef Material, Chef Munition usw.);
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 4291 5887).
 Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
@@ -1950,11 +1936,15 @@ Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 
 Militärdienstpflicht
 
+a.
+
+Spezialist auf Stufe Einheit (Chef Material, Chef Munition usw.);
+
 b.
 
-512.21
-
 Stellvertreter des Gruppenführers.
+
+512.21
 
 3 Es gelten folgende Höchstgrenzen:
 
@@ -2013,9 +2003,7 @@ wenn sie mindestens seit fünf Jahren einen Offiziersgrad bekleiden.
 3 Zum Oberstleutnant in einer Kommandantenfunktion kann nur befördert werden,
 
 wer das 35. Altersjahr vollendet hat.
-4 Zum Oberstleutnant in einer Führungsgehilfenfunktion kann nur befördert werden,
 
-wer das 38. Altersjahr vollendet hat.
 83
 84
 85
@@ -2033,6 +2021,9 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 Ausbildung
 
+4 Zum Oberstleutnant in einer Führungsgehilfenfunktion kann nur befördert werden,
+
+wer das 38. Altersjahr vollendet hat.
 5 Zum Oberst kann nur befördert werden, wer das 42. Altersjahr vollendet hat.
 6 Über begründete Ausnahmen entscheidet der Chef VBS.
 
@@ -2083,13 +2074,6 @@ Aufgabe eingesetzt werden.90
 3 Nach Ablauf des Einsatzes bekleiden die Personen wieder ihren ursprünglichen
 
 Grad.
-Art. 64
-
-Beförderungsverfahren
-
-1 Der Grad eines höheren Stabsoffiziers kann nur mit Genehmigung des Chef VBS
-
-verliehen werden.
 
 86
 87
@@ -2110,8 +2094,15 @@ Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
 
 Militärdienstpflicht
 
+Art. 64
+
 512.21
 
+Beförderungsverfahren
+
+1 Der Grad eines höheren Stabsoffiziers kann nur mit Genehmigung des Chef VBS
+
+verliehen werden.
 2 Der Chef der Armee erlässt Weisungen über die administrativen Einzelheiten der
 
 Beförderungsverfahren.
@@ -2169,27 +2160,28 @@ vorsorgliche Massnahmen.
 3 Als ungeordnete persönliche Verhältnisse gelten:
 
 a.92 ein hängiges Strafverfahren wegen eines Verbrechens oder Vergehens;
-b.93 ein Urteil wegen eines Verbrechens oder Vergehens, sofern eine Freiheitsstrafe, eine Geldstrafe, gemeinnützige Arbeit oder eine freiheitsentziehende
-Massnahme ausgesprochen wurde;
-c.
+
 91
 92
-93
 
-offene Verlustscheine;
 Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5971).
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6751).
 Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6751).
 
 29
 
 512.21
-d.
 
 Ausbildung
+
+b.93 ein Urteil wegen eines Verbrechens oder Vergehens, sofern eine Freiheitsstrafe, eine Geldstrafe, gemeinnützige Arbeit oder eine freiheitsentziehende
+Massnahme ausgesprochen wurde;
+c.
+
+offene Verlustscheine;
+
+d.
 
 ein hängiges Konkursverfahren;
 
@@ -2240,16 +2232,28 @@ Rückwirkende Beförderung
 1 Der Anwärter kann rückwirkend auf den ursprünglichen Zeitpunkt hin befördert
 
 werden:
-a.97 bei hängigem Strafverfahren wegen Verbrechen oder Vergehen: wenn das
-Strafverfahren eingestellt ist oder das Urteil auf Freispruch lautet;
 
+93
 94
 95
 96
-97
 
 30
 
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+Eingefügt durch Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5971).
+SR 311.1
+
+Militärdienstpflicht
+
+512.21
+
+a.97 bei hängigem Strafverfahren wegen Verbrechen oder Vergehen: wenn das
+Strafverfahren eingestellt ist oder das Urteil auf Freispruch lautet;
 b.
 
 keine offenen Pfändungs- oder Konkursverlustscheine mehr bestehen;
@@ -2257,18 +2261,6 @@ keine offenen Pfändungs- oder Konkursverlustscheine mehr bestehen;
 c.
 
 der Konkurs widerrufen wurde.
-
-Eingefügt durch Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5971).
-SR 311.1
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6751).
-
-Militärdienstpflicht
-
-512.21
 
 2 Wird das Konkursverfahren mangels Aktiven eingestellt, so kann er frühestens
 
@@ -2315,6 +2307,11 @@ Degradation
 1 Über das Mass der Degradation eines Angehörigen der Armee entscheidet der
 
 Führungsstab der Armee im Einzelfall. Er berücksichtigt dabei insbesondere:
+
+97
+98
+99
+
 a.
 
 Tat, Leumund, Grad und Funktion der betroffenen Person;
@@ -2332,17 +2329,8 @@ d.
 
 das Ansehen der Armee in der Öffentlichkeit.
 
-2 Hat die betreffende Person die Altersgrenze für die Militärdienstpflicht ihres neuen
-
-Grades bereits erreicht, so wird sie aus der Militärdienstpflicht entlassen.
-3 Hat sie sich mit der Tat für jeden Grad unwürdig gemacht, so wird sie unter Aber-
-
-kennung jeglichen Grades unehrenhaft aus der Armee ausgeschlossen.
-4 Der Führungsstab der Armee sorgt für eine einheitliche Entscheidpraxis.
-
-98
-99
-
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
 Fassung gemäss Ziff. I 10 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5971).
 SR 172.021
@@ -2353,6 +2341,13 @@ SR 172.021
 
 Ausbildung
 
+2 Hat die betreffende Person die Altersgrenze für die Militärdienstpflicht ihres neuen
+
+Grades bereits erreicht, so wird sie aus der Militärdienstpflicht entlassen.
+3 Hat sie sich mit der Tat für jeden Grad unwürdig gemacht, so wird sie unter Aber-
+
+kennung jeglichen Grades unehrenhaft aus der Armee ausgeschlossen.
+4 Der Führungsstab der Armee sorgt für eine einheitliche Entscheidpraxis.
 5 Das
 
 Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom
@@ -2395,12 +2390,6 @@ für die Dienstbefreiung.
 
 über das Verwaltungsverfahren.
 
-2. Kapitel: Mitglieder der Bundesversammlung nach Artikel 17 MG
-Art. 73
-Militärdienstpflichtige Mitglieder der Bundesversammlung, die einen Ausbildungsoder Assistenzdienst wegen einer Session oder Sitzung nicht oder nur teilweise
-leisten können, melden dies so früh als möglich schriftlich dem Führungsstab der
-Armee.
-
 100
 101
 
@@ -2412,6 +2401,12 @@ SR 172.021
 Militärdienstpflicht
 
 512.21
+
+2. Kapitel: Mitglieder der Bundesversammlung nach Artikel 17 MG
+Art. 73
+Militärdienstpflichtige Mitglieder der Bundesversammlung, die einen Ausbildungsoder Assistenzdienst wegen einer Session oder Sitzung nicht oder nur teilweise
+leisten können, melden dies so früh als möglich schriftlich dem Führungsstab der
+Armee.
 
 3. Kapitel:
 Dienstbefreiung für unentbehrliche Tätigkeiten nach den Artikeln 18
@@ -2449,14 +2444,22 @@ Art. 75
 Geistliche
 
 Als Geistliche im Sinne von Artikel 18 Absatz 1 Buchstabe b MG gelten Personen:
+a.
 
 102
-
-a.
 
 die protestantische oder evangelisch-freikirchliche, ordinierte oder konsekrierte Theologen sind und durch kirchliche Einsetzung Träger eines geistlichen Amtes sind, das vom Schweizerischen Evangelischen Kirchenbund,
 von einer seiner Mitgliedkirchen oder von einer Mitgliedkirche des Verbandes evangelischer Freikirchen und Gemeinschaften in der Schweiz anerkannt
 wird; ausgenommen sind die Geistlichen, die ein Lehramt ausüben;
+
+Eingefügt durch Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+
+33
+
+512.21
+
+Ausbildung
 
 b.
 
@@ -2468,15 +2471,6 @@ ausgenommen sind Theologen, die in einem ausserkirchlichen Studium
 oder in einer ausserkirchlichen Lehrtätigkeit stehen, oder
 2. das erste zeitliche oder das ewige Gelübde abgelegt haben und für eine
 Ordensgemeinschaft tätig sind;
-
-Eingefügt durch Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6751).
-
-33
-
-512.21
-
-Ausbildung
 
 c.
 
@@ -2517,8 +2511,21 @@ b.104 die Chefärzte und leitenden Ärzte, ohne die Ober- und Assistenzärzte, d
 Zahnärzte (sofern in Kieferchirurgie ausgebildet) und die Apotheker;
 c.
 
+103
+104
+
+34
+
 die Krankenpfleger mit einem Berufsdiplom, das vom Schweizerischen Roten Kreuz, von der Schweizerischen Gesellschaft für Psychiatrie oder von
 der kantonalen Gesundheitsbehörde ausgestellt oder anerkannt ist;
+
+SR 832.10
+Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5099).
+
+Militärdienstpflicht
+
+512.21
 
 d.
 
@@ -2533,25 +2540,10 @@ Rettungsdienste, Polizeidienste, Feuerwehren und Wehrdienste
 Von der Militärdienstpflicht werden befreit:
 a.
 
-103
-104
-
 Angehörige von Rettungsdiensten im Sinne von Artikel 56 der Verordnung
-vom 27. Juni 1995105 über die Krankenversicherung (KVV) mit einer Funk-
-
-SR 832.10
-Fassung gemäss Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5099).
-105 SR 832.102
-
-34
-
-Militärdienstpflicht
-
-512.21
-
-tion im Sinne von Artikel 76 oder als Rettungssanitäter mit eidgenössisch
+vom 27. Juni 1995105 über die Krankenversicherung (KVV) mit einer Funktion im Sinne von Artikel 76 oder als Rettungssanitäter mit eidgenössisch
 anerkanntem Diplom;
+
 b.
 
 Angehörige der Polizeidienste des Bundes, der Kantone, der Städte oder der
@@ -2589,6 +2581,8 @@ Transportunternehmen
 
 1 Gestützt auf Artikel 18 Absatz 1 Buchstabe h MG gelten:
 
+105
+
 a.
 
 als Postdienste: die Postbetriebe und die Postverwaltung der Schweizerischen Post;
@@ -2596,6 +2590,14 @@ als Postdienste: die Postbetriebe und die Postverwaltung der Schweizerischen Pos
 b.
 
 als Telekommunikationsunternehmen: die Swisscom AG als Grundversorgungs-Provider;
+
+SR 832.102
+
+35
+
+512.21
+
+Ausbildung
 
 c.106 als vom Bund konzessionierte Transportunternehmen: alle konzessionierten
 Transportunternehmen, bestehend aus Eisenbahn-, Seilbahn-, Trolleybus-,
@@ -2607,20 +2609,8 @@ d.
 als Angestellte, die in ausserordentlichen Lagen für die nationale Sicherheitskooperation unentbehrlich sind: Personen, welche Aufgaben erfüllen,
 die auch in ausserordentlichen Lagen für die Besorgung des Postdienstes,
 der Grundversorgung der Telekommunikation und für die Erfüllung der
-
-106
-
-Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 6751).
-107 SR 742.101
-
-35
-
-512.21
-
-Ausbildung
-
 Leistungsaufträge der konzessionierten Transportunternehmen erbracht werden müssen; der Ausflugsverkehr fällt für die Beurteilung der Leistungsaufträge ausser Betracht.
+
 2 Das VBS bezeichnet die Personen nach Absatz 1 Buchstabe d im Einvernehmen
 
 mit der Schweizerischen Post, der Swisscom AG und dem Eidg. Departement für
@@ -2654,6 +2644,26 @@ ausüben, erreicht ist.
 
 2 Nicht zur Verfügung gestellt werden:
 
+106
+107
+108
+109
+110
+
+36
+
+Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 6751).
+SR 742.101
+Aufgehoben durch Ziff. I der V vom 9. Nov. 2005, mit Wirkung seit 1. Jan. 2006
+(AS 2005 5099).
+Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5319).
+Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5319).
+
+Militärdienstpflicht
+
+512.21
+
 a.
 
 Militärdienstpflichtige, die vom Assistenz- und Aktivdienst dispensiert sind
@@ -2671,23 +2681,9 @@ Voraussetzungen
 Als Vorgesetzte und Spezialisten nach Artikel 61 MG gelten:
 a.
 
-108
-
 beim Zivilschutz: die Schutzdienstpflichtigen nach Artikel 2 der Verordnung
 vom 9. Dezember 2003111 über die Funktionen, die Grade und den Sold im
 Zivilschutz (FGSV);
-
-Aufgehoben durch Ziff. I der V vom 9. Nov. 2005, mit Wirkung seit 1. Jan. 2006
-(AS 2005 5099).
-109 Fassung gemäss Ziff. I der V vom 10. Dez. 2004 (AS 2004 5319).
-110 Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5319).
-111 SR 520.112
-
-36
-
-Militärdienstpflicht
-
-512.21
 
 b.
 
@@ -2741,6 +2737,18 @@ zweckmässig ist.
 Beurlaubung wird nur gewährt, wenn der Dienstbetrieb dies zulässt. Im
 Übrigen gelten die Artikel 37 Absatz 2, 38 und 39 sinngemäss.
 
+111
+112
+
+SR 520.112
+Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5319).
+
+37
+
+512.21
+
+Ausbildung
+
 5 Der Führungsstab der Armee kann zur Behebung von Not- oder Mangellagen in
 
 dringenden Fällen generelle Dispensationen oder Beurlaubungen für bestimmte
@@ -2750,9 +2758,6 @@ Art. 82b
 Wichtige Aufgaben
 
 Als wichtige Aufgaben gelten Tätigkeiten:
-
-112
-
 a.
 
 für die eine Dienstbefreiung nach Artikel 18 MG bewilligt würde;
@@ -2772,13 +2777,6 @@ der sanitätsdienstlichen Einrichtungen des Gesundheitswesens;
 e.
 
 der in der Personenrettung tätigen Rettungsdienste;
-Eingefügt durch Ziff. I der V vom 10. Dez. 2004 (AS 2004 5319).
-
-37
-
-512.21
-
-Ausbildung
 
 f.
 
@@ -2829,6 +2827,13 @@ Wiedererwägung
 
 Antrag auf Wiedererwägung stellen.
 2 Der Entscheid über den Wiedererwägungsantrag ist endgültig.
+
+38
+
+Militärdienstpflicht
+
+512.21
+
 3 Der Führungsstab der Armee kann seine Entscheide jederzeit in Wiedererwägung
 
 ziehen, wenn sich die Voraussetzungen für die Dispensation oder die Beurlaubung
@@ -2842,11 +2847,6 @@ geringe Zahl der aufgebotenen Personen, diese Massnahme rechtfertigen.
 1. Kapitel: Vollzug
 Art. 83
 Das VBS erlässt die notwendigen Ausführungserlasse und vollzieht diese Verordnung.
-38
-
-Militärdienstpflicht
-
-512.21
 
 2. Kapitel: Aufhebung und Änderung bisherigen Rechts
 Art. 84
@@ -2877,6 +2877,24 @@ Art. 85
 
 …117
 
+113
+114
+115
+116
+117
+
+[AS 1999 2903, 2001 190 2197 Anhang Ziff. II 7, 2002 723 Anhang 2 Ziff. 4]
+[AS 1995 5302, 1997 2779 Ziff. II 31, 1999 1545]
+[AS 1995 5190]
+[AS 1985 283]
+Die Änderung kann unter AS 2003 4609 konsultiert werden.
+
+39
+
+512.21
+
+Ausbildung
+
 3. Kapitel: Übergangsbestimmungen
 Art. 86–88118
 Art. 88a119
@@ -2890,28 +2908,19 @@ in Kraft; vorbehalten bleiben die Artikel 71 und 87 dieser Verordnung.
 4. Kapitel: Inkrafttreten
 Art. 90
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
-113
-114
-115
-116
-117
+
 118
 
-[AS 1999 2903, 2001 190 2197 Anhang Ziff. II 7, 2002 723 Anhang 2 Ziff. 4]
-[AS 1995 5302, 1997 2779 Ziff. II 31, 1999 1545]
-[AS 1995 5190]
-[AS 1985 283]
-Die Änderung kann unter AS 2003 4609 konsultiert werden.
 Aufgehoben durch Ziff. I der V vom 19. Aug. 2009, mit Wirkung seit 1. Jan. 2010
 (AS 2009 4291 5887).
 119 Eingefügt durch Ziff. I der V vom 21. Nov. 2007 (AS 2007 6751). Aufgehoben durch
 Ziff. I der V vom 19. Aug. 2009, mit Wirkung seit 1. Jan. 2010 (AS 2009 4291 5887).
 
-39
+40
 
 512.21
 
-Ausbildung
+Militärdienstpflicht
 
 Anhang 1120
 (Art. 3)
@@ -2970,14 +2979,14 @@ Rahmen der Ausbildungsdienstpflicht.
 
 120
 
-40
-
 Fassung gemäss Ziff. II der V vom 21. Nov. 2007 (AS 2007 6751). Bereinigt gemäss
 Ziff. II der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 4291 5887).
 
+41
+
 512.21
 
-Militärdienstpflicht
+Ausbildung
 
 Erkundung (Erk)
 
@@ -3050,13 +3059,14 @@ Unteroffiziere und Offiziere für einen höheren
 Grad oder eine neue Funktion; wird in der Regel in
 einer Schule, als Lehrgang oder in einem Fachkurs
 absolviert.
-41
 
-512.21
+42
+
+Militärdienstpflicht
 
 Grundkurs (GK)
 
-Ausbildung
+512.21
 
 Zusatzausbildungsdienst, in dem Unteroffiziere
 und Offiziere in besonderen Bereichen der
@@ -3123,11 +3133,11 @@ den Chef der Armee erlassen wird. Es beinhaltet
 die Zeitpunkte der Grundausbildungsdienste und
 Fortbildungsdienste der Formationen.
 
-42
-
-Militärdienstpflicht
+43
 
 512.21
+
+Ausbildung
 
 Militärsportleiterkurs (MSLK)
 
@@ -3202,11 +3212,12 @@ Katastrophenmedizin (SAMK)
 
 Dient der militärmedizinischen Weiter- und
 Fortbildung von Ärzten und anderen Medizinalpersonen.
-43
+
+44
 
 512.21
 
-Ausbildung
+Militärdienstpflicht
 
 Stabskurs (SK)
 
@@ -3274,11 +3285,11 @@ Abteilungsstabes und in einzelnen Lehrgängen
 auch der Führungsgehilfen der Stufe Grosser
 Verband.
 
-44
+45
 
 512.21
 
-Militärdienstpflicht
+Ausbildung
 
 Zusatzausbildungsdienste
 (ZAD)
@@ -3295,6 +3306,12 @@ der Ausbildung zuständig ist. Für Angehörige der
 Armee, die nicht in Formationen eingeteilt sind,
 gelten die Bestimmungen des Führungsstabs der
 Armee.
+
+46
+
+Militärdienstpflicht
+
+512.21
 
 2. Abschnitt: Abkürzungen
 Dv
@@ -3323,7 +3340,7 @@ Im Übrigen gelten die Abkürzungen gemäss dem Reglement 52.2/II vom 5. Dezembe
 
 Bezug bei: Bundesamt für Bauten und Logistik, Verkauf Bundespublikationen, 3003 Bern
 
-45
+47
 
 512.21
 
@@ -3337,7 +3354,7 @@ Spezialisten sind:
 
 122
 
-46
+48
 
 a.
 
@@ -3381,11 +3398,12 @@ Personen, die eingeteilt sind:
 1. als Fachoffizier,
 2. als Angehöriger der Armee mit Mannschaftsgrad, Unteroffizier, Subalternoffizier, Hauptmann bei der Militärjustiz,
 3. in stabseigenen Funktionen der Stäbe Bundesrat oder des Hauptquartiers der Armee ohne Funktionen der Truppengattungen und Dienstzweige,
-4. als Pilot, Bordoperateur, Drohnenoperateur oder Fallschirmaufklärer,
+4. als Pilot, Bordoperateur, Drohnenoperateur, Fallschirmaufklärer oder
+Grenadieraufklärer,
 5. als Veterinärarzt (Vet Az) oder Hundeführer (Hundefhr),
 
-Fassung gemäss Ziff. II der V vom 9. Nov. 2005 (AS 2005 5099). Bereinigt durch Anhang Ziff. 9 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat (AS 2008 5747) und Ziff. II der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4291 5887).
+Fassung gemäss Ziff. II der V vom 9. Nov. 2005 (AS 2005 5099). Bereinigt durch Anhang Ziff. 9 der V vom 12. Nov. 2008 über das Eidgenössische Nuklearsicherheitsinspektorat (AS 2008 5747), Ziff. II der V vom 19. Aug. 2009 (AS 2009 4291 5887) und vom
+30. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6183).
 
 Militärdienstpflicht
 
@@ -3418,7 +3436,7 @@ Angehörige der Armee mit Mannschaftsgraden und Unteroffiziere, deren
 Funktion nicht mit geeigneten Militärdienstpflichtigen besetzt werden kann
 und die mit einer freiwilligen Verlängerung der Militärdienstpflicht einverstanden sind.
 
-47
+49
 
 512.21
 
@@ -3475,7 +3493,7 @@ Fachkurs (FK)
 
 123
 
-48
+50
 
 Besondere
 Dienstleistungen
@@ -3600,10 +3618,10 @@ Regellaufbahn: höh Stabsof (Br, Div oder KKdt)
 
 124
 
-Fassung gemäss Ziff. II der V vom 19. Aug. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 4291 5887).
+Fassung gemäss Ziff. II der V vom 19. Aug. 2009 (AS 2009 4291 5887). Bereinigt
+gemäss Ziff. II der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6183).
 
-49
+51
 
 512.21
 
@@ -3678,7 +3696,7 @@ Berufsunteroffiziersfunktionen
 8.3.4 Berufsunteroffiziersfunktionen der Einsatzgruppe E4 (Hptadj)
 8.3.5 Berufsunteroffiziersfunktionen der Einsatzgruppe E5 (Chefadj)
 
-50
+52
 
 Militärdienstpflicht
 
@@ -3726,27 +3744,15 @@ II
 Fortbildungsdienste der Truppe (FDT);
 ohne Erk/KVK/WK/AUD und Beso DL
 
-51
+53
+
+Ausbildung
 
 512.21
 
-52
-
-Militärisches Personal
-Die Beförderungen des militärischen Personals richten sich unabhängig von einer eventuellen Milizfunktion nach der Berufsfunktion, d.h. nach den Ziffern 7–10
-dieses Anhangs.
-Über Ausnahmen wie Abweichungen vom festgelegten Mindestalter bzw. bei Gradbeförderungen bezogen auf die Einsatzgruppe, entscheidet der Chef der Armee
-auf Antrag der Laufbahnkommission (LBK V).
-Über Ausnahmen bzw. Funktionsübernahmen, insbesondere bei gegen unten abweichendem Alter gemäss Regellaufbahn Offiziere, entscheidet der Chef der
-Armee auf Antrag der Laufbahnkommission (LBK V).
-
-Formationen ohne Beförderungsmöglichkeiten
-In den folgenden Formationen können keine, Beförderungen erfolgen. Vorbehalten bleiben die Funktionen, die in den Weisungen über die Ausbildungsdienste zur
-Funktionsübernahme oder Beförderung, des Chefs der Armee festgelegt sind (maximal 5 Funktionen):
-– Ausb u Sup, Stab Patrouille des Glaciers
-– Ausb u Sup, Stab Swiss Raid Commando
-– Ausb u Sup, Betr Det Swiss Air Force Competition
-
+Dauer, Teilnehmer bzw. Anwärter und Zuständigkeiten der einzelnen Ausbildungsdienste
+Grundsätzliche Bemerkungen:
+Sämtliche Detailregelungen der einzelnen Funktionen sind in den Weisungen des Chefs der Armee festgehalten.
 Je nach Herkunft bzw. zukünftiger Funktion kann der für die Behandlung personeller Angelegenheiten zuständige Vorgesetzte, in Absprache mit dem Führungsstab der Armee (J1), einen SLG bzw. FLG, einen anderen SLG oder FLG, einen TLG oder einen spez. Ausbildungsdienst anordnen.
 Fhr Geh mit Einzelgrad, die keinen SLG, FLG oder speziellen Ausb D zu absolvieren haben, können frühestens nach 3 Wiederholungskursen befördert werden
 (gleich wie Mehrfachgrad-Beförderungen).
@@ -3760,30 +3766,33 @@ Tage
 = Maximale Anzahl Ausbildungsdiensttage gemäss Militärischem Aufgebotstableau. Bei Teilung des Ausbildungsdienstes reduziert sich diese um
 die Anzahl nicht anrechenbarer Wochenendtage. Längere allgemeine Urlaube (d. h. ohne Wochenendurlaube) sind nicht berücksichtigt. Werden
 mehrere Grundausbildungsdienste ohne Unterbruch am Stück geleistet, so erhöhen sich diese um die Anzahl Tage der zwischen zwei Grundausbildungsdiensten liegenden Tage des Wochenendurlaubs.
+Formationen ohne Beförderungsmöglichkeiten
+In den folgenden Formationen können keine, Beförderungen erfolgen. Vorbehalten bleiben die Funktionen, die in den Weisungen über die Ausbildungsdienste zur
+Funktionsübernahme oder Beförderung, des Chefs der Armee festgelegt sind (maximal 5 Funktionen):
+– Ausb u Sup, Stab Patrouille des Glaciers
+– Ausb u Sup, Stab Swiss Raid Commando
+– Ausb u Sup, Betr Det Swiss Air Force Competition
+Militärisches Personal
+Die Beförderungen des militärischen Personals richten sich unabhängig von einer eventuellen Milizfunktion nach der Berufsfunktion, d.h. nach den Ziffern 7–10
+dieses Anhangs.
+Über Ausnahmen wie Abweichungen vom festgelegten Mindestalter bzw. bei Gradbeförderungen bezogen auf die Einsatzgruppe, entscheidet der Chef der Armee
+auf Antrag der Laufbahnkommission (LBK V).
+Über Ausnahmen bzw. Funktionsübernahmen, insbesondere bei gegen unten abweichendem Alter gemäss Regellaufbahn Offiziere, entscheidet der Chef der
+Armee auf Antrag der Laufbahnkommission (LBK V).
 
-Sämtliche Detailregelungen der einzelnen Funktionen sind in den Weisungen des Chefs der Armee festgehalten.
+54
 
-Grundsätzliche Bemerkungen:
+512.21
 
-Dauer, Teilnehmer bzw. Anwärter und Zuständigkeiten der einzelnen Ausbildungsdienste
+Militärdienstpflicht
 
-Ausbildung
+I. Grundausbildungsdienste
 
 Tage
 
 Teilnehmer bzw. Anwärter
 
-53
-
-68
-54
-
-173
-89
-
-124
-
-– Rekr
+Bemerkungen
 
 1 Rekrutenschule/Fachkurse/Ausbildung zum Unteroffizier
 1.1 Rekrutenschule
@@ -3791,10 +3800,21 @@ Teilnehmer bzw. Anwärter
 145
 – Rekr
 Ausnahmen:
+124
 
-I. Grundausbildungsdienste
+173
+89
 
-Militärdienstpflicht
+68
+54
+
+55
+
+– Rekr
+
+Zuständig
+
+AusbOrg
 
 – Rekr der Genietruppen (ohne Aufkl, Aufkl/Fahr,
 Fhr St Sdt, Fhr St Sdt/Fahr, Pz Sap, Pz Sap/Brü
@@ -3809,32 +3829,30 @@ Ns Sdt und Ns Sdt/Fhr C1 je nach LVb = 18 oder
 Mech M Flab sowie Mech Fest Gesch sowie Sdt
 BPz = 21 Wochen
 – Sanitätstruppen
-– Gren, Gren Einh San, Gren/Fahr
-– Motf Ausb u Sup; 35 Tage RS-Vollendung
+– Gren, Gren Einh San, Gren/Fahr, Gren Ns Sdt
+–– Motf Ausb u Sup; 35 Tage RS-Vollendung
 – Fachpers Ssp Sdt; 56 Tage RS-Vollendung in Ssp
 Fachausb
 – Betr Sdt San (San Sdt); 56 Tage RS-Vollendung
 – Betr Sdt/Fahr C1; 70 Tage RS-Vollendung
 
-Bemerkungen
-
 AusbOrg
-
-AusbOrg
-
-Zuständig
 
 512.21
 
-33
+Ausbildung
 
-47
+I. Grundausbildungsdienste
 
 Tage
 
 Teilnehmer bzw. Anwärter
 
-– Betriebssoldaten (Betr Sdt, Büroord, Trp Ko und
+47
+
+Bemerkungen
+
+Betriebssoldaten (Betr Sdt, Büroord, Trp Ko und
 Ns Sdt); 77 Tage RS-Vollendung
 – Sdt, die zum Uof oder Of ausgebildet werden
 – Kandidaten, die die Voraussetzungen für die
@@ -3842,9 +3860,7 @@ Ernennung zum Hptm Asg erfüllen und ausgebildet werden
 – Absolventen der Spitzensportler-RS; 91 Tage RS
 Vollendung
 
-Bemerkungen
-
-54
+33
 
 1.2 Fachkurse
 Gemäss Weisungen des Chefs der Armee
@@ -3856,57 +3872,84 @@ Gemäss Weisungen des Chefs der Armee
 33*
 – Sdt
 – KVK und Praktischer Dienst
-61* (40) – Kpl
-– (Korporal mit 18 Wochen RS)
+61*
+– Kpl
+40*
+– Korporal mit 18 Wochen RS
 Von dieser Regelung können die DU CdA abweichen soweit die Gesamtdienstzeit gleich bleibt.
 1.4 Regellaufbahn: Ausbildung zum Wachtmeister (Gruppenführer)
 – RS
 47*
 – Rekr
-– 61 Tage RS für Grenadier Rekr mit 25 Wochen
-RS
-– 89 Tage RS für angehende Fsch Aufkl Wm
-– UOS
 61*
-– Sdt
-– Praktikum
+– Grenadier Rekr mit 25 Wochen RS
 89*
-– Obgfr
-– Praktischer Dienst
-54*
-– Wm
-– 33 Tage Gruppenführer mit 18 Wochen RS
-68*
-– Grenadier Wm mit 25 Wochen RS
-Von dieser Regelung können die DU CdA abweichen soweit die Gesamtdienstzeit gleich bleibt.
+– Fsch Aufkl Wm und Gren Aufkl Wm
+– UOS
+– Praktikum
 
-I. Grundausbildungsdienste
+56
 
-Ausbildung
-
-AusbOrg
-
-AusbOrg
+61*
+89*
+94*
 
 Zuständig
 
+– Sdt
+– Obgfr
+– Fsch Aufkl Wm (89 Tage Praktikum und 5 Tage
+Fachkurs)
+
+AusbOrg
+
+AusbOrg
+
 512.21
+
+Militärdienstpflicht
+
+I. Grundausbildungsdienste
 
 Tage
 
 Teilnehmer bzw. Anwärter
+
+Bemerkungen
+
+54*
+– Wm
+33*
+– Gruppenführer mit 18 Wochen RS
+68*
+– Grenadier Wm mit 25 Wochen RS
+Von dieser Regelung können die DU CdA abweichen soweit die Gesamtdienstzeit gleich bleibt.
+1.5 Regellaufbahn: Ausbildung zum Oberwachtmeister
+– TLG Zfhr Stv
+5
+– Wm
+– Leiter Tambouren
+12
+– Wm
+– kann in Teilen geleistet werden
+
+Zuständig
+
+– Praktischer Dienst
+
+– FK Leiter Küchen
 
 12
 
 – Wm
 weitere Bedingungen: mind. 2 WK als Wm
 
-– kann in Teilen geleistet werden
-
-Bemerkungen
-
-55
-
+2 Ausbildung zum höheren Unteroffizier
+2.1 Regellaufbahn: Ausbildung zum Feldweibel (Tech Uof)
+– TLG Tech Uof
+max. 26 – Kpl / Wm
+– Praktischer Dienst
+max. 54 – Fw
 weitere Bedingungen: mind. 2 WK als Kpl / Wm
 2.2 Ausbildung zum Fourier (Einheitsfourier)
 – RS
@@ -3919,11 +3962,40 @@ weitere Bedingungen: mind. 2 WK als Kpl / Wm
 54*
 – Wm
 – Praktischer Dienst
-54 (33)* – Four
-– (Four mit 18 Wochen RS)
+54*
+– Four
+33*
+– Four mit 18 Wochen Gren RS
 68*
 – Four mit 25 Wochen Gren RS
 Von dieser Regelung können die DU CdA abweichen soweit die Gesamtdienstzeit gleich bleibt.
+
+57
+
+Kdo HKA
+AusbOrg /
+Kdo Gs Vb
+LVb Log
+Einh Kdt
+
+AusbOrg
+AusbOrg
+AusbOrg
+LVb Log
+AusbOrg
+
+512.21
+
+Ausbildung
+
+I. Grundausbildungsdienste
+
+Tage
+
+Teilnehmer bzw. Anwärter
+
+Bemerkungen
+
 2.3 Ausbildung zum Hauptfeldweibel (Einheitsfeldweibel)
 – RS
 47
@@ -3935,98 +4007,42 @@ Von dieser Regelung können die DU CdA abweichen soweit die Gesamtdienstzeit gle
 54*
 – Wm
 – Praktischer Dienst
-54 (33)* – Hptfw
-– (Einh Fw mit 18 Wochen RS)
-68*
+54*
+– Hptfw
+– Einh Fw 18 Wochen Gren RS
+33*
 – Einh Fw 25 Wochen Gren RS
-
-2 Ausbildung zum höheren Unteroffizier
-2.1 Regellaufbahn: Ausbildung zum Feldweibel (Tech Uof)
-– TLG Tech Uof
-max. 26 – Kpl / Wm
+68*
+Von dieser Regelung können die DU CdA abweichen soweit die Gesamtdienstzeit gleich bleibt.
+2.4 Regellaufbahn: Ausbildung zum Adjutantunteroffizier
+– Grundausbildung zum Uof
+– Tech Ausb
+max. 46 – Wm, Fw, Four, Hptfw
 – Praktischer Dienst
-max. 54 – Fw
-
-– FK Leiter Küchen
-
-1.5 Regellaufbahn: Ausbildung zum Oberwachtmeister
-– TLG Zfhr Stv
-5
-– Wm
-– Leiter Tambouren
-12
-– Wm
-
-I. Grundausbildungsdienste
-
-Militärdienstpflicht
-
-AusbOrg
-LVb Log
-AusbOrg
-
-AusbOrg
-LVb Log
-AusbOrg
-
-AusbOrg
-
-AusbOrg
-
-Kdo HKA
-AusbOrg /
-Kdo Gs Vb
-LVb Log
-Einh Kdt
+max. 89 – Adj Uof
+2.5 Regellaufbahn: Ausbildung zum Stabsadjutanten (Führungsgehilfe Stufe Bat/Abt/Geschw)
+– TLG für Stabsadj
+19*
+– Hptfw
+– Adj Uof (gewesener Hptfw)
+– SLG I / 1. Teil
+12*
+Stabsadj Anw
+weitere Bedingungen
+– mind. 3 WK als Hptfw
 
 Zuständig
 
-512.21
+AusbOrg
+LVb Log
+AusbOrg
+AusbOrg
 
-Tage
-
-Teilnehmer bzw. Anwärter
-
-Bemerkungen
+AusbOrg
 
 AusbOrg
 Kdo HKA
 Einh Kdt
-
-AusbOrg
-
-Zuständig
-
-512.21
-
-56
-
-(12)
-
-3 Regellaufbahn: Ausbildung zum Subalternoffizier
-3.1 Ausbildung zum Leutnant (Zugführer)
-– RS
-47* (61) – Rekr
-– UOS
-61*
-– Sdt
-– Of LG
-26*
-– Obgfr
-– Offiziersschule mit Praktikum
-168*
-– Obgfr / Obwm
-
-– (Ausb Wo 24 + 1 Wo längerer Allgemeiner Urlaub)
-(OS Gren = 25 Wochen = 173 Tage)
-– (Fachkurs für Gren Of)
-
-– (Grenadier Rekr mit 25 Wochen RS)
-
-Kdo HKA
-AusbOrg
-
-AusbOrg
 
 – Der CdA kann für bestimmte Funktionen einen Praktischen Dienst von max. 26 Tagen anordnen
 2.6 Regellaufbahn: Ausbildung zum Hauptadjutanten (Führungsgehilfe Stufe Br/LVb, Flpl Kdo) und zum Chefadjutanten (Führungsgehilfe Stufe Ter
@@ -4041,78 +4057,55 @@ max. 38
 Kdo HKA /
 AusbOrg
 
-– Praktischer Dienst
-max. 89 – Adj Uof
-2.5 Regellaufbahn: Ausbildung zum Stabsadjutanten (Führungsgehilfe Stufe Bat/Abt/Geschw)
-– TLG für Stabsadj
-19*
-– Hptfw
-– Adj Uof (gewesener Hptfw)
-– SLG I / 1. Teil
-12*
-Stabsadj Anw
-weitere Bedingungen
-– mind. 3 WK als Hptfw
+58
 
-Von dieser Regelung können die DU CdA abweichen soweit die Gesamtdienstzeit gleich bleibt.
-2.4 Regellaufbahn: Ausbildung zum Adjutantunteroffizier
-– Grundausbildung zum Uof
-– Tech Ausb
-max. 46 – Wm, Fw, Four, Hptfw
+512.21
+
+Militärdienstpflicht
 
 I. Grundausbildungsdienste
-
-Ausbildung
 
 Tage
 
 Teilnehmer bzw. Anwärter
 
+3 Regellaufbahn: Ausbildung zum Subalternoffizier
+3.1 Ausbildung zum Leutnant (Zugführer)
+– RS
+47*
+– Rekr
+61*
+– UOS
+61*
+– Sdt
+– Of LG
+26*
+– Obgfr
+– Offiziersschule mit Praktikum
+168*
+– Obgfr / Obwm
+173*
+178*
+185*
+
 Bemerkungen
-
-57
-
-AusbOrg
-
-– max. 84 für Gren Kdt
-– für Anwärter mit 18 Wochen RS
-
-– Praktischer Dienst inkl KVK
-
-max. 61
-max. 40
-
-Kdo HKA
-AusbOrg
-
-FST A
-
-Ausb Org
-LVb Log
-LVb Log
-Ausb Org
-Ausb Org
 
 Zuständig
 
-512.21
+AusbOrg
+– Grenadier Rekr mit 25 Wochen RS
 
-4 Ausbildung zu Kommandantenfunktionen (inkl. Kdt Stv) und zum höheren Stabsoffizier
-4.1 Regellaufbahn: Einh Kdt (Hptm und Hptm/Maj)
-– FLG I
-26*
-– Adj Uof (Log Zfhr)
-– TLG I
-max. 26 – Sub Of
-– Für spezielle Fkt entscheidet der CdA in den
-Weisungen über die Ausbildungsdienste zur
-– Fhr Geh Hptm / Maj
-Funktionsübernahme oder Beförderung über die
-– Einh Kdt Hptm für Fkt (Hptm/Maj)
-Absolvierung eines TLG
+– (Ausb Wo 24 + 1 Wo längerer Allgemeiner Urlaub)
+– OS Gren und OS Gren Aufkl
+– Fsch Aufkl Of (173 Tage OS mit Praktikum und
+5 Tage Fachkurs)
+– Gren Of (173 Tage OS mit Praktikum und 12
+Tage Fachkurs)
 
-54* (40) – Lt
-– (Zfhr mit 18 Wochen RS)
+54*
+– Lt
+40*
+– Zfhr mit 18 Wochen RS
 68*
 – Gren Zfhr mit 25 Wochen RS
 Von dieser Regelung können die DU CdA abweichen soweit die Gesamtdienstzeit gleich bleibt.
@@ -4130,22 +4123,30 @@ Von dieser Regelung können die DU CdA abweichen soweit die Gesamtdienstzeit gle
 168
 – Wm / Obwm
 – Praktischer Dienst inkl. KVK
-54 (40)
+54
 – Lt
-– (Qm mit 25 Wochen RS)
+40
+– Qm mit 25 Wochen RS
 Abweichungen in der Übergangszeit möglich
-3.2 Ausbildung zum Oberleutnant
-– Beförderung erfolgt nach Absolvierung der gesamten Ausbildung zum Leutnant (inkl. des Praktischen Dienstes) und 2 WK als Leutnant bzw.
-nach 4 Gradjahren als Leutnant.
-– Leutnant, die ihre Ausbildungspflicht als Durchdiener absolvieren, werden nach 38 Tagen Ausb D DD (VBA 2) zum Oblt befördert.
-– Die Beförderung zum Quartiermeister (Oblt) erfolgt nach Absolvierung des SLG I (1. Teil) bzw. nach 4 Gradjahren als Leutnant.
-– Vorbehalten bleibt ein Aufschub der Beförderung wegen ungeordneten persönlichen Verhältnissen.
+
+Kdo HKA
+AusbOrg
 
 – Praktischer Dienst inkl. KVK
 
-I. Grundausbildungsdienste
+59
 
-Militärdienstpflicht
+Ausb Org
+LVb Log
+LVb Log
+Ausb Org
+Ausb Org
+
+512.21
+
+Ausbildung
+
+I. Grundausbildungsdienste
 
 Tage
 
@@ -4153,15 +4154,46 @@ Teilnehmer bzw. Anwärter
 
 Bemerkungen
 
-58
+3.2 Ausbildung zum Oberleutnant
+– Beförderung erfolgt nach Absolvierung der gesamten Ausbildung zum Leutnant (inkl. des Praktischen Dienstes) und 2 WK als Leutnant bzw.
+nach 4 Gradjahren als Leutnant.
+– Leutnant, die ihre Ausbildungspflicht als Durchdiener absolvieren, werden nach 38 Tagen Ausb D DD (VBA 2) zum Oblt befördert.
+– Die Beförderung zum Quartiermeister (Oblt) erfolgt nach Absolvierung des SLG I (1. Teil) bzw. nach 4 Gradjahren als Leutnant.
+– Vorbehalten bleibt ein Aufschub der Beförderung wegen ungeordneten persönlichen Verhältnissen.
 
+Zuständig
+
+FST A
+
+4 Ausbildung zu Kommandantenfunktionen (inkl. Kdt Stv) und zum höheren Stabsoffizier
+4.1 Regellaufbahn: Einh Kdt (Hptm und Hptm/Maj)
+Kdo HKA
+– FLG I
+26*
+– Adj Uof (Log Zfhr)
+AusbOrg
+– TLG I
+max. 26 – Sub Of
+– Für spezielle Fkt entscheidet der CdA in den
+Weisungen über die Ausbildungsdienste zur
+– Fhr Geh Hptm/Maj
+Funktionsübernahme oder Beförderung über die
+– Einh Kdt Hptm für Fkt (Hptm/Maj)
+Absolvierung eines TLG.
+– Praktischer Dienst inkl. KVK
+max. 61
+max. 40
+– für Anwärter mit 18 Wochen RS
+max. 96
+– für Gren Kdt, Gren Aufkl Kdt und Fsch Aufkl Kdt
 – Die Weiterausbildung zum Einh Kdt kann erst nach dem 1. WK als Sub Of (Lt/Oblt) bzw. 4. WK als Adj Uof (Log Zfhr) erfolgen.
 – Bei Kommandanten mit Doppelgrad Hptm/Maj: Beförderung zum Maj nach 4 Jahren als Hptm.
 4.2 Regellaufbahn: Bat/Abt Kdt Stv (Maj)
+– wird in 2 Teilen durchgeführt
 – FLG II
 38*
 – Fhr Geh Hptm / Maj (gewesener
-– wird in 2 Teilen durchgeführt
+Kdo HKA
 Einh Kdt)
 – wird in Teilen durchgeführt
 – TLG II
@@ -4172,64 +4204,106 @@ Weisungen über die Ausbildungsdienste zur
 Funktionsübernahme oder Beförderung über die
 – Einh Kdt Hptm
 Absolvierung eines TLG
-– Einh Kdt Hptm//Maj
-– Praktischer Dienst (als Bat/Abt
+
+60
+
+512.21
+
+Militärdienstpflicht
+
+I. Grundausbildungsdienste
+
+Tage
+
 *
-* Der CdA kann für bestimmte Fkt einen
+– Praktischer Dienst (als Bat/Abt
 Kdt) inkl. KVK
-Praktischen Dienst von max. 26 Tagen anordnen
 4.3 Regellaufbahn: Bat/Abt Kdt (Oberstlt)
 – FLG II
 38*
-– Fhr Geh Hptm bis Oberstlt (gewese- – wird in Teilen durchgeführt
-ner Einh Kdt)
+
+– TLG II
+
+– Praktischer Dienst
+
+Teilnehmer bzw. Anwärter
+
+Bemerkungen
+
+Zuständig
+
+– Einh Kdt Hptm//Maj
+
+* Der CdA kann für bestimmte Fkt einen
+Praktischen Dienst von max. 26 Tagen anordnen
+
+AusbOrg
+
+– Fhr Geh Hptm bis Oberstlt (gewesener Einh Kdt)
 – Kdt Stv Maj / Oberstlt (gewesener
 Einh Kdt bzw. Geb Spez Of )
-– TLG II
-max. 12
+
+– wird in Teilen durchgeführt
+
+Kdo HKA
+
 – Für spezielle Fkt entscheidet der CdA in den
 Weisungen über die Ausbildungsdienste zur
 Funktionsübernahme oder Beförderung über die
 Absolvierung eines TLG
-– Praktischer Dienst
-*
 * Der CdA kann für bestimmte Fkt einen
 Praktischen Dienst von max. 26 Tagen anordnen
+
+AusbOrg
+
+max. 12
+
+*
+
 – Mindestens 2 Jahre als Kdt Stv (ohne Gst Of sowie Kdt SDBR/SDMP)
 – Mindestalter zur Beförderung 35: (Art. 61)
 4.4 Regellaufbahn: Kdt (Oberst)
 – Gemäss Weisungen des Chefs der Armee
 – Mindestalter zur Beförderung 42: (Art. 61)
-
-I. Grundausbildungsdienste
-
-Ausbildung
-
-AusbOrg
-
-AusbOrg
-
-Kdo HKA
-
-AusbOrg
-
-Kdo HKA
-
-Zuständig
-
-512.21
-
-Tage
-
+4.5 Regellaufbahn: Kdt Stv Gs Vb (Oberst)
+– gem spez Weisung
 – Fhr Geh Oberstlt/Oberst
 (gewesener Kdt Trp Kö)
 – Kdt Stv Oberstlt
 – Kdt Oberstlt/Oberst
+– Mindestalter zur Beförderung 42: (Art. 61)
+
+61
+
+– Vor der Übernahme der Fkt Kdt Stv Gs Vb,
+müssen mindestens während drei Jahren in
+einem Stab eines Gs Vb 40 Tage als Ausbildungsdienst geleistet werden. Von dieser
+Regelung sind Gst Of nicht betroffen
+
+AusbOrg
+
+Kdo HKA
+
+512.21
+
+Ausbildung
+
+I. Grundausbildungsdienste
+
+Tage
 
 Teilnehmer bzw. Anwärter
 
-59
+Bemerkungen
 
+4.6 Regellaufbahn: höh Stabsof (Br, Div oder KKdt)
+– gem spez Weisung
+– Fhr Geh Oberstlt/Oberst
+(gewesener Kdt Trp Kö für WA zum
+Kdt Gs Vb)
+– Kdt Stv Oberstlt/Oberst
+– Kdt Oberstlt/Oberst
+– Die Beförderung zum Korpskommandanten ist nur für Br und Div möglich.
 5 Ausbildung der Generalstabsoffiziere (gilt für alle Fkt gemäss Sollbestandestabellen)
 5.1 Gst Of Grundausbildung (Hptm i Gst, Maj i Gst und Oberstlt i Gst)
 – GLG I
@@ -4243,58 +4317,17 @@ Teilnehmer bzw. Anwärter
 24*
 – Dro Of Hptm
 
-– Mindestalter zur Beförderung 42: (Art. 61)
-4.6 Regellaufbahn: höh Stabsof (Br, Div oder KKdt)
-– gem spez Weisung
-– Fhr Geh Oberstlt/Oberst
-(gewesener Kdt Trp Kö für WA zum
-Kdt Gs Vb)
-– Kdt Stv Oberstlt/Oberst
-– Kdt Oberstlt/Oberst
-– Die Beförderung zum Korpskommandanten ist nur für Br und Div möglich.
+Zuständig
 
-4.5 Regellaufbahn: Kdt Stv Gs Vb (Oberst)
-– gem spez Weisung
+Kdo HKA
 
-I. Grundausbildungsdienste
-
-Militärdienstpflicht
-
+Kdo HKA
 – Absolvierung des GLG III erst im Folgejahr nach
 bestandenem GLG II
 – zwischen GLG II und GLG III sind mind.
 10 Tage ADF im Stab eines Gs Vb zu leisten (auf
 Fkt bezogen)
 * GLG III wird in 2 Teilen durchgeführt
-
-– Vor der Übernahme der Fkt Kdt Stv Gs Vb,
-müssen mindestens während drei Jahren in
-einem Stab eines Gs Vb 40 Tage als Ausbildungsdienst geleistet werden. Von dieser
-Regelung sind Gst Of nicht betroffen
-
-Bemerkungen
-
-Kdo HKA
-
-Kdo HKA
-
-Kdo HKA
-
-Zuständig
-
-512.21
-
-Tage
-
-Teilnehmer bzw. Anwärter
-
-Bemerkungen
-
-Zuständig
-
-512.21
-
-60
 
 – Bestandener FLG II
 – Führung Einh Kdo während mind. 3 WK; Pilot / Bordop Of: 3 Gradjahre als Hptm.
@@ -4304,6 +4337,23 @@ kann nach Erreichen der erforderlichen Offiziersgradjahre auf den nächsten Term
 – Für Gst Of ohne Weiterausbildung gemäss den Ziffern 5.2 oder 5.3 erfolgt die Beförderung zum Oberstlt i Gst frühestens nach 8 Gradjahren als Major i Gst und
 bestandenem GLG III.
 – Mindestalter zur Beförderung zum Oberstlt i Gst 38: (Art. 61).
+
+62
+
+512.21
+
+Militärdienstpflicht
+
+I. Grundausbildungsdienste
+
+Tage
+
+Teilnehmer bzw. Anwärter
+
+Bemerkungen
+
+Zuständig
+
 5.2 Gst Of Weiterausbildung zum Bat/Abt/Geschw Kdt (Oberstlt i Gst)
 – TLG II
 max. 12 – Maj i Gst/Oberstlt i Gst
@@ -4334,10 +4384,20 @@ nach dem GLG III.
 – (Oberstlt i Gst)/Oberst i Gst
 – für SC, Kdt Flpl Kdo und Kdt Stv Gs Vb
 (gewesener Kdt Trp Kö)
+– Bei Übernahme einer Fkt, die allen Fhr Geh (auch nicht Gst Of) offen steht, entscheidet der Kdt Gs Vb über die Absolvierung des entsprechenden TLG;
+ausgenommen davon ist das zwingende Absolvieren des TLG für Funktionen gemäss den Weisungen des CdA über die Ausbildungsdienste zur Funktionsübernahme oder Beförderung.
+– Über die Teilnahme am GLG V für Kandidaten welche keine Trp Kö geführt haben, entscheidet im Einzelfall der CdA.
+– Die Beförderung zum SC (Oberst i Gst) ist nur vom Grad Oberstlt i Gst aus möglich.
+– Als SC können nur ehemalige USC mit absolviertem GLG IV und GLG V eingeteilt werden.
+– Mindestalter zur Beförderung zum Oberst i Gst 42: (Art. 61)
 
-I. Grundausbildungsdienste
+63
+
+512.21
 
 Ausbildung
+
+I. Grundausbildungsdienste
 
 Tage
 
@@ -4346,10 +4406,6 @@ Teilnehmer bzw. Anwärter
 Bemerkungen
 
 Zuständig
-
-512.21
-
-61
 
 6 Ausbildung zum Führungsgehilfen
 6.1 Regellaufbahn: Führungsgehilfen Truppenkörper (Hptm/Maj und Maj/Oberstlt) und Fhr Geh Grosser Verband (inkl. Ter Vrb Stäbe), Hauptquartier der Armee, Kompetenzzentren und Formationen von Ausbildung und Support (Hptm/Maj)
@@ -4372,26 +4428,44 @@ Kdo HKA
 – Kom SDBR/SDMP (Hptm/Maj)
 Einh Kdt, die weniger als 3 Wiederholungskurse als Kdt absolviert haben, bestehen nur den
 SLG I / 1. Teil.
-AusbOrg
 – Praktischer Dienst
 *
 * Der CdA kann für bestimmte Fkt einen
+AusbOrg
 Praktischen Dienst von max. 26 Tagen anordnen
 – Die Weiterausbildung kann erst nach dem 1. WK als Sub Of (Lt/Oblt) bzw. 3 WK als Einh Kdt (ohne SLG I) bzw. 4 WK als Adj Uof (Log Zfhr) erfolgen.
 – Die Bef zum Qm Hptm erfolgt frühestens nach 3 Gradjahren als Oblt, sofern SLG I (1. Teil) und TLG A Log Of absolviert.
 – Fhr Geh gemäss Sollbestandestabellen mit Doppelgrad: Beförderung nach 4 Jahren im tieferen Grad.
 – Mindestalter zur Beförderung zum Oberstlt 38: (Art. 61)
+6.2 Regellaufbahn: Fhr Geh Grosser Verband (inkl. Ter Vrb Stäbe), Hauptquartier der Armee, Kompetenzzentren und Formationen von Ausbildung
+und Support (Maj/Oberstlt und Oberstlt/Oberst)
+AusbOrg
+– TLG
+max. 40 – Fhr Geh Hptm/Maj/Oberstlt
+– Für spezielle Fkt entscheidet der CdA in den
+Kdo HKA
+Weisungen über die Ausbildungsdienste zur
+– Kdt Stv Maj/Oberstlt
+Funktionsübernahme oder Beförderung über die
+– Kdt Hptm/Maj/Oberstlt
+Absolvierung eines TLG
+– SLG II
 
-– Bei Übernahme einer Fkt, die allen Fhr Geh (auch nicht Gst Of) offen steht, entscheidet der Kdt Gs Vb über die Absolvierung des entsprechenden TLG;
-ausgenommen davon ist das zwingende Absolvieren des TLG für Funktionen gemäss den Weisungen des CdA über die Ausbildungsdienste zur Funktionsübernahme oder Beförderung.
-– Über die Teilnahme am GLG V für Kandidaten welche keine Trp Kö geführt haben, entscheidet im Einzelfall der CdA.
-– Die Beförderung zum SC (Oberst i Gst) ist nur vom Grad Oberstlt i Gst aus möglich.
-– Als SC können nur ehemalige USC mit absolviertem GLG IV und GLG V eingeteilt werden.
-– Mindestalter zur Beförderung zum Oberst i Gst 42: (Art. 61)
+64
 
-I. Grundausbildungsdienste
+max. 31*
+
+* wird in zwei Teilen durchgeführt, dazwischen ist,
+sofern vorgesehen, der funktionsbezogene TLG
+zu absolvieren.
+
+Kdo HKA
+
+512.21
 
 Militärdienstpflicht
+
+I. Grundausbildungsdienste
 
 Tage
 
@@ -4401,29 +4475,24 @@ Bemerkungen
 
 Zuständig
 
-512.21
-
-– Gfr
-
+– Fhr Geh gemäss Sollbestandestabellen mit Doppelgrad: Beförderung nach 4 Jahren im tieferen Grad.
+– Mindestalter zur Beförderung zum Oberstlt 38 bzw. Oberst 42: (Art. 61)
+7 Ausbildung von Berufssoldaten (BS)
+7.1 Berufssoldat Gefreiter (Gfr Mil Sich)
 – Sdt
 
-62
+– Beförderung frühestens nach MP S, Teil A
 
-8.1.2 Fachberufsunteroffizier (Wm) A Aufkl Det
-– Sdt, Gfr, Obgfr
+Mil Sich
 
-Ausbildung:
-
-– Grundkurs A Aufkl Det
-
-– KAMIR: MP S, Teil A + KAMIR
-Grundausb
-– Mob MP: MP S, Teil A+C
+– Gfr
 
 – Beförderung frühestens nach einem Jahr Einsatz als Gfr
 Ausbildung: MP S, Teil A
 
-– Beförderung frühestens nach MP S, Teil A
+Mil Sich
+
+7.2 Berufssoldat Obergefreiter (Obgfr Mil Sich)
 
 8 Ausbildung von Fachberufsunteroffizieren (FBU) und Berufsunteroffizieren (BU)
 8.1 Fachberufsunteroffiziere
@@ -4431,100 +4500,85 @@ Ausbildung: MP S, Teil A
 – Gfr / Obgfr
 Ausbildung:
 
-7.2 Berufssoldat Obergefreiter (Obgfr Mil Sich)
+– KAMIR: MP S, Teil A + KAMIR
+Grundausb
+– Mob MP: MP S, Teil A+C
 
-7 Ausbildung von Berufssoldaten (BS)
-7.1 Berufssoldat Gefreiter (Gfr Mil Sich)
+Mil Sich
 
-max. 31*
-
-* wird in zwei Teilen durchgeführt, dazwischen ist,
-sofern vorgesehen, der funktionsbezogene TLG
-zu absolvieren.
-– Fhr Geh gemäss Sollbestandestabellen mit Doppelgrad: Beförderung nach 4 Jahren im tieferen Grad.
-– Mindestalter zur Beförderung zum Oberstlt 38 bzw. Oberst 42: (Art. 61)
-
-– SLG II
+– Grundkurs A Aufkl Det
 
 Kdo Gren
 
-Mil Sich
+– 3 Jahre als Wm
 
 Mil Sich
 
-Mil Sich
+– 2 Jahre als Wm im A Aufkl Det
 
-Kdo HKA
+Kdo Gren
 
-6.2 Regellaufbahn: Fhr Geh Grosser Verband (inkl. Ter Vrb Stäbe), Hauptquartier der Armee, Kompetenzzentren und Formationen von Ausbildung
-und Support (Maj/Oberstlt und Oberstlt/Oberst)
-– Für spezielle Fkt entscheidet der CdA in den
-AusbOrg
-– TLG
-max. 40 – Fhr Geh Hptm/Maj/Oberstlt
-Weisungen über die Ausbildungsdienste zur
-Kdo HKA
-– Kdt Stv Maj/Oberstlt
-Funktionsübernahme oder Beförderung über die
-– Kdt Hptm/Maj/Oberstlt
-Absolvierung eines TLG
+8.1.2 Fachberufsunteroffizier (Wm) A Aufkl Det
+– Sdt, Gfr, Obgfr
 
-I. Grundausbildungsdienste
+Ausbildung:
+
+8.1.3 Fachberufsunteroffizier (Obwm) Mil Sich
+– Wm
+8.1.4 Fachberufsunteroffizier (Obwm) A Aufkl Det
+– Wm
+
+65
+
+Erfahrung im Beruf:
+
+512.21
 
 Ausbildung
+
+I. Grundausbildungsdienste
 
 Tage
 
 Teilnehmer bzw. Anwärter
 
-63
+Bemerkungen
 
+Zuständig
+
+8.2 Höhere Fachberufsunteroffiziere
+8.2.1 Fachberufsunteroffizier (Fw) A Aufkl Det
+– Wm, Obwm
+
+Ausbildung:
 Erfahrung im Beruf:
 
+– Fachausb A Aufkl Det
+– 2 Jahre Angehöriger des A Aufkl
+Det
+
+Kdo Gren
+
+– Wm, Obwm
+
 Ausbildung:
 
-8.2.4 Fachberufsunteroffizier (Hptfw) Ausb zG LVb (Stufe Gr)
-– Wm, Obwm, Fw
-
-Ausbildung:
-
-Ausbildung:
-
-– Kurs zum Erwachsenenbilder
-Stufe 1
-– Ausb zG LVb: 4 Jahre in Fkt Ausb
-
+– Tech Ausb 1 MP Uof
 – Mob MP: MP S, Teil A+C
-– Ter MP: MP S, Teil A+B
+
+Mil Sich
+
+– Gfr / Obgfr / Wm /
+Obwm
+
+Ausbildung:
 
 – KAMIR: MP S, Teil A, Grundausb
 KAMIR + Fachkurs III
 – Ter MP: MP S Teil A+B
 – Beso D: MP S Teil A+B
 
-– Tech Ausb 1 MP Uof
-– Mob MP: MP S, Teil A+C
-
-– Fachausb A Aufkl Det
-– 2 Jahre Angehöriger des A Aufkl
-Det
-
-Ausbildung:
-Erfahrung im Beruf:
-
-Ausbildung:
-
-– Gfr / Obgfr / Wm /
-Obwm
-
-– Wm, Obwm
-
-– 2 Jahre als Wm im A Aufkl Det
-
-– 3 Jahre als Wm
-Erfahrung im Beruf:
-
-Bemerkungen
+Mil Sich
 
 8.2.3.1 Fachberufsunteroffizier (Hptfw) Mil Sich (Mob MP)
 – Fw LG
@@ -4534,61 +4588,46 @@ Bemerkungen
 – Praktischer Dienst
 33
 
-8.2.3 Fachberufsunteroffizier (Fw) Mil Sich
+Ausbildung:
+
+– Mob MP: MP S, Teil A+C
+– Ter MP: MP S, Teil A+B
+
+8.2.4 Fachberufsunteroffizier (Hptfw) Ausb zG LVb (Stufe Gr)
+– Wm, Obwm, Fw
+
+Ausbildung:
+
+– Kurs zum Erwachsenenbilder
+Stufe 1
+– Ausb zG LVb: 4 Jahre in Fkt Ausb
 
 8.2.2 Fachberufsunteroffizier (Fw) Mil Sich
 
-– Wm
-8.1.4 Fachberufsunteroffizier (Obwm) A Aufkl Det
-– Wm
-8.2 Höhere Fachberufsunteroffiziere
-8.2.1 Fachberufsunteroffizier (Fw) A Aufkl Det
-– Wm, Obwm
+8.2.3 Fachberufsunteroffizier (Fw) Mil Sich
 
-8.1.3 Fachberufsunteroffizier (Obwm) Mil Sich
+Erfahrung im Beruf:
 
-I. Grundausbildungsdienste
-
-Militärdienstpflicht
-
-LVb
+66
 
 LVb Log
 Mil Sich
 
-Mil Sich
-
-Mil Sich
-
-Kdo Gren
-
-Kdo Gren
-
-Mil Sich
-
-Zuständig
+LVb
 
 512.21
+
+Militärdienstpflicht
+
+I. Grundausbildungsdienste
 
 Tage
 
 Teilnehmer bzw. Anwärter
 
-64
+Bemerkungen
 
-8.2.8 Fachberufsunteroffizier (Stabsadj) Mil Sich
-– TLG für Stabsadj
-19
-– Adj Uof
-– SLG I
-26
-
-8.2.7 Fachberufsunteroffizier (Adj Uof) Ausb zG LVb (Stufe Z)
-
-8.2.6 Fachberufsunteroffizier (Adj Uof) Mil Sich
-– Offizierslehrgang
-26
-– Hptfw
+Zuständig
 
 8.2.5 Fachberufsunteroffizier (Hptfw) A Aufkl Det
 – Fw LG
@@ -4597,14 +4636,12 @@ Teilnehmer bzw. Anwärter
 – Praktischer Dienst
 33
 – Hptfw
+Ausbildung:
 
-I. Grundausbildungsdienste
+– C Mat, C Mun oder andere Fkt im
+Log Bereich
 
-Ausbildung
-
-– Kurs zum Erwachsenenbilder
-Stufe 2
-– 4 Jahre in Fkt als Ausb zG LVb
+Ausbildung:
 
 – Tech Ausb 2 MP Uof
 – Ter MP, Beso D: MP S, Teil A+B
@@ -4612,60 +4649,48 @@ Stufe 2
 – KAMIBES: MP S, Teil A, Fachkurs III (SC1)
 Tech Ausb 1 MP Uof
 
-– C Mat, C Mun oder andere Fkt im
-Log Bereich
-
-– wird in 2 Teilen durchgeführt
-Ausbildung:
-– Tech Ausb 3 MP Uof
-– MP Ter, Beso D: MP S, Teil A+B
-– MP: MP S, Teil A+C
-– KAMIBES: MP S, Teil A,
-Fachkurs III (SC1)
+8.2.6 Fachberufsunteroffizier (Adj Uof) Mil Sich
+– Offizierslehrgang
+26
+– Hptfw
 
 Erfahrung im Beruf:
-
-Ausbildung:
-
-Erfahrung im Beruf:
-
-Ausbildung:
-
-Ausbildung:
-
-Bemerkungen
 
 LVb Log
+Kdo Gren
+Kdo Gren
+
 Kdo HKA
 Mil Sich
+
+8.2.7 Fachberufsunteroffizier (Adj Uof) Ausb zG LVb (Stufe Z)
+Ausbildung:
+Erfahrung im Beruf:
+
+67
+
+– Kurs zum Erwachsenenbilder
+Stufe 2
+– 4 Jahre in Fkt als Ausb zG LVb
 
 LVb
 
-Kdo HKA
-Mil Sich
-
-LVb Log
-Kdo Gren
-Kdo Gren
-
-Zuständig
-
 512.21
+
+Ausbildung
+
+I. Grundausbildungsdienste
 
 Tage
 
 Teilnehmer bzw. Anwärter
 
-65
-
-8.3.4 Berufsunteroffiziersfunktionen der Einsatzgruppe E4 (Hptadj)
-– Stabsadj
-
-8.3.3 Berufsunteroffiziersfunktionen der Einsatzgruppe E3 (Stabsadj)
-26*/17
+8.2.8 Fachberufsunteroffizier (Stabsadj) Mil Sich
+– TLG für Stabsadj
+19
 – Adj Uof
-– FLG I oder SLG I
-(entsprechend künftiger Funktion)
+– SLG I
+26
 
 8.3 Berufsunteroffiziersfunktionen
 8.3.1 Berufsunteroffiziersfunktionen der Einsatzgruppe E 1 (Adj Uof)
@@ -4674,14 +4699,76 @@ Teilnehmer bzw. Anwärter
 – höherer Uof
 8.3.2 Berufsunteroffiziersfunktionen der Einsatzgruppe E2 (Adj Uof)
 – Adj Uof
+8.3.3 Berufsunteroffiziersfunktionen der Einsatzgruppe E3 (Stabsadj)
+– FLG I oder SLG I
+26*/17
+– Adj Uof
+(entsprechend künftiger Funktion)
 
-I. Grundausbildungsdienste
+Bemerkungen
 
-Militärdienstpflicht
+– wird in 2 Teilen durchgeführt
+Ausbildung:
+– Tech Ausb 3 MP Uof
+– MP Ter, Beso D: MP S, Teil A+B
+– MP: MP S, Teil A+C
+– KAMIBES: MP S, Teil A,
+Fachkurs III (SC1)
+Erfahrung im Beruf:
+– Tech Ausb 1 und 2 MP Uof
 
+LVb Log
+Kdo HKA
+Mil Sich
+
+Mil Sich
+
+Grundausbildung BUSA von 2 Jahren
+
+Kdo HKA
+
+Erfahrung im Beruf:
+
+Kdo LVb
+
+– mehrjähriger erfolgreicher Einsatz
+in versch E1-Funktionen/Stellen
+
+SLG I wird in 2 Teilen durchgeführt
 Kontingent:
 Ausbildung:
 Erfahrung im Beruf:
+
+68
+
+Zuständig
+
+– freie Stelle gem Stellenplan
+– ZAL 1 BUSA
+– mehrjähriger erfolgreicher Einsatz
+in E2-Funktionen
+– Mindestalter: 35
+– Auswahlverfahren bestanden
+
+Kdo HKA
+
+512.21
+
+Militärdienstpflicht
+
+I. Grundausbildungsdienste
+
+Tage
+
+Teilnehmer bzw. Anwärter
+
+8.3.4 Berufsunteroffiziersfunktionen der Einsatzgruppe E4 (Hptadj)
+– Stabsadj
+
+8.3.5 Berufsunteroffiziersfunktionen der Einsatzgruppe E5 (Chefadj)
+– Hptadj
+
+Bemerkungen
 
 Kontingent:
 Ausbildung:
@@ -4694,82 +4781,9 @@ in E3-Funktionen
 – Mindestalter: 42
 – Auswahlverfahren bestanden
 
-– freie Stelle gem Stellenplan
-– ZAL 1 BUSA
-– mehrjähriger erfolgreicher Einsatz
-in E2-Funktionen
-– Mindestalter: 35
-– Auswahlverfahren bestanden
-
-SLG I wird in 2 Teilen durchgeführt
-
-Kdo HKA
-
-Kdo LVb
-
-– mehrjähriger erfolgreicher Einsatz
-in versch E1-Funktionen/Stellen
-
-Erfahrung im Beruf:
-
-Mil Sich
-
-Kdo HKA
-
-– Tech Ausb 1 und 2 MP Uof
-
-Zuständig
-
-Grundausbildung BUSA von 2 Jahren
-
-Erfahrung im Beruf:
-
-Bemerkungen
-
-512.21
-
-Tage
-
-Teilnehmer bzw. Anwärter
-
-66
-
-9.1.2 Fachberufsoffiziersfunktion (Lt) Mil Sich
-– Offizierslehrgang
-26
-– Wm, Obwm, Fw, Four,
-Hptfw
-– Adj Uof, Stabsadj
-
-9 Ausbildung von Fachberufsoffizieren (FBO) und Berufsoffizieren (BO)
-9.1 Fachberufsoffiziere
-9.1.1 Fachberufsoffiziersfunktion (Fachof) MP, Kom SDMP, MPSD Zfhr
-– AdA mit Mannschaftsgrad, Uof
-
-8.3.5 Berufsunteroffiziersfunktionen der Einsatzgruppe E5 (Chefadj)
-– Hptadj
-
-I. Grundausbildungsdienste
-
-Ausbildung
-
-Erfahrung im Beruf:
-
-Ausbildung:
-
 Kontingent:
 Ausbildung:
 Erfahrung im Beruf:
-
-Kontingent:
-Ausbildung:
-Erfahrung im Beruf:
-
-Bemerkungen
-
-– Tech Ausb Fachof MP
-– Fachausb
-– 400 MP-Einsatztage
 
 – freie Stelle gem Stellenplan
 – bedarfsorientiert
@@ -4782,26 +4796,55 @@ in E4-Funktionen
 – Mindestalter: 48
 – Auswahlverfahren bestanden
 
-Kdo HKA
+Kontingent:
+Ausbildung:
+Erfahrung im Beruf:
 
-Mil Sich
+9 Ausbildung von Fachberufsoffizieren (FBO) und Berufsoffizieren (BO)
+9.1 Fachberufsoffiziere
+9.1.1 Fachberufsoffiziersfunktion (Fachof) MP, Kom SDMP, MPSD Zfhr
+– AdA mit Mannschaftsgrad, Uof
+
+Ausbildung:
+Erfahrung im Beruf:
+
+69
 
 Zuständig
 
+– Tech Ausb Fachof MP
+– Fachausb
+– 400 MP-Einsatztage
+
+Mil Sich
+
 512.21
 
-61
+Ausbildung
 
-– Praktischer Dienst
+I. Grundausbildungsdienste
 
-– Lt
+Tage
 
 Teilnehmer bzw. Anwärter
 
-67
+Bemerkungen
 
-9.1.5 Fachberufsoffiziersfunktion (Oblt) A Aufkl Det
-– gemäss Ziffer 3.2
+Zuständig
+
+9.1.2 Fachberufsoffiziersfunktion (Lt) Mil Sich
+– Offizierslehrgang
+26
+– Wm, Obwm, Fw, Four,
+Hptfw
+– Adj Uof, Stabsadj
+– Praktischer Dienst
+61
+– Lt
+
+Kdo HKA
+
+Ausbildung:
 
 9.1.3 Fachberufsoffiziersfunktion (Lt) A Aufkl Det
 – Offizierslehrgang
@@ -4815,19 +4858,25 @@ Teilnehmer bzw. Anwärter
 9.1.4 Fachberufsoffiziersfunktion (Oblt) Mil Sich
 – Lt
 
-Tage
+Mil Sich
+Mil Sich
 
-I. Grundausbildungsdienste
+Kdo HKA
+Kdo Gren
 
-Militärdienstpflicht
+Ausbildung:
 
 Erfahrung im Beruf:
 
-Ausbildung:
+70
 
-Ausbildung:
-
-Bemerkungen
+– Tech Ausb 1 MP Of
+– Der Kdt Mil Sich bestimmt im
+Einzelnen die Dauer der MP
+Schule
+– Forensik Ausb
+– KAMIR: MP S, Teil A,
+Fachkurs III (SC1)
 
 – Tech Ausb 1 MP Of
 – Der Kdt Mil Sich bestimmt im
@@ -4838,33 +4887,34 @@ Schule
 Fachkurs III (SC1)
 – 2 Jahre als Lt Tech Ausb 1 MP Of
 
-– Forensik Ausb
-– KAMIR: MP S, Teil A,
-Fachkurs III (SC1)
-
-– Tech Ausb 1 MP Of
-– Der Kdt Mil Sich bestimmt im
-Einzelnen die Dauer der MP
-Schule
-
 Mil Sich
-
-Kdo HKA
-Kdo Gren
-
-Mil Sich
-Mil Sich
-
-Zuständig
 
 512.21
+
+Militärdienstpflicht
+
+I. Grundausbildungsdienste
 
 Tage
 
 Teilnehmer bzw. Anwärter
 
-68
+Bemerkungen
 
+Zuständig
+
+9.1.5 Fachberufsoffiziersfunktion (Oblt) A Aufkl Det
+– gemäss Ziffer 3.2
+9.1.6 Fachberufsoffiziersfunktionen (Hptm/Maj) Mil Sich
+– GAD gemäss Ziffer 4.1 bzw. 6.1
+– Sub Of
+– Hptm
+
+Kdo HKA /
+Mil Sich
+Ausbildung:
+
+Erfahrung im Beruf:
 9.1.7 Fachberufsoffiziersfunktion (Maj/Oberstlt und Oberstl/Oberst)
 – GAD gemäss Ziffer 4.4, 4.6, 4.7,
 – Hptm
@@ -4877,19 +4927,8 @@ Teilnehmer bzw. Anwärter
 26*/24* – Sub Of
 – TLG I (entsprechend Einteilung)
 26
-– KVK und Praktischer Dienst
-61/26
-(entsprechend Einteilung)
-(40)
 
-9.1.6 Fachberufsoffiziersfunktionen (Hptm/Maj) Mil Sich
-– GAD gemäss Ziffer 4.1 bzw. 6.1
-– Sub Of
-– Hptm
-
-I. Grundausbildungsdienste
-
-Ausbildung
+71
 
 – Tech Ausb 1 MP Of
 – Tech Ausb 2 MP Of
@@ -4901,54 +4940,51 @@ Schule
 III (SC1)
 – mind. 4 Jahre Of (für die
 Beförderung zum Hptm)
-
-(für Anwärter mit 18 Wochen RS)
-
-gemäss Ziff 4.1 oder 6.1
-
-Erfahrung im Beruf:
-
-Ausbildung:
-
-Bemerkungen
-
-AusbOrg
+Kdo HKA /
+Mil Sich
 
 Kdo HKA
-
-Kdo HKA /
-Mil Sich
-
-Kdo HKA /
-Mil Sich
-
-Zuständig
+gemäss Ziff 4.1 oder 6.1
 
 512.21
 
+Ausbildung
+
+I. Grundausbildungsdienste
+
 Tage
+
+– KVK und Praktischer Dienst
+(entsprechend Einteilung)
+
+61/26
+(40)
 
 Teilnehmer bzw. Anwärter
 
-Erfahrung im Beruf:
-
-Besonderes:
-
-Ausbildung:
-
 Bemerkungen
 
-– mehrjähriger erfolgreicher Einsatz
-in E1-Funktionen
+Zuständig
 
+AusbOrg
+(für Anwärter mit 18 Wochen RS)
+Ausbildung:
 – Diplomlehrgang MILAK; oder
 Bachelor-Studiengang Berufsoffizier MILAK/ETHZ;
 – Militärschule 1 + 2
+Besonderes:
 – Beförderung bis max. Major,
 jedoch nicht vor dem zurückgelegten 34. Altersjahr und 6 Jahren im
 Grad Hptm
 
-69
+Kdo HKA/
+AusbOrg
+
+9.2.2 Berufsoffiziersfunktionen der Einsatzgruppe E2 (Maj oder Maj i Gst)
+Erfahrung im Beruf:
+
+– mehrjähriger erfolgreicher Einsatz
+in E1-Funktionen
 
 – Gst Of haben zusätzlich die Ausbildung gemäss Ziff 5 der entsprechenden Gradstufe/Fkt zu absolvieren
 9.2.3 Berufsoffiziersfunktionen der Einsatzgruppe E3 (Oberstlt)
@@ -4963,15 +4999,36 @@ gemäss Ziff 4 oder 6
 *
 * Der CdA kann für bestimmte Fkt einen Praktischen Dienst
 von max. 26 Tagen anordnen
-Kontingent:
 – freie Stelle gem Stellenplan
-Ausbildung:
+Kontingent:
 – ZAL 1 MILAK
-Erfahrung im Beruf:
+Ausbildung:
 – mehrjähriger erfolgreicher Einsatz
+Erfahrung im Beruf:
 in E2-Funktionen
 – Mindestalter: 38 (Art. 61)
 – Auswahlverfahren bestanden
+
+72
+
+Kdo HKA
+AusbOrg
+AusbOrg
+
+512.21
+
+Militärdienstpflicht
+
+I. Grundausbildungsdienste
+
+Tage
+
+Teilnehmer bzw. Anwärter
+
+Bemerkungen
+
+Zuständig
+
 9.2.3.1 Berufsoffiziersfunktionen der Einsatzgruppe E3 (Fhr Geh Oberstlt i Gst)
 – GLG I
 26
@@ -4983,35 +5040,11 @@ in E2-Funktionen
 – GLG III
 24
 GLG III wird in 2 Teilen durchgeführt
-
-9.2.2 Berufsoffiziersfunktionen der Einsatzgruppe E2 (Maj oder Maj i Gst)
-
-I. Grundausbildungsdienste
-
-Militärdienstpflicht
-
-Kdo HKA
-
-Kdo HKA
-AusbOrg
-AusbOrg
-
-Kdo HKA/
-AusbOrg
-
-Zuständig
-
-512.21
-
-Tage
-
-Teilnehmer bzw. Anwärter
-
 Kontingent:
 Ausbildung:
 Erfahrung im Beruf:
 
-Bemerkungen
+Kdo HKA
 
 – freie Stelle gem Stellenplan
 – ZAL 1 MILAK
@@ -5019,12 +5052,6 @@ Bemerkungen
 Einsatz in E2-Funktionen
 – Mindestalter: 38 (Art. 61)
 – Auswahlverfahren bestanden
-
-Zuständig
-
-512.21
-
-70
 
 – Bestandener FLG II
 – Führung Einh Kdo während mind. 3 WK; Pilot / Bordop Of: 3 Gradjahre als Hptm.
@@ -5044,21 +5071,23 @@ Kdo HKA
 *
 Prakt D: gemäss Ziffer 4.3
 AusbOrg
-Kontingent:
 – freie Stelle gem Stellenplan
-Ausbildung:
+Kontingent:
 – ZAL 1 MILAK
-Erfahrung im Beruf:
+Ausbildung:
 – mehrjähriger erfolgreicher
+Erfahrung im Beruf:
 Einsatz in E2-Funktionen
 – Mindestalter: 35 (Art. 61)
 – Auswahlverfahren bestanden
-– Die Ausb zum Bat/Abt Kdt sollte in der Regel vor der Gst Of Grundausbildung absolviert werden.
-– Die Beförderung zum Oberstlt i Gst kann erst nach abgeschlossener Gst Of Grundausbildung (GLG III) erfolgen.
 
-I. Grundausbildungsdienste
+73
+
+512.21
 
 Ausbildung
+
+I. Grundausbildungsdienste
 
 Tage
 
@@ -5066,8 +5095,31 @@ Teilnehmer bzw. Anwärter
 
 Bemerkungen
 
-71
-
+– Die Ausb zum Bat/Abt Kdt sollte in der Regel vor der Gst Of Grundausbildung absolviert werden.
+– Die Beförderung zum Oberstlt i Gst kann erst nach abgeschlossener Gst Of Grundausbildung (GLG III) erfolgen.
+9.2.4 Berufsoffiziersfunktionen der Einsatzgruppe E4 (Oberst oder Oberst i Gst)
+– Fhr Geh Oberstlt
+Kontingent:
+– freie Stelle gem Stellenplan
+– Kdt Oberstlt
+Ausbildung:
+– ZAL 2 MILAK
+Erfahrung im Beruf:
+– mehrjähriger erfolgreicher Einsatz
+in E3-Funktionen
+– Mindestalter: 42 (Art. 61)
+– Auswahlverfahren bestanden
+– Gst Of haben zusätzlich die Ausbildung gemäss Ziff 5 der entsprechenden Gradstufe/Fkt zu absolvieren
+9.2.5 Berufsoffiziersfunktionen der Einsatzgruppe E5 (Oberst oder Oberst i Gst)
+Kontingent:
+– freie Stelle gem Stellenplan
+Erfahrung im Beruf:
+– weiterführende Ausbildung für die
+Fkt mehrjähriger erfolgreicher
+Einsatz in E4-Funktionen
+– Mindestalter: 45
+– Auswahlverfahren bestanden
+– Gst Of haben zusätzlich die Ausbildung gemäss Ziff 5 der entsprechenden Gradstufe/Fkt zu absolvieren.
 10 Ausbildung von Zeitmilitär
 10.1 Zeitunteroffizier (Fw)
 – TLG Tech
@@ -5075,113 +5127,67 @@ Bemerkungen
 10.2 Zeitunteroffizier (Four)
 – RS
 – Four LG
-– KVK und Praktikum
-– Praktischer Dienst
-– Wm
-– Fw
-– Rekr
-– Sdt
-– Wm
-– Four
+
+74
+
+Zuständig
+
+Kdo HKA
+
+Kdo HKA
 
 26
 54
+
+– Wm
+– Fw
+
+AusbOrg
+
+47
+96
+
+– Rekr
+– Sdt
+
+AusbOrg
+
+512.21
+
+Militärdienstpflicht
+
+I. Grundausbildungsdienste
+
+Tage
+
+Teilnehmer bzw. Anwärter
+
+– KVK und Praktikum
+– Praktischer Dienst
+10.3 Zeitunteroffizier (Hptfw)
+– RS
+– Fw LG
+– KVK und Praktikum
+– Praktischer Dienst
+10.4 Zeitoffizier (Hptm)
+– FLG I
+– TLG I
+
+54
+54 (33)
+
+– Wm
+– Four
 
 47
 96
 54
 54 (33)
-
-(Four mit 18 Wochen RS)
-
-– Gst Of haben zusätzlich die Ausbildung gemäss Ziff 5 der entsprechenden Gradstufe/Fkt zu absolvieren.
-
-– Gst Of haben zusätzlich die Ausbildung gemäss Ziff 5 der entsprechenden Gradstufe/Fkt zu absolvieren
-9.2.5 Berufsoffiziersfunktionen der Einsatzgruppe E5 (Oberst oder Oberst i Gst)
-Kontingent:
-Erfahrung im Beruf:
-
-9.2.4 Berufsoffiziersfunktionen der Einsatzgruppe E4 (Oberst oder Oberst i Gst)
-– Fhr Geh Oberstlt
-Kontingent:
-– Kdt Oberstlt
-Ausbildung:
-Erfahrung im Beruf:
-
-I. Grundausbildungsdienste
-
-Militärdienstpflicht
-
-– freie Stelle gem Stellenplan
-– weiterführende Ausbildung für die
-Fkt mehrjähriger erfolgreicher
-Einsatz in E4-Funktionen
-– Mindestalter: 45
-– Auswahlverfahren bestanden
-
-– freie Stelle gem Stellenplan
-– ZAL 2 MILAK
-– mehrjähriger erfolgreicher Einsatz
-in E3-Funktionen
-– Mindestalter: 42 (Art. 61)
-– Auswahlverfahren bestanden
-
-AusbOrg
-
-AusbOrg
-
-AusbOrg
-
-Kdo HKA
-
-Kdo HKA
-
-Zuständig
-
-512.21
-
-AusbOrg
-
-Zuständig
-
-Teilnehmer bzw. Anwärter
-
-Bemerkungen
-
-72
-
-Gemäss Weisungen des Chefs der Armee
-
-II. Fachdienstkurse, Trainingskurse, Umschulungskurse und Einführungskurse
-
-Tage
-
-Zuständig
-
-(Hptfw mit 18 Wochen RS)
-
-Bemerkungen
-
-II. FDK, TK, UK, EinfK,
 
 – Rekr
 – Sdt
 – Wm
 – Hptfw
-
-Teilnehmer bzw. Anwärter
-
-Kdo HKA
-AusbOrg
-
-47
-96
-54
-54 (33)
-
-Tage
-
-512.21
 
 26*
 – Adj Uof (Log Zfhr)
@@ -5195,34 +5201,73 @@ LVb
 für Anwärter mit 18 Wochen RS
 – Die Weiterausbildung zum Einh Kdt kann erst nach 1 WK als Sub Of bzw. 4 WK als Adj Uof (Log Zfhr) erfolgen
 
-10.3 Zeitunteroffizier (Hptfw)
-– RS
-– Fw LG
-– KVK und Praktikum
-– Praktischer Dienst
-10.4 Zeitoffizier (Hptm)
-– FLG I
-– TLG I
+Kdo HKA
+AusbOrg
 
-I. Grundausbildungsdienste
+II. FDK, TK, UK, EinfK,
+
+Tage
+
+Zuständig
+
+Teilnehmer bzw. Anwärter
+
+Bemerkungen
+
+(Four mit 18 Wochen RS)
+
+75
+
+AusbOrg
+AusbOrg
+
+(Hptfw mit 18 Wochen RS)
+
+Bemerkungen
+
+II. Fachdienstkurse, Trainingskurse, Umschulungskurse und Einführungskurse
+Gemäss Weisungen des Chefs der Armee
+
+Zuständig
+
+512.21
 
 Ausbildung
 
-Stellungspflichtiger
+Anhang 5
+(Art. 34)
+
+Zuständigkeiten für die Dienstverschiebung und die Dienstvorausleistung
+Spalte Nr.
+1
+
+2
+
+3
+
+4
+
+5
+
+6
 
 Art des Dienstes
 
-1. Rekrutierung
+Gesuchsteller
 
-3
 Empfänger
 des Gesuches
 
 Mitwirkende Stelle
 
-4
+Entscheid
 
-73
+Empfänger Kopie oder Protokollmel- Bemerkungen
+dung PISA über Entscheid «Verschiebung»
+
+1. Rekrutierung
+
+Stellungspflichtiger
 
 Kreiskommando
 Kdo Rekrutierung
@@ -5235,10 +5280,10 @@ und höh Uof die in
 Stäben oder Sub Of, die
 a i auf einer Hptm Fkt
 eingeteilt sind)
-vorgesetzter Kdt:
 Hptm (inkl. Sub Of und FST A auf dem
-Antrag
+vorgesetzter Kdt:
 höh Uof, die in Stäben Dienstweg
+Antrag
 oder Sub Of, die a i auf
 einer Hptm Fkt eingeteilt sind) sowie Stabsof
 3. AusbildungsAdA mit Mannschafts- Militärbehörde des
@@ -5247,32 +5292,7 @@ graden
 Wohnortskantons
 Formationen
 
-2
-
-Gesuchsteller
-
-1
-
-Spalte Nr.
-
-Einteilungskdt
-
-Militärbehörde des Kommandant EinteilungsforWohnortskantons mation oder Kommandant der
-Formation, mit der die Militärdienstpflichtigen den Dienst
-hätten leisten sollen
-
-FST A
-
-7
-
-512.21
-Anhang 5
-(Art. 34)
-
-Empfänger Kopie oder Protokollmel- Bemerkungen
-dung PISA über Entscheid «Verschiebung»
-
-6
+76
 
 Militärbehörde des Kdo Rekrutierung
 Wohnortskantons
@@ -5280,37 +5300,46 @@ FST A
 Sdt, Uof und Of:
 Einteilungskdt
 
-Entscheid
+FST A
 
-5
+Einteilungskdt
 
-Zuständigkeiten für die Dienstverschiebung und die Dienstvorausleistung
+Militärbehörde des Kommandant EinteilungsforWohnortskantons mation oder Kommandant der
+Formation, mit der die Militärdienstpflichtigen den Dienst
+hätten leisten sollen
+
+7
+
+512.21
 
 Militärdienstpflicht
 
-74
+Spalte Nr.
+1
 
-Gesuchsteller
+2
+
+3
+
+4
+
+5
+
+6
 
 Art des Dienstes
+
+Gesuchsteller
 
 Empfänger
 des Gesuches
 
-3
 Mitwirkende Stelle
 
-4
 Entscheid
-
-5
-
-7
 
 Empfänger Kopie oder Protokollmel- Bemerkungen
 dung PISA über Entscheid «Verschiebung»
-
-6
 
 Uof (ohne höh Uof, die Militärbehörde des ev. Kommandant
 FST A bzw. Mil Kommandant Einin Stäben
@@ -5340,12 +5369,12 @@ Dienstweg
 oder Sub Of, die a i auf
 einer Hptm Fkt eingeteilt sind) sowie Stabsof
 
-2
+77
 
-1
-
-Spalte Nr.
-
-Ausbildung
+7
 
 512.21
+
+78
+
+Ausbildung
