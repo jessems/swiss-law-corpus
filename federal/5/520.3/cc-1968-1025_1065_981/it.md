@@ -4,8 +4,8 @@ sr: "520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/1025_1065_981"
 title: "Legge federale del 6 ottobre 1966 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1025_1065_981/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-1025_1065_981-20080801-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1025_1065_981/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1968-1025_1065_981-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ di conflitto armato
 
 520.3
 
-del 6 ottobre 1966 (Stato 1° agosto 2008)
+del 6 ottobre 1966 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto gli articoli 22bis e 64bis della Costituzione federale1;
@@ -128,12 +128,12 @@ Questi designano per tale scopo un ufficio competente.
 
 Cantoni designano, sul proprio territorio, i beni culturali cui è
 applicabile la presente legge.7 Essi preparano e eseguiscono le misure
-di protezione e ne informano il Dipartimento federale dell’interno8.
+di protezione e ne informano il Dipartimento federale della difesa,
+della protezione della popolazione e dello sport8 (DDPS).
 
 6
 
 7
-
 8
 
 2
@@ -143,12 +143,12 @@ n. 10, 1978 50 266 498, 1985 1649, 1990 1882 all. n. 7, 1992 288 all. n. 22, 199
 all. n. 3. RU 1994 2626 art. 71].Vedi ora la LF del 4 ott. 2002 sulla protezione della
 popolazione e sulla protezione civile (RS 520.1).
 Nuovo testo giusta il n. II 24 della LF del 20 mar. 2008 concernente l’aggiornamento
-formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437 3453;
-FF 2007 5575).
-Ora: il Dipartimento federale di giustizia e polizia (art. 7 n. 8 lett. b dell’O del 9 mag. 1979
-sui compiti dei dipartimenti, dei gruppi e degli uffici – RU 1979 684).
+formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è stato tenuto conto in tutto il presente testo.
 
-Protezione dei beni culturali in caso di conflitto armato– LF
+Protezione dei beni culturali in caso di conflitto armato. LF
 
 520.3
 
@@ -225,12 +225,7 @@ beni culturali in quanto non siano contrarie alla presente legge. Sono
 segnatamente applicabili le disposizioni concernenti l’obbligo di servire nella protezione civile, l’istruzione, la mobilitazione in caso di
 conflitto armato e il soccorso urgente in caso di catastrofi, nonché le
 disposizioni penali.
-Art. 9
-Comitato
-nazionale
-
-Il Consiglio federale nomina un «Comitato svizzero per la protezione
-dei beni culturali», in quanto organo consultivo.
+Art. 911
 
 Capo III. Documenti e riproduzioni
 Art. 10
@@ -258,6 +253,8 @@ immobili
 
 10
 
+11
+
 4
 
 Se l’edilizia di protezione civile è integrata da misure tecniche speciali
@@ -268,8 +265,10 @@ specialmente degni di protezione, puntellature per diminuire il pericolo
 n. 10, 1978 50 266 498, 1985 1649, 1990 1882 all. n. 7, 1992 288 all. n. 22, 1993 3043
 all. n. 3. RU 1994 2626 art. 71].Vedi ora la LF del 4 ott. 2002 sulla protezione della
 popolazione e sulla protezione civile (RS 520.1).
+Abrogato dal n. II 2 della LF del 17 giu. 2011, con effetto dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
 
-Protezione dei beni culturali in caso di conflitto armato– LF
+Protezione dei beni culturali in caso di conflitto armato. LF
 
 520.3
 
@@ -286,14 +285,15 @@ culturali mobili sono sottoposte alla presente legge.
 
 rifugi di cui alla presente legge equivalgono a quelli definiti
 nell’articolo 1 lettera b della convenzione.
-Art. 14
+Art. 1412
 
 Obbligo dei
 proprietari e
-possessori
+dei possessori
 
 I Cantoni possono obbligare i proprietari e i possessori di beni culturali
-mobili e immobili a prendere o a consentire misure edilizie di protezione.
+mobili e immobili d’importanza nazionale a prendere o a tollerare
+misure edilizie di protezione.
 Art. 15
 
 Requisiti minimi
@@ -313,17 +313,14 @@ Art. 17
 Contrassegno
 di protezione
 
+12
+
 Lo scudo dei beni culturali impiegato come contrassegno di protezione
 serve ad indicare i beni culturali e le persone che hanno diritto al
 rispetto in virtù della convenzione.
-Art. 18
 
-Segnalazione
-dei beni culturali
-
-1 Lo scudo dei beni culturali ripetuto tre volte (in formazione triango-
-
-lare a vertice in basso) segnala i beni culturali conformemente all’articolo 17 numero 1 della convenzione.
+Nuovo testo giusta il n. II 2 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
 
 5
 
@@ -331,6 +328,13 @@ lare a vertice in basso) segnala i beni culturali conformemente all’articolo 1
 
 Protezione civile
 
+Art. 18
+Segnalazione
+dei beni culturali
+
+1 Lo scudo dei beni culturali ripetuto tre volte (in formazione triango-
+
+lare a vertice in basso) segnala i beni culturali conformemente all’articolo 17 numero 1 della convenzione.
 2 Altri beni culturali sono segnalati con scudo singolo.
 
 Art. 19
@@ -348,13 +352,11 @@ Procedura
 
 Art. 20
 beni culturali come contrassegno di protezione, dopo aver consultato il
-Dipartimento federale dell’interno11 e il Dipartimento federale della
-difesa, della protezione della popolazione e dello sport12.
+Dipartimento federale dell’interno e il DDPS.
 2 Le domande d’iscrizione dei beni culturali nel «Registro internazio-
 
 nale dei beni culturali sotto protezione speciale» sono fatte dal Consiglio federale, dopo aver consultato il Dipartimento federale
-dell’interno13 e il Dipartimento federale della difesa, della protezione
-della popolazione e dello sport.
+dell’interno e il DDPS.
 Art. 21
 Sospensione
 dell’immunità
@@ -376,34 +378,20 @@ Art. 22
 A carico della
 Confederazione
 
-11
-12
-
-13
-
-6
-
 1 La Confederazione assume le spese per le misure protettive dei beni
 
 culturali in sua proprietà o cura, per i corsi, le esercitazioni e i rapporti
-
-Ora: il Dipartimento federale di giustizia e polizia (art. 7 n. 8 lett. b dell’O del
-9 mag. 1979 sui compiti dei dipartimenti, dei gruppi e degli uffici – RU 1979 684).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-stato tenuto conto in tutto il presente testo.
-Ora: il Dipartimento federale di giustizia e polizia (art. 7 n. 8 lett. b dell’O del
-9 mag. 1979 sui compiti dei dipartimenti, dei gruppi e degli uffici – RU 1979 684).
-
-Protezione dei beni culturali in caso di conflitto armato– LF
-
-520.3
-
 da essa organizzati e per le misure obbligatorie da essa prescritte in
 virtù dell’articolo 5 capoverso 2 durante un conflitto armato.
 2 La Confederazione sopporta, inoltre, le spese complessive per la sua
 
-cooperazione quale potenza protettrice, per la partecipazione alla sorveglianza internazionale sui trasporti di beni culturali e per l’adempimento dei compiti di controllo internazionale conformemente alle
+cooperazione quale potenza protettrice, per la partecipazione alla sor6
+
+Protezione dei beni culturali in caso di conflitto armato. LF
+
+520.3
+
+veglianza internazionale sui trasporti di beni culturali e per l’adempimento dei compiti di controllo internazionale conformemente alle
 disposizioni della convenzione; essa assume anche la rimunerazione e
 le spese del commissario generale ai beni culturali, degli ispettori, dei
 periti e dei delegati delle potenze protettrici, giusta l’articolo 10 del
@@ -416,57 +404,51 @@ sussidiamento
 
 protezione conformemente all’articolo 24. I sussidi sono concessi a
 condizione che il finanziamento della spesa restante sia garantito. Per
-l’assegnazione dei sussidi cantonali fa stato il diritto cantonale.14
+l’assegnazione dei sussidi cantonali fa stato il diritto cantonale.13
 2 Chiunque domanda un sussidio federale, cantonale o comunale, deve
 
 consentire che si tenga conto, nello stabilirne l’ammontare, dei presumibili vantaggi che potessero derivargli dalle misure di protezione.
 3 L’Assemblea federale stabilisce, con il bilancio di previsione, l’importo massimo dei sussidi per costruzioni che possono essere assegnati
-durante l’anno di preventivo.15
+durante l’anno di preventivo.14
 
-Art. 2416
+Art. 2415
 Aliquote
 dei sussidi
 
-1 La Confederazione assegna sussidi del 35–45 per cento delle spese
+1 La Confederazione può versare sussidi pari al 20 per cento al mas-
 
-per i rifugi d’un volume utile di almeno 250 m3, costruiti dai Cantoni o
-dai Comuni.
-2 La Confederazione assegna sussidi del 20–30 per cento delle spese
+simo delle spese per misure diverse da quelle edilizie, come l’allestimento di documenti e riproduzioni secondo gli articoli 10 e 11, che
+s’avverano essenziali ai fini della conservazione del patrimonio culturale e risultano particolarmente onerose.
+2 Se riduce l’importo dei sussidi all’atto della loro assegnazione, rifiuta
 
-per i rifugi d’un volume utile inferiore ai 250 m3, costruiti dai Cantoni
-o dai Comuni, per i rifugi costruiti dai privati e per l’attuazione delle
-misure tecniche conformemente all’articolo 12.
-3 La Confederazione può assegnare sussidi del 20–30 per cento delle
+i sussidi o ne riduce l’importo al momento della revisione della liquidazione finale, l’ufficio federale responsabile della protezione dei beni
+culturali è tenuto a motivarlo. Contro tale decisione può essere fatta
+opposizione entro 30 giorni dalla notificazione.
+Art. 25
+Spese di manutenzione e
+d’aggiornamento
 
-spese per quelle misure, diverse dalle edilizie, come l’allestimento di
-documenti e riproduzioni secondo gli articoli 10 e 11, che s’avverano
-essenziali ai fini della conservazione del patrimonio culturale e risultano particolarmente onerose.
+13
+
 14
-
 15
-16
+
+La Confederazione non paga nessun sussidio per spese di manutenzione di qualsiasi natura né per quelle d’aggiornamento di documenti e
+riproduzioni.
 
 Nuovo testo giusta il n. II 9 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
-in vigore dal 1° gen. 2008 (RU 2007 5779 5817; FF 2005 5349).
+in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
 Introdotto dal n. 11 dell’all. della L del 5 ott. 1990 sui sussidi, in vigore dal 1° apr. 1991
-(RS 616.1).
-Nuovo testo giusta il n. I 33 della LF del 14 dic. 1984 sui provvedimenti di risparmio
-1984, in vigore dal 1° gen. 1986 [RU 1985 660]. Vedi anche la disp. trans. alla fine di
-detta L.
+(RU 1991 857; FF 1987 I 297).
+Nuovo testo giusta il n. II 2 della LF del 17 giu. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5891; FF 2010 5293).
 
 7
 
 520.3
 
 Protezione civile
-
-Art. 25
-Spese di manutenzione e
-d’aggiornamento
-
-La Confederazione non paga nessun sussidio per spese di manutenzione di qualsiasi natura né per quelle d’aggiornamento di documenti e
-riproduzioni.
 
 Capo VII. Disposizioni penali
 Art. 26
@@ -480,8 +462,8 @@ protezione
 zione ordinate dall’autorità competente per la protezione dei beni culturali,
 chiunque illecitamente rimuove o rende irriconoscibile uno scudo dei
 beni culturali apposto per segnalare beni culturali protetti,
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.17
-2 Se il colpevole ha agito per negligenza, la pena è la multa.18
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.16
+2 Se il colpevole ha agito per negligenza, la pena è la multa.17
 
 Art. 27
 Abuso del contrassegno
@@ -490,43 +472,43 @@ di protezione
 Chiunque intenzionalmente ed illecitamente usa lo scudo dei beni
 culturali, o la denominazione «scudo dei beni culturali» o altri contrassegni o denominazioni che possono essere confusi coi primi, per
 ottenere la protezione del diritto pubblico internazionale o altro profitto,
-è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.19
+è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.18
 Art. 28
 
 Abuso del
 contrassegno per
 scopi commerciali
 
-17
-18
-19
-20
-
-8
-
 1 Chiunque intenzionalmente ed illecitamente appone lo scudo dei beni
 
 culturali, la denominazione «scudo dei beni culturali» o altri contrassegni o denominazioni che possono essere confusi coi primi, su insegne
 e carte commerciali, merci o rispettivi imballaggi oppure vende, o
 mette altrimenti in circolazione merce cosi contrassegnata, è punito
-con la multa.20
-
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13
-dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13
-dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13
-dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF del 13
-dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
-
-Protezione dei beni culturali in caso di conflitto armato– LF
-
-520.3
-
+con la multa.19
 2 Se il colpevole ha agito per negligenza, la pena è la multa fino a 1000
 
 franchi.
+
+16
+17
+18
+19
+
+8
+
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+
+Protezione dei beni culturali in caso di conflitto armato. LF
+
+520.3
+
 Art. 29
 Responsabilità
 delle persone
@@ -550,8 +532,8 @@ Codice penale
 e Codice penale
 militare
 
-Sono riservate le disposizioni speciali del Codice penale svizzero21 e
-del Codice penale militare del 13 giugno 192722.
+Sono riservate le disposizioni speciali del Codice penale svizzero20 e
+del Codice penale militare del 13 giugno 192721.
 
 Capo VIII. Disposizioni finali
 Art. 32
@@ -568,23 +550,29 @@ beni culturali, la protezione civile e l’esercito.
 Art. 34
 
 Dipartimento
-federale
-dell’interno23
+federale della
+difesa, della
+protezione della
+popolazione e
+dello sport
 
+Il DDPS è incaricato della preparazione ed esecuzione delle misure di
+protezione dei beni culturali che competono alla Confederazione.
+
+Art. 35
+Modificazione
+della legge sulla
+protezione civile
+
+20
 21
 22
-23
-24
 
-Il Dipartimento federale dell’interno24 è incaricato della preparazione
-ed esecuzione delle misure di protezione dei beni culturali che competono alla Confederazione.
+…22
 
 RS 311.0
 RS 321.0
-Ora: il Dipartimento federale di giustizia e polizia (art. 7 n. 8 lett. b dell’O del
-9 mag. 1979 sui compiti dei dipartimenti, dei gruppi e degli uffici – RU 1979 684).
-Ora: il Dipartimento federale di giustizia e polizia (art. 7 n. 8 lett. b dell’O del
-9 mag. 1979 sui compiti dei dipartimenti, dei gruppi e degli uffici – RU 1979 684).
+La mod. può essere consultata alla RU 1968 981.
 
 9
 
@@ -592,30 +580,15 @@ Ora: il Dipartimento federale di giustizia e polizia (art. 7 n. 8 lett. b dell�
 
 Protezione civile
 
-Art. 35
-Modificazione
-della legge sulla
-protezione civile
-
-L’articolo 87 della legge federale del 23 marzo 196225 sulla protezione
-civile è modificato come segue:
-...
 Art. 36
-
 Entrata
 in vigore
 
 Il Consiglio federale stabilisce la data dell’entrata in vigore della presente legge.
-Data dell’entrata in vigore: 1° ottobre 196826
+Data dell’entrata in vigore: 1° ottobre 196823
 
-25
-
-26
+23
 
 10
 
-[RU 1962 1131, 1964 485 art. 22 cpv. 2 lett. b, 1968 83, 1969 319 III, 1971 1461 II art. 6
-n. 10, 1978 50 266 498, 1985 1649, 1990 1882 all. n. 7, 1992 288 all. n. 22, 1993 3043
-all. n. 3. RU 1994 2626 art. 71].Vedi ora la LF del 4 ott. 2002 sulla protezione della
-popolazione e sulla protezione civile (RS 520.1).
-DCF del 21 ago. 1968 (RU 1968 990)
+DCF del 21 ago. 1968
