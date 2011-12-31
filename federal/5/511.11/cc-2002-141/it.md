@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/141"
 title: "Ordinanza del 10 aprile 2002 sul reclutamento (OREC)"
 short: "OREC"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/141/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-141-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul reclutamento
 511.11
 
 (OREC)
-del 10 aprile 2002 (Stato 1° gennaio 2011)
+del 10 aprile 2002 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3 capoverso 3, 8 capoversi 1 e 2, 16 capoverso 2, 41 capoverso 3,
@@ -594,6 +594,7 @@ promovimento della pace.
 
 27
 28
+
 29
 
 8
@@ -602,7 +603,9 @@ Introdotto dall’all. 3 dell’O del 24 nov. 2004 concernente l’apprezzamento
 dell’idoneità al servizio e dell’idoneità a prestare servizio, in vigore dal 1° gen. 2005
 (RU 2004 4955).
 Introdotto dal n. I 6 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-RS 120.4
+[RU 2002 377, 2005 4571 n. II, 2006 4177 art. 13 4705 n. II 1, 2008 4943 n. I 3 5747 all.
+n. 2, 2009 6937 all. 4 n. II 2. RU 2011 1031 art. 31 cpv. 1]. Vedi ora l’O del 4 mar. 2011
+(RS 120.4).
 Introdotto dall’all. 3 dell’O del 24 nov. 2004 concernente l’apprezzamento medico
 dell’idoneità al servizio e dell’idoneità a prestare servizio, in vigore dal 1° gen. 2005
 (RU 2004 4955).
@@ -861,21 +864,19 @@ Ricorso
 1 Contro la decisione può essere presentato ricorso al DDPS entro 30 giorni dalla
 
 notifica scritta.
-2 Per istruire i ricorsi, il DDPS costituisce commissioni di periti.
-3 Su proposta delle autorità militari cantonali, esso nomina i membri della commis-
-
-sione per un periodo di quattro anni.
-4 …44
+2 e 3 ...44
+4 …45
 
 43
 44
+45
 
 12
 
 RS 172.021
-Abrogato dal n. II 35 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
-del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
+Abrogati dal n. I 4.5 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), con effetto dal 1° gen. 2012 (RU 2011 5227).
+Abrogato dal n. II 35 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
+giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
 
 511.11
 
@@ -886,7 +887,7 @@ Art. 23
 
 Incorporazione
 
-Chi è stato ammesso a prestare il servizio militare non armato è attribuito45 a una
+Chi è stato ammesso a prestare il servizio militare non armato è attribuito46 a una
 funzione che non richiede il porto di un’arma personale.
 Art. 24
 
@@ -933,14 +934,14 @@ e.
 
 la loro competenza sociale;
 
-f.46 la loro situazione personale secondo l’articolo 66 capoverso 3 OOPSM47.
+f.47 la loro situazione personale secondo l’articolo 66 capoverso 3 OOPSM48.
 2 Il DDPS disciplina i contenuti degli esami e degli accertamenti. Può ordinare
 
 ulteriori esami e accertamenti necessari per l’impiego speciale nel servizio di promovimento della pace.
 
-45
 46
 47
+48
 
 Nuova espr. giusta il n. I dell’O del 31 gen. 2007, in vigore dal 1° mar. 2007
 (RU 2007 389).
@@ -965,7 +966,7 @@ contratto temporaneo.
 
 pace non sono considerati come servizio d’istruzione o servizio civile.
 
-Capitolo 5: 48 …
+Capitolo 5: 49 …
 Art. 27 e 27a
 
 Capitolo 6: Disposizioni finali
@@ -995,22 +996,22 @@ Abrogazione e modifica del diritto vigente
 
 a.
 
-l’ordinanza del 17 agosto 199449 concernente il reclutamento delle persone
+l’ordinanza del 17 agosto 199450 concernente il reclutamento delle persone
 soggette all’obbligo di leva;
 
 b.
 
-l’ordinanza del 16 settembre 199650 sul servizio militare non armato per motivi di coscienza.
+l’ordinanza del 16 settembre 199651 sul servizio militare non armato per motivi di coscienza.
 
 2 Le modifiche del diritto vigente sono disciplinate nell’allegato 2.
 
-48
 49
 50
+51
 
 14
 
-Abrogata dal n. 3 dell'all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari,
+Abrogata dal n. 3 dell’all. 36 dell’O del 16 dic. 2009 sui sistemi d’informazione militari,
 con effetto dal 1° gen. 2010 (RU 2009 6667).
 [RU 1994 2446, 1996 2676 art. 14 3270, 1999 2893, 2000 1227 all. n. II 12]
 [RU 1996 2676]
@@ -1031,7 +1032,7 @@ La presente ordinanza entra in vigore il 1° maggio 2002.
 
 Obbligo militare
 
-Allegato 151
+Allegato 152
 (art. 3 cpv. 1)
 
 Ubicazioni dei centri di reclutamento e zone di reclutamento
@@ -1079,7 +1080,7 @@ Germanofoni dei Cantoni di Svitto,
 Glarona, Appenzello Esterno, Appenzello
 Interno, San Gallo e Grigioni
 
-51
+52
 
 16
 
@@ -1111,11 +1112,11 @@ Allegato 2
 (art. 29 cpv. 2)
 
 Modifica del diritto vigente
-…52
+…53
 
-52
+53
 
-Le modifiche possono essere consultate alla RU 2002 723.
+Le mod. possono essere consultate alla RU 2002 723.
 
 17
 
