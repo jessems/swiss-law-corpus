@@ -3,194 +3,157 @@ jurisdiction: "FR"
 number: "780.22"
 title: "Reglement über die kantonalen Bewilligungen für die Personenbeförderung"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/26983/de"
+version: "2012-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/780.22/versions/5404/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5852"
-format: "pdf"
+format: "lexwork"
 ---
 
 780.22
-Reglement
-vom 3. November 1999
 
-über die kantonalen Bewilligungen für die
-Personenbeförderung
+Reglement über die kantonalen Bewilligungen für die Personenbeförderung
+
+vom 03.11.1999 (Fassung in Kraft getreten am 01.01.2012)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 18. Juni 1993 über die
-Personenbeförderung und die Zulassung als Strassentransportunternehmung
-(PBG);
-gestützt auf die Verordnung vom 25. November 1998 über die
-Personenbeförderungskonzession (VPK);
-gestützt auf das Bundesgesetz vom 4. Oktober 1985 über den Transport im
-öffentlichen Verkehr (TG);
+
+gestützt auf das Bundesgesetz vom 18. Juni 1993 über die Personenbeförderung und die Zulassung als Strassentransportunternehmung (PBG);
+
+gestützt auf die Verordnung vom 25. November 1998 über die Personenbeförderungskonzession (VPK);
+
+gestützt auf das Bundesgesetz vom 4. Oktober 1985 über den Transport im öffentlichen Verkehr (TG);
+
 auf Antrag der Volkswirtschafts-, Verkehrs- und Energiedirektion,
 
 beschliesst:
-1. KAPITEL
-Allgemeines
-Art. 1
-Geltungsbereich
-Dieses Reglement regelt die Erteilung von kantonalen Bewilligungen für
-die Personenbeförderung (Art. 6 Abs. 2 und 32–36 VPK).
-Art. 2
-Zuständigkeit
-1 Das Amt für Verkehr und Energie (das Amt) ist für die Erteilung von
-kantonalen Bewilligungen im Sinne der Bundesgesetzgebung zuständig.
-2 Es überwacht den Vollzug dieses Reglements; es kann namentlich
-Richtlinien erlassen.
 
-1
+# 1 Allgemeines
 
-Personenbeförderung, kantonale Bewilligungen – R
+###### Art. 1 Geltungsbereich
 
-780.22
+<sup>1</sup> Dieses Reglement regelt die Erteilung von kantonalen Bewilligungen für die Personenbeförderung (Art. 6 Abs. 2 und 32–36 VPK).
 
-2. KAPITEL
-Verfahren
-Art. 3
-Bewilligungspflicht und Voraussetzungen
-1 Die Bundesgesetzgebung (Art. 6 Abs. 2 und 32 VPK) legt fest, in welchen
-Fällen eine kantonale Bewilligung für die Personenbeförderung nötig ist
-und unter welchen Voraussetzungen diese erteilt wird.
-2 Die Bewilligung kann mit Auflagen und Bedingungen versehen werden.
-3 Bei der Bewilligungserteilung wird auf die Koordination mit bestehenden
-Angeboten des öffentlichen Verkehrs geachtet.
-Art. 4
+###### Art. 2 Zuständigkeit
 
-Gesuche
+<sup>1</sup> Das Amt für Mobilität (das Amt) ist für die Erteilung von kantonalen Bewilligungen im Sinne der Bundesgesetzgebung zuständig.
 
-1
+<sup>2</sup> Es überwacht den Vollzug dieses Reglements; es kann namentlich Richtlinien erlassen.
 
-Gesuche um Erteilung, Erneuerung, Übertragung und Änderung von
-Bewilligungen müssen dem Amt spätestens drei Monate vor der geplanten
-Betriebsaufnahme eingereicht werden.
-2 Jedes Gesuch muss folgende Angaben und Unterlagen enthalten:
-a) Name und Adresse des Gesuchstellers;
-b) Linien, vorgesehene Routen und Haltestellen mit Angabe der Distanzen
-zwischen den Haltestellen;
-c) eine topographische Karte im Massstab 1:25 000, in der die Strecke mit
-den Haltestellen eingezeichnet ist;
-d) Betriebsperiode;
-e) Datum der Betriebsaufnahme;
-f) Fahrpläne und Tarife;
-g) Aufschlüsselung der jährlichen Kosten unter Erwähnung der Person
-oder des Unternehmens, die allfällige Defizite übernehmen;
-h) technische Merkmale der für die Kurse eingesetzten Fahrzeuge oder
-Schiffe;
-i) Adresse des Eigentümers der Fahrzeuge oder Schiffe sowie des
-Unternehmens, das das Fahr- oder Schiffspersonal stellt;
-j) eine Bestätigung der Gemeindebehörde, die die Nutzung von
-Haltestellen auf öffentlichem Grund erlaubt, oder, wenn Haltestellen
-auf Privatgrundstücken liegen, die Bestätigungen der betroffenen
-Eigentümer.
-3 Das Amt kann wenn nötig vom Gesuchsteller zusätzliche Angaben
-verlangen oder bei der Erneuerung einer Bewilligung auf gewisse in Absatz
-2 vorgesehene Angaben verzichten.
-2
+# 2 Verfahren
 
-Personenbeförderung, kantonale Bewilligungen – R
+###### Art. 3 Bewilligungspflicht und Voraussetzungen
 
-Art. 5
+<sup>1</sup> Die Bundesgesetzgebung (Art. 6 Abs. 2 und 32 VPK) legt fest, in welchen Fällen eine kantonale Bewilligung für die Personenbeförderung nötig ist und unter welchen Voraussetzungen diese erteilt wird.
 
-780.22
+<sup>2</sup> Die Bewilligung kann mit Auflagen und Bedingungen versehen werden.
 
-Vernehmlassung
+<sup>3</sup> Bei der Bewilligungserteilung wird auf die Koordination mit bestehenden Angeboten des öffentlichen Verkehrs geachtet.
 
-Vor der Erteilung der Bewilligung kann das Amt die Stellungnahme von
-betroffenen
-kantonalen
-Dienststellen,
-Gemeindebehörden
-und
-Unternehmen des öffentlichen Verkehrs einholen.
-Art. 6
+###### Art. 4 Gesuche
 
-Geltungsdauer
+<sup>1</sup> Gesuche um Erteilung, Erneuerung, Übertragung und Änderung von Bewilligungen müssen dem Amt spätestens drei Monate vor der geplanten Betriebsaufnahme eingereicht werden.
 
-Bewilligungen werden für fünf Jahre erteilt, und zwar an öffentlichrechtliche Körperschaften und an Unternehmen, die die Kontinuität und
-Zuverlässigkeit des Betriebs gewährleisten können.
-Art. 7
-Betriebsaufnahme
-Der Betrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt
-ist.
-Art. 8
-Meldung
-Das Amt leitet eine Kopie der erteilten Bewilligung an das Bundesamt für
-Verkehr weiter.
-Art. 9
-Fahrzeuge, Schiffe und deren Führer
-Fahrzeuge, Schiffe und deren Führer müssen die Anforderungen der
-Gesetzgebung über den Strassenverkehr oder die Binnenschifffahrt erfüllen.
-Art. 10
-Meldepflicht
-Die Bewilligungsinhaber müssen alle Änderungen der Betriebsbedingungen
-dem Amt melden.
-Art. 11
-Gebühren
-Für jede kantonale Bewilligung wird je nach Umfang des Dossiers,
-Schwierigkeit und Zeitaufwand eine Gebühr zwischen 50 und 1000
-Franken erhoben.
-Art. 12
+<sup>2</sup> Jedes Gesuch muss folgende Angaben und Unterlagen enthalten:
 
-Bewilligungsentzug
+- a) Name und Adresse des Gesuchstellers;
+- b) Linien, vorgesehene Routen und Haltestellen mit Angabe der Distanzen zwischen den Haltestellen;
+- c) eine topographische Karte im Massstab 1:25'000, in der die Strecke mit den Haltestellen eingezeichnet ist;
+- d) Betriebsperiode;
+- e) Datum der Betriebsaufnahme;
+- f) Fahrpläne und Tarife;
+- g) Aufschlüsselung der jährlichen Kosten unter Erwähnung der Person oder des Unternehmens, die allfällige Defizite übernehmen;
+- h) technische Merkmale der für die Kurse eingesetzten Fahrzeuge oder Schiffe;
+- i) Adresse des Eigentümers der Fahrzeuge oder Schiffe sowie des Unternehmens, das das Fahr- oder Schiffspersonal stellt;
+- j) eine Bestätigung der Gemeindebehörde, die die Nutzung von Haltestellen auf öffentlichem Grund erlaubt, oder, wenn Haltestellen auf Privatgrundstücken liegen, die Bestätigungen der betroffenen Eigentümer.
 
-Die Bewilligung kann dem Bewilligungsinhaber jederzeit teilweise oder
-ganz entzogen werden, wenn:
-a) die Voraussetzungen nicht mehr erfüllt sind;
-b) Vorschriften oder Auflagen schwer oder wiederholt verletzt werden;
-c) das öffentliche Interesse dies rechtfertigt.
+<sup>3</sup> Das Amt kann wenn nötig vom Gesuchsteller zusätzliche Angaben verlangen oder bei der Erneuerung einer Bewilligung auf gewisse in Absatz 2 vorgesehene Angaben verzichten.
 
-3
+###### Art. 5 Vernehmlassung
 
-780.22
+<sup>1</sup> Vor der Erteilung der Bewilligung kann das Amt die Stellungnahme von betroffenen kantonalen Dienststellen, Gemeindebehörden und Unternehmen des öffentlichen Verkehrs einholen.
 
-Personenbeförderung, kantonale Bewilligungen – R
+###### Art. 6 Geltungsdauer
 
-Art. 13
+<sup>1</sup> Bewilligungen werden für fünf Jahre erteilt, und zwar an öffentlich-rechtliche Körperschaften und an Unternehmen, die die Kontinuität und Zuverlässigkeit des Betriebs gewährleisten können.
 
-Beschwerden
+###### Art. 7 Betriebsaufnahme
 
-Die Entscheide des Amts können innerhalb von dreissig Tagen nach
-Eröffnung mit Beschwerde an die Volkswirtschaftsdirektion angefochten
-werden.
-3. KAPITEL
-Übergangs- und Schlussbestimmungen
-Art. 14
-Übergangsbestimmung
-Bei bestehenden Bewilligungen gilt
-Übergangsbestimmungen des Bundesrechts.
-Art. 15
+<sup>1</sup> Der Betrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist.
 
-die
+###### Art. 8 Meldung
 
-Regelung
+<sup>1</sup> Das Amt leitet eine Kopie der erteilten Bewilligung an das Bundesamt für Verkehr weiter.
 
-in
+###### Art. 9 Fahrzeuge, Schiffe und deren Führer
 
-den
+<sup>1</sup> Fahrzeuge, Schiffe und deren Führer müssen die Anforderungen der Gesetzgebung über den Strassenverkehr oder die Binnenschifffahrt erfüllen.
 
-Änderung bisherigen Rechts
+###### Art. 10 Meldepflicht
 
-Das Ausführungsreglement vom 25. November 1996 zum Verkehrsgesetz
-(SGF 780.11) wird wie folgt geändert:
+<sup>1</sup> Die Bewilligungsinhaber müssen alle Änderungen der Betriebsbedingungen dem Amt melden.
+
+###### Art. 11 Gebühren
+
+<sup>1</sup> Für jede kantonale Bewilligung wird je nach Umfang des Dossiers, Schwierigkeit und Zeitaufwand eine Gebühr zwischen 50 und 1000 Franken erhoben.
+
+###### Art. 12 Bewilligungsentzug
+
+<sup>1</sup> Die Bewilligung kann dem Bewilligungsinhaber jederzeit teilweise oder ganz entzogen werden, wenn:
+
+- a) die Voraussetzungen nicht mehr erfüllt sind;
+- b) Vorschriften oder Auflagen schwer oder wiederholt verletzt werden;
+- c) das öffentliche Interesse dies rechtfertigt.
+
+###### Art. 13 Beschwerden
+
+<sup>1</sup> Die Entscheide des Amts können innerhalb von dreissig Tagen nach Eröffnung mit Beschwerde an die Raumplanungs-, Umwelt- und Baudirektion angefochten werden.
+
+# 3 Übergangs- und Schlussbestimmungen
+
+###### Art. 14 Übergangsbestimmung
+
+<sup>1</sup> Bei bestehenden Bewilligungen gilt die Regelung in den Übergangsbestimmungen des Bundesrechts.
+
+###### Art. 15 Änderung bisherigen Rechts
+
+<sup>1</sup> Das Ausführungsreglement vom 25. November 1996 zum Verkehrsgesetz (SGF 780.11) wird wie folgt geändert:
+
 ...
-Art. 16
 
-Inkrafttreten und Veröffentlichung
+###### Art. 16 Inkrafttreten und Veröffentlichung
 
-1 Dieses Reglement tritt am 1. Januar 2000 in Kraft.
-2
+<sup>1</sup> Dieses Reglement tritt am 1. Januar 2000 in Kraft.
 
-Es wird im Amtsblatt veröffentlicht
-Gesetzessammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Amtliche Gesetzessammlung aufgenommen.
 
-und
+BL/AGS 1999 f 407 / d 417
 
-in
+# Änderungstabelle – Nach Beschlussdatum
 
-die
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 03.11.1999 | Erlass | Grunderlass | 01.01.2000 | BL/AGS 1999 f 407 / d 417 |
+| 14.11.2002 | Art. 13 | geändert | 01.01.2003 | 2002_120 |
+| 08.04.2003 | Art. 2 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 4 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 5 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 8 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 10 | geändert | 01.01.2003 | 2003_054 |
+| 08.04.2003 | Art. 13 | geändert | 01.01.2003 | 2003_054 |
+| 06.12.2011 | Art. 2 | geändert | 01.01.2012 | 2011_135 |
+| 06.12.2011 | Art. 13 | geändert | 01.01.2012 | 2011_135 |
 
-Amtliche
+# Änderungstabelle – Nach Artikel
 
-4
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 03.11.1999 | 01.01.2000 | BL/AGS 1999 f 407 / d 417 |
+| Art. 2 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 2 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
+| Art. 4 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 5 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 8 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 10 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 13 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 13 | geändert | 08.04.2003 | 01.01.2003 | 2003_054 |
+| Art. 13 | geändert | 06.12.2011 | 01.01.2012 | 2011_135 |
