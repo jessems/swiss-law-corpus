@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "411.21"
 title: "Grossratsbeschluss betreffend die Umschreibung der evangelisch-reformierten Kirchgemeinden des Kantons Bern"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/118575/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/118590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21511"
 format: "pdf"
 ---
@@ -582,12 +582,13 @@ Bätterkinden
 
 Bätterkinden
 
-Grafenried-Fraubrunnen [Teneur du 16. 4. 2003]
+Grafenried-Fraubrunnen [Teneur du 22. 2. 2011]
 
 Fraubrunnen
 Grafenried
+Zauggenried
 
-Jegenstorf-Urtenen [Teneur du 24. 2. 2009]
+Jegenstorf-Urtenen [Teneur du 22. 2. 2011]
 
 Jegenstorf
 Iffwil
@@ -596,7 +597,6 @@ Münchringen
 de Scheunen seulement le hameau
 d'Oberscheunen
 Urtenen-Schönbühl
-Zauggenried
 Zuzwil (BE)
 
 Limpach
@@ -1000,8 +1000,7 @@ Saanen
 21. District de Schwarzenbourg
 Albligen
 
-Localité d'Albligen de la commune municipale de
-Schwarzenburg [Teneur du 19. 10. 2010]
+... [Abrogé le 14. 12. 2011]
 
 Guggisberg
 
@@ -1011,17 +1010,15 @@ Rüschegg [Teneur du 16. 4. 2003]
 
 Rüschegg
 
-Wahlern
+Schwarzenburg [Teneur du 14. 12. 2011]
 
-Schwarzenburg (sans la localité d'Albligen)
-[Teneur du 19. 10. 2010]
+Schwarzenburg [Teneur du 14. 12. 2011]
 
 22. District de Seftigen [Teneur du 5. 8. 2008]
-Belp, Belpberg und Toffen
+Belp, Belpberg, Toffen [Teneur du 14. 12. 2011]
 
-Belp
-Belpberg
-Toffen
+Belp [Teneur du 14. 12. 2011]
+Toffen [Teneur du 14. 12. 2011]
 
 Gerzensee
 
@@ -1445,3 +1442,9 @@ une commune municipale du nom de Schwarzenburg; en vigueur dès le 1. 1. 2011
 25.11.2010 AGC
 ROB 10–112 (ch. 3); AGC concernant la fusion des communes municipales de Busswil et de Lyss en une
 commune municipale du nom de Lyss; en vigueur dès le 1. 1. 2011
+22.2.2011 AGC
+ROB 11–32; AGC concernant le passage des membres de la commune municipale de Zauggenried de la
+paroisse de Jegenstorf-Urtenen à celle de Grafenried-Fraubrunnen; en vigueur dès le 1. 1. 2012
+14.12.2011 L
+ROB 12–7 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
+vigueur dès le 1. 1. 2012
