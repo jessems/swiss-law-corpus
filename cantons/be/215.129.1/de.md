@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "215.129.1"
 title: "Verordnung über die amtliche und ausseramtliche Schätzung von Grundstücken"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/121277/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/121282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21931"
 format: "pdf"
 ---
@@ -100,26 +100,20 @@ c
 
 d
 
-zwei Gemeindeschätzer oder Gemeindeschätzerinnen für jede Gemeinde.
+... [Aufgehoben am 26. 10. 2011]
 
 3 Als Präsident oder Präsidentin und als Kommissionsmitglieder sind Baufachleute und landwirtschaftliche
 
-Sachverständige zu bezeichnen. Als Gemeindeschätzer sind je ein Baufachmann oder eine Baufachfrau
-und ein landwirtschaftlicher Sachverständiger oder eine landwirtschaftliche Sachverständige zu
-bezeichnen. Bei Bedarf kann die Gültschätzungskommission weitere Fachleute gemäss Artikel 9
-beiziehen. [Fassung vom 28. 10. 2009]
-4 Mehrere Gemeinden können sich zwecks Bestellung von Gemeindeschätzern und
+Sachverständige zu bezeichnen. Bei Bedarf kann die Gültschätzungskommission weitere Fachleute
+gemäss Artikel 9 Absatz 6 beiziehen. [Fassung vom 26. 10. 2011]
+4 ... [Aufgehoben am 26. 10. 2011]
 
-Gemeindeschätzerinnen zusammenschliessen. Sie sind wenn möglich aus dem Personenkreis zu
-rekrutieren, welcher der Steuerverwaltung für Grundstückbewertungsfragen zur Verfügung steht.
 Art. 8
 Ernennung
 1 Der Regierungsrat ernennt die Präsidenten und Präsidentinnen sowie die Kommissionsmitglieder auf
 
 Antrag der Finanzdirektion. [Fassung vom 28. 10. 2009]
-2 Die Gemeinden bezeichnen die Gemeindeschätzer und Gemeindeschätzerinnen, je nach den
-
-Bedürfnissen der Gültschätzungskommission, von Fall zu Fall.
+2 ... [Aufgehoben am 26. 10. 2011]
 3 Die Mitglieder der Gültschätzungskommissionen sollten in der Regel in der betreffenden
 
 Schätzungsregion entweder Wohnsitz haben oder dort regelmässig beruflich tätig sein. [Fassung vom 28.
@@ -144,13 +138,13 @@ Kommission.
 
 Baufachmannes oder einer Baufachfrau. Für die Schätzung von landwirtschaftlichen Gewerben und
 Grundstücken steht die Kommission unter Leitung eines oder einer landwirtschaftlichen Sachverständigen.
-
 5 In besonderen Fällen kann die kantonale Steuerverwaltung bei amtlichen Schätzungen eine
 
 ausserordentliche Kommission einsetzen.
 6 Die kantonale Steuerverwaltung bzw. die Gültschätzungskommission kann in besonderen Fällen weitere
 
 Fachleute beiziehen.
+
 Art. 10
 Ausstand und Ablehnung
 Hinsichtlich der Ausstands- und Ablehnungsgründe und deren Geltendmachung gelten die Vorschriften
@@ -206,13 +200,13 @@ Besichtigung
 1 Jeder Schätzung hat in der Regel eine Besichtigung der Grundstücke vorauszugehen. Alle
 
 Gesuchsteller und Gesuchstellerinnen sowie Eigentümer und Eigentümerinnen bzw. deren Vertreter oder
-
 Vertreterinnen sind über die Besichtigung rechtzeitig schriftlich zu informieren. Dabei ist die
 Zusammensetzung der Kommission bekanntzugeben.
 2 Die Grundeigentümer und Grundeigentümerinnen bzw. deren Vertreter oder Vertreterinnen sorgen
 
 dafür, dass die Grundstücke am entsprechenden Termin besichtigt werden können. Sie stellen der
 Kommission die notwendigen Unterlagen zur Verfügung. In der Einladung zur Besichtigung werden sie auf
+
 diese Pflicht aufmerksam gemacht.
 Art. 16
 Gutachten
@@ -295,6 +289,7 @@ hat, erhebt sie eine Gebühr, die auch die Honorare und Auslagen der Kommissions
 die Steuerverwaltung eine Gebühr für das Prüfungs- und Genehmigungsverfahren.
 Art. 21
 Honorarordnung
+
 1 Für alle Arbeiten von Mitgliedern der Gültschätzungskommissionen im Zusammenhang mit amtlichen
 
 Schätzungen im Sinne von Artikel 2 wird ein Honorar von 175 Franken [Fassung vom 28. 10. 2009] pro
@@ -360,14 +355,16 @@ Art. 26
 Inkrafttreten
 Diese Verordnung tritt nach Genehmigung durch den Bundesrat am 1. Januar 1996 in Kraft.
 Bern, 20. September 1995
-
 Im Namen des Regierungsrates
 Die Präsidentin: Schaer
 Der Staatsschreiber: Nuspliger
 Vom Bundesrat genehmigt am 21. November 1995
 Anhang
+
 20.9.1995 V
 BAG 95–108, in Kraft am 1. 1. 1996
 Änderungen
 28.10.2009 V
 BAG 09–131, in Kraft am 1. 1. 2010
+26.10.2011 V
+BAG 11–122, in Kraft am 1. 1. 2012
