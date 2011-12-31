@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "652.31.1"
 title: "RÈGLEMENT concernant la perception de l'impôt cantonal sur les chiens"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/f1f9ba8a-eed9-4f1a-811a-f393c18f7574/html"
+version: "2012-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5f7f15c3-f2f3-4c3e-8a7e-65dc30fa0135/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19058"
 format: "portal-html"
 ---
@@ -50,7 +50,7 @@ arrête
 
 ###### Art. 4[^2]
 
-<sup>1</sup> Les bénéficiaires de prestations complémentaires AVS/AI (y compris les prestations complémentaires pour frais de guérison), de l'aide sociale et du RMR sont exonérés de l'impôt sur les chiens.
+<sup>1</sup> Les bénéficiaires de prestations complémentaires AVS/AI (y compris les prestations complémentaires pour frais de guérison) et du revenu d'insertion sont exonérés de l'impôt sur les chiens.
 
 ###### Art. 5[^3]
 
