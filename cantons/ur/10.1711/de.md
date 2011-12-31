@@ -1,318 +1,210 @@
 ---
 jurisdiction: "UR"
 number: "10.1711"
-title: "REGLEMENT über den Übertritt der Schülerinnen und Schüler in die Oberstufe und in das Gymnasium"
+title: "Reglement über den Übertritt der Schülerinnen und Schüler in die Oberstufe und in das Gymnasium"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/89557/de"
+version: "2012-01-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/10.1711/versions/919/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18077"
-format: "pdf"
+format: "lexwork"
 ---
 
 10.1711
-REGLEMENT
-über den Übertritt der Schülerinnen und Schüler
-in die Oberstufe und in das Gymnasium (Übertrittsreglement)
-(vom 16. September 1998 1 ; Stand am 1. August 2008)
 
-Der Erziehungsrat des Kantons Uri,
-gestützt auf Artikel 64 Absatz 3 Buchstabe c des Gesetzes über Schule und
-Bildung 2 und Artikel 12 Absatz 5 der Verordnung über das Mittelschulwesen 3 ,
+Reglement<br>über den Übertritt der Schülerinnen und Schüler in die Oberstufe und in das Gymnasium
+
+(Übertrittsreglement)
+
+Vom 16.09.1998 (Stand 01.01.2012)
+
+Der Erziehungsrat,
+
+gestützt auf Artikel 64 Absatz 3 Buchstabe c des Gesetzes über Schule und Bildung (RB 10.1111) und Artikel 12 Absatz 5 der Verordnung über das Mittelschulwesen (RB 10.2401),
+
 beschliesst:
-1. Abschnitt:
 
-Allgemeine Bestimmungen
+# 1 Allgemeine Bestimmungen
 
-Artikel 1
+###### Artikel 1 Zweck, Geltungsbereich
 
-Zweck, Geltungsbereich
+<sup>1</sup> Dieses Reglement regelt:
 
-Dieses Reglement regelt
-a) die eignungsgerechte Zuweisung der Schülerin und des Schülers von
-der 6. Klasse der Primarschule oder Kleinklasse in die Oberstufe (Sekundar-, Real- und Werkschule) und den Übertritt ins Gymnasium sowie
-b) den Wechsel der Schülerin und des Schülers zwischen den verschiedenen Schularten der Oberstufe und des Gymnasiums.
-Artikel 2
+- a) die eignungsgerechte Zuweisung der Schülerin und des Schülers von der 6. Klasse der Primarschule oder Kleinklasse in die Oberstufe (Sekundar-, Real- und Werkschule) und den Übertritt ins Gymnasium sowie
+- b) den Wechsel der Schülerin und des Schülers zwischen den verschiedenen Schularten der Oberstufe und des Gymnasiums
 
-Grundsatz
+###### Artikel 2 Grundsatz
 
-1 Die Lehrpersonen der beteiligten Schulen arbeiten zusammen.
-2 Sie beziehen die Eltern beim Zuweisungsentscheid mit ein.
+<sup>1</sup> Die Lehrpersonen der beteiligten Schulen arbeiten zusammen.
 
-2. Abschnitt:
+<sup>2</sup> Sie beziehen die Eltern beim Zuweisungsentscheid mit ein.
 
-Übertritt von der Primarschule und Kleinklasse
-in die Oberstufe und in das Gymnasium
+# 2 Übertritt von der Primarschule und Kleinklasse in die Oberstufe und in das Gymnasium
 
-Artikel 3
+###### Artikel 3 Orientierung der Eltern
 
-Orientierung der Eltern
+<sup>1</sup> Die Lehrperson der 5. Klasse stellt den Eltern der Schülerin und des Schülers das Übertrittsverfahren vor.
 
-1 Die Lehrperson der 5. Klasse stellt den Eltern der Schülerin und des Schü-
+<sup>2</sup> Sie orientiert die Eltern über die Anforderungen und Möglichkeiten der verschiedenen Schularten der Oberstufe und des Gymnasiums.
 
-lers das Übertrittsverfahren vor.
-___________
-1
-2
-3
+###### Artikel 4 \* Zuweisung
 
-AB vom 25. September 1998.
-RB 10.1111
-RB 10.2401
+<sup>1</sup> Die Lehrperson der 6. Klasse:
 
-1
+- a) \* ermittelt in Gesprächen mit der Schülerin oder dem Schüler und den Eltern, welche Schulart der Sekundarstufe I und bei den Niveaufächern der kooperativen und der integrierten Oberstufe den Fähigkeiten und Interessen der Schülerin oder des Schülers entspricht
+- b) nimmt den Wunsch der Eltern über die Zuweisung der Schülerin oder des Schülers entgegen
+- c) bespricht sich bei Grenzfällen mit den Lehrpersonen der Oberstufe oder des Gymnasiums sowie
+- d) \* weist die Schülerin oder den Schüler der geeigneten Schulart der Sekundarstufe I und bei den Niveaufächern der kooperativen und der integrierten Oberstufe zusätzlich dem geeigneten Niveau zu und teilt dem Schulrat den Zuweisungsentscheid mit, der diesen den Eltern bis zum 1. März weiterleitet
 
-10.1711
-2 Sie
+<sup>2</sup> Bei Schülerinnen und Schülern mit angepassten Lernzielen in einem oder mehreren Fächern, die in eine Oberstufe mit integrierter Werkschule übertreten, legt die Klassenlehrperson im Rahmen des Verfahrens nach Absatz 1 nach Rücksprache mit der Lehrperson in Schulischer Heilpädagogik fest, in welchen Fächern die Anpassung der Lernziele weiterzuführen ist.
 
-orientiert die Eltern über die Anforderungen und Möglichkeiten der
-verschiedenen Schularten der Oberstufe und des Gymnasiums.
+<sup>3</sup> Im Fach Französisch erfolgt die Niveauzuteilung provisorisch. Die definitive Niveauzuteilung erfolgt im November des 7. Schuljahres durch die Französischlehrperson der Oberstufe.
 
-Artikel 4
+###### Artikel 5 Entscheidungskriterien
 
-Zuweisung
+<sup>1</sup> Die Lehrperson berücksichtigt beim Zuweisungsentscheid:
 
-Die Lehrperson der 6. Klasse
-a) ermittelt in Gesprächen mit der Schülerin oder dem Schüler und den Eltern, welche Schulart der Sekundarstufe I und bei den Niveaufächern der
-kooperativen und der integrierten Oberstufe den Fähigkeiten und Interessen der Schülerin oder des Schülers entspricht; 4
-b) nimmt den Wunsch der Eltern über die Zuweisung der Schülerin oder
-des Schülers entgegen;
-c) bespricht sich bei Grenzfällen mit den Lehrpersonen der Oberstufe oder
-des Gymnasiums sowie
-d) weist die Schülerin oder den Schüler der geeigneten Schulart der Sekundarstufe I und bei den Niveaufächern der kooperativen und der integrierten Oberstufe zusätzlich dem geeigneten Niveau zu und teilt dem
-Schulrat den Zuweisungsentscheid mit, der diesen den Eltern bis zum
-1. März weiterleitet. 5
-Artikel 5
+- a) \* die Leistungen der Schülerin oder des Schülers in der 5. Klasse und im ersten Semester der 6. Klasse
+- b) die ganzheitliche Beurteilung der Schülerin oder des Schülers sowie
+- c) die Gespräche mit der Schülerin oder des Schülers und den Eltern
 
-Entscheidungskriterien
+###### Artikel 6 Wiederholung der 6. Klasse
 
-Die Lehrperson berücksichtigt beim Zuweisungsentscheid:
-a) die Leistungen der Schülerin oder des Schülers in der 5. Klasse und im
-ersten Semester der 6. Klasse; 6
-b) die ganzheitliche Beurteilung der Schülerin oder des Schülers sowie
-c) die Gespräche mit der Schülerin oder des Schülers und den Eltern.
-Artikel 6
+<sup>1</sup> Die Lehrperson kann, wenn besondere Gründe vorliegen und die Eltern einverstanden sind, der Schülerin oder dem Schüler die Wiederholung der 6. Klasse bewilligen. Sie teilt den Entscheid dem Schulrat mit.
 
-Wiederholung der 6. Klasse
+###### Artikel 7 Überprüfung des Entscheides
 
-Die Lehrperson kann, wenn besondere Gründe vorliegen und die Eltern einverstanden sind, der Schülerin oder dem Schüler die Wiederholung der
-6. Klasse bewilligen. Sie teilt den Entscheid dem Schulrat mit.
-Artikel 7
+<sup>1</sup> Eltern, die mit dem Zuweisungsentscheid der Lehrperson nicht einverstanden sind, können innert 10 Tagen beim Schulrat einen beschwerdefähigen Entscheid verlangen.
 
-Überprüfung des Entscheides
+<sup>2</sup> Beschwerden gegen Entscheide des Schulrates werden vom Erziehungsrat beurteilt. Dessen Entscheid unterliegt direkt der Verwaltungsgerichtsbeschwerde beim Obergericht.
 
-1 Eltern,
+<sup>3</sup> Im Übrigen richtet sich das Beschwerdeverfahren nach der Verordnung über die Verwaltungsrechtspflege (RB 2.2345). \*
 
-die mit dem Zuweisungsentscheid der Lehrperson nicht einverstanden sind, können innert 10 Tagen beim Schulrat einen beschwerdefähigen Entscheid verlangen.
+###### Artikel 8 Besprechung der Zuweisung
 
-___________
-4
+<sup>1</sup> Spätestens vier Monate nachdem die Schülerin oder der Schüler in die Oberstufe übergetreten ist, bespricht die Lehrperson der Oberstufe und des Gymnasiums mit der Lehrperson der 6. Klasse die Richtigkeit des Zuweisungsentscheides.
 
-Fassung gemäss ERB vom 7. November 2007, in Kraft gesetzt auf den 1. August 2008
-(AB vom 20. Februar 2009).
-5
-Fassung gemäss ERB vom 7. November 2007, in Kraft gesetzt auf den 1. August 2008
-(AB vom 20. Februar 2009).
-6
-Fassung gemäss ERB vom 4. Oktober 2000, in Kraft gesetzt auf den 1. August 2001
-(AB vom 17. November 2000).
+###### Artikel 9 \* Anspruch auf Besuch der Oberstufe und des Gymnasiums
 
-2
+<sup>1</sup> Die Schülerin und der Schüler haben grundsätzlich Anspruch, wenigstens ein Jahr die erste Klasse in der zugewiesenen Schulart der Oberstufe oder des Gymnasiums zu besuchen, sofern nicht besondere Gründe dagegen sprechen.
 
-10.1711
-2 Beschwerden gegen Entscheide des Schulrates werden vom Erziehungs-
+<sup>2</sup> Als besonderer Grund gilt namentlich eine offensichtliche Fehlzuweisung, die sich darin äussert, dass die Schülerin oder der Schüler der zugewiesenen Schulart in fachlicher Hinsicht in keiner Weise zu folgen vermag oder das Leistungspotenzial für eine andere Schulart aufweist.
 
-rat beurteilt. Dessen Entscheid unterliegt direkt der Verwaltungsgerichtsbeschwerde beim Obergericht.
-3 Im übrigen richtet sich das Beschwerdeverfahren nach der Verordnung
-über die Verwaltungsrechtspflege 7 . 8
-Artikel 8
+<sup>3</sup> Wenn besondere Gründe vorliegen und die Eltern oder die Klassenlehrperson dies beantragen, kann der Schulrat oder die Leitung der Mittelschule innerhalb der ersten vier Monate nach dem Übertritt den Wechsel in eine andere Schulart der Oberstufe oder des Gymnasiums verfügen.
 
-Besprechung der Zuweisung
+###### Artikel 10 Übertritt aus einer ausserkantonalen oder privaten Schule
 
-Spätestens vier Monate nachdem die Schülerin oder der Schüler in die
-Oberstufe übergetreten ist, bespricht die Lehrperson der Oberstufe und des
-Gymnasiums mit der Lehrperson der 6. Klasse die Richtigkeit des Zuweisungsentscheides.
-Artikel 9 9
+<sup>1</sup> Hat die Schülerin oder der Schüler bisher eine ausserkantonale oder private Schule besucht, entscheidet das zuständige Schulinspektorat über den Übertritt in die Oberstufe oder ins Gymnasium.
 
-Anspruch auf Besuch der Oberstufe und des Gymnasiums
+<sup>2</sup> Der Entscheid des Schulinspektorats ist mit Verwaltungsbeschwerde an den Erziehungsrat weiterziehbar. Artikel 7 Absätze 2 und 3 sind anwendbar.
 
-1 Die Schülerin und der Schüler haben grundsätzlich Anspruch, wenigstens
+# 3 Übertritt aus der Oberstufe ins Gymnasium
 
-ein Jahr die erste Klasse in der zugewiesenen Schulart der Oberstufe oder
-des Gymnasiums zu besuchen, sofern nicht besondere Gründe dagegen
-sprechen.
-2 Als besonderer Grund gilt namentlich eine offensichtliche Fehlzuweisung,
-die sich darin äussert, dass die Schülerin oder der Schüler der zugewiesenen Schulart in fachlicher Hinsicht in keiner Weise zu folgen vermag oder
-das Leistungspotenzial für eine andere Schulart aufweist.
-3 Wenn besondere Gründe vorliegen und die Eltern oder die Klassenlehrperson dies beantragen, kann der Schulrat oder die Leitung der Mittelschule
-innerhalb der ersten vier Monate nach dem Übertritt den Wechsel in eine
-andere Schulart der Oberstufe oder des Gymnasiums verfügen.
-Artikel 10
+###### Artikel 11 Übertritt am Ende des 7. und 8. Schuljahres
 
-Übertritt aus einer ausserkantonalen oder privaten Schule
+<sup>1</sup> Schülerinnen und Schüler können von der 1. bzw. 2. Sekundarklasse oder der integrierten bzw. kooperativen Oberstufe in die 2. bzw. 3. Klasse des Gymnasiums übertreten.
 
-1 Hat die Schülerin oder der Schüler bisher eine ausserkantonale oder pri-
+<sup>2</sup> Absolventinnen und Absolventen der integrierten bzw. kooperativen Oberstufe müssen das Niveau A besucht haben.
 
-vate Schule besucht, entscheidet das zuständige Schulinspektorat über den
-Übertritt in die Oberstufe oder ins Gymnasium.
-2 Der Entscheid des Schulinspektorats ist mit Verwaltungsbeschwerde an
-den Erziehungsrat weiterziehbar. Artikel 7 Absätze 2 und 3 sind anwendbar.
+<sup>3</sup> Es besteht auch die Möglichkeit einer freiwilligen Wiederholung des vorausgegangenen Schuljahres.
 
-___________
-7
+###### Artikel 12 Übertritt am Ende des 9. Schuljahres
 
-RB 2.2345
-Fassung gemäss LRB vom 23. März 1994, in Kraft gesetzt auf den 1. Juni 1995
-(AB vom 8. April 1994).
-9
-Fassung gemäss ERB vom 4. Oktober 2000, in Kraft gesetzt auf den 1. August 2001
-(AB vom 17. November 2000).
-8
+<sup>1</sup> Schülerinnen und Schüler der 3. Sekundarklasse bzw. der integrierten bzw. kooperativen Oberstufe, die eine Maturität absolvieren möchten, haben, gestützt auf das Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen (SR 413.11) grundsätzlich in die 3. Gymnasialklasse überzutreten.
 
-3
+###### Artikel 13 Verfahren
 
-10.1711
-3. Abschnitt:
+<sup>1</sup> Die Lehrperson bewilligt die Gesuche der Eltern und meldet den Zuweisungsentscheid betreffend Übertritt an die Kantonale Mittelschule Uri dem zuständigen Schulrat. Die Anmeldung zuhanden der Schulleitung der Kantonalen Mittelschule Uri erfolgt durch die Eltern nach Eingang der schulrätlichen Bestätigung.
 
-Übertritt aus der Oberstufe ins Gymnasium
+<sup>2</sup> Beim Übertrittsentscheid berücksichtigt die Lehrperson:
 
-Artikel 11
+- a) die Leistungen der Schülerin oder des Schülers. Wer die integrierte oder kooperative Oberstufe besucht hat, muss in den Fächern Deutsch, Mathematik, Französisch das Niveau A besucht haben
+- b) eine ganzheitliche Beurteilung der Schülerin oder des Schülers
+- c) das Gespräch mit der Schülerin oder dem Schüler und den Eltern
 
-Übertritt am Ende des 7. und 8. Schuljahres
+<sup>3</sup> Die Lehrperson teilt die Bewilligung dem Schulrat mit, der den Entscheid an die Eltern weiterleitet.
 
-1 Schülerinnen und Schüler können von der 1. bzw. 2. Sekundarklasse oder
+<sup>4</sup> Die Eltern melden die Schülerin bzw. den Schüler bis Ende des ersten Semesters bei der Leitung der Mittelschule an.
 
-der integrierten bzw. kooperativen Oberstufe in die 2. bzw. 3. Klasse des
-Gymnasiums übertreten.
-2 Absolventinnen und Absolventen der integrierten bzw. kooperativen Oberstufe müssen das Niveau A besucht haben.
-3 Es besteht auch die Möglichkeit einer freiwilligen Wiederholung des vorausgegangenen Schuljahres.
-Artikel 12
+# 4 Wechsel der Schularten innerhalb der Oberstufe und des Gymnasiums
 
-Übertritt am Ende des 9. Schuljahres
+###### Artikel 14 Grundsatz
 
-Schülerinnen und Schüler der 3. Sekundarklasse bzw. der integrierten bzw.
-kooperativen Oberstufe, die eine Maturität absolvieren möchten, haben,
-gestützt auf das Reglement der EDK über die Anerkennung von gymnasialen Maturitätsausweisen 10 grundsätzlich in die 3. Gymnasialklasse überzutreten.
-Artikel 13
+<sup>1</sup> Die Schülerin und der Schüler können innerhalb der Oberstufe zwischen den folgenden Schularten wechseln: \*
 
-Verfahren
+- a) \* …
+- b) von der 1. Klasse der Realschule in die 1. Klasse der Sekundarschule und aus der 3. Klasse der Realschule in die 3. Klasse der Sekundarschule als 10. Schuljahr sowie
+- c) von der Werkschule in die entsprechende Klasse der Realschule
 
-1 Die Lehrperson bewilligt die Gesuche der Eltern und meldet den Zuwei-
+<sup>2</sup> Der Wechsel soll in der Regel auf Ende des Schuljahres erfolgen.
 
-sungsentscheid betreffend Übertritt an die Kantonale Mittelschule Uri dem
-zuständigen Schulrat. Die Anmeldung zuhanden der Schulleitung der Kantonalen Mittelschule Uri erfolgt durch die Eltern nach Eingang der schulrätlichen Bestätigung.
-2 Beim Übertrittsentscheid berücksichtigt die Lehrperson:
-a) die Leistungen der Schülerin oder des Schülers. Wer die integrierte oder
-kooperative Oberstufe besucht hat, muss in den Fächern Deutsch, Mathematik, Französisch das Niveau A besucht haben.
-b) eine ganzheitliche Beurteilung der Schülerin oder des Schülers;
-c) das Gespräch mit der Schülerin oder dem Schüler und den Eltern.
-3 Die Lehrperson teilt die Bewilligung dem Schulrat mit, der den Entscheid
-an die Eltern weiterleitet.
-4 Die Eltern melden die Schülerin bzw. den Schüler bis Ende des ersten
-Semesters bei der Leitung der Mittelschule an.
+###### Artikel 15 Verfahren
 
-___________
-10
+<sup>1</sup> Gesuche der Eltern bewilligt die Klassenlehrperson.
 
-MAR vom 15. Febr. 1995. Der Bundesrat und die Schweiz. Konferenz der kantonalen
-Erziehungsdirektoren (EDK) haben je separate, aber aufeinander abgestimmte Erlasse
-beschlossen. Die in die Erlasssammlung des Bundes aufgenommene Verordnung des
-Bundesrates findet sich unter SR 413.11.
+<sup>2</sup> Sie teilt dem Schulrat oder der Leitung der Mittelschule die Bewilligung mit, die den Entscheid bis zum 1. März an die Eltern weiterleiten. \*
 
-4
+<sup>3</sup> Artikel 7 ist anwendbar.
 
-10.1711
-4. Abschnitt:
+###### Artikel 16 Entscheidungskriterien
 
-Wechsel der Schularten
-innerhalb der Oberstufe und des Gymnasiums
+<sup>1</sup> Die Lehrperson berücksichtigt bei der Bewilligung des Wechsels der Schulart:
 
-Artikel 14
+- a) die Leistungen
+- b) die ganzheitliche Beurteilung der Schülerin und des Schülers
+- c) die Gespräche mit der Schülerin und dem Schüler sowie den Eltern
 
-Grundsatz
+# 5 Organisation
 
-1 Die Schülerin und der Schüler können innerhalb der Oberstufe zwischen
+###### Artikel 17 Erziehungsrat
 
-den folgenden Schularten wechseln: 11
-a) ... 12
-b) von der 1. Klasse der Realschule in die 1. Klasse der Sekundarschule
-und aus der 3. Klasse der Realschule in die 3. Klasse der Sekundarschule als 10. Schuljahr sowie
-c) von der Werkschule in die entsprechende Klasse der Realschule.
-2 Der Wechsel soll in der Regel auf Ende des Schuljahres erfolgen.
-Artikel 15
+<sup>1</sup> Der Erziehungsrat übt die Aufsicht aus und beurteilt Beschwerden gegen Entscheide des Schulrates, des Schulinspektorats und der Leitung der Mittelschule.
 
-Verfahren
+<sup>2</sup> … \*
 
-1 Gesuche der Eltern bewilligt die Klassenlehrperson.
-2 Sie teilt dem Schulrat oder der Leitung der Mittelschule die Bewilligung
+###### Artikel 18 \* …
 
-mit, die den Entscheid bis zum 1. März an die Eltern weiterleiten. 13
-3 Artikel 7 ist anwendbar.
-Artikel 16
+# 6 Schlussbestimmungen
 
-Entscheidungskriterien
+###### Artikel 19 Aufhebung bisherigen Rechts
 
-Die Lehrperson berücksichtigt bei der Bewilligung des Wechsels der Schulart:
-a) die Leistungen;
-b) die ganzheitliche Beurteilung der Schülerin und des Schülers;
-c) die Gespräche mit der Schülerin und dem Schüler sowie den Eltern.
+<sup>1</sup> Das Reglement vom 8. Februar 1989 wird aufgehoben.
 
-___________
-11
+###### Artikel 20 Inkrafttreten
 
-Fassung gemäss ERB vom 4. November 1998, in Kraft gesetzt auf den 1. Oktober 1998
-(AB vom 27. November 1998).
-12
-Aufgehoben durch ERB vom 4. November 1998, in Kraft gesetzt auf den 1. Oktober
-1998
-(AB vom 27. November 1998).
-13
-Fassung gemäss ERB vom 4. Februar 2004, in Kraft gesetzt auf den 1. August 2004
-(AB vom 20. Februar 2004).
+<sup>1</sup> Dieses Reglement tritt am 1. Oktober 1998 in Kraft.
 
-5
+AB 25.09.1998
 
-10.1711
-5. Abschnitt:
+# Änderungstabelle - Nach Beschluss
 
-Organisation
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 16.09.1998 | 01.10.1998 | Erlass | Erstfassung | AB 25.09.1998 |
+| 23.03.1994 | 01.06.1995 | Artikel 7 Abs. 3 | geändert | AB 08.04.1994 |
+| 04.11.1998 | 01.10.1998 | Artikel 14 Abs. 1 | geändert | AB 27.11.1998 |
+| 04.11.1998 | 01.10.1998 | Artikel 14 Abs. 1, a) | aufgehoben | AB 27.11.1998 |
+| 04.10.2000 | 01.08.2001 | Artikel 5 Abs. 1, a) | geändert | AB 17.11.2000 |
+| 04.10.2000 | 01.08.2001 | Artikel 9 | totalrevidiert | AB 17.11.2000 |
+| 04.02.2004 | 01.08.2004 | Artikel 15 Abs. 2 | geändert | AB 20.02.2004 |
+| 04.02.2004 | 01.08.2004 | Artikel 17 Abs. 2 | aufgehoben | AB 20.02.2004 |
+| 04.02.2004 | 01.08.2004 | Artikel 18 | aufgehoben | AB 20.02.2004 |
+| 07.11.2007 | 01.08.2008 | Artikel 4 Abs. 1, a) | geändert | AB 20.02.2009 |
+| 07.11.2007 | 01.08.2008 | Artikel 4 Abs. 1, d) | geändert | AB 20.02.2009 |
+| 02.11.2011 | 01.01.2012 | Artikel 4 | totalrevidiert | AB 18.11.2011 |
 
-Artikel 17
+# Änderungstabelle - Nach Artikel
 
-Erziehungsrat
-
-1 Der Erziehungsrat übt die Aufsicht aus und beurteilt Beschwerden gegen
-
-Entscheide des Schulrates, des Schulinspektorats und der Leitung der Mittelschule.
-2 ... 14
-Artikel 18 15
-6. Abschnitt:
-
-Schlussbestimmungen
-
-Artikel 19
-
-Aufhebung bisherigen Rechts
-
-Das Reglement vom 8. Februar 1989 16 wird aufgehoben.
-Artikel 20
-
-Inkrafttreten
-
-Dieses Reglement tritt am 1. Oktober 1998 in Kraft.
-
-Im Namen des Erziehungsrates des Kantons Uri
-Der Präsident: Dr. Hansruedi Stadler
-Der Sekretär: Robert Fäh
-
-___________
-14
-
-Aufgehoben durch ERB vom 4. Februar 2004, in Kraft gesetzt auf den 1. August 2004
-(AB vom 20. Februar 2004).
-15
-Aufgehoben durch ERB vom 4. Februar 2004, in Kraft gesetzt auf den 1. August 2004
-(AB vom 20. Februar 2004).
-16
-RB 10.1711
-
-6
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 16.09.1998 | 01.10.1998 | Erstfassung | AB 25.09.1998 |
+| Artikel 4 | 02.11.2011 | 01.01.2012 | totalrevidiert | AB 18.11.2011 |
+| Artikel 4 Abs. 1, a) | 07.11.2007 | 01.08.2008 | geändert | AB 20.02.2009 |
+| Artikel 4 Abs. 1, d) | 07.11.2007 | 01.08.2008 | geändert | AB 20.02.2009 |
+| Artikel 5 Abs. 1, a) | 04.10.2000 | 01.08.2001 | geändert | AB 17.11.2000 |
+| Artikel 7 Abs. 3 | 23.03.1994 | 01.06.1995 | geändert | AB 08.04.1994 |
+| Artikel 9 | 04.10.2000 | 01.08.2001 | totalrevidiert | AB 17.11.2000 |
+| Artikel 14 Abs. 1 | 04.11.1998 | 01.10.1998 | geändert | AB 27.11.1998 |
+| Artikel 14 Abs. 1, a) | 04.11.1998 | 01.10.1998 | aufgehoben | AB 27.11.1998 |
+| Artikel 15 Abs. 2 | 04.02.2004 | 01.08.2004 | geändert | AB 20.02.2004 |
+| Artikel 17 Abs. 2 | 04.02.2004 | 01.08.2004 | aufgehoben | AB 20.02.2004 |
+| Artikel 18 | 04.02.2004 | 01.08.2004 | aufgehoben | AB 20.02.2004 |
