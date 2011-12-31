@@ -4,8 +4,8 @@ sr: "431.012.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100"
 title: "Ordinanza del 30 giugno 1993 sull'esecuzione di rilevazioni statistiche federali (Ordinanza sulle rilevazioni statistiche)"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20111001-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2100_2100_2100/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2100_2100_2100-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sull’esecuzione di rilevazioni statistiche federali
 431.012.1
 
 (Ordinanza sulle rilevazioni statistiche)1
-del 30 giugno 1993 (Stato 1° ottobre 2011)
+del 30 giugno 1993 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoverso 1, 6 capoverso 1 e 10 capoverso 3quinquies della legge
@@ -162,7 +162,7 @@ Utilizzazione dei dati
 
 1 I dati delle rilevazioni possono essere utilizzati solo per scopi statistici. Le ecce-
 
-zioni sono indicate nel l’allegato.
+zioni sono indicate nell’allegato.
 2 I dati che, secondo l’ordinanza del 30 giugno 19939 sul registro delle imprese e
 
 degli stabilimenti, sono necessari per l’aggiornamento di tale registro possono essere
@@ -664,8 +664,8 @@ Disposizioni speciali:
 
 Nuovo testo giusta il n. I dell'O del 19 ago. 2009, in vigore dal 1° set. 2009
 (RU 2009 3967). Aggiornato dal n. I dell'O del 14 apr. 2010 (RU 2010 1647), dal n. II
-dell'O del 18 ago. 2010 (RU 2010 3875) e dal n. I dell'O del 24 ago. 2011, in vigore
-dal 1° ott. 2011 (RU 2011 4035).
+dell'O del 18 ago. 2010 (RU 2010 3875), dai n. I delle O del 24 ago. 2011 (RU 2011
+4035) e del 12 ott. 2011, in vigore dal 1° gen. 2012 (RU 2011 4921).
 
 9
 
@@ -3164,7 +3164,7 @@ Disposizioni speciali:
 
 Esecuzione di rilevazioni statistiche federali
 
-50. Statistica degli incidenti della circolazione stradale
+50. Incidenti della circolazione stradale
 Organo di rilevazione:
 
 Ufficio federale delle strade
@@ -3180,7 +3180,8 @@ Rilevazione totale
 
 Fonte dei dati:
 
-Servizi di polizia cantonali e comunali
+Servizi di polizia cantonali e comunali,
+Centro danni DDPS
 
 Obbligo d’informare:
 
@@ -3196,13 +3197,13 @@ Permanente
 
 Partecipanti all’esecuzione:
 
-Cantoni, Comuni
+Cantoni, Comuni, polizia militare
 
 Disposizioni speciali:
 
 Conformemente all’ordinanza
 del 14 aprile 2010 sul registro degli
-incidenti stradali (ORIS; RS 741.57)
+incidenti stradali (ORIStr; RS 741.57)
 
 61
 
