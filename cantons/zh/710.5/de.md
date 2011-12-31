@@ -3,614 +3,143 @@ jurisdiction: "ZH"
 number: "710.5"
 title: "Einführungsverordnung über die Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2001-12-01"
-source: "https://www.lexfind.ch/tolv/127356/de"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/710.5-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22751"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Einführungsverordnung über die Umweltverträglichkeitsprüfung
-
-710.5
-
-Einführungsverordnung
-über die Umweltverträglichkeitsprüfung
-(vom 16. April 1997)1
-Der Regierungsrat beschliesst:
-
-I. Allgemeines
-§ 1. Die Koordinationstelle beurteilt die Berichte über die Um- Aufgaben der
-weltverträglichkeit gemäss Art. 9 Abs. 5 des Umweltschutzgesetzes Koordinationsfür
-(USG)14 und beantragt der für den Entscheid zuständigen Behörde die stelle
-Umweltschutz
-zu treffenden Massnahmen. Sie führt zu diesem Zweck Mitberichts- bei der
-verfahren bei den Umweltschutzfachstellen durch und erstellt über das Baudirektion
-Ergebnis einen zusammenfassenden Schlussbericht. Dabei ist sie nicht
-an die Mitberichte gebunden und kann eigene Anträge stellen.21
-Bevor die Koordinationsstelle das Mitberichtsverfahren bei den
-Umweltschutzfachstellen einleitet, prüft sie die eingereichten Unterlagen summarisch auf Vollständigkeit. Die einbezogenen Stellen prüfen ohne Verzug, ob ihnen wesentliche Unterlagen fehlen. Die Nachforderung solcher Unterlagen erfolgt über die Koordinationsstelle.21
-Soweit erforderlich, holt die Koordinationsstelle die Stellungnahme des Bundesamtes für Umwelt, Wald und Landschaft (BUWAL)
-ein.
-Wird der Kanton zu einem UVP-pflichtigen Vorhaben angehört,
-über das eine Behörde des Bundes entscheidet, nimmt die Koordinationsstelle zuhanden der für die Anhörung zuständigen kantonalen
-Instanz eine Beurteilung vor.
-§ 2. Ist das baurechtliche Verfahren massgeblich, legt die örtliche Aufgaben der
-Baubehörde den Bericht über die Voruntersuchung und das Pflichten- Baubehörden
-heft sowie die Hauptuntersuchung zusammen mit den erforderlichen
-Unterlagen über das Vorhaben der Koordinationsstelle zur Beurteilung und Antragstellung vor.
-§ 3. Sind die Baubehörden der Städte Zürich und Winterthur für Aufgaben der
-den Entscheid zuständig, erfolgen Beurteilung und Antragstellung Baubehörden
-Städte
-gemäss Art. 9 Abs. 5 USG14 durch die Umweltschutzfachstellen dieser der
-Zürich und
-Städte.
-Winterthur
-
-1. 4. 02 - 36
-
-1
-
-710.5
-
-Einführungsverordnung über die Umweltverträglichkeitsprüfung
-
-Die Städte orientieren die Baudirektion spätestens gleichzeitig mit
-der Zustellung ihrer Entscheide an den Gesuchsteller über das Ergebnis der Beurteilung und Prüfung.
-Behandlungsfristen
-
-§ 4. Die Umweltschutzfachstellen beurteilen Voruntersuchungen
-und Pflichtenhefte innerhalb von zwei Monaten, Hauptuntersuchungen innerhalb von drei Monaten nach Einreichung der vollständigen
-Unterlagen.
-Die Koordinationsstelle setzt den ins Mitberichtsverfahren einbezogenen Fachstellen Bearbeitungsfristen; sie stellt eine rasche Abwicklung des Verfahrens sicher.
-
-Massgebliche
-Verfahren
-
-§ 5. Die auf Grund der Verordnung über die Umweltverträglichkeitsprüfung (UVPV)15 im kantonalen Recht zu bezeichnenden massgeblichen Verfahren werden im Anhang aufgeführt.
-
-II. Besonderes
-Plangenehmigungsverfahren
-nach Arbeitsgesetz
-
-§ 6. Erfordert das Verfahren nach Art. 7 und 8 Arbeitsgesetz18
-keine Plangenehmigung, ist das baurechtliche Bewilligungsverfahren
-massgeblich.
-
-Bauten und
-Anlagen
-ausserhalb
-von Bauzonen
-
-§ 7. Liegen Bauten und Anlagen, für die eine Umweltverträglichkeitsprüfung durchzuführen ist, ganz oder teilweise ausserhalb von
-Bauzonen, ist das Ausnahmebewilligungsverfahren der Baudirektion
-massgeblich. Bei Anlagen gemäss Anhang Ziffern 11.2, 11.3, 13.2, 13.3,
-13.4, 21.3, 30.2, 30.3, 30.4, 40.9, 80.1 und 80.2 gilt das dort vorgesehene
-Verfahren.
-
-Gestaltungspläne
-
-§ 8. Ist für die Errichtung einer UVP-pflichtigen Anlage ein Gestaltungsplan gemäss Planungs- und Baugesetz (PBG)3 erforderlich
-und kann die Umweltverträglichkeit in diesem Verfahren umfassend
-geprüft werden, ist das Verfahren zur Festsetzung des Gestaltungsplans massgeblich.
-Die Berichte und Unterlagen gemäss § 2 werden den zur Beurteilung und Antragstellung zuständigen Umweltschutzfachstellen rechtzeitig vor der öffentlichen Auflage des Gestaltungsplanentwurfs nach
-§ 7 PBG3 vorgelegt.
-Ist die Umweltverträglichkeitsprüfung im Gestaltungsplanverfahren nicht möglich, entscheidet die zuständige Umweltschutzfachstelle,
-ob mit dem Entwurf des Gestaltungsplans bereits die Voruntersuchung gemäss Art. 8 UVPV15 vorzulegen ist.
-
-2
-
-Einführungsverordnung über die Umweltverträglichkeitsprüfung
-
-710.5
-
-§ 9. Für die im Anhang unter Ziffern 21.5, 21.6, 22.3, 22.4, 40.3, Sonder40.7, 40.8 und 70 genannten Anlagen mit Standort in den Städten regelungen
-bestimmte
-Zürich und Winterthur ist das baurechtliche Verfahren massgeblich. für
-Anlagen
-Für die im Anhang unter Ziffern 11.2 und 11.3 aufgeführten
-Strassen von überkommunaler Bedeutung in den Städten Zürich und
-Winterthur ist das Projektfestsetzungsverfahren gemäss § 45 des Strassengesetzes massgeblich.
-§ 10. Diese Verordnung tritt am 1. Juli 1997 in Kraft. Auf den Inkrafttreten
-gleichen Zeitpunkt werden die Einführungsbestimmungen für die
-Durchführung der Umweltverträglichkeitsprüfung vom 12. April 1989
-aufgehoben.
-
-1
-
-OS 54, 133.
-230.
-3 700.1.
-4 700.6.
-5 711.1.
-6 711.11.
-7 722.1.
-8 724.11.
-9 747.1.
-10 910.1.
-11 921.1.
-12 SR 721.80.
-13 SR 747.201.
-14 SR 814.01.
-15 SR 814.011.
-16 SR 814.20.
-17 SR 814.912.
-18 SR 822.11.
-19 Im massgeblichen Verfahren ist auch das Bundesamt für Umwelt, Wald und
-Landschaft anzuhören.
-20 Eingefügt durch RRB vom 7. November 2001 (OS 56, 817). In Kraft seit
-1. Dezember 2001.
-21 Fassung gemäss RRB vom 7. November 2001 (OS 56, 817). In Kraft seit
-1. Dezember 2001.
-2
-
-1. 4. 02 - 36
-
-3
-
-710.5
-
-Einführungsverordnung über die Umweltverträglichkeitsprüfung
-
-Anhang
-Anlagetyp
-
-Massgebliches Verfahren
-
-11.219 Hauptstrassen, die mit Bundes- Strassenrechtliches Genehmigungshilfe ausgebaut werden
-verfahren vor dem Regierungsrat
-(§ 16 Strassengesetz7)
-11.3 Andere Hochleistungs- und
-Strassenrechtliches GenehmigungsHauptverkehrsstrassen
-verfahren vor dem Regierungsrat
-(§ 16 Strassengesetz7)
-11.4 Parkhäuser und -plätze für
-Baurechtliches Bewilligungsverfahren
-mehr als 300 Motorwagen
-der kommunalen Behörde
-(§§ 309 ff. und 318 ff. Planungsund Baugesetz3)
-13.2 Industriehafen mit ortsfesten
-Wassergesetzliches KonzessionsLade- und Entladeeinrichtungen oder Bewilligungsverfahren
-vor der Baudirektion
-(§§ 18, 36 ff. und 75 f. Wasserwirtschaftsgesetz8)
-13.3 Bootshafen mit mehr als
-Wassergesetzliches Konzessions100 Bootsplätzen
-oder Bewilligungsverfahren
-vor der Baudirektion
-(§§ 18, 36 ff. und 75 f. Wasserwirtschaftsgesetz8 oder für
-entsprechende Anlagen an Land
-§ 18 Wasserwirtschaftsgesetz8)
-13.4 Schaffung von Wasserstrassen
-2. Stufe: Bewilligungs- oder Konzessionsverfahren vor dem Regierungsrat
-(Art. 3 und 8 Binnenschifffahrtsgesetz13
-sowie §§ 3 f. EG zum Binnenschifffahrtsgesetz9 / §§ 18, 36 ff.
-Wasserwirtschaftsgesetz8)
-21.219 Thermische Anlagen zur
-Lufthygienische Bewilligung der BauEnergieerzeugung mit einer
-direktion im baurechtlichen BewilliFeuerleistung von mehr als
-gungsverfahren, bei Standort in den
-100 MWth
-Städten Zürich und Winterthur im
-baurechtlichen Bewilligungsverfahren
-(§§ 309 ff. und 318 ff. Planungs- und
-Baugesetz3; Anh. Nr. 1.2.1 BBV I4)
-21.319 Speicher- und Laufkraftwerke 2. Stufe: Plangenehmigung gemäss
-sowie Pumpspeicherwerke mit Wasserrechtsgesetz und wassergesetzmehr als 3 MW
-liches Konzessionsverfahren vor dem
-Regierungsrat
-(Art. 21 WRG12 oder §§ 36 ff. und
-65 ff. Wasserwirtschaftsgesetz8)
-
-4
-
-Einführungsverordnung über die Umweltverträglichkeitsprüfung
-21.4
-
-21.5
-
-Anlagen zur Nutzung der
-Erdwärme (einschliesslich
-der Wärme von Grundwasser)
-mit mehr als 5 MWth
-Gaswerke, Kokereien. Kohleverflüssigungsanlagen
-
-710.5
-
-Gewässerschutzrechtliches Bewilligungsverfahren vor der Baudirektion
-(§ 8 EG GSchG5)
-
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-21.619 Erdölraffinerien
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-21.7 Anlagen zur Gewinnung
-Konzessionsverfahren vor dem
-von Erdöl, Erdgas oder Kohle
-Regierungsrat auf Grund des
-Bergwerkregals
-(§ 148 EG ZGB2)
-22.3 Lager für Gas-, Brennstoff und Brenn- und Treibstofflager: GewässerTreibstoff, die bei Normalschutzrechtliches Bewilligungsverfahbedingungen mehr als
-ren vor der Baudirektion
-(§ 8 EG GSchG5; § 2, lit. h
-50 000 m3 Gas bzw. 5000 m3
-Flüssigkeit enthalten
-Verordnung zum EG GSchG6)
-Gaslager:
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-22.4 Kohlenlager mit mehr als
-Plangenehmigungsverfahren
-50 000 m3 Lagerkapazität
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-30.1 Werke zur Regulierung des
-Wassergesetzliches Konzessions-,
-Wasserstandes oder des
-Bewilligungs- oder ProjektgenehmiAbflusses von natürlichen Seen gungsverfahren vor dem Regierungsvon mehr als 0,5 km2 mittlerer rat oder der Baudirektion
-Seeoberfläche einschliesslich
-(§§ 18, 36 ff. Wasserwirtschaftsgesetz8)
-Betriebsvorschriften
-30.2 Wasserbauliche Massnahmen
-Wassergesetzliches Projektgenehmiwie: Verbauungen, Eindämgungsverfahren vor dem Regierungsmungen, Korrektionen,
-rat
-Geschiebe- und Hochwasser(§§ 18 ff. bzw. §§ 36 ff. Wasserwirtrückhalteanlagen im Kostenschaftsgesetz8)
-voranschlag von mehr als
-15 Mio. Franken
-30.3 Schüttungen in Seen von mehr Wassergesetzliches Konzessionsverfahren vor der Baudirektion
-als 10 000 m3
-(§§ 18 ff., 36 ff. und 75 f. Wasserwirtschaftsgesetz8)
-
-1. 4. 02 - 36
-
-5
-
-710.5
-30.4
-
-40.3
-
-40.4
-
-Einführungsverordnung über die Umweltverträglichkeitsprüfung
-
-Ausbeutung von Kies, Sand
-und anderem Material aus
-Gewässern von mehr als
-50 000 m3 pro Jahr (ohne einmalige Entnahme aus Gründen
-der Hochwassersicherheit)
-Autoshredder-Anlagen
-
-Wassergesetzliches Konzessionsverfahren vor der Baudirektion
-(§§ 36 ff. und 75 ff. Wasserwirtschaftsgesetz8)
-
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-Gestaltungsplanfestsetzung
-der Baudirektion
-(§ 44 a Planungs- und Baugesetz3)
-Gestaltungsplanfestsetzung
-der Baudirektion
-(§ 44 a Planungs- und Baugesetz3)
-Gestaltungsplanfestsetzung
-der Baudirektion
-(§ 44 a Planungs- und Baugesetz3)
-Abfallverbrennungsanlagen:
-Lufthygienische Bewilligung der Baudirektion im baurechtlichen Bewilligungsverfahren mit Ausnahme der
-Städte Zürich und Winterthur
-(§§ 309 ff. und 318 ff. Planungs- und
-Baugesetz3; BVV Anh. Nr. 1.2.14)
-Anlagen zum Sortieren, Behandeln
-und Verwerten: Plangenehmigungsverfahren der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-
-40.5
-
-Inertstoffdeponien mit einem
-Deponievolumen von mehr
-als 500 000 m3
-Reaktordeponien
-
-40.6
-
-Reststoffdeponien
-
-40.7
-
-Anlagen zum Sortieren,
-Behandeln, Verwerten oder
-Verbrennen von Abfällen mit
-einer Behandlungskapazität
-von mehr als 1000 t pro Jahr
-
-40.8
-
-Zwischenlager für mehr als
-1000 t flüssige oder mehr als
-5000 t feste oder schlammförmige Sonderabfälle
-Abwasserreinigungsanlagen
-Gewässerschutzrechtliches Bewillifür eine Kapazität von mehr als gungsverfahren beim Amt
-20 000 Einwohnergleichwerten für Gewässerschutz und Wasserbau
-der Baudirektion
-(Art. 15 GSchG16, §§ 8 und 20 EG
-GSchG5)
-300-m-Schiessanlagen
-Baurechtliches Bewilligungsverfahren
-mit mehr als 15 Scheiben
-der kommunalen Behörde
-(§§ 309 ff. und 318 ff. Planungs- und
-Baugesetz3)
-
-40.9
-
-50.5
-
-6
-
-Einführungsverordnung über die Umweltverträglichkeitsprüfung
-60.2
-
-Pistenanlagen für motorsportliche Veranstaltungen
-
-60.3
-
-710.5
-
-Baurechtliches Bewilligungsverfahren
-der kommunalen Behörde
-(§§ 309 ff. und 318 ff. Planungs- und
-Baugesetz3)
-Baurechtliches Bewilligungsverfahren
-der kommunalen Behörde
-(§§ 309 ff. und 318 ff. Planungs- und
-Baugesetz3)
-
-Skipisten mit Terrainveränderungen von mehr als 2000 m2,
-die nicht im Verfahren über
-Luftseilbahnen oder Skilifte
-beurteilt worden sind
-60.4 Beschneiungsanlagen, sofern
-Baurechtliches Bewilligungsverfahren
-die beschneite Fläche über 5 ha der kommunalen Behörde
-beträgt
-(§§ 309 ff. und 318 ff. Planungs- und
-Baugesetz3)
-60.5 Sportstadien mit ortsfesten
-Baurechtliches Bewilligungsverfahren
-Tribünenanlagen für mehr
-der kommunalen Behörde
-als 20 000 Zuschauer
-(§§ 309 ff. und 318 ff. Planungs- und
-Baugesetz3)
-60.6 Vergnügungsparks mit einer
-Baurechtliches Bewilligungsverfahren
-Fläche von mehr als 75 000 m2 der kommunalen Behörde
-oder für eine Kapazität von
-(§§ 309 ff. und 318 ff. Planungs- und
-mehr als 4000 Besuchern
-Baugesetz3)
-pro Tag
-60.7 Golfplätze mit 9 und mehr
-Gestaltungsplanverfahren
-Löchern
-vor der zuständigen Behörde
-(§§ 83 ff. Planungs- und Baugesetz3)
-70.119 Aluminiumhütten
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-70.2 Stahlwerke
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-70.3 Buntmetallwerke
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-70.4 Anlagen zur Aufbereitung
-Plangenehmigungsverfahren
-und Verhüttung von Schrott
-der Volkswirtschaftsdirektion
-und Altmetallen
-(Art. 7 und 8 Arbeitsgesetz18)
-70.5 Anlagen zur Synthese von
-Plangenehmigungsverfahren
-chemischen Produkten mit
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-mehr als 5000 m2 Betriebsfläche oder einer Produktionskapazität von mehr als 1000 t
-pro Jahr
-
-1. 4. 02 - 36
-
-7
-
-710.5
-70.6
-
-70.7
-
-70.8
-
-Einführungsverordnung über die Umweltverträglichkeitsprüfung
-
-Anlagen für die Verarbeitung
-von chemischen Produkten
-mit mehr als 5000 m2 Betriebsfläche oder einer Produktionskapazität von mehr als 10 000 t
-pro Jahr
-Chemikalienlager mit einer
-Lagerkapazität von mehr als
-1000 t
-Sprengstoff- und Munitionsfabriken
-
-70.9
-
-Schlächtereien und fleischverarbeitende Betriebe mit
-einer Produktionskapazität
-von mehr als 5000 t im Jahr
-70.10 Zementfabriken
-
-70.11 Glashütten mit einer
-Produktionskapazität von
-mehr als 30 000 t im Jahr
-70.12 Zellstoff-(Zellulose-)Fabriken
-mit einer Produktionskapazität
-von mehr als 50 000 t im Jahr
-70.13 Betriebe zur Gewinnung und
-Verarbeitung von Asbest und
-asbesthaltigen Materialien
-70.14 Spanplattenwerke
-
-70.15 Weitere Anlagen, deren Rohgasmassenstrom (bei Ausfall
-der Rauchgasreinigung) im
-Volllastbetrieb die Emissionsbegrenzungen der Luftreinhalte-Verordnung
-a) für Stoffe nach Anhang 1
-Ziffer 5 um mehr als das
-20fache oder
-b) für andere Stoffe nach
-Anhang 1 um mehr als das
-100fache überschreitet
-
-8
-
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
-
-Einführungsverordnung über die Umweltverträglichkeitsprüfung
-80.1
-
-80.2
-
-80.3
-
-80.4
-
-80.5
-
-710.5
-
-Gesamtmeliorationen, d. h.
-Projektgenehmigungsverfahren
-Güterzusammenlegungen von
-und Staatsbeitragszusicherung
-mehr als 400 ha oder mit kultur- durch den Regierungsrat
-technischen Massnahmen, wie (§§ 86 ff. Landwirtschaftsgesetz10)
-Bewässerungen und Entwässerungen von Kulturland von
-mehr als 20 ha oder mit Terrainveränderungen von mehr als
-5 ha, sowie generelle landwirtschaftliche Gesamterschliessungsprojekte von mehr
-als 400 ha
-Generelle WaldzusammenProjektgenehmigungsverfahren
-legungsprojekte und generelle und Staatsbeitragszusicherung
-forstliche Erschliessungsdurch den Regierungsrat
-projekte von mehr als 400 ha
-(§ 53 a Forstgesetz11 in Verbindung
-(gemäss Perimeter der Vormit §§ 86 ff. Landwirtschaftsgesetz10)
-studie)
-Kies- und Sandgruben. SteinGestaltungsplanfestsetzung
-brüche und andere, nicht der
-der Baudirektion nach § 44 a
-Energiegewinnung dienende
-Planungs- und Baugesetz3
-Materialentnahmen aus dem
-Boden mit einem abbaubaren
-Gesamtvolumen von mehr als
-300 000 m3
-Anlagen für die Haltung
-Baurechtliches Bewilligungsverfahren
-landwirtschaftlicher Nutztiere
-der kommunalen Behörde
-mit mehr als
-(§§ 309 ff. und 318 ff. Planungs- und
-– 125 Plätzen für Grossvieh
-Baugesetz3)
-(ausgenommen Alpställe)
-oder
-– 100 Plätzen für Mastkälber
-oder
-– 75 Plätzen für Mutterschweine oder
-– 500 Plätzen für Mastschweine
-oder
-– 6000 Plätzen für Legehennen
-oder
-– 6000 Plätzen für Mastpoulets
-oder
-– 1500 Masttruten
-Einkaufszentren mit mehr als
-Baurechtliches Bewilligungsverfahren
-der kommunalen Behörde
-5000 m2 Verkaufsfläche
-(§§ 309 ff. und 318 ff. Planungs- und
-Baugesetz3)
-
-1. 4. 02 - 36
-
-9
-
-710.5
-80.6
-
-80.7
-
-Einführungsverordnung über die Umweltverträglichkeitsprüfung
-
-Güterumschlagsplätze und
-Verteilzentren mit mehr als
-20 000 m2 Lagerfläche
-
-Ortsfeste Funkanlagen
-(nur Sendeeinrichtungen)
-mit 500 kW oder mehr Senderleistung
-80.820 Betriebe, in denen mit gentechnisch veränderten oder
-pathogenen Organismen eine
-Tätigkeit der Klasse 3 oder 4
-nach Einschliessungsverordnung vom 25. August 199917
-durchgeführt werden soll
-
-10
-
-Baurechtliches Bewilligungsverfahren
-der kommunalen Behörde
-(§§ 309 ff. und 318 ff. Planungs- und
-Baugesetz3)
-Baurechtliches Bewilligungsverfahren
-der kommunalen Behörde
-(§§ 309 ff. und 318 ff. Planungs- und
-Baugesetz3)
-Plangenehmigungsverfahren
-der Volkswirtschaftsdirektion
-(Art. 7 und 8 Arbeitsgesetz18)
+Einführungsverordnung über die Umweltverträglichkeitsprüfung (EV UVP)
+
+(vom 5. Oktober 2011)[^1][^2]
+
+Der Regierungsrat,
+
+gestützt auf Art. 5 Abs. 3, 12a Abs. 1 und 12b Abs. 1 der Verordnung vom 19. Oktober 1988 über die Umweltverträglichkeitsprüfung (UVPV)<sup>12</sup>,
+
+beschliesst:
+
+###### § 1 Massgebliches Verfahren für die UVP
+
+<sup>1</sup> Ist das für die Durchführung einer Umweltverträglichkeitsprüfung massgebliche Verfahren gemäss Art. 5 Abs. 3 UVPV durch das kantonale Recht zu bezeichnen, bestimmt es sich nach dem Anhang zur vorliegenden Verordnung.
+
+<sup>2</sup> Ist für die Errichtung einer UVP-pflichtigen Anlage jedoch ein Gestaltungsplan oder sind Sonderbauvorschriften gemäss Planungs- und Baugesetz vom 7. September 1975[^3] erforderlich, wird die Umweltverträglichkeitsprüfung im Rahmen dieses Planungsverfahrens durchgeführt.
+
+<sup>3</sup> Können die massgeblichen Umweltaspekte im Planungsverfahren nicht umfassend geprüft werden, wird eine mehrstufige Prüfung durchgeführt. Die erste Prüfung erfolgt im Planungsverfahren.
+
+###### § 2 Koordinationsstelle für Umweltschutz
+
+Die Koordinationsstelle für Umweltschutz der Baudirektion (KofU) ist die kantonale Umweltschutzfachstelle im Sinne der UVPV, soweit diese Verordnung keine abweichende Regelung trifft.
+
+###### § 3 Beurteilung nach Art. 13 UVPV
+
+<sup>1</sup> Hat die KofU gemäss Art. 13 Abs. 3 UVPV eine Anlage zu beurteilen, prüft sie summarisch, ob die eingereichten Unterlagen vollständig sind.
+
+<sup>2</sup> Sie lädt die von der UVP betroffenen kantonalen Fachstellen zu einem Mitbericht über die Anlage ein. Sie setzt ihnen hierzu Frist an.
+
+<sup>3</sup> Die Fachstellen teilen der KofU ohne Verzug mit, wenn sie weitere Unterlagen benötigen. Diese werden durch die KofU in der Regel innert dreier Wochen seit Eingang der zunächst eingereichten Unterlagen eingefordert.
+
+<sup>4</sup> Die Fachstellen beurteilen, ob die geplante Anlage den Vorschriften über den Umweltschutz ihres Zuständigkeitsbereichs entspricht. Sie können Auflagen und Bedingungen beantragen.
+
+<sup>5</sup> Auf der Grundlage der Mitberichte der Fachstellen nimmt die KofU die Beurteilung nach Art. 13 Abs. 4 UVPV vor und beantragt der für den Entscheid zuständigen Behörde Auflagen und Bedingungen. In begründeten Fällen kann sie dabei von den Mitberichten und Anträgen der Fachstellen abweichen und eigene Auflagen und Bedingungen beantragen.
+
+###### § 4 Stellungnahmen zu Vorhaben des Bundes
+
+Wird der Kanton zu einem UVP-pflichtigen Vorhaben angehört, über das eine Behörde des Bundes entscheidet, beurteilt die KofU das Vorhaben zuhanden der Amtsstelle, welche die kantonale Stellungnahme vorbereitet.
+
+###### § 5 Delegation an städtische Umweltschutzfachstellen
+
+<sup>1</sup> Ist die Stadt Zürich oder die Stadt Winterthur für den Entscheid über eine UVP-pflichtige Anlage zuständig, erfolgt die Beurteilung und Antragstellung nach Art. 13 UVPV durch die städtische Umweltschutzfachstelle.
+
+<sup>2</sup> Die Städte orientieren die KofU zu Beginn des Verfahrens über die Durchführung der UVP und teilen ihr das Ergebnis der Beurteilung und Prüfung spätestens zum Zeitpunkt der Zustellung ihrer Entscheide an die Gesuchstellenden mit.
+
+###### § 6 Behandlungsfristen
+
+Die KofU und die Umweltschutzfachstellen der Städte Zürich und Winterthur nehmen zu Voruntersuchung und Pflichtenheft innert zweier Monate und zum Umweltverträglichkeitsbericht innert dreier Monate nach Einreichung der vollständigen Unterlagen Stellung.
+
+###### § 7 Rechnungstellung
+
+Die KofU oder die städtischen Umweltschutzfachstellen stellen den Gesuchstellenden die Kosten in Rechnung, die ihnen und den Fachstellen bei der Beurteilung nach Art. 13 UVPV entstanden sind.
+
+# Anhang
+
+Bezeichnung der für die UVP massgeblichen Verfahren (§ 1 Abs. 1)
+
+| **Nr.** | **Anlagetyp** | **Massgebliches Verfahren** |
+|---|---|---|
+| **11.2**<sup>**15**</sup> | Hauptstrassen, die mit Bundeshilfe ausgebaut werden (Art. 12 Treibstoffzollgesetz vom 22. März<br>1985<sup>10</sup>) | Strassenrechtliches Genehmigungsverfahren des Regierungsrates (§ 15<br>Strassengesetz<sup>[^4]</sup>) bzw. des Stadtrats<br>(§ 45 Strassengesetz) |
+| **11.3** | Andere Hochleistungs- und Hauptverkehrsstrassen<br>(HLS und HVS) | Strassenrechtliches Genehmigungsverfahren des Regierungsrates (§ 15<br>Strassengesetz<sup>[^4]</sup>) bzw. des Stadtrats<br>(§ 45 Strassengesetz) |
+| **11.4** | Parkhäuser und -plätze für mehr als 500 Motorwagen | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **13.2** | Industriehafen mit ortsfesten Lade- und Entladeeinrichtungen | Wassergesetzliches Konzessions- oder<br>Bewilligungsverfahren der Baudirektion<br>(§§ 18, 36 ff. und 75 f. Wasserwirtschaftsgesetz<sup>[^5]</sup>) |
+| **13.3** | Bootshafen mit mehr als 100 Bootsplätzen in Seen<br>oder mehr als 50 Bootsplätzen in Fliessgewässern | Wassergesetzliches Konzessions- oder<br>Bewilligungsverfahren der Baudirektion<br>(§§ 18, 36 ff. und 75 f. Wasserwirtschaftsgesetz<sup>[^5]</sup>) |
+| **13.4** | Schaffung von Wasserstrassen | 2. Stufe: Bewilligungs- oder<br>Konzessionsverfahren des Regierungsrates (Art. 3 und 8 Binnenschifffahrtsgesetz<sup>11</sup> sowie §§ 3 f. EG zum<br>Binnenschifffahrtsgesetz<sup>[^6]</sup> / §§ 18, 36 ff.<br>Wasserwirtschaftsgesetz<sup>[^5]</sup>) |
+| **21.2**<sup>**15**</sup> | Anlagen zur thermischen Energieerzeugung mit einer<br>Feuerungswärmeleistung oder einer pyrolytischen<br>Leistung von<br>– mehr als 100 MWth bei fossilen Energieträgern<br>– mehr als 20 MWth bei erneuerbaren<br>Energieträgern<br>– mehr als 20 MWth bei kombinierten<br>Energieträgern (fossil und erneuerbar) | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **21.2 a** | Vergärungsanlagen mit einer Behandlungskapazität<br>von mehr als 5000 t Substrat (Frischsubstanz)<br>pro Jahr | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+
+| **21.3**<sup>**15**</sup> | Speicher- und Laufkraftwerke sowie Pumpspeicherwerke mit einer installierten Leistung<br>von mehr als 3 MW | 2. Stufe: Plangenehmigung gemäss<br>Wasserrechtsgesetz und wassergesetzliches Konzessionsverfahren des<br>Regierungsrates (Art. 21 Wasserrechtsgesetz<sup>[^7]</sup> oder §§ 36 ff. und 65 ff.<br>Wasserwirtschaftsgesetz<sup>[^5]</sup>) |
+|---|---|---|
+| **21.4** | Anlagen zur Nutzung der Erdwärme (einschliesslich<br>der Wärme von Grundwasser) mit mehr als 5 MWth | Anlagen ohne Wärmenutzung aus<br>Grundwasser (geschlossene Systeme):<br>Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>)<br>Anlagen mit Wärmenutzung aus<br>Grundwasser (offene Systeme):<br>Wassergesetzliches Konzessionsverfahren der Baudirektion (§§ 36 ff., 70<br>und 73 Wasserwirtschaftsgesetz<sup>[^5]</sup>) |
+| **21.6**<sup>**15**</sup> | Erdölraffinerien | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **21.7** | Anlagen zur Gewinnung von Erdöl, Erdgas oder Kohle | Konzessionsverfahren des<br>Regierungsrates aufgrund des Bergwerkregals (§ 148 Einführungsgesetz<br>zum Schweizerischen Zivilgesetzbuch<sup>[^8]</sup>) |
+| **21.8** | Anlagen zur Nutzung der Windenergie mit einer<br>installierten Leistung von mehr als 5 MW | Gestaltungsplanverfahren der<br>zuständigen Behörde (§§ 83 ff.<br>Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **21.9** | Fotovoltaikanlagen mit einer installierten Leistung von<br>mehr als 5 MW, die nicht an Gebäuden angebracht<br>sind | Gestaltungsplanverfahren der<br>zuständigen Behörde (§§ 83 ff.<br>Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **22.3** | Lager für Gas, Brennstoff und Treibstoff, die bei<br>Normalbedingungen mehr als 50 000 m³ Gas bzw.<br>5000 m³ Flüssigkeit enthalten | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **30.1** | Werke zur Regulierung des Wasserstandes oder des<br>Abflusses von natürlichen Seen von mehr als 3 km²<br>mittlerer Seeoberfläche einschliesslich Betriebsvorschriften | Wassergesetzliches Konzessions-,<br>Bewilligungs- oder Projektgenehmigungsverfahren des<br>Regierungsrates oder der Baudirektion<br>(§§ 18, 36 ff. Wasserwirtschaftsgesetz<sup>[^5]</sup>) |
+| **30.2** | Wasserbauliche Massnahmen wie: Verbauungen,<br>Eindämmungen, Korrektionen, Geschiebe- und<br>Hochwasserrückhalteanlagen im Kostenvoranschlag<br>von mehr als 10 Mio. Franken | Wassergesetzliches Projektgenehmigungsverfahren des<br>Regierungsrates (§§ 18, 36 ff.<br>Wasserwirtschaftsgesetz<sup>[^5]</sup>) |
+
+| **30.3** | Schüttungen in Seen von mehr als 10 000 m³ | Wassergesetzliches Konzessionsverfahren der Baudirektion (§§ 18, 36 ff.<br>und 75 f. Wasserwirtschaftsgesetz<sup>[^5]</sup>) |
+|---|---|---|
+| **30.4** | Ausbeutung von Kies, Sand und anderem Material<br>aus Gewässern von mehr als 50 000 m³ pro Jahr<br>(ohne einmalige Entnahme aus Gründen der<br>Hochwassersicherheit) | Wassergesetzliches Konzessionsverfahren der Baudirektion (§§ 36 ff. und<br>75 ff. Wasserwirtschaftsgesetz<sup>[^5]</sup>) |
+| **40.4** | Inertstoffdeponien mit einem Deponievolumen von<br>mehr als 500 000 m³ | Gestaltungsplanfestsetzung der<br>Baudirektion (§ 44 a Planungs- und<br>Baugesetz<sup>[^3]</sup>) |
+| **40.5** | Reaktordeponien | Gestaltungsplanfestsetzung der<br>Baudirektion (§ 44 a Planungs- und<br>Baugesetz<sup>[^3]</sup>) |
+| **40.6** | Reststoffdeponien | Gestaltungsplanfestsetzung der<br>Baudirektion (§ 44 a Planungs- und<br>Baugesetz<sup>[^3]</sup>) |
+| **40.7** | Abfallanlagen:<br>a. Anlagen für die Trennung oder mechanische<br>Behandlung von mehr als 10 000 t Abfällen<br>pro Jahr<br>b. Anlagen für die biologische Behandlung von<br>mehr als 5000 t Abfällen pro Jahr<br>c. Anlagen für die thermische oder chemische<br>Behandlung von mehr als 1000 t Abfällen<br>pro Jahr | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **40.8** | Zwischenlager für mehr als 5000 t Sonderabfälle | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **40.9** | Abwasserreinigungsanlagen für eine Kapazität von<br>mehr als 20 000 Einwohnergleichwerten | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **60.2** | Skilifte zur Erschliessung neuer Geländekammern<br>oder für den Zusammenschluss von Schneesport-<br>gebieten | Gestaltungsplanverfahren der<br>zuständigen Behörde (§§ 83 ff.<br>Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **60.3** | Terrainveränderungen von mehr als 5000 m² für<br>Schneesportanlagen | Gestaltungsplanverfahren der<br>zuständigen Behörde (§§ 83 ff.<br>Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **60.4** | Beschneiungsanlagen, sofern die beschneibare<br>Fläche über 50 000 m² beträgt | Gestaltungsplanverfahren der<br>zuständigen Behörde (§§ 83 ff.<br>Planungs- und Baugesetz<sup>[^3]</sup>) |
+
+| **60.5** | Sportstadien mit ortsfesten Tribünenanlagen für mehr<br>als 20 000 Zuschauer | Gestaltungsplanverfahren der<br>zuständigen Behörde (§§ 83 ff.<br>Planungs- und Baugesetz<sup>[^3]</sup>) |
+|---|---|---|
+| **60.6** | Vergnügungsparks mit einer Fläche von mehr<br>als 75 000 m² oder für eine Kapazität von mehr<br>als 4000 Besuchern pro Tag | Gestaltungsplanverfahren der<br>zuständigen Behörde (§§ 83 ff.<br>Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **60.7** | Golfplätze mit neun und mehr Löchern | Gestaltungsplanverfahren der<br>zuständigen Behörde (§§ 83 ff.<br>Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **60.8** | Pistenanlagen für motorsportliche Veranstaltungen | Gestaltungsplanverfahren der<br>zuständigen Behörde (§§ 83 ff.<br>Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.1**<sup>**15**</sup> | Aluminiumhütten | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.2** | Stahlwerke | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.3** | Buntmetallwerke | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.4** | Anlagen zur Aufbereitung und Verhüttung von Schrott<br>und Altmetallen | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.5** | Anlagen mit mehr als 5000 m² Betriebsfläche oder<br>einer Produktionskapazität von mehr als 1000 t pro<br>Jahr zur Synthese von chemischen Produkten | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.5 a** | Anlagen mit einer Produktionskapazität von mehr als<br>100 t pro Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.6** | Anlagen mit mehr als 5000 m² Betriebsfläche oder<br>einer Produktionskapazität von mehr als 10 000 t pro<br>Jahr für die Verarbeitung von chemischen Produkten<br>nach den Anlagetypen Nrn. 70.5 und 70.5 a | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.7** | Chemikalienlager mit einer Lagerkapazität von mehr<br>als 1000 t | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+
+| **70.8** | Sprengstoff- und Munitionsfabriken | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+|---|---|---|
+| **70.9** | Schlächtereien und fleischverarbeitende Betriebe<br>mit einer Produktionskapazität von mehr als 5000 t<br>im Jahr | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.10** | Zementfabriken | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.10 a** | Belagswerke mit einer Produktionskapazität von mehr<br>als 20 000 t pro Jahr | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.11** | Glashütten mit einer Produktionskapazität von mehr<br>als 30 000 t im Jahr | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.12** | Zellstoff-(Zellulose-)Fabriken mit einer<br>Produktionskapazität von mehr als 50 000 t im Jahr | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **70.14** | Spanplattenwerke | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **80.1** | Gesamtmeliorationen<br>a. Gesamtmeliorationen von mehr als 400 ha<br>b. Gesamtmeliorationen mit Bewässerungen oder<br>Entwässerungen von Kulturland<br>von mehr als 20 ha oder Terrainveränderungen<br>von mehr als 5 ha<br>c. Landwirtschaftliche Gesamterschliessungs-<br>projekte von mehr als 400 ha | Projektgenehmigungsverfahren und<br>Staatsbeitragszusicherung durch den<br>Regierungsrat (§§ 86 ff.<br>Landwirtschaftsgesetz<sup>[^9]</sup>) |
+| **80.2** | Forstliche Erschliessungsprojekte<br>von mehr als 400 ha | Projektgenehmigungsverfahren und<br>Staatsbeitragszusicherung durch den<br>Regierungsrat (§§ 86 ff.<br>Landwirtschaftsgesetz<sup>[^9]</sup>) |
+| **80.3** | Kies- und Sandgruben, Steinbrüche und andere nicht<br>der Energiegewinnung dienende Materialentnahmen<br>aus dem Boden mit einem abbaubaren Gesamtvolumen von mehr als 300 000 m³ | Gestaltungsplanfestsetzung der<br>Baudirektion (§ 44 a Planungs- und<br>Baugesetz<sup>[^3]</sup>) |
+
+| **80.4** | Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die Gesamtkapazität des Betriebs<br>125 Grossvieheinheiten (GVE) übersteigt. Ausgenommen sind Alpställe. Raufutter verzehrende<br>Tiere zählen nur mit dem halben GVE-Faktor gemäss<br>der Landwirtschaftlichen Begriffsverordnung,<br>LBV vom 7. Dezember 1998<sup>14</sup> | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+|---|---|---|
+| **80.5** | Einkaufszentren und Fachmärkte mit einer<br>Verkaufsfläche von mehr als 7500 m² | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **80.6** | Güterumschlagsplätze und Verteilzentren mit einer<br>Lagerfläche von mehr als 20 000 m² oder einem<br>Lagervolumen von mehr als 120 000 m³ | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **80.7** | Ortsfeste Funkanlagen (nur Sendeeinrichtungen) mit<br>500 kW oder mehr Senderleistung | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+| **80.8** | Betriebe, in denen mit gentechnisch veränderten<br>oder pathogenen Organismen eine Tätigkeit der<br>Klasse 3 oder 4 nach der Einschliessungsverordnung<br>vom 25. August 1999<sup>13</sup> durchgeführt werden soll | Baurechtliches Bewilligungsverfahren<br>der kommunalen Behörde (§§ 309 ff.<br>und 318 ff. Planungs- und Baugesetz<sup>[^3]</sup>) |
+
+[^1]: OS 66, 874; Begründung siehe ABl 2011, 2870.
+[^2]: Inkrafttreten: 1. Januar 2012.
+[^3]: LS 700.1.
+[^4]: LS 722.1.
+[^5]: LS 724.11.
+[^6]: LS 747.1.
+[^7]: SR 721.80. SR 725.116.2. SR 747.201. SR 814.011. SR 814.912. SR 910.91. Im massgeblichen Verfahren ist auch das Bundesamt für Umwelt anzuhören (Art. 12 Abs. 3 UVPV).
+[^8]: LS 230.
+[^9]: LS 910.1.
