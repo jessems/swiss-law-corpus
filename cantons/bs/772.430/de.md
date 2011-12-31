@@ -1,293 +1,156 @@
 ---
 jurisdiction: "BS"
 number: "772.430"
-title: "Gebührentarif der Industriellen Werke Basel für die Elektrische Energie"
+title: "Gebührentarif der Industriellen Werke Basel für die elektrische Energie"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/14637/de"
+version: "2012-01-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/772.430/versions/2638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3495"
-format: "pdf"
+format: "lexwork"
 ---
 
-Elektrische Energie: Gebührentarif
-
 772.430
 
-Gebührentarif der Industriellen Werke Basel für die
-Elektrische Energie 1)
-Vom 28. Juni 2010 (Stand 1. Januar 2011)
-Die Industriellen Werke Basel,
-gestützt auf das Gesetz über die Industriellen Werke Basel (IWBGesetz) vom 11. Februar 2009 2),
-beschliessen:
+Gebührentarif der Industriellen Werke Basel für die elektrische Energie[^1]
 
-I. Allgemeines
-§ 1.
+Vom 4. Juli 2011 (Stand 1. Januar 2012)
 
-Geltungsbereich
+Der Verwaltungsrat der IWB Industrielle Werke Basel,
 
-Dieser Gebührentarif regelt die Belieferung der Endverbraucherinnen und Endverbraucher durch die IWB mit elektrischer Energie.
-1
+gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. b des Gesetzes über die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar 2009[^2],
 
-§ 2.
+beschliesst:
 
-Grundsätze der Tarifgestaltung
+# I. Allgemeines
 
-Die Tarife für den Bezug von elektrischer Energie beinhalten keine
-Netznutzungsentgelte. Die Tarife für die Netznutzung sind in den Gebührentarifen betreffend Netznutzungsentgelte geregelt.
-2
-Die Tarife für den Bezug elektrischer Energie bestehen entweder
-aus Einfachtarifen in Rp./kWh oder aus nach Zeiten differenzierten
-Doppeltarifen (Normal- und Spartarif) in Rp./kWh.
-1
+###### § 1 Geltungsbereich
 
-§ 3.
+<sup>1</sup> Dieser Gebührentarif regelt die Belieferung der Endverbraucherinnen und Endverbraucher durch die IWB mit elektrischer Energie.
 
-Normal- und Spartarife
+###### § 2 Grundsätze der Tarifgestaltung
 
-Der Normaltarif wird von Montag bis Freitag von 06.00 Uhr bis
-20.00 Uhr angewendet, der Spartarif während der restlichen Zeit.
+<sup>1</sup> Die Tarife für den Bezug von elektrischer Energie beinhalten keine Netznutzungsentgelte. Die Tarife für die Netznutzung sind in den Gebührentarifen betreffend Netznutzungsentgelte geregelt.
 
-1
+<sup>2</sup> Die Tarife für den Bezug elektrischer Energie bestehen entweder aus Einfachtarifen in Rp./kWh oder aus nach Zeiten differenzierten Doppeltarifen (Normal- und Spartarif) in Rp./kWh.
 
-§ 4.
+###### § 3 Normal- und Spartarife
 
-Steuern und Abgaben
+<sup>1</sup> Der Normaltarif wird von Montag bis Freitag von 06.00 Uhr bis 20.00 Uhr angewendet, der Spartarif während der restlichen Zeit.
 
-Auf allen Tarifen und Preisen wird zusätzlich die Mehrwertsteuer erhoben.
-2
-Gemäss § 16 Energiegesetz vom 9. September 1998 erhebt der
-Kanton zusätzlich zu den Tarifen eine Förderabgabe.
+###### § 4 Steuern und Abgaben
 
-1
+<sup>1</sup> Auf allen Tarifen und Preisen wird zusätzlich die Mehrwertsteuer erhoben.
 
-1)
-2)
+<sup>2</sup> Gemäss § 16 Energiegesetz vom 9. September 1998 erhebt der Kanton zusätzlich zu den Tarifen eine Förderabgabe.
 
-Vom Regierungsrat genehmigt am 17. 8. 2010.
-SG 772.300.
+# II. Tarife der elektrischen Energie
 
-1.1.2011
+## A. Grundversorgung
 
-86
+###### § 5 Anwendung
 
-1
+<sup>1</sup> In der Grundversorgung werden feste Endverbraucherinnen und feste Endverbraucher im Sinne Art. 6 des Bundesgesetzes betreffend Stromversorgung sowie freie Endverbraucherinnen und freie Endverbraucher, die gemäss Art. 13 Abs. 1 des Bundesgesetzes betreffend Stromversorgung keinen Gebrauch von ihrem Netzzugang machen, mit elektrischer Energie versorgt.
 
-772.430
+###### § 6 Produkte und Segmentzuteilung
 
-Energie- undWasserversorgung
+<sup>1</sup> Die IWB bieten ihren Endverbraucherinnen und Endverbrauchern die elektrische Energie in unterschiedlicher ökologischer Qualität an. Diese haben die Möglichkeit, aus verschiedenen Produkten auszuwählen.
 
-II. Tarife der elektrischen Energie
-A. Grundversorgung
-§ 5.
+<sup>2</sup> Machen die Endverbraucherinnen und Endverbraucher von der Wahlmöglichkeit keinen Gebrauch, erhalten sie das Produkt Vollversorgung IWB’Strom.
 
-Anwendung
+<sup>3</sup> Mehrerlöse aus den ökologischen Produkten werden in einen eigens durch die IWB geführten, zweckgebundenen Fonds eingebracht. Über den Fonds und die Verwendung der darin befindlichen Gelder wird in einem jährlichen Rechenschaftsbericht als Ergänzung zum Jahresbericht informiert.
 
-In der Grundversorgung werden feste Endverbraucherinnen und feste Endverbraucher im Sinne Art. 6 des Bundesgesetzes betreffend
-Stromversorgung sowie freie Endverbraucherinnen und freie Endverbraucher, die gemäss Art. 13 Abs. 1 des Bundesgesetzes betreffend
-Stromversorgung keinen Gebrauch von ihrem Netzzugang machen,
-mit elektrischer Energie versorgt.
-1
+<sup>4</sup> Segmentkriterien:
 
-§ 6.
+| Segmentname | Segmentkriterium |
+|---|---|
+| IWB'Strom small | Jahresverbrauch <100'000 kWh pro Verbrauchsstätte |
+| IWB’Strom medium | Jahresverbrauch ≥100'000 kWh bis <1 GWh pro Verbrauchsstätte |
+| IWB’Strom big | Jahresverbrauch ≥1 GWh bis <10 GWh pro Verbrauchsstätte |
+| IWB'Strom plus | Jahresverbrauch ≥10 GWh pro Verbrauchsstätte |
 
-Produkte und Segmentzuteilung
+<sup>5</sup> Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen Jahresverbrauchs der effektiv an der Verbrauchsstätte abgelesene Verbrauch linear auf 12 Monate hochgerechnet.
 
-Die IWB bieten ihren Endverbraucherinnen und Endverbrauchern
-die elektrische Energie in unterschiedlicher ökologischer Qualität an.
-Diese haben die Möglichkeit, aus verschiedenen Produkten auszuwählen.
-2
-Machen die Endverbraucherinnen und Endverbraucher von der
-Wahlmöglichkeit keinen Gebrauch, erhalten sie das Produkt Vollversorgung IWB’Strom.
-3
-Mehrerlöse aus den ökologischen Produkten werden in einen eigens
-durch die IWB geführten, zweckgebundenen Fonds eingebracht.
-Über den Fonds und die Verwendung der darin befindlichen Gelder
-wird in einem jährlichen Rechenschaftsbericht als Ergänzung zum
-Jahresbericht informiert.
-4
-Segmentkriterien
+<sup>6</sup> Wechselt die Verbrauchsstätte den Vertragspartner, so übernimmt der neue Vertragspartner den Segmenttarif des Vorgängers bis zur nächsten Jahresverbrauchsanalyse und der entsprechenden Segmentzuteilung. Bei Verbrauchsstätten mit einer stark von der Norm abweichenden Bezugscharakteristik und fehlender Übereinstimmung mit der Segmentzuteilung kann eine Zuteilung in das richtige Segment unabhängig der Jahresverbrauchsanalyse erfolgen.
 
-1
+<sup>7</sup> Verbrauchsstätten von Baustellen und temporären Anlagen werden dem Segment IWB’Strom small zugewiesen.
 
-Segmentname
+<sup>8</sup> Die Definition der Verbrauchsstätte richtet sich nach dem Bundesrecht.
 
-Segmentkriterium
+###### § 7 Tarife
 
-IWB'Strom Privat & Business
-small
+<sup>1</sup> Der Einfachtarif beträgt:
 
-Jahresverbrauch kleiner
-100'000 kWh pro Verbrauchsstätte
+|  | Einfachtarif |
+|---|---|
+| IWB’Strom small | 9,20 Rp./kWh |
+| IWB’Strom medium | 8,40 Rp./kWh |
+| IWB’Strom big | 8,15 Rp./kWh |
+| IWB'Strom plus | - |
 
-IWB’Strom Business normal
+###### § 8
 
-Jahresverbrauch 100'000 kWh
-bis kleiner 1 GWh pro Verbrauchsstätte
+<sup>1</sup> Der Doppeltarif beträgt:
 
-IWB’Strom Business big
+|  | Normaltarif | Spartarif |
+|---|---|---|
+| IWB’Strom small | 10,00 Rp./kWh | 6,00 Rp./kWh |
+| IWB’Strom medium | 9,25 Rp./kWh | 5,50 Rp./kWh |
+| IWB’Strom big | 9,00 Rp./kWh | 5,50 Rp./kWh |
+| IWB'Strom plus | 8,70 Rp./kWh | 5,50 Rp./kWh |
 
-Jahresverbrauch ab 1 GWh pro
-Verbrauchsstätte
+###### § 9 Pauschale
 
-5
-Bei fehlenden Messwerten oder bei Unterjährigkeit wird für die Berechnung des massgeblichen Jahresverbrauchs der effektiv an der
-Verbrauchsstätte abgelesene Verbrauch linear auf 12 Monate hochgerechnet.
-6
-Wechselt die Verbrauchsstätte den Vertragspartner, so übernimmt
-der neue Vertragspartner den Segmenttarif des Vorgängers bis zur
-nächsten Jahresverbrauchsanalyse und der entsprechenden Segmentzuteilung. Bei Verbrauchsstätten mit einer stark von der Norm abweichenden Bezugscharakteristik und fehlender Übereinstimmung mit
-der Segmentzuteilung kann eine Zuteilung in das richtige Segment
-unabhängig der Jahresverbrauchsanalyse erfolgen.
+<sup>1</sup> Kann der Energieverbrauch aufgrund der fehlenden Messeinrichtung nicht ermittelt werden (§ 25 der Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend Netznutzungsentgelte), können die IWB mit der Endverbraucherin resp. dem Endverbraucher eine Pauschale vereinbaren.
 
-2
+###### § 10 Verträge
 
-772.430
+<sup>1</sup> Die IWB können mit Endverbraucherinnen und Endverbrauchern mit einem Jahresverbrauch ≥100 MWh je Verbrauchsstätte oder mit einer stark von der Norm abweichenden Bezugscharakteristik Energielieferverträge abschliessen. Die Preise für Energielieferungen orientieren sich an den Tarifen von § 7 und § 8 dieses Gebührentarifs.
 
-Elektrische Energie: Gebührentarif
+<sup>2</sup> Die IWB verkaufen ihre Ökostromzertifikate auf vertraglicher Basis.
 
-Verbrauchsstätten von Baustellen und temporären Anlagen werden
-dem Segment IWB’Strom Privat & Business small zugewiesen.
-8
-Die Definition der Verbrauchsstätte richtet sich nach dem Bundesrecht.
+## B. Kunden mit eingefordertem Netzzugang
 
-7
+###### § 11 Anwendung
 
-1. Tarife
-§ 7.
+<sup>1</sup> Endverbraucherinnen und Endverbraucher, die ihren Netzzugang in Anspruch nehmen, werden von den IWB als freie Endverbraucherinnen und Endverbraucher im Sinne Art. 11 der Bundesverordnung betreffend Stromversorgung betrachtet.
 
-Einfachtarif
+<sup>2</sup> Die IWB können mit diesen Endverbraucherinnen und Endverbrauchern individuelle Energielieferverträge abschliessen.
 
-1
+## C. Ersatzbelieferung
 
-Einfachtarif
-IWB’Strom Privat & Business
-small
+###### § 12 Anwendung
 
-9,20 Rp./kWh
+<sup>1</sup> Die IWB können an freie Endverbraucherinnen und freie Endverbraucher, die elektrische Energie von einer Drittlieferantin oder einem Drittlieferanten beziehen, Ersatzenergie liefern, wenn die Drittlieferantin oder der Drittlieferant ihrer resp. seiner Lieferpflicht gegenüber diesen Endverbraucherinnen und Endverbrauchern nicht nachkommt.
 
-IWB’Strom Business normall
+<sup>2</sup> Die IWB können dieser Endverbraucherin, resp. diesem Endverbraucher eine vertragliche Belieferung anbieten.
 
-8,40 Rp./kWh
+###### § 13 Tarif
 
-IWB’Strom Business big
+<sup>1</sup> Der Tarif für die Ersatzbelieferung orientiert sich am monatlich festgelegten Marktpreis (Basis Swissix) plus einen Zuschlag von 20% zur Deckung der Bearbeitungskosten.
 
-8,15 Rp./kWh
+# III. Übergangs- und Schlussbestimmungen
 
-§ 8.
+###### § 14 Abgrenzung der Abrechnungs-Perioden
 
-Doppeltarif
+<sup>1</sup> Die Verrechnung von Bezügen, die vor und nach Wirksamwerden dieser Verordnung getätigt wurde, beruht auf der Annahme eines gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode. Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2012, der mit den bisherigen Tarifen in Rechnung gestellt wird, und in einen Anteil nach dem 1. Januar 2012, welcher mit den in dieser Verordnung festgelegten Tarifen in Rechnung gestellt wird.
 
-1
+Schlussbestimmung
 
-Normaltarif
+Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2012 wirksam. Auf den gleichen Zeitpunkt wird der Gebührentarif der Industriellen Werke Basel für die elektrische Energie vom 28. Juni 2010 aufgehoben.
 
-Spartarif
+KB 03.09.2011
 
-IWB’Strom Privat
-& Business small
+# Änderungstabelle - Nach Beschluss
 
-10,00 Rp./kWh
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 04.07.2011 | 01.01.2012 | Erlass | Erstfassung | KB 03.09.2011 |
 
-6,00 Rp./kWh
+# Änderungstabelle - Nach Artikel
 
-IWB’Strom Business normal
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 04.07.2011 | 01.01.2012 | Erstfassung | KB 03.09.2011 |
 
-9,25 Rp./kWh
-
-5,50 Rp./kWh
-
-IWB’Strom Business big
-
-9,00 Rp./kWh
-
-5,50 Rp./kWh
-
-2. Pauschale
-§ 9.
-
-Anwendung
-
-Kann der Energieverbrauch aufgrund der fehlenden Messeinrichtung nicht ermittelt werden (§ 25 der Verordnung betreffend Netznutzungsentgelte), können die IWB mit der Endverbraucherin resp. dem
-Endverbraucher eine Pauschale vereinbaren.
-
-1
-
-1.1.2011
-
-86
-
-3
-
-772.430
-
-Energie- undWasserversorgung
-
-3. Verträge
-§ 10.
-
-Anwendung
-
-Die IWB können mit Endverbraucherinnen und Endverbrauchern
-mit einem Jahresverbrauch >100 MWh je Verbrauchsstätte oder mit
-einer stark von der Norm abweichenden Bezugscharakteristik Energielieferverträge abschliessen. Die Preise für Energielieferungen orientieren sich an den Tarifen von § 7 und § 8 dieses Gebührentarifs.
-2
-Die IWB verkaufen ihre Ökostromzertifikate auf vertraglicher Basis.
-1
-
-B. Kundinnen und Kunden mit eingefordertem Netzzugang
-§ 11.
-
-Anwendung
-
-Endverbraucherinnen und Endverbraucher, die ihren Netzzugang in
-Anspruch nehmen, werden von den IWB als freie Endverbraucherinnen und Endverbraucher im Sinne Art. 11 der Bundesverordnung betreffend Stromversorgung betrachtet.
-2
-Die IWB können mit diesen Endverbraucherinnen und Endverbrauchern individuelle Energielieferverträge abschliessen.
-1
-
-C. Ersatzbelieferung
-§ 12.
-
-Anwendung
-
-Die IWB können an freie Endverbraucherinnen und freie Endverbrauchern, die elektrische Energie von einer Drittlieferantin oder einem Drittlieferanten beziehen, Ersatzenergie liefern, wenn die Drittlieferantin oder der Drittlieferant ihrer resp. seiner Lieferpflicht gegenüber diesen Endverbraucherinnen und Endverbrauchern nicht
-nachkommt.
-2
-Die IWB können dieser Endverbraucherin, resp. diesem Endverbraucher eine vertragliche Belieferung anbieten.
-
-1
-
-§ 13.
-
-Tarif
-
-Der Tarif für die Ersatzbelieferung orientiert sich am monatlich festgelegten Marktpreis (Basis EEX) plus einen Zuschlag von 20% zur
-Deckung der Bearbeitungskosten.
-
-1
-
-4
-
-Elektrische Energie: Gebührentarif
-
-772.430
-
-III. Übergangs- und Schlussbestimmungen
-§ 14.
-
-Abgrenzung der Abrechnungs-Perioden
-
-Die Verrechnung von Bezügen, die vor und nach Wirksamwerden
-dieser Verordnung getätigt wurde, beruht auf der Annahme eines
-gleichmässigen Verbrauchs über die gesamte Abrechnungsperiode.
-Die Aufteilung erfolgt in einen Anteil vor dem 1. Januar 2011, der mit
-den bisherigen Tarifen in Rechnung gestellt wird, und in einen Anteil
-nach dem 1. Januar 2011, welcher mit den in dieser Verordnung festgelegten Tarifen in Rechnung gestellt wird.
-
-1
-
-Der Gebührentarif ist zu publizieren. Er wird per 1. Januar 2011 wirksam.
-
-1.1.2011 86
-
-5
+[^1]: Vom Regierungsrat genehmigt am 30. 8. 2011.
+[^2]: SG 772.300.
