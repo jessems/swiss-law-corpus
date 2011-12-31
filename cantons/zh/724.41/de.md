@@ -3,183 +3,139 @@ jurisdiction: "ZH"
 number: "724.41"
 title: "Verordnung über die Wasserversorgung"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/120234/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/120236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21767"
 format: "pdf"
 ---
 
-Verordnung über die Wasserversorgung (WVV)
+Verordnung über die Wasserversorgung (WsVV)
 
 724.41
 
 Verordnung
-über die Wasserversorgung (WVV)3
-(vom 14. Oktober 1992)1
-I. Allgemeines
-§ 1. 1 Die Gemeinden sorgen für eine das ganze Gemeindegebiet Aufgaben
-umfassende Wasserversorgung und führen dafür eine besondere Rech- der Gemeinden
+über die Wasserversorgung (WsVV)
+(vom 5. Oktober 2011)1, 2
+Der Regierungsrat beschliesst:
+§ 1. 1 Die Gemeinden sorgen für eine das ganze Gemeindegebiet Aufgaben der
+umfassende Wasserversorgung und führen dafür eine besondere Rech- Gemeinden
 nung.
 2 Sie können diese Aufgaben ganz oder teilweise privaten Wasserversorgungsunternehmen oder anderen Gemeinden übertragen. Sie
 bleiben dabei für die Aufsicht, die Abgrenzung der Versorgungsgebiete
 und für die Sicherstellung der Trinkwasserversorgung in Notlagen zuständig.
-3 Für Abonnenten in einer Drittgemeinde sind das Reglement und
-der Tarif der Liefergemeinde massgeblich.
+3 Für Abonnentinnen und Abonnenten in einer anderen Gemeinde
+sind das Reglement und der Tarif der Liefergemeinde massgeblich.
 § 2. 1 Die für die Erfassung des Wasserverbrauchs notwendigen Wasserzählung
 Zähler sind an gut zugänglicher, frostsicherer Lage zu installieren.
 2 Das Wasserversorgungsunternehmen kann von der Installation
 von Wasserzählern befreien:
 a. bei nur provisorischem oder sporadischem Wasserbezug,
 b. wenn diese zu unverhältnismässigen Kosten führt.
-3 Bei Feuerlöscheinrichtungen müssen keine Wasserzähler installiert
-werden.
-§ 3. 1 Die Wasserversorgungsunternehmen erstellen generelle Was- Planungspflicht
-serversorgungsprojekte über ihr Versorgungsgebiet. Diese werden periodisch den geänderten Verhältnissen angepasst.
-2 Das generelle Wasserversorgungsprojekt bedarf der Genehmigung
-des Amtes für Abfall, Wasser, Energie und Luft (AWEL).2
+3 Bei Feuerlöscheinrichtungen müssen keine Wasserzähler installiert werden.
+§ 3. Das Amt für Abfall, Wasser, Energie und Luft (AWEL) erstellt Planungspflicht
+die regionalen und überregionalen Versorgungskonzepte.
+a. Kanton
+§ 4. 1 Die Gemeinden erstellen ein Generelles Wasserversorgungs- b. Gemeinden
+projekt über ihr Gemeindegebiet. Sie passen es periodisch den geänderten Verhältnissen an.
+2 Das Generelle Wasserversorgungsprojekt bedarf der Genehmigung des AWEL.
+§ 5. 1 Subventionen können gewährt werden für Massnahmen und SubventionsAnlagen der Wasserversorgung gemäss § 34 des Wasserwirtschaftsgeset- berechtigte
+Vorhaben
+zes vom 2. Juni 1991 (WWG)3.
+2 Keine Subventionen werden gewährt für
+a. Provisorien und Unterhaltsarbeiten,
+b. Kosten und Ausgaben der Verwaltung.
 
-II. Staatsbeiträge
-§ 4. 1 Gesuche um Staatsbeiträge an die Kosten der Erstellung, GesuchsÄnderung oder Erneuerung von Wasserversorgungsanlagen sind dem einreichung
-AWEL3 einzureichen.
-
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 1
 
 724.41
 
-Verordnung über die Wasserversorgung (WVV)
+Verordnung über die Wasserversorgung (WsVV)
 
-2 Gesuche mit einer Bausumme von weniger als Fr. 100 000 sind erst
-nach Vorliegen der Schlussabrechnung einzureichen. Für die Städte
-Zürich und Winterthur legt das AWEL3 die Höhe dieser Bausumme
-fest.
-3 Vorhaben mit einer höheren Bausumme dürfen nicht begonnen
-werden, solange die Staatsbeiträge nicht zugesichert sind.
-4 Wird das Gesuch erst nach Beginn der Bauarbeiten gestellt, so
-besteht kein Anspruch auf einen vollen Beitrag. Ergibt die nachträgliche Prüfung eines Gesuches, dass die aufgewendeten Mittel zweckmässig eingesetzt wurden, so kann ein um mindestens 10% reduzierter
-Beitrag bewilligt werden, sofern das Gesuch spätestens in dem der
-Bauvollendung folgenden Kalenderjahr eingereicht wird.
-5 Das AWEL3 kann einem vorzeitigen Baubeginn bei Vorliegen
-wichtiger Gründe zustimmen.
+Voraussetzungen für
+Subventionen
 
-Gesuchsbeilagen
+§ 6. 1 Subventionen können gewährt werden, wenn die Massnahme
+oder Anlage
+a. einem gewichtigen öffentlichen Interesse dient (§ 34 Abs. 1 WWG3),
+b. bedarfsgerecht, zweckmässig und wirtschaftlich ist,
+c. mit den Grundsätzen der kantonalen und regionalen Richtpläne
+übereinstimmt,
+d. den kantonalen und kommunalen Planungskonzepten der Wasserversorgung entspricht,
+e. dem Stand der Technik entspricht.
+2 Ein gewichtiges öffentliches Interesse besteht insbesondere für
+folgende Massnahmen und Anlagen:
+a. Planung und erstmalige Erstellung von Wasserversorgungsanlagen
+von überregionaler oder regionaler Bedeutung,
+b. erstmalige Planung der Trinkwasserversorgung in Notlagen,
+c. Anlagen, für die aus politischen oder finanziellen Gründen keine
+Trägerschaft gefunden werden kann,
+d. Anlagen, bei denen eine förderungswürdige neue Technologie eingesetzt werden soll.
+3 Keine Subventionen werden gewährt, wenn mit der Projektausführung ohne Zustimmung des AWEL noch vor dem Entscheid über die
+Subventionszusicherung begonnen wurde.
+4 An die generelle Projektierung von Wasserversorgungsanlagen
+nach Abs. 2 lit. a und b sowie diesbezügliche Studien, Sondierungen,
+Gutachten und andere Abklärungen können Subventionen nur gewährt
+werden, wenn diese im Einvernehmen mit dem AWEL erfolgen.
 
-§ 5. Dem Gesuch sind im Doppel beizulegen:
-a. die Baubeschreibung mit einem technischen Bericht samt den erforderlichen Berechnungen,
-b. der Kostenvoranschlag,
-c. ein Übersichtsplan der gesamten Anlage,
-d. die Projektpläne sowie
-e. der Kreditbeschluss mit Angabe der Kostenträger.
+Subventionshöhe
 
-Prüfung und
-Zusicherung
-
-§ 6. 1 Das AWEL3 prüft das Gesuch auf Bedürfnis, Zweckmässigkeit und Wirtschaftlichkeit. Es stellt insbesondere fest, ob die geplanten Anlagen den in kantonalen und regionalen Richtplänen, Planungskonzepten und Normalien festgelegten Grundsätzen entspricht. Es
-veranlasst mit der Projektgenehmigung die nötigen Änderungen und
-Ergänzungen und stellt Antrag über die Zusicherung eines Staatsbeitrages.
-2 Mit der Beitragszusicherung werden der Beitragsansatz und die
-voraussichtliche Höhe des Beitrages bekanntgegeben. Ferner wird die
-Baufrist festgesetzt.
-
-Beitragsberechtigte
-Aufwendungen
-a. Überregionale
-und regionale
-Anlagen
-
-§ 7.3 1 An die Kosten der Planung und erstmaligen Erstellung von
-Wasserversorgungseinrichtungen von überregionaler Bedeutung wird
-ein Kostenanteil von 20%, für diejenigen von regionaler Bedeutung
-ein solcher von 10% ausgerichtet.
-2 Zusätzlich zum Kostenanteil nach Abs. 1 kann eine Subvention
-gewährt werden, wenn
-a. mit dem Vorhaben die Versorgungssicherheit wesentlich verbessert
-wird,
+§ 7. 1 Die maximalen Subventionssätze bestimmen sich nach § 34
+Abs. 1 WWG3.
+2 Bei der Festsetzung der Subventionen für Massnahmen und Anlagen nach § 6 Abs. 2 lit. a werden berücksichtigt:
+a. die Verbesserung der Versorgungssicherheit,
+b. die Wirtschaftlichkeit der Massnahme oder Anlage hinsichtlich Erstellung und Betrieb,
+c. die Auswirkungen auf die Höhe der Wassergebühren, falls diese im
+Vergleich zu anderen Wasserversorgungen unverhältnismässig hoch
+ausfallen würden.
+3 Soweit die Subvention zusammen mit anderen Staats- und Bundesbeiträgen 75% der anrechenbaren Kosten übersteigt, kann sie entsprechend herabgesetzt werden.
 
 2
 
-Verordnung über die Wasserversorgung (WVV)
+Verordnung über die Wasserversorgung (WsVV)
 
 724.41
 
-b. der notwendige Einsatz neuer Technologien staatlicher Förderung
-bedarf,
-c. die technische Ausführung der Anlagen besonders aufwendig ist
-oder
-d. die Gebühren im Vergleich zu anderen Wasserversorgungen unverhältnismässig hoch ausfallen würden.
-3 Teile von kommunalen Wasserversorgungseinrichtungen, die auch
-regionalen oder überregionalen Zwecken dienen, sind beitragsberechtigt. Das AWEL bezeichnet die Teile nach Rücksprache mit der betreffenden Gemeinde.
-§ 7 a.2 An die Kosten der erstmaligen Planung der Trinkwasser- b. Notwasserversorgung in Notlagen werden Kostenanteile von 25% ausgerichtet. versorgung
-§ 7 b.2 1 An die Kosten der generellen Projektierung von Wasser- Bedingungen
-versorgungsanlagen wird ein Staatsbeitrag nur geleistet, wenn das Pro- der Beitragsjekt im Einvernehmen mit dem AWEL erstellt und diesem zur Geneh- gewährung
-migung eingereicht worden ist.
-2 An die Kosten von Vorprojekten und allgemeinen Bauprojekten
-werden Staatsbeiträge nur geleistet, wenn das Projekt ausgeführt wird.
-An die Kosten von Sondierungen, Studien und Gutachten usw. werden
-Staatsbeiträge nur geleistet, wenn diese Massnahmen notwendig sind
-und im Einvernehmen mit dem AWEL angeordnet worden sind.
-a.
-b.
-c.
-d.
+§ 8. 1 Subventionsgesuche sind dem AWEL im Doppel einzurei- Einreichung
+des Gesuchs
+chen.
+2 Dem Gesuch sind im Doppel beizulegen:
+a. Baubeschreibung mit einem technischen Bericht samt Berechnungen,
+b. Kostenvoranschlag,
+c. Übersichtsplan der gesamten Anlage,
+d. Projektpläne,
+e. Kreditbeschluss mit Angabe der Kostenträger,
+f. Bauprogramm.
+§ 9. 1 Die voraussichtliche Höhe der Subvention wird dem Gesuch- Zusicherung
+der Subvention
+steller in einer Verfügung zugesichert.
+2 Mit der Zusicherung können Änderungen und Ergänzungen des
+Projekts verlangt werden.
+3 Der Termin zur Einreichung der Unterlagen nach § 10 Abs. 1 wird
+mit der Zusicherung festgelegt.
+§ 10. 1 Nach Abschluss der Projektausführung reicht der Gesuch- Festsetzung
+der Subvention
+steller dem AWEL folgende Unterlagen ein:
+a. Bauabrechnung mit Originalbelegen,
+b. Ausführungspläne und Ausführungsbericht,
+c. Zusammenstellung weiterer möglicher Staats- und Bundesbeiträge
+für das Projekt.
+2 Das AWEL prüft, ob das Projekt plankonform und rechtmässig
+ausgeführt worden ist, und setzt die Subventionshöhe fest.
+3 Es kürzt die zugesicherte Subvention um mindestens 25%, wenn
+Bedingungen oder Auflagen missachtet worden sind.
+4 Es verweigert die Subvention, wenn
+a. das Projekt nicht fachgemäss umgesetzt worden ist,
+b. die Unterlagen nach Abs. 1 verspätet eingereicht worden sind.
 
-§ 8. 1 Es werden keine Staatsbeiträge gewährt für:
-Beitragsverweigerung
-Projekte, die den kantonalen Konzepten widersprechen,
-Anlagen, die nicht fachgemäss erstellt wurden,
-Provisorien und Unterhaltsarbeiten,
-Anlagen, die nicht innerhalb der festgesetzten Frist erstellt worden
-sind, sofern nicht besondere Gründe vorliegen.
-2 Staatsbeiträge von weniger als Fr. 1000 werden nicht ausgerichtet.
+1
 
-§ 9. 1 Die endgültige Höhe des Staatsbeitrages wird erst festgesetzt, Festsetzung
-nachdem die Bauabrechnung mit Originalbelegen, Ausführungsplänen der Beiträge
-und -bericht sowie eine Zusammenstellung der aufgrund anderer Rechtsgrundlagen möglichen Staatsbeiträge dem AWEL3 eingereicht sind und
-dieses die plan- und zweckmässige Erstellung der Anlage festgestellt
-hat. Die Festsetzung und Ausrichtung der Beiträge erfolgt durch das
-Amt für Gewässerschutz und Wasserbau.
-2 Werden Bedingungen oder Auflagen nicht eingehalten oder missachtet, wird der Staatsbeitrag um mindestens 10% gekürzt.
-3 Ausgaben für Verwaltung sind nicht beitragsberechtigt.
+OS 66, 890; Begründung siehe ABl 2011, 2886.
+Inkrafttreten: 1. Januar 2012.
+3 LS 724.11.
+2
 
-1. 7. 11 - 73
+1. 1. 12 - 75
 
 3
-
-724.41
-
-Verordnung über die Wasserversorgung (WVV)
-
-4 Früher ausgerichtete Beiträge an Anlagen und Einrichtungen, die
-ersetzt werden, werden unter Berücksichtigung einer ordentlichen
-Amortisation abgezogen.
-
-§ 10.4
-
-III. Übergangs- und Schlussbestimmungen
-Übergangsbestimmungen
-
-§ 11. 1 Wasserzähler nach § 2 werden in bestehenden Bauten innert
-fünf Jahren nach Inkrafttreten dieser Verordnung installiert.
-2 Generelle Wasserversorgungsprojekte nach § 3 werden innert fünf
-Jahren nach Inkrafttreten dieser Verordnung der Baudirektion zur
-Genehmigung eingereicht.
-
-Inkrafttreten
-
-§ 12. Diese Verordnung tritt am 1. Januar 1993 in Kraft. Auf den
-gleichen Zeitpunkt wird die Verordnung über Beitragsleistungen an
-Wasserversorgungsanlagen vom 26. November 1986 aufgehoben.
-
-1
-
-OS 52, 256.
-Eingefügt durch RRB vom 9. Februar 2011 (OS 66, 289; ABl 2011, 573). In
-Kraft seit 1. Mai 2011.
-3 Fassung gemäss RRB vom 9. Februar 2011 (OS 66, 289; ABl 2011, 573). In
-Kraft seit 1. Mai 2011.
-4 Aufgehoben durch RRB vom 9. Februar 2011 (OS 66, 289; ABl 2011, 573). In
-Kraft seit 1. Mai 2011.
-2
-
-4
