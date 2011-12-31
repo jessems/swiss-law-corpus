@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/77041/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/77042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. September 2011)
+KRB vom 24. Oktober 1979 (Stand 1. Januar 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -1044,24 +1044,18 @@ des Kantons
 
 150-600
 
-§ 43.
-Bewilligung nach der Gesetzgebung über die Begrenzung der
-Zahl der Ausländer
-
-50-500
-
-§ 43bis.2)
+§ 43. …2)
+§ 43bis.3)
 Verfügungen und Entscheide im Rahmen der Aufsicht über
 Stiftungen und Vorsorgeeinrichtungen
+§ 43ter.4)
+Meldebestätigungen für entsandte Arbeitnehmer
 
 50-4'000
 
-§ 43ter.3)
-Meldebestätigungen für entsandte Arbeitnehmer
-
 25
 
-§ 43quater.4)
+§ 43quater.5)
 1
 Adoptionsverfügung
 2
@@ -1070,7 +1064,7 @@ Bewilligung einer Namensänderung
 500-1'000
 100-600
 
-§ 43quinquies.5) Erteilen des Kantonsbürgerrechtes
+§ 43quinquies.6) Erteilen des Kantonsbürgerrechtes
 Erteilen des Kantonsbürgerrechts, pro Gesuch
 
 200-3'000
@@ -1086,12 +1080,15 @@ ________________
 )
 5
 )
+6
+)
 2
 3
 
 14
 
 § 42 Fassung vom 4. Dezember 1991.
+§ 43 aufgehoben am 21. Juni 2011.
 § 43bis angefügt am 21. Oktober 2003.
 § 43ter eingefügt am 23. Juni 2004.
 § 43quater angefügt am 12. Juli 2005.
@@ -2017,42 +2014,30 @@ Saisonbewilligung zur Inverkehrsetzung eines ausserkantonalen Schiffes auf der A
 50
 
 § 77. ...2)
-§ 78.3)
-Für die in Artikel 12 der Verordnung über die Gebühren zum Bundesgesetz
-über Aufenthalt und Niederlassung der Ausländer vom 20. Mai 1987 (Gebührenverordnung ANAG)4) aufgeführten Bewilligungen und Amtshandlungen werden die darin enthaltenen Ansätze erhoben.
-§ 78bis.5) Amtshandlungen im Migrationsbereich
+§ 78. …3)
+§ 78bis.4) Amtshandlungen in den Bereichen Migration, ausländische
+Arbeitskräfte und Dienstleistungserbringend5)
 a) Verfügungen
+50-1'0006)
 b) Stellungnahme zu Visumsantrag
+100
 c) Kontrolle einer Garantieerklärung
+50
 d) Bearbeitung von Anträgen für Reisedokumente
+20
 e) Ausstellung einer Bestätigung
+25
 f) Adressauskunft
+20
 g) Vermittlung von Dolmetschern
+50
 h) Für Verrichtungen in dringenden Fällen oder ausserhalb
 der Büroöffnungszeiten wird ein Zuschlag von 50 Prozent
 zur ordentlichen Gebühr erhoben.
 i) Für Annullationen und Ersatzgesuche für Tänzer, Künstler
 sowie für Musiker wird ein Zuschlag von 50 Franken erhoben.
+§ 78ter. …7)
 
-100-1'000
-100
-50
-20
-25
-20
-50
-
-§ 78ter.6) Grenzkarten
-1
-Verlängerung von Grenzkarten auf die Dauer der Aufenthalts- oder Niederlassungsbewilligung, längstens aber für
-5 Jahre
-50
-2
-Kinder bis zum zurückgelegten 16. Altersjahr können kostenlos in die
-Grenzkarte der Eltern einbezogen werden.
-3
-Kinder und Jugendliche bis zum zurückgelegten 18. Altersjahr zahlen für
-die eigene Grenzkarte die halbe Gebühr.
 ________________
 
 1
@@ -2066,6 +2051,8 @@ ________________
 )
 6
 )
+7
+)
 2
 3
 
@@ -2073,14 +2060,22 @@ ________________
 
 § 73–75 aufgehoben am 28. August 1996; GS 93, 1037.
 § 77 aufgehoben am 28. August 1996, GS 93, 1037.
-§ 78 Fassung vom 31. Oktober 2006.
-SR 142.241.
+§ 78 aufgehoben am 21. Juni 2011.
 § 78bis eingefügt am 31. Oktober 2006.
-§ 78ter eingefügt am 31. Oktober 2006.
+§ 78bis Sachüberschrift Fassung vom 21. Juni 2011.
+§ 78bis Buchstabe a Fassung vom 21. Juni 2011.
+§ 78ter aufgehoben am 21. Juni 2011.
 
 615.11
 Franken
-§ 78quater. ...1)
+quater
+
+§ 78
+
+1
+
+. ... )
+
 § 78quinquies.2) Aufhebung bisherigen Rechts
 Der kantonale Gebührentarif zum Bundesgesetz über Aufenthalt und
 Niederlassung der Ausländer vom 7. Juli 19873) ist aufgehoben.
@@ -3764,6 +3759,7 @@ Inkrafttreten der Änderungen vom:
 - 24. August 2010 am 1. Januar 2011;
 - 28. September 2010 am 1. Januar 2011;
 - 10. November 2010 am 1. April 2011 (§ 103) und übrige Bestimmungen am
-1. September 2011.
+1. September 2011;
+- 21. Juni 2011 am 1. Januar 2012.
 
 51
