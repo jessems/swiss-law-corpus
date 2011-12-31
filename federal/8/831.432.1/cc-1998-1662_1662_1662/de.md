@@ -5,523 +5,301 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662"
 title: "Verordnung vom 22. Juni 1998 über den Sicherheitsfonds BVG (SFV)"
 short: "SFV"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20080101-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1662_1662_1662/20120101/de/xml/fedlex-data-admin-ch-eli-cc-1998-1662_1662_1662-20120101-de-xml-5.xml"
+format: "akn"
 ---
 
-Verordnung
-über den Sicherheitsfonds BVG
-
 831.432.1
+
+Verordnung <br>über den Sicherheitsfonds BVG
 
 (SFV)
-vom 22. Juni 1998 (Stand am 1. Januar 2008)
+
+vom 22. Juni 1998 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 56 Absätze 3 und 4, 59 Absatz 2 und 97 Absatz 1
-des Bundesgesetzes vom 25. Juni 19821 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (BVG),
+
+gestützt auf die Artikel 56 Absätze 3 und 4, 59 Absatz 2 und 97 Absatz 1 des Bundesgesetzes vom 25. Juni 1982[^1] über die berufliche Alters‑, Hinterlassenen- und Invalidenvorsorge (BVG),
+
 verordnet:
 
-1. Kapitel: Organisation
-Art. 1
+# 1. Kapitel: Organisation
 
-Name, Rechtsform und Sitz
+###### Art. 1 Name, Rechtsform und Sitz
 
-1 Unter dem Namen «Sicherheitsfonds BVG» besteht eine öffentlich-rechtliche Stif-
+<sup>1</sup> Unter dem Namen «Sicherheitsfonds BVG» besteht eine öffentlich-rechtliche Stiftung mit eigener Rechtspersönlichkeit.
 
-tung mit eigener Rechtspersönlichkeit.
-2 Der Sitz der Stiftung ist in Bern.
+<sup>2</sup> Der Sitz der Stiftung ist in Bern.
 
-Art. 2
+###### Art. 2 Zweck und Aufgabe
 
-Zweck und Aufgabe
+<sup>1</sup> Die Stiftung führt den Sicherheitsfonds nach Artikel 54 Absatz 2 Buchstabe a BVG.
 
-1 Die Stiftung führt den Sicherheitsfonds nach Artikel 54 Absatz 2 Buchstabe a
+<sup>2</sup> Sie erfüllt die Aufgaben nach Artikel 56 BVG.
 
-BVG.
-2 Sie erfüllt die Aufgaben nach Artikel 56 BVG.
+###### Art. 3[^2] Aufsicht
 
-Art. 3
+Die Stiftung wird von der Oberaufsichtskommission beaufsichtigt.
 
-Aufsicht
+###### Art. 4 Stiftungsrat
 
-Die Stiftung wird vom Bundesamt für Sozialversicherungen2 (BSV) beaufsichtigt.
-Art. 4
+Der Stiftungsrat ist das oberste Organ der Stiftung. Er setzt sich zusammen aus drei Vertretern der Arbeitnehmer, drei Vertretern der Arbeitgeber, zwei Vertretern der öffentlichen Verwaltung sowie aus einem weiteren Mitglied, das keinem dieser Kreise angehört.
 
-Stiftungsrat
+###### Art. 5 Wahl des Stiftungsrates
 
-Der Stiftungsrat ist das oberste Organ der Stiftung. Er setzt sich zusammen aus drei
-Vertretern der Arbeitnehmer, drei Vertretern der Arbeitgeber, zwei Vertretern der
-öffentlichen Verwaltung sowie aus einem weiteren Mitglied, das keinem dieser
-Kreise angehört.
+<sup>1</sup> Der Bundesrat wählt die Vertreter der Arbeitnehmer und der Arbeitgeber auf Vorschlag der entsprechenden Spitzenorganisationen und die Vertreter der öffentlichen Verwaltung auf Vorschlag des Eidgenössischen Departementes des Innern.
 
-AS 1998 1662
-1
-SR 831.40
-2
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+<sup>2</sup> Er wählt das neunte Mitglied des Stiftungsrates auf Vorschlag der bereits gewählten Mitglieder.
 
-1
+###### Art. 6 Geschäftsstelle des Sicherheitsfonds
 
-831.432.1
-Art. 5
+<sup>1</sup> Eine vom Stiftungsrat beauftragte Geschäftsstelle verwaltet den Sicherheitsfonds. Sie trifft alle zur Erfüllung ihres Auftrages erforderlichen Massnahmen. Sie vertritt den Sicherheitsfonds nach aussen.
 
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+<sup>2</sup> Das Verhältnis zwischen dem Stiftungsrat und der Geschäftsstelle wird vertraglich geregelt. Der Vertrag muss der Oberaufsichtskommission zur Genehmigung vorgelegt werden.[^3]
 
-Wahl des Stiftungsrates
+<sup>3</sup> Die Geschäftsstelle gibt den Aufsichtsbehörden, der Auffangeinrichtung und den dem Freizügigkeitsgesetz vom 17. Dezember 1993[^4] (FZG) unterstellten Vorsorgeeinrichtungen ihre Organisation sowie das Verfahren für die Erhebung der Beiträge und die Geltendmachung von Leistungen bekannt.
 
-1 Der Bundesrat wählt die Vertreter der Arbeitnehmer und der Arbeitgeber auf Vor-
+###### Art. 7[^5] Revisionsstelle und Experte für berufliche Vorsorge
 
-schlag der entsprechenden Spitzenorganisationen und die Vertreter der öffentlichen
-Verwaltung auf Vorschlag des Eidgenössischen Departementes des Innern.
-2 Er wählt das neunte Mitglied des Stiftungsrates auf Vorschlag der bereits gewähl-
+<sup>1</sup> Die Revisionsstelle des Sicherheitsfonds prüft jährlich die Geschäftsführung, das Rechnungswesen und die Vermögensanlage des Sicherheitsfonds.
 
-ten Mitglieder.
-Art. 6
+<sup>2</sup> Soweit der Sicherheitsfonds versicherungstechnische Risiken selbst übernimmt, prüft der Experte für berufliche Vorsorge periodisch, ob der Sicherheitsfonds Sicherheit dafür bietet, dass er seine Verpflichtungen erfüllen kann.
 
-Geschäftsstelle des Sicherheitsfonds
+###### Art. 8[^6] Berichterstattung
 
-1 Eine vom Stiftungsrat beauftragte Geschäftsstelle verwaltet den Sicherheitsfonds.
+Der Bericht der Revisionsstelle ist vom Stiftungsrat der Oberaufsichtskommission und dem Experten für berufliche Vorsorge zuzustellen.
 
-Sie trifft alle zur Erfüllung ihres Auftrages erforderlichen Massnahmen. Sie vertritt
-den Sicherheitsfonds nach aussen.
-2 Das Verhältnis zwischen dem Stiftungsrat und der Geschäftsstelle wird vertraglich
-geregelt. Der Vertrag muss dem BSV zur Genehmigung vorgelegt werden.
-3 Die Geschäftsstelle gibt den Aufsichtsbehörden, der Auffangeinrichtung und den
+###### Art. 9 Verzeichnis der Vorsorgeeinrichtungen
 
-dem Freizügigkeitsgesetz vom 17. Dezember 19933 (FZG) unterstellten Vorsorgeeinrichtungen ihre Organisation sowie das Verfahren für die Erhebung der Beiträge
-und die Geltendmachung von Leistungen bekannt.
-Art. 7
+<sup>1</sup> Die Geschäftsstelle des Sicherheitsfonds führt ein Verzeichnis der dem FZG[^7] unterstellten Vorsorgeeinrichtungen.
 
-Kontrollstelle des Sicherheitsfonds
+<sup>2</sup> Das Verzeichnis enthält Namen und Adressen der dem FZG unterstellten Vorsorgeeinrichtungen und gibt an, ob eine Vorsorgeeinrichtung registriert ist.
 
-Die Kontrollstelle des Sicherheitsfonds prüft jährlich die Geschäftsführung, das
-Rechnungswesen und die Vermögensanlage des Sicherheitsfonds.
-Art. 8
+<sup>3</sup> Den Aufsichtsbehörden und der Oberaufsichtskommission ist das Verzeichnis zugänglich zu machen.[^8]
 
-Berichterstattung
+###### Art. 10 Meldepflicht der Aufsichtsbehörden
 
-1 Der Sicherheitsfonds reicht den Jahresbericht und die Jahresrechnung dem BSV
+Die Aufsichtsbehörden melden der Geschäftsstelle des Sicherheitsfonds innerhalb von drei Monaten die Änderungen von Vorsorgeeinrichtungen, die dem FZG[^9] unterstellt sind, insbesondere Neugründungen, Zusammenschlüsse, Aufhebungen und Namensänderungen.
 
-zuhanden des Bundesrates ein.
-2 Die Kontrollstelle des Sicherheitsfonds reicht dem BSV jährlich den Prüfungs-
+###### Art. 11 Meldepflicht nicht beaufsichtigter Vorsorgeeinrichtungen
 
-bericht ein.
-Art. 9
+Die Vorsorgeeinrichtungen, die dem FZG[^10] unterstellt sind und keiner Aufsicht unterstehen, melden der Geschäftsstelle des Sicherheitsfonds innerhalb von drei Monaten die sie betreffenden Änderungen, insbesondere Neugründungen, Zusammenschlüsse, Aufhebungen und Namensänderungen.
 
-Verzeichnis der Vorsorgeeinrichtungen
+# 2. Kapitel: Finanzierung
 
-1 Die
+###### Art. 12 Finanzierung des Sicherheitsfonds
 
-Geschäftsstelle des Sicherheitsfonds führt ein Verzeichnis der dem FZG4
-unterstellten Vorsorgeeinrichtungen.
-2 Das Verzeichnis enthält Namen und Adressen der dem FZG unterstellten Vorsor-
+Der Sicherheitsfonds wird mit den jährlichen Beiträgen der Vorsorgeeinrichtungen, die dem FZG[^11] unterstellt sind, sowie mit dem Ertrag aus seinem Vermögen finanziert.
 
-geeinrichtungen und gibt an, ob eine Vorsorgeeinrichtung registriert ist.
-3 Den Aufsichtsbehörden ist das Verzeichnis zugänglich zu machen.
+###### Art. 12a[^12] Finanzierung der Zentralstelle 2. Säule
 
-3
-4
+<sup>1</sup> Der Sicherheitsfonds finanziert die Zentralstelle 2. Säule (Art. 56 Abs. 1 Bst. f BVG) aus den Guthaben, welche auf Freizügigkeitskonten oder -policen nach Artikel 10 der Freizügigkeitsverordnung vom 3. Oktober 1994[^13] angelegt sind und die nach Artikel 41 Abs. 3 und 4 BVG an den Sicherheitsfonds überwiesen werden.
 
-2
+<sup>2</sup> Soweit diese Guthaben nicht ausreichen, erfolgt die Finanzierung nach Artikel 12.
 
-SR 831.42
-SR 831.42
+###### Art. 13 Vermögensanlage und Rechnungswesen
 
-Sicherheitsfonds BVG
+Das Vermögen des Sicherheitsfonds wird nach den Artikeln 49 ff. der Verordnung vom 18. April 1984[^14] über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) angelegt. Für das Rechnungswesen und die Rechnungslegung sind die Artikel 47 und 48 BVV 2 anwendbar.
 
-Art. 10
+###### Art. 14 Beitragssystem
 
-831.432.1
+<sup>1</sup>
 
-Meldepflicht der Aufsichtsbehörden
+Durch Beiträge der registrierten Vorsorgeeinrichtungen finanziert werden:
 
-Die Aufsichtsbehörden melden der Geschäftsstelle des Sicherheitsfonds innerhalb
-von drei Monaten die Änderungen von Vorsorgeeinrichtungen, die dem FZG5 unterstellt sind, insbesondere Neugründungen, Zusammenschlüsse, Aufhebungen und
-Namensänderungen.
-Art. 11
+- a. die Zuschüsse wegen ungünstiger Altersstruktur (Art. 56 Abs. 1 Bst. a BVG);
+- b. die Entschädigungen an die Auffangeinrichtung für die Kontrolle des Wiederanschlusses an eine Vorsorgeeinrichtung (Art. 56 Abs. 1 Bst. d BVG);
+- c. die Entschädigungen an die AHV-Ausgleichskassen (Art. 56 Abs. 1 Bst. h BVG).[^15]
 
-Meldepflicht nicht beaufsichtigter Vorsorgeeinrichtungen
+<sup>1bis</sup> Die anderen Leistungen (Art. 56 Abs. 1 Bst. b, c, e, f und g BVG) werden durch Beiträge aller Vorsorgeeinrichtungen, die dem FZG[^16] unterstellt sind, finanziert.[^17]
 
-Die Vorsorgeeinrichtungen, die dem FZG6 unterstellt sind und keiner Aufsicht
-unterstehen, melden der Geschäftsstelle des Sicherheitsfonds innerhalb von drei
-Monaten die sie betreffenden Änderungen, insbesondere Neugründungen, Zusammenschlüsse, Aufhebungen und Namensänderungen.
+<sup>2</sup> Die Berechnungsgrundlagen für die Beiträge sind für das Kalenderjahr zu ermitteln, für welches die Beiträge geschuldet werden.
 
-2. Kapitel: Finanzierung
-Art. 12
+###### Art. 15 Beiträge für Zuschüsse und Entschädigungen[^18]
 
-Finanzierung des Sicherheitsfonds
+<sup>1</sup> Berechnungsgrundlage der Beiträge für Zuschüsse wegen ungünstiger Altersstruktur, für die Entschädigungen an die Auffangeinrichtung für die Wiederanschlusskontrolle und für die Entschädigungen an die AHV-Ausgleichskassen ist die Summe der koordinierten Löhne aller versicherten Personen nach Artikel 8 BVG, die für Altersleistungen Beiträge zu entrichten haben.[^19]
 
-Der Sicherheitsfonds wird mit den jährlichen Beiträgen der Vorsorgeeinrichtungen,
-die dem FZG7 unterstellt sind, sowie mit dem Ertrag aus seinem Vermögen finanziert.
-Art. 12a8
+<sup>2</sup> Für Personen, die während des Kalenderjahres ein- oder austreten, wird der koordinierte Lohn anteilmässig berechnet.
 
-Finanzierung der Zentralstelle 2. Säule
+###### Art. 16 Beiträge für Leistungen bei Insolvenz und für andere Leistungen
 
-1 Der Sicherheitsfonds finanziert die Zentralstelle 2. Säule (Art. 56 Abs. 1 Bst. f
+<sup>1</sup>
 
-BVG) aus den Guthaben, welche auf Freizügigkeitskonten oder -policen nach Artikel 10 der Freizügigkeitsverordnung vom 3. Oktober 19949 angelegt sind und die
-nach Artikel 41 Abs. 3 und 4 BVG an den Sicherheitsfonds überwiesen werden.
-2 Soweit diese Guthaben nicht ausreichen, erfolgt die Finanzierung nach Artikel 12.
+Berechnungsgrundlage für Beiträge für Leistungen bei Insolvenz und für andere Leistungen ist die Summe:
 
-Art. 13
+- a. der per 31. Dezember berechneten reglementarischen Austrittsleistungen aller Versicherten nach Artikel 2 FZG[^20]; und
+- b. des mit zehn multiplizierten Betrages sämtlicher Renten, wie er aus der Betriebsrechnung hervorgeht.
 
-Vermögensanlage und Rechnungswesen
+<sup>2</sup> Falls per 31. Dezember keine aktuelle Berechnung der reglementarischen Austrittsleistungen vorliegt, wird der letzte nach Artikel 24 FZG berechnete Wert verwendet.
 
-Das Vermögen des Sicherheitsfonds wird nach den Artikeln 49 ff. der Verordnung
-vom 18. April 198410 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2) angelegt. Für das Rechnungswesen und die Rechnungslegung sind
-die Artikel 47 und 48 BVV 2 anwendbar.
+###### Art. 17 Meldung der Berechnungsgrundlagen für die Beiträge
 
-5
-6
-7
-8
-9
-10
+<sup>1</sup>
 
-SR 831.42
-SR 831.42
-SR 831.42
-Eingefügt durch Anhang Ziff. 2 der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4279 4653).
-SR 831.425
-SR 831.441.1
+Die registrierten Vorsorgeeinrichtungen melden der Geschäftsstelle des Sicherheitsfonds:
 
-3
+- a. die Summe der koordinierten Löhne;
+- b. die Summe der Altersgutschriften für ein Kalenderjahr;
+- c. die Summe der reglementarischen Austrittsleistungen nach Artikel 2 FZG[^21];
+- d. die Summe der laufenden Renten aus der Betriebsrechnung.
 
-831.432.1
-Art. 14
+<sup>2</sup>
 
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+Die dem FZG unterstellten, nicht registrierten Vorsorgeeinrichtungen melden der Geschäftsstelle des Sicherheitsfonds:
 
-Beitragssystem
+- a. die Summe der reglementarischen Austrittsleistungen nach Artikel 2 FZG;
+- b. die Summe der laufenden Renten aus der Betriebsrechnung.
 
-1 Die Zuschüsse wegen ungünstiger Altersstruktur (Art. 56 Abs. 1 Bst. a BVG) und
+<sup>3</sup> Die Meldungen für das Kalenderjahr haben jährlich bis zum 30. Juni des nachfolgenden Kalenderjahres in der von der Geschäftsstelle vorgeschriebenen Form zu erfolgen.
 
-die Entschädigungen an die Ausgleichskassen (Art. 56 Abs. 1 Bst. h BVG) werden
-durch Beiträge der registrierten Vorsorgeeinrichtungen finanziert, die anderen Leistungen (Art. 56 Abs. 1 Bst. b–g BVG) durch Beiträge aller Vorsorgeeinrichtungen,
-die dem FZG11 unterstellt sind.12
-2 Die Berechnungsgrundlagen für die Beiträge sind für das Kalenderjahr zu ermit-
+<sup>4</sup> Die Revisionsstelle der Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Meldungen.[^22]
 
-teln, für welches die Beiträge geschuldet werden.
-Art. 15
+<sup>5</sup>
 
-Beiträge für Zuschüsse wegen ungünstiger Altersstruktur
-und für Entschädigungen an die Ausgleichskassen13
+Die Geschäftsstelle des Sicherheitsfonds kann für die Festlegung der Beitragssätze von den ihm angeschlossenen Vorsorgeeinrichtungen zusätzlich folgende Angaben verlangen:
 
-1 Berechnungsgrundlage
+- a. den Anteil der BVG-Altersguthaben an den Austrittsleistungen;
+- b. den Deckungsgrad;
+- c. die Höhe des technischen Zinssatzes.[^23]
 
-der Beiträge für Zuschüsse wegen ungünstiger Altersstruktur und für die Entschädigungen an die Ausgleichskassen ist die Summe der
-koordinierten Löhne aller versicherten Personen nach Artikel 8 BVG, die für Altersleistungen Beiträge zu entrichten haben.14
+###### Art. 18 Beitragssätze
 
-2 Für Personen, die während des Kalenderjahres ein- oder austreten, wird der koor-
+<sup>1</sup> Der Stiftungsrat legt jährlich die Beitragssätze fest und unterbreitet diese der Oberaufsichtskommission zur Genehmigung.[^24]
 
-dinierte Lohn anteilmässig berechnet.
-Art. 16
+<sup>2</sup> Er teilt die Beitragssätze für ein Kalenderjahr jeweils bis zum 31. Oktober des Vorjahres den Vorsorgeeinrichtungen mit.
 
-Beiträge für Leistungen bei Insolvenz und für andere Leistungen
+###### Art. 19 Fälligkeit der Beiträge
 
-1 Berechnungsgrundlage für Beiträge für Leistungen bei Insolvenz und für andere
+<sup>1</sup> Die Beiträge für ein Kalenderjahr werden am 30. Juni des Folgejahres fällig. Sie werden auf dieses Datum hin belastet oder sie sind bis zu diesem Datum einzuzahlen.
 
-Leistungen ist die Summe:
-a.
+<sup>2</sup> Bei der Überprüfung der Abrechnung festgestellte Differenzbeträge werden eingefordert oder gutgeschrieben.
 
-der per 31. Dezember berechneten reglementarischen Austrittsleistungen
-aller Versicherten nach Artikel 2 FZG15; und
+# 3. Kapitel: Leistungen
 
-b.
+## 1. Abschnitt: Geltendmachung der Ansprüche
 
-des mit zehn multiplizierten Betrages sämtlicher Renten, wie er aus der
-Betriebsrechnung hervorgeht.
+###### Art. 20
 
-2 Falls per 31. Dezember keine aktuelle Berechnung der reglementarischen Aus-
+<sup>1</sup> Ansprüche gegenüber dem Sicherheitsfonds sind bei der Geschäftsstelle des Sicherheitsfonds in der von ihr vorgeschriebenen Form geltend zu machen.
 
-trittsleistungen vorliegt, wird der letzte nach Artikel 24 FZG berechnete Wert verwendet.
-Art. 17
+<sup>2</sup> Der Antragsteller muss der Geschäftsstelle des Sicherheitsfonds alle zur Prüfung des Gesuches erforderlichen Unterlagen zur Verfügung stellen und Auskünfte erteilen.
 
-Meldung der Berechnungsgrundlagen für die Beiträge
+<sup>3</sup> Die Geschäftsstelle des Sicherheitsfonds prüft, ob die gesetzlichen Voraussetzungen für Leistungen erfüllt sind und hält ihren Entscheid auf Verlangen der Vorsorgeeinrichtung in einer Verfügung fest.
 
-1 Die registrierten Vorsorgeeinrichtungen melden der Geschäftsstelle des Sicher-
+## 2. Abschnitt: Zuschüsse bei ungünstiger Altersstruktur
 
-heitsfonds:
+###### Art. 21 Meldung und Auszahlung
 
-11
-12
-13
-14
-15
+<sup>1</sup> Die Gesuche um Zuschüsse bei ungünstiger Altersstruktur müssen bis zum 30. Juni nach dem massgeblichen Kalenderjahr eingereicht werden. Die Revisionsstelle der Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Angaben.[^25]
 
-4
+<sup>2</sup> Die Geschäftsstelle des Sicherheitsfonds verrechnet die Zuschüsse mit den Beiträgen und bezahlt allfällige Restguthaben aus.
 
-a.
+###### Art. 22 Anschluss eines Arbeitgebers bei einer einzigen Vorsorgeeinrichtung
 
-die Summe der koordinierten Löhne;
+<sup>1</sup> Ist der Arbeitgeber bei einer einzigen Vorsorgeeinrichtung angeschlossen, so ist die Vorsorgeeinrichtung Antragstellerin. Diese lässt sich vom Arbeitgeber bestätigen, dass sein gesamtes Personal bei ihr versichert ist.
 
-b.
+<sup>2</sup> Sind der Vorsorgeeinrichtung mehrere Arbeitgeber angeschlossen, so muss die Vorsorgeeinrichtung den Arbeitgeber bezeichnen, für dessen Personal sie Zuschüsse verlangt. Auf Verlangen des Sicherheitsfonds muss sie die koordinierten Löhne und Altersgutschriften von allen Versicherten dieses Arbeitgebers vorlegen.
 
-die Summe der Altersgutschriften für ein Kalenderjahr;
+###### Art. 23 Anschluss eines Arbeitgebers bei verschiedenen Vorsorgeeinrichtungen
 
-SR 831.42
-Fassung gemäss Anhang Ziff. 2 der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4279 4653).
-Fassung gemäss Anhang Ziff. 2 der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4279 4653).
-Fassung gemäss Anhang Ziff. 2 der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4279 4653).
-SR 831.42
+<sup>1</sup> Ist der Arbeitgeber bei mehreren Vorsorgeeinrichtungen angeschlossen, so ist er der Antragsteller.
 
-Sicherheitsfonds BVG
+<sup>2</sup> Der Arbeitgeber muss allen beteiligten Vorsorgeeinrichtungen mitteilen, dass er bei verschiedenen Vorsorgeeinrichtungen angeschlossen ist.
 
-831.432.1
+<sup>3</sup> Die Vorsorgeeinrichtungen melden dem Arbeitgeber die Summe der koordinierten Löhne und Altersgutschriften seiner Arbeitnehmer in der von der Geschäftsstelle des Sicherheitsfonds vorgeschriebenen Form. Die Revisionsstelle der Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Angaben.[^26]
 
-c.
+<sup>4</sup> Für die Berechnung der Altersstruktur ist das gesamte bei verschiedenen Vorsorgeeinrichtungen sich befindende Personal des Arbeitgebers massgebend.
 
-die Summe der reglementarischen Austrittsleistungen nach Artikel 2 FZG16;
+<sup>5</sup> Die Geschäftsstelle des Sicherheitsfonds verteilt die Zuschüsse direkt an die berechtigten Vorsorgeeinrichtungen.
 
-d.
+## 3. Abschnitt: Sicherstellung bei zahlungsunfähig gewordenen Vorsorgeeinrichtungen
 
-die Summe der laufenden Renten aus der Betriebsrechnung.
+###### Art. 24 Antragstellerin
 
-2 Die dem FZG unterstellten, nicht registrierten Vorsorgeeinrichtungen melden der
+<sup>1</sup> Antragstellerin für die Leistungen des Sicherheitsfonds ist die zahlungsunfähig gewordene Vorsorgeeinrichtung oder die Rechtsträgerin des insolvent gewordenen Versichertenkollektivs.
 
-Geschäftsstelle des Sicherheitsfonds:
-a.
+<sup>2</sup> Die Aufsichtsbehörde bestätigt zuhanden des Sicherheitsfonds, dass über die Vorsorgeeinrichtung ein Liquidations- oder Konkursverfahren oder ein ähnliches Verfahren eröffnet worden ist.
 
-die Summe der reglementarischen Austrittsleistungen nach Artikel 2 FZG;
+###### Art. 25 Zahlungsunfähigkeit
 
-b.
+<sup>1</sup> Zahlungsunfähig ist eine Vorsorgeeinrichtung oder ein Versichertenkollektiv, wenn die Vorsorgeeinrichtung oder das Versichertenkollektiv fällige gesetzliche oder reglementarische Leistungen nicht erbringen kann und eine Sanierung nicht mehr möglich ist.
 
-die Summe der laufenden Renten aus der Betriebsrechnung.
+<sup>2</sup>
 
-3 Die Meldungen für das Kalenderjahr haben jährlich bis zum 30. Juni des nachfol-
+Nicht mehr möglich ist die Sanierung:
 
-genden Kalenderjahres in der von der Geschäftsstelle vorgeschriebenen Form zu
-erfolgen.
-4 Die Kontrollstelle der Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Meldungen.
+- a. einer Vorsorgeeinrichtung, wenn über sie ein Liquidations- oder Konkursverfahren oder ein ähnliches Verfahren eröffnet worden ist;
+- b.[^27] eines Versichertenkollektivs, wenn über den Arbeitgeber ein Konkursverfahren oder ein ähnliches Verfahren eröffnet worden ist.
 
-Art. 18
+<sup>3</sup> Die Aufsichtsbehörde informiert die Geschäftsstelle des Sicherheitsfonds, wenn über eine Vorsorgeeinrichtung ein Liquidations- oder Konkursverfahren oder ein ähnliches Verfahren eröffnet worden ist.
 
-Beitragssätze
+###### Art. 26 Art und Umfang der Sicherstellung
 
-1 Der Stiftungsrat legt jährlich die Beitragssätze fest und unterbreitet diese dem BSV
+<sup>1</sup> Der Sicherheitsfonds stellt den Betrag sicher, welcher der Vorsorgeeinrichtung zur Erfüllung ihrer gesetzlichen oder reglementarischen Verpflichtungen fehlt. Der Sicherheitsfonds kann bis zum Abschluss des Liquidations- oder Konkursverfahrens Vorschüsse leisten.
 
-zur Genehmigung.
-2 Er teilt die Beitragssätze für ein Kalenderjahr jeweils bis zum 31. Oktober des Vor-
+<sup>2</sup> Die Geschäftsstelle des Sicherheitsfonds legt im Einzelfall die geeignetste Art der Sicherstellung fest.
 
-jahres den Vorsorgeeinrichtungen mit.
-Art. 19
+<sup>3</sup> Der Sicherheitsfonds leistet die Sicherheit zweckgebunden zugunsten der zahlungsunfähigen Vorsorgeeinrichtung. Die Liquidations- oder Konkursverwaltung hat die Sicherheitsleistung neben der Liquidations- oder Konkursmasse gesondert zu verwalten. Sind die versicherten Personen einer anderen Vorsorgeeinrichtung oder einer Einrichtung im Sinne von Artikel 4 Absatz 1 FZG[^28] angeschlossen, so hat der Liquidations- oder Konkursverwalter die Sicherheitsleistung an die betreffende Einrichtung zu übertragen.
 
-Fälligkeit der Beiträge
+<sup>4</sup> Der Sicherheitsfonds kann von zahlungsunfähigen Vorsorgeeinrichtungen geführte Leistungsfälle selbst weiterführen. Der Stiftungsrat kann dafür ein Reglement erlassen, welches der Oberaufsichtskommission zur Genehmigung zu unterbreiten ist.[^29]
 
-1 Die Beiträge für ein Kalenderjahr werden am 30. Juni des Folgejahres fällig. Sie
+###### Art. 26a[^30] Sicherstellung der vergessenen Guthaben
 
-werden auf dieses Datum hin belastet oder sie sind bis zu diesem Datum einzuzahlen.
-2 Bei der Überprüfung der Abrechnung festgestellte Differenzbeträge werden ein-
+Der Sicherheitsfonds stellt den Betrag der vergessenen Guthaben von liquidierten Vorsorgeeinrichtungen nur dann sicher, wenn die Versicherten nachweisen, dass das Guthaben bei der liquidierten Vorsorgeeinrichtung bestand.
 
-gefordert oder gutgeschrieben.
+# 4. Kapitel: Schlussbestimmungen
 
-3. Kapitel: Leistungen
-1. Abschnitt: Geltendmachung der Ansprüche
-Art. 20
-1 Ansprüche
-
-gegenüber dem Sicherheitsfonds sind bei der Geschäftsstelle des
-Sicherheitsfonds in der von ihr vorgeschriebenen Form geltend zu machen.
-
-2 Der Antragsteller muss der Geschäftsstelle des Sicherheitsfonds alle zur Prüfung
-
-des Gesuches erforderlichen Unterlagen zur Verfügung stellen und Auskünfte erteilen.
-3 Die Geschäftsstelle des Sicherheitsfonds prüft, ob die gesetzlichen Voraussetzun-
-
-gen für Leistungen erfüllt sind und hält ihren Entscheid auf Verlangen der Vorsorgeeinrichtung in einer Verfügung fest.
-16
-
-SR 831.42
-
-5
-
-831.432.1
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
-2. Abschnitt: Zuschüsse bei ungünstiger Altersstruktur
-Art. 21
-
-Meldung und Auszahlung
-
-1 Die Gesuche um Zuschüsse bei ungünstiger Altersstruktur müssen bis zum 30. Juni
-
-nach dem massgeblichen Kalenderjahr eingereicht werden. Die Kontrollstelle der
-Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Angaben.
-2 Die Geschäftsstelle des Sicherheitsfonds verrechnet die Zuschüsse mit den Beiträ-
-
-gen und bezahlt allfällige Restguthaben aus.
-Art. 22
-
-Anschluss eines Arbeitgebers bei einer einzigen Vorsorgeeinrichtung
-
-1 Ist der Arbeitgeber bei einer einzigen Vorsorgeeinrichtung angeschlossen, so ist
-
-die Vorsorgeeinrichtung Antragstellerin. Diese lässt sich vom Arbeitgeber bestätigen, dass sein gesamtes Personal bei ihr versichert ist.
-2 Sind der Vorsorgeeinrichtung mehrere Arbeitgeber angeschlossen, so muss die
-
-Vorsorgeeinrichtung den Arbeitgeber bezeichnen, für dessen Personal sie Zuschüsse
-verlangt. Auf Verlangen des Sicherheitsfonds muss sie die koordinierten Löhne und
-Altersgutschriften von allen Versicherten dieses Arbeitgebers vorlegen.
-Art. 23
-
-Anschluss eines Arbeitgebers bei verschiedenen
-Vorsorgeeinrichtungen
-
-1 Ist der Arbeitgeber bei mehreren Vorsorgeeinrichtungen angeschlossen, so ist er
-
-der Antragsteller.
-2 Der Arbeitgeber muss allen beteiligten Vorsorgeeinrichtungen mitteilen, dass er
-
-bei verschiedenen Vorsorgeeinrichtungen angeschlossen ist.
-3 Die Vorsorgeeinrichtungen melden dem Arbeitgeber die Summe der koordinierten
-
-Löhne und Altersgutschriften seiner Arbeitnehmer in der von der Geschäftsstelle des
-Sicherheitsfonds vorgeschriebenen Form. Die Kontrollstelle der Vorsorgeeinrichtung bestätigt die Richtigkeit und Vollständigkeit der Angaben.
-4 Für die Berechnung der Altersstruktur ist das gesamte bei verschiedenen Vorsor-
-
-geeinrichtungen sich befindende Personal des Arbeitgebers massgebend.
-5 Die
-
-Geschäftsstelle des Sicherheitsfonds verteilt die Zuschüsse direkt an die
-berechtigten Vorsorgeeinrichtungen.
-
-3. Abschnitt: Sicherstellung bei zahlungsunfähig gewordenen
-Vorsorgeeinrichtungen
-Art. 24
-
-Antragstellerin
-
-1 Antragstellerin für die Leistungen des Sicherheitsfonds ist die zahlungsunfähig
-
-gewordene Vorsorgeeinrichtung oder die Rechtsträgerin des insolvent gewordenen
-Versichertenkollektivs.
-6
-
-Sicherheitsfonds BVG
-
-831.432.1
-
-2 Die Aufsichtsbehörde bestätigt zuhanden des Sicherheitsfonds, dass über die Vor-
-
-sorgeeinrichtung ein Liquidations- oder Konkursverfahren oder ein ähnliches Verfahren eröffnet worden ist.
-Art. 25
-
-Zahlungsunfähigkeit
-
-1 Zahlungsunfähig
-
-ist eine Vorsorgeeinrichtung oder ein Versichertenkollektiv,
-wenn die Vorsorgeeinrichtung oder das Versichertenkollektiv fällige gesetzliche
-oder reglementarische Leistungen nicht erbringen kann und eine Sanierung nicht
-mehr möglich ist.
-
-2 Nicht mehr möglich ist die Sanierung:
-
-a.
-
-einer Vorsorgeeinrichtung, wenn über sie ein Liquidations- oder Konkursverfahren oder ein ähnliches Verfahren eröffnet worden ist;
-
-b.
-
-eines Versichertenkollektivs, wenn der Arbeitgeber mit der Prämienzahlung
-im Verzug ist und über ihn ein Konkursverfahren oder ein ähnliches Verfahren eröffnet worden ist.
-
-3 Die Aufsichtsbehörde informiert die Geschäftsstelle des Sicherheitsfonds, wenn
-
-über eine Vorsorgeeinrichtung ein Liquidations- oder Konkursverfahren oder ein
-ähnliches Verfahren eröffnet worden ist.
-Art. 26
-
-Art und Umfang der Sicherstellung
-
-1 Der Sicherheitsfonds stellt den Betrag sicher, welcher der Vorsorgeeinrichtung zur
-
-Erfüllung ihrer gesetzlichen oder reglementarischen Verpflichtungen fehlt. Der
-Sicherheitsfonds kann bis zum Abschluss des Liquidations- oder Konkursverfahrens
-Vorschüsse leisten.
-2 Die Geschäftsstelle des Sicherheitsfonds legt im Einzelfall die geeignetste Art der
-Sicherstellung fest.
-3 Der
-
-Sicherheitsfonds leistet die Sicherheit zweckgebunden zugunsten der zahlungsunfähigen Vorsorgeeinrichtung. Die Liquidations- oder Konkursverwaltung hat
-die Sicherheitsleistung neben der Liquidations- oder Konkursmasse gesondert zu
-verwalten. Sind die versicherten Personen einer anderen Vorsorgeeinrichtung oder
-einer Einrichtung im Sinne von Artikel 4 Absatz 1 FZG17 angeschlossen, so hat der
-Liquidations- oder Konkursverwalter die Sicherheitsleistung an die betreffende Einrichtung zu übertragen.
-Art. 26a18
-
-Sicherstellung der vergessenen Guthaben
-
-Der Sicherheitsfonds stellt den Betrag der vergessenen Guthaben von liquidierten
-Vorsorgeeinrichtungen nur dann sicher, wenn die Versicherten nachweisen, dass das
-Guthaben bei der liquidierten Vorsorgeeinrichtung bestand.
-
-17
-18
-
-SR 831.42
-Eingefügt durch Ziff. II der V vom 19. April 1999 (AS 1999 1773).
-
-7
-
-831.432.1
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
-4. Kapitel: Schlussbestimmungen
-Art. 27
-
-Aufhebung bisherigen Rechts
+###### Art. 27 Aufhebung bisherigen Rechts
 
 Es werden aufgehoben:
-a.
 
-die Verordnung vom 17. Dezember 198419 über die Errichtung der Stiftung
-Sicherheitsfonds BVG;
+- a. die Verordnung vom 17. Dezember 1984[^31] über die Errichtung der Stiftung Sicherheitsfonds BVG;
+- b. die Verordnung vom 7. Mai 1986[^32] über die Verwaltung des Sicherheitsfonds BVG;
+- c. das Beitrags- und Leistungsreglement vom 23. Juni 1986[^33] der Stiftung Sicherheitsfonds BVG.
 
-b.
+###### Art. 28 Änderung bisherigen Rechts
 
-die Verordnung vom 7. Mai 198620 über die Verwaltung des Sicherheitsfonds BVG;
+…[^34]
 
-c.
+###### Art. 29[^35]
 
-das Beitrags- und Leistungsreglement vom 23. Juni 198621 der Stiftung
-Sicherheitsfonds BVG.
-
-Art. 28
-
-Änderung bisherigen Rechts
-
-Die Verordnung vom 29. Juni 198322 über die Beaufsichtigung und Registrierung
-der Vorsorgeeinrichtungen wird wie folgt geändert:
-Art. 10 Abs. 2
-Aufgehoben
-Art. 2923
-Art. 30
-
-Inkrafttreten
+###### Art. 30 Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 1998 in Kraft.
 
-19
-20
-21
-22
-23
-
-8
-
-[AS 1985 12]
-[AS 1986 867, 1989 1900, 1996 2243 Ziff. I 212 3451]
-[AS 1986 1703]
-SR 831.435.1
-Aufgehoben durch Ziff. IV 49 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^1]: SR 831.40
+[^2]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^3]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^4]: SR 831.42
+[^5]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^6]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^7]: SR 831.42
+[^8]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^9]: SR 831.42
+[^10]: SR 831.42
+[^11]: SR 831.42
+[^12]: Eingefügt durch Anhang Ziff. 2 der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4279, 4653).
+[^13]: SR 831.425
+[^14]: SR 831.441.1
+[^15]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^16]: SR 831.42
+[^17]: Eingefügt durch Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^18]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^19]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^20]: SR 831.42
+[^21]: SR 831.42
+[^22]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^23]: Eingefügt durch Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^24]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^25]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^26]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^27]: Fassung gemäss Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^28]: SR 831.42
+[^29]: Eingefügt durch Anhang Ziff. 1 der V vom 10. und 22. Juni 2011, in Kraft seit 1. Jan. 2012 (AS 2011 3435).
+[^30]: Eingefügt durch Ziff. II der V vom 19. April 1999 (AS 1999 1773).
+[^31]: [AS 1985 12]
+[^32]: [AS 1986 867; 1989 1900; 1996 2243 Ziff. I 2.12, 3451]
+[^33]: [AS 1986 1703]
+[^34]: Die Änderung kann unter AS 1998 1662 konsultiert werden.
+[^35]: Aufgehoben durch Ziff. IV 49 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
