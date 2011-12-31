@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/480_480_480"
 title: "Ordonnance du 6 mai 1981 sur la durée du travail et du repos des conducteurs professionnels de véhicules légers affectés au transport de personnes et de voitures de tourisme lourdes (OTR 2)"
 short: "OTR 2"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20111001-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/480_480_480/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-480_480_480-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la durée du travail et du repos des conducteurs
 professionnels de véhicules légers affectés au transport
 de personnes et de voitures de tourisme lourdes1
 (OTR 2)2
-du 6 mai 1981 (Etat le 1er octobre 2011)
+du 6 mai 1981 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 56 et 103 de la loi fédérale du 19 décembre 1958 sur la circulation routière
@@ -31,11 +31,15 @@ Art. 14
 
 Objet
 
-La présente ordonnance réglemente la durée du travail, de la conduite et du repos
+1 La présente ordonnance réglemente la durée du travail, de la conduite et du repos
+
 des conducteurs professionnels de véhicules automobiles affectés au transport de
 personnes, qui ne sont pas soumis à l’ordonnance du 19 juin 1995 sur les chauffeurs
 (OTR 1)5; elle régit également les contrôles auxquels ils sont soumis, ainsi que les
 obligations de leurs employeurs.
+2 Les dispositions de la loi fédérale du 13 mars 1964 sur le travail6, en particulier les
+dispositions relatives à la compensation du travail de nuit, sont réservées.7
+
 Art. 2
 
 Définitions
@@ -46,13 +50,9 @@ a.
 
 LCR pour la loi fédérale sur la circulation routière;
 
-b.6
+b.8
 
-OETV pour l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers7;
-
-c.
-
-OAV pour l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules8;
+OETV pour l’ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers9;
 
 RO 1981 480
 1
@@ -69,30 +69,31 @@ Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1e
 5
 RS 822.221
 6
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er oct. 1995
-(RO 1995 4028).
+RS 822.11
 7
-RS 741.41
-8
-RS 741.31
+Introduit par le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 3909).
 
 1
 
 822.222
+c.
 
 Protection des travailleurs
 
-d. 9 OCCR pour l’ordonnance du 28 mars 2007 sur le contrôle de la circulation
-routière10;
+OAV pour l’ordonnance du 20 novembre 1959 sur l’assurance des véhicules10;
+
+d.11 OCCR pour l’ordonnance du 28 mars 2007 sur le contrôle de la circulation
+routière12;
 e.
 
-DETEC11 pour le Département fédéral de l’environnement, des transports,
-de l’énergie et de la communication12;
+DETEC13 pour le Département fédéral de l’environnement, des transports,
+de l’énergie et de la communication14;
 
-f. 13 OFROU pour l’Office fédéral des routes14.
+f.15 OFROU pour l’Office fédéral des routes16.
 2 Au sens de la présente ordonnance on entend par:
 
-a.15 conducteur, toute personne qui, même pendant une courte période, conduit
+a.17 conducteur, toute personne qui, même pendant une courte période, conduit
 l’un des véhicules mentionnés à l’art. 3, al. 1;
 b.
 
@@ -115,53 +116,59 @@ d.
 employeur, celui qui en tant que propriétaire d’entreprise ou supérieur est en
 droit de donner des instructions au conducteur;
 
-e.16 durée de travail, le temps pendant lequel le salarié doit se tenir à la disposition de l’employeur; elle englobe aussi le simple temps de présence et les
+e.18 durée de travail, le temps pendant lequel le salarié doit se tenir à la disposition de l’employeur; elle englobe aussi le simple temps de présence et les
 pauses inférieures à un quart d’heure; la durée du travail comprend en outre
-le temps pendant lequel le salarié exerce une activité lucrative pour un autre
-employeur.
-
+8
 9
 10
 11
-
 12
 13
-14
 
+14
 15
 16
 
+17
+18
+
 2
 
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er oct. 1995
+(RO 1995 4028).
+RS 741.41
+RS 741.31
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 3909).
 RS 741.013
 Nouvelle expression selon l’art. 1 ch. 22 de l’O du 22 juin 1998, en vigueur depuis le
-1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette mod. dans tout le présent
+texte.
 Nouvelle expression selon l’art. 1 ch. 22 de l’O du 22 juin 1998, en vigueur depuis le
 1er janv. 1998 (RO 1998 1796).
 Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
 (RO 2011 3909).
 Nouvelle expression selon l’art. 1 ch. 22 de l’O du 22 juin 1998, en vigueur depuis le
-1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette mod. dans tout le présent
+texte.
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er oct. 1995
 (RO 1995 4028).
 Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er mai 1998
 (RO 1998 1188).
 
-Ordonnance sur les chauffeurs – OTR 2
+Ordonnance sur les chauffeurs. OTR 2
 
 822.222
 
-f.17 durée de la conduite, le temps consacré à la conduite d’un des véhicules
+le temps pendant lequel le salarié exerce une activité lucrative pour un autre
+employeur.
+f.19 durée de la conduite, le temps consacré à la conduite d’un des véhicules
 mentionnés à l’art. 3, al. 1;
 g.
 
 activité professionnelle, la durée du travail d’un salarié ou la durée de la conduite s’il s’agit d’un conducteur indépendant;
 
-h. 18 autorité d’exécution, l’autorité qui est compétente selon le droit cantonal
+h.20 autorité d’exécution, l’autorité qui est compétente selon le droit cantonal
 pour effectuer les contrôles sur la route et dans les entreprises (art. 31, al. 1).
 L’art. 4 OCCR s’applique aux contrôles exécutés par les bureaux de douane.
 
@@ -177,31 +184,28 @@ Principes
 
 res (art. 10, al. 2, OETV), de voitures de tourisme lourdes (art. 11, al. 2, let. b,
 OETV), d’autocars ne comptant pas plus de 16 places assises outre le siège du
-conducteur (art. 11, al. 2, let. d, OETV en relation avec l’art. 4, al. 2bis, OTR 119) et
+conducteur (art. 11, al. 2, let. d, OETV en relation avec l’art. 4, al. 2bis, OTR 121) et
 de quadricycles légers à moteur, quadricycles à moteur et tricycles à moteur (art. 15
-OETV), qui sont utilisés pour des transports de personnes à titre professionnel.20
+OETV), qui sont utilisés pour des transports de personnes à titre professionnel.22
 1bis Sont réputées professionnelles les courses qui sont effectuées régulièrement par
 
 un conducteur ou avec un véhicule, dans le but de réaliser un profit économique. Les
 courses sont régulières si elles sont effectuées au moins deux fois dans des intervalles de moins de seize jours. Le profit économique est réputé réalisé lorsque le prix
 requis pour la course dépasse les coûts du véhicule et l’indemnisation des dépenses
-du conducteur.21
+du conducteur.23
 1ter Sont également considérés comme transports professionnels de personnes les
 
-transports de personnes effectués au moyen de véhicules de location avec chauffeur.22
+transports de personnes effectués au moyen de véhicules de location avec chauffeur.24
 2 Lorsqu’un conducteur circule à l’étranger avec un véhicule immatriculé en Suisse
 
 et comptant huit places assises au maximum, outre le siège du conducteur, la présente ordonnance est applicable à moins que les accords internationaux ratifiés par la
-Suisse contiennent des clauses plus sévères. Les conducteurs de véhicules comptant
-plus de huit places assises, outre le siège du conducteur, sont régis par l’OTR 1.23
 
-17
-18
 19
 20
 21
 22
 23
+24
 
 Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er oct. 1995
 (RO 1995 4028).
@@ -214,8 +218,6 @@ Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er mai 19
 (RO 1998 1188).
 Introduit par le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er mai 1998
 (RO 1998 1188).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er mai 1998
-(RO 1998 1188).
 
 3
 
@@ -223,11 +225,13 @@ Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1e
 
 Protection des travailleurs
 
+Suisse contiennent des clauses plus sévères. Les conducteurs de véhicules comptant
+plus de huit places assises, outre le siège du conducteur, sont régis par l’OTR 1.25
 3 Les
 
 conducteurs qui circulent en Suisse avec des véhicules immatriculés à
 l’étranger (conducteurs de véhicules étrangers) sont tenus d’observer les art. 7 à 11
-de la présente ordonnance, sous réserve des accords internationaux qui ont été ratifiés par la Suisse.24
+de la présente ordonnance, sous réserve des accords internationaux qui ont été ratifiés par la Suisse.26
 
 4 La
 
@@ -258,19 +262,41 @@ destinés à des handicapés, à des écoliers ou à des ouvriers;
 d.
 
 pour lesquels le prix de la course est compris dans d’autres prestations et la
-longueur du trajet ne dépasse pas 50 km.25
+longueur du trajet ne dépasse pas 50 km.27
 
-2 ...26
-3 Lorsqu’un véhicule (conformément à l’art. 3, al. 1) est utilisé pour effectuer une
+2 ...28
+3 Lorsqu’un véhicule visé à l’art. 3, al. 1, est utilisé pour effectuer une course privée,
 
-course privée, seuls les art. 15, 16 et 23 sont applicables.27
+seuls les art. 15 à 16a et 23 sont applicables.29
 4 La présente ordonnance ne s’applique pas aux conducteurs qui sont soumis à la
 
-législation fédérale sur le travail dans les entreprises de transports publics28 et qui
+législation fédérale sur le travail dans les entreprises de transports publics30 et qui
 n’effectuent que des transports régis par cette législation. Lorsqu’elle ne s’applique
 qu’à une partie de leur activité professionnelle, la durée totale de celle-ci ne doit
 toutefois pas dépasser les limites fixées par la présente ordonnance. Les moyens de
 contrôle (art. 14) doivent être utilisés pour l’ensemble de l’activité professionnelle.
+
+25
+26
+27
+28
+29
+30
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er mai 1998
+(RO 1998 1188).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1701).
+Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er mai 1998
+(RO 1998 1188).
+Abrogé par le ch. I de l’O du 25 mars 1998 (RO 1988 1188).
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4947).
+RS 822.21/.211
+
+Ordonnance sur les chauffeurs. OTR 2
 
 Section 3
 
@@ -280,33 +306,12 @@ Art. 5
 
 Durée maximale de la semaine de travail
 
+822.222
+
 1 La durée maximale de la semaine de travail du salarié est de 48 heures et, dans les
 
 entreprises de taxis, de 53 heures.
-2 ...29
-24
-25
-26
-27
-28
-29
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1701).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er mai 1998
-(RO 1998 1188).
-Abrogé par le ch. I de l’O du 25 mars 1998 (RO 1988 1188).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er mai 1998
-(RO 1998 1188).
-RS 822.21/.211
-Abrogé par le ch. I de l’O du 25 mars 1998 (RO 1998 1188).
-
-Ordonnance sur les chauffeurs – OTR 2
-
-822.222
-
+2 ...31
 3 Dans les entreprises où l’on travaille par équipes, les salariés changeront d’équipes
 
 toutes les six semaines au moins, pour autant qu’ils n’aient pas approuvé expressément un autre régime.
@@ -324,7 +329,7 @@ employeur est tenu d’en informer l’autorité d’exécution dans un rapport 
 présenter dans les 14 jours qui suivent la fin du trimestre.
 3 Le travail supplémentaire peut être compensé, soit sous la forme d’une rémunéra-
 
-tion additionnelle selon le code des obligations30, soit par un congé de même durée
+tion additionnelle selon le code des obligations32, soit par un congé de même durée
 au moins. Une telle compensation doit avoir lieu dans les trois mois, à moins que
 l’employeur et le salarié ne soient convenus d’un délai plus long; ce délai ne peut en
 aucun cas excéder douze mois.
@@ -334,30 +339,24 @@ Durée journalière et hebdomadaire maximale de la conduite
 
 1 La durée de la conduite entre deux périodes consécutives de repos quotidien (art. 9)
 
-ne doit pas excéder 9 heures. ...31
+ne doit pas excéder 9 heures. ...33
 2 La durée hebdomadaire de la conduite ne doit pas excéder 45 heures.
 3 Même en cas de travail supplémentaire (art. 6), la durée journalière et hebdoma-
 
 daire maximale de la conduite ne doit pas être dépassée.
-Art. 832
+Art. 834
 
 Pauses
 
 1 Après 4 h. 30 de conduite, le conducteur doit respecter une pause d’au moins
 
 45 minutes, à moins d’entamer, immédiatement après, une période de repos quotidien ou un repos hebdomadaire. Si le conducteur fait une pause avant que 4 h. 30 de
-conduite ne se soient écoulées, une pause de 30 minutes ou deux pauses de 20 minutes chacune suffisent. Pendant les pauses, le conducteur ne conduira aucun véhicule.
-2 Au plus tard après une durée du travail de 5 h. 30, le salarié doit respecter un temps
-
-de pause, à moins d’entamer, immédiatement après, une période de repos quotidien
-ou un repos hebdomadaire. Pendant les pauses, le salarié n’exercera aucune activité
-professionnelle.
-3 Les pauses de travail seront respectées comme suit:
-
-30
 31
 32
+33
+34
 
+Abrogé par le ch. I de l’O du 25 mars 1998 (RO 1998 1188).
 RS 220
 Phrase abrogée par le ch. I de l’O du 25 mars 1998 (RO 1998 1188).
 Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er mai 1998
@@ -368,6 +367,14 @@ Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1e
 822.222
 
 Protection des travailleurs
+
+conduite ne se soient écoulées, une pause de 30 minutes ou deux pauses de 20 minutes chacune suffisent. Pendant les pauses, le conducteur ne conduira aucun véhicule.
+2 Au plus tard après une durée du travail de 5 h. 30, le salarié doit respecter un temps
+
+de pause, à moins d’entamer, immédiatement après, une période de repos quotidien
+ou un repos hebdomadaire. Pendant les pauses, le salarié n’exercera aucune activité
+professionnelle.
+3 Les pauses de travail seront respectées comme suit:
 
 a.
 
@@ -395,7 +402,7 @@ Repos quotidien
 
 1 Le conducteur doit avoir bénéficié d’un repos de 11 heures consécutives, au cours
 
-de la période de 24 heures précédant tout moment où il exerce son activité professionnelle. Ce repos peut être ramené trois fois par semaine à 9 heures.33
+de la période de 24 heures précédant tout moment où il exerce son activité professionnelle. Ce repos peut être ramené trois fois par semaine à 9 heures.35
 2 En l’espace de 24 heures, le conducteur a le droit de diviser le repos quotidien en
 trois périodes au maximum, si
 
@@ -409,12 +416,27 @@ aucune période n’est inférieure à 1 heure et
 
 c.
 
-le repos dure au moins 12 heures au total.34
+le repos dure au moins 12 heures au total.36
 
 3 Pendant le repos quotidien, le conducteur ne doit pas exercer d’activité profession-
 
 nelle.
-Art. 1035
+
+35
+36
+
+6
+
+Nouvelle teneur de la phrase selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le
+1er oct. 1995 (RO 1995 4028).
+Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er mai 1998
+(RO 1998 1188).
+
+Ordonnance sur les chauffeurs. OTR 2
+
+822.222
+
+Art. 1037
 Art. 11
 
 Repos hebdomadaire
@@ -426,26 +448,7 @@ domicile.
 2 L’employeur est tenu d’accorder annuellement, aux salariés appelés à travailler le
 
 dimanche, au moins 20 jours de repos coïncidant avec un dimanche ou un jour
-férié.36 Le repos de 24 heures destiné à compenser le travail du dimanche doit être
-33
-34
-35
-36
-
-6
-
-Nouvelle teneur de la phrase selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le
-1er oct. 1995 (RO 1995 4028).
-Nouvelle teneur selon le ch. I de l’O du 25 mars 1998, en vigueur depuis le 1er mai 1998
-(RO 1998 1188).
-Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 4028).
-Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er oct. 1995
-(RO 1995 4028).
-
-Ordonnance sur les chauffeurs – OTR 2
-
-822.222
-
+férié.38 Le repos de 24 heures destiné à compenser le travail du dimanche doit être
 accordé l’un des six jours ouvrables précédant ou suivant immédiatement le dimanche de travail; il ne doit pas commencer après 06.00 ni se terminer avant 20.00 heures. Entre deux jours de repos, il ne s’écoulera pas plus de douze jours de travail.
 3 Le jour de repos est réputé coïncider avec un dimanche ou un jour férié lorsque, sur les
 24 heures consécutives, 18 au moins tombent sur un dimanche ou un jour férié.
@@ -471,7 +474,20 @@ cours de la même période de quatre semaines.
 
 comprises entre 07.00 et 18.00 heures. Une journée de congé formée de deux demi
 journées doit comprendre l’intervalle complet de 07.00 à 18.00 heures, le repos quotidien (art. 9) devant être pris immédiatement avant ou après.
+
+37
+38
+
+Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 4028).
+Nouvelle teneur selon le ch. I de l’O du 19 juin 1995, en vigueur depuis le 1er oct. 1995
+(RO 1995 4028).
+
+7
+
+822.222
 Art. 13
+
+Protection des travailleurs
 
 Compensation interdite
 
@@ -489,10 +505,7 @@ Moyens de contrôle
 
 Pour contrôler si la durée du travail, de la conduite et du repos a été observée (art. 5
 à 12), il faut se fonder notamment:
-a.
-
-sur les indications enregistrées par le tachygraphe (art. 15 et 16);
-
+a. 39 sur les indications enregistrées par le tachygraphe (art. 15 et 16a);
 b.
 
 sur les inscriptions faites dans le livret de travail (art. 17 et 18), les rapports
@@ -502,12 +515,8 @@ journaliers à l’usage de l’entreprise (art. 19, al. 1) ou les cartes de con
 c.
 
 sur les inscriptions figurant dans le registre de la durée du travail, de la conduite et du repos (art. 21).
-7
 
-822.222
 Art. 15
-
-Protection des travailleurs
 
 Emploi du tachygraphe
 
@@ -520,7 +529,7 @@ conducteur que cela concerne.
 graphe doit être maintenu continuellement en fonction; il faut choisir la position
 «Pause» (position «0» ou symbole «chaise»). Si la position pause ne permet pas de
 distinguer clairement entre les courses privées et professionnelles, le conducteur
-tiendra un contrôle permanent des courses privées qu’il effectue.37
+tiendra un contrôle permanent des courses privées qu’il effectue.40
 3 Sur demande des autorités d’exécution, le conducteur doit ouvrir le tachygraphe et
 donner les renseignements utiles. Il peut l’ouvrir en cours de route pour contrôler
 son fonctionnement, mais au maximum une fois par jour.
@@ -533,34 +542,33 @@ Disques d’enregistrement du tachygraphe
 
 disques neufs appropriés au tachygraphe; si la veille était un jour de travail il doit
 aussi emporter le disque comprenant les inscriptions de ce jour-là ou une copie de
-ces inscriptions. Seuls peuvent être utilisés des disques homologués, qui sont autorisés pour l’appareil monté dans le véhicule. Le conducteur doit conserver soigneusement ces disques.
+ces inscriptions. Seuls peuvent être utilisés des disques homologués, qui sont autori39
+40
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4947).
+Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
+(RO 2006 1701).
+
+Ordonnance sur les chauffeurs. OTR 2
+
+822.222
+
+sés pour l’appareil monté dans le véhicule. Le conducteur doit conserver soigneusement ces disques.
 2 Le conducteur n’utilisera pas plus d’un disque par véhicule et par jour, et chaque
 
 disque ne servira qu’une fois. Lorsque plus de deux conducteurs accomplissent la
 totalité de leur travail quotidien sur le même véhicule équipé d’un tachygraphe servant à l’enregistrement journalier (travail par équipes), l’autorité d’exécution peut
 autoriser chaque conducteur à utiliser un disque individuel, à condition que la totalité du travail quotidien accompli par le conducteur y soit enregistré et que cela permette un contrôle plus efficace. La validité de l’autorisation sera limitée à une année;
-l’OFROU38 recevra une copie de cette autorisation. Celui-ci peut admettre d’autres
+l’OFROU41 recevra une copie de cette autorisation. Celui-ci peut admettre d’autres
 exceptions dans des cas particuliers.
 3 Chaque jour, avant de reprendre le véhicule, le conducteur inscrira lisiblement, sur
 
 le disque du tachygraphe servant à l’enregistrement journalier, son nom et celui du
 deuxième conducteur s’il y a lieu, ainsi que la date, le numéro des plaques de contrôle du véhicule et le kilométrage en début de course. Au plus tard à la fin du travail, il notera le nouveau kilométrage et le total des kilomètres parcourus; s’il y a un
 changement de conducteurs, il rectifiera l’inscription des noms.
-
-37
-38
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 29 mars 2006, en vigueur depuis le 1er nov. 2006
-(RO 2006 1701).
-Nouvelle expression selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le
-1er oct. 2011 (RO 2011 3909). Il a été tenu compte de cette modification dans tout le présent texte.
-
-Ordonnance sur les chauffeurs – OTR 2
-
-822.222
-
 4 Dans les tachygraphes hebdomadaires, le conducteur introduira un jeu hebdoma-
 
 daire complet de disques le premier jour de travail de la semaine, avant de reprendre
@@ -579,20 +587,42 @@ contrôle efficace. Une telle décision doit être notifiée par écrit à la pe
 conducteurs supplémentaires doivent inscrire leurs noms, selon qu’ils ont utilisé la
 position «1» ou «2» du tachygraphe, à côté du nom du conducteur 1 ou 2; ils peuvent aussi inscrire leurs noms, suivis de l’indication qui convient «1» ou «2», sur le
 champ non gravé du disque.
-6bis Si le véhicule est équipé d’un tachygraphe conformément à l’art. 100, al. 1,
-OETV, ou d’un tachygraphe que l’OFROU aura jugé équivalent (art. 222, al. 9,
-let. c, OETV), on applique, au lieu des art. 15, al. 1 et 3, et 16 de la présente ordonnance, les prescriptions d’utilisation énoncées aux art. 14 à 14d OTR 139. Sont en
-outre applicables, dans ce cas, les règles concernant l’utilisation du livret de travail
-énoncées à l’art. 15 OTR 1.40
+6bis ...42
 7 Les inscriptions facultatives seront portées de manière que la lecture du disque
 
 reste facile.
 8 Les disques et jeux de disques utilisés doivent être remis à l’employeur au plus tard
 
 le premier jour de travail de la semaine suivante et, lors de courses à l’étranger,
+41
+
+42
+
+Nouvelle expression selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le
+1er oct. 2011 (RO 2011 3909). Il a été tenu compte de cette mod. dans tout le présent
+texte.
+Introduit par le ch. I de l’O du 19 juin 1995 (RO 1995 4028). Abrogé par le ch. I de l’O
+du 12 oct. 2011, avec effet au 1er janv. 2012 (RO 2011 4947).
+
+9
+
+822.222
+
+Protection des travailleurs
+
 après le retour en Suisse. Chaque jeu de disque sera agrafé. Les disques et les jeux
 de disques doivent être classés et conservés par ordre chronologique et par véhicule
 (art. 23, al. 3).
+Art. 16a43
+
+Tachygraphe au sens de l’art. 100, al. 1, let. a et b, OETV44
+
+Si le véhicule est équipé d’un tachygraphe numérique conformément à l’annexe I B
+du règlement no 3821/8545 ou d’un tachygraphe analogique conformément à
+l’annexe I dudit règlement, ou s’il est muni d’un tachygraphe que le Conseil fédéral
+aura jugé équivalent (art. 222, al. 9, let. c, OETV), les art. 13 à 15, 16a, 18 et 21,
+al. 2, OTR 146 s’appliquent à la place des art. 14, 15, al. 1 et 3, 16, 17, 18, 23 et 28,
+al. 2, de la présente ordonnance.
 Art. 17
 
 Livret de travail
@@ -604,22 +634,8 @@ sur demande à l’autorité d’exécution et qu’il remplira d’une écritur
 
 sur lesquelles le conducteur inscrira à la main les renseignements concernant la
 durée du travail, de la conduite et du repos qui sont nécessaires pour les contrôles.
-
-39
-40
-
-RS 822.221
-Introduit par le ch. I de l’O du 19 juin 1995 (RO 1995 4028). Nouvelle teneur selon le
-ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 3909).
-
-9
-
-822.222
-
-Protection des travailleurs
-
 L’OFROU décide du contenu, de la présentation et des dimensions du livret de
-travail. L’OFROU des constructions et de la logistique41 l’édite et le met à la disposition des cantons au prix de revient.
+travail. L’OFROU des constructions et de la logistique47 l’édite et le met à la disposition des cantons au prix de revient.
 3 Le conducteur n’utilisera qu’un livret de travail à la fois, même s’il est au service
 
 de plus d’un employeur. Le livret de travail est personnel et intransmissible.
@@ -640,6 +656,25 @@ Tenue du livret de travail
 2 Le salarié inscrira chaque jour, en regard des rubriques de la feuille hebdomadaire,
 
 les renseignements suivants:
+43
+44
+45
+46
+47
+
+10
+
+Introduit par le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4947).
+RS 741.41
+Teneur selon l’annexe 2 ch. 14 OETV
+RS 822.221
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+
+Ordonnance sur les chauffeurs. OTR 2
+
+822.222
+
 a.
 
 en commençant son travail: la durée du repos ininterrompu qui a précédé le
@@ -670,7 +705,7 @@ au terme de la course: l’heure à laquelle elle s’est terminée.
 feuilles quotidiennes du livret de travail:
 a.
 
-lorsque le tachygraphe ne fonctionne pas ou
+lorsque le tachygraphe ne fonctionne pas; ou
 
 b.
 
@@ -681,16 +716,6 @@ lorsque le véhicule a déjà été conduit, le jour en question, par deux condu
 crira chaque jour la date, le numéro de la plaque de contrôle et le kilométrage du
 véhicule ainsi que la durée ininterrompue du repos qui a précédé le début du travail.
 Les indications graphiques devront être faites de manière suivie, à savoir au commencement du travail, à chaque changement d’activité (temps de conduite, autres
-41
-
-10
-
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-
-Ordonnance sur les chauffeurs – OTR 2
-
-822.222
-
 travaux, pauses et temps de repos), ainsi qu’à la fin du travail. Les pauses inférieures
 à 15 minutes ne doivent pas être inscrites. A la fin du travail, le conducteur inscrira
 la durée totale de chaque genre d’activité et le nouveau kilométrage, puis il signera
@@ -714,7 +739,13 @@ plies ou lorsque les rapports de service prennent fin.
 9 Il y a lieu d’observer en outre les «directives pour la tenue du livret de travail» éta-
 
 blies par l’OFROU, qui sont remises avec le livret de travail.
+
+11
+
+822.222
 Art. 19
+
+Protection des travailleurs
 
 Dispense de l’obligation de remplir le livret de travail
 
@@ -741,12 +772,6 @@ courses en dehors de l’horaire.
 4 Le conducteur emportera, avec le livret de travail, la décision de dispense établie
 
 selon l’al. 3.
-11
-
-822.222
-
-Protection des travailleurs
-
 5 L’OFROU
 
 peut donner des instructions concernant l’autorisation d’établir des
@@ -779,6 +804,12 @@ Registre de la durée du travail, de la conduite et du repos
 
 madaires du tachygraphe, les feuilles hebdomadaires et quotidiennes du livret de
 travail et, s’il y a lieu, les rapports journaliers à l’usage de l’entreprise ou les cartes
+12
+
+Ordonnance sur les chauffeurs. OTR 2
+
+822.222
+
 de contrôle (art. 19, al. 1, art. 25, al. 4), l’employeur s’assurera de manière constante
 que les dispositions sur la durée du travail, de la conduite et du repos (art. 5 à 12)
 sont observées. A cet effet, il inscrira, pour chaque conducteur, les indications suivantes dans un registre:
@@ -815,17 +846,10 @@ journalière de la conduite et le repos hebdomadaire; l’al. 2 est applicable p
 double de la décision de dispense peut remplacer le registre. Tout dépassement
 éventuel de la durée hebdomadaire du travail, fixée dans la décision, doit cependant
 être noté dans le registre.
-
-12
-
-Ordonnance sur les chauffeurs – OTR 2
-
-822.222
-
 5 A la fin du mois au plus tard, le registre prévu aux al. 1 et 3 doit contenir toutes les
 
 inscriptions relatives à l’avant-dernier mois. Pour les conducteurs travaillant à
-l’étranger, le registre doit être établi dès qu’ils sont rentrés en Suisse. 42
+l’étranger, le registre doit être établi dès qu’ils sont rentrés en Suisse.48
 6 L’employeur qui fait tenir le registre par des tiers reste responsable de l’exactitude
 
 des inscriptions.
@@ -845,6 +869,17 @@ moyens de contrôle (art. 15 à 19) et les lui remette en temps voulu.
 3 L’employeur mettra à la disposition du conducteur le livret de travail ainsi que les
 
 clefs et disques nécessaires à l’utilisation du tachygraphe. Le cas échéant, le conducteur doit annoncer le plus vite possible à son employeur toute défectuosité du tachygraphe.
+48
+
+Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 3909).
+
+13
+
+822.222
+
+Protection des travailleurs
+
 4 L’employeur établira une liste comprenant les noms des conducteurs, leur adresse
 
 et leur date de naissance ainsi que les numéros de leurs livrets de travail.
@@ -865,10 +900,7 @@ a.
 
 le registre de la durée du travail, de la conduite et du repos (art. 21);
 
-b.
-
-les disques et les jeux hebdomadaires du tachygraphe (art. 16);
-
+b.49 les disques et les jeux hebdomadaires du tachygraphe (art. 16 et 16a);
 c.
 
 les feuilles hebdomadaires et quotidiennes du livret de travail et les livrets de
@@ -883,22 +915,10 @@ décisions de dispense (art. 19, al. 1 et 3).
 4 Les succursales qui disposent des véhicules d’une manière autonome doivent con-
 
 server ces documents à leur siège.
-
-42
-
-Nouvelle teneur selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
-(RO 2011 3909).
-
-13
-
-822.222
-
-Protection des travailleurs
-
 5 Sur demande, les documents seront présentés ou envoyés aux autorités d’exécu-
 
 tion.
-Art. 2443
+Art. 2450
 
 Section 5
 
@@ -913,13 +933,29 @@ Chauffeurs de taxis
 dans des agglomérations urbaines, des prescriptions dérogeant aux art. 5, 6, 8, 9, 11,
 12, 17, 18 et 21 et peuvent même déclarer que ces prescriptions s’appliqueront aussi
 aux conducteurs de taxis indépendants. Les cantons peuvent déléguer cette compétence aux communes.
-2 ...44
+2 ...51
 3 Les cantons surveillent l’application des prescriptions communales.
+
+49
+50
+51
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 4947).
+Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 4028).
+Abrogé par le ch. I de l’O du 29 mars 2006, avec effet au 1er nov. 2006 (RO 2006 1701).
+
+Ordonnance sur les chauffeurs. OTR 2
+
+822.222
+
 4 Les cantons peuvent prescrire que les conducteurs de taxis doivent remplir, au lieu
 
 du livret de travail (art. 17 et 18), des cartes de contrôle. Celles-ci doivent contenir
-les principales indications prévues dans le livret de travail.45
-Art. 2646
+les principales indications prévues dans le livret de travail.52
+Art. 2653
 Art. 27
 
 Conducteurs à titre accessoire
@@ -937,23 +973,6 @@ limites fixées par la présente ordonnance.
 tion, n’exercent pas une autre activité lucrative en qualité de salariés, tels les agriculteurs, les étudiants, les ménagères, les retraités, l’autorité d’exécution fixe un nombre d’heures comme base de la durée du travail dans la mesure où l’exige l’activité
 qu’ils exercent dans leur profession principale ou à titre privé.
 
-43
-44
-45
-46
-
-14
-
-Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 4028).
-Abrogé par le ch. I de l’O du 29 mars 2006, avec effet au 1er nov. 2006 (RO 2006 1701).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2193).
-Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 4028).
-
-Ordonnance sur les chauffeurs – OTR 2
-
-822.222
-
 Section 6
 
 Dispositions et poursuite pénales, mesures administratives
@@ -964,25 +983,50 @@ Dispositions pénales
 
 1 Quiconque enfreint les dispositions sur la durée du travail, de la conduite et du
 
-repos (art. 5 à 13) sera puni de l’amende.47
+repos (art. 5 à 13) sera puni de l’amende.54
 2 Sera puni de l’amende quiconque enfreint les dispositions sur le contrôle (art. 15 à
 
-23), notamment quiconque:48
-a.49 ne fait pas usage ou fait un usage incorrect des moyens de contrôle;
-b.50 ne maintient pas le tachygraphe en fonction, l’emploie incorrectement ou
+23), notamment quiconque:55
+a.56 ne fait pas usage ou fait un usage incorrect des moyens de contrôle;
+b.57 ne maintient pas le tachygraphe en fonction, l’emploie incorrectement ou
 falsifie les enregistrements;
-c.51 fait une inscription contraire à la vérité ou incomplète sur un document de
+
+52
+53
+54
+55
+56
+57
+
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2193).
+Abrogé par le ch. I de l’O du 19 juin 1995 (RO 1995 4028).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2193).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2193).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2193).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2193).
+
+15
+
+822.222
+
+Protection des travailleurs
+
+c.58 fait une inscription contraire à la vérité ou incomplète sur un document de
 contrôle, notamment sur le disque du tachygraphe, dans le registre de la
 durée du travail, de la conduite et du repos, dans le livret de travail ou sur la
 liste des conducteurs, ou qui rend difficile la lecture de cette inscription;
 d.
 
-...52
+...59
 
-sera puni des arrêts ou de l’amende.
 3 Quiconque enfreint les devoirs ou les prescriptions à observer selon les disposi-
 
-tions spéciales (art. 25 et 27) sera puni de l’amende.53
+tions spéciales (art. 25 et 27) sera puni de l’amende.60
 4 L’employeur qui a incité un conducteur à commettre un acte punissable en vertu de
 
 la présente ordonnance ou qui n’a pas empêché, selon ses possibilités, une telle
@@ -999,35 +1043,7 @@ a été commise, le canton qui la constate est aussi compétent.
 2 La poursuite pénale doit être portée à la connaissance de l’autorité d’exécution du
 
 canton dans lequel le véhicule est immatriculé.
-
-47
-48
-49
-50
-51
-52
-53
-
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2193).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2193).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2193).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2193).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 2193).
-Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2193).
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
-1er juillet 2007 (RO 2007 2193).
-
-15
-
-822.222
 Art. 30
-
-Protection des travailleurs
 
 Mesures administratives
 
@@ -1044,11 +1060,35 @@ Tâches des cantons
 
 1 Les cantons exécutent la présente ordonnance. Ils désignent les autorités compéten-
 
-tes pour l’exécution.54
+tes pour l’exécution.61
 2 Le contrôle, sur la route et dans les entreprises, de la durée du travail et du repos
+est régi par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière62.63
 
-est régi par l’ordonnance du 28 mars 2007 sur le contrôle de la circulation routière55.56
-3 ...57
+58
+59
+60
+61
+62
+63
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 2193).
+Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2193).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
+1er juillet 2007 (RO 2007 2193).
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 2193).
+RS 741.013
+Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 2193).
+
+Ordonnance sur les chauffeurs. OTR 2
+
+822.222
+
+3 ...64
 4 L’autorité d’exécution établit une liste des entreprises ayant leur siège social ou
 une succursale dans le canton et qui utilisent des véhicules mentionnés à l’art. 3. Elle
 tient une liste des livrets de travail délivrés à chaque entreprise.
@@ -1057,7 +1097,7 @@ tient une liste des livrets de travail délivrés à chaque entreprise.
 de la présente ordonnance et, lorsqu’elles se révèlent fondées, de prendre les mesures nécessaires. Si, en cas de dénonciation, elle n’intervient pas ou ne prend que des
 mesures insuffisantes, l’autorité supérieure et, le cas échéant, l’OFROU peuvent être
 saisis.
-Art. 3258
+Art. 3265
 
 Tâches de la Confédération
 
@@ -1069,43 +1109,27 @@ dispositions.
 2 Le DETEC peut édicter des instructions générales pour l’application de la présente
 
 ordonnance.
-
-54
-55
-56
-57
-58
-
-16
-
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 2193).
-RS 741.013
-Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 2193).
-Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2193).
-Nouvelle teneur selon le ch. 13 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du
-Département fédéral de l’environnement, des transports, de l’énergie et de la
-communication (RO 2000 243).
-
-Ordonnance sur les chauffeurs – OTR 2
-
 Art. 33
-
-822.222
 
 Abrogation du droit antérieur
 
 L’ordonnance du 18 janvier 1966 sur la durée du travail et du repos des conducteurs
-professionnels de véhicules automobiles59 est abrogée.
+professionnels de véhicules automobiles66 est abrogée.
 Art. 34
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er septembre 1981.
 
-59
+64
+65
 
+66
+
+Abrogé par le ch. I de l’O du 28 mars 2007, avec effet au 1er janv. 2008 (RO 2007 2193).
+Nouvelle teneur selon le ch. 13 de l’annexe à l’O du 6 déc. 1999 sur l’organisation du
+Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication (RO 2000 243).
 [RO 1966 39 516, 1969 813 art. 36 ch. 2, 1973 948 1002, 1975 375]
 
 17
