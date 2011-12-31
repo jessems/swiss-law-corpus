@@ -1,10 +1,10 @@
 ---
 jurisdiction: "SG"
 number: "213.513"
-title: "Regierungsbeschluss über die Besoldungsansätze für die Volksschul-Lehrpersonen im Jahr 2011"
+title: "Regierungsbeschluss über die Besoldungsansätze für die Volksschul-Lehrpersonen im Jahr 2012"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/75085/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/75087/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14923"
 format: "pdf"
 ---
@@ -13,8 +13,8 @@ format: "pdf"
 
 Regierungsbeschluss
 über die Besoldungsansätze für die Volksschul-Lehrpersonen im
-Jahr 2011
-vom 7. Dezember 2010 1
+Jahr 2012
+vom 13. Dezember 2011 1
 Die Regierung
 erlässt
 in Ausführung von Art. 18 des Gesetzes über die Besoldung der
@@ -23,36 +23,29 @@ als Beschluss:
 
 Besoldungsansätze
 Art. 1.
-1 Für die Besoldung der Volksschul-Lehrpersonen im Jahr 2011 gelten die
+1 Für die Besoldung der Volksschul-Lehrpersonen im Jahr 2012 gelten die
 Ansätze gemäss Anhang zu diesem Beschluss.
 Aufhebung bisherigen Rechts
 Art. 2.
-1 Der Regierungsbeschluss über die Besoldungsansätze für die VolksschulLehrpersonen im Jahr 2010 vom 8. Dezember 20093 wird aufgehoben.
+1 Der Regierungsbeschluss über die Besoldungsansätze für die VolksschulLehrpersonen im Jahr 2011 vom 7. Dezember 20103 wird aufgehoben.
 Vollzug
 Art. 3.
-1 Dieser Beschluss wird im Jahr 2011 angewendet.
-Der Präsident der Regierung:
-Willi Haag
+1 Dieser Beschluss wird im Jahr 2012 angewendet.
+Die Präsidentin der Regierung:
+Karin Keller-Sutter
 Der Staatssekretär:
 Canisius Braun
 
 Anhang
-Besoldung der Volksschul-Lehrpersonen im Jahr 2011
+Besoldung der Volksschul-Lehrpersonen im Jahr 2012
 
 1.Gehälter
-Primar-Lehrpersonen sowie Arbeits- und
-Kindergarten-Lehrpersonen
+Primar-Lehrpersonen
+sowie Arbeits- und
 Hauswirtschafts-Lehrpersonen
-Jahresgehalt ohne Jahresgehalt mit 13. Jahresgehalt ohne
-Jahresgehalt mit
-13. Monatsgehalt
-Monatsgehalt
-13. Monatsgehalt 13. Monatsgehalt
-Klasse/Stufe
-Fr.
-Fr.
-Fr.
-Fr.
+
+Klasse/
+Stufe
 
 A1
 A2
@@ -77,11 +70,12 @@ C8
 C9
 D1
 D2
-D3
 
-66 391.00
-69 604.00
-72 816.85
+Jahresgehalt ohne
+13. Monatsgehalt
+Fr.
+
+66 391.69 604.72 816.85
 72 816.85
 75 814.05
 78 812.50
@@ -102,7 +96,10 @@ D3
 101 728.90
 102 799.45
 103 977.15
-105 047.65
+
+Jahresgehalt mit
+13. Monatsgehalt
+Fr.
 
 71 923.60
 75 404.35
@@ -127,7 +124,12 @@ D3
 110 206.30
 111 366.05
 112 641.90
-113 801.60
+
+Kindergarten-Lehrpersonen
+
+Jahresgehalt ohne
+13. Monatsgehalt
+Fr.
 
 53 540.75
 55 683.10
@@ -137,11 +139,7 @@ D3
 62 536.40
 64 891.80
 67 248.55
-69 604.00
-69 604.00
-69 604.00
-69 604.00
-71 852.20
+69 604.69 604.69 604.69 604.71 852.20
 74 101.75
 76 350.05
 78 598.10
@@ -152,7 +150,10 @@ D3
 80 847.70
 81 918.25
 82 988.80
-84 060.65
+
+Jahresgehalt mit
+13. Monatsgehalt
+Fr.
 
 58 002.50
 60 323.35
@@ -170,46 +171,46 @@ D3
 80 276.90
 82 712.55
 85 147.95
-87 585.00
-87 585.00
-87 585.00
-87 585.00
-87 585.00
-88 744.75
+87 585.87 585.87 585.87 585.87 585.88 744.75
 89 904.55
+
+D3
+
+105 047.65
+
+113 801.60
+
+84 060.65
+
 91 065.70
 
 D4
-
-106 119.45
-
-114 962.75
-
-85 131.20
-
-92 225.45
-
 D5
 D6
 
+106 119.45
 107 297.20
 108 367.75
 
+114 962.75
 116 238.65
 117 398.40
 
+85 131.20
 86 201.70
 87 272.20
 
+92 225.45
 93 385.20
 94 544.90
 
-Schulische Heilpädagoginnen und
-Heilpädagogen ohne Lehrdiplom
-für Regelklassen oder
-Kindergarten
+Schulische Heilpädagoginnen
+und Heilpädagogen ohne
+Lehrdiplom für Regelklassen
+oder Kindergarten
 
-Klasse/Stufe
+Klasse/
+Stufe
 
 A1
 A2
@@ -238,21 +239,12 @@ D2
 D3
 D4
 
-Jahresgehalt
-ohne 13.
-Monatsgehalt
+Jahresgehalt ohne
+13. Monatsgehalt
 Fr.
 
-Real- und Sekundar-Lehrpersonen sowie
-Schulische Heilpädagoginnen und
-Heilpädagogen mit Lehrdiplom für
-Regelklassen oder Kindergarten
-
-Jahresgehalt mit Jahresgehalt ohne 13.
-13.
-Monatsgehalt
-Monatsgehalt
-Fr.
+Jahresgehalt mit
+13. Monatsgehalt
 Fr.
 
 73 887.35
@@ -309,8 +301,16 @@ Fr.
 127 027.55
 128 187.25
 
-Jahresgehalt mit 13.
-Monatsgehalt
+Real- und Sekundar-Lehrpersonen
+sowie Schulische Heilpädagoginnen
+und Heilpädagogen mit Lehrdiplom
+für Regelklassen oder Kindergarten
+Jahresgehalt ohne
+13. Monatsgehalt
+Fr.
+
+Jahresgehalt mit
+13. Monatsgehalt
 Fr.
 
 84 275.05
@@ -339,8 +339,7 @@ Fr.
 
 110 081.35
 113 614.45
-117 149.00
-120 682.10
+117 149.120 682.10
 124 216.50
 124 216.50
 124 216.50
@@ -373,8 +372,8 @@ Fr.
 Lehrpersonen mit mehr als drei Klassen
 Primar-Lehrpersonen mit drei Klassen und wenigstens 16 Schülerinnen und
 Schülern
-Klassenlehrerzulage Kindergarten/Primarschule
-Klassenlehrerzulage Oberstufe/Kleinklassen
+Klassenlehrerzulage Kindergarten / Primarschule
+Klassenlehrerzulage Oberstufe / Kleinklassen
 
 6387.65
 4258.50
@@ -387,22 +386,20 @@ Fr.
 Jährliche Kinder- und Ausbildungszulagen für in der Schweiz wohnhafte
 Kinder:
 - für das erste und zweite Kind je
-- für das dritte und jedes weitere Kind je
+- für das dritte und jedes weitere Kinde je
 - Ausbildungszulage
 Geburtszulage
 
-2400.00
-2816.40
-3000.00
-1360.00
+2400.2816.40
+3000.1360.-
 
-4.Besondere Leistungsprämien
+4.Besondere Leistungen
 Für besondere Leistungsprämien stehen 0,3 Prozent der Lohnsumme der
-Lehr-Personen der Volksschule und des Kindergartens sowie der FachLehrpersonen für Therapien und Stützunterricht, einschliesslich
+Lehrpersonen der Volksschule und des Kindergartens sowie der FachLehrpersonen für Therapien und Stützunterricht, einschliesslich
 Arbeitgeberbeiträge an die Personalversicherungen, zur Verfügung.
-Massgebend ist die Rechnung des Jahres 2010.
+Massgebend ist die Rechnung des Jahres 2011.
 
-1 Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2011 (SchBl 2011,
-Nr. 1); in Vollzug ab 1. Januar2011.
+1 Im Amtlichen Schulblatt veröffentlicht am 15. Januar 2012 (SchBl 2012,
+Nr. 1); in Vollzug ab 1. Januar2012.
 2 sGS 213.51.
-3 nGS 44-103 (sGS 213.513).
+3 nGS 45-86 (sGS 213.513).
