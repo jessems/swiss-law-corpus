@@ -1,91 +1,1124 @@
 ---
 jurisdiction: "BS"
 number: "300.100"
-title: "Gesetz über das Sanitätswesen und die Gesundheitspolizei"
+title: "Gesundheitsgesetz"
 lang: "de"
-version: "1976-04-22"
-source: "https://www.lexfind.ch/tolv/13718/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/13725/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3319"
 format: "pdf"
 ---
 
-Sanitätsgesetz
+Gesundheitsgesetz
 
 300.100
 
-Gesetz über das Sanitätswesen und die Gesundheitspolizei
-Vom 18. Januar 1864
-Der Grosse Rat des Kantons Basel-Stadt in Erwägung:
-dass das Gesetz vom 18. April 1859 betreffend Übernahme städtischer
-Geschäfte durch den Staat unter anderm die Markt- und Sanitätspolizei in ihrem ganzen Umfange dem Staat überträgt,
-dass die öffentliche Gesundheitspflege ebenso sehr in vorsorgendem
-Sinn, als durch Einschreiten im einzelnen Fall von den Behörden
-geübt werden soll und dass aus diesen Gründen die bis jetzt bestehenden Vorschriften über die Verwaltung der öffentlichen Gesundheitspflege unzureichend sind,
-hat angemessen erachtet, in Aufhebung des Gesetzes vom 5. Juni 1854
-über Organisation des Sanitätswesens und in weiterer Ausführung
-des § 63 des Gesetzes vom 8. Juni 1863 über die Geschäftsordnung
-des Kleinen Rats und seiner Kollegien, festzusetzen was folgt:
+Gesundheitsgesetz (GesG)
+Vom 21. September 2011 (Stand 1. Januar 2012)
+Der Grosse Rat des Kantons Basel-Stadt,
+gestützt auf die §§ 26–28 der Verfassung des Kantons Basel-Stadt
+vom 23. März 2005 1), nach Einsichtnahme in den Ratschlag des Regierungsrates Nr. 10.0229.01 vom 30. August 2010 sowie in den Bericht der Gesundheits- und Sozialkommission Nr. 10.0229.02 vom 15.
+Juni 2011,
+beschliesst:
 
-i. organisation
-§§ 1–12.1)
-
-ii. allgemeine bestimmungen
-Ausserordentliche Massregeln
-§ 13. Der Kleine Rat2) ist befugt, bei drohenden oder ausgebrochenen Seuchen die im allgemeinen Besten liegenden Ausnahmsbestimmungen zu erlassen und dieselben, falls dies zwecktunlich erscheint,
-durch besonders aufgestellte Behörden zu handhaben.
-Gesundheitswidrige Gewerbe
-§ 14. Gewerbe, deren Betrieb mit sanitarischen Nachteilen verknüpft
-ist, sind an eine vom zuständigen Departement zu erteilende Bewilligung gebunden, welche nur nach vorhergegangener Auskündung und
-nach einer an Ort und Stelle stattgefundenen Untersuchung, sowie
-nach Anordnung von Sachverständigen erteilt werden soll.3)
+I. Gegenstand, Geltungsbereich und Zweck
+§ 1.
+Dieses Gesetz regelt unter Vorbehalt des höherrangigen Rechts das
+Gesundheitswesen im Kanton Basel-Stadt.
 2
-Insbesondere dürfen chemische Fabriken, Seifen- und Kerzensiedereien, sowie solche Gewerbe, die sich mit Verarbeitung oder Lagerung
-von Stoffen befassen, welche der Fäulnis unterworfen sind oder schädliche Ausdünstung verbreiten, nicht in enggebauten Quartieren der
-Stadt oder der Dorfschaften, sondern nur da gestattet werden, wo die
-Örtlichkeit so gelegen ist, dass deren Betrieb der öffentlichen Salubrität nicht Eintrag tut.
-1)
+Es bezweckt die Erhaltung, die Förderung, den Schutz und die Wiederherstellung der Gesundheit der Bevölkerung und der einzelnen
+Person durch Massnahmen der Gesundheitsförderung und Prävention, der Gesundheitsversorgung und des Gesundheitsschutzes.
+3
+Der Kanton berücksichtigt dabei die Eigenverantwortung der einzelnen Person, die Zusammenarbeit mit Privaten sowie die Wirksamkeit,
+Zweckmässigkeit und Wirtschaftlichkeit.
+1
 
-§§ 1–12 sind aufgehoben.
-Jetzt: Regierungsrat.
-3)
-§ 14 Abs. 1 geändert durch § 53 Ziff. 35 des Organisationsgesetzes vom 22. 4.
-1976.
+II. Organisation
+II.1. Regierungsrat 2)
+§ 2.
+Der Regierungsrat hat die Aufsicht über das Gesundheitswesen.
+Er ist zuständig für den Vollzug des kantonalen, eidgenössischen und
+internationalen Gesundheitsrechts.
+1
+2
+
+1)
 2)
 
+SG 111.100.
+Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
+-ziffern.
+
 1
-1. 5. 1998 49
 
 300.100
 
 Gesundheit
 
+II.2. Departement
+§ 3.
+Das zuständige Departement übt die Aufsicht über das Gesundheitswesen sowie insbesondere über die Leistungserbringerinnen und Leistungserbringer im Sinne dieses Gesetzes aus.
+1
+
+II.3. Gesundheitspolizeiliche Funktionsträgerinnen und
+Funktionsträger
+§ 4.
+Die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger sind:
+a)
+Kantonsärztin oder Kantonsarzt;
+b)
+Kantonszahnärztin oder Kantonszahnarzt;
+c)
+Kantonsapothekerin oder Kantonsapotheker;
+d)
+Kantonstierärztin oder Kantonstierarzt;
+e)
+Kantonschemikerin oder Kantonschemiker.
+2
+Der Regierungsrat kann vorübergehend weitere Funktionsträgerinnen und Funktionsträger bezeichnen.
+1
+
+II.4. Übertragung von Vollzugsaufgaben
+§ 5.
+Vollzugsaufgaben können im Gesundheitswesen tätigen Personen
+und Organisationen des öffentlichen oder des privaten Rechts übertragen werden, die nicht der kantonalen Verwaltung angehören. Verfügungen können beim zuständigen Departement vorbehältlich anderer Verfahrensbestimmungen mit Rekurs im Sinne des Gesetzes
+betreffend die Organisation des Regierungsrates und der Verwaltung
+des Kantons Basel-Stadt (Organisationsgesetz, OG) vom 22. April
+1976 angefochten werden.
+1
+
+II.5. Ethikkommission
+§ 6.
+Der Regierungsrat setzt eine unabhängige Ethikkommission ein. Die
+Mitglieder der Kommission legen ihre Interessenbindungen gegenüber der Wahlbehörde offen.
+2
+Der Regierungsrat strebt kantonsübergreifende Trägerschaften an.
+3
+Die Ethikkommission unterzieht Forschungsvorhaben mit Menschen, menschlichen Organen, Geweben und Zellen sowie damit
+zusammenhängenden Daten einer ethischen Beurteilung und überprüft ihre wissenschaftliche Qualität.
+1
+
+2
+
+Gesundheitsgesetz
+
+300.100
+
+Sie befolgt kantonales, eidgenössisches und internationales Recht
+sowie die nationalen und internationalen Richtlinien und anerkannten Grundsätze von Wissenschaft und Ethik.
+5
+Sie ist die unabhängige Instanz nach Art. 13 Abs. 4 des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen
+(Transplantationsgesetz) vom 8. Oktober 2004.
+4
+
+III. Institutionen
+III.1. Spitäler
+§ 7.
+Der Kanton gewährleistet und finanziert die stationäre und die ambulante Behandlung der Bevölkerung nach Massgabe des Sozialversicherungsrechts des Bundes.
+2
+Der Regierungsrat bestellt bedarfsgerecht gemeinwirtschaftliche
+Leistungen.
+1
+
+III.2. Pflegeheime
+§ 8.
+Der Kanton sorgt in Zusammenarbeit mit privaten Institutionen für
+ein bedarfsgerechtes Angebot an Pflegeplätzen.
+2
+Der Kanton entrichtet Beiträge an die Kosten der Pflege nach Massgabe des Sozialversicherungsrechts des Bundes.
+3
+Der Kanton kann Beiträge an die Erstellungs- und Sanierungskosten
+sowie an die laufenden Liegenschaftskosten von Pflegeheimen entrichten.
+4
+Der Regierungsrat bestellt bedarfsgerecht gemeinwirtschaftliche
+Leistungen.
+5
+Auf der Pflegeheimliste aufgeführte Pflegeheime sind zur Aufnahme
+von pflegebedürftigen Personen mit Wohnsitz im Kanton Basel-Stadt
+verpflichtet.
+1
+
+III.3. Spitalexterne Gesundheits- und Krankenpflege
+§ 9.
+
+Grundsatz
+
+Der Kanton sorgt in Zusammenarbeit mit privaten Institutionen für
+ein bedarfsgerechtes Angebot an spitalexterner Gesundheits- und
+Krankenpflege.
+1
+
 3
 
-Diese Bestimmung soll auch bezüglich bestehender derartiger Gewerbe in Kraft treten, sobald dieselben in eine andere Hand übergehen
-oder erweitert werden. Inzwischen haben die Besitzer den vorhandenen sanitarischen Übelständen durch geeignete Vorkehrungen nach
-Vorschrift der Behörden soviel als möglich abzuhelfen.
+300.100
+
+Gesundheit
+
+Er fördert insbesondere spitalexterne Angebote pflegerischer,
+betreuerischer und hauswirtschaftlicher Natur sowie Tages- und
+Nachtpflegeeinrichtungen zugunsten von Personen mit Wohnsitz im
+Kanton Basel-Stadt, die aus gesundheitlichen oder altersbedingten
+Gründen die angebotenen Tätigkeiten nicht selbst verrichten können.
+3
+Er entrichtet Beiträge an die Kosten der spitalexternen Gesundheitsund Krankenpflege sowie Tages- und Nachtpflegeeinrichtungen nach
+Massgabe des Sozialversicherungsrechts des Bundes.
 4
-Zu früherer Beseitigung solcher Gewerbe, welche sich als schädlich
-erweisen, wird das zuständige Departement jede geeignete Gelegenheit benutzen.4)
-Lästige Gewerbe
-§ 15. Gewerbe, die durch übermässigen Rauch oder Staub, schlechten Geruch, üble Ausdünstung oder sonstige Übelstände die Nachbarschaft in hohem Grad belästigen und zu Beschwerden veranlassen, sollen mittelst geeigneter Vorkehrungen so eingerichtet werden, dass die
-Belästigung möglichst gehoben wird.
+Der Regierungsrat legt die Voraussetzungen für die Beitragsausrichtung und die Höhe der Beiträge an hauswirtschaftliche Leistungen sowie an Tages- und Nachtpflegeeinrichtungen fest.
+5
+Er bestellt bedarfsgerecht gemeinwirtschaftliche Leistungen.
 2
-Der Kleine Rat5) wird entweder im allgemeinen oder für den einzelnen Fall die geeigneten Abhilfsmittel vorschreiben. Sollten diese sich
-als erfolglos erweisen, so kann er den Betrieb des Geschäftes einstellen.
-§§ 16–18.6)
-§ 19. Der Kleine Rat7) ist beauftragt, die zur Ausführung dieses Gesetzes erforderlichen Verordnungen, Reglemente, Tax- und Amtsordnungen zu erlassen, die angemessenen Strafbestimmungen festzusetzen und den Publikationstermin für das Gesetz zu bestimmen.
-Gegeben im Grossen Rat.
+
+§ 10.
+
+Beiträge an die Pflege zu Hause durch Angehörige oder
+Dritte
+
+Dauernd pflegebedürftige Personen mit Wohnsitz im Kanton BaselStadt, die durch Angehörige oder Dritte gepflegt werden, haben Anspruch auf finanzielle Beiträge, sofern ein bedeutender Pflege- und
+Betreuungsaufwand notwendig ist und erbracht wird. Die Pflegebedürftigkeit und die Leistungserbringung werden vom zuständigen Departement überprüft.
+2
+Der Regierungsrat legt die weiteren Voraussetzungen für die Beitragsentrichtung sowie die Höhe der Beiträge fest.
+1
+
+III.4. Zahnpflege
+§ 11.
+
+Grundsatz
+
+Der Kanton gewährleistet in Zusammenarbeit mit Privaten die im
+Interesse der öffentlichen Gesundheit liegende soziale Zahnpflege.
+2
+Er kann zu diesem Zweck Zahnkliniken für Erwachsene sowie für
+Kinder und Jugendliche betreiben.
+3
+Er kann mit den Zahnärztegesellschaften Tarife für wirtschaftlich
+schwächer gestellte Personen mit Wohnsitz im Kanton Basel-Stadt
+vereinbaren.
+1
+
+§ 12.
+
+Zahnkliniken
+
+Die Zahnkliniken sind zur Behandlung von wirtschaftlich schwächer
+gestellten Personen mit Wohnsitz im Kanton Basel-Stadt verpflichtet.
+2
+Basistarif bildet der Zahnarzttarif nach dem Bundesgesetz über die
+Unfallversicherung (UVG) vom 20. März 1981. Wirtschaftlich schwächer gestellte Personen mit Wohnsitz im Kanton Basel-Stadt erhalten
+unter Berücksichtigung ihrer finanziellen Verhältnisse eine Reduktion.
+1
+
+4
+
+Gesundheitsgesetz
+
+§ 13.
+
+300.100
+
+Leistungen für Kinder und Jugendliche
+
+Für Kinder und Jugendliche im schulpflichtigen Alter, deren Eltern
+Wohnsitz in Basel haben, sorgt der Kanton für folgende Leistungen:
+a)
+Förderung der Zahngesundheit;
+b)
+notwendige Behandlung kranker Zähne;
+c)
+Untersuchung und Behandlung von Stellungsanomalien.
+2
+Der Regierungsrat bestimmt, welche Leistungen unentgeltlich erbracht werden.
+1
+
+III.5. Aufgaben und Kostenverteilung zwischen dem Kanton und
+den Einwohnergemeinden
+§ 14.
+Der Regierungsrat regelt mit den Einwohnergemeinden Bettingen
+und Riehen die Aufgaben- und Kostenverteilung zwischen dem
+Kanton und den Einwohnergemeinden im Bereich der Pflegeheime,
+der spitalexternen Gesundheits- und Krankenpflege sowie der Beiträge an die Pflege zu Hause.
+2
+Für Kinder und Jugendliche, deren Eltern Wohnsitz in den Einwohnergemeinden Bettingen und Riehen haben, sorgen diese für die entsprechende Zahnpflege. 3)
+1
+
+IV. Rechte der Patientinnen und Patienten
+IV.1. Grundsatz
+§ 15.
+Patientinnen und Patienten haben das Recht auf eine die Persönlichkeit schützende und respektierende Behandlung.
+2
+Patientinnen und Patienten haben insbesondere die folgenden Rechte:
+a)
+grundsätzlich unter den zugelassenen Leistungserbringerinnen und Leistungserbringern frei zu wählen;
+b)
+über den Gesundheitszustand, die Behandlungsmöglichkeiten und die damit verbundenen jeweiligen Vor- und Nachteile aufgeklärt zu werden;
+c)
+nur mit ihrer jederzeit frei widerrufbaren Einwilligung und
+nach vorangegangener Aufklärung behandelt zu werden;
+1
+
+3)
+
+§ 14 Abs. 2: Siehe hiezu Vertrag (Leistungsvereinbarung) zwischen dem
+Kanton Basel-Stadt und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen
+vom 29./28./22. 1. 2013 und Leistungsvereinbarung (Vertrag) zwischen AAA
+Dent AG und der Einwohnergemeinde Bettingen sowie der Einwohnergemeinde Riehen betreffend Schulzahnpflege Bettingen und Riehen vom
+29./28. 1. 2013, einzusehen bei den Gemeindeverwaltungen Bettingen und
+Riehen oder unter http://www.riehen.ch, Stichwort "Schulzahnpflege".
+
+5
+
+300.100
+
+Gesundheit
+
+d)
+e)
+
+in ihre Dokumentation Einsicht zu nehmen;
+Besuch zu empfangen und sich seelsorgerisch betreuen zu
+lassen. Die Institution regelt die Einzelheiten in einer Hausordnung.
+3
+Das Beschwerderecht ist gewährleistet.
+
+IV.2. Palliative Behandlung
+§ 16.
+Patientinnen und Patienten haben ein Recht auf eine ihrem Zustand
+angemessene Betreuung, Pflege und Begleitung sowie auf grösstmögliche Linderung ihrer Leiden und Schmerzen.
+2
+Die Ärztin oder der Arzt lindert Leiden und Schmerzen bei Patientinnen und Patienten am Lebensende, auch wenn dies zu einer Beeinflussung der Lebensdauer führen kann.
+1
+
+IV.3. Besonderheiten bei Urteilsunfähigkeit
+§ 17.
+Bei Urteilsunfähigkeit entscheidet nach vorangegangener Aufklärung die Vertretung nach dem mutmasslichen Willen und dem Interesse der Patientin oder des Patienten.
+2
+In dringenden Situationen entscheiden die behandelnden Ärztinnen
+und Ärzte nach dem mutmasslichen Willen und den Interessen der
+Patientin oder des Patienten.
+3
+Eine Patientenverfügung der Patientin oder des Patienten ist massgebend, ausser wenn diese gegen gesetzliche Vorschriften verstösst
+oder wenn begründete Zweifel bestehen, dass sie auf freiem Willen
+beruht oder noch dem mutmasslichen Willen der Patientin oder des
+Patienten entspricht.
+1
+
+IV.4. Behandlungsabbruch und -verzicht
+§ 18.
+Bei Urteilsunfähigkeit ist bei aussichtsloser Prognose der Abbruch
+von lebenserhaltenden Massnahmen oder der Verzicht auf solche zulässig, wenn:
+a)
+dies vorbehältlich § 17 Abs. 3 dem mutmasslichen Willen der
+Patientin oder des Patienten entspricht; oder
+b)
+angesichts des Leidens der Patientin oder des Patienten eine
+weitere Lebenserhaltung nicht zumutbar ist.
+1
+
+6
+
+Gesundheitsgesetz
+
+300.100
+
+IV.5. Einwilligung bei Einbezug in die Ausbildung und Forschung
+§ 19.
+Patientinnen und Patienten dürfen nur nach vorangegangener Aufklärung und mit ihrer jederzeit frei widerrufbaren Einwilligung in die
+Aus-, Weiter- und Fortbildung sowie Forschung einbezogen werden.
+2
+Urteilsunfähige Personen dürfen in die Forschung oder in die Aus-,
+Weiter- und Fortbildung nur einbezogen werden, wenn gleichwertige
+Erkenntnisse nicht mit urteilsfähigen Personen gewonnen werden
+können. Lässt das Aus-, Weiter-, Fortbildungs- oder Forschungsvorhaben keinen unmittelbaren Nutzen für die urteilsunfähigen Personen
+erwarten, so dürfen die Risiken und Belastungen nur minimal sein.
+3
+Im Übrigen gilt für die Forschung § 6.
+1
+
+IV.6. Obduktion
+§ 20.
+Eine Obduktion ist zulässig, wenn ihr die verstorbene Person zugestimmt hat.
+2
+Hat sich die verstorbene Person betreffend eine Obduktion nicht geäussert, ist die von ihr bezeichnete Person oder sind die nächsten Angehörigen entscheidungsbefugt.
+3
+Im Interesse der öffentlichen Gesundheit kann die Kantonsärztin
+oder der Kantonsarzt auch gegen den Willen der entscheidungsbefugten Personen eine Obduktion anordnen.
+4
+Vorbehalten bleibt die behördlich angeordnete Obduktion zur Feststellung einer strafbaren Handlung oder zur Feststellung der Identität
+der verstorbenen Person.
+5
+Die anatomische Sektion oder die Herstellung anatomischer Präparate zu Aus-, Weiter-, und Fortbildungs- sowie Forschungszwecken ist
+zulässig, wenn die verstorbene Person ihren Körper ausdrücklich hierzu vermacht hat.
+1
+
+V. Fachpersonen im Gesundheitswesen
+V.1. Grundsatz
+§ 21.
+Fachpersonen im Gesundheitswesen sind alle Personen, die berufsmässig diagnostisch, therapeutisch, pflegend oder betreuend tätig sind
+und über eine entsprechende Ausbildung verfügen.
+1
+
+7
+
+300.100
+
+Gesundheit
+
+V.2. Berufsausübung
+§ 22.
+Fachpersonen im Gesundheitswesen dürfen nur auf dem Gebiet tätig
+sein, welches ihre Ausbildung umfasst.
+2
+Sie haben ihren Beruf sorgfältig und gewissenhaft und nach den anerkannten Regeln ihres Berufszweiges auszuüben.
+3
+Sie haben sich regelmässig fortzubilden.
+1
+
+V.3. Fachpersonen mit Bewilligung zur selbstständigen
+Berufsausübung
+§ 23.
+Personen mit einer Bewilligung zur selbstständigen Berufsausübung
+gemäss § 30 verfügen:
+a)
+über ein angemessenes Qualitätssicherungssystem;
+b)
+über eine Haftpflichtversicherung oder eine andere, gleichwertige Sicherheit zur Deckung der Ersatzansprüche der Geschädigten und der Rückgriffsansprüche Dritter aus den mit
+der Tätigkeit verbundenen Risiken.
+2
+Der Regierungsrat kann für die einzelnen Berufe und Tätigkeiten
+besondere Vorschriften erlassen.
+1
+
+V.4. Unselbstständig tätige universitäre Medizinalpersonen
+§ 24.
+Für unselbstständig tätige universitäre Medizinalpersonen gilt im
+Übrigen Art. 40 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006 sinngemäss.
+1
+
+V.5. Notfalldienst
+§ 25.
+Selbstständig sowie in ambulanten Einrichtungen oder Apotheken
+unselbstständig tätige Ärztinnen und Ärzte, Zahnärztinnen und
+Zahnärzte, Apothekerinnen und Apotheker, Tierärztinnen und
+Tierärzte sind verpflichtet, Notfalldienst zu leisten.
+2
+Die Notfalldienste sind durch die Berufsverbände zu organisieren.
+Ist der Notfalldienst ungenügend, verfügt das zuständige Departement die erforderlichen Massnahmen.
+3
+Die Berufsverbände können mit Verfügung vom Notfalldienst entbinden und sowohl Mitglieder als auch Nichtmitglieder bei einer Entbindung zu zweckgebundenen Ersatzabgaben verpflichten.
+1
+
+8
+
+Gesundheitsgesetz
+
+300.100
+
+V.6. Schweigepflicht
+§ 26.
+
+Grundsatz
+
+Fachpersonen im Gesundheitswesen sowie deren Hilfspersonen sind
+verpflichtet, über alles, was sie im Zusammenhang mit ihrer Tätigkeit
+von und über Patientinnen oder Patienten wahrnehmen, gegenüber
+Dritten Stillschweigen zu bewahren.
+2
+Von den Pflichten gemäss Abs. 1 und Art. 321 des Schweizerischen
+Strafgesetzbuches (StGB) vom 21. Dezember 1937 kann in begründeten Fällen das zuständige Departement befreien.
+1
+
+§ 27.
+
+Ausnahmen
+
+Von der Schweigepflicht ist befreit, wer aufgrund einer gesetzlichen
+Bestimmung ein Recht oder eine Pflicht zur Auskunft, Mitteilung
+oder Meldung hat.
+2
+Die Einwilligung zur Erteilung von erforderlichen medizinischen
+Angaben an Weiterbehandelnde und an nächste Angehörige wird
+vermutet.
+3
+Auskünfte an die Strafuntersuchungs- und Strafverfolgungsbehörden dürfen erteilt werden und werden auf Anfrage erteilt, sofern der
+Verdacht auf Erfüllung eines der folgenden Straftatbestände besteht:
+a)
+Tötungsdelikte;
+b)
+schwere Körperverletzung;
+c)
+Aussetzung und Gefährdung des Lebens;
+d)
+Unterlassung der Nothilfe;
+e)
+Raub;
+f)
+Erpressung;
+g)
+Menschenhandel;
+h)
+Freiheitsberaubung und Entführung;
+i)
+Geiselnahme;
+j)
+strafbare Handlungen gegen die sexuelle Integrität;
+k)
+Verbreiten menschlicher Krankheiten.
+Der Regierungsrat kann weitere Straftatbestände mit vergleichbarem
+Unrechtsgehalt bezeichnen.
+4
+Von der Schweigepflicht gegenüber den zuständigen Behörden, einer Inkassostelle und einer allfälligen Rechtsvertretung ist im Rahmen der erforderlichen Angaben befreit, wer zur Durchsetzung oder
+Abwehr von Forderungen den Rechtsweg beschreiten muss.
+5
+Schweigeverpflichtete sind gegenüber den zuständigen Behörden
+von der Schweigepflicht befreit, wenn begründete Zweifel an der Urteilsfähigkeit einer Patientin oder eines Patienten bestehen, medizinische Massnahmen dringend erforderlich sind und die Zustimmung einer allfälligen gesetzlichen Vertretung nicht oder nicht rechtzeitig erlangt werden kann.
+1
+
+9
+
+300.100
+
+Gesundheit
+
+V.7. Meldepflicht
+§ 28.
+Fachpersonen im Gesundheitswesen sowie deren Hilfspersonen haben aussergewöhnliche Todesfälle, von denen sie im Rahmen ihrer
+Tätigkeit Kenntnis erhalten, umgehend dem Institut für Rechtsmedizin zu melden.
+1
+
+V.8. Dokumentation
+§ 29.
+Fachpersonen im Gesundheitswesen legen über jede Patientin und
+jeden Patienten eine Dokumentation an. Diese enthält Angaben über
+die diagnostischen Abklärungen, Untersuchungen und Ergebnisse sowie die therapeutischen und pflegerischen Massnahmen. Aus der Dokumentation muss ersichtlich sein, wer zu welchem Zeitpunkt einen
+Eintrag vorgenommen hat.
+2
+Die Dokumentation ist während zehn Jahren nach Abschluss der
+Behandlung aufzubewahren.
+3
+Die Patientinnen und Patienten haben das Recht auf eine Kopie der
+Dokumentation, soweit keine schutzwürdigen Interessen Dritter entgegenstehen.
+1
+
+VI. Bewilligungspflichten
+VI.1. Bewilligung zur selbständigen Berufsausübung
+§ 30.
+
+Bewilligungspflicht
+
+Die selbstständige Ausübung der folgenden Berufe und Tätigkeiten
+bedarf einer Bewilligung des zuständigen Departements:
+a)
+universitäre Medizinalberufe gemäss Art. 2 MedBG;
+b)
+Berufe und Tätigkeiten in den Gebieten Augenoptik, Dentalhygiene, Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie,
+Psychotherapie, Gesundheits- und Krankenpflege, Zahntechnik, Zahnprothetik, Geburtshilfe sowie des Rettungswesens;
+c)
+Führen eines medizinischen Laboratoriums;
+d)
+nicht ärztliche alternativ- und komplementärmedizinische
+Berufe und Tätigkeiten;
+e)
+Erbringen von medizinischen Ferndienstleistungen vom
+Kanton Basel-Stadt aus.
+2
+Der Regierungsrat kann einzelne Berufe und Tätigkeiten von der
+Bewilligungspflicht befreien.
+1
+
+10
+
+Gesundheitsgesetz
+
+§ 31.
+
+300.100
+
+Bewilligungsgesuch
+
+Für die Erteilung einer Bewilligung zur selbstständigen Berufsausübung ist ein Gesuch spätestens zwei Monate vor der Aufnahme der
+Tätigkeit schriftlich beim zuständigen Departement einzureichen.
+1
+
+§ 32.
+
+Bewilligungsvoraussetzungen
+
+Die Bewilligung wird erteilt, sofern die Gesuchstellerin oder der Gesuchsteller:
+a)
+sich über die erforderlichen beruflichen Fähigkeiten ausweist;
+b)
+vertrauenswürdig ist;
+c)
+physisch und psychisch Gewähr für eine einwandfreie Berufsausübung bietet;
+d)
+nachweist, dass die unselbstständig tätigen Fachpersonen im
+Sinne von § 30 Abs. 1 die Voraussetzungen gemäss Bst. a bis
+c erfüllen.
+2
+Der Regierungsrat kann für die einzelnen Berufe und Tätigkeiten
+besondere Vorschriften erlassen.
+1
+
+§ 33.
+
+Bewilligungsdauer
+
+Bewilligungen werden unbefristet erteilt.
+2
+Die Bewilligung erlischt:
+a)
+mit dem Tod der Inhaberin oder des Inhabers;
+b)
+mit Aufgabe der selbstständigen Berufsausübung; der Regierungsrat kann Ausnahmen vorsehen;
+c)
+mit Verlegung der Berufsausübung in einen anderen Kanton
+oder ins Ausland;
+d)
+wenn innerhalb von zwölf Monaten nach Erteilung der Bewilligung die Berufsausübung nicht aufgenommen wurde;
+e)
+mit dem Vollenden des 70. Altersjahres; weist die Bewilligungsinhaberin oder der Bewilligungsinhaber durch ein ärztliches Zeugnis nach, dass sie oder er physisch und psychisch
+weiterhin zur selbstständigen Berufsausübung fähig ist, kann
+die Bewilligung jeweils um zwei Jahre verlängert werden.
+3
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber erstattet
+dem zuständigen Departement Meldung:
+a)
+in den Fällen von Abs. 2 Bst. b und c zwei Monate im Voraus;
+b)
+im Fall von Abs. 2 Bst. d unverzüglich nach Fristablauf.
+4
+Im Fall von Abs. 2 Bst. e weist das zuständige Departement die Bewilligungsinhaberin oder den Bewilligungsinhaber sechs Monate vor
+Erlöschen der Bewilligung auf die Regelung in § 33 Abs. 2 Bst. e hin.
+1
+
+§ 34.
+
+Bewilligungsentzug
+
+Die Bewilligung wird entzogen, wenn ihre Voraussetzungen nicht
+mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer die Bewilligung hätte verweigert werden müssen.
+1
+
+11
+
+300.100
+
+Gesundheit
+
+Das Vorliegen der Bewilligungsvoraussetzungen gemäss § 32 Abs. 1
+Bst. c und d wird vom zuständigen Departement regelmässig überprüft.
+2
+
+§ 35.
+
+Meldepflicht
+
+Personen mit universitären Medizinalberufen haben sich vor Aufnahme der Tätigkeit im Sinne von Art. 35 Abs. 1 MedBG im Kanton
+Basel-Stadt beim zuständigen Departement zu melden.
+1
+
+VI.2. Betriebe
+§ 36.
+
+Allgemeine Voraussetzungen
+
+Das zuständige Departement erteilt, unter Vorbehalt von Abs. 2 sowie der in den §§ 37–42 erwähnten besonderen Voraussetzungen,
+a)
+Spitälern;
+b)
+Pflegeheimen;
+c)
+Organisationen der spitalexternen Gesundheits- und Krankenpflege;
+d)
+ambulanten Einrichtungen;
+e)
+Geburtshäusern;
+f)
+Organisationen, die medizinische Ferndienstleistungen anbieten;
+g)
+Apotheken;
+h)
+Drogerien;
+i)
+Augenoptikerbetrieben;
+j)
+medizinischen Laboratorien;
+k)
+Rettungsdiensten
+eine Betriebsbewilligung.
+2
+Folgende allgemeine Voraussetzungen müssen erfüllt sein:
+a)
+das erforderliche Fachpersonal ist verfügbar;
+b)
+eine zweckentsprechende Einrichtung ist verfügbar;
+c)
+für die Fortbildung des Personals ist gesorgt;
+d)
+das Vorliegen eines angemessenen Qualitätssicherungssystems ist nachgewiesen;
+e)
+das Vorliegen einer Haftpflichtversicherung oder einer anderen, gleichwertigen Sicherheit zur Deckung der Ersatzansprüche der Geschädigten und der Rückgriffsansprüche Dritter
+aus den mit der Tätigkeit verbundenen Risiken ist nachgewiesen.
+1
+
+§ 37.
+
+Besondere Voraussetzung Spitäler und Pflegeheime
+
+Das zuständige Departement erteilt einem Spital oder einem Pflegeheim die Betriebsbewilligung, sofern zusätzlich eine zweckentsprechende pharmazeutische Versorgung gewährleistet ist.
+1
+
+12
+
+Gesundheitsgesetz
+
+§ 38.
+
+300.100
+
+Besondere Voraussetzung spitalexterne Gesundheits- und
+Krankenpflege
+
+Das zuständige Departement erteilt einer Einrichtung, die Gesundheits- und Krankenpflegeleistungen anbietet, die Betriebsbewilligung,
+sofern zusätzlich mindestens eine für Pflege verantwortliche Fachperson im Sinne von § 32 Abs. 1 Bst. d bezeichnet ist.
+1
+
+§ 39.
+
+Besondere Voraussetzung ambulante Einrichtungen
+
+Das zuständige Departement erteilt einer ambulanten Einrichtung
+die Betriebsbewilligung, sofern zusätzlich die Behandlung durch
+Fachpersonen im Sinne von § 32 Abs. 1 Bst. d gewährleistet ist.
+1
+
+§ 40.
+
+Besondere Voraussetzungen Geburtshäuser
+
+Das zuständige Departement erteilt einem Geburtshaus die
+Betriebsbewilligung, sofern zusätzlich:
+a)
+die fachgerechte Durchführung von Geburten durch Geburtshelferinnen und Geburtshelfer im Sinne von § 32 Abs. 1
+Bst. d gewährleistet ist, und
+b)
+Vorkehrungen zur Einleitung von Massnahmen im medizinischen Notfall getroffen worden sind.
+1
+
+§ 41.
+
+Besondere Voraussetzung medizinische Ferndienstleistungen
+
+Das zuständige Departement erteilt einer Einrichtung, welche medizinische Ferndienstleistungen anbietet, die Betriebsbewilligung, sofern zusätzlich die medizinische Leitung die für das Fachgebiet erforderlichen Voraussetzungen im Sinne von § 32 Abs. 1 Bst. d erfüllt.
+1
+
+§ 42.
+
+Besondere Voraussetzung Apotheken, Drogerien, Augenoptik, medizinische Laboratorien und Rettungsdienste
+
+Das zuständige Departement erteilt einer Apotheke, einer Drogerie,
+einem Augenoptikbetrieb, einem medizinischen Laboratorium oder
+einem Rettungsdienst die Betriebsbewilligung, sofern zusätzlich die
+fachliche Leitung die für das Fachgebiet erforderlichen Voraussetzungen im Sinne von § 32 Abs. 1 Bst. d erfüllt.
+1
+
+§ 43.
+
+Unselbstständig tätige Fachpersonen
+
+Das zuständige Departement erteilt einem Betrieb die Bewilligung,
+wenn die im Betrieb unselbstständig tätigen Fachpersonen im Sinne
+von § 30 Abs. 1 die Voraussetzungen gemäss § 32 Abs. 1 Bst. a bis c
+erfüllen.
+2
+§ 33 Abs. 2 Bst. e gilt sinngemäss.
+1
+
+13
+
+300.100
+§ 44.
+
+Gesundheit
+
+Bewilligungsgesuch
+
+Für die Erteilung einer Bewilligung ist ein Gesuch spätestens zwei
+Monate vor der Betriebsaufnahme schriftlich beim zuständigen Departement einzureichen.
+1
+
+§ 45.
+
+Bewilligungsdauer
+
+Bewilligungen werden unbefristet erteilt.
+2
+Die Bewilligung erlischt, wenn:
+a)
+der Betrieb im Kanton aufgegeben wird;
+b)
+innerhalb von zwölf Monaten nach Erteilung der Bewilligung
+der Betrieb nicht aufgenommen wurde.
+3
+Die Bewilligungsinhaberin oder der Bewilligungsinhaber erstattet
+dem zuständigen Departement Meldung:
+a)
+im Fall von Abs. 2 Bst. a zwei Monate im Voraus;
+b)
+im Fall von Abs. 2 Bst. b unverzüglich nach Fristablauf.
+1
+
+§ 46.
+
+Bewilligungsentzug
+
+Die Bewilligung wird entzogen, wenn ihre Voraussetzungen nicht
+mehr erfüllt sind oder nachträglich Tatsachen festgestellt werden, aufgrund derer die Bewilligung hätte verweigert werden müssen.
+2
+Das Vorliegen der Bewilligungsvoraussetzungen wird vom zuständigen Departement regelmässig überprüft.
+1
+
+VI.3. Einschränkungen
+§ 47.
+Eine Bewilligung kann mit Einschränkungen fachlicher, zeitlicher
+und räumlicher Art oder mit Auflagen oder Bedingungen verbunden
+werden, soweit sich dies aus Erlassen des Bundes oder des Kantons
+ergibt oder für die Sicherung einer qualitativ hochstehenden und zuverlässigen Gesundheitsversorgung erforderlich ist.
+1
+
+VI.4. Nicht bewilligungspflichtige Tätigkeiten
+§ 48.
+Zum Schutz der öffentlichen Gesundheit kann das zuständige Departement im Einzelfall die Ausübung nicht bewilligungspflichtiger
+Tätigkeiten, welche die Gesundheit beeinträchtigen können, mit Auflagen und Bedingungen verbinden oder untersagen sowie Kontrollen
+durchführen.
+2
+Der Regierungsrat kann die zum Schutz der Gesundheit erforderlichen Vorschriften für die Berufs- und Tätigkeitsausübung erlassen.
+1
+
+14
+
+Gesundheitsgesetz
+
+300.100
+
+VI.5. Publikation
+§ 49.
+Das zuständige Departement veröffentlicht rechtskräftige Entscheide über erteilte Bewilligungen, deren Entzug oder anderweitiges Erlöschen sowie Berufsausübungsverbote.
+2
+Es kann zudem rechtskräftige Entscheide über Bewilligungseinschränkungen veröffentlichen.
+1
+
+VII. Weitere Vorschriften
+VII.1. Generalklausel
+§ 50.
+Zum Schutz der Bevölkerung vor gesundheitlichen Schäden können
+das zuständige Departement oder die gesundheitspolizeilichen Funktionsträgerinnen und Funktionsträger bei zeitlicher Dringlichkeit
+Massnahmen ergreifen, um eingetretene oder unmittelbar drohende
+schwere Störungen abzuwenden.
+1
+
+VII.2. Bekämpfung übertragbarer Krankheiten
+§ 51.
+Das zuständige Departement oder die gesundheitspolizeilichen
+Funktionsträgerinnen und Funktionsträger ergreifen die erforderlichen Massnahmen im Sinne des Bundesgesetzes über die Bekämpfung übertragbarer Krankheiten des Menschen (Epidemiengesetz)
+vom 18. Dezember 1970 sowie des Tierseuchengesetzes (TSG) vom 1.
+Juli 1966.
+1
+
+VII.3. Inkonvenienzentschädigungen für Geburtshilfe und
+Wochenbettbetreuung
+§ 52.
+Selbstständig tätige Geburtshelferinnen und Geburtshelfer haben
+Anspruch auf Ausrichtung von Inkonvenienzentschädigungen für von
+ihnen geleitete Geburten und Wochenbettbetreuungen, welche Gebärende mit Wohnsitz im Kanton Basel-Stadt betreffen.
+2
+Entschädigungen für Geburten und Wochenbettbetreuungen, welche Gebärende mit Wohnsitz in den Einwohnergemeinden Bettingen
+und Riehen betreffen, werden von diesen ausgerichtet.
+1
+
+15
+
+300.100
+
+Gesundheit
+
+VII.4. Werbung
+§ 53.
+Es darf nur Werbung gemacht werden, die weder irreführend noch
+aufdringlich ist.
+1
+
+VII.5. Verbot der Selbstdispensation
+§ 54.
+Zur Lagerung und Abgabe von Arzneimitteln sind im ambulanten
+Bereich nur die Apotheken und Drogerien im Rahmen ihrer Abgabekompetenzen berechtigt.
+2
+Ausnahmen vom Verbot der Selbstdispensation regelt der Regierungsrat.
+1
+
+VII.6. Verursacherprinzip
+§ 55.
+Kosten für Massnahmen zur Herstellung des ordnungsgemässen Zustandes können der Verursacherin oder dem Verursacher belastet
+werden.
+1
+
+VII.7. Gesundheitsförderung und Prävention
+§ 56.
+Der Regierungsrat veranlasst und unterstützt Massnahmen und
+Projekte der Gesundheitsförderung und Prävention. Solche Massnahmen und Projekte bezwecken insbesondere:
+a)
+die Bevölkerung hinsichtlich der Gesundheit und der sie beeinflussenden Faktoren zu informieren;
+b)
+die Gesundheitskompetenz der einzelnen Person und der
+Allgemeinheit zu fördern und Anreize zur Verbesserung des
+Gesundheitsverhaltens zu schaffen;
+c)
+Gesundheitsprobleme frühzeitig zu erkennen und zu verhüten oder zu behandeln;
+d)
+zum Abbau von gesundheitlichen Ungleichheiten beizutragen;
+e)
+die Selbsthilfe zu fördern;
+f)
+die Aus-, Weiter- und Fortbildung von Fachpersonen und
+weiteren in der Gesundheitsförderung und Prävention tätigen Personen zu fördern.
+1
+
+16
+
+Gesundheitsgesetz
+
+300.100
+
+VII.8. Missbrauch und Abhängigkeit
+§ 57.
+Der Regierungsrat kann Massnahmen und Projekte zur Vorbeugung
+von Missbrauch und Abhängigkeit von Tabak, Alkohol und anderen
+Suchtmitteln sowie von weiteren Abhängigkeiten veranlassen und unterstützen.
+2
+Er sorgt für:
+a)
+Information der Bevölkerung;
+b)
+Betreuung, Behandlung und gesellschaftliche Integration der
+Betroffenen.
+1
+
+VII.9. Gesundheitsförderung und Prävention bei Kindern und
+Jugendlichen
+§ 58.
+Der Regierungsrat bestimmt die Organisation der Gesundheitsförderung und Prävention in den Einrichtungen zur Betreuung von Kindern und Jugendlichen, in den Volksschulen und weiterführenden
+Schulen sowie in den Berufsfachschulen.
+2
+Das zuständige Departement kann Massnahmen zum Schutz der Gesundheit von Kindern und Jugendlichen in den Institutionen gemäss
+Abs. 1 ergreifen.
+1
+
+VII.10. eHealth und Krebsregister
+§ 59.
+
+eHealth
+
+Der Kanton kann zur Erprobung von neuen Technologien und Anwendungen im Bereich eHealth Modellversuche durchführen.
+2
+Der Regierungsrat regelt die zu bearbeitenden Personendaten und
+Zugriffsrechte. Die Freiwilligkeit der Teilnahme ist gewährleistet.
+1
+
+§ 60.
+
+Krebsregister
+
+Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der Kanton vorbehältlich bundesrechtlicher Bewilligungen ein Krebsregister. Er strebt kantonsübergreifende Trägerschaften an.
+1
+
+VII.11. Auflagen und Bedingungen
+§ 61.
+Der Regierungsrat kann Leistungsaufträge mit Auflagen und Bedingungen verbinden.
+1
+
+17
+
+300.100
+
+Gesundheit
+
+Er kann Auskünfte verlangen und in Unterlagen Einsicht nehmen.
+Gegenüber Dritten und anderen Behörden ist der Regierungsrat zur
+Wahrung der Geschäftsgeheimnisse verpflichtet.
+2
+3
+
+VIII. Disziplinarmassnahmen und Strafbestimmungen
+VIII.1. Disziplinarmassnahmen
+§ 62.
+Bei Verletzung der Berufspflichten, der Vorschriften dieses Gesetzes
+oder von Ausführungsbestimmungen zu diesem Gesetz kann das zuständige Departement folgende Disziplinarmassnahmen anordnen:
+a)
+Verwarnung;
+b)
+Verweis;
+c)
+Busse bis zu CHF 20'000;
+d)
+Verbot der Beurfsausübung für längstens sechs Jahre;
+e)
+definitives Verbot der Berufsausübung für das ganze oder
+einen Teil des Tätigkeitsspektrums.
+2
+Für die Verletzung von Berufspflichten zur Fortbildung können nur
+Disziplinarmassnahmen gemäss Abs. 1 Bst. a–c verhängt werden. Für
+die Verletzung der Schweigepflicht gemäss § 26 Abs. 1 können nur
+Disziplinarmassnahmen gemäss Abs. 1 Bst. a und b verhängt werden.
+3
+Eine Busse kann zusätzlich zu einem Verbot der Berufsausübung
+verhängt werden.
+4
+Das zuständige Departement kann die Berufsausübung während eines Disziplinarverfahrens einschränken, mit Auflagen oder Bedingungen verbinden oder untersagen.
+5
+Bei Verdacht auf schwerwiegende Verletzungen der Berufspflichten
+ist das zuständige Departement berechtigt, von den zuständigen Berufsorganisationen sachdienliche Informationen einzuholen und diesen zu erteilen.
+1
+
+VIII.2. Strafbestimmungen
+§ 63.
+1
+
+Grundsatz
+
+Mit Busse bis zu CHF 50'000 wird bestraft, wer vorsätzlich:
+a)
+ohne Bewilligung eine bewilligungspflichtige Tätigkeit ausübt;
+b)
+ohne Bewilligung einen bewilligungspflichtigen Betrieb führt;
+c)
+unselbstständig Tätigen Aufgaben überträgt, die deren berufliche Qualifikationen übersteigen;
+d)
+Meldepflichten nach § 28 verletzt;
+e)
+die Vorschriften betreffend Obduktion verletzt;
+f)
+das Verbot der Selbstdispensation verletzt;
+g)
+ohne Berechtigung eine Dokumentation im Sinne von § 29
+verändert oder ganz oder teilweise vernichtet;
+
+18
+
+Gesundheitsgesetz
+
+300.100
+
+h)
+
+gegen eine Ausführungsvorschrift zu diesem Gesetz verstösst,
+deren Übertretung vom Regierungsrat für strafbar erklärt
+wird;
+i)
+gegen eine unter Hinweis auf die Strafdrohung dieser Vorschrift erlassene rechtskräftige Verfügung verstösst.
+2
+Anstiftung, Versuch und Gehilfenschaft sind strafbar.
+3
+Wer fahrlässig handelt, wird mit Busse bis zu CHF 10'000 bestraft. In
+leichten Fällen kann von einer Bestrafung Umgang genommen werden.
+4
+Im Fall einer Wiederholung innert fünf Jahren nach der rechtskräftigen Verurteilung beträgt die Busse mindestens CHF 10'000.
+§ 64.
+
+Widerhandlungen in Betrieben
+
+Wird eine Widerhandlung in Ausübung geschäftlicher oder dienstlicher Verrichtungen einer juristischen Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne
+Rechtspersönlichkeit oder sonst in Ausübung geschäftlicher oder
+dienstlicher Verrichtungen für eine andere Person begangen, so sind
+die Strafbestimmungen nach § 63 auf diejenige natürliche Person anwendbar, welche die Tat verübt hat.
+2
+Die Geschäftsherrin oder der Geschäftsherr, die Arbeitgeberin oder
+der Arbeitgeber, die Auftraggeberin oder der Auftraggeber oder die
+oder der Vertretene, die oder der es vorsätzlich oder fahrlässig in
+Verletzung einer Rechtspflicht unterlässt, eine Widerhandlung der
+oder des Untergebenen, der oder des Beauftragten oder der Vertreterin oder des Vertreters abzuwenden oder in ihren Wirkungen aufzuheben, untersteht den Strafbestimmungen, die für die Person gelten,
+welche die Tat verübt hat.
+3
+Ist die Geschäftsherrin oder der Geschäftsherr, die Arbeitgeberin
+oder der Arbeitgeber, die Auftraggeberin oder der Auftraggeber oder
+die oder der Vertretene eine juristische Person, Kollektiv- oder Kommanditgesellschaft, Einzelfirma oder Personengesamtheit ohne
+Rechtspersönlichkeit, so wird Abs. 2 auf die schuldigen Organe, Organmitglieder, geschäftsführenden Gesellschafterinnen oder Gesellschafter, tatsächlich leitenden Personen oder Liquidatorinnen oder
+Liquidatoren angewendet.
+1
+
+IX. Vollzugsbestimmungen
+§ 65.
+Der Regierungsrat regelt die Einzelheiten. Er erlässt die zum Vollzug dieses Gesetzes sowie des Bundesrechts erforderlichen Verordnungen.
+1
+
+19
+
+300.100
+
+Gesundheit
+
+X. Statistik und Bericht über die Gesundheit der Bevölkerung
+X.1. Statistik
+§ 66.
+Der Regierungsrat regelt nach anerkannten Normen die Erhebung,
+die Analyse und die Veröffentlichung der statistischen Daten und der
+weiteren Indikatoren, die zur Erstellung und Evaluation der kantonalen Gesundheitsplanung und zur Beurteilung der Qualität der medizinischen Versorgung und der Pflege benötigt werden.
+1
+
+X.2. Bericht über die Gesundheit der Bevölkerung
+§ 67.
+Aufgrund der Statistik und der weiteren Indikatoren im Sinne von § 66 erstellt das zuständige Departement regelmässig einen zu
+veröffentlichenden Bericht über die Gesundheit der Bevölkerung.
+1
+
+XI. Übergangs- und Schlussbestimmungen
+XI.1. Bestehende Erlasse
+§ 68.
+Bestehende Erlasse bleiben in Wirksamkeit, soweit sie den Bestimmungen dieses Gesetzes nicht widersprechen. Dieser Erlass stellt ihre
+gesetzliche Grundlage dar.
+1
+
+XI.2. Bestehende Bewilligungen
+§ 69.
+Vor Wirksamkeit dieses Gesetzes erteilte Bewilligungen bleiben gültig.
+2
+Sie sind innert fünf Jahren nach Wirksamkeit dieses Gesetzes dessen
+Erfordernissen anzupassen.
+1
+
+20
+
+Gesundheitsgesetz
+
+300.100
+
+XI.3. Aufhebung bisherigen Rechts
+§ 70.
+1
+
+Folgende Gesetze werden aufgehoben:
+a)
+Gesetz über das Sanitätswesen und die Gesundheitspolizei
+vom 18. Januar 1864;
+b)
+Gesetz betreffend die Reproduktionsmedizin beim Menschen
+vom 18. Oktober 1990;
+c)
+Gesetz betreffend Ausübung der Berufe der Medizinalpersonen und der Komplementärmedizin vom 26. Mai 1879;
+d)
+Gesetz betreffend die öffentliche Zahnpflege (Zahnpflegegesetz) vom 8. Dezember 1993;
+e)
+Gesetz betreffend die Jugendzahnpflege vom 8. November
+1962;
+f)
+Gesetz betreffend die spitalexterne Kranken- und Gesundheitspflege (Spitexgesetz) vom 5. Juni 1991;
+g)
+Spitalgesetz vom 26. März 1981.
+
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum. Der
+Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt
+der Wirksamkeit. 4)
 
 4)
 
-§ 14 Abs. 4 geändert durch § 53 Ziff. 35 des Organisationsgesetzes vom 22. 4.
-1976.
-Jetzt: Regierungsrat.
-6)
-§§ 16–18 aufgehoben durch GRB vom 27. 2. 1896.
-7)
-Jetzt: Regierungsrat.
-5)
+Wirksam seit 1. 1. 2012.
 
-2
+21
