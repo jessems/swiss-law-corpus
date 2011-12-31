@@ -1,159 +1,74 @@
 ---
 jurisdiction: "OW"
 number: "833.12"
-title: "Vereinbarung über die Aufnahme von psychisch Kranken aus dem Kanton Obwalden in der Psychiatrischen Klinik Oberwil (PKO)"
+title: "Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Psychischkranken aus dem Kanton Obwalden in die Psychiatrische Klinik Oberwil"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/67536/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/222583/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13166"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-833.12
-Vereinbarung
-über die Aufnahme von psychisch Kranken aus
-dem Kanton Obwalden in der Psychiatrischen Klinik
-Oberwil (PKO)
-vom 22. Dezember 2003/13. Januar 20041
+Kantonsratsbeschluss über die Genehmigung der Vereinbarung über die Aufnahme von Psychischkranken aus dem Kanton Obwalden in die Psychiatrische Klinik Oberwil
 
-Art. 1
+vom 30. Januar 19921
 
-Zweck
+Der Kantonsrat des Kantons Obwalden,
 
-1
+gestützt auf Artikel 5 Absatz 2 des Gesundheitsgesetzes vom 20. Oktober 19912,
 
-Diese Vereinbarung regelt die Aufnahme und die Kostentragung von
-Patientinnen und Patienten mit zivilrechtlichem Wohnsitz im Kanton
-Obwalden in die PKO.
+beschliesst:
 
-2
+1. Die Vereinbarung über die Aufnahme von Psychischkranken aus dem Kanton Obwalden in die Psychiatrische Klinik Oberwil vom 17. Dezember 19913 wird genehmigt.
 
-Die Vereinbarung gilt nur für die
-Krankenkassenpatientinnen und -patienten.
-Art. 2
+2. Der Regierungsrat wird ermächtigt, die Vereinbarung veränderten Verhältnissen anzupassen oder gegebenenfalls zu kündigen.4
 
-stationäre
+3. Der Regierungsrat wird mit dem Vollzug beauftragt.
 
-Behandlung
+Vereinbarung über die Aufnahme von psychisch Kranken aus dem Kanton Obwalden in der Psychiatrischen Klinik Zugersee
 
-von
+vom 29. November 20115
 
-Aufnahme
+Der Regierungsrat des Kantons Obwalden,
 
-1
+gestützt auf Ziffer 2 des Kantonsratsbeschlusses über die Genehmigung der Vereinbarung über die Aufnahme von psychisch Kranken aus dem Kanton Obwalden in die Psychiatrische Klinik Oberwil vom 30. Januar 1992,
 
-Sofern die Behandlungskapazität der PKO nicht durch Patientinnen und
-Patienten aus den Konkordatskantonen Uri, Schwyz und Zug beansprucht
-wird, werden auch ausserkantonale Patientinnen und Patienten
-aufgenommen.
+und
 
-2
+die Psychiatrische Klinik Zugersee
 
-Gegenüber Nichtvertragskantonen haben Patientinnen und Patienten mit
-zivilrechtlichem Wohnsitz im Kanton Obwalden Vorrang.
+vereinbaren:
 
-3
+###### Art. 1 Leistungsangebot
 
-Kann eine Aufnahme aus betrieblichen Gründen nicht unverzüglich
-erfolgen, so gelten die Patientinnen und Patienten als angemeldet.
-Art. 3
+Patientinnen und Patienten mit zivilrechtlichem Wohnsitz in Obwalden, die nach einer schweizerischen Sozialversicherung obligatorisch kranken- oder unfallversichert sind und für welche gemäss Art. 41a KVG6 eine Aufnahmepflicht besteht, steht grundsätzlich das ganze Leistungsangebot der Psychiatrischen Klinik Zugersee zur Verfügung.
 
-Zuweisung
+###### Art. 2 Aufnahme
 
-1
+1 Sofern die Behandlungskapazität der Psychiatrischen Klinik Zugersee nicht durch Patientinnen und Patienten aus den Konkordatskantonen Uri, Schwyz und Zug beansprucht wird, werden auch ausserkantonale Patientinnen und Patienten aufgenommen.
 
-Sind die Behandlungskapazitäten der Psychiatrie Obwalden/Nidwalden in
-Sarnen ausgelastet, sind Patientinnen und Patienten prioritär in die PKO
-einzuweisen.
+2 Gegenüber Nichtvertragskantonen haben Patientinnen und Patienten mit zivilrechtlichem Wohnsitz im Kanton Obwalden Vorrang.
 
-2
+3 Kann eine Aufnahme aus betrieblichen Gründen nicht unverzüglich erfolgen, so gelten die Patientinnen und Patienten als angemeldet.
 
-Vorbehalten bleiben Zuweisungen in andere Kliniken aus Gründen der
-Kontinuität in der medizinischen Betreuung.
-Art. 4
+###### Art. 3 Finanzierung
 
-Kostengutsprache
+1 Für die Aufnahme von Patientinnen und Patienten mit zivilrechtlichem Wohnsitz im Kanton Obwalden muss vom Kanton keine Kostengutsprache eingeholt werden.
 
-1
+2 Für Patientinnen und Patienten mit zivilrechtlichem Wohnsitz im Kanton Obwalden gilt der gleiche Preis wie für Patientinnen und Patienten aus den drei Konkordatskantonen Uri, Schwyz und Zug. Handelt es sich um Patientinnen und Patienten mit Fürsorgerischer Freiheitsentziehung (FFE) wird zum festgelegten Tagespreis eine zusätzliche Pauschale als gemeinwirtschaftliche Leistung in Rechnung gestellt. Diese Pauschale ist gleich hoch wie die Pauschale für Patientinnen und Patienten aus den Konkordatskantonen.
 
-Die Aufnahme stützt sich auf das Kostengutspracheverfahren gemäss den
-Empfehlungen der SDK2.
+###### Art. 4 Abrechnungs- und Auszahlungsmodalitäten
 
-2
+Die Psychiatrische Klinik Zugersee stellt dem Finanzdepartement7 Obwalden monatlich Rechnung.
 
-Die Kostengutsprache gilt generell für einen Aufenthalt von bis zu
-30 Tagen. Kann die Behandlung in dieser Frist nicht abgeschlossen werden,
-ist eine Verlegung in die Psychiatrie Obwalden/Nidwalden in Sarnen zu
-prüfen.
+###### Art. 5 Vereinbarungsdauer
 
-3
+Diese Vereinbarung gilt ab dem 1. Januar 2012 für unbestimmte Zeit. Sie ersetzt die Vereinbarung vom 22. Dezember 2003/13. Januar 20048.
 
-Sollte eine Verlegung aus medizinischer Sicht oder Platzgründen nicht
-opportun sein, ist rechtzeitig eine Verlängerung der Kostengutsprache mit
-entsprechender Begründung zu beantragen.
-Art. 5
+###### Art. 6 Auflösung/Kündigung
 
-Leistungsangebot
+Diese Vereinbarung kann von jedem Vertragspartner unter Wahrung einer sechsmonatigen Frist auf den 31. Dezember gekündigt werden.
 
-Patientinnen und Patienten mit zivilrechtlichem Wohnsitz im Kanton
-Obwalden steht das gesamte Angebot der PKO zur Verfügung.
-Art. 6
-1
-
-Leistungsvergütung
-
-Die Leistungsvergütung erfolgt nach den Grundsätzen von Artikel 41
-Absatz 3 des Krankenversicherungsgesetzes3.
-
-Vereinbarung über die Aufnahme von psychisch Kranken aus dem
-Kanton Obwalden in der Psychiatrischen Klinik Oberwil (PKO)
-
-833.12
-
-2
-
-Die Kostenbeteiligung des Kantons Obwalden wird ausgehend von den
-jeweils gültigen ausserkantonalen Tagestaxen für Patientinnen und
-Patienten von Nichtkonkordatskantonen berechnet.
-
-3
-
-Die Tagestaxe versteht sich als Vollpauschale.
-
-Art. 7
-
-Rechnungsstellung/Zahlungsfrist
-
-1
-
-Die Rechnung für den Kantonsbeitrag ist bei der Abteilung für
-ausserkantonale Hospitalisationen des Gesundheitsamtes Obwalden
-einzureichen. Die Daten sind vertraulich zu behandeln.
-
-2
-
-Die Rechnungen sind innert 30 Tagen ab Rechnungsdatum zu begleichen.
-Abzüge irgendwelcher Art und Verrechnungen sind nicht gestattet.
-Art. 8
-
-Inkrafttreten/Vertragsdauer/Kündigung
-
-1
-Diese Vereinbarung4 tritt auf den 1. Januar 2004 in Kraft und ist jeweils mit
-einer Frist von sechs Monaten auf ein Jahresende kündbar.
-2
-
-Änderungen im gegenseitigen Einvernehmen sind jederzeit ohne formelle
-Kündigung möglich.
-
-1
-2
-
-3
-4
-
-ABl 2004, 85
-SDK Schweizerische Sanitätsdirektorenkonferenz, Kommission „Vollzug Krankenversicherung“: Empfehlungen zum Verfahren betreffend die Beiträge der Kantone bei
-ausserkantonalen Spitalbehandlungen nach Artikel 41.3 KVG; Bern, 7. Juni 1999
-Bundesgesetz vom 18. März 1994 über die Krankenversicherung (SR 832.10)
-Vom Regierungsrat am 13. Januar 2004 genehmigt
+[^1]: OGS 1993, 4 2 GDB 810.1 3 OGS 1993, 3 4 Der Regierungsrat hat der geänderten Vereinbarung vom 29. November 2011 mit der Psychiatrischen Klinik Zugersee zugestimmt (OGS 2012, 3)
+[^2]: OGS 2012, 3 6 SR 832.10
+[^3]: Die Aufgaben des Finanzdepartements wurden auf den 1. Juli 2022 dem Sicherheits- und Sozialdepartement übertragen (OGS 2022, 20) 8 OGS 2004, 9
