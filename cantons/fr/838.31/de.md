@@ -3,79 +3,82 @@ jurisdiction: "FR"
 number: "838.31"
 title: "Beschluss betreffend Schwangerschaftsberatungsstellen"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/25097/de"
+version: "2012-01-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/838.31/versions/6317/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5584"
-format: "pdf"
+format: "lexwork"
 ---
 
 838.31
-Beschluss
-vom 12. März 1985
 
-betreffend Schwangerschaftsberatungsstellen
+Beschluss betreffend Schwangerschaftsberatungsstellen
+
+vom 12.03.1985 (Fassung in Kraft getreten am 01.01.2012)
 
 Der Staatsrat des Kantons Freiburg
-gestützt auf das Bundesgesetz vom 9. Oktober
-Schwangerschaftsberatungsstellen;
-gestützt auf die Verordnung vom 12. Dezember
-Schwangerschaftsberatungsstellen;
 
-1981
+gestützt auf das Bundesgesetz vom 9. Oktober 1981 über Schwangerschaftsberatungsstellen;
 
-über
-
-1983
-
-über
+gestützt auf die Verordnung vom 12. Dezember 1983 über Schwangerschaftsberatungsstellen;
 
 in Erwägung:
-Gemäss eidgenössischer Gesetzgebung für Mutterschaftsschutz müssen die
-Kantone Beratungsstellen schaffen, bei denen die mit diesem Problem
-betroffenen Personen über den zur Verfügung stehenden privaten oder
-öffentlichen Beistand, mit dem sie eine Schwangerschaft austragen können,
-informiert werden sowie über die medizinischen Folgen einer
-Schwangerschaftsunterbrechung
-und
-die
-Schwangerschaftsverhütungsmöglichkeiten in Kenntnis gesetzt werden. Die
-Kantone können diese Aufgaben bereits bestehenden öffentlichen oder
-privaten Institutionen anvertrauen. Es ist angebracht, diese Rolle der
-Beratungsstelle für Familienplanung anzuvertrauen, wobei diese im
-Bedarfsfall in der eidgenössischen Gesetzgebung erwähntes Fachpersonal
-beanspruchen kann.
+
+Gemäss eidgenössischer Gesetzgebung für Mutterschaftsschutz müssen die Kantone Beratungsstellen schaffen, bei denen die mit diesem Problem betroffenen Personen über den zur Verfügung stehenden privaten oder öffentlichen Beistand, mit dem sie eine Schwangerschaft austragen können, informiert werden sowie über die medizinischen Folgen einer Schwangerschaftsunterbrechung und die Schwangerschaftsverhütungsmöglichkeiten in Kenntnis gesetzt werden. Die Kantone können diese Aufgaben bereits bestehenden öffentlichen oder privaten Institutionen anvertrauen. Es ist angebracht, diese Rolle der Beratungsstelle für Familienplanung anzuvertrauen, wobei diese im Bedarfsfall in der eidgenössischen Gesetzgebung erwähntes Fachpersonal beanspruchen kann.
+
 Auf Antrag der Gesundheits- und Sozialfürsorgedirektion,
 
 beschliesst:
-Art. 1
-1
 
-Der Dienst für Familienplanung und Sexualinformation (der Dienst)
-übernimmt die Aufgabe einer Schwangerschaftsberatungsstelle.
-2 Er erfüllt die in der eidgenössischen Gesetzgebung vorgeschriebenen
-Aufgaben für Schwangerschaftsberatungsstellen.
+###### Art. 1
 
-1
+<sup>1</sup> Der Sektor für Familienplanung und Sexualinformation des Kantonsarztamtes übernimmt die Aufgabe einer Schwangerschaftsberatungsstelle.
 
-838.31
-Art. 2
-Der Dienst informiert die Öffentlichkeit über alle medizinischen, sozialen
-und psychologischen Fragen in Zusammenhang mit Empfängnis,
-Schwangerschaft und Geburt.
-Art. 3
-Die Leitung des Dienstes kann Dienstleistungen von Ärzten, Psychologen,
-Sozialarbeitern und anderen Personen beanspruchen, die sie als notwendig
-erachtet, um die in der eidgenössischen Gesetzgebung vorgesehenen
-Aufgaben erfüllen zu können.
-Art. 4
-Der Dienst gibt zuhanden des Staatsrates seine Stellungnahme über die
-Anerkennung anderer öffentlicher oder privater Institutionen ab, die in der
-Lage wären, die Rolle einer Schwangerschaftsberatungsstelle zu erfüllen.
-Art. 5
-1 Dieser Beschluss tritt am 1. April 1985 in Kraft.
-2
+<sup>2</sup> Er erfüllt die in der eidgenössischen Gesetzgebung vorgeschriebenen Aufgaben für Schwangerschaftsberatungsstellen.
 
-Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
-Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+###### Art. 2
 
-2
+<sup>1</sup> Das Kantonsarztamt (das Amt) informiert die Öffentlichkeit über alle medizinischen, sozialen und psychologischen Fragen in Zusammenhang mit Empfängnis, Schwangerschaft und Geburt.
+
+###### Art. 3
+
+<sup>1</sup> Das Amt kann Dienstleistungen von Ärztinnen und Ärzten, Psychologinnen und Psychologen, Sozialarbeiterinnen und Sozialarbeitern und anderen Personen beanspruchen, die es als notwendig erachtet, um die in der eidgenössischen Gesetzgebung vorgesehenen Aufgaben erfüllen zu können.
+
+###### Art. 4
+
+<sup>1</sup> Das Amt gibt zuhanden des Staatsrats seine Stellungnahme über die Anerkennung anderer öffentlicher oder privater Institutionen ab, die in der Lage wären, die Rolle einer Schwangerschaftsberatungsstelle zu erfüllen.
+
+###### Art. 5
+
+<sup>1</sup> Dieser Beschluss tritt am 1. April 1985 in Kraft.
+
+<sup>2</sup> Er ist im Amtsblatt zu veröffentlichen, in die Amtliche Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
+
+BL/AGS 1985 f 80 / d 81
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 12.03.1985 | Erlass | Grunderlass | 01.04.1985 | BL/AGS 1985 f 80 / d 81 |
+| 14.11.2002 | Art. 1 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 2 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 3 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 4 | geändert | 01.01.2003 | 2002_120 |
+| 28.02.2012 | Art. 1 | geändert | 01.01.2012 | 2012_017 |
+| 28.02.2012 | Art. 2 | geändert | 01.01.2012 | 2012_017 |
+| 28.02.2012 | Art. 3 | geändert | 01.01.2012 | 2012_017 |
+| 28.02.2012 | Art. 4 | geändert | 01.01.2012 | 2012_017 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 12.03.1985 | 01.04.1985 | BL/AGS 1985 f 80 / d 81 |
+| Art. 1 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 1 | geändert | 28.02.2012 | 01.01.2012 | 2012_017 |
+| Art. 2 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 2 | geändert | 28.02.2012 | 01.01.2012 | 2012_017 |
+| Art. 3 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 3 | geändert | 28.02.2012 | 01.01.2012 | 2012_017 |
+| Art. 4 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 4 | geändert | 28.02.2012 | 01.01.2012 | 2012_017 |
