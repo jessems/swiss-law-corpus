@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Verordnung vom 23. November 2005 über die Primärproduktion (VPrP)"
 short: "VPrP"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.020
 
 (VPrP)
-vom 23. November 2005 (Stand am 1. Januar 2011)
+vom 23. November 2005 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 15 Absatz 3 und 37 des Lebensmittelgesetzes
@@ -95,11 +95,9 @@ a.
 die nur direkt oder über lokale Einzelhandelsgeschäfte selbst produzierte
 Primärprodukte an Konsumentinnen und Konsumenten abgeben; oder
 
-b.
-
-die kein Anrecht auf Direktzahlungen nach Artikel 18 der Direktzahlungsverordnung vom 7. Dezember 19985 haben und nicht nach Artikel 7 der
-Tierseuchenverordnung vom 27. Juni 19956 registriert sein müssen.
-
+b.5 die kein Anrecht auf Direktzahlungen nach Artikel 18 der Direktzahlungsverordnung vom 7. Dezember 19986 haben und nicht nach den Artikeln 7
+oder 18a der Tierseuchenverordnung vom 27. Juni 19957 registriert sein
+müssen.
 3 Das Bundesamt für Landwirtschaft führt ein Register der gemeldeten Betriebe. Es
 
 erlässt zuhanden der Kantone Richtlinien über die Art der Erhebung der Daten.
@@ -116,6 +114,7 @@ Lebensmittel und der Futtermittel vorzukehren.
 4
 5
 6
+7
 
 2
 
@@ -148,8 +147,9 @@ Belang sind, berücksichtigt werden;
 f.
 
 beim Einbringen neuer Tiere in einen Bestand besondere Sicherheitsvorkehrungen gegen Ansteckungen mit Krankheiten vorgesehen werden.
-
 SR 919.117.71
+Fassung gemäss Anhang 2 Ziff. 6 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
 SR 910.13
 SR 916.401
 
@@ -218,11 +218,11 @@ nung in die Kontrollen nach der Landwirtschafts-, Tierseuchen- und Heilmittelges
 
 können zur Kontrolle Stellen beiziehen, die nach der europäischen Norm
 ISO/IEC 17020 «Allgemeine Kriterien für den Betrieb verschiedener Typen von
-Stellen, die Inspektionen durchführen»7 oder gemäss einer anderen Norm mit einem
+Stellen, die Inspektionen durchführen»8 oder gemäss einer anderen Norm mit einem
 engeren Bezug zu den betreffenden übertragenen Aufgaben akkreditiert sind und die
 für eine sachgemässe und unabhängige Kontrolle Gewähr bieten; die Kontrolltätigkeit beigezogener Stellen wird stichprobenweise überprüft.
 
-7
+8
 
 Der Text dieser Norm kann bezogen werden beim Schweiz. Informationszentrum für
 technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.
@@ -240,29 +240,23 @@ Kantone veranlassen Audits oder Inspektionen dieser Stellen. Ergibt eine
 nicht ordnungsgemäss ausführen, kann die Übertragung entzogen werden. Dies
 geschieht unverzüglich, wenn die Kontrollstelle nicht rechtzeitig angemessene
 Abhilfemassnahmen trifft.
-Art. 8
+Art. 89
 
 Anforderungen an die Kontrollen
 
-1 Beim Vollzug dieser Verordnung müssen die zuständigen kantonalen Behörden
+1 Die
 
-insbesondere:
-a.
+Kontrollfrequenz, die Koordination der Kontrollen und die Erfassung der
+Kontrolldaten richten sich nach der Kontrollkoordinationsverordnung vom
+26. Oktober 201110.
 
-die Kontrollen regelmässig und risikogerecht durchführen und eine einheitliche Qualitätskontrolle gewährleisten;
+2 Die Kontrolleurinnen und Kontrolleure müssen von den Betrieben, die sie kontrol-
 
-b.
+lieren, unabhängig sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom
+20. Dezember 196811 über was Verwaltungsstrafverfahren müssen sie in den Ausstand treten.
+3 Die zuständigen kantonalen Stellen ordnen angemessene Massnahmen an, wenn
 
-angemessene Massnahmen anordnen, wenn die Bestimmungen dieser Verordnung nicht beachtet werden;
-
-c.
-
-die Kontrollresultate in geeigneter Weise dem Bundesamt für Landwirtschaft übermitteln.
-
-2 Die Kontrollstellen müssen von den Betrieben, die sie kontrollieren, unabhängig
-
-sein. In den Fällen nach Artikel 10 des Bundesgesetzes vom 20. Dezember 19688
-über das Verwaltungsverfahren müssen sie in den Ausstand treten.
+die Bestimmungen dieser Verordnung nicht beachtet werden.
 Art. 9
 
 Zuständigkeit der Bundesämter
@@ -273,7 +267,7 @@ desamt für Veterinärwesen und dem Bundesamt für Gesundheit den Vollzug der
 Vorschriften über die Primärproduktion in den Kantonen. Es kann nach Anhören der
 zuständigen kantonalen Behörden Weisungen betreffend die Kontrolle erlassen.
 Vorbehalten bleibt Artikel 16 der Milchprüfungsverordnung vom 20. Oktober
-20109.10
+201012.13
 2 Das Bundesamt für Landwirtschaft erstellt gemeinsam mit den Bundesämtern für
 
 Veterinärwesen und für Gesundheit und nach Anhörung der zuständigen kantonalen
@@ -288,20 +282,13 @@ Veterinärwesen und für Gesundheit und nach Anhörung der zuständigen kantonal
 Behörden sowie der Oberzolldirektion Notfallpläne für das Krisenmanagement.
 Diese enthalten insbesondere Informationen über:
 
-8
 9
 10
+11
+12
+13
 
 4
-
-SR 172.021
-SR 916.351.0
-Fassung gemäss Art. 18 Ziff. 1 der Milchprüfungsverordnung vom 20. Okt. 2010, in Kraft
-seit 1. Jan. 2011 (AS 2010 5019).
-
-Primärproduktion
-
-916.020
 
 a.
 
@@ -311,7 +298,19 @@ b.
 
 ihre Aufgaben im Krisenfall;
 
+Fassung gemäss Anhang 2 Ziff. 5 der Kontrollkoordinationsverordnung vom
+26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+SR 910.15
+SR 172.021
+SR 916.351.0
+Fassung gemäss Art. 18 Ziff. 1 der Milchprüfungsverordnung vom 20. Okt. 2010, in Kraft
+seit 1. Jan. 2011 (AS 2010 5019).
+
+Primärproduktion
+
 c.
+
+916.020
 
 die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen und Organisationen.
 
@@ -319,14 +318,14 @@ die Verfahren des Informationsaustauschs zwischen den beteiligten Amtsstellen un
 
 rischen Änderungen in der zuständigen Behörde und anhand von Erkenntnissen, die
 unter anderem aus Übungen für den Krisenfall gewonnen werden.
-Art. 1111
+Art. 1114
 Art. 12
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-11
+14
 
 Aufgehoben durch Ziff. IV 63 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).

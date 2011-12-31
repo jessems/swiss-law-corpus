@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/752"
 title: "Ordonnance du 23 novembre 2005 sur la production primaire (OPPr)"
 short: "OPPr"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/752/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-752-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la production primaire
 916.020
 
 (OPPr)
-du 23 novembre 2005 (Etat le 1er janvier 2011)
+du 23 novembre 2005 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 15, al. 3, et 37 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -98,12 +98,9 @@ qui vendent exclusivement leurs produits primaires à des consommateurs
 directement ou par l’intermédiaire de commerces locaux pratiquant la vente
 au détail, ou
 
-b.
-
-qui n’ont pas droit au versement des payements directs selon l’art. 18 de
-l’ordonnance du 7 décembre 1998 sur les payements directs5 et qui ne doivent pas être enregistrées selon l’art. 7 de l’ordonnance du 27 juin 1995 sur
-les épizooties6.
-
+b.5 qui n’ont pas droit au versement des payements directs selon l’art. 18 de
+l’ordonnance du 7 décembre 1998 sur les payements directs6 et qui ne doivent pas être enregistrées selon l’art. 7 ou 18a de l’ordonnance du 27 juin
+1995 sur les épizooties7.
 3 L’Office fédéral de l’agriculture tient un registre des exploitations annoncées. Il
 
 édicte à l’intention des cantons des directives concernant la manière de recueillir les
@@ -121,6 +118,7 @@ pour garantir la sécurité des denrées alimentaires et des aliments pour anima
 4
 5
 6
+7
 
 2
 
@@ -150,17 +148,19 @@ les résultats des analyses effectuées sur des échantillons de matériel vég�
 animal ou de toute autre nature et revêtant une importance pour la santé
 humaine ou animale soient pris en considération;
 
-f.
-
-lors de l’arrivée de nouveaux animaux dans un cheptel, des mesures de sécurité soient prises contre la contamination par des maladies.
-
 RS 919.117.71
+Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
 RS 910.13
 RS 916.401
 
 Production primaire
 
+f.
+
 916.020
+
+lors de l’arrivée de nouveaux animaux dans un cheptel, des mesures de sécurité soient prises contre la contamination par des maladies.
 
 4 Le Département fédéral de l’économie établit les exigences concernant:
 
@@ -231,7 +231,7 @@ Agriculture
 
 3 Ils peuvent associer à l’exécution des contrôles tout organe accrédité conformé-
 
-ment à la norme européenne ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»7 ou à toute autre
+ment à la norme européenne ISO/IEC 17020 «Critères généraux pour le fonctionnement de différents types d’organismes procédant à l’inspection»8 ou à toute autre
 norme plus pertinente aux fins des tâches déléguées en question et présentant les
 garanties de compétence et d’indépendance; les activités de contrôle de l’organe
 associé sont supervisées par sondage.
@@ -241,32 +241,20 @@ d’un audit ou d’une inspection que ces organes ne s’acquittent pas correct
 tâches qui leur ont été déléguées, la délégation peut être retirée. Le cas échéant, la
 délégation est retirée sans délai si l’organe de contrôle ne prend pas en temps utile
 des mesures correctives adéquates.
-Art. 8
+Art. 89
 
 Exigences auxquelles les contrôles doivent satisfaire
 
-1 Lors de la mise en oeuvre de la présente ordonnance, les autorités cantonales
+1 La fréquence, la coordination des contrôles et l’enregistrement des données relati-
 
-compétentes doivent notamment:
-a.
+ves aux contrôles sont régis par l’ordonnance du 26 octobre 2011 sur la coordination
+des contrôles10.
+2 Les contrôleurs doivent être indépendants des exploitations qu’ils contrôlent. Dans
 
-veiller à ce que les contrôles soient effectués régulièrement, en fonction du
-risque, et garantir des contrôles de qualité uniformes;
+les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative11, ils doivent se récuser.
+3 Les services cantonaux compétents ordonnent des mesures appropriées lorsque les
 
-b.
-
-ordonner des mesures adéquates lorsque les dispositions de la présente
-ordonnance ne sont pas respectées;
-
-c.
-
-transmettre les résultats des contrôles, de manière appropriée, à l’Office
-fédéral de l’agriculture.
-
-2 Les organes de contrôle doivent être indépendants des exploitations qu’ils contrô-
-
-lent. Dans les cas mentionnés à l’art. 10 de la loi fédérale du 20 décembre 1968 sur
-la procédure administrative8, ils doivent se récuser.
+dispositions de la présente ordonnance ne sont pas respectées.
 Art. 9
 
 Compétence des offices fédéraux
@@ -276,22 +264,27 @@ Compétence des offices fédéraux
 et l’Office fédéral de la santé publique, surveille l’exécution des prescriptions sur la
 production primaire dans les cantons. Il peut édicter des instructions sur les contrôles
 après avoir consulté les autorités cantonales compétentes. Les dispositions figurant à
-l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait9 sont réservées.10
+l’art. 16 de l’ordonnance du 20 octobre 2010 sur le contrôle du lait12 sont réservées.13
 2 Après
 
 avoir consulté les autorités cantonales compétentes, l’Office fédéral de
 l’agriculture établit avec l’Office vétérinaire fédéral et l’Office fédéral de la santé
 publique un programme de contrôle national pluriannuel.
 
-7
 8
 9
 10
+11
+12
+13
 
 4
 
 Le texte de cette norme peut être obtenu auprès de l’Association suisse de normalisation,
 Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+Nouvelle teneur selon le ch. 6 de l’annexe 2 à l’O du 26 oct. 2011 sur la coordination des
+contrôles, en vigueur depuis le 1er janv. 2012 (RO 2011 5297).
+RS 910.15
 RS 172.021
 RS 916.351.0
 Nouvelle teneur selon l’art. 18 ch. 1 de l’O du 20 oct. 2010 sur le contrôle du lait, en
@@ -327,14 +320,14 @@ organisations intervenant dans la gestion des crises.
 
 des autorités compétentes ou sur la base des résultats d’exercices de préparation aux
 situations de crise.
-Art. 1111
+Art. 1114
 Art. 12
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2006.
 
-11
+14
 
 Abrogé par le ch. IV 63 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
