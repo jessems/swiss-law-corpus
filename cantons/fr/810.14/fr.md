@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "810.14"
 title: "Ausführungsbeschluss zur Störfallverordnung des Bundes"
 lang: "fr"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/18972/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18974/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4415"
 format: "pdf"
 ---
@@ -117,9 +117,9 @@ LATeC) ou celle d’approbation des plans d’aménagement local ou de détail
 (art. 83ss LATeC).
 Art. 6a
 Les émoluments perçus pour les prestations fournies par le Service sont
-fixés conformément à l’arrêté fixant les émoluments du Service de
-l’environnement. Les frais des spécialistes au sens de l’article 4 al. 2 sont
-facturés au détenteur d’installation.
+fixés conformément à l’ordonnance du 20 décembre 2011 fixant les
+émoluments du Service de l’environnement. Les frais des spécialistes au
+sens de l’article 4 al. 2 sont facturés au détenteur d’installation.
 Art. 7
 Les décisions prises en application du présent arrêté sont susceptibles de
 recours, conformément au code de procédure et de juridiction
