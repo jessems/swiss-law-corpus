@@ -4,8 +4,8 @@ sr: "512.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/1"
 title: "Ordonnance du DDPS du 11 décembre 2003 sur le tir hors du service (Ordonnance du DDPS sur le tir)"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-1-20100101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/1/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-1-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur le tir hors du service
 512.311
 
 (Ordonnance du DDPS sur le tir)
-du 11 décembre 2003 (Etat le 1er janvier 2010)
+du 11 décembre 2003 (Etat le 1er janvier 2012)
 
 Le Département fédéral de la défense, de la protection de la population et des sports
 (DDPS),
@@ -151,7 +151,7 @@ les militaires astreints au tir qui, au cours de l’année, ont accompli au moi
 
 Nouvelle teneur selon le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
 
-Tir hors du service – O du DDPS
+Tir hors du service. O du DDPS
 
 512.311
 
@@ -215,7 +215,7 @@ La FST est reconnue comme étant la seule et unique association nationale de tir
 
 Introduite par l’art. 12 de l’O du DDPS du 25 août 2009 sur le personnel affecté à la
 promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire,
-en vigueur depuis le 1er oct. 2009 (RS 172.220.111.91).
+en vigueur depuis le 1er oct. 2009 (RO 2009 4773).
 RS 514.10
 
 3
@@ -238,9 +238,10 @@ cès un cours pour moniteurs de tir à 300 m ou un cours pour moniteurs de tir d
 2 Est reconnue comme moniteur de tir à 25/50 m toute personne qui a suivi avec
 
 succès un cours pour moniteurs de tir à 25/50 m.
-3 Les moniteurs de tir dirigent les exercices fédéraux et le reste de l’organisation des
+3 Les moniteurs de tir dirigent les exercices fédéraux et les exercices de tir facultatifs
 
-tirs des sociétés reconnues et ont notamment la responsabilité d’encadrer les militaires astreints au tir qui sont faibles et inexpérimentés.
+selon l’art. 4, al. 1, let. a et b, de l’ordonnance du 5 décembre 2003 sur le tir5. Ils ont
+notamment la responsabilité d’encadrer les tireurs qui sont faibles et inexpérimentés.6
 Art. 9
 
 Moniteurs de tir de jeunes tireurs
@@ -283,63 +284,115 @@ le moniteur de tir de jeunes tireurs.
 3 Les moniteurs de tir de jeunes tireurs ne doivent y participer que si un cours pour
 
 jeunes tireurs a lieu l’année en question.
-Art. 11
+Art. 117
 
 Voie hiérarchique
 
 Les sociétés de tir doivent adresser toutes les demandes, requêtes et communications
-au membre responsable de la commission de tir.
+au membre responsable de la commission cantonale de tir.
+
+5
+6
+7
+
+4
+
+RS 512.31
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+
+Tir hors du service. O du DDPS
+
 Art. 12
+
+512.311
 
 Sociétés de tir soumises à une surveillance particulière
 
 Les sociétés de tir soumises à une surveillance particulière peuvent organiser des
 exercices fédéraux uniquement en présence d’un membre de la commission cantonale de tir.
+Art. 12a8
 
-4
+Publication des résultats
 
-Tir hors du service – O du DDPS
+1 Les sociétés de tir peuvent établir et publier les résultats des concours de tir se
+
+déroulant dans le cadre des exercices de tir et des cours d’instruction selon l’art. 4,
+al. 1, de l’ordonnance du 5 décembre 2003 sur le tir9.
+2 Les résultats des participants peuvent contenir les données suivantes: nom, pré-
+
+nom, domicile, année de naissance, société, type d’arme et nombre de points.
+3 Les résultats des exercices fédéraux obligatoires où figurent les données sur les
+
+militaires astreints au tir ne peuvent pas être publiés.
 
 Chapitre 5
 
 Organisation des tirs
 
-Art. 13
+Art. 1310
 
 Prescriptions de sécurité
 
-512.311
+1 Les règlements de l’armée concernant les armes et l’ordonnance du 15 novembre
 
-1 Les règlements de l’armée concernant les armes et les directives du Groupement
-
-Défense concernant les installations de tir sont applicables au tir hors du service.
-2 …5
+2004 sur les installations de tir11 sont applicables au tir hors du service.
+2 Le moniteur de tir est responsable du respect des prescriptions de sécurité.
 
 Art. 14
 
 Surveillance exercée par les moniteurs de tir
 
-1 Un moniteur de tir à 300 m au moins doit être engagé pour six cibles manuelles ou
+1 Un moniteur de tir à 300 m au moins doit être engagé pour quatre cibles manuelles
 
-quatre cibles électroniques en fonction à 300 m.
+ou deux cibles électroniques en fonction à 300 m.12
 2 Un moniteur de tir à 25/50 m au moins doit être engagé pour cinq cibles fixes en
 
 fonction à 25 ou 50 m.
-Art. 15
+3 Les moniteurs de tir procèdent au contrôle du retrait des cartouches.13
+
+8
+9
+10
+11
+12
+13
+
+Introduit par le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6465).
+RS 512.31
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+RS 510.512
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Introduit par le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6465).
+
+5
+
+512.311
+Art. 1514
+
+Instruction
 
 Protection de l’ouïe
 
-1 Les tireurs, les commissaires et le personnel auxiliaire sont tenus de porter un
+1 Toutes les personnes présentes dans le stand de tir sont tenues de porter les coquil-
 
-appareil de protection de l’ouïe pendant les exercices de tir. Les prescriptions y
-relatives doivent être affichées de manière bien visible dans les stands de tir.
-2 Les militaires qui sont équipés d’appareils de protection de l’ouïe doivent les por-
+les protège-ouïe pendant les exercices de tir. Les prescriptions y relatives doivent
+être affichées de manière bien visible dans les stands de tir.
+2 Les militaires qui sont équipés de coquilles protège-ouïe doivent les porter lors de
+tous les exercices de tir.
+3 Les sociétés de tir sont tenues de mettre spontanément des coquilles protège-ouïe à
 
-ter lors de tous les exercices de tir.
-3 Les sociétés de tir sont tenues de mettre spontanément les appareils de protection
+la disposition des tireurs.
+4 Pour
 
-de l’ouïe à la disposition des tireurs. Pour les cours pour jeunes tireurs, les appareils
-de protection de l’ouïe nécessaires sont fournis par le DDPS.
+les cours pour jeunes tireurs, les coquilles protège-ouïe nécessaires sont
+fournies par le DDPS.
 
 Chapitre 6
 Section 1
@@ -347,31 +400,22 @@ Section 1
 Exercices fédéraux
 Dispositions générales
 
-Art. 16
+Art. 1615
 
-Annonce des exercices fédéraux
+Annonce des exercices fédéraux, des exercices de tir
+et des cours de tir
 
-1 La société de tir annonce au membre responsable de la commission de tir, au moins
+1 La société de tir saisit, au moins 14 jours avant le premier exercice fédéral mais au
+plus tard avant le 10 avril, la date et le lieu des exercices fédéraux, des exercices de
+tir facultatifs et des cours de tir prévus jusqu’au 31 août, dans le système Administration de la Fédération et des sociétés (AFS).
+2 Si une saisie postérieure au 10 avril doit être modifiée, elle doit être immédiate-
 
-14 jours avant le premier exercice fédéral mais au plus tard avant le 10 avril, la date
-et le lieu de tous les exercices fédéraux prévus jusqu’au 31 août.
-2 Les changements survenus après l’annonce des exercices fédéraux doivent immé-
-
-diatement être annoncés au membre de la commission de tir.
+ment annoncée au membre de la commission cantonale de tir qui effectue la modification dans le système de l’AFS.
 3 Avant le rapport d’instruction, les sociétés de tir ne peuvent organiser des exercices
 
-fédéraux qu’avec l’autorisation du président de la commission de tir concernée.
-
-5
-
-Abrogé par le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
-
-5
-
-512.311
+fédéraux, des cours pour jeunes tireurs et des cours pour jeunes tireurs au pistolet
+qu’avec l’autorisation du président de la commission cantonale de tir concernée.
 Art. 17
-
-Instruction
 
 Droit de participation
 
@@ -380,19 +424,32 @@ Droit de participation
 l’année est autorisé à participer une fois par année et par genre d’arme aux exercices
 fédéraux dans une société de tir, une fois avec l’arme portative et une fois avec
 l’arme de poing.
-2 Les exercices fédéraux avec le même genre d’arme doivent être accomplis pendant
-
-la même année et dans la même société de tir. Si les exercices sont accomplis auprès
-de plusieurs sociétés, seule la société de tir auprès de laquelle le premier exercice
-fédéral a été accompli a droit aux prestations de la Confédération.
+2 ...16
 3 Le programme obligatoire avec le pistolet et le tir en campagne au pistolet ne peu-
 
 vent être accomplis qu’une seule fois. Le choix des distances est libre.
+14
+15
+16
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Abrogé par le ch. I de l’O du DDPS du 16 déc. 2011, avec effet au 1er janv. 2012
+(RO 2011 6465).
+
+Tir hors du service. O du DDPS
+
+512.311
+
 4 Les modalités des exercices fédéraux sont réglées dans l’annexe 1.
 5 Ne
 
 sont admis aux exercices fédéraux que les militaires qui garantissent un
-maniement sûr de l’arme. Les comités des sociétés répondent de leur admission.6
+maniement sûr de l’arme. Les comités des sociétés répondent de leur admission.17
 
 Art. 18
 
@@ -428,18 +485,7 @@ gramme obligatoire à 300 m avec leur arme personnelle. Ils ne peuvent effectuer
 exercices avec l’arme d’un autre tireur que si des raisons impérieuses l’exigent.
 2 Les officiers subalternes astreints au tir effectuent le programme obligatoire à
 
-300 m avec leur arme personnelle en prêt. S’ils ne disposent pas d’une arme personnelle en prêt, ils peuvent se servir de l’arme d’un autre tireur ou de celle d’une
-société de tir.
-6
-
-6
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
-
-Tir hors du service – O du DDPS
-
-512.311
-
+300 m avec leur arme personnelle en prêt. S’ils ne disposent pas d’une arme personnelle en prêt, ils peuvent se servir de l’arme d’un autre tireur.18
 3 Les officiers subalternes astreints au tir effectuent le programme obligatoire à 25 m
 
 avec leur arme personnelle.
@@ -447,16 +493,26 @@ avec leur arme personnelle.
 5 Les membres des corps de police et du Corps des gardes-frontière peuvent effec-
 
 tuer les exercices fédéraux avec leur arme de service.
-6 Les autres tireurs exécutent les exercices fédéraux avec des armes d’ordonnance ou
+6 Les autres tireurs exécutent les exercices fédéraux avec une arme d’ordonnance ou
 
-les armes admises mentionnées ci-après. Ces armes portent le timbre du tir d’essai
-fédéral, le timbre du tir des organes de tir autorisés SAN Swiss Arms ou RUAG
-Landsystems ou le timbre d’un office de tir du pays d’origine:
-F ass 57 PE et F ass 90 PE, SG 550-1 CH, les pistolets privés SIG P 210-1/2/4/6, 6S,
-SIG P 220, SIG P 225, SIG P 226, SIG P 228, SIG P 229, SIG P 239, SIG Pro SPC
-2009, SIG Pro SP 2009, SIG Sauer SP 2022, SIG Sauer SPC 2022, Sphinx AT 2000,
-Sphinx 3000, Glock 17, Glock 19, Glock 26.7
+une arme admise par le Groupement Défense. Ce dernier dresse une liste disponible
+pour le public des armes et des moyens auxiliaires.19
+17
+18
+19
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+
+7
+
+512.311
 Art. 21
+
+Instruction
 
 Feuilles de stand
 
@@ -497,33 +553,48 @@ Organisation
 1 Le programme obligatoire ne peut être organisé que les jours de tir annoncés.
 2 Sur demande, l’officier fédéral de tir responsable peut autoriser des exceptions.
 
-7
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
-
-7
-
-512.311
-Art. 25
-
-Instruction
+Art. 2520
 
 Contrôle
 
-1 Les militaires qui sont astreints au tir, ceux qui ne le sont pas et les tireurs dispo-
+1 Un moniteur de tir doit procéder à un contrôle d’entrée pour les exercices fédéraux
 
-sant d’une arme en prêt doivent être munis de leur livret de service et de leur livret
-de performances ou de tir.
-2 La société de tir contrôle l’identité du militaire astreint au tir et s’assure que celuici n’a pas déjà effectué le programme obligatoire dans une autre société.
+de tir à 300 m.
+2 Les militaires astreints au tir doivent être munis de la convocation au programme
 
-Art. 26
+obligatoire, du livret de service, du livret de performances ou du livret de tir ainsi
+que d’une pièce d’identité. Les militaires qui ne sont pas astreints au tir et les tireurs
+disposant d’une arme en prêt doivent être munis du livret de performances ou de tir.
+3 La société de tir contrôle l’identité du militaire astreint au tir et s’assure que
+
+celui-ci n’a pas déjà exécuté le programme obligatoire dans une autre société.
+Art. 2621
 
 Coups d’essai
 
-1 Les tireurs peuvent, avant chaque exercice, tirer des coups d’essai à leurs frais.
-2 Les munitions pour les coups d’essai non utilisées doivent être rendues à la société
+1 Les tireurs peuvent, avant chaque exercice, acquérir des cartouches pour des coups
 
-de tir.
+d’essai.
+20
+21
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+
+Tir hors du service. O du DDPS
+
+512.311
+
+2 Les cartouches qui n’ont pas été tirées doivent être rendues à la société de tir. Le
+
+prix d’achat de ces cartouches doit être remboursé au tireur.
+3 Les cartouches achetées, tirées et rendues doivent être inscrites sur la feuille de
+
+stand par la société de tir.
 Art. 27
 
 Tir obligatoire accompli et réussi
@@ -563,10 +634,6 @@ toire à 300 m est considéré comme resté.
 
 à 25 m doit effectuer le programme obligatoire à 300 m (art. 10, al. 2, de l’ordonnance sur le tir).
 
-8
-
-Tir hors du service – O du DDPS
-
 Section 3
 
 Tir en campagne
@@ -575,12 +642,17 @@ Art. 29
 
 Organisation
 
-512.311
-
 1 La FST organise le tir en campagne.
 2 Elle édicte le règlement sur le tir en campagne, qui doit être approuvé par le Grou-
 
 pement Défense.
+
+9
+
+512.311
+
+Instruction
+
 3 Les militaires qui, le jour du tir en campagne, sont en service et ne peuvent pas
 
 obtenir un congé sont autorisés à effectuer le tir en campagne au service, pour autant
@@ -613,7 +685,7 @@ Section 1
 Armes
 Dispositions générales
 
-Art. 328
+Art. 3222
 Art. 33
 
 Moyens auxiliaires autorisés
@@ -625,36 +697,40 @@ similaires pour les armes d’ordonnance.
 2 Le Groupement Défense établit une liste des moyens auxiliaires autorisés pour les
 
 armes d’ordonnance.
+Art. 3423
 
-8
-
-Abrogé par le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
-
-9
-
-512.311
-Art. 34
-
-Instruction
-
-Armes défectueuses
+Défauts constatés sur les armes
 
 Les armes d’ordonnance appartenant à la Confédération sur lesquelles des défauts
-sont constatés lors des exercices de tir doivent être remises par le détenteur à
-l’arsenal compétent, munies d’une étiquette décrivant la défectuosité.
-Art. 35
+sont constatés doivent être remises par le détenteur au magasin de rétablissement de
+la Base logistique de l’armée (BLA) le plus proche, munies d’une étiquette décrivant
+la défectuosité.
+22
+23
 
-Échange ou perte d’armes
+10
+
+Abrogé par le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+
+Tir hors du service. O du DDPS
+
+Art. 3524
+
+512.311
+
+Echange par erreur ou perte d’armes
 
 1 Les tireurs sont personnellement responsables de leurs armes.
 2 Si une arme appartenant à la Confédération a été échangée par erreur ou perdue, le
 
-détenteur doit en avertir immédiatement l’arsenal le plus proche ou le poste de
-police le plus proche. Dans le cas des armes non personnelles en prêt, cette obligation incombe au comité de la société responsable.
+détenteur doit en avertir immédiatement le magasin de rétablissement de la BLA le
+plus proche ainsi que le poste de police le plus proche. Dans le cas d’armes non
+personnelles en prêt, la responsabilité en la matière incombe au comité de la société.
 3 Si une arme appartenant à la Confédération reste sur la place de tir sans que son
 
-détenteur soit connu, elle doit être immédiatement remise par la société de tir
-responsable à l’arsenal le plus proche.
+détenteur soit connu, elle doit être immédiatement remise par la société de tir responsable au magasin de rétablissement de la BLA le plus proche.
 Art. 36
 
 Conservation de l’arme
@@ -662,7 +738,7 @@ Conservation de l’arme
 1 Les armes ne peuvent être conservées dans des stands que si les locaux ou les
 
 conteneurs satisfont aux exigences en matière de sécurité pour l’entreposage des
-munitions.9
+munitions. La culasse est retirée de l’arme et doit être conservée sous clé.25
 2 Les armes et les munitions doivent être entreposées séparément.
 
 Section 2
@@ -692,29 +768,33 @@ Instruction à l’arme
 à l’arme en question.
 2 Est réputé instruit à l’arme en question quiconque:
 
-a.10 équipé du F ass 90 ou du pistolet 75, a accompli au moins 45 jours d’école
+a.26 équipé du F ass 90 ou du pistolet 75, a accompli au moins 45 jours d’école
 de recrues ou 35 jours dans un service d’instruction de base des candidats
 cadres et des cadres;
-9
-10
 
-10
-
-Nouvelle teneur selon le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
-Nouvelle teneur selon le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6733).
-
-Tir hors du service – O du DDPS
+24
+25
+26
 
 b.
-
-512.311
 
 a accompli un service d’instruction pendant lequel sa formation a été rééquipée avec le F ass 90 ou le pistolet 75;
 
 c.
 
 a été équipé ultérieurement de son arme et a accompli un cours de répétition;
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le
+1er janv. 2010 (RO 2009 6733).
+
+11
+
+512.311
+
+Instruction
 
 d.
 
@@ -725,30 +805,29 @@ e.
 peut présenter une attestation écrite du président de sa société de tir relative
 à la formation au maniement de cette arme et au tir avec cette arme.
 
-Art. 39
+Art. 3927
 
-Restrictions en matière de remise
+Restriction en matière de remise de l’arme
 
-1 Aucune arme en prêt ne peut être remise aux tireurs qui:
-
+Aucune arme en prêt ne peut être remise aux tireurs qui:
 a.
 
-sont déclarés inaptes au service selon les ch. NM IV (R) ou NM 2460 à
-2550, 2580 à 2621, 2691, 2700 à 2733, 2750, 2770, 2800 à 2902, 2940 à
-2970, 3060 à 3074, 3910, 3920 et 3930 ou NM 240 à 247, 250, 251, 253,
-259 à 262, 270 à 275, 280 à 290, 306, 307, 392 et 393 du code de Nosologia
-Militaris11;
+ont été déclarés inaptes au service conformément aux ch. NM IV (R) ou NM
+2460 à 2550, 2580 à 2621, 2691, 2700 à 2733, 2750, 2770, 2800 à 2902,
+2940 à 2970, 3060 à 3074, 3910, 3920 et 3930 ou encore NM 240 à 247,
+250, 251, 253, 259 à 262, 270 à 275, 280 à 290, 306, 307, 392 et 393 des
+codes de la Nosologia Militaris28;
 
 b.
 
-sont exclus du service personnel ou de l’armée en vertu de la loi fédérale du
-3 février 1995 sur l’armée et l’administration militaire12 ou du code pénal
-militaire13 du 13 juin 1927;
+ont été exclus du service personnel ou de l’armée en vertu de la loi du
+3 février 1995 sur l’armée et l’administration militaire29 ou du code pénal
+militaire du 13 juin 192730.
 
 c.
 
-donnent des raisons de craindre qu’ils pourraient représenter, avec leur arme,
-un danger pour eux-mêmes ou pour des tiers;
+donnent de bonnes raisons de penser qu’ils peuvent représenter, avec leur
+arme, un danger pour eux-mêmes ou pour des tiers;
 
 d.
 
@@ -760,45 +839,54 @@ ont renoncé à être équipés d’une arme personnelle;
 
 f.
 
-ont déjà reçu en propriété de la Confédération ou acquis de la Confédération
-une arme similaire;
+ont déjà reçu en toute propriété de la part de la Confédération ou acquis une
+arme du même type;
 
 g.
 
-ont dû rendre une arme en prêt selon l’art. 46, al. 4, let. a.
+ont dû rendre une arme en prêt en vertu de l’art. 46, al. 4, let. a;
 
-2 Les F ass 90 en prêt ne peuvent pas être remis aux membres des corps de police qui
+h.
 
-sont déjà équipés d’un F ass 90 appartenant à la Confédération en tant qu’élément de
-leur équipement de police personnel.
+ont été, conformément à l’art. 32a, let. d, de la loi du 20 juin 1997 sur les
+armes31, enregistrés dans la base de données parce qu’ils se sont vus retirer
+leur arme de l’armée.
+
 Art. 40
 
 Réserve quant aux stocks
 
 Les armes personnelles en prêt ne sont remises que si les stocks le permettent.
-
-11
-12
-13
-
-Règl 59.10; non publié dans le RO
-RS 510.10
-RS 321.0
-
-11
-
-512.311
 Art. 41
-
-Instruction
 
 Prêt d’armes personnelles en prêt
 
 Les armes personnelles en prêt peuvent être prêtées à des tiers qui participent à des
 exercices de tir hors du service et à des concours militaires, conformément à
-l’art. 41, al. 3, de l’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des militaires14, pour autant que l’utilisateur offre la garantie qu’il
+l’art. 41, al. 3, de l’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des militaires32, pour autant que l’utilisateur offre la garantie qu’il
 maniera, entretiendra et conservera l’arme conformément aux prescriptions.
+27
+28
+29
+30
+31
+32
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Règl. 59.10; non publié dans le RO.
+RS 510.10
+RS 321.0
+RS 514.54
+RS 514.101
+
+Tir hors du service. O du DDPS
+
 Art. 42
+
+512.311
 
 F ass 90 en prêt
 
@@ -827,143 +915,144 @@ e.
 moniteurs de tir à 300 m et moniteurs de tir de jeunes tireurs: pour la durée
 de leur mandat;
 
-f.
-
-officiers fédéraux de tir, présidents et membres des commissions de tir et
-responsables du suivi du système des armes et leurs remplaçants: pour la
-durée de leur mandat;
-
+f.33 officiers fédéraux de tir, présidents et membres des commissions cantonales
+de tir et responsables du suivi du système des armes et leurs remplaçants:
+pour la durée de leur mandat;
 g.
 
 commissaires dirigeants de la FST sur décision du Groupement Défense:
-pour la durée de leur mandat.
+pour la durée de leur mandat;
 
-Art. 4315
-Art. 44
+h.34 personnes qui participent à un engagement de promotion militaire de la paix:
+pour la durée de leur engagement.
+Art. 4335
+Art. 4436
 
-Pistolet 75 en prêt
+Pistolet 75 en tant qu’arme en prêt
 
 Pour autant qu’elles soient instruites au pistolet 75, les personnes suivantes reçoivent
-un pistolet 75 en prêt pour la durée de leur participation régulière aux exercices
-fédéraux:
+le pistolet 75 en prêt:
 
-14
-15
-
-12
-
-a.
-
-moniteurs de tir à 25/50 m: pour la durée de leur mandat;
-
-b.
-
-anciens militaires qui étaient équipés d’un pistolet personnel.
-
-RS 514.101
-Abrogé par le ch. I de l’O du DDPS du 2 déc. 2009, avec effet au 1er janv. 2010
-(RO 2009 6733).
-
-Tir hors du service – O du DDPS
-
-Art. 45
-
-512.311
-
-Condition pour la remise d’une arme personnelle en prêt
-
-1 Les tireurs ayant droit à une arme en prêt la reçoivent s’ils apportent à l’arsenal
-
-compétent la preuve qu’au cours des trois dernières années, ils ont effectué deux fois
-le programme obligatoire et deux fois le tir en campagne.
-2 Les inscriptions nécessaires doivent figurer dans le livret de performances ou de
-
-tir.
-3 Les moniteurs de tir et les moniteurs de tir de jeunes tireurs reçoivent une arme en
-
-prêt s’ils prouvent, en présentant leur livret de service, leur livret de performances
-ou leur livret de tir, ainsi qu’une attestation du président de la société de tir, qu’ils
-exercent ce mandat.
-4 Les tireurs prévus pour un cours pour moniteurs de tir reçoivent une arme en prêt
-
-sur présentation de l’ordre de marche.
-5 Les militaires déclarés inaptes au service peuvent, sous réserve de l’art. 39, garder
-
-leur arme personnelle en prêt dans la mesure où ils apportent la preuve de leur activité au tir conformément à l’al. 1.
-6 Les anciens militaires ainsi que les membres de sociétés de tir qui ne sont pas
-
-incorporés dans l’armée selon les art. 42, let. b, et 44, let. b, reçoivent l’arme personnelle en prêt après présentation d’un permis d’acquisition d’armes valable selon
-l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes16.17
-Art. 46
-
-Contrôle des armes en prêt
-
-1 L’arsenal compétent tient un contrôle des armes en prêt. Les détenteurs d’armes
-
-personnelles en prêt doivent les présenter de leur propre chef à l’arsenal le plus proche, accompagnées du livret de service, du livret de performances ou du livret de tir,
-au moins une fois tous les trois ans. À cette occasion, ils doivent prouver leur droit
-de garder l’arme.
-2 Les conditions pour le maintien du prêt de l’arme sont remplies si:
+33
+34
+35
+36
 
 a.
 
-le détenteur de l’arme prouve son activité au tir selon l’art. 45, al. 1;
+les moniteurs de tir 25/50 m: pour la durée de leur mandat;
 
 b.
 
-les moniteurs de tir et les moniteurs de tir de jeunes tireurs prouvent, en présentant une attestation établie dans l’année par le président de leur société,
-qu’ils exercent toujours leur mandat. Cette attestation doit être établie
-l’année au cours de laquelle le contrôle obligatoire a lieu;
+les anciens militaires qui étaient équipés d’un pistolet personnel: pour la
+durée de leur participation régulière aux exercices fédéraux;
 
 c.
 
-les officiers subalternes équipés d’un F ass en prêt prouvent avoir accompli
-leur tir obligatoire avec cette arme en prêt pendant la période de contrôle;
+les personnes qui participent à un engagement de promotion militaire de la
+paix: pour la durée de leur engagement.
 
-d.
-
-les autres détenteurs d’un F ass en prêt prouvent qu’ils exercent encore leur
-mandat ou leur fonction.
-
-3 Les frais de voyage et de transport sont à la charge du détenteur de l’arme en prêt.
-4 L’arsenal compétent retire sans délai l’arme en prêt si:
-16
-17
-
-RS 514.54
-Introduit par le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6733).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Introduit par le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6465).
+Abrogé par le ch. I de l’O du DDPS du 2 déc. 2009, avec effet au 1er janv. 2010
+(RO 2009 6733).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
 
 13
 
 512.311
+Art. 4537
 
 Instruction
 
+Condition pour l’obtention d’armes personnelles
+
+1 Les tireurs ayant droit à une arme en prêt la reçoivent s’ils apportent au magasin de
+
+rétablissement de la BLA le plus proche la preuve qu’au cours des trois dernières
+années, ils ont effectué deux fois le programme obligatoire et deux fois le tir en
+campagne.
+2 Les informations à ce sujet doivent avoir été reportées dans le livret de performan-
+
+ces militaire ou le livret de tir.
+3 Les commissaires du tir hors du service reçoivent une arme personnelle s’ils sont
+
+affectés à l’armée.
+4 Les anciens militaires ainsi que les membres de sociétés de tir qui ne sont pas
+
+incorporés dans l’armée conformément aux art. 42, let. b, et art. 44, let. b, reçoivent
+une arme en prêt sur présentation d’un permis d’acquisition d’armes valable
+conformément à l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes38.
+Art. 4639
+
+Contrôle des armes en prêt
+
+1 Le magasin de rétablissement de la BLA le plus proche tient un contrôle des armes
+
+remises en prêt. Les détenteurs d’armes personnelles en prêt doivent les présenter de
+leur propre chef au centre logistique de l’armée le plus proche, accompagnées du
+livret de service, du livret de performances ou du livret de tir, au moins une fois tous
+les trois ans. A cette occasion, ils doivent prouver leur droit de garder l’arme.
+2 Les conditions pour le maintien du prêt de l’arme sont remplies si le détenteur de
+
+l’arme en prêt dispose de l’attestation de tir conformément à l’art. 45, al. 1.
+3 Les détenteurs d’une arme en prêt assument eux-mêmes les frais de voyage et de
+
+transport.
+4 Le centre logistique de l’armée compétent retire sans délai l’arme en prêt si:
+
 a.
 
-des modifications non réglementaires ont été apportées à l’arme en prêt ou
-autorisées;
+des modifications non réglementaires ont été faites ou autorisées sur l’arme
+en prêt;
 
 b.
 
-le contrôle obligatoire n’a pas été effectué;
+le détenteur de l’arme en prêt ne s’est pas soumis au contrôle obligatoire
+malgré un avertissement;
 
 c.
 
-les conditions pour conserver l’arme en prêt ne sont plus remplies.
+les conditions de prêt de l’arme ne sont plus remplies;
+
+d.
+
+des enregistrements figurent dans la base de données parce le tireur s’est vu
+retirer ses armes de l’armée, conformément à l’art. 32a, let. d, de la loi du
+20 juin 1997 sur les armes40.
 
 5 Le Groupement Défense peut contrôler à tout moment le droit de conserver une
 
 arme en prêt.
+
+37
+38
+39
+40
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+RS 514.54
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+RS 514.54
+
+Tir hors du service. O du DDPS
+
 Art. 47
+
+512.311
 
 Restitution
 
-1 L’arme personnelle en prêt doit être restituée immédiatement à l’arsenal le plus
+1 L’arme personnelle en prêt doit être restituée immédiatement au magasin de réta-
 
-proche lorsqu’elle n’est plus utilisée ou que les conditions de prêt de l’arme ne sont
-plus remplies.
+blissement de la BLA le plus proche lorsqu’elle n’est plus utilisée ou que les conditions de prêt de l’arme ne sont plus remplies.41
 2 Si la situation l’exige, le Groupement Défense peut ordonner la restitution des
 
 armes en prêt à tout moment.
@@ -980,18 +1069,20 @@ Armes en prêt pour cours pour jeunes tireurs
 
 de l’organisation de cours pour jeunes tireurs. Les prescriptions de remise sont
 édictées par le Groupement Défense.
-2 Les armes en prêt doivent être commandées auprès de l’arsenal compétent trois
+2 Les F ass en prêt doivent être commandés trois semaines avant le début du cours au
 
-semaines avant le début du cours. La liste des jeunes tireurs inscrits est jointe à la
-commande.
-3 Les F ass en prêt auxquels la société a droit sont livrés dès le 15 février de l’année
+moyen du système de l’AFS.42
+3 Les F ass en prêt sont préparés par le magasin de rétablissement de la BLA le plus
 
-du cours. En cas de prise en charge à l’arsenal, les armes ne sont remises qu’aux
-moniteurs de tir de jeunes tireurs en mesure d’attester qu’ils exercent cette fonction.
-4 Le moniteur de tir de jeunes tireurs responsable doit rendre à l’arsenal qui les a
+proche dès le 15 février de l’année du cours en vue de la prise en charge. Les F ass
+ne sont remis qu’aux moniteurs de tir pour jeunes tireurs en mesure d’attester de leur
+fonction et de présenter une attestation officielle.43
+4 Le moniteur de tir pour jeunes tireurs responsable doit rendre au magasin de réta-
 
-remis les F ass en prêt à la fin des cours pour jeunes tireurs mais au plus tard le
-31 octobre. Avant la restitution, les armes doivent faire l’objet du service de parc.
+blissement de la BLA qui les a remis les F ass en prêt à la fin des cours pour jeunes
+tireurs mais au plus tard le 31 octobre. Sur demande, le magasin de rétablissement
+de la BLA peut accorder une prolongation du délai de remise. Un service de parc
+doit être effectué avant la remise.44
 5 Le transport des armes en prêt pour cours pour jeunes tireurs incombe à la société
 
 de tir.
@@ -1007,13 +1098,26 @@ aux exercices fédéraux et aux tirs volontaires au pistolet.
 
 cation de l’identité des juniors intéressés.
 
-14
+41
+42
+43
+44
 
-Tir hors du service – O du DDPS
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
 
-Art. 50
+15
 
 512.311
+Art. 50
+
+Instruction
 
 Armes en prêt pour étrangers titulaires d’un permis d’établissement
 
@@ -1022,15 +1126,15 @@ Armes en prêt pour étrangers titulaires d’un permis d’établissement
 tireurs étrangers dûment autorisés et titulaires d’un permis d’établissement. La
 personne étrangère doit apporter la preuve des tirs selon l’art. 45, al. 1, et présenter
 un permis d’acquisition d’armes valable selon l’art. 8, al. 1, de la loi du 20 juin 1997
-sur les armes18.19
-2 L’arsenal compétent doit inscrire la remise de l’arme en prêt dans le livret de per-
+sur les armes45.46
+2 Le magasin de rétablissement de la BLA le plus proche doit inscrire la remise de
 
-formances ou de tir. Il établit le livret de performances nécessaire.
+l’arme en prêt dans le livret de performances ou de tir. Il établit le livret de performances nécessaire.47
 3 Les sociétés de tir responsables doivent présenter de leur propre chef, tous les trois
-
-ans au moins, à l’arsenal qui les leur a remises, les armes en prêt selon l’al. 1 pour
-contrôle. À cette occasion, il doit être prouvé que les conditions de prêt des armes
-sont remplies (art. 45, al. 1).
+ans au moins, au magasin de rétablissement de la BLA le plus proche, les armes en
+prêt selon l’al. 1 pour contrôle. Conjointement, il faut apporter la preuve que le
+détenteur de l’arme en prêt dispose de l’attestation de tir conformément à l’art. 45,
+al. 1.48
 4 Les frais de transport et de voyage sont pris en charge par la société de tir.
 
 Art. 51
@@ -1043,10 +1147,10 @@ pour l’instruction des jeunes tireurs, des juniors qui pratiquent le tir au pi
 étrangers soient entretenues, conservées et utilisées dans les règles.
 2 Les fusils d’assaut en prêt ne peuvent être laissés que sans culasse pour conser-
 
-vation aux jeunes tireurs. 20
+vation aux jeunes tireurs. 49
 3 Les pistolets en prêt ne peuvent pas être laissés, pour conservation, aux juniors
 
-pratiquant le tir au pistolet. 21
+pratiquant le tir au pistolet. 50
 Art. 52
 
 Frais de réparation et de nettoyage
@@ -1058,24 +1162,28 @@ la Confédération.
 
 insuffisant ou par une négligence sont à la charge de la société de tir.
 
-18
-19
-20
-21
+45
+46
+47
+48
+49
+50
+
+16
 
 RS 514.54
 Nouvelle teneur selon le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6733).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
 Nouvelle teneur selon le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6733).
 Introduit par le ch. I de l’O du DDPS du 2 déc. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6733).
 
-15
-
-512.311
-
-Instruction
+Tir hors du service. O du DDPS
 
 Chapitre 8
 
@@ -1084,6 +1192,8 @@ Munitions
 Art. 53
 
 Généralités
+
+512.311
 
 1 Seules des munitions d’ordonnance non modifiées peuvent être utilisées pour les
 
@@ -1125,7 +1235,7 @@ Utilisation
 1 Les munitions acquises pour le tir hors du service ne peuvent être utilisées que
 
 dans des installations de tir agréées ou sur des terrains de tir autorisés.
-2 et 3 …22
+2 et 3 …51
 
 Art. 58
 
@@ -1136,9 +1246,7 @@ Remise de munitions à des tiers
 organisations ou à des unités militaires.
 2 Font exception à cette règle:
 
-22
-
-16
+51
 
 a.
 
@@ -1151,16 +1259,18 @@ d’importance;
 
 Abrogés par le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
 
-Tir hors du service – O du DDPS
-
-c.
-
-Art. 59
+17
 
 512.311
+c.
+
+Instruction
 
 les échanges d’une nombre de munitions inférieur ou égal à 5000 coups,
 entre sociétés de tir reconnues.
+
+Art. 59
+
 Comptabilité
 
 Les sociétés de tir reconnues doivent tenir une comptabilité de leurs munitions
@@ -1192,11 +1302,12 @@ douille, phénomène anormal lors du tir),
 4. la description du dépôt de munitions,
 5. l’identité du tireur, du moniteur de tir et du président de la société.
 
-2 Si le dérangement est accompagné d’une défectuosité de l’arme, celle-ci doit éga-
+2 Si
 
-lement être envoyée, munie d’une étiquette, pour contrôle à l’arsenal le plus proche
-avec l’annonce mentionnée à l’al. 1, dans l’état où elle se trouve et sans avoir été
-nettoyée.
+le dérangement est accompagné d’une défectuosité de l’arme, celle-ci doit
+également être envoyée, munie d’une étiquette, pour contrôle au magasin de rétablissement de la BLA le plus proche avec l’annonce mentionnée à l’al. 1, dans l’état
+où elle se trouve et sans avoir été nettoyée.52
+
 Art. 61
 
 Munitions et emballages défectueux
@@ -1211,18 +1322,23 @@ Entreposage
 
 endroit approprié et sûr. Les exigences techniques en matière d’entreposage des
 munitions sont réglées dans des directives.
-2 Les munitions qui présentent des dommages dus à l’entreposage et à l’humidité
 
-doivent être renvoyées immédiatement au centre de distribution. Le rapport précisant
-la cause des dégâts, visé par la commission de tir concernée, doit être adressé au
-Groupement Défense. Celui-ci décide si les munitions doivent être remplacées.
+52
 
-17
+18
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+
+Tir hors du service. O du DDPS
 
 512.311
 
-Instruction
+2 Les munitions qui présentent des dommages dus à l’entreposage et à l’humidité
 
+doivent être renvoyées immédiatement au centre de distribution. Le rapport précisant
+la cause des dégâts, visé par la commission cantonale de tir concernée, doit être
+adressé au Groupement Défense. Celui-ci décide si les munitions doivent être remplacées.53
 3 Les cartouches endommagées doivent être renvoyées au centre de distribution. Ces
 
 cartouches ne sont pas remplacées, mais elles sont bonifiées à la société de tir dans
@@ -1270,7 +1386,18 @@ matériels et les prétentions relevant de la responsabilité civile des partici
 exercices fédéraux et aux exercices préparatoires correspondants ainsi qu’aux cours
 de tir selon l’art. 42, al. 2, de l’ordonnance sur le tir, est inclus dans les prestations
 de la Confédération versées aux sociétés de tir.
+
+53
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+
+19
+
+512.311
 Art. 66
+
+Instruction
 
 Prestations en faveur de la couverture d’assurance
 
@@ -1279,12 +1406,6 @@ Prestations en faveur de la couverture d’assurance
 munitions d’ordonnance, les armes en prêt et le matériel de corps entreposés auprès
 des sociétés de tir reconnues et, sur leurs instructions, auprès de tiers.
 2 Tous les dommages doivent être annoncés au Groupement Défense.
-
-18
-
-Tir hors du service – O du DDPS
-
-512.311
 
 Chapitre 10 Dispositions administratives
 Section 1
@@ -1339,62 +1460,85 @@ nom de la société de tir (timbre) et signature.
 tir.
 5 Les inscriptions sont gratuites.
 
-Art. 70
+20
 
-Avis sur l’accomplissement du tir obligatoire
+Tir hors du service. O du DDPS
 
-Après chaque jour de tir, les sociétés de tir envoient à l’autorité militaire cantonale
-l’avis sur l’accomplissement du tir obligatoire.
+Art. 7054
+
+512.311
+
+Annonce de l’accomplissement du tir obligatoire
+
+Les sociétés de tir inscrivent tous les participants aux exercices fédéraux dans le
+système de l’AFS selon la liste des délais du Groupement Défense.
 
 Section 3
 
 Liste des tireurs restés
 
-Art. 71
+Art. 7155
 La société de tir annonce les tireurs restés au membre responsable de la commission
-cantonale de tir.
-19
-
-512.311
-
-Instruction
+cantonale de tir en les inscrivant dans le système de l’AFS.
 
 Section 4
 
 Rapport de tir
 
-Art. 72
+Art. 7256
 
 Rapport de tir
 
 1 Le comité de la société de tir établit le rapport annuel de tir en fonction des feuilles
 
-de stand.
-2 Par sa signature, le comité de la société atteste l’exactitude des indications figurant
+de stand en le saisissant dans le système de l’AFS.
+2 Par la saisie des données et son visa électronique dans le système de l’AFS, le
 
-dans le rapport de tir et sur les feuilles de stand.
-3 Les sociétés de tir transmettent chaque année au membre responsable de la com-
+comité de la société atteste l’exactitude des indications figurant dans le rapport de tir
+et sur les feuilles de stand.
+3 Les sociétés de tir transmettent chaque année, dans les délais prescrits, au membre
 
-mission de tir:
+responsable de la commission cantonale de tir:
 a.
 
-les feuilles de stand de la société de tir et du cours pour jeunes tireurs;
+les feuilles de stand des exercices fédéraux et du cours pour jeunes tireurs;
 
 b.
 
-le rapport de tir en quatre exemplaires;
+le rapport de tir par le biais du système de l’AFS;
 
 c.
 
-la commande de munitions pour le tir hors du service de l’année suivante.
+la commande de munitions pour l’année suivante par le biais du système de
+l’AFS;
 
-Art. 73
+Art. 7357
 
 Conservation des feuilles de stand et des rapports de tir
 
-Après leur restitution par le membre de la commission de tir, la société de tir doit
-conserver pendant cinq ans les feuilles de stand et les rapports de tir.
+Après leur restitution par le membre de la commission cantonale de tir, la société de
+tir doit conserver pendant cinq ans les feuilles de stand et les rapports de tir.
+
+54
+55
+56
+57
+
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+Nouvelle teneur selon le ch. I de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+
+21
+
+512.311
 Art. 74
+
+Instruction
 
 Contrôle subséquent des rapports
 
@@ -1429,12 +1573,6 @@ achetées et les éventuels autres postes de compensation.
 
 avant la fin de l’année. S’il est bouclé au profit de la Confédération, le montant dû
 est versé dans les 30 jours qui suivent l’établissement du décompte.
-20
-
-Tir hors du service – O du DDPS
-
-512.311
-
 3 Les sociétés retardataires font l’objet d’un seul rappel du Groupement Défense,
 
 avec indication d’un délai. Si ce rappel est sans effet, des mesures peuvent être prises contre la société concernée conformément à l’art. 51, al. 2, de l’ordonnance sur
@@ -1453,8 +1591,18 @@ Art. 79
 
 Abrogation du droit en vigueur
 
-L’ordonnance du DDPS du 29 février 1996 sur le tir23 est abrogée.
+L’ordonnance du DDPS du 29 février 1996 sur le tir58 est abrogée.
+58
+
+22
+
+[RO 1996 1351, 1999 1378, 2003 362]
+
+Tir hors du service. O du DDPS
+
 Art. 80
+
+512.311
 
 Entrée en vigueur
 
@@ -1462,15 +1610,11 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 23
 
-[RO 1996 1351, 1999 1378, 2003 362]
-
-21
-
 512.311
 
 Instruction
 
-Annexe 1
+Annexe 159
 (art. 17, al. 4)
 
 Exercices fédéraux
@@ -1497,20 +1641,20 @@ Positions
 position soit «couché bras franc», soit «couché avec appui». Avec le F ass 57, le
 programme doit être accompli avec l’appui médian ou avec le bipied en position
 avant, avec le F ass 90 avec le bipied.
-2 Pour la position «couché bras franc», avec le mousqueton ou le fusil long, le haut
+2 Pour la position «couché bras franc» avec le mousqueton ou le fusil long, le haut
 
-du corps ne peut reposer que sur les deux coudes. Le bras et l’avant-bras ainsi que le
-pontet de sous-garde doivent être libres. L’arme ou la main qui sert la détente ne doit
-pas être en contact avec le bras qui supporte l’arme. L’emploi de coussins est interdit.
+du corps ne peut reposer que sur les deux coudes. Le bras et l’avant-bras, le dos des
+mains ainsi que le pontet de sous-garde doivent être libres. L’emploi de coussins ou
+de rembourrages similaires est interdit.
 3 Pour la position «couché avec appui», avec le mousqueton ou le fusil long, l’arme
 
 doit reposer directement sur la base d’appui, sans y être fixée. La main qui supporte
 l’arme peut également servir d’appui intercalaire et l’avant-bras être appuyé contre
 la base d’appui.
-4 Les éléments d’appui peuvent être des sacs de sable, de paille, de sciure, des che-
+4 Les éléments d’appui peuvent être des chevalets ou des trépieds rembourrés ou
 
-valets ou des trépieds rembourrés ou d’autres constructions similaires. Les supports
-qui stabilisent l’arme latéralement sont interdits.
+d’autres constructions similaires. Les supports qui stabilisent l’arme latéralement
+sont interdits.
 5 Pour le tir avec le F ass, le magasin ne doit pas reposer sur le sol.
 6 Avec les armes de poing, on ne peut tirer qu’en position debout, à bras franc, à une
 
@@ -1519,12 +1663,16 @@ L’emploi de lanières est interdit.
 7 Pour le tir au pistolet, dans toutes les passes et dans tous les concours limités dans
 
 le temps, le tir débute par la position «Prêt». Le bras ou les bras (lors du tir à deux
-mains) tenant l’arme doit former un angle d’au moins 45° avec la verticale. Si la
+mains) tenant l’arme doit former un angle d’au moins 45 avec la verticale. Si la
 banquette de tir ne le permet pas, le bras doit être au minimum abaissé sur celle-ci.
+59
 
-22
+24
 
-Tir hors du service – O du DDPS
+Mise à jour selon le ch. II de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+
+Tir hors du service. O du DDPS
 
 512.311
 
@@ -1536,74 +1684,81 @@ le but, de bas en haut.
 
 13
 
-Commandements de tir pour le pistolet
+Commandements de tir pour les pistolets
 
-1 Le magasin ne peut être rempli que sur la banquette de tir. Au tir coup par coup,
-
-l’arme doit être chargée pour chaque coup.
-2 Lors du tir coup par coup rapide, seul le nombre de cartouches prévu pour la série
+1 Le pistolet ne peut être retiré de son étui que sur la banquette de tir et il doit être
+déposé sur cette dernière déchargé (magasin retiré, culasse ouverte), le canon dirigé
+vers les cibles.
+2 Le magasin ne peut être chargé de munitions qu’au commandement «Chargez».
+3 Au tir coup par coup, il faut charger à chaque coup.
+4 Lors du tir coup par coup rapide, seul le nombre de cartouches prévu pour la série
 
 en question doit être chargé.
-3 Au tir coup par coup, l’arme doit être déposée après chaque coup sur la banquette
+5 Au tir coup par coup, l’arme doit être déposée après chaque coup sur la banquette
 
-de tir, assurée (pistolet 49) ou le chien désarmé (pistolet 75) ou avec la culasse
-ouverte, le canon dirigé vers les cibles.
-4 À la fin du tir de vitesse ou à la fin d’un programme, le magasin doit être retiré, la
+de tir, déchargée (magasin retiré, culasse ouverte), le canon dirigé vers les cibles.
+6 A la fin d’un tir de vitesse, l’arme doit être déposée sur la banquette de tir déchar-
 
-culasse ouverte et l’arme déposée sur la banquette de tir, le canon dirigé vers les
-cibles.
-5 Une fois l’ordre de charger exécuté, le programme doit être commandé comme suit:
+gée (magasin retiré, culasse ouverte), le canon dirigé vers les cibles.
+7 Lorsque toutes les armes sont déposées conformément aux al. 5 et 6, suit le com-
 
-Installations à 25 m avec cibles pivotantes:
+mandement «Marquez».
+8 A la fin du dernier programme de tir, les participants doivent effectuer un contrôle
+
+du retrait des cartouches et présenter à la direction du tir les pistolets les canons
+dirigés vers les cibles. Une fois le contrôle effectué, le pistolet doit être rangé dans
+son étui. Ce n’est qu’après que le dernier programme est marqué.
+9 Une fois l’ordre de charger exécuté, le programme doit être commandé comme
+
+suit:
+Installations de cibles pivotantes à 25 m:
 «Tireurs prêts?»;
 si un ou des tireurs ne sont pas prêts, suit le commandement «Attendez»;
 si aucune réaction n’intervient dans les 3 secondes, les cibles disparaissent en pivotant et réapparaissent après 7 secondes;
 le temps accordé pour le tir débute et prend fin avec la rotation des cibles;
-les indications de temps sont données toutes les 10 secondes ainsi qu’à 5 secondes
-de la fin (45, 35 ou 25 secondes).
+les indications du temps sont données toutes les 10 secondes et les 5 dernières
+secondes sont annoncées une à une (45, 35 et 25 secondes).
 Installations à 25 m avec cibles fixes (aussi cibles-piquets):
 «Tireurs prêts?»;
 si un ou des tireurs ne sont pas prêts, suit le commandement «Attendez»;
-si aucune réaction n’intervient, les commandements sont les suivants: «Attention»,
-puis, après 7 secondes: «Feu»;
-le temps accordé pour le tir débute avec le commandement «Feu» et prend fin avec
-le commandement «Halte»;
-les indications du temps sont données toutes les 10 secondes, et les 5 dernières
-secondes sont annoncées une à une.
-
-23
+si aucune réaction n’intervient, les commandements sont les suivants:
+25
 
 512.311
 
 Instruction
 
+«Attention», puis, après 7 secondes: «Feu»;
+le temps accordé pour le tir débute avec le commandement «Feu» et prend fin avec
+le commandement «Halte»;
+les indications du temps sont données toutes les 10 secondes et les 5 dernières
+secondes sont annoncées une à une.
 Installations à 50 m:
 «Tireurs prêts?»;
 si un ou des tireurs ne sont pas prêts, suit le commandement «Attendez»;
-si aucune réaction n’intervient, les commandements sont les suivants: «Attention»,
-puis, «Feu»;
+si aucune réaction n’intervient, les commandements sont les suivants:
+«Attention», puis: «Feu»;
 le temps accordé pour le tir débute avec le commandement «Feu» et prend fin avec
 le commandement «Halte»;
-les indications du temps sont données toutes les 10 secondes, et les 5 dernières
+les indications du temps sont données toutes les 10 secondes et les 5 dernières
 secondes sont annoncées une à une.
-6 Lorsque les armes sont déposées conformément aux al. 3 et 4, suit le commande-
-
-ment: «Marquez».
 
 14
 
 Tenue des feuilles de stand
 
-1 Chaque feuille de stand doit être entièrement remplie. En outre, les indications
+1 Chaque feuille de stand doit être intégralement remplie. En outre, les indications
 
-requises doivent être marquées d’un «X» à côté de la rubrique qui convient. Pour les
-tireurs astreints, ces données doivent être relevées dans le livret de service.
+requises doivent être marquées d’un «X» à côté de la rubrique qui convient. Les
+tireurs astreints doivent coller l’étiquette autocollante de la convocation au tir obligatoire sur la feuille de stand. Si cette convocation fait défaut, il faut relever toutes
+les données dans le livret de service.
 2 Le teneur de la feuille de stand inscrit les résultats de manière parfaitement lisible,
 au stylo à bille ou à l’aide d’un timbre en caoutchouc, si ces indications ne sont pas
 reportées au moyen d’une imprimante électronique.
-3 Seuls les moniteurs de tir et les responsables du tir ont le droit de procéder aux cor-
+3 Seuls les moniteurs de tir sont autorisés à corriger des inscriptions sur les feuilles
 
-rections des inscriptions faites sur la feuille de stand. Les inscriptions erronées doivent être biffées, et les données correctes inscrites à côté ou au-dessus; les corrections doivent être attestées par la signature du responsable (visa de la correction).
+de stand. Les inscriptions erronées sont tracées, les corrections sont inscrites à côté
+ou au-dessus et signées (visa de correction). Les cartouches achetées, tirées et rendues doivent être notées par le moniteur de tir sur la feuille de stand.
 4 Les inscriptions sur les feuilles de stand ne doivent pas être effacées ou surchar-
 
 gées.
@@ -1616,11 +1771,11 @@ est interdit aux tireurs de garder leur feuille de stand et de l’emporter à l
 
 stand pour les installations électroniques (cibles électroniques).
 
-24
+26
 
 512.311
 
-Tir hors du service – O du DDPS
+Tir hors du service. O du DDPS
 
 2
 
@@ -1729,7 +1884,7 @@ des munitions gratuites.
 3 Les tireurs s’alignent sur un rang et tirent ensemble sur commandement (ch. 13,
 
 al. 5).
-25
+27
 
 512.311
 
@@ -1846,11 +2001,11 @@ après 5 minutes, toutes les 10 secondes. Les 5 dernières secondes sont annonc�
 une à une. Pour le coup par coup rapide, le temps est compté à partir du commandement «Feu». Les indications de temps sont données toutes les 10 secondes. Les
 5 dernières secondes sont annoncées une à une.
 
-26
+28
 
 512.311
 
-Tir hors du service – O du DDPS
+Tir hors du service. O du DDPS
 
 6
 
@@ -1942,7 +2097,7 @@ Total
 2 Les tireurs s’alignent sur un rang et tirent ensemble sur commandement (ch. 13,
 al. 5).
 
-27
+29
 
 512.311
 
@@ -1962,9 +2117,9 @@ de 100 cm, divisé en cinq ou dix cercles équidistants.
 
 Cible A combinée
 
-28
+30
 
-Tir hors du service – O du DDPS
+Tir hors du service. O du DDPS
 
 2
 
@@ -1980,7 +2135,7 @@ zones et dix cercles équidistants.
 
 Cible de campagne B combinée
 
-29
+31
 
 512.311
 
@@ -1995,9 +2150,9 @@ cercles équidistants.
 
 Cible P combinée
 
-30
+32
 
-Tir hors du service – O du DDPS
+Tir hors du service. O du DDPS
 
 4
 
@@ -2010,7 +2165,7 @@ diamètre de 100 cm, divisé en cinq zones et dix cercles équidistants.
 
 Cible B combinée pour pistolet
 
-31
+33
 
 512.311
 
@@ -2036,9 +2191,9 @@ point.
 
 Cible d’ordonnance pour le tir de vitesse au pistolet à 25 m
 
-32
+34
 
-Tir hors du service – O du DDPS
+Tir hors du service. O du DDPS
 
 512.311
 Annexe 3
@@ -2095,7 +2250,7 @@ Lors des exercices fédéraux, l’impact sur la cible doit être montré de tel
 la palette soit amenée depuis le bord de la cible vers le centre, jusqu’à ce que le bord
 intérieur de la palette se situe à une largeur de main de l’impact.
 
-33
+35
 
 512.311
 
@@ -2130,7 +2285,7 @@ Valeur des touchés
 
 La valeur des touchés est indiquée avec les palettes suivantes:
 
-34
+36
 
 a.
 
@@ -2166,7 +2321,7 @@ la cible d’après le schéma suivant:
 
 512.311
 
-Tir hors du service – O du DDPS
+Tir hors du service. O du DDPS
 
 9
 
@@ -2228,7 +2383,7 @@ d.
 
 ordonner aux tireurs de répéter les exercices en question.
 
-35
+37
 
 512.311
 
@@ -2275,13 +2430,13 @@ dans les installations électroniques de marquage des touchés, les coups surnum
 Les impacts présentant un trou allongé de plus de 11 mm de longueur, provenant de
 coups tirés trop tard, comptent comme zéros.
 
-36
+38
 
 512.311
 
-Tir hors du service – O du DDPS
+Tir hors du service. O du DDPS
 
-Annexe 424
+Annexe 460
 (art. 54, 56, al. 2, 58, al. 2)
 
 Commande et évacuation des munitions
@@ -2302,13 +2457,12 @@ Sociétés de tir reconnues
 
 1 Les commandes de munitions doivent être adressées par la société de tir, en même
 
-temps que le rapport de tir, au membre responsable de la commission de tir, qui,
-après vérification, les transmet au président de la commission de tir. Le président
-transmet de manière groupée au Groupement Défense toutes les commandes de sa
-commission de tir au plus tard le 30 octobre.
-2 Les commandes ultérieures doivent être faites directement par l’intermédiaire du
+temps que le rapport de tir, par le biais du système de l’AFS au membre compétent
+de la commission cantonale de tir, qui, après vérification, les transmet au président
+de la commission cantonale de tir. Ce dernier transmet les commandes au Groupement Défense par le biais du système de l’AFS au plus tard le 30 octobre.
+2 Les commandes ultérieures doivent être faites directement par le biais du système
 
-Groupement Défense.
+de l’AFS.
 
 13
 
@@ -2333,12 +2487,12 @@ Manifestations de tir peu importantes
 jusqu’à 5000 coups par sorte de munitions, peuvent être retirées auprès d’une société
 de tir.
 2 La procédure est régie par le ch. 3.
+60
 
-24
+Mise à jour selon le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797) et le ch. II de
+l’O du DDPS du 16 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 6465).
 
-Mise à jour selon le ch. I de l’O du DDPS du 4 déc. 2007 (RO 2007 6797).
-
-37
+39
 
 512.311
 
@@ -2425,7 +2579,7 @@ reconnues
 Commandes
 supplémentaires
 
-38
+40
 
 Commande/
 Adresse
@@ -2490,7 +2644,7 @@ société
 
 512.311
 
-Tir hors du service – O du DDPS
+Tir hors du service. O du DDPS
 
 Organisation
 
@@ -2602,7 +2756,7 @@ Défense.
 
 raires et du matériel d’emballage, aucuns frais de transport ne sont remboursés.
 
-39
+41
 
 512.311
 
@@ -2616,9 +2770,10 @@ Evacuation par des sociétés de tir reconnues
 
 sur le compte de l’année suivante.
 2 L’évacuation se fait conformément aux directives du Groupement Défense.
-3 Le matériel d’emballage, y compris les bandes de chargement des cartouches pour
+3 Le matériel d’emballage doit être évacué. Ledit matériel, y compris les bandes de
 
-fusil 90, peut être évacué à mesure ou lors de l’approvisionnement en munitions.
+chargement des cartouches pour fusil 90, peut être évacué à mesure ou lors de
+l’approvisionnement en munitions.
 
 43
 
@@ -2660,12 +2815,13 @@ tre de voiture.
 complétée en fonction des diverses rubriques et renvoyée au centre de distribution
 pour le 20 septembre de l’année en cours.
 
-40
-
-Tir hors du service – O du DDPS
+42
 
 512.311
-Annexe 5
+
+Tir hors du service. O du DDPS
+
+Annexe 561
 (art. 76)
 
 Prescriptions et formulaires
@@ -2676,14 +2832,14 @@ Manuel pour le tir hors du service
 1 Les prescriptions et les formulaires concernant le tir hors du service sont contenus
 
 dans le «Manuel pour le tir hors du service». Celui-ci est remis aux personnes et
-instances suivantes:
+instances suivantes besoin annuel en formulaires:
 a.
 
 officiers fédéraux de tir;
 
 b.
 
-présidents et membres des commissions de tir;
+présidents et membres des commissions cantonales de tir;
 
 c.
 
@@ -2718,45 +2874,31 @@ Formulaires et imprimés
 
 1 Le besoin annuel en formulaires, notamment en feuilles de stand, est couvert par
 
-un envoi de l’Office fédéral des constructions et de la logistique (OFCL) selon des
-instructions d’expédition du Groupement Défense, au plus tard à la fin du mois de
-février, sans qu’il soit nécessaire de procéder à une commande. Le nombre de feuilles de stand est établi d’après le nombre de participants de l’année précédente, complété par une réserve suffisante.
-2 Les commandes complémentaires d’imprimés doivent être adressées à l’OFCL,
+un envoi de l’Office fédéral des constructions et de la logistique (OFCL) aux sociétés de tir sur la base de leurs commandes au système de l’AFS, sur mandat du Groupement Défense, au plus tard à fin février.
+2 Les commandes complémentaires d’imprimés doivent être adressées au Groupe-
 
-3003 Berne.
-3 Les sociétés de tir reconnues reçoivent automatiquement les formulaires pour les
+ment Défense.
+3 Les sociétés de tir nouvellement fondées ainsi que les moniteurs dirigeant pour la
 
-rapports de tir et les commandes de munitions dans le courant du mois d’août. Les
-organisations reçoivent les formulaires de commandes de munitions pour l’année
-suivante, en prévision des manifestations de tir qui se répètent chaque année, selon
-la même procédure et à la même époque.
-4 Les sociétés de tir qui reçoivent les formulaires nécessaires pour les cours de jeu-
+première fois des cours pour jeunes tireurs doivent commander le paquet de formulaires directement auprès du Groupement Défense.
+4 Des modèles des formulaires actuellement en usage sont envoyés aux officiers
 
-nes tireurs en fonction des cours de l’année précédente, mais qui, pour l’année en
-cours, n’organisent pas de tels cours (les diverses sociétés de la même commune
+fédéraux de tir, aux commissions cantonales de tir et aux autorités militaires cantonales.
+5 Les formulaires caducs ne doivent plus être utilisés et sont détruits. Les formulaires
 
-41
+actuels peuvent être téléchargés via Internet à l’adresse www.armee.ch/SAT.
+61
+
+Mise à jour selon le ch. II de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+
+43
 
 512.311
 
 Instruction
 
-organisent ces cours à tour de rôle), transmettent ces formulaires à la section voisine
-qui organise le cours.
-5 Les sociétés de tir nouvellement fondées ou les dirigeants qui organisent pour la
-première fois des cours pour jeunes tireurs doivent commander le paquet de formulaires directement auprès du Groupement Défense.
-6 Des modèles des formulaires actuellement en usage sont envoyés aux officiers
-
-fédéraux de tir, aux commissions cantonales de tir, aux autorités militaires cantonales, à la FST et aux associations cantonales de tir ou aux sous-associations.
-7 Les formulaires caducs ne doivent plus être utilisés et sont détruits.
-
-42
-
-512.311
-
-Tir hors du service – O du DDPS
-
-Annexe 6
+Annexe 662
 (art. 64 et 65, al. 1)
 
 Indemnités
@@ -2771,19 +2913,18 @@ tion et l’exécution des exercices fédéraux et des cours pour retardataires.
 
 a.
 
-par programme obligatoire (PO) qui est accompli par des:
-1. militaires,
-2. membres des commissions de tir,
-3. participants aux cours pour jeunes tireurs à 300 m,
-4. participants à des cours de tir au pistolet pour juniors,
-avec le F ass 90, le pistolet 75 ou, s’ils en sont équipés, avec le F ass 57 ou
-le pistolet 49;
+par programme obligatoire (PO) accompli avec le F ass 90, le pistolet 75 ou,
+si le tireur en est équipé, avec le F ass 57 ou le pistolet 49, par:
+1. des militaires, sauf les personnes attribuées à l’armée,
+2. des OFT,
+3. des membres des commissions cantonales de tir,
+4. des participants aux cours pour jeunes tireurs à 300 m,
+5. des participants à des cours de tir au pistolet pour juniors;
 
 b.
 
-par tir en campagne accompli par des participants de nationalité suisse avec
-le F ass 90, le pistolet 75 ou, s’ils en sont équipés, avec le F ass 57 ou le
-pistolet 49;
+par tir en campagne accompli avec le F ass 90 ou 57 et le pistolet 75 ou 49
+par des participants de nationalité suisse selon les art. 17 et 18;
 
 c.
 
@@ -2799,34 +2940,50 @@ indemnités pour les frais d’administration et d’organisation des tirs ainsi
 couverture d’assurance.
 2 Les indemnités pour le PO s’élèvent à:
 
+62
+
+44
+
 a.
 
-160 francs comme contribution de base annuelle;
+par programme obligatoire (PO) accompli avec le F ass 90, le pistolet 75 ou,
+si le tireur en est équipé, avec le F ass 57 ou le pistolet 49, par:
+1. des militaires, sauf les personnes attribuées à l’armée,
+2. des OFT,
+3. des membres des commissions cantonales de tir,
+4. des participants aux cours pour jeunes tireurs à 300 m,
+5. des participants à des cours de tir au pistolet pour juniors;
 
 b.
 
-18 francs par PO qui est accompli par des:
-1. militaires,
-2. membres des commissions de tir,
-3. participants aux cours pour jeunes tireurs à 300 m,
-4. participants à des cours de tir au pistolet pour juniors,
-avec le F ass 90, le pistolet 75 ou, s’ils en sont équipés, avec le F ass 57 ou
-le pistolet 49;
+19 francs par PO accompli avec le F ass 90, le pistolet 75 ou, si le tireur en
+est équipé, le F ass 57 ou le pistolet 49, par:
+1. des militaires, sauf les personnes attribuées à l’armée,
 
+Mise à jour selon le ch. II de l’O du DDPS du 16 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6465).
+
+Tir hors du service. O du DDPS
+
+2.
+3.
+4.
+5.
 c.
-
-6 francs par PO répété par des militaires astreints au tir.
-
-43
 
 512.311
 
-Instruction
+des OFT,
+des membres des commissions cantonales de tir,
+des participants aux cours pour jeunes tireurs à 300 m,
+des participants à des cours de tir au pistolet pour juniors;
 
-3 Les indemnités versées pour le tir en campagne s’élèvent à huit francs par tir en
+6 francs par PO répété par des militaires astreints au tir.
 
-campagne accompli par des participants de nationalité suisse avec le F ass 90, le
-pistolet 75 ou, s’ils en sont équipés, avec le F ass 57 ou le pistolet 49.
+3 L’indemnité versée pour le tir en campagne accompli avec le F ass 90 ou 57 ou
+
+avec le pistolet 75 ou 49 s’élève à 8 fr. 90 par participant de nationalité suisse selon
+les art. 17 et 18.
 4 Les indemnités pour les cours pour jeunes tireurs s’élèvent à:
 
 a.
@@ -2835,11 +2992,15 @@ a.
 
 b.
 
-46 francs par jeune tireur pour le cours accompli.
+51 francs par jeune tireur pour les cours 1 et 2 qui ont été accomplis;
+
+c.
+
+52 fr. 50 par jeune tireur pour les cours 3 et 4 qui ont été accomplis.
 
 5 Les indemnités pour les cours pour retardataires s’élèvent à:
 
-44
+3
 
 a.
 
@@ -2847,8 +3008,21 @@ a.
 
 b.
 
-18 francs par PO accompli dans le cours;
+19 francs par PO accompli dans le cours;
 
 c.
 
 6 francs par PO répété dans le cours.
+
+Chefs des jeunes tireurs cantonaux
+
+Les chefs des jeunes tireurs cantonaux reçoivent chaque année par arrondissement
+cantonal de tir un montant de 150 francs pour les frais d’envoi.
+
+45
+
+512.311
+
+46
+
+Instruction
