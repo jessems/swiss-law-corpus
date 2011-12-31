@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "851.11"
 title: "Verordnung zum Sozialhilfegesetz"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/119667/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/119671/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21688"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ gesetzes5 unterstellten Heime sind von den Referenten jährlich mindestens einma
 2 Die Sicherheitsdirektion11 meldet dem Bezirksrat die Heime, die
 seiner Aufsicht unterstehen.
 
-1. 10. 11 - 74
+1. 1. 12 - 75
 
 1
 
@@ -132,7 +132,7 @@ ist.
 aufgrund ihrer Ausbildung oder der bisherigen Tätigkeit dafür geeig- Anforderungen
 net sein.
 
-1. 10. 11 - 74
+1. 1. 12 - 75
 
 3
 
@@ -221,7 +221,7 @@ Weisungen
 Auflagen und Weisungen verbunden werden:
 a. Beratung und Betreuung durch eine geeignete Person oder Stelle
 im Sinne der persönlichen Hilfe,
-1. 10. 11 - 74
+1. 1. 12 - 75
 
 5
 
@@ -313,7 +313,7 @@ zuständige Behörde geltend gemacht.
 die Wohngemeinde innert 30 Tagen seit der Beschlussfassung über die
 Hilfeleistung an. In begründeten Fällen und soweit dies die Bestimmungen über den interkantonalen Kostenersatz zulassen, läuft die
 Frist längstens ein Jahr. Für später gemeldete Unterstützungsfälle besteht kein Anspruch auf Kostenersatz.9
-1. 10. 11 - 74
+1. 1. 12 - 75
 
 7
 
@@ -360,6 +360,7 @@ Dritter zugunsten eines Hilfeempfängers sowie Rückerstattungen.
 3 Nicht angerechnet werden Kosten, die Asylsuchende betreffen
 oder welche die Gemeinde wegen Nichtbeachtung von Bestimmungen
 über den Kostenersatz tragen muss.9
+§ 39.19
 
 8
 
@@ -367,30 +368,17 @@ Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
 
-§ 39.8 Die Kostenanteile werden aufgrund des Finanzkraftinde- c. Bemessung
-xes bemessen, welcher für das dem Rechnungsjahr folgende Jahr gilt:
-Finanzkraftindex
-
-Kostenanteil %
-
-bis 103
-50
-104−106
-20
-107 und mehr
-5
-Staatsbeiträge unter Fr. 1000 werden nicht ausgerichtet.
-§ 40. Beitragsgesuche sind dem Kantonalen Sozialamt16 innert d. Beitragssechs Monaten nach Ablauf des Rechnungsjahres einzureichen. Sie gesuch
+§ 40. Beitragsgesuche sind dem Kantonalen Sozialamt16 innert c. Beitragssechs Monaten nach Ablauf des Rechnungsjahres einzureichen. Sie gesuch18
 müssen die erforderlichen Angaben und Unterlagen enthalten, deren
 Umfang das Kantonale Sozialamt16 bestimmt. Es kann Einblick in die
 Rechnungsführung der gesuchstellenden Fürsorgebehörde nehmen.
 
 E. Schlussbestimmungen
-§ 41. Bestehende private Heime, die nach neuem Recht einer BetriebsBetriebsbewilligung bedürfen, haben innert sechs Monaten seit In- bewilligungen
+§ 41. Bestehende private Heime, die nach neuem Recht einer BetriebsBetriebsbewilligung bedürfen, haben innert sechs Monaten seit Inkraft- bewilligungen
 private
-krafttreten dieser Verordnung bei der Sicherheitsdirektion11 um eine für
+treten dieser Verordnung bei der Sicherheitsdirektion11 um eine Bewil- für
 Heime;
-Bewilligung nachzusuchen.
+ligung nachzusuchen.
 Übergangsfrist
 § 42. Bestreitet eine Gemeinde, dass die Hilfepflicht oder Kosten- Vorläufige
 tragung für wirtschaftliche Hilfe nach neuem Recht auf sie übergeht, Hilfepflicht
@@ -415,8 +403,10 @@ Rechts
 b. die Verordnung über die Armenfürsorge für Kantonsfremde und
 für auswärtige Kantonsbürger vom 1. November 1928,
 c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. November 1928,
+d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 29. November
+1978.
 
-1. 10. 11 - 74
+1. 1. 12 - 75
 
 9
 
@@ -424,14 +414,14 @@ c. die Verordnung über Unterstützung armer Kranker und Wöchnerinnen vom 10. N
 
 Verordnung zum Sozialhilfegesetz (SHV)
 
-d. die Verordnung zur Einführung des Bundesgesetzes über die Zuständigkeit für die Unterstützung Bedürftiger vom 29. November
-1978.
 § 45. Diese Verordnung tritt am 1. Januar 1982 in Kraft.
 
 Inkrafttreten
 
 Übergangsbestimmungen zur Änderung vom 2. März 2005 (OS 60, 74)
-1 Die Gemeinden wenden die SKOS-Richtlinien in der Fassung
+1
+
+Die Gemeinden wenden die SKOS-Richtlinien in der Fassung
 vom Dezember 2004 spätestens ab dem 1. Oktober 2005 an.
 2 Sie teilen den Empfängerinnen und Empfängern von wirtschaftlicher Hilfe mit, welche Fassung der SKOS-Richtlinien für sie von
 Anfang April bis Ende September 2005 gilt.
@@ -440,6 +430,11 @@ Anfang April bis Ende September 2005 gilt.
 Die Gemeinden wenden die neuen Beträge gemäss Kapitel B.2.2
 der SKOS-Richtlinien spätestens nach vier Monaten ab Inkraftsetzung
 der Verordnungsänderung an.
+
+Übergangsbestimmung zur Änderung vom 5. Oktober 2011
+(OS 66, 904)
+Die Kostenanteile an die wirtschaftliche Hilfe der Gemeinden für
+das Jahr 2011 werden gemäss bisherigem Recht nach dem Finanzkraftindex für das Jahr 2011 bemessen.
 
 1
 
@@ -452,11 +447,6 @@ LS 131.1.
 7 OS 33, 511; heute aufgehoben.
 8 Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 384). In Kraft seit
 1. Januar 1991.
-9 Fassung gemäss RRB vom 11. Februar 1998 (OS 54, 494). In Kraft seit 1. Januar 1998.
-10 Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April
-2005.
-11 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
-seit 1. Mai 2006.
 2
 
 10
@@ -465,9 +455,14 @@ Verordnung zum Sozialhilfegesetz (SHV)
 
 851.11
 
-12
+9
 
-Fassung gemäss RRB vom 29. November 2006 (OS 61, 499; ABl 2006, 1696).
+Fassung gemäss RRB vom 11. Februar 1998 (OS 54, 494). In Kraft seit 1. Januar 1998.
+10 Fassung gemäss RRB vom 2. März 2005 (OS 60, 74). In Kraft seit 1. April
+2005.
+11 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
+seit 1. Mai 2006.
+12 Fassung gemäss RRB vom 29. November 2006 (OS 61, 499; ABl 2006, 1696).
 In Kraft seit 1. Januar 2007.
 13 Eingefügt durch RRB vom 16. Juli 2008 (OS 63, 423; ABl 2008, 1339). In Kraft
 seit 1. September 2008.
@@ -479,6 +474,10 @@ seit 1. Juli 2010.
 seit 1. Juli 2010.
 17 Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 495; ABl 2011, 1728). In Kraft
 seit 1. August 2011.
-1. 10. 11 - 74
+18 Fassung gemäss RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886). In
+Kraft seit 1. Januar 2012.
+19 Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 904; ABl 2011, 2886).
+In Kraft seit 1. Januar 2012.
+1. 1. 12 - 75
 
 11
