@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.01"
 title: "Loi sanitaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/48332/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/48333/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9106"
 format: "pdf"
 ---
@@ -32,14 +32,15 @@ Définition
 
 2
 
-La santé consiste en un état de bien-être physique, mental et social;
-elle relève des droits de la personne.
-
 Moyens
 
 Art. 2 1 Aux fins définies à l’article premier, la présente loi régit la
 promotion et la protection de la santé, l’exercice de la police sanitaire et
 les soins.
+
+La santé consiste en un état de bien-être physique, mental et social;
+elle relève des droits de la personne.
+
 2
 
 La législation fédérale ainsi que les conventions intercantonales et
@@ -145,7 +146,6 @@ k)28) la recherche épidémiologique.
 L’Etat collabore avec tous les milieux intéressés. II veille à la
 coordination et à l’utilisation judicieuse des ressources humaines et
 matérielles existantes.
-
 Registres et
 statistiques
 
@@ -158,6 +158,7 @@ Les dispensateurs de soins sont tenus de participer à l'établissement
 des registres, des statistiques et des autres moyens de mesure en
 fournissant les données nécessaires, conformément à l'alinéa 3 et aux
 instructions de l'autorité compétente.
+
 3
 
 Excepté les cas dans lesquels a été délivrée une autorisation habilitant
@@ -246,7 +247,6 @@ Le Service de la santé instruit le dossier et statue sur la demande.
 
 Sa décision est sujette à opposition et à recours, conformément aux
 dispositions du Code de procédure administrative4).
-
 Art. 1523)
 SECTION 5 : Autres mesures de protection
 Catastrophes
@@ -463,6 +463,7 @@ trouve dans une situation qu’elles prévoient.
 Si le patient a désigné un représentant thérapeutique, le dispensateur
 de soins doit lui fournir les informations nécessaires conformément à
 l’article 26 et obtenir son accord.
+
 3
 
 Lorsque le dispensateur de soins est fondé à penser que les directives
@@ -520,12 +521,12 @@ protection des données à caractère personnel6).
 
 Sont exclues du dossier les pièces qui appartiennent à la sphère privée
 protégée des dispensateurs de soins.
+
 3
 
 La personne soignée peut exiger que soient transmises les données
-objectives de son dossier lorsqu’elle se confie à un autre dispensateur
-de soins, ou peut en interdire la transmission.
-
+objectives de son dossier lorsqu’elle se confie à un autre dispensateur de
+soins, ou peut en interdire la transmission.
 4
 
 Le cas échéant, le nouvel intervenant veille, dans la mesure du
@@ -584,14 +585,15 @@ représentant légal, ses proches ou un conseiller accompagnant peuvent
 s’adresser au médecin cantonal pour demander l’interdiction ou la levée
 des mesures de contrainte. Le médecin cantonal décide si la plainte a
 effet suspensif dès réception de celle-ci.
+
 3
 
 Le médecin cantonal rend sa décision dans les cinq jours ouvrables
 suivant le dépôt de la plainte; il en remet une copie à la commission de
 surveillance des droits des patients. La procédure d’opposition au sens
-des articles 94 et suivants du Code de procédure administrative n’est
-pas ouverte. La décision du médecin cantonal peut être portée par voie
-de recours, dans les dix jours auprès du président de la Chambre
+des articles 94 et suivants du Code de procédure administrative n’est pas
+ouverte. La décision du médecin cantonal peut être portée par voie de
+recours, dans les dix jours auprès du président de la Chambre
 administrative du Tribunal cantonal.
 Commission de
 surveillance des
@@ -710,6 +712,7 @@ La législation pénale demeure réservée.
 Les proches parents peuvent obtenir le résultat de l’autopsie, sauf si le
 défunt s’y est opposé.
 SECTION 2 : Soins du secteur public
+
 1. Principes
 a) Autorisation
 
@@ -791,10 +794,10 @@ coordonne les services nécessaires.
 Le Département établit une planification cantonale qui définit le rayon
 d’activité de chaque service, de manière à :
 a) desservir chaque commune;
-b) institutionnaliser la collaboration de chaque service avec un home
-médicalisé et/ou une division gériatrique hospitalière (unités d’accueil
-temporaire) pour la prise en charge des personnes âgées et des
-handicapés;
+b)33) institutionnaliser la collaboration de chaque service avec un
+établissement médico-social et/ou une division gériatrique
+hospitalière (unités d’accueil temporaire) pour la prise en charge des
+personnes âgées et des handicapés;
 c) assurer la collaboration avec les autres divisions hospitalières ou
 d’autres institutions.
 b) Tâches du
@@ -810,13 +813,16 @@ e) de l’approbation des effectifs des services;
 14
 
 810.01
-f) de la détermination des principes et des tarifs de facturation aux
+f)
+
+de la détermination des principes et des tarifs de facturation aux
 patients;
 g) de la conclusion d’une convention-cadre avec les caisses-maladie
 sous réserve de l’approbation du Gouvernement;
+33)
 h) de la détermination des directives et/ou de la ratification des
-conventions de collaboration entre les homes médicalisés, les
-hôpitaux ou d’autres services de soins;
+conventions de collaboration entre les établissements hospitaliers,
+les établissements médico-sociaux ou d’autres services de soins;
 i) de la coordination générale des soins à domicile avec les autres
 services publics ou privés concernés.
 Financement
@@ -834,21 +840,10 @@ soins à domicile.
 
 …7)
 
-Art. 41 1 La construction et l’exploitation des établissements hospitaliers
-sont régies par la loi sur les hôpitaux8).
-2
-
-Les établissements hospitaliers comprennent notamment :
-
-a) les services de traitements ambulatoires;
-b) les unités d’accueil temporaire (hôpital de jour ou de nuit);
-c) les homes médicalisés;
-d) les services hospitaliers cantonaux;
-e) les hôpitaux régionaux et de district ainsi que les services
-interhospitaliers;
-f) les hôpitaux sis hors Canton avec lesquels I’Etat a conclu une
-convention.
+Art. 4133) La construction et l’exploitation des établissements hospitaliers
+sont régies par la loi sur les établissements hospitaliers8).
 SECTION 3 : Soins du secteur privé
+
 1. Principes
 
 Art. 42 1 La liberté de dispenser des soins à titre privé est garantie.
@@ -858,25 +853,26 @@ L’ouverture et l’exploitation d’institutions privées dispensant des soins
 ainsi que l’exercice des professions sanitaires déterminées par la loi,
 sont soumis à autorisation dans le but de protéger le public.
 
-15
-
-810.01
-
 2. Hôpitaux
 privés
 
 Art. 43 1 L’ouverture et l’exploitation d’un hôpital privé sont soumises à
-autorisation en vertu de la loi sur les hôpitaux.
+autorisation en vertu de la loi sur les établissements hospitaliers8).33)
 2
 
 L’activité des hôpitaux privés est prise en compte dans la planification
 des services de soins publics (art. 34).
+
 3. Professions
 sanitaires
 a) Définition
 
 Art. 44 Les professions sanitaires englobent les professions médicales
 et les professions de la santé.
+
+15
+
+810.01
 
 Professions
 médicales
@@ -922,9 +918,7 @@ n)
 sage-femme;
 o)
 technicien-dentiste;
-18)
-p)
-ostéopathe;
+p)18) ostéopathe;
 q)18) masseur médical;
 r)18) hygiéniste dentaire.
 2
@@ -932,11 +926,6 @@ r)18) hygiéniste dentaire.
 Le Gouvernement peut soumettre, par voie d’ordonnance, l’exercice
 d’autres professions de la santé à l’octroi d’une autorisation si un intérêt
 public le justifie.
-
-16
-
-810.01
-
 b) Autorisation
 Principe
 
@@ -948,6 +937,11 @@ l’article 46;
 c) l’activité d’assistant ou de remplaçant d’une personne exerçant une
 profession médicale ou de la santé;
 d) la fabrication et la vente de médicaments9).
+
+16
+
+810.01
+
 2
 
 Une telle autorisation peut concerner également l’utilisation des locaux
@@ -966,6 +960,7 @@ par le Département.
 Le Service de la santé délivre l’autorisation d’exercer une profession de
 la santé ainsi que l’autorisation d’activité temporaire aux assistants et
 aux remplaçants des professions médicales.
+
 Formation
 requise
 a) Professions
@@ -991,11 +986,6 @@ professionnelle concernée.
 
 Le diplôme fédéral est exigé pour la pratique des professions de la
 santé dont la formation est sanctionnée par un tel diplôme.
-
-17
-
-810.01
-
 Refus
 
 Art. 51 L’autorisation peut être refusée si le requérant :
@@ -1010,6 +1000,10 @@ un autre pays en raison d’infractions graves ou répétées à la
 législation sanitaire;
 e) n’est pas couvert par une assurance responsabilité civile
 professionnelle.
+
+17
+
+810.01
 
 Retrait
 
@@ -1054,9 +1048,6 @@ I’intéressé ou le médecin cantonal les en délie expressément.
 Ils sont tenus de s’acquitter des obligations qui découlent de la
 médecine légale et de la police sanitaire et de soutenir les autorités qui
 assument des tâches relatives à la santé publique.
-18
-
-810.01
 4
 
 Le Gouvernement, par voie d’ordonnance, détermine les conditions
@@ -1072,6 +1063,11 @@ attestations qui relèvent de leur activité.
 
 Les personnes exerçant une profession médicale ne peuvent être
 responsables simultanément de deux cabinets ou de deux officines.
+
+18
+
+810.01
+
 3
 
 Les personnes qui exercent une profession médicale peuvent se faire
@@ -1102,6 +1098,7 @@ En tant que titulaire d’une autorisation, les personnes exerçant une
 profession de la santé répondent, à l’égard de l’autorité qui a octroyé
 cette autorisation, de l’activité déployée par leur remplaçant et leur
 assistant.
+
 d) Libération du
 secret
 professionnel
@@ -1113,10 +1110,6 @@ professionnel la personne qui y est tenue en raison de sa profession.
 
 Le médecin cantonal décide sur proposition de la personne tenue au
 secret professionnel; il n’est pas lié par cette proposition.
-
-19
-
-810.01
 
 SECTION 4 : Formation
 Principe
@@ -1136,6 +1129,10 @@ médicales
 
 Art. 61 II encourage la formation des médecins dans les établissements
 de soins publics.
+
+19
+
+810.01
 
 Perfectionnement
 
@@ -1173,36 +1170,34 @@ L’Etat organise et favorise la prévention.
 
 L’Etat arrête l’organisation de la médecine du travail.
 
-20
-
-810.01
 4
 
 L’Etat fixe, par voie d’ordonnance, les tâches des autorités
 communales en matière de santé et de salubrité publiques.
-
 5
 
 L’Etat, en collaboration avec les communes, organise et surveille la
 médecine et la médecine dentaire scolaires.
-
 6
 
 L’Etat veille à ce que la population du Canton dispose d’établissements
 de soins en nombre suffisant et dotés d’un personnel qualifié.
-
 7
 
 L’Etat définit, par voie d’ordonnance, l’organisation des soins à
 domicile, de la puériculture et d’autres prestations semblables.
 
+20
+
+810.01
+
 8
 
-Les structures psychiatriques et la clinique dentaire scolaire sont des
-institutions cantonales. Les frais d'équipement et d'exploitation de la
-clinique dentaire scolaire sont portés à la répartition des charges de
-l'action sociale, conformément à la loi concernant la péréquation
-financière12).19)
+Les établissements psychiatriques de droit public et la clinique dentaire
+scolaire sont des institutions cantonales. Les frais d'équipement et
+d'exploitation de la clinique dentaire scolaire sont portés à la répartition
+des charges de l'action sociale, conformément à la loi concernant la
+péréquation financière12).19)33)
 9
 
 L’Etat peut créer, par voie de décret, d’autres institutions sanitaires
@@ -1230,21 +1225,15 @@ communal; à défaut d’un règlement communal, l’ordonnance prévue à
 l’article 67 s’applique.
 2
 
-Les communes prennent les mesures de lutte contre la propagation
-des maladies transmissibles; en cas d’épidémie grave, l’autorité
-communale prend les mesures d’urgence, en collaboration avec les
-organes de I’Etat et le corps médical.
-
-21
-
-810.01
-
+Les communes prennent les mesures de lutte contre la propagation des
+maladies transmissibles; en cas d’épidémie grave, l’autorité communale
+prend les mesures d’urgence, en collaboration avec les organes de I’Etat
+et le corps médical.
 3
 
 Dans le cadre de la législation cantonale, les communes collaborent à
 l’organisation du service médical et dentaire scolaires ainsi qu’aux
 mesures de prévention.
-
 4
 
 Dans le cadre de l’ordonnance prévue à l’article 40, les communes
@@ -1252,6 +1241,11 @@ participent à l’organisation des soins à domicile, de la puériculture et
 d’autres prestations sanitaires semblables; à cet effet, elles peuvent se
 grouper en syndicats de communes ou déléguer leur compétence à des
 organismes de droit public ou à des institutions et personnes privées.
+
+21
+
+810.01
+
 5
 
 Les communes, avec le soutien de I’Etat, prennent les dispositions
@@ -1272,24 +1266,22 @@ domaine de la santé publique.
 
 Le Département assure l’exécution de la législation fédérale et
 cantonale et des conventions intercantonales.
+
 3
 
 Le Service de la santé, le médecin cantonal, le pharmacien cantonal, le
 vétérinaire cantonal, le chimiste cantonal, le médecin du travail, ainsi que
 d’autres unités administratives créées par le Parlement, assument les
 tâches qui leur sont attribuées par la législation fédérale et cantonale.
+
 Organes de la
 commune
 
 Art. 67 Le règlement communal, ou à défaut une ordonnance cantonale
 (art. 64, al. 4), désigne les organes communaux compétents en matière
 de santé et de salubrité publiques.
-
-22
-
-810.01
-
 SECTION 4 : Répartition des charges
+
 Répartition des
 charges
 
@@ -1306,8 +1298,12 @@ recours
 Art. 69 Les décisions prises sur la base de la présente loi sont
 susceptibles d’opposition et de recours conformément au Code de
 procédure administrative.
-SECTION 2 : Mesures répressives
 
+22
+
+810.01
+
+SECTION 2 : Mesures répressives
 Peines
 
 Art. 70 1 Celui qui exerce, sans autorisation et contre rémunération, une
@@ -1331,15 +1327,12 @@ fait contraire au droit.
 II peut ordonner notamment la fermeture des locaux, le séquestre, la
 confiscation ou même la destruction des choses qui font l’objet de la
 contravention ou qui ont servi à la commettre.
+
 CHAPITRE VII : Dispositions transitoires et finales
 Exécution
 
 Art. 72 1 Le Gouvernement est chargé de l’exécution de la présente loi;
 il édicte les dispositions nécessaires.
-
-23
-
-810.01
 2
 
 II règle notamment, par voie d’ordonnance :
@@ -1361,10 +1354,12 @@ tuberculose;
 c) la loi du 26 octobre 1978 portant création de ressources financières
 pour lutter contre la tuberculose, la poliomyélite, les affections
 rhumatismales et d’autres maladies de longue durée;
+23
+
+810.01
 d) le décret du 6 décembre 1978 concernant les subsides de I’Etat en
 faveur de la lutte contre la poliomyélite, les affections rhumatismales
 et d’autres maladies de longue durée.
-
 Modification du
 droit en vigueur
 
@@ -1395,11 +1390,6 @@ Art. 76 1 Les personnes autorisées, avant l’entrée en vigueur de la
 présente loi, à exercer leur profession ou une activité actuellement
 soumise à la loi du 26 octobre 1978 concernant l’exercice des
 professions médicales, demeurent au bénéfice de cette autorisation.
-
-24
-
-810.01
-
 2
 
 Elles sont tenues de se conformer aux exigences de la présente loi
@@ -1427,6 +1417,10 @@ Référendum
 
 Art. 78 La présente loi est soumise au référendum facultatif.
 
+24
+
+810.01
+
 Entrée en
 vigueur
 
@@ -1439,25 +1433,18 @@ La présidente : Mathilde Jolidon
 Le secrétaire : Jean-Claude Montavon
 
 1)
-2)
-3)
-
-4)
 
 RSJU 101
 Loi fédérale sur les épidémies (RS 818.101)
+3)
 Ordonnance fédérale concernant la préparation du service sanitaire coordonné
 (RS 501.31) et ordonnance fédérale sur l'organe de coordination sanitaire fédéral
 (RS 501.32)
+4)
 RSJU 175.1
-
-25
-
-810.01
-
 5)
-
 RSJU 213.32
+6)
 RSJU 170.41
 7)
 Les effets de l'art. 40, al. 2, ont été suspendus par la section 2 de la loi du 20 octobre
@@ -1490,18 +1477,23 @@ Nouvelle teneur selon le ch. l de la loi du 24 mars 2004, en vigueur depuis le
 Introduite par le ch. l de la loi du 24 mars 2004, en vigueur depuis le 1er juillet 2004
 19)
 Nouvelle teneur selon l'article 43, alinéa 5, de la loi du 20 octobre 2004 concernant la
-péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
+péréquation financière, en vigueur depuis le 1er janvier 2005 (RSJU 651)
 20)
 Abrogé par l'article 43, alinéa 5, de la loi du 20 octobre 2004 concernant la
-péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005
+péréquation financière, en vigueur depuis le 1er janvier 2005 (RSJU 651)
+2)
+
+25
+
+810.01
 21)
+
 Nouvelle teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le
 1er mars 2005
 22)
 Nouvelle teneur selon l'article 43, alinéa 5, de la loi du 20 octobre 2004 concernant la
-péréquation financière (RSJU 651), en vigueur depuis le 1er janvier 2005. Nouvelle
-teneur selon le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1er mars
-2005
+péréquation financière, en vigueur depuis le 1er janvier 2005. Nouvelle teneur selon
+le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1er mars 2005
 23)
 Abrogé par le ch. l de la loi du 17 décembre 2004, en vigueur depuis le 1er mars 2005
 24)
@@ -1509,14 +1501,14 @@ Nouvelle teneur selon le ch. XlX de la loi du 22 novembre 2006 modifiant les act
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier
 2007
 25)
-Introduit par la section 1 de la loi du 20 décembre 2006 sur les droits des patients
-(RSJU 810.02), en vigueur depuis le 1er avril 2007
+Introduit par la section 1 de la loi du 20 décembre 2006 sur les droits des patients, en
+vigueur depuis le 1er avril 2007 (RSJU 810.02)
 26)
-Abrogé par la section 1 de la loi du 20 décembre 2006 sur les droits des patients
-(RSJU 810.02), en vigueur depuis le 1er avril 2007
+Abrogé par la section 1 de la loi du 20 décembre 2006 sur les droits des patients, en
+vigueur depuis le 1er avril 2007 (RSJU 810.02)
 27)
 Nouvelle teneur selon la section 1 de la loi du 20 décembre 2006 sur les droits des
-patients (RSJU 810.02), en vigueur depuis le 1er avril 2007
+patients, en vigueur depuis le 1er avril 2007 (RSJU 810.02)
 28)
 Introduit(e) par le ch. l de la loi du 5 septembre 2007, en vigueur depuis le 1er
 décembre 2007
@@ -1529,8 +1521,10 @@ RS 235.154
 Abrogée par le ch. l de la loi du 5 septembre 2007, en vigueur depuis le 1er
 décembre 2007
 32)
-Introduit par l'article 43 de la loi du 16 juin 2010 sur l'organisation gérontologique
-(RSJU 810.41), en vigueur depuis le 1er janvier 2011
-6)
+Introduit par l'article 43 de la loi du 16 juin 2010 sur l'organisation gérontologique, en
+vigueur depuis le 1er janvier 2011 (RSJU 810.41)
+33)
+Nouvelle teneur selon l'article 61, alinéa 1, de la loi du 26 octobre 2011 sur les
+établissements hospitaliers, en vigueur depuis le 1er janvier 2012 (RSJU 810.11)
 
 26
