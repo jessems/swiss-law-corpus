@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "741.01.1"
 title: "RÈGLEMENT d'application de la loi vaudoise sur la circulation routière"
 lang: "fr"
-version: "2010-09-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/defaa5ba-568e-4060-b8a4-8bac2cd0f1c1/html"
+version: "2012-01-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/262e305c-8ab3-4ace-aba9-80e129c1fa8f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19388"
 format: "portal-html"
 ---
@@ -89,112 +89,77 @@ arrête
 
 <sup>4</sup> Le règlement du 23 mars 1995 fixant les frais dus pour certaines interventions de la police cantonale[^14] et le règlement du 8 janvier 2001 fixant les émoluments en matière administrative[^15] sont applicables.
 
-# Chapitre IV Polices municipales (art. 2, ch. 7, et 12 LVCR)[^16]
+# Chapitre IV Polices communales[^16]
 
-###### Art. 9 Principe[^17]
+###### Art. 9 …[^17]
 
-<sup>1</sup> Sont seules autorisées à exercer la police de la circulation au sens des articles 2, chiffre 7, et 12 LVCR, soit d'une part à s'occuper de la régulation du trafic et, d'autre part, à constater et dénoncer les infractions dans la mesure prévue aux articles 10 à 19 du présent chapitre, les communes qui en font la demande, dont les agents de nationalité suisse ont reçu une formation adéquate et qui sont colloqués dans l'une des catégories définies ci-dessous.
+###### Art. 10 …[^18]
 
-###### Art. 10 Définitions et compétences[^18]
+###### Art. 11 …[^19]
 
-<sup>1</sup> Font partie de la première catégorie les communes dont le ou les agents sont pourvus d'un uniforme et doivent tout leur temps à leurs tâches de police.
+###### Art. 12 …[^20]
 
-<sup>2</sup> Ces agents sont compétents pour constater et dénoncer :
+###### Art. 13 Compétences générales des polices communales[^21]
 
-- a. les contraventions mentionnées à l'article 14 LVCR ;
-- b. les contraventions définies dans l'annexe I de l'OAO, à l'exception du dépassement de la vitesse imposée par un signal ou fixée par la loi.
+<sup>1</sup> Les agents des polices communales peuvent constater et dénoncer toutes les contraventions aux règles fédérales et cantonales en matière de circulation routière dans les limites prévues par la loi et par le présent règlement. Le commandant de la police cantonale peut déléguer à ces agents la compétence de constater et dénoncer également les autres infractions réprimées par les articles 90 à 100 LCR[^1] .
 
-###### Art. 11 Catégorie II[^19]
+<sup>2</sup> Dans la mesure où l'accréditation porte sur l'entier du territoire communal ou intercommunal, les agents des polices communales sont compétents pour procéder à des constats ou dénonciations, à des contrôles ou à l'enlèvement de véhicules (art. 26 LVCR[^4] ) sur l'entier de ce territoire.
 
-<sup>1</sup> Font partie de la deuxième catégorie les communes dont le ou les agents ont reçu une formation suffisante en matière de circulation routière.
+<sup>3</sup> …
 
-<sup>2</sup> Pour autant qu'il n'y ait pas eu d'accident, ces agents sont compétents pour constater et dénoncer les contraventions aux règles fédérales et cantonales en matière de circulation routière, à l'exception du dépassement de la vitesse imposée par un signal ou fixée par la loi.
+###### Art. 14 Conducteurs se trouvant dans l'incapacité de conduire[^22]
 
-###### Art. 12 Catégorie III[^20]
+<sup>1</sup> Les agents des polices communales sont compétents pour constater et dénoncer les infractions réprimées par l'article 91 LCR[^1] pour autant que les conditions suivantes soient remplies :
 
-<sup>1</sup> Font partie de la troisième catégorie les communes qui remplissent les conditions fixées à l'article 11 et dont le corps de police assure une permanence et dispose du personnel instruit, ainsi que du matériel nécessaire pour procéder aux constats d'accidents.
+- a. la police communale doit avoir acquis le matériel approuvé par la Direction opérationnelle
+- b. les agents de la police communale doivent avoir reçu une formation donnée par la police cantonale ou par un centre de formation reconnu les modalités de cette instruction et son financement lorsqu'elle est dispensée par la police cantonale font l'objet d'une décision du département en charge de la sécurité
+- c. la ou les infractions au sens de l'article 91 LCR ne doivent pas être en concours avec d'autres infractions pour le constat ou la dénonciation desquelles les agents des polices communales ne sont pas compétents
+- d. la ou les infractions au sens de l'article 91 LCR ne doivent pas exiger une opération d'enquête à l'extérieur du territoire couvert par l'accréditation.
 
-<sup>2</sup> Ces agents sont compétents pour constater et dénoncer les infractions mentionnées à l'article 11, alinéa 2:
-
-- a. lorsqu'il n'y a pas eu d'accident;
-- b. lorsqu'il y a eu accident, à condition que celui-ci n'ait occasionné que des dégâts matériels, de simples éraflures ou de petites contusions.
-
-<sup>3</sup> Ils sont également compétents pour constater et dénoncer :
-
-- a. les infractions réprimées par les articles 95, 96, 97, chiffre 1, alinéas 1 et 3, LCR et par l'article 145 OAC ;
-- b. les infractions réprimées par l'article 92, alinéa 1, LCR, pour autant que les opérations d'enquête ne dépassent pas le territoire communal.
-
-###### Art. 13 Catégorie IV[^21]
-
-<sup>1</sup> Font partie de la quatrième catégorie les communes dont le corps de police assure un service permanent et dispose d'une majorité d'agents spécialisés en matière de circulation routière, ainsi que des installations et du matériel adéquats.
-
-<sup>2</sup> Ces agents sont compétents pour constater et dénoncer les contraventions mentionnées à l'article 11, alinéa 2, qu'il y ait eu ou non accident, ainsi que les délits de lésions corporelles en rapport avec les infractions routières; dans les accidents mortels, ils feront appel à la police cantonale et, dans ce cas, n'établissent au besoin qu'un rapport sur leurs premières constatations;
-
-<sup>3</sup> Ils sont également compétents pour constater et dénoncer :
-
-- a. les infractions réprimées par les articles 95, 96, 97 chiffre 1, alinéas 1 et 3, LCR et l'article 145 OAC ;
-- b. les infractions réprimées par l'article 92, alinéa 1, LCR pour autant que les opérations d'enquête ne dépassent pas le territoire communal.
-
-###### Art. 14[^22]
-
-<sup>1</sup> La compétence des agents des communes colloquées dans la catégorie IV peut s'étendre au constat et à la dénonciation des infractions réprimées par l'article 91 LCR, pour autant que les conditions suivantes soient remplies :
-
-| a. | le corps dont relèvent ces agents doit avoir acquis un matériel reconnu adéquat par le Département de la justice, de la police et des affaires militaires ; |
-|---|---|
-| b. | les agents doivent avoir reçu une instruction donnée par la police cantonale ou par l'école des polices municipales vaudoises ; les modalités de cette instruction et son financement lorsqu'elle est dispensée par la police cantonale font l'objet d'une décision du Département de la justice, de la police et des affaires militaires ; |
-| c. | la ou les infractions au sens de l'article 91 LCR ne doivent pas être en concours avec d'autres infractions pour le constat et la dénonciation desquelles les agents ne sont pas compétents ; |
-| d. | la ou les infractions au sens de l'article 91 LCR ne doivent pas exiger une opération d'enquête à l'extérieur du territoire communal. |
-
-<sup>2</sup> Dans tous les cas où ces conditions ne sont pas remplies, les agents municipaux s'assurent de l'usager en cause, préservent si nécessaire les lieux et font appel à la police cantonale, qui dirige l'enquête et à laquelle ils remettent un rapport sur leurs premières constatations.
+<sup>2</sup> Dans tous les cas où ces conditions ne sont pas remplies, les agents des polices communales s'assurent de l'usager en cause, préservent si nécessaire les lieux et font appel à la police cantonale, qui dirige l'enquête et à laquelle ils remettent un rapport sur leurs premières constatations.
 
 ###### Art. 15 Contrôle de la vitesse[^23]
 
-<sup>1</sup> A condition qu'ils aient été instruits et qu'ils disposent du matériel adéquat, conformément aux instructions fédérales concernant le contrôle de la vitesse, les agents des communes classées dans les catégories III et IV peuvent constater et dénoncer les infractions aux limitations de la vitesse imposées par un signal ou fixées par la loi.
+<sup>1</sup> Les agents des polices communales peuvent constater et dénoncer les infractions aux limitations de la vitesse imposées par un signal ou fixées par la loi à condition qu'ils disposent des connaissances spécialisées théoriques et pratiques ainsi que du matériel conformément aux exigences du droit fédéral.
 
-###### Art. 16 Catégorie V[^24]
+###### Art. 16 Accidents mortels[^24]
 
-<sup>1</sup> Font partie de la cinquième catégorie les communes dont le corps de police comprend une ou plusieurs sections spécialisées dans la police de la circulation, assurant un service en permanence et disposant de l'ensemble des installations et du matériel adéquats.
+<sup>1</sup> Les polices communales qui comprennent une ou plusieurs sections spécialisées dans la police de la circulation, assurant un service en permanence et disposant de l'ensemble des installations et du matériel adéquats, sont compétentes pour constater et dénoncer tous les délits et contraventions aux règles fédérales et cantonales en matière de circulation routière, y compris les accidents ayant entraîné un décès. Les polices communales qui ne répondent pas à ces conditions font appel à la police cantonale.
 
-<sup>2</sup> Ces agents sont compétents pour constater et dénoncer tous les délits et contraventions aux règles fédérales et cantonales en matière de circulation routière.
+<sup>2</sup> …
 
 ###### Art. 17 Cumul de contravention avec crime ou délit[^25]
 
-<sup>1</sup> Si, au cours d'un constat opéré par la police municipale d'une commune classée en catégorie I, II, III ou IV, il appert que l'une des personnes impliquées a commis un crime ou un délit poursuivi d'office, pour le constat duquel la police municipale n'est pas compétente, celle-ci fait appel à la police cantonale.
+<sup>1</sup> Si, au cours d'un constat opéré par la police communale, il apparaît que l'une des personnes impliquées a commis un crimeou un délit poursuivi d'office, pour le constat duquel la police communale n'est pas compétente, celle-ci fait appel à la police cantonale.
 
-<sup>2</sup> Dans ce cas, la police municipale n'établit que le rapport de premier constat.
+<sup>2</sup> Dans ce cas, la police communale n'établit que le rapport de premier constat.
 
 <sup>3</sup> La police communale peut toujours faire appel à la police cantonale si des circonstances particulières le justifient.
 
-###### Art. 18 Compétence territoriale[^26]
+###### Art. 18 …[^26]
 
-<sup>1</sup> Les agents des polices municipales ne peuvent procéder à des contrôles, à des constats ou à l'enlèvement de véhicules (art. 26 LVCR) qu'à l'intérieur des localités du territoire communal et sur les routes et chemins communaux du territoire communal ; le Département de la justice, de la police et des affaires militaires peut toutefois accorder des dérogations à cette règle lorsque les circonstances locales particulières les justifient.
+###### Art. 19 …[^27]
 
-<sup>2</sup> Ces agents peuvent cependant procéder à des constats hors de ces limites si, au cours d'un déplacement ou lorsqu'ils sont appelés à régler le trafic en dehors d'une localité, ils voient se commettre une infraction sur le territoire communal.
+###### Art. 20 Communes sans police communale[^28]
 
-###### Art. 19 Fixation des compétences[^27]
-
-<sup>1</sup> Sur proposition du Département de la justice, de la police et des affaires militaires, le Conseil d'Etat fixe dans un arrêté spécial la liste des communes autorisées à exercer la police de la circulation et leur répartition dans les catégories définies aux articles 10 à 16 ci-dessus.
-
-###### Art. 20 Communes non colloquées[^28]
-
-<sup>1</sup> Dans les communes ne faisant partie d'aucune des cinq catégories susmentionnées, l'autorité municipale peut habiliter un ou plusieurs de ses membres ou employés à constater et dénoncer, dans les limites de l'article 18 ci-dessus et selon les règles ordinaires de la procédure en matière de sentences municipales les contraventions aux règles suivantes:
+<sup>1</sup> Les membres des municipalités ou employés habilités des communes sans police communale sont compétents pour constater et dénoncer les contraventions aux règles suivantes :
 
 - a. signaux des prescriptions Nos 2.01 à 2.08, 2.12 à 2.15.2, 2.49 et 2.50 OSR[^3] ;
-- b. interdiction de parquer sur les trottoirs (art. 41, al. 1bis, OCR[^2] );
-- c. stationnement limité des véhicules (art. 48 OSR);
+- b. interdiction de parquer sur les trottoirs (art. 41, al. 1bis, OCR[^2] ) ;
+- c. stationnement limité des véhicules (art. 48 OSR) ;
 - d. arrêt ou parcage à un endroit où l'interdiction est marquée (art. 79 OSR).
 
-<sup>2</sup> Les personnes désignées de nationalité suisse ne peuvent exercer leurs compétences qu'après avoir suivi un cours d'introduction donné par la police cantonale qui tient le contrôle nominatif.
+<sup>2</sup> Les personnes habilitées doivent avoir suivi une formation délivrée par la police cantonale. Elles doivent pouvoir justifier leurs compétences par une carte de légitimation.
 
-<sup>3</sup> Elles doivent être porteurs de leur carte de légitimation.
+<sup>3</sup> La police cantonale tient un registre des personnes autorisées.
 
-<sup>4</sup> Les formulaires de dénonciation doivent être soumis à l'approbation du commandant de la police cantonale.
+<sup>4</sup> Le commandant de la police cantonale approuve les formulaires de dénonciation.
 
 ###### Art. 21 Directives[^29]
 
-<sup>1</sup> Le Département de la justice, de la police et des affaires militaires peut donner aux communes des directives ou des instructions en matière de police de la circulation routière.
+<sup>1</sup> La Direction opérationnelle peut donner aux communes des directives ou des instructions en matière de police de la circulation routière.
 
-<sup>2</sup> Les attributions du chef de la police judiciaire sont réservées, notamment son pouvoir de contrôle et d'émission d'instructions ou d'ordres.
+<sup>2</sup> Les compétences du Ministère public et du chef de la police judiciaire sont réservées.
 
 # Chapitre V Signalisation routière (art. 4 LVCR)
 
@@ -261,18 +226,19 @@ Les frais d'apposition et d'entretien des marques nécessaires au trafic en mouv
 
 ###### Art. 29 Composition[^38]
 
-<sup>1</sup> La Commission consultative de circulation est présidée par le chef du Service des routes et des autoroutes.
+<sup>1</sup> La Commission consultative de circulation est présidée par le chef du Service des routes.
 
 <sup>2</sup> Elle comprend :
 
-- le chef de la division entretien du Service des routes et des autoroutes ;
-- le chef de la division trafic du Service des routes et des autoroutes ;
+- le chef de la division entretien du Service des routes ;
+- le chef de la division trafic du Service des routes ;
 - le président de la sous-commission pour les limitations de vitesse ;
-- le commandant de la Gendarmerie cantonale ;
+- le commandant de la Gendarmerie ;
 - le chef du Service des automobiles, cycles et bateaux ;
 - le chef du Service de l'aménagement du territoire ;
 - le procureur général ;
 - un représentant des autorités judiciaires ;
+- un représentant des polices communales ;
 - un représentant de l'Union des communes vaudoises ;
 - un représentant du comité vaudois du Touring-Club Suisse ;
 - un représentant du comité vaudois de l'Automobile-Club de Suisse ;
