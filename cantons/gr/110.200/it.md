@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "110.200"
 title: "Gesetz über Einteilung des Kantons Graubünden in Bezirke und Kreise"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50599/it"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/50605/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9558"
 format: "pdf"
 ---
@@ -59,7 +59,7 @@ Circolo di Avers con il Comune di Avers;
 
 2008; M del 27 maggio 2008, 67; PGC 2008/2009, 69; entrata in vigore il 1°
 gennaio 2009
-1.7.2011
+01.02.2012
 
 1
 
@@ -120,29 +120,34 @@ vigore il 1° gennaio 2009
 
 2
 
-1.7.2011
+01.02.2012
 
 Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
 
 5.
 
-Circolo di Thusis con i Comuni di Cazis 1), Flerden Masein,
-Portein 2), Präz 3), Sarn 4), Tartar 5), Thusis, Tschappina e Urmein.
-
 IV.
 1.
 2.
-
-Distretto di Imboden comprendente:
-Circolo di Rhäzüns con i Comuni di Bonaduz, Domat/Ems e
-Rhäzüns;
-Circolo di Trins con i Comuni di Felsberg, Flims, Tamins e Trin.
 
 V.
 1.
 2.
 3.
 4.
+
+VI.
+1.
+
+110.200
+
+Circolo di Thusis con i Comuni di Cazis 1), Flerden Masein,
+Portein 2), Präz 3), Sarn 4), Tartar 5), Thusis, Tschappina e Urmein.
+
+Distretto di Imboden comprendente:
+Circolo di Rhäzüns con i Comuni di Bonaduz, Domat/Ems e
+Rhäzüns;
+Circolo di Trins con i Comuni di Felsberg, Flims, Tamins e Trin.
 
 Distretto dell'Inn comprendente:
 Circolo di Ramosch con i Comuni di Ramosch, Samnaun e Tschlin;
@@ -152,14 +157,8 @@ Tarasp e Zernez;
 6)Circolo di Val Müstair con i Comuni di Fuldera, Lü, Müstair, Sta.
 Maria V.M., Tschierv e Valchava.
 
-VI.
-1.
-
-110.200
-
 Distretto di Landquart comprendente:
-Circolo di Fünf Dörfer con i Comuni di Haldenstein, Igis, Mastrils,
-Says 7), Trimmis 8), Untervaz e Zizers;
+Circolo di Fünf Dörfer con i Comuni di Haldenstein, Igis 7),
 
 1) Cazis, Portein, Präz, Sarn e Tartar aggregati a formare il Comune di Cazis;
 
@@ -180,19 +179,20 @@ entrata in vigore il 1° gennaio 2010
 6) Fuldera, Lü, Müstair, Sta. Maria V.M., Tschierv e Valchava aggregati a formare
 il Comune di Val Monastero; DGC del 28 agosto 2008; M del 3 giugno 2008,
 167; PGC 2008/2009, 78; entrata in vigore il 1° gennaio 2009
-7) Says e Trimmis aggregati a formare il Comune di Trimmis ; DGC del 3 dicembre 2007; M del 14 ago. 2007, 383; PGC 2007/2008, 344; entrata in vigore il 1°
-gen. 2008
-8) Says e Trimmis aggregati a formare il Comune di Trimmis ; DGC del 3 dicembre 2007; M del 14 ago. 2007, 383; PGC 2007/2008, 344; entrata in vigore il 1°
-gen. 2008
-1.7.2011
+7) Igis e Mastrils aggregati a formare il Comune di Landquart; DGC del
+7 dicembre 2011; M del 9 agosto 2011, 913; PGC 2011/2012, 461; entrata in
+vigore il 1° gennaio 2012.
+01.02.2012
 
 3
 
 110.200
 
 Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
+
 2.
 
+Mastrils 1), Says 2), Trimmis 3), Untervaz e Zizers;
 Circolo di Maienfeld con i Comuni di Fläsch, Jenins, Maienfeld e
 Malans.
 
@@ -202,8 +202,8 @@ VII.
 
 Distretto del Maloja comprendente:
 
-Circolo della Bregaglia con i Comuni di Bondo 1), Castasegna 2),
-Soglio 3), Stampa 4) e Vicosoprano 5);
+Circolo della Bregaglia con i Comuni di Bondo 4), Castasegna 5),
+Soglio 6), Stampa 7) e Vicosoprano 8);
 Circolo dell'Oberengadin con i Comuni di Bever, Celerina/
 Schlarigna, Madulain, Pontresina, La Punt-Chamues-ch, Samedan,
 St. Moritz, S-chanf, Sils i.E./Segl, Silvaplana e Zuoz.
@@ -213,43 +213,46 @@ VIII. Distretto della Moesa comprendente:
 2.
 3.
 
-IX.
-1.
-
 Circolo della Calanca con i Comuni di Arvigo, Braggio, Buseno,
 Castaneda, Cauco, Rossa, Sta. Maria i.C. e Selma;
 Circolo di Mesocco con i Comuni di Lostallo, Mesocco e Soazza;
 Circolo di Roveredo con i Comuni di Cama, Grono, Leggia,
 Roveredo, San Vittore e Verdabbio.
 
+IX.
+1.
+
 Distretto della Plessur comprendente:
 Circolo di Coira con il Comune di Coira;
 
-1) Bondo, Castasegna, Soglio, Stampa e Vicosoprano aggregati a formare il Co-
+1) Igis
 
-mune di Bregaglia; DGC dell'11 febbraio 2009; M del 4 novembre 2009, 895;
-PGC 2008/2009, 619; entrata in vigore il 1° gennaio 2010
-2) Bondo, Castasegna, Soglio, Stampa e Vicosoprano aggregati a formare il Comune di Bregaglia; DGC dell'11 febbraio 2009; M del 4 novembre 2009, 895;
-PGC 2008/2009, 619; entrata in vigore il 1° gennaio 2010
-3) Bondo, Castasegna, Soglio, Stampa e Vicosoprano aggregati a formare il Comune di Bregaglia; DGC dell'11 febbraio 2009; M del 4 novembre 2009, 895;
-PGC 2008/2009, 619; entrata in vigore il 1° gennaio 2010
+e Mastrils aggregati a formare il Comune di Landquart; DGC del
+7 dicembre 2011; M del 9 agosto 2011, 913; PGC 2011/2012, 461; entrata in
+vigore il 1° gennaio 2012.
+2) Says e Trimmis aggregati a formare il Comune di Trimmis ; DGC del 3 dicembre 2007; M del 14 agosto 2007, 383; PGC 2007/2008, 344; entrata in vigore il
+1° gennaio 2008.
+3) Says e Trimmis aggregati a formare il Comune di Trimmis ; DGC del 3 dicembre 2007; M del 14 agosto 2007, 383; PGC 2007/2008, 344; entrata in vigore il
+1° gennaio 2008.
 4) Bondo, Castasegna, Soglio, Stampa e Vicosoprano aggregati a formare il Comune di Bregaglia; DGC dell'11 febbraio 2009; M del 4 novembre 2009, 895;
 PGC 2008/2009, 619; entrata in vigore il 1° gennaio 2010
 5) Bondo, Castasegna, Soglio, Stampa e Vicosoprano aggregati a formare il Comune di Bregaglia; DGC dell'11 febbraio 2009; M del 4 novembre 2009, 895;
 PGC 2008/2009, 619; entrata in vigore il 1° gennaio 2010
+6) Bondo, Castasegna, Soglio, Stampa e Vicosoprano aggregati a formare il Comune di Bregaglia; DGC dell'11 febbraio 2009; M del 4 novembre 2009, 895;
+PGC 2008/2009, 619; entrata in vigore il 1° gennaio 2010
+7) Bondo, Castasegna, Soglio, Stampa e Vicosoprano aggregati a formare il Comune di Bregaglia; DGC dell'11 febbraio 2009; M del 4 novembre 2009, 895;
+PGC 2008/2009, 619; entrata in vigore il 1° gennaio 2010
+8) Bondo, Castasegna, Soglio, Stampa e Vicosoprano aggregati a formare il Comune di Bregaglia; DGC dell'11 febbraio 2009; M del 4 novembre 2009, 895;
+PGC 2008/2009, 619; entrata in vigore il 1° gennaio 2010
 
 4
 
-1.7.2011
+01.02.2012
 
 Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
 
 2.
 3.
-
-Circolo di Churwalden con i Comuni di Churwalden 1), Malix 2), Parpan 3), Praden 4) e Tschiertschen 5);
-Circolo di Schanfigg con i Comuni di Arosa, Calfreisen, Castiel,
-Langwies, Lüen, Maladers, Molinis, Pagig 6), Peist e St. Peter 7).
 
 X.
 1.
@@ -260,6 +263,10 @@ X.
 6.
 
 110.200
+
+Circolo di Churwalden con i Comuni di Churwalden 1), Malix 2), ParParpan 3), Praden 4) e Tschiertschen 5);
+Circolo di Schanfigg con i Comuni di Arosa, Calfreisen, Castiel,
+Langwies, Lüen, Maladers, Molinis, Pagig 6), Peist e St. Peter 7).
 
 Distretto di Prättigau/Davos comprendente:
 Circolo di Davos con il Comune di Davos;
@@ -298,10 +305,10 @@ Antönien; DGC del 1° set. 2006, M del 30 mag. 2006, 331, PGC 2006/2007,
 9) St. Antönien e St. Antönien-Ascharina aggregati a formare il Comune di St.
 Antönien; DGC del 1° set. 2006, M del 30 mag. 2006, 331, PGC 2006/2007,
 272
-10) Grüsch, Fanas e Valzeina aggregati a formare il Comune di Grüsch; DGC del 7
-dicembre 2011; M del 24 agosto 2010, 401; PGC 2010/2011, 372; entrata in
+10) Grüsch, Fanas e Valzeina aggregati a formare il Comune di Grüsch; DGC del
+7 dicembre 2010; M del 24 agosto 2010, 401; PGC 2010/2011, 372; entrata in
 vigore il 1° gennaio 2011
-1.7.2011
+01.02.2012
 
 5
 
@@ -314,55 +321,79 @@ Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
 XI.
 1.
 2.
+3.
+
+4.
+5.
+
+Modifiche
 
 Circolo di Seewis con i Comuni di Fanas 1), Seewis 2) e Valzeina 3).
 
 Distretto della Surselva comprendente:
 Circolo di Disentis con i Comuni di Breil/Brigels, Disentis/Mustér,
-Medel (Lucmagn), Schlans, Sumvitg, Tujetsch e Trun;
+Medel (Lucmagn), Schlans 4), Sumvitg, Tujetsch e Trun 5);
 Circolo di Ilanz con i Comuni di Castrisch, Falera, Flond, Ilanz,
 Laax, Ladir, Luven, Pitasch, Riein, Ruschein, Sagogn, Schluein,
 Schnaus, Sevgein, Valendas e Versam;
-
-1) Grüsch, Fanas e Valzeina aggregati a formare il Comune di Grüsch; DGC del 7
-
-dicembre 2011; M del 24 agosto 2010, 401; PGC 2010/2011, 372; entrata in
-vigore il 1° gennaio 2011
-2) Seewis im Prättigau
-3) Grüsch, Fanas e Valzeina aggregati a formare il Comune di Grüsch; DGC del 7
-dicembre 2011; M del 24 agosto 2010, 401; PGC 2010/2011, 372; entrata in
-vigore il 1° gennaio 2011
-
-6
-
-1.7.2011
-
-Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
-
-3.
-4.
-5.
-
-110.200
-
-Circolo della Lumnezia/Lugnez con i Comuni di Camuns 1), Cumbel,
-Duvin, Degen, Lumbrein, Morissen, St. Martin, Surcasti 2),
-Surcuolm 3), Tersnaus 4), Uors-Peiden 5), Vals, Vignogn, Vella e Vrin;
+Circolo della Lumnezia/Lugnez con i Comuni di Camuns 6), Cumbel,
+Cumbel, Duvin, Degen, Lumbrein, Morissen, St. Martin, Surcasti 7),
+Surcuolm 8), Tersnaus 9), Uors-Peiden 10), Vals, Vignogn, Vella e Vrin;
+Vrin;
 Circolo di Ruis con i Comuni Andiast, Obersaxen, Pigniu, Rueun,
 Siat e Waltensburg/Vuorz;
 Circolo di Safien con i Comuni di Safien e Tenna.
 
 Art. 2
-1
-Le prescrizioni della legge cantonale sui comuni 6) relative alla fusione Modifiche
+Le prescrizioni della legge cantonale sui comuni 11) relative alla fusione
 di comuni e alla determinazione e modifica dei confini comunali sono
 applicate per analogia ai circoli appartenenti allo stesso distretto.
-2
+
+1
+
+1) Grüsch, Fanas e Valzeina aggregati a formare il Comune di Grüsch; DGC del
+
+7 dicembre 2010; M del 24 agosto 2010, 401; PGC 2010/2011, 372; entrata in
+vigore il 1° gennaio 2011
+2)
+Seewis im Prättigau
+3) Grüsch, Fanas e Valzeina aggregati a formare il Comune di Grüsch; DGC del
+7 dicembre 2010; M del 24 agosto 2010, 401; PGC 2010/2011, 372; entrata in
+vigore il 1° gennaio 2011
+4) Schlans e Trun aggregati a formare il Comune di Trun; DGC del 7 dicembre
+2011; M del 9 agosto 2011, 931; PGC 2011/2012, 462; entrata in vigore il
+1° gennaio 2012
+5) Schlans e Trun aggregati a formare il Comune di Trun; DGC del 7 dicembre
+2011; M del 9 agosto 2011, 931; PGC 2011/2012, 462; entrata in vigore il
+1° gennaio 2012
+6) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
+Suraua; DGC del 27 nov. 2001; M dell’11 set. 2001, 407, PGC 2001/2002, 434
+7) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
+Suraua; vedi nota per Camuns
+8) Flond e Surcuolm aggregati a formare il Comune di Mundaun; DGC del 9
+dicembre 2008; M del 19 agosto 2008, 547; PGC 2008/2009, 426; entrata in
+vigore il 1° gennaio 2009
+9) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
+Suraua; vedi nota per Camuns
+10) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
+Suraua; vedi nota per Camuns
+11) CSC 175.050
+
+6
+
+01.02.2012
+
+Legge sulla suddivisione del Cantone dei Grigioni in distretti e circoli
+
+110.200
+
 La determinazione e la modifica dei confini comunali e di circolo fa pure
 stato per il distretto.
 3
 Modifiche nella composizione dei distretti possono avvenire soltanto
 tramite una revisione della presente legge.
+2
+
 Art. 3
 I distretti sono autorizzati a designare, tramite votazione popolare, il Capoluogo del
 proprio capoluogo. Se almeno il 10 per cento di tutti i comuni facenti distretto
@@ -384,21 +415,6 @@ diritto finora
 legge del 1o aprile 1851.
 vigente
 
-1) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
-
-Suraua; DGC del 27 nov. 2001; M dell’11 set. 2001, 407, PGC 2001/2002, 434
-2) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
-
-Suraua; vedi nota per Camuns
-3) Flond e Surcuolm aggregati a formare il Comune di Mundaun; DGC del 9
-
-dicembre 2008; M del 19 agosto 2008, 547; PGC 2008/2009, 426; entrata in
-vigore il 1° gennaio 2009
-4) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
-Suraua; vedi nota per Camuns
-5) Camuns, Surcasti, Tersnaus e Uors-Peiden aggregati a formare il Comune di
-Suraua; vedi nota per Camuns
-6) CSC 175.050
-1.7.2011
+01.02.2012
 
 7
