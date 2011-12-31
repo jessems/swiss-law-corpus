@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "812.1"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2011-03-01"
-source: "https://zh.odat.ch/cc/812.1-072.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/812.1-077.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21946"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -213,7 +213,7 @@ Rechnungen, die Heilmittel betreffen, müssen zwei Jahre im Detailhandelsgeschä
 
 <sup>1</sup> Ärztinnen und Ärzte, die eine Privatapotheke führen wollen, benötigen eine Detailhandelsbewilligung der Kantonalen Heilmittelkontrolle. Die Bewilligung wird auf Gesuch hin praxisberechtigten Personen, ambulanten ärztlichen Institutionen und Polikliniken erteilt.
 
-<sup>2</sup> Bei Verlegung der Praxis in eine andere Gemeinde erlischt die Bewilligung.
+<sup>2</sup> Bei Verlegung der Praxis in eine andere Gemeinde erlischt die Bewilligung.[^15] \*
 
 ###### § 26 b. Bewilligung für Zahnärztinnen und Zahnärzte
 
@@ -233,7 +233,7 @@ Arzneimittel sind unter der Aufsicht und Verantwortung von Ärztinnen, Ärzten, 
 
 <sup>2</sup> Wer eine Tierspitalapotheke führen will, benötigt eine Detailhandelsbewilligung des Veterinäramtes.
 
-<sup>3</sup> Die Bewilligung wird erteilt, wenn die Apotheke durch eine Person geführt wird, die Inhaberin oder Inhaber eines eidgenössischen oder eidgenössisch anerkannten ausländischen Apothekerdiploms ist. Werden Arzneimittel nicht selber hergestellt oder nicht direkt an Patientinnen oder Patienten bzw. Tierhalterinnen oder Tierhalter abgegeben, so kann die Apotheke durch eine Inhaberin oder einen Inhaber eines eidgenössischen oder eidgenössisch anerkannten ausländischen Arzt- bzw. Tierarztdiploms geführt werden.
+<sup>3</sup> Die Bewilligung wird erteilt, wenn die Apotheke durch eine Person geführt wird, die Inhaberin oder Inhaber eines eidgenössischen oder eidgenössisch anerkannten ausländischen Apothekerdiploms ist. Werden Arzneimittel nicht selber hergestellt oder nicht direkt an Patientinnen oder Patienten bzw. Tierhalterinnen oder Tierhalter abgegeben, so kann die Apotheke durch eine Inhaberin oder einen Inhaber eines eidgenössischen oder eidgenössisch anerkannten ausländischen Arzt- bzw. Tierarztdiploms geführt werden. \* Das Verwaltungsgericht hat eine Beschwerde gegen die Inkraftsetzung von § 25 a des Gesundheitsgesetzes gemäss Medikamenten-Initiative abgewiesen und das Inkrafttreten neu auf 1. Mai 2012 festgelegt ( VB.2011.00722 vom 17. Januar 2012). Das Bundesgericht hat die dagegen erhobene Beschwerde mit Urteil 2C_158/2012 vom 20. April 2012 abgewiesen.
 
 <sup>4</sup> Wird die Apotheke in einem Spital oder Heim durch eine Ärztin oder einen Arzt, in einem Tierspital durch eine Tierärztin oder einen Tierarzt geführt, ist periodisch eine Person mit eidgenössischem oder eidgenössisch anerkanntem ausländischen Apothekerdiplom konsiliarisch beizuziehen. Gleiches gilt im Fall von Abs. 1 Satz 2.
 
@@ -243,11 +243,11 @@ Arzneimittel sind unter der Aufsicht und Verantwortung von Ärztinnen, Ärzten, 
 
 Drogerien sind Ladengeschäfte, die Arzneimittel der Abgabekategorien D und E, Medizinprodukte, Chemikalien und weitere Drogeriewaren verkaufen.
 
-§§ 31 und 32.[^15]
+§§ 31 und 32.[^16]
 
 ###### § 33 Meldepflicht
 
-<sup>1</sup> . . .[^15]
+<sup>1</sup> . . .[^16]
 
 <sup>2</sup> Bei Drogerien mit Betriebsbewilligung im Sinne von § 35 lit. g GesG meldet die Person nach § 36 Abs. 1 lit. d GesG[^5] der Kantonalen Heilmittelkontrolle Eröffnung, Verlegung, Namenswechsel und Aufgabe der Drogerie sowie Mitgliederwechsel in der gesamtverantwortlichen Leitung.
 
@@ -269,7 +269,7 @@ Drogerien sind Ladengeschäfte, die Arzneimittel der Abgabekategorien D und E, M
 - b. klinische Versuche der Transplantation menschlicher Organe, Gewebe oder Zellen,
 - c. Forschungsprojekte mit embryonalen Stammzellen.
 
-<sup>2</sup> Für die übrigen medizinischen Forschungsuntersuchungen ist das Patientinnen- und Patientengesetz vom 5. April 2004[^16] massgebend.
+<sup>2</sup> Für die übrigen medizinischen Forschungsuntersuchungen ist das Patientinnen- und Patientengesetz vom 5. April 2004[^17] massgebend.
 
 ###### § 36 b. Beurteilungen
 
@@ -277,7 +277,7 @@ Die Gesundheitsdirektion kann die Kantonale Ethikkommission mit der Beurteilung 
 
 ###### § 37 Wahl und Zusammensetzung
 
-<sup>1</sup> Der Regierungsrat wählt die aus sechs bis fünfzehn Mitgliedern bestehende Kantonale Ethikkommission. Ihre Zusammensetzung richtet sich nach den Bestimmungen der Verordnung über klinische Versuche mit Heilmitteln vom 17. Oktober 2001[^17].
+<sup>1</sup> Der Regierungsrat wählt die aus sechs bis fünfzehn Mitgliedern bestehende Kantonale Ethikkommission. Ihre Zusammensetzung richtet sich nach den Bestimmungen der Verordnung über klinische Versuche mit Heilmitteln vom 17. Oktober 2001[^18].
 
 <sup>2</sup> Die Kantonale Ethikkommission kann Aufgaben an nach Spitälern oder Disziplinen zusammengesetzte Unterkommissionen delegieren. Die Gesundheitsdirektion wählt die Mitglieder der Unterkommissionen auf Vorschlag der Kantonalen Ethikkommission.
 
@@ -337,7 +337,7 @@ Die Kantonale Ethikkommission erlässt für sich und ihre Unterkommissionen ein 
 
 <sup>3</sup> Die Wareninhaberin oder der Wareninhaber kann in Fällen gemäss Abs. 2 lit. e verlangen, dass ihr oder ihm für entnommene Proben eine Quittung ausgestellt wird.
 
-###### § 43[^18] Gebühren
+###### § 43[^19] Gebühren
 
 <sup>1</sup> Die Gesundheitsdirektion erlässt eine Gebührenordnung für das Heilmittelwesen.
 
@@ -377,7 +377,8 @@ Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 [^12]: SR 812.121.1.
 [^13]: SR 832.10.
 [^14]: SR 817.024.1.
-[^15]: Aufgehoben durch RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910). In Kraft seit 1. März 2011.
-[^16]: LS 813.13.
-[^17]: SR 812.214.2.
-[^18]: Fassung gemäss RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910). In Kraft seit 1. März 2011.
+[^15]: Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 883; ABl 2011, 2950). Noch nicht in Kraft.
+[^16]: Aufgehoben durch RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910). In Kraft seit 1. März 2011.
+[^17]: LS 813.13.
+[^18]: SR 812.214.2.
+[^19]: Fassung gemäss RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910). In Kraft seit 1. März 2011.
