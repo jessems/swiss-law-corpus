@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Verordnung des VBS vom 28. November 2003 über die Organisation der Armee (VOA-VBS)"
 short: "VOA-VBS"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS
 513.111
 
 (VOA-VBS)
-vom 28. November 2003 (Stand am 1. Januar 2011)
+vom 28. November 2003 (Stand am 1. Januar 2012)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
 gestützt auf Artikel 9 Absatz 2 der Verordnung der Bundesversammlung
@@ -87,7 +87,9 @@ Organisation der Armee
 
 Vollzug
 
-Der Chef der Armee vollzieht diese Verordnung.
+1 Der Chef der Armee vollzieht diese Verordnung.
+2 Er legt die Signatur der Truppenkörper und Formationen fest.4
+
 Art. 5
 
 Aufhebung bisherigen Rechts
@@ -95,12 +97,12 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-die Verordnung des VBS vom 19. Dezember 19944 über die Organisation
+die Verordnung des VBS vom 19. Dezember 19945 über die Organisation
 der Armee;
 
 b.
 
-die Verordnung des VBS vom 9. Dezember 19945 über den Armeestab.
+die Verordnung des VBS vom 9. Dezember 19946 über den Armeestab.
 
 Art. 6
 
@@ -110,9 +112,12 @@ Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
 4
 5
+6
 
 2
 
+Eingefügt durch Ziff. I der V des VBS vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6197).
 [AS 1995 727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861, 2001 3334,
 2002 892 Art. 24 Abs. 2 Ziff. 2]
 In der AS nicht veröffentlicht.
@@ -120,18 +125,18 @@ In der AS nicht veröffentlicht.
 Verordnung des VBS
 
 513.111
-Anhänge 1 und 26
+Anhänge 1 und 27
 (Art. 1 und 2)
-Anhang 37
+Anhang 38
 (Art. 3)
 
-6
 7
+8
 
-Diese Anhänge und ihre Änd. werden in der AS nicht veröffentlicht
-(siehe AS 2004 5385, 2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103).
-Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht
-(siehe AS 2004 5385).
+Diese Anhänge und ihre Änd. werden in der AS nicht veröffentlicht (siehe AS 2004 5385,
+2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103, 2011 6197).
+Dieser Anhang und seine Änd. werden in der AS nicht veröffentlicht (siehe
+AS 2004 5385, 2011 6197).
 
 3
 

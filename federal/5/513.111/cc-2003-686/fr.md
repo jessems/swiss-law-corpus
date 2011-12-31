@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Ordonnance du DDPS du 28 novembre 2003 sur l'organisation de l'armée (OOA-DDPS)"
 short: "OOA-DDPS"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’organisation de l’armée
 513.111
 
 (OOA-DDPS)
-du 28 novembre 2003 (Etat le 1er janvier 2011)
+du 28 novembre 2003 (Etat le 1er janvier 2012)
 
 Le Département fédéral de la défense, de la protection de la population et
 des sports,
@@ -77,8 +77,8 @@ RS 513.1
 2
 RS 513.11
 3
-Abrogée par le ch. I de l'O du DDPS du 1er déc. 2008, avec effet au 1er janv. 2009 (RO
-2008 6451).
+Abrogée par le ch. I de l’O du DDPS du 1er déc. 2008, avec effet au 1er janv. 2009
+(RO 2008 6451).
 
 1
 
@@ -89,7 +89,9 @@ Organisation de l'armée
 
 Exécution
 
-Le chef de l’armée est chargé de l’exécution de la présente ordonnance.
+1 Le chef de l’armée est chargé de l’exécution de la présente ordonnance.
+2 Il fixe la signature des corps de troupe et des formations.4
+
 Art. 5
 
 Abrogation du droit en vigueur
@@ -97,12 +99,12 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du DDPS du 19 décembre 1994 sur l’organisation de l’armée4;
+l’ordonnance du DDPS du 19 décembre 1994 sur l’organisation de l’armée5;
 
 b.
 
 l’ordonnance du DDPS du 9 décembre 1994 concernant l’état-major de
-l’armée5.
+l’armée6.
 
 Art. 6
 
@@ -112,9 +114,12 @@ La présente ordonnance entre en vigueur le 1er janvier 2004.
 
 4
 5
+6
 
 2
 
+Introduit par le ch. I de l’O du DDPS du 5 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6197).
 [RO 1995 727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861, 2001 3334,
 2002 892 art. 24 al. 2 ch. 2]
 Non publiée au RO.
@@ -122,17 +127,17 @@ Non publiée au RO.
 Ordonnance du DDPS
 
 513.111
-Appendices 1 et 26
+Appendices 1 et 27
 (art. 1 et 2)
-Appendice 37
+Appendice 38
 (art. 3)
 
-6
 7
+8
 
-Ces appendices et leurs modifications ne sont pas publiés dans le RO
-(voir RO 2004 5385, 2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103).
-Cet appendice et ses modifications ne sont pas publiés dans le RO (voir RO 2004 5385).
+Ces appendices et leurs mod. ne sont pas publiés au RO (voir RO 2004 5385, 2005 5445,
+2007 81 5255, 2008 6451, 2009 6501, 2010 6103 et 2011 6197).
+Cet appendice et ses mod. ne sont pas publiés au RO (voir RO 2004 5385 et 2011 6197).
 
 3
 

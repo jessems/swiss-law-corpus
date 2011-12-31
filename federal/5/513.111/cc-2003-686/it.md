@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/686"
 title: "Ordinanza del DDPS del 28 novembre 2003 sull'organizzazione dell'esercito (OOE-DDPS)"
 short: "OOE-DDPS"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/686/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-686-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.111
 
 (OOE-DDPS)
-del 28 novembre 2003 (Stato 1° gennaio 2011)
+del 28 novembre 2003 (Stato 1° gennaio 2012)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e
 dello sport,
@@ -73,33 +73,37 @@ Art. 4
 
 Esecuzione
 
-Il capo dell’esercito è incaricato dell’esecuzione della presente ordinanza.
+1 Il capo dell’esercito è incaricato dell’esecuzione della presente ordinanza.
+
 RU 2003 4737
 1
 RS 513.1
 2
 RS 513.11
 3
-Abrogata dal n. I dell'O del DDPS del 1° dic. 2008, in vigore dal 1° gen. 2009
+Abrogata dal n. I dell'O del DDPS del 1° dic. 2008, con effetto dal 1° gen. 2009
 (RU 2008 6451).
 
 1
 
 513.111
-Art. 5
 
 Organizzazione dell'esercito
+
+2 Stabilisce i segni convenzionali dei corpi di truppa e delle formazioni.4
+
+Art. 5
 
 Diritto previgente: abrogazione
 
 Sono abrogate:
 a.
 
-l’ordinanza del DDPS del 19 dicembre 19944 sull’organizzazione dell’esercito;
+l’ordinanza del DDPS del 19 dicembre 19945 sull’organizzazione dell’esercito;
 
 b.
 
-l’ordinanza del DDPS del 9 dicembre 19945 sullo stato maggiore dell’esercito.
+l’ordinanza del DDPS del 9 dicembre 19946 sullo stato maggiore dell’esercito.
 
 Art. 6
 
@@ -109,23 +113,26 @@ La presente ordinanza entra in vigore il 1° gennaio 2004.
 
 4
 5
+6
 
 2
 
+Introdotto dal n. I dell’O del DDPS del 5 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6197).
 [RU 1995 727, 1996 248, 1997 150 719 2830, 1999 886, 2000 92 2861, 2001 3334,
 2002 892 art. 24 cpv. 2 n. 2]
 Non pubblicata nella RU.
 
-Ordinanza del DDPS
+O del DDPS
 
 513.111
-Appendici 1 e 26
+Appendici 1 e 27
 (art. 1, 2)
 
-6
+7
 
-Le appendici e le loro modifiche non sono pubblicate nella RU
-(vedi RU 2004 5385, 2005 5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103).
+Le appendici e le loro modifiche non sono pubblicate nella RU (vedi RU 2004 5385, 2005
+5445, 2007 81 5255, 2008 6451, 2009 6501, 2010 6103, 2011 6197).
 
 3
 
@@ -133,11 +140,12 @@ Le appendici e le loro modifiche non sono pubblicate nella RU
 
 Organizzazione dell'esercito
 
-Appendice 37
+Appendice 38
 (art. 3)
 
-7
+8
 
 4
 
-L’appendice e le sue modifiche non sono pubblicate nella RU (vedi RU 2004 5385).
+L’appendice e le sue modifiche non sono pubblicate nella RU (vedi RU 2004 5385,
+2011 6197).
