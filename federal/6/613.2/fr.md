@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/225"
 title: "Loi fédérale du 3 octobre 2003 sur la péréquation financière et la compensation des charges (PFCC)"
 short: "PFCC"
 lang: "fr"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20080101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20080101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/225/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-225-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ la compensation des charges
 613.2
 
 (PFCC)
-du 3 octobre 2003 (Etat le 1er janvier 2008)
+du 3 octobre 2003 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 47, 48, 50 et 135 de la Constitution1,
@@ -153,7 +153,7 @@ cantons sur le plan international.
 
 RS 642.11
 
-Et compensation des charges
+Compensation des charges
 
 613.2
 
@@ -263,6 +263,44 @@ deuxième, la troisième et la quatrième année.
 
 minée.
 
+Section 3a4 Correction rétroactive des paiements compensatoires
+Art. 9a
+1 Le Conseil fédéral corrige de manière rétroactive les paiements erronés dans le
+
+domaine de la péréquation des ressources ou de la compensation des charges si
+l’erreur:
+a.
+
+provient d’une saisie, d’une transmission ou d’un traitement incorrects des
+données, et
+
+b.
+
+engendre pour un canton au moins des conséquences financières importantes.
+
+2 Le Conseil fédéral corrige les erreurs au plus tard lorsque les chiffres de l’année de
+
+calcul concernée par l’erreur sont utilisés pour la dernière fois dans le calcul des
+paiements compensatoires.
+3 Il définit chaque année l’importance financière au sens de l’al. 1, let. b. Il se fonde
+
+à cet effet sur le potentiel de ressources moyen par habitant de la Suisse.
+4 Si les conditions nécessaires à une correction sont remplies, les paiements compen-
+
+satoires sont adaptés dans les meilleurs délais. Au besoin, l’adaptation peut être
+étalée sur plusieurs années.
+
+4
+
+4
+
+Introduite par le ch. I de la LF du 17 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5633; FF 2010 7861).
+
+Compensation des charges
+
+613.2
+
 Section 4
 Collaboration intercantonale assortie d’une compensation des charges
 Art. 10
@@ -283,9 +321,6 @@ Buts
 
 La collaboration intercantonale assortie d’une compensation des charges vise les
 buts suivants:
-
-4
-
 a.
 
 garantir une offre minimale de services à la collectivité;
@@ -300,11 +335,7 @@ compenser de manière équitable les coûts des services profitant à plusieurs
 cantons en assurant aux cantons concernés une participation adéquate aux
 décisions et à la mise en œuvre.
 
-Et compensation des charges
-
 Art. 12
-
-613.2
 
 Principes de péréquation
 
@@ -344,6 +375,12 @@ la procédure intercantonale de règlement des différends applicable à tous le
 litiges liés à la collaboration intercantonale assortie d’une compensation des
 charges;
 
+5
+
+613.2
+
+Péréquation financière
+
 g.
 
 la mesure dans laquelle les principes de la collaboration intercantonale et de
@@ -378,13 +415,6 @@ les cantons ayant déjà adhéré.
 voir que l’Assemblée fédérale est habilitée à lever la force générale obligatoire par
 arrêté fédéral simple, lorsque, du fait des circonstances, elle ne se justifie plus, en
 particulier si:
-
-5
-
-613.2
-
-Péréquation financière
-
 a.
 
 au moins six cantons le demandent pour l’accord-cadre intercantonal;
@@ -418,7 +448,13 @@ la moitié des cantons parties à la convention intercantonale le demande.
 
 6 Les cantons ne peuvent demander la levée de l’obligation d’adhérer avant cinq ans.
 
+6
+
+Compensation des charges
+
 Art. 16
+
+613.2
 
 Voies de droit
 
@@ -441,13 +477,7 @@ les délais, les citoyens concernés peuvent faire valoir des droits fondés sur
 convention ou décision à condition que les dispositions matérielles qu’elle contient
 soient suffisamment claires et précises.
 
-6
-
-Et compensation des charges
-
 Section 5
-
-613.2
 
 Rapport sur l’évaluation de l’efficacité
 
@@ -476,11 +506,18 @@ rigueur pour les cantons à faible potentiel de ressources afin de leur facilite
 2 Le fonds est financé à raison de deux tiers par la Confédération et d’un tiers par les
 
 cantons.
+
+7
+
+613.2
+
+Péréquation financière
+
 3 L’Assemblée fédérale fixe, par arrêté fédéral soumis au référendum, le montant du
 
 fonds de compensation des cas de rigueur. Ce montant est fixé pour huit ans, puis
 diminue de 5 % par an. La participation de chaque canton est fixée en fonction du
-nombre de ses habitants.4
+nombre de ses habitants.5
 4 L’Assemblée fédérale décide par arrêté fédéral soumis au référendum la levée, to-
 
 tale ou partielle, de la compensation des cas de rigueur lorsque qu’il s’avère, sur la
@@ -501,21 +538,16 @@ née.
 
 l’art. 6, al. 3, a été atteint, les prestations du fonds de compensation des cas de
 rigueur sont prises en considération.
-4
-
-RO 2006 3299
-
-7
-
-613.2
-
-Péréquation financière
-
 Art. 20
 
 Droit en matière de subventions
 
 Dans les domaines où la nouvelle péréquation financière prévoit un allégement financier au profit de la Confédération:
+
+5
+
+8
+
 a.
 
 toute demande d’aide financière ou d’indemnité qui est déposée entre la date
@@ -531,6 +563,10 @@ n’ayant pas encore été mis en œuvre au moment de l’entrée en vigueur de 
 présente loi ne sont fournies que si le décompte final relatif au projet réalisé
 est présenté dans les trois ans suivant l’entrée en vigueur de la présente loi.
 
+RO 2006 3299
+
+Compensation des charges
+
 Section 7
 
 Dispositions finales
@@ -538,6 +574,8 @@ Dispositions finales
 Art. 21
 
 Exécution
+
+613.2
 
 Le Conseil fédéral édicte les dispositions d’exécution. Il consulte au préalable les
 cantons.
@@ -557,7 +595,7 @@ Art. 23
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 19 juin 1959 concernant la péréquation financière entre les cantons5 est abrogée.
+La loi fédérale du 19 juin 1959 concernant la péréquation financière entre les cantons6 est abrogée.
 Art. 24
 
 Référendum et entrée en vigueur
@@ -566,31 +604,22 @@ Référendum et entrée en vigueur
 2 Elle sera publiée dans la Feuille fédérale si le peuple et les cantons acceptent
 
 l’arrêté du 3 octobre 2003 concernant la réforme de la péréquation financière et la
-répartition des tâches entre la Confédération et les cantons6.
-
-5
-6
-
-8
-
-[RO 1959 961, 1967 1569, 1974 139, 1980 1791, 1985 1945, 1991 857 appendice ch. 12]
-FF 2002 2415
-
-Et compensation des charges
-
-613.2
-
+répartition des tâches entre la Confédération et les cantons7.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur en tenant compte de l’état de
 la collaboration intercantonale assortie d’une compensation des charges.
 
-Date de l’entrée en vigueur: 1er janvier 20087
-art. 20: 1er avril 20058
+Date de l’entrée en vigueur: 1er janvier 20088
+Art. 20: 1er avril 20059
 
+6
 7
 8
+9
 
+[RO 1959 961, 1967 1569, 1974 139, 1980 1791, 1985 1945, 1991 857 appendice ch. 12]
+FF 2002 2415
 O du 7 nov. 2007 (RO 2007 6821)
-ACF du 3 mars 2005 (RO 2005 1489 1637).
+ACF du 3 mars 2005 (RO 2005 1637).
 
 9
 
