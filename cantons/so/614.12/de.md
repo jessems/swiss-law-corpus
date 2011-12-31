@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/80515/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/80516/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.12
 Vollzugsverordnung zum Gesetz über die
 Staats- und Gemeindesteuern1)
-Vom 28. Januar 1986 (Stand 1. Januar 2011)
+Vom 28. Januar 1986 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 118 Absatz 2 und 264 Absatz 2 des Gesetzes über die
@@ -665,7 +665,7 @@ je Steuerpflichtigen bestätigt.
 3
 Steuerpflichtige, welche die ordnungsgemässe Steuererklärung nicht
 fristgerecht eingereicht haben, werden gemahnt. Je Mahnung wird eine
-Gebühr von 50 Franken erhoben.
+Gebühr von 60 Franken erhoben.*
 4
 Das Kantonale Steueramt bezieht die Gebühren für Fristerstreckungen
 und Mahnungen.*
@@ -824,8 +824,9 @@ Steuerpflicht im internationalen Verhältnis
 §§ 218 Abs. 3, 224 Abs. 4, 235 Abs. 3
 1
 Im internationalen Verhältnis besteht die Steuerpflicht auch, wenn im
-Kanton gelegenes Betriebsstättevermögen übergeht: für anderes im Kanton gelegenes bewegliches Vermögen besteht die Steuerpflicht, wenn dieses Vermögen nach Staatsvertrag dem Belegenheitsstaat zur Besteuerung
-zugewiesen wird.
+Kanton gelegenes Betriebsstättevermögen übergeht: für anderes im
+Kanton gelegenes bewegliches Vermögen besteht die Steuerpflicht, wenn
+dieses Vermögen nach Staatsvertrag dem Belegenheitsstaat zur Besteuerung zugewiesen wird.
 § 66*
 
 …
@@ -1025,7 +1026,7 @@ Diese Vollzugsverordnung tritt am 1. Januar 1986 in Kraft.
 19
 
 614.12
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 10.07.1990
 10.01.1995
@@ -1488,10 +1489,13 @@ Element
 § 71
 
 28.09.2010
+22.08.2011
 
 01.01.2011
+01.01.2012
 
 § 71 Abs. 1bis
+§ 52 Abs. 3
 
 22
 
@@ -1503,12 +1507,13 @@ eingefügt
 Sachüberschrift
 geändert
 eingefügt
+geändert
 
 GS Fundstelle
--
+GS 2011, 39
 
 614.12
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 §1
 § 2 Abs. 2
@@ -1790,6 +1795,7 @@ Inkrafttreten
 § 51 Abs. 3
 § 52
 § 52 Abs. 1
+§ 52 Abs. 3
 § 52 Abs. 4
 § 52 Abs. 5
 § 53
@@ -1820,6 +1826,7 @@ Inkrafttreten
 11.01.2005
 19.10.1998
 11.01.2005
+22.08.2011
 11.01.2005
 11.01.2005
 11.01.2005
@@ -1850,6 +1857,7 @@ Inkrafttreten
 01.01.2006
 01.01.1999
 01.01.2006
+01.01.2012
 01.01.2006
 01.01.2006
 01.01.2006
@@ -1863,7 +1871,6 @@ Inkrafttreten
 § 66
 § 69 Abs. 2
 § 70
-§ 71
 
 22.08.2000
 10.01.1995
@@ -1873,7 +1880,6 @@ Inkrafttreten
 10.01.1995
 22.08.2000
 22.08.2000
-28.09.2010
 
 01.01.2001
 01.01.1995
@@ -1883,7 +1889,6 @@ Inkrafttreten
 01.01.1995
 01.01.2001
 01.01.2001
-01.01.2011
 
 24
 
@@ -1928,6 +1933,7 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 Sachüberschrift
 geändert
@@ -1939,26 +1945,31 @@ eingefügt
 aufgehoben
 geändert
 totalrevidiert
-Sachüberschrift
-geändert
 
 GS Fundstelle
+GS 2011, 39
 -
 
 614.12
 Element
+§ 71
+
+Beschluss
+28.09.2010
+
+Inkrafttreten
+01.01.2011
+
 § 71 Abs. 1
 § 71 Abs. 1bis
 § 71 Abs. 3
 § 72
 
-Beschluss
 29.10.2007
 28.09.2010
 10.01.1995
 22.08.2000
 
-Inkrafttreten
 01.01.2008
 01.01.2011
 01.01.1995
@@ -1974,6 +1985,8 @@ Inkrafttreten
 01.01.2001
 
 Änderung
+Sachüberschrift
+geändert
 aufgehoben
 eingefügt
 eingefügt
