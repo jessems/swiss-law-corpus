@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "855.1"
 title: "Pflegegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/127662/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/127666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22783"
 format: "pdf"
 ---
@@ -32,16 +32,15 @@ Gemeinde
 heitswesen zuständige Direktion des Regierungsrates.
 2 Gemeinde im Sinne dieses Gesetzes ist die Gemeinde, in der die
 Leistungsbezügerin oder der Leistungsbezüger zivilrechtlichen Wohnsitz hat. § 9 Abs. 5 bleibt vorbehalten.
-§ 3. Der Regierungsrat legt den nach dem Bundesgesetz vom KVG-Finanzie18. März 1994 über die Krankenversicherung (KVG)7 für alle Kantons- rungsanteil der
-einwohnerinnen und -einwohner geltenden Anteil der öffentlichen öffentlichen
-Hand
-Hand an den Vergütungen für Leistungen der Akut- und Übergangspflege fest.
+§ 3.11 Der Regierungsrat legt den nach dem Bundesgesetz vom KVG-Finanzie18. März 1994 über die Krankenversicherung (KVG)7 für alle Kantons- rungsanteil der
+einwohnerinnen und -einwohner geltenden Anteil der Gemeinden an Gemeinden
+den Vergütungen für Leistungen der Akut- und Übergangspflege fest.
 § 4. 1 Der Regierungsrat erlässt gestützt auf das KVG7 eine Pflege- Pflegeheimliste
 heimliste.
 2 Er kann die Zuständigkeit zur Aktualisierung der Liste an die
 Direktion delegieren.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 1
 
@@ -111,19 +110,16 @@ höchstzulässigen Umfangs den Leistungsbezügerinnen und -bezügern
 entsprechende Kostenbeteiligung erhoben.
 3 Die Gemeinden können diese Kostenbeteiligung ganz oder teilweise übernehmen.
 4 Die restlichen Kosten sind bei Leistungserbringern gemäss § 5
-Abs. 1 von der Gemeinde zu tragen. Der Kanton leistet daran pauschalierte Kostenanteile gemäss §§ 16 und 17.
+Abs. 1 von der Gemeinde zu tragen.11
 5 Bei Pflegeleistungen von Pflegeheimen sind die Gemeindebeiträge
 von der Gemeinde zu leisten, in der die pflegebedürftige Person vor
 dem Eintritt in das Pflegeheim ihren zivilrechtlichen Wohnsitz hatte.
 Der Aufenthalt in einem Pflegeheim begründet keine neue Zuständigkeit.
 
-§ 10. 1 Die gemäss KVG7 zu vergütenden Pauschalen für Leistun- b. Akut- und
-gen der Akut- und Übergangspflege werden anteilsmässig nach § 3 Übergangspflege
-vom Krankenversicherer und der öffentlichen Hand übernommen.
-2 Die Gemeinde entrichtet den gesamten Anteil der öffentlichen
-Hand direkt dem Leistungserbringer.
-3 Der Kanton leistet den Gemeinden Kostenanteile an ihre Beiträge
-nach Massgabe der Staatsbeitragssätze gemäss § 19.
+§ 10.11 1 Die gemäss KVG7 zu vergütenden Pauschalen für Leis- b. Akut- und
+tungen der Akut- und Übergangspflege werden anteilsmässig nach § 3 Übergangspflege
+vom Krankenversicherer und der Gemeinde übernommen.
+2 Die Gemeinde entrichtet ihren Anteil direkt dem Leistungserbringer.
 § 11. Die Kosten weiterer Pflichtleistungen gehen im von der Bun- c. Weitere
 desgesetzgebung über die Sozialversicherung vorgeschriebenen Um- Pflichtleistungen
 fang zulasten der Versicherer.
@@ -137,7 +133,8 @@ die Einhaltung dieser Vorgabe in der Jahresrechnung aus.
 § 13. 1 Die ambulanten Leistungserbringer gemäss § 5 Abs. 1 ver- b. Nichtpflegerirechnen den Leistungsbezügerinnen und -bezügern insgesamt höchs- sche Spitextens die Hälfte des anrechenbaren Aufwandes ihrer Organisation für Leistungen
 nichtpflegerische Spitex-Leistungen gemäss § 5 Abs. 2 lit. d. Sie weisen
 die Einhaltung dieser Vorgabe in der Jahresrechnung aus.
-1. 1. 11 - 71
+
+1. 1. 12 - 75
 
 3
 
@@ -146,8 +143,7 @@ die Einhaltung dieser Vorgabe in der Jahresrechnung aus.
 Pflegegesetz
 
 2 Die Gemeinden können die Kostenbeteiligung der Leistungsbezügerinnen und -bezüger nach Massgabe deren wirtschaftlicher Leistungsfähigkeit ganz oder teilweise übernehmen.
-3 Die restlichen Kosten gehen zulasten der Gemeinde. Der Kanton
-leistet den Gemeinden pauschalierte Kostenanteile gemäss § 18 Abs. 1.
+3 Die restlichen Kosten gehen zulasten der Gemeinde.11
 4 Nichtpflegerische Spitex-Leistungen, die nicht von Leistungserbringern gemäss § 5 Abs. 1 erbracht werden, gehen vollumfänglich
 zulasten der Leistungsbezügerinnen und -bezüger.
 
@@ -165,54 +161,42 @@ Gemeinde
 betriebenen
 oder beauftragten Leistungserbringers
 
-§ 15. 1 Wählt eine Person ein nicht von der Gemeinde betriebenes
-oder beauftragtes Pflegeheim, das auf einer kantonalen Pflegeheimliste aufgeführt ist, leistet die Gemeinde einen pro Tag und Pflegebedarfsstufe pauschalierten Beitrag an die ungedeckten Kosten der
+§ 15.11 1 Wählt eine Person ein nicht von der Gemeinde betriebenes oder beauftragtes Pflegeheim, das auf einer kantonalen Pflegeheimliste aufgeführt ist, leistet die Gemeinde einen pro Tag und Pflegebedarfsstufe pauschalierten Beitrag an die ungedeckten Kosten der
 Pflegeleistungen.
 2 Wählt eine Person einen nicht von der Gemeinde betriebenen
 oder beauftragten ambulanten Leistungserbringer, leistet die Gemeinde
 einen pro Pflegestunde pauschalierten Beitrag an die ungedeckten Kosten der Pflegeleistungen.
-3 Die Beiträge entsprechen dem Anteil der öffentlichen Hand an
-den Pflegekosten des gewählten Leistungserbringers, höchstens aber
-dem gemäss §§ 16 und 17 festgelegten Normdefizit für innerkantonale
-Leistungserbringer.
-4 Der Kanton leistet den Gemeinden Kostenanteile an ihre Beiträge nach Massgabe der Staatsbeitragssätze gemäss § 19.
+3 Die Beiträge entsprechen dem Anteil der Gemeinde an den Pflegekosten des gewählten Leistungserbringers, höchstens aber dem gemäss
+§§ 16 und 17 festgelegten Normdefizit für innerkantonale Leistungserbringer.
 
-C. Staatsbeiträge
-Kostenanteile
+C. Normdefizit11
+Normdefizit
 a. Pflegeleistungen von
 Pflegeheimen
 
-§ 16. 1 Die Höhe der pauschalierten Kostenanteile des Kantons
-für die Pflegeleistungen eines Pflegeheimes ergibt sich aus der Multiplikation folgender Faktoren:
-a. Zahl der im Beitragsjahr vom Pflegeheim verrechneten Pflegetage
-pro Pflegebedarfsstufe,
-b. Normdefizit pro Pflegetag, unterschieden nach Pflegebedarfsstufen,
-c. Staatsbeitragssatz gemäss § 19 Abs. 1 lit. a.
-
-4
-
-Pflegegesetz
-
-855.1
-
+§ 16. 1 Das Normdefizit für Pflegeleistungen eines Pflegeheimes
+wird pro Pflegetag und Pflegebedarfsstufe festgelegt.11
 2 Das Normdefizit entspricht dem anrechenbaren Aufwand bei
 wirtschaftlicher Leistungserbringung, abzüglich der Beiträge der Sozialversicherer sowie der Leistungsbezügerinnen und -bezüger im Bereich
 der Pflegeleistungen gemäss § 9 Abs. 1 und 2. Als wirtschaftliche Leistungserbringung gilt der Aufwand des teuersten jener Pflegeheime, die
 zusammen 50% aller Pflegeleistungen am kostengünstigsten erbringen.
 3 Die Direktion kann Vorschriften über die Anrechnung von Aufwendungen und Erträgen sowie die wirtschaftliche Leistungserbringung
 erlassen.
+4
+
+Pflegegesetz
+
+855.1
+
 4 Die Direktion kann zur Ermittlung des Normdefizits eine repräsentative Stichprobe von Pflegeheimen heranziehen. Das Normdefizit
 wird jährlich für das kommende Beitragsjahr auf der Grundlage des
 vorangehenden Rechnungsjahres festgelegt.
 
-§ 17. 1 Die Höhe der pauschalierten Kostenanteile des Kantons b. Pflegefür Pflegeleistungen eines ambulanten Leistungserbringers ergibt sich leistungen von
+§ 17. 1 Das Normdefizit für Pflegeleistungen eines ambulanten b. PflegeLeistungserbringers wird pro Leistungsstunde und Leistungsbereich leistungen von
 ambulanten
-aus der Multiplikation folgender Faktoren:
-Leistungsa. Zahl der im Beitragsjahr vom ambulanten Leistungserbringer ver- erbringern
-rechneten Leistungsstunden pro Leistungsbereich,
-b. Normdefizit pro Leistungsstunde, unterschieden nach Leistungsbereich,
-c. Staatsbeitragssatz gemäss § 19 Abs. 1 lit. b.
-2 § 16 Abs. 2–4 gelten sinngemäss.
+festgelegt.11
+Leistungs2 § 16 Abs. 2–4 gelten sinngemäss.
+erbringern
 3 Die Direktion legt den anrechenbaren Aufwand für ambulante
 Leistungserbringer differenziert nach den Leistungsbereichen gemäss
 Krankenpflege-Leistungsverordnung vom 29. September 1995 (KLV)9
@@ -220,42 +204,10 @@ separat fest für:
 a. Spitex-Institutionen gemäss § 5 Abs. 1,
 b. andere nach Krankenversicherungsgesetz7 zugelassene Spitex-Institutionen,
 c. selbstständig tätige Pflegefachpersonen.
-§ 18. 1 Die Höhe der pauschalierten Kostenanteile des Kantons für c. Nichtpflegerinichtpflegerische Spitex-Leistungen von Spitex-Institutionen gemäss sche SpitexLeistungen
-§ 5 Abs. 1 ergibt sich aus der Multiplikation folgender Faktoren:
-a. Zahl der im Beitragsjahr verrechneten Leistungsstunden,
-b. Normbeitrag pro Leistungsstunde,
-c. Staatsbeitragssatz gemäss § 19 Abs. 1 lit. b.
-
-1. 1. 11 - 71
-
-5
-
-855.1
-
-Pflegegesetz
-
-2 Der Normbeitrag entspricht dem anrechenbaren Aufwand bei
-wirtschaftlicher Leistungserbringung, abzüglich der höchstzulässigen
-durchschnittlichen Kostenbeteiligung der Leistungsbezügerinnen und
--bezüger gemäss § 13 Abs. 1.
-3 § 16 Abs. 2 Satz 2, Abs. 3 und Abs. 4 gelten sinngemäss.
-
-Staatsbeitragssatz
-
-§ 19. 1 Der Staatsbeitragssatz ist nach den Finanzkraftindizes der
-Gemeinden abgestuft und beträgt
-a. für Pflegeleistungen von Pflegeheimen zwischen 3 und 50%,
-b. für Leistungen von ambulanten Leistungserbringern zwischen 25
-und 50%.
-2 Er wird vom Regierungsrat in einer Verordnung festgesetzt.
-3 Die Direktion kann die Kostenanteile reduzieren, wenn sich ein
-Pflegeheim oder eine Spitex-Institution nicht angemessen an der
-Berufsbildung beteiligt.
+§§ 18 und 19.12
 
 4. Abschnitt: Weitere Bestimmungen
-Rechnungsstellung
-
-§ 20. 1 Die Pflegeheime weisen in den Leistungsabrechnungen für
+§ 20. 1 Die Pflegeheime weisen in den Leistungsabrechnungen für Rechnungsstellung
 die Leistungsbezügerinnen und -bezüger aus:
 a. Kosten für Pflegeleistungen und Leistungen der Akut- und Übergangspflege gemäss § 5 Abs. 2 lit. a und b unter Angabe der Pflegebedarfsstufe und unterteilt nach den Anteilen zulasten der Versicherer, der Leistungsbezügerin oder des Leistungsbezügers und
 der Gemeinde,
@@ -268,24 +220,34 @@ Abs. 1 lit. a sinngemäss.
 Leistungserbringer gemäss § 5 Abs. 1 in den Leistungsabrechnungen
 für die Leistungsbezügerinnen und -bezüger die Kostenanteile der Leistungsbezügerinnen und -bezüger und der Gemeinde aus.
 
+1. 1. 12 - 75
+
+5
+
+855.1
+
+Pflegegesetz
+
 Auszahlung der
 Beiträge
 
 § 21. 1 Die Gemeinde entrichtet ihre Beiträge direkt dem Leistungserbringer.
 2 Sie kann die Administration und Zahlungsabwicklung der Sozialversicherungsanstalt mittels Anschlussvereinbarung oder einer anderen geeigneten Stelle übertragen.
-6
 
-Pflegegesetz
+Rechnungslegung
 
-855.1
-
-§ 22. 1 Die Leistungserbringer führen eine Kostenrechnung. Diese Rechnungsrichtet sich für Pflegeheime nach der Verordnung vom 3. Juli 2002 über legung
+§ 22. 1 Die Leistungserbringer führen eine Kostenrechnung. Diese
+richtet sich für Pflegeheime nach der Verordnung vom 3. Juli 2002 über
 die Kostenermittlung und die Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung (VKL)8.
 2 Die Direktion kann für Pflegeheime ergänzend zur VKL8 und für
 ambulante Leistungserbringer Vorschriften zur einheitlichen Rechnungslegung erlassen oder Verbandsrichtlinien verbindlich erklären.
-§ 23. 1 Die Direktion kann bei den Pflegeheimen, den ambulan- Datenerhebung
-ten Leistungserbringern und den Gemeinden sämtliche betriebs- und und
-patientenbezogenen Daten und Unterlagen einsehen, erheben und -bearbeitung
+
+Datenerhebung
+und
+-bearbeitung
+
+§ 23. 1 Die Direktion kann bei den Pflegeheimen, den ambulanten Leistungserbringern und den Gemeinden sämtliche betriebs- und
+patientenbezogenen Daten und Unterlagen einsehen, erheben und
 bearbeiten, die für den Vollzug der Gesetzgebung benötigt werden. Sie
 kann insbesondere Daten zur Überprüfung der Kostenentwicklung,
 der Wirtschaftlichkeit sowie der Qualität, Angemessenheit und Zweckmässigkeit der Leistungen erheben. Sie kann Dritte mit der Datenerhebung beauftragen.
@@ -295,25 +257,20 @@ der Wirtschaftlichkeit sowie der Qualität, Angemessenheit und Zweckmässigkeit 
 Form veröffentlicht werden.
 
 5. Abschnitt: Schlussbestimmungen
-§ 24. Die nachstehenden Gesetze werden wie folgt geändert:
 Änderung bisherigen Rechts
-4
-10
-a. Gesundheitsgesetz vom 2. April 2007 : . . .
+
+§ 24. Die nachstehenden Gesetze werden wie folgt geändert:
+a. Gesundheitsgesetz vom 2. April 20074: . . .10
 b. Gesetz über das Gesundheitswesen vom 4. November 19624: . . .10
 c. Gesetz über die Zusatzleistungen zur eidgenössischen Alters-, Hinterlassenen- und Invalidenversicherung vom 7. Februar 19715: . . .10
 
-1. 1. 11 - 71
-
-7
-
-855.1
-Aufhebung bisherigen Rechts
+6
 
 Pflegegesetz
 
-§ 25. Das Gesetz über die Beitragsleistungen des Staates für
-Altersheime sowie Heime, Eingliederungsstätten und Werkstätten für
+855.1
+
+§ 25. Das Gesetz über die Beitragsleistungen des Staates für Aufhebung bisAltersheime sowie Heime, Eingliederungsstätten und Werkstätten für herigen Rechts
 Invalide vom 4. März 1973 wird aufgehoben.
 
 1
@@ -328,6 +285,12 @@ Inkrafttreten: 1. Januar 2011.
 8 SR 832.104.
 9 SR 832.112.31.
 10 Text siehe OS 65, 613.
+11 Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011
+(OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+12 Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011
+(OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
 2
 
-8
+1. 1. 12 - 75
+
+7
