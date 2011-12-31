@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947"
 title: "Ordinanza del 22 giugno 1994 sulla radioprotezione (ORaP)"
 short: "ORaP"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1947_1947_1947-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1947_1947_1947/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1947_1947_1947-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla radioprotezione
 814.501
 
 (ORaP)
-del 22 giugno 1994 (Stato 1° gennaio 2011)
+del 22 giugno 1994 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 capoverso 1 della legge federale del 22 marzo 19911
@@ -187,51 +187,63 @@ loro possibilità, rimangono a disposizione delle autorità di sorveglianza per 
 Art. 99
 
 Commissione federale della radioprotezione e della sorveglianza
-della radioattività
 
-1 La Commissione federale della radioprotezione e della sorveglianza della radio-
+1 La Commissione federale della radioprotezione e della sorveglianza della radioat-
 
-attività (CFR) è un organo consultivo del Consiglio federale, del Dipartimento
-federale dell’interno (DFI), del Dipartimento federale dell’ambiente, dei trasporti,
+tività (CFR) è un organo consultivo del Consiglio federale, del Dipartimento federale dell’interno (DFI), del Dipartimento federale dell’ambiente, dei trasporti,
 dell’energia e delle comunicazioni (DATEC), del Dipartimento federale della difesa,
 della protezione della popolazione e dello sport (DDPS), degli uffici interessati,
 come pure dell’Istituto nazionale svizzero di assicurazione contro gli infortuni
 (INSAI) per questioni inerenti alla radioprotezione.
-2 La CFR si pronuncia segnatamente in merito:
+2 La CFR ha i seguenti compiti:
 
 8
 9
 
 a.
 
-all’interpretazione e alla valutazione di raccomandazioni internazionali concernenti la radioprotezione, nel quadro della loro applicazione in Svizzera;
+informare periodicamente la popolazione sulla situazione della radioprotezione in Svizzera;
 
 b.
 
-all’elaborazione e allo sviluppo di principi unitari per l’applicazione delle
-prescrizioni relative alla radioprotezione;
+pronunciarsi segnatamente in merito a:
+1. l’interpretazione e la valutazione di raccomandazioni internazionali
+concernenti la radioprotezione, nel quadro della loro applicazione in
+Svizzera,
 
 Nuovo testo giusta il n. I dell’O del 17 nov. 1999, in vigore dal 1° gen. 2000
 (RU 2000 107).
-Nuovo testo giusta il n. I dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
-(RU 2000 2894).
+Nuovo testo giusta il n. I 2.7 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 
 3
 
 814.501
-c.
+2.
+3.
 
 Radioprotezione
 
-alla radioattività ambientale, ai risultati della sorveglianza, alla loro interpretazione e alle dosi di irradiazione che ne risultano per la popolazione.
+l’elaborazione e lo sviluppo di principi unitari per l’applicazione delle
+prescrizioni relative alla radioprotezione,
+la radioattività ambientale, i risultati della sorveglianza, l’interpretazione dei risultati e le dosi di irradiazione che ne risultano per la popolazione.
 
-3 La CFR informa periodicamente la popolazione sulla situazione della radioprote-
+3 Essa si compone di specialisti in campo scientifico e industriale.
+4 Il Consiglio federale, su proposta del DFI, ne nomina il presidente, il vicepresi-
 
-zione in Svizzera.
-4 La CFR è amministrativamente aggregata all’Ufficio federale della sanità pubblica
+dente e gli ulteriori membri.
+5 La CFR può proporre al DFI la nomina di supplenti e di nuovi membri.
+6 La CFR è amministrativamente aggregata all’Ufficio federale della sanità pubblica
 
 (UFSP).
-5 Il DFI emana il regolamento della CFR.
+7 Essa collabora con la Commissione federale per la protezione NBC (ComNBC), la
+
+Commissione per la sicurezza nucleare (CSN) e l’Organizzazione di intervento in
+caso di aumento della radioattività (OIR). Si tratta in particolare di svolgere compiti
+comuni nel campo della radioprotezione.
+8 Per l’esame di questioni specifiche, la CFR e i suoi comitati possono ricorrere a
+
+esperti esterni. La CFR può affidare mandati ai suoi membri o a esperti esterni.
 
 Capitolo 2:
 Competenze, periti, formazione e perfezionamento professionali
@@ -242,6 +254,8 @@ Art. 10
 mazione e di un perfezionamento in materia di radioprotezione in funzione della loro
 attività e responsabilità.
 2 La formazione deve garantire che queste persone:
+
+4
 
 a.
 
@@ -265,16 +279,16 @@ e.
 siano informate circa i rischi per la salute dovuti ad un’attività che implica
 l’utilizzo di radiazioni ionizzanti.
 
+Radioprotezione. O
+
+814.501
+
 Sezione 2: Competenze per le applicazioni mediche
 Art. 1110
 
 Applicazioni diagnostiche
 
 1 Sono considerati prova della necessaria competenza:
-
-10
-
-4
 
 a.
 
@@ -285,13 +299,6 @@ b.
 
 una formazione riconosciuta dall’UFSP con esame di tecnica radiologica e
 radioprotezione per le applicazioni diagnostiche con impianti a scopo chiropratico.
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-Radioprotezione. O
-
-814.501
 
 2 Per le applicazioni diagnostiche con dosi elevate giusta il capoverso 1 lettera a
 
@@ -338,17 +345,27 @@ una formazione in radioprotezione riconosciuta dall’UFSP .
 
 ta nell’ambito del perfezionamento giusta il capoverso 1 lettera b, l’UFSP può
 dispensare il medico da una formazione supplementare.
+
+10
+11
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+5
+
+814.501
 Art. 1312
+
+Radioprotezione
 
 Diagnostica e terapia mediante sorgenti radioattive non sigillate
 
 1 Sono considerati prova della necessaria competenza per l’applicazione con sorgenti
 
 radioattive non sigillate:
-
-11
-12
-
 a.
 
 il diploma federale di medicina o un diploma estero di medicina riconosciuto
@@ -366,17 +383,6 @@ d.
 
 una formazione in radioprotezione sull’applicazione medica di radionuclidi
 riconosciuta dall’UFSP.
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-5
-
-814.501
-
-Radioprotezione
 
 2 Se la materia delle formazioni giusta il capoverso 1 lettere c e d è già stata acquisi-
 
@@ -420,6 +426,25 @@ altro personale sanitario che effettua radiografie a scopo medico o che assolve 
 forme alla legge federale del 13 dicembre 200215 sulla formazione professionale, il
 relativo attestato professionale è considerato come prova della necessaria competenza.
 
+12
+13
+14
+15
+
+6
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+RS 412.10
+
+Radioprotezione. O
+
+814.501
+
 Sezione 3: Competenze per altre applicazioni
 Art. 16
 
@@ -434,24 +459,7 @@ dall’autorità di sorveglianza.
 2 L’autorità di sorveglianza può, nel caso concreto, dispensare dall’esame qualora i
 
 rischi legati allo svolgimento di un’attività siano esigui.
-
-13
-14
-15
-
-6
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-RS 412.10
-
-Radioprotezione. O
-
 Art. 17
-
-814.501
 
 Formazione delle organizzazioni di soccorso
 
@@ -481,6 +489,24 @@ di sorveglianza può dispensare la persona da una formazione supplementare.18
 4 L’autorità di sorveglianza può, nel caso concreto, dispensare dall’esame qualora i
 
 rischi legati allo svolgimento di un’attività siano esigui.
+
+16
+17
+18
+
+Nuovo testo giusta l’art. 10 n. 2 dell’O del 18 giu. 2008 sulla Commissione federale per la
+protezione NBC, in vigore dal 15 giu. 2008 (RU 2008 3153).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+7
+
+814.501
+
+Radioprotezione
+
 5 I medici-dentisti e i medici-dentisti abilitati a livello cantonale che dispongono di
 
 una delle formazioni di cui all’articolo 11 capoverso 3, sono considerati periti nel
@@ -495,26 +521,6 @@ Corsi di formazione e di perfezionamento
 1 Le autorità di sorveglianza e l’IPS organizzano, a seconda della richiesta, corsi di
 
 radioprotezione.
-
-16
-17
-18
-19
-
-Nuovo testo giusta l’art. 10 n. 2 dell’O del 18 giu. 2008 sulla Commissione federale per la
-protezione NBC, in vigore dal 15 giu. 2008 (RU 2008 3153).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
-
-7
-
-814.501
-
-Radioprotezione
-
 2 Nel quadro delle loro competenze, il DFI e il DATEC possono incaricare altri
 organismi o istituzioni di organizzare corsi di radioprotezione.20
 Art. 19a21
@@ -557,7 +563,23 @@ putati dalla data di nascita della stessa.
 
 rilascio delle licenze i dati di cui al capoverso 3 concernenti le persone che hanno
 concluso con successo i corsi di formazione e perfezionamento professionale.
+
+19
+20
+21
+
+8
+
+Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
+
+Radioprotezione. O
+
 Art. 20
+
+814.501
 
 Aiuti finanziari a terzi che organizzano corsi di formazione
 e di perfezionamento
@@ -572,22 +594,6 @@ dall’autorità di sorveglianza.
 
 aiuti finanziari sono calcolati in modo che, assieme agli ulteriori introiti
 dell’organizzatore dei corsi, non oltrepassino le spese che questi può documentare.
-
-20
-21
-22
-
-8
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
-Nuovo testo giusta il n. 22 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-
-Radioprotezione. O
-
-814.501
 
 Sezione 6:
 Delega al DFI e al DATEC; riconoscimento di una formazione
@@ -622,7 +628,21 @@ Art. 23
 Informazione e consenso del paziente
 
 Le prescrizioni del diritto federale concernenti la protezione dell’integrità fisica,
-della vita e della personalità, come pure le prescrizioni del diritto cantonale in materia di sanità pubblica si applicano all’informazione e al consenso del paziente
+della vita e della personalità, come pure le prescrizioni del diritto cantonale in mate22
+23
+
+Nuovo testo giusta il n. 22 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+9
+
+814.501
+
+Radioprotezione
+
+ria di sanità pubblica si applicano all’informazione e al consenso del paziente
 nell’ambito di applicazioni delle radiazioni programmate a scopo diagnostico o terapeutico.
 Art. 24
 
@@ -630,18 +650,7 @@ Protezione del paziente
 
 Il titolare della licenza deve assicurare che ogni impianto medico disponga dei
 dispositivi necessari alla protezione del paziente e che questi dispositivi vengano utilizzati.
-
-23
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-9
-
-814.501
 Art. 25
-
-Radioprotezione
 
 Registrazione
 
@@ -681,6 +690,18 @@ Esami fisiologici e farmacologici
 di esami fisiologici e farmacologici che non rientrano nel campo d’applicazione
 dell’ordinanza del 17 ottobre 200125 sulle sperimentazioni cliniche con agenti terapeutici (OClin), occorre l’autorizzazione dell’UFSP.
 2 L’autorizzazione non è necessaria se:
+24
+25
+
+10
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+RS 812.214.2
+
+Radioprotezione. O
+
+814.501
 
 a.
 
@@ -698,19 +719,6 @@ Svizzera.
 3 Con il consenso dell’UFSP, il valore limite per le persone sane che si sottopongono
 
 a esame può raggiungere i 5 mSv, purché la dose accumulata nei cinque anni precedenti, compreso l’anno in corso, sia inferiore a 5 mSv.
-24
-25
-
-10
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-RS 812.214.2
-
-Radioprotezione. O
-
-814.501
-
 4 La domanda per il rilascio della licenza deve essere corredata di:
 
 a.
@@ -754,28 +762,15 @@ Sperimentazioni cliniche con radiofarmaci
 1 Le sperimentazioni cliniche con radiofarmaci devono essere condotte conforme-
 
 mente all’OClin30.
-2 Per le persone sane la dose efficace non deve superare 1 mSv all’anno. Il valore
-
-limite può raggiungere i 5 mSv, purché la dose accumulata nei cinque anni precedenti, compreso l’anno in corso, sia inferiore a 5 mSv.
-3 La comunicazione all’Istituto svizzero per gli agenti terapeutici deve essere corre-
-
-data delle indicazioni di cui all’articolo 14 OClin nonché:
-a.
-
 26
 27
-
 28
 29
 30
 
-delle indicazioni sulle proprietà, sul metodo di preparazione e sul controllo
-di qualità del radiofarmaco;
-
 RS 812.21
-Questo formulario può essere richiesto all’Ufficio federale della sanità pubblica,
-Divisione radioprotezione, 3003 Berna, oppure scaricato dal sito Internet
-www.bag.admin.ch.
+Questo formulario può essere richiesto all’UFSP, Divisione radioprotezione,
+3003 Berna, oppure scaricato dal sito Internet www.bag.admin.ch
 Nuovo testo giusta il n. II 7 dell’O del 17 ott. 2001, in vigore dal 1° gen. 2002
 (RU 2001 3294).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
@@ -787,6 +782,17 @@ RS 812.214.2
 814.501
 
 Radioprotezione
+
+2 Per le persone sane la dose efficace non deve superare 1 mSv all’anno. Il valore
+
+limite può raggiungere i 5 mSv, purché la dose accumulata nei cinque anni precedenti, compreso l’anno in corso, sia inferiore a 5 mSv.
+3 La comunicazione all’Istituto svizzero per gli agenti terapeutici deve essere corre-
+
+data delle indicazioni di cui all’articolo 14 OClin nonché:
+a.
+
+delle indicazioni sulle proprietà, sul metodo di preparazione e sul controllo
+di qualità del radiofarmaco;
 
 b.
 
@@ -860,6 +866,15 @@ b.
 
 il segnale di pericolo di cui all’appendice 6;
 
+RS 812.21
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+RS 812.21
+
+Radioprotezione. O
+
+814.501
+
 c.
 
 i radionuclidi, la loro forma chimica e le loro attività, come pure gli altri radionuclidi presenti e le loro attività ad una determinata data;
@@ -875,16 +890,8 @@ le sostanze non radioattive aggiunte;
 f.
 
 la prima e l’ultima data (data di scadenza) in cui i radiofarmaci possono essere utilizzati.
-RS 812.21
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-RS 812.21
-
-Radioprotezione. O
 
 Art. 31a34
-
-814.501
 
 Preparazione e sintesi di radiofarmaci
 
@@ -902,11 +909,50 @@ Art. 3238
 
 Commissione tecnica per i radiofarmaci
 
-1 Una commissione tecnica per i radiofarmaci, composta di periti dei settori scienti-
+1 La Commissione tecnica per i radiofarmaci (CTRF) consiglia l’Istituto svizzero per
 
-fici della medicina nucleare, della farmacia e della radioprotezione, deve essere
-sentita quale organo consultivo nell’ambito dell’omologazione di radiofarmaci.
-2 Il DFI definisce i compiti della commissione tecnica e ne nomina i membri.
+gli agenti terapeutici e l’UFSP per le questioni legate alla radiofarmaceutica. Allestisce perizie in merito a:
+a.
+
+domande d’omologazione di radiofarmaci;
+
+b.
+
+questioni rilevanti per la sicurezza relative ai radiofarmaci.
+
+2 La CTRF è composta di periti dei settori scientifici della medicina nucleare, della
+
+farmacia, della chimica e della radioprotezione.
+3 Il Consiglio federale, su proposta del DFI, ne nomina il presidente, il vicepresi-
+
+dente e gli ulteriori membri.
+4 L’UFSP e l’Istituto svizzero per gli agenti terapeutici possono proporre al DFI la
+
+nomina di supplenti e di nuovi membri.
+
+34
+35
+36
+
+37
+38
+
+Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
+Guidelines on current Good Radiopharmacy Practice in the Production of
+Radiopharmaceuticals, versione 2 del mar. 2007.
+European Association of Nuclear Medicine
+Le direttive della EANM concernenti la presente ordinanza possono essere richieste
+all’UFSP, Divisione radioprotezione, 3003 Berna, oppure scaricate dal sito Internet
+www.eanm.org.
+RS 812.212.1
+Nuovo testo giusta il n. I 2.7 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+
+13
+
+814.501
+
+Radioprotezione
 
 Capitolo 4: Protezione delle persone esposte a radiazioni
 Sezione 1: Limiti di dose
@@ -931,30 +977,7 @@ i valori limite di dose loro applicabili.
 3 Il titolare della licenza non può impiegare persone di età inferiore ai 16 anni quali
 
 persone professionalmente esposte a radiazioni.
-
-34
-35
-36
-
-37
-38
-
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
-Guidelines on current Good Radiopharmacy Practice in the Production of Radiopharmaceuticals, versione 2 del mar. 2007.
-European Association of Nuclear Medicine
-Le direttive della EANM concernenti la presente ordinanza possono essere richieste
-all’Ufficio federale della sanità pubblica, Divisione radioprotezione, 3003 Berna,
-oppure scaricate dal sito www.eanm.org.
-RS 812.212.1
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-13
-
-814.501
 Art. 34
-
-Radioprotezione
 
 Valori limite di dose
 
@@ -1002,6 +1025,11 @@ precedenti, compreso l’anno in corso, sia inferiore a 100 mSv.
 3 Per le persone professionalmente esposte a radiazioni, l’equivalente di dose non
 
 deve superare i valori limite seguenti:
+
+14
+
+Radioprotezione. O
+
 a.
 
 cristallino: 150 mSv all’anno;
@@ -1011,6 +1039,8 @@ b.
 pelle, mani e piedi: 500 mSv all’anno.
 
 Art. 36
+
+814.501
 
 Protezione di giovani e donne
 
@@ -1025,14 +1055,7 @@ incorporazione 1 mSv.
 3 Le donne che allattano non possono svolgere lavori con sostanze radioattive che
 
 possono comportare il rischio di un’incorporazione o di una contaminazione radioattiva.
-
-14
-
-Radioprotezione. O
-
 Art. 37
-
-814.501
 
 Valore limite di dose per le persone non professionalmente esposte a
 radiazioni
@@ -1078,6 +1101,16 @@ Provvedimenti in caso di superamento dei valori limite di dose
 1 Chi sospetta o costata il superamento di un valore limite di dose deve darne imme-
 
 diatamente avviso all’autorità di sorveglianza.
+39
+
+Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
+
+15
+
+814.501
+
+Radioprotezione
+
 2 Il titolare della licenza deve fare in modo che sia svolta un’indagine giusta l’arti-
 
 colo 99.
@@ -1094,17 +1127,6 @@ Controllo medico in caso di superamento dei valori limite di dose
 
 250 mSv, un’equivalente di dose alla pelle o al periostio superiore a 2500 mSv o
 un’equivalente di dose superiore a 1000 mSv a un altro organo, deve essere sottoposta a controllo medico.
-
-39
-
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
-
-15
-
-814.501
-
-Radioprotezione
-
 2 Il medico comunica i risultati della visita, con una proposta circa i provvedimenti
 
 da adottare, sia all’interessato sia all’autorità di sorveglianza. Informa l’INSAI, se si
@@ -1151,6 +1173,12 @@ Personale di volo
 compagnia aerea sull’esposizione a radiazioni che comporta l’esercizio di tale professione.
 2 Le gestanti possono esigere l’esonero dal servizio di volo.
 
+16
+
+Radioprotezione. O
+
+814.501
+
 Sezione 2: Accertamento della dose d’irradiazione (dosimetria)
 Art. 42
 
@@ -1167,12 +1195,6 @@ conto delle condizioni di lavoro e dei radionuclidi impiegati.
 4 L’autorità di sorveglianza può esigere che venga impiegato un secondo sistema di
 
 dosimetria autonomo che svolga una funzione supplementare.
-16
-
-Radioprotezione. O
-
-814.501
-
 5 L’autorità di sorveglianza può autorizzare deroghe ai capoversi 1 e 2, qualora sia a
 
 disposizione un sistema di dosimetria supplementare o un altro sistema adeguato di
@@ -1202,6 +1224,18 @@ modelli matematici. In casi particolari, la dose può essere accertata anche ind
 
 l’autorità di sorveglianza stabilisce, nel caso concreto, il metodo per l’accertamento
 della dose.
+
+40
+
+Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+17
+
+814.501
+
+Radioprotezione
+
 3 La contaminazione dev’essere accertata conformemente alle appendici 3, 4, 5 e
 
 7.41
@@ -1218,21 +1252,8 @@ logazione.
 
 a.
 
-40
-41
-
 il responsabile del servizio deve avere una formazione di perito in radioprotezione, possedere un diploma universitario o di una scuola tecnica superiore
 ad indirizzo tecnico-scientifico e disporre di conoscenze pratiche nella tecnica di misura impiegata;
-Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-17
-
-814.501
-
-Radioprotezione
 
 b.
 
@@ -1269,8 +1290,25 @@ Autorità d’omologazione
 
 a.
 
+41
+42
+43
+
+18
+
 l’UFSP, se il servizio di dosimetria intende operare, completamente o in
 massima parte, nel suo settore di sorveglianza o in quello dell’INSAI;
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuovo termine giusta il n. I dell’O del 17 nov. 1999, in vigore dal 1° gen. 2000
+(RU 2000 107). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651). Di detta mod. è tenuto conto in tutto il presente testo.
+
+Radioprotezione. O
+
+814.501
 
 b.44 l’IFSN, se il servizio di dosimetria intende operare, completamente o in
 massima parte, nel suo settore di sorveglianza.
@@ -1289,25 +1327,7 @@ Il titolare della licenza deve comunicare al servizio di dosimetria individuale 
 affidato il mandato, le generalità (cognome, nome, cognome da nubile, data di
 nascita, numero AVS, sesso) del personale professionalmente esposto a radiazioni
 della sua azienda, come pure i dati relativi all’azienda (nome, indirizzo).
-
-42
-43
-44
-
-18
-
-Nuovo termine giusta il n. I dell’O del 17 nov. 1999, in vigore dal 1° gen. 2000
-(RU 2000 107). Di detta mod. è tenuto conto in tutto il presente testo.
-Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651). Di detta mod. è tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. 22 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-
-Radioprotezione. O
-
 Art. 49
-
-814.501
 
 Comunicazioni del servizio di dosimetria individuale
 
@@ -1333,6 +1353,21 @@ Obblighi del servizio di dosimetria individuale
 
 generalità delle persone interessate e tutti i dati originali necessari per effettuare un
 calcolo ulteriore delle dosi da dichiarare per due anni, dopo averli trasmessi al registro centrale delle dosi.
+
+44
+45
+
+Nuovo testo giusta il n. 22 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+Nuovo testo giusta il n. 22 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
+sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
+
+19
+
+814.501
+
+Radioprotezione
+
 2 Il servizio è tenuto a partecipare a proprie spese a misurazioni46 di interconfronto,
 
 secondo le istruzioni dell’autorità cui compete l’omologazione.
@@ -1356,21 +1391,6 @@ Disposizioni tecniche
 1 Il DFI e il DATEC, dopo aver sentito il parere del METAS, emanano congiunta-
 
 mente le disposizioni tecniche relative alla dosimetria individuale.
-
-45
-46
-
-Nuovo testo giusta il n. 22 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
-sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-19
-
-814.501
-
-Radioprotezione
-
 2 Le disposizioni tecniche concernono, in particolare:
 
 a.
@@ -1399,6 +1419,11 @@ Registro centrale delle dosi
 esposte a radiazioni in Svizzera (registro centrale delle dosi).
 2 Il registro centrale delle dosi ha per scopo:
 
+46
+47
+
+20
+
 a.
 
 di consentire alle autorità di sorveglianza di controllare in ogni momento le
@@ -1413,7 +1438,16 @@ c.
 
 di assicurare la conservazione dei dati.
 
+Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+Radioprotezione. O
+
 Art. 54
+
+814.501
 
 Dati elaborati
 
@@ -1454,18 +1488,7 @@ radiazioni vengono registrate anche le dosi accumulate all’estero.
 3 Le autorità di sorveglianza e il Servizio di medicina del lavoro dell’INSAI hanno
 accesso diretto ai dati relativi al loro settore di sorveglianza.
 
-47
-
-20
-
-Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-Radioprotezione. O
-
 Art. 55
-
-814.501
 
 Conservazione e pubblicazione dei dati
 
@@ -1497,15 +1520,19 @@ b.
 
 egli ne garantisce la protezione.
 
-4 Il destinatario è autorizzato ad utilizzare i dati unicamente nel quadro del suo pro-
-
-getto di ricerca. Egli può trasmetterli a terzi unicamente nel quadro del suo progetto
+4 Il destinatario è autorizzato ad utilizzare i dati unicamente nel quadro del suo progetto di ricerca. Egli può trasmetterli a terzi unicamente nel quadro del suo progetto
 di ricerca.
 5 Il destinatario deve rendere anonimi o distruggere i dati, qualora non gli servano
 
 più nel quadro del suo progetto di ricerca. Qualora siano previste ulteriori ricerche, i
 dati devono essere depositati presso l’UFSP.
+
+21
+
+814.501
 Art. 57
+
+Radioprotezione
 
 Libretto di dosimetria personale
 
@@ -1526,14 +1553,8 @@ Art. 58
 1 Il titolare della licenza deve allestire zone controllate al fine di limitare e control-
 
 lare le irradiazioni.
-
-21
-
-814.501
-
-Radioprotezione
-
 2 Le zone controllate devono essere chiaramente delimitate e contrassegnate secondo
+
 l’appendice 6.
 3 Il titolare della licenza deve tenere sotto controllo l’accesso alle zone controllate e
 
@@ -1553,12 +1574,26 @@ Schermatura
 radioattive dev’essere concepito o schermato in modo che, tenuto conto della frequenza d’esercizio:
 a.
 
+48
+49
+
+22
+
 in nessun luogo al di fuori delle zone controllate, all’interno del perimetro
 aziendale, dove possono soggiornare persone non professionalmente esposte
 a radiazioni, la dose ambientale superi 0,02 mSv alla settimana. Tale valore
 può essere superato fino a cinque volte nei luoghi in cui le persone non soggiornano in permanenza;
 
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+Radioprotezione. O
+
 b.
+
+814.501
 
 in nessun luogo al di fuori del perimetro aziendale siano superati i valori limite di immissione giusta l’articolo 102.
 
@@ -1578,21 +1613,6 @@ scopi non medici
 l’esame non distruttivo dei materiali (analisi della struttura) devono essere installati
 in un locale di irradiazione oppure essere dotati di un dispositivo di protezione
 totale.
-
-48
-49
-
-22
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-Radioprotezione. O
-
-814.501
-
 2 Il locale di irradiazione deve soddisfare le esigenze seguenti:
 
 a.
@@ -1625,7 +1645,21 @@ radioattive sigillate per misurazioni50 radiometriche quali gli indicatori di li
 regolatori di livello e gli apparecchi per la misurazione51 dello spessore degli strati,
 devono essere installati in una zona controllata o equipaggiata di un dispositivo di
 protezione totale.
+
+50
+51
+
+Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+23
+
+814.501
 Art. 61
+
+Radioprotezione
 
 Ubicazione degli impianti e delle sorgenti radioattive utilizzati a
 scopi medici
@@ -1639,9 +1673,6 @@ genti radioattive a scopi terapeutici deve essere limitata al minimo. Il medico 
 questi è degente.
 3 Il DFI stabilisce:
 
-50
-51
-
 a.
 
 le esigenze in merito ai locali di applicazione;
@@ -1650,17 +1681,7 @@ b.
 
 le misure di radioprotezione nell’ambito della cura e della degenza dei pazienti sottoposti a radioterapia.
 
-Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-23
-
-814.501
 Art. 62
-
-Radioprotezione
 
 Requisiti tecnici
 
@@ -1695,8 +1716,14 @@ Controllo e taratura degli apparecchi di misura delle radiazioni
 1 Il titolare della licenza deve controllare il funzionamento degli apparecchi di misu-
 
 ra ad intervalli convenienti, mediante appropriate sorgenti di controllo.
-2 L’autorità di sorveglianza può obbligare il titolare della licenza a partecipare a
 
+24
+
+Radioprotezione. O
+
+814.501
+
+2 L’autorità di sorveglianza può obbligare il titolare della licenza a partecipare a
 misurazioni52 di interconfronto.
 3 L’autorità di sorveglianza può esigere che gli apparecchi di misura delle radiazioni
 
@@ -1710,16 +1737,6 @@ loro funzionamento.
 
 glianza, le esigenze relative a questi sistemi di misura di riferimento e la frequenza
 dei procedimenti periodici di taratura.
-52
-
-24
-
-Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-Radioprotezione. O
-
-814.501
 
 Sezione 4:
 Tecnica di costruzione e contrassegno delle sorgenti radioattive sigillate
@@ -1747,7 +1764,33 @@ gnati in modo che sia sempre possibile identificare la sorgente. L’autorità d
 2 Il contrassegno deve indicare il tipo di radionuclide, l’attività, la data di fabbricazione e di misurazione nonché la classificazione conformemente alla norma
 ISO54 291955.56
 
+52
+53
+54
+
+55
+56
+
+Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+International Organization for Standardization
+Le norme tecniche ISO concernenti la presente ordinanza possono essere consultate
+gratuitamente presso l’UFSP, 3003 Berna, oppure essere ottenute, contro rimborso, presso
+il Centro d’informazione svizzera sulle regole tecniche della SNV (switec), Bürglistrasse
+29, 8400 Winterthur o sul sito Internet www.snv.ch
+ISO 2919, versione 1999-02, Radioprotezione – Sorgenti radioattive sigillate –
+prescrizioni generali e classificazione.
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+25
+
+814.501
 Art. 67
+
+Radioprotezione
 
 Controllo
 
@@ -1762,34 +1805,7 @@ in base alle regole riconosciute della tecnica e debitamente classificata.57
 3 In casi motivati, l’autorità di sorveglianza può ammettere deroghe ai capoversi 1 e
 
 2, oppure esigere controlli di qualità supplementari.
-
-53
-54
-
-55
-56
-57
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-International Organization for Standardization
-Le norme tecniche ISO concernenti la presente ordinanza possono essere consultate
-gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, oppure essere
-ottenute, contro rimborso, presso il Centro d’informazione svizzera sulle regole tecniche
-della SNV (switec), Bürglistrasse 29, 8400 Winterthur o sul sito www.snv.ch.
-ISO 2919, versione 1999-02, Radioprotezione – Sorgenti radioattive sigillate –
-prescrizioni generali e classificazione.
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-25
-
-814.501
 Art. 68
-
-Radioprotezione
 
 Applicazione ed esercizio
 
@@ -1831,7 +1847,18 @@ tipo B:
 un’attività compresa tra 1 e 10 000 limiti di licenza, di cui all’appendice 3,
 colonna 10;
 
+57
+
+26
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+Radioprotezione. O
+
 c.
+
+814.501
 
 tipo A:
 un’attività compresa tra 1 limite di licenza ed un limite massimo, fissato nella procedura di licenza.
@@ -1843,19 +1870,7 @@ di incorporazione.
 5 Il DFI e il DATEC emanano le necessarie prescrizioni relative ai provvedimenti
 
 protettivi da adottare nel manipolare sorgenti radioattive non sigillate.58
-
-58
-
-26
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-Radioprotezione. O
-
 Art. 70
-
-814.501
 
 Deroghe
 
@@ -1896,15 +1911,11 @@ Trattamento e riutilizzazione delle aree al termine dei lavori
 
 adibite alla manipolazione di sorgenti radioattive non sigillate e, se necessario, anche
 le loro adiacenze, comprese tutte le installazioni e il materiale ivi rimasto, almeno
-fino al raggiungimento dei valori operativi stabiliti dall’appendice 3, colonna 12, e
-in modo che i limiti massimi di immissione di cui all’articolo 102 non siano superati.
-2 Il titolare della licenza deve rendere conto all’autorità di sorveglianza dei provvedimenti adottati conformemente al capoverso 1.
-3 Il titolare della licenza può adibire le aree di lavoro in questione ad altri usi solo
-
-dopo che l’autorità di sorveglianza abbia autorizzato l’accesso.
-
+58
 59
 
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
 
 27
@@ -1912,6 +1923,13 @@ Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2
 814.501
 
 Radioprotezione
+
+fino al raggiungimento dei valori operativi stabiliti dall’appendice 3, colonna 12, e
+in modo che i limiti massimi di immissione di cui all’articolo 102 non siano superati.
+2 Il titolare della licenza deve rendere conto all’autorità di sorveglianza dei provvedimenti adottati conformemente al capoverso 1.
+3 Il titolare della licenza può adibire le aree di lavoro in questione ad altri usi solo
+
+dopo che l’autorità di sorveglianza abbia autorizzato l’accesso.
 
 Sezione 6:
 Esercizio e manutenzione degli impianti e delle sorgenti radioattive60
@@ -1952,6 +1970,21 @@ della sicurezza e quelli che servono ad accertare la dose devono essere controll
 almeno una volta l’anno, nonché dopo ogni modifica delle componenti che possono
 influire sull’intensità di dose. Il controllo degli elementi che servono ad accertare la
 dose deve avvenire sotto la sorveglianza di un fisico che dispone di una formazione
+
+60
+61
+
+28
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+Radioprotezione. O
+
+814.501
+
 in fisica medica con riconoscimento in fisica medica delle radiazioni della Società
 svizzera di radiobiologia e di fisica medica o di un’altra formazione equivalente.62
 5 Il titolare della licenza deve assumere uno o più fisici con specializzazione in fisica
@@ -1962,24 +1995,6 @@ dosimetria nell’ambito della pianificazione delle irradiazioni.
 6 Il DFI stabilisce i requisiti minimi del collaudo e del programma di garanzia di
 
 qualità tenendo conto delle norme internazionali relative alla garanzia di qualità.
-
-60
-61
-62
-
-28
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuovo testo del per. giusta il n. I dell’O del 17 nov. 1999, in vigore dal 1° gen. 2000
-(RU 2000 107).
-
-Radioprotezione. O
-
-814.501
-
 7 Per le applicazioni di medicina nucleare e di radiologia interventistica con impiego
 
 di radioscopia nonché per la tomografia computerizzata il titolare della licenza deve
@@ -2017,6 +2032,23 @@ garanzia di qualità.
 
 per il trasporto di sorgenti radioattive certificato da un servizio accreditato sono
 ritenuti applicare un programma di garanzia di qualità appropriato.
+
+62
+63
+64
+
+Nuovo testo del per. giusta il n. I dell’O del 17 nov. 1999, in vigore dal 1° gen. 2000
+(RU 2000 107).
+Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+29
+
+814.501
+
+Radioprotezione
+
 5 Coloro che spediscono o trasportano devono assicurarsi che i contenitori o gli
 
 imballaggi usati per il trasporto siano conformi alle prescrizioni in materia e siano
@@ -2030,22 +2062,7 @@ Trasporti entro il perimetro aziendale
 
 Nel quadro delle loro competenze, il DFI e il DATEC disciplinano le esigenze in
 materia di imballaggi per il trasporto di sorgenti radioattive entro il perimetro aziendale.
-63
-64
-65
-
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-29
-
-814.501
 Art. 78
-
-Radioprotezione
 
 Importazione, esportazione e transito
 
@@ -2087,8 +2104,27 @@ Principio
 della licenza è in possesso della relativa autorizzazione e sotto il controllo di
 quest’ultimo.
 2 Possono essere immesse nell’ambiente soltanto scorie radioattive di bassa attività.
+65
+66
+67
+68
+
+30
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuovo testo giusta il n. 44 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuovo testo giusta il n. 44 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+
+Radioprotezione. O
 
 Art. 80
+
+814.501
 
 Immissione di scorie sotto forma di gas, di aerosol o di liquidi
 
@@ -2103,25 +2139,7 @@ massime ammissibili dell’immissione e, eventualmente, la sua concentrazione.
 zioni dell’immissione in modo che il valore operativo di dose riferito alla sorgente di
 cui all’articolo 7 e i valori limite d’immissione di cui all’articolo 102 non siano
 superati.
-
-66
-67
-68
-
-30
-
-Nuovo testo giusta il n. 44 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuovo testo giusta il n. 44 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-
-Radioprotezione. O
-
 Art. 81
-
-814.501
 
 Misure di controllo
 
@@ -2133,9 +2151,9 @@ glianza delle emissioni. Può prevedere l’obbligo di annunciare.
 
 sorveglianza, per lo svolgimento delle misurazioni69 di vigilanza.
 4 L’autorità cui compete il rilascio delle licenze o l’autorità di sorveglianza possono
-
 esigere che, prima della messa in esercizio, siano svolte perizie meteorologiche e
 misurazioni70 del livello di fondo.
+
 Art. 8271
 
 Immissione nell’ambiente di scorie solide
@@ -2150,6 +2168,11 @@ giusta l’appendice 2 non sono superati.
 
 immessi nell’ambiente anche materiali provenienti da insediamenti abitati, contenenti radio e uranio la cui attività specifica non è superiore a mille volte il limite di
 esenzione giusta l’appendice 3 colonna 9, se:
+
+69
+70
+71
+
 a.
 
 sono stati prodotti prima dell’entrata in vigore della LRaP;
@@ -2162,25 +2185,6 @@ con un onere sproporzionato;
 c.
 
 la rimozione rappresenta la soluzione complessivamente più favorevole all’uomo e all’ambiente rispetto al mantenimento della situazione esistente; e
-
-d.
-
-è possibile assicurare che, dopo la miscelazione con materiali non radioattivi,
-i valori giusta l’appendice 2 non sono superati.
-
-Art. 83
-
-Combustione di scorie nelle aziende
-
-1 Le scorie radioattive combustibili possono essere combuste nelle aziende in cui
-
-sono state prodotte oppure, con il consenso dell’autorità cui compete il rilascio delle
-licenze, in altre aziende, se:
-
-69
-70
-71
-
 Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5651).
 Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
@@ -2191,9 +2195,20 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 31
 
 814.501
+d.
+
+Art. 83
 
 Radioprotezione
 
+è possibile assicurare che, dopo la miscelazione con materiali non radioattivi,
+i valori giusta l’appendice 2 non sono superati.
+Combustione di scorie nelle aziende
+
+1 Le scorie radioattive combustibili possono essere combuste nelle aziende in cui
+
+sono state prodotte oppure, con il consenso dell’autorità cui compete il rilascio delle
+licenze, in altre aziende, se:
 a.
 
 l’azienda dispone di un impianto di combustione di rifiuti conforme alle disposizioni dell’ordinanza del 16 dicembre 198572 contro l’inquinamento atmosferico e dell’ordinanza tecnica del 10 dicembre 199073 sui rifiuti.
@@ -2233,17 +2248,27 @@ immissione nell’ambiente autorizzata conformemente all’articolo 80.
 2 Le scorie, che al più tardi entro 30 anni dalla loro generazione non rientrano più
 
 nel campo di applicazione dell’articolo 1 a causa del decadimento radioattivo, devono venire separate dalle scorie radioattive sempre che non esista in generale
-un’alternativa più favorevole per l’uomo e l’ambiente. In caso di separazione le
-scorie devono essere:
 
 72
 73
 74
 75
-76
 
 32
 
+RS 814.318.142.1
+RS 814.600
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+Radioprotezione. O
+
+814.501
+
+un’alternativa più favorevole per l’uomo e l’ambiente. In caso di separazione le
+scorie devono essere:
 a.
 
 imballate e conservate in modo tale da evitare fughe incontrollate di sostanze
@@ -2253,19 +2278,6 @@ b.
 
 contrassegnate e accompagnate da una documentazione relativa al tipo e al
 tenore di radioattività.76
-
-RS 814.318.142.1
-RS 814.600
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-Introdotto dal n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore dal
-1° feb. 2005 (RU 2005 601).
-
-Radioprotezione. O
-
-814.501
 
 3 L’attività delle scorie deve essere controllata in modo adeguato nel periodo imme-
 
@@ -2317,32 +2329,31 @@ le scorie radioattive con tempo di dimezzamento breve secondo l’articolo 85;
 
 devono essere consegnate fino al momento in cui vengono ritirate dal centro di
 raccolta della Confederazione.
+
+76
+77
+78
+79
+
+Introdotto dal n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore dal
+1° feb. 2005 (RU 2005 601).
+Originario cpv. 2.
+Originario cpv. 3.
+Nuovo testo giusta il n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore
+dal 1° feb. 2005 (RU 2005 601).
+
+33
+
+814.501
 Art. 87a80
+
+Radioprotezione
 
 Compiti dell’IPS
 
 L’IPS prende in consegna le scorie radioattive che vanno consegnate, provvede al
 loro immagazzinamento, trattamento e collocamento in un deposito intermedio.
-
-77
-78
-79
-80
-
-Originario cpv. 2.
-Originario cpv. 3.
-Nuovo testo giusta il n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore
-dal 1° feb. 2005 (RU 2005 601).
-Introdotto dal n. I dell’O del 3 giu. 1996 (RU 1996 2129). Nuovo testo giusta il n. 3
-dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore dal 1° feb. 2005
-(RU 2005 601).
-
-33
-
-814.501
 Art. 87b81
-
-Radioprotezione
 
 Commissione di coordinamento
 
@@ -2371,18 +2382,19 @@ cui probabilità annua è superiore a 10-1.
 3 Per gli incidenti, la cui probabilità annua è compresa tra 10-1 e 10-2, l’esercizio
 deve essere concepito in modo che la dose supplementare dovuta a un singolo incidente non superi il valore operativo annuo di dose riferito alla sorgente, stabilito per
 l’azienda interessata.
-4 Per gli incidenti la cui frequenza annua è compresa fra 10-2 e 10-4 , l’esercizio deve
 
-essere concepito in modo che, per le persone non professionalmente esposte a radiazioni la dose derivante da un singolo incidente non superi 1 mSv.84
+80
 
 81
 
 82
 83
-84
 
 34
 
+Introdotto dal n. I dell’O del 3 giu. 1996 (RU 1996 2129). Nuovo testo giusta il n. 3
+dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore dal 1° feb. 2005
+(RU 2005 601).
 Introdotto dal n. I dell’O del 3 giu. 1996 (RU 1996 2129). Nuovo testo giusta il n. 22
 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza nucleare, in vigore
 dal 1° gen. 2009 (RU 2008 5747).
@@ -2390,13 +2402,14 @@ Abrogati dal n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare
 1° feb. 2005 (RU 2005 601).
 Abrogato dal n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, con effetto dal
 1° feb. 2005 (RU 2005 601).
-Nuovo testo giusta il n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore
-dal 1° feb. 2005 (RU 2005 601).
 
 Radioprotezione. O
 
 814.501
 
+4 Per gli incidenti la cui frequenza annua è compresa fra 10-2 e 10-4 , l’esercizio deve
+
+essere concepito in modo che, per le persone non professionalmente esposte a radiazioni la dose derivante da un singolo incidente non superi 1 mSv.84
 5 Per gli incidenti la cui frequenza annua è compresa fra 10-4 e 10-6 , l’esercizio deve
 
 essere concepito in modo che, per le persone non professionalmente esposte a radiazioni, la dose derivante da un singolo incidente non superi 100 mSv. In singoli casi
@@ -2447,19 +2460,14 @@ di cui all’articolo 101 capoverso 1.
 
 3 L’autorità di sorveglianza può esigere ulteriore documentazione.
 
-Art. 96
-
-Misure preventive
-
-1 Il titolare della licenza deve predisporre le misure preventive necessarie nella sua
-
-azienda per far fronte agli incidenti.
-2 Emana istruzioni relative ai provvedimenti d’urgenza.
+84
 85
 86
 87
 88
 
+Nuovo testo giusta il n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore
+dal 1° feb. 2005 (RU 2005 601).
 Nuovo testo giusta il n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore
 dal 1° feb. 2005 (RU 2005 601).
 Introdotto dal n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore dal
@@ -2472,9 +2480,16 @@ Originario cpv. 6. Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigo
 35
 
 814.501
+Art. 96
 
 Radioprotezione
 
+Misure preventive
+
+1 Il titolare della licenza deve predisporre le misure preventive necessarie nella sua
+
+azienda per far fronte agli incidenti.
+2 Emana istruzioni relative ai provvedimenti d’urgenza.
 3 Deve fare in modo che siano disponibili in qualsiasi momento i mezzi idonei per
 
 far fronte agli incidenti. Questa prescrizione si applica anche alla lotta contro gli
@@ -2520,15 +2535,6 @@ gli incidenti.
 
 36
 
-a.
-
-contenere gli effetti dell’incidente, segnatamente mediante provvedimenti
-all’origine;
-
-b.
-
-fare in modo che tutte le persone non impegnate nel superamento dell’incidente non penetrino nella zona di pericolo o la abbandonino immediatamente;
-
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5651).
 Introdotto dal n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore dal
@@ -2537,6 +2543,15 @@ Introdotto dal n. 3 dell’all. 7 all’O del 10 dic. 2004 sull’energia nuclea
 Radioprotezione. O
 
 814.501
+
+a.
+
+contenere gli effetti dell’incidente, segnatamente mediante provvedimenti
+all’origine;
+
+b.
+
+fare in modo che tutte le persone non impegnate nel superamento dell’incidente non penetrino nella zona di pericolo o la abbandonino immediatamente;
 
 c.
 
@@ -2599,21 +2614,19 @@ Informazioni sull'incidente
 
 L’autorità di sorveglianza provvede a informare tempestivamente le persone e i
 Cantoni interessati, nonché la popolazione, in merito agli incidenti radiologici o
-tecnici. È fatto salvo l’articolo 9 dell’ordinanza del 20 ottobre 201092 sull’organizzazione di interventi in caso di eventi NBC e di catastrofi naturali (Ordinanza sugli
-interventi NBCN).
-
 91
-92
 
 Nuovo testo giusta il n. II 3 dell'all. 2 all'O del 20 ott. 2010 sugli interventi NBCN,
 in vigore dal 1° gen. 2011 (RU 2010 5395).
-RS 520.17
 
 37
 
 814.501
 
 Radioprotezione
+
+tecnici. È fatto salvo l’articolo 9 dell’ordinanza del 20 ottobre 201092 sull’organizzazione di interventi in caso di eventi NBC e di catastrofi naturali (Ordinanza sugli
+interventi NBCN).
 
 Sezione 3: Protezione d’emergenza nelle adiacenze dell’azienda
 Art. 101
@@ -2645,7 +2658,24 @@ all’appendice 3, colonna 11.
 devono superare, nella media settimanale, un cinquantesimo del limite di esenzione
 relativo all’attività specifica, di cui all’appendice 3, colonna 9.
 
+92
+93
+94
+95
+
+38
+
+RS 520.17
+RS 732.33
+RS 520.12
+Nuovo testo giusta l'art. 20 n. 4 dell'O del 20 ott. 2010 sulla protezione d’emergenza in
+prossimità degli impianti nucleari, in vigore dal 1° gen. 2011 (RU 2010 5191).
+
+Radioprotezione. O
+
 Art. 10396
+
+814.501
 
 Sorveglianza delle immissioni da parte dell’azienda
 
@@ -2657,26 +2687,7 @@ all’autorità di sorveglianza.
 2 Per l’esecuzione di misurazioni di vigilanza, il titolare della licenza può avvalersi
 
 della collaborazione di servizi esterni, riconosciuti dall’autorità di sorveglianza.
-
-93
-94
-95
-96
-
-38
-
-RS 732.33
-RS 520.12
-Nuovo testo giusta l'art. 20 n. 4 dell'O del 20 ott. 2010 sulla protezione d’emergenza in
-prossimità degli impianti nucleari, in vigore dal 1° gen. 2011 (RU 2010 5191).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-
-Radioprotezione. O
-
 Art. 104
-
-814.501
 
 Sorveglianza della radioattività ambientale
 
@@ -2712,10 +2723,12 @@ interpretati.101
 
 tati della sorveglianza e alle dosi di irradiazione che ne risultano per la popolazione.
 Pubblica il rapporto.
-Art. 107102
 
+96
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
 97
-
 Nuovo testo giusta il n. 22 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 98
@@ -2728,13 +2741,14 @@ sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 (RU 2007 5651).
 101 Nuovo testo giusta il n. 22 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-102 Abrogato dal n. I dell’O del 15 nov. 2000 (RU 2000 2894).
 
 39
 
 814.501
 
 Radioprotezione
+
+Art. 107102
 
 Sezione 2: Sorveglianza delle derrate alimentari
 Art. 108
@@ -2775,30 +2789,26 @@ anche della dose supplementare accumulata dovuta al radon.
 
 (art. 113 e 116) è applicabile un valore operativo di 400 Bq/ m3, nella misura in cui
 ciò sia realizzabile con misure architettoniche semplici.
-Art. 111
 
-Misurazioni104
-
-1 La concentrazione di radon deve essere rilevata da servizi di misurazione105 rico-
-
-nosciuti.
-
+102
 103
-
-[RU 1986 647, 1987 1288, 1988 1235 1302, 1989 1197, 1990 1094, 1991 1878,
-1994 2051 art. 2. RU 1995 2893 art. 6]. Ora definiti nell’O del 26 giu. 1995 sulle
-sostante e sui componenti (RS 817.021.23).
-104 Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-105 Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
 
 40
 
+Abrogato dal n. I dell’O del 15 nov. 2000 (RU 2000 2894).
+[RU 1986 647, 1987 1288, 1988 1235 1302, 1989 1197, 1990 1094, 1991 1878,
+1994 2051 art. 2. RU 1995 2893 art. 6]. Ora definiti nell’O del 26 giu. 1995 sulle sostanze
+e sui componenti (RS 817.021.23).
+
 Radioprotezione. O
+
+Art. 111
 
 814.501
 
+Misurazioni104
+
+1 La concentrazione di radon deve essere rilevata da servizi di misurazione105 riconosciuti.
 1bis Le misurazioni nei locali di abitazione e di soggiorno devono protrarsi per almeno un mese.106
 2 Le misurazioni107 possono essere richieste dal proprietario o da qualsiasi altra
 
@@ -2838,11 +2848,8 @@ possa condurre a conflitti di interesse.
 2 Il Dipartimento federale di giustizia e polizia disciplina i requisiti tecnici concer-
 
 nenti i sistemi di misura e le procedure per garantirne la costanza dei valori.
-3 I servizi di misurazione sono tenuti a immettere i loro dati nella banca dati radon
-
-(art. 118a).
-4 L’UFSP sottopone i servizi di misurazione alla sua sorveglianza.
-
+104
+105
 106
 107
 108
@@ -2851,6 +2858,10 @@ nenti i sistemi di misura e le procedure per garantirne la costanza dei valori.
 111
 112
 
+Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
 Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5651).
@@ -2868,9 +2879,15 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 41
 
 814.501
-Art. 113
 
 Radioprotezione
+
+3 I servizi di misurazione sono tenuti a immettere i loro dati nella banca dati radon
+
+(art. 118a).
+4 L’UFSP sottopone i servizi di misurazione alla sua sorveglianza.
+
+Art. 113
 
 Provvedimenti di protezione
 
@@ -2911,16 +2928,6 @@ numero sufficiente di misurazioni116 nei locali di abitazione, di soggiorno e di
 negli edifici pubblici.
 4 Chiunque può consultare le mappe delle aree ad alta concentrazione di radon.
 
-Art. 116
-
-Programmi di risanamento
-
-1 Nelle aree ad elevata concentrazione di radon, i Cantoni determinano le misure di
-
-risanamento da adottare per i locali in cui il valore limite giusta l’articolo 110 capoverso 1 è superato.
-2 Stabiliscono il termine entro il quale devono essere realizzate le misure di risana-
-
-mento in funzione dell’urgenza nel caso concreto e dell’aspetto economico.
 113
 114
 
@@ -2936,8 +2943,18 @@ Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 
 Radioprotezione. O
 
+Art. 116
+
 814.501
 
+Programmi di risanamento
+
+1 Nelle aree ad elevata concentrazione di radon, i Cantoni determinano le misure di
+
+risanamento da adottare per i locali in cui il valore limite giusta l’articolo 110 capoverso 1 è superato.
+2 Stabiliscono il termine entro il quale devono essere realizzate le misure di risana-
+
+mento in funzione dell’urgenza nel caso concreto e dell’aspetto economico.
 3 Le
 
 misure di risanamento devono essere realizzate al più tardi entro 20 anni
@@ -2998,7 +3015,19 @@ di radon che gli sono state comunicate giusta l’articolo 115.
 raccolte.118
 4 Può organizzare corsi di formazione.
 
+117
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+118 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+43
+
+814.501
 Art. 118a119
+
+Radioprotezione
 
 Banca dati sul radon
 
@@ -3006,21 +3035,6 @@ Banca dati sul radon
 
 informazioni necessarie in modo da poter costantemente valutare l’esecuzione delle
 misurazioni e dei risanamenti e in modo da acquisire dati per scopi statistici e scientifici.
-
-117
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-118 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-119 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
-
-43
-
-814.501
-
-Radioprotezione
-
 2 Nella banca dati centralizzata sul radon possono essere memorizzati i seguenti dati:
 
 a.
@@ -3068,17 +3082,10 @@ Art. 119120
 Per gli eventi che possono presentare un pericolo per la popolazione a causa di un
 aumento della radioattività, oltre alle disposizioni della presente ordinanza si applicano quelle dell’ordinanza del 20 ottobre 2010121 sugli interventi NBCN.
 
-Sezione 2: Persone ed imprese mobilitate
-Art. 120
-
-Categorie di persone
-
-1 In caso di pericolo in seguito ad aumento della radioattività, sono chiamate a svol-
-
-gere i compiti di cui all’articolo 20 capoverso 2 lettera b LRaP:
-
+119
 120
 
+Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
 Nuovo testo giusta il n. II 3 dell'all. 2 all'O del 20 ott. 2010 sugli interventi NBCN,
 in vigore dal 1° gen. 2011 (RU 2010 5395).
 121 RS 520.17
@@ -3089,6 +3096,14 @@ Radioprotezione. O
 
 814.501
 
+Sezione 2: Persone ed imprese mobilitate
+Art. 120
+
+Categorie di persone
+
+1 In caso di pericolo in seguito ad aumento della radioattività, sono chiamate a svol-
+
+gere i compiti di cui all’articolo 20 capoverso 2 lettera b LRaP:
 a.
 
 le persone e le imprese, quali le squadre di misurazione122 e di radioprotezione, per la lotta contro i danni immediati;
@@ -3137,7 +3152,18 @@ priati, mediante misure adeguate.
 
 o dei servizi d’intervento ai sensi della LRaP, la protezione della salute è disciplinata
 dal capoverso 1.
+
+122
+
+Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
+
+45
+
+814.501
 Art. 122
+
+Radioprotezione
 
 Equipaggiamento
 
@@ -3148,20 +3174,6 @@ come pure gli organi della Confederazione e dei Cantoni secondo l’articolo 4
 dell’ordinanza del 20 ottobre 2010 sugli interventi NBCN provvedono affinché le
 persone mobilitate dispongano dell’equipaggiamento necessario allo svolgimento
 dei loro compiti e alla protezione della loro salute.124
-122
-
-Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
-123 RS 520.17
-124 Nuovo testo giusta il n. II 3 dell'all. 2 all'O del 20 ott. 2010 sugli interventi NBCN,
-in vigore dal 1° gen. 2011 (RU 2010 5395).
-
-45
-
-814.501
-
-Radioprotezione
-
 2 Fanno parte dell’equipaggiamento necessario, in particolare:
 
 a.
@@ -3212,6 +3224,29 @@ può ricorrere, in caso di necessità, alla collaborazione dell’assicurazione 
 perti causati dalla loro attività. Il DFI definisce le modalità per la concessione delle
 indennità.
 
+123
+124
+125
+126
+127
+128
+
+46
+
+RS 520.17
+Nuovo testo giusta il n. II 3 dell'all. 2 all'O del 20 ott. 2010 sugli interventi NBCN,
+in vigore dal 1° gen. 2011 (RU 2010 5395).
+RS 520.17
+Nuovo testo giusta il n. II 3 dell'all. 2 all'O del 20 ott. 2010 sugli interventi NBCN,
+in vigore dal 1° gen. 2011 (RU 2010 5395).
+RS 833.1
+Nuovo testo del per. giusta il n. 7 dell’all. all’O del 27 apr. 2005, in vigore dal
+1° lug. 2005 (RU 2005 2885).
+
+Radioprotezione. O
+
+814.501
+
 Capitolo 10: Licenze e sorveglianza
 Sezione 1: Obbligo della licenza e procedura
 Art. 125
@@ -3219,23 +3254,6 @@ Art. 125
 Obbligo della licenza
 
 1 L’obbligo della licenza è disciplinato dall’articolo 28 LRaP.
-
-125
-126
-
-RS 520.17
-Nuovo testo giusta il n. II 3 dell'all. 2 all'O del 20 ott. 2010 sugli interventi NBCN,
-in vigore dal 1° gen. 2011 (RU 2010 5395).
-127 RS 833.1
-128 Nuovo testo del per. giusta il n. 7 dell’all. all’O del 27 apr. 2005, in vigore dal
-1° lug. 2005 (RU 2005 2885).
-
-46
-
-Radioprotezione. O
-
-814.501
-
 2 E’ sottoposto all’obbligo della licenza anche chi impiega persone professional-
 
 mente esposte a radiazioni in un’altra azienda che non sia la propria.129
@@ -3281,9 +3299,8 @@ Introdotta dal n. I dell’O del 3 giu. 1996 (RU 1996 2129). Nuovo testo giusta 
 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
 International Organization for Standardization
 Le norme tecniche della ISO concernenti la presente ordinanza possono essere consultate
-gratuitamente presso l’Ufficio federale della sanità pubblica, 3003 Berna, oppure possono
-essere ottenute, contro rimborso, presso il Centro d’informazione svizzera sulle regole
-tecniche della SNV (switec), Bürglistrasse 29, 8400 Winterthur o sul sito www.snv.ch.
+gratuitamente presso l’UFSP, 3003 Berna, oppure possono essere ottenute, contro rimborso, presso il Centro d’informazione svizzera sulle regole tecniche della SNV (switec),
+Bürglistrasse 29, 8400 Winterthur o sul sito Internet www.snv.ch
 ISO 3157, versione 1991-11, Radioluminescenza per strumenti orari, specifiche.
 SN ISO 4168, versione 2003-09, Strumenti orari – Condizioni per l’esecuzione di
 controlli dei depositi radioluminescenti.
@@ -3814,7 +3831,7 @@ Nuova comminatoria giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° g
 1988 1561, 1991 1459 art. 22 n. 2]
 [RU 1981 1872]
 [RU 1978 1404]
-La modifica può essere consultata alla RU 1994 1947.
+La mod. può essere consultata alla RU 1994 1947.
 
 Radioprotezione. O
 
@@ -4513,26 +4530,18 @@ all’app. 3, colonna 10
 
 67
 
-12.35 a
-12.35 a
-12.35 a
-53.3 d
-1.6 E6 a
-20.38 m
-20.38 m
-20.38 m
-5730 a
-5730 a
-5730 a
-9.965 m
-122.24 s
-109.77 m
-2.602 a
-15 h
-20.91 h
-7.16 E5 a
-157.3 m
-450 a
+814.501
+
+Radioprotezione
+
+Appendice 3185
+
+Dati per la radioprotezione operazionale
+Nuclide
+
+1
+
+2
 
 H-3
 H-3, HTO
@@ -4554,9 +4563,44 @@ Mg-28 / Al-28
 Al-26
 Si-31
 Si-32
+185
 
 68
 
+Tempo di
+dimezzamento
+
+12.35 a
+12.35 a
+12.35 a
+53.3 d
+1.6 E6 a
+20.38 m
+20.38 m
+20.38 m
+5730 a
+5730 a
+5730 a
+9.965 m
+122.24 s
+109.77 m
+2.602 a
+15 h
+20.91 h
+7.16 E5 a
+157.3 m
+450 a
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+3
+
+4
 
 
 
@@ -4580,140 +4624,16 @@ Si-32
 
 
 
-3
-
-Tipo di
-disintegrazione e di
-radiazione
-
-2.8 E-11
-1.1 E-09
-2.4 E-11
-1.2 E-12
-2.2 E-12
-5.8 E-10
-8.0 E-13
-6.5 E-12
-4.9 E-11
-3.2 E-09
-4.3 E-10
-2.2 E-09
-3.5 E-09
-1.6 E-10
-5.6 E-10
-
-9.3 E-11
-2.0 E-09
-5.3 E-10
-1.7 E-09
-1.4 E-08
-1.1 E-10
-5.5 E-08
-
-4.2 E-11
-1.8 E-11
-
-5
-
 eing
 Sv/Bq
 
-4.1 E-11
-1.8 E-11
-1.8 E-15
-4.6 E-11
-1.9 E-08
-3.2 E-12
-1.2 E-12
-2.2 E-12
-5.8 E-10
-8.0 E-13
-6.5 E-12
+Grandezze di apprezzamento
 
-4
+Limite di
+esenzione
 
-einh
-Sv/Bq
-
-<1
-<1
-<1
-<1
-2000
-1000
-200
-1000
-1000
-2000
-2000
-1000
-2000
-1000
-1000
-500
-
-<0.001
-<0.001
-<0.001
-0.008
-<0.001
-0.160
-<0.001
-0.160
-0.161
-0.160
-0.330
-0.506
-0.529
-0.382
-<0.001
-<0.001
-
-7
-
-1.7
-1.7
-1.7
-1.6
-1.9
-3.1
-1.5
-1.6
-0.6
-
-0.3
-
-<0.1
-<0.1
-<0.1
-0.1
-1.6
-1.7
-
-8
-
-2 E+05
-3 E+03
-2 E+04
-5 E+03
-3 E+03
-6 E+04
-2 E+04
-
-2 E+04
-
-4 E+05
-9 E+03
-4 E+05
-
-2 E+05
-6 E+05
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
+Limiti di
+licenza
 
 h0,07
 hc0,07
@@ -4723,41 +4643,23 @@ a1m
 a 10 cm (kBq/cm2)
 di distanza
 di distanza
-6
 
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
-1 E+08
-3 E+08
-3 E+12
-1 E+08
-3 E+05
-7 E+07
-7 E+07
-7 E+07
-9 E+06
-6 E+09
-8 E+08
-7 E+07
-7 E+07
-5 E+07
-3 E+06
-9 E+06
-3 E+06
-4 E+05
-5 E+07
-9 E+04
-
-10
+LE
+Bq/kg
+o LEabs Bq
 
 LA
 Bq
 
-Limiti di
-licenza
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+11
+
+12
 
 2 E+05
 5 E+05
@@ -4780,15 +4682,166 @@ licenza
 1 E+05
 3 E+01
 
-11
+1000
+1000
 
-CA
-Bq/m3
+5
 
-13
+6
+
+7
+
+8
+
+9
+
+10
+
+4.2 E-11
+1.8 E-11
+
+<0.001
+<0.001
+<0.001
+0.008
+<0.001
+0.160
+
+<1
+<1
+<1
+<1
+2000
+1000
+
+<0.1
+<0.1
+<0.1
+0.1
+1.6
+1.7
+
+2 E+05
+6 E+05
+
+<0.001
+
+200
+
+0.3
+
+2 E+04
+
+0.160
+0.161
+0.160
+0.330
+0.506
+0.529
+0.382
+<0.001
+<0.001
+
+1000
+1000
+2000
+2000
+1000
+2000
+1000
+1000
+500
+
+1.7
+1.7
+1.7
+1.6
+1.9
+3.1
+1.5
+1.6
+0.6
+
+1 E+08
+3 E+08
+3 E+12
+1 E+08
+3 E+05
+7 E+07
+7 E+07
+7 E+07
+9 E+06
+6 E+09
+8 E+08
+7 E+07
+7 E+07
+5 E+07
+3 E+06
+9 E+06
+3 E+06
+4 E+05
+5 E+07
+9 E+04
+
+4.1 E-11
+1.8 E-11
+1.8 E-15
+4.6 E-11
+1.9 E-08
+3.2 E-12
+1.2 E-12
+2.2 E-12
+5.8 E-10
+8.0 E-13
+6.5 E-12
+
+2.8 E-11
+1.1 E-09
+2.4 E-11
+1.2 E-12
+2.2 E-12
+5.8 E-10
+8.0 E-13
+6.5 E-12
+
+9.3 E-11
+2.0 E-09
+5.3 E-10
+1.7 E-09
+1.4 E-08
+1.1 E-10
+5.5 E-08
+
+4.9 E-11
+3.2 E-09
+4.3 E-10
+2.2 E-09
+3.5 E-09
+1.6 E-10
+5.6 E-10
+
+4 E+05
+9 E+03
+4 E+05
+
+2 E+05
+3 E+03
+2 E+04
+5 E+03
+3 E+03
+6 E+04
+2 E+04
+
+Valore operativo
 
 Nuclide figlio instabile
 
+13
+
+1000
+3
+3
+30
 3
 3
 3
@@ -4799,73 +4852,14 @@ Nuclide figlio instabile
 3
 3 -> P-32
 
-30
-
-1000
-3
-3
-
-1000
-1000
-
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
-814.501
-Appendice 3185
-
 Nuovo testo giusta il n. II dell’O del 17 nov. 1999 (RU 2000 107 934). Aggiornata giusta il n. II dell’O del 15 nov. 2000, in vigore dal 1° gen. 2001
 (RU 2000 2894).
 
-2
+814.501
 
-1
-
-185
-
-Tempo di
-dimezzamento
+Radioprotezione. O
 
 Nuclide
-
-Dati per la radioprotezione operazionale
-
-Radioprotezione
-
-2
-
-2.499 m
-14.29 d
-25.4 d
-87.44 d
-87.44 d
-3.01 E5 a
-37.21 m
-55.6 m
-35. 02 d
-269 a
-1.827 h
-7.636 m
-1.28 E9 a
-12.36 h
-22.6 h
-22.13 m
-20 m
-1.4 E5 a
-163 d
-4.53 d
-3.891 h
-3.927 h
-58.6 h
-83.83 d
-3.351 d
-43.7 h
-57.4 m
-47.3 a
 
 1
 
@@ -4903,9 +4897,52 @@ Ti-44
 Tempo di
 dimezzamento
 
-Nuclide
+Tipo di
+disintegrazione e di
+radiazione
 
-Radioprotezione. O
+einh
+Sv/Bq
+
+2
+
+3
+
+4
+
+2.499 m
+14.29 d
+25.4 d
+87.44 d
+87.44 d
+3.01 E5 a
+37.21 m
+55.6 m
+35. 02 d
+269 a
+1.827 h
+7.636 m
+1.28 E9 a
+12.36 h
+22.6 h
+22.13 m
+20 m
+1.4 E5 a
+163 d
+4.53 d
+3.891 h
+3.927 h
+58.6 h
+83.83 d
+3.351 d
+43.7 h
+57.4 m
+47.3 a
+
+eing
+Sv/Bq
+
+5
 
 
 
@@ -4938,11 +4975,13 @@ Radioprotezione. O
 
 
 
-3
-
-Tipo di
-disintegrazione e di
-radiazione
+2.9 E-09
+1.3 E-09
+1.1 E-09
+1.2 E-10
+5.1 E-09
+7.3 E-11
+7.6 E-11
 
 2.4 E-09
 2.4 E-10
@@ -4951,23 +4990,6 @@ radiazione
 9.3 E-10
 1.2 E-10
 8.5 E-11
-
-6.2 E-09
-4.3 E-10
-2.5 E-10
-8.4 E-11
-5.4 E-11
-2.9 E-10
-7.6 E-10
-1.6 E-09
-1.9 E-10
-3.5 E-10
-2.4 E-09
-1.5 E-09
-5.4 E-10
-1.7 E-09
-8.2 E-11
-5.8 E-09
 
 3.0 E-09
 2.0 E-10
@@ -4986,23 +5008,147 @@ radiazione
 6.1 E-11
 7.2 E-08
 
-5
+6.2 E-09
+4.3 E-10
+2.5 E-10
+8.4 E-11
+5.4 E-11
+2.9 E-10
+7.6 E-10
+1.6 E-09
+1.9 E-10
+3.5 E-10
+2.4 E-09
+1.5 E-09
+5.4 E-10
+1.7 E-09
+8.2 E-11
+5.8 E-09
 
-eing
-Sv/Bq
+Grandezze di apprezzamento
 
-2.9 E-09
-1.3 E-09
-1.1 E-09
-1.2 E-10
-5.1 E-09
-7.3 E-11
-7.6 E-11
+Limite di
+esenzione
 
-4
+Limiti di
+licenza
 
-einh
-Sv/Bq
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+9
+
+10
+
+11
+
+12
+
+4 E+03
+4 E+04
+5 E+04
+1 E+04
+1 E+04
+8 E+04
+1 E+05
+
+2 E+06
+4 E+06
+5 E+06
+4 E+07
+1 E+06
+7 E+07
+7 E+07
+1 E+14
+3 E+10
+5 E+07
+
+2 E+03
+1 E+04
+1 E+04
+7 E+04
+1 E+03
+4 E+04 [3]
+2 E+05
+1 E+11
+7 E+06 [4]
+5 E+04
+
+2 E+03
+2 E+04
+4 E+04
+1 E+05
+2 E+05
+3 E+04
+1 E+04
+6 E+03
+5 E+04
+3 E+04
+4 E+03
+7 E+03
+2 E+04
+6 E+03
+1 E+05
+2 E+03
+
+2 E+06
+3 E+07
+2 E+07
+1 E+08
+2 E+08
+3 E+07
+2 E+06
+2 E+06
+3 E+07
+2 E+07
+3 E+06
+1 E+06
+7 E+06
+3 E+06
+8 E+07
+7 E+04
+
+3 E+03
+2 E+04
+4 E+04
+3 E+05
+5 E+05
+3 E+04
+5 E+03
+4 E+03
+1 E+05
+7 E+04
+4 E+03
+1 E+03
+1 E+04
+7 E+03
+3 E+05
+3 E+02
+
+6
+
+7
+
+8
 
 0.371
 <0.001
@@ -5062,8 +5208,6 @@ Sv/Bq
 1000
 2
 
-7
-
 1.7
 1.6
 0.8
@@ -5093,126 +5237,20 @@ Sv/Bq
 1.6
 <0.1
 
-8
+Valore operativo
 
-2 E+03
-2 E+04
-4 E+04
-1 E+05
-2 E+05
-3 E+04
-1 E+04
-6 E+03
-5 E+04
-3 E+04
-4 E+03
-7 E+03
-2 E+04
-6 E+03
-1 E+05
-2 E+03
-
-4 E+03
-4 E+04
-5 E+04
-1 E+04
-1 E+04
-8 E+04
-1 E+05
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
-2 E+06
-3 E+07
-2 E+07
-1 E+08
-2 E+08
-3 E+07
-2 E+06
-2 E+06
-3 E+07
-2 E+07
-3 E+06
-1 E+06
-7 E+06
-3 E+06
-8 E+07
-7 E+04
-
-2 E+06
-4 E+06
-5 E+06
-4 E+07
-1 E+06
-7 E+07
-7 E+07
-1 E+14
-3 E+10
-5 E+07
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
-3 E+03
-2 E+04
-4 E+04
-3 E+05
-5 E+05
-3 E+04
-5 E+03
-4 E+03
-1 E+05
-7 E+04
-4 E+03
-1 E+03
-1 E+04
-7 E+03
-3 E+05
-3 E+02
-
-2 E+03
-1 E+04
-1 E+04
-7 E+04
-1 E+03
-4 E+04 [3]
-2 E+05
-1 E+11
-7 E+06 [4]
-5 E+04
-
-11
-
-CA
-Bq/m3
+Nuclide figlio instabile
 
 13
 
-Nuclide figlio instabile
+3
+3
+10
+30
+30
+3
+3
+3 -> Ar-39
 
 3
 3
@@ -5232,54 +5270,11 @@ Nuclide figlio instabile
 3
 30 -> Sc-44 [6]
 
-3
-3
-10
-30
-30
-3
-3
-3 -> Ar-39
-
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
 814.501
 
-2
+Radioprotezione
 
-3.08 h
-32.6 m
-16.238 d
-330 d
-22.96 h
-42.09 m
-27.704 d
-46.2 m
-5.591 d
-21.1 m
-3.7 E6 a
-312.5 d
-2.5785 h
-8.275 h
-2.70 a
-44.529 d
-1 E5 a
-17.54 h
-78.76 d
-270.9 d
-70.80 d
-9.15 h
-5.271 a
-10.47 m
-1.65 h
-13.91 m
-6.10 d
-36.08 h
+Nuclide
 
 1
 
@@ -5317,10 +5312,47 @@ Ni-57
 Tempo di
 dimezzamento
 
-Nuclide
+2
 
-Radioprotezione
+3.08 h
+32.6 m
+16.238 d
+330 d
+22.96 h
+42.09 m
+27.704 d
+46.2 m
+5.591 d
+21.1 m
+3.7 E6 a
+312.5 d
+2.5785 h
+8.275 h
+2.70 a
+44.529 d
+1 E5 a
+17.54 h
+78.76 d
+270.9 d
+70.80 d
+9.15 h
+5.271 a
+10.47 m
+1.65 h
+13.91 m
+6.10 d
+36.08 h
 
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+3
+
+4
 
 
  
@@ -5352,12 +5384,6 @@ Radioprotezione
 
 
 
-3
-
-Tipo di
-disintegrazione e di
-radiazione
-
 1.5 E-10
 5.0 E-11
 2.7 E-09
@@ -5387,10 +5413,56 @@ radiazione
 9.6 E-10
 7.6 E-10
 
-4
-
-einh
+eing
 Sv/Bq
+
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 1.5 E-10
 6.3 E-11
@@ -5420,11 +5492,6 @@ Sv/Bq
 4.7 E-11
 8.6 E-10
 8.7 E-10
-
-5
-
-eing
-Sv/Bq
 
 0.136
 0.156
@@ -5484,8 +5551,6 @@ Sv/Bq
 60
 700
 
-7
-
 1.5
 1.7
 1.0
@@ -5514,8 +5579,6 @@ Sv/Bq
 1.8
 0.1
 0.8
-
-8
 
 7 E+04
 2 E+05
@@ -5546,27 +5609,6 @@ Sv/Bq
 1 E+04
 1 E+04
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 3 E+07
 1 E+08
 2 E+06
@@ -5595,14 +5637,6 @@ Grandezze di apprezzamento
 1 E+08
 5 E+06
 7 E+06
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 2 E+05
 4 E+05
@@ -5633,11 +5667,6 @@ licenza
 9 E+03
 1 E+04
 
-11
-
-CA
-Bq/m3
-
 3
 3
 3
@@ -5666,71 +5695,48 @@ Bq/m3
 3
 30
 10
-
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
--> Co-56 [6]
--> Co-57
-
--> Co-60 [6]
-
--> Co-58 [6]
-
--> Co-60m
--> Fe-55
-
--> Mn-52m [6]
-
--> Mn-52
-
--> Cr-51
-
--> V-48 [6]
--> V-49
-
-13
 
 Nuclide figlio instabile
 
+13
+
+-> V-48 [6]
+-> V-49
+-> Cr-51
+-> Mn-52
+
+-> Mn-52m [6]
+-> Co-60m
+-> Fe-55
+
+-> Co-58 [6]
+-> Co-60 [6]
+-> Co-56 [6]
+-> Co-57
+
 814.501
+
+Radioprotezione. O
+
+Nuclide
+
+Tempo di
+dimezzamento
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+1
 
 2
 
-7.5 E4 a
-96 a
-2.520 h
-54.6 h
-23.2 m
-3.408 h
-12.701 h
-61.86 h
-9.26 h
-38.1 m
-243.9 d
-57 m
-13.76 h
-3.92 h
-46.5 h
-15.2 m
-9.40 h
-78.26 h
-68.0 m
-21.15 m
-14.1 h
-4.91 h
-2.27 h
-18.7 m
-288d
-39.05 h
-11.8 d
-82.78 m
+3
 
-1
+4
 
 Ni-59
 Ni-63
@@ -5761,19 +5767,34 @@ Ge-69
 Ge-71
 Ge-75
 
-71
-
-Tempo di
-dimezzamento
-
-Nuclide
-
-Radioprotezione. O
-
-4
-
-einh
-Sv/Bq
+7.5 E4 a
+96 a
+2.520 h
+54.6 h
+23.2 m
+3.408 h
+12.701 h
+61.86 h
+9.26 h
+38.1 m
+243.9 d
+57 m
+13.76 h
+3.92 h
+46.5 h
+15.2 m
+9.40 h
+78.26 h
+68.0 m
+21.15 m
+14.1 h
+4.91 h
+2.27 h
+18.7 m
+288d
+39.05 h
+11.8 d
+82.78 m
 
 
 2.2 E-10
@@ -5849,11 +5870,58 @@ Sv/Bq
 
 5.4 E-11
 
-3
+71
 
-Tipo di
-disintegrazione e di
-radiazione
+eing
+Sv/Bq
+
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 6.3 E-11
 1.5 E-10
@@ -5883,11 +5951,6 @@ radiazione
 2.4 E-10
 1.2 E-11
 4.6 E-11
-
-5
-
-eing
-Sv/Bq
 
 <0.001
 <0.001
@@ -5947,8 +6010,6 @@ Sv/Bq
 10
 1000
 
-7
-
 <0.1
 <0.1
 1.6
@@ -5977,8 +6038,6 @@ Sv/Bq
 0.6
 <0.1
 1.6
-
-8
 
 2 E+05
 7 E+04
@@ -6009,27 +6068,6 @@ Sv/Bq
 8 E+05
 2 E+05
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 2 E+07
 1 E+07
 4 E+07
@@ -6058,14 +6096,6 @@ Grandezze di apprezzamento
 1 E+07
 5 E+08
 9 E+07
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 4 E+04
 2 E+04
@@ -6096,11 +6126,6 @@ licenza
 8 E+05
 2 E+05
 
-11
-
-CA
-Bq/m3
-
 1000
 1000
 3
@@ -6130,58 +6155,23 @@ Bq/m3
 1000
 3
 
-12
+Nuclide figlio instabile
 
-CS
-Bq/cm2
+13
 
-Valore operativo
+-> Zn-69
+-> Ga-72 [6]
+-> Zn-65
 
 -> Ga-66 [6]
 -> Ga-67
 -> Ga-68 [6]
 
--> Ga-72 [6]
--> Zn-65
-
--> Zn-69
-
-13
-
-Nuclide figlio instabile
-
 814.501
 
-2
+Radioprotezione
 
-11.3 h
-87 m
-15.2 m
-52.6 m
-64.8 h
-26.0 h
-80.30 d
-17.76 d
-26.32 h
-38.8 h
-90.7 m
-41.0 m
-7.15 h
-39 m
-119.8 d
-6.5 E4 a
-18.5 m
-57.25 m
-22.5 m
-25.3 m
-41.5 m
-98 m
-16.2 h
-56 h
-17.4 m
-4.42 h
-35.30 h
-2.39 h
+Nuclide
 
 1
 
@@ -6219,16 +6209,48 @@ Br-83
 Tempo di
 dimezzamento
 
-Nuclide
+2
 
-Radioprotezione
+11.3 h
+87 m
+15.2 m
+52.6 m
+64.8 h
+26.0 h
+80.30 d
+17.76 d
+26.32 h
+38.8 h
+90.7 m
+41.0 m
+7.15 h
+39 m
+119.8 d
+6.5 E4 a
+18.5 m
+57.25 m
+22.5 m
+25.3 m
+41.5 m
+98 m
+16.2 h
+56 h
+17.4 m
+4.42 h
+35.30 h
+2.39 h
 
-
-
-4
+Tipo di
+disintegrazione e di
+radiazione
 
 einh
 Sv/Bq
+
+3
+
+4
+
 
  
 4.5 E-10
@@ -6306,11 +6328,56 @@ Sv/Bq
  
 6.7 E-11
 
-3
+eing
+Sv/Bq
 
-Tipo di
-disintegrazione e di
-radiazione
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 3.3 E-10
 1.2 E-10
@@ -6340,11 +6407,6 @@ radiazione
 1.1 E-10
 5.4 E-10
 4.3 E-11
-
-5
-
-eing
-Sv/Bq
 
 0.163
 0.045
@@ -6404,8 +6466,6 @@ Sv/Bq
 1000
 1000
 
-7
-
 1.6
 1.5
 1.7
@@ -6434,8 +6494,6 @@ Sv/Bq
 <0.1
 1.4
 1.5
-
-8
 
 3 E+04
 8 E+04
@@ -6466,27 +6524,6 @@ Sv/Bq
 2 E+04
 2 E+05
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 1 E+07
 4 E+07
 1 E+08
@@ -6515,14 +6552,6 @@ Grandezze di apprezzamento
 5 E+07
 6 E+06
 7 E+07
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 2 E+04
 6 E+04
@@ -6553,11 +6582,6 @@ licenza
 9 E+03
 1 E+05
 
-11
-
-CA
-Bq/m3
-
 3
 3
 3
@@ -6587,65 +6611,29 @@ Bq/m3
 3
 3
 
-12
+Nuclide figlio instabile
 
-CS
-Bq/cm2
+13
 
-Valore operativo
-
--> Br-80
-
--> Se-75
-
--> Se-81
--> Br-83
+-> As-78 [6]
+-> Ge-69
+-> Ge-71
 
 -> As-70 [6]
 -> As-73
 -> Se-73
 
--> Ge-71
+-> Se-81
+-> Br-83
+-> Se-75
 
--> As-78 [6]
--> Ge-69
-
-13
-
-Nuclide figlio instabile
+-> Br-80
 
 814.501
 
-2
+Radioprotezione. O
 
-31.80 m
-35.04 h
-2.1 E5 a
-1.83 h
-10.72 a
-4.48 h
-76.3 m
-2.84 h
-3.18 m
-22.9 m
-4.58 h
-32 m
-6.2 h
-86.2 d
-32.77 d
-18.66 d
-4.7 E10 a
-17.8 m
-15.2 m
-100m
-25.5 m
-25.0 d
-32.4 h
-64.84 d
-69.5 m
-2.805 h
-50.5 d
-29.12 a
+Nuclide
 
 1
 
@@ -6683,16 +6671,49 @@ Sr-90
 Tempo di
 dimezzamento
 
-Nuclide
-
-Radioprotezione. O
-
-
-
-4
+Tipo di
+disintegrazione e di
+radiazione
 
 einh
 Sv/Bq
+
+2
+
+3
+
+4
+
+31.80 m
+35.04 h
+2.1 E5 a
+1.83 h
+10.72 a
+4.48 h
+76.3 m
+2.84 h
+3.18 m
+22.9 m
+4.58 h
+32 m
+6.2 h
+86.2 d
+32.77 d
+18.66 d
+4.7 E10 a
+17.8 m
+15.2 m
+100m
+25.5 m
+25.0 d
+32.4 h
+64.84 d
+69.5 m
+2.805 h
+50.5 d
+29.12 a
+
+
 
  
 6.2 E-11
@@ -6752,38 +6773,87 @@ Sv/Bq
 
 7.7 E-08
 
+eing
+Sv/Bq
+
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+11
+
+12
+
+1 E+05
+3 E+05
+7 E+06
+1 E+09
+5 E+06 [4]
+5 E+05
+8 E+04
+2 E+04 [1]
+3 E+04
+3 E+05
+1 E+05
+6 E+05
+4 E+04
+8 E+03
+6 E+03
+6 E+03
+1 E+04
+3 E+05
+3 E+05
+4 E+04
+1 E+05
+1 E+03
+2 E+04
+1 E+04
+1 E+06
+2 E+05
+1 E+03
+1 E+02
+
 3
-
-Tipo di
-disintegrazione e di
-radiazione
-
-5.0 E-11
-5.4 E-11
-9.7 E-12
-1.3 E-10
-1.9 E-09
-2.8 E-09
-2.8 E-09
-1.5 E-09
-9.0 E-11
-4.7 E-11
-3.5 E-10
-7.8 E-11
-6.1 E-09
-5.8 E-10
-5.6 E-10
-6.1 E-12
-3.3 E-11
-2.6 E-09
-2.8 E-08
-
-8.8 E-11
 
 5
 
-eing
-Sv/Bq
+6
+
+7
+
+8
+
+9
+
+10
+
+8.8 E-11
 
 0.923
 0.042
@@ -6843,8 +6913,6 @@ Sv/Bq
 1000
 1000
 
-7
-
 1.7
 0.2
 <0.1
@@ -6874,50 +6942,7 @@ Sv/Bq
 1.6
 1.4
 
-8
-
-2 E+05
-2 E+05
-1 E+06
-8 E+04
-5 E+03
-4 E+03
-4 E+03
-7 E+03
 1 E+05
-2 E+05
-3 E+04
-1 E+05
-2 E+03
-2 E+04
-2 E+04
-2 E+06
-3 E+05
-4 E+03
-4 E+02
-
-1 E+05
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
 
 8 E+07
 3 E+08
@@ -6948,51 +6973,51 @@ Grandezze di apprezzamento
 9 E+05
 6 E+04
 
-10
+5.0 E-11
+5.4 E-11
+9.7 E-12
+1.3 E-10
+1.9 E-09
+2.8 E-09
+2.8 E-09
+1.5 E-09
+9.0 E-11
+4.7 E-11
+3.5 E-10
+7.8 E-11
+6.1 E-09
+5.8 E-10
+5.6 E-10
+6.1 E-12
+3.3 E-11
+2.6 E-09
+2.8 E-08
 
-LA
-Bq
-
-Limiti di
-licenza
-
-1 E+05
-3 E+05
-7 E+06
-1 E+09
-5 E+06 [4]
-5 E+05
-8 E+04
-2 E+04 [1]
-3 E+04
-3 E+05
-1 E+05
-6 E+05
-4 E+04
-8 E+03
-6 E+03
-6 E+03
-1 E+04
-3 E+05
-3 E+05
-4 E+04
-1 E+05
-1 E+03
-2 E+04
-1 E+04
-1 E+06
 2 E+05
-1 E+03
-1 E+02
+2 E+05
+1 E+06
+8 E+04
+5 E+03
+4 E+03
+4 E+03
+7 E+03
+1 E+05
+2 E+05
+3 E+04
+1 E+05
+2 E+03
+2 E+04
+2 E+04
+2 E+06
+3 E+05
+4 E+03
+4 E+02
 
-11
-
-CA
-Bq/m3
-
-13
+Valore operativo
 
 Nuclide figlio instabile
+
+13
 
 -> Kr-85
 -> Rb-87
@@ -7018,47 +7043,11 @@ Nuclide figlio instabile
 3
 3 -> Y-90 [6]
 
-3
-
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
 814.501
 
-2
+Radioprotezione
 
-9.5 h
-2.71 h
-14.74 h
-48 m
-80.3 h
-106.64 d
-64.0 h
-3.19 h
-58.51 d
-49.71 m
-3.54 h
-10.1 h
-19.1 m
-10.7 m
-16.5 h
-83.4 d
-78.43 h
-1.53 E6 a
-63.98 d
-16.90 h
-14.3 m
-66 m
-122 m
-14.60 h
-680 a
-62 d
-10.15 d
-13.6 a
+Nuclide
 
 1
 
@@ -7096,10 +7085,47 @@ Nb-93m
 Tempo di
 dimezzamento
 
-Nuclide
+2
 
-Radioprotezione
+9.5 h
+2.71 h
+14.74 h
+48 m
+80.3 h
+106.64 d
+64.0 h
+3.19 h
+58.51 d
+49.71 m
+3.54 h
+10.1 h
+19.1 m
+10.7 m
+16.5 h
+83.4 d
+78.43 h
+1.53 E6 a
+63.98 d
+16.90 h
+14.3 m
+66 m
+122 m
+14.60 h
+680 a
+62 d
+10.15 d
+13.6 a
 
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+3
+
+4
 
 
  
@@ -7131,12 +7157,6 @@ Radioprotezione
 
 
 
-3
-
-Tipo di
-disintegrazione e di
-radiazione
-
 5.7 E-10
 3.4 E-10
 8.1 E-10
@@ -7166,10 +7186,60 @@ radiazione
 5.9 E-10
 8.6 E-10
 
-4
-
-einh
+eing
 Sv/Bq
+
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+Nuclide figlio instabile
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
 
 7.6 E-10
 4.9 E-10
@@ -7200,10 +7270,30 @@ Sv/Bq
 6.0 E-10
 1.2 E-10
 
-5
-
-eing
-Sv/Bq
+0.117
+0.194
+0.515
+0.034
+0.080
+0.380
+0.007
+0.098
+0.001
+0.082
+0.546
+0.098
+1.111
+1.219
+0.069
+0.076
+0.182
+<0.001
+0.112
+0.027
+0.719
+0.306
+0.392
+0.574
 
 1000
 1000
@@ -7230,39 +7320,6 @@ Sv/Bq
 700
 2000
 
-<1
-
-0.117
-0.194
-0.515
-0.034
-0.080
-0.380
-0.007
-0.098
-0.001
-0.082
-0.546
-0.098
-1.111
-1.219
-0.069
-0.076
-0.182
-<0.001
-0.112
-0.027
-0.719
-0.306
-0.392
-0.574
-
-0.003
-
-7
-
-<0.1
-
 1.6
 1.4
 0.8
@@ -7288,94 +7345,7 @@ Sv/Bq
 1.3
 1.9
 
-8
-
-1 E+04
-2 E+04
-1 E+04
-2 E+05
-2 E+04
-8 E+03
-4 E+03
-6 E+04
-4 E+03
-9 E+05
-2 E+04
-8 E+03
-1 E+05
-2 E+05
-1 E+04
-3 E+04
-1 E+04
-4 E+04
-1 E+04
-5 E+03
-2 E+05
-7 E+04
-3 E+04
-8 E+03
-2 E+05
-2 E+04
-2 E+04
-8 E+04
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
-9 E+06
-1 E+07
-6 E+06
-1 E+08
-9 E+06
-2 E+06
-3 E+06
-4 E+07
-8 E+05
-3 E+08
-2 E+07
-8 E+06
-1 E+08
-2 E+08
-7 E+06
-1 E+06
-7 E+06
-2 E+05
-1 E+06
-4 E+06
-1 E+08
-4 E+07
-3 E+07
-5 E+06
-1 E+06
-2 E+06
-8 E+06
-6 E+06
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
+<0.1
 
 1 E+04
 2 E+04
@@ -7406,45 +7376,106 @@ licenza
 1 E+04
 1 E+04
 
-11
+-> Y-91m, Y-91
+-> Y-92 [6]
 
-CA
-Bq/m3
+<1
+
+9 E+06
+1 E+07
+6 E+06
+1 E+08
+9 E+06
+2 E+06
+3 E+06
+4 E+07
+8 E+05
+3 E+08
+2 E+07
+8 E+06
+1 E+08
+2 E+08
+7 E+06
+1 E+06
+7 E+06
+2 E+05
+1 E+06
+4 E+06
+1 E+08
+4 E+07
+3 E+07
+5 E+06
+1 E+06
+2 E+06
+8 E+06
+6 E+06
+
+3
+3
+10
+30
+100
+30
+3
+30
+3
+30
+3
+3
+3
+3
+30
+100
+10
+100
+3
+3
+3
+3
+3
+3
+
+0.003
+
+1 E+04
+2 E+04
+1 E+04
+2 E+05
+2 E+04
+8 E+03
+4 E+03
+6 E+04
+4 E+03
+9 E+05
+2 E+04
+8 E+03
+1 E+05
+2 E+05
+1 E+04
+3 E+04
+1 E+04
+4 E+04
+1 E+04
+5 E+03
+2 E+05
+7 E+04
+3 E+04
+8 E+03
+2 E+05
+2 E+04
+2 E+04
+8 E+04
 
 1000
 
-3
-3
-10
-30
-100
-30
-3
-30
-3
-30
-3
-3
-3
-3
-30
-100
-10
-100
-3
-3
-3
-3
-3
-3
+-> Y-86 [6]
 
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
+-> Y-90
+-> Y-91
+-> Zr-93
+-> Zr-95 [6]
+-> Y-86 [6]
+-> Y-88 [6]
 -> Nb-93m
 -> Nb-95 [6]
 -> Nb-97
@@ -7452,57 +7483,11 @@ Valore operativo
 -> Zr-89
 -> Zr-89
 
--> Zr-95 [6]
--> Y-86 [6]
--> Y-88 [6]
-
--> Zr-93
-
--> Y-91
-
--> Y-90
-
--> Y-86 [6]
-
--> Y-91m, Y-91
--> Y-92 [6]
-
-13
-
-Nuclide figlio instabile
-
 814.501
 
-2
+Radioprotezione. O
 
-2.03 E4 a
-35.15 d
-86.6 h
-23.35 h
-72.1 m
-51.5 m
-5.67 h
-3.5 E3 a
-6.85 h
-66.0 h
-14.62 m
-2.75 h
-43.5 m
-293 m
-52 m
-20.0 h
-61 d
-4.28 d
-51.5 m
-2.6 E6 a
-87 d
-4.2 E6 a
-2.13 E5 a
-6.02 h
-14.2 m
-18.2 m
-51.8 m
-2.9 d
+Nuclide
 
 1
 
@@ -7540,9 +7525,47 @@ Ru-97
 Tempo di
 dimezzamento
 
-Nuclide
+Tipo di
+disintegrazione e di
+radiazione
 
-Radioprotezione. O
+einh
+Sv/Bq
+
+2
+
+3
+
+4
+
+2.03 E4 a
+35.15 d
+86.6 h
+23.35 h
+72.1 m
+51.5 m
+5.67 h
+3.5 E3 a
+6.85 h
+66.0 h
+14.62 m
+2.75 h
+43.5 m
+293 m
+52 m
+20.0 h
+61 d
+4.28 d
+51.5 m
+2.6 E6 a
+87 d
+4.2 E6 a
+2.13 E5 a
+6.02 h
+14.2 m
+18.2 m
+51.8 m
+2.9 d
 
 
 
@@ -7575,12 +7598,6 @@ Radioprotezione. O
 
 
 
-3
-
-Tipo di
-disintegrazione e di
-radiazione
-
 2.5 E-08
 1.3 E-09
 8.5 E-10
@@ -7610,10 +7627,56 @@ radiazione
 7.4 E-11
 1.6 E-10
 
-4
-
-einh
+eing
 Sv/Bq
+
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 1.7 E-09
 5.8 E-10
@@ -7643,11 +7706,6 @@ Sv/Bq
 8.1 E-11
 9.4 E-11
 1.5 E-10
-
-5
-
-eing
-Sv/Bq
 
 0.237
 0.116
@@ -7707,8 +7765,6 @@ Sv/Bq
 20
 100
 
-7
-
 1.5
 0.3
 1.4
@@ -7737,8 +7793,6 @@ Sv/Bq
 1.8
 0.1
 0.1
-
-8
 
 6 E+03
 2 E+04
@@ -7769,27 +7823,6 @@ Sv/Bq
 1 E+05
 7 E+04
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 2 E+05
 4 E+06
 6 E+06
@@ -7818,14 +7851,6 @@ Grandezze di apprezzamento
 1 E+08
 7 E+07
 3 E+07
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 3 E+02
 6 E+03
@@ -7856,11 +7881,6 @@ licenza
 1 E+05
 5 E+04
 
-11
-
-CA
-Bq/m3
-
 3
 30
 3
@@ -7890,45 +7910,38 @@ Bq/m3
 100
 100
 
-12
+Nuclide figlio instabile
 
-CS
-Bq/cm2
+13
 
-Valore operativo
+-> Nb-95 [6]
 
--> Tc-94
--> Tc-97
-
--> Tc-99
-
--> Tc-97
-
--> Tc-96
-
--> Tc-95
-
+-> Nb-90 [6]
 -> Mo-93
 -> Tc-99m, Tc-99
 -> Tc-101
 -> Mo-93
 -> Tc-93, Mo-93
 
--> Nb-90 [6]
-
--> Nb-95 [6]
-
-13
-
-Nuclide figlio instabile
+-> Tc-95
+-> Tc-96
+-> Tc-97
+-> Tc-99
+-> Tc-94
+-> Tc-97
 
 814.501
 
-2
+Radioprotezione
+
+Nuclide
 
 1
 
-76
+Tempo di
+dimezzamento
+
+2
 
 Ru-103
 39.28 d
@@ -7984,19 +7997,19 @@ Ag-106m
 Ag-108m/Ag-108 127 a
 Ag-110m/Ag-110 249.9 d
 
-Tempo di
-dimezzamento
+76
 
-Nuclide
-
-Radioprotezione
-
-
-
-4
+Tipo di
+disintegrazione e di
+radiazione
 
 einh
 Sv/Bq
+
+3
+
+4
+
 
  
 2.2 E-09
@@ -8070,11 +8083,56 @@ Sv/Bq
 
 7.3 E-09
 
-3
+eing
+Sv/Bq
 
-Tipo di
-disintegrazione e di
-radiazione
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 7.3 E-10
 2.6 E-10
@@ -8104,11 +8162,6 @@ radiazione
 1.5 E-09
 2.3 E-09
 2.8 E-09
-
-5
-
-eing
-Sv/Bq
 
 0.073
 0.119
@@ -8168,8 +8221,6 @@ Sv/Bq
 100
 500
 
-7
-
 0.6
 1.6
 1.6
@@ -8198,8 +8249,6 @@ Sv/Bq
 0.2
 0.3
 0.6
-
-8
 
 1 E+04
 4 E+04
@@ -8230,27 +8279,6 @@ Sv/Bq
 4 E+03
 4 E+03
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 2 E+06
 2 E+07
 1 E+05
@@ -8279,14 +8307,6 @@ Grandezze di apprezzamento
 3 E+06
 3 E+05
 7 E+05
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 4 E+03
 3 E+04
@@ -8317,11 +8337,6 @@ licenza
 4 E+02
 1 E+03
 
-11
-
-CA
-Bq/m3
-
 10
 3
 3
@@ -8351,70 +8366,142 @@ Bq/m3
 30
 10
 
-12
+Nuclide figlio instabile
 
-CS
-Bq/cm2
+13
 
-Valore operativo
+-> Rh-105
 
--> Ag-104 [6]
-
--> Pd-103
+-> Rh-101
+-> Rh-102
 
 -> Pd-107
 -> Rh-100 [6]
 -> Rh-101m
 -> Rh-103m
 
--> Rh-102
-
--> Rh-101
-
--> Rh-105
-
-13
-
-Nuclide figlio instabile
+-> Pd-103
+-> Ag-104 [6]
 
 814.501
 
+Radioprotezione. O
+
+Nuclide
+
+1
+
+Tempo di
+dimezzamento
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
 2
+
+3
+
+4
+
+
+eing
+Sv/Bq
+
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+12
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+Ag-111
+Ag-112
+Ag-115
 
 7.45 d
 3.12 h
 20.0 m
 
-57.7 m
-6.49 h
-464 d
-9.3 E15 a
-13.6 a
-53.46 h
-44.6 d
-2.49 h
-3.36 h
-4.2 h
-4.9 h
-69.1 m
-2.83 d
-14.4 m
-1.658 h
-49.51 d
-5.1 E14 a
-4.486 h
-54.15 m
-43.8 m
-116.5 m
-18.0 m
-4.0 h
-35.3 m
+ 
+
+
 
-1
+1.6 E-09
+2.6 E-10
+4.4 E-11
 
-Ag-111
-Ag-112
-Ag-115
+1.3 E-09
+4.3 E-10
+6.0 E-11
+
+0.004
+0.640
+0.181
+
+1000
+1000
+1000
+
+1.6
+1.7
+1.7
+
+8 E+03
+2 E+04
+2 E+05
+
+3 E+06
+2 E+07
+1 E+08
+
+5 E+03
+3 E+04
+2 E+05
 
 Cd-104
 Cd-107
@@ -8441,41 +8528,30 @@ In-119m/In-119
 Sn-110
 Sn-111
 
-77
-
-Tempo di
-dimezzamento
-
-Nuclide
-
-Radioprotezione. O
-
-
-
-5.8 E-11
-6.2 E-11
-2.0 E-09
-2.5 E-08
-2.3 E-08
-1.4 E-09
-3.3 E-09
-2.8 E-10
-2.8 E-10
-6.6 E-11
-2.4 E-10
-1.0 E-10
-2.9 E-10
-1.0 E-11
-2.8 E-11
-4.1 E-09
-3.2 E-08
-8.6 E-11
-6.4 E-11
-3.1 E-11
-1.2 E-10
-4.7 E-11
-3.5 E-10
-2.3 E-11
+57.7 m
+6.49 h
+464 d
+9.3 E15 a
+13.6 a
+53.46 h
+44.6 d
+2.49 h
+3.36 h
+4.2 h
+4.9 h
+69.1 m
+2.83 d
+14.4 m
+1.658 h
+49.51 d
+5.1 E14 a
+4.486 h
+54.15 m
+43.8 m
+116.5 m
+18.0 m
+4.0 h
+35.3 m
 
 
 6.3 E-11
@@ -8540,33 +8616,30 @@ Radioprotezione. O
  
 2.2 E-11
 
-5
-
-eing
-Sv/Bq
-
-1.3 E-09
-4.3 E-10
-6.0 E-11
-
-4
-
-einh
-Sv/Bq
-
-1.6 E-09
-2.6 E-10
-4.4 E-11
-
- 
-
-
-
-3
-
-Tipo di
-disintegrazione e di
-radiazione
+5.8 E-11
+6.2 E-11
+2.0 E-09
+2.5 E-08
+2.3 E-08
+1.4 E-09
+3.3 E-09
+2.8 E-10
+2.8 E-10
+6.6 E-11
+2.4 E-10
+1.0 E-10
+2.9 E-10
+1.0 E-11
+2.8 E-11
+4.1 E-09
+3.2 E-08
+8.6 E-11
+6.4 E-11
+3.1 E-11
+1.2 E-10
+4.7 E-11
+3.5 E-10
+2.3 E-11
 
 0.062
 0.030
@@ -8593,9 +8666,6 @@ radiazione
 0.064
 0.087
 
-0.004
-0.640
-0.181
 20
 20
 5
@@ -8620,12 +8690,6 @@ radiazione
 1000
 70
 400
-
-1000
-1000
-1000
-
-7
 
 0.1
 0.6
@@ -8652,12 +8716,6 @@ radiazione
 0.1
 0.6
 
-1.6
-1.7
-1.7
-
-8
-
 2 E+05
 2 E+05
 5 E+03
@@ -8682,31 +8740,6 @@ radiazione
 2 E+05
 3 E+04
 4 E+05
-
-8 E+03
-2 E+04
-2 E+05
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
 
 8 E+07
 5 E+07
@@ -8733,18 +8766,6 @@ Grandezze di apprezzamento
 2 E+07
 2 E+08
 
-3 E+06
-2 E+07
-1 E+08
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
 1 E+05
 8 E+04
 9 E+02
@@ -8770,18 +8791,11 @@ licenza
 3 E+04
 4 E+05
 
-5 E+03
-3 E+04
-2 E+05
-
-11
-
-CA
-Bq/m3
-
-13
+77
 
 Nuclide figlio instabile
+
+13
 
 3
 3
@@ -8812,47 +8826,29 @@ Cd-115m
 100 -> In-110S [6]
 10 -> In-111
 
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
 814.501
+
+Radioprotezione
+
+Nuclide
+
+Tempo di
+dimezzamento
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+1
 
 2
 
-115.1 d
-13.61 d
-293.0 d
-27.06 h
-55 a
-129.2 d
-40.08 m
-9.64 d
-1.0 E5 a
-2.10 h
-59.1 m
-31.8 m
-15.8 m
-60.3 m
-2.80 h
-5.00 h
-38.1 h
-15.89 m
-5.76 d
-2.70 d
-60.20 d
-20.2 m
-2.77 a
-12.4 d
-19.0 m
-3.85 d
+3
 
-10.4 m
-
-1
+4
 
 Sn-113
 Sn-117m
@@ -8881,47 +8877,32 @@ Sb-126
 Sb-126m
 Sb-127
 
-Sb-128S [2]
-
-78
-
-Tempo di
-dimezzamento
-
-Nuclide
-
-Radioprotezione
-
-4
-
-1.9 E-09
-2.2 E-09
-1.5 E-09
-2.8 E-10
-3.3 E-09
-5.6 E-09
-4.4 E-11
-2.8 E-09
-1.8 E-08
-2.0 E-10
-1.5 E-10
-2.3 E-11
-2.3 E-11
-8.5 E-11
-2.7 E-11
-2.3 E-10
-5.9 E-11
-1.2 E-11
-1.3 E-09
-1.2 E-09
-4.7 E-09
-8.3 E-12
-3.3 E-09
-3.2 E-09
-3.3 E-11
-1.7 E-09
-
-2.6 E-11
+115.1 d
+13.61 d
+293.0 d
+27.06 h
+55 a
+129.2 d
+40.08 m
+9.64 d
+1.0 E5 a
+2.10 h
+59.1 m
+31.8 m
+15.8 m
+60.3 m
+2.80 h
+5.00 h
+38.1 h
+15.89 m
+5.76 d
+2.70 d
+60.20 d
+20.2 m
+2.77 a
+12.4 d
+19.0 m
+3.85 d
 
 
 
@@ -8950,18 +8931,91 @@ Radioprotezione
 
 
 
+Sb-128S [2]
+
+10.4 m
+
 
 
-einh
+78
+
+eing
 Sv/Bq
 
-3
+Grandezze di apprezzamento
 
-Tipo di
-disintegrazione e di
-radiazione
+Limite di
+esenzione
 
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+1.9 E-09
+2.2 E-09
+1.5 E-09
+2.8 E-10
+3.3 E-09
+5.6 E-09
+4.4 E-11
+2.8 E-09
+1.8 E-08
+2.0 E-10
+1.5 E-10
+2.3 E-11
+2.3 E-11
+8.5 E-11
+2.7 E-11
+2.3 E-10
+5.9 E-11
+1.2 E-11
+1.3 E-09
+1.2 E-09
+4.7 E-09
+8.3 E-12
+3.3 E-09
+3.2 E-09
 3.3 E-11
+1.7 E-09
 
 7.3 E-10
 7.1 E-10
@@ -8990,13 +9044,6 @@ radiazione
 3.6 E-11
 1.7 E-09
 
-5
-
-eing
-Sv/Bq
-
-0.313
-
 0.019
 0.038
 0.011
@@ -9023,7 +9070,6 @@ Sv/Bq
 0.434
 0.239
 0.106
-1000
 
 4
 3000
@@ -9052,10 +9098,6 @@ Sv/Bq
 1000
 1000
 
-7
-
-1.8
-
 <0.1
 2.4
 <0.1
@@ -9082,10 +9124,6 @@ Sv/Bq
 1.5
 1.5
 1.6
-
-8
-
-3 E+05
 
 1 E+04
 1 E+04
@@ -9114,29 +9152,6 @@ Sv/Bq
 3 E+05
 6 E+03
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
-2 E+08
-
 3 E+06
 2 E+06
 3 E+06
@@ -9163,16 +9178,6 @@ Grandezze di apprezzamento
 2 E+06
 2 E+08
 3 E+06
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
-3 E+05
 
 4 E+03
 4 E+03
@@ -9201,13 +9206,6 @@ licenza
 3 E+05
 5 E+03
 
-11
-
-CA
-Bq/m3
-
-3
-
 100
 3
 300
@@ -9235,73 +9233,183 @@ Bq/m3
 3
 3
 
-12
+2.6 E-11
 
-CS
-Bq/cm2
+3.3 E-11
 
-Valore operativo
+0.313
 
--> Sb-126 [6]
--> Te-127,
-Te-127m
+1000
 
--> Sb-124 [6]
--> Te-125m
+1.8
 
+3 E+05
+
+2 E+08
+
+3 E+05
+
+3
+
+Nuclide figlio instabile
+
+13
+
+-> In-113m
+
+-> Sn-121
 -> Sb-125
 -> Sb-126 [6]
 -> Sb-127 [6]
 -> Sb-128S [6]
 
--> Sn-121
-
--> In-113m
-
-13
-
-Nuclide figlio instabile
+-> Sb-124 [6]
+-> Te-125m
+-> Sb-126 [6]
+-> Te-127,
+Te-127m
 
 814.501
 
-2
+Radioprotezione. O
 
-9.01 h
-4.32 h
-
-40 m
-23 m
-
-2.49 h
-16 h
-17 d
-154 d
-1 E13 a
-119.7 d
-58 d
-9.35 h
-109 d
-69.6 m
-33.6 d
-25 m
-30 h
-78.2 h
-12.45 m
-55.4 m
-41.8 m
-81.0 m
-53 m
-2.12 h
-13.2 h
-4.18 d
+Nuclide
 
 1
+
+Tempo di
+dimezzamento
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+2
+
+3
+
+4
+
+
+eing
+Sv/Bq
+
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+12
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
 
 Sb-128L [2]
 Sb-129
 
+9.01 h
+4.32 h
+
+ 
+
+
+6.7 E-10
+3.5 E-10
+
+7.6 E-10
+4.2 E-10
+
+0.472
+0.212
+
+1000
+1000
+
+1.8
+1.6
+
+1 E+04
+2 E+04
+
+7 E+06
+1 E+07
+
+1 E+04
+2 E+04
+
 Sb-130
 Sb-131
+
+40 m
+23 m
+
+
+
+
+9.1 E-11
+8.3 E-11
+
+9.1 E-11
+1.0 E-10
+
+0.505
+0.278
+
+2000
+1000
+
+2.1
+1.7
+
+1 E+05
+1 E+05
+
+5 E+07
+6 E+07
+
+9 E+04
+1 E+05
 
 Te-116
 Te-119m
@@ -9326,43 +9434,28 @@ I-121
 I-123
 I-124
 
-79
-
-Tempo di
-dimezzamento
-
-Nuclide
-
-Radioprotezione. O
-
-9.1 E-11
-8.3 E-11
-
-1.7 E-10
-6.3 E-10
-4.4 E-10
-3.6 E-09
-5.0 E-09
-3.4 E-09
-2.9 E-09
-1.8 E-10
-6.2 E-09
-5.7 E-11
-5.4 E-09
-6.1 E-11
-1.6 E-09
-3.0 E-09
-4.4 E-11
-1.9 E-10
-1.1 E-10
-1.9 E-10
-1.4 E-10
-3.9 E-11
-1.1 E-10
-6.3 E-09
-
-
-
+2.49 h
+16 h
+17 d
+154 d
+1 E13 a
+119.7 d
+58 d
+9.35 h
+109 d
+69.6 m
+33.6 d
+25 m
+30 h
+78.2 h
+12.45 m
+55.4 m
+41.8 m
+81.0 m
+53 m
+2.12 h
+13.2 h
+4.18 d
 
 
 
@@ -9387,24 +9480,28 @@ Radioprotezione. O
 
 
 
-4
-
-6.7 E-10
-3.5 E-10
-
-
-
-einh
-Sv/Bq
-
- 
-
-
-3
-
-Tipo di
-disintegrazione e di
-radiazione
+1.7 E-10
+6.3 E-10
+4.4 E-10
+3.6 E-09
+5.0 E-09
+3.4 E-09
+2.9 E-09
+1.8 E-10
+6.2 E-09
+5.7 E-11
+5.4 E-09
+6.1 E-11
+1.6 E-09
+3.0 E-09
+4.4 E-11
+1.9 E-10
+1.1 E-10
+1.9 E-10
+1.4 E-10
+3.9 E-11
+1.1 E-10
+6.3 E-09
 
 1.7 E-10
 8.3 E-10
@@ -9429,38 +9526,11 @@ radiazione
 2.1 E-10
 1.3 E-08
 
-9.1 E-11
-1.0 E-10
-
-7.6 E-10
-4.2 E-10
-
-5
-
-eing
-Sv/Bq
+0.033
 
 8
-20
-200
-2
-400
-500
-1000
-40
-1000
-600
-2000
-2000
-700
-1000
-1000
-2000
-800
-800
-400
-400
-300
+
+0.2
 
 0.104
 0.043
@@ -9483,21 +9553,26 @@ Sv/Bq
 0.043
 0.170
 
+20
+200
+2
+400
+500
+1000
+40
+1000
+600
 2000
+2000
+700
 1000
-
 1000
-1000
-
-0.033
-
-0.505
-0.278
-
-0.472
-0.212
-
-7
+2000
+800
+800
+400
+400
+300
 
 0.1
 0.4
@@ -9519,16 +9594,6 @@ Sv/Bq
 0.4
 0.3
 0.5
-
-0.2
-
-2.1
-1.7
-
-1.8
-1.6
-
-8
 
 6 E+04
 1 E+04
@@ -9553,33 +9618,6 @@ Sv/Bq
 5 E+04
 8 E+02
 
-1 E+05
-1 E+05
-
-1 E+04
-2 E+04
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 3 E+07
 8 E+06
 1 E+07
@@ -9602,20 +9640,6 @@ Grandezze di apprezzamento
 1 E+08
 5 E+07
 8 E+05
-
-5 E+07
-6 E+07
-
-7 E+06
-1 E+07
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 5 E+04
 1 E+04
@@ -9640,20 +9664,11 @@ licenza
 8 E+04
 1 E+03
 
-9 E+04
-1 E+05
-
-1 E+04
-2 E+04
-
-11
-
-CA
-Bq/m3
-
-13
+79
 
 Nuclide figlio instabile
+
+13
 
 3
 3 -> Te-129,
@@ -9684,47 +9699,29 @@ Te-131m
 10 -> Te-123
 10
 
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
 814.501
+
+Radioprotezione
+
+Nuclide
+
+Tempo di
+dimezzamento
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+4
+
+1
 
 2
 
-60.14 d
-13.02 d
-24.99 m
-1.57 E7 a
-12.36 h
-8.04 d
-2.30 h
-83.6 m
-20.8 h
-
-52.6 m
-6.61 h
-
-20.1 h
-2.08 h
-17.0 h
-36.41 d
-8.0 d
-11.9 d
-5.245 d
-2.188 d
-9.09 h
-15.29 m
-3.83 m
-14.17 m
-45 m
-6.25 h
-32.06 h
-
-1
+3
 
 I-125
 I-126
@@ -9736,9 +9733,18 @@ I-132
 I-132m
 I-133
 
+60.14 d
+13.02 d
+24.99 m
+1.57 E7 a
+12.36 h
+8.04 d
+2.30 h
+83.6 m
+20.8 h
+
 I-134
 I-135
-
 Xe-122 / I-122
 Xe-123
 Xe-125
@@ -9757,64 +9763,58 @@ Cs-129
 
 80
 
-Tempo di
-dimezzamento
-
-Nuclide
-
-Radioprotezione
-
-2.3 E-11
-4.0 E-11
-8.1 E-11
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-3.5 E-11
-2.4 E-11
-6.0 E-11
-
-1.1 E-10
-9.3 E-10
-
-7.9 E-11
-4.6 E-10
-
-
-
-
-5
-
 eing
 Sv/Bq
 
-1.5 E-08
-2.9 E-08
-4.6 E-11
-1.1 E-07
-2.0 E-09
-2.2 E-08
-2.9 E-10
-2.2 E-10
-4.3 E-09
+Grandezze di apprezzamento
 
-4
+Limite di
+esenzione
 
-einh
-Sv/Bq
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+Nuclide figlio instabile
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 
 7.3 E-09
@@ -9839,11 +9839,148 @@ Sv/Bq
  
 2.1 E-09
 
+1.5 E-08
+2.9 E-08
+4.6 E-11
+1.1 E-07
+2.0 E-09
+2.2 E-08
+2.9 E-10
+2.2 E-10
+4.3 E-09
+
+0.033
+0.078
+0.016
+0.016
+0.325
+0.062
+0.338
+0.055
+0.093
+
+4
+700
+1000
+100
+1000
+1000
+1000
+300
+1000
+
+<0.1
+0.7
+1.5
+0.3
+1.6
+1.4
+1.7
+1.0
+1.6
+
+7 E+02
+3 E+02
+2 E+05
+9 E+01
+5 E+03
+5 E+02
+3 E+04
+5 E+04
+2 E+03
+
+7 E+05
+4 E+05
+2 E+08
+1 E+05
+5 E+06
+5 E+05
+3 E+07
+5 E+07
+2 E+06
+
+1 E+03
+6 E+02
+4 E+05
+2 E+02
+9 E+03
+8 E+02
+4 E+04
+8 E+04
+4 E+03
+
+10
+3
+3
+1
+3
+3
+3
+10
 3
 
-Tipo di
-disintegrazione e di
-radiazione
+52.6 m
+6.61 h
+
+
+
+
+1.1 E-10
+9.3 E-10
+
+0.385
+0.223
+
+1000
+1000
+
+1.8
+1.6
+
+9 E+04
+1 E+04
+
+6 E+07
+1 E+07
+
+1 E+05
+2 E+04
+
+20.1 h
+2.08 h
+17.0 h
+36.41 d
+8.0 d
+11.9 d
+5.245 d
+2.188 d
+9.09 h
+15.29 m
+3.83 m
+14.17 m
+45 m
+6.25 h
+32.06 h
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+3.5 E-11
+2.4 E-11
+6.0 E-11
 
 0.284
 0.107
@@ -9861,19 +9998,6 @@ radiazione
 0.079
 0.063
 
-0.385
-0.223
-
-0.033
-0.078
-0.016
-0.016
-0.325
-0.062
-0.338
-0.055
-0.093
-
 800
 800
 300
@@ -9889,21 +10013,6 @@ radiazione
 500
 100
 30
-
-1000
-1000
-
-4
-700
-1000
-100
-1000
-1000
-1000
-300
-1000
-
-7
 
 1.3
 0.9
@@ -9921,58 +10030,9 @@ radiazione
 0.2
 <0.1
 
-1.8
-1.6
-
-<0.1
-0.7
-1.5
-0.3
-1.6
-1.4
-1.7
-1.0
-1.6
-
-8
-
 3 E+05
 4 E+05
 2 E+05
-
-9 E+04
-1 E+04
-
-7 E+02
-3 E+02
-2 E+05
-9 E+01
-5 E+03
-5 E+02
-3 E+04
-5 E+04
-2 E+03
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
 
 7 E+07
 1 E+08
@@ -9990,27 +10050,6 @@ Grandezze di apprezzamento
 1 E+08
 6 E+07
 
-6 E+07
-1 E+07
-
-7 E+05
-4 E+05
-2 E+08
-1 E+05
-5 E+06
-5 E+05
-3 E+07
-5 E+07
-2 E+06
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
 7 E+04
 1 E+05
 3 E+05
@@ -10027,89 +10066,60 @@ licenza
 2 E+05
 1 E+05
 
-1 E+05
-2 E+04
+3
+3 -> Xe-135,
+Xe-135m
 
-1 E+03
-6 E+02
-4 E+05
-2 E+02
-9 E+03
-8 E+02
-4 E+04
-8 E+04
-4 E+03
+7.9 E-11
+4.6 E-10
 
-11
+2.3 E-11
+4.0 E-11
+8.1 E-11
 
-CA
-Bq/m3
+13
 
+-> Xe-129
+-> Xe-131m
 -> I-132 [6]
 -> Xe-133,
 Xe-133m
 
--> Xe-131m
+-> I-123
+-> I-125
 
--> Xe-129
-
-13
-
-Nuclide figlio instabile
-
+-> Xe-133
+-> Cs-135
+-> Cs-135
 -> Cs-138 [6]
 10 -> Xe-125
 30 -> Xe-127
 100
 
--> Xe-133
--> Cs-135
--> Cs-135
-
--> I-123
--> I-125
-
-3
-3 -> Xe-135,
-Xe-135m
-
-10
-3
-3
-1
-3
-3
-3
-10
-3
-
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
 814.501
 
-2
+Radioprotezione. O
+
+Nuclide
 
 1
 
-3
-
-
+Tempo di
+dimezzamento
 
 Tipo di
 disintegrazione e di
 radiazione
 
-4
-
 einh
 Sv/Bq
 
-81
+2
+
+3
+
+4
+
 
 Cs-130
 29.9 m
@@ -10232,12 +10242,58 @@ La-141
 
 2.2 E-10
 
-Tempo di
-dimezzamento
+81
 
-Nuclide
+eing
+Sv/Bq
 
-Radioprotezione. O
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 2.8 E-11
 5.8 E-11
@@ -10267,11 +10323,6 @@ Radioprotezione. O
 1.1 E-09
 2.0 E-09
 3.6 E-10
-
-5
-
-eing
-Sv/Bq
 
 0.087
 0.016
@@ -10331,8 +10382,6 @@ Sv/Bq
 1000
 1000
 
-7
-
 0.8
 <0.1
 0.1
@@ -10361,8 +10410,6 @@ Sv/Bq
 0.4
 1.8
 1.6
-
-8
 
 4 E+05
 2 E+05
@@ -10393,27 +10440,6 @@ Sv/Bq
 5 E+03
 3 E+04
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 3 E+08
 1 E+08
 1 E+07
@@ -10442,14 +10468,6 @@ Grandezze di apprezzamento
 3 E+04
 3 E+06
 2 E+07
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 6 E+05
 2 E+05
@@ -10480,11 +10498,6 @@ licenza
 6 E+03
 4 E+04
 
-11
-
-CA
-Bq/m3
-
 10
 1000
 100
@@ -10514,65 +10527,28 @@ Bq/m3
 3
 3
 
-12
+Nuclide figlio instabile
 
-CS
-Bq/cm2
+13
 
-Valore operativo
+-> Cs-134 [6]
+-> Cs-135
 
--> Ce-141
-
+-> Cs-131
+-> Ba-131
+-> Ba-133
 -> La-140 [6]
 -> La-141
 -> La-142 [6]
 -> Ba-131
 
--> Ba-133
-
--> Cs-131
--> Ba-131
-
--> Cs-135
-
--> Cs-134 [6]
-
-13
-
-Nuclide figlio instabile
+-> Ce-141
 
 814.501
 
-2
+Radioprotezione
 
-92.5 m
-14.23 m
-72.0 h
-17.6 h
-9.0 h
-34.4 h
-137.66 d
-32.501 d
-33.0 h
-284.3 d
-13.1 m
-76.6 m
-2.1 h
-4.51 h
-19.13 h
-14.6 m
-13.56 d
-17.28 m
-5.98 h
-13.6 m
-50.65 m
-5.04 h
-29.7 m
-5.5 h
-3.37 d
-2.49 h
-10.98 d
-1.73 h
+Nuclide
 
 1
 
@@ -10610,10 +10586,47 @@ Nd-149
 Tempo di
 dimezzamento
 
-Nuclide
+2
 
-Radioprotezione
+92.5 m
+14.23 m
+72.0 h
+17.6 h
+9.0 h
+34.4 h
+137.66 d
+32.501 d
+33.0 h
+284.3 d
+13.1 m
+76.6 m
+2.1 h
+4.51 h
+19.13 h
+14.6 m
+13.56 d
+17.28 m
+5.98 h
+13.6 m
+50.65 m
+5.04 h
+29.7 m
+5.5 h
+3.37 d
+2.49 h
+10.98 d
+1.73 h
 
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+3
+
+4
 
 
  
@@ -10645,12 +10658,6 @@ Radioprotezione
 
 
 
-3
-
-Tipo di
-disintegrazione e di
-radiazione
-
 1.5 E-10
 3.3 E-11
 1.6 E-09
@@ -10680,10 +10687,56 @@ radiazione
 2.1 E-09
 1.3 E-10
 
-4
-
-einh
+eing
 Sv/Bq
+
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 1.8 E-10
 5.6 E-11
@@ -10714,10 +10767,30 @@ Sv/Bq
 1.1 E-09
 1.2 E-10
 
-5
-
-eing
-Sv/Bq
+0.490
+0.219
+0.149
+0.271
+0.016
+0.016
+0.036
+0.014
+0.053
+0.005
+0.375
+0.083
+0.379
+0.028
+0.011
+<0.001
+0.000
+0.099
+0.002
+0.144
+0.061
+0.398
+0.070
+0.246
 
 1000
 1000
@@ -10743,43 +10816,6 @@ Sv/Bq
 700
 300
 500
-50
-1000
-2000
-
-0.490
-0.219
-0.149
-0.271
-0.016
-0.016
-0.036
-0.014
-0.053
-0.005
-0.375
-0.083
-0.379
-0.028
-0.011
-<0.001
-0.000
-0.099
-0.002
-0.144
-0.061
-0.398
-0.070
-0.246
-0.021
-0.027
-0.063
-
-7
-
-0.1
-1.5
-1.8
 
 1.8
 1.6
@@ -10806,7 +10842,17 @@ Sv/Bq
 0.4
 0.6
 
-8
+0.021
+0.027
+0.063
+
+50
+1000
+2000
+
+0.1
+1.5
+1.8
 
 6 E+04
 2 E+05
@@ -10837,27 +10883,6 @@ Sv/Bq
 9 E+03
 8 E+04
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 3 E+07
 2 E+08
 3 E+06
@@ -10886,14 +10911,6 @@ Grandezze di apprezzamento
 6 E+08
 2 E+06
 4 E+07
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 6 E+04
 3 E+05
@@ -10924,11 +10941,6 @@ licenza
 4 E+03
 6 E+04
 
-11
-
-CA
-Bq/m3
-
 3
 3
 10
@@ -10958,42 +10970,86 @@ Bq/m3
 3
 3
 
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
--> Pm-147
--> Pm-149
-
--> Pr-139
--> Pr-139, Nd-139
-
--> Nd-147
--> Pr-136 [6]
-
--> Pr-142
-
--> Ce-139
-
--> Ce-137
-
--> Pr-143
--> Pr-144
-
--> La-135
--> La-137
--> Ce-137, La-137
-
--> Ce-143
+Nuclide figlio instabile
 
 13
 
-Nuclide figlio instabile
+-> Ce-143
+-> La-135
+-> La-137
+-> Ce-137, La-137
+-> Pr-143
+-> Pr-144
+-> Ce-137
+-> Ce-139
+-> Pr-142
+
+-> Nd-147
+-> Pr-136 [6]
+-> Pr-139
+-> Pr-139, Nd-139
+-> Pm-147
+-> Pm-149
 
 814.501
+
+Radioprotezione. O
+
+Nuclide
+
+1
+
+Tempo di
+dimezzamento
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+2
+
+3
+
+4
+
+
+ 
+
+
+Nd-151
+Pm-141
+
+12.44 m
+20.90 m
+
+Pm-143
+Pm-144
+Pm-145
+Pm-146
+Pm-147
+Pm-148
+Pm-148m
+Pm-149
+Pm-150
+Pm-151
+Sm-141
+Sm-141m
+Sm-142/Pm-142
+Sm-145
+Sm-146
+Sm-147
+Sm-151
+Sm-153
+Sm-155
+Sm-156
+Eu-145
+Eu-146
+Eu-147
+Eu-148
+Eu-149
 
 265 d
 
@@ -11042,61 +11098,82 @@ Nuclide figlio instabile
 93.1 d
 
 
-Pm-143
-Pm-144
-Pm-145
-Pm-146
-Pm-147
-Pm-148
-Pm-148m
-Pm-149
-Pm-150
-Pm-151
-Sm-141
-Sm-141m
-Sm-142/Pm-142
-Sm-145
-Sm-146
-Sm-147
-Sm-151
-Sm-153
-Sm-155
-Sm-156
-Eu-145
-Eu-146
-Eu-147
-Eu-148
-Eu-149
-
 83
 
-12.44 m
-20.90 m
+eing
+Sv/Bq
 
- 
-
+Grandezze di apprezzamento
 
-
+Limite di
+esenzione
 
-Nd-151
-Pm-141
+Limiti di
+licenza
 
-3
+Valore operativo
 
-2
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
 
-1
+LE
+Bq/kg
+o LEabs Bq
 
-Tipo di
-disintegrazione e di
-radiazione
+LA
+Bq
 
-Tempo di
-dimezzamento
+CA
+Bq/m3
 
-Nuclide
+CS
+Bq/cm2
 
-Radioprotezione. O
+12
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+2.9 E-11
+2.5 E-11
+
+3.0 E-11
+3.6 E-11
+
+0.137
+0.137
+
+1000
+500
+
+1.7
+0.9
+
+3 E+05
+3 E+05
+
+2 E+08
+2 E+08
+
+3 E+05
+3 E+05
 
 9.6 E-10
 5.4 E-09
@@ -11124,14 +11201,6 @@ Radioprotezione. O
 2.3 E-09
 2.3 E-10
 
-2.9 E-11
-2.5 E-11
-
-4
-
-einh
-Sv/Bq
-
 2.3 E-10
 9.7 E-10
 1.1 E-10
@@ -11157,14 +11226,6 @@ Sv/Bq
 4.4 E-10
 1.3 E-09
 1.0 E-10
-
-3.0 E-11
-3.6 E-11
-
-5
-
-eing
-Sv/Bq
 
 0.057
 0.248
@@ -11192,8 +11253,6 @@ Sv/Bq
 0.327
 0.018
 
-0.137
-0.137
 7
 40
 10
@@ -11219,11 +11278,6 @@ Sv/Bq
 300
 70
 20
-
-1000
-500
-
-7
 
 <0.1
 0.1
@@ -11251,11 +11305,6 @@ Sv/Bq
 0.2
 <0.1
 
-1.7
-0.9
-
-8
-
 4 E+04
 1 E+04
 9 E+04
@@ -11281,30 +11330,6 @@ Sv/Bq
 2 E+04
 8 E+03
 1 E+05
-
-3 E+05
-3 E+05
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
 
 5 E+06
 9 E+05
@@ -11332,17 +11357,6 @@ Grandezze di apprezzamento
 2 E+06
 2 E+07
 
-2 E+08
-2 E+08
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
 9 E+03
 2 E+03
 3 E+03
@@ -11369,17 +11383,9 @@ licenza
 4 E+03
 4 E+04
 
-3 E+05
-3 E+05
-
-11
-
-CA
-Bq/m3
+Nuclide figlio instabile
 
 13
-
-Nuclide figlio instabile
 
 3 -> Pm-151
 10 -> Nd-141,
@@ -11410,35 +11416,32 @@ Nd-141m
 30 -> Pm-144
 300
 
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
 814.501
 
-2
+Radioprotezione
+
+Nuclide
 
 1
 
-3
+Tempo di
+dimezzamento
 
-
-
-
+2
 
 Tipo di
 disintegrazione e di
 radiazione
 
-4
-
 einh
 Sv/Bq
 
-84
+3
+
+4
+
+
+
 
 Eu-150-1
 12.62 h
@@ -11555,12 +11558,58 @@ Tb-156m-2 [2] 24.4 h
 
 2.3 E-10
 
-Tempo di
-dimezzamento
+84
 
-Nuclide
+eing
+Sv/Bq
 
-Radioprotezione
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 3.8 E-10
 1.3 E-09
@@ -11590,11 +11639,6 @@ Radioprotezione
 1.2 E-09
 8.1 E-11
 1.7 E-10
-
-5
-
-eing
-Sv/Bq
 
 0.008
 0.238
@@ -11654,8 +11698,6 @@ Sv/Bq
 8
 4
 
-7
-
 1.4
 0.2
 0.8
@@ -11684,8 +11726,6 @@ Sv/Bq
 0.8
 0.6
 <0.1
-
-8
 
 3 E+04
 8 E+03
@@ -11716,27 +11756,6 @@ Sv/Bq
 1 E+05
 6 E+04
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 2 E+07
 1 E+05
 2 E+05
@@ -11765,14 +11784,6 @@ Grandezze di apprezzamento
 4 E+06
 4 E+07
 2 E+07
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 3 E+04
 2 E+02
@@ -11803,11 +11814,6 @@ licenza
 6 E+04
 4 E+04
 
-11
-
-CA
-Bq/m3
-
 3
 30
 10
@@ -11837,69 +11843,49 @@ Bq/m3
 10
 1000
 
-12
+Nuclide figlio instabile
 
-CS
-Bq/cm2
+13
 
-Valore operativo
-
--> Tb-156 [6]
-
--> Gd-151, Eu-147
--> Gd-153
-
--> Gd-147 [6]
--> Gd-149, Eu-145
-
--> Eu-149
--> Sm-147
+-> Gd-152
+-> Gd-152
 
 -> Eu-145 [6]
 -> Eu-146 [6]
 -> Eu-147
+-> Eu-149
+-> Sm-147
 
--> Gd-152
--> Gd-152
+-> Gd-147 [6]
+-> Gd-149, Eu-145
+-> Gd-151, Eu-147
+-> Gd-153
 
-13
-
-Nuclide figlio instabile
+-> Tb-156 [6]
 
 814.501
 
-2
+Radioprotezione. O
 
-150 a
-150 a
-72.3 d
-6.91 d
-10.0 h
-8.1 h
-144.4 d
-2.334 h
-81.6 h
-48 m
-12.6 m
-33 m
-2.5 h
-15 m
-68 m
-29 m
-37.5 m
-26.80 h
-1.20 E3 a
-3.1 h
-3.24 h
-10.36 h
-9.3 d
-7.52 h
-49.3 h
-21.7 m
-7.70 h
-9.24 d
+Nuclide
+
+Tempo di
+dimezzamento
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
 
 1
+
+2
+
+3
+
+4
 
 Tb-157
 Tb-158
@@ -11930,45 +11916,34 @@ Tm-162
 Tm-166
 Tm-167
 
-85
-
-Tempo di
-dimezzamento
-
-Nuclide
-
-Radioprotezione. O
-
-4
-
-7.9 E-10
-3.0 E-08
-5.4 E-09
-1.2 E-09
-1.2 E-10
-5.5 E-11
-2.5 E-10
-8.7 E-11
-1.8 E-09
-3.2 E-11
-7.6 E-12
-1.0 E-11
-1.0 E-11
-4.5 E-12
-3.3 E-11
-1.3 E-11
-1.6 E-11
-8.3 E-10
-7.8 E-08
-1.0 E-10
-8.5 E-11
-1.4 E-11
-9.2 E-10
-3.0 E-10
-1.2 E-09
-2.7 E-11
-2.8 E-10
-1.0 E-09
+150 a
+150 a
+72.3 d
+6.91 d
+10.0 h
+8.1 h
+144.4 d
+2.334 h
+81.6 h
+48 m
+12.6 m
+33 m
+2.5 h
+15 m
+68 m
+29 m
+37.5 m
+26.80 h
+1.20 E3 a
+3.1 h
+3.24 h
+10.36 h
+9.3 d
+7.52 h
+49.3 h
+21.7 m
+7.70 h
+9.24 d
 
 
 
@@ -11999,14 +11974,87 @@ Radioprotezione. O
 
 
 
-einh
+7.9 E-10
+3.0 E-08
+5.4 E-09
+1.2 E-09
+1.2 E-10
+5.5 E-11
+2.5 E-10
+8.7 E-11
+1.8 E-09
+3.2 E-11
+7.6 E-12
+1.0 E-11
+1.0 E-11
+4.5 E-12
+3.3 E-11
+1.3 E-11
+1.6 E-11
+8.3 E-10
+7.8 E-08
+1.0 E-10
+8.5 E-11
+1.4 E-11
+9.2 E-10
+3.0 E-10
+1.2 E-09
+2.7 E-11
+2.8 E-10
+1.0 E-09
+
+85
+
+eing
 Sv/Bq
 
-3
+Grandezze di apprezzamento
 
-Tipo di
-disintegrazione e di
-radiazione
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 3.4 E-11
 1.1 E-09
@@ -12036,11 +12084,6 @@ radiazione
 2.9 E-11
 2.8 E-10
 5.6 E-10
-
-5
-
-eing
-Sv/Bq
 
 0.001
 0.127
@@ -12100,8 +12143,6 @@ Sv/Bq
 200
 2000
 
-7
-
 <0.1
 0.6
 1.7
@@ -12130,8 +12171,6 @@ Sv/Bq
 0.9
 0.4
 1.1
-
-8
 
 3 E+05
 9 E+03
@@ -12162,27 +12201,6 @@ Sv/Bq
 4 E+04
 2 E+04
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 6 E+06
 2 E+05
 9 E+05
@@ -12211,14 +12229,6 @@ Grandezze di apprezzamento
 2 E+08
 2 E+07
 5 E+06
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 1 E+04
 3 E+02
@@ -12249,11 +12259,6 @@ licenza
 3 E+04
 8 E+03
 
-11
-
-CA
-Bq/m3
-
 1000
 10
 3
@@ -12283,37 +12288,78 @@ Bq/m3
 10
 3
 
-12
+Nuclide figlio instabile
 
-CS
-Bq/cm2
+13
 
-Valore operativo
-
--> Tm-171
--> Tm-172
-
--> Ho-161
-
--> Ho-164
-
--> Ho-162
-
+-> Tb-155
+-> Tb-157
 -> Ho-166
 -> Dy-155
 -> Dy-157
 -> Dy-159
+-> Ho-162
+-> Ho-164
 
--> Tb-155
--> Tb-157
-
-13
-
-Nuclide figlio instabile
+-> Ho-161
+-> Tm-171
+-> Tm-172
 
 814.501
 
+Radioprotezione
+
+Nuclide
+
+1
+
+Tm-170
+Tm-171
+Tm-172
+Tm-173
+Tm-175
+Yb-162
+Yb-166
+Yb-167
+Yb-169
+Yb-175
+Yb-177
+Yb-178
+Lu-169
+Lu-170
+Lu-171
+Lu-172
+Lu-173
+Lu-174
+Lu-174m
+Lu-176
+Lu-176m
+Lu-177
+Lu-177m
+Lu-178
+Lu-178m
+Lu-179
+Hf-170
+Hf-172
+
 86
+
+Tempo di
+dimezzamento
+
+2
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+3
+
+4
+
 
 128.6 d
  
@@ -12371,54 +12417,6 @@ Nuclide figlio instabile
 1.87 a
 
 
-
-
-Tm-170
-Tm-171
-Tm-172
-Tm-173
-Tm-175
-Yb-162
-Yb-166
-Yb-167
-Yb-169
-Yb-175
-Yb-177
-Yb-178
-Lu-169
-Lu-170
-Lu-171
-Lu-172
-Lu-173
-Lu-174
-Lu-174m
-Lu-176
-Lu-176m
-Lu-177
-Lu-177m
-Lu-178
-Lu-178m
-Lu-179
-Hf-170
-Hf-172
-
-3
-
-2
-
-1
-
-Tipo di
-disintegrazione e di
-radiazione
-
-Tempo di
-dimezzamento
-
-Nuclide
-
-Radioprotezione
-
 5.2 E-09
 9.1 E-10
 1.4 E-09
@@ -12448,10 +12446,56 @@ Radioprotezione
 4.3 E-10
 3.7 E-08
 
-4
-
-einh
+eing
 Sv/Bq
+
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 1.3 E-09
 1.1 E-10
@@ -12481,11 +12525,6 @@ Sv/Bq
 2.1 E-10
 4.8 E-10
 1.0 E-09
-
-5
-
-eing
-Sv/Bq
 
 0.001
 <0.001
@@ -12545,8 +12584,6 @@ Sv/Bq
 200
 100
 
-7
-
 1.6
 <0.1
 1.5
@@ -12575,8 +12612,6 @@ Sv/Bq
 1.6
 0.3
 0.1
-
-8
 
 8 E+03
 9 E+04
@@ -12607,27 +12642,6 @@ Sv/Bq
 2 E+04
 1 E+04
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 1 E+06
 5 E+06
 4 E+06
@@ -12656,14 +12670,6 @@ Grandezze di apprezzamento
 3 E+07
 1 E+07
 1 E+05
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 2 E+03
 9 E+03
@@ -12694,11 +12700,6 @@ licenza
 2 E+04
 2 E+02
 
-11
-
-CA
-Bq/m3
-
 3
 1000
 3
@@ -12728,65 +12729,30 @@ Bq/m3
 30
 100
 
-12
+Nuclide figlio instabile
 
-CS
-Bq/cm2
-
-Valore operativo
-
--> Lu-170 [6]
--> Lu-172 [6]
-
--> Lu-177
-
--> Lu-174
-
--> Lu-177
--> Lu-178
--> Yb-169
+13
 
 -> Yb-175
 -> Tm-162 [6]
 -> Tm-166 [6]
 -> Tm-167
+-> Lu-177
+-> Lu-178
+-> Yb-169
 
-13
+-> Lu-174
 
-Nuclide figlio instabile
+-> Lu-177
+
+-> Lu-170 [6]
+-> Lu-172 [6]
 
 814.501
 
-2
+Radioprotezione. O
 
-24.0 h
-70 d
-51.4 m
-31 a
-25.1 d
-5.5 h
-42.4 d
-9 E6 a
-61.5 m
-64 m
-4.12 h
-36.8 m
-3.65 h
-1.2 h
-10.5 h
-8.08 h
-56.6 h
-9.31 m
-2.2 h
-664.9 d
-1.0 E13 a
-8.1 h
-115.0 d
-15.84 m
-5.1 d
-8.7 h
-49 m
-10.5 m
+Nuclide
 
 1
 
@@ -12824,9 +12790,47 @@ Ta-186
 Tempo di
 dimezzamento
 
-Nuclide
+Tipo di
+disintegrazione e di
+radiazione
 
-Radioprotezione. O
+einh
+Sv/Bq
+
+2
+
+3
+
+4
+
+24.0 h
+70 d
+51.4 m
+31 a
+25.1 d
+5.5 h
+42.4 d
+9 E6 a
+61.5 m
+64 m
+4.12 h
+36.8 m
+3.65 h
+1.2 h
+10.5 h
+8.08 h
+56.6 h
+9.31 m
+2.2 h
+664.9 d
+1.0 E13 a
+8.1 h
+115.0 d
+15.84 m
+5.1 d
+8.7 h
+49 m
+10.5 m
 
 
 
@@ -12859,55 +12863,56 @@ Radioprotezione. O
 
 
 
-3
+eing
+Sv/Bq
 
-Tipo di
-disintegrazione e di
-radiazione
+Grandezze di apprezzamento
 
-2.3 E-10
-4.1 E-10
-8.1 E-11
-4.7 E-09
-1.2 E-09
-1.7 E-10
-1.1 E-09
-3.0 E-09
-4.2 E-11
-7.3 E-11
-5.2 E-10
-5.3 E-11
-1.9 E-10
-5.7 E-11
-2.1 E-10
-3.1 E-10
-1.1 E-10
-7.8 E-11
-6.5 E-11
-8.4 E-10
-5.4 E-11
-1.5 E-09
-1.2 E-11
-1.3 E-09
-6.8 E-10
-6.8 E-11
-3.3 E-11
+Limite di
+esenzione
 
-1.1 E-10
-2.9 E-10
-1.4 E-08
-6.2 E-11
-7.4 E-09
-3.6 E-11
-2.0 E-09
-6.3 E-10
-7.2 E-11
-3.1 E-11
+Limiti di
+licenza
+
+Valore operativo
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
 
 5
 
-eing
-Sv/Bq
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 2.2 E-10
 8.8 E-10
@@ -12927,70 +12932,23 @@ Sv/Bq
 3.3 E-10
 1.3 E-10
 
-4
-
-einh
-Sv/Bq
-
-0.071
-0.065
-0.370
-0.378
-0.149
-0.166
-0.089
-0.039
-0.150
-0.116
-0.043
-0.244
-0.098
-0.106
-0.137
-0.280
-0.015
-0.021
-0.172
-0.008
-0.094
-0.011
-0.194
-0.044
-0.051
-0.247
-0.033
-0.252
-
-300
-200
-4000
-2000
-1000
-700
-2000
-500
-1000
-1000
-2000
-700
-500
-700
-200
-100
-100
-10
-700
-6
-600
-200
-1000
-3000
-2000
-2000
-2000
-2000
-
-7
+2.3 E-10
+4.1 E-10
+8.1 E-11
+4.7 E-09
+1.2 E-09
+1.7 E-10
+1.1 E-09
+3.0 E-09
+4.2 E-11
+7.3 E-11
+5.2 E-10
+5.3 E-11
+1.9 E-10
+5.7 E-11
+2.1 E-10
+3.1 E-10
+1.1 E-10
 
 0.3
 0.2
@@ -13021,69 +12979,6 @@ Sv/Bq
 2.3
 2.5
 
-8
-
-1 E+05
-2 E+05
-1 E+04
-2 E+05
-7 E+03
-8 E+05
-8 E+03
-1 E+04
-1 E+05
-3 E+05
-
-4 E+04
-2 E+04
-1 E+05
-2 E+03
-8 E+03
-6 E+04
-9 E+03
-3 E+03
-2 E+05
-1 E+05
-2 E+04
-2 E+05
-5 E+04
-2 E+05
-5 E+04
-3 E+04
-9 E+04
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
-5 E+07
-2 E+07
-4 E+05
-8 E+07
-7 E+05
-1 E+08
-3 E+06
-8 E+06
-7 E+07
-2 E+08
-
 2 E+07
 6 E+06
 3 E+07
@@ -13101,25 +12996,6 @@ Grandezze di apprezzamento
 3 E+07
 2 E+07
 4 E+07
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
-8 E+04
-3 E+04
-6 E+02
-1 E+05
-1 E+03
-2 E+05
-4 E+03
-1 E+04
-1 E+05
-3 E+05
 
 4 E+04
 9 E+03
@@ -13139,10 +13015,136 @@ licenza
 3 E+04
 6 E+04
 
-11
+7.8 E-11
+6.5 E-11
+8.4 E-10
+5.4 E-11
+1.5 E-09
+1.2 E-11
+1.3 E-09
+6.8 E-10
+6.8 E-11
+3.3 E-11
 
-CA
-Bq/m3
+300
+200
+4000
+2000
+1000
+700
+2000
+500
+1000
+1000
+2000
+700
+500
+700
+200
+100
+100
+10
+700
+6
+600
+200
+1000
+3000
+2000
+2000
+2000
+2000
+
+4 E+04
+2 E+04
+1 E+05
+2 E+03
+8 E+03
+6 E+04
+9 E+03
+3 E+03
+2 E+05
+1 E+05
+2 E+04
+2 E+05
+5 E+04
+2 E+05
+5 E+04
+3 E+04
+9 E+04
+
+1.1 E-10
+2.9 E-10
+1.4 E-08
+6.2 E-11
+7.4 E-09
+3.6 E-11
+2.0 E-09
+6.3 E-10
+7.2 E-11
+3.1 E-11
+
+0.071
+0.065
+0.370
+0.378
+0.149
+0.166
+0.089
+0.039
+0.150
+0.116
+0.043
+0.244
+0.098
+0.106
+0.137
+0.280
+0.015
+0.021
+0.172
+0.008
+0.094
+0.011
+0.194
+0.044
+0.051
+0.247
+0.033
+0.252
+
+1 E+05
+2 E+05
+1 E+04
+2 E+05
+7 E+03
+8 E+05
+8 E+03
+1 E+04
+1 E+05
+3 E+05
+
+5 E+07
+2 E+07
+4 E+05
+8 E+07
+7 E+05
+1 E+08
+3 E+06
+8 E+06
+7 E+07
+2 E+08
+
+8 E+04
+3 E+04
+6 E+02
+1 E+05
+1 E+03
+2 E+05
+4 E+03
+1 E+04
+1 E+05
+3 E+05
 
 30
 30
@@ -13173,16 +13175,14 @@ Bq/m3
 3
 3
 
-12
+Nuclide figlio instabile
 
-CS
-Bq/cm2
+13
 
-Valore operativo
-
--> W-185
+-> Lu-173
 
 -> Ta-182 [6]
+-> Ta-182 [6], Hf-182
 
 -> Ta-183
 -> Ta-184
@@ -13191,23 +13191,21 @@ Valore operativo
 -> Hf-174
 -> Hf-175
 
--> Ta-182 [6], Hf-182
-
 -> Ta-182 [6]
-
--> Lu-173
-
-13
-
-Nuclide figlio instabile
+-> W-185
 
 814.501
 
-2
+Radioprotezione
+
+Nuclide
 
 1
 
-88
+Tempo di
+dimezzamento
+
+2
 
 W-176
 2.3 h
@@ -13264,43 +13262,18 @@ Os-189m
 Os-191
 15.4 d
 
-Tempo di
-dimezzamento
+88
 
-Nuclide
+Tipo di
+disintegrazione e di
+radiazione
 
-Radioprotezione
+einh
+Sv/Bq
+
+3
 
 4
-
-7.6 E-11
-4.6 E-11
-1.2 E-10
-1.8 E-12
-4.3 E-11
-2.2 E-10
-3.3 E-10
-8.4 E-10
-2.2 E-11
-2.4 E-11
-3.7 E-10
-3.0 E-10
-1.7 E-09
-1.8 E-09
-1.8 E-09
-4.8 E-09
-1.2 E-09
-7.9 E-09
-4.6 E-12
-7.4 E-10
-2.0 E-11
-6.0 E-10
-2.5 E-11
-1.0 E-10
-5.2 E-10
-1.4 E-09
-7.9 E-12
-1.5 E-09
 
 
 
@@ -13331,14 +13304,85 @@ Radioprotezione
 
 
 
-einh
+7.6 E-11
+4.6 E-11
+1.2 E-10
+1.8 E-12
+4.3 E-11
+2.2 E-10
+3.3 E-10
+8.4 E-10
+2.2 E-11
+2.4 E-11
+3.7 E-10
+3.0 E-10
+1.7 E-09
+1.8 E-09
+1.8 E-09
+4.8 E-09
+1.2 E-09
+7.9 E-09
+4.6 E-12
+7.4 E-10
+2.0 E-11
+6.0 E-10
+2.5 E-11
+1.0 E-10
+5.2 E-10
+1.4 E-09
+7.9 E-12
+1.5 E-09
+
+eing
 Sv/Bq
 
-3
+Grandezze di apprezzamento
 
-Tipo di
-disintegrazione e di
-radiazione
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
 
 1.1 E-10
 6.1 E-11
@@ -13369,10 +13413,19 @@ radiazione
 1.8 E-11
 5.7 E-10
 
-5
-
-eing
-Sv/Bq
+0.036
+0.140
+0.024
+0.019
+0.009
+<0.001
+0.075
+<0.001
+0.100
+0.256
+0.124
+0.282
+0.177
 
 20
 300
@@ -13387,65 +13440,6 @@ Sv/Bq
 500
 900
 80
-300
-300
-2000
-10
-<1
-1000
-40
-2000
-300
-400
-100
-40
-5
-400
-
-0.036
-0.140
-0.024
-0.019
-0.009
-<0.001
-0.075
-<0.001
-0.100
-0.256
-0.124
-0.282
-0.177
-0.138
-0.063
-0.004
-0.004
-<0.001
-0.010
-0.016
-0.011
-0.199
-0.186
-0.071
-0.112
-<0.001
-0.015
-
-7
-
-0.6
-0.8
-1.6
-0.1
-<0.1
-1.8
-0.2
-1.6
-1.0
-0.6
-0.2
-0.1
-<0.1
-0.4
 
 0.1
 0.4
@@ -13461,7 +13455,50 @@ Sv/Bq
 1.7
 0.6
 
-8
+0.138
+0.063
+0.004
+0.004
+<0.001
+0.010
+0.016
+0.011
+0.199
+0.186
+0.071
+0.112
+<0.001
+0.015
+
+300
+300
+2000
+10
+<1
+1000
+40
+2000
+300
+400
+100
+40
+5
+400
+
+0.6
+0.8
+1.6
+0.1
+<0.1
+1.8
+0.2
+1.6
+1.0
+0.6
+0.2
+0.1
+<0.1
+0.4
 
 9 E+04
 2 E+05
@@ -13492,27 +13529,6 @@ Sv/Bq
 6 E+05
 2 E+04
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 7 E+07
 1 E+08
 4 E+07
@@ -13542,14 +13558,6 @@ Grandezze di apprezzamento
 6 E+08
 3 E+06
 
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
 1 E+05
 2 E+05
 7 E+04
@@ -13578,11 +13586,6 @@ licenza
 6 E+03
 1 E+06
 6 E+03
-
-11
-
-CA
-Bq/m3
 
 30
 10
@@ -13613,134 +13616,49 @@ Bq/m3
 1000
 10
 
-12
+Nuclide figlio instabile
 
-CS
-Bq/cm2
+13
 
-Valore operativo
-
--> Re-181 [6]
--> Re-182-1 [6]
-
--> Re-188
--> Os-189m
-
--> Re-186
-
--> Re-184 [6]
-
+-> Ta-176 [6]
+-> Ta-177
+-> Ta-179
 -> Re-187
 -> Re-188
 -> W-177 [6]
 -> W-178
 -> W-181
 
--> Ta-179
-
--> Ta-176 [6]
--> Ta-177
-
-13
-
-Nuclide figlio instabile
+-> Re-184 [6]
+-> Re-186
+-> Re-188
+-> Os-189m
+-> Re-181 [6]
+-> Re-182-1 [6]
 
 814.501
 
-89
+Radioprotezione. O
 
-6.3 E-10
-7.3 E-11
-2.3 E-07
-1.9 E-10
-2.7 E-11
+Nuclide
 
-
-
-
-
-
+Tempo di
+dimezzamento
 
-10.2 d
-10.87 h
-6.1 E11 a
-2.8 d
-50 a
+Tipo di
+disintegrazione e di
+radiazione
 
-Pt-188
-Pt-189
-Pt-190
-Pt-191
-Pt-193
+einh
+Sv/Bq
 
-1.4 E-10
-6.8 E-10
-4.2 E-08
-4.0 E-11
-1.9 E-10
-2.6 E-10
-7.1 E-11
-5.0 E-10
-1.2 E-10
-6.2 E-10
-4.6 E-10
-2.5 E-09
-1.4 E-10
-1.1 E-11
-4.9 E-09
-1.9 E-08
-1.0 E-09
-7.5 E-10
-8.2 E-09
-1.0 E-10
-2.4 E-10
-6.6 E-11
+1
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+2
 
-13.03 h
-30.0 h
-6.0 a
-15 m
-3.02 h
-14.0 h
-1.75 h
-15.8 h
-10.5 h
-41.5 h
-13.3 d
-12.1 d
-3.1 h
-1.2 h
-74.02 d
-241 a
-10.6 d
-19.15 h
-171 d
-2.5 h
-3.8 h
-2.0 h
+3
+
+4
 
 Os-191m
 Os-193
@@ -13765,33 +13683,149 @@ Ir-195
 Ir-195m
 Pt-186
 
-einh
+13.03 h
+30.0 h
+6.0 a
+15 m
+3.02 h
+14.0 h
+1.75 h
+15.8 h
+10.5 h
+41.5 h
+13.3 d
+12.1 d
+3.1 h
+1.2 h
+74.02 d
+241 a
+10.6 d
+19.15 h
+171 d
+2.5 h
+3.8 h
+2.0 h
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Pt-188
+Pt-189
+Pt-190
+Pt-191
+Pt-193
+
+10.2 d
+10.87 h
+6.1 E11 a
+2.8 d
+50 a
+
+
+
+
+
+
+
+89
+
+eing
 Sv/Bq
 
-4
+Grandezze di apprezzamento
 
-2
+Limite di
+esenzione
 
-1
+Limiti di
+licenza
 
-Tipo di
-disintegrazione e di
-radiazione
+Valore operativo
 
-3
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
 
-Tempo di
-dimezzamento
+LE
+Bq/kg
+o LEabs Bq
 
-Nuclide
+LA
+Bq
 
-Radioprotezione. O
+CA
+Bq/m3
 
-7.6 E-10
+CS
+Bq/cm2
+
+Nuclide figlio instabile
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
+
+1.4 E-10
+6.8 E-10
+4.2 E-08
+4.0 E-11
+1.9 E-10
+2.6 E-10
+7.1 E-11
+5.0 E-10
 1.2 E-10
+6.2 E-10
+4.6 E-10
+2.5 E-09
+1.4 E-10
+1.1 E-11
+4.9 E-09
+1.9 E-08
+1.0 E-09
+7.5 E-10
 8.2 E-09
-3.4 E-10
-3.1 E-11
+1.0 E-10
+2.4 E-10
+6.6 E-11
 
 9.6 E-11
 8.1 E-10
@@ -13816,32 +13850,22 @@ Radioprotezione. O
 2.1 E-10
 9.3 E-11
 
-5
-
-eing
-Sv/Bq
-
-800
-200
-200
-4
-
-0.053
-0.001
-
-1000
-1000
-1000
-2000
-20
-
-0.017
-0.367
+0.002
 0.012
-0.073
-0.115
-0.035
-0.054
+0.001
+0.584
+0.296
+0.091
+0.152
+0.243
+0.059
+0.223
+0.016
+0.228
+0.247
+<0.001
+0.131
+0.025
 
 5
 1000
@@ -13860,37 +13884,6 @@ Sv/Bq
 2000
 2
 
-0.002
-0.012
-0.001
-0.584
-0.296
-0.091
-0.152
-0.243
-0.059
-0.223
-0.016
-0.228
-0.247
-<0.001
-0.131
-0.025
-
-7
-
-0.3
-<0.1
-
-0.8
-0.2
-
-1.6
-1.5
-1.7
-2.6
-0.1
-
 0.1
 1.6
 <0.1
@@ -13908,63 +13901,17 @@ Sv/Bq
 1.6
 <0.1
 
-8
+1000
+1000
+1000
+2000
+20
 
-1 E+04
-8 E+04
-1 E+03
-3 E+04
-3 E+05
-
-1 E+05
-1 E+04
-4 E+03
-2 E+05
-6 E+04
-4 E+04
-2 E+05
-2 E+04
-8 E+04
-2 E+04
-4 E+04
-8 E+03
-8 E+04
-1 E+06
-7 E+03
-3 E+04
-4 E+04
-8 E+03
-5 E+03
-1 E+05
-5 E+04
-1 E+05
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
-8 E+06
-7 E+07
-2 E+04
-3 E+07
-2 E+08
+1.6
+1.5
+1.7
+2.6
+0.1
 
 4 E+07
 7 E+06
@@ -13989,20 +13936,6 @@ Grandezze di apprezzamento
 2 E+07
 8 E+07
 
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
-1 E+04
-1 E+05
-4 E+01
-4 E+04
-3 E+05
-
 6 E+04
 1 E+04
 2 E+02
@@ -14025,36 +13958,6 @@ licenza
 8 E+04
 3 E+04
 1 E+05
-
-11
-
-CA
-Bq/m3
-
--> Ir-192 [6]
-
--> Ir-190
--> Ir-190 [6]
-
--> Os-185 [6]
-
--> Ir-194
--> Os-182
-
--> Os-191
-
-13
-
-Nuclide figlio instabile
-
--> Ir-195
--> Ir-186-1 [6],
-Os-182
-10 -> Ir-188 [6]
-30 -> Ir-189
-3
-30
-1000
 
 100
 3
@@ -14079,47 +13982,125 @@ Os-182
 3
 100
 
-12
+-> Os-191
 
-CS
-Bq/cm2
+0.017
+0.367
+0.012
+0.073
+0.115
 
-Valore operativo
+1 E+05
+1 E+04
+4 E+03
+2 E+05
+6 E+04
+4 E+04
+2 E+05
+2 E+04
+8 E+04
+2 E+04
+4 E+04
+8 E+03
+8 E+04
+1 E+06
+7 E+03
+3 E+04
+4 E+04
+8 E+03
+5 E+03
+1 E+05
+5 E+04
+1 E+05
+
+6.3 E-10
+7.3 E-11
+2.3 E-07
+1.9 E-10
+2.7 E-11
+
+7.6 E-10
+1.2 E-10
+8.2 E-09
+3.4 E-10
+3.1 E-11
+
+0.035
+0.054
+
+800
+200
+
+0.8
+0.2
+
+0.053
+0.001
+
+200
+4
+
+0.3
+<0.1
+
+1 E+04
+8 E+04
+1 E+03
+3 E+04
+3 E+05
+
+8 E+06
+7 E+07
+2 E+04
+3 E+07
+2 E+08
+
+1 E+04
+1 E+05
+4 E+01
+4 E+04
+3 E+05
+
+-> Ir-194
+-> Os-182
+-> Os-185 [6]
+
+-> Ir-190
+-> Ir-190 [6]
+-> Ir-192 [6]
+
+-> Ir-195
+-> Ir-186-1 [6],
+Os-182
+10 -> Ir-188 [6]
+30 -> Ir-189
+3
+30
+1000
 
 814.501
 
-2
+Radioprotezione
 
-4.33 d
-4.02 d
-18.3 h
-94.4 m
-30.8 m
-12.5 h
-17.65 h
-39.5 h
-183 d
-6.2 d
-2.696 d
-2.30 d
-3.139 d
-48.4 m
-18.7 h
-26.4 m
-3.5 h
-11.1 h
-260 a
-9.9 h
-41.6 h
-64.1 h
-23.8 h
-42.6 m
-46.60 d
-33 m
-32.8 m
-1.16 h
+Nuclide
+
+Tempo di
+dimezzamento
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
 
 1
+
+2
+
+3
+
+4
 
 Pt-193m
 Pt-195m
@@ -14150,45 +14131,34 @@ Tl-194
 Tl-194m
 Tl-195
 
-90
-
-Tempo di
-dimezzamento
-
-Nuclide
-
-Radioprotezione
-
-4
-
-2.1 E-10
-3.1 E-10
-1.6 E-10
-4.3 E-11
-2.2 E-11
-4.0 E-10
-1.6 E-10
-3.8 E-10
-1.2 E-09
-3.7 E-10
-1.1 E-09
-2.0 E-09
-7.6 E-10
-5.6 E-11
-1.0 E-09
-2.9 E-11
-1.0 E-10
-3.8 E-10
-1.9 E-08
-9.2 E-11
-6.5 E-10
-2.8 E-10
-6.6 E-10
-5.2 E-11
-1.9 E-09
-8.9 E-12
-3.6 E-11
-3.0 E-11
+4.33 d
+4.02 d
+18.3 h
+94.4 m
+30.8 m
+12.5 h
+17.65 h
+39.5 h
+183 d
+6.2 d
+2.696 d
+2.30 d
+3.139 d
+48.4 m
+18.7 h
+26.4 m
+3.5 h
+11.1 h
+260 a
+9.9 h
+41.6 h
+64.1 h
+23.8 h
+42.6 m
+46.60 d
+33 m
+32.8 m
+1.16 h
 
 
 
@@ -14219,14 +14189,91 @@ Radioprotezione
 
 
 
-einh
+2.1 E-10
+3.1 E-10
+1.6 E-10
+4.3 E-11
+2.2 E-11
+4.0 E-10
+1.6 E-10
+3.8 E-10
+1.2 E-09
+3.7 E-10
+1.1 E-09
+2.0 E-09
+7.6 E-10
+5.6 E-11
+1.0 E-09
+2.9 E-11
+1.0 E-10
+3.8 E-10
+1.9 E-08
+9.2 E-11
+6.5 E-10
+2.8 E-10
+6.6 E-10
+5.2 E-11
+1.9 E-09
+8.9 E-12
+3.6 E-11
+3.0 E-11
+
+90
+
+eing
 Sv/Bq
 
-3
+Grandezze di apprezzamento
 
-Tipo di
-disintegrazione e di
-radiazione
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+Nuclide figlio instabile
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
 
 4.5 E-10
 6.3 E-10
@@ -14257,10 +14304,15 @@ radiazione
 4.0 E-11
 2.7 E-11
 
-5
-
-eing
-Sv/Bq
+0.003
+0.016
+0.005
+0.015
+0.031
+0.011
+0.029
+0.157
+0.017
 
 2000
 2000
@@ -14271,6 +14323,17 @@ Sv/Bq
 400
 200
 40
+
+1.8
+2.1
+1.5
+1.6
+1.7
+1.5
+0.5
+0.2
+0.2
+
 1000
 3000
 2000
@@ -14290,36 +14353,6 @@ Sv/Bq
 700
 200
 
-0.003
-0.016
-0.005
-0.015
-0.031
-0.011
-0.029
-0.157
-0.017
-0.065
-0.094
-0.015
-0.044
-0.323
-0.008
-0.037
-0.162
-0.001
-0.034
-0.037
-0.014
-0.017
-0.032
-0.039
-0.125
-0.368
-0.159
-
-7
-
 1.6
 3.9
 1.5
@@ -14338,68 +14371,6 @@ Sv/Bq
 0.1
 1.3
 0.3
-
-1.8
-2.1
-1.5
-1.6
-1.7
-1.5
-0.5
-0.2
-0.2
-
-8
-
-2 E+04
-2 E+04
-3 E+04
-1 E+05
-3 E+05
-8 E+03
-8 E+04
-2 E+04
-4 E+04
-2 E+04
-1 E+04
-8 E+03
-2 E+04
-1 E+05
-9 E+03
-4 E+05
-1 E+05
-3 E+04
-2 E+02
-1 E+05
-2 E+04
-4 E+04
-2 E+04
-3 E+05
-5 E+03
-1 E+06
-3 E+05
-4 E+05
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
 
 2 E+07
 2 E+07
@@ -14430,14 +14401,6 @@ Grandezze di apprezzamento
 1 E+08
 2 E+08
 
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
 4 E+04
 3 E+04
 5 E+04
@@ -14466,11 +14429,6 @@ licenza
 9 E+05
 2 E+05
 3 E+05
-
-11
-
-CA
-Bq/m3
 
 3
 3
@@ -14501,72 +14459,78 @@ Bq/m3
 3
 30
 
-12
+-> Pt-193
 
-CS
-Bq/cm2
+0.065
+0.094
+0.015
+0.044
+0.323
+0.008
+0.037
+0.162
+0.001
+0.034
+0.037
+0.014
+0.017
+0.032
+0.039
+0.125
+0.368
+0.159
 
-Valore operativo
-
--> Hg-194
--> Hg-194
--> Hg-195
-
--> Hg-197
-
--> Au-193
--> Hg-193
--> Au-194 [6]
--> Au-195
--> Hg-195, Au-195
-
--> Au-200
-
--> Au-198
+2 E+04
+2 E+04
+3 E+04
+1 E+05
+3 E+05
+8 E+03
+8 E+04
+2 E+04
+4 E+04
+2 E+04
+1 E+04
+8 E+03
+2 E+04
+1 E+05
+9 E+03
+4 E+05
+1 E+05
+3 E+04
+2 E+02
+1 E+05
+2 E+04
+4 E+04
+2 E+04
+3 E+05
+5 E+03
+1 E+06
+3 E+05
+4 E+05
 
 -> Pt-197
 -> Au-199
 -> Au-200
 -> Pt-193
 
--> Pt-193
-
-13
-
-Nuclide figlio instabile
+-> Au-198
+-> Au-200
+-> Au-193
+-> Hg-193
+-> Au-194 [6]
+-> Au-195
+-> Hg-195, Au-195
+-> Hg-197
+-> Hg-194
+-> Hg-194
+-> Hg-195
 
 814.501
 
-2
+Radioprotezione. O
 
-2.84 h
-5.3 h
-1.87 h
-7.42 h
-26.1 h
-3.044 d
-12.23 d
-3.779 a
-2.20 m
-15.8 m
-2.4 h
-90 m
-21.5 h
-9.4 h
-3 E5 a
-3.62 h
-52.05 h
-1.43 E7 a
-3.253 h
-22.3 a
-36.1 m
-10.64 h
-26.8 m
-36.4 m
-108 m
-1.67 h
-11.76 h
-15.31 d
+Nuclide
 
 1
 
@@ -14604,9 +14568,47 @@ Bi-205
 Tempo di
 dimezzamento
 
-Nuclide
+Tipo di
+disintegrazione e di
+radiazione
 
-Radioprotezione. O
+einh
+Sv/Bq
+
+2
+
+3
+
+4
+
+2.84 h
+5.3 h
+1.87 h
+7.42 h
+26.1 h
+3.044 d
+12.23 d
+3.779 a
+2.20 m
+15.8 m
+2.4 h
+90 m
+21.5 h
+9.4 h
+3 E5 a
+3.62 h
+52.05 h
+1.43 E7 a
+3.253 h
+22.3 a
+36.1 m
+10.64 h
+26.8 m
+36.4 m
+108 m
+1.67 h
+11.76 h
+15.31 d
 
 
 
@@ -14639,64 +14641,60 @@ Radioprotezione. O
 
 
 
-3
+eing
+Sv/Bq
 
-Tipo di
-disintegrazione e di
-radiazione
+Grandezze di apprezzamento
 
-2.3 E-11
-7.3 E-11
-5.4 E-11
-2.6 E-11
-2.0 E-10
-9.5 E-11
-4.5 E-10
-1.3 E-09
-2.9 E-11
-1.0 E-10
-5.4 E-11
-4.0 E-10
-1.6 E-10
-8.7 E-09
-1.3 E-10
-2.4 E-10
-2.8 E-10
-5.7 E-11
-6.8 E-07
-1.8 E-10
-5.9 E-09
-1.4 E-10
-5.1 E-11
-1.2 E-10
-8.9 E-11
-4.8 E-10
-9.0 E-10
+Limite di
+esenzione
 
-3.0 E-11
-8.7 E-11
-4.8 E-11
-2.6 E-10
-1.2 E-10
-1.4 E-08
-1.2 E-10
-1.6 E-10
-4.1 E-10
-3.2 E-11
-1.1 E-06
-5.6 E-09
-3.3 E-08
-4.8 E-09
-5.6 E-11
-1.1 E-10
-1.0 E-10
-4.5 E-10
-1.0 E-09
+Limiti di
+licenza
+
+Valore operativo
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+Nuclide figlio instabile
 
 5
 
-eing
-Sv/Bq
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
 
 2.7 E-11
 1.2 E-10
@@ -14707,70 +14705,14 @@ Sv/Bq
 3.1 E-10
 6.2 E-10
 
-4
-
-einh
-Sv/Bq
-
-0.065
-0.280
-0.188
-0.042
-0.198
-0.018
-0.077
-<0.001
-0.296
-0.254
-0.073
-0.218
-0.037
-0.120
-0.001
-0.310
-0.054
-0.001
-<0.001
-0.003
-0.016
-0.025
-0.041
-0.371
-0.205
-0.367
-0.310
-0.239
-
-300
-100
-2000
-600
-100
-100
-60
-1000
-1000
-600
-600
-200
-1000
-300
-4
-900
-500
-4
-1000
-3
-1000
-2000
-2000
-600
-500
-500
-200
-100
-
-7
+2.3 E-11
+7.3 E-11
+5.4 E-11
+2.6 E-11
+2.0 E-10
+9.5 E-11
+4.5 E-10
+1.3 E-09
 
 0.3
 0.2
@@ -14801,7 +14743,23 @@ Sv/Bq
 0.4
 0.2
 
-8
+2 E+08
+4 E+07
+7 E+07
+1 E+08
+2 E+07
+7 E+07
+2 E+07
+8 E+06
+
+3 E+05
+7 E+04
+1 E+05
+2 E+05
+3 E+04
+1 E+05
+3 E+04
+1 E+04
 
 3 E+05
 1 E+05
@@ -14823,36 +14781,6 @@ Sv/Bq
 2 E+04
 1 E+04
 
-4 E+05
-1 E+05
-2 E+05
-4 E+05
-5 E+04
-1 E+05
-2 E+04
-8 E+03
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 2 E+08
 6 E+07
 1 E+08
@@ -14873,23 +14801,6 @@ Grandezze di apprezzamento
 1 E+07
 5 E+06
 
-2 E+08
-4 E+07
-7 E+07
-1 E+08
-2 E+07
-7 E+07
-2 E+07
-8 E+06
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
 3 E+05
 1 E+05
 2 E+05
@@ -14909,20 +14820,6 @@ licenza
 8 E+04
 2 E+04
 8 E+03
-
-3 E+05
-7 E+04
-1 E+05
-2 E+05
-3 E+04
-1 E+05
-3 E+04
-1 E+04
-
-11
-
-CA
-Bq/m3
 
 30
 30
@@ -14953,22 +14850,116 @@ Bq/m3
 10
 30
 
-12
+-> Hg-197
 
-CS
-Bq/cm2
+2.9 E-11
+1.0 E-10
+5.4 E-11
+4.0 E-10
+1.6 E-10
+8.7 E-09
+1.3 E-10
+2.4 E-10
+2.8 E-10
+5.7 E-11
+6.8 E-07
+1.8 E-10
+5.9 E-09
+1.4 E-10
+5.1 E-11
+1.2 E-10
+8.9 E-11
+4.8 E-10
+9.0 E-10
 
-Valore operativo
+300
+100
+2000
+600
+100
+100
+60
+1000
+1000
+600
+600
+200
+1000
+300
+4
+900
+500
+4
+1000
+3
+1000
+2000
+2000
+600
+500
+500
+200
+100
 
--> Bi-212 [6]
--> Bi-214 [6]
--> Pb-200
--> Pb-201 [6]
--> Pb-202
--> Pb-203
--> Pb-205
+4 E+05
+1 E+05
+2 E+05
+4 E+05
+5 E+04
+1 E+05
+2 E+04
+8 E+03
 
--> Bi-210
+3.0 E-11
+8.7 E-11
+4.8 E-11
+2.6 E-10
+1.2 E-10
+1.4 E-08
+1.2 E-10
+1.6 E-10
+4.1 E-10
+3.2 E-11
+1.1 E-06
+5.6 E-09
+3.3 E-08
+4.8 E-09
+5.6 E-11
+1.1 E-10
+1.0 E-10
+4.5 E-10
+1.0 E-09
+
+0.065
+0.280
+0.188
+0.042
+0.198
+0.018
+0.077
+<0.001
+0.296
+0.254
+0.073
+0.218
+0.037
+0.120
+0.001
+0.310
+0.054
+0.001
+<0.001
+0.003
+0.016
+0.025
+0.041
+0.371
+0.205
+0.367
+0.310
+0.239
+
+-> Tl-198 [6]
 
 -> Pb-204
 -> Pb-209
@@ -14980,282 +14971,38 @@ Valore operativo
 -> Tl-202
 -> Pb-202, Tl-202
 
--> Tl-198 [6]
-
--> Hg-197
-
-13
-
-Nuclide figlio instabile
+-> Bi-210
+-> Bi-212 [6]
+-> Bi-214 [6]
+-> Pb-200
+-> Pb-201 [6]
+-> Pb-202
+-> Pb-203
+-> Pb-205
 
 814.501
 
-<0.001
-0.001
+Radioprotezione
 
-
+Nuclide
 
-
+Tempo di
+dimezzamento
 
-8.8 d
-350 m
-2.898 a
-102 a
-138.38 d
-1.80 h
+Tipo di
+disintegrazione e di
+radiazione
 
-7.214 h
+einh
+Sv/Bq
 
-55.6 s
+1
 
-3.8235 d
-
-14.4 m
-
-Po-206
-Po-207
-Po-208
-Po-209
-Po-210
-At-207
-
-At-211
-
-Rn-220
-
-Rn-222
-
-Fr-222
-
-92
-
-<0.001
-
-
-
-36.7 m
-1.80 h
-
-Po-203
-Po-205
-
-2.1 E-08
-
-1.1 E-07
-
-
-
-
-
-1.3 E-07
-1.4 E-10
-7.7 E-07
-7.7 E-07
-2.4 E-07
-2.3 E-10
-
-3.7 E-07
-1.5 E-10
-2.4 E-06
-2.4 E-06
-2.2 E-06
-1.9 E-09
-
-
-
-
-
-
-
-
-7.1 E-10
-
-1.1 E-08
-
-5.2 E-11
-5.9 E-11
-
-1.1 E-10
-
-2.0 E-10
-
- 
-6.1 E-11
- 8.9 E-11
-
-
-
- 
-
-2.1 E-08
-
-4.1 E-08
-
-
-
-45.65 m
-
-1.9 E-09
-1.3 E-09
-1.4 E-09
-1.3 E-09
-1.5 E-08
-2.6 E-10
-
-5
-
-1000
-
-<1
-
-<1
+2
 
 3
-
-<1
-500
-
-<0.001
-0.198
-0.008
-
-200
-
-1000
-200
-
-1000
-
-0.201
-
-0.245
-0.233
-
-0.239
-
-1000
-
-1000
-500
-1000
-
-<0.001
-0.042
-0.180
-0.027
-
-600
-100
-
-7
-
-0.487
-0.233
-
-6
-
-1.6
-
-<0.1
-
-<0.1
-
-<0.1
-
-<0.1
-0.5
-
-0.3
-
-1.0
-0.3
-
-1.7
-
-1.6
-
-1.6
-0.4
-1.7
-
-1.0
-0.3
-
-8
-
-1 E+04
-
-9 E+02
-
-8 E+01
-7 E+04
-1 E+01
-1 E+01
-4 E+01
-4 E+04
-
-2 E+05
-2 E+05
-
-9 E+04
-
-5 E+04
-
-5 E+03
-8 E+03
-7 E+03
-8 E+03
-7 E+02
-4 E+04
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-
-19.9 m
-
-2.1 E-09
-3.2 E-09
-4.0 E-09
-6.0 E-08
-2.1 E-06
-3.9 E-08
-
-
-
-
-
-
-
-
-6.243 d
-38 a
-3.68 E5 a
-5.012 d
-3.0 E6 a
-60.55 m
-
-
 
 4
-
-3
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
 
 Bi-206
 Bi-207
@@ -15268,44 +15015,117 @@ Bi-213 / Po-213,
 Tl-209
 Bi-214
 
+6.243 d
+38 a
+3.68 E5 a
+5.012 d
+3.0 E6 a
+60.55 m
+
+
+
+
+
+
+
+
+45.65 m
+
+
+
+
 eing
 Sv/Bq
 
-2
+Grandezze di apprezzamento
 
-einh
-Sv/Bq
+Limite di
+esenzione
 
-1
+Limiti di
+licenza
 
-Tipo di
-disintegrazione e di
-radiazione
+Valore operativo
 
-Tempo di
-dimezzamento
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
 
-Nuclide
+LE
+Bq/kg
+o LEabs Bq
 
-Radioprotezione
+LA
+Bq
 
-2 E+05
+CA
+Bq/m3
 
-5 E+04
+CS
+Bq/cm2
 
-1 E+04
-3 E+07
-2 E+03
-2 E+03
-2 E+03
-3 E+06
+12
 
-8 E+07
-6 E+07
+5
 
-2 E+05
+6
 
-1 E+05
+7
+
+8
+
+9
+
+10
+
+11
+
+2.1 E-09
+3.2 E-09
+4.0 E-09
+6.0 E-08
+2.1 E-06
+3.9 E-08
+
+1.9 E-09
+1.3 E-09
+1.4 E-09
+1.3 E-09
+1.5 E-08
+2.6 E-10
+
+0.487
+0.233
+
+600
+100
+
+1.0
+0.3
+
+<0.001
+0.042
+0.180
+
+1000
+500
+1000
+
+1.6
+0.4
+1.7
+
+5 E+03
+8 E+03
+7 E+03
+8 E+03
+7 E+02
+4 E+04
 
 2 E+06
 2 E+06
@@ -15314,21 +15134,78 @@ Radioprotezione
 2 E+03
 1 E+05
 
+4 E+03
+3 E+03
+2 E+03
+1 E+02
+4 E+00
+2 E+02
+
 10
+30
+10
+3 -> Po-210
+10 -> Tl-206
+3
 
-LA
-Bq
+4.1 E-08
 
-Limiti di
-licenza
+2.0 E-10
+
+0.027
+
+1000
+
+1.6
+
+5 E+04
+
+1 E+05
+
+2 E+02
+
+3
+
+2.1 E-08
+
+1.1 E-10
+
+0.239
+
+1000
+
+1.7
+
+9 E+04
+
+2 E+05
 
 4 E+02
 
-3 E+03
+0.245
+0.233
 
-1 E+03
+1000
+200
 
-5 E+01
+1.0
+0.3
+
+2 E+05
+2 E+05
+
+8 E+07
+6 E+07
+
+1 E+05
+9 E+04
+
+1 E+04
+3 E+07
+2 E+03
+2 E+03
+2 E+03
+3 E+06
 
 2 E+01
 6 E+04
@@ -15337,28 +15214,161 @@ licenza
 4 E+00
 4 E+03
 
-1 E+05
-9 E+04
+5 E+04
+
+5 E+01
+
+19.9 m
+
+ 
+
+Po-203
+Po-205
+
+36.7 m
+1.80 h
+
+
+
+ 
+6.1 E-11
+ 8.9 E-11
+
+5.2 E-11
+5.9 E-11
+
+Po-206
+Po-207
+Po-208
+Po-209
+Po-210
+At-207
+
+8.8 d
+350 m
+2.898 a
+102 a
+138.38 d
+1.80 h
+
+
+
+
+
+
+
+
+3.7 E-07
+1.5 E-10
+2.4 E-06
+2.4 E-06
+2.2 E-06
+1.9 E-09
+
+1.3 E-07
+1.4 E-10
+7.7 E-07
+7.7 E-07
+2.4 E-07
+2.3 E-10
+
+0.201
+
+200
+
+0.3
+
+<0.001
+0.198
+
+<1
+500
+
+<0.1
+0.5
+
+8 E+01
+7 E+04
+1 E+01
+1 E+01
+4 E+01
+4 E+04
+
+At-211
+
+7.214 h
+
+
+
+1.1 E-07
+
+1.1 E-08
+
+0.008
+
+3
+
+<0.1
+
+9 E+02
+
+Rn-220
+
+55.6 s
+
+
+
+<0.001
+
+<1
+
+<0.1
+
+1 E+03
+
+Rn-222
+
+3.8235 d
+
+
+
+<0.001
+
+<1
+
+<0.1
+
+3 E+03
+
+14.4 m
+
+
+
+0.001
+
+1000
+
+1.6
+
+Fr-222
+
+92
+
+
+
+Nuclide figlio instabile
+
+2.1 E-08
+
+7.1 E-10
+
+1 E+04
+
+2 E+05
 
 4 E+02
 
-2 E+02
-
-4 E+03
-3 E+03
-2 E+03
-1 E+02
-4 E+00
-2 E+02
-
-11
-
-CA
-Bq/m3
-
 13
-
-Nuclide figlio instabile
 
 3 -> Po-214
 -> Pb-210
@@ -15380,38 +15390,54 @@ Bi-207 [6]
 -> Pb-214
 3 -> Ra-222 etc.
 
-3
-
-10
-30
-10
-3 -> Po-210
-10 -> Tl-206
-3
-
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
 814.501
 
-2
+Radioprotezione. O
 
-21.8 m
-11.434 d
+Nuclide
 
 1
 
 Fr-223
 Ra-223
 
+Tempo di
+dimezzamento
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+2
+
+3
+
+4
+
+21.8 m
+11.434 d
+
+Ra-224
+3.66 d
+Ra-225
+14.8 d
+Ra-226
+1600 a
+Ra-226 figli incl. 1600 a
+Ra-227
+42.2 m
+Ra-228
+5.75 a
+Ac-224
+2.9 h
+Ac-225
+Ac-226
+
 10.0 d
 29 h
-
-93
 
 Ac-227
 21.773 a
@@ -15438,76 +15464,184 @@ Pa-227
 Pa-228
 22 h
 
-Ac-225
-Ac-226
+93
 
-Ra-224
-3.66 d
-Ra-225
-14.8 d
-Ra-226
-1600 a
-Ra-226 figli incl. 1600 a
-Ra-227
-42.2 m
-Ra-228
-5.75 a
-Ac-224
-2.9 h
+
 
-Tempo di
-dimezzamento
+eing
+Sv/Bq
 
-Nuclide
+Grandezze di apprezzamento
 
-Radioprotezione. O
+Limite di
+esenzione
 
-6.5 E-08
-9.5 E-08
-2.8 E-07
-8.4 E-11
-6.7 E-07
-7.0 E-10
-2.4 E-08
-1.0 E-08
-1.1 E-06
-4.3 E-10
-3.6 E-10
-8.9 E-09
-7.0 E-08
-4.8 E-07
-2.1 E-07
-3.4 E-10
-2.2 E-07
-3.4 E-09
-4.5 E-10
-7.8 E-10
+Limiti di
+licenza
+
+Valore operativo
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+12
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+ 
+
+
+1.3 E-09
+5.7 E-06
+
+2.3 E-09
+1.0 E-07
+
+0.017
+0.024
+
+2000
+600
+
+1.8
+0.5
+
+4 E+03
+1 E+02
+
+4 E+06
+9 E+02
+
+6 E+03
+1 E+00
+
+
+
+
+
+
+
+
 
 2.4 E-06
 4.8 E-06
 2.2 E-06
 
+6.5 E-08
+9.5 E-08
+2.8 E-07
+
 2.1 E-10
 1.7 E-06
 9.9 E-08
+
+8.4 E-11
+6.7 E-07
+7.0 E-10
+
+0.002
+0.007
+0.001
+0.283
+0.038
+<0.001
+0.038
+
+30
+1000
+50
+5000
+2000
+<1
+100
+
+<0.1
+0.9
+<0.1
+5.2
+1.8
+<0.1
+0.2
+
+2 E+02
+1 E+02
+4 E+01
+4 E+01
+1 E+05
+1 E+01
+1 E+04
+
+2 E+03
+1 E+03
+2 E+03
+2 E+03
+2 E+07
+3 E+03
+5 E+04
+
+3 E+00
+2 E+00
+4 E+00
+4 E+00
+4 E+04
+5 E+00
+8 E+01
 
 
 6.5 E-06
  1.0 E-06
 
-6.3 E-04
-2.9 E-08
-7.8 E-08
-7.6 E-06
-3.2 E-05
-6.9 E-05
-2.8 E-05
-4.0 E-10
-2.9 E-05
-5.8 E-09
+2.4 E-08
+1.0 E-08
 
-9.7 E-08
-5.1 E-08
+0.005
+0.024
+
+20
+1000
+
+0.1
+1.3
+
+4 E+02
+1 E+03
+
+8 E+02
+5 E+03
+
+1 E+00
+8 E+00
 
 
 
@@ -15523,40 +15657,33 @@ Radioprotezione. O
 
 
 
-2.3 E-09
-1.0 E-07
+6.3 E-04
+2.9 E-08
+7.8 E-08
+7.6 E-06
+3.2 E-05
+6.9 E-05
+2.8 E-05
+4.0 E-10
+2.9 E-05
+5.8 E-09
 
-5
+1.1 E-06
+4.3 E-10
+3.6 E-10
+8.9 E-09
+7.0 E-08
+4.8 E-07
+2.1 E-07
+3.4 E-10
+2.2 E-07
+3.4 E-09
 
-
-
-
-
-
-
-
+9.7 E-08
+5.1 E-08
 
-4
-
-eing
-Sv/Bq
-
-1.3 E-09
-5.7 E-06
-
-
-
-einh
-Sv/Bq
-
- 
-
-
-3
-
-Tipo di
-disintegrazione e di
-radiazione
+4.5 E-10
+7.8 E-10
 
 <0.001
 0.145
@@ -15572,20 +15699,6 @@ radiazione
 0.007
 0.168
 
-0.005
-0.024
-
-0.002
-0.007
-0.001
-0.283
-0.038
-<0.001
-0.038
-
-0.017
-0.024
-
 <1
 2000
 100
@@ -15599,22 +15712,6 @@ radiazione
 6000
 5
 400
-
-20
-1000
-
-30
-1000
-50
-5000
-2000
-<1
-100
-
-2000
-600
-
-7
 
 <0.1
 1.8
@@ -15630,22 +15727,6 @@ radiazione
 <0.1
 0.9
 
-0.1
-1.3
-
-<0.1
-0.9
-<0.1
-5.2
-1.8
-<0.1
-0.2
-
-1.8
-0.5
-
-8
-
 9 E+00
 2 E+04
 3 E+04
@@ -15659,41 +15740,6 @@ radiazione
 6 E+00
 2 E+04
 1 E+04
-
-4 E+02
-1 E+03
-
-2 E+02
-1 E+02
-4 E+01
-4 E+01
-1 E+05
-1 E+01
-1 E+04
-
-4 E+03
-1 E+02
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
 
 9 E+00
 2 E+05
@@ -15709,28 +15755,6 @@ Grandezze di apprezzamento
 5 E+04
 1 E+05
 
-8 E+02
-5 E+03
-
-2 E+03
-1 E+03
-2 E+03
-2 E+03
-2 E+07
-3 E+03
-5 E+04
-
-4 E+06
-9 E+02
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
 1 E-02
 3 E+02
 1 E+02
@@ -15745,28 +15769,9 @@ licenza
 9 E+01
 2 E+02
 
-1 E+00
-8 E+00
-
-3 E+00
-2 E+00
-4 E+00
-4 E+00
-4 E+04
-5 E+00
-8 E+01
-
-6 E+03
-1 E+00
-
-11
-
-CA
-Bq/m3
+Nuclide figlio instabile
 
 13
-
-Nuclide figlio instabile
 
 3 -> Ra-223
 1 ->Rn-219->Po-215
@@ -15796,49 +15801,101 @@ Fr-222
 100 -> Ac-223
 10 -> Th-228, Ac-224
 
-12
+814.501
+
+Radioprotezione
+
+Nuclide
+
+1
+
+Tempo di
+dimezzamento
+
+2
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+3
+
+4
+
+
+eing
+Sv/Bq
+
+Grandezze di apprezzamento
+
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
 
 CS
 Bq/cm2
 
-Valore operativo
+12
 
-814.501
+5
 
-2
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+Pa-230
 
 17.4 d
 
-3.3 E4 a
-1.31 d
-27.0 d
-6.70 h
-20.8 d
-4.2 d
-72 a
-1.6 E5 a
-2.4 E5 a
-7.0 E8 a
-2.3 E7 a
-6.75 d
-4.5 E9 a
-23.54 m
-14.1 h
-
-14.7 m
-36.2 m
-4.4 d
-396.1 d
-1.15 E5 a
-22.5 h
-2.14 E6 a
-2.117 d
-2.355 d
-65 m
+  5.7 E-07
 
-1
+9.2 E-10
 
-Pa-230
+0.108
+
+200
+
+0.3
+
+1 E+04
+
+1 E+04
+
+1 E+01
 
 Pa-231
 Pa-232
@@ -15867,69 +15924,32 @@ Np-238
 Np-239
 Np-240
 
-94
-
-Tempo di
-dimezzamento
-
-Nuclide
-
-Radioprotezione
-
-7.1 E-07
-7.2 E-10
-8.7 E-10
-5.1 E-10
-5.5 E-08
-2.8 E-10
-3.3 E-07
-5.0 E-08
-4.9 E-08
-4.6 E-08
-4.6 E-08
-7.7 E-10
-4.4 E-08
-2.8 E-11
-1.1 E-09
-9.7 E-12
-2.2 E-12
-8.1 E-10
-5.3 E-11
-1.7 E-08
-1.9 E-10
-1.1 E-07
-9.1 E-10
-8.0 E-10
-8.2 E-11
-
-8.9 E-05
-6.8 E-09
-3.2 E-09
-5.8 E-10
-1.2 E-05
-4.0 E-10
-2.6 E-05
-6.9 E-06
-6.8 E-06
-6.1 E-06
-6.3 E-06
-1.7 E-09
-5.7 E-06
-3.5 E-11
-8.4 E-10
-
-3.5 E-11
-3.0 E-12
-7.3 E-10
-2.7 E-10
-2.0 E-06
-3.6 E-09
-1.5 E-05
-1.7 E-09
-1.1 E-09
-1.3 E-10
-
-5
+3.3 E4 a
+1.31 d
+27.0 d
+6.70 h
+20.8 d
+4.2 d
+72 a
+1.6 E5 a
+2.4 E5 a
+7.0 E8 a
+2.3 E7 a
+6.75 d
+4.5 E9 a
+23.54 m
+14.1 h
+
+14.7 m
+36.2 m
+4.4 d
+396.1 d
+1.15 E5 a
+22.5 h
+2.14 E6 a
+2.117 d
+2.355 d
+65 m
 
 
 
@@ -15958,25 +15978,59 @@ Radioprotezione
 
 
 
-4
+8.9 E-05
+6.8 E-09
+3.2 E-09
+5.8 E-10
+1.2 E-05
+4.0 E-10
+2.6 E-05
+6.9 E-06
+6.8 E-06
+6.1 E-06
+6.3 E-06
+1.7 E-09
+5.7 E-06
+3.5 E-11
+8.4 E-10
 
-eing
-Sv/Bq
+7.1 E-07
+7.2 E-10
+8.7 E-10
+5.1 E-10
+5.5 E-08
+2.8 E-10
+3.3 E-07
+5.0 E-08
+4.9 E-08
+4.6 E-08
+4.6 E-08
+7.7 E-10
+4.4 E-08
+2.8 E-11
+1.1 E-09
 
-9.2 E-10
+3.5 E-11
+3.0 E-12
+7.3 E-10
+2.7 E-10
+2.0 E-06
+3.6 E-09
+1.5 E-05
+1.7 E-09
+1.1 E-09
+1.3 E-10
 
-
-
-einh
-Sv/Bq
-
-  5.7 E-07
-
-3
-
-Tipo di
-disintegrazione e di
-radiazione
+9.7 E-12
+2.2 E-12
+8.1 E-10
+5.3 E-11
+1.7 E-08
+1.9 E-10
+1.1 E-07
+9.1 E-10
+8.0 E-10
+8.2 E-11
 
 0.020
 0.151
@@ -16005,7 +16059,6 @@ radiazione
 0.039
 0.225
 
-0.108
 40
 1000
 2000
@@ -16032,10 +16085,6 @@ radiazione
 1000
 2000
 3000
-
-200
-
-7
 
 0.1
 1.3
@@ -16064,10 +16113,6 @@ radiazione
 2.3
 3.4
 
-0.3
-
-8
-
 1 E+01
 1 E+04
 1 E+04
@@ -16094,29 +16139,6 @@ radiazione
 1 E+04
 1 E+04
 1 E+05
-
-1 E+04
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
 
 6 E+01
 7 E+05
@@ -16145,16 +16167,6 @@ Grandezze di apprezzamento
 5 E+06
 4 E+07
 
-1 E+04
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
 9 E-02
 1 E+03
 3 E+03
@@ -16182,16 +16194,11 @@ licenza
 8 E+03
 6 E+04
 
-1 E+01
-
-11
-
-CA
-Bq/m3
-
-13
+94
 
 Nuclide figlio instabile
+
+13
 
 30 -> Th-230, U-230,
 Ac-226
@@ -16222,45 +16229,11 @@ Ac-226
 3 -> Pu-239
 1 -> Pu-240
 
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
 814.501
 
-2
+Radioprotezione. O
 
-7.4 m
-8.8 h
-25.3 m
-2.851 a
-45.3 d
-87.74 a
-2.4 E4 a
-6537 a
-14.4 a
-3.76 E5 a
-4.956 h
-8.26 E7 a
-10.5 h
-10.85 d
-73.0 m
-98 m
-11.9 h
-50.8 h
-432.2 a
-16.02 h
-152 a
-7380 a
-10.1 h
-26 m
-2.05 h
-39 m
-25.0 m
-2.4 h
+Nuclide
 
 1
 
@@ -16298,46 +16271,50 @@ Cm-238
 Tempo di
 dimezzamento
 
-Nuclide
-
-Radioprotezione. O
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-3
-
 Tipo di
 disintegrazione e di
 radiazione
+
+einh
+Sv/Bq
+
+2
+
+3
+
+4
+
+7.4 m
+8.8 h
+25.3 m
+2.851 a
+45.3 d
+87.74 a
+2.4 E4 a
+6537 a
+14.4 a
+3.76 E5 a
+4.956 h
+8.26 E7 a
+10.5 h
+10.85 d
+73.0 m
+98 m
+11.9 h
+50.8 h
+432.2 a
+16.02 h
+152 a
+7380 a
+10.1 h
+26 m
+2.05 h
+39 m
+25.0 m
+2.4 h
+
+eing
+Sv/Bq
 
 1.8 E-08
 2.6 E-12
@@ -16367,10 +16344,55 @@ radiazione
 3.8 E-11
 4.8 E-09
 
-4
+Limite di
+esenzione
 
-einh
-Sv/Bq
+Limiti di
+licenza
+
+Valore operativo
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+Nuclide figlio instabile
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
 
 1.6 E-10
 2.1 E-12
@@ -16399,11 +16421,6 @@ Sv/Bq
 5.8 E-11
 3.4 E-11
 8.0 E-11
-
-5
-
-eing
-Sv/Bq
 
 0.060
 0.018
@@ -16463,8 +16480,6 @@ Sv/Bq
 1000
 7
 
-7
-
 1.6
 <0.1
 <0.1
@@ -16494,8 +16509,6 @@ Sv/Bq
 1.7
 <0.1
 
-8
-
 6 E+04
 5 E+06
 1 E+02
@@ -16523,27 +16536,6 @@ Sv/Bq
 2 E+05
 3 E+05
 1 E+05
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
 
 3 E+05
 2 E+09
@@ -16573,14 +16565,6 @@ Grandezze di apprezzamento
 1 E+08
 1 E+06
 
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
 5 E+02
 3 E+06
 6 E-01
@@ -16609,11 +16593,6 @@ licenza
 2 E+05
 2 E+03
 
-11
-
-CA
-Bq/m3
-
 3
 300
 300
@@ -16642,13 +16621,6 @@ Bq/m3
 1
 3
 300
-
-12
-
-CS
-Bq/cm2
-
-Valore operativo
 
 -> Pu-240
 -> Np-234, U-230
@@ -16679,101 +16651,75 @@ Valore operativo
 -> Cm-246
 -> Am-238, Pu-234
 
-13
+
 
-Nuclide figlio instabile
-
-814.501
-
-96
-
-Bk-246
-Bk-247
-Bk-249
-Bk-250
-Cf-244
-Cf-246
-Cf-248
-Cf-249
-Cf-250
-Cf-251
-Cf-252
-Cf-253
-Cf-254
-Es-250
-Es-251
-
-[9]
-
-[9]
-
-[9]
-
-[9]
-
-[9]
-
-[9]
-
-[9]
-
-2.3 E-06
-2.6 E-08
-3.7 E-06
-2.0 E-05
-1.7 E-05
-2.7 E-05
-2.7 E-05
-2.5 E-05
-9.5 E-05
-5.1 E-11
-5.4 E-04
-1.8 E-09
-
-4.6 E-10
-4.5 E-05
-1.0 E-07
-7.1 E-10
-1.8 E-08
-3.5 E-07
-6.1 E-06
-4.5 E-05
-2.2 E-05
-4.6 E-05
-1.3 E-05
-1.0 E-06
-2.2 E-05
-4.2 E-10
-1.7 E-09
-
-
+ 
+
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
 
 
-
+
+
+
+
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Grandezze di apprezzamento
+
+814.501
+
+Radioprotezione
+
+Nuclide
+
+Tempo di
+dimezzamento
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+1
+
+2
+
+3
+
+4
+
+Cm-240
+Cm-241
+Cm-242
+Cm-243
+Cm-244
+Cm-245
+Cm-246
+Cm-247
+Cm-248
+Cm-249
+Cm-250
+Bk-245
 
 27 d
 32.8 d
@@ -16787,6 +16733,19 @@ Es-251
 64.15 m
 6900 a
 4.94 d
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 1.83 d
 1380 a
@@ -16804,40 +16763,232 @@ Es-251
 2.1 h
 33 h
 
-Cm-240
-Cm-241
-Cm-242
-Cm-243
-Cm-244
-Cm-245
-Cm-246
-Cm-247
-Cm-248
-Cm-249
-Cm-250
-Bk-245
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
-einh
+Bk-246
+Bk-247
+Bk-249
+Bk-250
+Cf-244
+Cf-246
+Cf-248
+Cf-249
+Cf-250
+Cf-251
+Cf-252
+Cf-253
+Cf-254
+Es-250
+Es-251
+
+96
+
+[9]
+[9]
+[9]
+
+[9]
+[9]
+[9]
+[9]
+
+eing
 Sv/Bq
 
-4
+Grandezze di apprezzamento
 
-2
+Limite di
+esenzione
 
-1
+Limiti di
+licenza
 
-Tipo di
-disintegrazione e di
-radiazione
+Valore operativo
 
+h0,07
+hc0,07
+h10
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+2.3 E-06
+2.6 E-08
+3.7 E-06
+2.0 E-05
+1.7 E-05
+2.7 E-05
+2.7 E-05
+2.5 E-05
+9.5 E-05
+5.1 E-11
+5.4 E-04
+1.8 E-09
+
+7.6 E-09
+9.1 E-10
+1.2 E-08
+1.5 E-07
+1.2 E-07
+2.1 E-07
+2.1 E-07
+1.9 E-07
+7.7 E-07
+3.1 E-11
+4.4 E-06
+5.7 E-10
+
+0.003
+0.100
+0.002
+0.033
+0.002
+0.028
+0.013
+0.053
+3.8
+0.003
+36
+0.054
+
+<1
+600
+<1
+1000
+<1
+400
+<1
+100
+<1
+1000
+<1
+2000
+
+<0.1
+0.7
+<0.1
+1.1
+<0.1
+0.4
+<0.1
+0.1
+<0.1
+1.5
+<0.1
+1.6
+
+1 E+03
+1 E+04
+8 E+02
+7 E+01
+8 E+01
+5 E+01
+5 E+01
+5 E+01
+1 E+01
+3 E+05
+2 E+00
+2 E+04
+
+2 E+03
+2 E+05
+1 E+03
+3 E+02
+3 E+02
+2 E+02
+2 E+02
+2 E+02
+5 E+01
+1 E+08
+9 E+00
+3 E+06
+
+4 E+00
+3 E+02
+2 E+00
+4 E-01
+5 E-01
+3 E-01
+3 E-01
+3 E-01
+9 E-02
+2 E+05
+2 E-02
+5 E+03
+
+10
+10
+10
+0.3
+0.3
+0.3
+0.3
+0.3
+0.1
+3
+0.03
 3
 
-Tempo di
-dimezzamento
-
-Nuclide
-
-Radioprotezione
+4.6 E-10
+4.5 E-05
+1.0 E-07
+7.1 E-10
+1.8 E-08
+3.5 E-07
+6.1 E-06
+4.5 E-05
+2.2 E-05
+4.6 E-05
+1.3 E-05
+1.0 E-06
+2.2 E-05
+4.2 E-10
+1.7 E-09
 
 4.8 E-10
 3.5 E-07
@@ -16855,24 +17006,6 @@ Radioprotezione
 2.1 E-11
 1.7 E-10
 
-7.6 E-09
-9.1 E-10
-1.2 E-08
-1.5 E-07
-1.2 E-07
-2.1 E-07
-2.1 E-07
-1.9 E-07
-7.7 E-07
-3.1 E-11
-4.4 E-06
-5.7 E-10
-
-5
-
-eing
-Sv/Bq
-
 0.161
 0.021
 <0.001
@@ -16889,18 +17022,6 @@ Sv/Bq
 0.071
 0.028
 
-0.003
-0.100
-0.002
-0.033
-0.002
-0.028
-0.013
-0.053
-3.8
-0.003
-36
-0.054
 30
 800
 20
@@ -16916,21 +17037,6 @@ Sv/Bq
 <1
 20
 200
-
-<1
-600
-<1
-1000
-<1
-400
-<1
-100
-<1
-1000
-<1
-2000
-
-7
 
 0.1
 0.7
@@ -16948,21 +17054,6 @@ Sv/Bq
 0.1
 0.2
 
-<0.1
-0.7
-<0.1
-1.1
-<0.1
-0.4
-<0.1
-0.1
-<0.1
-1.5
-<0.1
-1.6
-
-8
-
 2 E+04
 3 E+01
 1 E+04
@@ -16978,40 +17069,6 @@ Sv/Bq
 3 E+01
 5 E+05
 6 E+04
-
-1 E+03
-1 E+04
-8 E+02
-7 E+01
-8 E+01
-5 E+01
-5 E+01
-5 E+01
-1 E+01
-3 E+05
-2 E+00
-2 E+04
-
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h0,07
-hc0,07
-h10
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
 
 1 E+07
 1 E+02
@@ -17029,27 +17086,6 @@ Grandezze di apprezzamento
 1 E+07
 3 E+06
 
-2 E+03
-2 E+05
-1 E+03
-3 E+02
-3 E+02
-2 E+02
-2 E+02
-2 E+02
-5 E+01
-1 E+08
-9 E+00
-3 E+06
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
-
 2 E+04
 2 E-01
 8 E+01
@@ -17065,24 +17101,6 @@ licenza
 4 E-01
 2 E+04
 5 E+03
-
-4 E+00
-3 E+02
-2 E+00
-4 E-01
-5 E-01
-3 E-01
-3 E-01
-3 E-01
-9 E-02
-2 E+05
-2 E-02
-5 E+03
-
-11
-
-CA
-Bq/m3
 
 30
 0.3
@@ -17100,25 +17118,9 @@ Bq/m3
 100
 30
 
-10
-10
-10
-0.3
-0.3
-0.3
-0.3
-0.3
-0.1
-3
-0.03
-3
+Nuclide figlio instabile
 
-12
-
-CS
-Bq/cm2
-
-Valore operativo
+13
 
 -> Pu-236
 -> Am-241, Pu-237
@@ -17149,26 +17151,29 @@ Am-241
 -> Cf-250
 -> Cf-251, Bk-247
 
-13
-
-Nuclide figlio instabile
-
 814.501
+
+Radioprotezione. O
+
+Nuclide
+
+Tempo di
+dimezzamento
+
+Tipo di
+disintegrazione e di
+radiazione
+
+einh
+Sv/Bq
+
+1
 
 2
 
-20.47 d
-275.7 d
-39.3 h
-22.7 h
-3.00 d
-3.240 h
-20.07 h
-100.5 d
-5.2 h
-55 d
+3
 
-1
+4
 
 Es-253
 Es-254
@@ -17181,25 +17186,16 @@ Fm-257
 Md-257
 Md-258
 
-97
-
-Tempo di
-dimezzamento
-
-Nuclide
-
-Radioprotezione. O
-
-2.1 E-06
-6.0 E-06
-3.7 E-07
-2.6 E-07
-3.0 E-07
-7.7 E-08
-2.6 E-07
-5.2 E-06
-2.0 E-08
-4.4 E-06
+20.47 d
+275.7 d
+39.3 h
+22.7 h
+3.00 d
+3.240 h
+20.07 h
+100.5 d
+5.2 h
+55 d
 
 
 
@@ -17212,19 +17208,76 @@ Radioprotezione. O
 
 
 
+2.1 E-06
+6.0 E-06
+3.7 E-07
+2.6 E-07
+3.0 E-07
+7.7 E-08
+2.6 E-07
+5.2 E-06
+2.0 E-08
+4.4 E-06
+
+97
+
 
 
 
-4
-
-einh
+eing
 Sv/Bq
 
-3
+Grandezze di apprezzamento
 
-Tipo di
-disintegrazione e di
-radiazione
+Limite di
+esenzione
+
+Limiti di
+licenza
+
+Valore operativo
+
+h10
+h0,07
+hc0,07
+(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
+a1m
+a 10 cm (kBq/cm2)
+di distanza
+di distanza
+
+LE
+Bq/kg
+o LEabs Bq
+
+LA
+Bq
+
+CA
+Bq/m3
+
+CS
+Bq/cm2
+
+Nuclide figlio instabile
+
+5
+
+6
+
+7
+
+8
+
+9
+
+10
+
+11
+
+12
+
+13
 
 6.1 E-09
 2.8 E-08
@@ -17236,11 +17289,6 @@ radiazione
 1.5 E-08
 1.2 E-10
 1.3 E-08
-
-5
-
-eing
-Sv/Bq
 
 0.001
 0.021
@@ -17264,8 +17312,6 @@ Sv/Bq
 30
 2
 
-7
-
 <0.1
 <0.1
 1.4
@@ -17276,8 +17322,6 @@ Sv/Bq
 0.8
 <0.1
 <0.1
-
-8
 
 2 E+03
 4 E+02
@@ -17290,27 +17334,6 @@ Sv/Bq
 8 E+04
 8 E+02
 
-9
-
-LE
-Bq/kg
-o LEabs Bq
-
-h10
-h0,07
-hc0,07
-(mSv/h)/GBq (mSv/h)/GBq (mSv/h)/
-a1m
-a 10 cm (kBq/cm2)
-di distanza
-di distanza
-6
-
-Limite di
-esenzione
-
-Grandezze di apprezzamento
-
 2 E+03
 8 E+02
 1 E+04
@@ -17321,14 +17344,6 @@ Grandezze di apprezzamento
 1 E+03
 3 E+05
 1 E+03
-
-10
-
-LA
-Bq
-
-Limiti di
-licenza
 
 4 E+00
 1 E+00
@@ -17341,11 +17356,6 @@ licenza
 4 E+02
 2 E+00
 
-11
-
-CA
-Bq/m3
-
 10
 3
 3
@@ -17357,13 +17367,6 @@ Bq/m3
 100
 10
 
-12
-
-CS
-Bq/cm2
-
-Valore operativo
-
 -> Bk-249
 -> Bk-250
 -> Fm-254, Bk-250
@@ -17374,12 +17377,6 @@ Valore operativo
 -> Cf-253
 -> Fm-257, Es-253
 -> Es-254
-
-13
-
-Nuclide figlio instabile
-
-814.501
 
 814.501
 
@@ -17546,9 +17543,72 @@ colonne 9, 11 e 12.
 
 100
 
+814.501
+
+Radioprotezione. O
+
+Appendice 4186
+(art. 44 cpv. 3)
+
+Fattori di dose per diversi gruppi di età
+1. Inalazione
+Nuclide
+
+H-3, HTO [1]
+H-3, OBT [2]
+C-14 organico
+Na-22
+Na-24
+Sc-47
+Cr-51
+Mn-54
+Fe-59
+Co-57
+Co-58
+Co-60
+Zn-65
+Se-75
+Br-82
+Sr-89
+Sr-90
+Y-91
+Zr-95
+Nb-95
+Mo-99
+Tc-99m
+Ru-103
+186
+
 101
 
-186
+Prima infanzia (1a)
+
+Bambini (10 a)
+
+Adulti
+
+einal
+Sv/Bq
+
+hinal, organo
+
+organo
+
+einal
+Sv/Bq
+
+hinal, organo
+Sv/Bq
+
+organo
+
+einal
+Sv/Bq
+
+hinal, organo
+Sv/Bq
+
+organo
 
 4.8 E-11
 1.1 E-10
@@ -17598,8 +17658,6 @@ colonne 9, 11 e 12.
 1.4 E-09
 5.3 E-08
 
-Sv/Bq
-
 GK
 GK
 GK
@@ -17648,19 +17706,6 @@ Lu
 3.4 E-11
 3.5 E-09
 
-Bambini (10 a)
-organo
-
-einal
-Sv/Bq
-
-hinal, organo
-
-Prima infanzia (1a)
-
-einal
-Sv/Bq
-
 2.3 E-11
 5.5 E-11
 7.9 E-10
@@ -17685,9 +17730,6 @@ Sv/Bq
 4.3 E-10
 2.4 E-08
 
-hinal, organo
-Sv/Bq
-
 GK
 GK
 GK
@@ -17711,10 +17753,6 @@ Lu
 Lu
 ET
 Lu
-
-organo
-
-Adulti
 
 1.8 E-11
 4.1 E-11
@@ -17740,9 +17778,6 @@ Adulti
 1.9 E-11
 2.4 E-09
 
-einal
-Sv/Bq
-
 1.8 E-11
 4.1 E-11
 5.8 E-10
@@ -17766,9 +17801,6 @@ Sv/Bq
 5.3 E-09
 2.1 E-10
 1.8 E-08
-
-hinal, organo
-Sv/Bq
 
 GK
 GK
@@ -17794,47 +17826,15 @@ Lu
 ET
 Lu
 
-organo
-
-Appendice 4186
-(art. 44 cpv. 3)
-
-814.501
+Sv/Bq
 
 Nuovo testo giusta il n. III dell’O del 15 nov. 2000 (RU 2000 2894). Agg. dal n. III cpv. 1 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5651).
 
-H-3, HTO [1]
-H-3, OBT [2]
-C-14 organico
-Na-22
-Na-24
-Sc-47
-Cr-51
-Mn-54
-Fe-59
-Co-57
-Co-58
-Co-60
-Zn-65
-Se-75
-Br-82
-Sr-89
-Sr-90
-Y-91
-Zr-95
-Nb-95
-Mo-99
-Tc-99m
-Ru-103
+814.501
+
+Radioprotezione
 
 Nuclide
-
-Fattori di dose per diversi gruppi di età
-1. Inalazione
-
-Radioprotezione. O
-
-102
 
 Ru-106
 Ag-110m
@@ -17869,11 +17869,36 @@ Cs-137
 Ba-140
 La-140
 
-Nuclide
-
-Radioprotezione
+102
 
 Prima infanzia (1a)
+
+Bambini (10 a)
+
+Adulti
+
+einal
+Sv/Bq
+
+hinal, organo
+
+organo
+
+einal
+Sv/Bq
+
+hinal, organo
+Sv/Bq
+
+organo
+
+einal
+Sv/Bq
+
+hinal, organo
+Sv/Bq
+
+organo
 
 1.1 E-07
 2.8 E-08
@@ -17908,9 +17933,6 @@ Prima infanzia (1a)
 2.0 E-08
 6.3 E-09
 
-einal
-Sv/Bq
-
 7.1 E-07
 1.1 E-07
 6.5 E-08
@@ -17943,10 +17965,6 @@ Sv/Bq
 2.5 E-08
 1.1 E-07
 4.4 E-08
-
-Sv/Bq
-
-hinal, organo
 
 Lu
 Lu
@@ -17981,10 +17999,6 @@ ET
 Lu
 ET
 
-organo
-
-Bambini (10 a)
-
 4.1 E-08
 1.2 E-08
 5.0 E-09
@@ -18017,9 +18031,6 @@ Bambini (10 a)
 3.7 E-09
 7.6 E-09
 2.0 E-09
-
-einal
-Sv/Bq
 
 2.8 E-07
 5.1 E-08
@@ -18054,9 +18065,6 @@ Sv/Bq
 4.8 E-08
 1.3 E-08
 
-hinal, organo
-Sv/Bq
-
 Lu
 Lu
 Lu
@@ -18089,10 +18097,6 @@ ET
 ET
 Lu
 ET
-
-organo
-
-Adulti
 
 2.8 E-08
 7.6 E-09
@@ -18127,9 +18131,6 @@ Adulti
 5.1 E-09
 1.1 E-09
 
-einal
-Sv/Bq
-
 2.0 E-07
 3.6 E-08
 2.0 E-08
@@ -18163,47 +18164,46 @@ Sv/Bq
 3.5 E-08
 6.2 E-09
 
-hinal, organo
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+SD
+SD
+SD
+SD
+SD
+SD
+SD
+SD
+SD
+SD
+SD
+SD
+SD
+SD
+SD
+ET
+ET
+ET
+Lu
+ET
+
 Sv/Bq
-
-Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-SD
-SD
-SD
-SD
-SD
-SD
-SD
-SD
-SD
-SD
-SD
-SD
-SD
-SD
-SD
-ET
-ET
-ET
-Lu
-ET
-
-organo
 
 814.501
 
-103
+Radioprotezione. O
+
+Nuclide
 
 Ce-141
 Ce-144
@@ -18229,11 +18229,36 @@ Pu-240
 Pu-241
 Am-241
 
-Nuclide
-
-Radioprotezione. O
+103
 
 Prima infanzia (1a)
+
+Bambini (10 a)
+
+Adulti
+
+einal
+Sv/Bq
+
+hinal, organo
+
+organo
+
+einal
+Sv/Bq
+
+hinal, organo
+Sv/Bq
+
+organo
+
+einal
+Sv/Bq
+
+hinal, organo
+Sv/Bq
+
+organo
 
 1.1 E-08
 1.6 E-07
@@ -18259,9 +18284,6 @@ Prima infanzia (1a)
 9.7 E-07
 6.9 E-05
 
-einal
-Sv/Bq
-
 6.9 E-08
 6.5 E-07
 4.6 E-08
@@ -18285,10 +18307,6 @@ Sv/Bq
 1.3 E-03
 2.2 E-05
 1.4 E-03
-
-Sv/Bq
-
-hinal, organo
 
 Lu
 Lu
@@ -18314,10 +18332,6 @@ KH
 KH
 KH
 
-organo
-
-Bambini (10 a)
-
 4.6 E-09
 5.5 E-08
 3.2 E-09
@@ -18341,9 +18355,6 @@ Bambini (10 a)
 4.8 E-05
 8.3 E-07
 4.0 E-05
-
-einal
-Sv/Bq
 
 3.2 E-08
 2.6 E-07
@@ -18369,9 +18380,6 @@ Sv/Bq
 2.4 E-05
 1.2 E-03
 
-hinal, organo
-Sv/Bq
-
 Lu
 Lu
 Lu
@@ -18395,10 +18403,6 @@ KH
 KH
 KH
 KH
-
-organo
-
-Adulti
 
 3.2 E-09
 3.6 E-08
@@ -18424,9 +18428,6 @@ Adulti
 9.0 E-07
 4.2 E-05
 
-einal
-Sv/Bq
-
 2.4 E-08
 1.9 E-07
 1.5 E-08
@@ -18451,98 +18452,114 @@ Sv/Bq
 3.1 E-05
 1.7 E-03
 
-hinal, organo
+Lu
+Lu
+Lu
+KH
+Lu
+Lu
+Lu
+Lu
+Lu
+Lu
+KH
+KH
+KH
+Lu
+Lu
+Lu
+KH
+Lu
+KH
+KH
+KH
+KH
+KH
+
 Sv/Bq
-
-Lu
-Lu
-Lu
-KH
-Lu
-Lu
-Lu
-Lu
-Lu
-Lu
-KH
-KH
-KH
-Lu
-Lu
-Lu
-KH
-Lu
-KH
-KH
-KH
-KH
-KH
-
-organo
 
 814.501
 
+Radioprotezione
+
+Nuclide
+
+Cm-242
+Cm-244
+
 Prima infanzia (1a)
+
+Bambini (10 a)
+
+Adulti
+
+einal
+Sv/Bq
+
+hinal, organo
+
+organo
+
+einal
+Sv/Bq
+
+hinal, organo
+Sv/Bq
+
+organo
+
+einal
+Sv/Bq
+
+hinal, organo
+Sv/Bq
+
+organo
 
 1.8 E-05
 5.7 E-05
 
-einal
-Sv/Bq
-
 1.2 E-04
 9.6 E-04
 
-Sv/Bq
-
-hinal, organo
-
 KH
 KH
-
-organo
-
-Bambini (10 a)
 
 7.3 E-06
 2.7 E-05
 
-einal
-Sv/Bq
-
 4.8 E-05
 6.4 E-04
 
-hinal, organo
-Sv/Bq
-
 Lu
 KH
-
-organo
-
-Adulti
 
 5.2 E-06
 2.7 E-05
 
-einal
-Sv/Bq
-
 3.5 E-05
 9.2 E-04
-
-hinal, organo
-Sv/Bq
 
 Lu
 KH
 
-organo
+Sv/Bq
 
-814.501
+einal:
 
-104
+dose efficace impegnata; tempo di integrazione: 50 anni per gli adulti, 70 anni per i bambini
+fattori di dose tratti dal CD-ROM ICRP (AMAD = 1m)
+hinal, organo: dose impegnata nell’organo più colpito (GK: corpo intero, Go: gonadi, KM: midollo osseo (rosso), DD: colon, Lu: polmoni, Ma: stomaco,
+Bl: vescica, Br: torace, Le: fegato, SR: esofago, SD: tiroide, Ha: epidermide, KH: periostio, altri organi e tessuti (ET: vie respiratorie extratoraciche,
+Ut: utero, Ni: reni, Mi: milza))
+fattori di dose tratti dal CD-ROM ICRP (AMAD = 1m)
+[1]
+sotto forma di acqua evaporata
+[2]
+tritio legato organicamente
+
+2. Ingestione
+Nuclide
 
 H-3, HTO
 H-3, OBT [2]
@@ -18557,9 +18574,37 @@ Co-57
 Co-58
 Co-60
 
-Nuclide
+104
 
-2. Ingestione
+La infanzia (la)
+
+Bambini (10a)
+
+Adulti
+
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
+
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
+
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
 
 4.8E-11
 1.2E-10
@@ -18613,21 +18658,6 @@ DD
 1.7E-09
 1.1E-08
 
-eing
-Sv/Bq
-
-organo
-
-eing
-Sv/Bq
-
-hing, organo
-Sv/Bq
-
-Bambini (10a)
-
-La infanzia (la)
-
 2.3E-11
 6.7E-11
 8.9E-10
@@ -18640,9 +18670,6 @@ La infanzia (la)
 1.8E-09
 4.9E-09
 2.0E-08
-
-hing, organo
-Sv/Bq
 
 GK
 Ma
@@ -18657,8 +18684,6 @@ DD
 DD
 Le
 
-organo
-
 1.8E-11
 4.2E-11
 5.8E-10
@@ -18671,11 +18696,6 @@ organo
 2.1E-10
 7.4E-10
 3.4E-09
-
-eing
-Sv/Bq
-
-Adulti
 
 1.8E-11
 4.7E-11
@@ -18690,9 +18710,6 @@ Adulti
 2.8E-09
 8.7E-09
 
-hing, organo
-Sv/Bq
-
 GK
 Ma
 Ma
@@ -18706,29 +18723,11 @@ DD
 DD
 DD
 
-organo
+814.501
 
-dose efficace impegnata; tempo di integrazione: 50 anni per gli adulti, 70 anni per i bambini
-fattori di dose tratti dal CD-ROM ICRP (AMAD = 1m)
-hinal, organo: dose impegnata nell’organo più colpito (GK: corpo intero, Go: gonadi, KM: midollo osseo (rosso), DD: colon, Lu: polmoni, Ma: stomaco,
-Bl: vescica, Br: torace, Le: fegato, SR: esofago, SD: tiroide, Ha: epidermide, KH: periostio, altri organi e tessuti (ET: vie respiratorie extratoraciche,
-Ut: utero, Ni: reni, Mi: milza))
-fattori di dose tratti dal CD-ROM ICRP (AMAD = 1m)
-[1]
-sotto forma di acqua evaporata
-[2]
-tritio legato organicamente
-
-einal:
-
-Cm-242
-Cm-244
+Radioprotezione. O
 
 Nuclide
-
-Radioprotezione
-
-105
 
 Zn-65
 Se-75
@@ -18763,11 +18762,37 @@ Cs-136
 Cs-137
 Ba-140
 
-Nuclide
-
-Radioprotezione. O
+105
 
 La infanzia (la)
+
+Bambini (10a)
+
+Adulti
+
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
+
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
+
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
 
 1.6E-08
 1.3E-08
@@ -18802,9 +18827,6 @@ La infanzia (la)
 1.2E-08
 1.8E-08
 
-eing
-Sv/Bq
-
 2.2E-08
 5.1E-08
 4.0E-09
@@ -18837,9 +18859,6 @@ Sv/Bq
 1.3E-08
 2.3E-08
 1.2E-07
-
-hing, organo
-Sv/Bq
 
 KH
 Ni
@@ -18874,8 +18893,6 @@ DD
 DD
 DD
 
-organo
-
 6.4E-09
 6.0E-09
 9.5E-10
@@ -18908,11 +18925,6 @@ organo
 4.4E-09
 1.0E-08
 5.8E-09
-
-eing
-Sv/Bq
-
-Bambini (10a)
 
 8.9E-09
 2.2E-08
@@ -18947,9 +18959,6 @@ Bambini (10a)
 1.3E-08
 3.5E-08
 
-hing, organo
-Sv/Bq
-
 KH
 Ni
 DD
@@ -18982,8 +18991,6 @@ DD
 DD
 DD
 DD
-
-organo
 
 3.9E-09
 2.6E-09
@@ -19018,11 +19025,6 @@ organo
 1.3E-08
 2.6E-09
 
-eing
-Sv/Bq
-
-Adulti
-
 5.4E-09
 1.4E-08
 8.3E-10
@@ -19055,9 +19057,6 @@ Adulti
 3.4E-09
 1.5E-08
 1.7E-08
-
-hing, organo
-Sv/Bq
 
 KH
 Ni
@@ -19092,11 +19091,11 @@ DD
 DD
 DD
 
-organo
-
 814.501
 
-106
+Radioprotezione
+
+Nuclide
 
 La-140
 Ce-141
@@ -19123,11 +19122,37 @@ Pu-240
 Pu-241
 Am-241
 
-Nuclide
-
-Radioprotezione
+106
 
 La infanzia (la)
+
+Bambini (10a)
+
+Adulti
+
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
+
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
+
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
 
 1.3E-08
 5.1E-09
@@ -19154,9 +19179,6 @@ La infanzia (la)
 5.7E-09
 3.7E-07
 
-eing
-Sv/Bq
-
 8.7E-08
 4.0E-08
 3.1E-07
@@ -19182,9 +19204,6 @@ Sv/Bq
 1.2E-07
 8.3E-06
 
-hing, organo
-Sv/Bq
-
 DD
 DD
 DD
@@ -19209,8 +19228,6 @@ KH
 KH
 KH
 KH
-
-organo
 
 4.2E-09
 1.5E-09
@@ -19237,11 +19254,6 @@ organo
 5.1E-09
 2.2E-07
 
-eing
-Sv/Bq
-
-Bambini (10a)
-
 2.7E-08
 1.2E-08
 9.2E-08
@@ -19266,9 +19278,6 @@ Bambini (10a)
 6.8E-06
 1.4E-07
 7.3E-06
-
-hing, organo
-Sv/Bq
 
 DD
 DD
@@ -19295,8 +19304,6 @@ KH
 KH
 KH
 
-organo
-
 2.0E-09
 7.1E-10
 5.2E-09
@@ -19321,11 +19328,6 @@ organo
 2.5E-07
 4.8E-09
 2.0E-07
-
-eing
-Sv/Bq
-
-Adulti
 
 1.3E-08
 5.5E-09
@@ -19352,9 +19354,6 @@ Adulti
 1.6E-07
 9.0E-06
 
-hing, organo
-Sv/Bq
-
 DD
 DD
 DD
@@ -19380,55 +19379,73 @@ KH
 KH
 KH
 
-organo
-
 814.501
+
+Radioprotezione. O
+
+Nuclide
 
 La infanzia (la)
 
-107
+Bambini (10a)
 
-[2]
+Adulti
 
-hing, organo:
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
+
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
+
+eing
+Sv/Bq
+
+hing, organo
+Sv/Bq
+
+organo
+
+Cm-242
+Cm-244
+
+7.6E-08
+2.9E-07
+
+9.7E-07
+5.8E-06
+
+KH
+KH
 
 2.4E-08
 1.4E-07
 
-eing
-Sv/Bq
-
-Bambini (10a)
-
 3.5E-07
 3.9E-06
 
-hing, organo
-Sv/Bq
-
 KH
 KH
-
-organo
 
 1.2E-08
 1.2E-07
 
-eing
-Sv/Bq
-
-Adulti
-
 1.9E-07
 4.9E-06
 
-hing, organo
-Sv/Bq
-
 KH
 KH
 
-organo
+eing:
 
 dose efficace impegnata; tempo d’integrazione: 50 anni per adulti, 70 anni per bambini
 Fattori di dose tratti dal CD-ROM dell’ICRP (AMAD=1m)
@@ -19437,33 +19454,10 @@ Bl: vescica, Br: petto, Le: fegato, SR: esofago, SD: tiroide, Ha: pelle, KH: per
 Ut: utero, Ni: reni, Mi: milza...))
 Fattori di dose tratti dal CD-ROM dell’ICRP (AMAD=1m)
 
-KH
-KH
+hing, organo:
+[2]
 
-organo
-
-eing:
-
-9.7E-07
-5.8E-06
-
-hing, organo
-Sv/Bq
-
-7.6E-08
-2.9E-07
-
-eing
-Sv/Bq
-
-814.501
-
-Cm-242
-Cm-244
-
-Nuclide
-
-Radioprotezione. O
+107
 
 814.501
 
@@ -19632,7 +19626,15 @@ Relazione dei raggi: 1 : 1, 5 : 5
 
 814.501
 
-112
+814.501
+
+Radioprotezione
+
+Appendice 7*
+(art. 44 cpv. 3)
+
+Radioattività da nube e radioattività terrestre
+nuclide
 
 H-3
 C-14
@@ -19661,40 +19663,18 @@ Kr-90
 Sr-89
 Sr-90
 
-nuclide
+112
 
-0.0E+00
-0.0E+00
-5.8E-09
-1.0E-08
-3.3E-10
-9.2E-11
-2.4E-09
-3.1E-09
-3.6E-10
-2.8E-09
-6.4E-09
-1.5E-09
-1.1E-09
-7.3E-09
-7.2E-10
-3.3E-11
-1.6E-12
-3.6E-11
-5.1E-10
-2.5E-09
-5.0E-09
-7.2E-09
-5.1E-09
-3.8E-09
-2.4E-10
-5.0E-12
+irradiazione esterna di una
+nube radioattiva
 
-hc10
-(mSv/h)/(Bq/m2)
+irradiazione esterna del suolo
 
 hq10
 (mSv/h)/(Bq/m3)
+
+hc10
+(mSv/h)/(Bq/m2)
 
 0.0E+00
 6.7E-12
@@ -19723,14 +19703,34 @@ hq10
 1.4E-09
 3.3E-10
 
-irradiazione esterna del suolo
+0.0E+00
+0.0E+00
+5.8E-09
+1.0E-08
+3.3E-10
+9.2E-11
+2.4E-09
+3.1E-09
+3.6E-10
+2.8E-09
+6.4E-09
+1.5E-09
+1.1E-09
+7.3E-09
+7.2E-10
+3.3E-11
+1.6E-12
+3.6E-11
+5.1E-10
+2.5E-09
+5.0E-09
+7.2E-09
+5.1E-09
+3.8E-09
+2.4E-10
+5.0E-12
 
-irradiazione esterna di una
-nube radioattiva
-
-Radioattività da nube e radioattività terrestre
-
-814.501
+nuclide
 
 Sr-90/Y-90
 Y-91
@@ -19759,41 +19759,16 @@ I-129
 I-130
 I-131
 
-nuclide
+irradiazione esterna di una
+nube radioattiva
+
+irradiazione esterna del suolo
+
 hq10
 (mSv/h)/(Bq/m3)
 
 hc10
 (mSv/h)/(Bq/m2)
-
-3.9E-10
-2.6E-10
-2.1E-09
-2.2E-09
-5.7E-10
-9.1E-10
-3.8E-10
-1.4E-09
-0.0E+00
-1.1E-09
-7.5E-09
-1.1E-09
-1.5E-09
-5.0E-09
-1.2E-09
-2.0E-09
-3.9E-11
-1.3E-11
-1.9E-10
-3.9E-09
-6.4E-10
-7.2E-09
-4.5E-11
-4.2E-11
-6.1E-09
-1.1E-09
-
-irradiazione esterna del suolo
 
 2.6E-09
 1.9E-09
@@ -19822,15 +19797,38 @@ irradiazione esterna del suolo
 3.0E-07
 5.2E-08
 
-irradiazione esterna di una
-nube radioattiva
+3.9E-10
+2.6E-10
+2.1E-09
+2.2E-09
+5.7E-10
+9.1E-10
+3.8E-10
+1.4E-09
+0.0E+00
+1.1E-09
+7.5E-09
+1.1E-09
+1.5E-09
+5.0E-09
+1.2E-09
+2.0E-09
+3.9E-11
+1.3E-11
+1.9E-10
+3.9E-09
+6.4E-10
+7.2E-09
+4.5E-11
+4.2E-11
+6.1E-09
+1.1E-09
 
-Appendice 7*
-(art. 44 cpv. 3)
+814.501
 
-Radioprotezione
+Radioprotezione. O
 
-113
+nuclide
 
 I-132
 I-133
@@ -19858,41 +19856,18 @@ La-140
 Ce-141
 Ce-144
 
-nuclide
+113
 
-Radioprotezione. O
+irradiazione esterna di una
+nube radioattiva
 
-6.6E-09
-1.8E-09
-7.5E-09
-4.2E-09
-1.8E-10
-1.8E-09
-7.3E-10
-7.8E-10
-9.8E-11
-3.7E-11
-1.2E-10
-9.9E-11
-7.9E-10
-1.3E-09
-1.1E-09
-3.2E-09
-4.4E-09
-6.0E-09
-8.5E-12
-1.6E-09
-6.0E-10
-6.8E-09
-6.2E-09
-2.3E-10
-5.4E-11
-
-hc10
-(mSv/h)/(Bq/m2)
+irradiazione esterna del suolo
 
 hq10
 (mSv/h)/(Bq/m3)
+
+hc10
+(mSv/h)/(Bq/m2)
 
 3.3E-07
 8.6E-08
@@ -19920,10 +19895,33 @@ hq10
 1.0E-08
 2.4E-09
 
-irradiazione esterna del suolo
+6.6E-09
+1.8E-09
+7.5E-09
+4.2E-09
+1.8E-10
+1.8E-09
+7.3E-10
+7.8E-10
+9.8E-11
+3.7E-11
+1.2E-10
+9.9E-11
+7.9E-10
+1.3E-09
+1.1E-09
+3.2E-09
+4.4E-09
+6.0E-09
+8.5E-12
+1.6E-09
+6.0E-10
+6.8E-09
+6.2E-09
+2.3E-10
+5.4E-11
 
-irradiazione esterna di una
-nube radioattiva
+nuclide
 
 Ce-144/Pr-144
 Pr-143
@@ -19950,39 +19948,16 @@ Am-241
 Cm-242
 Cm-244
 
-nuclide
+irradiazione esterna di una
+nube radioattiva
+
+irradiazione esterna del suolo
+
 hq10
 (mSv/h)/(Bq/m3)
 
 hc10
 (mSv/h)/(Bq/m2)
-
-5.9E-10
-7.2E-11
-5.9E-12
-1.2E-10
-2.5E-14
-2.9E-11
-2.0E-11
-3.1E-10
-6.4E-12
-1.8E-12
-1.2E-12
-9.1E-11
-1.3E-12
-4.4E-10
-1.0E-12
-7.5E-11
-4.9E-10
-1.3E-12
-6.2E-13
-1.2E-12
-0.0E+00
-6.7E-11
-1.4E-12
-1.2E-12
-
-irradiazione esterna del suolo
 
 1.0E-08
 6.2E-10
@@ -20009,23 +19984,42 @@ irradiazione esterna del suolo
 8.0E-12
 6.6E-12
 
-irradiazione esterna di una
-nube radioattiva
+5.9E-10
+7.2E-11
+5.9E-12
+1.2E-10
+2.5E-14
+2.9E-11
+2.0E-11
+3.1E-10
+6.4E-12
+1.8E-12
+1.2E-12
+9.1E-11
+1.3E-12
+4.4E-10
+1.0E-12
+7.5E-11
+4.9E-10
+1.3E-12
+6.2E-13
+1.2E-12
+0.0E+00
+6.7E-11
+1.4E-12
+1.2E-12
+
+Radioprotezione
 
 814.501
-
-*
-
-Introdotto dal n. III cpv. 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5651).
 
 hq10 dose efficace da irradiazione esterna di una nube estesa,
 di forma semisferica, all’aperto.
 hc10 dose efficace da irradiazione esterna di una considerevole area di terreno pianeggiante.
 valore nullo 0.0E+00 è indicato per dei valori inferiori a 4.0E-19
+*
 
-Radioprotezione
+Introdotto dal n. III cpv. 2 dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5651).
 
 114
-
-814.501
