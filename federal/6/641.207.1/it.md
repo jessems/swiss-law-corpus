@@ -4,8 +4,8 @@ sr: "641.207.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/834"
 title: "Ordinanza del DFF dell' 11 dicembre 2009 concernente l'interesse moratorio e rimuneratorio"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/834/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-834-20100101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/834/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-834-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ concernente l’interesse moratorio e rimuneratorio
 
 641.207.1
 
-dell’11 dicembre 2009 (Stato 1° gennaio 2010)
+dell’11 dicembre 2009 (Stato 1° gennaio 2012)
 
 Il Dipartimento federale delle finanze (DFF),
 visto l’articolo 74 capoverso 4 della legge del 18 marzo 20051 sulle dogane (LD);
@@ -57,19 +57,19 @@ d’affari.
 
 a.
 
-4,5 % dal 1° gennaio 2010;
+4,0 % dal 1° gennaio 2012;
 
 b.
 
-5 % dal 1° gennaio 1995 al 31 dicembre 2009;
+4,5 % dal 1° gennaio 2010 al 31 dicembre 2011;
 
 c.
 
-6 % dal 1° luglio 1990 al 31 dicembre 1994;
+5 % dal 1° gennaio 1995 al 31 dicembre 2009;
 
 d.
 
-5 % fino al 30 giugno 1990.
+6 % dal 1° luglio 1990 al 31 dicembre 1994;
 
 RU 2009 6835
 1
@@ -92,8 +92,11 @@ n. IV 1625 n. I lett. b 1699, 1971 941, 1973 644 n. II 2 1061, 1974 1857 all. n.
 1
 
 641.207.1
+e.
 
 Imposte
+
+5 % fino al 30 giugno 1990.7
 
 3 L’interesse moratorio viene riscosso unicamente se ammonta ad almeno 100 fran-
 
@@ -115,22 +118,26 @@ capoverso 3 LD e l’articolo 188 OD;
 
 c.
 
-in caso di rimborso tardivo delle imposte dovute in base alla legge del 2 settembre 19997 sull’IVA;
+in caso di rimborso tardivo delle imposte dovute in base alla legge del 2 settembre 19998 sull’IVA;
 
 d.
 
 in caso di rimborso tardivo delle imposte dovute in base all’ordinanza del
-22 giugno 19948 sull’IVA.
+22 giugno 19949 sull’IVA.
 
 2 Il tasso di interesse annuo ammonta al:
 
 a.
 
-4,5 % dal 1° gennaio 2010;
+4,0 % dal 1° gennaio 2012;
 
 b.
 
-5 % dal 1° gennaio 1995 al 31 dicembre 2009.
+4,5 % dal 1° gennaio 2010 al 31 dicembre 2011;
+
+c.
+
+5 % dal 1° gennaio 1995 al 31 dicembre 2009.10
 
 3 L’interesse rimuneratorio viene corrisposto unicamente se ammonta ad almeno
 
@@ -139,7 +146,7 @@ Art. 3
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFF del 4 aprile 20079 concernente l’interesse moratorio e rimuneratorio è abrogata.
+L’ordinanza del DFF del 4 aprile 200711 concernente l’interesse moratorio e rimuneratorio è abrogata.
 Art. 4
 
 Entrata in vigore
@@ -147,14 +154,20 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
 7
-
 8
+
 9
+10
+11
 
 2
 
+Nuovo testo giusta il n. I dell’O del DFF del 24 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6203).
 [RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2,
 2006 2197 all. n. 52 2673 3243 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637
 all. n. II 5. RU 2009 5203 art. 110]
 [RU 1994 1464, 1995 4669, 1996 2378, 1997 2779 n. II 37, 1998 1801]
+Nuovo testo giusta il n. I dell’O del DFF del 24 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6203).
 [RU 2007 1801]

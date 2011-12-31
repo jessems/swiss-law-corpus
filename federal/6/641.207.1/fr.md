@@ -4,8 +4,8 @@ sr: "641.207.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/834"
 title: "Ordonnance du DFF du 11 décembre 2009 sur les taux de l'intérêt moratoire et de l'intérêt rémunératoire"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/834/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-834-20100101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/834/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-834-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ et de l’intérêt rémunératoire
 
 641.207.1
 
-du 11 décembre 2009 (Etat le 1er janvier 2010)
+du 11 décembre 2009 (Etat le 1er janvier 2012)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 74, al. 4, de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -57,19 +57,19 @@ Conseil fédéral du 29 juillet 1941 instituant un impôt sur le chiffre d’aff
 
 a.
 
-4,5 % à partir du 1er janvier 2010;
+4,0 % à partir du 1er janvier 2012;
 
 b.
 
-5 % du 1er janvier 1995 au 31 décembre 2009;
+4,5 % du 1er janvier 2010 au 31 décembre 2011;
 
 c.
 
-6 % du 1er juillet 1990 au 31 décembre 1994;
+5 % du 1er janvier 1995 au 31 décembre 2009;
 
 d.
 
-5 % jusqu’au 30 juin 1990.
+6 % du 1er juillet 1990 au 31 décembre 1994;
 
 RO 2009 6835
 1
@@ -92,8 +92,11 @@ ch. IV 1625 ch. I let. B 1699, 1971 941, 1973 644 ch. II 2 1061, 1974 1857 annex
 1
 
 641.207.1
+e.
 
 Impôts
+
+5 % jusqu’au 30 juin 1990.7
 
 3 Les intérêts moratoires ne sont perçus que lorsque leur montant atteint 100 francs.
 
@@ -116,22 +119,26 @@ art. 74, al. 3, LD, et 188 OD;
 c.
 
 en cas de retard dans le remboursement de l’impôt, en vertu de la loi du
-2 septembre 1999 régissant la TVA7;
+2 septembre 1999 régissant la TVA8;
 
 d.
 
 en cas de retard dans le remboursement de l’impôt, en vertu de l’ordonnance
-du 22 juin 1994 régissant la TVA8.
+du 22 juin 1994 régissant la TVA9.
 
 2 Le taux annuel de l’intérêt rémunératoire se monte à:
 
 a.
 
-4,5 % à partir du 1er janvier 2010;
+4,0 % à partir du 1er janvier 2012;
 
 b.
 
-5 % du 1er janvier 1995 au 31 décembre 2009.
+4,5 % du 1er janvier 2010 au 31 décembre 2011;
+
+c.
+
+5 % du 1er janvier 1995 au 31 décembre 2009.10
 
 3 Les intérêts rémunératoires ne sont versés que lorsque leur montant atteint
 100 francs.
@@ -141,7 +148,7 @@ Art. 3
 Abrogation du droit en vigueur
 
 L’ordonnance du DFF du 4 avril 2007 sur les taux de l’intérêt moratoire et de
-l’intérêt rémunératoire9 est abrogée.
+l’intérêt rémunératoire11 est abrogée.
 Art. 4
 
 Entrée en vigueur
@@ -149,14 +156,20 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2010.
 
 7
-
 8
+
 9
+10
+11
 
 2
 
+Nouvelle teneur selon le ch. I de l’O du DFF du 24 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6203).
 [RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
 annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411
 annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]
 [RO 1994 1464, 1995 4669, 1996 2378, 1997 2779 ch. II 37, 1998 1801]
+Nouvelle teneur selon le ch. I de l’O du DFF du 24 nov. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6203).
 [RO 2007 1801]
