@@ -3,147 +3,394 @@ jurisdiction: "NE"
 number: "821.128.01"
 title: "Arrêté fixant la liste des hôpitaux sis en dehors du canton de Neuchâtel"
 lang: "fr"
-version: "1998-08-12"
-source: "https://www.lexfind.ch/tolv/58073/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/58074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10992"
 format: "pdf"
 ---
 
 821.128.01
-18
-février
-1998
+21
+décembre
+2011
 
 Arrêté
-fixant la liste des hôpitaux
-sis en dehors du canton de Neuchâtel
+fixant la liste des hôpitaux sis en dehors du canton de
+Neuchâtel
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'article 39 de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars
-19941);
-vu l'article 2, alinéa 2, de l'ordonnance concernant l'entrée en vigueur et
-l'introduction de la LAMal, du 12 avril 1995;
-considérant, qu'en complément de l'arrêté fixant la liste cantonale 1998 des
-hôpitaux et des établissements médico-sociaux, il convient de fixer la liste des
-hôpitaux, sis hors du canton de Neuchâtel, nécessaires à la couverture des
-besoins des habitants du canton, non ou partiellement couverts par l'offre
-hospitalière interne;
-sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
-de la santé et de la sécurité;
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
+vu l'ordonnance fédérale sur l'assurance-maladie (OAMal), du 27 juin 19952),
+en particulier ses articles 58a à 58e;
+vu la loi de santé (LS), du 6 février 1995)3;
+vu l'arrêté fixant la liste des conditions à remplir par un hôpital pour pouvoir
+figurer sur la liste hospitalière cantonale 2012-2014, du 6 septembre 2011;
+vu la Convention intercantonale relative à la médecine hautement spécialisée
+(CIMHS), du 14 mars 2008)4;
+vu le préavis du Conseil des hôpitaux, du 6 décembre 2011;
+sur la proposition de la conseillère d'Etat, cheffe du Département de la santé et
+des affaires sociales,
 arrête:
 
-Article premier2) Les hôpitaux sis hors du canton de Neuchâtel, nécessaires
-à la couverture des besoins des habitants du canton sont les suivants:
-1.
+But
 
-HOPITAUX UNIVERSITAIRES
+Article premier Le présent arrêté fixe la liste des hôpitaux sis hors canton
+nécessaires à la couverture des besoins des habitants du canton de Neuchâtel
+(ci-après: la liste).
 
-1.1.
+Liste des hôpitaux
+universitaires
 
-Centre hospitalier universitaire vaudois (CHUV) et établissements
-universitaires qui lui sont affiliés: Hôpital ophtalmique, Hôpital
-orthopédique, Hôpital de l'Enfance et Clinique de Longeraie, à
-Lausanne
-Le CHUV et les établissements universitaires qui lui sont affiliés
-assurent les prestations qui ne peuvent pas être fournies par les
-hôpitaux neuchâtelois, selon la convention intercantonale romande, du
-20 janvier 1998.
+Art. 2
 
-1.2.
+1
 
-Hôpitaux universitaires de Genève (HUG)
-Les HUG assurent les prestations qui ne peuvent pas être fournies par
-les hôpitaux neuchâtelois, selon la convention intercantonale romande,
-du 20 janvier 1998.
+Les hôpitaux universitaires admis sur la liste sont:
 
-1.3.
+a) Centre hospitalier universitaire vaudois (CHUV) et établissements
+universitaires qui lui sont affiliés: Hôpital ophtalmologique, Hôpital
+orthopédique, Hôpital de l'enfance et Clinique de la Longeraie, à Lausanne;
+b) Hôpitaux universitaires de Genève (HUG);
+c) Hôpital de l'Ile, à Berne.
+2
 
-Hôpital de l'Ile, à Berne
-L'Hôpital de l'Ile assure les prestations qui ne peuvent pas être fournies
-par les hôpitaux neuchâtelois, selon la convention spécifique du 18
-février 1998 le concernant.
+Ils assurent les prestations non disponibles dans les hôpitaux neuchâtelois,
+figurant en annexe au présent arrêté.
+Liste des autres
+hôpitaux
 
-FO 1998 No 15
+Art. 3 Les hôpitaux suivants, auxquels sont attribués des mandats de
+prestations en réadaptation, sont admis sur la liste:
+a) Berner Klinik, à Montana-Vermala (VS)
+Affections pulmonaires, allergies et réadaptations neurologiques;
+b) Centre jurassien de réadaptation cardio-vasculaire, à Le Noirmont (JU)
+Réadaptation cardio-vasculaire;
+o
+
+FO 2011 N 51 et FO 2012 N° 2
 1)
-RSN 832.10
+RS 832.10
 2)
-Teneur selon A du 12 août 1998 (FO 1998 N° 62)
+RS 832.102
+3)
+RSN 800.1
+4)
+RSN 800.100.040
 
 1
 
 821.128.01
-2.
-
-HOPITAUX SPECIALISES
-
-2.1.
-
-Hôpital de Chamblon, à Chamblon (VD)
-Réadaptation.
-
-2.2.
-
-Institution de Lavigny, à Lavigny (VD)
-Réadaptation.
-
-2.3.
-
-Clinique Valmont, à Glion-sur-Montreux (VD)
-Réadaptation.
-
-2.4.
-
-Berner Klinik, Montana-Vermala (VS)
-Affections pulmonaires, allergies et réadaptation neurologique.
-
-2.5.
-
-Centre valaisan de pneumologie, Montana (VS)
+c) Centre suisse pour paraplégiques, à Nottwil (LU)
+Traitement des paraplégies et tétraplégie;
+d) Clinique Bethesda, à Tschugg (BE)
+Epidémiologie;
+e) Etablissements hospitaliers du Nord Vaudois (eHnv), site de Chamblon, à
+Chamblon (VD)
+Réadaptation;
+f) Hôpitaux universitaires de Genève (HUG), Service de neuro-rééducation
+(GE)
+Traitement des paraplégies et des tétraplégies;
+g) Institution de Lavigny, à Lavigny (VD)
+Réadaptation;
+h) REHAB Basel AG (Rehabilitationszentrum Basel für Querschnittgelähmte
+und Hirnverletzte), à Bâle (BS)
+Traitement des paraplégies et tétraplégies;
+i) Réseau Santé Valais (RSV), Centre valaisan de pneumologie, à Montana
+(VS)
 Traitement des affections pulmonaires.
+Effet suspensif
 
-2.6.
+Art. 4 Tout recours contre le présent arrêté est dépourvu d’effet suspensif.
 
-Clinique Bethesda, Tschugg (BE)
-Epileptologie.
+Exécution
 
-2.7.
+Art. 5 Le Département de la santé et des affaires sociales est chargé de
+veiller à l'exécution du présent arrêté.
 
-Centre romand pour paraplégiques (aux hôpitaux universitaires de
-Genève), Genève (GE)
-Traitement des paraplégies et tétraplégies.
+Abrogation du droit Art. 6
+antérieur
 
-2.8.
+L'arrêté fixant la liste des hôpitaux sis en dehors du canton de
+Neuchâtel, du 18 février 1998, est abrogé.
 
-Centre suisse pour paraplégiques, Nottwil (LU)
-Traitement des paraplégies et tétraplégies.
-
-2.9.
-
-REHAB Basel AG (Rehabilitationszentrum Basel für
-Querschnittgelähmte und Hirnverletzte), Bâle (BS)
-Traitement des paraplégies et tétraplégies.
-
-2.10. Centre jurassien de réadaptation cardio-vasculaire, Le Noirmont
-(JU)
-Réadaptation cardio-vasculaire.
-Art. 2 L'article 2 de l'arrêté fixant la liste cantonale 1998 des hôpitaux et des
-établissements médico-sociaux en application de l'article 39 LAMal, du 22
-décembre 19973), est complété par le deuxième alinéa suivant:
-Art. 2 2La liste des hôpitaux sis en dehors du canton de Neuchâtel fait
-l'objet d'un arrêté spécial.
-Art. 3
+Entrée en vigueur Art. 7
+et durée de validité
 
 1
 
-Le présent arrêté prend effet au 1er janvier 1998.
+Le présent arrêté entre en vigueur le 1er janvier 2012.
 
 2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Il est valable jusqu'au 31 décembre 2014.
 
-3)
+Publication
 
 2
 
-FO 1997 No 99; non publié au RSN
+Art. 8 Le présent arrêté est publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
+
+821.128.01
+Annexe5)
+Liste par spécialité FMH des prestations médicales non disponibles dans
+le canton de Neuchâtel
+
+Spécialité FMH
+
+5)
+
+Prestations non disponibles dans le
+canton de Neuchâtel
+
+Cardiologie
+
+Toutes les prestations de la cardiologie
+interventionnelle
+Coronarographie, stents, cathétérisme et
+angioplastie percutanée
+Traitement percutané des valvulopathies
+Traitement percutané des cardiopathies
+structurelles (CIA, CIV, canal artériel, coarctation
+etc.)
+Électrophysiologie et thermo ablation percutanée
+Suivi des transplantations cardiaques
+Stimulateurs cardiaques de resynchronisation et
+de défibrillateurs
+
+Chirurgie cardiaque
+
+Toutes les prestations de la chirurgie
+cardiaque
+Pontage aorto-coronarien
+Remplacement de valves cardiaques
+Correction des malformations cardiaques
+Chirurgie oncologique du cœur
+Greffe du cœur
+
+Chirurgie vasculaire
+
+Chirurgie de l'aorte thoracique
+Anévrisme de l'aorte supra-rénale
+Endo-prothèse aortique
+
+Chirurgie thoracique
+
+Greffe des poumons
+
+Chirurgie viscérale
+
+Hépatectomie majeure > 3 segments du foie
+Greffes du foie et du pancréas
+
+Chirurgie de la main
+
+Intervention sur le plexus brachial après
+traumatisme
+Réimplantation d'amputation traumatique
+
+Chirurgie ORL et
+Chirurgie maxillofaciale
+
+Opération de la base latérale du crâne pour
+tumeur
+Chirurgie après traumatisme de la 1ère portion du
+nerf facial
+Implants cochléaires
+Palatoplastie
+Opération oncologique de la base antérieure du
+crâne
+Opération complexe des sinus pour tumeurs
+Opération avec reconstruction complexe
+Infections complexes (abcès de la base du
+
+Recte FO 2012 N° 2
+
+3
+
+821.128.01
+crâne)
+Craniosynostoses
+Chirurgie osseuse tumorale avec reconstruction
+faciale
+
+4
+
+Chirurgie
+orthopédique et
+traumatologie
+
+Polytraumatismes sévères
+Fractures ouvertes grade IIIC, ou IIIB si lambeau
+par spécialiste de la chirurgie plastique et
+reconstructive
+Amputation traumatique pour réimplantation
+Déformation rachidienne (traitement chirurgical)
+Amputation centrale (hanche, bassin etc.)
+Tumeur musculo-squelettique primaire
+Allogreffes massives
+Révision de prothèse avec reconstruction
+osseuse massive
+Révision et plastie de certains ligaments
+(ligament croisé postérieur)
+Allongement d'un membre par transport osseux
+Vertébroplastie
+Cyphoplastie
+Arthroscopie de la hanche
+
+Chirurgie pédiatrique
+
+Toute la chirurgie orthopédique de correction du
+rachis du bassin et des hanches
+Toute la chirurgie viscérale et thoracique et ORL
+pour correction de malformations congénitales
+Toute la chirurgie oncologique
+
+Chirurgie plastique et
+reconstructive
+
+Toutes les prestations exigeant 2 chirurgiens
+plasticiens travaillant en même temps pour
+raccourcir la durée de l'opération.
+
+Dermatologie et
+vénérologie
+
+Traitement local du Mycosis fongoïde
+Maladies bulleuses généralisées
+Traitement des grands brûlés
+
+Endocrinologie
+
+Traitement à l'iode radioactif pour cancer
+thyroïde
+
+Gastro-entérologie
+
+Hépatite fulminante (si greffe prévue)
+Suivi et complication après transplantation du
+foie et du pancréas
+Photothérapie avec lasers spéciaux
+Biopsie hépatique par voie transjugulaire
+
+Gynécologie et
+Obstétrique
+
+Malformations gynécologiques congénitales
+majeures
+Traitement prénataux du fœtus
+Accouchement prématuré avant la 30èmesemaine
+Malformations fœtales (cardiaque, thoracique et
+spinale)
+Multipares >3 fœtus
+
+821.128.01
+Hématologie
+
+Auto et allogreffes de la moelle osseuse et
+récolte de cellules souches
+
+Néphrologie
+
+Bilan avant la greffe rénale
+Biopsie rénale par voie transjugulaire
+
+Infectiologie
+
+Fièvre hémorragique épidémique
+
+Médecine intensive
+
+Circulation extracorporelle
+Assistance circulatoire et assistance respiratoire
+complexe
+Cas de neuroréanimation complexe,
+neuromonitoring invasif
+Insuffisance cardiaque nécessitant une
+assistance circulatoire
+Contre-pulsion aortique
+
+Neurochirurgie
+
+Toutes les prestations
+Opération de tumeur/métastase
+Biopsie d'une masse cérébrale
+Mis en place de drain dans les ventricules
+Mis en place d'électrodes de stimulation
+Injection trans-sphénoïdale de ganglion nerveux
+(trijumeau)
+Clampage ou cure d'anévrismes
+Myélopathie cervicale
+Opération sur le rachis avec un abord antérieur
+Hernie discale
+Canal lombaire étroit
+Spondylodèse
+Tumeur de la moelle épinière
+Malformation du système nerveux central et
+périphérique
+Fracture du rachis avec atteinte de la moelle
+épinière
+Traumatisme cranio cérébral (TCC) sévère
+Drainage d'hémorragie cérébrale
+Opération d'hématomes sous duraux
+
+Neurologie
+
+Thrombolyse endovasculaire
+Étude neurophysiologique (cas d'épilepsie
+complexe)
+Implantation d'électrode dans le système
+nerveux
+
+Oncologie
+
+Toute l'oncologie pédiatrique
+
+Ophtalmologie
+
+Chirurgie du glaucome, urgences et reprises des
+cas complexes de glaucome, valve de Ahmed)
+Traitement chirurgical de la rétine
+Tumeur de l'œil
+Traumatologie de l'œil
+Traitement d'uvéite
+Exophtalmie
+Prise en charge à la naissance des prématurés
+
+Pédiatrie
+
+5
+
+821.128.01
+(<de 30 semaines et <1000g)
+Traitement des leucémies et oncologie
+pédiatrique
+
+6
+
+Pneumologie
+
+Hospitalisation stationnaire à Rolle, Montana en
+lien avec la pneumologie
+
+Psychiatrie
+
+Unité mère enfant au HUG (post partum sévère)
+
+Radiologie
+
+Mammotome (biopsie stéréotaxique)
+IRM sous anesthésie générale (pédiatrie)
+
+Urologie
+
+Néphrectomie élargie avec thrombus cave susdiaphragmatique
+Thermo ablation de la prostate
+Destruction extracorporelle de calculs rénaux
+(lithotripsie)
+
+Transplantation
+
+Toutes les transplantations y compris bilan avant
+la transplantation et suivi après la
+transplantation.
