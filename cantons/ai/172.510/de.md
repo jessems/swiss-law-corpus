@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "172.510"
 title: "Verordnung über die Gebühren der kantonalen Verwaltung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/5514/de"
+version: "2012-01-03"
+source: "https://www.lexfind.ch/tolv/5515/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1466"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -26,8 +26,7 @@ beschliesst:
 I.
 Für die Tätigkeiten der kantonalen Verwaltung werden, sofern nicht in einem anderen gesetzlichen Erlass geregelt, die nachfolgenden Gebühren erhoben:
 Allgemeine Gebühren2
-- Gebühr für Verrichtungen zugunsten Privater
-oder in kostenpflichtigen Verfahren, für die kein
+- Gebühr für Verrichtungen zugunsten Privater oder in kostenpflichtigen Verfahren, für die kein
 genereller Erlass eine Kostenregelung enthält
 oder Kostenfreiheit vorschreibt
 - Einfache Fotokopien auf Verlangen von Privaten
@@ -69,11 +68,11 @@ Standeskommission
 - Namensänderung (Art. 30 ZGB)
 - Bewilligung einer Adoption (Art. 264 ff. ZGB)
 
-1 Mit Revisionen vom 23. März 2009 und 30. November 2009.
+1 Mit Revisionen vom 23. März 2009, 30. November 2009 und 3. Januar 2012.
 2 Eingefügt durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 3 Eingefügt durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -159,7 +158,7 @@ Vorschriften
 
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -241,7 +240,7 @@ bis 500.–
 
 gebührenfrei
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -314,7 +313,7 @@ nach Aufwand
 
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -383,7 +382,7 @@ bis 1200.–
 
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -471,7 +470,7 @@ Rechnung gestellt)
 - Bewilligung zum Inverkehrbringen von durch den
 Bundesrat als bewilligungspflichtig erklärten Medizinprodukten
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -502,18 +501,6 @@ Departementssekretariat
 - Signalisationsverfügungen
 - Kantonale Zusatzprüfung für Wirte
 - Bewilligung einer Lotterie oder Tombola
-Signalisationskommission
-- Behandlung Reklamegesuche, Tischentscheid
-- Polizeiliche Entfernung unbewilligter Reklame,
-weil die Reklame trotz Aufforderung nicht entfernt
-wurde
-- Bewilligung ausserkantonale Gesuche, pro
-Standort
-
-25322
-
-Verwaltungspolizei
-- Reisendenbewilligung
 
 150.–
 
@@ -547,6 +534,18 @@ bis 1000.–
 40.– bis 120.–
 2 % der Lossumme
 
+Signalisationskommission
+- Behandlung Reklamegesuche, Tischentscheid
+- Polizeiliche Entfernung unbewilligter Reklame,
+weil die Reklame trotz Aufforderung nicht entfernt
+wurde
+- Bewilligung ausserkantonale Gesuche, pro
+Standort
+25322
+
+Verwaltungspolizei
+- Reisendenbewilligung
+
 keine Gebühr
 
 100.–
@@ -561,7 +560,7 @@ Reisenden
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 2 Abgeändert durch Ausländerverordnung vom 23. März 2009. Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -632,7 +631,7 @@ Personen (RDV; SR
 20.– bis 70.–
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -736,7 +735,7 @@ Für jede weitere Tanksäule wird ein Zuschlag von
 
 25.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -811,7 +810,7 @@ gen
 nach Aufwand
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -895,7 +894,7 @@ bis
 gebührenfrei
 20.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -981,7 +980,7 @@ bis 1000.–
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 2 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -1069,7 +1068,7 @@ gebührenfrei
 1 Eingefügt durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 2 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -1077,8 +1076,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2010
 
 - Grundgebühr pro Besuch auf einem Betrieb im
 Kanton
-- Wegentschädigung, mit Auto, je Kilometer
-(ausserhalb des Kantons)
+- Wegentschädigung, mit Auto, je Kilometer (ausserhalb des Kantons)
 - Schreibgrundgebühr für Bewilligungen, Verfügungen, Verwarnungen, Ermahnungen und andere schriftliche Bescheinigungen (inkl. geringe Abklärungen)
 - Unterzeichnung von Zeugnissen und Beglaubigungen
 - Mahngebühr für ausstehende Viehhandelskontrollen
@@ -1154,7 +1152,7 @@ bis 2000.–
 
 30.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -1227,7 +1225,7 @@ Grundbuch
 bis 300.–
 100.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -1271,7 +1269,7 @@ bis 500.–
 2 0/00 des Handänderungswertes, mind.
 100.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -1280,8 +1278,7 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2010
 - Eintragung einer Gült oder eines Schuldbriefes
 (Bei Neuerrichtung von Gülten oder Schuldbriefen
 unter gleichzeitiger Löschung bestehender Pfandrechte ist die Gebühr auf die Differenz zwischen
-er bisherigen und der neuen Belastung zu erheben; sie beträgt jedoch mind. 50 – sofern eine öffentliche Beurkundung erforderlich bzw. 100.–
-sofern keine öffentliche Beurkundung erforderlich
+er bisherigen und der neuen Belastung zu erheben; sie beträgt jedoch mind. 50 – sofern eine öffentliche Beurkundung erforderlich bzw. 100.– sofern keine öffentliche Beurkundung erforderlich
 ist.)
 
 - Eintragung einer Grundpfandverschreibung (Bei
@@ -1345,7 +1342,7 @@ gebührenfrei
 
 bis 1000.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -1437,7 +1434,7 @@ bis 600.–
 bis 200.–
 20.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 19
 
 172.510
@@ -1502,7 +1499,7 @@ Willensvollstreckerbescheinigung
 750.–
 75.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -1588,7 +1585,7 @@ mind. 60.–, max.
 2000.–
 20.–
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -1665,7 +1662,7 @@ die anbegehrte Amtshandlung unterbleiben. Ein Kostenvorschuss ist insbesondere z
 Gewähr für die Bezahlung der Gebühr und der Amtskosten besteht. Die Erhebung eines Kostenvorschusses im Einsprache- und Rekursverfahren ist ausgeschlossen.
 1 Abgeändert durch GrRB vom 30. November 2009 (Inkrafttreten: 1. Januar 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2010
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 172.510
 
@@ -1676,6 +1673,8 @@ Gesetzessammlung Appenzell I. Rh. – Januar 2010
 Fr. 10.-- kann auf eine Gebührenerhebung verzichtet werden.
 5. Die Standeskommission ist berechtigt, in ihren Erlassen gegenstandsbezogen
 und auf der Grundlage des Aufwandes weitere Gebühren bis zu einer Maximalhöhe von Fr. 1'000.-- festzulegen und deren Erhebung zu regeln.
-III.
+III.1
 Diese Verordnung tritt nach Annahme durch den Grossen Rat am 1. Juli 2007 in
 Kraft.
+
+1 Abs. 2 und 3 aufgehoben durch StKB vom 3. Januar 2012.
