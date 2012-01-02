@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/194"
 title: "Ordinanza dell'UFAG del 25 febbraio 2004 concernente le misure fitosanitarie a carattere temporaneo (OMFT)"
 short: "OMFT"
 lang: "it"
-version: "2011-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20110115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20110115-it-pdf-a.pdf"
+version: "2012-01-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/194/20120103/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-194-20120103-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza dell’UFAG
 concernente le misure fitosanitarie a carattere temporaneo
 (OMFT)
-del 25 febbraio 2004 (Stato 15 gennaio 2011)
+del 25 febbraio 2004 (Stato 3 gennaio 2012)
 
 L’Ufficio federale dell’agricoltura,
 visti gli articoli 4 capoverso 2 e 41 capoverso 6 dell’ordinanza del 28 febbraio 20011
@@ -96,8 +96,8 @@ dell’organismo nocivo.
 2
 
 Nuovo testo giusta il n. I lett. a dell’O dell’UFAG del 1° ott. 2008 (RU 2008 4521).
-Aggiornato dai n. I delle O dell'UFAG del 3 feb. 2010 (RU 2010 537) e del 23 dic. 2010,
-in vigore dal 15 gen. 2011 (RU 2011 25).
+Aggiornato dai n. I delle O dell'UFAG del 3 feb. 2010 (RU 2010 537), del 23 dic. 2010
+(RU 2011 25) e del 19 dic. 2011, in vigore dal 3 gen. 2012 (RU 2011 6505).
 
 Misure fitosanitarie a carattere temporaneo
 
@@ -371,8 +371,8 @@ alle disposizioni di cui all’articolo 10 OPV.
 Agricoltura
 
 Sezione 4
-Misure volte a impedire l’introduzione e la diffusione
-di Dryocosmus kuriphilus Yasumatsu
+Misure volte a impedire l’introduzione e la
+diffusione di Dryocosmus kuriphilus Yasumatsu
 I
 Ai fini della presente sezione, si intende per:
 a.
@@ -381,8 +381,8 @@ organismo nocivo: Dryocosmus kuriphilus Yasumatsu;
 
 b.
 
-vegetali: vegetali o parti di vegetali del genere Castanea Mill., destinati alla
-piantagione, ad eccezione dei frutti e delle sementi;
+vegetali: i vegetali o le parti di vegetali del genere Castanea Mill. destinati
+alla piantagione, ad eccezione dei frutti o delle sementi;
 
 c.
 
@@ -390,12 +390,12 @@ luogo di produzione: luogo di produzione definito dalla norma internazionale per
 
 d.
 
-Comunità: Stati membri della Comunità europea, tranne i loro territori
-d’oltremare;
+UE: il territorio degli Stati membri dell’Unione europea, esclusi i loro territori d’oltremare;
 
 e.
 
-Paesi terzi: Paesi diversi dagli Stati membri della Comunità europea, tuttavia compresi i territori d’oltremare degli Stati membri della Comunità.
+Paesi terzi: i Paesi diversi dagli Stati membri dell’Unione europea, ma
+anche i territori d’oltremare degli Stati membri dell’Unione europea.
 
 II
 Sono vietate l’introduzione e la diffusione dell’organismo nocivo.
@@ -407,34 +407,35 @@ soddisfano le esigenze specifiche di cui al punto I dell’appendice della prese
 
 b.
 
-al momento dell’ingresso in Svizzera o nella Comunità sono sottoposti a un
-controllo fitosanitario ufficiale per riscontrare la presenza dell’organismo
+al momento dell’ingresso in Svizzera o nell’UE sono sottoposti a un controllo fitosanitario ufficiale per riscontrare la presenza dell’organismo
 nocivo e ne sono dichiarati indenni.
 
 IV
-I vegetali prodotti in Svizzera o nella Comunità o importati da Paesi terzi conformemente al paragrafo III possono essere spostati dal loro luogo di produzione,
-compresi, se necessario, i centri di giardinaggio, soltanto se soddisfano le condizioni
-richieste di cui al punto II dell’appendice della presente sezione.
+I vegetali prodotti in Svizzera o nell’UE o importati da Paesi terzi conformemente al
+paragrafo III possono essere spostati dal loro luogo di produzione, compresi eventualmente i centri di giardinaggio, soltanto se soddisfano le condizioni richieste di
+cui al punto II dell’appendice della presente sezione.
+
 V
-L’UFAG può chiedere ai Cantoni interessati di effettuare indagini volte a riscontrare
-la presenza dell’organismo nocivo sul loro territorio o a determinare eventuali indizi
-di contaminazione da parte dello stesso. La presenza, presunta o accertata,
+
 10
 
 Misure fitosanitarie a carattere temporaneo
 
 916.202.1
 
-dell’organismo nocivo deve essere notificata immediatamente all’UFAG da parte dei
-servizi competenti dei Cantoni interessati.
+Se in una zona l’organismo nocivo è talmente diffuso da non poter più essere eradicato, l’UFAG può delimitare una zona contaminata e applicare per analogia le
+disposizioni di cui agli articoli 27 capoverso 4 e 45 capoverso 3 OPV.
 VI
-Se i risultati delle indagini di cui al paragrafo V confermano la presenza
-dell’organismo in una zona o se la sua presenza è stabilita con altri mezzi, la delimitazione di detta zona è fissata secondo la procedura descritta al punto III
-dell’appendice della presente sezione. Le misure ufficiali di cui al punto IV
-dell’appendice sono prese nelle zone interessate.
+L’UFAG può chiedere ai Cantoni di effettuare indagini ufficiali volte a riscontrare la
+presenza dell’organismo nocivo sul loro territorio o a determinare eventuali indizi di
+contaminazione da parte dello stesso. La presenza, presunta o accertata, dell’organismo nocivo viene notificata immediatamente all’UFAG dai servizi competenti dei
+Cantoni interessati.
 VII
+Se i risultati delle indagini di cui al paragrafo VI confermano la presenza dell’organismo nocivo in una zona o se la sua presenza è stabilita con altri mezzi, la delimitazione di detta zona è fissata secondo la procedura descritta al punto III dell’appendice della presente sezione. Le misure ufficiali di cui al punto IV dell’appendice
+sono prese nelle zone interessate.
+VIII
 Le misure stabilite nella presente sezione sono riesaminate al più tardi entro il
-31 ottobre 2011.
+30 novembre 2012.
 
 11
 
@@ -447,10 +448,11 @@ I.
 
 Esigenze specifiche relative all’importazione
 Fermo restando quanto disposto dall’allegato 3 parte A punto 2 e dall’allegato 4 parte A sezione I punti 11.1, 11.2, 33, 36.1, 39 e 40 OPV, i vegetali
-originari di Paesi terzi devono essere scortati dal certificato di cui all’articolo 8 OPV, il quale attesta nella rubrica «Dichiarazione supplementare» che
-i vegetali:
+originari di Paesi terzi devono essere scortati dal certificato di cui all’articolo
+9 OPV, il quale attesta nella rubrica «Dichiarazione supplementare» che i
+vegetali:
 a. sono stati coltivati per tutto il loro ciclo di vita in luoghi di produzione
-in Paesi dove l’organismo non è presente; oppure
+in Paesi dove l’organismo nocivo non è presente; oppure
 b. sono stati coltivati per tutto il loro ciclo di vita in luoghi di produzione
 in una zona che il competente servizio fitosanitario nazionale del Paese
 di origine ha riconosciuto indenne conformemente alle norme internazionali per le misure fitosanitarie e il cui nome è menzionato nella
@@ -460,17 +462,15 @@ II.
 
 Condizioni relative alla messa in commercio
 Fermo restando quanto disposto dall’allegato 4 parte A sezione II punto 7 e
-dall’allegato 5 parte A sezione I punto 2.1 OPV, tutti i vegetali originari
-della Svizzera, della Comunità o importati conformemente al paragrafo III
-della presente sezione possono essere spostati dal luogo di produzione solo
-se scortati dal passaporto delle piante di cui all’allegato 8 OPV rilasciato
-conformemente agli articoli 20–22 OPV e se:
-a. i vegetali originari del luogo di produzione sono stati coltivati per tutto
-il loro ciclo di vita o dal momento della loro introduzione nella Comunità in uno Stato membro dove l’organismo è assente; oppure
-b. i vegetali originari del luogo di produzione sono stati coltivati per tutto
-il loro ciclo di vita o dal momento della loro introduzione nella Comunità in un luogo di produzione in una zona che il servizio fitosanitario
-nazionale dello Stato membro ha riconosciuto indenne conformemente
-alle norme internazionali per le misure fitosanitarie.
+dall’allegato 5 parte A sezione I punto 2.1 OPV, tutti i vegetali originari della Svizzera, dell’UE o importati conformemente al paragrafo III della presente sezione possono essere spostati dal luogo di produzione, compresi eventualmente i centri di giardinaggio, soltanto se scortati dal passaporto
+fitosanitario di cui all’allegato 9, rilasciato conformemente all’articolo 25
+OPV e se:
+a. i vegetali originari del luogo di produzione menzionato sono stati coltivati per tutto il loro ciclo di vita o dal momento della loro introduzione
+nell’UE in un luogo di produzione di uno Stato membro dove l’organismo nocivo non è presente; oppure
+b. i vegetali sono stati coltivati per tutto il loro ciclo di vita o dal momento
+della loro introduzione nell’UE in un luogo di produzione in una zona
+che il servizio fitosanitario nazionale di uno Stato membro ha riconosciuto indenne conformemente alle norme internazionali per le misure
+fitosanitarie.
 
 III.
 
@@ -478,16 +478,14 @@ Definizione delle zone delimitate
 
 1.
 
-Le zone delimitate di cui al paragrafo VI consistono nelle seguenti parti:
-a. una zona infestata dove la presenza dell’organismo è stata confermata e
-che comprende tutti i vegetali che presentano sintomi causati dall’organismo e, se necessario, tutti i vegetali che appartengono alla stessa partita al momento della piantagione;
-b. una zona focolaio con un limite di almeno 5 km al di là del confine
-della zona infestata; e
+Le zone delimitate di cui al paragrafo VII consistono nelle seguenti parti:
+a. il focolaio dove la presenza dell’organismo nocivo è stata confermata e
+che comprende tutti i vegetali che presentano sintomi causati dall’organismo nocivo e, se del caso, tutti i vegetali che appartengono alla stessa
+partita al momento della piantagione;
+b. una zona focolaio con un limite di almeno 5 km al di là del confine del
+focolaio; e
 c. una zona cuscinetto con un limite di almeno 10 km al di là del confine
 della zona focolaio.
-Nei casi in cui diverse zone cuscinetto si sovrappongano o siano vicine dal
-punto di vista geografico, si dovrà definire una zona delimitata più ampia
-che includa le varie zone delimitate e le zone tra di esse.
 
 12
 
@@ -495,43 +493,49 @@ Misure fitosanitarie a carattere temporaneo
 
 916.202.1
 
+Nei casi in cui diverse zone cuscinetto si sovrappongano o siano vicine dal
+punto di vista geografico, si dovrà definire una zona delimitata più ampia
+che includa le varie zone delimitate e le zone tra di esse.
 2.
 
-La delimitazione esatta delle zone di cui alla lettera a è basata su principi
-scientifici validi, sulla biologia dell’organismo, sul livello di contaminazione, sul periodo dell’anno e sulla distribuzione specifica dei vegetali nel
-Cantone interessato.
+La delimitazione esatta delle zone di cui al punto 1 lettera a è basata su
+principi scientifici validi, sulla biologia dell’organismo nocivo, sul livello di
+contaminazione, sul periodo dell’anno e sulla distribuzione specifica dei
+vegetali nel Cantone interessato.
 
 3.
 
-Se la presenza dell’organismo è confermata al di fuori della zona infestata, la
+Se la presenza dell’organismo nocivo è confermata al di fuori del focolaio, la
 delimitazione delle zone è modificata di conseguenza.
 
 4.
 
-Se, in base alle indagini di cui al paragrafo V, la presenza dell’organismo
-non è riscontrata in nessuna delle zone delimitate per un periodo di tre anni,
-tali zone cessano di esistere e le misure previste al punto IV della presente
-appendice non sono più necessarie.
+Se, in base alle indagini di cui al paragrafo VI, la presenza dell’organismo
+nocivo non è riscontrata in nessuna delle zone delimitate per un periodo di
+tre anni, tali zone cessano di esistere e le misure previste al punto IV della
+presente appendice non sono più necessarie.
 
 5.
 
 I Cantoni informano immediatamente l’UFAG della situazione geografica
-delle zone di cui al numero 1 del presente punto e forniscono piani in scala
-adattata. Precisano altresì la natura delle misure prese per eradicare o impedire la diffusione dell’organismo.
+delle zone di cui al numero 1 e forniscono piante in scala adattata. Precisano
+altresì la natura delle misure prese per eradicare o impedire la diffusione
+dell’organismo nocivo.
 
 IV.
 
 Misure prese nelle zone delimitate
-Le misure ufficiali di cui al paragrafo VI da prendere nelle zone delimitate
-comprendono almeno:
-a. il divieto degli spostamenti dei vegetali al di fuori o all’interno delle
-zone delimitate;
-b. nel caso in cui la presenza dell’organismo nei vegetali di una zona di
-produzione è confermata, misure adeguate per eradicare l’organismo
-nocivo, come almeno la distruzione dei vegetali infetti, e di tutti i vegetali che presentano i sintomi causati dall’organismo e, se necessario, di
+Le misure ufficiali di cui al paragrafo VII da prendere nelle zone delimitate
+comprendono segnatamente:
+a. il divieto di immissione sul mercato dei vegetali al di fuori o all’interno
+delle zone delimitate;
+b. nel caso in cui la presenza dell’organismo nocivo nei vegetali di un
+luogo di produzione è confermata, misure adeguate per eradicarlo,
+come almeno la distruzione dei vegetali infetti, di tutti i vegetali che
+presentano i sintomi causati dall’organismo nocivo e, se del caso, di
 tutti i vegetali di una stessa partita al momento della piantagione e un
-controllo della presenza dell’organismo con ispezioni adeguate durante
-il periodo di possibile presenza nelle galle infestate.
+controllo della presenza dell’organismo nocivo con ispezioni adeguate
+durante il periodo di possibile presenza nelle galle infestate.
 
 13
 
@@ -1548,7 +1552,8 @@ Le presenti disposizioni sono riesaminate al più tardi entro il 30 novembre 202
 
 Aggiornato dal n. I dell'O dell’UFAG del 10 feb. 2005 (RU 2005 1121), dal n. I lett. b
 dell'O dell'UFAG del 1° ott. 2008 (RU 2008 4521), dai n. I delle O dell'UFAG del
-3 feb. 2010 (RU 2010 537) e del 23 dic. 2010, in vigore dal 15 gen. 2011 (RU 2011 25).
+3 feb. 2010 (RU 2010 537) e del 23 dic. 2010, in vigore dal 15 gen. 2011 (RU 2011 25) e
+del 19 dic. 2011, in vigore dal 3 gen. 2012 (RU 2011 6505).
 
 35
 
@@ -2015,57 +2020,42 @@ Misure fitosanitarie a carattere temporaneo
 916.202.1
 
 Sezione 3
-Importazione di patate destinate al consumo originarie dell’Egitto
-per la campagna 2011
+Importazione di patate destinate al consumo originarie dell’Egitto per
+la campagna 2012
 I
-Ai fini della presente sezione e/o della sua appendice, si intende per:
+Ai fini della presente sezione e della sua appendice, si intende per:
 a.
 
 patate: tuberi di Solanum tuberosum L. destinati al consumo;
 
 b.
 
-Pseudomonas: Pseudomonas solanacearum (Smith) Smith [syn.: Ralstonia
-solanacearum (Smith) Yabuuchi et al.];
+Ralstonia: Ralstonia solanacearum (Smith) Yabuuchi et al. [sin.: Pseudomonas solanacearum (Smith) Smith].
 
 c.
 
-decisione europea: decisione 2004/4/CE della Commissione del 22 dicembre 200320 che autorizza gli Stati membri ad adottare, a titolo provvisorio,
-misure d’emergenza contro la propagazione di Pseudomonas solanacearum
-(Smith) Smith per quanto riguarda l’Egitto, modificata da ultimo dalla decisione 2010/714/UE del 26 novembre 201021;
+decisione di esecuzione 2011/787/UE: la decisione di esecuzione
+2011/787/UE della Commissione, del 29 novembre 201120, che autorizza
+temporaneamente gli Stati membri a prendere misure urgenti contro la diffusione di Ralstonia solanacearum (Smith) Yabuuchi et al. nei confronti
+dell’Egitto;
 
 d.
 
-direttiva europea: direttiva 98/57/CE del Consiglio del 20 luglio 199822
+direttiva 98/57/CE: la direttiva 98/57/CE del Consiglio, del 20 luglio 199821,
 concernente la lotta contro Ralstonia solanacearum (Smith) Yabuuchi et al.;
 
 e.
 
-UE: Stati membri dell’Unione europea;
+UE: il territorio degli Stati membri dell’Unione europea;
 
 f.
 
-bacino: unità irrigua;
-
-g.
-
-settore: unità amministrativa già costituita, comprendente un gruppo di
-bacini;
-
-h.
-
-zona indenne da organismi nocivi riconosciuta: settore o bacino, indenne ai
-sensi della Norma internazionale per le misure fitosanitarie n. 423, riconosciuto tale rispetto a Pseudomonas dall’UE ai sensi della decisione europea e
-identificato con un codice individuale ufficiale.
+zona indenne da organismi nocivi: zona indenne da Ralstonia ai sensi della
+norma internazionale per le misure fitosanitarie n. 422.
 
 II
 1 L’importazione di patate originarie dell’Egitto necessita di un’autorizzazione.
 2 L’UFAG rilascia l’autorizzazione su presentazione di una domanda unicamente:
-
-20
-21
-22
-23
 
 a.
 
@@ -2073,19 +2063,26 @@ per partite superiori a 25 tonnellate;
 
 b.
 
-per patate provenienti da zone indenni da organismi nocivi riconosciute
-dall’UE e che soddisfano le esigenze di cui all’appendice della presente
-sezione; e
+per patate provenienti da zone iscritte nell’elenco delle zone indenni da
+organismi nocivi presentato dall’Egitto prima della campagna d’importazione e riconosciute come tali dall’Unione europea ai sensi dell’articolo 1
+capoverso 2 della decisione di esecuzione 2011/787/UE; e
 
 c.
 
 se il richiedente s’impegna a rispettare le disposizioni previste nella presente
-sezione che lo riguardano, in particolare quelle di cui ai numeri 1 lettera c, 2,
-3 e 5 lettera b dell’appendice.
-GU L 2, 06.01.2004, pag. 50.
-GU L 310, 26.11.2010, pag. 14.
-GU L 235, 21.08.1998, pag. 1.
-ISPM No. 4: Requirements for the Establishment of Pest free Areas, FAO.
+sezione che lo riguardano, in particolare quelle di cui ai numeri 3–5 e 7
+dell’appendice della presente sezione.
+
+III
+1 Possono essere liberate per l’utilizzo previsto al paragrafo I lettera a solo le partite:
+
+20
+21
+22
+
+GU L 319 del 2.12.2011, pagg. 112–115.
+GU L 235 del 21.8.1998, pagg. 1–39.
+ISPM n. 4: Requirements for the establishment of pest free areas, FAO.
 
 45
 
@@ -2093,39 +2090,29 @@ ISPM No. 4: Requirements for the Establishment of Pest free Areas, FAO.
 
 Agricoltura
 
-III
-1 Possono essere liberate per l’utilizzo previsto al paragrafo I lettera a solo le partite:
-
 a.
 
-costituite da patate che hanno soddisfatto tutte le esigenze definite al numero
-1 dell’appendice della presente sezione, e
+costituite da patate che hanno soddisfatto tutte le condizioni definite al
+numero 2 dell’appendice della presente sezione; e
 
 b.
 
 che al loro ingresso in Svizzera sono state oggetto di un controllo fitosanitario approfondito, in seguito al quale le patate esaminate sono risultate
 indenni da organismi nocivi particolarmente pericolosi, segnatamente da
-Pseudomonas.
+Ralstonia.
 
-2 Se, in seguito agli esami di cui ai numeri 2 lettere a - c o 3 dell’appendice della
+2 Se in seguito agli esami di cui al numero 4 o 5 dell’appendice della presente
 
-presente sezione, partite di patate risultano contaminate da Pseudomonas, sono
-applicabili le misure descritte al numero 2 lettera d.
+sezione, partite di patate risultano contaminate da Ralstonia, sono applicabili le
+misure descritte al numero 4 lettera c o al numero 5 lettera c.
 IV
-1 Le zone, per le quali una partita introdotta in Svizzera o nell’UE ai sensi della
-
-decisione europea è risultata contaminata da Pseudomonas, sottostanno alla disposizioni previste al numero 5 lettera b e, se del caso, c.
-2 Indipendentemente dal loro Paese di destinazione dal momento che si tratta di
-
-partite di patate introdotte in Svizzera o nell’UE ai sensi della decisione europea, la
-deroga al divieto d’importazione di cui alla presente sezione cessa di applicarsi non
-appena siano state intercettate sei partite di patate in seguito all’individuazione di
-tuberi contaminati da Pseudomonas e sia stato stabilito che le intercettazioni hanno
-dimostrato che il metodo d’identificazione delle zone indenni da organismi nocivi in
-Egitto o le procedure di sorveglianza ufficiale in Egitto non sono stati sufficienti a
-prevenire il rischio di introduzione di Pseudomonas in Svizzera e/o nell’UE.
+Le zone di provenienza delle partite importate in Svizzera o nell’UE nelle quali
+durante la campagna d’importazione si è riscontrata una contaminazione da Ralstonia vengono escluse dall’elenco delle zone indenni da organismi nocivi di cui al
+paragrafo II capoverso 2 lettera b, almeno fino a quando non siano disponibili i
+risultati degli esami condotti in Egitto e venga eventualmente presentato un elenco
+aggiornato delle zone indenni da organismi nocivi.
 V
-Le presenti disposizioni sono riesaminate al più tardi entro il 20 dicembre 2011.
+Le presenti disposizioni sono riesaminate al più tardi entro il 30 novembre 2012.
 
 46
 
@@ -2134,49 +2121,54 @@ Misure fitosanitarie a carattere temporaneo
 916.202.1
 
 Appendice della sezione 3
-Disposizioni applicabili alle patate originarie dell’Egitto che beneficiano
-dell’autorizzazione prevista dal paragrafo II della presente sezione
-Oltre alle esigenze applicabili alle patate fissate negli allegati 1 e 2 parte A e
-nell’allegato 4 parte A sezione I OPV, a eccezione di quelle previste ai sensi
-dell’allegato 4 parte A sezione I numero 25.8, devono essere rispettate le misure
-seguenti:
+Disposizioni applicabili alle patate originarie dell’Egitto autorizzate in virtù
+del paragrafo II della presente sezione
+Oltre alle esigenze applicabili alle patate ai sensi degli allegati 1, 2 parte A e 4
+parte A sezione I OPV, ad eccezione di quelle previste ai sensi dell’allegato 4 parte
+A sezione I numero 25.8, devono essere rispettate le misure seguenti.
 1.
 
-a.
-b.
+Disposizioni relative alle zone indenni da organismi nocivi
+Le zone indenni da organismi nocivi di cui al paragrafo II capoverso 2
+lettera b comprendono un «settore» (unità amministrativa già costituita comprendente un gruppo di «bacini») o un «bacino» (unità irrigua) e devono
+essere identificate da un proprio numero di codice ufficiale.
 
-le patate sono state prodotte in campi situati in una zona indenne da
-organismi nocivi riconosciuta in Egitto;
-le patate di cui al numero 1 lettera a sono state, in Egitto:
-i) ottenute da patate con origine diretta dall’UE o ottenute in precedenza da tali patate, prodotte in una zona indenne da organismi
-nocivi riconosciuta e che, immediatamente prima di essere piantate, sono state sottoposte ad analisi ufficiali secondo il sistema di
-prove dell’UE stabilito nella direttiva europea e sono risultate
-indenni da Pseudomonas in tali analisi,
-ii) sottoposte a ispezioni ufficiali sul campo durante il ciclo vegetativo, per individuare eventuali sintomi causati da Pseudomonas e
-sono risultate esenti da questi sintomi nel corso di tali ispezioni;
-immediatamente prima della raccolta è prelevato un campione di
-500 tuberi per 5 feddan (=2,02 ettari) o 200 tuberi per feddan
-(=0,41 ettari) o relativa frazione per i campi di patate più piccoli
-per effettuare esami di laboratorio, comprendenti una prova
-d’incubazione e un’ispezione visiva di tuberi tagliati allo scopo di
-individuare eventuali sintomi causati da Pseudomonas, ed è
-dichiarato esente da questi sintomi in tali ispezioni,
-iii) trasportate in centri di condizionamento ufficialmente riconosciuti
-dalle autorità egiziane per il trattamento esclusivo di patate
-ammesse ad essere esportate nell’UE o in Svizzera durante la
-campagna di esportazione 2010/2011 e, al loro arrivo al centro di
-condizionamento riconosciuto:
-– accompagnate da documenti che hanno scortato il carico dal
-campo di raccolta, attestanti l’origine del carico secondo le
-zone di cui al punto 1 lettera a; tali documenti sono conservati
-presso il centro di condizionamento sino al termine della
-campagna
-– sottoposte a ispezioni ufficiali su campioni di tuberi tagliati
-per individuare eventuali sintomi causati da Pseudomonas e
-dichiarate esenti da questi sintomi in tali ispezioni, effettuate
-secondo un tasso di campionamento del 10 per cento di sacchi
-e di 40 tuberi ispezionati per sacco per i sacchi da 70 kg o
-equivalenti e del 50 per cento di sacchi e di 40 tuberi ispezionati per sacco per i sacchi da 1 o 1,5 tonnellate. Anteriormente al rilascio della prima autorizzazione per l’importazione di patate originarie dell’Egitto viene trasmesso
+2.
+
+Disposizioni relative alle patate da importare
+a. Le patate da importare in Svizzera sono state sottoposte in Egitto a un
+regime di controllo intensivo atto a verificare l’assenza di Ralstonia.
+Tale controllo verte su condizioni di crescita, ispezioni dei terreni, trasporto, imballaggio, nonché ispezioni e analisi prima dell’esportazione.
+b. Le patate da importare in Svizzera devono essere:
+i) preparate in lotti, di cui ciascuno costituito unicamente da patate
+raccolte in un’unica zona come specificato nel punto 1;
+ii) chiaramente etichettate su ciascun sacco sigillato sotto il controllo
+delle competenti autorità egiziane, con un’indicazione indelebile
+del rispettivo numero di codice ufficiale fornito nell’elenco delle
+zone indenni da organismi nocivi riconosciute di cui al paragrafo
+II capoverso 2 lettera b, e del numero del lotto corrispondente;
+iii) corredate del certificato fitosanitario ai sensi dell’articolo 9 capoverso 1 OPV, con indicazione del o dei numeri del lotto nella
+rubrica 8 «Marchi di riconoscimento» del certificato nonché del o
+dei numeri di codice ufficiali di cui al punto 2 lettera b nella rubrica 11 «Dichiarazione supplementare» del certificato;
+iv) esportate da un esportatore ufficialmente registrato, il cui nome o
+marchio è indicato su ciascuna partita.
+
+3.
+
+Disposizioni relative all’importazione
+L’UFAG e gli organismi ufficiali responsabili dell’esecuzione del controllo
+fitosanitario approfondito ai sensi del paragrafo III capoverso 1 lettera b
+ricevono notifica preventiva della probabile data di arrivo delle spedizioni di
+patate originarie dell’Egitto nonché della loro quantità.
+
+4.
+
+Disposizioni relative alle ispezioni
+a. Immediatamente dopo l’importazione le patate sono sottoposte alle
+ispezioni previste dal paragrafo III capoverso 1 lettera b; tali ispezioni
+sono effettuate su campioni di tuberi tagliati, ciascuno composto da
+almeno 200 tuberi prelevati da ogni lotto della partita o, se il lotto ha
+una massa superiore alle 25 tonnellate, da ogni 25 tonnellate o corrispondente frazione dei singoli lotti.
 
 47
 
@@ -2184,157 +2176,73 @@ equivalenti e del 50 per cento di sacchi e di 40 tuberi ispezionati per sacco pe
 
 Agricoltura
 
-all’UFAG l’elenco degli esportatori registrati ufficialmente
-compilato dalle competenti autorità egiziane
-– sottoposte a controllo ufficiale dal loro arrivo nel centro di
-condizionamento fino all’imballaggio in sacchi sigillati come
-indicato al punto 1 lettera b punto x) della presente appendice;
-iv) dopo il condizionamento nei sacchi nel centro di condizionamento,
-sottoposte a ispezioni ufficiali su campioni di tuberi per individuare eventuali sintomi causati da Pseudomonas e risultate esenti
-da questi sintomi in tali ispezioni, effettuate secondo un tasso di
-campionamento del 2 per cento di sacchi per ciascuna partita e di
-30 tuberi ispezionati per sacco,
-v) immediatamente prima dell’esportazione verso la Svizzera, sottoposte a ispezione presso il porto di spedizione su un campione di
-400 tuberi provenienti da ciascuna zona indenne e prelevati da
-almeno 10 sacchi per zona indenne,
-vi) sottoposte ad analisi ufficiali per individuare un’eventuale infezione latente in campioni prelevati da ciascuna partita; nel corso
-della campagna di esportazione occorre prelevare almeno un campione per ciascun bacino o settore rappresentato nella partita, e
-comunque non meno di 5 campioni, che devono essere sottoposti
-ad analisi di laboratorio secondo il sistema di prove stabilito nella
-direttiva europea e risultare indenni da Pseudomonas in tali analisi,
-vii) oggetto di un avviso ufficiale di sospensione di ulteriori trattamenti durante la preparazione per la spedizione verso la Svizzera dal
-relativo bacino, qualora le ispezioni o le prove di cui ai punti ii) –
-vi) della presente appendice rivelino la presenza sospetta di Pseudomonas, sino a quando non viene smentito ogni sospetto d’infezione. Contestualmente al suddetto avviso ufficiale di sospensione,
-viene designata una zona cuscinetto intorno al bacino relativo alla
-presenza sospetta dell’infezione, a meno che non vi sia una barriera fisica naturale (il deserto nel caso dei pivot). Non vengono
-esportate patate dalla relativa zona cuscinetto sino a quando non
-viene smentito ogni sospetto d’infezione. Le dimensioni della zona
-cuscinetto sono fissate in funzione del rischio di un’ulteriore diffusione di Pseudomonas al di fuori della suddetta zona indenne. Le
-informazioni sull’identificazione del suddetto bacino e della relativa zona cuscinetto mediante i numeri di codice individuale ufficiale, come pure i risultati definitivi dell’analisi, sono comunicati
-immediatamente alla Commissione e all’UFAG,
-viii) raccolte, manipolate e insaccate separatamente, compresa l’utilizzazione normalmente separata di macchinari, bacino per bacino,
-ove possibile, e in ogni caso per zona quale zona indenne da organismi nocivi riconosciuta,
-ix) preparate in lotti, costituiti ciascuno unicamente da patate raccolte
-in un’unica zona quale zona indenne da organismi nocivi riconosciuta,
-48
-
-Misure fitosanitarie a carattere temporaneo
-
-916.202.1
-
-x)
-
-c.
-
-2.
-
-a.
-
 b.
+
+Ogni lotto della partita rimane sotto controllo ufficiale e non può essere
+commercializzato né utilizzato fintanto che non sia accertato che i suddetti esami non hanno rivelato né fatto sospettare la presenza di Ralstonia. Laddove si riscontrino in un lotto sintomi tipici o sospetti di Ralstonia, tutti gli altri lotti della partita e i lotti di altre partite provenienti
+dalla stessa zona restano inoltre sotto controllo ufficiale fintanto che la
+presenza di Ralstonia in tale lotto non sia stata confermata o smentita.
+Se durante le ispezioni vengono riscontrati sintomi o sospetti di Ralstonia, la conferma o la smentita della sua presenza vanno determinate da
+analisi in conformità con il metodo di prova definito nella direttiva 98/57/CE23.
+Se la presenza di Ralstonia è confermata, il lotto da cui è stato prelevato
+il campione va distrutto; tutti gli altri lotti della partita provenienti dalla
+stessa zona devono essere esaminati con le modalità di cui al punto 5.
 
 c.
 
 d.
 
-3.
+5.
 
-a.
+Disposizioni relative alle analisi per l’individuazione di infezioni latenti
+a. Oltre alle ispezioni di cui al punto 4, vengono effettuate analisi volte a
+individuare infezioni latenti in conformità con il metodo di prova
+descritto nella direttiva europea su campioni prelevati da ciascuna zona
+di cui al punto 1. Durante la campagna d’importazione va prelevato
+almeno un campione di ogni settore o bacino per zona di cui al punto 1
+su una quantità di 200 tuberi per campione da un singolo lotto. Il campione selezionato per l’individuazione di infezioni latenti deve essere
+sottoposto anche a un’ispezione dei tuberi tagliati. Per ciascun campione analizzato e confermato positivo si deve mantenere e conservare
+ogni residuo estratto di patata in condizioni adeguate.
+b. Ogni lotto da cui sono stati prelevati campioni resta sotto controllo ufficiale e non può essere commercializzato né utilizzato fintanto che non
+sia accertato che gli esami non hanno confermato la presenza di Ralstonia.
+c. Se la presenza di Ralstonia è confermata, il lotto da cui è stato prelevato
+il campione va distrutto.
 
-chiaramente etichettate su ciascun sacco sigillato, sotto il controllo
-delle competenti autorità egiziane, con un’indicazione indelebile
-del rispettivo numero di codice ufficiale quale figura nell’elenco
-delle zone indenni da organismi nocivi riconosciute e del numero
-del lotto corrispondente,
-xi) scortate dal certificato fitosanitario ufficiale di cui all’articolo 8
-OPV, con indicazione del numero del lotto nella rubrica «Marchi
-di riconoscimento» nonché del numero di codice ufficiale di cui al
-punto x) nella rubrica «Dichiarazione supplementare». Vanno
-parimenti indicati, nella stessa rubrica, il numero del lotto dal
-quale è stato prelevato un campione ai fini specificati al punto 1
-lettera b punto vi) della presente appendice, come pure la dichiarazione ufficiale che le analisi sono state effettuate,
-xii) esportate da un esportatore registrato ufficialmente e figurante
-nell’elenco di cui al punto 1 lettera b punto iii), 2o trattino della
-presente appendice, il cui nome o marchio è indicato su ogni lotto;
-l’UFAG e gli organismi incaricati della realizzazione del controllo fitosanitario approfondito di cui al paragrafo II capoverso 2 lettera b hanno
-ricevuto notifica preventiva della probabile data di arrivo dei lotti di patate nonché delle loro quantità;
-i controlli fitosanitari approfonditi di cui al paragrafo II capoverso 2
-lettera b consistono principalmente nell’ispezione di campioni di tuberi
-tagliati, ciascuno composto da almeno 200 tuberi prelevati da ciascun
-lotto della partita o, se il lotto supera 25 tonnellate, da ogni porzione di
-25 tonnellate o relativa frazione di questa quantità;
-ogni lotto della partita rimane sotto controllo ufficiale e non può essere
-messo in commercio né utilizzato fintanto che non sia accertato che gli
-esami suddetti non hanno rivelato né fatto sospettare la presenza di
-Pseudomonas. Inoltre, nel caso in cui si riscontrino in un lotto sintomi
-tipici o sintomi che facciano sospettare l’infezione, tutti gli altri lotti
-della partita e i lotti di altre partite provenienti dalla stessa zona restano
-sotto controllo ufficiale fintanto che la presenza di Pseudomonas in tale
-lotto non sia stata confermata o smentita;
-nel caso in cui durante i controlli siano riscontrati sintomi tipici o sintomi che facciano sospettare l’infezione, la conferma o la smentita della
-presenza di Pseudomonas è determinata conformemente al sistema di
-prova di cui al punto 1 lettera b punto vi) della presente appendice;
-nel caso in cui la presenza di Pseudomonas è confermata, sono prese le
-seguenti misure:
-i) le patate del lotto da cui è stato prelevato il campione sono
-distrutte a carico dell’importatore, sotto il controllo dell’UFAG,
-ii) tutti i lotti rimanenti della partita provenienti dalla stessa zona
-sono sottoposti ad analisi conformemente al punto 3;
-i controlli fitosanitari approfonditi di cui al punto 2 prevedono inoltre
-analisi intese ad individuare un’infezione latente conformemente al
-sistema di cui al punto 1 lettera b punto vi) della presente appendice su
+6.
+
+Disposizioni relative alle notifiche
+Qualora i risultati facciano sospettare o confermino la presenza di Ralstonia
+ne viene data immediata comunicazione all’Egitto e alla Commissione europea. La notifica di una presenza sospetta si effettua in base al risultato positivo di una prova di screening rapido, secondo quanto stabilito nel punto 1
+della sezione I e della sezione II dell’allegato II della direttiva 98/57/CE24 o
+di una prova di screening secondo quanto stabilito nel punto 2 della sezione I
+e della sezione III dell’allegato II della direttiva 98/57/CE.
+
+23
+24
+
+48
+
+Vedi la nota relativa alla sezione 3 punto I.
+Vedi la nota relativa alla sezione 3 punto I.
+
+Misure fitosanitarie a carattere temporaneo
+
+7.
+
+916.202.1
+
+Disposizioni relative all’etichettatura e allo smaltimento di rifiuti
+Nel rilasciare autorizzazioni ai sensi del paragrafo II capoverso 2, l’UFAG
+fissa norme per l’etichettatura delle partite di patate, includendone una che
+ne indichi l’origine egiziana così da impedire che le patate vengano piantate,
+nonché norme per lo smaltimento dei rifiuti in seguito all’imballaggio o alla
+lavorazione delle patate per impedire la diffusione di Ralstonia in seguito a
+una possibile infezione latente.
+
 49
 
 916.202.1
 
-b.
-
-Agricoltura
-
-campioni prelevati da ciascuna zona riconosciuta indenne: nel corso
-della campagna d’esportazione occorre prelevare almeno un campione
-proveniente da un settore o da un bacino di ogni zona riconosciuta
-indenne, ad un tasso di campionamento di 200 tuberi per ciascun lotto;
-il campione scelto per l’individuazione di infezioni latenti è altresì sottoposto all’esame dei tuberi tagliati. Per ciascun campione analizzato e
-confermato positivo si deve mantenere e conservare in condizioni adeguate l’estratto residuo di patata;
-ogni lotto da cui sono stati prelevati campioni resta sotto controllo ufficiale e non può essere utilizzato né messo in commercio fintanto che
-non sia accertato che l’analisi suddetta non ha confermato la presenza
-di Pseudomonas;
-
-4.
-
-nel caso in cui la presenza di Pseudomonas è sospettata o confermata,
-l’UFAG lo notifica immediatamente all’Egitto e alla Commissione europea;
-la notifica di una presenza sospetta è effettuata sulla base di un risultato
-positivo di una prova di screening rapido secondo quanto stabilisce l’allegato II sezione I punto 1 e sezione II, o di una prova di screening secondo
-quanto stabilito all’allegato II sezione I punto 2 e sezione III del sistema di
-prove di cui al punto 1 lettera b punto vi) della presente appendice;
-
-5.
-
-a.
-
-b.
-
-c.
-
 50
 
-l’UFAG provvede affinché gli siano trasmesse le informazioni concernenti le modalità e i risultati delle ispezioni visive di cui al punto lettera b) punti ii – v), nonché delle analisi di cui al punto 1 lettera b)
-punto vi). Previa consultazione della Commissione europea, l’elenco
-delle zone indenni da organismi nocivi riconosciute è convalidato in
-funzione di tali risultati e delle constatazioni effettuate in applicazione
-dei punti 2 e 3;
-per quanto riguarda la notifica di un caso sospetto effettuata ai sensi del
-punto 4, l’elenco delle zone indenni da organismi nocivi riconosciute
-viene modificato con la pubblicazione di un avviso di sospensione delle
-esportazioni in Svizzera di patate correlate alla notifica suddetta in provenienza dal bacino della zona indenne da organismi nocivi riconosciuta in questione fino a quando non vengano confermati o smentiti i
-risultati sulla sospetta presenza di Pseudomonas;
-una volta ricevuta la notifica del suddetto elenco modificato di zone
-indenni da organismi nocivi riconosciute, le autorità egiziane designano
-una zona cuscinetto conformemente al punto 1 lettera b punto vii). Le
-informazioni relative all’identificazione della suddetta zona cuscinetto
-con i numeri di codice ufficiale individuale vengono comunicate immediatamente all’UFAG. In mancanza di tali informazioni entro tre giorni
-lavorativi della presenza sospetta, l’UFAG, previa consultazione della
-Commissione europea, modifica l’elenco delle zone indenni da organismi nocivi riconosciute escludendo ogni esportazione per il rimanente
-periodo della campagna di importazione dall’intero settore nel quale si
-situa il bacino relativo alla suddetta notifica di presenza sospetta.
+Agricoltura
