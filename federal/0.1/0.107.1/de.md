@@ -4,8 +4,8 @@ sr: "0.107.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/542"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend die Beteiligung von Kindern an bewaffneten Konflikten"
 lang: "de"
-version: "2010-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20101001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20101001-de-pdf-a.pdf"
+version: "2012-01-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/542/20120104/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-542-20120104-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 12. Juni 20022
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2002
 In Kraft getreten für die Schweiz am 26. Juli 2002
 
-(Stand am 1. Oktober 2010)
+(Stand am 4. Januar 2012)
 
 Die Vertragsstaaten dieses Protokolls,
 ermutigt durch die überwältigende Unterstützung für das Übereinkommen über die
@@ -289,11 +289,12 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 1. Oktober 20108
+Geltungsbereich am 4. Januar 20128
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -331,15 +332,14 @@ Färöer
 Grönland
 Deutschland* **
 Dominica*
+Dschibuti*
 Ecuador*
 El Salvador*
 Eritrea*
-Finnland* **
-Frankreich*
 
 24. September 2003 B
-2007 B
 6. Februar
+2007 B
 9. Dezember 2008 B
 6. Mai
 2009 B
@@ -366,8 +366,8 @@ Frankreich*
 2003
 4. Oktober
 2004
-2004
 27. Januar
+2004
 12. Februar
 2002
 6. Juli
@@ -383,8 +383,8 @@ Frankreich*
 2008
 20. Februar
 2008
-2003
 24. Januar
+2003
 27. August
 2002
 23. Oktober
@@ -393,16 +393,14 @@ Frankreich*
 2004
 13. Dezember 2004
 20. September 2002 B
+27. April
+2011
 7. Juni
 2004
 18. April
 2002
 16. Februar
 2005 B
-10. April
-2002
-5. Februar
-2003
 
 24. Oktober
 2003
@@ -466,24 +464,22 @@ Frankreich*
 2005
 20. Oktober
 2002
+27. Mai
+2011
 7. Juli
 2004
 18. Mai
 2002
 16. März
 2005
-10. Mai
-2002
-5. März
-2003
 
 8
 
 8
 
 AS 2002 3585, 2003 2494, 2004 3879, 2005 3561, 2006 593, 2007 419 4669, 2008 4045,
-2009 1291 und 2010 4523. Eine aktualisierte Fassung des Geltungsbereichs findet sich
-auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+2009 1291, 2010 4523 und 2012 405. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.107.1
 
@@ -494,9 +490,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Finnland* **
+Frankreich*
 Gabun*
 Georgien*
 Griechenland*
@@ -522,6 +521,7 @@ Katar*
 Kenia*
 Kirgisistan*
 Kolumbien*
+Kongo (Brazzaville)*
 Kongo (Kinshasa)*
 Korea (Süd-)*
 Kroatien*
@@ -535,24 +535,24 @@ Liechtenstein*
 Litauen*
 Luxemburg*
 Madagaskar*
+Malawi*
 Malediven*
-Mali*
-Malta*
-Marokko*
-Mauritius*
-Mazedonien*
 
+10. April
+2002
+5. Februar
+2003
 21. September 2010
 3. August
 2010 B
-2003
 22. Oktober
+2003
 9. Mai
 2002
 11. August
 2010 B
-2001
 24. Oktober
+2001
 14. August
 2002 B
 30. November 2005
@@ -589,6 +589,7 @@ Mazedonien*
 2003 B
 25. Mai
 2005
+24. September 2010 B
 11. November 2001
 24. September 2004
 1. November 2002
@@ -603,23 +604,18 @@ Mazedonien*
 2004 B
 4. Februar
 2005
-2003
 20. Februar
+2003
 4. August
 2004
 22. September 2004
+21. September 2010
 29. Dezember 2004
-16. Mai
-2002
-9. Mai
-2002
-22. Mai
-2002
-12. Februar
-2009
-12. Januar
-2004
 
+10. Mai
+2002
+5. März
+2003
 21. Oktober
 2010
 3. September 2010
@@ -662,6 +658,8 @@ Mazedonien*
 13. September 2003
 25. Juni
 2005
+24. Oktober
+2010
 12. Februar
 2002
 24. Oktober
@@ -684,18 +682,10 @@ Mazedonien*
 4. September 2004
 22. Oktober
 2004
+21. Oktober
+2010
 29. Januar
 2005
-16. Juni
-2002
-9. Juni
-2002
-22. Juni
-2002
-12. März
-2009
-12. Februar
-2004
 9
 
 0.107.1
@@ -706,9 +696,15 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mali*
+Malta*
+Marokko*
+Mauritius*
+Mazedonien*
 Mexiko*
 Moldau*
 Monaco*
@@ -732,6 +728,8 @@ Portugal*
 Ruanda*
 Rumänien*
 Russland*
+San Marino*
+Saudi-Arabien*
 Schweden* **
 Schweiz*
 Senegal*
@@ -743,18 +741,19 @@ Slowakei*
 Slowenien*
 Spanien* **
 Sri Lanka*
+St. Vincent und die Grenadinen*
 Sudan*
-Südafrika*
-Syrien*
-Tadschikistan*
-Tansania*
-Thailand*
-Timor-Leste*
-Togo*
-Tschad*
-Tschechische Republik*
-Tunesien*
 
+16. Mai
+2002
+9. Mai
+2002
+22. Mai
+2002
+12. Februar
+2009
+12. Januar
+2004
 15. März
 2002
 7. April
@@ -793,8 +792,11 @@ Tunesien*
 2002 B
 10. November 2001
 24. September 2008
-2003
+26. September 2011
+10. Juni
+2011 B
 20. Februar
+2003
 26. Juni
 2002
 3. März
@@ -812,25 +814,21 @@ Tunesien*
 8. März
 2002
 8. September 2000
+29. März
+2011 B
 26. Juli
 2005
-24. September 2009
-17. Oktober
-2003 B
-5. August
-2002 B
-11. November 2004 B
-27. Februar
-2006 B
-2. August
-2004 B
-28. November 2005
-28. August
-2002
-30. November 2001
-2003
-2. Januar
 
+16. Juni
+2002
+9. Juni
+2002
+22. Juni
+2002
+12. März
+2009
+12. Februar
+2004
 15. April
 2002
 7. Mai
@@ -857,8 +855,8 @@ Tunesien*
 2004
 12. Februar
 2002
-2002
 12. Februar
+2002
 27. Oktober
 2002
 8. Juni
@@ -873,6 +871,10 @@ Tunesien*
 2002
 24. Oktober
 2008
+26. Oktober
+2011
+10. Juli
+2011
 20. März
 2003
 26. Juli
@@ -894,22 +896,10 @@ Tunesien*
 2002
 12. Februar
 2002
+29. April
+2011
 26. August
 2005
-24. Oktober
-2009
-17. November 2003
-5. September 2002
-11. Dezember 2004
-27. März
-2006
-2. September 2004
-28. Dezember 2005
-28. September 2002
-12. Februar
-2002
-2. Februar
-2003
 
 10
 
@@ -922,9 +912,20 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Südafrika*
+Syrien*
+Tadschikistan*
+Tansania*
+Thailand*
+Timor-Leste*
+Togo*
+Tschad*
+Tschechische Republik*
+Tunesien*
 Türkei*
 Turkmenistan*
 Uganda*
@@ -939,6 +940,22 @@ Vereinigtes Königreich* **
 Vietnam*
 Zypern* **
 
+24. September 2009
+17. Oktober
+2003 B
+5. August
+2002 B
+11. November 2004 B
+27. Februar
+2006 B
+2. August
+2004 B
+28. November 2005
+28. August
+2002
+30. November 2001
+2. Januar
+2003
 4. Mai
 2004
 29. April
@@ -960,19 +977,46 @@ Zypern* **
 2. Juli
 2010
 
-4. Juni
-29. Mai
-6. Juni
-24. März
-11. August
-9. Oktober
-23. Januar
-26. Oktober
-23. Oktober
-23. Januar
-24. Juli
+24. Oktober
+2009
+17. November 2003
+5. September 2002
+11. Dezember 2004
+27. März
+2006
+2. September 2004
+28. Dezember 2005
+28. September 2002
 12. Februar
+2002
+2. Februar
+2003
+4. Juni
+2004
+29. Mai
+2005
+6. Juni
+2002
+24. März
+2010
+11. August
+2005
+9. Oktober
+2003
+23. Januar
+2009
+26. Oktober
+2007
+23. Oktober
+2003
+23. Januar
+2003
+24. Juli
+2003
+12. Februar
+2002
 2. August
+2010
 
 *
 **
@@ -981,26 +1025,12 @@ a
 
 b
 
-2004
-2005
-2002
-2010
-2005
-2003
-2009
-2007
-2003
-2003
-2003
-2002
-2010
-
-Vorbehalte und Erklärungen
+Vorbehalte und Erklärungen.
 Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf
-der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Diese Unterzeichnung wird für das Königreich Belgien vorgenommen; sie bindet
 gleichermassen die französischsprachige, die flämischsprachige und die deutschsprachige
 Gemeinschaft.
@@ -1011,9 +1041,6 @@ Vorbehalte und Erklärungen
 Schweiz9
 Die schweizerische Regierung erklärt in Übereinstimmung mit Art. 3 Abs. 2 des
 Fakultativprotokolls, dass das Mindestalter für die Rekrutierung von Freiwilligen in
-ihre nationalen Streitkräfte 18 Jahre beträgt. Die schweizerische Rechtsordnung
-sieht dieses Alter vor.
-
 9
 
 Art. 1 Abs. 3 des BB vom 12. Juni 2002 (AS 2002 3578)
@@ -1022,6 +1049,9 @@ Art. 1 Abs. 3 des BB vom 12. Juni 2002 (AS 2002 3578)
 
 0.107.1
 
-12
-
 Menschenrechte und Grundfreiheiten
+
+ihre nationalen Streitkräfte 18 Jahre beträgt. Die schweizerische Rechtsordnung
+sieht dieses Alter vor.
+
+12
