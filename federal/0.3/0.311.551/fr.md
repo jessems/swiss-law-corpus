@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Protocole additionnel du 15 mai 2003 à la Convention pénale sur la corruption"
 lang: "fr"
-version: "2008-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20080623/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20080623-fr-pdf-a.pdf"
+version: "2012-01-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20120105/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20120105-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvé par l’Assemblée fédérale le 7 octobre 20051
 Instrument de ratification déposé par la Suisse le 31 mars 2006
 Entré en vigueur pour la Suisse le 1er juillet 2006
 
-(Etat le 1er août 2008)
+(Etat le 5
+
+janvier 2012)
 
 Les Etats membres du Conseil de l’Europe
 et
@@ -114,7 +116,7 @@ exerçant les fonctions de juré au sein du système judiciaire de tout autre Et
 
 2
 
-Convention pénale sur la corruption - prot. add.
+Convention pénale sur la corruption. Prot. add.
 
 0.311.551
 
@@ -224,7 +226,7 @@ présent Protocole.
 
 4
 
-Convention pénale sur la corruption - prot. add.
+Convention pénale sur la corruption. Prot. add.
 
 Art. 14
 
@@ -271,17 +273,23 @@ certifiée conforme à chacune des Parties signataires et adhérentes.
 
 Répression de certains délits
 
-Champ d’application le 1er août 20083
+Champ d’application le 5 janvier 20123
 Etats parties
 
 Ratification
 
+Entrée en vigueur
+
 Albanie
 Arménie
+Belgique
+Bosnie et Herzégovine
 Bulgarie
 Chypre
 Croatie
 Danemark*
+Espagne*
+Finlande
 France
 Grèce*
 Irlande
@@ -292,6 +300,8 @@ Moldova
 Monténégro
 Norvège
 Pays-Bas*
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Roumanie
 Royaume-Uni
 Serbie
@@ -299,13 +309,18 @@ Slovaquie
 Slovénie
 Suède*
 Suisse*
+Ukraine
 
 15 novembre
 9 janvier
+26 février
+7 septembre
 4 février
 21 novembre
 10 mai
 16 novembre
+17 janvier
+24 juin
 25 avril
 10 juillet
 11 juillet
@@ -316,24 +331,17 @@ Suisse*
 17 mars
 2 mars
 16 novembre
-29 novembre
-9 décembre
-9 janvier
-7 avril
-11 octobre
-25 juin
-31 mars
-
-*
-
-Entrée en vigueur
 
 2004
 2006
+2009
+2011
 2004
 2006
 2005
 2005
+2011
+2011
 2008
 2007
 2005
@@ -344,20 +352,17 @@ Entrée en vigueur
 2008
 2004
 2005
-2004
-2003
-2008
-2005
-2004
-2004
-2006
 
 1er mars
 1er mai
+1er juin
+1er janvier
 1er février
 1er mars
 1er septembre
 1er mars
+1er mai
+1er octobre
 1er août
 1er novembre
 1er novembre
@@ -368,6 +373,49 @@ Entrée en vigueur
 1er juillet
 1er février
 1er mars
+
+2005
+2006
+2009
+2012
+2005
+2007
+2005
+2006
+2011
+2011
+2008
+2007
+2005
+2006
+2005
+2006
+2007
+2008
+2005
+2006
+
+10 octobre
+29 novembre
+9 décembre
+9 janvier
+7 avril
+11 octobre
+25 juin
+31 mars
+27 novembre
+
+2010
+2004
+2003
+2008
+2005
+2004
+2004
+2006
+2009
+
+10 octobre
 1er mars
 1er février
 1er mai
@@ -375,23 +423,9 @@ Entrée en vigueur
 1er février
 1er février
 1er juillet
+1er mars
 
-2005
-2006
-2005
-2007
-2005
-2006
-2008
-2007
-2005
-2006
-2005
-2006
-2007
-2008
-2005
-2006
+2010
 2005
 2005
 2008
@@ -399,6 +433,9 @@ Entrée en vigueur
 2005
 2005
 2006
+2010
+
+*
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
@@ -406,17 +443,32 @@ RO. Les textes en français et en anglais pourront être consultés à l’adres
 du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 
+3
+
+RO 2006 2398, 2008 4061 et 2012 467.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+6
+
+Convention pénale sur la corruption. Prot. add.
+
+0.311.551
+
 Déclaration
 Suisse4
 La Suisse déclare qu’elle ne sanctionnera les infractions au sens des art. 4 et 6 du
 Protocole additionnel que dans la mesure où le comportement de la personne corrompue consiste en l’exécution ou l’omission d’un acte contraire à ses devoirs ou
 dépendant de son pouvoir d’appréciation.
 
-3
 4
 
-6
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
 Art. 1 al. 2 de l’AF du 7 oct. 2005 (RO 2006 2371)
+
+7
+
+0.311.551
+
+8
+
+Répression de certains délits

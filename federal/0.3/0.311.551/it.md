@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Protocollo aggiuntivo del 15 maggio 2003 alla Convenzione penale sulla corruzione"
 lang: "it"
-version: "2008-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20080623/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20080623-it-pdf-a.pdf"
+version: "2012-01-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20120105/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20120105-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 7 ottobre 20052
 Ratificato con strumenti depositati dalla Svizzera il 31 marzo 2006
 Entrato in vigore per la Svizzera il 1° luglio 2006
 
-(Stato 1° agosto 2008)
+(Stato 5 gennaio 2012)
 
 Gli Stati membri del Consiglio d’Europa
 e
@@ -259,17 +259,22 @@ copia certificata conforme a ciascuna Parte firmataria e aderente.
 
 Repressione di taluni reati
 
-Campo d’applicazione il 1° agosto 20084
+Campo d’applicazione il 5 gennaio 20124
 Stati partecipanti
 
 Ratifica
 
+Entrata in vigore
+
 Albania
 Armenia
+Belgio
+Bosnia ed Erzegovina
 Bulgaria
 Cipro
 Croazia
 Danimarca*
+Finlandia
 Francia
 Grecia*
 Irlanda
@@ -278,22 +283,29 @@ Lussemburgo
 Macedonia
 Moldova
 Montenegro
-Norvegia
-Paesi Bassi*
+Norvegia*
+Paesi Bassi
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Regno Unito
 Romania
 Serbia
 Slovacchia
 Slovenia
+Spagna*
 Svezia*
 Svizzera*
+Ucraina
 
 15 novembre
 9 gennaio
+26 febbraio
+7 settembre
 4 febbraio
 21 novembre
 10 maggio
 16 novembre
+24 giugno
 25 aprile
 10 luglio
 11 luglio
@@ -304,22 +316,16 @@ Svizzera*
 17 marzo
 2 marzo
 16 novembre
-9 dicembre
-29 novembre
-9 gennaio
-7 aprile
-11 ottobre
-25 giugno
-31 marzo
-
-Entrata in vigore
 
 2004
 2006
+2009
+2011
 2004
 2006
 2005
 2005
+2011
 2008
 2007
 2005
@@ -330,24 +336,22 @@ Entrata in vigore
 2008
 2004
 2005
-2003
-2004
-2008
-2005
-2004
-2004
-2006
 
 1° marzo
 2005
 1° maggio
 2006
+1° giugno
+2009
+1° gennaio 2012
 1° febbraio 2005
 1° marzo
 2007
 1° settembre 2005
 1° marzo
 2006
+1° ottobre
+2011
 1° agosto
 2008
 1° novembre 2007
@@ -362,34 +366,81 @@ Entrata in vigore
 1° febbraio 2005
 1° marzo
 2006
-1° febbraio 2005
-1° marzo
-2005
-1° maggio
+
+10 ottobre
+9 dicembre
+29 novembre
+9 gennaio
+7 aprile
+11 ottobre
+17 gennaio
+25 giugno
+31 marzo
+27 novembre
+
+2010
+2003
+2004
 2008
-1° agosto
 2005
-1° febbraio 2005
-1° febbraio 2005
-1° luglio
+2004
+2011
+2004
 2006
+2009
+
+10 ottobre
+1° febbraio
+1° marzo
+1° maggio
+1° agosto
+1° febbraio
+1° maggio
+1° febbraio
+1° luglio
+1° marzo
+
+2010
+2005
+2005
+2008
+2005
+2005
+2011
+2005
+2006
+2010
 
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
-http://conventions.coe.int oppure ottenenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+4
+
+6
+
+RU 2006 2398, 2008 4061 e 2012 467.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
+Conv. penale sulla corruzione. Prot. aggiuntivo
+
+0.311.551
 
 Dichiarazione
 Svizzera5
 La Svizzera dichiara che punirà i fatti ai sensi degli articoli 4 e 6 soltanto nella
 misura in cui il comportamento della persona corrotta costituisce un atto o un’omissione contrastante coi suoi doveri d’ufficio o sottostante al suo potere d’apprezzamento.
 
-4
 5
 
-6
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 Art. 1 cpv. 2 del DF del 7 ott. 2005 (RU 2006 2371).
+
+7
+
+0.311.551
+
+8
+
+Repressione di taluni reati
