@@ -4,8 +4,8 @@ sr: "0.311.551"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/368"
 title: "Zusatzprotokoll vom 15. Mai 2003 zu dem Strafrechtsübereinkommen über Korruption"
 lang: "de"
-version: "2008-06-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20080623/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20080623-de-pdf-a.pdf"
+version: "2012-01-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/368/20120105/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-368-20120105-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 7. Oktober 20052
 Ratifikationsurkunde von der Schweiz hinterlegt am 31. März 2006
 In Kraft getreten für die Schweiz am 1. Juli 2006
 
-(Stand am 1. August 2008)
+(Stand am 5. Januar 2012)
 
 Die Mitgliedstaaten des Europarats
 und
@@ -67,8 +67,7 @@ CH: Geschworener.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-verantwortlich ist, im Rahmen eines Gerichtsverfahrens über die Schuld eines
-Angeklagten zu entscheiden.
+verantwortlich ist, im Rahmen eines Gerichtsverfahrens über die Schuld eines Angeklagten zu entscheiden.
 4. Im Falle von Verfahren unter Mitwirkung eines ausländischen Schiedsrichters
 oder Schöffen kann der verfolgende Staat die Bestimmung des Begriffs Schiedsrichter oder Schöffe nur insoweit anwenden, als sie mit seinem innerstaatlichen Recht
 vereinbar ist.
@@ -106,7 +105,7 @@ ihrem innerstaatlichen Recht als Straftaten zu umschreiben.
 
 2
 
-Strafrechtsübereink. über Korruption - Zusatzübereink.
+Strafrechtsübereink. über Korruption. Zusatzübereink.
 
 Art. 6
 
@@ -144,9 +143,8 @@ Artikeln 4 und 6 dieses Protokolls abgeben.
 2. Hat eine Vertragspartei einen Vorbehalt gemäss Artikel 37 Ziffer 1 des Übereinkommens abgegeben, mit dem die Anwendung der in Artikel 5 des Übereinkommens bezeichneten Straftaten der passiven Bestechung begrenzt wird, kann sie bei
 der Unterzeichnung oder Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde einen gleichartigen Vorbehalt zu den Artikeln 4 und 6
 dieses Protokolls abgeben. Jeder andere von einer Vertragspartei gemäss Artikel 37
-des Übereinkommens abgegebene Vorbehalt ist ebenfalls auf dieses Protokoll
-anwendbar, sofern diese Partei bei der Unterzeichnung oder Hinterlegung ihrer
-Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde nichts Gegenteiliges erklärt.
+des Übereinkommens abgegebene Vorbehalt ist ebenfalls auf dieses Protokoll anwendbar, sofern diese Partei bei der Unterzeichnung oder Hinterlegung ihrer Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde nichts Gegenteiliges
+erklärt.
 3. Weitere Vorbehalte sind nicht zulässig.
 Art. 10
 
@@ -213,7 +211,7 @@ Europarates gerichtete Notifikation zurückgenommen werden. Die Rücknahme wird
 
 4
 
-Strafrechtsübereink. über Korruption - Zusatzübereink.
+Strafrechtsübereink. über Korruption. Zusatzübereink.
 
 0.311.551
 
@@ -268,15 +266,20 @@ beglaubigte Abschriften.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 1. August 20085
+Geltungsbereich am 5. Januar 20125
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
 Albanien
 Armenien
+Belgien
+Bosnien und Herzegowina
 Bulgarien
 Dänemark*
+Finnland
 Frankreich
 Griechenland*
 Irland
@@ -287,6 +290,8 @@ Mazedonien
 Moldau
 Montenegro
 Niederlande*
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Norwegen
 Rumänien
 Schweden*
@@ -294,13 +299,18 @@ Schweiz*
 Serbien
 Slowakei
 Slowenien
+Spanien*
+Ukraine
 Vereinigtes Königreich
 Zypern
 
 15. November
 9. Januar
+26. Februar
+7. September
 4. Februar
 16. November
+24. Juni
 25. April
 10. Juli
 11. Juli
@@ -311,24 +321,14 @@ Zypern
 22. August
 17. März
 16. November
-2. März
-29. November
-25. Juni
-31. März
-9. Januar
-7. April
-11. Oktober
-9. Dezember
-21. November
-
-*
-
-Inkrafttreten
 
 2004
 2006
+2009
+2011
 2004
 2005
+2011
 2008
 2007
 2005
@@ -339,20 +339,14 @@ Inkrafttreten
 2007
 2008
 2005
-2004
-2004
-2004
-2006
-2008
-2005
-2004
-2003
-2006
 
 1. März
 1. Mai
+1. Juni
+1. Januar
 1. Februar
 1. März
+1. Oktober
 1. August
 1. November
 1. November
@@ -363,6 +357,52 @@ Inkrafttreten
 1. Dezember
 1. Juli
 1. März
+
+2005
+2006
+2009
+2012
+2005
+2006
+2011
+2008
+2007
+2005
+2005
+2006
+2005
+2006
+2007
+2008
+2006
+
+10. Oktober
+2. März
+29. November
+25. Juni
+31. März
+9. Januar
+7. April
+11. Oktober
+17. Januar
+27. November
+9. Dezember
+21. November
+
+2010
+2004
+2004
+2004
+2006
+2008
+2005
+2004
+2011
+2009
+2003
+2006
+
+10. Oktober
 1. Februar
 1. März
 1. Februar
@@ -370,23 +410,12 @@ Inkrafttreten
 1. Mai
 1. August
 1. Februar
+1. Mai
+1. März
 1. Februar
 1. März
 
-2005
-2006
-2005
-2006
-2008
-2007
-2005
-2005
-2006
-2005
-2006
-2007
-2008
-2006
+2010
 2005
 2005
 2005
@@ -394,13 +423,27 @@ Inkrafttreten
 2008
 2005
 2005
+2011
+2010
 2005
 2007
+
+*
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+5
+
+AS 2006 2398, 2008 4061 und 2012 467. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+6
+
+Strafrechtsübereink. über Korruption. Zusatzübereink.
+
+0.311.551
 
 Erklärung
 Schweiz6
@@ -408,11 +451,14 @@ Die Schweiz erklärt, dass sie die Taten im Sinne der Artikel 4 und 6 nur insowe
 bestraft, als das Verhalten der bestochenen Person eine pflichtwidrige oder eine im
 Ermessen stehende Handlung oder Unterlassung bildet.
 
-5
 6
 
-6
-
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
 Art. 1 Abs. 2 des BB vom 7. Okt. 2005 (AS 2006 2371).
+
+7
+
+0.311.551
+
+8
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
