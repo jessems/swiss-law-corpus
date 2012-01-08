@@ -4,12 +4,12 @@ sr: "0.221.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/375"
 title: "Übereinkommen vom 1. Juli 1985 über das auf Trusts anzuwendende Recht und über ihre Anerkennung"
 lang: "de"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20070701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-375-20070701-de-pdf-a.pdf"
+version: "2012-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20120109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-375-20120109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Übersetzung1
+Übersetzung
 
 0.221.371
 
@@ -17,11 +17,11 @@ format: "pdf"
 über das auf Trusts anzuwendende Recht und
 über ihre Anerkennung
 Abgeschlossen in Den Haag am 1. Juli 1985
-Von der Bundesversammlung genehmigt am 20. Dezember 20062
+Von der Bundesversammlung genehmigt am 20. Dezember 20061
 Schweizerische Ratifikationsurkunde hinterlegt am 26. April 2007
 In Kraft getreten für die Schweiz am 1. Juli 2007
 
-(Stand am 1. Juli 2007)
+(Stand am 9. Januar 2012)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erwägung, dass der Trust, wie er von Gerichten des Billigkeitsrechts in den
@@ -47,25 +47,21 @@ a)
 das Vermögen des Trusts stellt ein getrenntes Sondervermögen dar und ist
 nicht Bestandteil des persönlichen Vermögens des Trustees;
 
-AS 2007 2855; BBl 2006 551
-1
-Der Originaltext findet sich unter der gleichen Nummer in der fanzösischen Ausgabe
-dieser Sammlung.
-2
-Art. 1 Abs. 1 des BB vom 20. Dez. 2006 (AS 2007 2849).
-
-1
-
-0.221.371
-
-Obligationenrecht
-
 b)
 
 die Rechte in Bezug auf das Vermögen des Trusts lauten auf den Namen des
 Trustees oder auf den einer anderen Person in Vertretung des Trustees;
 
+AS 2007 2855; BBl 2006 551
+1
+Art. 1 Abs. 1 des BB vom 20. Dez. 2006 (AS 2007 2849).
+
+1
+
+0.221.371
 c)
+
+Obligationenrecht
 
 der Trustee hat die Befugnis und die Verpflichtung, über die er Rechenschaft
 abzulegen hat, das Vermögen in Übereinstimmung mit den Trustbestimmungen und den ihm durch das Recht auferlegten besonderen Verpflichtungen zu verwalten, zu verwenden oder darüber zu verfügen.
@@ -99,8 +95,6 @@ aufweist, ist insbesondere Folgendes zu berücksichtigen:
 
 2
 
-Auf Trusts anzuwendendes Recht und ihre Anerkennung
-
 a)
 
 der vom Begründer bezeichnete Ort der Verwaltung des Trusts;
@@ -109,13 +103,15 @@ b)
 
 die Belegenheit des Vermögens des Trusts;
 
-0.221.371
-
 c)
 
 der Ort des gewöhnlichen Aufenthalts oder der Niederlassung des Trustees;
 
+Auf Trusts anzuwendendes Recht und ihre Anerkennung
+
 d)
+
+0.221.371
 
 die Zwecke des Trusts und die Orte, an denen sie erfüllt werden sollen.
 
@@ -124,8 +120,7 @@ Das in Artikel 6 oder 7 bestimmte Recht regelt die Gültigkeit des Trusts, seine
 Dieses Recht regelt insbesondere:
 a)
 
-die Ernennung, den Rücktritt und die Abberufung von Trustees, die Fähigkeit, als Trustee zu handeln, und die Übertragung der Aufgaben eines
-Trustees;
+die Ernennung, den Rücktritt und die Abberufung von Trustees, die Fähigkeit, als Trustee zu handeln, und die Übertragung der Aufgaben eines Trustees;
 
 b)
 
@@ -147,8 +142,7 @@ die Befugnisse von Trustees, Investitionen vorzunehmen;
 
 f)
 
-Beschränkungen in Bezug auf die Dauer des Trusts und in Bezug auf die
-Befugnis, aus den Einkünften des Trusts Rücklagen zu bilden;
+Beschränkungen in Bezug auf die Dauer des Trusts und in Bezug auf die Befugnis, aus den Einkünften des Trusts Rücklagen zu bilden;
 
 g)
 
@@ -207,11 +201,11 @@ noch des Nachlasses des Trustees ist;
 
 d)
 
-dass das Vermögen des Trusts herausverlangt werden kann, wenn der
-Trustee unter Verletzung der sich aus dem Trust ergebenden Verpflichtungen Vermögen des Trusts mit seinem persönlichen Vermögen vermischt
-oder Vermögen des Trusts veräussert hat. Die Rechte und Pflichten eines
-Dritten, der das Vermögen des Trusts in seinem Besitz hat, unterstehen
-jedoch weiterhin dem durch die Kollisionsnormen des Staates des angerufenen Gerichts bestimmten Recht.
+dass das Vermögen des Trusts herausverlangt werden kann, wenn der Trustee unter Verletzung der sich aus dem Trust ergebenden Verpflichtungen
+Vermögen des Trusts mit seinem persönlichen Vermögen vermischt oder
+Vermögen des Trusts veräussert hat. Die Rechte und Pflichten eines Dritten,
+der das Vermögen des Trusts in seinem Besitz hat, unterstehen jedoch weiterhin dem durch die Kollisionsnormen des Staates des angerufenen Gerichts
+bestimmten Recht.
 
 Art. 12
 Will ein Trustee bewegliches oder unbewegliches Vermögen oder Rechte daran in
@@ -219,11 +213,9 @@ ein Register eintragen lassen, so ist er hierzu, soweit dies nicht nach dem Rech
 Staates, in dem die Eintragung erfolgen soll, verboten oder mit diesem Recht unvereinbar ist, in seiner Eigenschaft als Trustee oder unter anderweitiger Offenlegung
 des Bestehens eines Trusts befugt.
 Art. 13
-Ein Staat ist nicht verpflichtet, einen Trust anzuerkennen, dessen wesentliche
-Bestandteile mit Ausnahme der Wahl des anzuwendenden Rechts, des Ortes der
-Verwaltung und des gewöhnlichen Aufenthalts des Trustees engere Verbindungen
-mit Staaten aufweisen, die das Rechtsinstitut des Trusts oder die Art von Trust, um
-die es geht, nicht kennen.
+Ein Staat ist nicht verpflichtet, einen Trust anzuerkennen, dessen wesentliche Bestandteile mit Ausnahme der Wahl des anzuwendenden Rechts, des Ortes der Verwaltung und des gewöhnlichen Aufenthalts des Trustees engere Verbindungen mit
+Staaten aufweisen, die das Rechtsinstitut des Trusts oder die Art von Trust, um die
+es geht, nicht kennen.
 
 4
 
@@ -314,8 +306,7 @@ Trusts haben, ist nicht verpflichtet, das Übereinkommen auf Kollisionen zwische
 den Rechtsordnungen dieser Gebietseinheiten anzuwenden.
 Art. 25
 Dieses Übereinkommen berührt nicht andere internationale Übereinkünfte, deren
-Vertragspartei ein Vertragsstaat des Übereinkommens ist oder wird und die
-Bestimmungen über die durch dieses Übereinkommen geregelten Angelegenheiten
+Vertragspartei ein Vertragsstaat des Übereinkommens ist oder wird und die Bestimmungen über die durch dieses Übereinkommen geregelten Angelegenheiten
 enthalten.
 
 6
@@ -326,16 +317,15 @@ Auf Trusts anzuwendendes Recht und ihre Anerkennung
 
 Kapitel V: Schlussbestimmungen
 Art. 26
-Jeder Staat kann bei der Unterzeichnung, der Ratifikation, der Annahme, der
-Genehmigung oder dem Beitritt oder bei der Abgabe einer Erklärung nach Artikel 29 die in den Artikeln 16, 21 und 22 vorgesehenen Vorbehalte anbringen.
+Jeder Staat kann bei der Unterzeichnung, der Ratifikation, der Annahme, der Genehmigung oder dem Beitritt oder bei der Abgabe einer Erklärung nach Artikel 29
+die in den Artikeln 16, 21 und 22 vorgesehenen Vorbehalte anbringen.
 Andere Vorbehalte sind nicht zulässig.
 Jeder Vertragsstaat kann einen von ihm angebrachten Vorbehalt jederzeit zurücknehmen; die Wirkung des Vorbehalts endet am ersten Tag des dritten Kalendermonats nach der Notifikation der Rücknahme.
 Art. 27
 Das Übereinkommen liegt für die Staaten zur Unterzeichnung auf, die zur Zeit der
 Fünfzehnten Tagung der Haager Konferenz für Internationales Privatrecht Mitglied
 der Konferenz waren.
-Es bedarf der Ratifikation, Annahme oder Genehmigung; die Ratifikations-,
-Annahme- oder Genehmigungsurkunden werden beim Ministerium für Auswärtige
+Es bedarf der Ratifikation, Annahme oder Genehmigung; die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Ministerium für Auswärtige
 Angelegenheiten des Königreichs der Niederlande hinterlegt.
 Art. 28
 Jeder andere Staat kann dem Übereinkommen beitreten, nachdem es gemäss Artikel 30 Absatz 1 in Kraft getreten ist.
@@ -380,8 +370,7 @@ Ablauf der in Artikel 28 vorgesehenen Frist;
 
 c)
 
-für eine Gebietseinheit, auf die das Übereinkommen nach Artikel 29
-erstreckt worden ist, am ersten Tag des dritten Kalendermonats nach der in
+für eine Gebietseinheit, auf die das Übereinkommen nach Artikel 29 erstreckt worden ist, am ersten Tag des dritten Kalendermonats nach der in
 dem betreffenden Artikel vorgesehenen Notifikation.
 
 Art. 31
@@ -445,7 +434,7 @@ Abschrift übermittelt wird.
 
 Obligationenrecht
 
-Geltungsbereich am 7. Mai 2007
+Geltungsbereich am 9. Januar 20122
 Vertragsstaaten
 
 Ratifikation
@@ -459,7 +448,8 @@ Kanada* a
 Liechtenstein
 Luxemburg*
 Malta
-Niederlandeb
+Monaco*
+Niederlande b
 San Marino
 Schweiz
 Vereinigtes Königreich* c
@@ -472,6 +462,8 @@ a
 
 b
 c
+
+2
 
 10
 
@@ -489,6 +481,8 @@ Inkrafttreten
 16. Oktober
 2003
 7. Dezember 1994 B
+1. Juni
+2007 B
 28. November 1995
 28. April
 2005 B
@@ -501,30 +495,30 @@ Inkrafttreten
 1992
 
 1. Juli
-1. Januar
-1. Januar
-1. April
-1. Januar
-1. März
-1. Februar
-1. August
-1. Juli
-1. Januar
-
 1997
+1. Januar
 1992
+1. Januar
 1993
+1. April
 2006
+1. Januar
 2004
+1. März
 1996
+1. September 2008
+1. Februar
 1996
+1. August
 2006
+1. Juli
 2007
+1. Januar
 1992
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Haager Konferenz:
+und englischen Texte können auf der Internetseite der Haager Konferenz:
 http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt für die Provinzen Alberta, Britisch-Kolumbien, Manitoba,
@@ -532,5 +526,8 @@ Neubraunschweig, Neufundland und Labrador, Neuschottland, Prinz-Edward-Insel und
 Saskatchewan.
 Das Übereinkommen gilt nur für das Königreich in Europa.
 Das Übereinkommen gilt auch für Akrotiri und Dhekelia, Bermudas, Südgeorgien und
-Südliche Sandwichinsel, Gibraltar, Guernsey, Insel Man, Falklandinseln, Turks-undCaicosinseln, Britische Jungferninseln, Jersey, Montserrat, St Helena und das Britische
+Südliche Sandwichinsel, Gibraltar, Guernsey, Insel Man, Falklandinseln, Turks-undCaicosinseln, Britische Jungferninseln, Jersey, Montserrat, St. Helena und das Britische
 Antarktis-Territorium.
+
+AS 2007 2849 und 2012 465. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
