@@ -4,8 +4,8 @@ sr: "0.221.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/375"
 title: "Convention du 1<sup>er</sup> juillet 1985 relative à la loi applicable au trust et à sa reconnaissance"
 lang: "fr"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20070701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-375-20070701-fr-pdf-a.pdf"
+version: "2012-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20120109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-375-20120109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ format: "pdf"
 Texte original
 
 Convention
-relative à loi applicable au trust et à sa reconnaissance
+relative à la loi applicable au trust et à sa reconnaissance
 Conclue à La Haye le 1er juillet 1985
 Approuvée par l’Assemblée fédérale le 20 décembre 20061
 Instrument de ratification déposé par la Suisse le 26 avril 2007
 Entrée en vigueur pour la Suisse le 1er juillet 2007
 
-(Etat le 1er juillet 2007)
+(Etat le 9 janvier 2012)
 
 Les Etats signataires de la présente Convention,
 considérant que le trust est une institution caractéristique créée par les juridictions
@@ -28,8 +28,8 @@ d’équité dans les pays de common law, adoptée par d’autres pays avec cert
 modifications,
 sont convenus d’établir des dispositions communes sur la loi applicable au trust et de
 régler les problèmes les plus importants relatifs à sa reconnaissance,
-ont résolu de conclure une Convention à cet effet et d’adopter les dispositions
-suivantes:
+ont résolu de conclure une Convention à cet effet et
+d’adopter les dispositions suivantes:
 
 Chapitre I
 
@@ -61,7 +61,7 @@ trust et les règles particulières imposées au trustee par la loi.
 
 RO 2007 2855; FF 2006 561
 1
-Art. 1 al. 1 de l’AF du 20 déc. 2006 (RO 2007 2849)
+Art. 1 al. 1 de l’AF du 20 déc. 2006 (RO 2007 2849).
 
 1
 
@@ -113,7 +113,7 @@ d)
 
 des objectifs du trust et des lieux où ils doivent être accomplis.
 
-Loi applicable au trust et à la reconnaissance
+Loi applicable au trust et à la reconnaissance. Conv.
 
 0.221.371
 
@@ -173,7 +173,10 @@ Art. 10
 La loi applicable à la validité du trust régit la possibilité de remplacer cette loi, ou la
 loi applicable à un élément du trust susceptible d’être isolé, par une autre loi.
 
-Chapitre III Reconnaissance
+Chapitre III
+
+Reconnaissance
+
 Art. 11
 Un trust créé conformément à la loi déterminée par le chapitre précédent sera reconnu en tant que trust.
 La reconnaissance implique au moins que les biens du trust soient distincts du
@@ -244,7 +247,7 @@ c)
 
 les testaments et la dévolution des successions, spécialement la réserve;
 
-Loi applicable au trust et à la reconnaissance
+Loi applicable au trust et à la reconnaissance. Conv.
 
 d)
 
@@ -325,7 +328,7 @@ du Royaume des Pays-Bas.
 
 6
 
-Loi applicable au trust et à la reconnaissance
+Loi applicable au trust et à la reconnaissance. Conv.
 
 0.221.371
 
@@ -346,8 +349,7 @@ ratification, de l’acceptation, de l’approbation ou de l’adhésion, décla
 ou à plusieurs d’entre elles, et pourra à tout moment modifier cette déclaration en
 faisant une nouvelle déclaration.
 Ces déclarations seront notifiées au Ministère des Affaires Etrangères du Royaume
-des Pays-Bas et indiqueront expressément les unités territoriales auxquelles la
-Convention s’applique.
+des Pays-Bas et indiqueront expressément les unités territoriales auxquelles la Convention s’applique.
 Si un Etat ne fait pas de déclaration en vertu du présent article, la Convention
 s’appliquera à l’ensemble du territoire de cet Etat.
 Art. 30
@@ -425,9 +427,11 @@ de droit international privé lors de sa Quinzième session.
 
 0.221.371
 
-Loi applicable au trust et à la reconnaissance
+Loi applicable au trust et à la reconnaissance. Conv.
 
-Champ d’application le 7 mai 2007
+Champ d’application le 9 janvier 20122
+Entrée en vigueur
+
 Etats parties
 
 Ratification
@@ -441,7 +445,8 @@ Italie
 Liechtenstein
 Luxembourg*
 Malte
-Pays-Basb
+Monaco*
+Pays-Bas b
 Royaume-Uni* c
 Saint-Marin
 Suisse
@@ -463,6 +468,7 @@ Suisse
 13 décembre
 16 octobre
 7 décembre
+1er juin
 28 novembre
 17 novembre
 28 avril
@@ -473,6 +479,7 @@ Suisse
 2004 A
 2003
 1994 A
+2007 A
 1995
 1989
 2005 A
@@ -483,6 +490,7 @@ Suisse
 1er avril
 1er janvier
 1er mars
+1er septembre
 1er février
 1er janvier
 1er août
@@ -493,33 +501,35 @@ Suisse
 2006
 2004
 1996
+2008
 1996
 1992
 2006
 2007
 
-*
-
+* Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais
+pourront être consultés à l’adresse du site Internet de la Conférence de La Haye:
+www.hcch.net/index_fr.php ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
 a
 
 b
 c
 
-Entrée en vigueur
+2
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
-http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
-La Convention s’applique aux provinces Alberta, Colombie-Britannique, Ile-du-PrinceEdouard, Manitoba, Nouveau-Brunswick, Saskatchewan, Terre-Neuve-et-Labrador et
-Nouvelle-Ecosse.
+La Convention s’applique aux provinces Alberta, Colombie-Britannique, Ile-du-PrinceEdouard, Manitoba, Nouveau-Brunswick, Saskatchewan, Terre-Neuve-et-Labrador et Nouvelle-Ecosse.
 La Convention ne s’applique qu’au Royaume en Europe.
-La Convention s’applique aussi à Akrotiri et Dhekelia (Bases britanniques de Chypre),
-aux Bermudes, à la Géorgie du Sud et les Iles Sandwich du Sud, à Gibraltar, à Guernesey,
-à l’Ile de Man, aux Iles Malouines, aux Iles Turques et Caïques, aux Iles Vierges
+La Convention s’applique aussi à Akrotiri et Dhekelia (Bases britanniques de Chypre), aux
+Bermudes, à la Géorgie du Sud et les Iles Sandwich du Sud, à Gibraltar, à Guernesey, à
+l’Ile de Man, aux Iles Malouines, aux Iles Turques et Caïques, aux Iles Vierges
 britanniques, au Jersey, à Montserrat, à Sainte-Hélène et au Territoire antarctique
 britannique.
+
+RO 2007 2849 et 2012 465.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 9
 
