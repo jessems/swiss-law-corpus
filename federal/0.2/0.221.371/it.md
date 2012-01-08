@@ -4,12 +4,12 @@ sr: "0.221.371"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/375"
 title: "Convenzione del 1° luglio 1985 relativa alla legge applicabile ai trust ed al loro riconoscimento"
 lang: "it"
-version: "2007-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20070701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-375-20070701-it-pdf-a.pdf"
+version: "2012-01-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/375/20120109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-375-20120109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
+Traduzione
 
 0.221.371
 
@@ -17,11 +17,11 @@ Convenzione
 relativa alla legge applicabile ai trust ed
 al loro riconoscimento
 Conclusa all’Aia il 1° luglio 1985
-Approvata dall’Assemblea federale il 20 dicembre 20062
+Approvata dall’Assemblea federale il 20 dicembre 20061
 Ratificata dalla Svizzera con strumento depositato il 26 aprile 2007
 Entrata in vigore per la Svizzera il 1° luglio 2007
 
-(Stato 1° luglio 2001)
+(Stato 9 gennaio 2012)
 
 Gli Stati firmatari della presente Convenzione,
 considerando che il trust è un istituto peculiare creato dai tribunali di equità dei paesi
@@ -46,24 +46,23 @@ i beni in trust costituiscono una massa distinta e non sono parte del patrimonio
 
 b)
 
-i beni in trust sono intestati al trustee o ad un’altra persona per conto del trustee;
+i beni in trust sono intestati al trustee o ad un’altra persona per conto del
+trustee;
+
+c)
+
+il trustee è investito del potere e onerato dell’obbligo, di cui deve rendere
+conto, di amministrare, gestire o disporre dei beni in conformità alle disposizioni del trust e secondo le norme imposte dalla legge al trustee.
 
 RU 2007 2855; FF 2006 517
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
 Art. 1 cpv. 1 del DF del 20 dic. 2006 (RU 2007 2849).
 
 1
 
 0.221.371
-c)
 
 Diritto delle obbligazioni
-
-il trustee è investito del potere e onerato dell’obbligo, di cui deve rendere
-conto, di amministrare, gestire o disporre dei beni in conformità alle disposizioni del trust e secondo le norme imposte dalla legge al trustee.
 
 Il fatto che il disponente conservi alcuni diritti e facoltà o che il trustee abbia alcuni
 diritti in qualità di beneficiario non è necessariamente incompatibile con l’esistenza
@@ -200,10 +199,9 @@ del trustee;
 
 d)
 
-che la rivendicazione dei beni in trust sia permessa nella misura in cui il trustee, violando le obbligazioni risultanti dal trust, abbia confuso i beni in trust
-con i propri o ne abbia disposto. Tuttavia, i diritti ed obblighi di un terzo
-possessore dei beni in trust sono disciplinati dalla legge applicabile in base
-alle norme di conflitto del foro.
+che la rivendicazione dei beni in trust sia permessa nella misura in cui il
+trustee, violando le obbligazioni risultanti dal trust, abbia confuso i beni in
+trust con i propri o ne abbia disposto. Tuttavia, i diritti ed obblighi di un terzo possessore dei beni in trust sono disciplinati dalla legge applicabile in base alle norme di conflitto del foro.
 
 Art. 12
 Il trustee che desidera registrare beni mobili o immobili o i titoli relativi a tali beni,
@@ -420,7 +418,9 @@ privato al momento della sua quindicesima sessione.
 
 Legge applicabile ai trust ed al loro riconoscimento
 
-Campo d’applicazione il 7 maggio 2007
+Campo d’applicazione il 9 gennaio 20122
+Entrata in vigore
+
 Stati parte
 
 Ratifica
@@ -434,7 +434,8 @@ Italia
 Liechtenstein
 Lussemburgo*
 Malta
-Paesi Bassib
+Monaco*
+Paesi Bassi b
 Regno Unito* c
 San Marino
 Svizzera
@@ -456,6 +457,7 @@ Svizzera
 13 dicembre
 16 ottobre
 7 dicembre
+1° giugno
 28 novembre
 17 novembre
 28 aprile
@@ -466,6 +468,7 @@ Svizzera
 2004 A
 2003
 1994 A
+2007 A
 1995
 1989
 2005 A
@@ -476,6 +479,7 @@ Svizzera
 1° aprile
 1° gennaio
 1° marzo
+1° settembre
 1° febbraio
 1° gennaio
 1° agosto
@@ -486,33 +490,33 @@ Svizzera
 2006
 2004
 1996
+2008
 1996
 1992
 2006
 2007
 
-*
-
+* Riserve e dichiarazioni.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito della Conferenza dell’Aja: www.hcch.net/index_fr.php oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati
+internazionali, 3003 Berna.
 a
-
 b
 c
 
-Entrata in vigore
+2
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet della Conferenza dell’Aia:
-http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 La Conv. s’applica alle province Alberta, Columbia Britannica, Isola Principe Edoardo,
-Manitoba, Nuovo Brunswick, Saskatchewan, Terranova e Labrador nonché Nuova
-Scozia.
+Manitoba, Nuovo Brunswick, Saskatchewan, Terranova e Labrador nonché Nuova Scozia.
 La Conv. s’applica solo al Regno in Europa.
 La Conv. s’applica inoltre a Akrotiri e Dhekelia (basi britanniche a Cipro), alle Bermuda,
 alla Georgia del Sud e alle Isole Sandwich del Sud, a Gibilterra, a Guernesey, all’Isola di
-Man, alle Isole Malvine, alle Isole Turche e Caicos, alle Isole Vergini Britanniche,
-a Jersey, a Montserrat, a Sant’Elena ed alla Terra antartica britannica.
+Man, alle Isole Malvine, alle Isole Turche e Caicos, alle Isole Vergini Britanniche, a Jersey,
+a Montserrat, a Sant’Elena ed alla Terra antartica britannica.
+
+RU 2007 2849 e 2012 465.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 9
 
