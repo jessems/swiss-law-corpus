@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.215.1"
 title: "RÈGLEMENT sur les départements de l'administration"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/104735/fr"
+version: "2012-01-11"
+source: "https://www.lexfind.ch/tolv/104738/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20068"
 format: "pdf"
 ---
 
-Adopté le 01.07.2007, entrée en vigueur le 01.07.2007 - Etat au 01.04.2010 (en vigueur)
+Adopté le 01.07.2007, entrée en vigueur le 01.07.2007 - Etat au 11.01.2012 (en vigueur)
 
 RÈGLEMENT
 sur les départements de l’administration
@@ -21,10 +21,7 @@ du 1 juillet 2007
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu les articles 61, alinéas 1 et 2 de la loi du 11 février 1970 sur l’organisation du Conseil d’Etat
-
-A
-
+vu les articles 61, alinéas 1 et 2 de la loi du 11 février 1970 sur l’organisation du Conseil d’Etat A
 vu le préavis de la Chancellerie d’Etat
 arrête
 
@@ -32,13 +29,13 @@ Art. 1
 1
 
 Les départements portent les noms suivants :
-
-
-
-
-
-
-
+–
+–
+–
+–
+–
+–
+–
 
 Département de la sécurité et de l’environnement
 Département de la formation, de la jeunesse et de la culture
@@ -62,22 +59,19 @@ Art. 3
 
 Sous réserve des prérogatives exercées directement par le Conseil d’Etat, sa présidente ou son président ou ses
 délégations, la coordination des activités touchant plus d’un département est assurée en particulier par :
-
-
-
-
-
+–
+–
+–
+–
 
 la Chancellerie d’Etat
 le Collège des secrétaires généraux
 les services à caractère général ou en charge de missions transversales
 les services désignés et les organes institués par le Conseil d’Etat pour des objets, affaires, démarches et projets
 spécifiques
-les services désignés et les organes institués par deux ou plusieurs départements dans le cadre d’un domaine de
+– les services désignés et les organes institués par deux ou plusieurs départements dans le cadre d’un domaine de
 collaboration commun.
-
 2
-
 Lorsqu’il entreprend une démarche ou un projet de portée interdépartementale en y attachant une structure propre, le
 Conseil d’Etat veille à la cohérence entre l’action de cette dernière et le fonctionnement de l’administration, ainsi qu’à la
 qualité et à l’efficacité des liaisons avec les services.
@@ -90,28 +84,19 @@ collaboration que fait naître la nouvelle organisation soit assurée entre les 
 
 Au besoin, il en fixe les modalités par voie d’arrêté.
 
-Art. 5
+Art. 5 2
 1
 
 Les attributions et les domaines relevant de la compétence du Département de la sécurité et de l’environnement sont
 notamment les suivants :
+–
+–
+–
+–
+–
+–
+–
 
-172.215.1
-
-
-
-
-
-
-
-
-
-
-
-
-R. départements de l'administration
-
-Sécurité informatique
 Sécurité publique
 Circulation et navigation
 Sécurité civile et militaire
@@ -119,6 +104,14 @@ Eaux, protection de l’environnement, énergie
 Forêts, faune et nature
 Défense contre l’incendie et les éléments naturels
 Lutte contre les nuisances
+
+172.215.1
+–
+–
+–
+
+R. départements de l'administration
+
 Consommation, laboratoire cantonal, poids et mesures
 Affaires vétérinaires
 Egalité entre femmes et hommes.
@@ -128,14 +121,14 @@ Art. 6
 
 Les attributions et les domaines relevant de la compétence du Département de la formation, de la jeunesse et de la culture
 sont notamment les suivants :
-
-
-
-
-
-
-
-
+–
+–
+–
+–
+–
+–
+–
+–
 
 Enseignement obligatoire
 Enseignement secondaire supérieur, transition, insertion
@@ -146,126 +139,116 @@ Protection de la jeunesse
 Appui à la formation, bourses, orientation scolaire et professionnelle, écoles en santé, psychologie scolaire
 Enseignement spécialisé.
 
-Art. 7
+Art. 7 2
 1
 
 Les attributions et les domaines relevant de la compétence du Département de l’intérieur sont notamment les suivants :
-
-
-
-
-
-
-
-
-
-
-2
+–
+–
+–
+–
+–
+–
+–
 
 Archives cantonales
-Surveillance des fondations
+Logement
+Affaires tutélaires
 Affaires juridiques, justice et législation
-Population et migrations, intégration des étrangers
-Accueil et hébergement des requérants d’asile
+Développement et aménagement du territoire, améliorations foncières
 Affaires pénitentiaires
 Affaires intérieures et régime juridique des institutions (organisation politique, affaires communales et
 préfectorales), mise en oeuvre de la Constitution
-Affaires ecclésiastiques et religieuses
-Droits politiques.
-
+– Affaires ecclésiastiques et religieuses
+– Droits politiques.
+2
 Le Ministère public est rattaché administrativement à ce département.
-
 Art. 8
 1
 
 Les attributions et les domaines relevant de la compétence du Département de la santé et de l’action sociale sont
 notamment les suivants :
-
-
-
-
+–
+–
+–
+–
 
 Assurances sociales et hébergement
 Prévoyance et aide sociales
 Santé publique
 Hospices cantonaux.
 
-Art. 9
+Art. 9 2
 1
 
 Les attributions et les domaines relevant de la compétence du Département de l’économie sont notamment les suivants :
-
-
-
-
-
-
-
+–
+–
+–
+–
+–
+–
+–
 
 Emploi et inspection du travail
 Agriculture et viticulture
 Sport
-Développement et aménagement du territoire, améliorations foncières
+Population et migration, intégration des étrangers
+Accueil et hébergement des requérants d'asile
 Promotion économique, relations avec l’économie, tourisme
-Police du commerce
-Logement.
+Police du commerce.
 
-172.215.1
-
-Départements et services
-
-Art. 10
+Art. 10 2
 1
 
 Les attributions et les domaines relevant de la compétence du Département des infrastructures sont notamment les
 suivants :
-
-
-
-
-
-
-
+–
+–
+–
+–
+–
+–
+–
 
 Programme cantonal de développement durable
 Marchés publics, procédés de réclame
 Cadastre et information sur le territoire
 Routes et autoroutes
-Direction, stratégie et planification informatiques - exploitation des systèmes d’information et de
-télécommunication
+Direction, stratégie et planification informatiques - exploitation
+systèmes d’information et de télécommunication
 Bâtiments, gérances, monuments et sites, archéologie et logistique
 Mobilité, transports.
 
-Art. 11
+et
+
+sécurité
+
+informatiques
+
+des
+
+Art. 11 2
 1
 
 Les attributions et les domaines relevant de la compétence du Département des finances et des relations extérieures sont
 notamment les suivants :
-
-
-
-
-
-
-
 
-Affaires extérieures
-Registre foncier
-Impôts et régale du sel
-Finances
-Personnel et ressources humaines
-Conseil et appui en organisation
-Statistiques.
+Départements et services
 
+172.215.1
+
+– Affaires extérieures
+– Registre foncier
+– Impôts et régale du sel
+– Finances
+– Personnel et ressources humaines
+– Conseil et appui en organisation
+– Statistiques.
 2
-
 La Chancellerie d’Etat (y compris la médiation administrative et la lutte contre le harcèlement) est rattachée
-administrativement à ce département, qui est par ailleurs chargé des relations avec le Tribunal cantonal et le Tribunal
-administratif.
-Art. 12
-
-1
-
+administrativement à ce département, qui est par ailleurs chargé des relations avec le Tribunal cantonal.
+Art. 12 1
 1
 
 La Chancellerie d’Etat est chargée, sous l’autorité de la présidente ou du président du Conseil d’Etat, de la coordination,
@@ -284,9 +267,7 @@ Le Département des finances et des relations extérieures assure la liaison adm
 Art. 14
 1
 
-A
-
-Le Conseil d’Etat fixe par voie d’arrêté le nom des services, des directions et directions générales des départements ainsi
+Le Conseil d’Etat fixe par voie d’arrêté Ale nom des services, des directions et directions générales des départements ainsi
 que des institutions et établissements qui en dépendent.
 Art. 15
 1
@@ -308,7 +289,7 @@ Règlement sur les départements de l’administration (RdéA)
 172.215.1-01
 
 en vigueur
-Etat au 01.04.2010
+Etat au 11.01.2012
 Actes liés
 
 du 01.07.2007
@@ -335,11 +316,52 @@ Art.
 Alinéa(s)
 2
 
+172.215.1-02
+
 En vigueur le
+
+modif. en
 
 Etat
 Introduction
 
+(RA/FAO 20.01.2012)
+
+historique
+
+ev le 11.01.2012
+
+(RA/FAO 20.01.2012)
+
+bloc le 18.01.2012
+Actes liés
+Art.
+5
+7
+9
+10
+11
+
+Alinéa(s)
+1
+1
+1
+1
+2
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+
+historique
+historique
+historique
+historique
 historique
 
 172.215.1
