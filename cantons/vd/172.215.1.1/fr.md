@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.215.1.1"
 title: "ARRÊTÉ sur la composition des départements et les noms des services de l'administration"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/124550/fr"
+version: "2012-01-11"
+source: "https://www.lexfind.ch/tolv/124554/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22358"
 format: "pdf"
 ---
 
-Adopté le 01.07.2007, entrée en vigueur le 01.07.2007 - Etat au 01.07.2007 (en vigueur)
+Adopté le 01.07.2007, entrée en vigueur le 01.07.2007 - Etat au 11.01.2012 (en vigueur)
 
 ARRÊTÉ
 172.215.1.1
@@ -63,14 +63,14 @@ Service des affaires culturelles
 Service de protection de la jeunesse
 Service de l’enseignement spécialisé et de l’appui à la formation.
 
-Art. 3
+Art. 3 3
 1
 
 Le Département de l’intérieur comprend les services suivants :
 
 – Secrétariat général
 – Service juridique et législatif
-– Service de la population
+– Service du développement territorial
 – Service pénitentiaire
 – Service des communes et des relations institutionnelles.
 2
@@ -91,7 +91,7 @@ Service de prévoyance et d’aide sociales
 Service de la santé publique
 Hospices cantonaux.
 
-Art. 5
+Art. 5 3
 1
 
 Le Département de l’économie comprend les services suivants :
@@ -111,8 +111,8 @@ A. composition des départements et noms des services
 Service de l’emploi
 Service de l’agriculture
 Service de l’éducation physique et du sport
-Service du développement territorial
-Service de l’économie, du logement et du tourisme.
+Service de la population
+Service de la promotion économique et du commerce.
 
 Art. 6
 1
@@ -130,7 +130,7 @@ Direction des systèmes d’information
 Service immeubles, patrimoine et logistique
 Service de la mobilité.
 
-Art. 7
+Art. 7 2
 1
 
 Le Département des finances et des relations extérieures comprend les services suivants :
@@ -162,7 +162,7 @@ Tableau des modifications ( AdésA )
 172.215.1.1
 
 en vigueur
-Etat au 01.07.2007
+Etat au 11.01.2012
 
 Arrêté sur la composition des départements et les noms des
 services de l’administration (AdésA)
@@ -224,11 +224,40 @@ Alinéa(s)
 1
 1bis
 
+172.215.1.1-03
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
 Introduction
+
+(RA/FAO 20.01.2012)
+
+historique
+historique
+
+ev le 11.01.2012
+
+(RA/FAO 20.01.2012)
+
+bloc le 18.01.2012
+Actes liés
+Art.
+3
+5
+
+Alinéa(s)
+1
+1
+
+En vigueur le
+
+Etat
+Modification
+Modification
 
 historique
 historique
