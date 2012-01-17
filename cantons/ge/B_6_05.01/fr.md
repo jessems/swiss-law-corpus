@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/173973/fr"
+version: "2012-01-18"
+source: "https://www.lexfind.ch/tolv/173974/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -27,6 +27,10 @@ Art. 1 Autorité compétente
 1 Le département de l’intérieur et de la mobilité (13) (ci-après : département) est chargé de l’application de la loi sur l’administration des communes, du 13 avril 1984 (ci-après : la loi), et
 du présent règlement.
 2 Il assure les relations entre le Conseil d’Etat et les autorités municipales par l’intermédiaire du conseil administratif ou du maire.
+3 Sur délégation du Conseil d’Etat, le département est compétent pour approuver :
+a) les règlements adoptés par l’Association des communes genevoises;
+b) les décisions prises par l’Association des communes genevoises au titre de l’article 27, alinéa 2, de la loi sur le renforcement de la péréquation financière intercommunale et le
+développement de l’intercommunalité, du 3 avril 2009.(15)
 
 Chapitre II Conseil municipal
 Art. 2 Séance d’installation
@@ -84,10 +88,10 @@ Chapitre IV Dispositions comptables
 Section 1(2) Dispositions générales
 Art. 18(2) Champ d’application
 1 Les dispositions comptables s’appliquent à l’établissement du budget de fonctionnement et du plan d’investissement, à la tenue des comptes, au contrôle des crédits d’engagement, à
+
 la statistique financière, au contrôle de la comptabilité des communes.
 2 Le présent règlement s’applique également aux groupements intercommunaux.
 Art. 19(2) Base légale
-
 Aucune dépense ne peut être engagée sans avoir fait l’objet préalablement d’une délibération en application de l’article 30 de la loi.
 Art. 20(2) Principes et tenue de la comptabilité
 La comptabilité est tenue selon les principes suivants :
@@ -165,10 +169,10 @@ Définition
 circonstances et l’importance du crédit, une information peut être faite au conseil municipal ou à la commission concernée.
 2 Dans ce cas, une demande de crédit complémentaire est présentée au moment du bouclement du crédit d’engagement.
 Art. 34(2) Amortissement
+
 1 Tout crédit d’engagement pour des dépenses d’investissement doit prévoir la durée et la période d’amortissement, conformément à l’article 1, alinéa 2, et à l’article 4 de la loi sur la
 gestion administrative et financière de l’Etat de Genève du 7 octobre 1993.(8)
 2 La durée d’amortissement des actifs est fixée en fonction de leur dépréciation effective ou selon leur durée d’utilisation. (8)
-
 3 Un crédit d’engagement en cours doit être amorti selon la méthode linéaire sur la base du crédit net voté, pour autant que les annuités ne dépassent pas le montant total engagé à la
 fin de l’exercice concerné.(8)
 4 L’amortissement doit être réajusté dès que le crédit est bouclé, sur les annuités restant à courir.
@@ -251,11 +255,11 @@ Art. 45(2) Compte de fonctionnement
 Contenu
 
 Le compte de fonctionnement comprend :
+
 a) les charges et revenus d’un exercice;
 b) l’amortissement économique des investissements;
 c) les attributions et les prélèvements aux financements spéciaux;
 d) les imputations internes;
-
 e) le solde du compte de fonctionnement qui modifie exclusivement la fortune nette ou le découvert.
 Art. 46(2) Compte d’investissement
 Contenu
@@ -331,9 +335,9 @@ Art. 58(2) Transmission au département
 Le conseil administratif ou le maire transmet au département le rapport de l’organe de contrôle fiduciaire.
 Art. 59(2) Remarques de l’organe de contrôle fiduciaire
 1 Si, lors de ses vérifications, l’organe de contrôle fiduciaire constate des irrégularités, il invite le conseil administratif ou le maire à régulariser la situation dans un délai approprié.
+
 2 Si ce délai n’est pas observé, l’organe de contrôle fiduciaire doit en informer le département.
 Art. 60(2) Opérations délictueuses
-
 Si l’organe de contrôle fiduciaire découvre des opérations délictueuses, au sens du droit pénal, il l’annonce immédiatement et simultanément au conseil administratif ou au maire et au
 département.
 Art. 61(2) Contrôle par le département
@@ -406,6 +410,7 @@ vigueur
 20.12.2006
 18.05.2010
 21.12.2011
+11.01.2012
 
 03.12.2001
 06.03.2003
@@ -413,6 +418,7 @@ vigueur
 01.06.2007
 18.05.2010
 29.12.2011
+18.01.2012
 
 Modifications :
 1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
@@ -434,3 +440,4 @@ n.t. : 34/1-3, 34/6, 34/7b
 12. a. : 56/1c (d. : 56/1d >> 56/1c)
 13. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 14. n.t. : 30/4
+15. n. : 1/3
