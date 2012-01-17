@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Ordinanza dell'USAV del 30 marzo 2011 sull'importazione di derrate alimentari originarie o provenienti dal Giappone"
 lang: "it"
-version: "2011-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110716/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110716-it-pdf-a.pdf"
+version: "2012-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20120118/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20120118-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ o provenienti dal Giappone
 
 817.026.2
 
-del 30 marzo 2011 (Stato 16 luglio 2011)
+del 30 marzo 2011 (Stato 18 gennaio 2012)
 
 L’Ufficio federale della sanità pubblica (UFSP),
 visto l’articolo 68 capoverso 1 dell’ordinanza del 23 novembre 20051 sulle derrate
@@ -47,59 +47,62 @@ Valori massimi
 
 1 Le derrate alimentari di cui all’articolo 1 non possono superare i valori massimi
 
-dell’allegato II del regolamento di esecuzione (UE) n. 297/20114.5
+dell’allegato II del regolamento di esecuzione (UE) n. 961/20114.5
 2 Se superano i valori massimi, non possono essere immesse sul mercato.
 
-Art. 2
-
-Dichiarazione
-
-1 Una derrata alimentare di cui all’articolo 1 può essere importata in Svizzera sol-
-
-tanto se accompagnata da una dichiarazione secondo l’allegato I del regolamento di
-esecuzione (UE) n. 297/20116.7
 RU 2011 1295
 1
 RS 817.02
 2
 RS 916.443.106
 3
-Introdotto dal n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
+Introdotto dal n. I dell’O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
 (RU 2011 1569).
 4
-Regolamento di esecuzione (UE) n. 297/2011 della Commissione del 25 mar. 2011 che
-impone condizioni speciali per l’importazione di alimenti per animali e prodotti alimentari originari del Giappone o da esso provenienti, a seguito dell’incidente alla centrale
-nucleare di Fukushima, GU L 80, del 26.3.2011, pag. 5; modificato in ultimo dal
-regolamento (UE) n. 657/2011, GU L 180, dell’8.7.2011, pag. 39.
+Regolamento di esecuzione (UE) n. 961/2011 della Commissione, del 27 set. 2011, che
+impone condizioni speciali per l’importazione di alimenti per animali e prodotti alimentari originari del Giappone o da esso provenienti, a seguito dell’incidente alla centrale nucleare di Fukushima e che abroga il regolamento (UE) n. 297/2011, GU L 252 del
+28.9.2011, pag. 10, modificato in ultimo dal regolamento (UE) n. 1371/2011, GU L 341
+del 22.12.2011, pag. 41.
 5
-Nuovo testo giusta il n. I dell'O dell’UFSP del 15 lug. 2011, in vigore dal 16 lug. 2011
-(RU 2011 3519).
-6
-Vedi nota all’art. 1a.
+Nuovo testo giusta il n. I dell’O dell’UFSP del 16 gen. 2012, in vigore dal 18 gen. 2012
+(RU 2012 455).
 
 1
 
 817.026.2
+Art. 2
 
 Derrate alimentari e oggetti d'uso
 
+Dichiarazione
+
+1 Una derrata alimentare di cui all’articolo 1 può essere importata in Svizzera sol-
+
+tanto se accompagnata da una dichiarazione secondo l’allegato I del regolamento di
+esecuzione (UE) n. 961/20116.7
 2 La dichiarazione deve essere redatta in tedesco, francese, italiano o inglese.
-3 Essa deve essere firmata da un rappresentante autorizzato dell’autorità giapponese
+3 Essa deve essere firmata da un rappresentante autorizzato:
 
-competente.
-4 Se alla dichiarazione deve essere allegato un rapporto d’analisi secondo l’arti-
+a.
 
-colo 3, l’autorità di cui al capoverso 3 deve confermare che il tenore dei radionuclidi
-iodio 131, cesio 134 e cesio 137 non supera i valori massimi indicati nell’articolo 2
-paragrafo 3 del regolamento di esecuzione (UE) n. 297/2011.
-Art. 38
+dell’autorità giapponese competente; o
+
+b.
+
+da un ente autorizzato dall’autorità giapponese competente, sotto la responsabilità e la supervisione di quest’ultima.8
+
+4 Se alla dichiarazione deve essere allegato un rapporto d’analisi secondo l’articolo 3, l’autorità di cui al capoverso 3 deve confermare che il tenore dei radionuclidi
+cesio 134 e cesio 137 non supera i valori massimi indicati nell’articolo 2 paragrafo 3
+del regolamento di esecuzione (UE) n. 961/2011.9
+
+Art. 310
 
 Rapporto d’analisi
 
 Se la derrata alimentare proviene dalle prefetture di Fukushima, Gunma, Ibaraki,
-Tochigi, Miyagi, Nagano, Yamanashi, Saitama, Tokyo, Chiba, Kanagawa o Shizuoka, incluse le acque costiere di queste prefetture, alla dichiarazione deve essere
-allegato un rapporto d’analisi sul tenore dei radionuclidi iodio 131, cesio 134 e
-cesio 137.
+Tochigi, Miyagi, Yamanashi, Saitama, Tokyo, Chiba, Kanagawa o Shizuoka, incluse
+le acque costiere di queste prefetture, alla dichiarazione deve essere allegato un
+rapporto d’analisi sul tenore dei radionuclidi cesio 134 e cesio 137.
 Art. 4
 
 Codificazione della partita
@@ -111,13 +114,41 @@ un codice di identificazione.
 
 riassume i risultati del campionamento e dell’analisi, come pure su tutti i documenti
 che accompagnano la partita.
-Art. 59
+Art. 511
 
 Notifica agli uffici doganali
 
 Le partite contenenti derrate alimentari secondo l’articolo 1 devono essere notificate
-all’ufficio doganale interessato10.
+all’ufficio doganale interessato12.
+
+6
+7
+8
+9
+10
+11
+12
+
+2
+
+Si veda la nota all’art. 1a cpv. 1.
+Nuovo testo giusta il n. I dell’O dell’UFSP del 16 gen. 2012, in vigore dal 18 gen. 2012
+(RU 2012 455).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 16 gen. 2012, in vigore dal 18 gen. 2012
+(RU 2012 455).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 16 gen. 2012, in vigore dal 18 gen. 2012
+(RU 2012 455).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 16 gen. 2012, in vigore dal 18 gen. 2012
+(RU 2012 455).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
+(RU 2011 1569).
+www.ezv.admin.ch/kontakt/
+
+Importazione di derrate alimentari originarie o provenienti dal Giappone
+
 Art. 6
+
+817.026.2
 
 Attività di controllo nell’ambito dell’importazione
 
@@ -127,51 +158,21 @@ a.
 
 un esame sistematico dei documenti e un controllo d’identità;
 
-b.11 un esame della merce, comprese le analisi di laboratorio per rilevare la presenza di iodio 131, cesio 134 e cesio 137 eseguite su:
+b.13 un esame della merce, comprese le analisi di laboratorio per rilevare la presenza di cesio 134 e cesio 137 eseguite su:14
 1. almeno il 10 per cento delle partite di derrate alimentari provenienti
 dalle prefetture e dalle acque costiere di cui all’articolo 3,
-7
-8
-9
-10
-11
-
-2
-
-Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
-(RU 2011 1569).
-Nuovo testo giusta il n. I dell'O dell’UFSP del 15 lug. 2011, in vigore dal 16 lug. 2011
-(RU 2011 3519).
-Nuovo testo giusta il n. I dell'O dell’UFSP del 13 apr. 2011, in vigore dal 14 apr. 2011
-(RU 2011 1569).
-http://www.ezv.admin.ch/kontakt/01972/index.html?lang=it
-Nuovo testo giusta il n. I dell'O dell’UFSP del 1° giu. 2011, in vigore dal 2 giu. 2011
-(RU 2011 2359).
-
-Importazione di derrate alimentari originarie o provenienti dal Giappone
-
-2.
-3.
-
-817.026.2
-
-almeno il 20 per cento delle partite di derrate alimentari che non provengono da una delle prefetture o dalle acque costiere di cui all’articolo 3,
-almeno il 20 per cento delle partite di derrate alimentari che sono state
+2. almeno il 20 per cento delle partite di derrate alimentari che non provengono da una delle prefetture o dalle acque costiere di cui all’articolo 3,
+3. almeno il 20 per cento delle partite di derrate alimentari che sono state
 spedite da una delle prefetture di cui all’articolo 3, ma che non provengono da una di queste prefetture o dalle sue acque costiere e che
 durante il trasporto non sono state esposte a radioattività.
-
-2 L’autorità di esecuzione libera una partita soltanto se:
+2 L’autorità di esecuzione libera una partita soltanto se:15
 
 a.
 
 l’azienda del settore alimentare o un suo rappresentante ha presentato la dichiarazione debitamente firmata e vidimata; e
 
-b.
-
-dall’esame della merce risulta che il tenore dei radionuclidi iodio 131,
-cesio 134 e cesio 137 non supera i valori massimi indicati nell’articolo 2
-paragrafo 3 del regolamento di esecuzione (UE) n. 297/201112.
-
+b.16 dall’esame della merce risulta che il tenore dei radionuclidi cesio 134 e cesio 137 non supera i valori massimi indicati nell’articolo 2 paragrafo 3 del
+regolamento di esecuzione (UE) n. 961/201117.
 3 L’autorità
 
 di esecuzione libera la derrata alimentare firmando e vidimando la
@@ -187,9 +188,21 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 31 marzo 2011.
 
-12
+13
+14
+15
+16
+17
 
-Vedi nota all’art. 2 cpv. 1.
+Nuovo testo giusta il n. I dell’O dell’UFSP del 1° giu. 2011, in vigore dal 2 giu. 2011
+(RU 2011 2359).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 16 gen. 2012, in vigore dal 18 gen. 2012
+(RU 2012 455).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 16 gen. 2012, in vigore dal 18 gen. 2012
+(RU 2012 455).
+Nuovo testo giusta il n. I dell’O dell’UFSP del 16 gen. 2012, in vigore dal 18 gen. 2012
+(RU 2012 455).
+Si veda la nota all’art. 1a cpv. 1.
 
 3
 
