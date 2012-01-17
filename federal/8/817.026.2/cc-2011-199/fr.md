@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Ordonnance de l'OSAV du 30 mars 2011 sur l'importation de denrées alimentaires originaires ou en provenance du Japon"
 lang: "fr"
-version: "2011-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110716/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110716-fr-pdf-a.pdf"
+version: "2012-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20120118/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20120118-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFSP
 sur l’importation de denrées alimentaires originaires
 ou en provenance du Japon
-du 30 mars 2011 (Etat le 16 juillet 2011)
+du 30 mars 2011 (Etat le 18 janvier 2012)
 
 L’Office fédéral de la santé publique (OFSP),
 vu l’art. 68, al. 1, de l’ordonnance du 23 novembre 2005 sur les denrées alimentaires
@@ -46,7 +46,7 @@ Valeurs maximales
 1 Dans
 
 les denrées alimentaires selon l’art. 1, les valeurs maximales fixées à
-l’annexe II du Règlement d’exécution (UE) no 297/20114 ne doivent pas être dépassées.5
+l’annexe II du Règlement d’exécution (UE) no 961/20114 ne doivent pas être dépassées.5
 
 2 En cas de dépassement de ces valeurs maximales, les denrées alimentaires concer-
 
@@ -61,14 +61,12 @@ RS 916.443.106
 Introduit par le ch. I de l’O de l’OFSP du 13 avril 2011, en vigueur depuis le
 14 avril 2011 (RO 2011 1569).
 4
-Règlement d’exécution (UE) no 297/2011 de la commission du 25 mars 2011 imposant
-des conditions particulières à l’importation de denrées alimentaires et d’aliments pour
-animaux originaires ou en provenance du Japon à la suite de l’accident survenu à la
-centrale nucléaire de Fukushima, JO L 80 du 26.3.2011, p. 5; modifié en dernier lieu par
-le règlement (UE) no 657/2011, JO L 180 du 8.7.2011, p. 39.
+R d’exécution (UE) no 961/2011 de la commission du 27 sept. 2011 imposant des conditions particulières à l’importation de denrées alimentaires et d’aliments pour animaux originaires ou en provenance du Japon à la suite de l’accident survenu à la centrale nucléaire
+de Fukushima et abrogeant le R (UE) no 297/2011, JO L 252 du 28.9.2011, p. 10, modifié
+en dernier lieu par le R (CE) no 1371/2011, JO L 341 du 22.12.2011, p. 41.
 5
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 15 juillet 2011, en vigueur depuis le
-16 juillet 2011 (RO 2011 3519).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 16 janv. 2012, en vigueur depuis le
+18 janv. 2012 (RO 2012 455).
 
 1
 
@@ -81,25 +79,32 @@ Déclaration
 
 1 Les denrées alimentaires visées à l’art. 1 ne peuvent être importées en Suisse que si
 
-elles sont accompagnées d’une déclaration selon l’annexe I du Règlement d’exécution (UE) no 297/20116.7
+elles sont accompagnées d’une déclaration selon l’annexe I du Règlement d’exécution (UE) no 961/20116.7
 2 La déclaration doit être rédigée en français, en allemand, en italien ou en anglais.
-3 Elle doit être signée par un représentant habilité par les autorités japonaises compé-
+3 Elle doit être signée par un représentant habilité :
 
-tentes.
+a.
+
+par les autorités japonaises compétentes, ou
+
+b.
+
+par une instance elle-même habilitée par l’autorité compétente japonaise et
+se trouvant sous la responsabilité et la supervision de celle-ci.8
+
 4 Si
 
 la déclaration doit être accompagnée d’un rapport d’analyse selon l’art. 3,
 l’autorité au sens de l’al. 3 doit confirmer que la denrée alimentaire ne contient pas
-de niveaux des radionucléides iode-131, césium-134 et césium-137 supérieurs aux
-niveaux maximaux mentionnés à l’art. 2, al. 3, du Règlement d’exécution (UE)
-no 297/2011.
-Art. 38
+de niveaux des radionucléides césium-134 et césium-137 supérieurs aux niveaux
+maximaux mentionnés à l’art. 2, al. 3, du Règlement d’exécution (UE) no 961/2011.9
+
+Art. 310
 
 Rapport d’analyse
 
-Si la denrée alimentaire est originaire des préfectures de Fukushima, Gunma, Ibaraki, Tochigi, Miyagi, Nagano, Yamanashi, Saitama, Tokyo, Chiba, Kanagawa ou
-Shizuoka, y compris des eaux côtières de ces préfectures, un rapport d’analyse sur
-les radionucléides iode-131, césium-134 et césium-137 est à joindre à la déclaration.
+Si la denrée alimentaire est originaire des préfectures de Fukushima, Gunma, Ibaraki, Tochigi, Miyagi, Yamanashi, Saitama, Tokyo, Chiba, Kanagawa ou Shizuoka,
+y compris des eaux côtières de ces préfectures, un rapport d’analyse sur les radionucléides césium-134 et césium-137 est à joindre à la déclaration.
 Art. 4
 
 Codage du lot
@@ -111,13 +116,41 @@ d’un code d’identification.
 
 comprenant les résultats des prélèvements et des analyses ainsi que sur tous les
 documents annexes.
-Art. 59
+Art. 511
 
 Notification aux offices de douane
 
 Les lots contenant les denrées alimentaires visées à l’art. 1 doivent être notifiés à
-l’office de douane concerné10.
+l’office de douane concerné12.
+
+6
+7
+8
+9
+10
+11
+12
+
+2
+
+Cf. note de bas de page de l’art. 1a, al. 1.
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 16 janv. 2012, en vigueur depuis le
+18 janv. 2012 (RO 2012 455).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 16 janv. 2012, en vigueur depuis le
+18 janv. 2012 (RO 2012 455).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 16 janv. 2012, en vigueur depuis le
+18 janv. 2012 (RO 2012 455).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 16 janv. 2012, en vigueur depuis le
+18 janv. 2012 (RO 2012 455).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 13 avril 2011, en vigueur depuis le
+14 avril 2011 (RO 2011 1569).
+www.ezv.admin.ch/kontakt
+
+Importation de denrées alimentaires originaires ou en provenance du Japon
+
 Art. 6
+
+817.026.2
 
 Contrôles à l’importation
 
@@ -125,31 +158,10 @@ Contrôles à l’importation
 
 a.
 
-6
-7
-8
-9
-10
-
-2
-
 un contrôle systématique des documents et un contrôle d’identité;
 
-Cf. note de bas de page de l’art. 1a.
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 13 avril 2011, en vigueur depuis le
-14 avril 2011 (RO 2011 1569).
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 15 juillet 2011, en vigueur depuis le
-16 juillet 2011 (RO 2011 1295).
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 13 avril 2011, en vigueur depuis le
-14 avril 2011 (RO 2011 1569).
-http://www.ezv.admin.ch/kontakt/01972/index.html?lang=fr
-
-Importation de denrées alimentaires originaires ou en provenance du Japon
-
-817.026.2
-
-b. 11 un contrôle physique, y compris des analyses de laboratoire visant à détecter
-la présence d’iode-131, de césium-134 et de césium-137, en particulier:
+b.13 un contrôle physique, y compris des analyses de laboratoire visant à détecter
+la présence de césium-134 et de césium-137, en particulier:14
 1. sur au moins 10 % des lots de denrées alimentaires originaires des préfectures et des eaux côtières visées à l’art. 3,
 2. sur au moins 20 % des lots de denrées alimentaires qui ne sont pas originaires de l’une des préfectures ou des eaux côtières visées à l’art. 3,
 3. sur au moins 20 % des lots de denrées alimentaires qui ont été expédiés
@@ -162,12 +174,9 @@ a.
 
 si l’exploitant du secteur des denrées alimentaires ou son représentant a présenté à l’autorité d’exécution la déclaration dûment signée et visée, et
 
-b.
-
-si le contrôle physique a révélé que la denrée alimentaire ne contenait pas de
-niveaux des radionucléides iode-131, césium-134 et césium-137 supérieurs
-aux niveaux maximaux mentionnés à l’art. 2, al. 3, du Règlement d’exécution (UE) no 297/201112.
-
+b.15 si le contrôle physique a révélé que la denrée alimentaire ne contenait pas de
+niveaux des radionucléides césium-134 et césium-137 supérieurs aux niveaux maximaux mentionnés à l’art. 2, al. 3, du Règlement d’exécution (UE)
+no 297/201116.
 3 L’autorité d’exécution libère la denrée alimentaire avec la déclaration dûment
 
 signée et visée.
@@ -183,12 +192,18 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 31 mars 2011.
 
-11
-12
+13
+14
+15
+16
 
 Nouvelle teneur selon le ch. I de l’O de l’OFSP du 1er juin 2011, en vigueur depuis le
 2 juin 2011 (RO 2011 2359).
-Cf. note de bas de page de l’art. 2, al. 1.
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 16 janv. 2012, en vigueur depuis le 18
+janv. 2012 (RO 2012 455).
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 16 janv. 2012, en vigueur depuis le 18
+janv. 2012 (RO 2012 455).
+Cf. note de bas de page de l’art. 1a, al. 1.
 
 3
 
