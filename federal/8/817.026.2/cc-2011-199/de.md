@@ -4,8 +4,8 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Verordnung des BLV vom 30. März 2011 über die Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan"
 lang: "de"
-version: "2011-07-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20110716/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20110716-de-pdf-a.pdf"
+version: "2012-01-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20120118/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20120118-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ mit Ursprung oder Herkunft Japan
 
 817.026.2
 
-vom 30. März 2011 (Stand am 16. Juli 2011)
+vom 30. März 2011 (Stand am 18. Januar 2012)
 
 Das Bundesamt für Gesundheit (BAG),
 gestützt auf Artikel 68 Absatz 1 der Lebensmittel- und
@@ -48,7 +48,7 @@ Höchstwerte
 1 Lebensmittel
 
 nach Artikel 1 dürfen die in Anhang II der Verordnung (EU)
-Nr. 297/20114 genannten Höchstwerte nicht überschreiten.5
+Nr. 961/20114 genannten Höchstwerte nicht überschreiten.5
 
 2 Überschreiten sie die Höchstwerte, so dürfen sie nicht in Verkehr gebracht werden.
 
@@ -61,14 +61,14 @@ SR 916.443.106
 Eingefügt durch Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. April 2011
 (AS 2011 1569).
 4
-Verordnung (EU) Nr. 297/2011 der Kommission vom 25. März 2011 zum Erlass von
+Verordnung (EU) Nr. 961/2011 der Kommission vom 27. Sept. 2011 zum Erlass von
 Sondervorschriften für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
-Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima, ABl. L 80 vom
-26.3.2011, S. 5; zuletzt geändert durch Verordnung (EU) Nr. 657/2011, ABl. L 180 vom
-8.7.2011, S. 39.
+Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
+der Verordnung (EU) 297/2011, ABl. L 252 vom 28.9.2011, S. 10, zuletzt geändert durch
+Verordnung (EU) Nr. 1371/2011, ABl. L 341 vom 22.12.2011, S. 41.
 5
-Fassung gemäss Ziff. I der V des BAG vom 15. Juli 2011, in Kraft seit 16. Juli 2011
-(AS 2011 3519).
+Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
+(AS 2012 455).
 
 1
 
@@ -81,30 +81,35 @@ Erklärung
 
 1 Ein Lebensmittel nach Artikel 1 darf nur in die Schweiz eingeführt werden, wenn
 
-es von einer Erklärung nach Anhang I der Verordnung (EU) Nr. 297/20116 begleitet
+es von einer Erklärung nach Anhang I der Verordnung (EU) Nr. 961/20116 begleitet
 wird.7
 2 Die Erklärung muss auf Deutsch, Französisch, Italienisch oder Englisch abgefasst
 
 sein.
-3 Sie
+3 Sie muss unterzeichnet sein von einer bevollmächtigten Vertreterin oder einem
 
-muss von einer bevollmächtigten Vertreterin oder einem bevollmächtigten
-Vertreter der zuständigen japanischen Behörden unterzeichnet sein.
+bevollmächtigten Vertreter:
+a.
 
-4 Ist der Erklärung ein Analysebericht nach Artikel 3 beizulegen, so muss die Be-
+der zuständigen japanischen Behörde; oder
 
-hörde nach Absatz 3 bestätigen, dass der Gehalt an den Radionukliden Iod-131,
+b.
+
+einer Stelle, die von der zuständigen japanischen Behörde bevollmächtigt ist
+und unter der Aufsicht und Kontrolle dieser Behörde steht.8
+
+4 Ist der Erklärung ein Analysebericht nach Artikel 3 beizulegen, so muss eine nach
+
+Absatz 3 bevollmächtigte Person bestätigen, dass der Gehalt an den Radionukliden
 Caesium-134 und Caesium-137 die in Artikel 2 Absatz 3 der Verordnung (EU)
-Nr. 297/2011 genannten Höchstwerte nicht überschreitet.
-Art. 38
+Nr. 961/2011 genannten Höchstwerte nicht überschreitet.9
+Art. 310
 
 Analysebericht
 
 Stammt das Lebensmittel aus den Präfekturen Fukushima, Gunma, Ibaraki, Tochigi,
-Miyagi, Nagano, Yamanashi, Saitama, Tokio, Chiba, Kanagawa oder Shizuoka,
-einschliesslich der Küstengewässer dieser Präfekturen, so ist der Erklärung ein
-Analysebericht über die Radionukliden Iod-131, Caesium-134 und Caesium-137
-beizufügen.
+Miyagi, Yamanashi, Saitama, Tokio, Chiba, Kanagawa oder Shizuoka, einschliesslich der Küstengewässer dieser Präfekturen, so ist der Erklärung ein Analysebericht
+über die Radionukliden Caesium-134 und Caesium-137 beizufügen.
 Art. 4
 
 Codierung der Sendung
@@ -115,12 +120,6 @@ Code gekennzeichnet sein.
 2 Der Code ist auf die Erklärung, gegebenenfalls auf den zusammenfassenden Be-
 
 richt mit den Ergebnissen der Probenahme und der Analyse sowie auf alle Begleitpapiere zu übertragen.
-Art. 59
-
-Anmeldung bei den Zollämtern
-
-Sendungen mit Lebensmitteln nach Artikel 1 müssen dem betroffenen Zollamt10
-angemeldet werden.
 
 6
 7
@@ -130,20 +129,27 @@ angemeldet werden.
 
 2
 
-Siehe Fussnote zu Art. 1a.
-Fassung gemäss Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. April 2011
-(AS 2011 1569).
-Fassung gemäss Ziff. I der V des BAG vom 15. Juli 2011, in Kraft seit 16. Juli 2011
-(AS 2011 3519).
-Fassung gemäss Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. April 2011
-(AS 2011 1569).
-http://www.ezv.admin.ch/kontakt/01972/index.html?lang=de
+Siehe Fussnote zu Art. 1a Abs. 1.
+Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
+(AS 2012 455).
+Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
+(AS 2012 455).
+Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
+(AS 2012 455).
+Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
+(AS 2012 455).
 
 Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan
 
-Art. 6
+Art. 511
 
 817.026.2
+
+Anmeldung bei den Zollämtern
+
+Sendungen mit Lebensmitteln nach Artikel 1 müssen dem betroffenen Zollamt12
+angemeldet werden.
+Art. 6
 
 Kontrolltätigkeiten bei der Einfuhr
 
@@ -153,8 +159,8 @@ a.
 
 eine systematische Dokumentenprüfung und eine Nämlichkeitskontrolle;
 
-b.11 Warenuntersuchungen, einschliesslich Laboranalysen zum Nachweis von
-Iod-131, Caesium-134 und Caesium-137, und zwar:
+b.13 Warenuntersuchungen, einschliesslich Laboranalysen zum Nachweis von
+Caesium-134 und Caesium-137, und zwar:14
 1. bei mindestens 10 Prozent der Sendungen von Lebensmitteln aus den
 Präfekturen und Küstengewässern nach Artikel 3,
 2. bei mindestens 20 Prozent der Sendungen von Lebensmitteln, die nicht
@@ -172,11 +178,9 @@ das Lebensmittelunternehmen oder sein Vertreter der Vollzugsbehörde die
 ordnungsgemäss unterschriebene und gestempelte Erklärung vorgelegt hat;
 und
 
-b.
-
-die Warenuntersuchung ergeben hat, dass der Gehalt an den Radionukliden
-Iod-131, Caesium-134 und Caesium-137 die in Artikel 2 Absatz 3 der Verordnung (EU) Nr. 297/201112 genannten Höchstwerte nicht überschreitet.
-
+b.15 die Warenuntersuchung ergeben hat, dass der Gehalt an den Radionukliden
+Caesium-134 und Caesium-137 die in Artikel 2 Absatz 3 der Verordnung
+(EU) Nr. 961/201116 genannten Höchstwerte nicht überschreitet.
 3 Die Vollzugsbehörde gibt das Lebensmittel mit Unterzeichnung und Stempelung
 
 der Erklärung frei.
@@ -186,23 +190,34 @@ Gebühren
 
 Die Gebühren für die Warenuntersuchungen richten sich nach den Artikeln 71–73
 LGV.
+
+11
+12
+13
+14
+15
+16
+
+Fassung gemäss Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. April 2011
+(AS 2011 1569).
+www.ezv.admin.ch/kontakt/
+Fassung gemäss Ziff. I der V des BAG vom 1. Juni 2011, in Kraft seit 2. Juni 2011
+(AS 2011 2359).
+Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
+(AS 2012 455).
+Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
+(AS 2012 455).
+Siehe Fussnote zu Art. 1a Abs. 1.
+
+3
+
+817.026.2
 Art. 8
+
+Lebensmittel und Gebrauchsgegenstände
 
 Inkrafttreten
 
 Diese Verordnung tritt am 31. März 2011 in Kraft.
 
-11
-12
-
-Fassung gemäss Ziff. I der V des BAG vom 1. Juni 2011, in Kraft seit 2. Juni 2011
-(AS 2011 2359).
-Siehe Fussnote zu Art. 2 Abs. 1.
-
-3
-
-817.026.2
-
 4
-
-Lebensmittel und Gebrauchsgegenstände
