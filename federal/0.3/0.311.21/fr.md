@@ -4,8 +4,8 @@ sr: "0.311.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/629"
 title: "Convention du 17 décembre 1997 sur la lutte contre la corruption d'agents publics étrangers dans les transactions commerciales internationales (avec annexe)"
 lang: "fr"
-version: "2009-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20090430/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20090430-fr-pdf-a.pdf"
+version: "2012-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20120119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20120119-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 9 décembre 19991
 Instrument de ratification déposé par la Suisse le 31 mai 2000
 Entrée en vigueur pour la Suisse le 30 juillet 2000
 
-(Etat le 30 avril 2009)
+(Etat le 19 janvier 2012)
 
 Préambule
 Les Parties,
@@ -104,7 +104,7 @@ agent public étranger.
 2
 
 Lutte contre la corruption d’agents publics étrangers dans
-les transactions commerciales internationales – Conv.
+les transactions commerciales internationales. Conv.
 
 Art. 3
 
@@ -200,7 +200,7 @@ le cadre de la présente Convention en invoquant le secret bancaire.
 4
 
 Lutte contre la corruption d’agents publics étrangers dans
-les transactions commerciales internationales – Conv.
+les transactions commerciales internationales. Conv.
 
 Art. 10
 
@@ -298,7 +298,7 @@ l’adoption de la modification.
 6
 
 Lutte contre la corruption d’agents publics étrangers dans
-les transactions commerciales internationales – Conv.
+les transactions commerciales internationales. Conv.
 
 Art. 17
 
@@ -463,7 +463,7 @@ Source:
 OCDE, (1) FMI
 
 Lutte contre la corruption d’agents publics étrangers dans
-les transactions commerciales internationales – Conv.
+les transactions commerciales internationales. Conv.
 
 0.311.21
 
@@ -482,7 +482,7 @@ pays.
 
 Répression de certains délits
 
-Champ d’application le 30 avril 20092
+Champ d’application le 19 janvier 20122
 Etats parties
 
 Ratification
@@ -509,6 +509,7 @@ Grèce
 Hongrie
 Irlande
 Islande
+Israël
 Italie
 Japon
 Luxembourg
@@ -545,6 +546,7 @@ Suède
 4 décembre
 22 septembre
 17 août
+11 mars
 15 décembre
 13 octobre
 21 mars
@@ -587,6 +589,7 @@ Entrée en vigueur
 1998
 2003
 1998
+2009 A
 2000
 1998
 2001
@@ -623,6 +626,7 @@ Entrée en vigueur
 15 février
 21 novembre
 15 février
+10 mai
 13 février
 15 février
 20 mai
@@ -659,6 +663,7 @@ Entrée en vigueur
 1999
 2003
 1999
+2009
 2001
 1999
 2001
@@ -674,13 +679,14 @@ Entrée en vigueur
 2001
 1999
 
+RO 2003 4252, 2009 2653 et 2012 623.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.311.21
 
 Lutte contre la corruption d’agents publics étrangers dans
-les transactions commerciales internationales – Conv.
+les transactions commerciales internationales. Conv.
 
 Etats parties
 
@@ -707,7 +713,7 @@ Entrée en vigueur
 Les réserves et déclarations, à l’exception de celle de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
 de l’Organisation de coopération et de développement économiques (OCDE):
-http://www.oecd.org ou obtenus à la Direction du droit international public (DDIP),
+www.oecd.org ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
 Déclaration
