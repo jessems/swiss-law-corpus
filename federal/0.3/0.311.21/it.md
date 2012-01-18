@@ -4,8 +4,8 @@ sr: "0.311.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/629"
 title: "Convenzione del 17 dicembre 1997 sulla lotta alla corruzione di pubblici ufficiali stranieri nelle operazioni economiche internazionali (con all.)"
 lang: "it"
-version: "2009-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20090430/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20090430-it-pdf-a.pdf"
+version: "2012-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20120119/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20120119-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 9 dicembre 19992
 Ratificata con strumenti depositati dalla Svizzera il 31 maggio 2000
 Entrata in vigore per la Svizzera il 30 luglio 2000
 
-(Stato 30 aprile 2009)
+(Stato 19 gennaio 2012)
 
 Preambolo
 Le Parti,
@@ -489,7 +489,7 @@ esportazioni di detti 10 Stati, necessario all’entrata in vigore della present
 
 Repressione di taluni reati
 
-Campo di applicazione il 30 aprile 20093
+Campo di applicazione il 19 gennaio 20123
 Stati partecipanti
 
 Ratifica
@@ -514,6 +514,7 @@ Giappone
 Grecia
 Irlanda
 Islanda
+Israele
 Italia
 Lussemburgo
 Messico
@@ -550,6 +551,7 @@ Svizzera*
 5 febbraio
 22 settembre
 17 agosto
+11 marzo
 15 dicembre
 21 marzo
 27 maggio
@@ -592,6 +594,7 @@ Entrata in vigore
 1999
 2003
 1998
+2009 A
 2000
 2001
 1999
@@ -628,6 +631,7 @@ Entrata in vigore
 6 aprile
 21 novembre
 15 febbraio
+10 maggio
 13 febbraio
 20 maggio
 26 luglio
@@ -645,8 +649,9 @@ Entrata in vigore
 7 agosto
 30 luglio
 
+RU 2003 4252, 2009 2653 e 2012 623.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2001
 1999
@@ -667,6 +672,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1999
 2003
 1999
+2009
 2001
 2001
 1999
