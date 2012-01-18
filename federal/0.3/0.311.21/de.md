@@ -4,8 +4,8 @@ sr: "0.311.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/629"
 title: "Übereinkommen vom 17. Dezember 1997 über die Bekämpfung der Bestechung ausländischer Amtsträger im internationalen Geschäftsverkehr (mit Anhang)"
 lang: "de"
-version: "2009-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20090430/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20090430-de-pdf-a.pdf"
+version: "2012-01-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/629/20120119/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-629-20120119-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. Dezember 19992
 Ratifikationsurkunde von der Schweiz hinterlegt am 31. Mai 2000
 In Kraft getreten für die Schweiz am 30. Juli 2000
 
-(Stand am 30. April 2009)
+(Stand am 19. Januar 2012)
 
 Präambel
 Die Vertragsparteien
@@ -59,8 +59,7 @@ Art. 1 des BB vom 9. Dez. 1999 (AS 2003 4241).
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
 in Anerkennung der Rolle, welche die Regierungen spielen, um der Forderung von
-Bestechungsgeldern von Einzelpersonen und Unternehmen im internationalen
-Geschäftsverkehr vorzubeugen,
+Bestechungsgeldern von Einzelpersonen und Unternehmen im internationalen Geschäftsverkehr vorzubeugen,
 in der Erkenntnis, dass Fortschritte in diesem Bereich nicht nur Anstrengungen auf
 nationaler Ebene, sondern auch multilaterale Zusammenarbeit, Überwachung und
 Folgemassnahmen erfordern,
@@ -104,7 +103,7 @@ Stellung des Amtsträgers innerhalb oder ausserhalb eines ihm übertragenen
 Zuständigkeitsbereichs.
 
 Bekämpfung der Bestechung ausländischer
-Amtsträger im internationalen Geschäftsverkehr – Übereink.
+Amtsträger im internationalen Geschäftsverkehr. Übereink.
 
 Art. 2
 
@@ -125,8 +124,7 @@ Anwendung kommen, und schliessen bei natürlichen Personen Freiheitsentzug in
 einem Mass ein, das wirksame Rechtshilfe und Auslieferung ermöglicht.
 2. Sind nach der Rechtsordnung einer Vertragspartei juristische Personen nicht
 strafrechtlich zur Verantwortung zu ziehen, so stellt diese Vertragspartei sicher, dass
-juristische Personen wegen Bestechung ausländischer Amtsträger wirksamen,
-angemessenen und abschreckenden nichtstrafrechtlichen Sanktionen einschliesslich
+juristische Personen wegen Bestechung ausländischer Amtsträger wirksamen, angemessenen und abschreckenden nichtstrafrechtlichen Sanktionen einschliesslich
 Geldsanktionen unterliegen.
 3. Jede Vertragspartei trifft die erforderlichen Massnahmen, um vorzusehen, dass
 das Bestechungsgeld und die Erträge aus der Bestechung eines ausländischen Amtsträgers oder Vermögenswerte, deren Wert diesen Erträgen entspricht, der Beschlagnahme und Einziehung unterliegen oder dass Geldsanktionen mit vergleichbarer
@@ -173,8 +171,7 @@ Art. 7
 Geldwäscherei
 
 Jede Vertragspartei, welche die Bestechung ihrer eigenen Amtsträger zu einer Vortat
-für die Anwendung ihrer Rechtsvorschriften in Bezug auf die Geldwäscherei
-gemacht hat, verfährt nach den gleichen Bedingungen in Bezug auf die Bestechung
+für die Anwendung ihrer Rechtsvorschriften in Bezug auf die Geldwäscherei gemacht hat, verfährt nach den gleichen Bedingungen in Bezug auf die Bestechung
 eines ausländischen Amtsträgers, ungeachtet des Ortes, an welchem die Bestechung
 stattgefunden hat.
 Art. 8
@@ -202,7 +199,7 @@ einer Vertragspartei in Bezug auf Straftaten, die unter dieses Übereinkommen fa
 eingeleitet wurden, sowie in nichtstrafrechtlichen Verfahren, die unter dieses Übereinkommen fallen und von einer Vertragspartei gegen eine juristische Person einge4
 
 Bekämpfung der Bestechung ausländischer
-Amtsträger im internationalen Geschäftsverkehr – Übereink.
+Amtsträger im internationalen Geschäftsverkehr. Übereink.
 
 0.311.21
 
@@ -250,8 +247,7 @@ Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Überwachung und Folgemassnahmen
 
-Die Vertragsparteien arbeiten bei der Durchführung eines Programms systematischer Folgemassnahmen zur Überwachung und Förderung der vollständigen
-Anwendung dieses Übereinkommens zusammen. Soweit die Vertragsparteien nicht
+Die Vertragsparteien arbeiten bei der Durchführung eines Programms systematischer Folgemassnahmen zur Überwachung und Förderung der vollständigen Anwendung dieses Übereinkommens zusammen. Soweit die Vertragsparteien nicht
 einvernehmlich etwas anderes beschliessen, geschieht dies im Rahmen der Arbeitsgruppe der OECD für Bestechungsfragen im internationalen Geschäftsverkehr und
 entsprechend ihrem Mandat oder im Rahmen und entsprechend dem Mandat eines
 ihre Aufgaben übernehmenden Nachfolgeorgans; die Vertragsparteien tragen die
@@ -292,7 +288,7 @@ Tag nach dem Tag in Kraft, an dem derartige Erklärungen von mindestens zwei
 6
 
 Bekämpfung der Bestechung ausländischer
-Amtsträger im internationalen Geschäftsverkehr – Übereink.
+Amtsträger im internationalen Geschäftsverkehr. Übereink.
 
 0.311.21
 
@@ -470,7 +466,7 @@ OECD, (1) IWF
 100 %
 
 Bekämpfung der Bestechung ausländischer
-Amtsträger im internationalen Geschäftsverkehr – Übereink.
+Amtsträger im internationalen Geschäftsverkehr. Übereink.
 
 0.311.21
 
@@ -487,7 +483,7 @@ Länder werden auf die für das Inkrafttreten nach dieser Bestimmung erforderlic
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 30. April 20093
+Geltungsbereich am 19. Januar 20123
 Vertragsstaaten
 
 Ratifikation
@@ -509,6 +505,7 @@ Frankreich*
 Griechenland
 Irland
 Island
+Israel
 Italien
 Japan
 Kanada
@@ -553,6 +550,8 @@ Ungarn
 22. September 2003
 17. August
 1998
+11. März
+2009 B
 15. Dezember 2000
 13. Oktober
 1998
@@ -611,6 +610,8 @@ Ungarn
 21. November 2003
 15. Februar
 1999
+10. Mai
+2009
 13. Februar
 2001
 15. Februar
@@ -654,13 +655,12 @@ Ungarn
 
 10
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2003 4252, 2009 2653 und 2012 623. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.311.21
 
 Bekämpfung der Bestechung ausländischer
-Amtsträger im internationalen Geschäftsverkehr – Übereink.
+Amtsträger im internationalen Geschäftsverkehr. Übereink.
 
 Vertragsstaaten
 
