@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Übereinkommen vom 28. Januar 1981 zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten"
 lang: "de"
-version: "2009-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20090527/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20090527-de-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20120125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20120125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Juni 19972
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Oktober 1997
 Für die Schweiz in Kraft getreten am 1. Februar 1998
 
-(Stand am 27. Mai 2009)
+(Stand am 25. Januar 2012)
 
 Präambel
 Die Mitgliederstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
@@ -587,7 +587,7 @@ Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats über
 
 Datenschutz
 
-Geltungsbereich am 27. Mai 20093
+Geltungsbereich am 25. Januar 20123
 Vertragsstaaten
 
 Ratifikation
@@ -596,6 +596,7 @@ Inkrafttreten
 
 Albanien*
 Andorra*
+Aserbaidschan*
 Belgien*
 Bosnien und Herzegowina
 Bulgarien
@@ -620,6 +621,8 @@ Moldau*
 Monaco*
 Montenegro*
 Niederlande* b
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Norwegen*
 Österreich*
 Polen
@@ -631,13 +634,13 @@ Serbien*
 Slowakei*
 Slowenien*
 Spanien*
-Tschechische Republik*
-Ungarn*
 
 14. Februar
 2005
 6. Mai
 2008
+3. Mai
+2010
 28. Mai
 1993
 31. März
@@ -681,32 +684,11 @@ Ungarn*
 2006 N
 24. August
 1993
-20. Februar
-1984
-30. März
-1988
-23. Mai
-2002
-2. September 1993
-27. Februar
-2002
-29. September 1982
-2. Oktober
-1997
-6. September 2005
-13. September 2000
-27. Mai
-1994
-31. Januar
-1984
-9. Juli
-2001
-8. Oktober
-1997
 
 1. Juni
 2005
 1. September 2008
+1. September 2010
 1. September 1993
 1. Juli
 2006
@@ -750,6 +732,30 @@ Ungarn*
 6. Juni
 2006
 1. Dezember 1993
+
+10. Oktober
+2010
+20. Februar
+1984
+30. März
+1988
+23. Mai
+2002
+2. September 1993
+27. Februar
+2002
+29. September 1982
+2. Oktober
+1997
+6. September 2005
+13. September 2000
+27. Mai
+1994
+31. Januar
+1984
+
+10. Oktober
+2010
 1. Oktober
 1985
 1. Juli
@@ -770,50 +776,55 @@ Ungarn*
 1. September 1994
 1. Oktober
 1985
-1. November 2001
-1. Februar
-1998
 
 3
 
 12
 
+AS 2002 2858, 2004 4133, 2006 2115, 2009 3193 und 2012 617.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten
+
+0.235.1
 
 Vertragsstaaten
 
 Ratifikation
 
+Inkrafttreten
+
+Tschechische Republik*
+Ukraine
+Ungarn*
 Vereinigtes Königreich*
 Guernsey
 Insel Man*
 Jersey
 Zypern*
 
+9. Juli
+2001
+30. September 2011
+8. Oktober
+1997
 26. August
+1987
 26. August
+1987
 21. Januar
-26. August
-21. Februar
-
-*
-
-a
-b
-
-0.235.1
-
-Inkrafttreten
-
-1987
-1987
 1993
+26. August
 1987
+21. Februar
 2002
 
+1. November 2001
+1. Januar
+2011
+1. Februar
+1998
 1. Dezember 1987
 1. Dezember 1987
 1. Mai
@@ -822,9 +833,14 @@ Inkrafttreten
 1. Juni
 2002
 
+*
+
+a
+b
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. findet keine Anwendung auf die Färöer und Grönland.
 Für das Königreich in Europa.

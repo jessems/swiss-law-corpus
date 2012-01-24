@@ -4,8 +4,8 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Convenzione del 28 gennaio 1981 per la protezione delle persone in relazione all'elaborazione automatica dei dati a carattere personale"
 lang: "it"
-version: "2009-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20090527/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20090527-it-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20120125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20120125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 5 giugno 19972
 Strumenti di ratifica depositati dalla Svizzera il 2 ottobre 1997
 Entrata in vigore per la Svizzera il 1° febbraio 1998
 
-(Stato 27 maggio 2009)
+(Stato 25 gennaio 2012)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -623,7 +623,7 @@ Stato invitato ad aderire alla presente Convenzione.
 
 Protezione dei dati
 
-Campo d'applicazione il 27 maggio 20093
+Campo d'applicazione il 25 gennaio 20123
 Stati partecipanti
 
 Ratifica
@@ -633,6 +633,7 @@ successione (S)
 Albania*
 Andorra*
 Austria*
+Azerbaigian*
 Belgio*
 Bosnia e Erzegovina
 Bulgaria
@@ -660,19 +661,19 @@ Monaco*
 Montenegro*
 Norvegia*
 Paesi Bassib *
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Polonia
 Portogallo*
 Regno Unito*
 Guernesey
 Isola di Man*
 Jersey
-Romania*
-Serbia*
-Slovacchia*
 
 14 febbraio
 6 maggio
 30 marzo
+3 maggio
 28 maggio
 31 marzo
 18 settembre
@@ -700,25 +701,11 @@ Slovacchia*
 6 giugno
 20 febbraio
 24 agosto
-23 maggio
-2 settembre
-26 agosto
-26 agosto
-21 gennaio
-26 agosto
-27 febbraio
-6 settembre
-13 settembre
-
-3
-
-12
-
-Entrata in vigore
 
 2005
 2008
 1988
+2010
 1993
 2006
 2002
@@ -746,21 +733,13 @@ Entrata in vigore
 2006 S
 1984
 1993
-2002
-1993
-1987
-1987
-1993
-1987
-2002
-2005
-2000
 
 1° giugno
 2005
 1° settembre 2008
 1° luglio
 1988
+1° settembre 2010
 1° settembre 1993
 1° luglio
 2006
@@ -807,20 +786,48 @@ Entrata in vigore
 1° ottobre
 1985
 1° dicembre 1993
-1° settembre 2002
-1° gennaio 1994
-1° dicembre 1987
-1° dicembre 1987
-1° maggio
-1993
-1° dicembre 1987
-1° giugno
-2002
-1° gennaio 2006
-1° gennaio 2001
 
+10 ottobre
+23 maggio
+2 settembre
+26 agosto
+26 agosto
+21 gennaio
+26 agosto
+
+2010
+2002
+1993
+1987
+1987
+1993
+1987
+
+10 ottobre
+1° settembre
+1° gennaio
+1° dicembre
+1° dicembre
+1° maggio
+1° dicembre
+
+3
+
+12
+
+Entrata in vigore
+
+2010
+2002
+1994
+1987
+1987
+1993
+1987
+
+RU 2002 2858, 2004 4133, 2006 2115, 2009 3193 e 2012 617.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 0.235.1
 
@@ -833,43 +840,63 @@ Ratifica
 Dichiarazione di
 successione (S)
 
+Romania*
+Serbia*
+Slovacchia*
 Slovenia*
 Spagna*
 Svezia*
 Svizzera*
+Ucraina
 Ungheria*
 
+27 febbraio
+6 settembre
+13 settembre
 27 maggio
 31 gennaio
 29 settembre
 2 ottobre
+30 settembre
 8 ottobre
 
 Entrata in vigore
 
+2002
+2005
+2000
 1994
 1984
 1982
 1997
+2011
 1997
 
+1° giugno
+1° gennaio
+1° gennaio
 1° settembre
 1° ottobre
 1° ottobre
 1° febbraio
+1° gennaio
 1° febbraio
 
+2002
+2006
+2001
 1994
 1985
 1985
 1998
+2011
 1998
 
 *
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il
+testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa:
 http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a La Conv. non s’applica né alle isole Féroé, né alla Groenlandia.
