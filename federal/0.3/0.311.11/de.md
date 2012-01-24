@@ -4,8 +4,8 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Übereinkommen vom 9. Dezember 1948 über die Verhütung und Bestrafung des Völkermordes"
 lang: "de"
-version: "2009-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20090415/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20090415-de-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20120125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20120125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 9. März 20002
 Schweizerische Ratifikationsurkunde hinterlegt am 7. September 2000
 Für die Schweiz in Kraft getreten am 6. Dezember 2000
 
-(Stand am 15. April 2009)
+(Stand am 25. Januar 2012)
 
 Die Vertragsparteien,
 Nach Erwägung der Erklärung, die von der Generalversammlung der Vereinten
@@ -234,13 +234,12 @@ Vereinten Nationen registriert.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 15. April 20094
+Geltungsbereich am 25. Januar 20124
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -273,7 +272,7 @@ China* **
 Hongkongb
 Macauc
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark**
 Deutschland
 Ecuador**
@@ -282,7 +281,6 @@ Estland**
 Fidschi
 Finnland**
 Frankreich
-Gabun
 
 22. März
 1956 B
@@ -350,8 +348,6 @@ Gabun
 18. Dezember 1959 B
 14. Oktober
 1950
-21. Januar
-1983 B
 
 20. Juni
 1956
@@ -417,15 +413,14 @@ Gabun
 1959
 12. Januar
 1951
-21. April
-1983
 
 4
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2002 2611, 2006 1853, 2009 2545 und 2012 621.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.311.11
 
@@ -435,11 +430,11 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Gabun
 Gambia
 Georgien
 Ghana
@@ -460,6 +455,7 @@ Jemen*
 Jordanien
 Kambodscha
 Kanada
+Kap Verde
 Kasachstan
 Kirgisistan
 Kolumbien
@@ -481,9 +477,9 @@ Litauen
 Luxemburg
 Malaysia*
 Malediven
-Mali
-Marokko*
 
+21. Januar
+1983 B
 29. Dezember 1978 B
 11. Oktober
 1993 B
@@ -518,6 +514,8 @@ Marokko*
 14. Oktober
 1950 B
 3. September 1952
+10. Oktober
+2011 B
 26. August
 1998 B
 5. September 1997 B
@@ -554,11 +552,9 @@ Marokko*
 20. Dezember 1994 B
 24. April
 1984 B
-16. Juli
-1974 B
-24. Januar
-1958 B
 
+21. April
+1983
 29. März
 1979
 9. Januar
@@ -592,6 +588,8 @@ Marokko*
 12. Januar
 1951
 2. Dezember 1952
+8. Januar
+2012
 24. November 1998
 4. Dezember 1997
 25. Januar
@@ -631,10 +629,6 @@ Marokko*
 1995
 23. Juli
 1984
-14. Oktober
-1974
-24. April
-1958
 
 7
 
@@ -646,11 +640,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mali
+Marokko*
 Mazedonien
 Mexiko**
 Moldau
@@ -664,6 +659,7 @@ Nepal
 Neuseeland
 Nicaragua
 Niederlande**
+Nigeria
 Norwegen**
 Österreich
 Pakistan
@@ -677,7 +673,6 @@ Portugal*
 Ruanda
 Rumänien*
 Russland*
-St. Vincent und die Grenadinen
 Saudi-Arabien
 Schweden**
 Schweiz
@@ -686,15 +681,17 @@ Serbien*
 Seychellen
 Simbabwe
 Singapur*
-Slowakei*
+Slowakei
 Slowenien
-Spanien* **
-Sri Lanka*
+Spanien**
+Sri Lanka**
+St. Vincent und die Grenadinen
 Südafrika
-Sudan
-Syrien
-Taiwan (Chinesisches Taipeh)
 
+16. Juli
+1974 B
+24. Januar
+1958 B
 18. Januar
 1994 N
 22. Juli
@@ -719,6 +716,8 @@ Taiwan (Chinesisches Taipeh)
 1952 B
 20. Juni
 1966 B
+27. Juli
+2009 B
 22. Juli
 1949
 19. März
@@ -743,7 +742,6 @@ Taiwan (Chinesisches Taipeh)
 2. November 1950 B
 3. Mai
 1954
-9. November 1981 B
 13. Juli
 1950 B
 27. Mai
@@ -766,14 +764,13 @@ Taiwan (Chinesisches Taipeh)
 13. September 1968 B
 12. Oktober
 1950 B
+9. November 1981 B
 10. Dezember 1998 B
-13. Oktober
-2003 B
-25. Juni
-1955 B
-19. Juli
-1951
 
+14. Oktober
+1974
+24. April
+1958
 17. November 1991
 20. Oktober
 1952
@@ -798,6 +795,8 @@ Taiwan (Chinesisches Taipeh)
 28. April
 1952
 18. September 1966
+25. Oktober
+2009
 12. Januar
 1951
 17. Juni
@@ -824,8 +823,6 @@ Taiwan (Chinesisches Taipeh)
 1951
 1. August
 1954
-7. Februar
-1982
 12. Januar
 1951
 25. August
@@ -846,13 +843,10 @@ Taiwan (Chinesisches Taipeh)
 12. Dezember 1968
 12. Januar
 1951
+7. Februar
+1982
 10. März
 1999
-11. Januar
-2004
-23. September 1955
-17. Oktober
-1951
 
 8
 
@@ -864,16 +858,18 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sudan
+Syrien
+Taiwan (Chinesisches Taipeh)
 Tansania
 Togo
 Tonga
 Trinidad und Tobago
-Tschechische Republik*
+Tschechische Republik
 Tunesien
 Türkei
 Uganda
@@ -884,10 +880,16 @@ Usbekistan
 Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten*
-Vereinigtes Königreich**
+Vereinigtes Königreich* **
 Vietnam*
 Zypern**
 
+13. Oktober
+2003 B
+25. Juni
+1955 B
+19. Juli
+1951
 5. April
 1984 B
 24. Mai
@@ -918,6 +920,11 @@ Zypern**
 29. März
 1982 B
 
+11. Januar
+2004
+23. September 1955
+17. Oktober
+1951
 4. Juli
 1984
 22. August
@@ -958,14 +965,15 @@ Zypern**
 
 a
 b
+
 c
 
 Vorbehalte und Erklärungen.
 Einwendungen.
-Die Vorbehalte, Erklärungen und Eînwendungen werden in der AS nicht veröffentlicht.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Dieses Übereink.gilt für die Gebiete.
 Auf Grund einer Erklärung der Volksrepublik China vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong
 anwendbar.
