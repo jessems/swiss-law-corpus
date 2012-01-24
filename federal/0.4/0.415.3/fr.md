@@ -4,8 +4,8 @@ sr: "0.415.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749"
 title: "Convention européenne du 19 août 1985 sur la violence et les débordements de spectateurs lors de manifestations sportives et notamment de matches de football"
 lang: "fr"
-version: "2004-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20040809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20040809-fr-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20120125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20120125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,30 +22,31 @@ Approuvée par l’Assemblée fédérale le 21 juin 19901
 Instrument de ratification déposé par la Suisse le 24 septembre 1990
 Entrée en vigueur pour la Suisse le 1er novembre 1990
 
-(Etat le 1er mars 2005)
+(Etat le 25 janvier 2012)
 
 Les Etats membres du Conseil de l’Europe et les autres Etats parties à la Convention
-culturelle européenne2, signataires de la présente Convention.
-Considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
+culturelle européenne2, signataires de la présente Convention;
+considérant que le but du Conseil de l’Europe est de réaliser une union plus étroite
 entre ses membres;
-Préoccupés par la violence et les débordements de spectateurs lors de manifestations
-sportives et notamment de matches de football, et par les conséquences qui en découlent;
-Conscients du fait que ce problème menace les principes consacrés par la Résolution
+préoccupés par la violence et les débordements de spectateurs lors de manifestations
+sportives et notamment de matches de football, et par les conséquences qui en
+découlent;
+conscients du fait que ce problème menace les principes consacrés par la Résolution
 (76) 41 du Comité des Ministres du Conseil de l’Europe, connue comme la «Charte
 européenne du sport pour tous»;
-Soulignant l’importante contribution apportée à la compréhension internationale par
+soulignant l’importante contribution apportée à la compréhension internationale par
 le sport et, particulièrement, en raison de leur fréquence, par les matches de football
 entre les équipes nationales et locales des Etats européens;
-Considérant que tant les autorités publiques que les organisations sportives indépendantes ont des responsabilités distinctes mais complémentaires dans la lutte contre la
+considérant que tant les autorités publiques que les organisations sportives indépendantes ont des responsabilités distinctes mais complémentaires dans la lutte contre la
 violence et les débordements de spectateurs, compte tenu du fait que les organisations sportives ont aussi des responsabilités en matière de sécurité et que, plus généralement, elles doivent assurer le bon déroulement des manifestations qu’elles organisent; considérant par ailleurs que ces autorités et organisations doivent à cet effet
 unir leurs efforts à tous les niveaux concernés;
-Considérant que la violence est un phénomène social actuel de vaste envergure, dont
+considérant que la violence est un phénomène social actuel de vaste envergure, dont
 les origines sont essentiellement extérieures au sport, et que le sport est souvent le
 terrain d’explosions de violence;
-Résolus à coopérer et à entreprendre des actions communes afin de prévenir et de
+résolus à coopérer et à entreprendre des actions communes afin de prévenir et de
 maîtriser la violence et les débordements de spectateurs lors de manifestations
 sportives,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 RO 1990 1749: FF 1990 I 1
 1
 RO 1990 1748
@@ -161,7 +162,8 @@ h.
 
 assurer que des agents de liaison collaborent avec les autorités concernées
 avant les matches, quant aux dispositions à prendre pour contrôler la foule,
-de telle sorte que les règlements pertinents soient appliqués grâce à une action concertée.
+de telle sorte que les règlements pertinents soient appliqués grâce à une
+action concertée.
 
 5. Les Parties prennent les mesures adéquates dans les domaines social et éducatif,
 ayant à l’esprit l’importance potentielle des moyens de communication de masse,
@@ -246,8 +248,9 @@ Art. 7
 Communication d’informations
 
 Chaque Partie transmet au Secrétaire Général du Conseil de l’Europe, dans l’une des
-langues officielles du Conseil de l’Europe, toutes les informations pertinentes relatives à la législation et aux autres mesures qu’elle aura prises dans le but de se conformer aux dispositions de la présente Convention, que ces mesures concernent le
-football ou d’autres sports.
+langues officielles du Conseil de l’Europe, toutes les informations pertinentes relatives à la législation et aux autres mesures qu’elle aura prises dans le but de se
+conformer aux dispositions de la présente Convention, que ces mesures concernent
+le football ou d’autres sports.
 Art. 8
 
 Comité permanent
@@ -264,7 +267,8 @@ réunions.
 5. Le Comité permanent est convoqué par le Secrétaire Général du Conseil de
 l’Europe. Il tient sa première réunion dans le délai d’un an à compter de la date
 d’entrée en vigueur de la Convention. Il se réunit par la suite au moins une fois par
-an. Il se réunit, en outre, chaque fois que la majorité des Parties en formule la demande.
+an. Il se réunit, en outre, chaque fois que la majorité des Parties en formule la
+demande.
 6. La majorité des Parties constitue le quorum nécessaire pour tenir une réunion du
 Comité permanent.
 7. Sous réserve des dispositions de la présente Convention, le Comité permanent
@@ -301,7 +305,8 @@ f.
 
 Gymnastique et sport
 
-formuler toute proposition visant à améliorer l’efficacité de la présente Convention.
+formuler toute proposition visant à améliorer l’efficacité de la présente
+Convention.
 
 2. Pour l’accomplissement de sa mission, le Comité permanent peut, de sa propre
 initiative, prévoir des réunions de groupes d’experts.
@@ -317,7 +322,7 @@ par le Comité des Ministres du Conseil de l’Europe ou par le Comité permanen
 2. Toute proposition d’amendement est communiquée par le Secrétaire Général du
 Conseil de l’Europe aux Etats membres du Conseil de l’Europe, aux autres Etats
 parties à la Convention culturelle européenne et à tout Etat non membre qui a adhéré
-ou qui a été invité à adhérer à la présente Convention conformément aux dispositions de l’article 14.
+ou qui a été invité à adhérer à la présente Convention conformément aux dispositions de l’art. 14.
 3. Tout amendement proposé par une Partie ou par le Comité des Ministres est
 communiqué au Comité permanent au moins deux mois avant la réunion à laquelle
 l’amendement doit être étudié. Le Comité permanent soumet au Comité des Ministres son avis concernant l’amendement proposé, le cas échéant, après consultation
@@ -325,7 +330,7 @@ des organisations sportives compétentes.
 4. Le Comité des Ministres étudie l’amendement proposé ainsi que tout avis soumis
 par le Comité permanent et il peut adopter l’amendement.
 5. Le texte de tout amendement adopté par le Comité des Ministres conformément
-au paragraphe 4 du présent article est transmis aux Parties en vue de son acceptation.
+au par. 4 du présent article est transmis aux Parties en vue de son acceptation.
 6. Tout amendement adopté conformément au paragraphe 4 du présent article entre
 en vigueur le premier jour du mois qui suit l’expiration d’un délai d’un mois après la
 date à laquelle toutes les Parties ont informé le Secrétaire Général de leur acceptation dudit amendement.
@@ -356,7 +361,7 @@ près le Secrétaire Général du Conseil de l’Europe.
 Art. 13
 1. La Convention entrera en vigueur le premier jour du mois suivant l’expiration
 d’un délai de un mois après la date à laquelle trois Etats membres du Conseil de
-l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions de l’article 12.
+l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions de l’art. 12.
 2. Pour tout Etat signataire qui exprimera ultérieurement son consentement à être lié
 par la Convention, celle-ci entrera en vigueur le premier jour du mois suivant
 l’expiration d’un délai de un mois après la date de la signature ou du dépôt de
@@ -365,8 +370,8 @@ Art. 14
 1. Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe, après consultation des Parties, pourra inviter tout Etat non
 membre du Conseil de l’Europe à adhérer à la Convention, par une décision prise à
-la majorité prévue à l’article 20.d du Statut du Conseil de l’Europe3 et à l’unanimité
-des représentants des Etats contractants ayant le droit de siéger au Comité des Ministres.
+la majorité prévue à l’art. 20.d du Statut du Conseil de l’Europe3 et à l’unanimité des
+représentants des Etats contractants ayant le droit de siéger au Comité des Ministres.
 2. Pour tout Etat adhérent, la Convention entrera en vigueur le premier jour du mois
 suivant l’expiration d’un délai de un mois après la date de dépôt de l’instrument
 d’adhésion près le Secrétaire Général du Conseil de l’Europe.
@@ -402,38 +407,38 @@ de l’Europe, aux autres Etats parties à la Convention culturelle européenne 
 Etat ayant adhéré à la présente Convention:
 a.
 
-toute signature conformément à l’article 12;
+toute signature conformément à l’art. 12;
 
 b.
 
 le dépôt de tout instrument de ratification, d’acceptation, d’approbation ou
-d’adhésion, conformément aux articles 12 ou 14;
+d’adhésion, conformément aux art. 12 ou 14;
 
 c.
 
 toute date d’entrée en vigueur de la présente Convention conformément aux
-articles 13 et 14;
+art. 13 et 14;
 
 d.
 
-toute information transmise en vertu des dispositions de l’article 7;
+toute information transmise en vertu des dispositions de l’art. 7;
 
 e.
 
-tout rapport établi en application des dispositions de l’article 10;
+tout rapport établi en application des dispositions de l’art. 10;
 
 f.
 
 toute proposition d’amendement et tout amendement adopté conformément à
-l’article 11, et la date d’entrée en vigueur de cet amendement;
+l’art. 11, et la date d’entrée en vigueur de cet amendement;
 
 g.
 
-toute déclaration formulée en vertu des dispositions de l’article 15;
+toute déclaration formulée en vertu des dispositions de l’art. 15;
 
 h.
 
-toute notification adressée en application des dispositions de l’article 16 et la
+toute notification adressée en application des dispositions de l’art. 16 et la
 date de prise d’effet de la dénonciation.
 
 En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé la présente
@@ -452,17 +457,21 @@ présente Convention.
 
 Débordements de spectateurs lors de manifestations sportives
 
-Champ d’application de la convention le 9 août 2004
+Champ d’application de la convention le 25 janvier 20124
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
+
+Entrée en vigueur
 
 Albanie
+Allemagne
 Arménie
 Autriche
 Azerbaïdjan
@@ -486,6 +495,7 @@ Lituanie*
 Luxembourg*
 Macédoine
 Monaco
+Monténégro
 Norvège
 Pays-Bas*
 Pologne
@@ -494,11 +504,11 @@ République tchèque
 Roumanie
 Royaume-Uni
 Russie
-Serbie-et-Monténégro
+Serbie
 Slovaquie
-Slovénie
 
 28 septembre
+30 mars
 23 mars
 4 février
 28 mars
@@ -522,6 +532,7 @@ Slovénie
 10 février
 30 mars
 28 novembre
+6 juin
 14 avril
 30 décembre
 21 avril
@@ -532,47 +543,9 @@ Slovénie
 12 février
 28 février
 6 mai
-2 juillet
-
-Entrée en vigueur
-
-1999
-2004
-1988
-2000 Si
-1990
-1994 S
-1996
-1987
-1993 S
-1985 Si
-1987
-2003
-1987
-1987
-1988
-1990 Si
-1986
-1985
-2003
-2003
-2000
-1988
-1994 S
-2003
-1987 Si
-1988
-1995
-1987
-1995 Si
-1998
-1985 Si
-1991 A
-2001 S
-1993 Si
-1992 S
 
 1er novembre
+1er mai
 1er mai
 1er avril
 1er mai
@@ -596,6 +569,7 @@ Entrée en vigueur
 1er avril
 1er mai
 1er janvier
+6 juin
 1er juin
 1er février
 1er juin
@@ -606,9 +580,48 @@ Entrée en vigueur
 1er avril
 1er avril
 1er juillet
-1er septembre
+
+4
 
 1999
+2005
+2004
+1988
+2000 Si
+1990
+1994 S
+1996
+1987
+1993 S
+1985 Si
+1987
+2003
+1987
+1987
+1988
+1990 Si
+1986
+1985
+2003
+2003
+2000
+1988
+1994 S
+2003
+2006 S
+1987 Si
+1988
+1995
+1987
+1995 Si
+1998
+1985 Si
+1991 A
+2001 A
+1993 Si
+
+1999
+2005
 2004
 1988
 2000
@@ -632,6 +645,7 @@ Entrée en vigueur
 1988
 1994
 2004
+2006
 1987
 1989
 1995
@@ -642,7 +656,10 @@ Entrée en vigueur
 1991
 2001
 1993
-1992
+
+RO 1990 1757, 1991 946, 2005 1153, 2012 625.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 9
 
@@ -656,14 +673,17 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-Signature sans réserve
-de ratification (Si)
+Signature sans
+réserve de ratification
+(Si)
 
+Slovénie
 Suède
 Suisse
 Turquie
 Ukraine
 
+2 juillet
 13 septembre
 24 septembre
 30 novembre
@@ -675,16 +695,19 @@ Ukraine
 
 Entrée en vigueur
 
+1992 S
 1985 Si
 1990
 1990
 2002
 
+1er septembre
 1er novembre
 1er novembre
 1er janvier
 1er mai
 
+1992
 1985
 1990
 1991
@@ -693,5 +716,5 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm ou obtenus à la Direction du droit
-international public (DDIP), Section des traités internationaux, 3003 Berne.
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.
