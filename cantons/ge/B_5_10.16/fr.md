@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/172510/fr"
+version: "2012-01-25"
+source: "https://www.lexfind.ch/tolv/172511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -625,15 +625,14 @@ En général
 1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants).
 Sanctions de la compétence du département
 
-2 Les sanctions qui sont de la compétence d'une autorité du département sont notifiées par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui
-sont reprochés et la sanction envisagée.
+2 Les sanctions qui sont de la compétence d'une autorité du département sont notifiées par lettre motivée après que le fonctionnaire intéressé a été entendu. (30)
 Sanctions de la compétence du Conseil d'Etat – Enquête administrative
 
 3 Le Conseil d'Etat peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
 visées à l'article 48, alinéa 1, lettre c. L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix.
 4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
-5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport sur les faits retenus contre lui et sur la sanction envisagée.
+5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (30)
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
 7 Les statuts de la caisse de prévoyance sont réservés.
 
@@ -716,8 +715,8 @@ département.
 2 Cet accord fixe notamment le temps de congé nécessaire et une éventuelle réduction de traitement.
 Art. 61 Dossier administratif
 1 Tout membre du corps enseignant peut prendre connaissance de l’ensemble des rapports administratifs le concernant, notamment lorsqu’il demande à être nommé ou fait acte de
-
 candidature à un autre poste de l’administration.
+
 2 Aucun document ne peut être utilisé contre un membre du corps enseignant sans que celui-ci n’en ait eu connaissance intégralement et qu’un délai suffisant n’ait été fixé pour qu’il
 puisse faire part de son point de vue.
 3 Toutefois, la consultation d’une pièce peut être refusée si l’intérêt public ou des intérêts privés prépondérants l’exigent. Dans ce cas, elle ne peut être utilisée au désavantage du
@@ -796,8 +795,8 @@ d'aptitude, d'aptitude sous condition ou d'inaptitude à occuper la fonction. Il
 Art. 71(2) Engagement
 Le membre du corps enseignant professoral HES est engagé par la directrice ou le directeur d'école, d'entente avec la direction générale de la Haute Ecole de Genève, conformément
 aux conditions-cadres intercantonales.
-
 Art. 72 Affectation
+
 1 Le membre du corps professoral HES peut être appelé à exercer son activité dans d’autres écoles ou établissements de formation HES en Suisse romande. (2)
 2 Le droit du département de confier à l’intéressé une fonction ou un enseignement, le cas échéant dans un autre type ou niveau d’enseignement que celui pour lequel il a été engagé,
 demeure réservé.
@@ -882,8 +881,8 @@ par année passée au service de l'Etat ou de l'établissement, une année entam
 nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire.
 6 Le délai de résiliation est de 4 mois pour la fin d'un mois.
 7 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise
-
 ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
+
 établissements publics médicaux (23), du 4 décembre 1997.
 8 Les statuts de la caisse de prévoyance sont réservés.
 
@@ -966,8 +965,8 @@ Art. 89B(1) Autres caractéristiques liées à la fonction
 Art. 89C(1) Inscription publique avant engagement
 1 Lorsqu'une fonction permanente de chargée ou de chargé d'enseignement HES est à pourvoir, la direction générale de la Haute école de Genève ouvre une inscription publique qui
 doit permettre aux candidates et candidats de prendre connaissance du cahier des charges, du classement dans l'échelle des traitements et de toutes conditions d'accès à la
-
 fonction. (13)
+
 2 Lors de toute inscription, l’autorité d’engagement peut cependant pressentir la candidature d’une personne qu’elle estime avoir la qualification requise pour occuper le poste. A
 qualification égale, le sexe sous-représenté a la préférence.
 
@@ -1048,6 +1047,7 @@ Art. 99 Autres caractéristiques liées à la fonction
 4 Un congé maternité ou le congé parental d’une année au maximum peut, le cas échéant, être déduit de la durée maximale du mandat.
 
 Chapitre IV(13) Accompagnatrice ou accompagnateur HEM
+
 Art. 99A(13) Responsabilités
 1 L'accompagnatrice ou l'accompagnateur HEM est un diplômé HEM, engagé pour contribuer aux missions HES et aux activités administratives qui en découlent, sous la direction d'un
 ou plusieurs membres du corps professoral.
@@ -1121,9 +1121,9 @@ de recours, ainsi que de toute mesure que l’expérience ou les circonstances r
 a) veiller à la diffusion de toute information concernant les écoles HES, d’une part, et les associations professionnelles, d’autre part;
 b) favoriser l'échange de l’information entre les directions d’enseignement, d'école, ainsi qu’entre celles-ci et les administrations fédérales, régionales et cantonales; (1)
 c) examiner les problèmes généraux relatifs à la formation et au perfectionnement professionnels;
-
 d) faire toute remarque, critique ou suggestion propres à atteindre les buts assignés à l’organisation des écoles ou des sites HES; (1)
 e) s’assurer que les conditions et les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
+
 f) veiller au respect des autres dispositions relatives au statut des membres du corps enseignant HES;
 g) se prononcer sur les problèmes du cahier des charges général des membres du corps enseignant HES;
 h) se préoccuper de la salubrité, de l’hygiène des locaux et de la prévention des accidents en relation avec la commission de coordination pour la prévention des risques
@@ -1247,6 +1247,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 27. n.t. : 78
 28. n. : 27A
 29. n. : 57
+30. n.t. : 49/2, 49/5
 
 22.10.2003 30.10.2003
 
@@ -1280,6 +1281,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 27.07.2011
 14.12.2011
 21.12.2011
+18.01.2012
 
 01.01.2009
 09.04.2009
@@ -1297,3 +1299,4 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 04.08.2011
 17.12.2011
 29.12.2011
+25.01.2012
