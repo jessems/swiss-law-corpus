@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statuto della Corte internazionale di Giustizia, del 26 giugno 1945"
 lang: "it"
-version: "2010-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20100714/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20100714-it-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20120125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20120125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Atto d’adesione depositato dalla Svizzera il 28 luglio 1948
 Approvato dall'AF il 12 marzo 19482
 Entrato in vigore per la Svizzera il 28 luglio 1948
 
-(Stato 14 luglio 2010)
+(Stato 25 gennaio 2012)
 
 Art. 1
 La Corte internazionale di Giustizia istituita dalla Carta delle Nazioni Unite3 come
@@ -623,7 +623,7 @@ RS 0.120
 
 Componimento di conflitti internazionali
 
-Campo d’applicazione il 14 luglio 20109
+Campo d’applicazione il 25 gennaio 20129
 Stati partecipanti
 
 Dal
@@ -664,41 +664,52 @@ Capo Verde
 Ciad
 Cile
 
-19 novembre
-14 dicembre
+19 novembre 1946
+14 dicembre 1955
 8 ottobre
+1962
 28 luglio
-1° dicembre
-11 novembre
+1993
+1° dicembre 1976
+11 novembre 1981
 24 ottobre
+1945
 24 ottobre
+1945
 2 marzo
-1° novembre
-14 dicembre
+1992
+1° novembre 1945
+14 dicembre 1955
 2 marzo
-18 settembre
-21 settembre
-17 settembre
-9 dicembre
+1992
+18 settembre 1973
+21 settembre 1971
+17 settembre 1974
+9 dicembre 1966
 24 ottobre
-27 dicembre
-25 settembre
-20 settembre
-21 settembre
-14 novembre
+1945
+27 dicembre 1945
+25 settembre 1981
+20 settembre 1960
+21 settembre 1971
+14 novembre 1945
 22 maggio
+1992
 17 ottobre
+1966
 24 ottobre
-21 settembre
-14 dicembre
-20 settembre
-18 settembre
-14 dicembre
-20 settembre
-9 novembre
-16 settembre
-20 settembre
+1945
+21 settembre 1984
+14 dicembre 1955
+20 settembre 1960
+18 settembre 1962
+14 dicembre 1955
+20 settembre 1960
+9 novembre 1945
+16 settembre 1975
+20 settembre 1960
 24 ottobre
+1945
 
 9
 
@@ -708,42 +719,6 @@ Data del deposito dell’ultima
 dichiarazione di riconoscimento della giurisdizione
 obbligatoria giusta l’art. 36
 dello Statuto
-
-1946
-1955
-1962
-1993
-1976
-1981
-1945
-1945
-1992
-1945
-1955
-1992
-1973
-1971
-1974
-1966
-1945
-1945
-1981
-1960
-1971
-1945
-1992
-1966
-1945
-1984
-1955
-1960
-1962
-1955
-1960
-1945
-1975
-1960
-1945
 
 22 marzo
 19 maggio
@@ -777,9 +752,9 @@ dello Statuto
 
 RU 1970 1333, 1971 1816, 1974 985, 1975 449, 1976 2859, 1978 452, 1982 439, 1983
 1090 1679, 1984 977, 1985 1371, 1986 528, 1987 425, 1988 2015, 1990 561, 1991 900,
-1994 1149, 2005 993, 2008 89 e 2010 3453.
+1994 1149, 2005 993, 2008 89, 2010 3453 e 2012 615.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.193.501
 
@@ -1138,6 +1113,10 @@ dello Statuto
 1986
 1974
 
+15 dicembre
+
+2011
+
 19 aprile
 
 1965
@@ -1164,10 +1143,7 @@ dello Statuto
 1992
 1966
 
-1° settembre
-
-1983
-
+1° settembre 1983
 23 settembre
 28 ottobre
 
@@ -1230,95 +1206,71 @@ Sloveniaa
 Somalia*
 
 19 aprile
+1948
 23 aprile
+1990
 29 gennaio
-14 dicembre
+1988
+14 dicembre 1955
 24 ottobre
-20 settembre
+1945
+20 settembre 1960
 7 ottobre
-27 novembre
+1960
+27 novembre 1945
 24 ottobre
+1945
 7 ottobre
-10 dicembre
-30 settembre
-15 dicembre
-13 novembre
+1971
+10 dicembre 1945
+30 settembre 1947
+15 dicembre 1994
+13 novembre 1945
 10 ottobre
+1975
 24 ottobre
+1945
 31 ottobre
+1945
 24 ottobre
-14 dicembre
-21 settembre
+1945
+14 dicembre 1955
+21 settembre 1971
 24 ottobre
-20 settembre
+1945
+20 settembre 1960
 19 gennaio
+1993
 24 ottobre
-14 dicembre
-18 settembre
+1945
+14 dicembre 1955
+18 settembre 1962
 24 ottobre
-23 settembre
-18 settembre
-16 settembre
-19 settembre
-15 dicembre
+1945
+23 settembre 1983
+18 settembre 1979
+16 settembre 1980
+19 settembre 1978
+15 dicembre 1976
 2 marzo
-21 settembre
-28 settembre
-1° novembre
-27 settembre
-21 settembre
+1992
+21 settembre 1976
+28 settembre 1960
+1° novembre 2000
+27 settembre 1961
+21 settembre 1965
 24 ottobre
+1945
 19 gennaio
+1993
 22 maggio
-20 settembre
+1992
+20 settembre 1960
 
 Data del deposito dell’ultima
 dichiarazione di riconoscimento della giurisdizione
 obbligatoria giusta l’art. 36
 dello Statuto
-
-1948
-1990
-1988
-1955
-1945
-1960
-1960
-1945
-1945
-1971
-1945
-1947
-1994
-1945
-1975
-1945
-1945
-1945
-1955
-1971
-1945
-1960
-1993
-1945
-1955
-1962
-1945
-1983
-1979
-1980
-1978
-1976
-1992
-1976
-1960
-2000
-1961
-1965
-1945
-1993
-1992
-1960
 
 29 gennaio
 
@@ -1519,15 +1471,15 @@ dello Statuto
 1992
 1921
 
-Riserve e dichiarazioni, nonché dichiarazioni previste dall’articolo 36.
+Riserve e dichiarazioni, nonché dichiarazioni previste dall’art. 36.
 Obiezioni
-Le riserve, dichiarazioni e obiezioni, nonché le dichiarazioni previste dall’articolo 36
-dello Statuto non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi
-francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle
-Nazioni Unite: http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni, nonché le dichiarazioni previste dall’art. 36 dello
+Statuto non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi francese e inglese possono essere consultati sul sito internet dell’Organizzazione delle Nazioni
+Unite: http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il 28 mag. 1999 i Governi di Bosnia ed Erzegovina, Croazia, Slovenia e Macedonia hanno
-depositato una comunicazione concernente la dichiarazione prevista dall’articolo 36
-paragrafo 2 fatta dalla Repubblica federale di Jugoslavia (oggi Serbia) il 25 apr. 1999.
+depositato una comunicazione concernente la dichiarazione prevista dall’art. 36 par. 2
+fatta dalla Repubblica federale di Jugoslavia (oggi Serbia) il 25 apr. 1999.
 Dal 20 giu. 1997 al 30 giu. 1997 lo Statuto era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
@@ -1554,7 +1506,7 @@ Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virt�
 dichiarazione cinese del 13 dic. 1999 lo Statuto è applicabile dal 20 dic. 1999 anche alla
 RAS Macao.
 Fino alla sua dissoluzione, la Repubblica federale socialista di Jugoslavia è stata uno dei
-membri originari delle Nazioni Unite secondo l’articolo 3 dello Statuto (RS 0.120,
+membri originari delle Nazioni Unite secondo l’art. 3 dello Statuto (RS 0.120,
 ratifica: 19.10.1945/entrata in vigore: 24.10.1945) e uno dei membri originari del
 presente Statuto (partecipazione: dal 24.10.1945). Il 4 feb. 2003 la Repubblica federale di
 Jugoslavia è diventata Serbia e Montenegro.
