@@ -4,8 +4,8 @@ sr: "0.235.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/183"
 title: "Protocole additionnel du 8 novembre 2001 à la Convention pour la protection des personnes à l'égard du traitement automatisé des données à caractère personnel concernant les autorités de contrôle et les flux transfrontières de données"
 lang: "fr"
-version: "2010-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20100203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20100203-fr-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20120125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20120125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,9 +23,9 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 20 décembre 2007
 Entré en vigueur pour la Suisse le 1er avril 2008
 
-(Etat le 3
+(Etat le 25
 
-février 2010)
+janvier 2012)
 
 Préambule
 Les Parties au présent Protocole additionnel à la Convention pour la protection des
@@ -117,7 +117,7 @@ seront déposés près le Secrétaire Général du Conseil de l’Europe.
 
 Traitement automatisé des données à caractère personnel
 concernant les autorités de contrôle et flux transfrontières
-de données. Prot. ad.
+de données. Prot. add.
 
 0.235.11
 
@@ -178,15 +178,14 @@ d.
 
 tout autre acte, notification ou communication ayant trait au présent Protocole.
 
-En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
-Protocole.
-
 3
 
 0.235.11
 
 Protection des données
 
+En foi de quoi, les soussignés, dûment autorisés à cet effet, ont signé le présent
+Protocole.
 Fait à Strasbourg, le 8 novembre 2001, en français et en anglais, les deux textes
 faisant également foi, en un seul exemplaire qui sera déposé dans les archives du
 Conseil de l’Europe. Le Secrétaire Général du Conseil de l’Europe en communiquera copie certifiée conforme à chacun des Etats membres du Conseil de l’Europe, aux
@@ -199,9 +198,9 @@ Communautés européennes et à tout Etat invité à adhérer à la Convention.
 
 Traitement automatisé des données à caractère personnel
 concernant les autorités de contrôle et flux transfrontières
-de données. Prot. ad.
+de données. Prot. add.
 
-Champ d’application le 3 février 20103
+Champ d’application le 25 janvier 20123
 Etats parties
 
 Ratification
@@ -211,8 +210,10 @@ Allemagne*
 Andorre
 Autriche
 Bosnie et Herzégovine
+Bulgarie
 Chypre
 Croatie
+Espagne*
 Estonie
 France
 Hongrie
@@ -222,8 +223,12 @@ Liechtenstein
 Lituanie
 Luxembourg
 Macédoine
+Moldova
 Monaco
-Pays-Basa
+Monténégro
+Pays-Bas a
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pologne
 Portugal
 République tchèque
@@ -232,14 +237,17 @@ Serbie
 Slovaquie
 Suède
 Suisse
+Ukraine
 
 14 février
 12 mars
 6 mai
 4 avril
 31 mars
+8 juillet
 17 mars
 21 juin
+3 juin
 28 juillet
 22 mai
 4 mai
@@ -249,32 +257,20 @@ Suisse
 2 mars
 23 janvier
 26 septembre
+28 septembre
 24 décembre
+3 mars
 8 septembre
-12 juillet
-11 janvier
-24 septembre
-15 février
-8 décembre
-24 juillet
-8 novembre
-20 décembre
-
-*
-
-a
-
-3
-
-Entrée en vigueur
 
 2005
 2003
 2008
 2008
 2006
+2010
 2004
 2005
+2010
 2009
 2007
 2005
@@ -284,23 +280,19 @@ Entrée en vigueur
 2004
 2007
 2008
+2011
 2008
+2010
 2004
-2005
-2007
-2003
-2006
-2008
-2002
-2001
-2007
 
 1er juin
 1er juillet
 1er septembre
 1er août
 1er juillet
+1er novembre
 1er juillet
+1er octobre
 1er octobre
 1er novembre
 1er septembre
@@ -313,22 +305,18 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
-1er novembre
-1er mai
 1er juillet
-1er juin
-1er avril
-1er juillet
-1er juillet
-1er avril
+1er janvier
 
 2005
 2004
 2008
 2008
 2006
+2010
 2004
 2005
+2010
 2009
 2007
 2005
@@ -338,8 +326,45 @@ Entrée en vigueur
 2004
 2007
 2009
+2012
 2009
+2010
 2005
+
+10 octobre
+12 juillet
+11 janvier
+24 septembre
+15 février
+8 décembre
+24 juillet
+8 novembre
+20 décembre
+30 septembre
+
+2010
+2005
+2007
+2003
+2006
+2008
+2002
+2001
+2007
+2010
+
+10 octobre
+1er novembre
+1er mai
+1er juillet
+1er juin
+1er avril
+1er juillet
+1er juillet
+1er avril
+1er janvier
+
+2010
 2005
 2007
 2004
@@ -348,6 +373,15 @@ Entrée en vigueur
 2004
 2004
 2008
+2011
+
+*
+
+a
+
+3
+
+Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
@@ -356,8 +390,8 @@ http://conventions.coe.int ou obtenus à la Direction du droit international pub
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 2008 735, 2010 597, 2012 619. Une version du champ d’application mise à jour est
+publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 5
 
