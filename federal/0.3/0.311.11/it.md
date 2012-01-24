@@ -4,8 +4,8 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Convenzione del 9 dicembre 1948 per la prevenzione e la repressione del delitto di genocidio"
 lang: "it"
-version: "2009-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20090415/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20090415-it-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20120125/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20120125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 9 marzo 20002
 Ratificata con strumenti depositati il 7 settembre 2000
 Entrata in vigore per la Svizzera il 6 dicembre 2000
 
-(Stato 15 aprile 2009)
+(Stato 25 gennaio 2012)
 
 Le Alte Parti Contraenti,
 considerando che l’Assemblea Generale delle Nazioni Unite, nella
@@ -240,7 +240,7 @@ alla data della sua entrata in vigore.
 
 Repressione di taluni reati
 
-Campo di applicazione il 15 aprile 20095
+Campo di applicazione il 25 gennaio 20125
 Stati partecipanti
 
 Ratifica
@@ -256,7 +256,7 @@ Antigua e Barbuda
 Arabia Saudita
 Argentina*
 Armenia
-Australiab * **
+Australiaa * **
 Austria
 Azerbaigian
 Bahamas
@@ -274,6 +274,7 @@ Burkina Faso
 Burundi
 Cambogia
 Canada
+Capo Verde
 Ceca, Repubblica
 Cile
 Cina* **
@@ -284,9 +285,6 @@ Colombia
 Comore
 Congo (Kinshasa)
 Corea (Nord)
-Corea (Sud)
-Costa Rica
-Côte d'Ivoire
 
 22 marzo
 12 maggio
@@ -314,6 +312,7 @@ Côte d'Ivoire
 6 gennaio
 14 ottobre
 3 settembre
+10 ottobre
 22 febbraio
 3 giugno
 18 aprile
@@ -324,9 +323,6 @@ Côte d'Ivoire
 27 settembre
 31 maggio
 31 gennaio
-14 ottobre
-14 ottobre
-18 dicembre
 
 5
 
@@ -360,6 +356,7 @@ Entrata in vigore
 1997 A
 1950 A
 1952
+2011 A
 1993 S
 1953
 1983
@@ -370,9 +367,6 @@ Entrata in vigore
 2004 A
 1962 S
 1989 A
-1950 A
-1950 A
-1995 A
 
 20 giugno
 1956
@@ -416,6 +410,8 @@ Entrata in vigore
 12 gennaio
 1951
 2 dicembre 1952
+8 gennaio
+2012
 1° gennaio 1993
 1° settembre 1963
 17 luglio
@@ -432,15 +428,10 @@ Entrata in vigore
 1960
 1° maggio
 1989
-12 gennaio
-1951
-12 gennaio
-1951
-17 marzo
-1996
 
+RU 2002 2611, 2006 1853, 2009 2545 e 2012 621.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 0.311.11
 
@@ -453,6 +444,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Corea (Sud)
+Costa Rica
+Côte d'Ivoire
 Croazia**
 Cuba
 Danimarca**
@@ -493,10 +487,10 @@ Lesotho
 Lettonia
 Libano
 Liberia
-Libia
-Liechtenstein
-Lituania
 
+14 ottobre
+14 ottobre
+18 dicembre
 12 ottobre
 4 marzo
 15 giugno
@@ -537,12 +531,12 @@ Lituania
 14 aprile
 17 dicembre
 9 giugno
-16 maggio
-24 marzo
-1° febbraio
 
 Entrata in vigore
 
+1950 A
+1950 A
+1995 A
 1992 S
 1953
 1951
@@ -583,10 +577,10 @@ Entrata in vigore
 1992 A
 1953
 1950
-1989 A
-1994 A
-1996 A
 
+12 gennaio
+12 gennaio
+17 marzo
 8 ottobre
 2 giugno
 13 settembre
@@ -627,10 +621,10 @@ Entrata in vigore
 13 luglio
 7 marzo
 12 gennaio
-14 agosto
-22 giugno
-1° maggio
 
+1951
+1951
+1996
 1991
 1953
 1951
@@ -671,9 +665,6 @@ Entrata in vigore
 1992
 1954
 1951
-1989
-1994
-1996
 
 7
 
@@ -688,6 +679,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Libia
+Liechtenstein
+Lituania
 Lussemburgo
 Macedonia
 Malaysia*
@@ -704,6 +698,7 @@ Myanmar*
 Namibia
 Nepal
 Nicaragua
+Nigeria
 Norvegia**
 Nuova Zelanda
 Paesi Bassi**
@@ -725,13 +720,12 @@ Isole del Canale
 Sant'Elena
 gruppo Pitcairn (Ducie, Oeno,
 Henderson e Pitcairn)
+Romania*
 Ruanda
-Ruanda
-Russia*
-Saint Vincent e Grenadine
-Seicelle
-Senegal
 
+16 maggio
+24 marzo
+1° febbraio
 7 ottobre
 18 gennaio
 20 dicembre
@@ -748,6 +742,7 @@ Senegal
 28 novembre
 17 gennaio
 29 gennaio
+27 luglio
 22 luglio
 28 dicembre
 20 giugno
@@ -768,6 +763,9 @@ Senegal
 30 gennaio
 30 gennaio
 
+1989 A
+1994 A
+1996 A
 1981 A
 1994 S
 1994 A
@@ -784,6 +782,7 @@ Senegal
 1994 A
 1969 A
 1952 A
+2009 A
 1949
 1978
 1966 A
@@ -804,6 +803,9 @@ Senegal
 1970 A
 1970 A
 
+14 agosto
+22 giugno
+1° maggio
 5 gennaio
 17 novembre
 20 marzo
@@ -820,6 +822,7 @@ Senegal
 26 febbraio
 17 aprile
 28 aprile
+25 ottobre
 12 gennaio
 28 marzo
 18 settembre
@@ -840,6 +843,9 @@ Senegal
 30 aprile
 30 aprile
 
+1989
+1994
+1996
 1982
 1991
 1995
@@ -856,6 +862,7 @@ Senegal
 1995
 1969
 1952
+2009
 1951
 1979
 1966
@@ -877,36 +884,20 @@ Senegal
 1970
 
 30 gennaio
+2 novembre
 16 aprile
-16 aprile
-3 maggio
-9 novembre
-5 maggio
-4 agosto
 
 1970 A
+1950 A
 1975 A
-1975 A
-1954
-1981 A
-1992 A
-1983 A
 
 30 aprile
+31 gennaio
 15 luglio
-15 luglio
-1° agosto
-7 febbraio
-3 agosto
-2 novembre
 
 1970
+1951
 1975
-1975
-1954
-1982
-1992
-1983
 
 8
 
@@ -923,12 +914,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Russia*
+Saint Vincent e Grenadine
+Seicelle
+Senegal
 Serbia*
 Singapore*
 Siria
 Slovacchia
 Slovenia
-Spagna* **
+Spagna**
 Sri Lanka**
 Stati Uniti*
 Sudafrica
@@ -952,6 +947,10 @@ Vietnam*
 Yemen*
 Zimbabwe
 
+3 maggio
+9 novembre
+5 maggio
+4 agosto
 12 marzo
 18 agosto
 25 giugno
@@ -983,6 +982,10 @@ Zimbabwe
 
 Entrata in vigore
 
+1954
+1981 A
+1992 A
+1983 A
 2001 A
 1995 A
 1955 A
@@ -1012,6 +1015,10 @@ Entrata in vigore
 1987 A
 1991 A
 
+1° agosto
+7 febbraio
+3 agosto
+2 novembre
 10 giugno
 16 novembre
 23 settembre
@@ -1041,6 +1048,10 @@ Entrata in vigore
 10 maggio
 11 agosto
 
+1954
+1982
+1992
+1983
 2001
 1995
 1955
@@ -1073,12 +1084,11 @@ Entrata in vigore
 * Riserve e dichiarazioni.
 ** Obiezioni.
 
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le obiezioni non sono pubblicate nella RU.
+Il testo originale si può consultare all’indirizzo: http://treaties.un.org oppure ottenuto presso il
+DDIP/DFAE, Sezione Trattati internazionali, 3003 Berna.
 a Applicabile ai territori d'oltremare.
-b In base a una dichiarazione della Repubblica Popolare Cinese del 6 giugno 1997, la Con. è
+b In base a una dichiarazione della Repubblica Popolare Cinese del 6 giu. 1997, la Conv. è
 applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong.
 c In base a una dichiarazione della Repubblica Popolare Cinese del 17 dic. 1999, la Conv. è
 applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
