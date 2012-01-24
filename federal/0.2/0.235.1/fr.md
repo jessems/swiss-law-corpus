@@ -4,13 +4,12 @@ sr: "0.235.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/422"
 title: "Convention du 28 janvier 1981 pour la protection des personnes à l'égard du traitement automatisé des données à caractère personnel"
 lang: "fr"
-version: "2009-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20090527/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20090527-fr-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/422/20120125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-422-20120125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.235.1
-
 Texte original
 
 Convention
@@ -22,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 5 juin 19971
 Instrument de ratification déposé par la Suisse le 2 octobre 1997
 Entrée en vigueur pour la Suisse le 1er février 1998
 
-(Etat le 27 mai 2009)
+(Etat le 25 janvier 2012)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -57,6 +56,7 @@ RO 2002 2845
 1
 
 0.235.1
+
 Art. 2
 
 Protection des données
@@ -120,10 +120,9 @@ caractère personnel ne faisant pas l’objet de traitements automatisés.
 l’une des déclarations visées aux al. 2.b ou c ci-dessus peut, dans ladite déclaration,
 indiquer que les extensions ne s’appliqueront qu’à certaines catégories de fichiers à
 caractère personnel dont la liste sera déposée.
-
 2
 
-Protection des personnes à l'égard du traitement automatisé des données
+Protection des personnes à l’égard du traitement automatisé des données
 à caractère personnel
 
 0.235.1
@@ -247,7 +246,7 @@ b.
 
 à la protection de la personne concernée et des droits et libertés d’autrui.
 
-Protection des personnes à l'égard du traitement automatisé des données
+Protection des personnes à l’égard du traitement automatisé des données
 à caractère personnel
 
 0.235.1
@@ -366,7 +365,7 @@ désignée par une autre Partie, soit à l’appui d’une demande d’assistanc
 
 6
 
-Protection des personnes à l'égard du traitement automatisé des données
+Protection des personnes à l’égard du traitement automatisé des données
 à caractère personnel
 
 0.235.1
@@ -479,7 +478,7 @@ par le Comité des Ministres du Conseil de l’Europe ou par le Comité consulta
 
 8
 
-Protection des personnes à l'égard du traitement automatisé des données
+Protection des personnes à l’égard du traitement automatisé des données
 à caractère personnel
 
 0.235.1
@@ -584,7 +583,7 @@ d.
 
 tout autre acte, notification ou communication ayant trait à la présente Convention.
 
-Protection des personnes à l'égard du traitement automatisé des données
+Protection des personnes à l’égard du traitement automatisé des données
 à caractère personnel
 
 0.235.1
@@ -604,7 +603,7 @@ invité à adhérer à la présente Convention.
 
 Protection des données
 
-Champ d’application le 27 mai 20092
+Champ d’application le 25 janvier 20122
 Etats parties
 
 Ratification
@@ -613,6 +612,7 @@ Albanie*
 Allemagne*
 Andorre*
 Autriche*
+Azerbaïdjan*
 Belgique*
 Bosnie et Herzégovine
 Bulgarie
@@ -640,20 +640,20 @@ Monaco*
 Monténégro*
 Norvège*
 Pays-Bas* b
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pologne
 Portugal*
 République tchèque*
 Roumanie*
 Royaume-Uni*
 Guernesey
-Ile de Man*
-Jersey
-Serbie*
 
 14 février
 19 juin
 6 mai
 30 mars
+3 mai
 28 mai
 31 mars
 18 septembre
@@ -681,26 +681,12 @@ Serbie*
 6 juin
 20 février
 24 août
-23 mai
-2 septembre
-9 juillet
-27 février
-26 août
-26 août
-21 janvier
-26 août
-6 septembre
-
-2
-
-12
-
-Entrée en vigueur
 
 2005
 1985
 2008
 1988
+2010
 1993
 2006
 2002
@@ -728,20 +714,12 @@ Entrée en vigueur
 2006 S
 1984
 1993
-2002
-1993
-2001
-2002
-1987
-1987
-1993
-1987
-2005
 
 1er juin
 1er octobre
 1er septembre
 1er juillet
+1er septembre
 1er septembre
 1er juillet
 1er janvier
@@ -769,20 +747,12 @@ Entrée en vigueur
 6 juin
 1er octobre
 1er décembre
-1er septembre
-1er janvier
-1er novembre
-1er juin
-1er décembre
-1er décembre
-1er mai
-1er décembre
-1er janvier
 
 2005
 1985
 2008
 1988
+2010
 1993
 2006
 2003
@@ -810,35 +780,73 @@ Entrée en vigueur
 2006
 1985
 1993
+
+10 octobre
+23 mai
+2 septembre
+9 juillet
+27 février
+26 août
+26 août
+
+2010
+2002
+1993
+2001
+2002
+1987
+1987
+
+10 octobre
+1er septembre
+1er janvier
+1er novembre
+1er juin
+1er décembre
+1er décembre
+
+2010
 2002
 1994
 2001
 2002
 1987
 1987
-1993
-1987
-2006
 
+2
+
+12
+
+Entrée en vigueur
+
+RO 2002 2858, 2004 4133, 2006 2115, 2009 3193, 2012 617.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-Protection des personnes à l'égard du traitement automatisé des données
+Protection des personnes à l’égard du traitement automatisé des données
 à caractère personnel
 
 Etats parties
 
 Ratification
 
+Ile de Man*
+Jersey
+Serbie*
 Slovaquie*
 Slovénie*
 Suède*
 Suisse*
+Ukraine
 
+21 janvier
+26 août
+6 septembre
 13 septembre
 27 mai
 29 septembre
 2 octobre
+30 septembre
 
 *
 
@@ -849,20 +857,32 @@ b
 
 Entrée en vigueur
 
+1993
+1987
+2005
 2000
 1994
 1982
 1997
+2011
 
+1er mai
+1er décembre
+1er janvier
 1er janvier
 1er septembre
 1er octobre
 1er février
+1er janvier
 
+1993
+1987
+2006
 2001
 1994
 1985
 1998
+2011
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
@@ -871,6 +891,12 @@ du Conseil de l’Europe : http://conventions.coe.int ou obtenus à la Direction
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 La conv. ne s’applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
+
+13
+
+0.235.1
+
+Protection des données
 
 Déclarations
 Suisse3
@@ -897,15 +923,9 @@ l’autorité compétente pour accorder l’assistance pour la mise en œuvre de
 3
 4
 
+14
+
 Art. 2 de l’AF du 5 juin 1997 (RO 2002 2845).
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du
 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-
-13
-
-0.235.1
-
-14
-
-Protection des données
