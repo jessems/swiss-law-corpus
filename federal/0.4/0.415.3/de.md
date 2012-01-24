@@ -4,8 +4,8 @@ sr: "0.415.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749"
 title: "Europäisches Übereinkommen vom 19. August 1985 über Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen, insbesondere bei Fussballspielen"
 lang: "de"
-version: "2004-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20040809/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20040809-de-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20120125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20120125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,10 @@ Von der Bundesversammlung genehmigt am 21. Juni 19902
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 1990
 In Kraft getreten für die Schweiz am 1. November 1990
 
-(Stand am 1. März 2005)
+(Stand am 25. Januar 2012)
 
-Die Mitgliedstaaten des Europarates sowie die übrigen Mitgliedstaaten des Europäischen Kulturabkommens3, welche dieses Übereinkommen unterzeichnen,
+Die Mitgliedstaaten des Europarates sowie die übrigen Mitgliedstaaten des
+Europäischen Kulturabkommens3, welche dieses Übereinkommen unterzeichnen,
 in der Erwägung, dass es das Ziel des Europarates ist, eine engere Verbindung
 zwischen seinen Mitgliedern herzustellen;
 besorgt über die Gewalttätigkeiten und Ausschreitungen von Zuschauern bei Sportanlässen, insbesondere bei Fussballspielen, und deren Folgen;
@@ -108,7 +109,7 @@ mögliche Unruhestifter zu den Spielen reisen.
 
 2
 
-Ausschreitungen von Zuschauern bei Sportanlässen –
+Ausschreitungen von Zuschauern bei Sportanlässen.
 Europäisches Übereinkommen
 
 0.415.3
@@ -222,7 +223,7 @@ Stadien – soweit es nötig und zweckmässig ist – Kriterien festgelegt werde
 der Sicherheit der Zuschauer und der Verhinderung von Gewalttätigkeiten unter
 4
 
-Ausschreitungen von Zuschauern bei Sportanlässen –
+Ausschreitungen von Zuschauern bei Sportanlässen.
 Europäisches Übereinkommen
 
 0.415.3
@@ -292,8 +293,7 @@ Vorschläge machen, wie die Wirksamkeit dieses Übereinkommens verbessert werden
 
 2. Zur Erfüllung seiner Aufgaben kann das Ständige Komitee von sich aus Expertensitzungen ansetzen.
 Art. 10
-Nach jeder Sitzung stellt das Ständige Komitee dem Ministerkomitee des Europarates einen Bericht über seine Arbeit und über die Wirksamkeit des Übereinkommens
-zu.
+Nach jeder Sitzung stellt das Ständige Komitee dem Ministerkomitee des Europarates einen Bericht über seine Arbeit und über die Wirksamkeit des Übereinkommens zu.
 Art. 11
 
 Änderungen
@@ -316,7 +316,7 @@ Genehmigung beim Generalsekretär, die Frist eines Monats abgelaufen ist.
 
 6
 
-Ausschreitungen von Zuschauern bei Sportanlässen –
+Ausschreitungen von Zuschauern bei Sportanlässen.
 Europäisches Übereinkommen
 
 0.415.3
@@ -344,8 +344,8 @@ ausdrückt, tritt das Übereinkommen am ersten Tag des Monats in Kraft, der auf 
 Tag folgt, an dem, ab der Unterzeichnung oder der Hinterlegung der Ratifikations-,
 Annahme- oder Genehmigungsurkunde, die Frist eines Monats abgelaufen ist.
 Art. 14
-1. Nach Inkrafttreten des Übereinkommens kann das Ministerkomitee des Europarates nach Anhörung der Parteien durch Mehrheitsbeschluss gemäss Artikel 20 (d) der
-Satzung des Europarates4 jeden Staat, der nicht Mitglied des Europarates ist, zur
+1. Nach Inkrafttreten des Übereinkommens kann das Ministerkomitee des Europarates nach Anhörung der Parteien durch Mehrheitsbeschluss gemäss Artikel 20 (d)
+der Satzung des Europarates4 jeden Staat, der nicht Mitglied des Europarates ist, zur
 Unterzeichnung des Übereinkommens einladen. Die Einladung bedarf der Zustimmung aller Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Ministerkomitee haben.
 2. Für jeden beitretenden Staat tritt das Übereinkommen am ersten Tag des Monats
 in Kraft, der auf den Tag folgt, an dem, ab der Hinterlegung der Beitrittsurkunde
@@ -418,7 +418,7 @@ h)
 
 jede Notifikation nach Artikel 16 sowie den Zeitpunkt, an dem die Kündigung wirksam wird.
 
-Ausschreitungen von Zuschauern bei Sportanlässen –
+Ausschreitungen von Zuschauern bei Sportanlässen.
 Europäisches Übereinkommen
 
 0.415.3
@@ -437,15 +437,14 @@ Staat, der zum Beitritt zu diesem Übereinkommen eingeladen worden ist, beglaubi
 
 Turnen und Sport
 
-Geltungsbereich des Übereinkommens am 9. August 2004
+Geltungsbereich am 25. Januar 20125
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
 Albanien
 Armenien
@@ -454,10 +453,11 @@ Belgien
 Bosnien und Herzegowina
 Bulgarien
 Dänemark
+Deutschland
 Estland
 Finnland
 Frankreich*
-Griechenland
+Griechenland*
 Island
 Italien
 Kroatien
@@ -467,6 +467,7 @@ Litauen*
 Luxemburg
 Mazedonien
 Monaco
+Montenegro
 Niederlande*
 Norwegen
 Österreich
@@ -476,15 +477,11 @@ Rumänien
 Russland
 Schweden
 Schweiz
-Serbien und Montenegro
+Serbien
 Slowakei
 Slowenien
 Spanien
 Tschechische Republik
-Türkei
-Ukraine
-Ungarn
-Vereinigtes Königreich
 
 28. September
 23. März
@@ -493,6 +490,7 @@ Vereinigtes Königreich
 29. Dezember
 16. Oktober
 19. August
+30. März
 18. Februar
 16. Januar
 17. März
@@ -506,6 +504,7 @@ Vereinigtes Königreich
 10. Februar
 30. März
 28. November
+6. Juni
 30. Dezember
 14. April
 4. Februar
@@ -520,14 +519,12 @@ Vereinigtes Königreich
 2. Juli
 16. Juli
 28. April
-30. November
-13. März
-18. April
-19. August
+
+5
 
 10
 
-In-Kraft-Treten
+Inkrafttreten
 
 1999
 2004
@@ -536,6 +533,7 @@ In-Kraft-Treten
 1994 N
 1996
 1985 U
+2005
 2003
 1987
 1987
@@ -549,6 +547,7 @@ In-Kraft-Treten
 1988
 1994 N
 2003
+2006 N
 1988
 1987 U
 1988
@@ -558,97 +557,83 @@ In-Kraft-Treten
 1991 B
 1985 U
 1990
-2001 N
+2001 B
 1993 U
 1992 N
 1987
 1995 U
-1990
-2002
-1990 U
-1985 U
 
-1. November
+1. November 1999
 1. Mai
+2004
 1. Mai
+2000
 1. Oktober
-1. Februar
-1. Dezember
-1. November
-1. April
-1. März
-1. Mai
-1. Dezember
-1. März
-1. Januar
-1. März
-1. Februar
-1. März
-1. September
-1. April
-1. Mai
-1. Januar
-1. Februar
-1. Juni
-1. April
-1. Juni
-1. August
-1. Juli
-1. April
-1. November
-1. November
-1. April
-1. Juli
-1. September
-1. September
-1. Juni
-1. Januar
-1. Mai
-1. Juni
-1. November
-
-1999
-2004
-2000
 1990
+1. Februar
 1995
-1996
-1985
+1. Dezember 1996
+1. November 1985
+1. Mai
+2005
+1. April
 2003
+1. März
 1987
+1. Mai
 1987
-1988
+1. Dezember 1988
+1. März
 1986
+1. Januar
 1986
+1. März
 1993
+1. Februar
 2004
+1. März
 2003
-2000
+1. September 2000
+1. April
 1988
+1. Mai
 1994
+1. Januar
 2004
+6. Juni
+2006
+1. Februar
 1989
+1. Juni
 1987
+1. April
 1988
+1. Juni
 1995
+1. August
 1987
+1. Juli
 1998
+1. April
 1991
-1985
-1990
+1. November 1985
+1. November 1990
+1. April
 2001
+1. Juli
 1993
-1992
-1987
+1. September 1992
+1. September 1987
+1. Juni
 1995
-1991
-2002
-1990
-1985
+
+AS 1990 1758, 1991 946, 2005 1153 und 2012 625.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.415.3
 
-Ausschreitungen von Zuschauern bei Sportanlässen –
+Ausschreitungen von Zuschauern bei Sportanlässen.
 Europäisches Übereinkommen
 
 Vertragsstaaten
@@ -657,28 +642,45 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Türkei
+Ukraine
+Ungarn
+Vereinigtes Königreich
 Zypern
 
+30. November
+13. März
+18. April
+19. August
 22. Juni
 
 *
 
-In-Kraft-Treten
+Inkrafttreten
 
+1990
+2002
+1990 U
+1985 U
 1987
 
+1. Januar
+1991
+1. Mai
+2002
+1. Juni
+1990
+1. November 1985
 1. August
-
 1987
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite des Europarates:
-http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 11
 

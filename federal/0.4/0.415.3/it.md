@@ -4,8 +4,8 @@ sr: "0.415.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749"
 title: "Convenzione europea del 19 agosto 1985 sulla violenza e i disordini degli spettatori durante le manifestazioni sportive, segnatamente nelle partite di calcio"
 lang: "it"
-version: "2004-08-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20040809/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20040809-it-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1749_1749_1749/20120125/it/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1749_1749_1749-20120125-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 21 giugno 19902
 Istrumenti di ratificazione depositati dalla Svizzera il 24 settembre 1990
 Entrata in vigore per la Svizzera il 1° novembre 1990
 
-(Stato 1° marzo 2005)
+(Stato 25 gennaio 2012)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati parte nella Convenzione
 culturale europea3, firmatari della presente Convenzione,
@@ -45,8 +45,7 @@ stesse devono a tal fine accomunare gli sforzi a tutti i livelli;
 Considerato che la violenza è un fenomeno sociale di attualità e di vasta portata, le cui
 origini sono sostanzialmente estranee allo sport, e che lo sport è spesso teatro di
 manifestazioni di violenza;
-Risoluti a cooperare e a intraprendere azioni comuni allo scopo di prevenire e
-controllare la violenza e i disordini degli spettatori durante le manifestazioni sportive,
+Risoluti a cooperare e a intraprendere azioni comuni allo scopo di prevenire e controllare la violenza e i disordini degli spettatori durante le manifestazioni sportive,
 hanno convenuto quanto segue:
 
 RU 1990 1749; FF 1990 I 1
@@ -68,9 +67,10 @@ Ginnastica e sport
 Scopo della Convenzione
 
 1. Al fine di prevenire e controllare la violenza e i disordini degli spettatori durante le
-partite di calcio, le Parti si impegnano, nei limiti delle rispettive disposizioni costituzionali, a prendere i provvedimenti necessari per rendere effettive le disposizioni
-della presente Convenzione.
-2. Le Parti applicano le disposizioni della presente Convenzione ad altri sport e manifestazioni sportive, tenuto conto delle loro esigenze specifiche, durante i quali si
+partite di calcio, le Parti si impegnano, nei limiti delle rispettive disposizioni
+costituzionali, a prendere i provvedimenti necessari per rendere effettive le disposizioni della presente Convenzione.
+2. Le Parti applicano le disposizioni della presente Convenzione ad altri sport e
+manifestazioni sportive, tenuto conto delle loro esigenze specifiche, durante i quali si
 temano violenze o disordini degli spettatori.
 Art. 2
 
@@ -97,14 +97,13 @@ tra le forze di polizia delle varie località interessate o che potrebbero esser
 
 c.
 
-applicare o, se del caso, adottare una legislazione che commini pene appropriate o, all’occorrenza, provvedimenti amministrativi appropriati alle
-persone riconosciute colpevoli di reati legati alla violenza o disordini degli
-spettatori.
+applicare o, se del caso, adottare una legislazione che commini pene appropriate o, all’occorrenza, provvedimenti amministrativi appropriati alle persone riconosciute colpevoli di reati legati alla violenza o disordini degli spettatori.
 
 2. Le Parti si impegnano a promuovere l’organizzazione responsabile e il comportamento corretto dei club di tifosi e la nomina al loro interno di agenti incaricati di
 facilitare il controllo e l’informazione degli spettatori durante le partite e di accompagnare i gruppi di tifosi che si recano alle partite in trasferta.
 3. Le Parti promuovono il coordinamento, per quanto giuridicamente possibile,
-dell’organizzazione delle trasferte con la collaborazione dei club, della tifoseria organizzata e delle agenzie di viaggio, allo scopo di impedire ai potenziali istigatori di
+dell’organizzazione delle trasferte con la collaborazione dei club, della tifoseria
+organizzata e delle agenzie di viaggio, allo scopo di impedire ai potenziali istigatori di
 disordini di partire per assistere alle partite.
 4. Qualora si temano esplosioni di violenza o disordini da parte degli spettatori, le
 Parti provvedono, se necessario introducendo una legislazione appropriata che preveda sanzioni per inosservanza o altri provvedimenti adeguati, affinché le organizzazioni sportive e i club nonché, all’occorrenza, i proprietari degli stadi e le autorità
@@ -120,8 +119,9 @@ Disordini degli spettatori durante le manifestazioni sportive
 
 a.
 
-fare in modo che la progettazione e la struttura degli stadi garantiscano la sicurezza degli spettatori, non favoriscano la violenza tra di essi, permettano un
-efficace controllo della folla, siano dotati di cancelli e recinzioni adeguati e
+fare in modo che la progettazione e la struttura degli stadi garantiscano la
+sicurezza degli spettatori, non favoriscano la violenza tra di essi, permettano
+un efficace controllo della folla, siano dotati di cancelli e recinzioni adeguati e
 permettano l’intervento dei servizi di soccorso e delle forze dell’ordine;
 
 b.
@@ -148,7 +148,9 @@ partite e altre pubblicazioni, per indurre gli spettatori a comportarsi corretta
 f.
 
 vietare che gli spettatori introducano bevande alcoliche negli stadi; limitare e,
-preferibilmente, vietare la vendita e la distribuzione di bevande alcoliche negli stadi e accertarsi che tutte le bevande disponibili siano contenute in confezioni non pericolose;
+preferibilmente, vietare la vendita e la distribuzione di bevande alcoliche
+negli stadi e accertarsi che tutte le bevande disponibili siano contenute in
+confezioni non pericolose;
 
 g.
 
@@ -270,8 +272,7 @@ del Comitato permanente.
 7. Salvo le disposizioni della presente Convenzione, il Comitato permanente emana il
 proprio regolamento interno e l’adotta per consenso.
 Art. 9
-1. Il Comitato permanente è incaricato di seguire l’applicazione della presente
-Convenzione. In particolare può:
+1. Il Comitato permanente è incaricato di seguire l’applicazione della presente Convenzione. In particolare può:
 a.
 
 rivedere permanentemente le disposizioni della presente Convenzione ed
@@ -321,8 +322,7 @@ Comitato dei Ministri del Consiglio d’Europa o il Comitato permanente.
 2. Il Segretario Generale del Consiglio d’Europa comunica qualsiasi proposta di
 emendamento agli Stati membri del Consiglio d’Europa, agli altri Stati parte nella
 Convenzione culturale europea e a qualsiasi Stato non membro che abbia aderito o che
-sia stato invitato ad aderire alla presente Convenzione conformemente alle
-disposizioni dell’articolo 14.
+sia stato invitato ad aderire alla presente Convenzione conformemente alle disposizioni dell’articolo 14.
 3. Qualsiasi emendamento proposto da una Parte o dal Comitato dei Ministri è
 comunicato al Comitato permanente almeno due mesi prima della riunione durante la
 quale l’emendamento deve essere esaminato. Il Comitato permanente sottopone al
@@ -380,12 +380,10 @@ Art. 15
 d’accettazione, d’approvazione o d’adesione, designare il o i territori cui si applica la
 presente Convenzione.
 2. Ogni Parte può, in qualsiasi momento successivo, estendere l’applicazione della
-presente Convenzione, mediante una dichiarazione indirizzata al Segretario del
-Consiglio d’Europa, a qualsiasi altro territorio designato nella dichiarazione. La
-Convenzione entra in vigore nei confronti di tale territorio il primo giorno del mese
-successivo allo scadere di un periodo di un mese dopo la data di ricevimento di detta
+presente Convenzione, mediante una dichiarazione indirizzata al Segretario del Consiglio d’Europa, a qualsiasi altro territorio designato nella dichiarazione. La Convenzione entra in vigore nei confronti di tale territorio il primo giorno del mese successivo allo scadere di un periodo di un mese dopo la data di ricevimento di detta
 dichiarazione da parte del Segretario Generale.
-3. Qualsiasi dichiarazione fatta in virtù dei due precedenti paragrafi può essere ritirata, per quanto concerne qualsiasi territorio designato in tale dichiarazione, con notifica indirizzata al Segretario Generale. Il ritiro ha effetto il primo giorno del mese
+3. Qualsiasi dichiarazione fatta in virtù dei due precedenti paragrafi può essere ritirata, per quanto concerne qualsiasi territorio designato in tale dichiarazione, con
+notifica indirizzata al Segretario Generale. Il ritiro ha effetto il primo giorno del mese
 successivo allo scadere di un periodo di sei mesi dopo la data di ricevimento della
 notifica da parte del Segretario Generale.
 
@@ -460,15 +458,15 @@ alla presente Convenzione.
 
 Disordini degli spettatori durante le manifestazioni sportive
 
-Campo d'applicazione della convenzione il 9 agosto 2004
+Campo d’applicazione il 25 gennaio 20125
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
 Albania
 Armenia
@@ -477,36 +475,36 @@ Azerbaigian
 Belgio
 Bosnia e Erzegovina
 Bulgaria
+Ceca, Repubblica
 Cipro
 Croazia
 Danimarca
 Estonia
 Finlandia
 Francia*
-Grecia
+Germania
+Grecia*
 Islanda
 Italia
 Lettonia
 Liechtenstein
 Lituania*
-Lussemburgo
+Lussemburgo*
 Macedonia
 Monaco
+Montenegro
 Norvegia
 Paesi Bassi*
 Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
 Romania
 Russia
-Serbia e Montenegro
+Serbia
 Slovacchia
 Slovenia
 Spagna
 Svezia
-Svizzera
-Turchia
 
 28 settembre
 23 marzo
@@ -515,12 +513,14 @@ Turchia
 24 agosto
 29 dicembre
 16 ottobre
+28 aprile
 22 giugno
 27 gennaio
 19 agosto
 18 febbraio
 16 gennaio
 17 marzo
+30 marzo
 26 ottobre
 23 gennaio
 8 novembre
@@ -530,12 +530,12 @@ Turchia
 10 febbraio
 30 marzo
 28 novembre
+6 giugno
 14 aprile
 30 dicembre
 21 aprile
 26 giugno
 19 agosto
-28 aprile
 19 maggio
 12 febbraio
 28 febbraio
@@ -543,8 +543,8 @@ Turchia
 2 luglio
 16 luglio
 13 settembre
-24 settembre
-30 novembre
+
+5
 
 Entrata in vigore
 
@@ -555,12 +555,14 @@ Entrata in vigore
 1990
 1994 S
 1996
+1995 F
 1987
 1993 S
 1985 F
 2003
 1987
 1987
+2005
 1988
 1986
 1985
@@ -570,97 +572,84 @@ Entrata in vigore
 1988
 1994 S
 2003
+2006 S
 1987 F
 1988
 1995
 1987
 1985 F
-1995 F
 1998
 1991 A
-2001 S
+2001 A
 1993 F
 1992 S
 1987
 1985 F
-1990
-1990
 
-1° novembre
+1° novembre 1999
 1° maggio
+2004
 1° aprile
+1988
 1° maggio
+2000
 1° ottobre
-1° febbraio
-1° dicembre
-1° agosto
-1° marzo
-1° novembre
-1° aprile
-1° marzo
-1° maggio
-1° dicembre
-1° marzo
-1° gennaio
-1° febbraio
-1° marzo
-1° settembre
-1° aprile
-1° maggio
-1° gennaio
-1° giugno
-1° febbraio
-1° giugno
-1° agosto
-1° novembre
-1° giugno
-1° luglio
-1° aprile
-1° aprile
-1° luglio
-1° settembre
-1° settembre
-1° novembre
-1° novembre
-1° gennaio
-
-1999
-2004
-1988
-2000
 1990
+1° febbraio 1995
+1° dicembre 1996
+1° giugno
 1995
-1996
+1° agosto
 1987
+1° marzo
 1993
-1985
+1° novembre 1985
+1° aprile
 2003
+1° marzo
 1987
+1° maggio
 1987
-1988
+1° maggio
+2005
+1° dicembre 1988
+1° marzo
 1986
-1986
-2004
+1° gennaio 1986
+1° febbraio 2004
+1° marzo
 2003
-2000
+1° settembre 2000
+1° aprile
 1988
+1° maggio
 1994
-2004
+1° gennaio 2004
+6 giugno
+2006
+1° giugno
 1987
-1989
+1° febbraio 1989
+1° giugno
 1995
+1° agosto
 1987
-1985
-1995
+1° novembre 1985
+1° luglio
 1998
+1° aprile
 1991
+1° aprile
 2001
+1° luglio
 1993
-1992
-1987
-1985
-1990
-1991
+1° settembre 1992
+1° settembre 1987
+1° novembre 1985
+
+RU 1990 1757, 1991 946, 2005 1153 e 2012 625.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 
 9
 
@@ -674,31 +663,38 @@ Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
-Firmato senza riserva di
-ratificazione (F)
+Firmato senza riserva
+di ratificazione (F)
 
+Svizzera
+Turchia
 Ucraina
 Ungheria
 
+24 settembre
+30 novembre
 13 marzo
 18 aprile
 
-* Riserve e dichiarazioni.
+*
+
+10
 
 Entrata in vigore
 
+1990
+1990
 2002
 1990 F
 
+1° novembre 1990
+1° gennaio 1991
 1° maggio
-1° giugno
-
 2002
+1° giugno
 1990
 
+Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
-consultare sul Sito Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-
-10
+consultare sul sito Internet del Consiglio d’Europa: http://conventions.coe.int/ od ottenere
+presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
