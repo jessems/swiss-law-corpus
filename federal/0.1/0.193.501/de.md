@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statut des Internationalen Gerichtshofs vom 26. Juni 1945"
 lang: "de"
-version: "2010-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20100714/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20100714-de-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20120125/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20120125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 12. März 19482
 Schweizerische Beitrittsurkunde hinterlegt am 28. Juli 1948
 In Kraft getreten für die Schweiz am 28. Juli 1948
 
-(Stand am 14. Juli 2010)
+(Stand am 25. Januar 2012)
 
 Art. 1
 Der durch die Satzung der Vereinten Nationen3 als richterliches Hauptorgan der
@@ -626,7 +626,7 @@ SR 0.120
 
 Statut des Internationalen Gerichtshofes
 
-Geltungsbereich am 14. Juli 20109
+Geltungsbereich am 25. Januar 20129
 Teilnehmerstaaten
 
 Teilnahme seit
@@ -748,9 +748,9 @@ des Statuts
 
 AS 1970 1336, 1971 1811, 1974 985, 1975 451, 1976 2859, 1978 452, 1982 439,
 1983 1090 1679, 1984 977, 1985 1371, 1986 528, 1987 425, 1988 2015, 1990 561,
-1991 900, 1994 1149, 2005 993, 2008 89 und 2010 3453.
+1991 900, 1994 1149, 2005 993, 2008 89, 2010 3453 und 2012 615.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 17
 
@@ -908,6 +908,8 @@ Kap Verde
 6. Juni
 1986
 15. September 1974
+
+15. Dezember 2011
 
 9. Juli
 

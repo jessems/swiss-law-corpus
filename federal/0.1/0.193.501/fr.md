@@ -4,8 +4,8 @@ sr: "0.193.501"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010"
 title: "Statut de la Cour internationale de Justice, du 26 juin 1945"
 lang: "fr"
-version: "2010-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20100714/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20100714-fr-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/1048_1037_1010/20120125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1948-1048_1037_1010-20120125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvé par l'Assemblée fédérale le 12 mars 19481
 Instrument d’adhésion déposé par la Suisse le 28 juillet 1948
 Entré en vigueur pour la Suisse le 28 juillet 1948
 
-(Etat le 14 juillet 2010)
+(Etat le 25 janvier 2012)
 
 Art. 1
 La Cour internationale de Justice instituée par la Charte des Nations Unies2 comme
@@ -607,13 +607,13 @@ RS 0.120
 
 Règlements des conflits internationaux
 
-Champ d’application 14 juillet 20108
+Champ d’application 25 janvier 20128
 Etats parties
 
 Participation dès le
 
 Afghanistan
-Afrique du Sudf
+Afrique du Sud a
 Albanie
 Algérie
 Allemagne*
@@ -635,10 +635,10 @@ Belgique*
 Belize
 Bénin
 Bhoutan
-Bolivieg
-Bosnie et Herzégovinea
+Bolivie b
+Bosnie et Herzégovine c
 Botswana*
-Brésilg
+Brésil b
 Brunéi
 Bulgarie*
 Burkina Faso
@@ -649,53 +649,42 @@ Canada
 Cap-Vert
 Chili
 
-19 novembre 1946
-7 novembre 1945
-14 décembre 1955
+19 novembre
+7 novembre
+14 décembre
 8 octobre
-1962
-18 septembre 1973
+18 septembre
 28 juillet
-1993
-1er décembre 1976
-11 novembre 1981
+1er décembre
+11 novembre
 24 octobre
-1945
 24 octobre
-1945
 2 mars
-1992
-1er novembre 1945
-14 décembre 1955
+1er novembre
+14 décembre
 2 mars
-1992
-18 septembre 1973
-21 septembre 1971
-17 septembre 1974
-9 décembre 1966
+18 septembre
+21 septembre
+17 septembre
+9 décembre
 24 octobre
-1945
-27 décembre 1945
-25 septembre 1981
-20 septembre 1960
-21 septembre 1971
-14 novembre 1945
+27 décembre
+25 septembre
+20 septembre
+21 septembre
+14 novembre
 22 mai
-1992
 17 octobre
-1966
 24 octobre
-1945
-21 septembre 1984
-14 décembre 1955
-20 septembre 1960
-18 septembre 1962
-14 décembre 1955
-20 septembre 1960
-9 novembre 1945
-16 septembre 1975
+21 septembre
+14 décembre
+20 septembre
+18 septembre
+14 décembre
+20 septembre
+9 novembre
+16 septembre
 24 octobre
-1945
 
 8
 
@@ -706,6 +695,43 @@ dernière déclaration
 de reconnaissance
 obligatoire selon
 l’art. 36 du Statut
+
+1946
+1945
+1955
+1962
+1973
+1993
+1976
+1981
+1945
+1945
+1992
+1945
+1955
+1992
+1973
+1971
+1974
+1966
+1945
+1945
+1981
+1960
+1971
+1945
+1992
+1966
+1945
+1984
+1955
+1960
+1962
+1955
+1960
+1945
+1975
+1945
 
 1er mai
 
@@ -741,9 +767,9 @@ l’art. 36 du Statut
 
 RO 1970 1332, 1971 1816, 1974 985, 1975 449, 1976 2859, 1978 452, 1982 439, 1983
 1090 1679, 1984 977, 1985 1371, 1986 528, 1987 425, 1988 2015, 1990 561, 1991 900,
-1994 1149, 2005 993, 2008 89 et 2010 3453.
+1994 1149, 2005 993, 2008 89, 2010 3453, 2012 615.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.193.501
 
@@ -754,10 +780,10 @@ Etats parties
 Participation dès le
 
 Chine
-Hong Kongb
-Macaoc
+Hong Kong d
+Macao e
 Chypre*
-Colombieh
+Colombie f
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -765,7 +791,7 @@ Corée (Nord)
 Corée (Sud)
 Costa Rica* **
 Côte d’Ivoire
-Croatiea
+Croatie c
 Cuba
 Danemark
 Djibouti*
@@ -777,18 +803,18 @@ Equateur
 Erythrée
 Espagne*
 Estonie*
-Etats-Unisi
+Etats-Unis g
 Ethiopie
 Fidji
 Finlande
-Francej
+France h
 Gabon
 Gambie*
 Géorgie*
 Ghana
 Grèce*
 Grenade
-Guatemalag
+Guatemala b
 Guinée
 Guinée équatoriale
 Guinée-Bissau
@@ -966,7 +992,7 @@ Iran
 Iraq
 Irlande
 Islande
-Israëlk
+Israël i
 Italie
 Jamaïque
 Japon*
@@ -984,7 +1010,7 @@ Libye
 Liechtenstein*
 Lituanie
 Luxembourg*
-Macédoinea
+Macédoine c
 Madagascar*
 Malaisie
 Malawi*
@@ -1102,6 +1128,10 @@ l’art. 36 du Statut
 
 15 septembre 1974
 
+15 décembre
+
+2011
+
 9 juillet
 
 2007
@@ -1172,7 +1202,7 @@ République centrafricaine
 République dominicaine*
 République tchèque
 Roumanie
-Royaume-Uni* l
+Royaume-Uni* j
 Russie
 Rwanda
 Saint-Kitts-et-Nevis
@@ -1183,12 +1213,12 @@ Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal*
-Serbie* d
+Serbie* k
 Seychelles
 Sierra Leone
 Singapour
 Slovaquie*
-Slovéniea
+Slovénie c
 
 23 avril
 29 janvier
@@ -1356,18 +1386,18 @@ Syrie
 Tadjikistan
 Tanzanie
 Tchad
-Thaïlandeg
+Thaïlande b
 Togo*
 Trinité-et-Tobago
 Tunisie
 Turkménistan
-Turquiem
+Turquie l
 Ukraine
 Uruguay*
 Vanuatu
 Venezuela
 Vietnam
-Yémene
+Yémen m
 Zambie
 Zimbabwe
 
@@ -1401,10 +1431,10 @@ Zimbabwe
 **
 
 a
-
 b
-
 c
+
+d
 
 20
 
@@ -1471,6 +1501,10 @@ du Statut, à l’exception de celles de la Suisse, ne sont pas publiées au RO.
 français et en anglais pourront être consultés à l’adresse du site Internet des Nations
 Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
+La déclaration de l’Union sud-africaine du 12 sept. 1955 (RO 1959 310) a été retirée le
+12 avril 1967; ce retrait prend effet à compter de la même date.
+Les déclarations de la Bolivie, du Brésil, du Guatemala (non publiées au RO) et de la
+Thaïlande (RO 1959 310), faites pour des durées limitées, sont venues à expiration.
 Le 28 mai 1999 les Gouvernements de Bosnie-Herzégovine, de Croatie, de Slovénie et
 de Macédoine ont déposé une communication concernant la déclaration selon l’art. 36
 de la République fédéral de Yougoslavie (aujourd’hui Serbie) daté du 25 avril 1999.
@@ -1479,21 +1513,28 @@ déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 
 Kong est devenue une Région administrative spéciale (RAS) de la République populaire
 de Chine. En vertu de la déclaration chinoise du 20 juin 1997, le Statut est également
 applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 13 déc. 1999 au 19 déc. 1999, le Statut était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
-devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 13 déc. 1999, le Statut est également applicable à la
-RAS Macao à partir du 20 déc. 1999.
-
-0.193.501
 
 Statut de la Cour internationale de Justice
 
 Etats parties
 
-d
+e
+
+f
+
+g
+h
+
+i
+j
+k
+
+l
+m
 
 Participation dès le
+
+0.193.501
 
 Date du dépôt de la
 dernière déclaration
@@ -1501,18 +1542,11 @@ de reconnaissance
 obligatoire selon
 l’art. 36 du Statut
 
-Jusqu’à son démembrement, la République fédérale de Yougoslavie fut l’un des membres
-originaires des Nations Unies selon l’art. 3 de la Charte (RS 0.120, ratification:
-19.10.1945 / entrée en vigueur: 24.10.1945) et du présent Statut (participation dès le
-24.10.1945).
-Le 4 fév. 2003, la République fédérale socialiste de Yougoslavie devient la
-Serbie-et-Monténégro.
-Le 22 mai 1990: Unification de la République Arabe du Yémen et la République
-démocratique populaire du Yémen en la République du Yémen.
-La déclaration de l’Union sud-africaine du 12 sept. 1955 (RO 1959 310) a été retirée le
-12 avril 1967; ce retrait prend effet à compter de la même date.
-Les déclarations de la Bolivie, du Brésil, du Guatemala (non publiées au RO) et de la
-Thaïlande (RO 1959 310), faites pour des durées limitées, sont venues à expiration.
+Du 13 déc. 1999 au 19 déc. 1999, le Statut était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 13 déc. 1999, le Statut est également applicable à la
+RAS Macao à partir du 20 déc. 1999.
 Le 5 décembre 2001, le Gouvernement colombien a notifié au Secrétaire général des
 Nations Unies l’abrogation de sa déclaration du 30 octobre 1937 (RO 1970 1337). Cette
 abrogation a pris effet le 5 décembre 2001.
@@ -1525,20 +1559,21 @@ La déclaration d’Israël du 17 oct. 1956 (RO 1959 298, 1984 977) a été reti
 19 nov. 1985; ce retrait prend effet à compter de la même date.
 Le Royaume-Uni a amendé sa déclaration du 1er janvier 1969 (RO 1970 1332) avec effet
 au 5 juillet 2004.
+Jusqu’à son démembrement, la République fédérale de Yougoslavie fut l’un des membres
+originaires des Nations Unies selon l’art. 3 de la Charte (RS 0.120, ratification:
+19.10.1945 / entrée en vigueur: 24.10.1945) et du présent Statut (participation dès le
+24.10.1945). Le 4 fév. 2003, la République fédérale socialiste de Yougoslavie devient la
+Serbie-et-Monténégro.
 La déclaration de la Turquie (RO 1959 1031, 1970 1335), faite pour une durée limitée, est
 venue à expiration.
+Le 22 mai 1990: Unification de la République Arabe du Yémen et la République
+démocratique populaire du Yémen en la République du Yémen.
 
-e
-f
-g
-h
+21
 
-i
-j
+0.193.501
 
-k
-l
-m
+Règlements des conflits internationaux
 
 Réserves et déclarations, ainsi que les déclarations selon
 art. 36 du Statut
@@ -1548,9 +1583,6 @@ Le Conseil fédéral suisse, dûment autorisé à cet effet par un arrêté féd
 déclare par les présentes que la Confédération suisse reconnaît comme obligatoire de
 plein droit et sans convention spéciale, à l’égard de tout autre Etat acceptant la
 même obligation, la juridiction de la Cour internationale de Justice sur tous les différends d’ordre juridique ayant pour objet:
-
-9
-
 a.
 
 L’interprétation d’un traité;
@@ -1562,14 +1594,8 @@ Tout point de droit international;
 c.
 
 La réalité de tout fait qui, s’il était établi, constituerait la violation d’un engagement international;
-RO 1948 1033
 
-21
-
-0.193.501
 d.
-
-Règlements des conflits internationaux
 
 La nature ou l’étendue de la réparation due pour la rupture d’un engagement
 international.
@@ -1579,4 +1605,8 @@ Justice, portera effet dès la date à laquelle la Confédération suisse sera d
 partie à ce Statut et aussi longtemps qu’elle n’aura pas été abrogée moyennant un
 préavis d’un an.
 
+9
+
 22
+
+RO 1948 1033
