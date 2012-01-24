@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l'organisation de l'administration cantonale"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/169774/fr"
+version: "2012-01-25"
+source: "https://www.lexfind.ch/tolv/169775/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ c) la direction des affaires juridiques, qui comprend :
 3° le greffe de la Cour d’appel du pouvoir judiciaire (7);
 d) le service administratif du Conseil d’Etat;
 e) le service du protocole;
-f) les attachés aux questions fédérales.
+f) le service des affaires fédérales et intercantonales. (13)
 2 Sont rattachés administrativement à la chancellerie d’Etat :
 a) le groupe de confiance;
 b) le préposé à la protection des données et à la transparence.
@@ -107,8 +107,8 @@ Art. 4 Instruction publique, culture et sport (DIP)
 a) l'unité de l'enseignement supérieur confié à l'Université de Genève, à l'Institut de hautes études internationales et du développement (IHEID) et à la HES-SO Genève, qui
 dépend directement du conseiller d'Etat chargé du département;
 b) le secrétariat général, qui comprend :
-1° le contrôle interne,
 
+1° le contrôle interne,
 2° les finances,
 3° les ressources humaines,
 4° les systèmes d'information administratifs et pédagogiques, service écoles-médias,
@@ -212,8 +212,8 @@ k) le service des affaires militaires.
 a) les Services industriels de Genève (SIG);
 b) (1)
 c) (1)
-d) les offices de l'état civil;
 
+d) les offices de l'état civil;
 e) l'état-major civil cantonal de la défense;
 f) le centre d'accueil pour la Genève internationale;
 g) le Club suisse de la presse;
@@ -312,8 +312,8 @@ a) le secrétariat général, qui comprend :
 b) la direction générale de l'action sociale, qui comprend :
 1° le service des prestations complémentaires,
 2° le service de l'assurance-maladie,
-3° le service cantonal d'avance et de recouvrement des pensions alimentaires,
 
+3° le service cantonal d'avance et de recouvrement des pensions alimentaires,
 4° le service des tutelles d'adultes;
 c) l'office cantonal de l'emploi, qui comprend :
 1° le service de l'office régional de placement,
@@ -416,6 +416,7 @@ Entrée en vigueur
 12.09.2011
 21.09.2011
 30.11.2011
+18.01.2012
 
 09.12.2010
 16.12.2010
@@ -426,6 +427,7 @@ Entrée en vigueur
 20.09.2011
 01.11.2011
 01.01.2012
+25.01.2012
 
 Modifications :
 1. n.t. : 2/1a 1°;
@@ -443,3 +445,4 @@ a. : 6/1j, 8/1a 6°, 8/1d 3°, 9/1c (d. : 9/1d >> 9/1c), 9/1c 5°
 10. n.t. : 4/1b 10°
 11. n.t. : 7/1d
 12. n.t. : 6/1b 2°, : 6/1b 4°
+13. n.t. : 2/1f
