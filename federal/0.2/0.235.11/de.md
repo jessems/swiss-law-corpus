@@ -4,8 +4,8 @@ sr: "0.235.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/183"
 title: "Zusatzprotokoll vom 8. November 2001 zum Übereinkommen zum Schutz des Menschen bei der automatischen Verarbeitung personenbezogener Daten bezüglich Aufsichtsbehörden und grenzüberschreitende Datenübermittlung"
 lang: "de"
-version: "2010-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20100203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20100203-de-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/183/20120125/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-183-20120125-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 20. Dezember 2007
 Inkrafttreten für die Schweiz am 1. April 2008
 
-(Stand am 3. Februar 2010)
+(Stand am 25. Januar 2012)
 
 Präambel
 Die Vertragsparteien dieses Zusatzprotokolls zum Übereinkommen zum Schutz des
@@ -196,7 +196,7 @@ Bei der automatischen Verarbeitung personenbezogener Daten
 bezüglich Aufsichtsbehörden und grenzüberschreitende
 Datenübermittlung. Zusatzprotokoll
 
-Geltungsbereich am 3. Februar 20104
+Geltungsbereich am 25. Januar 20124
 Vertragsstaaten
 
 Ratifikation
@@ -206,6 +206,7 @@ Inkrafttreten
 Albanien
 Andorra
 Bosnien und Herzegowina
+Bulgarien
 Deutschland*
 Estland
 Frankreich
@@ -216,8 +217,12 @@ Liechtenstein
 Litauen
 Luxemburg
 Mazedonien
+Moldau
 Monaco
+Montenegro
 Niederlandea
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Österreich
 Polen
 Portugal
@@ -226,9 +231,8 @@ Schweden
 Schweiz
 Serbien
 Slowakei
+Spanien*
 Tschechische Republik
-Ungarn
-Zypern
 
 14. Februar
 2005
@@ -236,6 +240,8 @@ Zypern
 2008
 31. März
 2006
+8. Juli
+2010
 12. März
 2003
 28. Juli
@@ -254,32 +260,18 @@ Zypern
 23. Januar
 2007
 26. September 2008
+28. September 2011
 24. Dezember 2008
+3. März
+2010
 8. September 2004
-4. April
-2008
-12. Juli
-2005
-11. Januar
-2007
-15. Februar
-2006
-8. November 2001
-20. Dezember 2007
-8. Dezember 2008
-24. Juli
-2002
-24. September 2003
-4. Mai
-2005
-17. März
-2004
 
 1. Juni
 2005
 1. September 2008
 1. Juli
 2006
+1. November 2010
 1. Juli
 2004
 1. November 2009
@@ -298,9 +290,35 @@ Zypern
 1. Januar
 2009
 1. Januar
+2012
+1. Januar
 2009
+1. Juli
+2010
 1. Januar
 2005
+
+10. Oktober
+2010
+4. April
+2008
+12. Juli
+2005
+11. Januar
+2007
+15. Februar
+2006
+8. November 2001
+20. Dezember 2007
+8. Dezember 2008
+24. Juli
+2002
+3. Juni
+2010
+24. September 2003
+
+10. Oktober
+2010
 1. August
 2008
 1. November 2005
@@ -316,8 +334,40 @@ Zypern
 2009
 1. Juli
 2004
+1. Oktober
+2010
 1. Juli
 2004
+
+4
+
+AS 2008 735, 2010 597 und 2012 619. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+5
+
+0.235.11
+
+Datenschutz
+
+Vertragsstaaten
+
+Ratifikation
+
+Inkrafttreten
+
+Ukraine
+Ungarn
+Zypern
+
+30. September 2010
+4. Mai
+2005
+17. März
+2004
+
+1. Januar
+2011
 1. September 2005
 1. Juli
 2004
@@ -326,22 +376,11 @@ Zypern
 
 a
 
-4
+6
 
-Vorbehalte und Erklärungen
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite des Europarates:
 http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
-
-5
-
-0.235.11
-
-6
-
-Datenschutz
