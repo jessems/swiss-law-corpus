@@ -4,8 +4,8 @@ sr: "0.311.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/358"
 title: "Convention du 9 décembre 1948 pour la prévention et la répression du crime de génocide"
 lang: "fr"
-version: "2009-04-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20090415/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20090415-fr-pdf-a.pdf"
+version: "2012-01-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/358/20120125/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-358-20120125-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblé fédérale le 9 mars 20001
 Instrument de ratification déposé par la Suisse le 7 septembre 2000
 Entrée en vigueur pour la Suisse le 6 décembre 2000
 
-(Etat le 15 avril 2009)
+(Etat le 25 janvier 2012)
 
 Les Parties contractantes
 Considérant que l’Assemblée générale de l’Organisation des Nations Unies,
@@ -213,16 +213,22 @@ Unies et aux Etats non membres visés par l’art. XI.
 
 4
 
-0.311.11
-
 Prévention et répression du crime du génocide
+
+0.311.11
 
 Art. XIX
 La présente Convention sera enregistrée par le Secrétaire général des Nations Unies
 à la date de son entrée en vigueur.
 (Suivent les signatures)
 
-Champ d'application le 15 avril 20093
+5
+
+0.311.11
+
+Répression de certains délits
+
+Champ d'application le 25 janvier 20123
 Etats parties
 
 Ratification
@@ -258,7 +264,16 @@ Burkina Faso
 Burundi
 Cambodge
 Canada
+Cap-Vert
 Chili
+Chine* **
+Hong Kong b
+Macao c
+Chypre**
+Colombie
+Comores
+Congo (Kinshasa)
+Corée (Nord)
 
 22 mars
 10 décembre
@@ -288,9 +303,20 @@ Chili
 6 janvier
 14 octobre
 3 septembre
+10 octobre
 3 juin
+18 avril
+6 juin
+17 décembre
+29 mars
+27 octobre
+27 septembre
+31 mai
+31 janvier
 
 3
+
+6
 
 Entrée en vigueur
 
@@ -322,7 +348,16 @@ Entrée en vigueur
 1997 A
 1950 A
 1952
+2011 A
 1953
+1983
+1997
+1999
+1982 A
+1959
+2004 A
+1962 S
+1989 A
 
 20 juin
 1956
@@ -370,16 +405,30 @@ Entrée en vigueur
 12 janvier
 1951
 2 décembre 1952
+8 janvier
+2012
 1er septembre 1963
+17 juillet
+1983
+1er juillet
+1997
+20 décembre 1999
+27 juin
+1982
+25 janvier
+1960
+26 décembre 2004
+30 juin
+1960
+1er mai
+1989
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-5
+RO 2002 2611, 2006 1853, 2009 2545, 2012 621. Une version du champ d’application
+mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.311.11
 
-Répression de certains délits
+Prévention et répression du crime du génocide
 
 Etats parties
 
@@ -388,14 +437,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Chine* **
-Hong Kongb
-Macaoc
-Chypre**
-Colombie
-Comores
-Congo (Kinshasa)
-Corée (Nord)
 Corée (Sud)
 Costa Rica
 Côte d'Ivoire
@@ -406,7 +447,7 @@ Egypte
 El Salvador
 Emirats arabes unis*
 Equateur**
-Espagne* **
+Espagne**
 Estonie**
 Etats-Unis*
 Ethiopie
@@ -431,15 +472,15 @@ Islande
 Israël
 Italie**
 Jamaïque
+Jordanie
+Kazakhstan
+Kirghizistan
+Koweït
+Laos
+Lesotho
+Lettonie
+Liban
 
-18 avril
-6 juin
-17 décembre
-29 mars
-27 octobre
-27 septembre
-31 mai
-31 janvier
 14 octobre
 14 octobre
 18 décembre
@@ -475,19 +516,17 @@ Jamaïque
 9 mars
 4 juin
 23 septembre
-
-6
+3 avril
+26 août
+5 septembre
+7 mars
+8 décembre
+29 novembre
+14 avril
+17 décembre
 
 Entrée en vigueur
 
-1983
-1997
-1999
-1982 A
-1959
-2004 A
-1962 S
-1989 A
 1950 A
 1950 A
 1995 A
@@ -523,15 +562,15 @@ Entrée en vigueur
 1950
 1952 A
 1968 A
+1950 A
+1998 A
+1997 A
+1995 A
+1950 A
+1974 A
+1992 A
+1953
 
-17 juillet
-1er juillet
-20 décembre
-27 juin
-25 janvier
-26 décembre
-30 juin
-1er mai
 12 janvier
 12 janvier
 17 mars
@@ -567,15 +606,15 @@ Entrée en vigueur
 12 janvier
 2 septembre
 22 décembre
+12 janvier
+24 novembre
+4 décembre
+5 juin
+8 mars
+27 février
+13 juillet
+7 mars
 
-1983
-1997
-1999
-1982
-1960
-2004
-1960
-1989
 1951
 1951
 1996
@@ -611,10 +650,20 @@ Entrée en vigueur
 1951
 1952
 1968
+1951
+1998
+1997
+1995
+1951
+1975
+1992
+1954
+
+7
 
 0.311.11
 
-Prévention et répression du crime du génocide
+Répression de certains délits
 
 Etats parties
 
@@ -623,14 +672,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Jordanie
-Kazakhstan
-Kirghizistan
-Koweït
-Laos
-Lesotho
-Lettonie
-Liban
 Libéria
 Libye
 Liechtenstein
@@ -650,6 +691,7 @@ Mozambique
 Myanmar*
 Namibie
 Népal
+Nigéria
 Nicaragua
 Norvège**
 Nouvelle-Zélande
@@ -664,17 +706,16 @@ Pérou
 Philippines*
 Pologne*
 Portugal*
-République tchèque*
+République tchèque
 Roumanie*
+Royaume-Uni* **
+Bermudes
+Gibraltar
+Ile de Man
+Iles Falkland
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
 
-3 avril
-26 août
-5 septembre
-7 mars
-8 décembre
-29 novembre
-14 avril
-17 décembre
 9 juin
 16 mai
 24 mars
@@ -694,6 +735,7 @@ Roumanie*
 14 mars
 28 novembre
 17 janvier
+27 juillet
 29 janvier
 22 juillet
 28 décembre
@@ -710,17 +752,12 @@ Roumanie*
 9 février
 22 février
 2 novembre
+30 janvier
+30 janvier
+30 janvier
+30 janvier
+30 janvier
 
-Entrée en vigueur
-
-1950 A
-1998 A
-1997 A
-1995 A
-1950 A
-1974 A
-1992 A
-1953
 1950
 1989 A
 1994 A
@@ -740,6 +777,7 @@ Entrée en vigueur
 1956
 1994 A
 1969 A
+2009 A
 1952 A
 1949
 1978
@@ -756,15 +794,12 @@ Entrée en vigueur
 1999 A
 1993 S
 1950 A
+1970 A
+1970
+1970
+1970
+1970
 
-12 janvier
-24 novembre
-4 décembre
-5 juin
-8 mars
-27 février
-13 juillet
-7 mars
 12 janvier
 14 août
 22 juin
@@ -784,6 +819,7 @@ Entrée en vigueur
 12 juin
 26 février
 17 avril
+25 octobre
 28 avril
 12 janvier
 28 mars
@@ -800,15 +836,12 @@ Entrée en vigueur
 10 mai
 1er janvier
 31 janvier
+30 avril
+30 avril
+30 avril
+30 avril
+30 avril
 
-1951
-1998
-1997
-1995
-1951
-1975
-1992
-1954
 1951
 1989
 1994
@@ -828,6 +861,7 @@ Entrée en vigueur
 1956
 1995
 1969
+2009
 1952
 1951
 1979
@@ -844,12 +878,27 @@ Entrée en vigueur
 1999
 1993
 1951
+1970
+1970
+1970
+1970
+1970
 
-7
+30 janvier
+
+1970
+
+30 avril
+
+1970
+
+8
+
+Entrée en vigueur
 
 0.311.11
 
-Répression de certains délits
+Prévention et répression du crime du génocide
 
 Etats parties
 
@@ -858,19 +907,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Royaume-Uni* **
-Bermudes
-Gibraltar
-Ile de Man
-Iles Falkland
-Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)
 Iles Turques et Caïques
 Iles Vierges britanniques
 Iles de la Manche
 Sainte-Hélène et dépendances
-(Ascension et Tristan da
-Cunha)
+(Ascension et Tristan da Cunha)
 Russie*
 Rwanda
 Saint-Vincent-et-les Grenadines
@@ -878,7 +919,7 @@ Sénégal
 Serbie*
 Seychelles
 Singapour*
-Slovaquie*
+Slovaquie
 Slovénie
 Soudan
 Sri Lanka**
@@ -896,44 +937,18 @@ Ukraine*
 Uruguay
 Venezuela*
 Vietnam*
+Yémen*
+Zimbabwe
 
-30 janvier
-30 janvier
-30 janvier
-30 janvier
-30 janvier
-
-1970 A
-1970
-1970
-1970
-1970
-
-30 avril
-30 avril
-30 avril
-30 avril
-30 avril
-
-1970
-1970
-1970
-1970
-1970
-
-30 janvier
 30 janvier
 30 janvier
 
 1970
 1970
-1970
 
 30 avril
 30 avril
-30 avril
 
-1970
 1970
 1970
 
@@ -963,6 +978,8 @@ Vietnam*
 11 juillet
 12 juillet
 9 juin
+9 février
+13 mai
 
 1970
 1954
@@ -990,6 +1007,8 @@ Vietnam*
 1967
 1960 A
 1981 A
+1987 A
+1991 A
 
 30 avril
 1er août
@@ -1017,6 +1036,8 @@ Vietnam*
 9 octobre
 10 octobre
 7 septembre
+10 mai
+11 août
 
 1970
 1954
@@ -1044,27 +1065,8 @@ Vietnam*
 1967
 1960
 1981
-
-8
-
-Entrée en vigueur
-
-0.311.11
-
-Prévention et répression du crime du génocide
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Yémen*
-Zimbabwe
-
-9 février
-13 mai
+1987
+1991
 
 *
 **
@@ -1075,15 +1077,6 @@ b
 c
 
 Entrée en vigueur
-
-1987 A
-1991 A
-
-10 mai
-11 août
-
-1987
-1991
 
 Réserves et déclarations.
 Objections
