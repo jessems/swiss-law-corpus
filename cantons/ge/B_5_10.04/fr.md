@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/173800/fr"
+version: "2012-01-25"
+source: "https://www.lexfind.ch/tolv/173801/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -556,15 +556,14 @@ En général
 1 Les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, sont applicables, en particulier celles relatives à l'établissement des faits (art. 18 et suivants).
 Sanctions de la compétence du département
 
-2 Les sanctions qui sont de la compétence d'une autorité du département sont notifiées par lettre motivée après que le fonctionnaire intéressé a été entendu et invité à se prononcer sur
-les faits qui lui sont reprochés et la sanction envisagée.
+2 Les sanctions qui sont de la compétence d'une autorité du département sont notifiées par lettre motivée après que le fonctionnaire intéressé a été entendu. (30)
 Sanctions de la compétence du Conseil d'Etat – Enquête administrative
 
 3 Le Conseil d'Etat peut en tout temps ordonner l'ouverture d'une enquête administrative qu'il confie à une personne qui a les compétences requises. Il doit le faire dans les hypothèses
 visées à l'article 130, alinéa 1, lettre c, de la loi sur l’instruction publique. L'intéressé est informé de l'enquête dès son ouverture et il peut se faire assister d'un conseil de son choix.
 4 L'enquête doit être menée à terme dans un délai de 30 jours dès la première audition. En règle générale, il n'est procédé qu'à une seule audience au cours de laquelle les parties, ainsi
 que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'emblée à l'enquêteur tous les moyens de preuve dont elles requièrent l'administration.
-5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport sur les faits retenus contre lui et sur la sanction envisagée.
+5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport. (30)
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
 7 Les statuts de la caisse de prévoyance sont réservés.
 Art. 58(7) Suspension provisoire
@@ -630,8 +629,8 @@ publique, est proposé pour autant qu’un poste soit disponible au sein de l’
 l’occuper.
 2 Des mesures de développement et de réinsertion professionnels propres à favoriser le reclassement sont proposées.
 3 L’intéressé est tenu de collaborer. Il peut faire des suggestions.
-
 4 L’intéressé bénéficie d’un délai de 10 jours ouvrables pour accepter ou refuser la proposition de reclassement.
+
 5 En cas de reclassement, un délai n'excédant pas 6 mois est fixé pour permettre à l'intéressé d'assumer sa nouvelle fonction.
 6 En cas de refus, d’échec ou d'absence de reclassement, une décision motivée de résiliation des rapports de service pour motif fondé intervient.
 7 La direction des ressources humaines du département, agissant d’entente avec l’office du personnel, est l’organe responsable.
@@ -713,12 +712,12 @@ suivantes dans l'ordre croissant de gravité :
 a) prononcé par le supérieur ou la supérieure hiérarchique, en accord avec sa hiérarchie :
 1° le blâme;
 b) prononcées par la conseillère ou le conseiller d'Etat chargé du département :
-
 2° la suspension d'augmentation de traitement pendant une durée déterminée,
 3° la réduction du traitement à l'intérieur de la classe de fonction.
-Art. 75A(7) Procédure
+
+Art. 75A(30) Procédure
 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et suivants). La sanction est notifiée par lettre motivée après que l'intéressé a
-été entendu et invité à se prononcer sur les faits qui lui sont reprochés et la sanction envisagée.
+été entendu.
 
 Chapitre IV Fin des rapports de service
 Art. 76 Principe
@@ -745,7 +744,7 @@ b) avec préavis de 3 mois pour la fin d'un mois :
 2° en cas d'inaptitude à observer les devoirs liés à la fonction,
 3° en cas de disparition durable d'un motif d'engagement.
 Dans ces cas, le département renonce en principe immédiatement aux services de la chargée ou du chargé d'enseignement.
-2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits retenus et la décision envisagée.
+2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 Art. 79 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une chargée ou un chargé d'enseignement n'est plus en mesure, pour des
 raisons de santé ou d'invalidité, de remplir ses devoirs de fonction. (11)
@@ -776,7 +775,7 @@ primaire et l’association professionnelle représentative du personnel enseign
 3 La commission paritaire de formation garantit la continuité et la cohérence entre la formation initiale et le perfectionnement professionnel des membres du corps enseignant primaire.
 Art. 82 Autres enseignements(10)
 1 Les buts, l’orientation, les principes généraux ainsi que la coordination des modalités financières et d’organisation de la formation professionnelle initiale et du perfectionnement
-professionnel des maîtresses et maîtres sont étudiés paritairement dans le cadre de la commission définie aux articles 121 à 125.
+professionnel des maîtresses et maîtres sont étudiés paritairement dans le cadre de la commission définie aux articles 160 à 164.(30)
 2 La commission paritaire garantit la continuité et la cohérence entre la formation initiale et le perfectionnement professionnel ainsi que le suivi et l'évolution de la formation
 professionnelle initiale en liaison avec l'Université de Genève et avecd'autres partenaires.(20)
 Formation professionnelle
@@ -796,9 +795,9 @@ Titre V(20) Dispositions relatives aux maîtresses et maîtres en formation dans
 Chapitre I Définition, engagement
 Art. 84(20) Maîtresse ou maître en formation dans l'enseignement professionnel
 Est une maîtresse ou un maître en formation dans l'enseignement professionnel la maîtresse ou le maître de l'enseignement secondaire et tertiaire ne relevant pas des hautes écoles
-
 chargé d'un enseignement professionnel ou la maîtresse ou le maître de formation professionnelle, de métier ou de cultures pratiques, qui est au bénéfice du titre professionnel reconnu
 selon l'article 153, alinéa 3, de la loi sur l'instruction publique, et d'une expérience professionnelle, et qui prépare en emploi un diplôme ou un certificat pédagogique conforme à la
+
 législation fédérale sur la formation professionnelle.
 Art. 85(20) Autorité d'engagement
 1 L'engagement d'une maîtresse ou d'un maître en formation dans l'enseignement professionnel est du ressort de la direction d'établissement scolaire, selon les directives du
@@ -856,7 +855,7 @@ b) prononcées par la conseillère ou le conseiller d'Etat chargé du départeme
 3° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 92A(7) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et suivants).
-2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui sont reprochés et la sanction envisagée.
+2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV Fin des rapports de service
 Art. 93 Principe
@@ -879,14 +878,14 @@ mensuel.
 Art. 95(7) Résiliation avant la fin de l'année scolaire
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service :
 a) avec effet immédiat, en particulier :
-
 1° en cas de violation grave des devoirs de service ou de fonction;
 b) avec préavis de 3 mois pour la fin d'un mois :
+
 1° en cas d'inaptitude à remplir les exigences du poste,
 2° en cas d'inaptitude à observer les devoirs liés à la fonction,
 3° en cas de disparition durable d'un motif d'engagement.
 Dans ces cas, le département renonce en principe immédiatement aux services de la maîtresse ou du maître en formation.
-2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits retenus et la décision envisagée.
+2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 Art. 96 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'une maîtresse ou un maître en formation n'est plus en mesure, pour des
 raisons de santé ou d'invalidité, de remplir les devoirs de sa fonction.(11)
@@ -988,7 +987,7 @@ b) prononcée par la conseillère ou le conseiller d'Etat chargé du départemen
 2° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 110 (20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et suivants).
-2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui sont reprochés et la sanction envisagée.
+2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV(20) Fin des rapports de service
 Art. 111 (20) Résiliation des rapports de service
@@ -1036,8 +1035,8 @@ b) l’engagement en qualité de suppléante ou de suppléant;
 c) la durée de l’engagement qui, en principe, correspond à une année scolaire ou à une période inférieure dûment précisée;
 d) l’indication du traitement;
 e) les conditions de renouvellement ou de non-renouvellement de l’engagement;
-
 f) le taux d'activité; (20)
+
 g) l'affiliation à la caisse de prévoyance. (20)
 3 Le renouvellement éventuel de l’engagement n'implique pas la nécessité de confier à la suppléante ou au suppléant le même nombre d'heures que précédemment. (20)
 
@@ -1068,7 +1067,7 @@ b) prononcées par la conseillère ou le conseiller d'Etat chargé du départeme
 3° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 122 (20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et suivants).
-2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui sont reprochés et la sanction envisagée.
+2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV Fin des rapports de service
 Art. 123 (20) Non-renouvellement
@@ -1090,7 +1089,7 @@ b) avec préavis de 3 mois pour la fin d'un mois :
 2° en cas d'inaptitude à observer les devoirs liés à la fonction,
 3° en cas de disparition durable d'un motif d'engagement.
 Dans ces cas, le département renonce en principe immédiatement aux services de la suppléante ou du suppléant.
-2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits retenus et la décision envisagée.
+2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 Art. 125 (20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 En cas de rupture de l’engagement en cours d’année scolaire, les suppléantes et les suppléants reçoivent une indemnité de vacances de 16% calculée sur le montant du traitement
@@ -1175,7 +1174,7 @@ b) prononcée par la conseillère ou le conseiller d'Etat chargé du départemen
 2° la réduction du traitement à l'intérieur de la classe de fonction.
 Art. 137 (20) Procédure
 1 Les faits sont établis conformément à la loi sur la procédure administrative, du 12 septembre 1985 (art. 18 et suivants).
-2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits qui lui sont reprochés et la sanction envisagée.
+2 La sanction est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 
 Chapitre IV(20) Fin des rapports de service
 Art. 138 (20) Résiliation des rapports de service avant la fin de l'année scolaire
@@ -1187,7 +1186,7 @@ b) avec préavis de 3 mois pour la fin d'un mois :
 2° en cas d'inaptitude à observer les devoirs liés à la fonction,
 3° en cas de disparition durable d'un motif d'engagement.
 Dans ces cas, le département renonce en principe immédiatement aux services de la suppléante ou du suppléant.
-2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu et invité à se prononcer sur les faits retenus et la décision envisagée.
+2 La décision est notifiée par lettre motivée après que l'intéressé a été entendu. (30)
 Art. 139 (20) Echéance et rupture de l’engagement
 1 Les rapports de service cessent dès le moment où le contrat arrive à échéance.
 2 En cas de rupture de l’engagement en cours d’année scolaire, les suppléantes et les suppléants reçoivent une indemnité de vacances de 16% calculée sur le montant du traitement
@@ -1198,8 +1197,8 @@ Art. 140 (20) Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsque la suppléante ou le suppléant n'est plus en mesure, pour des raisons de
 santé ou d'invalidité, de remplir ses devoirs de fonction.
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser la suppléante ou le suppléant dans une autre fonction.
-
 3 L’incapacité de remplir les devoirs de service, à moins qu’elle ne soit reconnue d’un commun accord par le département, la caisse de prévoyance et la suppléante ou le suppléant,
+
 doit être constatée par le médecin-conseil de l’Etat, à la suite d’un examen médical approfondi pratiqué en collaboration avec le médecin de la caisse de prévoyance et le ou les
 médecins traitants de l'intéressé.
 4 Les statuts de la caisse de prévoyance sont réservés.
@@ -1272,7 +1271,6 @@ Art. 153 (20) Nature de l’engagement
 3 Les dispositions du titre dixième du code des obligations sont applicables, dans la mesure où le présent règlement n’y déroge pas.
 Art. 154 (20) Remise des pièces
 Chaque remplaçante ou remplaçant reçoit, au moment où son inscription a été enregistrée, tout document pouvant lui être utile pour l’accomplissement de sa tâche, ainsi que les
-
 indications relatives à sa rémunération.
 
 Chapitre II Rémunération, absences
@@ -1353,8 +1351,8 @@ Modifications du 10 novembre 2010
 qui étaient sous le statut de maîtresses ou maîtres en formation durant l'année scolaire 2009-2010 voient, pour l'année scolaire 2010-2011, leur statut de stagiaire adapté de la manière
 suivante, et ce en dérogation aux articles 100, alinéa 2, et 101 :
 a) la durée de leur contrat d'engagement s'étend du 1 er septembre 2010 au 31 août 2011;
-
 b) le paiement du salaire annuel (13e salaire inclus) est effectué sur 12 mois;
+
 c) une fiche d'engagement annuel leur est remise.
 En dérogation à l'article 111, les articles 93 à 96 dans leur teneur du 9 juin 2010, réglant la fin des rapports de service pour les maîtresses et maîtres en formation dans l’enseignement
 professionnel, s’appliquent par analogie.
@@ -1455,3 +1453,5 @@ n.t. : 67, titre VII, 113, 114, 152, 159 (note), 159/3
 14.12.2011 17.12.2011
 29. n. : 50
 21.12.2011 29.12.2011
+30. n.t. : 57/2, 57/5, 75A, 78/2, 82/1, 92A/2, 95/2, 110/2, 122/2, 124/2, 137/2, 138/2
+18.01.2012 25.01.2012
