@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convenzione del 10 marzo 1988 per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20100728-it-pdf-a.pdf"
+version: "2012-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20120126/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20120126-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 28 settembre 19923
 Ratificata dalla Svizzera con strumento depositato il 12 marzo 1993
 Entrata in vigore per la Svizzera il 10 giugno 1993
 
-(Stato 28 luglio 2010)
+(Stato 26 gennaio 2012)
 
 Gli Stati Parte della presente Convenzione,
 tenendo presente gli obiettivi ed i principi della Carta delle Nazioni Unite4 relativi al
@@ -531,7 +531,7 @@ Fatto a Roma il dieci marzo millenovecentottantotto.
 
 Navigazione
 
-Campo di applicazione il 4 maggio 20106
+Campo di applicazione il 26 gennaio 20126
 Stati partecipanti
 
 Ratifica
@@ -574,9 +574,6 @@ Cipro
 Comore
 Corea (Sud)
 Costa Rica
-Croazia
-Cuba*
-Danimarca*
 
 23 settembre
 19 giugno
@@ -613,9 +610,6 @@ Danimarca*
 6 marzo
 14 maggio
 25 marzo
-18 agosto
-20 novembre
-25 agosto
 
 6
 
@@ -658,9 +652,6 @@ Entrata in vigore
 2008 A
 2003 A
 2003
-2005 A
-2001 A
-1995
 
 22 dicembre
 17 settembre
@@ -697,9 +688,11 @@ Entrata in vigore
 4 giugno
 12 agosto
 23 giugno
-16 novembre
-18 febbraio
-23 novembre
+
+RU 1993 1921, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381, 2010 2295 e
+2012 671.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2003
 2002
@@ -736,13 +729,6 @@ Entrata in vigore
 2008
 2003
 2003
-2005
-2002
-1995
-
-Completa quelli in RU 1993 1921, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381 e
-2010 2295. Una versione aggiornata del campo d’applicazione è pubblicata sul sito
-Internet del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.747.71
 
@@ -758,6 +744,9 @@ successione (S)
 
 Entrata in vigore
 
+Croazia
+Cuba*
+Danimarca*
 Dominica
 Dominicana, Repubblica
 Ecuador
@@ -779,6 +768,7 @@ Gibuti
 Giordania
 Grecia
 Grenada
+Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau
@@ -795,13 +785,12 @@ Italia
 Kazakstan
 Kenya
 Kiribati
-Kuwait
-Lettonia
-Libano
-Liberia
-Libia
-Liechtenstein
 
+18 agosto
+2005 A
+20 novembre 2001 A
+25 agosto
+1995
 31 agosto
 2001 A
 3 luglio
@@ -837,6 +826,8 @@ Liechtenstein
 1993
 9 gennaio
 2002 A
+26 agosto
+2009
 1° febbraio 2005 A
 14 gennaio
 2004 A
@@ -864,16 +855,10 @@ Liechtenstein
 21 gennaio
 2002 A
 17 novembre 2005 A
-30 giugno
-2003 A
-4 dicembre 2002 A
-16 dicembre 1994 A
-5 ottobre
-1995
-8 agosto
-2002 A
-8 novembre 2002 A
 
+16 novembre
+18 febbraio
+23 novembre
 29 novembre
 1° ottobre
 8 giugno
@@ -895,6 +880,7 @@ Liechtenstein
 30 settembre
 9 settembre
 9 aprile
+24 novembre
 2 maggio
 13 aprile
 12 gennaio
@@ -911,13 +897,10 @@ Liechtenstein
 22 febbraio
 21 aprile
 16 febbraio
-28 settembre
-4 marzo
-16 marzo
-3 gennaio
-6 novembre
-6 febbraio
 
+2005
+2002
+1995
 2001
 2008
 2003
@@ -939,6 +922,7 @@ Liechtenstein
 2004
 1993
 2002
+2009
 2005
 2004
 2009
@@ -955,12 +939,7 @@ Liechtenstein
 2004
 2002
 2006
-2003
-2003
-1995
-1996
-2002
-2003
+
 13
 
 0.747.71
@@ -974,7 +953,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Kuwait
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
+Liechtenstein
 Lituania
+Lussemburgo
 Macedonia
 Madagascar
 Mali
@@ -1000,26 +987,24 @@ Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi
+Aruba
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Pakistan
 Palau
 Panama
 Paraguay
 Perù
-Polonia
-Portogallo*
-Qatar*
-Regno Unito
-Isola di Man
-Romania
-Russia*
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Samoa
-São Tomé e Príncipe
-Seicelle
 
+30 giugno
+7 novembre
+4 dicembre
+16 dicembre
+5 ottobre
+8 agosto
+8 novembre
 30 gennaio
+5 gennaio
 7 agosto
 15 settembre
 29 aprile
@@ -1045,30 +1030,17 @@ Seicelle
 10 giugno
 24 settembre
 5 marzo
-20 settembre
-4 dicembre
-3 luglio
-12 novembre
-19 luglio
-25 giugno
-5 gennaio
-18 settembre
-3 maggio
-8 febbraio
-2 giugno
-4 maggio
-17 gennaio
-20 maggio
-9 ottobre
-18 maggio
-5 maggio
-24 gennaio
-
-14
-
-Entrata in vigore
+15 dicembre
 
 2003 A
+2011 A
+2002 A
+1994 A
+1995
+2002 A
+2002 A
+2003 A
+2011 A
 2007 A
 2006
 2002 A
@@ -1094,27 +1066,24 @@ Entrata in vigore
 1999
 1990 A
 1992
-2000 A
-2001 A
-2002 A
-2004 A
-2001 A
-1991
-1996 A
-2003 A
-1991
-1999
-1993 A
-2001
-2002 A
-2004 A
-2001 A
-2004 A
-2006 A
-1989
+2004
 
+28 settembre 2003
+5 febbraio
+2012
+4 marzo
+2003
+16 marzo
+1995
+3 gennaio
+1996
+6 novembre 2002
+6 febbraio
+2003
 30 aprile
 2003
+5 aprile
+2011
 5 novembre 2007
 14 dicembre 2006
 28 luglio
@@ -1157,40 +1126,39 @@ Entrata in vigore
 1992
 3 giugno
 1992
-19 dicembre 2000
+15 dicembre 2004
+
+10 ottobre
+20 settembre
+4 dicembre
+3 luglio
+12 novembre
+19 luglio
+
+2010
+2000 A
+2001 A
+2002 A
+2004 A
+2001 A
+
+10 ottobre
+19 dicembre
 4 marzo
-2002
 1° ottobre
-2002
 10 febbraio
-2005
 17 ottobre
-2001
-1° marzo
-1992
-4 aprile
-1996
-17 dicembre 2003
-1° marzo
-1992
-7 maggio
-1999
-31 agosto
-1993
-2 agosto
-2001
-17 aprile
+
+14
+
+Entrata in vigore
+
+2010
+2000
 2002
-18 agosto
-2004
-7 gennaio
 2002
-16 agosto
-2004
-3 agosto
-2006
-1° marzo
-1992
+2005
+2001
 
 0.747.71
 
@@ -1204,6 +1172,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Polonia
+Portogallo*
+Qatar*
+Regno Unito*
+Isola di Man
+Romania
+Russia*
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
+São Tomé e Príncipe
+Seicelle
 Senegal
 Serbia
 Singapore
@@ -1232,10 +1213,20 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
-Vanuatu
-Vietnam*
-Yemen
 
+25 giugno
+5 gennaio
+18 settembre
+3 maggio
+8 febbraio
+2 giugno
+4 maggio
+17 gennaio
+20 maggio
+9 ottobre
+18 maggio
+5 maggio
+24 gennaio
 9 agosto
 10 maggio
 3 febbraio
@@ -1264,15 +1255,22 @@ Yemen
 9 novembre
 10 agosto
 25 settembre
-18 febbraio
-12 luglio
-30 giugno
-
-*
-**
 
 Entrata in vigore
 
+1991
+1996 A
+2003 A
+1991
+1999
+1993 A
+2001
+2002 A
+2004 A
+2001 A
+2004 A
+2006 A
+1989
 2004 A
 2004 A
 2004 A
@@ -1301,10 +1299,20 @@ Entrata in vigore
 1989
 2001 A
 2000 A
-1999 A
-2002 A
-2000 A
 
+1° marzo
+4 aprile
+17 dicembre
+1° marzo
+7 maggio
+31 agosto
+2 agosto
+17 aprile
+18 agosto
+7 gennaio
+16 agosto
+3 agosto
+1° marzo
 7 novembre
 8 agosto
 3 maggio
@@ -1333,10 +1341,20 @@ Entrata in vigore
 1° marzo
 8 novembre
 24 dicembre
-19 maggio
-10 ottobre
-28 settembre
 
+1992
+1996
+2003
+1992
+1999
+1993
+2001
+2002
+2004
+2002
+2004
+2006
+1992
 2004
 2004
 2004
@@ -1365,21 +1383,50 @@ Entrata in vigore
 1992
 2001
 2000
-1999
-2002
-2000
-
-Riserve e dichiarazioni
-Obiezioni
-Le riserve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo in inglese
-può essere consultato sul sito Internet dell’Organizzazione internazionale marittima
-(IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 15
 
 0.747.71
 
+Navigazione
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Vanuatu
+Vietnam*
+Yemen
+
+18 febbraio
+12 luglio
+30 giugno
+
+*
+**
+
 16
 
-Navigazione
+Entrata in vigore
+
+1999 A
+2002 A
+2000 A
+
+19 maggio
+10 ottobre
+28 settembre
+
+1999
+2002
+2000
+
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo in inglese
+può essere consultato sul sito Internet dell’Organizzazione internazionale marittima
+(IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale
+pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
