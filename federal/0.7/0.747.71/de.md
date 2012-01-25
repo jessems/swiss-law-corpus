@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Übereinkommen vom 10. März 1988 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20100728-de-pdf-a.pdf"
+version: "2012-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20120126/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20120126-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 28. September 19923
 Schweizerische Ratifikationsurkunde hinterlegt am 12. März 1993
 In Kraft getreten für die Schweiz am 10. Juni 1993
 
-(Stand am 28. Juli 2010)
+(Stand am 26. Januar 2012)
 
 Die Vertragsstaaten dieses Übereinkommens –
 in Anbetracht der Ziele und Grundsätze der Charta der Vereinten Nationen4 betreffend die Wahrung des Weltfriedens und der internationalen Sicherheit sowie die
@@ -508,7 +508,7 @@ Geschehen zu Rom am 10. März 1988.
 
 Schifffahrt
 
-Geltungsbereich am 4. Mai 20106
+Geltungsbereich am 26. Januar 20126
 Vertragsstaaten
 
 Ratifikation
@@ -553,6 +553,7 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
+Fidschi
 
 23. September 2003 B
 8. Januar
@@ -617,6 +618,8 @@ Estland
 7. Dezember 2000 B
 15. Februar
 2002 B
+21. Mai
+2008 B
 
 22. Dezember 2003
 8. April
@@ -678,14 +681,15 @@ Estland
 2001
 16. Mai
 2002
+19. August
+2008
 
 6
 
 12
 
-AS 1993 1921, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381 und 2010 2295.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1993 1921, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381, 2010 2295 und
+2012 671. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA www.eda.admin.ch/vertraege).
 
 0.747.71
 
@@ -699,7 +703,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Fidschi
 Finnland
 Frankreich*
 Gambia
@@ -707,6 +710,7 @@ Georgien
 Ghana
 Grenada
 Griechenland
+Guatemala
 Guinea
 Guinea-Bissau
 Guyana
@@ -733,18 +737,17 @@ Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait
+Lesotho
 Lettland
 Libanon
 Liberia
 Libyen
 Liechtenstein
 Litauen
+Luxemburg
 Madagaskar
 Mali
-Malta
 
-21. Mai
-2008 B
 12. November 1998
 2. Dezember 1991
 1. November 1991 B
@@ -755,6 +758,8 @@ Malta
 2002 B
 11. Juni
 1993
+26. August
+2009
 1. Februar
 2005 B
 14. Oktober 2008 B
@@ -799,6 +804,7 @@ Malta
 20. November 2001 B
 30. Juni
 2003 B
+7. November 2011 B
 4. Dezember 2002 B
 16. Dezember 1994 B
 5. Oktober 1995
@@ -807,13 +813,12 @@ Malta
 8. November 2002 B
 30. Januar
 2003 B
+5. Januar
+2011 B
 15. September 2006
 29. April
 2002 B
-20. November 2001 B
 
-19. August
-2008
 10. Februar
 1999
 1. März
@@ -826,6 +831,7 @@ Malta
 9. April
 2002
 9. September 1993
+24. November 2009
 2. Mai
 2005
 12. Januar
@@ -869,6 +875,8 @@ Malta
 18. Februar
 2002
 28. September 2003
+5. Februar
+2012
 4. März
 2003
 16. März
@@ -880,12 +888,11 @@ Malta
 2003
 30. April
 2003
+5. April
+2011
 14. Dezember 2006
 28. Juli
 2002
-18. Februar
-2002
-
 13
 
 0.747.71
@@ -899,6 +906,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Malta
 Marokko
 Marshallinseln
 Mauretanien
@@ -917,6 +925,9 @@ Nauru
 Neuseeland
 Nicaragua
 Niederlande
+Aruba
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Niger
 Nigeria
 Niue
@@ -940,9 +951,8 @@ Schweden
 Schweiz
 Senegal
 Serbien
-Seychellen
-Singapur
 
+20. November 2001 B
 8. Januar
 2002
 29. November 1994 B
@@ -973,8 +983,42 @@ Singapur
 1999
 4. Juli
 2007 B
-5. März
-1992
+
+18. Februar
+2002
+8. April
+2002
+27. Februar
+1995
+16. April
+2008
+1. November 2004
+5. November 2007
+11. August
+1994
+11. Mai
+2003
+9. Januar
+2006
+25. April
+2002
+20. Februar
+2006
+3. Juni
+2006
+8. April
+2003
+18. Dezember 2003
+18. Oktober 2004
+9. November 2005
+8. September 1999
+2. Oktober 2007
+
+15. Dezember 2004
+
+15. Dezember 2004
+
+10. Oktober 2010
 30. August
 2006 B
 24. Februar
@@ -1015,40 +1059,8 @@ Singapur
 2004 B
 10. Mai
 2004 B
-24. Januar
-1989
-3. Februar
-2004 B
 
-8. April
-2002
-27. Februar
-1995
-16. April
-2008
-1. November 2004
-5. November 2007
-11. August
-1994
-11. Mai
-2003
-9. Januar
-2006
-25. April
-2002
-20. Februar
-2006
-3. Juni
-2006
-8. April
-2003
-18. Dezember 2003
-18. Oktober 2004
-9. November 2005
-8. September 1999
-2. Oktober 2007
-3. Juni
-1992
+10. Oktober 2010
 28. November 2006
 24. Mai
 2004
@@ -1089,10 +1101,6 @@ Singapur
 7. November 2004
 8. August
 2004
-1. März
-1992
-3. Mai
-2004
 
 14
 
@@ -1108,6 +1116,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Seychellen
+Singapur
 Slowakei
 Slowenien
 Spanien
@@ -1142,6 +1152,10 @@ Insel Man
 Vietnam*
 Zypern
 
+24. Januar
+1989
+3. Februar
+2004 B
 8. Dezember 2000 B
 18. Juli
 2003 B
@@ -1198,6 +1212,10 @@ Zypern
 2. Februar
 2000 B
 
+1. März
+1992
+3. Mai
+2004
 8. März
 2001
 16. Oktober 2003
@@ -1262,7 +1280,8 @@ Zypern
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 15
 

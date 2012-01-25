@@ -4,8 +4,8 @@ sr: "0.747.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910"
 title: "Convention du 10 mars 1988 pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20100728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20100728-fr-pdf-a.pdf"
+version: "2012-01-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1910_1910_1910/20120126/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1910_1910_1910-20120126-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19922
 Instrument de ratification déposé par la Suisse le 12 mars 1993
 Entrée en vigueur pour la Suisse le 10 juin 1993
 
-(Etat le 28 juillet 2010)
+(Etat le 26 janvier 2012)
 
 Les Etats Parties à la présente Convention,
 ayant présents à l’esprit les buts et principes de la Charte des Nations Unies3 concernant le maintien de la paix et de la sécurité internationales et le développement de
@@ -517,7 +517,7 @@ Fait à Rome ce dix mars mil neuf cent quatre-vingt-huit.
 
 Navigation
 
-Champ d’application le 4 mai 20105
+Champ d’application le 26 janvier 20125
 Etats parties
 
 Ratification
@@ -561,7 +561,6 @@ Corée (Sud)
 Costa Rica
 Croatie
 Cuba*
-Danemark*
 
 23 septembre
 8 juillet
@@ -601,7 +600,6 @@ Danemark*
 25 mars
 18 août
 20 novembre
-25 août
 
 5
 
@@ -647,7 +645,6 @@ Entrée en vigueur
 2003
 2005 A
 2001 A
-1995
 
 22 décembre
 6 octobre
@@ -687,7 +684,6 @@ Entrée en vigueur
 23 juin
 16 novembre
 18 février
-23 novembre
 
 2003
 2005
@@ -727,11 +723,11 @@ Entrée en vigueur
 2003
 2005
 2002
-1995
 
-RO 1993 1921, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381 et 2010 2295.
+RO 1993 1921, 2002 3537, 2004 2753, 2005 3907, 2008 629 2381, 2010 2295
+et 2012 671.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 Répression d’actes illicites contre la sécurité de la navigation maritime
 
@@ -744,6 +740,7 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Danemark*
 Djibouti
 Dominique
 Egypte*
@@ -761,6 +758,7 @@ Géorgie
 Ghana
 Grèce
 Grenade
+Guatemala
 Guinée
 Guinée-Bissau
 Guinée équatoriale
@@ -782,14 +780,14 @@ Kazakhstan
 Kenya
 Kiribati
 Koweït
+Lesotho
 Lettonie
 Liban
 Libéria
 Libye
-Liechtenstein
-Lituanie
-Macédoine
 
+25 août
+1995
 9 juin
 2004 A
 31 août
@@ -817,6 +815,8 @@ Macédoine
 1993
 9 janvier
 2002 A
+26 août
+2009
 1er février
 2005 A
 14 octobre
@@ -854,18 +854,15 @@ Macédoine
 17 novembre 2005 A
 30 juin
 2003 A
+7 novembre 2011 A
 4 décembre 2002 A
 16 décembre 1994 A
 5 octobre
 1995
 8 août
 2002 A
-8 novembre 2002 A
-30 janvier
-2003 A
-7 août
-2007 A
 
+23 novembre
 7 septembre
 29 novembre
 8 avril
@@ -883,6 +880,7 @@ Macédoine
 30 janvier
 9 septembre
 9 avril
+24 novembre
 2 mai
 12 janvier
 13 avril
@@ -904,14 +902,13 @@ Macédoine
 21 avril
 16 février
 28 septembre
+5 février
 4 mars
 16 mars
 3 janvier
 6 novembre
-6 février
-30 avril
-5 novembre
 
+1995
 2004
 2001
 1993
@@ -929,6 +926,7 @@ Macédoine
 2003
 1993
 2002
+2009
 2005
 2009
 2004
@@ -950,13 +948,11 @@ Macédoine
 2002
 2006
 2003
+2012
 2003
 1995
 1996
 2002
-2003
-2003
-2007
 13
 
 0.747.71
@@ -968,6 +964,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
 Madagascar
 Mali
 Malte
@@ -979,7 +979,7 @@ Micronésie
 Moldova*
 Monaco
 Mongolie
-Monténégro
+Monténégro*
 Mozambique*
 Myanmar*
 Namibie
@@ -998,6 +998,9 @@ Palaos
 Panama
 Paraguay
 Pays-Bas
+Aruba
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou
 Philippines
 Pologne
@@ -1006,14 +1009,11 @@ Qatar*
 République dominicaine
 République tchèque
 Roumanie
-Royaume-Uni
-Ile de Man
-Russie*
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Vincent-et-les Grenadines
-Samoa
 
+8 novembre
+30 janvier
+5 janvier
+7 août
 15 septembre
 29 avril
 20 novembre
@@ -1044,26 +1044,12 @@ Samoa
 3 juillet
 12 novembre
 5 mars
-19 juillet
-6 janvier
-25 juin
-5 janvier
-18 septembre
-3 juillet
-10 décembre
-2 juin
-3 mai
-8 février
-4 mai
-20 mai
-17 janvier
-9 octobre
-18 mai
+15 décembre
 
-14
-
-Entrée en vigueur
-
+2002 A
+2003 A
+2011 A
+2007 A
 2006
 2002 A
 2001 A
@@ -1094,22 +1080,15 @@ Entrée en vigueur
 2002 A
 2004 A
 1992
-2001 A
 2004
-1991
-1996 A
-2003 A
-2008 A
-2004 A
-1993 A
-1991
-1999
-2001
-2004 A
-2002 A
-2001 A
-2004 A
 
+6 février
+2003
+30 avril
+2003
+5 avril
+2011
+5 novembre 2007
 14 décembre 2006
 28 juillet
 2002
@@ -1160,35 +1139,51 @@ Entrée en vigueur
 2005
 3 juin
 1992
+15 décembre 2004
+
+10 octobre
+19 juillet
+6 janvier
+25 juin
+5 janvier
+18 septembre
+3 juillet
+10 décembre
+2 juin
+
+2010
+2001 A
+2004
+1991
+1996 A
+2003 A
+2008 A
+2004 A
+1993 A
+
+10 octobre
 17 octobre
-2001
 5 avril
-2004
 1er mars
-1992
 4 avril
-1996
-17 décembre 2003
+17 décembre
 1er octobre
-2008
 10 mars
-2005
 31 août
-1993
-1er mars
-1992
-7 mai
-1999
-2 août
+
+14
+
+Entrée en vigueur
+
+2010
 2001
-18 août
 2004
-17 avril
-2002
-7 janvier
-2002
-16 août
-2004
+1992
+1996
+2003
+2008
+2005
+1993
 
 Répression d’actes illicites contre la sécurité de la navigation maritime
 
@@ -1197,6 +1192,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Royaume-Uni
+Ile de Man
+Russie*
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
+Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -1225,6 +1227,13 @@ Vanuatu
 Vietnam*
 Yémen
 
+3 mai
+8 février
+4 mai
+20 mai
+17 janvier
+9 octobre
+18 mai
 5 mai
 9 août
 10 mai
@@ -1254,11 +1263,19 @@ Yémen
 30 juin
 
 *
+**
 
 0.747.71
 
 Entrée en vigueur
 
+1991
+1999
+2001
+2004 A
+2002 A
+2001 A
+2004 A
 2006 A
 2004 A
 2004 A
@@ -1287,6 +1304,13 @@ Entrée en vigueur
 2002 A
 2000 A
 
+1er mars
+7 mai
+2 août
+18 août
+17 avril
+7 janvier
+16 août
 3 août
 7 novembre
 8 août
@@ -1315,6 +1339,13 @@ Entrée en vigueur
 10 octobre
 28 septembre
 
+1992
+1999
+2001
+2004
+2002
+2002
+2004
 2006
 2004
 2004
@@ -1347,9 +1378,8 @@ Réserves et déclarations.
 Objections.
 Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en anglais
 pourront être consultés à l’adresse du site Internet de l’Organisation maritime
-internationale (OMI): http://www.imo.org/
-ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+internationale (OMI): www.imo.org ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 
 15
 
