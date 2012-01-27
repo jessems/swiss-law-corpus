@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30"
 title: "Loi sur les droits d’enregistrement"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/175223/fr"
+version: "2012-01-28"
+source: "https://www.lexfind.ch/tolv/175225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31401"
 format: "pdf"
 ---
@@ -806,6 +806,13 @@ a) les reconnaissances de biens propres, d’apports et de biens réservés ou d
 matrimonial; l’administration de l’enregistrement et du timbre peut exiger la justification que les biens ont effectivement la qualité de biens propres, d’apports et de biens réservés
 ou de remploi;(19)
 b) les reconnaissances faites par les parents, tuteurs, curateurs et conseils légaux, de biens dont ils sont redevables en raison de leurs fonctions.
+Art. 90A(59) Titres authentiques exécutoires
+1 Sont exempts de tous droits les titres authentiques exécutoires portant sur des prestations qui découlent d’actes, écrits et pièces obligatoirement soumis à l’enregistrement.
+2 Il est perçu un droit de 1‰ sur les titres authentiques exécutoires portant sur des prestations en argent qui découlent d’autres actes, écrits et pièces. Si plusieurs prestations y sont
+prévues dans un rapport de réciprocité ou de subsidiarité entre elles, le droit n’est perçu que sur la prestation du plus haut montant. Si le titre porte aussi sur des prestations autres
+qu’en argent, aucun droit n’est perçu sur celles-ci.
+3 Sont soumis au droit fixe de 50 F les titres authentiques exécutoires ne portant que sur des prestations autres qu’en argent, quel que soit le nombre de ces prestations.
+4 Dans le cas des alinéas 2 et 3, les conventions de base et leurs annexes éventuelles ne sont soumises elles-mêmes à aucun droit.
 
 Titre XI(14) Cessions de créances
 Art. 91(14) Taux
@@ -840,6 +847,7 @@ Quelles que soient les énonciations de l’acte constitutif d’une rente perp�
 Art. 99 Contrats d’entretien viager
 1 Les contrats d’entretien viager sont taxés sur la valeur du capital aliéné; toutefois, si la valeur capitalisée de l’entretien viager est inférieure ou supérieure au capital aliéné, le droit de
 donation est perçu sur la différence.
+
 2 La valeur de l’entretien viager est calculée selon les normes du droit civil (art. 521 et suivants du code des obligations).
 
 Titre XIII Cautionnements
@@ -847,7 +855,6 @@ Art. 100 Tarif
 1 Tout acte de cautionnement, même garanti par une constitution de gage immobilier, est soumis aux droits fixes suivants :
 a) 2 F pour les cautionnements d’un montant total exprimé ne dépassant pas 10 000 F;
 b) 4 F pour les cautionnements d’un montant total exprimé supérieur à 10 000 F, mais ne dépassant pas 20 000 F;
-
 c) 10 F pour les cautionnements d’un montant total exprimé supérieur à 20 000 F, mais ne dépassant pas 50 000 F;
 d) 20 F pour les cautionnements d’un montant total exprimé supérieur à 50 000 F, mais ne dépassant pas 100 000 F;
 e) 50 F pour les cautionnements d’un montant total exprimé supérieur à 100 000 F.
@@ -927,6 +934,7 @@ a) les testaments et les codicilles;
 b) les actes de constitution et de dissolution de sociétés et de fondations et ceux par lesquels leurs statuts sont modifiés, sans préjudice des droits proportionnels auxquels
 peuvent donner lieu les stipulations qui y sont contenues;
 c) les actes de réquisition de mutation au registre foncier ensuite de décès;
+
 d) les actes d’adoption; le droit est perçu pour chaque personne adoptée.
 Art. 115 Droit fixe de 5 francs
 Sont soumis au droit fixe de 5 F :
@@ -936,7 +944,6 @@ b) les actes d’attestation d’héritiers;
 c) les envois en possession résultant d’ordonnances de la Justice de paix; toutefois, ceux délivrés en application de l’article 466 du code civil en faveur d’institutions désignées
 par le droit cantonal sont exempts de droit;
 d) les actes de constitution de conseils de famille;
-
 e) les actes d’émancipation.
 Art. 116 Droit fixe de 2 francs
 Sont soumis au droit fixe de 2 F :
@@ -1020,6 +1027,7 @@ Art. 124 Compromis et jugements arbitraux
 compétente, si aucune des parties n’est effectivement domiciliée dans le canton, le jour de la signature de ce compromis d’arbitrage.
 2 Cette convention est assujettie :
 a) à un droit fixe de 5 F;
+
 b) à un droit proportionnel de 1‰, qui ne peut excéder la somme de 1 500 F, sur l’obligation de payer une somme ou sur tous engagements similaires; il n’est perçu aucun
 centime additionnel sur ces droits;(32)
 c) aux droits prévus par la présente loi, sur tous les autres actes et opérations mentionnés dans ladite convention et ses annexes, à moins que lesdits actes et opérations n’aient
@@ -1029,7 +1037,6 @@ dans le canton, le jour de la signature du compromis d’arbitrage.
 4 Ces jugements sont soumis :
 a) à un droit fixe de 20 F;
 b) à un droit proportionnel de 1‰, qui ne peut excéder la somme de 1 500 F, sur toute condamnation au paiement de sommes ou à des prestations; il n’est perçu aucun centime
-
 additionnel sur ces droits;(32)
 c) aux droits prévus par la présente loi sur tous les actes et opérations mentionnés dans la minute et ses annexes, à moins que lesdits actes et opérations n’aient été
 préalablement enregistrés.
@@ -1077,8 +1084,7 @@ b) les décisions rendues en application de la législation sur le relèvement e
 c) les jugements et arrêts en matière d’assurance militaire et ceux rendus en application de la loi fédérale sur l’assurance-maladie, du 18 mars 1994, de la loi fédérale sur
 l’assurance-accidents, du 20 mars 1981, et de la loi fédérale sur l’assurance-invalidité, du 19 juin 1959;(33)
 d) les arrêts, jugements et décisions rendus dans les cas où le Ministère public intente une action;
-e) les arrêts rendus dans les cas visés aux lettres d et e de l’article 125 de la présente loi et aux articles 25 et 28 de la loi pour l’application dans le canton de Genève de la loi
-fédérale sur la poursuite pour dettes et la faillite;
+e) les arrêts rendus dans les cas visés à la lettre e de l’article 125 de la présente loi; (59)
 f) les certificats délivrés par le greffier constatant le dépôt au greffe de pièces, objets et valeurs;
 g) les actes de signification, d’ajournement et d’appel, de même que les citations faits par le ministère d’un huissier ou par voie postale; (55)
 h) les procès-verbaux de non-conciliation;
@@ -1111,13 +1117,13 @@ Art. 134 Dispositions relatives aux greffiers
 1 Le greffier de la Justice de paix et du Tribunal tutélaire (31) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 118, 120, 129 et 130.
 2 Le greffier du Tribunal civil (56) est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 122, 124, 129 et 130.
 3 Le greffier de la Cour de justice est tenu de faire enregistrer tous les actes, pièces et documents énumérés aux articles 126, 129 et 130.
+
 Art. 135 Dispositions relatives aux préposés aux offices des poursuites et des faillites
 Les préposés aux offices des poursuites et des faillites sont tenus de faire enregistrer tous les actes et procès-verbaux dressés par eux, portant transfert d’immeubles, tant en pleine
 propriété qu’en nue-propriété ou usufruit.
 Art. 136 Dispositions relatives au conservateur du registre foncier
 1 Le conservateur du registre foncier est tenu de faire enregistrer tous les actes dressés par lui dont l’enregistrement est obligatoire en application de la présente loi.
 2 Sous réserve des exceptions prévues par la loi, il ne peut accepter aucune réquisition qui ne soit enregistrée ou qui ne résulte pas d’un titre enregistré.
-
 Art. 137 Dispositions relatives au service de surveillance des fondations et des institutions de prévoyance
 1 L'autorité cantonale de surveillance des fondations et des institutions de prévoyance est tenue d'informer l'administration de l'enregistrement et du timbre de toute libéralité faite aux
 institutions placées sous sa surveillance et ce dans le délai de 10 jours à compter de la date où elle en a eu connaissance.(57)
@@ -1196,6 +1202,7 @@ Art. 150 Renseignements à fournir par les administrations et par les autorités
 1 Les administrations publiques cantonales et communales, les institutions dépendant de l’Etat, les greffes des tribunaux et, sur demande, les autorités judiciaires, sont tenus de fournir
 gratuitement à l’administration de l’enregistrement et du timbre tous les renseignements dont ils disposent, utiles au contrôle des actes et opérations soumis obligatoirement ou
 facultativement à l’enregistrement.
+
 2 Il en est de même des administrations fédérales dans la mesure où elles sont tenues elles-mêmes de fournir ces renseignements.
 Art. 151 Attributions de l’administration de l’enregistrement et du timbre
 Toutes les décisions et opérations incombant à l’administration de l’enregistrement et du timbre en vertu de la présente loi sont prises et exécutées sous la signature de son directeur
@@ -1203,7 +1210,6 @@ ou du remplaçant de celui-ci et sous l’autorité du conseiller d’Etat charg
 Art. 152 Dispositions relatives au préposé à l’enregistrement
 1 Dès le dépôt de la pièce à enregistrer ou de la déclaration relative aux opérations soumises à l’enregistrement, le préposé à l’enregistrement doit procéder :
 a) en vue de la perception des droits, au contrôle de la nature et de la valeur des éléments de l’acte ou de l’opération;
-
 b) à la transcription résumée de l’acte ou de l’opération sur un registre destiné à cet effet; il mentionne le droit afférent à chacune des dispositions donnant lieu à taxation.
 Attestation d’enregistrement et de paiement
 
@@ -1291,13 +1297,13 @@ Compromis et jugements arbitraux
 7 Les droits afférents à toute convention valant compromis d’arbitrage défini à l’article 124, alinéa 1, sont supportés par les parties signataires de la convention.
 8 Les droits afférents aux jugements arbitraux rendus exécutoires, définis à l’article 124, alinéa 3, sont supportés en ce qui concerne les droits fixes et proportionnels visés audit article
 par les personnes condamnées au paiement de sommes ou de prestations.
+
 9 Toutefois, les droits prévus à l’article 124, alinéa 4, lettre c, sont supportés par les personnes mentionnées aux alinéas 1 et 2 du présent article.
 Art. 164 Assistance judiciaire
 1 Les droits prévus par la présente loi sont dus, même si la personne qui doit les supporter est au bénéfice de l’assistance judiciaire.
 2 Le greffier verse ces droits à l’administration de l’enregistrement et du timbre, dans le délai prévu par la présente loi.
 Art. 165 Envoi d’un bordereau
 1 L’administration de l’enregistrement et du timbre envoie un bordereau dans les cas où la loi prévoit une telle notification, notamment pour le recouvrement des droits prévus aux
-
 articles 45, 57, alinéa 5, et 130, ainsi que dans le cas où cette administration le juge nécessaire.
 2 Le délai de paiement des droits est de 30 jours au moins à compter de l’envoi du bordereau. Ce dernier indique les modalités de réclamation et de recours.
 3 Dans les cas visés ci-dessus, la mention de l’enregistrement n’est transcrite sur l’acte ou la déclaration d’opération que lorsque la totalité des droits a été acquittée.
@@ -1344,9 +1350,10 @@ b) en cas de silence du débiteur des droits ou de son mandataire;
 c) en cas de refus du débiteur ou de son mandataire de fournir les justifications requises.
 2 Tout paiement fait au mépris de cette défense n’est pas opposable à l’administration de l’enregistrement et du timbre et rend ceux qui l’ont fait solidairement responsables des droits.
 Le recouvrement des droits s’opère comme à l’égard de tout débiteur de droits d’enregistrement.
-Art. 173 (55) Hypothèque légale
-Les droits d'enregistrement sont au bénéfice d'une hypothèque légale sans inscription dans les termes prévus par l'article 160 de la loi d'application du code civil suisse et autres lois
-fédérales en matière civile, du 28 novembre 2010.
+Art. 173 (58) Hypothèque légale
+1 La part des droits d’enregistrement, qui se rapporte à des immeubles, est au bénéfice d'une hypothèque légale sans inscription au sens de l'article 836 du code civil suisse et dans les
+termes prévus par l’article 160 de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010.
+2 L’hypothèque légale ne peut viser que des immeubles qui sont ou ont été la propriété du contribuable.
 
 Titre XXIII Pénalités
 Art. 174 Inobservation des délais de déclaration
@@ -1375,6 +1382,7 @@ f) élude les obligations qui lui incombent dans la procédure de mainmise;
 g) indique sciemment un régime matrimonial ou des reprises non conformes au droit applicable ou déclare sciemment d’une manière inexacte, incomplète ou fausse les qualités
 et degrés de parenté des parties à l’acte ou à l’opération;
 h) appose une fausse mention d’enregistrement soit sur l’acte original, soit sur un certificat, extrait, copie, expédition ou répertoire;
+
 i) fait usage de documents, livres, pièces ou actes falsifiés, contrefaits ou altérés pour se soustraire totalement ou en partie au paiement des droits.
 3 Celui qui déclare un bien pour une valeur qui, ensuite de la procédure d’expertise prévue à l’article 10, se trouve majorée d’un tiers ou plus, est passible d’une amende; celle-ci est au
 maximum égale au montant de la différence des droits dus par le fait du supplément d’estimation; en cas de fraude, l’alinéa 1 reste applicable.
@@ -1383,7 +1391,6 @@ maximum égale au montant de la différence des droits dus par le fait du suppl�
 6 Est passible des mêmes pénalités que l’auteur des actes et omissions mentionnés au présent article, celui qui y incite ou qui intentionnellement ou par négligence y participe ou les
 favorise.
 Art. 176 Dispositions diverses
-
 1 Les pénalités prévues en cas d’inobservation des délais et en cas de fraude peuvent être cumulées.
 2 Le directeur de l’administration de l’enregistrement et du timbre fixe la quotité des amendes prévues aux articles 174 et 175.
 3 Le recouvrement des amendes a lieu de la même manière que celui des droits d’enregistrement.
@@ -1465,6 +1472,7 @@ s’appliquent.(55)
 Art. 184 Prolongation de délais
 1 La réclamation et le recours tardifs sont néanmoins recevables si le débiteur établit que, par suite de maladie grave dont il est atteint ou de service militaire, il a été empêché de
 présenter sa réclamation ou son recours en temps utile et qu’il l’a présenté dans les 10 jours après la disparition de l’empêchement.
+
 2 (52)
 3 Le conseiller d’Etat chargé du département des finances (27) statue sur la prolongation du délai en matière de réclamation tardive.
 4 Le Tribunal administratif de première instance (56) statue sur la prolongation de délai en matière de recours tardif. (52)
@@ -1473,7 +1481,6 @@ Art. 185 Prescription en matière fiscale
 1 Le droit de l’Etat d’assujettir aux droits d’enregistrement se prescrit par :
 a) 2 ans :
 1° à compter du jour de l’enregistrement de l’acte ou de l’opération, en cas de perception insuffisante à la suite d’une estimation erronée d’un élément de l’acte ou de
-
 l’opération enregistrée, d’une erreur de calcul ou de taxation, et en outre, en cas de donation, de fausse indication sur les qualités et degrés de parenté,
 2° à compter du jour de l’enregistrement d’un acte constatant une dette consécutive à une ouverture de crédit, sans égard à la date à laquelle le crédit a été effectivement
 réalisé,
@@ -1599,6 +1606,8 @@ des personnes physiques, du 27 septembre 2009 » : 27A/2
 a. : 125/d, 180/3
 56. n.t. : rectification selon 7C/1, B 2 05 (chap. III du titre XIX, 134/2, 149/5b, 179 (note), 179/1, 179/2, 179/3, 179/5, 180 (note), 180/1, 184/4)
 57. n.t. : 137/1
+58. n.t. : 173
+59. n. : 90A; n.t. : 128/e
 
 29.05.1970
 20.11.1970
@@ -1715,5 +1724,12 @@ a. : 125/d, 180/3
 
 26.09.2010 01.01.2011
 28.11.2010 01.01.2011
-01.01.2011 01.01.2011
-14.10.2011 01.01.2012
+01.01.2011
+14.10.2011
+18.11.2011
+27.11.2011
+
+01.01.2011
+01.01.2012
+01.01.2012
+28.01.2012
