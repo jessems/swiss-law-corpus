@@ -4,8 +4,8 @@ sr: "817.041.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/475"
 title: "Ordinanza del DFI del 13 luglio 2011 concernente il divieto d'importare e d'immettere sul mercato determinati germogli, semi e legumi provenienti dall'Egitto"
 lang: "it"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/475/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-475-20111101-it-pdf-a.pdf"
+version: "2012-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/475/20120130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-475-20120130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provenienti dall’Egitto
 
 817.041.1
 
-del 13 luglio 2011 (Stato 1° novembre 2011)
+del 13 luglio 2011 (Stato 30 gennaio 2012)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 33 della legge del 9 ottobre 19921 sulle derrate alimentari,
@@ -59,37 +59,37 @@ Designazione della merce
 
 ex 0709.9099
 ex 0709.9099
-0708
+ex 0709.9099
+ex 0709.9099
+ex 0709.9099
 0713
 
 Germogli di rucola
 Germogli di barbabietola, germogli di ravanello
-Legumi da granella, anche sgranati, freschi o refrigerati
-Legumi da granella secchi, sgranati, anche decorticati o
-spezzati
-Germogli di soia
-Fave di soia, anche frantumate
-Semi di barbabietole da zucchero
-Semi di erba medica
-Semi di ortaggi
-Semi di senape
-Altri semi e frutti oleosi, anche frantumati
-Semi di fieno greco
-Germogli di erba medica
 
-ex 0709.9099
-1201.00
-1209.10
-1209.2100
-1209.9100
+0910.9900
+1201
 1207.50
 1207.99
-0910.9900
-ex 0709.9099
+1209.10
+1209.2100
 
 3
 
 2
 
-Nuovo testo giusta il n. I dell’O del DFI del 17 ott. 2011, in vigore del 19 ott. 2011
-(RU 2011 4587).
+Germogli di legumi da granella, freschi o refrigerati
+
+Germogli di soia
+Germogli di erba medica
+Legumi da granella secchi, sgranati, anche decorticati,
+non frantumati
+Semi di fieno greco
+Fave di soia, non frantumate
+Semi di senape
+Altri semi e frutti oleosi, non frantumati
+Semi di barbabietole da zucchero
+Semi di erba medica
+
+Nuovo testo giusta il n. I dell’O del DFI del 17 gen. 2012, in vigore del 30 gen. 2012
+(RU 2012 457).
