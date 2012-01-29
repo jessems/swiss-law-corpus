@@ -4,8 +4,8 @@ sr: "817.041.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/475"
 title: "Verordnung des EDI vom 13. Juli 2011 über ein Verbot der Einfuhr und des Inverkehrbringens bestimmter Sprossen, Samen und Bohnen aus Ägypten"
 lang: "de"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/475/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-475-20111101-de-pdf-a.pdf"
+version: "2012-01-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/475/20120130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-475-20120130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über ein Verbot der Einfuhr und des Inverkehrbringens
 bestimmter Sprossen, Samen und Bohnen aus Ägypten
-vom 13. Juli 2011 (Stand am 1. November 2011)
+vom 13. Juli 2011 (Stand am 30. Januar 2012)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 33 des Lebensmittelgesetzes vom 9. Oktober 19921,
@@ -65,27 +65,25 @@ Sprossen von Roten Rüben, Rettichsprossen
 Sprossen von Leguminosen, frisch oder gekühlt
 Sprossen von Sojabohnen
 Sprossen von Luzernen
-Hülsenfrüchte, getrocknet und ausgelöst, auch geschält oder
-zerkleinert
+Hülsenfrüchte, getrocknet und ausgelöst, auch geschält, nicht
+geschrotet
 Samen von Bockshornklee
-Sojabohnen, auch geschrotet
+Sojabohnen, nicht geschrotet
 Senfsamen
-Ölsamen und ölhaltige Früchte, auch geschrotet
+Ölsamen und ölhaltige Früchte, nicht geschrotet
 Samen von Zuckerrüben
 Samen von Luzerne
-Samen von Gemüsen
 
 0910.9900
-1201.00
+1201
 1207.50
 1207.99
 1209.10
 1209.2100
-1209.9100
 
 3
 
 2
 
-Fassung gemäss Ziff. I der V des EDI vom 17. Okt. 2011, in Kraft seit 19. Okt. 2011
-(AS 2011 4587).
+Fassung gemäss Ziff. I der V des EDI vom 17. Jan. 2012, in Kraft seit 30. Jan. 2012
+(AS 2012 457).
