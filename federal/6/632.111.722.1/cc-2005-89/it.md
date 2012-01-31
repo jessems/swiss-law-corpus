@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Ordinanza del DFF del 27 gennaio 2005 concernente gli elementi mobili applicabili all'importazione di prodotti agricoli trasformati"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20110201-it-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20120201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20120201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,9 +13,9 @@ format: "pdf"
 Ordinanza del DFF
 concernente gli elementi mobili applicabili
 all’importazione di prodotti agricoli trasformati
-del 27 gennaio 2005 (Stato 1° febbraio 2011)
+del 27 gennaio 2005 (Stato 1° febbraio 2012)
 
-Il Dipartimento federale delle finanze,
+Il Dipartimento federale delle finanze (DFF),
 visti l’articolo 3 capoverso 1 dell’ordinanza del 22 dicembre 20041 concernente gli
 elementi di protezione industriale e gli elementi mobili applicabili all’importazione di
 prodotti agricoli trasformati;
@@ -106,7 +106,7 @@ Elemento
 mobile per le
 importazioni
 preferenziali
-dall’ UE
+dall’UE
 
 Elemento mobile
 per le altre
@@ -162,48 +162,48 @@ lordi
 220.05
 148.40
 
-26.30
-36.95
+26.05
+37.20
 139.00
 18.00
-36.95
+37.20
 139.00
-55.45
-37.25
+55.80
+36.80
 20.00
-485.45
-8.45
-179.85
+547.75
+12.50
+179.75
 179.30
-160.05
-160.05
-129.95
-129.95
-99.85
-99.85
-245.05
-244.40
-1.20
-2.45
-3.05
-43.85
-1.40
-1.20
-1.35
-1.75
-4.15
-5.65
-24.20
-31.00
+151.50
+151.50
+128.55
+128.55
+105.60
+105.60
+230.35
+230.35
+2.05
+4.10
+5.10
+45.75
+2.35
+2.05
+2.30
+2.90
+6.90
+9.40
+22.75
+35.35
 0.00
 0.00
 0.00
 0.00
 0.00
-601.95
-487.30
-257.95
-186.05
+681.40
+551.60
+292.00
+194.20
 
 Voce di tariffaa
 
@@ -250,12 +250,13 @@ Voce di tariffaa
 .2081
 .2082
 .2084
+.2085
 
 Elemento
 mobile per le
 importazioni
 preferenziali
-dall’ UE
+dall’UE
 
 Elemento mobile
 per le altre
@@ -311,50 +312,52 @@ lordi
 226.00
 144.20
 98.65
+65.05
 
-66.45
-97.80
-69.05
-49.30
-27.15
-40.15
-16.05
-65.30
-41.20
-25.15
-60.20
-20.05
+69.35
+89.65
+72.05
+51.50
+28.30
+30.60
+12.25
+55.55
+37.20
+24.95
+45.90
+15.30
 0.00
-42.20
-24.60
-29.45
+40.90
+24.40
+22.45
 0.00
-61.40
-39.60
-20.95
+64.05
+41.35
+21.90
 0.00
-54.65
-45.40
-34.30
-23.75
-34.10
-24.10
-12.05
+47.00
+39.95
+31.45
+23.55
+26.00
+18.35
+9.20
 0.00
-105.35
-76.85
-65.75
-56.15
-44.65
-21.70
-25.90
+110.40
+77.75
+65.15
+55.15
+43.10
+23.50
+29.70
 42.50
 42.50
-47.45
+45.70
 42.50
-247.35
-159.40
-115.35
+277.95
+177.05
+123.15
+80.50
 
 632.111.722.1
 
@@ -362,8 +365,7 @@ Importazione di prodotti agricoli trasformati
 
 Voce di tariffaa
 
-1901.2085
-.2089
+1901.2089
 .2091
 .2092
 .2094
@@ -412,12 +414,13 @@ Voce di tariffaa
 .1090
 .2000
 .3000
+.9010
 
 Elemento
 mobile per le
 importazioni
 preferenziali
-dall’ UE
+dall’UE
 
 Elemento mobile
 per le altre
@@ -430,7 +433,6 @@ massa netta
 Fr. per 100 kg
 lordi
 
-65.05
 46.15
 262.50
 125.60
@@ -480,62 +482,62 @@ lordi
 0.00
 8.80
 1.20
+0.80
 
-77.25
-55.65
-295.75
-129.65
-110.90
-77.55
-60.90
-37.25
-41.50
-41.50
-41.50
-41.50
+56.55
+333.85
+145.95
+116.80
+79.05
+60.20
+40.55
+40.70
+40.70
+40.70
+40.70
 7.90
 6.65
-630.80
-464.50
-301.85
-204.60
-102.90
-83.80
-72.10
-365.35
-363.80
-229.30
-156.90
-54.95
-30.60
-26.80
-280.05
-172.70
-71.15
-351.85
-143.35
-66.45
-27.90
-10.60
-9.65
-15.45
-19.50
-12.05
-16.25
-31.05
-28.30
-12.05
-16.25
-27.60
-17.45
-8.40
-10.50
+708.15
+519.80
+335.70
+213.65
+107.50
+81.65
+69.55
+408.20
+394.15
+259.55
+168.60
+62.20
+31.90
+24.55
+315.20
+191.15
+70.90
+397.60
+161.40
+59.40
+31.85
+8.10
 9.10
+15.45
+20.05
+12.05
+16.85
+26.30
+23.95
+12.05
+16.85
+23.35
+16.55
+14.05
+10.85
+9.10
+5.75
 
 Voce di tariffaa
 
-1904.9010
-.9090
+1904.9090
 1905.1010
 .1020
 .2011
@@ -583,12 +585,13 @@ Voce di tariffaa
 .2012
 2007.1000
 .9120
+.9921
 
 Elemento
 mobile per le
 importazioni
 preferenziali
-dall’ UE
+dall’UE
 
 Elemento mobile
 per le altre
@@ -601,7 +604,6 @@ massa netta
 Fr. per 100 kg
 lordi
 
-0.80
 8.25
 16.30
 15.00
@@ -650,54 +652,55 @@ lordi
 58.90
 0.00
 0.00
+0.00
 
-5.75
-15.30
-20.80
-20.50
-63.60
-53.60
-28.45
-41.80
-20.25
-112.55
-94.25
-62.40
-53.60
-53.70
-41.20
-26.90
-22.45
-34.20
-59.00
-40.30
-35.35
-38.60
-42.55
-39.20
-39.60
+13.20
+15.05
+14.80
+71.45
+60.05
+31.65
+36.25
+22.05
+126.65
+103.95
+63.95
+52.00
+46.80
+37.30
+26.40
+23.00
+37.25
+49.70
+41.05
+35.80
+33.85
 46.30
-37.90
+42.60
+43.10
+50.40
+41.20
 42.50
 42.50
-45.90
+44.25
 42.50
-135.30
-48.45
-52.80
-38.75
-42.75
-40.15
-19.15
-7.20
+114.70
+46.90
+58.90
+42.20
+37.40
+43.75
+20.85
+12.00
 50.00
-132.50
+121.45
 70.00
-132.50
-8.35
-8.35
-132.50
-94.60
+121.45
+13.95
+13.95
+121.45
+86.95
+0.00
 0.00
 0.00
 
@@ -707,8 +710,7 @@ lordi
 
 Voce di tariffaa
 
-2007.9921
-.9929
+2007.9929
 2008.1110
 .9998
 2101.1211
@@ -738,7 +740,7 @@ Elemento
 mobile per le
 importazioni
 preferenziali
-dall’ UE
+dall’UE
 
 Elemento mobile
 per le altre
@@ -751,7 +753,6 @@ massa netta
 Fr. per 100 kg
 lordi
 
-0.00
 0.00
 36.25
 0.00
@@ -777,29 +778,28 @@ lordi
 40.80
 
 0.00
-0.00
-39.05
-7.20
-79.45
-47.20
-36.80
-49.30
-24.65
-14.80
-17.60
+29.75
+12.00
+74.45
+43.30
+32.45
+51.50
+25.75
+15.45
+15.55
 93.00
-92.30
-75.45
-53.00
-41.20
-28.50
-13.70
-57.55
+93.00
+82.45
+57.05
+33.55
+23.85
+12.55
+55.80
 0.00
 0.00
 0.00
-8.65
-46.85
+14.40
+48.60
 
 Voce di tariffaa
 
@@ -807,7 +807,7 @@ Elemento
 mobile per le
 importazioni
 preferenziali
-dall’ UE
+dall’UE
 
 Elemento mobile
 per le altre
@@ -870,30 +870,30 @@ lordi
 4.40
 337.10
 
-484.60
-315.45
-242.30
-242.75
-169.60
-182.75
-142.10
-111.60
-93.50
-87.30
-166.40
-126.25
-80.90
-54.35
-31.20
-21.70
+548.60
+330.05
+274.30
+247.75
+192.00
+183.50
+137.50
+103.00
+79.80
+74.15
+130.85
+100.25
+64.95
+44.75
+25.65
+18.45
 0.00
-6.35
+5.80
 8.75
 0.00
 4.00
-390.10
+357.60
 4.00
-390.10
+357.60
 
 a
 b
@@ -903,7 +903,7 @@ Secondo l’O del 18 giu. 2008 sul libero scambio 1 (RS 632.421.0)
 
 3
 
-Nuovo testo giusta il n. I dell’O del DFF del 13 gen. 2011, in vigore dal 1° feb. 2011
-(RU 2011 293).
+Nuovo testo giusta il n. I dell’O del DFF del 24 gen. 2012, in vigore dal 1° feb. 2012
+(RU 2012 479).
 
 4
