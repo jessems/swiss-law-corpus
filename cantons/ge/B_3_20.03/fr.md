@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 20.03"
 title: "Règlement relatif à la signature des actes authentiques et autres actes concernant le domaine immobilier"
 lang: "fr"
-version: "2010-11-11"
-source: "https://www.lexfind.ch/tolv/174839/fr"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/174840/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31363"
 format: "pdf"
 ---
@@ -25,10 +25,10 @@ arrête :
 Art. 1 Compétence du Conseil d'Etat
 1 Sous réserve de l'article 2, les projets d'actes authentiques auxquels l'Etat de Genève est partie et portant sur l'acquisition, l'aliénation, l'échange ou la cession d'immeubles ou des
 parties d'immeubles sont soumis à l'approbation du Conseil d'Etat, généralement sous forme d'arrêté.(2)
-2 Le chancelier d'Etat, son secrétaire général, un secrétaire général adjoint ou un juriste de la chancellerie d'Etat est délégué pour, au nom de l'Etat de Genève, signer les actes
-authentiques, y compris les plans, visés à l'alinéa 1.
+2 Le conseiller d’Etat chargé du département des constructions et des technologies de l'information (ci-après : département) ou, avec l'accord de ce dernier, son secrétaire général, un
+secrétaire général adjoint ou un juriste du département est délégué pour, au nom de l'Etat de Genève, signer les actes authentiques, y compris les plans. (4)
 Art. 2 Compétence du département des constructions et des technologies de l'information
-1 En dérogation à l'article 1, le département des constructions et des technologies de l'information (ci-après : département) est habilité à conclure tous actes immobiliers portant sur :
+1 Le département est habilité à conclure tous actes immobiliers portant sur : (4)
 a) l'acquisition et l'affectation de parcelles au domaine public cantonal;
 b) la désaffectation et la cession d'emprises du domaine public cantonal, dans les limites de l'article 10 de la loi sur les routes, du 28 avril 1967 (ci-après : la loi sur les routes);
 c) la cession de parcelles de l'Etat de Genève au domaine public communal;
@@ -60,8 +60,8 @@ secrétaires généraux adjoints de ce département sont délégués pour, au no
 gages immobiliers garantissant les prêts de l'Etat de Genève consentis en application de la législation sur les améliorations structurelles dans l'agriculture.
 Art. 5 Affaires d'une importance particulière
 Demeurent réservées les affaires d'une importance particulière requérant la signature par un ou deux conseillers d'Etat.
-Art. 6 Signataires autorisés
-La chancellerie d'Etat est chargée de tenir à jour la liste des signataires autorisés.
+Art. 6 (4) Signataires autorisés
+Le département est chargé de tenir à jour la liste des signataires autorisés.
 Art. 7 Clause abrogatoire
 Le règlement relatif à la signature des actes authentiques et autres actes concernant le domaine immobilier, du 10 octobre 1979, est abrogé.
 Art. 8 Entrée en vigueur
@@ -86,12 +86,15 @@ Entrée en vigueur
 18.05.2010
 09.06.2010
 03.11.2010
+25.01.2012
 
 18.05.2010
 17.06.2010
 11.11.2010
+01.02.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
 2. n.t. : 1/1, 2/1j, 2/2, 3/2
 3. n. : 2/1n, 2/1o
+4. n.t. : 1/2, 2/1 phr. 1, 6
