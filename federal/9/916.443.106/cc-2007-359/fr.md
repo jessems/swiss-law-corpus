@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120101-fr-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er janvier 2012)
+du 16 mai 2007 (Etat le 1er février 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -251,12 +251,12 @@ modifiée en dernier lieu par le règlement d’exécution
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097). Mise
 à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), du 10 déc. 2010
 (RO 2010 6291), le ch. I al. 1 de l’O de l’OVF du 2 mars 2011 (RO 2011 947), le ch. I
-des O de l’OVF du 4 mars 2011 (RO 2011 955), du 25 mai 2011 (RO 2011 2337),
-du 3 août 2011 (RO 2011 3729), du 15 août 2011 (RO 2011 3799 3803), du 26 sept. 2011
-(RO 2011 4471), du 7 oct. 2011 (RO 2011 4551), du 17 oct. 2011 (RO 2011 4595),
-du 19 oct. 2011 (RO 2011 4597), du 25 oct. 2011 (RO 2011 4775), du 8 nov. 2011
-(RO 2011 4955), du 10 nov. 2011 (RO 2011 5041), du 21 nov. 2011 (RO 2011 5479) et
-du 29 déc. 2011, en vigueur depuis le 1er janv. 2012 (RO 2012 375).
+des O de l’OVF du 25 mai 2011 (RO 2011 2337), du 3 août 2011 (RO 2011 3729), du
+15 août 2011 (RO 2011 3799 3803), du 26 sept. 2011 (RO 2011 4471), du 7 oct. 2011
+(RO 2011 4551), du 17 oct. 2011 (RO 2011 4595), du 19 oct. 2011 (RO 2011 4597), du
+25 oct. 2011 (RO 2011 4775), du 8 nov. 2011 (RO 2011 4955), du 10 nov. 2011
+(RO 2011 5041), du 21 nov. 2011 (RO 2011 5479), du 29 déc. 2011 (RO 2012 375) et du
+16 janv. 2012, en vigueur depuis le 1er fév. 2012 (RO 2012 461).
 
 Ordonnance sur les contrôles OITE
 
@@ -311,8 +311,8 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
-modifié en dernier lieu par le règlement d’exécution
-(UE) no 1132/2011, JO L 290 du 9.11.2011, p. 1.
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 1380/2011, JO L 343 du 23.12.2011, p. 25.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
@@ -1030,8 +1030,8 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
-modifié en dernier lieu par le règlement d’exécution
-(UE) no 1132/2011, JO L 290 du 9.11.2011, p. 1.
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 1380/2011, JO L 343 du 23.12.2011, p. 25.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
@@ -1675,13 +1675,11 @@ jusqu’au
 Introduite par le ch. II de l’O du DFE du 27 août 2008 (RO 2008 4443). Nouvelle teneur
 selon le ch. I al. 2 de l’O de l’OVF du 2 mars 2011 (RO 2011 947). Mise à jour par le ch.
 I de l’O de l’OVF du 15 août 2011, en vigueur depuis le 19 août 2011 (RO 2011 3803).
-Règlement (UE) no 142/2011 de la Commission du 25 février 2011 portant application du
-règlement (CE) no 1069/2009 du Parlement européen et du Conseil établissant des règles
-sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la
-consommation humaine et portant application de la directive 97/78/CE du Conseil en ce
-qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués
-aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier
-lieu par le règlement (UE) no 749/2011, JO L 198 du 30.7.2011, p. 3.
+R (UE) no 142/2011 de la Commission du 25 février 2011 portant application du R (CE)
+no 1069/2009 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux et produits dérivés non destinés à la consommation
+humaine et portant application de la directive 97/78/CE du Conseil en ce qui concerne
+certains échantillons et articles exemptés des contrôles vétérinaires effectués aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier lieu par le
+R (UE) no 749/2011, JO L 198 du 30.7.2011, p. 3.
 
 25
 
@@ -1759,9 +1757,10 @@ jusqu’au
 
 24.7.2007 31.1.2012
 
-Règlement (CE) no 829/2007 de la Commission du 28 juin 2007 modifiant les annexes I,
-II, VII, VIII, X et XI du règlement (CE) no 1774/2002 du Parlement européen et du
-Conseil en ce qui concerne la mise sur le marché de certains sous-produits animaux, version du JO L 191 du 21.7.2007, p. 1
+R (CE) no 829/2007 de la Commission du 28 juin 2007 modifiant les annexes I, II, VII,
+VIII, X et XI du R (CE) no 1774/2002 du Parlement européen et du Conseil en ce qui
+concerne la mise sur le marché de certains sous-produits animaux, version du JO L 191
+du 21.7.2007, p. 1
 
 916.443.106
 
@@ -1786,10 +1785,9 @@ jusqu’au
 
 28.7.2010 31.1.2012
 
-Règlement (UE) no 595/2010 de la Commission du 2 juillet 2010 modifiant les VIII, X et
-XI du règlement (CE) no 1774/2002 du Parlement européen et du Conseil établissant des
-règles sanitaires applicables aux sous-produits animaux non destinés à la consommation
-humaine, version du JO L 173 du 8.7.2010, p. 1
+R (UE) no 595/2010 de la Commission du 2 juillet 2010 modifiant les VIII, X et XI du
+R (CE) no 1774/2002 du Parlement européen et du Conseil établissant des règles sanitaires applicables aux sous-produits animaux non destinés à la consommation humaine,
+version du JO L 173 du 8.7.2010, p. 1
 
 27
 
@@ -1912,8 +1910,8 @@ produits à base de viande,
 du lait ou des produits de
 la laiterie
 
-Introduite par le ch. II de l’O du DFE du 8 avril 2009, en vigueur depuis le
-1er mai 2009 (RO 2009 1619).
+Introduite par le ch. II de l’O du DFE du 8 avril 2009, en vigueur depuis le 1er mai 2009
+(RO 2009 1619).
 
 916.443.106
 
