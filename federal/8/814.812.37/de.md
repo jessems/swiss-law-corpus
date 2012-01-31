@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/504"
 title: "Verordnung des UVEK vom 28. Juni 2005 über die Fachbewilligung für die Verwendung von Holzschutzmitteln (VFB-H)"
 short: "VFB-H"
 lang: "de"
-version: "2007-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/504/20070215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-504-20070215-de-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/504/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-504-20120201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von Holzschutzmitteln
 814.812.37
 
 (VFB-H)
-vom 28. Juni 2005 (Stand am 13. Februar 2007)
+vom 28. Juni 2005 (Stand am 1. Februar 2012)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -42,9 +42,9 @@ von Holz ab dem Einschnitt im Sägewerk und von Holzerzeugnissen.
 berechtigt zudem zur Behandlung von geschlagenem Holz mit Pflanzenschutzmitteln nach Artikel 4 Absatz 1 Buchstabe e ChemG vor dem Einschnitt im
 Sägewerk.
 
-3 Sie berechtigt überdies, andere Personen bei Tätigkeiten nach den Absätzen 1 und
+3 Sie berechtigt überdies, andere Personen bei Tätigkeiten nach den Absätzen 1 und 2
 
-2 anzuleiten.
+anzuleiten.
 4 Personen, die keine Fachbewilligung besitzen, dürfen Tätigkeiten nach den Absät-
 
 zen 1 und 2 nur ausüben, wenn sie vor Ort von einer Inhaberin oder einem Inhaber
@@ -112,14 +112,6 @@ Gleichgestellte Fachbewilligungen
 Fachbewilligungen aus Mitgliedstaaten der Europäischen Union (EU) und der Europäischen Freihandelsassoziation (EFTA) sind schweizerischen Fachbewilligungen
 gleichgestellt.
 
-4. Abschnitt: Aufgaben der zuständigen Stellen
-Art. 7
-
-Trägerschaft
-
-1 Die Trägerschaft für die Organisation von Fachprüfungen nach dieser Verordnung
-
-ist die Schweizerische Hochschule für Architektur, Bau und Holz.
 3
 
 2
@@ -132,6 +124,14 @@ Fachbewilligung für die Verwendung von Holzschutzmitteln
 
 814.812.37
 
+4. Abschnitt: Aufgaben der zuständigen Stellen
+Art. 7
+
+Trägerschaft
+
+1 Die Trägerschaft für die Organisation von Fachprüfungen nach dieser Verordnung
+
+ist die Berner Fachhochschule für Architektur, Bau und Holz.4
 2 Sie hat namentlich folgende Aufgaben:
 
 a.
@@ -188,9 +188,13 @@ Art. 9
 BAFU
 
 Das BAFU hat folgende Aufgaben und Befugnisse:
+
+4
+5
+
 a.
 
-Es bestellt einen Fachbewilligungsausschuss.
+…5
 
 b.
 
@@ -204,6 +208,17 @@ d.
 
 Es entscheidet über Gesuche um Anerkennung gleichwertiger Ausbildungsabschlüsse und führt ein Verzeichnis der als gleichwertig anerkannten Ausbildungsabschlüsse.
 
+Fassung gemäss Ziff. I der V des UVEK vom 15. Dez. 2011, in Kraft seit 1. Febr. 2012
+(AS 2012 371).
+Aufgehoben durch Ziff. I der V des UVEK vom 15. Dez. 2011, mit Wirkung seit
+1. Febr. 2012 (AS 2012 371).
+
+3
+
+814.812.37
+
+Schutz des ökologischen Gleichgewichts
+
 e.
 
 Es führt ein nicht öffentliches Verzeichnis der von den kantonalen Vollzugsbehörden nach Artikel 11 Absatz 1 oder Artikel 8 Absatz 5 ChemRRV
@@ -213,95 +228,30 @@ f.
 
 Es legt ein Muster für die Fachbewilligung fest.
 
-Art. 10
-
-Fachbewilligungsausschuss
-
-1 Im Fachbewilligungsausschuss sind namentlich die folgenden Verwaltungsstellen
-
-und Organisationen vertreten:
-a.
-
-das BAFU;
-
-b.
-
-das Bundesamt für Gesundheit;
-3
-
-814.812.37
-
-Schutz des ökologischen Gleichgewichts
-
-c.
-
-das Staatssekretariat für Wirtschaft;
-
-d.
-
-die Schweizerische Unfallversicherungsanstalt;
-
-e.
-
-die Eidgenössische Materialprüfungs- und Forschungsanstalt;
-
-f.
-
-die kantonalen Vollzugsbehörden nach Artikel 11 Absatz 1 ChemRRV;
-
-g.
-
-die Trägerschaft;
-
-h.
-
-die Holzindustrie Schweiz;
-
-i.
-
-die Schweizerische Gesellschaft für Chemische Industrie;
-
-j.
-
-die LIGNUM Holzwirtschaft Schweiz;
-
-k.
-
-der Holzbau Schweiz;
-
-l.
-
-der Verband Schweizerischer Lack- und Farbenfabrikanten;
-
-m. der Schweizerische Maler- und Gipserunternehmer-Verband;
-n.
-
-die Fédération romande des maîtres plâtriers-peintres.
-
-2 Das BAFU führt den Vorsitz.
-3 Der Fachbewilligungsausschuss berät das BAFU in Fragen des Vollzugs dieser
-
-Verordnung.
+Art. 106
 
 5. Abschnitt: Gebühren
 Art. 11
 1 Die Gebühren für die Fachprüfungen richten sich nach Anhang 2 Ziffer 6.
 2 Für die Gebühren des BAFU für den Vollzug dieser Verordnung gilt die Chemika-
 
-liengebührenverordnung vom 18. Mai 20054.
+liengebührenverordnung vom 18. Mai 20057.
 
-6. Abschnitt: ...
-Art. 125
+6. Abschnitt: …
+Art. 128
 
 7. Abschnitt: Inkrafttreten
 Art. 13
 Diese Verordnung tritt am 1. August 2005 in Kraft.
 
-4
-5
+6
+7
+8
 
 4
 
+Aufgehoben durch Ziff. I der V des UVEK vom 15. Dez. 2011, mit Wirkung seit
+1. Febr. 2012 (AS 2012 371).
 SR 813.153.1
 Aufgehoben durch Ziff. I 4 der V des UVEK vom 26. Jan. 2007 über die Änderung von
 Verordnungen im Zusammenhang mit der Neuregelung der Bundesrechtspflege
@@ -535,8 +485,7 @@ durchgeführt werden.
 
 Zulässige Hilfsmittel
 
-Die Prüfungsstelle gibt die bei der Prüfung zulässigen Hilfsmittel rechtzeitig
-bekannt.
+Die Prüfungsstelle gibt die bei der Prüfung zulässigen Hilfsmittel rechtzeitig bekannt.
 
 9
 
