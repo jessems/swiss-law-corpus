@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.410"
 title: "Hochschulordnung der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2008-07-01"
-source: "https://zh.odat.ch/cc/414.410-061.html"
+version: "2012-02-01"
+source: "https://zh.odat.ch/cc/414.410-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23563"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,9 +30,9 @@ Die Hochschulordnung gilt für alle Angehörigen der Pädagogischen Hochschule Z
 
 Die Hochschulordnung regelt die Organisation und die Aufgaben der PHZH sowie die Rechte und Pflichten der Hochschulangehörigen.
 
-###### § 3 Grundsätze
+###### § 3[^3] Grundsätze
 
-Die im Leitbild der PHZH festgehaltenen Grundsätze bilden die verbindliche Grundlage der strategischen, inhaltlichen und operativen Ausrichtung der PHZH.
+Die Hochschulleitung erlässt die Strategie der PHZH.
 
 # 2. Teil: Leistungsbereiche
 
@@ -93,19 +93,19 @@ Die PHZH arbeitet für die berufspraktische Ausbildung unter anderem mit Koopera
 
 Angebot und Durchführung dieser Veranstaltungen erfolgen im Rahmen der Strategie der PHZH und liegen im Verantwortungsbereich des Prorektorats Weiterbildung und Forschung.
 
-###### § 12 Ausschreibung
+###### § 12[^3] Ausschreibung
 
-Das Departement Weiterbildung und Nachdiplomstudien präzisiert in Ausschreibungen die Vorgaben der Hochschulleitung und übergeordneter Instanzen im Bereich der Weiterbildung.
+Ausschreibungen präzisieren im Bereich der Weiterbildung die Vorgaben der Hochschulleitung und übergeordneter Instanzen.
 
-###### § 13 Zulassung
+###### § 13[^3] Zulassung
 
-Für die Zulassung zu qualifizierenden Weiterbildungsveranstaltungen gelten grundsätzlich dieselben Voraussetzungen wie für die Zulassung zur Ausbildung. Über Ausnahmen entscheidet die zuständige Departementsleiterin oder der zuständige Departementsleiter.
+Für die Zulassung zu qualifizierenden Weiterbildungsveranstaltungen gelten grundsätzlich dieselben Voraussetzungen wie für die Zulassung zur Ausbildung. Über Ausnahmen entscheidet die zuständige Abteilungs-, Instituts- oder Zentrumsleitung.
 
 ## 3. Abschnitt: Forschung und Entwicklung
 
-###### § 14 Zielsetzung
+###### § 14[^3] Zielsetzung
 
-Die PHZH fördert und betreibt national und international vernetzte Forschung. Diese trägt zur Unterstützung eines nachhaltigen Bildungssystems bei.
+Die PHZH fördert und betreibt national und international vernetzte Forschung. Diese trägt zur Unterstützung eines nachhaltigen Bildungssystems bei. Dabei ist die Forschung an der schulfeldbezogenen Relevanz orientiert und dieser verpflichtet.
 
 ###### § 15 Angebot
 
@@ -134,6 +134,10 @@ Das Dienstleistungsangebot umfasst folgende Typen von Dienstleistungen:
 
 ## 1. Abschnitt: Hochschulpersonal
 
+###### § 18a[^4] Professorinnen und Professoren
+
+Dozierenden kann der Titel einer Professorin oder eines Professors verliehen werden. Die Verleihung richtet sich nach dem Reglement des Fachhochschulrats über den Titel der Professorin oder des Professors an der Zürcher Fachhochschule[^5].
+
 ###### § 19 Dozierende
 
 <sup>1</sup> Dozierende sind voll- oder teilzeitlich angestellt für Tätigkeiten in den verschiedenen Leistungsbereichen der PHZH. Sie sind verantwortlich für die Erfüllung der ihnen gemäss individueller Leistungsvereinbarung übertragenen Aufgaben.
@@ -148,7 +152,7 @@ Das Dienstleistungsangebot umfasst folgende Typen von Dienstleistungen:
 
 <sup>2</sup> Lehrbeauftragte verfügen über einen Hochschulabschluss im zu unterrichtenden Fachbereich, über didaktische Qualifikationen und über Unterrichtserfahrung.
 
-<sup>3</sup> Die Anstellung von Lehrbeauftragten obliegt den Abteilungsleitenden nach Rücksprache mit der Prorektorin / dem Prorektor Fachbereiche.
+<sup>3</sup> Die Hochschulleitung regelt die Einzelheiten zum Anstellungsverfahren.[^3]
 
 ###### § 21 Mittelbau
 
@@ -158,9 +162,9 @@ Das Dienstleistungsangebot umfasst folgende Typen von Dienstleistungen:
 
 <sup>3</sup> Die Hochschulleitung regelt die Einzelheiten zum Anstellungsverfahren und legt spezifische Personalentwicklungsmassnahmen fest.
 
-###### § 22 Administratives, technisches und betriebliches Personal
+###### § 22 Administratives und technisches Personal
 
-<sup>1</sup> Das administrative, technische und betriebliche Personal (ATB-Personal) setzt sich aus den Personen zusammen, die den Hochschulbetrieb sicherstellen.
+<sup>1</sup> Das administrative und technische Personal (AT-Personal) setzt sich aus den Personen zusammen, die den Hochschulbetrieb sicherstellen.[^3]
 
 <sup>2</sup> Die Hochschulleitung regelt die Einzelheiten zum Gewinnungsverfahren.
 
@@ -172,21 +176,21 @@ Als Studierende oder Studierender gilt, wer an der PHZH immatrikuliert ist.
 
 ###### § 24 Rechtsstellung
 
-<sup>1</sup> Die rechtliche Stellung der Studierenden richtet sich nach der Fachhochschulverordnung[^3].
+<sup>1</sup> Die rechtliche Stellung der Studierenden richtet sich nach der Fachhochschulverordnung[^6].
 
-<sup>2</sup> Die Studierenden sind berechtigt, an die zuständige Departementsleiterin oder den zuständigen Departementsleiter Vorschläge zur Institution zu richten. Diese oder dieser entscheidet über einen allfälligen Einbezug weiterer Stellen. Das Prorektorat Ausbildung und die Departementsleitungen pflegen den Kontakt mit der Versammlung der Studierenden.
+<sup>2</sup> Die Studierenden sind berechtigt, an die zuständige Abteilungs-, Instituts- oder Zentrumsleitung Vorschläge zur Institution zu richten. Diese entscheidet über einen allfälligen Einbezug weiterer Stellen. Die Prorektorin oder der Prorektor Ausbildung oder Weiterbildung und Forschung und die Abteilungsleitungen pflegen den Kontakt mit der Versammlung der Studierenden.[^3]
 
 ## 3. Abschnitt: Gemeinsame Bestimmungen
 
-###### § 25 Gleichstellung
+###### § 25[^3] Gleichstellung
 
-Die Hochschulleitung, die Departementsleitenden, die Abteilungsleitenden und sämtliche Angehörigen der PHZH fördern durch geeignete Massnahmen die tatsächliche Gleichstellung der Geschlechter. Sie streben eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und Gremien an und setzen sich für die Vermeidung von Diskriminierung jeglicher Art ein.
+Die Angehörigen der PHZH, insbesondere solche mit Führungsfunktionen, fördern durch geeignete Massnahmen die tatsächliche Gleichstellung der Geschlechter. Sie streben eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und Gremien an und setzen sich für die Vermeidung von Diskriminierung jeglicher Art ein.
 
 ###### § 26 Mitsprache
 
 <sup>1</sup> Die Mitsprache der Angehörigen der PHZH fördert die Gestaltung und Entwicklung der PHZH in allen Bereichen des Leistungsauftrags. Sie bietet Gewähr, dass die Hochschulangehörigen ihre Meinung zu betrieblichen und organisatorischen Angelegenheiten wie auch zu personellen Belangen nach Massgabe der entsprechenden Bestimmungen vorbringen können.
 
-<sup>2</sup> Das Mitspracheorgan der PHZH ist die Hochschulversammlung. Die Hochschulversammlung und deren Teilversammlungen (Senat, Mittelbauorganisation, Versammlung des ATB-Personals und Versammlung der Studierenden) vertreten die Hochschulangehörigen nach innen und nach aussen, insbesondere in der Erweiterten Hochschulleitung.
+<sup>2</sup> Das Mitspracheorgan der PHZH ist die Hochschulversammlung. Die Hochschulversammlung und deren Teilversammlungen (Senat, Mittelbauorganisation, Versammlung des AT-Personals und Versammlung der Studierenden) vertreten die Hochschulangehörigen nach innen und nach aussen, insbesondere in der Leitungskonferenz.[^3]
 
 ###### § 27 Einrichtungen zugunsten Angehöriger der PHZH
 
@@ -228,7 +232,7 @@ Die Rektorin oder der Rektor ist für alle Belange der Hochschule zuständig, di
 
 <sup>1</sup> Die PHZH gliedert sich in Prorektorate.
 
-<sup>2</sup> Die Prorektorinnen und Prorektoren stimmen die Entwicklung und Planung der Departemente und Abteilungen aufeinander ab und schaffen die für die Leistungserbringung und den Betrieb des Prorektorats notwendigen Rechtsgrundlagen.
+<sup>2</sup> Die Prorektorinnen und Prorektoren stimmen die Entwicklung und Planung der Abteilungen, Institute und Zentren aufeinander ab und schaffen die für die Leistungserbringung und den Betrieb des Prorektorats notwendigen Rechtsgrundlagen.[^3]
 
 <sup>3</sup> Sie stellen zuhanden der Hochschulleitung Antrag auf den für die Prorektorate erforderlichen Anteil am Globalbudget und legen Rechenschaft über den Einsatz der Mittel ab.
 
@@ -238,27 +242,35 @@ Die Rektorin oder der Rektor ist für alle Belange der Hochschule zuständig, di
 
 <sup>2</sup> Sie erbringt die für den Betrieb der Gesamtinstitution zentralen Dienstleistungen, stellt Führungsinformationen und -instrumente zur Verfügung und liefert die Grundlagen für die Ressourcenbewirtschaftung.
 
-###### § 34 Departemente
+###### § 34[^3] Abteilungen
 
-<sup>1</sup> Die PHZH führt Departemente. Diese gliedern sich in Bereiche.
+<sup>1</sup> Den Prorektoraten sind Abteilungen zugeordnet. Diese gliedern sich in Untereinheiten.
 
-<sup>2</sup> Die Departementsleitenden führen die Bereichs- und Ressortleitenden und sorgen gemeinsam für die Weiterentwicklung der Produkte. Sie stellen den Abteilungsleitenden die Grundlagen für die Zuteilung der für die Leistungserbringung im Departement notwendigen personellen Ressourcen bereit. Der zuständigen Prorektorin oder dem zuständigen Prorektor beantragen sie das Departementsbudget.
+<sup>2</sup> Die Abteilungsleitenden stehen den Führungspersonen der Untereinheiten vor und teilen ihnen als Vorgabe die für die Individuellen Leistungsvereinbarungen der Dozierenden, Lehrbeauftragten und wissenschaftlichen Mitarbeitenden notwendigen Arbeitsstunden zu. Sie führen Laufbahngespräche und sind verantwortlich für die Mitarbeitendenbeurteilung.
 
-###### § 35 Abteilungen
+<sup>3</sup> Die Abteilungsleitenden sorgen für die Weiterentwicklung der Produkte und tragen die Produktverantwortung. Der zuständigen Prorektorin oder dem zuständigen Prorektor beantragen sie das Abteilungsbudget.
 
-<sup>1</sup> Die Lehrpersonen der PHZH sind bezüglich Personalführung und Einsatzregelungen fachbezogenen Abteilungen zugeordnet. Diese gliedern sich in Fachbereiche.
+###### § 35[^7]
 
-<sup>2</sup> Die Abteilungsleitenden haben die Führungsverantwortung für die entsprechende Abteilung. Sie koordinieren den Arbeitseinsatz der Dozierenden und wissenschaftlichen Mitarbeitenden über alle Leistungsbereiche hinweg und handeln die individuellen Leistungsvereinbarungen aus. Sie führen Laufbahngespräche und sind verantwortlich für die Mitarbeitendenbeurteilung.
+###### § 35a[^4] Fachbereiche
+
+<sup>1</sup> Fachbereiche sind von der Hochschulleitung bestimmte, administrativ dem Rektorat zugeordnete Organisationseinheiten mit inhaltlicher und/oder disziplinärer Ausrichtung. Sie bündeln die fachliche Expertise hochschulübergreifend und stellen sie den Leistungsbereichen für ihre Zwecke zur Verfügung.
+
+<sup>2</sup> Dozierende, Lehrbeauftragte und Angehörige des Mittelbaus sind einem Fachbereich zugewiesen. Die Fachbereichszugehörigkeit für AT-Mitarbeitende beruht auf Freiwilligkeit.
+
+<sup>3</sup> Die Fachbereiche werden von einer Fachbereichsleitung geführt. Diese ist in mindestens zwei Leistungsbereichen tätig. Die Fachbereichsleitungen bilden die Fachbereichsleitungskonferenz. Die von der Hochschulleitung zu genehmigende Geschäftsordnung regelt die Einzelheiten.
+
+<sup>4</sup> Die Leistungen der Fachbereiche richten sich nach den Zielvorgaben der Hochschulleitung. Die Rektorin oder der Rektor legt der Hochschulleitung das Fachbereichsbudget zur Stellungnahme vor.
 
 ###### § 36 Institute
 
-<sup>1</sup> Institute sind dem Rektorat oder den Prorektoraten zugeordnete Organisationseinheiten mit einer durch die Hochschulleitung definierten, klar abgrenzbaren thematischen Schwerpunktbildung unter Einbezug aller Bereiche des Leistungsauftrags.
+<sup>1</sup> Institute sind den Prorektoraten zugeordnete Organisationseinheiten mit einer durch die Hochschulleitung definierten, klar abgrenzbaren thematischen Schwerpunktbildung unter Einbezug aller Bereiche des Leistungsauftrags.[^3]
 
 <sup>2</sup> Nach Vorgaben der Hochschulleitung erwirtschaften Institute die Mittel zur Erfüllung ihrer Aufgaben selbstständig.
 
-###### § 37 Zentren
+###### § 37[^3] Zentren
 
-Zentren erbringen Querschnittsleistungen für die gesamte PHZH, ohne in allen Bereichen des Leistungsauftrags tätig zu sein. Ansonsten gelten für sie dieselben Vorgaben wie für Institute.
+Zentren sind als Organisationseinheiten einem Prorektorat, einer Abteilung oder einem Institut zugeordnet. Sie bearbeiten einen von der Hochschulleitung definierten Teil eines strategischen Schwerpunkts. Eine Weisung der Hochschulleitung regelt die Einzelheiten.
 
 ## 2. Abschnitt: Organe und Gremien
 
@@ -282,24 +294,26 @@ Zentren erbringen Querschnittsleistungen für die gesamte PHZH, ohne in allen Be
 
 <sup>2</sup> Gewählte Nachfolgerinnen und Nachfolger von Mitgliedern der Hochschulleitung können mit beratender Stimme an den Sitzungen teilnehmen. Die Geschäftsordnung kann weitere Teilnehmende ohne Stimmrecht vorsehen.
 
-#### II. Erweiterte Hochschulleitung
+#### II. Leitungskonferenz[^3]
 
-###### § 40 Aufgaben
+###### § 40[^3] Aufgaben
 
-Die Erweiterte Hochschulleitung ist in erster Linie ein Konsultativorgan der Hochschulleitung. Sie erlässt eine Geschäftsordnung. Diese unterliegt der Genehmigung durch die Hochschulleitung.
+<sup>1</sup> Die Leitungskonferenz ist ein Konsultativorgan der Hochschulleitung. Sie dient dem gegenseitigen Austausch und der Mitwirkung bei der Hochschulentwicklung.
 
-###### § 41 Zusammensetzung
+<sup>2</sup> Es finden jährlich in der Regel drei Konferenzen zu strategischen Themen statt.
 
-In die Erweiterte Hochschulleitung nehmen Einsitz:
+###### § 41[^3] Zusammensetzung
+
+<sup>1</sup> In die Leitungskonferenz nehmen Einsitz:
 
 - a. die Mitglieder der Hochschulleitung,
-- b. die Departementsleiterinnen und Departementsleiter,
-- c. die Abteilungsleitenden des Prorektorats Fachbereiche,
+- b. die Abteilungsleitenden, die Institutsleitenden und die Zentrumsleitenden der 2. Führungsebene,
+- c. [^7]
 - d. die Abteilungsleitenden der Verwaltungsdirektion,
 - e. die Präsidentin oder der Präsident der Hochschulversammlung,
-- f. die Leiterinnen und Leiter der Organisationseinheiten des Rektorats,
-- g. eine Vertreterin oder ein Vertreter der Pädagogischen Hochschule Schaffhausen,
-- h. die Leiterin oder der Leiter des Instituts Unterstrass.
+- f. die Leiterinnen und Leiter der Organisationseinheiten des Rektorats.
+
+<sup>2</sup> Die Hochschulleitung kann bei Bedarf weitere Führungspersonen beiziehen.
 
 #### III. Hochschulversammlung
 
@@ -316,7 +330,7 @@ In die Erweiterte Hochschulleitung nehmen Einsitz:
 Der Hochschulversammlung gehören an:
 
 - a. 14 Delegierte der Teilversammlung der Dozierenden und Lehrbeauftragten,
-- b. 7 Delegierte der Teilversammlung der wissenschaftlichen Mitarbeitenden und des administrativen und technischen Personals,
+- b. [^3] 7 Delegierte der Teilversammlungen des Mittelbaus und des administrativen und technischen Personals,
 - c. 7 Delegierte der Teilversammlung der Studierenden.
 
 ###### § 44 Honorierung der Aktivitäten
@@ -345,4 +359,8 @@ Rechtserlasse von Organen oder Gremien, deren Zuständigkeit aufgrund des Fachho
 
 [^1]: OS 63, 262. Vom Fachhochschulrat genehmigt am 27. Mai 2008.
 [^2]: LS 414.10.
-[^3]: SR 414.711.
+[^3]: Fassung gemäss B vom 24. Oktober 2011 (OS 67, 7; ABl 2011, 3416). In Kraft seit 1. Februar 2012.
+[^4]: Eingefügt durch B vom 24. Oktober 2011 (OS 67, 7; ABl 2011, 3416). In Kraft seit 1. Februar 2012.
+[^5]: LS 414.112.2.
+[^6]: SR 414.711.
+[^7]: Aufgehoben durch B vom 24. Oktober 2011 (OS 67, 7; ABl 2011, 3416). In Kraft seit 1. Februar 2012.
