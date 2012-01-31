@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/79326/de"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/79329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -857,15 +857,15 @@ DI.A.23
 
 Departement des Innern
 
-DI.A.24
+DI.A.24 13
 
 Departement des Innern
 
-DI.A.25
+DI.A.25 14
 
 Departement des Innern
 
-DI.A.26
+DI.A.26 15
 
 Departement des Innern
 
@@ -1003,30 +1003,27 @@ Erteilung und Widerruf der
 Art. 1 Abs. 1 und Art. 4 der
 Leiterin oder Leiter der
 Betriebsbewilligung für
-Abteilung Alter und
+Abteilung Behinderung des
 Verordnung über
 Behinderteneinrichtungen
-Behinderung des Amtes für
+Amtes für Soziales
 Behinderteneinrichtungen
-Soziales
 Erteilung und Widerruf der
 Art. 32 des Sozialhilfegesetzes; Leiterin oder Leiter der
 Betriebsbewilligung für private Art. 2 und 5 der Verordnung
-Abteilung Alter und
+Abteilung Alter des Amtes für
 Betagten- und Pflegeheime
-Behinderung des Amtes für
-über private Betagten- und
 Soziales
+über private Betagten- und
 Pflegeheime
 Erteilung und Entzug der
-Art. 21 des Gesetzes über die
+Art. 22 des Gesetzes über die
 Leiterin oder Leiter der
 Zulassung von Tages- und
-Pflegefinanzierung; Verordnung Abteilung Alter und
+Pflegefinanzierung; Verordnung Abteilung Alter des Amtes für
 Nachtstrukturen
-über die Zulassung von TagesBehinderung des Amtes für
+über die Zulassung von TagesSoziales
 und Nachtstrukturen
-Soziales
 Bewilligung der vereinfachten Art. 28 des Einführungsgesetzes Leiterin oder Leiter Rechtsdienst
 Veröffentlichung
 zum Schweizerischen
@@ -1099,23 +1096,14 @@ DI.B.03.01
 
 Amt für Soziales
 
-DI.B.03.02
-
-Amt für Soziales
+DI.B.03.0216 Amt für Soziales
 
 DI.B.03.03
 
 Amt für Soziales
 
-DI.B.03.04
-
-Amt für Soziales
-
-DI.B.03.05
-
-Amt für Soziales
-
-Bildungsdepartement (BLD)
+DI.B.03.0417 Amt für Soziales
+DI.B.03.0518 Amt für Soziales
 
 Verfügungen betreffend
 ausländische Entscheidungen
@@ -1213,14 +1201,15 @@ von IVSEVerordnung zur Interkantonalen Sachbearbeiter der IVSEKostenübernahmega
 Vereinbarung für Soziale
 Verbindungsstelle
 Einrichtungen IVSE
-Erteilung und Verweigerung der Art. 6 ff. und 11 a ff. der
+Erteilung und Verweigerung der Art. 6 ff. der eidgenössischen
 Leiterin oder Leiter der
-Bewilligung zur Aufnahme von eidgenössischen Verordnung über Abteilung Kinder und Jugend
+Bewilligung zur Aufnahme von Verordnung über die Adoption; Abteilung Familie und
 Adoptivkindern und
-die Aufnahme von
-des Amtes für Soziales
+Art. 6 ff. der eidgenössischen
+Sozialhilfe
 ausländischen Pflegekindern
-Pflegekindern; Art. 2 der
+Verordnung über die Aufnahme
+von Pflegekindern; Art. 2 der
 Pflegekinderverordnung
 Erteilung und Widerruf der
 Art. 13 Abs. 1 und Art. 20 der
@@ -1235,18 +1224,16 @@ Kinder- und Jugendheime
 Schliessung von
 Art. 11 Abs. 2 der Verordnung Leiterin oder Leiter der
 Behinderteneinrichtungen
-über Behinderteneinrichtungen Abteilung Alter und
-Behinderung des Amtes für
-Soziales
+über Behinderteneinrichtungen Abteilung Behinderung
 Schliessung von Betagten- und Art. 12 Abs. 1 Bst. d der
-Leiterin oder Leiter der
 Pflegeheimen
-Abteilung Alter und
 Verordnung über private
-Behinderung des Amtes für
 Betagten- und Pflegeheime
-Soziales
 
+Leiterin oder Leiter der
+Abteilung Alter
+
+Bildungsdepartement (BLD)
 Nr.
 
 Zuständige Dienststelle
@@ -1371,6 +1358,12 @@ Beförderung und Kündigung)
 für das Verwaltungs- und
 Dienstpersonal der
 Mittelschulen
+Wahl und dienstrechtliche
+Verfügungen (ohne
+Beförderung und Kündigung)
+für das Verwaltungs- und
+Dienstpersonal der
+Berufsfachschulen
 
 Art. 6 Abs. 3 der Verordnung
 Leiterin oder Leiter des Dienstes
@@ -1382,18 +1375,12 @@ Rektorin oder Rektor der
 über den Staatsdienst und Art. 92 Mittelschule
 Abs. 1 des
 Staatsverwaltungsgesetzes
-
-Wahl und dienstrechtliche
 Art. 6 Abs. 3 der Verordnung
 Rektorin oder Rektor der
-Verfügungen (ohne
 über den Staatsdienst und Art. 92 Berufsfachschule
-Beförderung und Kündigung)
 Abs. 1 des
-für das Verwaltungs- und
 Staatsverwaltungsgesetzes
-Dienstpersonal der
-Berufsfachschulen
+
 Wahl und dienstrechtliche
 Art. 6 Abs. 3 der Verordnung
 Leiterin oder Leiter des Amtes
@@ -1456,6 +1443,15 @@ Abtretung von Kontingenten,
 Zustimmung zu einer Tombola
 und zu einem Vorverkauf
 
+FD.A.02
+
+Finanzdepartement
+
+Vertretung in den
+Rechtsverfahren des
+Departementes und dessen
+Dienststellen
+
 Ermächtigte Mitarbeiterinnen und
 Mitarbeiter
 Grundlage
@@ -1465,10 +1461,10 @@ Abs. 2 und Art. 13bis Abs. 2 der Generalsekretär
 Vollzugsverordnung zur
 Gesetzgebung über die Lotterien
 und die gewerbsmässigen Wetten
-
-FD.A.02
-
-Finanzdepartement
+Klage in Mietstreitigkeiten,
+Leiterin oder Leiter des
+Rechtsmittel gegen Urteile
+Rechtsdienstes
 
 FD.A.03
 
@@ -1533,17 +1529,18 @@ Schlichtungsverhandlungen
 Erhebung von Einsprachen und
 Rekursen in Bau- und
 Strassensachen
+Verkehr mit Unternehmern und
+Handwerkern (Baukontrolle,
+Abnahme, Wahrnehmung der
+Mängelrechte usw.)
 
 FD.B.01.05
 
-Vertretung in den
-Klage in Mietstreitigkeiten,
-Leiterin oder Leiter des
-Rechtsverfahren des
-Rechtsmittel gegen Urteile
-Rechtsdienstes
-Departementes und dessen
-Dienststellen
+FD.B.01.06
+
+Amt für
+Vermögensverwaltung
+
 Erteilung der Zustimmung zur Art. 70 Bst. b in Verbindung mit Leiterin oder Leiter des
 Vergütung von Überzeit, die
 Art. 24 Abs. 2 der Verordnung Personalamtes
@@ -1565,9 +1562,13 @@ gemeinnützige Institution sowie
 Verlängerung des Anspruchs
 auf eine Waisenrente
 Abschluss von Verträgen über
+Leiterin oder Leiter des Amtes
 den Kauf und Verkauf von
+für Vermögensverwaltung und
 Grundstücken, Begründung
+Leiterin oder Leiter der
 beschränkter dinglicher Rechte
+Abteilung Liegenschaften
 (insbesondere Abschluss von
 Grunddienstbarkeits- und
 Grundlastverträgen) sowie
@@ -1597,11 +1598,6 @@ Bankkonten als Inhaber sowie
 Erteilung von
 Unterschriftsrechten auf diesen
 Konten
-
-Leiterin oder Leiter des Amtes
-für Vermögensverwaltung und
-Leiterin oder Leiter der
-Abteilung Liegenschaften
 
 Leiterin oder Leiter des Amtes
 für Vermögensverwaltung und
@@ -1649,27 +1645,37 @@ Mitarbeiterin oder Mitarbeiter
 der Abteilung Liegenschaften
 Mitarbeiterin oder Mitarbeiter
 der Abteilung Liegenschaften
-
-FD.B.01.06
-
-Amt für
-Vermögensverwaltung
+Mitarbeiterin oder Mitarbeiter
+der Abteilung Liegenschaften
 
 FD.B.02.01
 
 Steueramt
 
+Veranlagungsverfahren und
+Steuerveranlagungen
+
 FD.B.02.02
 
 Steueramt
+
+Verfügungen über
+Steuerrechnungen,
+Steuerrückerstattungen und
+Zinsen
 
 FD.B.02.03
 
 Steueramt
 
+Vertretung im Steuerbezug
+
 FD.B.02.04
 
 Steueramt
+
+Verfügungen über
+Grundstückwerte
 
 FD.B.02.05
 
@@ -1693,16 +1699,26 @@ Steueramt
 
 FD.B.02.10
 
-Verkehr mit Unternehmern und
-Mitarbeiterin oder Mitarbeiter
-Handwerkern (Baukontrolle,
-der Abteilung Liegenschaften
-Abnahme, Wahrnehmung der
-Mängelrechte usw.)
-Veranlagungsverfahren und
+Steueramt
+
+FD.B.02.11
+
+Steueramt
+
+FD.B.02.12
+
+Steueramt
+
+FD.B.02.13
+
+Steueramt
+
+FD.B.02.14
+
+Steueramt
+
 Art. 111 , 112 , 176 , 177 und
 Hauptabteilungsleiterin oder
-Steuerveranlagungen
 178 des Steuergesetzes; Art. 130 Hauptabteilungsleiter,
 und 131 des Bundesgesetzes über Abteilungsleiterin oder
 Abteilungsleiter,
@@ -1710,19 +1726,14 @@ die direkte Bundessteuer
 Steuerkommissärin oder
 Steuerkommissär, Fachfrau oder
 Fachmann
-Verfügungen über
 Art. 210 ff. des Steuergesetzes; Hauptabteilungsleiterin oder
-Steuerrechnungen,
 Art. 160 ff. des Bundesgesetzes Hauptabteilungsleiter,
-Steuerrückerstattungen und
 Abteilungsleiterin oder
 über die direkte Bundessteuer
-Zinsen
 Abteilungsleiter,
 Steuerkommissärin oder
 Steuerkommissär, Fachfrau oder
 Fachmann
-Vertretung im Steuerbezug
 Art. 216 ff. des Steuergesetzes; Hauptabteilungsleiterin oder
 Art. 165 ff. des Bundesgesetzes Hauptabteilungsleiter Finanzen,
 Abteilungsleiterin oder
@@ -1732,10 +1743,6 @@ Sachbearbeiterin oder
 Sachbearbeiter Bezug,
 Mitarbeiterin oder Mitarbeiter
 der Rechtsabteilung
-Verfügungen über
-Grundstückwerte
-
-Art. 178bis des Steuergesetzes
 
 Hauptabteilungsleiterin oder
 Hauptabteilungsleiter,
@@ -1779,35 +1786,16 @@ Art. 267 und 270 des
 Mitarbeiterin oder Mitarbeiter
 der Rechtsabteilung
 Steuergesetzes
-
-Steueramt
-
 Entscheide über
 Steuerbefreiungen
 
-FD.B.02.11
-
-Steueramt
-
-Entscheide über Revisionen
-
-FD.B.02.12
-
-Steueramt
-
-Berichtigungen
-
-FD.B.02.13
-
-Steueramt
-
-Verfügungen über die
-Feststellung der Steuerpflicht
+Art. 178bis des Steuergesetzes
 
 Art. 80 des Steuergesetzes;
 Mitarbeiterin oder Mitarbeiter
 Art. 56 des Bundesgesetzes über der Rechtsabteilung
 die direkte Bundessteuer
+Entscheide über Revisionen
 Art. 197 des Steuergesetzes;
 Hauptabteilungsleiterin oder
 Art. 149 des Bundesgesetzes über Hauptabteilungsleiter,
@@ -1818,6 +1806,7 @@ Steuerkommissärin oder
 Seuerkommissär, Mitarbeiterin
 oder Mitarbeiter der
 Rechtsabteilung
+Berichtigungen
 Art. 198 des Steuergesetzes;
 Hauptabteilungsleiterin oder
 Art. 150 des Bundesgesetzes über Hauptabteilungsleiter,
@@ -1828,8 +1817,10 @@ Steuerkommissärin oder
 Steuerkommissär, Mitarbeiterin
 oder Mitarbeiter der
 Rechtsabteilung
+Verfügungen über die
 Art. 13, 14, 71 und 72 des
 Hauptabteilungsleiterin oder
+Feststellung der Steuerpflicht
 Steuergesetzes; Art. 3, 4, 50 und Hauptabteilungsleiter,
 51 des Bundesgesetzes über die Abteilungsleiterin oder
 Abteilungsleiter,
@@ -1838,25 +1829,23 @@ Steuerkommissärin oder
 Steuerkommissär, Mitarbeiterin
 oder Mitarbeiter der
 Rechtsabteilung
-
-FD.B.02.14
-
-Steueramt
-
 Verfügungen über die
 Art. 165 Abs. 3 des
-Verweigerung der Akteneinsicht Steuergesetzes; Art. 114 Abs. 4
-des Bundesgesetzes über die
-direkte Bundessteuer
-
 Hauptabteilungsleiterin oder
-Hauptabteilungsleiter,
+Verweigerung der Akteneinsicht Steuergesetzes; Art. 114 Abs. 4 Hauptabteilungsleiter,
 Abteilungsleiterin oder
+des Bundesgesetzes über die
 Abteilungsleiter,
+direkte Bundessteuer
 Steuerkommissärin oder
 Steuerkommissär, Mitarbeiterin
 oder Mitarbeiter der
 Rechtsabteilung
+
+FD.B.02.15
+
+Steueramt
+
 Verfügungen über Nachsteuern Art. 199 bis 202 des
 Hauptabteilungsleiterin oder
 Steuergesetzes; Art. 151 und 153 Hauptabteilungsleiter,
@@ -1891,10 +1880,16 @@ Steuerkommissärin oder
 Steuerkommissär, Mitarbeiterin
 oder Mitarbeiter der
 Rechtsabteilung
-
-FD.B.02.15
-
-Steueramt
+Eröffnung und Durchführung
+Art. 257 ff. des Steuergesetzes; Mitarbeiterin oder Mitarbeiter
+der Strafuntersuchung, Erlass
+der Rechtsabteilung und
+Art. 182 und 183 des
+von Strafbescheiden und
+Bundesgesetzes über die direkte Fachfrau oder Fachmann für
+Strafverfügungen
+Verfahrensbussen
+Bundessteuer
 
 FD.B.02.16
 
@@ -1907,11 +1902,6 @@ Steueramt
 FD.B.02.18
 
 Steueramt
-
-Eröffnung und Durchführung
-der Strafuntersuchung, Erlass
-von Strafbescheiden und
-Strafverfügungen
 
 FD.B.02.19
 
@@ -2031,19 +2021,10 @@ Bereichsleiterin oder
 Bereichsleiter technischer
 Brandschutz
 
-Art. 257 ff. des Steuergesetzes;
-Art. 182 und 183 des
-Bundesgesetzes über die direkte
-Bundessteuer
 Art. 186 und 188 des
 Steuergesetzes; Art. 137 Abs. 1
 des Bundesgesetzes über die
 direkte Bundessteuer
-
-Mitarbeiterin oder Mitarbeiter
-der Rechtsabteilung und
-Fachfrau oder Fachmann für
-Verfahrensbussen
 
 Baudepartement (BD)
 Nr.
@@ -2052,6 +2033,10 @@ Zuständige Dienststelle
 
 Angelegenheit
 Umschreibung
+
+Ermächtigte Mitarbeiterinnen und
+Mitarbeiter
+Grundlage
 
 BD.A.01
 
@@ -2062,9 +2047,21 @@ Grundbuchgeschäften beim
 Vollzug der staatlichen
 Wohnbauförderung
 
+Einführungsgesetz zum
+Bundesgesetz über die
+Verbesserung der
+Wohnverhältnisse in
+Berggebieten
+Gesetz über Wohnbau- und
+Eigentumsförderung
+
 BD.A.02
 
 Baudepartement
+
+Leiterin oder Leiter der
+Abteilung Wohnbauförderung
+des Generalsekretariats
 
 BD.A.03
 
@@ -2078,26 +2075,43 @@ BD.A.05
 
 Baudepartement
 
-Unterzeichnung von
-Grundbuchgeschäften beim
-Vollzug der staatlichen
-Wohnbauförderung
-Unterzeichnung von
-Grundbuchgeschäften beim
-Vollzug der staatlichen
-Wohnbauförderung
-Unterzeichnung von
-Grundbuchgeschäften beim
-Vollzug der staatlichen
-Wohnbauförderung
-Unterzeichnung von
-Grundbuchgeschäften beim
-Vollzug der staatlichen
-Wohnbauförderung
-
 BD.A.06
 
 Baudepartement
+
+Unterzeichnung von
+Grundbuchgeschäften beim
+Vollzug der staatlichen
+Wohnbauförderung
+Unterzeichnung von
+Verordnung zum Gesetz über
+Grundbuchgeschäften beim
+Wohnbau- und
+Vollzug der staatlichen
+Eigentumsförderung
+Wohnbauförderung
+Unterzeichnung von
+Bundesbeschluss betreffend
+Grundbuchgeschäften beim
+Massnahmen zur Milderung der
+Vollzug der staatlichen
+Wohnungsnot durch Förderung
+Wohnbauförderung
+der Wohnbautätigkeit
+Unterzeichnung von
+Bundesbeschluss betreffend
+Grundbuchgeschäften beim
+Massnahmen zur Förderung der
+Vollzug der staatlichen
+Wohnbautätigkeit
+Wohnbauförderung
+Verfügungen und Festsetzungen Einführungsgesetz zum
+beim Vollzug der staatlichen
+Bundesgesetz über die
+Wohnbauförderung
+Verbesserung der
+Wohnverhältnisse in
+Berggebieten
 
 BD.A.07
 
@@ -2111,6 +2125,16 @@ BD.A.09
 
 Baudepartement
 
+Leiterin oder Leiter der
+Abteilung Wohnbauförderung
+des Generalsekretariats
+Leiterin oder Leiter der
+Abteilung Wohnbauförderung
+des Generalsekretariats
+Leiterin oder Leiter der
+Abteilung Wohnbauförderung
+des Generalsekretariats
+
 BD.A.10
 
 Baudepartement
@@ -2123,65 +2147,6 @@ BD.A.12
 
 Baudepartement
 
-BD.A.13
-
-Baudepartement
-
-BD.A.14
-
-Baudepartement
-
-BD.A.15
-
-Baudepartement
-
-BD.A.16
-
-Baudepartement
-
-Ermächtigte Mitarbeiterinnen und
-Mitarbeiter
-Grundlage
-
-Einführungsgesetz zum
-Bundesgesetz über die
-Verbesserung der
-Wohnverhältnisse in
-Berggebieten
-Gesetz über Wohnbau- und
-Eigentumsförderung
-
-Leiterin oder Leiter der
-Abteilung Wohnbauförderung
-des Generalsekretariats
-
-Verordnung zum Gesetz über
-Wohnbau- und
-Eigentumsförderung
-
-Leiterin oder Leiter der
-Abteilung Wohnbauförderung
-des Generalsekretariats
-
-Bundesbeschluss betreffend
-Massnahmen zur Milderung der
-Wohnungsnot durch Förderung
-der Wohnbautätigkeit
-Bundesbeschluss betreffend
-Massnahmen zur Förderung der
-Wohnbautätigkeit
-
-Leiterin oder Leiter der
-Abteilung Wohnbauförderung
-des Generalsekretariats
-
-Verfügungen und Festsetzungen Einführungsgesetz zum
-beim Vollzug der staatlichen
-Bundesgesetz über die
-Wohnbauförderung
-Verbesserung der
-Wohnverhältnisse in
-Berggebieten
 Verfügungen und Festsetzungen Gesetz über Wohnbau- und
 beim Vollzug der staatlichen
 Eigentumsförderung
@@ -2212,9 +2177,25 @@ Genehmigung der
 Art. 31 des Baugesetzes
 Ortsplanungserlasse
 
-Leiterin oder Leiter der
-Abteilung Wohnbauförderung
-des Generalsekretariats
+BD.A.13
+
+Baudepartement
+
+BD.A.14
+
+Baudepartement
+
+BD.A.15
+
+Baudepartement
+
+BD.A.16
+
+Baudepartement
+
+BD.A.17
+
+Baudepartement
 
 Rekursvernehmlassungen in
 Art. 31 des Baugesetzes
@@ -2245,6 +2226,11 @@ von Dritten, soweit kantonale
 Liegenschaften im
 Verwaltungsvermögen betroffen
 sind
+Einreichung von Rechtsmitteln Art. 83 des Baugesetzes
+und Vertretung in
+Rechtsmittelverfahren
+betreffend Verfügungen über
+Baugesuche des Kantons
 
 Leiterin oder Leiter der
 Abteilung Wohnbauförderung
@@ -2253,16 +2239,16 @@ des Generalsekretariats
 Leiterin oder Leiter der
 Abteilung Wohnbauförderung
 des Generalsekretariats
+Leiterin oder Leiter der
+Abteilung Wohnbauförderung
+des Generalsekretariats
+Leiterin oder Leiter der
+Abteilung Wohnbauförderung
+des Generalsekretariats
+Leiterin oder Leiter der
+Abteilung Wohnbauförderung
+des Generalsekretariats
 
-Leiterin oder Leiter der
-Abteilung Wohnbauförderung
-des Generalsekretariats
-Leiterin oder Leiter der
-Abteilung Wohnbauförderung
-des Generalsekretariats
-Leiterin oder Leiter der
-Abteilung Wohnbauförderung
-des Generalsekretariats
 Leiterin oder Leiter der
 Abteilung Wohnbauförderung
 des Generalsekretariats
@@ -2285,9 +2271,8 @@ Kantonsbaumeister
 Kantonsbaumeisterin oder
 Kantonsbaumeister
 
-BD.A.17
-
-Baudepartement
+Kantonsbaumeisterin oder
+Kantonsbaumeister
 
 BD.A.18
 
@@ -2365,11 +2350,14 @@ BD.A.36
 
 Baudepartement
 
-Einreichung von Rechtsmitteln Art. 83 des Baugesetzes
-und Vertretung in
-Rechtsmittelverfahren
-betreffend Verfügungen über
-Baugesuche des Kantons
+BD.A.37
+
+Baudepartement
+
+BD.A.38
+
+Baudepartement
+
 Erlass von Verfügungen nach
 der Verordnung über das
 öffentliche Beschaffungswesen
@@ -2396,12 +2384,14 @@ Kantonsstrassen
 Persönliche Anzeige nach
 Art. 42 des Strassengesetzes
 Strassengesetz
-
-Kantonsbaumeisterin oder
-Kantonsbaumeister
-
 Genehmigung der
+Art. 13 des Strassengesetzes
 Teilstrassenpläne
+
+Leiterin oder Leiter der
+Zentralen Dienste des
+Hochbauamtes
+
 Landerwerb und Abschluss der
 Dienstbarkeitsverträge für das
 Rheinunternehmen bis
@@ -2421,17 +2411,9 @@ wasserbaulichen Massnahmen
 Bewilligungen für den
 Materialbezug aus dem Rhein
 
-Leiterin oder Leiter des
-Rechtsdienstes des Tiefbauamtes
 Leiterin oder Leiter der
 Abteilung Gewässer des
 Tiefbauamtes
-
-Art. 13 des Strassengesetzes
-
-Leiterin oder Leiter der
-Zentralen Dienste des
-Hochbauamtes
 
 Mitarbeiterinnen und Mitarbeiter
 des Dienstes für
@@ -2449,6 +2431,8 @@ Kantonsingenieur
 
 Kantonsingenieurin oder
 Kantonsingenieur
+Leiterin oder Leiter des
+Rechtsdienstes des Tiefbauamtes
 
 Mitarbeiterinnen und Mitarbeiter
 des Dienstes für
@@ -2527,18 +2511,23 @@ Grundwasser über die
 für Umwelt und Energie
 Gewässernutzung
 Kantonsgrenze
-
-BD.A.37
-
-Baudepartement
-
-BD.A.38
-
-Baudepartement
+Verleihung von
+Art. 13 des Gesetzes über die
+Leiterin oder Leiter des Amtes
+Wassernutzungsrechten
+für Umwelt und Energie
+Gewässernutzung
+Verfügung über die gemeinsame Art. 20 Abs. 1 des Gesetzes über Leiterin oder Leiter des Amtes
+Nutzung eines Gewässers
+für Umwelt und Energie
+die Gewässernutzung
 
 BD.A.39
 
 Baudepartement
+
+Zustimmung zur Übertragung
+einer Verleihung
 
 BD.A.40
 
@@ -2548,30 +2537,6 @@ BD.A.41
 
 Baudepartement
 
-BD.B.01.01 Amt für Raumentwicklung
-und Geoinformation
-BD.B.01.02 Amt für Raumentwicklung
-und Geoinformation
-
-BD.B.01.03 Amt für Raumentwicklung
-und Geoinformation
-
-Verleihung von
-Wassernutzungsrechten
-
-Art. 13 des Gesetzes über die
-Leiterin oder Leiter des Amtes
-für Umwelt und Energie
-Gewässernutzung
-Verfügung über die gemeinsame Art. 20 Abs. 1 des Gesetzes über Leiterin oder Leiter des Amtes
-Nutzung eines Gewässers
-für Umwelt und Energie
-die Gewässernutzung
-Zustimmung zur Übertragung Art. 23 des Gesetzes über die
-Leiterin oder Leiter des Amtes
-einer Verleihung
-für Umwelt und Energie
-Gewässernutzung
 Anerkennung von ohne
 Verleihung betriebenen
 Nutzungsanlagen
@@ -2580,6 +2545,23 @@ Klägers bei Widerhandlungen
 gegen Bestimmungen des
 Umweltrechts
 
+BD.B.01.01 Amt für Raumentwicklung
+und Geoinformation
+BD.B.01.02 Amt für Raumentwicklung
+und Geoinformation
+
+Verfügungen über
+Ausnahmebewilligungen nach
+dem Baugesetz
+Verfügungen über Bauten und
+Anlagen ausserhalb der
+Bauzonen
+
+BD.B.01.03 Amt für Raumentwicklung
+und Geoinformation
+
+Art. 23 des Gesetzes über die
+Gewässernutzung
 Art. 51 des Gesetzes über die
 Gewässernutzung
 
@@ -2590,15 +2572,6 @@ Art. 38 Abs. 1 des
 Einführungsgesetzes zur
 Schweizerischen Straf- und
 Jugendstrafprozessordnung
-
-Verfügungen über
-Ausnahmebewilligungen nach
-dem Baugesetz
-Verfügungen über Bauten und
-Anlagen ausserhalb der
-Bauzonen
-
-Art. 77 Abs. 2 des Baugesetzes
 
 Leiterin oder Leiter des Amtes
 für Umwelt und Energie sowie
@@ -2612,9 +2585,10 @@ des Tiefbauamtes
 Leiterin oder Leiter Abteilung
 Ortsplanung
 
-Verfügungen nach der
-Verordnung zum Gesetz über
-die amtliche Vermessung
+Art. 77 Abs. 2 des Baugesetzes
+
+Leiterin oder Leiter des Amtes
+für Umwelt und Energie
 
 Art. 25 Abs. 2 des
 Leiterin oder Leiter Abteilung
@@ -2626,8 +2600,10 @@ Verordnung zum Gesetz über die Kantonsgeometerin oder
 amtliche Vermessung
 Kantonsgeometer
 
+Verfügungen nach der
+Verordnung zum Gesetz über
+die amtliche Vermessung
 BD.B.02.01 Tiefbauamt
-
 Abschluss der Verträge für das Wasserbaugesetz
 Leiterin oder Leiter der
 Rheinunternehmen
@@ -2692,7 +2668,7 @@ Umweltverträglichkeitsprüfung;
 Art. 1 des Regierungsbeschlusses
 zum Grossratsbeschluss über die
 Umweltverträglichkeitsprüfung
-Sicherheits- und Justizdepartement (SJD) 13
+Sicherheits- und Justizdepartement (SJD) 19
 
 Nr.
 
@@ -2711,28 +2687,6 @@ SJD.A.02
 Sicherheits- und
 Justizdepartement
 
-Betreibungsverfahren
-einschliesslich
-Rechtsöffnungsbegehren
-
-Ermächtigte Mitarbeiterinnen und
-Mitarbeiter
-Grundlage
-
-Übereinkommen über die
-Geltendmachung von
-Unterhaltsansprüchen im
-Ausland
-Unentgeltliche Rechtspflege und Art. 99 des Gesetzes über die
-Rechtsverbeiständung
-Verwaltungsrechtspflege
-
-Sachbearbeiterin oder
-Sachbearbeiter des
-Rechtsdienstes
-Leiterin oder Leiter des
-Rechtsdienstes
-
 SJD.A.03
 
 Sicherheits- und
@@ -2747,13 +2701,54 @@ Justizdepartement
 
 SJD.A.05
 
+Betreibungsverfahren
+einschliesslich
+Rechtsöffnungsbegehren
+
+Ermächtigte Mitarbeiterinnen und
+Mitarbeiter
+Grundlage
+
+Übereinkommen über die
+Sachbearbeiterin oder
+Geltendmachung von
+Sachbearbeiter des
+Unterhaltsansprüchen im
+Rechtsdienstes
+Ausland
+Unentgeltliche Rechtspflege und Art. 99 des Gesetzes über die
+Leiterin oder Leiter des
+Rechtsverbeiständung
+Rechtsdienstes
+Verwaltungsrechtspflege
+Zwischenverfügung betreffend Art. 18 und 51 des Gesetzes über Leiterin oder Leiter des
+aufschiebende Wirkung und
+Rechtsdienstes
+die Verwaltungsrechtspflege;
+vorsorgliche Massnahme im
+Art. 17 und 64 Abs. 2 des
+Ausländerrecht
+Bundesgesetzes über die
+Ausländerinnen und Ausländer
+Verfügung betreffend Vorschuss Art. 21 des eidgenössischen
+Leiterin oder Leiter des
+Opferhilfegesetzes
+Rechtsdienstes
+Verfügung betreffend
+Art. 19 ff. des eidgenössischen
+Leiterin oder Leiter des
+Entschädigung und Genugtuung Opferhilfegesetzes
+Rechtsdienstes
+bis Fr. 10 000.-
+
 SJD.A.06
-SJD.A.07
 
 Sicherheits- und
 Justizdepartement
 Sicherheits- und
 Justizdepartement
+
+Verzicht auf Rückgriff
 
 SJD.A.08
 
@@ -2770,68 +2765,11 @@ SJD.A.10
 Sicherheits- und
 Justizdepartement
 
-SJD.A.11
-
-Sicherheits- und
-Justizdepartement
-
-SJD.B.01.01 Migrationsamt
-
-Zwischenverfügung betreffend
-aufschiebende Wirkung und
-vorsorgliche Massnahme im
-Ausländerrecht
-
-Art. 18 und 51 des Gesetzes über Leiterin oder Leiter des
-Rechtsdienstes
-die Verwaltungsrechtspflege;
-Art. 17 und 64 Abs. 2 des
-Bundesgesetzes über die
-Ausländerinnen und Ausländer
-Verfügung betreffend Vorschuss Art. 21 des eidgenössischen
-Leiterin oder Leiter des
-Opferhilfegesetzes
-Rechtsdienstes
-Verfügung betreffend
-Art. 19 ff. des eidgenössischen
-Leiterin oder Leiter des
-Entschädigung und Genugtuung Opferhilfegesetzes
-Rechtsdienstes
-bis Fr. 10 000.Verzicht auf Rückgriff
-Art. 7 des eidgenössischen
-Leiterin oder Leiter des
-Opferhilfegesetzes
-Rechtsdienstes
 Verfügung betreffend
 Art. 50 f. und 55 ff. des
-Leiterin oder Leiter des Amtes
 nachträgliche richterliche
-für Justizvollzug bei
 Einführungsgesetzes zur
 Entscheide sowie Straf- und
-Verfügungen gegenüber
-Schweizerischen Straf- und
-Massnahmenvollzug,
-Straftätern, bei denen nach den
-Jugendstrafprozessordnung
-ausgenommen gegenüber
-Richtlinien der
-verwahrten und zu einer
-Ostschweizerischen
-lebenslänglichen Freiheitsstrafe
-Strafvollzugskommission eine
-verurteilten Straftätern
-Beurteilung der
-Gemeingefährlichkeit zu
-erfolgen hat
-Verfügung betreffend
-Art. 50 f. und 55 ff. des
-Leiterin oder Leiter Straf- und
-nachträgliche richterliche
-Massnahmenvollzug in den
-Einführungsgesetzes zur
-Entscheide sowie Straf- und
-übrigen Fällen
 Schweizerischen Straf- und
 Massnahmenvollzug,
 Jugendstrafprozessordnung
@@ -2840,41 +2778,86 @@ verwahrten und zu einer
 lebenslänglichen Freiheitsstrafe
 verurteilten Straftätern
 Verfügung betreffend Straf- und Art. 55 ff. des
-Sachbearbeiterin oder
 Massnahmenvollzug,
-Sachbearbeiter des Straf- und
 Einführungsgesetzes zur
 ausgenommen gegenüber
-Massnahmenvollzugs:
 Schweizerischen Straf- und
 verwahrten und zu einer
-Gutheissung von Begehren um
 Jugendstrafprozessordnung
 lebenslänglichen Freiheitsstrafe
-Bewilligung besonderer
 verurteilten Straftätern
-Vollzugsformen
 Genehmigung der Wahl des
-Sektionschefs
-
 Art. 2 des Gesetzes über das
+Sektionschefs
 Militärwesen
+
+SJD.A.11
+
+Sicherheits- und
+Justizdepartement
+
+SJD.A.07
+
+Verfügung betreffend
+nachträgliche richterliche
+Entscheide sowie Straf- und
+Massnahmenvollzug,
+ausgenommen gegenüber
+verwahrten und zu einer
+lebenslänglichen Freiheitsstrafe
+verurteilten Straftätern
+
 Erteilung und Entzug der
-Art. 125 Abs. 1 des
 Anerkennung von
+Schiessvereinen sowie Prüfung
+der Statuten der Schiessvereine
+
+Art. 7 des eidgenössischen
+Opferhilfegesetzes
+Art. 50 f. und 55 ff. des
+Einführungsgesetzes zur
+Schweizerischen Straf- und
+Jugendstrafprozessordnung
+
+Art. 125 Abs. 1 des
 eidgenössischen Militärgesetzes;
-Schiessvereinen sowie Prüfung Art. 19 und 51 der
-der Statuten der Schiessvereine eidgenössischen
+Art. 19 und 51 der
+eidgenössischen
 Schiessverordnung
-Verfügungen betreffend
 Bundesgesetzgebung über die
-Einreise und Aufenthalt
 Ausländerinnen und Ausländer
 
+Leiterin oder Leiter des
+Rechtsdienstes
+Leiterin oder Leiter des Amtes
+für Justizvollzug bei
+Verfügungen gegenüber
+Straftätern, bei denen nach den
+Richtlinien der
+Ostschweizerischen
+Strafvollzugskommission eine
+Beurteilung der
+Gemeingefährlichkeit zu
+erfolgen hat
+Leiterin oder Leiter Straf- und
+Massnahmenvollzug in den
+übrigen Fällen
+
+Sachbearbeiterin oder
+Sachbearbeiter des Straf- und
+Massnahmenvollzugs:
+Gutheissung von Begehren um
+Bewilligung besonderer
+Vollzugsformen
 Leiterin oder Leiter des Amtes
 für Militär und Zivilschutz
 Leiterin oder Leiter des Amtes
 für Militär und Zivilschutz
+
+SJD.B.01.01 Migrationsamt
+
+Verfügungen betreffend
+Einreise und Aufenthalt
 
 SJD.B.01.02 Migrationsamt
 
@@ -2955,24 +2938,19 @@ Abteilungsleiters
 Chefin oder Chef
 Verkehrstechnik
 
-Bundesgesetzgebung über
-Waffen, Waffenzubehör und
-Munition
-
 SJD.B.02.07 Kantonspolizei
 
 Waffenhandelsbewilligung
 
-Art. 17 des eidgenössischen
-Waffengesetzes
+SJD.B.02.08 Kantonspolizei
 
-Chefin oder Chef
-Sicherheitspolizei, Mitarbeiterin
-oder Mitarbeiter der Dienststelle
-Sprengstoff/Waffen
-Kommandantin oder
-Kommandant der
-Kantonspolizei
+Verfügung betreffend
+Seriefeuerwaffe, Einzug von
+Waffen
+Bewilligung für die
+gewerbsmässige Ausübung von
+Bewachungs-, Ordnungs- und
+Sicherheitsaufgaben
 
 SJD.B.02.02 Kantonspolizei
 
@@ -2980,9 +2958,30 @@ SJD.B.02.03 Kantonspolizei
 SJD.B.02.04 Kantonspolizei
 SJD.B.02.05 Kantonspolizei
 
-SJD.B.02.08 Kantonspolizei
-
 SJD.B.02.09 Kantonspolizei
+
+Bundesgesetzgebung über
+Waffen, Waffenzubehör und
+Munition
+
+Chefin oder Chef
+Sicherheitspolizei, Mitarbeiterin
+oder Mitarbeiter der Dienststelle
+Sprengstoff/Waffen
+Art. 17 des eidgenössischen
+Kommandantin oder
+Waffengesetzes
+Kommandant der
+Kantonspolizei
+Art. 5, 20 und 31 des
+Chefin oder Chef
+eidgenössischen Waffengesetzes Sicherheitspolizei
+Art. 51bis des Polizeigesetzes;
+Verordnung über die Ausübung
+von Bewachungs-, Ordnungsund Sicherheitsaufgaben
+
+Chefin oder Chef
+Sicherheitspolizei
 
 SJD.B.03.01 Strassenverkehrs- und
 Schifffahrtsamt
@@ -3025,29 +3024,20 @@ Zivilschutz
 SJD.B.04.07 Amt für Militär und
 Zivilschutz
 
-Verfügung betreffend
-Seriefeuerwaffe, Einzug von
-Waffen
-Bewilligung für die
-gewerbsmässige Ausübung von
-Bewachungs-, Ordnungs- und
-Sicherheitsaufgaben
+SJD.B.04.08 Amt für Militär und
+Zivilschutz
+SJD.B.04.09 Amt für Militär und
+Zivilschutz
 
-Art. 5, 20 und 31 des
-Chefin oder Chef
-eidgenössischen Waffengesetzes Sicherheitspolizei
-
-Art. 51bis des Polizeigesetzes; Chefin oder Chef
-Verordnung über die Ausübung Sicherheitspolizei
-von Bewachungs-, Ordnungsund Sicherheitsaufgaben
 Veranlagung von Abgaben,
+Einspracheentscheide,
+Betreibungen einschliesslich
+Rechtsöffnungsverfahren
+
 Gesetz über die
 Abteilungsleiterin oder
-Einspracheentscheide,
 Strassenverkehrsabgaben; Gesetz Abteilungsleiter, Fachleiterin
-Betreibungen einschliesslich
 über die Wasserfahrzeugsteuer; oder Fachleiter und
-Rechtsöffnungsverfahren
 Schwerverkehrsabgabegesetz
 Sachbearbeiterin oder
 Sachbearbeiter
@@ -3190,10 +3180,17 @@ Dienstpflichtigen
 Bevölkerungsschutz über die
 Absolvierung und Durchführung
 der Zivilschutzkurse
-
-SJD.B.04.08 Amt für Militär und
+Aufhebung von Schutzräumen Art. 49 des eidgenössischen
+Leiterin oder Leiter Infrastruktur
+Bevölkerungs- und
 Zivilschutz
-SJD.B.04.09 Amt für Militär und
+Zivilschutzgesetzes
+Festlegung von Art, Anzahl und Art. 24 der Verordnung zum
+Leiterin oder Leiter Infrastruktur
+Ort von Bauten
+Zivilschutz
+Einführungsgesetz zur
+Bundesgesetzgebung über den
 Zivilschutz
 
 SJD.B.04.10 Amt für Militär und
@@ -3210,33 +3207,24 @@ Zivilschutz
 SJD.B.04.14 Amt für Militär und
 Zivilschutz
 
-Aufhebung von Schutzräumen
-
-Art. 49 des eidgenössischen
-Leiterin oder Leiter Infrastruktur
-Bevölkerungs- und
-Zivilschutz
-Zivilschutzgesetzes
-Festlegung von Art, Anzahl und Art. 24 der Verordnung zum
-Leiterin oder Leiter Infrastruktur
-Ort von Bauten
-Zivilschutz
-Einführungsgesetz zur
-Bundesgesetzgebung über den
-Zivilschutz
 Anordnung von
-Art. 36 der Verordnung zum
-Leiterin oder Leiter Infrastruktur
 Ersatzvornahmen, Festlegung
-Zivilschutz
-Einführungsgesetz zur
 von Ausgleichsgebieten,
-Bundesgesetzgebung über den
-Festlegung der Mehrkosten je Zivilschutz
+Festlegung der Mehrkosten je
 Schutzplatz
-Verfügung der Gebühr für ein Art. 11 Abs. 2 der
-Kreiskommandantin oder
+Verfügung der Gebühr für ein
 Duplikat-Dienstbüchlein
+
+Art. 36 der Verordnung zum
+Einführungsgesetz zur
+Bundesgesetzgebung über den
+Zivilschutz
+
+Leiterin oder Leiter Infrastruktur
+Zivilschutz
+
+Art. 11 Abs. 2 der
+Kreiskommandantin oder
 eidgenössischen Verordnung über Kreiskommandant
 das militärische Kontrollwesen
 Verwendung von
@@ -3265,7 +3253,7 @@ Zivilschutz
 Bundesgesetzgebung über den
 Zivilschutz
 
-Gesundheitsdepartement (GD) 14
+Gesundheitsdepartement (GD) 20
 Nr.
 
 Zuständige Dienststelle
@@ -3363,6 +3351,9 @@ Umschreibung
 
 Gesundheitsdepartement
 
+GD.B.01.01 Amt für Verbraucherschutz
+und Veterinärwesen
+
 Bezeichnung der amtlichen
 Tierärztinnen und Tierärzte
 sowie der amtlichen
@@ -3377,6 +3368,8 @@ Gesundheitspflege
 Entbindung von der
 Schweigepflicht bei
 Chiropraktoren
+Verfügungen im Rahmen der
+Lebensmittelkontrolle
 
 Ermächtigte Mitarbeiterinnen und
 Mitarbeiter
@@ -3432,12 +3425,12 @@ Leiter Rechtsdienst
 Art. 19 der Verordnung über die Leiter Rechtsdienst
 Ausübung der medizinischen
 Berufe
-
-GD.B.01.01 Amt für Verbraucherschutz
-und Veterinärwesen
-
-Verfügungen im Rahmen der
-Lebensmittelkontrolle
+Art. 1 Abs. 1 des
+Kantonstierärztin oder
+Kantonstierarzt
+Einführungsgesetzes zur
+eidgenössischen
+Lebensmittelgesetzgebung
 
 GD.B.01.02 Amt für Verbraucherschutz
 und Veterinärwesen
@@ -3475,16 +3468,9 @@ Art. 1 Abs. 1 des
 Einführungsgesetzes zur
 eidgenössischen
 Lebensmittelgesetzgebung
-Art. 1 Abs. 1 des
-Einführungsgesetzes zur
-eidgenössischen
-Lebensmittelgesetzgebung
 Art. 31 des Bundesgesetzes über
 den Schutz vor gefährlichen
 Stoffen und Zubereitungen
-
-Kantonstierärztin oder
-Kantonstierarzt
 
 Kantonschemikerin oder
 Kantonschemiker
@@ -3504,7 +3490,8 @@ Chemikalieninspektor
 1 In Vollzug ab 1. Februar 2011. Geändert durch Nachtrag vom 22. Februar 2011, nGS 46-52; Abschnitt II Ziff. 2 des
 Nachtrags zur V zur Bundesgesetzgebung über die Ausländerinnen und Ausländer vom 11. Januar 2011, nGS 46-60 (sGS
 453.51); Art. 63 der V über die Ausübung von Berufen der Gesundheitspflege vom 21. Juni 2011, nGS 46-91 (sGS 312.1);
-Art. 24 der V über die Raumnutzung im Regierungsgebäude vom 20. September 2011, nGS 46-101 (sGS 141.81).
+Art. 24 der V über die Raumnutzung im Regierungsgebäude vom 20. September 2011, nGS 46-101 (sGS 141.81); II. Nachtrag
+vom 10. Januar 2012, nGS 47-1.
 2 sGS 140.1.
 3 sGS 951.1.
 4 sGS 151.2.
@@ -3516,5 +3503,11 @@ Art. 24 der V über die Raumnutzung im Regierungsgebäude vom 20. September 2011
 10 nGS 45-2 (sGS 141.41).
 11 sGS 140.1.
 12 Eingefügt durch V über die Raumnutzung im Regierungsgebäude.
-13 Geändert durch Nachtrag zur V zur Bundesgesetzgebung über die Ausländerinnen und Ausländer.
-14 Geändert durch V über die Ausübung von Berufen der Gesundheitspflege
+13 Fassung gemäss II. Nachtrag.
+14 Fassung gemäss II. Nachtrag.
+15 Fassung gemäss II. Nachtrag.
+16 Fassung gemäss II. Nachtrag.
+17 Fassung gemäss II. Nachtrag.
+18 Fassung gemäss II. Nachtrag.
+19 Geändert durch Nachtrag zur V zur Bundesgesetzgebung über die Ausländerinnen und Ausländer.
+20 Geändert durch V über die Ausübung von Berufen der Gesundheitspflege
