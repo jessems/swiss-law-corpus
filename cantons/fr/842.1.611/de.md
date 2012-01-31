@@ -1,174 +1,87 @@
 ---
 jurisdiction: "FR"
 number: "842.1.611"
-title: "Verordnung über das Verfahren für die finanzielle Beteiligung des Kantons Freiburg an den Behandlungskosten bei einem ausserkantonalen Spitalaufenthalt"
+title: "Verordnung GSD über die finanzielle Beteiligung des Staates an ausserkantonalen Spitalaufenthalten"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/22361/de"
+version: "2012-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.611/versions/5602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5101"
-format: "pdf"
+format: "lexwork"
 ---
 
 842.1.611
-Verordnung
-vom 13. Dezember 2004
 
-über das Verfahren für die finanzielle Beteiligung des
-Kantons Freiburg an den Behandlungskosten bei einem
-ausserkantonalen Spitalaufenthalt
+Verordnung GSD über die finanzielle Beteiligung des Staates an ausserkantonalen Spitalaufenthalten
+
+vom 09.02.2012 (Fassung in Kraft getreten am 01.02.2012)
 
 Die Direktion für Gesundheit und Soziales
-gestützt auf Artikel 5a des Ausführungsgesetzes vom 24. November 1995
-zum Bundesgesetz über die Krankenversicherung (KVGG);
+
+gestützt auf Artikel 10 des Gesetzes vom 4. November 2011 über die Finanzierung der Spitäler und Geburtshäuser;
 
 verordnet:
-Art. 1
 
-Grundsätze
+###### Art. 1 Zweck
 
-1 Der Kanton Freiburg beteiligt sich an den Kosten für die Behandlung
+<sup>1</sup> Diese Verordnung regelt das Verfahren über die Beteiligung des Staates an den Kosten der Behandlung seiner Einwohnerinnen und Einwohner aus medizinischen Gründen in einem ausserkantonalen Spital, das für die betreffende Leistung nicht auf der Spitalliste des Kantons Freiburg aufgeführt ist (Nicht-Listen-Spital).
 
-seiner Einwohnerinnen und Einwohner in einem Spital ausserhalb des
-Kantonsgebiets, wenn die medizinische Notwendigkeit im Sinne von
-Artikel 2 nachgewiesen ist.
-2
-Die Voraussetzung der medizinischen Notwendigkeit gilt für
-Spitalaufenthalte in der allgemeinen, privaten und halbprivaten Abteilung.
-Art. 2
+###### Art. 2 Medizinische Gründe
 
-Medizinische Notwendigkeit
+<sup>1</sup> Medizinische Gründe liegen vor:
 
-Medizinische Notwendigkeit besteht:
-a) bei notfallmässiger Hospitalisation oder
-b) wenn die notwendigen Leistungen laut der Negativliste der Leistungen
-in keinem Spital des Kantons erteilt werden können.
-Art. 3
+- a) bei einem Notfall oder
+- b) wenn die erforderlichen Leistungen nicht in einem Spital erbracht werden können, das auf der Spitalliste des Kantons Freiburg aufgeführt ist.
 
-Negativliste der Leistungen
+<sup>2</sup> Ein Notfall liegt vor, wenn das Ereignis ausserhalb des Kantons Freiburg eintritt, die medizinische Versorgung unmittelbar geleistet werden muss und es nicht möglich oder zumutbar ist, die Patientin oder den Patienten in ein Spital zu verlegen, das für die betreffende Leistung auf der Spitalliste des Kantons Freiburg aufgeführt ist.
 
-1 Das Kantonsarztamt erstellt die amtliche Liste der Leistungen, die nicht
+###### Art. 3 Spitalaufenthalt auf ärztliches Gesuch
 
-im Kanton erbracht werden können (Negativliste der Leistungen), und führt
-sie laufend nach.
-2 Das Kantonsarztamt stellt die Liste interessierten Personen zur
-Verfügung. Es veröffentlicht sie in zweckmässiger Weise, namentlich auf
-der Website des Amtes.
+<sup>1</sup> Hält die behandelnde Ärztin oder der behandelnde Arzt es für notwendig, eine Patientin oder einen Patienten aus medizinischen Gründen in einem Nicht-Listen-Spital zu hospitalisieren, so richtet sie oder er ein Kostengutsprachegesuch an das Kantonsarztamt, das die medizinischen Gründe des Spitalaufenthalts beurteilt.
 
-1
+<sup>2</sup> Das Kostengutsprachegesuch muss mindestens zehn Tage vor dem geplanten Eintritt in das Nicht-Listen-Spital mit dem offiziellen Formular grundsätzlich auf elektronischem Weg (eKOGU) an das Kantonsarztamt gerichtet werden.
 
-Ausserkantonaler Spitalaufenthalt, Beteiligung an den Kosten – V
+<sup>3</sup> In Notfällen ist das Kostengutsprachegesuch unverzüglich von der behandelnden Ärztin oder vom behandelnden Arzt oder vom Aufnahmespital an das Kantonsarztamt zu richten.
 
-842.1.611
+###### Art. 4 Spitalaufenthalt auf Patientengesuch
 
-Art. 4
+<sup>1</sup> Begibt sich eine Patientin oder ein Patient direkt in ein Nicht-Listen-Spital, so holt dieses grundsätzlich auf elektronischem Weg (eKOGU) unverzüglich mit dem offiziellen Formular eine Kostengutsprache ein.
 
-Ausserkantonale Hospitalisation auf ärztliches Gesuch
-a) Allgemeines
-Hält eine Ärztin oder ein Arzt einen Spitalaufenthalt ausserhalb des
-Kantons für notwendig, so muss sie oder er sich an das Kantonsarztamt
-wenden, das die medizinische Notwendigkeit dieses Spitalaufenthalts
-beurteilt.
-Art. 5
+<sup>2</sup> Erfordert der Zustand der Patientin oder des Patienten keine notfallmässige Versorgung und birgt eine Verlegung keine grössere Gefahr für die Gesundheit, so informiert das Aufnahmespital die Patientin oder den Patienten über die allfälligen finanziellen Konsequenzen der Hospitalisierung.
 
-b) Verfahren
+###### Art. 5 Verfügung
 
-1 Das Gesuch muss mindestens zehn Tage vor dem geplanten Eintritt in das
+<sup>1</sup> Die Direktion für Gesundheit und Soziales erlässt durch das Kantonsarztamt eine begründete Verfügung über das Kostengutsprachegesuch.
 
-ausserkantonale Spital schriftlich auf dem entsprechenden Formular beim
-Kantonsarztamt eingereicht werden.
-2 Kann ein ungeplanter Spitaleintritt nicht aufgeschoben werden, so ist das
-Gesuch per Fax oder allenfalls per Telefon an das Kantonsarztamt zu
-richten, damit dort sofort ein Grundsatzentscheid über die medizinische
-Notwendigkeit dieser ausserkantonalen Hospitalisation gefällt werden
-kann.
-3 Handelt es sich nach Auffassung der betreffenden Ärztin oder des
-betreffenden Arztes um einen schweren medizinischen Notfall, so kann sie
-oder er die Patientin bzw. den Patienten in das nächstgelegene Spital
-einweisen. Sie oder er benachrichtigt das Kantonsarztamt unverzüglich
-nach der Einweisung der Patientin bzw. des Patienten; notfalls wird das
-Gesuch sofort bei der Patientenaufnahme vom Zielspital mitgeteilt.
-Art. 6
+###### Art. 6 Rechtsweg
 
-Ausserkantonale Hospitalisation auf Patientengesuch
+<sup>1</sup> Gegen Verfügungen über Kostengutsprachen kann innerhalb von 30 Tagen beim Kantonsarztamt schriftlich Einsprache erhoben werden. Die Einsprache enthält eine kurze Begründung.
 
-1 Wenn sich eine Patientin oder ein Patient in Abwesenheit der Ärztin oder
+<sup>2</sup> Die Einspracheentscheide werden innert angemessener Frist getroffen. Sie können mit Beschwerde beim Kantonsgericht angefochten werden.
 
-des Arztes direkt an ein ausserhalb des Kantons befindliches Spital wendet,
-um dort die nötige Pflege zu erhalten, muss das Zahlungsgutsprachegesuch
-unverzüglich vom Zielspital eingereicht werden, sobald der Spitaleintritt
-erfolgt.
-2 Erfordert der Zustand der Patientin bzw. des Patienten keine Versorgung
-durch Notfalldienste und sprechen keine gewichtigen Gründe
-gesundheitlicher Art gegen einen Transfer, so muss das Zielspital die
-Patientin bzw. den Patienten auffordern, sich an ein Spital des Kantons
-Freiburg zu wenden.
-Art. 7
-Zahlungsgutsprache
-1 Die Zahlungsgutsprache für den ausserkantonalen Spitalaufenthalt kann
-erst ausgestellt werden, wenn die formelle Anerkennung der medizinischen
-Notwendigkeit vom Kantonsarztamt vorliegt.
-2 Das Kantonsarztamt bescheinigt die medizinische Notwendigkeit mit
-einem Formular «Zahlungsgutsprache», das von der Schweizerischen
-2
+###### Art. 7 Rechnungsstellung
 
-Ausserkantonaler Spitalaufenthalt, Beteiligung an den Kosten – V
+<sup>1</sup> Das Aufnahmespital richtet seine detaillierte Rechnung an das Amt für Gesundheit des Kantons Freiburg.
 
-842.1.611
+<sup>2</sup> Das Amt für Gesundheit führt die Zahlungen aus.
 
-Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren
-(GDK) herausgegeben wurde.
-Art. 8
+###### Art. 8 Aufhebung bisherigen Rechts
 
-Entscheid
+<sup>1</sup> Die Verordnung vom 13. Dezember 2004 über das Verfahren für die finanzielle Beteiligung des Kantons Freiburg an den Behandlungskosten bei einem ausserkantonalen Spitalaufenthalt (SGF 842.1.611) wird aufgehoben.
 
-Die Direktion für Gesundheit und Soziales fällt einen begründeten
-Entscheid über das Zahlungsgutsprachegesuch. Dieser Entscheid geht an
-die Gesuchstellerin oder den Gesuchsteller, das aufnehmende Spital sowie
-an den Versicherer der betroffenen Patientin oder des betroffenen
-Patienten.
-Art. 9
-1 Gegen die Entscheide kann innerhalb von 30 Tagen beim Kantonsarztamt
-schriftlich Einsprache erhoben werden. Die Einsprache enthält eine kurze
-Begründung.
-2 Die Einspracheentscheide werden innert angemessener Frist getroffen. Sie
-können mit Beschwerde beim Kantonsgericht angefochten werden.
+###### Art. 9 Inkrafttreten
 
-Art. 10
-Verrechnung
-1 Das ausserkantonale Spital richtet seine detaillierte Rechnung an das Amt
-für Gesundheit des Kantons Freiburg.
-2 Es legt von Amtes wegen die Zahlungsgutsprache vor.
-3 Das Amt für Gesundheit führt die Zahlungen aus.
-Art. 11
-Verpflichtung der Ärzteschaft
-Die Ärztinnen und Ärzte informieren ihre Patientinnen und Patienten über
-das Risiko, die Kosten eines Spitalaufenthaltes ausserhalb des Kantons
-selbst tragen zu müssen, wenn keine medizinische Notwendigkeit besteht.
-Art. 12
+<sup>1</sup> Diese Verordnung wird rückwirkend auf den 1. Februar 2012 in Kraft gesetzt.
 
-Ausschluss der Haftung des Staates
+2012_007
 
-Der Staat Freiburg haftet nicht, wenn der ausserkantonale Spitalaufenthalt
-ohne medizinische Notwendigkeit oder in Missachtung der
-Verfahrensvorschriften dieser Verordnung angeordnet wurde.
-Art. 13
+# Änderungstabelle – Nach Beschlussdatum
 
-Aufhebung bisherigen Rechts
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 09.02.2012 | Erlass | Grunderlass | 01.02.2012 | 2012_007 |
 
-Die Verordnung vom 29. Juni 1999 über das Verfahren für die finanzielle
-Beteiligung des Kantons Freiburg an den Behandlungskosten bei einem
-ausserkantonalen Spitalaufenthalt (SGF 842.1.611) wird aufgehoben.
-Art. 14
-Inkrafttreten
-Diese Verordnung tritt am 1. Januar 2005 in Kraft.
+# Änderungstabelle – Nach Artikel
 
-3
-
-Ausserkantonaler Spitalaufenthalt, Beteiligung an den Kosten – V
-
-842.1.611
-
-ANHANG
-…
-
-4
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 09.02.2012 | 01.02.2012 | 2012_007 |

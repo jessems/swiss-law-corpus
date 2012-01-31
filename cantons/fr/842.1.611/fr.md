@@ -1,165 +1,87 @@
 ---
 jurisdiction: "FR"
 number: "842.1.611"
-title: "Verordnung über das Verfahren für die finanzielle Beteiligung des Kantons Freiburg an den Behandlungskosten bei einem ausserkantonalen Spitalaufenthalt"
+title: "Verordnung GSD über die finanzielle Beteiligung des Staates an ausserkantonalen Spitalaufenthalten"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/22361/fr"
+version: "2012-02-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/842.1.611/versions/5602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5101"
-format: "pdf"
+format: "lexwork"
 ---
 
 842.1.611
-Ordonnance
-du 13 décembre 2004
 
-fixant la procédure sur la participation financière de l’Etat
-de Fribourg aux coûts de traitement de ses résidants en cas
-d’hospitalisation hors canton
+Ordonnance DSAS concernant la participation financière de l'Etat aux hospitalisations hors canton
+
+du 09.02.2012 (version entrée en vigueur le 01.02.2012)
 
 La Direction de la santé et des affaires sociales
-Vu l’article 5a de la loi du 24 novembre 1995 d’application de la loi
-fédérale sur l’assurance-maladie (LALAMal) ;
 
-Adopte ce qui suit :
-Art. 1
+Vu l'article 10 de la loi du 4 novembre 2011 concernant le financement des hôpitaux et des maisons de naissance;
 
-Principes
+Adopte ce qui suit:
 
-1 L’Etat de Fribourg participe aux coûts d’hospitalisation de ses résidants
+###### Art. 1 But
 
-dans un hôpital situé hors du territoire cantonal s’il existe la preuve de la
-nécessité médicale au sens de l’article 2 ci-après.
-2 L’exigence de la nécessité médicale porte sur les hospitalisations en
-divisions commune, privée et semi-privée.
-Art. 2
-Nécessité médicale
-Il y a nécessité médicale :
-a) en cas d’hospitalisation urgente ou
-b) lorsque les prestations sont nécessaires et qu’elles ne peuvent pas être
-fournies dans un hôpital du canton de Fribourg sur la base de la liste
-négative des prestations.
-Art. 3
+<sup>1</sup> La présente ordonnance a pour but de fixer la procédure concernant la participation de l'Etat aux coûts de traitement de ses résidants hospitalisés pour des raisons médicales dans un hôpital situé hors canton, non répertorié dans la liste des hôpitaux du canton de Fribourg pour la prestation concernée (ci-après: hôpital hors liste).
 
-Liste négative des prestations
+###### Art. 2 Raisons médicales
 
-1 Le Service du médecin cantonal établit et tient à jour la liste officielle des
+<sup>1</sup> Sont réputés raisons médicales:
 
-prestations qui ne peuvent pas être effectuées dans le canton (liste négative
-des prestations).
-2 Le Service du médecin cantonal tient la liste à la disposition des
-personnes intéressées. Il la publie de manière adéquate, notamment sur le
-site Internet du Service.
+- a) le cas d'urgence et
+- b) le cas où les prestations nécessaires ne peuvent pas être fournies dans un hôpital répertorié.
 
-1
+<sup>2</sup> Il y a urgence lorsque le cas survient en dehors du canton de Fribourg, que des soins médicaux doivent être administrés sans tarder et qu'il n'est pas possible ou pas approprié d'imposer au patient ou à la patiente de retourner dans un hôpital répertorié dans la liste des hôpitaux du canton de Fribourg pour la prestation concernée.
 
-Hospitalisation hors canton, participation de l'Etat aux coûts – O
+###### Art. 3 Hospitalisation à la demande d'un ou d'une médecin
 
-842.1.611
+<sup>1</sup> Lorsque le médecin traitant ou la médecin traitante juge nécessaire, pour des raisons médicales, d'hospitaliser un patient ou une patiente dans un hôpital hors liste, il ou elle adresse une demande de garantie de paiement au Service du médecin cantonal qui apprécie la raison médicale de cette hospitalisation.
 
-Art. 4
+<sup>2</sup> La demande doit être établie au moyen de la formule officielle, en principe par voie électronique («eKOGU»). Elle est adressée au Service du médecin cantonal au moins dix jours avant la date prévue d'admission dans l'hôpital hors liste concerné.
 
-Hospitalisation hors canton à la demande d’un médecin
-a) Généralités
-Lorsqu’une hospitalisation hors canton est jugée nécessaire par un médecin,
-celui-ci doit s’adresser au Service du médecin cantonal qui apprécie la
-nécessité médicale de cette hospitalisation.
-Art. 5
-b) Procédure
-1 La demande doit être déposée par écrit, sur la formule adéquate, auprès du
-Service du médecin cantonal, au moins dix jours avant la date programmée
-d’admission dans l’hôpital hors canton.
-2 Lorsqu’une hospitalisation non programmée ne peut être différée, la
-demande doit être adressée par fax ou, à défaut, par téléphone au Service du
-médecin cantonal, qui émet immédiatement un préavis de principe sur la
-nécessité médicale de cette hospitalisation hors canton.
-3 Lorsque le médecin concerné considère qu’il y a urgence médicale
-majeure, il peut transférer le patient à l’hôpital le plus proche. Il avise le
-Service du médecin cantonal, immédiatement après le transfert du patient ;
-à défaut, la demande est communiquée sans délai par l’hôpital de
-destination dès l’admission du patient.
-Art. 6
+<sup>3</sup> En cas d'urgence, la demande de garantie de paiement est adressée sans délai au Service du médecin cantonal par le médecin traitant ou la médecin traitante ou par l'hôpital d'accueil.
 
-Hospitalisation hors canton demandée par un patient
+###### Art. 4 Hospitalisation à la demande d'un patient ou d'une patiente
 
-1 Lorsqu’un patient, en l’absence du médecin, s’adresse directement à un
+<sup>1</sup> Lorsqu'un patient ou une patiente se rend directement dans un hôpital hors liste, ce dernier demande sans délai une garantie de paiement au moyen de la formule officielle, en principe par voie électronique («eKOGU»).
 
-hôpital situé hors canton afin d’y recevoir des soins nécessaires, la
-demande de garantie de paiement doit être déposée sans délai par l’hôpital
-de destination dès l’admission du patient.
-2 Si l’état du patient ne nécessite pas une prise en charge par les services
-d’urgence et que son transfert ne présente pas d’inconvénients majeurs pour
-sa santé, l’hôpital de destination doit l’inviter à s’adresser à un hôpital du
-canton de Fribourg.
-Art. 7
+<sup>2</sup> Si l'état du patient ou de la patiente ne nécessite pas une prise en charge urgente et que son transfert ne présente pas d'inconvénients majeurs pour sa santé, l'hôpital l'informe des éventuelles conséquences financières de l'hospitalisation en son sein.
 
-Garantie de paiement
+###### Art. 5 Décision
 
-1
+<sup>1</sup> La Direction de la santé et des affaires sociales, par le Service du médecin cantonal, rend une décision motivée de garantie de paiement.
 
-La garantie de paiement de l’hospitalisation hors canton ne peut être
-délivrée que sur la base d’une reconnaissance formelle de sa nécessité
-médicale par le Service du médecin cantonal.
-2 Le Service du médecin cantonal certifie l’existence de la nécessité
-médicale au moyen de la formule « Garantie de paiement » émise par la
-Conférence suisse des directrices et directeurs cantonaux de la santé (CDS).
-Art. 8
+###### Art. 6 Voies de droit
 
-Décision
+<sup>1</sup> Les décisions de garantie de paiement peuvent, dans les trente jours, faire l'objet d'une réclamation écrite adressée au Service du médecin cantonal. La réclamation est brièvement motivée.
 
-La Direction de la santé et des affaires sociales rend une décision motivée
-concernant la demande de garantie de paiement. Cette décision est adressée
-2
+<sup>2</sup> Les décisions sur réclamation sont rendues dans un délai approprié. Elles sont sujettes à recours au Tribunal cantonal.
 
-Hospitalisation hors canton, participation de l'Etat aux coûts – O
+###### Art. 7 Facturation
 
-842.1.611
+<sup>1</sup> L'hôpital d'accueil adresse sa facture détaillée au Service de la santé publique.
 
-au requérant ou à la requérante, à l’hôpital d’accueil ainsi qu’à l’assureur
-du patient ou de la patiente concerné-e.
-Art. 9
-1 Les décisions peuvent faire l’objet d’une réclamation écrite auprès du
+<sup>2</sup> Le Service de la santé publique effectue les paiements.
 
-Service du médecin cantonal dans les trente jours. La réclamation est
-brièvement motivée.
-2 Les décisions sur réclamation sont rendues dans un délai approprié. Elles
-sont sujettes à recours au Tribunal cantonal.
-Art. 10
-Facturation
-1 L’hôpital hors canton adresse sa facture détaillée au Service de la santé
-publique du canton de Fribourg.
-2 Il produit d’office la garantie de paiement octroyée.
-3 Le Service de la santé publique effectue les paiements.
-Art. 11
-Obligation des médecins
-Les médecins informent leurs patients que, en l’absence de nécessité
-médicale, ces derniers s’exposent à assumer eux-mêmes les frais d’une
-hospitalisation hors du canton de Fribourg.
-Art. 12
+###### Art. 8 Abrogation
 
-Exclusion de la responsabilité de l’Etat
+<sup>1</sup> L'ordonnance du 13 décembre 2004 fixant la procédure sur la participation financière de l'Etat de Fribourg aux coûts de traitement de ses résidants en cas d'hospitalisation hors canton (RSF 842.1.611) est abrogée.
 
-La responsabilité de l’Etat de Fribourg n’est pas engagée si l’hospitalisation
-hors canton a été prescrite sans nécessité médicale ou en infraction aux
-règles de procédure de la présente ordonnance.
-Art. 13
+###### Art. 9 Entrée en vigueur
 
-Abrogation
+<sup>1</sup> La présente ordonnance entre en vigueur avec effet rétroactif au 1<sup>er</sup> février 2012.
 
-L’ordonnance du 29 juin 1999 fixant la procédure sur la participation
-financière de l’Etat de Fribourg aux coûts de traitement de ses résidants en
-cas d’hospitalisation hors canton (RSF 842.1.611) est abrogée.
-Art. 14
-Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er janvier 2005.
+2012_007
 
-ANNEXE
-…
+# Tableau des modifications – Par date d'adoption
 
-3
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 09.02.2012 | Acte | acte de base | 01.02.2012 | 2012_007 |
 
-Hospitalisation hors canton, participation de l'Etat aux coûts – O
+# Tableau des modifications – Par article
 
-842.1.611
-
-4
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 09.02.2012 | 01.02.2012 | 2012_007 |
