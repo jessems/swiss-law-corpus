@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/175743/fr"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/175744/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -86,17 +86,16 @@ En faveur des autorités cantonales
 formation professionnelle, et le travail des jeunes gens, du 21 juin 1985 (3e partie, titre I, chapitre II); de la loi sur la formation continue des adultes, du 18 mai 2000; de la loi
 d'application de la loi fédérale sur l'assurance-maladie, du 29 mai 1997; de la loi générale sur le logement et la protection des locataires, du 4 décembre 1977 (chapitre III); de la loi
 générale sur les contributions publiques, du 9 novembre 1887; de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010(19); de la loi
-sur la statistique publique cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur les
-prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994; de la loi sur l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales,
-du 1er mars 1996; de la loi sur le service de l'emploi et la location de services, du 18 septembre 1992; de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et
-survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations cantonales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25
+sur la statistique publique cantonale, du 11 mars 1993; du règlement d'application de diverses dispositions fiscales fédérales, du 30 décembre 1958; de la présente loi; de la loi sur
+l'aide sociale individuelle, du 22 mars 2007; de la loi sur les allocations familiales, du 1 er mars 1996; de la loi sur le service de l'emploi et la location de services, du 18 septembre 1992;
+de la loi sur les prestations fédérales complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 14 octobre 1965; de la loi sur les prestations cantonales
+complémentaires à l'assurance-vieillesse et survivants et à l'assurance-invalidité, du 25 octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre
 
-octobre 1968; de la loi relative à l'office cantonal des assurances sociales, du 20 septembre 2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses
-ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur
-l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale, du 28 juillet 2010 (20); de la loi sur le réseau de soins et
-le maintien à domicile, du 26 juin 2008 (11); de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005; de la loi fédérale concernant des mesures
-en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du 6 septembre 2006; de la loi fédérale sur l'harmonisation des registres des habitants et
-d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(14)
+2002; de la loi fédérale sur les étrangers, du 16 décembre 2005, ainsi que de ses ordonnances d'exécution; de la loi sur l'énergie, du 18 septembre 1986; de la loi sur l'avance et le
+recouvrement des pensions alimentaires, du 22 avril 1977; du règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile,
+administrative et pénale, du 28 juillet 2010(20); de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008 (11); de la loi sur le revenu déterminant le droit aux prestations
+sociales cantonales, du 19 mai 2005; de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son ordonnance d'application, du
+6 septembre 2006; de la loi fédérale sur l'harmonisation des registres des habitants et d'autres registres officiels de personnes, du 23 juin 2006, respectivement :(14)
 a) au personnel du service des allocations d’études et d’apprentissage du département de l’instruction publique, de la culture et du sport (16);
 b) au personnel du service de l’assurance-maladie;
 c) à la commission des allocations spéciales, à la chambre des assurances sociales et à la chambre administrative de la Cour de justice pour l'instruction des cas dont ils sont
@@ -106,8 +105,7 @@ e) au personnel des communes genevoises, chargé du traitement des bordereaux de
 f) au personnel du registre foncier et du service de la mensuration officielle (13);
 g) au personnel de l’office cantonal de la statistique chargé de l'élaboration des statistiques fiscales cantonales; (1)
 h) au Tribunal administratif de première instance (20) pour l'instruction des cas en matière fiscale dont elle est saisie; (12)
-i) au personnel de l’Hospice général chargé de l’application de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994, et de la loi sur
-l’aide sociale individuelle, du 22 mars 2007;(6)
+i) au personnel de l'Hospice général chargé de l'application de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007; (21)
 j) au personnel des caisses d’allocations familiales;
 k) aux magistrats communaux qui ont accès au rôle des contribuables domiciliés ou exerçant une activité sur le territoire de leur commune ainsi qu’au personnel désigné par eux;
 l) (8)
@@ -119,7 +117,7 @@ q) au personnel de l’autorité compétente chargée de l’application de la l
 r) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales du 19 mai 2005; (1)
 s) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son
 ordonnance d'application, du 6 septembre 2006;(8)
-t) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (21)
+t) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (22)
 u) au personnel de l’office cantonal de la population. (14)
 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article.
 En cas de poursuite pénale
@@ -179,9 +177,9 @@ donné connaissance, oralement ou par écrit, du contenu essentiel de la pièce 
 5 Le département, lorsqu’il refuse au contribuable le droit de consulter son dossier, confirme son refus, à la demande de celui-ci, par une décision susceptible de recours.
 Art. 18 Droit d’être entendu et offre de preuves
 1 Tout contribuable qui a fait une déclaration peut demander à être entendu par le département et à justifier du contenu de sa déclaration par la production de ses livres et de sa
-
 comptabilité ou par tous autres moyens. Il doit être fait droit à sa demande.
 2 Les offres de preuve du contribuable doivent être acceptées, à condition qu’elles soient propres à établir des faits pertinents pour la taxation
+
 Art. 19 Notification
 1 Les décisions de taxation sont notifiées au contribuable par écrit et indiquent les voies de droit. Les autres décisions et prononcés doivent, en outre, être motivés.
 2 Toutes les communications à faire au contribuable lui sont adressées sous pli fermé. Elles sont recommandées lorsque la loi l’exige.
@@ -260,9 +258,9 @@ c) l’état complet des titres et des créances ainsi que celui des dettes.
 2 Les personnes physiques dont le revenu provient d’une activité lucrative indépendante et les personnes morales doivent joindre à leur déclaration, à chaque période fiscale, les
 extraits de comptes signés (bilan, compte de résultats et, le cas échéant, annexe) de la période concernée ou, à défaut d’une comptabilité tenue conformément à l’usage commercial,
 un état des actifs et des passifs, un relevé des recettes et des dépenses ainsi que des prélèvements et apports privés.
-
 Art. 29A(3) Déclaration sur un autre support ou par des moyens électroniques
 1 Le contribuable peut également déposer sa déclaration par des moyens de transmission électronique des données ou sur un autre support que la formule officielle.
+
 2 Le Conseil d'Etat arrête les conditions que le contribuable doit respecter.
 Art. 30 Obligations propres aux propriétaires d’immeubles
 1 Le contribuable propriétaire d’un immeuble est tenu de communiquer au département l’état des revenus bruts de chacun des immeubles qu’il possède ou exploite, ainsi que tous
@@ -345,9 +343,9 @@ Art. 41 Délais
 représentation diplomatique ou consulaire suisse à l’étranger le dernier jour ouvrable du délai au plus tard. Lorsque le dernier jour du délai tombe un samedi, un dimanche ou un jour
 férié officiel, le délai expire le premier jour ouvrable qui suit.
 2 La réclamation adressée à une autorité incompétente doit être transmise sans retard au département. Le délai de réclamation est considéré comme respecté lorsque la réclamation a
-
 été remise à une autorité incompétente ou à un office de poste suisse le dernier jour ouvrable du délai au plus tard.
 3 Passé le délai de trente jours, une réclamation tardive n’est recevable que si le contribuable établit que, par suite de service militaire, de service civil, de maladie, d’absence du pays
+
 ou pour d’autres motifs sérieux, il a été empêché de présenter sa réclamation en temps utile et qu’il l’a déposée dans les 30 jours après la fin de l’empêchement.
 Art. 42 Compétence du département
 1 Le département jouit des mêmes compétences dans la procédure de réclamation que dans celle de taxation.
@@ -420,9 +418,9 @@ Art. 57 Procédure et décision
 4 Au surplus, les dispositions relatives à la procédure suivie lors de la décision ou du prononcé antérieur sont applicables.
 
 Chapitre II Correction d’erreurs de calcul et de transcription
-
 Art. 58 Principe et délai
 1 Les erreurs de calcul et de transcription figurant dans une décision ou un prononcé entré en force peuvent, sur demande ou d’office, être corrigées dans les cinq ans qui suivent la
+
 notification par l’autorité qui les a commises.
 2 La correction de l’erreur ou le refus d’y procéder peuvent être attaqués par les mêmes voies de droit que la décision ou le prononcé.
 
@@ -503,9 +501,9 @@ a) les obligations de collaboration qui leur sont imposées;
 b) les suites pénales qu’entraînent leur violation;
 c) l’obligation des tiers de leur fournir des renseignements.
 Art. 66 Obligation de renseigner et de délivrer des attestations
-
 1 Les tiers qui avaient la garde ou l’administration de biens du défunt ou contre lesquels le défunt avait des droits ou des prétentions appréciables en argent sont tenus de donner à
 l’héritier qui en fait la demande, à l’intention de l’autorité compétente, tous les renseignements écrits s’y rapportant.
+
 2 Si des motifs sérieux s’opposent à ce que le tiers remplisse l’obligation de renseigner celui-ci, le tiers peut fournir directement à l’autorité compétente les renseignements demandés.
 3 Au surplus, les articles 32 et 33 sont applicables par analogie.
 Art. 67 Autorités
@@ -587,9 +585,9 @@ b) après une transformation au sens des articles 53 à 68 de la loi fédérale 
 sur la fusion), par la nouvelle personne morale, en ce qui concerne les soustractions d’impôt commises avant la transformation;
 c) après une absorption (art. 3, al. 1, lettre a, loi sur la fusion) ou une scission (art. 29, lettre b, loi sur la fusion), par la personne morale qui subsiste, en ce qui concerne les
 soustractions d’impôt commises avant l’absorption ou la scission.
-
 3 La dénonciation spontanée non punissable doit être déposée par les organes ou les représentants de la personne morale. La responsabilité solidaire de ces organes ou de ces
 représentants est supprimée et il est renoncé à la poursuite pénale.
+
 4 Lorsque d’anciens membres des organes ou d’anciens représentants de la personne morale dénoncent pour la première fois une soustraction d’impôt dont aucune autorité fiscale n’a
 connaissance, il est renoncé à la poursuite pénale de la personne morale, ainsi que de tous les membres et représentants anciens ou actuels. Leur responsabilité solidaire est
 supprimée.
@@ -638,7 +636,7 @@ peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.(4)
 commises dans le but de soustraire des impôts. Cette disposition s’applique également aux cas visés aux articles 71, alinéa 3, et 74A, alinéas 3 et 4. (17)
 Art. 80(4) Procédure
 1 Le département dénonce le délit fiscal au Ministère public. (18)
-2 Les dispositions du code de procédure pénale suisse, du 5 octobre 2007, s’appliquent. (22)
+2 Les dispositions du code de procédure pénale suisse, du 5 octobre 2007, s’appliquent. (23)
 Art. 81(4) Prescription de la poursuite pénale
 La poursuite pénale des délits fiscaux se prescrit par 15 ans à compter du jour où le délinquant a exercé sa dernière activité coupable.
 
@@ -728,8 +726,9 @@ Remplacement de « de la loi d’application du code civil et du code des obliga
 en matière civile, du 28 novembre 2010 » : 12/1 phr. 1;
 20. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2 e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V01.01.2011
 de la 2e partie, 53 (note), 53, 54 (note), 54)
-21. n.t. : 12/1t
-22. n.t. : 80/2
+21. n.t. : 12/1 phr. 1, 12/1i
+22. n.t. : 12/1t
+23. n.t. : 80/2
 
 01.01.2007
 30.05.2006
@@ -751,5 +750,6 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 
 01.01.2011
 
+11.02.2011 01.02.2012
 18.03.2011 01.01.2012
 27.05.2011 27.09.2011
