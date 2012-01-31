@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Ordonnance du DFI du 23 novembre 2005 sur les objets destinés à entrer en contact avec les muqueuses, la peau ou le système pileux et capillaire, et sur les bougies, les allumettes, les briquets et les articles de farces et attrapes (Ordonnance sur les objets destinés à entrer en contact avec le corps humain, OCCH)"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20110601-fr-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20120201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20120201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ la peau ou le système pileux et capillaire, et sur les bougies,
 les allumettes, les briquets et les articles de farces et attrapes
 (Ordonnance sur les objets destinés à entrer en contact
 avec le corps humain)1
-du 23 novembre 2005 (Etat le 1er juin 2011)
+du 23 novembre 2005 (Etat le 1er février 2012)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 31, al. 5, 38 à 40, 41, al. 2, 42, al. 2 et 3, 43, al. 3, et 80, al. 9,
@@ -87,7 +87,7 @@ norme technique fixée à l’annexe 1.6
 
 percées ou dans d’autres parties percées du corps humain ne doivent pas céder plus
 de 0,2 g de nickel par cm2 et par semaine. Il en va de même pour les dispositifs de
-fermeture (poussettes). 7
+fermeture (poussettes).7
 Art. 2a8
 
 Objets contenant du cadmium
@@ -122,9 +122,9 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis
 1er avril 2008 (RO 2008 1161).
 Nouvelle teneur selon le ch. I de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2391).
-Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763). Voir aussi les disp. trans. de cette modification à la fin du
-présent texte.
+Introduit par le ch. I de l’O du DFI du 13 oct. 2010 (RO 2010 4763). Nouvelle teneur
+selon le ch. I de l’O du DFI du 21 déc. 2011, en vigueur depuis le 1er fév. 2012
+(RO 2012 401). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 
 Objets destinés à entrer en contact avec le corps humain
 
@@ -449,7 +449,6 @@ a.
 18
 19
 20
-
 21
 22
 23
@@ -466,8 +465,7 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depui
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 5121).
 Nouvelle teneur selon le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121). Voir aussi la disp. trans. de cette modification, à la fin du
-présent texte.
+1er janv. 2007 (RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 No Chemical Abstract Service (CAS) 117-81-7; no Inventaire européen des substances
 chimiques commerciales (Einecs) 204-211-0
 No CAS 84-74-2; no Einecs 201-557-4
@@ -478,7 +476,7 @@ No CAS 28553-12-0 et 68515-48-0; no Einecs 249-079-5 et 271-090-9
 No CAS 26761-40-0 et 68515-49-1; no Einecs 247-977-1 et 271-91-4
 No CAS 117-84-0; no Einecs 204.214-7
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5121). Voir aussi la disp. trans. de cette modification, à la fin du présent texte.
+(RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 
 7
 
@@ -490,7 +488,7 @@ Denrées alimentaires et objets usuels
 0,1 mg de substances N-nitrosifiables par kg des parties en élastomères ou
 en caoutchouc.
 
-2 ... 29
+2 ...29
 
 Art. 14b30
 
@@ -545,7 +543,7 @@ allumage concomitant de la structure de base («effet éclair en surface»).
 Abrogé par le ch. I de l’O du DFI du 13 oct. 2010, avec effet au 1er nov. 2010
 (RO 2010 4763).
 Introduit par le ch. I de l’O du DFI du 15 nov. 2006, en vigueur depuis le 1er janv. 2007
-(RO 2006 5121). Voir aussi la disp. trans. de cette modification, à la fin du présent texte.
+(RO 2006 5121). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
 (RO 2008 6123).
 Abrogé par le ch. I de l’O du DFI du 26 nov. 2008, avec effet au 1er janv. 2009
@@ -569,7 +567,7 @@ Méthodes d’essai
 1 La résistance des produits textiles au feu au sens de l’art. 18 doit être déterminée
 
 selon les normes techniques énumérées à l’annexe 5.
-2 ... 35
+2 ...35
 
 Section 6
 Substances chimiques dans les produits textiles, les articles en cuir et les
@@ -581,7 +579,7 @@ Colorants azoïques
 1 Les textiles, les articles en cuir et les parties teintes de ceux-ci visés à l’annexe 6 ne
 
 doivent pas contenir de colorants azoïques pouvant libérer, par réduction d’un ou de
-plusieurs groupements azoïques, une ou plusieurs des amines aromatiques énumérées à l’annexe 7 en concentrations supérieures à 30 mg/kg. 37
+plusieurs groupements azoïques, une ou plusieurs des amines aromatiques énumérées à l’annexe 7 en concentrations supérieures à 30 mg/kg.37
 2 Les amines aromatiques énumérées à l’annexe 7 doivent être déterminées confor-
 
 mément aux normes techniques énumérées à l’annexe 8.
@@ -653,7 +651,7 @@ articles de puériculture, langes y compris;
 
 e.
 
-produits d’hygiène féminine. 40
+produits d’hygiène féminine.40
 
 2 L’utilisation d’autres substances, en particulier les agents ignifuges, est régie par
 
@@ -691,16 +689,15 @@ Allumettes
 2 Les allumettes ne peuvent être vendues qu’en emballages, paquets ou boîtes por-
 
 tant la raison sociale du fabricant ou sa marque déposée.
-40
 
+40
 41
 42
 
 10
 
 Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763). Voir aussi les disp. trans. de cette modification à la fin du
-présent texte.
+1er nov. 2010 (RO 2010 4763). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 RS 814.81
 Introduite par le ch. I de l’O du DFI du 7 mars 2008, en vigueur depuis le
 1er avril 2008 (RO 2008 1161).
@@ -925,11 +922,25 @@ RO 2010 4763
 
 Denrées alimentaires et objets usuels
 
-Annexe 150
+Dispositions transitoires de la modification du 21 décembre 201150
+Les objets non conformes à l’art. 2a dans la modification du 21 décembre 2011 de la
+présente ordonnance peuvent être fabriqués, étiquetés, importés et remis aux
+consommateurs selon l’ancien droit jusqu’au 31 juillet 2012.
+
+50
+
+14
+
+RO 2012 401
+
+Objets destinés à entrer en contact avec le corps humain
+
+817.023.41
+Annexe 151
 (art. 2, al. 2)
 
 Normes techniques s’appliquant à des objets munis
-d’un revêtement qui libère du nickel51
+d’un revêtement qui libère du nickel52
 Numéro
 
 Titre
@@ -945,28 +956,30 @@ par des objets revêtus
 
 en suspens
 
-50
-
 51
 
-14
+52
 
 Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1161). Nouvelle
-teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763).
+teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010 (RO 2010 4763). Mise à jour selon le ch. II al. 2 de l’O du DFI du 21 déc. 2011, en vigueur depuis le 1er fév. 2012
+(RO 2012 401).
 Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
-règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch). Elles
+peuvent aussi être consultées gratuitement auprès de l’OFSP, Schwarzenburgstrasse 165,
+3003 Berne.
+
+15
 
 817.023.41
 
-Objets destinés à entrer en contact avec le corps humain
+Denrées alimentaires et objets usuels
 
-Annexe 1a52
+Annexe 1a53
 (art. 5, al. 3, let. a)
 
 Liste des amines aromatiques interdites dans les couleurs
 de tatouage et les couleurs de maquillage permanent
-No CAS53
+No CAS54
 
 Numéro d’index
 
@@ -1061,9 +1074,11 @@ o-anisidine
 6-amino-2-éthoxynaphthalène
 paraphénylènediamine
 
-52
-
 53
+
+54
+
+16
 
 612-022-00-3
 611-006-00-3
@@ -1085,18 +1100,16 @@ Anciennement annexe 1. Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov
 en vigueur depuis le 1er nov. 2010 (RO 2010 4763).
 CAS = Chemical Abstract Service of the American Chemical Society
 
-15
-
 817.023.41
 
-Denrées alimentaires et objets usuels
+Objets destinés à entrer en contact avec le corps humain
 
 Annexe 2
 (art. 5, al. 3, let. b)
 
 Liste des colorants interdits dans les couleurs de tatouage
 et les couleurs de maquillage permanent
-Nom CI54
+Nom CI55
 
 N° CAS
 
@@ -1201,15 +1214,15 @@ Solvent Violet 9
 45170:1
 42555:1
 
-54
-
-16
+55
 
 CI = Colour Index.
 
+17
+
 817.023.41
 
-Objets destinés à entrer en contact avec le corps humain
+Denrées alimentaires et objets usuels
 
 Nom CI
 
@@ -1229,17 +1242,17 @@ Solvent Yellow 3
 11020
 11160
 
-17
+18
 
 817.023.41
 
-Denrées alimentaires et objets usuels
+Objets destinés à entrer en contact avec le corps humain
 
-Annexe 355
+Annexe 356
 (art. 10, 11, al. 3, et 12, al. 1)
 
 Normes techniques s’appliquant aux lentilles
-de contact cosmétiques afocales56
+de contact cosmétiques afocales57
 N° de référence
 
 Titre
@@ -1253,24 +1266,29 @@ médicaux
 
 SN EN 980:2008
 
-55
 56
 
-18
+57
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763).
-Ces normes peuvent être commandées auprès du Centre suisse d’information pour
-les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010 (RO 2010 4763).
+Mise à jour selon le ch. II al. 2 de l’O du DFI du 21 déc. 2011, en vigueur depuis le
+1er fév. 2012 (RO 2012 401).
+Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch). Elles
+peuvent aussi être consultées gratuitement auprès de l’OFSP, Schwarzenburgstrasse 165,
+3003 Berne.
 
-Objets destinés à entrer en contact avec le corps humain
+19
 
 817.023.41
-Annexe 457
+
+Denrées alimentaires et objets usuels
+
+Annexe 458
 (art. 15)
 
 Normes techniques s’appliquant aux objets usuels destinés
-aux nourrissons et aux enfants en bas âge58
+aux nourrissons et aux enfants en bas âge59
 Numéro
 
 Titre
@@ -1326,27 +1344,30 @@ avec rectificatif AC:2002
 SN EN 13209-1:2004
 SN EN 14350-1:2004
 
-57
 58
+
+59
+
+20
 
 Réf. JOUE
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763).
-Ces normes peuvent être commandées auprès du Centre suisse d’information pour
-les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010 (RO 2010 4763).
+Mise à jour selon le ch. II al. 2 de l’O du DFI du 21 déc. 2011, en vigueur depuis le
+1er fév. 2012 (RO 2012 401).
+Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch). Elles
+peuvent aussi être consultées gratuitement auprès de l’OFSP, Schwarzenburgstrasse 165,
+3003 Berne.
 
-19
+Objets destinés à entrer en contact avec le corps humain
 
 817.023.41
-
-Denrées alimentaires et objets usuels
-
-Annexe 559
+Annexe 560
 (art. 20, al. 1)
 
 Normes techniques pour la détermination de la résistance
-des produites textiles au feu60
+des produites textiles au feu61
 Numéro
 
 Titre
@@ -1367,21 +1388,25 @@ pour déterminer le comportement au feu des étoffes pour vêtements
 
 SN EN 1103:2005
 
-59
 60
 
-20
+61
 
-Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006, en vigueur depuis le
-1er janv. 2007 (RO 2006 5121).
+Nouvelle teneur selon le ch. II de l’O du DFI du 15 nov. 2006 (RO 2006 5121). Mise à
+jour selon le ch. II al. 2 de l’O du DFI du 21 déc. 2011, en vigueur depuis le 1er fév. 2012
+(RO 2012 401).
 Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
-règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch). Elles
+peuvent aussi être consultées gratuitement auprès de l’OFSP, Schwarzenburgstrasse 165,
+3003 Berne.
+
+21
 
 817.023.41
 
-Objets destinés à entrer en contact avec le corps humain
+Denrées alimentaires et objets usuels
 
-Annexe 661
+Annexe 662
 (art. 21, al. 1)
 
 Textiles et articles en cuir qui ne peuvent contenir aucun
@@ -1390,7 +1415,9 @@ Ne peuvent contenir aucun des colorants azoïques visés à l’art. 21, al. 1, 
 les articles en cuir et les parties teintes de ceux-ci susceptibles d’entrer en contact
 direct et prolongé avec le corps humain, tels que:
 
-61
+62
+
+22
 
 a.
 
@@ -1413,11 +1440,9 @@ fils et tissus destinés à être remis aux consommateurs.
 Mise à jour selon le ch. II al. 3 de l’O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4763).
 
-21
-
 817.023.41
 
-Denrées alimentaires et objets usuels
+Objets destinés à entrer en contact avec le corps humain
 
 Annexe 7
 (art. 21, al. 1)
@@ -1595,20 +1620,21 @@ o-anisidine
 
 200-453-6
 
-22
-
 612-137-00-9
 
 612-099-00-3
 
-Objets destinés à entrer en contact avec le corps humain
+23
 
 817.023.41
-Annexe 862
+
+Denrées alimentaires et objets usuels
+
+Annexe 863
 (art. 21, al. 2)
 
 Normes techniques s’appliquant à la détermination
-des amines aromatiques63
+des amines aromatiques64
 Numéro
 
 Titre
@@ -1635,27 +1661,30 @@ JO L 57 du
 EN 14362-2:2003
 avec rectificatif AC:2005
 
-62
 63
+
+64
+
+24
 
 JO L 57 du
 25.2.2004, p. 5
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763).
-Ces normes peuvent être commandées auprès du Centre suisse d’information pour
-les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010 (RO 2010 4763).
+Mise à jour selon le ch. II al. 2 de l’O du DFI du 21 déc. 2011, en vigueur depuis le
+1er fév. 2012 (RO 2012 401).
+Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch). Elles
+peuvent aussi être consultées gratuitement auprès de l’OFSP, Schwarzenburgstrasse 165,
+3003 Berne.
 
-23
+Objets destinés à entrer en contact avec le corps humain
 
 817.023.41
-
-Denrées alimentaires et objets usuels
-
-Annexe 8a64
+Annexe 8a65
 (art. 22a, al. 2)
 
-Autres normes techniques pour les textiles65
+Autres normes techniques pour les textiles66
 Numéro
 
 Titre
@@ -1667,28 +1696,31 @@ SN EN 14682:2007
 Sécurité des vêtements d’enfants – Cordons et
 cordons coulissants – Spécifications
 
-JO L 82 du
-30.3.2011, p. 8
-
-64
+JO C 115 du
+13.4.2011, p. 5
 
 65
 
-24
+66
 
 Introduite par le ch. II al. 2 de l’O du DFI du 7 mars 2008 (RO 2008 1161). Nouvelle
-teneur selon le ch. I de l’O de l’OFSP du 16 mai 2011, en vigueur depuis le
-1er juin 2011 (RO 2011 2149).
+teneur selon le ch. II al. 1 de l’O du DFI du 21 déc. 2011, en vigueur depuis le
+1er fév. 2012 (RO 2012 401).
 Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
-règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch). Elles
+peuvent aussi être consultées gratuitement auprès de l’OFSP, Schwarzenburgstrasse 165,
+3003 Berne.
 
-Objets destinés à entrer en contact avec le corps humain
+25
 
 817.023.41
-Annexe 966
+
+Denrées alimentaires et objets usuels
+
+Annexe 967
 (art. 25, al. 6)
 
-Normes techniques s’appliquant aux briquets67
+Normes techniques s’appliquant aux briquets68
 Numéro
 
 Titre
@@ -1709,18 +1741,16 @@ JO C 38 du
 JO L 198 du
 20.7.2006, p. 44
 
-66
 67
 
-Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010, en vigueur depuis le
-1er nov. 2010 (RO 2010 4763).
-Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
-règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
-
-25
-
-817.023.41
+68
 
 26
 
-Denrées alimentaires et objets usuels
+Nouvelle teneur selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010 (RO 2010 4763).
+Mise à jour selon le ch. II al. 2 de l’O du DFI du 21 déc. 2011, en vigueur depuis le
+1er fév. 2012 (RO 2012 401).
+Ces normes peuvent être commandées auprès du Centre suisse d’information pour les
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch). Elles
+peuvent aussi être consultées gratuitement auprès de l’OFSP, Schwarzenburgstrasse 165,
+3003 Berne.
