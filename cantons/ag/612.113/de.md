@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.113"
 title: "Verordnung über das Rechnungswesen und die übrige Führungsunterstützung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/2312/de"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/2317/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/800"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ format: "pdf"
 Verordnung
 über das Rechnungswesen und die übrige
 Führungsunterstützung (VRF)
-Vom 29. Juni 2005 (Stand 1. Januar 2012)
+Vom 29. Juni 2005 (Stand 1. Februar 2012)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 33 Abs. 2, 35, 36 Abs. 2 und 37 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005 1),
-die §§ 18 Abs. 2, 22 Abs. 2 und 28 des Dekrets über die Rechnungslegung und
-Vermögensverwaltung (DRV) vom 11. Januar 2005 2) sowie § 27 des Gesetzes über
-die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 3),
+die §§ 11 Abs. 5, 18 Abs. 2, 22 Abs. 2 und 28 des Dekrets über die Rechnungslegung und Vermögensverwaltung (DRV) vom 11. Januar 2005 2) sowie § 27 des
+Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung
+(Organisationsgesetz) vom 26. März 1985 3), *
 beschliesst:
 
 1. Einleitung
@@ -47,6 +47,7 @@ SAR 612.100
 SAR 612.110
 SAR 153.100
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2005 S. 326
 
 1
@@ -163,14 +164,15 @@ beauftragte Person für Öffentlichkeit und Datenschutz bei der Erfüllung ihrer
 im Zusammenhang mit dem Rechnungswesen stehenden Aufgaben;
 c) * es berät das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle, die Departemente, die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz in finanz- und betriebswirtschaftlichen
 Fragen;
-d)
-es erstellt Handbücher zum Rechnungswesen und Finanzcontrolling;
+d) * es erlässt Handbücher zum Rechnungswesen und Finanzcontrolling und sorgt
+für deren Umsetzung;
 e)
 es erstattet dem Regierungsrat periodisch Bericht über den Stand des Finanzhaushaltes;
-f)
-es sorgt für die Pflege des Kontenplans und der Kontenstruktur;
-g)
-es sorgt für die Überwachung des Zahlungsverkehrs.
+f) * es sorgt für die Pflege des Kontenplans;
+g) * es erlässt und pflegt die Kontierungsanleitung unter Mitwirkung des Büros
+des Grossen Rats, des Leitungsorgans der Gerichte, der Finanzkontrolle, der
+Departemente, der Staatskanzlei sowie der beauftragten Person für Öffentlichkeit und Datenschutz;
+h) * es sorgt für die Überwachung des Zahlungsverkehrs.
 
 1
 
@@ -187,6 +189,54 @@ bedarf der Zustimmung des Departements Finanzen und Ressourcen. Sie wird nur in
 zwingenden Fällen und bei klarer Regelung des Zwecks, der Verfügungsberechtigung und der Verantwortung gestattet.
 
 4
+
+612.113
+§ 12a * Aufgaben der zuständigen Steuerungsinstanzen
+1
+Die vom Büro des Grossen Rats, vom Leitungsorgan der Gerichte, von der Finanzkontrolle, von den Departementen, der Staatskanzlei sowie der beauftragten Person
+für Öffentlichkeit und Datenschutz bezeichneten Stellen sind für folgende Aufgaben
+verantwortlich:
+a)
+Vorliegen von Globalkrediten;
+b)
+Einhaltung der mit dem Budget beschlossenen Globalbudgets und Jahrestranchen von Globalkrediten;
+c)
+Einhaltung der submissionsrechtlichen Vorgaben;
+d)
+vorschriftgemässe Kontierung;
+e)
+inhaltlich korrekte Buchungstexte;
+f)
+Erteilung der Visen für die materielle und formelle Prüfung sowie für die
+Anweisung;
+g)
+Auslösung der Verbuchung und der Bezahlung respektive der Verrechnung.
+2
+Die bezeichneten Stellen sind dem Departement Finanzen und Ressourcen und der
+Finanzkontrolle anzuzeigen.
+§ 12b * Anweisungsvorgang
+1
+Eine Anweisung stellt den Auftrag zur Zahlung oder Verrechnung zu Lasten oder
+zu Gunsten eines Kontos der Verwaltungsrechnung oder Bestandesrechnung dar.
+2
+Mit dem Visum für die materielle Prüfung wird die Richtigkeit der Zahlung bezüglich der erbrachten Leistung, die Übereinstimmung mit dem Auftrag (Offerte), der
+Abzug allfälliger Rabatte und Skonti bestätigt sowie die Kontierung und der Buchungstext bestimmt.
+3
+Mit dem Visum für die formelle Prüfung wird bestätigt, dass die Belege ordnungsgemäss erstellt und die für den Vollzug erforderlichen Angaben vollständig sind.
+4
+Mit dem Visum für die Anweisung wird bestätigt, dass die Prüfung der materiellen
+und formellen Richtigkeit durch die berechtigten Personen erfolgt ist.
+5
+Wer mit einer Anweisung begünstigt wird, ist nicht visumsberechtigt. Der Rechnungsbeleg ist von mindestens zwei Personen zu visieren.
+6
+Liegen alle drei Visen vor, hat die nach § 12a Abs. 1 lit. g bezeichnete Stelle die
+entsprechende Verbuchung und Bezahlung respektive Verrechnung auszulösen.
+7
+Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle,
+die beauftragte Person für Öffentlichkeit und Datenschutz sowie die Departemente
+und die Staatskanzlei bestimmen die Anweisungsberechtigten.
+
+5
 
 612.113
 3. Controlling
@@ -229,7 +279,7 @@ Besondere Bestimmungen für die Verwendung von Fondsmitteln bleiben vorbehalten.
 2
 Bei Geschäften von strategischer Bedeutung ist das Mitberichtsverfahren auch mit
 der Staatskanzlei durchzuführen; diese überprüft die Übereinstimmung des Geschäfts mit den verabschiedeten Planungsgrundlagen (Entwicklungsleitbild, Aufgaben- und Finanzplan sowie Planungsberichte).
-5
+6
 
 612.113
 4. Management-Informations-System (MIS)
@@ -286,9 +336,9 @@ und Ressourcen und der Finanzkontrolle.
 
 1)
 
-6
-
 Heute: Abteilung Finanzen
+
+7
 
 612.113
 2
@@ -331,13 +381,13 @@ d)
 3)
 4)
 
+8
+
 AGS Bd. 14 S. 423; 1995 S. 193; 1997 S. 236, 395; 1998 S. 314; 2000 S. 23; 2001 S. 41;
 2003 S. 244
 AGS Bd. 7 S. 109, 351; Bd. 8 S. 380; Bd. 9 S. 655; Bd. 13 S. 159 (SAR 271.161)
 AGS Bd. 3 S. 282; Bd. 7 S. 444
 AGS Bd. 6 S. 278; Bd. 11 S. 125; 2001 S. 21 (SAR SAR 231.111)
-
-7
 
 612.113
 e)
@@ -365,8 +415,8 @@ Text im betreffenden Erlass eingefügt.
 Die Stipendienverordnung (StipV) vom 3. April 1969 5) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 5
-Die Verordnung über die Organisation der Kantonalen Behindertendienste vom 18.
-November 1998 6) wird wie folgt geändert:
+Die Verordnung über die Organisation der Kantonalen Behindertendienste vom
+18. November 1998 6) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 6
 Die Spitalverordnung (SpiV) vom 26. Mai 2004 7) wird wie folgt geändert:
@@ -391,8 +441,6 @@ Text im betreffenden Erlass eingefügt.
 8)
 9)
 
-8
-
 AGS Bd. 7 S. 326; Bd. 8 S. 718; Bd. 10 S. 421, 451, 516; Bd. 11 S. 533; Bd. 12 S. 219,
 641; 2001 S. 22; 2004 S. 46 (SAR 933.111)
 AGS 2004 S. 1 (SAR 253.331)
@@ -405,13 +453,15 @@ AGS 2004 S. 57 (SAR 331.211)
 AGS 1996 S. 136; 2004 S. 322 (SAR 301.311)
 AGS 2000 S. 256; 2001 S. 37; 2002 S. 82, 434; 2003 S. 377 (SAR 165.111)
 
+9
+
 612.113
 § 24
 Publikation, Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. September 2005 in Kraft.
 2
-Die Anhänge 1–3 werden durch Verweisung (§ 9 des Publikationsgesetzes) publiziert. Sie können bei der Staatskanzlei oder beim Departement Finanzen und Ressourcen eingesehen beziehungsweise bezogen werden.
+Die Anhänge 1–3 werden durch Verweisung (§ 4 des Publikationsgesetzes) 1) publiziert. Sie können bei der Staatskanzlei oder beim Departement Finanzen und Ressourcen eingesehen beziehungsweise bezogen werden.
 § 25
 Übergangsrecht betreffend MIS
 1
@@ -425,7 +475,12 @@ HUBER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-9
+1)
+
+10
+
+Die Paragrafennummer wurde gemäss § 12 des Publikationsgesetzes vom 3. Mai 2011
+(SAR 150.600) angepasst.
 
 612.113
 
@@ -438,8 +493,13 @@ Beschluss
 14.11.2007
 14.11.2007
 14.11.2007
-
-10
+11.01.2012
+11.01.2012
+11.01.2012
+11.01.2012
+11.01.2012
+11.01.2012
+11.01.2012
 
 Inkrafttreten
 01.01.2008
@@ -449,6 +509,13 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
 
 Element
 § 8 Abs. 1
@@ -458,6 +525,13 @@ Element
 § 11 Abs. 1, lit. c)
 § 15 Abs. 2
 § 18 Abs. 1, lit. e)
+Ingress
+§ 11 Abs. 1, lit. d)
+§ 11 Abs. 1, lit. f)
+§ 11 Abs. 1, lit. g)
+§ 11 Abs. 1, lit. h)
+§ 12a
+§ 12b
 
 Änderung
 geändert
@@ -466,6 +540,13 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -476,34 +557,66 @@ AGS 2007 S. 528
 AGS 2007 S. 528
 AGS 2007 S. 528
 AGS 2007 S. 528
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
+
+11
 
 612.113
 
-Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Paragraph
 Element
+Ingress
 § 8 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 2
 § 11 Abs. 1, lit. b)
 § 11 Abs. 1, lit. c)
+§ 11 Abs. 1, lit. d)
+§ 11 Abs. 1, lit. f)
+§ 11 Abs. 1, lit. g)
+§ 11 Abs. 1, lit. h)
+§ 12a
+§ 12b
 § 15 Abs. 2
 § 18 Abs. 1, lit. e)
 
+12
+
 Beschluss
+11.01.2012
 14.11.2007
 14.11.2007
 14.11.2007
 14.11.2007
 14.11.2007
+11.01.2012
+11.01.2012
+11.01.2012
+11.01.2012
+11.01.2012
+11.01.2012
 14.11.2007
 14.11.2007
 
 Inkrafttreten
+01.02.2012
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
 01.01.2008
 01.01.2008
 
@@ -514,18 +627,30 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2012/1-9
 AGS 2007 S. 528
 AGS 2007 S. 528
 AGS 2007 S. 528
 AGS 2007 S. 528
 AGS 2007 S. 528
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
 AGS 2007 S. 528
 AGS 2007 S. 528
-
-11
 
 Anhang 1
 
