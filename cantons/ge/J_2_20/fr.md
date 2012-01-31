@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20"
 title: "Loi en matière de chômage"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172898/fr"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/172899/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31187"
 format: "pdf"
 ---
@@ -24,7 +24,7 @@ décrète ce qui suit :
 Titre I(12) Dispositions générales
 Art. 1 But
 La présente loi :
-a) règle l’application dans le canton de Genève de la législation fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982 (ci-après : loi
+a) règle l’application dans le canton de Genève de la législation fédérale sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du 25 juin 1982 (ci-après : la loi
 fédérale);
 b) vise à favoriser le placement rapide et durable des chômeurs dans le marché de l’emploi; (12)
 c) vise à renforcer les compétences des chômeurs par l’octroi de mesures d’emploi, de formation et de soutien à la réinsertion; (12)
@@ -84,15 +84,22 @@ reconnues à but non lucratif et agréées par l'autorité compétente, ainsi qu
 a) l’ensemble des mesures de formation validées dans le cadre de l’assurance-chômage fédérale;
 b) l’ensemble des mesures de formation agréées en vertu de la loi sur la formation continue des adultes, du 18 mai 2000;
 c) les conseils en matière d’orientation professionnelle délivrés en application de la loi sur l’information et l’orientation scolaires et professionnelles, du 15 juin 2007;
-d) la reconnaissance et la validation des acquis, conformément au règlement d’application de la loi sur la formation continue des adultes, du 13 décembre 2000.
+d) la reconnaissance et la validation des acquis, conformément au règlement d’application de la loi sur la formation continue des adultes, du 13 décembre 2000;
+e) la possibilité de suivre une formation qualifiante et certifiante, telle que définie à l’article 6F. (17)
 
 Chapitre II(12) Autres mesures
-Art. 6F (12) Traitement des offres d’emploi
-Afin de répondre aux besoins des entreprises et renforcer l’efficacité du placement, les offres d’emploi annoncées font l’objet d’une réponse dans un délai de 48 heures.
-Art. 6G(12) Mesures de soutien à l’engagement
-Les mesures destinées à faciliter l’engagement d’un chômeur au titre des dispositions fédérales et cantonales font l’objet d’une promotion et valorisation auprès des entreprises.
+Art. 6F (17) Formation qualifiante et certifiante
+1 En complément à l’article 66a de la loi fédérale, le canton de Genève peut octroyer aux chômeurs au bénéfice des indemnités fédérales la possibilité de suivre une formation
+professionnelle qualifiante et certifiante lorsqu’il s’avère que celle-ci leur facilitera un retour sur le marché de l’emploi.
 
-Art. 6H (12) Encouragement à la collaboration interinstitutionnelle
+2 Pour autant qu’elles émargent à l’aide sociale pendant la durée de la formation prévue par le plan de réinsertion, mais au maximum durant 4 ans, les personnes concernées touchent
+une allocation de formation dont le montant est fixé selon les règles figurant à l’article 90a de l’ordonnance sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité, du
+31 août 1983.
+Art. 6G(17) Traitement des offres d’emploi
+Afin de répondre aux besoins des entreprises et renforcer l’efficacité du placement, les offres d’emploi annoncées font l’objet d’une réponse dans un délai de 48 heures.
+Art. 6H (17) Mesures de soutien à l’engagement
+Les mesures destinées à faciliter l’engagement d’un chômeur au titre des dispositions fédérales et cantonales font l’objet d’une promotion et valorisation auprès des entreprises.
+Art. 6I(17) Encouragement à la collaboration interinstitutionnelle
 Les organes chargés du suivi des chômeurs travaillent en étroite collaboration avec :
 a) les services chargés de l’orientation et de la formation professionnelle et continue, notamment en vue d’encourager la validation et la certification des compétences, de même
 que le retour en formation des chômeurs non qualifiés de moins de 25 ans;
@@ -101,7 +108,7 @@ c) les organes d'exécution des autres assurances sociales;
 d) les institutions publiques et privées spécialisées dans le bilan, l’évaluation des compétences et l’élaboration de projet professionnel;
 e) les institutions d’aide sociale, notamment pour assurer une continuité dans le suivi des chômeurs au bénéfice de leurs prestations;
 f) les institutions publiques et privées œuvrant pour l’intégration des chômeurs.
-Art. 6I(12) Projets-pilotes
+Art. 6J(17) Projets-pilotes
 1 Des projets-pilotes de durée limitée peuvent être proposés, destinés à favoriser la réinsertion rapide et durable des chômeurs.
 2 Les projets-pilotes sont soumis au Conseil d’Etat pour approbation.
 3 Les projets-pilotes font l’objet d’une évaluation de leurs effets offrant toutes les garanties de qualité.
@@ -164,6 +171,7 @@ règle la procédure et définit les cas de nécessité.(7)
 4 Les prestations peuvent être versées lorsque l’incapacité donne lieu à une cure ou une convalescence se déroulant en Suisse. (7)
 Art. 13(7) Refus du droit aux prestations
 Le versement de prestations est exclu dans le cas où il peut être déterminé par l’autorité compétente que les causes de l’incapacité de travail sont intervenues avant l’affiliation à
+
 l’assurance, pour autant qu’elles aient été connues de l’assuré. Les cas de rigueur demeurent réservés.
 Art. 14(7) Annonce et délai d'attente
 1 La demande de prestations, accompagnée du certificat médical, doit être introduite par écrit auprès de la caisse de chômage de l’assuré dans un délai de 5 jours ouvrables à compter
@@ -171,7 +179,6 @@ du début de l’inaptitude au placement et après épuisement du droit aux inde
 l’inobservation des délais. Il règle également les délais et modalités d’information, notamment dans les cas où l’incapacité est la prolongation directe d’une incapacité indemnisée selon
 l’article 28 de la loi fédérale.
 2 Un délai d'attente de 5 jours ouvrables est applicable lors de chaque demande de prestations.
-
 Art. 15 Durée
 Les prestations sont servies au bénéficiaire dès la fin du droit aux indemnités au sens de l’article 28 de la loi fédérale jusqu’à concurrence de 270 indemnités journalières cumulées
 dans le délai-cadre d’indemnisation fédérale.
@@ -237,10 +244,13 @@ lettres c, d, e, f et g, de la loi fédérale;
 e) ne pas avoir fait l'objet d'une condamnation pénale ou administrative en raison d'une infraction réprimée aux articles 105, 106, 107 de la loi fédérale et 47 et 48 de la présente
 loi.
 Art. 33(12) Inscription et dépôt de la demande
-1 Le chômeur doit s’inscrire auprès de l’autorité compétente au plus tard dans le mois qui suit la fin de son droit aux indemnités fédérales de chômage; les cas de rigueur demeurent
-réservés.
+1 Le chômeur doit s'inscrire auprès de l'autorité compétente au plus tard dans le mois qui suit la fin de son droit aux indemnités fédérales de chômage; les cas de rigueur demeurent
+réservés. Les bénéficiaires de prestations d'aide sociale qui sont adressés par l'Hospice général à l'autorité compétente dans le cadre de l'application de l'article 42A, alinéa 2, de la loi
+sur l’insertion et l'aide sociale individuelle, du 22 mars 2007, pour une allocation de retour en emploi ou un emploi de solidarité, ne doivent pas s'inscrire au chômage pour bénéficier
+immédiatement de ces prestations.(17)
 2 Le chômeur peut solliciter ou se voir assigner la mesure dans les 6 mois suivant son inscription auprès de l'autorité compétente.
 3 Le chômeur au bénéfice d'un programme cantonal d'emploi et de formation peut solliciter ou se voir assigner la mesure pendant toute la durée du programme.
+
 Art. 34(12) Lieu d'exécution de la mesure
 1 La mesure se déroule en priorité au sein d'une entreprise privée, laquelle doit offrir des conditions d’engagement conformes aux usages professionnels de la branche.
 2 La mesure peut subsidiairement se dérouler au sein de l'Etat et autre collectivité et entité publique.
@@ -249,7 +259,6 @@ nombre ne doit en aucun cas être supérieur à celui des entreprises privées.
 4 Le département veille à ne pas favoriser les entreprises et les services d'Etat, autres collectivités ou entités publiques qui abusent de cette mesure.
 Art. 35 Durée de la mesure
 1 L’allocation de retour en emploi est versée pendant une durée de :
-
 a) 12 mois consécutifs au maximum pour les chômeurs de moins de 55 ans au moment du dépôt de la demande;
 b) 24 mois consécutifs au maximum pour les chômeurs de 55 ans et plus au moment du dépôt de la demande. (12)
 2 Sont réservés les cas d'interruptions de mesures sans faute de l'intéressé. Le Conseil d'Etat fixe les règles applicables. (12)
@@ -318,6 +327,7 @@ charge sur les entités bénéficiaires.
 
 Chapitre VA(12) Programme d'emplois de solidarité sur le marché complémentaire de l'emploi
 Art. 45D(12) Principe
+
 1 Un programme de création d'emplois sur le marché complémentaire de l'emploi est institué.
 2 Il est destiné aux personnes qui ont épuisé leurs droits à l'assurance-chômage sans que les mesures prévues dans la présente loi se soient avérées fructueuses.
 3 Ont épuisé leur droit aux indemnités fédérales, au sens de l'alinéa 2, les chômeurs qui ont épuisé leur droit ordinaire aux indemnités fédérales selon l'article 27, alinéas 2 à 4, de la loi
@@ -327,7 +337,6 @@ Art. 45E (12) Organisation
 1 Le département organise la mise à disposition de ces emplois en mandatant à cet effet des institutions privées ou associatives, à but non lucratif, poursuivant des buts d'intérêt
 collectif et déployant des activités sur le marché complémentaire de l'emploi.
 2 Les projets retenus doivent répondre à une utilité sociale et dégager, dans la mesure du possible, des moyens financiers propres qui permettent de couvrir tout ou partie de leurs
-
 coûts. Ils doivent viser à l'insertion professionnelle des demandeurs d'emploi.
 3 Dans le choix des activités retenues, le département veille à éviter toute concurrence avec les entreprises commerciales genevoises, en particulier celles régies par des conventions
 collectives de travail.
@@ -337,8 +346,8 @@ Art. 45F(12) Nombre d'emplois
 marchécomplémentaire de l'emploi.
 2 Il consulte préalablement le Conseil de surveillance du marché de l’emploi.
 Art. 45G(12) Modalités et compensation financière
-1 Les bénéficiaires perçoivent de la part des institutions partenaires un salaire dont le montant est au moins équivalent aux normes prévues par la loi sur les prestations cantonales
-accordées aux chômeurs en fin de droit, du 18 novembre 1994, ou celles découlant de la loi sur l’aide sociale individuelle, du 22 mars 2007.
+1 Les bénéficiaires perçoivent de la part des institutions partenaires un salaire dont le montant est au moins équivalent aux normes prévues par la loi sur l’insertion et l'aide sociale
+individuelle, du 22 mars 2007. (17)
 2 Le Conseil d'Etat détermine des salaires minimaux sur préavis du Conseil de surveillance du marché de l’emploi.
 3 Les relations contractuelles entre les bénéficiaires et les institutions partenaires sont régies pour le surplus par le contrat de travail signé par ces derniers et, à titre supplétif, par les
 dispositions du titre dixième du code des obligations.
@@ -398,6 +407,7 @@ prestations, sont tenues de les fournir, gratuitement, aux organes chargés de l
 2 Les bénéficiaires de prestations doivent renseigner immédiatement et spontanément les organes chargés de l’exécution de la présente loi sur tous les faits qui sont de nature à
 modifier ou supprimer les prestations.
 3 En matière de la lutte contre le travail au noir, les organes chargés de l'exécution de la loi fédérale et de la présente loi appliquent les articles 11 et 12 de la loi fédérale concernant
+
 des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, ainsi que le chapitre IVA de la loi sur l'inspection et les relations du travail, du 12 mars 2004.(13)
 Art. 52(3) Caisse publique
 La caisse publique au sens de l’article 77 de la loi fédérale est la caisse cantonale genevoise de chômage.
@@ -409,7 +419,6 @@ Art. 54(3) Evaluation
 (12)
 
 2 Cette évaluation, présentée sous forme de rapport divers au Grand Conseil, contient une appréciation sur les résultats obtenus par ces mesures et leur incidence budgétaire. (12)
-
 3 Le Conseil d’Etat propose, le cas échéant, toute mesure utile ainsi que les adaptations législatives qui seraient nécessaires .
 
 Titre VII Dispositions finales et transitoires
@@ -492,6 +501,9 @@ a. : 7/e, chap. III du titre III, 22, 23, 24, 25, 26, 27, 28, 29, 35/3, section 
 n.t. : 32/3a
 16. n.t. : 49/3
 26.09.2010
+17. n. : 6E/5e, (d. : 6F-6I >> 6G-6J) 6F;
+11.02.2011
+n.t. : 33/1, 45G/1
 
 01.01.1995
 22.06.1996
@@ -517,3 +529,4 @@ Modifications :
 18.05.2010
 
 01.01.2011
+01.02.2012
