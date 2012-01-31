@@ -1,1238 +1,1286 @@
 ---
 jurisdiction: "FR"
 number: "822.0.21"
-title: "Verordnung über die Spitalliste des Kantons Freiburg"
+title: "Verordnung über die Liste der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/19173/fr"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/19176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4451"
 format: "pdf"
 ---
 
 822.0.21
 Ordonnance
-du 31 mars 2008
+du 31 janvier 2012
 
-fixant la liste des hôpitaux du canton de Fribourg
-
+fixant la liste des hôpitaux et des maisons de naissance
 Le Conseil d’Etat du canton de Fribourg
-Vu l’article 39 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie
-(LAMal) ;
-Vu la loi fédérale du 17 juin 2005 sur le Tribunal administratif fédéral
-(LTAF) ;
-Vu l’article 2 de la loi du 24 novembre 1995 d’application de la LAMal
-(LALAMal) ;
+Vu la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal),
+notamment les articles 39 et 41 ;
+Vu la loi du 16 novembre 1999 sur la santé (LSan), notamment l’article 20 ;
 Vu la planification hospitalière du 31 mars 2008 ;
-Vu la convention du 5 février 1998 entre les cantons de Fribourg et de
-Vaud relative à l’Hôpital intercantonal de la Broye ;
-Vu le préavis de la Commission de planification sanitaire ;
 Considérant :
-Selon l’article 39 LAMal, les hôpitaux et autres institutions sont admis :
-– s'ils correspondent à la planification établie par un canton ou,
-conjointement, par plusieurs cantons afin que les besoins en soins
-hospitaliers soient couverts, les organismes privés devant être pris en
-considération de manière adéquate ;
-– s'ils figurent sur la liste cantonale fixant les catégories d’hôpitaux en
-fonction de leurs mandats.
-La liste des hôpitaux se fonde sur le rapport de planification hospitalière du
-31 mars 2008.
-Conformément à la jurisprudence du Conseil fédéral en matière de recours
-contre la planification hospitalière et la liste des hôpitaux, la présente liste
-indique pour chaque hôpital le support juridique, le statut, la catégorie de
-soins, les mandats de prestations et le nombre moyen annuel maximal de
-lits autorisés, toutes divisions confondues.
-Par son inscription sur la liste des hôpitaux, l’hôpital est réputé admis à
-fournir des prestations à la charge de l’assurance-maladie obligatoire. Cela
-
-1
-
-Liste des hôpitaux du canton de Fribourg – O
-
-822.0.21
-
-n’implique pas une obligation des collectivités publiques de lui fournir des
-subventions ou une participation financière.
-Conformément à la LAMal, les établissements privés figurant sur la liste
-doivent accepter tout patient ou toute patiente résidant dans le canton,
-même sans couverture d’assurance complémentaire, et les prestations
-soumises à la LAMal sont entièrement prises en charge par l’assurance
-obligatoire des soins.
+Conformément au nouveau système de financement des hôpitaux et des
+maisons de naissance, entré en vigueur le 1er janvier 2012, la liste des
+hôpitaux fribourgeois doit être formellement fusionnée avec celle des
+hôpitaux situés hors canton, et la catégorie des maisons de naissance doit y
+être ajoutée.
+Pour ce qui est du fond, la présente liste reste fondée sur le rapport de
+planification hospitalière du 31 mars 2008.
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
 Arrête :
 Art. 1
-La liste des hôpitaux du canton de Fribourg est fixée, telle qu’elle figure en
-annexe.
-Art. 2
-Les mandats de prestations et les capacités en lits doivent être adaptés selon
-le calendrier de mise en œuvre prévu par le rapport de planification
-hospitalière du 31 mars 2008.
-Art. 3
-L’ordonnance du 13 décembre 2004 fixant la liste des hôpitaux du canton
-de Fribourg (RSF 822.0.21) est abrogée.
-Art. 4
-1 La présente ordonnance entre en vigueur le 1er avril 2008.
-2 En application de l’article 34 LTAF, elle peut faire l’objet d’un recours au
 
-Tribunal administratif fédéral, dans les trente jours dès la publication de
-l’avis dans la Feuille officielle.
+But
+
+1 La présente ordonnance a pour but de fixer la liste des hôpitaux et des
+
+maisons de naissance admis à pratiquer à la charge de l’assurance
+obligatoire des soins.
+2 La Convention intercantonale du 14 mars 2008 relative à la médecine
+hautement spécialisée (CIMHS) demeure réservée.
+Art. 2
+
+Hôpitaux de soins somatiques aigus
+
+Sont admis à fournir des prestations de soins somatiques aigus :
+a) l’hôpital fribourgeois (HFR)
+(hôpital sur six sites : Fribourg – Hôpital cantonal, Tafers, Meyriez–
+Morat, Riaz, Billens, Châtel-Saint-Denis)
+1
+
+Liste des hôpitaux et des maisons de naissance – O
+
+822.0.21
+
+Spécialités
+
+Médecine
+
+Chirurgie
+
+Neurologie
+
+Oui
+
+Oui
+
+Ophtalmologie
+
+Oui
+
+Oui
+
+Oto-rhino-laryngologie,
+stomatologie
+
+Oui
+
+Oui
+
+Pneumologie
+
+Oui
+
+Oui
+
+Cardiologie, système
+vasculaire
+
+Oui
+
+Oui
+
+Appareil digestif
+
+Oui
+
+Oui
+
+Gynécologie
+
+Oui
+
+Oui
+
+Oui
+(voir remarques)
+
+Oui
+(voir remarques)
+
+Dermatologie
+
+Oui
+
+Oui
+
+Endocrinologie
+
+Oui
+
+Oui
+
+Urologie, néphrologie
+
+Oui
+
+Oui
+
+Obstétrique
+
+Oui
+
+Oui
+
+Néonatologie
+
+Oui
+
+Oui
+
+Hématologie
+
+Oui
+
+Oui
+
+Psychiatrie, toxicologie,
+intoxications
+
+Oui
+
+Oui
+
+Traumatologie multiple ou
+complexe grave
+
+Oui
+
+Oui
+
+Brûlures
+
+Oui
+
+Oui
+
+Transplantations d’organes
+
+Non
+
+Non
+
+Greffes de moelle
+
+Non
+
+Non
+
+Chimiothérapie
+
+Oui
+
+Oui
+
+Radiothérapie
+
+Oui
+
+Oui
+
+Radiologie
+
+Oui
+
+Oui
+
+Orthopédie, rhumatologie
 
 2
 
 822.0.21
 
-Liste des hôpitaux du canton de Fribourg – O
+Liste des hôpitaux et des maisons de naissance – O
 
-ANNEXE
-Liste des hôpitaux du canton de Fribourg
-1
-
-Hôpitaux de soins somatiques aigus avec prise en charge
-spécialisée
-
-1.1 hôpital fribourgeois (HFR), site de Fribourg
-1.1.1 Personnalité juridique :
-
-Réseau hospitalier fribourgeois (RHF)
-
-1.1.2 Forme juridique :
-
-établissement faisant partie intégrante
-établissement autonome de droit public
-
-1.1.3 Statut, financement :
-
-public, subventionné par les pouvoirs publics
-
-du
-
-RHF,
-
-1.1.4 Mandats de prestations :
-Neurologie
-Ophtalmologie
-Oto-rhino-laryngologie, stomatologie
-Pneumologie
-Cardiologie, système vasculaire
-Appareil digestif
-Gynécologie
-Orthopédie, rhumatologie
-Dermatologie
-Endocrinologie
-Urologie, néphrologie
-Obstétrique
-Néonatologie
-Hématologie
-Psychiatrie, toxicologie, intoxications
-Traumatologie multiple ou complexe grave
-Brûlures
-Transplantations d’organes
-Greffes de moelle
-Chimiothérapie
-Radiothérapie
-Radiologie
-Anesthésiologie et réanimation
-Psychiatrie de crise
+Spécialités
 
 Médecine
+
+Chirurgie
+
+Anesthésiologie et
+réanimation
+
 Oui
+
 Oui
+
+Gériatrie
+
 Oui
+
 Oui
-Oui
-Oui
-Oui
-Oui
-(voir remarques)
-Oui
-Oui
-Oui
-Oui
-Oui
-Oui
-Oui
-Oui
-Oui
-Non
-Non
-Oui
-Oui
-Oui
-Oui
+
+Psychiatrie de crise
+
 Oui
 (voir remarques)
 
+Oui
+(voir remarques)
+
+Psychiatrie de liaison
+
+Oui
+
+Oui
+
+Soins continus
+
+Oui
+
+Oui
+
+Soins intensifs
+
+Oui
+
+Oui
+
+Urgences stationnaires
+
+Oui
+
+Remarques
+L’établissement dispose d’un service spécifique pour la prise en charge
+des cas de pédiatrie.
+Les prestations d’orthopédie et de rhumatologie incluent la médecine
+physique et la rééducation en phase aiguë.
+Les prestations de psychiatrie de crise sont placées sous la
+responsabilité du Réseau fribourgeois de soins en santé mentale.
+b) l’Hôpital intercantonal de la Broye (HIB), site de Payerne
+Spécialités
+
+Médecine
+
 Chirurgie
+
+Neurologie
+
 Oui
+
+Non
+
+Ophtalmologie
+
+Non
+
+Non
+
+Oto-rhino-laryngologie,
+stomatologie
+
 Oui
+
+Non
+
+Pneumologie
+
 Oui
+
+Non
+
+Cardiologie, système
+vasculaire
+
 Oui
-Oui
-Oui
-Oui
+
 Oui
 (voir remarques)
+
+Appareil digestif
+
 Oui
+
 Oui
+
+Gynécologie
+
 Oui
+
 Oui
-Oui
-Oui
-Oui
-Oui
-Oui
-Non
-Non
-Oui
-Oui
-Oui
-Oui
-Oui
-(voir remarques)
 
 3
 
 822.0.21
 
-Liste des hôpitaux du canton de Fribourg – O
+Liste des hôpitaux et des maisons de naissance – O
 
-Psychiatrie de liaison
-Soins continus
-Soins intensifs
-Urgences stationnaires
-
-Oui
-Oui
-Oui
-
-Oui
-Oui
-Oui
-Oui
-
-1.1.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés est de 324 lits, plus 12 lits de soins intensifs et 8
-lits de soins continus, dont 326 lits LAMal.
-1.1.6 Remarques
-L’établissement dispose d’un service spécifique pour la prise en charge des cas de pédiatrie.
-L’établissement fonctionne comme hôpital de référence du canton pour toutes les prestations
-spécialisées qui ne sont pas offertes dans les autres établissements.
-L’établissement assure également l’assistance médicale de base pour la population du
-district de la Sarine.
-Les prestations d’orthopédie et de rhumatologie incluent la médecine physique et la
-rééducation en phase aiguë.
-Les prestations de psychiatrie de crise sont placées sous la responsabilité du Réseau
-fribourgeois de soins en santé mentale. Toutefois, les capacités en lits correspondantes (8
-lits) font partie intégrante des capacités en lits mentionnées ci-dessus sous chiffre 1.1.5.
-
-2
-
-Hôpitaux de soins somatiques aigus avec prise en charge de base
-
-2.1 hôpital fribourgeois (HFR), site de Riaz
-2.1.1 Personnalité juridique :
-
-Réseau hospitalier fribourgeois (RHF)
-
-2.1.2 Forme juridique :
-
-établissement faisant partie intégrante
-établissement autonome de droit public
-
-2.1.3 Statut, financement :
-
-public, subventionné par les pouvoirs publics
-
-du
-
-RHF,
-
-2.1.4 Mandats de prestations :
-Neurologie
-Ophtalmologie
-Oto-rhino-laryngologie, stomatologie
-Pneumologie
+Spécialités
 
 Médecine
-Oui
-Oui
-Oui
-Oui
 
-Cardiologie, système vasculaire
-
-Oui
-
-Appareil digestif
-Gynécologie
-
-Oui
-Oui
+Chirurgie
 
 Orthopédie, rhumatologie
 
 Oui
 
+Oui
+(voir remarques)
+
 Dermatologie
+
+Oui
+
+Oui
+
 Endocrinologie
+
+Oui
+
+Non
+
 Urologie, néphrologie
 
 Oui
-Oui
+
 Oui
 
-Chirurgie
+Obstétrique
+
+Oui
+
+Oui
+
+Néonatologie
+
+Oui
+
 Non
+
+Hématologie
+
 Oui
-Oui
+
 Non
+
+Psychiatrie, toxicologie,
+intoxications
+
 Oui
-(voir remarques)
+
 Oui
-Oui
-Oui
-(voir remarques)
-Oui
+
+Traumatologie multiple ou
+complexe grave
+
 Non
+
+Non
+
+Brûlures
+
+Oui
+
+Oui
+
+Transplantations d’organes
+
+Non
+
+Non
+
+Greffes de moelle
+
+Non
+
+Non
+
+Chimiothérapie
+
+Oui
+
+Oui
+
+Radiothérapie
+
+Non
+
+Non
+
+Radiologie
+
+Oui
+
+Oui
+
+Anesthésiologie et
+réanimation
+
+Oui
+
+Oui
+
+Psychiatrie de crise
+
+Non
+
+Non
+
+Psychiatrie de liaison
+
+Oui
+
+Oui
+
+Soins continus
+
+Oui
+
+Oui
+
+Soins intensifs
+
+Oui
+
+Oui
+
+Urgences stationnaires
+
 Oui
 
 4
 
+Liste des hôpitaux et des maisons de naissance – O
+
 822.0.21
 
-Liste des hôpitaux du canton de Fribourg – O
-
-Obstétrique
-Néonatologie
-Hématologie
-Psychiatrie, toxicologie, intoxications
-Traumatologie multiple ou complexe grave
-Brûlures
-Transplantations d’organes
-Greffes de moelle
-Chimiothérapie
-Radiothérapie
-Radiologie
-Anesthésiologie et réanimation
-Psychiatrie de crise
-Psychiatrie de liaison
-Soins continus
-Soins intensifs
-Urgences stationnaires
-
-Oui
-Oui
-Oui
-Oui
-Oui
-Oui
-Non
-Non
-Oui
-Non
-Oui
-Oui
-Non
-Oui
-Oui
-Non
-
-Oui
-Non
-Non
-Oui
-Non
-Oui
-Non
-Non
-Oui
-Non
-Oui
-Oui
-Non
-Oui
-Oui
-Non
-Oui
-
-2.1.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés est de 88 lits, plus 6 lits de soins continus, dont 89
-lits LAMal.
-2.1.6 Remarques
-Le mandat de chirurgie cardiaque et vasculaire se limite exclusivement aux prestations de
-ligature de veines et stripping ainsi que de revascularisation des membres inférieurs.
-Les prestations d’arthrodèses vertébrales et d’interventions plus générales sur le dos et le
-cou sont exclues du mandat de chirurgie orthopédique.
-L’établissement prend en charge des cas de pédiatrie au sein des différentes disciplines.
-
-2.2 Hôpital intercantonal de la Broye (HIB), site de Payerne
-2.2.1 Personnalité juridique :
-
-Hôpital intercantonal de la Broye (HIB)
-
-2.2.2 Forme juridique :
-
-société simple
-
-2.2.3 Statut, financement :
-
-public, subventionné par les pouvoirs publics
-
-2.2.4 Mandats de prestations :
-Neurologie
-Ophtalmologie
-Oto-rhino-laryngologie, stomatologie
-Pneumologie
+Remarques
+Le mandat de chirurgie cardiaque et vasculaire se limite exclusivement
+aux prestations de ligature de veines et stripping ainsi que de
+revascularisation des membres inférieurs.
+Les prestations d’arthrodèses vertébrales et d’interventions plus
+générales sur le dos et le cou sont exclues du mandat de chirurgie
+orthopédique.
+L’établissement dispose d’un service spécifique pour la prise en charge
+des cas de pédiatrie.
+c) la Clinique Générale, à Fribourg
+Spécialités
 
 Médecine
-Oui
+
+Chirurgie
+
+Neurologie
+
 Non
-Oui
-Oui
-
-Cardiologie, système vasculaire
 
 Oui
+(voir remarques)
+
+Ophtalmologie
+
+Non
+
+Non
+
+Oto-rhino-laryngologie,
+stomatologie
+
+Oui
+
+Oui
+
+Pneumologie
+
+Non
+
+Non
+
+Cardiologie, système
+vasculaire
+
+Non
+
+Oui
+(voir remarques)
 
 Appareil digestif
 
 Oui
 
-Chirurgie
-Non
-Non
-Non
-Non
 Oui
-(voir remarques)
+
+Gynécologie
+
 Oui
+
+Oui
+
+Orthopédie, rhumatologie
+
+Oui
+
+Oui
+
+Dermatologie
+
+Oui
+
+Oui
+
+Endocrinologie
+
+Non
+
+Non
+
+Urologie, néphrologie
+
+Non
+
+Non
+
+Obstétrique
+
+Non
+
+Non
+
+Néonatologie
+
+Non
+
+Non
+
+Hématologie
+
+Non
+
+Non
+
+Psychiatrie, toxicologie,
+intoxications
+
+Non
+
+Non
 
 5
 
+Liste des hôpitaux et des maisons de naissance – O
+
+Spécialités
+
 822.0.21
 
-Liste des hôpitaux du canton de Fribourg – O
+Médecine
 
-Gynécologie
+Chirurgie
 
-Oui
+Traumatologie multiple ou
+complexe grave
 
-Orthopédie, rhumatologie
+Non
 
-Oui
+Non
 
-Dermatologie
-Endocrinologie
-Urologie, néphrologie
-Obstétrique
-Néonatologie
-Hématologie
-Psychiatrie, toxicologie, intoxications
-Traumatologie multiple ou complexe grave
 Brûlures
+
+Non
+
+Non
+
 Transplantations d’organes
+
+Non
+
+Non
+
 Greffes de moelle
+
+Non
+
+Non
+
 Chimiothérapie
+
+Oui
+
+Oui
+
 Radiothérapie
+
+Non
+
+Non
+
 Radiologie
-Anesthésiologie et réanimation
+
+Oui
+
+Oui
+
+Anesthésiologie et
+réanimation
+
+Oui
+
+Oui
+
 Psychiatrie de crise
+
+Non
+
+Non
+
 Psychiatrie de liaison
+
+Non
+
+Non
+
 Soins continus
+
+Non
+
+Non
+
 Soins intensifs
-Urgences stationnaires
 
-Oui
-Oui
-Oui
-Oui
-Oui
-Oui
-Oui
 Non
-Oui
-Non
-Non
-Oui
-Non
-Oui
-Oui
-Non
-Oui
-Oui
-Oui
 
-Oui
-Oui
-(voir remarques)
-Oui
 Non
-Oui
-Oui
-Non
-Non
-Oui
-Non
-Oui
-Non
-Non
-Oui
-Non
-Oui
-Oui
-Non
-Oui
-Oui
-Oui
-Oui
 
-2.2.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés pour la part fribourgeoise est de 36 lits, plus 3 lits
-de soins intensifs et continus, dont 37 lits LAMal.
-2.2.6 Remarques
-Le mandat de chirurgie cardiaque et vasculaire se limite exclusivement aux prestations de
-ligature de veines et stripping ainsi que de revascularisation des membres inférieurs.
-Les prestations d’arthrodèses vertébrales et d’interventions plus générales sur le dos et le
-cou sont exclues du mandat de chirurgie orthopédique.
-L’établissement dispose d’un service spécifique pour la prise en charge des cas de pédiatrie.
-L’hôpital fribourgeois, site de Fribourg, est l’hôpital de référence pour les patients de la région de
-la Broye hospitalisés à l’Hôpital intercantonal de la Broye, site de Payerne. Le Centre hospitalier
-universitaire vaudois (CHUV), à Lausanne, est l’hôpital universitaire de référence.
+Remarques
+Les prestations de craniotomie sont exclues du mandat de chirurgie
+neurologique.
+Le mandat de chirurgie cardiaque et vasculaire se limite exclusivement
+aux prestations de ligature de veines et stripping ainsi que de
+revascularisation des membres inférieurs.
+L’établissement prend en charge des cas de pédiatrie au sein des
+différentes disciplines.
+L’établissement ne doit pas assurer un service d’urgences mais doit
+toutefois prendre en charge des cas non programmés.
+d) l’Hôpital Daler, à Fribourg
+Spécialités
+
+Médecine
+
+Chirurgie
+
+Neurologie
+
+Non
+
+Non
 
 6
 
+Liste des hôpitaux et des maisons de naissance – O
+
+Spécialités
+
 822.0.21
 
-Liste des hôpitaux du canton de Fribourg – O
+Médecine
 
-2.3 hôpital fribourgeois (HFR), site de Tafers
-2.3.1 Personnalité juridique :
+Chirurgie
 
-Réseau hospitalier fribourgeois (RHF)
-
-2.3.2 Forme juridique :
-
-établissement faisant partie intégrante
-établissement autonome de droit public
-
-2.3.3 Statut, financement :
-
-public, subventionné par les pouvoirs publics
-
-du
-
-RHF,
-
-2.3.4 Mandats de prestations :
-Neurologie
 Ophtalmologie
-Oto-rhino-laryngologie, stomatologie
+
+Oui
+
+Oui
+
+Oto-rhino-laryngologie,
+stomatologie
+
+Non
+
+Non
+
 Pneumologie
 
-Médecine
-Oui
 Non
-Oui
-Oui
 
-Cardiologie, système vasculaire
+Non
+
+Cardiologie, système
+vasculaire
+
+Non
 
 Oui
+(voir remarques)
 
 Appareil digestif
+
+Oui
+
+Oui
+
 Gynécologie
 
 Oui
+
 Oui
 
 Orthopédie, rhumatologie
 
-Oui
+Non
+
+Non
 
 Dermatologie
+
+Oui
+
+Oui
+
 Endocrinologie
+
+Non
+
+Oui
+
 Urologie, néphrologie
+
+Oui
+
+Oui
+
 Obstétrique
+
+Oui
+
+Oui
+
 Néonatologie
+
+Oui
+
+Non
+
 Hématologie
-Psychiatrie, toxicologie, intoxications
-Traumatologie multiple ou complexe grave
+
+Non
+
+Non
+
+Psychiatrie, toxicologie,
+intoxications
+
+Non
+
+Non
+
+Traumatologie multiple ou
+complexe grave
+
+Non
+
+Non
+
 Brûlures
+
+Non
+
+Non
+
 Transplantations d’organes
+
+Non
+
+Non
+
 Greffes de moelle
+
+Non
+
+Non
+
 Chimiothérapie
+
+Non
+
+Non
+
 Radiothérapie
+
+Non
+
+Non
+
 Radiologie
-Anesthésiologie et réanimation
+
+Oui
+
+Oui
+
+Anesthésiologie et
+réanimation
+
+Oui
+
+Oui
+
 Psychiatrie de crise
-Psychiatrie de liaison
-Soins continus
-Soins intensifs
-Urgences stationnaires
 
-Oui
-Oui
-Oui
-Non
-Non
-Oui
-Oui
-Non
-Oui
-Non
-Non
-Oui
-Non
-Oui
-Oui
-Non
-Oui
-Oui
 Non
 
-Chirurgie
 Non
-Non
-Non
-Non
-Oui
-(voir remarques)
-Oui
-Non
-Oui
-(voir remarques)
-Oui
-Non
-Non
-Non
-Non
-Non
-Oui
-Non
-Oui
-Non
-Non
-Oui
-Non
-Oui
-Oui
-Non
-Oui
-Oui
-Non
-Oui
-
 7
 
 822.0.21
 
-Liste des hôpitaux du canton de Fribourg – O
+Liste des hôpitaux et des maisons de naissance – O
 
-2.3.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés est de 61 lits, plus 4 lits de soins continus, dont 61
-lits LAMal.
-2.3.6 Remarques
-Le mandat de chirurgie cardiaque et vasculaire se limite exclusivement aux prestations de
-ligature de veines et stripping ainsi que de revascularisation des membres inférieurs.
-Les prestations d’arthrodèses vertébrales et d’interventions plus générales sur le dos et le
-cou sont exclues du mandat de chirurgie orthopédique.
-L’établissement prend en charge des cas de pédiatrie au sein des différentes disciplines.
-
-2.4 hôpital fribourgeois (HFR), site de Meyriez
-2.4.1 Personnalité juridique :
-
-Réseau hospitalier fribourgeois (RHF)
-
-2.4.2 Forme juridique :
-
-établissement faisant partie intégrante
-établissement autonome de droit public
-
-2.4.3 Statut, financement :
-
-public, subventionné par les pouvoirs publics
-
-du
-
-RHF,
-
-2.4.4 Mandats de prestations :
-
-Neurologie
-Ophtalmologie
-Oto-rhino-laryngologie, stomatologie
-Pneumologie
-Cardiologie, système vasculaire
-Appareil digestif
-Gynécologie
-Orthopédie, rhumatologie
-Dermatologie
-Endocrinologie
-Urologie, néphrologie
-Obstétrique
-Néonatologie
-Hématologie
-Psychiatrie, toxicologie, intoxications
-Traumatologie multiple ou complexe grave
-Brûlures
-Transplantations d’organes
-Greffes de moelle
-Chimiothérapie
-Radiothérapie
-Radiologie
+Spécialités
 
 Médecine
-(voir remarques)
-Oui
-Non
-Oui
-Oui
-Oui
-Oui
-Oui
-Oui
-Oui
-Oui
-Oui
-Non
-Non
-Oui
-Oui
-Non
-Oui
-Non
-Non
-Oui
-Non
-Oui
 
 Chirurgie
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
 
-8
-
-822.0.21
-
-Liste des hôpitaux du canton de Fribourg – O
-
-Anesthésiologie et réanimation
-Psychiatrie de crise
 Psychiatrie de liaison
+
+Non
+
+Non
+
 Soins continus
+
+Non
+
+Non
+
 Soins intensifs
 
 Non
-Non
-Oui
-Non
-Non
-
-Non
-Non
-Non
-Non
-Non
-
-2.4.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés est de 15 lits, dont 14 lits LAMal.
-2.4.6 Remarques
-L’établissement prend en charge des cas de pédiatrie au sein des différentes disciplines.
-L’établissement peut prendre en charge des cas programmés et non programmés de
-médecine.
-
-2.5 Clinique Générale, à Fribourg
-2.5.1 Personnalité juridique :
-
-Clinique Générale Garcia – Sainte-Anne SA
-
-2.5.2 Forme juridique :
-
-société anonyme
-
-2.5.3 Statut, financement :
-
-privé, non subventionné par les pouvoirs publics
-
-2.5.4 Mandats de prestations :
-Médecine
-Neurologie
 
 Non
 
-Ophtalmologie
-Oto-rhino-laryngologie, stomatologie
-Pneumologie
-
-Non
-Oui
-Non
-
-Cardiologie, système vasculaire
-
-Non
-
-Appareil digestif
-Gynécologie
-Orthopédie, rhumatologie
-Dermatologie
-Endocrinologie
-Urologie, néphrologie
-Obstétrique
-Néonatologie
-Hématologie
-Psychiatrie, toxicologie, intoxications
-Traumatologie multiple ou complexe grave
-Brûlures
-Transplantations d’organes
-Greffes de moelle
-Chimiothérapie
-
-Oui
-Oui
-Oui
-Oui
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Oui
-
-Chirurgie
-Oui
-(voir remarques)
-Non
-Oui
-Non
-Oui
-(voir remarques)
-Oui
-Oui
-Oui
-Oui
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Non
-Oui
-
-9
-
-822.0.21
-
-Liste des hôpitaux du canton de Fribourg – O
-
-Radiothérapie
-Radiologie
-Anesthésiologie et réanimation
-Psychiatrie de crise
-Psychiatrie de liaison
-Soins continus
-Soins intensifs
-
-Non
-Oui
-Oui
-Non
-Non
-Non
-Non
-
-Non
-Oui
-Oui
-Non
-Non
-Non
-Non
-
-2.5.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés est de 60 lits, dont 51 lits LAMal.
-2.5.6 Remarques
-Les prestations de craniotomie sont exclues du mandat de chirurgie neurologique.
-Le mandat de chirurgie cardiaque et vasculaire se limite exclusivement aux prestations de
-ligature de veines et stripping ainsi que de revascularisation des membres inférieurs.
-L’établissement prend en charge des cas de pédiatrie au sein des différentes disciplines.
-L’établissement ne doit pas assurer un service d’urgences mais peut toutefois prendre en
-charge des cas non programmés.
-
-2.6 Hôpital Daler, à Fribourg
-2.6.1 Personnalité juridique :
-
-Hôpital Daler
-
-2.6.2 Forme juridique :
-
-fondation de droit privé reconnue d’utilité publique
-
-2.6.3 Statut, financement :
-
-privé, non subventionné par les pouvoirs publics
-
-2.6.4 Mandats de prestations :
-Neurologie
-Ophtalmologie
-Oto-rhino-laryngologie, stomatologie
-Pneumologie
-
-Médecine
-Non
-Oui
-Non
-Non
-
-Cardiologie, système vasculaire
-
-Non
-
-Appareil digestif
-Gynécologie
-Orthopédie, rhumatologie
-Dermatologie
-Endocrinologie
-Urologie, néphrologie
-Obstétrique
-Néonatologie
-Hématologie
-Psychiatrie, toxicologie, intoxications
-
-Oui
-Oui
-Non
-Oui
-Non
-Oui
-Oui
-Oui
-Non
-Non
-
-Chirurgie
-Non
-Oui
-Non
-Non
-Oui
-(voir remarques)
-Oui
-Oui
-Non
-Oui
-Oui
-Oui
-Oui
-Non
-Non
-Non
-
-10
-
-822.0.21
-
-Liste des hôpitaux du canton de Fribourg – O
-
-Traumatologie multiple ou complexe grave
-Brûlures
-Transplantations d’organes
-Greffes de moelle
-Chimiothérapie
-Radiothérapie
-Radiologie
-Anesthésiologie et réanimation
-Psychiatrie de crise
-Psychiatrie de liaison
-Soins continus
-Soins intensifs
-
-Non
-Non
-Non
-Non
-Non
-Non
-Oui
-Oui
-Non
-Non
-Non
-Non
-
-Non
-Non
-Non
-Non
-Non
-Non
-Oui
-Oui
-Non
-Non
-Non
-Non
-
-2.6.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés est de 61 lits, dont 60 lits LAMal.
-2.6.6 Remarques
-Le mandat de chirurgie cardiaque et vasculaire se limite exclusivement aux prestations de
-ligature de veines et stripping ainsi que de revascularisation des membres inférieurs.
-L’établissement prend en charge des cas de pédiatrie au sein des différentes disciplines.
-L’établissement ne doit pas assurer un service d’urgences mais peut toutefois prendre en
-charge des cas non programmés.
-
-3
+Remarques
+Le mandat de chirurgie cardiaque et vasculaire se limite exclusivement
+aux prestations de ligature de veines et stripping ainsi que de
+revascularisation des membres inférieurs.
+L’établissement prend en charge des cas de pédiatrie au sein des
+différentes disciplines.
+L’établissement ne doit pas assurer un service d’urgences mais doit
+toutefois prendre en charge des cas non programmés.
+e) le Centre hospitalier universitaire vaudois (CHUV), à Lausanne
+(selon la liste annexée à la présente ordonnance)
+f) l’Hôpital de l’Ile, à Berne
+(selon la liste annexée à la présente ordonnance)
+g) les Hôpitaux universitaires de Genève (HUG), à Genève
+(selon la liste annexée à la présente ordonnance).
+Art. 3
 
 Centres de soins et de réadaptation
 
-3.1 hôpital fribourgeois (HFR), site de Châtel-Saint-Denis
-3.1.1 Personnalité juridique :
+Sont admis à fournir des prestations de soins et de réadaptation :
+a) l’hôpital fribourgeois (HFR)
+(hôpital sur six sites : Fribourg – Hôpital cantonal, Tafers, Meyriez–
+Morat, Riaz, Billens, Châtel-Saint-Denis)
+Réadaptation générale
 
-Réseau hospitalier fribourgeois (RHF)
+Oui
 
-3.1.2 Forme juridique :
+Réadaptation pulmonaire
 
-établissement faisant partie intégrante
-établissement autonome de droit public
+Oui
 
-3.1.3 Statut, financement :
-
-public, subventionné par les pouvoirs publics
-
-du
-
-RHF,
-
-3.1.4 Mandats de prestations :
-Réadaptation
-Médecine interne : suite de traitement
-Médecine interne : gériatrie
-Neuroréhabilitation
 Réadaptation cardio-vasculaire
-Rééducation respiratoire
+
+Oui
+
+Neuroréhabilitation
+
+Oui
+
+Réadaptation gériatrique
+
+Oui
+8
+
+Liste des hôpitaux et des maisons de naissance – O
+
+Soins palliatifs
+
+822.0.21
+Oui
+
+b) l’Hôpital intercantonal de la Broye (HIB), site d’Estavayer-le-Lac
+Réadaptation générale
+
+Oui
+
+Réadaptation pulmonaire
+
+Non
+
+Réadaptation cardio-vasculaire
+
+Non
+
+Neuroréhabilitation
+
+Non
+
+Réadaptation gériatrique
+
+Oui
+
 Soins palliatifs
 
 Oui
-Oui
-Oui
-Non
-Non
-Non
-Oui
-(mission cantonale)
 
-11
+c) la Berner Klinik, à Montana
+Neuroréhabilitation
+
+Oui
+
+d) la Bethesda Klinik, à Tschugg
+Sclérose en plaques
+
+Oui
+
+Parkinson
+
+Oui
+
+Epileptologie
+
+Oui
+
+e) l’Institution de Lavigny, à Lavigny
+Epileptologie
+
+Oui
+
+f) le Centre suisse de paraplégiques, à Nottwil
+Réadaptation en paraplégie et tétraplégie
+
+Oui
+
+g) la REHAB Basel, à Bâle
+Réadaptation en paraplégie et tétraplégie
+
+Oui
+
+Prise en charge des patients et patientes en coma vigile
+
+Oui
+9
+
+Liste des hôpitaux et des maisons de naissance – O
 
 822.0.21
 
-Liste des hôpitaux du canton de Fribourg – O
-
-3.1.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés est de 45 lits, dont 42 lits LAMal.
-3.1.6 Remarques
-–––
-
-3.2 hôpital fribourgeois (HFR), site de Billens
-3.2.1 Personnalité juridique :
-
-Réseau hospitalier fribourgeois (RHF)
-
-3.2.2 Forme juridique :
-
-établissement faisant partie intégrante
-établissement autonome de droit public
-
-3.2.3 Statut, financement :
-
-public, subventionné par les pouvoirs publics
-
-du
-
-RHF,
-
-3.2.4 Mandats de prestations :
-Réadaptation
-Médecine interne : suite de traitement
-Médecine interne : gériatrie
-Neuroréhabilitation
-Réadaptation cardio-vasculaire
-Rééducation respiratoire
-Soins palliatifs
+h) la Clinique romande de réadaptation, à Sion
+Prise en charge des patients et patientes polytraumatisés
+nécessitant une rééducation professionnelle
 
 Oui
-Non
-Non
-Non
-Oui
-(mission cantonale)
-Oui
-(mission cantonale)
-Non
 
-3.2.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés est de 45 lits, dont 42 lits LAMal.
-3.2.6 Remarques
-Les prestations relatives aux missions cantonales doivent être fournies dans les deux langues
-officielles du canton.
-
-3.3 Hôpital intercantonal de la Broye (HIB), site d’Estavayer-le-Lac
-3.3.1 Personnalité juridique :
-
-Hôpital intercantonal de la Broye (HIB)
-
-3.3.2 Forme juridique :
-
-société simple
-
-3.3.3 Statut, financement :
-
-public, subventionné par les pouvoirs publics
-
-3.3.4 Mandats de prestations :
-Réadaptation
-Médecine interne : suite de traitement
-Médecine interne : gériatrie
-Neuroréhabilitation
-Réadaptation cardio-vasculaire
-Rééducation respiratoire
-Soins palliatifs
+Réadaptation en paraplégie
 
 Oui
-Oui
-Oui
-Non
-Non
-Non
-Non
 
-12
+Art. 4
 
-822.0.21
+Hôpitaux de soins psychiatriques
 
-Liste des hôpitaux du canton de Fribourg – O
-
-3.3.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés est de 22 lits, dont 21 lits LAMal.
-3.3.6 Remarques
-–––
-
-3.4 hôpital fribourgeois (HFR), site de Meyriez
-3.4.1 Personnalité juridique :
-
-Réseau hospitalier fribourgeois (RHF)
-
-3.4.2 Forme juridique :
-
-établissement faisant partie intégrante
-établissement autonome de droit public
-
-3.4.3 Statut, financement :
-
-public, subventionné par les pouvoirs publics
-
-du
-
-RHF,
-
-3.4.4 Mandats de prestations :
-Réadaptation
-Médecine interne : suite de traitement
-Médecine interne : gériatrie
-Neuroréhabilitation
-Réadaptation cardio-vasculaire
-Rééducation respiratoire
-Soins palliatifs
-
-Oui
-Oui
-Oui
-Oui
-(mission cantonale)
-Non
-Non
-Oui
-(mission cantonale)
-
-3.4.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés est de 43 lits, dont 41 lits LAMal.
-3.4.6 Remarques
-Les prestations relatives aux missions cantonales doivent être fournies dans les deux langues
-officielles du canton.
-
-4
-
-Hôpitaux psychiatriques
-
-4.1 Réseau fribourgeois de soins en santé mentale (RFSM), site de
-Marsens
-4.1.1 Personnalité juridique :
-
-Réseau fribourgeois de soins en santé mentale (RFSM)
-
-4.1.2 Forme juridique :
-
-établissement faisant partie intégrante
-établissement autonome de droit public
-
-4.1.3 Statut, financement :
-
-public, subventionné par les pouvoirs publics
-
-du
-
-RFSM,
-
-4.1.4 Mandats de prestations :
+Sont admis à fournir des prestations de soins psychiatriques :
+a) le Centre de soins hospitaliers, à Marsens
 Psychiatrie des enfants et adolescents
+
+Oui
+
 Psychiatrie des adultes
+
+Oui
+
 Psychiatrie des personnes âgées
 
 Oui
-Oui
+
+b) les Universitäre Psychiatrische Dienste, à Berne
+Prestations psychiatriques non disponibles dans un
+hôpital situé dans le canton
+
 Oui
 
-13
+c) la Privatklinik Meiringen, à Meiringen
+Traitement des patients et patientes nécessitant une
+sismothérapie
 
-Liste des hôpitaux du canton de Fribourg – O
+Oui
+
+Traitement des patients et patientes nécessitant une
+stimulation magnétique transcranienne
+
+Oui
+
+Art. 5
+
+Maisons de naissance
+
+Est admis en tant que maison de naissance :
+Le Petit Prince, à Givisiez
+Accouchements par voie basse
+Art. 6
+
+Oui
+
+Abrogations
+
+Sont abrogées :
+
+10
+
+Liste des hôpitaux et des maisons de naissance – O
 
 822.0.21
 
-4.1.5 Capacités en lits
-Le nombre moyen annuel de lits autorisés est de 185 lits, dont 185 lits LAMal.
-4.1.6 Remarques
-Les prestations de psychiatrie de crise de l’hôpital fribourgeois, site de Fribourg, sont
-placées sous la responsabilité du Réseau fribourgeois de soins en santé mentale. Toutefois,
-les capacités en lits correspondantes (8 lits) font partie intégrante des capacités en lits de
-l’hôpital fribourgeois, site de Fribourg, mentionnées ci-dessus sous chiffre 1.1.5.
+a) l’ordonnance du 31 mars 2008 fixant la liste des hôpitaux du canton de
+Fribourg (RSF 822.0.21) ;
+b) l’ordonnance du 13 décembre 2004 fixant la liste des hôpitaux situés
+hors du canton de Fribourg (RSF 822.0.22).
+Art. 7
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er février 2012.
+
+11
+
+Liste des hôpitaux et des maisons de naissance – O
+
+822.0.21
+
+ANNEXE
+Liste des prestations des hôpitaux universitaires
+Spécialités
+
+Prestations
+
+Anesthésiologie
+
+Nouveau-né jusqu’à un âge gestationnel
+corrigé inférieur à 45 semaines
+
+Cardiologie
+
+Etude électrophysiologique (EEP) et ablation
+Bilan préalable à une greffe cardiaque*
+
+Chirurgie cardiaque
+
+Toutes les prestations, y compris l’assistance
+circulatoire avec CEC (circulation
+extracorporelle)
+Greffe du cœur*
+
+Chirurgie vasculaire
+
+Interventions sur le cœur et les vaisseaux
+intrathoraciques
+
+Chirurgie thoracique
+
+Greffe des poumons*
+Traitement du mésothéliome
+
+Chirurgie viscérale
+
+Transplantations d’organes*
+
+Chirurgie
+endocrinienne
+
+Transplantations du pancréas et des îlots de
+Langerhans*
+
+Chirurgie orthopédique
+
+Tumeurs osseuses malignes primaires (enfants
+et adultes)
+Fractures de la colonne avec paraplégie ou
+tétraplégie
+Traitement de la scoliose idiopathique chez
+l’enfant
+
+Chirurgie de la main
+
+Amputations de plus de deux doigts
+nécessitant une replantation
+
+12
+
+Liste des hôpitaux et des maisons de naissance – O
+
+822.0.21
+
+Spécialités
+
+Prestations
+
+Chirurgie ORL et
+cervico-faciale
+
+Opération de la base du crâne combinée à un
+abord neurochirurgical
+Implants cochléaires*
+Sialendoscopie
+Interventions au laser Nd-Yag
+Ablation d’une tumeur glomique
+
+Chirurgie plastique
+
+Brûlures 3° = 20 % de la surface corporelle*
+
+Chirurgie pédiatrique
+
+Chirurgie cardio-thoracique**
+Chirurgie du nouveau-né jusqu’à 1 mois
+Neurochirurgie pédiatrique**
+Fentes labiales
+Chirurgie oncologique pédiatrique**
+
+Dermatologie
+
+Recherche de ganglions sentinelles pour le
+mélanome
+
+Gastroentérologie
+
+Biopsie hépatique transjugulaire
+Endothérapie laser
+Bilan préalable à une greffe de foie*
+
+Gynécologie et
+obstétrique
+
+Menace d’accouchement prématuré imminent
+(transfert in utero d’enfant qui aura besoin de
+soins intensifs de néonatologie) entre les 25e et
+34e semaines de grossesse en fonction de la
+situation clinique
+Transfert in utero d’enfant qui nécessitera une
+chirurgie néonatale
+
+Infectiologie
+
+Chambre hyperbare
+
+Médecine nucléaire
+
+Absorption du fer
+Test de Schilling
+Survie érythrocytaire et thrombocytaire
+Scintigraphie norcholestérol iodé (131-I)
+
+13
+
+Liste des hôpitaux et des maisons de naissance – O
+
+822.0.21
+
+Spécialités
+
+Prestations
+
+Néphrologie –
+Hémodialyse
+
+Greffes rénales (y compris investigations
+préalables et traitements des complications)*
+Biopsies rénales transjugulaires
+
+Neurochirurgie
+
+Neurochirurgie vasculaire du cerveau et de la
+moelle**
+Neurochirurgie fonctionnelle
+Chirurgie hypophysaire
+Traitement chirurgical de l’épilepsie
+réfractaire*
+
+Neurologie
+
+Hémorragies sous-arachnoïdiennes
+
+Onco-hématologie
+
+Autogreffe de cellules souches*
+Transplantations allogéniques de moelle
+osseuse*
+
+Ophtalmologie
+
+Intervention sur tumeurs malignes de l’œil**
+Chirurgie reconstructive des malformations
+orbitaires
+Greffes cornéennes lamellaires (postérieures et
+antérieures)
+Tumeurs orbitaires nécessitant une approche
+neurochirurgicale
+
+Pneumologie
+
+Consultation spécialisée de mucoviscidose
+adulte
+Bilan préalable à une greffe pulmonaire*
+
+Pédiatrie
+
+Soins intensifs pédiatriques**
+Traitement oncologique
+
+Radiologie
+
+Neuroradiologie interventionnelle
+Lymphographie
 
 14
+
+Liste des hôpitaux et des maisons de naissance – O
+
+822.0.21
+
+Spécialités
+
+Prestations
+
+Radio-oncologie
+
+Radiochirurgie des malformations et petites
+tumeurs cérébrales
+Traitement aux protons*
+Instillation d’yttrium
+Curiethérapie interstitielle
+
+Rhumatologie,
+médecine physique et
+rééducation
+
+Synoviorthèse radioisotopique
+
+Urgences
+
+Polytraumatisme avec ISS (injury severity
+score) > 20*
+AVC (accident vasculaire cérébral) aigu*
+
+Urologie
+
+Greffes rénales*
+
+* Prestations de médecine hautement spécialisée, conformément à la CIMHS.
+** Prestations intégrant des prestations de médecine hautement spécialisée.
+
+15
