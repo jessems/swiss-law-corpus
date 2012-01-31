@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.115"
 title: "Verordnung über die Verwaltung des Vermögens"
 lang: "de"
-version: "2010-09-01"
-source: "https://www.lexfind.ch/tolv/3552/de"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/3555/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1065"
 format: "pdf"
 ---
@@ -13,16 +13,12 @@ format: "pdf"
 
 Verordnung
 über die Verwaltung des Vermögens (VVV)
-Vom 29. Juni 2005 (Stand 1. September 2010)
+Vom 29. Juni 2005 (Stand 1. Februar 2012)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1), § 21 Abs. 5 des
-Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF)
-vom 11. Januar 2005 2), §§ 11 Abs. 5 und 17 Abs. 3 des Dekrets über die
-Rechnungslegung und Vermögensverwaltung (DRV) vom 11. Januar 2005 3) sowie
-§§ 13 und 27 des Gesetzes über die Organisation des Regierungsrates und der
-kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 4), 5)
+gestützt auf § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1), § 21 Abs. 5 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom
+11. Januar 2005 2), §§ 11 Abs. 5 und 17 Abs. 3 des Dekrets über die Rechnungslegung und Vermögensverwaltung (DRV) vom 11. Januar 2005 3) sowie §§ 13 und 27
+des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 4), *
 beschliesst:
 
 1. Finanz- und Verwaltungsvermögen
@@ -43,14 +39,11 @@ Richtlinien für die Tresorerie entscheidet es über die Aufnahme fremder Gelder
 2)
 3)
 4)
-5)
 
 SAR 271.200
 SAR 612.100
 SAR 612.110
 SAR 153.100
-Fassung gemäss Verordnung vom 26. März 2008, in Kraft seit 1. Januar 2009 (AGS 2008
-S. 425).
 
 AGS 2005 S. 339
 
@@ -61,11 +54,7 @@ AGS 2005 S. 339
 Wertschriften, Depositen, Darlehen und Beteiligungen
 1
 Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle,
-die Departemente und die Staatskanzlei sowie die beauftragte Person für
-Öffentlichkeit und Datenschutz sorgen dafür, dass die ihnen treuhänderisch
-anvertrauten Wertschriften, Depositen, Darlehen und Beteiligungen entsprechend
-den damit verbundenen Auflagen verwaltet werden. Der Regierungsrat erlässt
-ergänzende Weisungen. 1)
+die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz sorgen dafür, dass die ihnen treuhänderisch anvertrauten Wertschriften, Depositen, Darlehen und Beteiligungen entsprechend den damit verbundenen Auflagen verwaltet werden. Der Regierungsrat erlässt ergänzende Weisungen. *
 2
 Die Wertpapiere und Darlehensverträge werden dem Departement Finanzen und
 Ressourcen zur Aufbewahrung übergeben.
@@ -75,132 +64,68 @@ dafür erforderlichen Unterlagen zuzustellen.
 § 3
 Guthaben
 Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle,
-die Departemente und die Staatskanzlei sowie die beauftragte Person für
-Öffentlichkeit und Datenschutz stellen die Überwachung der in Rechnung gestellten
-Forderungen sicher. 2)
+die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz stellen die Überwachung der in Rechnung gestellten Forderungen sicher. *
 2
 Zur gemeinsamen Erfüllung dieser Aufgaben können Kompetenzzentren gebildet
 werden.
 3
 Forderungen sind bei Überschreitung der geltenden Zahlungsfristen gestützt auf
 § 6 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz,
-VRPG) vom 4. Dezember 2007 3) in der Regel zu verzinsen. Ab der zweiten
-Mahnung wird jeweils eine Mahngebühr von Fr. 35.– erhoben. 4)
+VRPG) vom 4. Dezember 2007 1) in der Regel zu verzinsen. Ab der zweiten Mahnung wird jeweils eine Mahngebühr von Fr. 35.– erhoben. *
 4
-Ein Zahlungsaufschub darf nur gewährt werden, wenn er die Erfüllung der
-Forderung nicht zusätzlich gefährdet. 5)
+Ein Zahlungsaufschub darf nur gewährt werden, wenn er die Erfüllung der Forderung nicht zusätzlich gefährdet. *
 5
 Ein Erlass ist zulässig, wenn feststeht, dass die Betreibung erfolglos sein wird oder
-die Kosten in einem offensichtlichen Missverhältnis zum ausstehenden Betrag
-stehen. Der Erlass von Forderungen aus anderen Gründen bedarf der Zustimmung
-des Departements Finanzen und Ressourcen, sofern er nicht auf einem richterlichen
-Entscheid oder auf einem entsprechenden Gebührenerlass beruht. 6)
+die Kosten in einem offensichtlichen Missverhältnis zum ausstehenden Betrag stehen. Der Erlass von Forderungen aus anderen Gründen bedarf der Zustimmung des
+Departements Finanzen und Ressourcen, sofern er nicht auf einem richterlichen
+Entscheid oder auf einem entsprechenden Gebührenerlass beruht. *
 1
 
-1)
-
-2)
-
-3)
-4)
-
-5)
-
-6)
-
-2
-
-Fassung gemäss Verordnung vom 21. November 2007, in Kraft seit 1. März 2008
-(AGS 2008 S. 1).
-Fassung gemäss Verordnung vom 21. November 2007, in Kraft seit 1. März 2008
-(AGS 2008 S. 1).
-SAR 271.200
-Fassung gemäss Ziff. 32. der Verordnung über die Anpassung der kantonalen
-Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit
-1. Januar 2009 (AGS 2008 S. 466).
-Eingefügt durch Verordnung vom 21. November 2007, in Kraft seit 1. März 2008
-(AGS 2008 S. 1).
-Eingefügt durch Verordnung vom 21. November 2007, in Kraft seit 1. März 2008
-(AGS 2008 S. 1).
-
-612.115
 § 4
 Prozesse und Vergleiche bei strittigen Vermögensinteressen
-1
 Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle,
-die Departemente und die Staatskanzlei sowie die beauftragte Person für
-Öffentlichkeit und Datenschutz dürfen bis zu einem Streitwert von Fr. 100'000.–
-Prozesse führen und im Rahmen der bewilligten finanziellen Mittel Vergleiche
-abschliessen; sie können diese Kompetenz delegieren. 1)
+die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz dürfen bis zu einem Streitwert von Fr. 100'000.– Prozesse
+führen und im Rahmen der bewilligten finanziellen Mittel Vergleiche abschliessen;
+sie können diese Kompetenz delegieren. *
 2
 In allen übrigen Fällen entscheidet der Regierungsrat.
-§ 5
-Anweisung; Verfahren
-Jede Rechnung ist vor der Bezahlung auf ihre materielle und rechnerische
-Richtigkeit zu prüfen.
-2
-Der Rechnungsbeleg ist von mindestens zwei Personen zu visieren. Gestützt darauf
-erfolgt die Anweisung zur Zahlung.
 1
 
-§ 6
-Anweisung; Zuständigkeiten
-Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle,
-die Departemente und die Staatskanzlei sowie die beauftragte Person für
-Öffentlichkeit und Datenschutz bestimmen die anweisungsberechtigten Personen. 2)
-2
-Wer durch eine Anweisung begünstigt wird, ist nicht anweisungsberechtigt.
-1
-
-§ 7
-Anweisung; Prüfung der materiellen Richtigkeit
-Die zuständige Person prüft, ob die in Rechnung gestellte Leistung der Bestellung
-entspricht und die Leistungserbringung vereinbarungsgemäss erfolgt ist.
-2
-Bei Zahlungen ohne direkte Gegenleistungen erfolgt die materielle Prüfung
-aufgrund der Rechtsgrundlagen beziehungsweise der Ausgabenbewilligung und
-allenfalls der Abrechnung.
-1
-
-§ 8
-Anweisung; Rechnerische Prüfung
-1
-Die zuständige Person, welche die rechnerische Richtigkeit bestätigt, prüft die
-Rechenvorgänge und zieht allfällige Rabatte, Skonti usw. ab.
-
+§ 5*
 1)
 
-2)
+2
 
-Fassung gemäss Verordnung vom 21. November 2007, in Kraft seit 1. März 2008
-(AGS 2008 S. 1).
-Fassung gemäss Verordnung vom 21. November 2007, in Kraft seit 1. März 2008
-(AGS 2008 S. 1).
+…
 
-3
+SAR 271.200
 
 612.115
-§ 9
-Anweisung; Zahlung
-1
-Die anweisungsberechtigte Person bestätigt mit ihrem Visum, dass die Prüfung der
-materiellen und rechnerischen Richtigkeit durch die zuständigen Peronen erfolgt ist
-und die Mittel für die Zahlung im Globalbudget, in den Jahrestranchen von Kleinund Grosskrediten beziehungsweise in den leistungsunabhängigen Aufwendungen
-und Erträgen vorhanden sind.
-2
-Mit der Anweisung zur Zahlung wird diejenige Stelle, die für das Rechnungswesen
-zuständig ist, beauftragt, den angemessenen Betrag zu bezahlen und zu verbuchen.
-§ 10 1) Vergabe- und Ausgabenkompetenzen
+§ 6*
+
+…
+
+§ 7*
+
+…
+
+§ 8*
+
+…
+
+§ 9*
+
+…
+
+§ 10 * Vergabe- und Ausgabenkompetenzen
 1
 Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle,
-die Departemente und die Staatskanzlei sowie die beauftragte Person für
-Öffentlichkeit und Datenschutz regeln die Vergabe- und Ausgabenkompetenz
-innerhalb ihrer Steuerungsbereiche; sie informieren darüber den Regierungsrat.
+die Departemente und die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz regeln die Vergabe- und Ausgabenkompetenz innerhalb ihrer
+Steuerungsbereiche; sie informieren darüber den Regierungsrat.
 § 11
 Sachmittel
 1
-Die Staatskanzlei koordiniert die Beschaffung des Büromaterials und der
-Kopiergeräte.
+Die Staatskanzlei koordiniert die Beschaffung des Büromaterials und der Kopiergeräte.
 
 2. Spezialfinanzierungen, Fonds und Zuwendungen
 § 12
@@ -209,8 +134,7 @@ Grundsätze
 Die geldmässigen Bestandteile von Spezialfinanzierungen gemäss § 34 GAF sowie
 die Fonds bilden einen nicht ausgeschiedenen Teil des Finanzvermögens.
 2
-Die Verwaltung richtet sich nach den Vorschriften über das Finanzvermögen.
-Vorbehalten bleiben Entscheide des Regierungsrates über Anlagen und Darlehen aus
+Die Verwaltung richtet sich nach den Vorschriften über das Finanzvermögen. Vorbehalten bleiben Entscheide des Regierungsrates über Anlagen und Darlehen aus
 Mitteln des Lotteriefonds und des Sport-Toto-Fonds.
 3
 Bei Spezialfinanzierungen werden Vergaben im Sinne des Submissionsrechts über
@@ -221,26 +145,17 @@ Vollzug der betroffenen Spezialfinanzierung beauftragt ist.
 § 13
 Erträge und Verwaltungskosten
 Spezialfinanzierungen sowie der Lotterie- und der Sport-Toto-Fonds werden weder
-verzinst noch mit Verwaltungskosten belastet. Besondere Regelungen bleiben
-vorbehalten.
+verzinst noch mit Verwaltungskosten belastet. Besondere Regelungen bleiben vorbehalten.
 
 1
 
-1)
-
-4
-
-Fassung gemäss Verordnung vom 21. November 2007, in Kraft seit 1. März 2008
-(AGS 2008 S. 1).
+3
 
 612.115
 2
 
-Erträge, die aus speziellen Anlagen von Fonds, Legaten und Stiftungen aus
-privaten Mitteln stammen, sind diesen gutzuschreiben. Sind die Fonds, Legate und
-Stiftungen aus privaten Mitteln nicht speziell angelegt, ist ihnen der Ertrag aufgrund
-eines durch das Departement Finanzen und Ressourcen festgelegten Zinssatzes
-gutzuschreiben. In beiden Fällen sind die üblichen Verwaltungskosten zu belasten.
+Erträge, die aus speziellen Anlagen von Fonds, Legaten und Stiftungen aus privaten Mitteln stammen, sind diesen gutzuschreiben. Sind die Fonds, Legate und Stiftungen aus privaten Mitteln nicht speziell angelegt, ist ihnen der Ertrag aufgrund
+eines durch das Departement Finanzen und Ressourcen festgelegten Zinssatzes gutzuschreiben. In beiden Fällen sind die üblichen Verwaltungskosten zu belasten.
 
 § 14
 Annahme von Zuwendungen
@@ -253,77 +168,58 @@ oder zu präzisieren sind;
 c)
 der Wert der Zuwendung Fr. 100'000.– übersteigt.
 2
-In allen übrigen Fällen entscheidet das zuständige Departement oder die
-Staatskanzlei.
+In allen übrigen Fällen entscheidet das zuständige Departement oder die Staatskanzlei.
 1
 
-§ 15 1) Verwaltung und Verfügungskompetenzen von Fonds
-1
+§ 15 * Verwaltung und Verfügungskompetenzen von Fonds
 Über die Mittel der im Anhang aufgeführten Fonds verfügen die dort genannten
 Stellen verwaltungsintern endgültig. Ausgaben, die für denselben Zweck bestimmt
 sind, dürfen nicht in Teilbeträge aufgeteilt werden.
 2
-Neben den Zinserträgen kann auch der Fondsbestand für den im Anhang
-umschriebenen Fondszweck verwendet werden. Die Fonds dürfen ihrem Zweck
-nicht entfremdet werden. Ein Rechtsanspruch auf Ausrichtung eines Beitrags besteht
+Neben den Zinserträgen kann auch der Fondsbestand für den im Anhang umschriebenen Fondszweck verwendet werden. Die Fonds dürfen ihrem Zweck nicht
+entfremdet werden. Ein Rechtsanspruch auf Ausrichtung eines Beitrags besteht
 nicht.
 3
-Die verfügungsberechtigten Stellen können Massnahmen auch nur mit
-Teilbeiträgen unterstützen.
+Die verfügungsberechtigten Stellen können Massnahmen auch nur mit Teilbeiträgen unterstützen.
 4
-Das Departement Finanzen und Ressourcen verwaltet das Fondsvermögen als
-Sonderrechnung und erstellt für jeden Fonds jährlich eine Abrechnung
-einschliesslich Zinsabrechnung.
+Das Departement Finanzen und Ressourcen verwaltet das Fondsvermögen als Sonderrechnung und erstellt für jeden Fonds jährlich eine Abrechnung einschliesslich
+Zinsabrechnung.
+1
 
 3. Staatsbeiträge
 § 16
 Zusicherung
 1
 Staatsbeiträge (Investitions- und Betriebsbeiträge) werden grundsätzlich aufgrund
-von speziellen rechtlichen Bestimmungen und unter Vorbehalt des
-Budgetbeschlusses des Grossen Rats zugesichert.
+von speziellen rechtlichen Bestimmungen und unter Vorbehalt des Budgetbeschlusses des Grossen Rats zugesichert.
 2
-Staatsbeiträge, die nicht aufgrund einer speziellen Bestimmung zugesprochen
-werden, sind durch den Regierungsrat zuzusichern.
+Staatsbeiträge, die nicht aufgrund einer speziellen Bestimmung zugesprochen werden, sind durch den Regierungsrat zuzusichern.
+3
+Nicht als Staatsbeiträge im Sinne dieser Bestimmung gelten geringfügige Beteiligungen oder Mitgliederbeiträge an Institutionen und Organisationen.
 
-1)
-
-Fassung gemäss Verordnung vom 26. März 2008, in Kraft seit 1. Januar 2009 (AGS 2008
-S. 425).
-
-5
+4
 
 612.115
-3
-
-Nicht als Staatsbeiträge im Sinne dieser Bestimmung gelten geringfügige
-Beteiligungen oder Mitgliederbeiträge an Institutionen und Organisationen.
 § 17
 Verhältnis zum Finanzausgleich der Gemeinden
-Bei Investitionsbeiträgen an Gemeinden, welche die Voraussetzungen für
-Finanzausgleichsbeiträge erfüllen, ist das Departement Volkswirtschaft und Inneres
-zum Mitbericht einzuladen, namentlich:
+1
+Bei Investitionsbeiträgen an Gemeinden, welche die Voraussetzungen für Finanzausgleichsbeiträge erfüllen, ist das Departement Volkswirtschaft und Inneres zum
+Mitbericht einzuladen, namentlich:
 a)
-vor Entscheiden des Kantons über den Umfang des Vorhabens
-(Projektdefinition, Raumprogrammgenehmigung usw.);
+vor Entscheiden des Kantons über den Umfang des Vorhabens (Projektdefinition, Raumprogrammgenehmigung usw.);
 b)
 vor der Projektgenehmigung und der Zusicherung des Staatsbeitrags.
-
-1
-
 § 18
 Prüfung der Abrechnung
 Bei Staatsbeiträgen, die aufgrund von Abrechnungen ausgerichtet werden, sind
-diese im jeweiligen Aufgabenbereich durch das mit dem Vollzug beauftragte
-Departement beziehungsweise die Staatskanzlei zu prüfen.
+diese im jeweiligen Aufgabenbereich durch das mit dem Vollzug beauftragte Departement beziehungsweise die Staatskanzlei zu prüfen.
 
 1
 
 § 19
 Definitive Beitragsverfügung
-Die definitive Beitragsverfügung erfolgt gestützt auf die Zusicherung und die
-Abrechnung durch das zuständige Departement beziehungsweise die Staatskanzlei;
-sie können diese Kompetenz delegieren.
+Die definitive Beitragsverfügung erfolgt gestützt auf die Zusicherung und die Abrechnung durch das zuständige Departement beziehungsweise die Staatskanzlei; sie
+können diese Kompetenz delegieren.
 
 1
 
@@ -331,9 +227,8 @@ sie können diese Kompetenz delegieren.
 § 20
 Änderung bisherigen Rechts
 1
-Die Verordnung über die Verwendung der Anteile des Kantons Aargau am
-Reingewinn der Sport-Toto-Gesellschaft (Sport-Toto-Verordnung) vom 7. Juli
-1993 1) wird wie folgt geändert:
+Die Verordnung über die Verwendung der Anteile des Kantons Aargau am Reingewinn der Sport-Toto-Gesellschaft (Sport-Toto-Verordnung) vom 7. Juli 1993 1)
+wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 2
 Die Richtlinie über die Verwendung der dem Lotteriefonds zufliessenden Erträge
@@ -348,21 +243,24 @@ Text im betreffenden Erlass eingefügt.
 2)
 3)
 
-6
-
 AGS Bd. 14 S. 445; 1997 S. 238 (SAR 611.113)
 AGS 1999 S. 235 (SAR 611.115)
 AGS Bd. 10 S. 105, 734; Bd. 11 S. 412; 1995 S. 75, 109; 1996 S. 79; 1997 S. 69; 1998
 S. 118, 161; 1999 S. 42, 77; 2000 S. 73, 273; 2001 S. 20, 83, 111; 2002 S. 402; 2003 S. 69,
 238, 240; 2005 S. 117 (SAR 153.111)
 
+5
+
 612.115
+
 § 21
 Publikation, Inkrafttreten
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. September 2005 in Kraft.
-§ 22 1) ...
+§ 22 *
+
+…
 
 Aarau, 29. Juni 2005
 
@@ -372,12 +270,197 @@ HUBER
 Staatsschreiber
 DR. GRÜNENFELDER
 
-1)
+6
 
-Aufgehoben durch Verordnung vom 26. März 2008, in Kraft seit 1. Januar 2009 (AGS 2008
-S. 425).
+612.115
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+21.11.2007
+21.11.2007
+21.11.2007
+21.11.2007
+21.11.2007
+21.11.2007
+21.11.2007
+26.03.2008
+26.03.2008
+26.03.2008
+21.05.2008
+11.01.2012
+11.01.2012
+11.01.2012
+11.01.2012
+11.01.2012
+
+Inkrafttreten
+01.03.2008
+01.03.2008
+01.03.2008
+01.03.2008
+01.03.2008
+01.03.2008
+01.03.2008
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+01.02.2012
+
+Element
+§ 2 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 4
+§ 3 Abs. 5
+§ 4 Abs. 1
+§ 6 Abs. 1
+§ 10
+Ingress
+§ 15
+§ 22
+§ 3 Abs. 3
+§5
+§6
+§7
+§8
+§9
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+
+AGS Fundstelle
+AGS 2008 S. 1
+AGS 2008 S. 1
+AGS 2008 S. 1
+AGS 2008 S. 1
+AGS 2008 S. 1
+AGS 2008 S. 1
+AGS 2008 S. 1
+AGS 2008 S. 425
+AGS 2008 S. 425
+AGS 2008 S. 425
+AGS 2008 S. 466
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
 
 7
+
+612.115
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+§ 2 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 3 Abs. 5
+§ 4 Abs. 1
+§5
+§6
+§ 6 Abs. 1
+§7
+§8
+§9
+§ 10
+§ 15
+§ 22
+
+8
+
+Beschluss
+26.03.2008
+21.11.2007
+21.11.2007
+21.05.2008
+21.11.2007
+21.11.2007
+21.11.2007
+11.01.2012
+11.01.2012
+21.11.2007
+11.01.2012
+11.01.2012
+11.01.2012
+21.11.2007
+26.03.2008
+26.03.2008
+
+Inkrafttreten
+01.01.2009
+01.03.2008
+01.03.2008
+01.01.2009
+01.03.2008
+01.03.2008
+01.03.2008
+01.02.2012
+01.02.2012
+01.03.2008
+01.02.2012
+01.02.2012
+01.02.2012
+01.03.2008
+01.01.2009
+01.01.2009
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+totalrevidiert
+aufgehoben
+
+AGS Fundstelle
+AGS 2008 S. 425
+AGS 2008 S. 1
+AGS 2008 S. 1
+AGS 2008 S. 466
+AGS 2008 S. 1
+AGS 2008 S. 1
+AGS 2008 S. 1
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2008 S. 1
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2012/1-9
+AGS 2008 S. 1
+AGS 2008 S. 425
+AGS 2008 S. 425
 
 612.115
 
