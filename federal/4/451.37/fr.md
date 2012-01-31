@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/38"
 title: "Ordonnance du 13 janvier 2010 sur la protection des prairies et pâturages secs d'importance nationale (Ordonnance sur les prairies sèches, OPPS)"
 short: "OPPPS"
 lang: "fr"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-38-20100201-fr-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20120201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-38-20120201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’importance nationale
 451.37
 
 (Ordonnance sur les prairies sèches, OPPS)
-du 13 janvier 2010 (Etat le 1er février 2010)
+du 13 janvier 2010 (Etat le 1er février 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 18a, al. 1 et 3, de la loi fédérale du 1er juillet 1966 sur la protection
@@ -120,7 +120,8 @@ en une agriculture et une sylviculture respectant les principes du développemen
 2 Dans les sites prioritaires, il convient de développer la qualité écologique des
 
 habitats et éléments structurels naturels ou semi-naturels qui entourent les objets
-ainsi que leur mise en réseau, afin d’améliorer la fonctionnalité spécifique des objets.
+ainsi que leur mise en réseau, afin d’améliorer la fonctionnalité spécifique des
+objets.
 3 Les buts de la protection spécifiques à chaque objet sont fixés dans la description
 des objets visée à l’art. 3.
 
@@ -291,21 +292,15 @@ Art. 18
 
 Modification du droit en vigueur
 
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 7 septembre 1994 sur les bas-marais7
-Art. 11, al. 2 et 3
-...
-2. Ordonnance du 15 juin 2001 sur les batraciens8
-Art. 14, al. 2 et 3
-...
+…7
 Art. 19
 
 Dispositions transitoires
 
 1 Jusqu’à la décision de leur inscription à l’annexe 1, la protection des objets énumé-
 
-rés à l’annexe 2 est régie par l’art. 29, al. 1, let. a, OPN9 et par l’art. 10 de la présente ordonnance.
-2 La description de ces objets est accessible gratuitement sous forme électronique10.
+rés à l’annexe 2 est régie par l’art. 29, al. 1, let. a, OPN8 et par l’art. 10 de la présente ordonnance.
+2 La description de ces objets est accessible gratuitement sous forme électronique9.
 
 Art. 20
 
@@ -316,10 +311,8 @@ La présente ordonnance entre en vigueur le 1er février 2010.
 7
 8
 9
-10
 
-RS 451.33. Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
-RS 451.34 Les modifications mentionnées ci-dessous sont insérées dans ladite ordonnance.
+Les mod. peuvent être consultées au RO 2010 283.
 RS 451.1
 www.bafu.admin.ch/pps-f
 
@@ -329,7 +322,7 @@ www.bafu.admin.ch/pps-f
 
 Protection de la nature et du paysage
 
-Annexe 1
+Annexe 110
 (art. 2)
 
 Liste des prairies et pâturages secs d’importance nationale
@@ -373,9 +366,8 @@ Canton de Zurich
 3766
 3767
 3771
-3772
-3773
 
+10
 11
 
 6
@@ -413,8 +405,6 @@ Tobel
 Nideltobel
 Oberberg
 Landbüel
-Büel
-Halden
 
 Unterstammheim
 Glattfelden
@@ -449,9 +439,9 @@ Turbenthal
 Bauma
 Fischenthal
 Hüntwangen
-Wasterkingen
-Bauma
 
+Mise à jour selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er fév. 2012
+(RO 2012 3).
 Liste officielle des communes de la Suisse, janvier 2009.
 
 451.37
@@ -460,6 +450,8 @@ Ordonnance sur les prairies sèches
 
 N°
 
+3772
+3773
 3774
 3776
 3777
@@ -504,13 +496,13 @@ N°
 3828
 3830
 3832
-3834
-3836
 
 Localité
 
 Commune(s)
 
+Büel
+Halden
 Berenberg
 Schlossbuck
 Talmüli
@@ -555,9 +547,9 @@ Leutobel
 Batzenegg
 Rüti
 Stutz
-Zelg
-Ebnet
 
+Wasterkingen
+Bauma
 Winterthour
 Rafz
 Bachs
@@ -602,14 +594,14 @@ Fischenthal
 Sternenberg
 Birmensdorf
 Elgg
-Oberembrach
-Andelfingen
 7
 
 451.37
 
 N°
 
+3834
+3836
 3837
 3838
 3839
@@ -662,6 +654,8 @@ Localité
 
 Commune(s)
 
+Zelg
+Ebnet
 Edlibuck
 Chräenbüel
 Burgweid
@@ -706,6 +700,8 @@ Breiti
 Dübendorf
 Eichhalden
 
+Oberembrach
+Andelfingen
 Oberembrach
 Elsau
 Zell
@@ -3190,6 +3186,7 @@ Matzendörfer Stierenberg
 10651
 10653
 10654
+10657
 
 Oberdörfer
 Balmflue
@@ -3228,6 +3225,7 @@ Hagliweid
 Rumpel
 Allmend
 Sonnenberg
+Dummeten
 
 Herbetswil
 Aedermannsdorf, MümliswilRamiswil
@@ -3268,11 +3266,6 @@ Mümliswil-Ramiswil
 Wangen bei Olten
 Oberbuchsiten
 Holderbank
-
-10657
-
-Dummeten
-
 Seewen
 25
 
@@ -3505,7 +3498,7 @@ Wiesengriener
 Elsässer Bahn
 Schwarzpark
 Elsässer Bahn
-Brügglingen
+Brüglingen
 Zwölf Jucharte
 Tal
 
@@ -3618,7 +3611,7 @@ Reinacherheide
 Ulmet
 Mittlere Romaiweid
 Chliweidli
-Brügglingen
+Brüglingen
 Rumpel
 Ried
 Holingen
@@ -3876,17 +3869,17 @@ Schleitheim
 
 N°
 
-3317
-3318
-3319
-3323
-3327
-
 Protection de la nature et du paysage
 
 Localité
 
 Commune(s)
+
+3317
+3318
+3319
+3323
+3327
 
 Chuttler
 Lieblosental
@@ -3900,13 +3893,13 @@ Merishausen
 Merishausen
 Thayngen
 
-Canton d’Appenzell Rhodes-Extérieures
 1705
 1708
 
 Giger
 Nusshalden
 
+Canton d’Appenzell Rhodes-Extérieures
 Gais
 Hundwil
 
@@ -7975,7 +7968,6 @@ N°
 6223
 6230
 6232
-6234
 6238
 6241
 6242
@@ -7997,6 +7989,7 @@ N°
 6297
 6304
 6305
+6306
 
 Localité
 
@@ -8026,7 +8019,6 @@ Vuargny Dessus
 Velard
 Le Bouet
 Pra Sautier
-Aiguerosse
 Les Torneresses
 Rabou
 La Pontie
@@ -8048,6 +8040,7 @@ Crêt à Tavez
 Ponty
 Goy
 Saurin
+Sur Champagne
 
 Château-d’Oex
 Château-d’Oex
@@ -8073,7 +8066,6 @@ Ormont-Dessous
 Leysin
 Ollon
 Ollon
-Gryon
 Bex
 Gryon
 Ollon
@@ -8095,13 +8087,13 @@ Ollon
 Aigle, Leysin
 Puidoux
 Aigle
+Bière
 57
 
 451.37
 
 N°
 
-6306
 6307
 6308
 6310
@@ -8147,6 +8139,7 @@ N°
 6364
 6365
 6366
+6367
 58
 
 Protection de la nature et du paysage
@@ -8155,7 +8148,6 @@ Localité
 
 Commune(s)
 
-Sur Champagne
 Mont Tendre
 La Dôle
 L’Arzière
@@ -8201,8 +8193,8 @@ Les Bioles
 Communs du Haut des Prés
 Pré aux Biches
 Gare de Vallorbe
+Gare de Vallorbe
 
-Bière
 Berolle, L’Abbaye, Montricher
 Chéserex, Gingins, La Rippe
 Arzier
@@ -8248,6 +8240,7 @@ Arzier
 Le Lieu
 Bière
 Vallorbe
+Vallorbe
 
 451.37
 
@@ -8255,7 +8248,6 @@ Ordonnance sur les prairies sèches
 
 N°
 
-6367
 6368
 6369
 6370
@@ -8301,12 +8293,12 @@ N°
 6427
 6429
 6431
+6432
 
 Localité
 
 Commune(s)
 
-Gare de Vallorbe
 Pralioux Dessous
 Champs Neufs
 Lally
@@ -8352,8 +8344,8 @@ Les Auges
 Les Côtes
 Chalet du Crêt à Chatron Neuf
 Les Avants
+La Biole
 
-Vallorbe
 Vallorbe
 Corsier-sur-Vevey
 Blonay
@@ -8399,6 +8391,7 @@ Riex
 Essertines-sur-Rolle
 Le Lieu
 Montreux
+L’Isle
 59
 
 451.37
@@ -8411,7 +8404,6 @@ Localité
 
 Commune(s)
 
-6432
 6433
 6434
 6435
@@ -8446,7 +8438,6 @@ Commune(s)
 6488
 6490
 
-La Biole
 Volota
 Mont Dessus
 Montéla
@@ -8492,6 +8483,7 @@ Les Piauliauses
 6519
 6524
 6525
+6527
 
 Nidau
 Venchellez
@@ -8504,8 +8496,8 @@ Chemin d’Aubonne
 Les Vaux
 La Vaux
 Le Signal
+Le Mont
 
-L’Isle
 Le Vaud
 Mont-sur-Rolle
 Cuarny
@@ -8551,6 +8543,7 @@ Dizy
 Arnex-sur-Orbe
 Aubonne
 Blonay
+Puidoux
 
 60
 
@@ -8560,13 +8553,13 @@ Ordonnance sur les prairies sèches
 
 N°
 
-6527
 6528
 6529
 6530
 6531
 6532
 6533
+6536
 6539
 6540
 6541
@@ -8597,7 +8590,6 @@ N°
 6612
 6620
 6622
-6624
 6625
 6629
 6631
@@ -8606,18 +8598,19 @@ N°
 6635
 6636
 6637
+6638
 
 Localité
 
 Commune(s)
 
-Le Mont
 Pré Defour
 Sur Crause
 Noches
 Chamblon
 La Bahyse
 La Violette
+Chermet
 Maconnex
 La Condemine
 La Scie
@@ -8648,7 +8641,6 @@ Les Râpes
 Beauregard
 Forel
 Volaille
-Gréchon
 Grenive
 Criblet
 Chât.
@@ -8657,14 +8649,15 @@ Jugny
 Maupas
 Oulens-sur-Lucens
 Givrins
+Chât. de la Motte
 
-Puidoux
 Cossonay
 Orny
 Aigle
 Chamblon
 Cully, Grandvaux
 Trélex
+Moudon
 Jongny
 Coinsins
 Aubonne
@@ -8695,7 +8688,6 @@ Ollon
 Pompaples
 Clarmont, Colombier
 Saint-Livres
-Moudon
 Corsier-sur-Vevey
 Ollon
 Bioley-Magnoux
@@ -8704,20 +8696,19 @@ Arnex-sur-Orbe
 Lucens
 Oulens-sur-Lucens
 Givrins
+Ecublens
 61
 
 451.37
 
 N°
 
-6638
 6639
 6651
 6656
 6675
 6676
 6677
-6679
 6688
 6691
 6692
@@ -8725,6 +8716,14 @@ N°
 6701
 6715
 6717
+6720
+6722
+6723
+6726
+6729
+6731
+6733
+6734
 
 Protection de la nature et du paysage
 
@@ -8732,14 +8731,12 @@ Localité
 
 Commune(s)
 
-Chât. de la Motte
 Clin. La Joy
 La Vaux
 Les Ecaravez
 La Conversion
 Moille Saulaz
 Les Chaux
-Maconnex
 Sur Chaux
 Vimont
 Brochatton
@@ -8747,15 +8744,21 @@ Pra Mallon
 Champ de la Croix
 Sautodoz
 Les Verraux
+La Mérine
+Tour de Gourze
+Le Lanciau
+Nant
+Longe Perche
+Les Moulins
+Roc à l’Ours
+Col de la Croix
 
-Ecublens
 Genolier
 Arnex-sur-Orbe, Pompaples
 Belmont-sur-Lausanne
 Pully
 Corsier-sur-Vevey
 Corsier-sur-Vevey
-Jongny
 Eclépens
 Vufflens-la-Ville
 Croy
@@ -8763,6 +8766,14 @@ Oulens-sur-Lucens
 Villars-le-Comte
 Villeneuve
 Montreux
+Gryon
+Cully, Riex
+Riex
+Corsier-sur-Vevey
+Ollon
+Ollon
+Ollon
+Ollon
 
 Canton du Valais
 7005
@@ -8787,12 +8798,6 @@ Canton du Valais
 7049
 7050
 7051
-7054
-7057
-7058
-7064
-7065
-7066
 62
 
 La Crêta
@@ -8817,12 +8822,6 @@ Tännji
 Mettje
 Chalchofe
 Blatt
-Chleis Bärgji
-Lengmüra
-Chumma
-Giblatt
-Stadelgufer
-Unneri Brich
 
 Nax
 Vernamiège
@@ -8846,12 +8845,6 @@ Gampel-Bratsch
 Gampel-Bratsch
 Ausserberg, Raron
 Raron
-Gampel-Bratsch
-Ausserberg, Baltschieder
-Mund
-Ausserberg, Baltschieder
-Eggerberg
-Brig-Glis, Eggerberg, Mund
 
 451.37
 
@@ -8859,6 +8852,12 @@ Ordonnance sur les prairies sèches
 
 N°
 
+7054
+7057
+7058
+7064
+7065
+7066
 7068
 7069
 7071
@@ -8899,17 +8898,17 @@ N°
 7128
 7130
 7131
-7133
-7136
-7139
-7140
-7144
-7145
 
 Localité
 
 Commune(s)
 
+Chleis Bärgji
+Lengmüra
+Chumma
+Giblatt
+Stadelgufer
+Unneri Brich
 Lipbode
 Ritsche
 Chrizhubel
@@ -8950,13 +8949,13 @@ Le Samarin
 Tschanderünu
 Ravouire
 Chalais
-Crête Longue
-Granges
-Chelin
-Crête Longue
-Cochetta
-Chât. de la Soie
 
+Gampel-Bratsch
+Ausserberg, Baltschieder
+Mund
+Ausserberg, Baltschieder
+Eggerberg
+Brig-Glis, Eggerberg, Mund
 Eggerberg, Lalden
 Eggerberg, Lalden
 Ergisch, Turtmann
@@ -8997,18 +8996,18 @@ Ayent
 Salgesch
 Veyras
 Sierre
-Sierre
-Sierre
-Lens
-Sierre
-Sion
-Savièse
 63
 
 451.37
 
 N°
 
+7133
+7136
+7139
+7140
+7144
+7145
 7147
 7149
 7150
@@ -9039,6 +9038,7 @@ N°
 7193
 7195
 7199
+7201
 7202
 7204
 7209
@@ -9048,13 +9048,6 @@ N°
 7222
 7226
 7227
-7228
-7229
-7231
-7233
-7235
-7239
-7240
 64
 
 Protection de la nature et du paysage
@@ -9063,6 +9056,12 @@ Localité
 
 Commune(s)
 
+Crête Longue
+Granges
+Chelin
+Crête Longue
+Cochetta
+Chât. de la Soie
 Tourbillon
 Pramilon
 Mont d’Orge
@@ -9093,6 +9092,7 @@ Wyde
 Salzgäbchnubel
 Fure
 Wasen
+Blatte
 Massegga
 Im undere Schitter
 Baletscha
@@ -9102,14 +9102,13 @@ Tschachtela
 Balme
 Hubil
 Dorbon
-Darnona d’en Haut
-Milljere
-Seillon
-Les Condémines
-Rnes du Chât. d’Ayent
-Ste-Madeleine
-Argnoud d’en Haut
 
+Sierre
+Sierre
+Lens
+Sierre
+Sion
+Savièse
 Sion
 Nax
 Sion
@@ -9140,6 +9139,7 @@ Riederalp
 Mörel-Filet, Riederalp
 Bitsch
 Bitsch
+Mollens, Salquenen
 Naters
 Naters
 Birgisch
@@ -9149,13 +9149,6 @@ Salgesch
 Salgesch, Varen
 Salgesch
 Arbaz
-Randogne, Venthône
-Salgesch
-Arbaz
-Lens
-Ayent
-Ayent
-Ayent, Grimisuat
 
 451.37
 
@@ -9163,6 +9156,13 @@ Ordonnance sur les prairies sèches
 
 N°
 
+7228
+7229
+7231
+7233
+7235
+7239
+7240
 7241
 7243
 7244
@@ -9202,18 +9202,18 @@ N°
 7345
 7347
 7348
-7349
-7353
-7356
-7371
-7374
-7375
-7376
 
 Localité
 
 Commune(s)
 
+Darnona d’en Haut
+Milljere
+Seillon
+Les Condémines
+Rnes du Chât. d’Ayent
+Ste-Madeleine
+Argnoud d’en Haut
 Hannig
 Bode
 Site
@@ -9253,14 +9253,14 @@ Longeraie
 La Ravoire
 La Theuse
 Les Combes
-La Ravoire
-Altes Hospiz
-Saillon
-Longeraie
-Le Vernet
-Cheller
-Bord
 
+Randogne, Venthône
+Salgesch
+Arbaz
+Lens
+Ayent
+Ayent
+Ayent, Grimisuat
 Törbel
 Törbel
 Törbel
@@ -9300,19 +9300,19 @@ Saillon
 Bovernier
 Orsières
 Saillon
-Bovernier
-Simplon
-Saillon
-Saillon
-Vollèges
-Zwischbergen
-Zwischbergen
 65
 
 451.37
 
 N°
 
+7349
+7353
+7356
+7371
+7374
+7375
+7376
 7377
 7378
 7379
@@ -9352,13 +9352,6 @@ N°
 7434
 7435
 7437
-7438
-7442
-7443
-7446
-7447
-7448
-7452
 66
 
 Protection de la nature et du paysage
@@ -9367,6 +9360,13 @@ Localité
 
 Commune(s)
 
+La Ravoire
+Altes Hospiz
+Saillon
+Longeraie
+Le Vernet
+Cheller
+Bord
 Le Four
 Chrizstafel
 Pirra de Ban
@@ -9406,14 +9406,14 @@ Pfaffmatte
 Sämsu
 Pro Paron
 Guggina
-Les Cleives
-Fiou
-Les Troncs
-Lousine
-Les Cadraux
-L’Aiguille
-Buitonnaz
 
+Bovernier
+Simplon
+Saillon
+Saillon
+Vollèges
+Zwischbergen
+Zwischbergen
 Leytron
 Mörel-Filet
 Chermignon
@@ -9453,13 +9453,6 @@ Grafschaft
 Guttet-Feschel
 Chamoson
 Simplon
-Chamoson
-Chermignon
-Troistorrents
-Fully
-Troistorrents
-Mex
-Fully
 
 451.37
 
@@ -9467,6 +9460,13 @@ Ordonnance sur les prairies sèches
 
 N°
 
+7438
+7442
+7443
+7446
+7447
+7448
+7452
 7453
 7454
 7456
@@ -9506,18 +9506,18 @@ N°
 7526
 7530
 7531
-7534
-7536
-7539
-7541
-7543
-7545
-7549
 
 Localité
 
 Commune(s)
 
+Les Cleives
+Fiou
+Les Troncs
+Lousine
+Les Cadraux
+L’Aiguille
+Buitonnaz
 Hubelti
 Le Teret
 Chamosentze
@@ -9557,14 +9557,14 @@ Chatzhalte
 Ponchet
 Tsanfleuron
 La Crêta
-Niesch
-Levron
-Rappe
-Fracette
-Cheseule
-Les Planches
-La Couronne
 
+Chamoson
+Chermignon
+Troistorrents
+Fully
+Troistorrents
+Mex
+Fully
 Zwischbergen
 Vérossaz
 Chamoson
@@ -9604,19 +9604,19 @@ Zwischbergen
 Anniviers
 Savièse
 Savièse
-Mörel-Filet
-Vollèges
-Ernen
-Vionnaz
-Vouvry
-Liddes
-Ardon
 67
 
 451.37
 
 N°
 
+7534
+7536
+7539
+7541
+7543
+7545
+7549
 7550
 7551
 7552
@@ -9654,6 +9654,13 @@ Localité
 
 Commune(s)
 
+Niesch
+Levron
+Rappe
+Fracette
+Cheseule
+Les Planches
+La Couronne
 Les Follatères
 Biolly
 Planches de Mazembroz
@@ -9685,6 +9692,13 @@ Les Planches
 Blagghalde
 Usser Gornerli
 
+Mörel-Filet
+Vollèges
+Ernen
+Vionnaz
+Vouvry
+Liddes
+Ardon
 Dorénaz, Fully
 Chalais
 Fully, Saillon
@@ -9723,11 +9737,7 @@ Canton de Neuchâtel
 2572
 2614
 2621
-2627
-2655
-2685
-2697
-2699
+68
 
 Chuffort
 Chemeneau
@@ -9735,17 +9745,6 @@ Bel Air
 Petit Som Martel
 Le Ceylard
 Le Bredot
-Chez Blaiset
-Les Prises
-Les Replans
-Prise Milord
-Creux du Van
-
-2703
-
-Pât. de Meudon
-
-68
 
 Villiers
 Lignières
@@ -9753,12 +9752,6 @@ Cressier, Le Landeron
 Les Ponts-de-Martel
 Auvernier
 La Brévine
-La Brévine
-Val-de-Travers
-Val-de-Travers
-Val-de-Travers
-Gorgier, Montalchez, Saint-AubinSauges
-Les Verrières
 
 451.37
 
@@ -9770,6 +9763,19 @@ Localité
 
 Commune(s)
 
+2627
+2655
+2685
+2697
+2699
+
+Chez Blaiset
+Les Prises
+Les Replans
+Prise Milord
+Creux du Van
+
+2703
 2724
 2760
 2763
@@ -9785,6 +9791,7 @@ Commune(s)
 2818
 2819
 
+Pât. de Meudon
 Les Charrières
 Noirvaux
 Mét. de Dombresson
@@ -9824,7 +9831,6 @@ Mont Racine
 2911
 2915
 2945
-2957
 
 Les Rièdes
 La Goulette
@@ -9850,8 +9856,13 @@ Les Replans
 La Benette
 Les Côtes
 Mont Dar
-Les Charbonnières
 
+La Brévine
+Val-de-Travers
+Val-de-Travers
+Val-de-Travers
+Gorgier, Montalchez, Saint-AubinSauges
+Les Verrières
 Saint-Aubin-Sauges
 La Côte-aux-Fées
 Villiers
@@ -9891,25 +9902,13 @@ Val-de-Travers
 Gorgier
 Les Verrières
 Les Hauts-Geneveys
-Val-de-Travers
-
-Canton de Genève
-953
-954
-955
-
-Sur la Tourne
-Les Granges
-Missezon
-
-Dardagny
-Dardagny
-Dardagny
 69
 
 451.37
 
 N°
+
+2957
 
 Protection de la nature et du paysage
 
@@ -9917,6 +9916,14 @@ Localité
 
 Commune(s)
 
+Les Charbonnières
+
+Val-de-Travers
+
+Canton de Genève
+953
+954
+955
 956
 957
 958
@@ -9937,6 +9944,9 @@ Commune(s)
 982
 983
 
+Sur la Tourne
+Les Granges
+Missezon
 Le Moulin
 Malval
 Les Îles
@@ -9957,6 +9967,9 @@ Brequanne
 Courtille
 Bois de Treulaz
 
+Dardagny
+Dardagny
+Dardagny
 Vernier
 Dardagny
 Dardagny, Russin
@@ -9977,6 +9990,7 @@ Chancy
 Dardagny
 Aire-la-Ville
 
+Canton du Jura
 3002
 3005
 3006
@@ -9995,7 +10009,7 @@ Aire-la-Ville
 3033
 3034
 3035
-3037
+70
 
 Beurnevésin
 Hallen
@@ -10015,7 +10029,6 @@ Grangiéron
 Deuxième Vorbourg
 Montgremay
 La Combe
-Haut de la Côte
 
 Beurnevésin
 Ederswiler
@@ -10035,29 +10048,6 @@ La Baroche
 Delémont
 La Baroche
 La Baroche
-Boécourt
-
-3041
-3042
-3046
-3048
-3049
-
-Roc de l’Autel
-Combe Chavat Dessus
-Le Moulin
-Esserts de la Côte
-Cras de la Combe
-
-Clos du Doubs
-Clos du Doubs
-Boécourt
-Clos du Doubs
-Vicques
-
-Canton du Jura
-
-70
 
 451.37
 
@@ -10065,6 +10055,12 @@ Ordonnance sur les prairies sèches
 
 N°
 
+3037
+3041
+3042
+3046
+3048
+3049
 3050
 3051
 3053
@@ -10105,6 +10101,12 @@ Localité
 
 Commune(s)
 
+Haut de la Côte
+Roc de l’Autel
+Combe Chavat Dessus
+Le Moulin
+Esserts de la Côte
+Cras de la Combe
 Beuseraine
 Paquoille
 L’Ordon
@@ -10141,6 +10143,12 @@ Fin de la Madeleine
 Paquoille
 Hint. Rohrberg
 
+Boécourt
+Clos du Doubs
+Clos du Doubs
+Boécourt
+Clos du Doubs
+Vicques
 Montsevelier
 Clos du Doubs
 Boécourt
@@ -10183,7 +10191,7 @@ Courroux
 
 Protection de la nature et du paysage
 
-Annexe 2
+Annexe 212
 (art. 19, al. 1)
 
 Liste des prairies et pâturages secs d’importance nationale
@@ -10192,7 +10200,7 @@ N°
 
 Localité
 
-Commune(s)12
+Commune(s)13
 
 Canton de Zurich
 Sans objets
@@ -10267,9 +10275,12 @@ Canton de Schwyz
 Sans objets
 
 12
+13
 
 72
 
+Mise à jour selon le ch. I de l’O du 9 déc. 2011, en vigueur depuis le 1er fév. 2012
+(RO 2012 3).
 Liste officielle des communes de la Suisse, janvier 2009.
 
 451.37
@@ -10567,13 +10578,13 @@ Canton du Valais
 7183
 7187
 7197
-7201
 7206
 7207
 7211
 7213
 7230
 7234
+7236
 
 St-Martin
 Fontany
@@ -10597,13 +10608,13 @@ Zermatt
 Eggen
 Halte
 Sattel
-Blatte
 Bärde
 Comogne
 Ober Rotafen
 Bodma
 Les Evouettes
 Lens
+Guferachra
 
 Saint-Martin
 Vernamiège
@@ -10627,20 +10638,19 @@ Zermatt
 Zermatt
 Mörel-Filet, Riederalp
 Bitsch
-Mollens, Salgesch
 Varen
 Randogne
 Erschmatt, Guttet-Feschel, Leuk
 Mund
 Arbaz
 Lens
+Zeneggen
 75
 
 451.37
 
 N°
 
-7236
 7249
 7263
 7271
@@ -10667,7 +10677,6 @@ N°
 7427
 7436
 7444
-7445
 7455
 7472
 7474
@@ -10686,6 +10695,8 @@ N°
 7566
 7569
 7576
+7578
+7586
 76
 
 Protection de la nature et du paysage
@@ -10694,7 +10705,6 @@ Localité
 
 Commune(s)
 
-Guferachra
 Wasserschloss
 Windstadel
 Clèbes
@@ -10721,7 +10731,6 @@ Les Maretses
 La Tour
 Glarey
 Nan
-Aminona
 Loaye
 La Lui Dessous
 Bulle
@@ -10740,8 +10749,9 @@ Soussillon
 Le Sadillon
 Liddes
 Miex
+Buitonnaz
+Gillou
 
-Zeneggen
 Stalden
 Staldenried
 Nendaz
@@ -10768,7 +10778,6 @@ Savièse
 Conthey
 Savièse
 Chermignon, Lens
-Mollens
 Chermignon, Montana
 Conthey
 Isérables
@@ -10787,6 +10796,8 @@ Anniviers
 Dorénaz
 Liddes
 Vouvry
+Fully
+Anniviers
 
 451.37
 
@@ -10794,8 +10805,6 @@ Ordonnance sur les prairies sèches
 
 N°
 
-7578
-7586
 7587
 7588
 7607
@@ -10807,8 +10816,6 @@ Localité
 
 Commune(s)
 
-Buitonnaz
-Gillou
 Chiboz d’en Bas
 Charrat Vison
 La Combaz
@@ -10816,8 +10823,6 @@ Torgon
 Le Pichiou
 Oberdorf
 
-Fully
-Anniviers
 Fully
 Charrat
 Anniviers

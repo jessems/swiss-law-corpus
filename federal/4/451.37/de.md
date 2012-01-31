@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/38"
 title: "Verordnung vom 13. Januar 2010 über den Schutz der Trockenwiesen und -weiden von nationaler Bedeutung (Trockenwiesenverordnung, TwwV)"
 short: "TwwV"
 lang: "de"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-38-20100201-de-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/38/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-38-20120201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ von nationaler Bedeutung
 451.37
 
 (Trockenwiesenverordnung, TwwV)
-vom 13. Januar 2010 (Stand am 1. Februar 2010)
+vom 13. Januar 2010 (Stand am 1. Februar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 18a Absätze 1 und 3 des Bundesgesetzes vom 1. Juli 19661
@@ -195,8 +195,7 @@ Art. 10
 Vorsorglicher Schutz
 
 Solange die Kantone keine Schutz- und Unterhaltsmassnahmen getroffen haben,
-sorgen sie mit geeigneten Sofortmassnahmen dafür, dass sich der Zustand der
-Objekte nicht verschlechtert.
+sorgen sie mit geeigneten Sofortmassnahmen dafür, dass sich der Zustand der Objekte nicht verschlechtert.
 
 3
 
@@ -286,24 +285,16 @@ Art. 18
 
 Änderung bisherigen Rechts
 
-Die nachstehenden Erlasse werden wie folgt geändert:
-1. Flachmoorverordnung vom 7. September 19947
-Art. 11 Abs. 2 und 3
-…
-
-2. Amphibienlaichgebiete-Verordnung vom 15. Juni 20018
-Art. 14 Abs. 2 und 3
-…
-
+…7
 Art. 19
 
 Übergangsbestimmungen
 
 1 Der Schutz der in Anhang 2 aufgezählten Objekte richtet sich bis zum Entscheid
 
-über ihre Aufnahme in Anhang 1 nach Artikel 29 Absatz 1 Buchstabe a NHV9 sowie
+über ihre Aufnahme in Anhang 1 nach Artikel 29 Absatz 1 Buchstabe a NHV8 sowie
 nach Artikel 10 der vorliegenden Verordnung.
-2 Die Umschreibung dieser Objekte ist in elektronischer Form10 und unentgeltlich
+2 Die Umschreibung dieser Objekte ist in elektronischer Form9 und unentgeltlich
 
 zugänglich.
 Art. 20
@@ -315,10 +306,8 @@ Diese Verordnung tritt am 1. Februar 2010 in Kraft.
 7
 8
 9
-10
 
-SR 451.33. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 451.34. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2010 283 konsultiert werden.
 SR 451.1
 www.bafu.admin.ch/tww
 
@@ -328,7 +317,7 @@ www.bafu.admin.ch/tww
 
 Natur- und Heimatschutz
 
-Anhang 1
+Anhang 110
 (Art. 2)
 
 Liste der Trockenwiesen und -weiden von nationaler Bedeutung
@@ -373,8 +362,8 @@ Kanton Zürich
 3767
 3771
 3772
-3773
 
+10
 11
 
 6
@@ -413,7 +402,6 @@ Nideltobel
 Oberberg
 Landbüel
 Büel
-Halden
 
 Unterstammheim
 Glattfelden
@@ -449,8 +437,8 @@ Bauma
 Fischenthal
 Hüntwangen
 Wasterkingen
-Bauma
 
+Bereinigt gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Febr. 2012 (AS 2012 3).
 Amtliches Gemeindeverzeichnis der Schweiz, Januar 2009
 
 451.37
@@ -459,6 +447,7 @@ Trockenwiesenverordnung
 
 Nr.
 
+3773
 3774
 3776
 3777
@@ -504,12 +493,12 @@ Nr.
 3830
 3832
 3834
-3836
 
 Lokalität
 
 Gemeinde(n)
 
+Halden
 Berenberg
 Schlossbuck
 Talmüli
@@ -555,8 +544,8 @@ Batzenegg
 Rüti
 Stutz
 Zelg
-Ebnet
 
+Bauma
 Winterthur
 Rafz
 Bachs
@@ -602,13 +591,13 @@ Sternenberg
 Birmensdorf
 Elgg
 Oberembrach
-Andelfingen
 7
 
 451.37
 
 Nr.
 
+3836
 3837
 3838
 3839
@@ -661,6 +650,7 @@ Lokalität
 
 Gemeinde(n)
 
+Ebnet
 Edlibuck
 Chräenbüel
 Burgweid
@@ -705,6 +695,7 @@ Breiti
 Dübendorf
 Eichhalden
 
+Andelfingen
 Oberembrach
 Elsau
 Zell
@@ -3501,10 +3492,19 @@ Wiesengriener
 Elsässer Bahn
 Schwarzpark
 Elsässer Bahn
-Brügglingen
+Brüglingen
 Zwölf Jucharte
 Tal
 
+Riehen
+Basel
+Basel
+Basel
+Basel
+Basel
+Bettingen
+
+Kanton Basel-Landschaft
 1
 8
 13
@@ -3541,15 +3541,6 @@ Wasserfallen
 Häxenblätz
 Rüti
 
-Riehen
-Basel
-Basel
-Basel
-Basel
-Basel
-Bettingen
-
-Kanton Basel-Landschaft
 Nenzlingen
 Blauen
 Blauen
@@ -3614,7 +3605,7 @@ Reinacherheide
 Ulmet
 Mittlere Romaiweid
 Chliweidli
-Brügglingen
+Brüglingen
 Rumpel
 Ried
 Holingen
@@ -7971,7 +7962,6 @@ Nr.
 6223
 6230
 6232
-6234
 6238
 6241
 6242
@@ -7993,6 +7983,7 @@ Nr.
 6297
 6304
 6305
+6306
 
 Lokalität
 
@@ -8022,7 +8013,6 @@ Vuargny Dessus
 Velard
 Le Bouet
 Pra Sautier
-Aiguerosse
 Les Torneresses
 Rabou
 La Pontie
@@ -8044,6 +8034,7 @@ Crêt à Tavez
 Ponty
 Goy
 Saurin
+Sur Champagne
 
 Château-d’Oex
 Château-d’Oex
@@ -8069,7 +8060,6 @@ Ormont-Dessous
 Leysin
 Ollon
 Ollon
-Gryon
 Bex
 Gryon
 Ollon
@@ -8091,13 +8081,13 @@ Ollon
 Aigle, Leysin
 Puidoux
 Aigle
+Bière
 57
 
 451.37
 
 Nr.
 
-6306
 6307
 6308
 6310
@@ -8143,6 +8133,7 @@ Nr.
 6364
 6365
 6366
+6367
 58
 
 Natur- und Heimatschutz
@@ -8151,7 +8142,6 @@ Lokalität
 
 Gemeinde(n)
 
-Sur Champagne
 Mont Tendre
 La Dôle
 L’Arzière
@@ -8197,8 +8187,8 @@ Les Bioles
 Communs du Haut des Prés
 Pré aux Biches
 Gare de Vallorbe
+Gare de Vallorbe
 
-Bière
 Berolle, L’Abbaye, Montricher
 Chéserex, Gingins, La Rippe
 Arzier
@@ -8244,6 +8234,7 @@ Arzier
 Le Lieu
 Bière
 Vallorbe
+Vallorbe
 
 451.37
 
@@ -8251,7 +8242,6 @@ Trockenwiesenverordnung
 
 Nr.
 
-6367
 6368
 6369
 6370
@@ -8297,12 +8287,12 @@ Nr.
 6427
 6429
 6431
+6432
 
 Lokalität
 
 Gemeinde(n)
 
-Gare de Vallorbe
 Pralioux Dessous
 Champs Neufs
 Lally
@@ -8348,8 +8338,8 @@ Les Auges
 Les Côtes
 Chalet du Crêt à Chatron Neuf
 Les Avants
+La Biole
 
-Vallorbe
 Vallorbe
 Corsier-sur-Vevey
 Blonay
@@ -8395,6 +8385,7 @@ Riex
 Essertines-sur-Rolle
 Le Lieu
 Montreux
+L’Isle
 59
 
 451.37
@@ -8407,7 +8398,6 @@ Lokalität
 
 Gemeinde(n)
 
-6432
 6433
 6434
 6435
@@ -8442,7 +8432,6 @@ Gemeinde(n)
 6488
 6490
 
-La Biole
 Volota
 Mont Dessus
 Montéla
@@ -8488,6 +8477,7 @@ Les Piauliauses
 6519
 6524
 6525
+6527
 
 Nidau
 Venchellez
@@ -8500,8 +8490,8 @@ Chemin d’Aubonne
 Les Vaux
 La Vaux
 Le Signal
+Le Mont
 
-L’Isle
 Le Vaud
 Mont-sur-Rolle
 Cuarny
@@ -8547,6 +8537,7 @@ Dizy
 Arnex-sur-Orbe
 Aubonne
 Blonay
+Puidoux
 
 60
 
@@ -8556,13 +8547,13 @@ Trockenwiesenverordnung
 
 Nr.
 
-6527
 6528
 6529
 6530
 6531
 6532
 6533
+6536
 6539
 6540
 6541
@@ -8593,7 +8584,6 @@ Nr.
 6612
 6620
 6622
-6624
 6625
 6629
 6631
@@ -8602,18 +8592,19 @@ Nr.
 6635
 6636
 6637
+6638
 
 Lokalität
 
 Gemeinde(n)
 
-Le Mont
 Pré Defour
 Sur Crause
 Noches
 Chamblon
 La Bahyse
 La Violette
+Chermet
 Maconnex
 La Condemine
 La Scie
@@ -8644,7 +8635,6 @@ Les Râpes
 Beauregard
 Forel
 Volaille
-Gréchon
 Grenive
 Criblet
 Chât.
@@ -8653,14 +8643,15 @@ Jugny
 Maupas
 Oulens-sur-Lucens
 Givrins
+Chât. de la Motte
 
-Puidoux
 Cossonay
 Orny
 Aigle
 Chamblon
 Cully, Grandvaux
 Trélex
+Moudon
 Jongny
 Coinsins
 Aubonne
@@ -8691,7 +8682,6 @@ Ollon
 Pompaples
 Clarmont, Colombier
 Saint-Livres
-Moudon
 Corsier-sur-Vevey
 Ollon
 Bioley-Magnoux
@@ -8700,6 +8690,7 @@ Arnex-sur-Orbe
 Lucens
 Oulens-sur-Lucens
 Givrins
+Ecublens
 61
 
 451.37
@@ -8712,14 +8703,12 @@ Lokalität
 
 Gemeinde(n)
 
-6638
 6639
 6651
 6656
 6675
 6676
 6677
-6679
 6688
 6691
 6692
@@ -8727,15 +8716,21 @@ Gemeinde(n)
 6701
 6715
 6717
+6720
+6722
+6723
+6726
+6729
+6731
+6733
+6734
 
-Chât. de la Motte
 Clin. La Joy
 La Vaux
 Les Ecaravez
 La Conversion
 Moille Saulaz
 Les Chaux
-Maconnex
 Sur Chaux
 Vimont
 Brochatton
@@ -8743,15 +8738,21 @@ Pra Mallon
 Champ de la Croix
 Sautodoz
 Les Verraux
+La Mérine
+Tour de Gourze
+Le Lanciau
+Nant
+Longe Perche
+Les Moulins
+Roc à l’Ours
+Col de la Croix
 
-Ecublens
 Genolier
 Arnex-sur-Orbe, Pompaples
 Belmont-sur-Lausanne
 Pully
 Corsier-sur-Vevey
 Corsier-sur-Vevey
-Jongny
 Eclépens
 Vufflens-la-Ville
 Croy
@@ -8759,6 +8760,14 @@ Oulens-sur-Lucens
 Villars-le-Comte
 Villeneuve
 Montreux
+Gryon
+Cully, Riex
+Riex
+Corsier-sur-Vevey
+Ollon
+Ollon
+Ollon
+Ollon
 
 7005
 7006
@@ -8782,12 +8791,6 @@ Montreux
 7049
 7050
 7051
-7054
-7057
-7058
-7064
-7065
-7066
 
 La Crêta
 La Daille
@@ -8811,12 +8814,6 @@ Tännji
 Mettje
 Chalchofe
 Blatt
-Chleis Bärgji
-Lengmüra
-Chumma
-Giblatt
-Stadelgufer
-Unneri Brich
 
 Kanton Wallis
 
@@ -8844,12 +8841,6 @@ Gampel-Bratsch
 Gampel-Bratsch
 Ausserberg, Raron
 Raron
-Gampel-Bratsch
-Ausserberg, Baltschieder
-Mund
-Ausserberg, Baltschieder
-Eggerberg
-Brig-Glis, Eggerberg, Mund
 
 451.37
 
@@ -8857,6 +8848,12 @@ Trockenwiesenverordnung
 
 Nr.
 
+7054
+7057
+7058
+7064
+7065
+7066
 7068
 7069
 7071
@@ -8897,17 +8894,17 @@ Nr.
 7128
 7130
 7131
-7133
-7136
-7139
-7140
-7144
-7145
 
 Lokalität
 
 Gemeinde(n)
 
+Chleis Bärgji
+Lengmüra
+Chumma
+Giblatt
+Stadelgufer
+Unneri Brich
 Lipbode
 Ritsche
 Chrizhubel
@@ -8948,13 +8945,13 @@ Le Samarin
 Tschanderünu
 Ravouire
 Chalais
-Crête Longue
-Granges
-Chelin
-Crête Longue
-Cochetta
-Chât. de la Soie
 
+Gampel-Bratsch
+Ausserberg, Baltschieder
+Mund
+Ausserberg, Baltschieder
+Eggerberg
+Brig-Glis, Eggerberg, Mund
 Eggerberg, Lalden
 Eggerberg, Lalden
 Ergisch, Turtmann
@@ -8995,18 +8992,18 @@ Ayent
 Salgesch
 Veyras
 Sierre
-Sierre
-Sierre
-Lens
-Sierre
-Sion
-Savièse
 63
 
 451.37
 
 Nr.
 
+7133
+7136
+7139
+7140
+7144
+7145
 7147
 7149
 7150
@@ -9037,6 +9034,7 @@ Nr.
 7193
 7195
 7199
+7201
 7202
 7204
 7209
@@ -9046,13 +9044,6 @@ Nr.
 7222
 7226
 7227
-7228
-7229
-7231
-7233
-7235
-7239
-7240
 64
 
 Natur- und Heimatschutz
@@ -9061,6 +9052,12 @@ Lokalität
 
 Gemeinde(n)
 
+Crête Longue
+Granges
+Chelin
+Crête Longue
+Cochetta
+Chât. de la Soie
 Tourbillon
 Pramilon
 Mont d’Orge
@@ -9091,6 +9088,7 @@ Wyde
 Salzgäbchnubel
 Fure
 Wasen
+Blatte
 Massegga
 Im undere Schitter
 Baletscha
@@ -9100,14 +9098,13 @@ Tschachtela
 Balme
 Hubil
 Dorbon
-Darnona d’en Haut
-Milljere
-Seillon
-Les Condémines
-Rnes du Chât. d’Ayent
-Ste-Madeleine
-Argnoud d’en Haut
 
+Sierre
+Sierre
+Lens
+Sierre
+Sion
+Savièse
 Sion
 Nax
 Sion
@@ -9138,6 +9135,7 @@ Riederalp
 Mörel-Filet, Riederalp
 Bitsch
 Bitsch
+Mollens, Salgesch
 Naters
 Naters
 Birgisch
@@ -9147,13 +9145,6 @@ Salgesch
 Salgesch, Varen
 Salgesch
 Arbaz
-Randogne, Venthône
-Salgesch
-Arbaz
-Lens
-Ayent
-Ayent
-Ayent, Grimisuat
 
 451.37
 
@@ -9161,6 +9152,13 @@ Trockenwiesenverordnung
 
 Nr.
 
+7228
+7229
+7231
+7233
+7235
+7239
+7240
 7241
 7243
 7244
@@ -9200,18 +9198,18 @@ Nr.
 7345
 7347
 7348
-7349
-7353
-7356
-7371
-7374
-7375
-7376
 
 Lokalität
 
 Gemeinde(n)
 
+Darnona d’en Haut
+Milljere
+Seillon
+Les Condémines
+Rnes du Chât. d’Ayent
+Ste-Madeleine
+Argnoud d’en Haut
 Hannig
 Bode
 Site
@@ -9251,14 +9249,14 @@ Longeraie
 La Ravoire
 La Theuse
 Les Combes
-La Ravoire
-Altes Hospiz
-Saillon
-Longeraie
-Le Vernet
-Cheller
-Bord
 
+Randogne, Venthône
+Salgesch
+Arbaz
+Lens
+Ayent
+Ayent
+Ayent, Grimisuat
 Törbel
 Törbel
 Törbel
@@ -9298,19 +9296,19 @@ Saillon
 Bovernier
 Orsières
 Saillon
-Bovernier
-Simplon
-Saillon
-Saillon
-Vollèges
-Zwischbergen
-Zwischbergen
 65
 
 451.37
 
 Nr.
 
+7349
+7353
+7356
+7371
+7374
+7375
+7376
 7377
 7378
 7379
@@ -9350,13 +9348,6 @@ Nr.
 7434
 7435
 7437
-7438
-7442
-7443
-7446
-7447
-7448
-7452
 66
 
 Natur- und Heimatschutz
@@ -9365,6 +9356,13 @@ Lokalität
 
 Gemeinde(n)
 
+La Ravoire
+Altes Hospiz
+Saillon
+Longeraie
+Le Vernet
+Cheller
+Bord
 Le Four
 Chrizstafel
 Pirra de Ban
@@ -9404,14 +9402,14 @@ Pfaffmatte
 Sämsu
 Pro Paron
 Guggina
-Les Cleives
-Fiou
-Les Troncs
-Lousine
-Les Cadraux
-L’Aiguille
-Buitonnaz
 
+Bovernier
+Simplon
+Saillon
+Saillon
+Vollèges
+Zwischbergen
+Zwischbergen
 Leytron
 Mörel-Filet
 Chermignon
@@ -9451,13 +9449,6 @@ Grafschaft
 Guttet-Feschel
 Chamoson
 Simplon
-Chamoson
-Chermignon
-Troistorrents
-Fully
-Troistorrents
-Mex
-Fully
 
 451.37
 
@@ -9465,6 +9456,13 @@ Trockenwiesenverordnung
 
 Nr.
 
+7438
+7442
+7443
+7446
+7447
+7448
+7452
 7453
 7454
 7456
@@ -9504,18 +9502,18 @@ Nr.
 7526
 7530
 7531
-7534
-7536
-7539
-7541
-7543
-7545
-7549
 
 Lokalität
 
 Gemeinde(n)
 
+Les Cleives
+Fiou
+Les Troncs
+Lousine
+Les Cadraux
+L’Aiguille
+Buitonnaz
 Hubelti
 Le Teret
 Chamosentze
@@ -9555,14 +9553,14 @@ Chatzhalte
 Ponchet
 Tsanfleuron
 La Crêta
-Niesch
-Levron
-Rappe
-Fracette
-Cheseule
-Les Planches
-La Couronne
 
+Chamoson
+Chermignon
+Troistorrents
+Fully
+Troistorrents
+Mex
+Fully
 Zwischbergen
 Vérossaz
 Chamoson
@@ -9602,19 +9600,25 @@ Zwischbergen
 Anniviers
 Savièse
 Savièse
-Mörel-Filet
-Vollèges
-Ernen
-Vionnaz
-Vouvry
-Liddes
-Ardon
 67
 
 451.37
 
 Nr.
 
+Natur- und Heimatschutz
+
+Lokalität
+
+Gemeinde(n)
+
+7534
+7536
+7539
+7541
+7543
+7545
+7549
 7550
 7551
 7552
@@ -9646,12 +9650,13 @@ Nr.
 7652
 7700
 
-Natur- und Heimatschutz
-
-Lokalität
-
-Gemeinde(n)
-
+Niesch
+Levron
+Rappe
+Fracette
+Cheseule
+Les Planches
+La Couronne
 Les Follatères
 Biolly
 Planches de Mazembroz
@@ -9683,6 +9688,13 @@ Les Planches
 Blagghalde
 Usser Gornerli
 
+Mörel-Filet
+Vollèges
+Ernen
+Vionnaz
+Vouvry
+Liddes
+Ardon
 Dorénaz, Fully
 Chalais
 Fully, Saillon
@@ -9714,18 +9726,12 @@ Bagnes
 Leuk
 Zermatt
 
-Kanton Neuenburg
 2512
 2520
 2538
 2572
 2614
 2621
-2627
-2655
-2685
-2697
-2699
 
 Chuffort
 Chemeneau
@@ -9733,15 +9739,8 @@ Bel Air
 Petit Som Martel
 Le Ceylard
 Le Bredot
-Chez Blaiset
-Les Prises
-Les Replans
-Prise Milord
-Creux du Van
 
-2703
-
-Pât. de Meudon
+Kanton Neuenburg
 
 68
 
@@ -9751,12 +9750,6 @@ Cressier, Le Landeron
 Les Ponts-de-Martel
 Auvernier
 La Brévine
-La Brévine
-Val-de-Travers
-Val-de-Travers
-Val-de-Travers
-Gorgier, Montalchez, Saint-AubinSauges
-Les Verrières
 
 451.37
 
@@ -9768,6 +9761,19 @@ Lokalität
 
 Gemeinde(n)
 
+2627
+2655
+2685
+2697
+2699
+
+Chez Blaiset
+Les Prises
+Les Replans
+Prise Milord
+Creux du Van
+
+2703
 2724
 2760
 2763
@@ -9783,6 +9789,7 @@ Gemeinde(n)
 2818
 2819
 
+Pât. de Meudon
 Les Charrières
 Noirvaux
 Mét. de Dombresson
@@ -9822,7 +9829,6 @@ Mont Racine
 2911
 2915
 2945
-2957
 
 Les Rièdes
 La Goulette
@@ -9848,8 +9854,13 @@ Les Replans
 La Benette
 Les Côtes
 Mont Dar
-Les Charbonnières
 
+La Brévine
+Val-de-Travers
+Val-de-Travers
+Val-de-Travers
+Gorgier, Montalchez, Saint-AubinSauges
+Les Verrières
 Saint-Aubin-Sauges
 La Côte-aux-Fées
 Villiers
@@ -9889,25 +9900,13 @@ Val-de-Travers
 Gorgier
 Les Verrières
 Les Hauts-Geneveys
-Val-de-Travers
-
-Kanton Genf
-953
-954
-955
-
-Sur la Tourne
-Les Granges
-Missezon
-
-Dardagny
-Dardagny
-Dardagny
 69
 
 451.37
 
 Nr.
+
+2957
 
 Natur- und Heimatschutz
 
@@ -9915,6 +9914,14 @@ Lokalität
 
 Gemeinde(n)
 
+Les Charbonnières
+
+Val-de-Travers
+
+Kanton Genf
+953
+954
+955
 956
 957
 958
@@ -9935,6 +9942,9 @@ Gemeinde(n)
 982
 983
 
+Sur la Tourne
+Les Granges
+Missezon
 Le Moulin
 Malval
 Les Îles
@@ -9955,6 +9965,9 @@ Brequanne
 Courtille
 Bois de la Pesse
 
+Dardagny
+Dardagny
+Dardagny
 Vernier
 Dardagny
 Dardagny, Russin
@@ -9975,6 +9988,7 @@ Chancy
 Dardagny
 Aire-la-Ville
 
+Kanton Jura
 3002
 3005
 3006
@@ -9993,12 +10007,7 @@ Aire-la-Ville
 3033
 3034
 3035
-3037
-3041
-3042
-3046
-3048
-3049
+70
 
 Beurnevésin
 Hallen
@@ -10018,16 +10027,6 @@ Grangiéron
 Deuxième Vorbourg
 Montgremay
 La Combe
-Haut de la Côte
-Roc de l’Autel
-Combe Chavat Dessus
-Le Moulin
-Esserts de la Côte
-Cras de la Combe
-
-Kanton Jura
-
-70
 
 Beurnevésin
 Ederswiler
@@ -10047,12 +10046,6 @@ La Baroche
 Delémont
 La Baroche
 La Baroche
-Boécourt
-Clos du Doubs
-Clos du Doubs
-Boécourt
-Clos du Doubs
-Vicques
 
 451.37
 
@@ -10060,6 +10053,12 @@ Trockenwiesenverordnung
 
 Nr.
 
+3037
+3041
+3042
+3046
+3048
+3049
 3050
 3051
 3053
@@ -10100,6 +10099,12 @@ Lokalität
 
 Gemeinde(n)
 
+Haut de la Côte
+Roc de l’Autel
+Combe Chavat Dessus
+Le Moulin
+Esserts de la Côte
+Cras de la Combe
 Beuseraine
 Paquoille
 L’Ordon
@@ -10136,6 +10141,12 @@ Fin de la Madeleine
 Paquoille
 Hint. Rohrberg
 
+Boécourt
+Clos du Doubs
+Clos du Doubs
+Boécourt
+Clos du Doubs
+Vicques
 Montsevelier
 Clos du Doubs
 Boécourt
@@ -10178,7 +10189,7 @@ Courroux
 
 Natur- und Heimatschutz
 
-Anhang 2
+Anhang 212
 (Art. 19 Abs. 1)
 
 Liste der nicht definitiv bereinigten Trockenwiesen
@@ -10187,7 +10198,7 @@ Nr.
 
 Lokalität
 
-Gemeinde(n)12
+Gemeinde(n)13
 
 Kanton Zürich
 Keine Objekte
@@ -10262,9 +10273,11 @@ Kanton Schwyz
 Keine Objekte
 
 12
+13
 
 72
 
+Bereinigt gemäss Ziff. I der V vom 9. Dez. 2011, in Kraft seit 1. Febr. 2012 (AS 2012 3).
 Amtliches Gemeindeverzeichnis der Schweiz, Januar 2009
 
 451.37
@@ -10562,13 +10575,13 @@ Kanton Wallis
 7183
 7187
 7197
-7201
 7206
 7207
 7211
 7213
 7230
 7234
+7236
 
 St-Martin
 Fontany
@@ -10592,13 +10605,13 @@ Zermatt
 Eggen
 Halte
 Sattel
-Blatte
 Bärde
 Comogne
 Ober Rotafen
 Bodma
 Les Evouettes
 Lens
+Guferachra
 
 Saint-Martin
 Vernamiège
@@ -10622,20 +10635,19 @@ Zermatt
 Zermatt
 Mörel-Filet, Riederalp
 Bitsch
-Mollens, Salgesch
 Varen
 Randogne
 Erschmatt, Guttet-Feschel, Leuk
 Mund
 Arbaz
 Lens
+Zeneggen
 75
 
 451.37
 
 Nr.
 
-7236
 7249
 7263
 7271
@@ -10662,7 +10674,6 @@ Nr.
 7427
 7436
 7444
-7445
 7455
 7472
 7474
@@ -10681,6 +10692,8 @@ Nr.
 7566
 7569
 7576
+7578
+7586
 76
 
 Natur- und Heimatschutz
@@ -10689,7 +10702,6 @@ Lokalität
 
 Gemeinde(n)
 
-Guferachra
 Wasserschloss
 Windstadel
 Clèbes
@@ -10716,7 +10728,6 @@ Les Maretses
 La Tour
 Glarey
 Nan
-Aminona
 Loaye
 La Lui Dessous
 Bulle
@@ -10735,8 +10746,9 @@ Soussillon
 Le Sadillon
 Liddes
 Miex
+Buitonnaz
+Gillou
 
-Zeneggen
 Stalden
 Staldenried
 Nendaz
@@ -10763,7 +10775,6 @@ Savièse
 Conthey
 Savièse
 Chermignon, Lens
-Mollens
 Chermignon, Montana
 Conthey
 Isérables
@@ -10782,6 +10793,8 @@ Anniviers
 Dorénaz
 Liddes
 Vouvry
+Fully
+Anniviers
 
 451.37
 
@@ -10789,8 +10802,6 @@ Trockenwiesenverordnung
 
 Nr.
 
-7578
-7586
 7587
 7588
 7607
@@ -10802,8 +10813,6 @@ Lokalität
 
 Gemeinde(n)
 
-Buitonnaz
-Gillou
 Chiboz d’en Bas
 Charrat Vison
 La Combaz
@@ -10811,8 +10820,6 @@ Torgon
 Le Pichiou
 Oberdorf
 
-Fully
-Anniviers
 Fully
 Charrat
 Anniviers
