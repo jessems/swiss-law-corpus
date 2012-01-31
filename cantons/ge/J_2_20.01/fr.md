@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/172142/fr"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/172143/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -33,8 +33,10 @@ Le département de la solidarité et de l'emploi (ci-après : département) est 
 Art. 3 Autorité cantonale compétente et office régional de placement
 1 L'office cantonal de l'emploi (ci-après : l'office) est l'autorité cantonale compétente au sens de la loi fédérale et de la loi cantonale. Il est désigné en qualité d'office régional de
 placement au sens de l'article 85b de la loi fédérale.
-2 Les compétences des caisses de chômage, définies aux articles 77 à 82a de la loi fédérale et en particulier de la caisse cantonale genevoise de chômage instituée par l'article 52 de
-la loi cantonale, sont réservées.
+2 L'office peut confier certaines tâches relatives à un type de public spécifique à l'Hospice général ou à un service de celui-ci fonctionnant comme office régional de placement au sens
+de l'article 85b de la loi fédérale.(6)
+3 Les compétences des caisses de chômage, définies aux articles 77 à 82a de la loi fédérale et en particulier de la caisse cantonale genevoise de chômage instituée par l'article 52 de
+la loi cantonale, sont réservées.(6)
 Art. 4 Coopérative de cautionnement
 La coopérative romande de cautionnement pour les petites et moyennes entreprisesest la coopérative de cautionnement compétente pour le canton de Genève, désignée à l'article 71b,
 alinéa 2, de la loi fédérale.
@@ -88,9 +90,9 @@ apporter la preuve qu'il a été empêché d'agir en temps utile pour une cause 
 compétente, sans préjudice des droits de l'assuré.
 Art. 15 Médecins-conseils et visiteur
 L'autorité compétente dispose de la collaboration des médecins-conseils de l'office, ainsi que d'un visiteur de malades.
+
 Art. 16 Examen médical
 1 L'autorité compétente peut ordonner un examen médical du requérant par un médecin-conseil. Dans la règle, un examen est ordonné après trois mois de versement de prestations
-
 cantonales.
 2 Dans les deux jours qui suivent l'examen médical, le médecin-conseil rend ses conclusions sur la capacité de travail ou avise le cas échéant l'autorité compétente du défaut de
 l'assuré.
@@ -170,9 +172,9 @@ Art. 32 Prolongation
 La poursuite du programme initié pendant l'indemnisation fédérale s'effectue sur la base du contrat de travail de droit privé établi aux conditions des articles 39 et suivants de la loi
 cantonale.
 Art. 33 Cumul des suspensions
+
 Les jours de suspension du droit à l'indemnité visés à l'article 44, lettre c, de la loi cantonale sont comptés de manière cumulative.
 Art. 34 Durée et fin du contrat de travail
-
 1 La durée du contrat de travail est équivalente à celle du programme cantonal d'emploi et de formation telle que définie à l'article 45 de la loi cantonale.
 2 La résiliation pour justes motifs, en vertu de l'article 337 du code des obligations, est réservée.
 3 L'office libère de ses obligations découlant du contrat de travail, dans les meilleurs délais, le chômeur qui a retrouvé un emploi fixe.
@@ -250,9 +252,9 @@ alinéa 1, de la loi fédérale.
 allocations aux conditions prévues par la législation cantonale aux chômeurs qui ne satisfont pas, ou plus, aux conditions de la loi fédérale.(1)
 
 Titre V Dispositions finales et transitoires
+
 Art. 49 Clause abrogatoire
 Le règlement d'exécution de la loi en matière de chômage, du 3 décembre 1984, est abrogé.
-
 Art. 50 Approbation du Conseil fédéral
 Les dispositions d'application de la loi fédérale contenues dans le présent règlement sont soumises à l'approbation du Conseil fédéral.
 Art. 51 Entrée en vigueur
@@ -279,12 +281,14 @@ Entrée en vigueur
 04.02.2009
 24.11.2010
 27.07.2011
+25.01.2012
 
 01.01.2009
 01.01.2009
 12.02.2009
 01.01.2011
 01.01.2012
+01.02.2012
 
 Modifications :
 1. n.t. : 48/2, 48/3
@@ -292,3 +296,4 @@ Modifications :
 3. n. : 44A
 4. n.t. : 43/1
 5. n.t. : 6; a. : 1/b (d. : 1/c >> 1/b), 7
+6. n. : (d. : 3/2 >> 3/3) 3/2
