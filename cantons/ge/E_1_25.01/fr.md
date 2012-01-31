@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 25.01"
 title: "Règlement d’application de la loi sur l’avance et le recouvrement des pensions alimentaires"
 lang: "fr"
-version: "2011-09-29"
-source: "https://www.lexfind.ch/tolv/175321/fr"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/175322/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31409"
 format: "pdf"
 ---
@@ -48,7 +48,9 @@ montant de 673 F par mois fixé à l'article 4, alinéa 1, soit au maximum 8 076
 revenu annuel déterminant, à concurrence du montant de 833 F par mois fixé à l'article 4, alinéa 2, soit au maximum 9 996 F par an.
 4 A la demande du service, le bénéficiaire fournit toutes les pièces nécessaires à l'établissement de sa situation financière.
 Art. 7 Récupération
-Le service entreprend les démarches en vue de récupérer les pensions dès qu’il a versé la première avance.
+1 Le service entreprend les démarches en vue de récupérer les pensions dès qu’il a versé la première avance.
+2 Les montants versés par l'Hospice général ou le service des prestations complémentaires en application de l'article 4A, alinéa 4, du règlement d'exécution de la loi sur l'insertion et
+l'aide sociale individuelle, du 25 juillet 2007, ne constituent pas des avances au sens de l'article 5 de la loi. L'article 10, alinéa 3, de la loi ne s'applique pas.(12)
 Art. 8 Remboursement des frais
 Les frais de poursuite, y compris ceux de la procédure en mainlevée, sont avancés par le service. En cas d’insolvabilité du débiteur, ces frais ne peuvent être mis à la charge du
 bénéficiaire.
@@ -116,6 +118,7 @@ Entrée en vigueur
 01.12.2008
 07.09.2009
 21.09.2011
+25.01.2012
 
 01.01.1988
 01.01.1989
@@ -128,6 +131,7 @@ Entrée en vigueur
 01.01.2009
 15.09.2009
 29.09.2011
+01.02.2012
 
 Modifications :
 1. n.t. : 4/1, 5/1-2
@@ -141,3 +145,4 @@ Modifications :
 9. n.t. : 4, 5, 5A, 6
 10. n. : 8A
 11. n.t. : 6
+12. n. : 7/2
