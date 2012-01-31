@@ -5,23 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/759"
 title: "Verordnung des VBS vom 9. Dezember 2003 über die Funktionen, die Grade und den Sold im Zivilschutz (FGSV)"
 short: "FGSV"
 lang: "de"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/759/20040101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-759-20040101-de-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/759/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-759-20120201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
+Verordnung des VBS
 über die Funktionen, die Grade und den Sold
 im Zivilschutz
 
 520.112
 
-(FGSV)
-vom 9. Dezember 2003 (Stand am 30. Dezember 2003)
+(FGSV)1
+vom 9. Dezember 2003 (Stand am 1. Februar 2012)
 
-Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport,
-gestützt auf Artikel 4 Absatz 2 der Verordnung vom 5. Dezember 20031 über den
-Zivilschutz (Zivilschutzverordnung, ZSV),
+Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+(VBS),2
+gestützt auf Artikel 4 Absatz 2 der Zivilschutzverordnung
+vom 5. Dezember 20033 (ZSV),
 verordnet:
 Art. 1
 
@@ -68,18 +69,14 @@ Rechnungs- und Haushaltführer/in
 
 Fourier
 
-Gruppenführer/in Telematik
-Gruppenführer/in Betreuung
-Gruppenführer/in Sanität
-Gruppenführer/in Unterstützung
-Küchenchef/in
-
-Korporal (Beförderung zum
-Wachtmeister gemäss Absatz 4
-möglich)
-
 AS 2003 5161
 1
+Fassung gemäss Ziff. I der V des VBS vom 13. Jan. 2012, in Kraft seit 1. Febr. 2012
+(AS 2012 449).
+2
+Fassung gemäss Ziff. I der V des VBS vom 13. Jan. 2012, in Kraft seit 1. Febr. 2012
+(AS 2012 449).
+3
 SR 520.11
 
 1
@@ -92,22 +89,36 @@ Funktionen
 
 Grade
 
+Gruppenführer/in Telematik
+Gruppenführer/in Betreuung
+Gruppenführer/in Sanität
+Gruppenführer/in Unterstützung
+Küchenchef/in
+
+Korporal (Beförderung zum
+Wachtmeister gemäss Absatz 4
+möglich)
+
 Zentralist/in (Spezialist/in)
 Polycom-Dispatcher/in (Spezialist/in)
 A-Spürer/in (Spezialist/in)
 Sachkundige/r Strahlenschutz (Spezialist/in)
 Psychologische/r Nothelfer/in (Spezialist/in)
 Sanitäter/in (Spezialist/in)
-Anlagewart/in (Spezialist/in)
-Materialwart/in (Spezialist/in)
+Fahrer/in (Spezialist/in)
 Kulturgüterschutz-Spezialist/in (Spezialist/in)
 Stabsassistent/in
 Betreuer/in
 Pionier/in
+Anlagewart/in
+Materialwart/in
+Koch/Köchin
 
 Zivilschutzsoldat
 (Beförderung zum Gefreiten
-gemäss Absatz 4 möglich)
+gemäss Abs. 4 möglich)
+
+4
 
 3 Die Kantone legen die Grade für die Zivilschutz-Kommandanten und -Komman-
 
@@ -129,12 +140,15 @@ Kader, Spezialisten und Spezialistinnen
 einer neuen Funktion notwendig ist, befördert werden.
 3 Spezialist oder Spezialistin ist, wer eine Zusatzausbildung gemäss Artikel 33 des
 
-Bundesgesetzes vom 4. Oktober 20022 über den Bevölkerungsschutz und den Zivilschutz absolviert hat.
+Bundesgesetzes vom 4. Oktober 20025 über den Bevölkerungsschutz und den Zivilschutz absolviert hat.
+
+4
+5
 
 2
 
-2
-
+Bereinigt gemäss Ziff. I der V des VBS vom 13. Jan. 2012, in Kraft seit 1. Febr. 2012
+(AS 2012 449). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 SR 520.1
 
 520.112
@@ -195,6 +209,15 @@ Schlussbestimmungen
 
 nung im Rahmen ihrer Zuständigkeiten.
 2 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
+
+Übergangsbestimmung zur Änderung vom 13. Januar 20126
+Schutzdienstleistende, die bis 31. Dezember 2011 einer Grundfunktion zugeteilt
+wurden, können bis 31. Dezember 2012 eine Zusatzausbildung zum Anlagewart
+oder zur Anlagewartin mit Spezialistenstatus oder zum Materialwart oder zur Materialwartin mit Spezialistenstatus absolvieren.
+
+6
+
+AS 2012 449
 
 3
 
