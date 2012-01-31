@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/44438/rm"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/44442/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -58,7 +58,7 @@ fr.
 2) DG 546.250
 3) versiun tenor CR dals 14 da december 2010; entrà en vigur il 1. da schaner 2011
 
-1-1-2011
+1-2-2012
 
 1
 
@@ -129,7 +129,8 @@ uffants minorens
 fr.
 2 000.–
 maximalmain per famiglia
-fr. 10 000.–
+fr.
+10 000.–
 2
 Il mobigliar ed ils effects persunals na ston betg vegnir integrads en la
 calculaziun da la facultad.
@@ -153,7 +154,7 @@ attribuida u renconuschida da la vischnanca cumpetenta:
 
 2
 
-1-1-2011
+1-2-2012
 
 Disposiziuns executivas tar la lescha chantunala da sustegn
 
@@ -198,12 +199,27 @@ Las premias d'assicuranzas supplementaras ston per regla vegnir Assicuranzas
 resguardadas mo fin al proxim termin da desditga pussaivel. En quest supplementaras
 connex sto vegnir deducida ina resalva persunala da fin 30 francs per
 mais.
+Art. 9a 2)
+A tgi ch'è proprietari, posseda u fa regularmain diever d'in vehichel a Vehichel a motor
+motor, ma n'è betg dependent da quest vehichel per motivs professiunals u
+per motivs da sanadad, vegnan ils custs da gestiun ed – en cas da
+proprietad – la valur da facultad mess a quint en il preventiv.
 Art. 10
 1
 Per calcular il dretg da sustegn da giuvenils e da persunas giuvnas Giuvenils e pergiuvnas
 creschidas fin il 25avel onn da vegliadetgna èn decisivs las relaziuns sunas
 creschidas
 finanzialas dals geniturs ed ils bains necessaris per viver da la chasada
+1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+2) integraziun tenor CR dals 24 da schaner 2012; entrà en vigur il 1. da favrer 2012
+
+1-2-2012
+
+3
+
+546.270
+
+Disposiziuns executivas tar la lescha chantunala da sustegn
 dals geniturs. En la calculaziun dals bains necessaris per viver dals
 geniturs na ston vegnir integrads – cun excepziun dals cas menziunads en
 l'artitgel 2 litera g e h – nagins custs d'abitaziun separads per giuvenils e
@@ -212,15 +228,6 @@ per persunas giuvnas creschidas.
 Giuvenils e persunas giuvnas creschidas han in dretg da sustegn
 independent, sch'els èn maridads u sch'igl è per els insupportabel d'abitar
 en la chasada dals geniturs. Per calcular il dretg da sustegn da giuvenils e
-1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
-
-1-1-2011
-
-3
-
-546.270
-
-Disposiziuns executivas tar la lescha chantunala da sustegn
 da persunas giuvnas creschidas cun in dretg da sustegn independent, ston
 vegnir applitgads ils custs effectivs, maximalmain dentant las tariffas per
 ina chasada da duas persunas convertidas sin ina persuna singula.
@@ -238,12 +245,7 @@ Persunas cun ina
 dumonda d'asil
 refusada 4)
 
-Reducziun da
-prestaziuns da
-sustegn
-
 Art. 10a 1)
-1
 A persunas che sa chattan en ina procedura d'asil sco er a persunas
 admessas provisoricamain paja l'uffizi da fatgs da polizia e da dretg civil
 las prestaziuns da sustegn ch'èn necessarias. I vegn concedida maximalmain la pauschala d'agid social che la confederaziun paja als chantuns.
@@ -252,6 +254,8 @@ Persunas ch'èn admessas provisoricamain e che sa trategnan dapi passa
 7 onns en Svizra dapi lur entrada en Svizra, ston vegnir sustegnidas da la
 vischnanca cumpetenta tenor ils medems princips sco quels che la
 confederaziun applitgescha per requirentas e per requirents d'asil.
+1
+
 Art. 10b 3)
 1 5)
 A persunas, da las qualas la dumonda d'asil è vegnida refusada cun
@@ -264,12 +268,6 @@ persunal elementar.
 3
 Sur quai ora n'exista nagin dretg sin prestaziuns da sustegn tenor questas
 disposiziuns executivas.
-Art. 11
-Il basegn fundamental per l'existenza sto vegnir reducì da la vischnanca
-cumpetenta durant maximalmain dudesch mais, e quai per tschintg fin 15
-pertschient:
-a) 6)en cas da stentas d'integraziun insuffizientas, en spezial, sch'ina
-persuna n'è betg pronta da prestar ina lavur ch'è vegnida attribuida ad
 
 1) versiun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner 2008
 2) integraziun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner
@@ -280,27 +278,30 @@ persuna n'è betg pronta da prestar ina lavur ch'è vegnida attribuida ad
 2007
 4) versiun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner 2008
 5) versiun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner 2008
-6) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
 
 4
 
-1-1-2011
+1-2-2012
 
 Disposiziuns executivas tar la lescha chantunala da sustegn
 
-b)
-c)
-
 546.270
 
+Art. 11
+Il basegn fundamental per l'existenza sto vegnir reducì da la vischnanca Reducziun da
+da
+cumpetenta durant maximalmain dudesch mais, e quai per tschintg fin 15 prestaziuns
+sustegn
+pertschient:
+a) 1)en cas da stentas d'integraziun insuffizientas, en spezial, sch'ina
+persuna n'è betg pronta da prestar ina lavur ch'è vegnida attribuida ad
 ella da la vischnanca e che correspunda a sias capacitads fisicas e
 psichicas u sch'ella n'è betg pronta da sa participar ad in program
 d'occupaziun, d'engaschament u ad in program da scolaziun, da
 perfecziunament e da furmaziun supplementara ch'è vegnì ordinà da
 la vischnanca;
-en cas da greva violaziun da las obligaziuns;
-en cas d'abus da dretg.
-
+b) en cas da greva violaziun da las obligaziuns;
+c) en cas d'abus da dretg.
 Art. 12
 Ils servetschs socials èn obligads d'annunziar directamain a la vischnanca Obligaziun
 dals
@@ -314,6 +315,8 @@ Questas disposiziuns executivas entran en vigur il 1. da schaner 2006.
 2
 Ils cas da sustegn pendents ston vegnir liquidads tenor questas disposiziuns executivas a partir dal 1. da mars 2006.
 
-1-1-2011
+1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+
+1-2-2012
 
 5

@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/44438/de"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/44442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -37,8 +37,8 @@ h) Kosten für die Teilnahme an Integrationsmassnahmen.
 Art. 3 3)
 Grundbedarf
 Der Grundbedarf für den Lebensunterhalt beträgt bei
-Pauschale pro Monat
 Haushaltsgrösse
+Pauschale pro Monat
 1 Person
 Fr.
 977.–
@@ -77,8 +77,7 @@ Fr.
 274.–
 
 Art. 4
-1 1)
-Wird während der Unterstützung eine bezahlte Erwerbstätigkeit ausgeübt, aufgenommen oder der Umfang der Erwerbstätigkeit ausgeweitet, ist
+1)Wird während der Unterstützung eine bezahlte Erwerbstätigkeit ausgeübt, aufgenommen oder der Umfang der Erwerbstätigkeit ausgeweitet, ist
 das durch die Erwerbstätigkeit erzielte Einkommen nicht in folgendem
 Umfang anzurechnen:
 10% - 19%
@@ -106,12 +105,14 @@ Der Einkommensfreibetrag ist, nachdem die unterstützte Person an sich
 aus eigenen Mitteln für ihren Lebensunterhalt und den ihrer
 Familienangehörigen aufkommen kann, bei der Berechnung der
 Unterstützungsbedürftigkeit vom Erwerbseinkommen während sechs Monaten weiterhin in Abzug zu bringen.
+1
+
 Art. 5
 1
 Folgende Vermögensbeträge sind bei der Berechnung der Unterstützungsbedürftigkeit und der Bemessung der Unterstützung nicht anzurechnen:
-4 000.–
 Einzelpersonen
 Fr.
+4 000.–
 Ehepaare
 Fr.
 8 000.–
@@ -123,6 +124,7 @@ Fr. 10 000.–
 2
 Hausrat und persönliche Effekten sind nicht in die Berechnung des Vermögens einzubeziehen.
 Art. 6
+1
 Nicht erwerbstätigen Personen ist wie folgt eine Integrationszulage auszurichten:
 a) wenn sie an einem von der Gemeinde anerkannten Beschäftigungs-,
 Einsatz- oder Aus-, Fort- und Weiterbildungsprogramm teilnehmen
@@ -130,7 +132,6 @@ Einsatz- oder Aus-, Fort- und Weiterbildungsprogramm teilnehmen
 pro Woche;
 – 300 Franken monatlich bei einem Umfang von fünf Tagen pro
 Woche.
-1
 
 1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
 
@@ -177,17 +178,15 @@ nächsten Kündigungstermin, maximal jedoch während sechs Monaten, zu
 Art. 9
 Prämien von Zusatzversicherungen sind in der Regel nur bis zum nächst- Zusatzmöglichen Kündigungstermin zu berücksichtigen. Dabei ist ein Selbstbe- versicherungen
 halt bis zu 30 Franken pro Monat in Abzug zu bringen.
-Art. 10
-1
-Für die Berechnung des Unterstützungsanspruchs von Jugendlichen und Jugendliche und
-jungen Erwachsenen bis zum 25. Altersjahr sind die finanziellen Verhält- junge
-Erwachsene
-nisse der Eltern und der Lebensbedarf des elterlichen Haushaltes massgebend. In die Berechnung des Lebensbedarfs der Eltern sind mit Ausnahme
-der in Artikel 2 Litera g und h aufgeführten Fälle keine separaten Wohnkosten für Jugendliche und jugendliche Erwachsene einzubeziehen.
-2
-Jugendlichen und jungen Erwachsenen steht ein selbstständiger Unterstützungsanspruch zu, wenn sie verheiratet sind oder das Wohnen im
-elterlichen Haushalt unzumutbar ist. Für die Berechnung des Unterstüt1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
+Art. 9a 3)
+Wer ein Motorfahrzeug im Eigentum hat, besitzt oder regelmässig benutzt Motorfahrzeug
+und darauf nicht aus beruflichen oder gesundheitlichen Gründen
+angewiesen ist, dem werden die Betriebskosten und bei Eigentum der
+Vermögenswert im Budget angerechnet.
+
+1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
 2) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
+3) Einfügung gemäss RB vom 24. Januar 2012; am 1. Februar 2012 in Kraft getreten
 
 1.01.2011
 
@@ -195,13 +194,9 @@ elterlichen Haushalt unzumutbar ist. Für die Berechnung des Unterstüt1) Fassun
 
 546.270
 
-Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
-zungsanspruches von Jugendlichen und jungen Erwachsenen mit einem
-selbständigen Unterstützungsanspruch sind die effektiven Kosten, maximal aber die Ansätze für den Zweipersonenhaushalt umgerechnet auf die
-Einzelperson anzuwenden.
-3
-Die zuständige Gemeinde kann Leistungen der unterhaltspflichtigen Eltern und Verwandten, die sich weigern ihren Pflichten nachzukommen,
-bevorschussen.
+Jugendliche und
+junge
+Erwachsene
 
 Personen im
 Asylverfahren
@@ -212,9 +207,21 @@ Personen mit
 abgewiesenem
 Asylgesuch 4)
 
-Kürzung von
-Unterstützungsleistungen
+Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
 
+Art. 10
+1
+Für die Berechnung des Unterstützungsanspruchs von Jugendlichen und
+jungen Erwachsenen bis zum 25. Altersjahr sind die finanziellen Verhältnisse der Eltern und der Lebensbedarf des elterlichen Haushaltes massgebend. In die Berechnung des Lebensbedarfs der Eltern sind mit Ausnahme
+der in Artikel 2 Litera g und h aufgeführten Fälle keine separaten Wohnkosten für Jugendliche und jugendliche Erwachsene einzubeziehen.
+2
+Jugendlichen und jungen Erwachsenen steht ein selbstständiger Unterstützungsanspruch zu, wenn sie verheiratet sind oder das Wohnen im
+elterlichen Haushalt unzumutbar ist. Für die Berechnung des Unterstützungsanspruches von Jugendlichen und jungen Erwachsenen mit einem
+selbständigen Unterstützungsanspruch sind die effektiven Kosten, maximal aber die Ansätze für den Zweipersonenhaushalt umgerechnet auf die
+Einzelperson anzuwenden.
+3
+Die zuständige Gemeinde kann Leistungen der unterhaltspflichtigen Eltern und Verwandten, die sich weigern ihren Pflichten nachzukommen,
+bevorschussen.
 Art. 10a 1)
 Personen im Asylverfahren sowie vorläufig Aufgenommenen werden die
 notwendigen Unterstützungsleistungen durch das Amt für Polizeiwesen
@@ -233,13 +240,7 @@ Amt für Polizeiwesen und Zivilrecht lediglich minimale Nothilfe gemäss
 Artikel 12 der Bundesverfassung gewährt.
 2
 Die Nothilfe wird im Rahmen der vom Kanton bereit gestellten Nothilfestruktur ausgerichtet und beinhaltet Obdach, Nahrung, bei Bedarf medizinische Notfallversorgung und elementare persönliche Unterstützung.
-3
-Darüber hinaus besteht kein Anspruch auf Unterstützungsleistungen gemäss diesen Ausführungsbestimmungen.
-Art. 11
-Der Grundbedarf für den Lebensunterhalt ist von der zuständigen Gemeinde für die Dauer von maximal zwölf Monaten um fünf bis 15 Prozent
-zu kürzen:
-a) 6)bei ungenügenden Integrationsanstrengungen, insbesondere wenn
-eine Person nicht bereit ist, eine von der Gemeinde zugewiesene, ihren physischen und psychischen Fähigkeiten entsprechende Arbeit
+
 1) Fassung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft getreten
 2) Einfügung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft getre-
 
@@ -250,7 +251,6 @@ ten
 4) Fassung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft getreten
 
 5) Fassung gemäss RB vom 11. Dezember 2007; am 1. Januar 2008 in Kraft getreten
-6) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
 
 4
 
@@ -258,15 +258,20 @@ ten
 
 Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz
 
-b)
-c)
-
 546.270
 
-auszuführen oder an einem von der Gemeinde angeordneten Beschäftigungs-, Einsatz- oder Aus-, Fort- und Weiterbildungsprogramm teilzunehmen.
-bei grober Pflichtverletzung;
-bei Rechtsmissbrauch.
+Darüber hinaus besteht kein Anspruch auf Unterstützungsleistungen gemäss diesen Ausführungsbestimmungen.
+3
 
+Art. 11
+Der Grundbedarf für den Lebensunterhalt ist von der zuständigen Ge- Kürzung von
+meinde für die Dauer von maximal zwölf Monaten um fünf bis 15 Prozent Unterstützungsleistungen
+zu kürzen:
+a) 1)bei ungenügenden Integrationsanstrengungen, insbesondere wenn
+eine Person nicht bereit ist, eine von der Gemeinde zugewiesene, ihren physischen und psychischen Fähigkeiten entsprechende Arbeit
+auszuführen oder an einem von der Gemeinde angeordneten Beschäftigungs-, Einsatz- oder Aus-, Fort- und Weiterbildungsprogramm teilzunehmen.
+b) bei grober Pflichtverletzung;
+c) bei Rechtsmissbrauch.
 Art. 12
 Die Sozialdienste sind verpflichtet, Informationen, die zu einer Kürzung Meldepflicht der
 des Unterstützungsbeitrages von unterstützten Personen führen können, Sozialdienste
@@ -277,6 +282,8 @@ In-Kraft-Treten
 Diese Ausführungsbestimmungen treten am 1. Januar 2006 in Kraft.
 2
 Laufende Unterstützungsfälle sind ab 1. März 2006 nach diesen Ausführungsbestimmungen abzuwickeln.
+
+1) Fassung gemäss RB vom 12. Dezember 2006; am 1. Januar 2007 in Kraft getreten
 
 1.01.2011
 
