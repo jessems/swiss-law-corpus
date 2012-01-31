@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120101-de-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 1. Januar 2012)
+vom 16. Mai 2007 (Stand am 1. Februar 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -243,13 +243,13 @@ zuletzt geändert durch Durchführungsverordnung
 Fassung gemäss Ziff. I Abs. 1 der V des BVET vom 9. Nov. 2010 (AS 2010 5097).
 Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541), vom
 10. Dez. 2010 (AS 2010 6291), Ziff. I Abs. 1 der V des BVET vom 2. März 2011
-(AS 2011 947), Ziff. I der V des BVET vom 4. März 2011 (AS 2011 955), vom
-vom 25. Mai 2011 (AS 2011 2337), vom 3. Aug. 2011 (AS 2011 3729), vom
-15. Aug. 2011 (AS 2011 3803), vom 26. Sept. 2011 (AS 2011 4471), vom 7. Okt. 2011
-(AS 2011 4551), vom 17. Okt. 2011 (AS 2011 4595), vom 19. Okt. 2011 (AS 2011 4597),
-vom 25. Okt. 2011 (AS 2011 4775), vom 8. Nov. 2011 (AS 2011 4955), vom
-10. Nov. 2011 (AS 2011 5041), vom 21. Nov. 2011 (AS 2011 5479) und vom
-29. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2012 375).
+(AS 2011 947), Ziff. I der V des BVET vom 25. Mai 2011 (AS 2011 2337), vom
+3. Aug. 2011 (AS 2011 3729), vom 15. Aug. 2011 (AS 2011 3803), vom 26. Sept. 2011
+(AS 2011 4471), vom 7. Okt. 2011 (AS 2011 4551), vom 17. Okt. 2011 (AS 2011 4595),
+vom 19. Okt. 2011 (AS 2011 4597), vom 25. Okt. 2011 (AS 2011 4775), vom
+8. Nov. 2011 (AS 2011 4955), vom 10. Nov. 2011 (AS 2011 5041), vom 21. Nov. 2011
+(AS 2011 5479), vom 29. Dez. 2011 (AS 2012 375) und vom 16. Jan. 2012, in Kraft seit
+1. Febr. 2012 (AS 2012 461).
 
 916.443.106
 
@@ -305,8 +305,8 @@ von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
 und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
-zuletzt geändert durch Durchführungsverordnung
-(EU) Nr. 1132/2011, ABl. L 290 vom 9.11.2011, S. 1.
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 1380/2011, ABl. L 343 vom 23.12.2011, S. 25.
 Entscheidung 2009/494/EG der Kommission vom
 25. Juni 2009 über bestimmte Massnahmen zum Schutz vor
 der hoch pathogenen aviären Influenza des Subtyps H5N1 in
@@ -345,7 +345,8 @@ sind, ABl. L 315 vom 2.12.2009, S. 22.
 Durchführungsbeschluss 2011/630/EU der Kommission vom
 20. September 2011 über die Einfuhr von Rindersperma in die
 Europäische Union, Fassung gemäss ABl. L 247 vom
-24.9.2011, S. 32.
+24.9.2011, S. 32, berichtigt in ABl. L 345 vom 29.12.2011,
+S. 35.
 
 7. Schweinesperma
 
@@ -955,8 +956,8 @@ von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
 und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
 zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
-zuletzt geändert durch Durchführungsverordnung
-(EU) Nr. 1132/2011, ABl. L 290 vom 9.11.2011, S. 1.
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 1380/2011, ABl. L 343 vom 23.12.2011, S. 25.
 Entscheidung 2009/494/EG der Kommission vom
 25. Juni 2009 über bestimmte Massnahmen zum Schutz vor
 der hoch pathogenen aviären Influenza des Subtyps H5N1 in
