@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.113"
 title: "Verordnung über das Rechnungswesen und die übrige Führungsunterstützung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.113/versions/1244/show_as_json"
+version: "2012-02-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.113/versions/1348/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/800"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über das Rechnungswesen und die übrige Führungsunterstützung
 
 (VRF)
 
-Vom 29.06.2005 (Stand 01.01.2012)
+Vom 29.06.2005 (Stand 01.02.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 33 Abs. 2, 35, 36 Abs. 2 und 37 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005[^1], die §§ 18 Abs. 2, 22 Abs. 2 und 28 des Dekrets über die Rechnungslegung und Vermögensverwaltung (DRV) vom 11. Januar 2005[^2] sowie § 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^3],
+gestützt auf die §§ 33 Abs. 2, 35, 36 Abs. 2 und 37 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005[^1], die §§ 11 Abs. 5, 18 Abs. 2, 22 Abs. 2 und 28 des Dekrets über die Rechnungslegung und Vermögensverwaltung (DRV) vom 11. Januar 2005[^2] sowie § 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^3], \*
 
 beschliesst:
 
@@ -111,16 +111,47 @@ beschliesst:
 - a) es koordiniert die dezentrale Führung der Bestandes- und Verwaltungsrechnung und konsolidiert diese;
 - b) \* es unterstützt und berät das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle, die Departemente, die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz bei der Erfüllung ihrer im Zusammenhang mit dem Rechnungswesen stehenden Aufgaben;
 - c) \* es berät das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle, die Departemente, die Staatskanzlei sowie die beauftragte Person für Öffentlichkeit und Datenschutz in finanz- und betriebswirtschaftlichen Fragen;
-- d) es erstellt Handbücher zum Rechnungswesen und Finanzcontrolling;
+- d) \* es erlässt Handbücher zum Rechnungswesen und Finanzcontrolling und sorgt für deren Umsetzung;
 - e) es erstattet dem Regierungsrat periodisch Bericht über den Stand des Finanzhaushaltes;
-- f) es sorgt für die Pflege des Kontenplans und der Kontenstruktur;
-- g) es sorgt für die Überwachung des Zahlungsverkehrs.
+- f) \* es sorgt für die Pflege des Kontenplans;
+- g) \* es erlässt und pflegt die Kontierungsanleitung unter Mitwirkung des Büros des Grossen Rats, des Leitungsorgans der Gerichte, der Finanzkontrolle, der Departemente, der Staatskanzlei sowie der beauftragten Person für Öffentlichkeit und Datenschutz;
+- h) \* es sorgt für die Überwachung des Zahlungsverkehrs.
 
 ###### § 12 Departement Finanzen und Ressourcen; Verfügung über Post- und Bankkonten
 
 <sup>1</sup> Das Departement Finanzen und Ressourcen verfügt über die Post- und Bankkonten der Bestandesrechnung. Die Eröffnung eines solchen Kontos erfolgt ausschliesslich durch das Departement Finanzen und Ressourcen.
 
 <sup>2</sup> Die Führung von Postcheck- oder Bankkonten ausserhalb der Bestandesrechnung bedarf der Zustimmung des Departements Finanzen und Ressourcen. Sie wird nur in zwingenden Fällen und bei klarer Regelung des Zwecks, der Verfügungsberechtigung und der Verantwortung gestattet.
+
+###### § 12a \* Aufgaben der zuständigen Steuerungsinstanzen
+
+<sup>1</sup> Die vom Büro des Grossen Rats, vom Leitungsorgan der Gerichte, von der Finanzkontrolle, von den Departementen, der Staatskanzlei sowie der beauftragten Person für Öffentlichkeit und Datenschutz bezeichneten Stellen sind für folgende Aufgaben verantwortlich:
+
+- a) Vorliegen von Globalkrediten;
+- b) Einhaltung der mit dem Budget beschlossenen Globalbudgets und Jahrestranchen von Globalkrediten;
+- c) Einhaltung der submissionsrechtlichen Vorgaben;
+- d) vorschriftgemässe Kontierung;
+- e) inhaltlich korrekte Buchungstexte;
+- f) Erteilung der Visen für die materielle und formelle Prüfung sowie für die Anweisung;
+- g) Auslösung der Verbuchung und der Bezahlung respektive der Verrechnung.
+
+<sup>2</sup> Die bezeichneten Stellen sind dem Departement Finanzen und Ressourcen und der Finanzkontrolle anzuzeigen.
+
+###### § 12b \* Anweisungsvorgang
+
+<sup>1</sup> Eine Anweisung stellt den Auftrag zur Zahlung oder Verrechnung zu Lasten oder zu Gunsten eines Kontos der Verwaltungsrechnung oder Bestandesrechnung dar.
+
+<sup>2</sup> Mit dem Visum für die materielle Prüfung wird die Richtigkeit der Zahlung bezüglich der erbrachten Leistung, die Übereinstimmung mit dem Auftrag (Offerte), der Abzug allfälliger Rabatte und Skonti bestätigt sowie die Kontierung und der Buchungstext bestimmt.
+
+<sup>3</sup> Mit dem Visum für die formelle Prüfung wird bestätigt, dass die Belege ordnungsgemäss erstellt und die für den Vollzug erforderlichen Angaben vollständig sind.
+
+<sup>4</sup> Mit dem Visum für die Anweisung wird bestätigt, dass die Prüfung der materiellen und formellen Richtigkeit durch die berechtigten Personen erfolgt ist.
+
+<sup>5</sup> Wer mit einer Anweisung begünstigt wird, ist nicht visumsberechtigt. Der Rechnungsbeleg ist von mindestens zwei Personen zu visieren.
+
+<sup>6</sup> Liegen alle drei Visen vor, hat die nach § 12a Abs. 1 lit. g bezeichnete Stelle die entsprechende Verbuchung und Bezahlung respektive Verrechnung auszulösen.
+
+<sup>7</sup> Das Büro des Grossen Rats, das Leitungsorgan der Gerichte, die Finanzkontrolle, die beauftragte Person für Öffentlichkeit und Datenschutz sowie die Departemente und die Staatskanzlei bestimmen die Anweisungsberechtigten.
 
 # 3. Controlling
 
@@ -249,7 +280,7 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. September 2005 in Kraft.
 
-<sup>2</sup> Die Anhänge 1–3 werden durch Verweisung (§ 9 des Publikationsgesetzes) publiziert. Sie können bei der Staatskanzlei oder beim Departement Finanzen und Ressourcen eingesehen beziehungsweise bezogen werden.
+<sup>2</sup> Die Anhänge 1–3 werden durch Verweisung (§ 4 des Publikationsgesetzes)[^18] publiziert. Sie können bei der Staatskanzlei oder beim Departement Finanzen und Ressourcen eingesehen beziehungsweise bezogen werden.
 
 ###### § 25 Übergangsrecht betreffend MIS
 
@@ -271,9 +302,9 @@ Dr. Grünenfelder
 
 # Anhänge
 
-- [Anhang 1: Kontenrahmen für Bestandes- und Verwaltungsrechnung](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3216)
-- [Anhang 2: Liste der intern verrechneten Leistungen](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3217)
-- [Anhang 3: Bewertung der Leistungen für interne Verrechnungen](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3215)
+- [Anhang 1: Kontenrahmen für Bestandes- und Verwaltungsrechnung](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3629)
+- [Anhang 2: Liste der intern verrechneten Leistungen](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3630)
+- [Anhang 3: Bewertung der Leistungen für interne Verrechnungen](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3631)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -290,17 +321,31 @@ Dr. Grünenfelder
 | 03.11.2010 | 01.01.2011 | Anhang 2 | Inhalt geändert | 2010/5-24 |
 | 14.12.2011 | 01.01.2012 | Anhang 1 | Inhalt geändert | 2012/1-07 |
 | 14.12.2011 | 01.01.2012 | Anhang 2 | Inhalt geändert | 2012/1-07 |
+| 11.01.2012 | 01.02.2012 | Ingress | geändert | 2012/1-09 |
+| 11.01.2012 | 01.02.2012 | § 11 Abs. 1, lit. d) | geändert | 2012/1-09 |
+| 11.01.2012 | 01.02.2012 | § 11 Abs. 1, lit. f) | geändert | 2012/1-09 |
+| 11.01.2012 | 01.02.2012 | § 11 Abs. 1, lit. g) | geändert | 2012/1-09 |
+| 11.01.2012 | 01.02.2012 | § 11 Abs. 1, lit. h) | eingefügt | 2012/1-09 |
+| 11.01.2012 | 01.02.2012 | § 12a | eingefügt | 2012/1-09 |
+| 11.01.2012 | 01.02.2012 | § 12b | eingefügt | 2012/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 29.06.2005 | 01.09.2005 | Erstfassung | 2005 S. 326 |
+| Ingress | 11.01.2012 | 01.02.2012 | geändert | 2012/1-09 |
 | § 8 Abs. 1 | 14.11.2007 | 01.01.2008 | geändert | 2007 S. 528 |
 | § 10 Abs. 1 | 14.11.2007 | 01.01.2008 | geändert | 2007 S. 528 |
 | § 10 Abs. 2 | 14.11.2007 | 01.01.2008 | geändert | 2007 S. 528 |
 | § 11 Abs. 1, lit. b) | 14.11.2007 | 01.01.2008 | geändert | 2007 S. 528 |
 | § 11 Abs. 1, lit. c) | 14.11.2007 | 01.01.2008 | geändert | 2007 S. 528 |
+| § 11 Abs. 1, lit. d) | 11.01.2012 | 01.02.2012 | geändert | 2012/1-09 |
+| § 11 Abs. 1, lit. f) | 11.01.2012 | 01.02.2012 | geändert | 2012/1-09 |
+| § 11 Abs. 1, lit. g) | 11.01.2012 | 01.02.2012 | geändert | 2012/1-09 |
+| § 11 Abs. 1, lit. h) | 11.01.2012 | 01.02.2012 | eingefügt | 2012/1-09 |
+| § 12a | 11.01.2012 | 01.02.2012 | eingefügt | 2012/1-09 |
+| § 12b | 11.01.2012 | 01.02.2012 | eingefügt | 2012/1-09 |
 | § 15 Abs. 2 | 14.11.2007 | 01.01.2008 | geändert | 2007 S. 528 |
 | § 18 Abs. 1, lit. e) | 14.11.2007 | 01.01.2008 | eingefügt | 2007 S. 528 |
 | Anhang 1 | 14.12.2011 | 01.01.2012 | Inhalt geändert | 2012/1-07 |
@@ -324,3 +369,4 @@ Dr. Grünenfelder
 [^15]: AGS 2004 S. 57 (SAR 331.211)
 [^16]: AGS 1996 S. 136; 2004 S. 322 (SAR 301.311)
 [^17]: AGS 2000 S. 256; 2001 S. 37; 2002 S. 82, 434; 2003 S. 377 (SAR 165.111)
+[^18]: Die Paragrafennummer wurde gemäss § 12 des Publikationsgesetzes vom 3. Mai 2011 (SAR 150.600) angepasst.
