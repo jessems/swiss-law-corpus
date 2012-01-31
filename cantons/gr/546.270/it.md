@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/44438/it"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/44442/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ fr.
 2) CSC 546.250
 3) Testo giusta DG del 14 dicembre 2010; entrato in vigore il 1° gennaio 2011
 
-1.1.2011
+1.1.2012
 
 1
 
@@ -147,7 +147,7 @@ riconosciuto dal comune competente
 
 2
 
-1.1.2011
+1.1.2012
 
 Disposizioni esecutive della legge cantonale sull'assistenza
 
@@ -182,28 +182,33 @@ Art. 9
 I premi di assicurazioni complementari devono di regola essere conside- Assicurazioni
 rati soltanto fino al prossimo termine di disdetta possibile. Deve essere de- complementari
 dotta una franchigia fino a 30 franchi al mese.
+Art. 9a 2)
+A chi possiede, detiene o usa regolarmente un veicolo a motore di cui non Veicolo a motore
+ha bisogno per motivi professionali o di salute vengono computati nel
+budget i costi d'esercizio e, in caso di possesso, il valore patrimoniale.
 Art. 10
 1
 Per il calcolo del diritto all'assistenza di adolescenti e giovani adulti fino Adolescenti e
 al 25° anno di età sono determinanti le condizioni finanziarie dei genitori giovani adulti
 e il minimo vitale del nucleo familiare. Nel calcolo del minimo vitale dei
 genitori non devono essere considerate, ad eccezione dei casi indicati
-nell'articolo 2 lettere g e h, spese di alloggio separate per adolescenti e
-giovani adulti.
-2
-Gli adolescenti e i giovani adulti hanno un proprio diritto all'assistenza
-se sono sposati o se non si può pretendere che vivano con i genitori. Per il
-calcolo del diritto all'assistenza di adolescenti e giovani adulti con un proprio diritto all'assistenza devono essere considerate le spese effettive, al
 
 1) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+2) Introduzione giusta DG del 24 gennaio 2012; entrata in vigore il 1° febbraio 2012
 
-1.1.2011
+1.1.2012
 
 3
 
 546.270
 
 Disposizioni esecutive della legge cantonale sull'assistenza
+nell'articolo 2 lettere g e h, spese di alloggio separate per adolescenti e
+giovani adulti.
+2
+Gli adolescenti e i giovani adulti hanno un proprio diritto all'assistenza
+se sono sposati o se non si può pretendere che vivano con i genitori. Per il
+calcolo del diritto all'assistenza di adolescenti e giovani adulti con un proprio diritto all'assistenza devono essere considerate le spese effettive, al
 massimo però le quote per un nucleo familiare composto di due persone
 calcolate per una persona.
 3
@@ -220,10 +225,6 @@ provvisoriamente
 Persone la cui
 domanda d'asilo è
 stata respinta 4)
-
-Riduzione delle
-prestazioni
-assistenziali
 
 Art. 10a 1)
 1
@@ -247,34 +248,33 @@ messe a disposizione dal Cantone e comprende un tetto sotto cui vivere,
 cibo, assistenza medica d'emergenza e assistenza personale di base.
 3
 Oltre a ciò non esiste alcun diritto a prestazioni assistenziali conformemente alle presenti disposizioni esecutive.
-Art. 11
-Il forfait per il mantenimento deve essere ridotto dal comune competente
-dal 5 al 15 percento per la durata di al massimo dodici mesi:
-a) 6)in caso di sforzi di integrazione insufficienti, in particolare quando
-una persona non è disposta a svolgere un lavoro assegnato dal
-comune, corrispondente alle sue capacità fisiche e psichiche, o a
-partecipare a un programma occupazionale, di inserimento o di
-formazione, di formazione continua e di perfezionamento professionale ordinato dal comune;
+
 1) Testo giusta DG dell'11 dic. 2007; entrato in vigore il 1° gen. 2008
 2) Introduzione giusta DG dell'11 dic. 2007; entrata in vigore il 1° gen. 2008
 3) Introduzione giusta DG del 12 dic. 2006; entrata in vigore il 1° gen. 2007
 4) Testo giusta DG dell'11 dic. 2007; entrato in vigore il 1° gen. 2008
 5) Testo giusta DG dell'11 dic. 2007; entrato in vigore il 1° gen. 2008
-6) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
 
 4
 
-1.1.2011
+1.1.2012
 
 Disposizioni esecutive della legge cantonale sull'assistenza
-b)
-c)
 
 546.270
 
-in caso di inadempienza grave ai doveri personali;
-in caso di violazione della legge.
-
+Art. 11
+Il forfait per il mantenimento deve essere ridotto dal comune competente Riduzione delle
+prestazioni
+dal 5 al 15 percento per la durata di al massimo dodici mesi:
+assistenziali
+a) 1)in caso di sforzi di integrazione insufficienti, in particolare quando
+una persona non è disposta a svolgere un lavoro assegnato dal
+comune, corrispondente alle sue capacità fisiche e psichiche, o a
+partecipare a un programma occupazionale, di inserimento o di
+formazione, di formazione continua e di perfezionamento professionale ordinato dal comune;
+b) in caso di inadempienza grave ai doveri personali;
+c) in caso di violazione della legge.
 Art. 12
 I servizi sociali sono tenuti a notificare immediatamente al comune Obbligo di
 dei
@@ -288,6 +288,8 @@ Le presenti disposizioni esecutive entrano in vigore il 1° gennaio 2006. Entrat
 I casi di assistenza in corso devono essere gestiti dal 1° marzo 2006 in
 base alle presenti disposizioni esecutive.
 
-1.1.2011
+1) Testo giusta DG del 12 dic. 2006; entrato in vigore il 1° gen. 2007
+
+1.1.2012
 
 5
