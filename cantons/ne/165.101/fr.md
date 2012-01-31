@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "165.101"
 title: "Règlement d'exécution de la loi sur la profession d'avocat ou d'avocate"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/56374/fr"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/56377/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10609"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'exécution de la loi sur la profession d'avocat ou
 d'avocate (RLAv)
 
 Etat au
-1er janvier 2008
+er
+1 février 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la libre circulation des avocats (loi sur les avocats, LLCA),
@@ -65,7 +66,9 @@ décembre 19724).
 Les membres de l'autorité de surveillance reçoivent en outre les indemnités
 de subsistance prévues pour les titulaires de fonctions publiques.
 
-FO 2003 No 40
+o
+
+FO 2003 N 40
 1)
 RS 935.61
 2)
@@ -139,18 +142,21 @@ Places de stage
 auprès des
 magistrat-e-s
 
-Art. 8 Le greffier ou la greffière du Tribunal cantonal tient à jour et à la
-disposition des intéressé-e-s la liste des places de stage disponibles auprès
-des magistrat-e-s de l'ordre judiciaire.
+Art. 86) La secrétaire ou le secrétaire général des autorités judiciaires tient à
+jour et à la disposition des intéressés la liste des places de stage disponibles
+auprès des membres de la magistrature de l'ordre judiciaire.
 
 a) si les conditions de son octroi ne sont plus remplies;
 b) si le ou la stagiaire contrevient gravement aux règles professionnelles.
 
 5)
+6)
 
 2
 
 Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+er
+Teneur selon A du 18 janvier 2012 (FO 2012 N° 3) avec effet au 1 février 2012
 
 165.101
 Stage dans un
@@ -196,7 +202,7 @@ subsistance prévues pour les titulaires de fonctions publiques.
 Organisation
 a) sessions
 
-Art. 146) 1En principe, la commission organise les sessions d'examen en
+Art. 147) 1En principe, la commission organise les sessions d'examen en
 mars, juin, septembre et novembre.
 2
 
@@ -205,7 +211,7 @@ Elle en arrête les dates.
 b) formalités
 d'inscription
 
-Art. 157) 1Le candidat ou la candidate qui entend se présenter à l'examen en
+Art. 158) 1Le candidat ou la candidate qui entend se présenter à l'examen en
 fait la demande écrite deux mois au plus avant la fin de son stage au service
 en justifiant qu'il ou elle remplit les conditions légales.
 2
@@ -232,8 +238,8 @@ La commission peut limiter à dix le nombre de candidats et candidates admises �
 
 L'admission est alors opérée en fonction de l'ordre d'inscription.
 
-6)
 7)
+8)
 
 Teneur selon A du 23 août 2006 (FO 2006 N° 64)
 Teneur selon A du 23 août 2006 (FO 2006 N° 64) et A du 3 décembre 2007 (FO 2007 N° 92)
@@ -247,8 +253,8 @@ a) généralités
 b) épreuves
 écrites
 
-Art. 178) L'examen comporte trois épreuves écrites et une épreuve orale.
-Art. 189) 1L'examen comporte trois épreuves écrites, soit la rédaction d'un
+Art. 179) L'examen comporte trois épreuves écrites et une épreuve orale.
+Art. 1810) 1L'examen comporte trois épreuves écrites, soit la rédaction d'un
 acte de procédure, d'un recours et d'une consultation, dans tout domaine du
 droit mais en tous les cas un en droit privé et un en droit public ou pénal.
 2
@@ -269,7 +275,7 @@ Les épreuves se déroulent chacune sur une journée, selon un horaire fixé par
 la commission d'examen.
 c) épreuve orale
 
-Art. 1910) 1L'examen oral débute par une plaidoirie d’une durée maximale de
+Art. 1911) 1L'examen oral débute par une plaidoirie d’une durée maximale de
 15 minutes, prononcée devant la commission sur la base d'un dossier mis à
 disposition pendant deux heures.
 2
@@ -289,7 +295,7 @@ En cas d'échec à l'examen oral, la réussite des écrits demeure acquise.
 Attestations de
 participation
 
-Art. 2011) 1Le candidat ou la candidate doit obtenir, durant son stage, six
+Art. 2012) 1Le candidat ou la candidate doit obtenir, durant son stage, six
 attestations de participation, comme mandataire d’une partie ou comme
 assistant-e de son maître de stage, à une audience où il ou elle s'est exprimée ou pouvait être amené-e à le faire.
 2
@@ -312,20 +318,20 @@ déroulement de l'examen.
 
 Tricherie
 
-Art. 2312) Le candidat ou la candidate surpris-e à tricher est réputé-e avoir
+Art. 2313) Le candidat ou la candidate surpris-e à tricher est réputé-e avoir
 échoué à la session.
 
-8)
+9)
 
 Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-10)
 Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
 11)
 Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
 12)
 Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
-9)
+13)
+Teneur selon A du 3 décembre 2007 (FO 2007 N° 92)
+10)
 
 4
 
@@ -434,7 +440,6 @@ d) le cas échéant, d'une déclaration aux termes de laquelle il ressort qu'il 
 elle est employé-e d'une organisation reconnue d'utilité publique et qu'il ou
 elle entend limiter son activité à des mandats concernant exclusivement le
 but visé par cette organisation.
-
 2
 
 L'avocat-e peut être invité-e par le service à fournir d'autres renseignements
@@ -572,12 +577,12 @@ Commission
 Art. 43 La commission arrête sa composition, conformément à l'article 22
 LAv.
 
-7
-
-165.101
 Contenu de
 l'épreuve
 
+7
+
+165.101
 Art. 44 1La commission établit le contenu de l'épreuve en appliquant, par
 analogie, les articles 17, 18 et 19.
 2
@@ -603,7 +608,7 @@ de l'épreuve et l'intendance.
 Appréciation de
 l'épreuve
 
-Art. 4813) Les articles 18 et 19 sont applicables par analogie à l'appréciation
+Art. 4814) Les articles 18 et 19 sont applicables par analogie à l'appréciation
 de l'épreuve.
 
 Communication
@@ -654,7 +659,7 @@ a) convocation
 
 Art. 53 La commission convoque l'avocat-e à l'entretien.
 
-13)
+14)
 
 8
 
@@ -682,14 +687,9 @@ l'entretien
 
 Art. 57 L'entretien est suffisant ou insuffisant.
 
-Communication du Art. 58
+Communication du Art. 58 1A la fin de l'entretien, le président ou la présidente de la commission
 résultat
-
-1
-
-A la fin de l'entretien, le président ou la présidente de la commission
 communique à l'avocat-e par écrit le résultat de l'entretien.
-
 2
 
 Une attestation portant sur le résultat de l'entretien, signée du président ou de
@@ -702,7 +702,7 @@ CHAPITRE 9
 Assurance responsabilité civile
 Couverture exigée
 
-Art. 5914)
+Art. 5915)
 
 CHAPITRE 10
 Dispositions finales
@@ -711,9 +711,9 @@ droit antérieur
 
 Art. 60 Sont abrogés:
 a) le règlement d'exécution de la loi sur la profession d'avocat (RELAv), du 23
-décembre 199815);
+décembre 199816);
 b) l'arrêté d'exécution provisoire de la loi fédérale sur la libre circulation des
-avocats (loi sur les avocats; LLCA), du 8 juillet 200216).
+avocats (loi sur les avocats; LLCA), du 8 juillet 200217).
 
 Entrée en vigueur
 et publication
@@ -729,22 +729,23 @@ Le présent règlement entre en vigueur le 1er juin 2003.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition transitoire à la modification du 3 décembre 200717)
+Disposition transitoire à la modification du 3 décembre 200718)
 Le candidat ou la candidate qui, au moment de l’entrée en vigueur du présent
 arrêté, a commencé un stage peut, pour accéder à l’examen, présenter à son
 gré trois attestations de plaidoiries ou six attestations de participation. Il ou elle
 est au surplus tenu(e) de plaider devant la commission, conformément à
 l'article 19, alinéa 1, du présent arrêté.
 
-14)
+15)
 
 Abrogé par A du 3 décembre 2007 (FO 2007 N° 92)
-FO 1999 No 1
-16)
-Non publié
+o
+FO 1999 N 1
 17)
+Non publié
+18)
 FO 2007 N° 92
-15)
+16)
 
 9
 
@@ -758,21 +759,21 @@ CHAPITRE 1
 
 Organisation
 
-Département .........................................................................................
-Service ..................................................................................................
-Autorité de surveillance ........................................................................
+Département .......................................................................................
+Service ................................................................................................
+Autorité de surveillance .......................................................................
 
 CHAPITRE 2
 
 Stage
 
-Demande d'autorisation de stage .........................................................
-Retrait de l'autorisation de stage ..........................................................
-Début du stage .....................................................................................
-Interruption du stage .............................................................................
-Places de stage auprès des magistrat-e-s ...........................................
-Stage dans un service public: statut .....................................................
-Formation .............................................................................................
+Demande d'autorisation de stage ........................................................
+Retrait de l'autorisation de stage .........................................................
+Début du stage ....................................................................................
+Interruption du stage ...........................................................................
+Places de stage auprès des magistrat-e-s ..........................................
+Stage dans un service public: statut ....................................................
+Formation ............................................................................................
 
 CHAPITRE 3
 
@@ -793,13 +794,13 @@ CHAPITRE 3
 Inscriptions au rôle officiel du barreau
 neuchâtelois
 
-Requête ................................................................................................
+Requête ..............................................................................................
 Pièces justificatives:
 a) pour les titulaires d'un brevet d'avocat-e cantonal ...........................
 b) pour les avocat-e-s ressortissant-e-s d'un Etat membre de l'UE ou de
-l'AELE ..............................................................................................
-Décision ................................................................................................
-Inscription et publication .......................................................................
+l'AELE ............................................................................................
+Décision ..............................................................................................
+Inscription et publication ......................................................................
 10
 
 11
@@ -813,8 +814,8 @@ Inscription et publication .....................................................
 Liste des avocates et des avocats titulaires d'un
 brevet neuchâtelois
 
-Compétence .........................................................................................
-Inscription .............................................................................................
+Compétence .......................................................................................
+Inscription ...........................................................................................
 
 CHAPITRE 5
 
@@ -829,24 +830,24 @@ CHAPITRE 5
 Examen
 
 Commission d'examen
-a) convocation ......................................................................................
-b) secrétariat ........................................................................................
-c) indemnités .......................................................................................
-Organisation .........................................................................................
-a) sessions ...........................................................................................
-b) formalités d'inscription .....................................................................
-c) délai d'inscription .............................................................................
+a) convocation ....................................................................................
+b) secrétariat ......................................................................................
+c) indemnités ......................................................................................
+Organisation .......................................................................................
+a) sessions .........................................................................................
+b) formalités d'inscription ....................................................................
+c) délai d'inscription ............................................................................
 Forme de l'examen
-a) généralités .......................................................................................
-b) épreuves écrites ..............................................................................
-c) épreuve orale ...................................................................................
-Attestations de participation .................................................................
-Publicité ................................................................................................
-Directives ..............................................................................................
-Tricherie ................................................................................................
-Communication des résultats ...............................................................
-Péremption ...........................................................................................
-Intendance ............................................................................................
+a) généralités ......................................................................................
+b) épreuves écrites .............................................................................
+c) épreuve orale .................................................................................
+Attestations de participation ................................................................
+Publicité ..............................................................................................
+Directives ............................................................................................
+Tricherie ..............................................................................................
+Communication des résultats ..............................................................
+Péremption .........................................................................................
+Intendance ..........................................................................................
 
 CHAPITRE 4
 
@@ -861,19 +862,19 @@ CHAPITRE 4
 33
 
 165.101
-Consultation ..........................................................................................
+Consultation ........................................................................................
 
 CHAPITRE 6
 
 Inscription au tableau public des avocat-e-s des
 Etats membres de l'UE et de l'AELE
 
-Requête ................................................................................................
-Attestation .............................................................................................
-Compléments .......................................................................................
-Décision ................................................................................................
-Information ............................................................................................
-Publication ............................................................................................
+Requête ..............................................................................................
+Attestation ...........................................................................................
+Compléments ......................................................................................
+Décision ..............................................................................................
+Information ..........................................................................................
+Publication ..........................................................................................
 
 CHAPITRE 7
 
@@ -889,7 +890,7 @@ CHAPITRE 7
 
 Assurance responsabilité civile
 
-Abrogé ..................................................................................................
+Abrogé ................................................................................................
 
 CHAPITRE 10
 
@@ -906,16 +907,16 @@ CHAPITRE 10
 Entretien de vérification des compétences
 professionnelles
 
-Requête ................................................................................................
-Transmission ........................................................................................
-Commission ..........................................................................................
+Requête ..............................................................................................
+Transmission ......................................................................................
+Commission ........................................................................................
 Entretien
-a) convocation ......................................................................................
-b) contenu ............................................................................................
-Publicité ................................................................................................
-Modalités de l'épreuve et intendance ...................................................
-Appréciation de l'entretien ....................................................................
-Communication du résultat ...................................................................
+a) convocation ....................................................................................
+b) contenu ..........................................................................................
+Publicité ..............................................................................................
+Modalités de l'épreuve et intendance ..................................................
+Appréciation de l'entretien ...................................................................
+Communication du résultat ..................................................................
 
 CHAPITRE 9
 
@@ -928,15 +929,15 @@ CHAPITRE 9
 
 Epreuve d'aptitude
 
-Requête ................................................................................................
-Transmission ........................................................................................
-Commission ..........................................................................................
-Contenu de l'épreuve ...........................................................................
-Epreuve ................................................................................................
-Publicité ................................................................................................
-Modalités de l'épreuve et intendance ...................................................
-Appréciation de l'épreuve .....................................................................
-Communication des résultats ...............................................................
+Requête ..............................................................................................
+Transmission ......................................................................................
+Commission ........................................................................................
+Contenu de l'épreuve ..........................................................................
+Epreuve ..............................................................................................
+Publicité ..............................................................................................
+Modalités de l'épreuve et intendance ..................................................
+Appréciation de l'épreuve ....................................................................
+Communication des résultats ..............................................................
 
 CHAPITRE 8
 
@@ -946,8 +947,8 @@ CHAPITRE 8
 
 Dispositions finales
 
-Abrogation du droit antérieur ................................................................
-Entrée en vigueur et publication ...........................................................
+Abrogation du droit antérieur ...............................................................
+Entrée en vigueur et publication ..........................................................
 Disposition transitoire
 
 60
