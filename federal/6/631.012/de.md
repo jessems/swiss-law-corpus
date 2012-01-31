@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120101-de-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Januar 2012)
+vom 4. April 2007 (Stand am 1. Februar 2012)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -718,10 +718,10 @@ OZD vom 29. Juni 2010 (AS 2010 2961), Ziff. II der V des EFD vom 4. Aug. 2010 (A
 OZD vom 28. Okt. 2010 (AS 2010 5015), vom 26. Nov. 2010 (AS 2010 5831), der V des
 EFD vom 13. Dez. 2010 (AS 2010 6389), der V der OZD vom 29. Dez. 2010 (AS 2011
 111), vom 31. Jan. 2011 (AS 2011 489), vom 27. Mai 2011(AS 2011 2353), vom 27. Juli
-2011 (AS 2011 3717), der V des EFD vom 11. Aug. 2011 (AS 2011 3895), der V der
-OZD vom 28. Sept. 2011 (AS 2011 4501), der V des EFD vom 26. Okt. 2011 (AS 2011
-5017), vom 28. Nov. 2011 (AS 2011 5917), der V der OZD vom 28. Nov. 2011 (AS 2011
-5921) und vom 21. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2012 349).
+2011 (AS 2011 3717), der V des EFD vom 11. Aug. 2011 (AS 2011 3895), der V des
+EFD vom 26. Okt. 2011 (AS 2011 5017), vom 28. Nov. 2011 (AS 2011 5917), der V der
+OZD vom 28. Nov. 2011 (AS 2011 5921), vom 21. Dez. 2011 (AS 2012 349) und vom
+30. Jan. 2012, in Kraft seit 1. Febr. 2012 (AS 2012 701).
 SR 632.10 Anhang
 
 631.012
@@ -768,7 +768,6 @@ Länge von weniger als 20 cm
 0404.
 Molke in Pulverform, demineralisiert
 10 00
-
 0405.
 0407.
 
@@ -780,6 +779,10 @@ Ziegenbutter
 Bruteier
 
 Verwendung
+
+Zollansatz
+Fr. je 100 kg
+brutto
 
 zur Herstellung von
 Tierfutter für andere
@@ -795,13 +798,7 @@ Hausgeflügel)
 zur Herstellung von
 Gelatine
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 ––.10
-
-—.10
 
 zur Herstellung von
 Tierfutter für andere
@@ -839,6 +836,8 @@ Produkten
 zur Mastkükenproduktion
 
 50.—
+
+—.10
 
 —.10
 
@@ -997,8 +996,7 @@ Hartweizen
 19 29 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflichtung
-verwendet werden.
+und gemäss Verwendungsverpflichtung verwendet werden.
 1001.
 Hartweizen
 19 29
@@ -1007,22 +1005,19 @@ Hartweizen
 19 29 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflichtung
-verwendet werden.
+und gemäss Verwendungsverpflichtung verwendet werden.
 1001.
 Hartweizen
 19 29 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflichtung
-verwendet werden.
+und gemäss Verwendungsverpflichtung verwendet werden.
 1001.
 Hartweizen
 19 39 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflichtung
-verwendet werden.
+und gemäss Verwendungsverpflichtung verwendet werden.
 
 Verwendung
 
@@ -1208,8 +1203,8 @@ frei
 2.50
 frei
 4.––
-4.50
-4.50
+4.––
+4.––
 
 631.012
 
@@ -1308,8 +1303,8 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-5.––
-4.50
+4.––
+4.––
 20.—
 20.—
 20.—
@@ -1504,11 +1499,11 @@ Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
 zur Herstellung von
 Nahrungsmitteln mit
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
 Futtermittelanfall
 zur menschlichen
 Ernährung ohne
@@ -1536,8 +1531,8 @@ Futtermittelanfall
 40.—
 10.—
 1.—
+9.––
 10.—
-10.20
 10.—
 10.—
 26.13
@@ -1643,13 +1638,16 @@ Zwecken
 zu technischen
 Zwecken
 zur Ölgewinnung und
-industriellen Herstellung von Produkten der
+industriellen Herstellung
+von Produkten der
 Tarifnummer 2103.9000
 zur Ölgewinnung und
-industriellen Herstellung von Produkten der
+industriellen Herstellung
+von Produkten der
 Tarifnummer 2103.9000
 zur Ölgewinnung und
-industriellen Herstellung von Produkten der
+industriellen Herstellung
+von Produkten der
 Tarifnummer 2103.9000
 
 Zollansatz
@@ -2780,6 +2778,7 @@ Glukose, fest, chemisch rein oder nicht
 1702.
 Glukosesirup
 30 48
+
 1904.
 
 Getreidekörner, gebrochen und
@@ -2862,11 +2861,13 @@ und zum Abfüllen in
 luftdicht verschlossene
 Behältnisse von nicht
 mehr als 5 kg sowie zur
-industriellen Herstellung von Tomatenpulver
+industriellen Herstellung
+von Tomatenpulver
+
+3.—
 
 6.—
 
-3.—
 3.—
 3.—
 frei
@@ -2915,12 +2916,12 @@ Aloe Vera
 99 99
 2008.
 
-Süsskartoffeln, geschnitten, in kochen99 99 dem Wasser gebleicht, in Zuckerlösung
-getaucht und gefroren
+Süsskartoffeln, geschnitten, in kochen99 99 dem Wasser gebleicht, in Zuckerlösung getaucht und gefroren
 2009.
 Traubensaft, nicht eingedickt, nicht
 61 11 gegoren, ohne Zusatz von Alkohol, in
 Behältnissen mit einem Fassungsvermögen von mehr als 3 l
+
 2009.
 
 Andere Säfte als von tropischen
@@ -2969,7 +2970,6 @@ zur Herstellung von
 Chips
 
 10.––
-––.10
 
 zur Herstellung von
 alkoholfreiem
@@ -2981,15 +2981,14 @@ Produkten der
 Tarifnummer 2007
 zur industriellen
 Weiterverarbeitung
-
-15.—
-
 zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
 
-1.—
+––.10
+15.—
 
 —.10
 —.10
+1.—
 
 31
 
@@ -3046,6 +3045,36 @@ zur Herstellung
 von Kaugummi
 
 20.—
+
+zur Weiterverarbeitung,
+andere als Herstellung
+von alkoholhaltigen
+Getränken
+direkt an alcosuisse
+Profitcenter der Eidg.
+Alkoholverwaltung eingehend, für Pflichtlager
+zur Denaturierung durch
+alcosuisse, Profitcenter
+der Eidg.
+Alkoholverwaltung
+direkt an alcosuisse
+Profitcenter der Eidg.
+Alkoholverwaltung eingehend, für Pflichtlager
+zu diätetischen
+Zwecken für die
+menschliche Ernährung
+zur Verwendung als
+Brotbackhilfsmittel
+zur Verwendung als
+technischem Hilfsstoff
+für Tierfutter für Tiere
+der Rindvieh-, Schaf-,
+Ziegen-, Schweine- und
+Pferdegattung
+sowie für Kaninchen
+und Hausgeflügel
+
+4.—
 
 Nahrungsmittelzubereitungen
 
@@ -3119,39 +3148,9 @@ Produktename gemäss Bewilligung der
 Forschungsanstalt Agroscope
 Liebefeld-Posieux ALP anzugeben.
 
-zur Weiterverarbeitung,
-andere als Herstellung
-von alkoholhaltigen
-Getränken
-direkt an alcosuisse
-Profitcenter der Eidg.
-Alkoholverwaltung eingehend, für Pflichtlager
-zur Denaturierung durch
-alcosuisse, Profitcenter
-der Eidg.
-Alkoholverwaltung
-direkt an alcosuisse
-Profitcenter der Eidg.
-Alkoholverwaltung eingehend, für Pflichtlager
-zu diätetischen
-Zwecken für die
-menschliche Ernährung
-zur Verwendung als
-Brotbackhilfsmittel
-zur Verwendung als
-technischem Hilfsstoff
-für Tierfutter für Tiere
-der Rindvieh-, Schaf-,
-Ziegen-, Schweine- und
-Pferdegattung
-sowie für Kaninchen
-und Hausgeflügel
-
 ––.10
 
 ––.10
-
-4.—
 
 18.—
 
@@ -3271,6 +3270,7 @@ Sulfat-Holzzellstoff, anderer als
 4703.
 Sulfat-Holzzellstoff, anderer als
 21 00 solcher zum Auflösen
+
 4705.
 
 Verwendung
@@ -3316,6 +3316,7 @@ Werten in der Übersicht in UnternummernAnmerkung 1 zu Kapitel 48
 4804.
 Kraftpapier und Kraftpappe
 11 00
+
 4804.
 
 19 00
@@ -3324,13 +3325,13 @@ Kraftpapier und Kraftpappe
 
 4804.
 
-Kraftpapier, mit einem auf den gesam21 00 ten Fasergehalt bezogenen Anteil an im
-Sulfat- oder Natronverfahren chemisch
-gewonnenen Fasern aus Holz von
-mindestens 80 Gewichtsprozent, einem
-Quadratmetergewicht von 115 g und
-einer minimalen Berstfestigkeit nach
-Mullen von 393 kPa
+Kraftpapier, mit einem auf den gesam21 00 ten Fasergehalt bezogenen Anteil an
+im Sulfat- oder Natronverfahren
+chemisch gewonnenen Fasern aus Holz
+von mindestens 80 Gewichtsprozent,
+einem Quadratmetergewicht von 115 g
+und einer minimalen Berstfestigkeit
+nach Mullen von 393 kPa
 4804.
 Kraftpapier, maschinenglatt oder
 31 90 einseitig glatt, in Rollen, mit einem auf
@@ -3342,6 +3343,7 @@ von 115 g und einer minimalen Berstfestigkeit nach Mullen von 393 kPa
 Karton aus Zellulose, in Rollen,
 13 10 mit einem Quadratmetergewicht
 von mehr als 150 g
+
 4810.
 
 4810.
@@ -3377,9 +3379,6 @@ zur Herstellung von
 Karton zu Verpackungszwecken oder Displays
 
 ––.10
-––.10
-
-––.10
 
 zur Herstellung von
 Karton zu Verpackungszwecken oder Displays
@@ -3400,6 +3399,10 @@ zur Herstellung von
 Verpackungen
 
 6.—
+
+––.10
+
+––.10
 
 6.—
 
@@ -3454,9 +3457,9 @@ Garne aus Baumwolle, mit einem
 
 5208.
 
-Batist-, Calicot-, Cambric-, Mousse11 00/ line-, Nansooc-, Percal- und Voile19 00 gewebe aus Baumwolle, roh, mit einem
-Quadratmetergewicht von nicht mehr
-als 60 g
+Batist-, Calicot-, Cambric-, Mousse11 00/ line-, Nansooc-, Percal- und Voile19 00 gewebe aus Baumwolle, roh, mit
+einem Quadratmetergewicht von nicht
+mehr als 60 g
 
 Verwendung
 
@@ -3485,8 +3488,6 @@ Stickerei
 
 ––.10
 
-25.—
-
 Ausbrennstoff für die
 Stickerei
 
@@ -3508,6 +3509,8 @@ gewerbsmässige
 Stickerei
 
 ––.10
+
+25.—
 
 ––.10
 
@@ -3562,6 +3565,13 @@ Weben
 
 ––.50
 
+zum Zwirnen oder
+Weben
+zum Umspinnen oder
+Umzwirnen
+
+40.—
+
 11 00
 22 00
 23 00
@@ -3599,6 +3609,7 @@ Einzelverkauf
 5402.
 Multifilament-Garne aus Polyester, im
 20 00 Titerbereich von 220 bis 5500 Dezitex
+
 5208
 
 Cordura, texturierte Garne aus
@@ -3609,15 +3620,9 @@ Cordura, texturierte Garne aus Polya32 00 mid, mit einem Titer von 560 dtex
 5402.
 Synthetische Filamentgarne (Elasto44 00 merfäden) aus Polyurethan, roh,
 49 00 gebleicht oder weiss mattiert, unge59 00 zwirnt, nicht texturiert, nicht in Aufmachung für den Einzelverkauf
-
 5402.
 
 36
-
-zum Zwirnen oder
-Weben
-zum Umspinnen oder
-Umzwirnen
 
 Zollansatz
 Fr. je 100 kg
@@ -3628,7 +3633,7 @@ brutto
 10.—
 
 55.—
-40.—
+
 10.—
 
 631.012
@@ -3659,6 +3664,25 @@ oder Bindfäden (Schnüren), Seilen und Tauen
 der Tarifnummer 5607
 zum Umspinnen oder
 Umzwirnen
+
+––.10
+
+zur Herstellung von
+Bürsten- und Pinselwaren, Besen und Staubwischern
+zur Herstellung von
+Seilen, Kordeln,
+Bändern und Gurten
+zur Konfektion von
+Bettdecken (andere als
+solche mit elektrischer
+Heizvorrichtung) der
+Tarifnummer 6301 oder
+von Bettwäsche der
+Tarifnummer 6302
+gewerbsmässige
+Stickerei
+
+30.—
 
 5403.
 
@@ -3707,31 +3731,13 @@ Gewebe aus synthetischen
 91 00
 92 00
 
-zur Herstellung von
-Bürsten- und Pinselwaren, Besen und Staubwischern
-zur Herstellung von
-Seilen, Kordeln,
-Bändern und Gurten
-zur Konfektion von
-Bettdecken (andere als
-solche mit elektrischer
-Heizvorrichtung) der
-Tarifnummer 6301 oder
-von Bettwäsche der
-Tarifnummer 6302
-gewerbsmässige
-Stickerei
-
 Zollansatz
 Fr. je 100 kg
 brutto
 
 ––.10
 
-––.10
-
 10.—
-30.—
 
 ––.50
 ––.10
@@ -4105,6 +4111,9 @@ zum Einschmelzen und
 zur Wiedergewinnung
 von Edelmetallen
 zum Shreddern
+
+8.––
+
 zur Herstellung
 von Drahtstiften
 zum Bau des
@@ -4112,8 +4121,10 @@ elektrischen Teiles
 von Maschinen und
 Apparaten
 
+––.10
+
 27.—
-8.––
+
 8.––
 8.––
 8.––
@@ -4121,7 +4132,7 @@ Apparaten
 8.––
 8.––
 frei
-––.10
+
 —.20
 
 631.012
