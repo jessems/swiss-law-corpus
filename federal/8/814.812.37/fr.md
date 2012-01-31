@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/504"
 title: "Ordonnance du DETEC du 28 juin 2005 relative au permis pour l'emploi de produits pour la conservation du bois (OPer-B)"
 short: "OPer-B"
 lang: "fr"
-version: "2007-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/504/20070215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-504-20070215-fr-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/504/20120201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-504-20120201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ pour la conservation du bois
 814.812.37
 
 (OPer-B)
-du 28 juin 2005 (Etat le 13 février 2007)
+du 28 juin 2005 (Etat le 1er février 2012)
 
 Le Département fédéral de l’environnement, des transports, de l’énergie et
 de la communication (DETEC),
@@ -71,7 +71,7 @@ RS 813.1
 
 Section 2
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Examen
 
@@ -118,6 +118,16 @@ Les permis correspondants délivrés dans les pays membres de l’Union europée
 (UE) ou de l’Association européenne de libre-échange (AELE) sont assimilés aux
 permis suisses.
 
+3
+
+2
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16, al. 3, de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
+de cette mod. dans tout le texte.
+
+Permis pour l’emploi de produits pour la conservation du bois
+
 Section 4
 
 Tâches des services compétents
@@ -126,21 +136,12 @@ Art. 7
 
 Institution responsable
 
-1 L’institution responsable de l’organisation des examens prévus par la présente or-
-
-donnance est la Haute école d’architecture, de génie civil et du bois.
-3
-
-2
-
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte
-de cette modification dans tout le présent texte.
-
-Permis pour l’emploi de produits pour la conservation du bois
-
 814.812.37
 
+1 L’institution responsable de l’organisation des examens prévus par la présente
+
+ordonnance est la Haute école spécialisée bernoise (Architecture, bois et génie
+civil).4
 2 Elle assume notamment les tâches suivantes:
 
 a.
@@ -198,9 +199,13 @@ Art. 9
 OFEV
 
 Les tâches et les compétences de l’OFEV sont les suivantes:
+
+4
+5
+
 a.
 
-instituer une commission des permis;
+…5
 
 b.
 
@@ -216,6 +221,17 @@ d.
 statuer sur les demandes de reconnaissance de diplômes et établir une liste
 des diplômes reconnus comme équivalents;
 
+Nouvelle teneur selon le ch. I de l’O du DETEC du 15 déc. 2011, en vigueur depuis le
+1er fév. 2012 (RO 2012 371).
+Abrogée par le ch. I de l’O du DETEC du 15 déc. 2011, avec effet au 1er fév. 2012
+(RO 2012 371).
+
+3
+
+814.812.37
+
+Protection de l’équilibre écologique
+
 e.
 
 établir une liste non publiée des mesures décrétées en vertu de l’art. 11, al. 1,
@@ -226,75 +242,7 @@ f.
 
 élaborer un modèle de permis.
 
-Art. 10
-
-Commission des permis
-
-1 Les organisations et les services administratifs suivants sont notamment représen-
-
-tés dans la commission des permis:
-a.
-
-l’OFEV;
-
-b.
-
-l’Office fédéral de la santé publique;
-
-c.
-
-le Secrétariat d’Etat à l’économie;
-3
-
-814.812.37
-
-Protection de l'équilibre écologique
-
-d.
-
-la Caisse nationale suisse d’assurance en cas d’accidents;
-
-e.
-
-le Laboratoire fédéral d’essai des matériaux et de recherche;
-
-f.
-
-les autorités cantonales chargées de l’exécution au sens de l’art. 11, al. 1,
-ORRChim;
-
-g.
-
-l’institution responsable;
-
-h.
-
-l’Industrie du bois Suisse;
-
-i.
-
-la Société suisse des industries chimiques;
-
-j.
-
-l’Economie suisse du bois LIGNUM;
-
-k.
-
-Construction en bois Suisse;
-
-l.
-
-l’Union suisse des fabricants de vernis et peintures;
-
-m. l’Association suisse des entrepreneurs plâtriers-peintres;
-n.
-
-la Fédération romande des maîtres plâtriers-peintres.
-
-2 L’OFEV assure la présidence.
-3 La commission des permis conseille l’OFEV pour les questions d’exécution de la
-présente ordonnance.
+Art. 106
 
 Section 5
 
@@ -305,13 +253,13 @@ Art. 11
 2 Les émoluments prélevés par l’OFEV dans le cadre de l’exécution de la présente
 
 ordonnance sont fixés dans l’ordonnance du 18 mai 2005 sur les émoluments relatifs
-aux produits chimiques4.
+aux produits chimiques7.
 
 Section 6
 
-...
+…
 
-Art. 125
+Art. 128
 
 Section 7
 
@@ -320,13 +268,17 @@ Entrée en vigueur
 Art. 13
 La présente ordonnance entre en vigueur le 1er août 2005.
 
-4
-5
+6
+7
+8
 
 4
 
+Abrogé par le ch. I de l’O du DETEC du 15 déc. 2011, avec effet au 1er fév. 2012
+(RO 2012 371).
 RS 813.153.1
-Abrogé par le ch. I 4 de l'O du DETEC du 26 janv. 2007 sur la modification d'ordonnances en relation avec la nouvelle procédure fédérale (RO 2007 357).
+Abrogé par le ch. I 4 de l’O du DETEC du 26 janv. 2007 sur la mod. d’ordonnances en
+relation avec la nouvelle procédure fédérale (RO 2007 357).
 
 Permis pour l’emploi de produits pour la conservation du bois
 
@@ -398,7 +350,7 @@ pour la conservation du bois:
 
 814.812.37
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 2.3
 
@@ -545,7 +497,7 @@ accompli. Il doit tout au plus couvrir les frais.
 
 7
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Forme et durée
 
@@ -572,10 +524,10 @@ candidats et dressent un procès-verbal.
 
 Notation
 
-1 Les examinateurs attribuent dans chaque matière d’examen des notes allant de 6 à
+1 Les examinateurs attribuent dans chaque matière d’examen des notes allant de 6
 
-1, les demi-points étant également possibles. La meilleure note est 6, la moins bonne
-est 1.
+à 1, les demi-points étant également possibles. La meilleure note est 6, la moins
+bonne est 1.
 2 L’examen est considéré comme réussi lorsque la moyenne des notes est au moins
 
 égale à 4,0.
@@ -622,4 +574,4 @@ ponibilités de la personne concernée.
 
 10
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
