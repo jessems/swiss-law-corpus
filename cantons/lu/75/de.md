@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "75"
 title: "Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen Dienste"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/59824/de"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/59826/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11322"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 75
 Besoldungsverordnung
 für die Lehrpersonen und die Fachpersonen
 der schulischen Dienste
-vom 17. Juni 2005* (Stand 1. Januar 2012)
+vom 17. Juni 2005* (Stand 1. Februar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 1, 31 Absatz 2, 32, 35 und 81 Absatz 1 des Personalgesetzes vom
@@ -30,6 +30,7 @@ Geltungsbereich
 
 Diese Verordnung gilt für die Lehrpersonen an den öffentlichen Schulen des Kantons
 und der Gemeinden.
+
 2
 
 Sie gilt für die Fachpersonen der schulischen Dienste sinngemäss.
@@ -238,12 +239,13 @@ Besoldung der Stellvertreterinnen und Stellvertreter
 Ein Stellvertretungsauftrag ist ein Einsatz für eine an der Arbeitsleistung verhinderte
 Lehrperson. Bei Stellvertretungsaufträgen, die bis zu vier Monate dauern, richtet sich
 die Einreihung nach den Absätzen 2 und 3. Bei Stellvertretungsaufträgen, die länger als
-vier Monate dauern, richtet sich die Einreihung nach § 6.
+vier Monate dauern, richtet sich die Einreihung nach § 6. Bei Kurzzeit-Stellvertretungen
+von maximal sieben aufeinanderfolgenden Kalendertagen bleibt die Regelung gemäss
+Anhang 2 vorbehalten. 16
 2
 
 Stellvertreterinnen und Stellvertreter mit entsprechendem Lehrdiplom oder der Funktion entsprechender Ausbildung werden eine Lohnklasse, Stellvertreterinnen und Stellvertreter, die über ein Lehrdiplom, aber nicht über die Ausbildung gemäss Funktionsumschreibung verfügen, sowie Stellvertreterinnen und Stellvertreter ohne Lehrdiplom, aber
-mit Master-Diplom für die entsprechende Funktion drei Lohnklassen, solche mit Bachelor-Diplom für ihre Funktion vier Lohnklassen unterhalb der Klasse der entsprechenden
-Funktion eingereiht. 16
+mit Master-Diplom für die entsprechende Funktion drei Lohnklassen, solche mit Bache-
 
 13
 
@@ -252,7 +254,7 @@ Fassung gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 201
 Aufgehoben durch Änderung vom 22. November 2011, in Kraft seit dem 1. Januar 2012
 (G 2011 329).
 16
-Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
+Fassung gemäss Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
 14
 15
 
@@ -260,9 +262,12 @@ Nr. 75
 
 5
 
+lor-Diplom für ihre Funktion vier Lohnklassen unterhalb der Klasse der entsprechenden
+Funktion eingereiht. 17
 3
+
 Stellvertreterinnen und Stellvertreter ohne Lehrdiplom und ohne Fachausbildung für
-ihre Funktion werden fünf Lohnklassen unterhalb der Klasse der entsprechenden Funktion eingereiht. 17
+ihre Funktion werden fünf Lohnklassen unterhalb der Klasse der entsprechenden Funktion eingereiht. 18
 4
 
 Stellvertreterinnen und Stellvertreter werden in der Regel im Stundenlohn entschädigt.
@@ -271,7 +276,7 @@ Stellvertreterinnen und Stellvertreter werden in der Regel im Stundenlohn entsch
 
 Dienstjahre
 Ab 1. Januar 1990 gelten als Dienstjahre zwölf Monate öffentlich-rechtlichen Dienstes
-beim gleichen Gemeinwesen. Die Dienstjahre als Lehrperson im Sinn von § 1 der Personalverordnung 18 gelten für die Berechnung des Dienstaltersgeschenkes als Dienstzeit
+beim gleichen Gemeinwesen. Die Dienstjahre als Lehrperson im Sinn von § 1 der Personalverordnung 19 gelten für die Berechnung des Dienstaltersgeschenkes als Dienstzeit
 beim Kanton. Bei der Begründung eines Arbeitsverhältnisses einer Lehrperson werden
 die beim Kanton als Angestellte oder Angestellter geleisteten Dienstjahre angerechnet.
 
@@ -286,14 +291,13 @@ Die Lehrpersonen in einem unbefristeten Arbeitsverhältnis erhalten nach neuem R
 per 1. August 2006 bei gleichem Beschäftigungsgrad mindestens den Betrag, der ihrer
 Besoldungseinreihung des Monats Juli 2006 entspricht. Vorbehalten bleibt Absatz 2.
 2
-
 Die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität
 Luzern in einem unbefristeten Arbeitsverhältnis erhalten nach neuem Recht per 1. Oktober 2006 bei gleichem Beschäftigungsgrad mindestens den Betrag, der ihrer Besoldungseinreihung des Monats September 2006 entspricht.
 3
 
 Die Zuordnung zu einer Funktion und einer Lohnklasse gemäss dieser Verordnung und
 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen der schulischen
-Dienste 19 wird den Lehrpersonen und den Fachpersonen der schulischen Dienste bis
+Dienste 20 wird den Lehrpersonen und den Fachpersonen der schulischen Dienste bis
 spätestens zwei Monate nach Inkrafttreten dieser Erlasse schriftlich mitgeteilt.
 
 § 13
@@ -305,35 +309,39 @@ Abweichung von den Lohnminima
 Gestützt auf § 4 der Besoldungsordnung für die Lehrpersonen und die Fachpersonen
 der schulischen Dienste werden die Lohnminima wie folgt festgesetzt:
 a. im Schuljahr 2006/2007: minus 4,91 Prozent,
-b. im Schuljahr 2007/2008: minus 2,46 Prozent,
-c. ab Schuljahr 2008/2009 gelten die Lohnminima gemäss der Besoldungsordnung für
-die Lehrpersonen und die Fachpersonen der schulischen Dienste.
 17
-18
-19
 
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
+Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 SRL Nr. 52
+20
 SRL Nr. 74. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+18
+19
 
 6
 
 Nr. 75
 
+b. im Schuljahr 2007/2008: minus 2,46 Prozent,
+c. ab Schuljahr 2008/2009 gelten die Lohnminima gemäss der Besoldungsordnung für
+die Lehrpersonen und die Fachpersonen der schulischen Dienste.
 2
 Diese Lohnminima sind bei der Überführung der Lehrpersonen und der Fachpersonen
 der schulischen Dienste in das neue Besoldungsrecht sowie bei Neueinreihungen zu beachten.
 
-§ 14 20
+§ 14 21
 § 15
 
 Aufhebung eines Erlasses
 
 Die Besoldungsverordnung für die Lehrpersonen und die Fachpersonen der schulischen
-Dienste vom 27. April 1999 21 wird aufgehoben.
+Dienste vom 27. April 1999 22 wird aufgehoben.
 
 § 16
+
 Inkrafttreten
+
 Die Verordnung tritt für die Lehrpersonen der höheren Fachschulen, der Fachhochschulen und der Universität Luzern auf den 1. Oktober 2006 und für die übrigen Lehrpersonen und Fachpersonen der schulischen Dienste auf den 1. August 2006 in Kraft. Sie ist
 zu veröffentlichen.
 
@@ -342,8 +350,8 @@ Im Namen des Regierungsrates
 Der Schultheiss: Max Pfister
 Der Staatsschreiber: Viktor Baumeler
 
-20
 21
+22
 
 Aufgehoben durch Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 G 1999 89 (SRL Nr. 75)
@@ -372,9 +380,9 @@ Fachkompetenz:
 –
 
 Lehrdiplom für den Kindergarten oder Lehrdiplom für den Kindergarten und die Unterstufe der Primarschule
-... 22
+... 23
 
-Lehrperson für die Basisstufe 23
+Lehrperson für die Basisstufe 24
 Funktionsgruppe D; Lohnklasse 17
 Aufgaben:
 Unterrichten und Führen von Lernenden in altersgemischten Klassen im Teamteaching
@@ -384,8 +392,8 @@ Unterrichten und Führen von Lernenden in altersgemischten Klassen im Teamteachi
 – Zusammenarbeit mit Erziehungsberechtigten, Lehrpersonen, schulischen Diensten
 und Amtsstellen
 
-22
 23
+24
 
 Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
 Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159).
@@ -428,12 +436,12 @@ Fachkompetenz:
 
 –
 
-24
+25
 
 Lehrdiplom für die Primarschule oder Lehrdiplom für die Primarstufe (1.–6. Klasse)
 oder Lehrdiplom für den Kindergarten und die Unterstufe der Primarschule (Einsatz
 an der 1. und 2. Klasse) oder Lehrdiplom für den Fachbereich (Einsatz im Fachbereich)
-... 24
+... 25
 
 Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
 
@@ -464,9 +472,9 @@ Fachbereich)
 
 und
 – Zusatzausbildung in Schulischer Heilpädagogik
-– ... 25
+– ... 26
 
-Klassenhilfe für die Primarschule (inkl. Lernbegleitung in Tagesstrukturen) 26
+Klassenhilfe für die Primarschule (inkl. Lernbegleitung in Tagesstrukturen) 27
 Funktionsgruppe D; Lohnklasse 17
 Aufgaben:
 –
@@ -478,8 +486,8 @@ Unterstützen der Klassenlehrperson im Planen, Vorbereiten, Organisieren, Durchf
 
 Fachkompetenz:
 –
-25
 26
+27
 
 Lehrdiplom für die Primarschule
 Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
@@ -489,7 +497,7 @@ Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 
 
 Nr. 75
 
-Lehrperson für die Sekundarschule 27
+Lehrperson für die Sekundarschule 28
 Lehrperson II für das Untergymnasium
 Funktionsgruppe D; Lohnklasse 21
 Aufgaben:
@@ -512,7 +520,7 @@ Fachkompetenz:
 Lehrdiplom für die Sekundarstufe I oder Lehrdiplom für den Fachbereich (Einsatz
 im Fachbereich)
 im Sonderschulbereich und Werkschulbereich zusätzlich eine Ausbildung in Schulischer Heilpädagogik
-... 28
+... 29
 
 Lehrperson für Integrative Förderung auf Primar- und Kindergartenstufe
 (gemäss Verordnung über die Förderangebote der Volksschule)
@@ -522,12 +530,12 @@ Unterrichten von Lernenden mit besonderem Förderbedarf und Arbeiten mit Klassen
 Teamteaching, in Gruppen- oder Einzelunterricht
 – Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
 nach heilpädagogischen und förderdiagnostischen Grundsätzen
-27
+28
 
 Gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159), wurde die Bezeichnung «Sekundarstufe I der Volksschule» durch «Sekundarschule» ersetzt.
 Aufgehoben durch Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
 
-28
+29
 
 Nr. 75
 –
@@ -555,7 +563,7 @@ Fachkompetenz:
 – Lehrdiplom für die Primarschule
 und
 – Zusatzausbildung in Schulischer Heilpädagogik oder Integrativer Förderung
-Lehrperson für Integrative Förderung in der Sekundarschule 29
+Lehrperson für Integrative Förderung in der Sekundarschule 30
 (gemäss Verordnung über die Förderangebote der Volksschule)
 Funktionsgruppe D; Lohnklasse 21
 Aufgaben:
@@ -573,8 +581,7 @@ und Amtsstellen
 – Evaluieren der eigenen Tätigkeit
 – Sichweiterbilden in allen Tätigkeitsbereichen
 
-29
-
+30
 Gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159), wurde die Bezeichnung «Sekundarstufe I» durch «Sekundarschule» ersetzt.
 
 12
@@ -585,7 +592,7 @@ Fachkompetenz:
 – Lehrdiplom für die Sekundarstufe I
 und
 – Zusatzausbildung in Schulischer Heilpädagogik oder Integrativer Förderung
-Klassenhilfe für die Sekundarschule 30 (inkl. Lernbegleitung in Tagesstrukturen) 31
+Klassenhilfe für die Sekundarschule 31 (inkl. Lernbegleitung in Tagesstrukturen) 32
 Funktionsgruppe D; Lohnklasse 21
 Aufgaben:
 –
@@ -600,7 +607,7 @@ Fachkompetenz:
 
 Lehrdiplom für die Sekundarstufe I
 
-Lehrperson für die Musikschule 32
+Lehrperson für die Musikschule 33
 Funktionsgruppe D; Lohnklasse 19
 Aufgaben:
 Unterrichten von Lernenden an einer Musikschule: Einzel-, Gruppen- und Ensembleunterricht
@@ -613,14 +620,14 @@ Projekten)
 – Entwickeln und Evaluieren der eigenen Musikschule
 – Evaluieren der eigenen Tätigkeit
 – Sichweiterbilden in allen Tätigkeitsbereichen (inkl. Sichern der eigenen Fachkompetenz)
-30
+31
 
 Gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159), wurde die Bezeichnung «Sekundarstufe I der Volksschule» durch «Sekundarschule» ersetzt.
 Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 67) und
 verschoben durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159).
-32
+33
 Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 79).
-31
+32
 
 Nr. 75
 
@@ -631,7 +638,7 @@ Fachkompetenz:
 
 Master of Arts in Musikpädagogik oder andere gleichwertige Ausbildung
 
-Lehrperson für die musikalische Grundschule 33
+Lehrperson für die musikalische Grundschule 34
 Funktionsgruppe D; Lohnklasse 17
 Aufgaben:
 Unterrichten von Lernenden in der musikalischen Grundschule
@@ -661,7 +668,7 @@ Durchführen von Therapien bei Lernenden und Kindern im Vorschulalter
 – Zusammenarbeiten mit Lehrpersonen, Erziehungsberechtigten, schulischen Diensten
 und Amtsstellen
 
-33
+34
 
 Eingefügt durch Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 79).
 
@@ -730,7 +737,7 @@ Diensten und Amtsstellen
 Fachkompetenz:
 –
 
-Master-Diplom in Psychologie 34
+Master-Diplom in Psychologie 35
 
 Heilpädagogische Früherzieherin/Heilpädagogischer Früherzieher
 Funktionsgruppe D; Lohnklasse 19
@@ -746,7 +753,7 @@ Kindern im Vorschulalter
 – Zusammenarbeiten mit Lehrpersonen der Kindergartenstufe, Erziehungsberechtigten, schulischen Diensten und Amtsstellen
 – Gestalten und Organisieren der eigenen Fachstelle und der schulischen Dienste
 – Entwickeln und Evaluieren der eigenen Fachstelle und der schulischen Dienste
-34
+35
 
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 
@@ -763,7 +770,7 @@ Fachkompetenz:
 
 Diplom für Heilpädagogik im Vorschulalter einer Universität oder Fachhochschule
 
-Klassenassistentin/Klassenassistent I 35
+Klassenassistentin/Klassenassistent I 36
 Funktionsgruppe D; Lohnklasse 12
 Aufgaben:
 –
@@ -782,7 +789,7 @@ Fachkompetenz:
 Diplom in Sozialpädagogik (HFS) oder mindestens 3-jährige Ausbildung im Sekundärbereich der sozialen Arbeit
 erweiterte Praxiskenntnisse
 
-Klassenassistentin/Klassenassistent II für die Sonderschulen 36
+Klassenassistentin/Klassenassistent II für die Sonderschulen 37
 Funktionsgruppe D; Lohnklasse 8
 Aufgaben:
 Unterstützen der Lehrperson bei der Schulung von Lernenden mit einer Behinderung
@@ -791,13 +798,13 @@ Unterstützen der Lehrperson bei der Schulung von Lernenden mit einer Behinderun
 – Unterstützen bei der Förderung und Schulung der Lernenden nach Anweisung
 – Mitarbeiten bei der Gestaltung des Schulalltages
 
-35
+36
 
 Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 1. März 2011 (G 2011 67).
 Fassung des Titels der Funktionsumschreibung gemäss Änderung vom 1. Februar 2011, in Kraft seit
 dem 1. März 2011 (G 2011 67).
 
-36
+37
 
 Nr. 75
 
@@ -807,7 +814,7 @@ Fachkompetenz:
 – abgeschlossene Berufsausbildung
 und
 – gewisse Praxiskenntnisse im Umgang mit Menschen mit einer Behinderung
-Betreuerin/Betreuer in Tagesstrukturen 37
+Betreuerin/Betreuer in Tagesstrukturen 38
 Funktionsgruppe D; Lohnklasse 15
 Aufgaben:
 Betreuen und Fördern von Lernenden in schul- und familienergänzenden Tagesstrukturen
@@ -832,7 +839,7 @@ ein Lehrdiplom für die Volksschule
 und
 – Praxiskenntnisse
 
-37
+38
 
 Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159).
 
@@ -840,7 +847,7 @@ Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G
 
 Nr. 75
 
-Assistentin/Assistent Betreuung in Tagesstrukturen 38
+Assistentin/Assistent Betreuung in Tagesstrukturen 39
 Funktionsgruppe D; Lohnklasse 8
 Aufgaben:
 Mithilfe bei der Beaufsichtigung und Betreuung von Lernenden in schul- und familienergänzenden Tagesstrukturen
@@ -868,11 +875,11 @@ und Amtsstellen
 Fachkompetenz:
 –
 
-38
 39
+40
 
 Master-Diplom und Diplom für das Höhere Lehramt oder eine andere fachliche und
-pädagogische Ausbildung mit gleichem Niveau 39
+pädagogische Ausbildung mit gleichem Niveau 40
 
 Eingefügt durch Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 159).
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
@@ -898,7 +905,7 @@ von Bewerbungstechniken und Unterstützen im Bewerbungsprozess
 Fachkompetenz:
 – Lehrdiplom für die Sekundarstufe I
 und
-– Weiterbildung in Beratung und Coaching im Umfang eines Nachdiplomkurses 40
+– Weiterbildung in Beratung und Coaching im Umfang eines Nachdiplomkurses 41
 Lehrperson für das Obergymnasium und das Kurzzeitgymnasium
 Funktionsgruppe C; Lohnklasse 24
 Aufgaben:
@@ -911,7 +918,7 @@ und Amtsstellen
 – Gestalten und Organisieren der eigenen Schule (Mitarbeit in schulinternen Projekten)
 – Examinieren bei Maturitätsprüfungen
 – Entwickeln und Evaluieren der eigenen Schule
-40
+41
 
 Fassung gemäss Änderung vom 11. April 2006, in Kraft seit dem 1. August 2006 (G 2006 94).
 
@@ -927,7 +934,7 @@ Fachkompetenz:
 –
 
 Universitäres Master-Diplom und Diplom für das Höhere Lehramt oder eine andere
-fachliche und pädagogische Ausbildung mit gleichem Niveau 41
+fachliche und pädagogische Ausbildung mit gleichem Niveau 42
 
 Lehrperson an der Maturitätsschule für Erwachsene
 Funktionsgruppe C; Lohnklasse 24
@@ -950,12 +957,12 @@ Universitäres Master-Diplom und Diplom für das Höhere Lehramt oder eine ander
 fachliche und pädagogische Ausbildung mit gleichem Niveau
 
 und
-– Weiterbildung im Bereich der Erwachsenenbildung 42
-Funktion «Lehrperson an Seminaren» 43
+– Weiterbildung im Bereich der Erwachsenenbildung 43
+Funktion «Lehrperson an Seminaren» 44
 
-41
 42
 43
+44
 
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
@@ -988,9 +995,9 @@ Master-Diplom im Fachbereich oder eine andere fachliche Ausbildung mit gleichem
 Niveau
 
 und
-– Höheres Lehramt, Lehrbefähigung für die Sekundarstufe II oder eine zusätzliche berufspädagogische Bildung 44
+– Höheres Lehramt, Lehrbefähigung für die Sekundarstufe II oder eine zusätzliche berufspädagogische Bildung 45
 Lehrperson für Instrumentalunterricht und Sologesang an Gymnasien und
-Fachmittelschulen 45
+Fachmittelschulen 46
 Funktionsgruppe C/D; Lohnklasse 21
 Aufgaben:
 Unterrichten in den Fächern Instrumentalunterricht und Sologesang
@@ -998,8 +1005,8 @@ Unterrichten in den Fächern Instrumentalunterricht und Sologesang
 (inkl. persönliches Üben)
 – Beraten und Begleiten der Lernenden
 – Beurteilen der Lernenden
-44
 45
+46
 
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 Fassung gemäss Änderung vom 29. Mai 2007, in Kraft seit dem 1. August 2007 (G 2007 175).
@@ -1076,7 +1083,7 @@ Niveau
 
 und
 – erwachsenenbildnerische, fachdidaktische oder fachwissenschaftliche bzw. fachliche
-Weiterbildung 46
+Weiterbildung 47
 Dozierende/Dozierender an Fachhochschulen
 Assistenzprofessorin/Assistenzprofessor an der Universität
 Funktionsgruppe B; Lohnklasse 28
@@ -1090,7 +1097,7 @@ Lerngruppen auf Diplomstufe und in der Weiterbildung
 – Zusammenarbeiten mit Dozierenden, Behörden, einschlägigen Organisationen und
 der Wirtschaft
 – Mitwirken bei der Planung, Entwicklung und der Evaluation der eigenen Bildungsinstitution (Mitarbeit in Projekten innerhalb der Institution)
-46
+47
 
 Fassung gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229).
 
@@ -1157,9 +1164,9 @@ und
 – Nachdiplomstudium Schulleitung
 Bei der Einreihung werden die Schulstufe, die Grösse der zu leitenden Schule, die Komplexität der Aufgaben und das Schulleitungsmodell berücksichtigt.
 Beträgt der Anteil der Schulleitungsfunktion an den Volksschulen mindestens 75 Prozent eines Vollpensums, wird die Schulleitungstätigkeit und die Lehrtätigkeit gemäss
-Einreihung als Schulleiterin oder Schulleiter besoldet. 47
+Einreihung als Schulleiterin oder Schulleiter besoldet. 48
 Lehrperson im Weiterbildungsbereich
-Lohnklassen 13–26, individuelle Festlegung in der Kompetenz der Dienststelle 48
+Lohnklassen 13–26, individuelle Festlegung in der Kompetenz der Dienststelle 49
 Aufgaben:
 Unterrichten und Führen von Erwachsenen
 – Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts
@@ -1172,8 +1179,8 @@ Unterrichten und Führen von Erwachsenen
 Fachkompetenz:
 –
 
-47
 48
+49
 
 abhängig vom Unterrichtsfach und -niveau des Kurses/Lehrganges
 
@@ -1189,9 +1196,9 @@ Funktionszulagen und besondere Entschädigungen
 A. Volksschulen
 Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter:
 Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht
-zugemutet werden kann. Die Dienststelle Personal 49 erlässt Weisungen.
+zugemutet werden kann. Die Dienststelle Personal 50 erlässt Weisungen.
 
-B. Kantonale Schulen 50
+B. Kantonale Schulen 51
 Die Funktionszulagen betragen für:
 Sonderfunktionen an Kantonsschulen
 Sonderfunktionen an Berufsfachschulen
@@ -1209,12 +1216,31 @@ im Rahmen der gewährten generellen Lohnanpassungen.
 Fahrtkostenvergütung für Stellvertreterinnen und Stellvertreter:
 Bei Stellvertretungsaufträgen bis zu vier Monaten erhalten Stellvertreterinnen und Stellvertreter eine Fahrtkostenvergütung, wenn eine Wohnsitznahme am Schulstandort nicht
 zugemutet werden kann. Die Dienststelle Personal erlässt Weisungen.
+Kurzzeit-Stellvertretungen:
+Bei Stellvertretungen von maximal sieben aufeinanderfolgenden Kalendertagen beträgt
+der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er
+erhöht sich im Rahmen der gewährten generellen Lohnanpassungen. Die Dienststelle
+Personal regelt die allfällige Umrechnung in Zeitgutschriften. 52
 
-49
+50
 
 Gemäss Änderung vom 10. Juni 2008, in Kraft seit dem 1. August 2008 (G 2008 229), wurde die
 Bezeichnung «Amt für Volksschulbildung» durch «Dienststelle Personal» ersetzt.
 Fassung von Abschnitt B gemäss Änderung vom 22. November 2011, in Kraft seit dem 1. Januar
 2012 (G 2011 329).
+52
+Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
+51
 
-50
+Nr. 75
+
+27
+
+Stütz- und Freikurse Sekundarstufe II:
+Für Stütz- und Freikurse auf der Sekundarstufe II beträgt der Lohn 80 Franken pro Lektion. Dieser Ansatz entspricht dem Stand im Jahr 2012. Er erhöht sich im Rahmen der
+gewährten generellen Lohnanpassungen. Die Dienststelle Personal regelt die allfällige
+Umrechnung in Zeitgutschriften. 53
+
+53
+
+Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 4).
