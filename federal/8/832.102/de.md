@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)"
 short: "KVV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20120101-de-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20120201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 832.102
 
 (KVV)
-vom 27. Juni 1995 (Stand am 1. Januar 2012)
+vom 27. Juni 1995 (Stand am 1. Februar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -1797,9 +1797,7 @@ Eidgenössische Arzneimittelkommission
 Spezialitätenliste nach Artikel 34. Überdies berät sie das Departement, in ihrem
 Bereich, bei der Ausarbeitung der Bestimmungen nach den Artikeln 36 Absatz 1, 75,
 77 Absatz 4 und 105 Absatz 4.
-2 Sie besteht aus 15 Mitgliedern. Davon vertreten:
-
-113
+2 Sie besteht aus 16 Mitgliedern. Davon vertreten:114
 
 a.
 
@@ -1823,10 +1821,11 @@ e.
 
 zwei Personen die Krankenversicherer;
 
-f.
+113
 
-zwei Personen die Versicherten;
 Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+114 Fassung gemäss Ziff. I der V vom 18. Jan. 2012, in Kraft seit 1. Febr. 2012
+(AS 2012 459).
 
 27
 
@@ -1834,24 +1833,29 @@ Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserpar
 
 Krankenversicherung
 
+f.
+
+zwei Personen die Versicherten;
+
 g.
 
 zwei Personen die Pharmaindustrie;
 
 h.
 
-eine Person das Schweizerische Heilmittelinstitut.114
+eine Person das Schweizerische Heilmittelinstitut;
 
+i.115 eine Person die Kantone.116
 Art. 37f
 
 Eidgenössische Kommission für Analysen, Mittel und
-Gegenstände115
+Gegenstände117
 
 1 Die Eidgenössische Kommission für Analysen, Mittel und Gegenstände berät das
 
 Departement bei der Erstellung der Analysenliste nach Artikel 34, bei der Beurteilung und Festsetzung der Vergütung von Mitteln und Gegenständen nach Artikel 33
 Buchstabe e sowie bei der Ausarbeitung der Bestimmungen nach den Artikeln 36
-Absatz 1, 75, 77 Absatz 4 und 105 Absatz 4, die ihren Bereich betreffen.116
+Absatz 1, 75, 77 Absatz 4 und 105 Absatz 4, die ihren Bereich betreffen.118
 2 Sie besteht aus 15 Mitgliedern. Davon vertreten:
 
 a.
@@ -1892,18 +1896,21 @@ eine Person die Abgabestellen für Mittel und Gegenstände;
 
 j.
 
-zwei Personen die Hersteller und Vertreiber von Mitteln und Gegenständen.117
+zwei Personen die Hersteller und Vertreiber von Mitteln und Gegenständen.119
 
-Art. 37g118
+Art. 37g120
 
-114
 115
 116
 117
 118
+119
+120
 
 28
 
+Eingefügt durch Ziff. I der V vom 18. Jan. 2012, in Kraft seit 1. Febr. 2012
+(AS 2012 459).
 Fassung gemäss Ziff. I 2.10 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 3573).
@@ -1919,26 +1926,26 @@ Verordnung
 
 4. Titel: Leistungserbringer
 1. Kapitel: Zulassung
-1. Abschnitt:119 Ärzte und Ärztinnen
+1. Abschnitt:121 Ärzte und Ärztinnen
 Art. 38
 
 Weiterbildung
 
 Ärztinnen und Ärzte haben sich über einen Weiterbildungstitel nach Artikel 20 des
-Medizinalberufegesetzes vom 23. Juni 2006120 (MedBG) auszuweisen.
+Medizinalberufegesetzes vom 23. Juni 2006122 (MedBG) auszuweisen.
 Art. 39
 
 Gleichwertigkeit wissenschaftlicher Befähigungsausweise
 
 1 Ärztinnen und Ärzten mit eidgenössischem Diplom gleichgestellt sind Ärztinnen
 
-und Ärzte, die über ein nach Artikel 15 des MedBG121 anerkanntes ausländisches
+und Ärzte, die über ein nach Artikel 15 des MedBG123 anerkanntes ausländisches
 Diplom verfügen.
 2 Ärztinnen und Ärzten mit eidgenössischem Weiterbildungstitel gleichgestellt sind
 
 Ärztinnen und Ärzte, die über einen nach Artikel 21 des MedBG anerkannten ausländischen Weiterbildungstitel oder über eine kantonale Bewilligung zur selbstständigen Berufsausübung gemäss Artikel 36 Absatz 3 MedBG verfügen.
 
-2. Abschnitt:122 Apotheker und Apothekerinnen
+2. Abschnitt:124 Apotheker und Apothekerinnen
 Art. 40
 
 Weiterbildung
@@ -1949,15 +1956,15 @@ Art. 41
 Gleichwertigkeit wissenschaftlicher Befähigungsausweise
 
 Apothekerinnen und Apothekern mit eidgenössischem Diplom gleichgestellt sind
-Apothekerinnen und Apotheker, die über ein nach Artikel 15 des MedBG123 anerkanntes ausländisches Diplom oder über eine kantonale Bewilligung zur selbstständigen Berufsausübung gemäss Artikel 36 Absatz 3 MedBG verfügen.
+Apothekerinnen und Apotheker, die über ein nach Artikel 15 des MedBG125 anerkanntes ausländisches Diplom oder über eine kantonale Bewilligung zur selbstständigen Berufsausübung gemäss Artikel 36 Absatz 3 MedBG verfügen.
 
-119
-
-120
 121
-122
 
+122
 123
+124
+
+125
 
 Fassung gemäss Art. 17 der V vom 27. Juni 2007 über Diplome, Ausbildung,
 Weiterbildung und Berufsausübung in den universitären Medizinalberufen, in Kraft seit
@@ -1975,7 +1982,7 @@ SR 811.11
 
 Krankenversicherung
 
-3. Abschnitt:124 Zahnärzte und Zahnärztinnen
+3. Abschnitt:126 Zahnärzte und Zahnärztinnen
 Art. 42
 
 Zulassung
@@ -1987,7 +1994,7 @@ Art. 43
 Gleichwertigkeit wissenschaftlicher Befähigungsausweise
 
 Zahnärztinnen und Zahnärzten mit eidgenössischem Diplom gleichgestellt sind
-Zahnärztinnen und Zahnärzte, die über ein nach Artikel 15 des MedBG125 anerkanntes ausländisches Diplom oder über eine kantonale Bewilligung zur selbstständigen
+Zahnärztinnen und Zahnärzte, die über ein nach Artikel 15 des MedBG127 anerkanntes ausländisches Diplom oder über eine kantonale Bewilligung zur selbstständigen
 Berufsausübung gemäss Artikel 36 Absatz 3 MedBG verfügen.
 
 4. Abschnitt: Chiropraktoren und Chiropraktorinnen
@@ -1996,28 +2003,28 @@ Art. 44
 
 a.
 
-sie eine Ausbildung nach den Artikeln 14 und 33 des MedBG126 erfolgreich
+sie eine Ausbildung nach den Artikeln 14 und 33 des MedBG128 erfolgreich
 abgeschlossen haben;
 
 b.
 
-sie eine Weiterbildung nach den Artikeln 17–19 des MedBG erfolgreich abgeschlossen haben.127
+sie eine Weiterbildung nach den Artikeln 17–19 des MedBG erfolgreich abgeschlossen haben.129
 
-2 …128
+2 …130
 3 Die Bestimmungen über die Anwendung von ionisierenden Strahlen zu chiroprak-
 
 tischen Zwecken, insbesondere Artikel 11 der Strahlenschutzverordnung vom
-22. Juni 1994129, bleiben vorbehalten.
+22. Juni 1994131, bleiben vorbehalten.
 
-124
-
-125
 126
+
 127
-
 128
-
 129
+
+130
+
+131
 
 30
 
@@ -2042,9 +2049,9 @@ Verordnung
 Art. 45
 1 Die Hebammen haben nachzuweisen:
 
-a.130 das Diplom einer Schule für Hebammen, das von einer von den Kantonen
+a.132 das Diplom einer Schule für Hebammen, das von einer von den Kantonen
 gemeinsam bezeichneten Stelle anerkannt oder als gleichwertig anerkannt
-worden ist, oder ein nach dem Bundesgesetz vom 13. Dezember 2002131
+worden ist, oder ein nach dem Bundesgesetz vom 13. Dezember 2002133
 über die Berufsbildung anerkanntes Diplom;
 b.
 
@@ -2055,7 +2062,7 @@ c.
 
 eine Zulassung nach kantonalem Recht.
 
-2 …132
+2 …134
 
 6. Abschnitt:
 Personen, die auf ärztliche Anordnung hin Leistungen erbringen,
@@ -2075,12 +2082,12 @@ b.
 
 Ergotherapeut oder Ergotherapeutin;
 
-c.133 Pflegefachfrau oder Pflegefachmann;
+c.135 Pflegefachfrau oder Pflegefachmann;
 d.
 
 Logopäde oder Logopädin;
 
-e.134 Ernährungsberater oder Ernährungsberaterin.
+e.136 Ernährungsberater oder Ernährungsberaterin.
 2 Diese Personen müssen nach kantonalem Recht zugelassen sein und die übrigen
 
 Zulassungsvoraussetzungen erfüllen, welche in dieser Verordnung festgelegt sind.
@@ -2090,11 +2097,11 @@ Physiotherapeuten und Physiotherapeutinnen
 
 1 Die Physiotherapeuten und Physiotherapeutinnen haben nachzuweisen:
 
-130
-131
 132
 133
 134
+135
+136
 
 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5075). Siehe auch die SchlB
 dieser Änd. am Ende dieser Verordnung.
@@ -2110,17 +2117,17 @@ Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997
 
 Krankenversicherung
 
-a.135 das Diplom einer Schule für Physiotherapie, das von einer von den Kantonen
+a.137 das Diplom einer Schule für Physiotherapie, das von einer von den Kantonen
 gemeinsam bezeichneten Stelle anerkannt oder als gleichwertig anerkannt
-worden ist, oder ein nach dem Bundesgesetz vom 13. Dezember 2002136
+worden ist, oder ein nach dem Bundesgesetz vom 13. Dezember 2002138
 über die Berufsbildung anerkanntes Diplom;
-b.137 eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten, einer
+b.139 eine zweijährige praktische Tätigkeit bei einem Physiotherapeuten, einer
 Physiotherapeutin oder in einer Organisation der Physiotherapie, die nach
 dieser Verordnung zugelassen sind, in einer physikalisch-therapeutischen
 Spezialabteilung eines Spitals oder in einer fachärztlichen Praxis unter der
 Leitung eines Physiotherapeuten oder einer Physiotherapeutin, welche die
 Zulassungsvoraussetzungen dieser Verordnung erfüllen.
-2 …138
+2 …140
 
 Art. 48
 
@@ -2128,9 +2135,9 @@ Ergotherapeuten und Ergotherapeutinnen
 
 1 Die Ergotherapeuten und Ergotherapeutinnen haben nachzuweisen:
 
-a.139 das Diplom einer Schule für Ergotherapie, das von einer von den Kantonen
+a.141 das Diplom einer Schule für Ergotherapie, das von einer von den Kantonen
 gemeinsam bezeichneten Stelle anerkannt oder als gleichwertig anerkannt
-worden ist, oder ein nach dem Bundesgesetz vom 13. Dezember 2002140
+worden ist, oder ein nach dem Bundesgesetz vom 13. Dezember 2002142
 über die Berufsbildung anerkanntes Diplom;
 b.
 
@@ -2139,17 +2146,15 @@ Ergotherapeutin, die nach dieser Verordnung zugelassen sind, oder in einer
 Arztpraxis, einem Spital oder einer Organisation der Ergotherapie unter der
 Leitung eines Ergotherapeuten oder einer Ergotherapeutin, welche die Zulassungsvoraussetzungen dieser Verordnung erfüllen.
 
-2 …141
+2 …143
 
-Art. 49142
+Art. 49144
 
 Pflegefachfrau und Pflegefachmann
 
 Die Pflegefachfrauen und Pflegefachmänner haben nachzuweisen:
 a.
 
-135
-136
 137
 138
 139
@@ -2157,12 +2162,14 @@ a.
 141
 142
 143
+144
+145
 
 32
 
 das Diplom einer Schule für Gesundheits- und Krankenpflege, das von einer
 von den Kantonen gemeinsam bezeichneten Stelle anerkannt oder als gleichwertig anerkannt worden ist, oder ein nach dem Bundesgesetz vom
-13. Dezember 2002143 über die Berufsbildung anerkanntes Diplom;
+13. Dezember 2002145 über die Berufsbildung anerkanntes Diplom;
 
 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5075). Siehe auch die SchlB
 dieser Änd. am Ende dieser Verordnung.
@@ -2206,29 +2213,29 @@ Stomatologie),
 5. Psychologie (Entwicklungspsychologie, klinische Psychologie, pädagogische Psychologie einschliesslich Lernpsychologie, Sozialpsychologie),
 6. Recht (Sozialgesetzgebung);
 
-b.144 eine zweijährige praktische Tätigkeit in klinischer Logopädie mit überwiegender Erfahrung im Erwachsenenbereich, wovon mindestens ein Jahr in einem Spital unter fachärztlicher Leitung (Oto-Rhino-Laryngologie, Psychiatrie, Kinderpsychiatrie, Phoniatrie oder Neurologie) und in Begleitung eines
+b.146 eine zweijährige praktische Tätigkeit in klinischer Logopädie mit überwiegender Erfahrung im Erwachsenenbereich, wovon mindestens ein Jahr in einem Spital unter fachärztlicher Leitung (Oto-Rhino-Laryngologie, Psychiatrie, Kinderpsychiatrie, Phoniatrie oder Neurologie) und in Begleitung eines
 Logopäden oder einer Logopädin, welche die Zulassungsvoraussetzungen
 dieser Verordnung erfüllen; ein Jahr kann unter entsprechender fachärztlicher Leitung und in Begleitung eines Logopäden oder einer Logopädin, welche die Zulassungsvoraussetzungen dieser Verordnung erfüllen, in einer
 Facharztpraxis absolviert werden.
-Art. 50a145
+Art. 50a147
 
 Ernährungsberater und Ernährungsberaterinnen
 
 1 Die Ernährungsberater und Ernährungsberaterinnen haben nachzuweisen:
 
-a.146 das Diplom einer Schule für Ernährungsberatung, das von einer von den
+a.148 das Diplom einer Schule für Ernährungsberatung, das von einer von den
 Kantonen gemeinsam bezeichneten Stelle anerkannt oder als gleichwertig
 anerkannt worden ist, oder ein nach dem Bundesgesetz vom 13. Dezember
-2002147 über die Berufsbildung anerkanntes Diplom;
-144
+2002149 über die Berufsbildung anerkanntes Diplom;
+146
 
 Fassung gemäss Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3139).
-145 Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997
+147 Eingefügt durch Ziff. I der V vom 25. Nov. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 3139).
-146 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5075). Siehe auch die SchlB
+148 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5075). Siehe auch die SchlB
 dieser Änd. am Ende dieser Verordnung.
-147 SR 412.10
+149 SR 412.10
 
 33
 
@@ -2243,7 +2250,7 @@ einem Spital, einer Arztpraxis oder einer anderen privaten oder öffentlichen
 Organisation unter der Leitung eines Ernährungsberaters oder einer Ernährungsberaterin, welche die Zulassungsvoraussetzungen dieser Verordnung
 erfüllen.
 
-2 …148
+2 …150
 
 Art. 51
 
@@ -2254,10 +2261,10 @@ a.
 
 nach der Gesetzgebung des Kantons, in dem sie tätig sind, zugelassen sind;
 
-b.149 ihren örtlichen, zeitlichen, sachlichen und personellen Tätigkeitsbereich festgelegt haben;
-c.150 über das erforderliche Fachpersonal verfügen, das eine dem Tätigkeitsbereich entsprechende Ausbildung hat;
-d.151 über Einrichtungen verfügen, die dem Tätigkeitsbereich entsprechen;
-e.152 an Massnahmen zur Qualitätssicherung nach Artikel 77 teilnehmen, die gewährleisten, dass eine dem Tätigkeitsbereich entsprechende, qualitativ hoch
+b.151 ihren örtlichen, zeitlichen, sachlichen und personellen Tätigkeitsbereich festgelegt haben;
+c.152 über das erforderliche Fachpersonal verfügen, das eine dem Tätigkeitsbereich entsprechende Ausbildung hat;
+d.153 über Einrichtungen verfügen, die dem Tätigkeitsbereich entsprechen;
+e.154 an Massnahmen zur Qualitätssicherung nach Artikel 77 teilnehmen, die gewährleisten, dass eine dem Tätigkeitsbereich entsprechende, qualitativ hoch
 stehende und zweckmässige Krankenpflege erbracht wird.
 Art. 52
 
@@ -2268,17 +2275,17 @@ a.
 
 nach der Gesetzgebung des Kantons, in dem sie tätig sind, zugelassen sind;
 
-b.153 ihren örtlichen, zeitlichen, sachlichen und personellen Tätigkeitsbereich festgelegt haben;
-c.154 über das erforderliche Fachpersonal verfügen, das eine dem Tätigkeitsbereich entsprechende Ausbildung hat;
-d.155 über Einrichtungen verfügen, die dem Tätigkeitsbereich entsprechen;
-148
-149
+b.155 ihren örtlichen, zeitlichen, sachlichen und personellen Tätigkeitsbereich festgelegt haben;
+c.156 über das erforderliche Fachpersonal verfügen, das eine dem Tätigkeitsbereich entsprechende Ausbildung hat;
+d.157 über Einrichtungen verfügen, die dem Tätigkeitsbereich entsprechen;
 150
 151
 152
 153
 154
 155
+156
+157
 
 34
 
@@ -2302,9 +2309,9 @@ Fassung gemäss Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998
 
 Verordnung
 
-e.156 an Massnahmen zur Qualitätssicherung nach Artikel 77 teilnehmen, die gewährleisten, dass eine dem Tätigkeitsbereich entsprechende, qualitativ hoch
+e.158 an Massnahmen zur Qualitätssicherung nach Artikel 77 teilnehmen, die gewährleisten, dass eine dem Tätigkeitsbereich entsprechende, qualitativ hoch
 stehende und zweckmässige Ergotherapie erbracht wird.
-Art. 52a157
+Art. 52a159
 
 Organisationen der Physiotherapie
 
@@ -2354,8 +2361,8 @@ d.
 
 den übrigen von der Gesetzgebung des Bundes oder des Kantons festgesetzten Anforderungen an Laboratorien entsprechen;
 
-e.158 vom BAG anerkannt sind, wenn sie Untersuchungen zur Erkennung übertragbarer Krankheiten durchführen;
-ebis.159 über eine entsprechende Bewilligung des BAG verfügen, wenn sie zytooder molekulargenetische Untersuchungen durchführen;
+e.160 vom BAG anerkannt sind, wenn sie Untersuchungen zur Erkennung übertragbarer Krankheiten durchführen;
+ebis.161 über eine entsprechende Bewilligung des BAG verfügen, wenn sie zytooder molekulargenetische Untersuchungen durchführen;
 f.
 
 über zweckentsprechende Einrichtungen und das erforderliche Fachpersonal
@@ -2365,15 +2372,15 @@ g.
 
 die Zulassungsbedingungen nach Artikel 54 erfüllen.
 
-156
+158
 
 Fassung gemäss Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2272).
-157 Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Aug. 2009
+159 Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Aug. 2009
 (AS 2009 3525).
-158 Fassung gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Aug. 1998
+160 Fassung gemäss Ziff. I der V vom 15. Juni 1998, in Kraft seit 1. Aug. 1998
 (AS 1998 1818).
-159 Eingefügt durch Art. 37 Ziff. 2 der V vom 14. Febr. 2007 über genetische
+161 Eingefügt durch Art. 37 Ziff. 2 der V vom 14. Febr. 2007 über genetische
 Untersuchungen beim Menschen, in Kraft seit 1. April 2007 (AS 2007 651).
 
 35
@@ -2405,7 +2412,7 @@ c.
 
 die Offizin eines Apothekers oder einer Apothekerin sowie das Spitallaboratorium für Analysen nach Artikel 62 Absatz 1 Buchstabe a im Rahmen der
 Grundversorgung, die von einem anderen Leistungserbringer angeordnet
-sind.160
+sind.162
 
 2 Spitallaboratorien, die für den Eigenbedarf des Spitals Analysen durchführen, sind
 
@@ -2432,7 +2439,7 @@ Anforderungen an Einrichtungen sowie Qualifikation und Weiterbildung von Laborle
 bestimmter Analysen einzelne Zentren bestimmen und sie mit der Führung von
 Evaluationsregistern beauftragen.
 
-160
+162
 
 36
 
@@ -2445,7 +2452,7 @@ Verordnung
 
 5 Das Departement kann Ausführungsbestimmungen zu Absatz 1 Buchstabe a erlas-
 
-sen.161
+sen.163
 
 8. Abschnitt: Abgabestellen für Mittel und Gegenstände
 Art. 55
@@ -2453,7 +2460,7 @@ Wer nach kantonalem Recht zugelassen ist und mit einem Krankenversicherer einen
 Vertrag über die Abgabe von der Untersuchung oder Behandlung dienenden Mitteln
 und Gegenständen abschliesst, darf zu Lasten dieses Versicherers tätig sein.
 
-8a. Abschnitt:162 Geburtshäuser
+8a. Abschnitt:164 Geburtshäuser
 Art. 55a
 Wer nach kantonalem Recht zugelassen ist und mit einem Krankenversicherer einen
 Vertrag über die Abgabe von der Untersuchung oder Behandlung dienenden Mitteln
@@ -2484,11 +2491,11 @@ Wer nach kantonalem Recht zugelassen ist und mit einem Krankenversicherer einen
 Vertrag über die Durchführung von Transporten und Rettungen abschliesst, darf zu
 Lasten dieses Versicherers tätig sein.
 
-161
+163
 
 Eingefügt durch Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 3249).
-162 Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009
+164 Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5097).
 
 37
@@ -2524,7 +2531,7 @@ erwarten lassen.
 gutachtlich nachzuweisen und alle drei Jahre durch eine Kontrollanalyse durch die
 zuständige kantonale Instanz zu überprüfen.
 
-11. Abschnitt:163 Planungskriterien
+11. Abschnitt:165 Planungskriterien
 Art. 58a
 
 Grundsatz
@@ -2550,7 +2557,7 @@ von ihnen erlassenen Liste aufgeführt sind.
 
 tonalen Einrichtungen auf der Liste nach Artikel 58e zu sichern ist, damit die Versorgung gewährleistet ist. Dieses Angebot entspricht dem nach Absatz 1 ermittelten
 Versorgungsbedarf abzüglich des nach Absatz 2 ermittelten Angebots.
-163
+165
 
 38
 
@@ -2666,18 +2673,18 @@ c.
 
 Diagnosen im Rahmen von Absatz 2;
 
-d.164 Kennnummer der Versichertenkarte nach Artikel 3 Absatz 1 Buchstabe f der
-Verordnung vom 14. Februar 2007165 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung;
-e.166 Versichertennummer nach dem Bundesgesetz vom 20. Dezember 1946167
+d.166 Kennnummer der Versichertenkarte nach Artikel 3 Absatz 1 Buchstabe f der
+Verordnung vom 14. Februar 2007167 über die Versichertenkarte für die obligatorische Krankenpflegeversicherung;
+e.168 Versichertennummer nach dem Bundesgesetz vom 20. Dezember 1946169
 über die Alters- und Hinterlassenenversicherung.
 1bis Für die Bearbeitung der diagnosebezogenen Daten treffen die Versicherer die
-nach Artikel 20 der Verordnung vom 14. Juni 1993168 zum Bundesgesetz über den
+nach Artikel 20 der Verordnung vom 14. Juni 1993170 zum Bundesgesetz über den
 Datenschutz erforderlichen technischen und organisatorischen datensichernden
-Massnahmen.169
+Massnahmen.171
 1ter Zur Aufbewahrung der diagnosebezogenen Daten werden die Personalien der
 
 Versicherten pseudonymisiert. Die Aufhebung der Pseudonymisierung kann nur
-durch den Vertrauensarzt oder die Vertrauensärztin des Versicherers erfolgen.170
+durch den Vertrauensarzt oder die Vertrauensärztin des Versicherers erfolgen.172
 2 Versicherer
 
 und Leistungserbringer können in den Tarifverträgen vereinbaren,
@@ -2686,15 +2693,15 @@ Im Übrigen richtet sich die Bekanntgabe der Diagnose nach Artikel 42 Absätze 4
 und 5 des Gesetzes. Das Departement kann auf gemeinsamen Antrag der Versicherer
 und der Leistungserbringer einen gesamtschweizerisch gültigen, einheitlichen Diagnose-Code festlegen.
 
-164
-
-165
 166
 
 167
 168
+
 169
 170
+171
+172
 
 40
 
@@ -2719,23 +2726,23 @@ Verordnung
 3 Der Leistungserbringer muss für die von der obligatorischen Krankenpflegeversi-
 
 cherung übernommenen Leistungen und die anderen Leistungen zwei getrennte
-Rechnungen erstellen.171
+Rechnungen erstellen.173
 4 Bei
 
 Analysen erfolgt die Rechnungsstellung an den Schuldner der Vergütung
-ausschliesslich durch das Laboratorium, das die Analyse durchgeführt hat. Pauschaltarife nach Artikel 49 KVG bleiben vorbehalten.172
+ausschliesslich durch das Laboratorium, das die Analyse durchgeführt hat. Pauschaltarife nach Artikel 49 KVG bleiben vorbehalten.174
 
 5 Haben Versicherer und Leistungserbringer vereinbart, dass der Versicherer die
 
 Vergütung schuldet (System des Tiers payant), so hat der Leistungserbringer der
 versicherten Person die Kopie der Rechnung nach Artikel 42 Absatz 3 des Gesetzes
 zukommen zu lassen. Er kann mit dem Versicherer vereinbaren, dass dieser die
-Rechnungskopie zustellt.173
+Rechnungskopie zustellt.175
 
-3. Kapitel: Tarife und Preise174
-1. Abschnitt:175 Grundsätze
-Art. 59a176
-Art. 59b177
+3. Kapitel: Tarife und Preise176
+1. Abschnitt:177 Grundsätze
+Art. 59a178
+Art. 59b179
 
 Preisvergleiche
 
@@ -2745,7 +2752,7 @@ liste aufgeführt sind, veröffentlichen.
 2 Es kann auf Gesuch hin Privaten die Bekanntgabe von solchen Preisvergleichen
 
 bewilligen, wenn jede Werbung ausgeschlossen ist.
-Art. 59c178
+Art. 59c180
 
 Tarifgestaltung
 
@@ -2754,14 +2761,14 @@ Tarifgestaltung
 ob der Tarifvertrag namentlich folgenden Grundsätzen entspricht:
 a.
 
-171
-172
 173
 174
 175
 176
 177
 178
+179
+180
 
 Der Tarif darf höchstens die transparent ausgewiesenen Kosten der Leistung
 decken.
@@ -2804,7 +2811,7 @@ gewährleistet ist. Die zuständigen Behörden sind über die Resultate der Übe
 3 Die zuständige Behörde wendet die Absätze 1 und 2 bei Tariffestsetzungen nach
 
 den Artikeln 43 Absatz 5, 47 oder 48 des Gesetzes sinngemäss an.
-Art. 59d179
+Art. 59d181
 
 Leistungsbezogene Pauschalen
 
@@ -2838,7 +2845,7 @@ unterbreiten.
 ist, muss eine Differenzierung des Tarifes nach Art und Intensität der Leistung
 erlauben.
 
-179
+181
 
 42
 
@@ -2849,7 +2856,7 @@ Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009
 
 Verordnung
 
-Art. 59e180
+Art. 59e182
 
 Fallbeitrag
 
@@ -2865,8 +2872,8 @@ beitrag erneut zur Genehmigung unterbreiten.
 
 2 des Gesetzes sinngemäss.
 
-2. Abschnitt:181 Analysenliste
-Art. 60182
+2. Abschnitt:183 Analysenliste
+Art. 60184
 
 Veröffentlichung
 
@@ -2888,7 +2895,7 @@ die Aufnahme einer Analyse von ergänzenden Prüfungen abhängig zu machen.
 3 Eine in die Analysenliste aufgenommene Analyse ist zu streichen, wenn sie die
 
 Aufnahmebedingungen nicht mehr erfüllt.
-Art. 62183
+Art. 62185
 
 Separate Bezeichnung bestimmter Analysen
 
@@ -2904,13 +2911,13 @@ b.
 von Chiropraktoren und Chiropraktorinnen gestützt auf Artikel 25 Absatz 2
 Buchstabe b des Gesetzes veranlasst werden können;
 
-180
+182
 
 Eingefügt durch Ziff. I der V vom 22. Okt. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 5097). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-181 Ursprünglich 1. Abschn.
-182 Fassung gemäss Ziff. I der V vom 26. Juni 2002 (AS 2002 2129).
-183 Fassung gemäss Ziff. I der V vom 23. Febr. 2000, in Kraft seit 1. April 2000
+183 Ursprünglich 1. Abschn.
+184 Fassung gemäss Ziff. I der V vom 26. Juni 2002 (AS 2002 2129).
+185 Fassung gemäss Ziff. I der V vom 23. Febr. 2000, in Kraft seit 1. April 2000
 (AS 2000 889).
 
 43
@@ -2928,7 +2935,7 @@ veranlasst werden können.
 nommenen Analysen, für die der Tarif nach den Artikeln 46 und 48 des Gesetzes
 festgesetzt werden kann.
 
-3. Abschnitt:184 Arzneimittelliste mit Tarif
+3. Abschnitt:186 Arzneimittelliste mit Tarif
 Art. 63
 1 Die Arzneimittelliste mit Tarif (Art. 52 Abs. 1 Bst. a Ziff. 2 KVG) wird in der
 
@@ -2938,13 +2945,13 @@ Sammlung des Bundesrechts veröffentlicht.
 
 Bestimmungen über die Spezialitätenliste sinngemäss Anwendung.
 
-4. Abschnitt:185 Spezialitätenliste
-Art. 64186
+4. Abschnitt:187 Spezialitätenliste
+Art. 64188
 
 Veröffentlichung
 
 Das BAG veröffentlicht die Spezialitätenliste (Art. 52 Abs. 1 Bst. b KVG) in elektronischer Form.
-Art. 64a187
+Art. 64a189
 
 Begriffe
 
@@ -2961,15 +2968,15 @@ Wirkstoffe sowie seiner Darreichungsform und Dosierung austauschbar ist.
 sich von einem anderen vom Institut zugelassenen Arzneimittel (Basispräparat) mit
 Ausnahme der Bezeichnung und der Packung nicht unterscheidet.
 
-184
-185
 186
+187
+188
 
 Ursprünglich 2. Abschn.
 Ursprünglich 3. Abschn.
 Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 6837).
-187 Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717).
+189 Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717).
 
 44
 
@@ -2977,7 +2984,7 @@ Fassung gemäss Ziff. I der V vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008
 
 Verordnung
 
-Art. 65188
+Art. 65190
 
 Allgemeine Aufnahmebedingungen
 
@@ -2986,7 +2993,7 @@ Allgemeine Aufnahmebedingungen
 eine gültige Zulassung des Instituts verfügt.
 2 Arzneimittel, für die Publikumswerbung nach Artikel 2 Buchstabe b der Arznei-
 
-mittel-Werbeverordnung vom 17. Oktober 2001189 betrieben wird, werden nicht in
+mittel-Werbeverordnung vom 17. Oktober 2001191 betrieben wird, werden nicht in
 die Spezialitätenliste aufgenommen.
 3 Arzneimittel müssen wirksam, zweckmässig und wirtschaftlich sein.
 4 Die Inhaberinnen der Zulassungen für Originalpräparate müssen dem BAG die
@@ -2994,13 +3001,13 @@ die Spezialitätenliste aufgenommen.
 Nummern der Patente und der ergänzenden Schutzzertifikate sowie deren Ablaufdatum mit dem Gesuch um Aufnahme in die Spezialitätenliste angeben.
 5 Das BAG kann die Aufnahme mit Bedingungen und Auflagen verbinden.
 
-Art. 65a190
+Art. 65a192
 
 Beurteilung der Wirksamkeit
 
 Die Beurteilung der Wirksamkeit von allopathischen Arzneimitteln muss sich auf
 klinisch kontrollierte Studien abstützen.
-Art. 65b191
+Art. 65b193
 
 Beurteilung der Wirtschaftlichkeit im Allgemeinen
 
@@ -3018,7 +3025,7 @@ unvollständig vorgenommen werden kann.
 
 schaftlichkeit eines Originalpräparates angemessen zu berücksichtigen. Zur Abgeltung dieser Kosten wird im Preis ein Innovationszuschlag berücksichtigt, wenn das
 Arzneimittel in der medizinischen Behandlung einen Fortschritt bedeutet.
-Art. 65c192
+Art. 65c194
 
 Beurteilung der Wirtschaftlichkeit bei Generika
 
@@ -3026,17 +3033,17 @@ Beurteilung der Wirtschaftlichkeit bei Generika
 
 Kosten für die Entwicklung im Vergleich zum Originalpräparat berücksichtigt.
 
-188
-189
 190
+191
+192
 
 Fassung gemäss Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
 SR 812.212.5
 Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I
 der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
-191 Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I
+193 Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I
 der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
-192 Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I
+194 Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717). Fassung gemäss Ziff. I
 der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
 
 45
@@ -3081,7 +3088,7 @@ e.
 mindestens 60 Prozent tiefer ist, sofern das Schweizer Marktvolumen des
 Originalpräparates und von dessen Co-Marketing-Arzneimittel während vier
 Jahren vor Patentablauf im Durchschnitt pro Jahr 25 Millionen Franken
-übersteigt.193
+übersteigt.195
 
 3 Massgebend für die Berechnung des Fabrikabgabepreises des Generikums ist das
 
@@ -3096,7 +3103,7 @@ Institutes enthalten.
 die Spezialitätenliste aufgenommen werden, werden nach der Preisüberprüfung zur
 Wahrung des Abstands preislich angepasst.
 
-Art. 65d194
+Art. 65d196
 
 Überprüfung der Aufnahmebedingungen alle drei Jahre
 
@@ -3104,11 +3111,11 @@ Art. 65d194
 
 sind, alle drei Jahre daraufhin, ob sie die Aufnahmebedingungen noch erfüllen.
 
-193
+195
 
 Fassung gemäss Ziff. I der V vom 2. Febr. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 653).
-194 Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
+196 Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
 
 46
 
@@ -3123,7 +3130,7 @@ ckung, dass der geltende Höchstpreis zu hoch ist, so verfügt das BAG auf den
 3 Die Inhaberinnen der Zulassungen haben dem BAG alle notwendigen Unterlagen
 
 zuzustellen. Das Departement erlässt zum Verfahren der Überprüfung nähere Vorschriften.
-Art. 65e195
+Art. 65e197
 
 Überprüfung der Aufnahmebedingungen nach Patentablauf
 
@@ -3136,19 +3143,19 @@ Entwicklung nicht mehr berücksichtigt.
 3 Ergibt die Überprüfung der Wirtschaftlichkeit, dass der geltende Höchstpreis zu
 
 hoch ist, so verfügt das BAG eine Preissenkung.
-Art. 66196
+Art. 66198
 
 Indikationserweiterung
 
 1 Lässt das Institut für ein Originalpräparat, das ohne Limitierung in der Speziali-
 
 tätenliste aufgenommen ist, eine neue Indikation zu, so überprüft das BAG das
-Originalpräparat erneut daraufhin, ob die Aufnahmebedingungen erfüllt sind.197
+Originalpräparat erneut daraufhin, ob die Aufnahmebedingungen erfüllt sind.199
 2 Die Inhaberinnen der Zulassungen für Originalpräparate müssen das BAG unauf-
 
 gefordert informieren, sobald ihnen das Institut die Zulassung einer neuen Indikation
 für ihr Originalpräparat erteilt hat.
-Art. 66a198
+Art. 66a200
 
 Limitierungsänderung
 
@@ -3156,19 +3163,19 @@ Limitierungsänderung
 
 such um Änderung oder Aufhebung einer Limitierung, so überprüft das BAG die
 Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit des Arzneimittels.
-2 …199
+2 …201
 
-Art. 66b200
+Art. 66b202
 
 Co-Marketing-Arzneimittel
 
 Ist ein nach den Artikeln 65a–66a zu überprüfendes Originalpräparat auch Basispräparat eines Co-Marketing-Arzneimittels, so wird dieses gleichzeitig mit dem Basispräparat überprüft.
-195
-196
 197
 198
 199
 200
+201
+202
 
 Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
 Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1717). Siehe auch die SchlB
@@ -3183,7 +3190,7 @@ Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717).
 47
 
 832.102
-Art. 67201
+Art. 67203
 
 Krankenversicherung
 
@@ -3191,11 +3198,11 @@ Preise
 
 1 Die Spezialitätenliste enthält die bei Abgabe durch Apothekerinnen und Apothe-
 
-ker, Ärztinnen und Ärzte sowie Spitäler und Pflegeheime massgebenden Höchstpreise.202
-1bis Der Höchstpreis besteht aus dem Fabrikabgabepreis und dem Vertriebsanteil.203
+ker, Ärztinnen und Ärzte sowie Spitäler und Pflegeheime massgebenden Höchstpreise.204
+1bis Der Höchstpreis besteht aus dem Fabrikabgabepreis und dem Vertriebsanteil.205
 1ter Der Fabrikabgabepreis gilt die Leistungen, Abgaben inbegriffen, der Herstel-
 
-lungs- und der Vertriebsfirma bis zur Ausgabe ab Lager in der Schweiz ab.204
+lungs- und der Vertriebsfirma bis zur Ausgabe ab Lager in der Schweiz ab.206
 1quater Der Vertriebsanteil gilt die logistischen Leistungen ab. Er setzt sich wie folgt
 zusammen:
 
@@ -3208,7 +3215,7 @@ Zuschlag (preisbezogener Zuschlag), namentlich für Kapitalkosten, Lagerhaltung 
 
 b.
 
-für Arzneimittel, die aufgrund der Einteilung des Instituts nicht verschreibungspflichtig sind, aus einem preisbezogenen Zuschlag.205
+für Arzneimittel, die aufgrund der Einteilung des Instituts nicht verschreibungspflichtig sind, aus einem preisbezogenen Zuschlag.207
 
 2 Für die Erhöhung der in der Spezialitätenliste festgesetzten Preise bedarf es einer
 
@@ -3222,20 +3229,20 @@ b.
 seit der Aufnahme oder der letzten Preiserhöhung mindestens zwei Jahre
 verstrichen sind.
 
-2bis …206
+2bis …208
 2ter Übersteigt der bei der Aufnahme eines Arzneimittels in die Spezialitätenliste
 
 dem verfügten Höchstpreis zugrunde gelegte Fabrikabgabepreis den bei der Überprüfung der Wirtschaftlichkeit ermittelten Fabrikabgabepreis um mehr als 3 Prozent
 und betragen die dadurch erzielten Mehreinnahmen mindestens 20 000 Franken, so
 kann das BAG den Inhaberinnen der Zulassung für ein Arzneimittel zur Rückerstat-
 
-201
-202
 203
 204
 205
-
 206
+207
+
+208
 
 48
 
@@ -3256,9 +3263,9 @@ Ziff. I der V vom 1. Juli 2009, mit Wirkung seit 1. Okt. 2009 (AS 2009 4245).
 
 Verordnung
 
-tung der seit der Aufnahme erzielten Mehreinnahmen an die gemeinsame Einrichtung nach Artikel 18 des Gesetzes verpflichten.207
-3 …208
-4 …209
+tung der seit der Aufnahme erzielten Mehreinnahmen an die gemeinsame Einrichtung nach Artikel 18 des Gesetzes verpflichten.209
+3 …210
+4 …211
 
 Art. 68
 
@@ -3275,15 +3282,15 @@ b.
 der in der jeweils geltenden Liste enthaltene Preis ohne Zustimmung des
 BAG erhöht wird;
 
-c.210 die Inhaberin der Zulassung für ein Originalpräparat die gemäss Artikel 65
+c.212 die Inhaberin der Zulassung für ein Originalpräparat die gemäss Artikel 65
 Absatz 5 verfügten Auflagen und Bedingungen nicht erfüllt;
-d.211 die Inhaberin der Zulassung des Arzneimittels direkt oder indirekt Publikumswerbung dafür betreibt;
-e.212 die Gebühren oder Kosten nach Artikel 71 nicht rechtzeitig entrichtet werden.
+d.213 die Inhaberin der Zulassung des Arzneimittels direkt oder indirekt Publikumswerbung dafür betreibt;
+e.214 die Gebühren oder Kosten nach Artikel 71 nicht rechtzeitig entrichtet werden.
 2 Streichungen werden drei Monate nach ihrer Veröffentlichung im Bulletin des
 
 BAG (Art. 72 Bst. a) wirksam. Beim Vorliegen besonderer Gründe werden sie mit
-der Veröffentlichung wirksam.213
-Art. 69214
+der Veröffentlichung wirksam.215
+Art. 69216
 
 Gesuche
 
@@ -3293,10 +3300,8 @@ litätenliste ist beim BAG einzureichen.
 2 Für jede Änderung eines in die Spezialitätenliste aufgenommenen Arzneimittels
 
 oder seines Preises ist ein neues Gesuch einzureichen. Bei Änderung in der Zusammensetzung der Wirkstoffe ist dem Gesuch die geänderte Zulassung des Instituts
-beizulegen.215
+beizulegen.217
 
-207
-208
 209
 210
 211
@@ -3304,6 +3309,8 @@ beizulegen.215
 213
 214
 215
+216
+217
 
 Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2129). Fassung gemäss Ziff. I
 der V vom 26. April 2006 (AS 2006 1717).
@@ -3331,10 +3338,10 @@ Krankenversicherung
 Aufnahmebedingungen erfüllt sind.
 4 Das Gesuch um Aufnahme in die Spezialitätenliste kann eingereicht werden, wenn
 
-die vom Institut im Rahmen der Voranzeige nach Artikel 6 der Arzneimittelverordnung vom 17. Oktober 2001216 bestätigten Angaben zur Indikation und zur Dosierung vorliegen. Das BAG tritt auf das Gesuch ein, sobald ihm die dazu gehörende
-Dokumentation vollständig vorliegt.217
-Art. 69a218
-Art. 70219
+die vom Institut im Rahmen der Voranzeige nach Artikel 6 der Arzneimittelverordnung vom 17. Oktober 2001218 bestätigten Angaben zur Indikation und zur Dosierung vorliegen. Das BAG tritt auf das Gesuch ein, sobald ihm die dazu gehörende
+Dokumentation vollständig vorliegt.219
+Art. 69a220
+Art. 70221
 
 Aufnahme ohne Gesuche
 
@@ -3342,7 +3349,7 @@ Das BAG kann ein vom Institut zugelassenes Arzneimittel, das für die medizinisc
 Behandlung von grosser Bedeutung ist, auch ohne Antrag des Herstellers oder
 Importeurs oder gegen dessen Antrag in die Spezialitätenliste aufnehmen oder darin
 belassen. Es legt dabei die Höhe der Vergütung fest, die der Versicherer zu übernehmen hat.
-Art. 70a220
+Art. 70a222
 
 Nähere Vorschriften
 
@@ -3373,16 +3380,16 @@ aufgeführte Packung ist jährlich eine Gebühr zu bezahlen. Diese deckt die Kos
 der Herausgabe der Spezialitätenliste.
 4 Das Departement setzt die Höhe der Gebühren fest.
 
-216
-217
 218
+219
+220
 
 SR 812.212.21
 Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1717).
 Eingefügt durch Ziff. I der V vom 26. Juni 2002 (AS 2002 2129). Aufgehoben durch
 Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Aug. 2007 (AS 2007 3573).
-219 Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1717).
-220 Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
+221 Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1717).
+222 Eingefügt durch Ziff. I der V vom 1. Juli 2009, in Kraft seit 1. Okt. 2009 (AS 2009 4245).
 
 50
 
@@ -3390,7 +3397,7 @@ Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Aug. 2007 (AS 2007 3573).
 
 Verordnung
 
-Art. 71a221
+Art. 71a223
 
 Übernahme der Kosten eines Arzneimittels der Spezialitätenliste
 ausserhalb der genehmigten Fachinformation oder Limitierung
@@ -3419,7 +3426,7 @@ Versicherers nach vorgängiger Konsultation des Vertrauensarztes oder der Vertra
 
 therapeutischen Nutzen stehen. Der Versicherer bestimmt die Höhe der Vergütung.
 Der in der Spezialitätenliste aufgeführte Preis gilt als Höchstpreis.
-Art. 71b222
+Art. 71b224
 
 Übernahme der Kosten eines nicht in die Spezialitätenliste
 aufgenommenen Arzneimittels
@@ -3441,11 +3448,11 @@ Versicherers nach vorgängiger Konsultation des Vertrauensarztes oder der Vertra
 4 Die zu übernehmenden Kosten müssen in einem angemessenen Verhältnis zum
 
 therapeutischen Nutzen stehen. Der Versicherer bestimmt die Höhe der Vergütung.
-221
+223
 
 Eingefügt durch Ziff. I der V vom 2. Febr. 2011, in Kraft seit 1. März 2011
 (AS 2011 653).
-222 Eingefügt durch Ziff. I der V vom 2. Febr. 2011, in Kraft seit 1. März 2011
+224 Eingefügt durch Ziff. I der V vom 2. Febr. 2011, in Kraft seit 1. März 2011
 (AS 2011 653).
 
 51
@@ -3454,26 +3461,26 @@ Eingefügt durch Ziff. I der V vom 2. Febr. 2011, in Kraft seit 1. März 2011
 
 Krankenversicherung
 
-5. Abschnitt:223
+5. Abschnitt:225
 Gemeinsame Bestimmungen für die Analysenliste,
-die Arzneimittelliste mit Tarif und die Spezialitätenliste224
+die Arzneimittelliste mit Tarif und die Spezialitätenliste226
 Art. 72
 
-Veröffentlichungen im Bulletin des BAG225
+Veröffentlichungen im Bulletin des BAG227
 
-Im Bulletin des BAG werden veröffentlicht:226
+Im Bulletin des BAG werden veröffentlicht:228
 a.
 
 Streichungen aus der Spezialitätenliste;
 
-b.227 andere Änderungen der Spezialitätenliste;
+b.229 andere Änderungen der Spezialitätenliste;
 c.
 
 Änderungen der Arzneimittelliste mit Tarif, die keine Neuauflage dieser Liste erfordern;
 
-d.228 Änderungen der Analysenliste, die ausserhalb der jährlichen Publikationen
+d.230 Änderungen der Analysenliste, die ausserhalb der jährlichen Publikationen
 wirksam werden;
-e.229 Änderungen der Mittel- und Gegenständeliste (Art. 33 Bst. e), die ausserhalb
+e.231 Änderungen der Mittel- und Gegenständeliste (Art. 33 Bst. e), die ausserhalb
 der jährlichen Publikationen wirksam werden.
 Art. 73
 
@@ -3488,20 +3495,20 @@ Gesuche und Vorschläge
 Das BAG kann, nach Anhören der zuständigen Kommission, Weisungen über die
 Form, den Inhalt und die Einreichungsfrist von Gesuchen betreffend die Spezialitätenliste und Vorschläge betreffend die Analysenliste oder die Arzneimittelliste mit
 Tarif erlassen.
-Art. 75230
+Art. 75232
 
 Nähere Vorschriften
 
 Das Departement erlässt, nach Anhören der zuständigen Kommissionen, nähere
 Vorschriften über die Erstellung der Listen.
-223
-224
 225
 226
 227
 228
 229
 230
+231
+232
 
 52
 
@@ -3572,8 +3579,8 @@ men nach Artikel 58 Absatz 3 des Gesetzes fest.
 Krankenversicherung
 
 5. Titel: Finanzierung
-1. Kapitel: Reserven, Rechnungslegung und Revision231
-1. Abschnitt:232 Reserven
+1. Kapitel: Reserven, Rechnungslegung und Revision233
+1. Abschnitt:234 Reserven
 Art. 78
 
 Bestimmung der Reserven
@@ -3589,11 +3596,11 @@ Marktwert oder, wo ein solcher nicht verfügbar ist, der Marktwert eines verglei
 möglichst genau entspricht.
 4 Bei der Bestimmung der Aktiven und des Werts der Verpflichtungen werden die
 
-Bilanzpositionen des Versicherungsgeschäftes nach dem Versicherungsvertragsgesetz vom 2. April 1908233 nicht berücksichtigt.234
+Bilanzpositionen des Versicherungsgeschäftes nach dem Versicherungsvertragsgesetz vom 2. April 1908235 nicht berücksichtigt.236
 5 Das Departement kann die Einzelheiten der Bewertung der Aktiven und der Ver-
 
 pflichtungen festlegen.
-Art. 78a235
+Art. 78a237
 
 Mindesthöhe der Reserven
 
@@ -3606,11 +3613,11 @@ mit einer Wahrscheinlichkeit von 99 Prozent überschreiten.
 
 fest. Dieses umfasst:
 
-231
-232
 233
 234
 235
+236
+237
 
 54
 
@@ -3671,7 +3678,7 @@ Departement legt den Zeitpunkt der Einreichung fest.
 Art. 79
 Aufgehoben
 
-2. Abschnitt:236 Anlage des Vermögens
+2. Abschnitt:238 Anlage des Vermögens
 Art. 80
 
 Geltungsbereich
@@ -3680,13 +3687,13 @@ Geltungsbereich
 2 Als Vermögen der Versicherer gelten deren Kapitalanlagen, einschliesslich der
 
 Immobilien, und deren den Kapitalanlagen zugeordnete flüssige Mittel. Nicht als
-Vermögen gelten die Werte des Versicherungsgeschäftes nach dem Versicherungsvertragsgesetz vom 2. April 1908237.
+Vermögen gelten die Werte des Versicherungsgeschäftes nach dem Versicherungsvertragsgesetz vom 2. April 1908239.
 
-236
+238
 
 Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 6155). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-237 SR 221.229.1
+239 SR 221.229.1
 
 55
 
@@ -3808,8 +3815,8 @@ Begrenzungen der Anlagen
 
 begrenzt. Anlagen nach Artikel 80d Absatz 1 Buchstabe a sind auf 20 Prozent des
 Vermögens je Schuldnerin oder Schuldner begrenzt, wenn eine Bank nach dem
-Bankengesetz vom 8. November 1934238 oder die Post nach dem Postgesetz vom
-30. April 1997239 Schuldnerin ist. Diese Begrenzungen gelten nicht für Forderungen
+Bankengesetz vom 8. November 1934240 oder die Post nach dem Postgesetz vom
+30. April 1997241 Schuldnerin ist. Diese Begrenzungen gelten nicht für Forderungen
 gegenüber der Eidgenossenschaft, den Kantonen und schweizerischen Pfandbriefinstituten.
 3 Anlagen nach Artikel 80d Absatz 1 Buchstabe c sind auf 25 Prozent des Vermö-
 
@@ -3818,8 +3825,8 @@ gens begrenzt.
 
 gens begrenzt, wobei:
 
-238
-239
+240
+241
 
 a.
 
@@ -3860,7 +3867,7 @@ Kollektive Anlagen
 
 1 Die Anlagen nach Artikel 80d Absatz 1 können über schweizerische und auslän-
 
-dische kollektive Anlagen im Sinne der Artikel 8, 9 und 119 Absatz 1 des Bundesgesetzes vom 23. Juni 2006240 über die kollektiven Kapitalanlagen erfolgen.
+dische kollektive Anlagen im Sinne der Artikel 8, 9 und 119 Absatz 1 des Bundesgesetzes vom 23. Juni 2006242 über die kollektiven Kapitalanlagen erfolgen.
 2 Jede kollektive Anlage:
 
 a.
@@ -3888,7 +3895,7 @@ stärksten Begrenzung zugeordnet.
 
 nommen von dieser Begrenzung sind kollektive Anlagen, sofern:
 
-240
+242
 
 58
 
@@ -3935,7 +3942,7 @@ Art. 80i
 
 Ausschluss der Effektenleihe
 
-Die Effektenleihe (Art. 75 Abs. 2 der Aufsichtsverordnung vom 9. Nov. 2005241)
+Die Effektenleihe (Art. 75 Abs. 2 der Aufsichtsverordnung vom 9. Nov. 2005243)
 sowie der Verkauf von Wertschriften mit der Verpflichtung, die gleiche Menge und
 Gattung an Wertschriften später wieder zurückzukaufen, sind unzulässig.
 
@@ -3964,7 +3971,7 @@ die Taggeldversicherung.
 (Art. 75 Abs. 2 KVG) führen, richten ihr Rechnungswesen so ein, dass sie die jährlichen Betriebsergebnisse jedes Kollektivvertrages ausweisen können.
 3 Das BAG kann zur Rechnungsführung Weisungen erteilen. Fehlen Weisungen, so
 
-sind die Artikel 662a und 957–963 OR242 anwendbar.
+sind die Artikel 662a und 957–963 OR244 anwendbar.
 Art. 82
 
 Kontenplan und Regeln für die Rechnungsführung
@@ -3973,8 +3980,8 @@ Für die Durchführung der sozialen Krankenversicherung erarbeiten die Versicher
 gemeinsam einen einheitlichen Kontenplan und einheitliche Regeln für die Rechnungsführung und reichen sie dem BAG zur Genehmigung ein. Mit der Genehmigung werden diese Grundlagen für alle Versicherer verbindlich. Können sich die
 Versicherer nicht einigen, erlässt das Departement im Einvernehmen mit dem Eidgenössischen Justiz- und Polizeidepartement die entsprechenden Richtlinien.
 
-241
-242
+243
+244
 
 SR 961.011
 SR 220
@@ -4033,14 +4040,14 @@ Mitteilungen an das BAG
 den Jahres die Bilanz, die Betriebsrechnung und einen Bericht zum abgeschlossenen
 Geschäftsjahr einzureichen. Der Beschluss des zuständigen Organs des Versicherers
 über die Genehmigung der Rechnung kann spätestens bis zum 30. Juni nachgereicht
-werden.243
+werden.245
 2 Die Versicherer haben dem BAG bis zum 31. Juli des laufenden Geschäftsjahres
 
 ein Budget für das folgende Geschäftsjahr einzureichen.
 3 Die Bilanz, die Betriebsrechnungen und das Budget sind auf den vom BAG erstell-
 
 ten Formularen einzureichen.
-Art. 85a244
+Art. 85a246
 
 Veröffentlichung
 
@@ -4053,11 +4060,11 @@ Verfügung.
 zahlen nach Artikel 31 Absatz 2 enthalten. Das BAG kann weitere Anforderungen
 an den Inhalt des Geschäftsberichts festlegen.
 
-243
+245
 
 Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 3573).
-244 Eingefügt durch Ziff. I der V vom 6. Juni 2003 (AS 2003 3249). Fassung gemäss Ziff. I
+246 Eingefügt durch Ziff. I der V vom 6. Juni 2003 (AS 2003 3249). Fassung gemäss Ziff. I
 der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006 (AS 2005 5639).
 
 60
@@ -4068,23 +4075,23 @@ Verordnung
 
 3 Eine Konzernrechnung wird in den Fällen erstellt, die in den Bestimmungen des
 
-OR245 über die Aktiengesellschaften vorgesehen sind.
+OR247 über die Aktiengesellschaften vorgesehen sind.
 
 4. Abschnitt: Revision
-Art. 86246
+Art. 86248
 
 Revisionsstelle
 
 1 Jeder Versicherer bezeichnet eine externe Revisionsstelle.
 2 Soweit für Versicherer keine besonderen Vorschriften bestehen, sind die Vorschrif-
 
-ten des OR247 über die Revisionsstelle bei Aktiengesellschaften entsprechend anwendbar.
+ten des OR249 über die Revisionsstelle bei Aktiengesellschaften entsprechend anwendbar.
 3 Als Revisionsstelle können tätig sein:
 
 a.
 
 natürliche Personen und Revisionsunternehmen, die als Revisionsexpertinnen oder Revisionsexperten im Sinne des Revisionsaufsichtsgesetzes vom
-16. Dezember 2005248 zugelassen sind;
+16. Dezember 2005250 zugelassen sind;
 
 b.
 
@@ -4109,16 +4116,16 @@ Aufgaben der Revisionsstelle
 
 1 Die Revisionsstelle führt jährlich eine ordentliche Revision nach den Bestimmun-
 
-gen des OR249 und dieser Verordnung durch. Sie prüft überdies, ob die Geschäftsführung für die korrekte und ordnungsgemässe Geschäftsabwicklung Gewähr bietet,
+gen des OR251 und dieser Verordnung durch. Sie prüft überdies, ob die Geschäftsführung für die korrekte und ordnungsgemässe Geschäftsabwicklung Gewähr bietet,
 namentlich ob sie zweckmässig organisiert ist und die gesetzlichen und internen
-Bestimmungen einhält. Das BAG kann im Einzelfall weitere Prüfpunkte festlegen.250
+Bestimmungen einhält. Das BAG kann im Einzelfall weitere Prüfpunkte festlegen.252
 
-245
-246
 247
 248
 249
 250
+251
+252
 
 SR 220
 Fassung gemäss Anhang Ziff. II 8 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
@@ -4145,7 +4152,7 @@ Berichte der Revisionsstelle
 1 Die
 
 Revisionsstelle erstellt über die jährliche Revision die Berichte nach den
-Bestimmungen des OR251.252
+Bestimmungen des OR253.254
 
 2 Zwei
 
@@ -4153,7 +4160,7 @@ vollständige und übereinstimmende Exemplare jedes Berichtes sind dem
 zuständigen Organ des Versicherers sowie dem BAG im Original einzureichen. Die
 Berichte über die jährliche Revision sind bis zum 31. Mai des folgenden Jahres und
 die Berichte über die Zwischenrevisionen innert drei Monaten seit der Durchführung
-der Kontrollen einzureichen.253
+der Kontrollen einzureichen.255
 
 3 Stellt die Revisionsstelle wesentliche Mängel, Unregelmässigkeiten, Missstände
 
@@ -4172,11 +4179,11 @@ Art. 89
 Angabe der Prämien
 
 Der Versicherer hat gegenüber jeder versicherten Person klar zu unterscheiden zwischen den Prämien:
-a.254 der obligatorischen Krankenpflegeversicherung, wobei der Prämienanteil für
+a.256 der obligatorischen Krankenpflegeversicherung, wobei der Prämienanteil für
 den Einschluss des Unfallrisikos gesondert aufzuführen ist;
 
-251
-252
+253
+254
 
 b.
 
@@ -4193,9 +4200,9 @@ der weiteren Versicherungsarten.
 SR 220
 Fassung gemäss Anhang Ziff. II 8 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
 in Kraft seit 1. Jan. 2008 (AS 2007 3989).
-253 Fassung gemäss Anhang Ziff. II 8 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
+255 Fassung gemäss Anhang Ziff. II 8 der Revisionsaufsichtsverordnung vom 22. Aug. 2007,
 in Kraft seit 1. Jan. 2008 (AS 2007 3989).
-254 Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1717).
+256 Fassung gemäss Ziff. I der V vom 26. April 2006 (AS 2006 1717).
 
 62
 
@@ -4203,12 +4210,12 @@ in Kraft seit 1. Jan. 2008 (AS 2007 3989).
 
 Verordnung
 
-Art. 90255
+Art. 90257
 
 Prämienbezahlung
 
 Die Prämien sind im Voraus und in der Regel monatlich zu bezahlen.
-Art. 90a256
+Art. 90a258
 
 Vergütungszinsen
 
@@ -4218,10 +4225,10 @@ geschuldete Prämien, die vom Versicherer zurückerstattet oder verrechnet werde
 sowie für vom Versicherer zu ersetzende Prämiendifferenzen nach Artikel 7 Absätze 5 und 6 KVG, sofern die Forderung 3000 Franken übersteigt und vom Versicherer nicht innert sechs Monaten beglichen wird.
 2 Der Satz für den Vergütungszins beträgt 5 Prozent im Jahr. Für die Berechnung
 
-gelten die Vorschriften von Artikel 7 der Verordnung vom 11. September 2002257
+gelten die Vorschriften von Artikel 7 der Verordnung vom 11. September 2002259
 über den Allgemeinen Teil des Sozialversicherungsrechts sinngemäss.
-Art. 90b258
-Art. 90c259
+Art. 90b260
+Art. 90c261
 
 Minimale Prämie
 
@@ -4248,18 +4255,18 @@ a.
 
 b.
 
-10 Prozent zwischen der Region 2 und der Region 3.260
+10 Prozent zwischen der Region 2 und der Region 3.262
 
 2 Für die in den Artikeln 3, 4 und 5 bezeichneten Personen, die der schweizerischen
 
 Versicherung unterstehen, kann der Versicherer die Prämien nach den ausgewiesenen Kostenunterschieden regional nach ihrem Wohnort abstufen.
 
-255
-256
 257
 258
 259
 260
+261
+262
 
 Fassung gemäss Ziff. I der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007
 (AS 2007 3573).
@@ -4280,22 +4287,22 @@ Krankenversicherung
 3 Die Abstufung nach Altersgruppen für Versicherte nach Artikel 61 Absatz 3 des
 
 Gesetzes erfolgt aufgrund der Geburtsjahre.
-Art. 91a261
+Art. 91a263
 
 Prämienreduktion bei anderweitiger Versicherung
 
-1 …262
+1 …264
 2 Die Versicherer müssen die Prämien der Krankenpflegeversicherung derjenigen
 
-Personen, die eine obligatorische Versicherung nach dem UVG263 abgeschlossen
-haben, während der Dauer der Unfalldeckung reduzieren.264
+Personen, die eine obligatorische Versicherung nach dem UVG265 abgeschlossen
+haben, während der Dauer der Unfalldeckung reduzieren.266
 3 Die Versicherer können die Prämien der Krankenpflegeversicherung derjenigen
 
 Personen, die eine freiwillige Versicherung oder eine Abredeversicherung nach dem
-UVG abgeschlossen haben, während der Dauer der Unfalldeckung reduzieren.265
+UVG abgeschlossen haben, während der Dauer der Unfalldeckung reduzieren.267
 4 Die Prämien dürfen nur um den Prämienanteil für die Unfalldeckung reduziert
 
-werden, höchstens aber um 7 Prozent.266
+werden, höchstens aber um 7 Prozent.268
 Art. 92
 
 Prämientarife
@@ -4326,12 +4333,12 @@ mien ebenfalls anzugeben und die entsprechenden Versicherungsbedingungen beizule
 
 dem Versicherer Weisungen für die Festsetzung der Prämien der folgenden Geschäftsjahre erteilen.
 
-261
-262
 263
 264
 265
 266
+267
+268
 
 64
 
@@ -4347,9 +4354,9 @@ Eingefügt durch Ziff. I der V vom 26. April 2006 (AS 2006 1717).
 
 Verordnung
 
-1a. Abschnitt:267
+1a. Abschnitt:269
 Prämien der Versicherten mit Wohnort in einem Mitgliedstaat
-der Europäischen Gemeinschaft, in Island oder Norwegen268
+der Europäischen Gemeinschaft, in Island oder Norwegen270
 Art. 92a
 
 Prämienerhebung
@@ -4363,23 +4370,23 @@ Prämienberechnung
 1 Der Versicherer berechnet für die Versicherten, die in einem Mitgliedstaat der
 
 Europäischen Gemeinschaft, in Island oder Norwegen wohnen, die Prämien je
-Staat.269
+Staat.271
 2 Innerhalb eines der in Absatz 1 genannten Staaten kann er die Prämien nach den
 
 ausgewiesenen Kostenunterschieden regional abstufen; es können höchstens drei
-regionale Abstufungen gemacht werden. Artikel 61 Absatz 3 des Gesetzes ist anwendbar.270
+regionale Abstufungen gemacht werden. Artikel 61 Absatz 3 des Gesetzes ist anwendbar.272
 3 Bei der Festlegung der Prämien berücksichtigt der Versicherer:
 
-267
-268
 269
 270
 271
+272
+273
 
 a.
 
 bei den Versicherten, für die aufgrund der Artikel 94 und 95 der Verordnung
-(EWG) Nr. 574/72271 eine Rückvergütung der Leistungen auf der Grundlage
+(EWG) Nr. 574/72273 eine Rückvergütung der Leistungen auf der Grundlage
 von Pauschalbeträgen vorgesehen ist:
 1. die Kosten der Vergütung der Pauschalbeträge,
 2. einen Zuschlag für die Bildung der Reserven nach den Artikeln 78–78c,
@@ -4408,25 +4415,25 @@ L 38 vom 12. Februar 1999).
 832.102
 2.
 
-Art. 92c274
+Art. 92c276
 
 Krankenversicherung
 
 einen Zuschlag für die Bildung der Reserven nach den Artikeln 78–78c
 und von Rückstellungen nach Artikel 83 Absatz 1, für die Deckung der
 Verwaltungskosten nach Artikel 84 sowie für eine Risikoabgabe nach
-Artikel 4 Absätze 2 und 5 der Verordnung vom 12. April 1995272 über
-den Risikoausgleich in der Krankenversicherung.273
+Artikel 4 Absätze 2 und 5 der Verordnung vom 12. April 1995274 über
+den Risikoausgleich in der Krankenversicherung.275
 Rechnungsführung
 
 Die Versicherer führen für Versicherte nach Artikel 92b Absatz 3 Buchstaben a und
 b nach Mitgliedstaat der Europäischen Gemeinschaft, nach Island und Norwegen
 getrennt Rechnung.
 
-1b. Abschnitt:275
-Prämien von nothilfeberechtigten Personen nach Artikel 82 AsylG276
+1b. Abschnitt:277
+Prämien von nothilfeberechtigten Personen nach Artikel 82 AsylG278
 Art. 92d
-1 Auf nothilfeberechtigte Personen nach Artikel 82 AsylG277 sind die Artikel 82a
+1 Auf nothilfeberechtigte Personen nach Artikel 82 AsylG279 sind die Artikel 82a
 AsylG und 105a KVG sinngemäss anwendbar.
 2 Die Fälligkeit der Prämien einer nothilfeberechtigten Person wird auf Verlangen
 
@@ -4449,12 +4456,12 @@ gung und des Aufschlags die Fälligkeit von späteren Prämien erneut sistiert.
 die Kostenbeteiligung und der Aufschlag nicht bezahlt sind. Artikel 7 Absatz 4 KVG
 bleibt vorbehalten.
 
-272
-273
 274
 275
 276
 277
+278
+279
 
 66
 
@@ -4476,7 +4483,7 @@ Verordnung
 vorherigen Prämien ab dem ersten Tag des Monats aufgehoben, in dem eine versicherte Person:
 a.
 
-nach Artikel 83 AuG278 provisorisch aufgenommen wird,
+nach Artikel 83 AuG280 provisorisch aufgenommen wird,
 
 b.
 
@@ -4507,7 +4514,7 @@ Versicherung betreiben, bei der Versicherte eine höhere Franchise als nach Arti
 betragen für Erwachsene und junge Erwachsene 500, 1000, 1500, 2000 und 2500
 Franken, für Kinder 100, 200, 300, 400, 500 und 600 Franken. Ein Versicherer kann
 für Erwachsene und junge Erwachsene unterschiedliche Franchisen anbieten. Die
-Angebote des Versicherers müssen für den ganzen Kanton gelten.279
+Angebote des Versicherers müssen für den ganzen Kanton gelten.281
 2 Der jährliche Höchstbetrag des Selbstbehalts entspricht jenem von Artikel 103
 
 Absatz 2.
@@ -4515,8 +4522,8 @@ Absatz 2.
 
 ihre Kostenbeteiligung das Zweifache des Höchstbetrages je Kind (wählbare Franchise und Selbstbehalt nach Art. 103 Abs. 2) nicht übersteigen. Wurden für die Kinder unterschiedliche Franchisen gewählt, so setzt der Versicherer die Höchstbeteiligung fest.
 
-278
-279
+280
+281
 
 SR 142.20
 Fassung gemäss Ziff. I der V vom 26. Mai 2004, in Kraft seit 1. Jan. 2005
@@ -4538,11 +4545,11 @@ erfolgen.
 2 Der Wechsel zu einer tieferen Franchise, in eine andere Versicherungsform oder zu
 
 einem anderen Versicherer ist unter Einhaltung der in Artikel 7 Absätze 1 und 2 des
-Gesetzes festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.280
+Gesetzes festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.282
 3 Wechselt die versicherte Person den Versicherer auf Grund von Artikel 7 Absatz 2,
 
 3 oder 4 des Gesetzes während des Kalenderjahres, so behält sie die beim bisherigen
-Versicherer gewählte Franchise, sofern der übernehmende Versicherer diese Versicherungsform führt. Artikel 103 Absatz 4 ist sinngemäss anwendbar.281
+Versicherer gewählte Franchise, sofern der übernehmende Versicherer diese Versicherungsform führt. Artikel 103 Absatz 4 ist sinngemäss anwendbar.283
 Art. 95
 
 c. Prämien
@@ -4553,12 +4560,12 @@ gen der ordentlichen Versicherung ausgehen. Die Versicherer haben dafür zu sorg
 dass die Versicherten beider Versicherungsformen im versicherungstechnisch erforderlichen Masse an die Reserven und an den Risikoausgleich beitragen.
 1bis Die Versicherer legen den Betrag, um den sie eine Prämie herabsetzen, aufgrund
 
-versicherungsmässiger Erfordernisse fest. Sie halten die in Absatz 2bis und Artikel 90c vorgeschriebenen maximalen Prämienreduktionen ein.282
-2 …283
+versicherungsmässiger Erfordernisse fest. Sie halten die in Absatz 2bis und Artikel 90c vorgeschriebenen maximalen Prämienreduktionen ein.284
+2 …285
 2bis Die Prämienreduktion je Kalenderjahr darf nicht höher sein als 70 Prozent des
 von den Versicherten mit der Wahl der höheren Franchise übernommenen Risikos,
-sich an den Kosten zu beteiligen.284
-3 …285
+sich an den Kosten zu beteiligen.286
+3 …287
 
 Art. 96
 
@@ -4571,12 +4578,12 @@ Versicherung betreiben, bei der eine Prämienermässigung gewährt wird, wenn di
 versicherte Person während eines Jahres keine Leistungen in Anspruch genommen
 hat (Bonusversicherung). Ausgenommen sind Leistungen für Mutterschaft sowie für
 medizinische Prävention.
-280
-281
 282
 283
 284
 285
+286
+287
 
 68
 
@@ -4616,12 +4623,12 @@ ordentlichen Versicherung zur Bonusversicherung ist nur auf den Beginn eines
 Kalenderjahres möglich.
 2 Der Wechsel zu einer anderen Versicherungsform oder zu einem anderen Ver-
 
-sicherer ist unter Einhaltung der in Artikel 7 Absätze 1 und 2 des Gesetzes festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.286
+sicherer ist unter Einhaltung der in Artikel 7 Absätze 1 und 2 des Gesetzes festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.288
 3 Wechselt die versicherte Person den Versicherer auf Grund von Artikel 7 Absatz 2,
 
 3 oder 4 des Gesetzes während des Kalenderjahres, so hat der übernehmende Versicherer die leistungsfreie Zeit in der Bonusversicherung des bisherigen Versicherers
 anzurechnen, sofern er die Bonusversicherung führt und die versicherte Person
-dieser beitritt.287
+dieser beitritt.289
 Art. 98
 
 c. Prämien
@@ -4633,11 +4640,11 @@ die Versicherten der ordentlichen Versicherung und der Bonusversicherung im vers
 
 Prämien der ordentlichen Versicherung.
 
-286
+288
 
 Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003
 (AS 2003 3249).
-287 Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003
+289 Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003
 (AS 2003 3249).
 
 69
@@ -4681,7 +4688,7 @@ a. Grundsatz
 sicherungen betreiben, bei denen die Wahl der Leistungserbringer eingeschränkt ist.
 2 Bei einer Versicherung mit eingeschränkter Wahl der Leistungserbringer kann der
 
-Versicherer auf die Erhebung des Selbstbehaltes und der Franchise ganz oder teilweise verzichten.288
+Versicherer auf die Erhebung des Selbstbehaltes und der Franchise ganz oder teilweise verzichten.290
 Art. 100
 
 b. Bei- und Austritt
@@ -4695,18 +4702,18 @@ betreffende Versicherungsform betreibt.
 geschränkter Wahl der Leistungserbringer ist jederzeit möglich.
 3 Der Wechsel zu einer anderen Versicherungsform oder zu einem anderen Ver-
 
-sicherer ist unter Einhaltung der in Artikel 7 Absätze 1 und 2 des Gesetzes festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.289
+sicherer ist unter Einhaltung der in Artikel 7 Absätze 1 und 2 des Gesetzes festgesetzten Kündigungsfristen auf das Ende eines Kalenderjahres möglich.291
 4 Der Wechsel des Versicherers während des Kalenderjahres auf Grund von Arti-
 
-kel 7 Absatz 2, 3 oder 4 des Gesetzes bleibt vorbehalten.290
+kel 7 Absatz 2, 3 oder 4 des Gesetzes bleibt vorbehalten.292
 
-288
+290
 
 Fassung gemäss Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2272).
-289 Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003
+291 Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003
 (AS 2003 3249).
-290 Eingefügt durch Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003
+292 Eingefügt durch Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Okt. 2003
 (AS 2003 3249).
 
 70
@@ -4738,7 +4745,7 @@ Versicherung des betreffenden Versicherers liegen.
 eine Institution, die der Durchführung einer Versicherung mit eingeschränkter Wahl der Leistungserbringer dient, ihre Leistungen für Versicherte von
 mehreren Versicherern, kann für die Versicherten eine einheitliche Prämie festgelegt
 werden.
-Art. 101a291
+Art. 101a293
 
 Besondere Versicherungsformen für Versicherte mit Wohnort
 in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island
@@ -4756,7 +4763,7 @@ Festlegung von Prämienermässigungen im Sinne von Artikel 101 Absätze 2 und 3 
 dem Umstand Rechnung zu tragen, dass sich diese Versicherten auch im Wohnland
 behandeln lassen können.
 
-291
+293
 
 Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung gemäss Ziff. I der
 V vom 22. Mai 2002 (AS 2002 1633).
@@ -4784,12 +4791,12 @@ Franchise und Selbstbehalt
 1 Die
 
 Franchise nach Artikel 64 Absatz 2 Buchstabe a des Gesetzes beträgt
-300 Franken je Kalenderjahr.292
+300 Franken je Kalenderjahr.294
 
 2 Der
 
 jährliche Höchstbetrag des Selbstbehaltes nach Artikel 64 Absatz 2 Buchstabe b des Gesetzes beläuft sich auf 700 Franken für Erwachsene und 350 Franken
-für Kinder.293
+für Kinder.295
 
 3 Massgebend für die Erhebung der Franchise und des Selbstbehaltes ist das Behand-
 
@@ -4804,19 +4811,19 @@ die Versicherten.
 
 weniger als ein Kalenderjahr angelegt ist, eine Pauschale für Franchise und Selbstbehalt bei Inanspruchnahme von Leistungen erheben. Diese Pauschale beträgt
 250 Franken innerhalb eines Zeitraumes von 90 Tagen. Sie darf nicht in Verbindung
-mit besonderen Versicherungsformen nach den Artikeln 93–101a angeboten werden.294
+mit besonderen Versicherungsformen nach den Artikeln 93–101a angeboten werden.296
 6 Bei Versicherten, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in
 
 Island, Liechtenstein oder Norwegen wohnen und die bei einem Aufenthalt in der
 Schweiz aufgrund von Artikel 95a des Gesetzes Anspruch auf internationale Leistungsaushilfe haben, wird eine Pauschale für Franchise und Selbstbehalt erhoben.
 
-292
+294
 
 Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 3249).
-293 Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004
+295 Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004
 (AS 2003 3249).
-294 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5075).
+296 Fassung gemäss Ziff. I der V vom 3. Dez. 2004 (AS 2004 5075).
 
 72
 
@@ -4825,12 +4832,12 @@ Fassung gemäss Ziff. I der V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004
 Verordnung
 
 Diese Pauschale beträgt für Erwachsene 92 Franken und für Kinder 33 Franken
-innerhalb eines Zeitraumes von 30 Tagen.295
+innerhalb eines Zeitraumes von 30 Tagen.297
 7 Für Versicherte, die in einem Mitgliedstaat der Europäischen Gemeinschaft, in
 
 Island oder Norwegen wohnen und in der Schweiz erwerbstätig sind und für Versicherte, die in Belgien, Deutschland, Frankreich, den Niederlanden, Österreich oder
-Ungarn wohnen und sich aufgrund von Artikel 95a Buchstabe a des Gesetzes wahlweise im Wohnstaat oder in der Schweiz behandeln lassen können, gelten die Absätze 1–4 sinngemäss.296
-Art. 104297
+Ungarn wohnen und sich aufgrund von Artikel 95a Buchstabe a des Gesetzes wahlweise im Wohnstaat oder in der Schweiz behandeln lassen können, gelten die Absätze 1–4 sinngemäss.298
+Art. 104299
 
 Beitrag an die Kosten des Spitalaufenthalts
 
@@ -4873,7 +4880,7 @@ einen bestimmten Umfang erreicht haben.
 1bis Das Departement bezeichnet die Arzneimittel, für die nach Artikel 64 Absatz 6
 
 Buchstabe a des Gesetzes ein höherer Selbstbehalt zu entrichten ist, und bestimmt
-dessen Höhe.298
+dessen Höhe.300
 2 Ist ein höherer als der in Artikel 64 Absatz 2 Buchstabe b des Gesetzes festgelegte
 
 Selbstbehalt zu entrichten, wird der den gesetzlichen Ansatz übersteigende Betrag
@@ -4884,15 +4891,15 @@ Departement bezeichnet die Leistungen, für die nach Artikel 64 Absatz 6
 Buchstabe b des Gesetzes die Kostenbeteiligung herabgesetzt oder aufgehoben ist.
 Es bestimmt die Höhe der herabgesetzten Kostenbeteiligung.
 
-295
+297
 
 Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung gemäss Ziff. I der
 V vom 6. Juni 2003, in Kraft seit 1. Jan. 2004 (AS 2003 3249).
-296 Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung gemäss Ziff. I der
+298 Eingefügt durch Ziff. I der V vom 3. Juli 2001 (AS 2002 915). Fassung gemäss Ziff. I der
 V vom 9. Nov. 2005, in Kraft seit 1. Febr. 2006 (AS 2005 5639).
-297 Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
+299 Fassung gemäss Ziff. I der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 6161).
-298 Eingefügt durch Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
+300 Eingefügt durch Ziff. I der V vom 9. Nov. 2005, in Kraft seit 1. Jan. 2006
 (AS 2005 5639).
 
 73
@@ -4902,19 +4909,19 @@ V vom 9. Nov. 2005, in Kraft seit 1. Febr. 2006 (AS 2005 5639).
 Krankenversicherung
 
 3bis Das Departement bezeichnet die Leistungen, welche nach Artikel 64 Absatz 6
-Buchstabe d des Gesetzes von der Franchise ausgenommen sind.299
+Buchstabe d des Gesetzes von der Franchise ausgenommen sind.301
 4 Vor Erlass der Bestimmungen nach den Absätzen 1, 3 und 3bis hört das Departe-
 
-ment die zuständige Kommission an.300
+ment die zuständige Kommission an.302
 
-3a. Kapitel:301 Nichtbezahlung von Prämien und Kostenbeteiligungen
+3a. Kapitel:303 Nichtbezahlung von Prämien und Kostenbeteiligungen
 Art. 105a
 
 Verzugszins
 
 Der Satz für den Verzugszins auf fälligen Prämien nach Artikel 26 Absatz 1 ATSG
 beträgt 5 Prozent im Jahr.
-Art. 105b302
+Art. 105b304
 
 Mahnverfahren
 
@@ -4926,18 +4933,18 @@ muss sie getrennt von allfälligen anderen Zahlungsausständen zustellen.
 
 nicht entstanden wären, so kann der Versicherer angemessene Bearbeitungsgebühren
 erheben, sofern er in seinen allgemeinen Bestimmungen über die Rechte und Pflichten der Versicherten eine entsprechende Regelung vorsieht.
-Art. 105c303
+Art. 105c305
 
 Ausschluss der Verrechnung
 
 Der Versicherer darf die Versicherungsleistungen nicht mit geschuldeten Prämien
 oder Kostenbeteiligungen verrechnen.
-Art. 105d304
+Art. 105d306
 
 Meldung der zuständigen kantonalen Behörde
 
 Der Kanton meldet dem Versicherer die zuständige kantonale Behörde.
-Art. 105e305
+Art. 105e307
 
 Meldungen über Betreibungen
 
@@ -4945,13 +4952,13 @@ Meldungen über Betreibungen
 
 Schuldner, die betrieben werden, bekannt, so muss er ihr folgende Personendaten
 melden:
-299
-300
 301
 302
 303
 304
 305
+306
+307
 
 74
 
@@ -4996,7 +5003,7 @@ die AHV-Versichertennummer.
 
 zusetzen, bis er entschieden hat, ob er die Forderungen aus der obligatorischen
 Krankenpflegeversicherung übernimmt.
-Art. 105f306
+Art. 105f308
 
 Meldungen über Verlustscheine
 
@@ -5009,7 +5016,7 @@ abrechnung der im Vorjahr ausgestellten Verlustscheine und den dazugehörigen
 Revisionsbericht. Die Abrechnung enthält eine Zusammenstellung der Gesuche um
 Übernahme der Forderungen nach Artikel 64a Absatz 3 des Gesetzes und eine
 Zusammenstellung der Rückerstattungen nach Artikel 64a Absatz 5 des Gesetzes.
-Art. 105g307
+Art. 105g309
 
 Personendaten
 
@@ -5036,26 +5043,26 @@ e.
 
 die AHV-Versichertennummer.
 
-Art. 105h308
+Art. 105h310
 
 Datenaustausch
 
 Das Departement kann die technischen und organisatorischen Vorgaben für den
 Datenaustausch zwischen Kantonen und Versicherern festlegen.
 
-306
+308
 
 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3527).
-307 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
+309 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3527).
-308 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
+310 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3527).
 
 75
 
 832.102
-Art. 105i309
+Art. 105i311
 
 Krankenversicherung
 
@@ -5064,7 +5071,7 @@ Einem Verlustschein gleichzusetzende Rechtstitel
 Einem Verlustschein im Sinne von Artikel 64a Absatz 3 des Gesetzes sind Verfügungen über die Ausrichtung von Ergänzungsleistungen oder gleichwertige
 Rechtstitel, die das Fehlen von finanziellen Mitteln der versicherten Person belegen,
 gleichgesetzt. Der Kanton bezeichnet die Verfügungen und die betroffenen Rechtstitel.
-Art. 105j310
+Art. 105j312
 
 Revisionsstelle
 
@@ -5102,7 +5109,7 @@ Ausstellung eines Verlustscheins.
 3 Der Kanton übernimmt die Kosten der Revisionsstelle, wenn er eine andere Revi-
 
 sionsstelle als diejenige nach Artikel 86 bezeichnet.
-Art. 105k311
+Art. 105k313
 
 Zahlungen der Kantone an die Versicherer
 
@@ -5114,13 +5121,13 @@ die zuständige kantonale Behörde dem Versicherer die Personendaten nach Artike
 die Forderungen nach Artikel 64a Absatz 4 des Gesetzes nach Abzug der Rückerstattungen nach Artikel 64a Absatz 5 des Gesetzes bis zum 30. Juni. Übersteigen die
 Rückerstattungen die Forderungen, so zahlt der Versicherer dem aktuellen Wohnkanton bis zum 30. Juni den Differenzbetrag zurück.
 
-309
+311
 
 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3527).
-310 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
+312 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3527).
-311 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
+313 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3527).
 
 76
@@ -5134,7 +5141,7 @@ Verordnung
 lustschein gedeckt ist, der dem Kanton in Rechnung gestellt wurde, und wurde die
 Prämienverbilligung dem Versicherer vor der Schlussabrechnung mitgeteilt, so zieht
 der Versicherer die Prämienverbilligung von seiner nächsten Schlussabrechnung ab.
-Art. 105l312
+Art. 105l314
 
 Wechsel des Versicherers bei Säumigkeit
 
@@ -5154,7 +5161,7 @@ bei ihm versichert ist und frühestens auf den nächstmöglichen Termin nach Art
 Absätze 1 und 2 des Gesetzes den Versicherer wechseln kann. Der Versicherer muss
 zudem den neuen Versicherer innerhalb von 60 Tagen darüber informieren, dass die
 versicherte Person weiterhin bei ihm versichert ist.
-Art. 105m313 Versicherte mit Wohnort in einem Mitgliedstaat der
+Art. 105m315 Versicherte mit Wohnort in einem Mitgliedstaat der
 Europäischen Union, in Island oder in Norwegen
 1 Ist es nach dem Recht eines Mitgliedstaats der Europäischen Union, Islands oder
 
@@ -5176,11 +5183,11 @@ auf Rentnerinnen und Rentnern sowie deren Familienangehörige; der Versicherer �
 2 Ist es nach dem Recht eines Mitgliedstaats der Europäischen Union, Islands oder
 
 Norwegens nicht möglich, dass der Schweizer Versicherer die unbezahlten Prämien
-312
+314
 
 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3527).
-313 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
+315 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3527).
 
 77
@@ -5199,9 +5206,9 @@ Prämien und Kostenbeteiligungen sowie die angefallenen Verzugszinse bezahlt sin
 Der Versicherer darf während eines Aufschubs der Übernahme der Kosten die
 Versicherungsleistungen mit geschuldeten Prämien oder Kostenbeteiligungen verrechnen.
 
-4. Kapitel:314 Prämienverbilligung durch die Kantone
-1. Abschnitt: Anspruchsberechtigte315
-Art. 106316
+4. Kapitel:316 Prämienverbilligung durch die Kantone
+1. Abschnitt: Anspruchsberechtigte317
+Art. 106318
 
 Prämienverbilligung durch die Kantone für Versicherte mit einer
 Aufenthaltsbewilligung, die mindestens drei Monate gültig ist
@@ -5212,11 +5219,11 @@ Art. 106a
 
 Prämienverbilligung durch die Kantone für Versicherte, die in einem
 Mitgliedstaat der Europäischen Gemeinschaft, in Island oder
-Norwegen wohnen317
+Norwegen wohnen319
 
 1 Die Prämienverbilligung richtet sich nach Artikel 65a des Gesetzes:
 
-314
+316
 
 a.
 
@@ -5235,10 +5242,10 @@ Schweiz erwerbstätig ist oder eine Leistung der schweizerischen Arbeitslosenver
 
 Fassung gemäss Ziff. I der V vom 3. Juli 2001, in Kraft seit 1. Juni 2002
 (AS 2002 915).
-315 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
+317 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3527).
-316 Fassung gemäss Ziff. I der V vom 22. Mai 2002 (AS 2002 1633).
-317 Fassung gemäss Ziff. I der V vom 22. Mai 2002 (AS 2002 1633).
+318 Fassung gemäss Ziff. I der V vom 22. Mai 2002 (AS 2002 1633).
+319 Fassung gemäss Ziff. I der V vom 22. Mai 2002 (AS 2002 1633).
 
 78
 
@@ -5250,9 +5257,9 @@ Verordnung
 
 nisse der in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder
 Norwegen wohnenden Versicherten das Einkommen und das Reinvermögen derjenigen Familienangehörigen, die dem Verfahren nach Artikel 66a des Gesetzes
-unterstellt sind, nicht berücksichtigen.318
+unterstellt sind, nicht berücksichtigen.320
 
-2. Abschnitt:319 Durchführung der Prämienverbilligung
+2. Abschnitt:321 Durchführung der Prämienverbilligung
 Art. 106b
 
 Meldungen des Kantons
@@ -5300,8 +5307,8 @@ der Prämienrechnung an. Er darf die Prämienverbilligung nicht auf dem Versiche
 
 seine restlichen Prämienforderungen für das laufende Kalenderjahr und seine anderen fälligen Forderungen aus der obligatorischen Krankenpflegeversicherung, für die
 kein Verlustschein vorliegt, kleiner sind als:
-318
-319
+320
+321
 
 Fassung gemäss Ziff. I der V vom 22. Mai 2002 (AS 2002 1633).
 Eingefügt durch Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
@@ -5320,7 +5327,7 @@ verbilligt werden kann und wonach kleine Beträge nicht ausgerichtet werden;
 
 b.
 
-der vom Kanton gewährte Pauschalbeitrag für die obligatorische Krankenpflegeversicherung nach Artikel 10 Absatz 3 Buchstabe d des Bundesgesetzes vom 6. Oktober 2006320 über Ergänzungsleistungen zur Alters-,
+der vom Kanton gewährte Pauschalbeitrag für die obligatorische Krankenpflegeversicherung nach Artikel 10 Absatz 3 Buchstabe d des Bundesgesetzes vom 6. Oktober 2006322 über Ergänzungsleistungen zur Alters-,
 Hinterlassenen- und Invalidenversicherung.
 
 6 Der Kanton kann vorsehen, dass der Versicherer ihm die Personendaten nach
@@ -5344,7 +5351,7 @@ Kosten
 Die Kantone und die Versicherer tragen die ihnen aus dem Vollzug der Prämienverbilligung erwachsenden Kosten.
 
 2. Teil: Freiwillige Taggeldversicherung
-Art. 107321
+Art. 107323
 
 Finanzierungsverfahren
 
@@ -5354,19 +5361,19 @@ Art. 108
 Prämientarife
 
 Artikel 92 ist sinngemäss anwendbar.
-Art. 108a322
+Art. 108a324
 
 Prämienbezahlung, Verzugs- und Vergütungszinsen
 
 Die Artikel 90, 90a, und 105a sind sinngemäss anwendbar.
 
-320
-321
+322
+323
 
 SR 831.30
 Fassung gemäss Ziff. I der V vom 22. Juni 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 3449).
-322 Eingefügt durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3908). Fassung gemäss Ziff. I
+324 Eingefügt durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3908). Fassung gemäss Ziff. I
 der V vom 27. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3573).
 
 80
@@ -5387,26 +5394,26 @@ der Höhe des Taggeldes, wie sie für die anderen Versicherten gelten, der Tagge
 1. Titel: Leistungskoordination
 1. Kapitel: Verhältnis zu anderen Sozialversicherungen
 1. Abschnitt: Abgrenzung der Leistungspflicht
-Art. 110323
+Art. 110325
 
 Grundsatz
 
-Soweit in einem Versicherungsfall Leistungen der Krankenversicherung mit gleichartigen Leistungen der Unfallversicherung nach dem UVG324, der Militärversicherung, der Alters- und Hinterlassenenversicherung, der Invalidenversicherung oder
-dem Erwerbsersatzgesetz vom 25. September 1952325 für Dienstleistende und bei
-Mutterschaft zusammentreffen, gehen die Leistungen dieser anderen Sozialversicherungen vor. Artikel 128 der Verordnung vom 20. Dezember 1982326 über die Unfallversicherung bleibt vorbehalten.
+Soweit in einem Versicherungsfall Leistungen der Krankenversicherung mit gleichartigen Leistungen der Unfallversicherung nach dem UVG326, der Militärversicherung, der Alters- und Hinterlassenenversicherung, der Invalidenversicherung oder
+dem Erwerbsersatzgesetz vom 25. September 1952327 für Dienstleistende und bei
+Mutterschaft zusammentreffen, gehen die Leistungen dieser anderen Sozialversicherungen vor. Artikel 128 der Verordnung vom 20. Dezember 1982328 über die Unfallversicherung bleibt vorbehalten.
 Art. 111
 
 Unfallmeldung
 
 Die Versicherten haben Unfälle, die nicht bei einem UVG-Versicherer oder bei der
 Militärversicherung angemeldet sind, ihrem Krankenversicherer zu melden. Sie
-haben Auskunft zu geben über:327
+haben Auskunft zu geben über:329
 
-323
-324
 325
 326
 327
+328
+329
 
 a.
 
@@ -5441,8 +5448,8 @@ Im Verhältnis zur Unfallversicherung und zur Militärversicherung
 
 1 Ist bei Krankheit oder Unfall die Leistungspflicht der Unfallversicherung nach
 
-UVG328 oder der Militärversicherung zweifelhaft, so darf der Krankenversicherer
-die bei ihm versicherten Leistungen ohne Antrag bei voller Wahrung seiner Rückerstattungsrechte von sich aus vorläufig ausrichten.329
+UVG330 oder der Militärversicherung zweifelhaft, so darf der Krankenversicherer
+die bei ihm versicherten Leistungen ohne Antrag bei voller Wahrung seiner Rückerstattungsrechte von sich aus vorläufig ausrichten.331
 2 Ist eine Person bei mehreren Krankenversicherern für Taggeld versichert, so ist
 
 jeder dieser Versicherer vorleistungspflichtig.
@@ -5453,12 +5460,12 @@ Im Verhältnis zur Invalidenversicherung
 Hat sich eine versicherte Person sowohl beim Krankenversicherer als auch bei der
 Invalidenversicherung zum Leistungsbezug angemeldet, so hat der Krankenversicherer vorläufig für die Krankenpflegekosten Gutsprache zu erteilen oder Zahlungen zu
 leisten, bis feststeht, welche Versicherung den Fall übernimmt.
-Art. 114330
+Art. 114332
 
 Informationspflicht
 
 Der vorleistende Krankenversicherer macht die versicherte Person auf die Rückerstattungsordnung von Artikel 71 ATSG aufmerksam.
-Art. 115331
+Art. 115333
 Art. 116
 
 Unterschiedliche Tarife
@@ -5472,15 +5479,15 @@ Tarif und dem vom Krankenversicherer angewandten Tarif nachzuzahlen.
 gütet, als aufgrund der für die anderen Versicherungen geltenden Tarife geschuldet
 gewesen wäre, so haben ihm die Leistungserbringer die Differenz zurückzuerstatten.
 
-328
-329
+330
+331
 
 SR 832.20
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3908).
-330 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+332 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3908).
-331 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3908).
+333 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3908).
 
 82
 
@@ -5530,11 +5537,11 @@ den rückvergütungspflichtigen Versicherer geltenden Tarife geschuldet gewesen
 wäre, müssen die Leistungserbringer dem rückvergütungsberechtigten Versicherer
 die Differenz zurückerstatten.
 
-4. Abschnitt:332 Informationspflicht der Versicherer
+4. Abschnitt:334 Informationspflicht der Versicherer
 Art. 120
 Die Versicherten sind über die Bekanntgabe von Daten (Art. 84a KVG) und über
 geleistete Verwaltungshilfe (Art. 32 Abs. 2 ATSG und Art. 82 KVG) zu informieren.
-332
+334
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3908).
@@ -5549,7 +5556,7 @@ Art. 121
 Aufgehoben
 
 2. Kapitel: Überentschädigung
-Art. 122333
+Art. 122335
 1 Eine Überentschädigung bei Sachleistungen liegt in dem Masse vor, als die jewei-
 
 ligen Sozialversicherungsleistungen für denselben Gesundheitsschaden namentlich
@@ -5568,23 +5575,23 @@ gemäss den Artikeln 67–77 des Gesetzes versichert, gilt als Überentschädigu
 ist jeder Versicherer im Verhältnis des von ihm versicherten Taggeldes zum Gesamtbetrag der versicherten Taggelder leistungspflichtig.
 
 …
-Art. 123–126334
+Art. 123–126336
 
 4. Teil:
-Verfügung, Kosten der Bekanntgabe und Publikation von Daten335
-Art. 127336
+Verfügung, Kosten der Bekanntgabe und Publikation von Daten337
+Art. 127338
 
 Verfügung
 
 Wird eine Verfügung auf Grund von Artikel 51 Absatz 2 ATSG verlangt, so hat der
 Versicherer sie innerhalb von 30 Tagen zu erlassen.
-Art. 128–129337
+Art. 128–129339
 
-333
-334
 335
 336
 337
+338
+339
 
 84
 
@@ -5601,15 +5608,15 @@ Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3908).
 
 Verordnung
 
-…338
-Art. 130339
+…340
+Art. 130341
 
-Kosten der Bekanntgabe und Publikation von Daten340
+Kosten der Bekanntgabe und Publikation von Daten342
 
 1 In den Fällen nach Artikel 84a Absatz 5 des Gesetzes wird eine Gebühr erhoben,
 wenn die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder
 besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
-Artikeln 14 und 16 der Verordnung vom 10. September 1969341 über Kosten und
+Artikeln 14 und 16 der Verordnung vom 10. September 1969343 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für
 
@@ -5621,7 +5628,7 @@ anderen wichtigen Gründen ermässigt oder erlassen werden.
 
 5. Teil: Schlussbestimmungen
 1. Titel: Übergangsbestimmungen
-Art. 131342
+Art. 131344
 Art. 132
 
 Bestehende Versicherungsverhältnisse
@@ -5643,16 +5650,16 @@ licher Basis eine Fortdauer des Versicherungsschutzes nach dem 31. Dezember 1996
 anbieten. Der Vertrag kann bei der gleichen Krankenkasse oder bei einem anderen
 Versicherer nach Artikel 11 des Gesetzes abgeschlossen werden. Die Finanzierung
 von Leistungen, welche denjenigen der obligatorischen Krankenpflegeversicherung
-338
-339
+340
+341
 
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3908).
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2911).
-340 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+342 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3908).
-341 SR 172.041.0
-342 Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+343 SR 172.041.0
+344 Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 85
@@ -5662,11 +5669,11 @@ Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 Krankenversicherung
 
 entsprechen, richtet sich nach den Grundsätzen der sozialen Krankenversicherung.
-Die Versicherungsverhältnisse unterliegen dem Versicherungsvertragsgesetz343.344
+Die Versicherungsverhältnisse unterliegen dem Versicherungsvertragsgesetz345.346
 4 Läuft eine vor dem 1. Januar 1997 begonnene Behandlung nach diesem Datum
 
-weiter, so hat die Krankenkasse das Versicherungsverhältnis bis zum Abschluss dieser Behandlung nach altem Recht weiterzuführen.345
-Art. 133346
+weiter, so hat die Krankenkasse das Versicherungsverhältnis bis zum Abschluss dieser Behandlung nach altem Recht weiterzuführen.347
+Art. 133348
 Art. 134
 
 Leistungserbringer
@@ -5679,7 +5686,7 @@ des Gesetzes gestützt auf eine Bewilligung nach altem Recht für die Krankenver
 nen, welche die Zulassungsbedingungen dieser Verordnung nur teilweise erfüllen,
 aber vor dem Inkrafttreten des Gesetzes ihre Ausbildung abgeschlossen und ihren
 Beruf selbständig ausgeübt haben, können unter dem neuen Recht für die Krankenversicherung tätig sein, wenn sie innert vier Jahren nach Inkrafttreten des Gesetzes
-nach kantonalem Recht zugelassen werden.347
+nach kantonalem Recht zugelassen werden.349
 3 Laboratorien, die bereits nach den Artikeln 53 und 54 als Leistungserbringer für
 
 die Durchführung genetischer Untersuchungen zugelassen sind, können solche
@@ -5691,8 +5698,8 @@ die Zulassungsbedingungen nach den Artikeln 53 und 54 erfüllen; und
 
 b.
 
-innerhalb von drei Monaten nach Inkrafttreten der Verordnung vom 14. Februar 2007348 über genetische Untersuchungen beim Menschen beim BAG
-ein Bewilligungsgesuch einreichen.349
+innerhalb von drei Monaten nach Inkrafttreten der Verordnung vom 14. Februar 2007350 über genetische Untersuchungen beim Menschen beim BAG
+ein Bewilligungsgesuch einreichen.351
 
 Art. 135
 
@@ -5701,13 +5708,13 @@ Qualitätssicherung
 Die Verträge nach Artikel 77 Absatz 1 der Verordnung sind bis zum 31. Dezember
 1997 abzuschliessen.
 
-343
-344
 345
 346
 347
 348
 349
+350
+351
 
 86
 
@@ -5726,32 +5733,32 @@ Verordnung
 
 832.102
 
-Art. 136350
+Art. 136352
 
 2. Titel: Inkrafttreten
 Art. 137
 Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-Schlussbestimmungen der Änderung vom 17. September 1997351
-Schlussbestimmungen der Änderung vom 23. Februar 2000352
-Schlussbestimmungen der Änderung vom 2. Oktober 2000353
+Schlussbestimmungen der Änderung vom 17. September 1997353
+Schlussbestimmungen der Änderung vom 23. Februar 2000354
+Schlussbestimmungen der Änderung vom 2. Oktober 2000355
 Das BAG kann für bestimmte Arzneimittelgruppen während höchstens fünf Jahren
 auf die Anpassung der Preise an die in Artikel 67 vorgesehene Preisstruktur verzichten oder eine gestaffelte Anpassung vorsehen.
 
-Schlussbestimmungen der Änderung vom 22. Mai 2002354
-Schlussbestimmungen der Änderung vom 26. Juni 2002355
+Schlussbestimmungen der Änderung vom 22. Mai 2002356
+Schlussbestimmungen der Änderung vom 26. Juni 2002357
 Für die im Zeitpunkt des Inkrafttretens dieser Änderung hängigen Verfahren gilt das
 neue Recht.
 
-Schlussbestimmungen der Änderung vom 6. Juni 2003356
+Schlussbestimmungen der Änderung vom 6. Juni 2003358
 
-350
-351
 352
 353
 354
 355
 356
+357
+358
 
 Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
@@ -5772,7 +5779,7 @@ Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 Krankenversicherung
 
-Schlussbestimmungen der Änderung vom 26. Mai 2004357
+Schlussbestimmungen der Änderung vom 26. Mai 2004359
 1 Die Versicherer haben jede versicherte Person bis spätestens am 31. Oktober 2004
 
 schriftlich über die von ihnen angebotenen neuen wählbaren Franchisen und die
@@ -5785,7 +5792,7 @@ höhere Franchise und die nächstliegende tiefere Franchise den gleichen Abstand
 bisherigen Franchise, so gilt die höhere. Die mit einer wählbaren Franchise versicherten Personen können jedoch eine andere Franchise wählen oder in die ordentliche Versicherung wechseln, wenn sie dies dem Versicherer bis spätestens am
 30. November 2004 schriftlich mitteilen.
 
-Schlussbestimmungen der Änderung vom 3. Dezember 2004358
+Schlussbestimmungen der Änderung vom 3. Dezember 2004360
 1 Als Diplome im Sinne der Artikel 45, 47–49 und 50a gelten auch diejenigen Dip-
 
 lome, die von der von den Kantonen gemeinsam oder vom Departement bezeichneten Stelle vor Inkrafttreten dieser Änderung ausgestellt oder als gleichwertig anerkannt worden sind.
@@ -5793,28 +5800,28 @@ lome, die von der von den Kantonen gemeinsam oder vom Departement bezeichneten S
 
 kel 103 Absatz 5 abgeschlossen worden sind, gilt die bisherige Regelung für die vereinbarte Vertragsdauer, höchstens aber bis zum 31. Dezember 2005.
 
-Schlussbestimmungen der Änderung vom 9. November 2005359
-Schlussbestimmungen der Änderung vom 26. April 2006360
+Schlussbestimmungen der Änderung vom 9. November 2005361
+Schlussbestimmungen der Änderung vom 26. April 2006362
 1 Die Versicherer müssen die Vorschriften von Artikel 6a bis zum 1. August 2006
 
 anwenden.
 2 Für
 
 versicherte Personen, deren Versicherungspflicht wegen Militärdienst vor
-dem 1. Juli 2006 sistiert wird, wird Artikel 10a in seiner bisherigen Fassung angewendet361.
+dem 1. Juli 2006 sistiert wird, wird Artikel 10a in seiner bisherigen Fassung angewendet363.
 
 3 Die Artikel 65–65c sowie 66a gelten für die Arzneimittel, die vor dem Inkrafttreten dieser Änderung in die Spezialitätenliste aufgenommen worden sind.
 
-357
-358
 359
+360
+361
 
 AS 2004 3437
 AS 2004 5075
 AS 2005 5639. Aufgehoben durch Ziff. IV 51 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-360 AS 2006 1717
-361 AS 2001 138
+362 AS 2006 1717
+363 AS 2001 138
 
 88
 
@@ -5822,14 +5829,14 @@ Verordnung
 
 832.102
 
-4 …362
-5 …363
+4 …364
+5 …365
 
-Schlussbestimmungen der Änderung vom 27. Juni 2007364
+Schlussbestimmungen der Änderung vom 27. Juni 2007366
 1 Für Originalpräparate, die vor dem Inkrafttreten dieser Änderung in die Spezialitä-
 
 tenliste aufgenommen wurden, gilt Artikel 65a in der Fassung vom 26. April
-2006365.
+2006367.
 2 Originalpräparate
 
 und Generika, die zwischen dem 1. Januar 1993 und dem
@@ -5853,21 +5860,21 @@ Leistungen ist Artikel 105c Absatz 2 nicht anwendbar.
 Prämien und Kostenbeteiligungen sowie Verzugszinse und Betreibungskosten, die vor dem 1. Januar 2006 angefallen sind, verhindern einen Wechsel
 des Versicherers nicht.
 
-Schlussbestimmungen der Änderung vom 22. August 2007366
+Schlussbestimmungen der Änderung vom 22. August 2007368
 Die Bestimmungen dieser Verordnung zur Revisionsstelle gelten vom ersten Geschäftsjahr an, das mit Inkrafttreten dieser Änderung oder danach beginnt.
 
-Schlussbestimmungen der Änderung vom 22. Oktober 2008367
+Schlussbestimmungen der Änderung vom 22. Oktober 2008369
 1 Die Organisation nach Artikel 49 Absatz 2 des Gesetzes muss ihre Tätigkeit spä-
 
 testens am 31. Januar 2009 aufnehmen. Die Tarifpartner und die Kantone müssen
 den Bundesrat über das Datum des Beginns der Tätigkeit der Organisation in Kenntnis setzen und ihm die Statuten der Organisation übermitteln.
 
-362
-363
 364
 365
 366
 367
+368
+369
 
 Aufgehoben durch Ziff. I der V vom 27. Juni 2007, mit Wirkung seit 1. Aug. 2007
 (AS 2007 3573).
@@ -5900,14 +5907,14 @@ insbesondere gewährleisten, dass neben dem Korrekturmechanismus nach Absatz 2te
 werden können. Können sich die Tarifpartner nicht auf ein entsprechendes Monitoring einigen, übermitteln die Leistungserbringer den Versicherern die dazu notwendigen Informationen ab dem Einführungszeitpunkt nach Absatz 1 der Übergangsbestimmungen der Änderung vom 21. Dezember 2007 des Gesetzes bis zum Abschluss
 der Korrekturmassnahmen quartalsweise. Die Versicherer führen gemeinsam ein
 Monitoring durch und veröffentlichen halbjährlich eine Auswertung als Grundlage
-für Korrekturmassnahmen der Tarifpartner.368
+für Korrekturmassnahmen der Tarifpartner.370
 2ter Können sich die Tarifpartner im Falle eines Vergütungsmodells vom Typus DRG
 
 nicht auf gesamtschweizerisch einheitliche Korrekturmassnahmen nach Absatz 2
 einigen, so muss der Leistungserbringer in den ersten beiden Jahren nach Einführung
 des Vergütungsmodells sowohl bei einer ungerechtfertigten Erhöhung um mehr als 2
 Prozent, des effektiven CMI im Abrechnungsjahr gegenüber dem vereinbarten CMI
-als auch der effektiven Fallzahl im Abrechnungsjahr gegenüber der bei der Vereinbarung des CMI berücksichtigten Fallzahl, die Mehrerträge innerhalb des Folgejahres anteilsmässig nach Artikel 49a des Gesetzes rückvergüten. Die Umsetzungsmodalitäten werden zwischen Leistungserbringern und Versicherern vereinbart.369
+als auch der effektiven Fallzahl im Abrechnungsjahr gegenüber der bei der Vereinbarung des CMI berücksichtigten Fallzahl, die Mehrerträge innerhalb des Folgejahres anteilsmässig nach Artikel 49a des Gesetzes rückvergüten. Die Umsetzungsmodalitäten werden zwischen Leistungserbringern und Versicherern vereinbart.371
 3 Die Tarifpartner müssen dem Bundesrat den Betrag des Fallbeitrags nach Arti-
 
 kel 59e spätestens zusammen mit dem ersten Genehmigungsgesuch nach Absatz 2
@@ -5915,17 +5922,17 @@ zur Genehmigung unterbreiten.
 4 In
 
 Abweichung zu den Schlussbestimmungen der Änderung vom 22. Oktober
-2008370 der Verordnung vom 3. Juli 2002371 über die Kostenermittlung und die
+2008372 der Verordnung vom 3. Juli 2002373 über die Kostenermittlung und die
 Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung erfolgt im Jahr 2012 die Abgeltung der Anlagenutzungskosten im Falle
 
-368
+370
 
 Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011
 (AS 2011 5037).
-369 Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011
+371 Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011
 (AS 2011 5037).
-370 AS 2008 5105
-371 SR 832.104
+372 AS 2008 5105
+373 SR 832.104
 
 90
 
@@ -5934,21 +5941,21 @@ Verordnung
 832.102
 
 eines Vergütungsmodells vom Typus DRG mittels eines Zuschlags auf den in den
-Tarifverträgen verhandelten Basispreisen. Der Zuschlag beträgt 10 Prozent.372
+Tarifverträgen verhandelten Basispreisen. Der Zuschlag beträgt 10 Prozent.374
 
-Schlussbestimmungen der Änderung vom 13. März 2009373
+Schlussbestimmungen der Änderung vom 13. März 2009375
 Die gemeinsame Einrichtung informiert in Zusammenarbeit mit dem BAG, den
 rentenauszahlenden Stellen und den zuständigen Auslandvertretungen die Rentnerinnen und Rentner, die in einem neuen Mitgliedstaat der Europäischen Gemeinschaft wohnen, bis spätestens drei Monate nach dem Inkrafttreten des Protokolls
-vom 27. Mai 2008374 über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und Rumänien im Hinblick auf die Aufnahme von Bulgarien und Rumänien
+vom 27. Mai 2008376 über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und Rumänien im Hinblick auf die Aufnahme von Bulgarien und Rumänien
 als Vertragsparteien infolge ihres Beitritts zur Europäischen Union über die Versicherungspflicht. Mit diesen Informationen gelten auch die in einem neuen Mitgliedstaat der Europäischen Gemeinschaft wohnhaften Familienangehörigen als informiert. Der Bund übernimmt die der gemeinsamen Einrichtung entstehenden Kosten
 für die Information.
 
-Übergangsbestimmungen der Änderung vom 24. Juni 2009375
+Übergangsbestimmungen der Änderung vom 24. Juni 2009377
 Für Pilotprojekte nach Artikel 36a, die vor dem Inkrafttreten der Änderung vom
 24. Juni 2009 genehmigt wurden, wird die Projektdauer von vier Jahren um die im
 Zeitpunkt des Inkrafttretens dieser Änderung bereits abgelaufene Zeit gekürzt.
 
-Übergangsbestimmungen zur Änderung vom 1. Juli 2009376
+Übergangsbestimmungen zur Änderung vom 1. Juli 2009378
 1 Das BAG überprüft die Fabrikabgabepreise der Originalpräparate, die zwischen
 
 dem 1. Januar 1955 und dem 31. Dezember 2006 in die Spezialitätenliste aufgenommen wurden, daraufhin, ob sie die Aufnahmebedingungen noch erfüllen.
@@ -5959,11 +5966,11 @@ von Regelungen der entsprechenden Behörden oder Verbände. Es lässt diese Fabr
 und von einer zeichnungsberechtigten Person des Unternehmens in der Schweiz
 bestätigt werden.
 
-372
-373
 374
 375
 376
+377
+378
 
 Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011
 (AS 2011 5037).
@@ -6007,21 +6014,21 @@ litätenliste aufgenommen wurden, werden bis zum 1. Januar 2010 überprüft und 
 1. März 2010 preislich angepasst. Im Zuge dieser ausserordentlichen Preisüberprüfung gelten Generika als wirtschaftlich, wenn ihre Fabrikabgabepreise mindestens 10 Prozent tiefer sind als die am 1. Oktober 2009 gültigen durchschnittlichen
 Fabrikabgabepreise der dazugehörenden Originalpräparate im Ausland. Berechnet
 wird der durchschnittliche Fabrikabgabepreis anhand der geltenden Preise des Originalpräparats in Deutschland, Dänemark, Grossbritannien, den Niederlanden,
-Frankreich und Österreich.377
+Frankreich und Österreich.379
 7 Der preisbezogene Zuschlag und der Zuschlag je Packung nach Artikel 67 Absatz
 
 1quater werden bei allen Präparaten, die vor Inkrafttreten der Änderung vom 1. Juli
 2009 in die Spezialitätenliste aufgenommen wurden, bis zum 1. Januar 2010 überprüft und preislich per 1. März 2010 angepasst.
 
-Übergangsbestimmungen zur Änderung vom 3. Dezember 2010378
+Übergangsbestimmungen zur Änderung vom 3. Dezember 2010380
 1 Die Versicherer müssen dem BAG das Anlagereglement innerhalb eines Jahres
 nach dem Inkrafttreten der Änderung vom 3. Dezember 2010 zur Kenntnis bringen.
 
-377
+379
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Okt. 2009
 (AS 2009 4759).
-378 AS 2010 6155
+380 AS 2010 6155
 
 92
 
@@ -6037,7 +6044,7 @@ den Artikeln 80–80i anlegen. Anlagen nach Artikel 80d Absatz 1 Buchstabe d mü
 Inkrafttreten der Änderung vom 3. Dezember 2010 bestehen, dem BAG innerhalb
 eines Jahres zur Genehmigung unterbreiten.
 
-Übergangsbestimmungen zur Änderung vom 22. Juni 2011379
+Übergangsbestimmungen zur Änderung vom 22. Juni 2011381
 1 Die Versicherer müssen dafür sorgen, dass ihre Reserven innert fünf Jahren nach
 
 Inkrafttreten die Mindesthöhe nach Artikel 78a erreichen.
@@ -6053,13 +6060,13 @@ b.
 
 sofern bei ihnen weniger als 50 000 Personen in der obligatorischen Krankenpflegeversicherung versichert sind, über eine Rückversicherung verfügen.
 
-Übergangsbestimmung zur Änderung vom 6. Juli 2011380
+Übergangsbestimmung zur Änderung vom 6. Juli 2011382
 Erhält ein Versicherer ein Gesuch um Kostenübernahme von einer nothilfeberechtigten Person, deren Asylentscheid vor dem Inkrafttreten dieser Änderung rechtskräftig
 wurde, so sind die Prämien und der Aufschlag nach dieser Änderung rückwirkend ab
 dem Inkrafttreten dieser Änderung geschuldet.
 
-379
-380
+381
+382
 
 AS 2011 3449
 AS 2011 3535
@@ -6075,8 +6082,6 @@ Anhang
 Aufhebung und Änderung von Verordnungen
 1. Es werden aufgehoben:
 
-381
-382
 383
 384
 385
@@ -6084,54 +6089,56 @@ Aufhebung und Änderung von Verordnungen
 387
 388
 389
+390
+391
 
 94
 
 a.
 
-Die Verordnung I vom 22. Dezember 1964381 über die Krankenversicherung
+Die Verordnung I vom 22. Dezember 1964383 über die Krankenversicherung
 betreffend das Rechnungswesen und die Kontrolle der vom Bund anerkannten Krankenkassen und Rückversicherungsverbände sowie die Berechnung
 der Bundesbeiträge;
 
 b.
 
-die Verordnung II vom 22. Dezember 1964382 über die Krankenversicherung
+die Verordnung II vom 22. Dezember 1964384 über die Krankenversicherung
 betreffend die Kollektivversicherung bei den vom Bund anerkannten Krankenkassen;
 
 c.
 
-die Verordnung III vom 15. Januar 1965383 über die Krankenversicherung
+die Verordnung III vom 15. Januar 1965385 über die Krankenversicherung
 betreffend die Leistungen der vom Bund anerkannten Krankenkassen und
 Rückversicherungsverbände;
 
 d.
 
-die Verordnung IV vom 15. Januar 1965384 über die Krankenversicherung
+die Verordnung IV vom 15. Januar 1965386 über die Krankenversicherung
 betreffend die Anerkennung kantonaler Befähigungsausweise der Chiropraktoren für die Krankenversicherung;
 
 e.
 
-die Verordnung V vom 2. Februar 1965385 über die Krankenversicherung
+die Verordnung V vom 2. Februar 1965387 über die Krankenversicherung
 betreffend die Anerkennung von Krankenkassen und Rückversicherungsverbänden sowie ihre finanzielle Sicherheit;
 
 f.
 
-die Verordnung VI vom 11. März 1966386 über die Krankenversicherung
+die Verordnung VI vom 11. März 1966388 über die Krankenversicherung
 betreffend die Zulassung von medizinischen Hilfspersonen zur Betätigung
 für die Krankenversicherung;
 
 g.
 
-die Verordnung VII vom 29. März 1966387 über die Krankenversicherung
+die Verordnung VII vom 29. März 1966389 über die Krankenversicherung
 betreffend die Zulassung von Laboratorien zur Betätigung für die Krankenversicherung;
 
 h.
 
-die Verordnung VIII vom 30. Oktober 1968388 über die Krankenversicherung betreffend die Auswahl von Arzneimitteln und Analysen;
+die Verordnung VIII vom 30. Oktober 1968390 über die Krankenversicherung betreffend die Auswahl von Arzneimitteln und Analysen;
 
 i
 
-die Verordnung vom 22. November 1989389 über den Betrieb anderer Versicherungsarten durch anerkannte Krankenkassen.
+die Verordnung vom 22. November 1989391 über den Betrieb anderer Versicherungsarten durch anerkannte Krankenkassen.
 
 [AS 1964 1289, 1974 978, 1986 685, 1990 1675, 1991 609 2547, 1992 1738 Art. 18]
 [AS 1965 31, 1984 1481, 1990 1674, 1991 606 2546]
@@ -6150,9 +6157,9 @@ Verordnung
 832.102
 
 2.‒10.
-…390
+…392
 
-390
+392
 
 Die Änderungen können unter AS 1995 3867 konsultiert werden.
 
