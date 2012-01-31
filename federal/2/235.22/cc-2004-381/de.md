@@ -4,17 +4,19 @@ sr: "235.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/381"
 title: "Verordnung vom 7. Juni 2004 über die Vernetzte Verwaltung der Auslandschweizerinnen und Auslandschweizer (VERA-Verordnung)"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/381/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-381-20080101-de-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/381/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-381-20120201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-235.22
 Verordnung
-über die Vernetzte Verwaltung der Auslandschweizerinnen
-und Auslandschweizer
+über die Vernetzte Verwaltung
+der Auslandschweizerinnen und Auslandschweizer
+
+235.22
+
 (VERA-Verordnung)
-vom 7. Juni 2004 (Stand am 1. Januar 2008)
+vom 7. Juni 2004 (Stand am 1. Februar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 6 des Bundesgesetzes vom 24. März 20001
@@ -50,11 +52,9 @@ den Personen und deren Angehörigen, für welche die Schweiz Schutzfunktionen ü
 
 d.
 
-den ausländischen Staatsangehörigen, welche Mitglied der freiwilligen
-Alters-, Hinterlassenen- und Invalidenversicherung sind nach Artikel 2 des
+den ausländischen Staatsangehörigen, welche Mitglied der freiwilligen Alters-, Hinterlassenen- und Invalidenversicherung sind nach Artikel 2 des
 Bundesgesetzes vom 20. Dezember 19462 über die Alters- und Hinterlassenenversicherung (AHVG) und Artikel 3 der Verordnung vom 26. Mai 19613
-über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung
-(VFV).
+über die freiwillige Alters-, Hinterlassenen- und Invalidenversicherung (VFV).
 
 AS 2004 2997
 1
@@ -167,16 +167,16 @@ k.
 
 Beruf;
 
-l.
-
-Adressdaten und Kommunikationsmittel (Telefon, Fax, E-Mail);
-
 SR 831.10
 SR 831.111
 
 VERA-Verordnung
 
+l.
+
 235.22
+
+Adressdaten und Kommunikationsmittel (Telefon, Fax, E-Mail);
 
 m. Pass- und Identitätskartendaten betreffend Ausweise mit Ausstellungsdatum
 vor 1. Januar 2003;
@@ -270,7 +270,7 @@ l.
 Daten betreffend Zu- und Wegzug.
 
 Eingefügt durch Anhang Ziff. 4 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
 SR 831.10
 
 3
@@ -312,15 +312,20 @@ c.
 
 der Direktion für Ressourcen und Aussennetz, Konsularische Angelegenheiten und Personaladministration, Backoffice Pass.
 
-2 Der
+2 Der Schweizerischen Ausgleichskasse werden Personendaten nach Artikel 3 Ab-
 
-Schweizerischen Ausgleichskasse werden Personendaten nach Artikel 3
-Absatz 2 dieser Verordnung in einem durch die Direktion für Ressourcen und Aussennetz, Konsularische Angelegenheiten, von VERA getrennt betriebenen Server
-zum Abruf zur Verfügung gestellt.
-
+satz 2 dieser Verordnung in einem durch die Direktion für Ressourcen und Aussennetz, Konsularische Angelegenheiten, von VERA getrennt betriebenen Server zum
+Abruf zur Verfügung gestellt.
 3 Behörden können Personendaten im Einzelfall bekannt gegeben werden, wenn sie
 
 diese zur Erfüllung ihrer gesetzlichen Aufgaben benötigen.
+Art. 5a10
+
+Datenübergabe
+
+Im Anhang sind die elektronischen Systeme aufgeführt, die eine Schnittstelle zu
+VERA besitzen, mit der Angabe der Daten, die von VERA in das andere System
+übertragen werden, und der Periodizität der Übertragung.
 Art. 6
 
 Datenzugriff
@@ -328,22 +333,26 @@ Datenzugriff
 1 Den berechtigten Stellen sowie deren Mitarbeitern wird der Zugriff auf die Daten
 
 im VERA soweit gewährt, als sie diese für die Erfüllung ihrer gesetzlichen Aufgaben benötigen.
-2 Die Direktion für Ressourcen und Aussennetz des Departements, Konsularische
-
-Angelegenheiten, überprüft jährlich, ob die Voraussetzungen für die Zugriffsberechtigungen weiterhin bestehen.
 
 8
 9
+10
 
 4
 
 Eingefügt durch Anhang Ziff. 4 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
 SR 831.101
+Eingefügt durch Art. 19 der V über das Informationssystem EDAssist+ vom 9. Dez. 2011,
+in Kraft seit 1. Febr. 2012 (AS 2012 337).
 
 VERA-Verordnung
 
 235.22
+
+2 Die Direktion für Ressourcen und Aussennetz des Departements, Konsularische
+
+Angelegenheiten, überprüft jährlich, ob die Voraussetzungen für die Zugriffsberechtigungen weiterhin bestehen.
 
 3. Abschnitt: Datenschutz und Datensicherheit
 Art. 7
@@ -356,7 +365,7 @@ bei der Direktion für Ressourcen und Aussennetz, Konsularische Angelegenheiten,
 schriftlich und unter Ausweisung ihrer Identität Auskunft über ihre Personendaten
 verlangen.
 2 Die Auskunft erfolgt schriftlich und kostenlos.
-3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 199210 über
+3 Die Auskunft kann gemäss Artikel 9 des Bundesgesetzes vom 19. Juni 199211 über
 
 den Datenschutz verweigert, eingeschränkt oder aufgeschoben werden.
 Art. 8
@@ -393,16 +402,8 @@ Protokollierung
 
 Die Änderungen im VERA werden laufend protokolliert. Die Protokollierungen
 werden drei Jahre aufbewahrt.
-Art. 12
 
-Aufsicht und Koordination
-
-1 Die Direktion für Ressourcen und Aussennetz, Konsularische Angelegenheiten,
-
-übt die Aufsicht aus über die Bearbeitung der Personendaten im VERA im Sinne
-dieser Verordnung und der gestützt darauf erlassenen Weisungen.
-2 Sie koordiniert ihre Tätigkeiten mit den anderen am VERA beteiligten Behörden.
-10
+11
 
 SR 235.1
 
@@ -412,6 +413,15 @@ SR 235.1
 
 Datenschutz
 
+Art. 12
+
+Aufsicht und Koordination
+
+1 Die Direktion für Ressourcen und Aussennetz, Konsularische Angelegenheiten,
+
+übt die Aufsicht aus über die Bearbeitung der Personendaten im VERA im Sinne
+dieser Verordnung und der gestützt darauf erlassenen Weisungen.
+2 Sie koordiniert ihre Tätigkeiten mit den anderen am VERA beteiligten Behörden.
 3 Sie übt die Aufsicht aus über die Einhaltung des Datenschutzes und der Daten-
 
 sicherheit.
@@ -432,7 +442,7 @@ b.
 
 die Daten von Personen mit dem Anmeldestatus «gestorben».
 
-2 Vorbehalten bleibt Artikel 12 der Weisungen vom 28. September 199911 über die
+2 Vorbehalten bleibt Artikel 12 der Weisungen vom 28. September 199912 über die
 
 Anbietepflicht und die Ablieferungspflicht von Unterlagen an das Schweizerische
 Bundesarchiv hinsichtlich der Führung von Parallelarchiven.
@@ -443,20 +453,15 @@ Archivierung
 Die Direktion für Ressourcen und Aussennetz, Konsularische Angelegenheiten,
 bietet die Daten vor der Vernichtung dem Bundesarchiv an.
 
-5. Abschnitt:12 Schlussbestimmungen
+5. Abschnitt:13 Schlussbestimmungen
 Art. 14a
 
 Übergangsbestimmung zur Änderung vom 21. November 2007
 
 Für die im Zeitpunkt der erstmaligen und umfassenden Zuweisung und Bekanntgabe
 der AHV-Versichertennummer in VERA verzeichneten Personen wird die AHVVersichertennummer erfasst. Das Verfahren richtet sich nach den Artikeln 133bis
-und 134quater der Verordnung vom 31. Oktober 194713 über die Alters- und Hinterlassenenversicherung.
+und 134quater der Verordnung vom 31. Oktober 194714 über die Alters- und Hinterlassenenversicherung.
 
-6. Abschnitt:14 Inkrafttreten
-Art. 15
-Diese Verordnung tritt am 1. Juli 2004 in Kraft.
-
-11
 12
 13
 14
@@ -465,6 +470,56 @@ Diese Verordnung tritt am 1. Juli 2004 in Kraft.
 
 In der AS nicht veröffentlicht.
 Eingefügt durch Anhang Ziff. 4 der Registerharmonisierungsverordnung vom
-21. Nov. 2007, in Kraft seit 1. Jan. 2008 (SR 431.021).
+21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6719).
 SR 831.101
+
+VERA-Verordnung
+
+235.22
+
+6. Abschnitt:15 Inkrafttreten
+Art. 15
+Diese Verordnung tritt am 1. Juli 2004 in Kraft.
+
+15
+
 Ursprünglich 5. Abschn.
+
+7
+
+235.22
+
+Datenschutz
+
+Anhang16
+(Art. 5a)
+
+Liste der Informationssysteme mit einer Schnittstelle zu VERA
+Informationssystem
+
+Folgende Personendaten werden von VERA übertragen:
+
+Periodizität
+
+EDAssist+
+
+a. Namen
+
+Nach Bedarf
+
+b. Vornamen
+c. Adressdaten und Kommunikationsmittel
+(Kontaktangaben)
+d. Geburtsdatum
+e. Geschlecht
+f. Sprachen
+g. Heimatorte
+h. Staatsangehörigkeiten
+i. Versichertennummer
+
+16
+
+8
+
+Eingefügt durch Art. 19 der V über das Informationssystem EDAssist+ vom 9. Dez. 2011,
+in Kraft seit 1. Febr. 2012 (AS 2012 337).
