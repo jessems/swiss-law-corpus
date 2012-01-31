@@ -5,23 +5,23 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/759"
 title: "Ordonnance du DDPS du 9 décembre 2003 sur les fonctions, les grades et la solde dans la protection civile (OFGS)"
 short: "OFGS"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/759/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-759-20040101-fr-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/759/20120201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-759-20120201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 520.112
 
-Ordonnance
+Ordonnance du DDPS
 sur les fonctions, les grades et la solde
 dans la protection civile
-(OFGS)
-du 9 décembre 2003 (Etat le 30 décembre 2003)
+(OFGS)1
+du 9 décembre 2003 (Etat le 1er février 2012)
 
-Le Département fédéral de la défense, de la protection de la population et des
-sports,
+Le Département fédéral de la défense, de la protection de la population et des sports
+(DDPS)2,
 vu l’art. 4, al. 2, de l’ordonnance du 5 décembre 2003 sur la protection civile
-(OPCi)1,
+(OPCi)3,
 arrête:
 Art. 1
 
@@ -69,6 +69,12 @@ Fourrier
 
 RO 2003 5161
 1
+Nouvelle teneur selon le ch. I de l’O du DDPS du 13 janv. 2012, en vigueur depuis le
+1er fév. 2012 (RO 2012 449).
+2
+Nouvelle teneur selon le ch. I de l’O du DDPS du 13 janv. 2012, en vigueur depuis le
+1er fév. 2012 (RO 2012 449).
+3
 RS 520.11
 
 1
@@ -98,18 +104,21 @@ Spécialiste de la radioprotection (spécialiste)
 Spécialiste de l’aide psychologique d’urgence
 (spécialiste)
 Sanitaire (spécialiste)
-Préposé aux constructions (spécialiste)
-Préposé au matériel (spécialiste)
+Conducteur (spécialiste)
 Spécialiste de la protection des biens culturels
 (spécialiste)
 Collaborateur d’état-major
 Préposé à l’assistance
 Pionnier
+Préposé aux constructions
+Préposé au matériel
+Cuisinier
 
 Soldat de la protection civile
 (possibilité de promotion au
 grade d’appointé selon al. 4)
 
+.4
 3 Les cantons définissent les grades des commandants de la protection civile et de
 
 leurs suppléants sur la base de la taille des formations, conformément à l’al. 2.
@@ -133,13 +142,13 @@ est équivalent ou supérieur à celui de caporal.
 3 Est réputée spécialiste toute personne ayant suivi une instruction complémentaire
 
 selon l’art. 33 de la loi du 4 octobre 2002 sur la protection de la population et sur la
-protection civile2.
+protection civile5.
+4
 
 2
 
-2
-
-RS 520.1
+Mise à jour selon le ch. I de l’O du DDPS du 13 janv. 2012, en vigueur depuis le
+1er fév. 2012 (RO 2012 449). Voir aussi les disp. trans. de cette mod. à la fin du texte.
 
 520.112
 
@@ -200,6 +209,18 @@ Dispositions finales
 
 sente ordonnance dans le cadre de leurs compétences.
 2 La présente ordonnance entre en vigueur le 1er janvier 2004.
+
+Disposition transitoire de la modification du 13 janvier 20126
+Les personnes servant dans la protection civile qui ont été affectées à une fonction
+de base avant le 1er janvier 2012 peuvent suivre, d’ici au 31 décembre 2012, une
+instruction complémentaire de préposé aux constructions ou au matériel, assortie du
+statut de spécialiste.
+
+5
+6
+
+RS 520.1
+RO 2012 449
 
 3
 

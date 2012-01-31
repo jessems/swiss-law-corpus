@@ -5,20 +5,20 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/759"
 title: "Ordinanza del DDPS del 9 dicembre 2003 sulle funzioni, i gradi e il soldo nella protezione civile (OFGS)"
 short: "OFGS"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/759/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-759-20040101-it-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/759/20120201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-759-20120201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 520.112
-Ordinanza
+Ordinanza del DDPS
 sulle funzioni, i gradi e il soldo nella protezione civile
-(OFGS)
-del 9 dicembre 2003 (Stato 30 dicembre 2003)
+(OFGS)1
+del 9 dicembre 2003 (Stato 1° febbraio 2012)
 
-Il Dipartimento federale della difesa, della protezione della popolazione
-e dello sport,
-visto l’articolo 4 capoverso 2 dell’ordinanza del 5 dicembre 20031 sulla protezione
+Il Dipartimento federale della difesa, della protezione della popolazione e dello
+sport (DDPS), 2
+visto l’articolo 4 capoverso 2 dell’ordinanza del 5 dicembre 20033 sulla protezione
 civile (OPCi),
 ordina:
 Art. 1
@@ -63,18 +63,14 @@ Contabile e furiere
 
 Furiere
 
-Capogruppo telematica
-Capogruppo assistenza
-Capogruppo sanitario
-Capogruppo sostegno
-Capocucina
-
-Caporale (possibile promozione
-al grado di sergente in base
-al capoverso 4)
-
 RU 2003 5161
 1
+Nuovo testo giusta il n. I dell’O del DDPS del 13 gen. 2012, in vigore dal 1° feb. 2012
+(RU 2012 449).
+2
+Nuovo testo giusta il n. I dell’O del DDPS del 13 gen. 2012, in vigore dal 1° feb. 2012
+(RU 2012 449).
+3
 RS 520.11
 
 1
@@ -87,22 +83,35 @@ Funzioni
 
 Gradi
 
+Capogruppo telematica
+Capogruppo assistenza
+Capogruppo sanitario
+Capogruppo sostegno
+Capocucina
+
+Caporale (possibile promozione
+al grado di sergente in base
+al capoverso 4)
+
 Soldato della protezione civile (posCentralinista (specialista)
 sibile promozione al grado di appunDispatcher Polycom (specialista)
-tato in base al capoverso 4)
+tato in base al cpv. 4).
 Ricercatore A (specialista)
 Persona competente in radioprotezione
 (specialista)
 Addetto all’assistenza psicologica immediata
 (specialista)
 Sanitario (specialista)
-Sorvegliante d’impianto (specialista)
-Sorvegliante del materiale (specialista)
+Conducente (specialista)
 Specialista nella protezione dei beni culturali
 (specialista)
 Assistente di stato maggiore
 Addetto all’assistenza
 Pioniere
+Sorvegliante d’impianto
+Sorvegliante del materiale
+4
+Cuoco
 3 I Cantoni determinano, in base alle dimensioni delle formazioni, il grado per il
 
 comandante della protezione civile e il suo sostituto conformemente al capoverso 2.
@@ -126,13 +135,15 @@ esercitare la nuova funzione.
 3È
 
 considerato specialista chiunque abbia assolto un’istruzione complementare
-secondo l’articolo 33 della legge federale del 4 ottobre 20022 sulla protezione della
+secondo l’articolo 33 della legge federale del 4 ottobre 20025 sulla protezione della
 popolazione e sulla protezione civile.
+4
+5
 
 2
 
-2
-
+Aggiornato dal n. I dell’O del DDPS del 13 gen. 2012, in vigore dal 1° feb. 2012
+(RU 2012 449).
 RS 520.1
 
 520.112
@@ -193,6 +204,15 @@ Disposizioni finali
 
 presente ordinanza nell’ambito delle loro competenze.
 2 La presente ordinanza entra in vigore il 1° gennaio 2004.
+
+Disposizione transitoria della modifica del 13 gennaio 20126
+I militi della protezione civile che sono stati attribuiti a una funzione di base entro il
+31 dicembre 2011 possono assolvere entro il 31 dicembre 2012 un’istruzione complementare per sorvegliante d’impianto o sorvegliante del materiale con statuto di
+specialista.
+
+6
+
+RU 2012 449
 
 3
 
