@@ -4,8 +4,8 @@ sr: "817.023.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/811"
 title: "Verordnung des EDI vom 23. November 2005 über Gegenstände für den Schleimhaut-, Haut- und Haarkontakt sowie über Kerzen, Streichhölzer, Feuerzeuge und Scherzartikel (Verordnung über Gegenstände für den Humankontakt, HKV)"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20110601-de-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/811/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-811-20120201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Streichhölzer, Feuerzeuge und Scherzartikel
 817.023.41
 
 (Verordnung über Gegenstände für den Humankontakt)1
-vom 23. November 2005 (Stand am 1. Juni 2011)
+vom 23. November 2005 (Stand am 1. Februar 2012)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 31 Absatz 5, 38–40, 41 Absatz 2, 42 Absätze 2 und 3,
@@ -83,8 +83,20 @@ Art. 2a9
 
 Cadmiumhaltige Gegenstände
 
-Gegenstände nach Artikel 2 Absatz 1 dürfen pro Woche die folgende Menge Cadmium abgeben, wenn sie bestimmt sind für:
+1 Folgende Gegenstände dürfen in ihren Metallteilen Cadmium nicht in einer Kon-
 
+zentration von mehr als 0,01 Gewichtsprozent enthalten:
+a.
+
+Metallperlen und andere metallische Teile für die Herstellung von Schmuckstücken;
+
+b.
+
+Metallteile von Schmuck- und Fantasieschmuckerzeugnissen sowie Haarschmuck, einschliesslich Armbänder, Halsketten, Ringe, Piercings, Armbanduhren, Armschmuck, Broschen und Manschettenknöpfe.
+
+2 Absatz 1 gilt nicht für gebrauchte Gegenstände nach Artikel 1 Absatz 4 Buch-
+
+stabe a des Bundesgesetzes vom 12. Juni 200910 über die Produktesicherheit.
 3
 4
 5
@@ -94,14 +106,6 @@ Gegenstände nach Artikel 2 Absatz 1 dürfen pro Woche die folgende Menge Cadmiu
 9
 
 2
-
-a.
-
-Erwachsene: nicht mehr als 100 g;
-
-b.
-
-Kinder: nicht mehr als 25 g.
 
 Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4763).
@@ -114,8 +118,9 @@ Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1161).
 Fassung gemäss Ziff. I der V des EDI vom 11. Mai 2009, in Kraft seit 25. Mai 2009
 (AS 2009 2391).
-Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
-(AS 2010 4763). Siehe auch die UeB der Änd. am Schluss dieses Textes.
+Eingefügt durch Ziff. I der V des EDI vom 13. Okt. 2010 (AS 2010 4763). Fassung
+gemäss Ziff. I der V des EDI vom 21. Dez. 2011, in Kraft seit 1. Febr. 2012
+(AS 2012 401). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 
 Verordnung über Gegenstände für den Humankontakt
 
@@ -159,12 +164,13 @@ mässer Anwendung die Gesundheit der Konsumentinnen und Konsumenten nicht
 gefährden.
 3 Sie dürfen keine der folgenden Stoffe enthalten:
 
-a.10 aromatische Amine gemäss Anhang 1a und Azofarbstoffe oder Pigmente,
+a.11 aromatische Amine gemäss Anhang 1a und Azofarbstoffe oder Pigmente,
 die durch reduktive Spaltung aromatische Amine gemäss Anhang 1a bilden;
 Artikel 21 gilt sinngemäss;
 
 10
 11
+12
 
 b.
 
@@ -173,12 +179,13 @@ Farbstoffe gemäss Anhang 2;
 c.
 
 Farbstoffe gemäss Anhang 2 Spalten 2–4 der Verordnung des EDI vom
-23. November 200511 über kosmetische Mittel (VKos);
+23. November 200512 über kosmetische Mittel (VKos);
 
 d.
 
 Stoffe gemäss Anhang 4 VKos;
 
+SR 930.11
 Fassung gemäss Ziff. I der V des EDI vom 7. März 2008 (AS 2008 1161).
 SR 817.023.31
 
@@ -191,7 +198,7 @@ Lebensmittel und Gebrauchsgegenstände
 e.
 
 Stoffe gemäss Artikel 5 Buchstaben g–i der Chemikalienverordnung vom
-18. Mai 200512;
+18. Mai 200513;
 
 f.
 
@@ -202,20 +209,20 @@ Aroma- und Riechstoffe.
 tel eingesetzt werden, welche gemäss Anhang 3 VKos für Produkte, die auf der Haut
 verbleiben, zugelassen sind. Es gelten die dort erwähnten Höchstkonzentrationen.
 Kombinationen von verschiedenen in der VKos aufgeführten Konservierungsmitteln
-sind nicht zulässig.13
+sind nicht zulässig.14
 Art. 6
 
 Anforderungen an die Hygiene von Tätowierfarben, Farben für
-Permanent-Make-up und Erstlingsstecker14
+Permanent-Make-up und Erstlingsstecker15
 
 1 Tätowierfarben und Permanent-Make-up-Farben müssen so hergestellt und abge-
 
 packt werden, dass Keimfreiheit bis zum erstmaligen Gebrauch gewährleistet ist.
 Nach dem Öffnen der Packung sind alle Vorkehrungen zu treffen, damit jegliche
-mikrobielle Kontamination ausgeschlossen bleibt.15
+mikrobielle Kontamination ausgeschlossen bleibt.16
 2 Erstlingsstecker müssen beim erstmaligen Einführen steril sein.
 
-Art. 716
+Art. 717
 
 Anforderungen an Apparate und Instrumente für Piercing,
 Tätowierung und Permanent-Make-up
@@ -233,11 +240,11 @@ sowie von Piercing-Schmuck
 von Tätowier- und Permanent-Make-up-Farben müssen mindestens
 folgende Angaben aufweisen:
 
-12
 13
 14
 15
 16
+17
 
 4
 
@@ -395,12 +402,12 @@ Fertigstellung des letzten Exemplars zu laufen.
 4. Abschnitt: Gebrauchsgegenstände für Säuglinge und Kleinkinder
 Art. 13
 
-Geltungsbereich und Definition17
+Geltungsbereich und Definition18
 
 1 Dieser Abschnitt gilt für Gebrauchsgegenstände für Säuglinge und Kleinkinder bis
 
 36 Monate.
-17
+18
 
 6
 
@@ -413,20 +420,20 @@ Verordnung über Gegenstände für den Humankontakt
 
 2 Als «Babyartikel» im Sinne dieses Abschnitts gilt jedes Erzeugnis, das dazu be-
 
-stimmt ist, bei Säuglingen den Schlaf, die Entspannung, die Hygiene oder die Mahlzeitenzufuhr zu fördern.18
-Art. 1419
+stimmt ist, bei Säuglingen den Schlaf, die Entspannung, die Hygiene oder die Mahlzeitenzufuhr zu fördern.19
+Art. 1420
 
 Anforderungen an Babyartikel im Allgemeinen
 
 1 Babyartikel dürfen nicht mehr als 0,1 Massenprozent (Summengrenzwert) folgen-
 
-der Phthalsäureester enthalten: Di-(2-ethylhexyl)phthalat (DEHP20), Dibutylphthalat
-(DBP21) und Benzylbutylphthalat (BBP22).23
+der Phthalsäureester enthalten: Di-(2-ethylhexyl)phthalat (DEHP21), Dibutylphthalat
+(DBP22) und Benzylbutylphthalat (BBP23).24
 2 Babyartikel, die von den Säuglingen und Kleinkindern in den Mund genommen
 
 werden können, dürfen nicht mehr als 0,1 Massenprozent (Summengrenzwert)
-folgender Phthalsäureester enthalten: Di-isononylphthalat (DINP24), Di-isodecylphthalat (DIDP25) und Di-n-octylphthalat (DNOP26).
-Art. 14a27
+folgender Phthalsäureester enthalten: Di-isononylphthalat (DINP25), Di-isodecylphthalat (DIDP26) und Di-n-octylphthalat (DNOP27).
+Art. 14a28
 
 Flaschen- und Beruhigungssauger
 
@@ -441,9 +448,9 @@ b.
 
 N-nitrosierbare Stoffe: 0,1 mg pro kg Elastomer- oder Gummiteile.
 
-2 …28
+2 …29
 
-Art. 14b29
+Art. 14b30
 
 Trinkflaschen
 
@@ -451,7 +458,6 @@ Trinkflaschen für Säuglinge und Kleinkinder müssen eine Warnaufschrift tragen
 vor Zahnschäden durch Dauerkonsum («Dauernuckeln») gezuckerter oder süsssaurer Getränke warnt. Die Aufschrift muss in den drei Amtssprachen abgefasst
 sein.
 
-18
 19
 20
 21
@@ -463,6 +469,7 @@ sein.
 27
 28
 29
+30
 
 Eingefügt durch Ziff. I der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 5121).
@@ -501,10 +508,10 @@ Art. 16
 Geltungsbereich
 
 1 Dieser Abschnitt gilt für textile Materialien nach Artikel 42 Absatz 1 LGV.
-2 …30
+2 …31
 
-Art. 1731
-Art. 1832
+Art. 1732
+Art. 1833
 
 Anforderungen
 
@@ -520,7 +527,7 @@ brennt («surface flash»).
 
 die geeignet sind, die Anforderung nach den Absätzen 1 und 2 zu konkretisieren. Es
 bezeichnet soweit möglich international harmonisierte Normen.
-Art. 1933
+Art. 1934
 Art. 20
 
 Prüfmethoden
@@ -528,13 +535,13 @@ Prüfmethoden
 1 Das Brennverhalten von Textilien nach Artikel 18 ist gemäss den technischen
 
 Normen nach Anhang 5 zu prüfen.
-2 …34
+2 …35
 
-30
 31
 32
 33
 34
+35
 
 8
 
@@ -555,7 +562,7 @@ Verordnung über Gegenstände für den Humankontakt
 
 6. Abschnitt:
 Chemische Stoffe in textilen Materialien, Ledererzeugnissen und
-anderen Gegenständen für den Humankontakt35
+anderen Gegenständen für den Humankontakt36
 Art. 21
 
 Azofarbstoffe
@@ -565,7 +572,7 @@ Azofarbstoffe
 gefärbten Teile davon dürfen keine Azofarbstoffe enthalten, die durch reduktive
 Spaltung einer oder mehrerer Azogruppen eines oder mehrere der in Anhang 7
 aufgeführten aromatischen Amine in einer Konzentration von mehr als 30 mg/kg
-freisetzen können.36
+freisetzen können.37
 2 Zur Bestimmung der aromatischen Amine nach Anhang 7 sind die in Anhang 8
 
 festgelegten technischen Normen anzuwenden.
@@ -590,7 +597,7 @@ para-Phenylendiamin.
 
 1bis Textile Materialien, Ledererzeugnisse und andere Gegenstände für den Human-
 
-kontakt dürfen nicht mehr als 0,1 mg Dimethylfumarat37/kg enthalten.38
+kontakt dürfen nicht mehr als 0,1 mg Dimethylfumarat38/kg enthalten.39
 1ter Die
 
 Konzentration von Zinn aus Dioctylzinnverbindungen darf in folgenden
@@ -613,19 +620,19 @@ Babyartikel einschliesslich Windeln;
 
 e.
 
-Damenhygieneartikel.39
+Damenhygieneartikel.40
 
 2 Die Zulässigkeit der Verwendung von weiteren Stoffen, insbesondere von Flamm-
 
 schutzmitteln, richtet sich nach der Chemikalien-Risikoreduktions-Verordnung vom
-18. Mai 200540.
+18. Mai 200541.
 
-35
 36
 37
 38
 39
 40
+41
 
 Fassung gemäss Ziff. I der V des EDI vom 13. Okt. 2010, in Kraft seit 1. Nov. 2010
 (AS 2010 4763).
@@ -644,7 +651,7 @@ SR 814.81
 
 Lebensmittel und Gebrauchsgegenstände
 
-7. Abschnitt:41 Kordeln und Zugbänder an Kinderbekleidung
+7. Abschnitt:42 Kordeln und Zugbänder an Kinderbekleidung
 Art. 22a
 1 Kordeln
 
@@ -682,7 +689,7 @@ ist.
 mit den Streichhölzern unmittelbar in Berührung gelangende Verpackung
 (Schachtel, Umschlag der Abreissstreichhölzer usw.) muss aus widerstandsfähigem
 Material hergestellt sein und den nötigen Schutz der Streichhölzer vor Beschädigungen gewährleisten.
-Art. 2542
+Art. 2543
 
 Feuerzeuge
 
@@ -694,8 +701,8 @@ Anzünden von Raucherartikeln wie Zigaretten, Zigarren und Pfeifen oder von Gege
 
 werden.
 
-41
 42
+43
 
 10
 
@@ -713,7 +720,7 @@ erfüllen:
 a.
 
 Für das Feuerzeug gilt eine Herstellergarantie von mindestens zwei Jahren
-gemäss der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 199943 zu bestimmten Aspekten des Verbrauchsgüterkaufs
+gemäss der Richtlinie 1999/44/EG des Europäischen Parlaments und des Rates vom 25. Mai 199944 zu bestimmten Aspekten des Verbrauchsgüterkaufs
 und der Garantien für Verbrauchsgüter.
 
 b.
@@ -755,7 +762,7 @@ Scherzartikel oder zu ähnlichen Vergnügungszwecken bestimmte Gegenstände
 dürfen keine Stoffe in Mengen enthalten, welche die Gesundheit gefährden können.
 Verboten sind namentlich:
 
-43
+44
 
 a.
 
@@ -840,9 +847,9 @@ Art. 29
 
 Aufhebung bisherigen Rechts
 
-Die Brennbarkeitsverordnung vom 26. Juni 199544 wird aufgehoben.
+Die Brennbarkeitsverordnung vom 26. Juni 199545 wird aufgehoben.
 
-44
+45
 
 12
 
@@ -858,12 +865,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-Übergangsbestimmung der Änderung vom 15. November 200645
+Übergangsbestimmung der Änderung vom 15. November 200646
 Gegenstände nach den Artikeln 14, 14a und 14b dürfen noch bis zum 16. Januar
 2007 nach bisherigem Recht hergestellt und importiert werden. Sie dürfen noch bis
 zum 31. März 2008 an Konsumentinnen und Konsumenten abgegeben werden.
 
-Übergangsbestimmungen der Änderung vom 7. März 200846
+Übergangsbestimmungen der Änderung vom 7. März 200847
 1 Kinderbekleidung darf noch bis zum 31. September 2008 nach bisherigem Recht
 
 hergestellt und eingeführt werden. Sie darf noch bis zum 31. März 2009 an Konsumentinnen und Konsumenten abgegeben werden.
@@ -871,7 +878,7 @@ hergestellt und eingeführt werden. Sie darf noch bis zum 31. März 2009 an Kons
 
 Konsumenten nach bisherigem Recht abgegeben werden.
 
-Übergangsbestimmungen zur Änderung vom 13. Oktober 201047
+Übergangsbestimmungen zur Änderung vom 13. Oktober 201048
 1 Gegenstände, die Artikel 2a in der Fassung der Änderung vom 13. Oktober 2010
 
 dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Oktober 2011 (1 Jahr
@@ -881,14 +888,21 @@ nach Inkrafttreten) nach bisherigem Recht hergestellt, eingeführt und an Konsum
 die Artikel 22 Absatz 1ter in der Fassung der Änderung vom
 13. Oktober 2010 dieser Verordnung nicht entsprechen, dürfen noch bis zum
 31. Dezember 2011 nach bisherigem Recht hergestellt, eingeführt und an Konsumentinnen und Konsumenten abgegeben werden.
+Übergangsbestimmung zur Änderung vom 21. Dezember 201149
 
-45
+Gegenstände, die Artikel 2a in der Fassung der Änderung vom 21. Dezember 2011
+dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Juli 2012 nach bisherigem Recht hergestellt, gekennzeichnet, eingeführt und an Konsumentinnen und
+Konsumenten abgegeben werden.
+
 46
 47
+48
+49
 
 AS 2006 5121
 AS 2008 1161
 AS 2010 4763
+AS 2012 401
 
 13
 
@@ -896,11 +910,11 @@ AS 2010 4763
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 148
+Anhang 150
 (Art. 2 Abs. 2)
 
 Technische Normen für mit einem Überzug versehene
-Gegenstände, die Nickel abgeben49
+Gegenstände, die Nickel abgeben51
 Nummer
 
 Titel
@@ -917,28 +931,30 @@ versehenen Gegenständen
 
 pendent
 
-48
+50
 
-49
+51
 
 14
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1161).
-Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010, in Kraft seit
-1. Nov. 2010 (AS 2010 4763).
-Die Texte dieser Normen können bezogen werden beim Schweiz. Informationszentrum
-für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010 (AS 2010 4763).
+Bereinigt gemäss Ziff. II Abs. 2 der V des EDI vom 21. Dez. 2011, in Kraft seit 1. Febr.
+2012 (AS 2012 401).
+Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Sie können auch beim BAG, Schwarzenburgstrasse 165, 3003 Bern gratis eingesehen
+werden.
 
 817.023.41
 
 Verordnung über Gegenstände für den Humankontakt
 
-Anhang 1a50
+Anhang 1a52
 (Art. 5 Abs. 3 Bst. a)
 
 Liste der aromatischen Amine, welche nicht in Tätowier- und
 Permanent-Make-up-Farben enthalten sein dürfen
-CAS51-Nummer
+CAS53-Nummer
 
 Index-Nummer
 
@@ -1033,9 +1049,9 @@ o-Anisidin
 6-Amino-2-ethoxynaphthalin
 para-Phenylendiamine
 
-50
+52
 
-51
+53
 
 612-022-00-3
 611-006-00-3
@@ -1068,7 +1084,7 @@ Anhang 2
 
 Liste der Farbstoffe, die nicht in Tätowier- und
 Permanent-Make-up-Farben enthalten sein dürfen
-CI52-Name
+CI54-Name
 
 CAS-Nummer
 
@@ -1173,7 +1189,7 @@ Solvent Violet 9
 45170:1
 42555:1
 
-52
+54
 
 16
 
@@ -1207,10 +1223,10 @@ Solvent Yellow 3
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 353
+Anhang 355
 (Art. 10, 11 Abs. 3 und 12 Abs. 1)
 
-Technische Normen für afokale kosmetische Kontaktlinsen54
+Technische Normen für afokale kosmetische Kontaktlinsen56
 Nummer
 
 Titel
@@ -1223,23 +1239,27 @@ Graphische Symbole zur Kennzeichnung von Medizinprodukten
 
 SN EN 980:2008
 
-53
-54
+55
+
+56
 
 18
 
-Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010, in Kraft seit
-1. Nov. 2010 (AS 2010 4763).
-Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010 (AS 2010 4763).
+Bereinigt gemäss Ziff. II Abs. 2 der V des EDI vom 21. Dez. 2011, in Kraft seit 1. Febr.
+2012 (AS 2012 401).
+Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Sie können auch beim BAG, Schwarzenburgstrasse 165, 3003 Bern gratis eingesehen
+werden.
 
 Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-Anhang 455
+Anhang 457
 (Art. 15)
 
 Technische Normen für Gebrauchsgegenstände für
-Säuglinge und Kleinkinder56
+Säuglinge und Kleinkinder58
 Nummer
 
 Titel
@@ -1293,8 +1313,9 @@ SN EN 13209-1:2004
 
 SN EN 14350-1:2004
 
-55
-56
+57
+
+58
 
 ABl. C 38 vom
 17.2.2009, S. 12
@@ -1311,9 +1332,11 @@ ABl. C 38 vom
 ABl. C 38 vom
 17.2.2009, S. 14
 
-Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010, in Kraft seit
-1. Nov. 2010 (AS 2010 4763).
-Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010 (AS 2010 4763). Bereinigt gemäss Ziff. II Abs. 2 der V des EDI vom 21. Dez. 2011, in Kraft seit 1. Febr. 2012
+(AS 2012 401).
+Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Sie können auch beim BAG, Schwarzenburgstrasse 165, 3003 Bern gratis eingesehen
+werden.
 
 19
 
@@ -1321,11 +1344,11 @@ Die Texte dieser Normen können bezogen werden beim Schweizerischen Informations
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 557
+Anhang 559
 (Art. 20 Abs. 1)
 
 Technische Normen für die Bestimmung des Brennverhaltens
-von Textilien58
+von Textilien60
 Nummer
 
 Titel
@@ -1346,20 +1369,24 @@ Verfahren zur Bestimmung des Brennverhaltens von Textilien
 
 SN EN 1103:2005
 
-57
-58
+59
+
+60
 
 20
 
-Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 5121).
-Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Fassung gemäss Ziff. II der V des EDI vom 15. Nov. 2006 (AS 2006 5121). Bereinigt
+gemäss Ziff. II Abs. 2 der V des EDI vom 21. Dez. 2011, in Kraft seit 1. Febr. 2012
+(AS 2012 401).
+Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Sie können auch beim BAG, Schwarzenburgstrasse 165, 3003 Bern gratis eingesehen
+werden.
 
 817.023.41
 
 Verordnung über Gegenstände für den Humankontakt
 
-Anhang 659
+Anhang 661
 (Art. 21 Abs. 1)
 
 Textile Materialien und Ledererzeugnisse, die keine
@@ -1368,7 +1395,7 @@ Folgende Textil- und Ledererzeugnisse und die gefärbten Teile davon, die mit de
 menschlichen Körper längere Zeit in Berührung kommen können, dürfen keine
 Azofarbstoffe nach Artikel 21 Absatz 1 enthalten:
 
-59
+61
 
 a.
 
@@ -1579,10 +1606,10 @@ o-Anisidin
 Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-Anhang 860
+Anhang 862
 (Art. 21 Abs. 2)
 
-Technische Normen für die Bestimmung aromatischer Amine61
+Technische Normen für die Bestimmung aromatischer Amine63
 Nummer
 
 Titel
@@ -1598,8 +1625,9 @@ mit Berichtigung AC:2005 bestimmter aromatischer Amine aus
 Azofarbstoffen – Teil 2: Verwendungsnachweis bestimmter Azofarbstoffe durch
 Extraktion der Fasern
 
-60
-61
+62
+
+63
 
 Fundstelle im
 Amtsblatt der EU
@@ -1610,9 +1638,12 @@ ABl. L 57 vom
 ABl. L 57 vom
 25.2.2004, S. 5
 
-Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010, in Kraft seit
-1. Nov. 2010 (AS 2010 4763).
-Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010 (AS 2010 4763).
+Bereinigt gemäss Ziff. II Abs. 2 der V des EDI vom 21. Dez. 2011, in Kraft seit 1. Febr.
+2012 (AS 2012 401).
+Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Sie können auch beim BAG, Schwarzenburgstrasse 165, 3003 Bern gratis eingesehen
+werden.
 
 23
 
@@ -1620,10 +1651,10 @@ Die Texte dieser Normen können bezogen werden beim Schweizerischen Informations
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang 8a62
+Anhang 8a64
 (Art. 22a Abs. 2)
 
-Weitere technische Normen für Textilien63
+Weitere technische Normen für Textilien65
 Nummer
 
 Titel
@@ -1637,28 +1668,29 @@ Sicherheit von Kinderbekleidung – Kordeln
 und Zugbänder an Kinderbekleidung –
 Anforderungen
 
-ABl. L 82 vom
-30.3.2011, S. 8
+ABl. C 115 vom
+13.4.2011, S. 5
 
-62
+64
 
-63
+65
 
 24
 
 Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 7. März 2008 (AS 2008 1161).
-Fassung gemäss Ziff. I der V des BAG vom 16. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 2149).
-Die Texte dieser Normen können bezogen werden beim Schweiz. Informationszentrum
-für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 21. Dez. 2011, in Kraft seit 1. Febr.
+2012 (AS 2012 401).
+Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Sie können auch beim BAG, Schwarzenburgstrasse 165, 3003 Bern gratis eingesehen
+werden.
 
 Verordnung über Gegenstände für den Humankontakt
 
 817.023.41
-Anhang 964
+Anhang 966
 (Art. 25 Abs. 6)
 
-Technische Normen für Feuerzeuge65
+Technische Normen für Feuerzeuge67
 Nummer
 
 Titel
@@ -1680,13 +1712,16 @@ ABl. C 38 vom
 ABl. L 198 vom
 20.7.2006, S. 44
 
-64
-65
+66
 
-Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010, in Kraft seit
-1. Nov. 2010 (AS 2010 4763).
-Die Texte dieser Normen können bezogen werden beim Schweiz. Informationszentrum
-für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+67
+
+Fassung gemäss Ziff. II Abs. 1 der V des EDI vom 13. Okt. 2010 (AS 2010 4763).
+Bereinigt gemäss Ziff. II Abs. 2 der V des EDI vom 21. Dez. 2011, in Kraft seit 1. Febr.
+2012 (AS 2012 401).
+Die Texte dieser Normen können bezogen werden beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Sie können auch beim BAG, Schwarzenburgstrasse 165, 3003 Bern gratis eingesehen
+werden.
 
 25
 
