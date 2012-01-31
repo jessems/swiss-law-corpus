@@ -4,8 +4,8 @@ sr: "632.111.722.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/89"
 title: "Ordonnance du DFF du 27 janvier 2005 concernant les éléments mobiles applicables à l'importation de produits agricoles transformés"
 lang: "fr"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20110201-fr-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/89/20120201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-89-20120201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,9 +13,9 @@ format: "pdf"
 Ordonnance du DFF
 concernant les éléments mobiles applicables à l’importation
 de produits agricoles transformés
-du 27 janvier 2005 (Etat le 1er février 2011)
+du 27 janvier 2005 (Etat le 1er février 2012)
 
-Le Département fédéral des finances,
+Le Département fédéral des finances (DFF),
 vu l’art. 3, al. 1, de l’ordonnance du 22 décembre 2004 concernant les éléments
 de protection industrielle et les éléments mobiles applicables à l’importation
 de produits agricoles transformés1,
@@ -868,7 +868,7 @@ Selon l’O du 18 juin 2008 sur le libre-échange 1 (RS 632.421.0).
 
 3
 
-Nouvelle teneur selon le ch. I de l’O du DFF du 13 janv. 2011, en vigueur depuis le
-1er fév. 2011 (RO 2011 293).
+Nouvelle teneur selon le ch. I de l’O du DFF du 24 janv. 2012, en vigueur depuis le
+1er fév. 2012 (RO 2012 479).
 
 4
