@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120101-fr-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er janvier 2012)
+du 4 avril 2007 (Etat le 1er février 2012)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -783,10 +783,10 @@ ch. I des O de la DGD du 30 août 2010 (RO 2010 3979), du 28 sept. 2010
 (RO 2010 5015), du 26 nov. 2010 (RO 2010 5831), du DFF du 13 déc. 2010
 (RO 2010 6389), de la DGD du 29 déc. 2010 (RO 2011 111), du 31 janv. 2011
 (RO 2011 489), du 27 mai 2011 (RO 2011 2353), du 27 juillet 2011 (RO 2011 3717), du
-DFF du 11 août 2011 (RO 2011 3895), de la DGD du 28 sept. 2011 (RO 2011 4501), du
-DFF du 26 oct. 2011 (RO 2011 5017), du 28 nov. 2011 (RO 2011 5917), de la DGD du
-28 nov. 2011 (RO 2011 5921) et du 21 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2012 349).
+DFF du 11 août 2011 (RO 2011 3895), du DFF du 26 oct. 2011 (RO 2011 5017), du
+28 nov. 2011 (RO 2011 5917), de la DGD du 28 nov. 2011 (RO 2011 5921), du
+21 déc. 2011 (RO 2012 349) et du 30 janv. 2012, en vigueur depuis le 1er fév. 2012
+(RO 2012 701).
 RS 632.10 annexe
 
 11
@@ -1403,13 +1403,13 @@ exempt
 
 4.—
 
-4.50
+4.––
 
-4.50
+4.––
 
-5.—
+4.––
 
-4.50
+4.––
 
 20.—
 20.—
@@ -1643,7 +1643,7 @@ pour usages techniques
 1.00
 
 10.—
-10.20
+9.––
 
 10.—
 10.—
