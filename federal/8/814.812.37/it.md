@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/504"
 title: "Ordinanza del DATEC del 28 giugno 2005 concernente l'autorizzazione speciale per l'impiego di prodotti per la protezione del legno (OASL)"
 short: "OASL"
 lang: "it"
-version: "2007-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/504/20070215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-504-20070215-it-pdf-a.pdf"
+version: "2012-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/504/20120201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-504-20120201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DATEC
 concernente l’autorizzazione speciale
 per l’impiego di prodotti per la protezione del legno
 (OASL)
-del 28 giugno 2005 (Stato 13 febbraio 2007)
+del 28 giugno 2005 (Stato 1° febbraio 2012)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
 comunicazioni (DATEC),
@@ -117,9 +117,9 @@ in Svizzera.
 
 2
 
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in
+tutto il presente testo.
 
 Autorizzazione speciale per l’impiego di prodotti per la protezione del legno
 
@@ -132,7 +132,7 @@ Ente responsabile
 
 1 L’ente responsabile per l’organizzazione e lo svolgimento degli esami tecnici è la
 
-Scuola superiore svizzera di architettura, genio civile e legno.
+Scuola universitaria professionale bernese di architettura, genio civile e legno.4
 2 L’ente responsabile ha segnatamente i seguenti compiti:
 
 a.
@@ -189,9 +189,13 @@ Art. 9
 UFAM
 
 L’UFAM ha i seguenti compiti e le seguenti attribuzioni:
+
+4
+5
+
 a.
 
-nomina una commissione per il rilascio delle autorizzazioni speciali;
+...5
 
 b.
 
@@ -216,75 +220,18 @@ f.
 
 definisce un modello per l’autorizzazione speciale.
 
-Art. 10
+Nuovo testo giusta il n. I dell’O del DATEC del 15 dic. 2011, in vigore dal 1° feb. 2012
+(RU 2012 371).
+Abrogata dal n. I dell’O del DATEC del 15 dic. 2011, con effetto dal 1° feb. 2012
+(RU 2012 371).
 
-Commissione per il rilascio delle autorizzazioni speciali
-
-1 Nella commissione per il rilascio delle autorizzazioni speciali sono rappresentati
-
-segnatamente i seguenti uffici amministrativi e le seguenti organizzazioni:
-a.
-
-l’UFAM;
 3
 
 814.812.37
 
 Protezione dell'equilibrio ecologico
 
-b.
-
-l’Ufficio federale della sanità pubblica;
-
-c.
-
-il Segretariato di Stato dell’economia;
-
-d.
-
-l’Istituto nazionale svizzero di assicurazione contro gli infortuni;
-
-e.
-
-il Laboratorio federale di prova dei materiali e di ricerca;
-
-f.
-
-le autorità esecutive cantonali secondo l’articolo 11 capoverso 1 ORRPChim;
-
-g.
-
-l’ente responsabile;
-
-h.
-
-l’Industria svizzera del legno;
-
-i.
-
-la Società svizzera delle industrie chimiche;
-
-j.
-
-Lignum, Economia svizzera del legno;
-
-k.
-
-l’associazione Holzbau Schweiz;
-
-l.
-
-l’Unione svizzera dei fabbricanti di vernici e pitture;
-
-m. l’Associazione svizzera imprenditori pittori e gessatori;
-n.
-
-la Fédération romande des maîtres plâtriers-peintres.
-
-2 L’UFAM presiede la commissione.
-3 La commissione per il rilascio delle autorizzazioni speciali fornisce consulenza
-
-all’UFAM per le questioni concernenti l’esecuzione della presente ordinanza.
+Art. 106
 
 Sezione 5: Tasse, emolumenti
 Art. 11
@@ -294,32 +241,28 @@ disciplinati nell’ordinanza del 18 maggio 20053 sugli emolumenti in materia di
 prodotti chimici.
 
 Sezione 6: ...
-Art. 124
+Art. 127
 
+Sezione 7: Entrata in vigore
+Art. 13
+La presente ordinanza entra in vigore il 1º agosto 2005.
+
+6
 3
-4
+7
 
 4
 
+Abrogato dal n. I dell’O del DATEC del 15 dic. 2011, con effetto dal 1° feb. 2012
+(RU 2012 371).
 RS 813.153.1
-Abrogato dal n. I 4 dell'O del DATEC del 26 gen. 2007 concernente la modifica di
+Abrogato dal n. I 4 dell’O del DATEC del 26 gen. 2007 concernente la modifica di
 ordinanze in relazione con la riforma dell’organizzazione giudiziaria federale
 (RU 2007 357).
 
 Autorizzazione speciale per l’impiego di prodotti per la protezione del legno
 
 814.812.37
-
-Sezione 7: Entrata in vigore
-Art. 13
-La presente ordinanza entra in vigore il 1º agosto 2005.
-
-5
-
-814.812.37
-
-Protezione dell'equilibrio ecologico
-
 Allegato 1
 (art. 2 cpv. 1)
 
@@ -385,11 +328,11 @@ prodotti per la protezione del legno:
 – autorizzazione d’immissione sul mercato
 – autorizzazione speciale
 
-6
-
-Autorizzazione speciale per l’impiego di prodotti per la protezione del legno
+5
 
 814.812.37
+
+Protezione dell'equilibrio ecologico
 
 2.3
 
@@ -468,11 +411,11 @@ Saper valutare l’opportunità di impiegare determinati apparecchi
 
 Saper spiegare le modalità di utilizzazione e di manutenzione degli apparecchi
 
-7
+6
+
+Autorizzazione speciale per l’impiego di prodotti per la protezione del legno
 
 814.812.37
-
-Protezione dell'equilibrio ecologico
 
 Allegato 2
 (art. 3 cpv. 2, 11 cpv. 1)
@@ -521,13 +464,13 @@ tassa al più tardi un mese prima dell’esame.
 entro due settimane dopo la scadenza del termine d’iscrizione. A tale comunicazione è
 allegato il regolamento concernente gli esami tecnici.
 
-8
+7
 
-Autorizzazione speciale per l’impiego di prodotti per la protezione del legno
+814.812.37
 
 6
 
-814.812.37
+Protezione dell'equilibrio ecologico
 
 Tassa
 
@@ -584,13 +527,13 @@ Rilascio dell’autorizzazione speciale
 Dopo il superamento dell’esame, alla persona esaminata viene rilasciata
 un’autorizzazione speciale.
 
-9
+8
 
-814.812.37
+Autorizzazione speciale per l’impiego di prodotti per la protezione del legno
 
 13
 
-Protezione dell'equilibrio ecologico
+814.812.37
 
 Diritto di consultazione
 
@@ -602,4 +545,10 @@ valutazione.
 
 disponibilità della persona esaminata.
 
+9
+
+814.812.37
+
 10
+
+Protezione dell'equilibrio ecologico
