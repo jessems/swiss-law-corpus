@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.825"
 title: "Studienordnung für den Masterstudiengang Banking and Finance an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/132484/de"
+version: "2012-02-01"
+source: "https://www.lexfind.ch/tolv/132486/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23599"
 format: "pdf"
 ---
@@ -17,34 +17,32 @@ Studienordnung
 für den Masterstudiengang Banking and Finance
 an der Zürcher Hochschule für Angewandte
 Wissenschaften
-(vom 18. September 2008)1
+(vom 29. September 2011)1, 2
 Die Hochschulleitung,
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und
-Masterstudiengänge an der Zürcher Hochschule für Angewandte
-Wissenschaften (ZHAW) vom 29. Januar 20082,
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 20083,
 beschliesst:
 
 A. Allgemeine Bestimmungen
 § 1. Diese Studienordnung mit Anhang regelt in Ergänzung zur Gegenstand
-Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an
-der ZHAW vom 29. Januar 2008 (RPO)2 den Masterstudiengang
-Banking and Finance.
-§ 2. Einzelheiten zum Studiengang, insbesondere zu den zu Anhang
-belegenden Modulen, werden in einem Anhang geregelt.
+Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der
+ZHAW vom 29. Januar 2008 (RPO)3 den Masterstudiengang Banking
+and Finance.
+§ 2. Einzelheiten zum Studiengang, insbesondere zu den zu bele- Anhang
+genden Modulen, werden in einem Anhang geregelt.
 § 3. Die ZHAW und die Hochschule Luzern (HSLU) bieten den Partnerhochschulen
 Masterstudiengang gemeinsam an.
 § 4. Die Partnerhochschulen ernennen ein Steering Committee Gremien des
-und eine Studienleitung. Ein Organisationsreglement bestimmt deren Studiengangs
-Aufgaben.
+und eine gemeinsame Studiengangleitung. Ein Organisationsreglement Studiengangs
+bestimmt deren Aufgaben.
 § 5. 1 Der Masterstudiengang wird als Teilzeitstudium angeboten. Teilzeitstudium
 und Umfang
 2 Die Regelstudiendauer beträgt vier Semester.
-3 Der Studiengang umfasst Studienleistungen von 90 Credits.
-§ 6. An der ZHAW oder andernorts erworbene Credits werden Anrechnung
-während sechs Jahren ab dem Semester ihres Erwerbs angerechnet. von Credits
-Die Studienleitung entscheidet über Ausnahmen.
+3 Der Studiengang umfasst Studienleistungen von 90 ECTS-Credits.
+§ 6. An der ZHAW oder andernorts erworbene ECTS-Credits Anrechnung
+sind ab dem Zeitpunkt ihrer Vergabe sechs Jahre anrechenbar. Die von ECTSStudiengangleitung entscheidet über die Anrechnung sowie über all- Credits
+fällige Ausnahmen von der Befristung.
 
-1. 1. 09 - 63
+1. 4. 12 - 76
 
 1
 
@@ -57,38 +55,37 @@ Voraussetzungen
 
 § 7. 1 Bewerberinnen und Bewerber mit folgendem Abschluss
 werden zum Studium zugelassen:
-a. Bachelorabschluss in Business Administration von 180 Credits,
-b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits.
-2 Die Studienleitung entscheidet über die Gleichwertigkeit der
+a. Bachelorabschluss in Business Administration von 180 ECTS-Credits,
+b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 ECTS-Credits.
+2 Die Studiengangleitung entscheidet über die Gleichwertigkeit der
 Abschlüsse gemäss Abs. 1 lit. b.
 3 Die Bewerberinnen und Bewerber müssen ausserdem
 a. den Nachweis einer Vertiefung im Themenfeld «Banking and
-Finance» im Umfang von 30 Credits erbringen,
-b. in der Lage sein, dem Unterricht in deutscher und englischer
-Sprache zu folgen,
+Finance» im Umfang von 30 ECTS-Credits erbringen,
+b. in der Lage sein, dem Unterricht in deutscher und englischer Sprache zu folgen,
 c. die Eignungsabklärung erfolgreich absolvieren.
+4 Die Eignungsabklärung gemäss Abs. 3 lit. c erfolgt durch die Studiengangleitung auf der Grundlage des Bewerbungsdossiers und eines
+standardisierten Interviews.
 
-Eignungsabklärung
+Abweisung
+durch die Partnerhochschule
 
-§ 8. 1 Die ZHAW führt für sämtliche Bewerberinnen und Bewerber ein Verfahren zur Eignungsabklärung durch.
-2 Es werden folgende Fähigkeiten überprüft:
-a. Allgemeine Fachkompetenz,
-b. Vertiefungsrelevante Fachkompetenz,
-c. Sprachkompetenz in Englisch und Deutsch.
-3 Bewerberinnen und Bewerber haben die Eignungsabklärung
-bestanden, wenn die Kriterien gemäss Abs. 2 lit. a–c als erfüllt beurteilt
-werden.
-
-Aufnahmegespräch
-
-§ 9. Mit allen Bewerberinnen und Bewerbern wird ein Aufnahmegespräch geführt.
+§ 8. Bewerberinnen und Bewerber, die von der Partnerhochschule
+nicht für den Studiengang zugelassen wurden, können für denselben
+Studienjahrgang nicht von der ZHAW zugelassen werden.
 
 C. Module
-Modultypen
+Durchführung
 
-§ 10. 1 Das Studienangebot besteht aus den Modultypen C, R
-und M.
-2 C-Module sind Pflichtmodule. Sie vermitteln die Kernkompetenzen im Studiengang in den Bereichen Fachkompetenz, Methodenkompetenz, sozialkommunikative Kompetenz und Selbstkompetenz.
+§ 9. 1 Module werden in der Regel einmal jährlich angeboten.
+2 Das Steering Committee entscheidet auf Vorschlag der Studiengangleitung über die Durchführung der Module.
+3 Es besteht kein Anspruch auf einen Platz in einem bestimmten
+Modul.
+
+Modulsprachen
+
+§ 10. Die Module werden in deutscher oder englischer Sprache
+durchgeführt.
 
 2
 
@@ -96,37 +93,38 @@ Masterstudiengang Banking and Finance an der ZHAW
 
 414.253.825
 
-3 R-Module sind Wahlpflichtmodule. Sie erweitern und unterstützen die in den Pflichtmodulen vermittelten Kompetenzen.
-4 M-Module sind Wahlpflichtmodule. Sie vermitteln Zusatzkompetenzen ausserhalb des Kernbereichs des Studiengangs.
-
-§ 11. 1 Wer ein C-Modul zum zweiten Mal nicht besteht, wird vom Bestehensvoraussetzungen
-Studium ausgeschlossen.
-2 Wer ein R-Modul oder ein M-Modul zum zweiten Mal nicht
-besteht, muss ein anderes Modul desselben Modultyps bestehen.
-§ 12. 1 Module werden in der Regel einmal jährlich angeboten.
-Durchführung
-2 Die ZHAW entscheidet auf Vorschlag des Steering Committees
-über die Durchführung der Module.
-3 Es besteht kein Anspruch auf einen Platz in einem bestimmten
-Modul.
-§ 13. 1 Module können einer Leistungsstufe innerhalb der Mas- Leistungsstufen
-terausbildung zugeordnet werden.
-2 Die Leistungsstufe eines Moduls entspricht den für das Modul
-geforderten Eingangskompetenzen.
-3 Es werden die folgenden Bezeichnungen verwendet:
-a. Basic,
-b. Intermediate,
-c. Advanced,
-d. Specialized.
-§ 14. Module werden in deutscher oder englischer Sprache durch- Modulsprachen
-geführt.
-
 D. Prüfungen und andere Leistungsnachweise
-§ 15. 1 Die Bewertung einzelner Leistungsnachweise erfolgt in Noten
-Viertels- und Zehntelsnotenschritten.
-2 Die Bewertung von Modulen erfolgt in halben und ganzen Notenschritten.
+§ 11. 1 Die Bewertung einzelner Leistungsnachweise erfolgt grund- Noten
+sätzlich in Zehntelsnotenschritten. Abweichend hiervon, kann in der
+Modulbeschreibung eine Bewertung in Viertelsnotenschritten oder als
+«bestanden» beziehungsweise «nicht bestanden» festgelegt werden.
+2 Die Bewertung von Modulen erfolgt gerundet auf halbe Notenschritte oder als «bestanden» beziehungsweise «nicht bestanden».
+§ 12. 1 Expertinnen und Experten können zur Beurteilung von Expertinnen
+Leistungsnachweisen, insbesondere von Masterarbeiten und Praxis- und Experten
+projekten, herangezogen werden.
+2 Expertinnen und Experten haben eine beratende Funktion.
+§ 13. Ein Modul ist bestanden, wenn
+Bestehen von
+a. alle erforderlichen Leistungsnachweise des Moduls gemäss Modul- Modulen
+beschrieb bestanden sind und
+b. bei Modulen mit Notenbewertung die Modulnote mindestens 4,0
+beträgt.
+§ 14. 1 Ist ein Modul nicht bestanden, dürfen die nicht bestandenen Wiederholung
+Leistungsnachweise einmal wiederholt werden. Termin und Modalitä- von Modulen
+ten legt die Studiengangleitung fest.
+2 Die Leistungsnachweise von nicht bestandenen Modulen sind
+grundsätzlich am nächsten regulären Termin zu wiederholen.
+3 Diese Wiederholung gilt als Modulwiederholung. Eine Wiederholung weiterer nicht bestandener Leistungsnachweise des Moduls ist
+nicht möglich.
+§ 15. 1 In der Modulbeschreibung kann vorgesehen werden, dass Nachbesserung
+bestimmte nicht bestandene Leistungsnachweise nachgebessert werden können. Eine Nachbesserung kann nur erfolgen, wenn der Leistungsnachweis mindestens mit 3,5 bewertet wurde.
+2 Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
 
-1. 1. 09 - 63
+E. Studienabschluss und Masterdiplom
+§ 16. Das Masterstudium wird mit dem Titel «Master of Science Titel
+ZFH in Banking and Finance» abgeschlossen.
+
+1. 4. 12 - 76
 
 3
 
@@ -134,79 +132,47 @@ Viertels- und Zehntelsnotenschritten.
 
 Masterstudiengang Banking and Finance an der ZHAW
 
-Expertinnen
-und Experten
+Abschluss des
+Studiums
 
-§ 16. 1 Expertinnen und Experten können zur Beurteilung von
-Leistungsnachweisen, insbesondere von Masterarbeiten und Praxisprojekten, herangezogen werden.
-2 Expertinnen und Experten haben eine beratende Funktion, sofern
-ihnen in dieser Studienordnung keine andere Funktion übertragen
-wird.
-
-Nachbesserung
-a. Allgemein
-
-§ 17. 1 Ein Modul kann nachgebessert werden, wenn
-a. das Modul aus nur einem Leistungsnachweis besteht und
-b. die Modulnote 3,0 oder 3,5 beträgt.
-2 Die Nachbesserung von Gruppenarbeiten und unbegründet versäumten Leistungsnachweisen ist ausgeschlossen.
-3 Die Studienleitung bestimmt Art, Umfang, Form und Zeitpunkt
-der Nachbesserung.
-
-b. Masterarbeit
-
-§ 18. 1 Die Masterarbeit kann nachgebessert werden, wenn sie
-mit der Note 3,0 oder 3,5 bewertet wurde.
-2 Eine erfolgreiche Nachbesserung wird mit der Note 4,0 bewertet.
-
-Wiederholung
-von Modulen
-
-§ 19. Von nicht bestandenen Modulen sind sämtliche nicht bestandenen Leistungsnachweise zu wiederholen.
-
-Beginn der
-Masterarbeit
-
-§ 20. Mit der Masterarbeit kann begonnen werden, wenn 50 Credits erreicht sind.
-
-E. Studienabschluss und Masterdiplom
-Titel
-
-§ 21. 1 Das Masterstudium wird mit dem Titel «Master of Science
-ZFH in Banking and Finance» abgeschlossen.
-2 Die ZHAW und die HSLU vergeben den Titel gemeinsam.
-
-Abschluss
-des Studiums
-
-§ 22. Der Mastertitel wird vergeben, wenn
-a. alle erforderlichen C-Module bestanden sind,
+§ 17. Der Mastertitel wird vergeben, wenn
+a. alle erforderlichen Pflichtmodule bestanden sind,
 b. die Masterarbeit an einer der Partnerhochschulen verfasst und
 bestanden wurde,
-c. 90 Credits insgesamt erreicht sind und
-d. mindestens 60 Credits an den Partnerhochschulen erreicht sind.
+c. 90 ECTS-Credits insgesamt erreicht sind,
+d. mindestens 45 ECTS-Credits an den Partnerhochschulen erworben
+wurden.
 
-4
+Abschlussnote
 
-Masterstudiengang Banking and Finance an der ZHAW
-
-414.253.825
-
-§ 23. Die Abschlussnote errechnet sich aus dem Durchschnitt Abschlussnote
-sämtlicher Modulnoten. Die Modulnoten werden nach Credits gewichtet.
+§ 18. Die Abschlussnote errechnet sich aus dem Durchschnitt
+sämtlicher Modulnoten. Die Modulnoten werden nach ECTS-Credits
+gewichtet.
 
 F. Schlussbestimmung
-§ 24. Diese Studienordnung tritt nach der Genehmigung durch Genehmigung
-und
-den Fachhochschulrat am 1. November 2008 in Kraft.
-Inkrafttreten
+Aufhebung bisherigen Rechts
+
+§ 19. Diese Studienordnung ersetzt die Studienordnung für den
+Masterstudiengang Banking and Finance an der Zürcher Hochschule
+für Angewandte Wissenschaften vom 18. September 2008.
+
+G. Übergangsbestimmung
+Übergangsbestimmung
+
+§ 20. 1 Studierende, die ihr Studium unter der Studienordnung
+vom 18. September 2008 aufgenommen haben, werden für das weitere
+Studium dieser Studienordnung unterstellt.
+2 Die Bewertung und Gewichtung von bereits abgeschlossenen
+Modulen ändert sich dadurch nicht. Die Studiengangleitung regelt die
+Berücksichtigung von bereits erbrachten Leistungsnachweisen aus
+noch nicht abgeschlossenen Modulen bei Bedarf durch individuelle
+Transferregelungen.
 
 1
-2
 
-OS 63, 569. Vom Fachhochschulrat genehmigt am 30. September 2008.
-LS 414.252.3.
+OS 67, 2; Begründung siehe ABl 2011, 3463. Vom Fachhochschulrat genehmigt
+am 8. November 2011.
+2 Inkrafttreten: 1. Februar 2012.
+3 LS 414.252.3.
 
-1. 1. 09 - 63
-
-5
+4
