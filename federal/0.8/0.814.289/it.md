@@ -4,8 +4,8 @@ sr: "0.814.289"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242"
 title: "Convenzione internazionale del 29 novembre 1969 sull'intervento in alto mare in caso di sinistri che causino o possano causare inquinamento da idrocarburi (con All.)"
 lang: "it"
-version: "2007-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20070718/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20070718-it-pdf-a.pdf"
+version: "2012-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20120202/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20120202-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 marzo 19872
 Ratificata con strumenti depositati dalla Svizzera il 15 dicembre 1987
 Entrata in vigore per la Svizzera il 14 marzo 1988
 
-(Stato 18 luglio 2007)
+(Stato 2 febbraio 2012)
 
 Gli Stati parti della presente Convenzione, consci della necessità di proteggere gli
 interessi delle loro popolazioni dalle gravi conseguenze di sinistri marittimi, comportanti il rischio di inquinamento del mare e del litorale da idrocarburi,
@@ -45,18 +45,12 @@ Ai fini della presente Convenzione:
 
 l’espressione «sinistro marittimo» sta ad indicare una collisione tra navi, un
 incaglio od altro incidente di navigazione od altro evento a bordo della nave
-o all’esterno di essa che avrebbe per conseguenza sia danni materiali, che
-una minaccia immediata di danni materiali per la nave o il suo carico;
-
-2.
-
-il termine «nave» sta ad indicare:
 
 RU 1988 1242; FF 1986 II 541
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
 2
-Art. 1 cpv. 1 lett. a DF del 9 marzo 1987 (RU 1988 1240)
+Art. 1 cpv. 1 lett. a DF del 9 mar. 1987 (RU 1988 1240).
 
 1
 
@@ -64,11 +58,13 @@ Art. 1 cpv. 1 lett. a DF del 9 marzo 1987 (RU 1988 1240)
 
 Protezione dell’equilibrio ecologico
 
-a)
-b)
+o all’esterno di essa che avrebbe per conseguenza sia danni materiali, che
+una minaccia immediata di danni materiali per la nave o il suo carico;
+2.
 
-qualsiasi tipo di bastimento che viaggi sul mare, e
-qualsiasi apparecchio galleggiante, ad eccezione delle installazioni o di
+il termine «nave» sta ad indicare:
+a) qualsiasi tipo di bastimento che viaggi sul mare, e
+b) qualsiasi apparecchio galleggiante, ad eccezione delle installazioni o di
 altri dispositivi utilizzati per l’esplorazione del fondo marino, degli oceani e del loro sottosuolo o per lo sfruttamento delle loro risorse;
 
 3.
@@ -122,14 +118,15 @@ senza notifiche o consultazioni preliminari o senza proseguire le consultazioni 
 
 e)
 
-lo Stato rivierasco, prima di adottare tali misure e nel corso della loro esecuzione, si adopera nel modo migliore per evitare ogni rischio per le vite umane, nonché ad apportare alle persone in pericolo, il più rapidamente possibile, tutto l’aiuto di cui possono avere bisogno, e a non ostacolare ed a
-facilitare, se del caso, il rimpatrio degli equipaggi delle navi;
+lo Stato rivierasco, prima di adottare tali misure e nel corso della loro esecuzione, si adopera nel modo migliore per evitare ogni rischio per le vite uma-
 
-Inquinamento da idrocarburi
-
-f)
+Intervento in alto mare in caso di sinistri che causino o possano causare
+inquinamento da idrocarburi
 
 0.814.289
+
+ne, nonché ad apportare alle persone in pericolo, il più rapidamente possibile, tutto l’aiuto di cui possono avere bisogno, e a non ostacolare ed a facilitare, se del caso, il rimpatrio degli equipaggi delle navi;
+f)
 
 le misure adottate in applicazione dell’articolo 1 devono essere notificate
 senza indugio agli Stati ed alle persone fisiche o giuridiche interessate di cui
@@ -171,7 +168,6 @@ all’articolo I.
 Art. VII
 Salvo esplicita disposizione contraria, nulla nella presente Convenzione potrà modificare un obbligo né pregiudicare un diritto, privilegio o immunità altrimenti previsti, né privare alcuna delle Parti o qualsiasi persona fisica o giuridica interessata di
 ogni ricorso di cui potrebbe altrimenti disporre.
-
 3
 
 0.814.289
@@ -225,7 +221,8 @@ di approvazione o abbiano depositato uno strumento di ratifica, di accettazione,
 approvazione o di adesione presso il Segretario generale dell’Organizzazione.
 4
 
-Inquinamento da idrocarburi
+Intervento in alto mare in caso di sinistri che causino o possano causare
+inquinamento da idrocarburi
 
 0.814.289
 
@@ -264,7 +261,6 @@ Art. XIV
 1. L’Organizzazione potrà indire una Conferenza avente lo scopo di revisionare o
 emendare la presente Convenzione.
 2. L’Organizzazione indirà una Conferenza degli Stati parti della presente Convenzione avente lo scopo di revisionare o emendare la presente Convenzione su domanda di almeno un terzo delle Parti.
-
 5
 
 0.814.289
@@ -310,9 +306,11 @@ Fatto a Bruxelles, il 29 novembre 1969.
 
 RS 0.120
 
-Inquinamento da idrocarburi
+Intervento in alto mare in caso di sinistri che causino o possano causare
+inquinamento da idrocarburi
 
 0.814.289
+
 Allegato
 
 Capitolo I
@@ -396,7 +394,8 @@ ascoltare i testimoni o gli esperti e per compiere sopralluoghi.
 
 RS 0.193.212
 
-Inquinamento da idrocarburi
+Intervento in alto mare in caso di sinistri che causino o possano causare
+inquinamento da idrocarburi
 
 0.814.289
 
@@ -431,14 +430,15 @@ Arbitrato
 Art. 13
 1. A meno che le Parti non decidano altrimenti, la procedura di arbitrato viene
 condotta conformemente alle disposizioni del precedente Capitolo.
-2. In caso di fallimento della conciliazione, la richiesta di arbitrato deve essere
-presentata entro 180 giorni che seguono tale fallimento.
+
 9
 
 0.814.289
 
 Protezione dell’equilibrio ecologico
 
+2. In caso di fallimento della conciliazione, la richiesta di arbitrato deve essere
+presentata entro 180 giorni che seguono tale fallimento.
 Art. 14
 Il tribunale arbitrale si compone di tre membri: un arbitro nominato dallo Stato
 rivierasco che ha adottato le misure di intervento, un arbitro nominato dallo Stato cui
@@ -475,15 +475,17 @@ il procedimento verrà proseguito con gli arbitri restanti. In caso di decesso o
 assenza del Presidente del Tribunale, il suo sostituto è designato alle condizioni
 previste al precedente articolo 14 o, in mancanza di accordo fra i membri del tribunale nei 60 giorni che seguono il decesso o l’assenza, alle condizioni previste dal
 presente articolo.
-Art. 16
-Ove sia stato iniziato un procedimento tra le due Parti, ogni altra Parte i cui cittadini
-o beni siano stati danneggiati dalle misure considerate, o che, nella sua qualità di
+
 10
 
-Inquinamento da idrocarburi
+Intervento in alto mare in caso di sinistri che causino o possano causare
+inquinamento da idrocarburi
 
 0.814.289
 
+Art. 16
+Ove sia stato iniziato un procedimento tra le due Parti, ogni altra Parte i cui cittadini
+o beni siano stati danneggiati dalle misure considerate, o che, nella sua qualità di
 Stato rivierasco, abbia adottato delle misure analoghe, può partecipare al procedimento di arbitrato avvertendo per iscritto le Parti che hanno promosso detto procedimento, a meno che una di esse non vi si opponga.
 Art. 17
 Ogni tribunale arbitrale, costituito ai sensi del presente allegato, fissa le proprie
@@ -521,7 +523,7 @@ modo del primo.
 
 Protezione dell’equilibrio ecologico
 
-Campo di'applicazione il 18 luglio 20075
+Campo di'applicazione il 2 febbraio 20125
 Stati partecipanti
 
 Ratifica
@@ -533,6 +535,7 @@ di ratificazione (F)
 
 Entrata in vigore
 
+Algeria
 Angola
 Argentina
 Australia*
@@ -541,6 +544,7 @@ Bangladesh
 Barbados
 Belgio
 Benin
+Brasile
 Bulgaria
 Camerun
 Cile
@@ -549,11 +553,12 @@ Hong Konga
 Côte d'Ivoire
 Croazia
 Cuba
-Danimarcab
+Danimarca
 Dominicana, Repubblica
 Ecuador
 Egitto
 Emirati Arabi Uniti
+Estonia
 Figi
 Finlandia
 Francia
@@ -565,12 +570,8 @@ Giamaica
 Giappone
 Gibuti
 Guinea equatoriale
-Guyana
-India
-Iran
-Irlanda
-Islanda
 
+21 novembre 2011 A
 4 ottobre
 2001 A
 21 aprile
@@ -584,6 +585,8 @@ Islanda
 21 ottobre
 1971
 1° novembre 1985 A
+18 gennaio
+2008
 2 novembre 1983 A
 14 maggio
 1984
@@ -606,6 +609,8 @@ Islanda
 3 febbraio
 1989 A
 15 dicembre 1983 A
+16 maggio
+2008 A
 15 agosto
 1972 A
 6 settembre 1976
@@ -627,16 +632,8 @@ Islanda
 1990 A
 24 aprile
 1996 A
-10 dicembre 1997 A
-16 giugno
-2000 A
-25 luglio
-1997 A
-21 agosto
-1980
-17 luglio
-1980
 
+19 febbraio
 2 gennaio
 20 luglio
 5 febbraio
@@ -645,6 +642,7 @@ Islanda
 4 agosto
 6 maggio
 30 gennaio
+17 aprile
 31 gennaio
 12 agosto
 29 maggio
@@ -658,6 +656,7 @@ Islanda
 23 marzo
 4 maggio
 14 marzo
+14 agosto
 6 maggio
 5 dicembre
 6 maggio
@@ -669,19 +668,16 @@ Islanda
 6 maggio
 30 maggio
 23 luglio
-10 marzo
-14 settembre
-23 ottobre
-19 novembre
-15 ottobre
 
 5
 
 12
 
+RU 1988 1253, 1989 1174, 2003 2446, 2007 5201 e 2012 875.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (www.dfae.admin.ch/trattati).
 
+2012
 2002
 1987
 1984
@@ -690,6 +686,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1994
 1975
 1986
+2008
 1984
 1984
 1995
@@ -703,6 +700,7 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1977
 1989
 1984
+2008
 1975
 1976
 1975
@@ -714,15 +712,11 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1975
 1990
 1996
-1998
-2000
-1997
-1980
-1980
+
+Intervento in alto mare in caso di sinistri che causino o possano causare
+inquinamento da idrocarburi
 
 0.814.289
-
-Inquinamento da idrocarburi
 
 Stati partecipanti
 
@@ -733,88 +727,81 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Isole Marshall
-16 ottobre
-Italia
-27 febbraio
-Kuwait
-2 aprile
-Lettonia
-9 agosto
-Libano
-5 giugno
-Liberia
-25 settembre
-Marocco
-11 aprile
-Mauritania
-24 novembre
-Maurizio
-17 dicembre
-Messico
-8 aprile
-Monaco
-24 febbraio
-Namibia
-12 marzo
-Nicaragua
-15 novembre
-Nigeria
-27 febbraio
-Norvegia
-12 luglio
-Nuova Zelanda
-26 marzo
-Oman
-24 gennaio
-Paesi Bassi
-19 settembre
-Antille olandesi
-19 settembre
-Aruba
-24 dicembre
-Pakistan
-13 gennaio
-Panama
-7 gennaio
-Papua Nuova Guinea
-12 marzo
-Polonia
-1° giugno
-Portogallo
-15 febbraio
-Qatar
-2 giugno
-Regno Unito
-12 gennaio
-Akrotiri e Dhekelia
-8 settembre
-Anguilla
-8 settembre
-Bermuda
-19 settembre
-Isola di Man
-27 giugno
-Isole Caimane
-8 settembre
-Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
-del Sud)
-8 settembre
-Isole Turche e Caicos
-8 settembre
-Isole Vergini britanniche
-8 settembre
-Montserrat
-8 settembre
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-8 settembre
-Terra antartica britannica
-8 settembre
-Russia
-30 dicembre
-
 Entrata in vigore
 
+Guyana
+India
+Iran
+Irlanda
+Islanda
+Isole Marshall
+Italia
+Kuwait
+Lettonia
+Libano
+Liberia
+Marocco
+Mauritania
+Maurizio
+Messico
+Monaco
+Montenegro
+Namibia
+Nicaragua
+Nigeria
+Norvegia
+Nuova Zelanda
+Oman
+Paesi Bassi
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Panama
+Papua Nuova Guinea
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Akrotiri e Dhekelia
+Anguilla
+Bermuda
+Isola di Man
+
+10 dicembre
+16 giugno
+25 luglio
+21 agosto
+17 luglio
+16 ottobre
+27 febbraio
+2 aprile
+9 agosto
+5 giugno
+25 settembre
+11 aprile
+24 novembre
+17 dicembre
+8 aprile
+24 febbraio
+3 giugno
+12 marzo
+15 novembre
+27 febbraio
+12 luglio
+26 marzo
+24 gennaio
+19 settembre
+24 dicembre
+19 settembre
+
+1997 A
+2000 A
+1997 A
+1980
+1980
 1995 A
 1979
 1981 A
@@ -826,6 +813,7 @@ Entrata in vigore
 2002
 1976 A
 1975
+2006 S
 2004 A
 1994 A
 2004 A
@@ -833,21 +821,14 @@ Entrata in vigore
 1975 A
 1985 A
 1975
-1975
 1985
-1995 A
-1976
-1980 A
-1976
-1980
-1988 A
-1971
-1982
-1982
-1980
-1995
-1982
+1975
 
+10 marzo
+14 settembre
+23 ottobre
+19 novembre
+15 ottobre
 14 gennaio
 28 maggio
 1° luglio
@@ -859,6 +840,7 @@ Entrata in vigore
 17 marzo
 7 luglio
 6 maggio
+3 giugno
 10 giugno
 13 febbraio
 24 maggio
@@ -866,21 +848,14 @@ Entrata in vigore
 6 maggio
 24 aprile
 18 dicembre
-18 dicembre
 1° gennaio
-13 aprile
-6 aprile
-10 giugno
-30 agosto
-15 maggio
-31 agosto
-6 maggio
-8 settembre
-8 settembre
-1° dicembre
-27 giugno
-8 settembre
+18 dicembre
 
+1998
+2000
+1997
+1980
+1980
 1996
 1979
 1981
@@ -892,6 +867,7 @@ Entrata in vigore
 2003
 1976
 1975
+2006
 2004
 1995
 2004
@@ -899,8 +875,53 @@ Entrata in vigore
 1975
 1985
 1975
-1975
 1986
+1975
+
+19 settembre
+19 settembre
+13 gennaio
+7 gennaio
+12 marzo
+1° giugno
+15 febbraio
+2 giugno
+12 gennaio
+8 settembre
+8 settembre
+19 settembre
+27 giugno
+
+1975
+1975
+1995 A
+1976
+1980 A
+1976
+1980
+1988 A
+1971
+1982
+1982
+1980
+1995
+
+18 dicembre
+18 dicembre
+13 aprile
+6 aprile
+10 giugno
+30 agosto
+15 maggio
+31 agosto
+6 maggio
+8 settembre
+8 settembre
+1° dicembre
+27 giugno
+
+1975
+1975
 1995
 1976
 1980
@@ -912,41 +933,14 @@ Entrata in vigore
 1982
 1980
 1995
-1982
 
-1982
-1982
-1982
-1982
-
-8 settembre
-8 settembre
-8 settembre
-8 settembre
-
-1982
-1982
-1982
-1982
-
-1982
-1982
-1974 A
-
-8 settembre
-8 settembre
-6 maggio
-
-1982
-1982
-1975
 13
 
 0.814.289
 
-Protezione dell’equilibrio ecologico
-
 Stati partecipanti
+
+Protezione dell’equilibrio ecologico
 
 Ratifica
 Adesione (A)
@@ -955,51 +949,116 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Entrata in vigore
-
+Isole Caimane
+8 settembre
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole
+Sandwich del Sud)
+8 settembre
+Isole Turche e Caicos
+8 settembre
+Isole Vergini britanniche
+8 settembre
+Montserrat
+8 settembre
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+8 settembre
+Terra antartica britannica
+8 settembre
+Regno Unito-gruppo Pitcairn
+(Ducie, Oeno, Henderson e
+Pitcairn)
+8 settembre
+Russia
+30 dicembre
 Saint Kitts e Nevis
+7 ottobre
 Saint Lucia
+20 maggio
 Saint Vincent e Grenadine
+12 maggio
 Senegal
+27 marzo
 Serbia
+27 aprile
 Siria
+6 febbraio
 Slovenia
+12 novembre
 Spagna
+8 novembre
 Sri Lanka
+12 aprile
 Stati Uniti
+21 febbraio
 Guam
+9 settembre
 Isole Vergini americane
+9 settembre
 Portorico
+9 settembre
 Samoa americane
+9 settembre
 Territorio sotto tutela delle Isole
 del Pacifico
+9 settembre
 Zona del canale di Panama
+9 settembre
 Sudafrica
+1° luglio
 Suriname
+25 novembre
 Svezia
+8 febbraio
 Svizzera
+15 dicembre
+Tanzania
+16 maggio
 Tonga
+1° febbraio
 Trinidad e Tobago
+6 marzo
 Tunisia
+4 maggio
 Ucraina
-Vanuatu
-Yemen (Sana'a)
+3 gennaio
 
-7 ottobre
-20 maggio
-12 maggio
-27 marzo
-27 aprile
-6 febbraio
-12 novembre
-8 novembre
-12 aprile
-21 febbraio
-9 settembre
-9 settembre
-9 settembre
-9 settembre
+14
 
+Entrata in vigore
+
+1982
+
+8 settembre
+
+1982
+
+1982
+1982
+1982
+1982
+
+8 settembre
+8 settembre
+8 settembre
+8 settembre
+
+1982
+1982
+1982
+1982
+
+1982
+1982
+
+8 settembre
+8 settembre
+
+1982
+1982
+
+1982
+1974 A
 2004 A
 2004 A
 1999 A
@@ -1015,6 +1074,8 @@ Yemen (Sana'a)
 1975
 1975
 
+8 settembre
+6 maggio
 5 gennaio
 18 maggio
 10 agosto
@@ -1030,6 +1091,8 @@ Yemen (Sana'a)
 6 maggio
 6 maggio
 
+1982
+1975
 2005
 2004
 1999
@@ -1045,31 +1108,17 @@ Yemen (Sana'a)
 1975
 1975
 
-9 settembre
-9 settembre
-1° luglio
-25 novembre
-8 febbraio
-15 dicembre
-1° febbraio
-6 marzo
-4 maggio
-3 gennaio
-14 settembre
-6 marzo
-
 1975
 1975
 1986 A
 1975 S
 1973
 1987
+2006 A
 1996 A
 2000 A
 1976 A
 1994 S
-1992 A
-1979 A
 
 6 maggio
 6 maggio
@@ -1077,12 +1126,11 @@ Yemen (Sana'a)
 25 novembre
 6 maggio
 14 marzo
+14 agosto
 1° maggio
 4 giugno
 2 agosto
 21 dicembre
-13 dicembre
-4 giugno
 
 1975
 1975
@@ -1090,10 +1138,40 @@ Yemen (Sana'a)
 1975
 1975
 1988
+2006
 1996
 2000
 1976
 1991
+
+Intervento in alto mare in caso di sinistri che causino o possano causare
+inquinamento da idrocarburi
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Vanuatu
+Yemen (Sana'a)
+
+14 settembre
+6 marzo
+
+0.814.289
+
+Entrata in vigore
+
+1992 A
+1979 A
+
+13 dicembre
+4 giugno
+
 1992
 1979
 
@@ -1102,18 +1180,10 @@ a Dal 6 mag. 1975 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base 
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
 1° luglio 1997.
-b Firma senza riserva di ratifica.
 
 Dichiarazioni
 Australia
 L’Australia rammenta la dichiarazione fatta dalla sua delegazione durante la Conferenza internazionale del 1973 sull’inquinamento marino:
-
-14
-
-Inquinamento da idrocarburi
-
-0.814.289
-
 «L’Australia è convinta che nessuno Stato rivierasco si asterrà dal prendere
 provvedimenti che potessero essere necessari per proteggere le zone sottostanti alla sua giurisdizione da gravi danni all’ambiente. È inoltre del parere
 che il diritto internazionale consuetudinario riconosca allo Stato rivierasco il

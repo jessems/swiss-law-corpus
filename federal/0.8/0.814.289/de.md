@@ -4,8 +4,8 @@ sr: "0.814.289"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242"
 title: "Internationales Übereinkommen vom 29. November 1969 über Massnahmen auf Hoher See bei Ölverschmutzungsunfällen (mit Anlage)"
 lang: "de"
-version: "2007-07-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20070718/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20070718-de-pdf-a.pdf"
+version: "2012-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1242_1242_1242/20120202/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1242_1242_1242-20120202-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 9. März 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 14. März 1988
 
-(Stand am 18. Juli 2007)
+(Stand am 2. Februar 2012)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Notwendigkeit, die Interessen ihrer Völker vor den schwerwiegenden
@@ -119,7 +119,7 @@ sind, kann der Küstenstaat die durch die dringliche Lage notwendig gewordenen M
 
 Die Organisation führt ab 22. Mai 1982 den Namen «Internationale Seeschifffahrts-Organisation».
 
-Ölverschmutzungsunfälle – Internat. Übereink.
+Massnahmen auf Hoher See bei Ölverschmutzungsunfällen
 
 0.814.289
 
@@ -223,7 +223,7 @@ Vertragsparteien in Kraft getreten ist oder nachdem alle für das Inkrafttreten 
 
 4
 
-Ölverschmutzungsunfälle – Internat. Übereink.
+Massnahmen auf Hoher See bei Ölverschmutzungsunfällen
 
 0.814.289
 
@@ -300,7 +300,7 @@ mit der unterzeichneten Urschrift hinterlegt.
 
 SR 0.120
 
-Ölverschmutzungsunfälle – Internat. Übereink.
+Massnahmen auf Hoher See bei Ölverschmutzungsunfällen
 
 0.814.289
 
@@ -351,7 +351,7 @@ welche Weise er ernannt wird.
 
 8
 
-Ölverschmutzungsunfälle – Internat. Übereink.
+Massnahmen auf Hoher See bei Ölverschmutzungsunfällen
 
 0.814.289
 
@@ -432,7 +432,7 @@ Art. 13
 
 10
 
-Ölverschmutzungsunfälle – Internat. Übereink.
+Massnahmen auf Hoher See bei Ölverschmutzungsunfällen
 
 0.814.289
 
@@ -511,21 +511,21 @@ wenn es nicht zur Verfügung steht, einem anderen auf dieselbe Weise wie das urs
 
 0.814.289
 
-Ölverschmutzungsunfälle – Internat. Übereink.
+Massnahmen auf Hoher See bei Ölverschmutzungsunfällen
 
-Geltungsbereich am 18. Juli 20076
+Geltungsbereich am 2. Februar 20126
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
 Ägypten
+Algerien
 Angola
 Äquatorialguinea
 Argentinien
@@ -535,16 +535,18 @@ Bangladesch
 Barbados
 Belgien
 Benin
+Brasilien
 Bulgarien
 Chile
 China
 Hongkonga
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
 Dschibuti
 Ecuador
+Estland
 Fidschi
 Finnland
 Frankreich
@@ -557,13 +559,10 @@ Iran
 Irland
 Island
 Italien
-Jamaika
-Japan
-Jemen
-Kamerun
 
 3. Februar
 1989 B
+21. November 2011 B
 4. Oktober
 2001 B
 24. April
@@ -579,6 +578,8 @@ Kamerun
 21. Oktober
 1971
 1. November 1985 B
+18. Januar
+2008
 2. November 1983 B
 28. Februar
 1995 B
@@ -596,6 +597,8 @@ Kamerun
 1. März
 1990 B
 23. Dezember 1976 B
+16. Mai
+2008 B
 15. August
 1972 B
 6. September 1976
@@ -618,17 +621,11 @@ Kamerun
 1980
 27. Februar
 1979
-13. März
-1991 B
-6. April
-1971
-6. März
-1979 B
-14. Mai
-1984
 
 4. Mai
 1989
+19. Februar
+2012
 2. Januar
 2002
 23. Juli
@@ -647,6 +644,8 @@ Kamerun
 1975
 30. Januar
 1986
+17. April
+2008
 31. Januar
 1984
 29. Mai
@@ -667,6 +666,8 @@ Kamerun
 1990
 23. März
 1977
+14. August
+2008
 6. Mai
 1975
 5. Dezember 1976
@@ -687,19 +688,12 @@ Kamerun
 1980
 28. Mai
 1979
-11. Juni
-1991
-6. Mai
-1975
-4. Juni
-1979
-12. August
-1984
 
 6
 
+AS 1988 1253, 1989 1174, 2003 2446, 2007 5201 und 2012 875.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -711,13 +705,16 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Jamaika
+Japan
+Jemen
+Kamerun
 Katar
 Kroatien
 Kuba
@@ -731,12 +728,16 @@ Mauretanien
 Mauritius
 Mexiko
 Monaco
+Montenegro
 Namibia
 Neuseeland
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Nigeria
 Norwegen
 Oman
@@ -750,17 +751,15 @@ Schweden
 Schweiz
 Senegal
 Serbien
-Slowenien
-Spanien
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Suriname
-Syrien
-Tonga
 
+13. März
+1991 B
+6. April
+1971
+6. März
+1979 B
+14. Mai
+1984
 2. Juni
 1988 B
 27. Juli
@@ -784,6 +783,8 @@ Tonga
 1976 B
 24. Februar
 1975
+3. Juni
+2006 N
 12. März
 2004 B
 26. März
@@ -792,48 +793,15 @@ Tonga
 19. September 1975
 24. Dezember 1985
 19. September 1975
-27. Februar
-2004 B
-12. Juli
-1972 B
-24. Januar
-1985 B
-13. Januar
-1995 B
-7. Januar
-1976
-12. März
-1980 B
-1. Juni
-1976
-15. Februar
-1980
-30. Dezember 1974 B
-8. Februar
-1973
-15. Dezember 1987
-27. März
-1972 B
-27. April
-1992
-12. November 1992 N
-8. November 1973
-12. April
-1983 B
-7. Oktober
-2004 B
-20. Mai
-2004 B
-12. Mai
-1999 B
-1. Juli
-1986 B
-25. November 1975 N
-6. Februar
-1975 B
-1. Februar
-1996 B
 
+11. Juni
+1991
+6. Mai
+1975
+4. Juni
+1979
+12. August
+1984
 31. August
 1988
 8. Oktober
@@ -858,6 +826,8 @@ Tonga
 1976
 6. Mai
 1975
+3. Juni
+2006
 10. Juni
 2004
 6. Mai
@@ -867,6 +837,36 @@ Tonga
 18. Dezember 1975
 1. Januar
 1986
+18. Dezember 1975
+
+19. September 1975
+19. September 1975
+27. Februar
+2004 B
+12. Juli
+1972 B
+24. Januar
+1985 B
+13. Januar
+1995 B
+7. Januar
+1976
+12. März
+1980 B
+1. Juni
+1976
+15. Februar
+1980
+30. Dezember 1974 B
+8. Februar
+1973
+15. Dezember 1987
+27. März
+1972 B
+27. April
+1992 N
+
+18. Dezember 1975
 18. Dezember 1975
 24. Mai
 2004
@@ -894,6 +894,96 @@ Tonga
 1975
 3. Mai
 1976
+
+14
+
+0.814.289
+
+Massnahmen auf Hoher See bei Ölverschmutzungsunfällen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
+Slowenien
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Suriname
+Syrien
+Tansania
+Tonga
+Trinidad und Tobago
+Tunesien
+Ukraine
+Vanuatu
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Amerikanische Jungferninseln
+Amerikanisch-Samoa
+Guam
+Kanalzone von Panama
+Pazifik-Inseln unter
+amerikanischer Verwaltung
+Puerto Rico
+Vereinigtes Königreich
+Akrotiri und Dhekelia
+Anguilla
+Bermudas
+Britische Jungferninseln
+Britisches Antarktis-Territorium
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und
+Südliche Sandwich-Inseln)
+Insel Man
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+
+12. November 1992 N
+8. November 1973
+12. April
+1983 B
+7. Oktober
+2004 B
+20. Mai
+2004 B
+12. Mai
+1999 B
+1. Juli
+1986 B
+25. November 1975 N
+6. Februar
+1975 B
+16. Mai
+2006 B
+1. Februar
+1996 B
+6. März
+2000 B
+4. Mai
+1976 B
+3. Januar
+1994 N
+14. September 1992 B
+15. Dezember 1983 B
+21. Februar
+1974
+9. September 1975
+9. September 1975
+9. September 1975
+9. September 1975
+
 25. Juni
 1991
 6. Mai
@@ -910,88 +1000,10 @@ Tonga
 25. November 1975
 6. Mai
 1975
+14. August
+2006
 1. Mai
 1996
-
-14
-
-0.814.289
-
-Ölverschmutzungsunfälle – Internat. Übereink.
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt (U)
-
-Trinidad und Tobago
-6. März
-2000 B
-Tunesien
-4. Mai
-1976 B
-Ukraine
-3. Januar
-1994 N
-Vanuatu
-14. September 1992 B
-Vereinigte Arabische Emirate
-15. Dezember 1983 B
-Vereinigte Staaten
-21. Februar
-1974
-Amerikanische Jungferninseln
-9. September 1975
-Amerikanisch-Samoa
-9. September 1975
-Guam
-9. September 1975
-Kanalzone von Panama
-9. September 1975
-Pazifik-Inseln unter amerikani9. September 1975
-scher Verwaltung
-Puerto Rico
-9. September 1975
-Vereinigtes Königreich
-12. Januar
-1971
-Akrotiri und Dhekelia
-8. September 1982
-Anguilla
-8. September 1982
-Bermudas
-19. September 1980
-Britische Jungferninseln
-8. September 1982
-Britisches Antarktis-Territorium 8. September 1982
-Falkland-Inseln und abhängige
-Gebiete (Südgeorgien und Südliche Sandwich-Inseln)
-8. September 1982
-Insel Man
-27. Juni
-1995
-Kaimaninseln
-8. September 1982
-Montserrat
-8. September 1982
-Pitcairn-Inseln (Ducie, Oeno,
-8. September 1982
-Henderson und Pitcairn)
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-8. September 1982
-Turks- und Caicosinseln
-8. September 1982
-*
-a
-
-Inkrafttreten
-
 4. Juni
 2000
 2. August
@@ -1010,6 +1022,17 @@ Inkrafttreten
 1975
 6. Mai
 1975
+
+9. September 1975
+9. September 1975
+12. Januar
+1971
+8. September 1982
+8. September 1982
+19. September 1980
+8. September 1982
+8. September 1982
+
 6. Mai
 1975
 6. Mai
@@ -1021,25 +1044,55 @@ Inkrafttreten
 1. Dezember 1980
 8. September 1982
 8. September 1982
+
 8. September 1982
 27. Juni
 1995
 8. September 1982
 8. September 1982
+
 8. September 1982
+27. Juni
+1995
 8. September 1982
 8. September 1982
 
-Vorbehalte und Erklärungen siehe hiernach.
-Vom 6. Mai 1975 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+8. September 1982
+
+8. September 1982
 
 15
 
 0.814.289
 
+Vertragsstaaten
+
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+Turks- und Caicosinseln
+*
+a
+
 Schutz des ökologischen Gleichgewichts
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
+8. September 1982
+8. September 1982
+
+8. September 1982
+8. September 1982
+
+Vorbehalte und Erklärungen siehe hiernach.
+Vom 6. Mai 1975 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 
 Erklärung
 Australien
