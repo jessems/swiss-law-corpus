@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protocollo del 1973 del 2 novembre 1973 sull'intervento in alto mare in caso di inquinamento da sostanze diverse dagli idrocarburi (con All.)"
 lang: "it"
-version: "2009-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20091123/it/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20091123-it-xml.xml"
+version: "2012-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20120202/it/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20120202-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,11 @@ format: "akn"
 
 <sup></sup>RU **1988** 1498; FF **1986** II 541
 
-Traduzione
-
 Protocollo del 1973<br>sull’intervento in alto mare in caso di inquinamento<br>da sostanze diverse dagli idrocarburi
 
 Concluso a Londra il 2 novembre 1973<br>Approvato dall’Assemblea federale il 9 marzo 1987[^1]<br>Ratificato dalla Svizzera con strumento depositato il 15 dicembre 1987<br>Entrato in vigore per la Svizzera il 14 marzo 1988
 
-(Stato 23 novembre 2009)
+(Stato 2 febbraio 2012)
 
 Le Parti del presente Protocollo,
 
@@ -139,10 +137,11 @@ Seguono le firme
 
 Allegato
 
-Campo d’applicazione il 14 agosto 2008
+Campo d’applicazione il 2 febbraio 2012
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Algeria | 21 novembre | 2011 A | 19 febbraio | 2012 |
 | Australia* | 7 novembre | 1983 A | 5 febbraio | 1984 |
 | Bahamas | 5 marzo | 1981 A | 30 marzo | 1983 |
 | Barbados | 6 maggio | 1994 A | 4 agosto | 1994 |
@@ -178,8 +177,10 @@ Campo d’applicazione il 14 agosto 2008
 | Norvegia | 15 luglio | 1980 A | 30 marzo | 1983 |
 | Oman | 24 gennaio | 1985 A | 24 aprile | 1985 |
 | Paesi Bassi | 10 settembre | 1980 | 30 marzo | 1983 |
-| Antille olandesi | 10 settembre | 1980 | 30 marzo | 1983 |
-| Aruba <sup>b</sup> | 24 dicembre | 1985 | 1° gennaio | 1986 |
+| Aruba | 24 dicembre | 1985 | 1° gennaio | 1986 |
+| Curaçao | 10 settembre | 1980 | 30 marzo | 1983 |
+| Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 10 settembre | 1980 | 30 marzo | 1983 |
+| Sint Maarten | 10 settembre | 1980 | 30 marzo | 1983 |
 | Pakistan | 13 gennaio | 1995 A | 13 aprile | 1995 |
 | Polonia | 10 luglio | 1981 | 30 marzo | 1983 |
 | Portogallo | 8 luglio | 1987 A | 6 ottobre | 1987 |
@@ -189,13 +190,13 @@ Campo d’applicazione il 14 agosto 2008
 | Bermuda | 5 maggio | 1981 | 30 marzo | 1983 |
 | Isola di Man | 27 giugno | 1995 | 27 giugno | 1995 |
 | Isole Caimane | 9 settembre | 1982 | 30 marzo | 1983 |
-| Isole Falkland e dipendenze<br> (Georgia del Sud e Isole <br> Sandwich del Sud) | 9 settembre | 1982 | 30 marzo | 1983 |
+| Isole Falkland e dipendenze<br> (Georgia del Sud e Isole<br> Sandwich del Sud) | 9 settembre | 1982 | 30 marzo | 1983 |
 | Isole Turche e Caicos | 9 settembre | 1982 | 30 marzo | 1983 |
 | Isole Vergini britanniche | 9 settembre | 1982 | 30 marzo | 1983 |
 | Montserrat | 9 settembre | 1982 | 30 marzo | 1983 |
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da <br> Cunha) | 9 settembre | 1982 | 30 marzo | 1983 |
 | Terra antartica britannica | 9 settembre | 1982 | 30 marzo | 1983 |
-| gruppo Pitcairn (Ducie, <br> Oeno, Henderson e <br> Pitcairn) | 9 settembre | 1982 | 30 marzo | 1983 |
+| gruppo Pitcairn (Ducie, <br> Oeno, Henderson e Pitcairn) | 9 settembre | 1982 | 30 marzo | 1983 |
 | Russia | 30 dicembre | 1982 | 30 marzo | 1983 |
 | Saint Lucia | 20 maggio | 2004 A | 18 aprile | 2004 |
 | Saint Vincent e Grenadine | 12 maggio | 1999 A | 10 agosto | 1999 |
@@ -211,11 +212,11 @@ Campo d’applicazione il 14 agosto 2008
 | Tunisia | 4 maggio | 1976 A | 30 marzo | 1983 |
 | Vanuatu | 14 settembre | 1992 A | 13 dicembre | 1992 |
 | Yemen | 6 marzo | 1979 A | 30 marzo | 1983 |
-| * Riserve e dichiarazioni.<sup>a</sup> Dal 30 mar. 1983 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti unicamente sulle relazioni di diritto costituzionale interne al Regno. |  |  |  |  |
+| * Riserve e dichiarazione, vedi qui appresso.<sup>a</sup> Dal 30 mar. 1983 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
 
-[^1]: Art. 3 lett. b del DF del 9 marzo 1987 (RU 1988 1240).
+[^1]: Art. 3 lett. b del DF del 9 mar. 1987 (RU 1988 1240).
 [^2]: RS 0.814.289
-[^3]: La denominazione di tale Organizzazione è dal 22 mag. 1982 «Organizzazione Marittima Internazionale».
+[^3]: La denominazione di tale Organizzazione è dal 22 mag. 1982: «Organizzazione Marittima Internazionale».
 [^4]: RS 0.814.289
 [^5]: RS 0.814.289
 [^6]: RS 0.814.289
