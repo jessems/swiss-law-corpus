@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protocole de 1973 du 2 novembre 1973 sur l'intervention en haute mer en cas de pollution par des substances autres que les hydrocarbures (avec annexe)"
 lang: "fr"
-version: "2009-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20091123/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20091123-fr-xml.xml"
+version: "2012-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20120202/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20120202-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole de 1973<br>sur l’intervention en haute mer en cas de pollution<br>pa
 
 Conclu à Londres le 2 novembre 1973<br>Approuvé par l’Assemblée fédérale le 9 mars 1987[^1]<br>Instrument d’adhésion déposé par la Suisse le 15 décembre 1987<br>Entré en vigueur pour la Suisse le 14 mars 1988
 
-(État le 23 novembre 2009)
+(État le 2 février 2012)
 
 Les Parties au présent protocole,
 
@@ -136,11 +136,12 @@ Fait à Londres ce deux novembre mil neuf cent soixante‑treize.
 
 Annexe
 
-Champ d’application le 14 août 2008
+# Champ d’application le 2 février 2012[^5]
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 25 septembre | 1997 A | 24 décembre | 1997 |
+| Algérie | 21 novembre | 2011 A | 19 février | 2012 |
 | Allemagne | 21 août | 1985 | 19 novembre | 1985 |
 | Australie* | 7 novembre | 1983 A | 5 février | 1984 |
 | Bahamas | 5 mars | 1981 A | 30 mars | 1983 |
@@ -179,8 +180,10 @@ Champ d’application le 14 août 2008
 | Oman | 24 janvier | 1985 A | 24 avril | 1985 |
 | Pakistan | 13 janvier | 1995 A | 13 avril | 1995 |
 | Pays-Bas | 10 septembre | 1980 | 30 mars | 1983 |
-| Antilles néerlandaises | 10 septembre | 1980 | 30 mars | 1983 |
-| Aruba <sup>b</sup> | 24 décembre | 1985 | 1<sup>er</sup> janvier | 1986 |
+| Aruba | 24 décembre | 1985 | 1<sup>er</sup> janvier | 1986 |
+| Curaçao | 10 septembre | 1980 | 30 mars | 1983 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 septembre | 1980 | 30 mars | 1983 |
+| Sint Maarten | 10 septembre | 1980 | 30 mars | 1983 |
 | Pologne | 10 juillet | 1981 | 30 mars | 1983 |
 | Portugal | 8 juillet | 1987 A | 6 octobre | 1987 |
 | Royaume-Uni | 5 novembre | 1979 | 30 mars | 1983 |
@@ -208,9 +211,10 @@ Champ d’application le 14 août 2008
 | Tunisie | 4 mai | 1976 A | 30 mars | 1983 |
 | Vanuatu | 14 septembre | 1992 A | 13 décembre | 1992 |
 | Yémen | 6 mars | 1979 A | 30 mars | 1983 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 30 mars 1983 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Le protocole ne s’applique pas à Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 30 mars 1983 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
 
 [^1]: Art. 3 let. b de l’AF du 9 mars 1987 (RO 1988 1240)
 [^2]: RS 0.814.289
 [^3]: Depuis le 22 mai 1982, l’Organisation porte le nom d’«Organisation Maritime Internationale.»
 [^4]: RS 0.120
+[^5]: RO 1988 1498; 2003 3539; 2007 5203; 2008 4133; 2012 877. Une version du champ d’application mise à jour est publiée sur la plateforme de publication du droit fédéral «Fedlex» à l’adresse suivante: www.fedlex.admin.ch/fr/treaty

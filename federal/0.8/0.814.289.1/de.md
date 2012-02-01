@@ -4,8 +4,8 @@ sr: "0.814.289.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498"
 title: "Protokoll von 1973 vom 2. November 1973 über Massnahmen auf Hoher See bei Fällen von Verschmutzung durch andere Stoffe als Öl (mit Anlage)"
 lang: "de"
-version: "2009-11-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20091123/de/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20091123-de-xml.xml"
+version: "2012-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1498_1498_1498/20120202/de/xml/fedlex-data-admin-ch-eli-cc-1988-1498_1498_1498-20120202-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 
 In Kraft getreten für die Schweiz am 14. März 1988
 
-(Stand am 23. November 2009)
+(Stand am 2. Februar 2012)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -139,11 +139,12 @@ Geschehen zu London am 2. November 1973.
 
 Anlage
 
-Geltungsbereich am 14. August 2008
+Geltungsbereich am 2. Februar 2012
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 3. Februar | 1989 B | 4. Mai | 1989 |
+| Algerien | 21. November | 2011 B | 19. Februar | 2012 |
 | Australien* | 7. November | 1983 B | 5. Februar | 1984 |
 | Bahamas | 5. März | 1981 B | 30. März | 1983 |
 | Barbados | 6. Mai | 1994 B | 4. August | 1994 |
@@ -152,7 +153,7 @@ Geltungsbereich am 14. August 2008
 | Bulgarien | 21. November | 2006 B | 19. Februar | 2007 |
 | Chile | 28. Februar | 1995 B | 29. Mai | 1995 |
 | China | 23. Februar | 1990 B | 24. Mai | 1990 |
-| [tab]Hongkong <sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
+| Hongkong <sup>a</sup> | 5. Juni | 1997 | 1. Juli | 1997 |
 | Dänemark | 9. Mai | 1983 | 7. August | 1983 |
 | Deutschland | 21. August | 1985 | 19. November | 1985 |
 | Estland | 16. Mai | 2008 B | 14. August | 2008 |
@@ -177,8 +178,10 @@ Geltungsbereich am 14. August 2008
 | Namibia | 12. März | 2004 B | 10. Juni | 2004 |
 | Nicaragua | 15. November | 1994 B | 13. Februar | 1995 |
 | Niederlande | 10. September | 1980 | 30. März | 1983 |
-| [tab]Aruba <sup>b</sup> | 24. Dezember | 1985 | 1. Januar | 1986 |
-| [tab]Niederländische Antillen | 10. September | 1980 | 30. März | 1983 |
+| Aruba | 24. Dezember | 1985 | 1. Januar | 1986 |
+| Curaçao | 10. September | 1980 | 30. März | 1983 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 10. September | 1980 | 30. März | 1983 |
+| Sint Maarten | 10. September | 1980 | 30. März | 1983 |
 | Norwegen | 15. Juli | 1980 B | 30. März | 1983 |
 | Oman | 24. Januar | 1985 B | 24. April | 1985 |
 | Pakistan | 13. Januar | 1995 B | 13. April | 1995 |
@@ -209,11 +212,10 @@ Geltungsbereich am 14. August 2008
 | Kaimaninseln | 9. September | 1982 | 30. März | 1983 |
 | Montserrat | 9. September | 1982 | 30. März | 1983 |
 | Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 9. September | 1982 | 30. März | 1983 |
-| St. Helena und Nebengebiete <br> (Ascension und <br> Tristan da Cunha) | 9. September | 1982 | 30. März | 1983 |
+| St. Helena und Nebengebiete <br> (Ascension und Tristan da Cunha) | 9. September | 1982 | 30. März | 1983 |
 | Turks- und Caicosinseln | 9. September | 1982 | 30. März | 1983 |
 | * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht publiziert. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für <br>Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Vom 30. März 1983 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
-| <sup>b</sup> Am 1. Januar 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änderung betrifft nur die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande. |  |  |  |  |
 
 [^1]: Art. 3 Bst. b des BB vom 9. März 1987 (AS 1988 1240).
 [^2]: SR 0.814.289
