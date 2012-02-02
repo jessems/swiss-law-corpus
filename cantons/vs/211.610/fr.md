@@ -1,376 +1,221 @@
 ---
 jurisdiction: "VS"
 number: "211.610"
-title: "Verordnung betreffend die Einführung des Grundbuches im Kanton Wallis"
+title: "Verordnung betreffend die Grundbucheinführung im Kanton Wallis"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/96354/fr"
+version: "2012-02-03"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.610/versions/1683/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19008"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.610
--1-
 
-Ordonnance
-pour l'introduction du registre foncier en Valais
-du 9 décembre 1919
-_______________________________________________________________
+Ordonnance<br>concernant l'introduction du registre foncier dans le canton du Valais
+
+du 09.11.2011 (état 03.02.2012)
+
 Le Conseil d'Etat du canton du Valais
-en exécution des articles 942 et suivants et 40, alinéa 1, du titre final du Code
-civil suisse et 279 et suivants de la loi d'application;
-sur la proposition du Département des finances,
+
+vu les articles 942 et suivants du Code civil suisse;
+
+vu les articles 40 et suivants du Titre final du Code civil suisse;
+
+vu les articles 73, 197 et 209 et suivants de la loi d’application du code civil suisse du 24 mars 1998;
+
+sur la proposition du Département de l’économie, de l’énergie et du territoire,
+
 ordonne:
 
-Chapitre 1: Généralités
-Article premier
-Le registre foncier sera introduit par commune, simultanément dans les cinq
-arrondissements.
-Il sera établi définitivement dans les communes possédant des plans selon les
-nouvelles instructions fédérales, et provisoirement, dans les autres communes,
-sur la base des plans cadastraux et des états d'immeubles existant actuellement.
-Art. 2
-Le Département des finances désigne les communes où le registre foncier
-devra être introduit.
-Art. 3
-L'exécution de ce travail comprendra trois périodes:
-a) préparation par les communes des états d'immeubles, détermination de la
-propriété, inscription des servitudes. Vérification de ces opérations (art. 5 à
-29);
-b) report des hypothèques, charges foncières, etc., telles qu'elles ressortent des
-registres des bureaux des hypothèques (art. 30 à 33);
-c) épuration, établissement du registre foncier (art. 34 à 49).
-Art. 4
-Ces travaux s'exécutent sous la surveillance et la direction du registre foncier.
+# 1 Dispositions générales
 
-211.610
--2-
+###### Art. 1 Principe
 
-Chapitre 2: Préparation par les communes des états d'immeubles
-Art. 5
-Le conseil communal est responsable de l'exécution de tout le travail incombant à la commune.
-Art. 6
-Le conseil communal nomme pour la durée des travaux concernant le registre
-foncier, une commission exécutive composée de trois à sept membres dont
-deux au moins font partie du conseil communal et de deux suppléants.
-Ces fonctions sont obligatoires pour les membres du conseil communal.
-Le teneur des registres d'impôts ou du cadastre fait d'office partie de cette
-commission.
-La commission exécutive élit son président et son secrétaire.
-Art. 7
-La commission exécutive a les compétences et les obligations suivantes:
-a) elle représente le conseil communal vis-à-vis de l'autorité cantonale, du
-géomètre et des propriétaires;
-b) elle examine et liquide les réclamations et les recours;
-c) elle donne aux fonctionnaires cantonaux et au géomètre les renseignements
-nécessaires (nom des propriétaires, limite des propriétés, noms, locaux,
-etc.). Elle est responsable de l'exactitude de ses indications;
-d) elle procède aux publications nécessaires.
-Art. 8
-L'établissement des registres des états des immeubles se fait sous la direction
-et la surveillance du service technique du registre foncier et ainsi que suit:
-a) dans les communes possédant des mensurations fédérales, sur la base de
-ces documents;
-b) dans les communes en possession de documents cadastraux, ceux-ci seront
-mis à jour;
-c) dans les communes ne possédant pas de documents cadastraux, la commission communale, assistée d'un géomètre ou arpenteur assermenté, prendra
-sur le terrain, parchet par parchet, les données nécessaires à l'établissement
-de ces registres.
-Ces états indiqueront: le numéro de la parcelle, le nom local, le nom du propriétaire, la nature, la surface et les quatre confins actuels. Les propriétaires
-peuvent être astreints à déposer un inventaire exact des immeubles qu'ils possèdent sur le territoire de la commune (art. 280, al. 3, de la loi d'application).
-Art. 9
-Dès que ces documents seront prêts, il en sera fait le dépôt public au greffe
-communal pendant le délai fixé par le Service cantonal du registre foncier. Les
-intéressés seront invités à prendre connaissance et à inscrire sur un registre ad
-hoc les observations qu'ils auraient à produire.
-Art. 10
-Les propriétaires devront, à cette occasion, dénoncer les servitudes actives et
-passives affectant leurs propriétés.
+<sup>1</sup> Après l’achèvement de la mensuration officielle, le registre foncier fédéral sera introduit aussi rapidement que possible.
 
-211.610
--3La réquisition sera présentée par écrit et devra contenir:
-a) la définition exacte du droit invoqué;
-b) la désignation du titre ou de l'acte sur lequel se fonde le droit, avec indication de sa date et du numéro sous lequel il est inscrit dans les registres publics, ou s'il n'existe pas de titre, l'indication de la cause d'acquisition;
-c) le nom et le domicile et une désignation suffisante de l'ayant droit;
-d) le nom et le domicile et une désignation suffisante du propriétaire du fonds
-servant;
-e) la désignation exacte du fonds dominant et du fonds servant, si possible
-avec l'indication des numéros du cadastre (art. 283 loi d'application).
-Art. 11
-Pour les alpages et consortages de bisses il sera dressé un registre spécial
-contenant, avec les règlements et les statuts de l'alpage, le nombre et la valeur
-des droits, le contrôle des consorts avec les droits afférents à chacun d'eux
-(art. 243 loi d'application).
-Art. 12
-Ces opérations terminées, toutes les propriétés seront inscrites sur les feuilles
-de biens-fonds destinées à former le registre foncier-minute avec annotations
-des servitudes reconnues ou non reconnues.
-Art. 13
-Les feuillets porteront le nom du propriétaire effectif. Les biens de la femme
-mariée sous le régime de l'union des biens figureront à son nom. Les rectifications nécessaires seront faites en ce sens dans les registres d'impôt.
-Art. 14
-En règle générale, chaque feuillet ne recevra qu'une seule parcelle. Toutefois,
-lorsque plusieurs parcelles appartenant à un même propriétaire forment un
-tout attenant et indivisible, elles seront portées sur le même feuillet.
-Art. 15
-En cas de copropriété d'un immeuble, le feuillet mentionnera le nom de tous
-les copropriétaires, avec la quote-part revenant à chacun d'eux.
-Art. 16
-…1
-Art. 17
-La commission locale prévue à l'article 7 provoquera pour les bâtiments la
-transformation de la propriété des étages en copropriété avec servitude de
-jouissance.
-Art. 18
-S'il s'agit d'une propriété commune, on indiquera, outre le nom de la commu1
+###### Art. 2 But
 
-Abrogé par la modification du 13 sept. 1966. En vigueur depuis le 1 er nov. 1966
-(RO/VS 1966, 148)
+<sup>1</sup> La procédure d’introduction du registre foncier fédéral a pour but:
 
-211.610
--4nauté, sa cause ou sa nature, succession, biens des familles, etc., et, si possible, le nom des ayants droit et des administrateurs.
-Art. 19
-Les droits distincts et permanents sur les immeubles, tels que le droit de superficie, le droit à une source sur le fonds d'autrui recevront un feuillet spécial.
-Art. 20
-Les droits réels existant en vertu du droit cantonal et qui ne sont plus admis
-par le Code civil suisse, tels que le droit à des arbres plantés sur le fonds d'autrui, seront mentionnés sur le feuillet du fonds principal. La commission
-communale provoquera le rachat de ces droits (art. 271 loi d'application).
-Art. 21
-Les servitudes seront inscrites sur les feuillets de biens-fonds et, lorsque faire
-se pourra, dessinées sur le plan par les soins du géomètre, d'entente avec la
-commission communale et les propriétaires intéressés.
-Art. 22
-L'épuration des plans et l'établissement des feuillets de biens-fonds devront
-être entrepris dès la mise en demeure par le Département des finances, et se
-faire dans un délai fixé par celui-ci.
-Art. 23
-Vérification
-Sitôt l'épuration des plans terminée et les feuillets établis, la commission locale vérifiera l'exactitude des reports faits sur les feuillets des biens-fonds. Le
-conseil communal mettra à sa disposition tous les éléments nécessaires à cette
-vérification.
-Art. 24
-La commission est également chargée de la liquidation des oppositions et des
-réclamations.
-Art. 25
-A cet effet, elle convoquera les opposants et le propriétaire inscrit et cherchera
-à les concilier. Elle les invitera à produire leurs titres, les examinera et procédera d'office à toutes les informations que lui paraîtra exiger la solution de
-l'affaire.
-Art. 26
-Si la conciliation aboutit, il en sera donné acte sur le feuillet y relatif, les parties en cause signeront cette déclaration.
-Les oppositions non liquidées feront l'objet d'une mention spéciale: une liste
-en sera dressée, indiquant le numéro du feuillet, l'immeuble et la portée de
-l'opposition.
-Art. 27
-Dès que ces opérations seront terminées et que les modifications et additions
-en résultant auront été reportées sur les feuillets, l'état des immeubles avec le
+- a) la constatation et l'inscription des droits non encore inscrits dans les registres fonciers cantonaux;
+- b) la rectification des droits déjà inscrits et leur transposition dans le registre foncier fédéral, la rectification des inscriptions lacunaires de même que l'uniformisation des inscriptions (mots-clés);
+- c) la radiation des droits périmés et la mention des droits réels abolis.
 
-211.610
--5double du plan cadastral sera transmis au conservateur des hypothèques de
-l'arrondissement dont fait partie la commune.
-Art. 28
-Pendant la durée de ces opérations et aussi longtemps que les feuillets et le
-double du plan seront en sa possession, la commission communale y inscrira
-toutes les mutations qui surviendraient sur présentation de l'acte translatif de
-propriété inscrit au bureau des hypothèques.
-Art. 29
-Les frais de la commission communale pour la mise à jour des plans seront à
-la charge de la commune. L'Etat fournira gratuitement les formulaires et les
-registres nécessaires.
+###### Art. 3 Disposition
 
-Chapitre 3: Report des hypothèques et charges foncières telles
-qu'elles ressortent des registres des bureaux des
-hypothèques
-Art. 30
-Le conservateur des hypothèques, une fois en possession des feuillets indicatifs de biens-fonds, les complète en compulsant les registres actuels. Il y reporte d'office les droits de gage inscrits, les servitudes et charges foncières
-connues, pour autant que cela n'aura pas lieu dans les communes, ainsi que les
-annotations et mentions.
-Art. 31
-Il tient un contrôle exact des immeubles grevés dans les bureaux des hypothèques et qui, par suite d'indications erronées ou incomplètes, ne peuvent être
-retrouvés sur les feuillets.
-Les tiers possesseurs des gages sur ces immeubles seront spécialement convoqués avec les propriétaires aux fins de s'entendre. Il en sera de même en cas de
-divergence entre la désignation de l'immeuble dans le titre et sur le feuillet.
-Art. 32
-Le conservateur liquide dans la mesure du possible les oppositions qui lui ont
-été transmises par la commission communale.
-Il convoque à cet effet les propriétaires intéressés, examine les titres, les compare avec les inscriptions faites au bureau des hypothèques, cherche à concilier les parties et leur fait signer leur accord, dans un protocole spécial.
-Art. 33
-Si les parties n'arrivent pas à s'entendre au sujet de leurs droits de propriété, le
-conservateur des hypothèques les renverra à se pourvoir devant les tribunaux
-ordinaires.
-Le renvoi sera signifié par le conservateur des hypothèques aux parties par
-lettres chargées.
+<sup>1</sup> Le Département détermine, après avoir entendu le Service des registres fonciers et de la géomatique (ci-après: le Service), le début de la procédure d’introduction et le périmètre de la zone à introduire.
 
-211.610
--6L'action devra être introduite, à peine de déchéance, dans un délai de deux
-mois dès réception de l'avis. Elle est dispensée des préliminaires de la conciliation.
+<sup>2</sup> Le Service détermine l’organisation de la procédure d’introduction.
 
-Chapitre 4: Epuration et établissement du registre foncier
-Art. 34
-Dans le délai de trois mois dès la sommation de produire émanant du Département des finances, tous ceux qui prétendent avoir droit à des gages immobiliers doivent faire valoir des droits par une requête au bureau des hypothèques
-de l'arrondissement dans lequel l'immeuble grevé est situé pour sa plus grande
-partie.
-Est aussi fondé à produire, celui auquel un titre de gage immobilier a été remis
-en nantissement. La sommation de produire doit être publiée tous les quinze
-jours dans toutes les communes et par insertion dans le Bulletin officiel. Cette
-publication indiquera les conséquences du défaut de production.
-Le propriétaire de l'immeuble grevé est également tenu d'indiquer toutes les
-charges dont il a connaissance (art. 282).
-Art. 35
-La réquisition, présentée sur le formulaire officiel, devra contenir:
-a) le montant primitif et actuel du capital de la créance (somme garantie par le
-gage);
-b) le nom et le domicile et une désignation suffisante du créancier primitif et
-actuel;
-c) le nom et le domicile et une désignation suffisante du débiteur primitif et
-actuel;
-d) l'indication du titre ou de l'acte de créance, avec sa date et le numéro sous
-lequel le gage est inscrit dans les registres hypothécaires publics;
-e) la désignation exacte de l'immeuble grevé, soit sa situation (commune,
-nom local, dénomination spéciale), sa nature, sa superficie, sa provenance,
-ses confins avec, si possible, l'indication des numéros du cadastre.
-Ces réquisitions sont affranchies du droit de timbre (art. 283 loi d'application).
-Art. 36
-Dans chaque arrondissement hypothécaire les conservateurs des hypothèques
-ou les fonctionnaires spécialement nommés à cet effet par le Conseil d'Etat
-doivent, d'office, et avec la coopération des ayants droit et des propriétaires
-des fonds grevés, examiner les réquisitions présentées, réclamer les compléments nécessaires et, en général, éclairer la situation en tant que de besoin
-pour déterminer l'état des droits fonciers sur chaque immeuble aussi nettement
-et exactement que l'exige l'établissement du registre foncier.
-Les conservateurs des hypothèques et les fonctionnaires spéciaux ont le droit
-d'exiger la production des titres originaux ou des copies légalisées de ceux-ci;
-ils doivent en délivrer un reçu.
-En cas de non-production, il pourra être procédé conformément aux dispositions de l'article 976, alinéa 3, du Code civil suisse (art. 284 loi d'application).
-Art. 37
-Lorsque les droits réels ont été provisoirement épurés et constatés, ils sont
+###### Art. 4 Réalisation
 
-211.610
--7inscrits, pour chaque immeuble, sur le feuillet établi pour celui-ci (feuillet de
-biens-fonds), dans les sections spéciales à ce destinées (cf. art. 280, chiffre 5;
-art. 285, loi d'application).
-Art. 38
-Les feuillets de biens-fonds ainsi établis dans la forme des futurs feuillets du
-registre foncier et les états d'immeubles seront exposés publiquement au bureau des hypothèques durant un délai de trois mois au moins.
-Par les soins du Département des finances, l'exposition est annoncée tous les
-quinze jours par publication dans toutes les communes et insertion dans le
-Bulletin officiel, avec sommation à tous les intéressés de formuler, par écrit,
-durant le délai d'exposition, leurs oppositions contre l'inscription ou le défaut
-d'inscription, sous peine de déchéance de leurs prétentions à l'égard des tiers.
-Les droits soumis à l'inscription, non invoqués précédemment, peuvent l'être
-durant ce délai par voie d'opposition.
-Le délai d'opposition expiré, les ayants droit sont réputés avoir renoncé à l'inscription au registre foncier des droits non invoqués, et les conséquences prévues à l'article 44, alinéa 1, du titre final du Code civil suisse se produisent
-(art. 286 loi d'application).
-Art. 39
-Après l'expiration du délai d'opposition, une commission spéciale de trois
-membres, désignée par le Conseil d'Etat pour chaque arrondissement hypothécaire liquide les oppositions présentées. Ce prononcé peut être porté aussi bien
-sur l'existence que sur l'étendue des droits réels litigieux (art. 287, loi d'application).
-Art. 40
-La commission convoquera les parties intéressées. Celles-ci sont tenues de
-comparaître personnellement pour autant qu'elles habitent dans le canton, sous
-peine d'une amende de 20 à 100 francs, qui sera prononcée par la commission.
-Le président doit, au début des opérations, tenter conciliation et instruire les
-parties des conditions dans lesquelles, d'après notre ancien droit valaisan, des
-servitudes ou droits réels pouvaient être établis.
-Les parties seront invitées à faire valoir leurs moyens de preuves pour autant
-que ceux-ci ne sont pas déjà en mains de la commission. Celle-ci devra, à la
-demande des parties, procéder à une vision locale. La preuve par témoins ou
-experts est exclue. La commission tient un protocole de ses opérations.
-En cas de non-conciliation, la commission prononce dans un délai d'un mois
-au plus, sur la base des preuves qui lui ont été apportées.
-Art. 41
-Le prononcé est communiqué aux parties par lettres chargées, avec assignation
-d'un délai fixé par la commission et qui n'excédera pas deux mois, durant lequel ceux qui s'estiment lésés dans leurs droits par le prononcé peuvent ouvrir
-action devant le juge ordinaire du for de la situation de l'immeuble.
-Le code de procédure civile suisse est applicable. 2
-2
+<sup>1</sup> L’introduction du registre foncier intervient sous la surveillance et la direction du Service.
 
-Nouvelle teneur selon l’art. 10 ch. 8 de la loi d’application du code de procédure civile
-suisse (LACPC) du 11 fév. 2009. En vigueur depuis le 1er jan. 2011 (BO No 26/2010)
+<sup>2</sup> Le Canton met à disposition du Service le personnel nécessaire pour l’introduction du registre foncier.
 
-211.610
--8Lorsque le jugement est passé en force de chose jugée, le juge en donne d'office communication au conservateur de ce registre, ensuite de quoi il est procédé à l'inscription définitive (art. 288 loi d'application).
-Art. 42
-Si une action en opposition n'a pas été intentée dans le délai utile, le prononcé
-de la commission acquiert force de chose jugée, et le président de la commission le communique immédiatement au bureau des hypothèques sur feuilletsminutes (art. 289 loi d'application).
-Art. 43
-Après achèvement des états d'immeubles et des feuillets-minutes et jusqu'à
-l'établissement du registre foncier, les actes présentés à l'inscription sont immatriculés sur les feuillets de biens-fonds de la même manière qu'ils le seront
-plus tard au registre foncier.
-Cette immatriculation remplace les inscriptions et transcriptions du droit ancien mais elle doit néanmoins être mentionnée avec date certaine dans les
-anciens registres. Les pièces justificatives sur la production desquelles les
-immatriculations dans les feuillets indicatifs de biens-fonds du registre foncier
-sont opérées, ainsi que les feuillets eux-mêmes, devront être classés et conservés de la même manière que les pièces justificatives à l'appui des inscriptions
-au registre foncier du Code civil (art. 290 loi d'application).
-Art. 44
-Sur la base des immeubles et des feuillets de biens-fonds ainsi que des prononcés des commissions et éventuellement des arrêts judiciaires, le conservateur du registre foncier établit ensuite et tient à jour le registre foncier conformément à l'ordonnance du Conseil fédéral du 22 février 1910. Chaque immeuble reçoit un feuillet double et un numéro distinct au registre foncier (art.
-945, 946, CCS et art. 291 loi d'application).
-Art. 45
-Lors de l'établissement du registre foncier, on immatriculera sur un feuillet
-collectif de biens-fonds tous les immeubles d'un même propriétaire formant un
-tout au point de vue des droits de gage (hypothèque grevant plusieurs immeubles d'un même propriétaire pour la même dette et situés dans la même commune). Les immeubles non grevés seront immatriculés sur un ou plusieurs
-autres feuillets de biens-fonds.
-Art. 46
-Il pourra être procédé aux inscriptions au registre foncier sans attendre la solution juridique des actions en opposition. Durant le litige, le maintien des droits
-réels litigieux est assuré sur la base d'une communication officielle de la demande par la voie de l'inscription provisoire (art. 961 CCA et art. 293 loi d'application).
-Art. 47
-Les droits réels qui ne peuvent plus être constitués à teneur des dispositions du
-Code civil (art. 45 titre final CCS sont traités, quant à l'inscription au registre
+<sup>3</sup> Les inscriptions seront transposées dans le registre foncier informatisé avec l’aide de tous les moyens techniques existants.
 
-211.610
--9foncier, selon les dispositions des articles 267 et suivants de la loi d'application ainsi conçue:
-"Art. 267. – Les droits réels existants, dont la constitution n'est plus permise
-par le droit nouveau, tel que le droit de propriété sur les divers étages d'une
-maison, ou le droit de propriété sur les arbres plantés dans le fonds d'autrui,
-sont maintenus sous l'empire du droit nouveau.
-"Art. 268. – Ces droits ne sont pas inscrits au registre foncier, mais ils y sont
-annotés d'une manière suffisante ou bien, à la requête des intéressés et ensuite
-d'accord intervenu entre eux, ils sont transformés en droits réels admissibles,
-tels que copropriété combinée avec une servitude, conformément à l'article
-781 du Code civil suisse et inscrits comme tels.
-"Des prescriptions plus détaillées seront édictées à ce sujet par la Confédération ou le canton, lors de l'établissement du registre foncier.
-"Art. 269. – Lorsque les droits réels abolis par le droit nouveau s'éteignent
-pour une cause quelconque, ils ne peuvent plus être rétablis.
-"Art. 270.– Aussi longtemps que les divers étages d'une maison appartiennent
-à différents propriétaires, des dispositions y relatives du Code valaisan sont
-applicables.
-"Art. 271. – Les droits de propriété existants sur des arbres plantés dans le
-fonds d'autrui peuvent en tout temps être rachetés par le propriétaire du fonds
-moyennant une indemnité équitable qui est fixée par le juge, au besoin avec
-l'assistance d'experts."
-Art. 48
-Les frais de réquisition sont à la charge des intéressés. Le juge décide à qui
-incombent les frais des actions en opposition. Les frais de la procédure devant
-les fonctionnaires préposés à l'épuration des droits réels (cf. art. 287 et suivants loi d'application) ainsi que tous les autres frais sont supportés par l'Etat.
-Sont exceptés les frais personnels par les ayants droit ou les propriétaires de
-fonds grevés à l'occasion de leur participation à la constatation des droits réels; ces frais demeurent à la charge des intéressés (art. 295 loi d'application).
-Art. 49
-Lorsque pour une commune les feuillets de biens-fonds du registre foncier
-auront été définitivement établis et complétés, le Conseil d'Etat pourra décréter l'entrée en vigueur du registre foncier pour cette commune.
-A dater de ce moment, le conservateur des hypothèques établit et tient à jour
-le journal et les registres accessoires prévus à l'article 108 de l'ordonnance sur
-le registre foncier.
-Les anciens registres ne seront plus utilisés et resteront comme pièces à l'appui.
+###### Art. 5 Commission d'épuration
 
-Chapitre 5: Pénalités
-Art. 50
-Les propriétaires qui ne se conforment pas aux prescriptions de cette ordonnance et aux instructions données par l'autorité compétente, sont punis d'une
-amende de 10 à 200 francs.
+<sup>1</sup> Pour le traitement des cas litigieux, une commission d’épuration est mise sur pied.
 
-211.610
-- 10 Art. 51
-Les amendes sont prononcées par le Département des finances, éventuellement sur le préavis de la commission cantonale ou du conservateur des hypothèques.
-Art. 52
-Les autorités communales qui, par leur faute ou négligence, entravent l'exécution de cette ordonnance sont passibles d'une amende de 100 à 500 francs.
-En cas de récidive l'amende pourra être doublée.
-Le recours au Conseil d'Etat reste réservé; il doit s'exercer dans le délai de
-quinze jours dès réception de la décision.
+<sup>2</sup> La Commission se compose de trois membres: l’inspecteur du registre foncier, le Conservateur du registre foncier compétent et le représentant de l’office d’introduction et d’informatisation du registre foncier (ci-après: Office). Elle se prononce à l’unanimité.
 
-Chapitre 6: Dispositions finales
-Art. 53
-Le Département des finances est chargé de l'exécution de la présente ordonnance, qui entrera en vigueur dès son approbation par le Conseil fédéral. 3
-Ainsi arrêté, en Conseil d'Etat, à Sion, le 9 décembre 1919.
-Le président du Conseil d'Etat: E. Delacoste
-Le chancelier d'Etat: Osw. Allet
+###### Art. 6 Légalisations
 
-3
+<sup>1</sup> Le collaborateur compétent de l’Office chargé de l’introduction du registre foncier peut légaliser les signatures dans le cadre des affaires qui ont un lien direct avec l’introduction du registre foncier à condition que la signature soit apposée en présence de la personne qui légalise ou soit confirmée à celle-ci par le signataire.
 
-Entrée en vigueur le 9 déc. 1919 (RO/VS 1919, 498)
+<sup>2</sup> Le signataire doit être personnellement connu de la personne qui légalise ou doit justifier de son identité.
+
+# 2 Travaux préparatoires
+
+###### Art. 7 Principe
+
+<sup>1</sup> Les rapports de droit inscrits dans les registres fonciers cantonaux, qui ne nécessitent pas de modification sont transposés dans le registre foncier fédéral.
+
+<sup>2</sup> Les inscriptions existantes sont transcrites dans le registre foncier de façon uniforme, selon une liste de mots-clés, élaborée par le Service. L’inscription renvoie à la pièce justificative.
+
+<sup>3</sup> Les droits réels existants sous l’angle du droit cantonal et qui ne peuvent plus être constitués à teneur du Code civil, sont mentionnés au registre foncier.
+
+###### Art. 8 Procédure préliminaire
+
+<sup>1</sup> L’Office dirige la procédure préliminaire. Il peut convoquer les intéressés ou leurs représentants en leur assignant un délai. Ceux-ci sont tenus de collaborer à la procédure d’épuration.
+
+<sup>2</sup> S’il n’est donné aucune suite à une convocation ou à une mise en demeure, sans motif valable, la procédure suit son cours malgré tout; demeure réservée l’application de l’article 292 CP.
+
+<sup>3</sup> A l’échéance du délai imparti ou si aucune conciliation n’aboutit, l’Office prend une décision, laquelle est aussitôt communiquée aux intéressés.
+
+<sup>4</sup> Il peut être formulé opposition contre la décision dans le cadre du dépôt public.
+
+###### Art. 9 Effet des protocoles d'épuration
+
+<sup>1</sup> Valent titres authentiques:
+
+- a) les protocoles d'épuration et les protocoles constitutifs de servitudes signés par les intéressés et le collaborateur compétent de l'Office;
+- b) les protocoles de mutation signés par les intéressés, le teneur de cadastre, le géometre et le collaborateur compétent de l'Office, concernant:
+  -  le transfert de petites surfaces immobilières par une rectification de limites volontaire, dans le cadre de l'introduction du registre foncier,
+  -  les mutations consécutives à un remaniement volontaire et les adaptations de limites aux rapports de voisinage, dans le cadre de l'introduction du registre foncier.
+
+###### Art. 10 Epuration des rapports de propriété
+
+<sup>1</sup> Lorsque les rapports de propriété inscrits au cadastre ne correspondent pas aux véritables rapports de propriété, ils doivent être épurés.
+
+###### Art. 11 Epuration et constitution des servitudes
+
+<sup>1</sup> Lorsque les servitudes inscrites ou existantes dans les registres fonciers cantonaux ne correspondent pas aux véritables rapports, elles doivent être épurées.
+
+<sup>2</sup> En accord avec les intéressés, le collaborateur compétent de l’Office peut constituer des servitudes qui sont en relation directe avec l’introduction du registre foncier.
+
+###### Art. 12 Production et annulation des titres hypothécaires
+
+<sup>1</sup> Les porteurs de titres hypothécaires sont tenus de produire les titres réclamés par l’Office. Sur demande, une quittance leur est délivrée.
+
+<sup>2</sup> A la demande du collaborateur compétent de l’Office et par l’intermédiaire du Service, les titres hypothécaires sont annulés par le juge lorsqu’ils ne sont pas produits ou qu’ils ne sont pas disponibles.
+
+<sup>3</sup> Par économie de frais, la procédure d’annulation doit être introduite pour plusieurs titres en même temps.
+
+<sup>4</sup> Les frais judiciaires et de la publication dans le Bulletin officiel sont supportés par le propriétaire grevé de gage.
+
+###### Art. 13 Epuration des gages
+
+<sup>1</sup> Le collaborateur compétent de l’Office contrôle les titres hypothécaires, les compare avec les inscriptions et essaie de concilier les parties.
+
+# 3 Procédure d'épuration
+
+###### Art. 14 Dépôt public et sommation publique
+
+<sup>1</sup> Dans le cadre de la procédure préliminaire, les pièces y relatives ainsi que les décisions de l’Office sont exposées pendant trois mois dans le bureau du registre foncier concerné.
+
+<sup>2</sup> Le Service publie le dépôt public et la sommation publique trois fois au Bulletin officiel.
+
+<sup>3</sup> L’administration communale rend cette sommation publique de façon appropriée.
+
+<sup>4</sup> Lors de la publication, toutes les personnes qui:
+
+- a) prétendent à des droits qui ne figurent pas dans les documents de l'introduction du registre foncier;
+- b) requièrent des modifications ou radiations d'inscriptions erronées ou devenues sans objet, ou
+- c) veulent faire opposition contres les décisions de l'Office;
+
+sont invitées à les déclarer dans un délai de 30 jours dès la dernière publication auprès de l'Office. La publication indique en outre les conséquences du défaut de production.
+
+###### Art. 15 Revendications
+
+<sup>1</sup> Les revendications sont enregistrées et classées par ordre chronologique, selon la date de réception.
+
+###### Art. 16 Epuration
+
+<sup>1</sup> Le collaborateur compétent de l’Office liquide en collaboration avec les intéressés les revendications et oppositions déposées.
+
+<sup>2</sup> Si les inscriptions existantes nécessitent une actualisation, une modification ou un complément, il invite les intéressés à les épurer.
+
+###### Art. 17 Intervention de la Commission d'épuration
+
+<sup>1</sup> Si les intéressés n’aboutissent pas à un accord, l’Office fait appel à la Commission d’épuration.
+
+###### Art. 18 Tâches de la Commission d'épuration
+
+<sup>1</sup> La Commission d’épuration doit entreprendre tout ce qui est nécessaire et utile à la constatation des rapports de fait et de droit.
+
+<sup>2</sup> Elle peut inviter les intéressés et au besoin le teneur de cadastre et le géomètre. Elle dresse un procès-verbal des observations et des discussions.
+
+<sup>3</sup> Si aucun accord n’aboutit, la Commission d’épuration décide.
+
+<sup>4</sup> Les frais de la procédure sont supportés par l’Etat.
+
+###### Art. 19 Délai imparti pour une liquidation judiciaire
+
+<sup>1</sup> La Commission d’épuration octroie un délai de 30 jours aux parties pour ouvrir action auprès du Juge civil compétent.
+
+<sup>2</sup> Dans cette communication, il est fait mention en cas d’ouverture d’action de la possibilité de sûreté par la voie de l’inscription provisoire, au sens de l’art. 961 CC.
+
+<sup>3</sup> En cas de non-utilisation du délai de recours, à l’échéance du délai, la décision de la Commission d’épuration entre en force.
+
+<sup>4</sup> Le registre foncier fédéral peut déjà entrer en force avant la liquidation judiciaire des litiges.
+
+###### Art. 20 Publication de l'état définitif et de l'entrée en force
+
+<sup>1</sup> L’Office communique au service la liquidation de toutes les revendications.
+
+<sup>2</sup> Le Conseil d’Etat ordonne l’entrée en vigueur du registre foncier fédéral à la demande du service.
+
+<sup>3</sup> Celui-ci informe de cette entrée en vigueur par une unique publication au bulletin officiel et avise la commune. Dans la publication, il est fait référence à la foi publique du registre foncier fédéral.
+
+###### Art. 21 Conséquences du défaut d'inscription
+
+<sup>1</sup> Les droits qui n’auront pas été portés au registre foncier n’en restent pas moins valables, mais ne peuvent être opposés aux tiers qui s’en sont remis de bonne foi aux énonciations du registre foncier aux conditions de l’articles 44 alinéa 1 du Titre final du Code civil (art. 213 LACC).
+
+# 4 Frais de l'introduction du registre foncier
+
+###### Art. 22 Frais du registre foncier
+
+<sup>1</sup> Aucun droit de mutation ni émolument de registre foncier n’est perçu pour les affaires en relation directe avec l’introduction du registre foncier.
+
+<sup>2</sup> En cas de simple inscription de l’hoirie sans transfert de propriété, l’impôt sur les mutations et les émoluments du registre foncier sont différés.
+
+###### Art. 23 Renseignements officiels et extraits de registre
+
+<sup>1</sup> Tous les renseignements et toutes les pièces (p.ex. données électroniques, extraits de registre) délivrées au Service et à l’Office dans le cadre de la procédure d’introduction du registre foncier sont gratuits.
+
+# 5 Dispositions finales
+
+###### Art. 24 Abrogation
+
+<sup>1</sup> L’ordonnance concernant l’introduction du registre foncier dans le canton du Valais du 9 décembre 1919 ainsi que l’arrêté concernant la procédure à suivre en vue de l’épuration des droits réels lors de l’introduction du registre foncier du 27 décembre 1929 sont abrogés.
+
+###### Art. 25 Entrée en vigueur
+
+<sup>1</sup> La présente ordonnance entre en vigueur dès sa publication dans le Bulletin officiel.
+
+RCV BO/Abl. 5/2012
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 09.11.2011 | 03.02.2012 | Acte législatif | première version | BO/Abl. 5/2012 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 09.11.2011 | 03.02.2012 | première version | BO/Abl. 5/2012 |
