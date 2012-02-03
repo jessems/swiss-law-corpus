@@ -4,8 +4,8 @@ sr: "0.973.269.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/230"
 title: "Accordo quadro del 20 dicembre 2007 tra il Consiglio federale svizzero e il Governo della Repubblica Slovacca concernente l'attuazione del programma di cooperazione tra la Svizzera e la Repubblica Slovacca destinato a ridurre le disparità economiche e sociali all'interno dell'Unione europea allargata (con appendici)"
 lang: "it"
-version: "2008-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/230/20080303/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-230-20080303-it-pdf-a.pdf"
+version: "2012-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/230/20120204/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-230-20120204-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ economiche e sociali all’interno dell’Unione europea allargata
 Concluso il 20 dicembre 2007
 Entrato in vigore mediante scambio di note il 3 marzo 2008
 
-(Stato 3 marzo 2008)
+(Stato 4 febbraio 2012)
 
 Il Consiglio federale svizzero,
 (in seguito denominato «Svizzera»)
@@ -114,7 +114,8 @@ condivisi;
 –
 
 «fondo borse di studio»: fondo destinato a finanziare le borse di studio a
-favore di studenti e ricercatori slovacchi ammessi a istituti superiori d’insegnamento e di ricerca in Svizzera;
+favore di studenti e ricercatori slovacchi ammessi a istituti superiori
+d’insegnamento e di ricerca in Svizzera;
 
 –
 
@@ -293,14 +294,11 @@ Art. 9
 
 Autorità competenti
 
-1. La Repubblica Slovacca ha autorizzato l’Ufficio governativo della Repubblica
+1.6 La Repubblica Slovacca ha autorizzato l’Ufficio governativo della Repubblica
 Slovacca ad agire per suo conto come UCN ai fini del Programma di cooperazione
 svizzero-slovacco. L’UCN si assume la responsabilità ultima per la gestione del
-contributo nella Repubblica Slovacca.
-La Repubblica Slovacca ha autorizzato il Ministero delle finanze ad agire per suo
-conto come Autorità di pagamento e Autorità responsabile degli audit relativi al
-Programma di cooperazione svizzero-slovacco. Le due autorità sono indipendenti
-l’una dall’altra.
+contributo nella Repubblica Slovacca, compresa la responsabilità per il controllo
+finanziario e gli audit.
 2. La Svizzera ha autorizzato:
 –
 
@@ -339,7 +337,12 @@ Disposizioni finali
 1. Le Appendici 1, 2 e 3 costituiscono parte integrante del presente Accordo.
 2. Le controversie derivanti dall’applicazione del presente Accordo saranno risolte
 per via diplomatica.
+
 6
+
+6
+
+Nuovo testo giusta la mod., in vigore dal 4 feb. 2012 (RU 2012 4477).
 
 Attuazione del programma di cooperazione tra la Svizzera e la Slovacchia
 destinato a ridurre le disparità economiche e sociali all’interno

@@ -4,8 +4,8 @@ sr: "0.973.269.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/230"
 title: "Rahmenabkommen vom 20. Dezember 2007 zwischen dem Schweizerischen Bundesrat und der Regierung der Slowakischen Republik betreffend die Durchführung des schweizerisch-slowakischen Zusammenarbeitsprogramms zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb der erweiterten Europäischen Union (mit Anhängen)"
 lang: "de"
-version: "2008-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/230/20080303/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-230-20080303-de-pdf-a.pdf"
+version: "2012-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/230/20120204/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-230-20120204-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ innerhalb der erweiterten Europäischen Union
 Abgeschlossen am 20. Dezember 2007
 In Kraft getreten durch Notenaustausch am 3. März 2008
 
-(Stand am 3. März 2008)
+(Stand am 4. Februar 2012)
 
 Der Schweizerische Bundesrat
 (nachfolgend als «Schweiz» bezeichnet)
@@ -298,24 +298,20 @@ Art. 9
 
 Zuständige Behörden
 
-1. Die Slowakische Republik hat das Government Office der Slowakischen Republik ermächtigt, in ihrem Namen als NKS für das schweizerisch-slowakische Zusammenarbeitsprogramm zu handeln. Die NKS trägt die Gesamtverantwortung für
-die Verwendung des Beitrags in der Slowakischen Republik.
-Die Slowakische Republik hat das Finanzministerium der Slowakischen Republik
-ermächtigt, in ihrem Namen als Zahlungsbehörde und Audit-Behörde, die für die
-Rechnungsprüfung für das schweizerisch-slowakische Zusammenarbeitsprogramm
-verantwortlich ist, zu handeln. Die beiden Behörden sind voneinander unabhängig.
+1.5 Die Slowakische Republik hat das Regierungsbüro der Slowakischen Republik
+ermächtigt, in ihrem Namen als NKS für das schweizerisch-slowakische Zusammenarbeitsprogramm zu handeln. Die NKS trägt die Gesamtverantwortung für die
+Verwendung des Beitrags in der Slowakischen Republik, einschliesslich der Verantwortung für Finanzkontrolle und Rechnungsprüfung.
 2. Die Schweiz ermächtigt:
 –
 
 das Eidgenössische Departement für auswärtige Angelegenheiten, vertreten
 durch die Direktion für Entwicklung und Zusammenarbeit (DEZA),
+und
 
 –
 
 das Eidgenössische Volkswirtschaftsdepartement, vertreten durch das
 Staatssekretariat für Wirtschaft (SECO),
-
-und
 
 im Rahmen der Durchführung des schweizerisch-slowakischen Zusammenarbeitsprogramms in ihrem Namen zu handeln.
 Entsprechend den Zuständigkeitsbereichen werden die Projekte einer dieser beiden
@@ -324,7 +320,11 @@ Stellen zugewiesen.
 Informationen zum schweizerisch-slowakischen Zusammenarbeitsprogramm. Die
 laufende Kommunikation zwischen den zuständigen Behörden kann direkt erfolgen.
 
+5
+
 6
+
+Fassung gemäss der am 4. Febr. 2012 in Kraft getretenen Änd. (AS 2012 4477).
 
 Durchführung des schweizerisch-slowakischen Zusammenarbeitsprogramms
 zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten innerhalb
