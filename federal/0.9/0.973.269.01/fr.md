@@ -4,8 +4,8 @@ sr: "0.973.269.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/230"
 title: "Accord-cadre du 20 décembre 2007 entre le Conseil fédéral suisse et le Gouvernement de la République slovaque concernant la mise en uvre du programme de coopération helvético-slovaque visant à réduire les disparités économiques et sociales au sein de l'Union européenne élargie (avec annexes)"
 lang: "fr"
-version: "2008-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/230/20080303/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-230-20080303-fr-pdf-a.pdf"
+version: "2012-02-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/230/20120204/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-230-20120204-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ et sociales au sein de l’Union européenne élargie
 Conclu le 20 décembre 2007
 Entré en vigueur par échange de notes le 3 mars 2008
 
-(Etat le 3 mars 2008)
+(Etat le 4
+
+février 2012)
 
 Le Conseil fédéral Suisse
 (ci-après «la Suisse»)
@@ -310,11 +312,9 @@ Art. 9
 
 Autorités compétentes
 
-1. La République slovaque a autorisé le Bureau du gouvernement de la République
-slovaque à agir en son nom en tant que SNC pour le programme de coopération
-helvético-slovaque. Le SNC a la responsabilité globale de la gestion de la contribution en République slovaque.
-La République slovaque a autorisé le Ministère des finances de la République slovaque à agir en son nom en tant qu’autorité de paiement et autorité d’audit, en charge
-de l’audit relatif au Programme de coopération helvético-slovaque. Ces deux autorités sont indépendantes l’une de l’autre.
+1. 6 La République slovaque a autorisé le Bureau du gouvernement de la République
+slovaque à agir en son nom en tant que SNC pour le programme decoopération
+helvético-slovaque. Le SNC a la responsabilité globale de la gestion de la contribution en République slovaque, y compris celle de l’audit et du contrôle financier.
 2. La Suisse a autorisé:
 –
 
@@ -330,9 +330,9 @@ Secrétariat d’Etat à l’économie (SECO),
 à agir en son nom pour mettre en œuvre le Programme de coopération helvéticoslovaque.
 Les projets sont assignés à l’une ou l’autre institution en fonction de ses domaines
 de compétence respectifs.
-3. L’Ambassade de Suisse sert de point de contact au SNC pour tout ce qui
-concerne l’information officielle relative au Programme de coopération helvéticoslovaque. La communication quotidienne entre les autorités compétentes peut être
-entretenue directement.
+3. L’Ambassade de Suisse sert de point de contact au SNC pour tout ce qui concerne l’information officielle relative au Programme de coopération helvético-slovaque.
+La communication quotidienne entre les autorités compétentes peut être entretenue
+directement.
 Art. 10
 
 Intérêt commun
@@ -350,7 +350,12 @@ acte de la sorte constitue un motif suffisant pour dénoncer ou annuler le prés
 Accord, l’accord de projet concerné, la procédure d’attribution du marché ou les
 contrats en résultant, ou pour prendre toute mesure rectificative prévue par le droit
 applicable.
+
 6
+
+6
+
+Nouvelle teneur selon la mod. en vigueur depuis le 4 fév. 2012 (RO 2012 4477).
 
 0.973.269.01
 Mise en oeuvre du programme de coopération visant à réduire les disparités
@@ -366,10 +371,9 @@ réglé par la voie diplomatique.
 Parties et l’observation de leurs procédures respectives. Tout amendement aux
 annexes 1, 2 ou 3 du présent Accord requiert la forme écrite et l’accord mutuel des
 autorités compétentes visées à l’art. 9.
-4. Le présent Accord peut être dénoncé en tout temps par chacune des Parties moyennant un préavis écrit de six mois. Dans ce cas, les dispositions du présent Accord
-continuent de s’appliquer aux accords de projet conclus avant la dénonciation du
-présent Accord. Les Parties fixent d’un commun accord toute autre conséquence de
-la dénonciation.
+4. Le présent Accord peut être dénoncé en tout temps par chacune des Parties
+moyennant un préavis écrit de six mois. Dans ce cas, les dispositions du présent
+Accord continuent de s’appliquer aux accords de projet conclus avant la dénonciation du présent Accord. Les Parties fixent d’un commun accord toute autre conséquence de la dénonciation.
 5. Le présent Accord entre en vigueur à la date de la notification confirmant la
 clôture, par les deux Parties, de leurs procédures d’approbation respectives.
 L’Accord couvre une période d’engagement de cinq ans et une période de paiement
