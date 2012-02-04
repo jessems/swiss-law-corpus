@@ -1,0 +1,186 @@
+---
+jurisdiction: "BS"
+number: "410.150"
+title: "Übergangsverordnung betreffend den Übergang von der bisherigen Schullaufbahn zur neuen harmonisierten Schullaufbahn"
+lang: "de"
+version: "2012-02-05"
+source: "https://www.lexfind.ch/tolv/20985/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/4796"
+format: "pdf"
+---
+
+Schulharmonisierung: Übergangsverordnung
+
+410.150
+
+Übergangsverordnung betreffend den Übergang von der
+bisherigen Schullaufbahn zur neuen harmonisierten
+Schullaufbahn (Übergangsverordnung Schulharmonisierung)
+Vom 31. Januar 2012 (Stand 5. Februar 2012)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf die Übergangsgsbestimmung zur Änderung des Schulgesetzes vom 19. Mai 2010 1),
+beschliesst:
+
+1. Einführung der neuen Bildungsgänge
+§ 1.
+Der Kanton führt die neuen Bildungsgänge so ein, dass die Schülerinnen und Schüler die folgenden Schullaufbahnen durchlaufen:
+a
+Die Schülerinnen und Schüler, die Ende des Schuljahres
+2011/12 eine 1. oder 2. Klasse der Weiterbildungsschule oder
+eine 1.–4. Klasse des Gymnasiums oder einer anderen weiterführenden Schule erfolgreich besucht haben, schliessen die
+Schullaufbahn nach bisherigem Recht ab.
+b)
+Die Schülerinnen und Schüler, die Ende des Schuljahres
+2011/12 die 4. Klasse der Primarschule oder eine 1.–3. Klasse
+der Orientierungsschule erfolgreich besucht haben und nach
+der Orientierungsschule
+ba)
+die WBS und die SBA, FMS, IMS, WMS oder BMS
+besuchen, schliessen die Schullaufbahn nach bisherigem Recht ab;
+bb)
+das Gymnasium besuchen, besuchen nach der 2. Klasse des Gymnasiums einen normalen vierjährigen Klassenzug (normaler Zug) oder einen beschleunigten
+dreijährigen Klassenzug (beschleunigter Zug) (siehe
+§ 8).
+c)
+Die Schülerinnen und Schüler, die Ende des Schuljahres
+2011/12 die 1. oder 2. Klasse des Kindergartens oder eine 1.–3.
+Klasse der Primarschule erfolgreich besucht haben, besuchen
+die Bildungsgänge nach neuem Recht.
+1
+
+1)
+
+SG 410.100. Anhang Ziff. 10
+
+1
+
+410.150
+
+Schulen
+
+2. Wiederholen eines Schuljahres
+§ 2.
+
+Grundsatz
+
+Schülerinnen und Schüler, die in den Schuljahren 2011/12 bis 2020/21
+ein Schuljahr wiederholen, wechseln in die Schullaufbahn der Schülerinnen und Schüler des nachfolgenden Jahrgangs, davon ausgenommen sind die Wiederholungen nach § 3 lit. l.
+1
+
+§ 3.
+
+Wiederholen eines Schuljahres in der letzten Schullaufbahn nach bisherigem Recht
+
+Schülerinnen und Schüler, die Ende des Schuljahres 2011/12 die
+4. Klasse der Primarschule besucht haben, wiederholen das Schuljahr
+wie folgt:
+a)
+die 1. Klasse der Orientierungsschule in der 5. Klasse der Primarschule des nachfolgenden Jahrgangs;
+b)
+die 2. Klasse der Orientierungsschule in der 6. Klasse der Primarschule des nachfolgenden Jahrgangs;
+c)
+die 3. Klasse der Orientierungsschule in der 1. Klasse im der
+Leistungsfähigkeit entsprechenden Leistungszug der Sekundarschule des nachfolgenden Jahrgangs;
+d)
+die 1. Klasse des A-Zugs der WBS in der 2. Klasse im Leistungszug A der Sekundarschule des nachfolgenden Jahrgangs;
+e)
+die 1. Klasse des E-Zugs der WBS in der 2. Klasse im Leistungszug E der Sekundarschule des nachfolgenden Jahrgangs;
+f)
+die 1. Klasse des Gymnasiums in der 2. Klasse im Leistungszug P der Sekundarschule des nachfolgenden Jahrgangs;
+g)
+die 2. Klasse des A-Zugs der WBS in der 3. Klasse im Leistungszug A der Sekundarschule des nachfolgenden Jahrgangs;
+h)
+die 2. Klasse des E-Zugs der WBS in der 3. Klasse im Leistungszug E der Sekundarschule des nachfolgenden Jahrgangs;
+i)
+die 2. Klasse des Gymnasiums in der 3. Klasse im Leistungszug P der Sekundarschule des nachfolgenden Jahrgangs;
+j)
+die 1.–4. Klasse der FMS, IMS, WMS oder die BMS in der
+entsprechenden Klasse des nachfolgenden Jahrgangs nach
+neuem Recht;
+k)
+die 3.–6. Klasse im normalen Zug des Gymnasiums in der entsprechenden Klasse des nachfolgenden Jahrgangs nach neuem
+Recht;
+l)
+die 3.–5. Klasse im beschleunigten Zug des Gymnasiums in
+der entsprechenden Klasse des normalen Zugs des gleichen
+Jahrgangs.
+1
+
+2
+
+Schulharmonisierung: Übergangsverordnung
+
+§ 4.
+
+410.150
+
+Wiederholen der normalen oder beschleunigten Züge im
+Gymnasium
+
+Schülerinnen und Schüler, die Ende des Schuljahres 2011/12 eine 1.3. Klasse der Orientierungsschule erfolgreich besucht haben und im
+Gymnasium einen normalen oder beschleunigten Zug besuchen, wiederholen das Schuljahr wie folgt:
+a)
+Schülerinnen und Schüler im normalen Zug wiederholen das
+Schuljahr im normalen Zug des nachfolgenden Jahrgangs;
+b)
+Schülerinnen und Schüler im beschleunigten Zug wiederholen
+das Schuljahr im beschleunigten Zug des nachfolgenden Jahrgangs.
+1
+
+§ 5.
+
+Wiederholen der Maturität des Jahres 2016
+
+Schülerinnen und Schüler, die im Juni 2016 die Maturität nicht bestehen, wiederholen das Schuljahr in der 5. Klasse des beschleunigten
+Zugs des nachfolgenden Jahrgangs.
+1
+
+3. Überspringen eines Schuljahres
+§ 6.
+Schülerinnen und Schüler, die in den Schuljahren 2011/12 bis 2019/20
+ein Schuljahr überspringen oder während des Schuljahres in eine
+nächsthöhere Klasse oder Schulstufe wechseln, wechseln in die
+Schullaufbahn der Schülerinnen und Schüler des vorangehenden
+Jahrgangs.
+1
+
+4. Änderung anderer Erlasse
+§ 7.
+1
+
+Die nachfolgenden Erlasse werden wie folgt geändert: 2)
+1.
+Verordnung über die Aufnahmebedingungen der Gymnasien
+(Aufnahmeverordnung Gymnasien) vom 9. Dezember 2003 3):
+2.
+Verordnung über die Zeugnisse, die Promotionen und Remotionen sowie die Lernberichte an den Gymnasien Basel-Stadt
+(Lernbeurteilungsverordnung Gymnasien) vom 23. Januar
+1996 4):
+
+§ 7: Die Änderungen werden hier nicht abgedruckt.
+SG 413.800.
+4)
+SG 413.810.
+2)
+3)
+
+3
+
+410.150
+
+Schulen
+
+5. Schlussbestimmung
+
+¹ Diese Verordnung ist zu publizieren; sie wird sofort wirskam. 5)
+² Die Änderung der Aufnahmeverordnung Gymnasien wird am 1. Januar 2014 wirksam.
+³ Die Änderung der Lernbeurteilungsverordnung Gymnasien wird auf
+Beginn des Schuljahres 2013/14 am 12. August 2013 wirksam. Für
+Schülerinnen und Schüler, die die Maturität in regulärer Schulzeit bis
+zum Jahr 2016 erreichen können, gilt die bisherige Regelung.
+
+5)
+
+4
+
+Wirksam seit 5. 2. 2012.
