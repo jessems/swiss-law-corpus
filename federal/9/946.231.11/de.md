@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Verordnung vom 29. November 2002 über den internationalen Handel mit Rohdiamanten (Diamantenverordnung)"
 lang: "de"
-version: "2009-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20090203/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20090203-de-pdf-a.pdf"
+version: "2012-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20120205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20120205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ mit Rohdiamanten
 946.231.11
 
 (Diamantenverordnung)
-vom 29. November 2002 (Stand am 3. Februar 2009)
+vom 29. November 2002 (Stand am 5. Februar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021,
@@ -73,7 +73,7 @@ SR 946.231
 BBl 2003 3769
 3
 Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 4
 SR 632.10 Anhang
 
@@ -150,9 +150,9 @@ Auslagerung aus einem solchen.
 2
 
 Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
+1. Mai 2007 (AS 2007 1469).
 
 Diamantenverordnung
 
@@ -207,53 +207,41 @@ Art. 12
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Verordnung vom 25. November 19989 über Massnahmen gegenüber
-der UNITA
-Art. 5
-…
-
-7
-8
-9
-
-Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (SR 631.01).
-[AS 1999 151, 2000 187 Art. 21 Ziff. 14, 2001 3583, 2002 1947 3957. AS 2003 133]
-
-3
-
-946.231.11
-
-Aussenhandel
-
-2. Verordnung vom 8. Dezember 199710 über Massnahmen gegenüber
-Sierra Leone
-Art. 2a
-…
+…9
 Art. 13
 
 Übergangsbestimmung
 
 Ein schweizerisches Zertifikat wird von den Zollbehörden auch bestätigt, wenn sich
 die Rohdiamanten vor dem 1. Januar 2003 in der Schweiz befanden.
+
+7
+8
+9
+
+Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Anhang 4 Ziff. 66 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Die Änderungen können unter AS 2002 4357 konsultiert werden.
+
+3
+
+946.231.11
 Art. 14
+
+Aussenhandel
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
-10
-
 4
-
-SR 946.209. Dieser Art. ist heute aufgehoben.
 
 Diamantenverordnung
 
 946.231.11
-Anhang11
+Anhang10
 (Art. 2 Bst. b)
 
 Liste der Teilnehmer
@@ -266,7 +254,7 @@ Botswana
 Brasilien
 China
 Demokratische Republik Kongo
-Europäische Gemeinschaft
+Europäische Union
 Ghana
 Guinea
 Guyana
@@ -296,6 +284,7 @@ Simbabwe
 Singapur
 Sri Lanka
 Südafrika
+Swasiland
 Tansania
 Thailand
 Togo
@@ -308,7 +297,7 @@ Zentralafrikanische Republik
 
 Der Handel mit Rohdiamanten ist auch mit dem Chinesischen Taipei gestattet.
 
-11
+10
 
 Fassung gemäss Ziff. I der V des EVD vom 20. Mai 2003 (AS 2003 1200). Bereinigt
 gemäss Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003
@@ -316,8 +305,9 @@ gemäss Ziff. I der V des EVD vom 28. Aug. 2003 (AS 2003 3260), 22. Sept. 2003
 4. Mai 2004 (AS 2004 2415), 30. Juni 2004 (AS 2004 3387), 13. Juli 2004
 (AS 2004 3449), 15. Aug. 2005 (AS 2005 4389), 28. Sept. 2005 (AS 2005 4699),
 28. Nov. 2006 (AS 2006 4865), 19. Febr. 2007 (AS 2007 509), 24. Mai 2007
-(AS 2007 2423), 28. Aug. 2007 (AS 2007 4155), 11. Dez. 2007 (AS 2007 6877) und
-27. Jan. 2009, in Kraft seit 3. Febr. 2009 (AS 2009 489).
+(AS 2007 2423), 28. Aug. 2007 (AS 2007 4155), 11. Dez. 2007 (AS 2007 6877),
+27. Jan. 2009 (AS 2009 489) und 30. Jan. 2012, in Kraft seit 5. Febr. 2012
+(AS 2012 613).
 
 5
 
