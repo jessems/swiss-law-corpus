@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2009-02-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20090203/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20090203-fr-pdf-a.pdf"
+version: "2012-02-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20120205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20120205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,9 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 3 février 2009)
+du 29 novembre 2002 (Etat le 5
+
+février 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -73,7 +75,7 @@ RS 946.231
 FF 2003 3333
 3
 Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.01).
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 4
 RS 632.10 annexe
 
@@ -148,9 +150,9 @@ Les prescriptions applicables à l’importation et à l’exportation s’appli
 2
 
 Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.01).
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.01).
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 946.231.11
 
@@ -203,52 +205,40 @@ Art. 12
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-1. Ordonnance du 25 novembre 1998 instituant des mesures à l’encontre
-de l’UNITA9
-Art. 5
-...
+...9
+Art. 13
+
+Disposition transitoire
+
+Un certificat suisse est également confirmé par les autorités douanières si les diamants bruts se trouvaient en Suisse avant le 1er janvier 2003.
 
 7
 8
 9
 
 Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.01).
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 66 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en
-vigueur depuis le 1er mai 2007 (RS 631.01).
-[RO 1999 151, 2000 187 art. 21 ch. 14, 2001 3583, 2002 1947 3957. RO 2003 133]
+vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Les modifications peuvent être consultées au RO 2002 4357.
 
 3
 
 946.231.11
+Art. 14
 
 Commerce extérieur
-
-2. Ordonnance du 8 décembre 1997 instituant des mesures à l’encontre
-de la Sierra Leone10
-Art. 2a
-...
-Art. 13
-
-Disposition transitoire
-
-Un certificat suisse est également confirmé par les autorités douanières si les diamants bruts se trouvaient en Suisse avant le 1er janvier 2003.
-Art. 14
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2003.
 
-10
-
 4
-
-RS 946.209. La disposition mentionnée ci-dessous est actuellement abrogée.
 
 Diamants bruts
 
 946.231.11
-Annexe11
+Annexe10
 (art. 2, let. b)
 
 Liste des participants
@@ -262,7 +252,7 @@ Botswana
 Brésil
 Canada
 Chine
-Communauté européenne
+Congo
 Corée du Sud
 Croatie
 Emirats arabes unis
@@ -274,9 +264,9 @@ Inde
 Indonésie
 Israël
 Japon
-
 Laos
 Lesotho
+
 Liban
 Libéria
 Malaisie
@@ -292,26 +282,29 @@ Sierra Leone
 Singapour
 Sri Lanka
 Suisse
+Swaziland
 Tanzanie
 Thaïlande
 Togo
 Turquie
 Ukraine
+Union européenne
 Vietnam
 Zimbabwe
 
 Le commerce des diamants bruts est également autorisé avec le Taipei chinois.
 
-11
+10
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 20 mai 2003 (RO 2003 1200). Mise à
 jour selon le ch. I des O du DFE du 28 août 2003 (RO 2003 3260), du 22 sept. 2003
 (RO 2003 3493), du 20 oct. 2003 (RO 2003 3771), du 13 nov. 2003 (RO 2003 4075),
 du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juillet 2004
-(RO 2004 3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699), du
-28 nov. 2006 (RO 2006 4865), du 19 fév. 2007 (RO 2007 509), du 24 mai 2007
-(RO 2007 2423), du 28 août 2007 (RO 2007 4155), de l’O du 11 déc. 2007
-(RO 2007 6877) et du 27 janv. 2009, en vigueur depuis le 3 fév. 2009 (RO 2009 489).
+(RO 2004 3449), du 15 août 2005 (RO 2005 4389), du 28 sept. 2005 (RO 2005 4699),
+du 28 nov. 2006 (RO 2006 4865), du 19 fév. 2007 (RO 2007 509), du 24 mai 2007
+(RO 2007 2423), du 28 août 2007 (RO 2007 4155), du 11 déc. 2007 (RO 2007 6877), du
+27 janv. 2009 (RO 2009 489) et du 30 janv. 2012, en vigueur depuis le 5 fév. 2012
+(RO 2012 613).
 
 5
 
