@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordonnance du 18 mai 2011 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2011-12-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111209-fr-pdf-a.pdf"
+version: "2012-02-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20120207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20120207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 18 mai 2011 (Etat le 9 décembre 2011)
+du 18 mai 2011 (Etat le 7 février 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -606,18 +606,10 @@ contre les manifestants.
 
 6.
 
+17
+
 Hafiz Makhluf
 (ou Hafez Makhlouf)
-
-7.
-
-Muhammad Dib
-Né le 20.5.1951 à Damas;
-Zaytun (ou Mohammed passeport diplomatique
-Dib Zeitoun)
-no D 000 00 13 00
-
-17
 
 Né le 2.4.1971 à Damas;
 passeport diplomatique
@@ -636,13 +628,9 @@ Bashar Al-Assad; proche de
 Mahir Al-Assad; impliqué
 dans la répression contre les
 manifestants.
-Chef de la direction de la
-sécurité politique; impliqué
-dans la répression contre les
-manifestants.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 7 déc. 2011, en vigueur depuis
-le 9 déc. 2011 (RO 2011 6269).
+Nouvelle teneur selon le ch. I de l’O du DFE du 3 fév. 2012, en vigueur depuis
+le 7 fév. 2012 (RO 2012 735).
 
 9
 
@@ -655,6 +643,14 @@ Commerce extérieur
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
+
+7.
+
+Muhammad Dib
+Né le 20.5.1951 à Damas;
+Zaytun (ou Mohammed passeport diplomatique
+Dib Zeitoun)
+no D 000 00 13 00
 
 8.
 
@@ -723,20 +719,14 @@ Faruq Al Shar’
 
 Né le 10.12.1938
 
-18.
-
-Muhammad Nasif
-Khayrbik
-
-Né le 10.4.1937 ou le
-20.5.1937 à Hama;
-passeport diplomatique
-no 0002250
-
 10
 
 Fonction resp. motifs
 
+Chef de la direction de la
+sécurité politique; impliqué
+dans la répression contre les
+manifestants.
 Chef de la sécurité politique
 à Banyas, impliqué dans la
 répression contre les manifestants à Baida.
@@ -776,10 +766,6 @@ population civile.
 Vice-président; impliqué
 dans la répression contre
 la population civile.
-Proche conseiller du régime;
-impliqué dans
-la répression contre la
-population civile.
 
 946.231.172.7
 
@@ -793,10 +779,25 @@ de passeport/carte d’identité)
 
 Fonction resp. motifs
 
+18.
+
+Muhammad Nasif
+Khayrbik
+
+Proche conseiller du régime;
+impliqué dans
+la répression contre la
+population civile.
+
 19.
 
-Mohamed Hamcho
+Mohamed Hamcho (ou
+Mohamed Hamsho)
 
+Né le 10.4.1937 ou le
+20.5.1937 à Hama;
+passeport diplomatique
+no 0002250
 Né le 20.5.1966;
 passeport no 002954347
 
@@ -826,24 +827,28 @@ passeport no 002848852
 
 24.
 
-Zoulhima Chaliche
+Zoulhima Chaliche (ou
+Dhu Al-Himma Shalish)
 
 Né en 1951 ou en 1946 à
 Kerdaha.
 
 25.
 
-Riyad Chaliche
+Riyad Chaliche (ou
+Rigad Shalish)
 
 26.
 
 Mohammad Ali Jafari
-(alias Ja’fari, Aziz;
-alias Jafari, Ali; alias
-Jafari, Mohammad Ali;
-alias Ja’fari, Mohammad Ali; alias JafariNajafabadi, Mohammad Ali)
-Qasem Soleimani, alias
-Qasim Soleimany
+(ou Ja’fari, Aziz; ou
+Jafari, Ali; ou Jafari,
+Mohammad Ali; ou
+Ja’fari, Mohammad
+Ali; ou JafariNajafabadi, Mohammad Ali)
+
+Né le 1er septembre 1957 à
+Yazd, Iran.
 
 Beau-frère de Mahir
 Al-Assad; homme d’affaires
@@ -883,48 +888,31 @@ dans la fourniture de matériel
 et d’assistance pour aider le
 régime syrien à réprimer les
 manifestations en Syrie.
-Général de division.
-Commandant du Corps des
-gardiens de la révolution
-islamique - Qods; impliqué
-dans la fourniture de matériel
-et d’assistance pour aider le
-régime syrien à réprimer les
-manifestations en Syrie.
-
-27.
-
-Date de naissance:
-1er septembre 1957;
-Lieu de naissance: Yazd,
-Iran.
 
 11
 
 946.231.172.7
 
-Commerce extérieur
-
 Nom (et alias éventuels)
+
+Commerce extérieur
 
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
 
-Fonction resp. motifs
+27.
+
+Qasem Soleimani, ou
+Qasim Soleimany
 
 28.
 
-Hossein Taeb (alias
-Taeb, Hassan; alias
-Taeb, Hosein; alias
-Taeb, Hossein; alias
-Taeb, Hussayn; alias
-Hojjatoleslam Hossein
-Ta’eb)
-
-Date de naissance: 1963;
-Lieu de naissannce: Téhéran, Iran.
+Hossein Taeb (ou Taeb, Né en 1963 à Téhéran, Iran.
+Hassan; ou Taeb,
+Hosein; ou Taeb,
+Hossein; ou Taeb,
+Hussayn; ou Hojjatoleslam Hossein Ta’eb)
 
 29.
 
@@ -932,7 +920,7 @@ Khalid Qaddur
 
 30.
 
-Riad Al-Quwatli (alias
+Riad Al-Quwatli (ou
 Ri’af Al-Quwatli)
 
 31.
@@ -946,27 +934,29 @@ Tawfiq Younes
 33.
 
 Mohammed Makhlouf
-(alias Abu Rami)
+(ou Abu Rami)
 
-Né à Latakia (Syrie),
-le 19.10.1932.
+Né à Lattaquié le
+19.10.1932.
 
 34.
 
 Ayman Jabir
 
-Né à Latakia.
+Né à Lattaquié.
 
-35.
+12
 
-Ali Habib Mahmoud
+Fonction resp. motifs
 
-Né à Tartous en 1939.
-
-36.
-
-Hayel Al-Assad
-
+Général de division.
+Commandant du Corps des
+gardiens de la révolution
+islamique - Qods; impliqué
+dans la fourniture de matériel
+et d’assistance pour aider le
+régime syrien à réprimer les
+manifestations en Syrie.
 Commandant adjoint du
 Corps des gardiens de la
 révolution islamique pour le
@@ -985,7 +975,7 @@ Chef de la sécurité militaire
 syrienne dans la ville de
 Hama, impliqué dans la
 répression contre les manifestants.
-Général de division. Chef de
+Général de division; chef de
 la division «Sécurité intérieure» des renseignements
 généraux; impliqué dans les
 violences à l’encontre de la
@@ -997,29 +987,31 @@ et père de Rami, Ihab et Iyad
 Makhlouf.
 Associé de Mahir Al-Assad
 dans le cadre de la milice
-Shabiha. Directement impliqué dans la répression et les
+Shabiha; directement impliqué dans la répression et les
 violences à l’encontre de la
 population civile et la coordination des groupes dépendant de la milice Shabiha.
-Général. Ancien Ministre de
-la défense. Responsable de la
-conduite et des opérations
-des forces armées syriennes
-impliquées dans la répression
-et les violences à l’encontre
-de la population civile.
-Adjoint de Maher Al-Assad,
-Chef de l’unité de police
-militaire de la 4ème division
-de l’armée, impliquée dans la
-répression.
-
-12
 
 946.231.172.7
 
 Mesures à l’encontre de la Syrie
 
 Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+35.
+
+Ali Habib Mahmoud
+
+Né à Tartous en 1939.
+
+36.
+
+Hayel Al-Assad
 
 37.
 
@@ -1043,20 +1035,18 @@ Jamea Jamea
 Hassan Bin-Ali
 Al-Turkmani
 
-42.
-
-Mohammed Said
-Bukhaytan
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Date de naissance: 1935,
-à Alep
-
-Fonction resp. motifs
-
+Ministre de la défense;
+Responsable de la conduite
+et des opérations des forces
+armées syriennes impliquées
+dans la répression et les
+violences à l’encontre de la
+population civile.
+Adjoint de Maher Al-Assad;
+chef de l’unité de police
+militaire de la 4ème division
+de l’armée, impliquée dans la
+répression.
 Directeur du bureau des
 approvisionnements du
 ministère syrien de la défense, point d’entrée pour
@@ -1064,27 +1054,27 @@ l’ensemble des acquisitions
 d’armements de l’armée
 syrienne.
 Cousin de Bashar Al-Assad;
-ex- directeur de la société
+ancien dirigeant de la société
 «Nizar Oilfield Supplies».
 Très proche de responsables
 gouvernementaux de premier
 plan. Finance la milice
 Shabiha dans la région de
 Lattaquié.
-Général de brigade. Chef de
+Général de brigade; chef de
 la section 293 (affaires
 intérieures) des renseignements militaires syriens
-(SMI) à Damas. Directement
+(SMI) à Damas; directement
 impliqué dans la répression
 et les violences à l’encontre
 de la population civile à
-Damas. Conseiller du président Bashar Al-Assad pour
+Damas; conseiller du président Bashar Al-Assad pour
 les questions stratégiques et
 les renseignements militaires.
-Général de brigade. Chef de
+Général de brigade; chef de
 section aux renseignements
 militaires syriens (SMI) à
-Deir Ezzor. Directement
+Deir Ezzor; directement
 impliqué dans la répression
 et les violences à l’encontre
 de la population civile à Deir
@@ -1093,26 +1083,19 @@ Vice-ministre adjoint, ancien
 ministre de la défense,
 envoyé spécial du président
 Bashar Al-Assad.
-Depuis 2005, secrétaire
-régional adjoint du parti
-socialiste arabe Baas, de
-2000 à 2005, directeur
-régional du parti Baas pour la
-sécurité nationale. Ancien
-gouverneur de Hama
-(1998–2000). Proche associé
-du président Bashar
-Al-Assad et de Maher
-Al-Assad. Haut responsable
-du régime responsable de la
-répression à l’encontre de la
-population civile.
+
+Né à Alep en 1935.
 
 13
 
 946.231.172.7
 
 Nom (et alias éventuels)
+
+42.
+
+Mohammed Said
+Bukhaytan
 
 43.
 
@@ -1134,10 +1117,6 @@ Mohammed Zamrini
 
 Munir Adanov (Adnuf)
 
-48.
-
-Ghassan Khalil
-
 14
 
 Commerce extérieur
@@ -1148,44 +1127,49 @@ de passeport/carte d’identité)
 
 Fonction resp. motifs
 
+Depuis 2005, secrétaire
+régional adjoint du parti
+socialiste arabe Baas, de
+2000 à 2005, directeur
+régional du parti Baas pour la
+sécurité nationale; ancien
+gouverneur de Hama
+(1998–2000); proche associé
+du président Bashar
+Al-Assad et de Maher
+Al-Assad; haut responsable
+du régime responsable de la
+répression à l’encontre de la
+population civile.
 Responsable du massacre de
 Hama en 1980, a été rappelé
 à Damas en qualité de
 conseiller spécial du président Bashar Al-Assad.
-Général de brigade. Chef de
+Général de brigade; chef de
 la section d’Idlib des
 renseignements militaires
-syriens (SMI). Directement
+syriens (SMI); directement
 impliqué dans la répression
 et les violences à l’encontre
 de la population civile dans
 la province d’Idlib.
-Brigadier. Conseiller présidentiel pour les questions de
-sécurité. Conseiller présidentiel responsable de la répression exercée par les services
+Brigadier; conseiller présidentiel pour les questions de
+sécurité; conseiller présidentiel responsable de la répression exercée par les services
 de sécurité et des violences
 commises par ceux-ci à
 l’encontre de la population
 civile.
-Général de brigade. Chef de
+Général de brigade; chef de
 section d’Homs des renseignements militaires syriens
-(SMI). Directement impliqué
+(SMI); directement impliqué
 dans la répression et les
 violences à l’encontre de la
 population civile à Homs.
-Lieutenant général. Chef
+Lieutenant général; chef
 d’état major adjoint, opérations et formation de l’armée
-syrienne. Directement
-impliqué dans la répression
-et les violences à l’encontre
-de la population civile en
-Syrie.
-Général de brigade. Chef de
-la section Information du
-directorat des renseignements généraux (GID).
-Directement impliqué dans la
-répression et les violences à
-l’encontre de la population
-civile en Syrie.
+syrienne; directement impliqué dans la répression et les
+violences à l’encontre de la
+population civile en Syrie.
 
 946.231.172.7
 
@@ -1197,7 +1181,9 @@ Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
 
-Fonction resp. motifs
+48.
+
+Ghassan Khalil
 
 49.
 
@@ -1209,36 +1195,47 @@ Samir Hassan
 
 51.
 
-Fares Chehabi
+Fares Chehabi (Fares
+Shihabi)
 
 52.
 
 Emad Ghraiwati
 
+Né en mars 1959 à Damas.
+
 53.
 
 Tarif Akhras
+
+Né en 1949 à Homs.
 
 54.
 
 Issam Anbouba
 
+Né en 1949 à Lattaquié.
+
 55.
 
 Tayseer Qala Awwad
 
-56.
+Né en1943à Damas.
 
-Dr. Adnan Hassan
-Mahmoud
+Né à Lattaquié.
 
-57.
+Fonction resp. motifs
 
-Jumah Al-Ahmad
-
-Lieu de naissance: Lattaquié Milice Shabiha. Associé de
+Général de brigade; chef de
+la section Information du
+directorat des renseignements généraux (GID);
+directement impliqué dans la
+répression et les violences à
+l’encontre de la population
+civile en Syrie.
+Milice Shabiha; associé de
 Maher Al-Assad pour la
-milice Shabiha. Directement
+milice Shabiha; directement
 impliqué dans la répression
 et les violences à l’encontre
 de la population civile et la
@@ -1246,57 +1243,58 @@ coordination des groupes
 dépendant de la milice
 Shabiha.
 Proche associé d’affaires de
-Maher Al-Assad. Connu
-pour le soutien économique
-qu’il apporte au régime
-syrien.
+Maher Al-Assad; connu pour
+le soutien économique qu’il
+apporte au régime syrien.
 Président de la chambre de
 commerce et d’industrie
-d’Alep. Apporte un soutien
+d’Alep; apporte un soutien
 économique au régime
 syrien.
-Né en mars 1959, à Damas, Président de la chambre
-Syrie
+Président de la chambre
 d’industrie de Damas (Zuhair
-Ghraiwati Sons) Apporte un
+Ghraiwati Sons); apporte un
 soutien économique au
 régime syrien.
-Né en 1949, à Homs, Syrie
 Fondateur du groupe Akhras
 (matières premières, commerce, transformation et
-logistique), Homs. Apporte
+logistique), Homs; apporte
 un soutien économique au
 régime syrien.
-Né en 1949, à Lattakia,
 Président du Issam Anbouba
-Est. for agro-industry.
-Syrie
-Apporte un soutien économique au régime syrien.
-Date de naissance: 1943;
-Ministre de la justice. Assolieu de naissance: Damas
-cié au régime syrien, dont il a
+Est. for agro-industry;
+apporte un soutien économique au régime syrien.
+Ministre de la justice; associé
+au régime syrien, dont il a
 notamment soutenu les
 politiques et les pratiques
 d’arrestation et de détention
 arbitraires.
-Date de naissance: 1966;
-Ministre de l’information.
-lieu de naissance: Tartous
-Associé au régime syrien,
-notamment par le soutien et
-la contribution qu’il a apportés à la politique de
-l’information de celui-ci.
-Général de division. Commandant des forces spéciales;
-responsable du recours à la
-violence exercée contre des
-manifestants sur l’ensemble
-du territoire syrien.
 
 15
 
 946.231.172.7
 
+Commerce extérieur
+
 Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+56.
+
+Dr. Adnan Hassan
+Mahmoud
+
+Né en 1966à Tartous
+
+57.
+
+Jumah Al-Ahmad
 
 58.
 
@@ -1318,6 +1316,63 @@ Aous (Aws) Aslan
 
 Ghassan Belal
 
+Ministre de l’information;
+associé au régime syrien,
+notamment par le soutien et
+la contribution qu’il a apportés à la politique de
+l’information de celui-ci.
+Général de division; commandant des forces spéciales;
+responsable du recours à la
+violence exercée contre des
+manifestants sur l’ensemble
+du territoire syrien.
+Colonel; chef du service de
+renseignement militaire
+syrien, section de Deraa;
+responsable du recours à la
+violence exercée contre des
+manifestants à Deraa.
+Général de corps d’armée;
+chef d’état-major général
+adjoint (chargé du personnel
+et des ressources humaines);
+responsable du recours à la
+violence exercée contre des
+manifestants sur l’ensemble
+du territoire syrien.
+Général de corps d’armée;
+chef d’état-major général;
+responsable du recours à la
+violence exercée contre des
+manifestants sur l’ensemble
+du territoire syrien.
+Général; chef de bataillon au
+sein de la Garde républicaine; proche de Maher
+Al-Assad et du président
+Al-Assad; participation à la
+répression violente exercée
+contre la population civile
+sur l’ensemble du territoire
+syrien.
+Général commandant le
+bureau réservé de la
+4ème division; conseiller de
+Maher Al- Assad et coordinateur des opérations sécuritaires; responsable de la
+répression violente exercée
+contre la population civile
+sur l’ensemble du territoire
+syrien.
+
+16
+
+Né en 1958.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
 63.
 
 Abdullah Berri
@@ -1325,70 +1380,6 @@ Abdullah Berri
 64.
 
 George Chaoui
-
-16
-
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Né en 1958
-
-Fonction resp. motifs
-
-Colonel. Chef du service de
-renseignement militaire
-syrien, section de Deraa;
-responsable du recours à la
-violence exercée contre des
-manifestants à Deraa.
-Général de corps d’armée.
-Chef d’état-major général
-adjoint (chargé du personnel
-et des ressources humaines);
-responsable du recours à la
-violence exercée contre des
-manifestants sur l’ensemble
-du territoire syrien.
-Général de corps d’armée.
-Chef d’état-major général;
-responsable du recours à la
-violence exercée contre des
-manifestants sur l’ensemble
-du territoire syrien.
-Général. Chef de bataillon au
-sein de la Garde républicaine; proche de Maher AlAssad et du président AlAssad; participation à la
-répression violente exercée
-contre la population civile
-sur l’ensemble du territoire
-syrien.
-Général commandant le
-bureau réservé de la 4ème
-division; conseiller de Maher
-Al- Assad et coordinateur
-des opérations sécuritaires;
-responsable de la répression
-violente exercée contre la
-population civile sur
-l’ensemble du territoire
-syrien.
-Dirige les milices de la
-famille Berri; responsable
-des milices progouvernementales impliquées dans la répression violente exercée contre la population civile à Alep.
-Membre de l’armée électronique syrienne; participation
-à la répression violente et
-appel à la violence contre la
-population civile sur
-l’ensemble du territoire
-syrien.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom (et alias éventuels)
 
 65.
 
@@ -1410,21 +1401,24 @@ Saqr Khayr Bek
 
 Nazih
 
-70.
-
-Kifah Moulhem
-
-71.
-
-Wajih Mahmud
-
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
 
 Fonction resp. motifs
 
-Général de division. Chef
+Dirige les milices de la
+famille Berri; responsable
+des milices progouvernementales impliquées dans la répression
+violente exercée contre la
+population civile à Alep.
+Membre de l’armée électronique syrienne; participation
+à la répression violente et
+appel à la violence contre la
+population civile sur
+l’ensemble du territoire
+syrien.
+Général de division; chef
 adjoint de la direction des
 renseignements généraux;
 responsable du recours à la
@@ -1433,13 +1427,12 @@ l’ensemble du territoire
 syrien ainsi que de
 l’intimidation et de la torture
 de manifestants.
-Civil. Chef de l’armée
-électronique syrienne (service de renseignement de
-l’armée de terre); participation à la répression violente et
-appel à la violence contre la
-population civile sur
-l’ensemble du territoire
-syrien.
+Civil; chef de l’armée électronique syrienne (service de
+renseignement de l’armée de
+terre); participation à la
+répression violente et appel à
+la violence contre la population civile sur l’ensemble du
+territoire syrien.
 Membre de l’armée électronique syrienne; participation
 à la répression violente et
 appel à la violence contre la
@@ -1452,23 +1445,12 @@ répression violente exercée
 contre la population civile en
 Syrie.
 Général de division. Directeur adjoint de la direction
-des renseignements
-généraux; responsable du
-recours à la violence exercée
-sur l’ensemble du territoire
+des renseignements généraux; responsable du recours
+à la violence exercée sur
+l’ensemble du territoire
 syrien ainsi que de
 l’intimidation et de la torture
 de manifestants.
-Commandant de bataillon au
-sein de la 4ème division;
-responsable de la répression
-violente exercée contre la
-population civile à Deir ezZor.
-Général de division. Commandant de la 18ème division
-blindée; responsable du
-recours à la violence exercée
-contre des manifestants à
-Homs.
 
 17
 
@@ -1482,18 +1464,17 @@ Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
 
-Fonction resp. motifs
+70.
+
+Kifah Moulhem
+
+71.
+
+Wajih Mahmud
 
 72.
 
 Bassam Sabbagh
-
-Né le 24 août 1959 à Damas. Adresse: Kasaa, rue
-Anwar al Attar, immeuble al
-Midani, Damas. Passeport
-Syrien n o 004326765
-délivré le 2/11/2008, valable
-jusqu’en novembre 2014.
 
 73.
 
@@ -1503,12 +1484,39 @@ Tala Mustafa Tlass
 
 Fu’ad Tawil
 
+75.
+
+Mohammad Al-Jleilati
+
+76.
+
+Dr Mohammad Nidal
+Al-Shaar
+
+77.
+
+Fahid Al-Jassim
+
+Commandant de bataillon au
+sein de la 4ème division;
+responsable de la répression
+violente exercée contre la
+population civile à Deir ezZor.
+Général de division; commandant de la 18ème division
+blindée; responsable du
+recours à la violence exercée
+contre des manifestants à
+Homs.
+Né le 24 août 1959 à
 Dirige le cabinet Sabbagh et
-Associés (Damas), avocat au
-barreau de Paris; conseiller
+Damas. Adresse: Kasaa, rue Associés (Damas), avocat au
+Anwar al Attar, immeuble al barreau de Paris; conseiller
+Midani, Damas. Passeport
 juridique et financier et
+Syrien no 004326765
 gestionnaire des affaires de
-Rami Makhlouf et de Khaldoun Makhlouf; associé à
+délivré le 2/11/2008, valable Rami Makhlouf et de Khaljusqu’en novembre 2014
+doun Makhlouf; associé à
 Bachar Al- Assad dans le
 financement d’un projet
 immobilier à Lattaquié;
@@ -1520,14 +1528,373 @@ responsable du recours à la
 violence exercée contre des
 manifestants sur l’ensemble
 du territoire syrien.
-Général de division. Chef
-adjoint du service de renseignement de l’armée de
-l’air syrienne; responsable du
+Général de division; chef
+adjoint du service de renseignement de l’armée de l’air
+syrienne; responsable du
 recours à la violence exercée
 sur l’ensemble du territoire
 syrien ainsi que de
 l’intimidation et de la torture
 de manifestants.
+Né en 1945 à Damas.
+Ministre des finances; exerce
+des responsabilités pour
+l’économie syrienne.
+Né en 1956 à Alep.
+Ministre de l’économie et du
+commerce; exerce des
+responsabilités pour
+l’économie syrienne.
+Général de corps d’armée et
+Chef d’état-major; militaire
+impliqué dans les violences
+commises à Homs.
+
+18
+
+Fonction resp. motifs
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+78.
+
+Ibrahim Al-Hassan
+
+79.
+
+Khalil Zghraybih
+
+80.
+
+Ali Barakat
+
+81.
+
+Talal Makhluf
+
+82.
+
+Nazih Hassun
+
+83.
+
+Maan Jdiid
+
+84.
+
+Muahmamd Al-Shaar
+
+85.
+
+Khald Al-Taweel
+
+86.
+
+Ghiath Fayad
+
+87.
+
+Jawdat Ibrahim Safi
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Général de division et Vicechef d’état-major; militaire
+impliqué dans les violences
+commises à Homs.
+Brigadier de la 14ème division; militaire impliqué dans
+les violences commises à
+Homs.
+Brigadier de la 103ème
+brigade de la division de la
+Garde républicaine; militaire
+impliqué dans les violences
+commises à Homs.
+Brigadier de la 103ème
+brigade de la division de la
+Garde républicaine. Militaire
+impliqué dans les violences
+commises à Homs.
+Brigadier. Service de renseignement de l’armée de l’air
+syrienne; militaire impliqué
+dans les violences commises
+à Homs.
+Capitaine dans la Garde
+présidentielle; militaire
+impliqué dans les violences
+commises à Homs.
+Division de la sécurité
+politique; militaire impliqué
+dans les violences commises
+à Homs.
+Division de la sécurité
+politique; militaire impliqué
+dans les violences commises
+à Homs.
+Division de la sécurité
+politique; militaire impliqué
+dans les violences commises
+à Homs.
+Général de brigade; commandant du 154ème Régiment; a ordonné aux troupes
+de tirer sur les manifestants à
+Damas et dans ses environs,
+notamment à Mo’adamiyeh,
+Douma, Abbassieh et Duma.
+
+19
+
+946.231.172.7
+
+Nom (et alias éventuels)
+
+88.
+
+Muhammad Ali Durgham
+
+89.
+
+Ramadan Mahmoud
+Ramadan
+
+90.
+
+Ahmed Yousef Jarad
+
+91.
+
+Naim Jasem Suleiman
+
+92.
+
+Jihad Mohamed Sultan
+
+93.
+
+Fo’ad Hamoudeh
+
+94.
+
+Bader Aqel
+
+95.
+
+Ghassan Afif
+
+20
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Général de division; commandant de la 4ème Division;
+a ordonné aux troupes de
+tirer sur les manifestants à
+Damas et dans ses environs,
+notamment à Mo’adamiyeh,
+Douma, Abbassieh et Duma.
+Général de division; commandant du 35ème Régiment
+des Forces spéciales; a
+ordonné aux troupes de tirer
+sur les manifestants à
+Baniyas et à Deraa.
+Général de brigade; commandant de la 132ème Brigade; a ordonné aux troupes de
+tirer sur les manifestants à
+Deraa, notamment en utilisant des mitrailleuses et des
+armes de défense antiaériennes.
+Général de division; commandant de la 3ème Division;
+a ordonné aux troupes de
+tirer sur les manifestants à
+Douma.
+Général de brigade; commandant de la 65ème Brigade; a ordonné aux troupes de
+tirer sur les manifestants à
+Douma.
+Général de division. Commandant des opérations
+militaires à Idlib. A ordonné
+aux troupes de tirer sur les
+manifestants à Idlib au début
+du mois de septembre 2011.
+Général de division; commandant des Forces spéciales; a ordonné aux soldats de
+ramasser les corps et de les
+remettre au "moukhabarat"
+(services de sécurité et de
+renseignement); responsable
+des violences à Bukamal.
+Général de brigade; commandant issu du 45ème
+Régiment; commandant des
+opérations militaires à Homs,
+Baniyas et Idlib.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+96.
+
+Mohamed Maaruf
+
+97.
+
+Yousef Ismail
+
+98.
+
+Jamal Yunes
+
+99.
+
+Général de brigade
+Mohsin Makhlouf
+
+100. Ali Dawwa
+101. Mohamed Khaddor
+
+102. Suheil Salman Hassan
+
+103. Wafiq Nasser
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Général de brigade; commandant issu du 45ème
+Régiment; commandant des
+opérations militaires à Homs;
+a donné l’ordre de tirer sur
+les manifestants à Homs.
+Général de brigade; commandant de la 134ème Brigade; a ordonné aux troupes de
+tirer sur des maisons et sur
+des personnes sorties sur les
+toits, au cours de funérailles
+organisées à Talbisseh pour
+les manifestants tués la
+veille.
+Général de brigade; commandant du 555ème Régiment; a ordonné aux troupes
+de tirer sur les manifestants à
+Mo’adamiyeh.
+A ordonné aux troupes de
+tirer sur les manifestants à
+Al-Hirak.
+Général de brigade; a ordonné aux troupes de tirer sur les
+manifestants à Al-Hirak.
+Général de brigade; commandant de la 106ème Brigade, Garde présidentiel; a
+ordonné aux troupes de
+frapper les manifestants avec
+des bâtons, puis de les
+arrêter; responsable d’actes
+de répression à l’encontre de
+manifestants pacifiques à
+Douma.
+Général de division. Commandant de la 5ème Division.
+A ordonné aux troupes de
+tirer sur les manifestants
+dans le gouvernorat de
+Deraa.
+Chef de la section régionale
+de Suweyda (Service de
+renseignement militaire); en
+tant que chef de la section
+régionale de Suweyda du
+Service de renseignement
+militaire, responsable de la
+détention arbitraire et de la
+torture de prisonniers à
+Suweyda.
+
+21
+
+946.231.172.7
+
+Nom (et alias éventuels)
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+104. Ahmed Dibe
+
+105. Makhmoud al- Khattib
+
+106. Mohamed Heikmat
+Ibrahim
+
+107. Nasser Al-Ali
+
+108. Mehran (ou Mahran)
+Khwanda
+
+22
+
+né le 11.05.1938;
+Passeports: no 3298 858, a
+expiré le 09.05.2004,
+no 001452904, expirera le
+29.11.2011,
+no 006283523, expirera le
+28.06.2017.
+
+Fonction resp. motifs
+
+Chef de la section régionale
+de Deraa (Direction de la
+sécurité générale); en tant
+que chef de la section régionale de Deraa de la Direction
+de la sécurité générale,
+responsable de la détention
+arbitraire et de la torture de
+prisonniers à Deraa.
+Chef de la division chargée
+des enquêtes (Direction de la
+sécurité politique); en tant
+que chef de la division
+chargée des enquêtes de la
+Direction de la sécurité
+politique, responsable de la
+détention et de la torture de
+prisonniers.
+Chef de la Division des
+opérations (Direction de la
+sécurité politique); en tant
+que chef de la Division des
+opérations de la Direction de
+la sécurité politique, responsable de la détention et de la
+torture de prisonniers.
+Chef de la section régionale
+de Deraa (Direction de la
+sécurité politique); en tant
+que chef de la section régionale de Deraa de la Direction
+de la sécurité politique,
+responsable de la détention et
+de la torture de prisonniers.
+Propriétaire de la compagnie
+de transports Qadmous
+Transport Co.; fournit un
+appui logistique à la répression violente exercée contre
+la population civile dans les
+zones d’action des milices
+pro-gouvernemen-tales
+impliquées dans les violences
+(«chabbihas»).
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
 
 B. Entreprises et entités
 Nom
@@ -1540,55 +1907,20 @@ Bena Properties
 
 Al Mashreq
 Investment Fund
-(AMIF) (alias
-Sunduq Al Mashrek
-Al Istithmari)
-Hamcho International (alias Hamsho International
+(AMIF) (ou Sunduq
+Al Mashrek Al
+Istithmari)
+Hamcho International (ou Hamsho
+International
 Group)
 
 3.
-
-18
-
-Adresse
-
-P.O. Box 108, Damas
-Tél.: (+ 963) 11 2110059,
-(+963) 11 2110043
-Fax: +963 93 3333149
-Baghdad Street,
-P.O. Box 8254, Damas;
-Tél.: (+963) 11 2316675;
-Fax: (+963) 11 2318875;
-Site Internet:
-www.hamshointl. com;
-Adresse électronique:
-info@hamshointl.com;
-hamshogroup@yahoo.com
-
-Motifs
-
-Sous le contrôle de Rami
-Makhlouf; source de financement
-pour le régime.
-Sous le contrôle de Rami
-Makhlouf; source de financement
-pour le régime.
-Sous le contrôle de Mohamed
-Hamcho ou Hamsho; source de
-financement pour le régime.
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom
 
 4.
 
 Military Housing
 Establishment
-(alias Milihouse)
+(ou Milihouse)
 
 5.
 
@@ -1616,14 +1948,34 @@ de la révolution
 
 11. Cham Investment
 Group
-12. Real Estate Bank
-
-13. Addounia TV (alias
-Dounia TV)
 
 Adresse
 
+P.O. Box 108, Damas;
+Tél.: (+ 963) 11 2110059,
++963 11 211004;
+Fax: +963 93 3333149
+Baghdad Street,
+P.O. Box 8254, Damas;
+Tél.: +963 11 2316675;
+Fax: +963 11 2318875;
+Site Internet:
+www.hamshointl. com;
+Adresse électronique:
+info@hamshointl.com;
+hamshogroup@yahoo.com
+
 Motifs
+
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Mohamed
+Hamcho ou Hamsho; source de
+financement pour le régime.
 
 Société de travaux publics sous le
 contrôle de Riyad Chaliche et du
@@ -1637,116 +1989,112 @@ Service de l’Etat syrien participant
 directement à la répression.
 Service de l’Etat syrien participant
 directement à la répression.
-Teheran (Iran)
+Teheran, Iran
 
 Les forces Qods sont des forces
 spéciales du Corps des gardiens de
-la révolution islamique d’Iran.
-Elles participent à la fourniture de
+la révolution islamique d’Iran; elles
+participent à la fourniture de
 matériel et de soutien au régime
-syrien pour aider celui-ci à réprimer la contestation en Syrie. Les
-forces Qods de l’IRGC ont fourni
-aux services de sécurité syriens une
-assistance technique, du matériel et
-un soutien pour les aider à réprimer
-les mouvements de contestation
-civils.
+syrien pour aider celui-ci à réprimer la contestation en Syrie.
 Filiale de la Holding Cham Entité économique finançant le
-régime.
 (Sehanya daraa Highway,
+régime.
 PO Box 9525;
-Tél.: (+963) 11 9962
+Tél.: +963 11 9962
 Filiale de la Holding Cham Entité économique finançant le
-régime.
 (Sehanya daraa Highway,
+régime.
 PO Box 9525;
-Tél.: (+963) 11 9962
-Insurance Bldg. Yousef
-Banque d’État apportant un soutien
-Al-azmeh sqr. Damascus,
-financier au régime.
-PO Box: 2337 Damascus,
-Syrian Arab Republic;
-Tél.: (+963) 11 2456777 et
-2218602;
-Fax: (+963) 11 2237938 et
-2211186;
-Adresse électronique
-de la banque:
-Publicrelations@reb.sy;
-Site web: www.reb.sy
-Addounia TV a incité à la violence
-Tél.: (+963) 11 5667274,
-contre la population civile en Syrie.
-(+963) 11 5667271;
-Fax:+963-11-5667272
-Site web:
-http://www.addounia.tv
+Tél.: +963 11 9962
 
-19
+23
 
 946.231.172.7
 
 Nom
 
+12. Real Estate Bank
+
+13. Addounia TV (ou
+Dounia TV)
+
 14. Cham Holding
+
+15. El-Tel Co. (ou ElTel Middle East
+Company)
+
+16. Ramak Constructions Co.
+
+17. Souruh Company
+(ou Soroh Al Cham
+Company)
+
+24
 
 Commerce extérieur
 
 Adresse
 
+Motifs
+
+Insurance Bldg. Yousef
+Al-azmeh sqr. Damascus,
+PO Box: 2337 Damascus,
+Syrian Arab Republic;
+Tél.: +963 11 2456777 et
+2218602;
+Fax: +963 11 2237938 et
+2211186;
+Adresse électronique
+de la banque:
+Publicrelations@reb.sy;
+Site web: www.reb.sy
+Tél.: +963 11 5667274,
++963 11 5667271;
+Fax: +963 11 5667272
+Site web:
+http://www.addounia.tv
 Cham Holding Building
-Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq,
-Syria, P.O Box 9525;
-Tél.: (+963) 11 9962,
-(+963) 11 66814000,
-(+963) 11 6731044;
-Fax: (+963) 11 6731274
+Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq, P.O Box 9525;
+Tél.: +963 11 9962,
++963 11 66814000,
++963 11 6731044;
+Fax: +963 11 6731274
 Courriel:
 info@chamholding.sy
 www.chamholding.sy
-15. El-Tel Co. (alias El- Adresse: Dair Ali Jordan
-Tel Middle East
+Adresse: Dair Ali Jordan
 Highway, P.O. Box 13052,
-Company)
-Damas, Syrie;
-Tél.: (+963) 11 2212345;
-Fax: (+963) 11 44694450;
+Damas;
+Tél.: +963 11 2212345;
+Fax: +963 11 44694450;
 Courriel:
 sales@eltelme.com Site
 web: www.eltelme.com
-16. Ramak ConstructiAdresse: Daa’ra Highway,
-ons Co.
-Damas, Syrie;
-Tél.: (+963) 11 6858111;
+Adresse: Daa’ra Highway,
+Damas;
+Tél.: +963 11 6858111;
 Mobile:
-(+963) 933 240231
-17. Souruh Company
++963 933 240231
 Adresse: Adra Free Zone
-(alias Soroh Al
-Area Damas, Syrie
-Cham Company)
+Area Damas;
 Tél.: +963 11 5327266;
 Mobile:
-(+963) 933 526812,
-(+963) 932 878282;
++963 933 526812,
++963 932 878282;
 Fax: +963 11 5316396;
 Courriel:
 sorohco@gmail.com;
 Site web:
 http://sites.google.com/
 site/sorohco
-18. Syriatel
-Thawra Street, Ste Building 6ème étage, BP 2900;
-Tél.: (+963) 11 6126270;
-Fax: (+963) 11 23739719;
-Courriel:
-info@syriatel.com.sy;
-Site web: http://syriatel.sy/
 
-20
+Banque d’État apportant un soutien
+financier au régime.
 
-Motifs
+Addounia TV a incité à la violence
+contre la population civile en Syrie.
 
 Contrôlée par Rami Makhlouf;
 première société holding de Syrie,
@@ -1768,16 +2116,13 @@ d’articles connexes destinés à
 l’armement; société détenue à
 100 % par Rami Makhlouf.
 
-Contrôlée par Rami Makhlouf;
-apporte un soutien financier au
-régime; verse 50 % de ses bénéfices au gouvernement par le biais de
-son contrat de licence.
-
 946.231.172.7
 
 Mesures à l’encontre de la Syrie
 
 Nom
+
+18. Syriatel
 
 19. Commercial Bank
 of Syria
@@ -1786,17 +2131,27 @@ Adresse
 
 Motifs
 
+Thawra Street, Ste Building 6ème étage, BP 2900;
+Tél.: +963 11 6126270;
+Fax: +963 11 23739719;
+Courriel:
+info@syriatel.com.sy;
+Site web: http://syriatel.sy
 - Succursale de Damas,
 P.O. Box 2231, Moawiya
-St., Damascus, Syria; P.O.
-Box 933, Yousef Azmeh
-Square, Damascus, Syria;
+St., Damascus; P.O. Box
+933, Yousef Azmeh
+Square, Damascus;
 Succursale d’Alep, P.O.
 Box 2, Kastel Hajjarin St.,
-Aleppo, Syria;
+Aleppo;
 SWIFT/BIC CMSY SY
 DA;
 
+Contrôlée par Rami Makhlouf;
+apporte un soutien financier au
+régime; verse 50 % de ses bénéfices au gouvernement par le biais de
+son contrat de licence.
 Banque d’État apportant un soutien
 financier au régime.
 
@@ -1804,12 +2159,266 @@ Tous les bureaux dans le
 monde;
 Site web:
 http://cbs-bank.sy/Enindex.php;
-Tél.: (+963) 11 2218890;
-Fax: (+963) 11 2216975;
+Tél.: +963 11 2218890;
+Fax: +963 11 2216975;
 Direction générale:
 dir.cbs@mail.sy
+20. Cham Press TV
+Al Qudsi building, 2ème
+étage, Baramkeh, Damas;
+Tél: +963 11 2260805;
+Fax: +963 11 2260806;
+Adresse électronique:
+mail@champress. com;
+Site web:
+www.champress.net
+21. Al Watan
+Al Watan Newspaper,
+Damas, Duty Free Zone;
+Tél.: +963 11 2137400;
+Fax: +963 11 2139928
+22. Centre d’études et
+Barzeh Street
+de recherches syrien P.O. Box 4470
+(CERS) (ou CERS, Damas
+Centre d’Etude et
+de Recherche
+Scientifique; ou
+SSRC, Scientific
+Studies and Research Center; ou
+Centre de Recherche de Kaboun
 
-21
+Chaîne de télévision participant à
+des campagnes de désinformation
+et d’incitation à la violence contre
+les manifestants.
+
+Quotidien de presse participant à
+des campagnes de désinformation
+et d’incitation à la violence contre
+les manifestants.
+Fournit un soutien à l’armée
+syrienne pour l’acquisition de
+matériels servant directement à la
+surveillance et la répression des
+manifestants.
+
+25
+
+946.231.172.7
+
+Nom
+
+23. Business Lab
+
+24. Industrial Solutions
+
+25. Mechanical Construction Factory
+(MCF)
+26. Syronics – Syrian
+Arab Co. for Electronic Industries
+27. Handasieh – Organization for Engineering Industries
+
+28. Syria Trading Oil
+Company (Sytrol)
+29. General Petroleum
+Corporation (GPC)
+
+30. Al Furat Petroleum
+Company
+
+26
+
+Commerce extérieur
+
+Adresse
+
+Motifs
+
+Maysat Square Al Rasafi
+Street, Bldg. 9,
+P.O. Box 7155, Damas;
+Tél.: +963 11 2725499;
+Fax: +963 11 2725399
+Baghdad Street 5, P.O.
+Box 6394, Damas
+Tél. /fax:
++963 11 4471080
+P.O. Box 35202,
+Industrial Zone,
+Al- Qadam Road, Damas
+Kaboon Street,
+P.O.Box 5966, Damas;
+Tél.: +963 11 5111352;
+Fax: +963 11 5110117
+P.O.Box 5966,
+Abou Bakr Al Seddeq Str.,
+Damas;
+P.O. Box 2849,
+Al Moutanabi Street,
+Damas;
+P.O. Box 21120
+Baramkeh, Damas;
+Tél.: +963 11 2121816,
++963 11 2121834,
++963 11 2214650,
++963 11 2212743,
++963 11 5110117
+Prime Minister Building,
+17 Street Nissan, Damas,
+
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+
+New Sham-Building of
+Syrian Oil Company, P.O.
+Box 60694, Damas,
+P.O. Box: 60694;
+Tél.: +963 11 3141635;
+Fax: +963 11 3141634;
+Adresse électronique:
+info@gpc-sy.com
+Dummar, New Sham,
+Western Dummer, 1st.
+Island, Property 2299,
+AFPC Building,
+P.O. Box 7660, Damas,;
+Tél: +963 11 6183333,
++963 11 31913333;
+Fax: +963 11 6184444,
++963 11 31914444;
+afpc@afpc.net.sy
+
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+
+Société d’État chargée de
+l’exportation du pétrole de Syrie.
+Apporte un soutien financier au
+régime.
+Société pétrolière d’État. Apporte
+un soutien financier au régime.
+
+Entreprise commune détenue à
+50 % par GPC. Apporte un soutien
+financier au régime.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom
+
+31. Industrial Bank
+
+32. Popular Credit
+Bank
+
+33. Saving Bank
+
+34. Agricultural Cooperative Bank
+
+35. Syrian Lebanese
+Commercial Bank
+
+36. Deir ez-Zur Petroleum Company
+
+37. Ebla Petroleum
+Company
+
+38. Dijla Petroleum
+Company
+
+Adresse
+
+Motifs
+
+Dar Al Muhanisen Building, 7th Floor, Maysaloun
+Street, P.O. Box 7572,
+Damas;
+Tél: +963 11 222 8200,
++963 11 222 7910;
+Fax: +963 11 222 8412
+Dar Al Muhanisen Building, 6th Floor, Maysaloun
+Street, Damas;
+Tél: +963 11 222 7604,
++963 11 221 8376;
+Fax: +963 11 221 0124
+Merjah - Al-Furat St., P.O.
+Box 5467, Damas;
+Tél: 222 8403;
+Fax: 224 4909, 245 3471;
+Courriel: s.bank@scsnet.org post- gm@net.sy
+Agricultural Cooperative
+Bank Building, Damascus
+Tajhez, P.O. Box 4325,
+Damas;
+Tél: +963 11 221 3462,
++963 11 222 1393;
+Fax: +963 11 224 1261;
+Site internet:
+www.agrobank.org
+Syrian Lebanese Commercial Bank Building, 6th
+Floor, Makdessi Street,
+Hamra, P.O. Box 11-8701,
+Beyrouth, Liban;
+Tél: +961 1 741666;
+Fax: +961 1 738228,
++961 1 753215,
++961 1 736629;
+Site internet:
+www.slcb.com.lb
+Dar Al Saadi Building 1st,
+5th, and 6th Floor, Zillat
+Street, Mazza Area, P.O.
+Box 9120, Damas;
+Tél: +963 11 662 1175,
++963 11 662 1400;
+Fax: +963 11 662 1848
+Siège Mazzeh Villat
+Ghabia Dar Es Saada 16,
+P.O. Box 9120, Damas,
+Syrie;
+Tél: +963 11 669 1100
+Building no 653, 1st Floor,
+Daraa Highway, P.O. Box
+81, Damas
+
+Banque d’État. Participe au financement du régime.
+
+Banque d’État. Participe au financement du régime.
+
+Banque d’État. Participe au financement du régime.
+
+Banque d’État. Participe au financement du régime.
+
+Filiale de la Commercial Bank of
+Syria. Participe au financement du
+régime.
+
+Entreprise commune de GPC.
+Apporte un soutien financier au
+régime.
+
+Entreprise commune de GPC.
+Apporte un soutien financier au
+régime.
+Entreprise commune de GPC.
+Apporte un soutien financier au
+régime.
+
+27
 
 946.231.172.7
 
@@ -1859,7 +2468,7 @@ minéral (mastics bitumineux, cut-backs, par exemple)
 
 18
 
-22
+28
 
 Introduite par le ch. III de l’O du 23 sept. 2011 (RO 2011 4483). Nouvelle teneur selon le
 ch. I de l’O du DFE du 7 déc. 2011, en vigueur depuis le 9 déc. 2011 (RO 2011 6269).
