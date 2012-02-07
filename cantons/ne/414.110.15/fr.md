@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15"
 title: "Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/59718/fr"
+version: "2012-02-08"
+source: "https://www.lexfind.ch/tolv/59719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11303"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant la filière CFC de commerce modèle i (intégré)
 en école à plein temps
 
 Etat au
-er
-1 août 2011
+8 février 2012
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -30,7 +29,7 @@ vu le règlement d'apprentissage et d'examen de fin d'apprentissage pour la
 formation Employé de commerce, formation élargie, du 24 janvier 2003;
 vu les directives concernant l'organisation de la formation professionnelle
 initiale et de la procédure de qualification au sein des écoles de commerce,
-68200, du 26 n ovembre 2009;
+68200, du 26 novembre 2009;
 vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20052);
 vu le règlement d'application de la loi sur la formation professionnelle (RFP),
 du 16 août 20063);
@@ -349,7 +348,7 @@ b) branches certificat cantonal d'études commerciales:
 Conditions de
 promotion
 
-Art. 21 1Pour être promus, les élèves doivent satisfaire aux conditions
+Art. 218) 1Pour être promus, les élèves doivent satisfaire aux conditions
 cumulatives suivantes:
 a) partie pratique intégrée:
 – moyenne générale de 4.0 au moins;
@@ -364,9 +363,9 @@ c) branches certificat cantonal d'études commerciales:
 – moyenne générale de 4.0 au moins.
 2
 
-Les élèves ne doivent pas avoir au total plus de trois moyennes insuffisantes
-dans les branches CFC et du certificat cantonal d'études commerciales, dont
-au maximum deux insuffisances par domaine.
+Les élèves ne doivent pas avoir plus de trois moyennes de branche
+insuffisantes dans les branches de la partie scolaire et du certificat cantonal
+d'études commerciales, dont au maximum deux insuffisances par domaine.
 Promotion
 conditionnelle
 
@@ -384,10 +383,14 @@ décision
 
 Art. 23 Sur préavis du conseil de classe, la direction décide de la promotion
 ou de la non-promotion en se référant au présent règlement.
+8)
+
+Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
 
 5
 
 414.110.15
+
 Répétition d'une
 classe
 
@@ -488,13 +491,6 @@ note d'école
 français
 
 examen écrit et oral et
-note d'école
-
-- branche 6
-
-allemand ou italien
-
-examen écrit et oral et
 
 b) partie scolaire:
 
@@ -502,6 +498,13 @@ b) partie scolaire:
 
 414.110.15
 note d'école
+- branche 6
+
+allemand ou italien
+
+examen écrit et oral et
+note d'école
+
 - branche 7
 
 anglais
@@ -588,14 +591,14 @@ UF
 moyenne arrondie au dixième de
 l'évaluation de 2e et 3e année de
 formation
+7
 
+414.110.15
 - branche 3
 
 situations et cas pratiques note
 d'examen
-7
 
-414.110.15
 - branche 4
 
 situations professionnelles note
@@ -782,7 +785,7 @@ Recours
 Art. 39 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation de la culture et
 des sports, selon la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19798).
+du 27 juin 19799).
 
 Abrogation
 
@@ -790,10 +793,10 @@ Art. 40 Le présent règlement abroge:
 – le règlement des études, admission, promotion, examens, option diplôme
 de commerce (équivalent CFC) de l'Ecole du secteur tertiaire du Centre
 interrégional de formation des Montagnes neuchâteloises, du 16 janvier
-20069);
+200610);
 
-8)
 9)
+10)
 
 RSN 152.130
 FO 2006 N° 6
@@ -803,10 +806,10 @@ FO 2006 N° 6
 414.110.15
 – le règlement de la filière du diplôme de commerce, de la maturité
 professionnelle commerciale et de la classe de raccordement de l'Ecole
-supérieure de commerce du Lycée Jean-Piaget, du 2 juillet 201010).
+supérieure de commerce du Lycée Jean-Piaget, du 2 juillet 201011).
 Entrée en vigueur
 
-Art. 4111) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
+Art. 4112) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
 2
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
@@ -821,8 +824,8 @@ A la rentrée 2011-2012 sont admis les élèves de la section préprofessionnell
 qui ont réussi l'examen d'admission et sont promus en fin de 11e année avec
 un total de 15 points en français, mathématiques et allemand.
 
-10)
 11)
+12)
 
 10
 
