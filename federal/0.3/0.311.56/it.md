@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Convenzione del 31 ottobre 2003 delle Nazioni Unite contro la corruzione"
 lang: "it"
-version: "2009-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20091218/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20091218-it-pdf-a.pdf"
+version: "2012-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20120208/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20120208-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 20 marzo 20092
 Strumento di ratifica depositato dalla Svizzera il 24 settembre 2009
 Entrata in vigore per la Svizzera il 24 ottobre 2009
 
-(Stato 18 dicembre 2009)
+(Stato 8 febbraio 2012)
 
 Preambolo
 Gli Stati Parte alla presente Convenzione,
@@ -2556,7 +2556,7 @@ governi, hanno firmato la presente Convenzione.
 
 Conv. delle Nazioni Unite contro la corruzione
 
-Campo d’applicazione il 18 dicembre 20099
+Campo d’applicazione l'8 febbraio 20129
 Stati Parte
 
 Ratifica
@@ -2577,12 +2577,14 @@ Australia
 Austria
 Azerbaigian*
 Bahamas*
+Bahrein*
 Bangladesh*
 Belarus
 Belgio*
 Benin
 Bolivia
 Bosnia ed Erzegovina
+Botswana
 Brasile
 Brunei*
 Bulgaria
@@ -2598,13 +2600,8 @@ Hong Kong
 Macao
 Cipro
 Colombia*
-Comunità europea*
 Congo (Brazzaville)
-Corea (Sud)
-Costa Rica
-Croazia
-Cuba*
-Danimarcaa
+Congo (Kinshasa)
 
 25 agosto
 2008
@@ -2626,6 +2623,8 @@ Danimarcaa
 1° novembre 2005
 10 gennaio
 2008 A
+5 ottobre
+2010
 27 febbraio
 2007 A
 17 febbraio
@@ -2636,6 +2635,8 @@ Danimarcaa
 5 dicembre 2005
 26 ottobre
 2006
+27 giugno
+2011 A
 15 giugno
 2005
 2 dicembre 2008
@@ -2662,18 +2663,9 @@ Danimarcaa
 2009
 27 ottobre
 2006
-12 novembre 2008
 13 luglio
 2006 A
-27 marzo
-2008
-21 marzo
-2007
-24 aprile
-2005
-9 febbraio
-2007
-26 dicembre 2006
+23 settembre 2010 A
 
 24 settembre 2008
 24 giugno
@@ -2692,6 +2684,7 @@ Danimarcaa
 1° dicembre 2005
 9 febbraio
 2008
+4 novembre 2010
 29 marzo
 2007
 14 dicembre 2005
@@ -2701,6 +2694,8 @@ Danimarcaa
 4 gennaio
 2006
 25 novembre 2006
+27 luglio
+2011
 14 dicembre 2005
 1° gennaio 2009
 20 ottobre
@@ -2726,23 +2721,16 @@ Danimarcaa
 25 marzo
 2009
 26 novembre 2006
-12 dicembre 2008
 12 agosto
 2006
-26 aprile
-2008
-20 aprile
-2007
-14 dicembre 2005
-11 marzo
-2007
-25 gennaio
-2007
+23 ottobre
+2010
 
 9
 
+RU 2009 5513, 2010 87 e 2012 903.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 47
 
@@ -2757,10 +2745,18 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Cook, Isole
+Corea (Sud)
+Costa Rica
+Croazia
+Cuba*
+Danimarcaa
+Dominica
 Ecuador
 Egitto
 El Salvador*
 Emirati Arabi Uniti*
+Estonia
 Etiopia*
 Figi
 Filippine
@@ -2778,33 +2774,31 @@ Guinea-Bissau
 Guyana
 Haiti
 Honduras
+India*
 Indonesia*
 Iran*
 Iraq
+Irlanda
+Islanda
 Israele*
 Italia
 Kazakistan*
 Kenya
 Kirghizistan
 Kuwait*
-Laos
-Lesotho
-Lettonia
-Libano
-Liberia
-Libia
-Lituania
-Lussemburgo
-Macedonia
-Madagascar
-Malawi
-Maldive
-Malesia*
 
+17 ottobre
+27 marzo
+21 marzo
+24 aprile
+9 febbraio
+26 dicembre
+28 maggio
 15 settembre
 25 febbraio
 1° luglio
 22 febbraio
+12 aprile
 26 novembre
 14 maggio
 8 novembre
@@ -2822,37 +2816,35 @@ Malesia*
 16 aprile
 14 settembre
 23 maggio
+9 maggio
 19 settembre
 20 maggio
 17 marzo
+9 novembre
+1° marzo
 4 febbraio
 5 ottobre
 18 giugno
 9 dicembre
 16 settembre
 16 febbraio
-25 settembre
-16 settembre
-4 gennaio
-22 aprile
-16 settembre
-7 giugno
-21 dicembre
-6 novembre
-13 aprile
-22 settembre
-4 dicembre
-22 marzo
-24 settembre
 
 48
 
 Entrata in vigore
 
+2011
+2008
+2007
+2005
+2007
+2006
+2010 A
 2005
 2005
 2004
 2006
+2010 A
 2007
 2008 A
 2006
@@ -2870,33 +2862,31 @@ Entrata in vigore
 2008 A
 2009
 2005
+2011
 2006
 2009
 2008 A
+2011
+2011 A
 2009
 2009
 2008 A
 2003
 2005
 2007
-2009
-2005
-2006
-2009 A
-2005 A
-2005
-2006
-2007
-2007
-2004
-2007
-2007 A
-2008
 
+16 novembre
+26 aprile
+20 aprile
+14 dicembre
+11 marzo
+25 gennaio
+27 giugno
 14 dicembre
 14 dicembre
 14 dicembre
 24 marzo
+12 maggio
 26 dicembre
 13 giugno
 8 dicembre
@@ -2914,33 +2904,31 @@ Entrata in vigore
 16 maggio
 14 ottobre
 14 dicembre
+8 giugno
 19 ottobre
 20 maggio
 16 aprile
+9 dicembre
+31 marzo
 6 marzo
 4 novembre
 17 luglio
 14 dicembre
 14 dicembre
 18 marzo
-25 ottobre
-15 dicembre
-3 febbraio
-22 maggio
-16 ottobre
-14 dicembre
-20 gennaio
-6 dicembre
-13 maggio
-14 dicembre
-3 gennaio
-21 aprile
-24 ottobre
 
+2011
+2008
+2007
+2005
+2007
+2007
+2010
 2005
 2005
 2005
 2006
+2010
 2007
 2008
 2006
@@ -2958,28 +2946,18 @@ Entrata in vigore
 2008
 2009
 2005
+2011
 2006
 2009
 2008
+2011
+2011
 2009
 2009
 2008
 2005
 2005
 2007
-2009
-2005
-2006
-2009
-2005
-2005
-2007
-2007
-2007
-2005
-2008
-2007
-2008
 
 0.311.56
 
@@ -2992,9 +2970,26 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Entrata in vigore
+
+Laos
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
+Malawi
+Maldive
+Malesia*
 Mali
 Malta*
 Marocco
+Marshall, Isole
 Mauritania
 Maurizio
 Messico
@@ -3003,11 +2998,14 @@ Mongolia
 Montenegro
 Mozambico*
 Namibia
+Nepal*
 Nicaragua
 Niger
 Nigeria
 Norvegia
 Paesi Bassi** b
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Pakistan*
 Palau
 Panama*
@@ -3015,30 +3013,25 @@ Papuasia-Nuova Guinea
 Paraguay*
 Perù
 Polonia
-Portogallo
-Qatar*
-Regno Unito
-Guernesey
-Isole vergini britanniche
-Jersey
-Man, Isola di
-Repubblica Centrafricana
-Repubblica Dominicana
-Romania
-Ruanda
-Russia*
-Sao Tomé e Principe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore*
-Slovacchia
-Slovenia
 
+25 settembre
+16 settembre
+4 gennaio
+22 aprile
+16 settembre
+7 giugno
+8 luglio
+21 dicembre
+6 novembre
+13 aprile
+22 settembre
+4 dicembre
+22 marzo
+24 settembre
 18 aprile
 11 aprile
 9 maggio
+17 novembre
 25 ottobre
 15 dicembre
 20 luglio
@@ -3047,44 +3040,31 @@ Slovenia
 23 ottobre
 9 aprile
 3 agosto
+29 marzo
 15 febbraio
 11 agosto
 14 dicembre
 29 giugno
 31 ottobre
-31 agosto
-24 marzo
-23 settembre
-16 luglio
-1° giugno
-16 novembre
-15 settembre
-28 settembre
-30 gennaio
-9 febbraio
-9 novembre
-12 ottobre
-9 novembre
-9 novembre
-6 ottobre
-26 ottobre
-2 novembre
-4 ottobre
-9 maggio
-12 aprile
-16 marzo
-16 novembre
-20 dicembre
-30 settembre
-6 novembre
-1° giugno
-1° aprile
 
-Entrata in vigore
-
+2009
+2005
+2006
+2009 A
+2005 A
+2005
+2010
+2006
+2007
+2007
+2004
+2007
+2007 A
+2008
 2008
 2008
 2007
+2011 A
 2006 A
 2004
 2004
@@ -3093,42 +3073,31 @@ Entrata in vigore
 2006 S
 2008
 2004
+2011
 2006
 2008 A
 2004
 2006
 2006
-2007
-2009 A
-2005
-2007
-2005
-2004
-2006
-2007
-2007
-2006
-2009
-2006
-2009
-2009
-2006
-2006
-2004
-2006
-2006
-2006
-2006
-2005
-2005
-2004
-2009
-2006
-2008 A
 
+25 ottobre
+15 dicembre
+3 febbraio
+22 maggio
+16 ottobre
+14 dicembre
+7 agosto
+20 gennaio
+6 dicembre
+13 maggio
+14 dicembre
+3 gennaio
+21 aprile
+24 ottobre
 18 maggio
 11 maggio
 8 giugno
+17 dicembre
 24 novembre
 14 dicembre
 14 dicembre
@@ -3137,11 +3106,65 @@ Entrata in vigore
 3 giugno
 9 maggio
 14 dicembre
+28 aprile
 17 marzo
 10 settembre
 14 dicembre
 29 luglio
 30 novembre
+
+2009
+2005
+2006
+2009
+2005
+2005
+2010
+2007
+2007
+2007
+2005
+2008
+2007
+2008
+2008
+2008
+2007
+2011
+2006
+2005
+2005
+2007
+2006
+2006
+2008
+2005
+2011
+2006
+2008
+2005
+2006
+2006
+
+10 ottobre
+31 agosto
+24 marzo
+23 settembre
+16 luglio
+1° giugno
+16 novembre
+15 settembre
+
+2010
+2007
+2009 A
+2005
+2007
+2005
+2004
+2006
+
+10 ottobre
 30 settembre
 23 aprile
 14 dicembre
@@ -3149,43 +3172,8 @@ Entrata in vigore
 14 dicembre
 14 dicembre
 15 ottobre
-28 ottobre
-1° marzo
-11 marzo
-9 novembre
-12 ottobre
-9 novembre
-9 novembre
-5 novembre
-25 novembre
-14 dicembre
-3 novembre
-8 giugno
-12 maggio
-15 aprile
-16 dicembre
-19 gennaio
-14 dicembre
-6 dicembre
-1° luglio
-1° maggio
 
-2008
-2008
-2007
-2006
-2005
-2005
-2007
-2006
-2006
-2008
-2005
-2006
-2008
-2005
-2006
-2006
+2010
 2007
 2009
 2005
@@ -3193,26 +3181,6 @@ Entrata in vigore
 2005
 2005
 2006
-2007
-2007
-2006
-2009
-2006
-2009
-2009
-2006
-2006
-2005
-2006
-2006
-2006
-2006
-2005
-2006
-2005
-2009
-2006
-2008
 
 49
 
@@ -3227,6 +3195,27 @@ Adesione (A)
 Dichiarazione
 di successione (S)
 
+Portogallo
+Qatar*
+Regno Unito**
+Guernesey
+Isole vergini britanniche
+Jersey
+Man, Isola di
+Repubblica Centrafricana
+Repubblica Dominicana
+Romania
+Ruanda
+Russia*
+Santa Lucia
+Sao Tomé e Principe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore*
+Slovacchia
+Slovenia
 Spagna*
 Sri Lanka
 Stati Uniti*
@@ -3235,6 +3224,7 @@ Svezia
 Svizzera
 Tagikistan
 Tanzania
+Thailandia*
 Timor Est
 Togo
 Trinidad e Tobago
@@ -3244,14 +3234,30 @@ Turkmenistan
 Ucraina
 Uganda
 Ungheria
+Unione europea*
 Uruguay
-Uzbekistan*
-Venezuela*
-Vietnam*
-Yemen*
-Zambia
-Zimbabwe
 
+28 settembre
+30 gennaio
+9 febbraio
+9 novembre
+12 ottobre
+9 novembre
+9 novembre
+6 ottobre
+26 ottobre
+2 novembre
+4 ottobre
+9 maggio
+18 novembre
+12 aprile
+16 marzo
+16 novembre
+20 dicembre
+30 settembre
+6 novembre
+1° giugno
+1° aprile
 19 giugno
 31 marzo
 30 ottobre
@@ -3260,6 +3266,7 @@ Zimbabwe
 24 settembre
 25 settembre
 25 maggio
+1° marzo
 27 marzo
 6 luglio
 31 maggio
@@ -3269,8 +3276,160 @@ Zimbabwe
 2 dicembre
 9 settembre
 19 aprile
+12 novembre
 10 gennaio
+
+50
+
+Entrata in vigore
+
+2007
+2007
+2006
+2009
+2006
+2009
+2009
+2006
+2006
+2004
+2006
+2006
+2011 A
+2006
+2006
+2005
+2005
+2004
+2009
+2006
+2008 A
+2006
+2004
+2006
+2004
+2007
+2009
+2006 A
+2005
+2011
+2009
+2005
+2006
+2008
+2006
+2005 A
+2009
+2004
+2005
+2008
+2007
+
+28 ottobre
+1° marzo
+11 marzo
+9 novembre
+12 ottobre
+9 novembre
+9 novembre
+5 novembre
+25 novembre
+14 dicembre
+3 novembre
+8 giugno
+18 dicembre
+12 maggio
+15 aprile
+16 dicembre
+19 gennaio
+14 dicembre
+6 dicembre
+1° luglio
+1° maggio
+19 luglio
+14 dicembre
+30 novembre
+14 dicembre
+25 ottobre
+24 ottobre
+25 ottobre
+14 dicembre
+31 marzo
+26 aprile
+14 dicembre
+30 giugno
+23 ottobre
+9 dicembre
+14 dicembre
+1° gennaio
+14 dicembre
+14 dicembre
+12 dicembre
+9 febbraio
+
+2007
+2007
+2006
+2009
+2006
+2009
+2009
+2006
+2006
+2005
+2006
+2006
+2011
+2006
+2006
+2005
+2006
+2005
+2009
+2006
+2008
+2006
+2005
+2006
+2005
+2007
+2009
+2006
+2005
+2011
+2009
+2005
+2006
+2008
+2006
+2005
+2010
+2005
+2005
+2008
+2007
+
+0.311.56
+
+Conv. delle Nazioni Unite contro la corruzione
+
+Stati Parte
+
+Ratifica
+Adesione (A)
+Dichiarazione
+di successione (S)
+
+Uzbekistan*
+Vanuatu
+Venezuela*
+Vietnam*
+Yemen*
+Zambia
+Zimbabwe
+
 29 luglio
+12 luglio
 2 febbraio
 19 agosto
 7 novembre
@@ -3285,90 +3444,39 @@ b
 
 Entrata in vigore
 
-2006
-2004
-2006
-2004
-2007
-2009
-2006 A
-2005
-2009
-2005
-2006
-2008
-2006
-2005 A
-2009
-2004
-2005
-2007
 2008 A
+2011 A
 2009
 2009
 2005
 2007
 2007
 
-19 luglio
-14 dicembre
-30 novembre
-14 dicembre
-25 ottobre
-24 ottobre
-25 ottobre
-14 dicembre
-26 aprile
-14 dicembre
-30 giugno
-23 ottobre
-9 dicembre
-14 dicembre
-1° gennaio
-14 dicembre
-14 dicembre
-9 febbraio
 28 agosto
+11 agosto
 4 marzo
 18 settembre
 14 dicembre
 6 gennaio
 7 aprile
 
-2006
-2005
-2006
-2005
-2007
-2009
-2006
-2005
-2009
-2005
-2006
 2008
-2006
-2005
-2010
-2005
-2005
-2007
-2008
+2011
 2009
 2009
 2005
 2008
 2007
 
-Riserve e dichiarazioni (gli * del campo d’applicazione di cui sopra non comprendono le
-dichiarazioni degli Stati Parte concernenti l’art. 6 par. 3, l’art. 44 par. 6 lett. a e l’art. 46
-par. 13 e 14).
+Riserve e dichiarazioni
+(gli * del campo d’applicazione di cui sopra non comprendono le dichiarazioni degli Stati
+Parte concernenti l’art. 6 par. 3, l’art. 44 par. 6 lett. a e l’art. 46 par. 13 e 14).
 Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, eccetto quelle della Svizzera, non sono pubblicate
-nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali,
+3003 Berna.
 La Conv. non si applica alle Isole Faroe né alla Groenlandia.
 Per il Regno in Europa.
 
@@ -3377,12 +3485,6 @@ L’autorità centrale designata dalla Svizzera per ricevere le domande di assis
 giudiziaria, in applicazione dell’articolo 46 paragrafo 13 della presente Convenzione, è l’Ufficio federale di giustizia, CH-3003 Berna.
 In applicazione dell’articolo 46 paragrafo 14 della presente Convenzione, le
 domande di assistenza giudiziaria e i documenti allegati devono essere inoltrati alla
-50
-
-Conv. delle Nazioni Unite contro la corruzione
-
-0.311.56
-
 Svizzera contemporaneamente alla loro traduzione certificata conforme in francese,
 tedesco o italiano, se non sono stati allestiti in una di queste lingue.
 

@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Übereinkommen vom 31. Oktober 2003 der Vereinten Nationen gegen Korruption"
 lang: "de"
-version: "2009-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20091218/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20091218-de-pdf-a.pdf"
+version: "2012-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20120208/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20120208-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009
 In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 18. Dezember 2009)
+(Stand am 8. Februar 2012)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -2594,7 +2594,7 @@ Deutschland, Österreich: Verwahrer
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 18. Dezember 200935
+Geltungsbereich am 8. Februar 201235
 Vertragsstaaten
 
 Ratifikation
@@ -2615,12 +2615,14 @@ Aserbaidschan*
 Äthiopien*
 Australien
 Bahamas*
+Bahrain*
 Bangladesch*
 Belarus
 Belgien*
 Benin
 Bolivien
 Bosnien und Herzegowina
+Botsuana
 Brasilien
 Brunei*
 Bulgarien
@@ -2630,16 +2632,16 @@ Chile
 China*
 Hongkong
 Macau
+Cook-Inseln
 Costa Rica
 Dänemarka
+Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador*
-Europäische Gemeinschaft*
-Fidschi
-Finnland
-Frankreich
+Estland
+Europäische Union*
 
 25. August
 2008
@@ -2662,6 +2664,8 @@ Frankreich
 7. Dezember 2005
 10. Januar
 2008 B
+5. Oktober
+2010
 27. Februar
 2007 B
 17. Februar
@@ -2672,6 +2676,8 @@ Frankreich
 5. Dezember 2005
 26. Oktober
 2006
+27. Juni
+2011 B
 15. Juni
 2005
 2. Dezember 2008
@@ -2687,9 +2693,13 @@ Frankreich
 2006
 13. Januar
 2006
+17. Oktober
+2011
 21. März
 2007
 26. Dezember 2006
+28. Mai
+2010 B
 26. Oktober
 2006
 20. April
@@ -2697,13 +2707,9 @@ Frankreich
 15. September 2005
 1. Juli
 2004
+12. April
+2010 B
 12. November 2008
-14. Mai
-2008 B
-20. Juni
-2006
-11. Juli
-2005
 
 24. September 2008
 14. Dezember 2005
@@ -2722,6 +2728,7 @@ Frankreich
 2006
 9. Februar
 2008
+4. November 2010
 29. März
 2007
 14. Dezember 2005
@@ -2731,6 +2738,8 @@ Frankreich
 4. Januar
 2006
 25. November 2006
+27. Juli
+2011
 14. Dezember 2005
 1. Januar
 2009
@@ -2747,27 +2756,27 @@ Frankreich
 2006
 12. Februar
 2006
+16. November 2011
 20. April
 2007
 25. Januar
 2007
+27. Juni
+2010
 25. November 2006
 14. Dezember 2005
 14. Dezember 2005
 14. Dezember 2005
+12. Mai
+2010
 12. Dezember 2008
-13. Juni
-2008
-20. Juli
-2006
-14. Dezember 2005
 
 35
 
 52
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 5517, 2010 87 und 2012 903. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.311.56
 
@@ -2781,8 +2790,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Fidschi
+Finnland
+Frankreich
 Gabun
-Georgien
+Georgien*
 Ghana
 Griechenland*
 Guatemala
@@ -2790,9 +2802,12 @@ Guinea-Bissau
 Guyana
 Haiti
 Honduras
+Indien*
 Indonesien*
 Irak
 Iran*
+Irland
+Island
 Israel*
 Italien
 Jamaika
@@ -2808,6 +2823,7 @@ Kenia
 Kirgisistan
 Kolumbien*
 Kongo (Brazzaville)
+Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
 Kuba*
@@ -2817,12 +2833,13 @@ Lesotho
 Lettland
 Libanon
 Liberia
-Libyen
-Litauen
-Luxemburg
-Madagaskar
-Malawi
 
+14. Mai
+2008 B
+20. Juni
+2006
+11. Juli
+2005
 1. Oktober
 2007
 4. November 2008 B
@@ -2836,11 +2853,16 @@ Malawi
 14. September 2009
 23. Mai
 2005
+9. Mai
+2011
 19. September 2006
 17. März
 2008 B
 20. Mai
 2009
+9. November 2011
+1. März
+2011 B
 4. Februar
 2009
 5. Oktober
@@ -2867,6 +2889,7 @@ Malawi
 2006
 13. Juli
 2006 B
+23. September 2010 B
 27. März
 2008
 24. April
@@ -2882,13 +2905,12 @@ Malawi
 22. April
 2009 B
 16. September 2005 B
-7. Juni
-2005
-21. Dezember 2006
-6. November 2007
-22. September 2004
-4. Dezember 2007
 
+13. Juni
+2008
+20. Juli
+2006
+14. Dezember 2005
 31. Oktober
 2007
 4. Dezember 2008
@@ -2904,12 +2926,17 @@ Malawi
 14. Oktober
 2009
 14. Dezember 2005
+8. Juni
+2011
 19. Oktober
 2006
 16. April
 2008
 20. Mai
 2009
+9. Dezember 2011
+31. März
+2011
 6. März
 2009
 4. November 2009
@@ -2933,6 +2960,8 @@ Malawi
 26. November 2006
 12. August
 2006
+23. Oktober
+2010
 26. April
 2008
 14. Dezember 2005
@@ -2949,13 +2978,6 @@ Malawi
 2009
 16. Oktober
 2005
-14. Dezember 2005
-20. Januar
-2007
-6. Dezember 2007
-14. Dezember 2005
-3. Januar
-2008
 
 53
 
@@ -2971,11 +2993,18 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Libyen
+Liechtenstein
+Litauen
+Luxemburg
+Madagaskar
+Malawi
 Malaysia*
 Malediven
 Mali
 Malta*
 Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mazedonien
@@ -2983,10 +3012,13 @@ Mexiko
 Moldau*
 Mongolei
 Montenegro
-Mosambik
+Mosambik*
 Namibia
+Nepal*
 Nicaragua
 Niederlande** b
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Niger
 Nigeria
 Norwegen
@@ -3003,16 +3035,15 @@ Portugal
 Ruanda
 Rumänien
 Russland*
-Sambia
-São Tomé und Príncipe
-Schweden
-Schweiz
-Senegal
-Serbien
-Seychellen
-Sierra Leone
-Simbabwe
 
+7. Juni
+2005
+8. Juli
+2010
+21. Dezember 2006
+6. November 2007
+22. September 2004
+4. Dezember 2007
 24. September 2008
 22. März
 2007 B
@@ -3022,6 +3053,7 @@ Simbabwe
 2008
 9. Mai
 2007
+17. November 2011 B
 25. Oktober
 2006 B
 15. Dezember 2004
@@ -3039,10 +3071,55 @@ Simbabwe
 2008
 3. August
 2004
+29. März
+2011
 15. Februar
 2006
 31. Oktober
 2006
+
+14. Dezember 2005
+7. August
+2010
+20. Januar
+2007
+6. Dezember 2007
+14. Dezember 2005
+3. Januar
+2008
+24. Oktober
+2008
+21. April
+2007
+18. Mai
+2008
+11. Mai
+2008
+8. Juni
+2007
+17. Dezember 2011
+24. November 2006
+14. Dezember 2005
+13. Mai
+2007
+14. Dezember 2005
+31. Oktober
+2007
+10. Februar
+2006
+3. Juni
+2006
+9. Mai
+2008
+14. Dezember 2005
+28. April
+2011
+17. März
+2006
+30. November 2006
+
+10. Oktober
+2010
 11. August
 2008 B
 14. Dezember 2004
@@ -3068,46 +3145,9 @@ Simbabwe
 2. November 2004
 9. Mai
 2006
-7. Dezember 2007
-12. April
-2006
-25. September 2007
-24. September 2009
-16. November 2005
-20. Dezember 2005
-16. März
-2006
-30. September 2004
-8. März
-2007
 
-24. Oktober
-2008
-21. April
-2007
-18. Mai
-2008
-11. Mai
-2008
-8. Juni
-2007
-24. November 2006
-14. Dezember 2005
-13. Mai
-2007
-14. Dezember 2005
-31. Oktober
-2007
-10. Februar
-2006
-3. Juni
-2006
-9. Mai
-2008
-14. Dezember 2005
-17. März
-2006
-30. November 2006
+10. Oktober
+2010
 10. September 2008
 14. Dezember 2005
 29. Juli
@@ -3131,22 +3171,6 @@ Simbabwe
 14. Dezember 2005
 8. Juni
 2006
-6. Januar
-2008
-12. Mai
-2006
-25. Oktober
-2007
-24. Oktober
-2009
-16. Dezember 2005
-19. Januar
-2006
-15. April
-2006
-14. Dezember 2005
-7. April
-2007
 
 54
 
@@ -3162,14 +3186,25 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sambia
+São Tomé und Príncipe
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
 Singapur*
 Slowakei
 Slowenien
 Spanien*
 Sri Lanka
+St. Lucia
 Südafrika*
 Tadschikistan
 Tansania
+Thailand*
 Timor-Leste
 Togo
 Trinidad und Tobago
@@ -3181,18 +3216,29 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan*
+Vanuatu
 Venezuela*
 Vereinigte Arabische Emirate*
 Vereinigte Staaten*
-Vereinigtes Königreich
+Vereinigtes Königreich**
 Britische Jungferninseln
 Guernsey
 Insel Man
 Jersey
 Vietnam*
-Zentralafrikanische Republik
-Zypern
 
+7. Dezember 2007
+12. April
+2006
+25. September 2007
+24. September 2009
+16. November 2005
+20. Dezember 2005
+16. März
+2006
+30. September 2004
+8. März
+2007
 6. November 2009
 1. Juni
 2006
@@ -3202,10 +3248,13 @@ Zypern
 2006
 31. März
 2004
+18. November 2011 B
 22. November 2004
 25. September 2006 B
 25. Mai
 2005
+1. März
+2011
 27. März
 2009
 6. Juli
@@ -3224,6 +3273,8 @@ Zypern
 2007
 29. Juli
 2008 B
+12. Juli
+2011 B
 2. Februar
 2009
 22. Februar
@@ -3239,11 +3290,23 @@ Zypern
 9. November 2009
 19. August
 2009
-6. Oktober
-2006
-23. Februar
-2009
 
+6. Januar
+2008
+12. Mai
+2006
+25. Oktober
+2007
+24. Oktober
+2009
+16. Dezember 2005
+19. Januar
+2006
+15. April
+2006
+14. Dezember 2005
+7. April
+2007
 6. Dezember 2009
 1. Juli
 2006
@@ -3252,10 +3315,13 @@ Zypern
 19. Juli
 2006
 14. Dezember 2005
+18. Dezember 2011
 14. Dezember 2005
 25. Oktober
 2006
 14. Dezember 2005
+31. März
+2011
 26. April
 2009
 14. Dezember 2005
@@ -3273,6 +3339,8 @@ Zypern
 2007
 28. August
 2008
+11. August
+2011
 4. März
 2009
 24. März
@@ -3286,9 +3354,24 @@ Zypern
 9. November 2009
 9. November 2009
 18. September 2009
-5. November 2006
-25. März
-2009
+
+55
+
+0.311.56
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zentralafrikanische Republik
+Zypern
+
+6. Oktober
+23. Februar
 
 *
 **
@@ -3296,22 +3379,24 @@ Zypern
 a
 b
 
-Vorbehalte und Erklärungen (die Erklärungen der Vertragsstaaten gemäss Art. 6 Abs. 3,
-44 Abs. 6 Bst. a und 46 Abs. 13 und 14, sind im oben erwähnten Geltungsbereich nicht
-mit * aufgeführt).
+Inkrafttreten
+
+2006
+2009
+
+5. November 2006
+25. März
+2009
+
+Vorbehalte und Erklärungen
+(Die Erklärungen der Vertragsstaaten gemäss Art. 6 Abs. 3, 44 Abs. 6 Bst. a und 46
+Abs. 13 und 14, sind im oben erwähnten Geltungsbereich nicht mit * aufgeführt).
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die Originaltexte können unter: http://treaties.un.org
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern
-bezogen werden.
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Die Konvention gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
-
-55
-
-0.311.56
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
 
 Erklärungen der Schweiz
 Die Schweiz bestimmt folgende zentrale Behörde zur Entgegennahme der Rechtshilfeersuchen gemäss Artikel 46 Absatz 13 dieses Übereinkommens: Bundesamt für
