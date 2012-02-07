@@ -4,8 +4,8 @@ sr: "0.311.56"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/666"
 title: "Convention des Nations Unies du 31 octobre 2003 contre la corruption"
 lang: "fr"
-version: "2009-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20091218/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20091218-fr-pdf-a.pdf"
+version: "2012-02-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/666/20120208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-666-20120208-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 20 mars 20091
 Instrument de ratification déposé par la Suisse le 24 septembre 2009
 Entrée en vigueur pour la Suisse le 24 octobre 2009
 
-(Etat le 18 décembre 2009)
+(Etat le 8 février 2012)
 
 Préambule
 Les Etats Parties à la présente Convention,
@@ -2559,7 +2559,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Conv. des Nations Unies contre la corruption
 
-Champ d’application le 18 décembre 20098
+Champ d’application le 8 février 20128
 Etats parties
 
 Ratification
@@ -2579,12 +2579,14 @@ Australie
 Autriche
 Azerbaïdjan*
 Bahamas*
+Bahreïn*
 Bangladesh*
 Bélarus
 Belgique*
 Bénin
 Bolivie
 Bosnie et Herzégovine
+Botswana
 Brésil
 Brunéi*
 Bulgarie
@@ -2600,11 +2602,9 @@ Hong Kong
 Macao
 Chypre
 Colombie*
-Communauté européenne*
 Congo (Brazzaville)
+Congo (Kinshasa)
 Corée (Sud)
-Costa Rica
-Croatie
 
 25 août
 22 novembre
@@ -2618,12 +2618,14 @@ Croatie
 11 janvier
 1er novembre
 10 janvier
+5 octobre
 27 février
 17 février
 25 septembre
 14 octobre
 5 décembre
 26 octobre
+27 juin
 15 juin
 2 décembre
 20 septembre
@@ -2639,11 +2641,9 @@ Croatie
 13 janvier
 23 février
 27 octobre
-12 novembre
 13 juillet
+23 septembre
 27 mars
-21 mars
-24 avril
 
 8
 
@@ -2661,12 +2661,14 @@ Entrée en vigueur
 2006
 2005
 2008 A
+2010
 2007 A
 2005
 2008
 2004
 2005
 2006
+2011 A
 2005
 2008
 2006
@@ -2682,11 +2684,9 @@ Entrée en vigueur
 2006
 2009
 2006
-2008
 2006 A
+2010 A
 2008
-2007
-2005
 
 24 septembre
 14 décembre
@@ -2700,12 +2700,14 @@ Entrée en vigueur
 10 février
 1er décembre
 9 février
+4 novembre
 29 mars
 14 décembre
 25 octobre
 14 décembre
 4 janvier
 25 novembre
+27 juillet
 14 décembre
 1er janvier
 20 octobre
@@ -2721,11 +2723,9 @@ Entrée en vigueur
 12 février
 25 mars
 26 novembre
-12 décembre
 12 août
+23 octobre
 26 avril
-20 avril
-14 décembre
 
 2008
 2005
@@ -2739,12 +2739,14 @@ Entrée en vigueur
 2006
 2005
 2008
+2010
 2007
 2005
 2008
 2005
 2006
 2006
+2011
 2005
 2009
 2006
@@ -2760,14 +2762,13 @@ Entrée en vigueur
 2006
 2009
 2006
-2008
 2006
+2010
 2008
-2007
-2005
 
+RO 2009 5513, 2010 87 et 2012 903.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 47
 
@@ -2782,14 +2783,18 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Costa Rica
+Croatie
 Cuba*
 Danemarka
 Djibouti
+Dominique
 Egypte
 El Salvador*
 Emirats arabes unis*
 Equateur
 Espagne*
+Estonie
 Etats-Unis*
 Ethiopie*
 Fidji
@@ -2805,9 +2810,14 @@ Guyana
 Haïti
 Honduras
 Hongrie
+Iles Cook
+Iles Marshall
+Inde*
 Indonésie*
 Iran*
 Iraq
+Irlande
+Islande
 Israël*
 Italie
 Jamaïque
@@ -2816,24 +2826,19 @@ Kazakhstan*
 Kenya
 Kirghizistan
 Koweït*
-Laos*
-Lesotho
-Lettonie
-Liban
-Libéria
-Libye
-Lituanie
-Luxembourg
-Macédoine
 
+21 mars
+24 avril
 9 février
 26 décembre
 20 avril
+28 mai
 25 février
 1er juillet
 22 février
 15 septembre
 19 juin
+12 avril
 30 octobre
 26 novembre
 14 mai
@@ -2849,9 +2854,14 @@ Macédoine
 14 septembre
 23 mai
 19 avril
+17 octobre
+17 novembre
+9 mai
 19 septembre
 20 mai
 17 mars
+9 novembre
+1er mars
 4 février
 5 octobre
 5 mars
@@ -2860,28 +2870,23 @@ Macédoine
 9 décembre
 16 septembre
 16 février
-25 septembre
-16 septembre
-4 janvier
-22 avril
-16 septembre
-7 juin
-21 décembre
-6 novembre
-13 avril
 
 48
 
 Entrée en vigueur
 
 2007
+2005
+2007
 2006
 2005
+2010 A
 2005
 2004
 2006
 2005
 2006
+2010 A
 2006
 2007
 2008 A
@@ -2897,9 +2902,14 @@ Entrée en vigueur
 2009
 2005
 2005
+2011
+2011 A
+2011
 2006
 2009
 2008 A
+2011
+2011 A
 2009
 2009
 2008
@@ -2908,24 +2918,19 @@ Entrée en vigueur
 2003
 2005
 2007
-2009
-2005
-2006
-2009 A
-2005 A
-2005
-2006
-2007
-2007
 
+20 avril
+14 décembre
 11 mars
 25 janvier
 14 décembre
+27 juin
 14 décembre
 14 décembre
 24 mars
 14 décembre
 19 juillet
+12 mai
 30 novembre
 26 décembre
 13 juin
@@ -2941,9 +2946,14 @@ Entrée en vigueur
 14 octobre
 14 décembre
 14 décembre
+16 novembre
+17 décembre
+8 juin
 19 octobre
 20 mai
 16 avril
+9 décembre
+31 mars
 6 mars
 4 novembre
 4 avril
@@ -2952,58 +2962,49 @@ Entrée en vigueur
 14 décembre
 14 décembre
 18 mars
-25 octobre
-15 décembre
-3 février
-22 mai
-16 octobre
-14 décembre
-20 janvier
-6 décembre
-13 mai
 
 2007
-2007
-2005
-2005
-2005
-2006
-2005
-2006
-2006
-2007
-2008
-2006
 2005
 2007
-2008
+2007
+2005
+2010
+2005
+2005
+2006
+2005
+2006
+2010
+2006
 2007
 2008
 2006
+2005
 2007
 2008
-2009
-2005
-2005
+2007
+2008
 2006
-2009
+2007
 2008
 2009
-2009
-2008
-2005
-2008
 2005
 2005
-2007
-2009
-2005
+2011
+2011
+2011
 2006
 2009
+2008
+2011
+2011
+2009
+2009
+2008
+2005
+2008
 2005
 2005
-2007
-2007
 2007
 
 0.311.56
@@ -3017,6 +3018,18 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Entrée en vigueur
+
+Laos*
+Lesotho
+Lettonie
+Liban
+Libéria
+Libye
+Liechtenstein
+Lituanie
+Luxembourg
+Macédoine
 Madagascar
 Malaisie*
 Malawi
@@ -3032,6 +3045,7 @@ Mongolie
 Monténégro
 Mozambique*
 Namibie
+Népal*
 Nicaragua
 Niger
 Nigéria
@@ -3044,23 +3058,22 @@ Panama*
 Papouasie-Nouvelle-Guinée
 Paraguay*
 Pays-Bas** b
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou
 Philippines
 Pologne
-Portugal
-Qatar*
-République centrafricaine
-République dominicaine
-Roumanie
-Royaume-Uni
-Guernesey
-Ile de Man
-Iles Vierges britanniques
-Jersey
-Russie*
-Rwanda
-Sao Tomé-et-Principe
 
+25 septembre
+16 septembre
+4 janvier
+22 avril
+16 septembre
+7 juin
+8 juillet
+21 décembre
+6 novembre
+13 avril
 22 septembre
 24 septembre
 4 décembre
@@ -3076,6 +3089,7 @@ Sao Tomé-et-Principe
 23 octobre
 9 avril
 3 août
+29 mars
 15 février
 11 août
 14 décembre
@@ -3088,25 +3102,17 @@ Sao Tomé-et-Principe
 16 juillet
 1er juin
 31 octobre
-16 novembre
-8 novembre
-15 septembre
-28 septembre
-30 janvier
-6 octobre
-26 octobre
-2 novembre
-9 février
-9 novembre
-9 novembre
-12 octobre
-9 novembre
-9 mai
-4 octobre
-12 avril
 
-Entrée en vigueur
-
+2009
+2005
+2006
+2009 A
+2005 A
+2005
+2010
+2006
+2007
+2007
 2004
 2008
 2007
@@ -3122,6 +3128,7 @@ Entrée en vigueur
 2006 S
 2008
 2004
+2011
 2006
 2008 A
 2004
@@ -3134,23 +3141,17 @@ Entrée en vigueur
 2007
 2005
 2006
-2004
-2006
-2006
-2007
-2007
-2006
-2006
-2004
-2006
-2009
-2009
-2006
-2009
-2006
-2006
-2006
 
+25 octobre
+15 décembre
+3 février
+22 mai
+16 octobre
+14 décembre
+7 août
+20 janvier
+6 décembre
+13 mai
 14 décembre
 24 octobre
 3 janvier
@@ -3166,6 +3167,7 @@ Entrée en vigueur
 3 juin
 9 mai
 14 décembre
+28 avril
 17 mars
 10 septembre
 14 décembre
@@ -3178,64 +3180,63 @@ Entrée en vigueur
 15 août
 14 décembre
 30 novembre
+
+2009
+2005
+2006
+2009
+2005
+2005
+2010
+2007
+2007
+2007
+2005
+2008
+2008
+2007
+2008
+2008
+2007
+2005
+2006
+2005
+2007
+2006
+2006
+2008
+2005
+2011
+2006
+2008
+2005
+2006
+2005
+2008
+2007
+2009
+2005
+2007
+2005
+2006
+
+10 octobre
+16 novembre
+8 novembre
+15 septembre
+
+2010
+2004
+2006
+2006
+
+10 octobre
 14 décembre
 8 décembre
 15 octobre
-28 octobre
-1er mars
-5 novembre
-25 novembre
-14 décembre
-11 mars
-9 novembre
-9 novembre
-12 octobre
-9 novembre
-8 juin
-3 novembre
-12 mai
 
+2010
 2005
-2008
-2008
-2007
-2008
-2008
-2007
-2005
-2006
-2005
-2007
-2006
-2006
-2008
-2005
-2006
-2008
-2005
-2006
-2005
-2008
-2007
-2009
-2005
-2007
-2005
-2006
-2005
-2006
-2006
-2007
-2007
-2006
-2006
-2005
-2006
-2009
-2009
-2006
-2009
-2006
 2006
 2006
 
@@ -3252,6 +3253,20 @@ Adhésion (A)
 Déclaration
 de succession (S)
 
+Portugal
+Qatar*
+République centrafricaine
+République dominicaine
+Roumanie
+Royaume-Uni**
+Guernesey
+Ile de Man
+Iles Vierges britanniques
+Jersey
+Russie*
+Rwanda
+Sainte-Lucie
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
@@ -3264,6 +3279,7 @@ Suède
 Suisse
 Tadjikistan
 Tanzanie
+Thaïlande*
 Timor-Leste
 Togo
 Trinité-et-Tobago
@@ -3271,13 +3287,29 @@ Tunisie*
 Turkménistan
 Turquie
 Ukraine
+Union européenne*
 Uruguay
+Vanuatu
 Venezuela*
 Vietnam*
 Yémen*
 Zambie
 Zimbabwe
 
+28 septembre
+30 janvier
+6 octobre
+26 octobre
+2 novembre
+9 février
+9 novembre
+9 novembre
+12 octobre
+9 novembre
+9 mai
+4 octobre
+18 novembre
+12 avril
 16 novembre
 20 décembre
 16 mars
@@ -3290,6 +3322,7 @@ Zimbabwe
 24 septembre
 25 septembre
 25 mai
+1er mars
 27 mars
 6 juillet
 31 mai
@@ -3297,17 +3330,33 @@ Zimbabwe
 28 mars
 9 novembre
 2 décembre
+12 novembre
 10 janvier
+12 juillet
 2 février
 19 août
 7 novembre
 7 décembre
 8 mars
 
-*
+50
 
 Entrée en vigueur
 
+2007
+2007
+2006
+2006
+2004
+2006
+2009
+2009
+2006
+2009
+2006
+2006
+2011 A
+2006
 2005
 2005
 2006
@@ -3320,6 +3369,7 @@ Entrée en vigueur
 2009
 2006 A
 2005
+2011
 2009
 2005
 2006
@@ -3327,13 +3377,29 @@ Entrée en vigueur
 2005 A
 2006
 2009
+2008
 2007
+2011 A
 2009
 2009
 2005
 2007
 2007
 
+28 octobre
+1er mars
+5 novembre
+25 novembre
+14 décembre
+11 mars
+9 novembre
+9 novembre
+12 octobre
+9 novembre
+8 juin
+3 novembre
+18 décembre
+12 mai
 16 décembre
 19 janvier
 15 avril
@@ -3346,6 +3412,7 @@ Entrée en vigueur
 24 octobre
 25 octobre
 14 décembre
+31 mars
 26 avril
 14 décembre
 30 juin
@@ -3353,13 +3420,29 @@ Entrée en vigueur
 14 décembre
 9 décembre
 1er janvier
+12 décembre
 9 février
+11 août
 4 mars
 18 septembre
 14 décembre
 6 janvier
 7 avril
 
+2007
+2007
+2006
+2006
+2005
+2006
+2009
+2009
+2006
+2009
+2006
+2006
+2011
+2006
 2005
 2006
 2006
@@ -3372,6 +3455,7 @@ Entrée en vigueur
 2009
 2006
 2005
+2011
 2009
 2005
 2006
@@ -3379,30 +3463,44 @@ Entrée en vigueur
 2005
 2006
 2010
+2008
 2007
+2011
 2009
 2009
 2005
 2008
 2007
 
-Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
-déclarations des Etats parties concernant l’art. 6 par. 3, l’art. 44 par. 6 al. a) et l’art. 46
-par. 13 et 14).
-** Objections
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes originaux peuvent être consultés sous: http://treaties.un.org
-ou obtenus à la DDIP/DFAE, Section des traités internationaux, 3003 Berne.
-a
-La Convention ne s’applique pas aux îles Féorés et au Groenland.
-b
-Pour le Royaume en Europe.
-
-50
-
 Conv. des Nations Unies contre la corruption
 
+Etats parties
+
+*
+**
+
+a
+b
+
+Ratification
+Adhésion (A)
+Déclaration
+de succession (S)
+
 0.311.56
+
+Entrée en vigueur
+
+Réserves et déclarations
+(les * du champ d’application ci-dessus ne comprennent pas les déclarations des Etats
+parties concernant l’art. 6, par. 3, l’art. 44, par. 6, al. a) et l’art. 46, par. 13 et 14).
+Objections
+Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
+publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
+site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+La Convention ne s’applique pas aux îles Féorés et au Groenland.
+Pour le Royaume en Europe.
 
 Déclarations de la Suisse
 L’autorité centrale désignée par la Suisse pour recevoir les demandes d’entraide
