@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "A 5 05.04"
-title: "Arrêté constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2010 et fixant le nombre de signatures requis pour l'aboutissement d'un référendum municipal ou d'une initiative municipale"
+title: "Arrêté constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2011 et fixant le nombre de signatures requis pour l'aboutissement d'un référendum municipal ou d'une initiative municipale"
 lang: "fr"
-version: "2011-01-22"
-source: "https://www.lexfind.ch/tolv/179666/fr"
+version: "2012-02-08"
+source: "https://www.lexfind.ch/tolv/179667/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31844"
 format: "pdf"
 ---
 
 Arrêté constatant le nombre d'électeurs et
 électrices de chaque commune au 31 décembre
-2010 et fixant le nombre de signatures requis
+2011 et fixant le nombre de signatures requis
 pour l'aboutissement d'un référendum municipal
 ou d'une initiative municipale
 (ArESRIM)
@@ -19,52 +19,52 @@ ou d'une initiative municipale
 A 5 05.04
 
 Tableau historique
-du 19 janvier 2011
-(Entrée en vigueur : 22 janvier 2011)
+du 1 er février 2012
+(Entrée en vigueur : 8 février 2012)
 
 Le CONSEIL D’ÉTAT,
 vu les articles 59, alinéa 1, et 68B, alinéa 1, de la constitution de la République et canton de Genève, du 24 mai 1847;
 vu les articles 5, 86A et 91, alinéa 5, de la loi sur l'exercice des droits politiques, du 15 octobre 1982,
 arrête :
 Art. 1
-Le nombre des électeurs et électrices au 31 décembre 2010 et le nombre de signatures pour l'aboutissement d'un référendum municipal ou d'une initiative municipale sont les suivants :
+Le nombre des électeurs et électrices au 31 décembre 2011 et le nombre de signatures pour l'aboutissement d'un référendum municipal ou d'une initiative municipale sont les suivants :
 Communes
 Aire-la-Ville
 
 Nombre d’électeurs Nombre de signatures
-784
+782
 
 157
 
 Anières
 
-1 524
+1 469
 
-305
+294
 
 Avully
 
-1 260
+1 272
 
-252
+255
 
 Avusy
 
-956
+1 004
 
-192
+201
 
 Bardonnex
 
-1 545
+1 557
 
-309
+312
 
 Bellevue
 
-1 779
+1 818
 
-356
+364
 
 Bernex
 
@@ -74,105 +74,103 @@ Bernex
 
 Carouge
 
-13 299
+13 557
 
-1 330
+1 356
 
 Cartigny
 
-584
+604
 
 150
 
 Céligny
 
-407
+414
 
-123
+125
 
 Chancy
 
-765
+761
 
 153
 
 Chêne-Bougeries
 
-7 181
+7 134
 
 1 000
 
 Chêne-Bourg
 
-5 611
+5 661
 
 1 000
 
-690
+722
 
 150
 
 Collex-Bossy
 
-1 000
+1 010
 
-200
+202
 
 Collonge-Bellerive
 
-4 994
+4 975
 
-999
+995
 
 Cologny
 
-3 155
+3 198
 
-631
+640
 
 Confignon
 
-2 897
+3 005
 
-580
+601
 
 Corsier
 
-1 227
+1 270
 
-246
+254
 
 Dardagny
 
-962
+1 008
 
-193
+202
 
 Genève
 
-116 554
+116 831
 
 4 000
 
 Genthod
 
-1 615
+1 633
 
-323
+327
 
 Grand-Saconnex
 
-6 437
+6 626
 
 1 000
 
-Choulex
-
 Gy
 
-311
+342
 
-94
+103
 
 Hermance
 
@@ -182,120 +180,122 @@ Hermance
 
 Jussy
 
-821
+837
 
-165
+168
 
 Laconnex
 
-448
+457
 
-135
+138
 
-19 572
+19 751
 
-1 958
+1 976
+
+Choulex
 
 Lancy
 Meinier
 
-1 366
+1 377
 
-274
+276
 
 Meyrin
 
-13 555
+13 695
 
-1 356
+1 370
 
 Onex
 
-12 476
+12 489
 
-1 248
+1 249
 
 Perly-Certoux
 
-2 056
+2 119
 
-412
+424
 
 Plan-les-Ouates
 
-6 642
+6 817
 
 1 000
 
 Pregny-Chambésy
 
-1 805
+1 853
 
-361
+371
 
 Presinge
 
-436
+445
 
-131
+134
 
 Puplinge
 
-1 503
+1 531
 
-301
+307
 
 Russin
 
-319
+346
 
 96
 
 Satigny
 
-2 364
+2 478
 
-473
+496
 
 Soral
 
-494
+503
 
-149
+150
 
 Thônex
 
-9 365
+9 396
 
 1 000
 
 Troinex
 
-1 521
+1 565
 
-305
+313
 
 Vandœuvres
 
-1 707
+1 725
 
-342
+345
 
 Vernier
 
-21 955
+22 269
 
-2 200
+2 227
 
 Versoix
 
-7 583
+7 724
 
 1 000
 
 Veyrier
 
-6 806
+6 992
 
 1 000
 
@@ -307,8 +307,8 @@ Les chiffres figurant ci-dessus sont valables pour tout référendum municipal e
 Art. 4
 Les chiffres figurant ci-dessus sont valables jusqu'à la publication du prochain arrêté.
 Art. 5
-L’arrêté constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2009 et fixant le nombre de signatures requis pour l'aboutissement d'un référendum
-municipal ou d'une initiative municipale, du 27 janvier 2010, est abrogé.
+L’arrêté constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2010 et fixant le nombre de signatures requis pour l'aboutissement d'un référendum
+municipal ou d'une initiative municipale, du 19 janvier 2011, est abrogé.
 
 RSG
 
@@ -316,7 +316,7 @@ Intitulé
 
 A 5 05.04
 
-ACE constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2010 et fixant le
+ACE constatant le nombre d'électeurs et électrices de chaque commune au 31 décembre 2011 et fixant le
 nombre de signatures requis pour l'aboutissement d'un référendum municipal ou d'une initiative municipale
 
 Modification : néant
@@ -327,4 +327,4 @@ d'adoption
 Entrée en
 vigueur
 
-19.01.2011 22.01.2011
+01.02.2012 08.02.2012
