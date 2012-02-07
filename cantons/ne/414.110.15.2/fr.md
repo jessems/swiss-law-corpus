@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.2"
 title: "Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle 3 + 1 en école à plein temps"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/64235/fr"
+version: "2012-02-08"
+source: "https://www.lexfind.ch/tolv/64236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12297"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant la filière maturité professionnelle CFC/MPC de
 commerce modèle 3 + 1 en école à plein temps
 
 Etat au
-er
-1 août 2011
+8 février 2012
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -323,7 +322,6 @@ a) les moyennes semestrielles de branche;
 b) les moyennes générales semestrielles;
 c) les observations éventuelles à valeur promotionnelle ou indicative;
 d) la décision de promotion.
-
 Note semestrielle
 
 Art. 17 1Dans chaque discipline, la note semestrielle est la moyenne établie
@@ -365,7 +363,7 @@ Art. 21 La promotion en filière MPC présuppose la promotion en CFC.
 Branches
 considérées
 
-Art. 22 Les branches suivantes interviennent dans la promotion:
+Art. 2211) Les branches suivantes interviennent dans la promotion:
 a) branches CFC:
 –
 –
@@ -381,7 +379,7 @@ E&S: économie et société;
 français;
 allemand ou italien;
 anglais;
-UE: unité de formation.
+UE: unité d'enseignement.
 
 b) branches MPC:
 – fondamentales:
@@ -393,6 +391,10 @@ b) branches MPC:
 – mathématiques.
 – spécifiques:
 – gestion financière;
+11)
+
+Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
+
 5
 
 414.110.15.2
@@ -400,11 +402,11 @@ b) branches MPC:
 – complémentaires:
 – sciences expérimentales;
 – technique de travail et travail interdisciplinaire (TIP).
-Combinaison de
-notes
+Branche E&S du
+CFC
 
-Art. 23 La branche E&S correspond à la moyenne des notes d'école des
-branches "gestion financière" et "EED".
+Art. 2312) La branche E&S correspond à la moyenne arithmétique simple des
+notes d'école des branches "gestion financière" et "EED".
 
 Conditions de
 promotion
@@ -465,12 +467,17 @@ chaque cas.
 L'année scolaire interrompue avant le 31 décembre n'est pas considérée
 comme un échec. Au cours du cursus, une seule interruption des études avant
 le 31 décembre est possible.
-Exclusion de la
-filière
+
+12)
 
 6
 
+Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
+
 414.110.15.2
+Exclusion de la
+filière
+
 Art. 28 1Est exclue de l'enseignement menant à la maturité professionnelle la
 personne qui est non promue et qui ne peut bénéficier d'une promotion
 conditionnelle ou répéter l'année.
@@ -541,6 +548,10 @@ en considération
 
 Art. 37 Pour l'obtention du CFC/MPC de commerce sont pris en compte les
 résultats suivants:
+
+7
+
+414.110.15.2
 a) partie pratique intégrée/CFC:
 - branche 1
 
@@ -548,15 +559,12 @@ STA
 
 évaluations obtenues durant le stage
 
-7
-
-414.110.15.2
-évaluations obtenues en 2e ou 3e
-année de formation et durant le stage
-
 - branche 2
 
 UF
+
+évaluations obtenues en 2e ou 3e
+année de formation et durant le stage
 
 - branche 3
 
@@ -678,22 +686,23 @@ enseignés dans chaque branche.
 
 Elle est arrondie au demi ou à l'entier.
 
+8
+
+414.110.15.2
 Note d'examen
 
 Art. 39
 l'entier.
-2
 
 1
 
 La note d'examen dans les branches CFC est arrondie au demi ou à
 
+2
+
 La note d'examen dans les branches MPC est arrondie pour l'examen oral et
 écrit au demi ou à l'entier. La moyenne d'examen est également arrondie au
 demi ou à l'entier.
-8
-
-414.110.15.2
 3
 
 Dans les branches suivantes: français, allemand, anglais, l'examen MPC est
@@ -796,6 +805,9 @@ français
 moyenne arrondie au dixième de la note
 d'examen et d'école
 
+9
+
+414.110.15.2
 - branche 6
 
 allemand ou
@@ -814,14 +826,10 @@ d'examen et d'école
 - branche 8
 
 UE et travail
+autonome
 
 moyenne arrondie au dixième de la
 moyenne, comptée à double, arrondie au
-9
-
-414.110.15.2
-autonome
-
 dixième de toutes les évaluations UE
 effectuées et de la note de TIP arrondie
 au demi
@@ -896,6 +904,9 @@ b) pour la partie scolaire:
 4.0 est inférieure ou égale à 2.0;
 – ne pas avoir plus de deux moyennes de branche insuffisantes.
 
+10
+
+414.110.15.2
 Moyenne générale Art. 45
 du certificat de
 maturité
@@ -912,10 +923,6 @@ a) remplir les conditions d'obtention du CFC;
 b) et obtenir dans les branches de MPC:
 – une moyenne générale égale ou supérieure à 4.0 et
 – pas plus de deux moyennes de branches inférieures à 4.0 et
-
-10
-
-414.110.15.2
 – la somme des écarts entre les moyennes de branche insuffisantes et la
 note 4.0 doit être inférieure ou égale à 2.0.
 2
@@ -990,6 +997,10 @@ n'est pas prise en compte.
 
 Lorsque l'examen doit être répété dans les branches du domaine
 complémentaire, un examen doit être passé. Seule la note d'examen compte.
+
+11
+
+414.110.15.2
 Diplôme
 international de
 langue
@@ -1004,15 +1015,12 @@ Recours
 
 Art. 52 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation de la culture et
-
-11
-
-414.110.15.2
 des sports, selon la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 197911).
+du 27 juin 197913).
+
 Entrée en vigueur
 
-Art. 5312) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
+Art. 5314) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
 2
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
@@ -1027,8 +1035,8 @@ A la rentrée 2011-2012 sont admis les élèves de la section préprofessionnell
 qui ont réussi l'examen d'admission et sont promus en fin de 11e année avec
 un total de 15 points en français, allemand et mathématiques.
 
-11)
-12)
+13)
+14)
 
 12
 
