@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.1"
 title: "Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/64264/fr"
+version: "2012-02-08"
+source: "https://www.lexfind.ch/tolv/64266/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12304"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant la filière maturité professionnelle CFC/MPC de
 commerce modèle i (intégré) en école à plein temps
 
 Etat au
-er
-1 août 2011
+8 février 2012
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -324,11 +323,11 @@ b) branches MPC:
 – complémentaires:
 – sciences expérimentales;
 – techniques de travail et travail interdisciplinaire (TIP).
-Combinaison de
-notes
+Branche E&S du
+CFC
 
-Art. 21 La branche E&S correspond à la moyenne des notes d'école des
-branches "gestion financière" et "EED".
+Art. 218) La branche E&S correspond à la moyenne arithmétique simple des
+notes d'école des branches "gestion financière" et "EED".
 
 Conditions de
 promotion
@@ -390,6 +389,9 @@ La répétition d'une classe peut être refusée lorsque l'échec est dû à des
 absences fréquentes et/ou injustifiées ou à des résultats très nettement
 insuffisants. La direction, sur préavis du conseil de classe, se prononce sur
 chaque cas.
+8)
+
+Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
 
 5
 
@@ -965,7 +967,7 @@ Recours
 Art. 48 Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès du Département de l'éducation de la culture et
 des sports, selon la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19798).
+du 27 juin 19799).
 
 Entrée en vigueur
 
@@ -979,7 +981,7 @@ Recueil systématique de la législation neuchâteloise.
 Les élèves ayant débuté leur formation en août 2010 restent soumis à l'ancien
 règlement.
 
-8)
+9)
 
 RSN 152.130
 
