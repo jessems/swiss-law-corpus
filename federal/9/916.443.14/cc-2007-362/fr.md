@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordonnance du 18 avril 2007 concernant l'importation d'animaux de compagnie (OIAC)"
 short: "OIAC"
 lang: "fr"
-version: "2009-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20091019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20091019-fr-pdf-a.pdf"
+version: "2012-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20120210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20120210-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’importation d’animaux de compagnie
 (OIAC)
-du 18 avril 2007 (Etat le 19 octobre 2009)
+du 18 avril 2007 (Etat le 10 février 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 25, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -148,7 +148,7 @@ RS 916.443.12
 RS 455.1
 RS 453
 Nouvelle teneur selon le ch. II 3 de l’annexe 6 à l’O du 23 avril 2008 sur la protection des
-animaux, en vigueur depuis le 1er sept. 2008 (RS 455.1).
+animaux, en vigueur depuis le 1er sept. 2008 (RO 2008 2985).
 RS 916.443.10
 
 Importation d’animaux de compagnie
@@ -203,23 +203,20 @@ l’emblème de l’Union européenne et les indications concernant l’Union eu
 doivent être remplacés par ceux de l’Etat en question.
 2 Seul un vétérinaire habilité par l’autorité compétente peut apposer des inscriptions
 dans le passeport.
+
 9
 10
-
 11
-
 12
 
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4191).
-Le texte de cette norme peut être commandé auprès du Centre suisse d’information
-pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch);
-tél.: 052 224 54 54, fax: 052 224 54 74; courriel: verkauf@snv.ch.
-Le texte de cette norme peut être commandé auprès du Centre suisse d’information
-pour les règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch);
-tél.: 052 224 54 54, fax: 052 224 54 74; courriel: verkauf@snv.ch.
-Décision 2003/803/CE du 26 nov. 2003 établissant un passeport type pour les mouvements intracommunautaires de chiens, de chats et de furets, JO L 312 du 27.11.2003,
-p. 1.
+Le texte de cette norme peut être commandé auprès du Centre d’information suisse sur les
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+Le texte de cette norme peut être commandé auprès du Centre d’information suisse sur les
+règles techniques (switec), Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
+D 2003/803/CE du 26 nov. 2003 établissant un passeport type pour les mouvements
+intracommunautaires de chiens, de chats et de furets, JO L 312 du 27.11.2003, p. 1.
 
 3
 
@@ -289,8 +286,8 @@ la durée de validité est de un an.
 
 4
 
-Décision 2004/824/CE du 1er déc. 2004 établissant un modèle de certificat sanitaire pour
-les mouvements non commerciaux de chiens, de chats et de furets en provenance de pays
+D 2004/824/CE du 1er déc. 2004 établissant un modèle de certificat sanitaire pour les
+mouvements non commerciaux de chiens, de chats et de furets en provenance de pays
 tiers et entrant dans la Communauté, JO L 358 du 3.12.2004, p. 12.
 
 Importation d’animaux de compagnie
@@ -411,7 +408,7 @@ est effectué à partir d’un échantillon de sang prélevé par un vétérinai
 
 animal de compagnie dont le passeport atteste un titrage réglementaire des anticorps
 avant que l’animal ne quitte le territoire d’importation ou le territoire de l’Union
-européenne. 18
+européenne.18
 5 En cas de vaccination de rappel au sens de l’art. 12, al. 2, let. b, le titrage des
 
 anticorps ne doit pas être renouvelé.
@@ -425,8 +422,8 @@ anticorps ne doit pas être renouvelé.
 
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4191).
-http://www.oie.int/fr/normes/mmanual/ancien_manuel/a_00042.htm
-http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=fr
+www.oie.int/fr/normes-internationales/manuel-terrestre
+www.bvet.admin.ch/gesundheit_tiere/01953/01955/index.html?lang=fr
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4191).
 
@@ -478,10 +475,9 @@ Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1
 (RO 2008 4191).
 Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4191).
-Règlement (CE) N° 998/2003du 26 mai 2003 du Parlement européen et du Conseil
-concernant les conditions de police sanitaire applicables aux mouvements non
-commerciaux d’animaux de compagnie, et modifiant la directive 92/65/CEE du Conseil,
-JO L 146 du 13.6.2003, p. 1.
+R (CE) N° 998/2003du 26 mai 2003 du Parlement européen et du Conseil concernant les
+conditions de police sanitaire applicables aux mouvements non commerciaux d’animaux
+de compagnie, modifiant la directive 92/65/CEE du Conseil, JO L 146 du 13.6.2003, p. 1.
 
 7
 
@@ -556,15 +552,15 @@ Importation d’animaux de compagnie
 Annexe 122
 (art. 1, al. 2)
 
-Liste des Etats
-a. Les Etats membres de l’Union européenne, y compris
+Liste des Etats et territoires
+a. Les Etats membres de l’Union européenne, y compris:
 Açores et îles de Madère
 Baléares, îles Canaries, Ceuta et Melilla
-Féroé
+Iles Féroé
 Gibraltar
 Groenland
 Guyane française, Guadeloupe, Martinique et Réunion
-b. Autres Etats européens utilisant le passeport pour animal de compagnie
+b. Autres Etats européens utilisant le passeport pour animal de compagnie:
 Andorre
 Croatie
 Islande
@@ -572,8 +568,8 @@ Monaco
 Norvège
 Saint-Marin
 Cité du Vatican
-c. Autres Etats jouissant d’une situation épizootique favorable au regard
-de la rage
+c. Autres Etats et territoires jouissant d’une situation épizootique favorable
+au regard de la rage:
 Antigua-et-Barbuda
 Antilles néerlandaises
 Argentine
@@ -583,25 +579,25 @@ Bahreïn
 Barbade
 Bélarus
 Bermudes
-Bosnie-Herzégovine
+Bosnie et Herzégovine
 Canada
 Chili
 Emirats arabes unis
-Etats-Unis (y compris Guam)
+Etats-Unis (y compris Guam, îles Mariannes du Nord, îles Vierges américaines,
+Porto Rico et Samoa américaines)
+Fidji
 Hong-Kong
 Ile de l’Ascension
 Iles Caïmans
-Iles Fidji
-Iles Malouines
 22
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 23 fév. 2009 (RO 2009 1037).
-Mise à jour selon le ch. I de l'O de DFE du 2 oct. 2009, en vigueur depuis le 19 oct. 2009
-(RO 2009 5275).
+Nouvelle teneur selon le ch. I de l’O du DFE du 31 janv. 2012, en vigueur depuis le
+10 fév. 2012 (RO 2012 731).
 
 9
 
 916.443.14
+Iles Malouines
 Iles Vierges britanniques
 Iles Wallis-et-Futuna
 Jamaïque
@@ -621,7 +617,7 @@ Sainte-Lucie
 Saint-Pierre-et-Miquelon
 Saint-Vincent-et-les-Grenadines
 Singapour
-Taïwan
+Taïwan (Taipei chinois)
 Trinité-et-Tobago
 Vanuatu
 

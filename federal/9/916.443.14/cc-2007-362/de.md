@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Verordnung vom 18. April 2007 über die Einfuhr von Heimtieren (EHtV)"
 short: "EHtV"
 lang: "de"
-version: "2009-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20091019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20091019-de-pdf-a.pdf"
+version: "2012-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20120210/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20120210-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.443.14
 
 (EHtV)
-vom 18. April 2007 (Stand am 19. Oktober 2009)
+vom 18. April 2007 (Stand am 10. Februar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19661,
@@ -150,7 +150,7 @@ Ankunft der Tiere und behält diese zurück, bis das BVET die Überführung der 
 SR 455.1
 SR 453
 Fassung gemäss Anhang 6 Ziff. II 2 der Tierschutzverordnung vom 23. April 2008,
-in Kraft seit 1. Sept. 2008 (SR 455.1).
+in Kraft seit 1. Sept. 2008 (AS 2008 2985).
 SR 916.443.10
 Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4191).
@@ -201,21 +201,18 @@ Veterinärbescheinigung
 
 chen aus Ländern nach Artikel 1 Absatz 1 Buchstaben c und d ausgestellt wird. Sie
 muss den Bestimmungen der Entscheidung 2004/824/EG13entsprechen.
+2 Die Teile IV der Veterinärbescheinigung sind auszufüllen und zu unterzeichnen:
 
 10
-
 11
-
 12
 
 13
 
-Der Text dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
-für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; (www.snv.ch);
-Telefon: 052 224 54 54, Fax: 052 224 54 74; E-Mail: verkauf@snv.ch.
-Der Text dieser Norm kann bezogen werden beim Schweizerischen Informationszentrum
-für technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur; (www.snv.ch);
-Telefon: 052 224 54 54, Fax: 052 224 54 74; E-Mail: verkauf@snv.ch.
+Der Text dieser Norm kann bezogen werden beim Schweiz. Informationszentrum für
+technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
+Der Text dieser Norm kann bezogen werden beim Schweiz. Informationszentrum für
+technische Regeln (switec), Bürglistrasse 29, 8400 Winterthur, www.snv.ch
 Entscheidung der Kommission 2003/803/EG vom 26. November 2003 zur Festlegung
 eines Musterausweises für die Verbringung von Hunden, Katzen und Frettchen zwischen
 Mitgliedstaaten, ABl. L 312 vom 27.11.2003, S. 1.
@@ -229,8 +226,6 @@ Hunden, Katzen und Frettchen aus Drittländern in die Gemeinschaft, ABl. L 358 v
 916.443.14
 
 Landwirtschaft
-
-2 Die Teile I−V der Veterinärbescheinigung sind auszufüllen und zu unterzeichnen:
 
 a.
 
@@ -288,13 +283,7 @@ einer bevollmächtigten Tierärztin oder einem bevollmächtigten Tierarzt im Hei
 vorangegangene Impfung vorliegt.
 5 Die Impfung muss in Einklang mit den Impfvorschriften des Herstellers erfolgen.
 
-4
-
-Einfuhr von Heimtieren
-
 Art. 13
-
-916.443.14
 
 Meldepflicht
 
@@ -302,6 +291,16 @@ Meldepflicht
 
 ton bestimmten Stelle nach Artikel 16 Absatz 5 der Tierseuchenverordnung vom
 27. Juni 199514 gemeldet werden.
+14
+
+4
+
+SR 916.401
+
+Einfuhr von Heimtieren
+
+916.443.14
+
 2 Davon ausgenommen sind Hunde ausländischer Halterinnen und Halter, die für
 
 Ferien oder andere Kurzaufenthalte vorübergehend eingeführt werden.
@@ -356,20 +355,19 @@ ihre Mutter begleiten, von der sie noch abhängig sind.
 4 Hunde, Katzen und Frettchen aus dem Einfuhrgebiet oder einem Staat nach Arti-
 
 kel 1 Absatz 1 Buchstabe a oder b, für die ein gültiger Heimtierpass mitgeführt wird
-und die nach Artikel 12 gegen Tollwut geimpft wurden, können nach vorübergehen-
+und die nach Artikel 12 gegen Tollwut geimpft wurden, können nach vorübergehendem Aufenthalt ohne Veterinärbescheinigung aus einem Staat nach Artikel 1 Absatz 1 Buchstabe c eingeführt oder wiedereingeführt werden.15
 
-14
+15
 
-SR 916.401
+Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4191).
 
 5
 
 916.443.14
+Art. 16
 
 Landwirtschaft
-
-dem Aufenthalt ohne Veterinärbescheinigung aus einem Staat nach Artikel 1 Absatz 1 Buchstabe c eingeführt oder wiedereingeführt werden.15
-Art. 16
 
 Hunde, Katzen und Frettchen aus Staaten, in denen urbane Tollwut
 nicht ausgeschlossen werden kann
@@ -382,8 +380,8 @@ müssen von einer Veterinärbescheinigung begleitet sein.
 a.
 
 die Tollwutimpfung mit einem inaktivierten Impfstoff durchgeführt worden
-ist, der in Einklang mit dem Handbuch des Internationalen Tierseuchenamtes mit Normenempfehlungen zu Untersuchungsmethoden und Vakzinen
-für Landtiere16 hergestellt wurde; und
+ist, der in Einklang mit dem Handbuch des Internationalen Tierseuchenamtes mit Normenempfehlungen zu Untersuchungsmethoden und Vakzinen für
+Landtiere16 hergestellt wurde; und
 
 b.
 
@@ -408,32 +406,7 @@ Buchstabe b nicht wiederholt werden.
 a.19 die aus dem Einfuhrgebiet oder aus Staaten nach Artikel 1 Absatz 1 Buchstaben a und b stammen;
 b.20 bei denen die Tollwutimpfung und die Titrierung nach Absatz 3 im Einfuhrgebiet oder einem Staat nach Artikel 1 Absatz 1 Buchstaben a und b erfolgt
 sind; und
-
-15
-16
-17
-18
-19
-20
-
-6
-
-Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4191).
-http://www.oie.int/fr/normes/mmanual/ancien_manuel/a_00042.htm
-http://www.bvet.admin.ch/ein_ausfuhr/?lang=de
-Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4191).
-Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4191).
-Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
-(AS 2008 4191).
-
-Einfuhr von Heimtieren
-
 c.
-
-916.443.14
 
 bei denen Impfung und Titrierung entweder im Heimtierpass eingetragen
 oder speziell ausgewiesen sind.
@@ -443,6 +416,26 @@ oder speziell ausgewiesen sind.
 die über einen Landesflughafen eingeführt werden, ist eine Bewilligung des BVET
 erforderlich. Gesuche müssen spätestens 21 Tage vor der Ankunft der Tiere beim
 BVET eingereicht werden.
+16
+17
+18
+19
+20
+
+6
+
+www.oie.int/fr/normes-internationales/presentation/
+http://www.bvet.admin.ch/gesundheit_tiere/01953/01955/index.html?lang=de
+Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4191).
+Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4191).
+Fassung gemäss Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
+(AS 2008 4191).
+
+Einfuhr von Heimtieren
+
+916.443.14
 
 3. Abschnitt: Andere Heimtiere
 Art. 17
@@ -467,20 +460,7 @@ Information und Ausbildung
 
 Das BVET sorgt für die Information der Reisenden und für die Ausbildung der
 Kontrollorgane.
-
-21
-
-Verordnung (EG) Nr. 998/2003 des Europäischen Parlaments und des Rates vom
-26. Mai 2003 über die Veterinärbedingungen für die Verbringung von Heimtieren zu
-anderen als Handelszwecken und zur Änderung der Richtlinie 92/65/EWG des Rates,
-ABl. L 146 vom 13.6.2003, S. 1.
-
-7
-
-916.443.14
 Art. 20
-
-Landwirtschaft
 
 Kontrolle bei der Einfuhr im Luftverkehr
 
@@ -494,9 +474,21 @@ Kontrolle bei der Einfuhr aus europäischen Staaten
 Die Dokumenten- und Identitätskontrolle wird durch die Zollverwaltung durchgeführt, wenn die Heimtiere:
 a.
 
+21
+
 aus Staaten nach Artikel 1 Absatz 1 Buchstaben a und b stammen; oder
 
+Verordnung (EG) Nr. 998/2003 des Europäischen Parlaments und des Rates vom
+26. Mai 2003 über die Veterinärbedingungen für die Verbringung von Heimtieren zu
+anderen als Handelszwecken und zur Änderung der Richtlinie 92/65/EWG des Rates,
+ABl. L 146 vom 13.6.2003, S. 1.
+
+7
+
+916.443.14
 b.
+
+Landwirtschaft
 
 aus Staaten nach Artikel 1 Absatz 1 Buchstaben c und d stammen und sich
 vorher in einem Mitgliedstaat der Europäischen Union aufgehalten haben.
@@ -532,7 +524,7 @@ Einfuhr von Heimtieren
 Anhang 122
 (Art. 1 Abs. 2)
 
-Liste der Staaten
+Liste der Staaten und Territorien
 a. Alle Mitgliedstaaten der Europäischen Union, einschliesslich:
 Azoren und Madeira
 Balearen, Kanarische Inseln, Ceuta und Melilla
@@ -540,7 +532,7 @@ Färöer
 Französisch-Guayana, Guadeloupe, Martinique und Réunion
 Gibraltar
 Grönland
-b. Weitere europäische Staaten, die den Heimtierpass verwenden
+b. Weitere europäische Staaten, die den Heimtierpass verwenden:
 Andorra
 Island
 Kroatien
@@ -548,7 +540,8 @@ Monaco
 Norwegen
 San Marino
 Vatikanstadt
-c. Andere Staaten mit günstiger Seuchenlage bezüglich Tollwut
+c. Andere Staaten und Territorien mit günstiger Seuchenlage bezüglich
+Tollwut:
 Antigua und Barbuda
 Argentinien
 Aruba
@@ -562,22 +555,24 @@ Bosnien und Herzegowina
 Britische Jungferninseln
 Chile
 Falklandinseln
-Fidschi-Inseln
+Fidschi
 Französisch-Polynesien
 Hongkong
 Jamaika
 Japan
 Kaimaninseln
-Kanada
 22
 
-Fassung gemäss Ziff. I der V des EVD vom 23. Febr. 2009 (AS 2009 1037). Bereinigt
-gemäss Ziff. I der V des EVD vom 2. Okt. 2009, in Kraft seit 19. Okt. 2009
-(AS 2009 5275).
+Fassung gemäss Ziff. I der V des EVD vom 31. Jan. 2012, in Kraft seit 10. Febr. 2012
+(AS 2012 731).
 
 9
 
 916.443.14
+
+Landwirtschaft
+
+Kanada
 Malaysia
 Mauritius
 Mayotte
@@ -593,16 +588,14 @@ St. Kitts und Nevis
 St. Lucia
 St. Pierre und Miquelon
 St. Vincent und die Grenadinen
-Taiwan
+Taiwan (Chinesisches Taipei)
 Trinidad und Tobago
 Vanuatu
 Vereinigte Arabische Emirate
-Vereinigte Staaten (einschliesslich Guam)
+Vereinigte Staaten (einschliesslich Amerikanisch-Samoa, Amerikanische Jungferninseln, Guam, Nördliche Marianen und Puerto Rico)
 Wallis und Futuna
 
 10
-
-Landwirtschaft
 
 Einfuhr von Heimtieren
 

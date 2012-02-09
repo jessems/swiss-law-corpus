@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione di animali da compagnia (OIAC)"
 short: "OIAC"
 lang: "it"
-version: "2009-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20091019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20091019-it-pdf-a.pdf"
+version: "2012-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20120210/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20120210-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’importazione di animali da compagnia
 (OIAC)
-del 18 aprile 2007 (Stato 19 ottobre 2009)
+del 18 aprile 2007 (Stato 10 febbraio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 1 della legge del 1° luglio 19661 sulle epizoozie,
@@ -146,7 +146,7 @@ aeroporti nazionali di Zurigo, Ginevra o Basilea.
 RS 455.1
 RS 453
 Nuovo testo giusta il n. II 3 dell’all. 6 dell’O del 23 apr. 2008 sulla protezione degli
-animali, in vigore dal 1° set. 2008 (RS 455.1).
+animali, in vigore dal 1° set. 2008 (RU 2008 2985).
 RS 916.443.10
 Nuovo testo giusta il n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4191).
@@ -193,17 +193,13 @@ questione.
 soltanto da un veterinario abilitato dall’autorità competente.
 
 10
-
 11
-
 12
 
 Il testo della norma può essere ottenuto presso il Centro svizzero d’informazioni sulle
-norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono:
-052 224 54 54; fax: 052 224 54 74; e-mail: verkauf@snv.ch.
+norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur; (www.snv.ch).
 Il testo della norma può essere ottenuto presso il Centro svizzero d’informazioni sulle
-norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur; (www.snv.ch); telefono:
-052 224 54 54; fax: 052 224 54 74; e-mail: verkauf@snv.ch
+norme tecniche (switec), Bürglistrasse 29, 8400 Winterthur; (www.snv.ch).
 Decisione 2003/803/CE della Commissione, del 26 nov. 2003, che stabilisce un modello
 di passaporto per i movimenti intracomunitari di cani, gatti e furetti, GU L 312 del
 27 nov. 2003, pag. 1.
@@ -420,8 +416,8 @@ compagnia o sono specificamente attestate.
 
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4191).
-http://www.oie.int/fr/normes/mmanual/ancien_manuel/a_00042.htm
-http://www.bvet.admin.ch/ein_ausfuhr/index.html?lang=it
+www.oie.int/fr/normes-internationales/presentation/
+http://www.bvet.admin.ch/gesundheit_tiere/01953/01955/index.html?lang=it
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
 (RU 2008 4191).
 Nuovo testo giusta il n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008
@@ -527,7 +523,7 @@ Importazione di animali da compagnia
 Allegato 122
 (art. 1 cpv. 2)
 
-Lista degli Stati
+Lista degli Stati e dei territori
 a. Tutti gli Stati membri dell’Unione europea, inclusi:
 Azzorre e Madeira
 Baleari, Isole Canarie, Ceuta e Melilla
@@ -535,7 +531,7 @@ Faeröer
 Gibilterra
 Groenlandia
 Guyana Francese, Guadalupa, Martinica e Riunione
-b. Altri Stati europei che utilizzano il passaporto per animali da compagnia
+b. Altri Stati europei che utilizzano il passaporto per animali da compagnia:
 Andorra
 Città del Vaticano
 Croazia
@@ -543,7 +539,8 @@ Islanda
 Monaco
 Norvegia
 San Marino
-c. Altri Stati con una situazione epizooziologica favorevole riguardo alla rabbia
+c. Altri Stati e territori con situazione epizooziologica favorevole riguardo
+alla rabbia:
 Antigua e Barbuda
 Antille Olandesi
 Argentina
@@ -552,27 +549,30 @@ Ascensione
 Australia
 Bahrein
 Barbados
-Bielorussia
 Bermuda
-Bosnia ed Erzegovina
+Bielorussia
+Bosnia e Erzegovina
 Canada
 Cile
 Emirati Arabi Uniti
+Figi
 Giamaica
 Giappone
 Hong Kong
 Isole Cayman
-Isole Falkland
-Isole Figi
-Isole Vergini britanniche
 22
 
-Nuovo testo giusta il I dell’O del DFE del 23 feb. 2009 (RU 2009 1037). Aggiornato
-dal n. I dell’O del DFE del 2 ott. 2009, in vigore dal 19 ott. 2009 (RU 2009 5275).
+Nuovo testo giusta il I dell’O del DFE del 31 gen. 2012, in vigore dal 10 feb. 2012
+(RU 2012 731).
 
 9
 
 916.443.14
+
+Agricoltura
+
+Isole Falkland
+Isole Vergini britanniche
 Malaysia
 Maurizio
 Mayotte
@@ -582,21 +582,19 @@ Nuova Caledonia
 Nuova Zelanda
 Polinesia Francese
 Russia
-Santa Lucia
 Sant’Elena
 Saint Kitts e Nevis
+Saint Lucia
 Saint Pierre e Miquelon
 Saint Vincent e Grenadine
 Singapore
-Stati Uniti d’America (incluso Guam)
-Taiwan
+Stati Uniti d’America (inclusi Guam, Isole Vergini americane, Marianne settentrionali, Puerto Rico e Samoa americane)
+Taiwan (Taipei cinese)
 Trinidad e Tobago
 Vanuatu
 Wallis e Futuna
 
 10
-
-Agricoltura
 
 Importazione di animali da compagnia
 
