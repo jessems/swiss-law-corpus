@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 35"
 title: "Loi sur l’organisation des Services industriels de Genève"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/175711/fr"
+version: "2012-02-11"
+source: "https://www.lexfind.ch/tolv/175712/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31448"
 format: "pdf"
 ---
@@ -385,7 +385,8 @@ remboursement des montants nécessaires à la compensation prévue aux alinéas 
 par lesdites autorités, respectivement les 20 mars et 25 avril 1973, demeure en vigueur tant qu’il n’est pas abrogé et remplacé par de nouvelles dispositions légales ou réglementaires
 mais au plus pour une durée de 2 ans à dater de l’entrée en vigueur de cette loi. Les nouvelles dispositions ne peuvent porter préjudice aux droits que le personnel en fonction à l’entrée
 en vigueur des nouvelles dispositions tient de ce statut en matière de traitement, ni aux droits que lui confèrent les statuts de la caisse de prévoyance à laquelle il est affilié.
-8 En dérogation à l’article 32, alinéa 2, le pourcentage mentionné dans ce même article et ce même alinéa, est porté à 5% pour l’année 2005. (11)
+8 En dérogation à l'article 32, alinéa 2, le pourcentage mentionné dans ce même article et ce même alinéa est porté à 40% pour l’année 2012 et à 25% pour les années 2013 et
+2014.(20)
 
 RSG
 
@@ -438,6 +439,7 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 17. a. : 10/3
 18. a. : 36A/1 (d. : 36A/2 >> 36A/1)
 19. n.t. : rectification selon 7C/1, B 2 05 (36A)
+20. n.t. : 42/8
 
 20.11.1998
 17.12.1998
@@ -468,6 +470,7 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 02.07.2010
 26.09.2010
 01.01.2011
+15.12.2011
 
 30.12.2003
 22.02.2005
@@ -479,5 +482,6 @@ n.t. : 1/1, 1/5, 16/2i, 16/2q, 25/2, 38/a
 31.08.2010
 01.01.2011
 01.01.2011
+11.02.2012
 
 Modifications :
