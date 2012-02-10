@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 33.0"
 title: "Loi autorisant le Conseil d’Etat à adhérer au concordat intercantonal de coordination universitaire du 9 décembre 1999"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/171357/fr"
+version: "2012-02-11"
+source: "https://www.lexfind.ch/tolv/171358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31028"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ décrète ce qui suit :
 Art. 1 Adhésion
 1 Le Conseil d’Etat est autorisé à adhérer, au nom de la République et canton de Genève, au concordat intercantonal de coordination universitaire, adopté par la conférence
 universitaire suisse, le 9 décembre 1999, dont le texte est annexé à la présente loi.
-2 L'adhésion est valable jusqu'au 31 décembre 2011. (1)
+2 L'adhésion est valable jusqu'au 31 décembre 2016. (3)
 Art. 2 Exécution et autorisation
 1 Le Conseil d’Etat ainsi que le département de l’instruction publique, de la culture et du sport (2) dans l’exercice des compétences que lui confèrent les lois et règlements sur l’université
 sont chargés de l’exécution du concordat.
@@ -52,10 +52,13 @@ décembre 1999
 
 30.11.2007
 18.05.2010
+15.12.2011
 
 29.01.2008
 18.05.2010
+11.02.2012
 
 Modifications :
 1. n.t. : 1/2
 2. n.t. : rectification selon 7C/1, B 2 05 (2/1)
+3. n.t. : 1/2
