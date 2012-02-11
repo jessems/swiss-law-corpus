@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "787"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/59234/de"
+version: "2012-02-12"
+source: "https://www.lexfind.ch/tolv/59236/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11210"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 787
 Verordnung
 über die Schifffahrt
-vom 18. Februar 2011* (Stand 1. März 2011)
+vom 18. Februar 2011* (Stand 12. Februar 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 58 des Bundesgesetzes über die Binnenschifffahrt vom 3. Oktober
@@ -304,11 +304,12 @@ SR 747.201
 Nr. 787
 
 3
+
 Über die Mieterinnen und Mieter von führerscheinpflichtigen Motorschiffen ist ein
 Verzeichnis zu führen. Auf Verlangen ist den Kontrollorganen in diese Verzeichnisse
 Einsicht zu gewähren. Die Verzeichnisse sind während zweier Jahre aufzubewahren.
-4
 
+4
 Die Bewilligung gilt nur für Schiffe, die auf den Vermieter oder die Vermieterin eingelöst und im Schiffsausweis als Mietschiffe eingetragen sind. Die Bewilligung kann entzogen werden, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind,
 die Vorschriften wiederholt und in grober Weise verletzt wurden oder die Auflagen
 missachtet werden.
@@ -533,6 +534,7 @@ Die Zahl der Zugschiffe zum Wasserskifahren oder zum Fahren mit ähnlichen Gerä
 ist auf 50 begrenzt. Sie bedürfen einer Spezialbewilligung. Diese wird auf Antrag für ein
 Kalenderjahr erteilt, wenn der Motor des Schiffes eine Antriebsleistung von mindestens
 30 kW aufweist.
+
 2
 Das Fahren mit Wasserski und mit entsprechenden aufblasbaren und ähnlichen Geräten
 ist nur innerhalb folgender Zone (Wasserskizone) gestattet:
@@ -575,7 +577,6 @@ Das Strassenverkehrsamt führt für die Zulassung von Schiffen mit Verbrennungsm
 
 Für die Erteilung von Bewilligungen ist grundsätzlich die Reihenfolge der Anmeldungen massgebend. Personen mit Wohnsitz im Kanton Luzern haben bei der Vergabe frei
 werdender Plätze Vorrang.
-
 3
 
 Die Bewilligungszusicherung verfällt, wenn innert sechs Monaten kein Schiff immatrikuliert wird.
@@ -739,8 +740,8 @@ SRL Nr. 778
 Nr. 787
 
 c. deren Verbrennungsmotoren die Emissionsgrenzwerte gemäss Ziffer 7.2 der Verordnung über die Abgasemissionen von Schiffsmotoren auf schweizerischen Gewässern vom 13. Dezember 1993 13 nicht erfüllen,
-können auf dem See bleiben. Bei einem künftigen Halter-, Schiffs- oder Motorwechsel
-sind die Beschränkungen einzuhalten.
+können auf dem See bleiben. Bei einem künftigen Schiffs- oder Motorwechsel sind die
+Beschränkungen einzuhalten. 14
 
 § 44
 
@@ -756,3 +757,8 @@ Der Staatsschreiber: Markus Hodel
 13
 
 SR 747.201.3
+Fassung gemäss Urteil des Verwaltungsgerichtes des Kantons Luzern vom 25. November 2011 im
+Rahmen eines Normenkontrollverfahrens (K 2012 427 und G 2012 66), in Kraft seit dem 12. Februar
+2012.
+
+14
