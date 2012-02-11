@@ -1,79 +1,60 @@
 ---
 jurisdiction: "BS"
 number: "132.200"
-title: "Grossratsbeschluss betreffend Sitzverteilung des Grossen Rats auf die Wahlkreise der Stadt und die Landgemeinden"
+title: "Grossratsbeschluss betreffend die Zahl der den Wahlkreisen der Stadt und den Gemeinden Bettingen und Riehen im Grossen Rat zustehenden Sitze"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/11188/de"
+version: "2012-02-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/132.200/versions/3168/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2939"
-format: "pdf"
+format: "lexwork"
 ---
 
 132.200
 
-Sitzverteilung des Grossen Rates: GRB
+Grossratsbeschluss betreffend die Zahl der den Wahlkreisen der Stadt und den Gemeinden Bettingen und Riehen im Grossen Rat zustehenden Sitze
 
-Grossratsbeschluss betreffend Sitzverteilung des Grossen
-Rats auf die Wahlkreise der Stadt und die Landgemeinden
-Vom 27. Juni 2007
-Der Grosse Rat des Kantons Basel-Stadt, in Ausführung von § 80
-Abs. 2 der Verfassung des Kantons Basel-Stadt vom 13. Juli 20061) und
-von § 42 Abs. 3 des Gesetzes betreffend Wahlen und Abstimmungen
-vom 21. April 19942) und nach Einsichtnahme in den Bericht des Regierungsrates Nr. 07.0748.01 vom 29. Mai 2007, beschliesst:
-In den einzelnen Wahlkreisen der Stadt und in den Landgemeinden
-werden die Mitglieder des Grossen Rats nach folgender Aufteilung gewählt:
-Wahlkreis
+Vom 8. Februar 2012 (Stand 12. Februar 2012)
 
-Wohnbevölkerung
+Der Grosse Rat des Kantons Basel-Stadt,
 
-Mitglieder
+gestützt auf § 80 Abs. 2 der Verfassung des Kantons Basel-Stadt vom 23. März 2005[^1] und § 42 Abs. 3 des Gesetzes betreffend Wahlen und Abstimmungen (Wahlgesetz) vom 21. April 1994[^2], und nach Einsichtnahme in den Ratschlag und Entwurf des Regierungsrates Nr. 12.0123.01 vom 24. Januar 2012,
 
-Grossbasel-Ost
-Grossbasel-West
-Kleinbasel
-Riehen
+beschliesst:
 
-50'610
-66'318
-49'630
-20'370
+In den einzelnen Wahlkreisen der Stadt Basel und in den Gemeinden Bettingen und Riehen werden die Mitglieder des Grossen Rats nach folgender Aufteilung gewählt:
 
-27
-35
-26
-11
+Wahlkreis Wohnbevölkerung Anzahl Sitze
 
-Zwischentotal
+Grossbasel-Ost 50'373 27
 
-186'928
+Grossbasel-West 63'824 34
 
-99
+Kleinbasel 49'019 27
 
-Bettingen
-Total Kanton
+Riehen 20'602 11
 
-1'151
+Bettingen 1’132 1
 
-1
+Total Kanton 184'950 100
 
-188'079
+Diese Sitzverteilung findet erstmals für die Gesamterneuerungswahl des Grossen Rats im Jahre 2012 ihre Anwendung. Auf diesen Zeitpunkt wird der Grossratsbeschluss betreffend die Sitzverteilung des Grossen Rats auf die Wahlkreise der Stadt und die Landgemeinden vom 27. Juni 2007 aufgehoben.
 
-100
+Dieser Beschluss ist zu publizieren.[^3]
 
-Diese Sitzverteilung findet erstmals für die Wahl des Grossen Rats
-im Jahre 2008 ihre Anwendung.
-Auf diesen Zeitpunkt tritt der Grossratsbeschluss betreffend die
-Verteilung der Mitglieder des Grossen Rats auf die Wahlkreise der
-Stadt und die Landgemeinden vom 3. Dezember 2003 ausser Kraft.
-Dieser Beschluss ist zu publizieren.3)
+KB 11.02.2012
 
-1)
+# Änderungstabelle - Nach Beschluss
 
-SG 111.100.
-SG 132.100.
-3)
-Wirksam seit 1. 7. 2007.
-2)
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 08.02.2012 | 12.02.2012 | Erlass | Erstfassung | KB 11.02.2012 |
 
-1
-1. 10. 2007 77
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.02.2012 | 12.02.2012 | Erstfassung | KB 11.02.2012 |
+
+[^1]: SG 111.100.
+[^2]: SG 132.100.
+[^3]: Wirksam seit 12. 2. 2012.
