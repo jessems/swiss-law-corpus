@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05"
 title: "Loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/178391/fr"
+version: "2012-02-15"
+source: "https://www.lexfind.ch/tolv/178392/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31701"
 format: "pdf"
 ---
@@ -89,24 +89,29 @@ rapport de l’organe de révision.
 3 A la demande du service de l’assurance-maladie, les assureurs sont tenus de fournir tous autres renseignements utiles, y compris d’ordre statistique, sur leurs activités dans le
 canton.
 
-Section 5 Primes
-Art. 10 Recouvrement
-1 Les assurés sont tenus de payer régulièrement leurs primes.
-2 Les assureurs informent le département de toute procédure entreprise auprès de leurs assurés domiciliés en Suisse pour le recouvrement de leurs primes ou participations. (8)
+Section 5(26) Contentieux résultant du non-paiement des primes et des participations aux coûts
+Art. 10(26) Principe
+Les assurés sont tenus de payer régulièrement leurs primes et participations aux coûts de l’assurance obligatoire des soins.
 
-3 Le droit à des participations aux frais de maladie ou à des primes arriérées s'éteint cinq ans après la fin du mois pour lequel la participation était due et cinq ans après la fin de
-l'année civile pour laquelle la prime était due.(9)
-4 Les primes et les participations échues, ainsi que les intérêts moratoires et les frais de poursuites sont payés par l'Etat dès la production d'un acte de défaut de biens par l'assureur.
-L'article 23A, alinéa 5, de la présente loi est réservé.(9)
-5 Pour autant qu'il ait fait preuve de la diligence commandée par les circonstances et qu'il n'ait pas suspendu le versement des prestations, l'assureur peut demander à l'Etat le
-remboursement des primes et des participations échues, ainsi que des intérêts moratoires et des frais de poursuites, sous imputation des subsides déjà versés, dès la constatation par
-le service de l'assurance-maladie de l'insolvabilité notoire de l'assuré. L'article 23A, alinéa 5, de la présente loi est réservé. (9)
-6 Dès qu’il perçoit les primes de l’Etat, l’assureur est tenu de rémunérer directement les fournisseurs de prestations. (9)
-7 Les créances irrécouvrables remboursées aux assureurs sont imputées sur le budget global des subsides fédéraux et cantonaux, au sens de l’article 66 LAMal. (9)
-Art. 11 Action récursoire
-1 L’Etat a une action récursoire contre l’assuré à raison des primes, franchises et participations versées en application de l’article 10.
-2 Les décisions exécutoires de l’Etat, concernant cette action récursoire, sont assimilées aux jugements exécutoires prévus à l’article 80 de la loi fédérale sur la poursuite pour dettes et
-la faillite.
+Art. 10A(26) Non-paiement des primes et des participations aux coûts
+1 Le service de l’assurance-maladie est compétent pour la prise en charge du contentieux des assurés insolvables prévu par l’article 64a, alinéa 4, LAMal.
+2 Les assureurs lui annoncent :
+a) à sa demande, les personnes soumises à l’assurance obligatoire des soins, domiciliées dans le canton, qui font l’objet de poursuites;
+b) les débiteurs concernés et, pour chacun, le montant total des créances relevant de l’assurance obligatoire des soins (primes et participations aux coûts arriérées, intérêts
+moratoires et frais de poursuite) pour lesquelles un acte de défaut de biens ou un titre équivalent a été délivré durant la période considérée, en vue d’une prise en charge
+forfaitaire par le canton dans les limites du droit fédéral.
+3 Par règlement, le Conseil d’Etat :
+a) désigne l’organe de contrôle prévu par l’article 64a, alinéa 3, LAMal. Il peut déléguer au service de l’assurance-maladie la compétence de désigner, dans des situations
+particulières, un organe de contrôle spécifique;
+b) précise les conditions et les modalités de la prise en charge forfaitaire des créances ainsi que les procédures y relatives;
+c) dresse la liste des décisions et titres considérés comme équivalents à un acte de défaut de biens.
+4 Le service de l’assurance-maladie est habilité à conclure avec les assureurs des conventions précisant les aspects de la gestion du contentieux de l’assurance obligatoire des soins
+qui ne sont pas précisés par le droit fédéral ou, à défaut de telles conventions, à édicter des directives administratives nécessaires à cet effet.
+5 Les créances irrécouvrables remboursées aux assureurs sont imputées sur le budget global des subsides cantonaux et fédéraux, au sens de l’article 66 LAMal.
+Art. 11(26) Rétrocession de l’assureur au canton
+1 Conformément à l’article 64a, alinéa 5, LAMal, l’assureur rétrocède au service de l’assurance-maladie 50% du montant recouvré de la dette de l’assuré dès le paiement de tout ou
+partie de cette dernière à l’assureur.
+2 La sous-traitance du recouvrement des créances est interdite aux assureurs.
 
 Chapitre IV Fournisseurs de prestations
 Art. 12 Obligation d’information
@@ -175,11 +180,11 @@ f) disposer d'un service d'urgence et/ou d'une permanence médicale, selon la pl
 (RUG);
 g) respecter les conditions de travail telles que prévues dans les lois, les règlements et/ou les conventions collectives de travail applicables en la matière, s'agissant notamment
 du salaire, de l'horaire de travail ou des prestations sociales;
+
 h) former du personnel de santé en fonction de ses capacités;
 i) disposer d'un outil de surveillance de la qualité.
 Art. 16D(25) Contrôles et sanctions
 1 Les établissements au bénéfice d'un mandat de prestations font l'objet de contrôles par le département chargé de la santé portant notamment sur le respect de la planification et de
-
 l'affectation de la participation cantonale.
 2 Sur proposition du département chargé de la santé, le Conseil d'Etat peut résilier le mandat de prestations, réduire le montant de la participation financière octroyée et/ou en exiger la
 restitution totale ou partielle lorsque :
@@ -220,6 +225,8 @@ Art. 19(15) Réduction des primes par les subsides cantonaux
 1 Conformément aux articles 65 et suivants LAMal, l’Etat de Genève accorde aux assurés de condition économique modeste (ci-après : ayants droit) des subsides destinés à la
 couverture totale ou partielle des primes de l’assurance-maladie.
 2 La participation du canton à la réduction des primes est inscrite au budget de l’Etat.
+3 Le service de l’assurance-maladie est chargé du versement des subsides destinés à la réduction des primes. Il est également compétent pour l’échange des données avec les
+assureurs selon l’article 65, alinéa 2, LAMal.(26)
 Art. 20 Ayants droit
 1 Sous réserve des exceptions prévues par l’article 27, les subsides sont destinés :
 a) aux assurés de condition économique modeste;
@@ -253,13 +260,13 @@ limites de revenu fixées conformément à l'article 21. Cette liste est établi
 2 Le droit aux subsides est ouvert pour l'année civile à venir. (14)
 3 Le service de l'assurance-maladie établit le fichier des ayants droit. Il fait parvenir à chaque assureur la liste de ses assurés bénéficiaires d'un subside à déduire sur le montant de
 leurs primes.
+
 4 Il adresse une attestation à chaque bénéficiaire. Cette attestation présente le montant du subside accordé, la date à partir de laquelle le droit au subside prend naissance et le nom
 de l'assureur. Ce document doit être conservé par le bénéficiaire.
 5 S’agissant des assurés visés par l’article 20, alinéas 2 et 3, lorsque leur situation économique justifie l’octroi de subsides, ils peuvent présenter une demande dûment motivée,
 accompagnée des pièces justificatives, au service de l’assurance-maladie.(10)
 6 Il en va de même pour les assurés qui font l'objet d'une remise d'impôts. (17)
 7 Le non-respect des délais fixés par le Conseil d'Etat entraîne la péremption du droit aux subsides pour l'année concernée. (17)
-
 Art. 23A(11) Bénéficiaires des prestations du service (19)
 1 Le service (19) communique régulièrement au service de l’assurance-maladie le nom des bénéficiaires de prestations complémentaires à l’AVS/AI, la date d’ouverture du droit aux
 subsides et, cas échéant, la date de fin du droit aux subsides.
@@ -270,9 +277,6 @@ Département fédéral de l’intérieur.
 l’assureur.
 4 Le service de l’assurance-maladie transmet régulièrement à chaque assureur par fichier informatique la liste de ses assurés bénéficiaires d’un subside à déduire sur le montant de
 leurs primes.
-5 En cas de remboursement de l’arriéré de primes par l’Etat, conformément à l’article 10, alinéas 4 et 5, de la présente loi, l’assureur, dont l’assuré est bénéficiaire des prestations
-complémentaires à l’AVS/AI et qui est en demeure pour le paiement de la différence entre la prime moyenne cantonale déterminée par le Département fédéral de l’intérieur et la prime
-effectivement versée, ne peut pas prétendre au remboursement de cette différence.
 Art. 24(8) Assuré imposé à la source domicilié en Suisse
 1 L'assuré imposé à la source de condition économique modeste doit présenter une requête dûment motivée au service de l'assurance-maladie, accompagnée des documents justifiant
 de sa situation de revenus et de sa fortune.
@@ -310,12 +314,12 @@ Art. 29 Paiement des subsides
 1 Les subsides sont versés directement aux assureurs pour être intégralement déduits des primes des ayants droit. (1)
 2 Le Conseil d'Etat fixe par règlement les modalités de paiement. (7)
 Art. 30(7)
-Art. 31 Conditions de paiement
-1 Pour recevoir les subsides, les assureurs doivent :
-a) attester que les subsides sont entièrement déduits des cotisations des intéressés;
-b) renoncer à suspendre ou à compenser leurs prestations avec les primes de l’assurance obligatoire des soins, lorsque les subsides les couvrent intégralement;
-c) établir sur demande du service de l’assurance-maladie la liste des ayants droit.
-2 Le montant des subsides accordés par l’Etat à l’assuré figure sur son certificat d’assurance ou sur les décomptes de primes.
+Art. 31(26) Conditions de paiement
+1 Pour recevoir les subsides, les assureurs doivent exécuter leurs tâches conformément au droit fédéral.
+2 Le Conseil d’Etat fixe par règlement :
+a) les délais concernant les différentes annonces à effectuer en application du droit fédéral dans le cadre de l’attribution des subsides;
+b) les données personnelles relatives aux assurés que les assureurs doivent communiquer au service de l’assurance-maladie dans le cadre de ces annonces;
+c) les modalités d’échanges garantissant la sécurité des données.
 Art. 32(7) Changement d’assureur
 En cas de changement d'assureur, l'assuré doit annoncer au service de l'assurance-maladie dans les meilleurs délais, mais au plus tard à la fin de l'année civile en cours, le nom de
 son nouvel assureur pour bénéficier du subside.
@@ -324,6 +328,8 @@ Art. 33(14) Subsides indûment touchés
 2000.
 2 Lorsque des subsides ont été indûment touchés par un bénéficiaire des prestations du service (19), ce service peut en demander la restitution au nom et pour le compte du service de
 l'assurance-maladie.
+3 Lorsque les subsides ont été indûment touchés par un bénéficiaire des prestations de l’Hospice général, cet établissement peut en demander la restitution au nom et pour le compte
+du service de l’assurance-maladie. (26)
 Art. 34(7) Incitation
 Les assurés, en particulier ceux recevant des subsides, sont incités à choisir les assureurs proposant dans le canton les primes les plus modiques.
 
@@ -334,13 +340,13 @@ Art. 35(5) Opposition
 de l'autorité qui les a rendues, à l'exception des décisions d'ordonnancement de la procédure.
 2 L'opposition doit être motivée et contenir des conclusions. Elle peut être écrite ou orale. Le règlement d'exécution fixe la procédure. (9)
 3 La procédure d'opposition est gratuite. (9)
+
 4 La décision sur opposition doit être rendue dans un délai approprié. Elle est écrite et motivée. Elle mentionne expressément le délai de recours et l’autorité auprès de laquelle il peut
 être formé recours.(9)
 Art. 36(24) Recours
 1 Les décisions sur opposition, et celles contre lesquelles la voie de l’opposition n’est pas ouverte, peuvent faire l’objet d’un recours auprès de la chambre des assurances sociales de
 la Cour de justice, dans un délai de 30 jours à partir de leur notification.
 2 La procédure devant la chambre des assurances sociales de la Cour de justice est réglée par les articles 89A à 89I de la loi sur la procédure administrative, du 12 septembre 1985.
-
 Art. 36A(9) Révision et reconsidération
 1 Les décisions et les décisions sur opposition formellement passées en force sont soumises à révision si l'assuré ou les organes d'exécution de la LAMal et de la présente loi
 découvrent subséquemment des faits nouveaux importants ou trouvent des nouveaux moyens de preuve qui ne pouvaient être produits avant.
@@ -405,7 +411,7 @@ Art. 45 Procédure
 2 Si le cas n’a pas été soumis à un organisme de conciliation prévu par convention, le président du tribunal tente de concilier les parties.
 3 En cas d’échec, le tribunal statue après avoir permis aux parties de s’expliquer, soit oralement, soit par un échange de mémoires si la nécessité s’en fait sentir, et après avoir procédé
 à toute mesure probatoire utile. Il établit les faits d’office et apprécie librement les preuves.
-4 Les règles générales de procédure de la loi de procédure administrative, du 12 septembre 1989, s’appliquent pour le surplus, notamment en ce qui concerne la récusation des
+4 Les règles générales de procédure de la loi sur la procédure administrative, du 12 septembre 1985, s’appliquent pour le surplus, notamment en ce qui concerne la récusation des
 membres du tribunal et l’établissement des faits.
 5 Les jugements motivés sont communiqués aux parties par écrit dans les 30 jours, ainsi qu’à l’office fédéral des assurances sociales, avec indication des voies de recours prévues à
 l’article 91 LAMal et aux articles 57, alinéa 4, et 110, alinéa 1, de la loi fédérale sur l’assurance-accidents, ainsi que les noms des juges qui ont siégé.
@@ -417,6 +423,7 @@ d’écriture), ainsi qu’un émolument global n'excédant pas 15 000 F. (21)
 
 Chapitre VIII Sanctions
 Art. 47 Amende administrative
+
 1 Le département peut infliger une amende de 100 F à 50 000 F à toute personne qui a contrevenu intentionnellement ou par négligence à la présente loi et à ses dispositions
 d’exécution.
 2 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une société en nom collectif ou d’une entreprise à raison individuelle, les
@@ -424,7 +431,6 @@ sanctions sont applicables aux personnes qui ont agi ou auraient dû agir en son
 solidairement des amendes. Les sanctions sont applicables directement aux sociétés ou entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes
 responsables.
 3 Le département peut ordonner la publication de sa décision dans la Feuille d’avis officielle ou selon d’autres modalités.
-
 4 L’amende peut être cumulée avec les autres sanctions administratives prévues par la loi sur la santé, du 7 avril 2006. (12)
 5 Les dispositions pénales de la LAMal sont réservées.
 
@@ -455,6 +461,10 @@ Modification du 23 septembre 2011
 de la modification du 23 septembre 2011 et jusqu'au 31 décembre 2014 au plus tard, un établissement hospitalier qui n'aurait pas été pris en compte lors de la planification.(25)
 6 Dans l'attente des structures tarifaires communes à l'échelon national pour la psychiatrie, la réadaptation et la gériatrie, les prestations sont rémunérées selon le mode de
 financement valable à l'entrée en vigueur de la modification du 23 septembre 2011.(25)
+Modification du 15 décembre 2011
+
+7 L’Etat a une action récursoire contre les assurés à raison des primes, participations aux coûts, frais de poursuite et intérêts moratoires payés par le service de l’assurance-maladie en
+rachat d’actes de défaut de biens délivrés avant l’entrée en vigueur de la modification du 19 mars 2010 de l’article 64a LAMal.(26)
 
 RSG
 
@@ -526,6 +536,7 @@ Entrée en vigueur
 02.07.2010
 26.09.2010
 23.09.2011
+15.12.2011
 
 01.01.2009
 11.11.2008
@@ -535,6 +546,7 @@ Entrée en vigueur
 31.08.2010
 01.01.2011
 01.01.2012
+15.02.2012
 
 Modifications :
 1. n. : 23A; n.t. : 29/1; a. : 29/2-3
@@ -571,3 +583,6 @@ n.t. : 20/3, 23/6, 23/7, 37/c
 23. a. : 40/2 phr. 2
 24. n.t. : 36, 38/3, 40/1a, 45/1
 25. n. : chap. IVA, 16A, 16B, 16C, 16D, 16E, 16F, 16G, 16H, 51/5, 51/6
+26. n. : 10A, 19/3, 33/3, 51/7;
+n.t. : section 5 du chap. III, 10, 11, 31;
+a. : 23A/5
