@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 3 05.01"
 title: "Règlement d’exécution de la loi d’application de la loi fédérale sur l’assurance-maladie"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176763/fr"
+version: "2012-02-15"
+source: "https://www.lexfind.ch/tolv/176764/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31537"
 format: "pdf"
 ---
@@ -48,16 +48,40 @@ Art. 6 Affiliation d’office
 1 Le service affilie d’office les personnes soumises à l’obligation d’assurance qui refusent ou négligent de s’affilier conformément à la loi fédérale.
 2 L’assureur auprès duquel l’affiliation d’office a lieu est choisi selon la clé de répartition fixée à l’article 7 du présent règlement.
 Art. 7 (8) Clé de répartition
-1 Les affiliations d'office sont réparties parmi les assureurs dont la prime mensuelle est égale ou inférieure à la prime moyenne cantonale déterminée par l'office fédéral de la santé
-publique (ci-après : OFSP) et dont l'effectif, connu et établi par l'OFSP, est supérieur à 250 assurés.
+1 Les affiliations d’office sont réparties entre les assureurs-maladie selon des critères fixés par le service, qui garantissent une répartition équitable et le respect du principe de
+neutralité concurrentielle de l’Etat.(22)
 2 Cette répartition se fait proportionnellement à l'effectif des assurés connu et établi par l'OFSP.
-Art. 8 (14) Présentation des actes de défaut de biens par les assureurs
-Les actes de défaut de biens mentionnés à l'article 10, alinéa 4, de la loi doivent être présentés au service par les assureurs dans un délai de 180 jours dès leur délivrance.
-Art. 8A (17) Action récursoire
-1 Le service du contentieux de l'administration fiscale cantonale est chargé de l'action récursoire prévue par l'article 11, alinéa 1, de la loi.
-2 A cet effet, le service lui transmet mensuellement les actes de défaut de biens rachetés aux assureurs.
-Art. 9 Constatation de l’insolvabilité notoire
-La constatation, par le service, de l’insolvabilité notoire d’un assuré est faite pour une durée d’une année, à moins que l’assuré ne revienne à meilleure fortune pendant ce délai.
+
+Chapitre IIA(22) Non-paiement des primes et des participations aux coûts
+Art. 8 (22) Organe de contrôle
+1 L’organe de révision externe de l’assureur exerce en principe la fonction d’organe de contrôle chargé d’attester l’exactitude des données communiquées au service.
+2 Lorsque l’organe de révision externe de l’assureur ne présente pas les garanties nécessaires, le service désigne une autre instance comme organe de contrôle.
+Art. 8A (22) Décisions équivalentes à un acte de défaut de biens
+Sont considérées comme équivalentes à un acte de défaut de biens les décisions qui octroient des prestations financières en application :
+a) des articles 45D et suivants de la loi en matière de chômage, du 11 novembre 1983, lorsque les revenus et la fortune des bénéficiaires sont inférieurs aux barèmes de l’aide
+sociale (emplois de solidarité);
+b) de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007;
+c) de la loi sur les prestations fédérales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 14 octobre 1965;
+d) de la loi sur les prestations cantonales complémentaires à l’assurance-vieillesse et survivants et à l’assurance-invalidité, du 25 octobre 1968.
+Art. 8B (22) Titres équivalents à un acte de défaut de biens
+Sont considérés comme équivalents à un acte de défaut de biens les titres suivants :
+a) avis de suspension de faillite faute d’actif;
+b) avis de suspension de la liquidation d’une succession faute d’actif;
+c) procès-verbal de saisie selon l'article 115, alinéa 1, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, s'il n'y a pas de biens saisissables;
+d) procès-verbal de saisie selon l'article 115, alinéa 2, de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, lorsque les biens saisissables sont insuffisants;
+e) décisions exécutoires des instances judiciaires et des autorités administratives des Etats membres de l'Union européenne, de l'Islande et de la Norvège concernant le
+recouvrement des primes et participations aux coûts impayées.
+Art. 8C (22) Annonce relative aux poursuites
+1 Sur demande du service, les assurés au bénéfice des prestations financières mentionnées à l’article 8A ne font pas l’objet de poursuites.
+2 Le service transmet aux assureurs la liste de ces assurés une fois par trimestre.
+Art. 8D (22) Prise en charge forfaitaire des créances faisant l’objet d’un acte de défaut de biens, d’une décision ou d’un titre équivalent
+1 Le service refuse la prise en charge forfaitaire d’une créance faisant l’objet d’un acte de défaut de biens, d’une décision ou d’un titre équivalent lorsque la créance est injustifiée et ne
+remplit pas les conditions du droit fédéral.
+2 Lorsque l’assureur constate qu’un autre débiteur de la créance faisant l’objet d’un acte de défaut de biens est solvable, il doit le mettre en poursuite.
+Art. 8E(22) Echange de données
+1 Les échanges entre les assureurs et le service se font par fichiers électroniques.
+2 Les fichiers électroniques des assureurs sont compatibles avec ceux du service.
+Art. 9 (22)
 
 Chapitre III Subsides
 Art. 10(16) Assurés présumés ne pas être de condition économique modeste
@@ -65,6 +89,7 @@ Assurés disposant d'une fortune brute ou d'un revenu annuel brut importants
 
 1 Est considérée comme importante au sens de l'article 20, alinéa 2, de la loi la fortune brute qui excède 250 000 F, telle que retenue par l'administration fiscale cantonale sur la base
 de la loi sur l'imposition des personnes physiques, du 27 septembre 2009. L'abattement de la valeur fiscale d'immeubles de 4% par année d'occupation continue par le même
+
 propriétaire ou usufruitier – jusqu'à concurrence de 40% – au sens de l'article 50, lettre e, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, n'est pas pris en
 compte. (18)
 2 Est considéré comme important au sens de l'article 20, alinéa 2, de la loi le revenu annuel brut qui dépasse 150 000 F, tel que retenu par l'administration fiscale cantonale sur la base
@@ -97,7 +122,6 @@ b) lorsque l'assuré n'a pas de domicile commun avec ses parents et que son reve
 inférieur à 15 000 F, son droit aux subsides est calculé conformément à la lettre a;
 c) lorsque les parents de l’assuré précité sont domiciliés à l’étranger ou décédés, son droit au subside est déterminé conformément à l’alinéa 6.
 8 Pour l'application de l'alinéa 7, est déterminant l'âge de l'assuré le 1 er janvier de l'année d'ouverture du droit aux subsides.
-
 9 Lorsque le revenu calculé selon l'alinéa 7 est inférieur à la limite fixée par les alinéas 4 et 5, le subside est calculé en application de l'alinéa 6.
 Art. 10A(16) Délai pour les demandes de subsides présentées par les assurés visés par l'article 10
 Des subsides ne peuvent être octroyés que pour les demandes adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Le service n'entre pas en
@@ -166,29 +190,27 @@ il est égal à la moitié de la prime moyenne cantonale fixée par le Départem
 Département fédéral de l'intérieur, arrondie au franc supérieur.
 4 Le versement des subsides cesse le jour du départ de Suisse de l'assuré bénéficiaire.
 Art. 11A(17) Assurés au bénéfice de prestations de l'Etat
-1 Les bénéficiaires de prestations de l'Hospice général obtiennent le subside partiel maximum, tel que défini à l'article 11, alinéas 1 à 3, ainsi qu'un complément destiné à couvrir le
-solde de la prime d'assurance-maladie obligatoire des soins, défini par l'article 21, alinéa 2, lettre c, de la loi sur l'aide sociale individuelle, du 22 mars 2007, respectivement par
-l'article 6, alinéa 1, lettre b, de la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994. Toutefois, ce complément ne peut dépasser le
-montant de la prestation d'aide sociale calculé par l'Hospice général en application des lois précitées.
-2 Le subside partiel défini à l'alinéa 1 est également accordé lorsqu'il permet d'éviter le recours aux prestations prévues par la loi sur l'aide sociale individuelle, du 22 mars 2007,
-respectivement par la loi sur les prestations cantonales accordées aux chômeurs en fin de droit, du 18 novembre 1994.
+1 Les bénéficiaires de prestations de l’Hospice général obtiennent le subside partiel maximum, tel que défini à l’article 11, alinéas 1 à 3, du présent règlement ainsi qu’un complément
+destiné à couvrir le solde de la prime d’assurance-maladie obligatoire des soins, défini par l’article 21, alinéa 2, lettre c, de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars
+2007. Toutefois, ce complément ne peut dépasser le montant de la prestation d’aide sociale calculé par l’Hospice général en application de la loi précitée.(22)
+2 Le subside partiel défini à l’alinéa 1 est également accordé lorsqu’il permet d’éviter le recours aux prestations prévues par la loi sur l’insertion et l’aide sociale individuelle, du 22 mars
+2007.(22)
 3 Au cas où un bénéficiaire cesse d'avoir droit aux prestations de l'Hospice général en cours d'année, son subside partiel, tel que défini à l'alinéa 1, est maintenu jusqu'à la fin de
 l'année en cours. En cas de justes motifs, le service peut, à la demande de l'Hospice général, ne pas maintenir ce subside.
 4 L'Hospice général et le service se communiquent par fichier électronique les données nécessaires à l'application des alinéas 1 à 3.
-5 Ont droit à un subside égal au montant de leur prime d'assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le
-Département fédéral de l'intérieur :
-a) les personnes qui exercent un emploi de solidarité, en application de la loi en matière de chômage, du 11 novembre 1983, lorsque leurs revenus et leur fortune sont inférieurs
-aux barèmes de l'aide sociale;
-b) les personnes qui, en leur qualité de réfugiés statutaires, bénéficient des prestations d'aide sociale par l'intermédiaire de Caritas Genève.
-6 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire en vertu de l’alinéa 5, il peut exceptionnellement couvrir la prime effective facturée par l’assureur jusqu’au
-prochain terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département
-fédéral de l’intérieur.
+5 Ont droit à un subside égal au montant de leur prime d’assurance obligatoire des soins, mais au maximum au montant correspondant à la prime moyenne cantonale fixée par le
+Département fédéral de l’intérieur :
+a) les personnes qui exercent un emploi de solidarité, en application des articles 45D et suivants de la loi en matière de chômage, du 11 novembre 1983, lorsque leurs revenus et
+leur fortune sont inférieurs aux barèmes de l’aide sociale;
+b) les personnes visées à l’article 11, alinéa 4, lettres c et e, de la loi sur l’insertion et l’aide sociale individuelle, du 22 mars 2007;
+c) les enfants pris en charge par le service de protection des mineurs dont les parents sont bénéficiaires de prestations d’aide sociale. (22)
+6 Lorsqu’un subside est octroyé en cours d’année à un bénéficiaire en vertu de l’alinéa 5, il peut exceptionnellement couvrir la prime effective facturée par l’assureur jusqu’au prochain
+terme de résiliation du contrat d’assurance. Passé ce délai, le subside est limité au montant correspondant à la prime moyenne cantonale fixée par le Département fédéral de l’intérieur.
 Art. 11B(17) Attribution des subsides
 1 Est considérée comme dernière taxation au sens de l'article 23, alinéa 1, de la loi, la taxation définie à l'article 2A du règlement d'exécution de la loi sur le revenu déterminant le droit
 aux prestations sociales cantonales, du 6 décembre 2006. Les situations visées par les articles 13A à 13D du présent règlement sont réservées.(16)
 2 Lorsque la taxation est notifiée après le 30 novembre de l'année d'ouverture du droit aux subsides, ceux-ci sont accordés, en application de l'article 4, lettre a, du règlement
 d'exécution de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 6 décembre 2006, sur demande adressée au service avant le 31 décembre de cette
-
 même année. La demande est accompagnée des pièces justificatives nécessaires pour établir le droit. Le service n'entre pas en matière sur les demandes présentées hors délai.
 3 Des subsides ne peuvent être octroyés que pour les demandes adressées au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Le service n'entre pas en
 matière sur les demandes présentées hors délai.
@@ -200,8 +222,12 @@ prestations sociales cantonales, du 6 décembre 2006. Les situations visées par
 Art. 13(15) Assuré domicilié à l'étranger : revenu déterminant et attribution des subsides
 1 La demande prévue par l'article 24A, alinéa 1, de la loi doit être adressée au service avant le 31 décembre de l'année d'ouverture du droit aux subsides. Ce droit porte sur toute
 l'année, avec effet rétroactif au 1er janvier au plus tôt. Le service n'entre pas en matière sur les demandes présentées hors délai.
-2 Le revenu déterminant au sens de l'article 24A, alinéa 2, de la loi se calcule conformément à l'article 4, lettre a, du règlement d'exécution de la loi sur le revenu déterminant le droit
-aux prestations sociales cantonales, du 6 décembre 2006. Les situations visées par les articles 13A à 13D du présent règlement sont réservées.(16)
+2 Le revenu déterminant au sens de l’article 24A, alinéa 2, de la loi se calcule conformément à l’article 4, lettre a, du règlement d’exécution de la loi sur le revenu déterminant le droit
+aux prestations sociales cantonales, du 6 décembre 2006.(22)
+3 Au revenu ainsi calculé est appliqué le facteur de correction tel que défini chaque année par le Département fédéral de l’intérieur pour chaque Etat membre de la Communauté
+européenne ainsi que pour l’Islande et la Norvège, en vertu de l’article 6, alinéa 2, de l’ordonnance fédérale concernant la réduction des primes dans l’assurance-maladie en faveur des
+rentiers qui résident dans un Etat membre de la Communauté européenne, en Islande ou en Norvège, du 3 juillet 2001.(22)
+4 Les situations visées par les articles 13A à 13D du présent règlement sont réservées. (22)
 Art. 13A(16) Aggravation de la situation
 1 Les assurés non bénéficiaires de subsides et les assurés bénéficiant de subsides en application de l'article 10B, alinéa 3, du présent règlement dont la situation économique s’est
 durablement et notablement aggravée entre l’année de référence pour l’octroi des subsides et l’année d’ouverture du droit aux subsides peuvent solliciter l’octroi de ces derniers par une
@@ -213,6 +239,8 @@ déterminant calculé en application de la loi sur le revenu déterminant le dro
 lettre a, du règlement d’exécution de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 6 décembre 2006, respectivement pour les assurés imposés à la
 source, par le coefficient figurant à l’article 3, lettre a, du règlement d’exécution de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 6 décembre 2006. Il
 naît le 1er janvier de l’année d'ouverture du droit aux prestations. Les limites de revenus fixées à l'article 10B du présent règlement s'appliquent.
+5 Les demandes doivent être adressées au service avant le 31 décembre de l’année d’ouverture du droit aux subsides. Toutefois, si l’aggravation de la situation financière se produit
+durant le deuxième semestre de l’année, le délai pour le dépôt d’une demande selon l’alinéa 1 court jusqu’au 30 juin de l’année suivante.(22)
 Art. 13B(16) Enfant mineur supplémentaire à charge
 1 Les assurés bénéficiaires de subsides dont le groupe familial s'agrandit en cours d'année d'un ou de plusieurs enfants mineurs à charge peuvent solliciter l'octroi de subsides par une
 demande écrite adressée au service.
@@ -231,21 +259,35 @@ a) pour les personnes visées par l'article 20, alinéa 2, de la loi, il est cal
 b) pour les assurés visés par l'article 20, alinéa 3, lettre a, de la loi, il est calculé sur la base de leur situation économique effective de l'année d'ouverture du droit aux subsides,
 en application du calcul figurant à l'article 13A, alinéa 4;
 c) pour les assurés visés par l'article 20, alinéa 3, lettre b, l'article 13A, alinéa 4, s'applique uniquement au revenu qui a subi une diminution durable et notable.
+3 En dérogation à l'article 13A, alinéa 3, du présent règlement, l'aggravation de la situation économique des assurés visés par l'article 20, alinéa 2, de la loi, est considérée comme
+notable lorsqu'elle engendre une diminution de 20% ou plus du revenu déterminant calculé en application de l'article 13C, alinéa 2, lettre a, du présent règlement, par rapport au revenu
+déterminant calculé en application de l'article 10, alinéa 3, du présent règlement.(22)
 Art. 13D(16) Amélioration de la situation
 1 Les assurés ayant obtenu des subsides en application des articles 13A ou 13C du présent règlement sont tenus d’informer le service sans délai lorsque leur situation s'améliore en
 cours d'année de manière à avoir une incidence sur l'attribution des subsides.
 2 Le service détermine, en application de l'article 13A, alinéa 4, respectivement de l'article 13C, alinéa 2, du présent règlement, si le subside est maintenu.
 3 Lorsqu’il s'avère que le revenu déterminant de l’année d'octroi des subsides, calculé en application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du
+
 19 mai 2005, dépasse les limites de revenus fixées par l'article 10B du présent règlement et qu'il est supérieur d’au moins 10 000 F au revenu calculé selon l'article 13A, alinéa 4,
 respectivement selon l'article 13C, alinéa 2, du présent règlement, les subsides sont considérés comme indûment touchés. Le service en demande la restitution conformément à l’article
 33 de la loi.
 Art. 14(6) Versement des subsides aux assureurs
-1 Les subsides sont versés par le service directement aux assureurs pour être intégralement déduits des primes des ayants droit. Ils sont versés de la manière suivante :
-a) 75% des subsides engagés dans l'année en cours, calculés sur la base du décompte établi par le service au 3 e trimestre, en trois versements;
-b) les subsides restants l'année suivante, après réception du décompte annuel définitif établi par les assureurs.
-2 Toutefois, le versement des subsides restants aux assureurs n'est effectué par le service qu'aux conditions cumulatives suivantes :
-a) le décompte annuel définitif établi doit être présenté sur fichier informatique compatible avec celui du service;
-b) les subsides dont le remboursement est requis par l'assureur doivent correspondre à ceux effectivement octroyés par le service aux ayants droit.
+1 Les subsides sont versés par le service directement aux assureurs pour être intégralement déduits des primes des ayants droit. (22)
+2 Les subsides sont versés aux assureurs en 3 tranches durant l’année en cours, la dernière en septembre. (22)
+3 Le total de ces 3 tranches équivaut en principe aux 100% des subsides estimés à fin septembre. Le service revoit ce taux selon les résultats des exercices précédents. (22)
+4 L’assureur présente, avant le 31 mars de l’année suivante, le décompte annuel comprenant tous les subsides annoncés par le service jusqu’au 15 janvier de l’année suivante. (22)
+5 Le versement du solde des subsides aux assureurs n'est effectué par le service que si les subsides dont le remboursement est requis correspondent à ceux effectivement octroyés
+par le service. Dans le cas contraire, l'assureur restitue les subsides versés en trop.(22)
+Art. 14A(22) Annonces en matière de subsides
+1 Le service communique aux assureurs les informations concernant les bénéficiaires de subsides au moins une fois par mois.
+2 Dans le délai d’un mois à partir de cette annonce, l’assureur confirme au service l'enregistrement du subside ou les raisons pour lesquelles cet enregistrement n’est pas possible.
+3 Il communique dès que possible au service les changements importants concernant les assurés.
+Art. 14B(22) Données personnelles communiquées par les assureurs
+A la demande du service, l'assureur lui communique :
+a) l'effectif des nouveaux assurés;
+b) la liste des assurés dont la résiliation a été acceptée;
+c) l'effectif des assurés n'ayant pu changer d’assureur en raison du non-paiement des primes et des participations aux coûts;
+d) toute autre liste permettant au canton d'attribuer des subsides aux assurés.
 
 Chapitre IV(7) Voies de droit et assistance juridique gratuite
 Art. 15(12) Procédure d'opposition
@@ -276,6 +318,16 @@ Art. 19(7) Clause abrogatoire
 Le règlement transitoire d’application de la loi fédérale sur l’assurance-maladie, du 22 novembre 1995, est abrogé.
 Art. 20(7) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 1998.
+Art. 21(22) Dispositions transitoires
+Modifications du 8 février 2012
+
+1 Le service du contentieux de l’administration fiscale cantonale est chargé de l’action récursoire, selon l’article 51, alinéa 7, de la loi, contre l’assuré à raison des primes, franchises et
+participations payées par l’Etat pour le contentieux antérieur à l’entrée en vigueur de la modification du 19 mars 2010 concernant l’article 64a de la loi fédérale sur l’assurance-maladie,
+du 18 mars 1994.
+2 Les décisions exécutoires de l’Etat concernant les actions récursoires selon l’alinéa 1 sont assimilées aux jugements exécutoires prévus à l’article 80 de la loi fédérale sur la poursuite
+pour dettes et la faillite, du 11 avril 1889.
+3 Dans l’attente de l’entrée en vigueur de la procédure d’échange uniforme de données entre les cantons et les assureurs prévue à l’article 65, alinéa 2, de la loi fédérale sur
+l’assurance-maladie, du 18 mars 1994, le décompte annuel définitif est présenté sur un fichier électronique compatible avec celui du service.
 
 RSG
 
@@ -339,11 +391,13 @@ Entrée en vigueur
 18.05.2010
 23.06.2010
 01.01.2011
+08.02.2012
 
 21.01.2010
 18.05.2010
 06.07.2010
 01.01.2011
+15.02.2012
 
 Modifications :
 1. n.t. : 11/2
@@ -374,3 +428,6 @@ n.t. : 10B/3, 11
 19. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 20. n. : (d.: 1/2-3 >> 1/3-4) 1/2
 21. n.t. : rectification selon 7C/1, B 2 05 (18/3)
+22. n. : chap. IIA, 8B, 8C, 8D, 8E, 13/3, 13/4, 13A/5, 13C/3, 14/3, 14/4, 14/5, 14A, 14B, 21;
+n.t. : 7/1, 8, 8A, 11A/1, 11A/2, 11A/5, 13/2, 14/1, 14/2;
+a. : 9
