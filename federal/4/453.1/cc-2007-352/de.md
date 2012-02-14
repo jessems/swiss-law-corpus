@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/352"
 title: "Verordnung des EDI vom 16. Mai 2007 über Kontrollen im Rahmen des Artenschutz-Übereinkommens (Artenschutz-Kontrollverordnung)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20110101-de-pdf-a.pdf"
+version: "2012-02-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20120215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20120215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ des Artenschutz-Übereinkommens
 453.1
 
 (Artenschutz-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 1. Januar 2011)
+vom 16. Mai 2007 (Stand am 15. Februar 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 1 Absatz 2, 8 Absatz 2 Buchstabe b, 21 Absatz 2 und 30
@@ -179,138 +179,150 @@ A. Tiere und Erzeugnisse tierischer Herkunft
 Zolltarifnummer
 
 a. Tiere
-ex 0101.9011
+ex 0101.3091
 0106.1100
 0106.1200
+
+ex 0106.1300
 ex 0106.1900
-ex 0106.2000
+
+0106.2000
 0106.3100
 ex 0106.3200
+0106.3300
 ex 0106.3910–3990
+ex 0106.4900
 ex 0106.9000
 
-ex 0301.1000
-ex 0301.9200
-ex 0301.9910
-ex 0301.9980
-ex 0307.9100
-ex 9508.1000/9000
-
-8
-
-9
-
-4
+ex 0301.1100
 
 Warenbezeichnung
 
 alle Wildesel
 alle Primaten
-Wale, Delfine und Tümmler (Cetacea) sowie Sirenen und
-Seekühe (Sirenia)
+Wale, Delfine und Tümmler (Säugetiere der Ordnung der
+Cetacea); Manatis und Dugongs (Säugetiere der Ordnung der
+Seekühe); Robben, Seehunde, Seelöwen und Walrösser (Säugetiere der Unterordnung der Pinnipedia)
+Guanako (Lama guanicoe) und Vikunja (Vicugna vicugna)
 alle anderen nicht domestizierten Säugetiere, ausgenommen
-die Frettchen und alle nicht CITES9 unterstellten Nagetiere und
-gezüchtete Chinchillas
+die Frettchen und alle nicht dem CITES9 unterstellten Nagetiere
+(mit Ausnahme von Biber und Eichhörnchen) und gezüchtete
+Chinchillas
 alle Reptilien
 alle Greifvögel
 alle Papageienvögel, ausgenommen die Wellensittiche,
 Nymphensittiche, Rosenköpfchen und der Alexandersittich
+Strausse und Emus (Dromaius novaehollandiae)
 alle Wildvögel, ausgenommen die Kanarienvögel
+Insekten der CITES-Anhänge (z.B. Schmetterlinge der Gattungen Ornithoptera, Trogonoptera, Troides oder Apollofalter
+[Parnassius apollo]; Nashornkäfer [Dynastes satanas])
 alle Amphibien, ausgenommen die Frösche zu Speisezwecken
 und die Krallenfrösche zu wissenschaftlichen Zwecken;
-die wirbellosen Tierarten aus den CITES-Anhängen
+wirbellose Tierarten aus den CITES-Anhängen
 (z.B. Kaiserskorpion, gewisse Vogelspinnen, Blutegel)
-Blindbarbe (Caecobarbus geertsi), Knochenzüngler
-(Osteoglossidae), Napoleonfisch (Cheilinus undulatus)
+Blindbarbe (Caecobarbus geertsi), Knochenzüngler (Osteoglossidae)
+Napoleonfisch (Cheilinus undulatus)
 Europäischer Aal (Anguilla anguilla)
 alle Störarten (Acipenseriformes) sowie Arapaima gigas
 Napoleonfisch (Cheilinus undulatus), Riesenhai
-(Cetorhinus maximus), Sägefisch (Pristidae spp), Walhai
+(Cetorhinus maximus), Sägefisch (Pristidae spp.), Walhai
 (Rhinocodon typus) und Weisser Hai (Carcharodon carcharias)
-Korallen (Scleractinia, Antipatharia, Tubiporidae, Milleporidae,
-Stylasteridae, Corallium elatius, C. japonicum, C. konjoi, C.
-secundum)
-Lebende Wildtiere für Zirkusse und Tierschauen; Tiere aus den
-CITES-Anhängen
 
-Ursprünglich Anhang. Bereinigt gemäss Ziff. II der V des EFD vom 2. Juni 2008
-(AS 2008 2433), Ziff. I der V des EVD vom 6. Mai 2009 (AS 2009 1831) und vom
-28. Juni 2010, in Kraft seit 15. Juli 2010 (AS 2010 2955).
+ex
+ex
+ex
+ex
+
+0301.1900
+0301.9200
+0301.9910
+0301.9980
+
+8
+
+Ursprünglich Anhang. Fassung gemäss Ziff. I der V des EVD vom 31. Jan. 2012, in Kraft
+seit 15. Febr. 2012 (AS 2012 583).
 SR 0.453
+
+9
+
+4
 
 Artenschutz-Kontrollverordnung
 
-Zolltarifnummer
-
 453.1
 
+Zolltarifnummer
+
 Warenbezeichnung
+
+ex 0307.7100
+ex 0307.9100
+ex 0308.9000
+
+Mördermuscheln (Tridacnidae spp.)
+Fechterschnecken (Queen conch, Strombus gigas),
+Blaue Korallen, Rote Korallen (Corallium elatius, C. japonicum, C. konjoi, C. secundum), Schwarze Korallen, Steinkorallen
+und andere Korallenarten (wie Scleractinia, Anthipataria,
+Tubiporidae, Milleporidae, Stylasteridae)
+Lebende Wildtiere für Zirkusse und Tierschauen; Tiere aus den
+CITES-Anhängen
+
+ex 9508.1000¸9508.9000
 
 b. Lebensmittel tierischer Herkunft
 0208.3000; 0210.9100
 Fleisch von Primaten
 0208.4000; 0210.9200
-Fleisch von Walen, Delfinen, und Tümmlern (Cetacea) sowie
-von Sirenen und Seekühen (Sirenia)
+Fleisch von: Walen, Delfinen und Tümmlern (Säugetiere der
+Ordnung der Cetacea), Manatis und Dugongs (Säugetiere der
+Ordnung der Seekühe), Robben, Seehunden, Seelöwen und
+Walrössern (Säugetiere der Unterordnung der Pinnipedia)
 0208.5000; 0210.9300
 Fleisch von Reptilien
+ex 0208.6000
+Fleisch von: Guanako (Lama guanicoe) und Vikunja (Vicugna
+vicugna)
 ex 0208.9090; 0210.9990
 Fleisch von CITES-Arten
-ex 0302.6500; 0303.7500
+ex 0302.7400; 0303.2600
+Fleisch vom Europäischen Aal (Anguilla anguilla)
+ex 0302.8100; 0303.8100
 Fleisch von: Riesenhai (Cetorhinus maximus), Walhai
 (Rhincodon typus), Weissem Hai (Carcharodon carcharias)
-ex 0302.6600; 0303.7600
-Fleisch vom Europäischen Aal (Anguilla anguilla)
-ex 0302.6910; 0303.7910
+ex 0302.8910; 0303.8910
 Fleisch von: allen Störarten (Acipenseriformes) und
 Arapaima gigas
-ex 0302.6980; 0303.7980
+ex 0302.8990; 0303.8990
 Fleisch von: Napoleonfisch (Cheilinus undulatus) und Sägefisch
 (Pristidae spp.)
-ex 0304.1920; 0304.2920; Fleisch von: allen Störarten (Acipenseriformes), Arapaima gigas
-0305.3010; 0305.4910; und Europäischem Aal (Anguilla anguilla)
+ex 0304.3900; 0304.5100; Fleisch vom Europäischen Aal (Anguilla anguilla)
+0304.6900; 0304.9300;
+0305.3100; 0305.4400;
+0305.5910; 0305.6400
+ex 0304.4910; 0304.5910; Fleisch von: allen Störarten (Acipenseriformes) und Arapaima
+0304.8910; 0304.9980; gigas
+0305.3910; 0305.4910;
 0305.5910; 0305.6910
-ex 0304.1990; 0304.2990; Fleisch von: Napoleonfisch (Cheilinus undulatus), Riesenhai
-0305.3090; 0305.4990; (Cetorhinus maximus), Sägefisch (Pristidae spp.), Walhai
+ex 0304.4990; 0304.5990; Fleisch von: Napoleonfisch (Cheilinus undulatus), Riesenhai
+0304.8990;0305.3990;
+(Cetorhinus maximus), Sägefisch (Pristidae spp.), Walhai
+0305.4990; 0305.5990; (Rhincodon typus) und Weissem Hai (Carcharodon carcharias)
+0305.6990
+ex 0304.9980
+Fleisch von: Napoleonfisch (Cheilinus undulatus), Riesenhai
+(Cetorhinus maximus), Sägefisch (Pristidae spp.), Walhai
 (Rhincodon typus) und Weissem Hai (Carcharodon carcharias)
-0305.5990; 0305.6990
-ex 0304.9990
-Fleisch von: allen Störarten (Acipenseriformes), Arapaima
-gigas, Europäischem Aal (Anguilla anguilla), Napoleonfisch
-(Cheilinus undulatus), Riesenhai (Cetorhinus maximus), Sägefisch (Pristidae ssp.), Walhai (Rhincodon typus) und Weissem
-Hai (Carcharodon carcharias)
-ex 0307.9100/9900
-Fechterschnecken (Queen conch, Strombus gigas), Mördermuscheln (Tridacnidae); Blaue Korallen, Schwarze Korallen,
-Steinkorallen, Rote Korallen (Corallium elatius, C. japonicum,
-C. konjoi, C. secundum) und verschiedene andere Korallenarten
-ex 0407.0090
-Eier von Wildvögeln
-ex 1602.9089
-Fleischkonserven von Fechterschnecken (Queen conch,
-Strombus gigas) und Krokodilen (Crocodylia spp.)
-ex 1604.3000
-Kaviar von allen Störarten (Acipenseriformes)
-ex 1605.9000
-Fechterschnecken (Queen conch, Strombus gigas)
-ex 2104.1000
-Haifischflossen vom Riesenhai (Cetorhinus maximus), Walhai
-(Rhincodon typus) und Weissen Hai (Carcharodon carcharias)
-ex 3304.3000; 3304.9900
-Kaviarextrakt von allen Störarten (Acipenseriformes)
-enthaltende Produkte
-c. übrige Erzeugnisse tierischer Herkunft
-ex 0505.9090
-Vogelbälge und andere Vogelteile, roh, ausgenommen von
-Hausgeflügel und afrikanischen Zuchtstraussen
-ex 0507.1000
-Elfenbein, roh oder einfach bearbeitet, ausgenommen Mehl und
-Abfälle davon
-ex 0507.9000
-Schildpatt, roh oder einfach bearbeitet, ausgenommen Schildpattabfälle; Hörner, Geweihe und Schnäbel
-ex 0508.0099
-Blaue Korallen, Schwarze Korallen, Steinkorallen, Rote
-Korallen (Corallium elatius, C. japonicum, C. konjoi,
-C. secundum) und verschiedene andere Korallenarten
+ex 0305.7100
+Flossen von: Riesenhai (Cetorhinus maximus), Walhai
+(Rhincodon typus), Weissem Hai (Carcharodon carcharias)
+ex 0305.7200; 0305.7900
+Fischköpfe, Schwänze und Blasen von: allen Störarten (Acipenseriformes), Arapaima gigas, Europäischem Aal (Anguilla
+anguilla), Napoleonfisch (Cheilinus undulatus), Riesenhai
+(Cetorhinus maximus), Sägefisch (Pristidae spp.), Walhai
+(Rhincodon typus) und Weissem Hai (Carcharodon carcharias)
+ex 0307.7100; 0307.7900
+Mördermuscheln (Tridacnidae)
 
 5
 
@@ -322,92 +334,124 @@ Zolltarifnummer
 
 Warenbezeichnung
 
-ex 0510.0000
+ex 0307.9100; 0307.9900
+ex 0407.1990; 0407.2990;
+0407.9090
+ex 1602.9089
 
-graue Ambra, Zibet, Moschus, Bärengalle, Schlangengiftdrüsen
-von Brillenschlangen (Naja naja)
-tote Blutegel, Samen geschützter Tiere (z.B. Elefantensamen,
-Nashornsamen)
-Fette und Öle von Walen
-Walrat (Spermaceti)
-Schlangengift von CITES-Arten (z.B. von Brillenschlange Naja
-naja)
-Gewebeproben von CITES-Arten
-Blut und Blutbestandteile von CITES-Arten
+Fechterschnecken (Queen conch, Strombus gigas)
+Eier von Wildvögeln
+
+ex 1604.3100
+ex 1605.5900
+ex 2104.1000
+ex 3304.3000; 3304.9900
+
+Fleischkonserven von Fechterschnecken (Queen conch,
+Strombus gigas) und Krokodilen (Crocodylia spp.)
+Kaviar von allen Störarten (Acipenseriformes)
+Fechterschnecken (Queen conch, Strombus gigas)
+Haifischflossensuppe von: Riesenhai (Cetorhinus maximus),
+Walhai (Rhincodon typus) und Weissem Hai (Carcharodon
+carcharias)
 Kaviarextrakt von allen Störarten (Acipenseriformes)
 enthaltende Produkte
+
+c. übrige Erzeugnisse tierischer Herkunft
+ex 0505.9090
+Vogelbälge und andere Vogelteile, roh, ausgenommen von
+Hausgeflügel und afrikanischen Zuchtstraussen
+ex 0507.1000
+Elfenbein, roh oder einfach bearbeitet, inklusive Mehl und
+Abfälle davon
+ex 0507.9000
+Schildpatt, roh oder einfach bearbeitet, inklusive Schildpattabfälle; Hörner, Geweihe und Schnäbel
+ex 0508.0099
+Blaue Korallen, Schwarze Korallen, Steinkorallen, Rote
+Korallen (Corallium elatius, C. japonicum, C. konjoi,
+C. secundum) und verschiedene andere Korallenarten
+ex 0510.0000
+graue Ambra, Zibet, Moschus, Bärengalle, Schlangengiftdrüsen
+von Brillenschlangen (Naja naja)
+ex 0511.9980
+tote Blutegel, Samen geschützter Tiere (z.B. Elefantensamen,
+Nashornsamen)
+ex 1504.3010–3099
+Fette und Öle von Walen
+ex 1521.9010–9020
+Walrat (Spermaceti)
+ex 3001.9000
+Schlangengift von CITES-Arten (z.B. von Brillenschlange
+[Naja naja])
+ex 3001.2000
+Gewebeproben von CITES-Arten
+ex 3002.1000; 3002.9000
+Blut und Blutbestandteile von CITES-Arten
+ex 3304.3000; 3304.9900
+Kaviarextrakt von allen Störarten (Acipenseriformes)
+enthaltende Produkte
+ex 4101; 4104
 rohe Felle, Häute und Leder von Wildrindern (Bovinae) und
 Wildpferden (Equidae)
-Pekarileder und -häute
-
-ex 0511.9980
-ex 1504.3010–3099
-ex 1521.9010–9020
-ex 3001.9000
-ex 3001.2000
-ex 3002.1000; 3002.9000
-ex 3304.3000; 3304.9900
-ex 4101; 4104
 ex 4103.3000;
+Pekarileder und -häute
 4106.3100–3200;
 4113.2000
-4103.2000; 4106.4000;
+ex 4103.2000; 4106.4000; Reptilleder und -häute
 4113.3000
 ex 4103.9000
-ex
-ex
-ex
-ex
+Leder und Häute von anderen Wildtieren, ausgenommen solche
+von Rehen, Rothirschen, Elchen und Rentieren
+ex 4106.9100–9200
+Elefanten-, Vogel- oder Lurchenleder
+ex 4113.9000
+Elefanten-, Vogel- oder Lurchenleder
+ex 4114.2000
+Elefanten-, Pekari-, Vogel-, Reptil- oder Lurchenleder
 
-4106.9100–9200
-4113.9000
-4114.2000
-4202.1100, 2100,
-3100, 9100
-ex 4203.1000, 2900,
-3000, 4000
+6
+
+Artenschutz-Kontrollverordnung
+
+453.1
+
+Zolltarifnummer
+
+Warenbezeichnung
+
+ex 4202.1100; 4202.2100;
+4202.3100; 4202.9100
+ex 4203.1000; 4203.2900;
+4203.3000; 4203.4000
 ex 4301.6000–9000
+
+Lederwaren aus Elefanten-, Pekari-, Vogel-, Reptil- oder Lurchenleder
+Bekleidung und Bekleidungszubehör aus Elefanten-, Pekari-,
+Vogel-, Reptil- oder Lurchenleder
+Pelzfelle roh, ausgenommen solche von Lämmern, Ziegen,
+Zickeln, Kaninchen, Nerzen, Waschbären, Marderhunden,
+Nutria, Bisam, Bibern, Rotfüchsen und Farmfüchsen (unter
+anderen Polarfuchs)
+Pelzfelle gegerbt oder zugerichtet, auch zusammengesetzt,
+ausgenommen solche von Schafen, Lämmern, Ziegen, Zickeln,
+Rindern, Kälbern, Pferden, Fohlen, Kaninchen, Nerzen, Waschbären, Marderhunden, Nutria, Bisam, Bibern, Rotfüchsen oder
+Farmfüchsen (unter anderem Polarfuchs) sowie von Rehen,
+Rothirschen, Elchen und Rentieren
+Bekleidung und Bekleidungszubehör aus Pelzfellen,
+ausgenommen solche von Schafen, Lämmern, Ziegen, Zickeln,
+Kälbern, Fohlen, Kaninchen, Nerzen, Waschbären, Marderhunden, Nutria, Bisam, Bibern, Rotfüchsen oder Farmfüchsen
+(unter anderem Polarfuchs) sowie von Rehen, Rothirschen,
+Elchen und Rentieren
+Waren aus Pelzfellen (andere als Bekleidung und Bekleidungszubehör), ausgenommen solche von Schafen, Lämmern,
+Ziegen, Zickeln, Kälbern, Fohlen, Kaninchen, Nerzen, Waschbären, Marderhunden, Nutria, Bisam, Rotfüchsen oder Farmfüchsen (unter anderem Polarfuchs) sowie von Rehen, Rothirschen, Elchen und Rentieren
+Wolle von Vikunja, Guanaco, Saiga-Antilope oder
+Tibetantilope (Shahtoosh)
+
 ex 4302.1900–3000
 
 ex 4303.1000
 
 ex 4303.9000
-
-6
-
-Reptilleder und -häute
-Leder und Häute von anderen Wildtieren, ausgenommen solche
-von Rehen, Rothirschen, Elchen und Rentieren
-Elefanten-, Vogel- oder Lurchenleder
-Elefanten-, Vogel- oder Lurchenleder
-Elefanten-, Pekari-, Vogel-, Reptil- oder Lurchenleder
-Lederwaren aus Elefanten-, Pekari-, Vogel-, Reptil- oder
-Lurchenleder
-Bekleidung und Bekleidungszubehör aus Elefanten-, Pekari-,
-Vogel-, Reptil- oder Lurchenleder
-Pelzfelle roh, ausgenommen solche von Lämmern, Ziegen,
-Zickeln, Kaninchen, Nerzen, Waschbären, Nutria, Bisam,
-Bibern, Rotfüchsen und Farmfüchsen (unter anderen Polarfuchs)
-Pelzfelle gegerbt oder zugerichtet, auch zusammengesetzt,
-ausgenommen solche von Schafen, Lämmern, Ziegen, Zickeln,
-Rindern, Kälbern, Pferden, Fohlen, Kaninchen, Nerzen, Waschbären, Nutria, Bisam, Bibern, Rotfüchsen oder Farmfüchsen
-(unter anderen Polarfuchs) sowie Rehen, Rothirschen, Elchen
-und Rentieren
-Bekleidung und Bekleidungszubehör aus Pelzfellen,
-ausgenommen solche aus Schaf-, Lamm-, Ziegen-, Zickel-,
-Kalb-, Fohlen-, Kaninchen-, Nerz-, Waschbär-, Nutria-, Bisam-,
-Biber-, Rotfuchs- oder Farmfuchsfellen (unter anderen Polarfuchs) sowie Fellen von Rehen, Rothirschen, Elchen und
-Rentieren
-Waren aus Pelzfellen (andere als Bekleidung und Bekleidungszubehör), ausgenommen solche von Schafen, Lämmern,
-Ziegen, Zickeln, Kälbern, Fohlen, Kaninchen, Nerzen, Waschbären, Nutria, Bisam, Rotfüchsen oder Farmfüchsen (unter
-anderen Polarfuchs) sowie von Rehen, Rothirschen, Elchen und
-Rentieren
-
-Artenschutz-Kontrollverordnung
-
-Zolltarifnummer
-
-Warenbezeichnung
 
 ex 5102.1900;
 5103.1000–2000;
@@ -433,34 +477,24 @@ ex 5102.1900;
 6205.9020; 6206.2010,
 2090; 6209.9020;
 6214.2000
+Schuhe und Hüte aus Elefanten-, Flusspferd-, Pekari-, Vogel-,
 ex 6403.1900–9993;
-6405.1000; 6406.1000;
+6405.1000; 6406.1000; Reptil- oder Lurchenleder; aus Pelzfellen geschützter Tiere
 6504.0000;
 6506.9910–9990
-ex 6602.0000
 
-Wolle von Vikunja, Guanaco, Saiga Antilope oder
-Tibetantilope (Shahtoosh)
-
-ex 6603.2000–9000
-ex 6701.0000
-ex 7101.1000
-ex 7113.1100–2000;
-7114.1110;
-7117.1100–9000
-ex 8211; 8212.1000;
-8214.1000; 8215
-ex 9003.1900–9000
-ex 9004.1000–9000
-
-ex 9101; 9102; 9103;
-9105.2100–9900
-ex 9113.1000, 2000
+7
 
 453.1
 
-Schuhe und Hüte aus Elefanten-, Flusspferd-, Pekari-, Vogel-,
-Reptil- oder Lurchenleder; aus Pelzfellen geschützter Tiere
+Natur- und Heimatschutz
+
+Zolltarifnummer
+
+Warenbezeichnung
+
+ex 6602.0000
+
 Spazierstöcke, Sitzstöcke, Peitschen oder ähnliche Waren aus
 oder in Verbindung mit Elfenbein oder Reptilleder
 Teile, Ausstattungen und Zubehör für Waren der Nr. 6602 aus
@@ -481,19 +515,6 @@ Uhrenarmbänder in Verbindung mit Blauen Korallen,
 Schwarzen Korallen, Steinkorallen, Roten Korallen (Corallium
 elatius, C. japonicum, C. konjoi, C. secundum) sowie
 verschiedenen anderen Korallenarten
-
-7
-
-453.1
-
-Natur- und Heimatschutz
-
-Zolltarifnummer
-
-Warenbezeichnung
-
-ex 9113.9000
-
 Uhrenarmbänder in Verbindung mit Elefanten-, Pekari-,
 Vogel-, Reptil- oder Lurchenleder, Blauen Korallen, Schwarzen
 Korallen, Steinkorallen, Roten Korallen (Corallium elatius,
@@ -502,81 +523,97 @@ anderen Korallenarten
 Klaviaturen aus oder in Verbindung mit Elfenbein
 Klangkörper gefertigt aus Gürteltier (Armadillo) oder Schildkrötenpanzer
 Klaviaturen aus oder in Verbindung mit Elfenbein
-Schlaginstrumente in Verbindung mit Häuten aus CITES-Arten
+Schlaginstrumente in Verbindung mit Häuten von CITES-Arten
 (z.B. Zebra)
 Spieldosen in Verbindung mit Elfenbein oder Schildpatt
 Klaviaturteile in Verbindung mit Elfenbein oder Schildpatt
 Waffen in Verbindung mit Elfenbein oder Schildpatt
+
+ex 6603.2000–9000
+ex 6701.0000
+ex 7101.1000
+ex 7113.1100–2000;
+7114.1110;
+7117.1100–9000
+ex 8211; 8212.1000;
+8214.1000; 8215
+ex 9003.1900–9000
+ex 9004.1000–9000
+ex 9101; 9102; 9103;
+9105.2100–9900
+ex 9113.1000; 9113.2000
+
+ex 9113.9000
 
 ex 9201.1000–9000
 ex 9202.9000
 ex 9205.9010
 ex 9206.0000
 ex 9208.1000
-ex 9209.9100, 9200
+ex 9209.9100; 9209.9200
 ex 9303.1000–3010;
 9307.0000
-ex 9401.6100, 6900,
-8010, 8090
+ex 9401.6100; 9401.6900;
+9401.8010; 9401.8090
 ex 9504.2000
 ex 9504.9000
 9601.1000
 ex 9601.9090
 
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-ex
-
 8
 
 Sitzmöbel in Verbindung mit Häuten oder Fellen von CITESArten (z.B. Zebra)
-Billards und -zubehör aus oder in Verbindung mit Elfenbein
+Billards und Billardzubehör aus oder in Verbindung mit Elfenbein
 Spielbretter und -figuren aus oder in Verbindung mit Elfenbein
 Elfenbein, bearbeitet
 echtes Walfischbein, Schildpatt, Blaue Korallen, Schwarze
-Korallen und Steinkorallen, Rote Korallen (Corallium elatius, C.
-japonicum, C. konjoi, C. secundum) sowie verschiedene andere
-Korallenarten, bearbeitet, und Waren aus diesen Stoffen
-9605.0000
-Etuis aus oder in Verbindung mit Elefanten-, Flusspferd-,
-Pekari-, Vogel-, Reptil- oder Lurchenleder
-9606.2900–3000
-Knöpfe aus Elfenbein oder Schildpatt
-9608.1010, 1090, 2000, Schreibwaren in Verbindung mit Elfenbein, Schildpatt oder
-3100, 3910, 3990, 4090, Reptilleder sowie aus Wildvögelfederkielen
-5090, 9190, 9900
-9611.0000
-Datumsstempel in Verbindung mit Elfenbein
-9613.2010, 2090,
-Feuerzeuge und Anzünder in Verbindung mit Elfenbein
-8020, 8030
-9614.0010
-Tabakpfeifen (einschliesslich Pfeifenköpfe, Zigarren- und
-Zigarettenspitzen und Teile davon) in Verbindung mit Elfenbein
-9615.1900
-Frisierkämme, Einsteckkämme, Haarspangen und dergleichen
-aus oder in Verbindung mit Schildpatt
-9701.9090
-Collagen aus Federn von Wildvögeln oder Teilen von CITESArten
-9703.0090
-Bildhauererzeugnisse aus oder in Verbindung mit Elfenbein oder
-Walknochen
-9705.0000
-Zoologische Sammlungen oder Sammlungsstücke von CITESArten
-9706.0000
-Antiquitäten in Verbindung mit Produkten von CITES-Arten
+Korallen und Steinkorallen, Rote Korallen (Corallium elatius,
+C. japonicum, C. konjoi, C. secundum) sowie verschiedene
+andere Korallenarten, bearbeitet, und Waren aus diesen Stoffen
 
 Artenschutz-Kontrollverordnung
 
 453.1
+
+Zolltarifnummer
+
+Warenbezeichnung
+
+ex 9605.0000
+
+Etuis aus oder in Verbindung mit Elefanten-, Flusspferd-,
+Pekari-, Vogel-, Reptil- oder Lurchenleder
+Knöpfe aus Elfenbein oder Schildpatt
+Schreibwaren in Verbindung mit Elfenbein, Schildpatt oder
+Reptilleder sowie aus Wildvögelfederkielen
+
+ex 9606.2900–3000
+ex 9608.1010; 9608.1090;
+9608.2000; 9608.3010:
+9608.3090; 9608.4090;
+9608.5090; 9608.9190;
+9608.9900
+ex 9611.0000
+ex 9613.2010; 9613.2090;
+9613.8020; 9613.8030
+ex 9614.0010
+ex 9615.1900
+ex 9701.9090
+ex 9703.0090
+ex 9705.0000
+ex 9706.0000
+
+Datumsstempel in Verbindung mit Elfenbein
+Feuerzeuge und Anzünder in Verbindung mit Elfenbein
+Tabakpfeifen (einschliesslich Pfeifenköpfe, Zigarren- und
+Zigarettenspitzen und Teile davon) in Verbindung mit Elfenbein
+Frisierkämme, Einsteckkämme, Haarspangen und dergleichen
+aus oder in Verbindung mit Schildpatt
+Collagen aus Federn von Wildvögeln oder Teilen von CITESArten
+Bildhauererzeugnisse aus oder in Verbindung mit Elfenbein
+oder Walknochen
+Zoologische Sammlungen oder Sammlungsstücke von CITESArten
+Antiquitäten in Verbindung mit Produkten von CITES-Arten
 
 B. Pflanzen und Erzeugnisse pflanzlicher Herkunft
 Zolltarifnummer
@@ -596,8 +633,8 @@ ex 0601.2099
 andere
 andere lebende Pflanzen (Gehölze, Stauden, andere Wurzeln als 0601) von Arten
 der CITES-Anhänge I–III:
-ex 0602.1000
 (unbewurzelte) Stecklinge, Pfropfreiser
+ex 0602.1000
 ex 0602.9019
 andere
 ex 0602.9091
@@ -607,35 +644,8 @@ andere
 Schnittblumen
 ex 0603.1310–1330
 
-Schnittgrün
-ex 0604.9111
-ex 0604.9190
-
-Exemplare, die den Bestimmungen des CITES unterstehen,
-namentlich von tropischen Frauenschuh-Orchideen, ausser
-Hybriden (Paphiopedilum spp., Phragmipedium spp.)
-Zweige der Araukarie oder Andentanne (Araucaria araucana)
-Blätter von Arten, die den Bestimmungen des CITES unterstehen, namentlich von Baumfarnen (Cyathea spp.), Kannenpflanzen (Sarracenia spp., Nepenthes spp.), gewissen Palmen
-(Neodypsis decaryi, Chrysalidocarpus decipiens), Palmfarnen
-oder Cycadeen (z.B. Cycas spp., Zamia spp., Bowenia spp.,
-Encephalartos spp., Macrozamia spp., Dioon spp.,
-Ceratozamia spp.)
-
-b. Andere pflanzliche Teile und Erzeugnisse
-Salep
-ex 0714.9010–9090
-
-Wurzeln und Knollen von Erdorchideen (Salep) (Orchis spp.,
-Orchidaceae spp.)
-
-Samen von Zierpflanzen, die den Bestimmungen des CITES unterstehen
-ex 1209.3000
-insbesondere Arten, die in Anhang I des CITES aufgeführt sind,
-namentlich bestimmte Kakteen (z.B. Ariocarpus spp., Turbinicarpus spp., Uebelmannia spp.), Palmen (nur Chrysalidocarpus
-decipiens), bestimmte Palmfarneoder Cycadeen(z.B. Encephalartos spp., Ceratozamia spp., Stangeria spp.)
-Arten des Anhangs II wie Palmen (Beccariophoenix madagascariensis) und Palmfarne (Neodopsis decaryi)
-ex 1209.9999
-Araukarie oder Andentanne (Araucaria araucana)
+Exemplare, die dem CITES unterstehen, namentlich von tropischen Frauenschuh-Orchideen, ausser Hybriden (Paphiopedilum
+spp., Phragmipedium spp.)
 
 9
 
@@ -643,10 +653,36 @@ Araukarie oder Andentanne (Araucaria araucana)
 
 Zolltarifnummer
 
+Schnittgrün
+ex 0604.2021
+ex 0604.2090
+
 Natur- und Heimatschutz
 
 Warenbezeichnung
 
+Zweige der Araukarie oder Andentanne (Araucaria araucana)
+Blätter von Arten, die dem CITES unterstehen, namentlich von
+Baumfarnen (Cyathea spp.), Kannenpflanzen (Sarracenia spp.,
+Nepenthes spp.), gewissen Palmen (Neodypsis decaryi, Chrysalidocarpus decipiens), Palmfarnen oder Cycadeen (z.B. Cycas
+spp., Zamia spp., Bowenia spp., Encephalartos spp., Macrozamia spp., Dioon spp., Ceratozamia spp.)
+
+b. Andere pflanzliche Teile und Erzeugnisse
+Salep
+ex 0714.9020–9080
+
+Wurzeln und Knollen von Erdorchideen (Salep) (Orchis spp.,
+Orchidaceae spp.)
+
+Samen von Zierpflanzen, die dem CITES unterstehen
+ex 1209.3000
+insbesondere Arten, die in Anhang I CITES aufgeführt sind,
+namentlich bestimmte Kakteen (z.B. Ariocarpus spp., Turbinicarpus spp., Uebelmannia spp.), Palmen (nur Chrysalidocarpus
+decipiens), bestimmte Palmfarne oder Cycadeen (z.B. Encephalartos spp., Ceratozamia spp., Stangeria spp.)
+Arten von Anhang II CITES wie Palmen (Beccariophoenix
+madagascariensis) und Palmfarne (Neodopsis decaryi)
+ex 1209.9999
+Araukarie oder Andentanne (Araucaria araucana)
 c. Medizinal- und Aromapflanzen
 Unverarbeitete Wurzeln und Pflanzenteile zu Zwecken der Medizin
 ex 1211.2000
@@ -666,29 +702,38 @@ Goldsiegelwurzel oder Kanadische Gelbwurz (Hydrastis canadensis), Guajakholz ode
 Guaïac oder Guayacol (Guaiacum spp., Bulnesia sarmientoi),
 Himalaya-Maiapfel (Podophyllum hexandrum), Indische
 Kostuswurzel (Saussurea costus),
+
+10
+
+Artenschutz-Kontrollverordnung
+
+Zolltarifnummer
+
+ex 1301.9080
+
+Pflanzensäfte und -auszüge
+ex 1302.1900
+
+Candelillawachs
+ex 1521.1091; 1521.1092
+
+453.1
+
+Warenbezeichnung
+
 Indische Narde (Nardostachys grandiflora), Königin der Nacht
 (Selenicereus = Cereus grandiflorus), Orchideen (z.B. Bletilla
 striata, Dendrobium spp., Gastrodia elata; ausgenommen
 Früchte von Vanilla spp.), Peyote (Lophophora williamsii),
-Picorhiza kurrooa, Rotsandelholzbaum oder Padouk oder
-Kaliaturholzbaum (Pterocarpus santalinus), San Pedro
+Picorhiza kurroa, Rotsandelholzbaum oder Padouk oder Kaliaturholzbaum (Pterocarpus santalinus), San Pedro
 (Trichocereus =
 Echinopsis pachanoi), Schlangenholz (Rauvolfia serpentina),
 Schneeglöckchen (Galanthus spp.), Vegetabilisches Lamm
 (Cibotium barometz), Venus-Fliegenfalle (Dionaea muscipula),
 Wüstenginseng (Cistanche deserticola)
-ex 1301.9080
 Guajakharz (Guaiacum spp., Bulnesia sarmientoi),
 Kap-Aloe-Harz (Aloe ferox, Aloe spp.; betrifft nicht Aloe vera =
 A. barbadensis)
-Pflanzensäfte und -auszüge
-ex 1302.1900
-
-Candelillawachs
-ex 1521.1091/1092
-
-10
-
 Kap-Aloe-Saft (Aloe ferox, Aloe spp.; betrifft nicht
 Aloe vera = A. barbadensis), Argentine Lignum Vitae oder
 Palo Santo (Bulnesia sarmientoi)
@@ -696,20 +741,12 @@ Rindenextrakt von Afrikanischem Stinkholz oder Pygeum
 (Prunus africana), Extrakt von Eibe, auch
 bezeichnet als Taxol oder Paclitaxel, asiatische Arten und deren
 Unterarten und Hybriden (Taxus chinensis, T. cuspidata,
-T. fuana, T. x media; T. sumatrana, betrifft nicht die HimalayaEibe [Taxus wallichiana] sowie europäische und amerikanische
+T. fuana, T. x media; T. sumatrana; betrifft nicht die HimalayaEibe [Taxus wallichiana] sowie europäische und amerikanische
 Eibenarten [Taxus baccata, T. brevifolia, T. canadensis,
 T. globosa, T. floridana]), Extrakt von Rotsandelholzbaum oder
 Padouk oder Kaliaturholzbaum (Pterocarpus santalinus)
 Euphorbia antisyphilitica (ausgenommen Produkte, die verpackt
 und versandfertig für den Einzelhandel sind)
-
-Artenschutz-Kontrollverordnung
-
-Zolltarifnummer
-
-453.1
-
-Warenbezeichnung
 
 Etherische Öle und Resinoide
 ex 3301.2930
@@ -722,17 +759,28 @@ ex 3301.2980
 3307.4100–4900
 d. Holz und Holzwaren
 Sägespäne, Holzabfälle
-ex 4401.3000
+ex 4401.3100–3900
+
+Agarholz oder Adlerholz (Aquilaria spp., Gyrinops spp.),
+Guajakholz oder Lignum-Vitae oder Palo Santo (Guaiacum
+spp., Bulnesia sarmientoi), Rotsandelholzbaum oder Padouk
+oder Kaliaturholzbaum (Pterocarpus santalinus)
+
+11
+
+453.1
+
+Zolltarifnummer
 
 Rohholz
 ex 4403.1010
 
 ex 4403.9910
 
-Agarholz oder Adlerholz (Aquilaria spp., Gyrinops spp.),
-Guajakholz oder Lignum Vitae oder Palo Santo (Guaiacum spp.,
-Bulnesia sarmientoi), Rotsandelholzbaum oder Padouk oder
-Kaliaturholzbaum (Pterocarpus santalinus)
+Natur- und Heimatschutz
+
+Warenbezeichnung
+
 Afrikanisches Stinkholz oder Pygeum (Prunus africana),
 Afrormosia oder Afrikanisches Teak (Pericopsis elata),
 Agarholz oder Adlerholz (Aquilaria spp. und Gyrinops spp.),
@@ -745,6 +793,8 @@ Pockholz oder Palo Santo (Guaiacum spp., Bulnesia sarmientoi), Guatemala-Tanne (
 neriifolius), Palisander (diverse): Cocobolo oder Black bzw.
 Nicaraguan Rosewood oder palissandre cocobolo (Dalbergia
 retusa mit Ursprung Guatemala), Honduras-Palisander oder
+Honduras-Rosewood oder palissandre du Honduras (Dalbergia
+stevensonii),
 Brasilianisches Rosenholz oder Jacaranda (Dalbergia nigra),
 Pinoholzbaum (Podocarpus parlatorei), Piquia (Caryocar
 costaricense), Ramin (Gonystylus spp.), Rosenholz (Aniba
@@ -764,16 +814,6 @@ palissandre du Honduras (Dalbergia stevensonii mit Ursprung
 Guatemala), Piquia (Caryocar costaricense), Rosenholz (Aniba
 rosaeodorata)
 
-11
-
-453.1
-
-Zolltarifnummer
-
-Natur- und Heimatschutz
-
-Warenbezeichnung
-
 Holz, in der Längsrichtung gesägt etc., mit einer Dicke von mehr als 6 mm
 ex 4407.2110–2190
 Mahagoni mit Ursprung Amerika (Swietenia spp.)
@@ -783,7 +823,19 @@ oder Cedro oder Andenzeder oder Westindische Zeder (Cedrela
 odorata mit Ursprung Guatemala, Kolumbien und Peru), Ramin
 (Gonystylus spp.), Rio Palisander oder Brasilianisches Rosenholz oder Jacaranda (Dalbergia nigra), Rotsandelholzbaum oder
 Padouk oder Kaliaturholzbaum (Pterocarpus santalinus)
-ex 4407.9911, 9990
+
+12
+
+Artenschutz-Kontrollverordnung
+
+453.1
+
+Zolltarifnummer
+
+Warenbezeichnung
+
+ex 4407.9911; 4407.9990
+
 Afrikanisches Stinkholz oder Pygeum (Prunus africana),
 Agarholz oder Adlerholz (Aquilaria spp. und Gyrinops spp.),
 Almendro (Dipteryx panamensis), Ayuque (Balmea stormiae),
@@ -792,9 +844,11 @@ Brazilwood (Caesalpinia echinata), Gavilan (Oreomunnea
 pterocarpa), Guajakholz oder Lignum-Vitae oder Pockholz oder
 Palo Santo (Guaiacum spp., Bulnesia sarmientoi), Macacauba
 (Platymiscium pleiostachyum), Palisander (diverse): Cocobolo
-oder Black bzw. Nicaraguan Rosewood oder palissandre cocobolo (Dalbergia retusa mit Ursprung Guatemala), HondurasPalisander oder Honduras Rosewood oder palissandre du Honduras (Dalbergia stevensonii mit Ursprung Guatemala), Piquia
-(Caryocar costaricense), Rosenholz (Aniba rosaeodora),
+oder Black bzw. Nicaraguan Rosewood oder palissandre cocobolo (Dalbergia retusa mit Ursprung Guatemala), HondurasPalisander oder Honduras Rosewood oder palissandre du
+Honduras (Dalbergia stevensonii mit Ursprung Guatemala),
+Piquia (Caryocar costaricense), Rosenholz (Aniba rosaeodora),
 Taungme-Baum (Magnolia liliifera var. obovata)
+
 Furniere mit einer Dicke von nicht mehr als 6 mm
 ex 4408.1000
 Araukarie oder Andentanne (Araucaria araucana), Asiatische
@@ -809,30 +863,19 @@ Pinoholzbaum (Podocarpus parlatorei)
 ex 4408.3900
 Afrormosia oder Afrikanisches Teak (Pericopsis elata), Cedrela
 oder Cedro oder Andenzeder oder Westindische Zeder (Cedrela
-odorata mit Ursprung Guatemala, Kolumbien und Peru), Mahagoni mit Ursprung Amerika (Swietenia spp.), Rio
+odorata mit Ursprung Guatemala, Kolumbien und Peru),
+Mahagoni mit Ursprung Amerika (Swietenia spp.), Rio
 Palisander oder Brasilianisches Rosenholz oder Jacaranda
 (Dalbergia nigra), Ramin (Gonystylus spp.), Rotsandelholzbaum oder Padouk oder Kaliaturholzbaum (Pterocarpus
 santalinus)
-
-12
-
-Artenschutz-Kontrollverordnung
-
-453.1
-
-Zolltarifnummer
-
-Warenbezeichnung
-
 ex 4408.9000
-
 Afrikanisches Stinkholz oder Pygeum (Prunus africana),
 Agarholz oder Adlerholz (Aquilaria spp. und Gyrinops spp.),
 Ährenblütiger Scheinjudasbaum (Tetracentron sinense),
 Almendro (Dipteryx panamensis),
 Ayuque (Balmea stormiae), Fernambuk- oder Pernambuco-Holz
-oder pau-Brasil oder Brazilwood (Caesalpinia echinata), Gavilan (Oreomunnea pterocarpa), Guajakholz oder Lignum-Vitae
-oder Pockholz oder Palo Santo (Guaiacum spp., Bulnesia
+oder pau-Brasil oder Brazilwood (Caesalpinia echinata),
+Gavilan (Oreomunnea pterocarpa), Guajakholz oder LignumVitae oder Pockholz oder Palo Santo (Guaiacum spp., Bulnesia
 sarmientoi), Macacauba
 (Platymiscium pleiostachyum), Palisander (diverse): Cocobolo
 oder Black bzw. Nicaraguan Rosewood oder palissandre cocobolo (Dalbergia retusa mit Ursprung Guatemala),
@@ -840,6 +883,16 @@ Honduras-Palisander oder Honduras Rosewood oder
 palissandre du Honduras (Dalbergia stevensonii mit Ursprung
 Guatemala), Piquia (Caryocar costaricense), Rosenholz (Aniba
 rosaeodora), Taungme-Baum (Magnolia liliifera var. obovata)
+
+13
+
+453.1
+
+Zolltarifnummer
+
+Natur- und Heimatschutz
+
+Warenbezeichnung
 
 Holz profiliert, einschliesslich Parkettfriese
 ex 4409.1000
@@ -859,31 +912,17 @@ Agarholz oder Adlerholz (Aquilaria spp. und Gyrinops spp.),
 Ayuque (Balmea stormiae), Cedrela oder Cedro oder
 Andenzeder oder Westindische Zeder (Cedrela odorata mit
 Ursprung Guatemala, Kolumbien und Peru), Gavilan
-(Oreomunnea
-pterocarpa), Guajakholz oder Lignum-Vitae oder Pockholz
-(Guaiacum spp., ohne Bulnesia sarmientoi), Macacauba
-(Platymiscium pleiostachyum), Mexikanisches oder HondurasMahagoni (Swietenia humilis), Piquia (Caryocar costaricense),
-Ramin (Gonystylus spp.),
-Rio Palisander oder Brasilianisches Rosenholz oder Jacaranda
-(Dalbergia nigra), Taungme-Baum (Magnolia liliifera var.
-obovata)
-
-13
-
-453.1
-
-Zolltarifnummer
-
+(Oreomunnea pterocarpa), Guajakholz oder Lignum-Vitae oder
+Pockholz (Guaiacum spp., ohne Bulnesia sarmientoi), Macacauba (Platymiscium pleiostachyum), Mexikanisches oder
+Honduras-Mahagoni (Swietenia humilis), Piquia (Caryocar
+costaricense), Ramin (Gonystylus spp.), Rio Palisander oder
+Brasilianisches Rosenholz oder Jacaranda (Dalbergia nigra),
+Taungme-Baum (Magnolia liliifera var. obovata)
 Sperrholz, furniertes Holz
-ex 4412.3100, 3200,
-9400, 9900
+ex 4412.3100; 4412.3200;
+4412.9400; 4412.9900
 
-Holzrahmen für Bilder etc.
-ex 4414.0000
-
-Natur- und Heimatschutz
-
-Warenbezeichnung
+14
 
 Afrikanisches Stinkholz oder Pygeum (Prunus africana),
 Agarholz oder Adlerholz (Aquilaria spp. und Gyrinops spp.),
@@ -907,45 +946,19 @@ parlatorei), Patagonische Zypresse oder Alerchholz oder Alerce
 (Gonystylus spp.), Rio Palisander oder Brasilianisches
 Rosenholz oder Jacaranda (Dalbergia nigra), Rosenholz (Aniba
 rosaeodora), Taungme-Baum (Magnolia liliifera var. obovata)
-Afrikanisches Stinkholz oder Pygeum (Prunus africana),
-Agarholz oder Adlerholz (Aquilaria spp. und Gyrinops spp.),
-Ährenblütiger Scheinjudasbaum (Tetracentron sinense),
-Araukarie oder Andentanne (Araucaria araucana), Asiatische
-Eiben (Taxus chinensis, T. fuana, T. cuspidata, T. x media,
-T. sumatrana; betrifft nicht die Himalaya-Eibe
-[Taxus wallichiana] sowie europäische und amerikanische
-Eibenarten [Taxus baccata, T. brevifolia, T. canadensis,
-T. globosa, T. floridana]), Ayuque (Balmea stormiae), Cedrela
-oder Cedro oder Andenzeder oder Westindische Zeder (Cedrela
-odorata mit Ursprung Guatemala, Kolumbien und Peru), Chilenische Zeder (Pilgerodendron uviferum), Gavilan (Oreomunnea
-pterocarpa), Guajakholz oder Lignum-Vitae oder Pockholz
-(Guaiacum spp., ohne Bulnesia sarmientoi), Guatemala-Tanne
-(Abies guatemalensis), Macacauba (Platymiscium pleiostachyum), Mexikanisches oder Honduras-Mahagoni (Swietenia
-humilis), Oleanderblättrige Steineibe (Podocarpus neriifolius),
-Pinoholzbaum (Podocarpus
-parlatorei), Patagonische Zypresse oder Alerchholz oder Alerce
-(Fitzroya cupressoides), Piquia (Caryocar costaricense), Ramin
-(Gonystylus spp.), Rio Palisander oder Brasilianisches Rosenholz oder Jacaranda (Dalbergia nigra), Taungme-Baum
-(Magnolia liliifera var. obovata)
-
-Griffe und Stiele für Werkzeuge, Besen, Bürsten
-ex 4417.0000
-Ramin (Gonystylus spp.)
-
-14
 
 Artenschutz-Kontrollverordnung
 
 Zolltarifnummer
 
+Holzrahmen für Bilder etc.
+ex 4414.0000
+
 453.1
 
 Warenbezeichnung
 
-Fenster, Türen und deren Rahmen, zusammengesetzte Fussbodenplatten, Schindeln etc.
-ex 4418.1000/2000,
 Afrikanisches Stinkholz oder Pygeum (Prunus africana),
-7100/7900
 Agarholz oder Adlerholz (Aquilaria spp. und Gyrinops spp.),
 Ährenblütiger Scheinjudasbaum (Tetracentron sinense),
 Araukarie oder Andentanne (Araucaria araucana), Asiatische
@@ -960,44 +973,35 @@ pterocarpa), Guajakholz oder Lignum-Vitae oder Pockholz
 (Guaiacum spp., ohne Bulnesia sarmientoi), Guatemala-Tanne
 (Abies guatemalensis), Macacauba (Platymiscium pleiostachyum), Mexikanisches oder Honduras-Mahagoni (Swietenia
 humilis), Oleanderblättrige Steineibe (Podocarpus neriifolius),
-Pinoholzbaum (Podocarpus
-parlatorei), Patagonische Zypresse oder Alerchholz oder Alerce
-(Fitzroya cupressoides), Piquia (Caryocar costaricense), Ramin
-(Gonystylus spp.), Rio Palisander oder Brasilianisches Rosenholz oder Jacaranda (Dalbergia nigra), Taungme-Baum
-(Magnolia liliifera var. obovata)
-Musikinstrumente
-ex 9201.1000/2000
-ex 9202.1000/9000
-ex 9206.0000
+Pinoholzbaum (Podocarpus parlatorei), Patagonische Zypresse
+oder Alerchholz oder Alerce (Fitzroya cupressoides), Piquia
+(Caryocar costaricense), Ramin (Gonystylus spp.), Rio Palisander oder Brasilianisches Rosenholz oder Jacaranda (Dalbergia
+nigra), Taungme-Baum (Magnolia liliifera var. obovata)
 
-ex 9209.9200
-
-Spielzeug, Spiele
-ex 9503.0090
-
-ex 9504.2000, 9000
-
-Klaviere, insbesondere mit Rio Palisander oder brasilianischem
-Rosenholz oder Jacaranda (Dalbergia nigra) sowie mit
-Mexikanischem oder Honduras-Mahagoni (Swietenia humilis)
-Saiteninstrumente, z.B. Gitarren mit Rio Palisander oder brasilianischem Rosenholz oder Jacaranda (Dalbergia nigra)
-Schlaginstrumente, z.B. Xylophone und Kastagnetten mit
-Rio Palisander oder brasilianischem Rosenholz oder Jacaranda
-(Dalbergia nigra) sowie Regenhölzer aus Kakteenholz
-(Trichocereus = Echinopsis spp., Eulychnia spp.)
-Stangen, vorgesägt aus Fernambuk- oder Pernambuco-Holz oder
-pau-Brasil oder Brazilwood (Caesalpinia echinata), zur Anfertigung von Bogen für Streichinstrumente
-Waren dieser Nummer, insbesondere Baukastenspielzeug,
-Musikspielzeug etc. aus Kakteenholz (Trichocereus =
-Echinopsis spp., Eulychnia spp.) oder in Verbindung mit Rio
-Palisander oder brasilianischem Rosenholz oder Jacaranda
-(Dalbergia nigra) oder mit Guajakholz (Guaiacum spp., ohne
-Bulnesia sarmientoi)
-Waren dieser Nummer, insbesondere Billards und Zubehör
-(Billardstöcke) sowie Kegelspiele (Bowlings) aus oder in
-Verbindung mit Guajakholz (Guaiacum spp., ohne Bulnesia
-sarmientoi) oder Mexikanischem oder Honduras-Mahagoni
-(Swietenia humilis) oder Ramin (Gonystylus spp.)
+Griffe und Stiele für Werkzeuge, Besen, Bürsten
+ex 4417.0000
+Ramin (Gonystylus spp.)
+Fenster, Türen und deren Rahmen, zusammengesetzte Fussbodenplatten, Schindeln etc.
+ex 4418.1000; 4418.2000; Afrikanisches Stinkholz oder Pygeum (Prunus africana),
+4418.7100; 4418.7900
+Agarholz oder Adlerholz (Aquilaria spp. und Gyrinops spp.),
+Ährenblütiger Scheinjudasbaum (Tetracentron sinense),
+Araukarie oder Andentanne (Araucaria araucana), Asiatische
+Eiben (Taxus chinensis, T. fuana, T. cuspidata, T. x media,
+T. sumatrana; betrifft nicht die Himalaya-Eibe
+[Taxus wallichiana] sowie europäische und amerikanische
+Eibenarten [Taxus baccata, T. brevifolia, T. canadensis,
+T. globosa, T. floridana]), Ayuque (Balmea stormiae), Cedrela
+oder Cedro oder Andenzeder oder Westindische Zeder (Cedrela
+odorata mit Ursprung Guatemala, Kolumbien und Peru), Chilenische Zeder (Pilgerodendron uviferum), Gavilan (Oreomunnea
+pterocarpa), Guajakholz oder Lignum-Vitae oder Pockholz
+(Guaiacum spp., ohne Bulnesia sarmientoi), Guatemala-Tanne
+(Abies guatemalensis), Macacauba (Platymiscium pleiostachyum), Mexikanisches oder Honduras-Mahagoni (Swietenia
+humilis), Oleanderblättrige Steineibe (Podocarpus neriifolius),
+Pinoholzbaum (Podocarpus parlatorei), Patagonische Zypresse
+oder Alerchholz oder Alerce (Fitzroya cupressoides), Piquia
+(Caryocar costaricense), Ramin (Gonystylus spp.), Rio Palisander oder Brasilianisches Rosenholz oder Jacaranda (Dalbergia
+nigra), Taungme-Baum (Magnolia liliifera var. obovata)
 
 15
 
@@ -1005,14 +1009,48 @@ sarmientoi) oder Mexikanischem oder Honduras-Mahagoni
 
 Zolltarifnummer
 
+Musikinstrumente
+ex 9201.1000; 9201.2000
+ex 9202.1000; 9202.9000
+ex 9206.0000
+
+ex 9209.9200
+
+Spielzeug, Spiele
+ex 9503.0090
+
+ex 9504.2000; 9504.9000
+
 Verschiedene Waren
 ex 9603.2922
-ex 9603.3010/3090
+ex 9603.3010; 9603.3090
 
 Natur- und Heimatschutz
 
 Warenbezeichnung
 
+Klaviere, insbesondere mit Rio Palisander oder brasilianischem
+Rosenholz oder Jacaranda (Dalbergia nigra) sowie mit
+Mexikanischem oder Honduras-Mahagoni (Swietenia humilis)
+Saiteninstrumente, z.B. Gitarren, mit Rio Palisander oder
+brasilianischem Rosenholz oder Jacaranda (Dalbergia nigra)
+Schlaginstrumente, z.B. Xylophone und Kastagnetten, mit
+Rio Palisander oder brasilianischem Rosenholz oder Jacaranda
+(Dalbergia nigra) sowie Regenhölzer aus Kakteenholz
+(Trichocereus = Echinopsis spp., Eulychnia spp.)
+Stangen, vorgesägt aus Fernambuk- oder Pernambuco-Holz oder
+pau-Brasil oder Brazilwood (Caesalpinia echinata), zur Anfertigung von Bogen für Streichinstrumente
+Waren dieser Nummer, insbesondere Baukastenspielzeug und
+Musikspielzeug, aus Kakteenholz (Trichocereus =
+Echinopsis spp., Eulychnia spp.) oder in Verbindung mit Rio
+Palisander oder brasilianischem Rosenholz oder Jacaranda
+(Dalbergia nigra) oder mit Guajakholz (Guaiacum spp., ohne
+Bulnesia sarmientoi)
+Waren dieser Nummer, insbesondere Billards und Zubehör
+(Billardstöcke) sowie Kegelspiele (Bowlings), aus oder in
+Verbindung mit Guajakholz (Guaiacum spp., ohne Bulnesia
+sarmientoi) oder Mexikanischem oder Honduras-Mahagoni
+(Swietenia humilis) oder Ramin (Gonystylus spp.)
 Bürsten mit Fassung aus Edelholz: Rio Palisander oder
 brasilianisches Rosenholz oder Jacaranda (Dalbergia nigra)
 Besen und Bürsten sowie Pinsel mit Griff aus Ramin
@@ -1025,7 +1063,7 @@ ex 9705.0000
 16
 
 Sammlungen oder botanische Sammlungsstücke,
-die den CITES-Bestimmungen unterstehen
+die dem CITES unterstehen
 
 453.1
 
@@ -1045,37 +1083,34 @@ Notifikation11
 Äquatorialguinea
 
 Psittacus erithacus
-Nr. 2009/032 (27. Juli 2009)
+Nr. 2010/012 (15. Juni 2010)
 Prunus africana
-Falco cherrug
-Nr. 2009/032 (27. Juli 2009)
-Armenien
 Bahrain (Nicht-Vertragsstaat) Falco cherrug
-Nr. 2009/032 (27. Juli 2009)
+Nr. 2010/012 (15. Juni 2010)
+Myrmecophila tibicinis
+Nr. 2010/012 (15. Juni 2010)
+Belize
 Dschibuti
-alle kommerziellen Ein-, AusNr. 2006/073 (14. Dez. 2006)
+alle kommerziellen Ein-, AusNr. 2011/010
 und Wiederausfuhren
-Nr. 2008/041 (7. Juli 2008)
+(19. Januar 2011)
 Gabun
-alle kommerziellen Ein-, Ausund Wiederausfuhren
-Nr. 2009/032 (27. Juli 2009)
+alle kommerziellen Ein-, AusNr. 2008/041 (7. Juli 2008)
+und Wiederausfuhren
 Grenada
 Strombus gigas
-Haiti (Nicht-Vertragsstaat)
-Strombus gigas
-Nr. 2009/032 (27. Juli 2009)
-Irak (Nicht-Vertragsstaat)
-Falco cherrug
-Nr. 2009/032 (27. Juli 2009)
-Nr. 2009/032 (27. Juli 2009)
-Kasachstan
-Saiga tatarica
-Erlaubt ist die Einfuhr von lebenden Exemplaren aus Zuchteinrichtungen für Arterhaltungszwecke.
+Nr. 2010/012 (15. Juni 2010)
+Nr. 2010/012 (15. Juni 2010)
+Haiti (Nicht-Vertragsstaat) Strombus gigas
+Indien
+Pterocarpus santalinus
+Nr. 2010/012 (15. Juni 2010)
 Komoren
-Phelsuma comorensis; Phelsuma Nr. 2009/032 (27. Juli 2009)
-v-nigra
+Phelsuma comorensis;
+Nr. 2010/012 (15. Juni 2010)
+Phelsuma v-nigra
 Poicephalus robustus;
-Nr. 2009/032 (27. Juli 2009)
+Nr. 2010/012 (15. Juni 2010)
 Kongo
 Stigmochelys (früher
 (Demokratische Republik)
@@ -1083,89 +1118,50 @@ Geochelone) pardalis
 Prunus africana
 Laos
 Cuora galbinifrons
-Nr. 2009/032 (27. Juli 2009)
-Naja spp. (= N. atra, N. kaouthia, Nr. 2009/032 (27. Juli 2009)
+Nr. 2010/012 (15. Juni 2010)
+Naja spp. (= N. atra, N. kaouthia,
 N. siamensis)
 Dendrobium nobile
+Nr. 2010/012 (15. Juni 2010)
 Madagaskar
 Coracopsis vasa;
-Nr. 2009/032 (27. Juli 2009)
 Calumma spp. und Furcifer spp.
-(früher Chamaeleo spp.) (ausgenommen F. lateralis, F. oustaleti,
-F.pardalis und F. verrucosus);
-Phelsuma spp. (ausgenommen
-P. laticauda, P. lineata,
-P. madagascariensis,
-P. quadriocellata)
-Cycadaceae, Stangeriaceae und
-Zamiaceae
+(ausgenommen
+C. andringitraense, C. boettgeri,
+C. fallax, C. gallus, C. glawi,
+C. globifer, C. guillaumeti,
+C. malthe, C. marojezense,
+C. oshaughnessyi, C. vencesi,
+F. bifidus, F. lateralis,
+F. oustaleti, F. pardalis,
+F. petteri, F. rhinoceratus,
+F. verrucosus und F. willsii)
+
 10
+
 11
 
-Eingefügt durch Ziff. II Abs. 2 der V des EVD vom 14. Okt. 2010, in Kraft seit
-1. Jan. 2011 (AS 2010 5389).
-Die Notifikationen sind einsehbar auf der Homepage des CITES-Sekretariats
-(www.cites.org).
+Eingefügt durch Ziff. II Abs. 2 der V des EVD vom 14. Okt. 2010 (AS 2010 5389).
+Fassung gemäss Ziff. I der V des EVD vom 31. Jan. 2012, in Kraft seit 15. Febr. 2012
+(AS 2012 583).
+Die Notifikationen sind einsehbar auf den Internetseiten des CITES-Sekretariats:
+www.cites.org/eng/disc/sec/index.php
 
 17
 
 453.1
 
-Natur- und Heimatschutz
-
-Notifikation11
-
 Land
 
-Tier, Pflanze, Erzeugnis
-
 Mali
-
-Poicephalus robustus
-Nr. 2009/032 (27. Juli 2009)
-Uromastyx dispar
-Falco cherrug
-Nr. 2009/032 (27. Juli 2009)
-alle kommerziellen Ein-, AusNr. 2004/055 (30. Juli 2004)
-und Wiederausfuhren
-Nr. 2009/032 (27. Juli 2009)
-Cordylus tropidosternum
-Cycadaceae, Stangeriaceae und
-Zamiaceae
-alle Ein-, Aus- und
-Nr. 2005/038 (19. Juni 2005)
-Wiederausfuhren
-alle kommerziellen Ein-, AusNr. 2006/073 (14. Dez. 2006)
-und Wiederausfuhren
-Nr. 2009/032 (27. Juli 2009)
-Saiga tatarica
-Erlaubt ist die Einfuhr von
-lebenden Exemplaren aus Zuchteinrichtungen für Arterhaltungszwecke.
-Corucia zebrata
-Nr. 2009/032 (27. Juli 2009)
-Ornithoptera urvillianus
-Ornithoptera victoriae
-Nr. 2008/041 (3. Juli 2008)
-alle Ein-, Aus- und Wiederausfuhren
-Nr. 2006/074 (14. Dez. 2006)
-Nr. 2004/055 (30. Juli 2004)
-Falco cherrug
-Nr. 2009/032 (27. Juli 2009)
-
 Mauretanien
-
 Mosambik
 
-Nigeria
-Ruanda
-Russland
-
+Myanmar
 Salomoninseln
 
 Somalia
 
-Tadschikistan
-(Nicht-Vertragsstaat)
 Tansania
 
 Togo
@@ -1173,19 +1169,56 @@ Vietnam
 
 18
 
+Natur- und Heimatschutz
+
+Tier, Pflanze, Erzeugnis
+
+Notifikation11
+
+Phelsuma spp. (ausgenommen
+P. grandis, P. kochi, P. laticauda,
+P. lineata, P. madagascariensis
+und P. quadriocellata)
+Crocodylus niloticus
+Nr. 2010/015 (17. Juni 2010)
+Poicephalus robustus
+Nr. 2010/012 (15. Juni 2010)
+Uromastyx dispar
+alle kommerziellen Ein-, AusNr. 2004/055 (30. Juli 2004)
+und Wiederausfuhren
+Cordylus tropidosternum
+Cycadaceae, Stangeriaceae und
+Zamiaceae
+Rauvolfia serpentina
+Corucia zebrata
+Ornithoptera urvillianus
+Ornithoptera victoriae
+alle Ein-, Aus- und Wiederausfuhren
+
+Nr. 2010/012 (15. Juni 2010)
+
+Nr. 2010/012 (15. Juni 2010)
+Nr. 2010/012 (15. Juni 2010)
+
+Nr. 2008/041 (3. Juli 2008)
+Nr. 2006/074 (14. Dez. 2006)
+Nr. 2004/055 (30. Juli 2004)
+Nr. 2010/012 (15. Juni 2010)
+
 Agapornis fischeri
-Nr. 2009/032 (27. Juli 2009)
 Malacochersus tornieri
 Erlaubt ist der Handel mit Exemplaren, die in Einrichtungen
 erzeugt wurden, für die zwischen
 der CITES-Vollzugsbehörde und
-dem CITES-Sekretariat eine jährliche Ausfuhrquote vereinbart
+dem CITES-Sekretariat eine
+jährliche Ausfuhrquote vereinbart
 wird.
 Prunus africana
 Poicephalus robustus
-Nr. 2009/032 (27. Juli 2009)
+Nr. 2010/012 (15. Juni 2010)
+Christensonia vietnamica
+Nr. 2010/012 (15. Juni 2010)
 Cuora amboinensis;
-Nr. 2009/032 (27. Juli 2009)
 Cuora galbinifrons
-Cycadaceae, Stangeriaceae und Nr. 2009/032 (27. Juli 2009)
+Cycadaceae, Stangeriaceae und
 Zamiaceae
