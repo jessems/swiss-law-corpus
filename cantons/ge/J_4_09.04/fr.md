@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 09.04"
 title: "Règlement sur le service des tutelles d'adultes"
 lang: "fr"
-version: "2008-04-17"
-source: "https://www.lexfind.ch/tolv/179244/fr"
+version: "2012-02-15"
+source: "https://www.lexfind.ch/tolv/179245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31787"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 9 avril 2008
 (Entrée en vigueur : 17 avril 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les titres dizième, onzième et douzième du code civil suisse, du 10 décembre 1907,
 arrête :
 Art. 1 Service des tutelles d'adultes
@@ -28,6 +28,9 @@ Art. 1 Service des tutelles d'adultes
 Art. 2 Compétences
 Le service exécute les mandats conformément aux dispositions des articles 360 et suivants du code civil suisse. Il en rend compte au Tribunal tutélaire en application de l'article 423 du
 code civil suisse.
+Art. 2A (1) Affiliation en matière d’assurance obligatoire des soins des personnes qui font l'objet d'un mandat tutélaire confié au service des tutelles d’adultes
+Le service s’assure que les affiliations des personnes qui font l'objet d'un mandat tutélaire qui lui est confié soient réparties entre les assureurs-maladie selon des critères fixés par le
+service de l’assurance-maladie. Ces critères garantissent une répartition équitable et le respect du principe de neutralité concurrentielle de l’Etat.
 Art. 3 Responsabilité
 1 La loi sur la responsabilité de l'Etat et des communes, du 24 février 1989, est applicable aux actes effectués par les collaborateurs du service en exécution de leur mission.
 2 Le principe et l'étendue de la responsabilité s'apprécient au regard des règles posées par les articles 360 et suivants du code civil suisse.
@@ -42,10 +45,17 @@ J 4 09.04
 
 R sur le service des tutelles d’adultes
 
-Modification : néant
-
 Date d'adoption
-09.04.2008
 
 Entrée en vigueur
+
+09.04.2008
+
 17.04.2008
+
+08.02.2012
+
+15.02.2012
+
+Modification :
+1. n. : 2A
