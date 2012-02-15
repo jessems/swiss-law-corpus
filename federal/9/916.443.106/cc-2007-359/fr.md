@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120201-fr-pdf-a.pdf"
+version: "2012-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120216-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er février 2012)
+du 16 mai 2007 (Etat le 16 février 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -242,7 +242,9 @@ l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par le règlement d’exécution
-(UE) no 991/2011, JO L 261 du 6.10.2011, p. 19.
+(UE) no 110/2012, JO L 37 du 10.2.2012, p. 50.
+Décision 2007/453/CE de la Commission du 29 juin 2007
+déterminant le statut au regard de l’ESB des Etats membres ou
 
 15
 
@@ -251,12 +253,12 @@ modifiée en dernier lieu par le règlement d’exécution
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097). Mise
 à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), du 10 déc. 2010
 (RO 2010 6291), le ch. I al. 1 de l’O de l’OVF du 2 mars 2011 (RO 2011 947), le ch. I
-des O de l’OVF du 25 mai 2011 (RO 2011 2337), du 3 août 2011 (RO 2011 3729), du
-15 août 2011 (RO 2011 3799 3803), du 26 sept. 2011 (RO 2011 4471), du 7 oct. 2011
-(RO 2011 4551), du 17 oct. 2011 (RO 2011 4595), du 19 oct. 2011 (RO 2011 4597), du
-25 oct. 2011 (RO 2011 4775), du 8 nov. 2011 (RO 2011 4955), du 10 nov. 2011
-(RO 2011 5041), du 21 nov. 2011 (RO 2011 5479), du 29 déc. 2011 (RO 2012 375) et du
-16 janv. 2012, en vigueur depuis le 1er fév. 2012 (RO 2012 461).
+des O de l’OVF du 25 mai 2011 (RO 2011 2337), du 3 août 2011 (RO 2011 3729), du 15
+août 2011 (RO 2011 3799 3803), du 26 sept. 2011 (RO 2011 4471), du 17 oct. 2011 (RO
+2011 4595), du 19 oct. 2011 (RO 2011 4597), du 25 oct. 2011 (RO 2011 4775), du 8 nov.
+2011 (RO 2011 4955), du 10 nov. 2011 (RO 2011 5041), du 21 nov. 2011 (RO 2011
+5479), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012 (RO 2012 461) et du 14 fév.
+2012, en vigueur depuis le 16 fév. 2012 (RO 2012 803).
 
 Ordonnance sur les contrôles OITE
 
@@ -266,8 +268,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-Décision 2007/453/CE de la Commission du 29 juin 2007
-déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
 modifiée en dernier lieu par la décision 2010/749/UE,
@@ -311,8 +311,8 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 1380/2011, JO L 343 du 23.12.2011, p. 25.
+modifié en dernier lieu par le règlement d’exécution
+(UE) no 110/2012, JO L 37 du 10.2.2012, p. 50.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
@@ -326,16 +326,6 @@ JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2011/690/UE, JO L 270 du 15.10.2011, p. 48.
 
-5
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif de l’UE
-
 5. embryons d’animaux
 de l’espèce bovine
 
@@ -344,13 +334,23 @@ Décision 2006/168/CE de la Commission du 4 janvier 2006
 vétérinaire relatives à l’importation dans la Communauté
 d’embryons de bovin et abrogeant la décision 2005/217/CE,
 JO L 57 du 28.2.2006, p. 19;
+
+5
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif de l’UE
+
 modifiée en dernier lieu par la décision 2009/873/CE de la
 Commission du 30 novembre 2009 modifiant la décision
 2006/168/CE en ce qui concerne la liste des équipes de collecte
 et de production d’embryons agréées pour l’importation
 d’embryons de bovins dans la Communauté, JO L 315 du
 2.12.2009, p. 22.
-
 6. sperme d’animaux domestiques de l’espèce bovine
 
 Décision d’exécution 2011/630/UE de la Commission du
@@ -402,22 +402,22 @@ relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
-
-6
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif de l’UE
-
 modifiée en dernier lieu par la décision 2010/734/UE de la
 Commission du 30 novembre 2010 modifiant les décisions
 2005/692/CE, 2005/734/CE, 2006/415/CE, 2007/25/CE et
 2009/494/CE relatives à l’influenza aviaire, JO L 316 du
 2.12.2010, p. 10.
+
+6
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
+
 11. viandes de lapins
 d’élevage, de léporidés
 sauvages et de mammifères
@@ -1030,8 +1030,8 @@ Règlement (CE) no 798/2008 de la Commission du 8 août 2008
 établissant une liste des pays tiers, territoires, zones ou compartiments en provenance desquels les volailles et les produits de
 volailles peuvent être importés dans la Communauté et transiter par celle-ci ainsi que les règles en matière de certification
 vétérinaire, JO L 226 du 23.8.2008, p. 1;
-modifié en dernier lieu par le règlement d’exécution (UE)
-no 1380/2011, JO L 343 du 23.12.2011, p. 25.
+modifié en dernier lieu par le règlement d’exécution
+(UE) no 110/2012, JO L 37 du 10.2.2012, p. 50.
 Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
@@ -1207,7 +1207,7 @@ l’importation de certains produits à base de viande et
 d’estomacs, vessies et boyaux traités destinés à la consommation humaine en provenance de pays tiers et abrogeant la
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par le règlement d’exécution
-(UE) no 991/2011, JO L 261 du 6.10.2011, p. 19.
+(UE) no 110/2012, JO L 37 du 10.2.2012, p. 50.
 
 17. préparations de viandes
 
