@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120201-it-pdf-a.pdf"
+version: "2012-02-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120216/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120216-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° febbraio 2012)
+del 16 maggio 2007 (Stato 16 febbraio 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -239,7 +239,7 @@ stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312
 del 30.11.2007, pag. 49;
 modificata in ultimo dal regolamento di esecuzione
-(UE) n. 991/2011, GU L 261 del 6.10.2011, pag. 19.
+(UE) n. 110/2012, GU L 37 del 10.2.2012, pag. 50.
 
 15
 
@@ -249,10 +249,10 @@ Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5
 Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 10 dic. 2010
 (RU 2010 6291), del 2 mar. 2011 (RU 2011 947), del 25 mag. 2011 (RU 2011 2337), del
 3 ago. 2011 (2011 3729), del 15 ago. 2011 (RU 2011 3803), del 26 set. 2011 (RU 2011
-4471), del 7 ott. 2011 (RU 2011 4551), del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011
-(RU 2011 4597), del 25 ott. 2011 (RU 2011 4775), del 8 nov. 2011 (RU 2011 4955), del
-10 nov. 2011 (RU 2011 5041), del 21 nov. 2011 (RU 2011 5479), del 29 dic. 2011 (RU
-2012 375) e del 16 gen. 2012, in vigore dal 1°.feb. 2012 (RU 2012 461).
+4471), del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011 (RU 2011 4597), del 25 ott.
+2011 (RU 2011 4775), del 8 nov. 2011 (RU 2011 4955), del 10 nov. 2011 (RU 2011
+5041), del 21 nov. 2011 (RU 2011 5479), del 29 dic. 2011 (RU 2012 375), del 14 feb.
+2012 (RU 2012 803) e del 16 gen. 2012, in vigore dal 1° apr. 2012 (RU 2012 461).
 
 916.443.106
 
@@ -306,7 +306,7 @@ importazioni e il transito nella Comunità di pollame e prodotti
 a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
 modificato in ultimo dal regolamento di esecuzione
-(UE) n. 1380/2011, GU L 343 del 23.12.2011, pag. 25.
+(UE) n. 110/2012, GU L 37 del 10.2.2012, pag. 50.
 Decisione 2009/494/CE della Commissione, del
 25 giugno 2009, recante alcune misure di protezione relative
 all’influenza aviaria ad alta patogenicità del sottotipo H5N1 in
@@ -970,8 +970,8 @@ loro territori, zone o compartimenti da cui sono consentiti le
 importazioni e il transito nella Comunità di pollame e prodotti
 a base di pollame e che definisce le condizioni di certificazione
 veterinaria, GU L 226 del 23.8.2008, pag. 1;
-modificato in ultimo dal regolamento di esecuzione (UE)
-n. 1380/2011, GU L 343 del 23.12.2011, pag. 25.
+modificato in ultimo dal regolamento di esecuzione
+(UE) n. 110/2012, GU L 37 del 10.2.2012, pag. 50.
 Decisione 2009/494/CE della Commissione, del
 25 giugno 2009, recante alcune misure di protezione relative
 all’influenza aviaria ad alta patogenicità del sottotipo H5N1 in
@@ -1131,7 +1131,7 @@ stomaci, vesciche e intestini trattati destinati al consumo
 umano e abroga la decisione 2005/432/CE, GU L 312
 del 30.11.2007, pag. 49;
 modificata in ultimo dal regolamento di esecuzione
-(UE) n. 991/2011, GU L 261 del 6.10.2011, pag. 19.
+(UE) n. 110/2012, GU L 37 del 10.2.2012, pag. 50.
 
 17. preparazioni di carni
 
