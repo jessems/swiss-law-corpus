@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement des études des personnes en formation au CIFOM-ET (admission, promotion, procédure de qualification)"
 lang: "fr"
-version: "2009-12-10"
-source: "https://www.lexfind.ch/tolv/63952/fr"
+version: "2012-02-16"
+source: "https://www.lexfind.ch/tolv/63953/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des études des personnes en formation au CIFOM-ET
 (admission, promotion, procédure de qualification)
 
 Etat au
-10 décembre 2009
+16 février 2012
 
 Le Département de l'éducation, de la culture et des sports de la République et
 Canton de Neuchâtel,
@@ -60,7 +60,7 @@ automobile et de la carrosserie automobile.
 
 o
 
-FO 2009 N 45
+FO 2009 N 49
 1)
 RS 412.10
 2)
@@ -139,21 +139,24 @@ Le contrat doit être signé avant la rentrée scolaire. Il ne peut être modifi
 résilié que par écrit aux conditions prévues par la législation fédérale.
 Période probatoire
 
-Art. 10 1Au terme des trois premiers mois de formation, l'admission devient
+Art. 107) 1Au terme des six premiers mois de formation, l'admission devient
 définitive si les conditions de promotion prévues à l'article 22 du présent
 règlement sont remplies.
 2
 
 Si, au terme de la période probatoire, la personne en formation ne remplit pas
 les conditions de promotion prévues à l'article 22 du présent règlement, la
-direction de l'ET peut, sur préavis du conseil des maîtres, prolonger la période
-probatoire jusqu'à la fin du premier semestre. Dans ce cas, la poursuite de la
-formation ne peut être envisagée que si les conditions de promotion sont
-satisfaites.
+direction de l'ET statue sur la poursuite de l'apprentissage en prenant en
+
+7)
 
 2
 
+Teneur selon A du 16 février 2012 (FO 2012 N° 8) av ec effet immédiat
+
 414.110.23
+considération le préavis du conseil des maîtres, ainsi que les notes obtenues
+dans les différents domaines figurant au programme d'enseignement.
 Changement
 d'orientation
 
@@ -316,15 +319,16 @@ b) une moyenne annuelle de travail pratique de 4.0 au moins;
 c) pas plus de trois notes de branches inférieures à 4.0;
 d) aucune note de branches inférieure à 3.0.
 
-4
-
-414.110.23
 Promotion
 conditionnelle
+
+4
 
 Art. 23 1Dans des cas particuliers indépendants de la volonté de la personne
 en formation (maladie, accident ou autres circonstances exceptionnelles), le
 conseil des maîtres peut accorder une promotion conditionnelle à une
+
+414.110.23
 personne en formation qui ne remplit pas les conditions requises à l'article 22
 du présent règlement.
 2
@@ -399,9 +403,6 @@ qualification pour des raisons indépendantes de sa volonté doit fournir une
 excuse valable et dûment motivée. Sur décision de la commission d'examen,
 elle peut se présenter à la prochaine session de la procédure de qualification.
 
-5
-
-414.110.23
 Exclusion de la
 procédure de
 qualification
@@ -409,6 +410,10 @@ qualification
 Art. 29 1La personne en formation qui utilise des moyens non autorisés lors
 du déroulement d'une épreuve est exclue de la session de la procédure de
 qualification sur décision de la commission d'examen.
+
+5
+
+414.110.23
 2
 
 La personne en formation exclue peut se représenter selon les dispositions
@@ -416,7 +421,7 @@ fixées à l'article 28 du présent règlement. Elle ne peut, en revanche, se
 prévaloir d'aucune note finale acquise.
 Diplôme de l'école
 
-Art. 307) 1L'ET peut délivrer un diplôme aux personnes ayant suivi une
+Art. 308) 1L'ET peut délivrer un diplôme aux personnes ayant suivi une
 formation à plein temps amenant au CFC. Le diplôme récompense l'élève
 ayant suivi l'enseignement avec assiduité et obtenu de très bons résultats au
 terme de sa formation. Pour l'obtention du diplôme d'école, l'élève doit
@@ -446,7 +451,7 @@ des sports, Château, 2001 Neuchâtel.
 
 Le recours doit être adressé par écrit, dans les trente jours dès la réception de
 la décision, selon la loi sur la procédure et la juridiction administratives, du 27
-juin 19798).
+juin 19799).
 
 Abrogation
 
@@ -469,8 +474,8 @@ Le présent règlement entre en vigueur dès l'année scolaire 2009-
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil systématique de la législation neuchâteloise.
 
-7)
 8)
+9)
 
 6
 
