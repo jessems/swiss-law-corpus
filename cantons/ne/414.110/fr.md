@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/53623/fr"
+version: "2012-02-20"
+source: "https://www.lexfind.ch/tolv/53625/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 d’application de la loi sur la formation professionnelle
 
 Etat au
-er
-1 août 2011
+20 février 2012
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -335,8 +334,9 @@ sous réserve de l'octroi d'une réduction de la durée de formation par le serv
 c) exclusion
 
 Art. 165) En cas d'absence injustifiée, d'indiscipline ou de manquement grave
-durant l'examen, le service peut exclure un-e candidat-e aux épreuves de la
-procédure de qualification.
+durant l'examen (telle que fraude ou tentative de fraude), les candidats sont
+exclus de la procédure de qualification. Le renvoi est considéré comme échec.
+Les candidats ne peuvent se prévaloir d'aucun acquis.
 
 d) handicap
 
@@ -407,11 +407,7 @@ département.
 Les candidats à une répétition des procédures de qualification s'acquittent
 d'une taxe d'inscription dont le montant est fixé par le département, ainsi que
 des frais de matériel, s’ils sont sans contrat d’apprentissage (candidats libres).
-3
 
-Les frais d’organisation et d’experts générés par l’organisation d’une
-procédure de qualification en dehors des sessions ordinaires sont à la charge
-du-de la candidat-e.
 5)
 
 Teneur selon A du 23 mars 2011 (FO 2011 N° 12)
@@ -419,6 +415,11 @@ Teneur selon A du 23 mars 2011 (FO 2011 N° 12)
 5
 
 414.110
+3
+
+Les frais d’organisation et d’experts générés par l’organisation d’une
+procédure de qualification en dehors des sessions ordinaires sont à la charge
+du-de la candidat-e.
 4
 
 Les frais sont entièrement dus en cas d'absence injustifiée, totale ou partielle.
@@ -495,6 +496,10 @@ en place des épreuves d'examen, sous directives du service.
 
 La commission se réunit pour valider les résultats et examiner les cas
 particuliers ou d'échec à la procédure de qualification.
+
+6
+
+414.110
 5
 
 Les experts examinent les candidats, évaluent les prestations et documentent
@@ -503,46 +508,45 @@ la procédure d'examen sur les formulaires établis par le service.
 
 Les indemnités octroyées aux experts et membres des commissions de
 procédures de qualification sont fixées par le Conseil d'Etat.
-6
 
-414.110
 CHAPITRE 3
 Autres procédures de qualification
 But
 
-Art. 27 Les procédures de reconnaissance et validation des acquis
+Art. 276) Les procédures de reconnaissance et validation des acquis
 permettent de prendre en compte des compétences issues de l'expérience
-professionnelle et non professionnelle afin de dresser un bilan dans un but de
-certification officielle (art. 19 LFP).
+professionnelle et non professionnelle afin de dresser un bilan et d'acquérir les
+compléments nécessaires, dans un but de certification officielle (art. 19 LFP).
 
 Procédure
 
-Art. 28 1Ces procédures sont ouvertes aux adultes de plus de 25 ans ayant
-une expérience d'au moins cinq ans dans une activité salariée, non salariée ou
-bénévole, en rapport avec le titre visé.
+Art. 28)7 1Ces procédures sont ouvertes aux adultes ayant une expérience
+d'au moins cinq ans dans une activité professionnelle. L'ordonnance de
+formation professionnelle du titre visé définit le nombre d'années d'expérience
+exigé dans le métier visé, durant ces cinq ans.
 2
 
 La procédure de reconnaissance et validation d'acquis est précédée d'un
-entretien d'information et d'orientation permettant au-à la demandeur-euse de
-choisir la solution la plus adaptée à sa situation.
+entretien d'information et d'orientation permettant aux candidats de choisir la
+solution la plus adaptée à leur projet professionnel.
 3
 
-Le département nomme les institutions habilitées à mener cet entretien.
+Le département désigne les institutions habilitées à mener cet entretien.
 
 4
 
-Après avoir été informé-e, le-la candidat-e dépose un formulaire de demande
-d'ouverture de dossier, ainsi qu'une lettre de motivation auprès du service,
-démontrant qu'il-elle répond aux conditions d'admission.
+Après avoir été informés, les candidats déposent un formulaire de demande
+d'ouverture de dossier, ainsi qu'une lettre de motivation et un curriculum vitae
+auprès du service, démontrant qu'ils répondent aux conditions d'admission.
 5
 
-Le service est compétent pour accorder des dérogations.
+Abrogé
 
 Bilan de
 compétence
 1. Généralités
 
-Art. 29 1Le bilan de compétences permet d'identifier les compétences
+Art. 298) 1Le bilan de compétences permet d'identifier les compétences
 développées dans le cadre des activités personnelles et professionnelles.
 2
 
@@ -550,33 +554,42 @@ Ce dossier contient notamment les différents éléments du parcours scolaire et
 professionnel, les compétences identifiées et les preuves de celles-ci.
 2. Vérification
 
-Art. 30 1Ce bilan est vérifié selon les modalités de la profession par des
-experts nommés par la commission de validation ad hoc.
+Art. 309) 1Ce bilan est évalué selon les modalités de la profession par des
+experts du métier concerné et de culture générale. Les experts relèvent les
+lacunes constatées.
 2
 
-Dans le cadre de cette vérification, les experts relèvent les lacunes
-constatées. La commission de validation signale au-à la candidat-e les
-modules de formations complémentaires qui peuvent être suivis, ainsi que les
-voies de financement possibles.
+La commission de validation signale aux candidats les compléments de
+formation qui peuvent être suivis.
 3
 
-Ces modules peuvent prendre différentes formes (notamment stages en
-entreprise, cours). Chaque branche ou module de formation suivi donne lieu à
-une attestation.
+Ces compléments peuvent prendre différentes formes (notamment stages en
+entreprise, cours) et doivent être attestés conformément aux conditions fixées
+par la commission.
+
+6)
+7)
+8)
+9)
+
+Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat
+Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat
+Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat
+Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat
+
+7
+
+414.110
 3. Validation
 a) autorités
 compétentes et
 émoluments
 
-Art. 31 1La commission de validation est constituée par champ professionnel
-et nommée par le département. Elle est composée:
-a) d'un-e représentant-e du monde du travail;
-b) d'un-e représentant-e d'une institution de formation;
-c) d'un-e représentant-e du service, qui en assure la présidence;
-d) d’experts dont la commission peut s'adjoindre la collaboration si nécessaire.
+Art. 3110) 1La commission de validation est constituée par profession et
+nommée par le département.
 2
 
-Le service délivre le certificat, l'attestation ou le diplôme ainsi obtenu.
+Le service délivre le certificat ou l'attestation ainsi obtenue.
 
 3
 
@@ -584,17 +597,12 @@ Le département fixe le montant de l'émolument requis.
 
 4
 
-A l'exception de l'entretien d'information et d'orientation qui est gratuit pour lela candidat-e, les frais de la procédure de validation sont à la charge du-de la
-demandeur-euse.
-
-7
-
-414.110
+A l'exception de l'entretien d'information et d'orientation qui est gratuit pour les
+candidats, les frais de la procédure de validation sont à leur charge.
 b) procédure
 
-Art. 32 1La commission de validation reconnaît les acquis sur la base du
-rapport des experts, des attestations de réussite des cours suivis et d'une
-éventuelle audition du-de la candidat-e.
+Art. 3211) 1La commission de validation reconnaît les acquis sur la base du
+rapport des experts et des compléments de formation des candidats.
 2
 
 Ces décisions peuvent faire l'objet d'un recours.
@@ -651,6 +659,15 @@ service est gratuite.
 
 Les principes mentionnés aux alinéas 4 et 5 de l'article 34 s'appliquent
 également en cas de formation à plein temps.
+10)
+11)
+
+8
+
+Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat
+Teneur selon A du 20 février 2012 (FO 2012 N° 8) avec effet immédiat
+
+414.110
 Formation
 supérieure
 
@@ -662,9 +679,6 @@ l'exception de l'écolage dû et fixé par le Conseil d'Etat.
 Cette gratuité s'étend aux personnes fiscalement imposées dans le canton
 durant les deux années précédant l'entrée en formation.
 
-8
-
-414.110
 CHAPITRE 2
 Droits et devoirs
 Droits
@@ -734,7 +748,9 @@ remise au service.
 
 Les frais sont à la charge de la personne en formation, de son-sa
 représentant-e légal-e ou de l'entreprise formatrice.
+9
 
+414.110
 CHAPITRE 3
 Mesures d’accompagnement
 Personnes
@@ -742,10 +758,6 @@ handicapées
 
 Art. 41 1La personne en formation souffrant d'un handicap avéré en informe
 les prestataires de formation et le service avant l'entrée en formation initiale,
-
-9
-
-414.110
 voire avant l'examen d'admission, afin de permettre la mise en place des
 mesures permettant le bon déroulement de la formation.
 2
@@ -817,6 +829,10 @@ grandes difficultés.
 
 Le département décide des équivalences et détermine le statut de ces
 personnes.
+
+10
+
+414.110
 4. Compétences
 
 Art. 45 1Le département est chargé de mettre en œuvre les dispositions
@@ -826,10 +842,6 @@ fédéral (art. 18, al. 2, LFPr) (art. 30 LFP).
 
 Il décide des modèles appropriés d'accompagnement des apprenants en
 difficulté dans une formation initiale menant à une attestation en fonction des
-
-10
-
-414.110
 réalités du terrain, de la cohérence de l'offre avec les cantons voisins, du
 volume de la demande, de l'efficacité des mesures et du budget à disposition.
 3
@@ -898,6 +910,10 @@ Les formateurs des secteurs nouvellement intégrés à la formation
 professionnelle peuvent être dispensés de l'obligation de suivre le cours de
 formateurs en entreprise s'ils peuvent prouver avoir formé avec succès
 pendant au moins cinq ans des personnes en formation.
+
+11
+
+414.110
 Enseignants
 1. Qualifications
 pédagogiques
@@ -907,15 +923,11 @@ Art. 48 1Les enseignants au bénéfice d'un titre professionnel ou académique
 doivent suivre la formation menant à l'obtention du titre pédagogique délivré
 par l'Institut suisse de pédagogie pour la formation professionnelle ou d'un titre
 équivalent (art. 39 LFP).
-
-11
-
-414.110
 2
 
 Cette formation peut être suivie en cours d'emploi, selon les modalités
 prévues dans l'arrêté concernant les conditions de fréquentation de l'Institut
-suisse de pédagogie pour la formation professionnelle6)7).
+suisse de pédagogie pour la formation professionnelle12)13).
 2. Conséquences
 salariales
 
@@ -980,14 +992,8 @@ formatrice
 Art. 52 1L'entreprise ou l'institution formatrice mise au bénéfice d'une
 autorisation de former peut déléguer à une entreprise ou une institution non
 formatrice au maximum la moitié de la durée légale de l'apprentissage.
-2
-
-L'entreprise ou l'institution formatrice se porte garante de la qualité de la
-formation et demeure l'interlocutrice vis-à-vis des partenaires de la formation
-professionnelle.
-
-6)
-7)
+12)
+13)
 
 12
 
@@ -996,6 +1002,11 @@ er
 dès le 1 janvier 2007, Institut fédéral des hautes études en formation professionnelle (IFFP)
 
 414.110
+2
+
+L'entreprise ou l'institution formatrice se porte garante de la qualité de la
+formation et demeure l'interlocutrice vis-à-vis des partenaires de la formation
+professionnelle.
 3
 
 La durée du ou des stages doit être mentionnée dans le contrat
@@ -1080,6 +1091,7 @@ avant la délivrance ou le retrait d'une autorisation provisoire ou définitive.
 13
 
 414.110
+
 2. Contenu de
 l’autorisation
 
@@ -1155,15 +1167,16 @@ accomplir par le prestataire de formation et les moyens qui y sont consacrés. I
 concerne principalement les prestations suivantes:
 a) les mesures préparatoires et d'insertion;
 b) la formation professionnelle initiale, continue et supérieure;
+
+14
+
+414.110
 c) l'encadrement, conformément aux prescriptions légales et réglementaires
 applicables.
 2
 
 D’autres mandats demeurent réservés.
 
-14
-
-414.110
 3
 
 Le mandat est conclu entre le département et le prestataire de formation, en
@@ -1241,12 +1254,12 @@ donne mandat à une institution de son choix (art. 53 LFP).
 
 Les entreprises formatrices se partagent les frais effectifs d'enseignement
 facturés par les organisateurs, sous déduction de la contribution cantonale et
-fédérale, et de la participation éventuelle des organisations du monde du
-travail et du FFPP.
 
 15
 
 414.110
+fédérale, et de la participation éventuelle des organisations du monde du
+travail et du FFPP.
 4
 
 Les organisateurs du cours définissent, en accord avec le service, les experts
@@ -1523,7 +1536,7 @@ intercantonales de coordination, ainsi que du préavis du Conseil cantonal
 de la formation professionnelle;
 b) déterminer les structures des établissements scolaires conformément au
 décret portant sur les établissements scolaires de la formation
-professionnelle (ci-après: les établissements), du 22 février 20058);
+professionnelle (ci-après: les établissements), du 22 février 200514);
 c) fixer les conditions-cadres permettant aux autres organes d'assurer le
 contrôle et le développement de la formation professionnelle et de la
 formation continue;
@@ -1558,7 +1571,7 @@ du travail et les départements ou services de l'Etat concernés;
 f) encourager par des mesures idoines la formation professionnelle et la
 formation continue;
 
-8)
+14)
 
 RSN 414.11
 
@@ -1637,7 +1650,7 @@ autant de fois que nécessaire mais au moins trois fois l'an (art. 62 LFP).
 
 2. Composition
 
-Art. 849)
+Art. 8415)
 
 1
 
@@ -1681,7 +1694,7 @@ e) préaviser l'offre globale en matière de formation professionnelle dans le
 canton;
 f) être informé et éventuellement se prononcer sur des éléments statistiques
 et financiers relatifs à la formation professionnelle;
-9)
+15)
 
 er
 
@@ -1960,12 +1973,12 @@ TITRE VIII
 Dispositions transitoires et finales
 Voies de droit
 
-Art. 10410) 1Les décisions prises en application du présent règlement peuvent
+Art. 10416) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au département, puis auprès du Tribunal cantonal.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197911), s'applique pour le surplus.
+197917), s'applique pour le surplus.
 Dispositions
 transitoires
 
@@ -1978,46 +1991,46 @@ Abrogation
 
 Art. 106 Sont abrogés:
 – le règlement d'application de la loi sur la formation professionnelle, du 14
-juin 198212);
+juin 198218);
 – le règlement organique temporaire d'application de la loi sur la formation
-professionnelle, du 21 septembre 200513).
+professionnelle, du 21 septembre 200519).
 
 Modifications
 
 Art. 107 1L'arrêté instituant l'obligation de fournir une attestation médicale
 avant l'entrée en apprentissage dans les professions de boulanger et de
-boulanger–pâtissier, du 11 avril 198414), est modifié comme suit:
-Art. 3, al. 215)
-Art. 416)
+boulanger–pâtissier, du 11 avril 198420), est modifié comme suit:
+Art. 3, al. 221)
+Art. 422)
 2
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans les professions de cuisinier, cuisinière ou de
-sommelier, sommelière, du 11 avril 198417), est modifié comme suit:
-Art. 3, al. 218)
-Art. 419)
-10)
+sommelier, sommelière, du 11 avril 198423), est modifié comme suit:
+Art. 3, al. 224)
+Art. 425)
+16)
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
 er
 N°45) avec effet au 1 janvier 2011
-11)
-RSN 152.130
-12)
-RLN VIII 299
-13)
-FO 2005 N° 74
-14)
-RSN 414.301.1
-15)
-Texte inséré dans ledit A
-16)
-Texte inséré dans ledit A
 17)
-RSN 414.301.2
+RSN 152.130
 18)
-Texte inséré dans ledit A
+RLN VIII 299
 19)
+FO 2005 N° 74
+20)
+RSN 414.301.1
+21)
+Texte inséré dans ledit A
+22)
+Texte inséré dans ledit A
+23)
+RSN 414.301.2
+24)
+Texte inséré dans ledit A
+25)
 Texte inséré dans ledit A
 
 25
@@ -2027,16 +2040,16 @@ Texte inséré dans ledit A
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans la profession de peintre en automobiles, du 28 août
-198420), est modifié comme suit:
-Art. 3, al. 221)
-Art. 422)
+198426), est modifié comme suit:
+Art. 3, al. 227)
+Art. 428)
 4
 
 L'arrêté instituant l'obligation de fournir une attestation médicale avant l'entrée
 en apprentissage dans la profession de peintre en bâtiment, du 28 août
-198423), est modifié comme suit:
-Art. 3, al. 224)
-Art. 425)
+198429), est modifié comme suit:
+Art. 3, al. 230)
+Art. 431)
 Entrée en vigueur
 
 Art. 108 1Le présent règlement entre en vigueur le 21 août 2006.
@@ -2045,18 +2058,18 @@ Art. 108 1Le présent règlement entre en vigueur le 21 août 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-20)
+26)
 
 RSN 414.301.3
 Texte inséré dans ledit A
-22)
+28)
 Texte inséré dans ledit A
-23)
+29)
 RSN 414.310.4
-24)
+30)
 Texte inséré dans ledit A
-25)
+31)
 Texte inséré dans ledit A
-21)
+27)
 
 26
