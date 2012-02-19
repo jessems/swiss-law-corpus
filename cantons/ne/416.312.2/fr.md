@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.312.2"
 title: "Règlement d'études et d'examens de la Maîtrise universitaire en logopédie"
 lang: "fr"
-version: "2010-10-18"
-source: "https://www.lexfind.ch/tolv/63360/fr"
+version: "2012-02-20"
+source: "https://www.lexfind.ch/tolv/63362/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12075"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ décembre
 2007
 
 Règlement
-d'études et d'examens de la
-Maîtrise universitaire en logopédie1)
+d'études et d'examens de la Maîtrise universitaire en
+logopédie1)
 
 Etat au
-18 octobre 2010
+20 février 2012
 
 Le Conseil de faculté des lettres et sciences humaines,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l'Université (LU), du
@@ -68,6 +68,7 @@ La Maîtrise universitaire en logopédie est une maîtrise universitaire
 spécialisée à laquelle aucun Bachelor universitaire ne donne automatiquement
 l'accès. L’admission se fait sur la base d’un dossier et d’une procédure
 d’admission décrite à l’article 5. Cette procédure a lieu chaque année au
+
 1)
 
 Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
@@ -80,7 +81,8 @@ Les dénominations masculines s’appliquent indifféremment aux femmes et aux h
 4)
 Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
 5)
-Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
+Teneur selon A du 30 septembre 2009 (FO 2009 N° 47) et A du 7 décembre 2011 (FO 2012
+N° 10) avec au 20 février 2012
 
 1
 
@@ -94,6 +96,11 @@ conditions de l’article 4, alinéa 1 ou 2 et qui a subi avec succès la procé
 d’admission. L’admission n’est valable que pour la rentrée universitaire qui suit
 la procédure d’admission subie avec succès et pour autant que le candidat ait
 obtenu son Bachelor entre-temps.
+5
+
+Chaque candidat peut s’engager au maximum deux fois dans la procédure
+d’admission. Le doyen peut, sur préavis du comité d’admission, octroyer des
+dérogations pour des cas de force majeure.
 Limitation des
 admissions
 
@@ -130,26 +137,22 @@ spécialisée ou de son suppléant, et de trois autres personnes dont une extern
 responsable de la Maîtrise universitaire spécialisée.
 3
 
-Le comité d’admission a pour tâche d’évaluer le candidat sur la base:
-
+Dans un premier temps, le comité d’admission a pour tâche de retenir, pour la
+phase ultérieure de la procédure d’admission, des candidats sur la base:
 a) d’un dossier de candidature remis dans les formes et délais prescrits par le
 décanat de la Faculté;
-b) d’une épreuve écrite de 2h;
-c) d’un entretien individuel d’au max. 20 minutes en relation avec le dossier de
-candidature et l’épreuve écrite.
+b) d’une épreuve écrite de 2 heures.
 4
 
-Au terme de la procédure d’admission, le comité d’admission propose la liste
-des candidats retenus au décanat qui en fait ratifier le nombre par le rectorat,
-conformément à l’article 4 bis alinéa 2. Le service des immatriculations
-prononce l’admission sur la base du préavis du décanat.
+Dans un second temps, le comité d’admission convoque les candidats retenus
+à un entretien individuel. Cet entretien, basé sur le dossier de candidature et
+l’épreuve écrite, constitue la deuxième phase de la procédure d’admission.
 5
 
-Le décanat de la Faculté, sur proposition du responsable de la Maîtrise
-universitaire spécialisée, est compétent pour fixer en fin d’année civile les
-délais péremptoires à respecter par les candidats à la procédure d’admission
-pour l’année universitaire suivante. Il fixe également les exigences de forme
-requises pour le dossier de candidature.
+Le comité d’admission établit la liste des candidats retenus pour la Maîtrise
+universitaire en logopédie sur la base du dossier de candidature, de l’épreuve
+écrite et de l’entretien individuel. Seuls des candidats ayant été retenus pour
+l’entretien individuel peuvent être admis en Maîtrise universitaire en logopédie.
 
 6)
 7)
@@ -159,9 +162,28 @@ requises pour le dossier de candidature.
 
 Introduit par A du 30 septembre 2009 (FO 2009 N°47)
 RSN 416.101.6
-Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
+Teneur selon A du 30 septembre 2009 (FO 2009 N° 47) et A du 7 décembre 2011 (FO 2012
+N° 10) avec effet au 20 février 2012
 
 416.312.2
+6
+
+Au terme de la procédure d’admission, le comité d’admission propose la liste
+des candidats retenus au décanat qui en fait ratifier le nombre par le rectorat,
+conformément à l’article 4bis, alinéa 2. Le service des immatriculations
+prononce l’admission sur la base du préavis du décanat.
+7
+
+Le décanat de la Faculté, sur proposition du responsable de la Maîtrise
+universitaire en logopédie, est compétent pour fixer en fin d’année civile les
+délais péremptoires à respecter par les candidats à la procédure d’admission
+pour l’année universitaire suivante. Il fixe également les exigences de forme
+requises pour le dossier de candidature.
+8
+
+Une fois la demande d’immatriculation déposée, l’étudiant est réputé engagé
+dans la procédure d’admission au sens de l’article 4, alinéa 5.
+
 CHAPITRE 2
 Dispositions particulières
 Programme et
@@ -176,18 +198,10 @@ Il se déroule en principe sur quatre semestres. La durée maximale des études
 est de 6 semestres. Un dépassement entraîne l'échec définitif. Sur requête
 motivée et pour de justes motifs, le doyen peut prolonger ce délai, sur préavis
 du responsable de la Maîtrise universitaire spécialisée.
-Inscription aux
-enseignements et
-aux évaluations
-
-Art. 710) Les étudiants sont soumis aux dispositions de l’article 23 en ce qui
-concerne l’inscription aux enseignements, et des articles 24 à 42 en ce qui
-concerne les modes d’évaluation du règlement d’études et d’examens de la
-faculté des lettres et sciences humaines, du 24 février 201011).
-
+Art. 710)
 Stages
 
-Art. 8
+Art. 811)
 
 1
 
@@ -210,29 +224,22 @@ proposée.
 
 Les autres modalités des stages et de leur évaluation sont définies dans le
 plan d'études et dans la directive régissant les stages.
+6
+
+Un étudiant ne peut passer les examens du 4ème semestre qu’une fois le stage
+clinique validé.
 Place de stage
 
 Art. 8bis12) L’étudiant a la responsabilité de trouver une place pour son stage
 clinique, lequel doit être validé par le responsable de la Maîtrise universitaire
 spécialisée.
 
-Echec définitif
-
-Art. 9 Subit un échec définitif le candidat:
-– qui a échoué trois fois à un enseignement obligatoire selon le plan d'études
-et qui n’est plus en mesure d’obtenir une moyenne de 4 au module
-correspondant;
-– qui a échoué à la prolongation du stage clinique de 2e année;
-– qui a échoué définitivement à la présentation de son mémoire;
-– qui n’a pas obtenu les 120 crédits ECTS du programme dans la durée
-d’études maximum.
-
 9)
 
 Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
-Teneur selon A du 29 septembre 2010 (FO 2010 N° 44) avec effet au 18 octobre 2010
+Abrogé par A du 7 décembre 2011 (FO 2012 N° 10) avec effet au 20 février 2012
 11)
-RSN 416.310.1
+Teneur selon A du 7 décembre 2011 (FO 2012 N° 10) avec effet au 20 février 2012
 12)
 Introduit par A du 30 septembre 2009 (FO 2009 N° 47)
 10)
@@ -240,6 +247,17 @@ Introduit par A du 30 septembre 2009 (FO 2009 N° 47)
 3
 
 416.312.2
+Echec définitif
+
+Art. 9 Subit un échec définitif le candidat:
+– qui a échoué trois fois à un enseignement obligatoire selon le plan d'études
+et qui n’est plus en mesure d’obtenir une moyenne de 4 au module
+correspondant;
+– qui a échoué à la prolongation du stage clinique de 2ème année;
+– qui a échoué définitivement à la présentation de son mémoire;
+– qui n’a pas obtenu les 120 crédits ECTS du programme dans la durée
+d’études maximum.
+
 Conditions
 générales
 d'obtention de la
@@ -253,24 +271,13 @@ a) être immatriculé à l'Université de Neuchâtel et inscrit à la faculté d
 et sciences humaines;
 b) avoir été immatriculé au moins 3 semestres à l'Université de Neuchâtel;
 c) avoir acquis les 120 crédits ECTS prévus par le plan d'études.
-
-Acquisition de la
-Maîtrise universitaire spécialisée
-pour les titulaires
-d'un diplôme
-d'orthophonie logopédie
-
-Art. 1114) Pour les titulaires du diplôme d’orthophonie – logopédie en 4 ans,
-l‘article 17 du règlement d’études et d’examens de la faculté des lettres et
-sciences humaines, du 24 février 2010, s'applique.
+Art. 1114)
 
 Renvoi
 
-Art. 1215) Sauf disposition contraire, et en tenant compte du caractère de
-Maîtrise spécialisée de la présente formation selon les directives de la CRUS,
-les articles 4, 5, 7, 19, 20, 23, 24 à 42, 48, 50 à 53 du règlement d'études et
-d'examens de la faculté des lettres et sciences humaines (Master of Arts), du
-24 février 2010, sont applicables par analogie.
+Art. 1215) Le règlement d'études et d'examens de la faculté des lettres et
+sciences humaines (Master of Arts), du 24 février 201016), est applicable à titre
+supplétif.
 
 CHAPITRE 3
 Disposition finale
@@ -284,10 +291,11 @@ Règlement ratifié par le rectorat le 16 janvier 2008.
 13)
 
 Teneur selon A du 30 septembre 2009 (FO 2009 N° 47)
-Teneur selon A du 30 septembre 2009 (FO 2009 N° 47) et A du 29 septembre 2010 (FO
-2010 N° 44) avec effet au 18 octobre 2010
+Abrogé par A du 7 décembre 2011 (FO 2012 N° 10) avec effet au 20 février 2012
 15)
-Teneur selon A du 29 septembre 2010 (FO 2010 N° 44) avec effet au 18 octobre 2010
+Teneur selon A du 7 décembre 2011 (FO 2012 N° 10) avec effet au 20 février 2012
+16)
+RSN 416.310.1
 14)
 
 4
