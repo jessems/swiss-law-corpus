@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 20.03"
 title: "Règlement de la centrale commune d'achats"
 lang: "fr"
-version: "2011-09-29"
-source: "https://www.lexfind.ch/tolv/174544/fr"
+version: "2012-02-21"
+source: "https://www.lexfind.ch/tolv/174546/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31337"
 format: "pdf"
 ---
@@ -125,8 +125,8 @@ La centrale est seule compétente pour tous les contacts commerciaux avec les fo
 Art. 16 Etablissement d’un répertoire
 1 Pour rationaliser la recherche de ses fournisseurs en dehors des procédures publiques d’appels d’offres, la centrale est autorisée à créer un répertoire informatique des fournisseurs
 agréés.
-2 Ce répertoire est soumis aux dispositions relatives à la loi sur les informations traitées automatiquement par ordinateur, du 17 décembre 1981, et à son règlement d’exécution, du 22
-décembre 1982.
+2 Ce répertoire est soumis aux dispositions relatives à la loi sur l’information du public, l’accès aux documents et la protection des données personnelles, du 5 octobre 2001, et à son
+règlement d’application, du 21 décembre 2011.(2)
 3 Peuvent y être inscrits tous les fournisseurs ayant un domicile, leur siège ou une succursale dans le canton de Genève et travaillant dans les domaines de compétence de la centrale
 qui ont été admis au terme de la procédure d'agrément.
 4 Les fournisseurs genevois, suisses et étrangers auxquels un marché a été attribué y sont inscrits d’office.
@@ -165,7 +165,7 @@ d) attestation justifiant que la couverture du personnel en matière d’assuran
 e) attestation certifiant, pour le personnel travaillant sur territoire genevois :
 1° soit que le fournisseur est lié par la convention collective de travail de sa branche, applicable à Genève,
 2° soit qu’il a signé, auprès de l’office cantonal de l’inspection et des relations du travail un engagement de respecter les usages de sa profession en vigueur à Genève,
-notamment en ce qui concerne la couverture du personnel en matière de retraite, de perte de gain en cas de maladie, d’assurance accident et d’allocations familiales;
+notamment en ce qui concerne la couverture du personnel en matière de retraite, de perte de gain en cas de maladie, d’assurance-accidents et d’allocations familiales;
 f) attestation de l’autorité fiscale compétente justifiant que le fournisseur s’est acquitté de ses obligations en matière d’impôts à la source retenus sur les salaires du personnel
 soumis à cet impôt;
 g) déclaration du fournisseur s’engageant à respecter le principe de l’égalité entre femmes et hommes;
@@ -217,6 +217,11 @@ Entrée en vigueur
 
 29.09.2011
 
+21.02.2012
+
+21.02.2012
+
 Modifications :
 1. n.t. : 11/3;
 a. : 11/4, 22/2 (d. : 22/3-4 >> 22/2-3)
+2. n.t. : rectification selon 7C/1, B 2 05 (16/2)
