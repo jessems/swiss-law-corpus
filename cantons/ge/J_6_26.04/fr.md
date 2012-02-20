@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 26.04"
 title: "Règlement fixant les frais de pension de mineurs placés hors du foyer familial"
 lang: "fr"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/179186/fr"
+version: "2012-02-21"
+source: "https://www.lexfind.ch/tolv/179187/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31776"
 format: "pdf"
 ---
@@ -27,7 +27,7 @@ vu la loi d’application du code pénal suisse et d’autres lois fédérales e
 vu la loi sur la coordination, le contrôle et l'octroi de subventions aux institutions genevoises d'éducation spécialisée pour mineurs et jeunes adultes, du 16 juin 1994;
 vu la loi autorisant le Conseil d'Etat à adhérer à la convention intercantonale relative aux institutions sociales, du 21 septembre 2007;
 vu la loi sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 14 novembre 2008;
-vu la loi sur l'aide sociale individuelle, du 22 mars 2007,
+vu la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (1),
 arrête :
 
 Chapitre I Principes
@@ -66,8 +66,8 @@ s’élèvent, par mineur, à :
 4 Il s'agit d'un montant forfaitaire mensuel perçu quelle que soit la fréquentation mensuelle effective du lieu d'accueil par le mineur mais, en principe, au maximum 11 mois par année.
 5 Les autres frais nécessaires aux activités ordinaires sont à la charge des père et mère à concurrence des frais effectifs.
 Art. 3 Personnes au bénéfice d'une aide financière de l'Hospice général
-Il n'est pas perçu de contribution financière aux frais de pension et d'entretien auprès des personnes au bénéfice d'une aide financière au sens de la loi sur l'aide sociale individuelle, du
-22 mars 2007.
+Il n'est pas perçu de contribution financière aux frais de pension et d'entretien auprès des personnes au bénéfice d'une aide financière au sens de la loi sur l’insertion et l'aide sociale
+individuelle, du 22 mars 2007(1).
 
 Chapitre II Dispositions finales et transitoires
 Art. 4 Clause abrogatoire
@@ -85,10 +85,17 @@ J 6 26.04
 
 R fixant les frais de pension de mineurs placés hors du foyer familial
 
-Modification : néant
-
 Date d'adoption
-27.07.2011
 
 Entrée en vigueur
+
+27.07.2011
+
 01.09.2011
+
+21.02.2012
+
+21.02.2012
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (8°cons., 3)
