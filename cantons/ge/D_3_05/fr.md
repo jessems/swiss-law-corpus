@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05"
 title: "Loi générale sur les contributions publiques"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/170868/fr"
+version: "2012-02-21"
+source: "https://www.lexfind.ch/tolv/170870/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30988"
 format: "pdf"
 ---
@@ -252,43 +252,63 @@ fois la rente annuelle jusqu’à l’âge de 39 ans
 
 15
 
-» de 40 à 44 ans
+»
+
+de 40 à 44 ans
 
 13
 
-» de 45 à 49 ans
+»
+
+de 45 à 49 ans
 
 11½
 
-» de 50 à 54 ans
+»
+
+de 50 à 54 ans
 
 10
 
-» de 55 à 59 ans
+»
+
+de 55 à 59 ans
 
 8½
 
-» de 60 à 64 ans
+»
+
+de 60 à 64 ans
 
 7
 
-» de 65 à 69 ans
+»
+
+de 65 à 69 ans
 
 5½
 
-» de 70 à 74 ans
+»
+
+de 70 à 74 ans
 
 4
 
-» de 75 à 79 ans
+»
+
+de 75 à 79 ans
 
 3
 
-» de 80 à 84 ans
+»
+
+de 80 à 84 ans
 
 2
 
-» dès 85 ans et au-dessus.
+»
+
+dès 85 ans et au-dessus.
 
 Art. 98 Déclaration estimative
 Lorsque, dans un acte ou jugement soumis au droit proportionnel, les sommes et valeurs ne sont pas déterminées, les parties doivent y suppléer, avant l’enregistrement, par une
@@ -338,219 +358,129 @@ Art. 107 Tarif des droits de succession
 Ligne directe et époux avec enfants
 
 a) entre parents en ligne directe au premier degré, entre époux lorsqu’il existe à l’ouverture de la succession des enfants ou descendants provenant de leur mariage :
-à
-
-1,50% de
+à 1,50% de
 
 501 à
 
 2 000 F
 
-à
-
-2,50% de
+à 2,50% de
 
 2 001 à
 
 5 000 F
 
-à
-
-3,00% de
+à 3,00% de
 
 5 001 à
 
 50 000 F
 
-à
-
-3,50% de
+à 3,50% de
 
 50 001 à
 
 100 000 F
 
-à
-
-4,00% de
+à 4,00% de
 
 100 001 à
 
 200 000 F
 
-à
-
-4,50% de
+à 4,50% de
 
 200 001 à
 
 500 000 F
 
-à
+à 5,00% de
 
-5,00% de
+500 001 à 1 000 000 F
 
-500 001 à
-
-1 000 000 F
-
-à
-
-6,00% de 1 000 001à
-
-et au-dessus
-
+à 6,00% de 1 000 001à et au-dessus
 Pour les héritiers en ligne directe descendante et ascendante au deuxième degré, les droits sont majorés de 20%.
 Pour les héritiers en ligne directe au-delà du deuxième degré, les droits sont majorés de 30%;
 Epoux sans enfants
 
 b) entre époux, lorsqu’il n’existe à l’ouverture de la succession aucun enfant ou descendant provenant du mariage :
-à
+à 5,00% de
 
-5,00% de
-
-501
-
-à
+501 à
 
 2 000 F
 
-à
+à 6,00% de
 
-6,00% de
-
-2 001
-
-à
+2 001 à
 
 5 000 F
 
-à
+à 8,00% de
 
-8,00% de
+5 001 à 100 000 F
 
-5 001
-
-à 100 000 F
-
-à
-
-9,00% de 100 001
-
-et au-dessus
-
+à 9,00% de 100 001 et au-dessus
 Frères et soeurs
 
 c) entre frères et soeurs :
-à
+à 6,00% de
 
-6,00% de
-
-501
-
-à
+501 à
 
 2 000 F
 
-à
+à 7,50% de
 
-7,50% de
-
-2 001
-
-à
+2 001 à
 
 5 000 F
 
-à
+à 8,50% de
 
-8,50% de
+5 001 à 100 000 F
 
-5 001
-
-à 100 000 F
-
-à
-
-10,00% de 100 001
-
-et au-dessus
-
+à 10,00% de 100 001 et au-dessus
 Oncles, tantes, grands-oncles, grands-tantes, neveux, nièces, petits-neveux, petites-nièces
 
 d) entre oncle et tante, grands-oncles ou grands-tantes et neveux ou nièces ou petits-neveux ou petites-nièces :
+à 8,00% de
 
-à
-
-8,00% de
-
-501
-
-à
+501 à
 
 2 000 F
 
-à
+à 9,50% de
 
-9,50% de
-
-2 001
-
-à
+2 001 à
 
 5 000 F
 
-à
+à 10,50% de
 
-10,50% de
+5 001 à 100 000 F
 
-5 001
-
-à 100 000 F
-
-à
-
-12,00% de 100 001
-
-et au-dessus
-
+à 12,00% de 100 001 et au-dessus
 Autres cas
 
 e) dans tous les autres cas :
-à
+à 18,00% de
 
-18,00% de
-
-501
-
-à
+501 à
 
 2 000 F
 
-à
+à 20,00% de
 
-20,00% de
-
-2 001
-
-à
+2 001 à
 
 5 000 F
 
-à
+à 22,00% de
 
-22,00% de
+5 001 à 100 000 F
 
-5 001
-
-à 100 000 F
-
-à
-
-24,00% de 100 001
-
-et au-dessus
-
+à 24,00% de 100 001 et au-dessus
 2 Pour les successibles des première, troisième et quatrième catégories (lettres a, c et d), les alliés sont assimilés aux parents du sang, mais le droit est doublé.
 3 Le droit est perçu sur les parts nettes ou legs.
 4 Les parts nettes ou legs supérieurs à 2 000 F bénéficient du taux des catégories inférieures pour la part afférente à ces dernières.
@@ -612,6 +542,7 @@ legs mais, dans ce cas, sous déduction des charges qui peuvent avoir été ant�
 4 Toutefois, dans les cas prévus par les deux alinéas précédents, il n’est pas tenu compte des donations antérieures pour le calcul des droits, quand il s’est écoulé un délai de plus de
 dix ans depuis la dernière donation.
 Art. 114 Donation par contrat de mariage
+
 Dans toute donation faite par contrat de mariage aux futurs époux ou à l’un d’eux, il n’est dû que le demi-droit.
 Art. 115 Donation en cas de survie
 Dans toute donation faite en cas de survie du donataire, le droit n’est exigible qu’après le décès du donateur et conformément aux règles établies pour les mutations par décès.
@@ -623,7 +554,6 @@ b) du retour légal ou conventionnel effectué au profit du donateur, par le dé
 § 4 Ventes
 1. Vente de biens immeubles
 Art. 117 (61) En général
-
 1 Les adjudications, ventes, apports et tous autres actes civils et judiciaires translatifs, à titre onéreux, de la propriété ou de l’usufruit de biens immeubles situés dans le canton, sont
 soumis au droit de 3%, sauf les exceptions mentionnées dans les articles suivants.
 Affectation partielle
@@ -691,6 +621,7 @@ des droits éludés; dans tous les cas, l’amende s’élève au minimum à 20 
 2. Ventes de biens meubles
 Art. 135 Ventes
 Il est perçu un droit de 1% sur les adjudications, ventes, apports et tous autres actes civils et judiciaires, translatifs à titre onéreux de la propriété ou de l’usufruit de biens meubles.
+
 Art. 136 Apports
 Il n’est perçu aucun droit sur les apports de biens meubles ou mise de fonds des commerçants qui forment une société commerciale.
 3. Dispositions communes aux ventes
@@ -701,7 +632,6 @@ Art. 138 Non-perception du droit de quittance
 Il n’est perçu aucun droit particulier sur la quittance donnée par le vendeur, ni sur l’obligation contractée par l’acquéreur de payer le prix à des termes fixés, lorsqu’elles se trouvent
 renfermées dans l’acte même de vente.
 Art. 139 Cessions de biens entre époux séparés judiciairement
-
 Il n’est perçu qu’un droit fixe de 1 F sur l’acte par lequel un des époux, séparé judiciairement d’avec l’autre, lui cède des biens en paiement, et jusqu’à concurrence de ses droits.
 Art. 140 Cession de biens par un débiteur à ses créanciers
 Il n’est dû qu’un droit fixe de 1 F sur l’acte par lequel un débiteur fait cession de tous ses biens à la masse de ses créanciers.
@@ -775,6 +705,7 @@ b) de celui qui, étant tenu avec d’autres et pour d’autres au paiement de l
 c) de l’héritier bénéficiaire qui a payé de ses deniers les dettes de la succession.
 Art. 158 Transfert de valeurs mobilières
 1 Les actes faits dans le canton, portant cession ou transfert de fonds publics, actions, obligations et autres valeurs industrielles ou commerciales, sont soumis au droit de 1‰ de la
+
 somme formant le prix desdits transferts.
 Transports de créances sur immeubles hors du canton
 
@@ -787,7 +718,6 @@ la rente est garantie par une inscription de gage immobilier (art. 195).
 Art. 160 Exemptions
 Il n’est perçu aucun droit particulier lorsque la rente viagère est constituée en paiement du prix de vente ou de soulte dans les cas prévus par les articles 117, 131, 142 et 143, et
 lorsqu’elle est constituée par l’acte même de vente, partage ou échange, sous réserve de ce qui est dit à l’article 141.
-
 Art. 161 Rente perpétuelle
 Quelle que soit l’énonciation de l’acte constitutif d’une rente perpétuelle, le capital ne peut être inférieur à vingt fois la rente stipulée pour une année.
 
@@ -863,6 +793,7 @@ b) au droit proportionnel de ¾%, s’il s’agit de toute autre condamnation en
 Art. 177 Jugement rendu sur titre enregistré
 Si le jugement est rendu sur un titre enregistré qui ait été soumis à un droit inférieur à ¾%, il n’est perçu que le complément de ce droit proportionnel.
 Art. 178 Autres jugements
+
 Les jugements non compris dans les dispositions des deux articles précédents ne sont soumis qu’à un droit fixe, savoir :
 a) à un droit de 50 centimes :
 les jugements rendus par les tribunaux des justices de paix et les conciliations exécutoires intervenues par-devant les juges de paix;
@@ -876,7 +807,6 @@ c) à un droit de 5 F, tous les autres jugements.
 Art. 179 Jugements sur appel
 Les jugements sur appel non compris dans les dispositions de l’article 176 sont soumis aux droits suivants, savoir :
 a) à un droit de 5 F :
-
 1° ceux sur requête en matière civile;
 2° ceux sur les jugements en dernier ressort des tribunaux civils et des justices de paix dans les cas où la loi en permet l’appel;
 3° ceux sur les jugements compris sous la lettre b de l’article 178;
@@ -951,6 +881,7 @@ concordat;
 e) les registres des tribunaux, des justices de paix, des mairies, les minutes des jugements et des rapports d’experts;
 f) les procès-verbaux des employés et fonctionnaires régulièrement autorisés à les dresser;
 g) les actes émanant des autorités législatives et administratives du canton ou d’autorités étrangères;
+
 h) les actes ayant une date certaine antérieure au 20 novembre 1816;
 i) les ventes publiques de meubles faites par les établissements de charité;
 j) les actes de nomination des tuteurs et des autres préposés sur les tutelles;
@@ -965,7 +896,6 @@ r) les procès-verbaux d'apposition d'affiches mentionnés à l'article 84, alin
 novembre 2010;(235)
 s) les certificats délivrés par les greffiers constatant le dépôt au greffe d’actes, extraits d’actes ou autres pièces dans les cas prévus par la loi;
 t) les pièces officielles concernant la poursuite pour dettes et la faillite;
-
 u) les actes de signification, actes d’ajournement et d’appel, citations et assignations, faits par le ministère d’un huissier ou par voie postale;
 v) tous les autres cas spécialement prévus par des lois ou des règlements.
 
@@ -1043,6 +973,7 @@ Justifications
 du serment ou par promesse solennelle.
 Art. 214 Délai pour la remise des déclarations
 1 Le délai pour la remise des déclarations est de trois mois, à dater du décès, lorsque la personne dont on recueille la succession est décédée dans le canton et de six mois si elle est
+
 décédée hors du canton.
 2 L’accomplissement de cette formalité, ainsi que le paiement des droits prévus à l’article suivant, n’emporte pas renonciation au droit d’accepter la succession sous bénéfice
 d’inventaire ou de la répudier.
@@ -1053,7 +984,6 @@ Art. 216 Déclaration d’absence
 1 Les héritiers présomptifs d’une personne déclarée absente doivent déposer la déclaration de ses biens dans les trois mois à partir du jour où le jugement qui a déclaré l’absence est
 passé en force de chose jugée.
 2 Le délai pour le paiement des droits est d’un mois en sus.
-
 Art. 217 Obligation de déposer la déclaration
 1 Lors même qu’il résulte de l’état d’une succession qu’elle n’est passible d’aucun droit, la déclaration ne doit pas moins en être faite dans les délais prescrits par l’article 214, sous
 peine d’une amende de 5 F.
@@ -1144,7 +1074,6 @@ b) ceux des notaires dans celui de 10 jours, sauf les inventaires qui peuvent ê
 Greffiers
 
 c) ceux des greffiers dans le délai de 15 jours.
-
 Art. 232 Testaments
 Les testaments déposés en mains du juge de paix, des notaires ou reçus par eux ne sont enregistrés qu’après le décès des testateurs.
 Art. 233 Computation des délais
@@ -1216,6 +1145,7 @@ Art. 251 Présentation pour visa
 Ces répertoires sont présentés dans la première quinzaine des mois de janvier, avril, juillet et octobre au receveur de l’enregistrement, qui les vise et qui indique sur son visa le nombre
 des actes inscrits.
 Art. 252 Retard
+
 Tout retard donne lieu à une amende de 10 F, laquelle est triplée s’il se prolonge au-delà du mois dans lequel le visa devait avoir lieu.
 Art. 253 Obligation de communiquer
 1 Afin d’assurer la perception des droits, les notaires, les greffiers, les préposés aux poursuites, l’office des faillites et le directeur du registre foncier ne peuvent refuser de
@@ -1227,7 +1157,6 @@ Art. 254 Déclaration préalable des ventes aux enchères
 L’officier judiciaire chargé de la vente aux enchères de biens meubles doit préalablement en faire la déclaration au bureau de l’enregistrement, sous peine de 40 F d’amende.
 Art. 255 Responsabilité des notaires en cas de mutation immobilière
 1 Les notaires ne doivent rédiger aucun acte de mutation immobilière sans que la quittance des impôts des années échues et, s’il y a lieu, des droits de succession afférents à
-
 l’immeuble dont on requiert la mutation leur ait été présentée, à peine d’être personnellement responsables desdits droits et impôts.
 2 Cette disposition n’est pas applicable aux impôts et droits de succession antérieurs au 1 er janvier 1885.
 
@@ -1280,8 +1209,8 @@ a) dès la remise du bordereau pour les droits de succession;
 b) dès l’enregistrement de l’acte ou dès la notification du bordereau pour les droits d’enregistrement dans les cas où l’administration est appelée à en établir.
 2 La réclamation est adressée au département par écrit, sur papier libre, avec indication des motifs et, s’il y a lieu, dépôt des pièces justificatives.
 Art. 265 Recours
-Le débiteur des droits de succession et d’enregistrement peut recourir à la commission cantonale de recours en matière d’impôts contre la décision du département dans le délai de 30
-jours dès la notification qui lui en est faite par lettre ordinaire.
+Le débiteur des droits de succession et d’enregistrement peut recourir au Tribunal administratif de première instance (238) contre la décision du département dans le délai de 30 jours
+dès la notification qui lui en est faite par lettre ordinaire.
 
 Section 4 Avances et recouvrement des frais de justice et des amendes
 Art. 266 Avance des frais
@@ -1299,6 +1228,7 @@ La contribution du timbre est établie sur les papiers destinés aux actes civil
 
 Section 2 Timbre fixe et de dimension
 Art. 270 Timbrage
+
 1 Tous les papiers employés pour les écritures et actes, soit publics, soit sous signature privée doivent être frappés d’un timbre dit de dimension, au plus tard dans les 3 jours qui
 suivent leur rédaction.
 2 Le timbrage peut être effectué au moyen d’estampilles mobiles apposées ou remises par le bureau du timbre. Les estampilles apposées doivent être oblitérées au moyen d’un timbre
@@ -1325,15 +1255,11 @@ Moyen papier (la demi-feuille) 29,7 cm 21 cm
 
 Petit papier (la feuille)
 
-864 cm 2
-
 24 cm
-
-18 cm
 
 36 cm
 
-432 cm 2
+864 cm 2
 
 4,50 F
 
@@ -1354,6 +1280,10 @@ Grand papier (la feuille)
 48 cm
 
 1728 cm2
+
+18 cm
+
+432 cm 2
 
 Art. 272 (132) Droit maximum
 Il n’y a pas de droit fixe supérieur à 6 F, quelle que soit la dimension du papier.
@@ -1427,6 +1357,7 @@ Chapitre III Dispositions générales
 Art. 287 Organisation des bureaux
 Le Conseil d’Etat fixe :
 a) l’organisation des bureaux de l’enregistrement et du timbre;
+
 Emoluments du registre foncier
 
 b) les émoluments perçus par le registre foncier pour les divers actes et formalités de son ressort.
@@ -1439,7 +1370,6 @@ Art. 289 (223) Fixation annuelle
 perçus et en fixe la quotité.
 2 Il n'est pas perçu de centimes additionnels cantonaux sur l'impôt sur le capital des nouvelles entreprises organisées sous forme de sociétés de capitaux, au sens de l'article 1, alinéa
 2, lettre a, de la loi sur l’imposition des personnes morales, du 23 septembre 1994; la durée de l'allégement est de 3 ans.
-
 3 Le Conseil d'Etat fixe les modalités d'application des dispositions de l'alinéa 2.
 
 2e partie Impôts communaux
@@ -1521,6 +1451,7 @@ la fortune qui serait afférente à la commune du domicile est répartie entre c
 dans chacune d’elles, la commune du domicile ayant seule droit à l’attribution de la part privilégiée prévue à l’article 295A.
 Art. 297 Déclarations des contribuables
 1 Pour permettre d’effectuer le fractionnement de l’impôt cantonal entre les communes intéressées, les contribuables qui sont imposables dans plusieurs communes doivent, dans leur
+
 déclaration pour l’impôt, déclarer d’une manière distincte :
 a) la situation, la valeur et le revenu de chacun de leurs immeubles;
 b) pour chaque commune dans laquelle ils exploitent un commerce, une industrie ou une entreprise, ou y exercent une profession, la partie de leur fortune qui y est engagée et le
@@ -1532,7 +1463,6 @@ Le taux des centimes additionnels imposés par les communes est fixé par elles,
 Art. 299 Répartition par le canton
 1 La répartition entre les communes intéressées des impôts cantonaux sur lesquels les centimes additionnels communaux sont applicables est faite par le département.
 2 Cette répartition doit être soumise à chaque commune intéressée et au contribuable.
-
 3 En cas de désaccord entre les communes intéressées ou avec le contribuable, le différend est tranché par le chef du département, sauf recours au Conseil d’Etat. (88)
 Art. 300 Perception par le canton
 1 La perception des centimes additionnels communaux est faite par le département, en même temps que celle des impôts cantonaux auxquels ils sont afférents.
@@ -1607,6 +1537,7 @@ Art. 307 (150) Groupes professionnels
 1 Les contribuables sont classés par l’autorité de taxation dans le groupe professionnel correspondant à leur activité principale ou auquel elle peut être rattachée par analogie.
 2 Les coefficients prévus pour les groupes professionnels correspondant aux éventuelles activités accessoires des contribuables sont applicables au chiffre des affaires provenant de
 chacune de ces activités distinctes.
+
 3 La création, la modification et la suppression des groupes professionnels sont de la compétence du Conseil d’Etat, par voie de règlement.
 Art. 307A(150) Coefficients
 1 Les coefficients applicables au chiffre des affaires ne peuvent dépasser :
@@ -1643,7 +1574,7 @@ Le montant de la taxe professionnelle communale déterminé conformément aux ar
 Art. 308A(150) Déduction
 Après fixation du montant annuel arrondi, il est procédé sur chaque taxe à une déduction de 170 F ou jusqu’à concurrence du montant annuel arrondi, s’il est inférieur à 170 F.
 Art. 308B(150) Taxe minimum
-1 Lorsque le montant fixé en application des articles 308 et 308A est inférieur à 30F, une taxe annuelle minimum allant jusqu’à ce montant peut être perçue.
+1 Lorsque le montant fixé en application des articles 308 et 308A est inférieur à 30 F, une taxe annuelle minimum allant jusqu’à ce montant peut être perçue.
 2 Le montant de la taxe minimum doit être le même pour tous les contribuables de la commune. Il doit être soumis à l’approbation du Conseil d’Etat.
 Art. 308C(150) Dégrèvement linéaire
 Sous réserve de l’approbation du Conseil d’Etat, les communes peuvent prévoir des dégrèvements annuels dont le taux doit être identique pour tous les contribuables de la commune.
@@ -1700,6 +1631,7 @@ Art. 310D(150) Renseignements
 3 Les renseignements visés aux alinéas 1 et 2 sont soumis au secret le plus absolu, tel que prévu à l’article 313, alinéa 1.
 Art. 311 (150) Autorité de taxation
 1 L’autorité de taxation est constituée par le maire ou un conseiller administratif.
+
 2 Cette autorité peut déléguer sa fonction à un adjoint du maire ou à un service municipal placé sous sa responsabilité.
 3 Cependant, elle ne peut déléguer sa compétence d’accorder des remises de taxe professionnelle communale au sens de l’article 317 ainsi que des allégements fiscaux au sens de
 l’article 310C.
@@ -1711,7 +1643,6 @@ a) 9 membres pour les communes de plus de 10 000 habitants;
 b) 5 membres pour les autres communes.
 4 Le mode de nomination des commissaires est le suivant :
 a) dans les communes de plus de 10 000 habitants, 2 membres sont nommés par le Conseil d’Etat, 2 par le conseil administratif et 5 par le conseil municipal;
-
 b) dans les autres communes, 1 membre est nommé par le Conseil d’Etat, 1 par le conseil administratif ou le maire et ses adjoints et 3 par le conseil municipal.
 5 Les commissaires peuvent être pris en dehors de ces autorités, mais ils doivent être choisis parmi les citoyens éligibles au conseil municipal. Le mandat de celui qui cesse d’être
 éligible dans la commune prend fin après un délai de 3 mois.
@@ -1786,7 +1717,6 @@ Titre V(210)
 [Art. 351, 352, 353, 354, 355, 356, 357, 358, 359](210)
 
 Titre VI Perception(225)
-
 [Art. 360, 361, 362, 363, 363A, 364, 365, 366, 367, 367A](225)
 [Art. 368, 369] (210)
 Art. 370 Répartition aux communes et frais à leur charge
@@ -1851,7 +1781,7 @@ a) les enfants mineurs;
 b) (161)
 c) le contribuable sans fortune auquel s'applique le barème de l'article 41, alinéa 1, de la loi sur l'imposition des personnes physiques, du 27 septembre 2009, et dont le revenu ne
 dépasse pas 3 400 F ainsi que celui auquel s'appliquent les dispositions de l’article 41, alinéas 2 ou 3, de la loi précitée et dont le revenu ne dépasse pas 5 000 F;(231)
-d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l'aide sociale individuelle, du 22 mars 2007; (219)
+d) les personnes qui sont de manière régulière au bénéfice des prestations financières prévues par la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (238);(219)
 e) (103)
 f) les personnes âgées de plus de 60 ans et les invalides, qui sont à la charge de leurs parents;
 h) les catégories de chômeurs désignées par le Conseil d’Etat.
@@ -1859,6 +1789,7 @@ Art. 378 (213) Recouvrement
 La taxe est recouvrée par l'administration fiscale.
 
 Titre II(159)
+
 [Art. 379, 380, 381, 382, 383, 384, 385](159)
 
 Titre III(159)
@@ -1867,7 +1798,6 @@ Titre III(159)
 Titre IV(237) Impôt sur les chiens
 Art. 391 (237) Autorité de taxation et de perception
 L'autorité compétente pour procéder à la taxation et à la perception de l'impôt sur les chiens est le département des finances, soit pour lui l'administration fiscale cantonale.
-
 Art. 392 (237) Principes
 1 Le détenteur de chien (ci-après : détenteur) au sens de la loi sur les chiens, du 18 mars 2011, domicilié dans le canton, est soumis à un impôt annuel.
 2 L'impôt est dû à compter du trimestre dans lequel le chien atteint l'âge de 6 mois et pour autant que la détention ait duré au moins un trimestre durant l'année.
@@ -1932,6 +1862,7 @@ Titre VI(60) Impôts sur les véhicules à moteur et sur leurs remorques
 Chapitre I Principe
 Art. 411 (228) Assiette
 Il est perçu un impôt annuel sur les véhicules à moteur et sur leurs remorques qui sont immatriculés ou auraient dû être immatriculés dans le canton de Genève.
+
 Art. 412 (166)
 Art. 413 Débiteur
 L’impôt est dû par le détenteur du véhicule à moteur ou de la remorque.
@@ -1941,36 +1872,25 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 Chapitre II Tarif
 Art. 415 (209) Voitures de tourisme
 1 Les véhicules automobiles destinés au transport de personnes et comportant 9 places au plus (y compris celle du conducteur) sont taxés d'après la puissance effective de leur moteur
-
 calculée en kilowatts (kW) et d'après leurs émissions de CO2 exprimées en grammes par kilomètre (g/km).(230)
 2 Le barème est le suivant :
-a)
-
-jusqu’à 31 kW
+a) jusqu’à 31 kW
 
 165 F
 
-b)
-
-en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW
+b) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 76 kW
 
 5F
 
-c)
-
-en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW
+c) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 106 kW
 
 20 F
 
-d)
-
-en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW
+d) en sus, par tranche ou fraction de tranche de 5 kW, jusqu’à 141 kW
 
 30 F
 
-e)
-
-en sus, par tranche ou fraction de tranche de 5 kW
+e) en sus, par tranche ou fraction de tranche de 5 kW
 
 40 F
 
@@ -2044,21 +1964,15 @@ celle du conducteur).
 Art. 418 (209) Motocyclettes, tricycles, quadricycles
 1 Les motocycles, tricycles et quadricycles sont taxés d’après la puissance effective de leur moteur calculée en kW.
 2 Le barème est le suivant :
-a)
-
-jusqu’à 2 kW
+a) jusqu’à 2 kW
 
 25 F
 
-b)
-
-en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW
+b) en sus, par tranche ou fraction de tranche de 1 kW, jusqu’à 20 kW
 
 4F
 
-c)
-
-en sus, par tranche ou fraction de tranche de 5 kW
+c) en sus, par tranche ou fraction de tranche de 5 kW
 
 4F
 
@@ -2152,6 +2066,7 @@ Le Conseil d’Etat désigne le service chargé de la perception de l’impôt.
 Chapitre II(115) Tarif
 Art. 434 (209) Barème
 Le barème est le suivant :
+
 a) bateau à rames et embarcations assimilées
 
 20 F
@@ -2250,6 +2165,7 @@ mesures administratives ou pénales dont ils peuvent être l’objet.
 3 S’il le juge nécessaire, le département peut exiger le dépôt préalable de sûretés.
 Art. 449 (201)
 Art. 450 (218) Sanctions
+
 1 Les contrevenants aux dispositions du présent titre ou de ses règlements d’exécution et ceux qui, de quelque manière que ce soit, entravent ou tentent d’entraver le contrôle du droit
 des pauvres, notamment en refusant de fournir au département des affaires régionales, de l'économie et de la santé (233) ou à ses représentants les renseignements nécessaires, ou
 fournissent des renseignements incomplets ou inexacts, seront punis de l'amende.
@@ -2907,6 +2823,7 @@ a. : 189
 236. n.t. : rectification selon 7C/1, B 2 05 (303/2, 315 (note), 315/1, 315/2, 315/3, 316 (note), 316, 430/2, 437A/2)
 237. n.t. : titre IV de la 4 e partie, 391, 392, 393, 394, 395, 396;
 a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e partie, 398, 399
+238. n.t. : rectification selon 7C/1, B 2 05 (265, 377/d)
 
 17.11.1993 01.01.1994
 28.04.1994 25.06.1994
@@ -2969,3 +2886,4 @@ a. : chap. I du titre IV de la 4 e partie, 397, chap. II du titre IV de la 4 e p
 28.11.2010 01.01.2011
 01.01.2011 01.01.2011
 27.11.2011 01.01.2012
+21.02.2012 21.02.2012
