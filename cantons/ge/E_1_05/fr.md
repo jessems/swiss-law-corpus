@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et autres lois fédérales en matière civile"
 lang: "fr"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/175903/fr"
+version: "2012-02-21"
+source: "https://www.lexfind.ch/tolv/175904/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -847,7 +847,7 @@ d) les créances résultant, au profit de l'Etat, des communes et des particulie
 9° de la loi sur les améliorations foncières, du 5 juin 1987 (art. 82),
 10° de la loi sur les frais d'abornement en cas de révision cadastrale officielle, du 14 septembre 1979,
 11° de la loi relative aux établissements médico-sociaux accueillant des personnes âgées, du 3 octobre 1997 (art. 25),
-12° de la loi sur l'aide sociale individuelle, du 22 mars 2007 (art. 12, al. 2 à 6),
+12° de la loi sur l’insertion et l'aide sociale individuelle, du 22 mars 2007 (6) (art. 12, al. 2 à 6),
 13° (1)
 14° de la loi sur la gestion des déchets, du 20 mai 1999,
 15° de la loi d'application de la législation fédérale sur les sites contaminés, du 31 janvier 2003,
@@ -857,12 +857,15 @@ f) les frais résultant des travaux d'office ordonnés par le géomètre cantona
 2 Les hypothèques prévues à l'alinéa 1, lettres a à d, du présent article prennent naissance en même temps que la créance qu'elles garantissent. Elles sont privilégiées, en concours
 avec les autres hypothèques légales de droit public, et priment tout autre gage immobilier. Les intérêts, les frais de réalisation et autres accessoires de la créance sont garantis au
 même rang que le capital.
-3 Les hypothèques prévues à l'alinéa 1, lettres e et f, du présent article prennent naissance et rang à la date de leur inscription, qui doit avoir lieu, au plus tard, 1 an après la date
+3 Si des hypothèques légales dépassant 1000 F naissent sans inscription au registre foncier et qu’elles ne sont pas inscrites au registre foncier dans les 4 mois à compter de l’exigibilité
+de la créance sur laquelle elles se fondent ou au plus tard dans les 2 ans à compter de la naissance de la créance, elles ne peuvent être opposées, après le délai d’inscription, aux tiers
+qui se sont fondés de bonne foi sur le registre foncier.(5)
+4 Les hypothèques prévues à l'alinéa 1, lettres e et f, du présent article prennent naissance et rang à la date de leur inscription, qui doit avoir lieu, au plus tard, 1 an après la date
 d'émission de la facture définitive par le registre foncier ou le service de la mensuration officielle. Le chef du département chargé de la surveillance administrative du registre foncier et
 du service de la mensuration officielle en requiert l'inscription au registre foncier. L'officier public, respectivement l'ingénieur géomètre officiel ayant fait l'avance des montants susvisés,
-est subrogé aux droits et obligations de l'Etat.
-4 Les hypothèques légales grèvent l'immeuble à raison duquel la créance existe. En cas de pluralité d'immeubles à raison desquels la créance existe, le gage peut être collectif, pour
-autant que les immeubles grevés appartiennent au même propriétaire ou à des codébiteurs solidaires.
+est subrogé aux droits et obligations de l'Etat.(5)
+5 Les hypothèques légales grèvent l'immeuble à raison duquel la créance existe. En cas de pluralité d'immeubles à raison desquels la créance existe, le gage peut être collectif, pour
+autant que les immeubles grevés appartiennent au même propriétaire ou à des codébiteurs solidaires.(5)
 
 § 3 Lettre de rente et cédule hypothécaire
 Art. 161 Expertise
@@ -907,10 +910,10 @@ Art. 169 Tenue du registre foncier
 1 Le registre foncier est tenu dans des registres reliés, sur des fiches mobiles ou sur un support informatique admis par le droit fédéral.
 2 Le Conseil d'Etat arrête les règles de gestion de la documentation qui, selon les prescriptions fédérales, peuvent ou doivent être établies par le canton.
 Art. 170 Registres cantonaux
+
 Les règles applicables à la tenue du registre foncier fédéral sont valables, par analogie, pour les registres du type cantonal.
 Art. 171 Publicité du registre foncier
 1 Conformément à l'article 970 du code civil, chacun a le droit d'apprendre qui est inscrit comme propriétaire d'un immeuble au registre foncier.
-
 2 En outre, celui qui justifie de son intérêt a le droit de consulter le registre foncier ou de s'en faire délivrer des extraits. Le conservateur détermine quels sont les renseignements qui
 peuvent être communiqués en fonction de l'intérêt invoqué.
 Art. 171A(2) Publication des transactions immobilières
@@ -990,11 +993,11 @@ informatisées du registre foncier, dans la stricte mesure nécessaire à la sat
 l'immeuble concerné.
 3 Le conservateur peut autoriser, en fixant des normes y relatives, l'accès direct du public aux informations de la base de données du registre foncier ayant fait l'objet d'une publication.
 Art. 182 Délégation de compétences en matière d'extraits
+
 1 Les communes sont autorisées à fournir au public, pour leur territoire, des données informatisées du registre foncier concernant la propriété, les servitudes foncières, la contenance et
 les limites des immeubles.
 2 Les informations fournies par les communes sont dépourvues de la foi publique attachée au registre foncier; cette indication doit figurer explicitement sur les documents.
 3 Le conservateur est l'autorité de surveillance des administrations municipales pour l'exercice de cette activité.
-
 Art. 183 Rediffusion des données informatisées
 1 La rediffusion à des tiers de documents de quelque nature que ce soit, comportant des informations obtenues par accès direct à la base de données du registre foncier, doit faire
 l'objet d'une autorisation délivrée par le conservateur.
@@ -1076,12 +1079,12 @@ L'abornement consiste en la détermination et la matérialisation des limites. I
 a) les biens-fonds;
 b) les droits distincts et permanents immatriculés comme immeubles au registre foncier, dans la mesure où ils sont localisables;
 c) les limites territoriales nationales, cantonales et communales.
+
 Art. 195 Détermination de limites
 1 Les ingénieurs géomètres officiels procèdent en vue de l'abornement à la détermination des limites :
 a) d'office avant un premier relevé;
 b) si nécessaire avant un renouvellement;
 c) obligatoirement lors d'une mutation aux limites;
-
 d) ensuite d'une mutation de projet, au sens de l'article 209 de la présente loi.
 2 L'action civile est réservée.
 Art. 196 Respect des limites cantonales et communales
@@ -1162,11 +1165,11 @@ enregistrée en base de données cadastrales informatique.
 
 Sous-section 6 Mise à jour
 Art. 209 Tableau de mutation
+
 1 Les modifications de limites de biens-fonds ou de droits distincts et permanents figurés sur le plan du registre foncier ne peuvent être opérées que sur la base d'un dossier de
 mutation établi par un ingénieur géomètre officiel.
 2 Sauf dans les cas prévus par les instructions fédérales, la matérialisation des points limites doit avoir eu lieu au plus tard au moment de l'enregistrement de la mutation au service de
 la mensuration.
-
 3 La forme, le contenu et la durée de validité du tableau de mutation jusqu'à son dépôt au registre foncier sont arrêtés dans le règlement d'exécution de la loi et dans les directives
 techniques du service de la mensuration.
 4 Lorsque la matérialisation ne peut avoir lieu avant l'enregistrement de la mutation au service de la mensuration, l'ingénieur géomètre officiel signale le fait et procède d'office à cette
@@ -1251,12 +1254,12 @@ pénétrer dans des bâtiments ou d'enlever des choses.
 3 Au besoin, à la demande du service de la mensuration, le Ministère public requiert l'intervention de la force publique.
 Art. 222 Respect des signes de démarcation
 1 Il est interdit d'enlever, de déplacer ou d'endommager sans droit :
+
 a) les piquets, marques ou signes de délimitation;
 b) les bornes, chevilles ou autres signes de démarcation;
 c) les signes de démarcation territoriaux;
 d) les points fixes ou signaux de mensuration.
 2 Les frais de rétablissement sont à la charge des personnes responsables.
-
 3 Les dispositions des articles 256 et 257 du code pénal suisse sont réservées.
 
 Titre III Dispositions finales et transitoires
@@ -1358,8 +1361,12 @@ Entrée en vigueur
 27.09.2011
 
 14.10.2011
+18.11.2011
+21.02.2012
 
 01.01.2012
+01.01.2012
+21.02.2012
 
 Modifications :
 1. a. : 160/1d 13°
@@ -1367,3 +1374,5 @@ Modifications :
 3. n. : 7A, 17/3, 25/3, section 1A du chap. II du titre I, 26A, 26B, 236/e;
 n.t. : 8/1, 8/2, 15/3d, 29/1, 35/1, 41/2, 118, 177/2
 4. n.t. : 96; a. : 97
+5. n. : (d. : 160/3-4 >> 160/4-5) 160/3
+6. n.t. : rectification selon 7C/1, B 2 05 (160/1d 12°)
