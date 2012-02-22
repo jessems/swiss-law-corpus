@@ -4,430 +4,329 @@ sr: "0.101.094"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/377"
 title: "Protokoll Nr. 14 vom 13. Mai 2004 zur Konvention zum Schutz der Menschenrechte und Grundfreiheiten über die Änderung des Kontrollsystems der Konvention"
 lang: "de"
-version: "2010-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/377/20100601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-377-20100601-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-02-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/377/20120223/de/xml/fedlex-data-admin-ch-eli-cc-2009-377-20120223-de-xml-2.xml"
+format: "akn"
 ---
 
-Übersetzung1
-
 0.101.094
 
-Protokoll Nr. 14
-zur Konvention zum Schutz der Menschenrechte und
-Grundfreiheiten über die Änderung des Kontrollsystems
-der Konvention
-Abgeschlossen in Strassburg am 13. Mai 2004
-Von der Bundesversammlung genehmigt am 16. Dezember 20052
-Schweizerische Ratifikationsurkunde hinterlegt am 25. April 2006
-Teilweise provisorisch angewendet ab 1. Juni 2009
-In Kraft getreten für die Schweiz am 1. Juni 20103
+AS **2009** 3067; BBl **2005** 2119
 
-(Stand am 1. Juni 2010)
+Übersetzung
 
-Präambel
-Die Mitgliedstaaten des Europarats, die dieses Protokoll zu der am 4. November
-19504 in Rom unterzeichneten Konvention zum Schutz der Menschenrechte und
-Grundfreiheiten (im Folgenden als «Konvention» bezeichnet) unterzeichnen,
-im Hinblick auf die Entschließung Nr. 1 und die Erklärung, die auf der in Rom am
-3. und 4. November 2000 abgehaltenen Europäischen Ministerkonferenz über Menschenrechte angenommen wurden;
-im Hinblick auf die Erklärungen, welche das Ministerkomitee am 8. November
-2001, 7. November 2002 und 15. Mai 2003 auf seiner 109., 111. und 112. Tagung
-angenommen hat;
+Protokoll Nr. 14 <br>zur Konvention zum Schutz der Menschenrechte und Grundfreiheiten über die Änderung des Kontrollsystems der Konvention
+
+Abgeschlossen in Strassburg am 13. Mai 2004 <br>Von der Bundesversammlung genehmigt am 16. Dezember 2005[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 25. April 2006 <br>Teilweise provisorisch angewendet ab 1. Juni 2009 <br>In Kraft getreten für die Schweiz am 1. Juni 2010[^2]
+
+(Stand am 23. Februar 2012)
+
+*Präambel*
+
+Die Mitgliedstaaten des Europarats,
+
+die dieses Protokoll zu der am 4. November 1950[^3] in Rom unterzeichneten Konvention zum Schutz der Menschenrechte und Grundfreiheiten (im Folgenden als «Konvention» bezeichnet) unterzeichnen,
+
+im Hinblick auf die Entschließung Nr. 1 und die Erklärung, die auf der in Rom am 3. und 4. November 2000 abgehaltenen Europäischen Ministerkonferenz über Menschenrechte angenommen wurden;
+
+im Hinblick auf die Erklärungen, welche das Ministerkomitee am 8. November 2001, 7. November 2002 und 15. Mai 2003 auf seiner 109., 111. und 112. Tagung angenommen hat;
+
 im Hinblick auf die Stellungnahme Nr. 251 (2004) der Parlamentarischen Versammlung des Europarats vom 28. April 2004;
-in der Erwägung, dass es dringend erforderlich ist, einzelne Bestimmungen der
-Konvention zu ergänzen, um insbesondere in Anbetracht der stetigen Zunahme der
-Arbeitslast des Europäischen Gerichtshofs für Menschenrechte und des Ministerkomitees des Europarats die langfristige Wirksamkeit des Kontrollsystems zu wahren und zu verbessern;
-insbesondere in der Erwägung, dass es notwendig ist zu gewährleisten, dass der
-Gerichtshof weiterhin seine herausragende Rolle beim Schutz der Menschenrechte
-in Europa spielen kann,
+
+in der Erwägung, dass es dringend erforderlich ist, einzelne Bestimmungen der Konvention zu ergänzen, um insbesondere in Anbetracht der stetigen Zunahme der Arbeitslast des Europäischen Gerichtshofs für Menschenrechte und des Ministerkomitees des Europarats die langfristige Wirksamkeit des Kontrollsystems zu wahren und zu verbessern;
+
+insbesondere in der Erwägung, dass es notwendig ist zu gewährleisten, dass der Gerichtshof weiterhin seine herausragende Rolle beim Schutz der Menschenrechte in Europa spielen kann,
+
 haben Folgendes vereinbart:
 
-AS 2009 3067; BBl 2005 2119
-1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
-AS 2009 3065
-3
-AS 2010 1241
-4
-SR 0.101
+###### Art. 1
 
-1
+Artikel 22 Absatz 2 der Konvention wird aufgehoben.
 
-0.101.094
+###### Art. 2
 
-Menschenrechte und Grundfreiheiten
+Artikel 23 der Konvention erhält folgende Fassung:
 
-Art. 1–17
-…5
+| «Art. 23 | Amtszeit und Entlassung |
+|---|---|
 
-Schluss- und Übergangsbestimmungen
-Art. 18
-1. Dieses Protokoll liegt für die Mitgliedstaaten des Europarats, welche die Konvention unterzeichnet haben, zur Unterzeichnung auf; sie können ihre Zustimmung,
-gebunden zu sein, ausdrücken:
-a)
+<sup>1.</sup> Die Richter werden für neun Jahre gewählt. Ihre Wiederwahl ist nicht zulässig.
 
-indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung
-unterzeichnen; oder
+<sup>2.</sup> Die Amtszeit der Richter endet mit Vollendung des 70. Lebensjahrs.
 
-b)
+<sup>3.</sup> Die Richter bleiben bis zum Amtsantritt ihrer Nachfolger im Amt. Sie bleiben jedoch in den Rechtssachen tätig, mit denen sie bereits befasst sind.
 
-indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung
-unterzeichnen und später ratifizieren, annehmen oder genehmigen.
+<sup>4.</sup> Ein Richter kann nur entlassen werden, wenn die anderen Richter mit Zweidrittelmehrheit entscheiden, dass er die erforderlichen Voraussetzungen nicht mehr erfüllt.»
+
+###### Art. 3
+
+Artikel 24 der Konvention wird aufgehoben.
+
+###### Art. 4
+
+Artikel 25 der Konvention wird Artikel 24 und erhält folgende Fassung:
+
+| «Art. 24 | Kanzlei und Berichterstatter |
+|---|---|
+
+<sup>1.</sup> Der Gerichtshof hat eine Kanzlei, deren Aufgaben und Organisation in der Verfahrensordnung des Gerichtshofs festgelegt werden.
+
+<sup>2.</sup> Wenn der Gerichtshof in Einzelrichterbesetzung tagt, wird er von Berichterstattern unterstützt, die ihre Aufgaben unter der Aufsicht des Präsidenten des Gerichtshofs ausüben. Sie gehören der Kanzlei des Gerichtshofs an.»
+
+###### Art. 5
+
+Artikel 26 der Konvention wird Artikel 25 («Plenum») und sein Wortlaut wird wie folgt geändert:
+
+<sup>1.</sup> Am Ende des Buchstabens d wird das Wort «und» durch ein Semikolon ersetzt.
+
+<sup>2.</sup> Am Ende des Buchstabens e wird der Punkt durch ein Semikolon ersetzt.
+
+<sup>3.</sup>
+
+Es wird folgender neuer Buchstabe f angefügt:
+
+- «f) stellt Anträge nach Artikel 26 Absatz 2.»
+
+###### Art. 6
+
+Artikel 27 der Konvention wird Artikel 26 und erhält folgende Fassung:
+
+| «Art. 26 | Einzelrichterbesetzung, Ausschüsse, Kammern und Grosse Kammer |
+|---|---|
+
+<sup>1.</sup> Zur Prüfung der Rechtssachen, die bei ihm anhängig gemacht werden, tagt der Gerichtshof in Einzelrichterbesetzung, in Ausschüssen mit drei Richtern, in Kammern mit sieben Richtern und in einer Grossen Kammer mit 17 Richtern. Die Kammern des Gerichtshofs bilden die Ausschüsse für einen bestimmten Zeitraum.
+
+<sup>2.</sup> Auf Antrag des Plenums des Gerichtshofs kann die Anzahl Richter je Kammer für einen bestimmten Zeitraum durch einstimmigen Beschluss des Ministerkomitees auf fünf herabgesetzt werden.
+
+<sup>3.</sup> Ein Richter, der als Einzelrichter tagt, prüft keine Beschwerde gegen die Hohe Vertragspartei, für die er gewählt worden ist.
+
+<sup>4.</sup> Der Kammer und der Grossen Kammer gehört von Amts wegen der für eine als Partei beteiligte Hohe Vertragspartei gewählte Richter an. Wenn ein solcher nicht vorhanden ist oder er an den Sitzungen nicht teilnehmen kann, nimmt eine Person in der Eigenschaft eines Richters an den Sitzungen teil, die der Präsident des Gerichtshofs aus einer Liste auswählt, welche ihm die betreffende Vertragspartei vorab unterbreitet hat.
+
+<sup>5.</sup> Der Grossen Kammer gehören ferner der Präsident des Gerichtshofs, die Vizepräsidenten, die Präsidenten der Kammern und andere nach der Verfahrensordnung des Gerichtshofs ausgewählte Richter an. Wird eine Rechtssache nach Artikel 43 an die Grosse Kammer verwiesen, so dürfen Richter der Kammer, die das Urteil gefällt hat, der Grossen Kammer nicht angehören; das gilt nicht für den Präsidenten der Kammer und den Richter, welcher in der Kammer für die als Partei beteiligte Hohe Vertragspartei mitgewirkt hat.»
+
+###### Art. 7
+
+Nach dem neuen Artikel 26 wird folgender neuer Artikel 27 in die Konvention eingefügt:
+
+| «Art. 27 | Befugnisse des Einzelrichters |
+|---|---|
+
+<sup>1.</sup> Ein Einzelrichter kann eine nach Artikel 34 erhobene Beschwerde für unzulässig erklären oder im Register streichen, wenn eine solche Entscheidung ohne weitere Prüfung getroffen werden kann.
+
+<sup>2.</sup> Die Entscheidung ist endgültig.
+
+<sup>3.</sup> Erklärt der Einzelrichter eine Beschwerde nicht für unzulässig und streicht er sie auch nicht im Register des Gerichtshofs, so übermittelt er sie zur weiteren Prüfung an einen Ausschuss oder eine Kammer.»
+
+###### Art. 8
+
+Artikel 28 der Konvention erhält folgende Fassung:
+
+| «Art. 28 | Befugnisse der Ausschüsse |
+|---|---|
+
+<sup>1.</sup>
+
+Ein Ausschuss, der mit einer nach Artikel 34 erhobenen Beschwerde befasst wird, kann diese durch einstimmigen Beschluss:
+
+- a) für unzulässig erklären oder im Register streichen, wenn eine solche Entscheidung ohne weitere Prüfung getroffen werden kann; oder
+- b) für zulässig erklären und zugleich ein Urteil über die Begründetheit fällen, sofern die der Rechtssache zugrunde liegende Frage der Auslegung oder Anwendung dieser Konvention oder der Protokolle dazu Gegenstand einer gefestigten Rechtsprechung des Gerichtshofs ist.
+
+<sup>2.</sup> Die Entscheidungen und Urteile nach Absatz 1 sind endgültig.
+
+<sup>3.</sup> Ist der für die als Partei beteiligte Hohe Vertragspartei gewählte Richter nicht Mitglied des Ausschusses, so kann er von Letzterem jederzeit während des Verfahrens eingeladen werden, den Sitz eines Mitglieds im Ausschuss einzunehmen; der Ausschuss hat dabei alle erheblichen Umstände einschliesslich der Frage, ob diese Vertragspartei der Anwendung des Verfahrens nach Absatz 1 Buchstabe b entgegengetreten ist, zu berücksichtigen.»
+
+###### Art. 9
+
+Artikel 29 der Konvention wird wie folgt geändert:
+
+<sup>1.</sup> Absatz 1 erhält folgende Fassung: «Ergeht weder eine Entscheidung nach Artikel 27 oder 28 noch ein Urteil nach Artikel 28, so entscheidet eine Kammer über die Zulässigkeit und Begründetheit der nach Artikel 34 erhobenen Beschwerden. Die Entscheidung über die Zulässigkeit kann gesondert ergehen.»
+
+<sup>2.</sup> Am Ende des Absatzes 2 wird folgender neuer Satz angefügt: «Die Entscheidung über die Zulässigkeit ergeht gesondert, sofern der Gerichtshof in Ausnahmefällen nicht anders entscheidet.»
+
+<sup>3.</sup> Absatz 3 wird aufgehoben.
+
+###### Art. 10
+
+Artikel 31 der Konvention wird wie folgt geändert:
+
+<sup>1.</sup> Am Ende des Buchstabens a wird das Wort «und» gestrichen.
+
+<sup>2.</sup>
+
+Buchstabe b wird Buchstabe c, und folgender neuer Buchstabe b wird eingefügt:
+
+- «b) entscheidet über Fragen, mit denen der Gerichtshof durch das Ministerkomitee nach Artikel 46 Absatz 4 befasst wird, und».
+
+###### Art. 11
+
+Artikel 32 der Konvention wird wie folgt geändert:
+
+Am Ende des Absatzes 1 werden nach der Zahl 34 ein Komma und die Zahl 46 eingefügt.
+
+###### Art. 12
+
+Artikel 35 Absatz 3 der Konvention erhält folgende Fassung:
+
+«3) Der Gerichtshof erklärt eine nach Artikel 34 erhobene Individualbeschwerde für unzulässig:
+
+- a) wenn er sie für unvereinbar mit dieser Konvention oder den Protokollen dazu, für offensichtlich unbegründet oder für missbräuchlich hält; oder
+- b) wenn er der Ansicht ist, dass dem Beschwerdeführer kein erheblicher Nachteil entstanden ist, es sei denn, die Achtung der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, erfordert eine Prüfung der Begründetheit der Beschwerde, und vorausgesetzt, es wird aus diesem Grund nicht eine Rechtssache zurückgewiesen, die noch von keinem innerstaatlichen Gericht gebührend geprüft worden ist.»
+
+###### Art. 13
+
+Am Ende des Artikels 36 wird folgender neuer Absatz 3 angefügt:
+
+«3) In allen bei einer Kammer oder der Grossen Kammer anhängigen Rechtssachen kann der Kommissar für Menschenrechte des Europarats schriftliche Stellungnahmen abgeben und an den mündlichen Verhandlungen teilnehmen.»
+
+###### Art. 14
+
+Artikel 38 der Konvention erhält folgende Fassung:
+
+| «Art. 38 | Prüfung der Rechtssache |
+|---|---|
+
+Der Gerichtshof prüft die Rechtssache mit den Vertretern der Parteien und nimmt, falls erforderlich, Ermittlungen vor; die betreffenden Hohen Vertragsparteien haben alle zur wirksamen Durchführung der Ermittlungen erforderlichen Erleichterungen zu gewähren.»
+
+###### Art. 15
+
+Artikel 39 der Konvention erhält folgende Fassung:
+
+| «Art. 39 | Gütliche Einigung |
+|---|---|
+
+<sup>1.</sup> Der Gerichtshof kann sich jederzeit während des Verfahrens zur Verfügung der Parteien halten mit dem Ziel, eine gütliche Einigung auf der Grundlage der Achtung der Menschenrechte, wie sie in dieser Konvention und den Protokollen dazu anerkannt sind, zu erreichen.
+
+<sup>2.</sup> Das Verfahren nach Absatz 1 ist vertraulich.
+
+<sup>3.</sup> Im Fall einer gütlichen Einigung streicht der Gerichtshof durch eine Entscheidung, die sich auf eine kurze Angabe des Sachverhalts und der erzielten Lösung beschränkt, die Rechtssache in seinem Register.
+
+<sup>4.</sup> Diese Entscheidung ist dem Ministerkomitee zuzuleiten; dieses überwacht die Durchführung der gütlichen Einigung, wie sie in der Entscheidung festgehalten wird.»
+
+###### Art. 16
+
+Artikel 46 der Konvention erhält folgende Fassung:
+
+| «Art. 46 | Verbindlichkeit und Vollzug der Urteile |
+|---|---|
+
+<sup>1.</sup> Die Hohen Vertragsparteien verpflichten sich, in allen Rechtssachen, in denen sie Partei sind, das endgültige Urteil des Gerichtshofs zu befolgen.
+
+<sup>2.</sup> Das endgültige Urteil des Gerichtshofs ist dem Ministerkomitee zuzuleiten; dieses überwacht seinen Vollzug.
+
+<sup>3.</sup> Wird die Überwachung des Vollzugs eines endgültigen Urteils nach Auffassung des Ministerkomitees durch eine Frage betreffend die Auslegung dieses Urteils behindert, so kann das Ministerkomitee den Gerichtshof anrufen, damit er über diese Auslegungsfrage entscheidet. Der Beschluss des Ministerkomitees, den Gerichtshof anzurufen, bedarf der Zweidrittelmehrheit der Stimmen der zur Teilnahme an den Sitzungen des Komitees berechtigten Mitglieder.
+
+<sup>4.</sup> Weigert sich eine Hohe Vertragspartei nach Auffassung des Ministerkomitees, in einer Rechtssache, in der sie Partei ist, ein endgültiges Urteil des Gerichtshofs zu befolgen, so kann das Ministerkomitee, nachdem es die betreffende Partei gemahnt hat, durch einen mit Zweidrittelmehrheit der Stimmen der zur Teilnahme an den Sitzungen des Komitees berechtigten Mitglieder gefassten Beschluss den Gerichtshof mit der Frage befassen, ob diese Partei ihrer Verpflichtung nach Absatz 1 nachgekommen ist.
+
+<sup>5.</sup> Stellt der Gerichtshof eine Verletzung des Absatzes 1 fest, so weist er die Rechtssache zur Prüfung der zu treffenden Massnahmen an das Ministerkomitee zurück. Stellt der Gerichtshof fest, dass keine Verletzung des Absatzes 1 vorliegt, so weist er die Rechtssache an das Ministerkomitee zurück; dieses beschliesst die Einstellung seiner Prüfung.»
+
+###### Art. 17
+
+Artikel 59 der Konvention wird wie folgt geändert:
+
+<sup>1.</sup> Es wird folgender neuer Absatz 2 eingefügt:
+
+«2) Die Europäische Union kann dieser Konvention beitreten.»
+
+<sup>2.</sup> Die Absätze 2, 3 und 4 werden die Absätze 3, 4 und 5.
+
+# Schluss- und Übergangsbestimmungen
+
+###### Art. 18
+
+1. Dieses Protokoll liegt für die Mitgliedstaaten des Europarats, welche die Konvention unterzeichnet haben, zur Unterzeichnung auf; sie können ihre Zustimmung, gebunden zu sein, ausdrücken:
+
+- a) indem sie es ohne Vorbehalt der Ratifikation, Annahme oder Genehmigung unterzeichnen; oder
+- b) indem sie es vorbehaltlich der Ratifikation, Annahme oder Genehmigung unterzeichnen und später ratifizieren, annehmen oder genehmigen.
 
 2. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Generalsekretär des Europarats hinterlegt.
-Art. 19
-Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt
-von drei Monaten nach dem Tag folgt, an dem alle Vertragsparteien der Konvention
-nach Artikel 18 ihre Zustimmung ausgedrückt haben, durch das Protokoll gebunden
-zu sein.
-Art. 20
+
+###### Art. 19
+
+Dieses Protokoll tritt am ersten Tag des Monats in Kraft, der auf einen Zeitabschnitt von drei Monaten nach dem Tag folgt, an dem alle Vertragsparteien der Konvention nach Artikel 18 ihre Zustimmung ausgedrückt haben, durch das Protokoll gebunden zu sein.
+
+###### Art. 20
+
 1. Mit Inkrafttreten dieses Protokolls sind seine Bestimmungen auf alle beim Gerichtshof anhängigen Beschwerden und auf alle Urteile, deren Vollzug das Ministerkomitee überwacht, anzuwenden.
-2. Auf Beschwerden, die vor Inkrafttreten dieses Protokolls für zulässig erklärt
-worden sind, ist die neue Zulässigkeitsvoraussetzung, die durch Artikel 12 dieses
-Protokolls in Artikel 35 Absatz 3 Buchstabe b der Konvention eingefügt wird, nicht
-anzuwenden. In den ersten zwei Jahren nach Inkrafttreten dieses Protokolls darf die
-neue Zulässigkeitsvoraussetzung nur von Kammern und der Grossen Kammer des
-Gerichtshofs angewendet werden.
-Art. 21
-Mit Inkrafttreten dieses Protokolls verlängert sich die Amtszeit der Richter, deren
-erste Amtszeit zu jenem Zeitpunkt noch nicht abgelaufen ist, ohne weiteres auf
-insgesamt neun Jahre. Die übrigen Richter bleiben für ihre restliche Amtszeit, die
-sich ohne weiteres um zwei Jahre verlängert, im Amt.
 
-5
+2. Auf Beschwerden, die vor Inkrafttreten dieses Protokolls für zulässig erklärt worden sind, ist die neue Zulässigkeitsvoraussetzung, die durch Artikel 12 dieses Protokolls in Artikel 35 Absatz 3 Buchstabe b der Konvention eingefügt wird, nicht anzuwenden. In den ersten zwei Jahren nach Inkrafttreten dieses Protokolls darf die neue Zulässigkeitsvoraussetzung nur von Kammern und der Grossen Kammer des Gerichtshofs angewendet werden.
 
-2
+###### Art. 21
 
-Die Änderungen der Konvention können in AS 2009 3067 konsultiert werden.
+Mit Inkrafttreten dieses Protokolls verlängert sich die Amtszeit der Richter, deren erste Amtszeit zu jenem Zeitpunkt noch nicht abgelaufen ist, ohne weiteres auf insgesamt neun Jahre. Die übrigen Richter bleiben für ihre restliche Amtszeit, die sich ohne weiteres um zwei Jahre verlängert, im Amt.
 
-Änderung des Kontrollsystems der Konvention - Prot. Nr. 14
+###### Art. 22
 
-0.101.094
-
-Art. 22
 Der Generalsekretär des Europarats notifiziert den Mitgliedstaaten des Europarats:
-a)
 
-jede Unterzeichnung;
+- a) jede Unterzeichnung;
+- b) jede Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde;
+- c) den Zeitpunkt des Inkrafttretens dieses Protokolls nach Artikel 19; und
+- d) jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit diesem Protokoll.
 
-b)
+*Zu Urkund dessen* haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
 
-jede Hinterlegung einer Ratifikations-, Annahme- oder Genehmigungsurkunde;
+Geschehen zu Strassburg am 13. Mai 2004 in englischer und französischer Sprache, wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats beglaubigte Abschriften.
 
-c)
-
-den Zeitpunkt des Inkrafttretens dieses Protokolls nach Artikel 19; und
-
-d)
-
-jede andere Handlung, Notifikation oder Mitteilung im Zusammenhang mit
-diesem Protokoll.
-
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Protokoll unterschrieben.
-Geschehen zu Strassburg am 13. Mai 2004 in englischer und französischer Sprache,
-wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die im
-Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats übermittelt allen Mitgliedstaaten des Europarats beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
-3
+Geltungsbereich am 23. Februar 2012
 
-0.101.094
+| Vertragsstaaten | Ratifikation Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+|---|---|---|---|---|
+| Albanien | 3. Februar | 2006 | 1. Juni | 2010 |
+| Andorra | 17. Juli | 2006 | 1. Juni | 2010 |
+| Armenien | 7. Januar | 2005 | 1. Juni | 2010 |
+| Aserbaidschan | 19. Mai | 2006 | 1. Juni | 2010 |
+| Belgien* | 14. September | 2006 | 1. Juni | 2010 |
+| Bosnien und Herzegowina | 19. Mai | 2006 | 1. Juni | 2010 |
+| Bulgarien | 17. November | 2005 | 1. Juni | 2010 |
+| Dänemark | 10. November | 2004 | 1. Juni | 2010 |
+| Deutschland | 11. April | 2006 | 1. Juni | 2010 |
+| Estland | 26. Januar | 2006 | 1. Juni | 2010 |
+| Finnland | 7. März | 2006 | 1. Juni | 2010 |
+| Frankreich | 7. Juni | 2006 | 1. Juni | 2010 |
+| Georgien | 10. November | 2004 | 1. Juni | 2010 |
+| Griechenland | 5. August | 2005 | 1. Juni | 2010 |
+| Irland | 10. November | 2004 | 1. Juni | 2010 |
+| Island | 16. Mai | 2005 | 1. Juni | 2010 |
+| Italien | 7. März | 2006 | 1. Juni | 2010 |
+| Kroatien | 30. Januar | 2006 | 1. Juni | 2010 |
+| Lettland* | 28. März | 2006 | 1. Juni | 2010 |
+| Liechtenstein | 7. September | 2005 | 1. Juni | 2010 |
+| Litauen | 1. Juli | 2005 | 1. Juni | 2010 |
+| Luxemburg | 21. März | 2006 | 1. Juni | 2010 |
+| Malta | 4. Oktober | 2004 | 1. Juni | 2010 |
+| Moldau* | 22. August | 2005 | 1. Juni | 2010 |
+| Monaco | 10. März | 2006 | 1. Juni | 2010 |
+| Montenegro | 6. Juni | 2006 N | 1. Juni | 2010 |
+| Niederlande<sup>a</sup> | 2. Februar | 2006 | 1. Juni | 2010 |
+| [tab] Aruba | 2. Februar | 2006 | 1. Juni | 2010 |
+| [tab] Curaçao | 2. Februar | 2006 | 1. Juni | 2010 |
+| [tab] Karibische Gebiete (Bonaire, <br>Sint Eustatius und Saba) | 2. Februar | 2006 | 1. Juni | 2010 |
+| [tab] Sint Maarten | 2. Februar | 2006 | 1. Juni | 2010 |
+| Nordmazedonien | 15. Juni | 2005 | 1. Juni | 2010 |
+| Norwegen | 10. November | 2004 | 1. Juni | 2010 |
+| Österreich | 23. Januar | 2006 | 1. Juni | 2010 |
+| Polen* | 12. Oktober | 2006 | 1. Juni | 2010 |
+| Portugal | 19. Mai | 2006 | 1. Juni | 2010 |
+| Rumänien | 16. Mai | 2005 | 1. Juni | 2010 |
+| Russland* | 18. Februar | 2010 | 1. Juni | 2010 |
+| San Marino | 2. Februar | 2006 | 1. Juni | 2010 |
+| Schweden | 17. November | 2005 | 1. Juni | 2010 |
+| Schweiz | 25. April | 2006 | 1. Juni | 2010 |
+| Serbien | 6. September | 2005 | 1. Juni | 2010 |
+| Slowakei | 16. Mai | 2005 | 1. Juni | 2010 |
+| Slowenien | 29. Juni | 2005 | 1. Juni | 2010 |
+| Spanien | 15. März | 2006 | 1. Juni | 2010 |
+| Tschechische Republik | 19. Mai | 2006 | 1. Juni | 2010 |
+| Türkei | 2. Oktober | 2006 | 1. Juni | 2010 |
+| Ukraine | 27. März | 2006 | 1. Juni | 2010 |
+| Ungarn | 21. Dezember | 2005 | 1. Juni | 2010 |
+| Vereinigtes Königreich* | 28. Januar | 2005 | 1. Juni | 2010 |
+| Zypern | 17. November | 2005 | 1. Juni | 2010 |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen. |  |  |  |  |
+| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
-Menschenrechte und Grundfreiheiten
-
-Geltungsbereich am 4. März 2010
-Vertragsstaaten
-
-Ratifikation
-Nachfolgeerklärung (N)
-
-Albanien
-Andorra
-Armenien
-Aserbaidschan
-Belgien*
-Bosnien und Herzegowina
-Bulgarien
-Dänemark
-Deutschland
-Estland
-Finnland
-Frankreich
-Georgien
-Griechenland
-Irland
-Island
-Italien
-Kroatien
-Lettland*
-Liechtenstein
-Litauen
-Luxemburg
-Malta
-Mazedonien
-Moldau*
-Monaco
-Montenegro
-Niederlandea
-Aruba
-Niederländische Antillen
-Norwegen
-Österreich
-Polen*
-Portugal
-Rumänien
-Russland*
-San Marino
-Schweden
-Schweiz
-Serbien
-Slowakei
-Slowenien
-Spanien
-
-3. Februar
-17. Juli
-7. Januar
-19. Mai
-14. September
-19. Mai
-17. November
-10. November
-11. April
-26. Januar
-7. März
-7. Juni
-10. November
-5. August
-10. November
-16. Mai
-7. März
-30. Januar
-28. März
-7. September
-1. Juli
-21. März
-4. Oktober
-15. Juni
-22. August
-10. März
-6. Juni
-2. Februar
-2. Februar
-2. Februar
-10. November
-23. Januar
-12. Oktober
-19. Mai
-16. Mai
-18. Februar
-2. Februar
-17. November
-25. April
-6. September
-16. Mai
-29. Juni
-15. März
-
-4
-
-Inkrafttreten
-
-2006
-2006
-2005
-2006
-2006
-2006
-2005
-2004
-2006
-2006
-2006
-2006
-2004
-2005
-2004
-2005
-2006
-2006
-2006
-2005
-2005
-2006
-2004
-2005
-2005
-2006
-2006 N
-2006
-2006
-2006
-2004
-2006
-2006
-2006
-2005
-2010
-2006
-2005
-2006
-2005
-2005
-2005
-2006
-
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
-0.101.094
-
-Änderung des Kontrollsystems der Konvention - Prot. Nr. 14
-
-Vertragsstaaten
-
-Ratifikation
-Nachfolgeerklärung (N)
-
-Tschechische Republik
-Türkei
-Ukraine
-Ungarn
-Vereinigtes Königreich*
-Zypern
-
-19. Mai
-2. Oktober
-27. März
-21. Dezember
-28. Januar
-17. November
-
-*
-
-a
-
-Inkrafttreten
-
-2006
-2006
-2006
-2005
-2005
-2005
-
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-1. Juni
-
-2010
-2010
-2010
-2010
-2010
-2010
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite des Europarates:
-http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
-Für das Königreich in Europa.
-
-5
-
-0.101.094
-
-6
-
-Menschenrechte und Grundfreiheiten
+[^1]: AS 2009 3065
+[^2]: AS 2010 1241
+[^3]: SR 0.101
