@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.140"
 title: "Grossratsbeschluss über den kantonalen Richtplan"
 lang: "de"
-version: "2011-12-26"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/1205/show_as_json"
+version: "2012-02-27"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.140/versions/1247/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1544"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Grossratsbeschluss über den kantonalen Richtplan
 
-Vom 20.09.2011 (Stand 26.12.2011)
+Vom 20.09.2011 (Stand 27.02.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -61,16 +61,22 @@ Veröffentlichung: 16. Dezember 2011
 
 2011/6-13
 
+# Anhänge
+
+- [Anhang 01: Richtplan-Änderungen](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3241)
+
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 20.09.2011 | 26.12.2011 | Erlass | Erstfassung | 2011/6-13 |
+| 15.11.2011 | 27.02.2012 | Anhang 01 | eingefügt | 2012/1-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.09.2011 | 26.12.2011 | Erstfassung | 2011/6-13 |
+| Anhang 01 | 15.11.2011 | 27.02.2012 | eingefügt | 2012/1-02 |
 
 [^1]: SAR 713.100
