@@ -4,8 +4,8 @@ sr: "0.211.232.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/381"
 title: "Convention du 13 janvier 2000 sur la protection internationale des adultes"
 lang: "fr"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20090701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20090701-fr-pdf-a.pdf"
+version: "2012-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20120228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20120228-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 21 décembre 20071
 Instrument de ratification déposé par la Suisse le 27 mars 2009
 Entrée en vigueur pour la Suisse le 1er juillet 2009
 
-(Etat le 1er juillet 2009)
+(Etat le 28 février 2012)
 
 Les Etats signataires de la présente Convention,
 considérant qu’il convient d’assurer dans les situations à caractère international la
@@ -802,54 +802,87 @@ de droit international privé le 2 octobre 1999.
 
 16
 
-0.211.232.1
-
 Protection internationale des adultes. Conv.
 
-Champ d’application le 1er juillet 2009
-Etats parties
+0.211.232.1
 
-Ratification
+Autorités centrales2
+Autorité centrale fédérale
+Office fédéral de la Justice
+Unité Droit international privé
+Bundesrain 20
+3003 Bern
+Téléphone: 0041 31 323 88 64
+Téléfax: 0041 31 322 78 64
+Courriel: kindesschutz@bj.admin.ch
+Autorités centrales cantonales
+www.ejpd.admin.ch/content/dam/data/gesellschaft/internationaler_
+erwachsenenschutz/adressliste-zentralbehoerde-f.pdf
 
-Allemagne*
-France*
-Royaume-Uni*
-Suisse
+2
 
-3 avril
-18 septembre
-5 novembre
-27 mars
-
-*
-
-Entrée en vigueur
-
-2007
-2008
-2003
-2009
-
-1er janvier
-1er janvier
-1er janvier
-1er juillet
-
-2009
-2009
-2009
-2009
-
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
-http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+RO 2012 1555
 
 17
 
 0.211.232.1
 
-18
-
 Droit des personnes, de la famille et des successions. Droits réels
+
+Champ d’application le 28 février 20123
+Etats parties
+
+Allemagne*
+Estonie
+Finlande
+France*
+Royaume-Uni*
+Suisse
+
+Ratification
+
+Ratification
+Adhésion (A) Entrée en vigueur
+
+3 avril
+13 décembre
+19 novembre
+18 septembre
+5 novembre
+27 mars
+
+2007
+2010 A
+2010
+2008
+2003
+2009
+
+1er janvier
+1er novembre
+1er mars
+1er janvier
+1er janvier
+1er juillet
+
+2009
+2011
+2011
+2009
+2009
+2009
+
+*
+
+Réserves et déclarations.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
+www.hcch.net ou obtenus à la Direction du droit international public (DDIP), Section des
+traités internationaux, 3003 Berne.
+
+3
+
+RO 2009 3123 et 2012 1555. Une version du champ d’application mise à jour est publiée
+sur le site web du DFAE (www.dfae.admin.ch/traites).
+
+18
