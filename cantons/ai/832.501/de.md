@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "832.501"
 title: "Standeskommissionsbeschluss über die Prämienverbilligung in der Krankenversicherung"
 lang: "de"
-version: "2010-11-16"
-source: "https://www.lexfind.ch/tolv/5273/de"
+version: "2012-02-28"
+source: "https://www.lexfind.ch/tolv/5274/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1412"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 1
 
 832.501
@@ -42,7 +42,7 @@ Der Vollzug der Prämienverbilligung obliegt dem Gesundheits- und Sozialdepartem
 
 Organe
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 832.501
 
@@ -107,7 +107,7 @@ vom 30. August 2005. Aufgehoben (Abs. 3 erster Satz) durch StKB vom 7. März 200
 (Inkrafttreten: 1. Januar 2007). Angefügt (Abs. 3 lit. g) durch StKB vom 20. Oktober 2009.
 *Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 3
 
 832.501
@@ -163,7 +163,7 @@ StKB vom 20. Oktober 2009.
 
 Sonderfälle
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 832.501
 
@@ -224,7 +224,7 @@ ihre Wahrnehmungen Verschwiegenheit zu bewahren. Art. 33 des Bundesgesetzes
 vom 3. Dezember 2002. Abgeändert (Abs. 1 und 4, Marginalie) durch StKB vom 30. August 2005.
 2Abgeändert durch StKB vom 30. August 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 5
 
 832.501
@@ -289,7 +289,7 @@ zu.
 Uneinbringliche
 Prämien
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 
 832.501
 
@@ -326,37 +326,38 @@ Dieser Beschluss tritt nach Annahme durch die Standeskommission in Kraft.
 3Abgeändert durch StKB vom 26. August 1997. Aufgehoben durch StKB vom 30. August 2005.
 4Abgeändert durch StKB vom 30. August 2005.
 
-Gesetzessammlung Appenzell I. Rh. – Januar 2011
+Gesetzessammlung Appenzell I. Rh. – Januar 2012
 7
 
 832.501
 
 Anhang1
-Die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2011 erfolgt gemäss
+Die Ermittlung des Prämienverbilligungsanspruchs im Jahre 2012 erfolgt gemäss
 den nachfolgenden Bemessungsgrundlagen:
 1.
 
 Bezüglich der familiären und wirtschaftlichen Verhältnisse und des Wohnsitzes
-gilt als Stichtag der 1. Januar 2011.
+gilt als Stichtag der 1. Januar 2012.
 
 2.
 
 Das massgebende Gesamteinkommen ergibt sich aus der Steuerveranlagung
-2009. Sofern am 31. März 2011 diese Veranlagung nicht vorhanden ist, wird
+2010. Sofern am 31. März 2012 diese Veranlagung nicht vorhanden ist, wird
 auf die letzte rechtskräftige Steuerveranlagung abgestellt.
 
 3.
 
-Die Richtprämien betragen für das Jahr 2011:
-- für Kinder (Jahrgang 1993 und jünger) Fr. 636.00
-- für junge Erwachsene (Jahrgang 1986 bis 1992) Fr. 2'456.00
-- für Erwachsene (Jahrgang 1985 und älter) Fr. 2'890.00
+Die Richtprämien betragen für das Jahr 2012:
+- für Kinder (Jahrgang 1994 und jünger) Fr. 719.00
+- für junge Erwachsene (Jahrgang 1987 bis 1993) Fr. 2'873.00
+- für Erwachsene (Jahrgang 1986 und älter) Fr. 3'265.00
 
 4.
 
-Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird auf 8.5 %
+Der eigene Prämienanteil der Versicherten (Selbstbehalt) wird auf 9.5 %
 festgelegt.
 
 1Abgeändert durch StKB vom 18. Februar 1997, 18. November 1997, 15. Dezember 1998, 3. Dezember 1999, 21. November 2000, 4. Dezember 2001, 3. Dezember 2002, 16. Dezember 2003,
 6. Dezember 2004, 30. August 2005 (Einleitungssatz), 7. März 2006 und 19. Dezember 2006,
-6. November 2007, 18. November 2008, 17. November 2009 und 16. November 2010.
+6. November 2007, 18. November 2008, 17. November 2009, 16. November 2010 und 28. Februar
+2012
