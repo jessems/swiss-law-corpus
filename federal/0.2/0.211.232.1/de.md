@@ -4,8 +4,8 @@ sr: "0.211.232.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/381"
 title: "Übereinkommen vom 13. Januar 2000 über den internationalen Schutz von Erwachsenen"
 lang: "de"
-version: "2009-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20090701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20090701-de-pdf-a.pdf"
+version: "2012-02-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/381/20120228/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-381-20120228-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. Dezember 20072
 Ratifikationsurkunde von der Schweiz hinterlegt am 27. März 2009
 In Kraft getreten für die Schweiz am 1. Juli 2009
 
-(Stand am 1. Juli 2009)
+(Stand am 28. Februar 2012)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erwägung, dass es erforderlich ist, bei internationalen Sachverhalten den
@@ -836,45 +836,80 @@ wird.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 1. Juli 20096
+Zentrale Behörden6
+Zentrale Behörde des Bundes
+Bundesamt für Justiz
+Fachbereich Internationales Privatrecht
+Bundesrain 20
+3003 Bern
+Telefon: 031 323 88 64
+Telefax: 031 322 78 64
+Email: kindesschutz@bj.admin.ch
+Zentrale Behörden der Kantone
+www.ejpd.admin.ch/content/dam/data/gesellschaft/internationaler_
+erwachsenenschutz/adressliste-zentralbehoerde-d.pdf
+
+6
+
+18
+
+AS 2012 1555
+
+0.211.232.1
+
+Internationaler Schutz von Erwachsenen
+
+Geltungsbereich am 28. Februar 20127
 Vertragsstaaten
 
 Ratifikation
+Beitritt (B)
 
 Inkrafttreten
 
 Deutschland*
+Estland
+Finnland
 Frankreich*
 Schweiz
 Vereinigtes Königreich*
 
 3. April
 2007
+13. Dezember 2010 B
+19. November 2010
 18. September 2008
 27. März
 2009
 5. November 2003
 
 1. Januar
+2009
+1. November 2011
+1. März
+2011
 1. Januar
+2009
 1. Juli
+2009
 1. Januar
-
-2009
-2009
-2009
 2009
 
 *
 
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Haager Konferenz:
-http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+http://www.hcch.net eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
-6
+7
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2009 3124 und 2012 1555. Eine aktualisierte Fassung des Geltungsbereichs findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
-18
+19
+
+0.211.232.1
+
+20
+
+Personen-, Familien-, Erb- und Sachenrecht
