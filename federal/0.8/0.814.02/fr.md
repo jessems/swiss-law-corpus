@@ -4,8 +4,8 @@ sr: "0.814.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752"
 title: "Convention de Vienne du 22 mars 1985 pour la protection de la couche d'ozone (avec annexes)"
 lang: "fr"
-version: "2009-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20090519/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20090519-fr-pdf-a.pdf"
+version: "2012-02-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20120229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20120229-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 30 septembre 19871
 Instrument de ratification déposé par la Suisse le 17 décembre 1987
 Entrée en vigueur pour la Suisse le 22 septembre 1988
 
-(Etat le 19 mai 2009)
+(Etat le 29 février 2012)
 
 Préambule
 Les Parties à la présente Convention,
@@ -951,7 +951,7 @@ existants concernant la protection de la couche d’ozone.
 
 Protection de la couche d’ozone
 
-Champ d'application le 19 mai 20093
+Champ d'application le 29 février 20123
 Etats parties
 
 Ratification
@@ -1140,8 +1140,10 @@ Chili
 2001
 1990
 
+RO 1988 1772, 1989 474, 1991 36, 1992 667, 1993 3014, 2002 2652, 2005 2319,
+2009 2553 et 2012 1275.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 19
 
@@ -1154,15 +1156,13 @@ Hong Konga
 Macaob
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)*
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -1193,6 +1193,8 @@ Guinée-Bissau
 Guyana
 Haïti
 Honduras
+Hongrie
+Iles Cook
 20
 
 Protection de l’équilibre écologique
@@ -1202,29 +1204,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 6 juin
 19 octobre
 28 mai
 16 juillet
-
-1997
-1999
-1992 A
-1990 A
-
-1er juillet
-20 décembre
-26 août
-14 octobre
-
-1997
-1999
-1992
-1990
-
-17 octobre
 31 octobre
 16 novembre
 30 novembre
@@ -1262,8 +1245,15 @@ Entrée en vigueur
 12 août
 29 mars
 14 octobre
+4 mai
+22 décembre
 
-1988
+Entrée en vigueur
+
+1997
+1999
+1992 A
+1990 A
 1994 A
 1994 A
 1994 A
@@ -1301,8 +1291,13 @@ Entrée en vigueur
 1993 A
 2000 A
 1993 A
+1988 A
+2003 A
 
-15 janvier
+1er juillet
+20 décembre
+26 août
+14 octobre
 29 janvier
 14 février
 28 février
@@ -1340,8 +1335,13 @@ Entrée en vigueur
 10 novembre
 27 juin
 12 janvier
+22 septembre
+21 mars
 
-1989
+1997
+1999
+1992
+1990
 1995
 1995
 1995
@@ -1379,6 +1379,8 @@ Entrée en vigueur
 1993
 2000
 1994
+1988
+2004
 
 0.814.02
 
@@ -1391,8 +1393,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Hongrie
-Iles Cook
 Iles Marshall
 Inde
 Indonésie
@@ -1435,9 +1435,9 @@ Moldova
 Monaco
 Mongolie
 Monténégro
+Mozambique
+Myanmar
 
-4 mai
-22 décembre
 11 mars
 18 mars
 26 juin
@@ -1480,11 +1480,11 @@ Monténégro
 12 mars
 7 mars
 23 octobre
+9 septembre
+24 novembre
 
 Entrée en vigueur
 
-1988 A
-2003 A
 1993 A
 1991 A
 1992 A
@@ -1527,10 +1527,9 @@ Entrée en vigueur
 1993 A
 1996 A
 2006 S
+1994 A
+1993 A
 
-22 septembre 1988
-21 mars
-2004
 9 juin
 1993
 16 juin
@@ -1599,6 +1598,9 @@ Entrée en vigueur
 1996
 3 juin
 2006
+8 décembre 1994
+22 février
+1994
 21
 
 0.814.02
@@ -1612,8 +1614,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Mozambique
-Myanmar
 Namibie
 Nauru
 Népal
@@ -1632,8 +1632,11 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* d
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -1655,10 +1658,7 @@ Iles Falkland et dépendances
 (Géorgie du Sud et
 îles Sandwich du Sud)
 Iles Pitcairn (Ducie, Oeno,
-Henderson et Pitcairn)
 
-9 septembre
-24 novembre
 20 septembre
 12 novembre
 6 juillet
@@ -1679,26 +1679,7 @@ Henderson et Pitcairn)
 28 septembre
 28 septembre
 28 septembre
-7 avril
-17 juillet
-13 juillet
-17 octobre
-22 janvier
-29 mars
-18 mai
-30 septembre
-27 janvier
-15 mai
-15 mai
-15 mai
-15 mai
-15 mai
-30 août
-15 mai
-15 mai
 
-1994 A
-1993 A
 1993 A
 2001 A
 1994 A
@@ -1719,26 +1700,7 @@ Henderson et Pitcairn)
 1988
 1988
 1988
-1989
-1991 A
-1990 A
-1988 A
-1996 A
-1993 A
-1993 A
-1993 S
-1993 A
-1987
-1987
-1987
-1987
-1987
-1990
-1987
-1987
 
-8 décembre
-22 février
 19 décembre
 10 février
 4 octobre
@@ -1759,42 +1721,7 @@ Henderson et Pitcairn)
 27 décembre
 27 décembre
 27 décembre
-6 juillet
-15 octobre
-11 octobre
-15 janvier
-21 avril
-27 juin
-16 août
-1er janvier
-27 avril
-22 septembre
-22 septembre
-22 septembre
-22 septembre
-22 septembre
-30 août
-22 septembre
-22 septembre
 
-15 mai
-
-1987
-
-22 septembre 1988
-
-15 mai
-
-1987
-
-22 septembre 1988
-
-22
-
-Entrée en vigueur
-
-1994
-1994
 1993
 2002
 1994
@@ -1815,6 +1742,69 @@ Entrée en vigueur
 1988
 1988
 1988
+
+28 septembre
+28 septembre
+7 avril
+17 juillet
+13 juillet
+17 octobre
+22 janvier
+29 mars
+18 mai
+30 septembre
+27 janvier
+15 mai
+15 mai
+15 mai
+15 mai
+15 mai
+30 août
+15 mai
+15 mai
+
+1988
+1988
+1989
+1991 A
+1990 A
+1988 A
+1996 A
+1993 A
+1993 A
+1993 S
+1993 A
+1987
+1987
+1987
+1987
+1987
+1990
+1987
+1987
+
+27 décembre
+27 décembre
+6 juillet
+15 octobre
+11 octobre
+15 janvier
+21 avril
+27 juin
+16 août
+1er janvier
+27 avril
+22 septembre
+22 septembre
+22 septembre
+22 septembre
+22 septembre
+30 août
+22 septembre
+22 septembre
+
+1988
+1988
 1989
 1991
 1990
@@ -1833,6 +1823,19 @@ Entrée en vigueur
 1988
 1988
 
+15 mai
+15 mai
+
+1987
+1987
+
+22 septembre 1988
+22 septembre 1988
+
+22
+
+Entrée en vigueur
+
 0.814.02
 
 Protection de la couche d’ozone
@@ -1844,6 +1847,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Henderson et Pitcairn)
 Iles Turques et Caïques
 15 mai
 Iles Vierges britanniques
@@ -1898,6 +1902,8 @@ Somalie
 1er août
 Soudan
 29 janvier
+Soudan du Sud
+12 janvier
 Sri Lanka
 15 décembre
 Suède*
@@ -1918,16 +1924,12 @@ Tchad
 18 mai
 Thaïlande
 7 juillet
+Timor-Leste
+16 septembre
 Togo
 25 février
 Tonga
 29 juillet
-Trinité-et-Tobago
-28 août
-Tunisie
-25 septembre
-Turkménistan
-18 novembre
 
 Entrée en vigueur
 
@@ -1972,6 +1974,7 @@ Entrée en vigueur
 1992 S
 2001 A
 1993 A
+2012 A
 1989 A
 1986
 1987
@@ -1982,11 +1985,9 @@ Entrée en vigueur
 1993 A
 1989 A
 1989 A
+2009 A
 1991 A
 1998 A
-1989 A
-1989 A
-1993 A
 
 22 septembre
 22 septembre
@@ -2008,6 +2009,7 @@ Entrée en vigueur
 25 juin
 30 octobre
 29 avril
+11 avril
 15 mars
 22 septembre
 22 septembre
@@ -2018,11 +2020,9 @@ Entrée en vigueur
 6 juillet
 16 août
 5 octobre
+15 décembre
 26 mai
 27 octobre
-26 novembre
-24 décembre
-16 février
 
 1988
 1988
@@ -2044,6 +2044,7 @@ Entrée en vigueur
 1991
 2001
 1993
+2012
 1990
 1988
 1988
@@ -2054,11 +2055,9 @@ Entrée en vigueur
 1993
 1989
 1989
+2009
 1991
 1998
-1989
-1989
-1994
 23
 
 0.814.02
@@ -2074,9 +2073,13 @@ succession (S)
 
 Entrée en vigueur
 
+Trinité-et-Tobago
+Tunisie
+Turkménistan
 Turquie
 Tuvalu
 Ukraine
+Union européenne (UE)*
 Uruguay
 Vanuatu
 Venezuela
@@ -2085,11 +2088,17 @@ Yémen
 Zambie
 Zimbabwe
 
+28 août
+1989 A
+25 septembre 1989 A
+18 novembre 1993 A
 20 septembre 1991 A
 15 juillet
 1993 A
 18 juin
 1986
+17 octobre
+1988
 27 février
 1989 A
 21 novembre 1994 A
@@ -2102,9 +2111,13 @@ Zimbabwe
 1990 A
 3 novembre 1992 A
 
+26 novembre
+24 décembre
+16 février
 19 décembre
 13 octobre
 22 septembre
+15 janvier
 28 mai
 19 février
 30 novembre
@@ -2124,9 +2137,13 @@ d
 
 24
 
+1989
+1989
+1994
 1991
 1993
 1988
+1989
 1989
 1995
 1988

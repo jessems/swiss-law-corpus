@@ -4,8 +4,8 @@ sr: "0.814.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752"
 title: "Wiener Übereinkommen vom 22. März 1985 zum Schutz der Ozonschicht (mit Anlagen)"
 lang: "de"
-version: "2009-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20090519/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20090519-de-pdf-a.pdf"
+version: "2012-02-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20120229/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20120229-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 30. September 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Dezember 1987
 In Kraft getreten für die Schweiz am 22. September 1988
 
-(Stand am 19. Mai 2009)
+(Stand am 29. Februar 2012)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens
@@ -959,7 +959,7 @@ Methoden und Bedingungen der Lizenzvergabe und Verfügbarkeit von Patenten in be
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 19. Mai 20093
+Geltungsbereich am 29. Februar 20123
 Vertragsstaaten
 
 Ratifikation
@@ -1007,7 +1007,6 @@ Cook-Inseln
 Costa Rica
 Côte d’Ivoire
 Dänemark
-Deutschland
 
 17. Juni
 2004 B
@@ -1077,7 +1076,6 @@ Deutschland
 5. April
 1993 B
 29. September 1988
-30. September 1988
 
 15. September 2004
 22. September 1988
@@ -1142,14 +1140,14 @@ Deutschland
 4. Juli
 1993
 28. Dezember 1988
-29. Dezember 1988
 
 3
 
 20
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1988 1772, 1989 474, 1991 36, 1992 667, 1993 3014, 2002 2652, 2005 2319, 2009
+2553 und 2012 1275. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.814.02
 
@@ -1162,6 +1160,9 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Inkrafttreten
+
+Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -1169,8 +1170,7 @@ Ecuador
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union
 Fidschi
 Finnland*
 Frankreich
@@ -1207,42 +1207,24 @@ Kasachstan
 Katar
 Kenia
 
+30. September 1988
 31. März
+1993 B
 18. Mai
+1993 B
 30. Juli
-10. April
-2. Oktober
-10. März
-17. Oktober
-
-Inkrafttreten
-
-1993 B
-1993 B
 1999 B
+10. April
 1990 B
+2. Oktober
 1992 B
+10. März
 2005 B
+17. Oktober
 1996 B
-
-29. Juni
-1993
-16. August
-1993
-28. Oktober
-1999
-9. Juli
-1990
-31. Dezember 1992
-8. Juni
-2005
-15. Januar
-1997
-
 17. Oktober
 1988
-23. Oktober
-1989 B
+23. Oktober 1989 B
 26. September 1986
 4. Dezember 1987
 9. Februar
@@ -1266,8 +1248,7 @@ Inkrafttreten
 2000 B
 5. Mai
 2008 B
-14. Oktober
-1993 B
+14. Oktober 1993 B
 18. März
 1991 B
 26. Juni
@@ -1303,6 +1284,20 @@ Inkrafttreten
 1996 B
 9. November 1988 B
 
+29. Dezember 1988
+29. Juni
+1993
+16. August
+1993
+28. Oktober
+1999
+9. Juli
+1990
+31. Dezember 1992
+8. Juni
+2005
+15. Januar
+1997
 15. Januar
 1989
 21. Januar
@@ -1591,7 +1586,10 @@ Inkrafttreten
 
 Niederlanded
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Niue
@@ -1630,17 +1628,19 @@ Singapur
 Slowakei
 Slowenien
 Somalia
-Spanien
-Sri Lanka
-Südafrika
 
 28. September 1988
 28. September 1988
 28. September 1988
-9. Oktober
-1992 B
-31. Oktober
-1988 B
+
+27. Dezember 1988
+27. Dezember 1988
+27. Dezember 1988
+
+28. September 1988
+28. September 1988
+9. Oktober 1992 B
+31. Oktober 1988 B
 22. Dezember 2003 B
 23. September 1986
 30. Juni
@@ -1663,8 +1663,7 @@ Südafrika
 1990 B
 17. Oktober
 1988 B
-11. Oktober
-2001 B
+11. Oktober 2001 B
 27. Januar
 1993 B
 18. Juni
@@ -1703,13 +1702,7 @@ Südafrika
 1992 N
 1. August
 2001 B
-25. Juli
-1988 B
-15. Dezember 1989 B
-15. Januar
-1990 B
 
-27. Dezember 1988
 27. Dezember 1988
 27. Dezember 1988
 7. Januar
@@ -1779,12 +1772,6 @@ Südafrika
 1991
 30. Oktober
 2001
-23. Oktober
-1988
-15. März
-1990
-15. April
-1990
 23
 
 0.814.02
@@ -1798,9 +1785,20 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Spanien
+25. Juli
+1988 B
+Sri Lanka
+15. Dezember 1989 B
+Südafrika
+15. Januar
+1990 B
 Sudan
 29. Januar
 1993 B
+Südsudan
+12. Januar
+2012 B
 Suriname
 14. Oktober
 1997 B
@@ -1817,6 +1815,8 @@ Tansania
 Thailand
 7. Juli
 1989 B
+Timor-Leste
+16. September 2009 B
 Togo
 25. Februar
 1991 B
@@ -1897,23 +1897,20 @@ Insel Man
 Jersey
 15. Mai
 1987
-Kaimaninseln
-15. Mai
-1987
-Montserrat
-15. Mai
-1987
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)
-15. Mai
-1987
-
 24
 
 Inkrafttreten
 
+23. Oktober
+1988
+15. März
+1990
+15. April
+1990
 29. April
 1993
+11. April
+2012
 12. Januar
 1998
 8. Februar
@@ -1926,6 +1923,7 @@ Inkrafttreten
 1993
 5. Oktober
 1989
+15. Dezember 2009
 26. Mai
 1991
 27. Oktober
@@ -1966,9 +1964,6 @@ Inkrafttreten
 1990
 22. September 1988
 22. September 1988
-22. September 1988
-22. September 1988
-22. September 1988
 
 0.814.02
 
@@ -1976,6 +1971,15 @@ Schutz der Ozonschicht
 
 Vertragsstaaten
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
@@ -1984,19 +1988,21 @@ Vereinigte Staaten
 Vietnam
 Zentralafrikanische Republik
 Zypern
-*
 
-a
+15. Mai
+15. Mai
 
-b
+1987
+1987
 
-c
-d
+22. September 1988
+22. September 1988
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
+15. Mai
+
+1987
+
+22. September 1988
 
 15. Mai
 15. Mai
@@ -2004,8 +2010,6 @@ Nachfolgeerklärung
 26. Januar
 29. März
 28. Mai
-
-Inkrafttreten
 
 1987
 1987
@@ -2023,6 +2027,17 @@ Inkrafttreten
 1993
 26. August
 1992
+
+*
+
+a
+
+b
+
+c
+d
+
+Inkrafttreten
 
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
