@@ -4,8 +4,8 @@ sr: "0.814.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752"
 title: "Convenzione di Vienna del 22 marzo 1985 per la protezione dello strato d'ozono (con All.)"
 lang: "it"
-version: "2009-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20090519/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20090519-it-pdf-a.pdf"
+version: "2012-02-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1752_1752_1752/20120229/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1752_1752_1752-20120229-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 30 settembre 19872
 Ratificata dalla Svizzera con strumento depositato il 17 dicembre 1987
 Entrata in vigore per la Svizzera il 22 settembre 1988
 
-(Stato 19 maggio 2009)
+(Stato 29 febbraio 2012)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -984,7 +984,7 @@ concernenti la protezione dello strato d’ozono.
 
 Protezione dello strato d’ozono
 
-Campo d'applicazione il 19 maggio 20094
+Campo d'applicazione il 29 febbraio 20124
 Stati partecipanti
 
 Ratifica
@@ -1028,9 +1028,6 @@ Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
-Cina
-Hong Konga
-Macaob
 
 17 giugno
 8 ottobre
@@ -1068,9 +1065,6 @@ Macaob
 30 settembre
 18 maggio
 6 marzo
-11 settembre
-6 giugno
-19 ottobre
 
 4
 
@@ -1112,9 +1106,6 @@ Entrata in vigore
 1993 S
 1989 A
 1990
-1989 A
-1997
-1999
 
 15 settembre
 6 gennaio
@@ -1152,9 +1143,6 @@ Entrata in vigore
 1° gennaio
 16 agosto
 4 giugno
-10 dicembre
-1° luglio
-20 dicembre
 
 2004
 2000
@@ -1192,12 +1180,11 @@ Entrata in vigore
 1993
 1989
 1990
-1997
-1997
-1999
 
+RU 1988 1772, 1989 474, 1991 36, 1992 667, 1993 3014, 2002 2652, 2005 2319, 2009
+2553 e 2012 1275.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 19
 
@@ -1212,10 +1199,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cina
+Hong Konga
+Macaob
 Cipro
 Colombia
 Comore
-Comunità europea (CE/UE/CEE)*
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
@@ -1254,13 +1243,13 @@ Guinea
 Guinea equatoriale
 Guinea-Bissau
 Guyana
-Haiti
-Honduras
 
+11 settembre
+6 giugno
+19 ottobre
 28 maggio
 16 luglio
 31 ottobre
-17 ottobre
 16 novembre
 30 novembre
 24 gennaio
@@ -1299,17 +1288,17 @@ Honduras
 17 agosto
 12 novembre
 12 agosto
-29 marzo
-14 ottobre
 
 20
 
 Entrata in vigore
 
+1989 A
+1997
+1999
 1992 A
 1990 A
 1994 A
-1988
 1994 A
 1994 A
 1995 A
@@ -1348,13 +1337,13 @@ Entrata in vigore
 1988 A
 2002 A
 1993 A
-2000 A
-1993 A
 
+10 dicembre
+1° luglio
+20 dicembre
 26 agosto
 14 ottobre
 29 gennaio
-15 gennaio
 14 febbraio
 28 febbraio
 24 aprile
@@ -1393,13 +1382,13 @@ Entrata in vigore
 15 novembre
 10 febbraio
 10 novembre
-27 giugno
-12 gennaio
 
+1997
+1997
+1999
 1992
 1990
 1995
-1989
 1995
 1995
 1995
@@ -1438,8 +1427,6 @@ Entrata in vigore
 1988
 2003
 1993
-2000
-1994
 
 0.814.02
 
@@ -1452,6 +1439,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Haiti
+Honduras
 India
 Indonesia
 Iran
@@ -1494,9 +1483,9 @@ Mongolia
 Montenegro
 Mozambico
 Myanmar
-Namibia
-Nauru
 
+29 marzo
+14 ottobre
 18 marzo
 26 giugno
 3 ottobre
@@ -1539,11 +1528,11 @@ Nauru
 23 ottobre
 9 settembre
 24 novembre
-20 settembre
-12 novembre
 
 Entrata in vigore
 
+2000 A
+1993 A
 1991 A
 1992 A
 1990 A
@@ -1586,9 +1575,11 @@ Entrata in vigore
 2006 S
 1994 A
 1993 A
-1993 A
-2001 A
 
+27 giugno
+2000
+12 gennaio
+1994
 16 giugno
 1991
 24 settembre 1992
@@ -1656,9 +1647,6 @@ Entrata in vigore
 8 dicembre 1994
 22 febbraio
 1994
-19 dicembre 1993
-10 febbraio
-2002
 21
 
 0.814.02
@@ -1672,6 +1660,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Namibia
+20 settembre
+Nauru
+12 novembre
 Nepal
 6 luglio
 Nicaragua
@@ -1690,9 +1682,14 @@ Oman
 30 giugno
 Paesi Bassid *
 28 settembre
-Antille olandesi
-28 settembre
 Aruba
+28 settembre
+Curaçao
+28 settembre
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)a
+28 settembre
+Sint Maartena
 28 settembre
 Pakistan
 18 dicembre
@@ -1744,19 +1741,12 @@ Montserrat
 15 maggio
 Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
 15 maggio
-Terra antartica britannica
-15 maggio
-Territorio britannico dell'Oceano
-Indiano
-15 maggio
-Rep. Centrafricana
-29 marzo
-Romania
-27 gennaio
 22
 
 Entrata in vigore
 
+1993 A
+2001 A
 1994 A
 1993 A
 1992 A
@@ -1766,6 +1756,37 @@ Entrata in vigore
 1987
 1999 A
 1988
+1988
+1988
+
+19 dicembre
+10 febbraio
+4 ottobre
+3 giugno
+7 gennaio
+29 gennaio
+21 marzo
+22 settembre
+22 settembre
+28 settembre
+27 dicembre
+27 dicembre
+27 dicembre
+
+1993
+2002
+1994
+1993
+1993
+1989
+2004
+1988
+1988
+1999
+1988
+1988
+1988
+
 1988
 1988
 1992 A
@@ -1783,15 +1804,6 @@ Entrata in vigore
 1987
 1987
 
-4 ottobre
-3 giugno
-7 gennaio
-29 gennaio
-21 marzo
-22 settembre
-22 settembre
-28 settembre
-27 dicembre
 27 dicembre
 27 dicembre
 18 marzo
@@ -1809,15 +1821,6 @@ Entrata in vigore
 22 settembre
 22 settembre
 
-1994
-1993
-1993
-1989
-2004
-1988
-1988
-1999
-1988
 1988
 1988
 1993
@@ -1869,25 +1872,10 @@ Entrata in vigore
 1988
 
 1987
-1987
 
-22 settembre
 22 settembre
 
 1988
-1988
-
-1987
-1993 A
-1993 A
-
-22 settembre
-27 giugno
-27 aprile
-
-1988
-1993
-1993
 
 0.814.02
 
@@ -1900,98 +1888,105 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Terra antartica britannica
+15 maggio
+Territorio britannico dell'Oceano
+Indiano
+15 maggio
+Rep. Centrafricana
+29 marzo
+Romania
+27 gennaio
 Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
-Samoa
-San Marino
-Santa Sede*
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore
-Siria
-Slovacchia
-Slovenia
-Somalia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Suriname
-Svezia*
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Tuvalu
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-
 11 ottobre
+Russia
 18 giugno
+Saint Kitts e Nevis
 10 agosto
+Saint Lucia
 28 luglio
+Saint Vincent e Grenadine
 2 dicembre
+Salomone, Isole
 17 giugno
+Samoa
 21 dicembre
+San Marino
 23 aprile
+Santa Sede*
 5 maggio
+São Tomé e Príncipe
 19 novembre
+Seicelle
 6 gennaio
+Senegal
 19 marzo
+Serbia
 12 marzo
+Sierra Leone
 29 agosto
+Singapore
 5 gennaio
+Siria
 12 dicembre
+Slovacchia
 28 maggio
+Slovenia
 6 luglio
+Somalia
 1° agosto
+Spagna
 25 luglio
+Sri Lanka
 15 dicembre
+Stati Uniti
 27 agosto
+Sudafrica
 15 gennaio
+Sudan
 29 gennaio
+Sudan del Sud
+12 gennaio
+Suriname
 14 ottobre
+Svezia*
 26 novembre
+Svizzera
 17 dicembre
+Swaziland
 10 novembre
+Tagikistan
 6 maggio
+Tanzania
 7 aprile
+Thailandia
 7 luglio
+Timor Est
+16 settembre
+Togo
 25 febbraio
+Tonga
 29 luglio
+Trinidad e Tobago
 28 agosto
+Tunisia
 25 settembre
+Turchia
 20 settembre
+Turkmenistan
 18 novembre
-15 luglio
-18 giugno
-24 giugno
-4 maggio
-27 febbraio
-18 maggio
-21 novembre
 
 Entrata in vigore
 
+1987
+
+22 settembre
+
+1988
+
+1987
+1993 A
+1993 A
 2001 A
 1986
 1992 A
@@ -2016,6 +2011,7 @@ Entrata in vigore
 1986
 1990 A
 1993 A
+2012 A
 1997 A
 1986
 1987
@@ -2023,20 +2019,17 @@ Entrata in vigore
 1996 A
 1993 A
 1989 A
+2009 A
 1991 A
 1998 A
 1989 A
 1989 A
 1991 A
 1993 A
-1993 A
-1986
-1988 A
-1988 A
-1989 A
-1993 A
-1994 A
 
+22 settembre
+27 giugno
+27 aprile
 9 gennaio
 22 settembre
 8 novembre
@@ -2061,6 +2054,7 @@ Entrata in vigore
 22 settembre
 15 aprile
 29 aprile
+11 aprile
 12 gennaio
 22 settembre
 22 settembre
@@ -2068,20 +2062,17 @@ Entrata in vigore
 4 agosto
 6 luglio
 5 ottobre
+15 dicembre
 26 maggio
 27 ottobre
 26 novembre
 24 dicembre
 19 dicembre
 16 febbraio
-13 ottobre
-22 settembre
-22 settembre
-22 settembre
-28 maggio
-16 agosto
-19 febbraio
 
+1988
+1993
+1993
 2002
 1988
 1992
@@ -2106,6 +2097,7 @@ Entrata in vigore
 1988
 1990
 1993
+2012
 1998
 1988
 1988
@@ -2113,19 +2105,13 @@ Entrata in vigore
 1996
 1993
 1989
+2009
 1991
 1998
 1989
 1989
 1991
 1994
-1993
-1988
-1988
-1988
-1989
-1993
-1995
 23
 
 0.814.02
@@ -2139,12 +2125,28 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tuvalu
+Ucraina
+Uganda
+Ungheria
+Unione europea*
+Uruguay
+Uzbekistan
+Vanuatu
 Venezuela
 Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+15 luglio
+18 giugno
+24 giugno
+4 maggio
+17 ottobre
+27 febbraio
+18 maggio
+21 novembre
 1° settembre
 26 gennaio
 21 febbraio
@@ -2164,18 +2166,42 @@ d
 
 Entrata in vigore
 
+1993 A
+1986
+1988 A
+1988 A
+1988
+1989 A
+1993 A
+1994 A
 1988 A
 1994 A
 1996 A
 1990 A
 1992 A
 
+13 ottobre
+22 settembre
+22 settembre
+22 settembre
+15 gennaio
+28 maggio
+16 agosto
+19 febbraio
 30 novembre
 26 aprile
 21 maggio
 24 aprile
 1° febbraio
 
+1993
+1988
+1988
+1988
+1989
+1989
+1993
+1995
 1988
 1994
 1996
@@ -2187,7 +2213,7 @@ Le riserve e le dichiarazioni non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Dal 15 mag. io 1987 al 30 giu.1997, la Conv. era applicabile a Hong Kong in base a una
+Dal 15 mag. 1987 al 30 giu.1997, la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
 virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong
