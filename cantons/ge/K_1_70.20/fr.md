@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.20"
 title: "Règlement sur les émoluments du service de protection de l'air"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179037/fr"
+version: "2012-02-29"
+source: "https://www.lexfind.ch/tolv/179038/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31760"
 format: "pdf"
 ---
@@ -19,10 +19,10 @@ Tableau historique
 du 23 mai 2007
 (Entrée en vigueur : 31 mai 2007)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 2 et 48 de la loi fédérale sur la protection de l'environnement, du 7 octobre 1983;
 vu les articles 1, alinéa 2, 2 et 3 du règlement sur les émoluments de l’administration cantonale, du 15 septembre 1975;
-vu l’article 27 du règlement sur la protection de l’air, du 19 juin 2002,
+vu l'article 28 du règlement sur la protection de l'air, du 22 février 2012, (3)
 arrête :
 
 Chapitre I Dispositions générales
@@ -32,9 +32,9 @@ Le présent règlement régit les émoluments relatifs aux prestations du servic
 Art. 2 Compétence
 Le service perçoit les émoluments fixés par le présent règlement.
 Art. 3 Définitions
-Est notamment réputée prestation au sens du présent règlement :
-a) le contrôle des émissions des installations stationnaires existantes destinées au chauffage des locaux, d’une puissance calorifique supérieure à 900 kW, ainsi que la décision
-ordonnant leur assainissement;
+Est notamment réputé prestation au sens du présent règlement : (3)
+a) le contrôle des émissions des installations stationnaires existantes destinées au chauffage des locaux, d'une puissance calorifique supérieure à 1 MW ainsi que la décision
+ordonnant leur assainissement; (3)
 b) l’autorisation et le contrôle des émissions de nouvelles installations stationnaires destinées au chauffage des locaux, d’une puissance calorifique supérieure à 350 kW, ainsi que
 la décision ordonnant leur assainissement;
 c) le contrôle des émissions de chantiers, y compris celles des machines et des engins utilisés sur les chantiers, ainsi que la décision ordonnant leur assainissement;
@@ -98,8 +98,8 @@ Art. 14 Emoluments pour le contrôle des émissions de chantiers
 L'émolument relatif au contrôle des émissions de chantiers est calculé selon le tarif horaire de l'article 12.
 Art. 15 Emoluments de décisions d’assainissement
 1 L'émolument relatif à la décision ordonnant l'assainissement d’une installation ou d'un chantier est de 115 F.
-2 L'application du tarif horaire de l'article 12 est cependant réservée en cas de dossiers nécessitant des investigations complémentaires ou comportant plusieurs installations sur un
 
+2 L'application du tarif horaire de l'article 12 est cependant réservée en cas de dossiers nécessitant des investigations complémentaires ou comportant plusieurs installations sur un
 même site.
 Art 16 Emoluments divers
 1 La fourniture de données, d’extraits de cadastres ou de cartes donne lieu à la perception d’un émolument forfaitaire de 20 F par extrait ou carte.
@@ -135,10 +135,13 @@ Entrée en vigueur
 
 11.11.2008
 01.01.2011
+22.02.2012
 
 11.11.2008
 01.01.2011
+29.02.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 1)
 2. n.t. : rectification selon 7C/1, B 2 05 (18/1)
+3. n.t. : 3°cons., 3 phr. 1, 3/a
