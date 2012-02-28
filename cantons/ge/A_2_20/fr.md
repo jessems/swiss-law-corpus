@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20"
 title: "Loi sur les commissions officielles"
 lang: "fr"
-version: "2011-11-22"
-source: "https://www.lexfind.ch/tolv/169528/fr"
+version: "2012-02-29"
+source: "https://www.lexfind.ch/tolv/169529/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30862"
 format: "pdf"
 ---
@@ -158,6 +158,9 @@ vigueur de dispositions spéciales, avec effet rétroactif à l’échéance de 
 Modification du 23 septembre 2011
 
 4 Le délai de 2 ans visé à l’alinéa 3 est prorogé au 28 février 2012 pour les entités visées par cette disposition légale. (4)
+Modification du 24 février 2012
+
+5 Le délai visé à l’alinéa 4 est prorogé à l’entrée en vigueur de la loi 10679, mais au plus tard au 30 septembre 2012. (5)
 
 RSG
 
@@ -179,14 +182,17 @@ Entrée en vigueur
 01.01.2011
 27.05.2011
 23.09.2011
+24.02.2012
 
 31.08.2010
 01.01.2011
 27.09.2011
 22.11.2011
+29.02.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (14/4)
 2. n.t. : rectification selon 7C/1, B 2 05 (19)
 3. n.t. : 8/1a, 11/5
 4. n. : 23/4
+5. n. : 23/5
