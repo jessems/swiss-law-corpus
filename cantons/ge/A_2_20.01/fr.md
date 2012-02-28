@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2011-09-29"
-source: "https://www.lexfind.ch/tolv/179747/fr"
+version: "2012-02-29"
+source: "https://www.lexfind.ch/tolv/179748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -88,7 +88,7 @@ s) la commission consultative militaire;
 t) la commission de surveillance des agents en fonds de commerce;
 u) la commission de taxation des agents intermédiaires;
 v) (7)
-w) la commission de suivi de la protection de l'air;
+w) (8)
 x) la commission de suivi des projets d'assainissement du bruit des routes;
 y) la commission cantonale de protection contre le bruit;
 z) la commission consultative de l'usine d'incinération des ordures ménagères des Cheneviers;
@@ -331,11 +331,13 @@ Entrée en vigueur
 06.04.2011
 15.06.2011
 21.09.2011
+22.02.2012
 
 20.01.2011
 14.04.2011
 23.06.2011
 29.09.2011
+29.02.2012
 
 Modifications :
 1. n. : 7/k
@@ -346,3 +348,4 @@ a. : 6/k (d. : 6/l-w >> 6/k-v)
 5. a. : 4/j, 4/k
 6. n. : 8/t; n.t. : 8/s
 7. a. : 4/v
+8. a. : 4/w
