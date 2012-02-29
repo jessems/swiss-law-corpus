@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "416.211"
 title: "Verordnung zum Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2009-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/416.211/versions/393/show_as_json"
+version: "2012-03-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/416.211/versions/648/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19824"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Gesetz über Ausbildungsbeiträge
 
-Vom 7. August 1984 (Stand 1. August 2009)
+Vom 7. August 1984 (Stand 1. März 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -107,7 +107,9 @@ Von dieser Regelung ausgenommen sind:
 
 <sup>1</sup> Darlehen sind mit Wirkung ab 1. Januar des auf den Abschluss der Ausbildung folgenden Jahres zu verzinsen. Der Zinsfuss ist gleich dem jeweiligen Zinssatz für Sparkonten der Zuger Kantonalbank (Stichtag: 31. Dezember). In Härtefällen kann die Direktion für Bildung und Kultur diese Bedingungen ändern. \*
 
-<sup>2</sup> Spätestens fünf Jahre nach abgeschlossener Ausbildung beginnt die Rückzahlungspflicht des Schuldners, wobei das Darlehen in der Regel innert weiterer fünf Jahre zurückbezahlt sein muss. In Härtefällen kann die Direktion für Bildung und Kultur die Rückzahlungsfrist erstrecken oder dem Regierungsrat beantragen, auf die Rückzahlung zu verzichten.
+<sup>2</sup> Spätestens fünf Jahre nach abgeschlossener Ausbildung beginnt die Rückzahlungspflicht des Schuldners, wobei das Darlehen in der Regel innert weiterer fünf Jahre zurückbezahlt sein muss. \*
+
+<sup>3</sup> In Härtefällen kann die Direktion für Bildung und Kultur die Rückzahlungsfrist erstrecken oder auf eine Rückzahlung verzichten. Bis zu einer Höhe von Fr. 5’000.– entscheidet die Direktion für Bildung und Kultur selbst über den Verzicht. Bei Beträgen über Fr. 5’000.– bedarf der Entscheid der schriftlichen Zustimmung der Finanzdirektion, sofern kein Verlustschein vorliegt. \*
 
 ###### § 10 \* Anerkannte Ausbildungen
 
@@ -256,6 +258,8 @@ GS 22, 501
 | 07.07.2009 | 01.08.2009 | § 13 Abs. 1, 1., b) | geändert | GS 30, 223 |
 | 07.07.2009 | 01.08.2009 | § 13 Abs. 1, 1., d) | geändert | GS 30, 223 |
 | 07.07.2009 | 01.08.2009 | § 13 Abs. 1, 4b., a) | geändert | GS 30, 223 |
+| 24.01.2012 | 01.03.2012 | § 9 Abs. 2 | geändert | GS 31, 395 |
+| 24.01.2012 | 01.03.2012 | § 9 Abs. 3 | eingefügt | GS 31, 395 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -274,6 +278,8 @@ GS 22, 501
 | § 7 Abs. 5 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
 | § 8 Abs. 5 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
 | § 9 Abs. 1 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
+| § 9 Abs. 2 | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
+| § 9 Abs. 3 | 24.01.2012 | 01.03.2012 | eingefügt | GS 31, 395 |
 | § 10 | 24.09.2002 | 01.08.2002 | totalrevidiert | GS 27, 511 |
 | § 10 Abs. 1, b) | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
 | § 10 Abs. 3 | 12.12.2006 | 01.01.2007 | geändert | GS 28, 937 |
