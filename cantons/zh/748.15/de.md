@@ -1,30 +1,40 @@
 ---
 jurisdiction: "ZH"
 number: "748.15"
-title: "Verordnung über den Zürcher Fluglärm-Index"
+title: "Verordnung zum Zürcher Fluglärm-Index"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/133146/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/133149/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23721"
 format: "pdf"
 ---
 
-Verordnung über den Zürcher Fluglärm-Index
+Verordnung zum Zürcher Fluglärm-Index (ZFI-VO)
 
 748.15
 
 Verordnung
-über den Zürcher Fluglärm-Index
-(vom 4. November 2009)1
+zum Zürcher Fluglärm-Index (ZFI-VO)
+(vom 7. Dezember 2011)1, 2
 Der Regierungsrat,
 gestützt auf § 3 Abs. 4 des Gesetzes über den Flughafen Zürich vom
-12. Juli 19994,
+12. Juli 19995 und § 4 lit. d des Flughafenfondsgesetzes vom 20. August
+20016,
 beschliesst:
-§ 1. Der Zürcher Fluglärm-Index (ZFI) ist ein Instrument zur Zürcher
-Erfassung und Überwachung der vom Betrieb des Flughafens Zürich Fluglärm-Index
+
+A. Allgemeines
+§ 1. Diese Verordnung regelt
+Gegenstand
+a. den Zürcher Fluglärm-Index (ZFI),
+b. die Verwendung von Mitteln des Flughafenfonds für Massnahmen
+der Gemeinden im Bereich der Raumplanung und für Massnahmen zur Verbesserung der Wohnqualität.
+
+B. Zürcher Fluglärm-Index
+§ 2. Der Zürcher Fluglärm-Index (ZFI) ist ein Instrument zur Begriff
+Erfassung und Überwachung der vom Betrieb des Flughafens Zürich
 ausgehenden Belästigung der Bevölkerung durch Fluglärm.
-§ 2. 1 Der ZFI-Richtwert bezeichnet die Obergrenze der Anzahl Richtwert
-der vom Fluglärm stark gestörten Personen (§ 3 Abs. 4 Flughafengesetz4).
+§ 3. 1 Der ZFI-Richtwert bezeichnet die Obergrenze der Anzahl Richtwert
+der vom Fluglärm stark gestörten Personen.
 2 Der ZFI-Richtwert berechnet sich nach der im Anhang wiedergegebenen Formel auf der Grundlage der folgenden Eckwerte:
 a. Anzahl der Flugbewegungen im Jahr 2000,
 b. An- und Abflugrouten im Jahr 2004,
@@ -32,7 +42,18 @@ c. Verkehrszusammensetzung (Flottenmix) im Jahr 2004,
 d. Nachtflugsperrordnung gemäss vorläufigem Betriebsreglement,
 e. Wohnbevölkerung nach der eidgenössischen Volkszählung 2000.
 3 Daraus ergibt sich ein Richtwert von 47 000 Personen.
-§ 3. 1 Der ZFI-Monitoringwert gibt die Anzahl der vom Fluglärm Monitoringwert
+
+1. 4. 12 - 76
+
+1
+
+748.15
+
+Verordnung zum Zürcher Fluglärm-Index (ZFI-VO)
+
+Monitoringwert
+
+§ 4. 1 Der ZFI-Monitoringwert gibt die Anzahl der vom Fluglärm
 stark gestörten Personen wieder. Er wird jährlich neu berechnet.
 2 Der ZFI-Monitoringwert berechnet sich nach der im Anhang wiedergegebenen Formel auf der Grundlage der Anzahl der Flugbewegungen, der An- und Abflugrouten, der Verkehrszusammensetzung
 (Flottenmix), der Nachtflugsperrordnung und der Wohnbevölkerung
@@ -40,84 +61,168 @@ des jeweiligen Berichtsjahres.
 3 Zusammen mit der Angabe des ZFI-Monitoringwertes wird dargestellt, inwieweit dessen Veränderungen durch die Entwicklung der
 Bevölkerungszahl und durch die Entwicklung des Flugbetriebs verursacht worden sind (Bevölkerungs- und Flugbetriebsindex).
 
-1. 1. 10 - 67
+Expertengruppe
 
-1
+§ 5. 1 Die Volkswirtschaftsdirektion setzt als beratende Kommission die «Expertengruppe ZFI» ein.
+2 Die Expertengruppe wird durch das Amt für Verkehr geleitet. Sie
+setzt sich zusammen aus verwaltungsinternen und verwaltungsunabhängigen Fachpersonen, insbesondere aus den Bereichen Luftverkehr,
+Akustik, Lärmwirkungsforschung, Lärmschutz, Raumplanung und Statistik.
+3 Die Expertengruppe nimmt zuhanden der Volkswirtschaftsdirektion Stellung zum Entwurf des Berichts des Regierungsrates nach § 3
+Abs. 6 des Flughafengesetzes5, insbesondere zu dessen wissenschaftlichen Grundlagen.
+4 Die Volkswirtschaftsdirektion regelt das Nähere über die Aufgaben und die Organisation der Expertengruppe.
 
-748.15
-
-Verordnung über den Zürcher Fluglärm-Index
-
+C. Massnahmen zur Einhaltung des Richtwerts
 Flugbetriebliche
 Massnahmen
 
-§ 4. 1 Der Regierungsrat prüft, ob die Flughafenbetreiberin alle
-technisch und betrieblich möglichen und wirtschaftlich tragbaren Massnahmen zur vorsorglichen Begrenzung des durch den Flugbetrieb verursachten Lärms ergriffen hat. Er orientiert sich dabei an den Ursachen für die Veränderung des Flugbetriebsindex, an der langfristigen
-Wirksamkeit von Massnahmen und am Zeitbedarf für deren Umsetzung.
+§ 6. 1 Der Regierungsrat prüft, ob die Flughafenbetreiberin alle
+technisch und betrieblich möglichen und wirtschaftlich tragbaren Massnahmen zur vorsorglichen Begrenzung des durch den Flugbetrieb verursachten Lärms ergriffen hat. Er orientiert sich dabei an den Ursachen
+für die Veränderung des Flugbetriebsindex, an der langfristigen Wirksamkeit von Massnahmen und am Zeitbedarf für deren Umsetzung.
 2 Kommt der Regierungsrat zum Schluss, dass die Flughafenbetreiberin weitere Massnahmen ergreifen sollte, nimmt er Einfluss auf die
 Flughafenbetreiberin und auf die zuständigen Stellen des Bundes.
 
-Raumplanerische
-Massnahmen
-
-§ 5. 1 In Gebieten, in denen die umweltschutzrechtlichen Belastungsgrenzwerte nach Anhang 5 der Lärmschutz-Verordnung vom
-15. Dezember 19865 durch Fluglärm überschritten sind, untersucht der
-Regierungsrat im Rahmen von § 10 des Planungs- und Baugesetzes
-vom 7. September 19753 und auf der Grundlage des Bevölkerungsindex
-die Besiedlungs- und Nutzungsentwicklung. Er berücksichtigt dabei
-die Wanderungsbewegungen der Wohnbevölkerung. Stellt er Abweichungen zur angestrebten räumlichen Entwicklung fest, leitet er
-Steuerungsmassnahmen ein.
-2 Vorzugsweise in Gebieten, in denen die Immissionsgrenzwerte
-durch Fluglärm überschritten sind, sorgt das Amt für Verkehr für die
-Beratung der Gemeinden und der Eigentümerinnen und Eigentümer
-von Wohnliegenschaften mit dem Ziel, die Erneuerung der Wohnbauten und ihre Ausstattung mit einem hochwertigen Schallschutz zu fördern.
-3 In diesen Gebieten kann der Kanton wegweisende Erneuerungsprojekte finanziell unterstützen, die in vorbildlicher Weise die Wohnqualität fördern und zur Quartier- und Ortsentwicklung beitragen. Die
-Subventionen werden gestützt auf das Staatsbeitragsgesetz2 aus dem
-Flughafenfonds entrichtet.
-
-Expertengruppe
-
-§ 6. 1 Die Volkswirtschaftsdirektion setzt als beratende Kommission die «Expertengruppe ZFI» ein.
-2 Die Expertengruppe wird durch das Amt für Verkehr geleitet.
-Sie setzt sich zusammen aus verwaltungsinternen und verwaltungsunabhängigen Fachpersonen, insbesondere aus den Bereichen Luftverkehr, Akustik, Lärmwirkungsforschung, Lärmschutz, Raumplanung
-und Statistik.
-
 2
 
-Verordnung über den Zürcher Fluglärm-Index
+Verordnung zum Zürcher Fluglärm-Index (ZFI-VO)
 
 748.15
 
-3 Die Expertengruppe nimmt zuhanden der Volkswirtschaftsdirektion Stellung zum Entwurf des Berichts des Regierungsrates nach § 3
-Abs. 6 des Flughafengesetzes4, insbesondere zu dessen wissenschaftlichen Grundlagen.
-4 Die Volkswirtschaftsdirektion regelt das Nähere über die Aufgaben und die Organisation der Expertengruppe.
+§ 7. In Gebieten, in denen der Betrieb des Flughafens Zürich zu Raumeiner Lärmbelastung über dem Immissionsgrenzwert führt, untersucht planerische
+der Regierungsrat auf der Grundlage des Bevölkerungsindex die Besied- Massnahmen
+des Kantons
+lungs- und Nutzungsentwicklung. Stellt er Abweichungen zur angestrebten räumlichen Entwicklung fest, leitet er Steuerungsmassnahmen ein.
 
-§ 7. Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+D. Beiträge an Massnahmen im Bereich der Raumplanung
+§ 8. 1 Der Kanton gewährt den Gemeinden und den regionalen Beiträge
+Planungsverbänden Subventionen für ihre Massnahmen im Bereich für raumder Raumplanung, die einen direkten Zusammenhang mit dem Betrieb planerische
+Massnahmen
+des Flughafens Zürich aufweisen.
+der Gemeinden
+2 Massnahmen im Bereich der Raumplanung sind:
+und der regionalen Planungsa. Erlass und Anpassungen des regionalen oder des kommunalen verbände
+Richtplans sowie der kommunalen Nutzungsplanung,
+b. Information und Mitwirkung der Bevölkerung im Zusammenhang
+mit den Massnahmen gemäss lit. a.
+3 Der direkte Zusammenhang mit dem Betrieb des Flughafens
+Zürich ist gegeben, wenn die Massnahmen erforderlich sind wegen:
+a. der Festsetzung oder Anpassung der Gebiete mit einer Überschreitung der Lärmbelastungsgrenzwerte im Sachplan Infrastruktur der
+Luftfahrt, im kantonalen Richtplan oder im Zusammenhang mit
+dem Betriebsreglement,
+b. der Festsetzung oder Anpassung des Flughafenperimeters im Sachplan Infrastruktur der Luftfahrt,
+c. baulichen Veränderungen an den Flughafenanlagen mit erheblichen
+räumlichen Auswirkungen,
+d. der Festsetzung oder Anpassung der Hindernisbegrenzungsflächen
+im Sachplan Infrastruktur der Luftfahrt,
+e. der Festsetzung oder Anpassung des Sicherheitszonenplans.
+4 Beitragsberechtigt sind nur Massnahmen, die notwendig und
+zweckmässig sind.
+§ 9. Es werden Subventionen bis höchstens 80% der beitrags- Bemessung der
+Beiträge
+berechtigten Aufwendungen ausgerichtet.
 
-Inkrafttreten
-
-Im Namen des Regierungsrates
-Die Präsidentin:
-Der Staatsschreiber:
-Aeppli
-Husi
-
-1
-
-OS 64, 646; Begründung siehe ABl 2009, 2254.
-LS 132.2.
-3 LS 700.1.
-4 LS 748.1.
-5 SR 814.41.
-2
-
-1. 1. 10 - 67
+1. 4. 12 - 76
 
 3
 
 748.15
 
-Verordnung über den Zürcher Fluglärm-Index
+Verordnung zum Zürcher Fluglärm-Index (ZFI-VO)
+
+E. Massnahmen zur Verbesserung der Wohnqualität
+Ziel
+
+§ 10. In Gebieten, in denen der Betrieb des Flughafens Zürich zu
+einer Lärmbelastung über dem Immissionsgrenzwert führt, fördert der
+Kanton bei der Erneuerung oder beim Ersatz von bestehenden Wohnbauten die Massnahmen für einen hochwertigen Schallschutz.
+
+Schallschutz
+
+§ 11. 1 Der hochwertige Schallschutz umfasst den passiven Schallschutz der Gebäudehülle gemäss den erhöhten bzw. den verschärften
+Anforderungen nach der SIA-Norm 181 des Schweizerischen Ingenieurund Architekten-Vereins* und die Einrichtung einer Komfortlüftung
+mit Zu- und Abluft sowie Wärmerückgewinnung.
+2 Bei Objekten des Heimatschutzes können die Anforderungen an
+den Schallschutz herabgesetzt werden.
+3 Das Amt für Verkehr koordiniert die Massnahmen nach dieser
+Verordnung mit den Schallschutzprogrammen der Verkehrsträger und
+mit den Energiesparprogrammen.
+
+Beratung von
+Eigentümerinnen und Eigentümern von
+Wohnbauten
+
+§ 12. 1 Der Kanton unterstützt die Beratung von Eigentümerinnen und Eigentümern von Wohnbauten bei der Planung, Durchführung
+und Erfolgskontrolle von Bauvorhaben, die der Erreichung des Ziels
+gemäss § 10 dienen.
+2 Das Amt für Verkehr legt Art und Umfang der Beratungsdienstleistungen in Abstimmung mit der Information und Beratung in Energiefragen durch die Gemeinden gemäss § 15 des Energiegesetzes vom
+19. Juni 19834 fest.
+3 Es kann Dritte mit der Beratung beauftragen.
+
+Subventionen
+für die Erneuerung oder den
+Ersatz von
+Wohnbauten
+
+§ 13. 1 Der Kanton richtet an die Zusatzkosten von Bauvorhaben
+für den hochwertigen Schallschutz Subventionen aus.
+2 Er richtet höhere Subventionen aus, wenn
+a. das Bauvorhaben im Rahmen besonderer raumplanerischer Massnahmen, insbesondere eines Gestaltungsplans, verwirklicht wird
+und
+b. Verbesserungen für die Aussenräume und das umgebende Quartier
+erzielt werden.
+3 Er kann an die Kosten für die Erstellung eines privaten Gestaltungsplans gemäss §§ 85 f. PBG3 Subventionen ausrichten, wenn das
+Vorhaben die Bedingungen von Abs. 2 erfüllt und die zuständige
+Behörde dem Gestaltungsplan zustimmt.
+
+* Bezugsquelle: www.sia.ch. Einsehbar bei der Baudirektion, Fachstelle Lärmschutz.
+
+4
+
+Verordnung zum Zürcher Fluglärm-Index (ZFI-VO)
+
+748.15
+
+§ 14. 1 Die Subvention gemäss § 13 Abs. 1 beträgt in der Regel Bemessung der
+einen Drittel der Zusatzkosten, höchstens Fr. 10 000 pro Wohneinheit. Subventionen
+2 Bei Bauvorhaben gemäss § 13 Abs. 2 kann die Subvention auf
+zwei Drittel der Zusatzkosten, höchstens auf Fr. 20 000 pro Wohneinheit erhöht werden.
+3 In Gebieten, in denen der Betrieb des Flughafens Zürich zu einer
+Lärmbelastung über dem Alarmwert führt, können die Beiträge von
+Abs. 1 oder Abs. 2 um jeweils höchstens die Hälfte erhöht werden.
+4 Verändert ein Bauvorhaben die Anzahl der Wohneinheiten in
+einem bestehenden Gebäude, bemisst sich die Subvention nach der
+ursprünglichen Anzahl Wohneinheiten.
+5 Subventionen an private Gestaltungspläne im Sinne von § 13 Abs. 3
+betragen einen Drittel der Planungskosten, höchstens Fr. 10 000.
+
+F. Weitere Bestimmungen
+§ 15. 1 Gesuche um Subventionen und Beratungsdienstleistungen Verfahren für
+im Sinne von §§ 8–14 müssen dem Amt für Verkehr oder der von die- Staatsbeiträge
+Beratungssem bezeichneten Stelle schriftlich eingereicht werden und die für ihre und
+dienstleistungen
+Beurteilung notwendigen Angaben enthalten.
+2 Die zuständige Stelle holt beim Amt für Raumentwicklung einen
+Bericht über die Notwendigkeit und Zweckmässigkeit der raumplanerischen Massnahmen gemäss § 8 ein.
+§ 16. Die Auszahlung zugesicherter Subventionen erfolgt in den Finanzplanung
+Jahren, in denen die Mittel des Fonds zur Verfügung stehen. Der Zeitraum der Auszahlung wird, soweit dies zu diesem Zeitpunkt bereits
+möglich ist, mit der Zusicherungsverfügung bestimmt.
+
+1
+
+OS 67, 47; Begründung siehe ABl 2011, 3642.
+Inkrafttreten: 1. März 2012.
+3 LS 700.1.
+4 LS 730.1.
+5 LS 748.1.
+6 LS 748.3.
+2
+
+1. 4. 12 - 76
+
+5
+
+748.15
+
+Verordnung zum Zürcher Fluglärm-Index (ZFI-VO)
 
 Anhang
 Der ZFI-Monitoringwert berechnet sich nach folgender Formel:
@@ -152,6 +257,7 @@ i
 wobei:
 
 mit:
+
 HSD =
 
 ¦N
@@ -159,42 +265,28 @@ i
 
 wobei:
 
-)
-
-für Leq*16,i  47 dB
-%HAi = 0
-
-mit:
-
-(
-
-2
-∗
-∗
-16,i − 42 + 0.342 ⋅ Leq 16,i − 42
-
-für Leq*16,i < 47 dB
-
 § 1 § 0.1⋅(Leq + 5 ) § T15 0.1⋅Leq ·
-0.1⋅ (Leq T16 + 5 ) · ·
+0.1⋅ (Leq
++5) · ·
 ∗
 j
 T 01
+T16
 ¸¸
 ¸ + 10
+Leq16
 = 10 ⋅ lg¨ ⋅ ¨10
 + ¨¨ ¦ 10
-Leq16
 ¸
 ¸¸
 ¨ 16 ¨
-T02
 j
 =
+T02
 ¹
 ©
-©
 ¹¹
+©
 ©
 pop,i ⋅
 
@@ -214,29 +306,35 @@ i
 
 AS,max + D ⋅ PAWR LAS,max + D ⋅ dL AS ,max
 
-)
-
-für Leq8,i  37 dB
-
 %HSDi = 0
 mit:
 
-PAWR (LAS,max + D) = 1.894 ⋅ 10
+)
 
+für Leq*16,i  47 dB
+für Leq*16,i < 47 dB
+
+%HAi = 0
+mit:
+
+(
+
+2
+∗
+∗
+16,i − 42 + 0.342 ⋅ Leq 16,i − 42
+
+)
+
+für Leq8,i  37 dB
 für Leq8,i < 37 dB
-−5
 
 (
 
 )
 
+PAWR (LAS,max + D) = 1.894 ⋅ 10 − 5 ⋅ LAS,max + D + 4.008 ⋅ 10 − 4 ⋅ (LAS,max + D ) − 3.3243 ⋅ 10 − 2
 2
-
-⋅ LAS,max + D + 4.008 ⋅ 10
-
-−4
-
-⋅ (LAS,max + D ) − 3.3243 ⋅ 10 − 2
 
 Legende:
 %HAi Prozentsatz der durch Fluglärm während des Wachzustands
@@ -246,21 +344,19 @@ Personen am Hektarpunkt i (maximal 100%)
 D
 Einfügungsdämpfung für den Übergang vom Aussen- zum
 Innenpegel; für gekipptes Fenster beträgt D rund –15 dB, bei
-Komfort- und Schalldämmlüftungen rund –25 dB.
+Komfort- und Schalldämmlüftungen rund –25 dB. Bei Bauten, die mit erhöhten bzw. aufgrund von Art. 32 Abs. 2 LSV
+verschärften Anforderungen der SIA-Norm 181 des Schweizerischen Ingenieur- und Architekten-Vereins erstellt wurden,
+gelten die entsprechenden Werte.
 dL
 Integrand
+
+6
+
+Verordnung zum Zürcher Fluglärm-Index (ZFI-VO)
+
 HA
-Anzahl der durch Fluglärm während des Wachzustands am Tag
-stark belästigten Personen, Berechnung gemäss Meta-Studie
-von H. M. E. Miedema und H. Vos, publiziert 1998 (Journal of
-the Acoustical Society of America 104, S. 3432–3445.)
+
 Hi
-Häufigkeitsverteilung der Maximalpegel am Hektarpunkt i
-
-4
-
-Verordnung über den Zürcher Fluglärm-Index
-
 HSD
 
 i
@@ -282,7 +378,12 @@ ZFI
 
 748.15
 
-Anzahl der durch Fluglärm nachts stark schlafgestörten Personen, Berechnung gemäss Feldstudie des Deutschen Zentrums für Luft- und Raumfahrt, publiziert 2004 (Forschungsbericht 2004–2007/D, Band 1, Zusammenfassung)
+Anzahl der durch Fluglärm während des Wachzustands am Tag
+stark belästigten Personen, Berechnung gemäss Studie von
+H. M. E. Miedema und C. G. M. Oudshoorn, publiziert 2001
+(Environmental Health Perspectives 109, S. 409–416.)
+Häufigkeitsverteilung der Maximalpegel am Hektarpunkt i
+Anzahl der durch Fluglärm nachts stark schlafgestörten Personen, Berechnung gemäss Feldstudie des Deutschen Zentrums für Luft- und Raumfahrt, publiziert 2004 (Forschungsbericht 2004–07/D, Band 1, Zusammenfassung)
 Index für Hektarpunkt
 Index für Tagesstunde
 A-bewerteter Maximalpegel mit der Zeitkonstante Slow gemessen
@@ -307,6 +408,6 @@ Die in der Formel genannten Lärm-Mittelungspegelwerte (Leq) sowie
 Maximalpegel (LAS,max) werden nach den anerkannten Regeln der
 Akustik berechnet.
 
-1. 1. 10 - 67
+1. 4. 12 - 76
 
-5
+7
