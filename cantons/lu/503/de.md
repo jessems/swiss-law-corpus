@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "503"
 title: "Verordnung über die Benützung kantonaler Schulanlagen durch Dritte"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/53338/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/53340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10032"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 503
 Verordnung
 über die Benützung kantonaler Schulanlagen
 durch Dritte
-vom 24. November 1995 * (Stand 1. Januar 2009)
+vom 24. November 1995* (Stand 1. März 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 13 Absatz 1 des Gebührengesetzes vom 14. September 1993 1,
@@ -87,8 +87,10 @@ Bewilligung
 
 Die zuständige Schulleitung entscheidet schriftlich über die Benützung von Schulanlagen durch Dritte und legt die Gebühren fest.
 2
+
 Mit dem zustimmenden Entscheid sind der gesuchstellenden Person Weisungen und
-Bedingungen für die Benützung der kantonalen Schulanlagen in schriftlicher Form abzugeben.
+Bedingungen für die Benützung der kantonalen Schulanlagen in schriftlicher Form
+abzugeben.
 
 §5
 
@@ -146,7 +148,8 @@ Die Gebühren sind in den Anhängen zu dieser Verordnung festgelegt.
 §8
 
 Gebührenzuschläge
-Sofern mit der Benützung kantonaler Schulanlagen gewinnbringende Einnahmen erzielt werden, sind Zuschläge zur Gebühr gemäss Anhang 1 zu entrichten.
+Sofern mit der Benützung kantonaler Schulanlagen gewinnbringende Einnahmen
+erzielt werden, sind Zuschläge zur Gebühr gemäss Anhang 1 zu entrichten.
 1
 
 2
@@ -163,7 +166,8 @@ Sportvereine, kulturelle Vereine und gemeinnützige Organisationen haben für di
 2
 
 Organisationen für Jugendsport und Jugendkultur sowie von Kulturschaffenden kann
-auf Gesuch hin die Entrichtung von Gebühren erlassen werden, wenn keine Gewinne erzielt werden.
+auf Gesuch hin die Entrichtung von Gebühren erlassen werden, wenn keine Gewinne
+erzielt werden.
 
 § 10
 
@@ -174,7 +178,9 @@ Die zuständige Schulleitung erhebt die Gebühren.
 § 11
 
 Indexierung
-Die Gebührenansätze entsprechen einem Indexstand von 102,9 Punkten per Ende Oktober 2003 gemäss Landesindex der Konsumentenpreise (Stand Mai 2000 = 100 Punkte). 6
+Die Gebührenansätze entsprechen einem Indexstand von 102,9 Punkten per Ende
+Oktober 2003 gemäss Landesindex der Konsumentenpreise (Stand Mai 2000 =
+100 Punkte). 6
 1
 
 2
@@ -205,6 +211,7 @@ Rechtsmittel
 
 Entscheide der Schulleitung über die Benützung von Schulanlagen durch Dritte können
 beim Finanzdepartement nach den Vorschriften des Gesetzes über die Verwaltungsrechtspflege 8 angefochten werden. 9
+
 2
 
 Entscheide über die Gebührenfestsetzung sind gemäss den § 22 und 27 des Gebührengesetzes 10 anfechtbar.
@@ -630,3 +637,76 @@ pro Halbtag
 60.–
 
 Eingefügt durch Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 413).
+
+Nr. 503
+
+11
+Anhang 5 17
+
+Gebührentarif für die Benützung der Räume
+der PHZ Luzern
+Fr.
+
+17
+
+1.
+
+Räume
+Gruppenraum
+Seminarraum
+Hörsaal/Aula bis 100 Plätze
+Hörsaal/Aula ab 101 Plätze
+Fach- und Spezialraum
+Turnhalle (mit Garderobe/Duschen)
+Konferenz- und Sitzungszimmer
+Aufenthaltsraum
+Foyer
+
+pro zwei Stunden
+50.–
+75.–
+175.–
+200.–
+200.–
+360.–
+60.–
+120.–
+120.–
+
+2.
+
+Zusätzliche Instrumente und Geräte
+Flügel
+Sonstige Instrumente
+Instrumentenstimmung, pro Instrument pauschal
+Projektionsgeräte
+TV-/Video-/Audioanlagen
+Laptops Klassensatz
+
+pro zwei Stunden
+55.–
+35.–
+200.–
+100.–
+100.–
+735.–
+
+3.
+
+Betriebsunterstützung
+Zentrumsbetreuung und Hausdienst während Arbeitszeiten
+Zentrumsbetreuung und Hausdienst ausserhalb Arbeitszeiten
+Techniker und Informatiker während Arbeitszeiten
+Techniker und Informatiker ausserhalb Arbeitszeiten
+Fachbegleitung in den Lernlabors während Arbeitszeiten
+Fachbegleitung in den Lernlabors ausserhalb Arbeitszeiten
+
+pro Stunde
+90.–
+135.–
+150.–
+225.–
+150.–
+225.–
+
+Eingefügt durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. März 2012 (G 2012 8).
