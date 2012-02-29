@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt und die Finanzaufsicht des Kantons Graubünden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/43692/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/43695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -48,14 +48,16 @@ der Erfüllung einer verfassungsmässigen Aufgabe dienen;
 2) Seite 209
 3) GPR 2007/2008, 118
 
-1.01.2008
+01.03.2012
 
 1
 
 710.100
 
 Gesetz über den Finanzhaushalt und die Finanzaufsicht
+
 b)
+
 c)
 
 Haushaltsgleichgewicht
@@ -113,9 +115,11 @@ Grundsätze:
 a) Ausrichtung auf Wirkungen;
 b) Festlegung der zu erbringenden Leistungen in Form von Produkten
 und Produktgruppen;
-1.01.2008
+
+01.03.2012
 
 Gesetz über den Finanzhaushalt und die Finanzaufsicht
+
 c)
 
 II.
@@ -168,7 +172,7 @@ fentlicher Aufgaben.
 2
 Einnahmen sind jene Finanzvorgänge, die den Bestand an Finanzvermögen erhöhen.
 
-1.01.2008
+01.03.2012
 
 3
 
@@ -228,30 +232,28 @@ Die Nettoinvestitionen innerhalb von Spezialfinanzierungen werden zu
 Soweit es die Finanzlage erlaubt, können im Budget ausserordentliche
 Abschreibungen vorgesehen werden.
 
-1.01.2008
+01.03.2012
 
 Gesetz über den Finanzhaushalt und die Finanzaufsicht
 
 710.100
 
 Art. 13
+1
 Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel, um eine Spezialfinanzierungen
 bestimmte öffentliche Aufgabe zu erfüllen.
 2
 Vorschüsse an Spezialfinanzierungen werden verzinst und sind nur vorübergehend zulässig, sofern das Gesetz nichts anderes bestimmt.
-1
-
 Art. 14
 Bürgschaften, andere Garantien und Pfandbestellungen zugunsten Dritter Eventualverwerden als Eventualverpflichtung im Anhang zur Staatsrechnungsbot- pflichtungen
 schaft ausgewiesen.
 Art. 15
+1
 Vom jährlichen Kantonsanteil am Reingewinn der interkantonalen Lan- Landeslotteriedeslotterie werden 22 bis 27 Prozent dem Sport-Fonds zugewiesen. Über mittel
 die Verwendung der Mittel des Sport-Fonds entscheidet die Regierung.
 2
 Die verbleibenden Mittel fliessen in die Spezialfinanzierung Landeslotterie. Sie stehen zu mindestens je zwei Fünftel für die Förderung der Kultur
 sowie für den Natur- und Heimatschutz zur Verfügung. Über den Restbetrag entscheidet die Regierung.
-1
-
 Art. 16
 Die Regierung ist zuständig, im Namen des Kantons Legate und unselb- Legate und
 Stiftungen
@@ -283,13 +285,14 @@ Das Regierungsprogramm und der Finanzplan sind alle vier Jahre zu
 erstellen. Sie dienen der mittelfristigen Steuerung von Leistungen und Finanzen.
 1) Siehe Art. 62a Grossratsgesetz (IAFP), BR 170.100
 
-1.01.2008
+01.03.2012
 
 5
 
 710.100
 
 Gesetz über den Finanzhaushalt und die Finanzaufsicht
+
 Der Grosse Rat legt unter Beachtung der Haushaltsgrundsätze finanzpolitische Richtwerte für die Erstellung der jährlichen Budgets fest.
 4
 Das Regierungsprogramm und der Finanzplan sind jährlich im Sinne einer rollenden Planung zu überarbeiten. Die Ergebnisse sind dem Grossen
@@ -340,7 +343,7 @@ Subventionsgesetz vom 5. Oktober 1990 (SuG, SR 616.1)
 
 6
 
-1.01.2008
+01.03.2012
 
 Gesetz über den Finanzhaushalt und die Finanzaufsicht
 
@@ -385,13 +388,14 @@ a) für Ausgaben, deren Zweck, Umfang und Zeitpunkt nach Bundesrecht, Volksbesch
 b) für Ausgaben aufgrund eines gerichtlichen Entscheides;
 c) für unerlässliche Ausgaben des Kantons- und Verwaltungsgerichts im
 unmittelbaren Zusammenhang mit der materiellen Rechtsprechung;
-1.01.2008
+01.03.2012
 
 7
 
 710.100
 
 Gesetz über den Finanzhaushalt und die Finanzaufsicht
+
 d)
 
 für Mehrausgaben, die durch sachbezogene Mehreinnahmen oder
@@ -436,7 +440,7 @@ e) für die Fortführung oder Ablösung bestehender Mietverträge erforderlich i
 werden;
 1
 
-1.01.2008
+01.03.2012
 
 Gesetz über den Finanzhaushalt und die Finanzaufsicht
 
@@ -459,7 +463,6 @@ Gebundene Ausgaben bewilligt der Grosse Rat unabhängig von ihrem
 Umfang über das Budget. Er kann vorgängig auch Verpflichtungskredite
 beschliessen.
 Art. 27
-1
 Der Verpflichtungskredit gibt die Ermächtigung, bis zu einer bestimmten VerpflichtungsSumme für einen bestimmten Zweck finanzielle Verpflichtungen einzu- kredit
 gehen.
 2
@@ -482,10 +485,11 @@ Enthält der Verpflichtungskredit eine Preisstandklausel, erhöht oder verminder
 mit einer Preisstandklausel beschlossen, erhöht oder vermindert er sich
 nach Massgabe der Bruttokredit-Veränderung, sofern die Beiträge Dritter
 nicht indexiert sind.
+1
 
 1) Art. 16 Ziff. 4 und Art. 17 Abs. 1 Ziffer 3 KV, BR 110.100
 
-1.01.2008
+01.03.2012
 
 9
 
@@ -551,7 +555,7 @@ wirtschaftliche Aufgabenerfüllung unbedingt erforderlich sind.
 Der Kanton kann Beiträge aufgrund von Normkosten ausrichten. Die
 Normkosten sind möglichst im Voraus festzulegen.
 
-1.01.2008
+01.03.2012
 
 Gesetz über den Finanzhaushalt und die Finanzaufsicht
 
@@ -592,7 +596,6 @@ Anspruch auf eine Beitragsgewährung.
 Muss eine nicht voraussehbare Ersatzbeschaffung unverzüglich vorgenommen werden, kann die zuständige Dienststelle eine Bestellung unter
 dem Vorbehalt der Beitragszusicherung bewilligen.
 Art. 35
-1
 Bei Nichterfüllung oder mangelhafter Erfüllung der Auflagen und Be- Kürzung und
 dingungen sind die Beiträge angemessen zu kürzen oder zurückzufordern. Rückerstattung
 2
@@ -600,14 +603,16 @@ Unrechtmässig bezogene oder zweckentfremdete oder nicht benötigte
 Beiträge sind mit Zinsen zurückzuerstatten.
 3
 Die Rückforderung kann innerhalb eines Jahres seit der Feststellung geltend gemacht werden. Der Rückforderungsanspruch verjährt 20 Jahre
+1
 
-1.01.2008
+01.03.2012
 
 11
 
 710.100
 
 Gesetz über den Finanzhaushalt und die Finanzaufsicht
+
 nach Ausrichtung der Beiträge. Vorbehalten bleiben längere gesetzliche
 Verjährungsfristen.
 
@@ -632,311 +637,50 @@ Art. 37
 Die Regierung sorgt für ein zweckmässiges Beitragscontrolling. Der
 Grosse Rat ist regelmässig über die Ergebnisse zu orientieren.
 
-V.
-Aufgabe und
-Organisation
+V. 1)
 
-12
-
-Finanzaufsicht
-
-Art. 38
-1
-Oberstes Organ der Finanzaufsicht des Kantons ist die Finanzkontrolle.
-Sie unterstützt:
-a) den Grossen Rat und seine Geschäftsprüfungskommission bei der
-Ausübung der verfassungsmässigen Finanzaufsicht über die Verwaltung, das Kantons- und das Verwaltungsgericht und die selbstständigen öffentlich-rechtlichen Anstalten;
-b) die Regierung und die Departemente bei der Ausübung der Finanzaufsicht über die Verwaltung;
-c) das Kantons- und das Verwaltungsgericht bei den finanziellen Aspekten der Justizaufsicht.
-2
-Die Finanzkontrolle ist administrativ dem Departement für Finanzen und
-Gemeinden zugeordnet.
-3
-Die Finanzkontrolle ist fachlich unabhängig und selbstständig. Sie ist in
-ihrer Prüfungstätigkeit nur Verfassung und Gesetz verpflichtet. Sie legt
-jährlich ihr Prüfprogramm fest und bringt dieses der Geschäftsprüfungskommission, der Regierung und auszugsweise dem Kantons- und dem
-Verwaltungsgericht zur Kenntnis.
-4
-Die Regierung und die Geschäftsprüfungskommission schliessen mit der
-Finanzkontrolle eine Ziel- und Leistungsvereinbarung ab.
-1.01.2008
-
-Gesetz über den Finanzhaushalt und die Finanzaufsicht
-
-710.100
-
-Art. 39
-Der Finanzaufsicht durch die Finanzkontrolle unterliegen vorbehältlich Aufsichtsbereich
-abweichender Regelung in Spezialgesetzen:
-a) das Rechnungswesen des Grossen Rates;
-b) die kantonale Verwaltung;
-c) die Verwaltung des Kantons- und des Verwaltungsgerichts;
-d) die öffentlich-rechtlichen Anstalten des Kantons;
-e) Organisationen und Personen ausserhalb der kantonalen Verwaltung,
-denen der Kanton öffentliche Aufgaben überträgt;
-f) Organisationen und Personen, die erhebliche kantonale Beiträge empfangen.
-2
-Die Finanzkontrolle übt die Finanzaufsicht auch dort aus, wo nach Gesetz oder Statuten eine eigene Revisionsstelle oder Kontrollstelle eingerichtet ist. Sie koordiniert ihre Tätigkeit mit anderen Organen, die Prüfungsaufgaben wahrnehmen.
-3
-Die Aufsichtstätigkeit gemäss Absatz 1 Litera d und e beschränkt sich
-grundsätzlich auf den Geschäftsbericht, die Jahresrechnung und den Revisionsbericht. Weitergehende Prüfungen kann die Finanzkontrolle nur im
-Auftrag der Geschäftsprüfungskommission oder der Regierung durchführen.
-4
-Die Aufsichtstätigkeit gemäss Absatz 1 Litera f erfolgt in Koordination
-mit dem für die Überwachung zuständigen Departement.
-1
-
-Art. 40
-1
-Die Regierung wählt die Leiterin oder den Leiter der Finanzkontrolle auf Wahl der Leitung
-Antrag eines paritätisch zusammengesetzten Gremiums, bestehend aus
-Vertretern der Regierung und der Geschäftsprüfungskommission.
-2
-Die Leiterin oder der Leiter kann bei schwerwiegender Amtspflichtverletzung oder fachlichem Ungenügen wiederum auf Antrag des paritätisch
-zusammengesetzten Gremiums von der Regierung abberufen werden.
-Art. 41
-1
-Das Personalrecht des Kantons findet Anwendung, ausser wenn dieses Personal
-Gesetz etwas anderes regelt oder wenn der Grosse Rat im Rahmen der
-Genehmigung des Budgets eine abweichende Regelung trifft.
-2
-Die Leiterin oder der Leiter der Finanzkontrolle ist im Rahmen des genehmigten Budgets für alle Personalgeschäfte der Finanzkontrolle zuständig, insbesondere auch für Einstellungen, Beförderungen und Entlassungen.
-
-1.01.2008
-
-13
-
-710.100
-
-Zusammenarbeit
-mit Dritten
-
-Haushaltsführung
-und Budget
-
-Externe
-Revisionsstelle
-
-Geschäftsverkehr
-
-Unterstützung
-und Information
-der Geschäftsprüfungskommission
-
-14
-
-Gesetz über den Finanzhaushalt und die Finanzaufsicht
-
-Art. 42
-1
-Die Finanzkontrolle kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder mit ihrem ordentlichen Personal nicht gewährleistet werden kann.
-2
-Sie kann zur Lösung ihrer Aufgaben mit privaten oder öffentlichen Institutionen zusammenarbeiten.
-Art. 43
-Die Finanzkontrolle ist bezüglich Ausgabenkompetenzen und Kreditüberschreitungskompetenzen einem Departement gleichgestellt.
-2
-Die Finanzkontrolle erstellt ihr Budget, das die Regierung unverändert in
-ihren Entwurf zum Budget übernimmt. Sie unterbreitet der Geschäftsprüfungskommission direkt Gesuche um Kreditüberschreitungen und Nachtragskredite.
-1
-
-Art. 44
-Die Geschäftsprüfungskommission beauftragt eine externe Revisionsstelle
-mit der periodischen Beurteilung der Qualität und Leistung sowie der Prüfung der Rechnung der Finanzkontrolle.
-Art. 45
-1
-Die Finanzkontrolle verkehrt direkt mit jenen Stellen, die ihrer Aufsicht
-unterstehen.
-2
-Sie verkehrt direkt mit der Geschäftsprüfungskommission, der Regierung und dem Kantons- und dem Verwaltungsgericht. Diese laden die Leiterin oder den Leiter der Finanzkontrolle periodisch zu einer Aussprache
-ein.
-Art. 46
-1
-Die Finanzkontrolle unterstützt die Aufsichtstätigkeit der Geschäftsprüfungskommission im Rahmen ihrer Möglichkeiten und nach Massgabe
-des dieser Kommission übertragenen Auftrages.
-2
-Sie erteilt der Geschäftsprüfungskommission jede Auskunft, die für die
-Ausübung der Oberaufsicht dienlich ist. Sie stellt ihr auf Verlangen alle
-Beschlüsse der Regierung, der Departemente und des Kantons- und des
-Verwaltungsgerichts, welche die Überwachung der Budgetkredite und den
-Finanzhaushalt betreffen, zur Verfügung. Ferner unterbreitet sie der Geschäftsprüfungskommission alle Prüfungsberichte und die dazugehörige
-Korrespondenz, und leitet ihr die Entscheide über die Erledigung von Beanstandungen und Anträgen zu.
-3
-Sie legt der Geschäftsprüfungskommission jeweils ein Verzeichnis über
-sämtliche erstellte Prüfungsberichte und die dazugehörende Korrespon-
-
-1.01.2008
-
-Gesetz über den Finanzhaushalt und die Finanzaufsicht
-
-710.100
-
-denz vor. Über länger dauernde Revisionen ist die Geschäftsprüfungskommission durch Zwischenberichte zu orientieren.
-Art. 47
-Die Finanzaufsicht der Finanzkontrolle umfasst die Prüfung der Ord- Inhalt der
-nungsmässigkeit, der Rechtmässigkeit, der Wirtschaftlichkeit, der Zweck- Finanzaufsicht
-mässigkeit, der Sparsamkeit und der Wirksamkeit der Haushaltsführung.
-Art. 48
-Die Finanzkontrolle übt ihre Tätigkeit nach den Bestimmungen dieses Ge- Prüfungsgrundsätze
-setzes und nach anerkannten Grundsätzen aus.
-Art. 49
-Die Finanzkontrolle ist zuständig für die Prüfung des gesamten Finanz- Allgemeine
-Aufgaben
-haushaltes insbesondere für:
-a) die Prüfung der Staatsrechnung, der separaten Rechnungen der
-Dienststellen, der Anstalten und Betriebe des Kantons;
-b) die Prüfung der internen Kontrollsysteme;
-c) die Vornahme von Systemprüfungen, Projektprüfungen und Prüfungen der Wirkungsrechnungen;
-d) Prüfungen im Auftrage des Bundes;
-e) Prüfungen als Revisionsstelle bei Organisationen, soweit ein öffentliches Interesse besteht.
-2
-Die Finanzkontrolle wird bei der Erarbeitung von Vorschriften über den
-Zahlungsdienst, die Haushaltsführung und bei der Entwicklung und Abnahme von Systemen des Rechnungswesens beigezogen.
-3
-Die Finanzkontrolle hat keine Vollzugsaufgaben.
-1
-
-Art. 50
-1
-Parlamentarische Untersuchungskommissionen, die Geschäftsprüfungs- Besondere
-und
-kommission, die Regierung, die Departemente sowie das Kantons- und Aufträge
-Beratung
-das Verwaltungsgericht können der Finanzkontrolle besondere Prüfungsaufträge erteilen und sie als beratendes Organ in Fragen der Finanzaufsicht beiziehen.
-2
-Die Berichterstattung in diesen Fällen erfolgt nur an das auftraggebende
-Organ, welches nach allgemeinen Grundsätzen über die Information weiterer Stellen entscheidet.
-3
-Die Finanzkontrolle kann Aufträge ablehnen, wenn die Abwicklung des
-ordentlichen Prüfprogramms gefährdet wird. Aufträge von parlamentarischen Untersuchungskommissionen können nicht abgelehnt werden.
-
-1.01.2008
-
-15
-
-710.100
-
-Berichterstattung
-und Anträge
-
-Beanstandungen
-
-Erledigung und
-Entscheid
-
-16
-
-Gesetz über den Finanzhaushalt und die Finanzaufsicht
-
-Art. 51
-1
-Die Finanzkontrolle gibt ihre Feststellungen in mündlicher oder schriftlicher Form bekannt. Über die Ergebnisse von Dienststellen-Revisionen
-und übrigen wichtigen Prüfungen sowie bei Beanstandungen von erheblicher Bedeutung erstattet sie in jedem Fall schriftlichen Bericht.
-2
-Der Bericht, der mit Anträgen verbunden werden kann, geht an die zuständige kantonale Dienststelle, das zuständige Departement, die Standeskanzlei, das Kantons- oder Verwaltungsgericht und an das Departement
-für Finanzen und Gemeinden. Bei Revisionsstellenmandaten richtet sich
-der Bericht an das zuständige Organ.
-Art. 52
-Geschäftsvorfälle, welche den Grundsätzen von Artikel 47 widersprechen, wie auch Unstimmigkeiten und Unzulänglichkeiten der Rechnungsführung, müssen von der Finanzkontrolle beanstandet werden.
-2
-Nimmt die Finanzkontrolle bei der Ausübung ihrer Aufsichtstätigkeit
-Mängel der Organisation, der Arbeitsweise oder des Arbeitseinsatzes
-wahr, welche nicht direkt das Finanz- und Rechnungswesen betreffen, so
-gibt sie dem vorgesetzten Departement, der Standeskanzlei, dem Kantonsoder dem Verwaltungsgericht sowie dem Departement für Finanzen und
-Gemeinden davon schriftlich Kenntnis. Sie kann Verbesserungsmassnahmen empfehlen.
-1
-
-Art. 53
-1
-Die Finanzkontrolle setzt der Dienststelle in der Regel eine Frist, innert
-welcher die Beanstandung zu erledigen oder einem Antrag Folge zu geben
-ist. Die Dienststelle orientiert die Finanzkontrolle innert der festgesetzten
-Frist über die Erledigung der Anstände oder Anträge.
-2
-Lässt sich eine Beanstandung oder ein Antrag nicht innert der festgesetzten Frist erledigen, oder sind die Beanstandungen und Anträge bestritten,
-so unterbreitet die Finanzkontrolle die Angelegenheit zum endgültigen
-Entscheid:
-a) der Regierung in Fällen, die nicht die Gerichte betreffen;
-b) der zuständigen Aufsichtskommission zuhanden des Grossen Rates in
-Fällen, die das Kantons- oder das Verwaltungsgericht betreffen;
-c) dem Kantonsgericht in Fällen, die ein seiner Aufsicht unterstelltes
-Gericht betreffen.
-3
-Bis zur endgültigen Erledigung einer Beanstandung oder eines Antrages
-der Finanzkontrolle dürfen weder Zahlungen geleistet noch Verpflichtungen eingegangen werden, welche Gegenstand des Verfahrens bilden.
-
-1.01.2008
-
-Gesetz über den Finanzhaushalt und die Finanzaufsicht
-
-710.100
-
-Art. 54
-Die Finanzkontrolle erstattet der Geschäftsprüfungskommission und der Tätigkeitsbericht
-Regierung jährlich einen Tätigkeitsbericht, in dem sie über den Umfang
-und die Schwerpunkte ihrer Prüftätigkeit sowie über wichtige Feststellungen und Beurteilungen informiert.
-2
-Der Bericht kann ganz oder teilweise dem Grossen Rat unterbreitet werden, wobei das Amtsgeheimnis und die Persönlichkeitsrechte zu wahren
-sind. Mindestens einmal pro Legislatur ist Bericht zu erstatten.
-1
-
-Art. 55
-1
-Ergeben sich Hinweise auf eine strafbare Handlung, meldet die Finanz- Strafbare
-kontrolle dies dem zuständigen Departement, der Standeskanzlei, dem Handlungen
-Kantons- oder Verwaltungsgericht. Die informierten Instanzen sorgen unverzüglich für die gebotenen Massnahmen.
-2
-Über die Einreichung einer Strafanzeige wird die Regierung und die Geschäftsprüfungskommission informiert.
-3
-Werden keine ausreichenden Massnahmen ergriffen, informiert die Finanzkontrolle die Regierung sowie die Geschäftsprüfungskommission
-über die von ihr entdeckten Hinweise.
-Art. 56
-1
-Beschlüsse und Verfügungen der Regierung, des Kantons- und des Ver- Dokumentation
-waltungsgerichts, der Departemente und der Dienststellen, die den Fi- und Datenzugriff
-nanzhaushalt des Kantons betreffen, sind der Finanzkontrolle unaufgefordert verfügbar zu halten.
-2
-Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Departemente und Dienststellen sowie des Kantonsund Verwaltungsgerichts abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht
-auch auf besonders schützenswerte Personendaten. Die Finanzkontrolle
-darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die verschiedenen Datensammlungen und die damit verfolgten
-Zwecke müssen dokumentiert werden.
-3
-Beim Kantons- und beim Verwaltungsgericht beschränkt sich der Zugriff
-auf Dokumente und Daten auf Beschlüsse und Verfügungen im Bereich
-der Justizaufsicht.
-Art. 57
-1
-Wer der Aufsicht durch die Finanzkontrolle untersteht, unterstützt sie bei Mitwirkung und
-der Durchführung ihrer Aufgaben. Insbesondere legt er auf Verlangen die Anzeigepflicht
-notwendigen Unterlagen vor und erteilt die erforderlichen Auskünfte.
-1.01.2008
-
-17
-
-710.100
-
-Gesetz über den Finanzhaushalt und die Finanzaufsicht
-Mängel von grundsätzlicher und wesentlicher finanzieller Bedeutung
-sind unverzüglich der Finanzkontrolle zu melden.
-2
-
-VI.
 Aufhebung von
 Erlassen
 
 Änderung von
 Erlassen
 
+Art.
+
+38 – 57 2)
+
+VI.
+
 Schlussbestimmungen
 
 Art. 58
-Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzhaushalt vom 18. Juni 2004 1) aufgehoben.
+Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über den Finanzhaushalt vom 18. Juni 2004 3) aufgehoben.
 Art. 59
-Das Gesetz über den Grossen Rat vom 8. Dezember 2005 2 ) wird wie folgt
+Das Gesetz über den Grossen Rat vom 8. Dezember 2005 4 ) wird wie folgt
 geändert:
+
+1) Aufgehoben gemäss Art. 22 des Gesetzes über die Finanzaufsicht, BR 710.200;
+
+am 1. März 2012 in Kraft getreten.
+2) Aufgehoben gemäss Art. 22 des Gesetzes über die Finanzaufsicht, BR 710.200;
+
+am 1. März 2012 in Kraft getreten.
+3) KA 2004, 3333
+4) BR 170.100
+
+12
+
+01.03.2012
+
+Gesetz über den Finanzhaushalt und die Finanzaufsicht
+
+710.100
+
 Art. 24
 Aufgehoben
 Art. 60
-Die wirkungsorientierte Verwaltungsführung wird in Etappen innerhalb
+1
+Die wirkungsorientierte Verwaltungsführung wird in Etappen innerhalb Übergangsrecht
 von längstens fünf Jahren nach Inkrafttreten dieser Revision eingeführt.
 Die Departemente bestimmen, welche ihrer Dienststellen in welcher
 Etappe umstellen.
@@ -946,30 +690,21 @@ hingegen Revisionen, die unabhängig von der wirkungsorientierten Verwaltungsfü
 3
 Das Kantons- und das Verwaltungsgericht führen die wirkungsorientierte
 Verwaltungsführung nach GRiforma Grundsätzen innert fünf Jahren seit
-Inkrafttreten dieser Teilrevision ein 3).
-
-Übergangsrecht
-
-1
-
-Referendum und
-Inkrafttreten
-
+Inkrafttreten dieser Teilrevision ein 1).
 Art. 61
 1
+Referendum und
 Dieses Gesetz untersteht dem fakultativen Referendum.
+Inkrafttreten
 2
-Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 4) dieses Gesetzes.
+Die Regierung bestimmt den Zeitpunkt des Inkrafttretens 2) dieses Gesetzes.
 
-1) KA 2004, 3333
-2) BR 170.100
-3) Mit Regierungsbeschluss vom 16.04.2007 ist die GRiforma-Teilrevision auf den
+1) Mit Regierungsbeschluss vom 16.04.2007 ist die GRiforma-Teilrevision auf den
 
 1. Mai 2007 in Kraft gesetzt worden.
-4) Mit RB vom 22. Januar 2008 rückwirkend auf den 1. Januar 2008 in Kraft
+2) Mit RB vom 22. Januar 2008 rückwirkend auf den 1. Januar 2008 in Kraft
 
 gesetzt.
+01.03.2012
 
-18
-
-1.01.2008
+13
