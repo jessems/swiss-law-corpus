@@ -1,81 +1,185 @@
 ---
 jurisdiction: "BE"
 number: "213.231.1"
-title: "Verordnung über die Kantonale Jugendkommission"
+title: "Verordnung über die Kommission zum Schutz und zur Förderung von Kindern und Jugendlichen"
 lang: "de"
-version: "1994-11-01"
-source: "https://www.lexfind.ch/tolv/121718/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/121722/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21991"
 format: "pdf"
 ---
 
 213.231.1
-24. August 1994
+16. November 2011
 
 Verordnung
-über die Kantonale Jugendkommission (JKV)
+über die Kommission zum Schutz und zur Förderung von Kindern und
+Jugendlichen (KKJV)
 Der Regierungsrat des Kantons Bern,
-in Ausführung von Artikel 2 Absatz 6 und Artikel 6 des Gesetzes vom 19. Januar 1994 über Jugendhilfe
-und Koordination durch die Kantonale Jugendkommission (JKG) [BSG 213.23] ,
+gestützt auf Artikel 37 Absatz 2 des Gesetzes vom 20. Juni 1995 über die Organisation des
+Regierungsrates und der Verwaltung (Organisationsgesetz, OrG [BSG 152.01]),
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
 beschliesst:
+1. Zweck und Aufgaben der Kommission
 Art. 1
-Präsidium, Vertretung
-1 Die Kommission wird von der Vorsteherin oder dem Vorsteher des Kantonalen Jugendamtes präsidiert.
-2 Die Kommission wählt aus ihrer Mitte eine Vizepräsidentin oder einen Vizepräsidenten.
-3 Die Präsidentin oder der Präsident und die Sekretärin oder der Sekretär vertreten die Kommission nach
+Zweck
+1 Die Kommission zum Schutz und zur Förderung von Kindern und Jugendlichen (KKJ) ist ein beratendes
 
-aussen.
+Organ des Regierungsrates in allen Fragen der Kinder- und Jugendpolitik im Sinne des Schutzes, der
+Förderung und des Mitwirkens von Kindern und Jugendlichen.
+2 Sie fördert die Professionalisierung und Vernetzung durch den interdirektionalen und interdisziplinären
+
+Fachaustausch.
 Art. 2
-Geschäftsleitender Ausschuss
-1 Die Kommission bildet einen geschäftsleitenden Ausschuss von fünf Mitgliedern unter dem Vorsitz ihrer
+Aufgaben
+Die Kommission
+a
 
-Präsidentin oder ihres Präsidenten.
-2 Der Ausschuss ist insbesondere zu Stellungnahmen im Sinne von Artikel 4 Buchstabe b JKG [BSG
+berät den Regierungsrat und die Kantonsverwaltung in Fragen des Schutzes, der Förderung und
+der Mitwirkung von Kindern und Jugendlichen,
 
-213.23] befugt, sofern zeitliche Dringlichkeit besteht.
-3 Die weiteren Befugnisse regelt die Kommission.
+b
 
+unterstützt das Kantonale Jugendamt bei seinen Koordinationsaufgaben im Sinne von Artikel 317
+Schweizerisches Zivilgesetzbuch (ZGB [SR 210]) ,
+
+c
+
+nimmt Stellung zu Erlassen, Konzepten und parlamentarischen Vorstössen im Bereich der
+Kinder- und Jugendpolitik,
+
+d
+
+äussert sich zu anderen Geschäften, die ihr von den Direktionen und der Staatskanzlei
+unterbreitet werden,
+
+e
+
+führt den Austausch mit der Familienkonferenz bezüglich Massnahmen zur Familienförderung,
+
+f
+
+kann den Direktionen Anträge stellen auf Prüfung, Durchführung und Koordination von
+Massnahmen in der Kinder- und Jugendpolitik sowie der Aus- und Weiterbildung von
+Fachpersonen,
+
+g
+
+nimmt Stellung zu den Vergabekriterien für Förderungsbeiträge und Beiträge aus den Fonds des
+Kantonalen Jugendamtes und erhält Kenntnis von den gewährten Beiträgen.
+
+2. Zusammensetzung und Organisation
 Art. 3
-Subkommissionen, Fachleute
-1 Die Kommission kann Subkommissionen bilden und deren Befugnisse regeln, wobei auch
+Zusammensetzung
+1 Die KKJ besteht aus höchstens 21 Mitgliedern.
+2 Der Regierungsrat ernennt die Mitglieder auf Antrag der Justiz-, Gemeinde- und Kirchendirektion für
 
-Nichtmitglieder beigezogen werden können.
-2 Die Kommission kann weitere Fachleute beiziehen und Gutachten einholen.
+eine Amtsdauer von vier Jahren.
+3 Die KKJ setzt sich zusammen aus Vertreterinnen und Vertretern
 
+a
+
+der Jugendorganisationen,
+
+b
+
+von Organisationen und Institutionen des Kindes- und Jugendschutzes,
+
+c
+
+von Organisationen und Institutionen der Kinder- und Jugendförderung,
+
+d
+
+der Gerichtsbehörden,
+
+e
+
+der Gesundheitsförderung,
+
+f
+
+der Erziehungsdirektion, der Gesundheits- und Fürsorgedirektion, der Justiz-, Gemeinde- und
+Kirchendirektion und der Polizei- und Militärdirektion.
+
+4 Bei der Wahl sollen Fachkenntnisse sowie eine angemessene Vertretung der Regionen, Sprachgebiete
+
+und der Geschlechter berücksichtigt werden.
 Art. 4
-Konferenzen
-1 Die Kommission kann Träger der Kinder-, Jugend- und Familienhilfe zu Konferenzen einladen.
-2 Die Kommission fördert Konferenzen der Träger der Kinder-, Jugend- und Familienhilfe in Gemeinden
+Organisation
+1 Der Regierungsrat wählt eine verwaltungsunabhängige Präsidentin oder einen
 
-und Regionen.
+verwaltungsunabhängigen Präsidenten der Kommission. Im Übrigen konstituiert sich die KKJ selbst.
+2 Das Kantonale Jugendamt führt das Sekretariat und bereitet die Geschäfte der KKJ vor. Von jeder
+
+Sitzung ist ein Ergebnisprotokoll zu erstellen.
 Art. 5
-Sekretariat
-1 Das Kommissionssekretariat wird durch die Kantonale Jugendsekretärin oder den Kantonalen
+Sitzungen
+1 Die Präsidentin oder der Präsident beruft die KKJ zu Sitzungen ein, so oft es die Geschäfte erfordern, in
 
-Jugendsekretär, eine Adjunktin oder ein Adjunkt des Jugendamtes, geleitet.
-2 Die Sekretärin oder der Sekretär nimmt mit beratender Stimme an den Sitzungen der Kommission und
+der Regel viermal pro Jahr.
+2 Dringende Geschäfte und Geschäfte von geringer Bedeutung können auf dem Zirkulationsweg erledigt
 
-des geschäftsleitenden Ausschusses teil.
+werden.
+3 Die Direktionen und die Staatskanzlei können jederzeit die Durchführung einer Kommissionssitzung
+
+verlangen.
 Art. 6
-Protokoll
-Über die Verhandlungen der Kommission und des geschäftsleitenden Ausschusses wird ein Protokoll
-geführt.
+Ausschüsse
+Die KKJ kann Ausschüsse bilden und ihnen bestimmte Aufgaben zuteilen. Die Ausschüsse konstituieren
+sich selbst.
 Art. 7
-
-Entschädigung
-Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung über die Taggelder und
-Reiseentschädigungen der Mitglieder staatlicher Kommissionen.
+Beizug von Fachpersonen
+Die KKJ kann weitere Fachpersonen zu den Kommissionssitzungen sowie zur Mitarbeit in den
+Ausschüssen beiziehen.
 Art. 8
-Aufhebung eines Erlasses
-Die Verordnung vom 31. März 1987 über die Kantonale Jugendkommission wird aufgehoben.
+Beschlüsse
+1 In den Kommissionssitzungen hat jedes Kommissionsmitglied eine Stimme; bei Stimmengleichheit fällt
+
+die Präsidentin oder der Präsident den Stichentscheid. Beigezogene Fachpersonen nehmen an den
+Sitzungen mit beratender Stimme teil.
+2 Die KKJ ist beschlussfähig, wenn die Mehrheit der stimmberechtigten Mitglieder anwesend ist.
+3 Für Zirkulationsbeschlüsse ist das absolute Mehr aller stimmberechtigten Mitglieder erforderlich.
+
 Art. 9
+Zeichnungsberechtigung
+Für die KKJ zeichnet die Präsidentin oder der Präsident, im Vertretungsfalle die Vizepräsidentin oder der
+Vizepräsident.
+Art. 10
+Entschädigung
+1 Die Entschädigung der Kommissionsmitglieder richtet sich nach der Verordnung vom 2. Juli 1980 über
+
+die Taggelder und Reiseentschädigungen der Mitglieder staatlicher Kommissionen [BSG 152.256].
+2 Die Justiz-, Gemeinde- und Kirchendirektion setzt die Entschädigungen für beigezogene Fachpersonen
+
+von Fall zu Fall fest.
+Art. 11
+Berner Jura
+1 Um den besonderen Bedürfnissen des Berner Juras Rechnung zu tragen, setzt der Regierungsrat auf
+
+Antrag des Bernjurassischen Rats eine selbständige regionale Kommission ein.
+2 Er wählt die Mitglieder auf Antrag des Bernjurassischen Rats für eine Amtsdauer von vier Jahren.
+3 Das Sekretariat der regionalen Kommission wird durch den Bernjurassischen Rat sichergestellt. Die
+
+übrigen Bestimmungen dieser Verordnung gelten sinngemäss auch für die regionale Kommission.
+3. Schlussbestimmungen
+Art. 12
+Änderung eines Erlasses
+Die Verordnung vom 18. Oktober 1995 über die Organisation und die Aufgaben der Justiz-, Gemeindeund Kirchendirektion (Organisationsverordnung JGK, OrV JGK [BSG 152.221.131]) wird wie folgt geändert:
+Art. 13
+Aufhebung von Erlassen
+Folgende Erlasse werden aufgehoben:
+1. Verordnung vom 24. August 1994 über die Kantonale Jugendkommission (JKV) (BSG
+213.231.1),
+2. Verordnung vom 24. Mai 2006 über die Kantonale Kindesschutzkommission (KSKV) (BSG
+213.232.1).
+Art. 14
 Inkrafttreten
-Diese Verordnung tritt am 1. November 1994 in Kraft.
-Bern, 24. August 1994
+Diese Verordnung tritt am 1. März 2012 in Kraft.
+Bern, 16. November 2011
 Im Namen des Regierungsrates
-Der Präsident: Annoni
+Der Präsident: Pulver
 Der Staatsschreiber: Nuspliger
 Anhang
-Änderungen
-24. 8. 1994 V BAG 94-86, in Kraft am 1. 11. 1994
+16.11.2011 V
+BAG 12–2, in Kraft am 1. 3. 2012

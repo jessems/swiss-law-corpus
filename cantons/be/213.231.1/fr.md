@@ -1,77 +1,192 @@
 ---
 jurisdiction: "BE"
 number: "213.231.1"
-title: "Verordnung über die Kantonale Jugendkommission"
+title: "Verordnung über die Kommission zum Schutz und zur Förderung von Kindern und Jugendlichen"
 lang: "fr"
-version: "1994-11-01"
-source: "https://www.lexfind.ch/tolv/121718/fr"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/121722/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21991"
 format: "pdf"
 ---
 
 213.231.1
-24 août 1994
+16 novembre 2011
 
 Ordonnance
-sur la Commission cantonale de la jeunesse (OCCJ)
+sur la Commission pour l'enfance et la jeunesse (OCEJ)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 2, 6 e alinéa et l'article 6 de la loi du 19 janvier 1994 sur la loi sur l'aide à la jeunesse et sa
-coordination par la Commission cantonale de la jeunesse [RSB 213.23] (LAJC),
+vu l'article 37, alinéa 2 de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration
+(loi d'organisation, LOCA) [RSB 152.01],
 sur proposition de la Direction de la justice, des affaires communales et des affaires ecclésiastiques,
 arrête:
-Article premier
-Présidence, représentation
-1 La Commission est présidée par le ou la chef de l'Office des mineurs du canton de Berne.
-2 La Commission désigne parmi ses membres un vice-président ou une vice-présidente.
-3 Le président ou la présidente, ainsi que le ou la secrétaire représentent la Commission dans ses
+1. But et tâches de la commission
+Art. 1
+But
+1 La Commission pour l'enfance et la jeunesse (CEJ) est un organe consultatif du Conseil-exécutif chargé
 
-contacts avec les tiers.
+de toutes les questions ayant trait à la politique de l'enfance et de la jeunesse et visant la protection,
+l'encouragement et la participation des enfants et des jeunes.
+2 Elle encourage la professionnalisation et la mise en réseau par des échanges interdirectionnels et
+
+interdisciplinaires.
 Art. 2
-Comité directeur
-1 La Commission désigne un comité directeur de cinq membres que dirige son président ou sa présidente.
-2 En cas d'urgence, le comité est en particulier habilité à prendre position au sens de l'article 4, lettre b
+Tâches
+La Commission
+a
 
-LAJC [RSB 213.23] .
-3 La Commission détermine les autres compétences du comité.
+conseille le Conseil-exécutif et l'administration cantonale sur les questions de protection,
+d'encouragement et de participation des enfants et des jeunes;
 
+b
+
+soutient l'Office cantonal des mineurs dans ses tâches de coordination au sens de l'article 317 du
+Code civil suisse (CCS) [RS 210];
+
+c
+
+prend position au sujet des actes législatifs, des stratégies et des interventions parlementaires
+traitant de la politique de l'enfance et de la jeunesse;
+
+d
+
+se prononce sur d'autres dossiers que lui soumettent les Directions et la Chancellerie d'Etat;
+
+e
+
+procède à des échanges avec la Conférence de la famille au sujet des mesures de soutien aux
+familles;
+
+f
+
+peut demander aux Directions d'étudier, de mettre en oeuvre et de coordonner des mesures de
+politique de l'enfance et de la jeunesse ainsi que de formation et de perfectionnement de
+spécialistes;
+
+g
+
+prend position au sujet des critères d'octroi des subventions destinées à l'encouragement de
+projets et des contributions des fonds de l'Office cantonal des mineurs, et est informée des
+contributions versées.
+
+2. Composition et organisation
 Art. 3
-Sous-commissions, experts et expertes
-1 La Commission peut constituer des sous-commissions, qui peuvent inclure des personnes non membres
+Composition
+1 La CEJ se compose de 21 membres au maximum.
+2 Le Conseil-exécutif nomme les membres sur proposition de la Direction de la justice, des affaires
 
-de la Commission. Elle définit les compétences de ces sous-commissions.
-2 La Commission peut faire appel à d'autres experts ou expertes et commander des expertises.
+communales et des affaires ecclésiastiques pour une période de quatre ans.
+3 La CEJ se compose de représentants et de représentantes
 
+a
+
+d'organisations de jeunesse,
+
+b
+
+d'organisations et d'institutions actives dans le domaine de la protection des enfants et des
+jeunes,
+
+c
+
+d'organisations et d'institutions actives dans le domaine de l'encouragement de l'enfance et de la
+jeunesse,
+
+d
+
+des autorités judiciaires,
+
+e
+
+du domaine de la promotion de la santé,
+
+f
+
+de la Direction de l'instruction publique, de la Direction de la santé publique et de la prévoyance
+sociale, de la Direction de la justice, des affaires communales et des affaires ecclésiastiques et
+de la Direction de la police et des affaires militaires.
+
+4 Lors du choix des membres, il convient de tenir compte de leurs connaissances de spécialistes et de
+
+veiller à ce que les régions, les langues et les sexes soient équitablement représentés.
 Art. 4
-Conférences
-1 La Commission peut inviter les responsables de l'aide à l'enfance, à la jeunesse et à la famille à des
+Organisation
+1 Le Conseil-exécutif nomme à la présidence de la CEJ une personne indépendante de l'administration.
 
-conférences.
-2 La Commission soutient les conférences organisées par les responsables de l'aide à l'enfance, à la
+Au surplus, la CEJ se constitue elle-même.
+2 L'Office cantonal des mineurs assure le secrétariat et prépare les affaires de la CEJ. Un procès-verbal
 
-jeunesse et à la famille dans les communes et les régions.
+des résultats est rédigé pour chaque séance.
 Art. 5
-Secrétariat
-1 Le secrétariat de la Commission est dirigé par le ou la secrétaire de la Commission cantonale de la
+Séances
+1 Le président ou la présidente convoque la CEJ aussi souvent que les affaires l'exigent, en règle
 
-jeunesse qui est adjoint ou adjointe auprès de l'Office des mineurs.
-2 Le ou la secrétaire participe avec voix consultative aux séances de la Commission et à celles du comité
+générale quatre fois par an.
+2 Les affaires urgentes et celles qui ne revêtent pas d'importance majeure peuvent être réglées par voie
 
-directeur.
+de circulation.
+3 Les Directions et la Chancellerie d'Etat peuvent en tout temps demander que la commission se
+
+réunisse.
 Art. 6
-Procès-verbal
-Il est dressé un procès-verbal des discussions de la Commission et de celles du comité directeur.
+Comités
+La CEJ peut instituer des comités et leur attribuer des tâches déterminées. Les comités se constituent
+eux-mêmes.
 Art. 7
+Experts
+La CEJ peut faire appel à des experts ou des expertes pour participer à ses séances et collaborer au sein
+des comités.
+Art. 8
+Décisions
+1 Les membres de la CEJ disposent chacun d'une voix; en cas d'égalité des suffrages, le président ou la
+
+présidente a voix prépondérante. Les experts et expertes consultés participent aux séances avec voix
+consultative.
+2 Le quorum est atteint lorsque la majorité des membres ayant le droit de vote sont réunis.
+3 Les décisions prises par voie de circulation exigent la majorité absolue des voix des membres ayant le
+
+droit de vote.
+Art. 9
+Signature
+Le président ou la présidente, ou le vice-président ou la vice-présidente en cas de suppléance, signe au
+nom de la CEJ.
+Art. 10
 
 Indemnités
-L'indemnisation des membres de la Commission est régie par l'ordonnance concernant les indemnités
-journalières et de déplacement des membres de commissions cantonales.
-Art. 8
-Abrogation d'un texte législatif
-L'ordonnance du 31 mars 1987 sur la Commission cantonale de la jeunesse est abrogée.
-Art. 9
+1 L'indemnisation des membres de la CEJ est régie par l'ordonnance du 2 juillet 1980 concernant les
+
+indemnités journalières et de déplacement des membres des commissions cantonales [RSB 152.256].
+2 La Direction de la justice, des affaires communales et des affaires ecclésiastiques fixe au cas par cas
+
+les indemnités versées aux experts et aux expertes consultés.
+Art. 11
+Jura bernois
+1 Afin de tenir compte des besoins particuliers du Jura bernois, le Conseil-exécutif, sur proposition du
+
+Conseil du Jura bernois, institue une commission régionale indépendante.
+2 Il nomme les membres, sur proposition du Conseil du Jura bernois, pour une période de quatre ans.
+3 Le secrétariat de la Commission régionale est assuré par le Conseil du Jura bernois. Les autres
+
+dispositions de la présente ordonnance s'appliquent par analogie à la Commission régionale.
+3. Dispositions finales
+Art. 12
+Modification d'un acte législatif
+L'ordonnance du 18 octobre 1995 sur l'organisation et les tâches de la Direction de la justice, des affaires
+communales et des affaires ecclésiastiques (ordonnance d'organisation JCE, OO JCE) [RSB 152.221.131]
+est modifiée comme suit:
+Art. 13
+Abrogation d'actes législatifs
+Les actes législatifs suivants sont abrogés:
+1. ordonnance du 24 août 1994 sur la Commission cantonale de la jeunesse (OCCJ) (RSB
+213.231.1),
+2. ordonnance du 24 mai 2006 sur la Commission cantonale de la protection de l'enfant (OCPE)
+(RSB 213.232.1).
+Art. 14
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er novembre 1994.
-Berne, 24 août 1994
+La présente ordonnance entre en vigueur le 1er mars 2012.
+Berne, le 16 novembre 2011
 Au nom du Conseil-exécutif,
-le président: Annoni
+le président: Pulver
 le chancelier: Nuspliger
+Appendice
+16.11.2011 O
+ROB 12–2; en vigueur dès le 1. 3. 2012
