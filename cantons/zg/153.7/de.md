@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.7"
 title: "Verordnung über die Zeichnungs- und Anweisungsberechtigung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.7/versions/501/show_as_json"
+version: "2012-03-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.7/versions/743/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21123"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Zeichnungs- und Anweisungsberechtigung
 
-Vom 20. November 2007 (Stand 1. Januar 2012)
+Vom 20. November 2007 (Stand 1. März 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -40,7 +40,7 @@ beschliesst:
 <sup>1</sup> Verträge mit einer Ausgabensumme
 
 - a) bis Fr. 20 000.– können einzeln unterzeichnet werden,
-- b) von Fr. 20 000.– bis Fr. 100 000.– werden kollektiv zu zweien unterzeichnet.
+- b) \* ab Fr. 20 000.– werden kollektiv zu zweien unterzeichnet.
 
 <sup>2</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher kann in ihrem oder seinem Zuständigkeitsbereich Verträge einzeln unterzeichnen.
 
@@ -111,12 +111,14 @@ GS 29, 427
 | 20.11.2007 | 01.01.2008 | Erlass | Erstfassung | GS 29, 427 |
 | 01.03.2011 | 01.01.2012 | § 5 Abs. 1, c) | geändert | GS 31, 143 |
 | 01.03.2011 | 01.01.2012 | § 6 | aufgehoben | GS 31, 143 |
+| 24.01.2012 | 01.03.2012 | § 4 Abs. 1, b) | geändert | GS 31, 395 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.11.2007 | 01.01.2008 | Erstfassung | GS 29, 427 |
+| § 4 Abs. 1, b) | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
 | § 5 Abs. 1, c) | 01.03.2011 | 01.01.2012 | geändert | GS 31, 143 |
 | § 6 | 01.03.2011 | 01.01.2012 | aufgehoben | GS 31, 143 |
 
