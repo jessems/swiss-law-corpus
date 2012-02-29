@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120201-it-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° febbraio 2012)
+del 4 aprile 2007 (Stato 1° marzo 2012)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -762,8 +762,8 @@ dell’O del DFF del 14 ott. 2010 (RU 2010 4607), dal n. I delle O della DGD dei
 2011 (RU 2011 489), 27 mag. 2011 (RU 2011 2353), 27 lug. 2011 (RU 2011 3717),
 dell’O del DFF dell’11 ago. 2011 (RU 2011 3895), delle O del DFF del 26 ott. 2011
 (RU 2011 5017), del 28 nov. 2011 (RU 2011 5917), delle O della DGD del 28 nov. 2011
-(RU 2011 5921), del 21 dic. 2011 (RU 2012 349) e del 30 gen. 2012, in vigore dal 1° feb.
-2012 (RU 2012 701).
+(RU 2011 5921), del 21 dic. 2011 (RU 2012 349), del 30 gen. 2012 (RU 2012 701) e del
+29 feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 953).
 RS 632.10 all.
 
 11
@@ -1270,9 +1270,9 @@ esenti
 
 4.––
 
-4.––
+3.50
 
-4.––
+3.50
 
 15
 
@@ -1387,7 +1387,7 @@ peso lordo
 
 4.––
 
-4.––
+3.50
 
 4.50
 
@@ -1617,7 +1617,7 @@ umana, senza residui
 per il foraggiamento
 
 10.—
-9.––
+8.40
 
 10.—
 10.—
@@ -2888,7 +2888,8 @@ Zuccheri greggi, allo stato solido,
 13 00 aromatizzanti o di coloranti
 14 00
 1702.
-Glucosio, allo stato solido, chimica30 29 mente puro o no
+Glucosio, allo stato solido,
+30 29 chimicamente puro o no
 30 38
 1702.
 Sciroppo di glucosio
@@ -2956,16 +2957,17 @@ esente
 
 per usi tecnici
 
-—.70
+1.30
 
 utilizzato come sostanza nutritiva per i batteri
 nell’ambito della
-fabbricazione di prodotti farmaceutici
+fabbricazione di
+prodotti farmaceutici
 per la fabbricazione di
 corn flakes e prodotti
 simili
 
-—.10
+–.20
 
 per l’ulteriore
 lavorazione industriale
@@ -3486,29 +3488,30 @@ carte e cartoni,
 pannolini e simili
 
 —.10
+
+per la fabbricazione
+di cartone di imballaggi
+o di display
+
+––.10
+
+per la fabbricazione
+di cartone di imballaggi
+o di display
+per la fabbricazione
+di cartone di imballaggi
+o di display
+per la fabbricazione
+di cartone di imballaggi
+o di display
+
+––.10
+
+per la fabbricazione
+di cartone di imballaggi
+o di display
+
 —.10
-
-per la fabbricazione
-di cartone di imballaggi
-o di display
-
-––.10
-
-per la fabbricazione
-di cartone di imballaggi
-o di display
-per la fabbricazione
-di cartone di imballaggi
-o di display
-per la fabbricazione
-di cartone di imballaggi
-o di display
-
-––.10
-
-per la fabbricazione
-di cartone di imballaggi
-o di display
 
 ––.10
 ––.10
