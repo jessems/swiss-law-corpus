@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "710.100"
 title: "Gesetz über den Finanzhaushalt und die Finanzaufsicht des Kantons Graubünden"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/43692/it"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/43695/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8140"
 format: "pdf"
 ---
@@ -50,7 +50,7 @@ intercantonali, qualora collabori almeno la metà dei Cantoni interessati;
 2) Pagina 209
 3) PGC 2007/2008, 118
 
-1.1.2008
+1.3.2012
 
 1
 
@@ -119,7 +119,7 @@ gruppi di prodotti;
 c) unione tra le prestazioni sotto forma di gruppi di prodotti e i mezzi
 finanziari.
 
-1.1.2008
+1.3.2012
 
 Legge sulla gestione e sulla vigilanza finanziaria
 
@@ -172,7 +172,7 @@ Art. 10
 I beni finanziari si compongono di quei valori patrimoniali che non ser- Beni finanziari ed
 vono direttamente all'adempimento di compiti pubblici e possono essere amministrativi
 alienati senza pregiudicare l'adempimento dei compiti. Ne fanno parte
-1.1.2008
+1.3.2012
 
 3
 
@@ -240,7 +240,7 @@ Art. 13
 Sono considerati finanziamenti speciali i mezzi, la cui destinazione
 vincolata è prescritta dalla legge e che sono destinati all'adempimento di
 un determinato compito pubblico.
-1.1.2008
+1.3.2012
 
 Legge sulla gestione e sulla vigilanza finanziaria
 
@@ -299,7 +299,7 @@ e finanze.
 3
 Il Gran Consiglio fissa valori indicativi politico-finanziari per l'allesti1Vedi l'art. 62a della legge sul Gran Consiglio (LGC), CSC 170.100
 
-1.1.2008
+1.3.2012
 
 5
 
@@ -362,7 +362,7 @@ legge sui sussidi del 5 ott. 1990 (LSu; RS 616.1)
 
 6
 
-1.1.2008
+1.3.2012
 
 Legge sulla gestione e sulla vigilanza finanziaria
 
@@ -417,7 +417,7 @@ d) per le spese supplementari che vengono completamente pareggiate
 nello stesso anno contabile con entrate supplementari o spese minori
 specifiche;
 
-1.1.2008
+1.3.2012
 
 7
 
@@ -472,7 +472,7 @@ e) è necessaria per la continuazione o lo scioglimento di contratti d'affitto e
 f) concerne le spese di pianificazione e di progettazione per la preparazione di un progetto.
 Sono vincolati anche tutti gli ammortamenti e interessi.
 
-1.1.2008
+1.3.2012
 
 Legge sulla gestione e sulla vigilanza finanziaria
 
@@ -528,7 +528,7 @@ Le eccedenze dei ricavi del conto di gestione corrente possono in parte
 
 1) Art. 16 n. 4 e art. 17 cpv. 1 n. 3 Cost. cant., CSC 110.100
 
-1.1.2008
+1.3.2012
 
 9
 
@@ -596,7 +596,7 @@ questa forma si riveli più efficace e più economica.
 Per quanto attiene allo sviluppo delle spese, per le istituzioni, alle quali il
 Cantone versa sussidi che in gran parte dipendono dalle spese o dai disa1
 
-1.1.2008
+1.3.2012
 
 Legge sulla gestione e sulla vigilanza finanziaria
 
@@ -649,7 +649,7 @@ necessari, devono essere rimborsati con gli interessi.
 La domanda di rimborso può essere fatta valere entro un anno
 dall'accertamento. Il diritto a rimborso si prescrive 20 anni dopo il versamento dei sussidi. Restano riservati termini di prescrizione legali più lunghi.
 
-1.1.2008
+1.3.2012
 
 11
 
@@ -680,346 +680,49 @@ settore e fissa le ulteriori modalità d'esecuzione.
 Art. 37
 Il Governo provvede ad un adeguato controllo dei sussidi. Il Gran Consiglio deve essere regolarmente informato sui risultati.
 
-V.
-Compito e
-organizzazione
+V. 1)
 
-12
-
-Vigilanza finanziaria
-
-Art. 38
-1
-L'organo supremo della vigilanza finanziaria del Cantone è il Controllo
-delle finanze. Esso sostiene:
-a) il Gran Consiglio e la sua Commissione della gestione nell'esercizio
-della vigilanza finanziaria, prevista dalla Costituzione,
-sull'Amministrazione, il Tribunale cantonale e il Tribunale
-amministrativo, nonché gli istituti autonomi di diritto pubblico;
-b) il Governo e i Dipartimenti nell'esercizio della vigilanza finanziaria
-sull'Amministrazione;
-c) il Tribunale cantonale e il Tribunale amministrativo negli aspetti
-finanziari della vigilanza sulla giustizia.
-2
-Dal punto di vista amministrativo il Controllo delle finanze è
-subordinato al Dipartimento delle finanze e dei comuni.
-3
-Il Controllo delle finanze è indipendente e autonomo nell'esercizio delle
-sue funzioni specifiche. Nella sua attività di verifica esso sottostà soltanto
-alla Costituzione e alla legge. Stabilisce annualmente il suo programma di
-verifica e lo porta a conoscenza della Commissione della gestione, del
-Governo e per estratti a conoscenza del Tribunale cantonale e del
-Tribunale amministrativo.
-4
-Il Governo e la Commissione della gestione stipulano con il Controllo
-delle finanze un accordo sugli obiettivi e sulle prestazioni.
-
-1.1.2008
-
-Legge sulla gestione e sulla vigilanza finanziaria
-
-710.100
-
-Art. 39
-1
-Fatte salve norme divergenti di leggi speciali sottostanno alla vigilanza Settore di
-vigilanza
-finanziaria del Controllo delle finanze:
-a) la gestione contabile del Gran Consiglio;
-b) l'Amministrazione cantonale;
-c) l'amministrazione del Tribunale cantonale e del Tribunale
-amministrativo;
-d) gli istituti di diritto pubblico del Cantone;
-e) le organizzazioni e le persone esterne all'Amministrazione cantonale
-cui il Cantone delega compiti pubblici;
-f) le organizzazioni e le persone che percepiscono importanti sussidi
-cantonali.
-2
-Il Controllo delle finanze esercita la vigilanza finanziaria anche laddove
-per legge o statuto è stato istituto un ufficio di revisione o di controllo
-proprio. Esso coordina le proprie attività con altri organi che svolgono
-compiti di verifica.
-3
-L'attività di vigilanza ai sensi del capoverso 1 lettere d ed e si limita di
-principio al rapporto di gestione, al conto annuale e alla relazione di revisione. Il Controllo delle finanze può procedere ad ulteriori verifiche soltanto su incarico della Commissione della gestione o del Governo.
-4
-L'attività di vigilanza ai sensi del capoverso 1 lettera f viene coordinata
-con il Dipartimento competente per la sorveglianza.
-Art. 40
-1
-Il Governo nomina il capo del Controllo delle finanze su proposta di un Nomina della
-organo a composizione paritetica, composto da rappresentanti del Go- direzione
-verno e della Commissione della gestione.
-2
-In caso di grave violazione dei doveri di servizio o di incompetenza
-professionale il capo può essere destituito dal Governo, anche in questo
-caso su proposta dell'organo a composizione paritetica.
-Art. 41
-1
-Trova applicazione la legislazione sul personale del Cantone, a meno che Personale
-la presente legge non disponga diversamente o il Gran Consiglio adotti
-una norma divergente nell'ambito dell'approvazione del preventivo.
-2
-Nei limiti del preventivo approvato il capo del Controllo delle finanze è
-competente per tutti gli affari del personale del Controllo delle finanze, in
-particolare anche per le assunzioni, le promozioni e i licenziamenti.
-Art. 42
-1
-Qualora l'esecuzione dei suoi compiti richieda conoscenze particolari o Collaborazione
-non possa essere garantita con l'effettivo ordinario di personale il Con- con terzi
-trollo delle finanze può avvalersi di periti.
-1.1.2008
-
-13
-
-710.100
-
-Legge sulla gestione e sulla vigilanza finanziaria
-Esso può collaborare con istituzioni private o pubbliche per l'adempimento dei suoi compiti.
-
-2
-
-Gestione finanziaria e preventivo
-
-Ufficio di
-revisione esterno
-
-Rapporti
-
-Sostegno e informazioni alla
-Commissione
-della gestione
-
-14
-
-Art. 43
-Per quanto riguarda le competenze relative alle spese e ai sorpassi di credito il Controllo delle finanze è parificato ad un Dipartimento.
-2
-Il Controllo delle finanze allestisce il proprio preventivo, che il Governo
-inserisce senza modifiche nel suo progetto di preventivo. Esso sottopone
-le domande per crediti suppletivi e sorpassi di credito direttamente alla
-Commissione della gestione.
-1
-
-Art. 44
-La Commissione della gestione incarica un ufficio di revisione esterno di
-valutare periodicamente la qualità e le prestazioni, nonché di verificare il
-conto annuale del Controllo delle finanze.
-Art. 45
-1
-Il Controllo delle finanze tratta direttamente con i servizi che sottostanno
-alla sua vigilanza.
-2
-Esso tratta direttamente con la Commissione della gestione, con il Governo, nonché con il Tribunale cantonale e il Tribunale amministrativo.
-Questi invitano periodicamente il capo del Controllo delle finanze ad un
-colloquio.
-Art. 46
-Per quanto possibile e in base all'incarico conferito alla Commissione
-della gestione il Controllo delle finanze sostiene l'attività di vigilanza
-della stessa.
-2
-Esso fornisce alla Commissione della gestione qualsiasi informazione
-utile all'esercizio dell'alta vigilanza. Su richiesta mette a sua disposizione
-tutte le risoluzioni del Governo, dei Dipartimenti, nonché del Tribunale
-cantonale e del Tribunale amministrativo che riguardano la sorveglianza
-sui crediti di preventivo e la gestione finanziaria. Inoltre esso invia alla
-Commissione della gestione tutti i rapporti di verifica e la relativa
-corrispondenza, nonché le decisioni circa contestazioni e proposte.
-3
-Esso presenta alla Commissione della gestione un elenco di tutti i rapporti di verifica allestiti, nonché la relativa corrispondenza. Se una revisione richiede molto tempo, la Commissione della gestione deve esserne
-informata mediante rapporti intermedi.
-1
-
-1.1.2008
-
-Legge sulla gestione e sulla vigilanza finanziaria
-
-710.100
-
-Art. 47
-La vigilanza finanziaria del Controllo delle finanze comprende la verifica Contenuto della
-finandella regolarità, della legittimità, dell'economicità, dell'opportunità, della vigilanza
-ziaria
-parsimonia e dell'efficacia della gestione finanziaria.
-Art. 48
-Il Controllo delle finanze esercita la sua attività secondo le disposizioni Principi di
-verifica
-della presente legge e secondo principi riconosciuti.
-Art. 49
-1
-Il Controllo delle finanze è competente per la verifica dell'intera gestione Compiti generali
-finanziaria, in particolare per:
-a) la verifica del consuntivo, dei conti separati dei servizi, degli istituti e
-delle aziende del Cantone;
-b) la verifica dei sistemi di controllo interni;
-c) lo svolgimento di verifiche di sistemi, di progetti e delle analisi d'impatto;
-d) verifiche su incarico della Confederazione;
-e) verifiche quale ufficio di revisione presso organizzazioni, per quanto
-esista un interesse pubblico.
-2
-Il Controllo delle finanze viene coinvolto nell'elaborazione di prescrizioni relative al servizio di pagamento e alla tenuta della gestione
-finanziaria, nonché nello sviluppo e nel collaudo di sistemi di contabilità.
-3
-Il Controllo delle finanze non ha compiti esecutivi.
-Art. 50
-1
-Le commissioni parlamentari d'inchiesta, la Commissione della gestione, Incarichi speciali
-il Governo, i Dipartimenti, nonché il Tribunale cantonale e il Tribunale e consulenza
-amministrativo possono assegnare al Controllo delle finanze incarichi di
-verifica speciali e chiamarlo a consulto quale organo consultivo in questioni di vigilanza finanziaria.
-2
-In questi casi il rapporto viene presentato unicamente all'organo
-committente, che decide secondo principi generali se informare o meno
-altri servizi.
-3
-Il Controllo delle finanze può respingere incarichi se è messo in pericolo
-lo svolgimento ordinario del programma di verifica. Gli incarichi di commissioni parlamentari d'inchiesta non possono essere respinti.
-Art. 51
-1
-Il Controllo delle finanze comunica le sue constatazioni in forma orale o Resoconto e
-scritta. In ogni caso riferisce con rapporto scritto in merito ai risultati delle proposte
-revisioni svolte presso i servizi e alle altre verifiche importanti, nonché in
-caso di contestazioni di notevole importanza.
-1.1.2008
-
-15
-
-710.100
-
-Legge sulla gestione e sulla vigilanza finanziaria
-Il rapporto, che può essere associato a proposte, deve essere inviato al
-servizio cantonale competente, al Dipartimento competente, alla Cancelleria dello Stato, al Tribunale cantonale o al Tribunale amministrativo, nonché al Dipartimento delle finanze e dei comuni. In caso di mandati quale
-ufficio di revisione il rapporto è indirizzato all'organo competente.
-
-2
-
-Contestazioni
-
-Disbrigo e
-decisione
-
-Rapporto di
-attività
-
-16
-
-Art. 52
-Affari, che non corrispondono ai principi dell'articolo 47, nonché divergenze o inadeguatezze nella gestione contabile devono essere contestati
-dal Controllo delle finanze.
-2
-Se nell'esercizio delle sue funzioni di vigilanza il Controllo delle finanze
-riscontra irregolarità nell'organizzazione, nel metodo o nell'impiego del
-personale che non riguardano direttamente le finanze e la contabilità, ne
-informa per iscritto il Dipartimento preposto, la Cancelleria dello Stato, il
-Tribunale cantonale o il Tribunale amministrativo, nonché il Dipartimento
-delle finanze e dei comuni. Esso può raccomandare misure di miglioramento.
-1
-
-Art. 53
-Di regola il Controllo delle finanze assegna al servizio un termine per liquidare la contestazione o per dare seguito a una proposta. Il servizio informa il Controllo delle finanze entro il termine fissato in merito alla
-liquidazione delle contestazioni o delle proposte.
-2
-Se una contestazione o una proposta non possono essere liquidate entro
-il termine fissato o se le contestazioni e le proposte sono contestate, il
-Controllo delle finanze sottopone la pratica per la decisione definitiva:
-a) al Governo nei casi che non riguardano i Tribunali;
-b) alla commissione di vigilanza competente a destinazione del Gran
-Consiglio nei casi che riguardano il Tribunale cantonale o il
-Tribunale amministrativo;
-c) al Tribunale cantonale nei casi che riguardano un tribunale sottoposto
-alla sua vigilanza.
-3
-Fintantoché una contestazione o una proposta del Controllo delle finanze
-non sono state liquidate definitivamente, non può essere effettuato alcun
-pagamento né assunto alcun impegno che costituisca oggetto della procedura.
-1
-
-Art. 54
-1
-Il Controllo delle finanze riferisce ogni anno alla Commissione della gestione e al Governo con un rapporto d'attività, nel quale informa in merito
-all'entità e ai punti centrali della sua attività di verifica, nonché alle
-constatazioni e valutazioni importanti.
-2
-Il rapporto può essere sottoposto integralmente o parzialmente al Gran
-Consiglio, a condizione che non vengano violati il segreto d'ufficio e i di1.1.2008
-
-Legge sulla gestione e sulla vigilanza finanziaria
-
-710.100
-
-ritti della personalità. Si deve presentare rapporto almeno una volta per
-legislatura.
-Art. 55
-Qualora sussistano indizi di un reato, il Controllo delle finanze lo comu- Reati
-nica al Dipartimento competente, alla Cancelleria dello Stato, al Tribunale
-cantonale o al Tribunale amministrativo. Le autorità informate provvedono immediatamente alle misure del caso.
-2
-In caso di presentazione di una denuncia penale vengono informati il
-Governo e la Commissione della gestione.
-3
-Qualora non vengano adottate misure sufficienti, il Controllo delle finanze informa il Governo e la Commissione della gestione sugli indizi
-scoperti.
-1
-
-Art. 56
-1
-I decreti e le decisioni del Governo, del Tribunale cantonale, del Tribu- Documentazione
-nale amministrativo, dei Dipartimenti e dei servizi, che riguardano la ge- e accesso ai dati
-stione finanziaria del Cantone, devono in ogni momento essere a disposizione del Controllo delle finanze.
-2
-Il Controllo delle finanze ha il diritto di consultare i dati necessari
-all'adempimento della vigilanza finanziaria, inclusi i dati di persone delle
-collezioni di dati dei Dipartimenti e dei servizi, nonché del Tribunale
-cantonale e del Tribunale amministrativo. Per quanto i dati siano adatti e
-necessari all'adempimento del compito, il diritto d'accesso si estende anche ai dati di persone degni di particolare protezione. Il Controllo delle finanze è autorizzato a conservare o salvare i dati di persone di cui è venuto
-a conoscenza in questo modo soltanto fino alla conclusione della procedura di revisione. Gli accessi alle diverse collezioni di dati e gli scopi così
-perseguiti devono essere documentati.
-3
-Nel caso del Tribunale cantonale e del Tribunale amministrativo
-l'accesso a documenti e dati si limita ai decreti e alle decisioni nell'ambito
-della vigilanza sulla giustizia.
-Art. 57
-1
-Chi sottostà alla vigilanza del Controllo delle finanze, sostiene Cooperazione e
-di notiquest'ultimo nello svolgimento dei suoi compiti. In particolare presenta su obbligo
-fica
-richiesta i documenti necessari e fornisce le informazioni richieste.
-2
-Le irregolarità di importanza finanziaria fondamentale e notevole devono
-essere notificate immediatamente al Controllo delle finanze.
-
-1.1.2008
-
-17
-
-710.100
-
-Legge sulla gestione e sulla vigilanza finanziaria
-
-VI.
 Abrogazione di
 atti normativi
 
 Modifica di atti
 normativi
 
+Art.
+
+38 – 57 2)
+
+VI.
+
 Disposizioni finali
 
 Art. 58
-Con l'entrata in vigore della presente legge è abrogata la legge sulla gestione finanziaria del 18 giugno 2004 1).
+Con l'entrata in vigore della presente legge è abrogata la legge sulla gestione finanziaria del 18 giugno 2004 3).
 Art. 59
-La legge sul Gran Consiglio dell'8 dicembre 2005 2 ) è modificata come segue:
+La legge sul Gran Consiglio dell'8 dicembre 2005 4 ) è modificata come segue:
 Art. 24
 Abrogato
 
-Diritto transitorio
+1) Abrogazione
 
-Referendum ed
-entrata in vigore
+giusta l'art. 22 della legge sulla vigilanza finanziaria, CSC
+710.200; entrata in vigore il 1° marzo 2012
+2) Abrogazione giusta l'art. 22 della legge sulla vigilanza finanziaria, CSC
+710.200; entrata in vigore il 1° marzo 2012
+3) FUC 2004, 3347
+4) CSC 170.100
+
+12
+
+1.3.2012
+
+Legge sulla gestione e sulla vigilanza finanziaria
+
+710.100
 
 Art. 60
 1
-La nuova gestione pubblica verrà introdotta a tappe entro al massimo
+La nuova gestione pubblica verrà introdotta a tappe entro al massimo Diritto transitorio
 cinque anni dall'entrata in vigore della presente revisione. I Dipartimenti
 stabiliscono quali servizi cambiano gestione in quale tappa.
 2
@@ -1029,20 +732,21 @@ Sono invece valide le revisioni attuate indipendentemente dalla nuova gestione p
 3
 Il Tribunale cantonale e il Tribunale amministrativo introducono la
 nuova gestione pubblica secondo i principi di GRiforma entro cinque anni
-dall'entrata in vigore della presente revisione parziale 3).
+dall'entrata in vigore della presente revisione parziale 1).
 Art. 61
 1
 La presente legge è soggetta a referendum facoltativo.
 2
-Il Governo stabilisce la data dell'entrata in vigore 4) della presente legge.
+Il Governo stabilisce la data dell'entrata in vigore 2) della presente legge.
 
-1) FUC 2004, 3347
-2) CSC 170.100
-3) La revisione parziale GRiforma è stata posta in vigore con effetto al 1° mag.
+Referendum ed
+entrata in vigore
+
+1) La revisione parziale GRiforma è stata posta in vigore con effetto al 1° mag.
 
 2007 con decreto governativo del 16 apr. 2007
-4) Posta in vigore con DG del 22 gen. 2008 con effetto retroattivo al 1° gen. 2008
+2) Posta in vigore con DG del 22 gen. 2008 con effetto retroattivo al 1° gen. 2008
 
-18
+1.3.2012
 
-1.1.2008
+13
