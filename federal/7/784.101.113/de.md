@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Verordnung des BAKOM vom 9. Dezember 1997 über Fernmeldedienste und Adressierungselemente"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20100101-de-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20120301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20120301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Fernmeldedienste und Adressierungselemente
-vom 9. Dezember 1997 (Stand am 1. Januar 2010)
+vom 9. Dezember 1997 (Stand am 1. März 2012)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 28 des Fernmeldegesetzes vom 30. April 19971,
@@ -65,7 +65,7 @@ Kundinnen und Kunden des öffentlichen Telefondienstes (Ausgabe 5)
 2.
 
 Technische und administrative Vorschriften betreffend die Dienstqualität der
-Grundversorgung (Ausgabe 5)
+Grundversorgung (Ausgabe 6)
 
 3.
 
@@ -93,9 +93,9 @@ Technische und administrative Vorschriften betreffend die Identifikation des
 anrufenden Anschlusses (Ausgabe 2)
 
 Der Text dieser Vorschriften wird in der AS und SR nicht publiziert. Er kann beim
-Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen oder
-unter www.bakom.admin.ch heruntergeladen werden (siehe AS 2001 3130,
-2002 2673 4226, 2003 3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831).
+Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen oder unter www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis >
+Telekommunikation abgerufen werden (siehe AS 2001 3130, 2002 2673 4226, 2003 3246
+4769, 2005 673 2327 5033, 2007 989, 2009 715 5831, 2012 369).
 
 Fernmeldedienste und Adressierungselemente
 
@@ -163,9 +163,9 @@ Adressierungselementen ohne formelle Zuteilung (Ausgabe 1)
 
 Der Text dieser Pläne und Vorschriften wird in der AS und SR nicht publiziert. Er kann
 beim Bundesamt für Kommunikation, Zukunftstrasse 44, Postfach, 2501 Biel bezogen
-oder unter www.bakom.admin.ch heruntergeladen werden (siehe AS 1999 600 2470
-3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368 3246,
-2004 1031, 2005 673 4625 5033, 2006 4907, 2007 989, 2009 5831).
+oder unter www.bakom.admin.ch > Das BAKOM > Rechtliche Grundlagen > Vollzugspraxis > Telekommunikation abgerufen werden (siehe AS 1999 600 2470 3589, 2000
+1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276 368 3246, 2004 1031,
+2005 673 4625 5033, 2006 4907, 2007 989, 2009 5831).
 Von der Eidgenössischen Kommunikationskommission genehmigt am 29. Okt. 2009.
 Von der Eidgenössischen Kommunikationskommission genehmigt am 28. Febr. 2007.
 Von der Eidgenössischen Kommunikationskommission genehmigt am 9. Dez. 1997

@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20100101-fr-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20120301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,9 @@ et les ressources d’adressage
 
 784.101.113
 
-du 9 décembre 1997 (Etat le 1er janvier 2010)
+du 9 décembre 1997 (Etat le 1er mars 2012)
 
-L’Office fédéral de la communication,
+L’Office fédéral de la communication (OFCOM),
 vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications1,
 vu les art. 7, al. 4, 15, al. 3, 16, al. 3, 21, al. 2, 30, al. 3, 31, al. 5, 61, al. 3, et 105,
 al. 1, de l’ordonnance du 9 mars 2007 sur les services de télécommunication2,
@@ -68,7 +68,7 @@ clients du service téléphonique public (5e édition)
 2.
 
 Prescriptions techniques et administratives concernant la qualité du service
-universel (5e édition)
+universel (6e édition)
 
 3.
 
@@ -99,11 +99,11 @@ ligne appelante (2e édition)
 
 …
 
-Le texte de ces prescriptions n’est publié ni dans le RO ni dans le RS.
-Il peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44,
-case postale, 2501 Bienne ou téléchargé à l’adresse www.ofcom.admin.ch.
-(voir RO 2001 3130, 2002 2673 4226, 2003 3246 4769, 2005 673 2327 5033, 2007 989,
-2009 715 5831).
+Le texte de ces prescriptions n’est publié ni au RO ni au RS (voir RO 2001 3130, 2002
+2673 4226, 2003 3246 4769, 2005 673 2327 5033, 2007 989, 2009 715 5831 et 2012
+369). Il peut être obtenu auprès de l’OFCOM, rue de l’Avenir 44, case postale, 2501
+Bienne ou à l’adresse www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en
+matière d’exécution > Télécommunication.
 
 Services de télécommunication et ressources d’adressage
 
@@ -159,10 +159,12 @@ de numérotation télex F.69 (2e édition)
 8
 9
 
-Le texte de ces plans et de ces prescriptions n’est publié ni dans le RO ni dans le RS.
-Il peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou téléchargé à l’adresse www.ofcom.admin.ch
-(voir RO 1999 600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130,
-2002 2673, 2003 276 368 3246, 2004 1031, 2005 673 4625 5033, 2006 4907, 2007 989).
+Le texte de ces plans et de ces prescriptions n’est publié ni au RO ni au RS (voir RO 1999
+600 2470 3589, 2000 1056 2066 2229 3009, 2001 1024 2145 3130, 2002 2673, 2003 276
+368 3246, 2004 1031, 2005 673 4625 5033, 2006 4907, 2007 989). Il peut être obtenu
+auprès de l’OFCOM, rue de l’Avenir 44, case postale, 2501 Bienne ou téléchargé à
+l’adresse www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière
+d’exécution > Télécommunication.
 Approuvé par la Commission fédérale de la communication le 29 oct. 2009.
 Approuvé par la Commission fédérale de la communication le 28 fév. 2007.
 Approuvé par la Commission fédérale de la communication le 9 déc. 1997.
