@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.62"
 title: "Verordnung betreffend Steuerung der Verwaltungstätigkeit"
 lang: "de"
-version: "2011-09-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.62/versions/499/show_as_json"
+version: "2012-03-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.62/versions/646/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21306"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>betreffend Steuerung der Verwaltungstätigkeit
 
 (Steuerungs-Verordnung)
 
-Vom 23. August 2011 (Stand 1. September 2011)
+Vom 23. August 2011 (Stand 1. März 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -66,11 +66,7 @@ beschliesst:
 
 <sup>4</sup> Die Staatskanzlei koordiniert die Erarbeitung, die Kommunikation und die periodische Kontrolle der Legislaturziele und erlässt die notwendigen Weisungen.
 
-###### § 6 Projektportfolio
-
-<sup>1</sup> Der Regierungsrat steuert die bedeutenden Projekte der kantonalen Verwaltung auf der Basis eines Projektportfolios. Dieses wird periodisch aktualisiert und enthält alle für die Steuerung wesentlichen Informationen zu laufenden und geplanten Projekten.
-
-<sup>2</sup> Die Staatskanzlei koordiniert den Prozess und erlässt die notwendigen Weisungen. Sie bezieht die Direktionen in geeigneter Weise mit ein.
+###### § 6 \* …
 
 ###### § 7 Leistungsaufträge
 
@@ -97,12 +93,14 @@ GS 31, 217
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 23.08.2011 | 01.09.2011 | Erlass | Erstfassung | GS 31, 217 |
+| 21.02.2012 | 01.03.2012 | § 6 | aufgehoben | GS 31, 417 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.08.2011 | 01.09.2011 | Erstfassung | GS 31, 217 |
+| § 6 | 21.02.2012 | 01.03.2012 | aufgehoben | GS 31, 417 |
 
 [^1]: BGS 111.1
 [^2]: BGS 153.1
