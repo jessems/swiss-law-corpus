@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "764.2"
 title: "Personentransportverordnung"
 lang: "fr"
-version: "2003-04-01"
-source: "https://www.lexfind.ch/tolv/106203/fr"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/106210/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20220"
 format: "pdf"
 ---
@@ -15,15 +15,15 @@ format: "pdf"
 Ordonnance
 sur le transport de personnes (OTPer)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 36 de l'ordonnance fédérale du 25 novembre 1998 sur les concessions pour le transport des
-voyageurs (OCTV) [RS 744.11] , [ Teneur du 29. 1. 2003]
+vu l'article 36 de l'ordonnance fédérale du 4 novembre 2009 sur le transport de voyageurs (OTV) [RS
+745.11], [Teneur du 21. 12. 2011]
 sur proposition de la Direction des travaux publics, des transports et de l'énergie,
 arrête:
 I. Compétences et conditions d'autorisation
-Article premier
+Art. 1 [Teneur du 29. 1. 2003]
 But, champ d'application
-La présente ordonnance régit l'octroi d'autorisations cantonales de transport de personnes (art. 6, al. 2 et
-art. 32 à 36 OCTV [RS 744.11] ). [Teneur du 29. 1. 2003]
+La présente ordonnance régit l'octroi d'autorisations cantonales de transport de personnes (art. 7 et 30
+OTV [Teneur du 21. 12. 2011] ).
 Art. 2
 Autorités compétentes
 1 L'Office des transports publics (OTP) est compétent pour octroyer, renouveler, transférer, modifier et
@@ -36,8 +36,8 @@ Art. 3
 Autorisation obligatoire et conditions de l'autorisation
 1 Le droit fédéral définit les cas dans lesquels une autorisation cantonale de transport de personnes est
 
-nécessaire et à quelles conditions elle est octroyée (art. 6, al. 2 et art. 32 OCTV [RS 744.11] ). [Teneur du
-29. 1. 2003 ]
+nécessaire et à quelles conditions elle est octroyée (art. 7 et 30 OTV [Teneur du 21. 12. 2011] ). [Teneur du
+29. 1. 2003]
 2 L'autorisation peut être assortie de charges et de conditions.
 
 Art. 4
@@ -66,34 +66,47 @@ les noms, prénoms et adresse du requérant ou de la requérante ou le nom de la
 de son entreprise, le siège et l'adresse de celle-ci,
 
 b
-c
 
 la justification du besoin pour la relation de transport demandée,
+
+c
+
 une carte topographique mentionnant les itinéraires prévus, les arrêts prévus et leur nom ainsi
 que les distances,
-des indications sur la durée d'exploitation de la ligne, soit durant toute l'année, soit sur une
-certaine période de l'année,
-la désignation des véhicules et bateaux prévus (marque, type, année, nombre de places), s'ils ne
-sont pas déjà utilisés dans un service concessionnaire, [ Teneur du 29. 1. 2003]
-la date prévue pour le début des courses,
-la durée souhaitée de l'autorisation,
-les horaires et tarifs, [Teneur du 29. 1. 2003]
-leurs nom, prénom et domicile ou raison sociale, siège et adresse, si le service est exécuté par
-des tiers (art. 4a). [Introduite le 29. 1. 2003]
 
 d
+
+des indications sur la durée d'exploitation de la ligne, soit durant toute l'année, soit sur une
+certaine période de l'année,
+
 e
+
+la désignation des véhicules et bateaux prévus (marque, type, année, nombre de places), s'ils ne
+sont pas déjà utilisés dans un service concessionnaire, [Teneur du 29. 1. 2003]
+
 f
+
+la date prévue pour le début des courses,
+
 g
+
+la durée souhaitée de l'autorisation,
+
 h
+
+les horaires et tarifs, [Teneur du 29. 1. 2003]
+
 i
+
+leurs nom, prénom et domicile ou raison sociale, siège et adresse, si le service est exécuté par
+des tiers (art. 4a). [Introduite le 29. 1. 2003]
 
 3 L'OTP peut demander d'autres documents.
 
 Art. 6
 Procédure d'audition
-Avant d'accorder une autorisation de transport de personnes, l'OTP peut entendre les communes, les tiers
-et les autorités concernés.
+Avant d'accorder une autorisation de transport de personnes, l'OTP peut entendre les communes, les
+tiers et les autorités concernés.
 Art. 7
 Début des courses
 L'exploitation ne peut commencer que lorsque l'autorisation a été octroyée.
@@ -104,7 +117,8 @@ exigences légales applicables aux modes de transport considérés ainsi qu'à l
 Art. 9
 Emoluments
 Les émoluments sont fixés en fonction du temps requis et sont régis par l'ordonnance du 22 février 1995
-fixant les émoluments de l'administration cantonale [RSB 154.21] (ordonnance sur les émoluments; OEmo).
+fixant les émoluments de l'administration cantonale [RSB 154.21] (ordonnance sur les émoluments;
+OEmo).
 Art. 10
 Obligation de renseigner
 Quiconque assure à titre professionnel le transport régulier de personnes est tenu de fournir à l'OTP des
@@ -120,19 +134,23 @@ selon les dispositions de celle-ci.
 Art. 12
 Exécution
 L'OTP exécute la présente ordonnance.
+
 Art. 13
 Modification d'un acte législatif
-
 L'ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale [RSB 154.21]
 (ordonnance sur les émoluments; OEmo) est modifiée comme suit:
 Art. 14
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 er janvier 1998.
+La présente ordonnance entre en vigueur le 1er janvier 1998.
 Berne, 17 septembre 1997
 Au nom du Conseil-exécutif,
 la présidente: Zölch
 le chancelier: Nuspliger
 Appendice
-17. 9. 1997 O ROB 97–75; en vigueur dès le 1. 1. 1998
-Modification
-29. 1. 2003 O ROB 03–25; en vigueur dès le 1. 4. 2003
+17.9.1997 O
+ROB 97–75; en vigueur dès le 1. 1. 1998
+Modifications
+29.1.2003 O
+ROB 03–25; en vigueur dès le 1. 4. 2003
+21.12.2011 O
+ROB 12–13 (II.); O sur l'offre de transports publics (OOT); en vigueur dès le 1. 3. 2012
