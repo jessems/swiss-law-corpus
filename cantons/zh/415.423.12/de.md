@@ -3,13 +3,13 @@ jurisdiction: "ZH"
 number: "415.423.12"
 title: "Rahmenordnung für den Master of Arts (MA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-09-01"
-source: "https://www.lexfind.ch/tolv/131285/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/131288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23348"
 format: "pdf"
 ---
 
-Rahmenordnung – Master of Arts (MA)
+Rahmenordnung für den Master of Arts (MA)
 
 415.423.12
 
@@ -20,10 +20,9 @@ Fakultät der Universität Zürich
 Der Universitätsrat beschliesst:
 
 1. Allgemeine Bestimmungen
-§ 1. 1 Diese Rahmenordnung regelt das Masterstudium in den AnwendungsWirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakul- bereich
-tät der Universität Zürich.
-2 Spezielle Regelungen aus bilateralen Vereinbarungen mit anderen
-Wirtschaftswissenschaftlichen Fakultäten betreffend Masterstudiengänge (Joint Degrees) bleiben vorbehalten.
+§ 1. 1 Diese Rahmenordnung regelt das Masterstudium in den Wirt- Anwendungsschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der bereich
+Universität Zürich.
+2 Spezielle Regelungen aus bilateralen Vereinbarungen mit anderen Wirtschaftswissenschaftlichen Fakultäten betreffend Masterstudiengänge (Joint Degrees) bleiben vorbehalten.
 § 2. 1 Das Masterstudium vermittelt den Studierenden eine fort- Ausrichtung des
 geschrittene wissenschaftliche Bildung und die Fähigkeit zum selbst- Studiums und
 ständigen wissenschaftlichen Arbeiten. Es befähigt zum Übertritt in akademischer
@@ -37,10 +36,9 @@ aufgeführten Studienrichtungen. Die Studienordnung regelt die Einzelheiten.
 4 Der akademische Grad «Master of Arts» wird mit «MA» abgekürzt. Er kann mit dem Zusatz «Universität Zürich» bzw. «University
 of Zurich» (abgekürzt «UZH») geführt werden.
 § 3. Die Fakultät erlässt eine Studienordnung, in der insbeson- Studienordnung
-dere die Anforderungen für den Masterabschluss in den einzelnen
-Studienrichtungen, die Modalitäten der Prüfungen und Leistungsnachweise sowie die Vergabe von Kreditpunkten geregelt werden.
+dere die Anforderungen für den Masterabschluss in den einzelnen Studienrichtungen, die Modalitäten der Prüfungen und Leistungsnachweise sowie die Vergabe von Kreditpunkten geregelt werden.
 
-1. 10. 06 - 54
+1. 4. 12 - 76
 
 1
 
@@ -48,32 +46,28 @@ Studienrichtungen, die Modalitäten der Prüfungen und Leistungsnachweise sowie 
 Prüfungsdelegierte oder
 Prüfungsdelegierter
 
-Rahmenordnung – Master of Arts (MA)
+Rahmenordnung für den Master of Arts (MA)
 
 § 4. 1 Zur Behandlung von Anträgen im Zusammenhang mit der
 Erbringung, Anerkennung und Anrechnung von Studienleistungen
 bestimmt der Lehrbereich eine Prüfungsdelegierte oder einen Prüfungsdelegierten.
-2 Die Fakultät überträgt der oder dem Prüfungsdelegierten die
-notwendigen Entscheidungsbefugnisse.
+2 Die Fakultät überträgt der oder dem Prüfungsdelegierten die notwendigen Entscheidungsbefugnisse.
 
 2. Module und Kreditpunkte
 Kreditpunktesystem
 
 § 5. 1 Zur Messung aller Studienleistungen wird das European
 Credit Transfer System (ECTS) verwendet.
-2 Das Curriculum wird so gestaltet, dass Vollzeit-Studierende 60
-Kreditpunkte pro Jahr erwerben können. Ein Punkt entspricht einem
-Arbeitspensum von etwa 30 Stunden.
+2 Das Curriculum wird so gestaltet, dass Vollzeit-Studierende 60 Kreditpunkte pro Jahr erwerben können. Ein Punkt entspricht einem Arbeitspensum von etwa 30 Stunden.
 
 Module
 
 § 6. 1 Die Lerninhalte werden in inhaltlich und zeitlich kohärente
-Einheiten, die so genannten Module, gegliedert.
+Einheiten, die sogenannten Module, gegliedert.
 2 Für jedes bestandene Modul wird eine Anzahl von Kreditpunkten
-vergeben, die dem für das Bestehen des Moduls erforderlichen
-mittleren Aufwand entspricht.
-3 Für das Bestehen eines Moduls muss ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von Punkten auf der Basis
-blosser Anwesenheit ist ausgeschlossen.
+vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
+3 Für das Bestehen eines Moduls muss ein expliziter Leistungsnachweis erbracht werden. Die Vergabe von Punkten auf der Basis blosser
+Anwesenheit ist ausgeschlossen.
 4 Die Punkte für ein Modul werden entweder vollständig oder gar
 nicht vergeben.
 5 Module erstrecken sich in der Regel über ein Semester.
@@ -99,15 +93,15 @@ und welche Leistungen für das Bestehen erforderlich sind.
 
 2
 
-Rahmenordnung – Master of Arts (MA)
+Rahmenordnung für den Master of Arts (MA)
 
 415.423.12
 
 § 9. Abschlussqualifikationen werden erworben, indem – durch Erwerb der
-Bestehen von Modulen und unter Einhaltung der in der Studien- Abschlussordnung genannten Bedingungen – die für den betreffenden Abschluss qualifikation
+Bestehen von Modulen und unter Einhaltung der in der Studienord- Abschlussnung genannten Bedingungen – die für den betreffenden Abschluss qualifikation
 erforderliche Anzahl von Punkten erreicht wird.
-§ 10. 1 Die beim Absolvieren eines Moduls erzielten Leistungen Leistungswerden bewertet. Es wird zwischen benoteten und unbenoteten bewertung
-Modulen unterschieden.
+§ 10. 1 Die beim Absolvieren eines Moduls erzielten Leistungen Leistungswerden bewertet. Es wird zwischen benoteten und unbenoteten Modu- bewertung
+len unterschieden.
 2 Für benotete Module werden Noten von 6 bis 1 vergeben, wobei
 6 die beste und 1 die geringste Leistung bezeichnet. Viertelnoten sind
 zulässig. Noten unter 4 sind ungenügend.
@@ -115,36 +109,31 @@ zulässig. Noten unter 4 sind ungenügend.
 4 Bei unbenoteten Modulen wird beim Leistungsnachweis zwischen
 «bestanden» und «nicht bestanden» unterschieden.
 § 11. 1 Ein nicht bestandenes Modul kann beliebig oft wiederholt Wiederholung
-werden, sofern das Modul weiter im Lehrangebot ist und allfällige
-zeitliche Restriktionen gemäss § 25 sowie die Höchstgrenze für die
-Gesamtzahl der Fehlversuche gemäss § 28 eingehalten werden. Jeder
-nicht bestandene Leistungsnachweis zählt als Fehlversuch. Es besteht
-kein Anrecht auf eine unmittelbare Wiederholung nach einem nicht
-bestandenen Modul.
-2 Eine nicht genügende Masterarbeit kann einmal wiederholt
-werden, wobei ein neues Thema gestellt wird.
+werden, sofern das Modul weiter im Lehrangebot ist und allfällige zeitliche Restriktionen gemäss § 25 sowie die Höchstgrenze für die Gesamtzahl der Fehlversuche gemäss § 28 eingehalten werden. Jeder nicht
+bestandene Leistungsnachweis zählt als Fehlversuch. Es besteht kein
+Anrecht auf eine unmittelbare Wiederholung nach einem nicht bestandenen Modul.
+2 Eine nicht genügende Masterarbeit kann einmal wiederholt werden, wobei ein neues Thema gestellt wird.
 3 Wurde ein Modul bestanden, so können für das gleiche oder ein
 inhaltlich ähnliches Modul keine weiteren Punkte erworben werden.
 Ausserdem ist es nicht möglich, durch erneutes Absolvieren solcher
-Module eine bessere Benotung zu erreichen. In Zweifelsfällen entscheidet die oder der Prüfungsdelegierte über die Ähnlichkeit von
-Modulen, insbesondere im Zusammenhang mit § 13.
-§ 12. 1 Nach Ende jedes Semesters erhalten die Studierenden Leistungseinen Leistungsausweis (Transcript of Records) ihrer bisherigen ausweis
-Studienleistungen. Dieser enthält eine Aufstellung über alle bisher
-absolvierten Module mit den dafür vergebenen Punkten und Noten.
-Sie weist sowohl die bestandenen als auch die nicht bestandenen
-Module aus.
-2 Allfällige Unstimmigkeiten bezüglich der neu ausgewiesenen
-Leistungen sind dem Dekanat innerhalb von 30 Tagen schriftlich
-anzuzeigen. Der Entscheid des Dekanats unterliegt dem Rekurs an die
-Rekurskommission der Zürcher Hochschulen.
+Module eine bessere Benotung zu erreichen. In Zweifelsfällen entscheidet die oder der Prüfungsdelegierte über die Ähnlichkeit von Modulen, insbesondere im Zusammenhang mit § 13.
+§ 12. 1 Nach Ende jedes Semesters erhalten die Studierenden einen LeistungsLeistungsausweis (Transcript of Records) ihrer bisherigen Studienleis- ausweis
+tungen. Dieser enthält eine Aufstellung über alle bisher absolvierten
+Module mit den dafür vergebenen Punkten und Noten. Er weist sowohl
+die bestandenen als auch die nicht bestandenen Module aus.4
+2 Allfällige Unstimmigkeiten bezüglich der neu ausgewiesenen Leistungen sind dem Dekanat innerhalb von 30 Tagen schriftlich anzuzeigen. Der Entscheid des Dekanats unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
 
-1. 10. 06 - 54
+1. 4. 12 - 76
 
 3
 
 415.423.12
+Prüfungseinsicht
 
-Rahmenordnung – Master of Arts (MA)
+Rahmenordnung für den Master of Arts (MA)
+
+§ 12 a.3 Zur Sicherstellung der Geheimhaltung von Prüfungsfragen können die Herausgabe der Prüfungsunterlagen und die Herstellung von Kopien oder Abschriften eingeschränkt oder verweigert sowie
+die Dauer der Einsichtnahme beschränkt werden.
 
 3. Anerkennung von Leistungen
 Anerkennung
@@ -154,8 +143,8 @@ von Leistungen
 einer anderen Fakultät oder einer anderen anerkannten Hochschule
 erbracht worden sind, anerkennen.
 2 Bei der Anerkennung und Anrechnung ausserhalb des Lehrbereichs erbrachter Leistungen prüft die oder der Prüfungsdelegierte,
-ob die zur Anrechnung vorgesehenen Module den Bestimmungen
-dieser Rahmenordnung und der zugehörigen Studienordnung entsprechen.
+ob die zur Anrechnung vorgesehenen Module den Bestimmungen dieser
+Rahmenordnung und der zugehörigen Studienordnung entsprechen.
 3 Es obliegt den Studierenden, die dafür notwendigen Unterlagen
 beizubringen.
 
@@ -173,43 +162,42 @@ Abmeldung
 erforderlich. Modalitäten und Anmeldetermine werden in der Studienordnung geregelt und in geeigneter Form bekannt gegeben.
 2 Die Studierenden können sich nur dann für ein Modul anmelden,
 wenn sie die Voraussetzungen erfüllen, die für das betreffende Modul
-aufgeführt sind. In begründeten Einzelfällen kann die oder der
-Prüfungsdelegierte Ausnahmen bewilligen.
+aufgeführt sind. In begründeten Einzelfällen kann die oder der Prüfungsdelegierte Ausnahmen bewilligen.
 3 Die Abmeldung von einem Modul ohne Angabe von Gründen ist
 nur bis zu dem für das betreffende Modul genannten Termin möglich.
 4 Verspätete An- und Abmeldungen werden nicht entgegengenommen. Über Ausnahmen in Härtefällen entscheidet die oder der Prüfungsdelegierte.
 
-Prüfungsverhinderung
-und Prüfungsabbruch
-
-§ 16. 1 Ist eine Kandidatin oder ein Kandidat durch einen zwingenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand
-und nicht voraussehbar war, daran gehindert, an einer Prüfung teilzunehmen, so teilt sie oder er dies dem Dekanat umgehend mit und
-reicht ein schriftliches Abmeldungsgesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat
-die Kandidatin oder der Kandidat den Rücktritt unverzüglich dem
-Dekanat beziehungsweise bei begonnenen Prüfungen der Prüferin
 4
 
-Rahmenordnung – Master of Arts (MA)
+Rahmenordnung für den Master of Arts (MA)
 
 415.423.12
 
-oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldungsgesuch bzw. die schriftliche Mitteilung ist
-innerhalb von zwei Arbeitstagen zusammen mit den entsprechenden
-Bestätigungen (z. B. Arztzeugnisse) dem Dekanat einzureichen.
+§ 16. 1 Ist eine Kandidatin oder ein Kandidat durch einen zwin- Prüfungsgenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand verhinderung
+Prüfungsund nicht voraussehbar war, daran gehindert, an einer Prüfung teil- und
+abbruch
+zunehmen, so teilt sie oder er dies dem Dekanat umgehend mit und
+reicht ein schriftliches Abmeldegesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die
+Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Dekanat beziehungsweise bei begonnenen Prüfungen der Prüferin oder dem
+Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen.
+Das Abmeldungsgesuch bzw. die schriftliche Mitteilung ist umgehend
+zusammen mit den entsprechenden Bestätigungen (z.B. Arztzeugnis)
+dem Dekanat einzureichen. Die Einzelheiten regelt die Studienordnung.4
 2 Ausgeschlossen ist die Geltendmachung von Gründen, die sich
 auf eine bereits abgelegte Prüfung beziehen, sofern diese Gründe für
 die Kandidatin oder den Kandidaten vor oder während der Prüfung
 erkennbar waren.
 3 Werden medizinische Gründe geltend gemacht, ist ein ärztliches
-Zeugnis vorzulegen. In Zweifelsfällen kann der Lehrbereich eine
-Ärztin oder einen Arzt seines Vertrauens beiziehen.
+Zeugnis vorzulegen. In Zweifelsfällen kann der Lehrbereich eine Ärztin oder einen Arzt seines Vertrauens beiziehen.
 § 17. 1 Über die Genehmigung einer Abmeldung oder eines Prü- Abmeldung und
-fungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein unentschuldigFernbleiben
-Nichtbestehen der Prüfung auf Grund der vor Abbruch erzielten tes
-von einer PrüPrüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
-fung
-2 Bleibt eine Kandidatin oder ein Kandidat ohne genehmigte
-Abmeldung oder ohne zwingenden Verhinderungs- oder Abbruchsgrund einer Prüfung fern oder wird eine begonnene Prüfung nicht fortgesetzt, so gilt die Prüfung als nicht bestanden.
+fungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein unentschuldigtes
+von
+Nichtbestehen der Prüfung aufgrund der vor Abbruch erzielten Prü- Fernbleiben
+einer Prüfung
+fungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
+2 Bleibt eine Kandidatin oder ein Kandidat ohne genehmigte Abmeldung oder ohne zwingenden Verhinderungs- oder Abbruchsgrund einer
+Prüfung fern oder wird eine begonnene Prüfung nicht fortgesetzt, so
+gilt die Prüfung als nicht bestanden.
 § 18. Wer an der Wirtschaftswissenschaftlichen Fakultät oder an Prüfungseiner anderen Hochschule in einem gleichartigen Studienfach wegen zulassung
 Nichtbestehens von Prüfungen oder wegen Nichteinhaltens von Prüfungsreglementen endgültig abgewiesen worden ist, wird zu keiner
 Prüfung mehr zugelassen.
@@ -220,107 +208,109 @@ Stelle der vorgesehenen Sprache ist mit Zustimmung der Dozentin
 oder des Dozenten des betreffenden Moduls erlaubt.
 2 Die Masterarbeit ist in deutscher oder englischer Sprache abzufassen. Der Lehrbereich kann die Abfassung in einer anderen Sprache
 bewilligen.
-§ 20. Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte Prüfungsbetrug
-Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit
-Dritten kommuniziert, die Masterarbeit nicht selbstständig verfasst hat
-oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben
-erschlichen hat, sind durch Beschluss des Fakultätsausschusses die Prüfung für nicht bestanden und allenfalls ausgestellte Leistungsausweise
-und Dokumente für ungültig zu erklären. Wurde auf Grund der für ungültig erklärten Prüfung ein Titel gemäss § 1 verliehen, so ist dieser durch
-Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
-1. 10. 06 - 54
+
+1. 4. 12 - 76
 
 5
 
 415.423.12
+Prüfungsbetrug
 
-Rahmenordnung – Master of Arts (MA)
+Rahmenordnung für den Master of Arts (MA)
+
+§ 20.4 1 Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte
+Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit
+Dritten kommuniziert, ein Plagiat einreicht, die Masterarbeit nicht
+selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige
+oder unvollständige Angaben erschlichen hat, erklärt die Fakultät den
+Leistungsausweis als nicht bestanden.
+2 Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
+3 In der Regel werden die betroffenen Prüfungen für nicht bestanden und allenfalls bereits ausgestellte Leistungsausweise und Dokumente durch Beschluss des Fakultätsausschusses für ungültig erklärt.
+Abhängig von der Schwere des Falls sind leichtere oder weitergehende
+Sanktionen möglich.
+4 Wurde aufgrund einer für ungültig erklärten Prüfung ein Titel
+gemäss § 2 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
 
 5. Zulassung
 Zulassung
 
 § 21. 1 Die Zulassung zum Masterstudium setzt grundsätzlich einen
-Bachelorabschluss in Wirtschaftswissenschaftlicher Richtung einer
-universitären Hochschule oder einen gleichwertigen Abschluss voraus.
+Bachelorabschluss in Wirtschaftswissenschaftlicher Richtung einer universitären Hochschule oder einen gleichwertigen Abschluss voraus.
 2 Inhaberinnen und Inhaber eines Bachelorabschlusses in Wirtschaftswissenschaften der Universität Zürich sind zu den Masterstudiengängen in Wirtschaftswissenschaften grundsätzlich ohne zusätzliche Bedingungen zugelassen.
 3 Entsprechende in- und ausländische universitäre Abschlüsse, die
 von der Fakultät generell oder im Einzelfall anerkannt worden sind,
 erlauben ebenfalls eine Zulassung ohne Bedingungen.
-4 Die Fakultät kann den Abschluss eines Masterstudiums vom
-Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen,
-die während des Masterstudiums erworben werden müssen (Zulassung mit Auflagen).
+4 Die Fakultät kann den Abschluss eines Masterstudiums vom Nachweis zusätzlicher Kenntnisse und Fähigkeiten abhängig machen, die
+während des Masterstudiums erworben werden müssen (Zulassung
+mit Auflagen).
 5 Von Inhaberinnen und Inhabern von Bachelordiplomen anderer
 Studienrichtungen kann vor der Zulassung der Erwerb zusätzlicher
 Kenntnisse und Fähigkeiten verlangt werden (Zulassung mit Bedingungen).
-6 Für die Zulassung zu spezialisierten Masterstudiengängen können für alle Bewerberinnen und Bewerber identische Bedingungen
-gestellt werden.
-7 Die Überprüfung der Abschlüsse für die Zulassung zum Masterstudium erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien3
-der Schweizerischen Universitätskonferenz.
+6 Für die Zulassung zu spezialisierten Masterstudiengängen können
+für alle Bewerberinnen und Bewerber identische Bedingungen gestellt
+werden.
+
+6
+
+Rahmenordnung für den Master of Arts (MA)
+
+415.423.12
+
+7 Die Überprüfung der Abschlüsse für die Zulassung zum Masterstudium erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien2 der
+Schweizerischen Universitätskonferenz.
 8 Die Studienordnung regelt die Einzelheiten.
 9 Studierende, die an einer anderen Hochschule in Wirtschaftswissenschaften in einem gleichartigen Studiengang vom Studium ausgeschlossen wurden, können nicht zugelassen werden.
 
 6. Studienstruktur
-Umfang des
-Masterstudiums
-
-§ 22. Für den Masterabschluss müssen insgesamt 120 Punkte
-erworben werden. Bei einem Vollzeitstudium entspricht dies einer
-Studiendauer von zwei Jahren.
-
-Gebiete
-
-§ 23. 1 Das Masterstudium umfasst überwiegend Module aus
+§ 22. Für den Masterabschluss müssen insgesamt 120 Punkte Umfang des
+erworben werden. Bei einem Vollzeitstudium entspricht dies einer Stu- Masterstudiums
+diendauer von zwei Jahren.
+§ 23. 1 Das Masterstudium umfasst überwiegend Module aus Gebiete
 Gebieten der Wirtschaftswissenschaften.
-
-6
-
-Rahmenordnung – Master of Arts (MA)
-
-415.423.12
-
 2 Von den total 120 Punkten sind mindestens 60 im Bereich der
 Wirtschaftswissenschaften zu erwerben. Davon können auf begründetes Gesuch hin im Hinblick auf den Erwerb des Lehrdiploms für Wirtschaft und Recht auch Punkte im Bereich der Rechtswissenschaften
 erworben werden.
 3 Die Studienordnung regelt die Einzelheiten, insbesondere legt sie
 inhaltliche Bedingungen für den Erwerb von Punkten in bestimmten
 Gebieten und Veranstaltungsformen fest.
-
 § 24. 1 Als Bestandteil des Masterstudiums ist eine Masterarbeit Masterarbeit
 im Umfang von 30 Punkten anzufertigen. Sie ist eine durch die Kandidatin oder den Kandidaten selbstständig abzufassende schriftliche
 Arbeit, welche eine Thematik der Wirtschaftswissenschaften behandelt. Die Studienordnung regelt die Einzelheiten.
-2 Die Frist für das Verfassen der Masterarbeit beträgt sechs
-Monate. Verspätet eingereichte Masterarbeiten gelten als nicht bestanden.
+2 Die Frist für das Verfassen der Masterarbeit beträgt sechs Monate. Verspätet eingereichte Masterarbeiten gelten als nicht bestanden.
 3 Wird die Kandidatin oder der Kandidat nach Antritt der Masterarbeit ganz oder teilweise arbeitsunfähig oder verhindern andere, nicht
 in der Gewalt der Kandidatin oder des Kandidaten stehende Gründe
-eine fristgerechte Abgabe der Arbeit, so entscheidet die oder der
-Prüfungsdelegierte über eine Verlängerung der Frist oder über einen
-Abbruch der Masterarbeit. Mit Bewilligung abgebrochene Masterarbeiten gelten als nicht angetreten.
+eine fristgerechte Abgabe der Arbeit, so entscheidet die oder der Prüfungsdelegierte über eine Verlängerung der Frist oder über einen Abbruch der Masterarbeit. Mit Bewilligung abgebrochene Masterarbeiten gelten als nicht angetreten.
+
+1. 4. 12 - 76
+
+7
+
+415.423.12
+
+Rahmenordnung für den Master of Arts (MA)
 
 7. Studienabschluss
-§ 25. 1 Wenn eine Kandidatin oder ein Kandidat die für den Anmeldung
-Masterabschluss erforderlichen Studienleistungen erbracht hat, mel- zum Masterabschluss
-det sie oder er sich im Dekanat für den Masterabschluss an.
+Anmeldung
+zum Masterabschluss
+
+§ 25. 1 Wenn eine Kandidatin oder ein Kandidat die für den Masterabschluss erforderlichen Studienleistungen erbracht hat, meldet sie
+oder er sich im Dekanat für den Masterabschluss an.
 2 Für den Masterabschluss können nur Punkte angerechnet werden, deren Erwerb nicht mehr als fünf Jahre zurückliegt. Stichtage sind
 der Tag der Anmeldung zum Masterabschluss einerseits und der letzte
 Tag des Semesters, in dem ein Punkt erworben wurde, anderseits.
 3 In begründeten Fällen kann die oder der Prüfungsdelegierte die
 Anrechnung von Punkten, die zu einem früheren Zeitpunkt erworben
 worden sind, bewilligen.
-§ 26. 1 Das Masterstudium ist erfolgreich abgeschlossen, wenn Masterabschluss
+
+Masterabschluss
+
+§ 26. 1 Das Masterstudium ist erfolgreich abgeschlossen, wenn
 unter Einhaltung der in der Studienordnung genannten Bedingungen
 insgesamt mindestens 120 Punkte erworben worden sind, die gemäss
 § 25 Abs. 2 anrechenbar sind.
-1. 10. 06 - 54
-
-7
-
-415.423.12
-
-Rahmenordnung – Master of Arts (MA)
-
-2 Über die erforderliche Mindestpunktzahl hinaus können bis zu 30
-weitere Punkte für den Masterabschluss angerechnet werden, sofern
-die in dieser Rahmenordnung und der Studienordnung genannten
-Bedingungen erfüllt sind.
+2 Über die erforderliche Mindestpunktzahl hinaus können bis zu
+30 weitere Punkte für den Masterabschluss angerechnet werden, sofern
+die in dieser Rahmenordnung und der Studienordnung genannten Bedingungen erfüllt sind.
 
 Benotung und
 Prädikate
@@ -329,7 +319,7 @@ Prädikate
 den Masterabschluss angerechneten bestandenen benoteten Module
 des Masterstudiums. Die Berechnung des Notendurchschnitts erfolgt
 exakt, das Ergebnis wird auf zwei Nachkommastellen gerundet.
-2 Für besonders gute Abschlüsse werden auf Grund der erzielten
+2 Für besonders gute Abschlüsse werden aufgrund der erzielten
 Notendurchschnitte folgende Prädikate verliehen:
 – 5,5 bis 6: summa cum laude (mit Auszeichnung)
 – 5 bis unter 5,5: magna cum laude (sehr gut)
@@ -337,87 +327,72 @@ Notendurchschnitte folgende Prädikate verliehen:
 Endgültige
 Abweisung
 
-§ 28. 1 Wird die Masterarbeit auch im Wiederholungsfall als
-ungenügend bewertet oder sind in anderen Modulen, die für den
-Masterabschluss anrechenbar sind insgesamt mehr als neun Fehlversuche gemäss § 11 unternommen worden, so hat die betreffende
-Kandidatin oder der betreffende Kandidat die geforderten Studienleistungen endgültig nicht erbracht und wird vom Masterstudium der
-Wirtschaftswissenschaften ausgeschlossen.
+§ 28. 1 Wird die Masterarbeit auch im Wiederholungsfall als ungenügend bewertet oder sind in anderen Modulen, die für den Masterabschluss anrechenbar sind insgesamt mehr als neun Fehlversuche
+gemäss § 11 unternommen worden, so hat die betreffende Kandidatin
+oder der betreffende Kandidat die geforderten Studienleistungen endgültig nicht erbracht und wird vom Masterstudium der Wirtschaftswissenschaften ausgeschlossen.
 2 Werden Studienleistungen im Umfang von mehr als 20 Punkten
 gemäss § 13 angerechnet, so reduziert sich die Zahl der Fehlversuche
 auf sieben. Details regelt die Studienordnung.
 
-Mindestleistungen bei
-Anrechnung
-
-§ 29. Wenn Studienleistungen, die an einer anderen Hochschule
-oder in einem anderen Studiengang erbracht worden sind, für den
-Masterabschluss angerechnet werden, so gelten zusätzlich zu den
-allgemeinen Bestimmungen von § 11 die folgenden Bedingungen:
-a. Mindestens 48 Punkte müssen an der Universität Zürich erworben
-werden, davon mindestens 30 in Wirtschaftswissenschaften.
-b. Die Masterarbeit muss gemäss den Bestimmungen dieser Rahmenordnung sowie der Studienordnung angefertigt werden. Die
-Punkte für die Masterarbeit können nicht auf die gemäss lit. a
-erforderlichen Punkte angerechnet werden.
-
-Leistungen vor
-Aufnahme des
-Masterstudiums
-
-§ 30. 1 Studienleistungen, die vor Aufnahme des Masterstudiums
-erbracht wurden, kann die oder der Prüfungsdelegierte für den
-Masterabschluss anrechnen, wenn es sich um Leistungen auf dem
-Niveau des Masterstudiums handelt.
-2 Für einen Bachelorabschluss angerechnete Punkte können nicht
-nochmals für das Masterstudium angerechnet werden.
-
 8
 
-Rahmenordnung – Master of Arts (MA)
+Rahmenordnung für den Master of Arts (MA)
 
 415.423.12
 
+§ 29. Wenn Studienleistungen, die an einer anderen Hochschule Mindestoder in einem anderen Studiengang erbracht worden sind, für den leistungen bei
+Masterabschluss angerechnet werden, so gelten zusätzlich zu den all- Anrechnung
+gemeinen Bestimmungen von § 11 die folgenden Bedingungen:
+a. Mindestens 48 Punkte müssen an der Universität Zürich erworben
+werden, davon mindestens 30 in Wirtschaftswissenschaften.
+b. Die Masterarbeit muss gemäss den Bestimmungen dieser Rahmenordnung sowie der Studienordnung angefertigt werden. Die Punkte
+für die Masterarbeit können nicht auf die gemäss lit. a erforderlichen Punkte angerechnet werden.
+§ 30. 1 Studienleistungen, die vor Aufnahme des Masterstudiums Leistungen vor
+erbracht wurden, kann die oder der Prüfungsdelegierte für den Mas- Aufnahme des
+terabschluss anrechnen, wenn es sich um Leistungen auf dem Niveau Masterstudiums
+des Masterstudiums handelt.
+2 Für einen Bachelorabschluss angerechnete Punkte können nicht
+nochmals für das Masterstudium angerechnet werden.
+
 8. Zeugnis (Academic Record), Urkunde und Diplomzusatz
 § 31. Die Absolventinnen und Absolventen des Masterstudiums Dokumente
-erhalten drei Dokumente: das Zeugnis (Academic Record), die Urkunde
-und den Diplomzusatz (Diploma Supplement).
-§ 32. 1 Nach der Promotionssitzung des Fakultätsausschusses Zeugnis
-wird der Kandidatin oder dem Kandidaten ein Zeugnis (Academic
-Record) zugestellt. Dieses enthält die Ergebnisse sämtlicher gemäss
-§ 26 für den Masterabschluss angerechneten Module sowie den dabei
-erzielten Notendurchschnitt. Ferner werden mit entsprechenden
-Kennzeichnungen alle nicht bestandenen Module sowie alle an der
-Universität Zürich bestandenen, aber nicht für den Masterabschluss
-angerechneten Module des Masterstudiums ausgewiesen.
-2 Das Zeugnis (Academic Record) gilt als Ausweis über den
-bestandenen Masterabschluss.
-§ 33. 1 Die Ernennung zum Master of Arts erfolgt durch die Ernennung
-Aushändigung der unterzeichneten Urkunde.
+erhalten drei Dokumente: das Zeugnis (Academic Record), die Urkunde und den Diplomzusatz (Diploma Supplement).
+§ 32. 1 Nach der Promotionssitzung des Fakultätsausschusses wird Zeugnis
+der Kandidatin oder dem Kandidaten ein Zeugnis (Academic Record)
+zugestellt. Dieses enthält die Ergebnisse sämtlicher gemäss § 26 für
+den Masterabschluss angerechneter Module sowie den dabei erzielten
+Notendurchschnitt. Ferner werden mit entsprechenden Kennzeichnungen alle an der Universität bestandenen, aber nicht für den Masterabschluss angerechneten Module des Masterstudiums ausgewiesen.4
+2 Das Zeugnis (Academic Record) gilt als Ausweis über den bestandenen Masterabschluss.
+§ 33. 1 Die Ernennung zum Master of Arts erfolgt durch die Aus- Ernennung
+händigung der unterzeichneten Urkunde.
 2 Diese trägt das Siegel der Universität und der Fakultät sowie die
 Unterschriften der Rektorin oder des Rektors und der Dekanin oder
 des Dekans.
-3 Mit der Urkunde wird eine durch die Universität autorisierte
-englische Übersetzung der Urkunde abgegeben.
-§ 34. Der Diplomzusatz (Diploma supplement) ist eine standar- Diplomzusatz
-disierte Erläuterung des Studienabschlusses. Er wird zusammen mit
-der Urkunde in deutscher und englischer Sprache abgegeben.
+3 Mit der Urkunde wird eine durch die Universität autorisierte englische Übersetzung der Urkunde abgegeben.
 
-9. Schluss- und Übergangsbestimmungen
-§ 35. Fälle, die von dieser Rahmenordnung nicht oder nicht Sonderfälle
-ausreichend erfasst sind, werden durch Beschluss des Lehrbereichs
-geregelt.
-§ 36. 1 Studierende im Hauptfach, die noch nach der Prüfungs- Übergangsund Promotionsordnung für das Lizenziatsstudium und das Doktorat und Übertrittsin Ökonomie an der Wirtschaftswissenschaftlichen Fakultät der Uni- bestimmungen
-versität Zürich vom 26. Februar 2001 (PPO 2001)2 studieren, können
-ihr Studium noch nach PPO 2001 abschliessen, sofern sie das Lizenziat
-bis spätestens 30. April 2010 erwerben.
-
-1. 10. 06 - 54
+1. 4. 12 - 76
 
 9
 
 415.423.12
+Diplomzusatz
 
-Rahmenordnung – Master of Arts (MA)
+Rahmenordnung für den Master of Arts (MA)
 
+§ 34. Der Diplomzusatz (Diploma supplement) ist eine standardisierte Erläuterung des Studienabschlusses. Er wird zusammen mit
+der Urkunde in deutscher und englischer Sprache abgegeben.
+
+9. Schluss- und Übergangsbestimmungen
+Sonderfälle
+
+§ 35. Fälle, die von dieser Rahmenordnung nicht oder nicht ausreichend erfasst sind, werden durch Beschluss des Lehrbereichs geregelt.
+
+Übergangsund Übertrittsbestimmungen
+
+§ 36. 1 Studierende im Hauptfach, die noch nach der Prüfungsund Promotionsordnung für das Lizenziatsstudium und das Doktorat
+in Ökonomie an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001) studieren, können
+ihr Studium noch nach PPO 2001 abschliessen, sofern sie das Lizenziat
+bis spätestens 30. April 2010 erwerben.
 2 Studierende des Lizenziatsstudiums werden nach PPO 2001 zum
 Masterstudium in Wirtschaftswissenschaften zugelassen wenn sie:
 a. die Vorprüfung bestanden und
@@ -433,16 +408,25 @@ Lizenziatsstudium nach PPO 2001 wird kein Bachelorabschluss vergeben.
 in Ökonomie gelten ferner die Bestimmungen der PPO 2001 für das
 Doktorat in Ökonomie weiter.
 
-Inkrafttreten
+10
 
-§ 37. Die vorliegende Rahmenordnung tritt auf den 1. September
+Rahmenordnung für den Master of Arts (MA)
+
+415.423.12
+
+§ 37. Die vorliegende Rahmenordnung tritt auf den 1. September Inkrafttreten
 2006 in Kraft.
 
 1
 
 OS 61, 164.
-LS 415.423.1.
-3 SR 414.205.1.
+SR 414.205.1.
+3 Eingefügt durch URB vom 12. Dezember 2011 (OS 67, 60; ABl 2011, 3891).
+In Kraft seit 1. März 2012.
+4 Fassung gemäss URB vom 12. Dezember 2011 (OS 67, 60; ABl 2011, 3891). In
+Kraft seit 1. März 2012.
 2
 
-10
+1. 4. 12 - 76
+
+11
