@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.423.22"
 title: "Rahmenordnung für den Master of Science (MSc) in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-09-01"
-source: "https://zh.odat.ch/cc/415.423.22-054.html"
+version: "2012-03-01"
+source: "https://zh.odat.ch/cc/415.423.22-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23350"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -54,7 +54,7 @@ Die Fakultät erlässt eine Studienordnung, in der insbesondere die Anforderunge
 
 ###### § 6 Module
 
-<sup>1</sup> Die Lerninhalte werden in inhaltlich und zeitlich kohärente Einheiten, die so genannten Module, gegliedert.
+<sup>1</sup> Die Lerninhalte werden in inhaltlich und zeitlich kohärente Einheiten, die sogenannten Module, gegliedert.
 
 <sup>2</sup> Für jedes bestandene Modul wird eine Anzahl von Kreditpunkten vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
 
@@ -104,9 +104,13 @@ Für jedes Modul wird in geeigneter Form bekannt gegeben, welche Qualifikationen
 
 ###### § 12 Leistungsausweis
 
-<sup>1</sup> Nach Ende jedes Semesters erhalten die Studierenden vom Lehrbereichssekretariat einen Leistungsausweis (Transcript of Records) ihrer bisherigen Studienleistungen. Dieser enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen Punkten und Noten. Sie weist sowohl die bestandenen wie auch die nicht bestandenen Module aus.
+<sup>1</sup> Nach Ende jedes Semesters erhalten die Studierenden einen Leistungsausweis («Transcript of Records») ihrer bisherigen Studienleistungen. Dieser enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen Punkten und Noten. Er weist sowohl die bestandenen als auch die nicht bestandenen Module aus.[^2]
 
 <sup>2</sup> Allfällige Unstimmigkeiten bezüglich der neu ausgewiesenen Leistungen sind dem Dekanat innerhalb von 30 Tagen schriftlich anzuzeigen. Der Entscheid des Dekanats unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+
+###### § 12a[^3] Prüfungseinsicht
+
+Zur Sicherstellung der Geheimhaltung von Prüfungsfragen können die Herausgabe der Prüfungsunterlagen und die Herstellung von Kopien oder Abschriften eingeschränkt oder verweigert sowie die Dauer der Einsichtnahme beschränkt werden.
 
 # 3. Anerkennung von Leistungen
 
@@ -136,7 +140,7 @@ Als Prüfung im Sinne dieser Rahmenordnung gilt jeder Bestandteil eines Leistung
 
 ###### § 16 Prüfungsverhinderung und Prüfungsabbruch
 
-<sup>1</sup> Ist eine Kandidatin oder ein Kandidat durch einen zwingenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand und nicht voraussehbar war, daran gehindert, an einer Prüfung teilzunehmen, so teilt sie oder er dies dem Lehrbereichssekretariat umgehend mit und reicht ein schriftliches Abmeldungsgesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Lehrbereichssekretariat beziehungsweise bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldungsgesuch bzw. die schriftliche Mitteilung ist innerhalb von zwei Arbeitstagen zusammen mit den entsprechenden Bestätigungen (z. B. Arztzeugnisse) dem Lehrbereichssekretariat einzureichen.
+<sup>1</sup> Ist eine Kandidatin oder ein Kandidat durch einen zwingenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand und nicht voraussehbar war, daran gehindert, an einer Prüfung teilzunehmen, so teilt sie oder er dies dem Lehrbereichssekretariat umgehend mit und reicht ein schriftliches Abmeldegesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Lehrbereichssekretariat beziehungsweise bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldegesuch bzw. die schriftliche Mitteilung ist umgehend zusammen mit den entsprechenden Bestätigungen (z.B. Arztzeugnis) dem Lehrbereichssekretariat einzureichen. Die Einzelheiten regelt die Studienordnung.[^2]
 
 <sup>2</sup> Ausgeschlossen ist die Geltendmachung von Gründen, die sich auf eine bereits abgelegte Prüfung beziehen, sofern diese Gründe für die Kandidatin oder den Kandidaten vor oder während der Prüfung erkennbar waren.
 
@@ -144,7 +148,7 @@ Als Prüfung im Sinne dieser Rahmenordnung gilt jeder Bestandteil eines Leistung
 
 ###### § 17 Abmeldung und unentschuldigtes Fernbleiben von einer Prüfung
 
-<sup>1</sup> Über die Genehmigung einer Abmeldung oder eines Prüfungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein Nichtbestehen der Prüfung auf Grund der vor Abbruch erzielten Prüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
+<sup>1</sup> Über die Genehmigung einer Abmeldung oder eines Prüfungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein Nichtbestehen der Prüfung aufgrund der vor Abbruch erzielten Prüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
 
 <sup>2</sup> Bleibt eine Kandidatin oder ein Kandidat ohne genehmigte Abmeldung oder ohne zwingenden Verhinderungs- oder Abbruchsgrund einer Prüfung fern oder wird eine begonnene Prüfung nicht fortgesetzt, so gilt die Prüfung als nicht bestanden.
 
@@ -158,9 +162,15 @@ Wer an der Wirtschaftswissenschaftlichen Fakultät oder an einer anderen Hochsch
 
 <sup>2</sup> Die Masterarbeit ist in deutscher oder englischer Sprache abzufassen. Der Lehrbereich kann die Abfassung in einer anderen Sprache bewilligen.
 
-###### § 20 Prüfungsbetrug
+###### § 20[^2] Betrugshandlungen
 
-Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit Dritten kommuniziert, die Masterarbeit nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, sind durch Beschluss des Fakultätsausschusses die Prüfung für nicht bestanden und allenfalls ausgestellte Leistungsausweise und Dokumente für ungültig zu erklären. Wurde auf Grund der für ungültig erklärten Prüfung ein Titel gemäss § 1 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
+<sup>1</sup> Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit Dritten kommuniziert, Plagiate einreicht, die Masterarbeit nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt die Fakultät den Leistungsausweis als nicht bestanden.
+
+<sup>2</sup> Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
+
+<sup>3</sup> In der Regel werden die betroffenen Prüfungen für nicht bestanden und allenfalls bereits ausgestellte Leistungsausweise und Dokumente durch Beschluss des Fakultätsausschusses für ungültig erklärt. Abhängig von der Schwere des Falls sind leichtere oder weitergehende Sanktionen möglich.
+
+<sup>4</sup> Wurde aufgrund einer für ungültig erklärten Prüfung ein Titel gemäss § 2 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
 
 # 5. Zulassung
 
@@ -178,7 +188,7 @@ Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, 
 
 <sup>6</sup> Für die Zulassung zu spezialisierten Masterstudiengängen können für alle Bewerberinnen und Bewerber identische Bedingungen gestellt werden.
 
-<sup>7</sup> Die Überprüfung der Abschlüsse für die Zulassung zum Masterstudium erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien[^2] der Schweizerischen Universitätskonferenz.
+<sup>7</sup> Die Überprüfung der Abschlüsse für die Zulassung zum Masterstudium erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien[^4] der Schweizerischen Universitätskonferenz.
 
 <sup>8</sup> Die Studienordnung regelt die Einzelheiten.
 
@@ -224,7 +234,7 @@ Für den Masterabschluss müssen insgesamt 120 Punkte erworben werden. Bei einem
 
 <sup>1</sup> Der Notendurchschnitt ergibt sich aus dem mit der jeweiligen Punktzahl gewichteten Durchschnitt der Einzelnoten aller für den Masterabschluss angerechneten bestandenen benoteten Module des Masterstudiums. Die Berechnung des Notendurchschnitts erfolgt exakt, das Ergebnis wird auf zwei Nachkommastellen gerundet.
 
-<sup>2</sup> Für besonders gute Abschlüsse werden auf Grund der erzielten Notendurchschnitte folgende Prädikate verliehen:
+<sup>2</sup> Für besonders gute Abschlüsse werden aufgrund der erzielten Notendurchschnitte folgende Prädikate verliehen:
 
 - 5,5 bis 6: summa cum laude (mit Auszeichnung)
 - 5 bis unter 5,5: magna cum laude (sehr gut)
@@ -280,7 +290,7 @@ Fälle, die von dieser Rahmenordnung nicht oder nicht ausreichend erfasst sind, 
 
 ###### § 36 Übergangsbestimmungen
 
-<sup>1</sup> Studierende, welche noch nach der Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^3] studieren, können ihr Studium noch nach PPO 2001 abschliessen, sofern sie das Diplom bis spätestens 30. April 2010 erwerben.
+<sup>1</sup> Studierende, welche noch nach der Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001) studieren, können ihr Studium noch nach PPO 2001 abschliessen, sofern sie das Diplom bis spätestens 30. April 2010 erwerben.
 
 <sup>2</sup> Alternativ werden Studierende des Diplomstudiums nach PPO 2001 unter den folgenden Bedingungen zum Masterstudium in Informatik zugelassen:
 
@@ -301,5 +311,6 @@ Fälle, die von dieser Rahmenordnung nicht oder nicht ausreichend erfasst sind, 
 Die vorliegende Rahmenordnung tritt auf den 1. September 2006 in Kraft.
 
 [^1]: OS 61, 174.
-[^2]: SR 414.205.1.
-[^3]: LS 415.423.1.
+[^2]: Fassung gemäss URB vom 12. Dezember 2011 (OS 67, 65; ABl 2011, 3901). In Kraft seit 1. März 2012.
+[^3]: Eingefügt durch URB vom 12. Dezember 2011 (OS 67, 65; ABl 2011, 3901). In Kraft seit 1. März 2012.
+[^4]: SR 414.205.1.
