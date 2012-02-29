@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 30.03"
 title: "Règlement d’application de l'article 8A de la loi sur les droits d'enregistrement"
 lang: "fr"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/170114/fr"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/170115/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30912"
 format: "pdf"
 ---
@@ -27,20 +27,19 @@ Chapitre I Indexation annuelle
 Art. 1 Indexation des montants légaux
 Indice déterminant
 
-1 Les montants fixés à l'article 8A, alinéa 1, de la loi sont adaptés à l'évolution annuelle de l'indice genevois des prix de la construction (avril 2003 = 100), indice agrégé « bâtiment », du
-mois d'octobre de l'année précédente.
-2 Le niveau de l'indice pour l'année de référence 2004 est celui d'octobre 2003, qui s'élève à 100,5 points.
+1 Les montants fixés à l'article 8A, alinéa 1, de la loi sont adaptés à l'évolution annuelle de l'indice genevois des prix de la construction (octobre 2010 = 100), indice agrégé
+« bâtiment », du mois d'octobre de l'année précédente.(8)
+2 Le niveau de l'indice pour l'année de référence 2004 est celui d'octobre 2003, qui s'élève à 86,8 points. (8)
 Adaptation périodique et publication
 
 3 L'adaptation est calculée au mois de janvier de chaque année, la première fois en 2005.
 4 Les montants indexés, arrondis au franc, sont publiés dans le présent règlement; ils sont applicables pour les actes instrumentés et les opérations effectuées dès le 1 er mars de
 chaque année.
-Adaptation au 1er mars 2011
-
-5 Pour l'adaptation en 2011, le niveau de l'indice s'élève à 115,7 points. (7)
+Adaptation au 1er mars 2012
+5 Pour l'adaptation en 2012, le niveau de l'indice s'élève à 101,9 points. (8)
 6 Les montants indexés s'élèvent à :
-a) valeur maximale des opérations : 1 151 244 F;
-b) réduction du droit de vente : 17 269 F. (7)
+a) valeur maximale des opérations : 1 173 963 F;
+b) réduction du droit de vente : 17 609 F. (8)
 
 Chapitre II Réduction des droits
 Art. 2 Actes et opérations visés par la loi
@@ -121,6 +120,7 @@ Entrée en vigueur
 18.02.2009
 17.02.2010
 16.02.2011
+22.02.2012
 
 01.03.2005
 01.03.2006
@@ -129,6 +129,7 @@ Entrée en vigueur
 01.03.2009
 01.03.2010
 01.03.2011
+01.03.2012
 
 Modifications :
 1. n. : 1/5, 1/6
@@ -138,3 +139,4 @@ Modifications :
 5. n.t. : 1/5, 1/6
 6. n.t. : 1/5, 1/6
 7. n.t. : 1/5, 1/6
+8. n.t. : 1/1, 1/2, 1/5, 1/6
