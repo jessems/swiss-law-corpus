@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/46_46_46"
 title: "Verordnung vom 9. Dezember 1985 über Geburtsgebrechen (GgV)"
 short: "GgV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20100101-de-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20120301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20120301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.232.21
 
 (GgV)
-vom 9. Dezember 1985 (Stand am 1. Januar 2010)
+vom 9. Dezember 1985 (Stand am 1. März 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 13 des Bundesgesetzes vom 19. Juni 19591
@@ -55,8 +55,7 @@ Art. 3
 
 Ende des Anspruchs
 
-Der Anspruch auf Behandlung eines Geburtsgebrechens erlischt am Ende des
-Monats, in dem der Versicherte das 20. Altersjahr zurückgelegt hat, selbst wenn eine
+Der Anspruch auf Behandlung eines Geburtsgebrechens erlischt am Ende des Monats, in dem der Versicherte das 20. Altersjahr zurückgelegt hat, selbst wenn eine
 vor diesem Zeitpunkt begonnene Massnahme fortgeführt wird.
 
 AS 1986 46
@@ -141,6 +140,21 @@ Angeborene Hautaplasien, sofern Operation oder Spitalbehandlung notwendig ist
 
 Amastia congenita und Athelia congenita
 
+4
+
+Bereinigt gemäss Ziff. I der V des EDI vom 30. Okt. 1989 (AS 1989 2367),
+28. Sept. 1993 (AS 1993 2835), 21. Sept. 1994 (AS 1994 2253), 25. Sept. 1995
+(AS 1995 5244), 9. Sept. 1997 (AS 1997 2226), 4. Sept. 1998 (AS 1998 2731),
+25. Juni 1999 (AS 1999 2402), 10. Juli 2000 (AS 2000 2754), 11. Sept. 2002
+(AS 2002 4232), 1. Dez. 2004 (AS 2004 4977), vom 24. Nov. 2009 (AS 2009 6553) und
+vom 3. Febr. 2012, in Kraft seit 1. März 2012 (AS 2012 801).
+
+3
+
+831.232.21
+
+Invalidenversicherung
+
 II. Skelett
 A. Systemerkrankungen des Skeletts
 121.
@@ -151,21 +165,6 @@ epiphysaria multiplex)
 122.
 
 Enchondromatose
-
-4
-
-Bereinigt gemäss Ziff. I der V des EDI vom 30. Okt. 1989 (AS 1989 2367),
-28. Sept. 1993 (AS 1993 2835), 21. Sept. 1994 (AS 1994 2253), 25. Sept. 1995
-(AS 1995 5244), 9. Sept. 1997 (AS 1997 2226), 4. Sept. 1998 (AS 1998 2731),
-25. Juni 1999 (AS 1999 2402), 10. Juli 2000 (AS 2000 2754), 11. Sept. 2002
-(AS 2002 4232), 1. Dez. 2004 (AS 2004 4977) und vom 24. Nov. 2009, in Kraft seit
-1. Jan. 2010 (AS 2009 6553).
-
-3
-
-831.232.21
-
-Invalidenversicherung
 
 123.
 
@@ -259,6 +258,12 @@ Coxa antetorta aut retrotorta congenita, sofern Operation notwendig ist
 
 Angeborene Pseudarthrosen der Extremitäten
 
+4
+
+Geburtsgebrechen
+
+831.232.21
+
 174.
 
 …
@@ -272,13 +277,7 @@ Amelien, Dysmelien und Phokomelien
 Übrige angeborene Defekte und Missbildungen der Extremitäten, sofern
 Operation, Apparateversorgung oder Gipsverband notwendig sind
 
-4
-
-Geburtsgebrechen
-
 178.
-
-831.232.21
 
 Angeborene Tibia-Innen- und Aussentorsion, ab vollendetem vierten
 Lebensjahr, sofern Operation notwendig ist
@@ -360,6 +359,12 @@ Angeborene Nasen- und Lippenfistel
 
 Proboscis lateralis
 
+5
+
+831.232.21
+
+Invalidenversicherung
+
 205.
 
 Angeborene Dysplasie der Zähne, sofern mindestens 12 Zähne der zweiten
@@ -369,12 +374,6 @@ Dentition nach Durchbruch hochgradig befallen sind, bei der Odontodysplasie (gho
 
 Anodontia totalis congenita oder Anodontia partialis congenita bei Nichtanlage von mindestens zwei nebeneinander liegenden bleibenden Zähnen
 oder vier bleibenden Zähnen pro Kiefer, exklusive Weisheitszähne
-
-5
-
-831.232.21
-
-Invalidenversicherung
 
 207.
 
@@ -433,6 +432,12 @@ ist
 
 Angeborene Zungenzysten und -Tumoren
 
+6
+
+Geburtsgebrechen
+
+831.232.21
+
 216
 
 Angeborene Speicheldrüsen- und Speichelgangaffektionen
@@ -446,12 +451,6 @@ oder mindestens zwei nebeneinanderliegende Zähne im Bereich der
 Prämolaren und Molaren (exkl. Weisheitszähne) der zweiten Dentition
 betroffen sind, fehlende Anlagen (exkl. Weisheitszähne) sind retinierten und
 ankylosierten Zähnen gleichgestellt.
-
-6
-
-Geburtsgebrechen
-
-831.232.21
 
 V. Hals
 231.
@@ -511,6 +510,12 @@ IX. Speiseröhre, Magen und Darm
 
 Atresia et stenosis oesophagi congenita et fistula oesophagotrachealis
 
+7
+
+831.232.21
+
+Invalidenversicherung
+
 272.
 
 Megaoesophagus congenitus
@@ -542,11 +547,6 @@ Aganglionose und Ganglienzell-Anomalien des Dick- oder Dünndarms
 279.
 
 Coeliakie infolge kongenitaler Gliadinintoleranz
-7
-
-831.232.21
-
-Invalidenversicherung
 
 280.
 
@@ -613,6 +613,12 @@ Angeborene Herz- und Gefässmissbildungen
 
 Angeborene intestinale Lymphangiektasie
 
+8
+
+Geburtsgebrechen
+
+831.232.21
+
 XIII. Milz, Blut und reticuloendotheliales System
 321.
 
@@ -633,13 +639,7 @@ Hämoglobinopathien)
 Angeborene Koagulopathien und Thrombozytopathien (Hämophilien und
 andere Defekte von Gerinnungsfaktoren)
 
-8
-
-Geburtsgebrechen
-
 325.
-
-831.232.21
 
 Hyperbilirubinaemia neonati verschiedener Ursache, sofern Blutaustauschtransfusion vorgenommen werden musste
 
@@ -723,6 +723,11 @@ Fistula vesico-umbilicalis et cystis congenita urachi
 354.
 
 Fistulae recto-urogenitales congenitae
+9
+
+831.232.21
+
+Invalidenversicherung
 
 355.
 
@@ -746,13 +751,7 @@ angeborene Stenose der Vagina
 
 Hermaphroditismus verus und Pseudohermaphroditismus
 
-9
-
-831.232.21
-
 361.
-
-Invalidenversicherung
 
 Doppelbildungen des weiblichen Genitale (Uterus bicornis unicollis seu
 bicollis, Uterus unicollis und Uterus duplex mit oder ohne Vagina duplex)
@@ -795,8 +794,8 @@ Angeborene Epilepsie (ausgenommen Formen, bei denen eine antikonvulsive Therapie
 
 390.
 
-Angeborene cerebrale Lähmungen (spastisch, dyskinetisch [dyston,
-choreo-athetoid], ataktisch)
+Angeborene cerebrale Lähmungen (spastisch, dyskinetisch dyston,
+choreo-athetoid, ataktisch
 
 395.
 
@@ -821,25 +820,26 @@ XVI. Psychische Erkrankungen und schwere Entwicklungsrückstände
 
 …
 
+10
+
+Geburtsgebrechen
+
+831.232.21
+
 403.
 
 Kongenitale Oligophrenie (nur Behandlung erethischen und apathischen
 Verhaltens)
 
-10
-
-Geburtsgebrechen
-
 404.
 
-831.232.21
-
-Kongenitale Hirnstörungen mit vorwiegend psychischen und kognitiven
-Symptomen bei normaler Intelligenz (kongenitales infantiles Psychosyndrom,
-kongenitales hirndiffuses psychoorganisches Syndrom, kongenitales
-hirnlokales Psychosyndrom), sofern sie mit bereits gestellter Diagnose als
-solche vor Vollendung des 9. Altersjahres behandelt worden sind
-(kongenitale Oligophrenie ist ausschliesslich als Ziff. 403 zu behandeln)
+Störungen des Verhaltens bei Kindern mit normaler Intelligenz, im Sinne
+krankhafter Beeinträchtigung der Affektivität oder Kontaktfähigkeit,
+bei Störungen des Antriebes, des Erfassens, der perzeptiven Funktionen,
+der Wahrnehmung, der Konzentrationsfähigkeit sowie der Merkfähigkeit,
+sofern sie mit bereits gestellter Diagnose als solche vor der Vollendung
+des 9. Altersjahres auch behandelt worden sind; kongenitale Oligophrenie ist
+ausschliesslich als Ziffer 403 zu behandeln.
 
 405.
 
@@ -853,8 +853,7 @@ Frühkindliche primäre Psychosen, sofern diese bis zum vollendeten
 
 XVII. Sinnesorgane
 a. Auge
-Wird die Anerkennung als Geburtsgebrechen von einem bestimmten Grad der
-Visusverminderung abhängig gemacht, so ist der entsprechende Wert nach erfolgter
+Wird die Anerkennung als Geburtsgebrechen von einem bestimmten Grad der Visusverminderung abhängig gemacht, so ist der entsprechende Wert nach erfolgter
 optischer Korrektur massgebend. Ist der Visus nicht messbar und kann das betreffende Auge nicht zentral fixieren, so gilt ein Visus von 0,2 oder weniger (Ziff. 416,
 417, 418, 419, 423, 425, 427).
 411.
@@ -905,15 +904,15 @@ Coats)
 
 Retinoblastom
 
-422.
-
-Angeborene tapetoretinale Degenerationen
-
 11
 
 831.232.21
 
 Invalidenversicherung
+
+422.
+
+Angeborene tapetoretinale Degenerationen
 
 423.
 
