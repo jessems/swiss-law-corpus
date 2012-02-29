@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/108358/fr"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/108373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -2167,8 +2167,17 @@ e
 prend toutes les autres dispositions nécessaires à l'exécution d'office du remaniement parcellaire
 (art. 123, 3e al. LC [RSB 721.0]).
 
-Art. 104
-... [Abrogé le 26. 10. 1994]
+Art. 104 [Teneur du 7. 12. 2011]
+5. Communication de données à l'Office des affaires communales et de l'organisation du territoire [Teneur
+du 7. 12. 2011]
+1 La Direction des travaux publics, des transports et de l'énergie accorde aux services compétents de
+
+l'Office des affaires communales et de l'organisation du territoire le droit de consulter par une procédure
+d'appel électronique la banque de données de ses décisions sur recours pour l'accomplissement des
+tâches prévues à l'article 49 du décret concernant la procédure d'octroi du permis de construire [RSB
+725.1].
+2 L'utilisation des données est régie par la législation sur la protection des données.
+
 Art. 105
 6. Validité du permis de construire pour les ayants cause (art. 42, 1er al. LC) [Ancien titre marginal 5]
 1 Sont accordés, eu égard à des conditions prouvées au sens de l’article 42, alinéa1 LC, les permis de
@@ -2205,7 +2214,6 @@ remplies pour les ayants cause également; au besoin, elle entend préalablement
 5 Les décisions rendues selon le 4e alinéa peuvent être attaquées au même titre que celles qui portent sur
 
 l'octroi du permis de construire. [Teneur du 26. 10. 1994]
-
 Art. 106
 ... [Abrogé le 26. 10. 1994]
 Art. 107
@@ -2262,6 +2270,7 @@ chaussées est habilité à créer des zones réservées pour les plans de route
 des eaux au sens de l'article 62 LC [RSB 721.0]. [Introduit le 29. 10. 1997]
 Art. 109a [Introduit le 10. 6. 1998]
 1.2 Demande préalable
+
 1 Au début des travaux d'aménagement, les communes peuvent demander à l'Office des affaires
 
 communales et de l'organisation du territoire de leur communiquer les consignes et les paramètres fixés
@@ -2272,7 +2281,6 @@ périmètre pris en compte.
 
 spécialisés qui sont concernés afin qu'ils lui communiquent leurs consignes dans un délai d'un mois; il
 coordonne ensuite les informations et les transmet à l'autorité chargée de l'aménagement.
-
 Art. 110
 1.3 Entrée en vigueur; droit à la consultation [Teneur du 10. 6. 1998]
 1 Les plans et prescriptions des communes et des régions d’aménagement ou des conférences
@@ -2349,6 +2357,7 @@ Art. 112
 
 rapport sur l'information et la participation de la population doivent être adressés en six exemplaires
 chacun à l'Office des affaires communales et de l'organisation du territoire [Teneur du 10. 11. 1993] ; celui-ci
+
 informe la commune de l'existence et de la nature des éléments faisant éventuellement obstacle à
 l'approbation.
 2 Une fois la décision prise par l'organe communal compétent, le conseil communal adresse le plan
@@ -2357,7 +2366,6 @@ directeur et le rapport technique en six exemplaires chacun à l'Office des affa
 l'organisation du territoire [Teneur du 10. 11. 1993] pour approbation.
 Art. 113
 2.2 Plans directeurs régionaux
-
 1 Les projets de plan directeur de la région d’aménagement ou de la conférence régionale [Teneur du 24.
 
 10. 2007] doivent être adressés, accompagnés des rapports techniques ainsi que du rapport sur
@@ -2411,6 +2419,7 @@ l’information et la participation de la population et des explications requise
 doivent être adressés à l’Office des affaires communales et de l’organisation du territoire, le nombre
 d’exemplaires étant fixé d’entente avec ce dernier, au cas par cas. Une copie de la lettre
 d’accompagnement est transmise à la préfecture. [Teneur du 14. 10. 2009]
+
 2 Pour les bâtiments et installations de nature particulière (art. 19 et 20 LC [RSB 721.0] ) et pour les plans
 
 de quartier pour les zones à planification obligatoire (art. 72, 3e al. et 92 ss. LC [RSB 721.0]), des
@@ -2421,7 +2430,6 @@ l'ombragement et l'utilisation.
 à certains documents ou en exiger d'autres (p. ex. maquettes ou montages-photo) et prescrire la pose de
 profils. Si la nécessité de procéder à l'examen préalable en temps utile l'exige, il peut également réclamer
 des exemplaires supplémentaires des documents à lui adresser.
-
 4 Il examine
 
 a
@@ -2501,7 +2509,6 @@ procédure de participation conformément à l'article 58 de la loi sur les cons
 2 Il dépose publiquement, dans les communes de la région concernée, les projets de plans de quartier
 
 cantonaux mis au point à l'issue de la procédure de participation et mène les pourparlers sur les
-
 oppositions.
 3 La Direction de la justice, des affaires communales et des affaires ecclésiastiques statue en matière de
 
@@ -2642,6 +2649,7 @@ pas de changement du plan ou des prescriptions et qui ont une incidence uniqueme
 demande de permis de construire et les plans du projet.
 
 Art. 122c [Introduit le 26. 10. 1994]
+
 7. Programme d’équipement (art. 108, al. 3 LC): procédure [Teneur du 29. 10. 2008]
 1 Le programme communal d'équipement au sens de l'article 108, 3e alinéa de la loi sur les constructions
 
@@ -2715,6 +2723,7 @@ BL 1985/112; en vigueur dès le 1. 1. 1986
 Modifications
 11.2.1987 O
 BL 1987/83; en vigueur dès le 16. 4. 1987
+
 2.12.1992 O
 BL 1992/461; en vigueur dès le 31. 12. 1992
 24.3.1993 O
@@ -2722,7 +2731,6 @@ BL 1993/268; en vigueur dès le 1. 1. 1993
 10.11.1993 O
 BL 1993/725; en vigueur dès le 1. 1. 1994
 29.6.1994 O
-
 ROB 94–66 (art. 12); O sur l'aménagement de places de stationnement dans les secteurs concernés par
 les plans de mesures de protection de l'air; en vigueur dès le 1. 1. 1994
 26.10.1994 O
@@ -2768,13 +2776,13 @@ reconnus par voie de décision par le service cantonal spécialisé comme des in
 de l'article 10d de la loi sur les constructions après examen préalable par ce même service.
 L'article 13a de la présente ordonnance est applicable à la procédure de publication, d'édiction et
 de recours.
+
 2. Monuments historiques dans les plans et prescriptions des communes
 Les plans et prescriptions des communes publiés avant le 1er janvier 1995 qui désignent des
 monuments historiques, des objets archéologiques et des objets relevant de la protection
 particulière des paysages (art. 64a LC) s'appliquent en principe aussi au-delà de 2004. Ils
 peuvent être complétés par de nouveaux inventaires qui seront intégrés aux plans et
 prescriptions lors de la prochaine révision de ces derniers.
-
 3. Clôture des inventaires
 Si les projets de recensement architectural sont publiés avant le 31 décembre 2004
 conformément à l'article 13a, 1er alinéa, les monuments historiques seront considérés comme
@@ -2817,3 +2825,5 @@ en vigueur dès le 1. 1. 2010
 25.5.2011 O
 ROB 11–55 (art. 35); O sur les notions et les méthodes de mesure dans le domaine de la construction
 (ONMC); en vigueur dès le 1. 8. 2011
+7.12.2011 O
+ROB 12–6; en vigueur dès le 1. 3. 2012
