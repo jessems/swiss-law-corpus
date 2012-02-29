@@ -4,8 +4,8 @@ sr: "0.814.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/477_477_477"
 title: "Protocole de Montréal du 16 septembre 1987 relatif à des substances qui appauvrissent la couche d'ozone (avec annexe)"
 lang: "fr"
-version: "2009-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20090519/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20090519-fr-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20120301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,27 +21,27 @@ Approuvé par l’Assemblée fédérale le 6 décembre 19882
 Instrument de ratification déposé par la Suisse le 28 décembre 1988
 Entré en vigueur pour la Suisse le 1er janvier 1989
 
-(Etat le 22 juillet 2009)
+(Etat le 1er mars 2012)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention de Vienne pour la protection de la couche d’ozone3,
-Conscientes de leur obligation conventionnelle de prendre les mesures appropriées
+conscientes de leur obligation conventionnelle de prendre les mesures appropriées
 pour protéger la santé de l’homme et l’environnement contre les effets néfastes qui
 résultent ou risquent de résulter d’activités humaines qui modifient ou risquent de
 modifier la couche d’ozone,
-Reconnaissant que les émissions à l’échelle mondiale de certaines substances peuvent appauvrir de façon significative et modifier autrement la couche d’ozone d’une
+reconnaissant que les émissions à l’échelle mondiale de certaines substances peuvent
+appauvrir de façon significative et modifier autrement la couche d’ozone d’une
 manière qui risque d’avoir des effets néfastes sur la santé de l’homme et l’environnement,
-Ayant conscience des effets climatiques possibles des émissions de ces substances,
-Conscientes que les mesures visant à protéger la couche d’ozone contre le risque
+ayant conscience des effets climatiques possibles des émissions de ces substances,
+conscientes que les mesures visant à protéger la couche d’ozone contre le risque
 d’appauvrissement devraient être fondées sur des connaissances scientifiques pertinentes, compte tenu de considérations techniques et économiques,
-Déterminées à protéger la couche d’ozone en prenant des mesures de précaution
-pour réglementer équitablement le volume mondial total des émissions de substances
-qui l’appauvrissent, l’objectif final étant de les éliminer en fonction de l’évolution
-des connaissances scientifiques et compte tenu de considérations techniques et
-économiques,
-Reconnaissant qu’une disposition particulière s’impose pour répondre aux besoins
+déterminées à protéger la couche d’ozone en prenant des mesures de précaution pour
+réglementer équitablement le volume mondial total des émissions de substances qui
+l’appauvrissent, l’objectif final étant de les éliminer en fonction de l’évolution des
+connaissances scientifiques et compte tenu de considérations techniques et économiques,
+reconnaissant qu’une disposition particulière s’impose pour répondre aux besoins
 des pays en développement en ce qui concerne ces substances,
-Constatant que des mesures de précaution ont déjà été prises à l’échelon national et
+constatant que des mesures de précaution ont déjà été prises à l’échelon national et
 régional pour réglementer les émissions de certains chlorofluorocarbones,
 
 RO 1989 477; FF 1988 II 922
@@ -60,7 +60,7 @@ RS 0.814.02
 
 Protection de l’équilibre écologique
 
-Considérant qu’il importe de promouvoir une coopération internationale en matière
+considérant qu’il importe de promouvoir une coopération internationale en matière
 de recherche et développement en sciences et techniques pour la réglementation et la
 réduction des émissions de substances qui appauvrissent la couche d’ozone, en
 tenant compte notamment des besoins des pays en développement,
@@ -129,7 +129,7 @@ RS 0.814.02
 Ce par. fait partie de l’art. 2A.
 Ce par. fait partie de l’art. 2B.
 
-Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
@@ -245,7 +245,7 @@ Partie produisant une ou plusieurs de ces substances veille à ce que son niveau
 Introduit par la let. A des ajustements du 29 juin 1990, approuvés par l’Ass. féd. le
 3 juin 1992 et en vigueur depuis le 7 mars 1991 (RO 1992 2228 2227 ; FF 1991 IV 221).
 
-Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
@@ -344,7 +344,7 @@ Nouvelle teneur selon le ch. I B des ajustements du 25 nov. 1992, en vigueur dep
 22 sept. 1993 (RO 1994 797).
 Abrogés par le ch. I A des ajustements du 25 nov. 1992 (RO 1994 797).
 
-Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
@@ -437,7 +437,7 @@ sa production, ses importations et ses exportations de chacune des substances r�
 
 8
 
-Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
@@ -572,7 +572,7 @@ e)
 examiner les demandes d’assistance technique présentées en vertu du par. 2
 de l’art. 10;
 
-Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
@@ -702,7 +702,7 @@ date d’entrée en vigueur du Protocole.
 
 12
 
-Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 Art. 18
 
@@ -788,7 +788,7 @@ Mise à jour en vigueur depuis le 5 mai 1989 (RO 1989 2131).
 
 14
 
-Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 Annexes B et C16
@@ -854,11 +854,11 @@ douanières.
 Lorsque ces appareils contiennent des substances réglementées visées à l’annexe A
 comme réfrigérant et/ou isolant du produit.
 
-Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 0.814.021
 
-Champ d'application le 22 juillet 200920
+Champ d'application le 1er mars 201220
 Etats parties
 
 Ratification
@@ -901,8 +901,6 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada
-Cap-Vert
 
 17 juin
 2004 A
@@ -962,10 +960,6 @@ Cap-Vert
 2001 A
 30 août
 1989 A
-30 juin
-1988
-31 juillet
-2001 A
 
 15 septembre
 15 avril
@@ -1000,8 +994,6 @@ Cap-Vert
 6 avril
 25 septembre
 28 novembre
-1er janvier
-29 octobre
 
 20
 
@@ -1038,11 +1030,11 @@ Cap-Vert
 1997
 2001
 1989
-1989
-2001
 
+RO 1989 490, 1991 38, 1992 668, 1993 3016, 2002 2654, 2004 3791, 2007 4473,
+2009 2555, 2012 1277.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 17
 
@@ -1057,21 +1049,21 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Canada
+Cap-Vert
 Chili
 Chine*
 Hong Konga
 Macaob
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)*
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -1102,35 +1094,14 @@ Guinée-Bissau
 Guyana
 Haïti
 
+30 juin
+31 juillet
 26 mars
 14 juin
 6 juin
 19 octobre
 28 mai
 6 décembre
-
-1990
-1991
-1997
-1999
-1992 A
-1993 A
-
-24 juin
-12 septembre
-1er juillet
-20 décembre
-26 août
-6 mars
-
-1990
-1991
-1997
-1999
-1992
-1994
-
-16 décembre
 31 octobre
 16 novembre
 30 novembre
@@ -1168,7 +1139,18 @@ Haïti
 12 août
 29 mars
 
+18
+
+Entrée en vigueur
+
 1988
+2001 A
+1990
+1991
+1997
+1999
+1992 A
+1993 A
 1994 A
 1994
 1994 A
@@ -1206,7 +1188,14 @@ Haïti
 1993 A
 2000 A
 
-16 mars
+1er janvier
+29 octobre
+24 juin
+12 septembre
+1er juillet
+20 décembre
+26 août
+6 mars
 29 janvier
 14 février
 28 février
@@ -1245,6 +1234,13 @@ Haïti
 27 juin
 
 1989
+2001
+1990
+1991
+1997
+1999
+1992
+1994
 1995
 1995
 1995
@@ -1282,11 +1278,7 @@ Haïti
 1993
 2000
 
-18
-
-Entrée en vigueur
-
-Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 Etats parties
 
@@ -1578,9 +1570,14 @@ Paraguay
 3 décembre
 Pays-Basd
 16 décembre
-Antilles néerlandaises
-16 décembre
 Aruba
+16 décembre
+Curaçao
+16 décembre
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+16 décembre
+Sint Maarten
 16 décembre
 Pérou
 31 mars
@@ -1617,10 +1614,6 @@ Iles Cayman
 16 décembre
 Ile de Man
 16 décembre
-Iles Falkland
-16 décembre
-Iles Pitcairn (Ducie, Oeno, Henderson et Pitcairn)
-16 décembre
 20
 
 Entrée en vigueur
@@ -1648,18 +1641,6 @@ Entrée en vigueur
 1988
 1988
 1988
-1993 A
-1991
-1990 A
-1988
-1996 A
-1993 A
-1993 A
-1993 S
-1993 A
-1988
-1988
-1988
 
 3 juin
 8 décembre
@@ -1682,18 +1663,6 @@ Entrée en vigueur
 25 janvier
 3 mars
 1er janvier
-1er janvier
-1er janvier
-29 juin
-15 octobre
-11 octobre
-15 janvier
-21 avril
-27 juin
-16 août
-1er janvier
-27 avril
-1 er janvier
 1er janvier
 1er janvier
 
@@ -1720,6 +1689,39 @@ Entrée en vigueur
 1989
 1989
 1989
+
+1988
+1988
+1993 A
+1991
+1990 A
+1988
+1996 A
+1993 A
+1993 A
+1993 S
+1993 A
+1988
+1988
+1988
+
+1er janvier
+1er janvier
+29 juin
+15 octobre
+11 octobre
+15 janvier
+21 avril
+27 juin
+16 août
+1er janvier
+27 avril
+1 er janvier
+1er janvier
+1er janvier
+
+1989
+1989
 1993
 1991
 1990
@@ -1738,12 +1740,10 @@ Entrée en vigueur
 1990
 1988
 1988
-1988
 
 1er janvier
 1er janvier
 30 août
-1er janvier
 1er janvier
 1er janvier
 
@@ -1752,15 +1752,8 @@ Entrée en vigueur
 1990
 1989
 1989
-1989
 
-1988
-
-1er janvier
-
-1989
-
-Substances qui appauvrissent la couche d’ozone – Prot. de Montréal
+Substances qui appauvrissent la couche d’ozone. Prot. de Montréal
 
 Etats parties
 
@@ -1769,6 +1762,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iles Falkland
+16 décembre
+Iles Pitcairn (Ducie, Oeno, Henderson et Pitcairn)
+16 décembre
 Iles Turques et Caïques
 16 décembre
 Iles Vierges britanniques
@@ -1822,6 +1819,8 @@ Somalie
 1er août
 Soudan
 29 janvier
+Soudan du Sud
+12 janvier
 Sri Lanka
 15 décembre
 Suède
@@ -1842,22 +1841,21 @@ Tchad
 7 juin
 Thaïlande
 7 juillet
-Togo
-25 février
-Tonga
-29 juillet
-Trinité-et-Tobago
-28 août
-Tunisie
-25 septembre
-Turkménistan
-18 novembre
+Timor-Leste
+16 septembre
 
 0.814.021
 
 Entrée en vigueur
 
 1988
+
+1er janvier
+
+1989
+
+1988
+1988
 1988
 1988
 1988
@@ -1866,7 +1864,9 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
+1er janvier
 
+1989
 1989
 1989
 1989
@@ -1901,6 +1901,7 @@ Entrée en vigueur
 1992 S
 2001 A
 1993 A
+2012 A
 1989 A
 1988
 1988
@@ -1911,11 +1912,7 @@ Entrée en vigueur
 1993 A
 1994 A
 1989
-1991
-1998 A
-1989 A
-1989 A
-1993 A
+2009 A
 
 1er janvier
 1er janvier
@@ -1937,6 +1934,7 @@ Entrée en vigueur
 25 juin
 30 octobre
 29 avril
+11 avril
 15 mars
 1er janvier
 1er janvier
@@ -1947,11 +1945,7 @@ Entrée en vigueur
 15 juillet
 5 septembre
 5 octobre
-26 mai
-27 octobre
-26 novembre
-24 décembre
-16 février
+15 décembre
 
 1989
 1989
@@ -1973,6 +1967,7 @@ Entrée en vigueur
 1991
 2001
 1993
+2012
 1990
 1989
 1989
@@ -1983,11 +1978,7 @@ Entrée en vigueur
 1993
 1994
 1989
-1991
-1998
-1989
-1989
-1994
+2009
 21
 
 0.814.021
@@ -2001,9 +1992,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Togo
+Tonga
+Trinité-et-Tobago
+Tunisie
+Turkménistan
 Turquie
 Tuvalu
 Ukraine
+Union européenne (UE)*
 Uruguay
 Vanuatu
 Venezuela
@@ -2012,9 +2009,15 @@ Yémen
 Zambie
 Zimbabwe
 
+25 février
+29 juillet
+28 août
+25 septembre
+18 novembre
 20 septembre
 15 juillet
 20 septembre
+16 décembre
 8 janvier
 21 novembre
 6 février
@@ -2036,8 +2039,14 @@ d
 
 Entrée en vigueur
 
+1991
+1998 A
+1989 A
+1989 A
+1993 A
 1991 A
 1993 A
+1988
 1988
 1991 A
 1994 A
@@ -2047,9 +2056,15 @@ Entrée en vigueur
 1990 A
 1992 A
 
+26 mai
+27 octobre
+26 novembre
+24 décembre
+16 février
 19 décembre
 13 octobre
 1er janvier
+16 mars
 8 avril
 19 février
 7 mai
@@ -2059,7 +2074,13 @@ Entrée en vigueur
 1er février
 
 1991
+1998
+1989
+1989
+1994
+1991
 1993
+1989
 1989
 1991
 1995

@@ -4,8 +4,8 @@ sr: "0.814.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/477_477_477"
 title: "Montrealer Protokoll vom 16. September 1987 über Stoffe, die zu einem Abbau der Ozonschicht führen (mit Anlage)"
 lang: "de"
-version: "2009-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20090519/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20090519-de-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20120301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20120301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Dezember 19883
 Schweizerische Ratifikationsurkunde hinterlegt am 28. Dezember 1988
 In Kraft getreten für die Schweiz am 1. Januar 1989
 
-(Stand am 22. Juli 2009)
+(Stand am 1. März 2012)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des Wiener Übereinkommens zum Schutz der Ozonschicht4,
@@ -42,8 +42,7 @@ wirtschaftliche Erwägungen zu berücksichtigen sind,
 in der Erkenntnis, dass besondere Vorkehrungen zur Deckung des Bedarfs der
 Entwicklungsländer an diesen Stoffen notwendig sind,
 im Hinblick auf die Vorsorgemassnahmen zur Regelung der Emissionen bestimmter
-Fluorchlorkohlenwasserstoffe, die bereits auf nationaler und regionaler Ebene
-getroffen worden sind,
+Fluorchlorkohlenwasserstoffe, die bereits auf nationaler und regionaler Ebene getroffen worden sind,
 AS 1989 477; BBl 1988 II 941
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
@@ -92,9 +91,7 @@ Bedeutet «Sekretariat» das Sekretariat des Übereinkommens.
 4.
 
 Bedeutet «geregelter Stoff» einen in Anlage A zu dem Protokoll aufgeführten Stoff, gleichviel ob er allein oder in einem Gemisch vorkommt. Der
-Ausdruck umfasst jedoch nicht einen solchen Stoff oder ein solches
-Gemisch, soweit sie in einem hergestellten Erzeugnis mit Ausnahme von
-Behältern für den Transport oder die Lagerung der aufgeführten Stoffe enthalten sind.
+Ausdruck umfasst jedoch nicht einen solchen Stoff oder ein solches Gemisch, soweit sie in einem hergestellten Erzeugnis mit Ausnahme von Behältern für den Transport oder die Lagerung der aufgeführten Stoffe enthalten sind.
 
 5.
 
@@ -121,9 +118,9 @@ Art. 2
 
 Regelungsmassnahmen
 
-1. ...6
-2. ...7
-3.–4. ...8
+1. …6
+2. …7
+3.–4. …8
 5
 6
 7
@@ -136,7 +133,7 @@ Heute: Teil von Art. 2A.
 Heute: Teil von Art. 2B.
 Heute: Teil von Art. 2A.
 
-Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
@@ -173,9 +170,8 @@ vor dem Tag der Verminderung des Verbrauchs, die Gegenstand der Vereinbarung ist
 c)
 
 eine solche Vereinbarung tritt nur in Kraft, wenn alle Mitgliedstaaten der
-Organisation der regionalen Wirtschaftsintegration und die betreffende
-Organisation Vertragsparteien des Protokolls sind und dem Sekretariat die
-Art der Durchführung notifiziert haben.
+Organisation der regionalen Wirtschaftsintegration und die betreffende Organisation Vertragsparteien des Protokolls sind und dem Sekretariat die Art
+der Durchführung notifiziert haben.
 
 9. a)
 
@@ -195,21 +191,18 @@ Schutz des ökologischen Gleichgewichts
 
 b)
 
-Vorschläge zu solchen Anpassungen werden den Vertragsparteien mindestens sechs Monate vor der Tagung der Vertragsparteien, auf der sie zur
-Beschlussfassung vorgeschlagen werden, vom Sekretariat übermittelt;
+Vorschläge zu solchen Anpassungen werden den Vertragsparteien mindestens sechs Monate vor der Tagung der Vertragsparteien, auf der sie zur Beschlussfassung vorgeschlagen werden, vom Sekretariat übermittelt;
 
 c)
 
 bei solchen Beschlüssen bemühen sich die Vertragsparteien nach Kräften um
-eine Einigung durch Konsens. Sind alle Bemühungen um einen Konsens
-erschöpft und wird keine Einigung erzielt, so werden als letztes Mittel solche
+eine Einigung durch Konsens. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung erzielt, so werden als letztes Mittel solche
 Beschlüsse mit einer Zweidrittelmehrheit der anwesenden und abstimmenden Vertragsparteien angenommen, die mindestens 50 Prozent des gesamten
 Verbrauchs der Vertragsparteien an geregelten Stoffen vertritt;
 
 d)
 
-die Beschlüsse, die für alle Vertragsparteien bindend sind, werden umgehend vom Depositar den Vertragsparteien mitgeteilt. Sofern in den
-Beschlüssen nichts anderes vorgesehen ist, treten sie nach Ablauf von sechs
+die Beschlüsse, die für alle Vertragsparteien bindend sind, werden umgehend vom Depositar den Vertragsparteien mitgeteilt. Sofern in den Beschlüssen nichts anderes vorgesehen ist, treten sie nach Ablauf von sechs
 Monaten nach dem Tag der Absendung der Mitteilung durch den Depositar
 in Kraft.
 
@@ -244,7 +237,7 @@ Eingefügt durch die Anpassungen vom 29. Juni 1990, von der BVers genehmigt am
 3. Juni 1992 und in Kraft getreten für die Schweiz am 7. März 1991 (AS 1992 2228 2227;
 BBl 1991 IV 229).
 
-Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
@@ -259,8 +252,7 @@ berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe I der Anlage 
 jährlich 25 v. H. desjenigen von 1986 nicht übersteigt. Jede Vertragspartei, die einen
 oder mehrere dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass
 der berechnete Umfang ihrer Produktion dieser Stoffe jährlich 25 v. H. desjenigen
-von 1986 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der
-berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von
+von 1986 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von
 1986 übersteigen.10
 4. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 1996 beginnt, und in jedem Zwölfmonatszeitraum danach der
@@ -272,7 +264,7 @@ jedoch der berechnete Umfang ihrer Produktion diese Grenze um bis zu 15 v. H.
 desjenigen von 1986 übersteigen. Dieser Absatz findet Anwendung, soweit nicht die
 Vertragsparteien beschliessen, den Umfang der Produktion oder des Verbrauchs zu
 gestatten, der zur Erfüllung von Zwecken notwendig ist, die von ihnen einvernehmlich als wesentlich erachtet werden.11
-5.–6. ...12
+5.–6. …12
 Art. 2B13
 
 Halone
@@ -284,8 +276,7 @@ A jährlich denjenigen von 1986 nicht übersteigt. Jede Vertragspartei, die eine
 mehrere dieser Stoffe herstellt, sorgt während derselben Zeiträume dafür, dass der
 berechnete Umfang ihrer Produktion dieser Stoffe jährlich denjenigen von 1986
 nicht übersteigt. Zur Befriedigung der grundlegenden nationalen Bedürfnisse der in
-Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete
-10
+Artikel 5 Absatz 1 bezeichneten Vertragsparteien kann jedoch der berechnete Um10
 11
 12
 13
@@ -305,7 +296,7 @@ BBl 1991 IV 229).
 
 Schutz des ökologischen Gleichgewichts
 
-Umfang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von 1986 übersteigen.
+fang ihrer Produktion diese Grenze um bis zu 10 v. H. desjenigen von 1986 übersteigen.
 2. Jede Vertragspartei sorgt dafür, dass während des Zeitraums von zwölf Monaten,
 der am 1. Januar 1994 beginnt, und in jedem Zwölfmonatszeitraum danach der
 berechnete Umfang ihres Verbrauchs der geregelten Stoffe in Gruppe II der Anlage A Null nicht übersteigt. Jede Vertragspartei, die einen oder mehrere dieser
@@ -315,7 +306,7 @@ bis zu 15 v. H. desjenigen von 1986 übersteigen. Dieser Absatz findet Anwendung
 soweit nicht die Vertragsparteien beschliessen, den Umfang der Produktion oder des
 Verbrauchs zu gestatten, der zur Erfüllung von Zwecken notwendig ist, die von
 ihnen einvernehmlich als wesentlich erachtet werden.14
-3.–4. ...15
+3.–4. …15
 Art. 3
 
 Berechnung der Grundlagen für Regelungen
@@ -357,7 +348,7 @@ Fassung gemäss Ziff. I der Anpassung vom 25. Nov. 1992, in Kraft getreten für 
 Schweiz am 22. Sept. 1993 (AS 1994 797).
 Aufgehoben durch Ziff. I der Anpassung vom 25. Nov. 1992 (AS 1994 797).
 
-Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
@@ -367,8 +358,7 @@ haben, verbieten innerhalb eines Jahres nach Inkrafttreten der Anlage die Einfuh
 dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls sind.
 4. Innerhalb von fünf Jahren nach Inkrafttreten des Protokolls befinden die Vertragsparteien darüber, ob es durchführbar ist, die Einfuhr von Erzeugnissen, die mit
 geregelten Stoffen hergestellt werden, jedoch keine geregelten Stoffe enthalten, aus
-Staaten, die nicht Vertragsparteien des Protokolls sind, zu verbieten oder zu
-beschränken. Wenn dies für durchführbar befunden wird, erarbeiten die Vertragsparteien nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer
+Staaten, die nicht Vertragsparteien des Protokolls sind, zu verbieten oder zu beschränken. Wenn dies für durchführbar befunden wird, erarbeiten die Vertragsparteien nach den in Artikel 10 des Übereinkommens vorgesehenen Verfahren in einer
 Anlage eine Liste solcher Erzeugnisse. Vertragsparteien, die dagegen nicht Einspruch nach diesen Verfahren eingelegt haben, verbieten oder beschränken innerhalb
 eines Jahres nach Inkrafttreten der Anlage die Einfuhr dieser Erzeugnisse aus Staaten, die nicht Vertragsparteien des Protokolls sind.
 5. Jede Vertragspartei wirkt der Ausfuhr von Technologie zur Herstellung und
@@ -435,13 +425,12 @@ Art. 8
 Nichteinhaltung
 
 Die Vertragsparteien beraten und genehmigen auf ihrer ersten Tagung Verfahren
-und institutionelle Mechanismen für die Feststellung der Nichteinhaltung der
-Bestimmungen dieses Protokolls und das Vorgehen gegenüber Vertragsparteien, die
+und institutionelle Mechanismen für die Feststellung der Nichteinhaltung der Bestimmungen dieses Protokolls und das Vorgehen gegenüber Vertragsparteien, die
 das Protokoll nicht einhalten.
 
 8
 
-Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 Art. 9
 
@@ -514,8 +503,7 @@ sie beschliessen durch Konsens eine Geschäftsordnung für ihre Tagungen;
 
 b)
 
-sie beschliessen durch Konsens die in Artikel 13 Absatz 2 bezeichnete
-Finanzordnung;
+sie beschliessen durch Konsens die in Artikel 13 Absatz 2 bezeichnete Finanzordnung;
 
 c)
 
@@ -524,13 +512,11 @@ Aufgaben;
 
 d)
 
-sie beraten und beschliessen die in Artikel 8 bezeichneten Verfahren und
-institutionellen Mechanismen;
+sie beraten und beschliessen die in Artikel 8 bezeichneten Verfahren und institutionellen Mechanismen;
 
 e)
 
-sie beginnen mit der Ausarbeitung der Arbeitspläne nach Artikel 10
-Absatz 3.
+sie beginnen mit der Ausarbeitung der Arbeitspläne nach Artikel 10 Absatz 3.
 
 4. Die Tagungen der Vertragsparteien haben folgende Aufgaben:
 
@@ -572,7 +558,7 @@ h)
 
 sie beraten und beschliessen nach Bedarf Änderungsvorschläge zu dem Protokoll oder einer Anlage oder Vorschläge für neue Anlagen;
 
-Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
@@ -613,8 +599,7 @@ und 9 eingehen, und verteilt sie regelmässig an die Vertragsparteien;
 
 d)
 
-es notifiziert den Vertragsparteien jeden nach Artikel 10 eingegangenen
-Antrag auf technische Unterstützung, um die Bereitstellung solcher Unterstützung zu erleichtern;
+es notifiziert den Vertragsparteien jeden nach Artikel 10 eingegangenen Antrag auf technische Unterstützung, um die Bereitstellung solcher Unterstützung zu erleichtern;
 
 e)
 
@@ -695,7 +680,7 @@ Für die Zwecke dieses Protokolls finden die Bestimmungen des Artikels 19 des
 Übereinkommens über den Rücktritt Anwendung, ausser in Bezug auf die in Artikel 5 Absatz 1 bezeichneten Vertragsparteien. Jede dieser Vertragsparteien kann
 12
 
-Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 
@@ -772,7 +757,7 @@ Bereinigt gemäss der am 5. Mai 1989 in Kraft getretenen Ergänzung (AS 1989 213
 
 14
 
-Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 0.814.021
 Anlagen B und C17
@@ -842,15 +827,14 @@ Dämmaterial für das Erzeugnis enthalten.
 
 0.814.021
 
-Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
-Geltungsbereich am 22. Juli 200921
+Geltungsbereich am 1. März 201221
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -858,8 +842,8 @@ Afghanistan
 Ägypten
 Albanien
 Algerien
-Angola
 Andorra
+Angola
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
@@ -885,14 +869,12 @@ Bulgarien
 Burkina Faso
 Burundi
 Chile
-China *
-Hongkong a
-Macau b
+China*
+Hongkonga
+Macaub
 Cook-Inseln
 Costa Rica
-Côte d'Ivoire
-Dänemark
-Deutschland
+Côte d’Ivoire
 
 17. Juni
 2004 B
@@ -902,10 +884,10 @@ Deutschland
 1999 B
 20. Oktober
 1992 B
-17. Mai
-2000 B
 26. Januar
 2009 B
+17. Mai
+2000 B
 3. Dezember 1992 B
 6. September 2006 B
 18. September 1990
@@ -960,8 +942,6 @@ Deutschland
 1991 B
 5. April
 1993 B
-16. Dezember 1988
-16. Dezember 1988
 
 15. September 2004
 1. Januar
@@ -970,10 +950,10 @@ Deutschland
 2000
 18. Januar
 1993
-15. August
-2000
 26. April
 2009
+15. August
+2000
 3. März
 1993
 5. Dezember 2006
@@ -1028,15 +1008,12 @@ Deutschland
 1991
 4. Juli
 1993
-01. Januar
-1989
-1. Januar
-1989
 
 21
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1989 490, 1991 38, 1992 668, 1993 3016, 2002 2654, 2004 3791, 2007 4473,
+2009 2555 und 2012 1277. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 17
 
@@ -1048,9 +1025,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Dänemark
+Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -1058,8 +1038,7 @@ Ecuador
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Fidschi
 Finnland
 Frankreich
@@ -1094,28 +1073,23 @@ Kanada
 Kap Verde
 Kasachstan
 Katar
-Kenia
 
+16. Dezember 1988
+16. Dezember 1988
 31. März
+1993 B
 18. Mai
+1993 B
 30. Juli
-30. April
-2. Oktober
-10. März
-17. Oktober
-
-18
-
-Inkrafttreten
-
-1993 B
-1993 B
 1999 B
+30. April
 1990 B
+2. Oktober
 1992 B
+10. März
 2005 B
+17. Oktober
 1996 B
-
 16. Dezember 1988
 23. Oktober
 1989 B
@@ -1177,24 +1151,25 @@ Inkrafttreten
 1998 B
 22. Januar
 1996 B
-9. November 1988
 
+01. Januar
+1989
+1. Januar
+1989
 29. Juni
+1993
 16. August
+1993
 28. Oktober
-29. Juli
-14. Januar
-8. Juni
-15. Januar
-
-1993
-1993
 1999
+29. Juli
 1990
+14. Januar
 1993
+8. Juni
 2005
+15. Januar
 1997
-
 16. März
 1989
 21. Januar
@@ -1255,22 +1230,22 @@ Inkrafttreten
 24. November 1998
 21. April
 1996
-7. Februar
-1989
+
+18
 
 0.814.021
 
-Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kenia
 Kirgisistan
 Kiribati
 Kolumbien
@@ -1313,9 +1288,9 @@ Myanmar
 Namibia
 Nauru
 Nepal
-Neuseeland c
-Nicaragua
+Neuseelandc
 
+9. November 1988
 31. Mai
 2000 B
 7. Januar
@@ -1389,9 +1364,9 @@ Nicaragua
 1994 B
 21. Juli
 1988
-5. März
-1993 B
 
+7. Februar
+1989
 29. August
 2000
 7. April
@@ -1471,8 +1446,6 @@ Nicaragua
 1994
 1. Januar
 1989
-3. Juni
-1993
 19
 
 0.814.021
@@ -1483,14 +1456,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-Niederlande d
+Nicaragua
+Niederlanded
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Niue
@@ -1528,12 +1504,18 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
 
+5. März
+1993 B
 16. Dezember 1988
+16. Dezember 1988
+16. Dezember 1988
+
+3. Juni
+1. Januar
+1. Januar
+1. Januar
+
 16. Dezember 1988
 16. Dezember 1988
 9. Oktober
@@ -1600,16 +1582,7 @@ Südafrika
 2001 B
 16. Dezember 1988
 15. Dezember 1989 B
-10. August
-1992 B
-28. Juli
-1993 B
-2. Dezember 1996 B
-15. Januar
-1990 B
 
-1. Januar
-1989
 1. Januar
 1989
 1. Januar
@@ -1685,36 +1658,39 @@ Südafrika
 1989
 15. März
 1990
-8. November 1992
-26. Oktober
-1993
-2. März
-1997
-15. April
-1990
 
 20
 
+1993
+1989
+1989
+1989
+
 0.814.021
 
-Stoffe die zu einem Abbau der Ozonschicht führen – Montrealer Prot.
+Stoffe die zu einem Abbau der Ozonschicht führen. Montrealer Prot.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
 Sudan
+Südsudan
 Suriname
 Swasiland
 Syrien
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Tonga
 Trinidad und Tobago
@@ -1746,15 +1722,18 @@ Guernsey
 Insel Man
 Jersey
 Kaimaninseln
-Montserrat
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
 
+10. August
+1992 B
+28. Juli
+1993 B
+2. Dezember 1996 B
+15. Januar
+1990 B
 29. Januar
 1993 B
+12. Januar
+2012 B
 14. Oktober
 1997 B
 10. November 1992 B
@@ -1765,6 +1744,7 @@ Cunha)
 1993 B
 7. Juli
 1989
+16. September 2009 B
 25. Februar
 1991
 29. Juli
@@ -1799,8 +1779,17 @@ Cunha)
 16. Dezember 1988
 16. Dezember 1988
 
+8. November 1992
+26. Oktober
+1993
+2. März
+1997
+15. April
+1990
 29. April
 1993
+11. April
+2012
 11. Januar
 1998
 8. Februar
@@ -1813,6 +1802,7 @@ Cunha)
 1993
 5. Oktober
 1989
+15. Dezember 2009
 26. Mai
 1991
 27. Oktober
@@ -1864,13 +1854,11 @@ Cunha)
 16. Dezember 1988
 16. Dezember 1988
 16. Dezember 1988
-16. Dezember 1988
 
 1. Januar
 1. Januar
 1. Januar
 30. August
-1. Januar
 1. Januar
 1. Januar
 1. Januar
@@ -1882,31 +1870,39 @@ Cunha)
 1989
 1989
 1989
-1989
-
-16. Dezember 1988
-
-1. Januar
-
-1989
-
-16. Dezember 1988
-
-1. Januar
-
-1989
 21
 
 0.814.021
 
 Vertragsstaaten
 
+Schutz des ökologischen Gleichgewichts
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Montserrat
+16. Dezember 1988
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+16. Dezember 1988
+St. Helena und Nebengebiete
+(Ascension und Tristan da Cunha)16. Dezember 1988
 Südgeorgien und Südliche
 Sandwichinseln
+16. Dezember 1988
 Turks- und Caicosinseln
+16. Dezember 1988
 Vietnam
+26. Januar
+1994 B
 Zentralafrikanische Republik
+29. März
+1993 B
 Zypern
+28. Mai
+1992 B
 *
 
 a
@@ -1918,23 +1914,19 @@ d
 
 22
 
-Schutz des ökologischen Gleichgewichts
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
 Inkrafttreten
 
-16. Dezember 1988
-16. Dezember 1988
-26. Januar
-1994 B
-29. März
-1993 B
-28. Mai
-1992 B
+1. Januar
+
+1989
+
+1. Januar
+
+1989
+
+1. Januar
+
+1989
 
 1. Januar
 1. Januar
