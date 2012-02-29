@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/3334/show_as_json"
+version: "2012-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/321.3/versions/3927/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerisch
 
 (EG StPO)
 
-Vom 10.03.2010 (Stand 01.01.2011)
+Vom 10.03.2010 (Stand 01.03.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -87,6 +87,17 @@ beschliesst:
 ###### § 9 Mitteilungsrechte und -pflichten (Art. 75 StPO)
 
 <sup>1</sup> Die Strafbehörden teilen Nichtanhandnahme- und Einstellungsverfügungen der Kantonspolizei mit. Freisprüche sind der Kantonspolizei in dem Umfang mitzuteilen, als dies zur Erfüllung ihrer Aufgaben gemäss Artikel 13 des ViCLAS-Konkordats[^6] erforderlich ist.
+
+<sup>1<sup>bis</sup></sup> Die Strafbehörden dürfen informieren:\*
+
+- a) die zuständigen vorgesetzten Behörden und Aufsichtsbehörden über Strafverfahren gegen Mitglieder einer Behörde oder Angestellte von Bund, Kantonen oder Gemeinden, gegen Ärzte und Ärztinnen und Medizinalpersonal sowie gegen Lehr-, Erziehungs- und Betreuungspersonal, wenn die ihnen zur Last gelegte Straftat mit der Ausübung ihrer Tätigkeit in Zusammenhang stehen oder die weitere ordnungsgemässe Ausübung der Tätigkeit in Frage stellen könnte;
+- b) die zuständigen Sozialbehörden über Strafverfahren gegen Personen, bei welchen ein begründeter Verdacht vorliegt, dass sie zu Unrecht Sozialleistungen bezogen haben könnten;
+- c) die zuständigen Einbürgerungsbehörden über Strafverfahren gegen Personen, die um Einbürgerung nachsuchen;
+- d) die zuständige Schulbehörde sowie öffentliche oder in öffentlichem Auftrag handelnde private Fachstellen der Jugendhilfe über Strafverfahren gegen Jugendliche.
+
+<sup>1<sup>ter</sup></sup> Die Strafbehörden dürfen zudem andere Behörden von Bund, Kantonen oder Gemeinden über ein Strafverfahren informieren, soweit diese zur Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind und das Interesse an der Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt.\*
+
+<sup>1<sup>quater</sup></sup> Bei Informationen, die gestützt auf die Absätze 1<sup>bis</sup> und 1<sup>ter</sup> erfolgen, informieren die Strafbehörden die Betroffenen in der Regel gleichzeitig mit der Information an die andere Behörde.\*
 
 <sup>2</sup> Vorbehalten bleiben Mitteilungsrechte und -pflichten gemäss anderen Erlassen.
 
@@ -334,12 +345,18 @@ GS 105, 51
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 10.03.2010 | 01.01.2011 | Erlass | Erstfassung | GS 105, 51 |
+| 09.11.2011 | 01.03.2012 | § 9 Abs. 1<sup>bis</sup> | eingefügt | GS 2011, 28 |
+| 09.11.2011 | 01.03.2012 | § 9 Abs. 1<sup>ter</sup> | eingefügt | GS 2011, 28 |
+| 09.11.2011 | 01.03.2012 | § 9 Abs. 1<sup>quater</sup> | eingefügt | GS 2011, 28 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.03.2010 | 01.01.2011 | Erstfassung | GS 105, 51 |
+| § 9 Abs. 1<sup>bis</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
+| § 9 Abs. 1<sup>ter</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
+| § 9 Abs. 1<sup>quater</sup> | 09.11.2011 | 01.03.2012 | eingefügt | GS 2011, 28 |
 
 [^1]: SR 312.0.
 [^2]: BGS 111.1.
