@@ -4,222 +4,121 @@ sr: "631.016"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/254"
 title: "Verordnung des EFD vom 4. April 2007 über den Veredelungsverkehr"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/254/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-254-20070501-de-pdf-a.pdf"
-format: "pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/254/20120301/de/xml/fedlex-data-admin-ch-eli-cc-2007-254-20120301-de-xml-1.xml"
+format: "akn"
 ---
 
-Verordnung des EFD
-über den Veredelungsverkehr
-
 631.016
 
-vom 4. April 2007 (Stand am 1. Mai 2007)
+Verordnung des EFD<br>über den Veredelungsverkehr
+
+vom 4. April 2007 (Stand am 1. März 2012)
 
 Das Eidgenössische Finanzdepartement,
-gestützt auf die Artikel 43 Absatz 2, 168 Absatz 3, 170 Absatz 3 und 173 Absatz 3
-der Zollverordnung vom 1. November 20061 (ZV)
-und im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement in
-Bezug auf Artikel 3,
+
+gestützt auf die Artikel 43 Absatz 2, 168 Absatz 3, 170 Absatz 3 und 173 Absatz 3 der Zollverordnung vom 1. November 2006[^1] (ZV) <br>und im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement in Bezug auf Artikel 3,
+
 verordnet:
 
-1. Abschnitt: Verfahrenserleichterungen
-Art. 1
+# 1. Abschnitt: Verfahrenserleichterungen
 
-Verfahren der aktiven Veredelung
+###### Art. 1 Verfahren der aktiven Veredelung
 
-1 Sind die Zollstellen von der Oberzolldirektion (OZD) zur Erteilung der Bewilli-
+<sup>1</sup>
 
-gung für den aktiven Veredelungsverkehr ermächtigt, so gelten die folgenden Verfahrenserleichterungen:
-a.
+Sind die Zollstellen von der Oberzolldirektion (OZD) zur Erteilung der Bewilligung für den aktiven Veredelungsverkehr ermächtigt, so gelten die folgenden Verfahrenserleichterungen:
 
-Die Zollanmeldung gilt als Gesuch um Erteilung einer Bewilligung.
+- a. Die Zollanmeldung gilt als Gesuch um Erteilung einer Bewilligung.
+- b. Die Zollstelle, bei der die Waren zur Veredelung ins Zollgebiet verbracht werden, ist überwachende Stelle für das Verfahren.
+- c. Die Zollanmeldung für die Ausfuhr der Veredelungserzeugnisse gilt als Gesuch um definitive Zollermässigung oder Zollbefreiung nach Artikel 168 Absatz 2 Buchstabe a ZV.
+- d.
+  Das Verfahren der aktiven Veredelung gilt auch ohne den Nachweis nach Artikel 168 Absatz 2 Buchstabe c ZV als ordnungsgemäss abgeschlossen, wenn die zur Veredelung ins Zollgebiet verbrachten Waren oder die im Äquivalenzverkehr verwendeten inländischen Waren innerhalb der von der Zollstelle gesetzten Frist:
+  - 1. als Veredelungserzeugnis ausgeführt worden sind, oder
+  - 2. nach Artikel 44 oder 169 ZV veranlagt worden sind.
 
-b.
+<sup>2</sup> Die OZD kann die Verfahrenserleichterungen auch für Bewilligungen vorsehen, die sie selbst erteilt.
 
-Die Zollstelle, bei der die Waren zur Veredelung ins Zollgebiet verbracht
-werden, ist überwachende Stelle für das Verfahren.
+###### Art. 2 Verfahren der passiven Veredelung
 
-c.
+<sup>1</sup>
 
-Die Zollanmeldung für die Ausfuhr der Veredelungserzeugnisse gilt als
-Gesuch um definitive Zollermässigung oder Zollbefreiung nach Artikel 168
-Absatz 2 Buchstabe a ZV.
+Sind die Zollstellen von der OZD zur Erteilung der Bewilligung für den passiven Veredelungsverkehr ermächtigt, so gelten die folgenden Verfahrenserleichterungen:
 
-d.
+- a. Die Zollanmeldung gilt als Gesuch um Erteilung einer Bewilligung.
+- b. Die Zollanmeldung für die Verbringung der Veredelungserzeugnisse ins Zollgebiet gilt als Gesuch um definitive Zollermässigung oder Zollbefreiung nach Artikel 173 Absatz 2 Buchstabe a ZV.
+- c. Das Verfahren der passiven Veredelung gilt auch ohne den Nachweis nach Artikel 173 Absatz 2 Buchstabe c ZV als ordnungsgemäss abgeschlossen, wenn die Veredelungserzeugnisse innerhalb der von der Zollstelle gesetzten Frist ins Zollgebiet verbracht worden sind.
 
-Das Verfahren der aktiven Veredelung gilt auch ohne den Nachweis nach
-Artikel 168 Absatz 2 Buchstabe c ZV als ordnungsgemäss abgeschlossen,
-wenn die zur Veredelung ins Zollgebiet verbrachten Waren oder die im
-Äquivalenzverkehr verwendeten inländischen Waren innerhalb der von der
-Zollstelle gesetzten Frist:
-1. als Veredelungserzeugnis ausgeführt worden sind, oder
-2. nach Artikel 44 oder 169 ZV veranlagt worden sind.
+<sup>2</sup> Die OZD kann die Verfahrenserleichterungen auch für Bewilligungen vorsehen, die sie selbst erteilt.
 
-2 Die OZD kann die Verfahrenserleichterungen auch für Bewilligungen vorsehen,
+# 2. Abschnitt: Aktiver Veredelungsverkehr nach dem besonderen Verfahren <br>für landwirtschaftliche Erzeugnisse und Grundstoffe
 
-die sie selbst erteilt.
+###### Art. 3[^2] Geltungsbereich
 
-AS 2007 1687
-1
-SR 631.01
+<sup>1</sup>
 
-1
+Der aktive Veredelungsverkehr nach dem besonderen Verfahren für landwirtschaftliche Erzeugnisse und Grundstoffe nach Artikel 170 ZV ist beschränkt auf:
 
-631.016
-Art. 2
+- a. pflanzliche Speiseöle und Speisefette des Kapitels 15 von Anhang 1 des Zolltarifgesetzes vom 9. Oktober 1986[^3] (ZTG)
+- b. tierische Speiseöle und Speisefette des Kapitels 15 von Anhang 1 ZTG;
+- c. Saccharose, ausgenommen Roh-Rohrzucker,
+- d. andere Zucker und Melassen der Zolltarifnummern 1702 und 1703 ausgenommen Zucker, Sirupe und Melassen, aromatisiert oder gefärbt sowie chemisch reine Fructose und Maltose, sofern diese in Form von verarbeiteten Nahrungsmitteln der Kapitel 15–22 von Anhang 1 ZTG ausgeführt werden;
+- e. Hartweizen;
+- f. Butter;
+- g. Vogeleier in der Schale, frisch, als Verarbeitungseier für die Nahrungsmittelindustrie bestimmt, sofern sie zu Eiprodukten nach Artikel 5 Absatz 5 verarbeitet und in Form von verarbeiteten Nahrungsmitteln der Kapitel 15–22 von Anhang 1 ZTG ausgeführt werden.
+- [tab] <sup>2</sup> Die Waren nach Absatz 1 Buchstabe a und die Waren nach Absatz 1 Buchstabe b können jeweils unter sich ausgetauscht werden.
 
-Zollordnung im Allgemeinen
+###### Art. 4 Rückerstattungsverfahren
 
-Verfahren der passiven Veredelung
+<sup>1</sup> Die Waren nach Artikel 3 Absatz 1, die zur aktiven Veredelung eingeführt werden, müssen zur Überführung in den zollrechtlich freien Verkehr angemeldet werden. Die Zollabgaben werden rückerstattet, wenn Veredelungserzeugnisse, die Waren nach Artikel 3 Absatz 1 enthalten, zum Ausfuhrverfahren angemeldet werden.
 
-1 Sind die Zollstellen von der OZD zur Erteilung der Bewilligung für den passiven
+<sup>2</sup> Die Rückerstattung muss bereits in der Zollanmeldung für die Ausfuhr beantragt werden. Für die Rückerstattung muss zusätzlich ein schriftliches Gesuch innerhalb von dreizehn Monaten nach der ersten Warenausfuhr an die Eidgenössische Zollverwaltung gestellt werden.[^4]
 
-Veredelungsverkehr ermächtigt, so gelten die folgenden Verfahrenserleichterungen:
-a.
+<sup>3</sup> Das Gesuch muss die Ausfuhren von einem bis zu zwölf Monaten umfassen.
 
-Die Zollanmeldung gilt als Gesuch um Erteilung einer Bewilligung.
+<sup>4</sup> Die Eidgenössische Zollverwaltung kann verlangen, dass für die Rückerstattung Veranlagungsverfügungen vorgelegt werden. Die Veranlagungsverfügungen müssen im zeitlichen Zusammenhang mit der Gesuchsperiode ausgestellt worden sein.[^5]
 
-b.
+###### Art. 5 Höhe der Rückerstattung
 
-Die Zollanmeldung für die Verbringung der Veredelungserzeugnisse ins
-Zollgebiet gilt als Gesuch um definitive Zollermässigung oder Zollbefreiung
-nach Artikel 173 Absatz 2 Buchstabe a ZV.
+<sup>1</sup> Die Höhe der Rückerstattung richtet sich nach dem zum Zeitpunkt der Ausfuhr gültigen Einfuhrzollansatz für die Waren nach Artikel 3 Absatz 1; die Absätze 2–4 bleiben vorbehalten.
 
-c.
+<sup>2</sup> Für Waren nach Artikel 3 Absatz 1, die zu einem reduzierten Zollansatz veranlagt wurden, wird der zum Zeitpunkt der Einfuhr geltende reduzierte Ansatz rückerstattet.
 
-Das Verfahren der passiven Veredelung gilt auch ohne den Nachweis nach
-Artikel 173 Absatz 2 Buchstabe c ZV als ordnungsgemäss abgeschlossen,
-wenn die Veredelungserzeugnisse innerhalb der von der Zollstelle gesetzten
-Frist ins Zollgebiet verbracht worden sind.
+<sup>3</sup> Für verarbeitete Butter, ausgenommen eingesottene Butter, werden 25.60 Franken je 100 kg Eigenmasse Milchfett rückerstattet.
 
-2 Die OZD kann die Verfahrenserleichterungen auch für Bewilligungen vorsehen,
+<sup>4</sup> Für verarbeitete Speiseöle und Speisefette, ausgenommen Olivenöl, werden 159.50 Franken je 100 kg Eigenmasse (Basis Raffinat) rückerstattet.
 
-die sie selbst erteilt.
+<sup>5</sup>
 
-2. Abschnitt:
-Aktiver Veredelungsverkehr nach dem besonderen Verfahren
-für landwirtschaftliche Erzeugnisse und Grundstoffe
-Art. 3
+Die Rückerstattungsansätze für die folgenden Eiprodukte basieren auf dem Zollansatz für Verarbeitungseier für die Nahrungsmittelindustrie. Sie betragen für:
 
-Geltungsbereich
+- a. Eigelb, getrocknet, der Zolltarifnummern 0408.1110/1190: 215.15 Franken je 100 kg Eigenmasse;
+- b. Eigelb, frisch, gefroren oder pasteurisiert, der Zolltarifnummern 0408.1910/1990: 82.95 Franken je 100 kg Eigenmasse;
+- c. Vollei, getrocknet, der Zolltarifnummern 0408.9110/9190: 156.73 Franken je 100 kg Eigenmasse;
+- d. Vollei, frisch, gefroren oder pasteurisiert, der Zolltarifnummern 0408.9910/9990: 43.23 Franken je 100 kg Eigenmasse.[^6]
 
-1 Der
+###### Art. 6 Grundlagen für die Rückerstattung
 
-aktive Veredelungsverkehr nach dem besonderen Verfahren für landwirtschaftliche Erzeugnisse und Grundstoffe nach Artikel 170 ZV ist beschränkt auf:
-a.
+<sup>1</sup> Die Rückerstattung wird nach dem Gewicht der Waren nach Artikel 3 Absatz 1 berechnet, die für die Herstellung der Veredelungserzeugnisse benötigt werden. Diese Mengen werden nach ihrem prozentualen Anteil gemäss Rezeptur für das Veredelungserzeugnis ermittelt.
 
-pflanzliche Speiseöle und Speisefette des Kapitels 15 des Anhangs zum
-Zolltarifgesetz vom 9. Oktober 19862;
+<sup>2</sup> Entstehen bei der Herstellung nachweisbar Verluste durch Verdunstung, so wird die Rückerstattung nach dem prozentualen Anteil der im Veredelungserzeugnis tatsächlich enthaltenen Waren nach Artikel 3 Absatz 1 berechnet.
 
-b.
+<sup>3</sup> Auf Verlusten bei der Herstellung, die nicht durch Verdunstung entstanden sind, wird keine Rückerstattung gewährt.
 
-tierische Speiseöle und Speisefette des Kapitels 15 des Anhangs zum Zolltarifgesetz vom 9. Oktober 1986;
+# 3. Abschnitt: Schlussbestimmungen
 
-c.
+###### Art. 7 Aufhebung bisherigen Rechts
 
-Saccharose, ausgenommen Roh-Rohrzucker;
+Die Verordnung des EFD vom 19. Juni 1995[^7] über die Gewährung von Zollbegünstigungen für landwirtschaftliche Rohstoffe im aktiven Veredlungsverkehr wird aufgehoben.
 
-d.
-
-andere Zucker und Melassen der Zolltarifnummern 1702 und 1703 ausgenommen Zucker, Sirupe und Melassen, aromatisiert oder gefärbt sowie
-chemisch reine Fructose und Maltose, sofern diese in Form von verarbeiteten Nahrungsmitteln der Kapitel 15–22 des Anhangs zum Zolltarifgesetz
-vom 9. Oktober 1986 ausgeführt werden;
-
-e.
-
-Hartweizen;
-
-f.
-
-Butter.
-
-2 Die Waren nach Absatz 1 Buchstabe a und die Waren nach Absatz 1 Buchstabe b
-
-können jeweils unter sich ausgetauscht werden.
-
-2
-
-2
-
-SR 632.10
-
-Veredelungsverkehr
-
-Art. 4
-
-631.016
-
-Rückerstattungsverfahren
-
-1 Die Waren nach Artikel 3 Absatz 1, die zur aktiven Veredelung eingeführt werden,
-
-müssen zur Überführung in den zollrechtlich freien Verkehr angemeldet werden. Die
-Zollabgaben werden rückerstattet, wenn Veredelungserzeugnisse, die Waren nach
-Artikel 3 Absatz 1 enthalten, zum Ausfuhrverfahren angemeldet werden.
-2 Die Rückerstattung muss bereits in der Zollanmeldung für die Ausfuhr beantragt
-
-werden. Für die Rückerstattung muss zusätzlich ein schriftliches Gesuch innerhalb
-von dreizehn Monaten nach der ersten Warenausfuhr an die OZD gestellt werden.
-3 Das Gesuch muss die Ausfuhren von einem bis zu zwölf Monaten umfassen.
-4 Die OZD kann verlangen, dass für die Rückerstattung Veranlagungsverfügungen
-
-vorgelegt werden. Die Veranlagungsverfügungen müssen im zeitlichen Zusammenhang mit der Gesuchsperiode ausgestellt worden sein.
-Art. 5
-
-Höhe der Rückerstattung
-
-1 Die Höhe der Rückerstattung richtet sich nach dem zum Zeitpunkt der Ausfuhr
-
-gültigen Einfuhrzollansatz für die Waren nach Artikel 3 Absatz 1; die Absätze 2–4
-bleiben vorbehalten.
-2 Für Waren nach Artikel 3 Absatz 1, die zu einem reduzierten Zollansatz veranlagt
-
-wurden, wird der zum Zeitpunkt der Einfuhr geltende reduzierte Ansatz rückerstattet.
-3 Für verarbeitete Butter, ausgenommen eingesottene Butter, werden 25.60 Franken
-
-je 100 kg Eigenmasse Milchfett rückerstattet.
-4 Für verarbeitete Speiseöle und Speisefette, ausgenommen Olivenöl, werden 159.50
-
-Franken je 100 kg Eigenmasse (Basis Raffinat) rückerstattet.
-Art. 6
-
-Grundlagen für die Rückerstattung
-
-1 Die Rückerstattung wird nach dem Gewicht der Waren nach Artikel 3 Absatz 1
-
-berechnet, die für die Herstellung der Veredelungserzeugnisse benötigt werden.
-Diese Mengen werden nach ihrem prozentualen Anteil gemäss Rezeptur für das
-Veredelungserzeugnis ermittelt.
-2 Entstehen bei der Herstellung nachweisbar Verluste durch Verdunstung, so wird
-
-die Rückerstattung nach dem prozentualen Anteil der im Veredelungserzeugnis
-tatsächlich enthaltenen Waren nach Artikel 3 Absatz 1 berechnet.
-3 Auf Verlusten bei der Herstellung, die nicht durch Verdunstung entstanden sind,
-
-wird keine Rückerstattung gewährt.
-
-3
-
-631.016
-
-Zollordnung im Allgemeinen
-
-3. Abschnitt: Schlussbestimmungen
-Art. 7
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung des EFD vom 19. Juni 19953 über die Gewährung von Zollbegünstigungen für landwirtschaftliche Rohstoffe im aktiven Veredlungsverkehr wird
-aufgehoben.
-Art. 8
-
-Inkrafttreten
+###### Art. 8 Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2007 in Kraft.
 
-3
-
-4
-
-[AS 1995 3206, 2000 2667, 2002 411, 2004 5049, 2005 1043 3553]
+[^1]: SR 631.01
+[^2]: Fassung gemäss Ziff. I der V des EFD vom 14. Febr. 2012, in Kraft seit 1. März 2012 (AS 2012 787).
+[^3]: SR 632.10
+[^4]: Fassung gemäss Ziff. I der V des EFD vom 14. Febr. 2012, in Kraft seit 1. März 2012 (AS 2012 787).
+[^5]: Fassung gemäss Ziff. I der V des EFD vom 14. Febr. 2012, in Kraft seit 1. März 2012 (AS 2012 787).
+[^6]: Eingefügt durch Ziff. I der V des EFD vom 14. Febr. 2012, in Kraft seit 1. März 2012 (AS 2012 787).
+[^7]: [AS 1995 3206, 2000 2667, 2002 411, 2004 5049, 2005 1043 3553]

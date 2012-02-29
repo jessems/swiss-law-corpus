@@ -4,228 +4,122 @@ sr: "631.016"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/254"
 title: "Ordonnance du DFF du 4 avril 2007 sur le trafic de perfectionnement"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/254/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-254-20070501-fr-pdf-a.pdf"
-format: "pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/254/20120301/fr/xml/fedlex-data-admin-ch-eli-cc-2007-254-20120301-fr-xml-1.xml"
+format: "akn"
 ---
 
-Ordonnance du DFF
-sur le trafic de perfectionnement
-
 631.016
 
-du 4 avril 2007 (Etat le 1er mai 2007)
+Ordonnance du DFF<br>sur le trafic de perfectionnement
+
+du 4 avril 2007 (Etat le 1<sup>er</sup> mars 2012)
 
 Le Département fédéral des finances,
-vu les art. 43, al. 2, 168, al. 3, 170, al. 3, et 173, al. 3, de l’ordonnance
-du 1er novembre 2006 sur les douanes (OD)1,
-en accord avec le Département fédéral de l’économie en ce qui concerne l’art. 3,
+
+vu les art. 43, al. 2, 168, al. 3, 170, al. 3, et 173, al. 3, de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes (OD)[^1], <br>en accord avec le Département fédéral de l’économie en ce qui concerne l’art. 3,
+
 arrête:
 
-Section 1
+# Section 1 Facilités de procédure
 
-Facilités de procédure
+###### Art. 1 Régime du perfectionnement actif
 
-Art. 1
+<sup>1</sup>
 
-Régime du perfectionnement actif
+Lorsque les bureaux de douane sont habilités par la Direction générale des douanes (DGD) à délivrer l’autorisation pour le trafic de perfectionnement actif, les facilités de procédure suivantes sont applicables:
 
-1 Lorsque les bureaux de douane sont habilités par la Direction générale des douanes
+- a. la déclaration en douane est réputée demande de délivrance d’une autorisation;
+- b. le bureau de douane par lequel les marchandises sont introduites dans le territoire douanier est office de surveillance pour le régime;
+- c. la déclaration en douane d’exportation des produits compensateurs est réputée demande de réduction ou d’exonération définitive des droits de douane au sens de l’art. 168, al. 2, let. a, OD;
+- d.
+  le régime du perfectionnement actif est également réputé apuré sans la preuve visée à l’art. 168, al. 2, let. c, OD si les marchandises introduites pour perfectionnement dans le territoire douanier ou les marchandises indigènes utilisées dans le trafic fondé sur l’équivalence ont été, pendant le délai fixé par le bureau de douane:
+  - 1. exportées en tant que produits compensateurs, ou
+  - 2. taxées conformément aux art. 44 ou 169 OD.
 
-(DGD) à délivrer l’autorisation pour le trafic de perfectionnement actif, les facilités
-de procédure suivantes sont applicables:
-a.
+<sup>2</sup> La DGD peut également prévoir ces facilités de procédure pour les autorisations qu’elle délivre elle-même.
 
-la déclaration en douane est réputée demande de délivrance d’une autorisation;
+###### Art. 2 Régime du perfectionnement passif
 
-b.
+<sup>1</sup>
 
-le bureau de douane par lequel les marchandises sont introduites dans le territoire douanier est office de surveillance pour le régime;
+Lorsque les bureaux de douane sont habilités par la DGD à délivrer l’autorisation pour le trafic de perfectionnement passif, les facilités de procédure suivantes sont applicables:
 
-c.
+- a. la déclaration en douane est réputée demande de délivrance d’une autorisation;
+- b. la déclaration en douane pour l’introduction des produits compensateurs dans le territoire douanier est réputée demande de réduction ou d’exonération définitive des droits de douane au sens de l’art. 173, al. 2, let. a, OD;
+- c. le régime du perfectionnement passif est également réputé apuré sans la preuve visée à l’art. 173, al. 2, let. c, OD si les produits compensateurs ont été introduits dans le territoire douanier dans le délai fixé par le bureau de douane.
 
-la déclaration en douane d’exportation des produits compensateurs est réputée demande de réduction ou d’exonération définitive des droits de douane
-au sens de l’art. 168, al. 2, let. a, OD;
+<sup>2</sup> La DGD peut également prévoir ces facilités de procédure pour les autorisations qu’elle délivre elle-même.
 
-d.
+# Section 2 Trafic de perfectionnement actif selon le régime spécial applicable aux produits agricoles et produits agricoles de base
 
-le régime du perfectionnement actif est également réputé apuré sans la
-preuve visée à l’art. 168, al. 2, let. c, OD si les marchandises introduites pour
-perfectionnement dans le territoire douanier ou les marchandises indigènes
-utilisées dans le trafic fondé sur l’équivalence ont été, pendant le délai fixé
-par le bureau de douane:
-1. exportées en tant que produits compensateurs, ou
-2. taxées conformément aux art. 44 ou 169 OD.
+###### Art. 3[^2] Champ d’application
 
-2 La DGD peut également prévoir ces facilités de procédure pour les autorisations
+<sup>1</sup>
 
-qu’elle délivre elle-même.
-Art. 2
+Le trafic de perfectionnement actif selon le régime spécial applicable aux produits agricoles et produits agricoles de base visé à l’art. 170 OD est limité:
 
-Régime du perfectionnement passif
+- a. aux huiles et graisses végétales comestibles du chap. 15 de l’annexe 1 de la loi fédérale du 9 octobre 1986 sur le tarif des douanes (LTaD)[^3];
+- b. aux huiles et graisses animales comestibles du chap. 15 de l’annexe 1 LTaD;
+- c. au saccharose, excepté le sucre de canne brut;
+- d. aux autres sucres et mélasses des numéros 1702 et 1703 du tarif des douanes sauf les sucres, sirops et mélasses aromatisés ou colorés ainsi que le fructose et le maltose chimiquement purs, pour autant qu’ils soient exportés sous la forme de denrées alimentaires transformées des chap. 15 à 22 de l’annexe 1 LTaD;
+- e. au froment dur;
+- f. au beurre.
+- g. aux œufs d’oiseaux, en coquilles, frais, importés en tant qu’œufs de transformation destinés à l’industrie alimentaire, pour autant qu’ils soient transformés en ovoproduits au sens de l’art. 5, al. 5, et soient exportés sous la forme de denrées alimentaires transformées des chap. 15 à 22 de l’annexe 1 LTaD.
 
-1 Lorsque les bureaux de douane sont habilités par la DGD à délivrer l’autorisation
+<sup>2</sup> Les marchandises visées à l’al. 1, let. a, peuvent être mélangées entre elles; il en va de même pour les marchandises visées à l’al. 1, let. b.
 
-pour le trafic de perfectionnement passif, les facilités de procédure suivantes sont
-applicables:
-RO 2007 1687
-1
-RS 631.01
+###### Art. 4 Procédure de remboursement
 
-1
+<sup>1</sup> Les marchandises visées à l’art. 3, al. 1, qui sont importées pour perfectionnement actif doivent être déclarées pour la mise en libre pratique. Les droits de douane sont remboursés lorsque des produits compensateurs contenant des marchandises visées à l’art. 3, al. 1, sont déclarées pour le régime de l’exportation.
 
-631.016
+<sup>2</sup> Le remboursement doit déjà être demandé dans la déclaration en douane d’exportation. Il doit en plus faire l’objet d’une demande écrite à l’Administration fédérale des douanes (AFD) dans les treize mois suivant la première exportation de marchandises.[^4]
 
-Régime général
+<sup>3</sup> La demande doit porter sur les exportations d’une période d’un à douze mois.
 
-a.
+<sup>4</sup> L’AFD peut exiger que des décisions de taxation lui soient présentées pour le remboursement. Les décisions de taxation doivent avoir été établies à une période correspondant à celle sur laquelle porte la demande.[^5]
 
-la déclaration en douane est réputée demande de délivrance d’une autorisation;
+###### Art. 5 Montant du remboursement
 
-b.
+<sup>1</sup> Le montant du remboursement est régi par le taux des droits d’entrée en vigueur au moment de l’exportation pour les marchandises visées à l’art. 3, al. 1; les al. 2 à 4 sont réservés.
 
-la déclaration en douane pour l’introduction des produits compensateurs
-dans le territoire douanier est réputée demande de réduction ou d’exonération définitive des droits de douane au sens de l’art. 173, al. 2, let. a, OD;
+<sup>2</sup> Pour les marchandises visées à l’art. 3, al. 1, qui ont été taxées à un taux du droit réduit, le remboursement est régi par le taux réduit en vigueur au moment de l’importation.
 
-c.
+<sup>3</sup> Pour le beurre transformé (hormis le beurre fondu), un montant de 25 fr. 60 par 100 kg de masse nette de matière grasse du lait est remboursé.
 
-le régime du perfectionnement passif est également réputé apuré sans la preuve
-visée à l’art. 173, al. 2, let. c, OD si les produits compensateurs ont été introduits dans le territoire douanier dans le délai fixé par le bureau de douane.
+<sup>4</sup> Pour les huiles et graisses comestibles transformées, hormis l’huile d’olive, un montant de 159 fr. 50 par 100 kg de masse nette (base raffinat) est remboursé.
 
-2 La DGD peut également prévoir ces facilités de procédure pour les autorisations
+<sup>5</sup>
 
-qu’elle délivre elle-même.
+Les taux de remboursement applicables aux ovoproduits suivants sont fondés sur le taux du droit grevant les œufs de transformation destinés à l’industrie alimentaire. Ils se montent à:
 
-Section 2
-Trafic de perfectionnement actif selon le régime spécial
-applicable aux produits agricoles et produits agricoles de base
-Art. 3
+- a. Fr. 215.15 par 100 kg de masse nette pour les jaunes d’œufs séchés des numéros 0408.1110/1190 du tarif;
+- b. Fr. 82.95 par 100 kg de masse nette pour les jaunes d’œufs frais, congelés ou pasteurisés des numéros 0408.1910/1990 du tarif;
+- c. Fr. 156.73 par 100 kg de masse nette pour les œufs entiers séchés des numéros 0408.9110/9190 du tarif;
+- d. Fr. 43.23 par 100 kg de masse nette pour les œufs entiers frais, congelés ou pasteurisés des numéros 0408.9910/9990 du tarif.[^6]
 
-Champ d’application
+###### Art. 6 Bases pour le remboursement
 
-1 Le trafic de perfectionnement actif selon le régime spécial applicable aux produits
+<sup>1</sup> Le remboursement est calculé selon le poids des marchandises visées à l’art. 3, al. 1, utilisées pour la fabrication des produits compensateurs. Ces quantités sont déterminées d’après la part proportionnelle qui leur est attribuée dans la recette du produit compensateur.
 
-agricoles et produits agricoles de base visé à l’art. 170 OD est limité:
-a.
+<sup>2</sup> Si la fabrication entraîne des pertes dont il est prouvé qu’elles sont dues à l’évaporation, le remboursement est calculé selon la part proportionnelle des marchandises visées à l’art. 3, al. 1, effectivement contenues dans le produit compensateur.
 
-aux huiles et graisses végétales comestibles du chap. 15 de l’annexe de la loi
-du 9 octobre 1986 sur le tarif des douanes2;
+<sup>3</sup> Aucun remboursement n’est accordé pour les pertes de fabrication ne résultant pas de l’évaporation.
 
-b.
+# Section 3 Dispositions finales
 
-aux huiles et graisses animales comestibles du chap. 15 de l’annexe de la loi
-du 9 octobre 1986 sur le tarif des douanes;
+###### Art. 7 Abrogation du droit en vigueur
 
-c.
+L’ordonnance du DFF du 19 juin 1995 réglant l’octroi d’allégements douaniers pour des produits agricoles de base dans le trafic de perfectionnement actif[^7] est abrogée.
 
-au saccharose, excepté le sucre de canne brut;
+###### Art. 8 Entrée en vigueur
 
-d.
+La présente ordonnance entre en vigueur le 1<sup>er</sup> mai 2007.
 
-aux autres sucres et mélasses des numéros 1702 et 1703 du tarif des douanes
-sauf les sucres, sirops et mélasses aromatisés ou colorés ainsi que le fructose
-et le maltose chimiquement purs, pour autant qu’ils soient exportés sous la
-forme de denrées alimentaires transformées des chap. 15 à 22 de l’annexe de
-la loi du 9 octobre 1986 sur le tarif des douanes;
-
-e.
-
-au froment dur;
-
-f.
-
-au beurre.
-
-2 Les marchandises visées à l’al. 1, let. a, peuvent être mélangées entre elles; il en va
-
-de même pour les marchandises visées à l’al. 1, let. b.
-Art. 4
-
-Procédure de remboursement
-
-1 Les marchandises visées à l’art. 3, al. 1, qui sont importées pour perfectionnement
-
-actif doivent être déclarées pour la mise en libre pratique. Les droits de douane sont
-remboursés lorsque des produits compensateurs contenant des marchandises visées à
-l’art. 3, al. 1, sont déclarées pour le régime de l’exportation.
-2
-
-2
-
-RS 632.10
-
-Trafic de perfectionnement
-
-631.016
-
-2 Le
-
-remboursement doit déjà être demandé dans la déclaration en douane
-d’exportation. Il doit en plus faire l’objet d’une demande écrite à la DGD dans les
-treize mois suivant la première exportation de marchandises.
-
-3 La demande doit porter sur les exportations d’une période d’un à douze mois.
-4 La DGD peut exiger que des décisions de taxation lui soient présentées pour le
-
-remboursement. Les décisions de taxation doivent avoir été établies à une période
-correspondant à celle sur laquelle porte la demande.
-Art. 5
-
-Montant du remboursement
-
-1 Le montant du remboursement est régi par le taux des droits d’entrée en vigueur au
-
-moment de l’exportation pour les marchandises visées à l’art. 3, al. 1; les al. 2 à 4
-sont réservés.
-2 Pour les marchandises visées à l’art. 3, al. 1, qui ont été taxées à un taux du droit
-
-réduit, le remboursement est régi par le taux réduit en vigueur au moment de
-l’importation.
-3 Pour le beurre transformé (hormis le beurre fondu), un montant de 25 fr. 60 par
-
-100 kg de masse nette de matière grasse du lait est remboursé.
-4 Pour les huiles et graisses comestibles transformées, hormis l’huile d’olive, un
-
-montant de 159 fr. 50 par 100 kg de masse nette (base raffinat) est remboursé.
-Art. 6
-
-Bases pour le remboursement
-
-1 Le remboursement est calculé selon le poids des marchandises visées à l’art. 3,
-
-al. 1, utilisées pour la fabrication des produits compensateurs. Ces quantités sont
-déterminées d’après la part proportionnelle qui leur est attribuée dans la recette du
-produit compensateur.
-2 Si la fabrication entraîne des pertes dont il est prouvé qu’elles sont dues à
-l’évaporation, le remboursement est calculé selon la part proportionnelle des marchandises visées à l’art. 3, al. 1, effectivement contenues dans le produit compensateur.
-3 Aucun remboursement n’est accordé pour les pertes de fabrication ne résultant pas
-
-de l’évaporation.
-
-Section 3
-
-Dispositions finales
-
-Art. 7
-
-Abrogation du droit en vigueur
-
-L’ordonnance du DFF du 19 juin 1995 réglant l’octroi d’allégements douaniers pour
-des produits agricoles de base dans le trafic de perfectionnement actif3 est abrogée.
-
-3
-
-[RO 1995 3206, 2000 2667, 2002 411, 2004 5049, 2005 1043 3553]
-
-3
-
-631.016
-Art. 8
-
-Régime général
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er mai 2007.
-
-4
+[^1]: RS 631.01
+[^2]: Nouvelle teneur selon le ch. I de l’O du DFF du 14 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 787).
+[^3]: RS 632.10
+[^4]: Nouvelle teneur selon le ch. I de l’O du DFF du 14 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 787).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DFF du 14 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 787).
+[^6]: Introduit par le ch. I de l’O du DFF du 14 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 787).
+[^7]: [RO 1995 3206, 2000 2667, 2002 411, 2004 5049, 2005 1043 3553]
