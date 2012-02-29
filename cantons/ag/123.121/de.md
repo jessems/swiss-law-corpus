@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "123.121"
 title: "Vollziehungsverordnung zum Bundesgesetz über die Ausweise für Schweizer Staatsangehörige"
 lang: "de"
-version: "2010-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/123.121/versions/299/show_as_json"
+version: "2012-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/123.121/versions/1257/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/64"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Vollziehungsverordnung zum Bundesgesetz über die Ausweise für Schweizer Staats
 
 (VV Ausweisgesetz)
 
-Vom 18.12.2002 (Stand 01.03.2010)
+Vom 18.12.2002 (Stand 01.03.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die Art. 4 Abs. 1, 5 Abs. 1 und 12 Abs. 2 lit. d und e des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG) vom 22. Juni 2001[^1], Art. 9 Abs. 2 und 61<sup>ter</sup> Abs. 1 der Verordnung über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG) vom 20. September 2002[^2] und auf die §§ 1 Abs. 1 lit. b und d sowie 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^3], \*
+gestützt auf die Art. 4 Abs. 1, 4a Abs. 1, 5 Abs. 1 und 12 Abs. 2 lit. d und e des Bundesgesetzes über die Ausweise für Schweizer Staatsangehörige (Ausweisgesetz, AwG) vom 22. Juni 2001[^1], Art. 9 Abs. 2 der Verordnung über die Ausweise für Schweizer Staatsangehörige (Ausweisverordnung, VAwG) vom 20. September 2002[^2] und auf die §§ 1 Abs. 1 lit. b und d sowie 2 des Dekrets über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^3], \*
 
 beschliesst:
 
@@ -41,7 +41,7 @@ beschliesst:
 
 ###### § 3a \*
 
-<sup>1</sup> Identitätskarten sind bis 29. Februar 2012 bei der Wohnsitzgemeinde zu beantragen.
+<sup>1</sup> Identitätskarten sind bei der Wohnsitzgemeinde zu beantragen. \*
 
 <sup>2</sup> Von den nach Abzug des Bundesanteils verbleibenden Gebühren gemäss Anhang 3 VAwG beansprucht der Kanton die Hälfte für die Deckung seiner Aufwendungen.
 
@@ -77,6 +77,8 @@ Pfirter
 | 16.12.2009 | 01.03.2010 | § 2a | eingefügt | 2010 S. 24 |
 | 16.12.2009 | 01.03.2010 | § 3 | totalrevidiert | 2010 S. 24 |
 | 16.12.2009 | 01.03.2010 | § 3a | eingefügt | 2010 S. 24 |
+| 21.12.2011 | 01.03.2012 | Ingress | geändert | 2012/1-08 |
+| 21.12.2011 | 01.03.2012 | § 3a Abs. 1 | geändert | 2012/1-08 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -84,10 +86,12 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 18.12.2002 | 01.01.2003 | Erstfassung | 2003 S. 11 |
 | Ingress | 16.12.2009 | 01.03.2010 | geändert | 2010 S. 24 |
+| Ingress | 21.12.2011 | 01.03.2012 | geändert | 2012/1-08 |
 | § 2 | 16.12.2009 | 01.03.2010 | totalrevidiert | 2010 S. 24 |
 | § 2a | 16.12.2009 | 01.03.2010 | eingefügt | 2010 S. 24 |
 | § 3 | 16.12.2009 | 01.03.2010 | totalrevidiert | 2010 S. 24 |
 | § 3a | 16.12.2009 | 01.03.2010 | eingefügt | 2010 S. 24 |
+| § 3a Abs. 1 | 21.12.2011 | 01.03.2012 | geändert | 2012/1-08 |
 
 [^1]: SR 143.1
 [^2]: SR 143.11
