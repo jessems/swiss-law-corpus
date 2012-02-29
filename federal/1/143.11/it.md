@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/468"
 title: "Ordinanza del 20 settembre 2002 sui documenti d'identità dei cittadini svizzeri (Ordinanza sui documenti d'identità, ODI)"
 short: "ODI"
 lang: "it"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20100301-it-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/468/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-468-20120301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui documenti d’identità dei cittadini svizzeri
 143.11
 
 (Ordinanza sui documenti d’identità, ODI)
-del 20 settembre 2002 (Stato 1° marzo 2010)
+del 20 settembre 2002 (Stato 1° marzo 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 1 capoverso 3, 3, 4 capoverso 3, 5 capoverso 2, 9 e 15 della legge
@@ -76,10 +76,10 @@ RU 2002 3151
 1
 RS 143.1
 2
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
 3
-Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell'O
+Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell’O
 del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
 
 1
@@ -149,14 +149,14 @@ cura. La validità ridotta non influisce sull’ammontare degli emolumenti.8
 
 2
 
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
-Abrogato dal n. I dell'O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell'O del
+Abrogato dal n. I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
+Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell’O del
 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
 
 Documenti d’identità. O
@@ -214,9 +214,9 @@ affari esteri (DFAE).
 9
 10
 
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
 
 3
@@ -276,11 +276,11 @@ a.
 4
 
 cognome(i) e nome(i) della persona richiedente;
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
 
 Documenti d’identità. O
@@ -351,7 +351,7 @@ necessari in altro modo.
 
 14
 
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
 
 5
@@ -425,9 +425,9 @@ preposto alla stesura.
 
 6
 
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
-Introdotto dal n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+Introdotto dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
 
 Documenti d’identità. O
 
@@ -469,10 +469,7 @@ Contenuto ulteriore del passaporto
 1 Sul microchip dei passaporti di cui all’articolo 2 capoverso 2 sono registrati i dati
 
 seguenti:
-a.
-
-i dati di cui all’articolo 2 capoverso 1 lettere a–h e j–m LDI;
-
+a.19 i dati di cui all’articolo 2 capoverso 1 lettere a–d, f e l–m LDI;
 b.
 
 una fotografia del viso; e
@@ -484,17 +481,20 @@ due impronte digitali.
 2 Il contenuto del microchip è protetto da una firma elettronica.
 3 È applicabile il regolamento (CE) n. 2252/2004 del Consiglio, del 13 dicembre
 
-200419, relativo alle norme sulle caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti di viaggio rilasciati dagli Stati membri.
+200420, relativo alle norme sulle caratteristiche di sicurezza e sugli elementi biometrici dei passaporti e dei documenti di viaggio rilasciati dagli Stati membri.
 
 17
 18
 19
+20
 
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
 (RU 2009 5535).
 Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Nuovo testo giusta il n. I
-dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
-GU L 385 del 29.12.2004, pag. 1. Reg. modificato in ultimo dal reg. (CE) n. 444/2009,
+dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010 (RU 2009 5535).
+Nuovo testo giusta il n. I dell’O del 1° feb. 2012, in vigore dal 1° mar. 2012
+(RU 2012 779).
+GU L 385 del 29.12.2004, pag. 1. R. modificato in ultimo dal R (CE) n. 444/2009,
 GU L 142 del 6.6.2009, pag. 1.
 
 7
@@ -503,12 +503,67 @@ GU L 142 del 6.6.2009, pag. 1.
 
 Cittadinanza. Domicilio. Dimora
 
-Art. 14b20
+Art. 14b21
+
+Sezione 2a:22
+Procedura di richiesta per il rilascio delle carte d’identità presso il
+Comune di domicilio
+Art. 14c
+
+Procedura per il rilascio delle carte d’identità presso il Comune di
+domicilio: richiesta
+
+1 I Cantoni possono prevedere che le carte d’identità senza microchip possano essere
+
+richieste presso il Comune di domicilio.
+2 La persona richiedente si presenta personalmente al Comune di domicilio e certi-
+
+fica la propria identità. Porta con sé una fotografia. I requisiti concernenti la fotografia sono stabiliti dal Dipartimento.
+3 Il Comune di domicilio compila il modulo di richiesta in modo completo e corretto
+
+in base alle indicazioni del registro delle famiglie, dell’atto d’origine o di Infostar.
+4 La persona richiedente conferma con la propria firma l’esattezza dei dati e versa
+
+l’emolumento per il documento d’identità.
+5 Il
+
+Comune di domicilio inoltra il modulo di richiesta debitamente compilato
+all’autorità di rilascio competente.
+Art. 14d
+
+Procedura per il rilascio delle carte d’identità presso il Comune di
+domicilio: controllo, richiesta e rilascio
+
+1 L’autorità di rilascio competente controlla la completezza e la correttezza delle
+
+richieste, nonché la qualità della fotografia e della firma. Registra in ISA i dati
+contenuti nella richiesta.
+2 Se i dati sono inesatti o incompleti, l’autorità di rilascio competente informa il
+
+Comune di domicilio che lo comunica alla persona richiedente.
+3 L’autorità di rilascio competente procede ai controlli di cui all’articolo 13a.
+4 L’autorità di rilascio competente conserva il modulo di richiesta per due mesi. In
+
+seguito, lo distrugge. Se la decisione su una richiesta dipende dall’esito di una causa,
+il modulo corrispondente è conservato fino alla sentenza.
+
+21
+22
+
+8
+
+Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell’O del
+21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
+Introdotta dal n. I dell’O del 1° feb. 2012, in vigore dal 1° mar. 2012 (RU 2012 779).
+
+Documenti d’identità. O
+
+143.11
 
 Sezione 3:
 Servizi preposti alla stesura dei documenti d’identità, appaltatori
-generali, prestatori di servizi e fornitori21
-Art. 1522
+generali, prestatori di servizi e fornitori23
+Art. 1524
 
 Prova della buona reputazione
 
@@ -555,25 +610,7 @@ ultimi dieci anni, vanno presentati documenti esteri di pari valore probatorio.
 
 verifichino periodicamente in modo autonomo la buona reputazione della persona
 interessata e ne diano conferma.
-
-20
-21
-22
-
-8
-
-Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell'O del
-21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
-(RU 2009 5535).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
-(RU 2009 5535).
-
-Documenti d’identità. O
-
-Art. 1623
-
-143.11
+Art. 1625
 
 Obbligo di presentazione e di verifica
 
@@ -581,6 +618,11 @@ Obbligo di presentazione e di verifica
 
 eventualmente ai membri del gruppo d’imprese di presentare in particolare i seguenti
 documenti:
+
+23
+24
+25
+
 a.
 
 un conto annuale verificato;
@@ -588,6 +630,19 @@ un conto annuale verificato;
 b.
 
 un elenco di tutti gli aventi economicamente diritto e titolari di quote;
+
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
+(RU 2009 5535).
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
+(RU 2009 5535).
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2010
+(RU 2009 5535).
+
+9
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
 
 c.
 
@@ -612,31 +667,13 @@ d’identità.
 2 I conti annuali vanno sottoposti a un ufficio di revisione indipendente dal profilo
 
 economico e giuridico, nell’ambito di una revisione ordinaria. Possono esercitare la
-funzione di ufficio di revisione le imprese di revisione che dispongono di un’abilitazione di perito revisore ai sensi dell’ordinanza del 22 agosto 200724 sull’abilitazione e la sorveglianza dei revisori. Per le società con sede all’estero sono applicabili le prescrizioni equivalenti dei rispettivi Paesi.
+funzione di ufficio di revisione le imprese di revisione che dispongono di un’abilitazione di perito revisore ai sensi dell’ordinanza del 22 agosto 200726 sull’abilitazione e la sorveglianza dei revisori. Per le società con sede all’estero sono applicabili le prescrizioni equivalenti dei rispettivi Paesi.
 3 I servizi di cui all’articolo 6a capoverso 1 LDI forniscono periodicamente le prove
 
 dell’osservanza e dell’attualità del sistema di gestione della qualità e del piano relativo alla sicurezza.
-Art. 1725
-Art. 17a26
+Art. 1727
+Art. 17a28
 Art. 18 e 19
-
-23
-24
-25
-26
-
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2010
-(RU 2009 5535).
-RS 221.302.3
-Abrogato dal n. I dell'O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-Introdotto dal n. I dell'O del 17 mar. 1006 (RU 2006 2611). Abrogato dal n. I dell'O del
-21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
-
-9
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
 
 Sezione 4: Passaporti sostitutivi
 Art. 20
@@ -655,6 +692,21 @@ Deposito
 1 Se è stato rilasciato un passaporto sostitutivo, uno dei due passaporti va depositato
 
 presso un’autorità di rilascio.
+26
+27
+28
+
+10
+
+RS 221.302.3
+Abrogato dal n. I dell’O del 21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
+Introdotto dal n. I dell’O del 17 mar. 1006 (RU 2006 2611). Abrogato dal n. I dell’O del
+21 ott. 2009, con effetto dal 1° mar. 2010 (RU 2009 5535).
+
+Documenti d’identità. O
+
+143.11
+
 2 L’autorità può eccezionalmente permettere un altro tipo di deposito, sempre che sia
 
 esclusa ogni possibilità di abuso.
@@ -693,24 +745,13 @@ b.
 
 dell’ufficio di polizia straniero competente, se è all’estero.
 
-Art. 2427
+Art. 2429
 
 Documenti d’identità persi e documenti d’identità ritrovati
 
 1 La perdita di un documento d’identità ai sensi dell’articolo 22 comporta il suo
 
 annullamento. Il documento d’identità non è più utilizzabile.
-27
-
-10
-
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
-(RU 2006 2611).
-
-Documenti d’identità. O
-
-143.11
-
 2 I documenti d’identità ritrovati non sono restituiti al loro titolare ma consegnati a
 
 un’autorità di rilascio. Essa li rende inutilizzabili.
@@ -722,17 +763,31 @@ Principio
 
 1 Il vecchio documento d’identità è consegnato all’autorità presso la quale la persona
 
-richiedente ha l’obbligo di presentarsi personalmente secondo l’articolo 12. L’autorità rende il vecchio documento inservibile prima di approvare la richiesta.28
+richiedente ha l’obbligo di presentarsi personalmente secondo l’articolo 12. L’autorità rende il vecchio documento inservibile prima di approvare la richiesta.30
+29
+30
+
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
+(RU 2009 5535).
+
+11
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
+
 2 Se al momento della richiesta il vecchio documento d’identità non può essere
 
 consegnato perché ad esempio serve ancora per un viaggio o per un atto giuridico, lo
-scambio dei documenti deve essere effettuato tramite un’altra autorità.29
+scambio dei documenti deve essere effettuato tramite un’altra autorità.31
 3 Su richiesta e se non siano da temere abusi, il documento d’identità reso inservibile
 
 può essere lasciato al titolare o, se di una persona deceduta, al parente.
 4 L’Ufficio federale può esigere la consegna di vecchi documenti d’identità inalterati
 
-a fini di controllo e di valutazione.30
+a fini di controllo e di valutazione.32
 Art. 26
 
 Restituzione dei passaporti provvisori
@@ -744,10 +799,10 @@ Svizzera
 
 alla scadenza della validità.
 
-Sezione 7: Consegna, controllo e trattamento31
-Art. 2732
+Sezione 7: Consegna, controllo e trattamento33
+Art. 2734
 
-Consegna33
+Consegna35
 
 1 Il servizio preposto alla stesura consegna il documento d’identità direttamente
 
@@ -757,30 +812,6 @@ all’indirizzo di consegna indicato dalla persona richiedente.
 DFAE può emanare disposizioni derogatorie per la consegna di documenti
 d’identità all’estero.
 
-28
-29
-30
-31
-32
-33
-
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
-(RU 2009 5535).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
-(RU 2009 5535).
-Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
-(RU 2006 2611).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
-(RU 2009 5535).
-Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-
-11
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
-
 3 I documenti d’identità non consegnabili o non ritirati sono rimessi all’autorità di
 
 rilascio competente. Essa li conserva per dodici mesi dalla data di rilascio dopo di
@@ -788,7 +819,7 @@ che li distrugge.
 4 Prima di inviarlo al titolare, il servizio preposto alla stesura dei documenti verifica
 
 il buon funzionamento del passaporto.
-Art. 27a34
+Art. 27a36
 
 Controllo
 
@@ -797,9 +828,32 @@ Controllo
 destinatario controlla subito che il documento d’identità consegnatogli non
 contenga errori e non sia danneggiato.
 
+31
+32
+33
+34
+35
+36
+
+12
+
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
+(RU 2009 5535).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
+(RU 2009 5535).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+
+Documenti d’identità. O
+
+143.11
+
 2 Il titolare di un passaporto può verificare il suo buon funzionamento e accedere al
 
-contenuto del microchip. Le autorità di rilascio mettono a disposizione gli apparecchi di controllo necessari.35
+contenuto del microchip. Le autorità di rilascio mettono a disposizione gli apparecchi di controllo necessari.37
 3 Il servizio preposto alla stesura dei documenti informa il titolare:
 
 a.
@@ -810,9 +864,9 @@ b.
 
 dell’obbligo di trattare il documento d’identità con cura secondo l’articolo 27b; e
 
-c. 36 della possibilità di controllare il buon funzionamento del passaporto secondo
+c. 38 della possibilità di controllare il buon funzionamento del passaporto secondo
 il capoverso 2.
-Art. 27b37
+Art. 27b39
 
 Trattamento dei documenti d’identità
 
@@ -825,16 +879,8 @@ Art. 28
 Scopi
 
 ISA serve in particolare per:
-a.38 verificare l’identità asserita in base al documento presentato o ai dati biometrici;
+a.40 verificare l’identità asserita in base al documento presentato o ai dati biometrici;
 b.
-
-34
-35
-36
-37
-38
-
-12
 
 controllare documenti d’identità esistenti validi e non validi;
 
@@ -845,19 +891,6 @@ impedire il rilascio e la modifica illeciti di documenti d’identità;
 d.
 
 decidere il ritiro di documenti d’identità non validi o utilizzati illecitamente;
-
-Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
-(RU 2009 5535).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
-(RU 2009 5535).
-Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
-(RU 2006 2611).
-
-Documenti d’identità. O
-
-143.11
 
 e.
 
@@ -877,9 +910,30 @@ h.
 
 amministrare i documenti in bianco e i documenti campione
 
-i.39 identificare le vittime di incidenti, di catastrofi naturali e di atti violenti
+i.41 identificare le vittime di incidenti, di catastrofi naturali e di atti violenti
 nonché le persone scomparse;
-k.40 registrare i risultati dei controlli dei passaporti previsti dall’articolo 27a
+37
+38
+39
+40
+41
+
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
+(RU 2009 5535).
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
+(RU 2009 5535).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Introdotta dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+
+13
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
+
+k.42 registrare i risultati dei controlli dei passaporti previsti dall’articolo 27a
 capoverso 2.
 Art. 29
 
@@ -925,37 +979,40 @@ disciplinati nell’allegato 1.
 
 consultazione dei dati in ISA per la verifica dell’identità avviene esclusivamente mediante il numero del documento d’identità da controllare. Se una persona non può presentare un documento d’identità, il Corpo delle guardie di confine e
 i servizi di polizia designati dalla Confederazione e dai Cantoni possono consultare i
-dati ISA mediante il cognome e i dati biometrici, sempre che la persona vi acconsen-
+dati ISA mediante il cognome e i dati biometrici, sempre che la persona vi acconsenta. È vietata la consultazione per verificare l’identità unicamente in base al cognome
+o ai dati biometrici.43
 
-39
-40
-
-Introdotta dal n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-Introdotta dal n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-
-13
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
-
-ta. È vietata la consultazione per verificare l’identità unicamente in base al cognome
-o ai dati biometrici.41
 3 La consultazione dei dati in ISA per la verifica dell’identità di vittime di incidenti,
 
 di catastrofi naturali, di atti violenti oppure di persone scomparse, può avvenire
-unicamente in base al cognome e al nome.42
+unicamente in base al cognome e al nome.44
 Art. 31
 
 Comunicazione dei dati per scopi amministrativi
 
 I dati di ISA sono periodicamente trasmessi elettronicamente alle autorità di rilascio
 per la fatturazione e per scopi amministrativi e statistici.
+42
+43
+44
+
+14
+
+Introdotta dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
+(RU 2009 5535).
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
+(RU 2009 5535).
+
+Documenti d’identità. O
+
 Art. 32
+
+143.11
 
 Comunicazione dei dati per la registrazione delle notifiche di perdita
 
-1 Gli uffici cantonali registrano le perdite dei documenti d’identità nel RIPOL.43
+1 Gli uffici cantonali registrano le perdite dei documenti d’identità nel RIPOL.45
 2 ISA mette a disposizione un’interfaccia affinché gli uffici cantonali possano trasfe-
 
 rire da ISA al loro sistema cantonale i dati di cui hanno bisogno per preparare la
@@ -991,25 +1048,7 @@ loro connessione sia visibile.
 3 Se il cambiamento di nome è dovuto ad adozione o cambiamento di sesso le regi-
 
 strazioni non sono riunite.
-41
-42
-43
-
-14
-
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
-(RU 2009 5535).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
-(RU 2009 5535).
-Nuovo testo giusta il n. I 7 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
-sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
-(RU 2008 4943).
-
-Documenti d’identità. O
-
 Art. 36
-
-143.11
 
 Esattezza dei dati
 
@@ -1027,12 +1066,25 @@ Archiviazione e distruzione dei dati
 
 dalla loro prima memorizzazione, sempre che non siano da custodire nell’Archivio
 federale. L’Archivio federale decide sul valore archivistico dei dati personali.
+
+45
+
+Nuovo testo giusta il n. I 7 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008
+(RU 2008 4943).
+
+15
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
+
 2 I dati relativi al blocco e al deposito del documento d’identità sono distrutti il
 
 giorno stesso in cui perviene la decisione di revoca.
 
-Sezione 3:44 Sicurezza dei dati e controllo
-Art. 37a45
+Sezione 3:46 Sicurezza dei dati e controllo
+Art. 37a47
 
 Requisiti delle autorità di rilascio
 
@@ -1065,19 +1117,7 @@ Verbalizzazione
 2 I verbali sono conservati per un anno e in forma adeguata alle esigenze della revi-
 
 sione.
-
-44
-45
-
-Originaria Sez. avanti art. 38.
-Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). NT
-
-15
-
-143.11
 Art. 41
-
-Cittadinanza. Domicilio. Dimora
 
 Vigilanza della Confederazione
 
@@ -1088,6 +1128,18 @@ Coordina la sua attività con le autorità coinvolte in ISA.
 3 Sorveglia il rispetto della presente ordinanza e delle istruzioni emanate in base ad
 
 essa.
+
+46
+47
+
+16
+
+Originaria Sez. avanti art. 38.
+Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611).
+
+Documenti d’identità. O
+
+143.11
 
 Sezione 4: Diritti delle persone interessate
 Art. 42
@@ -1102,7 +1154,7 @@ suo riguardo.
 nel sistema d’informazione sul richiedente.
 3 Per rifiutare, limitare o differire l’informazione è applicabile l’articolo 9 della
 
-legge del 19 giugno 199246 sulla protezione dei dati.
+legge del 19 giugno 199248 sulla protezione dei dati.
 4 Chiunque può esigere che i dati inesatti sul suo conto siano rettificati.
 
 Art. 43
@@ -1110,10 +1162,10 @@ Art. 43
 Altri diritti delle persone interessate
 
 Gli altri diritti delle persone interessate sono retti dall’articolo 25 della legge del
-19 giugno 199247 sulla protezione dei dati.
+19 giugno 199249 sulla protezione dei dati.
 
 Sezione 5: Ripartizione dei costi tra Confederazione e Cantoni
-Art. 4448
+Art. 4450
 1 La Confederazione finanzia l’allacciamento e la gestione delle linee di trasmis-
 
 sione dei dati dal computer centrale a un raccordo centrale (distributore principale)
@@ -1124,33 +1176,34 @@ sul loro territorio.
 3 I Cantoni e le altre autorità collegate a ISA assumono i costi per la manutenzione e
 
 la sostituzione degli apparecchi acquistati per l’introduzione del passaporto 03.
-
-46
-47
-48
-
-16
-
-RS 235.1
-RS 235.1
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
-(RU 2009 5535).
-
-Documenti d’identità. O
-
-143.11
-
 4 La Confederazione designa gli apparecchi di registrazione e di controllo dei dati
 
 biometrici e i loro fornitori. L’acquisto di tali apparecchi avviene conformemente
-alla legge federale del 16 dicembre 199449 sugli acquisti pubblici.
+alla legge federale del 16 dicembre 199451 sugli acquisti pubblici.
 5 I Cantoni acquistano esclusivamente gli apparecchi designati dalla Confederazione
 
 presso i fornitori designati dalla stessa. I Cantoni assumono i costi per l’acquisto, la
 manutenzione e la sostituzione dell’infrastruttura necessaria per rilasciare e controllare i documenti d’identità.
 
+48
+49
+50
+51
+
+RS 235.1
+RS 235.1
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
+(RU 2009 5535).
+RS 172.056.1
+
+17
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
+
 Capitolo 4: Emolumenti
-Art. 4550
+Art. 4552
 
 Emolumenti per i documenti d’identità
 
@@ -1177,7 +1230,7 @@ rilascio di passaporti provvisori in un aeroporto.
 
 2 Per le seguenti altre prestazioni possono essere riscossi emolumenti:
 
-a.51 ulteriori chiarimenti in relazione al rilascio di un documento d’identità ordinario o di un passaporto provvisorio secondo l’articolo 6 capoverso 4;
+a.53 ulteriori chiarimenti in relazione al rilascio di un documento d’identità ordinario o di un passaporto provvisorio secondo l’articolo 6 capoverso 4;
 b.
 
 ritiro di un documento d’identità;
@@ -1201,26 +1254,7 @@ Adeguamento degli emolumenti
 
 1 Dopo una fase di consolidamento il Consiglio federale verifica se gli emolumenti
 
-coprono i costi.52
-49
-50
-51
-52
-
-RS 172.056.1
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
-(RU 2006 2611).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
-(RU 2009 5535).
-Nuovo testo giusta il n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
-(RU 2009 5535).
-
-17
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
-
+coprono i costi.54
 2 Gli emolumenti sono arrotondati ai cinque franchi superiori o inferiori.
 
 Art. 49
@@ -1232,6 +1266,12 @@ Spese
 se assieme agli emolumenti.
 2 Sono spese tutti i costi supplementari dovuti alle singole prestazioni di servizio:
 
+52
+53
+54
+
+18
+
 a.
 
 le spese di porto, di telefono e di fax in Svizzera e all’estero;
@@ -1240,7 +1280,18 @@ b.
 
 i costi dei lavori che le unità amministrative fanno eseguire da terzi;
 
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
+(RU 2009 5535).
+Nuovo testo giusta il n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
+(RU 2009 5535).
+
+Documenti d’identità. O
+
 c.
+
+143.11
 
 le spese di materiale e di distribuzione.
 
@@ -1286,12 +1337,6 @@ disporre un termine più lungo. La proroga del termine è pubblicata sul Foglio 
 entro cinque giorni. In questo caso ha diritto al rilascio gratuito di un passaporto
 provvisorio, se ne ha bisogno per un viaggio o per altri scopi. Se la persona richiedente non riceve il passaporto richiesto oppure se si può presumere che non lo
 riceverà, ha diritto al rilascio gratuito di un nuovo documento.
-18
-
-Documenti d’identità. O
-
-143.11
-
 5 Se
 
 il servizio preposto alla stesura è responsabile degli errori nel documento
@@ -1305,6 +1350,12 @@ stesura, decide l’Ufficio federale.
 
 cura o se il microchip non funziona più, fino alla sua scadenza al titolare è rilasciato
 gratuitamente un nuovo documento d’identità. Il titolare non ha diritto al risarcimento delle spese della richiesta.
+19
+
+143.11
+
+Cittadinanza. Domicilio. Dimora
+
 Art. 53
 
 Conteggio degli emolumenti e loro ripartizione.
@@ -1317,7 +1368,7 @@ Art. 54
 1 Contro le decisioni delle autorità cantonali competenti può essere interposto ricor-
 
 so conformemente al diritto cantonale. Le decisioni cantonali di ultima istanza sono
-impugnabili con ricorso dinanzi al Tribunale federale.53
+impugnabili con ricorso dinanzi al Tribunale federale.55
 2 L’autorità di decisione per i documenti d’identità richiesti all’estero è l’Ufficio
 
 federale.
@@ -1332,8 +1383,6 @@ Persone autorizzate
 
 1 I passaporti diplomatici e di servizio possono essere rilasciati:
 
-53
-
 a.
 
 alle persone attive presso il DFAE, in carica o in pensione, nonché ai membri delle loro famiglie e ai loro accompagnatori;
@@ -1347,14 +1396,6 @@ delle loro famiglie e ai loro accompagnatori;
 c.
 
 alle persone in missione ufficiale all’estero, per la durata della missione;
-
-Nuovo testo giusta il n. IV 1 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
-
-19
-
-143.11
-
-Cittadinanza. Domicilio. Dimora
 
 d.
 
@@ -1371,11 +1412,24 @@ ai presidenti del Consiglio nazionale e del Consiglio degli Stati e alle persone
 
 2 Essi possono essere consegnati all’avente diritto per una durata limitata o illimita-
 
-ta.54
-3 ...55
-4 Il DFAE disciplina i dettagli.56
+ta.56
+55
+56
 
-Art. 5657
+20
+
+Nuovo testo giusta il n. IV 1 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° gen. 2008 (RU 2007 4477).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+
+Documenti d’identità. O
+
+143.11
+
+3 ...57
+4 Il DFAE disciplina i dettagli.58
+
+Art. 5659
 
 Particolarità
 
@@ -1384,7 +1438,7 @@ Particolarità
 do i capitoli 1–5 della presente ordinanza.
 2 Per il rilascio e il controllo dei documenti d’identità esso gestisce una propria
 
-autorità di rilascio.58
+autorità di rilascio.60
 Art. 57
 
 Decisioni
@@ -1394,101 +1448,65 @@ nonché al ritiro dei passaporti diplomatici e di servizio non sono decisioni so
 all’ordinaria procedura di ricorso.
 
 Capitolo 7: Disposizioni finali
-Art. 5859
+Art. 5861
 
 Esecuzione
 
 1 Il Dipartimento esegue la presente ordinanza.
 2 Esso emana le istruzioni relative ai documenti d’identità necessarie all’esecuzione
 della presente ordinanza.
-3 e 4 ... 60
+3 e 4 ... 62
 
-54
-55
-56
-57
-58
-59
-60
-
-20
-
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
-(RU 2006 2611).
-Abrogato dal n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
-(RU 2006 2611).
-Introdotto dal n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
-(RU 2006 2611).
-Abrogati dal n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-
-Documenti d’identità. O
-
-143.11
-
-Art. 58a61
+Art. 58a63
 Art. 59
 
 Abrogazione del diritto previgente
 
 Le seguenti ordinanze sono abrogate:
-1.
 
-Ordinanza del 17 luglio 195962 concernente il passaporto svizzero;
-
-2.
-
-Ordinanza del 18 maggio 199463 relativa alla carta d’identità svizzera.
-
-Art. 60
-
-Modifica del diritto vigente
-
-Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 27 ottobre 1999 64 sugli emolumenti in materia di stato civile
-Allegato 1, n. 2.1
-…
-Allegato 4, n. 3.1–3.1.2
-Abrogati
-2. Ordinanza del 17 novembre 199965 sull’organizzazione
-del Dipartimento federale di giustizia e polizia
-Art. 11 cpv. 4
-…
-3. Ordinanza RIPOL del 19 giugno 1995 66
-Art. 3 cpv. 3 lett. i
-…
-4. Ordinanza del 30 gennaio 198567 sulle tasse delle rappresentanze
-diplomatiche e consolari svizzere
-Art. 14
-Abrogato
-
+57
+58
+59
+60
 61
 62
 63
 64
 65
-66
-67
 
-Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell'O del
+1.
+
+Ordinanza del 17 luglio 195964 concernente il passaporto svizzero;
+
+2.
+
+Ordinanza del 18 maggio 199465 relativa alla carta d’identità svizzera.
+
+Abrogato dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+Introdotto dal n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006 (RU 2006 2611).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Introdotto dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+Nuovo testo giusta il n. I dell’O del 17 mar. 2006, in vigore dal 4 set. 2006
+(RU 2006 2611).
+Abrogati dal n. I dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
+Introdotto dal n. I dell’O del 17 mar. 2006 (RU 2006 2611). Abrogato dal n. I dell’O del
 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
 [RU 1959 583, 1969 81 n. II lett. C n. 1]
 [RU 1994 1412]
-RS 172.042.110. La modifica qui apresso è inserita nel testo menzionato.
-RS 172.213.1. La modifica qui apresso è inserita nel testo menzionato.
-[RU 1995 3641, 1996 2685 appendice 3 n. 3, 2000 2951, 2004 4813 all. n. 8,
-2006 937. RU 2008 5013 art. 24]
-[RU 1985 294, 1988 1910, 1989 220 n. II, 1996 2976, 1999 3480 art. 17 n. 2,
-2000 1480, 2001 1370. RU 2004 815 art. 16]
 
 21
 
 143.11
-Art. 61
+Art. 60
 
 Cittadinanza. Domicilio. Dimora
+
+Modifica del diritto vigente
+
+Le seguenti ordinanze sono modificate come segue:
+...66
+Art. 61
 
 Disposizioni transitorie
 
@@ -1500,7 +1518,7 @@ no essere registrate in ISA.
 banca dati della Confederazione sulla carta d’identità 95 e il loro registro cantonale,
 fintantoché vi si trovano registrazioni su documenti d’identità validi. A questo scopo
 possono comparare i dati ISA con il loro registro valido.
-Art. 61bis 68
+Art. 61bis 67
 
 Nuovo documento d’identità con cognome d’affinità
 
@@ -1511,57 +1529,7 @@ per la produzione e quota della Confederazione in senso stretto; allegato 3), un
 documento d’identità nuovo sul quale figuri detto cognome. La presente disposizione non si applica ai passaporti provvisori.
 2 La presente regolamentazione vige fino al 31 luglio 2004.
 
-Art. 61ter69
-
-Procedura per il rilascio delle carte d’identità presso
-il Comune di domicilio: richiesta
-
-1 I Cantoni possono prevedere che le carte d’identità possano anche in futuro essere
-
-richieste presso il Comune di domicilio, per un periodo transitorio di due anni al
-massimo a partire dall’entrata in vigore della presente ordinanza.
-2 La persona richiedente si presenta personalmente al Comune di domicilio e certi-
-
-fica la propria identità. Porta con sé una fotografia. I requisiti concernenti la fotografia sono stabiliti dal Dipartimento.
-3 Il Comune di domicilio compila il modulo di richiesta in modo completo e corretto
-
-in base alle indicazioni del registro delle famiglie, dell’atto d’origine o di Infostar.
-4 La persona richiedente conferma con la propria firma l’esattezza dei dati e versa
-
-l’emolumento per il documento d’identità.
-5 Il
-
-Comune di domicilio inoltra il modulo di richiesta debitamente compilato
-all’autorità di rilascio competente.
-Art. 61quater70 Procedura per il rilascio delle carte d’identità presso
-il Comune di domicilio: controllo, richiesta e rilascio
-
-1 L’autorità di rilascio competente controlla la completezza e la correttezza delle
-
-richieste nonché la qualità della fotografia e della firma. Essa registra in ISA i dati
-contenuti nella richiesta.
-2 Se i dati sono inesatti o incompleti, l’autorità di rilascio competente informa il
-
-Comune di domicilio che lo comunica alla persona richiedente.
-68
-69
-70
-
-22
-
-Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2195).
-Introdotto dal n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-Introdotto dal n. I dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009 (RU 2009 5535).
-
-Documenti d’identità. O
-
-143.11
-
-3 L’autorità di rilascio competente procede ai controlli di cui all’articolo 13a.
-4 L’autorità di rilascio competente conserva il modulo di richiesta per due mesi. In
-
-seguito, lo distrugge. Se la decisione su una richiesta dipende dall’esito di una causa,
-il modulo corrispondente è conservato fino alla sentenza.
+Art. 61ter e 61quater 68
 Art. 62
 
 Entrata in vigore
@@ -1569,22 +1537,27 @@ Entrata in vigore
 1 Fatto salvo il capoverso 2, la presente ordinanza entra in vigore il 1° ottobre 2002.
 2 Gli articoli 59 e 60 entrano in vigore il 1° gennaio 2003.
 
-23
+66
+67
+68
+
+22
+
+Le mod. possono essere consultate alla RU 2002 3151.
+Introdotto dal n. I dell’O del 2 lug. 2003 (RU 2003 2195).
+Introdotti dal n. I dell’O del 21 ott. 2009 (RU 2009 5535). Abrogati dal n. I dell’O del
+1° feb. 2012, con effetto dal 1° mar. 2012 (RU 2012 779).
 
 143.11
 
-Cittadinanza. Domicilio. Dimora
+Documenti d’identità. O
 
-Allegato 171
+Allegato 169
 (art. 30 cpv. 1)
 
 Autorizzazione per l’elaborazione o la consultazione
 dei dati registrati in ISA
 A = consultazione; E = entrata e consultazione
-
-Cgcf
-
-Cant. A. rilascio
 
 Cant. UFP
 
@@ -1593,9 +1566,6 @@ chiarimenti
 
 Uff. pol. perdita
 
-Cognome ufficiale secondo l’art. 2 cpv.
-1 lett. a LDI o cognome d’affinità
-
 E
 
 A
@@ -1603,6 +1573,8 @@ A
 E
 
 E
+
+A
 
 A
 
@@ -1626,6 +1598,8 @@ E
 
 A
 
+A
+
 E
 
 E
@@ -1643,6 +1617,8 @@ A
 E
 
 E
+
+A
 
 A
 
@@ -1666,6 +1642,8 @@ E
 
 A
 
+A
+
 E
 
 E
@@ -1683,6 +1661,8 @@ A
 E
 
 E
+
+A
 
 A
 
@@ -1706,6 +1686,8 @@ E
 
 A
 
+A
+
 E
 
 E
@@ -1723,6 +1705,8 @@ A
 E
 
 E
+
+A
 
 A
 
@@ -1746,6 +1730,8 @@ E
 
 A
 
+A
+
 E
 
 E
@@ -1754,14 +1740,18 @@ A
 
 A
 
-Fotografia, lett. i / fotografia digitale, art. E
-14a cpv. 1 lett. b ODI
+Fotografia, lett. i / fotografia digitale,
+art. 14a cpv. 1 lett. b ODI
+
+E
 
 A
 
 E
 
 E
+
+A
 
 A
 
@@ -1776,21 +1766,9 @@ ODI
 
 E
 
-A1
+A1 E1 E1
 
-E1
-
-E1
-
-A1
-
-E1
-
-E1
-
-A1
-
-Autorità di rilascio, lett. j
+Autorità di rilascio, lett. j LDI
 
 E
 
@@ -1799,6 +1777,8 @@ A
 E
 
 E
+
+A
 
 A
 
@@ -1819,6 +1799,8 @@ A
 E
 
 E
+
+A
 
 A
 
@@ -1844,6 +1826,8 @@ E
 
 A
 
+A
+
 E
 
 E
@@ -1854,13 +1838,7 @@ A
 
 E
 
-Numero del documento lett. m
-
-E
-
-A
-
-E
+Numero del documento, lett. m
 
 E
 
@@ -1876,35 +1854,32 @@ A
 
 E
 
-Tipo di documento, lett. m
-
-E
-
-A
-
-E
-
-E
-
-A
-
-E
-
 E
 
 A
 
 A
+
+E
 
 S. stesura
 
-DFAE A. int.
-rilascio
+Cant. A. rilascio
 
-Terzi
+Cognome ufficiale secondo l’art. 2 cpv.
+1 lett. a LDI o cognome d’affinità
 
 DFAE A. est.
 rilascio
+DFAE A. int.
+rilascio
+
+Cgcf
+
+Terzi
+
+DFAE A. int.
+rilascio sost.
 
 Cantoni
 
@@ -1918,51 +1893,49 @@ Nome del campo dei dati
 Record doc. d’id. + banca dati
 I. Dati del documento d’identità
 
-71
-
-24
-
-Nuovo testo giusta il n. II dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
-(RU 2009 5535).
-
 E
 
 E
+
+A1 E1 E1 A1
+
+1 Solo confronto, non si possono visualizzare sullo schermo e non si possono esportare i dati.
+
+69
+
+Nuovo testo giusta il n. II dell’O del 1° feb. 2012, in vigore dal 1° mar. 2012
+(RU 2012 779).
+
+23
+
+143.11
+
+Cant. UFP
 
 Uff. pol. CID
 chiarimenti
 
-S. stesura
-
-Terzi
-
-Cant. UFP
-
-Cantoni
-Cant. A. rilascio
-
-Cgcf
-
-DFAE A. int.
-rilascio
-
-DFAE A. est.
-rilascio
-
-Fedpol Pol
-
-Confederazione
-Fedpol Doc. id.
-
-Nome del campo dei dati
-
 Uff. pol. perdita
 
-143.11
+E
 
-Documenti d’identità. O
+A
 
-1 Solo confronto, non si possono visualizzare sullo schermo e non si possono esportare i dati.
+E
+
+E
+
+A
+
+A
+
+E
+
+E
+
+A
+
+A
 
 Zona leggibile elettronicamente, art. 2
 cpv. 2 LDI
@@ -1974,6 +1947,8 @@ A
 E
 
 E
+
+A
 
 A
 
@@ -1997,6 +1972,8 @@ E
 
 A
 
+A
+
 E
 
 E
@@ -2005,7 +1982,7 @@ A
 
 A
 
-Registrazione su domande del
+Registrazione su domanda del
 richiedente, cpv. 4
 
 E
@@ -2015,6 +1992,8 @@ A
 E
 
 E
+
+A
 
 A
 
@@ -2039,6 +2018,8 @@ E
 
 A
 
+A
+
 E
 
 E
@@ -2047,8 +2028,8 @@ A
 
 A
 
-Autorità richiedente, art. 11 cpv. 1 lett. a
-LDI
+Autorità richiedente, art. 11 cpv. 1
+lett. a LDI
 
 E
 
@@ -2057,6 +2038,8 @@ A
 E
 
 E
+
+A
 
 A
 
@@ -2080,6 +2063,8 @@ E
 
 A
 
+A
+
 E
 
 E
@@ -2100,6 +2085,8 @@ E
 
 A
 
+A
+
 E
 
 E
@@ -2116,6 +2103,8 @@ E
 
 E
 
+A
+
 E
 
 E
@@ -2127,6 +2116,8 @@ E
 E
 
 E
+
+A
 
 E
 
@@ -2140,6 +2131,8 @@ E
 
 E
 
+A
+
 E
 
 E
@@ -2151,6 +2144,8 @@ E
 E
 
 E
+
+A
 
 E
 
@@ -2164,6 +2159,8 @@ E
 
 E
 
+A
+
 E
 
 E
@@ -2176,9 +2173,21 @@ E
 
 E
 
+A
+
 E
 
 E
+
+Documenti di viaggio sostitutivi
+
+E
+
+E
+
+A
+
+A
 
 Data della registrazione
 
@@ -2187,6 +2196,8 @@ E
 E
 
 E
+
+A
 
 E
 
@@ -2200,6 +2211,8 @@ E
 
 E
 
+A
+
 E
 
 E
@@ -2211,6 +2224,8 @@ E
 E
 
 E
+
+A
 
 E
 
@@ -2224,6 +2239,8 @@ E
 
 E
 
+A
+
 E
 
 A
@@ -2235,6 +2252,8 @@ E
 E
 
 E
+
+A
 
 E
 
@@ -2248,71 +2267,27 @@ E
 
 E
 
-E
-
-Tipo di emolumento
-
-E
-
-E
-
-E
-
-E
-
-E
-
-II. Dati supplementari nella banca
-dati
-
 A
-
-A
-
-A
-
-A
-
-E
-A
-
-A
-
-E
-E
-
-A
-
-A
-E
-
-E
-
-25
-
-143.11
 
 S. stesura
 
-Uff. pol. CID
-chiarimenti
-
-Uff. pol. perdita
-
-Terzi
-
-Cant. UFP
-
-Cantoni
 Cant. A. rilascio
 
-Cgcf
-
-DFAE A. int.
-rilascio
+Tipo di documento, lett. m
 
 DFAE A. est.
 rilascio
+DFAE A. int.
+rilascio
+
+Cgcf
+
+Terzi
+
+DFAE A. int.
+rilascio sost.
+
+Cantoni
 
 Fedpol Pol
 
@@ -2323,6 +2298,50 @@ Nome del campo dei dati
 
 Cittadinanza. Domicilio. Dimora
 
+E
+
+II. Dati supplementari nella banca
+dati
+
+24
+
+A
+
+A
+
+A
+
+A
+
+A
+
+A
+
+E
+
+A
+
+E
+A
+
+A
+
+E
+E
+
+A
+
+A
+E
+
+143.11
+
+Cantoni
+
+Terzi
+
+E
+
 Conferma della produzione
 
 E
@@ -2330,6 +2349,8 @@ E
 E
 
 E
+
+A
 
 E
 
@@ -2343,6 +2364,8 @@ E
 
 E
 
+A
+
 E
 
 E
@@ -2354,6 +2377,8 @@ E
 E
 
 E
+
+A
 
 E
 
@@ -2367,6 +2392,8 @@ E
 
 E
 
+A
+
 E
 
 E
@@ -2378,6 +2405,8 @@ E
 E
 
 E
+
+A
 
 E
 
@@ -2393,6 +2422,8 @@ A
 E
 
 E
+
+A
 
 A
 
@@ -2413,6 +2444,8 @@ A
 E
 
 E
+
+A
 
 A
 
@@ -2441,6 +2474,8 @@ E
 
 A
 
+A
+
 E
 
 E
@@ -2461,6 +2496,8 @@ E
 
 A
 
+A
+
 E
 
 E
@@ -2477,6 +2514,8 @@ E
 
 E
 
+A
+
 E
 
 A
@@ -2490,6 +2529,8 @@ A
 E
 
 E
+
+A
 
 E
 
@@ -2509,6 +2550,8 @@ E
 
 E
 
+A
+
 E
 
 A
@@ -2521,6 +2564,8 @@ E
 
 E
 
+A
+
 E
 
 A
@@ -2532,6 +2577,8 @@ E
 E
 
 E
+
+A
 
 E
 
@@ -2546,12 +2593,15 @@ E
 
 E
 
+A
+
 E
 
 A
 
-Firma/e del/i rappresentante/i legale/i per E
-documenti intestati a minorenni, lett. h
+Firma/e del/i rappresentante/i legale/i
+per documenti intestati a minorenni,
+lett. h
 
 E
 
@@ -2559,15 +2609,19 @@ E
 
 E
 
-E
-
-Perdita e revoca della cittadinanza, lett. i
+A
 
 E
 
 E
 
+Perdita e revoca della cittadinanza, lett. i E
+
 E
+
+E
+
+A
 
 E
 
@@ -2579,44 +2633,121 @@ diplomatici e consolari, lett. j
 
 A
 
-Stato del documento
+A
+
+A
+
+A
+
+S. stesura
 
 E
 
-E
+Uff. pol. perdita
 
 A
 
-26
-
-A
-
-A
-
-A
-
-E
-A
-
-A
-
-A
-
-A
+Cgcf
 
 E
 
-A
+DFAE A. int.
+rilascio sost.
 
 E
 
+DFAE A. est.
+rilascio
+DFAE A. int.
+rilascio
+
 E
 
-A
+Fedpol Pol
+
+Tipo di emolumento
+
+Fedpol Doc. id.
+
+Cant. UFP
+
+Confederazione
+
+Cant. A. rilascio
+
+Nome del campo dei dati
+
+Uff. pol. CID
+chiarimenti
 
 Documenti d’identità. O
 
+E
+A
+
+A
+
+E
+
+25
+
 143.11
+
+Uff. pol. CID
+chiarimenti
+
+Uff. pol. perdita
+
+A
+
+A
+
+E
+
+A
+
+A
+
+A
+
+S. stesura
+
+Cant. UFP
+
+E
+
+Cant. A. rilascio
+
+E
+
+Terzi
+
+Cgcf
+
+A
+
+Cantoni
+
+DFAE A. int.
+rilascio sost.
+
+E
+
+DFAE A. est.
+rilascio
+DFAE A. int.
+rilascio
+
+Fedpol Pol
+
+Stato del documento
+
+Confederazione
+Fedpol Doc. id.
+
+Nome del campo dei dati
+
+Cittadinanza. Domicilio. Dimora
 
 Abbreviazioni:
 Fedpol Doc. id.:
@@ -2642,6 +2773,12 @@ rilascio:
 
 Autorità di rilascio interne del DFAE per passaporti diplomatici
 biometrici, passaporti di servizio biometrici e passaporti provvisori (art. 12 cpv. 1 lett. b LDI)
+
+DFAE A. int.
+rilascio sost.:
+
+Autorità di rilascio interna del DFAE per documenti di viaggio
+sostitutivi
 
 Cgcf:
 
@@ -2672,13 +2809,13 @@ S. stesura:
 Servizio preposto alla stesura dei documenti d’identità ordinari
 (art. 12 cpv. 1 lett. c LDI)
 
-27
+26
 
 143.11
 
-Cittadinanza. Domicilio. Dimora
+Documenti d’identità. O
 
-Allegato 272
+Allegato 270
 (art. 47)
 
 Emolumenti per i documenti d’identità (art. 45)
@@ -2745,9 +2882,7 @@ c.
 Supplementi facoltativi (giusta il capoverso 2):
 a.
 
-72
-
-28
+70
 
 per particolari verifiche in relazione al rilascio
 di un documento d’identità ordinario o
@@ -2778,14 +2913,16 @@ richiesta di documenti e trasmissione di documenti:
 secondo i costi
 effettivi
 
-Nuovo testo giusta il n. II dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
+Nuovo testo giusta il n. II dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
 (RU 2009 5535).
+
+27
 
 143.11
 
-Documenti d’identità. O
+Cittadinanza. Domicilio. Dimora
 
-Allegato 373
+Allegato 371
 (art. 53 cpv. 2)
 
 Ripartizione degli emolumenti tra Confederazione e Cantoni
@@ -2856,15 +2993,9 @@ Passaporto provvisorio
 
 70.—
 
-73
+71
 
-Nuovo testo giusta il n. II dell'O del 21 ott. 2009, in vigore dal 1° mar. 2009
+28
+
+Nuovo testo giusta il n. II dell’O del 21 ott. 2009, in vigore dal 1° mar. 2009
 (RU 2009 5535).
-
-29
-
-143.11
-
-30
-
-Cittadinanza. Domicilio. Dimora
