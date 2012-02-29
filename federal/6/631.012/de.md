@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120201-de-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Februar 2012)
+vom 4. April 2007 (Stand am 1. März 2012)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -720,8 +720,9 @@ EFD vom 13. Dez. 2010 (AS 2010 6389), der V der OZD vom 29. Dez. 2010 (AS 2011
 111), vom 31. Jan. 2011 (AS 2011 489), vom 27. Mai 2011(AS 2011 2353), vom 27. Juli
 2011 (AS 2011 3717), der V des EFD vom 11. Aug. 2011 (AS 2011 3895), der V des
 EFD vom 26. Okt. 2011 (AS 2011 5017), vom 28. Nov. 2011 (AS 2011 5917), der V der
-OZD vom 28. Nov. 2011 (AS 2011 5921), vom 21. Dez. 2011 (AS 2012 349) und vom
-30. Jan. 2012, in Kraft seit 1. Febr. 2012 (AS 2012 701).
+OZD vom 28. Nov. 2011 (AS 2011 5921), vom 21. Dez. 2011 (AS 2012 349), vom 30.
+Jan. 2012 (AS 2012 701) und vom 29. Febr. 2012, in Kraft seit 1. März 2012 (AS 2012
+953).
 SR 632.10 Anhang
 
 631.012
@@ -1203,8 +1204,8 @@ frei
 2.50
 frei
 4.––
-4.––
-4.––
+3.50
+3.50
 
 631.012
 
@@ -1304,7 +1305,7 @@ Fr. je 100 kg
 brutto
 
 4.––
-4.––
+3.50
 20.—
 20.—
 20.—
@@ -1531,7 +1532,7 @@ Futtermittelanfall
 40.—
 10.—
 1.—
-9.––
+8.40
 10.—
 10.—
 10.—
@@ -1980,9 +1981,9 @@ Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren.)
 
-1.—
-
 140.20
+
+1.—
 
 139.75
 
@@ -2778,7 +2779,6 @@ Glukose, fest, chemisch rein oder nicht
 1702.
 Glukosesirup
 30 48
-
 1904.
 
 Getreidekörner, gebrochen und
@@ -2839,7 +2839,7 @@ frei
 zu technischen
 Zwecken
 
-–.70
+1.30
 
 als Nährstoff für Bakterien bei der Herstellung
 pharmazeutischer
@@ -2848,7 +2848,7 @@ zur Herstellung von
 Cornflakes und
 dergleichen
 
-–.10
+–.20
 
 zur industriellen
 Weiterverarbeitung
@@ -2921,7 +2921,6 @@ Süsskartoffeln, geschnitten, in kochen99 99 dem Wasser gebleicht, in Zuckerlös
 Traubensaft, nicht eingedickt, nicht
 61 11 gegoren, ohne Zusatz von Alkohol, in
 Behältnissen mit einem Fassungsvermögen von mehr als 3 l
-
 2009.
 
 Andere Säfte als von tropischen
@@ -2970,6 +2969,7 @@ zur Herstellung von
 Chips
 
 10.––
+––.10
 
 zur Herstellung von
 alkoholfreiem
@@ -2981,14 +2981,15 @@ Produkten der
 Tarifnummer 2007
 zur industriellen
 Weiterverarbeitung
-zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
 
-––.10
 15.—
 
-—.10
-—.10
+zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
+
 1.—
+
+—.10
+—.10
 
 31
 
@@ -4053,6 +4054,7 @@ Draht aus Eisen oder nicht legiertem
 Elektrobleche aus Siliciumstahl, in
 11 11/ Tafeln oder Bändern, ohne Rücksicht
 19 90 auf die Breite
+
 7226.
 
 40
