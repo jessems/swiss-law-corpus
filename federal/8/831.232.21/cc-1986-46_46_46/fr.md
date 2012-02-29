@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/46_46_46"
 title: "Ordonnance du 9 décembre 1985 concernant les infirmités congénitales (OIC)"
 short: "OIC"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20100101-fr-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20120301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernant les infirmités congénitales
 831.232.21
 
 (OIC)
-du 9 décembre 1985 (Etat le 1er janvier 2010)
+du 9 décembre 1985 (Etat le 1er mars 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 13 de la loi fédérale du 19 juin 1959 sur l’assurance-invalidité (LAI)1,
@@ -162,8 +162,8 @@ Mise à jour selon le ch. I des O du DFI du 30 oct. 1989 (RO 1989 2367),
 du 28 sept. 1993, (RO 1993 2835), du 21 sept. 1994 (RO 1994 2253), du 25 sept. 1995
 (RO 1995 5244), du 9 sept. 1997 (RO 1997 2226), du 4 sept. 1998 (RO 1998 2731),
 du 25 juin 1999 (RO 1999 2402), du 10 juillet 2000 (RO 2000 2754), du 11 sept. 2002
-(RO 2002 4232), du 1er déc. 2004 (RO 2004 4977) et du 24 nov. 2009, en vigueur depuis
-le 1er janv. 2010 (RO 2009 6553).
+(RO 2002 4232), du 1er déc. 2004 (RO 2004 4977), du 24 nov. 2009 (RO 2009 6553) et
+du 3 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 801).
 
 3
 
@@ -210,7 +210,7 @@ Craniosynostoses, lorsqu’une opération est nécessaire
 
 Platybasie (impression basilaire)
 
-b. Colonne vertébral
+b. Colonne vertébrale
 151.
 
 …
@@ -447,7 +447,7 @@ est nécessaire
 
 Kystes congénitaux et tumeurs congénitales de la langue
 
-216
+216.
 
 Affections congénitales des glandes salivaires et de leurs canaux excréteurs
 (fistules, sténoses, kystes, tumeurs, ectasies et hypo- ou aplasies de toutes les
@@ -457,7 +457,7 @@ glandes salivaires importantes).
 
 Infirmités congénitales
 
-218
+218.
 
 831.232.21
 
@@ -573,7 +573,7 @@ Reflux gastro-œsophagien congénital, lorsqu’une opération est nécessaire
 
 Malformations congénitales du diaphragme
 
-282
+282.
 
 Entérocolite nécrosante des prématurés ayant à la naissance un poids
 inférieur à 2000 grammes ou des nouveau-nés, lorsqu’elle se manifeste dans
@@ -782,7 +782,7 @@ Malformations du système nerveux et de ses enveloppes (encéphalocèle,
 kyste arachnoïdien, myéloméningocèle, hydromyélie, méningocèle,
 diastématomyèlie et tethered cord)
 
-382
+382.
 
 Troubles de l’hypoventilation d’origine centrale du nouveau-né
 
@@ -812,8 +812,8 @@ Epilepsies congénitales (les formes ne nécessitant pas une thérapie anticonvu
 
 390.
 
-Paralysies cérébrales congénitales (spastiques, dyskinétiques [dystoniques et
-choréo-athétosiques], ataxiques)
+Paralysies cérébrales congénitales (spastiques, dyskinétiques dystoniques et
+choréo-athétosiques, ataxiques)
 
 395.
 
@@ -851,11 +851,12 @@ Oligophrénie congénitale (seulement pour le traitement du comportement
 
 404.
 
-Troubles cérébraux congénitaux ayant pour conséquence prépondérante des
-symptômes psychiques et cognitifs chez les sujets d’intelligence normale,
-lorsqu’ils ont été diagnostiqués et traités comme tels avant l’accomplissement de la neuvième année (syndrome psycho-organique, psychosyndrome dû à une lésion diffuse ou localisée du cerveau et syndrome
-psycho-organique congénital infantile); l’oligophrénie congénitale est
-classée exclusivement sous chiffre 403
+Troubles du comportement des enfants doués d’une intelligence normale, au
+sens d’une atteinte pathologique de l’affectivité ou de la capacité d’établir
+des contacts, en concomitance avec des troubles de l’impulsion, de la perception, de la cognition, de la concentration et de la mémorisation, lorsqu’ils
+ont été diagnostiqués et traités comme tels avant l’accomplissement de la
+neuvième année; l’oligophrénie congénitale est classée exclusivement sous
+ch. 403.
 
 405.
 
@@ -1134,7 +1135,7 @@ germinales, tumeur vitelline, choriocarcinome, gonadoblastome)
 
 Sclérose cérébrale tubéreuse (Bourneville)
 
-488
+488.
 
 Syndrome de Turner (seulement troubles de la fonction des gonades et de la
 croissance).

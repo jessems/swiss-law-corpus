@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/46_46_46"
 title: "Ordinanza del 9 dicembre 1985 sulle infermità congenite (OIC)"
 short: "OIC"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20100101-it-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/46_46_46/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-46_46_46-20120301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle infermità congenite (OIC)
 
 831.232.21
 
-del 9 dicembre 1985 (Stato 1° gennaio 2010)
+del 9 dicembre 1985 (Stato 1° marzo 2012)
 
 Il Consiglio federale svizzero
 visto l’articolo 13 della legge federale del 19 giugno 1959 sull’assicurazione per
@@ -159,12 +159,12 @@ Esostosi cartilagine, per quanto sia necessaria un’operazione
 
 4
 
-Aggiornato giusta il n. I delle O del DFI del 30 ott. 1989 (RU 1989 2367),
-del 28 set. 1993 (RU 1993 2835), del 21 set. 1994 (RU 1994 2253) del 25 set. 1995
-(RU 1995 5244), del 9 set. 1997 (RU 1997 2226), del 4 set. 1998 (RU 1998 2731), del
-25 giu. 1999 (RU 1999 2402), del 10 lug. 2000 (RU 2000 2754), dell’11 set. 2002
-(RU 2002 4232), del 1° dic. 2004 (RU 2004 4977) e del 24 nov. 2009, in vigore dal
-1° gen. 2010 (RU 2009 6553).
+Aggiornato dal n. I delle O del DFI del 30 ott. 1989 (RU 1989 2367), del 28 set. 1993
+(RU 1993 2835), del 21 set. 1994 (RU 1994 2253) del 25 set. 1995 (RU 1995 5244), del
+9 set. 1997 (RU 1997 2226), del 4 set. 1998 (RU 1998 2731), del 25 giu. 1999 (RU 1999
+2402), del 10 lug. 2000 (RU 2000 2754), dell’11 set. 2002 (RU 2002 4232), del
+1° dic. 2004 (RU 2004 4977), del 24 nov. 2009 (RU 2009 6553) e del 3 feb. 2012, in
+vigore dal 1° mar. 2012 (RU 2012 801).
 
 3
 
@@ -225,7 +225,7 @@ Fessura sternale congenita
 
 163.
 
-Torace a imbuto
+Torace a imbuto, se è necessaria un’operazione
 
 164.
 
@@ -806,8 +806,8 @@ Epilessia congenita (ad eccezione delle forme per le quali una terapia anticonvu
 
 390.
 
-Paralisi cerebrali congenite (spastiche, discinetiche [distoniche,
-coreoatetosiche], atassiche)
+Paralisi cerebrali congenite (spastiche, discinetiche distoniche,
+coreoatetosiche, atassiche)
 
 395.
 
@@ -844,12 +844,11 @@ apatico)
 
 404.
 
-Turbe cerebrali congenite con conseguenza preponderante di sintomi
-psichici e conoscitivi nei soggetti d’intelligenza normale, per quanto esse
-siano state diagnosticate e curate come tali prima del compi mento del nono
-anno di età (sindrome psico-organica, sindrome psichica dovuta a una
-lesione diffusa o localizzata del cervello e sindrome psico-organica congenita infantile); l’oligofrenia congenita è classificata esclusivamente al
-N. 403
+Disturbi del comportamento nei bambini d’intelligenza normale, ossia una
+menomazione patologica dell’affettività o della capacità di socializzare, oltre
+a disturbi della regolazione emozionale basale, della comprensione, delle
+funzioni percettive, della percezione sensoriale, della capacità di concentrazione e della capacità di memorizzare, se diagnosticati e curati come tali
+prima del compimento del nono anno di età; l’oligofrenia congenita è classificata esclusivamente al N. 403
 
 405.
 
