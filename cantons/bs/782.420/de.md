@@ -3,80 +3,67 @@ jurisdiction: "BS"
 number: "782.420"
 title: "Verordnung betreffend Strassenmusik und Strassenkunst"
 lang: "de"
-version: "2010-05-23"
-source: "https://www.lexfind.ch/tolv/14929/de"
+version: "2012-03-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/782.420/versions/2053/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3546"
-format: "pdf"
+format: "lexwork"
 ---
-
-Strassenmusik und -kunst: Verordnung
 
 782.420
 
 Verordnung betreffend Strassenmusik und Strassenkunst
-Vom 18. Mai 2010 (Stand 23. Mai 2010)
+
+Vom 10. Januar 2012 (Stand 1. März 2012)
+
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf §§ 19, 23 und 30 des Übertretungsstrafgesetzes vom 15.
-Juni 1978 1) sowie auf § 19 der Verordnung über den Strassenverkehr
-vom 7. Dezember 1964 2),
+
+gestützt auf §§ 19, 23 und 30 des Übertretungsstrafgesetzes vom 15. Juni 1978[^1] sowie auf § 17 der Verordnung über den Strassenverkehr (Strassenverkehrsverordnung, StVO) vom 17. Mai 2011[^2],
+
 beschliesst:
 
-§ 1.
-Die Darbietung von Strassenmusik bzw. von Strassenkunst, das
-heisst das mit einer Geldsammlung verbundene Musizieren oder Darbieten von Strassenkunst durch Einzelpersonen oder unorganisierte
-Gruppen, ist nur zu folgenden Zeiten gestattet: Montag bis Freitag,
-11.00–20.00 Uhr; Samstag 11.00–18.00 Uhr.
-2
-An Sonn- und Feiertagen ist die Darbietung von Strassenmusik bzw.
-von Strassenkunst verboten mit Ausnahme der verkaufsoffenen
-Sonntage zwischen 13.00–18.00 Uhr.
-1
+###### § 1
 
-§ 2.
-Am gleichen Ort darf nicht mehr als eine halbe Stunde Strassenmusik bzw. -kunst dargeboten werden.
-1
+<sup>1</sup> Die Darbietung von Strassenmusik bzw. von Strassenkunst, das heisst das mit einer Geldsammlung verbundene Musizieren oder Darbieten von Strassenkunst durch Einzelpersonen oder Gruppen bis maximal vier Personen ist auf dem Gebiet der Stadt Basel nur zu folgenden Zeiten gestattet: Montag bis Samstag, 11.00–12.30 Uhr; 16.00–20.30 Uhr.
 
-§ 3.
-Lautstarke Instrumente sowie Tonverstärker dürfen nicht verwendet
-werden.
-1
+<sup>2</sup> An Sonn- und Feiertagen ist die Darbietung von Strassenmusik bzw. von Strassenkunst verboten mit Ausnahme der verkaufsoffenen Sonntage von 13.00–18.30 Uhr.
 
-§ 4.
-Die Polizei ist befugt, Strassenmusikantinnen und Strassenmusikanten bzw. Strassenkünstlerinnen und Strassenkünstler von einzelnen
-Orten oder generell wegzuweisen, wenn sie sich nicht an diese Vorschriften halten oder wenn deren Spielweise zu berechtigten Klagen
-Anlass gibt bzw. Behinderungen zur Folge hat.
-1
+<sup>3</sup> Die Darbietungen dürfen erst zur vollen Stunde innerhalb der bewilligten Zeiten beginnen und müssen nach maximal 30 Minuten beendet werden. Zwischen der halben und der vollen Stunde sind Darbietungen verboten.
 
-1)
-2)
+###### § 2
 
-SG 253.100.
-Diese Verordnung ist aufgehoben. Massgebend ist jetzt die Strassenverkehrsverordnung vom 17. 5. 2011 (SG 952.200).
+<sup>1</sup> Am gleichen Ort darf pro Tag und darbietende Einheit nicht mehr als eine halbe Stunde Strassenmusik bzw. -kunst dargeboten werden. Der darauffolgende neue Spielort muss ausserhalb der Hörweite (Radius) des vorangegangenen Spielortes und/oder anderer Darbietungen liegen.
 
-1
+###### § 3
 
-782.420
-§ 5.
-Zuwiderhandlungen gegen diese Verordnung werden nach den
-einschlägigen Bestimmungen des Übertretungsstrafgesetzes bzw. nach
-der Verordnung über die direkte Erhebung von Bussen für Übertretungen des baselstädtischen Rechts (Baselstädtische Ordnungsbussenverordnung) bestraft.
-1
+<sup>1</sup> An den Haltestellen der öffentlichen Verkehrsmittel ist das Musizieren bzw. die Darbietung von Strassenkunst gänzlich verboten. In der Nähe von Boulevard-Restaurationsbetrieben bedarf es zur Ausübung von Strassenmusik bzw. von Strassenkunst der ausdrücklichen Zustimmung der verantwortlichen betrieblichen Fachperson.
 
-§ 6.
+###### § 4
 
-Änderung bisherigen Rechts
+<sup>1</sup> Lautstarke Instrumente (wie z.B. laut gespielte Schlag- und Blasinstrumente), überlauter Gesang sowie elektronische Tonverstärker sind nicht zulässig.
 
-Die Verordnung über die direkte Erhebung von Bussen für Übertretungen des baselstädtischen Rechts (Baselstädtische Ordnungsbussenverordnung) vom 6. Dezember 2005 3) wird wie folgt geändert: 4)
-1
+###### § 5
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 5) Auf
-den gleichen Zeitpunkt wird die Verordnung betreffend Strassenmusizieren vom 17. März 1981 aufgehoben.
+<sup>1</sup> Die Polizei ist befugt, Strassenmusizierende oder Strassenkünstlerinnen und -künstler wegzuweisen, wenn sie sich nicht an diese Vorschriften halten oder wenn deren Spielweise resp. Lautstärke zu berechtigten Klagen Anlass geben. Ebenso kann die Polizei Personen wegweisen, wenn deren Darbietung zu einer Menschenansammlung mit Verkehrsbehinderung führt.
 
-SG 257.115.
-Diese Änderung wird hier nicht abgedruckt.
-5)
-Wirksam seit 23. 5. 2010.
-3)
-4)
+###### § 6
 
-2
+<sup>1</sup> Zuwiderhandlungen gegen diese Verordnung werden nach den einschlägigen Bestimmungen des Übertretungsstrafgesetzes bestraft.
+
+Diese Verordnung ist zu publizieren; sie wird am 1. März 2012 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung betreffend Strassenmusik und Strassenkunst vom 18. Mai 2010 aufgehoben.
+
+KB 14.01.2012
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.01.2012 | 01.03.2012 | Erlass | Erstfassung | KB 14.01.2012 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.01.2012 | 01.03.2012 | Erstfassung | KB 14.01.2012 |
+
+[^1]: SG 253.100.
+[^2]: SG 952.200.
