@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.555"
 title: "Verordnung über die Verwertung von Fundgegenständen und die Verwendung des Erlöses"
 lang: "de"
-version: "1994-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.555/versions/3391/show_as_json"
+version: "2012-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.555/versions/3919/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16037"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Verwertung von Fundgegenständen und die Verwendung des Erlöses
 
-Vom 17.12.1960 (Stand 01.07.1994)
+Vom 17.12.1960 (Stand 01.03.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -88,6 +88,8 @@ beschliesst:
 
 <sup>1</sup> Der vom Finder nicht beanspruchte Erlös aus einem Fundgegenstand fällt derjenigen Einwohnergemeinde zu, deren Behörde die Aufbewahrung besorgt hat. Wurde der Fundgegenstand von der Kantonspolizei aufbewahrt, fliesst der Erlös in die Staatskasse.\*
 
+<sup>2</sup> Hat die Kantonspolizei die Sache gefunden und aufbewahrt, fliesst der Erlös bis zu einer Höhe von 5'000 Franken in ihre Erfolgsrechnung. Für Erlöse über diesem Maximalbetrag gilt Absatz 1 zweiter Satz.\*
+
 ###### § 11 Inkrafttreten
 
 <sup>1</sup> Diese Verordnung tritt mit der Publikation im Amtsblatt in Kraft.
@@ -102,6 +104,7 @@ GS 81, 349
 |---|---|---|---|---|
 | 17.12.1960 | 23.12.1960 | Erlass | Erstfassung | GS 81, 349 |
 | 22.02.1994 | 01.07.1994 | § 10 Abs. 1 | geändert | - |
+| 05.12.2011 | 01.03.2012 | § 10 Abs. 2 | eingefügt | GS 2011, 63 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -109,5 +112,6 @@ GS 81, 349
 |---|---|---|---|---|
 | Erlass | 17.12.1960 | 23.12.1960 | Erstfassung | GS 81, 349 |
 | § 10 Abs. 1 | 22.02.1994 | 01.07.1994 | geändert | - |
+| § 10 Abs. 2 | 05.12.2011 | 01.03.2012 | eingefügt | GS 2011, 63 |
 
 [^1]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
