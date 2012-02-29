@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.423.21"
 title: "Rahmenordnung für den Bachelor of Science (BSc) in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2008-08-01"
-source: "https://zh.odat.ch/cc/415.423.21-065.html"
+version: "2012-03-01"
+source: "https://zh.odat.ch/cc/415.423.21-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23155"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -44,7 +44,7 @@ Die Fakultät erlässt eine Studienordnung, in der insbesondere die Anforderunge
 
 <sup>1</sup> Zur Messung aller Studienleistungen dient das Europäische Punktetransfer- und -akkumulierungssystem ECTS.
 
-<sup>2</sup> Der Stoff wird in inhaltlich und zeitlich kohärente Einheiten, die so genannten Module, gegliedert. Für jedes bestandene Modul wird eine Anzahl von Punkten vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
+<sup>2</sup> Der Stoff wird in inhaltlich und zeitlich kohärente Einheiten, die sogenannten Module, gegliedert. Für jedes bestandene Modul wird eine Anzahl von Punkten vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
 
 <sup>3</sup> Zwischen- und Abschlussqualifikationen werden erworben, indem – durch Bestehen von Modulen und unter Einhaltung der in der Studienordnung genannten Bedingungen – die für die betreffende Stufe erforderliche Anzahl von Punkten erworben wird.
 
@@ -56,11 +56,11 @@ Die Fakultät erlässt eine Studienordnung, in der insbesondere die Anforderunge
 
 <sup>7</sup> Der Umfang der Module wird so bemessen, dass Vollzeit-Studierende 60 Punkte pro Jahr erwerben können. Ein Punkt entspricht einem Arbeitspensum von 30 Stunden.
 
-###### § 5 Modulinhalt, Modulvoraussetzungen, Punkteerwerb
+###### § 5[^3] Modulinhalt, Modulvoraussetzungen, Punkteerwerb
 
-<sup>1</sup> Für jedes Modul wird im kommentierten Vorlesungsverzeichnis bekannt gegeben, welche Inhalte es vermittelt, unter welchen Voraussetzungen es absolviert werden kann, wie viele Punkte erworben werden können und welche Leistungen für das Bestehen erforderlich sind.
+<sup>1</sup> Für jedes Modul wird in geeigneter Weise bekannt gegeben, welche Inhalte es vermittelt, unter welchen Voraussetzungen es absolviert werden kann, wie viele Punkte erworben werden können und welche Leistungen für das Bestehen erforderlich sind.
 
-<sup>2</sup> Die Studierenden können nur dann für ein Modul Punkte erwerben, wenn sie die Voraussetzungen erfüllen, die im kommentierten Vorlesungsverzeichnis für das betreffende Modul aufgeführt sind. In begründeten Einzelfällen kann die oder der Prüfungsdelegierte Ausnahmen bewilligen.
+<sup>2</sup> Die Studierenden können nur dann für ein Modul Punkte erwerben, wenn sie die Voraussetzungen erfüllen, die für das betreffende Modul genannt sind.
 
 ###### § 6 Pflicht-, Wahlpflicht- und Wahlmodule
 
@@ -92,6 +92,10 @@ Wurde ein Modul bestanden, so können für das gleiche oder ein inhaltlich ähnl
 
 <sup>2</sup> Allfällige Unstimmigkeiten bezüglich der neu ausgewiesenen Leistungen sind dem Dekanat innerhalb von 30 Tagen schriftlich anzuzeigen. Der Entscheid des Dekanats unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
 
+###### § 10a[^4] Prüfungseinsicht
+
+Zur Sicherstellung der Geheimhaltung von Prüfungsfragen können die Herausgabe der Prüfungsunterlagen und die Herstellung von Kopien oder Abschriften eingeschränkt oder verweigert sowie die Dauer der Einsichtnahme beschränkt werden.
+
 ###### § 11 Anerkennung von externen Studienleistungen
 
 <sup>1</sup> Auf Antrag kann die oder der Prüfungsdelegierte Studienleistungen, die an einem anderen Lehrbereich, einer anderen Fakultät oder einer anderen anerkannten Hochschule erbracht worden sind, anerkennen.
@@ -118,17 +122,17 @@ Für den Bachelorabschluss müssen insgesamt 180 Punkte erworben werden. Bei ein
 
 Als Prüfung im Sinne dieser Rahmenordnung gilt jeder vorgeschriebene Bestandteil eines Leistungsnachweises, der dem Erwerb von Punkten dient, zum Beispiel eine Klausur, eine mündliche Prüfung, ein Seminarvortrag usw.
 
-###### § 15 Anmeldung
+###### § 15[^3] Anmeldung
 
-<sup>1</sup> Für das Absolvieren jedes Moduls ist eine Anmeldung erforderlich. Modalitäten und Anmeldetermine werden in der Studienordnung geregelt und im kommentierten Vorlesungsverzeichnis bekannt gegeben.
+<sup>1</sup> Für das Absolvieren jedes Moduls ist eine Anmeldung erforderlich. Modalitäten und Anmeldetermine werden in der Studienordnung geregelt und in geeigneter Weise bekannt gegeben.
 
-<sup>2</sup> Die Abmeldung von einem Modul ohne Angabe von Gründen ist nur bis zu dem im kommentierten Vorlesungsverzeichnis für das betreffende Modul genannten Termin möglich.
+<sup>2</sup> Die Abmeldung von einem Modul ohne Angabe von Gründen ist nur bis zu dem für das betreffende Modul genannten Termin möglich.
 
 <sup>3</sup> Verspätete An- und Abmeldungen werden nicht entgegengenommen. Über Ausnahmen in Härtefällen entscheidet die oder der Prüfungsdelegierte.
 
 ###### § 16 Nichterscheinen und Abbruch
 
-<sup>1</sup> Ist eine Kandidatin oder ein Kandidat durch einen zwingenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand und nicht voraussehbar war, daran gehindert, an einer Prüfung teilzunehmen, so teilt sie oder er dies dem Lehrbereichssekretariat umgehend mit und reicht ein schriftliches Abmeldungsgesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Lehrbereichssekretariat beziehungsweise bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldungsgesuch bzw. die schriftliche Mitteilung ist zusammen mit den entsprechenden Bestätigungen dem Lehrbereichssekretariat einzureichen.
+<sup>1</sup> Ist eine Kandidatin oder ein Kandidat durch einen zwingenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand und nicht voraussehbar war, daran gehindert, an einer Prüfung teilzunehmen, so teilt sie oder er dies dem Lehrbereichssekretariat umgehend mit und reicht ein schriftliches Abmeldegesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Lehrbereichssekretariat beziehungsweise bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldegesuch bzw. die schriftliche Mitteilung ist zusammen mit den entsprechenden Bestätigungen dem Lehrbereichssekretariat einzureichen. Die Einzelheiten regelt die Studienordnung.[^3]
 
 <sup>2</sup> Ausgeschlossen ist die Geltendmachung von Gründen, die sich auf eine bereits abgelegte Prüfung beziehen, sofern diese Gründe für die Kandidatin oder den Kandidaten vor oder während der Prüfung erkennbar waren.
 
@@ -136,7 +140,7 @@ Als Prüfung im Sinne dieser Rahmenordnung gilt jeder vorgeschriebene Bestandtei
 
 ###### § 17 Zuständigkeit und Folgen
 
-<sup>1</sup> Über die Genehmigung einer Abmeldung oder eines Prüfungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein Nichtbestehen der Prüfung auf Grund der vor Abbruch erzielten Prüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
+<sup>1</sup> Über die Genehmigung einer Abmeldung oder eines Prüfungsabbruches entscheidet die oder der Prüfungsdelegierte. Falls ein Nichtbestehen der Prüfung aufgrund der vor Abbruch erzielten Prüfungsleistungen feststeht, gilt die Prüfung als nicht bestanden.
 
 <sup>2</sup> Bleibt eine Kandidatin oder ein Kandidat ohne genehmigte Abmeldung oder ohne zwingenden Verhinderungs- oder Abbruchsgrund einer Prüfung fern oder wird eine begonnene Prüfung nicht fortgesetzt, so gilt die Prüfung als nicht bestanden.
 
@@ -158,7 +162,7 @@ Prüfungsergebnisse werden mit den Noten 6 bis 1 bewertet, wobei 6 die beste und
 
 <sup>1</sup> Bei Betrugshandlungen oder Unredlichkeiten, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit Dritten kommuniziert, Plagiate einreicht, die Bachelorarbeit nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt die Fakultät den Leistungsausweis als nicht bestanden.
 
-<sup>2</sup> Der Fakultätsausschuss beschliesst, ob ein Disziplinarverfahren beantragt werden soll.
+<sup>2</sup> Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.[^3]
 
 <sup>3</sup> In der Regel werden die betroffenen Prüfungen für nicht bestanden und allenfalls bereits ausgestellte Leistungsausweise und Dokumente durch Beschluss des Fakultätsausschusses für ungültig erklärt. Abhängig von der Schwere des Falls sind leichtere oder weitergehende Sanktionen möglich.
 
@@ -202,7 +206,7 @@ In begründeten Ausnahmefällen kann die oder der Prüfungsdelegierte eine Frist
 
 <sup>2</sup> Studierende von anderen Hochschulen oder anderen Fakultäten oder Lehrbereichen der Universität Zürich werden zugelassen, wenn sie äquivalente Leistungen erbracht haben. Über die Äquivalenz entscheidet die oder der Prüfungsdelegierte.
 
-<sup>3</sup> Mit der Zulassung sind die Studierenden berechtigt, Punkte in Modulen der Bachelorstufe sowie in ausgewählten, im kommentierten Vorlesungsverzeichnis entsprechend gekennzeichneten Vertiefungsmodulen der Masterstufe zu erwerben.
+<sup>3</sup> Mit der Zulassung sind die Studierenden berechtigt, Punkte in Modulen der Bachelorstufe sowie allenfalls in ausgewählten, entsprechend gekennzeichneten Vertiefungsmodulen der Masterstufe zu erwerben.[^3]
 
 <sup>4</sup> Bereits während der Assessmentstufe erworbene Punkte in Modulen anderer Studiengänge gemäss § 23 Abs. 2 werden angerechnet. Allfällige nicht bestandene Leistungsnachweise zu solchen Modulen werden auf die Summe der Fehlversuche in der Bachelorstufe übertragen.
 
@@ -236,7 +240,7 @@ In begründeten Ausnahmefällen kann die oder der Prüfungsdelegierte eine Frist
 
 <sup>3</sup> Der Notendurchschnitt ergibt sich aus dem mit der jeweiligen Punktzahl gewichteten Durchschnitt der Einzelnoten aller bestandenen benoteten Module der Bachelorstufe, die gemäss Abs. 1 und 2 anrechenbar sind. Die Berechnung des Notendurchschnitts erfolgt exakt, das Ergebnis wird auf zwei Nachkommastellen gerundet.
 
-<sup>4</sup> Für besonders gute Abschlüsse werden auf Grund der erzielten Notendurchschnitte folgende Prädikate verliehen: 5,5 bis 6: summa cum laude (mit Auszeichnung) 5 bis unter 5,5: magna cum laude (sehr gut).
+<sup>4</sup> Für besonders gute Abschlüsse werden aufgrund der erzielten Notendurchschnitte folgende Prädikate verliehen: 5,5 bis 6: summa cum laude (mit Auszeichnung) 5 bis unter 5,5: magna cum laude (sehr gut).
 
 ###### § 32[^2] Ausschluss
 
@@ -257,7 +261,7 @@ Die Absolventinnen und Absolventen des Bachelorstudiums erhalten drei Dokumente:
 
 ###### § 35 Zeugnis
 
-<sup>1</sup> Nach der Promotionssitzung des Fakultätsausschusses wird der Kandidatin oder dem Kandidaten ein Leistungsausweis als Zeugnis zugestellt. Dieses Zeugnis enthält die Ergebnisse sämtlicher gemäss § 31 für den Bachelorabschluss anrechenbaren Module sowie den dabei erzielten Notendurchschnitt. Ferner werden mit entsprechenden Kennzeichnungen alle an der Universität Zürich bestandenen, aber nicht für den Bachelorabschluss angerechneten Module ausgewiesen.[^2]
+<sup>1</sup> Nach der Promotionssitzung des Fakultätsausschusses wird der Kandidatin oder dem Kandidaten ein Zeugnis (Academic Record) zugestellt. Dieses Zeugnis enthält die Ergebnisse sämtlicher gemäss § 31 für den Bachelorabschluss anrechenbarer Module sowie den dabei erzielten Notendurchschnitt. Ferner werden mit entsprechenden Kennzeichnungen alle an der Universität Zürich bestandenen, aber nicht für den Bachelorabschluss angerechneten Module ausgewiesen.[^3]
 
 <sup>2</sup> Das Zeugnis gilt als Ausweis über den bestandenen Studienabschluss.
 
@@ -281,7 +285,7 @@ Fälle, die von dieser Rahmenordnung nicht oder nicht ausreichend geregelt werde
 
 ###### § 39 Übergangsbestimmungen
 
-<sup>1</sup> Studierende, welche ihr Studium an der Wirtschaftswissenschaftlichen Fakultät vor dem Wintersemester 2004/05 aufgenommen haben, können das Diplom nach PPO 2001 der Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^3] noch wie folgt erwerben:
+<sup>1</sup> Studierende, welche ihr Studium an der Wirtschaftswissenschaftlichen Fakultät vor dem Wintersemester 2004/05 aufgenommen haben, können das Diplom nach PPO 2001 der Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001) noch wie folgt erwerben:
 
 <sup>2</sup> Die Teilprüfungen der Vorprüfung (einschliesslich möglicher Verschiebungen oder Wiederholungen) können noch wie folgt absolviert werden:
 
@@ -291,16 +295,17 @@ Fälle, die von dieser Rahmenordnung nicht oder nicht ausreichend geregelt werde
 
 <sup>3</sup> Das Diplom nach alter Ordnung muss bis spätestens 30. April 2010 abgeschlossen sein.
 
-<sup>4</sup> Studierenden, welche die Vorprüfung nach den Bestimmungen der PPO 2001[^3] begonnen, aber nicht abgeschlossen haben oder die einen Vorprüfungsausweis nach anderen, aufgehobenen Prüfungsordnungen der Wirtschaftswissenschaftlichen Fakultät vorlegen, anerkennt die oder der Prüfungsdelegierte auf Antrag im Einzelfall die abgelegten Vorprüfungsleistungen als Teilleistungen der Assessment- bzw. der Bachelorstufe. Nicht bestandene Teilprüfungen werden dabei auf die Summe der Fehlversuche der jeweiligen Stufe angerechnet.
+<sup>4</sup> Studierenden, welche die Vorprüfung nach den Bestimmungen der PPO 2001 begonnen, aber nicht abgeschlossen haben oder die einen Vorprüfungsausweis nach anderen, aufgehobenen Prüfungsordnungen der Wirtschaftswissenschaftlichen Fakultät vorlegen, anerkennt die oder der Prüfungsdelegierte auf Antrag im Einzelfall die abgelegten Vorprüfungsleistungen als Teilleistungen der Assessment- bzw. der Bachelorstufe. Nicht bestandene Teilprüfungen werden dabei auf die Summe der Fehlversuche der jeweiligen Stufe angerechnet.
 
-<sup>5</sup> Studierende, welche die Vorprüfung nach PPO 2001[^3] abgeschlossen haben, können auf Antrag einen Bachelorabschluss nach der vorliegenden Rahmenordnung erwerben. Die Anerkennung bereits erbrachter Studienleistungen erfolgt analog zu Abs. 4 durch die Prüfungsdelegierte oder den Prüfungsdelegierten. Wer von dieser Möglichkeit Gebrauch macht, verliert das Recht auf einen Diplomabschluss nach alter Ordnung gemäss Abs. 3.
+<sup>5</sup> Studierende, welche die Vorprüfung nach PPO 2001 abgeschlossen haben, können auf Antrag einen Bachelorabschluss nach der vorliegenden Rahmenordnung erwerben. Die Anerkennung bereits erbrachter Studienleistungen erfolgt analog zu Abs. 4 durch die Prüfungsdelegierte oder den Prüfungsdelegierten. Wer von dieser Möglichkeit Gebrauch macht, verliert das Recht auf einen Diplomabschluss nach alter Ordnung gemäss Abs. 3.
 
 ###### § 40 Inkraftsetzung
 
-<sup>1</sup> Die vorliegende Rahmenordnung tritt auf Beginn des Wintersemesters 2004/05 (1. September 2004) in Kraft. Auf den gleichen Zeitpunkt wird die Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^3] grundsätzlich aufgehoben. Sie gilt jedoch als Übergangsordnung für Studierende, welche die Vorprüfung und/oder das Diplom gemäss § 39 noch nach alter Ordnung abschliessen, bis längstens 30. April 2010 weiter.
+<sup>1</sup> Die vorliegende Rahmenordnung tritt auf Beginn des Wintersemesters 2004/05 (1. September 2004) in Kraft. Auf den gleichen Zeitpunkt wird die Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001) grundsätzlich aufgehoben. Sie gilt jedoch als Übergangsordnung für Studierende, welche die Vorprüfung und/oder das Diplom gemäss § 39 noch nach alter Ordnung abschliessen, bis längstens 30. April 2010 weiter.
 
-<sup>2</sup> Bis zum Erlass einer neuen Promotionsordnung für das Doktorat in Informatik gelten ferner die Bestimmungen der PPO 2001[^3] für das Doktorat in Informatik weiter.
+<sup>2</sup> Bis zum Erlass einer neuen Promotionsordnung für das Doktorat in Informatik gelten ferner die Bestimmungen der PPO 2001 für das Doktorat in Informatik weiter.
 
 [^1]: OS 59, 209.
 [^2]: Fassung gemäss URB vom 6. April 2009 (OS 64, 174). In Kraft seit 1. August 2008.
-[^3]: LS 415.423.2.
+[^3]: Fassung gemäss URB vom 12. Dezember 2011 (OS 67, 62; ABl 2011, 3896). In Kraft seit 1. März 2012.
+[^4]: Eingefügt durch URB vom 12. Dezember 2011 (OS 67, 62; ABl 2011, 3896). In Kraft seit 1. März 2012.
