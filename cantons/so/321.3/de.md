@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "321.3"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/81168/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/81169/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16434"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Einführungsgesetz zur Schweizerischen
 Strafprozessordnung und zur
 Schweizerischen
 Jugendstrafprozessordnung (EG StPO)
-Vom 10. März 2010 (Stand 1. Januar 2011)
+Vom 10. März 2010 (Stand 1. März 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 445 der Schweizerischen Strafprozessordnung (StPO)
-vom 5. Oktober 20071) und Artikel 87 und 90 der Verfassung des Kantons
+vom 5. Oktober 2007 1) und Artikel 87 und 90 der Verfassung des Kantons
 Solothurn (KV) vom 8. Juni 19862)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 2. November 2009 (RRB Nr. 2009/1958)
@@ -138,15 +138,48 @@ Mitteilungsrechte und -pflichten (Art. 75 StPO)
 Die Strafbehörden teilen Nichtanhandnahme- und Einstellungsverfügungen der Kantonspolizei mit. Freisprüche sind der Kantonspolizei in dem
 Umfang mitzuteilen, als dies zur Erfüllung ihrer Aufgaben gemäss Artikel
 13 des ViCLAS-Konkordats1) erforderlich ist.
+1bis
+Die Strafbehörden dürfen informieren:*
+a)
+die zuständigen vorgesetzten Behörden und Aufsichtsbehörden
+über Strafverfahren gegen Mitglieder einer Behörde oder Angestellte von Bund, Kantonen oder Gemeinden, gegen Ärzte und Ärztinnen und Medizinalpersonal sowie gegen Lehr-, Erziehungs- und
+Betreuungspersonal, wenn die ihnen zur Last gelegte Straftat mit
+der Ausübung ihrer Tätigkeit in Zusammenhang stehen oder die
+weitere ordnungsgemässe Ausübung der Tätigkeit in Frage stellen
+könnte;
+b)
+die zuständigen Sozialbehörden über Strafverfahren gegen Personen, bei welchen ein begründeter Verdacht vorliegt, dass sie zu Unrecht Sozialleistungen bezogen haben könnten;
+c)
+die zuständigen Einbürgerungsbehörden über Strafverfahren gegen
+Personen, die um Einbürgerung nachsuchen;
+d)
+die zuständige Schulbehörde sowie öffentliche oder in öffentlichem
+Auftrag handelnde private Fachstellen der Jugendhilfe über Strafverfahren gegen Jugendliche.
+1ter
+Die Strafbehörden dürfen zudem andere Behörden von Bund, Kantonen oder Gemeinden über ein Strafverfahren informieren, soweit diese zur
+Erfüllung einer gesetzlichen Aufgabe auf die Information angewiesen sind
+und das Interesse an der Information gegenüber den Persönlichkeitsrechten der Parteien überwiegt.*
+1)
+
+BGS 511.515.
+
+3
+
+321.3
+Bei Informationen, die gestützt auf die Absätze 1bis und 1ter erfolgen,
+informieren die Strafbehörden die Betroffenen in der Regel gleichzeitig
+mit der Information an die andere Behörde.*
 2
 Vorbehalten bleiben Mitteilungsrechte und -pflichten gemäss anderen Erlassen.
+1quater
+
 § 10
 Zustellung durch Veröffentlichung (Art. 88 StPO)
 1
 Die Zustellung durch Veröffentlichung erfolgt im Amtsblatt des Kantons
 Solothurn.
 § 11
-Datenbearbeitung gemäss ViCLAS-Konkordat2)
+Datenbearbeitung gemäss ViCLAS-Konkordat1)
 1
 Über Anträge der Zentralstelle ViCLAS gemäss Artikel 13 Absatz 1 Buchstabe b des ViCLAS-Konkordats entscheidet diejenige Strafbehörde, welche
 in der Strafsache als letzte Instanz entschieden hat.
@@ -156,18 +189,9 @@ in der Strafsache als letzte Instanz entschieden hat.
 Ausserprozessualer Schutz von Personen (Art. 156 StPO)
 1
 Die zuständige Stelle des Departements des Innern trifft für Personen im
-Sinne von Artikel 149 Absatz 1 StPO ausserhalb eines Verfahrens die geeigneten Schutzmassnahmen.
+Sinne von Artikel 149 Absatz 1 StPO ausserhalb eines Verfahrens die geeig neten Schutzmassnahmen.
 2
 Der Regierungsrat regelt die Einzelheiten in einer Verordnung.
-1)
-2)
-
-BGS 511.515.
-BGS 511.515.
-
-3
-
-321.3
 § 13
 Ständig bestellte amtliche Sachverständige (Art. 183 Abs. 2 StPO)
 1
@@ -192,12 +216,21 @@ Vorbehalten bleiben die gesetzlichen Zuständigkeiten der Polizei.
 Belohnungen (Art. 211 StPO)
 1
 Die Verfahrensleitung kann Belohnungen für die Mithilfe der Öffentlichkeit bei der Fahndung aussetzen.
-2
+
+1)
+
+4
+
+BGS 511.515.
+
+321.3
 Im Vorverfahren bedarf ihre Aussetzung durch die Staatsanwaltschaft der
 Bewilligung der Oberstaatsanwältin oder des Oberstaatsanwalts, bei Beträgen über 10`000 Franken der Bewilligung durch den Regierungsrat. Im gerichtlichen Verfahren ist für das Aussetzen die Bewilligung der Gerichtsverwaltungskommission erforderlich.
 3
 Personen, welche Hinweise geben, die zur Aufklärung schwerer Straftaten führen, kann das Polizeikommando oder die Verfahrensleitung eine
 kleine Belohnung ausrichten.
+2
+
 § 16
 
 Vorgehen bei vorläufiger Festnahme wegen Übertretungen
@@ -218,13 +251,6 @@ Aussonderung zum Schutz von Berufsgeheimnissen
 (Art. 271 Abs. 1 StPO)
 1
 Die Aussonderung von Informationen, die mit dem Gegenstand der Ermittlungen und dem Grund der Überwachung nicht in Zusammenhang stehen, erfolgt durch den Haftrichter oder die Haftrichterin.
-1)
-
-4
-
-BGS 331.11.
-
-321.3
 § 19
 
 Stellung von verdeckten Ermittlerinnen und Ermittlern
@@ -245,9 +271,15 @@ werden.
 2
 Die Anzeigepflicht von Gesundheitsfachpersonen, insbesondere bei aussergewöhnlichen Todesfällen, richtet sich nach der Gesundheitsgesetzgebung.
 3
-Vorbehalten bleiben Anzeigepflichten und -rechte sowie Befreiungen von
-der Anzeigepflicht für Behörden, Angestellte und Private gemäss anderen
-Erlassen.
+Vorbehalten bleiben Anzeigepflichten und -rechte sowie Befreiungen
+von der Anzeigepflicht für Behörden, Angestellte und Private gemäss anderen Erlassen.
+1)
+
+BGS 331.11.
+
+5
+
+321.3
 § 21
 
 Antragsrecht der Sozialhilfebehörden und weiterer Behörden bei
@@ -272,9 +304,6 @@ Die Friedensrichter und Friedensrichterinnen sowie die zur Ahndung von
 Übertretungen zuständigen Verwaltungsstellen und Behörden wenden bei
 Ausübung ihrer Strafkompetenz sinngemäss die Vorschriften des Strafbefehlsverfahrens nach Artikel 352-357 StPO an.
 
-5
-
-321.3
 1.9. Rechtsmittel
 § 24
 
@@ -284,14 +313,20 @@ Einlegung von Rechtsmitteln durch die Staatsanwaltschaft
 Der Oberstaatsanwalt oder die Oberstaatsanwältin ist zum Einlegen der
 Rechtsmittel beim Obergericht und den eidgenössischen Rechtsmittelinstanzen befugt.
 2
-Dasselbe Recht steht bei Übertretungen nach eidgenössischem und kantonalem Nebenstrafrecht dem sachlich zuständigen Departement zu, welches
-Strafanzeige erstattet hat.
+Dasselbe Recht steht bei Übertretungen nach eidgenössischem und
+kantonalem Nebenstrafrecht dem sachlich zuständigen Departement zu,
+welches Strafanzeige erstattet hat.
 3
 Der Staatsanwalt oder die Staatsanwältin, der oder die die Anklage vor
 dem erstinstanzlichen Gericht vertritt, kann die Berufung im Sinne von Artikel 399 Absatz 1 StPO erklären und nach Artikel 231 Absatz 2 StPO dem
 erstinstanzlichen Gericht zu Handen der Verfahrensleitung des Berufungsgerichts die Fortsetzung der Sicherheitshaft beantragen.
 
+6
+
 1.10. Kosten
+
+321.3
+
 § 25
 Gebührentarif, Kosten (Art. 424 StPO)
 1
@@ -320,18 +355,8 @@ vorbehalten werden.
 Eintreibung von finanziellen Leistungen (Art. 442 Abs. 3 StPO)
 1
 Die Eintreibung von finanziellen Leistungen, namentlich von Verfahrenskosten, Geldstrafen und Bussen, erfolgt durch die Zentrale Gerichtskasse.
-1)
-2)
-
-6
-
-BGS 615.11.
-BGS 331.11.
-
-321.3
-Der Regierungsrat regelt die Einzelheiten sowie Ausnahmen in einer Verordnung.
 2
-
+Der Regierungsrat regelt die Einzelheiten sowie Ausnahmen in einer Verordnung.
 § 29
 
 Verwertung von Gegenständen und Vermögenswerten
@@ -343,6 +368,15 @@ Amtliche Bekanntmachungen (Art. 444 StPO)
 1
 Amtliche Bekanntmachungen werden durch die Strafbehörde vorgenommen, deren Entscheid Anlass zur Bekanntmachung gab.
 
+1)
+2)
+
+BGS 615.11.
+BGS 331.11.
+
+7
+
+321.3
 1.12. Besondere Ausführungsbestimmungen zur
 Schweizerischen Jugendstrafprozessordnung
 1.12.1. Zuständigkeitskonflikte
@@ -369,10 +403,6 @@ im Strafbefehlsverfahren (Art. 32 Abs. 2 JStPO)
 1
 Im Einverständnis der Jugendlichen sowie von deren Vertretung kann der
 Jugendanwalt oder die Jugendanwältin in denjenigen Fällen, welche zu einem Strafbefehl führen, eine mündliche Verhandlung ohne förmliche Einvernahme durchführen.
-
-7
-
-321.3
 1.12.3. Vollstreckung
 § 34
 Nachträgliche Entscheide
@@ -392,10 +422,15 @@ wenn die Reststrafe mehr als drei Monate beträgt;
 d)
 Vollzug einer restlichen Freiheitsstrafe von über drei Monaten nach
 Abbruch der Unterbringung.
-3
+
+8
+
+321.3
 Das Jugendgericht führt in den Fällen von Absatz 2 eine Hauptverhandlung durch.
 4
 Ist der Jugendanwalt oder die Jugendanwältin zuständig, gelten die Verfahrensvorschriften des Strafbefehlsverfahrens sinngemäss.
+3
+
 § 35
 Sicherung des Massnahmenvollzugs
 1
@@ -423,12 +458,7 @@ und 6 JStPO)
 Die Behörde, welche Schutzmassnahmen anordnet, entscheidet über die
 Kostenbeteiligung der oder des Jugendlichen und der Eltern.
 
-8
-
 2. Begnadigung
-
-321.3
-
 § 38
 Begnadigungsbehörde
 1
@@ -447,10 +477,15 @@ Legitimation
 Das Begnadigungsgesuch kann von der verurteilten Person, von ihrer gesetzlichen Vertretung und, mit Einwilligung der verurteilten Person, von
 ihrer Verteidigung, ihrem Ehegatten, ihrer Ehegattin, ihrem eingetragenen
 Partner oder ihrer eingetragenen Partnerin gestellt werden.
-2
+
+9
+
+321.3
 Die Strafbehörde, welche das Strafurteil oder den Strafbefehl erlassen
 hat, kann ausnahmsweise die Begnadigung von sich aus empfehlen, wenn
 die aufgrund des Gesetzes ausgesprochene Strafe den Verurteilten besonderer Verhältnisse wegen aussergewöhnlich hart trifft.
+2
+
 § 40
 Gesuch
 1
@@ -483,22 +518,14 @@ Aufhebung und Entfernung von Erlassen
 Folgende Erlasse werden aufgehoben:
 a)
 Strafprozessordnung (StPO) vom 7. Juni 19701);
-1)
-
-GS 85, 73 (BGS 321.1).
-
-9
-
-321.3
 b)
-
 Kantonsratsbeschluss vom 12. Juni 1994 betreffend den Beitritt des
 Kantons Solothurn zum Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November
-19921).
+19922).
 2
 Folgender Erlass wird aus der Gesetzessammlung entfernt:
 a)
-Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 19922).
+Konkordat über die Rechtshilfe und die interkantonale Zusammenarbeit in Strafsachen vom 5. November 19923).
 § 43
 Inkrafttreten
 1
@@ -507,11 +534,70 @@ Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 2. Juli 2010 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 2011.
 Publiziert im Amtsblatt vom 5. November 2010.
-
 1)
 2)
+3)
 
 10
 
+GS 85, 73 (BGS 321.1).
 GS 93, 120 (BGS 329.21).
 GS 93, 122 (BGS 329.22).
+
+321.3
+* Änderungstabelle - Nach Beschluss
+Beschluss
+09.11.2011
+09.11.2011
+09.11.2011
+
+Inkrafttreten
+01.03.2012
+01.03.2012
+01.03.2012
+
+Element
+§ 9 Abs. 1bis
+§ 9 Abs. 1ter
+§ 9 Abs. 1quater
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2011, 28
+GS 2011, 28
+GS 2011, 28
+
+11
+
+321.3
+* Änderungstabelle - Nach Artikel
+Element
+§ 9 Abs. 1bis
+§ 9 Abs. 1ter
+§ 9 Abs. 1quater
+
+12
+
+Beschluss
+09.11.2011
+09.11.2011
+09.11.2011
+
+Inkrafttreten
+01.03.2012
+01.03.2012
+01.03.2012
+
+Änderung
+eingefügt
+eingefügt
+eingefügt
+
+GS Fundstelle
+GS 2011, 28
+GS 2011, 28
+GS 2011, 28
