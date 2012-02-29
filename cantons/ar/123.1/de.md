@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "123.1"
 title: "Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige und von Reisedokumenten für Ausländer"
 lang: "de"
-version: "2010-03-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/123.1/versions/260/show_as_json"
+version: "2012-03-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/123.1/versions/719/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2345"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Ausstellung von Ausweisen für Schweizer Staatsangehöri
 
 (Ausweisverordnung)
 
-vom 12.01.2010 (Stand 01.03.2010)
+vom 12.01.2010 (Stand 01.03.2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -60,11 +60,11 @@ beschliesst:
 
 <sup>1</sup> Verfügungen des kantonalen Passbüros können innert 20 Tagen mit Rekurs an die Kantonskanzlei weitergezogen werden.
 
-###### Art. 7 Übergangsbestimmung zur Ausstellung von Identitätskarten
+###### Art. 7 Ausstellung von Identitätskarten \*
 
-<sup>1</sup> Während zwei Jahren nach Inkrafttreten dieser Verordnung können Identitätskarten auch bei der Wohnsitzgemeinde beantragt werden. Das Verfahren richtet sich nach den Art. 61<sup>ter</sup> und 61<sup>quater</sup> VAwG.
+<sup>1</sup> Identitätskarten können auch bei der Wohnsitzgemeinde beantragt werden. Das Verfahren richtet sich nach den Art. 14c und 14d VAwG. \*
 
-<sup>2</sup> Der dem Kanton zufallende Anteil an den Gebühren beträgt 70 Prozent, derjenige der Gemeinde 30 Prozent. Das Passbüro stellt den Gemeinden jährlich Rechnung.
+<sup>2</sup> Der dem Kanton zufallende Anteil an den Gebühren beträgt 70 Prozent, derjenige der Gemeinde 30 Prozent. Das Passbüro stellt den Gemeinden monatlich Rechnung. \*
 
 ###### Art. 8 Aufhebung bisherigen Rechts und Inkrafttreten
 
@@ -79,12 +79,18 @@ Lf. Nr. / Abl. 1148
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 12.01.2010 | 01.03.2010 | Erlass | Erstfassung | 1148 |
+| 07.02.2012 | 01.03.2012 | Art. 7 | Titel geändert | 1205 / 2012, S. 140 |
+| 07.02.2012 | 01.03.2012 | Art. 7 Abs. 1 | geändert | 1205 / 2012, S. 140 |
+| 07.02.2012 | 01.03.2012 | Art. 7 Abs. 2 | geändert | 1205 / 2012, S. 140 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 12.01.2010 | 01.03.2010 | Erstfassung | 1148 |
+| Art. 7 | 07.02.2012 | 01.03.2012 | Titel geändert | 1205 / 2012, S. 140 |
+| Art. 7 Abs. 1 | 07.02.2012 | 01.03.2012 | geändert | 1205 / 2012, S. 140 |
+| Art. 7 Abs. 2 | 07.02.2012 | 01.03.2012 | geändert | 1205 / 2012, S. 140 |
 
 [^1]: Ausweisgesetz (AwG; SR 143.1)
 [^2]: Ausweisverordnung (VAwG; SR 143.11)
