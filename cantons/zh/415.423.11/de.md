@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.423.11"
 title: "Rahmenordnung für den Bachelor of Arts (BA) in Wirtschaftswissenschaften an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2010-04-01"
-source: "https://zh.odat.ch/cc/415.423.11-069.html"
+version: "2012-03-01"
+source: "https://zh.odat.ch/cc/415.423.11-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22275"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -46,7 +46,7 @@ Die Fakultät erlässt eine Studienordnung, in der insbesondere die Anforderunge
 
 <sup>1</sup> Zur Messung aller Studienleistungen dient das Europäische Punktetransfer- und -akkumulierungssystem ECTS.
 
-<sup>2</sup> Der Stoff wird in inhaltlich und zeitlich kohärente Einheiten, die so genannten Module, gegliedert. Für jedes bestandene Modul wird eine Anzahl von Punkten vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
+<sup>2</sup> Der Stoff wird in inhaltlich und zeitlich kohärente Einheiten, die sogenannten Module, gegliedert. Für jedes bestandene Modul wird eine Anzahl von Punkten vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht.
 
 <sup>3</sup> Zwischen- und Abschlussqualifikationen werden erworben, indem – durch Bestehen von Modulen und unter Einhaltung der in der Studienordnung genannten Bedingungen – die für die betreffende Stufe erforderliche Anzahl von Punkten erworben wird.
 
@@ -58,11 +58,11 @@ Die Fakultät erlässt eine Studienordnung, in der insbesondere die Anforderunge
 
 <sup>7</sup> Der Umfang der Module wird so bemessen, dass Vollzeit-Studierende 60 Punkte pro Jahr erwerben können. Ein Punkt entspricht einem Arbeitspensum von 30 Stunden.
 
-###### § 5 Modulinhalt, Modulvoraussetzungen, Punkteerwerb
+###### § 5[^3] Modulinhalt, Modulvoraussetzungen, Punkteerwerb
 
-<sup>1</sup> Für jedes Modul wird im kommentierten Vorlesungsverzeichnis bekannt gegeben, welche Inhalte es vermittelt, unter welchen Voraussetzungen es absolviert werden kann, wie viele Punkte erworben werden können und welche Leistungen für das Bestehen erforderlich sind.
+<sup>1</sup> Für jedes Modul wird in geeigneter Weise bekannt gegeben, welche Inhalte es vermittelt, unter welchen Voraussetzungen es absolviert werden kann, wie viele Punkte erworben werden können und welche Leistungen für das Bestehen erforderlich sind.
 
-<sup>2</sup> Die Studierenden können nur dann für ein Modul Punkte erwerben, wenn sie die Voraussetzungen erfüllen, die im kommentierten Vorlesungsverzeichnis für das betreffende Modul genannt sind. In begründeten Einzelfällen kann die oder der Prüfungsdelegierte Ausnahmen bewilligen.
+<sup>2</sup> Die Studierenden können nur dann für ein Modul Punkte erwerben, wenn sie die Voraussetzungen erfüllen, die für das betreffende Modul genannt sind.
 
 ###### § 6 Pflicht-, Wahlpflicht- und Wahlmodule
 
@@ -88,13 +88,15 @@ Die Fakultät erlässt eine Studienordnung, in der insbesondere die Anforderunge
 
 Wurde ein Modul bestanden, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Punkte erworben werden. Ausserdem ist es nicht möglich, durch erneutes Absolvieren solcher Module eine bessere Benotung zu erreichen. In Zweifelsfällen entscheidet die oder der Prüfungsdelegierte über die Ähnlichkeit von Modulen, insbesondere im Zusammenhang mit § 11.
 
-###### § 10 Datenabschrift
+###### § 10[^3] Leistungsausweis
 
-<sup>1</sup> Nach Ende jedes Semesters wird den Studierenden eine Datenabschrift («Transcript of Records») ihrer bisherigen Studienleistungen bereitgestellt. Diese enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen Punkten und Noten. Sie weist sowohl die bestandenen als auch die nicht bestandenen Module aus.
+<sup>1</sup> Nach Ende jedes Semesters erhalten die Studierenden einen Leistungsausweis («Transcript of Records») ihrer bisherigen Studienleistungen. Dieser enthält eine Aufstellung über alle bisher vergebenen Punkte und Noten. Er weist sowohl die bestandenen als auch die nicht bestandenen Module aus.
 
-<sup>2</sup> Die Studierenden sind verpflichtet, allfällige Unstimmigkeiten innerhalb von 30 Tagen dem Dekanat schriftlich anzuzeigen.
+<sup>2</sup> Die Mitteilung unterliegt bezüglich der neuen Leistungsnachweise der Einsprache an die Prüfungsdelegierte oder den Prüfungsdelegierten. Die Einsprache ist innert 30 Tagen seit Empfang des Leistungsausweises beim Dekanat einzureichen.
 
-<sup>3</sup> Der Rekurs richtet sich nach der Verordnung über Organisation und Verfahren der Rekurskommission der Zürcher Hochschulen vom 19. Oktober 1998[^3].
+###### § 10a[^4] Prüfungseinsicht
+
+Zur Sicherstellung der Geheimhaltung von Prüfungsfragen können die Herausgabe der Prüfungsunterlagen und die Herstellung von Kopien oder Abschriften eingeschränkt oder verweigert sowie die Dauer der Einsichtnahme beschränkt werden.
 
 ###### § 11 Anerkennung von externen Studienleistungen
 
@@ -122,17 +124,17 @@ Für den Bachelorabschluss müssen insgesamt 180 Punkte erworben werden. Bei ein
 
 Als Prüfung im Sinne dieser Rahmenordnung gilt jeder vorgeschriebene Bestandteil eines Leistungsnachweises, der dem Erwerb von Punkten dient, zum Beispiel eine Klausur, eine mündliche Prüfung, ein Seminarvortrag usw.
 
-###### § 15 Anmeldung
+###### § 15[^3] Anmeldung
 
-<sup>1</sup> Für das Absolvieren jedes Moduls ist eine Anmeldung erforderlich. Modalitäten und Anmeldetermine werden in der Studienordnung geregelt und im kommentierten Vorlesungsverzeichnis bekannt gegeben.
+<sup>1</sup> Für das Absolvieren jedes Moduls ist eine Anmeldung erforderlich. Modalitäten und Anmeldetermine werden in der Studienordnung geregelt und in geeigneter Weise bekannt gegeben.
 
-<sup>2</sup> Die Abmeldung von einem Modul ohne Angabe von Gründen ist nur bis zu dem im kommentierten Vorlesungsverzeichnis für das betreffende Modul genannten Termin möglich.
+<sup>2</sup> Die Abmeldung von einem Modul ohne Angabe von Gründen ist nur bis zu dem für das betreffende Modul genannten Termin möglich.
 
 <sup>3</sup> Verspätete An- und Abmeldungen werden nicht entgegengenommen. Über Ausnahmen in Härtefällen entscheidet die oder der Prüfungsdelegierte.
 
 ###### § 16 Nichterscheinen und Abbruch
 
-<sup>1</sup> Ist eine Kandidatin oder ein Kandidat durch einen zwingenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand und nicht voraussehbar war, daran gehindert, an einer Prüfung teilzunehmen, so teilt sie oder er dies dem Dekanat umgehend mit und reicht ein schriftliches Abmeldungsgesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Dekanat beziehungsweise bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldungsgesuch bzw. die schriftliche Mitteilung ist zusammen mit den entsprechenden Bestätigungen dem Dekanat einzureichen.
+<sup>1</sup> Ist eine Kandidatin oder ein Kandidat durch einen zwingenden Grund, der zum Zeitpunkt des Abmeldetermins nicht bestand und nicht voraussehbar war, daran gehindert, an einer Prüfung teilzunehmen, so teilt sie oder er dies dem Dekanat umgehend mit und reicht ein schriftliches Abmeldegesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die Kandidatin oder der Kandidat den Rücktritt unverzüglich dem Dekanat beziehungsweise bei begonnenen Prüfungen der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Das Abmeldegesuch bzw. die schriftliche Mitteilung ist zusammen mit den entsprechenden Bestätigungen umgehend dem Dekanat einzureichen. Die Einzelheiten regelt die Studienordnung.[^3]
 
 <sup>2</sup> Ausgeschlossen ist die Geltendmachung von Gründen, die sich auf eine bereits abgelegte Prüfung beziehen, sofern diese Gründe für die Kandidatin oder den Kandidaten vor oder während der Prüfung erkennbar waren.
 
@@ -158,19 +160,21 @@ Wer an der Wirtschaftswissenschaftlichen Fakultät oder an einer anderen univers
 
 Prüfungsergebnisse werden mit den Noten 6 bis 1 bewertet, wobei 6 die beste und 1 die geringste Leistung bezeichnet. Viertelnoten sind zulässig. Noten unter 4 sind ungenügend.
 
-###### § 21 Betrug
+###### § 21[^3] Betrugshandlungen
 
-Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit Dritten kommuniziert, die Bachelorarbeit nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, ist durch Beschluss des Fakultätsausschusses die Prüfung für nicht bestanden und sind allenfalls ausgestellte Ausweise und Datenabschriften für ungültig zu erklären. Wurde aufgrund der für ungültig erklärten Prüfung ein Titel gemäss § 1 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
+<sup>1</sup> Bei Prüfungsbetrug, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, während einer Prüfung unerlaubterweise mit Dritten kommuniziert, ein Plagiat einreicht, die Bachelorarbeit nicht selbstständig verfasst hat oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, ist durch Beschluss des Fakultätsausschusses die Prüfung für nicht bestanden und sind allenfalls ausgestellte Leistungsausweise und Zeugnisse für ungültig zu erklären. Wurde aufgrund der für ungültig erklärten Prüfung ein Titel gemäss § 1 verliehen, so ist dieser durch Fakultätsbeschluss abzuerkennen; allfällige Urkunden sind einzuziehen.
+
+<sup>2</sup> Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
 
 # E. Die Assessmentstufe
 
 ###### § 22 Zweck
 
-Das erste Studienjahr des Bachelorstudiums ist eine so genannte Assessmentstufe. In der Assessmentstufe erwerben die Studierenden Grundkenntnisse in Wirtschaftswissenschaften sowie in Mathematik, Statistik und Informatik und erbringen den Nachweis, dass sie sich für das Studium der Wirtschaftswissenschaften eignen.
+Das erste Studienjahr des Bachelorstudiums ist eine sogenannte Assessmentstufe. In der Assessmentstufe erwerben die Studierenden Grundkenntnisse in Wirtschaftswissenschaften sowie in Mathematik, Statistik und Informatik und erbringen den Nachweis, dass sie sich für das Studium der Wirtschaftswissenschaften eignen.
 
 ###### § 23 Beginn und Dauer
 
-<sup>1</sup> Die Assessmentstufe beginnt im Herbstsemester und erstreckt sich über zwei Semester. Insgesamt sind 60 Punkte zu erwerben.[^4]
+<sup>1</sup> Die Assessmentstufe beginnt im Herbstsemester und erstreckt sich über zwei Semester. Insgesamt sind 60 Punkte zu erwerben.[^5]
 
 <sup>2</sup> Bis zum vollständigen oder bedingten Bestehen der Assessmentstufe (vgl. § 24) dürfen die Studierenden nur Punkte in Modulen der Assessmentstufe sowie in geeigneten Modulen anderer Studiengänge erwerben.
 
@@ -200,7 +204,7 @@ In begründeten Ausnahmefällen kann die oder der Prüfungsdelegierte eine Frist
 
 <sup>2</sup> Studierende von anderen Hochschulen oder anderen Fakultäten oder Lehrbereichen der Universität Zürich werden zugelassen, wenn sie äquivalente Leistungen erbracht haben. Über die Äquivalenz entscheidet die oder der Prüfungsdelegierte.
 
-<sup>3</sup> Mit der Zulassung sind die Studierenden berechtigt, Punkte in Modulen der Bachelorstufe sowie in ausgewählten, im kommentierten Vorlesungsverzeichnis entsprechend gekennzeichneten Vertiefungsmodulen der Masterstufe zu erwerben.
+<sup>3</sup> Mit der Zulassung sind die Studierenden berechtigt, Punkte in Modulen der Bachelorstufe sowie allenfalls in ausgewählten, entsprechend gekennzeichneten Vertiefungsmodulen der Masterstufe zu erwerben.[^3]
 
 <sup>4</sup> Bereits während der Assessmentstufe erworbene Punkte in Modulen anderer Studiengänge gemäss § 23 Abs. 2 werden angerechnet. Allfällige nicht bestandene Leistungsnachweise zu solchen Modulen werden auf die Summe der Fehlversuche in der Bachelorstufe übertragen.
 
@@ -263,7 +267,7 @@ Die Absolventinnen und Absolventen des Bachelorstudiums erhalten drei Dokumente:
 
 ###### § 35 Datenabschrift
 
-<sup>1</sup> Nach der Promotionssitzung des Fakultätsausschusses wird der Kandidatin oder dem Kandidaten eine Datenabschrift als Zeugnis zugestellt. Dieses Zeugnis enthält die Ergebnisse sämtlicher gemäss § 31 für den Bachelorabschluss anrechenbaren Module sowie den dabei erzielten Notendurchschnitt. Ferner werden mit entsprechenden Kennzeichnungen alle nicht bestandenen Module sowie alle an der Universität Zürich bestandenen, aber nicht für den Bachelorabschluss angerechneten Module ausgewiesen.
+<sup>1</sup> Nach der Promotionssitzung des Fakultätsausschusses wird der Kandidatin oder dem Kandidaten ein Zeugnis (Academic Record) zugestellt. Dieses Zeugnis enthält die Ergebnisse sämtlicher gemäss § 31 für den Bachelorabschluss anrechenbarer Module sowie den dabei erzielten Notendurchschnitt. Ferner werden mit entsprechenden Kennzeichnungen alle an der Universität Zürich bestandenen, aber nicht für den Bachelorabschluss angerechneten Module ausgewiesen.[^3]
 
 <sup>2</sup> Das Zeugnis gilt als Ausweis über den bestandenen Studienabschluss.
 
@@ -287,7 +291,7 @@ Fälle, die von dieser Rahmenordnung nicht oder nicht ausreichend geregelt werde
 
 ###### § 39 Übergangsbestimmungen
 
-<sup>1</sup> Studierende, welche ihr Studium an der Wirtschaftswissenschaftlichen Fakultät vor dem Wintersemester 2004/05 aufgenommen haben, können das Lizenziat nach der Prüfungs- und Promotionsordnung für das Lizenziatsstudium und das Doktorat in Ökonomie an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^5] noch wie folgt erwerben:
+<sup>1</sup> Studierende, welche ihr Studium an der Wirtschaftswissenschaftlichen Fakultät vor dem Wintersemester 2004/05 aufgenommen haben, können das Lizenziat nach der Prüfungs- und Promotionsordnung für das Lizenziatsstudium und das Doktorat in Ökonomie an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001) noch wie folgt erwerben:
 
 <sup>2</sup> Die Teilprüfungen der Vorprüfung (einschliesslich möglicher Verschiebungen oder Wiederholungen) können noch wie folgt absolviert werden:
 
@@ -297,18 +301,18 @@ Fälle, die von dieser Rahmenordnung nicht oder nicht ausreichend geregelt werde
 
 <sup>3</sup> Das Lizenziat nach alter Ordnung muss bis spätestens 30. April 2010 abgeschlossen sein.
 
-<sup>4</sup> Studierenden, welche die Vorprüfung nach den Bestimmungen der PPO 2001[^5] begonnen, aber nicht abgeschlossen haben oder die einen Vorprüfungsausweis nach anderen, aufgehobenen Rahmenordnungen der Wirtschaftswissenschaftlichen Fakultät vorlegen, anerkennt die oder der Prüfungsdelegierte auf Antrag im Einzelfall die abgelegten Vorprüfungsleistungen als Teilleistungen der Assessment- bzw. der Bachelorstufe. Nicht bestandene Teilprüfungen werden dabei auf die Summe der Fehlversuche der jeweiligen Stufe angerechnet.
+<sup>4</sup> Studierenden, welche die Vorprüfung nach den Bestimmungen der PPO 2001 begonnen, aber nicht abgeschlossen haben oder die einen Vorprüfungsausweis nach anderen, aufgehobenen Rahmenordnungen der Wirtschaftswissenschaftlichen Fakultät vorlegen, anerkennt die oder der Prüfungsdelegierte auf Antrag im Einzelfall die abgelegten Vorprüfungsleistungen als Teilleistungen der Assessment- bzw. der Bachelorstufe. Nicht bestandene Teilprüfungen werden dabei auf die Summe der Fehlversuche der jeweiligen Stufe angerechnet.
 
-<sup>5</sup> Studierende, welche die Vorprüfung nach PPO 2001[^5] abgeschlossen haben, können auf Antrag einen Bachelorabschluss nach der vorliegenden Rahmenordnung erwerben. Die Anerkennung bereits erbrachter Studienleistungen erfolgt analog zu Abs. 4 durch die Prüfungsdelegierte oder den Prüfungsdelegierten. Wer von dieser Möglichkeit Gebrauch macht, verliert das Recht auf einen Lizenziatsabschluss nach alter Ordnung gemäss Abs. 3.
+<sup>5</sup> Studierende, welche die Vorprüfung nach PPO 2001 abgeschlossen haben, können auf Antrag einen Bachelorabschluss nach der vorliegenden Rahmenordnung erwerben. Die Anerkennung bereits erbrachter Studienleistungen erfolgt analog zu Abs. 4 durch die Prüfungsdelegierte oder den Prüfungsdelegierten. Wer von dieser Möglichkeit Gebrauch macht, verliert das Recht auf einen Lizenziatsabschluss nach alter Ordnung gemäss Abs. 3.
 
 ###### § 40 Inkraftsetzung
 
-<sup>1</sup> Die vorliegende Rahmenordnung tritt auf Beginn des Wintersemesters 2004/05 (1. September 2004) in Kraft. Auf den gleichen Zeitpunkt wird die Prüfungs- und Promotionsordnung für das Lizenziatsstudium und das Doktorat in Ökonomie an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^5] grundsätzlich aufgehoben. Sie gilt jedoch als Übergangsordnung für Studierende, welche die Vorprüfung und/oder das Lizenziat gemäss § 39 noch nach alter Ordnung abschliessen, bis längstens 30. April 2010 weiter.
+<sup>1</sup> Die vorliegende Rahmenordnung tritt auf Beginn des Wintersemesters 2004/05 (1. September 2004) in Kraft. Auf den gleichen Zeitpunkt wird die Prüfungs- und Promotionsordnung für das Lizenziatsstudium und das Doktorat in Ökonomie an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001) grundsätzlich aufgehoben. Sie gilt jedoch als Übergangsordnung für Studierende, welche die Vorprüfung und/oder das Lizenziat gemäss § 39 noch nach alter Ordnung abschliessen, bis längstens 30. April 2010 weiter.
 
-<sup>2</sup> Bis zum Erlass einer neuen Promotionsordnung für das Doktorat in Ökonomie gelten ferner die Bestimmungen der PPO 2001[^5] für das Doktorat in Ökonomie weiter.
+<sup>2</sup> Bis zum Erlass einer neuen Promotionsordnung für das Doktorat in Ökonomie gelten ferner die Bestimmungen der PPO 2001 für das Doktorat in Ökonomie weiter.
 
 [^1]: OS 59, 197.
 [^2]: Fassung gemäss URB vom 18. September 2006 (OS 61, 357). In Kraft seit 1. Oktober 2006.
-[^3]: LS 415.111.7.
-[^4]: Fassung gemäss URB vom 8. März 2010 (OS 65, 159). In Kraft seit 1. April 2010.
-[^5]: LS 415.423.1.
+[^3]: Fassung gemäss URB vom 12. Dezember 2011 (OS 67, 57; ABl 2011, 3886). In Kraft seit 1. März 2012.
+[^4]: Eingefügt durch URB vom 12. Dezember 2011 (OS 67, 57; ABl 2011, 3886). In Kraft seit 1. März 2012.
+[^5]: Fassung gemäss URB vom 8. März 2010 (OS 65, 159). In Kraft seit 1. April 2010.
