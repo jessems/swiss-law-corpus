@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.11"
 title: "Ausführungsreglement zum Gesetz über den Schutz der Kulturgüter"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/25575/fr"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/25576/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5649"
 format: "pdf"
 ---
@@ -36,7 +36,7 @@ connaissance et le respect des biens culturels.
 culturel fribourgeois.
 Art. 2
 Procédure et compétence
-La demande d’aide doit être adressée par écrit au Service des biens
+1 La demande d’aide doit être adressée par écrit au Service des biens
 culturels, accompagnée d’une présentation du projet, d’un budget détaillé et
 d’un plan de financement. Le requérant fournira, sur demande, tous les
 autres renseignements et pièces justificatives nécessaires.
@@ -45,16 +45,14 @@ la Direction) décide de l’octroi de l’aide et en détermine la nature, sur 
 préavis de la Commission des biens culturels (ci-après : la Commission).
 1
 
-1
-
 Protection des biens culturels – R
 
 482.11
 
 3 Si l’aide est financière, elle revêt la forme de la subvention.
 4 La Direction fixe le montant de la subvention, jusqu’à concurrence de
-
 20 000 francs. Au-delà de cette somme, le Conseil d’Etat décide.
+
 2. Aide financière (art. 13 à 18 LPBC)
 Art. 3
 
@@ -64,7 +62,6 @@ Objet
 
 font l’objet d’une aide financière de l’Etat.
 2 Par frais de conservation on entend les frais effectifs résultant des études
-
 et travaux nécessaires au maintien en état de la substance constructive et
 des éléments caractéristiques du bien culturel, à l’exclusion des frais
 ordinaires d’entretien.
@@ -211,12 +208,17 @@ c) 9 % pour les biens culturels d’importance locale de haute qualité ou de
 qualité moyenne.
 1bis Ces taux sont réduits de moitié lorsque le propriétaire est une personne
 morale de droit public, y compris les personnes morales de droit public
-canonique, à l’exception toutefois des couvents.
+canonique, à l’exception toutefois des couvents et des cas visés par l’alinéa
+4.
 2 Le taux fixé conformément à l’alinéa 1 peut exceptionnellement être
 augmenté ou réduit jusqu’à 5 % dans les cas visés par l’article 16 al. 2
-LPBC. Il ne peut toutefois être supérieur à 22 %.
+LPBC. Il ne peut toutefois être supérieur à 22 %, hormis dans les cas visés
+par l’alinéa 4.
 3 Le Conseil d’Etat détermine de cas en cas le montant des aides financières
 qui ne revêtent pas la forme de la subvention.
+4 Il détermine le taux de la subvention cantonale pour les projets bénéficiant
+d’une aide financière fédérale dans le cadre d’une convention-programme,
+conformément à l’article 16 al. 3 LPBC.
 Art. 11
 
 Refus de la subvention
@@ -227,11 +229,8 @@ a) le montant de la subvention est inférieur à 4000 francs ;
 b) le revenu ou le bénéfice imposables du propriétaire sont supérieurs à
 80 000 francs.
 Art. 12
-
 Paiement de la subvention
-
 1 La subvention est versée en principe après l’achèvement des travaux, sur
-
 la base des décomptes finals approuvés par le Service des biens culturels.
 Ceux-ci doivent être accompagnés des factures acquittées.
 2 Pour des motifs dûment justifiés, des acomptes peuvent être versés en
@@ -240,10 +239,21 @@ Art. 13
 
 Restitution de la subvention
 a) Cas ordinaires
-La restitution totale ou partielle de la subvention peut être exigée lorsque
+1 La restitution totale ou partielle de la subvention peut être exigée lorsque
 celle-ci a été versée à tort, sur la base d’indications fausses, ou lorsque les
 conditions ou les charges liées à la subvention n’ont pas été réalisées ou ne
 l’ont été que partiellement.
+
+5
+
+Protection des biens culturels – R
+
+482.11
+
+2 Toutefois, ne sont pas remboursés les frais facturés à une personne dont
+
+l’état de santé ne nécessite plus un séjour dans un hôpital et à qui il serait
+possible de rentrer à domicile ou d’entrer dans une institution adaptée.
 Art. 14
 
 b) Procédure et compétence
@@ -255,19 +265,14 @@ Direction en avise le propriétaire en lui impartissant un délai pour se
 déterminer.
 2 L’autorité qui a octroyé la subvention décide de la restitution, sur le
 préavis de la Commission, et en fixe le montant.
-5
-
-Protection des biens culturels – R
-
-482.11
-
 3 Lorsque la vente de l’objet a lieu durant l’année qui suit le dépôt des
-
 décomptes finals des frais subventionnés, le montant de la restitution
 correspond au montant de la subvention ; pour chaque année suivante, ce
 montant est réduit de 10 %.
 Art. 15
+
 c) Modalités
+
 Le montant de la restitution doit être versé dans un délai de trente jours. Si
 des modalités de paiement sont accordées, un intérêt annuel de 5 % est
 perçu à compter de la date d’exigibilité de la créance.
@@ -286,12 +291,17 @@ CHAPITRE II
 Mesures de protection des biens culturels meubles
 1. Mise sous protection (art. 21 LPBC)
 Art. 17
-
 Compétence
-
 La mise sous protection des meubles relève de la compétence de la
 Direction, qui décide sur le préavis de la sous-commission des biens
 culturels mobiliers (ci-après : la sous-commission).
+
+6
+
+Protection des biens culturels – R
+
+482.11
+
 Art. 18
 
 Procédure
@@ -306,13 +316,7 @@ communication est faite par la publication dans la Feuille officielle.
 3 La Direction prend, au besoin, les mesures de protection provisoires
 nécessaires à la sauvegarde de l’objet pour lequel la mise sous protection
 est proposée.
-6
-
-Protection des biens culturels – R
-
 Art. 19
-
-482.11
 
 b) sur la requête du propriétaire
 
@@ -323,15 +327,11 @@ peuvent demander la mise sous protection de leurs biens culturels meubles.
 2 La sous-commission examine la requête et formule son préavis à
 l’intention de la Direction.
 Art. 20
-
 Nature
-
 1 La mise sous protection d’un meuble peut être individuelle ou collective.
 2 Elle est individuelle lorsqu’elle porte sur un meuble pris isolément ou sur
-
 un groupe de meubles formant une unité.
 3 Elle est collective lorsqu’elle porte sur des meubles formant un ensemble
-
 de par leur substance, leur origine, leur appartenance ou leur fonction.
 Art. 21
 
@@ -353,6 +353,13 @@ Modification
 1 La décision de mise sous protection est modifiée lorsque la conservation
 
 ou la mise en valeur de l’objet le justifie. Le contrat est révisé lorsque la
+
+7
+
+Protection des biens culturels – R
+
+482.11
+
 conservation ou la mise en valeur de l’objet le justifie. A défaut d’accord,
 la voie de l’action de droit administratif est réservée.
 2 La modification peut porter notamment sur l’adjonction d’effets
@@ -362,13 +369,6 @@ modification.
 4 La décision est révoquée lorsqu’il apparaît que la protection n’est pas ou
 plus justifiée. S’il s’agit d’un contrat, celui-ci peut être révisé. A défaut
 d’accord, la voie de l’action de droit administratif est réservée.
-
-7
-
-Protection des biens culturels – R
-
-482.11
-
 2. Aliénation par des personnes morales de droit public (art. 24 LPBC)
 Art. 23
 Demande d’autorisation
@@ -389,17 +389,20 @@ La Direction autorise l’aliénation dans les soixante jours à compter du
 dépôt de la demande.
 3. Droit de préemption (art. 25 et 26 LPBC)
 Art. 26
-
 Annonce de la vente
-
 1 Tout propriétaire de bien culturel meuble protégé est tenu d’en annoncer
-
 la vente et de communiquer le nom de l’acquéreur :
 a) au Service des biens culturels ;
 b) à sa commune de domicile ;
 c) si la mesure de protection du meuble comprend des effets relatifs à son
 emplacement, à la commune dans laquelle l’objet est situé.
 2 Les autorités concernées veillent au respect de l’obligation d’annonce.
+8
+
+Protection des biens culturels – R
+
+482.11
+
 Art. 27
 
 Exercice du droit de préemption
@@ -410,22 +413,11 @@ informe le vendeur, les communes et, le cas échéant, la paroisse concernée
 de l’existence du droit de préemption des collectivités publiques.
 2 Le vendeur est tenu de communiquer le prix et les modalités de la vente et
 de fournir toutes les pièces justificatives requises.
-
-8
-
-Protection des biens culturels – R
-
-482.11
-
 3 Les communes et, le cas échéant, la paroisse se déterminent sur l’exercice
-
 éventuel du droit de préemption.
 Art. 28
-
 b) Compétence
-
 1 La compétence de l’Etat d’exercer le droit de préemption ou de le céder
-
 relève de la Direction si le prix d’acquisition est inférieur ou égal à 20 000
 francs. Au-delà de ce montant, le Conseil d’Etat décide, sur la proposition
 de la Direction.
@@ -433,12 +425,8 @@ de la Direction.
 réservées.
 4. Contrôle de la restauration et du commerce (art. 30 et 31 LPBC)
 Art. 29
-
 Contrôle de la restauration
-
-1
-
-La restauration de meubles protégés qui revêtent une importance
+1 La restauration de meubles protégés qui revêtent une importance
 exceptionnelle pour le canton est subordonnée à l’octroi d’une autorisation
 du Service des biens culturels, qui décide sur le préavis de la souscommission.
 2 L’autorisation est délivrée aux conditions suivantes :
@@ -456,16 +444,16 @@ Contrôle du commerce
 
 nécessaires à la bonne conservation des biens culturels meubles protégés
 dont ils ont la charge.
-2 Ils doivent inscrire dans un registre les opérations d’acquisition et de
-vente des biens culturels qui revêtent une importance exceptionnelle pour le
-patrimoine culturel fribourgeois.
-
 9
 
 Protection des biens culturels – R
 
 482.11
 
+2 Ils doivent inscrire dans un registre les opérations d’acquisition et de
+
+vente des biens culturels qui revêtent une importance exceptionnelle pour le
+patrimoine culturel fribourgeois.
 CHAPITRE III
 Protection en cas de conflit armé et de crise(art. 32 et 33 LPBC)
 Art. 31
@@ -507,7 +495,6 @@ les communes et les groupements de communes.
 2 Le Service des biens culturels peut requérir le concours du Service de la
 protection de la population et des affaires militaires pour l’exécution de
 certaines de ses attributions.
-
 10
 
 Protection des biens culturels – R
@@ -529,28 +516,21 @@ CHAPITRE V
 Fouilles archéologiques (art. 37 à 43 LPBC)
 Art. 35
 Notion
-Par fouilles archéologiques (ci-après : fouilles) on entend les fouilles
+1 Par fouilles archéologiques (ci-après : fouilles) on entend les fouilles
 d’urgence, les fouilles scientifiques programmées, les analyses de bâtiment,
 d’urgence ou programmées, et les relevés archéologiques ou autres
 opérations semblables.
 2 Les fouilles sont effectuées dans le sol. En cas de nécessité, elles peuvent
 l’être dans un bâtiment ; dans ce cas, le Service archéologique et le Service
 des biens culturels collaborent.
-1
-
 Art. 36
-
 Compétence
-
 1 La compétence de décider des fouilles relève de la Direction.
 2 Cette compétence peut être déléguée au Service archéologique pour les
-
 sondages et analyses d’urgence ainsi que pour les relevés.
 3 Le Service archéologique est compétent pour décider de l’exécution des
-
 travaux préliminaires nécessaires.
 4 Les fouilles sont effectuées par le Service archéologique, sous réserve des
-
 articles 45 et 46 du présent règlement.
 Art. 37
 
@@ -562,7 +542,6 @@ Hormis les cas urgents, les propriétaires et les autres personnes
 intéressées sont consultés sur le début des travaux de fouilles.
 2 La commune, le propriétaire et les voisins touchés par les fouilles sont
 informés du début des travaux.
-
 11
 
 Protection des biens culturels – R
@@ -659,7 +638,7 @@ des fouilles projetées, du budget et du plan de financement.
 Direction.
 Art. 45
 b) Compétence
-La Direction peut autoriser des tiers à effectuer des fouilles aux
+1 La Direction peut autoriser des tiers à effectuer des fouilles aux
 conditions suivantes :
 a) le requérant dispose des capacités professionnelles et des aptitudes
 nécessaires ;
@@ -668,8 +647,6 @@ c) son programme de fouilles est approuvé par le Service archéologique ;
 d) il est en mesure d’assurer le financement des fouilles, sous réserve de
 l’article 46 du présent règlement.
 2 La Direction détermine les charges liées à l’octroi de l’autorisation.
-1
-
 Art. 46
 
 c) Subvention
@@ -686,8 +663,8 @@ Protection des biens culturels – R
 
 2 La subvention ne peut excéder 20 % du coût des travaux.
 3 La Direction fixe le montant de la subvention, jusqu’à concurrence de la
-
 somme de 10 000 francs. Au-delà, le Conseil d’Etat décide.
+
 CHAPITRE VI
 Recensement et inventaire
 1. Recensement (art. 44 à 47 LPBC)
@@ -725,7 +702,6 @@ c) État de conservation
 L’état de conservation de l’objet est évalué selon l’échelle suivante :
 1 = objet bien conservé ou restauré selon les règles de l’art ;
 2 = objet partiellement conservé ou dont la restauration est aisée ;
-
 14
 
 Protection des biens culturels – R
@@ -813,7 +789,6 @@ Service des biens culturels
 scientifique du Service des biens culturels.
 2 Il est engagé par la Direction, à laquelle il est subordonné.
 3 Le Service des biens culturels exerce les attributions suivantes :
-
 a) il collabore avec les communes dans l’exercice de leurs tâches en
 matière de protection des biens culturels, notamment dans l’élaboration
 de leur plan d’aménagement local et de ses révisions et dans la
@@ -917,11 +892,8 @@ constructions et de l’aménagement participent aux séances avec voix
 consultative. Au besoin, le collaborateur qui a traité l’affaire peut être
 appelé à la présenter ou à répondre à des questions en séance.
 Art. 59
-
 Attributions
-
 1 En plus des compétences données en matière d’aménagement du territoire
-
 et des constructions, la Commission arrête et tient régulièrement à jour le
 recensement des biens culturels.
 
@@ -956,11 +928,8 @@ d’égalité des voix, le président départage.
 plusieurs experts. La Direction décide, d’entente avec la Direction des
 finances, de la rétribution de l’expert et en fixe le montant.
 Art. 61
-
 Bureau
-
 1 Le bureau de la Commission est formé du président et de quatre autres
-
 membres de la Commission, dont au moins :
 a) un représentant des communes ;
 b) un représentant d’une société ou association fribourgeoise de protection
@@ -1037,6 +1006,7 @@ Protection des biens culturels – R
 3 Les collaborateurs de l’Etat ne sont pas indemnisés pour leur activité au
 
 sein de la sous-commission.
+
 CHAPITRE VIII
 Dispositions transitoires et finales
 Art. 66
