@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2011-12-17"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/458/show_as_json"
+version: "2012-03-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.3/versions/645/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Delegationsverordnung
 
-Vom 23. November 1999 (Stand 17. Dezember 2011)
+Vom 23. November 1999 (Stand 1. März 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -48,7 +48,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 <sup>1</sup> Die Direktionen und die Staatskanzlei entscheiden erstinstanzlich über folgende Geschäfte:
 
-- a) \* Einholung von Sachverständigengutachten bis zum Betrage von Fr. 10'000.– (§ 34 GO RR, BGS 151.1);
+- a) \* Einholung von Sachverständigengutachten bis zum Betrage von Fr. 50'000.– (§ 34 GO RR, BGS 151.1);
 - b) \* Genehmigung von Gemeindeordnungen, Satzungen, allgemeinverbindlichen Gemeindereglementen, Beschlüssen, Verbandsordnungen und Reglementen von Zweckverbänden sowie Verträgen usw., (§ 36 Abs. 1 des Gemeindegesetzes vom 4. September 1980, GG, BGS 171.1). Zuständig ist diejenige Direktion, in deren Fachbereich das Geschäft schwergewichtsmässig fällt. Sofern die Direktion erwägt, ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen.
 - c) Vorsorgliche Massnahmen im Rahmen von § 39 Abs. 1 GG, sofern sofort gehandelt werden muss und der Entscheid des Regierungsrates nicht abgewartet werden kann. Das Geschäft ist unverzüglich dem Regierungsrat zum Entscheid zu unterbreiten;
 - d) \* Beiträge zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall den Betrag von Fr. 10'000.– nicht übersteigen (§ 9 Abs. 2 FHG; BGS 611.1 und § 27<sup>bis</sup> Lotteriegesetz; BGS 942.41);
@@ -78,8 +78,8 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 <sup>1</sup> Die Direktion des Innern entscheidet erstinstanzlich über folgende Geschäfte:
 
 - a) Beistandspflicht gegenüber den Gemeinden (§ 35 GG, BGS 171.1);
-- b) Anordnung von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten (§ 26 des Jagdgesetzes vom 25. Oktober 1990, BGS 932.1);
-- c) \* Beschluss über die Unterschutzstellung von nicht kantonseigenen Denkmälern, deren Änderung oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die Restaurierung. Diese Zuständigkeit betrifft nur Denkmäler, bei denen der mutmassliche erstmalige Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung den Betrag von Fr. 200'000.– nicht übersteigen wird und die Standortgemeinde damit einverstanden ist (§§ 10 Abs. 1 Bst. a, b und d, 25 Abs. 1 des Denkmalschutzgesetzes vom 26. April 1990, BGS 423.11);
+- b) \* Erlass von Vorschriften über die Jagdprüfung, Abschluss von Vereinbarungen mit anderen Kantonen über die gegenseitige Anerkennung der Jagdprüfungen und Anordnungen von Massnahmen zur Verhütung und Bekämpfung von Wildkrankheiten (§ 6 Abs. 1 und 2 sowie § 26 des Jagdgesetzes vom 25. Oktober 1999, BGS 932.1);
+- c) \* Beschluss über die Unterschutzstellung von nicht kantonseigenen Denkmälern, deren Änderung oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die Restaurierung; Diese Zuständigkeit betrifft nur Denkmäler, bei denen der mutmassliche erstmalige Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung den Betrag von Fr. 200'000.– nicht übersteigen wird und die Standortgemeinde damit einverstanden ist (§§ 10 Abs. 1 Bst. a, b und d, 25 Abs. 1 des Denkmalschutzgesetzes vom 26. April 1990, BGS 423.11);
 - d) \* Genehmigung von freihändigen Verkäufen von Grundstücken Bevormundeter gemäss Art. 404 Abs. 3 ZGB sowie Zustimmung zu den Geschäften gemäss Art. 422 ZGB, sofern diese vorbehaltlos erfolgen kann. Erwägt die Direktion, ein Geschäft ganz oder teilweise nicht zu genehmigen oder die Genehmigung unter Auflagen zu erteilen, entscheidet der Regierungsrat (§ 1 Abs. 2 und 45 Abs. 3 der Verordnung über das Vormundschaftswesen vom 20. November 1943, BGS 213.2);
 - e) \* Veröffentlichung der Bevormundung oder Verzicht auf deren Veröffentlichung (§ 29 der Verordnung über das Vormundschaftswesen vom 20. November 1943, BGS 213.2);
 - f) \* Ablehnung oder Anfechtung der Wahl des Vormundes, Beirates oder Beistandes (Art. 388 Abs. 3 ZGB);
@@ -91,7 +91,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - m) \* Beschränkung der Zahl der Jagdpatente (§ 7 Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 25. Oktober 1990, BGS 932.1);
 - n) \* Jagdzeitanpassungen zur Regulierung von Überbeständen (§ 13 Abs. 2 Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 25. Oktober 1990, BGS 932.1);
 - o) \* Anerkennung von Institutionen (Art. 4 IFEG; SR 831.26);
-- p) \* Genehmigung von Rechtshandlungen altrechtlicher Fideikommisse. Das Geschäft ist dem Regierungsrat vorzulegen, sofern die Direktion erwägt, das Geschäft ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden.
+- p) \* Genehmigung von Rechtshandlungen altrechtlicher Fideikommisse. Das Geschäft ist dem Regierungsrat vorzulegen, sofern die Direktion erwägt, das Geschäft ganz oder teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden;
 - q) \* Beiträge zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke an kantonal tätige Institutionen und Gruppen, die Kinder- und Jugendprobleme zu lösen suchen oder Kindern und Jugendlichen eine sinnvolle Freizeitgestaltung ermöglichen, sofern sie im Einzelfall den Betrag von Fr. 20'000.– und insgesamt pro Jahr Fr. 200'000.– nicht übersteigen (§ 34 Abs. 3 SHG, BGS 861.4; § 9 Abs. 2 FHG, BGS 611.1; § 27<sup>bis</sup> Abs. 3 LotterieG, BGS 942.41). Die Direktion des Innern entscheidet aufgrund der Anträge einer vom Regierungsrat gewählten Fachkommission;
 - r) \* Tätigkeit als Zentrale Behörde für das Haager Kindesschutzübereinkommen sowie das Haager Erwachsenenschutzübereinkommen und als Vollzugsbehörde für Rückführungen bei Kindesentführungen (Art. 2 und 12 des Bundesgesetzes über internationale Kindesentführungen und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen vom 21. Dezember 2007 [BG-KKE]; SR 211.222.32);
 - s) \* Beiträge an die ausgewiesenen Aufwändungen von Institutionen, die sich der Förderung geschützter Tierarten im Sinne von Art. 7 des Bundesgesetzes über den Vogelschutz widmen, sofern die Beiträge im Einzelfall Fr. 10'000.– und insgesamt pro Jahr Fr. 200'000.– nicht übersteigen (§ 18 Jagdgesetz vom 25. Okt. 1990; BGS 932.1);
@@ -127,7 +127,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - l) Erlass von Belegungsvorschriften (§ 6 Abs. 3 des Kantonsratsbeschlusses betreffend Wohnbauförderung vom 26. März 1992, BGS 851.211);
 - m) \* …
 - n) \* …
-- o) \* Beitrag an den Betrieb des Zuger Aktionszeltes bis zu einem Betrag von Fr. 50'000.– pro Jahr aus dem Fonds für wohltätige, gemeinnützige und kulturelle Zwecke (§ 9 Abs. 2 Finanzhaushaltgesetz, § 27<sup>bis</sup> Lotteriegesetz, BGS 942.41);
+- o) \* …
 - p) \* …
 - q) \* Festsetzung der Vergütung der kantonalen Familienausgleichskasse an die kantonale AHV-Ausgleichskasse für Verwaltungskosten (§§ 11 Abs. 3 und 17 Abs. 2 EG FamZG, BGS 844.4).
 - r) \* Genehmigung der Rechnung des Internats- und Landwirtschaftsbetriebs des Landwirtschaftlichen Bildungs- und Beratungszentrums (§ 20 EG Landwirtschaft vom 29. Juni 2000, BGS 921.1);
@@ -151,7 +151,9 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 - zl) \* Kenntnisnahme der Jahresrechnung der Ausgleichskasse und der IV-Stelle (§ 3 Abs. 2 Bst. a EG BG AHV-IV; BGS 841.1);
 - zm) \* Wahl der Mitglieder der Jury Zuger Innovationspreis (§ 1 Abs. 2 KRB betr. Vergabe von Innovationspreisen im Wirtschaftsbereich vom 23. März 2000);
 - zn) \* Wahl der Vertretung des Kantons Zug im Stiftungsrat der Stiftung Ferienhaus Valle;
-- zo) \* Unterzeichnung von Leistungsvereinbarungen gemäss Art. 7a Abs. 3 Entsendegesetz vom 8. Oktober 1999 (SR 823.20).
+- zo) \* Unterzeichnung von Leistungsvereinbarungen gemäss Art. 7a Abs. 3 Entsendegesetz vom 8. Oktober 1999 (SR 823.20);
+- zp) \* Erlass und Änderung des Reglements Brückenangebote (§ 2 Bst. d des Gesetzes über die kantonalen Schulen vom 27. September 1990, BGS 414.11);
+- zq) \* Erlass der Grundsätze im Verbundtarif (§ 4 Abs. 2 Bst. e des Gesetzes über den öffentlichen Verkehr vom 22. Februar 2007, BGS 751.31).
 
 ###### § 7 Baudirektion
 
@@ -267,7 +269,7 @@ Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des Regierung
 
 <sup>1</sup> Die Staatskanzlei wird ermächtigt, die in dieser Verordnung aufgeführten Erlasse redaktionell an diese Verordnung anzupassen.
 
-###### § 18 Inkrafttreten
+###### § 18 In-Kraft-Treten \*
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
@@ -481,6 +483,15 @@ GS 26, 471
 | 14.06.2011 | 01.07.2011 | § 3 Abs. 1, e) | geändert | GS 31, 153 |
 | 14.06.2011 | 01.07.2011 | § 3 Abs. 1, f) | eingefügt | GS 31, 153 |
 | 13.12.2011 | 17.12.2011 | § 6 Abs. 1, e) | geändert | GS 31, 345 |
+| 24.01.2012 | 01.03.2012 | § 3 Abs. 1, a) | geändert | GS 31, 395 |
+| 24.01.2012 | 01.03.2012 | § 4 Abs. 1, b) | geändert | GS 31, 395 |
+| 24.01.2012 | 01.03.2012 | § 4 Abs. 1, c) | geändert | GS 31, 395 |
+| 24.01.2012 | 01.03.2012 | § 4 Abs. 1, p) | geändert | GS 31, 395 |
+| 24.01.2012 | 01.03.2012 | § 6 Abs. 1, o) | aufgehoben | GS 31, 395 |
+| 24.01.2012 | 01.03.2012 | § 6 Abs. 1, zo) | geändert | GS 31, 395 |
+| 24.01.2012 | 01.03.2012 | § 6 Abs. 1, zp) | eingefügt | GS 31, 395 |
+| 24.01.2012 | 01.03.2012 | § 6 Abs. 1, zq) | eingefügt | GS 31, 395 |
+| 24.01.2012 | 01.03.2012 | § 18 | Titel geändert | GS 31, 395 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -496,6 +507,7 @@ GS 26, 471
 | § 2 Abs. 3, e) | 22.02.2011 | 01.03.2011 | eingefügt | GS 31, 57 |
 | § 2 Abs. 3, f) | 22.02.2011 | 01.03.2011 | eingefügt | GS 31, 57 |
 | § 3 Abs. 1, a) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
+| § 3 Abs. 1, a) | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
 | § 3 Abs. 1, b) | 18.12.2001 | 01.01.2002 | geändert | GS 27, 293 |
 | § 3 Abs. 1, d) | 03.10.2000 | 14.10.2000 | geändert | GS 26, 731 |
 | § 3 Abs. 1, d) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
@@ -523,7 +535,9 @@ GS 26, 471
 | § 3 Abs. 5 | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
 | § 3 Abs. 5 | 07.07.2009 | 01.07.2009 | geändert | GS 30, 225 |
 | § 3 Abs. 6 | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
+| § 4 Abs. 1, b) | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
 | § 4 Abs. 1, c) | 07.07.2009 | 01.07.2009 | geändert | GS 30, 225 |
+| § 4 Abs. 1, c) | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
 | § 4 Abs. 1, d) | 03.10.2000 | 14.10.2000 | eingefügt | GS 26, 731 |
 | § 4 Abs. 1, d) | 18.12.2001 | 01.01.2002 | geändert | GS 27, 293 |
 | § 4 Abs. 1, d) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
@@ -547,6 +561,7 @@ GS 26, 471
 | § 4 Abs. 1, o) | 31.05.2005 | 11.06.2005 | aufgehoben | GS 28, 359 |
 | § 4 Abs. 1, o) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 4 Abs. 1, p) | 06.01.2004 | 01.01.2004 | eingefügt | GS 28, 7 |
+| § 4 Abs. 1, p) | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
 | § 4 Abs. 1, q) | 27.05.2008 | 01.06.2008 | eingefügt | GS 29, 749 |
 | § 4 Abs. 1, q) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
 | § 4 Abs. 1, r) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
@@ -575,6 +590,7 @@ GS 26, 471
 | § 6 Abs. 1, n) | 03.10.2000 | 14.10.2000 | eingefügt | GS 26, 731 |
 | § 6 Abs. 1, n) | 27.05.2008 | 01.06.2008 | aufgehoben | GS 29, 749 |
 | § 6 Abs. 1, o) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
+| § 6 Abs. 1, o) | 24.01.2012 | 01.03.2012 | aufgehoben | GS 31, 395 |
 | § 6 Abs. 1, p) | 06.01.2004 | 01.01.2004 | geändert | GS 28, 7 |
 | § 6 Abs. 1, p) | 22.02.2011 | 01.03.2011 | aufgehoben | GS 31, 57 |
 | § 6 Abs. 1, q) | 22.02.2011 | 01.03.2011 | geändert | GS 31, 57 |
@@ -609,6 +625,9 @@ GS 26, 471
 | § 6 Abs. 1, zm) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
 | § 6 Abs. 1, zn) | 07.07.2009 | 01.07.2009 | eingefügt | GS 30, 225 |
 | § 6 Abs. 1, zo) | 22.02.2011 | 01.03.2011 | eingefügt | GS 31, 57 |
+| § 6 Abs. 1, zo) | 24.01.2012 | 01.03.2012 | geändert | GS 31, 395 |
+| § 6 Abs. 1, zp) | 24.01.2012 | 01.03.2012 | eingefügt | GS 31, 395 |
+| § 6 Abs. 1, zq) | 24.01.2012 | 01.03.2012 | eingefügt | GS 31, 395 |
 | § 7 Abs. 1, a) | 18.12.2001 | 01.01.2002 | geändert | GS 27, 293 |
 | § 7 Abs. 1, a) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 7 Abs. 1, b) | 18.12.2001 | 01.01.2002 | geändert | GS 27, 293 |
@@ -690,6 +709,7 @@ GS 26, 471
 | § 12 Abs. 1, 5., b) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 12 Abs. 1, 5., c) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
 | § 12 Abs. 1, 5., d) | 27.05.2008 | 01.06.2008 | geändert | GS 29, 749 |
+| § 18 | 24.01.2012 | 01.03.2012 | Titel geändert | GS 31, 395 |
 
 [^1]: BGS 153.1
 [^2]: BGS 154.21
