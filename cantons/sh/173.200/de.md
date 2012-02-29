@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "173.200"
 title: "Justizgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/74704/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/74706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14810"
 format: "pdf"
 ---
@@ -40,14 +40,15 @@ c) die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder und die 
 für die Justizverwaltung;
 d) die Erste Staatsanwältin oder den Ersten Staatsanwalt sowie
 die weiteren Staatsanwältinnen und Staatsanwälte.
+e) die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder und die Ersatzmitglieder der Kindes- und Erwachsenen29)
+schutzbehörde.
 2 Das Obergericht wählt:
 a) die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder und die stellvertretenden Mitglieder der besonderen
 Schlichtungsbehörden in Zivilsachen;
-b) die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder und die Ersatzmitglieder der weiteren Rechtspflegebehörden gemäss dem VI. Teil dieses Gesetzes;
 Amtsblatt 2010, S. 549
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 1
 
@@ -55,6 +56,7 @@ Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
+b) die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder und die Ersatzmitglieder der weiteren Rechtspflegebehörden gemäss dem VI. Teil dieses Gesetzes;
 c) die Betreibungsbeamtinnen und Betreibungsbeamten sowie die
 Konkursbeamtin oder den Konkursbeamten.
 3 Kann ein Gericht oder eine andere Behörde wegen Ausstands
@@ -63,7 +65,7 @@ so bezeichnet die Wahlbehörde die erforderlichen ausserordentlichen Mitglieder.
 Art. 3
 Wahlvorbereitung
 
-1 Dem Kantonsrat obliegende Wahlen bereitet die Wahlvorbereitungskommission vor. Sie steht unter dem Vorsitz der Präsidentin
+Dem Kantonsrat obliegende Wahlen bereitet die Wahlvorbereitungskommission vor. Sie steht unter dem Vorsitz der Präsidentin
 oder des Präsidenten der Justizkommission und setzt sich aus folgenden Personen zusammen:
 a) Mitglieder der Justizkommission;
 b) Vorsteherin oder Vorsteher des zuständigen Departements;
@@ -73,13 +75,10 @@ e) Vertretung der Staatsanwaltschaft;
 f) Vertretung der Schaffhauser Anwaltskammer.
 2 Sie unterbreitet dem Kantonsrat Wahlvorschläge. Die Mitglieder
 der Justizkommission sind stimmberechtigt.
+1
 
 Art. 4
 Anstellungen
-
-Inpflichtnahme
-
-2
 
 1 Das Obergericht und das Kantonsgericht stellen ihre juristischen
 und administrativen Mitarbeitenden an.
@@ -90,9 +89,12 @@ juristische Sekretariat und die erforderlichen Mitarbeitenden der
 Kommission an.
 
 Art. 5
-1 Bei Antritt des Amts haben das Amtsgelübde abzulegen:
-a) die Präsidentin oder der Präsident des Obergerichts, des Kantonsgerichts und der Rechtspflegekommission für die Justizverwaltung sowie die Erste Staatsanwältin oder der Erste
-Staatsanwalt vor dem Kantonsrat;
+Inpflichtnahme
+
+2
+
+Bei Antritt des Amts haben das Amtsgelübde abzulegen:
+a) die Präsidentin oder der Präsident des Obergerichts, des Kantonsgerichts und der Rechtspflegekommission für die Justiz1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -100,6 +102,8 @@ Justizgesetz
 
 173.200
 
+verwaltung sowie die Erste Staatsanwältin oder der Erste
+Staatsanwalt vor dem Kantonsrat;
 b) die weiteren Mitglieder der Gerichte und der Rechtspflegekommission für die Justizverwaltung vor der jeweiligen Präsidentin
 oder dem Präsidenten;
 c) die weiteren Staatsanwältinnen und Staatsanwälte vor der Ersten Staatsanwältin oder dem Ersten Staatsanwalt;
@@ -111,28 +115,25 @@ Präsidentin oder dem Präsidenten des Obergerichts.
 vorgelesen: «Sie geloben, Ihr Amt nach bestem Wissen und Gewissen zu führen, dabei die Verfassung und die Gesetze zu beachten und nicht die Person, sondern die Sache im Auge zu haben.»
 Das Gelübde wird durch Sprechen der Worte «ich gelobe es» geleistet.
 Art. 6
-Dem Obergericht obliegt die Aufsicht über das Kantonsgericht, die Aufsicht
+1 Dem Obergericht obliegt die Aufsicht über das Kantonsgericht, die
+Aufsicht
 Schlichtungsbehörden in Zivilsachen, die weiteren Rechtspflegebehörden gemäss dem VI. Teil dieses Gesetzes sowie die Betreibungsämter und das Konkursamt.
-2
-Dem Regierungsrat obliegt die Aufsicht über die Staatsanwaltschaft.
+2 Dem Regierungsrat obliegt die Aufsicht über die Staatsanwaltschaft.
 3 Das Obergericht und der Regierungsrat überwachen die Geschäftsführung der ihrer Aufsicht unterstehenden Behörden. Sie erstatten hierüber dem Kantonsrat als Oberaufsichtsbehörde Bericht.
 Das Obergericht orientiert den Kantonsrat in seinem Amtsbericht
 auch über seine eigene Tätigkeit.
-4
-Die Rechtspflegekommission für die Justizverwaltung steht unter
+4 Die Rechtspflegekommission für die Justizverwaltung steht unter
 der Oberaufsicht des Kantonsrats. Sie erstattet ihm über ihre Geschäftsführung Bericht.
-1
 
 Art. 7
 1 Wegen ungebührlicher Behandlung durch eine Justiz- oder StrafAufsichtsverfolgungsbehörde oder deren Mitglieder und Mitarbeitende kann beschwerde
 bei der Aufsichtsbehörde schriftlich Beschwerde erhoben werden. und -anzeige
 Richtet sich die Beschwerde gegen eine bestimmte Amtshandlung,
-ist sie innert zehn Tagen seit Kenntnisnahme einzureichen. Im Übrigen kann Beschwerde geführt werden, solange die Beschwerdeführerin oder der Beschwerdeführer damit ein rechtliches Interesse
-wahrt.
+ist sie innert zehn Tagen seit Kenntnisnahme einzureichen. Im Übrigen kann Beschwerde geführt werden, solange die Beschwerde-
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 3
 
@@ -140,6 +141,8 @@ Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
+führerin oder der Beschwerdeführer damit ein rechtliches Interesse
+wahrt.
 2 Jedermann kann der Aufsichtsbehörde jederzeit Tatsachen anzeigen, die ein aufsichtsrechtliches Einschreiten gegen eine Justizoder Strafverfolgungsbehörde erfordern. Die Anzeigerin oder der
 Anzeiger hat keine Parteirechte. Die Art der Erledigung ist ihr oder
 ihm mitzuteilen.
@@ -148,7 +151,6 @@ die Behebung des Beschwerdegrunds. Personalrechtliche Massnahmen zur Sicherung d
 eines Strafverfahrens bleiben vorbehalten.
 4 Bei mutwilliger oder leichtsinniger Einreichung einer Aufsichtsbeschwerde oder einer Aufsichtsanzeige können der Beschwerdeführerin bzw. dem Beschwerdeführer oder der Anzeigerin bzw. dem
 Anzeiger Kosten auferlegt werden.
-
 Art. 8
 Amtssitz
 
@@ -175,18 +177,21 @@ soweit hierfür nicht eine besondere Schlichtungsbehörde besteht.
 Friedensrichter und deren Stellenprozente nach Anhörung des
 Obergerichts.
 5 Das Friedensrichteramt behandelt die Fälle in Einerbesetzung.
-6 Die Kreishauptorte haben den Friedensrichterämtern geeignete
+6
+Die Kreishauptorte haben den Friedensrichterämtern geeignete
 Amtslokalitäten und die erforderlichen Archivräume zur Verfügung
-zu stellen sowie auf ihre Kosten für das nötige Mobiliar und für Heizung und Beleuchtung zu sorgen. Der Kanton liefert die Bürogeräte
-und das Büromaterial.
+zu stellen sowie auf ihre Kosten für das nötige Mobiliar und für Hei-
 
 Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
-2.
-
 173.200
+
+zung und Beleuchtung zu sorgen. Der Kanton liefert die Bürogeräte
+und das Büromaterial.
+
+2.
 
 Schlichtungsstelle für Mietsachen
 
@@ -206,30 +211,29 @@ Schlichtungsstelle bei Diskriminierungen im
 Erwerbsleben
 
 Art. 11
-Die Schlichtungsstelle bei Diskriminierungen im Erwerbsleben ist Schlichtungsdie für den ganzen Kanton zuständige Schlichtungsbehörde bei stelle bei Diskriminierungen
+1 Die Schlichtungsstelle bei Diskriminierungen im Erwerbsleben ist
+Schlichtungsdie für den ganzen Kanton zuständige Schlichtungsbehörde bei stelle bei Diskriminierungen
 Streitigkeiten nach dem Gleichstellungsgesetz.
 im Erwerbsle2 Sie besteht aus der Präsidentin oder dem Präsidenten und vier
 ben
 weiteren Mitgliedern und tagt in Dreierbesetzung gemäss jeweils
 4)
 massgebenden bundesrechtlichen Paritäten .
-1
 
 4.
 
 Sekretariat
 
 Art. 12
-1 Die Friedensrichterämter besorgen ihre Kanzleigeschäfte selber.
-Sekretariat der
-2
-Die Kanzlei des Kantonsgerichts besorgt die Kanzleigeschäfte der Schlichtungsbehörden
+1
+Die Friedensrichterämter besorgen ihre Kanzleigeschäfte selber. Sekretariat der
+2 Die Kanzlei des Kantonsgerichts besorgt die Kanzleigeschäfte der Schlichtungsbehörden
 Schlichtungsstelle für Mietsachen und der Schlichtungsstelle bei
 Diskriminierungen im Erwerbsleben.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 5
 
@@ -585,8 +589,6 @@ Vorsitzende.
 Art. 35
 Zwangsmassnahmen
 
-12
-
 1
 Die Einzelrichterin oder der Einzelrichter des Kantonsgerichts ist
 Zwangsmassnahmengericht in der allgemeinen Strafrechtspflege
@@ -597,18 +599,22 @@ Leitung der Aussonderung von Informationen gemäss Art. 271 Abs.
 1)
 1 der Schweizerischen Strafprozessordnung .
 
-Schaffhauser Rechtsbuch 1997
-
-Justizgesetz
-
 4.
-
-173.200
 
 Verwaltungsrechtspflege
 
 Art. 36
-Die Einzelrichterin oder der Einzelrichter des Kantonsgerichts ist Ausländerrecht
+Ausländerrecht
+
+12
+
+Schaffhauser Rechtsbuch 1997
+
+Justizgesetz
+
+173.200
+
+Die Einzelrichterin oder der Einzelrichter des Kantonsgerichts ist
 die richterliche Behörde gemäss Bundesgesetz über die Auslände8)
 rinnen und Ausländer .
 Art. 37
@@ -625,14 +631,12 @@ Obergericht
 Organisation
 
 Art. 38
-Das Obergericht besteht aus der Präsidentin oder dem Präsiden- Zusammenten, der Vizepräsidentin oder dem Vizepräsidenten und drei bis fünf setzung
+1 Das Obergericht besteht aus der Präsidentin oder dem PräsidenZusammenten, der Vizepräsidentin oder dem Vizepräsidenten und drei bis fünf setzung
 weiteren Mitgliedern sowie mindestens drei Ersatzmitgliedern.
 2 Der Kantonsrat legt nach Anhörung des Obergerichts die Stellenprozente des Gesamtgerichts fest.
-1
 
 Art. 39
-1
-Das Obergericht organisiert sich selbst.
+1 Das Obergericht organisiert sich selbst.
 Konstituierung
 2 Die Präsidentin oder der Präsident vertritt das Obergericht und die
 gesamte Justiz nach aussen, besorgt die Geschäftsleitung des
@@ -644,6 +648,8 @@ für die Beurteilung zuständig wäre, können Rechtsfälle von grundsätzlicher
 4 Das Gesamtgericht behandelt Gesuche um Überprüfung verwaltungsrechtlicher Vorschriften (abstrakte Normenkontrolle). Dabei
 beurteilt es auch Verwaltungsgerichtsbeschwerden, die zusammen
 mit dem Normenkontrollgesuch zur gleichen Sache erhoben werden.
+5 Dem Gesamtgericht obliegen die Verwaltungsgeschäfte, insbesondere:
+a) die Wahlen und weiteren personalrechtlichen Entscheide;
 
 Schaffhauser Rechtsbuch 1997
 
@@ -655,8 +661,6 @@ Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
-5 Dem Gesamtgericht obliegen die Verwaltungsgeschäfte, insbesondere:
-a) die Wahlen und weiteren personalrechtlichen Entscheide;
 b) die Angelegenheiten, welche die Organisation und Verwaltung
 der Gerichte und der unterstellten Behörden betreffen;
 c) die allgemeine Aufsicht über die unterstellten Gerichte und weiteren Behörden mit Ausnahme der Beschwerdefälle;
@@ -674,20 +678,20 @@ Zivilrechtspflege
 Art. 40
 Einzige Instanz
 
+1
 Das Obergericht beurteilt die zivilrechtlichen Angelegenheiten, für
 die eine einzige kantonale Instanz zuständig ist.
-2
-Sind diese Fälle im summarischen Verfahren zu beurteilen, so ist
+2 Sind diese Fälle im summarischen Verfahren zu beurteilen, so ist
 für die Behandlung eine Einzelrichterin oder ein Einzelrichter zuständig. Jede Partei kann die Behandlung durch eine Kammer verlangen.
 3
 Die übrigen Fälle beurteilt das Obergericht in Kammern.
-1
 
 Art. 41
 Rechtsmittelinstanz
 
 14
 
+1
 Das Obergericht ist Berufungs- und Beschwerdeinstanz in der Zivilrechtspflege.
 2 Im summarischen Verfahren werden die Rechtsmittel von einer
 Einzelrichterin oder einem Einzelrichter behandelt. Jede Partei
@@ -695,10 +699,12 @@ kann die Behandlung durch eine Kammer verlangen.
 3
 Über ein Revisionsgesuch entscheidet eine Einzelrichterin oder
 ein Einzelrichter, wenn schon der frühere Entscheid von einer Einzelrichterin oder einem Einzelrichter beurteilt worden ist.
-4
-Die übrigen Fälle beurteilt das Obergericht in Kammern.
-5 Ist in der Hauptsache eine Kammer zuständig, so entscheidet die
-oder der Vorsitzende über die Bewilligung der vorzeitigen Vollstre1
+4 Die übrigen Fälle beurteilt das Obergericht in Kammern.
+5
+Ist in der Hauptsache eine Kammer zuständig, so entscheidet die
+oder der Vorsitzende über die Bewilligung der vorzeitigen Vollstreckung oder den Aufschub der Vollstreckung des angefochtenen
+Entscheids und ordnet nötigenfalls sichernde Massnahmen oder
+eine Sicherheitsleistung an.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -706,24 +712,22 @@ Justizgesetz
 
 173.200
 
-ckung oder den Aufschub der Vollstreckung des angefochtenen
-Entscheids und ordnet nötigenfalls sichernde Massnahmen oder
-eine Sicherheitsleistung an.
 Art. 42
+1
 Das Obergericht ist Beschwerde- und Revisionsinstanz in der na- Schiedsgetionalen Schiedsgerichtsbarkeit. Es behandelt die Fälle in Kam- richtsbarkeit
 mern.
-2 Die Präsidentin oder der Präsident des Obergerichts ist zuständig
+2
+Die Präsidentin oder der Präsident des Obergerichts ist zuständig
 für die Entgegennahme des Schiedsspruchs zur Hinterlegung und
 für die Bescheinigung der Vollstreckbarkeit.
-1
 
 3.
 
 Strafrechtspflege
 
 Art. 43
-1
-Das Obergericht ist Berufungsgericht und Beschwerdeinstanz in Rechtsmittel
+1 Das Obergericht ist Berufungsgericht und Beschwerdeinstanz in
+Rechtsmittel
 der allgemeinen Strafrechtspflege und in Jugendstrafsachen.
 2 Es entscheidet durch eine Einzelrichterin oder einen Einzelrichter:
 a) als Berufungsgericht, wenn nur Übertretungen oder wirtschaftliche Nebenfolgen von höchstens Fr. 5'000.– streitig sind, wobei
@@ -744,8 +748,12 @@ a) letztinstanzliche Entscheide kantonaler Verwaltungsbehörden;
 b) verwaltungsrechtliche Entscheide der ihm unterstellten Rechtspflegebehörden;
 c) letztinstanzliche Entscheide anerkannter Kirchen;
 d) Entscheide des Kantonsrats, soweit das Bundesrecht einen gerichtlichen Rechtsschutz auf kantonaler Ebene vorschreibt.
-2 Das Obergericht behandelt als kantonales Versicherungsgericht
-Beschwerden und Klagen auf dem gesamten Gebiet des eidgenös-
+2
+Das Obergericht behandelt als kantonales Versicherungsgericht
+Beschwerden und Klagen auf dem gesamten Gebiet des eidgenössischen und kantonalen Sozialversicherungsrechts sowie der Zusatzversicherungen zur sozialen Krankenversicherung.
+3
+Das Obergericht behandelt als kantonale Steuerrekursbehörde
+Rekurse und Beschwerden auf dem Gebiet der direkten Steuern
 
 Schaffhauser Rechtsbuch 1997
 
@@ -757,9 +765,6 @@ Schaffhauser Rechtsbuch 1997
 
 Justizgesetz
 
-sischen und kantonalen Sozialversicherungsrechts sowie der Zusatzversicherungen zur sozialen Krankenversicherung.
-3 Das Obergericht behandelt als kantonale Steuerrekursbehörde
-Rekurse und Beschwerden auf dem Gebiet der direkten Steuern
 von Bund und Kanton. Vorbehalten bleiben abweichende Vorschriften.
 4 Das Obergericht beurteilt Verwaltungssachen, bei denen das
 Bundesrecht eine einzige kantonale richterliche Behörde vorschreibt, wie Beschwerden über die Entschädigung und Genug9)
@@ -793,10 +798,12 @@ Verfahren
 
 16
 
-1 Das Obergericht beurteilt die verwaltungsgerichtlichen Angelegenheiten in Kammern. Die besonderen Bestimmungen über das
+Das Obergericht beurteilt die verwaltungsgerichtlichen Angelegenheiten in Kammern. Die besonderen Bestimmungen über das
 Gesamtgericht und das Schiedsgericht in Sozialversicherungssachen bleiben vorbehalten.
 2 Das Verfahren richtet sich nach Art. 35 ff. des Verwaltungsrechts6)
-pflegegesetzes . Besondere Verfahrensbestimmungen in der Spezialgesetzgebung bleiben vorbehalten.
+pflegegesetzes . Besondere Verfahrensbestimmungen in der
+Spezialgesetzgebung bleiben vorbehalten.
+1
 
 Schaffhauser Rechtsbuch 1997
 
@@ -2244,10 +2251,13 @@ In Kraft getreten am 1. Januar 2011; mit Ausnahme von Art.
 2, 3 und 16 Abs. 2 Satz 2, welche auf den 1. Mai 2010 in
 Kraft getreten sind (Amtsblatt 2010, S. 546).
 28) Amtsblatt 2010, S. 549.
+29) Eingefügt durch G vom 21. November 2011, in Kraft getreten
+am 1. März 2012 (Amtsblatt 2011, S. 1591, Amtsblatt 2012,
+S. 320).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 47
 
