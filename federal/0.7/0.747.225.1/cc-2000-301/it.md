@@ -4,14 +4,15 @@ sr: "0.747.225.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/301"
 title: "Convenzione del 2 dicembre 1992 fra la Svizzera e l'Italia per la disciplina della navigazione sul lago Maggiore e sul lago di Lugano (con R e all.)"
 lang: "it"
-version: "1997-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/301/19970601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-301-19970601-it-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/301/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-301-20120301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
+0.747.225.1
+
 Testo originale
 
-0.747.225.1
 Convenzione
 fra la Svizzera e l’Italia per la disciplina
 della navigazione sul lago Maggiore e sul lago di Lugano
@@ -19,7 +20,7 @@ Conclusa il 2 dicembre 1992
 Approvata dall’Assemblea federale il 16 dicembre 19931
 Entrata in vigore mediante scambio di note il 1° giugno 1997
 
-(Stato 8 agosto 2000)
+(Stato 1° marzo 2012)
 
 Il Consiglio federale svizzero
 e
@@ -36,14 +37,18 @@ Principi
 
 1 La navigazione sui laghi Maggiore e di Lugano è libera subordinatamente all’os-
 
-servanza delle norme contenute nella presente Convenzione e nel Regolamento annesso.
+servanza delle norme contenute nella presente Convenzione e nel Regolamento
+annesso.
 2 Sulle acque di entrambi i laghi non è obbligatorio esporre bandiere nazionali.
 
 Art. 2
 
 Vigilanza
 
-Gli Stati contraenti esercitano l’alta sorveglianza in materia di navigazione sulle acque comprese nei propri confini politici, vigilando sul rispetto delle norme della presente Convenzione e del Regolamento ed in particolare su quelle riguardanti la sicurezza della navigazione.
+Gli Stati contraenti esercitano l’alta sorveglianza in materia di navigazione sulle
+acque comprese nei propri confini politici, vigilando sul rispetto delle norme della
+presente Convenzione e del Regolamento ed in particolare su quelle riguardanti la
+sicurezza della navigazione.
 Art. 3
 
 Protezione dell’ambiente
@@ -63,12 +68,14 @@ RU 2000 1957
 
 Navigazione
 
-2 Eventuali particolari misure in materia formeranno oggetto di decisione da adottarsi di comune accordo fra i Governi degli Stati contraenti, sentita la Commissione
+2 Eventuali particolari misure in materia formeranno oggetto di decisione da adot-
+
+tarsi di comune accordo fra i Governi degli Stati contraenti, sentita la Commissione
 mista.
 3 Gli Stati contraenti, limitatamente alle acque situate nel proprio ambito territoriale
+
 e ai propri natanti, potranno adottare, nel caso in cui le condizioni locali lo esigano,
 misure che deroghino al Regolamento, nell’interesse della protezione dell’ambiente.
-
 Il provvedimento dovrà essere comunicato tempestivamente alla Commissione mista.
 
 Capitolo II: Disposizioni concernenti i natanti
@@ -82,23 +89,24 @@ e simili, come meglio definiti nel Regolamento, ad esclusione dei mezzi militari
 2 Le costruzioni, le attrezzature, l’equipaggio e tutto quanto concerne le ispezioni, le
 
 visite e le prove per l’accertamento dell’idoneità tecnica, le condizioni di sicurezza e
-il loro mantenimento nel tempo, dovranno essere conformi alle prescrizioni del Regolamento e della normativa nazionale vigente nel luogo d’iscrizione del natante o,
-in mancanza, in quello del suo stazionamento abituale.
-3 I natanti di lunghezza superiore a metri 2,50 f.t., per navigare su ambedue i laghi,
-devono essere muniti dei documenti e dei contrassegni previsti dalla normativa vigente nello Stato di appartenenza.
+il loro mantenimento nel tempo, dovranno essere conformi alle prescrizioni del
+Regolamento e della normativa nazionale vigente nel luogo d’iscrizione del natante
+o, in mancanza, in quello del suo stazionamento abituale.
+3 Per la navigazione nelle acque territoriali dei due Stati contraenti i natanti di lun-
 
-Nel caso in cui detti documenti o contrassegni non siano previsti per i natanti di cui
-sopra dalla normativa nazionale, gli stessi, quando navigano nelle acque svizzere del
-lago Maggiore o del lago di Lugano, devono munirsi degli appositi contrassegni stabiliti nel Regolamento con relativo documento di rilascio.
-Fanno eccezione i natanti menzionati nel Regolamento.
-4 I documenti ed i contrassegni rilasciati da ciascuno degli Stati contraenti sono validi senza restrizioni su ambedue i laghi.
+ghezza superiore a metri 2,50 devono essere muniti dei documenti di bordo e contrassegni secondo i relativi articoli del Regolamento, fatte salve le eccezioni in esso
+previste.2
+4 I documenti ed i contrassegni rilasciati da ciascuno degli Stati contraenti sono
+
+validi senza restrizioni su ambedue i laghi.
 5 Per i natanti che non stazionano abitualmente né in Svizzera né in Italia, lo Stato
 
 competente in materia è quello del luogo in cui il natante è messo in acqua.
-6 In caso di cambiamento del luogo di stazionamento abituale del natante dal territorio di uno degli Stati contraenti al territorio dell’altro Stato, sono necessari nuovi
+6 In caso di cambiamento del luogo di stazionamento abituale del natante dal territo-
+
+rio di uno degli Stati contraenti al territorio dell’altro Stato, sono necessari nuovi
 documenti e contrassegni da rilasciare dalle competenti autorità del rispettivo Stato
 secondo la legislazione nazionale.
-
 Art. 5
 
 Assicurazione
@@ -112,7 +120,12 @@ dall’impiego del natante e dall’eventuale rimorchio di attrezzature sportive
 
 2
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
+2
+
+Nuovo testo giusta lo Scambio di note dei 23 lug./ 24 set. 2010, approvato dall’AF il
+15 giu. 2010, in vigore dal 1° mar. 2012 (RU 2012 835 833; FF 2009 5053).
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
 
@@ -128,17 +141,10 @@ sono sottoposti alle disposizioni della legislazione nazionale dello Stato contr
 sul cui territorio essi hanno la propria residenza. In mancanza di tale residenza, la
 competenza spetta allo Stato contraente sui cui territorio il natante è immatricolato o
 staziona abitualmente.
-2 Per poter navigare in acque diverse da quelle del Paese di appartenenza il per-
+2 Per la navigazione nelle acque territoriali dell’altro Stato contraente con natanti di
 
-messo di condurre un natante è comunque necessario se:
-a.
-
-la potenza di propulsione è superiore a 8 kW;
-
-b.
-
-la superficie velica supera i 15 m2.
-
+potenza superiore a 30 kW il permesso di condurre è richiesto in ogni caso. Le
+persone residenti in Stati terzi devono soddisfare i requisiti fissati dal relativo articolo del Regolamento.3
 3 Il conduttore di un natante motorizzato deve aver compiuto il 14° anno di età per i
 
 motori fino a 6 kW di potenza e i 18 anni per potenze superiori, salvo che non sia
@@ -151,19 +157,22 @@ quale sono stati rilasciati.
 5 Il rilascio, l’aggiornamento o il ritiro del permesso sono disciplinati nel Regolamento.
 6 L’aggiornamento, la modifica o il ritiro del permesso sono di competenza dello
 Stato contraente che ha rilasciato il documento.
-7 Qualora il conduttore cambi la residenza trasferendosi sul territorio dell’altro
-Stato, egli deve provvedere, entro un anno dal trasferimento, a sostituire il permesso
-di condurre senza che sia necessaria l’effettuazione di un esame.
+7 Qualora il conduttore cambi la residenza trasferendosi sul territorio dell’altro Stato,
+
+egli deve provvedere, entro un anno dal trasferimento, a sostituire il permesso di
+condurre senza che sia necessaria l’effettuazione di un esame.
 
 Capitolo IV: Disposizioni concernenti la circolazione
 Art. 7
-1 La circolazione dei natanti è sottoposta alle disposizioni della presente Convenzione e del Regolamento.
+1 La circolazione dei natanti è sottoposta alle disposizioni della presente Conven-
 
+zione e del Regolamento.
 Gli Stati contraenti possono stabilire regole particolari per la navigazione dei natanti
 destinati a un servizio dello Stato.
-2 Le manifestazioni nautiche che si svolgono sui laghi Maggiore e di Lugano e che
+3
 
-interessano le acque territoriali dei due Stati contraenti possono aver luogo solo
+Nuovo testo giusta lo Scambio di note del 23 lug./ 24 set. 2010, approvato dall’AF il
+15 giu. 2010, in vigore dal 1° mar. 2012 (RU 2012 835 833; FF 2009 5053).
 
 3
 
@@ -171,10 +180,16 @@ interessano le acque territoriali dei due Stati contraenti possono aver luogo so
 
 Navigazione
 
+2 Le manifestazioni nautiche che si svolgono sui laghi Maggiore e di Lugano e che
+
+interessano le acque territoriali dei due Stati contraenti possono aver luogo solo
 subordinatamente ad accordi tra le autorità competenti di ambedue gli Stati, sentite
 le imprese di navigazione concessionarie.
-3 L’uso degli impianti di approdo e di quelli di stazionamento sottostanno alla legislazione dello Stato contraente in cui essi si trovano.
+3 L’uso degli impianti di approdo e di quelli di stazionamento sottostanno alla legi-
+
+slazione dello Stato contraente in cui essi si trovano.
 4 Le autorità competenti di ciascuno degli Stati contraenti possono temporaneamente
+
 limitare o vietare la navigazione nelle proprie acque territoriali per motivi di sicurezza o di ordine pubblico. I divieti e le limitazioni vengono portati a conoscenza
 degli interessati mediante avvisi o adeguata segnaletica.
 5 Le limitazioni permanenti alla navigazione o all’ammissione di determinati natanti
@@ -184,7 +199,10 @@ accordo tra i Governi degli Stati contraenti.
 6 La segnaletica diurna e notturna è disciplinata da ciascuno Stato contraente in
 
 conformità alle norme del Regolamento.
-7 I Governi degli Stati contraenti devono comunicarsi reciprocamente per conoscenza i regolamenti interni, le prescrizioni e le eventuali modifiche emanati in materia di polizia dei porti e delle rade situate sul rispettivo territorio.
+7 I Governi degli Stati contraenti devono comunicarsi reciprocamente per cono-
+
+scenza i regolamenti interni, le prescrizioni e le eventuali modifiche emanati in
+materia di polizia dei porti e delle rade situate sul rispettivo territorio.
 
 Capitolo V:
 Disposizioni particolari per la navigazione del servizio regolare di linea
@@ -202,23 +220,27 @@ Diritto di trasporto
 
 Maggiore e sul lago di Lugano viene stabilito come segue:
 2 Lago Maggiore
+
 L’esercizio del servizio pubblico di navigazione di linea è assicurato, sia nel bacino
 italiano sia in quello svizzero, da un’impresa italiana munita di atto di concessione
 italiano alla quale la Svizzera si impegna a rilasciare la concessione per il proprio
 bacino.
 3 Lago di Lugano
+
 L’esercizio del servizio pubblico di navigazione di linea è assicurato, sia nel bacino
 svizzero sia in quello italiano, da un’impresa svizzera munita di atto di concessione
 svizzero alla quale l’Italia si impegna a rilasciare la concessione per il proprio bacino.
-4 Si considerano servizi pubblici di linea anche quelli effettuati dall’impresa concessionaria con propri natanti fuori dall’orario e dalle rotte abituali.
 
 4
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-Art. 10
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
+
+4 Si considerano servizi pubblici di linea anche quelli effettuati dall’impresa conces-
+
+sionaria con propri natanti fuori dall’orario e dalle rotte abituali.
+Art. 10
 
 Concessione
 
@@ -241,8 +263,9 @@ Orari
 Le imprese i cui natanti assicurano un servizio regolare di linea tra la Svizzera e
 l’Italia sottopongono alle autorità competenti di ciascuno degli Stati contraenti i
 progetti d’orario entro i termini fissati dalle rispettive autorità. Gli orari, approvati
-dall’autorità nazionale competente e le eventuali modifiche apportate durante il periodo di validità degli stessi, devono essere affissi a bordo dei natanti, in tutti i porti
-e negli impianti d’approdo regolarmente serviti.
+dall’autorità nazionale competente e le eventuali modifiche apportate durante il
+periodo di validità degli stessi, devono essere affissi a bordo dei natanti, in tutti i
+porti e negli impianti d’approdo regolarmente serviti.
 Art. 13
 
 Trasporto agenti di sorveglianza
@@ -266,15 +289,14 @@ autorità competenti nelle proprie acque territoriali secondo la legislazione na
 
 svolgere il servizio stesso esclusivamente nell’ambito delle acque territoriali dello
 Stato che ha rilasciato l’autorizzazione.
-Tale autorizzazione può essere rilasciata purché il trasporto risponda ad un’esigenza
-effettiva e previo accertamento che le imprese pubbliche di navigazione non subiscano una notevole concorrenza.
-
 5
 
 0.747.225.1
 
 Navigazione
 
+Tale autorizzazione può essere rilasciata purché il trasporto risponda ad un’esigenza
+effettiva e previo accertamento che le imprese pubbliche di navigazione non subiscano una notevole concorrenza.
 3 Un’annotazione supplementare da riportare sull’autorizzazione è necessaria per
 
 effettuare corse nelle acque territoriali dell’altro Stato. Tale annotazione viene apposta dall’autorità competente, previo assenso dell’autorità dell’altro Stato.
@@ -289,40 +311,47 @@ Capitolo VII: Disposizioni relative ai controlli doganali
 Art. 16
 1 Gli Stati contraenti provvedono affinché i servizi di dogana e di polizia siano
 
-espletati in modo da consentire il normale funzionamento dei servizi regolari di linea nonché l’esercizio dell’attività di pesca.
+espletati in modo da consentire il normale funzionamento dei servizi regolari di linea
+nonché l’esercizio dell’attività di pesca.
 2 Le disposizioni della presente Convenzione non pregiudicano quelle previste da
+
 accordi internazionali in materia di controlli di dogana e di polizia.
 
 Capitolo VIII:
 Disposizioni per la circolazione dei natanti al servizio dello Stato
 Art. 17
-1 I natanti che espletano servizi di dogana e di polizia non debbono, di norma, oltrepassare la frontiera politica dei rispettivi Stati, salvo nei casi di deroga previsti sia da
+1 I natanti che espletano servizi di dogana e di polizia non debbono, di norma, oltre-
+
+passare la frontiera politica dei rispettivi Stati, salvo nei casi di deroga previsti sia da
 specifici accordi bilaterali sia dalle ipotesi di cui al successivo punto 2.
 2 Sul lago di Lugano i natanti italiani di dogana e di polizia possono, per esigenze di
+
 servizio, oltrepassare la propria frontiera politica per trasferirsi dal bacino di Porto
 Ceresio a quello di Porlezza e viceversa. Sempre per esigenze di servizio i natanti
-della dogana e di polizia hanno la facoltà di trasferirsi sia dal bacino di Porto Ceresio sia da quello di Porlezza nelle acque italiane prospicenti il comune di Campione
+della dogana e di polizia hanno la facoltà di trasferirsi sia dal bacino di Porto Ceresio
+sia da quello di Porlezza nelle acque italiane prospicenti il comune di Campione
 d’Italia e viceversa.
-
 Tali trasferimenti possono aver luogo soltanto di giorno e senza soste nelle acque
 svizzere, previa comunicazione alla Direzione delle dogane svizzere a Lugano da
 dare al più tardi un giorno prima della loro effettuazione.
 Alle medesime condizioni può aver luogo sul lago di Lugano il passaggio degli
 agenti italiani di dogana e di polizia su natanti privati.
+
+6
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+0.747.225.1
+
 3 I natanti di cui al punto precedente non possono approdare in territorio svizzero,
 
 salvo casi di forza maggiore; gli agenti italiani di dogana e di polizia non possono
 comunque effettuare atti di potestà nelle acque territoriali svizzere.
 
-6
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
-
 Capitolo IX: Commissione consultiva mista
 Art. 18
 1 Con l’entrata in vigore della presente Convenzione è costituita una commissione
+
 consultiva mista.
 2 Ogni Parte contraente nomina i membri della propria delegazione il cui numero
 
@@ -355,28 +384,31 @@ mantenere i rapporti con altri organismi amministrativi e privati che si occupan
 Capitolo X: Esecuzione della Convenzione e del Regolamento
 Art. 19
 1 Ciascuna delle Parti contraenti adotta i provvedimenti necessari all’esecuzione delle
+
 disposizioni della presente Convenzione e del Regolamento sul proprio territorio.
 2 Le autorità competenti degli Stati contraenti possono avere rapporti bilaterali di-
 
 retti sulle questioni che riguardano l’applicazione della presente Convenzione e del
 Regolamento.
 3 Fermo restando quanto previsto dall’articolo 6 punto 6, in caso di infrazioni alle
+
 disposizioni della presente Convenzione e del Regolamento, ciascuno degli Stati
 contraenti applica le sanzioni e le misure amministrative previste dal proprio ordinamento.
 
-Capitolo XI: Clausola d’arbitrato
-Art. 20
-Le divergenze fra gli Stati contraenti concernenti l’interpretazione o l’applicazione
-della presente Convenzione che non possono essere composte dalla Commissione
 7
 
 0.747.225.1
 
 Navigazione
 
+Capitolo XI: Clausola d’arbitrato
+Art. 20
+Le divergenze fra gli Stati contraenti concernenti l’interpretazione o l’applicazione
+della presente Convenzione che non possono essere composte dalla Commissione
 consultiva mista sono sottoposte, se gli Stati contraenti non dispongono altrimenti e
-su richiesta di uno di essi, ad un tribunale arbitrale. La composizione, le funzioni e
-le regole di procedura del tribunale arbitrale sono stabilite in un allegato alla presente Convenzione.
+su richiesta di uno di essi, ad un tribunale arbitrale. La composizione, le funzioni e le
+regole di procedura del tribunale arbitrale sono stabilite in un allegato alla presente
+Convenzione.
 
 Capitolo XII: Disposizioni finali
 Art. 21mEntrata in vigore
@@ -386,42 +418,40 @@ terzo mese che segue la reciproca comunicazione formale dell’avvenuto perfezio
 2 Ogni Stato contraente può denunciare in qualsiasi momento la presente Conven-
 
 zione che comunque rimarrà in vigore per un anno a decorrere da tale data.
-3 La presente Convenzione abroga la Convenzione del 22 ottobre 19232 fra la Sviz-
+3 La presente Convenzione abroga la Convenzione del 22 ottobre 19234 fra la Sviz-
 
 zera e l’Italia per la navigazione sul lago Maggiore e sul lago di Lugano.
-
 Fatto sul lago Maggiore il 2 dicembre 1992 in due esemplari in lingua italiana.
+
 Per il
 Consiglio federale svizzero:
 
-Per il
-Governo della Repubblica italiana:
+Per il Governo
+della Repubblica italiana:
 
 Adolf Ogi
 
 Giancarlo Tesini
 
-2
+4
 
 8
 
 [CS 13 344]
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
 
 Allegato concernente l’arbitrato
 1 La procedura d’arbitrato è disciplinata dalle disposizioni del presente allegato.
 2 Il tribunale arbitrale è composto di tre membri. Ognuna delle Parti in causa nomina
+
 un arbitro. I due arbitri così designati nominano di comune accordo il terzo arbitro
 con funzione di presidente. Se allo spirare dei due mesi a partire dalla nomina del
-secondo arbitro non è ancora stato designato il terzo arbitro, il Presidente della
-Corte internazionale di giustizia procede alla sua nomina su richiesta della Parte più
-diligente.
-3 Se entro due mesi a partire dalla richiesta una delle due Parti in causa non ha pro-
-
-ceduto alla nomina che le spetta di un membro del tribunale, l’altra Parte può rivolgersi al Presidente della Corte internazionale di giustizia che nomina il presidente
+secondo arbitro non è ancora stato designato il terzo arbitro, il Presidente della Corte
+internazionale di giustizia procede alla sua nomina su richiesta della Parte più diligente.
+3 Se entro due mesi a partire dalla richiesta una delle due Parti in causa non ha proceduto alla nomina che le spetta di un membro del tribunale, l’altra Parte può rivolgersi al Presidente della Corte internazionale di giustizia che nomina il presidente
 del tribunale arbitrale entro un nuovo termine di due mesi. Appena nominato, il presidente del tribunale arbitrale chiede alla Parte che non ha designato un arbitro di
 farlo entro due mesi. Trascorso questo termine, egli si rivolge al Presidente della
 Corte internazionale di giustizia che procede a questa nomina entro un nuovo termine di due mesi.
@@ -520,7 +550,7 @@ l.
 il termine «impianto galleggiante» indica un natante attrezzato, quale una
 draga, un pontone, una gru, adibito ad effettuare lavori in acqua;
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
 
@@ -547,8 +577,8 @@ al massimo 20 volte al minuto, con la durata di accensione nettamente inferiore 
 
 r.
 
-il termine «suono breve» indica un suono della durata di circa un secondo;
-il termine «suono prolungato» indica un suono della durata di circa quattro
+il termine «suono breve» indica un suono della durata di circa un secondo; il
+termine «suono prolungato» indica un suono della durata di circa quattro
 secondi;
 l’intervallo tra due suoni successivi è di circa un secondo;
 
@@ -560,13 +590,15 @@ secondo;
 
 t.
 
-il termine «zona rivierasca interna» indica lo specchio d’acqua che si
-estende fino a 150 m dalla riva;
+il termine «zona rivierasca interna» indica lo specchio d’acqua che si estende fino a 150 m dalla riva;
 
 u.
 
-il termine «zona rivierasca esterna» indica lo specchio d’acqua che si
-estende oltre la zona rivierasca interna fino a 300 m dalla riva.
+il termine «zona rivierasca esterna» indica lo specchio d’acqua che si estende oltre la zona rivierasca interna fino a 300 m dalla riva;
+
+v.5 il termine «moto d’acqua» indica un natante di lunghezza inferiore a 4 metri,
+equipaggiato con una pompa a getto d’acqua come fonte primaria di propulsione e condotto da una o più persone sedute, in piedi o inginocchiate sullo
+scafo.
 
 Capitolo 2: Disposizioni relative alla circolazione
 Sezione 2.1.: Generalità
@@ -578,10 +610,24 @@ Conduttore
 
 dell’idoneità necessaria o dell’abilitazione, ove prescritta. Ogni impianto galleggiante in servizio deve avere a bordo un responsabile.
 2 È considerato conduttore la persona che detiene l’effettiva autorità di comando sul
-natante.
-3 Non possono condurre natanti coloro che non siano in grado di farlo in modo si-
 
-curo, per malattia, infermità fisica o psichica, abuso di bevande alcooliche o per altre ragioni simili.
+natante.
+
+5
+
+Introdotto dallo Scambio di note dei 23 lug./24 set. 2010, in vigore dal 1° mar. 2012
+(RU 2012 837).
+
+11
+
+0.747.225.1
+
+Navigazione
+
+3 Non possono condurre natanti coloro che non siano in grado di farlo in modo
+
+sicuro, per malattia, infermità fisica o psichica, abuso di bevande alcooliche o per
+altre ragioni simili.
 Art. 3
 
 Doveri dell’equipaggio e delle altre persone a bordo
@@ -589,12 +635,6 @@ Doveri dell’equipaggio e delle altre persone a bordo
 1 I membri dell’equipaggio devono eseguire gli ordini loro impartiti dal conduttore
 
 nell’ambito delle sue attribuzioni e contribuire all’osservanza del presente regolamento.
-11
-
-0.747.225.1
-
-Navigazione
-
 2 Ogni persona che si trovi a bordo è tenuta ad osservare gli ordini impartiti dal con-
 
 duttore nell’interesse della sicurezza della navigazione e dell’ordine a bordo.
@@ -645,25 +685,25 @@ natante non deve essere caricato in modo da immergersi da fermo oltre il limite 
 natante né da ostacolare la visuale necessaria per la condotta.
 3 Sulle imbarcazioni da diporto, quando lo spazio lo permette, tre ragazzi di età infe-
 
-riore a 12 anni possono essere contati come due adulti; su quelle con portata massima di due persone possono prendere posto un adulto e due ragazzi di età inferiore
-a 12 anni.
-4 Nel caso in cui il numero di persone o il carico ammissibili non siano stati fissati,
-il natante dovrà essere caricato in modo da non compromettere la sicurezza.
-5 Le autorità competenti per l’assegnazione della portata dei battelli per passeggeri
+riore a 12 anni possono essere contati come due adulti; su quelle con portata massima di due persone possono prendere posto un adulto e due ragazzi di età inferiore a
+12 anni.
+4 Nel caso in cui il numero di persone o il carico ammissibili non siano stati fissati, il
 
+natante dovrà essere caricato in modo da non compromettere la sicurezza.
+12
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+0.747.225.1
+
+5 Le autorità competenti per l’assegnazione della portata dei battelli per passeggeri
 da indicare nelle licenze applicano le regole previste dalla loro rispettiva normativa
 nazionale.
 6 Sui natanti adibiti a trasporto pubblico di persone, sia in servizio regolare di linea
+
 sia da noleggio, è affissa in luogo ben visibile una targa indicante la portata massima
 assegnata dall’autorità competente.
-
-12
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
 Art. 7
-
-0.747.225.1
 
 Documenti di bordo
 
@@ -673,7 +713,8 @@ Art. 8
 
 Protezione dei segnali della via navigabile
 
-È proibito ormeggiarsi ai segnali della via navigabile, danneggiarli e renderli inadatti alla loro destinazione e funzione.
+È proibito ormeggiarsi ai segnali della via navigabile, danneggiarli e renderli inadatti
+alla loro destinazione e funzione.
 Qualora un natante abbia spostato o danneggiato un segnale o un impianto di segnalazione della via navigabile, il conduttore deve avvertirne senza indugio la polizia.
 Lo stesso obbligo incombe ai conduttori che abbiano constatato eventuali guasti o
 danni ai segnali e agli impianti di segnalazione della via navigabile.
@@ -690,7 +731,9 @@ Protezione delle acque
 1 È vietato compiere azione alcuna che possa provocare o costituire pericolo d’in-
 
 quinamento delle acque.
-2 È considerato inquinamento qualsiasi modificazione delle proprietà fisiche o chimiche dell’acqua che possa risultare di nocumento agli organismi in essa viventi o di
+2 È considerato inquinamento qualsiasi modificazione delle proprietà fisiche o chi-
+
+miche dell’acqua che possa risultare di nocumento agli organismi in essa viventi o di
 pregiudizio ai suoi usi, in atto o possibili. In particolare sono considerati inquinanti i
 combustibili, i carburanti ed i lubrificanti.
 3 Qualora sui natanti si verifichino fatti che possono costituire pericolo d’inquinamento per le acque, il conduttore deve provvedere in modo da evitare o contenere il
@@ -699,7 +742,13 @@ pericolo o l’inquinamento e comunque avvertirne senza indugio la polizia o l�
 
 bile, di lubrificante, oppure di altre sostanze suscettibili di provocare inquinamento
 delle acque è tenuto ad avvertirne la polizia o l’autorità competente.
+
+13
+
+0.747.225.1
 Art. 11
+
+Navigazione
 
 Protezione contro le immissioni nocive
 
@@ -712,37 +761,34 @@ Salvataggio ed assistenza
 1 In caso d’incidente il conduttore prende tutte le misure necessarie per la protezione
 
 o il salvataggio delle persone a bordo.
+2 Dopo un incidente di navigazione, ogni persona coinvolta deve tenersi a disposi-
 
-13
-
-0.747.225.1
-
-Navigazione
-
-2 Dopo un incidente di navigazione, ogni persona coinvolta deve tenersi a disposizione affinché possano essere stabilite la sua identità, le caratteristiche del suo natante e la natura del suo coinvolgimento nell’incidente. È considerata come coinvolta in un incidente di navigazione la persona il cui comportamento possa aver
+zione affinché possano essere stabilite la sua identità, le caratteristiche del suo
+natante e la natura del suo coinvolgimento nell’incidente. È considerata come coinvolta in un incidente di navigazione la persona il cui comportamento possa aver
 contribuito all’incidente stesso.
 3 Il conduttore è tenuto a prestare assistenza immediata alle persone o ai natanti in
-
 pericolo, nella misura compatibile con la sicurezza del proprio natante. In caso di
 bisogno egli chiede l’aiuto di terzi.
 4 Se vi sono feriti, morti o dispersi occorre avvertire immediatamente la polizia.
 5 Il responsabile di un danno, in assenza del danneggiato, deve avvisare l’interessato
-al più presto possibile.
 
+al più presto possibile.
 Art. 13
 
 Battelli incagliati o affondati
 
 Qualora un natante sia arenato, incagliato o affondato in modo da costituire un pericolo per la sicurezza della navigazione, il conduttore dello stesso è tenuto ad esporre
-i segnali previsti agli articoli 29 e 31 e a prendere immediatamente la misure necessarie per evitare il pericolo. In caso d’impossibilità dovrà essere avvertita senza indugio la polizia.
+i segnali previsti agli articoli 29 e 31 e a prendere immediatamente la misure necessarie per evitare il pericolo. In caso d’impossibilità dovrà essere avvertita senza
+indugio la polizia.
 Art. 14
 
 Rimozione degli ostacoli dalla via navigabile
 
-Le autorità possono far rimuovere i natanti incagliati o affondati come pure altri oggetti che mettono in pericolo o intralciano la navigazione, a spese del proprietario o
-del detentore o di chi ha provocato l’ostacolo, sempre che le persone interessate non
-vi provvedano loro stesse entro un adeguato termine a loro accordato. L’autorità può
-rinunciare a fissare un termine quando esiste un pericolo immediato.
+Le autorità possono far rimuovere i natanti incagliati o affondati come pure altri
+oggetti che mettono in pericolo o intralciano la navigazione, a spese del proprietario
+o del detentore o di chi ha provocato l’ostacolo, sempre che le persone interessate
+non vi provvedano loro stesse entro un adeguato termine a loro accordato. L’autorità
+può rinunciare a fissare un termine quando esiste un pericolo immediato.
 Art. 15
 
 Ordini particolari delle autorità
@@ -752,22 +798,23 @@ Ordini particolari delle autorità
 conformarsi agli ordini particolari dell’autorità competente per garantire la sicurezza
 del traffico e evitare difficoltà alla navigazione.
 2 I conduttori dei natanti, nonché i sorveglianti di impianti fissi galleggianti devono
+
 parimenti uniformarsi alle prescrizioni di carattere temporaneo rilasciate in casi speciali, quali le manifestazioni nautiche, i lavori sull’acqua o sulle rive, oppure in caso
 di alto o basso livello delle acque.
 
+14
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
 Art. 16
+
+0.747.225.1
 
 Controllo
 
 Durante le operazioni di controllo i conduttori di natanti, nonché i sorveglianti di
 impianti fissi galleggianti devono prestare la collaborazione necessaria alle autorità
 di vigilanza competenti.
-
-14
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
 
 Sezione 2.2.: Contrassegni dei natanti e marche d’immissione
 Art. 17
@@ -778,9 +825,9 @@ Contrassegni dei natanti
 
 tente, salvo i casi previsti dall’articolo 4 della Convenzione e le deroghe di cui al
 punto 5 del presente articolo.
-2 I contrassegni devono essere apposti su ogni lato del natante, in posizione ben vi-
+2 I contrassegni devono essere apposti su ogni lato del natante, in posizione ben
 
-sibile, a caratteri latini e cifre arabe, leggibili ed indelebili.
+visibile, a caratteri latini e cifre arabe, leggibili ed indelebili.
 3 I caratteri ed i numeri devono avere almeno 8 cm di altezza per i natanti di lun-
 
 ghezza fino a 15 m, almeno 20 cm per gli altri natanti. La larghezza e lo spessore dei
@@ -830,9 +877,15 @@ sul motore:
 – il numero di costruzione.
 
 2 Queste indicazioni possono essere stampate su una targhetta, la quale dev’essere
+
 fissata mediante saldatura oppure con chiodi ribaditi o in altro modo analogo.
 
+15
+
+0.747.225.1
 Art. 19
+
+Navigazione
 
 Marche di massima immersione
 
@@ -841,14 +894,9 @@ Marche di massima immersione
 marche di massima immersione, poste sulle fiancate a circa metà lunghezza dello
 scafo. I battelli per il trasporto di merci devono portare, su ogni lato, marche di massima immersione disposte rispettivamente a una distanza dalla prua e dalla poppa
 pari a circa un sesto della loro lunghezza.
+2 Le
 
-15
-
-0.747.225.1
-
-Navigazione
-
-2 Le marche di massima immersione devono avere una lunghezza di 30 cm e
+marche di massima immersione devono avere una lunghezza di 30 cm e
 un’altezza di 4 cm. Devono essere indelebili, di colore chiaro su fondo scuro o di
 colore scuro su fondo chiaro, e sistemate in modo che il loro bordo inferiore corrisponda all’immersione massima.
 
@@ -881,7 +929,7 @@ a luce ridotta
 4.km
 2.km
 
-3n..km
+3 km
 1,5.km
 
 Portata minima in km
@@ -897,8 +945,8 @@ Intensità in candele
 38
 10
 4,1
-n1,4
-n0,7
+1,4
+0,7
 
 Art. 22
 
@@ -908,23 +956,27 @@ Pannelli, bandiere e palloni
 
 visibili. I loro colori devono essere facilmente riconoscibili. I pannelli e le bandiere
 avranno il lato minore non inferiore a 60 cm. I palloni devono avere un diametro di
-almeno 60 cm per i battelli in servizio regolare di linea la cui lunghezza sia superiore a 15 m e 30 cm per gli altri natanti.
-2 I palloni possono essere sostituiti da dispositivi equivalenti che impediscano qualsiasi confusione.
 
 16
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-Art. 23
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
 
+almeno 60 cm per i battelli in servizio regolare di linea la cui lunghezza sia superiore
+a 15 m e 30 cm per gli altri natanti.
+2 I palloni possono essere sostituiti da dispositivi equivalenti che impediscano qual-
+
+siasi confusione.
+Art. 23
+
 Segnali visivi non ammessi
 
-1 È vietato portare segnali visivi diversi da quelli che sono prescritti o di utilizzarli
+1 È vietato portare segnali visivi diversi da quelli che sono prescritti o di utilizzarli in
 
-in condizioni diverse da quelle prescritte o ammesse.
+condizioni diverse da quelle prescritte o ammesse.
 2 In deroga a quanto precede possono essere impiegate altre luci e segnalazioni per
+
 la comunicazione tra i battelli in servizio regolare di linea oppure tra gli stessi e la
 riva, a condizione che ciò non abbia a creare confusione con le luci e le segnalazioni
 menzionate nel presente regolamento.
@@ -937,7 +989,8 @@ Fanali di rispetto
 
 1 Quando i fanali di segnalazione prescritti nel presente regolamento non fuzionano,
 
-essi devono essere sostituiti immediatamente con fanali di rispetto che abbiano caratteristiche il più possibilmente simili a quelle dei fanali prescritti.
+essi devono essere sostituiti immediatamente con fanali di rispetto che abbiano
+caratteristiche il più possibilmente simili a quelle dei fanali prescritti.
 2 Qualora i fanali di rispetto non possano essere messi in servizio tempestivamente e
 
 se la sicurezza lo esige, un fanale a luce ridotta di colore bianco visibile sull’intero
@@ -974,28 +1027,28 @@ b.
 
 due fanali laterali di via a luce media, di cui quello a destra di colore verde e
 quello a sinistra di colore rosso. Ciascuno di essi deve essere visibile solo su
-di un arco di orizzonte di 112° 30’, cioè dalla prora fino a 22° 30’ a poppavia del traverso. Tali fanali devono essere sistemati alla stessa altezza e debbono trovarsi sulla stessa perpendicolare al piano longitudinale del battello.
-Inoltre devono essere sistemati a non meno di 1 m al disotto del fanale di via
-bianco di cui alla precedente lettera a. I fanali verde e rosso debbono essere
-schermati, quando è necessario, verso l’interno del battello in modo tale che
-la luce verde non possa essere scorta da sinistra e la luce rossa non possa essere scorta da destra;
-17
+di un arco di orizzonte di 112° 30’, cioè dalla prora fino a 22° 30’ a poppavia del traverso. Tali fanali devono essere sistemati alla stessa altezza e deb17
 
 0.747.225.1
 
-c.
-
 Navigazione
+
+bono trovarsi sulla stessa perpendicolare al piano longitudinale del battello.
+Inoltre devono essere sistemati a non meno di 1 m al disotto del fanale di via
+bianco di cui alla precedente lettera a. I fanali verde e rosso debbono essere
+schermati, quando è necessario, verso l’interno del battello in modo tale che
+la luce verde non possa essere scorta da sinistra e la luce rossa non possa
+essere scorta da destra;
+c.
 
 un fanale di poppa a luce ridotta di colore bianco, visibile solo su un arco di
 orizzonte di 135°, sistemato sul piano longitudinale in modo che proietti la
 sua luce per 67° 30’ a destra e per 67° 30’ a sinistra. Qualora ciò non sia
-possibile in relazione alle particolari sistemazioni del ponte, potrà essere
-collocato fuori dello stesso piano.
+possibile in relazione alle particolari sistemazioni del ponte, potrà essere collocato fuori dello stesso piano.
 
 2 Sulle imbarcazioni a propulsione meccanica di lunghezza inferiore ai 15 m sono
-pure autorizzati:
 
+pure autorizzati:
 a.
 
 fanali a luce media al posto di fanali a luce forte;
@@ -1020,15 +1073,16 @@ Segnali dei battelli senza propulsione meccanica durante
 la navigazione notturna
 
 1 I battelli a vela e a remi che navigano isolati e tutti i natanti rimorchiati devono
+
 mostrare un fanale a luce ridotta di colore bianco.
 2 I battelli a vela, al posto del solo fanale a luce ridotta di colore bianco possono
-portare:
 
+portare:
 –
 
-i fanali laterali ed il fanale di poppa previsti all’articolo 26 punto 1 lettere b
-e c. Questa segnalazione può inoltre essere completata con due fanali sovrapposti, sistemati sulla sommità dell’albero, il segnale superiore sarà rosso
-e quello inferiore verde;
+i fanali laterali ed il fanale di poppa previsti all’articolo 26 punto 1 lettere b e
+c. Questa segnalazione può inoltre essere completata con due fanali sovrapposti, sistemati sulla sommità dell’albero, il segnale superiore sarà rosso e
+quello inferiore verde;
 
 –
 
@@ -1039,16 +1093,24 @@ Art. 28
 Battelli in servizio regolare di linea
 
 I battelli in servizio regolare di linea devono portare:
+
+18
+
 a.
 
-di notte, oltre ai fanali prescritti all’articolo 26 punto 1, un fanale a luce media di colore verde, disposto per quanto possibile 1 m più alto del fanale di
-via e visibile su tutto l’orizzonte;
+di notte, oltre ai fanali prescritti all’articolo 26 punto 1, un fanale a luce
+media di colore verde, disposto per quanto possibile 1 m più alto del fanale
+di via e visibile su tutto l’orizzonte;
 
 b.
 
 di giorno, un pallone verde.
 
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
 Art. 29
+
+0.747.225.1
 
 Battelli in stazionamento
 
@@ -1056,16 +1118,9 @@ Battelli in stazionamento
 
 un luogo di stazionamento ufficialmente autorizzato, devono portare un fanale a luce
 ridotta di colore bianco sistemato in posizione visibile su tutto l’arco dell’orizzonte.
-
-18
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
-
 2 Quando la sicurezza della navigazione lo esige, gli impianti galleggianti devono
-essere illuminati in modo tale che la loro sagoma possa essere riconosciuta.
 
+essere illuminati in modo tale che la loro sagoma possa essere riconosciuta.
 Art. 30
 
 Protezione contro il moto ondoso e il risucchio
@@ -1092,7 +1147,8 @@ Segnalazione di natanti ormeggiati all’ancora
 un pericolo per la navigazione, gli stessi devono portare:
 a.
 
-di notte, un fanale a luce ridotta di colore bianco disposto almeno 1 m al disopra del fanale bianco prescritto all’articolo 29;
+di notte, un fanale a luce ridotta di colore bianco disposto almeno 1 m al
+disopra del fanale bianco prescritto all’articolo 29;
 
 b.
 
@@ -1125,29 +1181,26 @@ ritiro delle reti:
 a.
 
 di notte un fanale a luce ridotta di colore giallo;
+19
 
+0.747.225.1
 b.
+
+Navigazione
 
 di giorno un pallone giallo.
 
 2 Le imbarcazioni che effettuano la pesca sportiva di giorno con attrezzi a traino
 
 portano un pallone bianco.
-
-19
-
-0.747.225.1
-
 Art. 34
-
-Navigazione
 
 Segnalazione di attività subacquea
 
-1 Le immersioni che si svolgono da riva devono essere segnalate da un pannello se-
+1 Le immersioni che si svolgono da riva devono essere segnalate da un pannello
 
-condo la lettera «A» del codice internazionale dei segnali (bandiera a due punte, con
-la metà lato asta di colore bianco e l’altra metà di colore blu).
+secondo la lettera «A» del codice internazionale dei segnali (bandiera a due punte,
+con la metà lato asta di colore bianco e l’altra metà di colore blu).
 2 In caso di immersioni effettuate al largo, il segnale di cui al punto 1 dovrà essere
 
 visibile su tutto l’arco dell’orizzonte; di notte e in caso di visibilità ridotta il citato
@@ -1184,24 +1237,27 @@ Uso dei segnali acustici
 1 I segnali acustici devono essere emessi sotto forma di suoni di intensità costante.
 2 Il segnale emesso mediante rintocchi di campana deve avere una durata di circa quattro secondi. Esso può essere sostituito da colpi battuti su di un oggetto metallico.
 3 I natanti della polizia e quelli di altri servizi autorizzati possono fare uso, durante
-gli interventi urgenti, di una sorgente sonora a due suoni alternati oppure di una sirena.
+
+gli interventi urgenti, di una sorgente sonora a due suoni alternati oppure di una
+sirena.
 4 È vietato emettere segnali acustici diversi da quelli previsti oppure di utilizzarli in
+
 condizioni diverse da quelle prescritte o ammesse.
+
+20
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+0.747.225.1
 
 Sezione 2.5.: Segnalazione della via navigabile
 Art. 37
 
 Generalità
 
-1 Senza pregiudicare le altre disposizioni del presente regolamento, i conduttori de-
+1 Senza pregiudicare le altre disposizioni del presente regolamento, i conduttori
 
-vono attenersi alle prescrizioni e tener conto delle raccomandazioni o indicazioni
-20
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
-
+devono attenersi alle prescrizioni e tener conto delle raccomandazioni o indicazioni
 portate a loro conoscenza mediante i segnali della via navigabile o disposti sulle
 rive, così come riportati nell’allegato 3.
 2 L’autorità competente fissa l’ubicazione ed il tipo dei segnali da posare.
@@ -1218,6 +1274,7 @@ pannello A. 1.
 
 rie di natanti sono segnalati mediante boe gialle di forma sferica e da pannelli indicanti la natura del divieto (A. 2, A. 3 oppure A. 4).
 3 Nelle zone rivierasche, gli specchi d’acqua e i corridoi riservati alla partenza e
+
 all’arrivo dello sci nautico sono segnalati mediante boe gialle di forma sferica e,
 sulla riva, mediante il pannello E. 5. Nei corridoi, le boe al largo hanno un diametro
 doppio di quello delle altre boe, la sommità della boa sinistra, vista dal largo,
@@ -1227,9 +1284,8 @@ dev’essere dipinta di rosso, quella della boa destra, dipinta di verde.
 sono essere segnalati, visti dal largo, a sinistra mediante boe di colore rosso di forma
 cilindrica, a destra mediante boe di colore verde di forma conica, oppure mediante
 segnali fissi. Di notte, la segnalazione può essere costituita da fari a luce lampeggiante rossa a sinistra e verde a destra.
-5 I passaggi navigabili possono essere segnalati mediante pannelli A. 11 oppure
+5 I passaggi navigabili possono essere segnalati mediante pannelli A. 11 oppure D. 2.
 
-D. 2.
 Art. 39
 
 Accesso ai porti e agli imbarcatoi
@@ -1240,29 +1296,31 @@ visibilità ridotta, sul molo di destra, visto dal largo, mediante un fanale a l
 su quello di sinistra mediante un fanale a luce rossa. È consentito di collocare un
 fanale supplementare di direzione a luce gialla.
 2 Gli scali d’attracco di battelli per passeggeri situati fuori dei porti devono essere
-segnalati generalmente, di notte e in caso di visibilità ridotta mediante uno o più fanali a luce rossa. Inoltre può essere collocato un fanale di direzione a luce gialla.
+
+segnalati generalmente, di notte e in caso di visibilità ridotta mediante uno o più
+fanali a luce rossa. Inoltre può essere collocato un fanale di direzione a luce gialla.
 3 Previo accordo con l’autorità competente, anche i porti e gli imbarcatoi, diversi da
+
 quelli menzionati ai punti 1 e 2, possono essere segnalati nello stesso modo.
 4 I fanali menzionati ai punti 1 e 2 possono essere a luce intermittente.
 
+21
+
+0.747.225.1
 Art. 40
+
+Navigazione
 
 Segnali di riferimento
 
 In presenza di foschia e con visibilità ridotta si possono emettere, mediante istallazioni fisse, i segnali acustici previsti nell’allegato 2, oppure accendere i fanali a luce
 intermittente di colore giallo.
-
-21
-
-0.747.225.1
-
 Art. 41
-
-Navigazione
 
 Segnali d’avviso di tempesta
 
-Nel caso che vengano istituiti sistemi di avviso di tempesta, i relativi segnali dovranno essere i seguenti:
+Nel caso che vengano istituiti sistemi di avviso di tempesta, i relativi segnali
+dovranno essere i seguenti:
 –
 
 segnale di prudenza (luce arancione intermittente con circa 40 accensioni al
@@ -1294,8 +1352,9 @@ Regole particolari
 da spiaggia, i canotti gonfiabili ed ogni sorta di altri piccoli mezzi da svago e da
 gioco debbono navigare esclusivamente in prossimità della riva ed all’interno di una
 fascia di 150 m dalla riva stessa; in nessun caso essi possono essere forniti di motore.
-2 Non sono sottoposti a questa disposizione i natanti a remi da competizioni, le canoe, i caiacchi, i sandolini, le tavole a vela e simili purché sprovvisti di motore.
+2 Non sono sottoposti a questa disposizione i natanti a remi da competizioni, le
 
+canoe, i caiacchi, i sandolini, le tavole a vela e simili purché sprovvisti di motore.
 Art. 44
 
 Comportamento nei confronti dei natanti della polizia
@@ -1303,15 +1362,19 @@ e dei servizi ausiliari
 
 Tutti i natanti devono scostarsi dalla rotta di quelli recanti il fanale blu a luce intermittente previsto all’articolo 32 punto 1 o che emettono i segnali acustici menzionati
 all’articolo 36 punto 3 e, se necessario, ridurre la loro velocità o fermarsi.
+
+22
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
 Art. 45
+
+0.747.225.1
 
 Natanti obbligati a scostarsi da altri battelli
 
 In caso d’incrocio o di sorpasso, ad eccezione di quanto disposto all’articolo 44,
 devono scostarsi:
-
-22
-
 a.
 
 tutti i natanti dai battelli in servizio regolare di linea;
@@ -1319,10 +1382,6 @@ tutti i natanti dai battelli in servizio regolare di linea;
 b.
 
 ogni natante, ad eccezione dei battelli in servizio regolare di linea, dai battelli per il trasporto di merci;
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
 
 c.
 
@@ -1346,9 +1405,10 @@ Situazioni di rotte opposte e di rotte incrociate
 Ferme restando le priorità stabilite all’articolo 45 valgono le seguenti regole:
 a.
 
-quando due battelli a motore si vanno incontro con rotte direttamente opposte o quasi opposte, in modo da implicare rischio di abbordaggio, ciascuno di essi deve accostare a dritta in modo da passare sulla sinistra
-dell’altro. Però quando un battello non può stabilire con certezza se una tale
-situazione si sta verificando, deve ritenerla esistente ed agire di conseguenza;
+quando due battelli a motore si vanno incontro con rotte direttamente opposte o quasi opposte, in modo da implicare rischio di abbordaggio, ciascuno
+di essi deve accostare a dritta in modo da passare sulla sinistra dell’altro.
+Però quando un battello non può stabilire con certezza se una tale situazione
+si sta verificando, deve ritenerla esistente ed agire di conseguenza;
 
 b.
 
@@ -1373,10 +1433,14 @@ laterali di questo ultimo.
 deve ritenere che questa situazione si stia verificando ed agire di conseguenza.
 4 Nessun ulteriore cambiamento nel rilevamento tra i due battelli potrà far conside-
 
-rare il battello che raggiunge l’altro come uno che ne incrocia la rotta ai termini
-delle presenti regole ed esonerarlo dall’obbligo di lasciare libera la rotta al battello
-raggiunto fino a che non l’abbia oltrepassato.
+rare il battello che raggiunge l’altro come uno che ne incrocia la rotta ai termini delle
+presenti regole ed esonerarlo dall’obbligo di lasciare libera la rotta al battello raggiunto fino a che non l’abbia oltrepassato.
+23
+
+0.747.225.1
 Art. 48
+
+Navigazione
 
 Comportamento dei battelli a vela fra di loro
 
@@ -1384,13 +1448,6 @@ Comportamento dei battelli a vela fra di loro
 
 bordaggio, uno di essi deve manovrare per lasciare libera la rotta all’altro, nel modo
 seguente:
-
-23
-
-0.747.225.1
-
-Navigazione
-
 a.
 
 quando ciascuno di essi prende il vento da lati diversi, il battello che ha il
@@ -1407,9 +1464,9 @@ se un battello con il vento sulla sinistra vede un battello sopravento e non
 può stabilire con sicurezza se l’altro ha il vento sulla sinistra o sulla dritta
 deve manovrare in modo da lasciare libera la rotta a quest’ultimo.
 
-2 Ai fini della presente regola si considera sopravento il lato opposto a quello in cui
-è bordato il boma della randa.
+2 Ai fini della presente regola si considera sopravento il lato opposto a quello in cui è
 
+bordato il boma della randa.
 Art. 49
 
 Comportamento dei natanti che devono scostarsi da altri natanti
@@ -1441,13 +1498,46 @@ Comportamento nei riguardi dei sommazzatori
 
 Ogni natante deve mantenere una distanza di almeno 50 m dai natanti o dai luoghi
 sulla riva contrassegnati secondo l’articolo 34.
-Art. 51
+Art. 516
 
-Comportamento per evitare il moto ondoso
+Comportamento per limitare il moto ondoso
 
-Ogni natante deve ridurre la velocità in misura adeguata e mantenere la maggiore
-distanza possibile dai natanti che, per proteggersi dagli effetti del moto ondoso,
-portano i segnali prescritti all’articolo 30.
+1 I natanti devono regolare la loro velocità per evitare la formazione di onde o di
+
+risucchi che possono provocare danni a natanti in stazionamento o in movimento
+oppure ad impianti. In particolare, tenuto conto delle dimensioni e delle caratteristi6
+
+24
+
+Nuovo testo giusta lo Scambio di note dei 23 lug./24 set. 2010, in vigore dal 1° mar. 2012
+(RU 2012 837).
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+0.747.225.1
+
+che dei battelli in servizio pubblico regolare di linea, i natanti devono tempestivamente rallentare senza però perdere la velocità necessaria a governare con sicurezza:
+a.
+
+davanti agli accessi ai porti;
+
+b.
+
+in vicinanza di natanti ormeggiati a riva o di impianti di approdo, oppure di
+natanti che stanno caricando o scaricando;
+
+c.
+
+vicino ai natanti stazionanti in luoghi autorizzati;
+
+d.
+
+nelle vicinanze dei campi di vegetazione acquatica.
+
+2 Nei confronti dei natanti che usano la segnaletica prevista dall’articolo 30 gli altri
+
+natanti devono ridurre la loro velocità, come prescritto dal capoverso 1. Devono
+inoltre scostarsi il più possibile dagli stessi.
 Art. 52
 
 Natanti impossibilitati a manovrare
@@ -1457,21 +1547,17 @@ Natanti impossibilitati a manovrare
 a luce rossa all’approssimarsi di altri natanti. Essi possono inoltre emettere un segnale acustico costituito da «quattro suoni brevi».
 2 Gli altri natanti devono scostarsi da quelli impossibilitati a manovrare.
 
-24
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
 Art. 53
-
-0.747.225.1
 
 Porti e pontili di approdo
 
-1 I natanti che escono da un porto hanno la precedenza su quelli che vi entrano,
+1 I natanti che escono da un porto hanno la precedenza su quelli che vi entrano, salvo
 
-salvo che non si tratti di battelli in servizio regolare di linea o di natanti in difficoltà.
-I battelli in servizio regolare di linea o quelli in difficoltà devono comunque segnalare tempestivamente la loro entrata emettendo il segnale acustico «tre suoni prolungati».
+che non si tratti di battelli in servizio regolare di linea o di natanti in difficoltà. I
+battelli in servizio regolare di linea o quelli in difficoltà devono comunque segnalare
+tempestivamente la loro entrata emettendo il segnale acustico «tre suoni prolungati».
 2 I natanti non devono ostacolare l’entrata o l’uscita da un porto. È vietata la sosta in
+
 prossimità dell’imboccatura di un porto.
 3 I natanti non devono avvicinarsi ai pontili d’approdo in maniera da ostacolare la
 
@@ -1480,16 +1566,23 @@ Art. 54
 
 Navigazione in prossimità della riva
 
-1 I battelli a motore, ad eccezione dei battelli in servizio regolare di linea e delle im-
+1 I battelli a motore, ad eccezione dei battelli in servizio regolare di linea e delle
 
-barcazioni che effettuano la pesca professionale, possono percorrere la zona rivierasca interna soltanto per approdare, partire, stazionare o per attraversare passaggi
-stretti.
-Durante queste manovre essi devono scegliere la via più breve e non superare la velocità di 10 km/h.
+imbarcazioni che effettuano la pesca professionale, possono percorrere la zona
+rivierasca interna soltanto per approdare, partire, stazionare o per attraversare passaggi stretti.
+Durante queste manovre essi devono scegliere la via più breve e non superare la
+velocità di 10 km/h.
 2 È vietato navigare nelle zone protette e nelle zone di vegetazione acquatica, quali i
-canneti, i giuncheti e le ninfee.
 
+canneti, i giuncheti e le ninfee.
 I governi degli Stati contraenti possono prescrivere una distanza minima.
+
+25
+
+0.747.225.1
 Art. 55
+
+Navigazione
 
 Pratica dello sci nautico o impiego di altre attrezzature similari
 
@@ -1503,32 +1596,61 @@ ture analoghe, salvo che nei corridoi riservati per la partenza e l’arrivo uff
 autorizzati e negli specchi d’acqua segnalati come luogo riservato esclusivamente a
 tale uso.
 3 Il conduttore del natante che effettua il traino dev’essere accompagnato da una
+
 persona incaricata di servire il cavo di traino e di sorvegliare lo sciatore nautico; tale
 persona deve essere idonea a svolgere questo compito.
 4 Il natante che effettua il traino e lo sciatore nautico devono mantenere una distanza
-
 di almeno 50 m dagli altri natanti e dai bagnanti. Il cavo di traino non deve essere
 elastico e non deve essere trainato a vuoto nell’acqua.
 5 È vietato il traino simultaneo di più di due sciatori nautici.
-6 È parimenti vietato rimorchiare attrezzature per il volo (aquiloni, paracadute
-ascensionali e dispositivi similari).
+6 È parimenti vietato rimorchiare attrezzature per il volo (aquiloni, paracadute ascen-
+
+sionali e dispositivi similari).
 7 Speciali deroghe potranno essere concesse dall’autorità competente.
 
-25
+Art. 55a7
 
-0.747.225.1
+Moto d’acqua e mezzi assimilabili
 
+1 L’utilizzo di moto d’acqua e mezzi assimilabili, qualunque sia il sistema propul-
+
+sivo, è vietato nelle acque svizzere dei laghi Maggiore e di Lugano.
+2 Deroghe possono eccezionalmente essere concesse per manifestazioni nautiche
+
+preventivamente autorizzate dalle autorità competenti e per zone lacuali entro un
+perimetro limitato e definito.
+3 Le autorizzazioni non possono essere rilasciate che per gli orari diurni, in condi-
+
+zioni di buona visibilità ed a condizione che l’evento, per modalità di svolgimento,
+non arrechi turbativa all’utilizzo del lago, alla pratica della navigazione, all’esercizio
+della pesca e non rechi pregiudizio all’ambiente.
+4 Gli organizzatori delle manifestazioni dovranno essere coperti da idonea assicura-
+
+zione.
+5 Per le acque territoriali italiane la competenza spetta alle autorità locali che rego-
+
+lano la materia nel quadro delle normative nazionali e internazionali.
 Art. 56
-
-Navigazione
 
 Navigazione in caso di visibilità ridotta
 
 1 In caso di visibilità ridotta (nebbia, nevischio, ecc.) i natanti che non possono
 
 emettere i segnali ottici e quelli acustici prescritti e che non dispongono di bussola
-non devono intraprendere la navigazione. Se tale caso si verifica nel corso della navigazione, questi natanti devono raggiungere un porto o avvicinarsi alla riva nel più
-breve tempo possibile.
+non devono intraprendere la navigazione. Se tale caso si verifica nel corso della
+7
+
+26
+
+Introdotto dallo Scambio di note dei 23 lug./24 set. 2010, in vigore dal 1° mar. 2012
+(RU 2012 837).
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+0.747.225.1
+
+navigazione, questi natanti devono raggiungere un porto o avvicinarsi alla riva nel
+più breve tempo possibile.
 2 I natanti, ad eccezione dei battelli in servizio regolare di linea, devono ridurre la
 velocità in funzione della diminuita visibilità e fermarsi se le circostanze lo richiedono.
 3 Sui battelli nei quali la distanza tra timoneria e prua è superiore a 15 m e quando le
@@ -1540,7 +1662,8 @@ Art. 57
 Segnali acustici durante la navigazione in caso di visibilità ridotta
 
 In caso di tempo con visibilità ridotta, i battelli in servizio regolare di linea devono
-emettere «due suoni prolungati»; gli altri natanti «un suono prolungato». Questi segnali devono essere ripetuti almeno una volta al minuto.
+emettere «due suoni prolungati»; gli altri natanti «un suono prolungato». Questi
+segnali devono essere ripetuti almeno una volta al minuto.
 Art. 58
 
 Impiego del radar
@@ -1548,19 +1671,18 @@ Impiego del radar
 1 Il radar può essere impiegato come mezzo ausiliario di navigazione quando l’os-
 
 servatore è in grado di utilizzare l’apparecchio e di interpretarne le informazioni.
-2 La vedetta prescritta secondo l’articolo 56 punto 3 non è necessaria in caso di im-
+2 La vedetta prescritta secondo l’articolo 56 punto 3 non è necessaria in caso di
 
-piego del radar.
-3 L’impiego del radar non esenta dall’osservanza di tutte le norme del presente regolamento.
+impiego del radar.
+3 L’impiego del radar non esenta dall’osservanza di tutte le norme del presente
 
+regolamento.
 Art. 59
 
 Natanti in difficoltà
 
 Per chiedere aiuto, un natante in difficoltà può utilizzare i seguenti mezzi di segnalazione:
 a.
-
-26
 
 agitare circolarmente una bandiera rossa, un fanale o qualsiasi altro oggetto
 adatto;
@@ -1587,20 +1709,24 @@ f.
 eseguire dei movimenti lenti e ripetuti dall’alto verso il basso delle braccia
 allargate lateralmente.
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
 Art. 60
-
-0.747.225.1
 
 Stazionamento
 
 1 Il luogo di stazionamento dei natanti dev’essere scelto in maniera da non ostaco-
 
 lare la navigazione.
+
+27
+
+0.747.225.1
+
+Navigazione
+
 2 I natanti in stazionamento devono essere ancorati o ormeggiati in maniera sicura,
 
-tenuto anche conto del moto ondoso provocato dai natanti in navigazione. Essi devono poter seguire le variazioni del livello dell’acqua.
+tenuto anche conto del moto ondoso provocato dai natanti in navigazione. Essi
+devono poter seguire le variazioni del livello dell’acqua.
 3 L’ancoraggio è vietato in prossimità delle reti e degli attrezzi della pesca professionale segnalati come tali.
 
 Sezione 2.7.: Disposizioni particolari
@@ -1611,8 +1737,9 @@ Navigazione sotto il ponte di Melide e allo stretto di Lavena
 1 La navigazione alle arcate del ponte diga di Melide e allo stretto di Lavena è rego-
 
 lata da speciale segnaletica, sia diurna che notturna.
-2 L’arcata centrale del ponte di Melide è riservata esclusivamente ai battelli in servizio regolare di linea. Gli altri natanti transiteranno sotto le altre.
+2 L’arcata centrale del ponte di Melide è riservata esclusivamente ai battelli in servi-
 
+zio regolare di linea. Gli altri natanti transiteranno sotto le altre.
 Art. 62
 
 Precedenza nello stretto di Lavena
@@ -1631,32 +1758,37 @@ Manifestazioni nautiche
 
 ginare concentrazioni di natanti o intralciare la navigazione sono soggette ad autorizzazione dell’autorità competente.
 2 L’autorizzazione viene accordata soltanto se la manifestazione non comporta un
+
 notevole pregiudizio per la navigazione, per le acque, per la pesca o per l’ambiente.
 A tale fine potranno essere prescritti obblighi o condizioni particolari.
-3 Contemporaneamente all’autorizzazione della manifestazione nautica l’autorità
+3 Contemporaneamente
+
+all’autorizzazione della manifestazione nautica l’autorità
 competente può concedere deroghe alle disposizioni del presente regolamento, a
 condizione che la sicurezza della navigazione non ne sia compromessa.
-
 Art. 64
 
 Trasporti speciali
 
-I trasporti mediante battelli o convogli che non possono ottemperare alle prescrizioni sulla circolazione, come pure i trasporti di impianti galleggianti e di natanti
-27
+I trasporti mediante battelli o convogli che non possono ottemperare alle prescrizioni
+sulla circolazione, come pure i trasporti di impianti galleggianti e di natanti senza
+licenza di navigazione, sono sottoposti a permesso da parte dell’autorità competente
+che stabilirà anche le modalità e le prescrizioni necessarie.
+
+28
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+Art. 65
 
 0.747.225.1
-
-Navigazione
-
-senza licenza di navigazione, sono sottoposti a permesso da parte dell’autorità competente che stabilirà anche le modalità e le prescrizioni necessarie.
-Art. 65
 
 Trasporti di merci e di rifiuti in genere che possono provocare
 l’inquinamento delle acque
 
 Sono vietati i trasporti che possono provocare inquinamento delle acque nel senso
-precisato al punto 2 dell’articolo 10, a meno che non siano rispettate le prescrizioni
-a questo proposito emanate dalla commissione mista.
+precisato al punto 2 dell’articolo 10, a meno che non siano rispettate le prescrizioni a
+questo proposito emanate dalla commissione mista.
 
 2.8.2.: Regole per la pesca e per le attività subacquee
 Art. 66
@@ -1713,20 +1845,20 @@ Imbarco e sbarco dei passeggeri
 1 I battelli per passeggeri in servizio regolare di linea possono attraccare, per lo
 
 sbarco o l’imbarco dei passeggeri, soltanto ai pontili all’uopo autorizzati dalle competenti autorità.
-
-28
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
-
 2 Il conduttore di un battello per passeggeri può permettere l’imbarco e lo sbarco
 
 soltanto dopo aver accertato che il battello sia stato ormeggiato in modo sicuro e che
 il transito dei viaggiatori sul pontile possa svolgersi senza pericolo.
-3 I passeggeri possono utilizzare, per l’imbarco e lo sbarco, soltanto le entrate e le
-uscite, le banchine ed i pontili, gli accessi e le scale previsti a tale scopo.
 
+29
+
+0.747.225.1
+
+Navigazione
+
+3 I passeggeri possono utilizzare, per l’imbarco e lo sbarco, soltanto le entrate e le
+
+uscite, le banchine ed i pontili, gli accessi e le scale previsti a tale scopo.
 Art. 69
 
 Incroci di battelli sprovvisti di radar in caso di visibilità ridotta
@@ -1775,13 +1907,9 @@ Indicazioni che devono figurare nel permesso di condurre
 
 Il permesso di condurre deve contenere almeno le indicazioni seguenti:
 
-29
-
-0.747.225.1
+30
 
 a.
-
-Navigazione
 
 cognome e nome, fotocopia, domicilio, data di nascita e firma del titolare del
 permesso di condurre;
@@ -1789,6 +1917,10 @@ permesso di condurre;
 b.
 
 categoria;
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+0.747.225.1
 
 c.
 
@@ -1799,7 +1931,7 @@ d.
 autorità che ha rilasciato il permesso, luogo e data dell’emissione.
 
 3.1.1.: Documenti internazionali e stranieri
-Art. 72
+Art. 728
 
 Riconoscimento dei documenti
 
@@ -1808,9 +1940,8 @@ Riconoscimento dei documenti
 durre:
 a.
 
-un natante immatricolato in Svizzera o in Italia nei limiti della propria abilitazione nazionale oppure di un certificato o di una carta internazionale di
-idoneità in cui si attesta che egli è in possesso del corrispondente permesso
-nazionale di condurre;
+un natante immatricolato in Svizzera o in Italia nei limiti della propria abilitazione nazionale oppure di un certificato internazionale per conduttori
+d’imbarcazioni da diporto;
 
 b.
 
@@ -1818,10 +1949,11 @@ un natante proveniente da Stati diversi da quelli contraenti, se da uno dei
 documenti menzionati alla lettera a sia desumibile che egli è autorizzato a
 condurre tale natante nel suo Paese.
 
-2 Il certificato e la carta internazionale di idoneità devono essere compilati confor-
+2 Il certificato internazionale per conduttori d’imbarcazioni da diporto deve essere
 
-memente al modello annesso alla risoluzione n. 14 del Gruppo di lavoro per la navigazione interna della Commissione economica europea (CEE), come riprodotto
-nell’allegato 4.
+compilato conformemente ai modelli annessi alla risoluzione n. 40 del Gruppo di
+lavoro per il trasporto su vie navigabili della Commissione economica per l’Europa
+delle Nazioni Unite come riprodotto nell’allegato 4.
 
 Sezione 3.2.: Natanti
 Art. 73
@@ -1831,9 +1963,9 @@ o sui documenti-contrassegni
 
 1 La licenza di navigazione deve contenere almeno le indicazioni seguenti:
 
-a.
+8
 
-30
+a.
 
 tipo di natante e nome del costruttore;
 
@@ -1870,17 +2002,21 @@ i.
 
 condizioni e obblighi disposti dall’autorità;
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
 k.
 
 nome e domicilio del proprietario o del detentore;
 
-l.
+Nuovo testo giusta lo Scambio di note dei 23 lug./24 set. 2010, in vigore dal
+1° mar. 2012 (RU 2012 837).
 
-autorità che l’ha rilasciata, luogo e data dell’emissione.
+31
 
 0.747.225.1
+l.
+
+Navigazione
+
+autorità che l’ha rilasciata, luogo e data dell’emissione.
 
 2 Il documento-contrassegno deve contenere almeno le indicazioni di cui al punto 1
 
@@ -1899,6 +2035,7 @@ senso precisato nel punto 2 del precedente articolo 10.
 essere dotati di recipienti per raccogliere le materie fecali, le acque usate ed i rifiuti
 o disporre di adeguati sistemi di trattamento delle acque, tenuto conto delle disposizioni vigenti nei due Stati.
 3 Per il recupero dell’olio e del carburante deve essere istallato sotto i motori fissi un
+
 raccoglitore appropriato (ghiotta). Quest’ultimo non è necessario se sulle parti anteriore o posteriore del motore sono installati paratie o madieri per impedire lo scolo
 di olio o di carburante in altre parti del natante.
 4 Gli impianti per raccogliere le materie di cui ai punti 2 e 3 devono essere concepiti
@@ -1915,18 +2052,18 @@ non inferiore a 55°C, purché ubicati in posizione tale da garantire la massima
 motore deve potersi disperdere in acqua. L’olio dev’essere biodegradabile.
 7 I natanti che per costruzione o per uso sono destinati prevalentemente a scopi di
 
-abitazione e simili (p. es., casette o abitazioni galleggianti, ristoranti, ecc.), ove ammessi dalle vigenti normative nazionali, devono essere permanentemente collegati
-alle strutture idro-sanitarie a terra in modo da trasferire i rifiuti ai pubblici servizi di
-raccolta e smaltimento.
+abitazione e simili (p. es., casette o abitazioni galleggianti, ristoranti, ecc.), ove
+ammessi dalle vigenti normative nazionali, devono essere permanentemente collegati alle strutture idro-sanitarie a terra in modo da trasferire i rifiuti ai pubblici servizi
+di raccolta e smaltimento.
 8 Il rumore di un natante, misurato secondo le norme di cui all’allegato 5, non deve
 superare 72 dB (A). Provvedimenti adeguati devono essere adottati per ridurre il
 rumore eccessivo a bordo.
 
-31
+32
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
-
-Navigazione
 
 Capitolo 5: Impianti per la navigazione
 Art. 75
@@ -1937,9 +2074,10 @@ Generalità
 
 impianti destinati alla navigazione devono essere costruiti, equipaggiati e
 mantenuti tenendo conto della sicurezza della navigazione e delle norme del presente regolamento.
-2 Le boe di ormeggio devono avere caratteristiche tali da non essere confuse con
-quelle che segnalano la via navigabile.
 
+2 Le boe di ormeggio devono avere caratteristiche tali da non essere confuse con
+
+quelle che segnalano la via navigabile.
 Art. 76
 
 Distanze
@@ -1958,9 +2096,10 @@ Deroghe
 sono esonerati dall’osservanza delle disposizioni degli articoli 37 e 38 (segnalazione
 della via navigabile), 54 (navigazione in prossimità della riva) e 60 (stazionamento),
 nella misura in cui ciò sia assolutamente richiesto dall’espletamento dei loro compiti.
-2 Quando svolgono servizi di sorveglianza i battelli della polizia e dell’amministrazione delle dogane sono inoltre esonerati dall’osservanza delle disposizioni concernenti i fanali di bordo, nella misura in cui non ne risulti pregiudicata la sicurezza
-della navigazione.
+2 Quando svolgono servizi di sorveglianza i battelli della polizia e dell’ammini-
 
+strazione delle dogane sono inoltre esonerati dall’osservanza delle disposizioni concernenti i fanali di bordo, nella misura in cui non ne risulti pregiudicata la sicurezza
+della navigazione.
 Art. 78
 
 Disposizioni transitorie
@@ -1972,35 +2111,40 @@ del presente regolamento. Fino al momento della loro sostituzione, i segnali esi
 conservano il loro significato; questi saranno sostituiti immediatamente, qualora in
 base al presente regolamento dovessero assumere un altro significato.
 2 Entro cinque anni dall’entrata in vigore del regolamento, tutti i natanti dovranno
-uniformarsi alle disposizioni contenute all’articolo 74.
 
+uniformarsi alle disposizioni contenute all’articolo 74.
 Art. 79
 
 Disposizioni finali
 
-Il presente regolamento abroga il Regolamento internazionale del 22 ottobre 19233.
-3
-
-32
+Il presente regolamento abroga il Regolamento internazionale del 22 ottobre 19239.
+9
 
 [CS 13 349]
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
+33
 
 0.747.225.1
 
+Navigazione
+
 Allegato 1
-(art. 20-34, 52 e 59)
+(art. 20–34, 52 e 59)
 
 Segnali visivi dei natanti
 Generalità
-1. I simboli e i disegni riprodotti qui di seguito hanno unicamente carattere indicativo. Occorre pertanto riferirsi al testo del regolamento, il quale fa esclusivamente
-fede.
-2. Quando il fondo del disegno è nero significa la notte.
-3. I simboli utilizzati hanno il seguente significato:
-a.
+1.
 
-Fanali:
+I simboli e i disegni riprodotti qui di seguito hanno unicamente carattere indicativo. Occorre pertanto riferirsi al testo del regolamento, il quale fa esclusivamente fede.
+
+2.
+
+Quando il fondo del disegno è nero significa la notte.
+
+3.
+
+I simboli utilizzati hanno il seguente significato:
+a. Fanali:
 
 luce fissa visibile
 su l’intero orizzonte
@@ -2009,27 +2153,26 @@ luce fissa visibile
 soltanto su un arco
 d’orizzonte limitato
 
-luce fissa visibile
-soltanto su un arco
-d’orizzonte limitato,
-nascosta a chi osserva
-il disegno
-
 luce intermittente
-
 b.
 
 Pannelli o bandiere e palloni
 
 pannello o bandiera
 
+34
+
 pallone
 
-33
+luce fissa visibile
+soltanto su un arco
+d’orizzonte limitato,
+nascosta a chi
+osserva il disegno
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
-
-Navigazione
 
 Battelli a motore
 Articolo 26 capoverso 1
@@ -2046,16 +2189,9 @@ fanale di poppa:
 luce ridotta di colore bianco
 
 2
-
 Articolo 26 capoverso 2
 
 3
-
-oppure
-
-4
-
-34
 
 – imbarcazioni a propulsione meccanica
 inferiori a 15 m di lunghezza
@@ -2067,30 +2203,36 @@ luce ridotta di colore rosso
 fanali di poppa:
 luce ridotta di colore bianco
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
+oppure
+
+4
+
+35
 
 0.747.225.1
+
+Navigazione
 
 oppure
 fanali laterali:
 luce ridotta di colore verde
 luce ridotta di colore rosso
-fanale a luce ridotta oppure media
-di colore bianco
+fanale a luce ridotta oppure media di
+colore bianco
 
 5
 oppure
-quando la potenza di propulsione è inferiore
-a 6 kW
+quando la potenza di propulsione è
+inferiore a 6 kW
 fanale a luce ridotta di colore bianco
 
 6
-
 Battelli senza propulsione meccanica
 Articolo 27 capoverso 1
-– natanti che navigano isolati e tutti i natanti
-rimorchiati:
-fanale a luce ridotta di colore bianco
+
+– natanti che navigano isolati e tutti i
+natanti rimorchiati:
+anale a luce ridotta di colore bianco
 
 7
 – battelli a vela
@@ -2098,11 +2240,11 @@ fanale a luce ridotta di colore bianco
 
 8
 
-35
+36
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
-
-Navigazione
 
 oppure
 
@@ -2119,25 +2261,21 @@ luce ridotta di colore rosso
 fanale di poppa:
 luce ridotta di colore bianco
 fanali sulla sommità dell’albero:
-fanale superiore a luce ridotta
-di colore rosso
-fanale inferiore a luce ridotta
-di colore verde
+fanale superiore a luce ridotta di colore
+rosso
+fanale inferiore a luce ridotta di colore
+verde
 
 oppure
-
 fanale sulla sommità dell’albero:
-fanale combinato (lanterna tricolore
-verde, rossa e bianca)
+fanale combinato (lanterna tricolore verde,
+rossa e bianca)
 
 11
-
 Battelli in servizio regolare di linea
 Articolo 28 lettera a
 
 12
-
-36
 
 fanale di via:
 luce chiara di colore bianco
@@ -2146,44 +2284,9 @@ luce media di colore verde
 luce media di colore rosso
 fanale di poppa:
 luce ridotta di colore bianco
-e inoltre:
-un fanale a luce media di colore verde,
-disposto per quanto possibile 1 m più
-alto del fanale di via
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
-
-lettera b
-pallone verde
-
-13
-
-Battelli in stazionamento
-Articolo 29 capoverso 1
-fanale di stazionamento:
-luce ridotta di colore bianco
-
-14
-
-capoverso 2
-– impianti galleggianti
-quando la sicurezza della navigazione
-lo esige:
-illuminazione che consenta
-di distinguere i contorni
-
-15
-
-Protezione contro il moto ondoso
-e di risucchio
-Articolo 30 lettera a
-oltre ai fanali prescritti:
-fanale a luce ridotta di colore rosso
-disposto al di sopra del fanale a luce
-ridotta di colore bianco
-16
+e inoltre:un fanale a luce media di colore
+verde, disposto per quanto possibile 1 m
+più alto del fanale di via
 
 37
 
@@ -2192,18 +2295,50 @@ ridotta di colore bianco
 Navigazione
 
 lettera b
+pallone verde
+
+13
+Battelli in stazionamento
+Articolo 29 capoverso 1
+fanale di stazionamento:
+luce ridotta di colore bianco
+
+14
+capoverso 2
+– impianti galleggianti
+quando la sicurezza della navigazione
+lo esige:
+illuminazione che consenta
+di distinguere i contorni
+
+15
+Protezione contro il moto ondoso
+e di risucchio
+Articolo 30 lettera a
+oltre ai fanali prescritti:
+fanale a luce ridotta di colore rosso
+disposto al di sopra del fanale a luce
+ridotta di colore bianco
+
+16
+
+38
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+0.747.225.1
+
+lettera b
 bandiera, di cui la metà superiore
 è di color rosso e la metà inferiore
 di color bianco
 
 17
-
 oppure
 due bandiere, quella superiore rossa
 e quella inferiore bianca
 
 18
-
 Segnalazione di natanti ormeggiati
 all’ancora
 Articolo 31 capoverso 1 lettera a
@@ -2212,40 +2347,10 @@ disposto al di sopra del fanale a luce
 bianca secondo l’articolo 29 capoverso 1
 
 19
-
 lettera b
 due bandiere bianche sovrapposte
 
 20
-
-38
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
-
-capoverso 2
-quando la sicurezza della navigazione
-lo richieda:
-uno o più fanali a luce bianca
-che segnalino ciascun ancoraggio
-
-21
-
-una o più boe gialle che segnalino
-ciascun ancoraggio
-
-22
-
-Battelli della polizia e dei servizi
-ausiliari
-Articolo 32 capoverso 1
-– battelli della polizia e – previa autorizzazione competente – battelli dei pompieri,
-dei servizi per la lotta contro l’inquinamento e dei servizi di salvataggio
-
-23
-
-24
 
 39
 
@@ -2254,26 +2359,55 @@ dei servizi per la lotta contro l’inquinamento e dei servizi di salvataggio
 Navigazione
 
 capoverso 2
-– battelli della polizia, dei servizi di sorveglianza di frontiera o di vigilanza
+quando la sicurezza della navigazione
+lo richieda:
+uno o più fanali a luce bianca
+che segnalino ciascun ancoraggio
+
+21
+una o più boe gialle che segnalino
+ciascun ancoraggio
+
+22
+Battelli della polizia e dei servizi
+ausiliari
+Articolo 32 capoverso 1
+– battelli della polizia e –
+previa autorizzazione competente –
+battelli dei pompieri, dei servizi per la
+lotta contro l’inquinamento e dei servizi di
+salvataggio
+
+23
+
+24
+
+40
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+0.747.225.1
+
+capoverso 2
+– battelli della polizia, dei servizi di
+sorveglianza di frontiera o di vigilanza
 sulla pesca
 se intendono entrare in comunicazione
 con un altro natante:
 bandiera lettera «K» del codice internazionale dei segnali (metà lato asta di
 colore giallo, l’altra metà di colore blu)
-25
 
+25
 Imbarcazioni per la pesca
 Articolo 33 capoverso 1 lettera a
 – imbarcazioni per la pesca professionale:
 fanale a luce ridotta di colore giallo
 
 26
-
 lettera b
 pallone giallo
 
 27
-
 capoverso 2
 – imbarcazioni per la pesca sportiva
 di giorno con attrezzi a traino:
@@ -2281,57 +2415,53 @@ pallone bianco
 
 28
 
-40
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
-
-Segnalazione di attività subacquea
-Articolo 34 capoverso 1
-– durante le immersioni che si svolgono
-da riva:
-pannello lettera «A» del codice internazionale dei segnali (bandiera a due punte,
-con la metà lato asta di colore bianco
-e l’altra metà di colore blu)
-29
-
-capoverso 2
-– durante le immersioni che si svolgono
-al largo:
-pannello lettera «A» del codice internazionale dei segnali (bandiera a due punte,
-con la metà lato asta di colore bianco
-e l’altra metà di colore blu)
-
-30
-
-Natanti impossibilitati a manovrare
-Articolo 52
-agitare un fanale a luce rossa
-
-31
-
-agitare una bandiera rossa
-
-32
-
 41
 
 0.747.225.1
 
 Navigazione
 
+Segnalazione di attività subacquea
+Articolo 34 capoverso 1
+– durante le immersioni che si svolgono
+da riva:
+pannello lettera «A» del codice internazionale dei segnali (bandiera a due
+punte, con la metà lato asta di colore
+bianco e l’altra metà di colore blu)
+
+29
+capoverso 2
+– durante le immersioni che si svolgono
+al largo:
+pannello lettera «A» del codice internazionale dei segnali (bandiera a due
+punte, con la metà lato asta di colore
+bianco e l’altra metà di colore blu)
+
+30
+Natanti impossibilitati a manovrare
+Articolo 52
+agitare un fanale a luce rossa
+
+31
+agitare una bandiera rossa
+
+32
+
+42
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+0.747.225.1
+
 Natanti in difficoltà
 Articolo 59 lettera a
 agitare circolarmente un fanale
 
 33
-
 agitare circolarmente una bandiera rossa,
 un fanale o qualsiasi altro oggetto adatto
 
 34
-
 lettera f
 eseguire dei movimenti dall’alto verso
 il basso delle braccia allargate
@@ -2339,11 +2469,11 @@ lateralmente
 
 35
 
-42
+43
 
 0.747.225.1
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
+Navigazione
 
 Allegato 2
 (art. 35, 36, 52, 53, 57 e 59)
@@ -2374,37 +2504,34 @@ quattro suoni brevi
 
 «Sono impossibilitato a manovrare»
 
+serie di suoni molto brevi
+
+«Pericolo di collisione»
+
 –
 ------..........
-
-serie di suoni molto brevi
 
 Articolo
 
 52
 
-«Pericolo di collisione»
-
 B. Segnali d’incrocio
 Segnale
 
---
+Significato
 
 due suoni brevi
 
-Significato
+«L’incrocio deve avvenire dritta su dritta»
+
+--
 
 Articolo
-
-«L’incrocio deve avvenire dritta su dritta»
 
 C. Segnali per l’entrata e l’uscita dai porti
 Segnale
 
 Significato
-
-–
-–––
 
 un suono prolungato
 
@@ -2416,15 +2543,18 @@ tre suoni prolungati
 in servizio regolare in linea e dei natanti
 in difficoltà»
 
+–
+–––
+
+44
+
 Articolo
 
 53 cpv. 1
 
-43
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
-
-Navigazione
 
 D. Segnali in caso di scarsa visibilità
 Segnale
@@ -2432,9 +2562,6 @@ Segnale
 Significato
 
 Articolo
-
-–
-––
 
 un suono prolungato
 al minuto
@@ -2452,6 +2579,9 @@ di linea»
 
 57
 
+–
+––
+
 E. Segnale nei casi di difficoltà
 Segnale
 
@@ -2465,8 +2595,6 @@ serie di suoni prolungati o
 
 rintocchi continui
 di campana
-
-44
 
 59 lett. c
 
@@ -2485,12 +2613,14 @@ Articolo
 
 59 lett. d
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
+45
 
 0.747.225.1
 
+Navigazione
+
 Allegato 3
-(art. 37-39)
+(art. 37–39)
 
 Segnaletica della via navigabile
 Generalità
@@ -2499,174 +2629,90 @@ presente allegato.
 2. I pannelli e le bandiere devono essere dimensionati in modo che la lunghezza del
 lato più piccolo sia almeno di 60 cm. Quando la parte posteriore d’un pannello non
 mostra un segnale, essa dev’essere dipinta di colore bianco.
-3. I segnali costituiti da corpi galleggianti sferici e cilindrici devono avere un diametro di almeno 40 cm, quelli di forma conica un diametro alla base di almeno 60
-cm.
-4. I segnali cilindrici fissi o posati su un corpo galleggiante devono avere un diametro di almeno 30 cm, quelli a forma di cono un diametro alla base di almeno 45 cm.
+3. I segnali costituiti da corpi galleggianti sferici e cilindrici devono avere un diametro di almeno 40 cm, quelli di forma conica un diametro alla base di almeno
+60 cm.
+4. I segnali cilindrici fissi o posati su un corpo galleggiante devono avere un diametro di almeno 30 cm, quelli a forma di cono un diametro alla base di almeno
+45 cm.
 5. I segnali della via navigabile possono essere illuminati.
 
-45
+46
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
 
-Navigazione
-
 A. Segnali di divieto
-Colori
+A.1
 
-A.1 Divieto di passaggio
-
-rosso
-
+Divieto di passaggio
 – segnale di divieto generale
-
-bianco
-rosso
-
-di colore rosso
 
 oppure
 – due fanali sovrapposti
 
-fondo bianco
-cornice e diagonale
-rosse
-simbolo nero
+A.2
 
-A.2 Divieto per i natanti
-motorizzati
+Divieto per i natanti motorizzati
 
-fondo bianco
-cornice e diagonale
-rosse
-simbolo nero
+A.3
 
-A.3 Divieto per lo sci nautico
+Divieto per lo sci nautico
 
-fondo bianco
-cornice e diagonale
-rosse
-simbolo nero
+A.4
 
-A.4 Divieto per i battelli
-a vela
-
-46
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
-
-Colori
-fondo bianco
-cornice e diagonale
-rosse
-frecce nere
-
-A.5 Divieto di sorpasso
-
-fondo bianco
-cornice e diagonale
-rosse
-P nero
-
-A.6 Divieto di stazionamento
-
-fondo bianco
-cornice e diagonale
-rosse
-simbolo nero
-
-A.7 Divieto di ormeggio
-
-fondo bianco
-cornice e diagonale
-rosse
-simbolo nero
-
-A.8 Divieto di ancoraggio
-
-fondo bianco
-cornice e diagonale
-rosse
-simbolo nero
-
-A.9 Divieto di produrre moto
-ondoso o risucchi
+Divieto per i battelli a vela
 
 47
 
 0.747.225.1
 
-Navigazione
-
-Colori
-fondo bianco
-cornice e diagonale
-rosse
-simbolo nero
-
-A.10
-
-Divieto per le tavole
-a vela
-(«Windsurfing»)
-
-triangoli esterni
-rossi
-triangoli interni
-bianchi
-
-A.11
-
-Divieto di navigare
-fuori dei limiti indicati
-
-B. Segnali d’obbligo
-fondo bianco
-cornice rossa
-freccia nera
-
-B.1 Obbligo di prendere
-la direzione indicata
-dalla freccia
-
-fondo bianco
-cornice rossa
-cifra nera
-
-B.2 Obbligo di non superare
-la velocità indicata
-in chilometri orari (km/h)
-
 48
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
+Navigazione
 
-Colori
-fondo bianco
-cornice rossa
-simbolo nero
+A.5
+
+Divieto di sorpasso
+
+A.6
+
+Divieto di stazionamento
+
+A.7
+
+Divieto di ormeggio
+
+A.8
+
+Divieto di ancoraggio
+
+A.9
+
+Divieto di produrre moto ondoso o risucchi
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
 
-B.3 Obbligo di osservare
-una prudenza particolare
+A.10
 
-C. Segnali di limitazione
-fondo bianco
-cornice rossa
-triangolo nero
+Divieto per le tavole a vela («Windsurfing»)
 
-C.1 Altezza del passaggio
-limitata (al di sopra
-del pelo d’acqua)
+A.11
 
-fondo bianco
-cornice rossa
-triangoli neri
+Divieto di navigare fuori dei limiti indicati
 
-C.2 Larghezza limitata
-del passaggio
+B.1
+
+Obbligo di prendere la direzione indicata
+dalla freccia
+
+B.2
+
+Obbligo di non superare la velocità indicata
+in chilometri orari (km/h)
+
+B. Segnali d’obbligo
 
 49
 
@@ -2674,154 +2720,118 @@ del passaggio
 
 Navigazione
 
+B.3
+
+Obbligo di osservare una prudenza particolare
+
+C.1
+
+Altezza del passaggio limitata
+(al di sopra del pelo d’acqua)
+
+C.2
+
+Larghezza limitata del passaggio
+
+C. Segnali di limitazione
+
 D. Segnali di raccomandazione
-Colori
-gialli
+D.1
 
-D.1 Passaggio raccomandato
-sotto i ponti
-a. per la navigazione
-dei due sensi
-b. per la navigazione
-solo nel senso
-dal quale il segnale
-è visibile
-
-triangoli esterni
-bianchi
-triangoli interni
-verdi
-
-D.2 Raccomandazione
-di tenersi entro lo spazio
-indicato con il colore
-«verde»
+Passaggio raccomandato sotto i ponti
+a. per la navigazione dei due sensi
+b. per la navigazione solo nel senso dal quale il
+segnale è visibile
 
 50
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
 
+D.2
+
+Raccomandazione di tenersi entro lo spazio
+indicato con il colore «verde»
+
+E.1
+
+Autorizzazione di passaggio
+
+E.2
+
+Autorizzazione di stazionamento
+
+E.3
+
+Autorizzazione di ancoraggio
+
+E.4
+
+Autorizzazione di ormeggio
+
 E. Segnali d’indicazione
-Colori
-verde bianco verde
-
-E.1 Autorizzazione
-di passaggio
-
-fondo blu
-lettera bianca
-
-E.2 Autorizzazione
-di stazionamento
-
-fondo blu
-simbolo bianco
-
-E.3 Autorizzazione
-di ancoraggio
-
-fondo blu
-simbolo bianco
-
-E.4 Autorizzazione
-di ormeggio
-
-fondo blu
-simbolo bianco
-
-E.5 Autorizzazione di praticare lo sci nautico
 
 51
 
 0.747.225.1
 
+52
+
 Navigazione
 
-Colori
-fondo blu
-simbolo bianco
+E.5
 
-E.6 Autorizzazione per mettere in acqua i natanti
+Autorizzazione di praticare lo sci nautico
+
+E.6
+
+Autorizzazione per mettere in acqua i natanti
 e per toglierli
 
-fondo blu
-diagonale bianca
+E.7
 
-E.7 Fine di un divieto
-o di un obbligo
+Fine di un divieto o di un obbligo
 
-fondo blu
-simbolo bianco
+E.8
 
-E.8 Linea ad alta tensione
+Linea ad alta tensione
 
-fondo blu
-simbolo bianco
+E.9
 
-E.9 Autorizzazione
-per le tavole a vela
+Autorizzazione per le tavole a vela
 («Windsurfing»)
 
-52
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-F. Targhette ed iscrizioni
-complementari
-Colori
-fondo bianco
-cornice rossa
-cifre nere
-
-I segnali della via navigabile
-da A.1 fino a E.9 possono essere completati con:
+F. Targhette ed iscrizioni complementari
+I segnali della via navigabile da A.1 fino a E.9 possono essere completati con:
 1.
 
-delle targhette indicanti
-la distanza a partire dalla
-quale va osservata la prescrizione o la particolarità
-indicata dal segnale della
-via navigabile. Le targhette sono disposte sopra il segnale della via
-navigabile
+delle targhette indicanti la distanza a partire dalla quale va osservata la prescrizione o la particolarità indicata dal segnale della via navigabile. Le targhette sono disposte sopra il segnale della via navigabile
 Esempio:
-A 1000 m obbligo di non
-superare 12 km/h
-
-fondo blu
-lettera e freccia
-bianche
+A 1000 m obbligo di non superare 12 km/h
 
 2.
 
-frecce indicanti la direzione del settore al quale
-s’applica il segnale della
-via navigabile
+frecce indicanti la direzione del settore al quale s’applica il segnale della via
+navigabile
 Esempio:
 Autorizzazione di stazionamento
 
-fondo bianco
-cornice e diagonale
-rosse
-simbolo nero
-
 3.
+
+delle targhette recanti spiegazioni o indicazioni complementari. Le targhette
+sono disposte sotto il segnale principale della via navigabile
+Esempio:
+Imbarcatoi riservati ai battelli in servizio regolare di
+linea
 
 Ad eccezione
 dei battelli in
 servizio regolare di linea
-
-delle targhette recanti
-spiegazioni o indicazioni
-complementari. Le targhette sono disposte sotto
-il segnale principale della
-via navigabile
-Esempio:
-Imbarcatoi riservati ai
-battelli in servizio regolare di linea
 
 53
 
@@ -2829,99 +2839,72 @@ battelli in servizio regolare di linea
 
 Navigazione
 
-G. Segnalazione del basso fondale
-e di altri ostacoli
-Colori
-triangolo rosso
+G. Segnalazione del basso fondale e di altri ostacoli
+G.1
 
-G.1 Ostacoli isolati
+Ostacoli isolati
+cono con il vertice verso il basso
+verniciato in rosso o non verniciato
 
-cilindri rossi
+G.2
 
-G.2 Segnalazione
-dell’idrovia
-
-cono con il vertice
-verso il basso verniciato in rosso o non
-verniciato
-
-cilindri verniciati in
-rosso o non verniciati
-
-coni verdi
-
-coni con il vertice
-verso l’alto verniciati
-in verde o non verniciati
-
-cilindri rossi
-coni verdi
+Segnalazione dell’idrovia
+cilindri verniciati in rosso o non
+verniciati
+coni con il vertice verso l’alto
+verniciati in verde o non verniciati
 
 Esempio:
-
-54
-
-Segnalazione di
-un basso fondale in
+Segnalazione di un basso fondale in
 prossimità della riva:
 – lato al largo: cilindri
 – lato terra: coni
 
+Esempio:
+Segnalazione di un’idrovia in zona
+di bassi fondali:
+– lato destro visto dal largo: coni verdi
+– lato sinistro visto dal largo:
+cilindri rossi
+
+54
+
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+G.3
+
 0.747.225.1
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
+Ostacoli estesi
 
-cilindri rossi
-coni verdi
-
-Colori
-tutti i coni
-di colore nero
+nel quadrante nord:
+due coni sovrapposti, i due vertici
+sono rivolti verso l’alto
+nel quadrante est:
+due coni sovrapposti, il cono
+inferiore con il vertice rivolto verso
+l’alto, il cono superiore con il
+vertice rivolto verso il basso
+nel quadrante sud:
+due coni sovrapposti, i due vertici
+rivolti verso il basso
+nel quadrante ovest:
+due coni sovrapposti, il cono
+inferiore con il vertice rivolto verso
+l’alto, il cono superiore con il
+vertice rivolto verso il basso
 
 Esempio:
-Segnalazione di
-un’idrovia in zona
-di bassi fondali:
-– lato destro visto
-dal largo:
-coni verdi
-– lato sinistro visto
-dal largo:
-cilindri rossi
-G.3 Ostacoli estesi
-nel quadrante nord:
-due coni sovrapposti, i due vertici sono
-rivolti verso l’alto
-nel quadrante est:
-due coni sovrapposti, il cono inferiore
-con il vertice rivolto
-verso l’alto, il cono
-superiore con il vertice rivolto verso il
-basso
-nel quadrante sud:
-due coni sovrapposti, i due vertici rivolti verso il basso
-nel quadrante ovest:
-due coni sovrapposti, il cono inferiore
-con il vertice rivolto
-verso l’alto, il cono
-superiore con il vertice rivolto verso il
-basso
+basso fondale esteso
+I segnali indicano che delle acque
+profonde si trovano nel quadrante
+nord ed in quello ovest.
 
 55
 
 0.747.225.1
 
 Navigazione
-
-coni neri
-
-Esempio:
-basso fondale esteso
-I segnali indicano
-che delle acque
-profonde si trovano
-nel quadrante nord
-ed in quello ovest.
 
 Legenda dei colori
 
@@ -2941,34 +2924,55 @@ Legenda dei colori
 
 56
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
 0.747.225.1
 
-Allegato 4
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
+
+Allegato 410
 (art. 72)
 
+Permesso di condurre internazionale
 Documenti internazionali
-Certificati e carte internazionali di capacità rilasciate da Paesi terzi (esclusi l’Italia e
-la Svizzera in quanto Parti contraenti)
-a.
+I certificati ai sensi dei modelli 1 e 2 del presente allegato misurano 105 × 75 mm.
+Essi sono redatti conformemente alla norma ISO/CEI 7810. Il codice del Paese deve
+corrispondere al codice ISO ALPHA 2.
+Modello 1, pagine 1 e 4
+Condizioni:
 
-I rispettivi certificati (modello 1) sono rilasciati da un’autorità oppure dalle
-organizzazioni che quest’ultima ha abilitato a tale effetto. In taluni Stati,
-l’autorità non si occupa della navigazione da diporto. In questo caso, una
-carta internazionale di capacità (modello 2) viene rilasciata al posto del certificato di capacità, da parte di organizzazioni qualificate.
+Stato
+Stemma dello Stato
+INTERNATIONAL CERTIFICATE
+FOR OPERATORS
+OF PLEASURE CRAFT
+in conformity with resolution No. 40
+of the Working Party on Inland Water Transport
+United Nations Economic Commission
+for Europe
 
-b.
+CERTIFICATO INTERNAZIONALE
+PER CONDUTTORI
+DI IMBARCAZIONI DA DIPORTO
+conformemente alla risoluzione n. 40
+del Gruppo di lavoro per il trasporto
+su vie navigabili della Commissione economica
+per l’Europa delle Nazioni Unite
 
-I documenti sono redatti nelle lingue ufficiali degli Stati. Se né il francese né
-l’inglese sono lingue ufficiali, una di queste lingue deve essere utilizzata in
-ogni caso, oltre alla lingua ufficiale, almeno nel titolo. I documenti indicano,
-nell’angolo superiore destro della prima pagina, la lettera o il gruppo di lettere di distinzione del Paese d’emissione.
+Modello 1, pagine 2 e 3
+Certificato n.
+Valido per
+Vie navigabili*)
 
-c.
+Firma del titolare:
+10
 
-Per essere valevoli, i documenti devono essere compilati in modo completo.
-Non sono ammesse caselle interamente o parzialmente vuote.
+Acque costiere*)
+
+Imbarcazione da diporto
+a motore/a vela che non supera
+i seguenti limiti
+
+Nuovo testo giusta lo Scambio di note dei 23 lug./24 set. 2010, in vigore dal 1° mar. 2012
+(RU 2012 837).
 
 57
 
@@ -2976,246 +2980,109 @@ Non sono ammesse caselle interamente o parzialmente vuote.
 
 Navigazione
 
-Certificato di idoneità rilasciato all’estero
+(Valido solo se firmato dal titolare del certificato)
 
-Modello 1
+Lunghezza,
+peso del natante a pieno
+carico, potenza*)
 
-(paese)
+Nome:
+Luogo e data di nascita:
+Nazionalità:
+Indirizzo:
 
-Certificato internazionale di capacità
-per i conducenti di imbarcazioni da diporto
-Certificat international relatif à la capacité
-des conducteurs de bâtiments de plaisance
-International certificate for pleasure craft
-operators
+Data del rilascio
+Valido fino al
+
+Lunghezza,
+peso del natante a pieno
+carico, potenza*)
 
 Rilasciato da:
+Autorizzato da:
+*) cancellare ciò che non fa al caso
+
+Modello 2, recto
+CERTIFICATO INTERNAZIONALE PER CONDUTTORI
+DI IMBARCAZIONI DA DIPORTO
+
+Stato
+
+Stemma dello Stato
+
+1.
+2.
+3.
+4.
+7.
+
+8.
+9.
+10. I
+11.
+12.
+13.
+14.
+15.
 
 58
 
-0.747.225.1
+6.
+C
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-2
-Il titolare del presente certificato possiede un permesso nazionale per
-conducente di imbarcazioni da diporto per i tipi di navigazione seguenti:
-
-Categoria
-
-Rubrica
-
-Zona
-
-M fino a
-
-S fino a
-
-Categoria
 M
+
 S
 
-Imbarcazioni a motore
-Imbarcazioni a vela
+5.
 
-Zona
-1
-2
-3
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
-Corsi d’acqua interni
-Acque littorali
-Acque marittime illimitate
+0.747.225.1
+
+Modello 2, verso
+INTERNATIONAL CERTIFICATE FOR OPERATORS OF PLEASURE CRAFT
+(Resolution No. 40 of the UN/ECE Working Party on Inland Water Transport)
+
+CERTIFICATO INTERNAZIONALE PER CONDUTTORI DI IMBARCAZIONI
+DA DIPORTO
+(Risoluzione n. 40 del Gruppo di lavoro CEE/ONU per il trasporto su vie navigabili)
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10
+11.
+12.
+13.
+14.
+15
+
+Nome del titolare
+Altri nomi del titolare
+Luogo e data di nascita
+Data del rilascio
+Numero del certificato
+Fotografia del titolare
+Firma del titolare
+Indirizzo del titolare
+Nazionalità del titolare
+Valevole per I (vie navigabili interne), C (acque costiere),
+M (imbarcazioni a motore) e S (imbarcazioni a vela)
+Imbarcazione che non supera i seguenti limiti (lunghezza, peso del natante a pieno
+carico, potenza)
+Valevole fino al
+Rilasciato da
+Autorizzato da
+Obblighi
 
 59
-
-0.747.225.1
-
-Navigazione
-
-3
-In –––––––– (paese) un permesso è richiesto soltanto per condurre imbarcazioni da diporto dei tipi di navigazione seguenti:
-
-Categoria
-
-Rubrica
-
-Zona
-
-M di più di
-
-S di più di
-
-In –––––––– (paese) nessun permesso è richiesto per condurre imbarcazioni da diporto.
-
-Rubrica
-a
-b
-c
-d
-e
-f
-g
-h
-
-60
-
-Illimitata
-Dislocamento (t)
-Stazza (t)
-Lunghezza (m)
-Larghezza (m)
-Superficie velica (m2)
-Potenza (kW)
-Velocità (km/h)
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
-
-4
-Cognome, nomi –––––––––––––––––––––––––––––––––––––––––––––
-
-Data di nascita ––––––––––––––––––––––––––––––––––––––––––––––
-
-Luogo di nascita –––––––––––––––––––––––––––––––––––––––––––––
-
-Firma del titolare
-
-–––––––––––––––––––––––––––––––––––––––––
-
-N. del certificato –––––––––––––––––––––––––––––––––––––––––––––
-
-Valevole fino a ––––––––––––––––––––––––––––––––––––––––––––––
-
-Luogo e data –––––––––––––––––––––––––––––––––––––––––––––––
-
-Timbro:
-
-61
-
-0.747.225.1
-
-Navigazione
-
-Carta internazionale relativa all’idoneità rilasciata all’estero
-
-Modello 2
-
-(paese)
-
-Carta internazionale relativa alla capacità
-per conducenti di imbarcazioni da diporto
-Carte internationale relative à la capacité
-des conducteurs de bâtiments de plaisance
-International card for pleasure craft
-operators
-
-Rilasciato da:
-
-62
-
-0.747.225.1
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-2
-Il titolare della presente carta possiede un permesso nazionale per pilotare
-imbarcazioni da diporto per i tipi di navigazione seguenti:
-
-Categoria
-
-Rubrica
-
-Zona
-
-M fino a
-
-S fino a
-
-Categoria
-M
-S
-
-Imbarcazioni a motore
-Imbarcazioni a vela
-
-Zona
-1
-2
-3
-
-Corsi d’acqua interni
-Acque littorali
-Acque marittime illimitate
-
-63
-
-0.747.225.1
-
-Navigazione
-
-3
-In –––––––– (paese) un permesso è richiesto soltanto per il pilotaggio
-di imbarcazioni da diporto con le caratteristiche seguenti:
-
-Categoria
-
-Rubrica
-
-Zona
-
-M di più di
-
-S di più di
-
-In –––––––– (paese) nessun permesso è richiesto per pilotare imbarcazioni da diporto.
-
-Rubrica
-a
-b
-c
-d
-e
-f
-g
-h
-
-64
-
-Illimitata
-Dislocamento (t)
-Stazza (t)
-Lunghezza (m)
-Larghezza (m)
-Superficie velica (m2)
-Potenza (kW)
-Velocità (km/h)
-
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
-
-0.747.225.1
-
-4
-Cognome, nomi –––––––––––––––––––––––––––––––––––––––––––––
-
-Data di nascita ––––––––––––––––––––––––––––––––––––––––––––––
-
-Luogo di nascita –––––––––––––––––––––––––––––––––––––––––––––
-
-Firma del titolare
-
-–––––––––––––––––––––––––––––––––––––––––
-
-N. del certificato –––––––––––––––––––––––––––––––––––––––––––––
-
-Valevole fino a ––––––––––––––––––––––––––––––––––––––––––––––
-
-Luogo e data –––––––––––––––––––––––––––––––––––––––––––––––
-
-Timbro:
-
-65
 
 0.747.225.1
 
@@ -3255,14 +3122,14 @@ provocati dal vento devono essere almeno di 10 dB (A) inferiori al livello sonor
 rumore da misurare dal battello in rotta. Un dispositivo di protezione contro il vento
 sarà adattato al microfono. Nessuna misurazione sarà eseguita in presenza di vento
 con velocità superiore a 5 m/sec.
+Durante le misurazioni nessuno deve trovarsi tra il battello da esaminare ed il microfono o immediatamente dietro al microfono.
 
-66
+60
 
-Sul lago Maggiore e sul lago di Lugano - conv. con l’Italia
+Navigazione sul lago Maggiore e sul lago di Lugano. Conv. con l’Italia
 
 0.747.225.1
 
-Durante le misurazioni nessuno deve trovarsi tra il battello da esaminare ed il microfono o immediatamente dietro al microfono.
 5. Percorsi di prova, posizione del microfono
 Il percorso di prova deve essere segnalato mediante boe. Il punto di partenza deve
 trovarsi ad una distanza sufficientemente grande, in modo che sia garantito un funzionamento regolare dell’organo di propulsione nel momento in cui il battello passa
@@ -3279,12 +3146,13 @@ quello valido.
 Qualora il risultato superasse il livello massimo ammissibile sarà eseguita un’altra
 serie di misurazioni, con due passaggi nelle due direzioni. In tal caso è determinante
 il secondo dei risultati più elevati ottenuti.
-Per tener conto dell’imprecisione degli apparecchi, i risultati ottenuti durante le misurazioni devono essere abbassati di 1 dB (A).
+Per tener conto dell’imprecisione degli apparecchi, i risultati ottenuti durante le
+misurazioni devono essere abbassati di 1 dB (A).
 
-67
+61
 
 0.747.225.1
 
-68
+62
 
 Navigazione
