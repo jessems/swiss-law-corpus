@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-02-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120216-fr-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 16 février 2012)
+du 16 mai 2007 (Etat le 1er mars 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -71,19 +71,19 @@ Introduite par le ch. I de l’O du DFE du 8 avril 2009, en vigueur depuis le
 1
 
 916.443.106
-Art. 3
+Art. 37
 
 Agriculture
 
 Conditions d’importation et de transit
 
-1 Les actes de la Communauté européenne relatifs aux conditions d’importation et de
+1 Les actes de l’Union européenne (UE) relatifs aux conditions d’importation et de
 
 transit figurent à l’annexe 1.
-2 En l’absence de réglementations de la Communauté européenne, l’Office vétérinai-
+2 En l’absence de réglementations de l’UE, l’office vétérinaire fédéral fixe les condi-
 
-re fédéral fixe les conditions d’importation et de transit. Il les fixe en accord avec
-l’Office fédéral de la santé publique lorsqu’elles sont applicables aux denrées alimentaires d’origine animale.
+tions d’importation et de transit. Il les fixe en accord avec l’office fédéral de la santé
+publique lorsqu’elles sont applicables aux denrées alimentaires d’origine animale.
 Art. 4
 
 Certificats additionnels
@@ -91,8 +91,8 @@ Certificats additionnels
 1 En vertu de l’annexe 11, appendice 2, de l’accord du 21 juin 1999 entre la Confé-
 
 dération suisse et la Communauté européenne relatif aux échanges de produits
-agricoles (Accord)7, un certificat additionnel est requis pour importer des animaux
-des espèces ci-dessous en provenance des Etats membres de la Communauté européenne:
+agricoles (Accord)8, un certificat additionnel est requis pour importer des animaux
+des espèces ci-desssous en provenance des Etats membres de l’UE: 9
 a.
 
 animaux de l’espèce bovine: un certificat attestant qu’ils sont indemnes
@@ -116,8 +116,8 @@ certificat Traces.
 3 Si les animaux sont importés en provenance de pays tiers, le vétérinaire officiel
 
 doit émettre un certificat additionnel donnant les garanties de police des épizooties
-figurant à l’al. 1. Le texte du certificat additionnel est publié sur Internet8.
-Art. 59
+figurant à l’al. 1. Le texte du certificat additionnel est publié sur Internet10.
+Art. 511
 
 Contrôles du Service vétérinaire de frontière
 
@@ -125,24 +125,31 @@ L’obligation de soumettre au contrôle vétérinaire de frontière les lots im
 Suisse par voie aérienne en provenance de pays tiers est régie par la décision
 2007/275/CE de la Commission du 17 avril 2007 relative aux listes des animaux et
 des produits devant faire l’objet de contrôles aux postes d’inspection frontaliers
-conformément aux directives du Conseil 91/496/CEE et 97/78/CE10.
+conformément aux directives du Conseil 91/496/CEE et 97/78/CE12.
 
 7
 8
 9
 10
+11
+12
 
 2
 
-RS 0.916.026.81
+Nouvelle teneur selon le ch. I de l’O du DFE du 13 fév. 2012, en vigueur depuis le
+1er mars 2012 (RO 2012 807).
+RS 0.916. 026.81
+Nouvelle teneur selon le ch. I de l’O du DFE du 13 fév. 2012, en vigueur depuis le
+1er mars 2012 (RO 2012 807).
 www.bvet.admin.ch/ein_ausfuhr/?lang=fr
-Nouvelle teneur selon le ch. I de l’O du DFE du 31 oct. 2008, en vigueur depuis le
-1er janv. 2009 (RO 2008 5273).
-JO L 116 du 4.5.2007, p. 9.
+Nouvelle teneur selon le ch. I de l’O du DFE du 13 fév. 2012, en vigueur depuis le
+1er mars 2012 (RO 2012 807).
+JO L 116 du 4.5.2007, p. 9; modifiée en dernier lieu par la décision d’exécution
+2012/31/UE, JO L 21 du 24.1.2012, p. 1.
 
 Ordonnance sur les contrôles OITE
 
-Art. 5a11
+Art. 5a13
 
 916.443.106
 
@@ -150,7 +157,7 @@ Importations et transit soumis à des charges spéciales
 
 Les produits animaux visés à l’art. 8, al. 1, let. a OITPA, assortis des charges spéciales fixées à l’art. 8, al. 2 à 4 OITPA, à respecter au moment de l’importation, sont
 mentionnés à l’annexe 3.
-Art. 5b12
+Art. 5b14
 
 Importation dans le trafic voyageurs
 
@@ -164,18 +171,18 @@ Art. 6
 Modification du droit en vigueur
 
 Les ordonnances ci-dessous sont modifiées comme suit:
-…13
-Art. 714
+…15
+Art. 716
 Art. 8
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-11
-12
 13
 14
+15
+16
 
 Introduit par le ch. I de l’O du DFE du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4443).
@@ -191,11 +198,10 @@ Abrogé par le ch. I de l’O du DFE du 31 oct. 2008, avec effet au 1er janv. 20
 
 Agriculture
 
-Annexe 115
+Annexe 117
 (art. 3, al. 1)
 
-Actes de l’Union européenne relatifs aux conditions
-d’importation et de transit
+Actes de l’UE relatifs aux conditions d’importation et de transit
 1. Pays tiers et régions de pays tiers autorisés
 Catégorie
 
@@ -246,7 +252,7 @@ modifiée en dernier lieu par le règlement d’exécution
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 
-15
+17
 
 4
 
@@ -257,8 +263,9 @@ des O de l’OVF du 25 mai 2011 (RO 2011 2337), du 3 août 2011 (RO 2011 3729), 
 août 2011 (RO 2011 3799 3803), du 26 sept. 2011 (RO 2011 4471), du 17 oct. 2011 (RO
 2011 4595), du 19 oct. 2011 (RO 2011 4597), du 25 oct. 2011 (RO 2011 4775), du 8 nov.
 2011 (RO 2011 4955), du 10 nov. 2011 (RO 2011 5041), du 21 nov. 2011 (RO 2011
-5479), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012 (RO 2012 461) et du 14 fév.
-2012, en vigueur depuis le 16 fév. 2012 (RO 2012 803).
+5479), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012 (RO 2012 461), du 14 fév. 2012,
+(RO 2012 803), le ch. II de l’O du DFE du 13 fév. 2012 (RO 2012 807) et le ch. I de l’O
+de l’OVF du 14 fév. 2012, en vigueur depuis le 1er mars 2012 (RO 2012 809).
 
 Ordonnance sur les contrôles OITE
 
@@ -387,36 +394,19 @@ d’embryons de l’espèce porcine, version du JO L 206 du
 10. oiseaux, à l’exclusion
 des volailles
 
-Règlement (CE) no 318/2007 de la Commission du 23 mars
-2007 fixant les conditions de police sanitaire applicables aux
-importations de certains oiseaux dans la Communauté et les
-conditions de quarantaine qui leur sont applicables, JO L 84 du
-24.3.2007, p. 7;
-modifié en dernier lieu par le règlement (UE) no 239/2010 de la
-Commission du 22 mars 2010 modifiant le règlement (CE)
-no 318/2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté
+Règlement (CE) no 318/2007 de la Commission du
+23 mars 2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté
 et les conditions de quarantaine qui leur sont applicables,
-JO L 75 du 23.3.2010, p. 18.
+JO L 84 du 24.3.2007, p. 7;
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 66/2012, JO L 23 du 26.1.2012, p. 1.
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
-modifiée en dernier lieu par la décision 2010/734/UE de la
-Commission du 30 novembre 2010 modifiant les décisions
-2005/692/CE, 2005/734/CE, 2006/415/CE, 2007/25/CE et
-2009/494/CE relatives à l’influenza aviaire, JO L 316 du
-2.12.2010, p. 10.
-
-6
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif de l’UE
+modifiée en dernier lieu par la décision 2010/734/UE,
+JO L 316 du 2.12.2010, p. 10.
 
 11. viandes de lapins
 d’élevage, de léporidés
@@ -430,13 +420,23 @@ de pays tiers, pour l’importation dans la Communauté ou le
 transit par celle-ci de viandes de léporidés sauvages, de certains mammifères terrestres sauvages et de lapins d’élevage,
 ainsi que les exigences applicables à la certification vétérinaire,
 version du JO L 39 du 10.2.2009, p. 12.
+
+6
+
+Ordonnance sur les contrôles OITE
+
+Catégorie
+
+916.443.106
+
+Texte législatif de l’UE
+
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par la décision d’exécution
 2011/690/UE, JO L 270 du 15.10.2011, p. 48.
-
 12. escargots, cuisses de
 grenouilles, gélatine, miel et
 gelée royale destinés à la
@@ -475,6 +475,16 @@ portant application de la directive 97/78/CE du Conseil en ce
 qui concerne certains échantillons et articles exemptés des
 contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1;
+modifié en dernier lieu par le règlement (UE) no 749/2011 de la
+Commission du 29 juillet 2011 modifiant le règlement (UE)
+no 142/2011 portant application du règlement (CE)
+no 1069/2009 du Parlement européen et du Conseil établissant
+des règles sanitaires applicables aux sous-produits animaux et
+produits dérivés non destinés à la consommation humaine et
+portant application de la directive 97/78/CE du Conseil en ce
+qui concerne certains échantillons et articles exemptés des
+contrôles vétérinaires effectués aux frontières en vertu de cette
+directive, JO L 198 du 30.7.2011, p. 3.
 
 7
 
@@ -486,16 +496,6 @@ Agriculture
 
 Texte législatif de l’UE
 
-modifié en dernier lieu par le règlement (UE) no 749/2011 de la
-Commission du 29 juillet 2011 modifiant le règlement (UE)
-no 142/2011 portant application du règlement (CE)
-no 1069/2009 du Parlement européen et du Conseil établissant
-des règles sanitaires applicables aux sous-produits animaux et
-produits dérivés non destinés à la consommation humaine et
-portant application de la directive 97/78/CE du Conseil en ce
-qui concerne certains échantillons et articles exemptés des
-contrôles vétérinaires effectués aux frontières en vertu de cette
-directive, JO L 198 du 30.7.2011, p. 3.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -545,6 +545,18 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
+modifiée en dernier lieu par la décision d’exécution
+2011/690/UE, JO L 270 du 15.10.2011, p. 48.
+
+16. produits de la pêche,
+mollusques bivalves,
+échinodermes, tuniciers,
+gastéropodes marins destinés à l’alimentation humaine
+
+Décision 2006/766/CE de la Commission du 6 novembre 2006
+établissant les listes des pays tiers et territoires en provenance
+desquels l’importation de mollusques bivalves, d’échinodermes, de tuniciers, de gastéropodes marins et de produits de
+la pêche est autorisée, JO L 320 du 18.11.2006, p. 53;
 
 8
 
@@ -556,23 +568,11 @@ Catégorie
 
 Texte législatif de l’UE
 
-modifiée en dernier lieu par la décision d’exécution
-2011/690/UE, JO L 270 du 15.10.2011, p. 48.
-16. produits de la pêche,
-mollusques bivalves,
-échinodermes, tuniciers,
-gastéropodes marins destinés à l’alimentation humaine
-
-Décision 2006/766/CE de la Commission du 6 novembre 2006
-établissant les listes des pays tiers et territoires en provenance
-desquels l’importation de mollusques bivalves, d’échinodermes, de tuniciers, de gastéropodes marins et de produits de
-la pêche est autorisée, JO L 320 du 18.11.2006, p. 53;
 modifiée en dernier lieu par la décision 2011/131/UE de la
 Commission du 25 février 2011 modifiant l’annexe II de la
 décision 2006/766/CE en ce qui concerne l’inclusion des Fidji
 dans la liste des pays tiers et territoires en provenance desquels
 l’importation des produits de la pêche destinés à la consommation humaine est autorisée, JO L 53 du 26.02.2011, p.73.
-
 17. chiens, chats et furets
 
 Décision d’exécution 2011/874/UE de la Commission du
@@ -613,16 +613,6 @@ p. 52.
 2. sperme, ovules et
 embryons d’équidés
 
-9
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif de l’UE
-
 3. gélatine
 
 Décision 2001/556/CE de la Commission du 11 juillet 2001
@@ -630,6 +620,17 @@ Décision 2001/556/CE de la Commission du 11 juillet 2001
 en provenance desquels les Etats membres autorisent les
 importations de gélatine destinée à la consommation humaine,
 JO L 200 du 25.7.2001, p. 23;
+
+9
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif de l’UE
+
 modifiée en dernier lieu par le règlement (CE) no 1792/2006 de
 la Commission du 23 octobre 2006 portant adaptation de certains règlements et décisions adoptés dans les domaines de la
 libre circulation des marchandises, de la libre circulation des
@@ -640,7 +641,6 @@ politique sociale et de l’emploi, de l’environnement, de l’union
 douanière et des relations extérieures, en raison de l’adhésion
 de la Bulgarie et de la Roumanie, JO L 362 du 20.12.2006,
 p. 1.
-
 4. boyaux d’animaux
 
 Décision 1999/120/CE de la Commission du 27 janvier 1999
@@ -1135,26 +1135,19 @@ bourdons, JO L 118 du 12.5.2010, p. 56.
 13. oiseaux, à l’exclusion
 des volailles
 
-Règlement (CE) no 318/2007 de la Commission du 23 mars
-2007 fixant les conditions de police sanitaire applicables aux
-importations de certains oiseaux dans la Communauté et les
-conditions de quarantaine qui leur sont applicables, JO L 84 du
-24.3.2007, p. 7;
-modifié en dernier lieu par le règlement (UE) no 239/2010 de
-la Commission du 22 mars 2010 modifiant le règlement (CE)
-no 318/2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté
+Règlement (CE) no 318/2007 de la Commission du
+23 mars 2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté
 et les conditions de quarantaine qui leur sont applicables,
-JO L 75 du 23.3.2010, p. 18.
+JO L 84 du 24.3.2007, p. 7;
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 66/2012, JO L 23 du 26.1.2012, p. 1.
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
 la Communauté d’oiseaux de compagnie accompagnant leur
 propriétaire, JO L 8 du 13.1.2007, p. 29;
-modifiée en dernier lieu par la décision 2010/734/UE de la
-Commission du 30 novembre 2010 modifiant les décisions
-2005/692/CE, 2005/734/CE, 2006/415/CE, 2007/25/CE et
-2009/494/CE relatives à l’influenza aviaire, JO L 316 du
-2.12.2010, p. 10.
+modifiée en dernier lieu par la décision 2010/734/UE,
+JO L 316 du 2.12.2010, p. 10.
 
 14. chiens, chats et furets
 
@@ -1185,16 +1178,6 @@ celle-ci de viandes de léporidés sauvages, de certains mammifères terrestres 
 exigences applicables à la certification vétérinaire, version du
 JO L 39 du 10.2.2009, p. 12.
 
-17
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif de l’UE
-
 16. produits à base de
 viande; estomacs, vessies et
 boyaux traités destinés à la
@@ -1208,6 +1191,16 @@ d’estomacs, vessies et boyaux traités destinés à la consommation humaine en
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par le règlement d’exécution
 (UE) no 110/2012, JO L 37 du 10.2.2012, p. 50.
+
+17
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif de l’UE
 
 17. préparations de viandes
 
@@ -1265,6 +1258,20 @@ no 914/2011, JO L 237 du 14.9.2011, p. 1.
 Décision 2003/779/CE de la Commission du 31 octobre 2003
 établissant les conditions sanitaires et la certification vétérinaire requises à l’importation de boyaux d’animaux en
 provenance de pays tiers, JO L 285 du 01.11.2003, p. 38;
+modifiée en dernier lieu par la décision 2004/414/CE de la
+Commission du 28 avril 2004 modifiant la décision
+2003/779/CE en ce qui concerne les conditions sanitaires et la
+certification vétérinaire pour les boyaux d’animaux en transit
+ou temporairement entreposés dans la Communauté, version du
+JO L 151 du 30.4.2004, p. 65, rectifiée au JO 208 du
+10.6.2004, p. 56.
+
+21. sous-produits animaux
+
+Règlement (CE) no 1774/2002 du Parlement européen et
+du Conseil du 3 octobre 2002 établissant des règles sanitaires
+applicables aux sous-produits animaux non destinés à la
+consommation humaine, JO L 273 du 10.10.2002, p. 1;
 
 18
 
@@ -1276,19 +1283,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-modifiée en dernier lieu par la décision 2004/414/CE de la
-Commission du 28 avril 2004 modifiant la décision
-2003/779/CE en ce qui concerne les conditions sanitaires et la
-certification vétérinaire pour les boyaux d’animaux en transit
-ou temporairement entreposés dans la Communauté, version du
-JO L 151 du 30.4.2004, p. 65, rectifiée au JO 208 du
-10.6.2004, p. 56.
-21. sous-produits animaux
-
-Règlement (CE) no 1774/2002 du Parlement européen et
-du Conseil du 3 octobre 2002 établissant des règles sanitaires
-applicables aux sous-produits animaux non destinés à la
-consommation humaine, JO L 273 du 10.10.2002, p. 1;
 modifié en dernier lieu par le règlement (UE) no 790/2010 de la
 Commission du 7 septembre 2010 modifiant les annexes VII,
 X et XI du règlement (CE) no 1774/2002 du Parlement européen et du Conseil établissant des règles sanitaires applicables
@@ -1325,17 +1319,6 @@ Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-
-19
-
-916.443.106
-
-Catégorie
-
-Agriculture
-
-Texte législatif de l’UE
-
 modifiée en dernier lieu par la décision 2010/749/UE de la
 Commission du 2 décembre 2010 modifiant la décision
 2007/453/CE en ce qui concerne le statut au regard de l’ESB
@@ -1353,6 +1336,17 @@ exigences de certification applicables à la mise sur le marché et
 à l’importation dans la Communauté d’animaux d’aquaculture
 et de produits issus de ces animaux et établissant une liste des
 espèces vectrices, JO L 337 du 16.12.2008, p. 41;
+
+19
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif de l’UE
+
 modifié en dernier lieu par le règlement (UE) no 350/2011 de
 la Commission du 11 avril 2011 modifiant le règlement (CE)
 no1251/2008 en ce qui concerne les exigences applicables à la
@@ -1364,7 +1358,6 @@ Décision 2008/946/CE de la Commission du 12 décembre
 en ce qui concerne les exigences liées à la mise en quarantaine
 des animaux d’aquaculture, version du JO L 337 du
 16.12.2008, p. 94.
-
 23. produits de la pêche et
 d’aquaculture, mollusques
 bivalves, échinodermes,
@@ -1390,16 +1383,6 @@ Décision 2006/199/CE de la Commission du 22 février 2006
 fixant les conditions particulières d’importation des produits de
 la pêche originaires des États-Unis d’Amérique, version du
 JO L 71 du 10.3.2006, p. 17.
-
-20
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif de l’UE
 
 24. cuisses de grenouilles et
 escargots
@@ -1428,6 +1411,16 @@ relative aux importations dans l’Union de sperme, d’ovules et
 d’embryons d’ovins et de caprins, version du JO L 228 du
 31.8.2010, p. 74.
 
+20
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
+
 26. miel et autres produits de
 l’apiculture
 
@@ -1445,6 +1438,17 @@ Commission du 10 janvier 2011 modifiant le règlement (CE)
 no 2074/2005 en ce qui concerne les méthodes d’analyse
 reconnues des biotoxines marines chez les mollusques bivalves
 vivants, JO L 6 du 11.1.2011, p. 3.
+
+27. denrées alimentaires
+contenant à la fois des
+produits d’origine animale
+transformés et des produits
+d’origine végétale
+
+Règlement (UE) no 28/2012 de la Commission du
+11 janvier 2012 fixant les exigences de certification applicables
+à certains produits composés importés dans l’Union ou transitant par celle-ci, et modifiant la décision 2007/275/CE et le
+règlement (CE) no 1162/2009, JO L 12 du 14.1.2012, p. 1.
 
 4. Pays tiers bénéficiant des certificats vétérinaires officiels simplifiés
 Catégorie
@@ -1464,12 +1468,6 @@ l’importation d’animaux vivants et de produits animaux en
 provenance de Nouvelle-Zélande, JO L 338 du 5.12.2006,
 p. 45.
 
-21
-
-916.443.106
-
-Agriculture
-
 5. Mesures de protection concernant la santé animale et
 la sécurité alimentaire
 Catégorie
@@ -1484,6 +1482,17 @@ produits d’origine animale importés de Chine, JO L 348 du
 21.12.2002, p. 154;
 modifiée en dernier lieu par la décision 2009/799/CE, JO L 285
 du 31.10.2009, p. 42.
+
+21
+
+916.443.106
+
+Catégorie
+
+Agriculture
+
+Texte législatif de l’UE
+
 Règlement d’exécution (UE) no 961/2011 de la Commission
 du 27 septembre 2011 imposant des conditions particulières à
 l’importation de denrées alimentaires et d’aliments pour
@@ -1493,7 +1502,6 @@ abrogeant le règlement (UE) no 297/2011, JO L 252 du
 28.9.2011, p. 10;
 modifié en dernier lieu par le règlement d’exécution (UE)
 no 1371/2011, JO L 341 du 22.12.2011, p. 41.
-
 2. viandes fraîches de
 volaille, de ratites et de
 gibier à plumes d’élevage et
@@ -1542,6 +1550,12 @@ Décision 2007/642/CE de la Commission du 4 octobre 2007
 relative à des mesures d’urgence applicables aux produits de
 la pêche importés d’Albanie et destinés à la consommation
 humaine, version du JO L 260 du 5.10.2007, p. 21.
+Décision 2008/630/CE de la Commission du 24 juillet 2008
+relative à des mesures d’urgence applicables aux crustacés
+importés du Bangladesh et destinés à la consommation
+humaine, JO L 205 du 1.8.2008, p. 49 ;
+modifiée en dernier lieu par la décision d’exécution
+2011/742/UE, JO L 297 du 16.11.2011, p. 68.
 
 22
 
@@ -1553,12 +1567,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-Décision 2008/630/CE de la Commission du 24 juillet 2008
-relative à des mesures d’urgence applicables aux crustacés
-importés du Bangladesh et destinés à la consommation
-humaine, JO L 205 du 1.8.2008, p. 49 ;
-modifiée en dernier lieu par la décision d’exécution
-2011/742/UE, JO L 297 du 16.11.2011, p. 68.
 Décision 2008/866/CE de la Commission du
 12 novembre 2008 concernant des mesures d’urgence suspendant l’importation de certains mollusques bivalves destinés
 à la consommation humaine en provenance du Pérou, JO L 307
@@ -1601,9 +1609,9 @@ JO L 311 du 26.11.2009, p. 3, rectifié au JO L 161 du
 
 Agriculture
 
-Annexe 216
+Annexe 218
 
-16
+18
 
 24
 
@@ -1614,7 +1622,7 @@ Abrogée par le ch. II de l’O du DFE du 31 oct. 2008, avec effet au 1er janv. 
 
 Ordonnance sur les contrôles OITE
 
-Annexe 317
+Annexe 319
 (art. 5a)
 
 Produits animaux dont l’importation est soumise
@@ -1628,7 +1636,7 @@ Source
 familiers destinés à la vente directe ou pour les sous-produits
 animaux devant servir à l’alimentation des animaux à fourrure,
 destinés à être expédiés ou à transiter selon l’annexe XV du
-règlement (UE) no 142/201118
+règlement (UE) no 142/201120
 2. Certificat sanitaire 3(F) pour les sous-produits animaux devant
 servir à la fabrication d’aliments pour animaux familiers et
 destinés à être expédiés ou à transiter selon l’annexe XV du
@@ -1650,9 +1658,9 @@ animaux ou en dehors de la chaîne alimentaire animale et
 destinés à être expédiés ou à transiter selon l’annexe XV du
 règlement (UE) no 142/2011,
 
-17
+19
 
-18
+20
 
 valable à
 partir du
@@ -1703,7 +1711,7 @@ l’annexe XV du règlement (UE) no 142/2011,
 9. Certificat sanitaire 3(D) pour les aliments crus pour animaux
 familiers, en vue de leur vente directe, ou pour les sous-produits
 animaux servant à l’alimentation des animaux d’élevage à
-fourrure, destinés à être expédiés ou à transiter selon le règlement (CE) no 829/200719
+fourrure, destinés à être expédiés ou à transiter selon le règlement (CE) no 829/200721
 10. Certificat sanitaire 3(F) pour les sous-produits animaux destinés
 à la fabrication d’aliments pour animaux familiers et destinés à
 être expédiés ou à transiter selon le règlement (CE) no 829/2007
@@ -1729,7 +1737,7 @@ l’exclusion de la farine d’onglons) non destinés à servir de
 matières premières pour aliments des animaux, d’engrais organiques ou d’amendements et destinés à être expédies ou à
 transiter selon le règlement (CE) no 829/2007
 
-19
+21
 
 26
 
@@ -1773,9 +1781,9 @@ Source
 produits à base d’onglons (à l’exclusion de la farine d’onglons),
 destinés à la production d’engrais organiques ou d’amendements
 et destinés à être expédiés ou à transiter selon le règlement (UE)
-no 595/201020
+no 595/201022
 
-20
+22
 
 valable à
 partir du
@@ -1795,7 +1803,7 @@ version du JO L 173 du 8.7.2010, p. 1
 
 Agriculture
 
-Annexe 421
+Annexe 423
 (art. 5b)
 
 Importation de produits animaux dans le trafic voyageurs
@@ -1888,7 +1896,7 @@ Tous
 
 11.
 
-21
+23
 
 28
 
