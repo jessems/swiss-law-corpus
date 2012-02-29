@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.200"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/72525/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/72526/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14351"
 format: "pdf"
 ---
@@ -287,8 +287,6 @@ Rekursgründe
 
 Rekursfrist
 
-6
-
 7)
 
 Art. 18
@@ -309,6 +307,12 @@ Art. 20
 einer solchen, nach der Kenntnisnahme der angefochtenen Anordnung bei der Rekursinstanz schriftlich einzureichen.
 2 Bei besonderer Dringlichkeit kann die anordnende Behörde die
 Rekursfrist bis auf 48 Stunden abkürzen.
+Art. 21
+
+Inhalt der
+Rekursschrift
+
+6
 
 Schaffhauser Rechtsbuch 1997
 
@@ -316,9 +320,8 @@ Verwaltungsrechtspflege
 
 172.200
 
-Art. 21
-1 Die Rekursschrift muss einen Antrag und seine Begründung ent- Inhalt der
-halten und ist zu unterzeichnen. Der angefochtene Entscheid ist Rekursschrift
+1
+Die Rekursschrift muss einen Antrag und seine Begründung enthalten und ist zu unterzeichnen. Der angefochtene Entscheid ist
 beizulegen oder genau zu bezeichnen.
 2
 Genügt die Rekursschrift diesen Erfordernissen nicht, so wird
@@ -326,6 +329,7 @@ dem Rekurrenten eine kurze Frist zur Behebung des Mangels angesetzt unter der An
 3 Auf ein mit der Rekursschrift eingereichtes Gesuch hin kann die
 34)
 Frist zur Begründung angemessen verlängert werden.
+
 Art. 22
 Die Beweismittel, auf die sich der Rekurrent beruft, sollen genau Beilage der
 Beweismittel
@@ -334,7 +338,8 @@ Art. 23
 1 Der Rekurs hat aufschiebende Wirkung, wenn die Vorinstanz Aufschiebende
 Wirkung
 nicht aus besonderen Gründen etwas anderes anordnet.
-2 Die Rekursinstanz kann eine gegenteilige Verfügung treffen. Bei
+2
+Die Rekursinstanz kann eine gegenteilige Verfügung treffen. Bei
 Kollegialbehörden ist in dringlichen Fällen der Vorsitzende hiezu
 ermächtigt.
 Art. 24
@@ -351,6 +356,7 @@ seinem Nachteil abändern.
 Art. 26
 Der Rekursentscheid ist zu begründen und dem Rekurrenten, all- Rekursfälligen weiteren am Rekursverfahren Beteiligten sowie der Vorin- entscheid
 stanz schriftlich mitzuteilen.
+
 Schaffhauser Rechtsbuch 1997
 
 1/2011
@@ -656,12 +662,19 @@ verfahrens kann ganz oder teilweise einer Abordnung des Gerichts
 2
 Den Beteiligten ist Gelegenheit zu geben, sich zum Ergebnis des
 Beweisverfahrens zu äussern.
+3 Das Protokoll der Beweisverhandlung enthält deren wesentlichen
+Ergebnisse. Zur Unterstützung der Protokollführung können Tonaufnahmegeräte verwendet werden. Das Protokoll wird während
+oder möglichst rasch nach der Verhandlung erstellt und durch die
+47)
+protokollführende Person unterzeichnet.
 Art. 45
-1 Die Verhandlungen vor Obergericht sind öffentlich, mit Ausnahme Öffentlichkeit
+Die Verhandlungen vor Obergericht sind öffentlich, mit Ausnahme Öffentlichkeit
 der Verhandlungen in Steuersachen.
 2 Das Obergericht kann die Öffentlichkeit aus wichtigen Gründen
 ausschliessen.
 3 Die Beratungen des Gerichts sind nicht öffentlich. Auch die Parteien können ihnen nicht beiwohnen.
+1
+
 36)
 
 Art. 46
@@ -671,13 +684,15 @@ hat. Den Parteien ist vorher Gelegenheit zur Stellungnahme zu geben.
 5)
 
 Art. 47
-1 Der Entscheid des Obergerichts ist zu begründen und den am Mitteilung des
+1
+Der Entscheid des Obergerichts ist zu begründen und den am Mitteilung des
 Verfahren Beteiligten schriftlich mitzuteilen. Vorher kann eine Er- Entscheides
 öffnung mündlich oder durch Zustellung des Dispositivs stattfinden.
-2 Wird der Entscheid ohne schriftliche Begründung eröffnet, weist
-das Obergericht die Verfahrensbeteiligten darauf hin, dass der Entscheid rechtskräftig wird, wenn innert 30 Tagen keine Partei eine
-41)
-schriftliche Begründung verlangt.
+2
+Wird der Entscheid ohne schriftliche Begründung eröffnet, weist
+das Obergericht die Verfahrensbeteiligten darauf hin, dass der
+Entscheid rechtskräftig wird, wenn innert 30 Tagen keine Partei ei41)
+ne schriftliche Begründung verlangt.
 Art. 48
 1 Für die Kosten- und Entschädigungsfolgen sind die Vorschriften Kosten und
 40)
@@ -686,23 +701,27 @@ und des Justizgeset- Parteientschädigung
 41)
 zes sinngemäss anwendbar.
 2 Obsiegenden Behörden wird in der Regel keine Parteientschädigung zugesprochen.
-3 In Angelegenheiten der Sozialversicherung mit Ausnahme des
+3
+In Angelegenheiten der Sozialversicherung mit Ausnahme des
 Verfahrens vor dem Schiedsgericht in Sozialversicherungssachen
 ist das Verfahren für die Parteien grundsätzlich kostenlos. Bei
-leichtsinniger oder mutwilliger Prozessführung können der betref36)
-fenden Partei die Verfahrenskosten auferlegt werden.
-
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 13
 
 172.200
 
 Verwaltungsrechtspflege
+leichtsinniger oder mutwilliger Prozessführung können der betref36)
+fenden Partei die Verfahrenskosten auferlegt werden.
+41)
 
 Revision
+
+Ergänzende
+Vorschriften
 
 Art. 49
 Für die Revision von Entscheiden sind die Vorschriften von Art.
@@ -710,12 +729,6 @@ Für die Revision von Entscheiden sind die Vorschriften von Art.
 328 ff. der Schweizerischen Zivilprozessordnung
 sinngemäss
 anwendbar.
-
-41)
-
-Ergänzende
-Vorschriften
-
 Art. 50
 Soweit dieser Abschnitt keine besonderen Bestimmungen für das
 Verfahren enthält, sind die Vorschriften der Schweizerischen Zivilprozessordnung und die Verfahrensbestimmungen des Justizge43)
@@ -740,10 +753,10 @@ Art. 51
 Das Gesuch um Überprüfung von Erlassen kann jederzeit gestellt
 werden.
 Art. 52
-1 Der Antrag kann von natürlichen oder juristischen Personen gestellt werden, die durch die Anwendung dieser Vorschriften in absehbarer Zeit in ihren schutzwürdigen Interessen verletzt werden
+1
+Der Antrag kann von natürlichen oder juristischen Personen gestellt werden, die durch die Anwendung dieser Vorschriften in absehbarer Zeit in ihren schutzwürdigen Interessen verletzt werden
 könnten.
-2
-Ebenso sind die obersten Verwaltungsbehörden des Kantons, der
+2 Ebenso sind die obersten Verwaltungsbehörden des Kantons, der
 Gemeinden und der öffentlich-rechtlichen Körperschaften und Anstalten antragsberechtigt.
 36)
 
@@ -756,8 +769,10 @@ Urteil
 Art. 53
 Die Beratung ist öffentlich.
 Art. 54
-1 Das Obergericht hebt die angefochtenen Bestimmungen, die verfassungs- und die gesetzwidrig sind, auf.
-2 Der Aufhebungsbeschluss ist angemessen zu veröffentlichen.
+1
+Das Obergericht hebt die angefochtenen Bestimmungen, die verfassungs- und die gesetzwidrig sind, auf.
+2
+Der Aufhebungsbeschluss ist angemessen zu veröffentlichen.
 
 Schaffhauser Rechtsbuch 1997
 
@@ -889,15 +904,15 @@ Genehmigung von Art. 37 von der Bundesversammlung mit BB
 vom 11. Dezember 1973 abgelehnt.
 
 Fussnoten:
-1) Kurztitel gemäss G vom 21. August 1995, in Kraft getreten am 1.
-Januar 1996 (Amtsblatt 1995, S. 1675).
+1) Kurztitel gemäss G vom 21. August 1995, in Kraft getreten am
+1. Januar 1996 (Amtsblatt 1995, S. 1675).
 2) SHR 101.000.
-5) Fassung gemäss G vom 21. August 1995, in Kraft getreten am 1.
-Januar 1996 (Amtsblatt 1995, S. 1675).
-6) Fassung gemäss G vom 18. Februar 1985, in Kraft getreten am 1.
-Januar 1987 (Amtsblatt 1986, S. 421).
-7) Aufgehoben durch G vom 18. Februar 1985, in Kraft getreten am 1.
-Januar 1987 (Amtsblatt 1986, S. 421).
+5) Fassung gemäss G vom 21. August 1995, in Kraft getreten am
+1. Januar 1996 (Amtsblatt 1995, S. 1675).
+6) Fassung gemäss G vom 18. Februar 1985, in Kraft getreten am
+1. Januar 1987 (Amtsblatt 1986, S. 421).
+7) Aufgehoben durch G vom 18. Februar 1985, in Kraft getreten am
+1. Januar 1987 (Amtsblatt 1986, S. 421).
 8) Eingefügt durch G vom 21. August 1995, in Kraft getreten am 1. Januar 1996 (Amtsblatt 1995, S. 1675).
 12) SHR 160.100.
 13) Ersetzt durch das Organisationsgesetz vom 18. Februar 1985 (SHR
@@ -912,14 +927,14 @@ Januar 1987 (Amtsblatt 1986, S. 421).
 19) SHR 412.100.
 20) SHR 911.100.
 21) Ersetzt durch G vom 30. Oktober 1972 (SHR 960.100).
-22) Aufgehoben durch das Katastrophen- und Nothilfegesetz vom 26.
-Juni 1995 (SHR 500.100).
+22) Aufgehoben durch das Katastrophen- und Nothilfegesetz vom
+26. Juni 1995 (SHR 500.100).
 23) Aufgehoben.
 24) SHR 914.110.
 25) SHR 914.120.
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 17
 
@@ -945,14 +960,15 @@ Verwaltungsrechtspflege
 44)
 45)
 46)
+47)
 
 18
 
 SHR 731.110.
 SHR 211.440.
 SHR 173.521.
-Volksabstimmung vom 12. Dezember 1971, Amtsblatt 1971, S.
-2108.
+Volksabstimmung vom 12. Dezember 1971, Amtsblatt 1971,
+S. 2108.
 Aufgehoben durch G vom 20. März 2000, in Kraft getreten am 1. Januar 2001 (Amtsblatt 2000, S. 1242, 2000, S. 1243).
 Fassung gemäss G vom 17. Mai 2004, in Kraft getreten am 1. September 2004 (Amtsblatt 2004, S. 707, S. 1263).
 Eingefügt durch G vom 20. März 2006, in Kraft getreten am 1. Juli
@@ -963,19 +979,21 @@ Fassung gemäss G vom 20. März 2006, in Kraft getreten am 1. Juli
 2006 (Amtsblatt 2006, S. 395, S. 848).
 Fassung gemäss G vom 3. Juli 2006, in Kraft getreten am 1. Januar
 2007 (Amtsblatt 2006, S. 929, S. 1547).
-Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am 1.
-Juli 2007 (Amtsblatt 2007, S. 123, S. 900).
+Fassung gemäss G vom 22. Januar 2007, in Kraft getreten am
+1. Juli 2007 (Amtsblatt 2007, S. 123, S. 900).
 Eingefügt durch G vom 22. Januar 2007, in Kraft getreten am 1. Juli
 2007 (Amtsblatt 2007, S. 123, S. 900).
 SR 272.
-Fassung gemäss G vom 9. November 2009, in Kraft getreten am 1.
-Januar 2011 (Amtsblatt 2010, S. 546, S. 549).
-Eingefügt durch G vom 9. November 2009, in Kraft getreten am 1.
-Januar 2011 (Amtsblatt 2010, S. 546, S. 549).
+Fassung gemäss G vom 9. November 2009, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 546, S. 549).
+Eingefügt durch G vom 9. November 2009, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 546, S. 549).
 SHR 173.200.
-Aufgehoben durch G vom 9. November 2009, in Kraft getreten am 1.
-Januar 2011 (Amtsblatt 2010, S. 546, S. 549).
+Aufgehoben durch G vom 9. November 2009, in Kraft getreten am
+1. Januar 2011 (Amtsblatt 2010, S. 546, S. 549).
 SHR 641.100.
 SR 642.11.
+Eingefügt durch G vom 21. November 2011, in Kraft getreten am
+1. März 2012 (Amtsblatt 2011, S. 1591, Amtsblatt 2012, S. 320).
 
 Schaffhauser Rechtsbuch 1997
