@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "721.1"
 title: "Bauverordnung"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/108358/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/108373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20417"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Bauverordnung (BauV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 144 des Baugesetzes vom 9. Juni 1985 (BauG [BSG 721.0],) Artikel 54 des Dekrets
+gestützt auf Artikel 144 des Baugesetzes vom 9. Juni 1985 (BauG [BSG 721.0]), Artikel 54 des Dekrets
 vom 22. März 1984 über das Baubewilligungsverfahren (Baubewilligungsdekret, BewD [BSG 725.1]),
 Artikel 5 des Gesetzes vom 6. Oktober 1940 betreffend die Einführung des Schweizerischen
 Strafgesetzbuches (EG StGB) [Aufgehoben durch G vom 9. 4. 2009 über das kantonale Strafrecht; BSG 311.1] ,
@@ -2082,9 +2082,14 @@ e
 trifft alle zur Durchführung der Baulandumlegung von Amtes wegen erforderlichen weiteren
 Anordnungen (Art. 123 Abs. 3 BauG).
 
-Art. 104
-5. Kostenvorschuss und Parteikostensicherheit gemäss Artikel 41 BauG [BSG 721.0]
-... [Aufgehoben am 26. 10. 1994]
+Art. 104 [Fassung vom 7. 12. 2011]
+5. Bekanntgabe von Daten an das Amt für Gemeinden und Raumordnung
+1 Die Bau-, Verkehrs- und Energiedirektion gewährt den zuständigen Stellen des Amts für Gemeinden und
+
+Raumordnung für die Erfüllung der Aufgaben nach Artikel 49 des Baubewilligungsdekrets [BSG 725.1] im
+elektronischen Abrufverfahren einen Lesezugriff auf ihre Entscheiddatenbank.
+2 Die Verwendung der Daten richtet sich nach der Datenschutzgesetzgebung.
+
 Art. 105
 6. Geltung der Baubewilligung für Rechtsnachfolger (Art. 42 Abs. 1 BauG) [BSG 721.0]
 1 Vom Nachweis besonderer Voraussetzungen abhängig im Sinne von Artikel 42 Absatz 1 des
@@ -2131,9 +2136,9 @@ benötigen, um die Einhaltung der Vorschriften dieser Verordnung zu prüfen.
 2 Die Baupolizeiorgane der Gemeinden und die Regierungsstatthalter sind verpflichtet, die Befolgung der
 
 Bestimmungen dieser Verordnung zu überwachen und nötigenfalls durchzusetzen (Massnahmen gemäss
+
 Art. 45 ff. des Baugesetzes [BSG 721.0]).
 Art. 108
-
 9. Widerhandlungen, Strafen
 1 Widerhandlungen gegen die Bestimmungen dieser Verordnung werden mit Busse bis zu 10 000
 
@@ -2286,7 +2291,6 @@ vom 24. 10. 2007] kann abgewichen werden, wenn es veränderte Verhältnisse oder
 
 Einsprachen gegen die aufgrund der Richtpläne ausgearbeiteten Gemeindebauvorschriften oder kantonale
 oder regionale Überbauungsordnungen [Fassung vom 24. 10. 2007] erfordern.
-
 2 Die Richtpläne sind beschlossenen Abweichungen im Verfahren nach Artikel 112 beziehungsweise 113
 
 anzupassen.
@@ -2356,11 +2360,11 @@ machen. Vorbehalten bleibt Artikel 122b. [Fassung vom 26. 10. 1994]
 2 Strassenbauvorhaben sind bei der Auflage des Strassenplans beziehungsweise des Bauprojekts im
 
 Gelände auszustecken. Wo nötig, sind die Höhenkoten zu markieren.
+
 3 Die Baupolizeibehörde, bei Strassen die Strassenaufsichtsbehörde, kann für die Profilierung oder
 
 Aussteckung besondere Anordnungen oder Erleichterungen treffen, wenn wichtige Gründe dies erfordern.
 Die genügende Orientierung der Nachbarn und der Öffentlichkeit muss aber gewährleistet sein.
-
 Art. 120
 4.1.3 Pflichten der Gemeinde und des Regierungsstatthalteramts [Fassung vom 14. 10. 2009]
 1 Nach ihrer Annahme durch die Gemeinde sind Vorschriften und Pläne ohne Verzug in der im
@@ -2430,10 +2434,10 @@ Sie legt die Entwürfe in den Gemeinden des berührten Gebietes öffentlich auf.
 3 Während der Auflagefrist kann bei der Geschäftsleitung der Regionalkonferenz schriftlich und begründet
 
 Einsprache erhoben werden. Zur Einsprache befugt sind die in Artikel 35 Absatz 2 und Artikel 35a BauG
+
 [Fassung vom 24. 6. 2009] aufgeführten Körperschaften, Personen und Organisationen. Die
 Geschäftsleitung führt vor dem Beschluss der Regionalversammlung nach Absatz 4 die
 Einspracheverhandlungen durch.
-
 4 Die Regionalversammlung beschliesst unter dem Vorbehalt der fakultativen Volksabstimmung die
 
 regionalen Überbauungsordnungen. In ihrem Beschluss nimmt sie zu den unerledigten Einsprachen
@@ -2499,10 +2503,10 @@ nicht entspricht. [Die Absätze 2 bis 7 entsprechen den bisherigen Absätzen 1 b
 zusammen mit Baubeschwerde anfechtbar. [Die Absätze 2 bis 7 entsprechen den bisherigen Absätzen 1 bis 6]
 Art. 122b [Eingefügt am 26. 10. 1994]
 6. Überbauungsordnung als Baubewilligung
+
 Soweit eine Überbauungsordnung nach Artikel 88 Absatz 6 [Fassung vom 24. 6. 2009] des Baugesetzes
 [BSG 721.0] als generelle oder ordentliche Baubewilligung gelten soll, sind im Verfahren zum Erlass der
 Überbauungsordnung neben Artikel 45 und 46 des Baubewilligungsdekretes [BSG 725.1] folgende
-
 Vorschriften zusätzlich zu beachten:
 a
 
@@ -2647,9 +2651,9 @@ informieren.
 29.10.1997 V
 BAG 97–96, in Kraft am 1. 1. 1998
 29.10.1997 V
+
 BAG 97–100, in Kraft am 1. 1. 1998
 10.6.1998 V
-
 BAG 98–41, in Kraft am 1. 9. 1998
 22.12.1999 V
 BAG 00–12, in Kraft am 1. 3. 2000
@@ -2702,9 +2706,9 @@ Gastgewerbeverordnung, BAG 08–42 (II.), in Kraft am 1. 7. 2008
 Übergangsbestimmung
 Vereine müssen bestehende Vereinslokale für die Anerkennung als Ausnahme gemäss Artikel 3 Absatz 1
 Buchstabe g GGG bis zum 31. Dezember 2008 bei der Bewilligungsbehörde melden.
+
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
-
 29.10.2008 V
 Strassenverordnung, BAG 08–124 (Art. 62), in Kraft am 1. 1. 2009
 29.10.2008 V
@@ -2721,3 +2725,5 @@ digitalisierter Form zur Genehmigung einzureichen.
 BAG 09–119, in Kraft am 1. 1. 2010
 25.5.2011 V
 über die Begriffe und Messweisen im Bauwesen, BAG 11–55 (Art. 35), in Kraft am 1. 8. 2011
+7.12.2011 V
+BAG 12–6, in Kraft am 1. 3. 2012
