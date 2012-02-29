@@ -3,202 +3,214 @@ jurisdiction: "NE"
 number: "442.15"
 title: "Arrêté concernant le recensement cantonal annuel de la population"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62839/fr"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/62840/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11926"
 format: "pdf"
 ---
 
 442.15
-25
-novembre
-1992
+15
+février
+2012
 
 Arrêté
-concernant le recensement cantonal annuel
-de la population
+concernant le recensement cantonal annuel de la
+population
 
 Etat au
-24 mai 2006
+er
+1 mars 2012
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu l'article 3 de la loi sur la police des habitants, du 17 mai 19331);
-vu les articles 44 et 90 de la loi sur les droits politiques, du 17 octobre 19842);
-vu l'article 30 de la loi sur les communes, du 21 décembre 19643);
-vu l'article 7 de la loi sur la promotion de l'économie cantonale, du 10 octobre
-19784);
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-22 mars 19835);
-vu l'arrêté portant modification des attributions des départements, du 28
-octobre 19816);
-sur la proposition des conseillers d'Etat, chefs des départements de
-l'Economie publique, de l'Intérieur et de Police,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi fédérale sur l'harmonisation des registres des habitants et d'autres
+registres officiels de personnes (LHR), du 23 juin 20061);
+vu la loi sur la statistique cantonale (LStat), du 25 janvier 20112);
+vu l'article 8, lettre f, de la loi concernant l'harmonisation des registres officiels
+de personnes et le contrôle des habitants (LHRCH), du 3 novembre 20093);
+vu l'article premier de l'arrêté désignant l'unité administrative chargée de
+l'exécution et les organes chargés d'assurer le respect de la protection des
+données dans le cadre du recensement fédéral de la population, du 20
+novembre 20004);
+vu les articles 44 et 90 de la loi sur les droits politiques, du 17 octobre 19845);
+sur la proposition du conseiller d'Etat, chef du Département de l'économie,
 arrête:
 
 Organes
 d'exécution
 
-Article premier7) 1L’office cantonal de la statistique est
-l'organisation du recensement cantonal annuel de la population.
-
-chargé
-
-de
-
+Article premier 1Le service de statistique est chargé de l'organisation du
+recensement cantonal annuel de la population.
 2
 
-A cet effet, il collabore avec les communes et d'autres services de
-l'administration cantonale, notamment avec l'office d'aide aux demandeurs
-d'asile et l'office des étrangers.
+A cet effet, il collabore avec d'autres services de l'administration cantonale,
+notamment avec le Service informatique de l'Entité neuchâteloise.
 3
 
-Il élabore des directives à l'intention des communes et leur fournit les
-documents d'enquête.
+Il collabore avec les communes et leur service informatique, notamment celui
+de la ville de Neuchâtel.
+4
+
+Il élabore des directives à l'intention des communes.
+
 Date du
-recensement
+recensement et
+sources des
+données
 
-Art. 2 La date du recensement cantonal est fixée au 31 décembre de chaque
-année.
+Art. 2 1La date du recensement cantonal de la population est fixée au 31
+décembre de chaque année.
+2
 
-Caractéristiques
-relevées
+Le recensement cantonal de la population est constitué d'une extraction, en
+date du 31 décembre, des registres administratifs communaux.
+3
 
-Art. 3 Cette statistique fournit, pour la population résidante, par commune,
-des renseignements selon les variables suivantes:
-a) l'origine (pour la population suisse)
-b) le statut/le type de permis (pour la population étrangère)
-c) le sexe
-d) l'âge (grands groupes)
-e) l'état civil
-RLN XVI 598
+Ces données sont utilisées pour le recensement cantonal de la population
+ainsi que pour le recensement fédéral de la population réalisé par l'Office
+fédéral de la statistique.
+4
+
+Ces données sont traitées de manière informatique et sécurisée.
+
+o
+
+FO 2012 N 7
 1)
-RLN I 623; actuellement L du 3 février 1998 (RSN 132.0)
+RS 431.02
 2)
-RSN 141
+RSN 150.6
 3)
-RSN 171.1
+RSN 132.0
 4)
-RSN 900.1
+RSN 442.100
 5)
-RSN 152.100
-6)
-RSN 152.100.19
-7)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 141
 
 1
 
 442.15
-f) la religion
-g) le nombre de ménages
+Caractéristiques
+relevées
+
+Art. 3 Cette statistique fournit des renseignements, pour la population
+résidante permanente par commune, selon les caractères obligatoires
+suivants, mentionnés à l'article 6 de la LHR:
+a) le numéro d'assuré au sens de l'article 50c de la loi fédérale du 20
+décembre 1946 sur l'assurance-vieillesse et survivants (LAVS)6);
+b) le numéro attribué par l'Office fédéral de la statistique à la commune et le
+nom officiel de la commune;
+c) l'identificateur de bâtiment selon le Registre fédéral des bâtiments et des
+logements (RegBL) de l'Office fédéral de la statistique;
+d) l'identificateur de logement selon le RegBL, le ménage dont la personne est
+membre et la catégorie de ménage;
+e) le nom officiel de la personne et autres noms enregistrés à l'état civil;
+f) la totalité des prénoms cités dans l'ordre exact;
+g) l'adresse et adresse postale, y compris le numéro postal d'acheminement et
+le lieu;
+h) la date de naissance et le lieu de naissance;
+i) les lieux d'origine, si la personne est de nationalité suisse;
+j) le sexe;
+k) l'état civil;
+l) la nationalité;
+m) le type d'autorisation, si la personne est de nationalité étrangère;
+n) l'établissement ou le séjour dans la commune;
+o) la commune d'établissement ou la commune de séjour;
+p) en cas d'arrivée: la date, la commune ou l'Etat de provenance;
+q) en cas de départ: la date, la commune ou l'Etat de destination;
+r) en cas de déménagement dans la commune: la date;
+s) la date de décès.
+
 Population prise
 en compte
 
 Art. 4 1Le dénombrement vise à déterminer la population résidante dite
-"permanente", qui se compose des personnes ayant leur domicile en général
-toute l'année dans la commune.
+"permanente", au sens de l'Office fédéral de la statistique, qui se compose des
+personnes ayant leur domicile dans la commune.
 2
 
-Font partie de ladite population d'une commune, au sens de la présente
-enquête:
+Font partie de ladite population d'une commune, au sens du présent relevé:
+
 a) les personnes de nationalité suisse, établies dans la commune, qui ont
 déposé leur acte d'origine au contrôle de l'habitant;
-b) les étrangers titulaires d'un permis d'établissement (permis C);
-c) les étrangers titulaires d'une autorisation de séjour annuelle (permis B);
-d) les étrangers titulaires d'une autorisation de séjour pour études (permis B
-"Etudiant");
+b) les étrangers titulaires d'un permis d'établissement (livret C);
+c) les étrangers titulaires d'une autorisation de séjour annuelle (livret B);
+d) les étrangers titulaires d'une autorisation de séjour pour études (livret B "
+Etudiant");
 e) les étrangers bénéficiaires d'une admission provisoire dont la validité du
-livret est d'une année et plus (permis F);
-f) les demandeurs d'asile arrivés dans le canton depuis une année au moins
-(attestation de dépôt d'une demande d'asile);
-g) les étrangers titulaires d'une autorisation de séjour de courte durée, dont le
-séjour est limité à 12 mois ou plus (permis L).
+livret est d'une année et plus (livret F);
+
+6)
+
+2
+
+RS 831.10
+
+442.15
+f) les requérants d'asile arrivés en Suisse depuis une année au moins (livret
+N);
+g) les étrangers titulaires d'une autorisation de séjour de courte durée, si leur
+séjour est de 12 mois ou plus (Livret L);
+h) les diplomates et les fonctionnaires internationaux ainsi que les membres
+de leur famille, dès leur arrivée dans la commune.
 Population non
 prise en compte
 
-Art. 5 Ne font pas partie de la population résidente dite "permanente" de la
-commune, au sens de la présente enquête:
+Art. 5 Ne font pas partie de la population résidante dite "permanente" de la
+commune, au sens de l'Office fédéral de la statistique et du présent relevé:
 a) les personnes, de nationalité suisse ou étrangère, qui ne sont qu'en "séjour"
 dans la commune, étant restées établies ailleurs en Suisse (personnes au
 bénéfice d'une déclaration de domicile);
 b) les étrangers bénéficiaires d'une admission provisoire dont la validité du
 livret est de moins d'une année (permis F);
-c) les demandeurs d'asile arrivés dans le canton depuis moins d'une année
-(attestation de dépôt d'une demande d'asile);
-d) les étrangers titulaires d'une autorisation de séjour de courte durée, dont le
-séjour est limité à moins d'une année (permis L);
+c) les requérants d'asile arrivés en Suisse depuis moins d'une année (livret N);
+d) les étrangers titulaires d'une autorisation de séjour de courte durée, si leur
+séjour est de moins d'une année (livret L);
 e) les étrangers au bénéfice d'une autorisation temporaire;
-f) les saisonniers (permis A);
-g) les diplomates et fonctionnaires internationaux;
-h) les travailleurs frontaliers (permis G);
-i) les autres catégories d'étrangers (touristes, cas en suspens, étrangers dont
-le permis n'est pas encore établi, autorisations d'entrée (AE), assurances
-d'autorisation de séjour (AAS), personnes sans statut ou en attente d'un
-éventuel statut, etc.).
-
-Sources des
-données et délai
-
-2
-
-Art. 6 1Les données relatives à la présente enquête sont fournies au service
-cantonal de statistique par chaque commune, sur la base du registre du
-contrôle de l'habitant, dans le délai d'un mois à partir de la date de
-recensement.
-
-442.15
-2
-
-Pour les communes qui n'ont pas enregistré les demandeurs d'asile dans le
-registre du contrôle de l'habitant, les données sont établies par le canton sur la
-base des informations disponibles à l'office cantonal d'aide aux demandeurs
-d'asile et à l'office des étrangers. Elles sont transmises à la commune par le
-service cantonal de statistique, afin que cette dernière puisse les intégrer sur
-le document d'enquête.
-Comparaison des
-résultats
-
-Art. 78) Afin de permettre une comparaison des résultats du recensement du
-31 décembre 1992 avec ceux de l'année précédente, les communes
-fournissent, en plus, à l’office cantonal de la statistique, les chiffres du
-dénombrement de la population 1992 établis sur la base de la définition
-retenue en 1991.
+f) les travailleurs frontaliers (livret G);
+g) les autres catégories d'étrangers (touristes, cas en suspens, étrangers dont
+le permis n'est pas encore établi, autorisations d'entrée, assurances
+d'autorisation de séjour, personnes sans statut ou en attente d'un éventuel
+statut, etc.).
 
 Homologation et
 publication des
 résultats
 
-Art. 8 Les principaux résultats du recensement cantonal de la population font
+Art. 6 1Les principaux résultats du recensement cantonal de la population font
 l'objet d'une homologation par le Conseil d'Etat. Ils sont publiés dans la Feuille
 officielle.
-
-Frais du
-recensement
-
-Art. 9 Les communes supportent l'ensemble des frais que l'exécution du
-recensement cantonal leur procure.
-
-Dispositions
-finales
-
-Art. 109) 1L'arrêté concernant le recensement annuel de la population, du 8
-décembre 198010), est abrogé.
 2
 
-Le Département de l'économie et le Département de la justice, de la sécurité
-et des finances sont chargés de veiller à l'application du présent arrêté qui
-entre immédiatement en vigueur.
-3
+Les communes sont autorisées à communiquer les résultats avant
+l'homologation du Conseil d'Etat, pour autant qu'elles mentionnent qu'il s'agit
+de chiffres provisoires.
+Exécution
+
+Art. 7 Le Département de l'économie est chargé de veiller à l'application du
+présent arrêté.
+
+Abrogation
+
+Art. 8 L'arrêté concernant le recensement cantonal annuel de la population,
+du 25 novembre 1992)7, est abrogé.
+
+Entrée en vigueur
+et publication
+
+Art. 9
+
+1
+
+Le présent arrêté entre en vigueur le 1er mars 2012.
+
+2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-8)
+7)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-10)
-Non publié
-9)
+RLN XVI 598
 
 3
