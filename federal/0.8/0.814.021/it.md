@@ -4,8 +4,8 @@ sr: "0.814.021"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/477_477_477"
 title: "Protocollo di Montreal del 16 settembre 1987 sulle sostanze che impoveriscono lo strato di ozono (con all.)"
 lang: "it"
-version: "2009-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20090519/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20090519-it-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/477_477_477/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1989-477_477_477-20120301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 6 dicembre 19883
 Ratificato con strumento depositato dalla Svizzera il 28 dicembre 1988
 Entrato in vigore per la Svizzera il 1o gennaio 1989
 
-(Stato 22 luglio 2009)
+(Stato 1° marzo 2012)
 
 Le Parti al presente protocollo,
 essendo Parti alla Convenzione di Vienna per la protezione dello strato d’ozono4;
@@ -858,7 +858,7 @@ Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
 0.814.021
 
-Campo d'applicazione il 22 giugno 200924
+Campo d'applicazione il 1° marzo 201224
 Stati partecipanti
 
 Ratifica
@@ -902,9 +902,6 @@ Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
-Cina
-Hong Konga *
-Macaob *
 
 17 giugno
 8 ottobre
@@ -942,9 +939,6 @@ Macaob *
 30 settembre
 7 giugno
 26 marzo
-14 giugno
-6 giugno
-19 ottobre
 
 24
 
@@ -986,9 +980,6 @@ Entrata in vigore
 1993 S
 1994 A
 1990
-1991 A
-1997
-1999
 
 15 settembre
 6 gennaio
@@ -1026,9 +1017,6 @@ Entrata in vigore
 1° gennaio
 5 settembre
 24 giugno
-12 settembre
-1° luglio
-20 dicembre
 
 2004
 2000
@@ -1066,12 +1054,10 @@ Entrata in vigore
 1993
 1994
 1990
-1991
-1997
-1999
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+RU 1989 490, 1991 38, 1992 668, 1993 3016, 2002 2654, 2004 3791, 2007 4473,
+2009 2555, 2012 1277.
+Una versione aggiornata del campo d’applicazione
 
 17
 
@@ -1086,10 +1072,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cina
+Hong Konga *
+Macaob *
 Cipro
 Colombia
 Comore
-Comunità europea (CE/UE/CEE)*
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
@@ -1126,15 +1114,13 @@ Grenada
 Guatemala
 Guinea
 Guinea equatoriale
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
 
+14 giugno
+6 giugno
+19 ottobre
 28 maggio
 6 dicembre
 31 ottobre
-16 dicembre
 16 novembre
 30 novembre
 24 gennaio
@@ -1171,19 +1157,17 @@ Honduras
 7 novembre
 25 giugno
 6 settembre
-12 novembre
-12 agosto
-29 marzo
-14 ottobre
 
 18
 
 Entrata in vigore
 
+1991 A
+1997
+1999
 1992 A
 1993 A
 1994 A
-1988
 1994
 1994 A
 1995 A
@@ -1220,15 +1204,13 @@ Entrata in vigore
 1989 A
 1992 A
 2006 A
-2002 A
-1993 A
-2000 A
-1993 A
 
+12 settembre
+1° luglio
+20 dicembre
 26 agosto
 6 marzo
 29 gennaio
-16 marzo
 14 febbraio
 28 febbraio
 24 aprile
@@ -1265,15 +1247,13 @@ Entrata in vigore
 5 febbraio
 23 settembre
 5 dicembre
-10 febbraio
-10 novembre
-27 giugno
-12 gennaio
 
+1991
+1997
+1999
 1992
 1994
 1995
-1989
 1995
 1995
 1995
@@ -1310,10 +1290,6 @@ Entrata in vigore
 1990
 1992
 2006
-2003
-1993
-2000
-1994
 
 Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
 
@@ -1324,6 +1300,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
 India
 Indonesia
 Iran
@@ -1362,13 +1342,11 @@ Messico
 Micronesia
 Moldova
 Monaco
-Mongolia
-Montenegro
-Mozambico
-Myanmar
-Namibia
-Nauru
 
+12 novembre
+12 agosto
+29 marzo
+14 ottobre
 19 giugno
 26 giugno
 3 ottobre
@@ -1407,17 +1385,15 @@ Nauru
 6 settembre
 24 ottobre
 12 marzo
-7 marzo
-23 ottobre
-9 settembre
-24 novembre
-20 settembre
-12 novembre
 
 0.814.021
 
 Entrata in vigore
 
+2002 A
+1993 A
+2000 A
+1993 A
 1992 A
 1992
 1990 A
@@ -1456,13 +1432,11 @@ Entrata in vigore
 1995 A
 1996 A
 1993 A
-1996 A
-2006 S
-1994 A
-1993 A
-1993 A
-2001 A
 
+10 febbraio
+10 novembre
+27 giugno
+12 gennaio
 17 settembre
 24 settembre
 1° gennaio
@@ -1501,13 +1475,11 @@ Entrata in vigore
 5 dicembre
 22 gennaio
 10 giugno
-5 giugno
-3 giugno
-8 dicembre
-22 febbraio
-19 dicembre
-10 febbraio
 
+2003
+1993
+2000
+1994
 1992
 1992
 1991
@@ -1546,12 +1518,7 @@ Entrata in vigore
 1995
 1997
 1993
-1996
-2006
-1994
-1994
-1993
-2002
+
 19
 
 0.814.021
@@ -1565,6 +1532,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Mongolia
+7 marzo
+Montenegro
+23 ottobre
+Mozambico
+9 settembre
+Myanmar
+24 novembre
+Namibia
+20 settembre
+Nauru
+12 novembre
 Nepal
 6 luglio
 Nicaragua
@@ -1583,9 +1562,14 @@ Oman
 30 giugno
 Paesi Bassid
 16 dicembre
-Antille olandesi
-16 dicembre
 Aruba
+16 dicembre
+Curaçao
+16 dicembre
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+16 dicembre
+Sint Maarten
 16 dicembre
 Pakistan
 18 dicembre
@@ -1629,29 +1613,17 @@ Isole Falkland
 16 dicembre
 Isole Turche e Caicos
 16 dicembre
-Isole Vergini britanniche
-16 dicembre
-Jersey
-16 dicembre
-Montserrat
-16 dicembre
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-16 dicembre
-Terra antartica britannica
-16 dicembre
-Territorio britannico dell'Oceano
-Indiano
-16 dicembre
-Rep. Centrafricana
-29 marzo
-Romania
-27 gennaio
-Ruanda
-11 ottobre
+
 20
 
 Entrata in vigore
 
+1996 A
+2006 S
+1994 A
+1993 A
+1993 A
+2001 A
 1994 A
 1993 A
 1992 A
@@ -1661,6 +1633,45 @@ Entrata in vigore
 1988
 1999 A
 1988
+1988
+1988
+
+5 giugno
+3 giugno
+8 dicembre
+22 febbraio
+19 dicembre
+10 febbraio
+4 ottobre
+3 giugno
+7 gennaio
+29 gennaio
+21 marzo
+1° gennaio
+1° gennaio
+28 settembre
+1° gennaio
+1° gennaio
+1° gennaio
+
+1996
+2006
+1994
+1994
+1993
+2002
+1994
+1993
+1993
+1989
+2004
+1989
+1989
+1999
+1989
+1989
+1989
+
 1988
 1988
 1992 A
@@ -1676,15 +1687,6 @@ Entrata in vigore
 1988
 1988
 
-4 ottobre
-3 giugno
-7 gennaio
-29 gennaio
-21 marzo
-1° gennaio
-1° gennaio
-28 settembre
-1° gennaio
 1° gennaio
 1° gennaio
 18 marzo
@@ -1700,15 +1702,6 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 
-1994
-1993
-1993
-1989
-2004
-1989
-1989
-1999
-1989
 1989
 1989
 1993
@@ -1739,15 +1732,9 @@ Entrata in vigore
 1988
 1988
 1988
-1988
-1988
-1988
 
 1° gennaio
 30 agosto
-1° gennaio
-1° gennaio
-1° gennaio
 1° gennaio
 1° gennaio
 1° gennaio
@@ -1759,6 +1746,110 @@ Entrata in vigore
 1989
 1989
 1989
+
+Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Isole Vergini britanniche
+16 dicembre
+Jersey
+16 dicembre
+Montserrat
+16 dicembre
+Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
+16 dicembre
+Terra antartica britannica
+16 dicembre
+Territorio britannico dell'Oceano
+Indiano
+16 dicembre
+Rep. Centrafricana
+29 marzo
+Romania
+27 gennaio
+Ruanda
+11 ottobre
+Russia
+10 novembre
+Saint Kitts e Nevis
+10 agosto
+Saint Lucia
+28 luglio
+Saint Vincent e Grenadine
+2 dicembre
+Salomone, Isole
+17 giugno
+Samoa
+21 dicembre
+San Marino
+23 aprile
+Santa Sede*
+5 maggio
+São Tomé e Príncipe
+19 novembre
+Seicelle
+6 gennaio
+Senegal
+6 maggio
+Serbia
+12 marzo
+Sierra Leone
+29 agosto
+Singapore
+5 gennaio
+Siria
+12 dicembre
+Slovacchia
+28 maggio
+Slovenia
+6 luglio
+Somalia
+1° agosto
+Spagna
+16 dicembre
+Sri Lanka
+15 dicembre
+Stati Uniti
+21 aprile
+Sudafrica
+15 gennaio
+Sudan
+29 gennaio
+Sudan del Sud
+12 gennaio
+Suriname
+14 ottobre
+Svezia
+29 giugno
+Svizzera
+28 dicembre
+Swaziland
+10 novembre
+Tagikistan
+7 gennaio
+Tanzania
+16 aprile
+Thailandia
+7 luglio
+
+0.814.021
+
+Entrata in vigore
+
+1988
+1988
+1988
+
+1° gennaio
+1° gennaio
+1° gennaio
+
 1989
 1989
 1989
@@ -1776,120 +1867,6 @@ Entrata in vigore
 1993 A
 1993 A
 2001 A
-
-1° gennaio
-27 giugno
-27 aprile
-9 gennaio
-
-1989
-1993
-1993
-2002
-
-Sostanze che impoveriscono lo strato d’ozono. Prot. di Montreal
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
-Samoa
-San Marino
-Santa Sede*
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore
-Siria
-Slovacchia
-Slovenia
-Somalia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Suriname
-Svezia
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Tuvalu
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-Venezuela
-
-10 novembre
-10 agosto
-28 luglio
-2 dicembre
-17 giugno
-21 dicembre
-23 aprile
-5 maggio
-19 novembre
-6 gennaio
-6 maggio
-12 marzo
-29 agosto
-5 gennaio
-12 dicembre
-28 maggio
-6 luglio
-1° agosto
-16 dicembre
-15 dicembre
-21 aprile
-15 gennaio
-29 gennaio
-14 ottobre
-29 giugno
-28 dicembre
-10 novembre
-7 gennaio
-16 aprile
-7 luglio
-25 febbraio
-29 luglio
-28 agosto
-25 settembre
-20 settembre
-18 novembre
-15 luglio
-20 settembre
-15 settembre
-20 aprile
-8 gennaio
-18 maggio
-21 novembre
-6 febbraio
-
-0.814.021
-
-Entrata in vigore
-
 1988
 1992 A
 1993 A
@@ -1913,6 +1890,7 @@ Entrata in vigore
 1988
 1990 A
 1993 A
+2012 A
 1997 A
 1988
 1988
@@ -1920,21 +1898,11 @@ Entrata in vigore
 1998 A
 1993 A
 1989
-1991
-1998 A
-1989 A
-1989 A
-1991 A
-1993 A
-1993 A
-1988
-1988
-1989 A
-1991 A
-1993 A
-1994 A
-1989
 
+1° gennaio
+27 giugno
+27 aprile
+9 gennaio
 1° gennaio
 8 novembre
 26 ottobre
@@ -1958,6 +1926,7 @@ Entrata in vigore
 1° gennaio
 15 aprile
 29 aprile
+11 aprile
 11 gennaio
 1° gennaio
 1° gennaio
@@ -1965,21 +1934,11 @@ Entrata in vigore
 7 aprile
 15 luglio
 5 ottobre
-26 maggio
-27 ottobre
-26 novembre
-24 dicembre
-19 dicembre
-16 febbraio
-13 ottobre
-1° gennaio
-1° gennaio
-19 luglio
-8 aprile
-16 agosto
-19 febbraio
-7 maggio
 
+1989
+1993
+1993
+2002
 1989
 1992
 1993
@@ -2003,6 +1962,7 @@ Entrata in vigore
 1989
 1990
 1993
+2012
 1998
 1989
 1989
@@ -2010,20 +1970,7 @@ Entrata in vigore
 1998
 1993
 1989
-1991
-1998
-1989
-1989
-1991
-1994
-1993
-1989
-1989
-1989
-1991
-1993
-1995
-1989
+
 21
 
 0.814.021
@@ -2037,11 +1984,43 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Timor Est
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Uganda
+Ungheria
+Unione europea*
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
 Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+16 settembre
+25 febbraio
+29 luglio
+28 agosto
+25 settembre
+20 settembre
+18 novembre
+15 luglio
+20 settembre
+15 settembre
+20 aprile
+16 dicembre
+8 gennaio
+18 maggio
+21 novembre
+6 febbraio
 26 gennaio
 21 febbraio
 24 gennaio
@@ -2060,16 +2039,64 @@ d
 
 Entrata in vigore
 
+2009 A
+1991
+1998 A
+1989 A
+1989 A
+1991 A
+1993 A
+1993 A
+1988
+1988
+1989 A
+1988
+1991 A
+1993 A
+1994 A
+1989
 1994 A
 1996 A
 1990 A
 1992 A
 
+15 dicembre
+26 maggio
+27 ottobre
+26 novembre
+24 dicembre
+19 dicembre
+16 febbraio
+13 ottobre
+1° gennaio
+1° gennaio
+19 luglio
+16 marzo
+8 aprile
+16 agosto
+19 febbraio
+7 maggio
 26 aprile
 21 maggio
 24 aprile
 1° febbraio
 
+2009
+1991
+1998
+1989
+1989
+1991
+1994
+1993
+1989
+1989
+1989
+1989
+1991
+1993
+1995
+1989
 1994
 1996
 1990
