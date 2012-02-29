@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/127257/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/127263/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -188,19 +188,17 @@ e
 
 f
 
-die Kantonale Jugendkommission (KJK),
+die Kommission zum Schutz und zur Förderung von Kindern und Jugendlichen (KKJ), [Fassung vom 16. 11. 2011]
 
 g
 
-die Kantonale Kindesschutzkommission (KSK), [Fassung vom 9. 4. 2008]
+... [Aufgehoben am 16. 11. 2011]
 
 h
 
 die Familienzulagenkommission. [Fassung vom 17. 9. 2008]
 
-2 Die Kantonale Jugendkommission hat ein Antragsrecht betreffend alle jugendpolitisch massgebenden Fragen (Art. 4 Bst.
-
-über Jugendhilfe und Koordination durch die Kantonale Jugendkommission [JKG]).
+2 ... [Aufgehoben am 16. 11. 2011]
 
 3 Der Regierungsrat und die Justiz-, Gemeinde- und Kirchendirektion können weitere beratende Kommissionen einsetzen oder e
 
@@ -421,7 +419,7 @@ bereitet den Antrag an den Regierungsrat betreffend die prioritären Verfahren n
 (KoG [BSG 724.1]) vor. [Die Buchstaben i bis l entsprechen den bisherigen Buchstaben h bis k]
 
 Art. 13
-Kantonales Jugendamt (KJA)
+Kantonales Jugendamt(KJA)
 Das Kantonale Jugendamt
 a
 
@@ -464,8 +462,8 @@ i
 
 k
 
-führt die Sekretariate der Kantonalen Jugendkommission, der Kantonalen Kindesschutzkommission und des Vereins Elternbi
-[Fassung vom 9. 4. 2008]
+führt die Sekretariate der Kommission zum Schutz und zur Förderung von Kindern und Jugendlichen (KKJ) und des Vereins
+(VEB); [Fassung vom 16. 11. 2011]
 
 l
 
@@ -486,7 +484,12 @@ p
 
 ist Zentrale Behörde gemäss Artikel 2 Absatz 1 des Bundesgesetzes über internationale Kindesentführungen und die Haager
 zum Schutz von Kindern und Erwachsenen (BG-KKE) und einzige kantonale Behörde gemäss Artikel 12 Absatz 1 BG-KKE b
-Kindesrückführungen. [Eingefügt am 8. 4. 2009]
+Kindesrückführungen; [Eingefügt am 8. 4. 2009]
+
+q
+
+entscheidet über die Ausgaben zulasten des kantonalen Jugend-Förderungskredits, des Ella Ganz-Murkowsky-Fonds und de
+Fonds. [Eingefügt am 16. 11. 2011]
 
 Art. 14
 Rechtsamt (RA JGK)
@@ -533,10 +536,12 @@ Art. 15 [Fassung vom 22. 10 .2008]
 Art. 16
 Amt für Sozialversicherungen (ASV) [Fassung vom 26. 10. 2011]
 Das Amt für Sozialversicherungen (ASV) [Fassung vom 26. 10. 2011]
-
 a – ... [Aufgehoben am 26. 10. 2011]
 c
-d vollzieht das Versicherungsobligatorium in der Krankenversicherung nach Artikel 6 des Bundesgesetzes vom 18. März 1994
+
+d
+
+vollzieht das Versicherungsobligatorium in der Krankenversicherung nach Artikel 6 des Bundesgesetzes vom 18. März 1994
 Krankenversicherung [SR 832.10] (KVG) und die Verbilligung von Krankenkassenprämien nach Artikel 65 KVG; [Die Buchsta
 entsprechen den bisherigen Buchstaben c bis h]
 
@@ -662,3 +667,5 @@ Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
 BAG 10–108, in Kraft am 1. 1. 2011
 26.10.2011 V
 BAG 11–129, in Kraft am 1. 1. 2012
+16.11.2011 V
+über die Kommission zum Schutz und zur Förderung von Kindern und Jugendlichen, BAG 12–2 (Art. 12), in Kraft am 1. 3. 2012
