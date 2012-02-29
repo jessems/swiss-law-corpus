@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "764.2"
 title: "Personentransportverordnung"
 lang: "de"
-version: "2003-04-01"
-source: "https://www.lexfind.ch/tolv/106203/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/106210/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20220"
 format: "pdf"
 ---
@@ -14,16 +14,17 @@ format: "pdf"
 
 Personentransportverordnung (PTV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 36 der Verordnung des Bundesrates vom 25. November 1998 über die
-Personenbeförderungskonzession (VPK [SR 744.11] ), [Ingress Fassung vom 29. 1. 2003]
+gestützt auf Artikel 36 der Verordnung des Bundesrates vom 4. November 2009 über die
+Personenbeförderung (VPB [SR 745.11]), [Ingress Fassung vom 21. 12. 2011]
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
 I. Zuständigkeiten und Bewilligungsvoraussetzungen
 Art. 1 [Fassung vom 29. 1. 2003]
 Zweck,
 Geltungsbereich
-Diese Verordnung regelt die Erteilung von kantonalen Personentransportbewilligungen (Art. 6 Abs. 2 und
-Art. 32 bis 36 VPK [SR 744.11] ).
+Diese Verordnung regelt die Erteilung von kantonalen Personentransportbewilligungen (Art. 7 und 30 VPB
+[Fassung vom 21. 12. 2011] ).
+
 Art. 2
 Zuständige Behörden
 1 Das Amt für öffentlichen Verkehr (AÖV) ist zuständig für die Erteilung, Erneuerung, Übertragung,
@@ -36,8 +37,8 @@ Art. 3
 Bewilligungserfordernis und -voraussetzungen
 1 Das Bundesrecht regelt, für welche Personenbeförderungen eine kantonale
 
-Personentransportbewilligung nötig ist und unter welchen Voraussetzungen sie erteilt wird (Art. 6 Abs. 2
-und Art. 32 VPK [SR 744.11] ). [Fassung vom 29. 1. 2003]
+Personentransportbewilligung nötig ist und unter welchen Voraussetzungen sie erteilt wird (Art. 7 und 30
+VPB [Fassung vom 21. 12. 2011] ). [Fassung vom 29. 1. 2003]
 2 Mit der Bewilligung können Bedingungen und Auflagen verbunden werden.
 
 Art. 4
@@ -60,33 +61,48 @@ Gesuche
 
 Exemplaren dem AÖV spätestens drei Monate vor dem Zeitpunkt, auf welchen die Fahrten aufgenommen
 werden sollen, einzureichen.
+
 2 Die Gesuche haben zu enthalten
 
 a
-b
-c
-d
-e
 
 Namen, Vornamen und Wohnadresse oder Firma, Sitz und Adresse der oder des
 Gesuchstellenden,
+
+b
+
 die Begründung des Bedürfnisses für die beantragte Verkehrsverbindung,
+
+c
+
 eine topografische Karte mit Angabe der vorgesehenen Fahrstrecken, Angabe und Bezeichnung
 der Haltestellen und Angabe der Entfernungen,
+
+d
+
 Angaben, ob die Linie ganzjährig oder nur während einer bestimmten Zeitspanne des Jahres
 geführt wird,
+
+e
+
 die Bezeichnung der zum Einsatz vorgesehenen Fahrzeuge und Schiffe (Marke, Typ, Jahrgang,
 Platzzahl), soweit sie nicht bereits im konzessionierten Verkehr eingesetzt werden, [Fassung vom
 29. 1. 2003]
 
 f
-g
-h
-i
 
 den Zeitpunkt der vorgesehenen Betriebsaufnahme,
+
+g
+
 die gewünschte Bewilligungsdauer,
+
+h
+
 den Fahrplan und den Tarif, [Fassung vom 29. 1. 2003]
+
+i
+
 bei Durchführung des Transportdienstes durch Dritte (Art. 4a) deren Namen, Vornamen und
 Wohnadresse oder Firma, Sitz und Adresse. [Eingefügt am 29. 1. 2003]
 
@@ -101,8 +117,8 @@ Aufnahme des Fahrbetriebs
 Der Fahrbetrieb darf erst aufgenommen werden, wenn die Bewilligung erteilt ist.
 Art. 8 [Fassung vom 29. 1. 2003]
 Technische und persönliche Vorschriften
-Fahrzeuge, Schiffe und deren Führerinnen und Führer müssen die Anforderungen der Gesetzgebung über
-die entsprechenden Verkehrsträger und deren Führung erfüllen.
+Fahrzeuge, Schiffe und deren Führerinnen und Führer müssen die Anforderungen der Gesetzgebung
+über die entsprechenden Verkehrsträger und deren Führung erfüllen.
 Art. 9
 Gebühren
 Die Gebühren werden nach Zeitaufwand bemessen und richten sich nach der Verordnung vom 22.
@@ -121,10 +137,10 @@ entschieden.
 
 das AÖV.
 Art. 12
+
 Vollzug
 Das AÖV vollzieht diese Verordnung.
 Art. 13
-
 Änderung eines Erlasses
 Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21]
 (Gebührenverordnung; GebV) wird wie folgt geändert:
@@ -136,6 +152,10 @@ Im Namen des Regierungsrates
 Die Präsidentin: Zölch
 Der Staatsschreiber: Nuspliger
 Anhang
-17. 9. 1997 V BAG 97–75, in Kraft am 1. 1. 1998
-Änderung
-29. 1. 2003 V BAG 03–25, in Kraft am 1. 4. 2003
+17.9.1997 V
+BAG 97–75, in Kraft am 1. 1. 1998
+Änderungen
+29.1.2003 V
+BAG 03–25, in Kraft am 1. 4. 2003
+21.12.2011 V
+über das Angebot im öffentlichen Verkehr, BAG 12–13 (II.), in Kraft am 1. 3. 2012
