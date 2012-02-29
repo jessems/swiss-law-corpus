@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Bundesgesetz vom 3. Oktober 2003 über die Schweizerische Nationalbank (Nationalbankgesetz, NBG)"
 short: "NBG"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20090101-de-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20120301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20120301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 951.11
 
 (Nationalbankgesetz, NBG)
-vom 3. Oktober 2003 (Stand am 1. Januar 2009)
+vom 3. Oktober 2003 (Stand am 1. März 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 99, 100 und 123 der Bundesverfassung1,
@@ -159,10 +159,9 @@ Art. 9
 
 Geschäfte mit Finanzmarktteilnehmern
 
-1 Zur
+1 Zur Erfüllung der geld- und währungspolitischen Aufgaben nach Artikel 5 Absät-
 
-Erfüllung der geld- und währungspolitischen Aufgaben nach Artikel 5
-Absätze 1 und 2 kann die Nationalbank:
+ze 1 und 2 kann die Nationalbank:
 a.
 
 für Banken und andere Finanzmarktteilnehmer verzinsliche und unverzinsliche Konten führen und Vermögenswerte in Verwahrung nehmen;
@@ -189,10 +188,9 @@ f.
 
 die in diesem Artikel bezeichneten Vermögenswerte halten und verwalten.
 
-2 Die
+2 Die Nationalbank legt die allgemeinen Bedingungen fest, zu denen sie die Ge-
 
-Nationalbank legt die allgemeinen Bedingungen fest, zu denen sie die
-Geschäfte nach Absatz 1 abschliesst.
+schäfte nach Absatz 1 abschliesst.
 Art. 10
 
 Geschäfte mit anderen Zentralbanken und mit internationalen
@@ -258,7 +256,7 @@ fonds und Vertretungen ausländischer Anlagefonds sind verpflichtet, der Nationa
 4
 
 Fassung gemäss Anhang Ziff. 13 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007,
-in Kraft seit 1. Jan. 2009 (SR 956.1).
+in Kraft seit 1. Jan. 2009 (AS 2008 5207 5205; BBl 2006 2829).
 
 Nationalbankgesetz
 
@@ -496,7 +494,7 @@ Aktien ausstellen. Zudem kann sie auf den Druck und die Auslieferung von Aktienu
 
 Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung
 von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002 (AS 2006 3459) zu interpretieren beziehungsweise umzurechnen.
+13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 SR 313.0
 
 Nationalbankgesetz
@@ -834,14 +832,7 @@ sechs Jahre. Die Wiederwahl ist möglich.
 3 Der Bundesrat bezeichnet die Präsidentin oder den Präsidenten und die Vizepräsi-
 
 dentin oder den Vizepräsidenten des Direktoriums.
-Art. 44
 
-Voraussetzungen
-
-1 Ins Direktorium gewählt werden können Persönlichkeiten mit einwandfreiem Ruf
-
-und mit ausgewiesenen Kenntnissen in Währungs-, Bank- und Finanzfragen. Sie
-müssen zudem das Schweizer Bürgerrecht haben und in der Schweiz wohnhaft sein.
 10
 
 SR 172.220.1
@@ -849,9 +840,16 @@ SR 172.220.1
 13
 
 951.11
+Art. 44
 
 Kredit
 
+Voraussetzungen
+
+1 Ins Direktorium gewählt werden können Persönlichkeiten mit einwandfreiem Ruf
+
+und mit ausgewiesenen Kenntnissen in Währungs-, Bank- und Finanzfragen. Sie
+müssen zudem das Schweizer Bürgerrecht haben und in der Schweiz wohnhaft sein.
 2 Sie dürfen weder eine andere wirtschaftliche Tätigkeit ausüben noch ein eidgenös-
 
 sisches oder kantonales Amt bekleiden. Der Bankrat kann Ausnahmen bewilligen,
@@ -999,13 +997,14 @@ Verfügungen
 
 1 Die Nationalbank erlässt ihre Entscheide nach den Artikeln 15, 18, 20, 22 und 23
 
-in Form einer Verfügung.
+dieses Gesetzes und nach Artikel 8 des Bankengesetzes vom 8. November 193413 in
+Form einer Verfügung.14
 2 Auf
 
 Geldzahlung gerichtete rechtskräftige Verfügungen sind vollstreckbaren
-Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 188913 über
+Urteilen im Sinne von Artikel 80 des Bundesgesetzes vom 11. April 188915 über
 Schuldbetreibung und Konkurs gleichgestellt.
-Art. 5314
+Art. 5316
 
 Rechtspflege
 
@@ -1030,24 +1029,30 @@ Zuständigkeit der Zivilgerichte
 Privatrechtliche Streitigkeiten zwischen der Nationalbank und Dritten unterstehen
 der Zivilgerichtsbarkeit.
 
-7. Kapitel: Schlussbestimmungen
-1. Abschnitt: Aufhebung und Änderung bisherigen Rechts
-Art. 55
-Die Aufhebung und die Änderung bisherigen Rechts finden sich im Anhang.
 12
 13
 14
+15
+16
 
 16
 
 SR 170.32
+SR 952.0
+Fassung gemäss Anhang Ziff. 3 des BG vom 30. Sept. 2011 (Stärkung der Stabilität im
+Finanzsektor), in Kraft seit 1. März 2012 (AS 2012 811; BBl 2011 4717).
 SR 281.1
 Fassung gemäss Anhang Ziff. 142 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
 
 Nationalbankgesetz
 
 951.11
+
+7. Kapitel: Schlussbestimmungen
+1. Abschnitt: Aufhebung und Änderung bisherigen Rechts
+Art. 55
+Die Aufhebung und die Änderung bisherigen Rechts finden sich im Anhang.
 
 2. Abschnitt: Übergangsbestimmungen
 Art. 56
@@ -1060,7 +1065,7 @@ Art. 57
 
 Herabsetzung des Aktienkapitals, Übertragung des Reservefonds
 
-1 Die Artikel 732–735 OR15 sind auf die Herabsetzung des Aktienkapitals der Natio-
+1 Die Artikel 732–735 OR17 sind auf die Herabsetzung des Aktienkapitals der Natio-
 
 nalbank von bisher 50 Millionen Franken auf neu 25 Millionen Franken (Art. 25)
 nicht anwendbar.
@@ -1082,27 +1087,34 @@ anwendbar. Sie dürfen vom letzten eingetragenen Gläubiger zu den Anschaffungsk
 Unterschied mindestens durch jährliche, auf die Laufzeit gleichmässig zu verteilende Abschreibungen zu tilgen. Sind sie niedriger, so darf der Unterschied höchstens
 in jährlich gleichmässigen Beträgen ausgeglichen werden.
 
-3. Abschnitt: Referendum und Inkrafttreten
-Art. 59
-1 Dieses Gesetz untersteht dem fakultativen Referendum.
-2 Der Bundesrat bestimmt das Inkrafttreten.
-
-Datum des Inkrafttretens:16
-Anhang Ziff. II 5 Art. 4: 1. Januar 2005
-alle übrigen Bestimmungen: 1. Mai 2004
-
-15
-16
+17
 
 SR 220
-BRB vom 24. März 2004 (AS 2004 2002)
 
 17
 
 951.11
 
+3. Abschnitt: Referendum und Inkrafttreten
+Art. 59
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Bundesrat bestimmt das Inkrafttreten.
+
+Datum des Inkrafttretens:18
+Anhang Ziff. II 5 Art. 4: 1. Januar 2005
+alle übrigen Bestimmungen: 1. Mai 2004
+
+18
+
+18
+
+BRB vom 24. März 2004
+
 Kredit
 
+Nationalbankgesetz
+
+951.11
 Anhang
 (Art. 55)
 
@@ -1111,129 +1123,42 @@ I
 Folgende Erlasse werden aufgehoben:
 1.
 
-Bundesgesetz vom 21. September 193917 über das eidgenössische Schuldbuch
+Bundesgesetz vom 21. September 193919 über das eidgenössische Schuldbuch
 
 2.
 
-Nationalbankgesetz vom 23. Dezember 195318
+Nationalbankgesetz vom 23. Dezember 195320
 
 3.
 
-Bundesbeschluss vom 26. Juni 193019 über die Beteiligung der Schweizerischen Nationalbank an der Bank für Internationalen Zahlungsausgleich
+Bundesbeschluss vom 26. Juni 193021 über die Beteiligung der Schweizerischen Nationalbank an der Bank für Internationalen Zahlungsausgleich
 
 4.
 
-Bundesbeschluss vom 28. November 199620 über die Erneuerung des ausschliesslichen Rechts der Schweizerischen Nationalbank zur Ausgabe von
+Bundesbeschluss vom 28. November 199622 über die Erneuerung des ausschliesslichen Rechts der Schweizerischen Nationalbank zur Ausgabe von
 Banknoten
 
 II
 Die nachstehenden Erlasse werden wie folgt geändert:
+…23
 
-1. Bundesrechtspflegegesetz vom 16. Dezember 194321
-Art. 98 Bst. abis
-…
-Art. 116 Bst. d
-…
-17
-18
 19
 20
 21
-
-18
+22
+23
 
 [BS 6 10]
 [AS 1954 599, 1979 983, 1993 399, 1997 2252, 1998 2847 Anhang Ziff. 7, 2000 1144
 Anhang Ziff. 4]
 [BS 6 100]
 [BBl 1997 I 821]
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
-767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
-1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
-Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
-1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
-Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
-1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
-Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
-505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
-Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
-2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
-2004 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
-
-Nationalbankgesetz
-
-951.11
-
-2. Obligationenrecht22
-Art. 1028 Abs. 2
-…
-Art. 1118
-…
-
-3. Finanzhaushaltgesetz vom 6. Oktober 198923
-Art. 36 Abs. 3
-…
-
-4. Anlagefondsgesetz vom 18. März 199424
-Art. 64
-Aufgehoben
-Art. 70 Abs. 1 Bst. d
-Aufgehoben
-
-5. Bankengesetz vom 8. November 193425
-Art. 1bis
-…
-Art. 4
-…
-
-22
-23
-
-24
-25
-
-SR 220. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
-Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
-Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 2143. AS 2006 1275 Art. 64]
-[AS 1994 2523, 2000 2355 Anhang Ziff. 27. AS 2006 5379 Anhang Ziff. I]. Siehe heute:
-das Kollektivanlagengesetz vom 23. Juni 2006 (SR 951.31).
-SR 952.0. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Die Änderungen können unter AS 2004 1985 konsultiert werden.
 
 19
 
 951.11
 
-Kredit
-
-5. Abschnitt (Art. 7–9)
-Aufgehoben
-Art. 23bis Abs. 3 und 4
-…
-Art. 46 Abs. 1
-h.
-
-Aufgehoben
-
-i.
-
-…
-
-Art. 48
-…
-Art. 49 Abs. 1 Bst. e
-…
-
-6. Börsengesetz vom 24. März 199526
-Art. 10bis
-…
-Art. 34bis
-…
-
-26
-
 20
 
-SR 954.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
+Kredit
