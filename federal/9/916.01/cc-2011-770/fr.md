@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2012-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120201-fr-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er février 2012)
+du 26 octobre 2011 (Etat le 1er mars 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -1114,8 +1114,8 @@ sur l’élevage (RS 916.310)
 
 17
 
-Mise à jour selon le ch. II de l’O du DFE du 21 nov. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 5313).
+Mise à jour selon le ch. I de l’O du DFE du 20 fév. 2012, en vigueur depuis le
+1er mars 2012 (RO 2012 897).
 
 17
 
@@ -7739,9 +7739,9 @@ Droit de douane par 100 kg brut
 18.70
 18.70
 0.00
-1.40
-1.80
-3.80
+2.50
+3.40
+7.00
 
 Informations complémentaires
 
@@ -7764,8 +7764,6 @@ Numéro tarifaire
 Droit de douane par 100 kg brut
 [1] (CHF)
 
-Informations complémentaires
-
 1702.3048
 1702.4029
 1702.6028
@@ -7775,35 +7773,34 @@ Informations complémentaires
 1702.9024
 1702.9028
 1702.9032
-
-5.50
-3.80
-0.00
-0.00
-0.00
-1.80
-18.70
-18.70
-0.00
-
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-[18-1]
-[18-1]
-non soumis au régime du PGI
-non soumis au régime du PGI
-non soumis au régime du PGI
-[18-1]
-
 1702.9033
 1702.9034
 1702.9038
 
+5.90
+7.00
+0.00
+0.00
+0.00
+3.40
+18.70
+18.70
+0.00
 0.00
 10.00
 10.00
 
+Informations complémentaires
+
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+[18-1]
+[18-1]
+non soumis au régime du PGI
+non soumis au régime du PGI
+non soumis au régime du PGI
+[18-1]
 [18-1]
 non soumis au régime du PGI
 non soumis au régime du PGI
@@ -7840,10 +7837,15 @@ Numéro tarifaire
 2202.9041
 2202.9049
 2204.2121
+2204.2129
+2204.2131
+2204.2139
 
 Droit de douane
 par 100 litres
 [1] (CHF)
+
+300.00
 
 Nombre de kg brut
 non soumis au régime du PGI
@@ -7868,6 +7870,9 @@ complémentaires
 0
 20
 0
+20
+0
+20
 
 22
 22
@@ -7877,6 +7882,7 @@ complémentaires
 22
 22
 23-25
+23-25
 
 57
 
@@ -7884,9 +7890,6 @@ complémentaires
 
 Numéro tarifaire
 
-2204.2129
-2204.2131
-2204.2139
 2204.2141
 2204.2149
 2204.2921
@@ -7905,8 +7908,6 @@ Droit de douane
 par 100 litres
 [1] (CHF)
 
-300.00
-
 108.00
 34.00
 
@@ -7917,10 +7918,6 @@ No du contingent Informations
 tarifaire
 complémentaires
 
-20
-0
-23-25
-20
 0
 23-25
 20
@@ -8015,59 +8012,57 @@ tarifaire
 1008.3031
 1008.4031
 1008.5031
+1008.6020
 18
 
-Droit de
-douane
-par 100 kg
-brut
+Droit de Numéro
+douane par tarifaire
+100 kg brut
 (CHF)
 [1]
 
 6.00
 5.00
-3.00 *
+3.00
 4.85
-3.00 *
+3.00
 0.35
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 0.35
-0.30 *
+0.30
 0.00
 0.00
 2.00
 2.00
 5.00
 0.00
-8.00 *
-12.00
+7.00 *
+9.00 *
 28.35
 51.50
-1.60 *
-1.05 *
+1.40 *
+0.90 *
 45.90
 43.00
-12.00
-12.00
+9.00 *
+9.00 *
 0.00
 3.35
-12.00
-12.00
-12.00
-12.00
-12.00
-12.00
-
-Numéro
-tarifaire
+9.00 *
+9.00 *
+9.00 *
+9.00 *
+9.00 *
+9.00 *
+28.35
 
 0508.0091
 0708.9010
@@ -8110,30 +8105,30 @@ tarifaire
 1008.3039
 1008.4039
 1008.5039
+1008.6041
 
-Droit de
-douane
-par 100 kg
-brut
+Droit de Numéro
+douane par tarifaire
+100 kg brut
 (CHF)
 [1]
 
 6.00
-2.00 *
-0.30 *
-3.00 *
+2.00
+0.30
+3.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-3.00 *
+3.00
 0.35
 0.00
 0.00
@@ -8141,27 +8136,25 @@ brut
 0.00
 5.00
 11.90
-0.80 *
-8.00 *
-12.00
+0.70 *
+7.00 *
+9.00 *
 0.95
 51.00
 42.00
-12.00
+9.00 *
 0.85
-12.00
+9.00 *
 0.00
 3.35
-12.00
+9.00 *
 4.00
 5.00
 0.00
 8.00
-8.00 *
-8.00 *
-
-Numéro
-tarifaire
+7.00 *
+7.00 *
+9.00 *
 
 0511.9110
 0709.9991
@@ -8204,34 +8197,31 @@ tarifaire
 1008.3040
 1008.4040
 1008.5040
+1008.6049
 
-Droit de
-douane
-par 100 kg
-brut
+Droit de Numéro
+douane par tarifaire
+100 kg brut
 (CHF)
 [1]
 
-Numéro
-tarifaire
-
 0.00 0511.9911
-12.00 0712.9070
+9.00 * 0712.9070
 1.25 0713.1091
-0.30 * 0713.2013
-2.00 * 0713.3112
+0.30 0713.2013
+2.00 0713.3112
 4.85 0713.3211
-2.00 * 0713.3292
+2.00 0713.3292
 1.25 0713.3391
-0.20 * 0713.3413
-2.00 * 0713.3512
+0.20 0713.3413
+2.00 0713.3512
 4.85 0713.3911
-2.00 * 0713.3992
+2.00 0713.3992
 0.35 0713.4091
-0.20 * 0713.5014
-3.00 * 0713.6012
+0.20 0713.5014
+3.00 0713.6012
 4.85 0713.9021
-3.00 * 0713.9082
+3.00 0713.9082
 0.00 0714.4010
 0.00 0802.2120
 0.00 0802.3120
@@ -8239,64 +8229,64 @@ tarifaire
 0.00 0813.5092
 3.35 1001.1931
 40.00 1001.9910
-0.80 * 1002.1000
-6.00 * 1002.9040
-3.50 * 1003.9030
-12.00 1003.9059
+0.70 * 1002.1000
+6.00 1002.9040
+3.00 * 1003.9030
+9.00 * 1003.9059
 0.95 1004.9021
 0.00 1004.9040
-3.00 1005.9029
-1.20 1006.1010
+2.25 * 1005.9029
+0.90 * 1006.1010
 0.95 1006.2021
-12.00 1006.3029
+9.00 * 1006.3029
 0.00 1007.9010
 0.10 1008.1010
 0.15 1008.2910
 0.00 1008.3010
 0.25 1008.4010
-0.25 1008.5010
-0.25 1008.6010
+0.20 * 1008.5010
+0.20 * 1008.6010
+8.00 1008.6050
 
 Droit de
-douane
-par 100 kg
-brut
+douane par
+100 kg brut
 (CHF)
 [1]
 
 5.00
-12.00
-3.00 *
+9.00 *
+3.00
 0.35
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 0.35
-0.30 *
-3.00 *
+0.30
+3.00
 4.85
 0.00
 0.00
 0.00
 0.00
 5.00
-12.00
+9.00 *
 28.35
 55.00
-0.60 *
-0.20 *
-7.00 *
+0.60
+0.20
+6.00 *
 0.00
 0.00
 45.90
 0.95
-12.00
+9.00 *
 0.00
 0.95
 0.95
@@ -8305,9 +8295,10 @@ brut
 0.95
 0.95
 57.00
+0.80
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 23 janv. 2012, en vigueur depuis le
-1er fév. 2012 (RO 2012 497).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 20 fév. 2012, en vigueur depuis le
+1er mars 2012 (RO 2012 899).
 
 59
 
@@ -8316,7 +8307,6 @@ Nouvelle teneur selon le ch. I de l’O de l’OFAG du 23 janv. 2012, en vigueur
 Numéro
 tarifaire
 
-1008.6020
 1008.9010
 1101.0051
 1102.9045
@@ -8369,22 +8359,22 @@ tarifaire
 1207.9116
 1207.9923
 1207.9981
+1207.9986
+1209.1010
 
 60
 
 Agriculture
 
-Droit de
-douane
-par 100 kg
-brut
+Droit de Numéro
+douane par tarifaire
+100 kg brut
 (CHF)
 [1]
 
-28.35
 0.95
-13.00 *
-11.00 *
+12.00 *
+11.00
 4.85
 4.85
 10.35
@@ -8405,7 +8395,7 @@ brut
 5.00
 0.10
 0.10
-51.00 *
+51.00
 8.00
 0.10
 82.85
@@ -8434,11 +8424,9 @@ brut
 0.10
 50.05
 12.00
+0.10
+4.00
 
-Numéro
-tarifaire
-
-1008.6041
 1008.9035
 1101.0059
 1102.9046
@@ -8491,28 +8479,28 @@ tarifaire
 1207.9117
 1207.9924
 1207.9983
+1207.9987
+1209.2911
 
-Droit de
-douane
-par 100 kg
-brut
+Droit de Numéro
+douane par tarifaire
+100 kg brut
 (CHF)
 [1]
 
-12.00
-12.00
-10.00 *
 9.00 *
-13.00 *
-17.00
+9.00 *
 9.00
-15.00 *
 12.00 *
+14.00 *
+9.00
+14.00 *
 12.00
-15.00 *
 12.00
-12.00 *
-15.00 *
+14.00 *
+12.00
+11.00 *
+14.00 *
 4.00
 12.00
 0.00
@@ -8552,11 +8540,9 @@ brut
 0.10
 42.90
 0.10
+0.10
+8.00
 
-Numéro
-tarifaire
-
-1008.6049
 1008.9037
 1102.2020
 1102.9052
@@ -8609,20 +8595,17 @@ tarifaire
 1207.9921
 1207.9925
 1207.9984
+1208.1010
+1209.2912
 
-Droit de
-douane
-par 100 kg
-brut
+Droit de Numéro
+douane par tarifaire
+100 kg brut
 (CHF)
 [1]
 
-Numéro
-tarifaire
-
-8.00 * 1008.6050
-8.00 * 1008.9040
-14.00 1102.9013
+7.00 * 1008.9040
+11.00 * 1102.9013
 3.00 1102.9062
 38.00 1103.1192
 38.00 1103.1912
@@ -8635,7 +8618,7 @@ tarifaire
 10.35 1104.2923
 10.35 1104.2993
 10.35 1104.3093
-6.00 * 1106.2010
+6.00 1106.2010
 3.00 1107.1091
 5.00 1107.2091
 0.00 1108.1210
@@ -8673,28 +8656,28 @@ tarifaire
 6.00 1207.9922
 0.10 1207.9926
 71.85 1207.9985
+0.00 1208.9010
+0.80 1209.9911
 
 Droit de
-douane
-par 100 kg
-brut
+douane par
+100 kg brut
 (CHF)
 [1]
 
-0.80 *
-0.25
-11.00 *
-13.00 *
-13.00 *
+0.20 *
+11.00
 12.00 *
+12.00 *
+12.00
 1.00
-13.00 *
-15.00 *
-13.00 *
-19.00 *
+12.00 *
+14.00 *
+12.00 *
+18.00 *
 11.00
 2.00
-18.00 *
+17.00 *
 0.00
 1.00
 0.00
@@ -8734,6 +8717,8 @@ brut
 0.10
 0.10
 64.65
+0.00
+15.00
 
 916.01
 
@@ -8742,8 +8727,6 @@ Ordonnance sur les importations agricoles
 Numéro
 tarifaire
 
-1207.9986
-1209.1010
 1209.9912
 1212.9291
 1213.0091
@@ -8778,19 +8761,16 @@ tarifaire
 2309.9089
 3823.1110
 
-Droit de
-douane
-par 100 kg
-brut
+Droit de Numéro
+douane par tarifaire
+100 kg brut
 (CHF)
 [1]
 
-0.10
-4.00
 1.50
 0.00
 0.00
-0.00 *
+0.00
 0.00
 0.00
 0.00
@@ -8817,15 +8797,10 @@ brut
 0.00
 6.00
 0.00
-5.70 *
-5.70 *
+4.55 *
+4.55 *
 0.00
 
-Numéro
-tarifaire
-
-1207.9987
-1209.2911
 1209.9991
 1212.9310
 1213.0099
@@ -8860,15 +8835,12 @@ tarifaire
 3505.1010
 3823.1210
 
-Droit de
-douane
-par 100 kg
-brut
+Droit de Numéro
+douane par tarifaire
+100 kg brut
 (CHF)
 [1]
 
-0.10
-8.00
 16.00
 0.00
 1.00
@@ -8896,18 +8868,13 @@ brut
 4.00
 0.00
 0.00
-0.00 *
+0.00
 13.00
 10.00
 0.00
 0.00
 5.00
 
-Numéro
-tarifaire
-
-1208.1010
-1209.2912
 1212.2910
 1212.9410
 1214.1010
@@ -8942,24 +8909,18 @@ tarifaire
 3505.2010
 3823.1910
 
-Droit de
-douane
-par 100 kg
-brut
+Droit de Numéro
+douane par tarifaire
+100 kg brut
 (CHF)
 [1]
 
-Numéro
-tarifaire
-
-0.00 1208.9010
-0.80 1209.9911
 4.00 1212.9110
 11.00 1212.9920
-2.00 * 1214.9011
+2.00 1214.9011
 0.00 1501.1019
 0.00 1501.9019
-0.00 * 1502.9012
+0.00 1502.9012
 0.00 1504.2010
 12.00 1506.0011
 0.00 1507.9011
@@ -8981,22 +8942,19 @@ tarifaire
 0.00 2303.1011
 11.00 2303.3010
 1.00 2306.2010
-0.00 * 2306.5010
+0.00 2306.5010
 2.00 2308.0020
 10.00 2308.0060
-162.20 * 2309.9082
+162.10 * 2309.9082
 13.00 3809.1010
 0.00
 
 Droit de
-douane
-par 100 kg
-brut
+douane par
+100 kg brut
 (CHF)
 [1]
 
-0.00
-15.00
 7.00
 0.00
 0.00
@@ -9026,12 +8984,12 @@ brut
 0.00
 0.00
 4.00
-0.00 *
-5.70 *
+0.00
+4.55 *
 19.00
 
 [1] Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
-sont signalés par un astérisque «*».
+sont signalés par un astérisque («*»).
 
 61
 
