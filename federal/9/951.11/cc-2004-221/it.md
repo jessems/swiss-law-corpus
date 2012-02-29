@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Legge federale del 3 ottobre 2003 sulla Banca nazionale svizzera (Legge sulla Banca nazionale, LBN)"
 short: "LBN"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20090101-it-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20120301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla Banca nazionale svizzera
 951.11
 
 (Legge sulla Banca nazionale, LBN)
-del 3 ottobre 2003 (Stato 1° gennaio 2009)
+del 3 ottobre 2003 (Stato 1° marzo 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 99, 100 e 123 della Costituzione federale1;
@@ -262,18 +262,19 @@ tenuti a fornire alla Banca nazionale dati statistici sulla loro attività.
 2 Ove sia necessario per analizzare l’evoluzione sui mercati finanziari, per ottenere
 
 una visione d’assieme del traffico dei pagamenti, per allestire la bilancia dei pagamenti o la statistica delle attività sull’estero, la Banca nazionale può raccogliere dati
-statistici sull’attività di altre persone fisiche o giuridiche, in particolare di compagnie
 4
 
 4
 
 Nuovo testo giusta il n. 13 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità
-federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RS 956.1).
+federale di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207;
+FF 2006 2625).
 
 Legge sulla Banca nazionale
 
 951.11
 
+statistici sull’attività di altre persone fisiche o giuridiche, in particolare di compagnie
 di assicurazione, di istituzioni della previdenza professionale, di società di investimento e di società holding, di esercenti di sistemi di pagamento e di sistemi di
 gestione delle operazioni su titoli secondo l’articolo 19 capoverso 1, nonché della
 Posta.
@@ -322,7 +323,7 @@ monete, le banconote e gli averi in giroconto presso la Banca nazionale che le b
 
 breve scadenza in franchi svizzeri delle banche. Si considerano a breve scadenza gli
 impegni a vista o di una durata residua di tre mesi al massimo, come pure gli impegni nei confronti della clientela sotto forma di risparmio o di investimento (senza gli
-averi della previdenza vincolata). Purché lo scopo della legge lo consenta, determi5
+5
 
 RS 235.1
 
@@ -332,7 +333,7 @@ RS 235.1
 
 Credito
 
-nate categorie di impegni possono essere esentate parzialmente o totalmente dall’obbligo delle riserve minime.
+averi della previdenza vincolata). Purché lo scopo della legge lo consenta, determinate categorie di impegni possono essere esentate parzialmente o totalmente dall’obbligo delle riserve minime.
 3 La Banca nazionale applica per analogia le disposizioni sulle riserve minime ai
 
 gruppi di banche che detengono liquidità in modo collettivo. Può esigere dai conglomerati bancari il mantenimento delle riserve minime su base consolidata.
@@ -383,14 +384,15 @@ Collaborazione con le autorità di vigilanza e di sorveglianza
 1 Nella sorveglianza dei sistemi di pagamento e di gestione delle operazioni su titoli
 
 la Banca nazionale collabora con la competente autorità svizzera di vigilanza sui
-mercati finanziari. Coordina la sua attività con quella di questa autorità e sente
-quest’ultima prima di emanare una raccomandazione o di pronunciare una decisione.
+
 6
 
 Legge sulla Banca nazionale
 
 951.11
 
+mercati finanziari. Coordina la sua attività con quella di questa autorità e sente
+quest’ultima prima di emanare una raccomandazione o di pronunciare una decisione.
 2 Per sorvegliare i sistemi di pagamento e di gestione delle operazioni su titoli dai
 
 quali risultano rischi per la stabilità del sistema finanziario, la Banca nazionale può:
@@ -440,7 +442,6 @@ monetario ai crediti interbancari del medesimo periodo di tempo.
 
 dal quale risultano rischi per la stabilità del sistema finanziario non adempie le
 esigenze minime prescritte, la Banca nazionale ne informa le competenti autorità
-svizzere ed estere di vigilanza o sorveglianza. Essa osserva nella fattispecie le condizioni di cui all’articolo 21 capoverso 2 lettera b. Inoltre la Banca nazionale può:
 
 7
 
@@ -448,6 +449,7 @@ svizzere ed estere di vigilanza o sorveglianza. Essa osserva nella fattispecie l
 
 Credito
 
+svizzere ed estere di vigilanza o sorveglianza. Essa osserva nella fattispecie le condizioni di cui all’articolo 21 capoverso 2 lettera b. Inoltre la Banca nazionale può:
 a.
 
 rifiutare all’esercente l’apertura di un conto a vista o denunciare un conto a
@@ -512,7 +514,7 @@ registro delle azioni. Il Consiglio di banca disciplina i dettagli dell’iscriz
 
 A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
 la chiave di conversione dell’art. 333 cpv. 2–6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459).
+della LF del 13. dic. 2002 (RU 2006 3459; FF 1999 1669).
 RS 313.0
 
 Legge sulla Banca nazionale
@@ -989,18 +991,24 @@ Art. 52
 
 Decisioni
 
-1 La Banca nazionale emana la sue decisioni secondo gli articoli 15, 18, 20, 22 e 23
+1 La Banca nazionale emana sotto forma di decisioni impugnabili le decisioni di cui
 
-sotto forma di decisioni impugnabili.
+agli articoli 15, 18, 20, 22 e 23 della presente legge e di cui all’articolo 8 della legge
+dell’8 novembre 193413 sulle banche.14
 2 Le decisioni passate in giudicato che ordinano il pagamento di somme di denaro
 
 sono assimilate alle decisioni esecutive ai sensi dell’articolo 80 della legge federale
-dell’11 aprile 188913 sulla esecuzione e sul fallimento.
+dell’11 aprile 188915 sulla esecuzione e sul fallimento.
 
 12
 13
+14
+15
 
 RS 170.32
+RS 952.0
+Nuovo testo giusta il n. 3 dell'all. alla LF del 30 set. 2011 (Rafforzamento della stabilità
+nel settore finanziario), in vigore dal 1° mar. 2012 (RU 2012 811; FF 2011 4211).
 RS 281.1
 
 15
@@ -1009,7 +1017,7 @@ RS 281.1
 
 Credito
 
-Art. 5314
+Art. 5316
 
 Giurisdizione
 
@@ -1052,7 +1060,7 @@ Art. 57
 
 Riduzione del capitale azionario, trasferimento del fondo di riserva
 
-1 Gli articoli 732–735 CO15 non sono applicabili alla riduzione del capitale azionario
+1 Gli articoli 732–735 CO17 non sono applicabili alla riduzione del capitale azionario
 
 della Banca nazionale dagli attuali 50 milioni di franchi a 25 milioni di franchi
 (art. 25).
@@ -1060,13 +1068,13 @@ della Banca nazionale dagli attuali 50 milioni di franchi a 25 milioni di franch
 
 capoverso 1.
 
-14
-15
+16
+17
 
 16
 
 Nuovo testo giusta il n. 142 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 220
 
 Legge sulla Banca nazionale
@@ -1094,12 +1102,12 @@ Art. 59
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:16 1° maggio 2004
+Data dell’entrata in vigore:18 1° maggio 2004
 Allegato n. II/5 art. 4: 1° gennaio 2005
 
-16
+18
 
-DCF del 24 mar. 2004 (RU 2004 2002)
+DCF del 24 mar. 2004
 
 17
 
@@ -1115,36 +1123,31 @@ I
 I seguenti atti legislativi sono abrogati:
 1.
 
-legge federale del 21 settembre 193917 che istituisce un libro del debito della
+legge federale del 21 settembre 193919 che istituisce un libro del debito della
 Confederazione;
 
 2.
 
-legge federale del 23 dicembre 195318 sulla Banca nazionale;
+legge federale del 23 dicembre 195320 sulla Banca nazionale;
 
 3.
 
-decreto federale del 26 giugno 193019 sulla partecipazione della Banca
+decreto federale del 26 giugno 193021 sulla partecipazione della Banca
 nazionale svizzera alla Banca dei pagamenti internazionali;
 
 4.
 
-decreto federale del 28 novembre 199620 concernente il rinnovo del privilegio d’emissione della Banca nazionale svizzera.
+decreto federale del 28 novembre 199622 concernente il rinnovo del privilegio d’emissione della Banca nazionale svizzera.
 
 II
 Gli atti legislativi qui appresso sono modificati come segue:
+...23
 
-1. Legge federale del 16 dicembre 194321 sull’organizzazione giudiziaria
-Art. 98 lett. abis
-…
-Art. 116 lett. d
-…
-
-17
-18
 19
 20
 21
+22
+23
 
 18
 
@@ -1153,86 +1156,4 @@ Art. 116 lett. d
 2000 1144 all. n. 4]
 [CS 6 102]
 [FF 1997 I 755].
-[CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b
-784, 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42,
-1980 31 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886
-art. 36 n. 1, 1986 926 art. 59 n. 1, 1987 226 n. II 1 1665 n. II, 1988 1776 all. II 1,
-1989 504 art. 33 let. a, 1990 938 n. III cpv. 5, 1992 288, 1993 274 art. 75 n. 1 1945
-all. n. 1, 1995 1227 all. n. 3 4093 all. n. 4, 1996 508 art. 36 750 art. 17 1445 all. n. 2 1498
-all. n. 2, 1997 1155 all. n. 6 2465 all. n. 5, 1998 2847 all. n. 3 3033 all. n. 2, 1999 1118
-all. n. 1 3071 n. I 2, 2000 273 all. n. 6 416 n. I 2 505 n. I 1 2355 all. n. 1 2719, 2001 114
-n. I 4 894 art. 40 n. 3 1029 art. 11 cpv. 2, 2002 863 art. 35 1904 art. 36 n. 1 2767
-n. II 3988 all. n. 1, 2003 2133 all. n. 7 3543 all. n. II 4 lett. a 4557 all. n. II 1, 2004 4719
-all. n. II 1, 2005 5685 all. n. 7. RU 2006 1205 art. 131 cpv. 1].
-
-Legge sulla Banca nazionale
-
-951.11
-
-2. Codice delle obbligazioni22
-Art. 1028 cpv. 2
-…
-Art. 1118
-…
-
-3. Legge federale del 6 ottobre 198923 sulle finanze della Confederazione
-Art. 36 cpv. 3
-…
-
-4. Legge federale del 18 marzo 199424 sui fondi di investimento
-Art. 64 e 70 cpv. 1 lett. d
-Abrogati
-
-5. Legge dell’8 novembre 193425 sulle banche
-Art. 1bis
-…
-Art. 4
-…
-Capo quinto (art. 7–9)
-Abrogato
-Art. 23bis cpv. 3 e 4
-…
-22
-23
-
-24
-25
-
-RS 220. Le modifiche qui appresso sono inserite nel codice menzionato.
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
-art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
-2003 535 4265 5191, 2004 1633 n. I 6 2143. RU 2006 1275 art. 64]
-[RU 1994 2523, 2000 2355 all. n. 27, 2006 2197 all. n. 135. RU 2006 5379 all. n . I].
-RS 952.0. Le modifiche qui appresso sono inserite nella L menzionata.
-
-19
-
-951.11
-
-Credito
-
-Art. 46 cpv. 1
-h.
-
-abrogata
-
-i.
-
-…
-
-Art. 48
-…
-Art. 49 cpv. 1 lett. e
-…
-
-6. Legge del 24 marzo 199526 sulle borse
-Art. 10bis
-…
-Art. 34bis
-…
-
-26
-
-20
-
-RS 954.1. Le modifiche qui appresso sono inserite nella L menzionata.
+Le mod. possono essere consultate alla RU 2004 1985.

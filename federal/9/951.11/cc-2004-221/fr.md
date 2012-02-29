@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/221"
 title: "Loi fédérale du 3 octobre 2003 sur la Banque nationale suisse (Loi sur la Banque nationale, LBN)"
 short: "LBN"
 lang: "fr"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20090101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20090101-fr-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/221/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-221-20120301-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la Banque nationale suisse
 951.11
 
 (Loi sur la Banque nationale, LBN)
-du 3 octobre 2003 (Etat le 1er janvier 2009)
+du 3 octobre 2003 (Etat le 1er mars 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 99, 100 et 123 de la Constitution1,
@@ -276,7 +276,8 @@ tion des fonds de placement suisses et les représentants des fonds de placement
 4
 
 Nouvelle teneur selon le ch. 13 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207 5205;
+FF 2006 2741).
 
 Loi sur la Banque nationale
 
@@ -489,9 +490,9 @@ refuser à l’exploitant l’ouverture d’un compte à vue ou dénoncer un com
 
 b.
 
-si l’exploitant refuse de se soumettre à une décision exécutoire, publier
-celle-ci dans la Feuille officielle suisse du commerce ou la porter de toute
-autre manière à la connaissance du public; une telle mesure doit être précédée d’une mise en demeure.
+si l’exploitant refuse de se soumettre à une décision exécutoire, publier celle-ci dans la Feuille officielle suisse du commerce ou la porter de toute autre
+manière à la connaissance du public; une telle mesure doit être précédée
+d’une mise en demeure.
 
 Art. 24
 
@@ -525,8 +526,8 @@ dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administra
 8
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459).
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal, dans la teneur de la LF du
+13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 RS 313.0
 
 Loi sur la Banque nationale
@@ -870,16 +871,6 @@ de la Banque nationale.
 
 d’organisation n’attribuent pas à un autre organe.
 
-10
-
-RS 172.220.1
-
-13
-
-951.11
-
-Instituts de crédit
-
 Section 4
 
 Direction générale
@@ -891,6 +882,16 @@ Nomination et durée du mandat
 1 La direction générale est composée de trois membres. Ces derniers sont assistés de
 
 suppléants.
+10
+
+RS 172.220.1
+
+13
+
+951.11
+
+Instituts de crédit
+
 2 Les membres de la direction générale et leurs suppléants sont nommés par le
 
 Conseil fédéral sur proposition du conseil de banque. Ils sont nommés pour six ans.
@@ -949,11 +950,7 @@ c.
 
 elle statue sur le placement des actifs;
 
-Loi sur la Banque nationale
-
 d.
-
-951.11
 
 elle exerce les attributions en matière de politique monétaire définies au
 chap. 3;
@@ -966,7 +963,11 @@ f.
 
 elle fixe les salaires du personnel des sièges, des succursales et des représentations; ce personnel est engagé par contrat de droit privé;
 
+Loi sur la Banque nationale
+
 g.
+
+951.11
 
 elle désigne les employés auxquels elle confère la procuration ou le mandat
 commercial.
@@ -1016,6 +1017,10 @@ mandat ou leurs rapports de travail ont pris fin.
 3 Toute personne qui viole le secret de fonction ou le secret d’affaires est punie de
 
 l’emprisonnement ou de l’amende.
+4 N’est pas punissable la personne qui a divulgué un secret avec le consentement
+
+écrit de l’autorité supérieure.
+
 11
 
 RS 220
@@ -1026,9 +1031,6 @@ RS 220
 
 Instituts de crédit
 
-4 N’est pas punissable la personne qui a divulgué un secret avec le consentement
-
-écrit de l’autorité supérieure.
 Art. 50
 
 Echange d’informations
@@ -1056,12 +1058,12 @@ Décisions
 
 1 Les décisions prises par la Banque nationale en vertu des art. 15, 18, 20, 22 et 23
 
-sont rendues sous la forme de décisions sujettes à recours.
+de la présente loi, ainsi que de l’art. 8 de la loi du 8 novembre 1934 sur les banques13, sont rendues sous la forme de décisions sujettes à recours.14
 2 Les décisions entrées en force qui ordonnent le paiement d’une somme d’argent
 
 sont assimilées à des jugements exécutoires au sens de l’art. 80 de la loi fédérale du
-11 avril 1889 sur la poursuite pour dettes et la faillite13.
-Art. 5314
+11 avril 1889 sur la poursuite pour dettes et la faillite15.
+Art. 5316
 
 Voies de droit
 
@@ -1081,29 +1083,39 @@ des art. 41 et 45.
 
 sant la Confédération aux cantons au sujet de la convention sur la répartition du
 bénéfice visée à l’art. 31.
+
+12
+13
+14
+
+15
+16
+
+16
+
+RS 170.32
+RS 952.0
+Nouvelle teneur selon le ch. 3 de l’annexe à la LF du 30 sept. 2011 (Renforcement de la
+stabilité dans le secteur financier), en vigueur depuis le 1er mars 2012 (RO 2012 811;
+FF 2011 4365).
+RS 281.1
+Nouvelle teneur selon le ch. 142 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
+FF 2001 4000).
+
+Loi sur la Banque nationale
+
 Art. 54
+
+951.11
 
 Juridiction civile
 
 Les contestations de droit privé entre la Banque nationale et les tiers ressortissent
 aux tribunaux civils.
-12
-13
-14
-
-16
-
-RS 170.32
-RS 281.1
-Nouvelle teneur selon le ch. 142 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
-
-Loi sur la Banque nationale
 
 Chapitre 7
 Section 1
-
-951.11
 
 Dispositions finales
 Abrogation et modification du droit en vigueur
@@ -1126,7 +1138,7 @@ Art. 57
 
 Réduction du capital-actions et transfert du fonds de réserve
 
-1 Les art. 732 à 735 CO15 ne sont pas applicables à la réduction du capital-actions de
+1 Les art. 732 à 735 CO17 ne sont pas applicables à la réduction du capital-actions de
 
 la Banque nationale, qui passe de 50 millions à 25 millions de francs (art. 25).
 2 Le fonds de réserve est transféré aux provisions visées à l’art. 30, al. 1.
@@ -1147,7 +1159,7 @@ prix d’acquisition. Si celui-ci est plus élevé que la valeur de remboursemen
 S’il est inférieur, la différence peut, tout au plus, être répartie sur le nombre d’années
 à courir jusqu’à l’échéance.
 
-15
+17
 
 RS 220
 
@@ -1165,14 +1177,14 @@ Art. 59
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:16 1er mai 2004
+Date de l’entrée en vigueur:18 1er mai 2004
 Annexe ch. II/5 art. 4: 1er janvier 2005
-
-16
 
 18
 
-ACF du 24 mars 2004 (RO 2004 2002)
+18
+
+ACF du 24 mars 2004
 
 Loi sur la Banque nationale
 
@@ -1185,134 +1197,43 @@ I
 Les actes mentionnés ci-après sont abrogés:
 1.
 
-la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération17;
+la loi fédérale du 21 septembre 1939 sur le livre de la dette de la Confédération19;
 
 2.
 
-la loi du 23 décembre 1953 sur la Banque nationale18;
+la loi du 23 décembre 1953 sur la Banque nationale20;
 
 3.
 
 l’arrêté fédéral du 26 juin 1930 sur la participation de la Banque nationale
-suisse à la Banque des Règlements Internationaux19;
+suisse à la Banque des Règlements Internationaux21;
 
 4.
 
 l’arrêté fédéral du 28 novembre 1996 renouvelant le privilège d’émission de
-la Banque nationale suisse20.
+la Banque nationale suisse22.
 
 II
 Les actes mentionnés ci-après sont modifiés comme suit:
+…23
 
-1. Loi fédérale d’organisation judiciaire du 16 décembre 194321
-Art. 98, let. abis
-…
-Art. 116, let. d
-…
-
-17
-18
 19
 20
 21
+22
+23
 
 [RS 6 10]
 [RO 1954 613, 1979 983 1376, 1993 399, 1997 2252, 1998 2847 annexe ch. 7,
 2000 1144 annexe ch. 4]
 [RS 6 102]
 [FF 1997 I 792]
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
-ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
-2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
-894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 1904 art. 36 ch. 1 2767 ch. II 3988
-annexe ch. 1, 2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1,
-2004 4719 annexe ch. II 1, 2005 5685 annexe ch. 7. RO 2006 1205 art. 131 al. 1]
+Les mod. peuvent être consultées au RO 2004 1985.
 
 19
 
 951.11
 
-Instituts de crédit
-
-2. Code des obligations22
-Art. 1028, al. 2
-…
-Art. 1118
-…
-
-3. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération23
-Art. 36, al. 3
-…
-
-4. Loi fédérale du 18 mars 1994 sur les fonds de placement24
-Art. 64
-Abrogé
-Art. 70, al. 1, let. d
-Abrogée
-
-5. Loi du 8 novembre 1934 sur les banques25
-Art. 1bis
-…
-Art. 4
-…
-Chapitre V (art. 7 à 9)
-Abrogé
-22
-23
-
-24
-25
-
 20
-
-RS 220. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
-ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
-2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
-2004 1633 ch. I 6 2143]
-[RO 1994 2523, 2000 2355 annexe ch. 27. RO 2006 5379 annexe ch. I]
-RS 952.0. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-Loi sur la Banque nationale
-
-951.11
-
-Art. 23bis, al. 3 et 4
-…
-Art. 46, al. 1
-h.
-
-abrogée
-
-i.
-
-…
-
-Art. 48
-...
-Art. 49, al. 1, let. e
-…
-
-6. Loi du 24 mars 1995 sur les bourses26
-Art. 10bis
-…
-Art. 34bis
-…
-
-26
-
-RS 954.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-
-21
-
-951.11
-
-22
 
 Instituts de crédit
