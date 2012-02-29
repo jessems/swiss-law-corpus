@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "143.112"
 title: "Vollziehungsverordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/73128/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/73131/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14464"
 format: "pdf"
 ---
@@ -38,8 +38,7 @@ persönlichen Vorsprache mittels Internet oder Telefon übermittelt
 werden.
 3 Die antragstellende Person kann eine digitale Fotografie mitbringen. Die ausstellende Behörde prüft die Qualität der Fotografie und
 entscheidet endgültig, ob diese den Anforderungen genügt.
-4
-Das weitere Verfahren richtet sich nach den Bestimmungen des
+4 Das weitere Verfahren richtet sich nach den Bestimmungen des
 Bundesrechts.
 
 Amtsblatt 2009, S. 1809
@@ -90,10 +89,10 @@ ordentlichen
 Pass und die
 Identitätskarte
 
-1
-Der nach Abzug der Produktionskosten und des Anteils des Bundes verbleibende Ertrag aus der Gebühr für den Ausweis fällt an
+1 Der nach Abzug der Produktionskosten und des Anteils des Bundes verbleibende Ertrag aus der Gebühr für den Ausweis fällt an
 den Kanton.
-2 Weitere Gebühren verbleiben derjenigen Stelle, die sie erhebt.
+2
+Weitere Gebühren verbleiben derjenigen Stelle, die sie erhebt.
 
 § 8
 Gebühren für
@@ -123,39 +122,41 @@ Gebühren und Auslagen für im Zusammenhang mit Ausweisen
 stehende Amtshandlungen, die durch die bundesrechtliche Gebührenverordnung nicht abgedeckt werden, werden nach den Bestimmungen des kantonalen Rechts erhoben.
 Schaffhauser Rechtsbuch 1997
 
-143.112
-
 Ausweisverordnung
 
+143.112
+
 § 11
-1
-Identitätskarten ohne Datenchip können nach dem Inkrafttreten Übergangsder gesetzlichen Änderungen des Bundes noch während zweier bestimmung
-Jahre wie bisher bei der Einwohnerkontrolle der Wohnsitzgemeinde
-beantragt werden.
+1 Die Einwohnerkontrollen der Wohnsitzgemeinden werden erAntrag auf
+mächtigt, bis zum 31. Dezember 2012 Anträge für Identitätskarten Identitätskarte
+4)
+bei der Wohnohne Chip entgegenzunehmen.
+sitzgemeinde 4)
 2 Wird die Identitätskarte ohne Chip bei der Wohnsitzgemeinde beantragt, fällt der nach Abzug der Produktionskosten und des Anteils
 des Bundes verbleibende Ertrag aus der Gebühr für den Ausweis
 zu 60 % an die Gemeinde und zu 40 % an den Kanton. Die ausstellende Behörde kann monatlich, mindestens aber jährlich mit
 den Wohnsitzgemeinden abrechnen.
 
 § 12
-1 Diese Verordnung tritt am 1. März 2010 in Kraft.
+1
+Diese Verordnung tritt am 1. März 2010 in Kraft.
 Inkrafttreten und
 2 Sie ersetzt die Vollziehungsverordnung über die Ausstellung von bisheriges
 Recht
 Ausweisen für Schweizer Staatsangehörige (Ausweisverordnung)
 vom 28. Januar 2003.
-3)
-3
-Sie ist im Amtsblatt zu veröffentlichen und in die kantonale Gesetzessammlung aufzunehmen.
+3 Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
 
 Fussnoten:
 1) SR 143.1.
 2) SR 143.11.
 3) Amtsblatt 2009, S. 1809.
+4) Fassung gemäss V vom 28. Februar 2012, in Kraft getreten
+am 1. März 2012 (Amtsblatt 2012, S. 319).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2011
+1/2013
 
 3
 
