@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.131"
 title: "Verordnung über die Organisation und die Aufgaben der Justiz-, Gemeinde- und Kirchendirektion"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/127257/fr"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/127263/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22728"
 format: "pdf"
 ---
@@ -190,19 +190,17 @@ e
 
 f
 
-Commission cantonale de la jeunesse (CCJ),
+Commission pour l'enfance et la jeunesse (CEJ), [Teneur du 16. 11. 2011]
 
 g
 
-la Commission cantonale de la protection de l’enfant (CPE), [Teneur du 9. 4. 2008]
+... [Abrogée le 16. 11. 2011]
 
 h
 
 la commission des allocations familiales. [Teneur du 17. 9. 2008]
 
-2 La Commission cantonale de la jeunesse a le droit de faire des propositions sur toutes les questions se rapportant à la politique
-
-janvier 1994 sur l'aide à la jeunesse et sa coordination par la Commission cantonale de la jeunesse [LAJC]) [RSB 213.23].
+2 ... [Abrogé le 16. 11. 2011]
 
 3 Le Conseil-exécutif et la Direction de la justice, des affaires communales et des affaires ecclésiastiques peuvent instituer d'autr
 
@@ -322,6 +320,7 @@ Office de gestion et de surveillance (OGS)
 2 Le règlement de la Direction peut déléguer ces tâches à d'autres unités administratives.
 
 Art. 11
+
 2. Tâches spécifiques
 1 L'Office de gestion et de surveillance
 
@@ -464,8 +463,7 @@ transmet les requêtes relatives à la convention sur le recouvrement des alimen
 
 k
 
-assume le secrétariat de la Commission cantonale de la jeunesse, de la Commission cantonale de la protection de l'enfant e
-formation des parents; [Teneur du 9. 4. 2008]
+assume les secrétariats de la Commission pour l'enfance et la jeunesse (CEJ) et de l'Association cantonale de la formation d
 
 l
 
@@ -486,6 +484,10 @@ p
 
 est l'autorité centrale au sens de l'article 2, alinéa 1 de la loi fédérale sur l'enlèvement international d'enfants et les conventio
 enfants et des adultes (LF-EEA); il est l'autorité cantonale unique au sens de l'article 12, alinéa 1 LF-EEA lors de retours d'en
+
+q
+
+décide des dépenses prélevées sur le crédit à l'encouragement de projets, le fonds Ella Ganz-Murkowsky et le fonds Vroni K
 
 Art. 14
 Office juridique (OJ JCE)
@@ -662,3 +664,5 @@ ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'admini
 26.10.2011 O
 
 ROB 11–129; O sur l'adaptation d'ordonnances à la réforme structurelle de la prévoyance professionnelle; en vigueur dès le 1. 1.
+16.11.2011 O
+ROB 12–2 (art. 12); O sur la Commission pour l'enfance et la jeunesse (OCEJ); en vigueur dès le 1. 3. 2012
