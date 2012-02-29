@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "762.412"
 title: "Verordnung über das Angebot im öffentlichen Verkehr"
 lang: "de"
-version: "1997-11-01"
-source: "https://www.lexfind.ch/tolv/106255/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/106280/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20225"
 format: "pdf"
 ---
@@ -16,15 +16,8 @@ Verordnung
 über das Angebot im öffentlichen Verkehr
 (Angebotsverordnung; AGV)
 Der Regierungsrat des Kantons Bern,
-in Ausführung des Grossratsbeschlusses vom 11. November 1996 über das mittelfristige Angebot im
-öffentlichen Verkehr während der Fahrplanperioden 1997-2001 (Angebotsbeschluss), gestützt auf Artikel
-1, 3, 7, 12 Absatz 4 und 15 Buchstabe a des Gesetzes vom 16. September 1993 über den öffentlichen
-Verkehr [BSG 762.4] (Gesetz), den 6. und den 7. Abschnitt des Eisenbahngesetzes vom 20. Dezember
-1957 [SR 742.101] (EBG), die Verordnung vom 18. Dezember 1995 über Abgeltungen, Darlehen und
-Finanzhilfen nach Eisenbahngesetz [SR 742.101.1] (Abgeltungsverordnung, ADFV), die
-Automobilkonzessionsverordnung vom 18. Dezember 1996 [SR 744.11] (AKV), die Fahrplanverordnung
-vom 18. Dezember 1995 [SR 742.151.4] (FPV), die Verordnung des EVED vom 18. Dezember 1995 über
-das Rechnungswesen der konzessionierten Transportunternehmungen [SR 742.221] (REVO),
+gestützt auf Artikel 12 Absatz 5 und 15 des Gesetzes vom 16. September 1993 über den öffentlichen
+Verkehr [BSG 762.4], [Ingress Fassung vom 21. 12. 2011]
 auf Antrag der Bau-, Verkehrs- und Energiedirektion,
 beschliesst:
 I. Allgemeine Bestimmungen
@@ -44,14 +37,15 @@ Transportunternehmungen und
 c
 
 legt die Auslastungs- und Kostendeckungsgrade nach Artikel 7 Absatz 1 und 2 des Gesetzes
-[BSG 762.4] sowie Ziffer 4 und 5 des Angebotsbeschlusses fest.
+über den öffentlichen Verkehr fest. [Fassung vom 21. 12. 2011]
 
 Art. 2
 Geltungsbereich
 1 Die Angebotsverordnung definiert das Angebot im öffentlichen, nicht touristischen Verkehr, das gemäss
 
-Artikel 49 Absatz 1 EBG [SR 742.101] sowie gemäss Artikel 3 und 4 des Gesetzes [BSG 762.4] vom
-Kanton abzugelten ist.
+Artikel 28 des Bundesgesetzes vom 20. März 2009 über die Personenbeförderung
+(Personenbeförderungsgesetz, PBG) [SR 745.1] sowie gemäss Artikel 3 und 4 des Gesetzes über den
+öffentlichen Verkehr vom Kanton abzugelten ist. [Fassung vom 21. 12. 2011]
 2 Der Schnellzugsverkehr unterliegt dieser Verordnung nicht. Als Schnellzüge gelten alle Züge des
 
 internationalen Verkehrs und alle Züge des Fernverkehrs auf SBB-Strecken und auf den BLS-Strecken
@@ -59,10 +53,11 @@ Thun-Brig, Thun-Interlaken und Lengnau-Moutier.
 II. Erschliessung
 Art. 3
 Erschliessungsgrundsätze
-1 Zusammenhängende, überbaute Siedlungsgebiete im Sinne von Artikel 5 Absatz 4 ADFV [SR 742.101.1]
+1 Zusammenhängende, überbaute Siedlungsgebiete im Sinne von Artikel 5 Absatz 2 der Verordnung des
 
-werden in der Regel mit mindestens einer Haltestelle erschlossen, wenn sie mindestens 300 ständige
-Einwohnerinnen und Einwohner, Arbeits- oder Ausbildungsplätze aufweisen, wobei der Anteil der
+Bundesrates vom 4. November 2009 über die Personenbeförderung (VPB [SR 745.11]) [Fassung vom 21.
+12. 2011] werden in der Regel mit mindestens einer Haltestelle erschlossen, wenn sie mindestens 300
+ständige Einwohnerinnen und Einwohner, Arbeits- oder Ausbildungsplätze aufweisen, wobei der Anteil der
 ständigen Einwohnerinnen und Einwohner wenigstens 100 betragen muss.
 Noch nicht überbauten Bauzonen wird Rechnung getragen.
 2 Der Wert gemäss Absatz 1 kann unterschritten werden, wenn ein Siedlungsgebiet mit geringem
@@ -76,6 +71,7 @@ Ausbildungsplätze.
 4 Freizeitanlagen können im Rahmen von Absatz 2 berücksichtigt werden.
 
 Art. 4
+
 Erschliessungsqualität
 1 Ist die Erschliessungsfunktion gegeben, so darf, unter Vorbehalt besonderer topografischer
 
@@ -96,9 +92,8 @@ b
 Betriebsarten im Sinne von Artikel 14 vorgesehen werden.
 Art. 5
 Angebotsstufen
-1 Im Linienbetrieb werden vier Angebotsstufen gemäss Ziffer 4.2 des Angebotsbeschlusses
+1 Im Linienbetrieb werden vier Angebotsstufen unterschieden: [Fassung vom 21. 12. 2011]
 
-unterschieden:
 a
 
 Angebot zur Sicherstellung der Mobilitätsvorsorge in Gebieten mit schwacher Siedlungsdichte als
@@ -119,12 +114,11 @@ d
 Kursfolgezeit von 30 Minuten und weniger für Gebiete mit flächenhaft hoher Siedlungs- und
 Arbeitsplatzdichte als Angebotsstufe 4 mit 40 und mehr Kurspaaren pro Tag.
 
-2 Linien, die im Angebotsbeschluss nicht eindeutig einer Angebotsstufe zugeordnet sind, werden aufgrund
+2 ... [Aufgehoben am 21. 12. 2011]
+3 Kurse, welche vor 05.30 Uhr am Bestimmungsort ankommen oder diesen Ort nach 01.00 Uhr [Fassung
 
-ihres durchschnittlichen Kursangebotes von Montag bis Freitag einer Angebotsstufe zugewiesen.
-3 Kurse, welche vor 05.30 Uhr am Bestimmungsort ankommen oder diesen Ort nach 24.00 Uhr verlassen,
+vom 21. 12. 2011] verlassen, werden vom Kanton in der Regel weder bestellt noch abgegolten.
 
-werden vom Kanton in der Regel weder bestellt noch abgegolten.
 III. Angebotsgrundsätze
 Art. 6
 Angebots- und Fahrplangestaltung
@@ -135,7 +129,10 @@ Kundinnen und Kunden.
 3 Die verschiedenen Angebote sind so aufeinander abzustimmen, dass Transportketten gebildet bzw.
 
 verbessert werden.
-4 Mehrfachbedienungen gemäss Artikel 4 Absatz 1 Buchstabe b ADFV [SR 742.101.1] sind zu vermeiden.
+4 Mehrfachbedienungen gemäss Artikel 6 Absatz 1 Buchstabe b der Verordnung des Bundesrates vom
+
+11. November 2009 über die Abgeltung des regionalen Personenverkehrs (ARPV [SR 745.16]) sind zu
+vermeiden. [Fassung vom 21. 12. 2011]
 5 Die Fahrpläne sind insbesondere aufgrund folgender Kriterien zu optimieren:
 
 a
@@ -144,24 +141,24 @@ Fahrgastströme,
 
 b
 
-Grundsätzliche Anwendung des Taktsystems,
+grundsätzliche Anwendung des Taktsystems,
 
 c
 
-Gute Anschlüsse an die wichtigen Verbindungen in den Knotenpunkten sowie kurze Fahrzeiten,
+gute Anschlüsse an die wichtigen Verbindungen in den Knotenpunkten sowie kurze Fahrzeiten,
 
 d
 
-Das Erreichen des nächstgelegenen Haupt- oder Regionalzentrums mit höchstens einmaligem
-Umsteigen,
+das Erreichen des nächstgelegenen Zentrums der Stufen 1 bis 3 gemäss Richtplan des Kantons
+Bern mit höchstens einmaligem Umsteigen. [Fassung vom 21. 12. 2011]
 
 6 Die Fahrzeuge sind nach umweltschonenden und wirtschaftlichen, auf die Nachfrage abgestimmten
 
 Aspekten einzusetzen.
-
 Art. 7
 Leistungserbringung durch die Transportunternehmungen
 Bei der Leistungserbringung ist es Aufgabe der Transportunternehmungen, insbesondere
+
 a
 
 das Angebot so zu gestalten, dass die notwendigen Transportkapazitäten zur Verfügung stehen;
@@ -219,20 +216,20 @@ werden können.
 Tarife anzubieten.
 Art. 9
 Bestellverfahren und Leistungsvereinbarungen
-1 Die Bau-, Verkehrs- und Energiedirektion schliesst mit den Transportunternehmungen jährlich
+1 Das Amt für öffentlichen Verkehr schliesst mit den Transportunternehmungen Leistungsvereinbarungen
 
-Leistungsvereinbarungen ab, welche insbesondere das Angebotskonzept (Art. 18 ADFV [SR 742.101.1])
-und die dafür zu bezahlende Abgeltung festlegen.
-2 Das Bestellverfahren richtet sich nach Artikel 10 bis 23 ADFV und gilt sinngemäss auch für den
+ab, die insbesondere das Angebotskonzept und die dafür zu bezahlende Abgeltung festlegen. [Fassung
+vom 21. 12. 2011]
+2 Das Bestellverfahren richtet sich nach Artikel 11 bis 23 ARPV [Fassung vom 21. 12. 2011] und gilt
 
-Ortsverkehr.
+sinngemäss auch für den Ortsverkehr.
 3 Das Amt für öffentlichen Verkehr führt die Verhandlungen mit den Transportunternehmungen über die zu
 
 erbringenden Leistungen und prüft im Rahmen des Bestellverfahrens insbesondere
 a
 
-die effiziente Betriebsführung gemäss Artikel 7 des Gesetzes sowie Artikel 10 und 11 dieser
-Verordnung,
+die effiziente Betriebsführung gemäss Artikel 7 des Gesetzes über den öffentlichen Verkehr
+[Fassung vom 21. 12. 2011] sowie Artikel 10 und 11 dieser Verordnung,
 
 b
 
@@ -242,37 +239,38 @@ c
 
 die Einhaltung der Angebotsgrundsätze.
 
-4 Es schliesst Anbietende aus, welche insbesondere die Grundsätze von Artikel 11 Buchstaben a, e, f und
+4 Es schliesst Anbietende aus, wenn Ausschlussgründe nach Artikel 24 der Verordnung vom 16. Oktober
 
-g der Interkantonalen Vereinbarung über das öffentliche Beschaffungswesen vom 25. November 1994
-nicht einhalten.
-5 Die Transportunternehmungen reichen ihre Offerten für das neue Fahrplanjahr dem Amt für öffentlichen
+2002 über das öffentliche Beschaffungswesen (ÖBV [BSG 731.21]) vorliegen. [Fassung vom 21. 12. 2011]
+5 Die Transportunternehmungen reichen ihre Offerten für die neue Fahrplanperiode [Fassung vom 21. 12.
 
-Verkehr innerhalb der vom Bundesamt für Verkehr festgelegten Fristen ein.
-6 Artikel 27 Absatz 1 ADFV [SR 742.101.1] findet auch Anwendung im Ortsverkehr.
+2011] dem Amt für öffentlichen Verkehr innerhalb der vom Bundesamt für Verkehr festgelegten Fristen ein.
+6 ... [Aufgehoben am 21. 12. 2011]
 
 IV. Erfolgskontrolle der effizienten Betriebsführung und Überprüfung der Zweckmässigkeit
-
 Art. 10
 Zielvorgaben
 1 Die Transportunternehmungen betreiben die vom Grossen Rat festgelegten Linien derart, dass die
 
 Auslastung in Personen pro Kurs und der Kostendeckungsgrad einer ganzen Linie (oder einer als Einheit
-betriebenen Liniengruppe) den Zielvorgaben in den nachfolgenden Tabellen 1 und 2 entsprechen:Tabelle
-1 (durchschnittliche Auslastung in Personen pro Kurs, gemessen am meistbelasteten Teilstück einer Linie,
-Zielvorgaben):Tabelle 2 (Kostendeckungsgrad, Zielvorgaben):
+betriebenen Liniengruppe) den Zielvorgaben in den nachfolgenden Tabellen 1 und 2 entsprechen:
+Tabelle 1 (durchschnittliche Auslastung in Personen pro Kurs, gemessen am meistbelasteten Teilstück
+einer Linie, Zielvorgaben): [Fassung vom 21. 12. 2011]
 Angebotsstufe Verkehrsmittel
+3 Gelenk4
+und
+Megabus Schmalspurzug 5
+Normalspurzug
+[Fassung und Tram
 1
-Kleinbus
+2 Midi- und vom 21.
+Kleinbus Standardbus 12. 2011]
 
-2 Midi- und
-3
-Standardbus Gelenkbus
+[Fassung vom
+21. 12. 2011]
 
-4 Tram und
-tramähnliche 5
-Züge
-Regionalzug
+[Fassung vom
+21. 12. 2011]
 
 1
 
@@ -330,9 +328,11 @@ Kurspaare/Tag
 
 60
 
+Tabelle 2 (Kostendeckungsgrad, Zielvorgaben): [Fassung vom 21. 12. 2011]
 Angebotsstufe
 
-minimaler Kostendeckungsgrad
+Kostendeckungsgrad:
+Zielvorgabe
 
 1
 
@@ -358,37 +358,60 @@ ab 40 Kurspaare/Tag
 
 50 %
 
-2 Die Transportunternehmungen weisen den Bedarf von Linien nach, welche die Zielvorgaben gemäss
+Für Kleinbusse gilt ein um zehn Prozentpunkte reduzierter Zielkostendeckungsgrad.
+2 Die Buskategorien werden wie folgt definiert: [Absatz 2 Fassung vom 21. 12. 2011]
 
-Absatz 1 nicht erreichen.
-3 Im Rahmen des Bestellverfahrens schlagen die Transportunternehmungen Verbesserungen vor für
+a
+
+Kleinbusse sind Fahrzeuge mit einem Gesamtgewicht bis maximal fünf Tonnen (Klasse M2
+gemäss Art. 12 Abs. 1 Bst. b der Verordnung des Bundesrates vom 19. Juni 1995 über die
+technischen Anforderungen an Strassenfahrzeuge [VTS [SR 741.41]]).
+
+b
+
+Midi- und Standardbusse sind Fahrzeuge mit einem Gesamtgewicht über fünf Tonnen und einer
+Länge von maximal 13 Metern.
+
+c
+
+Gelenk- und Megabusse sind Fahrzeuge mit einer Länge von mehr als 13 Metern.
+
+3 Die Transportunternehmungen weisen den Bedarf von Linien nach, welche die Zielvorgaben gemäss
+
+Absatz 1 nicht erreichen. [Die Abätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis 4]
+4 Im Rahmen des Bestellverfahrens schlagen die Transportunternehmungen Verbesserungen vor für
 
 Linien, welche die Zielvorgaben gemäss Absatz 1 nicht erreichen, namentlich Massnahmen, um den
-Mitteleinsatz zu reduzieren und mehr Fahrgäste zu gewinnen.
-4 Das Amt für öffentlichen Verkehr prüft die Vorschläge der Transportunternehmungen in Zusammenarbeit
+Mitteleinsatz zu reduzieren und mehr Fahrgäste zu gewinnen. [Die Abätze 3 bis 5 entsprechen den
+bisherigen Absätzen 2 bis 4]
+5 Das Amt für öffentlichen Verkehr prüft die Vorschläge der Transportunternehmungen in Zusammenarbeit
 
 mit den betroffenen regionalen Verkehrskonferenzen und allenfalls mit den Gemeinden. Es kann neue
-Lösungen vorschlagen.
+Lösungen vorschlagen. [Die Abätze 3 bis 5 entsprechen den bisherigen Absätzen 2 bis 4]
 Art. 11
 Minimalanforderungen
 1 Angebote, welche auch die Minimalanforderungen gemäss den untenstehenden Tabellen 3 und 4 nicht
 
 erreichen, sind auf ihre Zweckmässigkeit gemäss Artikel 12 und auf ihre Effizienz aufgrund von
-Kennzahlen (Art. 16 Abs. 1 und 3) im Detail zu überprüfen.Tabelle 3 (durchschnittliche Auslastung in
-Personen pro Kurs, gemessen am meistbelasteten Teilstück einer Linie, Minimalanforderungen):Tabelle 4
-(Kostendeckungsgrad, Minimalanforderungen):
+Kennzahlen (Art. 16 Abs. 1 und 3) im Detail zu überprüfen. [Fassung vom 21. 12. 2011]
+
+Tabelle 3 (durchschnittliche Auslastung in Personen pro Kurs, gemessen am meistbelasteten Teilstück
+einer Linie, Minimalanforderungen):
 Angebotsstufe Verkehrsmittel
+3 Gelenk4
+und
+Megabus Schmalspurzug 5
+Normalspurzug
+[Fassung und Tram
 1
-Kleinbus
+2 Midi- und vom 21.
+Kleinbus Standardbus 12. 2011]
 
-2 Midi- und
-3
-Standardbus Gelenkbus
+[Fassung vom
+21. 12. 2011]
 
-4 Tram und
-tramähnliche 5
-Züge
-Regionalzug
+[Fassung vom
+21. 12. 2011]
 
 1
 
@@ -444,6 +467,9 @@ Kurspaare/Tag
 
 25
 
+40
+
+Tabelle 4 (Kostendeckungsgrad, Minimalvorgaben): [Fassung vom 21. 12. 2011]
 Angebotsstufe
 
 minimaler Kostendeckungsgrad
@@ -472,8 +498,7 @@ ab 40 Kurspaare/Tag
 
 30 %
 
-40
-
+Für Kleinbusse gilt ein um fünf Prozentpunkte reduzierter minimaler Kostendeckungsgrad.
 2 Ist die Zweckmässigkeit ausgewiesen, schlagen die Transportunternehmungen im Rahmen des
 
 Bestellverfahrens Massnahmen vor, um die Effizienz zu steigern und die Minimalanforderungen gemäss
@@ -482,15 +507,15 @@ Tabellen 3 und 4 zu erreichen.
 
 Linienführung, des Verkehrsmittels, der Fahrzeugtypen oder der Betriebsart einschliesslich
 unkonventioneller Betriebsformen gemäss Artikel 14.
-4 Das Amt für öffentlichen Verkehr prüft die Vorschläge der Transportunternehmungen in Zusammenabeit
+4 Das Amt für öffentlichen Verkehr prüft die Vorschläge der Transportunternehmungen in Zusammenarbeit
 
 mit den betroffenen regionalen Verkehrskonferenzen und allenfalls mit den Gemeinden. Es kann neue
 Lösungen vorschlagen.
 Art. 12
 Zweckmässigkeit
 Linien, welche die Minimalanforderungen gemäss den Tabellen 3 und 4 nicht erreichen, sind
-zweckmässig, wenn sie die Minimalkriterien gemäss Artikel 6 Absatz 3 ADFV [SR 742.101.1] erfüllen.
-Linien können zudem als zweckmässig erachtet werden, wenn
+zweckmässig, wenn sie die Minimalkriterien gemäss Artikel 7 Absatz 2 ARPV erfüllen. Linien können
+zudem als zweckmässig erachtet werden, wenn [Fassung vom 21. 12. 2011]
 a
 
 sie eine wichtige Funktion im öffentlichen Verkehrsnetz erfüllen, wie zum Beispiel als
@@ -515,6 +540,7 @@ Entscheid über die grundlegenden Veränderungen
 1 Das Amt für öffentlichen Verkehr unterbreitet die bereinigten, grundlegenden Veränderungsvorschläge
 
 (Art. 11 Abs. 4) dem zuständigen Organ zum Entscheid.
+
 2 Angebote, die nicht zweckmässig sind und die auch die Minimalanforderungen nach Artikel 11 Absatz 1
 
 nicht erfüllen, werden nur noch für das der Offerte folgende Fahrplanjahr vereinbart und abgegolten.
@@ -528,15 +554,17 @@ Betriebsarten wie Bedarfs- oder Bürgerbusse, Sammeltaxis und dergleichen mögli
 
 Grundversorgung abdecken und zu besseren Betriebsergebnissen führen als ein konventioneller
 Linienbetrieb.
-3 Es können zusätzliche Betriebsbeiträge der Gemeinden verlangt (Art. 12 Abs. 4 des Gesetzes) oder
+3 Es können zusätzliche Betriebsbeiträge der Gemeinden verlangt (Art. 12 Abs. 4 des Gesetzes über den
 
-feste Entschädigungen (Art. 6 Abs. 6 ADFV [SR 742.101.1]) vereinbart werden.
+öffentlichen Verkehr) oder feste Entschädigungen (Artikel 7 Absatz 8 ARPV) vereinbart werden. [Fassung
+vom 21. 12. 2011]
+
 Art. 15
 Versuchsbetriebe
-1 Neue Angebote, welche nicht durch den Grossen Rat im Angebotsbeschluss eingeführt werden, werden
+1 Neue Angebote, die nicht durch den Grossen Rat im Angebotsbeschluss eingeführt werden, werden
 
-vorerst als Versuchsbetriebe (Art. 6 Abs. 2 des Gesetzes) mit einer Dauer von mindestens zwei Jahren
-eingeführt, wenn sie
+vorerst als Versuchsbetriebe (Art. 6 Abs. 2 des Gesetzes über den öffentlichen Verkehr) mit einer Dauer
+von in der Regel drei Jahren eingeführt, wenn sie [Fassung vom 21. 12. 2011]
 a
 
 zweckmässig sind;
@@ -556,15 +584,17 @@ gemäss Artikel 11 erreichen.
 
 2 Der Kanton kann seine Abgeltung davon abhängig machen, dass Gemeinden den zusätzlichen Beitrag
 
-gemäss Artikel 12 Absatz 4 des Gesetzes oder Dritte finanzielle Beiträge leisten.
-3 Der zusätzliche Beitrag der weiteren Träger gemäss Artikel 12 Absatz 4 des Gesetzes wird je nach
+gemäss Artikel 12 Absatz 4 Gesetzes über den öffentlichen Verkehr [Fassung vom 21. 12. 2011] oder Dritte
+finanzielle Beiträge leisten.
+3 Der zusätzliche Beitrag der weiteren Träger gemäss Artikel 12 Absatz 4 Gesetzes über den öffentlichen
 
-Interessenlage fallweise festgelegt. Er beträgt mindestens 25 Prozent, höchstens 75 Prozent des
-Abgeltungsbetrages.
+Verkehr [Fassung vom 21. 12. 2011] wird je nach Interessenlage fallweise festgelegt. Er beträgt mindestens
+25 Prozent, höchstens 75 Prozent des Abgeltungsbetrages.
 4 Angebote, welche aufgrund von Betriebsumstellungen (Bahn/Bus) neu konzipiert werden oder durch die
 
 der Kanton Einsparungen erzielt oder welche einem übergeordneten kantonalen Interesse dienen, werden
-gemäss Artikel 6 und 12 Absatz 1 des Gesetzes finanziert.
+gemäss Artikel 6 und 12 Absatz 1 Gesetzes über den öffentlichen Verkehr [Fassung vom 21. 12. 2011]
+finanziert.
 V. Übergangs- und Schlussbestimmungen
 Art. 16
 Änderung bisherigen Rechts
@@ -583,6 +613,7 @@ Energiedirektion für das Bestellverfahren.
 Eisenbahngesetz ausgewählt und ermittelt oder, soweit als Ergänzung zu den bundesgesetzlichen
 Vorschriften zulässig und nötig, aufgrund von Weisungen, welche die Bau-, Verkehrs- und
 Energiedirektion erlässt.
+
 Art. 18
 Inkrafttreten
 Diese Verordnung tritt am 1. November 1997 in Kraft.
@@ -593,3 +624,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 10.9.1997 V
 BAG 97–74, in Kraft am 1. 11. 1997
+Änderungen
+21.12.2011 V
+BAG 12–13, in Kraft am 1. 3. 2012
