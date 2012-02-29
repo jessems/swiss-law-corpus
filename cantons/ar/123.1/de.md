@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "123.1"
 title: "Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige und von Reisedokumenten für Ausländer"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/8540/de"
+version: "2012-03-01"
+source: "https://www.lexfind.ch/tolv/8541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2345"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Verordnung
 Schweizer Staatsangehörige und von
 Reisedokumenten für Ausländer
 (Ausweisverordnung)
-vom 12. Januar 2010 (Stand 1. März 2010)
+vom 12. Januar 2010 (Stand 1. März 2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Bundesgesetz vom 22. Juni 2001 über die Ausweise für
@@ -49,12 +49,12 @@ Verlustmeldungen Daten aus dem Informationssystem im Abrufverfahren
 abfragen.
 
 1)
-2)
 
 Ausweisgesetz (AwG; SR 143.1)
 Ausweisverordnung (VAwG; SR 143.11)
-
+* vgl. Änderungstabelle am Schluss des Erlasses
 1148
+2)
 
 1
 
@@ -80,8 +80,8 @@ Die Gebühren für Ausweise richten sich nach dem AwG und der VAwG.
 
 2
 
-Für die folgenden weiteren Dienstleistungen wird eine Gebühr gemäss Art.
-46 VAwG erhoben:
+Für die folgenden weiteren Dienstleistungen wird eine Gebühr gemäss
+Art. 46 VAwG erhoben:
 a)
 b)
 
@@ -115,31 +115,32 @@ Rechtsschutz
 
 Verfügungen des kantonalen Passbüros können innert 20 Tagen mit Rekurs an die Kantonskanzlei weitergezogen werden.
 Art. 7
+
+Ausstellung von Identitätskarten *
+
 1
 
-Übergangsbestimmung zur Ausstellung von Identitätskarten
-
-Während zwei Jahren nach Inkrafttreten dieser Verordnung können Identitätskarten auch bei der Wohnsitzgemeinde beantragt werden. Das Verfahren richtet sich nach den Art. 61ter und 61quater VAwG.
-
-2
-
-Ausserrhodische Gesetzessammlung
-
-123.1
-
+Identitätskarten können auch bei der Wohnsitzgemeinde beantragt werden.
+Das Verfahren richtet sich nach den Art. 14c und 14d VAwG. *
 2
 
 Der dem Kanton zufallende Anteil an den Gebühren beträgt 70 Prozent,
 derjenige der Gemeinde 30 Prozent. Das Passbüro stellt den Gemeinden
-jährlich Rechnung.
+monatlich Rechnung. *
+2
+
+Ausserrhodische Gesetzessammlung
+
 Art. 8
+
+123.1
 
 Aufhebung bisherigen Rechts und Inkrafttreten
 
 1
 
 Die Verordnung vom 17. Dezember 2002 zur Bundesgesetzgebung über
-die Ausstellung von Ausweisen für Schweizer Staatsangehörige 1) wird aufgehoben.
+die Ausstellung von Ausweisen für Schweizer Staatsangehörige1) wird aufgehoben.
 2
 
 Diese Verordnung tritt am 1. März 2010 in Kraft.
@@ -149,3 +150,89 @@ Diese Verordnung tritt am 1. März 2010 in Kraft.
 bGS 123.1 (lf. Nr. 814, 932)
 
 3
+
+123.1
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+07.02.2012
+
+Inkrafttreten
+01.03.2012
+
+Element
+Art. 7
+
+Änderung
+Titel geändert
+
+07.02.2012
+
+01.03.2012
+
+Art. 7 Abs. 1
+
+geändert
+
+07.02.2012
+
+01.03.2012
+
+Art. 7 Abs. 2
+
+geändert
+
+4
+
+Lf. Nr. / Abl.
+1205 / 2012, S.
+140
+1205 / 2012, S.
+140
+1205 / 2012, S.
+140
+
+Ausserrhodische Gesetzessammlung
+
+123.1
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 7
+
+Beschluss
+07.02.2012
+
+Inkrafttreten
+01.03.2012
+
+Änderung
+Titel geändert
+
+Art. 7 Abs. 1
+
+07.02.2012
+
+01.03.2012
+
+geändert
+
+Art. 7 Abs. 2
+
+07.02.2012
+
+01.03.2012
+
+geändert
+
+Lf. Nr. / Abl.
+1205 / 2012, S.
+140
+1205 / 2012, S.
+140
+1205 / 2012, S.
+140
+
+5
