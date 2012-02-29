@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Ordinanza del 17 gennaio 1961 sull'assicurazione per l'invalidità (OAI)"
 short: "OAI"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20120101-it-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20120301-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordinanza
 sull’assicurazione per l’invalidità
 (OAI)1
-del 17 gennaio 1961 (Stato 1° gennaio 2012)
+del 17 gennaio 1961 (Stato 1° marzo 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20002 sulla parte generale del
@@ -760,7 +760,7 @@ Art. 1349
 D. I mezzi ausiliari
 Art. 1450
 
-Elenco dei mezzi ausiliari
+Elenco dei mezzi ausiliari.
 
 1 L’elenco dei mezzi ausiliari da consegnare nell’ambito dell’articolo 21 LAI è
 
@@ -2862,6 +2862,14 @@ idoneità dell’assicurato all’integrazione.
 Art. 71228
 Art. 72229
 Art. 72bis 230
+
+Perizie mediche pluridisciplinari
+
+1 Le perizie che interessano tre o più discipline mediche sono eseguite da un centro
+
+peritale con cui l’Ufficio federale ha concluso una convenzione.
+2 I mandati sono attribuiti con metodo aleatorio.
+
 Art. 73231
 
 223
@@ -2885,8 +2893,8 @@ Nuovo testo giusta il n. I dell’O del 28 set. 2007, in vigore dal 1° gen. 200
 (RU 2007 5155).
 Abrogato dal n. I dell’O dell’11 set. 2002 (RU 2002 3721).
 Abrogato dal n. I dell’O del 15 giu. 1992 (RU 1992 1251).
-Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Abrogato dal n. I dell'O del
-26 gen. 2011, con effetto dal 1° apr. 2011 (RU 2011 561).
+Introdotto dal n. II 1 dell’O del 5 apr. 1978 (RU 1978 420). Nuovo testo giusta il n. I
+dell'O del 16 nov. 2011, in vigore dal 1° mar. 2012 (RU 2011 5679).
 Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
 
 831.201
@@ -3008,9 +3016,8 @@ d’ufficio, a condizione che non sia stata constatata alcuna modificazione dell
 
 g.243 prestazione transitoria.
 Art. 74quater 244 Comunicazione delle deliberazioni
-1 L’ufficio AI comunica per iscritto all’assicurato la deliberazione emanata giusta
-
-l’articolo 74ter e gli segnala che, in caso di contestazione, può chiedere la notificazione di una decisione.
+1 L’ufficio AI comunica per iscritto all’assicurato la deliberazione emanata giusta articolo 74ter e gli segnala che, in caso di contestazione, può chiedere la notificazione
+di una decisione.
 
 236
 237
@@ -3765,11 +3772,6 @@ b.
 
 all’assicurazione contro l’invalidità;
 
-c.
-
-alle indennità di perdita di guadagno in caso di servizio militare, servizio
-civile o servizio di protezione civile;
-
 Nuovo testo giusta il n. I dell’O del 29 nov. 1976, in vigore dal 1° gen. 1977
 (RU 1976 2650).
 Nuovo testo giusta il n. I dell’O del 13 gen. 1993 (RU 1993 347)
@@ -3781,9 +3783,15 @@ RS 832.20
 55
 
 831.201
-d.
 
 Assicurazione per la vecchiaia, i superstiti e l’invalidità
+
+c.
+
+alle indennità di perdita di guadagno in caso di servizio militare, servizio
+civile o servizio di protezione civile;
+
+d.
 
 all’assicurazione contro la disoccupazione.
 
@@ -3813,6 +3821,8 @@ programma pluriennale per un’informazione generale su scala nazionale concerne
 le prestazioni dell’assicurazione. Verifica costantemente il programma di cui stabilisce un bilancio preventivo.
 2 Le informazioni hanno in particolare lo scopo di:
 
+a.
+
 329
 330
 331
@@ -3823,15 +3833,9 @@ le prestazioni dell’assicurazione. Verifica costantemente il programma di cui 
 
 56
 
-a.
-
 presentare in modo comprensibile agli assicurati e ai servizi di consulenza
 per gli assicurati il sistema di prestazioni dell’assicurazione nel suo insieme
 nonché la procedura per valutare e far valere i diritti alle prestazioni;
-
-b.
-
-fornire a gruppi di rischio e a gruppi bersaglio dell’assicurazione informazioni sulle prestazioni nonché sulla procedura per valutare e far valere i diritti.
 
 Abrogato dal n. I dell’O del 28 set. 2007, con effetto dal 1° gen. 2008 (RU 2007 5155).
 Introdotto dal n. I dell’O del 15 giu. 1992 (RU 1992 1251). Abrogato dal n. I dell’O del
@@ -3845,9 +3849,13 @@ Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 21 mag. 2003, i
 Originario sotto Cap. 8. Nuovo testo giusta il n. I dell’O del 21 mag. 2003, in vigore dal
 1° gen. 2004 (RU 2003 3859).
 
+OAI
+
 831.201
 
-OAI
+b.
+
+fornire a gruppi di rischio e a gruppi bersaglio dell’assicurazione informazioni sulle prestazioni nonché sulla procedura per valutare e far valere i diritti.
 
 3 L’Ufficio federale è incaricato dell’esecuzione del programma e provvede al coor-
 
