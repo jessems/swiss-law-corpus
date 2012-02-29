@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1961/29_29_29"
 title: "Verordnung vom 17. Januar 1961 über die Invalidenversicherung (IVV)"
 short: "IVV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20120101-de-pdf-a.pdf"
+version: "2012-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/29_29_29/20120301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-29_29_29-20120301-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.201
 
 (IVV)1
-vom 17. Januar 1961 (Stand am 1. Januar 2012)
+vom 17. Januar 1961 (Stand am 1. März 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -2908,7 +2908,13 @@ um deren allfällige Eingliederungsfähigkeit festlegen zu können.
 Art. 71228
 Art. 72229
 Art. 72bis 230
-Art. 73231
+
+Polydisziplinäre medizinische Gutachten
+
+1 Medizinische Gutachten, an denen drei und mehr Fachdisziplinen beteiligt sind,
+
+haben bei einer Gutachterstelle zu erfolgen, mit welcher das Bundesamt eine Vereinbarung getroffen hat.
+2 Die Vergabe der Aufträge erfolgt nach dem Zufallsprinzip.
 
 223
 224
@@ -2918,7 +2924,6 @@ Art. 73231
 228
 229
 230
-231
 
 44
 
@@ -2932,14 +2937,14 @@ Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251). Fassung gemäss
 Ziff. I der V vom 28. Sept. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5155).
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3721).
 Aufgehoben durch Ziff. I der V vom 15. Juni 1992 (AS 1992 1251).
-Eingefügt durch Ziff. II 1 der V vom 5. April 1978 (AS 1978 420). Aufgehoben durch
-Ziff. I der V vom 26. Jan. 2011, mit Wirkung seit 1. April 2011 (AS 2011 561).
-Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5155).
+Eingefügt durch Ziff. II 1 der V vom 5. April 1978 (AS 1978 420). Fassung gemäss
+Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. März 2012 (AS 2011 5679).
 
 831.201
 
 IVV
+
+Art. 73231
 
 C. Festsetzung der Leistungen232
 Art. 73bis 233
@@ -2993,27 +2998,34 @@ IV-Stelle vorbringen. Bei mündlich vorgetragenen Einwänden, erstellt die IV-St
 ein summarisches von der versicherten Person zu unterzeichnendes Protokoll.
 
 3 Die anderen Parteien haben ihre Einwände der IV-Stelle schriftlich vorzubringen.
-4 Für die Anhörung werden weder ein Taggeld ausgerichtet noch Reisekosten vergü-
 
-tet.
-
+231
 232
+233
+234
+235
 
+Aufgehoben durch Ziff. I der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5155).
 Ursprünglich vor Art. 74. Fassung gemäss Ziff. I der V vom 28. Sept. 2007, in Kraft seit
 1. Jan. 2008 (AS 2007 5155).
-233 Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456). Fassung gemäss Ziff. I
+Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 456). Fassung gemäss Ziff. I
 der V vom 26. April 2006, in Kraft seit 1. Juli 2006 (AS 2006 2007).
-234 Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
+Fassung gemäss Ziff. I der V vom 16. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5679).
-235 Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
+Eingefügt durch Ziff. I der V vom 26. April 2006, in Kraft seit 1. Juli 2006
 (AS 2006 2007).
 
 45
 
 831.201
-Art. 74236
 
 Alters-, Hinterlassenen- und Invalidenversicherung
+
+4 Für die Anhörung werden weder ein Taggeld ausgerichtet noch Reisekosten vergü-
+
+tet.
+Art. 74236
 
 Beschlussfassung
 
