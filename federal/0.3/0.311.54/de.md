@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Übereinkommen der Vereinten Nationen vom 15. November 2000 gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2011-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20110617/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20110617-de-pdf-a.pdf"
+version: "2012-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20120302/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20120302-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. Juni 20062
 Schweizerische Ratifikationsurkunde hinterlegt am 27. Oktober 2006
 Für die Schweiz in Kraft getreten am 26. November 2006
 
-(Stand am 17. Juni 2011)
+(Stand am 2. März 2012)
 
 Art. 1
 
@@ -1738,7 +1738,7 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 17. Juni 201112
+Geltungsbereich am 2. März 201212
 Vertragsstaaten
 
 Ratifikation
@@ -1751,6 +1751,7 @@ Afghanistan
 Ägypten
 Albanien
 Algerien*
+Andorra*
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien*
@@ -1760,6 +1761,7 @@ Aserbaidschan*
 Australien
 Bahamas*
 Bahrain*
+Bangladesch*
 Belarus*
 Belgien
 Belize*
@@ -1782,8 +1784,6 @@ Dominikanische Republik
 Dschibuti
 Ecuador*
 El Salvador*
-Estland
-Europäische Union
 
 24. September 2003
 5. März
@@ -1792,6 +1792,7 @@ Europäische Union
 2002
 7. Oktober
 2002
+22. September 2011
 24. Juli
 2002
 7. Februar
@@ -1808,6 +1809,8 @@ Europäische Union
 26. September 2008
 7. Juni
 2004 B
+13. Juli
+2011 B
 25. Juni
 2003
 11. August
@@ -1844,10 +1847,6 @@ Europäische Union
 17. September 2002
 18. März
 2004
-10. Februar
-2003
-21. Mai
-2004
 
 24. Oktober
 2003
@@ -1855,6 +1854,8 @@ Europäische Union
 2004
 29. September 2003
 29. September 2003
+22. Oktober
+2011
 29. September 2003
 29. September 2003
 29. September 2003
@@ -1868,6 +1869,8 @@ Europäische Union
 2008
 7. Juli
 2004
+12. August
+2011
 29. September 2003
 10. September 2004
 26. Oktober
@@ -1899,15 +1902,12 @@ Europäische Union
 29. September 2003
 17. April
 2004
-29. September 2003
-20. Juni
-2004
 
 12
 
 34
 
-AS 2006 5894, 2007 3751 5193, 2008 4057, 2010 1525 und 2011 3309.
+AS 2006 5894, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309 und 2012 1495
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
 (http://www.eda.admin.ch/vertraege).
 
@@ -1923,6 +1923,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Estland
+Europäische Union
 Finnland
 Frankreich
 Gabun
@@ -1935,6 +1937,7 @@ Guinea
 Guinea-Bissau
 Guyana
 Haiti
+Heiliger Stuhl*
 Honduras
 Indien*
 Indonesien*
@@ -1962,11 +1965,11 @@ Kroatien
 Kuba*
 Kuwait
 Laos*
-Lesotho
-Lettland
-Libanon
-Liberia
 
+10. Februar
+2003
+21. Mai
+2004
 10. Februar
 2004
 29. Oktober
@@ -1985,6 +1988,8 @@ Liberia
 14. September 2004 B
 19. April
 2011
+25. Januar
+2012 B
 2. Dezember 2003
 5. Mai
 2011
@@ -2032,12 +2037,10 @@ Liberia
 12. Mai
 2006
 26. September 2003 B
-24. September 2003
-7. Dezember 2001
-5. Oktober
-2005
-22. September 2004 B
 
+29. September 2003
+20. Juni
+2004
 11. März
 2004
 29. September 2003
@@ -2059,6 +2062,8 @@ Liberia
 2004
 19. Mai
 2011
+24. Februar
+2012
 1. Januar
 2004
 4. Juni
@@ -2107,12 +2112,6 @@ Liberia
 2006
 26. Oktober
 2003
-24. Oktober
-2003
-29. September 2003
-4. November 2005
-22. Oktober
-2004
 
 35
 
@@ -2128,6 +2127,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Lesotho
+Lettland
+Libanon
+Liberia
 Libyen
 Liechtenstein
 Litauen*
@@ -2157,6 +2160,8 @@ Nicaragua
 Niederlandec
 Aruba
 Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Sint Maarten
 Niger
 Nigeria
@@ -2164,13 +2169,12 @@ Norwegen
 Oman
 Österreich
 Pakistan*
-Panama*
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
 
+24. September 2003
+7. Dezember 2001
+5. Oktober
+2005
+22. September 2004 B
 18. Juni
 2004
 20. Februar
@@ -2220,27 +2224,13 @@ Portugal
 18. Januar
 2007
 9. September 2010
-9. September 2010
-30. September 2004
-28. Juni
-2001
-23. September 2003
-13. Mai
-2005 B
-23. September 2004
-13. Januar
-2010
-18. August
-2004
-22. September 2004
-23. Januar
-2002
-28. Mai
-2002
-12. November 2001
-10. Mai
-2004
 
+24. Oktober
+2003
+29. September 2003
+4. November 2005
+22. Oktober
+2004
 18. Juli
 2004
 21. März
@@ -2288,6 +2278,20 @@ Portugal
 18. Januar
 2007
 9. September 2010
+
+9. September 2010
+9. September 2010
+30. September 2004
+28. Juni
+2001
+23. September 2003
+13. Mai
+2005 B
+23. September 2004
+13. Januar
+2010
+
+9. September 2010
 9. September 2010
 30. Oktober
 2004
@@ -2300,14 +2304,6 @@ Portugal
 2004
 12. Februar
 2010
-17. September 2004
-22. Oktober
-2004
-29. September 2003
-29. September 2003
-29. September 2003
-9. Juni
-2004
 
 36
 
@@ -2323,6 +2319,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Panama*
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
 Ruanda
 Rumänien
 Russland*
@@ -2359,13 +2361,17 @@ Turkmenistan
 Uganda
 Ukraine*
 Ungarn
-Uruguay
-Usbekistan*
-Vanuatu
-Venezuela*
-Vereinigte Arabische Emirate*
-Vereinigte Staaten*
 
+18. August
+2004
+22. September 2004
+23. Januar
+2002
+28. Mai
+2002
+12. November 2001
+10. Mai
+2004
 26. September 2003
 4. Dezember 2002
 26. Mai
@@ -2428,17 +2434,15 @@ Vereinigte Staaten*
 21. Mai
 2004
 22. Dezember 2006
-4. März
-2005
-9. Dezember 2003
-4. Januar
-2006 B
-13. Mai
-2002
-7. Mai
-2007
-3. November 2005
 
+17. September 2004
+22. Oktober
+2004
+29. September 2003
+29. September 2003
+29. September 2003
+9. Juni
+2004
 26. Oktober
 2003
 29. September 2003
@@ -2497,16 +2501,6 @@ Vereinigte Staaten*
 2004
 21. Januar
 2007
-3. April
-2005
-8. Januar
-2004
-3. Februar
-2006
-29. September 2003
-6. Juni
-2007
-3. Dezember 2005
 
 37
 
@@ -2522,12 +2516,28 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Uruguay
+Usbekistan*
+Vanuatu
+Venezuela*
+Vereinigte Arabische Emirate*
+Vereinigte Staaten*
 Vereinigtes Königreich
 Falklandinseln
 Gibraltar
 Zentralafrikanische Republik
 Zypern
 
+4. März
+2005
+9. Dezember 2003
+4. Januar
+2006 B
+13. Mai
+2002
+7. Mai
+2007
+3. November 2005
 9. Februar
 2006
 11. Januar
@@ -2537,6 +2547,16 @@ Zypern
 22. April
 2003
 
+3. April
+2005
+8. Januar
+2004
+3. Februar
+2006
+29. September 2003
+6. Juni
+2007
+3. Dezember 2005
 11. März
 2006
 11. Januar

@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convenzione delle Nazioni Unite del 15 novembre 2000 contro la criminalità organizzata transnazionale"
 lang: "it"
-version: "2011-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20110617/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20110617-it-pdf-a.pdf"
+version: "2012-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20120302/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20120302-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 23 giugno 20062
 Ratificata con strumenti depositati dalla Svizzera il 27 ottobre 2006
 Entrata in vigore per la Svizzera il 26 novembre 2006
 
-(Stato 17 giugno 2011)
+(Stato 2 marzo 2012)
 
 Art. 1
 
@@ -1690,7 +1690,7 @@ rispettivi Governi, hanno sottoscritto la presente Convenzione.
 
 Criminalità organizzata transnazionale. Conv.
 
-Campo di applicazione il 17 giugno 20113
+Campo di applicazione il 2 marzo 20123
 Stati partecipanti
 
 Ratifica
@@ -1701,6 +1701,7 @@ successione (S)
 Afghanistan
 Albania
 Algeria*
+Andorra*
 Antigua e Barbuda
 Arabia Saudita*
 Argentina*
@@ -1710,6 +1711,7 @@ Austria
 Azerbaigian*
 Bahamas*
 Bahrein*
+Bangladesh*
 Belarus*
 Belgio
 Belize*
@@ -1738,6 +1740,7 @@ Congo (Kinshasa)
 24 settembre
 21 agosto
 7 ottobre
+22 settembre
 24 luglio
 18 gennaio
 19 novembre
@@ -1747,6 +1750,7 @@ Congo (Kinshasa)
 30 ottobre
 26 settembre
 7 giugno
+13 luglio
 25 giugno
 11 agosto
 26 settembre
@@ -1779,6 +1783,7 @@ Entrata in vigore
 2003
 2002
 2002
+2011
 2002
 2005
 2002
@@ -1788,6 +1793,7 @@ Entrata in vigore
 2003
 2008
 2004 A
+2011 A
 2003
 2004
 2003 A
@@ -1816,6 +1822,7 @@ Entrata in vigore
 24 ottobre
 29 settembre
 29 settembre
+22 ottobre
 29 settembre
 17 febbraio
 29 settembre
@@ -1825,6 +1832,7 @@ Entrata in vigore
 29 novembre
 26 ottobre
 7 luglio
+12 agosto
 29 settembre
 10 settembre
 26 ottobre
@@ -1853,6 +1861,7 @@ Entrata in vigore
 2003
 2003
 2003
+2011
 2003
 2005
 2003
@@ -1862,6 +1871,7 @@ Entrata in vigore
 2003
 2008
 2004
+2011
 2003
 2004
 2003
@@ -1887,9 +1897,9 @@ Entrata in vigore
 2003
 2005
 
-RU 2006 5891, 2007 3751 5193, 2008 4057, 2010 1525 e 2011 3309.
+RU 2006 5891, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309 e 2012 1495.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 31
 
@@ -2125,6 +2135,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
 Lesotho
 Lettonia
 Libano
@@ -2162,12 +2174,12 @@ Oman
 Paesi Bassic
 Aruba
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan*
 Panama*
 Paraguay
-Perù
-Polonia
 
 24 settembre
 7 dicembre
@@ -2206,14 +2218,6 @@ Polonia
 26 maggio
 18 gennaio
 9 settembre
-9 settembre
-13 gennaio
-18 agosto
-22 settembre
-23 gennaio
-12 novembre
-
-Entrata in vigore
 
 2003
 2001
@@ -2252,12 +2256,6 @@ Entrata in vigore
 2004
 2007
 2010
-2010
-2010
-2004
-2004
-2002
-2001
 
 24 ottobre
 29 settembre
@@ -2296,12 +2294,6 @@ Entrata in vigore
 25 giugno
 18 gennaio
 9 settembre
-9 settembre
-12 febbraio
-17 settembre
-22 ottobre
-29 settembre
-29 settembre
 
 2003
 2003
@@ -2340,12 +2332,30 @@ Entrata in vigore
 2004
 2007
 2010
+
+9 settembre
+9 settembre
+13 gennaio
+18 agosto
+22 settembre
+
+2010
 2010
 2010
 2004
 2004
-2003
-2003
+
+9 settembre
+9 settembre
+12 febbraio
+17 settembre
+22 ottobre
+
+2010
+2010
+2010
+2004
+2004
 
 33
 
@@ -2360,6 +2370,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Perù
+Polonia
 Portogallo
 Qatar*
 Regno Unito
@@ -2372,6 +2384,7 @@ Russia*
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 San Marino
+Santa Sede*
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -2400,10 +2413,9 @@ Ucraina*
 Uganda
 Ungheria
 Unione europea
-Uruguay
-Uzbekistan*
-Vanuatu
 
+23 gennaio
+12 novembre
 10 maggio
 10 marzo
 9 febbraio
@@ -2416,6 +2428,7 @@ Vanuatu
 21 maggio
 29 ottobre
 20 luglio
+25 gennaio
 12 aprile
 22 aprile
 27 ottobre
@@ -2444,14 +2457,13 @@ Vanuatu
 9 marzo
 22 dicembre
 21 maggio
-4 marzo
-9 dicembre
-4 gennaio
 
 34
 
 Entrata in vigore
 
+2002
+2001
 2004
 2008 A
 2006
@@ -2464,6 +2476,7 @@ Entrata in vigore
 2004
 2010
 2010
+2012 A
 2006 A
 2003
 2003
@@ -2492,10 +2505,9 @@ Entrata in vigore
 2005
 2006
 2004
-2005
-2003
-2006 A
 
+29 settembre
+29 settembre
 9 giugno
 9 aprile
 11 marzo
@@ -2508,6 +2520,7 @@ Entrata in vigore
 20 giugno
 28 novembre
 19 agosto
+24 febbraio
 12 maggio
 29 settembre
 26 novembre
@@ -2536,10 +2549,9 @@ Entrata in vigore
 8 aprile
 21 gennaio
 20 giugno
-3 aprile
-8 gennaio
-3 febbraio
 
+2003
+2003
 2004
 2008
 2006
@@ -2552,6 +2564,7 @@ Entrata in vigore
 2004
 2010
 2010
+2012
 2006
 2003
 2003
@@ -2580,9 +2593,6 @@ Entrata in vigore
 2005
 2007
 2004
-2005
-2004
-2006
 
 0.311.54
 
@@ -2595,11 +2605,17 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uruguay
+Uzbekistan*
+Vanuatu
 Venezuela*
 Yemen*
 Zambia
 Zimbabwe
 
+4 marzo
+9 dicembre
+4 gennaio
 13 maggio
 8 febbraio
 24 aprile
@@ -2613,16 +2629,25 @@ c
 
 Entrata in vigore
 
+2005
+2003
+2006 A
 2002
 2010
 2005 A
 2007
 
+3 aprile
+8 gennaio
+3 febbraio
 29 settembre
 10 marzo
 24 maggio
 11 gennaio
 
+2005
+2004
+2006
 2003
 2010
 2005
