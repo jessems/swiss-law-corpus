@@ -4,8 +4,8 @@ sr: "0.311.54"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/862"
 title: "Convention des Nations Unies du 15 novembre 2000 contre la criminalité transnationale organisée"
 lang: "fr"
-version: "2011-06-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20110617/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20110617-fr-pdf-a.pdf"
+version: "2012-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/862/20120302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-862-20120302-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,11 +20,11 @@ Approuvée par l’Assemblée fédérale le 23 juin 20061
 Instrument de ratification suisse déposé le 27 octobre 2006
 Entrée en vigueur pour la Suisse le 26 novembre 2006
 
-(Etat le 17
+(Etat le 2
 
 Art. 1
 
-juin 2011)
+mars 2012)
 
 Objet
 
@@ -1707,7 +1707,7 @@ gouvernements respectifs, ont signé la présente Convention.
 
 Répression de certains délits
 
-Champ d’application le 17 juin 20112
+Champ d’application le 2 mars 20122
 Etats parties
 
 Ratification
@@ -1720,6 +1720,7 @@ Afrique du Sud*
 Albanie
 Algérie*
 Allemagne
+Andorre*
 Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine*
@@ -1729,6 +1730,7 @@ Autriche
 Azerbaïdjan*
 Bahamas*
 Bahreïn*
+Bangladesh*
 Bélarus*
 Belgique
 Belize*
@@ -1757,6 +1759,7 @@ Comores
 21 août
 7 octobre
 14 juin
+22 septembre
 24 juillet
 18 janvier
 19 novembre
@@ -1766,6 +1769,7 @@ Comores
 30 octobre
 26 septembre
 7 juin
+13 juillet
 25 juin
 11 août
 26 septembre
@@ -1800,6 +1804,7 @@ Entrée en vigueur
 2002
 2002
 2006
+2011
 2002
 2005
 2002
@@ -1809,6 +1814,7 @@ Entrée en vigueur
 2003
 2008
 2004 A
+2011 A
 2003
 2004
 2003 A
@@ -1837,6 +1843,7 @@ Entrée en vigueur
 29 septembre
 29 septembre
 14 juillet
+22 octobre
 29 septembre
 17 février
 29 septembre
@@ -1846,6 +1853,7 @@ Entrée en vigueur
 29 novembre
 26 octobre
 7 juillet
+12 août
 29 septembre
 10 septembre
 26 octobre
@@ -1874,6 +1882,7 @@ Entrée en vigueur
 2003
 2003
 2006
+2011
 2003
 2005
 2003
@@ -1883,6 +1892,7 @@ Entrée en vigueur
 2003
 2008
 2004
+2011
 2003
 2004
 2003
@@ -1906,7 +1916,7 @@ Entrée en vigueur
 2004
 2003
 
-RO 2006 5892, 2007 3751 5193, 2008 4057, 2010 1525 et 2011 3309.
+RO 2006 5892, 2007 3751 5193, 2008 4057, 2010 1525, 2011 3309 et 2012 1495.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
@@ -1962,8 +1972,6 @@ Jamaïque
 Jordanie
 Kazakhstan
 Kenya
-Kirghizistan
-Kiribati
 
 28 octobre
 24 juillet
@@ -2006,8 +2014,6 @@ Kiribati
 22 mai
 31 juillet
 16 juin
-2 octobre
-15 septembre
 
 Entrée en vigueur
 
@@ -2052,8 +2058,6 @@ Entrée en vigueur
 2009
 2008
 2004 A
-2003
-2005 A
 
 27 novembre
 29 septembre
@@ -2096,8 +2100,6 @@ Entrée en vigueur
 21 juin
 30 août
 16 juillet
-1er novembre
-15 octobre
 
 2005
 2003
@@ -2140,8 +2142,6 @@ Entrée en vigueur
 2009
 2008
 2004
-2003
-2005
 
 33
 
@@ -2156,6 +2156,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kirghizistan
+Kiribati
 Koweït
 Laos*
 Lesotho
@@ -2197,9 +2199,9 @@ Pakistan*
 Panama*
 Paraguay
 Pays-Basc
-Aruba
-Curaçao
 
+2 octobre
+15 septembre
 12 mai
 26 septembre
 24 septembre
@@ -2241,13 +2243,13 @@ Curaçao
 18 août
 22 septembre
 26 mai
-18 janvier
-9 septembre
 
 34
 
 Entrée en vigueur
 
+2003
+2005 A
 2006
 2003 A
 2003
@@ -2289,9 +2291,9 @@ Entrée en vigueur
 2004
 2004
 2004
-2007
-2010
 
+1er novembre
+15 octobre
 11 juin
 26 octobre
 24 octobre
@@ -2333,9 +2335,9 @@ Entrée en vigueur
 17 septembre
 22 octobre
 25 juin
-18 janvier
-9 septembre
 
+2003
+2005
 2006
 2003
 2003
@@ -2377,8 +2379,6 @@ Entrée en vigueur
 2004
 2004
 2004
-2007
-2010
 
 0.311.54
 
@@ -2391,6 +2391,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Aruba
+Curaçao
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
 Sint Maarten
 Pérou
 Philippines
@@ -2407,6 +2413,7 @@ Russie*
 Rwanda
 Saint-Kitts-et-Nevis
 Saint-Marin
+Saint-Siège*
 Saint-Vincent-et-les Grenadines
 Sao Tomé-et-Principe
 Sénégal
@@ -2429,12 +2436,16 @@ Togo
 Trinité-et-Tobago
 Tunisie*
 Turkménistan
-Turquie
-Ukraine*
-Union européenne
-Uruguay
-Vanuatu
 
+18 janvier
+2007
+9 septembre 2010
+
+18 janvier
+2007
+9 septembre 2010
+
+9 septembre
 9 septembre
 23 janvier
 28 mai
@@ -2451,6 +2462,7 @@ Vanuatu
 26 septembre
 21 mai
 20 juillet
+25 janvier
 29 octobre
 12 avril
 27 octobre
@@ -2473,58 +2485,8 @@ Vanuatu
 6 novembre
 19 juin
 28 mars
-25 mars
-21 mai
-21 mai
-4 mars
-4 janvier
 
-Entrée en vigueur
-
-2010
-2002
-2002
-2001
-2004
-2008 A
-2004 A
-2006
-2002
-2006
-2007
-2007
-2004
-2003
-2004
-2010
-2010
-2006 A
-2003
-2001
-2003
-2007
-2003
-2004
-2004
-2006
-2004
-2006
-2007 A
-2009
-2002
-2006
-2009 A
-2009 A
-2004
-2007
-2003
-2005 A
-2003
-2004
-2004
-2005
-2006 A
-
+9 septembre
 9 septembre
 29 septembre
 29 septembre
@@ -2541,6 +2503,7 @@ Entrée en vigueur
 26 octobre
 20 juin
 19 août
+24 février
 28 novembre
 12 mai
 26 novembre
@@ -2563,12 +2526,49 @@ Entrée en vigueur
 6 décembre
 29 septembre
 27 avril
-29 septembre
-20 juin
-20 juin
-3 avril
-3 février
 
+2010
+2010
+2002
+2002
+2001
+2004
+2008 A
+2004 A
+2006
+2002
+2006
+2007
+2007
+2004
+2003
+2004
+2010
+2012 A
+2010
+2006 A
+2003
+2001
+2003
+2007
+2003
+2004
+2004
+2006
+2004
+2006
+2007 A
+2009
+2002
+2006
+2009 A
+2009 A
+2004
+2007
+2003
+2005 A
+
+2010
 2010
 2003
 2003
@@ -2585,6 +2585,7 @@ Entrée en vigueur
 2003
 2004
 2010
+2012
 2010
 2006
 2003
@@ -2607,11 +2608,6 @@ Entrée en vigueur
 2007
 2003
 2005
-2003
-2004
-2004
-2005
-2006
 
 35
 
@@ -2626,11 +2622,21 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Turquie
+Ukraine*
+Union européenne
+Uruguay
+Vanuatu
 Venezuela*
 Yémen*
 Zambie
 Zimbabwe
 
+25 mars
+21 mai
+21 mai
+4 mars
+4 janvier
 13 mai
 8 février
 24 avril
@@ -2644,30 +2650,44 @@ c
 
 Entrée en vigueur
 
+2003
+2004
+2004
+2005
+2006 A
 2002
 2010
 2005 A
 2007
 
 29 septembre
+20 juin
+20 juin
+3 avril
+3 février
+29 septembre
 10 mars
 24 mai
 11 janvier
 
 2003
+2004
+2004
+2005
+2006
+2003
 2010
 2005
 2008
 
-Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas les
-notifications des Etats parties concernant les autorités centrales, selon l’art. 18, par. 13
+Réserves et déclarations (les * du champ d’application ci-dessus ne comprennent pas
+les notifications des Etats parties concernant les autorités centrales, selon l’art. 18, par. 13
 ainsi que les notifications aux art. 5, par. 3, art. 16, par. 5, art. 18, par. 14 et art. 31,
 par. 6).
-Les réserves, déclarations et notifications des Etats parties aux articles mentionnés
-ci-dessus, à l’exception de celles de la Suisse, ne sont pas publiées au RO.
-Les textes en français et en anglais pourront être consultés à l’adresse du site Internet des
-Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et les notifications des Etats parties aux art. mentionnés cidessus, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en
+français et en anglais pourront être consultés à l’adresse du site Internet des Nations
+Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas au Groenland et aux Iles Féroé.
 La convention ne s’applique pas à Tokélaou.
 Pour le Royaume en Europe.
