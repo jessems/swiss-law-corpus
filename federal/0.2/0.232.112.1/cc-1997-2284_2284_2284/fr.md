@@ -4,8 +4,8 @@ sr: "0.232.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284"
 title: "Traité du 27 octobre 1994 sur le droit des marques (avec R d'ex.)"
 lang: "fr"
-version: "2009-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20090903/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20090903-fr-pdf-a.pdf"
+version: "2012-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20120305/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20120305-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,9 +19,9 @@ Approuvé par l’Assemblée fédérale le 1er octobre 19961
 Instrument de ratification déposé par la Suisse le 1er février 1997
 Entré en vigueur pour la Suisse le 1er mai 1997
 
-(Etat le 3
+(Etat le 5
 
-septembre 2009)
+mars 2012)
 
 Liste des articles
 Art.
@@ -157,7 +157,7 @@ sonores et aux marques olfactives.
 RS 0.232.04
 RS 0.232.112.9
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -271,7 +271,7 @@ Nonobstant le sous-alinéa a), toute Partie contractante peut exiger que les
 déclarations visées à l’al. 1)a)xvii) et b) soient signées par le déposant même
 s’il a un mandataire.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -386,7 +386,7 @@ quelconque figurant dans une des communications visées aux al. 2) à 5).
 
 6
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 Art. 5
 
@@ -511,7 +511,7 @@ manuscrite,
 
 8
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -622,7 +622,7 @@ exigé que soit fourni un certificat concernant le changement.
 
 10
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -733,7 +733,7 @@ services énumérés dans l’enregistrement du titulaire, et que la loi applica
 permet l’inscription d’un tel changement, l’office crée un enregistrement distinct qui mentionne les produits ou services sur lesquels porte le changement
 de titulaire.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -846,7 +846,7 @@ al. 1), 2) et 5) aux erreurs qui ne peuvent pas être rectifiées en vertu de sa
 
 14
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 Art. 13
 
@@ -965,7 +965,7 @@ concernent les marques.
 
 16
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 Art. 16
 
@@ -1087,7 +1087,7 @@ Toute déclaration faite en vertu du sous-alinéa b) peut, à tout moment, être
 retirée, en totalité ou en partie. Un tel retrait prend effet à la date à laquelle la
 notification de retrait est reçue par le Directeur général.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 Art. 20
 
@@ -1188,7 +1188,7 @@ c)
 Toute déclaration faite en vertu des al. 1) à 6) peut être retirée à tout
 moment.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -1343,7 +1343,7 @@ Expressions abrégées
 
 22
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -1472,7 +1472,7 @@ e)
 
 L’al. 2)a)i) et b) est applicable mutatis mutandis.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -1573,7 +1573,7 @@ iii) une reproduction de la marque, accompagnée de l’indication de la date à
 laquelle, à la connaissance du déposant ou du mandataire, l’office a reçu la
 26
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -1657,7 +1657,7 @@ utilisés habituellement par celui-ci.
 
 0.232.112.1
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 (Formulaire no 1, page 2)
 2.4
@@ -1672,13 +1672,12 @@ Si le déposant est une personne morale, indiquer
 – la forme juridique de la personne morale:
 – l’Etat, et, le cas échéant, la division territoriale de cet Etat, dont la
 législation a servi de cadre à la constitution de ladite personne morale:
-
-2.6
-
-Cocher cette case en cas de pluralité de déposants; si tel est le cas, en
+ Cocher cette case en cas de pluralité de déposants; si tel est le cas, en
 dresser la liste sur une feuille supplémentaire et indiquer, pour chacun
 d’eux, les éléments d’information demandés aux points 2.1 ou 2.2, 2.3,
 2.4 et 2.5.9
+
+2.6
 
 3.
 
@@ -1686,11 +1685,11 @@ Mandataire
 
 3.1
 
-Le déposant n’a pas de mandataire.
+ Le déposant n’a pas de mandataire.
 
 3.2
 
-Le déposant a un mandataire.
+ Le déposant a un mandataire.
 
 3.2.1
 
@@ -1711,20 +1710,20 @@ Numéro(s) de téléphone:
 Numéro(s) de télécopieur:
 (avec l’indicatif de zone)
 
-Le pouvoir a déjà été remis à l’office.
+ Le pouvoir a déjà été remis à l’office.
 Numéro d’ordre: ___________ 10
 
 3.2.3
 
-Le pouvoir est joint.
+ Le pouvoir est joint.
 
 3.2.4
 
-Le pouvoir sera remis à une date ultérieure.
+ Le pouvoir sera remis à une date ultérieure.
 
 3.2.5
 
-Aucun pouvoir n’est nécessaire.
+ Aucun pouvoir n’est nécessaire.
 
 8
 9
@@ -1753,7 +1752,7 @@ Domicile élu11
 5.
 
 Revendication de priorité
-Le déposant revendique la priorité suivante:
+ Le déposant revendique la priorité suivante:
 
 5.1
 
@@ -1774,11 +1773,11 @@ revendiquée13
 
 5.4.1
 
-est jointe.
+ est jointe.
 
 5.4.2
 
-sera remise dans les trois mois à compter de la date de dépôt de la
+ sera remise dans les trois mois à compter de la date de dépôt de la
 présente demande.
 
 5.5
@@ -1787,16 +1786,16 @@ La traduction de la copie certifiée conforme
 
 5.5.1
 
-est jointe.
+ est jointe.
 
 5.5.2
 
-sera remise dans les trois mois à compter de la date de dépôt de la
+ sera remise dans les trois mois à compter de la date de dépôt de la
 présente demande.
 
 5.5.6
 
-Cocher cette case si la priorité est revendiquée sur la base de plusieurs
+ Cocher cette case si la priorité est revendiquée sur la base de plusieurs
 dépôts; si tel est le cas, dresser la liste de ces dépôts sur une feuille
 supplémentaire et indiquer, pour chacun d’entre eux, les éléments
 d’information demandés aux points 5.1, 5.2, 5.3, 5.4 et 5.5 et les produits ou les services mentionnés dans chacun d’entre eux.
@@ -1822,7 +1821,7 @@ pas le nom de l’office mais celui du pays.
 On entend par «copie certifiée conforme» une copie de la demande dont la priorité est
 revendiquée, certifiée conforme par l’office qui a reçu cette demande.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -1830,13 +1829,13 @@ Droit des marques – Traité
 6.
 
 Enregistrement(s) dans le pays (l’office) d’origine14
-Le ou les certificats d’enregistrement dans le pays (l’office) d’origine
+ Le ou les certificats d’enregistrement dans le pays (l’office) d’origine
 sont joints.
 
 7.
 
 Protection résultant d’une présentation dans une exposition
-Cocher cette case si le déposant souhaite bénéficier d’une protection
+ Cocher cette case si le déposant souhaite bénéficier d’une protection
 résultant de la présentation de produits ou de services dans une
 exposition. Si tel est le cas, donner des précisions sur une feuille
 supplémentaire.
@@ -1844,7 +1843,7 @@ supplémentaire.
 8.
 
 Reproduction de la marque
-(8 cm × 8 cm)
+(8 cm  8 cm)
 
 14
 
@@ -1860,12 +1859,12 @@ Propriété industrielle
 (Formulaire no 1, page 5)
 8.1
 
-Le déposant souhaite que l’office enregistre et publie la marque dans
+ Le déposant souhaite que l’office enregistre et publie la marque dans
 les caractères standard utilisés par celui-ci15.
 
 8.2
 
-La couleur est revendiquée comme élément distinctif de la marque.
+ La couleur est revendiquée comme élément distinctif de la marque.
 
 8.2.1
 
@@ -1877,7 +1876,9 @@ Principales parties de la marque qui ont ces couleurs:
 
 8.3
 
-Il s’agit d’une marque tridimensionnelle.
+ Il s’agit d’une marque tridimensionnelle.
+
+
 _____ 16 vues différentes de la marque sont jointes.
 
 8.4
@@ -1917,7 +1918,7 @@ vues.
 Indiquer le nombre de reproductions en noir et blanc ou en couleur.
 Indiquer le nombre de reproductions en noir et blanc ou en couleur.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -1926,7 +1927,7 @@ Droit des marques – Traité
 
 Produits ou services
 Noms des produits ou des services:19
-Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
+ Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
 le cas, donner le nom des produits ou des services sur une feuille
 supplémentaire.
 
@@ -1937,16 +1938,16 @@ effectif de la marque; preuve de l’usage effectif
 
 12.1
 
-Cocher cette case si une déclaration est jointe.
+ Cocher cette case si une déclaration est jointe.
 
 12.2
 
-Cocher cette case si une preuve de l’usage effectif est jointe.
+ Cocher cette case si une preuve de l’usage effectif est jointe.
 
 13.
 
 Conditions relatives aux langues
-Cocher cette case si une pièce est jointe pour remplir toute condition
+ Cocher cette case si une pièce est jointe pour remplir toute condition
 relative aux langues qui est applicable à l’égard de l’office.20
 
 14.
@@ -1964,11 +1965,11 @@ utilisé, par ou au nom du
 
 14.2.1
 
-déposant.
+ déposant.
 
 14.2.2
 
-mandataire.
+ mandataire.
 
 14.3
 
@@ -2014,14 +2015,14 @@ Mode de paiement:
 16.
 
 Feuilles supplémentaires et pièces jointes
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
 34
 
 0.232.112.1
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 Formulaire international Type no 2
 
@@ -2086,13 +2087,13 @@ Le présent pouvoir concerne:
 
 4.1
 
-toutes les demandes et tous les enregistrements existants ou futurs de la
+ toutes les demandes et tous les enregistrements existants ou futurs de la
 personne qui fait la constitution de mandataire, sous réserve des
 exceptions éventuelles indiquées sur une feuille supplémentaire.
 
 4.2
 
-les demandes ou les enregistrements suivants:
+ les demandes ou les enregistrements suivants:
 
 4.2.1
 
@@ -2109,31 +2110,32 @@ les enregistrements portant les numéros suivants:
 
 4.2.4
 
-5.
-
-Si la place prévue aux points 4.2.1, 4.2.2 ou 4.2.3 est insuffisante,
+ Si la place prévue aux points 4.2.1, 4.2.2 ou 4.2.3 est insuffisante,
 cocher cette case et fournir les éléments d’information sur une feuille
 supplémentaire.
+
+5.
+
 Portée du pouvoir
 
 5.1
 
-Cocher cette case si le droit du mandataire d’agir comme tel s’étend à
+ Cocher cette case si le droit du mandataire d’agir comme tel s’étend à
 tous les actes de la procédure, y compris, lorsque la personne qui fait la
 constitution de mandataire est un déposant ou un titulaire, aux actes
 ci-après:
 
 5.1.1
 
-retrait de la ou des demandes
+ retrait de la ou des demandes
 
 5.1.2
 
-renonciation à l’enregistrement ou aux enregistrements
+ renonciation à l’enregistrement ou aux enregistrements
 
 5.2
 
-Cocher cette case si le droit du mandataire d’agir comme tel ne s’étend
+ Cocher cette case si le droit du mandataire d’agir comme tel ne s’étend
 pas à tous les actes de la procédure et indiquer ici ou sur une feuille
 supplémentaire les actes auxquels ne s’étendent pas les pouvoirs du
 mandataire:
@@ -2154,7 +2156,7 @@ date à laquelle, à la connaissance du déposant ou de son mandataire, l’offi
 demande et d’un numéro d’identification attribué à la demande par le déposant ou
 son mandataire.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -2178,7 +2180,7 @@ Signature ou sceau:
 7.
 
 Feuilles supplémentaires et pièces jointes
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
 37
@@ -2215,7 +2217,7 @@ Numéros des enregistrements:
 2.3
 
 Numéros des demandes:27
-Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
+ Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
 et fournir les éléments d’information sur une feuille supplémentaire.
 
 25
@@ -2240,7 +2242,7 @@ son mandataire.
 
 0.232.112.1
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 (Formulaire no3, page 2)
 3.
@@ -2266,7 +2268,7 @@ Numéro(s) de téléphone:
 
 3.4
 
-Cocher cette case en cas de pluralité de titulaires ou de déposants; si tel
+ Cocher cette case en cas de pluralité de titulaires ou de déposants; si tel
 est le cas, en dresser la liste sur une feuille supplémentaire et indiquer,
 pour chacun d’eux, les éléments d’information demandés aux points
 3.1 ou 3.2 et 3.3.
@@ -2333,7 +2335,7 @@ Eléments après modification:31
 
 6.2
 
-Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
+ Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
 le cas, indiquer sur une feuille supplémentaire les éléments à modifier
 et les éléments après modification.
 
@@ -2352,11 +2354,11 @@ utilisé, par ou au nom du
 
 7.2.1
 
-titulaire ou déposant.
+ titulaire ou déposant.
 
 7.2.2
 
-mandataire.
+ mandataire.
 
 7.3
 
@@ -2382,7 +2384,7 @@ Mode de paiement:
 9.
 
 Feuilles supplémentaires et pièces jointes
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
 31
@@ -2391,7 +2393,7 @@ jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
 Indiquer les noms ou les adresses modifiés.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -2426,12 +2428,12 @@ Numéros des demandes:34
 
 2.3
 
+ Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
+et fournir les éléments d’information sur une feuille supplémentaire.
+
 32
 33
 34
-
-Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
-et fournir les éléments d’information sur une feuille supplémentaire.
 
 Le numéro de référence attribué par le déposant ou le numéro de référence attribué par le
 mandataire à la présente demande peut être indiqué ici.
@@ -2460,13 +2462,13 @@ Produits ou services concernés par le changement
 
 3.1
 
-Cocher cette case lorsque tous les produits ou services énumérés dans
+ Cocher cette case lorsque tous les produits ou services énumérés dans
 les demandes ou les enregistrements mentionnés dans la rubrique 2
 sont concernés par le changement.
 
 3.2
 
-Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
+ Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
 demande ou un seul enregistrement et lorsque seulement quelques-uns
 des produits ou des services énumérés dans cette demande ou cet
 enregistrement sont concernés par le changement et indiquer les
@@ -2477,7 +2479,7 @@ l’enregistrement du déposant ou du titulaire):
 
 3.3
 
-Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
+ Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
 ou enregistrements et si, pour au moins l’une de ces demandes ou l’un
 de ces enregistrements, le changement ne concerne pas la totalité des
 produits ou des services énumérés. Si tel est le cas, indiquer sur une
@@ -2488,31 +2490,33 @@ demandes ou les enregistrements dans lesquels uniquement quelques
 produits ou services sont concernés par le changement, procéder comme pour le point 3.2.
 
 4.
-4.1
 
 Base du changement de titulaire
-Le changement de titulaire résulte d’un contrat.
+
+4.1
+
+ Le changement de titulaire résulte d’un contrat.
 L’un des documents ci-après est joint:
 
 4.1.1
 
-une copie du contrat, certifiée conforme à l’original.
+ une copie du contrat, certifiée conforme à l’original.
 
 4.1.2
 
-un extrait du contrat, certifié conforme à l’original.
+ un extrait du contrat, certifié conforme à l’original.
 
 4.1.3
 
-un certificat de cession.
+ un certificat de cession.
 
 4.1.4
 
-un document de cession.
+ un document de cession.
 
 4.2
 
-Le changement de titulaire résulte d’une fusion.
+ Le changement de titulaire résulte d’une fusion.
 Une copie, certifiée conforme à l’original, du document ci-après, apportant
 la preuve de la fusion, est jointe:
 
@@ -2520,24 +2524,24 @@ la preuve de la fusion, est jointe:
 
 42
 
-extrait du registre du commerce.
+ extrait du registre du commerce.
 
 0.232.112.1
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 (Formulaire no4, page 3)
 4.2.2
 
-autre document émanant de l’autorité compétente.
+ autre document émanant de l’autorité compétente.
 
 4.3
 
-Le changement de titulaire ne résulte ni d’un contrat ni d’une fusion.
+ Le changement de titulaire ne résulte ni d’un contrat ni d’une fusion.
 
 4.3.1
 
-Une copie, certifiée conforme à l’original, d’un document apportant la
+ Une copie, certifiée conforme à l’original, d’un document apportant la
 preuve du changement est jointe.
 
 5.
@@ -2566,13 +2570,13 @@ Numéro(s) de télécopieur:
 
 5.4
 
-Cocher cette case si plusieurs titulaires ou déposants sont concernés par
+ Cocher cette case si plusieurs titulaires ou déposants sont concernés par
 ce changement; si tel est le cas, en dresser la liste sur une feuille supplémentaire et indiquer, pour chacun d’eux, les éléments d’information
 demandés aux points 5.1 ou 5.2 et 5.3.
 
 5.5
 
-Cocher cette case si le titulaire ou le déposant, ou l’un des titulaires ou
+ Cocher cette case si le titulaire ou le déposant, ou l’un des titulaires ou
 des déposants, a changé de nom ou d’adresse sans demander
 l’inscription de ce changement, et joindre un document attestant que la
 personne ayant transféré la titularité et le titulaire ou le déposant sont
@@ -2671,7 +2675,7 @@ sérieux.
 
 0.232.112.1
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 (Formulaire no4, page 5)
 8.5
@@ -2683,7 +2687,7 @@ législation a servi de cadre à la constitution de ladite personne morale:
 
 8.6
 
-Cocher cette case en cas de pluralité de nouveaux propriétaires; si tel
+ Cocher cette case en cas de pluralité de nouveaux propriétaires; si tel
 est le cas, en dresser la liste sur une feuille supplémentaire et indiquer,
 pour chacun d’eux, les éléments d’information demandés aux points
 8.1 ou 8.2, 8.3, 8.4 et 8.5.41
@@ -2694,11 +2698,11 @@ Mandataire du nouveau propriétaire
 
 9.1
 
-Le nouveau propriétaire n’a pas de mandataire.
+ Le nouveau propriétaire n’a pas de mandataire.
 
 9.2
 
-Le nouveau propriétaire a un mandataire.
+ Le nouveau propriétaire a un mandataire.
 
 9.2.1
 
@@ -2719,20 +2723,20 @@ Numéro(s) de télécopieur:
 
 9.2.2
 
-Le pouvoir a déjà été remis à l’office.
+ Le pouvoir a déjà été remis à l’office.
 Numéro d’ordre: ________ 42
 
 9.2.3
 
-Le pouvoir est joint.
+ Le pouvoir est joint.
 
 9.2.4
 
-Le pouvoir sera remis à une date ultérieure.
+ Le pouvoir sera remis à une date ultérieure.
 
 9.2.5
 
-Aucun pouvoir n’est nécessaire.
+ Aucun pouvoir n’est nécessaire.
 
 41
 
@@ -2771,15 +2775,15 @@ utilisé, par ou au nom du
 
 11.2.1
 
-titulaire ou déposant.
+ titulaire ou déposant.
 
 11.2.2
 
-nouveau propriétaire.
+ nouveau propriétaire.
 
 11.2.3
 
-mandataire.
+ mandataire.
 
 11.3
 
@@ -2805,7 +2809,7 @@ Mode de paiement:
 13.
 
 Feuilles supplémentaires et pièces jointes
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
 43
@@ -2819,7 +2823,7 @@ industriel ou commercial effectif et sérieux sur le territoire de la Partie con
 l’office est l’office mentionné sur la première page de la présente requête, sauf lorsqu’un
 mandataire est indiqué dans la rubrique 9.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -2852,10 +2856,10 @@ Numéros des demandes:44
 
 2.3
 
-44
-
-Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
+ Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
 et fournir les éléments d’information sur une feuille supplémentaire.
+
+44
 
 Lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du
 cédant ou de son mandataire, il est possible de désigner cette demande:
@@ -2880,13 +2884,13 @@ Produits ou services concernés par la cession
 
 3.1
 
-Cocher cette case lorsque tous les produits ou services énumérés dans
+ Cocher cette case lorsque tous les produits ou services énumérés dans
 les demandes ou les enregistrements mentionnés dans la rubrique 2 ont
 été concernés par la cession.
 
 3.2
 
-Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
+ Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
 demande ou un seul enregistrement et lorsque seulement quelques-uns
 des produits ou des services énumérés dans cette demande ou cet
 enregistrement ont été concernés par la cession et indiquer les produits
@@ -2894,7 +2898,7 @@ ou services qui ont été concernés par la cession:
 
 3.3
 
-Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
+ Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
 ou enregistrements et si, pour au moins l’une de ces demandes ou l’un
 de ces enregistrements, la cession n’a pas concerné la totalité des
 produits ou des services énumérés. Si tel est le cas, indiquer sur une
@@ -2943,12 +2947,12 @@ lesquels porte ledit certificat.
 
 0.232.112.1
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 (Formulaire no5, page 3)
 4.4
 
-Cocher cette case en cas de pluralité de cédants; si tel est le cas, en
+ Cocher cette case en cas de pluralité de cédants; si tel est le cas, en
 dresser la liste sur une feuille supplémentaire et indiquer, pour chacun
 d’eux, les éléments d’information demandés aux points 4.1 ou 4.2 et
 4.3.
@@ -2974,15 +2978,15 @@ Adresse (y compris le code postal et le pays):
 Numéro(s) de téléphone:
 (avec l’indicatif de zone)
 
-5.4
-
 Numéro(s) de télécopieur:
 (avec l’indicatif de zone)
 
-Cocher cette case en cas de pluralité de cessionnaires; si tel est le cas,
+ Cocher cette case en cas de pluralité de cessionnaires; si tel est le cas,
 en dresser la liste sur une feuille supplémentaire et indiquer, pour
 chacun d’eux, les éléments d’information demandés aux points 5.1 ou
 5.2 et 5.3.
+
+5.4
 
 6.
 
@@ -3043,12 +3047,12 @@ Feuilles supplémentaires et pièces jointes
 
 5.4
 
-50
-
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
-Droit des marques – Traité
+50
+
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -3080,17 +3084,21 @@ Numéros des enregistrements:
 Numéros des demandes:49
 
 2.3
+
+ Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
+et fournir les éléments d’information sur une feuille supplémentaire.
+
 3.
+
+Produits ou services concernés par la cession
+
 3.1
 
-49
-
-Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
-et fournir les éléments d’information sur une feuille supplémentaire.
-Produits ou services concernés par la cession
-Cocher cette case lorsque tous les produits ou services énumérés dans
+ Cocher cette case lorsque tous les produits ou services énumérés dans
 les demandes ou les enregistrements mentionnés dans la rubrique 2
 sont concernés par la cession.
+
+49
 
 Lorsqu’une demande n’a pas encore de numéro ou que son numéro n’est pas connu du
 cédant ou de son mandataire, il est possible de désigner cette demande:
@@ -3111,7 +3119,7 @@ Propriété industrielle
 (Formulaire no6, page 2)
 3.2
 
-Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
+ Cocher cette case lorsque la rubrique 2 ne mentionne qu’une seule
 demande ou un seul enregistrement et lorsque seulement quelques-uns
 des produits ou des services énumérés dans cette demande ou cet
 enregistrement sont concernés par la cession et indiquer les produits ou
@@ -3119,7 +3127,7 @@ services qui sont concernés par la cession:
 
 3.3
 
-Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
+ Cocher cette case lorsque la rubrique 2 mentionne plusieurs demandes
 ou enregistrements et si, pour au moins l’une de ces demandes ou l’un
 de ces enregistrements, la cession ne concerne pas la totalité des produits ou des services énumérés. Si tel est le cas, indiquer sur une feuille
 supplémentaire, séparément pour chaque demande ou enregistrement,
@@ -3160,7 +3168,7 @@ Numéro(s) de téléphone:
 Numéro(s) de télécopieur:
 (avec l’indicatif de zone)
 
-Cocher cette case en cas de pluralité de cédants; si tel est le cas, en
+ Cocher cette case en cas de pluralité de cédants; si tel est le cas, en
 dresser la liste sur une feuille supplémentaire et indiquer, pour chacune
 d’elles, les éléments d’information demandés aux points 4.1 ou 4.2 et
 4.3.
@@ -3174,7 +3182,7 @@ lesquels porte ledit document.
 
 0.232.112.1
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 (Formulaire no6, page 3)
 5.
@@ -3198,12 +3206,12 @@ Adresse (y compris le code postal et le pays):
 Numéro(s) de téléphone:
 (avec l’indicatif de zone)
 
-5.4
-
 Numéro(s) de télécopieur:
 (avec l’indicatif de zone)
 
-Cocher cette case en cas de pluralité de cessionnaires; si tel est le cas,
+5.4
+
+ Cocher cette case en cas de pluralité de cessionnaires; si tel est le cas,
 en dresser la liste sur une feuille supplémentaire et indiquer, pour
 chacun d’eux, les éléments d’information demandés aux points 5.1 ou
 5.2 et 5.3.
@@ -3214,7 +3222,7 @@ Indications supplémentaires (voir l’annexe du présent formulaire
 [ci-joint])
 (la fourniture de l’une ou l’autre de ces indications est facultative aux fins
 de l’inscription du changement de titulaire)
-Cocher cette case si l’annexe est utilisée.
+ Cocher cette case si l’annexe est utilisée.
 
 7.
 
@@ -3272,9 +3280,9 @@ Signature(s) ou sceau(x):
 8.
 
 Feuilles supplémentaires, pièces jointes et annexe
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
-Cocher cette case si une annexe est jointe et indiquer le nombre des
+ Cocher cette case si une annexe est jointe et indiquer le nombre des
 pages de l’annexe et le nombre des éventuelles feuilles
 supplémentaires accompagnant l’annexe:
 
@@ -3282,7 +3290,7 @@ supplémentaires accompagnant l’annexe:
 
 0.232.112.1
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 Annexe du formulaire no 6
 
@@ -3291,14 +3299,14 @@ Indications supplémentaires relatives à un document de cession
 A. Cession de l’entreprise ou du fonds de commerce
 a)
 
-Cocher cette case lorsque la cession est effectuée avec l’entreprise ou le
+ Cocher cette case lorsque la cession est effectuée avec l’entreprise ou le
 fonds de commerce correspondant pour tous les produits ou services
 indiqués dans la demande ou l’enregistrement mentionné dans la rubrique 2
 du document de cession.
 
 b)
 
-Cocher cette case lorsque la rubrique 2 du document de cession ne
+ Cocher cette case lorsque la rubrique 2 du document de cession ne
 mentionne qu’une seule demande ou un seul enregistrement et lorsque la
 cession est effectuée avec l’entreprise ou le fonds de commerce correspondant pour quelques-uns seulement des produits ou des services énumérés
 dans cette demande ou cet enregistrement et indiquer les produits ou les
@@ -3307,7 +3315,7 @@ commerce correspondant.
 
 c)
 
-Cocher cette case lorsque la rubrique 2 du document de cession mentionne
+ Cocher cette case lorsque la rubrique 2 du document de cession mentionne
 plusieurs demandes ou enregistrements et si, pour au moins l’une de ces
 demandes ou l’un de ces enregistrements, la cession est effectuée avec
 l’entreprise ou le fonds de commerce correspondant pour une partie des
@@ -3322,14 +3330,14 @@ B. Cession de droits résultant de l’usage
 Les droits, résultant de l’usage de la marque, sont cédés en ce qui concerne
 a)
 
-tous les enregistrements et toutes les demandes.
+ tous les enregistrements et toutes les demandes.
 
 b)
 
-uniquement les enregistrements ou les demandes ci-après:
+ uniquement les enregistrements ou les demandes ci-après:
 
 C. Cession du droit d’engager une action en justice
-Le cessionnaire a le droit d’engager une action en justice pour toute atteinte
+ Le cessionnaire a le droit d’engager une action en justice pour toute atteinte
 portée dans le passé.
 
 55
@@ -3342,30 +3350,30 @@ Propriété industrielle
 D. Contrepartie
 a)
 
-La cession est effectuée contre une somme d’argent reçue.
+ La cession est effectuée contre une somme d’argent reçue.
 
 b)
 
-La cession est effectuée moyennant une somme d’argent reçue et toute
+ La cession est effectuée moyennant une somme d’argent reçue et toute
 autre contrepartie valable.
 
 c)
 
-Le cédant reconnaît avoir reçu la contrepartie susmentionnée.
+ Le cédant reconnaît avoir reçu la contrepartie susmentionnée.
 
 E. Date effective de la cession
 a)
 
-La cession est effective à la date de la signature du présent document de
+ La cession est effective à la date de la signature du présent document de
 cession.
 
 b)
 
-La cession est effective à compter de la date suivante:
+ La cession est effective à compter de la date suivante:
 
 56
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -3400,12 +3408,12 @@ Numéros des demandes:56
 
 2.3
 
+ Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
+et fournir les éléments d’information sur une feuille supplémentaire.
+
 54
 55
 56
-
-Si la place prévue au point 2.1 ou 2.2 est insuffisante, cocher cette case
-et fournir les éléments d’information sur une feuille supplémentaire.
 
 Le numéro de référence attribué par le titulaire ou le déposant ou le numéro de référence
 attribué par le mandataire à la présente requête peut être indiqué ici.
@@ -3451,7 +3459,7 @@ Numéro(s) de téléphone:
 
 3.4
 
-Cocher cette case en cas de pluralité de titulaires ou de déposants; si tel
+ Cocher cette case en cas de pluralité de titulaires ou de déposants; si tel
 est le cas, en dresser la liste sur une feuille supplémentaire et indiquer,
 pour chacun d’eux, les éléments d’information demandés aux points
 3.1 ou 3.2 et 3.3.
@@ -3502,7 +3510,7 @@ Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore ét
 pouvoir ou si le numéro d’ordre n’est pas encore connu du titulaire ou déposant ou du
 mandataire.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -3513,12 +3521,12 @@ Indication des erreurs et des rectifications
 
 6.1
 
-Eléments à corriger:
+ Eléments à corriger:
 Eléments après rectification:
 
 6.2
 
-Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
+ Cocher cette case si la place prévue ci-dessus est insuffisante; si tel est
 le cas, indiquer sur une feuille supplémentaire les éléments à rectifier et
 les éléments après rectification.
 
@@ -3537,11 +3545,11 @@ utilisé, par ou au nom du
 
 7.2.1
 
-titulaire ou déposant.
+ titulaire ou déposant.
 
 7.2.2
 
-mandataire.
+ mandataire.
 
 7.3
 
@@ -3567,7 +3575,7 @@ Mode de paiement:
 9.
 
 Feuilles supplémentaires et pièces jointes
-Cocher cette case si des feuilles supplémentaires ou des pièces sont
+ Cocher cette case si des feuilles supplémentaires ou des pièces sont
 jointes et indiquer le nombre total de ces feuilles et de ces pièces:
 
 59
@@ -3635,7 +3643,7 @@ l’enregistrement sur lequel porte la présente requête.
 Les noms à indiquer sous a) et b) sont ceux qui sont inscrits en ce qui concerne
 l’enregistrement sur lequel porte la présente requête.
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -3648,7 +3656,7 @@ Numéro(s) de téléphone:
 
 3.4
 
-Cocher cette case en cas de pluralité de titulaires; si tel est le cas, en
+ Cocher cette case en cas de pluralité de titulaires; si tel est le cas, en
 dresser la liste sur une feuille supplémentaire et indiquer, pour chacun
 d’eux, les éléments d’information demandés aux points 3.1 ou 3.2 et
 3.3.
@@ -3670,6 +3678,9 @@ Adresse (y compris le code postal et le pays):
 Numéro(s) de téléphone:
 (avec l’indicatif de zone)
 
+Numéro(s) de télécopieur:
+(avec l’indicatif de zone)
+
 4.3
 
 Numéro d’ordre du pouvoir:64
@@ -3682,29 +3693,22 @@ Domicile élu du titulaire
 
 Produits ou services65
 
-Numéro(s) de télécopieur:
-(avec l’indicatif de zone)
-
 6.1
 
-Le renouvellement est demandé pour tous les produits ou services
+ Le renouvellement est demandé pour tous les produits ou services
 couverts par l’enregistrement.
 
 6.2
 
-Le renouvellement est demandé uniquement pour les produits ou les
+ Le renouvellement est demandé uniquement pour les produits ou les
 services ci-après couverts par l’enregistrement:66
 
 6.3
 
-Le renouvellement est demandé pour tous les produits ou services
+ Le renouvellement est demandé pour tous les produits ou services
 couverts par l’enregistrement sauf:67
 
 64
-65
-66
-
-67
 
 Ne rien indiquer si un numéro d’ordre n’a pas été ou n’a pas encore été attribué au
 pouvoir ou si le numéro d’ordre n’est pas encore connu du titulaire ou du mandataire.
@@ -3719,6 +3723,11 @@ lorsqu’ils appartiennent à plusieurs classes de la classification de Nice, ê
 les classes de cette classification, avec, en premier, l’indication du numéro de la classe
 correspondante, et être présentés dans l’ordre des classes de ladite classification.
 
+65
+66
+
+67
+
 61
 
 0.232.112.1
@@ -3727,10 +3736,12 @@ Propriété industrielle
 
 (Formulaire no8, page 3)
 6.4
+
+ Cocher cette case si la place prévue ci-dessus est insuffisante et utiliser
+une feuille supplémentaire.
+
 7.
 
-Cocher cette case si la place prévue ci-dessus est insuffisante et utiliser
-une feuille supplémentaire.
 Personne, autre que le titulaire ou le mandataire du titulaire,
 qui dépose la présente requête en renouvellement
 Important:
@@ -3741,7 +3752,7 @@ Partie contractante dont l’office est l’office mentionné en première page 
 la présente requête en renouvellement ne permet pas qu’une requête en
 renouvellement soit déposée par une personne autre que le titulaire ou le
 mandataire du titulaire.
-Cocher cette case si la présente requête en renouvellement est déposée
+ Cocher cette case si la présente requête en renouvellement est déposée
 par une personne autre que le titulaire ou le mandataire du titulaire.
 
 7.1
@@ -3779,19 +3790,19 @@ utilisé, par ou au nom du
 
 8.2.1
 
-titulaire.
+ titulaire.
 
 8.2.2
 
-mandataire du titulaire.
+ mandataire du titulaire.
 
 8.2.3
 
-personne visée au point 7.
+ personne visée au point 7.
 
 62
 
-Droit des marques – Traité
+Droit des marques. Traité
 
 0.232.112.1
 
@@ -3820,7 +3831,7 @@ Mode de paiement:
 10.
 
 Feuilles supplémentaires
-Cocher cette case si des feuilles supplémentaires sont jointes et
+ Cocher cette case si des feuilles supplémentaires sont jointes et
 indiquer le nombre total de ces feuilles:
 
 63
@@ -3829,7 +3840,7 @@ indiquer le nombre total de ces feuilles:
 
 Propriété industrielle
 
-Champ d'application le 3 septembre 200968
+Champ d'application le 5 mars 201268
 Etats parties
 
 Ratification
@@ -3839,7 +3850,9 @@ Allemagne
 Australie
 Bahreïn
 Bosnie et Herzégovine
+Chili
 Chypre
+Colombie
 Corée (Sud)
 Costa Rica
 Croatie
@@ -3854,6 +3867,7 @@ Honduras
 Hongrie
 Indonésie
 Irlande
+Italie
 Japon*
 Kazakhstan
 Kirghizistan
@@ -3867,20 +3881,18 @@ Monténégro
 Nicaragua
 Oman
 Ouzbékistan
-République tchèque
-Roumanie
-Royaume-Uni*
-Ile de Man
-Russie
-Serbie
-Slovaquie
-Slovénie
+Pérou
+Pays-Bas
+Aruba
+Curaçao
 
 16 juillet
 21 octobre
 18 décembre
 22 septembre
+5 mai
 17 janvier
+13 janvier
 25 novembre
 17 juillet
 4 avril
@@ -3895,6 +3907,7 @@ Slovénie
 26 août
 5 juin
 13 juillet
+26 janvier
 1er janvier
 7 août
 15 mai
@@ -3908,14 +3921,7 @@ Slovénie
 22 juin
 16 juillet
 4 juin
-3 avril
-28 avril
-1er mai
-1er mai
-11 février
-15 juin
-9 avril
-26 février
+6 août
 
 68
 
@@ -3927,7 +3933,9 @@ Entrée en vigueur
 1997 A
 2006 A
 2006
+2011 A
 1997
+2012 A
 2002 A
 2008
 2006 A
@@ -3942,6 +3950,7 @@ Entrée en vigueur
 1998
 1997
 1999 A
+2011
 1997 A
 2002 A
 2002 A
@@ -3955,20 +3964,18 @@ Entrée en vigueur
 2009 A
 2007 A
 1998 A
-1996
-1998 A
-1996
-1996
-1998
-1998 A
-1997
-2002
+2009 A
+
+19 septembre 1996
+19 septembre 1996
 
 16 octobre
 21 janvier
 18 mars
 22 décembre
+5 août
 17 avril
+13 avril
 25 février
 17 octobre
 4 juillet
@@ -3983,6 +3990,7 @@ Entrée en vigueur
 26 novembre
 5 septembre
 13 octobre
+26 avril
 1er avril
 7 novembre
 15 août
@@ -3996,20 +4004,15 @@ Entrée en vigueur
 22 septembre
 16 octobre
 4 septembre
-1er août
-28 juillet
-1er août
-1er août
-11 mai
-15 septembre
-9 juillet
-26 mai
+6 novembre
 
 2004
 1998
 2007
 2006
+2011
 1997
+2012
 2003
 2008
 2006
@@ -4024,6 +4027,7 @@ Entrée en vigueur
 1998
 1997
 1999
+2011
 1997
 2002
 2002
@@ -4037,7 +4041,98 @@ Entrée en vigueur
 2009
 2007
 1998
+2009
+
+19 décembre
+19 décembre
+
 1996
+1996
+
+RO 1997 2349, 2004 1131, 2006 4431, 2007 4671, 2009 5125 et 2012 1493.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+0.232.112.1
+
+Droit des marques. Traité
+
+Etats parties
+
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+République dominicaine
+Roumanie
+Royaume-Uni*
+Ile de Man
+Russie
+Serbie
+Slovaquie
+Slovénie
+Sri Lanka*
+Suisse
+Trinité-et-Tobago
+Turquie
+Ukraine
+*
+
+Ratification
+Adhésion (A)
+
+19 septembre
+19 septembre
+13 septembre
+28 avril
+1er mai
+1er mai
+11 février
+15 juin
+9 avril
+26 février
+6 mars
+1er février
+16 janvier
+1er octobre
+30 janvier
+
+Entrée en vigueur
+
+1996
+1996
+2011
+1998 A
+1996
+1996
+1998
+1998 A
+1997
+2002
+1996 A
+1997
+1998
+2004
+1996
+
+19 décembre
+19 décembre
+13 décembre
+28 juillet
+1er août
+1er août
+11 mai
+15 septembre
+9 juillet
+26 mai
+1er août
+1er mai
+16 avril
+1er janvier
+1er août
+
+1996
+1996
+2011
 1998
 1996
 1996
@@ -4045,47 +4140,6 @@ Entrée en vigueur
 1998
 1997
 2002
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-0.232.112.1
-
-Droit des marques – Traité
-
-Etats parties
-
-Ratification
-Adhésion (A)
-
-Sri Lanka*
-Suisse
-Trinité-et-Tobago
-Turquie
-Ukraine
-
-6 mars
-1er février
-16 janvier
-1er octobre
-30 janvier
-
-*
-
-Entrée en vigueur
-
-1996 A
-1997
-1998
-2004
-1996
-
-1er août
-1er mai
-16 avril
-1er janvier
-1er août
-
 1996
 1997
 1998
@@ -4095,8 +4149,8 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation mondiale de
-la propriété intellectuelle : www.ompi.org/treaties/index-fr.html ou obtenus à la Direction
-du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+la propriété intellectuelle : www.wipo.int/treaties/fr ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 65
 

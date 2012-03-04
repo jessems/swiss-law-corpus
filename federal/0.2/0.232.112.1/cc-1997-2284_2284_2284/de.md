@@ -4,21 +4,22 @@ sr: "0.232.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284"
 title: "Markenrechtsvertrag vom 27. Oktober 1994 (mit Ausführungsordnung)"
 lang: "de"
-version: "2009-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20090903/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20090903-de-pdf-a.pdf"
+version: "2012-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20120305/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20120305-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Markenrechtsvertrag
-
 0.232.112.1
 
+Übersetzung1
+
+Markenrechtsvertrag
 Abgeschlossen in Genf am 27. Oktober 1994
 Von der Bundesversammlung genehmigt am 1. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Februar 1997
 In Kraft getreten für die Schweiz am 1. Mai 1997
 
-(Stand am 3. September 2009)
+(Stand am 5. März 2012)
 
 Verzeichnis der Artikel
 Artikel
@@ -91,10 +92,6 @@ i)
 bedeutet «Amt» die von einer Vertragspartei mit der Eintragung von Marken
 beauftragte Behörde;
 
-ii)
-
-bedeutet «Eintragung» die Eintragung einer Marke durch ein Amt;
-
 AS 1997 2284; BBl 1996 II 1425
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
@@ -105,8 +102,11 @@ Art. 1 Abs. 1 Bst. b des BB vom 1. Okt. 1996 (AS 1997 2283)
 1
 
 0.232.112.1
+ii)
 
 Gewerblicher Rechtsschutz
+
+bedeutet «Eintragung» die Eintragung einer Marke durch ein Amt;
 
 iii) bedeutet «Anmeldung» eine Anmeldung zur Eintragung;
 iv) ist eine Bezugnahme auf eine «Person» als Bezugnahme sowohl auf eine natürliche als auch auf eine juristische Person zu verstehen;
@@ -724,13 +724,13 @@ Betrifft die Änderung der Inhaberschaft nicht alle in der Eintragung des Inhabe
 gesonderte Eintragung für die Waren und/oder Dienstleistungen vor, für die
 sich die Inhaberschaft geändert hat.
 
-(2) [Sprache; Übersetzung]
 13
 
 0.232.112.1
 
 Gewerblicher Rechtsschutz
 
+(2) [Sprache; Übersetzung]
 a)
 
 Jede Vertragspartei kann verlangen, dass der Antrag, die Bestätigung des
@@ -780,13 +780,12 @@ a)
 
 Jede Vertragspartei erklärt ihr Einverständnis, dass der Antrag auf Berichtigung eines Fehlers, der in der Anmeldung oder in einem dem Amt übermittelten anderen Antrag gemacht wurde und der in dessen Markenregister
 und/oder einer Veröffentlichung des Amtes erscheint, in einer vom Inhaber
-oder seinem Vertreter unterschriebenen Mitteilung unter Angabe der Eintra-
 
 Markenrechtsvertrag
 
 0.232.112.1
 
-gungsnummer der betreffenden Eintragung, des zu berichtigenden Fehlers
+oder seinem Vertreter unterschriebenen Mitteilung unter Angabe der Eintragungsnummer der betreffenden Eintragung, des zu berichtigenden Fehlers
 und der einzutragenden Berichtigung gestellt werden kann. Hinsichtlich der
 Formerfordernisse für den Antrag weist eine Vertragspartei den Antrag nicht
 zurück,
@@ -831,15 +830,17 @@ Absätzen 1 und 2 genannten Erfordernisse erfüllt werden.
 tatsächlich ein Fehler ist.
 (5) [Fehler des Amtes] Das Amt einer Vertragspartei berichtigt eigene Fehler von
 Amts wegen oder auf Antrag gebührenfrei.
-(6) [Nicht zu berichtigende Fehler] Eine Vertragspartei ist nicht verpflichtet, die
-Absätze 1, 2 und 5 auf Fehler anzuwenden, die nach ihrem Recht nicht berichtigt
-werden können.
+
 15
 
 0.232.112.1
-Art. 13
 
 Gewerblicher Rechtsschutz
+
+(6) [Nicht zu berichtigende Fehler] Eine Vertragspartei ist nicht verpflichtet, die
+Absätze 1, 2 und 5 auf Fehler anzuwenden, die nach ihrem Recht nicht berichtigt
+werden können.
+Art. 13
 
 Laufzeit und Verlängerung der Eintragung
 
@@ -883,19 +884,20 @@ eine Gebühr an das Amt entrichtet wird. Wurde die Gebühr für die Laufzeit
 der ersten Eintragung oder einer Verlängerung entrichtet, so darf für die
 Aufrechterhaltung der Eintragung in Bezug auf den betreffenden Zeitraum
 eine weitere Zahlung nicht verlangt werden. Gebühren im Zusammenhang
-mit der Vorlage einer Benutzungserklärung und/oder einem Benutzungsnachweis werden für die Zwecke dieses Buchstabens nicht als zur Aufrechterhaltung der Eintragung erforderliche Zahlungen betrachtet und bleiben von
-diesem Buchstaben unberührt.
-
-c)
-
-Jede Vertragspartei kann verlangen, dass innerhalb einer nach ihrem Recht
-festgesetzten Frist, vorbehaltlich der in der Ausführungsordnung vorgeschriebenen Mindestfristen, der Antrag auf Verlängerung bei dem Amt
+mit der Vorlage einer Benutzungserklärung und/oder einem Benutzungsnachweis werden für die Zwecke dieses Buchstabens nicht als zur Aufrecht-
 
 Markenrechtsvertrag
 
 0.232.112.1
 
+erhaltung der Eintragung erforderliche Zahlungen betrachtet und bleiben von
+diesem Buchstaben unberührt.
+c)
+
+Jede Vertragspartei kann verlangen, dass innerhalb einer nach ihrem Recht
+festgesetzten Frist, vorbehaltlich der in der Ausführungsordnung vorgeschriebenen Mindestfristen, der Antrag auf Verlängerung bei dem Amt
 eingereicht und die unter Buchstabe b genannte Gebühr an das Amt entrichtet wird.
+
 (2) [Formerfordernisse] Hinsichtlich der Formerfordernisse für den Antrag auf Verlängerung weist eine Vertragspartei den Antrag nicht zurück,
 i)
 
@@ -936,19 +938,19 @@ die in dem Antrag auf Verlängerung enthalten sind.
 einer Verlängerung die Eintragung nicht dem Grunde nach prüfen.
 (7) [Laufzeit] Die Laufzeit der ersten Eintragung und die Laufzeit jeder Verlängerung beträgt zehn Jahre.
 
+17
+
+0.232.112.1
 Art. 14
+
+Gewerblicher Rechtsschutz
 
 Stellungnahme im Fall einer beabsichtigten Zurückweisung
 
 Eine Anmeldung oder ein Antrag nach den Artikeln 10 bis 13 darf von einem Amt
 nicht als Ganzes oder zum Teil zurückgewiesen werden, ohne dass, je nach Fall,
 dem Anmelder oder dem Antragsteller die Gelegenheit gegeben wird, zu der beabsichtigten Zurückweisung innerhalb einer angemessenen Frist Stellung zu nehmen.
-17
-
-0.232.112.1
 Art. 15
-
-Gewerblicher Rechtsschutz
 
 Verpflichtung zur Einhaltung der Pariser Verbandsübereinkunft
 
@@ -998,6 +1000,10 @@ und vorbehaltlich der Absätze 2 und 3 und des Artikels 20 Absätze 1 und 3 Vert
 
 18
 
+Markenrechtsvertrag
+
+0.232.112.1
+
 i)
 
 jeder Mitgliedstaat der Organisation, für den Marken bei dessen eigenem
@@ -1009,12 +1015,8 @@ jede zwischenstaatliche Organisation, die ein Amt unterhält, in dem Marken
 mit Wirkung für das Gebiet, auf das der Gründungsvertrag der zwischenstaatlichen Organisation Anwendung findet, eingetragen werden können, sei
 es in allen Mitgliedstaaten oder in denjenigen Mitgliedstaaten, die zu diesem
 Zweck in der entsprechenden Anmeldung genannt worden sind, sofern alle
-
-Markenrechtsvertrag
-
-0.232.112.1
-
 Mitgliedstaaten der zwischenstaatlichen Organisation Mitglieder der Organisation sind;
+
 iii) jeder Mitgliedstaat der Organisation, für den Marken nur über das Amt eines
 anderen bezeichneten Staates, der Mitglied der Organisation ist, eingetragen
 werden können;
@@ -1048,6 +1050,12 @@ v) bei einem Mitgliedstaat einer in Absatz 1 Ziffer v genannten Gruppe
 von Staaten der Tag, an dem die Urkunden sämtlicher Mitglieder der
 Gruppe hinterlegt sind.
 
+19
+
+0.232.112.1
+
+Gewerblicher Rechtsschutz
+
 b)
 
 Jeder Ratifikations- oder Beitrittsurkunde (unter diesem Buchstaben als
@@ -1055,15 +1063,10 @@ Jeder Ratifikations- oder Beitrittsurkunde (unter diesem Buchstaben als
 in der zur Bedingung gemacht wird, dass die Urkunde erst dann als hinterlegt gilt, wenn die Urkunde eines anderen Staates oder einer zwischenstaatlichen Organisation die Urkunden von zwei anderen Staaten oder die Urkunden eines anderen Staates und einer zwischenstaatlichen Organisation, die
 namentlich genannt und zum Beitritt zu diesem Vertrag berechtigt sind,
 ebenfalls hinterlegt sind. Die Urkunde, die eine derartige Erklärung enthält,
-19
-
-0.232.112.1
-
-Gewerblicher Rechtsschutz
-
 gilt als an dem Tag hinterlegt, an dem die in der Erklärung genannte Bedingung erfüllt ist. Ist der Hinterlegung einer in der Erklärung bezeichneten Urkunde jedoch selbst eine Erklärung der genannten Art beigefügt, so gilt diese
 Urkunde als an dem Tag hinterlegt, an dem die in der letzteren Erklärung
 genannte Bedingung erfüllt ist.
+
 c)
 
 Jede nach Buchstabe b abgegebene Erklärung kann jederzeit ganz oder teilweise zurückgenommen werden. Eine Rücknahme wird an dem Tag wirksam, an dem die Notifikation der Rücknahme beim Generaldirektor eingeht.
@@ -1094,7 +1097,14 @@ Beitrittsurkunde zu diesem Vertrag beigefügten Erklärung abzugeben.
 (3) [Rücknahme] Vorbehalte nach Absatz 1 können jederzeit zurückgenommen
 werden.
 (4) [Ausschluss anderer Vorbehalte] Andere als die in Absatz 1 gestatteten Vorbehalte zu diesem Vertrag sind nicht zulässig.
+
+20
+
+Markenrechtsvertrag
+
 Art. 22
+
+0.232.112.1
 
 Übergangsbestimmungen
 
@@ -1102,16 +1112,10 @@ Art. 22
 Teilung der Anmeldung]
 a)
 
-20
-
 Jeder Staat oder jede zwischenstaatliche Organisation kann erklären, dass
 ungeachtet des Artikels 3 Absatz 5 eine Anmeldung bei dem Amt nur für
 Waren oder Dienstleistungen eingereicht werden kann, die zu einer einzigen
 Klasse der Nizzaer Klassifikation gehören.
-
-Markenrechtsvertrag
-
-0.232.112.1
 
 b)
 
@@ -1142,20 +1146,19 @@ Namens und/oder der Anschrift, der Antrag auf Eintragung einer Änderung der
 Inhaberschaft und der Antrag auf Berichtigung eines Fehlers sich nur auf eine Anmeldung oder nur auf eine Eintragung beziehen dürfen.
 (5) [Vorlage einer Erklärung und/oder eines Nachweises über die Benutzung anlässlich der Verlängerung] Jeder Staat oder jede zwischenstaatliche Organisation kann
 erklären, dass sie ungeachtet des Artikels 13 Absatz 4 Ziffer iii anlässlich der Verlängerung die Vorlage einer Erklärung und/oder eines Nachweises über die Benutzung der Marke verlangen.
-(6) [Materielle Prüfung anlässlich der Verlängerung] Jeder Staat oder jede zwischenstaatliche Organisation kann erklären, dass ungeachtet des Artikels 13 Absatz
-6 das Amt anlässlich der ersten Verlängerung einer Eintragung, die sich auf Dienstleistungen erstreckt, diese Eintragung dem Grunde nach prüfen kann, sofern sich die
-Prüfung auf die Beseitigung von Mehrfacheintragungen beschränkt, denen Anmeldungen zugrunde liegen, die innerhalb von sechs Monaten nach Inkrafttreten des
-Gesetzes des Staates oder der zwischenstaatlichen Organisation eingereicht wurden,
-mit dem vor dem Inkrafttreten dieses Vertrags die Möglichkeit der Eintragung von
-Dienstleistungsmarken eingeführt wurde.
-(7) [Gemeinsame Bestimmungen]
-
+(6) [Materielle Prüfung anlässlich der Verlängerung] Jeder Staat oder jede zwischenstaatliche Organisation kann erklären, dass ungeachtet des Artikels 13 Absatz 6 das Amt anlässlich der ersten Verlängerung einer Eintragung, die sich auf
 21
 
 0.232.112.1
 
 Gewerblicher Rechtsschutz
 
+Dienstleistungen erstreckt, diese Eintragung dem Grunde nach prüfen kann, sofern
+sich die Prüfung auf die Beseitigung von Mehrfacheintragungen beschränkt, denen
+Anmeldungen zugrunde liegen, die innerhalb von sechs Monaten nach Inkrafttreten
+des Gesetzes des Staates oder der zwischenstaatlichen Organisation eingereicht
+wurden, mit dem vor dem Inkrafttreten dieses Vertrags die Möglichkeit der Eintragung von Dienstleistungsmarken eingeführt wurde.
+(7) [Gemeinsame Bestimmungen]
 a)
 
 Ein Staat oder eine zwischenstaatliche Organisation kann nur dann eine Erklärung nach den Absätzen 1 bis 6 abgeben, wenn zu dem Zeitpunkt der
@@ -1198,16 +1201,16 @@ Art. 23
 Kündigung des Vertrags
 
 (1) [Notifikation] Jede Vertragspartei kann diesen Vertrag durch eine an den Generaldirektor gerichtete Notifikation kündigen.
-(2) [Tag des Wirksamwerdens] Die Kündigung wird ein Jahr nach dem Tag wirksam, zu dem der Generaldirektor die Notifikation erhalten hat. Sie lässt die Anwendung dieses Vertrags auf die im Zeitpunkt des Ablaufs dieser Einjahresfrist anhängigen Anmeldungen oder eingetragenen Marken in Bezug auf die kündigende Vertragspartei unberührt; allerdings kann die kündigende Vertragspartei nach Ablauf
-dieser Einjahresfrist die Anwendung des Vertrags auf eine Eintragung zu dem Zeitpunkt beenden, zu dem die Verlängerung dieser Eintragung fällig ist.
 
 22
 
 Markenrechtsvertrag
 
-Art. 24
-
 0.232.112.1
+
+(2) [Tag des Wirksamwerdens] Die Kündigung wird ein Jahr nach dem Tag wirksam, zu dem der Generaldirektor die Notifikation erhalten hat. Sie lässt die Anwendung dieses Vertrags auf die im Zeitpunkt des Ablaufs dieser Einjahresfrist anhängigen Anmeldungen oder eingetragenen Marken in Bezug auf die kündigende Vertragspartei unberührt; allerdings kann die kündigende Vertragspartei nach Ablauf
+dieser Einjahresfrist die Anwendung des Vertrags auf eine Eintragung zu dem Zeitpunkt beenden, zu dem die Verlängerung dieser Eintragung fällig ist.
+Art. 24
 
 Vertragssprachen; Unterzeichnung
 
@@ -1233,16 +1236,16 @@ Verwahrer
 Der Generaldirektor ist Verwahrer dieses Vertrags.
 (Es folgen die Unterschriften)
 
-Ausführungsordnung zum Markenrechtsvertrag
-Verzeichnis der Regeln
-Regel 1: Abkürzungen
-Regel 2: Angabe von Namen und Anschriften
 23
 
 0.232.112.1
 
 Gewerblicher Rechtsschutz
 
+Ausführungsordnung zum Markenrechtsvertrag
+Verzeichnis der Regeln
+Regel 1: Abkürzungen
+Regel 2: Angabe von Namen und Anschriften
 Regel 3: Einzelheiten bezüglich der Anmeldung
 Regel 4: Einzelheiten bezüglich der Vertretung
 Regel 5: Einzelheiten bezüglich des Anmeldedatums
@@ -1288,29 +1291,27 @@ bezeichneten Artikel des Vertrags.
 
 (2) [Im Vertrag definierte Abkürzungen] Die in Artikel 1 für die Zwecke des Vertrags definierten Abkürzungen haben für die Zwecke der Ausführungsordnung dieselbe Bedeutung.
 
+24
+
+Markenrechtsvertrag
+
 Regel 2
+
+0.232.112.1
 
 Angabe von Namen und Anschriften
 
 (1) [Namen]
 a)
 
-24
-
 Ist der Name einer Person anzugeben, so kann jede Vertragspartei verlangen,
 i) dass bei einer natürlichen Person als Name der Familienname oder der
 Hauptname und der Vor- oder Beiname beziehungsweise die Vor- oder
-
-Markenrechtsvertrag
-
-ii)
-b)
-
-0.232.112.1
-
 Beinamen der Person, oder, nach Wahl dieser Person, der Name oder
 die Namen, die von der betreffenden Person üblicherweise benutzt werden, anzugeben sind;
-dass bei einer juristischen Person als Name die volle amtliche Bezeichnung der juristischen Person anzugeben ist.
+ii) dass bei einer juristischen Person als Name die volle amtliche Bezeichnung der juristischen Person anzugeben ist.
+
+b)
 
 Ist der Name eines Vertreters anzugeben, bei dem es sich um eine Kanzlei
 oder Kanzleigemeinschaft handelt, so erkennt jede Vertragspartei als Namensangabe die Bezeichnung an, welche die Kanzlei oder Kanzleigemeinschaft üblicherweise benutzt.
@@ -1355,18 +1356,20 @@ a)
 Enthält die Anmeldung keine Erklärung dahin gehend, dass auf Wunsch des
 Anmelders Farbe als unterscheidendes Merkmal der Marke beansprucht
 wird, so darf eine Vertragspartei nicht mehr als folgendes verlangen:
-i) fünf Wiedergaben der Marke in Schwarzweiss, wenn nach dem Recht
-der Vertragspartei die Anmeldung keine Erklärung dahin gehend enthalten darf oder eine Erklärung dahin gehend nicht enthält, dass auf
-Wunsch des Anmelders die Marke in den von dem Amt der Vertragspartei benutzten üblichen Schriftzeichen einzutragen und zu veröffentlichen ist;
 25
 
 0.232.112.1
+i)
+
 ii)
 
 b)
 
 Gewerblicher Rechtsschutz
 
+fünf Wiedergaben der Marke in Schwarzweiss, wenn nach dem Recht
+der Vertragspartei die Anmeldung keine Erklärung dahin gehend enthalten darf oder eine Erklärung dahin gehend nicht enthält, dass auf
+Wunsch des Anmelders die Marke in den von dem Amt der Vertragspartei benutzten üblichen Schriftzeichen einzutragen und zu veröffentlichen ist;
 eine Wiedergabe der Marke in Schwarzweiss, wenn die Anmeldung eine Erklärung dahin gehend enthält, dass auf Wunsch des Anmelders die
 Marke in den von dem Amt der Vertragspartei benutzten üblichen
 Schriftzeichen einzutragen und zu veröffentlichen ist.
@@ -1416,18 +1419,17 @@ benutzte Schrift und in die von dem Amt benutzten Ziffern verlangt werden.
 (5) [Übersetzung der Marke] Besteht die Marke ganz oder teilweise aus einem Wort
 oder aus Wörtern in einer anderen als der von dem Amt zugelassenen Sprache oder
 einer der von dem Amt zugelassenen Sprachen, so kann für die Zwecke des Artikels 3 Absatz 1 Buchstabe a Ziffer xiv eine Übersetzung dieses Wortes oder dieser
-Wörter in die zugelassene Sprache oder eine der zugelassenen Sprachen verlangt
-werden.
-(6) [Frist für die Vorlage des Nachweises über die tatsächliche Benutzung der
-Marke] Die in Artikel 3 Absatz 6 genannte Frist darf nicht weniger als sechs Monate
-betragen, gerechnet ab dem Datum der Zulassung der Anmeldung durch das Amt der
-
 26
 
 Markenrechtsvertrag
 
 0.232.112.1
 
+Wörter in die zugelassene Sprache oder eine der zugelassenen Sprachen verlangt
+werden.
+(6) [Frist für die Vorlage des Nachweises über die tatsächliche Benutzung der
+Marke] Die in Artikel 3 Absatz 6 genannte Frist darf nicht weniger als sechs Monate
+betragen, gerechnet ab dem Datum der Zulassung der Anmeldung durch das Amt der
 Vertragspartei, bei dem die Anmeldung eingereicht wurde. Der Anmelder oder der
 Inhaber hat nach Massgabe der im Recht dieser Vertragspartei vorgesehenen Voraussetzungen Anspruch auf Verlängerung dieser Frist um einen Zeitraum von jeweils mindestens sechs Monaten bis zu einer Gesamtverlängerung von mindestens
 zweieinhalb Jahren.
@@ -1459,6 +1461,13 @@ nicht eingereicht betrachtet.
 (3) [Eingangsdatum] Jeder Vertragspartei steht es frei zu bestimmen, unter welchen
 Umständen der Eingang eines Schriftstücks oder die Zahlung einer Gebühr als Eingang bei dem Amt oder Zahlung an das Amt gilt, wenn das Schriftstück oder die
 Zahlung tatsächlich eingegangen ist
+
+27
+
+0.232.112.1
+
+Gewerblicher Rechtsschutz
+
 i)
 
 bei einer Zweigstelle oder Dienststelle des Amtes,
@@ -1467,12 +1476,6 @@ ii)
 
 bei einem nationalen Amt für das Amt der Vertragspartei, soweit es sich bei
 der Vertragspartei um eine in Artikel 19 Absatz 1 Ziffer ii bezeichnete zwischenstaatliche Organisation handelt,
-
-27
-
-0.232.112.1
-
-Gewerblicher Rechtsschutz
 
 iii) bei einem amtlichen Postdienst,
 iv) bei einem von der Vertragspartei angegebenen anderen Zustellungsdienst als
@@ -1507,6 +1510,9 @@ Bezeichnung einer Anmeldung bei fehlender Anmeldenummer
 
 (1) [Art der Bezeichnung] Wird verlangt, eine Anmeldung anhand ihrer Anmeldenummer zu bezeichnen, ist eine solche Nummer aber noch nicht erteilt oder dem
 Anmelder oder seinem Vertreter nicht bekannt, so gilt die Anmeldung als bezeichnet, wenn folgendes vorgelegt wird:
+
+28
+
 i)
 
 die von dem Amt gegebenenfalls vergebene vorläufige Anmeldenummer,
@@ -1516,17 +1522,14 @@ ii)
 
 eine Kopie der Anmeldung oder
 
+Markenrechtsvertrag
+
+0.232.112.1
+
 iii) eine Wiedergabe der Marke mit einer Angabe des Datums des Tages, an dem
 nach bestem Wissen des Anmelders oder des Vertreters die Anmeldung bei
 dem Amt eingegangen ist, und ein der Anmeldung vom Anmelder oder dem
 Vertreter vergebenes Aktenzeichen.
-
-28
-
-0.232.112.1
-
-Markenrechtsvertrag
-
 (2) [Ausschluss anderer Erfordernisse] Eine Vertragspartei darf nicht verlangen,
 dass andere als die in Absatz 1 bezeichneten Erfordernisse erfüllt werden, um eine
 Anmeldung zu bezeichnen, wenn deren Anmeldenummer noch nicht erteilt oder
@@ -1541,6 +1544,13 @@ auf Verlängerung nach dem Tag, an dem die Verlängerung vorzunehmen war,
 gestellt und/oder wurden die Verlängerungsgebühren nach diesem Tag entrichtet, so
 kann jede Vertragspartei die Verlängerung von der Zahlung einer Zuschlagsgebühr
 abhängig machen.
+
+29
+
+0.232.112.1
+
+Gewerblicher Rechtsschutz
+
 Muster des Internationalen Formblatts Nr. 1
 
 Anmeldung zur Eintragung einer Marke
@@ -1568,25 +1578,8 @@ Anmelder
 
 Handelt es sich bei dem Anmelder um eine natürliche Person,
 a) deren Familien- oder Hauptname:7
-
-5
-6
-7
-
-Hier kann das der vorliegenden Anmeldung vom Anmelder zugewiesene Aktenzeichen
-und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
-Hier kann das der vorliegenden Anmeldung vom Anmelder zugewiesene Aktenzeichen
-und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
-Die unter den Buchstaben a und b anzugebenden Namen sind entweder die vollen Namen
-oder die vom Anmelder üblicherweise benutzten Namen.
-
-29
-
-0.232.112.1
-
-Gewerblicher Rechtsschutz
-
 b) deren Vor- oder Beiname(n):8
+
 2.2
 
 Handelt es sich bei dem Anmelder um eine juristische Person, deren volle
@@ -1598,13 +1591,28 @@ Anschrift (einschliesslich Postleitzahl und Land):
 Telefonnummer(n):
 (mit Vorwahl)
 
+Telefaxnummer(n):
+(mit Vorwahl)
+
+(Formblatt Nr. 1, Seite 2)
+2.4
+
+Staatsangehörigkeit (Staat):
+Wohnsitz (Staat):
+
+5
+6
+7
 8
 
 30
 
-Telefaxnummer(n):
-(mit Vorwahl)
-
+Hier kann das der vorliegenden Anmeldung vom Anmelder zugewiesene Aktenzeichen
+und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
+Hier kann das der vorliegenden Anmeldung vom Anmelder zugewiesene Aktenzeichen
+und/oder das vom Vertreter zugewiesene Aktenzeichen angegeben werden.
+Die unter den Buchstaben a und b anzugebenden Namen sind entweder die vollen Namen
+oder die vom Anmelder üblicherweise benutzten Namen.
 Die unter den Buchstaben a und b anzugebenden Namen sind entweder die vollen Namen
 oder die vom Anmelder üblicherweise benutzten Namen.
 
@@ -1612,13 +1620,7 @@ oder die vom Anmelder üblicherweise benutzten Namen.
 
 Markenrechtsvertrag
 
-(Formblatt Nr. 1, Seite 2)
-2.4
-
-Staatsangehörigkeit (Staat):
-Wohnsitz (Staat):
 Niederlassung (Staat):9
-
 2.5
 
 Handelt es sich bei dem Anmelder um eine juristische Person, so sind
@@ -1629,7 +1631,7 @@ Staates, nach deren Recht die juristische Person gegründet wurde:
 
 2.6
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Anmelder handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 2.1
 oder 2.2, 2.3, 2.4 und 2.5 genannten Angaben zu machen.10
@@ -1640,11 +1642,11 @@ Vertreter
 
 3.1
 
-Der Anmelder wird nicht vertreten.
+ Der Anmelder wird nicht vertreten.
 
 3.2
 
-Der Anmelder wird vertreten.
+ Der Anmelder wird vertreten.
 
 3.2.1
 
@@ -1665,20 +1667,22 @@ Telefonnummer(n):
 Telefaxnummer(n):
 (mit Vorwahl)
 
-Die Vollmacht liegt dem Amt bereits vor.
+ Die Vollmacht liegt dem Amt bereits vor.
 Laufende Nummer: _________ 11
 
 3.2.3
 
-Die Vollmacht ist beigefügt.
+ Die Vollmacht ist beigefügt.
 
 3.2.4
 
-Die Vollmacht wird zu einem späteren Zeitpunkt vorgelegt.
+ Die Vollmacht wird zu einem späteren Zeitpunkt vorgelegt.
 
 3.2.5
 
-Eine Vollmacht ist nicht erforderlich.
+ Eine Vollmacht ist nicht erforderlich.
+
+(Formblatt Nr. 1, Seite 3)
 
 9
 10
@@ -1698,9 +1702,6 @@ Vertreter noch nicht bekannt ist.
 
 0.232.112.1
 
-Gewerblicher Rechtsschutz
-
-(Formblatt Nr. 1, Seite 3)
 4.
 
 Zustellungsanschrift12
@@ -1708,8 +1709,10 @@ Zustellungsanschrift12
 5.
 
 Beanspruchung einer Priorität
-Der Anmelder beansprucht hiermit folgende Priorität:
 
+Gewerblicher Rechtsschutz
+
+ Der Anmelder beansprucht hiermit folgende Priorität:
 5.1
 
 Land (Amt) der Erstanmeldung:13
@@ -1728,11 +1731,11 @@ Die beglaubigte Kopie der Anmeldung, deren Priorität beansprucht wird14
 
 5.4.1
 
-liegt bei.
+ liegt bei.
 
 5.4.2
 
-wird innerhalb von drei Monaten ab dem Anmeldedatum der vorliegenden Anmeldung vorgelegt.
+ wird innerhalb von drei Monaten ab dem Anmeldedatum der vorliegenden Anmeldung vorgelegt.
 
 5.5
 
@@ -1740,19 +1743,21 @@ Die Übersetzung der beglaubigten Kopie
 
 5.5.1
 
-liegt bei.
+ liegt bei.
 
 5.5.2
 
-wird innerhalb von drei Monaten ab dem Anmeldedatum der vorliegenden Anmeldung vorgelegt.
+ wird innerhalb von drei Monaten ab dem Anmeldedatum der vorliegenden Anmeldung vorgelegt.
 
 5.5.6
 
-Dieses Kästchen ist anzukreuzen, falls die Priorität von mehr als einer
+ Dieses Kästchen ist anzukreuzen, falls die Priorität von mehr als einer
 Anmeldung beansprucht wird; in diesem Fall sind die Anmeldungen
 auf einem Zusatzblatt anzugeben, und für jede von ihnen sind die unter
 den Nummern 5.1, 5.2, 5.3, 5.4 und 5.5 genannten Angaben und die
 jeweiligen Waren und/oder Dienstleistungen anzugeben.
+
+(Formblatt Nr. 1, Seite 4)
 
 12
 
@@ -1779,19 +1784,18 @@ Original bestätigt.
 
 Markenrechtsvertrag
 
-0.232.112.1
-
-(Formblatt Nr. 1, Seite 4)
 6.
 
+0.232.112.1
+
 Eintragung(en) im Ursprungsland (bei der Ursprungsbehörde)15
-Die Bestätigung(en) über die Eintragung im Ursprungsland (bei der
+ Die Bestätigung(en) über die Eintragung im Ursprungsland (bei der
 Ursprungsbehörde) ist (sind) beigefügt.
 
 7.
 
 Schutz aufgrund einer Zurschaustellung auf einer Ausstellung
-Dieses Kästchen ist anzukreuzen, wenn sich der Anmelder den Schutz
+ Dieses Kästchen ist anzukreuzen, wenn sich der Anmelder den Schutz
 aus der Zurschaustellung von Waren und/oder Dienstleistungen auf
 einer Ausstellung zunutze machen möchte. In diesem Fall sind die
 Einzelheiten auf einem Zusatzblatt anzugeben.
@@ -1799,7 +1803,7 @@ Einzelheiten auf einem Zusatzblatt anzugeben.
 8.
 
 Wiedergabe der Marke
-(8 cm × 8 cm)
+(8 cm  8 cm)
 
 8.1
 
@@ -1807,7 +1811,7 @@ Wiedergabe der Marke
 
 16
 
-Der Anmelder wünscht, dass das Amt die Marke in den von dem Amt
+ Der Anmelder wünscht, dass das Amt die Marke in den von dem Amt
 benutzten üblichen Schriftzeichen einträgt und veröffentlicht.16
 
 Diese Nummer ist auszufüllen, wenn der Anmelder bei Einreichung der Anmeldung
@@ -1827,7 +1831,7 @@ Gewerblicher Rechtsschutz
 (Formblatt Nr. 1, Seite 5)
 8.2
 
-Farbe wird als unterscheidendes Merkmal der Marke beansprucht.
+ Farbe wird als unterscheidendes Merkmal der Marke beansprucht.
 
 8.2.1
 
@@ -1839,7 +1843,9 @@ In dieser (diesen) Farbe(n) ausgeführte Hauptbestandteile der Marke:
 
 8.3
 
-Es handelt sich um eine dreidimensionale Marke.
+ Es handelt sich um eine dreidimensionale Marke.
+
+
 _____ 17 verschiedene Ansichten der Marke sind beigefügt.
 
 8.4
@@ -1864,7 +1870,7 @@ Die Marke oder ein Teil der Marke ist wie folgt übersetzt:
 
 Waren und/oder Dienstleistungen
 Namen der Waren und/oder Dienstleistungen:20
-Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
+ Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
 in diesem Fall sind die Namen der Waren und/oder Dienstleistungen
 auf einem Zusatzblatt anzugeben.
 
@@ -1902,16 +1908,16 @@ Benutzung; Nachweis über die tatsächliche Benutzung
 
 12.1
 
-Dieses Kästchen ist anzukreuzen, wenn eine Erklärung beigefügt ist.
+ Dieses Kästchen ist anzukreuzen, wenn eine Erklärung beigefügt ist.
 
 12.2
 
-Dieses Kästchen ist anzukreuzen, wenn Nachweise über die tatsächliche Benutzung beigefügt sind.
+ Dieses Kästchen ist anzukreuzen, wenn Nachweise über die tatsächliche Benutzung beigefügt sind.
 
 13.
 
 Erfordernisse bezüglich Sprachen
-Dieses Kästchen ist anzukreuzen, wenn ein Beiblatt über die Erfüllung
+ Dieses Kästchen ist anzukreuzen, wenn ein Beiblatt über die Erfüllung
 der bei dem Amt geltenden Spracherfordernisse beigefügt ist.21
 
 14.
@@ -1930,11 +1936,11 @@ oder die Benutzung des Siegels durch oder für
 
 14.2.1
 
-den Anmelder.
+ den Anmelder.
 
 14.2.2
 
-den Vertreter.
+ den Vertreter.
 
 14.3
 
@@ -1960,7 +1966,7 @@ Zahlungsweise:
 16.
 
 Zusatzblätter und Beiblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 21
 
@@ -2025,23 +2031,23 @@ Anschrift (einschliesslich Postleitzahl und Land):
 Telefonnummer(n):
 (mit Vorwahl)
 
-4.
-
 Telefaxnummer(n):
 (mit Vorwahl)
+
+4.
 
 Betroffene Anmeldung(en) und/oder Eintragung(en)
 Diese Vollmacht betrifft:
 
 4.1
 
-alle vorhandenen und künftigen Anmeldungen und/oder Eintragungen
+ alle vorhandenen und künftigen Anmeldungen und/oder Eintragungen
 der Person, die den Vertreter bestellt, vorbehaltlich der auf einem
 Zusatzblatt angegebenen Ausnahmen.
 
 4.2
 
-folgende Anmeldung(en) und/oder Eintragung(en):
+ folgende Anmeldung(en) und/oder Eintragung(en):
 
 4.2.1
 
@@ -2058,20 +2064,23 @@ die Eintragung(en) mit der (den) folgenden Eintragungsnummer(n):
 
 4.2.4
 
-5.
-5.1
-
-24
-25
-
-Reicht der Platz unter der Nummer 4.2.1, 4.2.2 oder 4.2.3 nicht aus,
+ Reicht der Platz unter der Nummer 4.2.1, 4.2.2 oder 4.2.3 nicht aus,
 so ist dieses Kästchen anzukreuzen; die Angaben sind auf einem
 Zusatzblatt zu machen.
+
+5.
+
 Umfang der Vollmacht
-Dieses Kästchen ist anzukreuzen, wenn der Vertreter berechtigt ist, bei
+
+5.1
+
+ Dieses Kästchen ist anzukreuzen, wenn der Vertreter berechtigt ist, bei
 allen Handlungen als Vertreter aufzutreten, einschliesslich der
 folgenden Handlungen, wenn es sich bei der Person, die den Vertreter
 bestellt, um einen Anmelder oder einen Inhaber handelt:
+
+24
+25
 
 Diese Nummer ist auszufüllen, wenn die Vollmacht zusammen mit der (den)
 Anmeldung(en) bei dem Amt eingereicht wird.
@@ -2095,15 +2104,15 @@ Gewerblicher Rechtsschutz
 (Formblatt Nr. 2, Seite 3)
 5.1.1
 
-Rücknahme der Anmeldung(en)
+ Rücknahme der Anmeldung(en)
 
 5.1.2
 
-Verzicht auf die Eintragung(en)
+ Verzicht auf die Eintragung(en)
 
 5.2
 
-Dieses Kästchen ist anzukreuzen, wenn der Vertreter nicht berechtigt
+ Dieses Kästchen ist anzukreuzen, wenn der Vertreter nicht berechtigt
 ist, bei allen Handlungen als Vertreter aufzutreten; hier oder auf
 einem Zusatzblatt sind die Handlungen anzugeben, auf die sich die
 Vollmacht des Vertreters nicht erstreckt:
@@ -2128,7 +2137,7 @@ Unterschrift oder Siegel:
 7.
 
 Zusatzblätter und Beiblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 38
 
@@ -2185,7 +2194,7 @@ Gewerblicher Rechtsschutz
 2.3
 
 Anmeldenummer(n):28
-Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
+ Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
 Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
 machen.
 
@@ -2224,7 +2233,7 @@ Telefonnummer(n):
 Telefaxnummer(n):
 (mit Vorwahl)
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Inhaber und/oder Anmelder handelt; in diesem Fall sind sie auf einem
 Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den
 Nummern 3.1 oder 3.2 und 3.3 genannten Angaben zu machen.
@@ -2265,6 +2274,9 @@ Anschrift (einschliesslich Postleitzahl und Land):
 Telefonnummer(n):
 (mit Vorwahl)
 
+Telefaxnummer(n):
+(mit Vorwahl)
+
 4.3
 
 Laufende Nummer der Vollmacht:31
@@ -2284,10 +2296,7 @@ Geänderte Angaben:32
 
 6.2
 
-Telefaxnummer(n):
-(mit Vorwahl)
-
-Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
+ Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
 in diesem Fall sind die zu ändernden Angaben und die geänderten
 Angaben auf einem Zusatzblatt zu machen.
 
@@ -2307,11 +2316,11 @@ oder die Benutzung des Siegels durch oder für
 
 7.2.1
 
-den Inhaber und/oder den Anmelder.
+ den Inhaber und/oder den Anmelder.
 
 7.2.2
 
-den Vertreter.
+ den Vertreter.
 
 7.3
 
@@ -2354,7 +2363,7 @@ Zahlungsweise:
 9.
 
 Zusatzblätter und Beiblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 42
 
@@ -2407,26 +2416,29 @@ Gewerblicher Rechtsschutz
 
 (Formblatt Nr. 4, Seite 2)
 2.2
+
+Anmeldenummer(n):35
+
 2.3
+
+ Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
+Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
+machen.
 
 3.
 
-Anmeldenummer(n):35
-Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
-Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
-machen.
 Waren und/oder Dienstleistungen, die von der Änderung betroffen
 sind
 
 3.1
 
-Dieses Kästchen ist anzukreuzen, wenn die Änderung alle in der (den)
+ Dieses Kästchen ist anzukreuzen, wenn die Änderung alle in der (den)
 unter Nummer 2 genannten Anmeldung(en) und/oder Eintragung(en)
 angegebenen Waren und/oder Dienstleistungen betrifft.
 
 3.2
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
 Anmeldung oder Eintragung genannt wird und die Änderung nur
 einige der in dieser Anmeldung oder Eintragung angegebenen Waren
 und/oder Dienstleistungen betrifft; die Waren und/oder Dienstleistungen, die in der Anmeldung oder Eintragung des neuen Inhabers
@@ -2436,7 +2448,7 @@ Eintragung des Anmelders oder Inhabers):
 
 3.3
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
 Anmeldung oder Eintragung genannt wird und die Änderung bei
 mindestens einer von ihnen nicht alle angegebenen Waren und/oder
 Dienstleistungen betrifft. In diesem Fall ist auf einem Zusatzblatt für
@@ -2472,49 +2484,49 @@ Grundlage für die Änderung der Inhaberschaft
 
 4.1
 
-Die Änderung der Inhaberschaft ergibt sich aus einem Vertrag.
+ Die Änderung der Inhaberschaft ergibt sich aus einem Vertrag.
 Eines der folgenden Schriftstücke ist beigefügt:
 
 4.1.1
 
-eine Kopie des Vertrags, deren Übereinstimmung mit dem Original
+ eine Kopie des Vertrags, deren Übereinstimmung mit dem Original
 beglaubigt ist.
 
 4.1.2
 
-ein Auszug aus dem Vertrag, dessen Übereinstimmung mit dem
+ ein Auszug aus dem Vertrag, dessen Übereinstimmung mit dem
 Original beglaubigt ist.
 
 4.1.3
 
-eine Bestätigung des Rechtsübergangs.
+ eine Bestätigung des Rechtsübergangs.
 
 4.1.4
 
-ein Schriftstück über den Rechtsübergang.
+ ein Schriftstück über den Rechtsübergang.
 
 4.2
 
-Die Änderung der Inhaberschaft ergibt sich aus einem Unternehmenszusammenschluss.
+ Die Änderung der Inhaberschaft ergibt sich aus einem Unternehmenszusammenschluss.
 Eine Kopie des folgenden Schriftstücks zum Nachweis des Unternehmenszusammenschlusses, deren Übereinstimmung mit dem Original beglaubigt
 ist, ist beigefügt:
 
 4.2.1
 
-ein Auszug aus dem Handelsregister.
+ ein Auszug aus dem Handelsregister.
 
 4.2.2
 
-ein anderes von der zuständigen Behörde ausgestelltes Schriftstück.
+ ein anderes von der zuständigen Behörde ausgestelltes Schriftstück.
 
 4.3
 
-Die Änderung der Inhaberschaft ergibt sich weder aus einem Vertrag
+ Die Änderung der Inhaberschaft ergibt sich weder aus einem Vertrag
 noch aus einem Unternehmenszusammenschluss.
 
 4.3.1
 
-Eine Kopie des Schriftstücks, deren Übereinstimmung mit dem
+ Eine Kopie des Schriftstücks, deren Übereinstimmung mit dem
 Original beglaubigt ist, aus dem die Änderung ersichtlich ist,
 ist beigefügt.
 
@@ -2561,14 +2573,14 @@ Telefaxnummer(n):
 
 5.4
 
-Dieses Kästchen ist anzukreuzen, wenn sich die Änderung auf mehr als
+ Dieses Kästchen ist anzukreuzen, wenn sich die Änderung auf mehr als
 einen Inhaber und/oder Anmelder auswirkt; in diesem Fall sind sie auf
 einem Zusatzblatt anzugeben, und für jeden von ihnen sind die unter
 den Nummern 5.1 oder 5.2 und 5.3 genannten Angaben zu machen.
 
 5.5
 
-Dieses Kästchen ist anzukreuzen, wenn der Inhaber und/oder der
+ Dieses Kästchen ist anzukreuzen, wenn der Inhaber und/oder der
 Anmelder oder einer der Inhaber und/oder der Anmelder seinen Namen
 und/oder seine Anschrift geändert hat, ohne die Eintragung dieser
 Änderung zu beantragen; ein Schriftstück ist beizufügen, aus dem
@@ -2658,13 +2670,12 @@ anzugeben
 – deren Rechtsnatur:
 – der Staat sowie gegebenenfalls die Gebietseinheit innerhalb dieses
 Staates, nach deren Recht die juristische Person gegründet wurde:
-
-8.6
-
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 neuen Inhaber handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 8.1
 oder 8.2, 8.3, 8.4 und 8.5 genannten Angaben zu machen.42
+
+8.6
 
 9.
 
@@ -2672,11 +2683,11 @@ Vertreter des neuen Inhabers
 
 9.1
 
-Der neue Inhaber wird nicht vertreten.
+ Der neue Inhaber wird nicht vertreten.
 
 9.2
 
-Der neue Inhaber wird vertreten.
+ Der neue Inhaber wird vertreten.
 
 9.2.1
 
@@ -2713,20 +2724,20 @@ Telefaxnummer(n):
 
 9.2.2
 
-Die Vollmacht liegt dem Amt bereits vor.
+ Die Vollmacht liegt dem Amt bereits vor.
 Laufende Nummer ______ 43
 
 9.2.3
 
-Die Vollmacht ist beigefügt.
+ Die Vollmacht ist beigefügt.
 
 9.2.4
 
-Die Vollmacht wird zu einem späteren Zeitpunkt vorgelegt.
+ Die Vollmacht wird zu einem späteren Zeitpunkt vorgelegt.
 
 9.2.5
 
-Eine Vollmacht ist nicht erforderlich
+ Eine Vollmacht ist nicht erforderlich
 
 10.
 
@@ -2748,15 +2759,15 @@ oder die Benutzung des Siegels durch oder für
 
 11.2.1
 
-den Inhaber und/oder den Anmelder.
+ den Inhaber und/oder den Anmelder.
 
 11.2.2
 
-den neuen Inhaber.
+ den neuen Inhaber.
 
 11.2.3
 
-den Vertreter.
+ den Vertreter.
 
 11.3
 
@@ -2804,7 +2815,7 @@ Zahlungsweise:
 13.
 
 Zusatzblätter und Beiblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 49
 
@@ -2841,13 +2852,13 @@ Anmeldenummer(n):45
 
 2.3
 
+ Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
+Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
+machen.
+
 45
 
 50
-
-Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
-Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
-machen.
 
 Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist sie dem
 Übertragenden oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch
@@ -2872,12 +2883,12 @@ betroffen sind
 
 3.1
 
-Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang alle in der
+ Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang alle in der
 (den) unter Nummer 2 genannten Anmeldung(en) und/oder Eintragung(en) angegebenen Waren und/oder Dienstleistungen betrifft.
 
 3.2
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
 Anmeldung oder Eintragung genannt wird und der Rechtsübergang nur
 einige der in dieser Anmeldung oder Eintragung angegebenen Waren
 und/oder Dienstleistungen betrifft; die Waren und/oder Dienstleistungen, die von dem Rechtsübergang betroffen sind, sind
@@ -2885,7 +2896,7 @@ anzugeben:
 
 3.3
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
 Anmeldung oder Eintragung genannt wird und der Rechtsübergang bei
 mindestens einer von ihnen nicht alle angegebenen Waren und/oder
 Dienstleistungen betrifft. In diesem Fall ist auf einem Zusatzblatt für
@@ -2939,7 +2950,7 @@ Gewerblicher Rechtsschutz
 (Formblatt Nr. 5, Seite 3)
 4.4
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Übertragenden handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 4.1
 oder 4.2 und 4.3 genannten Angaben zu machen.
@@ -2965,12 +2976,12 @@ Anschrift (einschliesslich Postleitzahl und Land):
 Telefonnummer(n):
 (mit Vorwahl)
 
-5.4
-
 Telefaxnummer(n):
 (mit Vorwahl)
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+5.4
+
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Erwerber handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 5.1
 oder 5.2 und 5.3 genannten Angaben zu machen.
@@ -3034,7 +3045,7 @@ Zusatzblätter und Beiblätter
 
 5.4
 
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 53
 
@@ -3071,13 +3082,13 @@ Anmeldenummer(n):50
 
 2.3
 
+ Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
+Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
+machen.
+
 50
 
 54
-
-Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
-Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
-machen.
 
 Ist eine Anmeldenummer für eine Anmeldung noch nicht erteilt worden oder ist sie dem
 Übertragenden oder seinem Vertreter nicht bekannt, so kann die Anmeldung durch
@@ -3102,12 +3113,12 @@ betroffen sind
 
 3.1
 
-Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang alle in der
+ Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang alle in der
 (den) unter Nummer 2 genannten Anmeldung(en) und/oder Eintragung(en) angegebenen Waren und/oder Dienstleistungen betrifft.
 
 3.2
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 nur eine
 Anmeldung oder Eintragung genannt wird und der Rechtsübergang nur
 einige der in dieser Anmeldung oder Eintragung angegebenen Waren
 und/oder Dienstleistungen betrifft; die Waren und/oder Dienstleistungen, die von dem Rechtsübergang betroffen sind, sind
@@ -3115,7 +3126,7 @@ anzugeben:
 
 3.3
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 mehr als eine
 Anmeldung oder Eintragung genannt wird und der Rechtsübergang bei
 mindestens einer von ihnen nicht alle angegebenen Waren und/oder
 Dienstleistungen betrifft. In diesem Fall ist auf einem Zusatzblatt für
@@ -3169,7 +3180,7 @@ Gewerblicher Rechtsschutz
 (Formblatt Nr. 6, Seite 3)
 4.4
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Übertragenden handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 4.1
 oder 4.2 und 4.3 genannten Angaben zu machen.
@@ -3195,12 +3206,12 @@ Anschrift (einschliesslich Postleitzahl und Land):
 Telefonnummer(n):
 (mit Vorwahl)
 
-5.4
-
 Telefaxnummer(n):
 (mit Vorwahl)
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+5.4
+
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Erwerber handelt; in diesem Fall sind sie auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 5.1
 oder 5.2 und 5.3 genannten Angaben zu machen.
@@ -3210,7 +3221,7 @@ oder 5.2 und 5.3 genannten Angaben zu machen.
 Zusatzangaben (siehe die Anlage dieses Formblatts [beigefügt])
 (Die Vorlage dieser Angaben für die Zwecke der Eintragung einer
 Änderung der Inhaberschaft ist freigestellt)
-Dieses Kästchen ist anzukreuzen, wenn die Anlage benutzt wird.
+ Dieses Kästchen ist anzukreuzen, wenn die Anlage benutzt wird.
 
 7.
 
@@ -3268,8 +3279,8 @@ Unterschrift(en) oder Siegel:
 8.
 
 Zusatzblätter, Beiblätter und Anlage
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
-Dieses Kästchen ist anzukreuzen, wenn eine Anlage beigefügt ist; die
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn eine Anlage beigefügt ist; die
 Anzahl der Seiten der Anlage und die Anzahl etwaiger Zusatzblätter zu
 der Anlage sind anzugeben.
 
@@ -3287,7 +3298,7 @@ A. Rechtsübergang des Firmenwerts (Goodwill) oder des Geschäfts
 
 a)
 
-Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang des
+ Dieses Kästchen ist anzukreuzen, wenn der Rechtsübergang des
 entsprechenden Firmenwerts (Goodwill) oder des Geschäfts für alle Waren
 und/oder Dienstleistungen erfolgt, die in der (den) unter Nummer 2 des
 Schriftstücks über den Rechtsübergang genannten Anmeldung(en) und/oder
@@ -3295,7 +3306,7 @@ Eintragung(en) angegeben sind.
 
 b)
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 des Schriftstücks
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 des Schriftstücks
 über den Rechtsübergang nur eine Anmeldung oder Eintragung genannt ist
 und wenn der Rechtsübergang des entsprechenden Firmenwerts (Goodwill)
 oder des Geschäfts nur für einige in dieser Anmeldung oder Eintragung
@@ -3304,7 +3315,7 @@ Dienstleistungen, für die der Rechtsübergang des entsprechenden Firmenwerts (G
 
 c)
 
-Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 des Schriftstücks
+ Dieses Kästchen ist anzukreuzen, wenn unter Nummer 2 des Schriftstücks
 über den Rechtsübergang mehr als eine Anmeldung oder Eintragung
 genannt ist und wenn bei mindestens einer von ihnen der Rechtsübergang
 des entsprechenden Firmenwerts (Goodwill) oder des Geschäfts nicht für
@@ -3321,14 +3332,14 @@ B. Übertragung von Rechten, die sich aus der Benutzung ergeben
 Die Rechte, die sich aus der Benutzung der Marke ergeben, werden übertragen
 a)
 
-für alle Eintragung(en) und/oder Anmeldung(en).
+ für alle Eintragung(en) und/oder Anmeldung(en).
 
 b)
 
-nur für die folgende(n) Eintragung(en) und/oder Anmeldung(en):
+ nur für die folgende(n) Eintragung(en) und/oder Anmeldung(en):
 
 C. Übertragung der Klagebefugnis
-Der Erwerber hat das Recht, gegen bisherige Verletzungen zu klagen.
+ Der Erwerber hat das Recht, gegen bisherige Verletzungen zu klagen.
 
 58
 
@@ -3340,26 +3351,26 @@ Markenrechtsvertrag
 D. Gegenleistung
 a)
 
-Der Rechtsübergang erfolgt gegen Geld.
+ Der Rechtsübergang erfolgt gegen Geld.
 
 b)
 
-Der Rechtsübergang erfolgt gegen Geld und aufgrund anderer geldwerter
+ Der Rechtsübergang erfolgt gegen Geld und aufgrund anderer geldwerter
 Gegenleistungen.
 
 c)
 
-Hiermit bestätigt der Übertragende den Erhalt der oben genannten Gegenleistung.
+ Hiermit bestätigt der Übertragende den Erhalt der oben genannten Gegenleistung.
 
 E. Tag des Wirksamwerdens des Rechtsübergangs
 a)
 
-Der Rechtsübergang wird an dem Tag wirksam, an dem das vorliegende
+ Der Rechtsübergang wird an dem Tag wirksam, an dem das vorliegende
 Schriftstück über den Rechtsübergang unterschrieben wird.
 
 b)
 
-Der Rechtsübergang wird mit folgendem Tag wirksam:
+ Der Rechtsübergang wird mit folgendem Tag wirksam:
 
 59
 
@@ -3412,7 +3423,7 @@ Markenrechtsvertrag
 2.2
 
 Anmeldenummer(n):57
-Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
+ Reicht der Platz unter der Nummer 2.1 oder 2.2 nicht aus, so ist dieses
 Kästchen anzukreuzen; die Angaben sind auf einem Zusatzblatt zu
 machen.
 
@@ -3447,7 +3458,7 @@ Telefonnummer(n):
 Telefaxnummer(n):
 (mit Vorwahl)
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Inhaber und/oder Anmelder handelt; in diesem Fall sind sie auf einem
 Zusatzblatt anzugeben, und für jeden von ihnen sind die unter den
 Nummern 3.1 oder 3.2 und 3.3 genannten Angaben zu machen.
@@ -3487,6 +3498,9 @@ Anschrift (einschliesslich Postleitzahl und Land):
 Telefonnummer(n):
 (mit Vorwahl)
 
+Telefaxnummer(n):
+(mit Vorwahl)
+
 4.3
 
 Laufende Nummer der Vollmacht:59
@@ -3501,15 +3515,12 @@ Angabe von Fehlern und Berichtigungen
 
 6.1
 
-Zu berichtigende Daten:
+ Zu berichtigende Daten:
 Berichtigte Daten:
 
 6.2
 
-Telefaxnummer(n):
-(mit Vorwahl)
-
-Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
+ Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
 in diesem Fall sind auf einem Zusatzblatt die zu berichtigenden und die
 berichtigten Daten anzugeben.
 
@@ -3529,11 +3540,11 @@ oder die Benutzung des Siegels durch oder für
 
 7.2.1
 
-den Inhaber und/oder den Anmelder.
+ den Inhaber und/oder den Anmelder.
 
 7.2.2
 
-den Vertreter.
+ den Vertreter.
 
 7.3
 
@@ -3572,7 +3583,7 @@ Zahlungsweise:
 9.
 
 Zusatzblätter und Beiblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter und/oder Beiblätter beigefügt sind; die Gesamtzahl dieser Blätter ist anzugeben:
 
 63
 
@@ -3649,7 +3660,7 @@ Telefonnummer(n):
 Telefaxnummer(n):
 (mit Vorwahl)
 
-Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
+ Dieses Kästchen ist anzukreuzen, wenn es sich um mehr als einen
 Inhaber handelt; in diesem Fall sind die Inhaber auf einem Zusatzblatt
 anzugeben, und für jeden von ihnen sind die unter den Nummern 3.1
 oder 3.2 und 3.3 genannten Angaben zu machen.
@@ -3668,6 +3679,9 @@ Anschrift (einschliesslich Postleitzahl und Land):
 Telefonnummer(n):
 (mit Vorwahl)
 
+Telefaxnummer(n):
+(mit Vorwahl)
+
 4.3
 
 Laufende Nummer der Vollmacht:64
@@ -3682,17 +3696,14 @@ Waren und/oder Dienstleistungen65
 
 6.1
 
+ Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf
+die sich die Eintragung bezieht, beantragt.
+
 62
 63
 64
 
 65
-
-Telefaxnummer(n):
-(mit Vorwahl)
-
-Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf
-die sich die Eintragung bezieht, beantragt.
 
 Die unter den Buchstaben a und b anzugebenden Namen sind die in der Eintragung eingetragenen Namen, auf die sich der vorliegende Antrag bezieht.
 Die unter den Buchstaben a und b anzugebenden Namen sind die in der Eintragung
@@ -3711,17 +3722,17 @@ Gewerblicher Rechtsschutz
 (Formblatt Nr. 8, Seite 3)
 6.2
 
-Die Verlängerung wird nur für folgende Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, beantragt:66
+ Die Verlängerung wird nur für folgende Waren und/oder Dienstleistungen, auf die sich die Eintragung bezieht, beantragt:66
 
 6.3
 
-Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf
+ Die Verlängerung wird für alle Waren und/oder Dienstleistungen, auf
 die sich die Eintragung bezieht, mit Ausnahme der folgenden
 beantragt:67
 
 6.4
 
-Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
+ Dieses Kästchen ist anzukreuzen, wenn der obige Platz nicht ausreicht;
 in diesem Fall ist ein Zusatzblatt zu benutzen.
 
 7.
@@ -3736,7 +3747,7 @@ Vertragspartei dies gestattet. Demnach kann diese Nummer nicht ausgefüllt
 werden, wenn die Vertragspartei, deren Amt auf der ersten Seite des vorliegenden Antrags auf Verlängerung als Amt angegeben ist, nicht gestattet,
 dass ein Antrag auf Verlängerung von einer anderen Person als dem
 Inhaber oder dem Vertreter des Inhabers eingereicht wird.
-Dieses Kästchen ist anzukreuzen, wenn der Antrag auf Verlängerung
+ Dieses Kästchen ist anzukreuzen, wenn der Antrag auf Verlängerung
 von einer anderen Person als dem Inhaber oder dem Vertreter des
 Inhabers eingereicht wird.
 
@@ -3799,15 +3810,15 @@ oder die Benutzung des Siegels durch oder für
 
 8.2.1
 
-den Inhaber.
+ den Inhaber.
 
 8.2.2
 
-den Vertreter.
+ den Vertreter.
 
 8.2.3
 
-die unter Nummer 7 genannte Person.
+ die unter Nummer 7 genannte Person.
 
 8.3
 
@@ -3833,7 +3844,7 @@ Zahlungsweise:
 10.
 
 Zusatzblätter
-Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
+ Dieses Kästchen ist anzukreuzen, wenn Zusatzblätter beigefügt sind;
 die Gesamtzahl dieser Blätter ist anzugeben:
 
 67
@@ -3842,7 +3853,7 @@ die Gesamtzahl dieser Blätter ist anzugeben:
 
 Gewerblicher Rechtsschutz
 
-Geltungsbereich am 3. September 200968
+Geltungsbereich am 5. März 201268
 Vertragsstaaten
 
 Ratifikation
@@ -3854,18 +3865,22 @@ Inkrafttreten
 Australien
 Bahrain
 Bosnien und Herzegowina
+Chile
 Costa Rica
 Dänemark*
 Deutschland
+Dominikanische Republik
 El Salvador
 Estland
 Frankreich
 Honduras
 Indonesien
 Irland
+Italien
 Japan*
 Kasachstan
 Kirgisistan
+Kolumbien
 Korea (Süd-)
 Kroatien
 Lettland
@@ -3877,19 +3892,13 @@ Monaco
 Montenegro
 Nicaragua
 Oman
+Peru
 Rumänien
 Russland
 Schweiz
 Serbien
 Slowakei
 Slowenien
-Spanien*
-Sri Lanka*
-Trinidad und Tobago
-Tschechische Republik
-Türkei
-Ukraine
-Ungarn
 
 7. Juli
 1999 B
@@ -3897,12 +3906,15 @@ Ungarn
 1997 B
 18. Dezember 2006 B
 22. September 2006
+5. Mai
+2011 B
 17. Juli
 2008
 28. Oktober
 1997
 16. Juli
 2004
+13. September 2011
 14. August
 2008 B
 7. Oktober
@@ -3914,12 +3926,16 @@ Ungarn
 1997
 13. Juli
 1999 B
+26. Januar
+2011
 1. Januar
 1997 B
 7. August
 2002 B
 15. Mai
 2002 B
+13. Januar
+2012 B
 25. November 2002 B
 4. April
 2006 B
@@ -3938,6 +3954,8 @@ Ungarn
 2009 B
 16. Juli
 2007 B
+6. August
+2009 B
 28. April
 1998 B
 11. Februar
@@ -3950,19 +3968,6 @@ Ungarn
 1997
 26. Februar
 2002
-17. Dezember 1998
-6. März
-1996 B
-16. Januar
-1998
-3. April
-1996
-1. Oktober
-2004
-30. Januar
-1996
-26. August
-1998
 
 7. Oktober
 1999
@@ -3971,12 +3976,15 @@ Ungarn
 18. März
 2007
 22. Dezember 2006
+5. August
+2011
 17. Oktober
 2008
 28. Januar
 1998
 16. Oktober
 2004
+13. Dezember 2011
 14. November 2008
 7. Januar
 2003
@@ -3986,11 +3994,15 @@ Ungarn
 5. September 1997
 13. Oktober
 1999
+26. April
+2011
 1. April
 1997
 7. November 2002
 15. August
 2002
+13. April
+2012
 25. Februar
 2003
 4. Juli
@@ -4010,6 +4022,7 @@ Ungarn
 22. September 2009
 16. Oktober
 2007
+6. November 2009
 28. Juli
 1998
 11. Mai
@@ -4021,6 +4034,63 @@ Ungarn
 1997
 26. Mai
 2002
+
+68
+
+68
+
+AS 1997 2349, 2004 1131, 2006 4431, 2007 4671, 2009 5125 und 2012 1493.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
+0.232.112.1
+
+Markenrechtsvertrag
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Spanien*
+Sri Lanka*
+Trinidad und Tobago
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
+Usbekistan
+Vereinigte Staaten
+Vereinigtes Königreich
+Insel Man
+Zypern
+
+17. Dezember 1998
+6. März
+1996 B
+16. Januar
+1998
+3. April
+1996
+1. Oktober
+2004
+30. Januar
+1996
+26. August
+1998
+4. Juni
+1998 B
+12. Mai
+2000
+1. Mai
+1996
+1. Mai
+1996
+17. Januar
+1997
+
 17. März
 1999
 1. August
@@ -4034,45 +4104,6 @@ Ungarn
 1. August
 1996
 26. November 1998
-
-68
-
-68
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
-
-0.232.112.1
-
-Markenrechtsvertrag
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Usbekistan
-Vereinigte Staaten
-Vereinigtes Königreich
-Insel Man
-Zypern
-
-4. Juni
-12. Mai
-1. Mai
-1. Mai
-17. Januar
-
-*
-
-Inkrafttreten
-
-1998 B
-2000
-1996
-1996
-1997
-
 4. September 1998
 12. August
 2000
@@ -4083,11 +4114,13 @@ Inkrafttreten
 17. April
 1997
 
+*
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Weltorganisation für geistiges
-Eigentum: www.ompi.org/treaties/index-fr.html eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Eigentum: www.wipo.int/treaties/fr/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 69
 
