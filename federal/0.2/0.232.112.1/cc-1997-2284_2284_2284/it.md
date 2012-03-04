@@ -4,8 +4,8 @@ sr: "0.232.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284"
 title: "Trattato del 27 ottobre 1994 sul diritto dei marchi (con RE)"
 lang: "it"
-version: "2009-09-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20090903/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20090903-it-pdf-a.pdf"
+version: "2012-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2284_2284_2284/20120305/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2284_2284_2284-20120305-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 1° ottobre 19961
 Ratificato dalla Svizzera con strumento depositato il 1° febbraio 1997
 Entrato in vigore per la Svizzera il 1° maggio 1997
 
-(Stato 3 settembre 2009)
+(Stato 5 marzo 2012)
 
 Elenco degli articoli
 Articolo 1:
@@ -129,7 +129,7 @@ Art. 2
 
 Marchi ai quali è applicabile il trattato
 
-1) [Natura dei marchi]
+1) Natura dei marchi
 a)
 
 2
@@ -153,7 +153,7 @@ Il presente trattato non è applicabile agli ologrammi o ai marchi che non
 sono costituiti da segni visibili, in particolar modo, ai marchi sonori e ai
 marchi olfattivi.
 
-2) [Tipi di marchi]
+2) Tipi di marchi
 a)
 
 Il presente trattato è applicabile ai marchi relativi a prodotti (marchi di prodotti), o relativi a servizi (marchi di servizi), o sia a prodotti che a servizi.
@@ -166,7 +166,7 @@ Art. 3
 
 Domanda
 
-1) [Indicazioni o elementi contenuti nella domanda o allegati a quest’ultima]
+1) Indicazioni o elementi contenuti nella domanda o allegati a quest’ultima
 a)
 
 Ogni Parte contraente può richiedere che la domanda contenga l’insieme o
@@ -224,7 +224,7 @@ c)
 Ogni Parte contraente può richiedere che, per la domanda, vengano pagate
 delle tasse all’ufficio.
 
-2) [Presentazione] Per quanto riguarda le condizioni relative alla presentazione della
+2) Presentazione Per quanto riguarda le condizioni relative alla presentazione della
 domanda, nessuna Parte contraente rifiuta la domanda,
 i)
 
@@ -238,11 +238,11 @@ se la Parte contraente autorizza la trasmissione di comunicazioni all’ufficio
 per telefax, e la domanda è così trasmessa, se il documento ottenuto su carta
 a seguito di tale trasmissione corrisponde, fatto salvo il paragrafo 3), al formulario citato al punto i).
 
-3) [Lingua] Ogni parte contraente può richiedere che la domanda sia redatta nella
+3) Lingua Ogni parte contraente può richiedere che la domanda sia redatta nella
 lingua o in una delle lingue accettate dall’ufficio. Se l’ufficio accetta più di una
 lingua, al depositante può essere richiesto di adempiere ad ogni altra esigenza relativa alle lingue applicabile nei confronti dell’ufficio; tuttavia non può essere richiesto
 che la domanda sia redatta in più di una lingua.
-4) [Firma]
+4) Firma
 
 4
 
@@ -260,13 +260,13 @@ Diritto dei marchi. Tratt.
 
 0.232.112.1
 
-5) [Domanda unica per prodotti o servizi appartenenti a più classi] Una sola e
+5) Domanda unica per prodotti o servizi appartenenti a più classi Una sola e
 medesima domanda può riferirsi a più prodotti o servizi, anche se appartengono a
 una o più classi della classificazione di Nizza.
-6) [Uso effettivo] Ogni Parte contraente può richiedere che, qualora sia stata depositata una dichiarazione d’intenzione di utilizzare il marchio in virtù del paragrafo 1)a)
+6) Uso effettivo Ogni Parte contraente può richiedere che, qualora sia stata depositata una dichiarazione d’intenzione di utilizzare il marchio in virtù del paragrafo 1)a)
 xvii), il depositante fornisca all’ufficio, entro il termine fissato nella propria legislazione, su riserva del termine minimo prescritto dal regolamento d’esecuzione, una
 prova dell’uso effettivo del marchio, conformemente alle disposizioni di detta legislazione.
-7) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle menzionate ai paragrafi 1) a 4) e 6). In
+7) Divieto di altre condizioni Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle menzionate ai paragrafi 1) a 4) e 6). In
 particolare, non possono essere prescritte le seguenti condizioni fintanto che la
 domanda è in istanza:
 i)
@@ -283,16 +283,16 @@ corrispondente;
 iv) la presentazione della prova dell’iscrizione del marchio nel registro dei marchi di un’altra Parte contraente o di uno Stato che fa parte della Convenzione
 di Parigi ma che non è una Parte contraente, a meno che il depositante non
 chieda l’applicazione dell’articolo 6quinquies della Convenzione di Parigi.
-8) [Prove] Ogni Parte contraente può richiedere che durante l’esame della domanda
+8) Prove Ogni Parte contraente può richiedere che durante l’esame della domanda
 vengano presentate prove all’ufficio, qualora l’ufficio possa avere ragionevoli dubbi
 sulla veridicità di una indicazione o di un elemento qualsiasi contenuto nella domanda.
 Art. 4
 
 Rappresentante; domicilio eletto
 
-1) [Rappresentanti autorizzati] Ogni Parte contraente può richiedere che ogni rappresentante nominato ai fini di una procedura presso l’ufficio, sia un rappresentante
+1) Rappresentanti autorizzati Ogni Parte contraente può richiedere che ogni rappresentante nominato ai fini di una procedura presso l’ufficio, sia un rappresentante
 abilitato ad esercitare davanti all’ufficio.
-2) [Nomina obbligatoria di un rappresentante; domicilio eletto]
+2) Nomina obbligatoria di un rappresentante; domicilio eletto
 a)
 
 Ogni Parte contraente può richiedere che ogni persona che non ha un domicilio o uno stabilimento industriale o commerciale effettivo e serio sul proprio territorio, sia rappresentata da un mandatario ai fini di una procedura
@@ -312,7 +312,7 @@ elegga un domicilio su questo territorio.
 
 Proprietà industriale
 
-3) [Procura]
+3) Procura
 a)
 
 Se una Parte contraente permette o richiede che un depositante, un titolare o
@@ -351,11 +351,11 @@ ii) se la Parte contraente autorizza la trasmissione di comunicazioni
 all’ufficio per telefax e la procura viene trasmessa in questo modo, se il
 documento su carta ottenuto in seguito a questa trasmissione corrisponde, fatto salvo il paragrafo 4), al formulario indicato al punto i).
 
-4) [Lingua] Ogni Parte contraente può richiedere che la procura sia redatta nella
+4) Lingua Ogni Parte contraente può richiedere che la procura sia redatta nella
 lingua o in una delle lingue accettate dall’ufficio.
-5) [Riferimento alla procura] Ogni Parte contraente può richiedere che ogni comunicazione indirizzata all’ufficio da parte di un rappresentante, ai fini di una procedura davanti all’ufficio, faccia riferimento alla procura in virtù della quale agisce il
+5) Riferimento alla procura Ogni Parte contraente può richiedere che ogni comunicazione indirizzata all’ufficio da parte di un rappresentante, ai fini di una procedura davanti all’ufficio, faccia riferimento alla procura in virtù della quale agisce il
 rappresentante.
-6) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate ai paragrafi 3) a 5), per quanto
+6) Divieto di altre condizioni Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate ai paragrafi 3) a 5), per quanto
 riguarda gli elementi oggetto di tali paragrafi.
 
 6
@@ -364,14 +364,14 @@ Diritto dei marchi. Tratt.
 
 0.232.112.1
 
-(7) [Prove] Ogni Parte contraente può richiedere che vengano presentate all’ufficio
+(7) Prove Ogni Parte contraente può richiedere che vengano presentate all’ufficio
 delle prove, qualora l’ufficio possa ragionevolmente dubitare della veridicità di una
 qualsiasi indicazione contenuta in una delle comunicazioni di cui ai paragrafi 2) a 5).
 Art. 5
 
 Data di deposito
 
-1) [Condizioni autorizzate]
+1) Condizioni autorizzate
 a)
 
 Su riserva del comma b) e del paragrafo 2), ogni Parte contraente attribuisce
@@ -397,7 +397,7 @@ b)
 Ogni Parte contraente può attribuire quale data di deposito della domanda la
 data in cui l’ufficio ha ricevuto solo una parte, e non la totalità, delle indicazioni e degli elementi di cui al comma a), o li ha ricevuti in una lingua diversa da quella richiesta in virtù dell’articolo 3.3).
 
-2) [Condizioni supplementari autorizzate]
+2) Condizioni supplementari autorizzate
 a)
 
 Una Parte contraente può stabilire che la data di deposito venga attribuita
@@ -408,10 +408,10 @@ b)
 Una Parte contraente può applicare la condizione citata al comma a) solo se
 essa l’applicava al momento di diventare parte del presente trattato.
 
-3) [Correzioni e termini] Le modalità da seguire per procedere alle correzioni
+3) Correzioni e termini Le modalità da seguire per procedere alle correzioni
 nell’ambito dei paragrafi 1) e 2) e i termini applicabili in materia sono fissati nel
 regolamento d’esecuzione.
-4) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate ai paragrafi 1) e 2) per quanto
+4) Divieto di altre condizioni Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle indicate ai paragrafi 1) e 2) per quanto
 riguarda la data di deposito.
 
 7
@@ -429,7 +429,7 @@ Art. 7
 
 Divisione della domanda e della registrazione
 
-1) [Divisione della domanda]
+1) Divisione della domanda
 a)
 
 Ogni domanda relativa a più prodotti o servizi (qui di seguito denominata
@@ -447,7 +447,7 @@ b)
 Su riserva del comma a), ogni Parte contraente è libera di imporre condizioni
 per la divisione della domanda, ivi compreso il pagamento di tasse.
 
-2) [Divisione della registrazione] Il paragrafo 1) si applica, mutatis mutandis, alla
+2) Divisione della registrazione Il paragrafo 1) si applica, mutatis mutandis, alla
 divisione di una registrazione. Tale divisione è autorizzata
 i)
 
@@ -465,7 +465,7 @@ Art. 8
 
 Firma
 
-1) [Comunicazioni su carta] Se una comunicazione all’ufficio di una Parte contraente è fatta su carta ed è richiesta una firma, tale Parte contraente
+1) Comunicazioni su carta Se una comunicazione all’ufficio di una Parte contraente è fatta su carta ed è richiesta una firma, tale Parte contraente
 i)
 
 deve, su riserva del punto iii), accettare una firma manoscritta,
@@ -487,7 +487,7 @@ Diritto dei marchi. Tratt.
 
 iv) può richiedere, in caso d’uso di un sigillo, che questo sia accompagnato
 dall’indicazione in lettere del nome della persona fisica di cui è usato il sigillo.
-2) [Comunicazioni per telefax]
+2) Comunicazioni per telefax
 a)
 
 Se una Parte contraente permette la trasmissione di comunicazioni all’ufficio
@@ -502,7 +502,7 @@ La Parte contraente di cui al comma a) può richiedere che il documento, la
 cui riproduzione è stata trasmessa per telefax, venga depositato presso
 l’ufficio entro un termine determinato, su riserva del termine minimo prescritto dal regolamento d’esecuzione.
 
-3) [Comunicazione tramite mezzi elettronici] Se una Parte contraente permette la
+3) Comunicazione tramite mezzi elettronici Se una Parte contraente permette la
 trasmissione di comunicazioni all’ufficio tramite mezzi elettronici, essa deve considerare una comunicazione come firmata, se questa permette d’identificare il suo
 mittente tramite mezzi elettronici, secondo le condizioni prescritte dalla Parte contraente.
 4) Nessuna Parte contraente può richiedere che una firma, o altro mezzo
@@ -513,12 +513,12 @@ Art. 9
 
 Classificazione dei prodotti o dei servizi
 
-1) [Indicazione dei prodotti o dei servizi] Ogni registrazione e qualsiasi pubblicazione effettuata da un ufficio, che riguarda una domanda o una registrazione, e che
+1) Indicazione dei prodotti o dei servizi Ogni registrazione e qualsiasi pubblicazione effettuata da un ufficio, che riguarda una domanda o una registrazione, e che
 comporta un’indicazione di prodotti o servizi, menziona tali prodotti o servizi con i
 relativi nomi, raggruppati secondo le classi della classificazione di Nizza, facendo
 precedere ciascun gruppo di prodotti o di servizi dal numero della classe della classificazione a cui i prodotti o i servizi appartengono e presentandoli nell’ordine delle
 classi di detta classificazione.
-2) [Prodotti o servizi della stessa classe o di classi differenti]
+2) Prodotti o servizi della stessa classe o di classi differenti
 a)
 
 Dei prodotti o dei servizi non possono essere considerati simili per il fatto di
@@ -539,7 +539,7 @@ Proprietà industriale
 
 Cambiamento del nome o dell’indirizzo
 
-1) [Cambiamento del nome o dell’indirizzo]
+1) Cambiamento del nome o dell’indirizzo
 a)
 
 Se non vi è cambiamento nella persona del titolare, ma un cambiamento del
@@ -578,16 +578,16 @@ Un’unica richiesta è sufficiente se il cambiamento riguarda più registrazion
 a condizione che i numeri di tutte le registrazioni in questione siano indicati
 nella richiesta.
 
-2) [Cambiamento del nome o dell’indirizzo del depositante] Il paragrafo 1) si applica, mutatis mutandis, se il cambiamento riguarda una o più domande, oppure una o
+2) Cambiamento del nome o dell’indirizzo del depositante Il paragrafo 1) si applica, mutatis mutandis, se il cambiamento riguarda una o più domande, oppure una o
 più domande e una o più registrazioni; tuttavia, se una domanda non ha ancora un
 numero o se il suo numero non è ancora conosciuto dal depositante, la richiesta deve
 permettere d’identificare la domanda in altro modo, secondo le disposizioni del
 regolamento d’esecuzione.
-3) [Cambiamento del nome o dell’indirizzo del rappresentante o del domicilio
-eletto] Il paragrafo 1) si applica mutatis mutandis ad ogni cambiamento del nome o
+3) Cambiamento del nome o dell’indirizzo del rappresentante o del domicilio
+eletto Il paragrafo 1) si applica mutatis mutandis ad ogni cambiamento del nome o
 dell’indirizzo dell’eventuale mandatario e ad ogni cambiamento dell’eventuale
 domicilio eletto.
-4) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che condizioni diverse da quelle enumerate ai paragrafi 1) a 3) siano osservate per quanto
+4) Divieto di altre condizioni Nessuna Parte contraente può richiedere che condizioni diverse da quelle enumerate ai paragrafi 1) a 3) siano osservate per quanto
 concerne la richiesta menzionata nel presente articolo. In particolare, non può essere
 richiesto che venga presentato un certificato relativo al cambiamento.
 10
@@ -596,14 +596,14 @@ Diritto dei marchi. Tratt.
 
 0.232.112.1
 
-5) [Prove] Ogni Parte contraente può richiedere che vengano presentate prove
+5) Prove Ogni Parte contraente può richiedere che vengano presentate prove
 all’ufficio se quest’ultimo può ragionevolmente dubitare della veridicità di una
 qualsiasi indicazione contenuta nella richiesta.
 Art. 11
 
 Cambiamento di titolare
 
-1) [Cambiamento di titolare della registrazione]
+1) Cambiamento di titolare della registrazione
 a)
 
 In caso di cambiamento della persona del titolare, ogni Parte contraente
@@ -706,7 +706,7 @@ Diritto dei marchi. Tratt.
 
 0.232.112.1
 
-2) [Lingua: traduzione]
+2) Lingua: traduzione
 a)
 
 Ogni Parte contraente può richiedere che la richiesta, il certificato di cessione o il documento di cessione menzionati al paragrafo 1) siano redatti nella
@@ -718,13 +718,13 @@ Ogni Parte contraente può richiedere che, se i documenti menzionati al paragraf
 accettate dall’ufficio, la richiesta sia accompagnata da una traduzione o da
 una traduzione autenticata del documento richiesto, nella lingua o in una delle lingue accettate dall’ufficio.
 
-3) [Cambiamento del titolare della domanda] I paragrafi 1) e 2) sono applicabili
+3) Cambiamento del titolare della domanda I paragrafi 1) e 2) sono applicabili
 mutatis mutandis se il cambiamento del titolare riguarda una o più domande, oppure,
 allo stesso tempo, una o più domande e una o più registrazioni; tuttavia, se una
 domanda non ha ancora un numero o se il depositante o il suo rappresentante non ne
 è a conoscenza, la richiesta deve permettere l’identificazione di questa domanda in
 altro modo, conformemente alle prescrizioni del regolamento d’esecuzione.
-4) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle elencate ai paragrafi 1) a 3) per quanto
+4) Divieto di altre condizioni Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle elencate ai paragrafi 1) a 3) per quanto
 concerne la richiesta menzionata nel presente articolo. In particolare, non possono
 essere prescritte le seguenti condizioni:
 i)
@@ -740,7 +740,7 @@ iii) l’indicazione che il nuovo proprietario svolge un’attività che corrisp
 prodotti o ai servizi interessati dal cambiamento di titolare, come pure la
 presentazione della prova corrispondente;
 iv) una indicazione che il titolare ha ceduto, totalmente o in parte, al nuovo proprietario la sua impresa o l’avviamento corrispondente, come pure la presentazione della prova corrispondente.
-5) [Prove] Ogni Parte contraente può richiedere che delle prove o, se è applicabile il
+5) Prove Ogni Parte contraente può richiedere che delle prove o, se è applicabile il
 paragrafo 1)c) o e), delle prove supplementari, vengano fornite all’ufficio se l’ufficio
 può ragionevolmente dubitare della veridicità di una qualsiasi indicazione contenuta
 nella richiesta o in ogni documento menzionato nel presente articolo.
@@ -748,7 +748,7 @@ Art. 12
 
 Rettifica di un errore
 
-1) [Rettifica di un errore relativo ad una registrazione]
+1) Rettifica di un errore relativo ad una registrazione
 a)
 
 Ogni Parte contraente accetta che la richiesta di rettifica di un errore che è
@@ -793,19 +793,19 @@ Una sola richiesta è sufficiente anche quando la rettifica riguarda più regist
 rettifica richiesti siano gli stessi per ogni registrazione e che i numeri di tutte
 le registrazioni in questione siano indicati nella richiesta.
 
-2) [Rettifica di un errore relativo ad una domanda] Il paragrafo 1) è applicabile
+2) Rettifica di un errore relativo ad una domanda Il paragrafo 1) è applicabile
 mutatis mutandis, se l’errore riguarda una o più domande, oppure, allo stesso tempo,
 una o più domande e una o più registrazioni; tuttavia se una domanda non ha ancora
 un numero o se il depositante o il suo rappresentante non ne è a conoscenza, la
 richiesta deve permettere l’identificazione della domanda in un altro modo, conformemente alle disposizioni del regolamento d’esecuzione.
-3) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle elencate ai paragrafi 1) e 2), per quanto
+3) Divieto di altre condizioni Nessuna Parte contraente può richiedere che vengano adempiute condizioni diverse da quelle elencate ai paragrafi 1) e 2), per quanto
 riguarda la richiesta menzionata in questo articolo.
-4) [Prove] Ogni Parte contraente può richiedere che all’ufficio vengano presentate
+4) Prove Ogni Parte contraente può richiedere che all’ufficio vengano presentate
 delle prove se l’ufficio può ragionevolmente dubitare che l’errore segnalato sia
 effettivamente un errore.
-5) [Errori commessi dall’ufficio] L’ufficio di una Parte contraente rettifica i propri
+5) Errori commessi dall’ufficio L’ufficio di una Parte contraente rettifica i propri
 errori, d’ufficio o su richiesta, senza esigere una tassa.
-6) [Errori non rettificabili] Nessuna Parte contraente è tenuta ad applicare i paragrafi 1), 2) e 5) a errori che non possono essere rettificati in virtù della sua legislazione.
+6) Errori non rettificabili Nessuna Parte contraente è tenuta ad applicare i paragrafi 1), 2) e 5) a errori che non possono essere rettificati in virtù della sua legislazione.
 
 14
 
@@ -817,8 +817,8 @@ Art. 13
 
 Durata e rinnovo della registrazione
 
-1) [Indicazioni o elementi contenuti nella richiesta di rinnovo o acclusi a
-quest’ultima; tassa]
+1) Indicazioni o elementi contenuti nella richiesta di rinnovo o acclusi a
+quest’ultima; tassa
 a)
 
 Ogni Parte contraente può richiedere che il rinnovo di una registrazione sia
@@ -866,7 +866,7 @@ menzionata al comma b) sia pagata all’ufficio.
 
 Proprietà industriale
 
-2) [Presentazione] Per quanto riguarda le condizioni relative alla presentazione della
+2) Presentazione Per quanto riguarda le condizioni relative alla presentazione della
 richiesta di rinnovo, nessuna Parte contraente rifiuta la domanda,
 i)
 
@@ -880,9 +880,9 @@ per telefax e la richiesta viene trasmessa in questo modo, se il documento
 ottenuto su carta in seguito a questa trasmissione corrisponde, su riserva del
 paragrafo 3), al formulario di richiesta menzionato al punto i).
 
-3) [Lingua] Ogni Parte contraente può richiedere che la richiesta di rinnovo sia
+3) Lingua Ogni Parte contraente può richiedere che la richiesta di rinnovo sia
 redatta nella lingua o in una delle lingue accettate dall’ufficio.
-4) [Divieto di altre condizioni] Nessuna Parte contraente può richiedere che altre
+4) Divieto di altre condizioni Nessuna Parte contraente può richiedere che altre
 condizioni diverse da quelle elencate ai paragrafi 1) a 3) vengano adempiute per
 quanto concerne la richiesta di rinnovo. In particolare, non possono essere richiesti i
 seguenti elementi:
@@ -898,13 +898,13 @@ Parte contraente;
 
 iii) la consegna di una dichiarazione o la presentazione di una prova relativa
 all’uso del marchio.
-5) [Prove] Ogni Parte contraente può richiedere che delle prove vengano fornite
+5) Prove Ogni Parte contraente può richiedere che delle prove vengano fornite
 all’ufficio durante il periodo d’esame della richiesta di rinnovo, se l’ufficio può
 ragionevolmente dubitare della veridicità di una qualsiasi indicazione o elemento
 contenuto nella richiesta di rinnovo.
-6) [Divieto di procedere ad un esame quanto al contenuto] L’ufficio di una Parte
+6) Divieto di procedere ad un esame quanto al contenuto L’ufficio di una Parte
 contraente non può, ai fini del rinnovo, esaminare la registrazione quanto al contenuto.
-7) [Durata] La durata iniziale della registrazione e la durata di ogni rinnovo sono di
+7) Durata La durata iniziale della registrazione e la durata di ogni rinnovo sono di
 10 anni.
 Art. 14
 
@@ -936,7 +936,7 @@ Art. 17
 
 Regolamento d’esecuzione
 
-1) [Contenuto]
+1) Contenuto
 a)
 
 Il regolamento d’esecuzione allegato al presente trattato contiene regole relative
@@ -949,22 +949,22 @@ b)
 
 Inoltre, il regolamento d’esecuzione contiene modelli di formulari internazionali.
 
-2) [Divergenze tra il trattato e il regolamento d’esecuzione] In caso di divergenza, le
+2) Divergenze tra il trattato e il regolamento d’esecuzione In caso di divergenza, le
 disposizioni del presente trattato hanno la precedenza su quelle del regolamento
 d’esecuzione.
 Art. 18
 
 Revisione; protocolli
 
-1) [Revisione] Il presente trattato può essere riveduto da una conferenza diplomatica.
-2) [Protocolli] Allo scopo di una maggiore armonizzazione del diritto dei marchi,
+1) Revisione Il presente trattato può essere riveduto da una conferenza diplomatica.
+2) Protocolli Allo scopo di una maggiore armonizzazione del diritto dei marchi,
 dei protocolli possono essere adottati da una conferenza diplomatica, nei limiti in cui
 questi protocolli non contravvengano alle disposizioni del presente trattato.
 Art. 19
 
 Condizioni e modalità per diventare parte del trattato
 
-1) [Condizioni da adempiere] Le entità seguenti possono firmare il trattato e, su
+1) Condizioni da adempiere Le entità seguenti possono firmare il trattato e, su
 riserva dei paragrafi 2) e 3) e dell’articolo 20.1) e 3), diventarne Parti contraenti:
 i)
 
@@ -996,7 +996,7 @@ ogni Stato membro dell’Organizzazione per il quale possono essere registrati
 dei marchi solo tramite un ufficio comune ad un gruppo di Stati membri
 dell’Organizzazione.
 
-2) [Ratifica o adesione] Ogni entità menzionata al paragrafo 1) può depositare
+2) Ratifica o adesione Ogni entità menzionata al paragrafo 1) può depositare
 i)
 
 uno strumento di ratifica, se ha firmato il presente trattato,
@@ -1005,7 +1005,7 @@ ii)
 
 uno strumento d’adesione, se non ha firmato il presente trattato.
 
-3) [Data di validità del deposito]
+3) Data di validità del deposito
 
 18
 
@@ -1049,34 +1049,34 @@ Art. 20
 
 Data di validità delle ratifiche e delle adesioni
 
-1) [Strumenti da prendere in considerazione] Ai fini del presente articolo, vengono
+1) Strumenti da prendere in considerazione Ai fini del presente articolo, vengono
 presi in considerazione solo gli strumenti di ratifica o d’adesione che sono stati
 depositati dalle entità menzionate all’articolo 19.1) e che portano una data di validità
 conformemente all’articolo 19.3).
-2) [Entrata in vigore del trattato] Il presente trattato entra in vigore tre mesi dopo
+2) Entrata in vigore del trattato Il presente trattato entra in vigore tre mesi dopo
 che cinque Stati hanno depositato i loro strumenti di ratifica o d’adesione.
-3) [Entrata in vigore delle ratifiche e adesioni posteriori all’entrata in vigore del
-trattato] Ogni entità diversa da quelle menzionate al paragrafo 2), è vincolata dal
+3) Entrata in vigore delle ratifiche e adesioni posteriori all’entrata in vigore del
+trattato Ogni entità diversa da quelle menzionate al paragrafo 2), è vincolata dal
 presente trattato tre mesi dopo la data in cui ha depositato il suo strumento di ratifica
 o d’adesione.
 Art. 21
 
 Riserve
 
-1) [Tipi speciali di marchi] Ogni Stato o organizzazione intergovernativa può
+1) Tipi speciali di marchi Ogni Stato o organizzazione intergovernativa può
 dichiarare per mezzo di una riserva che, nonostante l’articolo 2.1)a) e 2)a), le disposizioni degli articoli 3.1) e 2), 5), 7), 11) e 13) non sono applicabili ai marchi associati, ai marchi difensivi o ai marchi derivati. Tale riserva deve precisare le disposizioni alle quali essa si riferisce.
-2) [Modalità] Tutte le riserve fatte in virtù del paragrafo 1) devono figurare in una
+2) Modalità Tutte le riserve fatte in virtù del paragrafo 1) devono figurare in una
 dichiarazione che accompagna lo strumento di ratifica del presente trattato o
 d’adesione a quest’ultimo, depositato dallo Stato o dall’organizzazione intergovernativa regionale che ha formulato tale riserva.
-3) [Ritiro] Le riserve fatte in virtù del paragrafo 1) possono essere ritirate in qualsiasi momento.
-4) [Divieto di altre riserve] Non sono ammesse altre riserve al presente trattato se
+3) Ritiro Le riserve fatte in virtù del paragrafo 1) possono essere ritirate in qualsiasi momento.
+4) Divieto di altre riserve Non sono ammesse altre riserve al presente trattato se
 non quelle autorizzate dal paragrafo 1).
 Art. 22
 
 Disposizioni transitorie
 
-1) [Domanda unica per prodotti e servizi appartenenti a più classi; divisione della
-domanda]
+1) Domanda unica per prodotti e servizi appartenenti a più classi; divisione della
+domanda
 a)
 
 Ogni Stato o ogni organizzazione intergovernativa può dichiarare che, nonostante l’articolo 3.5), una domanda può essere depositata presso l’ufficio soltanto per prodotti e servizi appartenenti ad una sola classe della classificazione di Nizza.
@@ -1098,32 +1098,32 @@ Proprietà industriale
 Ogni Stato o ogni organizzazione intergovernativa che ha fatto una dichiarazione in virtù del comma a), può dichiarare che, nonostante l’articolo 7.1),
 nessuna domanda può fare l’oggetto di una divisione.
 
-2) [Una sola procura per più domande o registrazioni] Ogni Stato o ogni organizzazione intergovernativa può dichiarare che, nonostante l’articolo 4.3)b), una procura
+2) Una sola procura per più domande o registrazioni Ogni Stato o ogni organizzazione intergovernativa può dichiarare che, nonostante l’articolo 4.3)b), una procura
 si può riferire ad una sola domanda o ad una sola registrazione.
-3) [Divieto di richiedere un’autentificazione della firma di una procura e della firma
-di una domanda] Ogni Stato o ogni organizzazione intergovernativa può dichiarare
+3) Divieto di richiedere un’autentificazione della firma di una procura e della firma
+di una domanda Ogni Stato o ogni organizzazione intergovernativa può dichiarare
 che, nonostante l’articolo 8.4), venga richiesto che la firma di una procura o la firma
 di una domanda da parte del depositante sia attestata, riconosciuta conforme da un
 pubblico ufficiale, autenticata, legalizzata o certificata in altra maniera.
-4) [Richiesta unica per più domande o registrazioni relative a un cambiamento di
-nome o d’indirizzo, ad un cambiamento di titolare o alla rettifica di un errore] Ogni
+4) Richiesta unica per più domande o registrazioni relative a un cambiamento di
+nome o d’indirizzo, ad un cambiamento di titolare o alla rettifica di un errore Ogni
 Stato o ogni organizzazione intergovernativa può dichiarare che, nonostante l’articolo 10.1)e), 2) e 3), l’articolo 11.1)h) e 3), come pure l’articolo 12.1)e) e 2), una
 richiesta d’iscrizione di un cambiamento di nome o d’indirizzo, una richiesta
 d’iscrizione di un cambiamento di titolare o una richiesta di rettifica di un errore
 possono riferirsi ad una sola domanda o ad una sola registrazione.
-5) [Consegna o presentazione, in caso di rinnovo di una dichiarazione o di una
-dichiarazione o di una prova riguardante l’uso] Ogni Stato o ogni organizzazione
+5) Consegna o presentazione, in caso di rinnovo di una dichiarazione o di una
+dichiarazione o di una prova riguardante l’uso Ogni Stato o ogni organizzazione
 intergovernativa può dichiarare che, nonostante l’articolo 13.4)iii), richiederà in caso
 di rinnovo, la presentazione di una dichiarazione o di una prova relative all’uso del
 marchio.
-6) [Esame quanto al contenuto in caso di rinnovo] Ogni Stato o ogni organizzazione
+6) Esame quanto al contenuto in caso di rinnovo Ogni Stato o ogni organizzazione
 intergovernativa può dichiarare che, nonostante l’articolo 13.6), l’ufficio può, al
 momento del primo rinnovo di una registrazione che si riferisce a dei servizi, esaminare questa registrazione quanto al contenuto; tuttavia, tale esame si limiterà ad
 eliminare le registrazioni multiple, risultanti da domande depositate durante un
 periodo di sei mesi dopo l’entrata in vigore della legislazione di questo Stato o
 organizzazione che ha istituito, prima dell’entrata in vigore del presente trattato, la
 possibilità di registrare marchi di servizi.
-7) [Disposizioni comuni]
+7) Disposizioni comuni
 
 20
 
@@ -1149,7 +1149,7 @@ Diritto dei marchi. Tratt.
 
 0.232.112.1
 
-8) [Perdita di validità della dichiarazione]
+8) Perdita di validità della dichiarazione
 a)
 
 Su riserva del comma c), ogni dichiarazione fatta in virtù dei paragrafi 1) a
@@ -1171,7 +1171,7 @@ virtù del paragrafo 7)c), o non ha perso la sua validità in virtù del comma a
 o b), prima del 28 ottobre 2004, tale dichiarazione perde la sua validità il
 28 ottobre 2004.
 
-9) [Condizioni e modalità per diventare Parte del trattato] Fino al 31 dicembre 1999,
+9) Condizioni e modalità per diventare Parte del trattato Fino al 31 dicembre 1999,
 ogni Stato che alla data dell’adozione del presente trattato, è membro dell’Unione
 internazionale per la protezione della proprietà industriale (Unione di Parigi) senza
 essere membro dell’Organizzazione può, nonostante l’articolo 19.1)i), diventare
@@ -1180,9 +1180,9 @@ Art. 23
 
 Denuncia del trattato
 
-1) [Notifica] Ogni Parte contraente può denunciare il presente trattato a mezzo di
+1) Notifica Ogni Parte contraente può denunciare il presente trattato a mezzo di
 una notifica indirizzata al Direttore generale.
-2) [Validità] La denuncia è valida un anno dopo la data in cui il Direttore generale
+2) Validità La denuncia è valida un anno dopo la data in cui il Direttore generale
 ha ricevuto la notifica. Essa non incide in alcun modo sull’applicazione del presente
 trattato alle domande che sono in istanza o ai marchi registrati, per quanto concerne
 la Parte contraente che denuncia il trattato, al momento della scadenza del termine di
@@ -1193,7 +1193,7 @@ Art. 24
 
 Lingue del trattato; firma
 
-1) [Testi originali; testi ufficiali]
+1) Testi originali; testi ufficiali
 a)
 
 Il presente trattato è firmato in un solo esemplare originale nelle lingue
@@ -1212,7 +1212,7 @@ altra Parte contraente interessata.
 
 Proprietà industriale
 
-2) [Termine per la firma] Il presente trattato rimane aperto alla firma presso la sede
+2) Termine per la firma Il presente trattato rimane aperto alla firma presso la sede
 dell’Organizzazione per la durata di un anno dopo l’adozione.
 Art. 25
 
@@ -1601,7 +1601,7 @@ Se il depositante è una persona giuridica, indicare:
 
 2.6
 
-Barrare questa casella se vi sono più depositanti; in tal caso, redigerne
+ Barrare questa casella se vi sono più depositanti; in tal caso, redigerne
 l’elenco su un foglio supplementare, e fornire per ciascuno di essi le
 indicazioni richieste ai punti 2.1 o 2.2, 2.3, 2.4 e 2.5.9
 
@@ -1611,11 +1611,11 @@ Rappresentante
 
 3.1
 
-Il depositante non è rappresentato.
+ Il depositante non è rappresentato.
 
 3.2
 
-Il depositante è rappresentato.
+ Il depositante è rappresentato.
 
 3.2.1
 
@@ -1636,29 +1636,29 @@ Numero(i) di telefono
 Numero(i) di telefax:
 (prefisso compreso)
 
-L’ufficio è già in possesso della procura.
+ L’ufficio è già in possesso della procura.
 Numero d’ordine: __________ 10
 
 3.2.3
 
-La procura è allegata.
+ La procura è allegata.
 
 3.2.4
 
-La procura verrà presentata più tardi.
+ La procura verrà presentata più tardi.
 
 3.2.5
 
-La procura non è necessaria.
+ La procura non è necessaria.
 
 4.
+
+Domicilio eletto11
 
 9
 
 10
 11
-
-Domicilio eletto11
 
 Se sul foglio supplementare è indicato più di un depositante con indirizzi differenti ma
 nessun rappresentante, l’indirizzo da utilizzare per la corrispondenza dev’essere
@@ -1681,7 +1681,7 @@ Proprietà industriale
 5.
 
 Rivendicazione di priorità
-Il depositante rivendica la seguente priorità:
+ Il depositante rivendica la seguente priorità:
 
 5.1
 
@@ -1702,11 +1702,11 @@ priorità13
 
 5.4.1
 
-è allegata.
+ è allegata.
 
 5.4.2
 
-verrà inoltrata entro 3 mesi a decorrere dalla data di deposito della
+ verrà inoltrata entro 3 mesi a decorrere dalla data di deposito della
 presente domanda.
 
 5.5
@@ -1715,16 +1715,16 @@ La traduzione della copia certificata conforme
 
 5.5.1
 
-è allegata.
+ è allegata.
 
 5.5.2
 
-verrà inoltrata entro 3 mesi dalla data di deposito della presente
+ verrà inoltrata entro 3 mesi dalla data di deposito della presente
 domanda.
 
 5.5.6
 
-Barrare questa casella se la priorità viene rivendicata sulla base di più
+ Barrare questa casella se la priorità viene rivendicata sulla base di più
 depositi; in tal caso, redigerne l’elenco su di un foglio supplementare, e
 fornire per ciascuno di essi le indicazioni richieste ai numeri 5.1, 5.2,
 5.3, 5.4 e 5.5 e i rispettivi prodotti o servizi.
@@ -1732,7 +1732,7 @@ fornire per ciascuno di essi le indicazioni richieste ai numeri 5.1, 5.2,
 6.
 
 Registrazione(i) nel Paese (ufficio) d’origine14
-Il certificato o i certificati di registrazione nel Paese (ufficio) d’origine
+ Il certificato o i certificati di registrazione nel Paese (ufficio) d’origine
 sono allegati.
 
 12
@@ -1760,7 +1760,7 @@ Diritto dei marchi. Tratt.
 7.
 
 Protezione risultante da una presentazione ad un’esposizione
-Barrare questa casella se il depositante desidera beneficiare di una
+ Barrare questa casella se il depositante desidera beneficiare di una
 protezione risultante dalla presentazione ad un’esposizione di prodotti
 o servizi. In tal caso, fornire precisazioni su un foglio supplementare.
 
@@ -1771,12 +1771,12 @@ Riproduzione del marchio
 
 8.1
 
-Il depositante desidera che l’ufficio registri e pubblichi il marchio nei
+ Il depositante desidera che l’ufficio registri e pubblichi il marchio nei
 caratteri standard usati da quest’ultimo.15
 
 8.2
 
-Si rivendica il colore quale elemento distintivo del marchio.
+ Si rivendica il colore quale elemento distintivo del marchio.
 
 8.2.1
 
@@ -1803,8 +1803,8 @@ Proprietà industriale
 (Formulario n. 1, pag. 5)
 8.3
 
-Si tratta di un marchio tridimensionale.
-si allegano _______16immagini differenti del marchio
+ Si tratta di un marchio tridimensionale.
+ si allegano _______16immagini differenti del marchio
 
 8.4
 
@@ -1828,7 +1828,7 @@ Il marchio o una parte del marchio sono tradotti come segue:
 
 Prodotti o servizi
 Nome dei prodotti o dei servizi:19
-Barrare questa casella se lo spazio previsto più sopra non è sufficiente;
+ Barrare questa casella se lo spazio previsto più sopra non è sufficiente;
 in tal caso, indicare il nome dei prodotti o dei servizi su un foglio
 supplementare.
 
@@ -1839,11 +1839,11 @@ marchio; prova dell’uso effettivo
 
 12.1
 
-Barrare questa casella se si allega una dichiarazione.
+ Barrare questa casella se si allega una dichiarazione.
 
 12.2
 
-Barrare questa casella se si allega una prova dell’uso effettivo.
+ Barrare questa casella se si allega una prova dell’uso effettivo.
 
 16
 
@@ -1874,7 +1874,7 @@ Diritto dei marchi. Tratt.
 13.
 
 Condizioni riguardanti le lingue
-Barrare questa casella se lo spazio previsto più sopra non è Barrare
+ Barrare questa casella se lo spazio previsto più sopra non è Barrare
 questa casella se si acclude un allegato riguardante l’adempimento di
 ogni condizione applicabile riguardante le lingue nei confronti
 dell’ufficio.20
@@ -1889,16 +1889,16 @@ Nome della persona fisica che firma o di cui viene usato il sigillo:
 
 14.2
 
-Barrare la relativa casella a seconda che sia apposta la firma o sia
+ Barrare la relativa casella a seconda che sia apposta la firma o sia
 utilizzato il sigillo da parte del o a nome del:
 
 14.2.1
 
-depositante.
+ depositante.
 
 14.2.2
 
-rappresentante.
+ rappresentante.
 
 14.3
 
@@ -1923,7 +1923,7 @@ Modo di pagamento:
 16.
 
 Fogli supplementari e allegati
-Barrare questa casella se si accludono allegati o fogli supplementari;
+ Barrare questa casella se si accludono allegati o fogli supplementari;
 indicare il numero totale dei fogli e degli allegati:
 
 20
@@ -1997,12 +1997,12 @@ Questa procura si riferisce:
 
 4.1
 
-a tutte le domande e registrazioni esistenti o future della persona che ha
+ a tutte le domande e registrazioni esistenti o future della persona che ha
 nominato il rappresentante, fatte salve le eccezioni eventuali menzionate su un foglio supplementare.
 
 4.2
 
-alle domande o alle registrazioni seguenti:
+ alle domande o alle registrazioni seguenti:
 
 4.2.1
 
@@ -2019,30 +2019,31 @@ alle registrazioni con i seguenti numeri:
 
 4.2.4
 
+ Se lo spazio previsto ai punti 4.2.1, 4.2.2 o 4.2.3 non è sufficiente,
+barrare questa casella e fornire le indicazioni su di un foglio supplementare.
+
 5.
 
-Se lo spazio previsto ai punti 4.2.1, 4.2.2 o 4.2.3 non è sufficiente,
-barrare questa casella e fornire le indicazioni su di un foglio supplementare.
 Portata della procura
 
 5.1
 
-Barrare questa casella se il diritto del rappresentante ad agire in quanto
+ Barrare questa casella se il diritto del rappresentante ad agire in quanto
 tale si estende a tutti gli atti della procedura, ivi compresi i seguenti
 atti, se la persona che nomina il rappresentante è un depositante o un
 titolare:
 
 5.1.1
 
-ritiro della(e) domanda(e)
+ ritiro della(e) domanda(e)
 
 5.1.2
 
-rinuncia alla(e) registrazione(i)
+ rinuncia alla(e) registrazione(i)
 
 5.2
 
-Barrare questa casella, se il diritto del rappresentante ad agire in quanto
+ Barrare questa casella, se il diritto del rappresentante ad agire in quanto
 tale non si estende a tutti gli atti della procedura e indicare qui o su un
 foglio supplementare gli atti ai quali non si estendono i poteri del
 rappresentante:
@@ -2087,7 +2088,7 @@ Firma o sigillo:
 7.
 
 Fogli supplementari e allegati
-Barrare questa casella se vengono acclusi fogli supplementari o allegati
+ Barrare questa casella se vengono acclusi fogli supplementari o allegati
 e indicare il numero totale dei fogli e degli allegati:
 
 Modello del formulario internazionale n. 3
@@ -2130,7 +2131,7 @@ Diritto dei marchi. Tratt.
 2.3
 
 Numero delle domande:27
-Se lo spazio previsto al punto 2.1 o 2.2 non è sufficiente, barrare questa
+ Se lo spazio previsto al punto 2.1 o 2.2 non è sufficiente, barrare questa
 casella e fornire le indicazioni su un foglio supplementare.
 
 (Formulario numero 3, pag. 2)
@@ -2155,12 +2156,12 @@ Indirizzo (compresi il codice d’avviamento postale e il Paese):
 Numero(i) di telefono
 (prefisso compreso)
 
-3.4
-
 Numero(i) di telefax:
 (prefisso compreso)
 
-Barrare questa casella se vi sono più titolari o depositanti; in tal caso
+3.4
+
+ Barrare questa casella se vi sono più titolari o depositanti; in tal caso
 redigerne l’elenco su un foglio supplementare e fornire, per ciascuno di
 essi, le indicazioni richieste ai punti 3.1 o 3.2 e 3.3.
 
@@ -2205,8 +2206,6 @@ registrazioni alle quali si riferisce la presente richiesta.
 
 0.232.112.1
 
-Proprietà industriale
-
 5.
 
 Domicilio eletto
@@ -2220,10 +2219,12 @@ Indicazione del o dei cambiamenti
 Elementi da modificare:
 Elementi modificati:30
 
+Proprietà industriale
+
 (Formulario n. 3, pag. 3)
 6.2
 
-Barrare questa casella se lo spazio soprastante previsto non è
+ Barrare questa casella se lo spazio soprastante previsto non è
 sufficiente; in tal caso, indicare su un foglio supplementare gli elementi
 da modificare o modificati.
 
@@ -2242,11 +2243,11 @@ utilizzato il sigillo, da parte o a nome del
 
 7.2.1
 
-titolare o depositante.
+ titolare o depositante.
 
 7.2.2
 
-rappresentante.
+ rappresentante.
 
 7.3
 
@@ -2272,7 +2273,7 @@ Modo di pagamento:
 9.
 
 Fogli supplementari e allegati
-Barrare questa casella se sono acclusi fogli supplementari o allegati;
+ Barrare questa casella se sono acclusi fogli supplementari o allegati;
 indicare il numero totale dei fogli e degli allegati:
 
 29
@@ -2318,19 +2319,22 @@ Numero delle registrazioni:
 Numero delle domande:33
 
 2.3
+
+ Se lo spazio previsto al punto 2.1 o 2.2 non è sufficiente, barrare questa
+casella e fornire le indicazioni su un foglio supplementare.
+
 3.
+
+Prodotti o servizi interessati dal cambiamento
+
 3.1
 
-31
-32
-33
-
-Se lo spazio previsto al punto 2.1 o 2.2 non è sufficiente, barrare questa
-casella e fornire le indicazioni su un foglio supplementare.
-Prodotti o servizi interessati dal cambiamento
-Barrare questa casella se il cambiamento interessa tutti i prodotti o
+ Barrare questa casella se il cambiamento interessa tutti i prodotti o
 servizi elencati nelle domande o registrazioni menzionate alla
 rubrica 2.
+
+31
+
 Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
 il numero di riferimento attribuito dal mandatario alla presente richiesta.
 Indicare eventualmente il numero di riferimento attribuito dal titolare o dal depositante o
@@ -2345,6 +2349,9 @@ cui, a conoscenza del depositante o del suo rappresentante, l’ufficio ha ricev
 domanda e da un numero di identificazione attribuito alla domanda dal depositante o
 dal suo rappresentante.
 
+32
+33
+
 39
 
 0.232.112.1
@@ -2354,7 +2361,7 @@ Proprietà industriale
 (Formulario n. 4, pag. 2)
 3.2
 
-Barrare questa casella se la rubrica 2 menziona una sola domanda o
+ Barrare questa casella se la rubrica 2 menziona una sola domanda o
 una sola registrazione e se solo alcuni dei prodotti o dei servizi elencati
 in questa domanda o in questa registrazione sono interessati dal
 cambiamento e indicare i prodotti o i servizi che devono apparire nella
@@ -2364,7 +2371,7 @@ registrazione del depositante o del titolare):
 
 3.3
 
-Barrare questa casella se la rubrica 2 menziona più domande o
+ Barrare questa casella se la rubrica 2 menziona più domande o
 registrazioni e se, per almeno una di queste domande o registrazioni,
 il cambiamento non riguarda la totalità dei prodotti o dei servizi
 elencati. In tal caso, indicare su un foglio supplementare, separatamente per ogni domanda o registrazione, se il cambiamento riguarda la
@@ -2373,50 +2380,52 @@ domande o le registrazioni nelle quali sono interessati dal cambiamento
 solamente alcuni prodotti o servizi, procedere come per il punto 3.2.
 
 4.
-4.1
 
 Base del cambiamento di titolare
-Il cambiamento di titolare risulta da un contratto.
+
+4.1
+
+ Il cambiamento di titolare risulta da un contratto.
 Si allega uno dei seguenti documenti:
 
 4.1.1
 
-una copia del contratto certificato conforme all’originale.
+ una copia del contratto certificato conforme all’originale.
 
 4.1.2
 
-un estratto del contratto certificato conforme all’originale.
+ un estratto del contratto certificato conforme all’originale.
 
 4.1.3
 
-un certificato di cessione.
+ un certificato di cessione.
 
 4.1.4
 
-un documento di cessione.
+ un documento di cessione.
 
 4.2
 
-Il cambiamento di titolare è il risultato di una fusione.
+ Il cambiamento di titolare è il risultato di una fusione.
 Si allega una copia certificata conforme all’originale del seguente
 documento, quale prova della fusione:
 
 4.2.1
 
-un estratto del registro di commercio.
+ un estratto del registro di commercio.
 
 4.2.2
 
-altro documento rilasciato dall’autorità competente.
+ altro documento rilasciato dall’autorità competente.
 
 4.3
 
-Il cambiamento di titolare non risulta né da un contratto né da una
+ Il cambiamento di titolare non risulta né da un contratto né da una
 fusione.
 
 4.3.1
 
-Si allega una copia, certificata conforme all’originale di un documento
+ Si allega una copia, certificata conforme all’originale di un documento
 che apporta la prova del cambiamento.
 
 40
@@ -2452,14 +2461,14 @@ Numero(i) di telefax:
 
 5.4
 
-Barrare questa casella se il cambiamento interessa più titolari o
+ Barrare questa casella se il cambiamento interessa più titolari o
 depositanti; in tal caso, redigerne l’elenco su un foglio supplementare e
 fornire per ognuno di essi, le indicazioni richieste ai punti 5.1 o 5.2 e
 5.3.
 
 5.5
 
-Barrare questa casella se il titolare o il depositante, o uno dei titolari o
+ Barrare questa casella se il titolare o il depositante, o uno dei titolari o
 uno dei depositanti ha cambiato il nome o l’indirizzo senza domandare
 l’iscrizione di tale cambiamento, e allegare un documento che dimostri
 che la persona che ha trasferito la titolarità e il titolare o il depositante
@@ -2550,7 +2559,7 @@ Se il nuovo proprietario è una persona giuridica indicare
 
 8.6
 
-Barrare questa casella se vi sono più nuovi proprietari; in tal caso,
+ Barrare questa casella se vi sono più nuovi proprietari; in tal caso,
 redigerne l’elenco su un foglio supplementare, e fornire per ciascuno di
 essi le indicazioni richieste ai punti 8.1 o 8.2, 8.3, 8.4 e 8.5.40
 
@@ -2560,13 +2569,15 @@ Rappresentante del nuovo proprietario
 
 9.1
 
-Il nuovo proprietario non è rappresentato.
+ Il nuovo proprietario non è rappresentato.
 
 9.2
 
-Il nuovo proprietario è rappresentato.
+ Il nuovo proprietario è rappresentato.
 
 9.2.1
+
+Identità del rappresentante
 
 37
 38
@@ -2574,8 +2585,6 @@ Il nuovo proprietario è rappresentato.
 40
 
 42
-
-Identità del rappresentante
 
 I nomi da indicare alle lettere a) e b) sono sia i nomi completi del nuovo proprietario che i
 nomi usati abitualmente da quest’ultimo.
@@ -2606,20 +2615,20 @@ Numero(i) di telefax:
 
 9.2.2
 
-La procura è già stata trasmessa all’ufficio
+ La procura è già stata trasmessa all’ufficio
 numero d’ordine _______ 41
 
 9.2.3
 
-La procura è allegata.
+ La procura è allegata.
 
 9.2.4
 
-La procura verrà trasmessa ad una data ulteriore.
+ La procura verrà trasmessa ad una data ulteriore.
 
 9.2.5
 
-La procura non è necessaria.
+ La procura non è necessaria.
 
 10.
 
@@ -2640,15 +2649,15 @@ utilizzato da parte e per conto del:
 
 11.2.1
 
-titolare o depositante.
+ titolare o depositante.
 
 11.2.2
 
-nuovo proprietario.
+ nuovo proprietario.
 
 11.2.3
 
-rappresentante.
+ rappresentante.
 
 11.3
 
@@ -2693,7 +2702,7 @@ Proprietà industriale
 13.
 
 Fogli supplementari e allegati
-Barrare questa casella se sono acclusi fogli supplementari o allegati e
+ Barrare questa casella se sono acclusi fogli supplementari o allegati e
 indicare il numero totale dei fogli e degli allegati:
 
 44
@@ -2731,21 +2740,23 @@ Numero delle registrazioni:
 Numero delle domande:43
 
 2.3
+
+ Barrare questa casella se lo spazio previsto al punto 2.1 o 2.2 non è
+sufficiente e fornire le indicazioni su un foglio supplementare.
+
 3.
 
-Barrare questa casella se lo spazio previsto al punto 2.1 o 2.2 non è
-sufficiente e fornire le indicazioni su un foglio supplementare.
 Prodotti o servizi interessati dalla cessione
 
 3.1
 
-Barrare questa casella se lo spazio previsto al punto 2.1 o 2.2 non è
+ Barrare questa casella se lo spazio previsto al punto 2.1 o 2.2 non è
 Barrare questa casella se la cessione interessa tutti i prodotti o servizi
 elencati nelle domande o registrazioni menzionate alla rubrica 2.
 
 3.2
 
-Barrare questa casella se la rubrica 2 menziona una sola domanda o
+ Barrare questa casella se la rubrica 2 menziona una sola domanda o
 registrazione e se solamente alcuni dei prodotti o dei servizi elencati in
 questa domanda o in questa registrazione sono interessati dalla
 cessione e indicare i prodotti o i servizi interessati dalla cessione:
@@ -2771,7 +2782,7 @@ Proprietà industriale
 (Formulario n. 5, pag. 2)
 3.3
 
-Barrare questa casella se la rubrica 2 menziona più domande o
+ Barrare questa casella se la rubrica 2 menziona più domande o
 registrazioni e se, per almeno una di queste domande o registrazioni, la
 cessione non ha interessato la totalità dei prodotti o dei servizi elencati.
 In tal caso, indicare su di un foglio supplementare, separatamente per
@@ -2801,12 +2812,12 @@ Indirizzo (compresi il codice d’avviamento postale e il Paese):
 Numero(i) di telefono
 (prefisso compreso)
 
-4.4
-
 Numero(i) di telefax:
 (prefisso compreso)
 
-Barrare questa casella in caso di più cedenti; in tal caso, redigerne
+4.4
+
+ Barrare questa casella in caso di più cedenti; in tal caso, redigerne
 l’elenco su un foglio supplementare e fornire per ciascuno di essi, le
 indicazioni richieste ai punti 4.1 o 4.2 e 4.3.
 
@@ -2856,12 +2867,12 @@ Indirizzo (compresi il codice d’avviamento postale e il Paese):
 Numero(i) di telefono
 (prefisso compreso)
 
-5.4
-
 Numero(i) di telefax:
 (prefisso compreso)
 
-Barrare questa casella se vi sono più cedenti; in tal caso, redigerne
+5.4
+
+ Barrare questa casella se vi sono più cedenti; in tal caso, redigerne
 l’elenco su un foglio supplementare e fornire per ciascuno di essi le
 indicazioni richieste ai punti 5.1 o 5.2 e 5.3.
 
@@ -2908,7 +2919,7 @@ Fogli supplementari e allegati
 
 5.4
 
-Barrare questa casella in caso di più cedenti; in tal caso, redigerne
+ Barrare questa casella in caso di più cedenti; in tal caso, redigerne
 l’elenco Barrare questa casella se si accludono fogli supplementari o
 allegati e indicare il numero totale dei fogli e degli allegati:
 
@@ -2956,12 +2967,12 @@ Prodotti o servizi interessati dalla cessione
 
 3.1
 
-Barrare questa casella se la cessione interessa tutti i prodotti o servizi
+ Barrare questa casella se la cessione interessa tutti i prodotti o servizi
 elencati nelle domande o registrazioni menzionate alla rubrica 2.
 
 3.2
 
-Barrare questa casella se la rubrica 2 menziona una sola domanda o
+ Barrare questa casella se la rubrica 2 menziona una sola domanda o
 registrazione e se la cessione riguarda solamente alcuni dei prodotti o
 dei servizi elencati in questa domanda o in questa registrazione e
 indicare i prodotti o i servizi che sono interessati dalla cessione:
@@ -2987,7 +2998,7 @@ Diritto dei marchi. Tratt.
 (Formulario n. 6, pag. 2)
 3.3
 
-Barrare questa casella se alla rubrica 2 sono menzionate più domande o
+ Barrare questa casella se alla rubrica 2 sono menzionate più domande o
 registrazioni e se, per almeno una di queste domande o registrazioni, la
 cessione non riguarda la totalità dei prodotti o dei servizi elencati. In
 tal caso, indicare su un foglio supplementare, per ogni domanda o
@@ -3021,7 +3032,7 @@ Numero(i) di telefono
 Numero(i) di telefax:
 (prefisso compreso)
 
-Barrare questa casella se vi sono più cedenti; in tal caso, redigerne
+ Barrare questa casella se vi sono più cedenti; in tal caso, redigerne
 l’elenco su un foglio supplementare e fornire per ciascuno di essi,
 le indicazioni richieste ai punti 4.1 o 4.2 e 4.3.
 
@@ -3071,21 +3082,22 @@ Indirizzo (compresi il codice d’avviamento postale e il Paese):
 Numero(i) di telefono
 (prefisso compreso)
 
-5.4
-
-6.
-
 Numero(i) di telefax:
 (prefisso compreso)
 
-Barrare questa casella in caso di pluralità di cessionari; in tal caso,
+5.4
+
+ Barrare questa casella in caso di pluralità di cessionari; in tal caso,
 redigerne l’elenco su un foglio supplementare e fornire per ciascuno di
 essi le indicazioni richieste ai punti 5.1 o 5.2 e 5.3.
+
+6.
+
 Indicazioni ulteriori (si veda qui di seguito l’allegato del presente
 formulario)
 (La comunicazione di una o l’altra di queste indicazioni è facoltativa ai fini
 dell’iscrizione del cambiamento di titolare)
-Barrare questa casella se si utilizza l’allegato.
+ Barrare questa casella se si utilizza l’allegato.
 
 7.
 
@@ -3128,9 +3140,9 @@ Firma(e) o sigillo(i):
 8.
 
 Fogli supplementari e allegati
-Barrare questa casella se si allegano fogli supplementari o allegati e
+ Barrare questa casella se si allegano fogli supplementari o allegati e
 indicare il numero totale dei fogli e degli allegati:
-Barrare questa casella se si acclude un allegato e indicare il numero
+ Barrare questa casella se si acclude un allegato e indicare il numero
 delle pagine dell’allegato e il numero degli eventuali fogli supplementari che accompagnano l’allegato:
 
 50
@@ -3146,13 +3158,13 @@ Indicazioni ulteriori relative a un documento di cessione
 A. Cessione dell’avviamento o dell’impresa
 a)
 
-Barrare questa casella se la cessione è effettuata con l’impresa o con il
+ Barrare questa casella se la cessione è effettuata con l’impresa o con il
 relativo avviamento per tutti i prodotti o servizi elencati nella domanda o
 nella registrazione menzionata alla rubrica 2 del documento di cessione.
 
 b)
 
-Barrare questa casella, se la rubrica 2 del documento di cessione menziona
+ Barrare questa casella, se la rubrica 2 del documento di cessione menziona
 una sola domanda o una sola registrazione, e se la cessione è effettuata con
 l’impresa o con il relativo avviamento solamente per alcuni dei prodotti o
 servizi elencati in tale domanda o registrazione e indicare i prodotti o i
@@ -3160,7 +3172,7 @@ servizi per i quali la cessione comprende l’impresa e l’avviamento relativo.
 
 c)
 
-Barrare questa casella se la rubrica 2 del documento di cessione menziona
+ Barrare questa casella se la rubrica 2 del documento di cessione menziona
 più domande o registrazioni e se, per almeno una di queste, la cessione è
 effettuata con l’impresa o con il relativo avviamento per una parte dei
 prodotti o servizi elencati. In tal caso, indicare su di un foglio supplementare, separatamente per ogni domanda o registrazione, se la cessione è
@@ -3173,14 +3185,14 @@ B. Cessione di diritti risultanti dall’uso
 I diritti risultanti dall’uso del marchio vengono ceduti
 a)
 
-per tutte le registrazioni e per tutte le domande
+ per tutte le registrazioni e per tutte le domande
 
 b)
 
-solo per le seguenti registrazioni o domande:
+ solo per le seguenti registrazioni o domande:
 
 C. Cessione del diritto ad iniziare un’azione giudiziaria
-Il cessionario ha il diritto ad iniziare un’azione giudiziaria per ogni violazione
+ Il cessionario ha il diritto ad iniziare un’azione giudiziaria per ogni violazione
 commessa precedentemente.
 
 51
@@ -3193,26 +3205,26 @@ Proprietà industriale
 D. Contropartita
 a)
 
-La cessione è effettuata contro il pagamento di una somma di denaro.
+ La cessione è effettuata contro il pagamento di una somma di denaro.
 
 b)
 
-La cessione è effettuata a mezzo di una somma di denaro e di ogni altra
+ La cessione è effettuata a mezzo di una somma di denaro e di ogni altra
 valida contropartita.
 
 c)
 
-Il cedente conferma di aver ricevuto la contropartita sopra citata.
+ Il cedente conferma di aver ricevuto la contropartita sopra citata.
 
 E. Data effettiva della cessione
 a)
 
-La cessione è valida alla data della firma del presente documento di
+ La cessione è valida alla data della firma del presente documento di
 cessione.
 
 b)
 
-La cessione è valida a decorrere dalla data seguente:__________________
+ La cessione è valida a decorrere dalla data seguente:__________________
 
 52
 
@@ -3248,7 +3260,7 @@ Numeri delle registrazioni:
 2.2
 
 Numeri delle domande:55
-Se lo spazio previsto al punto 2.1 o 2.2 non è sufficiente, barrare questa
+ Se lo spazio previsto al punto 2.1 o 2.2 non è sufficiente, barrare questa
 casella e fornire le indicazioni su un foglio supplementare.
 
 53
@@ -3296,12 +3308,12 @@ Indirizzo (compresi il codice d’avviamento postale e il Paese):
 Numero(i) di telefono
 (prefisso compreso)
 
-3.4
-
 Numero(i) di telefax:
 (prefisso compreso)
 
-Barrare questa casella in caso di più titolari o depositanti; in tal caso,
+3.4
+
+ Barrare questa casella in caso di più titolari o depositanti; in tal caso,
 redigerne l’elenco su un foglio supplementare e fornire per ciascuno di
 essi le indicazioni richieste ai punti 3.1 o 3.2 e 3.3.
 
@@ -3319,6 +3331,9 @@ Indirizzo (compresi il codice d’avviamento postale e il Paese):
 Numero(i) di telefono
 (prefisso compreso)
 
+Numero(i) di telefax:
+(prefisso compreso)
+
 4.3
 
 Numero d’ordine della procura:58
@@ -3333,23 +3348,16 @@ Indicazione degli errori e delle correzioni
 
 6.1
 
-Elementi da correggere:
+ Elementi da correggere:
 Elementi corretti:
 
 6.2
 
-56
-57
-58
-
-54
-
-Numero(i) di telefax:
-(prefisso compreso)
-
-Barrare questa casella se lo spazio soprastante previsto non è
+ Barrare questa casella se lo spazio soprastante previsto non è
 sufficiente; in tal caso indicare gli elementi da correggere e quelli
 corretti su un foglio supplementare.
+
+56
 
 I nomi da indicare alle lettere a) e b) sono quelli che figurano nelle domande o sono
 iscritti nelle registrazioni, alle quali si riferisce la presente richiesta.
@@ -3357,6 +3365,11 @@ I nomi da indicare alle lettere a) e b) sono quelli che figurano nelle domande o
 iscritti nelle registrazioni, alle quali si riferisce la presente richiesta.
 Non indicare nulla se alla procura non è ancora stato attribuito un numero d’ordine o se
 tale numero non è ancora noto al titolare o al depositante o al suo rappresentante.
+
+57
+58
+
+54
 
 Diritto dei marchi. Tratt.
 
@@ -3378,11 +3391,11 @@ sia usato dal o a nome del:
 
 7.2.1
 
-titolare o depositante.
+ titolare o depositante.
 
 7.2.2
 
-rappresentante.
+ rappresentante.
 
 7.3
 
@@ -3408,7 +3421,7 @@ Modo di pagamento:
 9.
 
 Fogli supplementari e allegati
-Barrare questa casella se sono acclusi fogli supplementari o allegati e
+ Barrare questa casella se sono acclusi fogli supplementari o allegati e
 indicare il numero totale di tali fogli e allegati:
 
 55
@@ -3487,12 +3500,12 @@ Indirizzo (compresi il codice d’avviamento postale e il Paese):
 Numero(i) di telefono
 (prefisso compreso)
 
-3.4
-
 Numero(i) di telefax:
 (prefisso compreso)
 
-Barrare questa casella se vi sono più titolari; in tal caso, redigerne
+3.4
+
+ Barrare questa casella se vi sono più titolari; in tal caso, redigerne
 l’elenco su un foglio supplementare e fornire per ciascuno di essi le
 indicazioni richieste ai punti 3.1 o 3.2 e 3.3.
 
@@ -3510,6 +3523,9 @@ Indirizzo (compresi il codice d’avviamento postale e il Paese):
 Numero(i) di telefono
 (prefisso compreso)
 
+Numero(i) di telefax:
+(prefisso compreso)
+
 4.3
 
 Numero d’ordine della procura:63
@@ -3522,30 +3538,31 @@ Domicilio eletto del titolare
 
 Prodotti o servizi64
 
-Numero(i) di telefax:
-(prefisso compreso)
-
 6.1
 
-Il rinnovo è richiesto per tutti i prodotti o servizi ai quali si riferisce la
+ Il rinnovo è richiesto per tutti i prodotti o servizi ai quali si riferisce la
 registrazione.
 
 6.2
 
-Il rinnovo è richiesto unicamente per i seguenti prodotti o servizi ai
+ Il rinnovo è richiesto unicamente per i seguenti prodotti o servizi ai
 quali si riferisce la registrazione:65
 
 6.3
 
-Il rinnovo è richiesto per tutti i prodotti o servizi ai quali si riferisce la
+ Il rinnovo è richiesto per tutti i prodotti o servizi ai quali si riferisce la
 registrazione, ad eccezione dei seguenti:66
 
 6.4
 
-Barrare questa casella se lo spazio previsto non è sufficiente e
+ Barrare questa casella se lo spazio previsto non è sufficiente e
 utilizzare un foglio supplementare.
 
 63
+64
+65
+
+66
 
 Lasciare libera questa casella se alla procura non è ancora stato attribuito un numero
 d’ordine o se il titolare o il rappresentante non ne sono ancora a conoscenza.
@@ -3559,11 +3576,6 @@ I prodotti o servizi per i quali non è richiesto il rinnovo devono essere raggr
 appartengono a più classi della classificazione di Nizza, secondo le classi di tale
 classificazione, iniziando con l’indicazione del numero della classe corrispondente e
 devono essere presentati secondo l’ordine delle classi di detta classificazione.
-
-64
-65
-
-66
 
 57
 
@@ -3582,7 +3594,7 @@ acconsente. Di conseguenza, il presente punto non può essere completato
 se la Parte contraente, il cui ufficio è l’ufficio indicato alla prima pagina
 della presente richiesta di rinnovo, non acconsente che una richiesta di
 rinnovo sia depositata da una persona diversa dal titolare o dal rappresentante del titolare.
-Barrare questa casella se la presente richiesta di rinnovo viene depositata da una persona diversa dal titolare o dal rappresentante del titolare.
+ Barrare questa casella se la presente richiesta di rinnovo viene depositata da una persona diversa dal titolare o dal rappresentante del titolare.
 
 7.1
 
@@ -3619,15 +3631,15 @@ sigillo sia usato dal o a nome del:
 
 8.2.1
 
-titolare.
+ titolare.
 
 8.2.2
 
-rappresentante del titolare.
+ rappresentante del titolare.
 
 8.2.3
 
-persona di cui al punto 7.
+ persona di cui al punto 7.
 
 8.3
 
@@ -3659,7 +3671,7 @@ Modo di pagamento:
 10.
 
 Fogli supplementari
-Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
+ Barrare questa casella se sono acclusi dei fogli supplementari e indicare il numero totale di tali fogli:
 
 59
 
@@ -3667,7 +3679,7 @@ Barrare questa casella se sono acclusi dei fogli supplementari e indicare il num
 
 Proprietà industriale
 
-Campo d'applicazione il 3 settembre 200967
+Campo d'applicazione il 5 marzo 201267
 Stati partecipanti
 
 Ratifica
@@ -3677,11 +3689,14 @@ Australia
 Bahrein
 Bosnia e Erzegovina
 Ceca, Repubblica
+Cile
 Cipro
+Colombia
 Corea (Sud)
 Costa Rica
 Croazia
 Danimarca*
+Dominicana, Repubblica
 Egitto
 El Salvador
 Estonia
@@ -3691,6 +3706,7 @@ Giappone*
 Honduras
 Indonesia
 Irlanda
+Italia
 Kazakstan
 Kirghizistan
 Lettonia
@@ -3702,27 +3718,25 @@ Monaco
 Montenegro
 Nicaragua
 Oman
+Perù
 Regno Unito
 Isola di Man
 Romania
 Russia
 Serbia
-Slovacchia
-Slovenia
-Spagna*
-Sri Lanka*
-Stati Uniti
-Svizzera
 
 21 ottobre
 18 dicembre
 22 settembre
 3 aprile
+5 maggio
 17 gennaio
+13 gennaio
 25 novembre
 17 luglio
 4 aprile
 28 ottobre
+13 settembre
 7 luglio
 14 agosto
 7 ottobre
@@ -3732,6 +3746,7 @@ Svizzera
 22 gennaio
 5 giugno
 13 luglio
+26 gennaio
 7 agosto
 15 maggio
 28 settembre
@@ -3743,17 +3758,12 @@ Svizzera
 15 giugno
 22 giugno
 16 luglio
+6 agosto
 1° maggio
 1° maggio
 28 aprile
 11 febbraio
 15 giugno
-9 aprile
-26 febbraio
-17 dicembre
-6 marzo
-12 maggio
-1° febbraio
 
 67
 
@@ -3765,11 +3775,14 @@ Entrata in vigore
 2006 A
 2006
 1996
+2011 A
 1997
+2012 A
 2002 A
 2008
 2006 A
 1997
+2011
 1999 A
 2008 A
 2002 A
@@ -3779,6 +3792,7 @@ Entrata in vigore
 2008 A
 1997
 1999 A
+2011
 2002 A
 2002 A
 1999
@@ -3790,27 +3804,25 @@ Entrata in vigore
 1998 A
 2009 A
 2007 A
+2009 A
 1996
 1996
 1998 A
 1998
 1998 A
-1997
-2002
-1998
-1996 A
-2000
-1997
 
 21 gennaio
 18 marzo
 22 dicembre
 1° agosto
+5 agosto
 17 aprile
+13 aprile
 25 febbraio
 17 ottobre
 4 luglio
 28 gennaio
+13 dicembre
 7 ottobre
 14 novembre
 7 gennaio
@@ -3820,6 +3832,7 @@ Entrata in vigore
 22 aprile
 5 settembre
 13 ottobre
+26 aprile
 7 novembre
 15 agosto
 28 dicembre
@@ -3831,30 +3844,29 @@ Entrata in vigore
 3 giugno
 22 settembre
 16 ottobre
+6 novembre
 1° agosto
 1° agosto
 28 luglio
 11 maggio
 15 settembre
-9 luglio
-26 maggio
-17 marzo
-1° agosto
-12 agosto
-1° maggio
 
+RU 1997 2349, 2004 1131, 2006 4431, 2007 4671, 2009 5125 e 2012 1493.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 1998
 2007
 2006
 1996
+2011
 1997
+2012
 2003
 2008
 2006
 1998
+2011
 1999
 2008
 2003
@@ -3864,6 +3876,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2008
 1997
 1999
+2011
 2002
 2002
 1999
@@ -3875,17 +3888,12 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2006
 2009
 2007
+2009
 1996
 1996
 1998
 1998
 1998
-1997
-2002
-1999
-1996
-2000
-1997
 
 0.232.112.1
 
@@ -3896,12 +3904,24 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Slovacchia
+Slovenia
+Spagna*
+Sri Lanka*
+Stati Uniti
+Svizzera
 Trinidad e Tobago
 Turchia
 Ucraina
 Ungheria
 Uzbekistan
 
+9 aprile
+26 febbraio
+17 dicembre
+6 marzo
+12 maggio
+1° febbraio
 16 gennaio
 1° ottobre
 30 gennaio
@@ -3912,18 +3932,36 @@ Uzbekistan
 
 Entrata in vigore
 
+1997
+2002
+1998
+1996 A
+2000
+1997
 1998
 2004
 1996
 1998
 1998 A
 
+9 luglio
+26 maggio
+17 marzo
+1° agosto
+12 agosto
+1° maggio
 16 aprile
 1° gennaio
 1° agosto
 26 novembre
 4 settembre
 
+1997
+2002
+1999
+1996
+2000
+1997
 1998
 2005
 1996
@@ -3933,8 +3971,8 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
 possono consultare sul sito Internet della Organizzazione mondiale della proprietà
-intellettuale: www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+intellettuale: www.wipo.int/treaties/fr/ od ottenere alla Direzione del diritto internazionale
+pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
 
 61
 
