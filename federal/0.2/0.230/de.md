@@ -4,8 +4,8 @@ sr: "0.230"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/602_603_603"
 title: "Übereinkommen vom 14. Juli 1967 zur Errichtung der Weltorganisation für geistiges Eigentum"
 lang: "de"
-version: "2007-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20070305/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20070305-de-pdf-a.pdf"
+version: "2012-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20120305/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20120305-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Dezember 19692
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Januar 1970
 In Kraft getreten für die Schweiz am 26. April 1970
 
-(Stand am 5. März 2007)
+(Stand am 5. März 2012)
 
 Die Vertragsparteien –
 in dem Wunsch, zu einem besseren Verständnis und einer besseren Zusammenarbeit
@@ -76,14 +76,12 @@ iv) «Berner Übereinkunft» die Übereinkunft zum Schutz von Werken der Literat
 Fassungen6;
 v)
 
-«Pariser Verband» der durch die Pariser Verbandsübereinkunft errichtete
-internationale Verband;
+«Pariser Verband» der durch die Pariser Verbandsübereinkunft errichtete internationale Verband;
 
 vi) «Berner Verband» der durch die Berner Übereinkunft errichtete internationale Verband;
 vii) «Verbände» der Pariser Verband, die im Rahmen dieses Verbandes errichteten besonderen Verbände und Sonderabkommen, der Berner Verband sowie
 jede andere internationale Vereinbarung zur Förderung des Schutzes des
-geistigen Eigentums, deren Verwaltung durch die Organisation nach Artikel
-4 Ziffer iii) übernommen wird;
+geistigen Eigentums, deren Verwaltung durch die Organisation nach Artikel 4 Ziffer iii) übernommen wird;
 viii) «geistiges Eigentum » die Rechte betreffend
 – die Werke der Literatur, Kunst und Wissenschaft,
 – die Leistungen der ausübenden Künstler, die Tonträger und Funksendungen,
@@ -137,8 +135,7 @@ sie erfüllt die Verwaltungsaufgaben des Pariser Verbandes, der im Rahmen
 dieses Verbandes errichteten besonderen Verbände und des Berner Verbandes;
 
 iii) sie kann sich damit einverstanden erklären, die Verwaltung jeder anderen
-internationalen Vereinbarung zur Förderung des Schutzes des geistigen
-Eigentums zu übernehmen oder sich an einer solchen Verwaltung zu beteiligen;
+internationalen Vereinbarung zur Förderung des Schutzes des geistigen Eigentums zu übernehmen oder sich an einer solchen Verwaltung zu beteiligen;
 iv) sie unterstützt das Zustandekommen internationaler Vereinbarungen zur
 Förderung des Schutzes des geistigen Eigentums;
 v)
@@ -218,8 +215,7 @@ vi) beschliesst die Finanzvorschriften der Organisation;
 vii) bestimmt die Arbeitssprachen des Sekretariats unter Berücksichtigung der
 Praxis der Vereinten Nationen;
 viii) lädt die in Artikel 5 Absatz 2) Ziffer ii) bezeichneten Staaten ein, Vertragspartei dieses Übereinkommens zu werden;
-ix) bestimmt, welche Nichtmitgliedstaaten der Organisation, welche zwischenstaatlichen und welche internationalen nichtstaatlichen Organisationen zu
-ihren Sitzungen als Beobachter zugelassen werden;
+ix) bestimmt, welche Nichtmitgliedstaaten der Organisation, welche zwischenstaatlichen und welche internationalen nichtstaatlichen Organisationen zu ihren Sitzungen als Beobachter zugelassen werden;
 x)
 
 nimmt alle anderen im Rahmen dieses Übereinkommens zweckdienlichen
@@ -345,9 +341,8 @@ entsandt hat.
 2) Die Konferenz
 i)
 
-erörtert Fragen von allgemeinem Interesse auf dem Gebiet des geistigen
-Eigentums und kann Empfehlungen zu diesen Fragen beschliessen, wobei
-die Zuständigkeit und die Unabhängigkeit der Verbände zu wahren sind;
+erörtert Fragen von allgemeinem Interesse auf dem Gebiet des geistigen Eigentums und kann Empfehlungen zu diesen Fragen beschliessen, wobei die
+Zuständigkeit und die Unabhängigkeit der Verbände zu wahren sind;
 
 ii)
 
@@ -391,8 +386,7 @@ Ein Delegierter kann nur einen Staat vertreten und nur in dessen Namen abstimmen
 
 4) a)
 
-Die Konferenz tritt nach Einberufung durch den Generaldirektor zu derselben Zeit und an demselben Ort wie die Generalversammlung zu einer
-ordentlichen Tagung zusammen.
+Die Konferenz tritt nach Einberufung durch den Generaldirektor zu derselben Zeit und an demselben Ort wie die Generalversammlung zu einer ordentlichen Tagung zusammen.
 
 b)
 
@@ -422,9 +416,8 @@ Koordinierungsausschuss
 Es wird ein Koordinierungsausschuss gebildet, bestehend aus den Vertragsstaaten dieses Übereinkommens, die Mitglied des Exekutivausschusses des
 Pariser Verbandes, des Exekutivausschusses des Berner Verbandes oder beider Ausschüsse sind. Besteht jedoch einer dieser Exekutivausschüsse aus
 mehr als einem Viertel der Mitgliedländer der Versammlung, die ihn gewählt hat, so bestimmt dieser Ausschuss aus dem Kreis seiner Mitglieder die
-Staaten, die Mitglied des Koordinierungsausschusses sein sollen, in der
-Weise, dass ihre Zahl dieses Viertel nicht übersteigt; das Land, in dessen
-Hoheitsgebiet die Organisation ihren Sitz hat, bleibt bei der Berechnung dieses Viertels ausser Betracht.
+Staaten, die Mitglied des Koordinierungsausschusses sein sollen, in der Weise, dass ihre Zahl dieses Viertel nicht übersteigt; das Land, in dessen Hoheitsgebiet die Organisation ihren Sitz hat, bleibt bei der Berechnung dieses
+Viertels ausser Betracht.
 
 b)
 
@@ -451,16 +444,16 @@ Kreis der Mitgliedstaaten des Koordinierungsausschusses zu bestimmen.
 3) Der Koordinierungsausschuss
 i)
 
-äussert sich den Organen der Verbände, der Generalversammlung, der Konferenz und dem Generaldirektor gegenüber zu allen Verwaltungs- und
-Finanzfragen und zu allen anderen Fragen, die entweder für zwei oder mehrere Verbände oder für einen oder mehrere Verbände und die Organisation
-von gemeinsamem Interesse sind, und insbesondere zu Fragen des Haushaltsplans für die gemeinsamen Ausgaben der Verbände;
+äussert sich den Organen der Verbände, der Generalversammlung, der Konferenz und dem Generaldirektor gegenüber zu allen Verwaltungs- und Finanzfragen und zu allen anderen Fragen, die entweder für zwei oder mehrere
+Verbände oder für einen oder mehrere Verbände und die Organisation von
+gemeinsamem Interesse sind, und insbesondere zu Fragen des Haushaltsplans für die gemeinsamen Ausgaben der Verbände;
 
 ii)
 
 bereitet den Entwurf der Tagesordnung der Generalversammlung vor;
 
 iii) bereitet die Entwürfe der Tagesordnung, des Programms und des Haushaltsplans der Konferenz vor;
-iv) ... 13
+iv) …13
 v)
 
 13
@@ -619,26 +612,23 @@ iii) Beträge, die das Internationale Büro für Dienstleistungen auf dem Gebiet
 iv) Schenkungen, Vermächtnisse und Zuwendungen, die der Organisation
 für die unter Buchstabe a)bezeichneten Zwecke gewährt werden.
 
+10
+
+Weltorganisation
+
+0.230
+
 4) a)
 
 Jeder Vertragsstaat dieses Übereinkommens, der nicht Mitglied eines der
 Verbände ist, wird zur Bestimmung seines Beitrags zum Haushaltsplan der
-
-10
-
-0.230
-
-Weltorganisation
-
 Konferenz in eine Klasse eingestuft und zahlt seine Jahresbeiträge auf der
 Grundlage einer Zahl von Einheiten, die wie folgt festgesetzt wird:
-Klasse A 10
+Klasse A
+10
 Klasse B
-
 3
-
 Klasse C
-
 1
 
 b)
@@ -659,8 +649,7 @@ Die Beiträge werden am 1. Januar jedes Jahres fällig.
 
 e)
 
-Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der
-Finanzvorschriften übernommen.
+Wird der Haushaltsplan nicht vor Beginn eines neuen Rechnungsjahres beschlossen, so wird der Haushaltsplan des Vorjahres nach Massgabe der Finanzvorschriften übernommen.
 
 5) Jeder Vertragsstaat dieses Übereinkommens, der nicht Mitglied eines der Verbände ist und der mit der Zahlung seiner nach diesem Artikel zu leistenden Beiträge
 im Rückstand ist, sowie jeder Vertragsstaat dieses Übereinkommens, der Mitglied
@@ -716,7 +705,8 @@ Notifikation zu kündigen. Die Kündigung wird drei Jahre nach Ablauf des
 Jahres wirksam, in dem sie notifiziert worden ist.
 
 10) Die Rechnungsprüfung wird nach Massgabe der Finanzvorschriften von einem
-oder mehreren Mitgliedstaaten oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Generalversammlung bestimmt werden.
+oder mehreren Mitgliedstaaten oder von aussenstehenden Rechnungsprüfern vorgenommen, die mit ihrer Zustimmung von der Generalversammlung bestimmt
+werden.
 Art. 12
 
 Rechtsfähigkeit, Vorrechte und Immunitäten
@@ -782,8 +772,6 @@ Inkrafttreten des Übereinkommens
 Pariser Verbandes und sieben Mitgliedstaaten des Berner Verbandes eine der in
 Artikel 14 Absatz 1) vorgesehenen Handlungen vorgenommen haben, in Kraft,
 wobei ein Staat, der Mitglied beider Verbände ist, in beiden Gruppen gezählt wird.
-Zu diesem Zeitpunkt tritt dieses Übereinkommen auch für die Staaten in Kraft, die,
-ohne Mitglied eines der beiden Verbände zu sein, drei Monate vor diesem Zeitpunkt
 
 14
 15
@@ -797,6 +785,8 @@ SR 0.231.14
 
 Geistiges Eigentum
 
+Zu diesem Zeitpunkt tritt dieses Übereinkommen auch für die Staaten in Kraft, die,
+ohne Mitglied eines der beiden Verbände zu sein, drei Monate vor diesem Zeitpunkt
 oder früher eine der in Artikel 14 Absatz 1) vorgesehenen Handlungen vorgenommen haben.
 2) Für jeden anderen Staat tritt dieses Übereinkommen drei Monate nach dem
 Zeitpunkt in Kraft, zu dem dieser Staat eine der in Artikel 14 Absatz 1) vorgesehenen Handlungen vorgenommen hat.
@@ -912,7 +902,8 @@ wieder stimmberechtigt.
 3) a)
 
 Solange nicht alle Mitgliedstaaten des Pariser und des Berner Verbandes
-Vertragspartei dieses Übereinkommens geworden sind, nehmen das Internationale Büro und der Generaldirektor auch die Aufgaben der Vereinigten Internationalen Büros zum Schutz des gewerblichen, literarischen und künstlerischen Eigentums und ihres Direktors wahr.
+Vertragspartei dieses Übereinkommens geworden sind, nehmen das Internationale Büro und der Generaldirektor auch die Aufgaben der Vereinigten
+Internationalen Büros zum Schutz des gewerblichen, literarischen und künstlerischen Eigentums und ihres Direktors wahr.
 
 b)
 
@@ -943,15 +934,16 @@ Geschehen zu Stockholm am 14. Juli 1967.
 
 Weltorganisation
 
-Geltungsbereich am 5. März 200716
+Geltungsbereich am 5. März 201216
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -987,173 +979,140 @@ Chile
 China
 Costa Rica
 Côte d’Ivoire
-Dänemark
-Deutschland
-Dominica
-Dominikanische Republik
 
-13. September
+13. September 2005 B
 21. Januar
+1975 B
 31. März
+1992 B
 16. Januar
+1975
 28. Juli
+1994 B
 15. Januar
-17. Dezember
+1985 B
+17. Dezember 1999 B
 26. März
+1997 B
 8. Juli
+1980 B
 22. Januar
-25. September
-19. November
+1993 B
+25. September 1995 B
+19. November 1997 B
 10. Mai
+1972 B
 4. Oktober
+1976 B
 22. März
+1995 B
 11. Februar
+1985 B
 5. Juli
+1979 B
 19. März
+1969
 31. Oktober
+1974
 17. März
-9. Dezember
-16. Dezember
+2000 B
+9. Dezember 1974 B
+16. Dezember 1993 B
 6. April
+1993 B
 2. Juni
+1993 N
 15. Januar
-20. Dezember
+1998 B
+20. Dezember 1974 B
 21. Januar
+1994 B
 19. Februar
+1970
 23. Mai
-30. Dezember
+1975 B
+30. Dezember 1976 B
 25. März
+1975 B
 3. März
+1980 B
 10. März
+1981 B
 1. Februar
-26. Januar
-19. Juni
+1974
+
+13. Dezember 2005
+21. April
+1975
+30. Juni
+1992
+16. April
+1975
+28. Oktober
+1994
+15. April
+1985
+17. März
+2000
 26. Juni
-27. März
+1997
+8. Oktober
+1980
+22. April
+1993
+25. Dezember 1995
+19. Februar
+1998
+10. August
+1972
+4. Januar
+1977
+22. Juni
+1995
+11. Mai
+1985
+5. Oktober
+1979
+26. April
+1970
+31. Januar
+1975
+17. Juni
+2000
+9. März
+1975
+16. März
+1994
+6. Juli
+1993
+6. März
+1992
+15. April
+1998
+20. März
+1975
+21. April
+1994
+19. Mai
+1970
+23. August
+1975
+30. März
+1977
+25. Juni
+1975
+3. Juni
+1980
+10. Juni
+1981
+1. Mai
+1974
 
 16
 
-Inkrafttreten
-
-2005 B
-1975 B
-1992 B
-1975
-1994 B
-1985 B
-1999 B
-1997 B
-1980 B
-1993 B
-1995 B
-1997 B
-1972 B
-1976 B
-1995 B
-1985 B
-1979 B
-1969
-1974
-2000 B
-1974 B
-1993 B
-1993 B
-1993 N
-1998 B
-1974 B
-1994 B
-1970
-1975 B
-1976 B
-1975 B
-1980 B
-1981 B
-1974
-1970
-1970
-1998 B
-2000 B
-
-13. Dezember
-21. April
-30. Juni
-16. April
-28. Oktober
-15. April
-17. März
-26. Juni
-8. Oktober
-22. April
-25. Dezember
-19. Februar
-10. August
-4. Januar
-22. Juni
-11. Mai
-5. Oktober
-26. April
-31. Januar
-17. Juni
-9. März
-16. März
-6. Juli
-6. März
-15. April
-20. März
-21. April
-19. Mai
-23. August
-30. März
-25. Juni
-3. Juni
-10. Juni
-1. Mai
-26. April
-19. September
-26. September
-27. Juni
-
-2005
-1975
-1992
-1975
-1994
-1985
-2000
-1997
-1980
-1993
-1995
-1998
-1972
-1977
-1995
-1985
-1979
-1970
-1975
-2000
-1975
-1994
-1993
-1992
-1998
-1975
-1994
-1970
-1975
-1977
-1975
-1980
-1981
-1974
-1970
-1970
-1998
-2000
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1976 1847, 1978 454, 1979 291, 1980 884, 1981 551, 1983 24, 1984 219, 1985 172,
+1986 105, 1987 498, 1988 1996, 1990 709, 1991 964, 1995 1084, 2003 4051, 2007 1327
+und 2012 1491. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 17
 
@@ -1167,9 +1126,14 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+Dänemark
+Deutschland
+Dominica
+Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
@@ -1206,188 +1170,148 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
-Kap Verde
-Kasachstan
-Katar
-Kenia
-Kirgisistan
-Kolumbien
 
-13. Februar
-22. Februar
-18. Juni
-20. November
-5. November
-11. Dezember
-8. Juni
-18. Juli
-6. März
-10. September
-18. Januar
-12. März
-22. Juni
-4. Dezember
-31. Januar
-13. August
-28. März
-25. Juli
-2. August
-20. Januar
-15. August
-31. Januar
-18. September
-21. Oktober
-14. Dezember
-12. Januar
-13. Juni
-30. Juli
-20. Januar
-25. September
-20. Januar
-
-2002 B
-1988
-1979 B
-1996 B
-1993 B
-1971 B
+26. Januar
 1970
-1974
-1975
-1980 B
-1994 N
-1976 B
+19. Juni
+1970
+26. Juni
 1998 B
+27. März
+2000 B
+13. Februar
+2002 B
+22. Februar
+1988
+18. Juni
+1979 B
+20. November 1996 B
+5. November 1993 B
+11. Dezember 1971 B
+8. Juni
+1970
+18. Juli
+1974
+6. März
 1975
+10. September 1980 B
+18. Januar
+1994 N
+12. März
+1976 B
+22. Juni
+1998 B
+4. Dezember 1975
+31. Januar
 1983 B
+13. August
 1980 B
+28. März
 1988 B
+25. Juli
 1994 B
+2. August
 1983 B
+20. Januar
 1975
+15. August
 1983 B
+31. Januar
 1975 B
-1979
+18. September 1979
+21. Oktober
 1975 B
-2001
+14. Dezember 2001
+12. Januar
 1968 U
+13. Juni
 1986
+30. Juli
 1969
+20. Januar
 1977
-1978 B
+25. September 1978 B
+20. Januar
 1975
+
+26. April
+1970
+19. September 1970
+26. September 1998
+27. Juni
+2000
+13. Mai
+2002
+22. Mai
+1988
+18. September 1979
+20. Februar
+1997
+5. Februar
+1994
+11. März
+1972
+8. September 1970
+18. Oktober
+1974
+6. Juni
+1975
+10. Dezember 1980
+25. Dezember 1991
+12. Juni
+1976
+22. September 1998
+4. März
+1976
+30. April
+1983
+13. November 1980
+28. Juni
+1988
+25. Oktober
+1994
+2. November 1983
+20. April
+1975
+15. November 1983
+1. Mai
+1975
+18. Dezember 1979
+21. Januar
+1976
+14. März
+2002
+26. April
+1970
+13. September 1986
+26. April
+1970
+20. April
+1977
+25. Dezember 1978
+20. April
+1975
+22. Mai
+1990
+12. Juli
+1972
+25. Juli
+1995
+3. November 1973
+26. Juni
+1970
+
+18
 
 12. April
 25. April
 3. August
 26. März
-7. April
-16. Februar
-3. Juni
-5. Juli
-14. Februar
-4. Februar
 
 1972 B
 1995 B
 1973
 1970 B
-1997 B
-1993 N
-1976 B
-1971
-1994 N
-1980 B
-
-18
-
-Inkrafttreten
-
-13. Mai
-22. Mai
-18. September
-20. Februar
-5. Februar
-11. März
-8. September
-18. Oktober
-6. Juni
-10. Dezember
-25. Dezember
-12. Juni
-22. September
-4. März
-30. April
-13. November
-28. Juni
-25. Oktober
-2. November
-20. April
-15. November
-1. Mai
-18. Dezember
-21. Januar
-14. März
-26. April
-13. September
-26. April
-20. April
-25. Dezember
-20. April
-22. Mai
-12. Juli
-25. Juli
-3. November
-26. Juni
-7. Juli
-25. Dezember
-3. September
-5. Oktober
-25. Dezember
-4. Mai
-
-2002
-1988
-1979
-1997
-1994
-1972
-1970
-1974
-1975
-1980
-1991
-1976
-1998
-1976
-1983
-1980
-1988
-1994
-1983
-1975
-1983
-1975
-1979
-1976
-2002
-1970
-1986
-1970
-1977
-1978
-1975
-1990
-1972
-1995
-1973
-1970
-1997
-1991
-1976
-1971
-1991
-1980
 
 0.230
 
@@ -1399,9 +1323,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
+Inkrafttreten
+
+Kap Verde
+Kasachstan
+Katar
+Kenia
+Kirgisistan
+Kolumbien
 Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
@@ -1437,413 +1368,356 @@ Montenegro
 Mosambik
 Myanmar
 Namibia
+
+7. April
+1997 B
+16. Februar
+1993 N
+3. Juni
+1976 B
+5. Juli
+1971
+14. Februar
+1994 N
+4. Februar
+1980 B
+3. Januar
+2005 B
+2. September 1975 B
+28. Oktober
+1974
+17. Mai
+1974 B
+1. Dezember 1978 B
+28. Juli
+1992 N
+27. Dezember 1974 B
+14. April
+1998 B
+17. Oktober
+1994 B
+18. August
+1986 B
+21. Oktober
+1992 B
+30. September 1986 B
+8. Dezember 1988 B
+28. Juni
+1976 B
+21. Februar
+1972
+30. Januar
+1992 B
+19. Dezember 1974
+22. September 1989
+11. März
+1970 B
+1. Oktober
+1988 B
+12. Februar
+2004 B
+14. Mai
+1982 B
+7. September 1977 B
+27. April
+1971
+17. Juni
+1976 B
+21. Juni
+1976 B
+23. Juli
+1993 N
+14. März
+1975
+3. Juni
+1993 N
+3. Dezember 1974
+28. November 1978 B
+4. Dezember 2006 N
+23. September 1996 B
+15. Februar
+2001 B
+23. September 1991 B
+
+7. Juli
+1997
+25. Dezember 1991
+3. September 1976
+5. Oktober
+1971
+25. Dezember 1991
+4. Mai
+1980
+3. April
+2005
+2. Dezember 1975
+28. Januar
+1975
+17. August
+1974
+1. März
+1979
+8. Oktober
+1991
+27. März
+1975
+14. Juli
+1998
+17. Januar
+1995
+18. November 1986
+21. Januar
+1993
+30. Dezember 1986
+8. März
+1989
+28. September 1976
+21. Mai
+1972
+30. April
+1992
+19. März
+1975
+22. Dezember 1989
+11. Juni
+1970
+1. Januar
+1989
+12. Mai
+2004
+14. August
+1982
+7. Dezember 1977
+27. Juli
+1971
+17. September 1976
+21. September 1976
+8. September 1991
+14. Juni
+1975
+25. Dezember 1991
+3. März
+1975
+28. Februar
+1979
+3. Juni
+2006
+23. Dezember 1996
+15. Mai
+2001
+23. Dezember 1991
+
+19
+
+0.230
+
+Geistiges Eigentum
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Inkrafttreten
+
 Nepal
 Neuseeland*
 Cook-Inseln
 Niue
 Tokelau
 Nicaragua
+Niederlande*
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
+Nigeria
+Norwegen
+Oman
+Österreich
+Pakistan
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+Sambia
+Samoa
+San Marino
+São Tomé und Príncipe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
+Singapur
 
-3. Januar
-2. September
-28. Oktober
-17. Mai
-1. Dezember
-28. Juli
-27. Dezember
-14. April
-17. Oktober
-18. August
-21. Oktober
-30. September
-8. Dezember
-28. Juni
-21. Februar
-30. Januar
-19. Dezember
-22. September
-11. März
-1. Oktober
-12. Februar
-14. Mai
-7. September
-27. April
-17. Juni
-21. Juni
-23. Juli
+4. November 1996 B
 14. März
-3. Juni
-3. Dezember
-28. November
-14. Juni
-23. September
-15. Februar
-23. September
-4. November
-14. März
-14. März
-14. März
-14. März
-5. Februar
-
-Inkrafttreten
-
-2005 B
-1975 B
-1974
-1974 B
-1978 B
-1992 N
-1974 B
-1998 B
-1994 B
-1986 B
-1992 B
-1986 B
-1988 B
-1976 B
-1972
-1992 B
-1974
-1989
-1970 B
-1988 B
-2004 B
-1982 B
-1977 B
-1971
-1976 B
-1976 B
-1993 N
-1975
-1993 N
-1974
-1978 B
-2001 N
-1996 B
-2001 B
-1991 B
-1996 B
 1984 B
+14. März
 1984
+14. März
 1984
+14. März
 1984
+5. Februar
 1985 B
+9. Oktober
+1974
+9. Oktober
+1974
+9. Oktober
+1974
 
-3. April
-2. Dezember
-28. Januar
-17. August
-1. März
-8. Oktober
-27. März
-14. Juli
-17. Januar
-18. November
-21. Januar
-30. Dezember
-8. März
-28. September
-21. Mai
-30. April
-19. März
-22. Dezember
-11. Juni
-1. Januar
-12. Mai
-14. August
-7. Dezember
-27. Juli
-17. September
-21. September
-8. September
-14. Juni
-25. Dezember
-3. März
-28. Februar
-3. Juni
-23. Dezember
-15. Mai
-23. Dezember
 4. Februar
 20. Juni
 20. Juni
 20. Juni
 20. Juni
 5. Mai
-
-2005
-1975
-1975
-1974
-1979
-1991
-1975
-1998
-1995
-1986
-1993
-1986
-1989
-1976
-1972
-1992
-1975
-1989
-1970
-1989
-2004
-1982
-1977
-1971
-1976
-1976
-1991
-1975
-1991
-1975
-1979
-2006
-1996
-2001
-1991
-1997
-1984
-1984
-1984
-1984
-1985
-
-19
-
-0.230
-
-Vertragsstaaten
-
-Geistiges Eigentum
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
-
-Niederlande*
-9. Oktober
-Aruba
-13. Dezember
-Niederländische Antillen
-9. Oktober
-Niger
-18. Februar
-Nigeria
 9. Januar
-Norwegen
-8. März
-Oman
-19. November
-Österreich
-11. Mai
-Pakistan
-6. Oktober
-Panama
-17. Juni
-Papua-Neuguinea
-10. April
-Paraguay
-20. März
-Peru
-4. Juni
-Philippinen
-14. April
-Polen
-23. Dezember
-Portugal
-27. Januar
-Ruanda
-3. November
-Rumänien
-28. Februar
-Russland
-4. Dezember
-Sambia
-14. Februar
-Samoa
-11. Juli
-San Marino
-26. März
-St. Kitts und Nevis
-16. August
-St. Lucia
-21. Mai
-St. Vincent und die Grenadinen 29. Mai
-São Tomé und Príncipe
-12. Februar
-Saudi-Arabien
-22. Februar
-Schweden
-12. August
-Schweiz
-26. Januar
-Senegal
-19. September
-Serbien
-14. Juni
-Seychellen
-16. Dezember
-Sierra Leone
+9. Januar
+9. Januar
+
+9. Oktober
+1974
+9. Oktober
+1974
 18. Februar
-Simbabwe
-29. September
-Singapur
-10. September
-Slowakei
-30. Dezember
-Slowenien
-12. Juni
-Somalia
-18. August
-Spanien
-6. Juni
-Sri Lanka
+1975
+9. Januar
+1995 B
+8. März
+1974
+19. November 1996 B
+11. Mai
+1973
+6. Oktober
+1976 B
+17. Juni
+1983 B
+10. April
+1997 B
+20. März
+1987 B
+4. Juni
+1980
+14. April
+1980
+23. Dezember 1974
+27. Januar
+1975
+3. November 1983 B
+28. Februar
+1969
+4. Dezember 1968
+14. Februar
+1977 B
+11. Juli
+1997 B
+26. März
+1991 B
+12. Februar
+1998 B
+22. Februar
+1982 B
+12. August
+1969
+26. Januar
+1970
+19. September 1968
+14. Juni
+2001 N
+16. Dezember 1999 B
+18. Februar
+1986 B
+29. September 1981 B
+10. September 1990 B
+
+9. Januar
+1975
+9. Januar
+1975
+18. Mai
+1975
+9. April
+1995
+8. Juni
+1974
+19. Februar
+1997
+11. August
+1973
+6. Januar
+1977
+17. September 1983
+10. Juli
+1997
 20. Juni
-Südafrika
-23. Dezember
-Sudan
-15. November
+1987
+4. September 1980
+14. Juli
+1980
+23. März
+1975
+27. April
+1975
+3. Februar
+1984
+26. April
+1970
+26. April
+1970
+14. Mai
+1977
+11. Oktober
+1997
+26. Juni
+1991
+12. Mai
+1998
+22. Mai
+1982
+26. April
+1970
+26. April
+1970
+26. April
+1970
+27. April
+1992
+16. März
+2000
+18. Mai
+1986
+29. Dezember 1981
+10. Dezember 1990
+
 20
 
-Inkrafttreten
-
-1974
-1985
-1974 B
-1975
-1995 B
-1974
-1996 B
-1973
-1976 B
-1983 B
-1997 B
-1987 B
-1980
-1980
-1974
-1975
-1983 B
-1969
-1968
-1977 B
-1997 B
-1991 B
-1995 B
-1993 B
-1995 B
-1998 B
-1982 B
-1969
-1970
-1968
-2001 N
-1999 B
-1986 B
-1981 B
-1990 B
-1992 N
-1992 N
-1982 B
-1969
-1978 B
-1974
-1973 B
-
-9. Januar
-1. Januar
-9. Januar
-18. Mai
-9. April
-8. Juni
-19. Februar
-11. August
-6. Januar
-17. September
-10. Juli
-20. Juni
-4. September
-14. Juli
-23. März
-27. April
-3. Februar
-26. April
-26. April
-14. Mai
-11. Oktober
-26. Juni
-16. November
-21. August
-29. August
-12. Mai
-22. Mai
-26. April
-26. April
-26. April
-27. April
-16. März
-18. Mai
-29. Dezember
-10. Dezember
-1. Januar
-25. Juni
-18. November
-26. April
-20. September
-23. März
-15. Februar
-
-1975
-1986
-1975
-1975
-1995
-1974
 1997
-1973
-1977
-1983
-1997
-1987
-1980
-1980
-1975
-1975
 1984
-1970
-1970
-1977
-1997
-1991
-1995
-1993
-1995
-1998
-1982
-1970
-1970
-1970
-1992
-2000
-1986
-1981
-1990
-1993
-1991
-1982
-1970
-1978
+1984
+1984
+1984
+1985
 1975
-1974
+1975
+1975
 
 0.230
 
@@ -1855,149 +1729,204 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 Unterzeichnet ohne
-Ratifikationsvorbehalt
-(U)
+Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Slowakei
+Slowenien
+Somalia
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
 Suriname
-16. November
-1976 N
-25. November
-1975
 Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Türkei
+Turkmenistan
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten von Amerika
+Vereinigtes Königreich
+Vietnam
+
+30. Dezember 1992 N
+12. Juni
+1992 N
+18. August
+1982 B
+6. Juni
+1969
+20. Juni
+1978 B
+16. August
+1995 B
+21. Mai
+1993 B
+29. Mai
+1995 B
+23. Dezember 1974
+15. November 1973 B
+16. November 1976 N
 18. Mai
 1988 B
 18. August
-1988
-Syrien
-18. August
 2004 B
-18. November
-2004
-Tadschikistan
 14. Februar
 1994 N
-25. Dezember
-1991
-Tansania
 30. September 1983 B
-30. Dezember
-1983
-Thailand
 25. September 1989 B
-25. Dezember
-1989
-Togo
 28. Januar
 1975 B
-28. April
-1975
-Tonga
 14. März
 2001 B
-14. Juni
-2001
-Trinidad und Tobago
 16. Mai
 1988 B
-16. August
-1988
-Tschad
 26. Juni
 1970 B
-26. September 1970
-Tschechische Republik
-18. Dezember
-1992 N
-1. Januar
-1993
-Tunesien
+18. Dezember 1992 N
 28. August
 1975
-28. November
-1975
-Türkei
 12. Februar
 1976 B
-12. Mai
-1976
-Turkmenistan
 1. März
 1995 N
-25. Dezember
-1991
-Uganda
 18. Juli
 1973 B
-18. Oktober
-1973
-Ukraine
 12. Februar
 1969
-26. April
-1970
-Ungarn
-18. Dezember
-1969
-26. April
-1970
-Uruguay
+18. Dezember 1969
 21. September 1979 B
-21. Dezember
-1979
-Usbekistan
 5. Mai
 1993 N
-25. Dezember
-1991
-Venezuela
+2. Dezember 2011 B
 23. August
 1984 B
-23. November
-1984
-Vereinigte Arabische Emirate 24. Juni
+24. Juni
 1974 B
-24. September 1974
-Vereinigte Staaten von Amerika 25. Mai
+25. Mai
 1970
-25. August
-1970
-Vereinigtes Königreich
 26. Februar
 1969
-26. April
-1970
-Vietnam
 7. April
 1981 N
+
+1. Januar
+1993
+25. Juni
+1991
+18. November 1982
+26. April
+1970
+20. September 1978
+16. November 1995
+21. August
+1993
+29. August
+1995
+23. März
+1975
+15. Februar
+1974
+25. November 1975
+18. August
+1988
+18. November 2004
+25. Dezember 1991
+30. Dezember 1983
+25. Dezember 1989
+28. April
+1975
+14. Juni
+2001
+16. August
+1988
+26. September 1970
+1. Januar
+1993
+28. November 1975
+12. Mai
+1976
+25. Dezember 1991
+18. Oktober
+1973
+26. April
+1970
+26. April
+1970
+21. Dezember 1979
+25. Dezember 1991
+2. März
+2012
+23. November 1984
+24. September 1974
+25. August
+1970
+26. April
+1970
 2. Juli
 1976
-Zentralafrikanische Republik 23. Mai
-1978
-23. August
-1978
-Zypern
-26. Juli
-1984 B
-26. Oktober
-1984
-*
-
-a
-
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
-Eigentum : http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Jemen (Sanaa) ist am 29. Dez. 1978 und Jemen (Aden) am 27. Sept. 1989 dem Übereink.
-beigetreten. Diese beiden Staaten haben sich am 22. Mai 1990 in einem einzigen Staat
-"Jemen" vereint.
 
 21
 
 0.230
 
+Geistiges Eigentum
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+Unterzeichnet ohne
+Ratifikationsvorbehalt (U)
+
+Zentralafrikanische Republik
+Zypern
+
+23. Mai
+26. Juli
+
+*
+
+a
+
 22
 
-Geistiges Eigentum
+Inkrafttreten
+
+1978
+1984 B
+
+23. August
+26. Oktober
+
+1978
+1984
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internet-Seite der Weltorganisation für geistiges
+Eigentum: http://www.wipo.int/treaties/fr eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Jemen (Sanaa) ist am 29. Dez. 1978 und Jemen (Aden) am 27. Sept. 1989 dem Übereink.
+beigetreten. Diese beiden Staaten haben sich am 22. Mai 1990 in einem einzigen Staat
+«Jemen» vereint.
