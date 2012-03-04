@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Fakultativprotokoll vom 25. Mai 2000 zum Übereinkommen über die Rechte des Kindes betreffend den Verkauf von Kindern, die Kinderprostitution und die Kinderpornografie"
 lang: "de"
-version: "2011-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20110114/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20110114-de-pdf-a.pdf"
+version: "2012-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20120305/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20120305-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 24. März 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 19. September 2006
 In Kraft getreten für die Schweiz am 19. Oktober 2006
 
-(Stand am 14. Januar 2011)
+(Stand am 5. März 2012)
 
 Die Vertragsstaaten dieses Protokolls,
 in der Erwägung, dass es zur weiteren Verwirklichung der Ziele des Übereinkommens
@@ -225,6 +225,9 @@ den gegebenenfalls zwischen ihnen bestehenden Verträgen oder sonstigen Vereinba
 leisten die Vertragsstaaten einander Hilfe nach ihrem innerstaatlichen Recht.
 Art. 7
 Vorbehaltlich ihrer innerstaatlichen Rechtsvorschriften werden die Vertragsstaaten:
+
+8
+
 a)
 
 Massnahmen treffen, um gegebenenfalls die Beschlagnahme und Einziehung
@@ -243,12 +246,6 @@ c)
 
 Massnahmen zur vorübergehenden oder endgültigen Schliessung der Räumlichkeiten treffen, die zur Begehung solcher Straftaten benutzt wurden.
 
-Art. 8
-1. Die Vertragsstaaten treffen geeignete Massnahmen, um die Rechte und das Wohl
-von Kindern, die Opfer von nach diesem Protokoll verbotenen Praktiken wurden, in
-allen Abschnitten des Strafverfahrens zu schützen, indem sie insbesondere:
-8
-
 Für Deutschland und Österreich gilt folgende Übersetzung:
 Gegenstände, wie Material, Vermögenswerte und andere Tatwerkzeuge, die verwendet
 wurden, um Straftaten nach diesem Protokoll zu begehen oder ihre Begehung
@@ -260,6 +257,10 @@ zu erleichtern
 
 Menschenrechte und Grundfreiheiten
 
+Art. 8
+1. Die Vertragsstaaten treffen geeignete Massnahmen, um die Rechte und das Wohl
+von Kindern, die Opfer von nach diesem Protokoll verbotenen Praktiken wurden, in
+allen Abschnitten des Strafverfahrens zu schützen, indem sie insbesondere:
 a)
 
 die Verletzlichkeit kindlicher Opfer anerkennen und die Verfahren so anpassen, dass ihren besonderen Bedürfnissen, namentlich in ihrer Eigenschaft
@@ -437,7 +438,7 @@ beglaubigte Abschriften dieses Protokolls.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 14. Januar 20119
+Geltungsbereich am 5. März 20129
 Vertragsstaaten
 
 Ratifikation
@@ -476,14 +477,14 @@ Chile
 Chinab
 Macau
 Costa Rica
+Côte d’Ivoire
 Dänemark* c
 Deutschland**
+Dschibuti
 Dominica
 Dominikanische Republik
 Ecuador
 El Salvador*
-Eritrea
-Estland
 
 19. September 2002 B
 5. Februar
@@ -535,19 +536,18 @@ Estland
 3. Dezember 2002
 9. April
 2002
+19. September 2011 B
 24. Juli
 2003
 15. Juli
 2009
+27. April
+2011
 20. September 2002 B
 6. Dezember 2006 B
 30. Januar
 2004
 17. Mai
-2004
-16. Februar
-2005 B
-3. August
 2004
 
 19. Oktober
@@ -609,10 +609,14 @@ Estland
 2003
 9. Mai
 2002
+19. Oktober
+2011
 24. August
 2003
 15. August
 2009
+27. Mai
+2011
 20. Oktober
 2002
 6. Januar
@@ -621,17 +625,14 @@ Estland
 2004
 17. Juni
 2004
-16. März
-2005
-3. September 2004
 
 9
 
 10
 
-AS 2006 5451, 2007 1325, 2008 615, 2009 57 7099 und 2011 511.
+AS 2006 5451, 2007 1325, 2008 615, 2009 57 7099, 2011 511 und 2012 1487.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+(www.eda.admin.ch/vertraege).
 
 0.107.2
 
@@ -644,12 +645,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Eritrea
+Estland
 Frankreich**
 Gabun
 Gambia
 Georgien
+Grenada
 Griechenland
 Guatemala
+Guinea
 Guinea-Bissau
 Guyana
 Heiliger Stuhl
@@ -660,6 +665,7 @@ Iran
 Island
 Israel
 Italien
+Jamaika
 Japan
 Jemen
 Jordanien
@@ -683,13 +689,12 @@ Lettland
 Libanon
 Libyen
 Litauen
-Madagaskar
-Malawi
-Malediven
-Mali
-Malta
-Marokko
+Luxemburg
 
+16. Februar
+2005 B
+3. August
+2004
 5. Februar
 2003
 1. Oktober
@@ -698,10 +703,13 @@ Marokko
 2010
 28. Juni
 2005 B
+6. Februar
+2012 B
 22. Februar
 2008
 9. Mai
 2002
+16. November 2011 B
 1. November 2010
 30. Juli
 2010 B
@@ -720,6 +728,8 @@ Marokko
 2008
 9. Mai
 2002
+26. August
+2011
 24. Januar
 2005
 15. Dezember 2004 B
@@ -755,17 +765,11 @@ Marokko
 2004 B
 5. August
 2004 B
-22. September 2004
-7. Oktober
-2009
-10. Mai
-2002
-16. Mai
-2002 B
-28. September 2010
-2. Oktober
-2001
+2. September 2011
 
+16. März
+2005
+3. September 2004
 5. März
 2003
 1. November 2007
@@ -773,10 +777,13 @@ Marokko
 2010
 28. Juli
 2005
+6. März
+2012
 22. März
 2008
 9. Juni
 2002
+16. Dezember 2011
 1. Dezember 2010
 30. August
 2010
@@ -795,6 +802,7 @@ Marokko
 2008
 9. Juni
 2002
+26. September 2011
 24. Februar
 2005
 15. Januar
@@ -836,17 +844,8 @@ Marokko
 18. Juli
 2004
 5. September 2004
-22. Oktober
-2004
-7. November 2009
-10. Juni
-2002
-16. Juni
-2002
-28. Oktober
-2010
-18. Januar
-2002
+2. Oktober
+2011
 11
 
 0.107.2
@@ -860,7 +859,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Madagaskar
+Malawi
+Malediven
+Mali
+Malta
+Marokko
 Mauretanien
+Mauritius
 Mazedonien
 Mexiko
 Moldau*
@@ -868,10 +874,12 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
+Myanmar
 Namibia
 Nepal
+Neuseelandd
 Nicaragua
-Niederlanded
+Niederlandee
 Aruba
 Karibische Gebiete (Bonaire,
 Sint Eustatius und Saba)
@@ -880,6 +888,7 @@ Nigeria
 Norwegen**
 Oman*
 Österreich**
+Pakistan
 Panama
 Paraguay
 Peru
@@ -888,26 +897,28 @@ Polen
 Portugal
 Ruanda
 Rumänien
+San Marino
 Saudi-Arabien
 Schweden* **
 Schweiz
 Senegal
 Serbien
 Sierra Leone
-Slowakei
-Slowenien
-Spanien**
-Sri Lanka
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Syrien*
-Tadschikistan
-Tansania
-Thailand
 
+22. September 2004
+7. Oktober
+2009
+10. Mai
+2002
+16. Mai
+2002 B
+28. September 2010
+2. Oktober
+2001
 23. April
 2007 B
+14. Juni
+2011
 17. Oktober
 2003
 15. März
@@ -921,18 +932,34 @@ Thailand
 2006 N
 6. März
 2003 B
+16. Januar
+2012 B
 16. April
 2002
 20. Januar
 2006
+20. September 2011
 2. Dezember 2004 B
 23. August
 2005
 17. Oktober
 2006
 
+22. Oktober
+2004
+7. November 2009
+10. Juni
+2002
+16. Juni
+2002
+28. Oktober
+2010
+18. Januar
+2002
 23. Mai
 2007
+14. Juli
+2011
 17. November 2003
 15. April
 2002
@@ -946,10 +973,14 @@ Thailand
 2006
 6. April
 2003
+16. Februar
+2012
 16. Mai
 2002
 20. Februar
 2006
+20. Oktober
+2011
 2. Januar
 2005
 23. September 2005
@@ -966,6 +997,8 @@ Thailand
 17. September 2004 B
 6. Mai
 2004
+5. Juli
+2011
 9. Februar
 2001
 18. August
@@ -982,6 +1015,7 @@ Thailand
 2002 B
 18. Oktober
 2001
+26. September 2011
 18. August
 2010 B
 19. Januar
@@ -991,23 +1025,6 @@ Thailand
 10. Oktober
 2002
 17. September 2001
-25. Juni
-2004
-23. September 2004
-18. Dezember 2001
-22. September 2006
-15. September 2005 B
-30. Juni
-2003 B
-2. November 2004 B
-15. Mai
-2003 B
-5. August
-2002 B
-24. April
-2003 B
-11. Januar
-2006 B
 
 10. Oktober
 2010
@@ -1020,6 +1037,8 @@ Thailand
 2004
 6. Juni
 2004
+5. August
+2011
 18. Januar
 2002
 18. September 2003
@@ -1035,6 +1054,8 @@ Thailand
 2002
 18. Januar
 2002
+26. Oktober
+2011
 18. September 2010
 19. Februar
 2007
@@ -1044,26 +1065,6 @@ Thailand
 10. November 2002
 18. Januar
 2002
-25. Juli
-2004
-23. Oktober
-2004
-18. Januar
-2002
-22. Oktober
-2006
-15. Oktober
-2005
-30. Juli
-2003
-2. Dezember 2004
-15. Juni
-2003
-5. September 2002
-24. Mai
-2003
-11. Februar
-2006
 
 12
 
@@ -1078,6 +1079,18 @@ Beitritt (B)
 
 Inkrafttreten
 
+Simbabwe
+Slowakei
+Slowenien
+Spanien**
+Sri Lanka
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Syrien*
+Tadschikistan
+Tansania
+Thailand
 Timor-Leste
 Togo
 Tschad
@@ -1096,6 +1109,25 @@ Vereinigtes Königreich
 Vietnam
 Zypern**
 
+14. Februar
+2012 B
+25. Juni
+2004
+23. September 2004
+18. Dezember 2001
+22. September 2006
+15. September 2005 B
+30. Juni
+2003 B
+2. November 2004 B
+15. Mai
+2003 B
+5. August
+2002 B
+24. April
+2003 B
+11. Januar
+2006 B
 16. April
 2003 B
 2. Juli
@@ -1126,6 +1158,28 @@ Zypern**
 6. April
 2006
 
+14. März
+2012
+25. Juli
+2004
+23. Oktober
+2004
+18. Januar
+2002
+22. Oktober
+2006
+15. Oktober
+2005
+30. Juli
+2003
+2. Dezember 2004
+15. Juni
+2003
+5. September 2002
+24. Mai
+2003
+11. Februar
+2006
 16. Mai
 2003
 2. August
@@ -1166,16 +1220,18 @@ a
 b
 c
 d
+e
 
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich Belgien.
 Das Protokoll gilt nicht für die Besondere Verwaltungsregion (SAR) Hongkong.
 Das Protokoll gilt nicht für die Färöer und Grönland.
+Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
 
 13

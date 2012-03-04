@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocollo facoltativo del 25 maggio 2000 alla Convenzione sui diritti del fanciullo concernente la vendita di fanciulli, la prostituzione infantile e la pedopornografia"
 lang: "it"
-version: "2011-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20110114/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20110114-it-pdf-a.pdf"
+version: "2012-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20120305/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20120305-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 24 marzo 20062
 Ratificato con strumenti depositati dalla Svizzera il 19 settembre 2006
 Entrato in vigore per la Svizzera il 19 ottobre 2006
 
-(Stato 14 gennaio 2011)
+(Stato 5 marzo 2012)
 
 Gli Stati parti al presente Protocollo,
 considerato che per proseguire nella realizzazione degli obiettivi della Convenzione
@@ -427,7 +427,7 @@ Stati che l’hanno firmata.
 
 Diritto dell'uomo e libertà fondamentali
 
-Campo d'applicazione il 14 gennaio 20118
+Campo d'applicazione il 5 marzo 20128
 Stati partecipanti
 
 Ratifica
@@ -470,9 +470,6 @@ Cile
 Cinab
 Macao
 Cipro**
-Colombia*
-Comore
-Congo (Brazzaville)
 
 19 settembre
 5 febbraio
@@ -509,9 +506,6 @@ Congo (Brazzaville)
 3 dicembre
 3 dicembre
 6 aprile
-11 novembre
-23 febbraio
-27 ottobre
 
 8
 
@@ -554,9 +548,6 @@ Entrata in vigore
 2002
 2002
 2006
-2003
-2007 A
-2009 A
 
 19 ottobre
 5 marzo
@@ -593,13 +584,10 @@ Entrata in vigore
 3 gennaio
 3 gennaio
 6 maggio
-11 dicembre
-23 marzo
-27 novembre
 
-RU 2006 5450, 2007 1325, 2008 615, 2009 57 7099 e 2011 511.
+RU 2006 5450, 2007 1325, 2008 615, 2009 57 7099, 2011 511 e 2012 1487.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2002
 2008
@@ -636,9 +624,6 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2003
 2003
 2006
-2003
-2007
-2009
 
 0.107.2
 
@@ -654,8 +639,12 @@ successione (S)
 
 Entrata in vigore
 
+Colombia*
+Comore
+Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)*
+Costa d’Avorio
 Costa Rica
 Croazia
 Cuba
@@ -673,10 +662,14 @@ Gabon
 Gambia
 Georgia
 Germania**
+Giamaica
 Giappone
+Gibuti
 Giordania
 Grecia
+Grenada
 Guatemala
+Guinea
 Guinea equatoriale
 Guinea-Bissau
 Guyana
@@ -686,20 +679,15 @@ Iran
 Iraq
 Islanda
 Israele
-Italia
-Kazakstan
-Kirghizistan
-Kuwait*
-Laos*
-Lesotho
-Lettonia
-Libano
-Libia
-Lituania
-Macedonia
 
+11 novembre 2003
+23 febbraio
+2007 A
+27 ottobre
+2009 A
 11 novembre 2001 A
 24 settembre 2004
+19 settembre 2011 A
 9 aprile
 2002
 13 maggio
@@ -731,13 +719,20 @@ Macedonia
 2005 A
 15 luglio
 2009
+26 agosto
+2011
 24 gennaio
 2005
+27 aprile
+2011
 4 dicembre 2006
 22 febbraio
 2008
+6 febbraio
+2012 A
 9 maggio
 2002
+16 novembre 2011 A
 7 febbraio
 2003 A
 1° novembre 2010
@@ -754,30 +749,17 @@ Macedonia
 2001
 23 luglio
 2008
-9 maggio
-2002
-24 agosto
-2001
-12 febbraio
-2003 A
-26 agosto
-2004 A
-20 settembre 2006 A
-24 settembre 2003
-22 febbraio
-2006
-8 novembre 2004
-18 giugno
-2004 A
-5 agosto
-2004 A
-17 ottobre
-2003
 
+11 dicembre 2003
+23 marzo
+2007
+27 novembre 2009
 18 gennaio
 2002
 24 ottobre
 2004
+19 ottobre
+2011
 9 maggio
 2002
 13 giugno
@@ -810,14 +792,20 @@ Macedonia
 2005
 15 agosto
 2009
+26 settembre 2011
 24 febbraio
 2005
+27 maggio
+2011
 4 gennaio
 2007
 22 marzo
 2008
+6 marzo
+2012
 9 giugno
 2002
+16 dicembre 2011
 7 marzo
 2003
 1° dicembre 2010
@@ -834,24 +822,7 @@ Macedonia
 2002
 23 agosto
 2008
-9 giugno
-2002
-18 gennaio
-2002
-12 marzo
-2003
-26 settembre 2004
-20 ottobre
-2006
-24 ottobre
-2003
-22 marzo
-2006
-8 dicembre 2004
-18 luglio
-2004
-5 settembre 2004
-17 novembre 2003
+
 11
 
 0.107.2
@@ -865,6 +836,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Italia
+Kazakstan
+Kirghizistan
+Kuwait*
+Laos*
+Lesotho
+Lettonia
+Libano
+Libia
+Lituania
+Lussemburgo
+Macedonia
 Madagascar
 Malawi
 Maldive
@@ -872,43 +855,40 @@ Mali
 Malta
 Marocco
 Mauritania
+Maurizio
 Messico
 Moldova*
 Monaco
 Mongolia
 Montenegro
 Mozambico
+Myanmar
 Namibia
 Nepal
 Nicaragua
 Niger
 Nigeria
 Norvegia**
+Nuova Zelandad
 Oman*
-Paesi Bassid
+Paesi Bassie
 Aruba
 Parte caraibica (Bonaire,
 Sant’Eustachio e Saba)
-Panama
-Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito
-Romania
-Ruanda
-Saint Vincent e Grenadine
-Santa Sede
-Senegal
-Serbia
-Sierra Leone
-Siria*
-Slovacchia
-Slovenia
-Spagna**
-Sri Lanka
+Pakistan
 
+9 maggio
+24 agosto
+12 febbraio
+26 agosto
+20 settembre
+24 settembre
+22 febbraio
+8 novembre
+18 giugno
+5 agosto
+2 settembre
+17 ottobre
 22 settembre
 7 ottobre
 10 maggio
@@ -916,22 +896,37 @@ Sri Lanka
 28 settembre
 2 ottobre
 23 aprile
+14 giugno
 15 marzo
 12 aprile
 24 settembre
 27 giugno
 23 ottobre
 6 marzo
+16 gennaio
 16 aprile
 20 gennaio
 2 dicembre
 26 ottobre
 27 settembre
 2 ottobre
+20 settembre
 17 settembre
 23 agosto
 17 ottobre
 
+2002
+2001
+2003 A
+2004 A
+2006 A
+2003
+2006
+2004
+2004 A
+2004 A
+2011
+2003
 2004
 2009
 2002
@@ -939,22 +934,37 @@ Sri Lanka
 2010
 2001
 2007 A
+2011
 2002
 2007
 2008
 2003
 2006 S
 2003 A
+2012 A
 2002
 2006
 2004 A
 2004
 2010
 2001
+2011
 2004 A
 2005
 2006
 
+9 giugno
+18 gennaio
+12 marzo
+26 settembre
+20 ottobre
+24 ottobre
+22 marzo
+8 dicembre
+18 luglio
+5 settembre
+2 ottobre
+17 novembre
 22 ottobre
 7 novembre
 10 giugno
@@ -962,22 +972,37 @@ Sri Lanka
 28 ottobre
 18 gennaio
 23 maggio
+14 luglio
 15 aprile
 12 maggio
 24 ottobre
 27 luglio
 3 giugno
 6 aprile
+16 febbraio
 16 maggio
 20 febbraio
 2 gennaio
 26 novembre
 27 ottobre
 18 gennaio
+20 ottobre
 17 ottobre
 23 settembre
 17 ottobre
 
+2002
+2002
+2003
+2004
+2006
+2003
+2006
+2004
+2004
+2004
+2011
+2003
 2004
 2009
 2002
@@ -985,105 +1010,36 @@ Sri Lanka
 2010
 2002
 2007
+2011
 2002
 2007
 2008
 2003
 2006
 2003
+2012
 2002
 2006
 2005
 2004
 2010
 2002
+2011
 2004
 2005
 2006
 
 10 ottobre
-9 febbraio
-18 agosto
-8 maggio
-4 febbraio
-16 maggio
-14 dicembre
-20 febbraio
-18 ottobre
-14 marzo
-15 settembre
-24 ottobre
-5 novembre
-10 ottobre
-17 settembre
-15 maggio
-25 giugno
-23 settembre
-18 dicembre
-22 settembre
+5 luglio
 
 2010
-2001
-2003
-2002
-2005
-2003
-2001 A
-2009
-2001
-2002 A
-2005 A
-2001
-2003
-2002
-2001
-2003 A
-2004
-2004
-2001
-2006
+2011
 
 10 ottobre
-18 gennaio
-18 settembre
-8 giugno
-4 marzo
-16 giugno
-18 gennaio
-20 marzo
-18 gennaio
-14 aprile
-15 ottobre
-18 gennaio
-5 dicembre
-10 novembre
-18 gennaio
-15 giugno
-25 luglio
-23 ottobre
-18 gennaio
-22 ottobre
+5 agosto
 
 2010
-2002
-2003
-2002
-2005
-2003
-2002
-2009
-2002
-2002
-2005
-2002
-2003
-2002
-2002
-2003
-2004
-2004
-2002
-2006
+2011
 
 12
 
@@ -1101,6 +1057,26 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Panama
+Paraguay
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Romania
+Ruanda
+Saint Vincent e Grenadine
+San Marino
+Santa Sede
+Senegal
+Serbia
+Sierra Leone
+Siria*
+Slovacchia
+Slovenia
+Spagna**
+Sri Lanka
 Stati Uniti*
 Sudafrica
 Sudan
@@ -1121,9 +1097,27 @@ Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
-Vietnam
-Yemen
 
+9 febbraio
+18 agosto
+8 maggio
+4 febbraio
+16 maggio
+14 dicembre
+20 febbraio
+18 ottobre
+14 marzo
+15 settembre
+26 settembre
+24 ottobre
+5 novembre
+10 ottobre
+17 settembre
+15 maggio
+25 giugno
+23 settembre
+18 dicembre
+22 settembre
 23 dicembre
 30 giugno
 2 novembre
@@ -1144,19 +1138,29 @@ Yemen
 23 dicembre
 17 maggio
 8 maggio
-20 dicembre
-15 dicembre
-
-*
-**
-
-a
-b
-c
-d
 
 Entrata in vigore
 
+2001
+2003
+2002
+2005
+2003
+2001 A
+2009
+2001
+2002 A
+2005 A
+2011
+2001
+2003
+2002
+2001
+2003 A
+2004
+2004
+2001
+2006
 2002
 2003 A
 2004 A
@@ -1177,9 +1181,27 @@ Entrata in vigore
 2008 A
 2007
 2002
-2001
-2004 A
 
+18 gennaio
+18 settembre
+8 giugno
+4 marzo
+16 giugno
+18 gennaio
+20 marzo
+18 gennaio
+14 aprile
+15 ottobre
+26 ottobre
+18 gennaio
+5 dicembre
+10 novembre
+18 gennaio
+15 giugno
+25 luglio
+23 ottobre
+18 gennaio
+22 ottobre
 23 gennaio
 30 luglio
 2 dicembre
@@ -1200,9 +1222,27 @@ Entrata in vigore
 23 gennaio
 17 giugno
 8 giugno
-18 gennaio
-15 gennaio
 
+2002
+2003
+2002
+2005
+2003
+2002
+2009
+2002
+2002
+2005
+2011
+2002
+2003
+2002
+2002
+2003
+2004
+2004
+2002
+2006
 2003
 2003
 2004
@@ -1223,8 +1263,52 @@ Entrata in vigore
 2009
 2007
 2002
+
+13
+
+0.107.2
+
+Diritto dell'uomo e libertà fondamentali
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Vietnam
+Yemen
+Zimbabwe
+
+20 dicembre
+15 dicembre
+14 febbraio
+
+*
+**
+
+a
+b
+c
+d
+e
+
+14
+
+Entrata in vigore
+
+2001
+2004 A
+2012 A
+
+18 gennaio
+15 gennaio
+14 marzo
+
 2002
 2005
+2012
 
 Riserve e dichiarazioni.
 Obiezioni.
@@ -1235,12 +1319,18 @@ pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Per il Regno del Belgio.
 Il Prot. non si applica alla Regione amministrativa speciale (RAS) di Hong Kong.
 Il Prot. non si applica alle Isole Faroer alla Groenlandia.
+Il Prot. non si applica a Tokelau.
 Per il Regno in Europa.
 
-13
+Diritti del fanciullo. Vendita di fanciulli, prostituzione infantile
+e pedopornografia. Prot. fac.
 
 0.107.2
 
-14
+15
+
+0.107.2
+
+16
 
 Diritto dell'uomo e libertà fondamentali

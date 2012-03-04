@@ -4,8 +4,8 @@ sr: "0.107.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/824"
 title: "Protocole facultatif du 25 mai 2000 à la Convention relative aux droits de l'enfant, concernant la vente d'enfants, la prostitution des enfants et la pornographie mettant en scène des enfants"
 lang: "fr"
-version: "2011-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20110114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20110114-fr-pdf-a.pdf"
+version: "2012-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/824/20120305/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-824-20120305-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvé par l’Assemblée fédérale le 24 mars 20061
 Instrument de ratification déposé par la Suisse le 19 septembre 2006
 Entré en vigueur pour la Suisse le 19 octobre 2006
 
-(Etat le 14
+(Etat le 5
 
-janvier 2011)
+mars 2012)
 
 Les Etats Parties au présent Protocole,
 considérant que, pour aller de l’avant dans la réalisation des buts de la Convention
@@ -443,7 +443,7 @@ tous les Etats qui l’ont signée.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 14 janvier 20117
+Champ d’application le 5 mars 20127
 Etats parties
 
 Ratification
@@ -655,9 +655,9 @@ Entrée en vigueur
 2007
 2009
 
-RO 2006 5450, 2007 1325, 2008 615, 2009 57 7099 et 2011 511.
+RO 2006 5450, 2007 1325, 2008 615, 2009 57 7099, 2011 511 et 2012 1487.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.107.2
 
@@ -672,9 +672,11 @@ Adhésion (A)
 Congo (Kinshasa)
 Corée (Sud)*
 Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark* c
+Djibouti
 Dominique
 Egypte
 El Salvador*
@@ -688,7 +690,9 @@ Gabon
 Gambie
 Géorgie
 Grèce
+Grenade
 Guatemala
+Guinée
 Guinée-Bissau
 Guinée équatoriale
 Guyana
@@ -700,6 +704,7 @@ Iraq
 Islande
 Israël
 Italie
+Jamaïque
 Japon
 Jordanie
 Kazakhstan
@@ -708,18 +713,15 @@ Koweït*
 Laos*
 Lesotho
 Lettonie
-Liban
-Libye
-Lituanie
-Macédoine
-Madagascar
 
 11 novembre
 24 septembre
 9 avril
+19 septembre
 13 mai
 25 septembre
 24 juillet
+27 avril
 20 septembre
 12 juillet
 17 mai
@@ -733,7 +735,9 @@ Madagascar
 8 avril
 28 juin
 22 février
+6 février
 9 mai
+16 novembre
 1er novembre
 7 février
 30 juillet
@@ -745,6 +749,7 @@ Madagascar
 9 juillet
 23 juillet
 9 mai
+26 août
 24 janvier
 4 décembre
 24 août
@@ -753,20 +758,17 @@ Madagascar
 20 septembre
 24 septembre
 22 février
-8 novembre
-18 juin
-5 août
-17 octobre
-22 septembre
 
 Entrée en vigueur
 
 2001 A
 2004
 2002
+2011 A
 2002
 2001
 2003
+2011
 2002 A
 2002 A
 2004
@@ -780,7 +782,9 @@ Entrée en vigueur
 2010
 2005 A
 2008
+2012 A
 2002
+2011 A
 2010
 2003 A
 2010 A
@@ -792,6 +796,7 @@ Entrée en vigueur
 2001
 2008
 2002
+2011
 2005
 2006
 2001
@@ -800,18 +805,15 @@ Entrée en vigueur
 2006 A
 2003
 2006
-2004
-2004 A
-2004 A
-2003
-2004
 
 18 janvier
 24 octobre
 9 mai
+19 octobre
 13 juin
 18 janvier
 24 août
+27 mai
 20 octobre
 12 août
 17 juin
@@ -825,7 +827,9 @@ Entrée en vigueur
 8 mai
 28 juillet
 22 mars
+6 mars
 9 juin
+16 décembre
 1er décembre
 7 mars
 30 août
@@ -837,6 +841,7 @@ Entrée en vigueur
 18 janvier
 23 août
 9 juin
+26 septembre
 24 février
 4 janvier
 18 janvier
@@ -845,18 +850,15 @@ Entrée en vigueur
 20 octobre
 24 octobre
 22 mars
-8 décembre
-18 juillet
-5 septembre
-17 novembre
-22 octobre
 
 2002
 2004
 2002
+2011
 2002
 2002
 2003
+2011
 2002
 2002
 2004
@@ -870,7 +872,9 @@ Entrée en vigueur
 2010
 2005
 2008
+2012
 2002
+2011
 2010
 2003
 2010
@@ -882,6 +886,7 @@ Entrée en vigueur
 2002
 2008
 2002
+2011
 2005
 2007
 2002
@@ -890,11 +895,6 @@ Entrée en vigueur
 2006
 2003
 2006
-2004
-2004
-2004
-2003
-2004
 11
 
 0.107.2
@@ -906,11 +906,18 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Liban
+Libye
+Lituanie
+Luxembourg
+Macédoine
+Madagascar
 Malawi
 Maldives
 Mali
 Malte
 Maroc
+Maurice
 Mauritanie
 Mexique
 Moldova*
@@ -918,18 +925,21 @@ Monaco
 Mongolie
 Monténégro
 Mozambique
+Myanmar
 Namibie
 Népal
 Nicaragua
 Niger
 Nigéria
 Norvège**
+Nouvelle-Zélande d
 Oman*
 Ouganda
 Ouzbékistan
+Pakistan
 Panama
 Paraguay
-Pays-Bas d
+Pays-Bas e
 Aruba
 Partie caraïbe (Bonaire, Sint
 Eustatius et Saba)
@@ -941,22 +951,19 @@ Qatar
 République dominicaine
 Roumanie
 Royaume-Uni
-Rwanda
-Saint-Siège
-Saint-Vincent-et-les Grenadines
-Sénégal
-Serbie
-Sierra Leone
-Slovaquie
-Slovénie
-Soudan
-Sri Lanka
 
+8 novembre
+18 juin
+5 août
+2 septembre
+17 octobre
+22 septembre
 7 octobre
 10 mai
 16 mai
 28 septembre
 2 octobre
+14 juin
 23 avril
 15 mars
 12 avril
@@ -964,25 +971,35 @@ Sri Lanka
 27 juin
 23 octobre
 6 mars
+16 janvier
 16 avril
 20 janvier
 2 décembre
 26 octobre
 27 septembre
 2 octobre
+20 septembre
 17 septembre
 30 novembre
 23 décembre
+5 juillet
 9 février
 18 août
 23 août
 17 octobre
 
+2004
+2004 A
+2004 A
+2011
+2003
+2004
 2009
 2002
 2002 A
 2010
 2001
+2011
 2007 A
 2002
 2007
@@ -990,25 +1007,35 @@ Sri Lanka
 2003
 2006 S
 2003 A
+2012 A
 2002
 2006
 2004 A
 2004
 2010
 2001
+2011
 2004 A
 2001 A
 2008 A
+2011
 2001
 2003
 2005
 2006
 
+8 décembre
+18 juillet
+5 septembre
+2 octobre
+17 novembre
+22 octobre
 7 novembre
 10 juin
 16 juin
 28 octobre
 18 janvier
+14 juillet
 23 mai
 15 avril
 12 mai
@@ -1016,25 +1043,35 @@ Sri Lanka
 27 juillet
 3 juin
 6 avril
+16 février
 16 mai
 20 février
 2 janvier
 26 novembre
 27 octobre
 18 janvier
+20 octobre
 17 octobre
 18 janvier
 23 janvier
+5 août
 18 janvier
 18 septembre
 23 septembre
 17 octobre
 
+2004
+2004
+2004
+2011
+2003
+2004
 2009
 2002
 2002
 2010
 2002
+2011
 2007
 2002
 2007
@@ -1042,15 +1079,18 @@ Sri Lanka
 2003
 2006
 2003
+2012
 2002
 2006
 2005
 2004
 2010
 2002
+2011
 2004
 2002
 2009
+2011
 2002
 2003
 2005
@@ -1065,16 +1105,6 @@ Sri Lanka
 6 décembre
 18 octobre
 20 février
-14 mars
-24 octobre
-15 septembre
-5 novembre
-10 octobre
-17 septembre
-25 juin
-23 septembre
-2 novembre
-22 septembre
 
 2010
 2002
@@ -1085,16 +1115,6 @@ Sri Lanka
 2006 A
 2001
 2009
-2002 A
-2001
-2005 A
-2003
-2002
-2001
-2004
-2004
-2004 A
-2006
 
 10 octobre
 8 juin
@@ -1105,16 +1125,6 @@ Sri Lanka
 6 janvier
 18 janvier
 20 mars
-14 avril
-18 janvier
-15 octobre
-5 décembre
-10 novembre
-18 janvier
-25 juillet
-23 octobre
-2 décembre
-22 octobre
 
 2010
 2002
@@ -1125,16 +1135,6 @@ Sri Lanka
 2007
 2002
 2009
-2002
-2002
-2005
-2003
-2002
-2002
-2004
-2004
-2004
-2006
 
 12
 
@@ -1150,6 +1150,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Rwanda
+Saint-Marin
+Saint-Siège
+Saint-Vincent-et-les Grenadines
+Sénégal
+Serbie
+Sierra Leone
+Slovaquie
+Slovénie
+Soudan
+Sri Lanka
 Suède* **
 Suisse
 Syrie*
@@ -1168,7 +1179,19 @@ Vanuatu
 Venezuela
 Vietnam
 Yémen
+Zimbabwe
 
+14 mars
+26 septembre
+24 octobre
+15 septembre
+5 novembre
+10 octobre
+17 septembre
+25 juin
+23 septembre
+2 novembre
+22 septembre
 19 janvier
 19 septembre
 15 mai
@@ -1187,6 +1210,7 @@ Yémen
 8 mai
 20 décembre
 15 décembre
+14 février
 
 *
 **
@@ -1195,9 +1219,21 @@ a
 b
 c
 d
+e
 
 Entrée en vigueur
 
+2002 A
+2011
+2001
+2005 A
+2003
+2002
+2001
+2004
+2004
+2004 A
+2006
 2007
 2006
 2003 A
@@ -1216,7 +1252,19 @@ Entrée en vigueur
 2002
 2001
 2004 A
+2012 A
 
+14 avril
+26 octobre
+18 janvier
+15 octobre
+5 décembre
+10 novembre
+18 janvier
+25 juillet
+23 octobre
+2 décembre
+22 octobre
 19 février
 19 octobre
 15 juin
@@ -1235,7 +1283,19 @@ Entrée en vigueur
 8 juin
 18 janvier
 15 janvier
+14 mars
 
+2002
+2011
+2002
+2005
+2003
+2002
+2002
+2004
+2004
+2004
+2006
 2007
 2006
 2003
@@ -1254,6 +1314,7 @@ Entrée en vigueur
 2002
 2002
 2005
+2012
 
 Réserves et déclarations.
 Objections.
@@ -1264,6 +1325,7 @@ Section des traités internationaux, 3003 Berne.
 Pour le Royaume de Belgique.
 Le Protocole ne s’applique pas à la Région administrative spéciale (RAS) de Hong Kong.
 Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
+Le Protocole ne s'applique pas au Tokélaou.
 Pour le Royaume en Europe.
 
 13
