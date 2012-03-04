@@ -4,8 +4,8 @@ sr: "0.230"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/602_603_603"
 title: "Convenzione del 14 luglio 1967 istitutiva dell'Organizzazione Mondiale della proprietà Intellettuale"
 lang: "it"
-version: "2007-03-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20070305/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20070305-it-pdf-a.pdf"
+version: "2012-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/602_603_603/20120305/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-602_603_603-20120305-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 dicembre 19692
 Istrumento di ratificazione depositato dalla Svizzera il 26 gennaio 1970
 Entrata in vigore per la Svizzera il 26 aprile 1970
 
-(Stato 5 marzo 2007)
+(Stato 5 marzo 2012)
 
 Le Parti Contraenti,
 animate dal desiderio di contribuire a una migliore comprensione e collaborazione
@@ -29,8 +29,7 @@ tra gli Stati, nel loro interesse reciproco e nel rispetto della loro sovranità
 desiderose, per incoraggiare l’attività creativa, di promuovere la protezione della
 proprietà intellettuale nel mondo,
 desiderose d’ammodernare e rendere più funzionale l’amministrazione delle Unioni
-istituite nei campi della protezione industriale e della protezione delle opere letterarie e artistiche, pur rispettando pienamente l’autonomia di ciascuna di queste
-Unioni,
+istituite nei campi della protezione industriale e della protezione delle opere letterarie e artistiche, pur rispettando pienamente l’autonomia di ciascuna di queste Unioni,
 hanno convenuto quanto segue:
 Art. 1
 
@@ -54,7 +53,9 @@ ii)
 
 iii) «Convenzione di Parigi», la Convenzione per la protezione della proprietà
 industriale, firmata il 20 marzo 18833, compreso ciascuno dei suoi Atti riveduti4;
+
 RU 1970 603; FF 1968 II 905
+1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
 presente Raccolta.
 2
@@ -63,7 +64,6 @@ Art. 1 n. 1 del DF del 2 dic. 1969 (RU 1970 601).
 [RU 7 517, 16 365, 19 213; CS 11 929]
 4
 RS 0.232.01/.04
-1
 
 1
 
@@ -81,7 +81,8 @@ Parigi;
 vi) «Unione di Berna», l’Unione internazionale creata dalla Convenzione di
 Berna;
 vii) «Unioni», l’Unione di Parigi, le Unioni particolari e gli Accordi particolari
-stabiliti in relazione alla medesima, l’Unione di Berna, come anche ogni altro impegno internazionale tendente a promuovere la protezione della proprietà intellettuale la cui amministrazione sia curata dall’Organizzazione
+stabiliti in relazione alla medesima, l’Unione di Berna, come anche ogni
+altro impegno internazionale tendente a promuovere la protezione della proprietà intellettuale la cui amministrazione sia curata dall’Organizzazione
 giusta l’articolo 4.iii);
 viii) «proprietà intellettuale», i diritti relativi:
 – alle opere letterarie, artistiche e scientifiche,
@@ -215,8 +216,8 @@ vii) determina le lingue di lavoro della Segreteria, tenendo presente la prassi
 delle Nazioni Unite;
 viii) invita a partecipare alla presente Convenzione gli Stati contemplati
 nell’articolo 5.2)ii);
-ix) decide quali Stati non membri dell’Organizzazione, quali organizzazioni intergovernative e quali organizzazioni internazionali non governative possono
-essere ammessi alle sue riunioni come osservatori;
+ix) decide quali Stati non membri dell’Organizzazione, quali organizzazioni
+intergovernative e quali organizzazioni internazionali non governative possono essere ammessi alle sue riunioni come osservatori;
 x)
 
 svolge qualsiasi altro compito utile nel quadro della presente Convenzione.
@@ -239,7 +240,8 @@ membri dell’Assemblea generale che non erano rappresentati, invitandoli a
 esprimere per iscritto, entro tre mesi dalla data della comunicazione, il loro
 voto o la loro astensione. Se, allo scadere del termine, il numero degli Stati
 che hanno espresso il loro voto o la loro astensione risulta almeno uguale al
-numero degli Stati mancanti per il conseguimento del quorum durante la sessione, le dette risoluzioni divengono esecutorie, purché nel contempo sia acquisita la maggioranza necessaria.
+numero degli Stati mancanti per il conseguimento del quorum durante la sessione, le dette risoluzioni divengono esecutorie, purché nel contempo sia
+acquisita la maggioranza necessaria.
 
 d)
 
@@ -264,7 +266,8 @@ maggioranza dei tre quarti dei voti espressi.
 f)
 
 L’approvazione di un accordo con l’Organizzazione delle Nazioni Unite
-conformemente alle disposizioni degli articoli 57 e 63 della Carta delle Nazioni Unite9 richiede la maggioranza dei nove decimi dei voti espressi.
+conformemente alle disposizioni degli articoli 57 e 63 della Carta delle
+Nazioni Unite9 richiede la maggioranza dei nove decimi dei voti espressi.
 
 g)
 
@@ -279,7 +282,8 @@ L’astensione non è considerata voto.
 
 i)
 
-Un delegato può rappresentare un solo Stato e votare soltanto a nome di esso.
+Un delegato può rappresentare un solo Stato e votare soltanto a nome di
+esso.
 
 4) a)
 
@@ -288,7 +292,8 @@ ordinaria; essa è convocata dal Direttore generale.
 
 b)
 
-L’Assemblea generale è convocata in sessione straordinaria dal Direttore generale, a richiesta del Comitato di coordinamento o d’un quarto degli Stati
+L’Assemblea generale è convocata in sessione straordinaria dal Direttore
+generale, a richiesta del Comitato di coordinamento o d’un quarto degli Stati
 membri dell’Assemblea generale.
 
 c)
@@ -323,7 +328,8 @@ Le spese di ciascuna delegazione sono a carico del Governo che l’ha designata.
 
 i)
 
-discute le questioni d’interesse generale nel campo della proprietà intellettuale e può adottare raccomandazioni concernenti tali questioni, sempre rispettando la competenza e l’autonomia delle Unioni;
+discute le questioni d’interesse generale nel campo della proprietà intellettuale e può adottare raccomandazioni concernenti tali questioni, sempre
+rispettando la competenza e l’autonomia delle Unioni;
 
 ii)
 
@@ -340,11 +346,12 @@ Nuovo termine, in vigore dal 1° giu. 1984 (RU 1984 823 1452).
 Proprietà intellettuale
 
 iii) stabilisce, nei limiti di detto preventivo, il programma biennale12 d’assistenza tecnico-giuridica;
-iv) adotta le modificazioni alla presente Convenzione secondo la procedura definita nell’articolo 17;
+iv) adotta le modificazioni alla presente Convenzione secondo la procedura
+definita nell’articolo 17;
 v)
 
-decide quali Stati non membri dell’Organizzazione, quali organizzazioni intergovernative e quali organizzazioni internazionali non governative possono
-essere ammessi alle sue riunioni come osservatori;
+decide quali Stati non membri dell’Organizzazione, quali organizzazioni
+intergovernative e quali organizzazioni internazionali non governative possono essere ammessi alle sue riunioni come osservatori;
 
 vi) svolge qualsiasi altro compito utile nel quadro della presente Convenzione.
 3) a)
@@ -362,7 +369,8 @@ Riservate le disposizioni dell’articolo 17, la Conferenza decide con la maggio
 d)
 
 L’ammontare dei contributi degli Stati partecipi della presente Convenzione
-ma non membri di una delle Unioni è stabilito da un voto al quale solo i delegati di questi Stati hanno il diritto d’intervenire.
+ma non membri di una delle Unioni è stabilito da un voto al quale solo i
+delegati di questi Stati hanno il diritto d’intervenire.
 
 e)
 
@@ -370,7 +378,8 @@ L’astensione non è considerata voto.
 
 f)
 
-Un delegato può rappresentare un solo Stato e votare soltanto a nome di esso.
+Un delegato può rappresentare un solo Stato e votare soltanto a nome di
+esso.
 
 4) a)
 
@@ -392,7 +401,8 @@ Comitato di coordinamento
 
 È istituito un Comitato di coordinamento comprendente gli Stati partecipi
 della presente Convenzione che sono membri dei Comitato esecutivo
-dell’Unione di Parigi, del Comitato esecutivo dell’Unione di Berna o di entrambi. Tuttavia, se uno di questi Comitati esecutivi comprende più di un
+dell’Unione di Parigi, del Comitato esecutivo dell’Unione di Berna o di
+entrambi. Tuttavia, se uno di questi Comitati esecutivi comprende più di un
 quarto dei Paesi membri dell’Assemblea che l’ha eletto, il detto Comitato
 designa, fra i suoi membri, gli Stati che diverranno membri del Comitato di
 coordinamento in modo tale che il loro numero non ecceda il succitato quarto, restando inteso che il Paese sul cui territorio l’Organizzazione ha sede
@@ -415,7 +425,8 @@ Organizzazione mondiale
 
 c)
 
-Allorché il Comitato di coordinamento esamina sia delle questioni interessanti direttamente il programma o il preventivo della Conferenza e il suo ordine del giorno, sia delle proposte di modificazioni della presente Convenzione, suscettibili d’influire sui diritti od obblighi degli Stati partecipi della
+Allorché il Comitato di coordinamento esamina sia delle questioni interessanti direttamente il programma o il preventivo della Conferenza e il suo
+ordine del giorno, sia delle proposte di modificazioni della presente Convenzione, suscettibili d’influire sui diritti od obblighi degli Stati partecipi della
 presente Convenzione ma non membri di una delle Unioni, un quarto di questi Stati interviene alle riunioni del Comitato di coordinamento con i medesimi diritti dei membri di questo Comitato. La Conferenza elegge ad ogni
 sessione ordinaria gli Stati che devono intervenire a tali riunioni.
 
@@ -459,7 +470,9 @@ dell’Organizzazione.
 
 b)
 
-Il Comitato di coordinamento è convocato in sessione straordinaria dal Direttore generale, sia per iniziativa di quest’ultimo, sia a richiesta del suo presidente o di un quarto dei suoi membri.
+Il Comitato di coordinamento è convocato in sessione straordinaria dal
+Direttore generale, sia per iniziativa di quest’ultimo, sia a richiesta del suo
+presidente o di un quarto dei suoi membri.
 
 13
 
@@ -482,7 +495,8 @@ La metà dei membri del Comitato di coordinamento costituisce il quorum.
 
 c)
 
-Un delegato può rappresentare un solo Stato e votare soltanto a nome di esso.
+Un delegato può rappresentare un solo Stato e votare soltanto a nome di
+esso.
 
 6) a)
 
@@ -495,7 +509,8 @@ Nonostante il raggiungimento della maggioranza semplice, ogni membro del
 Comitato di coordinamento può, immediatamente dopo il voto, domandare
 che si proceda a un computo speciale dei voti nel modo seguente: si compilano due liste sulle quali figurano rispettivamente i nomi degli Stati membri
 del Comitato esecutivo dell’Unione di Parigi e i nomi degli Stati membri del
-Comitato esecutivo dell’Unione di Berna; il voto di ciascuno Stato viene iscritto a fianco del suo nome su ciascuna delle liste in cui appare. Ove questo computo speciale indichi che la maggioranza semplice non è ottenuta in
+Comitato esecutivo dell’Unione di Berna; il voto di ciascuno Stato viene
+iscritto a fianco del suo nome su ciascuna delle liste in cui appare. Ove questo computo speciale indichi che la maggioranza semplice non è ottenuta in
 entrambe le liste, la proposta oggetto del voto non è considerata adottata.
 
 7) Ogni Stato membro dell’Organizzazione che non sia membro del Comitato di
@@ -544,7 +559,8 @@ Direttore generale o un membro del personale da lui designato è, d’ufficio, s
 dell’Ufficio internazionale. Egli nomina i Vicedirettori generali, previa approvazione
 del Comitato di coordinamento. Le condizioni d’impiego sono fissate dallo Statuto
 del personale che deve essere approvato dal Comitato di coordinamento, su proposta
-del Direttore generale. La considerazione preminente nel reclutamento e nella determinazione delle condizioni d’impiego deve essere la necessità di assicurare il
+del Direttore generale. La considerazione preminente nel reclutamento e nella
+determinazione delle condizioni d’impiego deve essere la necessità di assicurare il
 massimo grado di efficienza, competenza e integrità. Sarà data la debita considerazione all’importanza di reclutare il personale sulla base del criterio geografico più
 esteso possibile.
 8) Le funzioni dei Direttore generale e dei membri del personale hanno carattere
@@ -552,7 +568,8 @@ esclusivamente internazionale. Nell’adempimento dei loro doveri, questi funzio
 non solleciteranno né riceveranno istruzioni da alcun governo o da alcun’altra autorità estranea all’Organizzazione. Essi dovranno astenersi da qualunque azione che
 possa compromettere la loro posizione di funzionari internazionali. Ciascuno Stato
 membro s’impegna a rispettare il carattere esclusivamente internazionale delle
-funzioni del Direttore generale e dei membri del personale e a non cercare di influenzarli nell’adempimento dei loro compiti.
+funzioni del Direttore generale e dei membri del personale e a non cercare di
+influenzarli nell’adempimento dei loro compiti.
 Art. 10
 
 Sede
@@ -602,7 +619,8 @@ Questo bilancio è finanziato dalle risorse seguenti:
 i) i contributi degli Stati partecipi della presente Convenzione ma non
 membri di una delle Unioni;
 ii) le somme eventualmente messe a disposizione di questo bilancio dalle
-Unioni, restando inteso che l’ammontare della somma stanziata da ciascuna Unione è stabilita dalla rispettiva Assemblea e che ciascuna Unione ha facoltà di non contribuire a questo bilancio;
+Unioni, restando inteso che l’ammontare della somma stanziata da ciascuna Unione è stabilita dalla rispettiva Assemblea e che ciascuna
+Unione ha facoltà di non contribuire a questo bilancio;
 iii) le somme riscosse per servizi resi dall’Ufficio internazionale nel settore
 dell’assistenza tecnico-giuridica;
 iv) i doni, i lasciti e le sovvenzioni di cui l’Organizzazione fruisce per gli
@@ -611,13 +629,14 @@ scopi contemplati nel comma a).
 4) a)
 
 Per determinare la loro quota contributiva al bilancio della Conferenza, gli
-Stati partecipi della presente Convenzione ma non membri di una delle Unioni, si ripartiscono in tre classi e pagano contributi annui in rapporto al seguente numero di unità:
+Stati partecipi della presente Convenzione ma non membri di una delle
+Unioni, si ripartiscono in tre classi e pagano contributi annui in rapporto al
+seguente numero di unità:
 Classe A
-Classe B
-Classe C
-
 10
+Classe B
 3
+Classe C
 1
 
 b)
@@ -777,8 +796,7 @@ delle due Unioni viene contato nei due gruppi. A questa data, la presente Conven
 nessuna delle Unioni, hanno compiuto, al più tardi tre mesi prima di detta data, uno
 degli atti previsti nell’articolo 14.1).
 2) Per quanto riguarda ogni altro Stato, la presente Convenzione entra in vigore tre
-mesi dopo la data in cui lo Stato ha compiuto uno degli atti previsti nell’articolo
-14.1).
+mesi dopo la data in cui lo Stato ha compiuto uno degli atti previsti nell’articolo 14.1).
 Art. 16
 
 Riserve
@@ -877,16 +895,17 @@ della proprietà intellettuale BIRPI) o al loro Direttore.
 14
 
 Gli Stati membri di una delle Unioni, ma non ancora partecipi della presente
-Convenzione, possono, durante cinque anni a contare dalla sua entrata in vigore, esercitare, se lo desiderano, i diritti di cui godrebbero se vi partecipas-
+Convenzione, possono, durante cinque anni a contare dalla sua entrata in
+vigore, esercitare, se lo desiderano, i diritti di cui godrebbero se vi parteci-
 
 Organizzazione mondiale
 
 0.230
 
-sero. Lo Stato che intende valersi di questa facoltà deposita a tal fine presso
-il Direttore generale una notificazione scritta, che prende effetto alla data del
-suo ricevimento. Tali Stati sono ritenuti membri dell’Assemblea generale e
-della Conferenza fino allo scadere del detto periodo.
+passero. Lo Stato che intende valersi di questa facoltà deposita a tal fine
+presso il Direttore generale una notificazione scritta, che prende effetto alla
+data del suo ricevimento. Tali Stati sono ritenuti membri dell’Assemblea
+generale e della Conferenza fino allo scadere del detto periodo.
 b)
 
 Allo scadere del periodo di cinque anni, questi Stati non hanno più diritto di
@@ -899,7 +918,8 @@ Non appena divengono partecipi della presente Convenzione, detti Stati possono n
 3) a)
 
 Fintanto che tutti gli Stati membri delle Unioni di Parigi o di Berna non siano divenuti partecipi della presente Convenzione, l’Ufficio internazionale e
-il Direttore generale svolgono inoltre le funzioni spettanti sia agli Uffici internazionali riuniti per la protezione della proprietà industriale, letteraria e
+il Direttore generale svolgono inoltre le funzioni spettanti sia agli Uffici
+internazionali riuniti per la protezione della proprietà industriale, letteraria e
 artistica sia al loro Direttore.
 
 b)
@@ -928,7 +948,7 @@ Fatto a Stoccolma, il 14 luglio 1967.
 
 Proprietà intellettuale
 
-Campo d’applicazione il 5 marzo 200716
+Campo d’applicazione il 5 marzo 201216
 Stati partecipanti
 
 Ratifica
@@ -973,8 +993,6 @@ Canada
 Capo Verde
 Ceca, Repubblica
 Ciad
-Cile
-Cina
 
 13 settembre
 31 marzo
@@ -1011,8 +1029,6 @@ Cina
 7 aprile
 18 dicembre
 26 giugno
-25 marzo
-3 marzo
 
 16
 
@@ -1055,8 +1071,6 @@ Entrata in vigore
 1997 A
 1992 S
 1970 A
-1975 A
-1980 A
 
 13 dicembre
 30 giugno
@@ -1093,11 +1107,6 @@ Entrata in vigore
 7 luglio
 1° gennaio
 26 settembre
-25 giugno
-3 giugno
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 2005
 1992
@@ -1134,8 +1143,12 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 1997
 1993
 1970
-1975
-1980
+
+RU 1976 1847, 1978 454, 1979 291, 1980 884, 1981 551, 1983 24, 1984 219, 1985 172,
+1986 105, 1987 498, 1988 1996, 1990 709, 1991 964, 1995 1084, 2003 4051, 2007 1327
+e 2012 1491.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.230
 
@@ -1150,6 +1163,8 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Cile
+Cina
 Cipro
 Colombia
 Comore
@@ -1190,9 +1205,9 @@ Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau
-Guyana
-Haiti
 
+25 marzo
+3 marzo
 26 luglio
 4 febbraio
 3 gennaio
@@ -1233,11 +1248,11 @@ Haiti
 13 agosto
 26 marzo
 28 marzo
-25 luglio
-2 agosto
 
 Entrata in vigore
 
+1975 A
+1980 A
 1984 A
 1980 A
 2005 A
@@ -1278,9 +1293,9 @@ Entrata in vigore
 1980 A
 1997 A
 1988 A
-1994 A
-1983 A
 
+25 giugno
+3 giugno
 26 ottobre
 4 maggio
 3 aprile
@@ -1321,9 +1336,9 @@ Entrata in vigore
 13 novembre
 26 giugno
 28 giugno
-25 ottobre
-2 novembre
 
+1975
+1980
 1984
 1980
 2005
@@ -1364,8 +1379,6 @@ Entrata in vigore
 1980
 1997
 1988
-1994
-1983
 17
 
 0.230
@@ -1381,6 +1394,8 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Guyana
+Haiti
 Honduras
 India
 Indonesia
@@ -1421,9 +1436,9 @@ Montenegro
 Mozambico
 Myanmar
 Namibia
-Nepal
-Nicaragua
 
+25 luglio
+2 agosto
 15 agosto
 31 gennaio
 18 settembre
@@ -1460,17 +1475,17 @@ Nicaragua
 3 giugno
 3 dicembre
 28 novembre
-14 giugno
+4 dicembre
 23 settembre
 15 febbraio
 23 settembre
-4 novembre
-5 febbraio
 
 18
 
 Entrata in vigore
 
+1994 A
+1983 A
 1983 A
 1975 A
 1979
@@ -1507,13 +1522,13 @@ Entrata in vigore
 1993 S
 1974
 1978 A
-2001 S
+2006 S
 1996 A
 2001 A
 1991 A
-1996 A
-1985 A
 
+25 ottobre
+2 novembre
 15 novembre
 1° maggio
 18 dicembre
@@ -1554,9 +1569,9 @@ Entrata in vigore
 23 dicembre
 15 maggio
 23 dicembre
-4 febbraio
-5 maggio
 
+1994
+1983
 1983
 1975
 1979
@@ -1597,8 +1612,6 @@ Entrata in vigore
 1996
 2001
 1991
-1997
-1985
 
 0.230
 
@@ -1613,6 +1626,10 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Entrata in vigore
+
+Nepal
+Nicaragua
 Niger
 Nigeria
 Norvegia
@@ -1622,8 +1639,11 @@ Niue
 Tokelau
 Oman
 Paesi Bassi*
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -1650,12 +1670,9 @@ Serbia
 Sierra Leone
 Singapore
 Siria
-Slovacchia
-Slovenia
-Somalia
-Spagna
-Sri Lanka
 
+4 novembre
+5 febbraio
 18 febbraio
 9 gennaio
 8 marzo
@@ -1666,7 +1683,52 @@ Sri Lanka
 19 novembre
 9 ottobre
 9 ottobre
-23 dicembre
+9 ottobre
+
+1996 A
+1985 A
+1975
+1995 A
+1974
+1984 A
+1984
+1984
+1984
+1996 A
+1974
+1974
+1974
+
+4 febbraio
+5 maggio
+18 maggio
+9 aprile
+8 giugno
+20 giugno
+20 giugno
+20 giugno
+20 giugno
+19 febbraio
+9 gennaio
+9 gennaio
+9 gennaio
+
+1997
+1985
+1975
+1995
+1974
+1984
+1984
+1984
+1984
+1997
+1975
+1975
+1975
+
+9 ottobre
+9 ottobre
 6 ottobre
 17 giugno
 10 aprile
@@ -1693,25 +1755,9 @@ Sri Lanka
 18 febbraio
 10 settembre
 18 agosto
-30 dicembre
-12 giugno
-18 agosto
-6 giugno
-20 giugno
 
-Entrata in vigore
-
-1975
-1995 A
 1974
-1984 A
-1984
-1984
-1984
-1996 A
 1974
-1974 A
-1985
 1976 A
 1983 A
 1997 A
@@ -1738,23 +1784,9 @@ Entrata in vigore
 1986 A
 1990 A
 2004 A
-1992 S
-1992 S
-1982 A
-1969
-1978 A
 
-18 maggio
-9 aprile
-8 giugno
-20 giugno
-20 giugno
-20 giugno
-20 giugno
-19 febbraio
 9 gennaio
 9 gennaio
-1° gennaio
 6 gennaio
 17 settembre
 10 luglio
@@ -1781,23 +1813,9 @@ Entrata in vigore
 18 maggio
 10 dicembre
 18 novembre
-1° gennaio
-25 giugno
-18 novembre
-26 aprile
-20 settembre
 
 1975
-1995
-1974
-1984
-1984
-1984
-1984
-1997
 1975
-1975
-1986
 1977
 1983
 1997
@@ -1824,11 +1842,6 @@ Entrata in vigore
 1986
 1990
 2004
-1993
-1991
-1982
-1970
-1978
 19
 
 0.230
@@ -1844,6 +1857,13 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Entrata in vigore
+
+Slovacchia
+Slovenia
+Somalia
+Spagna
+Sri Lanka
 Stati Uniti
 Sudafrica
 Sudan
@@ -1865,12 +1885,18 @@ Uganda
 Ungheria
 Uruguay
 Uzbekistan
+Vanuatu
 Venezuela
 Vietnam
 Yemena
 Zambia
 Zimbabwe
 
+30 dicembre
+12 giugno
+18 agosto
+6 giugno
+20 giugno
 25 maggio
 23 dicembre
 15 novembre
@@ -1892,9 +1918,15 @@ Zimbabwe
 18 dicembre
 21 settembre
 5 maggio
+2 dicembre
 23 agosto
 7 aprile
 
+1992 S
+1992 S
+1982 A
+1969
+1978 A
 1970
 1974
 1973 A
@@ -1916,6 +1948,7 @@ Zimbabwe
 1969
 1979 A
 1993 S
+2011 A
 1984 A
 1981 S
 
@@ -1925,11 +1958,11 @@ Zimbabwe
 1977 A
 1981 A
 
-a
-*
-
-Entrata in vigore
-
+1° gennaio
+25 giugno
+18 novembre
+26 aprile
+20 settembre
 25 agosto
 23 marzo
 15 febbraio
@@ -1951,12 +1984,18 @@ Entrata in vigore
 26 aprile
 21 dicembre
 25 dicembre
+2 marzo
 23 novembre
 2 luglio
 22 maggio
 14 maggio
 29 dicembre
 
+1993
+1991
+1982
+1970
+1978
 1970
 1975
 1974
@@ -1978,17 +2017,20 @@ Entrata in vigore
 1970
 1979
 1991
+2012
 1984
 1976
 1990
 1977
 1981
 
-Yemen(Sanaa) aveva aderito alla Conv. il 29 dic. 1978 e Yemen (Aden) il 27 set. 1989.
-Questi due Stati si sono uniti, il 22 mag. 1990, in un solo Stato denominato: "Yemen".
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi francesi e
-inglesi si possono consultare sul sito Internet dell’Organizzazione mondiale della proprietà
-intellettuale: http://www.wipo.int/treaties/fr/ od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si possono
+consultare sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale:
+www.wipo.int/treaties/fr/ od ottenere presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione trattati internazionali, 3003 Berna.
+a Yemen(Sanaa) aveva aderito alla Conv. il 29 dic. 1978 e Yemen (Aden) il 27 set. 1989.
+Questi due Stati si sono uniti, il 22 mag. 1990, in un solo Stato denominato: «Yemen».
+*
 
 20
