@@ -4,8 +4,8 @@ sr: "0.425.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372"
 title: "Convenzione del 24 maggio 1983 relativa alla creazione di un'organizzazione europea per l'esercizio di satelliti meteorologici (Eumetsat) (con All.)"
 lang: "it"
-version: "2008-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372/20081121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1372_1372_1372-20081121-it-pdf-a.pdf"
+version: "2012-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372/20120305/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1372_1372_1372-20120305-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Emendata dal Protocollo del 5 giugno 19913
 Approvato dall’Assemblea federale il 14 marzo 19954
 Entrato in vigore per gli Stati Parte alla Convenzione il 19 novembre 2000
 
-(Stato 21 novembre 2008)
+(Stato 5 marzo 2012)
 
 Gli Stati Parte alla presente Convenzione,
 Considerando che:
@@ -137,7 +137,7 @@ L’Eumetsat ha inoltre l’obiettivo di contribuire all’osservazione operativ
 e al rilevamento dei mutamenti climatici nel pianeta.
 2
 
-Organizzazione europea per l’esercizio di satelliti meteorologici
+Eumetsat
 
 0.425.43
 
@@ -243,7 +243,7 @@ presente Convenzione:
 
 4
 
-Organizzazione europea per l’esercizio di satelliti meteorologici
+Eumetsat
 
 0.425.43
 
@@ -346,9 +346,9 @@ gli Stati partecipanti a un programma facoltativo decidono tutte le misure
 relative all’esecuzione di un programma facoltativo a maggioranza di un terzo degli Stati membri presenti e votanti, che rappresenta almeno i due terzi
 dell’ammontare totale dei contributi.
 
-Organizzazione europea per l’esercizio di satelliti meteorologici
-
 0.425.43
+
+Eumetsat
 
 Il coefficiente di uno Stato partecipante ammonta a al massimo al 30 per
 cento anche quando la quota di contribuzione finanziaria di detto Stato è più
@@ -467,11 +467,11 @@ detta politica.
 
 8
 
-Organizzazione europea per l’esercizio di satelliti meteorologici
+0.425.43
+
+Eumetsat
 
 Art. 9
-
-0.425.43
 
 Responsabilità
 
@@ -560,11 +560,11 @@ regolamento finanziario approvato dal Consiglio con decisione conforme all’art
 
 10
 
-Organizzazione europea per l’esercizio di satelliti meteorologici
+0.425.43
+
+Eumetsat
 
 Art. 12
-
-0.425.43
 
 Revisione dei conti
 
@@ -659,9 +659,9 @@ all’articolo 5.3 (c) per i programmi facoltativi.
 bilancio preventivo generale a ai programmi facoltativi sono adattate dal Consiglio.
 12
 
-Organizzazione europea per l’esercizio di satelliti meteorologici
-
 0.425.43
+
+Eumetsat
 
 Nel quadro dei programmi facoltativi gli Stati partecipanti decidono in merito a
 qualsiasi adattamento alle tabelle dei contributi in seguito all’adesione di detto Stato
@@ -757,9 +757,9 @@ b)
 il deposito di ogni strumento di ratifica, di accettazione, di approvazione o di
 adesione;
 
-Organizzazione europea per l’esercizio di satelliti meteorologici
-
 0.425.43
+
+Eumetsat
 
 c)
 
@@ -806,7 +806,19 @@ Scienza e ricerca
 
 Allegati I e II6
 
-Campo d'applicazione il 21 novembre 20087
+6
+
+16
+
+Questi all. vengono considerati abrogati allo scadere del programma Meteosat
+operativo (MOP) alla fine del 1995, senza dover ricorrere ad una decisione degli Stati
+membri dell’Eumetsat (vedi art. 23 cpv. 2 del Prot. del 5 giu. 1991 – RU 2004 1141).
+
+0.425.43
+
+Eumetsat
+
+Campo d'applicazione il 5 marzo 20127
 Stati partecipanti
 
 Ratifica
@@ -814,6 +826,7 @@ Adesione (A)
 
 Austria
 Belgio
+Ceca, Repubblica
 Croazia
 Danimarca
 Finlandia
@@ -822,15 +835,18 @@ Germania
 Grecia
 Irlanda
 Italia
+Lettonia
 Lussemburgo
 Norvegia
 Paesi Bassi*a
+Polonia
 Portogallo
-Regno Unito*
+Regno Unito
 Territori sotto la sovranità del
 Regno Unito posti nella
 regione dove è applicabile la
 convenzione
+Romania
 Slovacchia
 Slovenia
 Spagna
@@ -841,6 +857,7 @@ Ungheria
 
 29 dicembre
 10 giugno
+12 maggio
 8 dicembre
 29 giugno
 22 ottobre
@@ -849,14 +866,17 @@ Ungheria
 20 ottobre
 4 dicembre
 27 giugno
+26 maggio
 9 luglio
 11 settembre
 15 gennaio
+30 giugno
 7 febbraio
 2 febbraio
 
 1993 A
 1994
+2010 A
 2006 A
 1992
 1992
@@ -865,14 +885,17 @@ Ungheria
 2000
 1996
 2000
+2009 A
 2002 A
 1998
 1992
+2009 A
 1996
 1993
 
 29 dicembre
 19 novembre
+12 maggio
 8 dicembre
 19 novembre
 19 novembre
@@ -881,14 +904,17 @@ Ungheria
 19 novembre
 19 novembre
 19 novembre
+26 maggio
 9 luglio
 19 novembre
 19 novembre
+30 giugno
 19 novembre
 19 novembre
 
 1993
 2000
+2010
 2006
 2000
 2000
@@ -897,13 +923,16 @@ Ungheria
 2000
 2000
 2000
+2009
 2002
 2000
 2000
+2009
 2000
 2000
 
 2 febbraio
+29 novembre
 3 gennaio
 19 febbraio
 4 maggio
@@ -913,6 +942,7 @@ Ungheria
 9 ottobre
 
 1993
+2010 A
 2006 A
 2008 A
 1993
@@ -922,8 +952,9 @@ Ungheria
 2008 A
 
 19 novembre
+29 novembre
 3 gennaio
-20 marzo
+19 febbraio
 19 novembre
 19 giugno
 19 novembre
@@ -931,6 +962,7 @@ Ungheria
 9 ottobre
 
 2000
+2010
 2006
 2008
 2000
@@ -943,22 +975,25 @@ Ungheria
 
 a
 
-6
-
 7
-
-16
 
 Entrata in vigore
 
 Riserve e dichiarazioni
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet del Governo Svizzero:
-www.dfae.admin.ch/depositaire oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+può essere consultato sul sito Internet del DFAE: www.dfae.admin.ch/depositaire
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 Per il Regno in Europa.
 
-Questi all. vengono considerati abrogati allo scadere del programma Meteosat
-operativo (MOP) alla fine del 1995, senza dover ricorrere ad una decisione degli Stati
-membri dell’Eumetsat (vedi art. 23 cpv. 2 del Prot. del 5 giu. 1991 – RU 2004 1141).
+RU 1986 1389, 1989 178, 1990 1158, 2004 1153, 2009 61 e 2012 1557.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
+
+17
+
+0.425.43
+
+18
+
+Scienza e ricerca
