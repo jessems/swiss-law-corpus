@@ -4,8 +4,8 @@ sr: "0.425.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372"
 title: "Übereinkommen vom 24. Mai 1983 zur Gründung einer europäischen Organisation für die Nutzung von meteorologischen Satelliten (Eumetsat) (mit Anhängen)"
 lang: "de"
-version: "2008-11-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372/20081121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1372_1372_1372-20081121-de-pdf-a.pdf"
+version: "2012-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/1372_1372_1372/20120305/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-1372_1372_1372-20120305-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -25,7 +25,7 @@ Geändert durch Protokoll vom 5. Juni 19913
 Von der Bundesversammlung genehmigt am 14. März 19954
 In Kraft getreten für die Vertragsparteien des Übereinkommens am 19. November 2000
 
-(Stand am 21. November 2008)
+(Stand am 5. März 2012)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass:
@@ -792,7 +792,7 @@ bedarf (siehe Art. 23 Abs. 2 des Änderungsprotokolls vom 5. Juni 1991 – AS 20
 
 Meteorologische Satelliten Eumetsat
 
-Geltungsbereich am 21. November 20087
+Geltungsbereich am 5. März 20127
 Vertragsstaaten
 
 Ratifikation
@@ -824,6 +824,9 @@ Italien
 1986
 Kroatien
 8. Dezember 2006 B
+Lettland
+26. Mai
+2009 B
 Luxemburg
 9. Juli
 2002 B
@@ -835,9 +838,14 @@ Norwegen
 1985
 Österreich
 29. Dezember 1993
+Polen
+30. Juni
+2009 B
 Portugal
 3. Mai
 1989
+Rumänien
+29. November 2010 B
 Schweden*
 25. Januar
 1985
@@ -853,14 +861,17 @@ Slowenien
 Spanien
 4. Februar
 1985
+Tschechische Republik
+12. Mai
+2010 B
 Türkei
 20. August
 1984
 Ungarn
 9. Oktober
 2008 B
-Vereinigtes Königreich* wie auch 21. Mai
 1985
+Vereinigtes Königreich* wie auch 21. Mai
 für die Gebiete unter der Gebietshoheit des Vereinigten Königreichs, die in der Region liegen,
 in welcher das Übereinkommen
 anwendbar ist
@@ -889,6 +900,8 @@ Inkrafttreten
 19. Juni
 1986
 8. Dezember 2006
+26. Mai
+2009
 9. Juli
 2002
 19. Juni
@@ -896,18 +909,23 @@ Inkrafttreten
 19. Juni
 1986
 29. Dezember 1993
+30. Juni
+2009
 3. Mai
 1989
+29. November 2010
 19. Juni
 1986
 19. Juni
 1986
 3. Januar
 2006
-20. März
+19. Februar
 2008
 19. Juni
 1986
+12. Mai
+2010
 19. Juni
 1986
 9. Oktober
@@ -916,14 +934,15 @@ Inkrafttreten
 1986
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Schweizerischen Regierung:
-http://www.dfae.admin.ch/depositar eingesehen oder bei der Direktion für Völkerrecht,
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite des EDA:
+www.dfae.admin.ch/depositaire eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa
 
+AS 1986 1389, 1989 178, 1990 1158, 2004 1153, 2009 61 und 2012 1557.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 17
 
