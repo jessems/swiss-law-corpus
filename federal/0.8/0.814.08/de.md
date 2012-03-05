@@ -4,8 +4,8 @@ sr: "0.814.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/603"
 title: "Protokoll vom 21. Mai 2003 über Schadstofffreisetzungs- und -transferregister (mit Anhängen)"
 lang: "de"
-version: "2009-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20091008/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20091008-de-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20120306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,8 @@ Protokoll
 über Schadstofffreisetzungs- und -transferregister
 Abgeschlossen in Kiew am 21. Mai 2003
 Schweizerische Ratifikationsurkunde hinterlegt am 27. April 2007
-In Kraft getreten für die Schweiz am 8. Oktober 2009 (Stand am 8. Oktober 2009)
+In Kraft getreten für die Schweiz am 8. Oktober 2009
+(Stand am 6. März 2012)
 
 Die Vertragsparteien dieses Protokolls,
 unter Hinweis auf Artikel 5 Absatz 9 und Artikel 10 Absatz 2 des Übereinkommens
@@ -42,10 +43,9 @@ gestützt auf den Durchführungsplan des Weltgipfels von 2002 für nachhaltige E
 Chemikalien anregt, beispielsweise mittels nationaler Schadstofffreisetzungs- und
 -transferregister,
 unter Berücksichtigung der Arbeit des Zwischenstaatlichen Forums für Chemikaliensicherheit, insbesondere der Erklärung von Bahia über Chemikaliensicherheit
-aus dem Jahr 2000, der Massnahmenprioritäten für den Zeitraum nach dem Jahr
 AS 2009 5133
 1
-Der französische Originaltext fndet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Im gegenseitigen Einvernehmen mit Deutschland und Österreich verwendet die Schweiz
 in Abweichung von der abgestimmten Übersetzung durchgehend «Transfer» bzw.
@@ -54,10 +54,11 @@ in Abweichung von der abgestimmten Übersetzung durchgehend «Transfer» bzw.
 
 1
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
-
 0.814.08
 
+Protokoll über Schadstofffreisetzungs- und -transferregister
+
+aus dem Jahr 2000, der Massnahmenprioritäten für den Zeitraum nach dem Jahr
 2000 und des Aktionsplans zu Schadstofffreisetzungs- und -transferregistern/Emissionsinventaren,
 ferner unter Berücksichtigung der im Rahmen des Interinstitutionellen Programms
 für den umweltgerechten Umgang mit Chemikalien durchgeführten Tätigkeiten,
@@ -80,11 +81,9 @@ Initiativen zu Schadstoffen und Abfällen, darunter das Stockholmer Übereinkomm
 von 20013 über persistente organische Schadstoffe und das Basler Übereinkommen
 von 19894 über die Kontrolle des grenzüberschreitenden Transfers gefährlicher
 Abfälle und ihrer Entsorgung,
-in der Erkenntnis, dass mit einem integrierten Vorgehen zur Minimierung der
-Umweltbelastung und des Abfallaufkommens aus dem Betrieb von Industrieanlagen
-und sonstigen Quellen ein hohes Schutzniveau für die Umwelt insgesamt erreicht,
-Fortschritte hin zu einer nachhaltigen, umweltverträglichen Entwicklung erzielt und
-die Gesundheit gegenwärtiger und künftiger Generationen geschützt werden sollen,
+in der Erkenntnis, dass mit einem integrierten Vorgehen zur Minimierung der Umweltbelastung und des Abfallaufkommens aus dem Betrieb von Industrieanlagen und
+sonstigen Quellen ein hohes Schutzniveau für die Umwelt insgesamt erreicht, Fortschritte hin zu einer nachhaltigen, umweltverträglichen Entwicklung erzielt und die
+Gesundheit gegenwärtiger und künftiger Generationen geschützt werden sollen,
 überzeugt vom Nutzen von Schadstofffreisetzungs- und -transferregistern als einem
 kosteneffizienten Instrument, mit dem Verbesserungen im Umweltverhalten angeregt werden können, das den öffentlichen Zugang zu Informationen über Schadstoffe
 gewährleistet, die in einem menschlichen Lebensumfeld freigesetzt oder innerhalb
@@ -92,7 +91,6 @@ eines solchen oder durch ein solches hindurch transferiert werden, und das von d
 Regierungen dazu genutzt werden kann, Trends zu verfolgen, Fortschritte bei der
 Verringerung der Umweltbelastung nachzuweisen, die Einhaltung bestimmter internationaler Übereinkünfte zu überwachen sowie Prioritäten zu setzen und die Fortschritte zu bewerten, die im Rahmen umweltpolitischer Strategien und Programme
 erzielt wurden,
-
 3
 4
 
@@ -139,11 +137,10 @@ könnte.
 
 3
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
-
+0.814.08
 Art. 2
 
-0.814.08
+Protokoll über Schadstofffreisetzungs- und -transferregister
 
 Begriffsbestimmungen
 
@@ -151,9 +148,7 @@ Im Sinne dieses Protokolls:
 1. bedeutet «Vertragspartei», soweit sich aus dem Wortlaut nichts anderes ergibt,
 einen Staat oder eine Organisation der regionalen Wirtschaftsintegration nach Artikel 24, der oder die zugestimmt hat, durch dieses Protokoll gebunden zu sein, und
 für den oder die das Protokoll in Kraft ist;
-2. bedeutet «Übereinkommen» das am 25. Juni 1998 in Aarhus (Dänemark)
-beschlossene Übereinkommen über den Zugang zu Informationen, die Öffentlichkeitsbeteiligung an Entscheidungsverfahren und den Zugang zu Gerichten in
-Umweltangelegenheiten;
+2. bedeutet «Übereinkommen» das am 25. Juni 1998 in Aarhus (Dänemark) beschlossene Übereinkommen über den Zugang zu Informationen, die Öffentlichkeitsbeteiligung an Entscheidungsverfahren und den Zugang zu Gerichten in Umweltangelegenheiten;
 3. bedeutet «Öffentlichkeit» eine oder mehrere natürliche oder juristische Personen
 und, in Übereinstimmung mit den innerstaatlichen Rechtsvorschriften oder der
 innerstaatlichen Praxis, deren Vereinigungen, Organisationen oder Gruppen;
@@ -243,9 +238,9 @@ a)
 ist hinsichtlich der Meldungen zu Punktquellen betriebsspezifisch;
 5
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
-
 0.814.08
+
+Protokoll über Schadstofffreisetzungs- und -transferregister
 
 b)
 
@@ -392,13 +387,12 @@ Transfermeldungen nach Absatz 5 Buchstabe d entschieden hat,
 
 7
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
-
 0.814.08
 
+Protokoll über Schadstofffreisetzungs- und -transferregister
+
 iii) jährlich gefährliche Abfälle in einer Menge von über 2 Tonnen oder
-sonstige Abfälle in einer Menge von über 2000 Tonnen aus dem
-Betrieb hinaus transferiert, sofern sich die Vertragspartei für abfallspezifische Transfermeldungen nach Absatz 5 Buchstabe d entschieden
+sonstige Abfälle in einer Menge von über 2000 Tonnen aus dem Betrieb hinaus transferiert, sofern sich die Vertragspartei für abfallspezifische Transfermeldungen nach Absatz 5 Buchstabe d entschieden
 hat, oder
 iv) Schadstoffe nach Anhang II in Abwasser, das zur Abwasserbehandlung
 bestimmt ist, in Mengen aus dem Betrieb hinaus transferiert, die den
@@ -443,14 +437,16 @@ oder Boden, einschliesslich Verpressen, erfolgt,
 d)
 
 entweder:
-i) die Menge jedes nach Absatz 2 zu meldenden Schadstoffs, die im Erhebungsjahr aus dem Betrieb hinaus transferiert wird, differenziert nach
 
 Schutz des ökologischen Gleichgewichts
 
-0.814.08
+i)
 
 ii)
 
+0.814.08
+
+die Menge jedes nach Absatz 2 zu meldenden Schadstoffs, die im Erhebungsjahr aus dem Betrieb hinaus transferiert wird, differenziert nach
 den zur Beseitigung und den zur Verwertung transferierten Mengen,
 sowie den Namen und die Adresse des aufnehmenden Betriebs, oder
 die Menge des nach Absatz 2 zu meldenden Abfalls, die im Erhebungsjahr nach ausserhalb des Betriebs transferiert wird, differenziert nach
@@ -458,9 +454,7 @@ gefährlichem Abfall und sonstigem Abfall, wobei mit der Angabe «R»
 für Verwertung und mit der Angabe «D» für Beseitigung zu vermerken
 ist, ob der Abfall nach Anhang III zur Verwertung oder zur Beseitigung
 bestimmt ist, sowie bei grenzüberschreitenden Transfers gefährlicher
-Abfälle den Namen und die Adresse des Abfallverwertungs- oder
-Abfallbeseitigungsbetriebs und den tatsächlichen Verwertungs- oder
-Beseitigungsort, an dem der transferierte Abfall aufgenommen wird,
+Abfälle den Namen und die Adresse des Abfallverwertungs- oder Abfallbeseitigungsbetriebs und den tatsächlichen Verwertungs- oder Beseitigungsort, an dem der transferierte Abfall aufgenommen wird,
 
 e)
 
@@ -469,9 +463,7 @@ im Erhebungsjahr aus dem Betrieb hinaus transferiert wird, und
 
 f)
 
-die Methode zur Ermittlung der unter den Buchstaben c bis e genannten
-Daten nach Artikel 9 Absatz 2 mit dem Hinweis, ob sich die Daten auf
-Messungen, Berechnungen oder Schätzungen stützen.
+die Methode zur Ermittlung der unter den Buchstaben c bis e genannten Daten nach Artikel 9 Absatz 2 mit dem Hinweis, ob sich die Daten auf Messungen, Berechnungen oder Schätzungen stützen.
 
 6. Die Informationen nach Absatz 5 Buchstaben c bis e umfassen Daten über Freisetzungen und Transfers aufgrund von Routinetätigkeiten und von ausserordentlichen Ereignissen.
 7. Jede Vertragspartei präsentiert in ihrem Register in angemessener räumlicher
@@ -491,31 +483,30 @@ im Register nach Kalenderjahren zusammengestellt und präsentiert werden sowie
 öffentlich verfügbar sind. Das Erhebungsjahr ist das Kalenderjahr, auf das sich die
 Daten beziehen. Das erste Erhebungsjahr ist das Kalenderjahr nach dem Jahr, in dem
 das Protokoll für die betreffende Vertragspartei in Kraft tritt. Die Meldungen nach
-Artikel 7 erfolgen jährlich. Das zweite Erhebungsjahr kann jedoch das zweite
-Kalenderjahr nach dem ersten Erhebungsjahr sein.
+Artikel 7 erfolgen jährlich. Das zweite Erhebungsjahr kann jedoch das zweite Kalenderjahr nach dem ersten Erhebungsjahr sein.
 2. Jede Vertragspartei, die keine Organisation der regionalen Wirtschaftsintegration
 ist, stellt sicher, dass die Daten binnen 15 Monaten nach Ende eines jeden Erhebungsjahrs in ihr Register aufgenommen werden. Für die Daten des ersten Erhebungsjahrs erstreckt sich diese Frist auf zwei Jahre.
-3. Jede Vertragspartei, die eine Organisation der regionalen Wirtschaftsintegration
-ist, stellt sicher, dass die Daten eines bestimmten Erhebungsjahrs sechs Monate nach
-dem Zeitpunkt in ihr Register aufgenommen werden, zu dem die Vertragsparteien,
-9
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+9
 
 0.814.08
 
+Protokoll über Schadstofffreisetzungs- und -transferregister
+
+3. Jede Vertragspartei, die eine Organisation der regionalen Wirtschaftsintegration
+ist, stellt sicher, dass die Daten eines bestimmten Erhebungsjahrs sechs Monate nach
+dem Zeitpunkt in ihr Register aufgenommen werden, zu dem die Vertragsparteien,
 die keine Organisationen der regionalen Wirtschaftsintegration sind, hierzu verpflichtet sind.
 Art. 9
 
 Erhebung der Daten und Aufzeichnung
 
 1. Jede Vertragspartei verpflichtet die Eigentümer oder Betreiber der nach Artikel 7
-meldepflichtigen Betriebe, die Daten zu erheben, die benötigt werden, um mit
-angemessener Häufigkeit die nach Artikel 7 zu meldenden Freisetzungen des
-Betriebs und Transfers aus dem Betrieb hinaus im Einklang mit Absatz 2 zu
-bestimmen, sowie die Aufzeichnungen der Daten, aus denen die gemeldeten Informationen gewonnen wurden, für einen Zeitraum von fünf Jahren nach Ablauf des
-betreffenden Erhebungsjahrs für die zuständigen Behörden verfügbar zu halten. In
-diesen Aufzeichnungen ist auch die Datenerhebungsmethode festzuhalten.
+meldepflichtigen Betriebe, die Daten zu erheben, die benötigt werden, um mit angemessener Häufigkeit die nach Artikel 7 zu meldenden Freisetzungen des Betriebs
+und Transfers aus dem Betrieb hinaus im Einklang mit Absatz 2 zu bestimmen,
+sowie die Aufzeichnungen der Daten, aus denen die gemeldeten Informationen
+gewonnen wurden, für einen Zeitraum von fünf Jahren nach Ablauf des betreffenden
+Erhebungsjahrs für die zuständigen Behörden verfügbar zu halten. In diesen Aufzeichnungen ist auch die Datenerhebungsmethode festzuhalten.
 2. Jede Vertragspartei verpflichtet die Eigentümer oder Betreiber der nach Artikel 7
 meldepflichtigen Betriebe, die besten verfügbaren Informationen zu nutzen; dazu
 können Überwachungsdaten, Emissionsfaktoren, Massenbilanzen, indirekte Überwachung oder andere Berechnungen, Experteneinschätzungen oder andere Verfahren gehören. Soweit angemessen, sollen dabei international anerkannte Methoden
@@ -541,8 +532,6 @@ Protokolls in erster Linie, dass ihr Register über öffentliche Telekommunikati
 unmittelbare elektronische Mittel leicht öffentlich zugänglich, so stellt die betreffende Vertragspartei sicher, dass ihre zuständige Behörde diese Informationen auf
 Antrag so bald wie möglich, spätestens jedoch einen Monat nach Antragstellung,
 durch sonstige wirksame Mittel zur Verfügung stellt.
-3. Vorbehaltlich des Absatzes 4 stellt jede Vertragspartei sicher, dass der Zugang zu
-den in ihrem Register enthaltenen Informationen unentgeltlich ist.
 
 10
 
@@ -550,6 +539,8 @@ Schutz des ökologischen Gleichgewichts
 
 0.814.08
 
+3. Vorbehaltlich des Absatzes 4 stellt jede Vertragspartei sicher, dass der Zugang zu
+den in ihrem Register enthaltenen Informationen unentgeltlich ist.
 4. Jede Vertragspartei kann ihrer zuständigen Behörde gestatten, für Reproduktion
 und Zusendung der konkreten Informationen nach Absatz 2 ein Entgelt zu verlangen, wobei dieses Entgelt eine angemessene Höhe jedoch nicht überschreiten darf.
 5. Sind die im Register einer Vertragspartei enthaltenen Informationen nicht durch
@@ -559,12 +550,10 @@ Art. 12
 
 Vertraulichkeit
 
-1. Jede Vertragspartei kann die zuständige Behörde ermächtigen, im Register
-gespeicherte Informationen vertraulich zu behandeln, wenn die öffentliche Bekanntgabe dieser Informationen negative Auswirkungen hätte auf:
+1. Jede Vertragspartei kann die zuständige Behörde ermächtigen, im Register gespeicherte Informationen vertraulich zu behandeln, wenn die öffentliche Bekanntgabe dieser Informationen negative Auswirkungen hätte auf:
 a)
 
-internationale Beziehungen, die Landesverteidigung oder die öffentliche
-Sicherheit;
+internationale Beziehungen, die Landesverteidigung oder die öffentliche Sicherheit;
 
 b)
 
@@ -593,7 +582,13 @@ Bekanntgabe erwogen.
 3. Jedes Mal wenn nach Absatz 1 Informationen vertraulich behandelt werden, ist
 im Register anzugeben, welche Art von Information vorenthalten wird, beispielsweise, falls möglich, durch Nennung der allgemeinen Stoffbezeichnungen, und aus
 welchem Grund sie vorenthalten wird.
+
+11
+
+0.814.08
 Art. 13
+
+Protokoll über Schadstofffreisetzungs- und -transferregister
 
 Beteiligung der Öffentlichkeit an der Entwicklung nationaler
 Schadstofffreisetzungs- und -transferregister
@@ -601,13 +596,6 @@ Schadstofffreisetzungs- und -transferregister
 1. Jede Vertragspartei schafft im Rahmen ihres innerstaatlichen Rechts geeignete
 Möglichkeiten für die Beteiligung der Öffentlichkeit an der Entwicklung ihres
 nationalen Schadstofffreisetzungs- und -transferregisters.
-
-11
-
-Protokoll über Schadstofffreisetzungs- und -transferregister
-
-0.814.08
-
 2. Im Sinne des Absatzes 1 schafft jede Vertragspartei die Möglichkeit eines unentgeltlichen öffentlichen Zugangs zu den Informationen über die geplanten Massnahmen zur Entwicklung ihres nationalen Schadstofffreisetzungs- und -transferregisters
 sowie die Möglichkeit, Kommentare, Informationen, Analysen oder Stellungnahmen
 vorzulegen, die für das Entscheidungsverfahren von Belang sind; die betreffende
@@ -645,6 +633,10 @@ Zweckmässigkeit:
 
 12
 
+Schutz des ökologischen Gleichgewichts
+
+0.814.08
+
 a)
 
 bei internationalen Massnahmen zur Unterstützung der Ziele dieses Protokolls;
@@ -662,10 +654,6 @@ d)
 
 beim Austausch von Informationen nach diesem Protokoll über Transfers
 zwischen Vertragsparteien.
-
-Schutz des ökologischen Gleichgewichts
-
-0.814.08
 
 2. Die Vertragsparteien fördern die Zusammenarbeit untereinander und mit einschlägigen internationalen Organisationen je nach Zweckmässigkeit, um Folgendes
 voranzubringen:
@@ -699,11 +687,6 @@ innerhalb von sechs Monaten, nachdem es vom Exekutivsekretär der Wirtschaftskom
 einem Drittel der Vertragsparteien unterstützt werden.
 2. Die Tagung der Vertragsparteien überprüft auf der Grundlage regelmässiger
 Berichterstattung der Vertragsparteien ständig die Durchführung und Weiterentwicklung dieses Protokolls; vor diesem Hintergrund:
-
-6
-
-7
-
 a)
 
 überprüft sie die Entwicklung der Schadstofffreisetzungs- und -transferregister und fördert deren fortschreitende Stärkung und Übereinstimmung;
@@ -721,6 +704,12 @@ d)
 
 prüft sie und trifft gegebenenfalls Massnahmen zur Stärkung der internationalen Zusammenarbeit nach Artikel 16;
 
+13
+
+0.814.08
+
+Protokoll über Schadstofffreisetzungs- und -transferregister
+
 e)
 
 setzt sie, wenn sie dies für notwendig erachtet, Unterorgane6 ein;
@@ -733,31 +722,17 @@ erachtet, und beschliesst sie;
 g)
 
 berät sie auf ihrem ersten Treffen eine Geschäftsordnung für ihre Treffen
-und die ihrer Unterorgane7 und beschliesst sie durch Konsens, gegebenen-
-
-Im gegenseitigen Einvernehmen mit Deutschland verwenden die Schweiz und Österreich
-in Abweichung von der abgestimmten Übersetzung das Wort «Unterorgane» statt
-«Nebengremien».
-Siehe Fussnote 4.
-
-13
-
-Protokoll über Schadstofffreisetzungs- und -transferregister
-
-0.814.08
-
-falls unter Berücksichtigung einer von der Tagung der Vertragsparteien des
+und die ihrer Unterorgane7 und beschliesst sie durch Konsens, gegebenenfalls unter Berücksichtigung einer von der Tagung der Vertragsparteien des
 Übereinkommens beschlossenen Geschäftsordnung;
+
 h)
 
-prüft sie die Schaffung finanzieller Regelungen durch Konsens und von
-Mechanismen für technische Hilfe, um die Durchführung dieses Protokolls
-zu erleichtern;
+prüft sie die Schaffung finanzieller Regelungen durch Konsens und von Mechanismen für technische Hilfe, um die Durchführung dieses Protokolls zu
+erleichtern;
 
 i)
 
-ersucht sie gegebenenfalls um die Unterstützung sonstiger einschlägiger
-internationaler Gremien bei der Verfolgung der Ziele dieses Protokolls; und
+ersucht sie gegebenenfalls um die Unterstützung sonstiger einschlägiger internationaler Gremien bei der Verfolgung der Ziele dieses Protokolls; und
 
 j)
 
@@ -779,7 +754,23 @@ Vertragsparteien teilzunehmen. Ihre Zulassung und Teilnahme regelt die Geschäft
 5. Jede nichtstaatliche Organisation, die in den Bereichen, auf die sich dieses Protokoll bezieht, sachkundig ist und die den Exekutivsekretär der Wirtschaftskommission für Europa über ihren Wunsch informiert hat, bei einem Treffen der Tagung der
 Vertragsparteien vertreten zu sein, hat die Berechtigung, als Beobachter teilzunehmen, wenn nicht ein Drittel der auf dem Treffen anwesenden Vertragsparteien
 dagegen Einwände erhebt. Ihre Zulassung und Teilnahme regelt die Geschäftsordnung, die von der Tagung der Vertragsparteien beschlossen wird.
+
+6
+
+7
+
+14
+
+Im gegenseitigen Einvernehmen mit Deutschland verwenden die Schweiz und Österreich
+in Abweichung von der abgestimmten Übersetzung das Wort «Unterorgane» statt
+«Nebengremien».
+Siehe Fussnote 4.
+
+Schutz des ökologischen Gleichgewichts
+
 Art. 18
+
+0.814.08
 
 Stimmrecht
 
@@ -790,12 +781,6 @@ ihrer Zuständigkeit ihr Stimmrecht mit der Anzahl von Stimmen aus, die der Anza
 ihrer Mitgliedstaaten entspricht, welche Vertragsparteien sind. Diese Organisationen
 üben ihr Stimmrecht nicht aus, wenn ihre Mitgliedstaaten ihr Stimmrecht ausüben,
 und umgekehrt.
-
-14
-
-Schutz des ökologischen Gleichgewichts
-
-0.814.08
 Art. 19
 
 Anhänge
@@ -829,6 +814,12 @@ treten für die Vertragsparteien, die sie ratifiziert, angenommen oder genehmigt
 haben, am neunzigsten Tag nach dem Eingang der Ratifikations-, Annahme- oder
 Genehmigungsurkunden von mindestens drei Vierteln derjenigen, die zum Zeitpunkt
 der Beschlussfassung Vertragsparteien waren, beim Verwahrer in Kraft. Danach
+15
+
+0.814.08
+
+Protokoll über Schadstofffreisetzungs- und -transferregister
+
 treten sie für jede andere Vertragspartei am neunzigsten Tag nach dem Zeitpunkt in
 Kraft, zu dem diese Vertragspartei ihre Urkunde über die Ratifikation, Annahme
 oder Genehmigung der Änderungen hinterlegt hat.
@@ -836,12 +827,6 @@ oder Genehmigung der Änderungen hinterlegt hat.
 sie dies dem Verwahrer schriftlich innerhalb von zwölf Monaten nach dem Tag der
 Zuleitung der Änderung durch den Verwahrer. Der Verwahrer teilt allen Vertragsparteien den Eingang jeder derartigen Notifikation unverzüglich mit. Eine Vertragspartei kann jederzeit eine frühere Notifikation der Nichtannahme zurücknehmen;
 damit tritt die Änderung des Anhangs für diese Vertragspartei in Kraft.
-15
-
-Protokoll über Schadstofffreisetzungs- und -transferregister
-
-0.814.08
-
 9. Änderungen eines Anhangs treten für die Vertragsparteien, die dem Verwahrer
 keine Notifikation nach Absatz 8 vorgelegt haben, zwölf Monate nach ihrer Zuleitung durch den Verwahrer nach Absatz 6 in Kraft, sofern zu diesem Zeitpunkt
 höchstens ein Drittel der Vertragsparteien, die zum Zeitpunkt des Änderungsbeschlusses Vertragsparteien waren, eine solche Notifikation vorgelegt haben.
@@ -879,7 +864,14 @@ Auf ihrem ersten Treffen legt die Tagung der Vertragsparteien durch Konsens auss
 Verfahren und institutionelle Regelungen zur Beurteilung und Förderung der Einhaltung der Bestimmungen dieses Protokolls und zur Behandlung von Fällen fest, in
 denen die Bestimmungen nicht eingehalten wurden. Bei der Festlegung dieser Verfahren und Regelungen prüft die Tagung der Vertragsparteien unter anderem, ob
 Mitteilungen von Mitgliedern der Öffentlichkeit zu Angelegenheiten im Zusammenhang mit diesem Protokoll zugelassen werden.
+
+16
+
+Schutz des ökologischen Gleichgewichts
+
 Art. 23
+
+0.814.08
 
 Beilegung von Streitigkeiten
 
@@ -891,12 +883,6 @@ dieses Protokolls oder beim Beitritt zu ihm oder jederzeit danach kann ein Staat
 Verwahrer schriftlich erklären, dass er für eine nicht nach Absatz 1 beigelegte Streitigkeit eines der folgenden Mittel der Streitbeilegung oder beide gegenüber jeder
 anderen Vertragspartei, welche dieselbe Verpflichtung übernimmt, als obligatorisch
 anerkennt:
-
-16
-
-Schutz des ökologischen Gleichgewichts
-
-0.814.08
 a)
 
 die Vorlage der Streitigkeit beim Internationalen Gerichtshof;
@@ -933,6 +919,13 @@ Ratifikation, Annahme, Genehmigung und Beitritt
 
 1. Dieses Protokoll bedarf der Ratifikation, Annahme oder Genehmigung durch die
 in Artikel 24 genannten Staaten und Organisationen der regionalen Wirtschaftsintegration, die es unterzeichnet haben.
+
+17
+
+0.814.08
+
+Protokoll über Schadstofffreisetzungs- und -transferregister
+
 2. Dieses Protokoll steht vom 1. Januar 2004 an für die in Artikel 24 genannten
 Staaten und Organisationen der regionalen Wirtschaftsintegration zum Beitritt offen.
 3. Jede in Artikel 24 genannte Organisation der regionalen Wirtschaftsintegration,
@@ -944,13 +937,7 @@ In diesen Fällen sind die Organisation und die Mitgliedstaaten nicht berechtigt
 Rechte aus dem Protokoll gleichzeitig auszuüben.
 4. In ihren Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunden erklären die in Artikel 24 genannten Organisationen der regionalen Wirtschaftsintegration
 den Umfang ihrer Zuständigkeiten für die durch dieses Protokoll erfassten Angelegenheiten. Diese Organisationen teilen dem Verwahrer auch jede wesentliche Änderung des Umfangs ihrer Zuständigkeiten mit.
-17
-
-Protokoll über Schadstofffreisetzungs- und -transferregister
-
 Art. 27
-
-0.814.08
 
 Inkrafttreten
 
@@ -977,24 +964,29 @@ Eine Vertragspartei kann jederzeit nach Ablauf von drei Jahren nach dem Tag, an
 dem dieses Protokoll für sie in Kraft getreten ist, durch eine an den Verwahrer
 gerichtete schriftliche Notifikation von dem Protokoll zurücktreten. Der Rücktritt
 wird am neunzigsten Tag nach Eingang der Notifikation beim Verwahrer wirksam.
+
+18
+
+Schutz des ökologischen Gleichgewichts
+
 Art. 30
+
+0.814.08
 
 Verbindliche Wortlaute
 
 Die Urschrift dieses Protokolls, dessen englischer, französischer und russischer
 Wortlaut gleichermassen verbindlich ist, wird beim Generalsekretär der Vereinten
 Nationen hinterlegt.
-
-Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses
-Abkommen unterschrieben.
+Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Abkommen unterschrieben.
 Geschehen zu Kiew am 21. Mai 2003.
 (Es folgen die Unterschriften)
 
-18
+19
 
 0.814.08
 
-Schutz des ökologischen Gleichgewichts
+Protokoll über Schadstofffreisetzungs- und -transferregister
 
 Anhang I
 
@@ -1044,10 +1036,11 @@ iii)Aufbringen von schmelzflüssigen metallischen
 Schutzschichten
 d)
 
+20
+
 Eisenmetallgiessereien
 
-Kapazitäts
-schwellenwert
+Kapazitätsschwellenwert
 (Spalte 1)
 
 Mitarbeiterschwellenwert
@@ -1086,9 +1079,9 @@ pro Stunde
 mit einer Produktionskapazität
 von 20 t pro Tag
 
-19
+0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schutz des ökologischen Gleichgewichts
 
 Nr.
 
@@ -1123,8 +1116,6 @@ iii)Zementklinkern oder Kalk in anderen Öfen
 e)
 f)
 
-20
-
 Mitarbeiterschwellenwert
 (Spalte 2)
 
@@ -1147,11 +1138,8 @@ ii) Kalk in Drehrohröfen
 
 d)
 
-Kapazitäts
-schwellenwert
+Kapazitätsschwellenwert
 (Spalte 1)
-
-0.814.08
 
 Anlagen zur Gewinnung von Asbest und zur
 Herstellung von Erzeugnissen aus Asbest
@@ -1161,6 +1149,9 @@ Anlagen zum Schmelzen mineralischer Stoffe
 einschliesslich der Herstellung von Mineralfasern
 
 *
+
+10 Mitarbeiter
+
 wenn die Oberfläche des
 Abbaugebiets
 25 ha entspricht
@@ -1180,18 +1171,17 @@ mit einer
 Schmelzkapazität
 von 20 t pro Tag
 
-10 Mitarbeiter
+21
 
 0.814.08
 
-Schutz des ökologischen Gleichgewichts
+Protokoll über Schadstofffreisetzungs- und -transferregister
 
 Nr.
 
 Tätigkeit
 
-Kapazitäts
-schwellenwert
+Kapazitätsschwellenwert
 (Spalte 1)
 
 g)
@@ -1250,14 +1240,16 @@ iv) von Salzen wie Ammoniumchlorid, Kaliumchlorat, Kaliumkarbonat, Natriumkarbon
 
 b)
 
+22
+
 Mitarbeiterschwellenwert
 (Spalte 2)
 
 10 Mitarbeiter
 
-21
+0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schutz des ökologischen Gleichgewichts
 
 Nr.
 
@@ -1322,13 +1314,8 @@ Papier und Holz
 Industrieanlagen für die Herstellung von Zellstoff
 aus Holz oder anderen Faserstoffen
 
-22
-
-Kapazitäts
-schwellenwert
+Kapazitätsschwellenwert
 (Spalte 1)
-
-0.814.08
 
 Mitarbeiterschwellenwert
 (Spalte 2)
@@ -1366,16 +1353,17 @@ Tag
 
 10 Mitarbeiter
 
+23
+
 0.814.08
 
-Schutz des ökologischen Gleichgewichts
+Protokoll über Schadstofffreisetzungs- und -transferregister
 
 Nr.
 
 Tätigkeit
 
-Kapazitäts
-schwellenwert
+Kapazitätsschwellenwert
 (Spalte 1)
 
 b)
@@ -1439,6 +1427,8 @@ b)
 
 c)
 
+24
+
 10 Mitarbeiter
 i) mit 40 000
 Plätzen für
@@ -1454,11 +1444,9 @@ Sauen
 Schalentiere pro
 Jahr
 
-23
-
 0.814.08
 
-Protokoll über Schadstofffreisetzungs- und -transferregister
+Schutz des ökologischen Gleichgewichts
 
 Nr.
 
@@ -1491,8 +1479,7 @@ oder Graphitieren
 Anlagen für den Bau von und zum Lackieren oder
 zum Entfernen von Lackierungen von Schiffen
 
-Kapazitäts
-schwellenwert
+Kapazitätsschwellenwert
 (Spalte 1)
 
 Mitarbeiterschwellenwert
@@ -1522,17 +1509,16 @@ sind meldepflichtig).
 Spalte 2 enthält die in Artikel 7 Absatz 1 Buchstabe b genannten Mitarbeiterschwellenwerte.
 «10 Mitarbeiter» bedeutet das Äquivalent von 10 Vollzeitbeschäftigten.
 
-24
-
 25
 
-8
-9
-10
-11
-12
-13
-14
+0.814.08
+
+Schutz des ökologischen Gleichgewichts
+
+Anhang II
+
+Schadstoffe
+Nr.
 
 1
 2
@@ -1541,21 +1527,27 @@ Spalte 2 enthält die in Artikel 7 Absatz 1 Buchstabe b genannten Mitarbeitersch
 5
 6
 7
+8
+9
+10
+11
+12
+13
+14
 
-Nr.
+26
 
-2551-62-4
-
-10024-97-2
-7664-41-7
+CAS-Nummer
 
 74-82-8
 630-08-0
 124-38-9
+10024-97-2
+7664-41-7
 
-CAS-Nummer
+2551-62-4
 
-Schadstoffe
+Schadstoff
 
 Methan (CH4)
 Kohlenmonoxid (CO)
@@ -1574,13 +1566,80 @@ Gesamtphosphor
 teilhalogenierte Fluorchlorkohlenwasserstoffe
 (HFCKWs)
 
-Schadstoff
+Schwellenwert für Freisetzungen
+(Spalte 1)
+in Luft
 
-Protokoll der Schadstofffreisetzungs- und transferregister
+in Wasser
+
+in den Boden
+
+(Spalte 1a)
+
+(Spalte 1b)
+
+(Spalte 1c)
+
+Schwellenwert
+für Transfers von
+Schadstoffen aus
+dem Betrieb
+hinaus
+(Spalte 2)
 
 kg/Jahr
 
 kg/Jahr
+
+kg/Jahr
+
+kg/Jahr
+
+Schwellenwert
+für die Herstellung, Verarbeitung oder
+Verwendung
+(Spalte 3)
+kg/Jahr
+
+100 000
+500 000
+100 Mio.
+100
+10 000
+10 000
+100 000
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+*
+*
+*
+*
+*
+10 000
+*
 
 100 000
 100
@@ -1594,9 +1653,10 @@ kg/Jahr
 –
 –
 –
+50 000
+5 000
 –
-–
-–
+
 –
 –
 –
@@ -1604,47 +1664,6 @@ kg/Jahr
 50 000
 5 000
 –
-
-(Spalte 1b)
-
-100 000
-500 000
-100 Mio.
-100
-10 000
-10 000
-100 000
-
-in Wasser
-
-in Luft
-(Spalte 1a)
-
-Schwellenwert für Freisetzungen
-(Spalte 1)
-
-kg/Jahr
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-50 000
-5 000
-–
-
-(Spalte 1c)
-
-in den Boden
-
-kg/Jahr
 
 –
 –
@@ -1654,23 +1673,6 @@ kg/Jahr
 10 000
 100
 
-–
-–
-–
-–
-–
-–
-–
-
-Schwellenwert
-für Transfers von
-Schadstoffen aus
-dem Betrieb
-hinaus
-(Spalte 2)
-
-kg/Jahr
-
 *
 *
 *
@@ -1678,42 +1680,12 @@ kg/Jahr
 10 000
 10 000
 10 000
-
-*
-*
-*
-*
-*
-10 000
-*
-
-Schwellenwert
-für die Herstellung, Verarbeitung oder
-Verwendung
-(Spalte 3)
-
-Anhang II
 
 0.814.08
 
-7440-38-2
-7440-43-9
-7440-47-3
-7440-50-8
-7439-97-6
-7440-02-0
-7439-92-1
-7440-66-6
-15972-60-8
-309-00-2
-1912-24-9
-57-74-9
-143-50-0
-470-90-6
-85535-84-8
-2921-88-2
-50-29-3
-107-06-2
+Protokoll der Schadstofffreisetzungs- und transferregister
+
+Nr.
 
 15
 16
@@ -1736,11 +1708,30 @@ Anhang II
 33
 34
 
-26
+27
 
 CAS-Nummer
 
-Nr.
+7440-38-2
+7440-43-9
+7440-47-3
+7440-50-8
+7439-97-6
+7440-02-0
+7439-92-1
+7440-66-6
+15972-60-8
+309-00-2
+1912-24-9
+57-74-9
+143-50-0
+470-90-6
+85535-84-8
+2921-88-2
+50-29-3
+107-06-2
+
+Schadstoff
 
 Fluorchlorkohlenwasserstoffe (FCKWs)
 Halone
@@ -1763,114 +1754,19 @@ Chlorpyrifos
 DDT
 1,2-Dichlorethan (EDC)
 
-Schadstoff
-
-Schutz des ökologischen Gleichgewichts
-
-(Spalte 1b)
-kg/Jahr
-
-kg/Jahr
-
-1
-1
-20
-10
-100
-100
-10
-50
-200
-200
-–
-1
-–
-1
-1
-–
-–
-–
-1
-5 000
+Schwellenwert für Freisetzungen
+(Spalte 1)
+in Luft
 
 in Wasser
 
-in Luft
-(Spalte 1a)
-
-–
-–
-5
-5
-50
-50
-1
-20
-20
-100
-1
-1
-1
-1
-1
-1
-1
-1
-1
-10
-
-Schwellenwert für Freisetzungen
-(Spalte 1)
-
-kg/Jahr
-
-(Spalte 1c)
-
-–
-–
-5
-5
-50
-50
-1
-20
-20
-100
-1
-1
-1
-1
-1
-1
-1
-1
-1
-10
-
 in den Boden
 
-kg/Jahr
+(Spalte 1a)
 
-100
-100
-50
-5
-200
-500
-5
-500
-50
-5 000
-5
-1
-5
-1
-1
-5
-10
-5
-1
-100
+(Spalte 1b)
+
+(Spalte 1c)
 
 Schwellenwert
 für Transfers von
@@ -1881,41 +1777,128 @@ hinaus
 
 kg/Jahr
 
-10 000
-10 000
+kg/Jahr
+
+kg/Jahr
+
+kg/Jahr
+
+1
+1
+20
+10
+100
+100
+10
+50
+200
+200
+–
+1
+–
+1
+1
+–
+–
+–
+1
+5 000
+
+–
+–
+5
+5
+50
+50
+1
+20
+20
+100
+1
+1
+1
+1
+1
+1
+1
+1
+1
+10
+
+–
+–
+5
+5
+50
+50
+1
+20
+20
+100
+1
+1
+1
+1
+1
+1
+1
+1
+1
+10
+
+100
+100
 50
 5
-10 000
-10 000
+200
+500
 5
-10 000
+500
 50
-10 000
-10 000
+5 000
+5
 1
-10 000
+5
 1
 1
-10 000
-10 000
-10 000
+5
+10
+5
 1
-10 000
+100
 
 Schwellenwert
 für die Herstellung, Verarbeitung oder
 Verwendung
 (Spalte 3)
+kg/Jahr
+
+10 000
+10 000
+50
+5
+10 000
+10 000
+5
+10 000
+50
+10 000
+10 000
+1
+10 000
+1
+1
+10 000
+10 000
+10 000
+1
+10 000
 
 0.814.08
 
-27
+Schutz des ökologischen Gleichgewichts
 
-75-09-2
-60-57-1
-330-54-1
-115-29-7
-72-20-8
+Nr.
 
 35
 36
@@ -1938,6 +1921,21 @@ Verwendung
 53
 54
 
+28
+
+CAS-Nummer
+
+75-09-2
+60-57-1
+330-54-1
+115-29-7
+72-20-8
+76-44-8
+118-74-1
+87-68-3
+608-73-1
+58-89-9
+2385-85-5
 608-93-5
 87-86-5
 1336-36-3
@@ -1946,16 +1944,7 @@ Verwendung
 56-23-5
 12002-48-1
 
-76-44-8
-118-74-1
-87-68-3
-608-73-1
-58-89-9
-2385-85-5
-
-CAS-Nummer
-
-Nr.
+Schadstoff
 
 Dichlormethan (DCM)
 Dieldrin
@@ -1978,36 +1967,34 @@ Tetrachlorethylen (PER)
 Tetrachlormethan (TCM)
 Trichlorbenzole (TCBs)
 
-Schadstoff
+Schwellenwert für Freisetzungen
+(Spalte 1)
+in Luft
 
-Protokoll der Schadstofffreisetzungs- und transferregister
+in Wasser
 
-kg/Jahr
+in den Boden
 
-kg/Jahr
-
-10
-1
-1
-1
-1
-5 000
-1
-1
-1
-1
-1
-1
-0,001
-1
-1
-0,1
-1
-–
-–
-–
+(Spalte 1a)
 
 (Spalte 1b)
+
+(Spalte 1c)
+
+Schwellenwert
+für Transfers von
+Schadstoffen aus
+dem Betrieb
+hinaus
+(Spalte 2)
+
+kg/Jahr
+
+kg/Jahr
+
+kg/Jahr
+
+kg/Jahr
 
 5 000
 1
@@ -2030,16 +2017,6 @@ kg/Jahr
 100
 10
 
-in Wasser
-
-in Luft
-(Spalte 1a)
-
-Schwellenwert für Freisetzungen
-(Spalte 1)
-
-kg/Jahr
-
 10
 1
 1
@@ -2061,11 +2038,26 @@ kg/Jahr
 –
 –
 
-(Spalte 1c)
-
-in den Boden
-
-kg/Jahr
+10
+1
+1
+1
+1
+5 000
+1
+1
+1
+1
+1
+1
+0,001
+1
+1
+0,1
+1
+–
+–
+–
 
 100
 1
@@ -2089,12 +2081,9 @@ kg/Jahr
 5 000
 
 Schwellenwert
-für Transfers von
-Schadstoffen aus
-dem Betrieb
-hinaus
-(Spalte 2)
-
+für die Herstellung, Verarbeitung oder
+Verwendung
+(Spalte 3)
 kg/Jahr
 
 10 000
@@ -2118,21 +2107,11 @@ kg/Jahr
 10 000
 10 000
 
-Schwellenwert
-für die Herstellung, Verarbeitung oder
-Verwendung
-(Spalte 3)
-
 0.814.08
 
-71-55-6
-79-34-5
-79-01-6
-67-66-3
-8001-35-2
-75-01-4
-120-12-7
-71-43-2
+Protokoll der Schadstofffreisetzungs- und transferregister
+
+Nr.
 
 55
 56
@@ -2143,44 +2122,18 @@ Verwendung
 61
 62
 
-28
-
-75-21-8
-34123-59-6
-91-20-3
-
-66
-67
-68
-69
-70
-71
-
-117-81-7
-108-95-2
-
-100-41-4
-
-65
-
-63
-64
-
 CAS-Nummer
 
-Nr.
+Schadstoff
 
-Ethylenoxid
-Isoproturon
-Naphthalin
-zinnorganische Verbindungen (als Gesamt-Sn)
-Di-(2-ethylhexyl)phthalat (DEHP)
-Phenole (als Gesamt-C)
-
-Bromierte Diphenylether (PBDE)
-Nonylphenolethoxylate (NP/NPEs) und verwandte
-Stoffe
-Ethylbenzol
+71-55-6
+79-34-5
+79-01-6
+67-66-3
+8001-35-2
+75-01-4
+120-12-7
+71-43-2
 
 1,1,1-Trichlorethan
 1,1,2,2-Tetrachlorethan
@@ -2191,125 +2144,54 @@ Vinylchlorid
 Anthracen
 Benzol
 
-Schadstoff
+65
 
-Schutz des ökologischen Gleichgewichts
+100-41-4
 
-kg/Jahr
+Bromierte Diphenylether (PBDE)
+Nonylphenolethoxylate (NP/NPEs) und verwandte
+Stoffe
+Ethylbenzol
 
-kg/Jahr
+66
+67
+68
+69
+70
+71
 
-5 000
-–
-100
-–
-10
-–
+75-21-8
+34123-59-6
+91-20-3
 
-–
+63
+64
 
-–
-–
+29
 
-–
-–
-–
-–
-1
-10
-1
-200
+117-81-7
+108-95-2
 
-10
-1
-10
-50
-1
-20
-
-200
-(als BTEX)a
-
-1
-1
-
-(als BTEX)a
-
-(Spalte 1b)
-
-100
-50
-2 000
-500
-1
-5 000
-50
-5 000
-
-in Wasser
-
-in Luft
-(Spalte 1a)
+Ethylenoxid
+Isoproturon
+Naphthalin
+zinnorganische Verbindungen (als Gesamt-Sn)
+Di-(2-ethylhexyl)phthalat (DEHP)
+Phenole (als Gesamt-C)
 
 Schwellenwert für Freisetzungen
 (Spalte 1)
+in Luft
 
-–
-–
-–
-–
-1
-10
-1
-200
-
-10
-1
-10
-50
-1
-20
-
-200
-
-(als BTEX)a
-
-1
-1
-
-(als BTEX)a
-
-kg/Jahr
-
-(Spalte 1c)
+in Wasser
 
 in den Boden
 
-5 000
-5 000
-5 000
-5 000
-1
-100
-50
-2 000
+(Spalte 1a)
 
-100
-5
-100
-50
-100
-200
+(Spalte 1b)
 
-2 000
-(als BTEX)a
-
-5
-5
-
-(als BTEX)a
-
-kg/Jahr
+(Spalte 1c)
 
 Schwellenwert
 für Transfers von
@@ -2320,17 +2202,62 @@ hinaus
 
 kg/Jahr
 
-10 000
-10 000
-10 000
-10 000
-10 000
-10 000
+kg/Jahr
 
-10 000
+kg/Jahr
 
-10 000
-10 000
+kg/Jahr
+
+100
+50
+2 000
+500
+1
+5 000
+50
+5 000
+–
+–
+–
+5 000
+–
+100
+–
+10
+–
+
+–
+–
+–
+–
+1
+10
+1
+200
+
+–
+–
+–
+–
+1
+10
+1
+200
+
+Schwellenwert
+für die Herstellung, Verarbeitung oder
+Verwendung
+(Spalte 3)
+kg/Jahr
+
+5 000
+5 000
+5 000
+5 000
+1
+100
+50
+2 000
 
 10 000
 10 000
@@ -2341,55 +2268,84 @@ kg/Jahr
 50
 10 000
 
-Schwellenwert
-für die Herstellung, Verarbeitung oder
-Verwendung
-(Spalte 3)
+(als BTEX)a
+
+(als BTEX)a
+
+(als BTEX)a
+
+1
+1
+
+1
+1
+
+5
+5
+
+10 000
+10 000
+
+(als BTEX)a
+
+200
+
+(als BTEX)a
+
+200
+
+(als BTEX)a
+
+2 000
+
+10 000
+
+10
+1
+10
+50
+1
+20
+
+10
+1
+10
+50
+1
+20
+
+100
+5
+100
+50
+100
+200
+
+10 000
+10 000
+10 000
+10 000
+10 000
+10 000
 
 0.814.08
 
-29
+Schutz des ökologischen Gleichgewichts
 
-79
-80
-81
-82
-83
-84
-85
-86
-
-77
-78
-
-74-90-8
-
-1332-21-4
-
-1582-09-8
-1330-20-7
-
-108-88-3
+Nr.
 
 72
 73
 
-74
-75
-76
-
 CAS-Nummer
 
-Nr.
+Polyzyklische aromatische Kohlenwasserstoffe (PAKs)b
+108-88-3
 
-Chloride (als Gesamt-Cl)
-Chlor und anorganische Verbindungen (als HCl)
-Asbest
-Cyanide (als Gesamt-CN)
-Fluoride (als Gesamt-F)
-Fluor und anorganische Verbindungen (als HF)
-Cyanwasserstoff (HCN)
-Feinstaub (PM10)
+Toluol
+
+1582-09-8
+1330-20-7
 
 Tributylzinn und Verbindungen
 Triphenylzinn und Verbindungen
@@ -2398,13 +2354,132 @@ oder CSB/3)
 Trifluralin
 Xylole
 
-Toluol
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
 
-Polyzyklische aromatische Kohlenwasserstoffe (PAKs)b
+30
 
 Schadstoff
 
-Protokoll der Schadstofffreisetzungs- und transferregister
+1332-21-4
+
+74-90-8
+
+Chloride (als Gesamt-Cl)
+Chlor und anorganische Verbindungen (als HCl)
+Asbest
+Cyanide (als Gesamt-CN)
+Fluoride (als Gesamt-F)
+Fluor und anorganische Verbindungen (als HF)
+Cyanwasserstoff (HCN)
+
+Schwellenwert für Freisetzungen
+(Spalte 1)
+in Luft
+
+in Wasser
+
+in den Boden
+
+(Spalte 1a)
+
+(Spalte 1b)
+
+(Spalte 1c)
+
+Schwellenwert
+für Transfers von
+Schadstoffen aus
+dem Betrieb
+hinaus
+(Spalte 2)
+
+kg/Jahr
+
+kg/Jahr
+
+kg/Jahr
+
+kg/Jahr
+
+50
+–
+
+5
+200
+
+5
+200
+
+Schwellenwert
+für die Herstellung, Verarbeitung oder
+Verwendung
+(Spalte 3)
+kg/Jahr
+
+50
+2 000
+
+50
+10 000
+
+(als BTEX)a
+
+(als BTEX)a
+
+(als BTEX)a
+
+–
+–
+–
+
+1
+1
+50 000
+
+1
+1
+–
+
+5
+5
+–
+
+10 000
+10 000
+**
+
+–
+–
+
+1
+200
+
+1
+200
+
+5
+2 000
+
+10 000
+10 000
+10 000c
+10 000
+10 000
+10 000
+10 000c
+10 000
+10 000
 
 –
 10 000
@@ -2413,21 +2488,12 @@ Protokoll der Schadstofffreisetzungs- und transferregister
 –
 5 000
 200
-50 000
 
-–
-–
+(als BTEX)a
 
-–
-–
-–
+(als BTEX)a
 
-kg/Jahr
-
-kg/Jahr
-
-5
-200
+(als BTEX)a
 
 2 Mio.
 –
@@ -2436,34 +2502,6 @@ kg/Jahr
 2 000
 –
 –
-–
-
-(als BTEX)a
-
-1
-200
-
-1
-1
-50 000
-
-(als BTEX)a
-
-(Spalte 1b)
-
-50
-–
-
-in Wasser
-
-in Luft
-(Spalte 1a)
-
-Schwellenwert für Freisetzungen
-(Spalte 1)
-
-5
-200
 
 2 Mio.
 –
@@ -2472,27 +2510,6 @@ Schwellenwert für Freisetzungen
 2 000
 –
 –
-–
-
-(als BTEX)a
-
-1
-200
-
-1
-1
-–
-
-(als BTEX)a
-
-kg/Jahr
-
-(Spalte 1c)
-
-in den Boden
-
-50
-2 000
 
 2 Mio.
 –
@@ -2501,75 +2518,36 @@ in den Boden
 10 000
 –
 –
-–
-
-(als BTEX)a
-
-5
-2 000
-
-5
-5
-–
-
-(als BTEX)a
-
-kg/Jahr
-
-Schwellenwert
-für Transfers von
-Schadstoffen aus
-dem Betrieb
-hinaus
-(Spalte 2)
-
-kg/Jahr
-
-10 000c
-10 000
-10 000
-10 000
-10 000c
-10 000
-10 000
-*
-
-10 000
-10 000
-
-10 000
-10 000
-**
-
-50
-10 000
-
-Schwellenwert
-für die Herstellung, Verarbeitung oder
-Verwendung
-(Spalte 3)
 
 0.814.08
 
-Schadstoff
-in Wasser
-(Spalte 1b)
-kg/Jahr
+Protokoll der Schadstofffreisetzungs- und transferregister
 
-in Luft
-(Spalte 1a)
-kg/Jahr
+Nr.
+
+86
+a
+b
+
+c
+
+CAS-Nummer
+
+Schadstoff
 
 Schwellenwert für Freisetzungen
 (Spalte 1)
+in Luft
 
-kg/Jahr
-
-(Spalte 1c)
+in Wasser
 
 in den Boden
 
-kg/Jahr
+(Spalte 1a)
+
+(Spalte 1b)
+
+(Spalte 1c)
 
 Schwellenwert
 für Transfers von
@@ -2580,72 +2558,62 @@ hinaus
 
 kg/Jahr
 
+kg/Jahr
+
+kg/Jahr
+
+kg/Jahr
+
 Schwellenwert
 für die Herstellung, Verarbeitung oder
 Verwendung
 (Spalte 3)
+kg/Jahr
 
-0.814.08
-
+Feinstaub (PM10)
+50 000
+–
+–
+–
+*
 Einzelschadstoffe sind zu melden, wenn der Schwellenwert für BTEX (der Summenparameter von Benzol, Toluol, Ethylbenzol, Xylol) überschritten wird.
 Polyzyklische aromatische Kohlenwasserstoffe (PAKs) sind als Benzo(a)pyren (50-32-8), Benzo(b)fluoranthen (205-99-2), Benzo(k)fluoranthen (207-08-9),
 Indeno(1,2,3-cd)pyren (193-39-5) zu messen (hergeleitet aus dem Protokoll zum Übereinkommen über weiträumige grenzüberschreitende Luftverunreinigung betreffend persistente organische Schadstoffe).
 Als anorganische Verbindungen.
 
-CAS-Nummer
-
-30
-
-Ein Sternchen (*) bedeutet, dass bei diesem Schadstoff der in Spalte 1a genannte Freisetzungsschwellenwert zu verwenden ist und nicht ein
-Schwellenwert für die Herstellung, Verarbeitung oder Verwendung.
-
-Ein Strich (–) bedeutet, dass der betreffende Parameter keine Meldepflicht zur Folge hat.
-
-Spalte 3 enthält die in Artikel 7 Absatz 1 Buchstabe b genannten Schwellenwerte. Wird der Schwellenwert in dieser Spalte für einen bestimmten
-Schadstoff überschritten, so sind bei Vertragsparteien, die sich für ein Meldesystem nach Artikel 7 Absatz 1 Buchstabe b entschieden haben, in
-Bezug auf den jeweiligen Betrieb Freisetzungen und Transfers dieses Schadstoffs aus dem Betrieb hinaus zu melden.
-
-Spalte 2 enthält die in Artikel 7 Absatz 1 Buchstabe a Ziffer ii genannten Schwellenwerte. Wird der Schwellenwert in dieser Spalte für einen
-bestimmten Schadstoff überschritten, so sind bei Vertragsparteien, die sich für ein Meldesystem nach Artikel 7 Absatz 1 Buchstabe a Ziffer ii
-entschieden haben, in Bezug auf den jeweiligen Betrieb Transfers dieses Schadstoffs aus dem Betrieb hinaus zu melden.
-
+Erläuternde Anmerkungen:
+Die CAS-Nummer des Schadstoffs bezeichnet die genaue Kennung im Chemical Abstracts Service.
 Spalte 1 enthält die in Artikel 7 Absatz 1 Buchstabe a Ziffern i und iv genannten Schwellenwerte. Wird der Schwellenwert in einer bestimmten
 Teilspalte (Luft, Wasser oder Boden) überschritten, so sind bei Vertragsparteien, die sich für ein Meldesystem nach Artikel 7 Absatz 1 Buchstabe a entschieden haben, in Bezug auf den jeweiligen Betrieb Freisetzungen oder – bei Schadstoffen in Abwasser, das der Abwasserbehandlung
 zugeführt wird – Transfers in das in dieser Spalte genannte Umweltmedium zu melden.
-
-Die CAS-Nummer des Schadstoffs bezeichnet die genaue Kennung im Chemical Abstracts Service.
-
-Erläuternde Anmerkungen:
-
-c
-
-a
-b
-
-Nr.
-
-Schutz des ökologischen Gleichgewichts
-
-0.814.08
+Spalte 2 enthält die in Artikel 7 Absatz 1 Buchstabe a Ziffer ii genannten Schwellenwerte. Wird der Schwellenwert in dieser Spalte für einen
+bestimmten Schadstoff überschritten, so sind bei Vertragsparteien, die sich für ein Meldesystem nach Artikel 7 Absatz 1 Buchstabe a Ziffer ii
+entschieden haben, in Bezug auf den jeweiligen Betrieb Transfers dieses Schadstoffs aus dem Betrieb hinaus zu melden.
+Spalte 3 enthält die in Artikel 7 Absatz 1 Buchstabe b genannten Schwellenwerte. Wird der Schwellenwert in dieser Spalte für einen bestimmten
+Schadstoff überschritten, so sind bei Vertragsparteien, die sich für ein Meldesystem nach Artikel 7 Absatz 1 Buchstabe b entschieden haben, in
+Bezug auf den jeweiligen Betrieb Freisetzungen und Transfers dieses Schadstoffs aus dem Betrieb hinaus zu melden.
+Ein Strich (–) bedeutet, dass der betreffende Parameter keine Meldepflicht zur Folge hat.
 
 31
 
-Zwei Sternchen (**) bedeuten, dass bei diesem Schadstoff der in Spalte 1b genannte Freisetzungsschwellenwert zu verwenden ist und nicht ein
-Schwellenwert für die Herstellung, Verarbeitung oder Verwendung.
-
-Protokoll der Schadstofffreisetzungs- und transferregister
+Schutz des ökologischen Gleichgewichts
 
 0.814.08
 
-Schutz des ökologischen Gleichgewichts
+Ein Sternchen (*) bedeutet, dass bei diesem Schadstoff der in Spalte 1a genannte Freisetzungsschwellenwert zu verwenden ist und nicht ein
+Schwellenwert für die Herstellung, Verarbeitung oder Verwendung.
+Zwei Sternchen (**) bedeuten, dass bei diesem Schadstoff der in Spalte 1b genannte Freisetzungsschwellenwert zu verwenden ist und nicht ein
+Schwellenwert für die Herstellung, Verarbeitung oder Verwendung.
 
+32
+
+Schadstofffreisetzungs- und transferregister
+
+0.814.08
 Anhang III
 
 Abschnitt A
 Beseitigungsverfahren («D»)
-
-32
-
 –
 
 Ablagerungen in oder auf dem Boden (z.B. Deponien)
@@ -2679,9 +2647,8 @@ Einleitung in Meere/Ozeane einschliesslich Einbringung in den Meeresboden
 
 –
 
-Biologische Behandlung, die nicht an anderer Stelle in diesem Anhang
-beschrieben ist und durch die Endverbindungen oder Gemische entstehen,
-die mit einem der Verfahren nach diesem Abschnitt entsorgt werden
+Biologische Behandlung, die nicht an anderer Stelle in diesem Anhang beschrieben ist und durch die Endverbindungen oder Gemische entstehen, die
+mit einem der Verfahren nach diesem Abschnitt entsorgt werden
 
 –
 
@@ -2708,8 +2675,7 @@ diesem Abschnitt
 
 –
 
-Rekonditionierung vor Anwendung eines der Verfahren nach diesem
-Abschnitt
+Rekonditionierung vor Anwendung eines der Verfahren nach diesem Abschnitt
 
 –
 
@@ -2719,12 +2685,17 @@ Lagerung bis zur Anwendung eines der Verfahren nach diesem Abschnitt
 
 Lagerung bis zur Anwendung eines der Verfahren nach diesem Abschnitt
 
-Schadstofffreisetzungs- und transferregister
+33
 
 0.814.08
 
+Schutz des ökologischen Gleichgewichts
+
 Abschnitt B
 Verwertungsverfahren («R»)
+
+34
+
 –
 
 Verwendung als Brennstoff (ausser zur direkten Verbrennung) oder andere
@@ -2777,15 +2748,11 @@ Austausch von Abfällen, um sie einem der vorgenannten Verwertungsverfahren nach
 
 –
 
-Ansammlung von Stoffen, die für eines der Verfahren nach diesem
-Abschnitt vorgesehen sind.
+Ansammlung von Stoffen, die für eines der Verfahren nach diesem Abschnitt vorgesehen sind.
 
-33
+Schadstofffreisetzungs- und transferregister
 
 0.814.08
-
-Schutz des ökologischen Gleichgewichts
-
 Anhang IV
 
 Schiedsverfahren
@@ -2824,16 +2791,14 @@ ergreifen.
 9. Die Streitparteien erleichtern die Arbeit des Schiedsgerichts; insbesondere werden sie ihm mit allen ihnen zur Verfügung stehenden Mitteln
 a)
 
-34
-
 alle sachdienlichen Schriftstücke vorlegen, Erleichterungen einräumen und
 Auskünfte erteilen und
-
-Schadstofffreisetzungs- und transferregister
-
-b)
+35
 
 0.814.08
+b)
+
+Schutz des ökologischen Gleichgewichts
 
 die Möglichkeit geben, soweit nötig Zeugen oder Sachverständige zu laden
 und ihre Aussagen einzuholen.
@@ -2867,61 +2832,156 @@ gefällt hat, oder, falls dieses Gericht nicht befasst werden kann, einem andere
 Gericht, das zu diesem Zweck auf die gleiche Weise gebildet wird wie das erste,
 unterbreitet werden.
 
-35
+36
 
 0.814.08
 
-Schutz des ökologischen Gleichgewichts
+Schadstofffreisetzungs- und transferregister
 
-Geltungsbereich am 31. August 20098
+Geltungsbereich am 6. März 20128
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
 Albanien
 Belgien*
+Bulgarien
 Dänemark* a
 Deutschland
 Estland
-Europäische Gemeinschaft*
+Europäische Union*
 Finnland
 Frankreich*
 Kroatien
 Lettland
 Litauen
 Luxemburg
+Mazedonien
 Niederlande
 Norwegen
+Österreich
+Portugal
 Rumänien
 Schweden
 Schweiz
+Serbien*
 Slowakei
+Slowenien
+Spanien
 Tschechische Republik
 Ungarn
 Vereinigtes Königreich
 
 16. Juni
+2009 B
 12. März
+2009
+15. Januar
+2010
 13. Oktober
+2008
 28. August
+2007
 15. August
+2007
 21. Februar
+2006
 21. April
+2009
 10. Juli
+2009
 14. Juli
+2008
 24. April
+2008
 5. März
+2009
 7. Februar
+2006
+2. November 2010
 11. Februar
+2008
 27. Juni
+2008
+23. März
+2010
+8. Oktober
+2009
 26. August
+2009
 15. Oktober
+2008
 27. April
+2007
+23. November 2011
 1. April
+2008 B
+23. April
+2010
+24. September 2009
 12. August
+2009
 13. Juli
+2009
 31. Juli
+2009
+
+8. Oktober
+2009
+8. Oktober
+2009
+15. April
+2010
+8. Oktober
+2009
+8. Oktober
+2009
+8. Oktober
+2009
+8. Oktober
+2009
+8. Oktober
+2009
+8. Oktober
+2009
+8. Oktober
+2009
+8. Oktober
+2009
+8. Oktober
+2009
+8. Oktober
+2009
+31. Januar
+2011
+8. Oktober
+2009
+8. Oktober
+2009
+21. Juni
+2010
+6. Januar
+2010
+24. November 2009
+8. Oktober
+2009
+8. Oktober
+2009
+21. Februar
+2012
+8. Oktober
+2009
+22. Juli
+2010
+23. Dezember 2009
+10. November 2009
+11. Oktober
+2009
+29. Oktober
+2009
 
 *
 
@@ -2929,77 +2989,20 @@ a
 
 8
 
-36
-
-Inkrafttreten
-
-2009 B
-2009
-2008
-2007
-2007
-2006
-2009
-2009
-2008
-2008
-2009
-2006
-2008
-2008
-2009
-2008
-2007
-2008 B
-2009
-2009
-2009
-
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-24. November 2009
-8. Oktober
-2009
-8. Oktober
-2009
-8. Oktober
-2009
-10. November 2009
-11. Oktober
-2009
-29. Oktober
-2009
-
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 Das Protokoll gilt nicht für die Färöer und Grönland.
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2009 5169 und 2012 1665. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+37
+
+0.814.08
+
+38
+
+Schutz des ökologischen Gleichgewichts
