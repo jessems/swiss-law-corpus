@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convenzione del 15 dicembre 1950 che istituisce un consiglio di cooperazione doganale (con All. e Protocollo)"
 lang: "it"
-version: "2009-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20091005/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20091005-it-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20120306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20120306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 18 giugno 19522
 Istrumento d’adesione depositato dalla Svizzera il 19 dicembre 1952
 Entrata in vigore per la Svizzera il 19 dicembre 1952
 
-(Stato 5 ottobre 2009)
+(Stato 6 marzo 2012)
 
 I Governi firmatari della presente Convenzione,
 considerando l’opportunità di assicurare ai loro regimi doganali la massima concordanza e uniformità e, sopra tutto di studiare i problemi inerenti allo sviluppo e al
@@ -767,7 +767,7 @@ Governi firmatari e a tutti i Governi che firmeranno la Convenzione oppure vi ad
 
 Consiglio di cooperazione doganale
 
-Campo di applicazione il 5 ottobre 20097
+Campo di applicazione il 6 marzo 20127
 Stati partecipanti
 
 Ratifica
@@ -809,9 +809,6 @@ Capo Verde
 Ceca, Repubblica
 Ciad
 Cile
-Cina
-Hong Konga b
-Macaoa c
 
 10 agosto
 31 agosto
@@ -849,9 +846,6 @@ Macaoa c
 1° gennaio
 16 febbraio
 1° luglio
-18 luglio
-1° luglio
-7 luglio
 
 7
 
@@ -893,9 +887,6 @@ Entrata in vigore
 1993 A
 2005 A
 1966 A
-1983 A
-1987
-1993
 
 10 agosto
 31 agosto
@@ -933,9 +924,6 @@ Entrata in vigore
 1° gennaio
 16 febbraio
 1° luglio
-18 luglio
-1° luglio
-7 luglio
 
 2004
 1992
@@ -973,12 +961,11 @@ Entrata in vigore
 1993
 2005
 1966
-1983
-1987
-1993
 
+RU 1974 1455, 1981 542, 1983 1319, 1986 718, 1987 1015, 1989 313, 1990 1492, 1991
+2335, 2004 767, 2005 3895, 2007 1403, 2010 31 e 2012 1657.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 15
 
@@ -991,6 +978,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Cina
+Hong Konga b
+Macaoa c
 Cipro
 Colombia
 Comore
@@ -1026,15 +1016,17 @@ Giordania
 Grecia
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
 India
 Indonesia
 Iran
-Iraq
-Irlanda
 
+18 luglio
+1° luglio
+7 luglio
 31 agosto
 1° luglio
 1° luglio
@@ -1070,19 +1062,21 @@ Irlanda
 10 dicembre
 22 febbraio
 30 ottobre
+19 agosto
 29 luglio
 31 gennaio
 8 dicembre
 15 febbraio
 30 aprile
 16 ottobre
-6 giugno
-23 settembre
 
 16
 
 Entrata in vigore
 
+1983 A
+1987
+1993
 1967 A
 1993 A
 1993 A
@@ -1118,15 +1112,17 @@ Entrata in vigore
 1951
 1985 A
 1991 A
+2010 A
 1976 A
 1958 A
 2005 A
 1971 A
 1957 A
 1959 A
-1990 A
-1952 A
 
+18 luglio
+1° luglio
+7 luglio
 31 agosto
 1° luglio
 1° luglio
@@ -1162,15 +1158,17 @@ Entrata in vigore
 4 novembre
 22 febbraio
 30 ottobre
+19 agosto
 29 luglio
 31 gennaio
 8 dicembre
 15 febbraio
 30 aprile
 16 ottobre
-6 giugno
-4 novembre
 
+1983
+1987
+1993
 1967
 1993
 1993
@@ -1206,14 +1204,13 @@ Entrata in vigore
 1952
 1985
 1991
+2010
 1976
 1958
 2005
 1971
 1957
 1959
-1990
-1952
 
 0.631.121.2
 
@@ -1224,6 +1221,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Iraq
+Irlanda
 Islanda
 Israele
 Italia
@@ -1263,11 +1262,9 @@ Nigeria
 Norvegia
 Nuova Zelanda
 Oman
-Paesi Bassi
-Antille olandesi
-Pakistan
-Panama
 
+6 giugno
+23 settembre
 15 febbraio
 23 maggio
 20 novembre
@@ -1307,13 +1304,11 @@ Panama
 6 agosto
 16 maggio
 11 settembre
-23 gennaio
-1° luglio
-16 novembre
-8 marzo
 
 Entrata in vigore
 
+1990 A
+1952 A
 1971
 1958 A
 1952
@@ -1353,11 +1348,9 @@ Entrata in vigore
 1951
 1963 A
 2000 A
-1953
-2001
-1955 A
-1996 A
 
+6 giugno
+4 novembre
 15 febbraio
 23 maggio
 20 novembre
@@ -1397,11 +1390,9 @@ Entrata in vigore
 4 novembre
 16 maggio
 11 settembre
-23 gennaio
-1° luglio
-16 novembre
-8 marzo
 
+1990
+1952
 1971
 1958
 1952
@@ -1441,10 +1432,6 @@ Entrata in vigore
 1952
 1963
 2000
-1953
-2001
-1955
-1996
 
 17
 
@@ -1457,6 +1444,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Paesi Bassi
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Panama
 Papua Nuova Guinea
 Paraguay
 Perù
@@ -1495,12 +1489,23 @@ Togo
 Tonga
 Trinidad e Tobago
 Tunisia
-Turchia
-Turkmenistan
-Ucraina
-Uganda
-Ungheria
 
+23 gennaio
+1° luglio
+
+1953
+2001
+
+23 gennaio
+1° luglio
+
+1953
+2001
+
+1° luglio
+1° luglio
+16 novembre
+8 marzo
 18 marzo
 3 ottobre
 27 gennaio
@@ -1539,16 +1544,11 @@ Ungheria
 1° luglio
 15 ottobre
 20 luglio
-6 giugno
-17 maggio
-26 giugno
-3 novembre
-16 settembre
 
-18
-
-Entrata in vigore
-
+2001
+2001
+1955 A
+1996 A
 2002 A
 1969 A
 1970 A
@@ -1587,12 +1587,11 @@ Entrata in vigore
 2005 A
 1973 A
 1966 A
-1951 A
-1993 A
-1992 A
-1964 A
-1968 A
 
+1° luglio
+1° luglio
+16 novembre
+8 marzo
 18 marzo
 3 ottobre
 27 gennaio
@@ -1631,12 +1630,11 @@ Entrata in vigore
 1° luglio
 15 ottobre
 20 luglio
-4 novembre
-17 maggio
-26 giugno
-3 novembre
-16 settembre
 
+2001
+2001
+1955
+1996
 2002
 1969
 1970
@@ -1675,11 +1673,10 @@ Entrata in vigore
 2005
 1973
 1966
-1952
-1993
-1992
-1964
-1968
+
+18
+
+Entrata in vigore
 
 0.631.121.2
 
@@ -1690,16 +1687,28 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Turchia
+Turkmenistan
+Ucraina
+Uganda
+Ungheria
 Uruguay
 Uzbekistan
+Vanuatu
 Venezuela
 Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+6 giugno
+17 maggio
+26 giugno
+3 novembre
+16 settembre
 16 settembre
 28 luglio
+17 novembre
 1° luglio
 1° luglio
 1° luglio
@@ -1710,24 +1719,42 @@ Zimbabwe
 
 Entrata in vigore
 
+1951 A
+1993 A
+1992 A
+1964 A
+1968 A
 1977 A
 1992 A
+2009 A
 1996 A
 1993 A
 1993 A
 1978 A
 1981 A
 
+4 novembre
+17 maggio
+26 giugno
+3 novembre
+16 settembre
 16 settembre
 28 luglio
+17 novembre
 1° luglio
 1° luglio
 1° luglio
 27 settembre
 19 marzo
 
+1952
+1993
+1992
+1964
+1968
 1977
 1992
+2009
 1996
 1993
 1993
@@ -1768,7 +1795,6 @@ Stati Uniti
 Gli Stati Uniti d’America accettano gli obblighi contemplati nell’articolo XIII della
 convenzione e del suo allegato solamente nella misura in cui gli Stati Uniti
 d’America accordano generalmente privilegi e immunità alle organizzazioni pubbliche internazionali designate in virtù della propria legislazione.
-
 19
 
 0.631.121.2
