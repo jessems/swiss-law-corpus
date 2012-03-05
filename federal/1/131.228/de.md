@@ -4,8 +4,8 @@ sr: "131.228"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga"
 title: "Verfassung des Kantons Thurgau, vom 16. März 1987"
 lang: "de"
-version: "2010-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20101208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20101208-de-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_873_833_773_fga/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_873_833_773_fga-20120306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Thurgau
 
 131.228
 
-vom 16. März 1987 (Stand am 8. Dezember 2010)
+vom 16. März 1987 (Stand am 6. März 2012)
 
 I. Stellung des Kantons
 §1
@@ -351,26 +351,30 @@ Verfahren bei Volksinitiativen
 3 Der Grosse Rat entscheidet, ob er der Volksinitiative Folge geben will. Lehnt er sie
 
 ab, ist sie der Volksabstimmung zu unterbreiten.
-4 Stellt
+4 Stellt der Grosse Rat der Volksinitiative einen Gegenvorschlag gegenüber, können
 
-er der Volksinitiative einen Gegenvorschlag gegenüber, ist jene Vorlage
-angenommen, für die sich die Mehrheit ausgesprochen hat. Der Volksinitiative und
-dem Gegenvorschlag kann nicht gleichzeitig zugestimmt werden.
+die Stimmberechtigten beiden Vorlagen zustimmen. In der Stichfrage können sie
+angeben, welcher Vorlage sie den Vorzug geben, falls beide angenommen werden.3
+5 …4
 
-5 Werden Volksinitiative und Gegenvorschlag abgelehnt, hat sich jedoch die Mehr-
+3
+4
 
-heit gegen das bisherige Recht ausgesprochen, ist die Vorlage, welche mehr Zustimmung gefunden hat, erneut der Volksabstimmung zu unterbreiten.
-§ 28
-
-Vorschlagsrecht an den Bund
-
-Auf dem Weg der Volksinitiative kann das Vorschlagsrecht an die Bundesversammlung ausgeübt werden.
+Angenommen in der Volksabstimmung vom 13. Febr. 2011. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 5, 2011 8041).
+Aufgehoben in der Volksabstimmung vom 13. Febr. 2011. Gewährleistungsbeschluss vom
+6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 5, 2011 8041).
 
 5
 
 131.228
+§ 28
 
 Kantonsverfassungen
+
+Vorschlagsrecht an den Bund
+
+Auf dem Weg der Volksinitiative kann das Vorschlagsrecht an die Bundesversammlung ausgeübt werden.
 
 IV. Behörden
 A. Organisatorische Grundsätze
@@ -383,13 +387,13 @@ Unvereinbarkeit
 
 satzmitglieder des Obergerichtes, des Verwaltungsgerichtes, des Zwangsmassnahmengerichtes und der Rekurskommissionen sowie die nicht vom Volk gewählten
 Mitarbeiter der Bezirksgerichte und der Gerichte und Verwaltungen des Kantons und
-seiner öffentlichrechtlichen Anstalten dürfen nicht dem Grossen Rat angehören.3
+seiner öffentlichrechtlichen Anstalten dürfen nicht dem Grossen Rat angehören.5
 3 Mitglieder und Ersatzmitglieder eines Gerichtes oder einer Gemeindebehörde dür-
 
 fen nicht dem Regierungsrat angehören.
 4 Weitere Unvereinbarkeiten regelt das Gesetz.
 
-§ 304
+§ 306
 
 Verwandtenausschluss
 
@@ -420,15 +424,9 @@ mente.
 Ausstand
 
 Mitglieder einer Behörde haben den Ausstand zu wahren, wenn sie in einer Angelegenheit ein unmittelbares oder ein erhebliches mittelbares Interesse haben.
-§ 325
 
-Amtsdauer
-
-Die Amtsdauer der Personen und Behördenmitglieder, die vom Volk oder vom Grossen Rat gewählt werden oder für die das Gesetz Wahl auf Amtsdauer vorsieht, beträgt vier Jahre.
-
-3
-4
 5
+6
 
 6
 
@@ -436,13 +434,16 @@ Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
 vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
 Angenommen in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss
 vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 2 5961).
-Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
-vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
 
 131.228
 
 Thurgau
 
+§ 327
+
+Amtsdauer
+
+Die Amtsdauer der Personen und Behördenmitglieder, die vom Volk oder vom Grossen Rat gewählt werden oder für die das Gesetz Wahl auf Amtsdauer vorsieht, beträgt vier Jahre.
 § 33
 
 Hauptort, Tagungsort, Sitz
@@ -480,7 +481,17 @@ vor den Behörden. Gesetze sind zweimal zu beraten.
 zuständig ist. Staatsverträge und Konkordate sind in ihrer Wirkung Gesetzen gleichgestellt.
 3 Er kann Verordnungen erlassen, soweit ihn die Verfassung dazu ermächtigt.
 
+7
+
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
+
+7
+
+131.228
 § 37
+
+Kantonsverfassungen
 
 Aufsicht
 
@@ -495,16 +506,9 @@ Wahlen
 1 Der Grosse Rat wählt für die Dauer eines Jahres den Präsidenten und den Vizeprä-
 
 sidenten des Regierungsrates. Der Präsident ist für das folgende Jahr nicht wiederwählbar.
-
-7
-
-131.228
-
-Kantonsverfassungen
-
 2 Er wählt den Staatsschreiber, die Präsidenten, die Mitglieder und die Ersatzmitglie-
 
-der der kantonalen Gerichte sowie den Generalstaatsanwalt.6
+der der kantonalen Gerichte sowie den Generalstaatsanwalt.8
 § 39
 
 Finanzbefugnisse
@@ -523,7 +527,7 @@ Weitere Befugnisse
 
 1 Der Grosse Rat übt unter Vorbehalt der Volksrechte die Mitwirkungsrechte aus,
 
-welche die Bundesverfassung7 den Kantonen einräumt.
+welche die Bundesverfassung9 den Kantonen einräumt.
 2 Er nimmt Stellung zu den grundlegenden Planungen des Kantons, soweit nicht das
 
 Gesetz die Genehmigung vorsieht. Er kann dem Regierungsrat Aufträge zu solchen
@@ -535,6 +539,19 @@ Gesetz den Regierungsrat oder Anstaltsorgane als zuständig erklärt.
 5 Er verleiht das Kantonsbürgerrecht.
 6 Er übt das Begnadigungsrecht aus.
 7 Das Gesetz kann ihm weitere Befugnisse übertragen.
+
+8
+9
+
+8
+
+Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+SR 101
+
+131.228
+
+Thurgau
 
 C. Regierungsrat
 § 41
@@ -554,19 +571,6 @@ Verhältnis zum Grossen Rat
 1 Die Mitglieder des Regierungsrates nehmen an den Sitzungen des Grossen Rates
 
 mit beratender Stimme teil.
-6
-7
-
-8
-
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-SR 101
-
-131.228
-
-Thurgau
-
 2 Der Regierungsrat kann Anträge stellen.
 3 Er unterbreitet dem Grossen Rat in dessen Auftrag oder von sich aus den Entwurf
 
@@ -610,7 +614,12 @@ oder Veräusserung von dinglichen Rechten an Grundstücken bis zu 500 000 Franke
 3 Er beschliesst über neue einmalige Ausgaben bis zu 100 000 Franken und über
 
 neue jährlich wiederkehrende Ausgaben bis zu 20 000 Franken.
+9
+
+131.228
 § 46
+
+Kantonsverfassungen
 
 Vertretung, Leitung, Aufsicht
 
@@ -624,13 +633,7 @@ weit das Gesetz nicht andere Aufsichtsorgane vorsieht.
 3 Beim Entscheid über Verwaltungsbeschwerden überprüft er auch, ob die angewen-
 
 deten Erlasse mit Verfassung und Gesetz übereinstimmen.
-
-9
-
-131.228
 § 47
-
-Kantonsverfassungen
 
 Gliederung der Verwaltung
 
@@ -652,7 +655,7 @@ oder untergeordneten Verwaltungsstellen zur selbständigen Erledigung übertrage
 sofern nicht das Gesetz die Zuständigkeit zum Vollzug ausdrücklich regelt.
 2 Die Weiterübertragung ist unzulässig.
 
-§ 498
+§ 4910
 
 Personal
 
@@ -669,7 +672,21 @@ Kommissionen eingesetzt werden, die den Regierungsrat oder einzelne Departemente
 2 Diese Kommissionen haben keine Entscheidungsbefugnisse.
 3 Kommissionsmitglieder können auf Amtsdauer, befristet oder unbefristet eingesetzt
 
-werden.9
+werden.11
+
+10
+11
+
+10
+
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
+
+131.228
+
+Thurgau
 
 D. Richterliche Behörden
 § 51
@@ -681,40 +698,22 @@ Unabhängigkeit
 unabhängig.
 2 Das Gesetz regelt Organisation und Verfahren. Es legt die Wahl-, Anstellungs- und
 
-Rechtsetzungsbefugnisse der Gerichte fest.10
-
-8
-9
-10
-
-10
-
-Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
-vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
-Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
-vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
-Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
-vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
-
-131.228
-
-Thurgau
-
+Rechtsetzungsbefugnisse der Gerichte fest.12
 § 52
 
 Zivilrechtspflege
 
 1 Die Zivilrechtspflege üben aus:
 
-1.11 das Obergericht;
-2.12 die Bezirksgerichte;
+1.13 das Obergericht;
+2.14 die Bezirksgerichte;
 3.
 
 die Friedensrichter.
 
-2 Das Gesetz kann besondere Gerichte vorsehen.13
+2 Das Gesetz kann besondere Gerichte vorsehen.15
 
-§ 5314
+§ 5316
 
 Strafrechtspflege
 
@@ -742,6 +741,12 @@ die Jugendanwaltschaft.
 
 2 Die Strafverfolgung üben aus:
 
+12
+13
+14
+15
+16
+
 1.
 
 die Polizei;
@@ -754,7 +759,23 @@ die Generalstaatsanwaltschaft und die Staatsanwaltschaften;
 
 die Jugendanwaltschaft.
 
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
+Angenommen in der Volksabstimmung vom 28. Nov. 1999. Gewährleistungsbeschluss
+vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 3 3529).
+Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+
+11
+
+131.228
 § 54
+
+Kantonsverfassungen
 
 Verwaltungsrechtspflege
 
@@ -769,34 +790,11 @@ Aufsicht
 
 barkeit aus, das Verwaltungsgericht diejenige über die Verwaltungsrechtspflege
 ausserhalb der Verwaltung.
-2 …15
-
-11
-12
-13
-14
-15
-
-Angenommen in der Volksabstimmung vom 28. Nov. 1999. Gewährleistungsbeschluss
-vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 3 3529).
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-Aufgehoben in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss vom
-8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-
-11
-
-131.228
-
-Kantonsverfassungen
+2 …17
 
 V. Kantonsgebiet
-A. Bezirke16
-§ 5617
+A.18 Bezirke
+§ 56
 
 Einteilung des Kantons
 
@@ -824,6 +822,21 @@ Bestand, Gebiet
 1 Der Bestand der politischen Gemeinden ist im Rahmen der Verfassung gewährleis-
 
 tet.
+
+17
+18
+
+12
+
+Aufgehoben in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss vom
+8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
+
+131.228
+
+Thurgau
+
 2 Änderungen im Bestand politischer Gemeinden bedürfen deren Zustimmung und
 
 der Genehmigung durch den Grossen Rat.
@@ -841,27 +854,12 @@ Gemeindeautonomie
 1 Die politischen Gemeinden bestimmen ihre Organisation im Rahmen von Verfas-
 
 sung und Gesetz frei.
-
-16
-17
-
-12
-
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-Angenommen in der Volksabstimmung vom 29. Nov. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 2, 2010 4901).
-
-131.228
-
-Thurgau
-
 2 Die Gemeindeordnung unterliegt der Volksabstimmung und bedarf der Genehmi-
 
 gung durch den Regierungsrat.
 3 Die Gemeinden wählen ihre Behörden, regeln das Dienstverhältnis ihres Personals,
 
-führen ihren Finanzhaushalt und erfüllen die Aufgaben im eigenen Bereich selbständig.18
+führen ihren Finanzhaushalt und erfüllen die Aufgaben im eigenen Bereich selbständig.19
 § 60
 
 Zusammenarbeit
@@ -889,7 +887,18 @@ Staatszweck
 
 Der Staat schützt die Freiheit und fördert das Wohlergehen des Volkes, der Familie
 und des Einzelnen.
+
+19
+
+Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
+vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
+
+13
+
+131.228
 § 63
+
+Kantonsverfassungen
 
 Zuständigkeit
 
@@ -899,17 +908,6 @@ fassung zuweisen.
 2 Weist die Verfassung eine Aufgabe Kanton und Gemeinden zu, sind vorab die
 
 Gemeinden Verantwortlich, soweit das Gesetz nichts anderes bestimmt.
-
-18
-
-Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
-vom 23. Sept. 2002 (BBl 2002 6595 Art. 1 Ziff. 7 3519).
-
-13
-
-131.228
-
-Kantonsverfassungen
 
 B. Aufgaben
 1. Öffentliche Ordnung
@@ -952,18 +950,19 @@ Gesundheit
 3 Der Kanton beaufsichtigt und koordiniert das Gesundheitswesen. Er sorgt für aus-
 
 reichende medizinische Versorgung.
-§ 69
-
-Spitäler, Pflegeheime, Eingliederung
-
-Kanton und Gemeinden führen oder fördern Einrichtungen zur Pflege von Kranken,
-Betagten oder Behinderten. Sie fördern die Eingliederung.
 
 14
 
 131.228
 
 Thurgau
+
+§ 69
+
+Spitäler, Pflegeheime, Eingliederung
+
+Kanton und Gemeinden führen oder fördern Einrichtungen zur Pflege von Kranken,
+Betagten oder Behinderten. Sie fördern die Eingliederung.
 
 3. Bildung und Kultur
 § 70
@@ -1002,7 +1001,7 @@ Mittelschulen.
 3 Der Kanton kann Privatschulen oder Erziehungsheime unterstützen. Grundsatz und
 
 Bestand der öffentlichen Schule müssen gewahrt bleiben.
-§ 7219
+§ 7220
 
 Hochschulen, Fachschulen
 
@@ -1026,11 +1025,7 @@ Kanton und Gemeinden fördern die Erwachsenenbildung.
 Kulturpflege
 
 1 Kanton und Gemeinden fördern das kulturelle Schaffen.
-2 Sie fördern die Erhaltung der Kulturgüter und können Einrichtungen der Kultur-
-
-pflege führen.
-
-19
+20
 
 Angenommen in der Volksabstimmung vom 13. Juni 1999. Gewährleistungsbeschluss
 vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 6 1107).
@@ -1040,6 +1035,10 @@ vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 6 1107).
 131.228
 
 Kantonsverfassungen
+
+2 Sie fördern die Erhaltung der Kulturgüter und können Einrichtungen der Kultur-
+
+pflege führen.
 
 4. Umwelt, Raumordnung und Verkehr
 § 76
@@ -1294,7 +1293,7 @@ Inkrafttreten dieser Verfassung zu erfolgen.
 
 Kantonsverfassungen
 
-§ 9920
+§ 9921
 Die im Zeitpunkt des Inkrafttretens dieses Gesetzes laufenden Amtsdauern der
 Friedensrichter, der Betreibungsbeamten, der Bezirksstatthalter, der Vizestatthalter,
 der Untersuchungsrichter, des Jugendanwaltes, der Staatsanwälte sowie der Mitglieder und Ersatzmitglieder der Bezirksgerichte, der Anklagekammer und des Obergerichtes enden mit dem Inkrafttreten der Schweizerischen Zivilprozessordnung, der
@@ -1311,7 +1310,7 @@ Inkrafttreten
 genössischen Räte auf einen vom Regierungsrat zu bestimmenden Zeitpunkt in
 Kraft.
 
-20
+21
 
 20
 
@@ -1325,8 +1324,15 @@ Thurgau
 Sachregister
 Die Zahlen verweisen auf die Artikel und die Artikelteile der Verfassung
 
+Abberufung 25
 Abgaben 88
-Abstimmung s. Volksabstimmung
+Abstimmung
+– bei Abberufung des Grossen Rates, Regierungsrates 25
+– bei Gesetzesinitiative 26, 27
+– bei Verfassungsrevision 26, 27, 94, 95
+– hängige Vorlagen 97
+– Mehrheitsprinzip 21
+– über Gesetze 22, 24
 Alter
 – als Voraussetzung zur Stimmberechtigung 181
 Amt
@@ -1335,7 +1341,7 @@ Amt
 – Unvereinbarkeiten 29
 – Verwandtenausschluss 30
 – Wählbarkeit 182
-Anleihen Kompetenz des Grossen Rates 392
+Anleihen 392
 Arbeit 67
 Aufsicht (Oberaufsicht)
 – des Grossen Rates 37
@@ -1346,8 +1352,9 @@ Ausgaben
 – Finanzreferendum 23
 – Kompetenz des Grossen Rates 393
 – Kompetenz des Regierungsrates 45
-Ausstandsgründe 31
-Bankwesen Kantonalbank 83
+Ausländer, beratende Mitwirkung 19
+Ausstand 31
+Bankwesen, Kantonalbank 83
 Bauwesen 77
 Begnadigung 406
 Behörden
@@ -1359,8 +1366,9 @@ Behörden
 – organisatorische Grundsätze
 – Amtsdauer 32
 – Ausstand 31
-– Unvereinbarkeit 29
+– Unvereinbarkeiten 29
 – Verwandtenausschluss 30
+
 – Regierungsrat s. dort
 – richterliche Behörden s. Gerichte
 – Verantwortlichkeit 16
@@ -1371,7 +1379,6 @@ Bezirke
 – Bezirksgericht s. Gerichte
 – Bezirksrat 98
 – Einteilung des Kantons 56
-
 Bildung
 – Erwachsenenbildung 74
 – Fachschulen 72
@@ -1379,31 +1386,39 @@ Bildung
 – Schulen 71
 – Schulwesen 70
 – Stipendien 73
+Bodenschätze 84
 Bodensee, Untersee und Rhein 763
 Budget s. Voranschlag
 Bund
-– Vorschlagsrecht (Standesinitiative) 28
+– Vorschlagsrecht des Kantons 28
 Bürger
 – Bürgergemeinden s. Gemeinden
 – Gemeindebürgerrecht 572
-– Kantonsbürgerrecht (Erteilung) 405
+– Kantonsbürgerrecht 405
 – Stimmberechtigung, Wählbarkeit 18
 Ehegatten, in gleichen Behörden 30
 Eigentum Garantie 7
-Energie 82
-Finanzordnung
+Energie 82, 84
+Finanzordnung 85–90
 – Finanzausgleich 90
-– Finanzhaushalt 69
+– Finanzhaushalt 89
 – Steuern s. dort
 – weitere Abgaben 88
 Finanzreferendum
 – fakultatives 232
 – obligatorisches 231
+Fischerei 84
 Forstwirtschaft 81
 Freiheit s. Rechte (verfassungsmässige)
 Friedensrichter 521
 – Wahl 201
+Garantien s. Rechte, Schutz
 Gebäudeversicherung 83
+
+21
+
+131.228
+
 Gebühren 404
 Gemeinden
 – Arten 57
@@ -1418,18 +1433,14 @@ Gemeinden
 – Stellung 57
 – Zusammenarbeit 60
 – Zweckverbände 61
-
-21
-
-131.228
-
 Gerichte
 – besondere Gerichte 522
-– Bezirksgericht 521, 531
+– Bezirksgerichte 521, 531
 – Ende der laufenden Amtsdauern 99
 – Friedensrichter 521
 – Jugendanwaltschaft 53
 – Obergericht 521, 531, 55
+– Richter, Wahlen 20 382
 – Sitz 334
 – Staatsanwaltschaft 53
 – Unabhängigkeit 51
@@ -1438,6 +1449,7 @@ Gerichte
 – Zwangsmassnahmengericht 531
 Gesetz
 – Beratung 35, 36
+– Gegenvorschlag 274
 – Gesetzesinitiative 26
 – Gesetzesreferendum 22
 – Veröffentlichung 111
@@ -1446,6 +1458,7 @@ Gesundheit 68
 – Spitäler, Pflegeheime, Eingliederung 69
 Gewaltenteilung 10
 Gewässer 78
+Glaubens- und Gewissensfreiheit 6
 Gleichheit vor dem Recht 3
 Grosser Rat
 – Abberufung durch das Volk 251
@@ -1460,6 +1473,11 @@ Grosser Rat
 – Stellung 34
 – Tagungsort 332
 – Unvereinbarkeiten 29
+
+22
+
+Kantonsverfassungen
+
 – Verwandtenausschluss 30
 – Wahlbefugnisse 38
 – weitere Befugnisse 40
@@ -1467,23 +1485,21 @@ Grundrechte 5–9
 – Drittwirkung 9
 – Schranken 8
 Hauptort des Kantons 331
-Humanitäre Hilfe 66
+Hilfe, humanitäre Hilfe 66
 Hochschulen 72
 Immunität der Grossratsmitglieder 343
 Initiative
 – Standesinitiative 28, 401
 – Volksinitiative
 – Abberufung des Grossen Rates, des Regierungsrates 25
+– Gegenvorschlag 274
 – Gesetzesinitiative 26
 – Verfahren 27
 – Verfassungsrevision 26
-
-22
-
-Kantonsverfassungen
-
+Jagd 84
 Kanton
-– Einteilung in Bezirke 56
+– Einteilung des Kantonsgebiets 56
+– Kantonalbank 83
 – Kantonsbürger s. Bürger
 – Verhältnis zu Bund und Kantonen 1
 – Zuständigkeit 63
@@ -1494,7 +1510,7 @@ Kirchen
 Kommissionen 50
 Konkordate Volksabstimmung 22
 Kreise s. Wahlkreise
-Kulturpflege 75
+Kultur 75
 Landwirtschaft 81
 Legalitätsprinzip 22
 Meinungsäusserung, freie 6
@@ -1507,9 +1523,14 @@ Notstand 44
 Obergericht s. Gerichte
 Öffentliche Ordnung 64
 Öffentliche Sachen 78
-Öffentlichkeit 11
+Öffentlichkeit
+– Behörden und ihre Tätigkeit 11
 – der Grossratssitzungen 35
+
+Thurgau
+
 – des Finanzhaushalts 892
+– rechtssetzender Erlasse 11
 Partnerschaft, eingetragene in gleichen
 Behörden 30
 Personal
@@ -1520,18 +1541,22 @@ Pressefreiheit 6
 Proporzwahl des Grossen Rates 204
 Raumplanung 77
 Rechte
+– Kontrolle staatlicher Macht
+– Amtsgeheimnis 15
+– Gewaltenteilung 10
+– Öffentlichkeit 11
+– Petitionsrecht 12
+– Verantwortlichkeit 16
+– Verfahrensgarantien 13, 14
 – politische
 – Abberufung des Grossen Rates, des Regierungsrates 25
 – Stimmrecht 18
-– Volksabstimmung 21ff.
+– Mitwirkung 19ff.
 – Vorschlagsrecht s. Initiative
 – Wahlen s. dort
 – verfassungsmässige
 – Eigentumsgarantie 7
 – Freiheit der Berufswahl und wirtschaftlichen Betätigung 6
-
-Thurgau
-
 – Gewaltenteilung 10
 – Glaubens- und Gewissensfreiheit 6
 – Informations- Meinungs- und Pressefreiheit 6
@@ -1543,6 +1568,8 @@ Thurgau
 – Rechtsgleichheit 3
 – Vereinigungs- und Versammlungsfreiheit 6
 – Verfahrensgarantien 14
+– Drittwirkung 9
+– Schranken 8
 Rechtsschutz 13
 Referendum (Volksabstimmung)
 – in der Rechtssetzung
@@ -1552,6 +1579,9 @@ Referendum (Volksabstimmung)
 – fakultatives 232
 – obligatorisches 231
 Regalien 84
+
+131.228
+
 Regierungsrat
 – Abberufung durch das Volk 251
 – Aufsicht 46
@@ -1568,40 +1598,53 @@ Regierungsrat
 – Verhältnis zum Grossen Rat 42
 – Vertretung 46
 – Vollzugsdelegation 48
-Rekurskommissionen
-– Unvereinbarkeit 292
+Rekurskommissionen 292
 Religion s. Kirchen
 Revision der Kantonsverfassung
 – Volksinitiative zur 261
 – Teilrevision 94
 – Totalrevision 941
 – Verfahren 95
-Richter
-– Allgemeines s. Gerichte
-– Wahlen 20 382
+Richter s. Gerichte
 Rückwirkung 4
+Salz 84
 Schule s. Bildung
+Schutz s. auch Rechte
+– Amtsgeheimnis 15
+– Eigentum 7
+– Natur und Heimat 76
+– persönliche Freiheit 6
+– Privat- und Geheimbereiches 6
+– Rechtsschutz und Verfahrensgarantien 13,
+14
+– Rückwirkung von Erlassen 4
+– Soziale Sicherheit 65
 Soziale Sicherheit 65
 Sozialer Frieden 67
-
-131.228
-
 Staat
 – Anforderungen an staatliches Handeln 2
 – Aufgaben 62ff.
-– Kontrolle staatlicher Macht 10ff.
+– Finanzen s. dort
 – rechtsstaatliche Grundsätze 2ff.
+– Regalien 84
 – Staatsanwalt
 – Aufgabe 532
 – Wahl 382
 – Staatsgewalt 17
+– Gewaltenteilung 10
+– Kontrolle der Staatsgewalt 10–17
 – Staatspersonal 49
-– Staatsrechnung 391
+
+23
+
+131.228
+– Staatsrechnung s. Voranschlag (Budget)
 – Staatsschreiber 473
 – Wahl 382
 – Staatsverträge 362
-– Staatszweck 62
+– Staatszweck und Kompetenz 62, 63
 – Staat und Kirche 91ff.
+Staatskanzlei 473
 Ständerat Wahl 201
 Steuern
 – Hauptsteuern 86
@@ -1615,10 +1658,10 @@ Strafrechtspflege 53
 Übergangs- und Schlussbestimmungen 96–
 100
 Umwelt 761
-Unvereinbarkeit
+Unvereinbarkeiten
 – Allgemeines 29
 – Höchstzahl von Regierungsräten in der
-Bundesversammlung 412
+Bundesversammlung 413
 Verantwortlichkeit
 – der Grossratsmitglieder (Immunität) 343
 – des Regierungsrates (Immunität) 424
@@ -1627,28 +1670,24 @@ Vereinigungsfreiheit 6
 Verkehr 79
 Veröffentlichung der Gesetze 111
 Versammlungsfreiheit 6
+Versicherung, Gebäudeversicherung 83
 Verwaltung Gliederung 47
-Verwaltungsgericht 54
+Verwaltungsgericht s. dort
 Verwaltungsrechtspflege 54
 Verwandtenausschluss zwischen Mitgliedern derselben Behörde 30
+
+24
+
+Kantonsverfassungen
+
 Volk 17
-– Volksabstimmung
-– bei Abberufung des Grossen Rates, Regierungsrates 25
-– bei Gesetzesinitiative 26, 27
-– bei Verfassungsrevision 26, 27, 94, 95
-
-23
-
-131.228
-– hängige Vorlagen 97
-– Mehrheitsprinzip 21
-– über Gesetze 22, 24
-Volksbegehren s. Initiative
-Volkswahlen s. Wahlen
+– Volksabstimmung s. Abstimmung
+– Volksbegehren s. Initiative
+– Volkswahlen s. Wahlen
 Vollziehung
 – Delegation 48
 – durch Regierungsrat 43, 46
-– Beschluss 391
+– Beschluss 361
 Voranschlag (Budget)
 – Beschluss 391
 – Entwurf 391, 451
@@ -1668,12 +1707,6 @@ Wahlen
 – Notare 201
 – Regierungsrat 201
 – Ständerat 201
-– Wahlrecht 18
-
-24
-
-Kantonsverfassungen
-
 Wahlkreise 203
 Wahlverfahren 204
 Wählbarkeit
@@ -1681,7 +1714,7 @@ Wählbarkeit
 – Nichtwählbarkeit von Verwandten 30
 Wirtschaft
 – Energie 82
-– Forstwirtschaft 81
+– Forstwirtschaft und Landwirtschaft 81
 – Gebäudeversicherung 83
 – Kantonalbank 83
 – Wasser 82
