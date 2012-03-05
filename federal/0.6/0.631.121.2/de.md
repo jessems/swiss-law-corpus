@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Konvention vom 15. Dezember 1950 betreffend die Gründung eines Rates für die Zusammenarbeit auf dem Gebiete des Zollwesens (mit Anhang und Prot.)"
 lang: "de"
-version: "2009-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20091005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20091005-de-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20120306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 18. Juni 19522
 Schweizerische Beitrittsurkunde hinterlegt am 19. Dezember 1952
 In Kraft getreten für die Schweiz am 19. Dezember 1952
 
-(Stand am 5. Oktober 2009)
+(Stand am 6. März 2012)
 
 Die Signatarstaaten vorliegender Konvention,
 in Erwägung, dass es zweckmässig sei, in ihren Zollsystemen eine höchstmögliche
@@ -787,7 +787,7 @@ wird, welche davon beglaubigte Abschriften an alle Signatar- und Beitrittsstaate
 Gründung eines Rates für die Zusammenarbeit
 auf dem Gebiet des Zollwesens
 
-Geltungsbereich am 5. Oktober 20097
+Geltungsbereich am 6. März 20127
 Vertragsstaaten
 
 Ratifikation
@@ -832,8 +832,6 @@ Costa Rica
 Côte d’Ivoire
 Dänemark
 Deutschland
-Dominikanische Republik
-Dschibuti
 
 10. August
 2004 B
@@ -900,10 +898,6 @@ Dschibuti
 19. Oktober
 1951
 4. November 1952
-28. Juli
-2004 B
-19. März
-2008 B
 
 10. August
 2004
@@ -969,15 +963,13 @@ Dschibuti
 2. September 1963
 4. November 1952
 4. November 1952
-28. Juli
-2004
-19. März
-2008
 
 7
 
+AS 1974 1455, 1981 542, 1983 1319, 1986 718, 1987 1015, 1989 313, 1990 1492,
+1991 2335, 2004 767, 2005 3895, 2007 1403, 2010 31 und 2012 1657.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 17
 
@@ -992,6 +984,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Dominikanische Republik
+Dschibuti
 Ecuador
 El Salvador
 Eritrea
@@ -1006,6 +1000,7 @@ Ghana
 Griechenland
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
@@ -1034,10 +1029,11 @@ Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
-Kroatien
-Kuba
-Kuwait
 
+28. Juli
+2004 B
+19. März
+2008 B
 16. Dezember 1997 B
 7. Juli
 2005 B
@@ -1064,6 +1060,8 @@ Kuwait
 1985 B
 30. Oktober
 1991 B
+19. August
+2010 B
 29. Juli
 1976 B
 31. Januar
@@ -1116,13 +1114,11 @@ Kuwait
 1972 B
 2. Juli
 1968 B
-1. Juli
-1993 B
-11. Juli
-1988 B
-4. Oktober
-1993 B
 
+28. Juli
+2004
+19. März
+2008
 16. Dezember 1997
 7. Juli
 2005
@@ -1148,6 +1144,8 @@ Kuwait
 1985
 30. Oktober
 1991
+19. August
+2010
 29. Juli
 1976
 31. Januar
@@ -1200,12 +1198,6 @@ Kuwait
 1972
 2. Juli
 1968
-1. Juli
-1993
-11. Juli
-1988
-4. Oktober
-1993
 
 18
 
@@ -1221,6 +1213,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kroatien
+Kuba
+Kuwait
 Laos
 Lesotho
 Lettland
@@ -1250,7 +1245,10 @@ Nepal
 Neuseeland
 Nicaragua
 Niederlande
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -1259,12 +1257,13 @@ Oman
 Pakistan
 Panama
 Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Portugal
-Polen
 
+1. Juli
+1993 B
+11. Juli
+1988 B
+4. Oktober
+1993 B
 16. Januar
 2007 B
 2. August
@@ -1322,31 +1321,13 @@ Polen
 1953
 1. Juli
 2001
-1. Juli
-1981 B
-21. August
-1963 B
-6. August
-1951
-11. September 2000 B
-21. Januar
-1953 B
-16. November 1955 B
-8. März
-1996 B
-18. März
-2002 B
-3. Oktober
-1969 B
-27. Januar
-1970 B
-1. Oktober
-1980 B
-26. Januar
-1953
-17. Juli
-1974 B
 
+1. Juli
+1993
+11. Juli
+1988
+4. Oktober
+1993
 16. Januar
 2007
 2. August
@@ -1404,6 +1385,30 @@ Polen
 1953
 1. Juli
 2001
+
+1. Juli
+2001
+1. Juli
+2001
+1. Juli
+1981 B
+21. August
+1963 B
+6. August
+1951
+11. September 2000 B
+21. Januar
+1953 B
+16. November 1955 B
+8. März
+1996 B
+18. März
+2002 B
+
+1. Juli
+2001
+1. Juli
+2001
 1. Juli
 1981
 21. August
@@ -1417,17 +1422,6 @@ Polen
 1996
 18. März
 2002
-3. Oktober
-1969
-27. Januar
-1970
-1. Oktober
-1980
-26. Januar
-1953
-17. Juli
-1974
-
 19
 
 0.631.121.2
@@ -1441,10 +1435,14 @@ Beitritt (B)
 
 Inkrafttreten
 
+Paraguay
+Peru
+Philippinen
+Portugal
+Polen
 Ruanda
 Rumänien
 Russland
-St. Lucia
 Sambia
 Samoa
 São Tomé und Príncipe
@@ -1461,6 +1459,7 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Lucia
 Südafrika
 Sudan
 Swasiland
@@ -1481,20 +1480,23 @@ Uganda
 Ukraine
 Ungarn
 Uruguay
-Usbekistan
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
-Vereinigtes Königreich
 
+3. Oktober
+1969 B
+27. Januar
+1970 B
+1. Oktober
+1980 B
+26. Januar
+1953
+17. Juli
+1974 B
 3. März
 1964 B
 15. Januar
 1969 B
 8. Juli
 1991 B
-12. Mai
-2005 B
 27. September 1978 B
 1. Oktober
 2001 B
@@ -1522,6 +1524,8 @@ Vereinigtes Königreich
 1952 B
 29. Mai
 1967 B
+12. Mai
+2005 B
 24. März
 1964 B
 8. Juni
@@ -1556,23 +1560,23 @@ Vereinigtes Königreich
 1992 B
 16. September 1968 B
 16. September 1977 B
-28. Juli
-1992 B
-1. Juli
-1996 B
-7. Februar
-1979 B
-5. November 1970 B
-12. September 1952
 
+3. Oktober
+1969
+27. Januar
+1970
+1. Oktober
+1980
+26. Januar
+1953
+17. Juli
+1974
 3. März
 1964
 15. Januar
 1969
 8. Juli
 1991
-12. Mai
-2005
 27. September 1978
 1. Oktober
 2001
@@ -1598,6 +1602,8 @@ Vereinigtes Königreich
 4. November 1952
 29. Mai
 1967
+12. Mai
+2005
 24. März
 1964
 8. Juni
@@ -1631,14 +1637,6 @@ Vereinigtes Königreich
 1992
 16. September 1968
 16. September 1977
-28. Juli
-1992
-1. Juli
-1996
-7. Februar
-1979
-5. November 1970
-4. November 1952
 
 20
 
@@ -1652,29 +1650,51 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
+Vereinigtes Königreich
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
-1. Juli
 28. Juli
-31. August
-
-*
-
-Inkrafttreten
-
+1992 B
+17. November 2009 B
+1. Juli
+1996 B
+7. Februar
+1979 B
+5. November 1970 B
+12. September 1952
+1. Juli
 1993 B
+28. Juli
 1986 B
+31. August
 1967 B
 
-1. Juli
 28. Juli
-31. August
-
+1992
+17. November 2009
+1. Juli
+1996
+7. Februar
+1979
+5. November 1970
+4. November 1952
+1. Juli
 1993
+28. Juli
 1986
+31. August
 1967
+
+*
 
 Vorbehalte und Erklärungen siehe hiernach.
 Zulassung gemäss Art. II a) ii) der Konv.
