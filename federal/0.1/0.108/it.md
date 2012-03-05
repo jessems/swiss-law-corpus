@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convenzione del 18 dicembre 1979 sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "2008-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20080215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20080215-it-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20120306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20120306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 ottobre 19962
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 1997
 Entrata in vigore per la Svizzera il 26 aprile 1997
 
-(Stato 15 febbraio 2008)
+(Stato 6 marzo 2012)
 
 Gli Stati parte della presente Convenzione,
 Visto lo Statuto delle Nazioni Unite3 che riafferma la fede nei diritti fondamentali
@@ -43,8 +43,6 @@ donne continuano ad essere oggetto di gravi discriminazioni,
 Ricordando che la discriminazione nei confronti della donna viola i principi dell’eguaglianza dei diritti e del rispetto della dignità umana, ostacola la partecipazione
 della donna, alle stesse condizioni dell’uomo, alla vita politica, sociale, economica e
 culturale del suo Paese, rende più difficoltosa la crescita del benessere della società e
-della famiglia ed impedisce alle donne di servire il loro Paese e l’umanità tutta nella
-misura delle loro possibilità,
 
 RU 1999 1579; FF 1995 IV 809
 1
@@ -63,6 +61,8 @@ RS 0.103.1/.2
 
 Diritti dell’uomo e libertà fondamentali
 
+della famiglia ed impedisce alle donne di servire il loro Paese e l’umanità tutta nella
+misura delle loro possibilità,
 Preoccupati del fatto che, nelle zone di povertà le donne non accedono che in misura
 minima agli alimenti, ai servizi medici, all’educazione, alla formazione, alle possibilità di impiego ed alla soddisfazione di altre necessità,
 Convinti che l’instaurazione di un nuovo ordine economico internazionale basato
@@ -97,7 +97,7 @@ Convengono quanto segue:
 
 2
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
 0.108
 
@@ -198,7 +198,7 @@ a)
 
 di votare in tutte le elezioni ed in tutti i referendum pubblici e di essere eleggibili in tutti gli organi pubblicamente eletti;
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
 0.108
 
@@ -321,7 +321,7 @@ proibire, sotto pena di sanzione, il licenziamento per causa di gravidanza o di
 congedo di maternità e la discriminazione nei licenziamenti fondata sullo
 stato matrimoniale;
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
 0.108
 
@@ -437,7 +437,7 @@ di scegliere la propria residenza ed il domicilio.
 
 8
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
 0.108
 
@@ -548,7 +548,7 @@ b)
 
 quindi ogni quattro anni, ovvero su richiesta del Comitato.
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
 0.108
 
@@ -627,7 +627,7 @@ indirizzata al Segretario generale dell’Organizzazione delle Nazioni Unite, ch
 
 12
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
 0.108
 
@@ -656,7 +656,7 @@ Fatto a New York il 18 dicembre 1979.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo di applicazione il 15 febbraio 20085
+Campo di applicazione il 6 marzo 20125
 Stati partecipanti
 
 Ratifica
@@ -699,10 +699,6 @@ Canada**
 Capo Verde
 Ceca, Repubblica**
 Ciad
-Cile*
-Cina*
-Hong Konga
-Macao* b
 
 5 marzo
 11 maggio
@@ -739,10 +735,6 @@ Macao* b
 5 dicembre
 22 febbraio
 9 giugno
-7 dicembre
-4 novembre
-14 ottobre
-19 ottobre
 
 5
 
@@ -785,10 +777,6 @@ Entrata in vigore
 1980 A
 1993 S
 1995 A
-1989
-1980
-1996
-1999
 
 4 aprile
 10 giugno
@@ -825,13 +813,10 @@ Entrata in vigore
 3 settembre
 1° gennaio
 9 luglio
-6 gennaio
-3 settembre
-13 novembre
-20 dicembre
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 1999 1592, 2004 2739 3651, 2006 1145, 2007 1169, 2008 649 e 2012 1489.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2003
 1994
@@ -868,12 +853,8 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1981
 1993
 1995
-1990
-1981
-1996
-1999
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
 Stati partecipanti
 
@@ -882,6 +863,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cile*
+Cina*
+Hong Konga
+Macao* b
 Cipro
 Colombia
 Comore
@@ -919,14 +904,11 @@ Giordania*
 Grecia**
 Grenada
 Guatemala
-Guinea
-Guinea equatoriale
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
-India*
 
+7 dicembre
+4 novembre
+14 ottobre
+19 ottobre
 23 luglio
 19 gennaio
 31 ottobre
@@ -964,18 +946,15 @@ India*
 7 giugno
 30 agosto
 12 agosto
-9 agosto
-23 ottobre
-23 agosto
-17 luglio
-20 luglio
-3 marzo
-9 luglio
 
 0.108
 
 Entrata in vigore
 
+1989
+1980
+1996
+1999
 1985 A
 1982
 1994 A
@@ -1013,14 +992,11 @@ Entrata in vigore
 1983
 1990
 1982
-1982
-1984 A
-1985
-1980
-1981
-1983
-1993
 
+6 gennaio
+3 settembre
+13 novembre
+20 dicembre
 22 agosto
 18 febbraio
 30 novembre
@@ -1058,14 +1034,11 @@ Entrata in vigore
 7 luglio
 29 settembre
 11 settembre
-8 settembre
-22 novembre
-22 settembre
-3 settembre
-3 settembre
-2 aprile
-8 agosto
 
+1990
+1981
+1996
+1999
 1985
 1982
 1994
@@ -1103,13 +1076,7 @@ Entrata in vigore
 1983
 1990
 1982
-1982
-1984
-1985
-1981
-1981
-1983
-1993
+
 15
 
 0.108
@@ -1123,6 +1090,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guinea
+Guinea equatoriale
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+India*
 Indonesia*
 Iraq*
 Irlanda* **
@@ -1157,17 +1131,14 @@ Mauritania*
 Maurizio*
 Messico* **
 Micronesia*
-Moldova
-Monaco*
-Mongolia
-Montenegro
-Mozambico
-Myanmar*
-Namibia
-Nepal
-Nicaragua
-Niger*
 
+9 agosto
+23 ottobre
+23 agosto
+17 luglio
+20 luglio
+3 marzo
+9 luglio
 13 settembre
 13 agosto
 23 dicembre
@@ -1202,21 +1173,18 @@ Niger*
 9 luglio
 23 marzo
 1° settembre
-1° luglio
-18 marzo
-20 luglio
-23 ottobre
-21 aprile
-22 luglio
-23 novembre
-22 aprile
-27 ottobre
-8 ottobre
 
 16
 
 Entrata in vigore
 
+1982
+1984 A
+1985
+1980
+1981
+1983
+1993
 1984
 1986 A
 1985 A
@@ -1251,17 +1219,14 @@ Entrata in vigore
 1984 A
 1981
 2004 A
-1994 A
-2005 A
-1981
-2006 S
-1997 A
-1997 A
-1992 A
-1991
-1981
-1999 A
 
+8 settembre
+22 novembre
+22 settembre
+3 settembre
+3 settembre
+2 aprile
+8 agosto
 13 ottobre
 12 settembre
 22 gennaio
@@ -1296,17 +1261,14 @@ Entrata in vigore
 8 agosto
 3 settembre
 1° ottobre
-31 luglio
-17 aprile
-3 settembre
-3 giugno
-16 maggio
-21 agosto
-23 dicembre
-22 maggio
-26 novembre
-7 novembre
 
+1982
+1984
+1985
+1981
+1981
+1983
+1993
 1984
 1986
 1986
@@ -1341,18 +1303,8 @@ Entrata in vigore
 1984
 1981
 2004
-1994
-2005
-1981
-2006
-1997
-1997
-1992
-1991
-1981
-1999
 
-Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
+Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
 
 Stati partecipanti
 
@@ -1361,21 +1313,48 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Moldova
+1° luglio
+Monaco*
+18 marzo
+Mongolia
+20 luglio
+Montenegro
+23 ottobre
+Mozambico
+21 aprile
+Myanmar*
+22 luglio
+Namibia
+23 novembre
+Nauru
+23 giugno
+Nepal
+22 aprile
+Nicaragua
+27 ottobre
+Niger*
+8 ottobre
 Nigeria
 13 giugno
 Norvegia**
 21 maggio
-Nuova Zelanda* c
-10 gennaio
+Nuova Zelanda*
 10 gennaio
 Niue*
+10 gennaio
 Oman*
 7 febbraio
 Paesi Bassi* ** c
 23 luglio
-Antille olandesi
-23 luglio
 Aruba
+23 luglio
+Curaçao
+23 luglio
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+23 luglio
+Sint Maarten
 23 luglio
 Pakistan*
 12 marzo
@@ -1391,19 +1370,21 @@ Polonia**
 30 luglio
 Portogallo**
 30 luglio
-7 aprile
+Qatar*
+29 aprile
 Regno Unito* **
-Georgia del Sud e Isole Sandwich
 7 aprile
+Georgia del Sud e Isole Sandwich
 del Sud*
 7 aprile
 Isola di Man*
+7 aprile
 Isole Falkland*
 7 aprile
 Isole Turche e Caicos*
 7 aprile
-7 aprile
 Isole Vergini britanniche*
+7 aprile
 Rep. Centrafricana
 21 giugno
 Romania**
@@ -1412,53 +1393,71 @@ Ruanda
 2 marzo
 Russia
 23 gennaio
-Saint Kitts e Nevis
-25 aprile
-Saint Lucia
-8 ottobre
-Saint Vincent e Grenadine
-4 agosto
-Salomone, Isole
-6 maggio
-Samoa
-25 settembre
-São Tomé e Príncipe
-3 giugno
-Seicelle
-5 maggio
-Senegal
-5 febbraio
-Serbia
-12 marzo
-Sierra Leone
-11 novembre
-Singapore*
-5 ottobre
-Siria*
-28 marzo
-Slovacchia**
-28 maggio
-Slovenia
-6 luglio
-Spagna* **
-5 gennaio
-Sri Lanka
-5 ottobre
-Sudafrica
-15 dicembre
-Suriname
-1° marzo
 
 0.108
 
 Entrata in vigore
 
+1994 A
+2005 A
+1981
+2006 S
+1997 A
+1997 A
+1992 A
+2011 A
+1991
+1981
+1999 A
 1985
 1981
 1985
 1985
 2006 A
 1991
+1991
+1991
+
+31 luglio
+17 aprile
+3 settembre
+3 giugno
+16 maggio
+21 agosto
+23 dicembre
+23 luglio
+22 maggio
+26 novembre
+7 novembre
+13 luglio
+3 settembre
+9 febbraio
+9 febbraio
+9 marzo
+22 agosto
+22 agosto
+22 agosto
+
+1994
+2005
+1981
+2006
+1997
+1997
+1992
+2011
+1991
+1981
+1999
+1985
+1981
+1985
+1985
+2006
+1991
+1991
+1991
+
 1991
 1991
 1996 A
@@ -1468,14 +1467,9 @@ Entrata in vigore
 1982
 1980
 1980
+2009 A
 1986
 
-13 luglio
-3 settembre
-9 febbraio
-9 febbraio
-9 marzo
-22 agosto
 22 agosto
 22 agosto
 11 aprile
@@ -1485,14 +1479,9 @@ Entrata in vigore
 13 ottobre
 3 settembre
 3 settembre
+29 maggio
 7 maggio
 
-1985
-1981
-1985
-1985
-2006
-1991
 1991
 1991
 1996
@@ -1502,6 +1491,7 @@ Entrata in vigore
 1982
 1981
 1981
+2009
 1986
 
 1986
@@ -1513,24 +1503,6 @@ Entrata in vigore
 1982
 1981
 1981
-1985 A
-1982 A
-1981 A
-2002 A
-1992 A
-2003
-1992
-1985
-2001 S
-1988
-1995 A
-2003 A
-1993 S
-1992 S
-1984
-1981
-1995
-1993 A
 
 7 maggio
 7 maggio
@@ -1541,24 +1513,6 @@ Entrata in vigore
 6 febbraio
 3 settembre
 3 settembre
-25 maggio
-7 novembre
-3 settembre
-5 giugno
-25 ottobre
-3 luglio
-4 giugno
-7 marzo
-27 aprile
-11 dicembre
-4 novembre
-27 aprile
-1° gennaio
-25 giugno
-4 febbraio
-4 novembre
-14 gennaio
-31 marzo
 
 1986
 1986
@@ -1569,24 +1523,7 @@ Entrata in vigore
 1982
 1981
 1981
-1985
-1982
-1981
-2002
-1992
-2003
-1992
-1985
-1992
-1988
-1995
-2003
-1993
-1991
-1984
-1981
-1996
-1993
+
 17
 
 0.108
@@ -1600,6 +1537,24 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore*
+Siria*
+Slovacchia**
+Slovenia
+Spagna* **
+Sri Lanka
+Sudafrica
+Suriname
 Svezia**
 Svizzera*
 Swaziland
@@ -1622,9 +1577,25 @@ Vanuatu
 Venezuela*
 Vietnam*
 Yemen*
-Zambia
-Zimbabwe
 
+25 aprile
+8 ottobre
+4 agosto
+6 maggio
+25 settembre
+3 giugno
+5 maggio
+5 febbraio
+12 marzo
+11 novembre
+5 ottobre
+28 marzo
+28 maggio
+6 luglio
+5 gennaio
+5 ottobre
+15 dicembre
+1° marzo
 2 luglio
 27 marzo
 26 marzo
@@ -1647,13 +1618,29 @@ Zimbabwe
 2 maggio
 17 febbraio
 30 maggio
-21 giugno
-13 maggio
 
-*
+18
 
 Entrata in vigore
 
+1985 A
+1982 A
+1981 A
+2002 A
+1992 A
+2003
+1992
+1985
+2001 S
+1988
+1995 A
+2003 A
+1993 S
+1992 S
+1984
+1981
+1995
+1993 A
 1980
 1997
 2004 A
@@ -1676,9 +1663,25 @@ Entrata in vigore
 1983
 1982
 1984 A
-1985
-1991 A
 
+25 maggio
+7 novembre
+3 settembre
+5 giugno
+25 ottobre
+3 luglio
+4 giugno
+7 marzo
+27 aprile
+11 dicembre
+4 novembre
+27 aprile
+1° gennaio
+25 giugno
+4 febbraio
+4 novembre
+14 gennaio
+31 marzo
 3 settembre
 26 aprile
 25 aprile
@@ -1701,9 +1704,25 @@ Entrata in vigore
 1° giugno
 19 marzo
 29 giugno
-21 luglio
-12 giugno
 
+1985
+1982
+1981
+2002
+1992
+2003
+1992
+1985
+1992
+1988
+1995
+2003
+1993
+1991
+1984
+1981
+1996
+1993
 1981
 1997
 2004
@@ -1726,15 +1745,44 @@ Entrata in vigore
 1983
 1982
 1984
+
+Eliminazione di ogni forma di discriminazione nei confronti della donna. Conv.
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Zambia
+Zimbabwe
+
+21 giugno
+13 maggio
+
+0.108
+
+Entrata in vigore
+
+1985
+1991 A
+
+21 luglio
+12 giugno
+
 1985
 1991
 
+*
+
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni, eccetto quelle della Svizzera, non sono pubblicate nella
-RU. I testi originali possono essere consultati sul sito Interent delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso il DDIP/DFAE, Sezione trattati internazionali,
-3003 Berna.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
+Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
+dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 a Fino al 30 giu. 1997, la Conv. è stata applicata a Hong Kong sulla base di una dichiarazione
 d'estensione territoriale del Regno Unito. A partire dal 1° lugl. 1997, Hong Kong è divenuta
 una Regione amministrativa specile (RAS) della Repubblica popolare di Cina. In virtù della
@@ -1744,12 +1792,6 @@ anche nella RAS.
 b Dal 27 apr. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 19 ott. 1999, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.
 c Per il Regno in Europa.
 **
-
-18
-
-Eliminazione di ogni forma di discriminazione nei confronti della donna – Conv.
-
-0.108
 
 Riserva
 Svizzera6
