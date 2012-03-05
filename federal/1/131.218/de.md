@@ -4,8 +4,8 @@ sr: "131.218"
 eli: "https://fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga"
 title: "Verfassung des Kantons Zug, vom 31. Januar 1894"
 lang: "de"
-version: "2010-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga/20100608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1894-2_278_126_278_fga-20100608-de-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1894/2_278_126_278_fga/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1894-2_278_126_278_fga-20120306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Zug
 
 131.218
 
-vom 31. Januar 1894 (Stand am 8. Juni 2010)
+vom 31. Januar 1894 (Stand am 6. März 2012)
 
 I. Titel: Allgemeine Grundsätze
 §1
@@ -39,8 +39,8 @@ dieselben den Primarschulunterricht betreffen, bleiben die Bestimmungen des 2. A
 1 Alle Bürger und Bürgerinnen sind vor dem Gesetze gleich.
 
 Angenommen in der Volksabstimmung vom 18. März 1894 (Amtliche Sammlung der Gesetze
-und Verordnungen des Kantons Zug [GS] 7 364 392). Gewährleistungsbeschluss vom 26. Juni
-1894 (AS 14 280; BBl 1894 II 278).
+und Verordnungen des Kantons Zug [GS] 7 364 392). Gewährleistungsbeschluss vom
+26. Juni 1894 (AS 14 280; BBl 1894 II 278).
 1
 SR 101
 2
@@ -66,9 +66,9 @@ Kantonsverfassungen
 
 und Frau.
 §6
-1 Niemand darf seinem verfassungsmässigen Gerichtsstande entzogen und es dürfen
+1 Niemand darf dem verfassungs- und gesetzmässigen Gericht entzogen werden. Es
 
-keine Ausnahmegerichte eingeführt werden.
+dürfen keine Ausnahmegerichte eingeführt werden.6
 2 Schiedsgerichte sind zulässig.
 
 §7
@@ -89,22 +89,24 @@ messene Entschädigung zu leisten.
 5 Zur Erzielung eines Geständnisses dürfen keinerlei Zwangsmittel angewendet wer-
 
 den.
-§9
-1 Das Hausrecht ist unverletzlich.
-2 Zu Hausdurchsuchungen bedarf es entweder der Einwilligung des Wohnungsinha-
-
-bers oder der Ermächtigung durch einen zuständigen Beamten, welch letzterer den
-Zweck und die Ausdehnung dieser Massregel genau bezeichnen soll. Ausnahmen
-von dieser Regel sind gestattet, wenn Gefahr im Verzuge liegt.
+§ 97
+Das Hausrecht ist unverletzlich. Vorbehalten bleiben die im Gesetz geregelten Fälle
+zum Schutz eines überwiegenden öffentlichen oder privaten Interesses.
 § 10
 Die freie Meinungsäusserung durch Wort und Schrift, das Petitions-, Vereins- und
 Versammlungsrecht sind gewährleistet. Der Missbrauch dieser Rechte unterliegt den
-Bestimmungen des Strafgesetzes6.
+Bestimmungen des Strafgesetzes8.
 
 6
+7
+8
 
 2
 
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 Nunmehr des StGB (SR 311.0).
 
 131.218
@@ -125,27 +127,27 @@ Entschädigung verlangt werden.
 § 12
 Die Öffentlichkeit des gesamten Staatshaushaltes ist gewährleistet; keinem Stimmberechtigten des Kantons kann die Einsicht in denselben verweigert werden.
 § 13
-Die Handels- und Gewerbefreiheit ist anerkannt. Das Gesetz trifft innert den Grenzen der Bundesverfassung7 diejenigen beschränkenden Bestimmungen, welche das
+Die Handels- und Gewerbefreiheit ist anerkannt. Das Gesetz trifft innert den Grenzen der Bundesverfassung9 diejenigen beschränkenden Bestimmungen, welche das
 allgemeine Wohl erfordert.
-§ 148
+§ 1410
 Die Gebäude sind im Rahmen des Gesetzes gegen Brand- und Elementarschaden bei
 der kantonalen Gebäudeversicherung zu versichern.
 § 15
 1 Die Steuerpflichtigen haben im Verhältnis der ihnen zu Gebote stehenden Mittel an
 
-die Staats- und Gemeindelasten beizutragen.9
+die Staats- und Gemeindelasten beizutragen.11
 2 Steuerfrei sind der Staat, die Einwohner-, Bürger- und Kirchgemeinden, das Kir-
 
 chen- und Pfrundvermögen und sein Ertrag, sowie die ausschliesslich gemeinnützigen öffentlichen Zwecken gewidmeten Vermögen und Einkommen. Das Gesetz kann
-weitere Ansprüche auf Steuerfreiheit oder -Erleichterung gewähren.10
+weitere Ansprüche auf Steuerfreiheit oder -Erleichterung gewähren.12
 3 Die Stimmberechtigung verpflichtet zu einem mässigen, auf alle gleich zu verle-
 
 genden Beitrag an die öffentlichen Lasten.
 
-7
-8
 9
 10
+11
+12
 
 SR 101
 Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
@@ -166,11 +168,11 @@ bestimmende Anteile zu verabfolgen.
 
 wandtschaft und der Grösse der Erbschaft. Das Gesetz bestimmt die von dieser
 Steuer zu befreienden Verwandtschaftsgrade und Minimalsummen. Das Gesetz
-regelt im Weiteren die Aufteilung der Steuern zwischen Kanton und Einwohnergemeinden, wobei mindestens die Hälfte der Erbschaftssteuern den Einwohnergemeinden zufällt.11
+regelt im Weiteren die Aufteilung der Steuern zwischen Kanton und Einwohnergemeinden, wobei mindestens die Hälfte der Erbschaftssteuern den Einwohnergemeinden zufällt.13
 6 Die Gesetzgebung wird diejenigen Vorschriften erlassen, welche zu genauer Er-
 
 mittlung der Steuerkraft zweckdienlich erscheinen.
-§ 1612
+§ 1614
 § 17
 1 Jeder Stimmberechtigte ist pflichtig, an den Gemeindeversammlungen zu erschei-
 
@@ -178,19 +180,19 @@ nen und an den Verhandlungen teilzunehmen.
 2 Wahlbestechungen und Wahleinschüchterungen sind verboten. Das korrektionelle
 
 Strafgesetz wird die Strafe auf Zuwiderhandlung bestimmen.
-§ 1813
+§ 1815
 Die vom Volk oder vom Kantonsrat gewählten kantonalen Behörden und Beamten
 sowie die vom Volk gewählten Behörden und Beamten der Gemeinden sind bei Beginn jeder Amtsdauer durch Eid oder Gelöbnis auf die Verfassung und die Gesetze
 zu verpflichten.
 § 19
 1 Staat und Gemeinden sowie deren Behörden und Beamte haften für ihre Tätigkeit
 
-im Rahmen des Gesetzes.14
+im Rahmen des Gesetzes.16
 
-11
-12
 13
 14
+15
+16
 
 4
 
@@ -209,13 +211,17 @@ Zug
 
 2 In gleicher Weise haften die andern Körperschaften und die Anstalten des öffentli-
 
-chen Rechts.15
-3 ...16
+chen Rechts.17
+3 …18
 
-§ 19bis 17
-Die Mitglieder des Kantonsrates können wegen mündlicher oder schriftlicher Äusserungen in den Verhandlungen des Kantonsrates und seiner Kommissionen rechtlich
-nicht zur Verantwortung gezogen werden. Denselben Schutz geniessen die Mitglieder des Regierungsrates für Äusserungen in Ausübung ihres Amtes. Der Kantonsrat
-kann die Immunität aufheben, wenn sie missbraucht wird.
+§ 19bis 19
+1 Die Mitglieder des Kantonsrates, des Regierungsrates, des Obergerichtes und des
+
+Verwaltungsgerichtes können wegen mündlicher oder schriftlicher Äusserungen in
+den Verhandlungen des Kantonsrates und seiner Kommissionen rechtlich nicht zur
+Verantwortung gezogen werden.
+2 Der Kantonsrat kann die Immunität aufheben, wenn sie missbraucht wird.
+
 § 20
 1 In einer richterlichen oder verwaltenden Behörde dürfen nicht gleichzeitig Mitglie-
 
@@ -231,12 +237,12 @@ in der Seitenlinie;
 
 c.
 
-zwei Personen, deren Ehegatten, eingetragene Partnerinnen oder Partner Geschwister sind.18
+zwei Personen, deren Ehegatten, eingetragene Partnerinnen oder Partner Geschwister sind.20
 
 2 Das gleiche ist zu beobachten zwischen Präsident und Schreiber einer solchen Be-
 
 hörde.
-§ 2119
+§ 2121
 1 Die
 
 gesetzgebende, die vollziehende und die richterliche Gewalt sind getrennt.
@@ -247,20 +253,20 @@ Keine Gewalt darf in den durch Verfassung oder Gesetz festgelegten Wirkungsberei
 nes Gerichtes sein.
 3 Die Leiter der Ämter und Abteilungen gemäss Gesetz über die Organisation der
 
-Staatsverwaltung, die Staatsanwälte, Verhörrichter, Polizeirichter und Gerichtsschreiber sowie die vom Kantonsrat gewählten oder bestätigten hauptamtlichen Be-
+Staatsverwaltung, die Personen mit staatsanwaltschaftlichen Funktionen und Ge-
 
-15
-16
 17
 18
 19
+20
+21
 
 Angenommen in der Volksabstimmung vom 20. Mai 1979. Gewährleistungsbeschluss
 vom 19. Juni 1980 (BBl 1980 II 650 Art. 1 Ziff. 4 269).
 Aufgehoben in der Volksabstimmung vom 4. Dez. 1994. Gewährleistungsbeschluss vom
 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
-Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
-9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
 vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
 Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
@@ -272,7 +278,12 @@ Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vo
 
 Kantonsverfassungen
 
-amten dürfen nicht Mitglieder des Kantonsrates, des Regierungsrates oder eines Gerichtes sein.
+richtsschreiber sowie der Landschreiber dürfen nicht Mitglieder des Kantonsrates,
+des Regierungsrates oder eines Gerichtes sein.22
+4 Das Gesetz kann weitere Unvereinbarkeiten vorsehen.23
+5 Absatz 3 findet keine Anwendung auf die Wahl von Gerichtsschreibern als ausser-
+
+ordentliche Ersatzmitglieder eines Gerichts im Sinne von § 41 Bst. l Ziff. 5.24
 § 22
 1 Jeder Bürger des Kantons geniesst, unter Beobachtung der gesetzlichen Vorschrif-
 
@@ -293,11 +304,19 @@ II. Titel: Einteilung des Kantons und politischer Stand der Bürger
 § 24
 1 Der Kanton Zug besteht aus den elf Einwohnergemeinden Zug, Oberägeri, Unterä-
 
-geri, Menzingen, Baar, Cham, Hünenberg, Steinhausen, Risch, Walchwil und Neuheim.20
+geri, Menzingen, Baar, Cham, Hünenberg, Steinhausen, Risch, Walchwil und Neuheim.25
 2 Die Stadt Zug ist der Hauptort des Kantons und der Sitz der Kantonsbehörden.
 
 § 25
 Die Stimmfähigkeit ist eine dreifache:
+
+22
+23
+24
+25
+
+6
+
 a.
 
 für eidgenössische;
@@ -310,14 +329,12 @@ c.
 
 für Gemeindeangelegenheiten.
 
-§ 26
-Das Stimmrecht für eidgenössische Wahlen und Abstimmungen richtet sich nach der
-eidgenössischen Gesetzgebung; es wird in derjenigen Gemeinde ausgeübt, in welcher der Betreffende wohnt, d. h. seinen ordentlichen Aufenthalt hat.
-
-20
-
-6
-
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
 Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
 
@@ -325,6 +342,9 @@ Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305)
 
 Zug
 
+§ 26
+Das Stimmrecht für eidgenössische Wahlen und Abstimmungen richtet sich nach der
+eidgenössischen Gesetzgebung; es wird in derjenigen Gemeinde ausgeübt, in welcher der Betreffende wohnt, d. h. seinen ordentlichen Aufenthalt hat.
 § 27
 1 Das Stimmrecht für kantonale Wahlen und Abstimmungen wird ausschliesslich in
 
@@ -333,16 +353,16 @@ der Wohngemeinde ausgeübt.
 
 tonsbürger und -bürgerinnen und im Kanton gesetzlich niedergelassene Schweizer
 Bürger und Bürgerinnen, welche das 18. Altersjahr zurückgelegt haben und sich
-nicht in einem der unten aufgeführten Ausnahmefälle befinden.21
-3 ...22
+nicht in einem der unten aufgeführten Ausnahmefälle befinden.26
+3 …27
 
-4–5 ...23
+4–5 …28
 6 Wer wegen Geisteskrankheit oder Geistesschwäche entmündigt ist, hat kein Stimm-
 
-recht.24
-§ 2825
+recht.29
+§ 2830
 Das Gesetz bestimmt für jede Gemeindeart den Kreis der Stimmberechtigten.
-§ 2926
+§ 2931
 Das Gesetz regelt die Einrichtung der Stimmregister und das Verfahren bei den
 Wahlen und Abstimmungen.
 
@@ -351,17 +371,13 @@ I. Abschnitt: Souveräne Gewalt
 § 30
 Das souveräne Volk übt seine Souveränitätsrechte teils selbst aus, teils überträgt es
 deren Ausübung seinen Vertretern.
-§ 31
-Die verfassungsmässigen Rechte werden vom Volke ausgeübt:
-a.
-21
-22
-23
-24
-25
 26
+27
+28
+29
+30
+31
 
-durch Annahme oder Verwerfung der Verfassung und ihrer Abänderungen;
 Angenommen in der Volksabstimmung vom 28. Sept. 1980, in Kraft seit 1. Aug. 1981.
 Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
 Aufgehoben in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss vom
@@ -381,6 +397,12 @@ Angenommen in der Volksabstimmung vom 6. Dez. 1954, in Kraft seit 1. Juli 1955
 
 Kantonsverfassungen
 
+§ 31
+Die verfassungsmässigen Rechte werden vom Volke ausgeübt:
+a.
+
+durch Annahme oder Verwerfung der Verfassung und ihrer Abänderungen;
+
 b.
 
 durch Genehmigung oder Verwerfung der Gesetze;
@@ -395,34 +417,30 @@ durch die Wahl folgender Behörden und Beamter:
 1. der beiden Mitglieder des schweizerischen Ständerates für eine vierjährige Amtsdauer,
 2. der Mitglieder des Kantonsrates,
 3. der Mitglieder des Regierungsrates,
-4.27 der Mitglieder und Ersatzmitglieder des Kantonsgerichtes, des Strafgerichtes, des Obergerichtes und des Verwaltungsgerichtes; vorbehalten
+4.32 der Mitglieder und Ersatzmitglieder des Kantonsgerichtes, des Strafgerichtes, des Obergerichtes und des Verwaltungsgerichtes; vorbehalten
 bleibt die Wahl ausserordentlicher Ersatzmitglieder durch den Kantonsrat gemäss § 41 Bst. l,
 5. aller weitern Behörden, Beamten und Angestellten, deren Wahl verfassungsgemäss oder nach eidgenössischen und kantonalen Gesetzen dem
 Volke zusteht.
 
 § 32
-1 Jede Veränderung der schweizerischen Bundesverfassung28 muss dem Volke zur
+1 Jede Veränderung der schweizerischen Bundesverfassung33 muss dem Volke zur
 
 Annahme oder Verwerfung vorgelegt werden.
 2 Das Ergebnis der daherigen Abstimmung gilt zugleich als Standesstimme (Art. 121
 
-BV29 ).
-§ 3330
-§ 3431
+BV34).
+§ 3335
+§ 3436
 1 Gesetze und allgemeinverbindliche Kantonsratsbeschlüsse sowie Beschlüsse, die
 
 eine neue einmalige Ausgabe von mehr als 500 000 Franken oder eine neue wiederkehrende Ausgabe von mehr als 50 000 Franken im Jahr zur Folge haben, unterliegen der Volksabstimmung, wenn ein entsprechendes von 1500 Stimmberechtigten
 unterzeichnetes Begehren eingereicht wird (Referendum).
-2 Die Referendumsfrist beträgt 60 Tage seit der amtlichen Veröffentlichung des Be-
 
-schlusses des Kantonsrates.
-3 Die Stimmberechtigung ist gemeindeweise amtlich auszuweisen.
-
-27
-28
-29
-30
-31
+32
+33
+34
+35
+36
 
 8
 
@@ -440,6 +458,10 @@ Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vo
 
 Zug
 
+2 Die Referendumsfrist beträgt 60 Tage seit der amtlichen Veröffentlichung des Be-
+
+schlusses des Kantonsrates.
+3 Die Stimmberechtigung ist gemeindeweise amtlich auszuweisen.
 4 Die Volksabstimmung kann ferner von einem Drittel der Mitglieder des Kantonsra-
 
 tes unmittelbar nach der Schlussabstimmung beschlossen werden (Behördenreferendum).
@@ -451,7 +473,7 @@ werden.
 6 Dem Kantonsrat steht das Recht zu, ein Gesetz oder einen Beschluss in seiner Ge-
 
 samtheit oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
-§ 3532
+§ 3537
 1 2000 Stimmberechtigte können unterschriftlich das Begehren um Erlass, Aufhe-
 
 bung oder Änderung eines Gesetzes oder eines Kantonsratsbeschlusses stellen (Gesetzesinitiative) sowie die Einreichung einer Standesinitiative beim Bund verlangen.
@@ -478,10 +500,7 @@ Anregung oder des ausgearbeiteten Entwurfs gegenüberzustellen.
 7 Nimmt das Volk eine Initiative oder einen Gegenvorschlag in Form der allgemei-
 
 nen Anregung an, ist der entsprechende Erlass innert drei Jahren seit der Abstimmung unter dem Vorbehalt des Referendums in Kraft zu setzen. Der Kantonsrat kann
-diese Frist aufgrund eines Zwischenberichts ausnahmsweise um längstens ein Jahr
-erstrecken.
-
-32
+37
 
 Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
@@ -492,6 +511,8 @@ Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vo
 
 Kantonsverfassungen
 
+diese Frist aufgrund eines Zwischenberichts ausnahmsweise um längstens ein Jahr
+erstrecken.
 § 36
 1 Die Volksabstimmungen über Verfassung und Gesetze, Initiativ-Vorschläge und
 
@@ -505,27 +526,24 @@ gabe durch die Gesetzgebung geregelt.
 Alle Volksbegehren sind der Stempelpflicht enthoben. Für Beglaubigung der Stimmberechtigung dürfen keine Gebühren bezogen werden.
 
 II. Abschnitt: Gesetzgebende und aufsehende Gewalt
-§ 3833
+§ 3838
 1 Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht
 aus wenigstens 70 und höchstens 80 Mitgliedern. Die Mitglieder des Kantonsrates
-werden durch die Einwohnergemeinden nach Massgabe der nachgeführten kantonalen Bevölkerungsstatistik (Stand Ende Dezember des vorangegangenen Kalenderjahres) gewählt.34
+werden durch die Einwohnergemeinden nach Massgabe der nachgeführten kantonalen Bevölkerungsstatistik (Stand Ende Dezember des vorangegangenen Kalenderjahres) gewählt.39
 2 Durch Kantonsratsbeschluss wird jeweilen festgesetzt, auf welche Bevölkerungs-
 
 zahl oder einen Bruchteil je ein Mitglied in den Kantonsrat zu wählen ist.
-§ 3935
+§ 3940
 § 40
 1 Der Kantonsrat ernennt durch geheime Abstimmung auf die Dauer von zwei Jahren
 
 aus seiner Mitte den Präsidenten, den Vizepräsidenten und zwei Stimmenzähler.
-2 ...36
+2 …41
 
-§ 41
-Dem Kantonsrat kommen folgende Obliegenheiten zu:37
-33
-34
-35
-36
-37
+38
+39
+40
+41
 
 10
 
@@ -535,20 +553,20 @@ Aufgehoben in der Volksabstimmung vom 8. Juni 1997. Gewährleistungsbeschluss vo
 15. Juni 1998 (BBl 1998 3597 Art. 1 Ziff. 3, 3).
 Aufgehoben in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
-9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
 
 131.218
 
 Zug
 
+§ 41
+Dem Kantonsrat kommen folgende Obliegenheiten zu:42
 a.
 
 die Entscheidung über die Vollmachten seiner Mitglieder;
 
 b.
 
-das ausschliessliche Recht der Gesetzgebung mit Vorbehalt der Bestimmungen der §§ 3338, 34 und 35;
+das ausschliessliche Recht der Gesetzgebung mit Vorbehalt der Bestimmungen der §§ 3343, 34 und 35;
 
 c.
 
@@ -567,11 +585,18 @@ f.
 das Recht der Begnadigung und der Amnestie für politische Verbrechen und
 Vergehen;
 
-g.39 die Prüfung der Amtsberichte des Regierungsrates, des Obergerichtes und
-des Verwaltungsgerichtes sowie der vom Regierungsrate jährlich abzulegenden Staatsrechnung;
-h.
+g.44 die Beschlussfassung über die Amtsberichte des Regierungsrates, des Obergerichtes und des Verwaltungsgerichtes sowie über die vom Regierungsrat
+jährlich abzulegende Staatsrechnung;
+h.45 die Beschlussfassung über die Budgets und Nachtragskredite sowie die Genehmigung der Leistungsaufträge;
 
-die Feststellung der Jahres-Voranschläge und Nachtragskredite;
+42
+43
+44
+45
+46
+47
+48
+49
 
 i.
 
@@ -584,40 +609,26 @@ die Behandlung eingehender Bittschriften und Beschwerden;
 
 l.
 
-1.40 die Festsetzung der Zahl der Mitglieder und Ersatzmitglieder des Kantonsgerichtes und des Strafgerichtes je auf die Dauer von sechs Jahren;
-2.41 die Festsetzung der Zahl der hauptamtlichen Richter an jedem Gericht
+1.46 die Festsetzung der Zahl der Mitglieder und Ersatzmitglieder des Kantonsgerichtes und des Strafgerichtes je auf die Dauer von sechs Jahren;
+2.47 die Festsetzung der Zahl der hauptamtlichen Richter an jedem Gericht
 und deren Wahl aus den Mitgliedern des betreffenden Gerichtes,
-3.42 die Wahl des Präsidenten des Kantonsgerichtes und des Präsidenten des
-Strafgerichtes aus den Mitgliedern des Kantonsgerichtes,
-4.43 die Wahl der Präsidenten des Obergerichtes und des Verwaltungsgerichtes aus den Mitgliedern dieser Gerichte,
-5.44 die Wahl ausserordentlicher Ersatzmitglieder des Kantonsgerichtes, des
-Obergerichtes und des Verwaltungsgerichtes; die Einzelheiten regelt das
-Gesetz
-je auf die Dauer von vier Jahren;
+3.48 die Wahl der Präsidenten des Kantonsgerichtes und des Strafgerichtes
+aus den Mitgliedern dieser Gerichte,
+4.49 die Wahl der Präsidenten des Obergerichtes und des Verwaltungsgerichtes aus den Mitgliedern dieser Gerichte,
 
-m.45 Wahl des Landschreibers;
-
-38
-39
-40
-41
-42
-43
-44
-45
-
+Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
+9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
 Diese Bestimmung ist heute aufgehoben.
-Angenommen in der Volksabstimmung vom 13. Juni 1976. Gewährleistungsbeschluss
-vom 17. Dez. 1976 (BBl 1976 III 1547 Art. 1 Ziff. 3 1021).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 Angenommen in der Volksabstimmung vom 12. März 2000. Gewährleistungsbeschluss
 vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 3, 2000 5255).
 Ursprünglich Ziff. 1.
-Ursprünglich Ziff. 2.
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 Ursprünglich Ziff. 3.
-Angenommen in der Volksabstimmung vom 9. Juni 1996. Gewährleistungsbeschluss vom
-5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 2, I 1393).
-Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
-9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
 
 11
 
@@ -625,19 +636,21 @@ Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vo
 
 Kantonsverfassungen
 
-n.46 die Bestätigung der vom Regierungsrat vorgenommenen Wahlen der vom
+5.50 die Wahl ausserordentlicher Ersatzmitglieder der Gerichte; die Einzelheiten regelt das Gesetz,
+je auf die Dauer von vier Jahren;
+m.51 Wahl des Landschreibers;
+n.52 die Bestätigung der vom Regierungsrat vorgenommenen Wahlen der vom
 Kanton zu wählenden Mitglieder des Bankrates und der Revisionsstelle der
 Zuger Kantonalbank;
-...47
-o.48 der Entscheid über Kompetenz-Streitigkeiten zwischen der vollziehenden und
+o.53 der Entscheid über Kompetenz-Streitigkeiten zwischen der vollziehenden und
 der richterlichen Gewalt;
 p.
 
-…49
+…54
 
-q.50 die Ausübung aller übrigen Souveränitätsrechte, insofern selbe nicht ausdrücklich durch die bestehende Bundes- und Kantonsverfassung beschränkt
+q.55 die Ausübung aller übrigen Souveränitätsrechte, insofern selbe nicht ausdrücklich durch die bestehende Bundes- und Kantonsverfassung beschränkt
 sind und
-r.51 die Ausübung der den Kantonen in der Bundesverfassung52 eingeräumten
+r.56 die Ausübung der den Kantonen in der Bundesverfassung57 eingeräumten
 bundesstaatlichen Mitwirkungsrechte (Einberufung der Bundesversammlung,
 Referendum, Standesinitiative).
 § 42
@@ -649,24 +662,22 @@ wenn der Regierungsrat oder ein Viertel der Kantonsräte in schriftlichem Gesuch
 unter Angabe der Gründe es verlangt.
 2 Die Sitzungen des Kantonsrates sind in der Regel öffentlich.
 
-§ 44
-Um gültig verhandeln zu können, ist die Anwesenheit der absoluten Mehrheit der
-Mitglieder des Kantonsrates erforderlich. Kein Gesetzesvorschlag kann definitiv angenommen werden, bevor derselbe in zwei Sitzungen, zwischen welchen ein Zeitraum von wenigstens zwei Monaten liegen soll, durchberaten worden ist. Das Nähere
-bestimmt das Reglement.
-
-46
-47
-48
-49
 50
 51
 52
+53
+54
+55
+56
+57
 
 12
 
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
+9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
 Angenommen in der Volksabstimmung vom 4. Dez. 1994. Gewährleistungsbeschluss vom
-14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
-Aufgehoben in der Volksabstimmung vom 4. Dez. 1994. Gewährleistungsbeschluss vom
 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
 Ursprünglich Bst. p. Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
 Ursprünglich Bst. q. Aufgehoben in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 2 2153).
@@ -678,9 +689,14 @@ SR 101
 
 Zug
 
+§ 44
+Um gültig verhandeln zu können, ist die Anwesenheit der absoluten Mehrheit der
+Mitglieder des Kantonsrates erforderlich. Kein Gesetzesvorschlag kann definitiv angenommen werden, bevor derselbe in zwei Sitzungen, zwischen welchen ein Zeitraum von wenigstens zwei Monaten liegen soll, durchberaten worden ist. Das Nähere
+bestimmt das Reglement.
+
 III. Abschnitt: Verwaltende und vollziehende Gewalt
 § 45
-1 Der Regierungsrat besteht aus sieben Mitgliedern.53
+1 Der Regierungsrat besteht aus sieben Mitgliedern.58
 2 In den eidgenössischen Raten dürfen gleichzeitig nicht mehr als zwei Mitglieder
 des Regierungsrates sitzen.
 
@@ -705,9 +721,10 @@ c.
 
 die Beaufsichtigung und Leitung aller Zweige der Verwaltung;
 
-d.54
+d.59 der Erlass der notwendigen Verordnungen;
 
-der Erlass der notwendigen Verordnungen;
+58
+59
 
 e.
 
@@ -718,26 +735,8 @@ f.
 die Vorlage eines Berichtes über seine Geschäftsführung, der Staatsrechnung
 und des Voranschlages (Budgets) des nächsten Rechnungsjahres;
 
-g.55 Vorschläge für die vom Kantonsrat zu bestätigenden Wahlen von Behörden
-und Beamten;
-h.56 die Aufsicht über die untern Verwaltungsbehörden und das Entscheidungsrecht über diesbezügliche Anstände und Beschwerden unter Vorbehalt der
-Zuständigkeit des Verwaltungsgerichtes;
-i.57 der Vollzug der in Rechtskraft erwachsenen Strafurteile;
-
-53
-54
-55
-56
-57
-
 Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS
-14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
-Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS
-14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
-Angenommen in der Volksabstimmung vom 13. Juni 1976. Gewährleistungsbeschluss
-vom 17. Dez. 1976 (BBl 1976 III 1547 Art. 1 Ziff. 3 1021).
 Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS
 14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
 
@@ -747,37 +746,49 @@ Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941
 
 Kantonsverfassungen
 
-k.58 die Vornahme aller dem Kanton zustehenden Wahlen, welche nicht durch
+g.60 Vorschläge für die vom Kantonsrat zu bestätigenden Wahlen von Behörden
+und Beamten;
+h.61 die Aufsicht über die untern Verwaltungsbehörden und das Entscheidungsrecht über diesbezügliche Anstände und Beschwerden unter Vorbehalt der
+Zuständigkeit des Verwaltungsgerichtes;
+i.62 der Vollzug der in Rechtskraft erwachsenen Strafurteile, sofern das Gesetz
+nichts anderes bestimmt;
+k.63 die Vornahme aller dem Kanton zustehenden Wahlen, welche nicht durch
 Verfassung oder Gesetz einer andern Behörde oder dem Volk übertragen
 sind.
 2 Die Mitglieder des Regierungsrates haben im Kantonsrat beratende Stimme und das
 
-Recht, zu allen Geschäften Anträge zu stellen.59
+Recht, zu allen Geschäften Anträge zu stellen.64
 § 48
 Die Geschäftsordnung des Regierungsrates wird durch ein vom Kantonsrat aufzustellendes Reglement bestimmt.
 
-IV. Abschnitt:60 Richterliche Gewalt61
+IV. Abschnitt:65 Richterliche Gewalt66
 A. Friedensrichter
-§ 49
-Jede Gemeinde wählt einen Friedensrichter und einen Ersatzmann.
-§ 50
-1 Der Friedensrichter sucht alle Zivilstreitigkeiten mit Inbegriff der Ehrverletzungs-
+§ 4967
+1 Ordentliche Schlichtungsbehörde ist der Friedensrichter.
+2 Jede Gemeinde wählt einen Friedensrichter und die vom Gesetz bestimmte Anzahl
 
-klagen vermittelnd zu erledigen.
-2 Wo dies nicht möglich ist und der im Gesetz vorgesehene Streitwert seine Zustän-
+Ersatzleute.
+3 Das Gesetz kann vorsehen, dass zwei oder mehrere Gemeinden einen gemeinsamen
 
-digkeit nicht übersteigt, hat er endschaftlich zu urteilen.
-§ 51
-Mit Ausnahme der durch das Gesetz bestimmten Fälle kann keine Zivilstreitsache,
-die nicht zuerst vor Friedensrichteramt verhandelt wurde und mit einem Weisungsschein begleitet ist, von den Gerichten an die Hand genommen werden.
+Friedensrichter einsetzen.
 
-58
-59
 60
 61
+62
+63
+64
+65
+66
+67
 
 14
 
+Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS
+14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
+Angenommen in der Volksabstimmung vom 13. Juni 1976. Gewährleistungsbeschluss
+vom 17. Dez. 1976 (BBl 1976 III 1547 Art. 1 Ziff. 3 1021).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941 (GS
 14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
 Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
@@ -786,46 +797,49 @@ Angenommen in der Volksabstimmung vom 22. Sept. 1940, in Kraft seit 1. Jan. 1941
 14 379 384). Gewährleistungsbeschluss vom 26. März 1941 (AS 57 321; BBl 1940 1257).
 Angenommen in der Volksabstimmung vom 13. Juni 1976. Gewährleistungsbeschluss
 vom 17. Dez. 1976 (BBl 1976 III 1547 Art. 1 Ziff. 3 1021).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 
 131.218
 
 Zug
 
+§ 5068
+Das Gesetz kann für bestimmte Streitsachen besondere Schlichtungsbehörden vorsehen.
+§ 5169
+
 B. Kantonsgericht
-§ 5262
+§ 5270
 Das Kantonsgericht besteht aus dem Präsidenten und einer vom Kantonsrat bestimmten Zahl von Mitgliedern und Ersatzmitgliedern.
 
 C. Strafgericht
 § 53
 1 Das Strafgericht besteht aus dem Präsidenten und einer vom Kantonsrat bestimm-
 
-ten Zahl von Mitgliedern und Ersatzmitgliedern.63
-2 ...64
+ten Zahl von Mitgliedern und Ersatzmitgliedern.71
+2 …72
 
 D. Obergericht
-§ 5465
-1 Das Obergericht besteht aus dem Präsidenten, sechs Mitgliedern und sechs Ersatz-
+§ 5473
+1 Das Obergericht besteht aus dem Präsidenten und einer durch Gesetz bestimmten
 
-mitgliedern.
-2 Das Obergericht ist die oberste kantonale Gerichtsbehörde in Zivil- und Strafsa-
+Anzahl von Mitgliedern und Ersatzmitgliedern.74
+2 Es ist die oberste kantonale Gerichtsbehörde in Zivil- und Strafsachen und übt die
 
-chen. Es übt die Aufsicht über die gesamte Zivil- und Strafrechtspflege – mit Ausnahme des Polizeikommandos und der gemeindlichen Polizeiämter – sowie über das
-Konkursamt und die Betreibungsämter aus.
-3 In diesem Bereich kann es dem Kantonsrat den Erlass von Gesetzen und Beschlüs-
+Aufsicht über die gesamte Zivil- und Strafrechtspflege – mit Ausnahme des Polizei-
 
-sen vorschlagen.
+68
+69
+70
+71
+72
+73
+74
 
-E.66 Verwaltungsgericht
-§ 55
-1 Das Verwaltungsgericht besteht aus dem Präsidenten, sechs Mitgliedern und sechs
-
-Ersatzmitgliedern.
-62
-63
-64
-65
-66
-
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Aufgehoben in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss vom
+6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 Angenommen in der Volksabstimmung vom 9. Juni 1996. Gewährleistungsbeschluss vom
 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 2, I 1393).
 Angenommen in der Volksabstimmung vom 12. März 2000. Gewährleistungsbeschluss
@@ -834,7 +848,8 @@ Aufgehoben in der Volksabstimmung vom 12. März 2000. Gewährleistungsbeschluss 
 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 3, 2000 5255).
 Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-Ursprünglich D.bis. Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 
 15
 
@@ -842,6 +857,17 @@ Ursprünglich D.bis. Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewähr
 
 Kantonsverfassungen
 
+kommandos und der Übertretungsstrafbehörden der Gemeinden – sowie über das
+Konkursamt und die Betreibungsämter aus.75
+3 In diesem Bereich kann es dem Kantonsrat den Erlass von Gesetzen und Beschlüs-
+
+sen vorschlagen.
+
+E.76 Verwaltungsgericht
+§ 55
+1 Das Verwaltungsgericht besteht aus dem Präsidenten und einer durch Gesetz be-
+
+stimmten Anzahl von Mitgliedern und Ersatzmitgliedern.77
 2 Das Verwaltungsgericht ist die oberste kantonale Gerichtsbehörde in Verwaltungs-
 
 sachen.
@@ -849,169 +875,63 @@ sachen.
 
 Gesetzen und Beschlüssen vorschlagen.
 
-F.67 Jugendstrafrechtspflege
-§ 56
-Für die Untersuchung und Beurteilung strafbarer Handlungen von Kindern und Jugendlichen kann das Gesetz besondere Gerichte, Untersuchungs- und Verfahrensvorschriften aufstellen.
+F.78 Jugendstrafrechtspflege
+§ 5679
+Das Gesetz regelt die Organisation der Jugendstrafrechtspflege. Es kann für diese
+besondere Gerichte vorsehen.
 
-G.68 Schiedsgerichte
-§ 57
-1 Dem Gesetz bleibt die Einführung gewerblicher Schiedsgerichte überlassen.
-2 Vertragliche Schiedsgerichte sind zulässig.
+G. …80
+§ 5781
 
-H.69 Allgemeine Bestimmungen
-§ 58
-1 Das Gesetz bestimmt die Organisation und Zuständigkeit der Gerichtsbehörde so-
-
-wie das gerichtliche Verfahren vor ihnen unter Wahrung der in der Verfassung
-aufgestellten Grundsätze.
-2 Innerhalb der Gerichte können Abteilungen mit besonderer Zuständigkeit geschaf-
-
-fen und den Präsidenten bestimmte Entscheidungsbefugnisse eingeräumt werden.
-§ 59
-1 Die Verhandlungen vor den Gerichten sind öffentlich.70
-2 Das Gesetz bestimmt die Ausnahmen.
-
-67
-68
-69
-70
-
-16
-
-Ursprünglich Bst. E.
-Ursprünglich Bst. F.
-Ursprünglich Bst. G.
-Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
-9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-
-131.218
-
-Zug
-
-§ 60
-Das Prozessverfahren soll so geordnet werden, dass es der Ermittlung der Wahrheit
-und der Rechtssicherheit dient. Seine Kosten sollen dem Streitwert angemessen sein.
-Für Prozesse von geringem Streitwert ist ein abgekürztes Verfahren einzuführen.
-§ 61
-Zu einem gültigen Rechtsspruch ist die Anwesenheit der festgesetzten Mitgliederzahl
-der Gerichte oder ihrer Abteilungen erforderlich.
-§ 6271
-§ 6372
-1 Die Justizverwaltung ist Sache der Gerichte. Das Gesetz regelt die Einzelheiten.
-2 Streitigkeiten aus Arbeitsverhältnissen von Behördenmitgliedern und Mitarbeitern,
-
-die der Aufsicht des Obergerichts unterstehen, werden vom Verwaltungsgericht beurteilt. Zur Beurteilung von Streitigkeiten aus Arbeitsverhältnissen von Behördenmitgliedern und Mitarbeitern, die der Aufsicht des Verwaltungsgerichts unterstehen,
-ist das Obergericht zuständig.73
-§§ 64–69
-Aufgehoben
-
-V. Abschnitt: Die Gemeinden
-A. Einwohnergemeinde
-§ 70
-1 Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen.74
-2 Der Gemeinderat besorgt nach Verfassung und Gesetz die Angelegenheiten der
-
-Gemeinde.75
-3–6 ...76
-71
-72
-73
-74
 75
 76
-
-Aufgehoben in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
-9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
-9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-Angenommen in der Volksabstimmung vom 4. Dez. 1994. Gewährleistungsbeschluss vom
-14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
-Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
-Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
-Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-Aufgehoben in der Volksabstimmung vom 30. Nov. 1980. Gewährleistungsbeschluss vom
-19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-
-17
-
-131.218
-
-Kantonsverfassungen
-
-B. Bürgergemeinde
-§ 7177
-Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten.
-
-C. Kirchgemeinde
-§ 72
-1 Die
-
-Kirchgemeinde umfasst die in ihrem Gebiet wohnhaften Personen gleicher
-Konfession.78
-
-2 Kollaturrechte bleiben vorbehalten, sind aber zuhanden der Kirchgemeinde ablös-
-
-bar.79
-3–5 ...80
-
-D. Korporationsgemeinde
-§ 7381
-1 Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde.
-2 Das Korporationsgut ist in seinem Bestand als unteilbares Gut zu erhalten; vorbe-
-
-halten bleiben gemeinnützige Zuwendungen.
-
 77
 78
 79
 80
 81
 
-18
+16
 
-Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
-Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
-Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
-Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-Aufgehoben in der Volksabstimmung vom 30. Nov. 1980. Gewährleistungsbeschluss vom
-19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
-Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Ursprünglich D.bis. Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom 9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Ursprünglich Bst. E.
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Ursprünglich Bst. F. Aufgehoben in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Aufgehoben in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss vom
+6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 
 131.218
 
 Zug
 
-E. Gemeinsame Bestimmungen82
-§ 7483
-1 Die Gemeinden, ausgenommen die Korporationsgemeinden, erheben Steuern, wenn
+H.82 Allgemeine Bestimmungen
+§ 5883
+1 Das Gesetz bestimmt die Organisation und Zuständigkeit der Gerichtsbehörden.
+2 Innerhalb der Gerichte können Abteilungen mit besonderen Zuständigkeiten ge-
 
-ihre Einnahmen zur Erfüllung ihrer Aufgaben nicht ausreichen.
-2 Das Gesetz regelt den Finanzausgleich unter den Gemeinden.
+schaffen und den Präsidenten sowie Einzelrichtern bestimmte Entscheidungsbefugnisse eingeräumt werden.
+§ 59
+1 Die Verhandlungen vor den Gerichten sind öffentlich.84
+2 Das Gesetz bestimmt die Ausnahmen.
 
-§ 75
-Niemand ist gehalten, Steuern zu bezahlen, welche speziell für eigentliche Kultuszwecke einer Religionsgenossenschaft, der er nicht angehört, auferlegt werden
-(Art. 49 BV84).
-§ 76
-1 Die nähere Organisation der Gemeinden und deren Befugnisse werden durch das
+§ 6085
+§ 61
+Zu einem gültigen Rechtsspruch ist die Anwesenheit der festgesetzten Mitgliederzahl
+der Gerichte oder ihrer Abteilungen erforderlich.
+§ 6286
+§ 6387
+1 Die Justizverwaltung ist Sache der Gerichte. Das Gesetz regelt die Einzelheiten.
+2 Streitigkeiten aus Arbeitsverhältnissen von Behördenmitgliedern und Mitarbeitern,
 
-Gesetz bestimmt.85
-2–3 ...86
-
-IV. Titel: Amtsdauer und Wahlart der Behörden
-§ 7787
-1 Die Amtsdauer der vom Volk oder vom Kantonsrat gewählten kantonalen Behör-
-
-den und Beamten sowie der vom Volk gewählten Behörden und Beamten der Gemeinden beträgt vier Jahre.
-2 Die Amtsdauer der Mitglieder und der Ersatzmitglieder der Gerichte beträgt sechs
-Jahre.88
-
-§ 78
-1 An der Urne werden gewählt:
-
+die der Aufsicht des Obergerichts unterstehen, werden vom Verwaltungsgericht beurteilt. Zur Beurteilung von Streitigkeiten aus Arbeitsverhältnissen von Behördenmitgliedern und Mitarbeitern, die der Aufsicht des Verwaltungsgerichts unterstehen,
+ist das Obergericht zuständig.88
+§§ 64–69
+Aufgehoben
 82
 83
 84
@@ -1020,52 +940,50 @@ Jahre.88
 87
 88
 
-Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
-Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
-Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-[BS 1 3]. Der genannten Bestimmung entspricht heute Art. 15 der BV vom 18. April 1999
-(SR 101).
-Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
-Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-Aufgehoben in der Volksabstimmung vom 30. Nov. 1980. Gewährleistungsbeschluss vom
-19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+Ursprünglich Bst. G.
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
+9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+Aufgehoben in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss vom
+6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
+Aufgehoben in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
+9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
+9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
 Angenommen in der Volksabstimmung vom 4. Dez. 1994. Gewährleistungsbeschluss vom
 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
-Angenommen in der Volksabstimmung vom 12. März 2000. Gewährleistungsbeschluss
-vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 3, 2000 5255).
 
-19
+17
 
 131.218
-a.
 
 Kantonsverfassungen
 
-die beiden Ständeräte;
+V. Abschnitt: Die Gemeinden
+A. Einwohnergemeinde
+§ 70
+1 Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen.89
+2 Der Gemeinderat besorgt nach Verfassung und Gesetz die Angelegenheiten der
 
-b.89 von den kantonalen Behörden:
-die Mitglieder des Kantonsrates, des Regierungsrates, des Obergerichts, des
-Kantonsgerichts, des Strafgerichts und des Verwaltungsgerichts;
-c.90 von den Behörden der Einwohnergemeinde:
-die Mitglieder des Grossen Gemeinderates, des Gemeinderates und der
-Rechnungsprüfungskommission sowie deren Präsidenten, ferner der Friedensrichter.91
-2 Bei diesen Wahlen muss, sobald in einem Wahlkreis mehr als zwei Mitglieder in
+Gemeinde.90
+3–6 …91
 
-die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen Wahlverfahrens (Minderheitsvertretung) zur Anwendung kommen.
-3 Die Mitglieder der Gerichte werden im Majorzverfahren gewählt.92
-4–5 ...93
+B. Bürgergemeinde
+§ 7192
+Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten.
 
-V. Titel: Bestimmungen betreffend Verfassungsrevision
-§ 7994
-1 Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
-2 Die Revision wird auf dem Weg der Gesetzgebung vorgenommen. Wird die Revi-
+C. Kirchgemeinde
+§ 72
+1 Die
 
-sion durch ein Volksbegehren verlangt (Verfassungsinitiative), gelten die Vorschriften über die Gesetzesinitiative.
-3 Die Verfassungsrevision unterliegt der obligatorischen Volksabstimmung.
-4 Dem Kantonsrat steht das Recht zu, eine Verfassungs-Revision in ihrer Gesamtheit
+Kirchgemeinde umfasst die in ihrem Gebiet wohnhaften Personen gleicher
+Konfession.93
 
-oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
+2 Kollaturrechte bleiben vorbehalten, sind aber zuhanden der Kirchgemeinde ablös-
+
+bar.94
+3–5 …95
 
 89
 90
@@ -1073,9 +991,120 @@ oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
 92
 93
 94
+95
+
+18
+
+Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
+Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
+Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+Aufgehoben in der Volksabstimmung vom 30. Nov. 1980. Gewährleistungsbeschluss vom
+19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
+Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
+Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
+Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+Aufgehoben in der Volksabstimmung vom 30. Nov. 1980. Gewährleistungsbeschluss vom
+19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+
+Zug
+
+131.218
+
+D. Korporationsgemeinde
+§ 7396
+1 Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde.
+2 Das Korporationsgut ist in seinem Bestand als unteilbares Gut zu erhalten; vorbe-
+
+halten bleiben gemeinnützige Zuwendungen.
+
+E. Gemeinsame Bestimmungen97
+§ 7498
+1 Die Gemeinden, ausgenommen die Korporationsgemeinden, erheben Steuern, wenn
+
+ihre Einnahmen zur Erfüllung ihrer Aufgaben nicht ausreichen.
+2 Das Gesetz regelt den Finanzausgleich unter den Gemeinden.
+
+§ 75
+Niemand ist gehalten, Steuern zu bezahlen, welche speziell für eigentliche Kultuszwecke einer Religionsgenossenschaft, der er nicht angehört, auferlegt werden
+(Art. 49 BV99).
+§ 76
+1 Die nähere Organisation der Gemeinden und deren Befugnisse werden durch das
+
+Gesetz bestimmt.100
+2–3 …101
+
+96
+
+Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
+Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+97
+Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
+Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+98
+Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
+Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+99
+[BS 1 3]. Der genannten Bestimmung entspricht heute Art. 15 der BV vom 18. April 1999
+(SR 101).
+100 Angenommen in der Volksabstimmung vom 30. Nov. 1980, in Kraft seit 1. Jan. 1982.
+Gewährleistungsbeschluss vom 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+101 Aufgehoben in der Volksabstimmung vom 30. Nov. 1980. Gewährleistungsbeschluss vom
+19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
+
+19
+
+131.218
+
+Kantonsverfassungen
+
+IV. Titel: Amtsdauer und Wahlart der Behörden
+§ 77102
+1 Die Amtsdauer der vom Volk oder vom Kantonsrat gewählten kantonalen Behör-
+
+den und Beamten sowie der vom Volk gewählten Behörden und Beamten der Gemeinden beträgt vier Jahre.
+2 Die
+
+Amtsdauer der Mitglieder und Ersatzmitglieder der Gerichte sowie der
+Schlichtungsbehörden beträgt sechs Jahre. Ersatz- und Ergänzungswahlen erfolgen
+für den Rest der Amtsdauer.103
+
+§ 78
+1 An der Urne werden gewählt:
+
+a.
+
+die beiden Ständeräte;
+
+b.104 von den kantonalen Behörden:
+die Mitglieder des Kantonsrates, des Regierungsrates, des Obergerichts, des
+Kantonsgerichts, des Strafgerichts und des Verwaltungsgerichts;
+c.105 von den Behörden der Einwohnergemeinde:
+die Mitglieder des Grossen Gemeinderates, des Gemeinderates und der
+Rechnungsprüfungskommission sowie deren Präsidenten, ferner der Friedensrichter.106
+2 Bei diesen Wahlen muss, sobald in einem Wahlkreis mehr als zwei Mitglieder in
+
+die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen Wahlverfahrens (Minderheitsvertretung) zur Anwendung kommen.
+3 Die Mitglieder der Gerichte werden im Majorzverfahren gewählt.107
+4–5 …108
+
+102
+103
+104
+105
+106
+107
+108
 
 20
 
+Angenommen in der Volksabstimmung vom 4. Dez. 1994. Gewährleistungsbeschluss vom
+14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 4, 1995 III 1413).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 2, 2011 8041).
 Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
 vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
 Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
@@ -1086,15 +1115,23 @@ Angenommen in der Volksabstimmung vom 10. Juni 2001. Gewährleistungsbeschluss
 vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 3, 2002 6686).
 Aufgehoben in der Volksabstimmung vom 30. Nov. 1980. Gewährleistungsbeschluss vom
 19. Juni 1981 (BBl 1981 II 612 Art. 1 Ziff. 2 305).
-Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
-9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-
-131.218
 
 Zug
 
-§§ 80–8395
-§ 8496
+131.218
+
+V. Titel: Bestimmungen betreffend Verfassungsrevision
+§ 79109
+1 Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
+2 Die Revision wird auf dem Weg der Gesetzgebung vorgenommen. Wird die Revi-
+
+sion durch ein Volksbegehren verlangt (Verfassungsinitiative), gelten die Vorschriften über die Gesetzesinitiative.
+3 Die Verfassungsrevision unterliegt der obligatorischen Volksabstimmung.
+4 Dem Kantonsrat steht das Recht zu, eine Verfassungs-Revision in ihrer Gesamtheit
+
+oder nach Sachgebieten getrennt zur Abstimmung vorzulegen.
+§§ 80–83110
+§ 84111
 1 Zum Schutze der Bevölkerung und zur Abwehr unmittelbarer Gefahr sind auf dem
 
 Wege der Gesetzgebung notrechtliche Massnahmen vorzusehen für den Fall von
@@ -1111,6 +1148,22 @@ Schluss- und Übergangsbestimmungen
 §1
 Ist die vorwürfige Verfassung von der Mehrheit der an der Abstimmung teilnehmenden Stimmberechtigten angenommen, so ist sie unverzüglich zu publizieren und tritt
 sofort in Kraft.
+
+109
+
+Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
+9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+110 Aufgehoben in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
+9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+111 Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
+9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
+
+21
+
+131.218
+
+Kantonsverfassungen
+
 §2
 1 Die
 
@@ -1122,29 +1175,11 @@ zu revidieren.
 3 Für die Vorberatung dieser Gesetzesentwürfe hat der Kantonsrat eigene Kommis-
 
 sionen zu bezeichnen.
-§ 397
+§ 3112
 Wo die Verfassung oder ein Gesetz von Personen männlichen Geschlechtes spricht,
 fallen auch Personen weiblichen Geschlechtes unter diese Bestimmung, soweit sich
 nicht ausdrücklich oder aus dem Zweck etwas anderes ergibt.
-
-95
-96
-97
-
-Aufgehoben in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
-9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-Angenommen in der Volksabstimmung vom 2. Dez. 1990. Gewährleistungsbeschluss vom
-9. Okt. 1992 (BBl 1992 VI 145 Art. 1 Ziff. 1, III 647).
-Angenommen in der Volksabstimmung vom 7. Febr. 1971. Gewährleistungsbeschluss
-vom 10. Juni 1971 (BBl 1971 I 1514 1344).
-
-21
-
-131.218
-
-Kantonsverfassungen
-
-§ 498
+§ 4113
 §5
 1 Der Kantonsrat wird unmittelbar nach Annahme der Verfassung die Zeitpunkte
 
@@ -1153,27 +1188,30 @@ werden sollen und wird deren erstmalige Amtsdauer bestimmen.
 2 Es sollen die Wahlen der politischen und gerichtlichen Behörden nicht zur gleichen
 Zeit stattfinden.
 
-§ 699
-§ 7100
+§ 6114
+§ 7115
 Die am 1.1.2007 beginnende Amtsdauer der Mitglieder des Ständerates wird um ein
-Jahr verlängert. Sie endet mit Beginn der Wintersession des Ständerates im Jahre
-2011.
-§ 8101
+Jahr verlängert. Sie endet mit Beginn der Wintersession des Ständerates im Jahre 2011.
+§ 8116
 Die Gemeindeschreiber, die vor Inkrafttreten der Änderung in § 78 Absatz 1 Buchstabe c der Kantonsverfassung an der Urne gewählt wurden, bleiben bis zum Ablauf
 der laufenden Amtsperiode im Amt.
+112
+113
+114
+115
+116
 
-98
-99
+22
 
+Angenommen in der Volksabstimmung vom 7. Febr. 1971. Gewährleistungsbeschluss
+vom 10. Juni 1971 (BBl 1971 I 1514 1344).
 Dahingefallen infolge der Strafprozessordnung für den Kanton Zug vom 3. Okt. 1940.
 Dahingefallen infolge des Gesetzes vom 17. April 1902 betreffend das Verfahren bei
 Wahlen und Abstimmungen.
-100 Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
+Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
 vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
-101 Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
+Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
 vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 3, 2007 7663).
-
-22
 
 131.218
 
@@ -1200,8 +1238,7 @@ Anregung einfache
 – bei Gesetzesinitiative 35
 Aufsicht (Oberaufsicht)
 – des Kantonsrates
-– Behörden und Vollziehung der Verfassung
-41c
+– Behörden und Vollziehung der Verfassung 41c
 – Staatshaushalt 41d
 – des Regierungsrates
 – untere Verwaltungsbehörden 47h
@@ -1219,22 +1256,23 @@ Beamte
 – Besoldung, Festsetzung 41c
 Begnadigung 41f
 Behörden
+– Amtsdauer 77
 – Amtseid oder -gelöbnis 18
 – Verwandtschaft zwischen Mitgliedern derselben Behörde 20
 – Wahl s. Beamte
 – Staatsbehörden
-– Kantonsrat 38-44
+– Friedensrichter s. Friedensrichter
+– Kantonsrat 38–44
 – Regierungsrat 45–48
+
 – Gerichtsbehörden 49–61, 63
 – Gemeindebehörden 70
-
-– Amtsdauer 77
 – Oberaufsicht durch den Kantonsrat 41c
 – Aufsicht durch den Regierungsrat 47h
 Bericht
 – Geschäftsbericht des Regierungsrates
 – Aufstellung 47f
-– Prüfung 41g
+– Beschlussfassung über die Amtsberichte 41g
 Beschlüsse
 – des Kantonsrates s. Gesetze
 – Beschlussfähigkeit
@@ -1271,16 +1309,17 @@ Entschädigung
 – bei Zwangsabtretungen 11
 – bei ungesetzlicher Haft 8
 – Besoldungen, Festsetzung 41e
-Entwurf
 
 23
 
 131.218
+
+Entwurf
 – bei Gesetzesinitiative 35
 Expropriation 11
 Finanzreferendum fakultatives 34
 Freiheit s. verfassungsmässige Rechte
-Friedensrichter 49–51
+Friedensrichter 49, 50, 772, 78
 Gelöbnis der Behörden und Beamten 18
 Gemeinden
 – Einteilung des Kantons in politische Gemeinden 24
@@ -1311,6 +1350,7 @@ Gerichte
 Wahl 41l
 – Zusammensetzung 52
 – Obergericht
+– Amtsbericht 41g
 – Mitglieder und Ersatzmitglieder, Wahl
 31d
 – ausserordentliche Ersatzmitglieder,
@@ -1319,24 +1359,25 @@ Wahl 41l
 – Zusammensetzung, Aufgaben 54
 – Recht auf verfassungsmässigen Richter 6
 – Rechtsschutz des Justizpersonals 632
-– Schiedsgerichte 6, 57
+– Schiedsgerichte 6
 – Strafgericht
-– Zusammensetzung 41l, 53 1
+– Zusammensetzung 41l, 531
 – Verwaltungsgericht
+– Amtsbericht 41g
 – Mitglieder und Ersatzmitglieder, Wahl
 31d
 – Präsident, Wahl 41l
 – ausserordentliche Ersatzmitglieder,
 Wahl 41l
-– Zusammensetzung, Funktion 55
-– Wahl der Mitglieder 31d4, 78 3
-Gesetze
-– Gleichheit vor dem Gesetz 5
 
 24
 
 Kantonsverfassungen
 
+– Zusammensetzung, Funktion 55
+– Wahl der Mitglieder 31d4, 78 3
+Gesetze
+– Gleichheit vor dem Gesetz 5
 – Gesetzgebung
 – Erlass durch den Kantonsrat 41b
 – Oberaufsicht über Vollziehung 41c
@@ -1356,6 +1397,8 @@ Hausrecht und Hausdurchsuchungen 9
 Immunität
 – Mitglieder des Kantonsrates 19bis
 – Mitglieder des Regierungsrates 19bis
+– Mitglieder des Obergerichts 19bis
+– Mitglieder des Verwaltungsgerichts 19bis
 Initiative
 – Volksinitiative (Volksbegehren)
 – Verfassungsrevision 79
@@ -1380,19 +1423,22 @@ Kanton
 – Kantonsrat
 – Allgemeines 38–44
 – Amtsdauer 77
+– Oberaufsicht und Beschlussfassung
+über die Amtsberichte 41
 – Wahl 31d, 38
 – Wahl des Landammanns und Statthalters 46
+
+Zug
+
 – Kompetenzen bei Verfassungsrevision
 79
+– Kantonsverwaltung s. Verwaltung
 Kirchen
 – Kultusfreiheit 3
 – Kirchengüter
 – Eigentumsgarantie 11
 – Steuerfreiheit 15
 – Kirchgemeinden 72
-
-Zug
-
 – Kirchensteuer 74, 75
 Konkordate Kompetenz des Kantonsrates
 41i
@@ -1424,7 +1470,6 @@ Petitionsrecht
 Pfrundvermögen Steuerfreiheit 15
 Polizei
 – Aufsicht über die 54
-– Polizeirichter 21
 Pressefreiheit 10
 Proportionalwahl 78
 Rechte
@@ -1436,19 +1481,19 @@ Rechte
 – Ausschluss 27
 – Volksabstimmungen 31a, b
 – Initiative 31c
+
+131.218
 – Wahl von Ständerat, Kantonsrat, Regierungsrat, Gerichtsbehörden, Beamten
 31d
 – verfassungsmässige
 – Rechtsgleichheit 5
 – Glaubens- und Gewissensfreiheit, Kultusfreiheit 3
-– Recht auf verfassungsmässigen Richter 6
+– Recht auf verfassungsmässigen Richter
+6
 – Rechtsbeistand 7
-
-131.218
 – persönliche Freiheit 8
 – Hausrecht 9
-– freie Meinungsäusserung, Pressefreiheit
-10
+– freie Meinungsäusserung, Pressefreiheit 10
 – Eigentumsgarantie 11
 – Handels- und Gewerbefreiheit 13
 – Gewaltentrennung 21
@@ -1460,24 +1505,24 @@ Verbot von Ausnahmegerichten; Schiedsgerichte 6
 – Ausschluss von Zwangsmitteln 8
 – Hausdurchsuchungen 9
 – Gewaltentrennung 21
+– Jugendstrafrechtspflege 56
 – Unentgeltlichkeit von Rechtspflege und
 Rechtsbeistand 7
 – Aufsicht durch das Obergericht 54
 Referendum
 – Referendum (= Volksabstimmung)
-– über Bundesverfassung, Standesstimme =
-Ergebnis der Volksabstimmung 32
+– über Bundesverfassung, Standesstimme
+= Ergebnis der Volksabstimmung 32
 – über kantonale Angelegenheiten
 – obligatorisches 31a, b, 79
 – fakultatives 34
 – Referendumsbegehren
 – gegen Bundesgesetze und Bundesbeschlüsse 41r
-– gegen kantonale Gesetze und Beschlüsse
-34
+– gegen kantonale Gesetze und Beschlüsse 34
 – Finanzreferendum, fakultatives 34
 Regierungsrat
 – Allgemeines 45–48
-– Prüfung des Geschäftsberichtes 41g
+– Amtsbericht 41g
 – Unvereinbarkeit 21
 – Wahl 31d, 46, 78
 – Einberufung des Kantonsrates 43
@@ -1488,10 +1533,13 @@ Partialrevision 79
 Richter
 – Allgemeines s. Gerichte
 – Recht auf verfassungsmässigen Richter 6
-– Verhörrichter, Polizeirichter 21
-Schiedsgericht
-– Zulässigkeit 6, 57
-– gewerbliche 57
+
+25
+
+131.218
+
+Schiedsgerichte 6
+Schlichtungsbehörde s. Friedensrichter
 Schulwesen
 – Allgemeines 4
 Schweizer Bürger s. Bürger
@@ -1499,14 +1547,11 @@ Staat
 – Staatsanwalt 21
 – Staatshaushalt
 – Öffentlichkeit 12
-
-25
-
-131.218
 – Oberaufsicht durch Kantonsrat 41d
 – Staatsrechnung
+– Beschlussfassung 41h
 – Vorlage 47f
-– Prüfung 41g
+– Staatsverwaltung s. Verwaltung
 Ständerat Wahl und Amtsdauer 31d, 78,
 UeB 7
 Standesstimme 32
@@ -1514,7 +1559,7 @@ Statistik 381
 Statthalter Wahl 46
 Steuern
 – Allgemeines, Steuerpflicht 15
-– Erbschaftssteuer 15 5
+– Erbschaftssteuer 155
 – Erhebung in den Gemeinden 74
 – Kirchensteuer 74, 75
 Stimmrecht
@@ -1537,22 +1582,24 @@ Unvereinbarkeit
 Urnenwahlen s. Wahlen
 Verantwortlichkeit von Beamten 19
 Vereinsrecht 10
+
+26
+
+Kantonsverfassungen
+
 Verfassung
 – Volksabstimmung 31d, 79
 – Gestaltung und Vollziehung, Oberaufsicht
 41c
 – Revision 79
 – Übergangsbestimmung 1
-
-26
-
-Kantonsverfassungen
-
 Verhaftung 8
-Verhörrichter 21
 Verordnungen des Regierungsrates 47d
 Versammlungsfreiheit 10
 Versicherungen 14
+Verwaltung
+– Allgemeines 47
+– Leistungsaufträge 41h
 Verwaltungsgericht s. Gerichte
 Verwandtschaft zwischen Mitgliedern derselben Behörde 20
 Volk
@@ -1571,13 +1618,13 @@ Vollziehung
 – der Verfassung, Oberaufsicht 41c
 Voranschlag (Budget)
 – Aufstellung 47f
-– Prüfung 41h
+– Beschlussfassung 41h
 Vormundschaft 70, 71
 Vorschlagsrecht s. Initiative
 Wahlen
 – Verfahren 78
 – Volkswahlen 31d
-– Wahlen durch den Kantonsrat
+– durch den Kantonsrat
 – Kantonsratspräsident 40
 – Kantonsgerichtspräsident, Obergerichtspräsident 41f
 – Beamte 41m
