@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Übereinkommen vom 18. Dezember 1979 zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "2008-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20080215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20080215-de-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20120306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1997
 In Kraft getreten für die Schweiz am 26. April 1997
 
-(Stand am 15. Februar 2008)
+(Stand am 6. März 2012)
 
 Die Vertragsstaaten dieses Übereinkommens –
 im Hinblick darauf, dass die Charta der Vereinten Nationen3 den Glauben an die
@@ -94,7 +94,7 @@ erforderlichen Massnahmen zu ergreifen –
 sind wie folgt übereingekommen:
 2
 
-Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
+Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
 0.108
 
@@ -188,7 +188,7 @@ gewährleisten insbesondere allen Frauen in gleicher Weise wie den Männern
 
 4
 
-Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
+Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
 0.108
 
@@ -308,7 +308,7 @@ verhindern und ihr ein wirksames Recht auf Arbeit zu gewährleisten, treffen die
 Vertragsstaaten geeignete Massnahmen
 6
 
-Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
+Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
 0.108
 
@@ -418,7 +418,7 @@ Gleichbehandlung in allen Stadien gerichtlicher Verfahren.
 
 8
 
-Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
+Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
 0.108
 
@@ -514,7 +514,7 @@ Ausschussvorsitzenden durch das Los bestimmt.
 
 10
 
-Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
+Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
 0.108
 
@@ -592,7 +592,7 @@ Art. 26
 
 12
 
-Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
+Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
 0.108
 
@@ -640,15 +640,14 @@ Geschehen in New York am 18. Dezember 1979.
 
 0.108
 
-Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
+Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
-Geltungsbereich am 15. Februar 20085
+Geltungsbereich am 6. März 20125
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -689,8 +688,6 @@ Macau* b
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemark* **
-Deutschland* **
 
 5. März
 2003
@@ -757,10 +754,6 @@ Deutschland* **
 4. April
 1986
 18. Dezember 1995
-21. April
-1983
-10. Juli
-1985
 
 4. April
 2003
@@ -824,15 +817,12 @@ Deutschland* **
 1986
 17. Januar
 1996
-21. Mai
-1983
-9. August
-1985
 
 5
 
+AS 1999 1593, 2004 2739 3651, 2006 1145, 2007 1169, 2008 649 und 2012 1489.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (www.eda.admin.ch/vertraege).
 
 15
 
@@ -844,11 +834,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dänemark* **
+Deutschland* **
 Dominica
 Dominikanische Republik
 Dschibuti
@@ -887,13 +878,13 @@ Kamerun
 Kanada**
 Kap Verde
 Kasachstan
+Katar*
 Kenia
-Kirgisistan
-Kiribati
-Kolumbien
-Komoren
-Kongo (Brazzaville)
 
+21. April
+1983
+10. Juli
+1985
 15. September 1980
 2. September 1982
 2. Dezember 1998 B
@@ -959,19 +950,15 @@ Kongo (Brazzaville)
 5. Dezember 1980 B
 26. August
 1998 B
+29. April
+2009 B
 9. März
 1984 B
-10. Februar
-1997 B
-17. März
-2004 B
-19. Januar
-1982
-31. Oktober
-1994 B
-26. Juli
-1982
 
+21. Mai
+1983
+9. August
+1985
 3. September 1981
 2. Oktober
 1982
@@ -1029,33 +1016,30 @@ Kongo (Brazzaville)
 1982
 3. September 1981
 25. September 1998
+29. Mai
+2009
 8. April
 1984
-12. März
-1997
-16. April
-2004
-18. Februar
-1982
-30. November 1994
-25. August
-1982
 
 16
 
 0.108
 
-Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
+Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)*
 Korea (Süd-)*
@@ -1091,16 +1075,19 @@ Montenegro
 Mosambik
 Myanmar*
 Namibia
+Nauru
 Nepal
-Neuseeland*
-Niue*
-Nicaragua
-Niederlande* ** c
-Aruba
-Niederländische Antillen
-Niger*
-Nigeria
 
+10. Februar
+1997 B
+17. März
+2004 B
+19. Januar
+1982
+31. Oktober
+1994 B
+26. Juli
+1982
 17. Oktober
 1986
 27. Februar
@@ -1164,25 +1151,20 @@ Nigeria
 22. Juli
 1997 B
 23. November 1992 B
+23. Juni
+2011 B
 22. April
 1991
-10. Januar
-1985
-10. Januar
-1985
-27. Oktober
-1981
-23. Juli
-1991
-23. Juli
-1991
-23. Juli
-1991
-8. Oktober
-1999 B
-13. Juni
-1985
 
+12. März
+1997
+16. April
+2004
+18. Februar
+1982
+30. November 1994
+25. August
+1982
 16. November 1986
 29. März
 2001
@@ -1245,8 +1227,145 @@ Nigeria
 21. August
 1997
 23. Dezember 1992
+23. Juli
+2011
 22. Mai
 1991
+
+17
+
+0.108
+
+Vertragsstaaten
+
+Menschenrechte und Grundfreiheiten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Neuseeland*
+10. Januar
+1985
+Niue*
+10. Januar
+1985
+Nicaragua
+27. Oktober
+1981
+Niederlande* ** c
+23. Juli
+1991
+Aruba
+23. Juli
+1991
+Curaçao
+23. Juli
+1991
+Karibische Gebiete (Bonaire, Sint
+Eustatius und Saba)
+23. Juli
+1991
+Sint Maarten
+23. Juli
+1991
+Niger*
+8. Oktober
+1999 B
+Nigeria
+13. Juni
+1985
+Norwegen**
+21. Mai
+1981
+Oman*
+7. Februar
+2006 B
+Österreich* **
+31. März
+1982
+Pakistan*
+12. März
+1996 B
+Panama
+29. Oktober
+1981
+Papua-Neuguinea
+12. Januar
+1995 B
+Paraguay
+6. April
+1987 B
+Peru
+13. September 1982
+Philippinen
+5. August
+1981
+Polen**
+30. Juli
+1980
+Portugal**
+30. Juli
+1980
+Ruanda
+2. März
+1981
+Rumänien**
+7. Januar
+1982
+Russland
+23. Januar
+1981
+Salomoninseln
+6. Mai
+2002 B
+Sambia
+21. Juni
+1985
+Samoa
+25. September 1992 B
+São Tomé und Príncipe
+3. Juni
+2003
+Saudi-Arabien*
+7. September 2000
+Schweden**
+2. Juli
+1980
+Schweiz*
+27. März
+1997
+Senegal
+5. Februar
+1985
+Serbien
+12. März
+2001 N
+Seychellen
+5. Mai
+1992
+Sierra Leone
+11. November 1988
+Simbabwe
+13. Mai
+1991 B
+Singapur*
+5. Oktober
+1995 B
+Slowakei**
+28. Mai
+1993 N
+Slowenien
+6. Juli
+1992 N
+Spanien* **
+5. Januar
+1984
+
+18
+
+Inkrafttreten
+
 9. Februar
 1985
 9. Februar
@@ -1258,152 +1377,13 @@ Nigeria
 1991
 22. August
 1991
+22. August
+1991
+22. August
+1991
 7. November 1999
 13. Juli
 1985
-17
-
-0.108
-
-Menschenrechte und Grundfreiheiten
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Inkrafttreten
-
-Norwegen**
-Oman*
-Österreich* **
-Pakistan*
-Panama
-Papua-Neuguinea
-Paraguay
-Peru
-Philippinen
-Polen**
-Portugal**
-Ruanda
-Rumänien**
-Russland
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Salomoninseln
-Sambia
-Samoa
-São Tomé und Príncipe
-Saudi-Arabien*
-Schweden**
-Schweiz*
-Senegal
-Serbien
-Seychellen
-Sierra Leone
-Simbabwe
-Singapur*
-Slowakei**
-Slowenien
-Spanien* **
-Sri Lanka
-Südafrika
-Suriname
-Swasiland
-Syrien*
-Tadschikistan
-Tansania
-Thailand*
-Timor-Leste
-Togo
-Trinidad und Tobago*
-
-21. Mai
-1981
-7. Februar
-2006 B
-31. März
-1982
-12. März
-1996 B
-29. Oktober
-1981
-12. Januar
-1995 B
-6. April
-1987 B
-13. September 1982
-5. August
-1981
-30. Juli
-1980
-30. Juli
-1980
-2. März
-1981
-7. Januar
-1982
-23. Januar
-1981
-25. April
-1985 B
-8. Oktober
-1982 B
-4. August
-1981 B
-6. Mai
-2002 B
-21. Juni
-1985
-25. September 1992 B
-3. Juni
-2003
-7. September 2000
-2. Juli
-1980
-27. März
-1997
-5. Februar
-1985
-12. März
-2001 N
-5. Mai
-1992
-11. November 1988
-13. Mai
-1991 B
-5. Oktober
-1995 B
-28. Mai
-1993 N
-6. Juli
-1992 N
-5. Januar
-1984
-5. Oktober
-1981
-15. Dezember 1995
-1. März
-1993 B
-26. März
-2004 B
-28. März
-2003 B
-26. Oktober
-1993 B
-20. August
-1985
-9. August
-1985 B
-16. April
-2003 B
-26. September 1983 B
-12. Januar
-1990
-
 3. September 1981
 9. März
 2006
@@ -1424,10 +1404,6 @@ Trinidad und Tobago*
 3. September 1981
 6. Februar
 1982
-3. September 1981
-25. Mai
-1985
-7. November 1982
 3. September 1981
 5. Juni
 2002
@@ -1458,40 +1434,33 @@ Trinidad und Tobago*
 1991
 4. Februar
 1984
-4. November 1981
-14. Januar
-1996
-31. März
-1993
-25. April
-2004
-27. April
-2003
-25. November 1993
-19. September 1985
-8. September 1985
-16. Mai
-2003
-26. Oktober
-1983
-11. Februar
-1990
-
-18
 
 0.108
 
-Beseitigung jeder Form von Diskriminierung der Frau - Übereink.
+Beseitigung jeder Form von Diskriminierung der Frau. Übereink.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Suriname
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
+Thailand*
+Timor-Leste
+Togo
+Trinidad und Tobago*
 Tschad
 Tschechische Republik**
 Tunesien*
@@ -1514,9 +1483,33 @@ Südgeorgien und Südliche
 Sandwichinseln*
 Turks- und Caicosinseln*
 Vietnam*
-Zentralafrikanische Republik
-Zypern
 
+5. Oktober
+1981
+25. April
+1985 B
+8. Oktober
+1982 B
+4. August
+1981 B
+15. Dezember 1995
+1. März
+1993 B
+26. März
+2004 B
+28. März
+2003 B
+26. Oktober
+1993 B
+20. August
+1985
+9. August
+1985 B
+16. April
+2003 B
+26. September 1983 B
+12. Januar
+1990
 9. Juni
 1995 B
 22. Februar
@@ -1550,6 +1543,28 @@ Zypern
 7. April
 1986
 
+4. November 1981
+25. Mai
+1985
+7. November 1982
+3. September 1981
+14. Januar
+1996
+31. März
+1993
+25. April
+2004
+27. April
+2003
+25. November 1993
+19. September 1985
+8. September 1985
+16. Mai
+2003
+26. Oktober
+1983
+11. Februar
+1990
 9. Juli
 1995
 1. Januar
@@ -1585,14 +1600,36 @@ Zypern
 7. April
 7. April
 17. Februar
-21. Juni
-23. Juli
 
 7. Mai
 7. Mai
 19. März
-21. Juli
-22. August
+
+1986
+1986
+1982
+
+1986
+1986
+1982
+
+19
+
+0.108
+
+Menschenrechte und Grundfreiheiten
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Zentralafrikanische Republik
+Zypern
+
+21. Juni
+23. Juli
 
 *
 **
@@ -1603,24 +1640,23 @@ b
 
 c
 
-1986
-1986
-1982
+Inkrafttreten
+
 1991 B
 1985 B
 
-1986
-1986
-1982
+21. Juli
+22. August
+
 1991
 1985
 
 Vorbehalte und Erklärungen.
 Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Bis zum 30. Juni 1997 war das Übereink. aufgrund einer Ausdehnungserklärung
 Grossbritanniens in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong Kong eine
 Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischbritischen Erklärung vom 19. Dez. 1984 bleiben diejenigen Abk., welche vor der
@@ -1633,16 +1669,10 @@ der chinesischen Erklärung vom 19. Okt. 1999 ist das Übereink. seit dem 20. De
 auch in der SAR Macau anwendbar.
 Für das Königreich in Europa.
 
-19
-
-0.108
-
-Menschenrechte und Grundfreiheiten
-
 Vorbehalte
 Schweiz6
 a. Vorbehalt zu Artikel 7 Buchstabe b:7
-...
+…
 b. Vorbehalt zu Artikel 16 Absatz 1 Buchstabe g:
 Die Anwendung der Bestimmung erfolgt unter Vorbehalt der Regelung betreffend
 den Familiennamen (Art. 160 ZGB8 und Art. 8a SchlT ZGB).
