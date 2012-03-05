@@ -4,8 +4,8 @@ sr: "131.234"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga"
 title: "Verfassung der Republik und des Kantons Genf, vom 24. Mai 1847"
 lang: "de"
-version: "2011-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20110929/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20110929-de-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20120306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 der Republik und des Kantons Genf
-vom 24. Mai 1847 (Stand am 29. September 2011)
+vom 24. Mai 1847 (Stand am 6. März 2012)
 
 Das Genfer Volk gibt sich folgende Staatsverfassung:
 
@@ -159,6 +159,40 @@ der guten Sitten getroffenen Bestimmungen.
 
 des Staatsrates erhalten haben.
 Art. 10 A7
+Tagesbetreuung
+
+1 Familien können für ihre Kinder, die während ihrer obligatorische
+
+Schulzeit an einer öffentlichen Schule unterrichtet werden, an allen
+Schultagen eine Tagesbetreuung in Anspruch nehmen. Die Aktivitäten
+und Leistungen sind danach zu differenzieren, ob sie Kindern oder
+Jugendlichen angeboten werden. Der Besuch der Tagesbetreuung ist
+fakultativ.
+2 Die Tagesbetreuung ergänzt die Schulzeiten.
+3 Die Organisation und die Finanzierung der Tagesbetreuung sind je
+
+nach Schulstufe Sache der Gemeinden oder des Staats. Die Tagesbetreuung erfolgt in partnerschaftlicher Zusammenarbeit mit den vom
+Staat oder den Gemeinden hierfür zugelassenen öffentlichen oder
+privaten Organisationen, Einrichtungen oder Vereinigungen. Der Staat
+6
+7
+
+Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 7, 2011 8041).
+
+3
+
+131.234
+
+Kantonsverfassungen
+
+stellt die Diversität und die Qualität des Angebots auf dem ganzen
+Kantonsgebiet sicher.
+4 Die Eltern beteiligen sich finanziell.
+
+Art. 10 B8
 Recht auf
 Wohnung
 
@@ -171,10 +205,6 @@ Bedürfnissen der Bevölkerung.
 3 Zu diesem Zweck führen sie in den Schranken des Bundesrechts eine
 
 soziale Wohnpolitik, insbesondere durch:
-
-6
-7
-
 a.
 
 die Bekämpfung der Bodenspekulation;
@@ -183,17 +213,6 @@ b.
 
 den Bau und die Subventionierung von Wohnraum, vorab von
 Wohnungen mit niedrigen Mieten;
-
-Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Angenommen in der Volksabstimmung vom 16. Febr. 1992. Gewährleistungsbeschluss
-vom 17. Dez. 1992 (BBl 1994 III 894 Art. 1 Ziff. 4, 1992 V 1221).
-
-3
-
-131.234
-
-Kantonsverfassungen
 
 c.
 
@@ -219,7 +238,7 @@ das Ergreifen von geeigneten Massnahmen, um Obdachlosigkeit zu verhindern, insbe
 
 h.
 
-eine aktive Vermittlungspolitik im Falle von Wohnkonflikten.8
+eine aktive Vermittlungspolitik im Falle von Wohnkonflikten.9
 
 Art. 11
 Petitionsrecht
@@ -229,9 +248,25 @@ Petitionsrecht
 sungsmässigen Behörden zu richten, ist gewährleistet.
 2 Das Gesetz regelt die Ausübung dieses Rechts.
 
-Dritter Titel:9
+8
+
+9
+
+4
+
+Ursprünglich: Art. 10A. Angenommen in der Volksabstimmung vom 16. Febr. 1992.
+Gewährleistungsbeschluss vom 17. Dez. 1992 (BBl 1994 III 894 Art. 1 Ziff. 4,
+1992 V 1221).
+Angenommen in der Volksabstimmung vom 28. Nov. 1993. Gewährleistungsbeschluss
+vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 3, 1994 II 1377).
+
+131.234
+
+Genf
+
+Dritter Titel:10
 Persönliche Freiheit und Unverletzlichkeit der Wohnung
-Art. 1210
+Art. 1211
 Persönliche
 Freiheit
 
@@ -243,37 +278,22 @@ Unverletzlichkeit
 der Wohnung
 
 Die Wohnung ist unverletzlich.
-Art. 14–3711
+Art. 14–3712
 Art. 38
 
 Schuldverhaft
 
-8
-9
-10
-11
-
-4
-
 Der Schuldverhaft ist verboten.
+Art. 3913
 
-Angenommen in der Volksabstimmung vom 28. Nov. 1993. Gewährleistungsbeschluss
-vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 3, 1994 II 1377).
-Angenommen in der Volksabstimmung vom 25. Sept. 1977. Gewährleistungsbeschluss
-vom 20. Juni 1978 (BBl 1978 I 1599 Art. 1 Ziff. 6 1265).
-Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Aufgehoben in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss vom
-8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-
-131.234
-
-Genf
-
-Art. 3912
 Gegenstände
 gesetzlicher
 Regelung
+
+10
+11
+12
+13
 
 Auf dem Wege der Gesetzgebung werden geregelt:
 a.
@@ -301,11 +321,23 @@ f.
 
 die Ausweisungs- und Auslieferungsmassnahmen.
 
-Vierter Titel:
+Angenommen in der Volksabstimmung vom 25. Sept. 1977. Gewährleistungsbeschluss
+vom 20. Juni 1978 (BBl 1978 I 1599 Art. 1 Ziff. 6 1265).
+Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
+Aufgehoben in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss vom
+8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
+Angenommen in der Volksabstimmung vom 26. Sept. 1982. Gewährleistungsbeschluss
+vom 22 Juni 1983 (BBl 1983 II 717 Art. 1 Ziff. 4 449).
 
-Bürgerrecht
+5
 
-Art. 4013
+131.234
+
+Kantonsverfassungen
+
+Vierter Titel: Bürgerrecht
+Art. 4014
 Bürgerrecht
 
 Bürger und Bürgerinnen von Genf sind;
@@ -319,30 +351,13 @@ Jene, die das Genfer Bürgerrecht gemäss dem Bundesrecht und
 nach den im kantonalen Recht massgeblichen Bestimmungen
 erhalten.
 
-Art. 4114
+Art. 4115
 Politische Rechte
-
-12
-13
-14
 
 Den Bürgern steht die Ausübung der politischen Rechte ohne Unterschied des Geschlechtes vom vollendeten 18. Lebensjahr an zu, sofern
 auf sie nicht einer der durch den Artikel 43 vorgesehenen Fälle zutrifft.
+Art. 4216
 
-Angenommen in der Volksabstimmung vom 26. Sept. 1982. Gewährleistungsbeschluss
-vom 22 Juni 1983 (BBl 1983 II 717 Art. 1 Ziff. 4 449).
-Angenommen in der Volksabstimmung vom 27. Sept. 1992. Gewährleistungsbeschluss
-vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 10, II 180).
-Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-
-5
-
-131.234
-
-Kantonsverfassungen
-
-Art. 4215
 Stimmrecht und
 Recht zur
 Unterzeichnung
@@ -360,12 +375,21 @@ zu unterzeichnen, an ihrem Wohnort aus.
 2 Im Übrigen ist die einschlägige Gesetzgebung des Bundes und des
 
 Kantons anwendbar.
-Art. 4316
+Art. 43
 
-Entzug
+Entzug17
 
 Keine politischen Rechte kann im Kanton ausüben:
-a.17 wer aufgrund von Geisteskrankheit oder Geistesschwäche entmündigt ist;
+a.18 wer aufgrund von Geisteskrankheit oder Geistesschwäche entmündigt ist;
+
+14
+15
+16
+17
+18
+
+6
+
 b.
 
 diejenigen, welche politische Rechte ausser dem Kanton ausüben;
@@ -374,56 +398,45 @@ c.
 
 diejenigen, welche im Dienste einer auswärtigen Macht stehen.
 
-Art. 4418
+Angenommen in der Volksabstimmung vom 27. Sept. 1992. Gewährleistungsbeschluss
+vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 10, II 180).
+Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+Angenommen in der Volksabstimmung vom 24. April 2005. Gewährleistungsbeschluss
+vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 7 2813).
+Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+
+131.234
+
+Genf
+
+Art. 4419
 Art. 45
 Militärdienst
 
 Jeder im Kanton Genf wohnhafte Schweizer ist zum Militärdienst
 verpflichtet, soweit nicht das Gesetz eine Enthebung verfügt.
 
-Fünfter Titel:
-
-Generalrat
-
+Fünfter Titel: Generalrat
 Art. 46
 Generalrat
 
-15
-
-16
-17
-18
-
-6
-
 Die Wähler in ihrer Gesamtheit bilden den Generalrat; dieser hält
 keine Beratungen.
-
-Aufgehoben in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss vom
-4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137). Angenommen in der
-Volksabstimmung vom 24. April 2005. Gewährleistungsbeschluss vom 12. Juni 2006
-(BBl 2006 6127 Art. 1 Ziff. 7 2813).
-Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-Aufgehoben in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss vom
-4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-
-131.234
-
-Genf
-
 Art. 47
+
 Zuständigkeiten
 
 1 Der Generalrat wählt direkt die Legislative, die Exekutive, die Ge-
 
-richtsbehörden und den Rechnungshof.19
+richtsbehörden und den Rechnungshof.20
 2 Seiner
 
 Abstimmung unterliegen die Änderungen und Zusätze zur
-Verfassung, sowie die Änderungen der Bundesverfassung20.
+Verfassung, sowie die Änderungen der Bundesverfassung21.
 
 Art. 48
 Abstimmungen
@@ -435,22 +448,12 @@ recht in derjenigen Gemeinde aus, in deren Stimmregister er eingetragen ist.
 2 Der Wähler kann in einem Stimmlokal, mittels brieflicher Stimm-
 
 abgabe oder, soweit es das Gesetz vorsieht, mittels elektronischer
-Stimmabgabe abstimmen.21
-3 Die kantonalen Wahlen finden in geheimer Listenwahl statt.22
+Stimmabgabe abstimmen.22
+3 Die kantonalen Wahlen finden in geheimer Listenwahl statt.23
 4 Die
 
 Abstimmungen werden durch eine zentrale Wahlkommission
-kontrolliert, die vom Staatsrat ernannt wird.23
-
-5 Die Staatskanzlei ist mit der Erwahrung der Abstimmungsresultate
-
-beauftragt und führt im Übrigen bei Wahlen eine zentralisierte Auszählung durch.24
-6 Das Ergebnis der Abstimmung wird durch den Staatsrat festgestellt,
-
-der es nach Massgabe seiner Zuständigkeit als gültig erklärt.25
-Art. 4926
-Amtsantritt.
-Ergänzungswahlen. Abstimmungen
+kontrolliert, die vom Staatsrat ernannt wird.24
 
 19
 20
@@ -458,18 +461,9 @@ Ergänzungswahlen. Abstimmungen
 22
 23
 24
-25
-26
 
-27
-
-1 Die Mitglieder des Grossen Rates, des Staatsrates, der Gerichtsbe-
-
-hörden und des Rechnungshofs sowie die Mitglieder des Gemeinderats
-und der kommunalen Behörden treten ihr Amt nach der Vereidigung
-an. Die Vereidigung findet spätestens 30 Tage nach der Wahl statt,
-sofern nicht ein berechtigter Hinderungsgrund gegeben ist.27
-
+Aufgehoben in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss vom
+4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
 Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
 vom 15. März 2007 (BBl 2007 2555, 2006 8785).
 SR 101
@@ -478,14 +472,6 @@ vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
 Ursprünglich: Abs. 2
 Angenommen in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss
 vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
-Angenommen in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss
-vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
-Ursprünglich: Abs. 4
-Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
-325).
-Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
-vom 15. März 2007 (BBl 2007 2555, 2006 8785).
 
 7
 
@@ -493,6 +479,22 @@ vom 15. März 2007 (BBl 2007 2555, 2006 8785).
 
 Kantonsverfassungen
 
+5 Die Staatskanzlei ist mit der Erwahrung der Abstimmungsresultate
+
+beauftragt und führt im Übrigen bei Wahlen eine zentralisierte Auszählung durch.25
+6 Das Ergebnis der Abstimmung wird durch den Staatsrat festgestellt,
+
+der es nach Massgabe seiner Zuständigkeit als gültig erklärt.26
+Art. 4927
+Amtsantritt.
+Ergänzungswahlen. Abstimmungen
+
+1 Die Mitglieder des Grossen Rates, des Staatsrates, der Gerichtsbe-
+
+hörden und des Rechnungshofs sowie die Mitglieder des Gemeinderats
+und der kommunalen Behörden treten ihr Amt nach der Vereidigung
+an. Die Vereidigung findet spätestens 30 Tage nach der Wahl statt,
+sofern nicht ein berechtigter Hinderungsgrund gegeben ist.28
 2 Die Ergänzungswahlen sind innert kürzester Frist durchzuführen.
 3 Die kantonalen und kommunalen Abstimmungen sind innert kürzes-
 
@@ -514,17 +516,46 @@ Behandlung einer Initiative;
 
 d.
 
-nachdem der Regierungsrat das Ergebnis eines Referendumsbegehrens festgestellt hat.28
+nachdem der Regierungsrat das Ergebnis eines Referendumsbegehrens festgestellt hat.29
 
-Art. 5029
+Art. 5030
 Gewählte
 Kandidaten.
 Stille Wahl
+
+25
+26
+27
+
+28
+29
+30
+
+8
 
 1 In allen nach dem Majorzsystem durchgeführten Wahlen sind jene
 
 Kandidaten gewählt, welche das relative Mehr erhalten haben, sofern
 dieses Mehr mindestens einem Drittel der gültigen Stimmzettel gleichkommt.
+
+Angenommen in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss
+vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
+Ursprünglich: Abs. 4
+Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
+(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
+325).
+Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
+vom 15. März 2007 (BBl 2007 2555, 2006 8785).
+Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
+vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
+Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
+(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
+325).
+
+131.234
+
+Genf
+
 2 Wird ein zweiter Wahlgang nötig, so entscheidet das relative Mehr.
 3 Bei Stimmengleichheit gilt der ältere Kandidat als gewählt. Bei Stim-
 
@@ -538,34 +569,14 @@ Kandidaten ohne Wahlgang als gewählt.
 richterlichen Gewalt oder der gewerblichen Schiedsgerichte die Zahl
 der für einen Gerichtssprengel oder in einer Kategorie einer Gruppe
 aufgestellten Kandidaten nicht die Zahl der zu besetzenden Sitze überschreitet, so erklärt der Staatsrat sämtliche Kandidaten ohne Wahlgang
-als gewählt.30
+als gewählt.31
 6 Übersteigt bei der Wahl in den Rechnungshof die Anzahl der Kandi-
 
 dierenden die Anzahl der zu Wählenden nicht, so erfolgt eine stille
 Wahl. Der Staatsrat erklärt alle Kandidierenden ohne Abstimmung als
 gewählt. Ist ein Mitglied vor Ablauf der Amtsdauer neu zu bestimmen,
-
-28
-29
-
-30
-
-8
-
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
-325).
-Angenommen in der Volksabstimmung vom 3. Mai 1970 und in Kraft seit 21. Mai 1970
-(RG 156 116 128). Gewährleistungsbeschluss vom 17. Dez. 1970 (BBl 1970 II 1660 1353).
-
-131.234
-
-Genf
-
 so wird innerhalb von drei Monaten eine Wahl für dieses Mitglied
-durchgeführt.31
+durchgeführt.32
 Art. 51
 Wahl der
 Abgeordneten in
@@ -573,26 +584,42 @@ den Ständerat
 
 1 Die Abgeordneten des Kantons Genf im Ständerat werden durch die
 
-Gesamtheit der in kantonalen Angelegenheiten im Kanton stimmfähigen Bürger und nach dem für die Wahl des Staatsrates geltenden Verfahren gewählt.32
+Gesamtheit der in kantonalen Angelegenheiten im Kanton stimmfähigen Bürger und nach dem für die Wahl des Staatsrates geltenden Verfahren gewählt.33
 2 Sie werden für vier Jahre ernennt und sind sofort wieder wählbar.
 
 Art. 52
 Ausführende
 Gesetzesbestimmungen
 
+31
+32
+33
+
 Die weitern Vorschriften betreffend die Abstimmungen und Wahlen
 werden durch das Gesetz geregelt.
 
+Angenommen in der Volksabstimmung vom 3. Mai 1970 und in Kraft seit 21. Mai 1970
+(RG 156 116 128). Gewährleistungsbeschluss vom 17. Dez. 1970 (BBl 1970 II 1660 1353).
+Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
+vom 15. März 2007 (BBl 2007 2555, 2006 8785).
+Angenommen in der Volksabstimmung vom 6. März 1960 und in Kraft seit 6. Sept. 1960
+(RG 146 52 67). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
+
+9
+
+131.234
+
+Kantonsverfassungen
+
 Sechster Titel: Referendum und Initiative
-I. Kapitel:
-Kantonales Referendum
-Art. 5333
+I. Kapitel: Kantonales Referendum
+Art. 5334
 Allgemeines
 
 Die vom Grossen Rat verabschiedeten Gesetze unterstehen der Volksabstimmung, sofern das Referendum innerhalb von 40 Tagen nach
 ihrer Veröffentlichung und unter den nachfolgenden Vorbehalten von
 mindestens 7000 Stimmbürgern verlangt wird.
-Art. 53 A34
+Art. 53 A35
 
 Obligatorisches
 Referendum
@@ -604,32 +631,8 @@ der Generalrat (die Stimmberechtigten) unterstellt.
 2 Ebenfalls dem Generalrat obligatorisch zur Genehmigung zu unter-
 
 breiten ist jede Änderung eines der in Artikel 160 F aufgezählten
-Gesetze zum Schutz der Mieter und der Quartierbewohner.35
-
-31
-32
-33
-34
-35
-
-Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
-vom 15. März 2007 (BBl 2007 2555, 2006 8785).
-Angenommen in der Volksabstimmung vom 6. März 1960 und in Kraft seit 6. Sept. 1960
-(RG 146 52 67). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
-Angenommen in der Volksabstimmung vom 7. März 1982. Gewährleistungsbeschluss
-vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 4 765).
-Angenommen in der Volksabstimmung vom 2. Dez. 2001. Gewährleistungsbeschluss
-vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 7, 2002 6686).
-Angenommen in der Volksabstimmung vom 24. Sept. 2006. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
-
-9
-
-131.234
-
-Kantonsverfassungen
-
-Art. 53 B36
+Gesetze zum Schutz der Mieter und der Quartierbewohner.36
+Art. 53 B37
 Obligatorisches
 Referendum für
 finanzielle
@@ -648,8 +651,31 @@ Budget
 über die Ausgaben und Einnahmen als Ganzes genommen.
 2 Es können dem Referendum nur unterstellt werden die speziellen
 
-Bestimmungen dieses Gesetzes37 betreffend:
-a.38 eine neue Steuer einführen oder den Satz oder das Objekt einer
+Bestimmungen dieses Gesetzes38 betreffend:
+
+34
+35
+36
+37
+38
+
+10
+
+Angenommen in der Volksabstimmung vom 7. März 1982. Gewährleistungsbeschluss
+vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 4 765).
+Angenommen in der Volksabstimmung vom 2. Dez. 2001. Gewährleistungsbeschluss
+vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 7, 2002 6686).
+Angenommen in der Volksabstimmung vom 24. Sept. 2006. Gewährleistungsbeschluss
+vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
+Angenommen in der Volksabstimmung vom 21. Mai 2006. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
+Das jährliche Gesetz über die Ausgaben und Einnahmen.
+
+131.234
+
+Genf
+
+a.39 eine neue Steuer einführen oder den Satz oder das Objekt einer
 bestehenden ändern;
 b.
 
@@ -658,8 +684,8 @@ anderer Form.
 
 3 Der Grosse Rat bestimmt im Gesetz über das Budget die Artikel,
 
-welche erst nach Ablauf von 40 Tagen in Kraft gesetzt werden.39
-Art. 5540
+welche erst nach Ablauf von 40 Tagen in Kraft gesetzt werden.40
+Art. 5541
 Dringlichkeitsklausel
 
 1 Das Referendum kann ebenfalls nicht verlangt werden gegen Gesetze
@@ -668,25 +694,28 @@ von ausnahmsweiser Dringlichkeit.
 2 Der Entscheid über die Dringlichkeit liegt ausschliesslich in der Be-
 
 fugnis des Grossen Rates.
-Art. 5641
+Art. 5642
 Finanzreferendum
-
-36
-37
-38
-39
-40
-41
-
-10
 
 1 Dem fakultativen Referendum müssen alle Gesetze unterstellt wer-
 
-den, die für den Kanton und für den gleichen Gegenstand eine einma-
+den, die für den Kanton und für den gleichen Gegenstand eine einmalige Ausgabe von mehr als 125 000 Franken oder eine jährliche Ausgabe von mehr als 60 000 Franken nach sich ziehen.43
+2 Im Falle des Referendums, müssen diese Gesetze gleichzeitig mit
+den Vorschlägen über ihre finanzielle Deckung dem Volke zur Abstimmung vorgelegt werden.
 
-Angenommen in der Volksabstimmung vom 21. Mai 2006. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Das jährliche Gesetz über die Ausgaben und Einnahmen.
+Art. 5744
+Ausnahmen von
+der Dringlichkeit
+
+39
+40
+41
+42
+43
+44
+
+Mit Ausnahme von Gesetzen über Anleihen können die im vorhergehenden Artikel vorgesehenen Gesetze vom Grossen Rate nicht dringlich erklärt werden.
+
 Angenommen in der Volksabstimmung vom 2. Dez. 2001. Gewährleistungsbeschluss vom
 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 7, 2002 6686).
 Angenommen in der Volksabstimmung vom 7. März 1982. Gewährleistungsbeschluss
@@ -695,45 +724,34 @@ Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 
 (RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
 Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
 (RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
+Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
+vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965).
+Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
+(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
+
+11
 
 131.234
 
-Genf
+Kantonsverfassungen
 
-lige Ausgabe von mehr als 125 000 Franken oder eine jährliche Ausgabe von mehr als 60 000 Franken nach sich ziehen.42
-2 Im Falle des Referendums, müssen diese Gesetze gleichzeitig mit
-den Vorschlägen über ihre finanzielle Deckung dem Volke zur Abstimmung vorgelegt werden.
-
-Art. 5743
-Ausnahmen von
-der Dringlichkeit
-
-Mit Ausnahme von Gesetzen über Anleihen können die im vorhergehenden Artikel vorgesehenen Gesetze vom Grossen Rate nicht dringlich erklärt werden.
-Art. 5844
-
+Art. 5845
 Abstimmung
 
 1 Wenn die Zahl von 7000 gültigen Unterschriften nach der Verfas-
 
-sung erreicht ist, unterbreitet der Staatsrat das Gesetz der Volksabstimmung.45
+sung erreicht ist, unterbreitet der Staatsrat das Gesetz der Volksabstimmung.46
 2 Das
 
 Gesetz ist angenommen, wenn die absolute Mehrheit zugestimmt hat.
 
 II. Kapitel: Gemeindereferendum
-Art. 5946
+Art. 5947
 Allgemeines
 
 1 Die Beschlüsse der Grossen Gemeinderäte sind der Gemeindeab-
 
 stimmung zu unterbreiten, wenn das Referendum ergriffen wird von:
-
-42
-43
-44
-45
-46
-
 a.
 
 30 Prozent der Stimmberechtigten in den Gemeinden mit
@@ -750,24 +768,6 @@ c.
 5001–30 000 Stimmberechtigten, aber von wenigstens 1000
 Stimmberechtigten;
 
-Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
-vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 6. März 1960 und in Kraft seit 6. Sept. 1960
-(RG 146 52 67). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
-Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
-325).
-
-11
-
-131.234
-
-Kantonsverfassungen
-
 d.
 
 3000 Stimmberechtigten in. den Gemeinden mit über 30 000
@@ -781,6 +781,15 @@ e.
 
 Referendum muss innerhalb von folgenden Fristen ergriffen
 werden:
+
+45
+46
+47
+
+48
+
+12
+
 a.
 
 21 Tage nach Anschlag des Beschlusses in den Gemeinden mit
@@ -792,13 +801,27 @@ b.
 
 c.
 
-40 Tage nach Anschlag in der Stadt Genf.47
+40 Tage nach Anschlag in der Stadt Genf.48
 
-Art. 60
+Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
+(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
+Angenommen in der Volksabstimmung vom 6. März 1960 und in Kraft seit 6. Sept. 1960
+(RG 146 52 67). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
+Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
+(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
+325).
+Angenommen in der Volksabstimmung vom 7. März 1982. Gewährleistungsbeschluss
+vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 4 765).
+
+Genf
+
+131.234
+
 Budget
 
 1 Gegen den Gemeindevoranschlag in seiner Gesamtheit kann kein
 
+Art. 60
 Referendumsbegehren gestellt werden.
 2 Nur
 
@@ -825,80 +848,28 @@ stimmt hat.
 Art. 63
 Referendumsfrist.
 
-47
-
-12
-
 Der Staatsrat genehmigt Gemeinderatsbeschlüsse erst nach Ablauf der
 Referendumsfrist; gesetzeswidrige Beschlüsse jedoch werden von ihm
 ohne weiteres aufgehoben.
 
-Angenommen in der Volksabstimmung vom 7. März 1982. Gewährleistungsbeschluss
-vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 4 765).
-
-131.234
-
-Genf
-
-III. Kapitel: Kantonale Initiative48
-Art. 6449
+III. Kapitel:49 Kantonale Initiative
+Art. 64
 Grundsatz
 
 10 000 Stimmberechtigte haben das Recht, dem Grossen Rat einen
 Vorschlag zu unterbreiten. Eine umfassende und bedingungslose
 Rückzugsklausel ist vorgeschrieben.
-Art. 6550
+Art. 65
 
 Art und Form.
 Nicht formulierte
 Initiative
 
+49
+
 Die Initiative kann in der Form einer allgemeinen Anregung eingereicht werden und nach der Formulierung sowohl für eine Verfassungs- als auch für eine Gesetzesrevision geeignet sein; diese Wahl
 steht dem Grossen Rat zu.
-Art. 65 A51
 
-Verfassungsinitiative
-
-Mit einer Initiative kann eine Totalrevision oder eine Teilrevision der
-Verfassung in der Form eines ausgearbeiteten Entwurfs beantragt
-werden.
-Art. 65 B52
-
-Gesetzesinitiative
-
-Die Initiative kann einen ausformulierten Gesetzesentwurf in all jenen
-Bereichen vorschlagen, die in die Kompetenz der Parlamentarier
-fallen.
-
-Ungültigkeitserklärung
-
-1 Der Grosse Rat erklärt eine Initiative für ungültig, welche nicht der
-
-Art. 6653
-Einheit der Form entspricht oder nicht einheitlicher Initiativart ist.
-2 Eine Initiative, welche den Grundsatz der Einheit der Materie nicht
-
-respektiert, teilt er auf oder erklärt sie für teilweise ungültig, je nach
-dem, ob die einzelnen Teile selbst ungültig sind oder nicht; andernfalls
-wird die ganze Initiative für ungültig erklärt.
-
-48
-49
-50
-51
-52
-53
-
-Neuer Titel angenommen in der Volksabstimmung vom 10. Mai 1981.
-Gewährleistungsbeschluss vom 15. Dez. 1981 (BBl 1981 III 1129 Art. 1 Ziff. 8 909).
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
 Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
 vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
 
@@ -908,22 +879,47 @@ vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
 
 Kantonsverfassungen
 
+Art. 65 A
+Verfassungsinitiative
+
+Mit einer Initiative kann eine Totalrevision oder eine Teilrevision der
+Verfassung in der Form eines ausgearbeiteten Entwurfs beantragt
+werden.
+Art. 65 B
+
+Gesetzesinitiative
+
+Die Initiative kann einen ausformulierten Gesetzesentwurf in all jenen
+Bereichen vorschlagen, die in die Kompetenz der Parlamentarier
+fallen.
+Art. 66
+
+Ungültigkeitserklärung
+
+1 Der Grosse Rat erklärt eine Initiative für ungültig, welche nicht der
+
+Einheit der Form entspricht oder nicht einheitlicher Initiativart ist.
+2 Eine Initiative, welche den Grundsatz der Einheit der Materie nicht
+
+respektiert, teilt er auf oder erklärt sie für teilweise ungültig, je nach
+dem, ob die einzelnen Teile selbst ungültig sind oder nicht; andernfalls
+wird die ganze Initiative für ungültig erklärt.
 3 Er erklärt eine Initiative für teilweise ungültig, welche in einem Teil
 
 klarerweise rechtswidrig ist, der oder die verbleibenden Teile selbst
 aber gültig sind; andernfalls erklärt er die ganze Initiative für ungültig.
-Art. 6754
+Art. 67
 Stellungnahme
 
 Der Grosse Rat nimmt Stellung zur Initiative. Wenn er sie ablehnt,
 kann er ihr einen Gegenentwurf der gleichen Art und Form gegenüberstellen.
-Art. 67 A55
 
 Verfahren und
 Frist
 
 1 Das Gesetz regelt das Verfahren für die kantonale Initiative so, dass
 
+Art. 67 A
 vom Zeitpunkt der Feststellung des Ergebnisses an folgende Fristen
 eingehalten werden:
 a.
@@ -944,8 +940,14 @@ Anregung zugestimmt hat oder sich entschieden hat, einer Initiative einen Gegenv
 
 Fristen sind zwingend; im Falle einer Beschwerde an das
 Bundesgericht werden sie bis zur Urteilsfällung unterbrochen.
-Art. 6856
 
+14
+
+131.234
+
+Genf
+
+Art. 68
 Volksabstimmung
 
 1 Eine vom Grossen Rat abgelehnte Initiative wird der Volksabstim-
@@ -963,25 +965,9 @@ den Vorzug gibt.
 
 oder den Gegenvorschlag annimmt, so hat der Grosse Rat innerhalb
 eines Jahres einen entsprechenden Gesetzesentwurf auszuarbeiten.
-54
-55
-56
 
-14
-
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-
-131.234
-
-Genf
-
-IV. Kapitel: Gemeindeinitiative57
-Art. 68 A58
+IV. Kapitel: Gemeindeinitiative50
+Art. 68 A51
 Grundsatz
 
 1 Die Wähler einer Gemeinde haben das Recht, auf Gemeindeebene
@@ -991,23 +977,41 @@ stellen.
 2 Das Volksbegehren ist an den Gemeinderat zu richten und soll von
 
 ihm die Behandlung eines bestimmten Gegenstandes verlangen.
-Art. 68 B59
+Art. 68 B52
 Voraussetzungen 1 Ein Volksbegehren kann gestellt werden von:
+
+50
+51
+52
 
 a.
 
-30 % der Stimmberechtigten in den Gemeinden mit höchstens
-500 Stimmberechtigten;
+30 Prozent der Stimmberechtigten in den Gemeinden mit
+höchstens 500 Stimmberechtigten;
 
 b.
 
-20 % der Stimmberechtigten in den Gemeinden mit 501 bis
-5000 Stimmberechtigten, mindestens aber von 150 Stimmberechtigten;
+20 Prozent der Stimmberechtigten in den Gemeinden mit 501
+bis 5000 Stimmberechtigten, mindestens aber von 150 Stimmberechtigten;
 
 c.
 
-10 % der Stimmberechtigten in den Gemeinden mit 5001 bis
-30 000 Stimmberechtigten, mindestens aber von 1000 Stimmberechtigten;
+10 Prozent der Stimmberechtigten in den Gemeinden mit 5001
+bis 30 000 Stimmberechtigten, mindestens aber von 1000
+Stimmberechtigten;
+
+Angenommen in der Volksabstimmung vom 10. Mai 1981. Gewährleistungsbeschluss
+vom 15. Dez. 1981 (BBl 1981 III 1129 Art. 1 Ziff. 8 909).
+Angenommen in der Volksabstimmung vom 10. Mai 1981. Gewährleistungsbeschluss
+vom 15. Dez. 1981 (BBl 1981 III 1129 Art. 1 Ziff. 8 909).
+Angenommen in der Volksabstimmung vom 10. Mai 1981. Gewährleistungsbeschluss
+vom 15. Dez. 1981 (BBl 1981 III 1129 Art. 1 Ziff. 8 909).
+
+15
+
+131.234
+
+Kantonsverfassungen
 
 d.
 
@@ -1021,7 +1025,7 @@ e.
 2 Das Volksbegehren muss mit einer Klausel für einen vollständigen
 
 und vorbehaltlosen Rückzug versehen sein.
-Art. 68 C60
+Art. 68 C53
 Ungültigkeitserklärung
 
 1 Der Gemeinderat erklärt eine Initiative für ungültig, welche nicht der
@@ -1032,37 +1036,16 @@ Einheit der Form entspricht oder nicht einheitlicher Initiativart ist.
 respektiert, teilt er auf oder erklärt sie für teilweise ungültig, je nach
 dem, ob die einzelnen Teile selbst ungültig sind oder nicht; andernfalls
 erklärt er die ganze Initiative für ungültig.
-
-57
-58
-59
-60
-
-Angenommen in der Volksabstimmung vom 10. Mai 1981. Gewährleistungsbeschluss
-vom 15. Dez. 1981 (BBl 1981 III 1129 Art. 1 Ziff. 8 909).
-Angenommen in der Volksabstimmung vom 10. Mai 1981. Gewährleistungsbeschluss
-vom 15. Dez. 1981 (BBl 1981 III 1129 Art. 1 Ziff. 8 909).
-Angenommen in der Volksabstimmung vom 10. Mai 1981. Gewährleistungsbeschluss
-vom 15. Dez. 1981 (BBl 1981 III 1129 Art. 1 Ziff. 8 909).
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-
-15
-
-131.234
-
-Kantonsverfassungen
-
 3 Er erklärt eine Initiative für teilweise ungültig, welche in einem Teil
 
 klarerweise rechtswidrig ist und der oder die verbleibenden Teile
 selbst gültig sind; andernfalls erklärt er die ganze Initiative für ungültig.
-Art. 68 D61
+Art. 68 D54
 Stellungnahme
 
 Der Gemeinderat nimmt Stellung zur Initiative. Wenn er sie ablehnt,
 kann er ihr einen Gegenvorschlag der gleichen Art und Form gegenüberstellen.
-Art. 68 E62
+Art. 68 E55
 
 Verfahren und
 Fristen
@@ -1088,8 +1071,25 @@ der Gemeinderat der Initiative zustimmt oder ihr einen Gegenvorschlag gegenüber
 
 Fristen sind zwingend; im Falle einer Beschwerde an das
 Bundesgericht werden sie bis zur Urteilsfällung unterbrochen.
-Art. 68 F63
 
+53
+54
+55
+
+16
+
+Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
+vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
+Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
+vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
+Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
+vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
+
+131.234
+
+Genf
+
+Art. 68 F56
 Volksabstimmung
 
 1 Eine vom Gemeinderat abgelehnte Initiative wird der Volksabstim-
@@ -1107,23 +1107,6 @@ beiden Vorlagen sie den Vorzug geben.
 
 schlag annehmen, so muss der Gemeinderat innerhalb von 12 Monaten
 eine entsprechende Vorlage verabschieden.
-61
-62
-63
-
-16
-
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
-vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-
-131.234
-
-Genf
-
 Art. 69
 Gesetzliche
 Bestimmungen
@@ -1141,35 +1124,42 @@ Die gesetzgebende Gewalt wird durch einen Grossen Rat ausgeübt, der
 aus hundert Mitgliedern besteht, die vom Generalrat durch Listenwahl
 in einem einzigen Wahlkreis nach dem um ein Quorum von 7 Prozent
 gemilderten Grundsatz der Verhältniswahl gewählt werden.
-Art. 7164
+Art. 7157
 
 Wahl und Dauer
 des Mandats
 
+56
+57
+
 1 Der Grosse Rat wird alle 4 Jahre gesamthaft gewählt.
 2 Seine Mitglieder sind sofort wieder wählbar.
 
-Art. 7265
+Angenommen in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss
+vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
+Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
+(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
+325).
+
+17
+
+131.234
+
+Kantonsverfassungen
+
+Art. 7258
 Wählbarkeit
 
 Wählbar sind alle stimm- und wahlberechtigten Bürger weltlichen
 Standes.
-Art. 7366
-Art. 7467
+Art. 7359
+Art. 7460
 
 Unvereinbarkeit
 
 1 Mit dem Mandat als Parlamentsmitglied sind folgende Ämter nicht
 
 vereinbar:
-
-64
-
-65
-
-66
-67
-
 a.
 
 Staatsrat und Staatskanzler;
@@ -1183,31 +1173,14 @@ c.
 
 Mitarbeiter des Parlamentsdienstes;
 
-Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
-325).
-Angenommen in der Volksabstimmung vom 8. Dez. 1968 und in Kraft seit 31 Dez. 1968
-(RG 154 302 339 340). Gewährleistungsbeschluss vom 21. März 1969 (BBl 1969 I 640
-305).
-Aufgehoben in der Volksabstimmung vom 29. Nov. 1998. Gewährleistungsbeschluss vom
-21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
-Angenommen in der Volksabstimmung vom 29. Nov. 1998. Gewährleistungsbeschluss
-vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
-
-17
-
-131.234
-
-Kantonsverfassungen
-
 d.
 
 höheres Kader im öffentlichen Dienst;
 
-e.68 Mitglied der Gerichtsbehörden;
+e.61 Mitglied der Gerichtsbehörden;
 f.
 
-Mitglieder des Rechnungshofs.69
+Mitglieder des Rechnungshofs.62
 
 2 Die
 
@@ -1226,6 +1199,15 @@ Art. 76
 Gesetzliche
 Ausführungsbestimmungen
 
+58
+
+59
+60
+61
+62
+
+18
+
 Das Gesetz regelt:
 a.
 
@@ -1234,6 +1216,22 @@ die Ausgestaltung der Wahllisten;
 b.
 
 die Art der Ersetzung der verstorbenen oder ausgetretenen Abgeordneten;
+
+Angenommen in der Volksabstimmung vom 8. Dez. 1968 und in Kraft seit 31 Dez. 1968
+(RG 154 302 339 340). Gewährleistungsbeschluss vom 21. März 1969 (BBl 1969 I 640
+305).
+Aufgehoben in der Volksabstimmung vom 29. Nov. 1998. Gewährleistungsbeschluss vom
+21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
+Angenommen in der Volksabstimmung vom 29. Nov. 1998. Gewährleistungsbeschluss
+vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
+Angenommen in der Volksabstimmung vom 21. Mai 2006. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
+Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
+vom 15. März 2007 (BBl 2007 2555, 2006 8785).
+
+131.234
+
+Genf
 
 c.
 
@@ -1256,26 +1254,7 @@ welcher Form das Recht der Begnadigung ausgeübt wird.
 3 Zur Beurteilung eines neuen Begnadigungsgesuches, das die gleiche
 
 Verurteilung betrifft, ist der Grosse Rat allein zuständig.
-
-68
-
-69
-
-18
-
-Angenommen in der Volksabstimmung vom 21. Mai 2006. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901). Übergangsbestimmung für
-die Ersatzrichter und die Arbeitsrichter: Die betroffenen Parlamentsmitglieder können ihre
-angefangenen Mandate zu Ende führen ohne unter den Geltungsbereich des vorliegenden
-Gesetzes zu fallen (Art. 2 Abs. 2 des Verfassungsgesetzes A 2 00–9120).
-Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
-vom 15. März 2007 (BBl 2007 2555, 2006 8785).
-
-131.234
-
-Genf
-
-Art. 7870
+Art. 7863
 Beratungen
 
 Der Grosse Rat billigt, ändert oder verwirft die Vorlagen, die ihm
@@ -1295,10 +1274,13 @@ Der Grosse Rat beschliesst die Steuern, die Ausgaben, Anleihen und
 Veräusserungen von Staatsgut, empfängt die Staatsrechnungen und
 schliesst sie ab; dieselben müssen veröffentlicht und der Prüfung einer
 Kommission unterstellt werden.
-Art. 80 A71
+Art. 80 A64
 
 Veräusserung
 von Liegenschaften
+
+63
+64
 
 1 Die Veräusserung von Liegenschaften, die Privateigentum des Staa-
 
@@ -1306,6 +1288,18 @@ tes, einer öffentlichen Körperschaft, einer öffentlichen Anstalt oder
 einer öffentlichrechtlichen Stiftung sind, an juristische oder natürliche
 Personen, ausgenommen an öffentliche Körperschaften, öffentliche
 Anstalten oder öffentlichrechtliche Stiftungen, untersteht der Genehmigung des Grossen Rates.
+
+Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
+(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
+Angenommen in der Volksabstimmung vom 10. März 1985. Gewährleistungsbeschluss
+vom 21. März 1986 (BBl 1986 I 893 Art. 1 Ziff. 7 113).
+
+19
+
+131.234
+
+Kantonsverfassungen
+
 2 Hingegen bleibt der Staatsrat zuständig für die Genehmigung der
 
 Veräusserung von Liegenschaften, die Eigentum der «Services industriels», einer Gemeinde oder einer öffentlichrechtlichen Stiftung
@@ -1315,33 +1309,16 @@ von Strassenbauprojekten oder von Vorhaben, die als gemeinnützig
 erklärt worden sind.
 3 Die Genfer Kantonalbank bleibt zuständig für die Veräusserung von
 
-Liegenschaften, die in ihrem Eigentum stehen.72
+Liegenschaften, die in ihrem Eigentum stehen.65
 Art. 81
 Budgetbeschluss
-
-70
-71
-72
 
 Der Grosse Rat kann die vom Staatsrat festgesetzte Gesamtsumme der
 jährlichen Ausgaben nicht überschreiten, ohne gleichzeitig für diese
 Überschreitung die entsprechende Deckung vorzusehen. Eine Anleihe
 gilt nicht als finanzielle Deckung.
-
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 10. März 1985. Gewährleistungsbeschluss
-vom 21. März 1986 (BBl 1986 I 893 Art. 1 Ziff. 7 113).
-Angenommen in der Volksabstimmung vom 6. Juni 1993. Gewährleistungsbeschluss vom
-9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-
-19
-
-131.234
-
-Kantonsverfassungen
-
 Art. 82
+
 Rechenschaftsbericht
 
 Der Grosse Rat lässt sich alljährlich vom Staatsrat einen Rechenschaftsbericht über die gesamte Verwaltung erstatten; er überweist
@@ -1363,12 +1340,28 @@ Den Abgeordneten dürfen keine bindenden Weisungen erteilt werden.
 
 III. Kapitel:
 Sitzungen und Beratungsweise des Grossen Rates
-Art. 8573
-Der Grosse Rat tritt auf dem Gebiet der Republik zusammen.
-
+Art. 8566
 Ort
 
-Art. 85 A74
+Der Grosse Rat tritt auf dem Gebiet der Republik zusammen.
+
+65
+
+Angenommen in der Volksabstimmung vom 6. Juni 1993. Gewährleistungsbeschluss vom
+9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
+Angenommen in der Volksabstimmung vom 3. Mai 1970 und in Kraft seit 21. Mai 1970
+(RG 156 116 125 126). Gewährleistungsbeschluss vom 17. Dez. 1970 (BBl 1970 II 1660
+1353).
+
+66
+
+20
+
+131.234
+
+Genf
+
+Art. 85 A67
 Ordentliche
 Sitzungen
 
@@ -1378,17 +1371,8 @@ Sitzungen
 2 In den nachfolgenden Jahren versammelt sich der Grosse Rat min-
 
 destens zweimal im Jahr, im Januar und im September.
-Art. 8675
+Art. 8668
 Ausserordentliche Sessionen
-
-73
-
-74
-75
-
-76
-
-20
 
 1 Der Grosse Rat wird von seinem Präsidenten zu ausserordentlichen
 
@@ -1403,27 +1387,12 @@ auf schriftliches Begehren von 30 Abgeordneten;
 
 c.
 
-auf Begehren des Staatsrates.76
-
-Angenommen in der Volksabstimmung vom 3. Mai 1970 und in Kraft seit 21. Mai 1970
-(RG 156 116 125 126). Gewährleistungsbeschluss vom 17. Dez. 1970 (BBl 1970 II 1660
-1353).
-Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
-vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965).
-Angenommen in der Volksabstimmung vom 3. Mai 1970 und in Kraft seit 21. Mai 1970
-(RG 156 116 125 126). Gewährleistungsbeschluss vom 17. Dez. 1970 (BBl 1970 II 1660
-1353).
-Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
-vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965).
-
-131.234
-
-Genf
+auf Begehren des Staatsrates.69
 
 2 In den ausserordentlichen Sitzungen darf sich der Grosse Rat nur mit
 
 den Gegenständen befassen, zu deren Behandlung er einberufen worden ist.
-Art. 8777
+Art. 8770
 Der Grosse Rat wählt aus seiner Mitte für eine vom Gesetz festgelegte
 Dauer einen Präsidenten, zwei Vizepräsidenten sowie Sekretäre,
 sodass jede Parlamentsfraktion im Büro vertreten ist.
@@ -1440,7 +1409,30 @@ verlangten oder eingereichten Gesetzesentwürfe aufgetragen, beziehungsweise üb
 2 Wer einen Vorschlag einbringt, hat zu der Gesetzgebungskommis-
 
 sion behufs diesfälliger Mitberatung Zutritt.
-Art. 8978
+
+67
+68
+
+69
+70
+
+Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
+vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965).
+Angenommen in der Volksabstimmung vom 3. Mai 1970 und in Kraft seit 21. Mai 1970
+(RG 156 116 125 126). Gewährleistungsbeschluss vom 17. Dez. 1970 (BBl 1970 II 1660
+1353).
+Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
+vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965).
+Angenommen in der Volksabstimmung vom 27. Sept. 1998. Gewährleistungsbeschluss
+vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
+
+21
+
+131.234
+
+Kantonsverfassungen
+
+Art. 8971
 Vorschlagsrecht
 der Mitglieder
 des Grossen
@@ -1479,28 +1471,14 @@ Art. 91
 
 Entwurfsrückzug
 
-77
-78
-
 Wenn der Staatsrat, in Ausübung seines Vorschlagsrechts, einen Entwurf einreicht, so steht es ihm bis zur endgültigen Abstimmung darüber frei, denselben wieder zurückzuziehen.
+Art. 9272
 
-Angenommen in der Volksabstimmung vom 27. Sept. 1998. Gewährleistungsbeschluss
-vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-
-21
-
-131.234
-
-Kantonsverfassungen
-
-Art. 9279
 Motion
 
 Der Staatsrat muss eine an ihn gerichtete Motion in einem Zeitraum
 von sechs Monaten beantworten, wobei er die Ablehnung zu begründen hat, wenn er dem Vorschlag nicht zustimmt.
-Art. 9380
+Art. 9373
 
 Vorschlag ohne
 Beteiligung des
@@ -1515,10 +1493,27 @@ Art. 94
 Neue Beratung
 auf Verlangen
 des Staatsrates
+71
+72
+73
+
+22
 
 1 In dem durch vorstehenden Artikel bezeichneten Falle steht es dem
 
 Staatsrat frei, vor Promulgation des gesetzlichen Erlasses, denselben,
+
+Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
+(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
+Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
+(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
+Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
+(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
+
+131.234
+
+Genf
+
 mit Bemerkungen begleitet, in der Frist von sechs Monaten dem
 Grossen Rate zurückzuüberweisen.
 2 Wenn der Grosse Rat nach erneuerter Beratung den in der vorherge-
@@ -1526,51 +1521,27 @@ Grossen Rate zurückzuüberweisen.
 henden Session ausgearbeiteten Entwurf wieder annimmt, so hat der
 Staatsrat das so zu Stande gekommene Gesetz zu promulgieren und
 unverzüglich in Vollziehung zu setzen.
-Art. 9581
+Art. 9574
 Ausschliessung
 von Dringlichkeit in Finanzsachen
 
 Gesetze über die Erhebung einer neuen oder die Erhöhung einer bestehenden Steuer können nicht mit der Dringlichkeitsklausel versehen
 und damit dem fakultativen Referendum entzogen werden.
-Art. 9682
+Art. 9675
 
-Neue Ausgabe83
+Neue Ausgabe76
 
 1 Jeder von einem Abgeordneten eingereichte Entwurf zu einem Ge-
 
 setz, der auf eine neue Ausgabe abzielt, muss die finanzielle Deckung
 dieser Ausgabe durch eine entsprechende Einnahme vorsehen.
-
-79
-80
-81
-82
-83
-
-22
-
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
-vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965)
-
-131.234
-
-Genf
-
 2 Jeder
 
 vom Staatsrat unterbreitete Gesetzesentwurf, der eine neue
 Ausgabe bringt, muss eine entsprechende Finanzierung vorsehen,
 wenn diese Ausgabe 60 000 Franken überschreitet. Diese Bestimmung
 wird auch auf Gruppen neuer Ausgaben angewendet, die den gleichen
-Gegenstand betreffen und deren Gesamtbetrag 30 000 Franken überschreitet.84
+Gegenstand betreffen und deren Gesamtbetrag 30 000 Franken überschreitet.77
 
 3 Die Aufnahme einer Anleihe gilt nicht als Finanzierung im Sinne
 
@@ -1584,11 +1555,35 @@ Deckung
 schreitet, nur mit der entsprechenden Finanzierung beschliessen. Diese
 Bestimmung wird auch auf Gruppen neuer Ausgaben angewendet, die
 den gleichen Gegenstand betreffen und deren Gesamtbetrag 60 000
-Franken überschreitet.85
+Franken überschreitet.78
 2 Die Aufnahme einer Anleihe gilt in keinem Fall als finanzielle De-
 
 ckung.
-Art. 9886
+
+74
+75
+76
+77
+78
+
+Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
+(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
+Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
+(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
+Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
+vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965)
+Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
+vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965)
+Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
+vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965)
+
+23
+
+131.234
+
+Kantonsverfassungen
+
+Art. 9879
 Öffentlichkeit
 der Sitzungen
 
@@ -1601,31 +1596,12 @@ Konkordate und
 Verträge
 
 Der Grosse Rat genehmigt oder verwirft, innerhalb der durch die
-Bundesverfassung87 gezogenen Schranken, die Konkordate und Verträge.
+Bundesverfassung80 gezogenen Schranken, die Konkordate und Verträge.
 Art. 100
 
 Reglement
 
-84
-85
-86
-87
-
 Der Grosse Rat regelt durch ein Reglement die Form seiner Beratungen.
-
-Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
-vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965)
-Angenommen in der Volksabstimmung vom 2. Febr. 1986. Gewährleistungsbeschluss
-vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965)
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-SR 101
-
-23
-
-131.234
-
-Kantonsverfassungen
 
 Achter Titel: Staatsrat
 I. Kapitel:
@@ -1635,7 +1611,7 @@ Allgemeines
 
 Die Vollziehungsgewalt und die allgemeine Verwaltung des Kantons
 sind einem, aus sieben Mitgliedern bestehenden Staatsrat übertragen.
-Art. 10288
+Art. 10281
 
 Wahlverfahren
 und Dauer des
@@ -1647,20 +1623,41 @@ dem Majorzsystem gewählt.
 2 Der Staatsrat wird alle 4 Jahre gesamthaft erneuert.
 3 Die aus dem Amte tretenden Staatsräte sind sofort wieder wählbar.
 
-Art. 10389
+Art. 10382
 Art. 104
 Wählbarkeit
 
+79
+80
+81
+
+82
+
+24
+
 Wählbar in den Staatsrat sind alle Wähler weltlichen Standes, die das
 27. Altersjahr erfüllt haben.
-Art. 10590
 
+Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
+(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
+SR 101
+Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
+(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
+325).
+Aufgehoben in der Volksabstimmung vom 28. Mai 1961 (RG 147 471 477 478).
+Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661 325).
+
+131.234
+
+Genf
+
+Art. 10583
 Unvereinbarkeit
 aus verwandtschaftlichen
 Gründen
 
 Ehegatten, Verwandte in gerader Linie, Geschwister sowie Verschwägerte ersten Grades können nicht gleichzeitig dem Staatsrat angehören.
-Art. 10691
+Art. 10684
 
 Andere Unvereinbarkeiten
 
@@ -1675,42 +1672,16 @@ b.
 mit jeder besoldeten Anstellung oder mit der Ausübung einer
 Erwerbstätigkeit;
 
-c.92 mit dem Mandat eines Nationalrates oder eines Ständerates.
-88
-
-89
-90
-91
-92
-
-24
-
-Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
-325).
-Aufgehoben in der Volksabstimmung vom 28. Mai 1961 (RG 147 471 477 478).
-Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661 325).
-Angenommen in der Volksabstimmung vom 6. März 1960 und in Kraft seit 6. Sept. 1960
-(RG 146 52 67). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
-Angenommen in der Volksabstimmung vom 8. Dez. 1974. Gewährleistungsbeschluss vom
-18. Juni 1975 (BBl 1975 II 204 Art. 1 Ziff. 4, I 1625).
-Angenommen in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss
-vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
-
-131.234
-
-Genf
-
+c.85 mit dem Mandat eines Nationalrates oder eines Ständerates.
 2 Das Unternehmen, das einem Staatsrat gehört oder in dem er direkt
 
 oder durch Vermittlung eines Dritten einen ausschlaggebenden Einfluss ausübt, darf weder direkte noch indirekte geschäftliche Beziehungen mit dem Staate unterhalten.
 3 Dagegen können die Staatsräte als Vertreter der öffentlichen Gewalt
 
 Verwaltungsräten von öffentlich-rechtlichen Institutionen, von Gesellschaften oder Stiftungen angehören, an denen der Bund, der Staat oder
-die Gemeinden im Sinne von Artikel 762 des Obligationenrechts93
+die Gemeinden im Sinne von Artikel 762 des Obligationenrechts86
 interessiert sind.
-4 …94
-5 …95
+4 und 5…87
 6 Innerhalb von 6 Monaten nach Verkündung ihrer Wahl haben die
 
 Staatsräte auf jede mit den Bestimmungen dieses Artikels unvereinbare Tätigkeit zu verzichten.
@@ -1722,13 +1693,35 @@ Auswärtige
 Orden und
 Pensionen
 
+83
+84
+85
+86
+87
+
 Orden und Pensionen, die von einer auswärtigen Macht herrühren,
 dürfen von keinem Staatsrate getragen, beziehungsweise bezogen
 werden, selbst wenn der Betreffende jene Vergünstigungen vor seiner
 Ernennung angenommen hat.
-Art. 10896
-Art. 109
 
+Angenommen in der Volksabstimmung vom 6. März 1960 und in Kraft seit 6. Sept. 1960
+(RG 146 52 67). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
+Angenommen in der Volksabstimmung vom 8. Dez. 1974. Gewährleistungsbeschluss vom
+18. Juni 1975 (BBl 1975 II 204 Art. 1 Ziff. 4, I 1625).
+Angenommen in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss
+vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
+SR 220
+Aufgehoben in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss vom
+8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
+
+25
+
+131.234
+
+Kantonsverfassungen
+
+Art. 10888
+Art. 109
 Wahlannahme,
 Ersatzwahl
 
@@ -1745,27 +1738,7 @@ wird für den Rest der Amtsdauer des zu ersetzenden gewählt.
 3 Sollte in den drei Monaten vor der Erneuerung des Staatsrates nur
 
 eine Vakanz vorkommen, so bleibt der Sitz unbesetzt.
-
-93
-94
-95
-96
-
-SR 220
-Aufgehoben in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss vom
-8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
-Aufgehoben in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss vom
-8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
-Aufgehoben in der Volksabstimmung vom 28. Mai 1961 (RG 147 471 477 478).
-Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661 325).
-
-25
-
-131.234
-
-Kantonsverfassungen
-
-Art. 11097
+Art. 11089
 Amtseid
 
 1 Innert acht Tagen nach Validierung der Wahl des Staatsrates legen
@@ -1783,13 +1756,34 @@ den Sitzungen des Rates emsig beizuwohnen und dort meine Ansicht
 unparteiisch und ohne Ansehen der Person zu vertreten;
 alle Verpflichtungen, die uns die Einheit mit der Schweizerischen
 Eidgenossenschaft auferlegt, zu beachten und deren Ehre, Unabhängigkeit und Wohlergehen mit meiner ganzen Kraft zu bewahren.
-Art. 11198
+Art. 11190
 Amtsantritt
 
 1 Der Staatsrat tritt sein Amt unmittelbar nach der Eidesleistung an.
 2 Die gemäss Artikel 109, Absatz 2, gewählten Staatsräte treten ihr
 
 Amt unmittelbar nach der Eidesleistung vor dem Grossen Rate an.
+
+88
+89
+
+90
+
+26
+
+Aufgehoben in der Volksabstimmung vom 28. Mai 1961 (RG 147 471 477 478).
+Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661 325).
+Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
+(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
+325).
+Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
+(RG 147 471 477 478) Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
+325).
+
+131.234
+
+Genf
+
 Art. 112
 Proklamation
 
@@ -1803,23 +1797,6 @@ Besoldung
 Art. 113
 schädigt.
 2 Der Gehalt des der Staatsräte wird durch Gesetz festgelegt.
-
-97
-
-98
-
-26
-
-Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
-325).
-Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
-(RG 147 471 477 478) Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
-325).
-
-131.234
-
-Genf
 
 II. Kapitel: Organisation und Befugnisse des Staatsrates
 Art. 114
@@ -1869,8 +1846,14 @@ einem verantwortlichen Staatsrat geleitet wird.
 Staatskanzlei steht ein Kanzler vor, der durch den Staatsrat
 ausserhalb seiner Mitte gewählt wird. Dieser hat in den Sitzungen des
 Staatsrates beratende Stimme.
-Art. 119
 
+27
+
+131.234
+
+Kantonsverfassungen
+
+Art. 119
 Organisation
 
 Der Staatsrat ordnet den Geschäftskreis und die Organisation der
@@ -1884,13 +1867,8 @@ Angestellte
 Dem Staatsrat steht die Ernennung und Abberufung der Beamten und
 Angestellten zu, deren Wahl nicht durch Verfassung oder Gesetz
 andern Behörden vorbehalten ist.
-27
-
-131.234
-
-Kantonsverfassungen
-
 Art. 121
+
 Zusammenfallende
 Besoldungen
 
@@ -1918,7 +1896,7 @@ Gerichte
 Tätigkeit der Gerichte und unter Vorbehalt der disziplinarischen Befugnisse des Aufsichtsrates über die Gerichte wacht der Staatsrat
 darüber, dass die Gerichte ihre Obliegenheiten sorgfältig erfüllen.
 
-2 und 3 …99
+2 und 3 …91
 
 Art. 125
 Polizeiverordnungen
@@ -1928,7 +1906,18 @@ Polizeiverordnungen
 ken, die erforderlichen Polizeiverordnungen.
 2 Er verfügt und überwacht deren Vollziehung.
 
-Art. 125 A100
+91
+
+28
+
+Aufgehoben in der Volksabstimmung vom 7. Juni 1998. Gewährleistungsbeschluss vom
+21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
+
+131.234
+
+Genf
+
+Art. 125 A92
 1 Polizeigewalt wird im ganzen Kanton von einem einzigen Polizei-
 
 korps wahrgenommen, das unter der Oberaufsicht des Staatsrates steht.
@@ -1940,21 +1929,8 @@ der Polizei.
 
 Gesetz können beschränkte Polizeibefugnisse an qualifiziertes
 Personal der Gemeinden delegiert werden.
-
-99
-
-Aufgehoben in der Volksabstimmung vom 7. Juni 1998. Gewährleistungsbeschluss vom
-21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
-100 Angenommen in der Volksabstimmung vom 13. Juni 1999. Gewährleistungsbeschluss
-vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 8 1107).
-
-28
-
-131.234
-
-Genf
-
 Art. 126
+
 Waffengewalt
 
 1 Zu Handhabung der öffentlichen Ordnung und der Sicherheit des
@@ -1974,7 +1950,7 @@ Rat darüber Rechenschaft zugeben.
 Auswärtige
 Beziehungen
 
-1 Dem Staatsrat obliegt, innert den Grenzen der Bundesverfassung101,
+1 Dem Staatsrat obliegt, innert den Grenzen der Bundesverfassung93,
 
 Art. 128
 die Pflege der auswärtigen Beziehungen.
@@ -1984,12 +1960,24 @@ eidgenössische Angelegenheiten auszusprechen hat, ist die Begutachtung des Staa
 Art. 129
 Verantwortlichkeit
 
+92
+93
+
 1 Der Staatsrat ist für seine Amtshandlungen verantwortlich.
 2 Das Gesetz regelt diese Verantwortlichkeit.
 
+Angenommen in der Volksabstimmung vom 13. Juni 1999. Gewährleistungsbeschluss
+vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 8 1107).
+SR 101
+
+29
+
+131.234
+
+Kantonsverfassungen
+
 Neunter Titel: Richterliche Gewalt
-I. Kapitel:
-Allgemeine Bestimmungen
+I. Kapitel: Allgemeine Bestimmungen
 Art. 130
 Trennung
 
@@ -2000,32 +1988,17 @@ Ständige
 Gerichte
 
 1 Das Gesetz schafft ständige Gerichte, die über alle Zivil-, Straf- und
-Verwaltungsrechtsfälle entscheiden.102
+Verwaltungsrechtsfälle entscheiden.94
 2 Es bestimmt deren Zahl, Organisation und Zuständigkeit, sofern das
 
-Bundesrecht in dieser Hinsicht nichts anderes vorschreibt.103
-101
-102
-
-SR 101
-Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-103 Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-
-29
-
-131.234
-
-Kantonsverfassungen
-
-3 …104
+Bundesrecht in dieser Hinsicht nichts anderes vorschreibt.95
+3 …96
 4 Zeitweilige
 
 Ausnahmegerichte dürfen in keinem Falle eingesetzt
 
-werden.105
-Art. 132106
+werden.97
+Art. 13298
 Richterliche
 Gewalt
 
@@ -2039,7 +2012,31 @@ dem Majorzsystem gewählt.
 
 weichung vom verfassungsmässigen Prinzip, das Verfahren für die
 Neubesetzung der zwischen den Generalwahlen eintretenden Vakanzen.
-Art. 133107
+
+94
+95
+96
+97
+98
+
+30
+
+Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
+Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
+Aufgehoben in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss vom
+29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 9 4467).
+Ursprünglich Abs. 2.
+Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
+(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961
+(BBl 1961 II 661 325).
+
+131.234
+
+Genf
+
+Art. 13399
 Unvereinbarkeiten
 
 1 Die vollzeitlich ausgeübten Funktionen eines Richters, eines Gene-
@@ -2047,7 +2044,7 @@ Unvereinbarkeiten
 ralstaatsanwaltes oder einer anderen Magistratsperson der Staatsanwaltschaft sind mit jeglicher bezahlten Tätigkeit unvereinbar.
 2 Das Gesetz kann Ausnahmen vorsehen.
 
-Art. 134108
+Art. 134100
 Art. 135
 Aufsichtsrat über 1 Unbeschadet der Bestimmungen des gemeinen Rechts, des Art. 124
 die Gerichte
@@ -2057,44 +2054,23 @@ der Tätigkeit der Gerichte sind die Justizbeamten während ihrer Amtsdauer der 
 dessen Zusammensetzung und disziplinarische Befugnisse durch das
 Gesetz bestimmt werden.
 
-104
-
-105
-106
-
-107
-108
-
-30
-
-Aufgehoben in der Volksabstimmung vom 3. Mai 1970. Gewährleistungsbeschluss vom
-17. Dez. 1970 (BBl 1970 II 1660 1353). Aufgehoben in der Volksabstimmung vom
-26. Sept. 2010. Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1
-Ziff. 9 4467).
-Ursprünglich Abs. 2.
-Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961
-(BBl 1961 II 661 325).
-Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Aufgehoben in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss vom
-8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-
-131.234
-
-Genf
-
 2 Der Aufsichtsrat über die Gerichte wacht über den guten Gang der
 
 Rechtspflege und insbesondere darüber, dass die Justizbeamten ihr
 Amt würdig versehen.
-Art. 136 und 137109
-Art. 138110
+Art. 136 und 137101
+Art. 138102
 
-II. Kapitel:111
+II. Kapitel:103
 Gewerbliches Schiedsgericht (Arbeitsgericht)
 Art. 139
 Zuständigkeit
+
+99
+100
+101
+102
+103
 
 Das gewerbliche Schiedsgericht (Arbeitsgericht) ist nach Massgabe
 und im Rahmen des Gesetzes zuständig für die Beurteilung:
@@ -2106,6 +2082,23 @@ b.
 
 jeder anderen Streitigkeit, die diesem Gericht durch Gesetz
 oder Verordnung zugewiesen wird.
+
+Angenommen in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss
+vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
+Aufgehoben in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss vom
+8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
+Aufgehoben in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss vom
+8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
+Aufgehoben in der Volksabstimmung vom 6. März 1960 (RG 146 52 67).
+Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
+Ursprünglich: III. Kapitel. Angenommen in der Volksabstimmung vom 26. Sept. 1999.
+Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 4 3529).
+
+31
+
+131.234
+
+Kantonsverfassungen
 
 Art. 140
 Wahl
@@ -2132,21 +2125,6 @@ stille Wahl durchgeführt.
 
 nehmer schweizerischer Nationalität, die mindestens 18 Jahre alt sind
 und während mindestens einem Jahr ihre berufliche Tätigkeit im
-109
-
-Aufgehoben in der Volksabstimmung vom 17. Mai 2009. Gewährleistungsbeschluss vom
-8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-110 Aufgehoben in der Volksabstimmung vom 6. März 1960 (RG 146 52 67).
-Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
-111 Ursprünglich: III. Kapitel. Angenommen in der Volksabstimmung vom 26. Sept. 1999.
-Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 4 3529).
-
-31
-
-131.234
-
-Kantonsverfassungen
-
 Kanton ausgeübt haben. Wählbar sind ausserdem ausländische Arbeitgeber und Arbeitnehmer, die ihre Berufstätigkeit seit mindestens zehn
 Jahren in der Schweiz und davon mindestens das letzte Jahr im Kanton
 ausgeübt haben.
@@ -2156,8 +2134,10 @@ gen für die Arbeitsrichter der Arbeitgeber und Arbeitnehmer. Es regelt
 ebenfalls die Organisation des gewerblichen Schiedsgerichts (Arbeitsgerichts).
 
 Neunter Titel A: Richterliche Gewalt
-Art. 141112
+Art. 141104
 Rechnungshof
+
+104
 
 1 Der
 
@@ -2167,7 +2147,19 @@ Institutionen, die Organisationen, welche Subventionen erhalten,
 sowie das Generalsekretariat des Verfassungsrates. Er entscheidet frei,
 welche Prüfungen er durchführt, und erstattet dem Staatsrat, dem
 Grossen Rat und der überprüften Institution Bericht; der Bericht wird
-veröffentlicht und kann Empfehlungen enthalten.113
+veröffentlicht und kann Empfehlungen enthalten.105
+
+Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
+vom 15. März 2007, mit Ausnahme der Bedingung des weltlichen Standes in Abs. 3
+(BBl 2007 2555, 2006 8785).
+105 Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
+vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 9 4467).
+
+32
+
+131.234
+
+Genf
 
 2 Der Rechnungshof wird vom Generalrat im Majorzsystem auf einer
 
@@ -2190,28 +2182,13 @@ Grossen Rat zur Genehmigung unterbreitet werden.
 7 Das Gesetz legt die Befugnisse des Rechnungshofs fest und bestimmt
 
 die Anzahl der Mitglieder; mindestens drei Mitglieder müssen vollamtlich tätig sein und mindestens ein stellvertretendes Mitglied ist
-112
-
-Angenommen in der Volksabstimmung vom 27. Nov. 2005. Gewährleistungsbeschluss
-vom 15. März 2007, mit Ausnahme der Bedingung des weltlichen Standes in Abs. 3
-(BBl 2007 2555, 2006 8785).
-113 Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
-vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 9 4467).
-
-32
-
-131.234
-
-Genf
-
 vorzusehen. Das Gesetz enthält Ausführungsregelungen zu diesem
 Artikel.
-Art. 142 und 143114
+Art. 142 und 143106
 
 Zehnter Titel: Organisation der Gemeinden
-I. Kapitel:
-Gemeinden und Gemeindebehörden
-Art. 144115
+I. Kapitel: Gemeinden und Gemeindebehörden
+Art. 144107
 Gemeindegrenzen
 
 Die Grenzen einer Gemeinde können nur durch Gesetz geändert werden, wobei ein zustimmender Beschluss über die Änderung durch das
@@ -2221,8 +2198,21 @@ Art. 145
 Wähler
 
 Niemand ist in mehr als einer Gemeinde oder einem Bezirke stimmberechtigt.
-Art. 146
 
+106
+
+Aufgehoben in der Volksabstimmung vom 26. Sept. 1999. Gewährleistungsbeschluss vom
+27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 4 3529).
+107 Angenommen in der Volksabstimmung vom 26. Nov. 2000. Gewährleistungsbeschluss
+vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 8 4879).
+
+33
+
+131.234
+
+Kantonsverfassungen
+
+Art. 146
 Verwaltung
 
 1 Die
@@ -2245,27 +2235,12 @@ Gemeinderäte
 2 Die austretenden Mitglieder des Gemeinderates sind sofort wieder
 
 wählbar.
-
-114
-
-Aufgehoben in der Volksabstimmung vom 26. Sept. 1999. Gewährleistungsbeschluss vom
-27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 4 3529).
-115 Angenommen in der Volksabstimmung vom 26. Nov. 2000. Gewährleistungsbeschluss
-vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 8 4879).
-
-33
-
-131.234
-
-Kantonsverfassungen
-
 Art. 148
+Wahl
+
 Die Mitglieder der Gemeinderäte werden in jeder Gemeinde nach
 Listenwahl durch eine Wahlversammlung, bestehend aus allein in der
 Gemeinde Wahlberechtigten gewählt:
-
-Wahl
-
 a.
 
 in den Gemeinden mit mehr als 800 Einwohnern nach dem
@@ -2291,9 +2266,15 @@ Art. 150
 Öffentlichkeit
 der Sitzungen
 
-Die Verhandlungen der Gemeinderäte sind öffentlich; sofern die Gemeinderäte es jedoch als erforderlich erachten, können die Verhandlungen unter Ausschluss der Öffentlichkeit stattfinden.
-Art. 151
+34
 
+Die Verhandlungen der Gemeinderäte sind öffentlich; sofern die Gemeinderäte es jedoch als erforderlich erachten, können die Verhandlungen unter Ausschluss der Öffentlichkeit stattfinden.
+
+131.234
+
+Genf
+
+Art. 151
 Rechte der
 Gemeindebeamten
 
@@ -2301,7 +2282,7 @@ Die Mitglieder der administrativen Räte, die Gemeindepräsidenten und
 Adjunkte, die dem Gemeinderat nicht angehören, haben in diesem
 beratende Stimme; ihnen steht das Vorschlagsrecht zu, dagegen sind
 sie nicht stimmberechtigt.
-Art. 152116
+Art. 152108
 
 Administrative
 Räte, Gemeindepräsidenten und
@@ -2315,25 +2296,12 @@ Art. 153
 Gesetzliche
 Ausführungsbestimmungen
 
-116
-
-34
-
 Das Gesetz setzt, unter Vorbehalt nachfolgender Bestimmungen, fest:
 a.
 
 die Bestimmungen über die Wahl, die Wählbarkeit und die
-Beeidigung der Mitglieder der administrativen Räte, der Ge-
+Beeidigung der Mitglieder der administrativen Räte, der Gemeindepräsidenten, Adjunkte und der Mitglieder der Gemeinderäte;
 
-Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
-325).
-
-131.234
-
-Genf
-
-meindepräsidenten, Adjunkte und der Mitglieder der Gemeinderäte;
 b.
 
 in welchen Fällen und von welcher Behörde die Mitglieder der
@@ -2351,7 +2319,7 @@ Art. 154
 Gemeinderat
 
 Die Stadt Genf hat einen Gemeinderat von 80 Mitgliedern.
-Art. 155117
+Art. 155109
 
 Administrativer
 Rat
@@ -2359,6 +2327,21 @@ Rat
 1 Mit der Verwaltung der Stadt Genf ist ein administrativer Rat von
 
 fünf Mitgliedern betraut, der von der Gesamtheit der Stimmberechtigten der Stadt Genf in einem Wahlkreis gewählt wird. Der administrative Rat verteilt die Geschäfte unter seinen Mitgliedern.
+
+108
+
+Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
+(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
+325).
+109 Angenommen in der Volksabstimmung vom 8. Dez. 1974. Gewährleistungsbeschluss vom
+18. Juni 1975 (BBl 1975 II 204 Art. 1 Ziff. 4, I 1625).
+
+35
+
+131.234
+
+Kantonsverfassungen
+
 2 Die
 
 Bestimmungen des ersten Kapitels über Wählbarkeit, Wahl,
@@ -2388,19 +2371,7 @@ und den von ihr abhängigen Institutionen unterhalten.
 
 chen Gewalt Verwaltungsräten von öffentlich-rechtlichen Institutionen,
 von Gesellschaften oder Stiftungen angehören, an denen der Bund, der
-
-117
-
-Angenommen in der Volksabstimmung vom 8. Dez. 1974. Gewährleistungsbeschluss vom
-18. Juni 1975 (BBl 1975 II 204 Art. 1 Ziff. 4, I 1625).
-
-35
-
-131.234
-
-Kantonsverfassungen
-
-Staat oder die Gemeinden im Sinne von Artikel 762 des Obligationenrechts118 interessiert sind.
+Staat oder die Gemeinden im Sinne von Artikel 762 des Obligationenrechts110 interessiert sind.
 7 Sie können auch Grossräte, Nationalräte oder Ständeräte sein. Jedoch
 
 dürfen unter ihnen höchstens zwei Grossräte, ein Nationalrat und ein
@@ -2423,7 +2394,20 @@ Zuständigkeiten
 1 Die Befugnisse des Gemeinderates und des administrativen Rates der
 
 Stadt werden durch ein Gesetz umschrieben.
-2 …119
+2 …111
+
+110
+111
+
+36
+
+SR 220
+Aufgehoben in der Volksabstimmung vom 13. Juni 1999. Gewährleistungsbeschluss vom
+14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 8 1107).
+
+131.234
+
+Genf
 
 Art. 157
 Ausgaben
@@ -2436,37 +2420,14 @@ von dieser getragen.
 diese Ausgaben dem Gemeinderat der Stadt zur Genehmigung zu
 unterbreiten.
 
-Zehnter Titel A:120
-
-Industrielle Betriebe von Genf
-
-Art. 158121
-Grundsätze –
-Zweck – Sitz
-
-118
-119
+Zehnter Titel A:112 Industrielle Betriebe von Genf
+Art. 158113
+Grundsätze.
+Zweck. Sitz
 
 1 Die Wasserversorgung und -verteilung sind ein Staatsmonopol, das
 
 durch die Industriellen Betriebe von Genf ausgeübt wird.
-
-SR 220
-Aufgehoben in der Volksabstimmung vom 13. Juni 1999. Gewährleistungsbeschluss vom
-14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 8 1107).
-120 Angenommen in der Volksabstimmung vom 23. Sept. 1973. Gewährleistungsbeschluss
-vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
-121 Angenommen in der Volksabstimmung vom 16. Dez. 2007. Gewährleistungsbeschluss
-vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 5, 2008 6053). Die Gewährleistung in
-Bezug auf Abs. 2 ist befristet bis zum 31. Dez. 2008, da er im Widerspruch zu
-bundesrechtlichen Bestimmungen steht, die am 1. Jan. 2009 in Kraft treten.
-
-36
-
-131.234
-
-Genf
-
 2 Die Stromversorgung und -verteilung sind ein Staatsmonopol, das
 
 durch die Industriellen Betriebe von Genf ausgeübt wird.
@@ -2483,42 +2444,21 @@ anbieten.
 4 Ihr Sitz befindet sich in Genf.
 5 Sie sind der Aufsicht des Staatsrates unterstellt.
 
-Art. 158 A122
+Art. 158 A114
 Dotationskapital
 
 1 Den Industriellen Betrieben wird ein Dotationskapital gewidmet. Das
 
 Gesetz bestimmt seine Höhe.
-2 Das
-
-Dotationskapital trägt jährliche Zinsen zu einem im Gesetz
-festgelegten Zinsfuss.
-
-3 Der Kanton trägt mit 55% zur Bildung des Dotationskapitals bei, die
-Stadt Genf mit 30% und die übrigen Gemeinden mit 15%, die unter
-ihnen im Verhältnis der Bevölkerung der einzelnen Gemeinden zur
-Gesamtbevölkerung aufgeteilt werden.
-4 Die Höhe der Beteiligungen dieser übrigen Gemeinden wird vom
-
-Staatsrat beschlossen.
-5 Wird das Dotationskapital erhöht, so wird die neue Aufteilung nach
-
-den gleichen Grundsätzen vorgenommen. Jedenfalls können die Anteile an der den übrigen Genfer Gemeinden ohne Genf zugewiesenen
-Beteiligung von 15% nicht vermindert werden.
-Art. 158 B123
-Eigentum.
-Verantwortlichkeit
-
-1 Die Industriellen Betriebe sind Eigentümer der Güter und Inhaber der
-
-Rechte, die ihnen für ihre Aufgabe gewidmet sind, unter Vorbehalt der
-Grundstücke und der Anlage von Cheneviers, derjenigen der Kanalisa-
-
-122
+112
 
 Angenommen in der Volksabstimmung vom 23. Sept. 1973. Gewährleistungsbeschluss
 vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
-123 Angenommen in der Volksabstimmung vom 23. Sept. 1973. Gewährleistungsbeschluss
+113 Angenommen in der Volksabstimmung vom 16. Dez. 2007. Gewährleistungsbeschluss
+vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 5, 2008 6053). Die Gewährleistung in
+Bezug auf Abs. 2 ist befristet bis zum 31. Dez. 2008, da er im Widerspruch zu
+bundesrechtlichen Bestimmungen steht, die am 1. Jan. 2009 in Kraft treten.
+114 Angenommen in der Volksabstimmung vom 23. Sept. 1973. Gewährleistungsbeschluss
 vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
 
 37
@@ -2527,13 +2467,37 @@ vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
 
 Kantonsverfassungen
 
-tions- und Kläranlagen sowie derjenigen der Anlage zur Grundwasseranreicherung des Genevois. Sie haften persönlich und ausschliesslich
-für ihre Schulden und Verpflichtungen.124
+2 Das
+
+Dotationskapital trägt jährliche Zinsen zu einem im Gesetz
+festgelegten Zinsfuss.
+
+3 Der Kanton trägt mit 55 Prozent zur Bildung des Dotationskapitals
+
+bei, die Stadt Genf mit 30 Prozent und die übrigen Gemeinden mit 15
+Prozent, die unter ihnen im Verhältnis der Bevölkerung der einzelnen
+Gemeinden zur Gesamtbevölkerung aufgeteilt werden.
+4 Die Höhe der Beteiligungen dieser übrigen Gemeinden wird vom
+
+Staatsrat beschlossen.
+5 Wird das Dotationskapital erhöht, so wird die neue Aufteilung nach
+
+den gleichen Grundsätzen vorgenommen. Jedenfalls können die Anteile an der den übrigen Genfer Gemeinden ohne Genf zugewiesenen
+Beteiligung von 15 Prozent nicht vermindert werden.
+Art. 158 B115
+Eigentum.
+Verantwortlichkeit
+
+1 Die Industriellen Betriebe sind Eigentümer der Güter und Inhaber der
+
+Rechte, die ihnen für ihre Aufgabe gewidmet sind, unter Vorbehalt der
+Grundstücke und der Anlage von Cheneviers, derjenigen der Kanalisations- und Kläranlagen sowie derjenigen der Anlage zur Grundwasseranreicherung des Genevois. Sie haften persönlich und ausschliesslich
+für ihre Schulden und Verpflichtungen.116
 2 Im Falle der Beendigung der Widmung wegen Auflösung der Indus-
 
 triellen Betriebe fällt das Nettoergebnis der Liquidation an den Kanton, die Stadt Genf und die übrigen Genfer Gemeinden im Verhältnis
 ihrer Anteile am Dotationskapital.
-Art. 158 C125
+Art. 158 C117
 Benutzung von
 Gemeingut und
 Abgaben
@@ -2544,12 +2508,29 @@ gut für die Einrichtung ihrer Transport- und Verteilungsnetze benützen.
 2 Das Gesetz regelt die Voraussetzungen der Benutzung und die Be-
 
 rechnungsweise der Abgaben näher.
-Art. 159126
+Art. 159118
 Organisation
 
-Die Organisation der Versorgungsbetriebe wird im Gesetz geregelt.
-Art. 160127
+115
 
+Die Organisation der Versorgungsbetriebe wird im Gesetz geregelt.
+
+Angenommen in der Volksabstimmung vom 23. Sept. 1973. Gewährleistungsbeschluss
+vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
+116 Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
+vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 5, 2008 6053).
+117 Angenommen in der Volksabstimmung vom 23. Sept. 1973. Gewährleistungsbeschluss
+vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
+118 Angenommen in der Volksabstimmung vom 27. Sept. 1998. Gewährleistungsbeschluss
+vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
+
+38
+
+131.234
+
+Genf
+
+Art. 160119
 Genehmigungsrecht des
 Grossen Rates
 und des Staatsrates
@@ -2572,8 +2553,6 @@ c.
 
 2 Der Genehmigung durch den Staatsrat unterliegen:
 
-124
-
 a.
 
 die Verkaufstarife und die Bedingungen der Abonnementsverträge;
@@ -2590,21 +2569,6 @@ d.
 
 Geldaufnahme von einer Höhe oder Dauer, die die im Gesetz
 festgelegten Grenzen übersteigt;
-
-Angenommen in der Volksabstimmung vom 17. Juni 2007. Gewährleistungsbeschluss
-vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 5, 2008 6053).
-125 Angenommen in der Volksabstimmung vom 23. Sept. 1973. Gewährleistungsbeschluss
-vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
-126 Angenommen in der Volksabstimmung vom 27. Sept. 1998. Gewährleistungsbeschluss
-vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
-127 Angenommen in der Volksabstimmung vom 23. Sept. 1973. Gewährleistungsbeschluss
-vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
-
-38
-
-131.234
-
-Genf
 
 e.
 
@@ -2623,19 +2587,30 @@ h.
 die Ernennung in vom Personalreglement vorgesehene höhere
 Stellungen der Verwaltung.
 
-Zehnter Titel B:
-Verkehr128
-I. Kapitel:129 Freiheit der Wahl des Verkehrsmittels
+Zehnter Titel B: Verkehr120
+I. Kapitel:121 Freiheit der Wahl des Verkehrsmittels
 Art. 160 A
 Wahl des
 Verkehrsmittels
 
 Die individuelle Freiheit der Wahl des Verkehrsmittels ist gewährleistet.
 
-II. Kapitel:130
+119
 
-Privatverkehr
+Angenommen in der Volksabstimmung vom 23. Sept. 1973. Gewährleistungsbeschluss
+vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
+120 Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
+121 Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
 
+39
+
+131.234
+
+Kantonsverfassungen
+
+II. Kapitel:122 Privatverkehr
 Art. 160 B
 Grundsätze, Ziel, 1 Das Strassenverkehrsnetz der Gemeinden und des Kantons ist innerMittel
 
@@ -2652,34 +2627,15 @@ zu gestalten und auszubauen, dass ein möglichst flüssiger Privatverkehr sowie 
 3 Das in Absatz 2 genannte Ziel ist auf folgende Weise zu verwirkli-
 
 chen:
-a. und b. …131
-
-128
-
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
-129 Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
-130 Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
-131 Diese Bst. wurden mit Beschluss des Grossen Rates vom 17.03.2000 für ungültig erklärt,
-die gegen diesen Beschluss erhobene Beschwerde wurde mit Bundesgerichtsurteil vom
-26.01.2001 abgewiesen.
-
-39
-
-131.234
-
-Kantonsverfassungen
-
+a. und b. …123
 c.
 
 das Parkieren von Automobilen ist in einer Weise zu ordnen,
 welche den besonderen Bedürfnissen der verschiedenen Arten
 von Benutzern entspricht.
 
-III. Kapitel: Öffentlicher Verkehr132
-Art. 160 C133
+III. Kapitel: Öffentlicher Verkehr124
+Art. 160 C125
 Organisation und 1 Der Staat trifft innert der Schranken des Bundesrechts die zur OrgaEntwicklung.
 Ziel. Anstalt des nisation und zur Entwicklung des Liniennetzes der öffentlichen Veröffentlichen
 kehrsbetriebe nötigen Massnahmen.
@@ -2692,6 +2648,24 @@ Ausführungsder Staat die Benutzung des umweltschonenden öffentlichen Verkehrs
 bestimmungen
 
 im Sinne einer Ergänzung der verschiedenen Arten der Fortbewegung.
+
+122
+
+Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
+123 Diese Bst. wurden mit Beschluss des Grossen Rates vom 17.03.2000 für ungültig erklärt,
+die gegen diesen Beschluss erhobene Beschwerde wurde mit Bundesgerichtsurteil vom
+26.01.2001 abgewiesen.
+124 Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
+24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
+125 Ursprünglich Art. 160 A. Angenommen in der Volksabstimmung vom 10. März 1996.
+Gewährleistungsbeschluss vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 6, I 1393).
+
+40
+
+131.234
+
+Genf
 
 3 Eine Anstalt des öffentlichen Rechts ist mit der Betriebsführung der
 
@@ -2710,35 +2684,16 @@ Rates. Das Referendum kann gegen das entsprechende Gesetz, welches die Beiträge
 
 6 Das Gesetz regelt den Vollzug dieses Titels.
 
-Zehnter Titel C:134
-
-Umweltschutz
-
+Zehnter Titel C:126 Umweltschutz
 Art. 160 D
 Grundsatz.
 Mittel. Mitwirkung
-
-132
 
 1 Der Staat sorgt dafür, dass das Gleichgewicht zwischen den Erfor-
 
 dernissen des wirtschaftlichen und sozialen Lebens und der Erhaltung
 des natürlichen Lebensraumes aufrechterhalten wird, und dass eine
 gesunde Umwelt und eine gute Lebensqualität gewahrt wird.
-
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
-133 Ursprünglich Art. 160 A. Angenommen in der Volksabstimmung vom 10. März 1996.
-Gewährleistungsbeschluss vom 5. Juni 1997 (BBl 1997 III 955 Art. 1 Ziff. 6, I 1393).
-134 Ursprünglich Art. 160 B. Angenommen in der Volksabstimmung vom 7. März 1982.
-Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 4 765).
-
-40
-
-131.234
-
-Genf
-
 2 Er schützt im besonderen die Tier- und Pflanzenwelt, den Wald und
 
 die Landschaft. Er bekämpft die Schädigungen und die Verschmutzungen, die den Menschen und seine Umwelt, die Luft, das Wasser
@@ -2749,8 +2704,22 @@ und den Boden bedrohen.
 Politik bereit; er überwacht im Besonderen die Entwicklung der Umwelt.
 5 Er sorgt insbesondere für:
 
-a.135 die Koordination der Tätigkeit der Stellen, die mit dem Schutz
+a.127 die Koordination der Tätigkeit der Stellen, die mit dem Schutz
 des Wassers, der Luft, des Bodens und des Untergrundes gegen Verschmutzungen sowie mit der Bewirtschaftung von Abfällen und der Bekämpfung von Lärm, Energie- und Rohstoffverschwendung beauftragt sind;
+
+126
+
+Ursprünglich Art. 160 B. Angenommen in der Volksabstimmung vom 7. März 1982.
+Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 4 765).
+127 Angenommen in der Volksabstimmung vom 26. Nov. 2000. Gewährleistungsbeschluss
+vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 8 4879).
+
+41
+
+131.234
+
+Kantonsverfassungen
+
 b.
 
 die Abklärung, ob die Projekte von Bauten und Anlagen den
@@ -2761,10 +2730,7 @@ des Bodens und des sparsamen Energieverbrauchs entsprechen.
 
 gegebenenfalls an den getroffenen Massnahmen beteiligen.
 
-Zehnter Titel D:136
-
-Energie
-
+Zehnter Titel D:128 Energie
 Art. 160 E
 Grundsätze
 
@@ -2780,45 +2746,37 @@ Zuständigkeiten verwirklicht.
 
 a.
 
+128
+
+42
+
 im Immobiliensektor:
 1. durch den Erlass spezifischer Normen über den Energieverbrauch, wie zum Beispiel den Energieverbrauch pro
 geheizten m3 und pro Jahr,
+2. durch Vorschriften und Förderungsmassnahmen, die einen
+tiefen spezifischen Verbrauch gewährleisten,
+3. durch Vorschriften und Förderungsmassnahmen, welche
+die Wärmedämmung und die Wirkungsgradverbesserung
+von Anlagen für Heizung, Warmwasseraufbereitung und
+Lüftung in allen Gebäuden sowie die Wärmerückgewinnung begünstigen,
+4. durch eine adäquate Kostenverteilung beim Wärmeverbrauch, insbesondere durch individuelle Heizkostenabrechnung in allen Gebäuden und durch individuelle
+Heiz- und Warmwasserkostenabrechnung in neuen oder
+einer grösseren Renovation unterzogenen Gebäuden,
+5. durch Einführung eines Ausnahmebewilligungsverfahrens
+oder eines Verbots für Klimaanlagen,
 
-135
-
-Angenommen in der Volksabstimmung vom 26. Nov. 2000. Gewährleistungsbeschluss
-vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 8 4879).
-136 Ursprünglich Art. 160 C. Angenommen in der Volksabstimmung vom 7. Dez. 1986.
+Ursprünglich Art. 160 C. Angenommen in der Volksabstimmung vom 7. Dez. 1986.
 Gewährleistungsbeschluss vom 20. Juni 1988 unter dem Vorbehalt, dass Art. 160 C Abs. 5
 in Übereinstimmung mit Art. 24quinquies BV und der darauf gestützten Bundesgesetzgebung anzuwenden ist (BBl 1988 II 1159 I 249; BS 1 3). Siehe heute die Bundesverfassung vom 18. April 1999 (SR 101).
 
-41
-
 131.234
 
-Kantonsverfassungen
+Genf
 
-2.
-3.
-
-4.
-
-5.
 6.
 
 7.
 
-durch Vorschriften und Förderungsmassnahmen, die einen
-tiefen spezifischen Verbrauch gewährleisten,
-durch Vorschriften und Förderungsmassnahmen, welche
-die Wärmedämmung und die Wirkungsgradverbesserung
-von Anlagen für Heizung, Warmwasseraufbereitung und
-Lüftung in allen Gebäuden sowie die Wärmerückgewinnung begünstigen,
-durch eine adäquate Kostenverteilung beim Wärmeverbrauch, insbesondere durch individuelle Heizkostenabrechnung in allen Gebäuden und durch individuelle
-Heiz- und Warmwasserkostenabrechnung in neuen oder
-einer grösseren Renovation unterzogenen Gebäuden,
-durch Einführung eines Ausnahmebewilligungsverfahrens
-oder eines Verbots für Klimaanlagen,
 durch Vorschriften über die rationelle Verwendung von
 Primärenergie, insbesondere durch die Einführung eines
 Ausnahmebewilligungsverfahrens oder eines Verbots für
@@ -2856,12 +2814,6 @@ Grundsätzen entspricht.
 
 4 Erneuerbare Energiequellen sind insbesondere zu entwickeln:
 
-42
-
-131.234
-
-Genf
-
 a.
 
 durch die Förderung von Einrichtungen, die solche Energiequellen nutzen, sowie durch Massnahmen im Bauwesen und
@@ -2879,9 +2831,12 @@ durch die Berücksichtigung erneuerbarer. Energiequellen bei
 der Fernheizung, insbesondere im Hinblick auf Temperatur
 und Dimensionierung des Netzes,
 
-d.
+d. durch die Förderung von Forschung und Versuchen im Bereiche der erneuerbaren Energiequellen.
+43
 
-durch die Förderung von Forschung und Versuchen im Bereiche der erneuerbaren Energiequellen.
+131.234
+
+Kantonsverfassungen
 
 5 Die kantonalen Behörden wenden sich mit allen ihnen zur Verfügung
 
@@ -2898,13 +2853,15 @@ Rechts sind in der Ausübung gesellschaftlicher Rechte an die Ziele
 dieses Artikels gebunden.
 7 Das Gesetz regelt alles, was den Vollzug dieses Artikels anbelangt.
 
-Zehnter Titel E:137
+Zehnter Titel E:129
 Wohnungswesen sowie Schutz der Mieter und Bewohner
 Art. 160 F
 Obligatorisches
 Referendum
 
-137
+129
+
+44
 
 Zur Durchsetzung des Volkswillens und zur Gewährleistung der Wirkungen des in der Vergangenheit ausgeübten Initiativrechts muss jede
 Änderung der nachstehenden Gesetze, die vom Volk aufgrund einer
@@ -2913,16 +2870,6 @@ Rückzugs einer Volksinitiative erlassen worden sind, obligatorisch
 dem Volk zur Abstimmung unterbreitet werden. Es handelt sich um
 die folgenden Gesetze in der Fassung am Tage der Einreichung der
 Volksinitiative, die dem vorliegenden Artikel zugrunde liegt:
-
-Angenommen in der Volksabstimmung vom 24. Sept. 2006. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
-
-43
-
-131.234
-
-Kantonsverfassungen
-
 a.
 
 das Gesetz vom 4. Dezember 1977 zur Änderung verschiedener Gesetze betreffend das Mietgericht, nämlich die Artikel 29,
@@ -2941,6 +2888,13 @@ das allgemeine Gesetz vom 4. Dezember 1977 über das Wohnungswesen und den Miete
 d.
 
 das Gesetz vom 25. Januar 1996 über den Abbruch, den Umbau und die Renovation von Wohnhäusern (Unterstützungsmassnahmen zugunsten der Mieter und der Beschäftigung);
+
+Angenommen in der Volksabstimmung vom 24. Sept. 2006. Gewährleistungsbeschluss
+vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
+
+131.234
+
+Genf
 
 e.
 
@@ -2980,15 +2934,9 @@ gemeinschaftlich mit dem Staate zu bestreiten.
 Art. 163
 Religionsunterricht
 
-44
-
 Der Religionsunterricht wird, im Interesse des Zutritts aller Kinder zu
 den verschiedenen öffentlichen Unterrichtsanstalten des Kantons, von
 den andern Lehrfächern abgesondert.
-
-131.234
-
-Genf
 
 Zwölfter Titel: Kirchenwesen
 Art. 164
@@ -3007,10 +2955,16 @@ Kirchen
 
 1 Die Kulte können ausgeübt werden und die Kirchen können sich
 
-organisieren kraft der Vereins- und Versammlungsfreiheit. Ihre Anhänger haben sich den allgemeinen Gesetzen, sowie den Polizeireglementen über die öffentlichen Kultushandlungen zu fügen.
+organisieren kraft der Vereins- und Versammlungsfreiheit. Ihre An45
+
+131.234
+
+Kantonsverfassungen
+
+hänger haben sich den allgemeinen Gesetzen, sowie den Polizeireglementen über die öffentlichen Kultushandlungen zu fügen.
 2 Die Kirchen können, gemäss den Vorschriften des schweizerischen
 
-Obligationenrechts138, die juristische Persönlichkeit mit allen ihren
+Obligationenrechts130, die juristische Persönlichkeit mit allen ihren
 rechtlichen Folgen erwerben. Sie können sich als Stiftungen organisieren.
 Art. 166
 Religiöse Bauten 1 Die Tempel, Kirchen, Klöster und Pfarrhäuser, welche Gemeinde-
@@ -3034,29 +2988,31 @@ Kirche St-Pierre
 Die Kirche St-Pierre bleibt dem protestantischen Kultus gewidmet.
 Der Staat wird auch in Zukunft über sie für nationale Feierlichkeiten
 verfügen können, selbst im Fall, dass das Eigentumsrecht an ihr gemäss Art. 166 dieses Gesetzes übertragen werden sollte.
-138
 
-SR 220
-
-45
-
-131.234
-
-Kantonsverfassungen
-
-Dreizehnter Titel:
-
-Öffentliche Fürsorge
-
-Art. 168139
+Dreizehnter Titel: Öffentliche Fürsorge
+Art. 168131
 Grundsatz und
 verantwortliche
 Behörde
+
+130
+131
+
+46
 
 1 Die öffentliche Fürsorge ist dazu bestimmt. Personen zu unterstützen,
 
 die soziale Schwierigkeiten haben oder denen die notwendigen Mittel
 zur Befriedigung ihrer unentbehrlichen Bedürfnisse fehlen.
+
+SR 220
+Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+
+131.234
+
+Genf
+
 2 Sie ist subsidiär gegenüber anderen eidgenössischen, kantonalen oder
 
 kommunalen Sozialleistungen und gegenüber denen der Sozialversicherungen.
@@ -3064,7 +3020,7 @@ kommunalen Sozialleistungen und gegenüber denen der Sozialversicherungen.
 
 Aufsicht des Staatsrates und im Besonderen unter der Kontrolle der
 Departemente, die er damit beauftragt.
-Art. 169140
+Art. 169132
 Organe
 
 Die mit der öffentlichen Fürsorge beauftragten Organe sind:
@@ -3076,7 +3032,7 @@ b.
 
 andere öffentliche oder private Organe, denen das Gesetz solche Aufgaben überträgt.
 
-Art. 170141
+Art. 170133
 Hospice général
 
 1 Das
@@ -3092,40 +3048,40 @@ entzogen werden und müssen von denen des Staates getrennt bleiben.
 
 ändern ihm anfallenden Mittel sind für die soziale Unterstützung und
 Hilfe bestimmt.
-Art. 170 A142
+Art. 170 A134
 Deckung des
 Defizits
-
-139
 
 Das Defizit der mit der öffentlichen Fürsorge beauftragten Organe
 wird durch einen jährlich im Staatsvoranschlag auszuweisenden Kredit
 gedeckt.
+Art. 170 B135
 
-Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-140 Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-141 Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-142 Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-
-46
-
-131.234
-
-Genf
-
-Art. 170 B143
 Ausführungsgesetzgebung
 
 Das Gesetz regelt alles, was die Anwendung dieses Titels anbelangt.
 
+132
+
+Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+133 Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+134 Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+135 Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+
+47
+
+131.234
+
+Kantonsverfassungen
+
 Dreizehnter Titel A:
 Medizinische Versorgung und öffentliche medizinische
-Einrichtungen144
-Art. 171145
+Einrichtungen136
+Art. 171137
 Grundsatz und
 verantwortliche
 Behörde
@@ -3141,13 +3097,13 @@ Zusammenarbeit werden durch das Gesetz umschrieben.
 
 öffentlichen medizinischen Einrichtungen stehen unter der
 allgemeinen Leitung und der Aufsicht des Staatsrates und im Besonderen unter der Kontrolle der Departemente, die er damit beauftragt.
-Art. 172146
+Art. 172138
 
 Institutionen
 
 Die öffentlichen medizinischen Einrichtungen werden durch das
 Gesetz umschrieben.
-Art. 173147
+Art. 173139
 
 Verwaltung.
 Deckung des
@@ -3166,38 +3122,32 @@ von denen des Staates getrennt bleiben.
 
 Betriebsdefizit der öffentlichen medizinischen Einrichtungen
 wird durch eine jährlich im Staatsvoranschlag auszuweisende Subvention gedeckt.
-
-143
-144
-145
-146
-147
-
-Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
-vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
-
-47
-
-131.234
-
-Kantonsverfassungen
-
 Art. 174
+
 Ausführungsgesetzgebung
+
+136
 
 Das Gesetz regelt alles, was die Anwendung dieses Titels anbelangt.
 
+Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+137 Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+138 Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+139 Angenommen in der Volksabstimmung vom 15. Juni 1980. Gewährleistungsbeschluss
+vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III 1137).
+
+48
+
+131.234
+
+Genf
+
 Vierzehnter Titel:
 Verschiedene Bestimmungen
-Art. 174 A148
+Art. 174 A140
 Haushaltsführung
 
 1 Die
@@ -3219,7 +3169,7 @@ staatliche Leistung oder Subvention muss auf einer Rechtsgrundlage beruhen.
 
 die von ihm gewährten Subventionen wirksam, notwendig und finanziell tragbar sind. Er verzichtet auf Leistungen und Subventionen, die
 diesen Erfordernissen nicht entsprechen.
-Art. 174 B149
+Art. 174 B141
 Verwaltungsorganisation
 
 1 Die Verwaltung des Kantons Genf und der Gemeinden ist funktionell
@@ -3231,9 +3181,6 @@ ganz allgemein Ausgaben vermieden werden, welche in keinem Verhältnis zum anges
 
 es als notwendig erachtet einen Treuhänder, welcher eine umfassende
 oder bereichsweise Prüfung (Audit) vornimmt, um
-
-148
-
 a.
 
 zu untersuchen, ob die Struktur den in Absatz l genannten Kriterien entspricht;
@@ -3241,17 +3188,6 @@ zu untersuchen, ob die Struktur den in Absatz l genannten Kriterien entspricht;
 b.
 
 zu prüfen, ob die Verwaltungskosten der Bedeutung des Vorhabens entsprechen;
-
-Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
-149 Ursprünglich 174 A. Angenommen in der Volksabstimmung vom 25. Juni 1995.
-Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 7, I 1301).
-
-48
-
-131.234
-
-Genf
 
 c.
 
@@ -3261,6 +3197,19 @@ d.
 
 zu ermitteln, ob eine bestimmte Staatsaufgabe kostengünstiger
 von einem Privatunternehmen erfüllt werden könnte.
+
+140
+
+Angenommen in der Volksabstimmung vom 30. Nov. 2008. Gewährleistungsbeschluss
+vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
+141 Ursprünglich 174 A. Angenommen in der Volksabstimmung vom 25. Juni 1995.
+Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 7, I 1301).
+
+49
+
+131.234
+
+Kantonsverfassungen
 
 3 Die Beamten sind gegenüber dem Treuhänder vom Amtsgeheimnis
 
@@ -3295,7 +3244,7 @@ Begutachtung des Staatsrates entscheidet.
 
 2 Diese Bewilligung ist jederzeit widerruflich.
 
-Art. 177150
+Art. 177142
 Genfer
 Kantonalbank
 
@@ -3307,24 +3256,24 @@ geschaffen wurde, ist eine öffentlichrechtliche Aktiengesellschaft.
 2 Das Hauptziel der Genfer Kantonalbank ist die Unterstützung der
 
 wirtschaftlichen Entwicklung des Kantons und der Region.
-
-150
-
-Angenommen in der Volksabstimmung vom 6. Juni 1993. Gewährleistungsbeschluss vom
-9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-
-49
-
-131.234
-
-Kantonsverfassungen
-
 3 Der Kanton und die Gemeinden haben die Mehrheit der Aktienstim-
 
 men der Bank.
 4 Das Gesetz und die Statuten regeln die Organisation und die Tätig-
 
 keiten der Bank.
+
+142
+
+50
+
+Angenommen in der Volksabstimmung vom 6. Juni 1993. Gewährleistungsbeschluss vom
+9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
+
+131.234
+
+Genf
+
 Art. 178
 Ausländische
 Titel und Orden
@@ -3337,7 +3286,7 @@ Pensionen annehmen.
 2 Den Mitgliedern des Grossen Rates wird diese Erlaubnis von ihm
 
 selbst, den öffentlichen Angestellten und Beamten vom Staatsrat erteilt.
-Art. 178 A151
+Art. 178 A143
 Jagd
 
 1 Die Jagd auf Säugetiere und Vögel ist in allen ihren Ausgestaltungen
@@ -3347,7 +3296,7 @@ auf dem gesamten Gebiet des Kantons Genf verboten.
 
 vereinigungen gebildeten Kommission hin kann der Staatsrat das
 Verbot aufheben, um eine Selektion und einen besseren Gesundheitszustand der Tierwelt sicherzustellen oder um schädliche Arten auszumerzen.
-Art. 178 B152
+Art. 178 B144
 Schutz der
 öffentlichen
 Hygiene und der
@@ -3368,27 +3317,27 @@ Räumen zu rauchen, besonders in solchen, für die eine Betriebsbewilligung erfo
 
 a.
 
-151
-
 alle Gebäude oder öffentlichen Räume des Staates, der Gemeinden sowie aller anderen Institutionen mit öffentlichem
 Charakter;
-
-Angenommen in der Volksabstimmung vom 19. Mai 1974. Gewährleistungsbeschluss
-vom 17. Dez. 1976 (BBl 1976 III 1547 Art. 1 Ziff. 6 1021).
-152 Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
-vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 4 1191).
-
-50
-
-131.234
-
-Genf
 
 b.
 
 alle öffentlich zugänglichen Gebäude oder Räume, namentlich
 solche, die folgenden Zwecken dienen: medizinische Versorgung, Pflege in Spitälern oder anderen Gesundheitseinrichtungen, Kultur, Erholung, Sport, Bildung, Freizeit, Begegnung,
 Ausstellungen;
+
+143
+
+Angenommen in der Volksabstimmung vom 19. Mai 1974. Gewährleistungsbeschluss
+vom 17. Dez. 1976 (BBl 1976 III 1547 Art. 1 Ziff. 6 1021).
+144 Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
+vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 4 1191).
+
+51
+
+131.234
+
+Kantonsverfassungen
 
 c.
 
@@ -3404,7 +3353,7 @@ e.
 
 andere öffentlich zugängliche Räume, die das Gesetz vorsieht.
 
-Art. 178 C153
+Art. 178 C145
 Gefährliche
 Hunde. Verbote
 und Sicherheitsmassnahmen
@@ -3436,28 +3385,24 @@ Tieres nach sich. Die zuständige Behörde kann Beschwerden, die
 gegen solche Massnahmen eingereicht werden, die aufschiebende
 Wirkung entziehen; die Massnahmen sind auch anwendbar auf grosse
 Hunde im Sinne von Absatz 3, die nicht Gegenstand einer Haltebewilligung sind.
-
-153
-
-Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
-vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 4 1191).
-
-51
-
-131.234
-
-Kantonsverfassungen
-
 6 Der
 
 Vollzug der Bestimmungen dieses Artikels wird einer vom
 Staatsrat bezeichneten Behörde übertragen; diese muss dem Grossen
 Rat jährlich einen Tätigkeitsbericht erstatten.
 
-Fünfzehnter Titel:
+145
 
-Revisionsverfahren
+52
 
+Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
+vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 4 1191).
+
+131.234
+
+Genf
+
+Fünfzehnter Titel: Revisionsverfahren
 Art. 179
 Verfahren
 
@@ -3469,18 +3414,13 @@ durchberaten und genehmigt werden.
 3 Über Annahme oder Verwerfung entscheidet die absolute Mehrheit
 
 der Stimmenden.
-Art. 180154
+Art. 180146
 
-Sechzehnter Titel:
-
-Schlussbestimmungen
-
+Sechzehnter Titel: Schlussbestimmungen
 Art. 181
 Aufhebungsklausel
 
-154
-
-52
+146
 
 Aufgehoben sind folgende Verfassungsgesetze:
 a.
@@ -3522,17 +3462,19 @@ h.
 vom 6. Juni 1891 über das Recht der Initiative vom 17. Juni
 1905;
 
-Aufgehoben in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss vom
-9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
-
-131.234
-
-Genf
-
 i.
 
 betreffend die Abschaffung des Kulturbudgets vom 15. Juni
 1907;
+
+Aufgehoben in der Volksabstimmung vom 7. März 1993. Gewährleistungsbeschluss vom
+9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6, 1993 IV 465).
+
+53
+
+131.234
+
+Kantonsverfassungen
 
 j.
 
@@ -3553,7 +3495,7 @@ l.
 Ständerat und Ersetzung durch neue Bestimmungen, vom 9.
 Mai 1931.
 
-Art. 182155
+Art. 182147
 Übergangsbestimmungen
 
 1 Die Aufhebung von Artikel 156 Absatz 2 tritt erst in Kraft, wenn das
@@ -3567,30 +3509,14 @@ der dem Artikel 160 F zugrunde liegenden Einreichung der Initiative
 und dem Inkrafttreten dieses Artikels angenommen worden sind, sind
 innerhalb von vier Monaten nach der Annahme der Initiative dem
 obligatorischen Referendum zu unterstellen. Andernfalls werden sie
-von Rechts wegen ungültig.156
+von Rechts wegen ungültig.148
 3 Führt die in Absatz 2 vorgesehene Volksabstimmung zu einer Ungül-
 
 tigkeit der Gesetzesänderung, so tritt sie am Abstimmungsdatum in
 Kraft. Sie findet auf die hängigen Verfahren vor den Verwaltungsbehörden Anwendung sowie auf die noch nicht in Kraft getretenen
 Verfügungen, namentlich auf solche in Beschwerdesachen. Gleiches
 gilt für den Fall der Ungültigkeit einer Gesetzesänderung von Rechts
-wegen.157
-
-155
-
-Angenommen in der Volksabstimmung vom 13. Juni 1999. Gewährleistungsbeschluss
-vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 8, 1107).
-156 Angenommen in der Volksabstimmung vom 24. Sept. 2006. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
-157 Angenommen in der Volksabstimmung vom 24. Sept. 2006. Gewährleistungsbeschluss
-vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
-
-53
-
-131.234
-
-Kantonsverfassungen
-
+wegen.149
 4 Das Verbot gefährlicher Hunde im Sinne von Artikel 178 C Absät-
 
 ze 1 und 2 gilt nicht für Tiere, die sich schon vor dessen Annahme
@@ -3598,13 +3524,27 @@ durch das Volk rechtmässig im Kantonsgebiet befunden haben. Nach
 dem Inkrafttreten des Verbots müssen die Halter von Hunden im Sinne
 der Absätze 1–3 diese Tiere jedoch der zuständigen Behörde melden
 und innerhalb eines Jahres eine Haltebewilligung im Sinne von Absatz 3 erlangen. Überdies müssen Hunde nach den Absätzen 1 und 2
+147
+
+Angenommen in der Volksabstimmung vom 13. Juni 1999. Gewährleistungsbeschluss
+vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 8, 1107).
+148 Angenommen in der Volksabstimmung vom 24. Sept. 2006. Gewährleistungsbeschluss
+vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
+149 Angenommen in der Volksabstimmung vom 24. Sept. 2006. Gewährleistungsbeschluss
+vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
+
+54
+
+Genf
+
+131.234
 an der Leine geführt und mit einem Maulkorb versehen werden, wenn
 sie nicht eingesperrt sind, und müssen kastriert oder sterilisiert werden,
-damit sie sich nicht fortpflanzen können.158
+damit sie sich nicht fortpflanzen können.150
 5 Artikel 106 Absatz 1 Buchstabe c gilt erstmals für die erste Er-
 
 neuerungswahl des Staatsrates, die auf die Annahme dieses Artikels
-folgt.159
+folgt.151
 6 Die Übergangsbestimmungen im Gesetz vom 9. Oktober 2009 über
 
 die Gerichtsorganisation, welche die richterlichen Behörden betreffen,
@@ -3612,26 +3552,26 @@ können, in dem zu diesem Zeitpunkt gültigen Wortlaut, vorsehen, dass
 Magistratspersonen der richterlichen Gewalt, in Abweichung vom
 verfassungsmässigen Grundsatz der Wahl durch den Generalrat, vom
 Grossen Rat gewählt werden oder rechtmässig in ihrem Amt verbleiben oder einer anderen richterlichen Behörde zugewiesen werden
-können.160
+können.152
 
-158
+150
 
 Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
 vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 4 1191).
-159 Angenommen in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss
+151 Angenommen in der Volksabstimmung vom 8. Febr. 2009. Gewährleistungsbeschluss
 vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
-160 Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
+152 Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
 vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 9 4467).
 
-54
+55
 
 131.234
 
-Genf
+Kantonsverfassungen
 
 Verfassungsgesetz vom 4. Mai 2007
 zur Änderung der Verfassung der Republik und des Kantons
-Genf (Eine neue Verfassung für Genf) (A 2 01)161
+Genf (Eine neue Verfassung für Genf) (A 2 01)153
 
 Einziger Artikel
 Die Verfassung der Republik und des Kantons Genf vom 24. Mai 1847
@@ -3660,7 +3600,9 @@ Art. 4
 
 Wahl
 
-161
+153
+
+56
 
 Für die Wahl des Verfassungsrates gelten die Vorschriften für die
 Wahl des Grossen Rates, unter Vorbehalt der nachfolgenden Bestimmungen:
@@ -3688,11 +3630,9 @@ Scheitern der Totalrevision.
 Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
 vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 4, 2010 7945).
 
-55
-
 131.234
 
-Kantonsverfassungen
+Genf
 
 Art. 5
 Konstituierende
@@ -3750,11 +3690,11 @@ Berichte zu einzelnen Punkten verlangen.
 
 den Fortschritt der Arbeiten.
 
-56
+57
 
 131.234
 
-Genf
+Kantonsverfassungen
 
 Art. 9
 Stellung des
@@ -3787,11 +3727,11 @@ in Kraft.
 
 Scheitern der Totalrevision ausser Kraft.
 
-57
+58
 
 131.234
 
-Kantonsverfassungen
+Genf
 
 Sachregister
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
@@ -3836,10 +3776,8 @@ und Anleihe 97
 Anstalten
 – der Industriellen Betriebe Genf 158
 – der öffentlichen Fürsorge 168–170 B
+
 – der öffentlichen medizinischen Einrichtungen 171–173
-
-58
-
 – der öffentlichen Verkehrsbetriebe 160 C
 – für öffentlichen Unterricht 161–163
 Arbeitsgericht
@@ -3883,34 +3821,24 @@ Ausländer
 – politische Rechte der Niedergelassenen
 43b
 – Wählbarkeit als Arbeitsrichter 140
-Beamte
-– ausländische Titel und Orden 178
-– Aufsicht 122
+
+59
 
 131.234
 
-Genf
-
+Beamte
+– ausländische Titel und Orden 178
+– Aufsicht 122
 – Ernennung und Abberufung 120
 – Organisation der Departemente, Zahl und
 Obliegenheiten der Angestellten 119
 – Unvereinbarkeiten mit den Gerichtsbehörden 133
 – Zusammenfallende Besoldungen 121
-
-Enteignung 6
-
 Begnadigung
 – Kompetenz des Grossen Rats 77
-
-Entschädigung
-– bei Enteignung (zwangsweise Abtretung) 6
-
 Begründung
 – bei der Ablehnung einer Motion durch den
 Staatsrat 92
-
-Familie 2 B
-
 Budget
 – Abschaffung des Kulturbudgets 181i
 – Beiträge des Staates an die öffentlichen
@@ -3943,14 +3871,21 @@ Eidgenossenschaft
 – Kanton als Kanton der - 1
 – Wahl der Abgeordneten des Staats Genf
 im Ständerat 51
+
+60
+
+Kantonsverfassungen
+
 Eigentum
 – Eigentumsübertragung durch die
 Gemeinde 166
 – Garantie 6
-
 Elektronische Stimmabgabe 48
 Energie 158, 160 E
-
+Enteignung 6
+Entschädigung
+– bei Enteignung (zwangsweise Abtretung) 6
+Familie 2 B
 Fürsorge, öffentlichen Armenunterstützung
 – Allgemeines 168–170 B
 – Aufhebung der Organisation der öffentlichen Armenunterstützung von 1898 181f
@@ -3986,25 +3921,25 @@ Gesetze
 – Initiative der Mitglieder des Grossen Rats
 89
 – Initiative der Mitglieder des Staatsrats 90
+
+131.234
+
+Genf
+
 – Kantonsinitiative 64–68
 – Kantonsreferendum 53–58
 – Polizeiverordnungen 125
 – Promulgation und Ausführung der Gesetze
 116
 – Volksabstimmungen 48
-
-59
-
-131.234
-
-Gesundheit und Hygiene 178B
+Gesundheit und Hygiene 178 B
 Gewalten, Behörden
 – Amtseid des Staatsrats 110
 – Aufsicht s. Aufsicht
 – Ausübung der Souveränität 1
 – Behörden
 – Gerichtsbehörden 130–140
-– Grosser Rat70–100
+– Grosser Rat 70–100
 – Staatsrat 101–129
 – Gemeindebehörden 144–153
 – Gewaltentrennung s. Gewaltentrennung
@@ -4039,17 +3974,13 @@ Grosser Rat
 – Zusammensetzung und Wahl 70–76
 – Zuständigkeiten 77–84
 – Amtsantritt des Grossen Rats 49
+
 – Amtseid des Staatsrats, Anwesenheit des
 Grossen Rats 110
 – Aufsicht s. Aufsicht
 – ausländische Titel und Orden 178
 – ausserordentlicher Aktivdienst, Rechenschaftsbericht zu Handen des Grossen
 Rats 127
-
-60
-
-Kantonsverfassungen
-
 – Begutachtung des Staatsrats bei den
 auswärtigen Beziehungen 128
 – Bewilligung für Korporationen oder
@@ -4058,9 +3989,9 @@ Ordensverbindungen 176
 – Organisation der Departemente, Genehmigung des Grossen Rats 119
 – Rechenschaftsbericht des Staatsrats 117
 Haft s. Persönliche Freiheit 12, 38, 39
-Haushaltsführung 174A
-Hunde, gefährliche 178C, 1822
-Hygiene und Gesundheit 178B
+Haushaltsführung 174 A
+Hunde, gefährliche 178 C, 1822
+Hygiene und Gesundheit 178 B
 Industrielle Betriebe Genf (SIG) 158–160
 Initiative
 – Aufhebung des Verfassungsgesetzes über
@@ -4088,6 +4019,10 @@ Kommissionen
 – Geschäftsprüfungskommission des Grossen Rats 80
 – Gesetzgebungskommission 88
 – Kommission des Grossen Rats zur Prüfung der Staatsverwaltung 82
+
+61
+
+131.234
 – Kommissionen bei der Ausarbeitung der
 Gesetze 93
 – Verwaltungskommission der kantonalen
@@ -4096,11 +4031,6 @@ Sozialhilfeinstitution 1701
 medizinischen Einrichtungen 1731
 – Kommissionen des Staatsrats 123
 – zentrale Wahlkommission 48
-
-131.234
-
-Genf
-
 Konkordate, Verträge
 – Kompetenz des Grossen Rats 99
 Korporationen,Ordensverbindungen 176
@@ -4137,12 +4067,16 @@ Niederlassung
 Öffentlichkeit
 – Sitzungen des Gemeinderats 150
 – Sitzungen des Grossen Rats 98
+
+62
+
+Kantonsverfassungen
+
 Organisation
 – der Industriellen Betriebe von Genf (SIG)
 159
-Passivrauchen 178B
+Passivrauchen 178 B
 Petition, Recht 11
-
 Polizei
 – Ausübung der Polizeigewalt 125 A
 – Polizeiverordnungen 125
@@ -4184,6 +4118,9 @@ Initiative
 – verfassungsmässige
 – Eigentumsgarantie 6
 – Gleichheit vor dem Gesetz 2
+
+Genf
+
 – Gleichheit zwischen Mann und Frau
 2A
 – Konfiszierung von Vermögen 7
@@ -4192,16 +4129,14 @@ Initiative
 – Persönliche Freiheit 3, 12, 13, 38, 39
 – Petitionsrecht 11
 – Pressefreiheit 8
+– Recht auf Wohnung 10 B
+– Tagesbetreuung 10 A
 – Unschuldsvermutung 4
 – Unterrichtsfreiheit 10
-
-61
-
-131.234
 – Unverletzlichkeit der Wohnung 13
 – Verbot von Ausnahmegerichten 131
 – verfassungsmässiger Richter 5
-– Wahl des Verkehrsmittels
+– Wahl des Verkehrsmittels 160 A
 Rechtsprechung
 – Arbeitsgericht 139, 140
 Referendum
@@ -4235,6 +4170,10 @@ Richter
 – verfassungsmässiger Richter,
 Gerichtsstand 5
 Sanierungsmassnahmen, finanzielle 53 B
+Schule s. Unterricht
+
+131.234
+
 Sitzungen und Beratungsweise
 – der Gemeinderäte 150, 151
 – des Grossen Rats, Allgemeines 85–100
@@ -4247,11 +4186,6 @@ Staat
 – öffentliche Stiftungen 175
 – öffentlicher Unterricht 161–163
 – Souveränität 1
-
-62
-
-Kantonsverfassungen
-
 – Aufsicht durch den Staat s. Aufsicht
 – Gewalten, Behörden s. Gewalten
 – Staatsrechnung
@@ -4291,6 +4225,11 @@ Ständerat
 – Wahl 51
 – Aufhebung des Verfassungsgesetzes über
 die Volkswahl der Abgeordneten 181l
+
+63
+
+131.234
+
 Steuern
 – Abstimmung durch den Grossen Rat 80
 – Dringlichkeit in Finanzsachen 95
@@ -4302,29 +4241,18 @@ Strafsachen
 – ständige Gerichte 131
 – strafrechtlichen Massnahmen gegen
 Kinder und Jugendliche 39e
-
-131.234
-
-Genf
-
 Stromversorgung 158
-
-– öffentlicher Verkehr 160 C
-– Privatverkehr 160 B
-
+Tagesbetreuung 10 A
 Telekommunikation
 – Leistungen der Industriellen Betriebe von
 Genf (SIG) 1583
-
-Verträge, Konkordate
-– Kompetenz des Grossen Rats 99
-
 Truppen Verfügung 126
 Umwelt
 – öffentlicher Verkehr 160 C
 – Umweltschutz 160 D
 Unterricht, öffentlicher
 – Allgemeines 161–163
+– Unterrichtsfreiheit 10
 Unvereinbarkeiten
 – Administrativer Rat (der Stadt Genf)
 – besoldetes öffentliches Amt, besoldete
@@ -4348,6 +4276,11 @@ Verfassung
 – Verfassungsrevision 179
 – Volksentscheide zur Kantonsverfassung
 und der Bundesverfassung 47
+
+64
+
+Kantonsverfassungen
+
 Verfassungsrat 1–11 Verfassungsgesetz
 Verhaftung
 – Allgemeines 12, 13, 38, 39
@@ -4361,7 +4294,10 @@ Verhältnismässige Vertretung
 Verkehr
 – Freiheit der Wahl des Verkehrsmittels
 160 A
-
+– öffentlicher Verkehr 160 C
+– Privatverkehr 160 B
+Verträge, Konkordate
+– Kompetenz des Grossen Rats 99
 Verwaltung
 – Aufsicht s. Aufsicht
 – Beamte, Angestellte
@@ -4392,6 +4328,11 @@ Volk
 46–52
 – Souveränität 1
 – Volksbegehren s. Initiative
+
+131.234
+
+Genf
+
 Vollzug
 – Ausführung der Gesetze 116
 – Gemeindeverwaltung 146
@@ -4409,10 +4350,6 @@ Mitglieder der Gemeinderäte 153a, 155
 – Rechnungshof 141
 – Staatsrat 104
 – Unvereinbarkeiten s. Unvereinbarkeiten
-
-63
-
-131.234
 – Wiederwahl möglich:
 – Gemeinderäte 147
 – Gerichtspersonen 132
@@ -4430,6 +4367,7 @@ Wahlen, Ernennungen
 – der Abgeordneten des Staats Genf im
 Ständerat 51
 – Gemeinderat 148
+
 – Gemeindeverwaltung 146
 – Gerichtspersonen 47, 132
 – Grosser Rat 47, 70
@@ -4438,11 +4376,6 @@ Ständerat 51
 – durch den Grossen Rat
 – Begnadigungskommission 77
 – Gesetzgebungskommission 88
-
-64
-
-Kantonsverfassungen
-
 – Präsident, Vizepräsindet und Sekretäre
 des Grossen Rats 87
 – Rechtsprechung des Arbeitsgerichts
@@ -4462,7 +4395,15 @@ Wasser
 Wohnung
 – Allgemeines s. Niederlassung
 – obligatorisches Referendum 53 A
-– Recht auf Wohnung 10 A
+– Recht auf Wohnung 10 B
 – Schutz der Mieter und Bewohner 160 F
 – Unverletzlichkeit 13
 Zensur Verbot 8
+
+65
+
+131.234
+
+66
+
+Kantonsverfassungen
