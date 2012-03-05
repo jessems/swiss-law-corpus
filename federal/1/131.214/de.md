@@ -4,8 +4,8 @@ sr: "131.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga"
 title: "Verfassung des Kantons Uri, vom 28. Oktober 1984"
 lang: "de"
-version: "2011-09-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20110929/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20110929-de-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20120306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Uri
 
 131.214
 
-vom 28. Oktober 1984 (Stand am 29. September 2011)
+vom 28. Oktober 1984 (Stand am 6. März 2012)
 
 Im Namen Gottes!
 Das Volk von Uri,
@@ -1349,7 +1349,7 @@ c.
 
 d.
 
-verleiht das Kantonsbürgerrecht;
+…26
 
 e.
 
@@ -1404,9 +1404,13 @@ Zuständigkeit selbständig entscheiden.
 
 25
 
+26
+
 [BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen
 heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999
 (SR 101).
+Aufgehoben in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
 
 21
 
@@ -1444,10 +1448,7 @@ e.
 Wahlen zu treffen, soweit diese Befugnisse nicht andern Organen übertragen
 sind;
 
-f.
-
-im Rahmen der Gesetzgebung Bürger aus dem Urner Landrecht zu entlassen;
-
+f.27 im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen;
 g.
 
 dem Landrat regelmässig den Voranschlag, die Staatsrechnung und den Rechenschaftsbericht über die Regierungs- und Verwaltungstätigkeit vorzulegen;
@@ -1488,7 +1489,12 @@ Der Erziehungsrat
 
 sieben Mitgliedern. Der Erziehungsdirektor amtet als Präsident.
 
+27
+
 22
+
+Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
 
 131.214
 
@@ -1511,7 +1517,7 @@ cher Aufgaben betraut werden, sofern die Mitwirkungsrechte und der Rechtsschutz
 der Bürger sowie die Aufsicht durch den Regierungsrat sichergestellt sind.
 
 3. Unterabschnitt: Die richterlichen Behörden
-Art. 10226
+Art. 10228
 
 Grundsatz
 
@@ -1527,7 +1533,7 @@ Uri.
 3 Die Verwaltungsbehörden erfüllen Aufgaben der Rechtsprechung soweit die Ge-
 
 setzgebung ihnen solche überträgt.
-Art. 10327
+Art. 10329
 
 Organisation, Aufgaben und Verfahren
 
@@ -1536,17 +1542,17 @@ Organisation, Aufgaben und Verfahren
 Behörden. Es kann für einzelne Gerichte Abteilungen und Kommissionen vorsehen.
 2 Soweit die Gesetzgebung nichts anderes vorsieht, sind die Zuständigkeiten und
 
-Verfahren in einer Verordnung zu regeln.28
-Art. 10429
+Verfahren in einer Verordnung zu regeln.30
+Art. 10431
 
 Zivilgerichtsbarkeit
 
 1 Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
-26
-27
 28
 29
+30
+31
 
 a.
 
@@ -1577,14 +1583,14 @@ die Landgerichte Uri und Ursern;
 
 d.
 
-das Obergericht.30
+das Obergericht.32
 
 2 Die Gesetzgebung kann bestimmte Zivilstreitigkeiten besonderen Organen zuwei-
 
 sen.
-3 …31
+3 …33
 
-Art. 10532
+Art. 10534
 
 Strafgerichtsbarkeit
 
@@ -1608,7 +1614,7 @@ die Landgerichte Uri und Ursern;
 
 e.
 
-das Obergericht.33
+das Obergericht.35
 
 2 Organe der Jugendstrafrechtspflege sind:
 
@@ -1628,17 +1634,17 @@ die Jugendgerichtskommission des Obergerichts.
 
 stellen ermächtigen, geringfügige Bussen auszufällen. Der Weiterzug an ein Gericht
 bleibt gewährleistet.
-Art. 105a34
+Art. 105a36
 
 Verwaltungsgerichtsbarkeit
 
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 
-30
-31
 32
 33
 34
+35
+36
 
 24
 
@@ -1675,7 +1681,7 @@ Selbständigkeit
 
 selber zu organisieren, ihre Behörden und Angestellten zu wählen, ihre Aufgaben
 nach eigenem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu
-verwalten.35
+verwalten.37
 2 Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
 Art. 107
@@ -1721,7 +1727,7 @@ berechtigten an.
 
 chenrat und jede Ortsbürgergemeinde einen Ortsbürgerrat zu wählen. Für besondere
 
-35
+37
 
 Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
 vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
@@ -1733,7 +1739,7 @@ vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 Kantonsverfassungen
 
 Aufgaben können weitere Behörden, insbesondere ein Schulrat und ein Sozialrat,
-gewählt werden.36
+gewählt werden.38
 3 Die Organisation der Korporationsbürgergemeinden richtet sich nach dem Recht
 
 der Korporationen.
@@ -1766,9 +1772,9 @@ die Abgaben der Gemeinde festzulegen;
 
 d.
 
-das Gemeindebürgerrecht zu erteilen;
+…39
 
-e.37 die Landräte, den Gemeinderat, den Schulrat und den Sozialrat und, sofern
+e.40 die Landräte, den Gemeinderat, den Schulrat und den Sozialrat und, sofern
 keine Kirchgemeinde besteht, den Ortspfarrer zu wählen;
 f.
 
@@ -1789,16 +1795,19 @@ Gemeinderat
 
 1 Der Gemeinderat besteht aus dem Präsidenten, dem Vizepräsidenten, dem Ver-
 
-walter, der Sozialvorsteherin oder dem Sozialvorsteher und einem bis drei Mitgliedern.38
+walter, der Sozialvorsteherin oder dem Sozialvorsteher und einem bis drei Mitgliedern.41
 
-36
-37
 38
+39
+40
+41
 
 26
 
 Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
 vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+Aufgehoben in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
 Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
 vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
 Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
@@ -1859,7 +1868,7 @@ d.
 
 die Geschäfte der Gemeindeversammlung über das Schulwesen vorzubereiten.
 
-Art. 11339
+Art. 11342
 
 Sozialrat
 
@@ -1868,7 +1877,7 @@ Sozialrat
 und zwei bis vier Mitgliedern.
 2 Er hat namentlich
 
-39
+42
 
 a.
 
@@ -1985,7 +1994,7 @@ Art. 122
 
 Aufhebung bisherigen Rechts
 
-Die Verfassung des Kantons Uri vom 6. Mai 188840 wird aufgehoben.
+Die Verfassung des Kantons Uri vom 6. Mai 188843 wird aufgehoben.
 Art. 123
 
 Inkrafttreten
@@ -2013,7 +2022,7 @@ Amtsdauer, längstens bis zum 31. Dezember 1988, im Amt.
 2 Bestehende Behörden, die sich nicht mehr auf eine Verfassungsgrundlage stützen
 
 können, werden auf das Ende der laufenden Amtsdauer aufgelöst.
-40
+43
 
 [AB 1888 nach 108]
 
@@ -2024,11 +2033,11 @@ können, werden auf das Ende der laufenden Amtsdauer aufgelöst.
 Kantonsverfassungen
 
 Übergangsbestimmung zu den revidierten Artikeln 30 Absatz 2
-und 88 Absatz 141
+und 88 Absatz 144
 Das Gesetz ist dem Volk innert zwei Jahren seit der Annahme dieser Verfassungsänderung zur Abstimmung vorzulegen. Bis zum Inkrafttreten dieses Gesetzes wird der
 Landrat nach dem System der Mehrheitswahl gewählt.
 
-41
+44
 
 30
 
@@ -2082,7 +2091,7 @@ Ausübung durch den Landrat 93c
 Bürgerpflichten 16, 20
 Bürgerrecht
 – Erteilung 3
-– Verleihung durch den Landrat 93d
+– Erteilung durch den Regierungsrat 972f
 Einwohnergemeinde
 – Aufgaben 1071
 – Begriff 641a
