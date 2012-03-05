@@ -4,8 +4,8 @@ sr: "0.814.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/603"
 title: "Protocole du 21 mai 2003 sur les registres des rejets et transferts de polluants (avec annexes)"
 lang: "fr"
-version: "2009-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20091008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20091008-fr-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20120306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20120306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Conclu à Kiev le 21 mai 2003
 Instrument de ratification déposé par la Suisse le 27 avril 2007
 Entré en vigueur pour la Suisse le 8 octobre 2009
 
-(Etat le 8 octobre 2009)
+(Etat le 6 mars 2012)
 
 Les Parties au présent Protocole,
 rappelant le par. 9 de l’art. 5 et le par. 2 de l’art. 10 de la Convention de 1998 sur
@@ -1581,8 +1581,22 @@ La mention «10 employés» signifie l’équivalent de 10 employés à plein te
 
 25
 
-26
+0.814.08
 
+Protection de l’équilibre écologique
+
+Annexe II
+
+Polluants
+No
+
+1
+2
+3
+4
+5
+6
+7
 8
 9
 10
@@ -1593,28 +1607,19 @@ La mention «10 employés» signifie l’équivalent de 10 employés à plein te
 15
 16
 
-74-82-8
-630-08-0
-124-38-9
-
-1
-2
-3
-4
-5
-6
-7
-
-2551-62-4
-
-10024-97-2
-7664-41-7
+26
 
 Numéro CAS
 
-No
+74-82-8
+630-08-0
+124-38-9
+10024-97-2
+7664-41-7
 
-Polluants
+2551-62-4
+
+Polluant
 
 Méthane (CH4)
 Monoxyde de carbone (CO)
@@ -1634,19 +1639,40 @@ Hydrochlorofluorocarbones (HCFC)
 Chlorofluorocarbones (CFC)
 Halons
 
-Polluant
+Seuil de rejet (colonne 1)
 
-Protection de l’équilibre écologique
+Seuil de transfert
+de polluants hors
+du site
 
-100 000
-100
-50
-150 000
-–
-–
-1
-1
-1
+Dans
+l’atmosphère
+(colonne 1a)
+
+Dans l’eau
+
+Dans le sol
+
+(colonne 1b)
+
+(colonne 1c)
+
+(colonne 2)
+
+(kg/an)
+
+(kg/an)
+
+(kg/an)
+
+(kg/an)
+
+Seuil de
+fabrication, de
+transformation
+ou d’utilisation
+(colonne 3)
+(kg/an)
 
 100 000
 500 000
@@ -1663,6 +1689,41 @@ Protection de l’équilibre écologique
 –
 –
 –
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+*
+*
+*
+*
+*
+10 000
+*
+
+100 000
+100
+50
+150 000
+–
+–
+1
+1
+1
+
 –
 –
 –
@@ -1677,47 +1738,12 @@ Protection de l’équilibre écologique
 –
 –
 –
-–
-–
-–
-–
-–
-–
-–
 50 000
 5 000
 –
 –
 –
 
-(colonne 1c)
-
-(colonne 1b)
-(kg/an)
-
-(kg/an)
-
-(kg/an)
-
-Dans le sol
-
-Dans l’eau
-
-Dans
-l’atmosphère
-(colonne 1a)
-
-Seuil de rejet (colonne 1)
-
-(kg/an)
-
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -1728,14 +1754,6 @@ Seuil de rejet (colonne 1)
 100
 100
 
-(colonne 2)
-
-Seuil de transfert
-de polluants hors
-du site
-
-(kg/an)
-
 *
 *
 *
@@ -1745,45 +1763,12 @@ du site
 10 000
 10 000
 10 000
-
-*
-*
-*
-*
-*
-10 000
-*
-
-Seuil de
-fabrication, de
-transformation
-ou d’utilisation
-(colonne 3)
-
-Annexe II
 
 0.814.08
 
-7440-38-2
-7440-43-9
-7440-47-3
-7440-50-8
-7439-97-6
-7440-02-0
-7439-92-1
-7440-66-6
-15972-60-8
-309-00-2
-1912-24-9
-57-74-9
-143-50-0
-470-90-6
-85535-84-8
-2921-88-2
-50-29-3
-107-06-2
-75-09-2
-60-57-1
+Registre des rejets et transferts de polluants
+
+No
 
 17
 18
@@ -1810,7 +1795,28 @@ Annexe II
 
 Numéro CAS
 
-No
+7440-38-2
+7440-43-9
+7440-47-3
+7440-50-8
+7439-97-6
+7440-02-0
+7439-92-1
+7440-66-6
+15972-60-8
+309-00-2
+1912-24-9
+57-74-9
+143-50-0
+470-90-6
+85535-84-8
+2921-88-2
+50-29-3
+107-06-2
+75-09-2
+60-57-1
+
+Polluant
 
 Arsenic et composés (en As)
 Cadmium et composés (en Cd)
@@ -1833,144 +1839,24 @@ DDT
 Dichlorométhane (DCM)
 Dieldrine
 
-Polluant
-
-Registre des rejets et transferts de polluants
-
-(kg/an)
-
-(kg/an)
-
-(kg/an)
-
-5
-5
-50
-50
-1
-20
-20
-100
-1
-1
-1
-1
-1
-1
-1
-1
-1
-10
-10
-1
-
-(colonne 1c)
-
-(colonne 1b)
-
-20
-10
-100
-100
-10
-50
-200
-200
-–
-1
-–
-1
-1
-–
-–
-–
-1
-5 000
-5 000
-1
-
-Dans le sol
-
-Dans l’eau
-
+Seuil de rejet (colonne 1)
 Dans
 l’atmosphère
 (colonne 1a)
 
-Seuil de rejet (colonne 1)
+Dans l’eau
 
-5
-5
-50
-50
-1
-20
-20
-100
-1
-1
-1
-1
-1
-1
-1
-1
-1
-10
-10
-1
-
-(kg/an)
-
-50
-5
-200
-500
-5
-500
-50
-5 000
-5
-1
-5
-1
-1
-5
-10
-5
-1
-100
-100
-1
-
-(colonne 2)
+Dans le sol
 
 Seuil de transfert
 de polluants hors
 du site
 
-(kg/an)
+(colonne 1b)
 
-50
-5
-10 000
-10 000
-5
-10 000
-50
-10 000
-10 000
-1
-10 000
-1
-1
-10 000
-10 000
-10 000
-1
-10 000
-10 000
-1
+(colonne 1c)
+
+(colonne 2)
 
 Seuil de
 fabrication, de
@@ -1978,13 +1864,126 @@ transformation
 ou d’utilisation
 (colonne 3)
 
+(kg/an)
+
+(kg/an)
+
+(kg/an)
+
+(kg/an)
+
+20
+10
+100
+100
+10
+50
+200
+200
+–
+1
+–
+1
+1
+–
+–
+–
+1
+5 000
+5 000
+1
+
+(kg/an)
+
+5
+5
+50
+50
+1
+20
+20
+100
+1
+1
+1
+1
+1
+1
+1
+1
+1
+10
+10
+1
+
+5
+5
+50
+50
+1
+20
+20
+100
+1
+1
+1
+1
+1
+1
+1
+1
+1
+10
+10
+1
+
+50
+5
+200
+500
+5
+500
+50
+5 000
+5
+1
+5
+1
+1
+5
+10
+5
+1
+100
+100
+1
+
+50
+5
+10 000
+10 000
+5
+10 000
+50
+10 000
+10 000
+1
+10 000
+1
+1
+10 000
+10 000
+10 000
+1
+10 000
+10 000
+1
+
 0.814.08
 
-28
+Protection de l’équilibre écologique
 
-330-54-1
-115-29-7
-72-20-8
+No
 
 37
 38
@@ -2007,6 +2006,19 @@ ou d’utilisation
 55
 56
 
+28
+
+Numéro CAS
+
+330-54-1
+115-29-7
+72-20-8
+76-44-8
+118-74-1
+87-68-3
+608-73-1
+58-89-9
+2385-85-5
 608-93-5
 87-86-5
 1336-36-3
@@ -2017,16 +2029,7 @@ ou d’utilisation
 71-55-6
 79-34-5
 
-76-44-8
-118-74-1
-87-68-3
-608-73-1
-58-89-9
-2385-85-5
-
-Numéro CAS
-
-No
+Polluant
 
 Diuron
 Endosulphan
@@ -2049,61 +2052,40 @@ Trichlorobenzènes (TCB)
 1,1,1-trichloroéthane
 1,1,2,2-tétrachloroéthane
 
-Polluant
+Seuil de rejet (colonne 1)
+Dans
+l’atmosphère
+(colonne 1a)
 
-Protection de l’équilibre écologique
+Dans l’eau
 
-(kg/an)
+Dans le sol
 
-1
-1
-1
-5 000
-1
-1
-1
-1
-1
-1
-0,001
-1
-1
-0,1
-1
-–
-–
-–
-–
-–
+Seuil de transfert
+de polluants hors
+du site
 
-(kg/an)
-
-(kg/an)
-
-1
-1
-1
-5 000
-1
-1
-1
-1
-1
-1
-0,001
-1
-1
-0,1
-1
-–
-–
-–
-–
-–
+(colonne 1b)
 
 (colonne 1c)
 
-(colonne 1b)
+(colonne 2)
+
+Seuil de
+fabrication, de
+transformation
+ou d’utilisation
+(colonne 3)
+
+(kg/an)
+
+(kg/an)
+
+(kg/an)
+
+(kg/an)
+
+(kg/an)
 
 –
 –
@@ -2126,17 +2108,47 @@ Protection de l’équilibre écologique
 100
 50
 
-Dans le sol
+1
+1
+1
+5 000
+1
+1
+1
+1
+1
+1
+0,001
+1
+1
+0,1
+1
+–
+–
+–
+–
+–
 
-Dans l’eau
-
-Dans
-l’atmosphère
-(colonne 1a)
-
-Seuil de rejet (colonne 1)
-
-(kg/an)
+1
+1
+1
+5 000
+1
+1
+1
+1
+1
+1
+0,001
+1
+1
+0,1
+1
+–
+–
+–
+–
+–
 
 5
 5
@@ -2158,14 +2170,6 @@ Seuil de rejet (colonne 1)
 5 000
 5 000
 5 000
-
-(colonne 2)
-
-Seuil de transfert
-de polluants hors
-du site
-
-(kg/an)
 
 10 000
 10 000
@@ -2188,20 +2192,11 @@ du site
 10 000
 10 000
 
-Seuil de
-fabrication, de
-transformation
-ou d’utilisation
-(colonne 3)
-
 0.814.08
 
-79-01-6
-67-66-3
-8001-35-2
-75-01-4
-120-12-7
-71-43-2
+Registre des rejets et transferts de polluants
+
+No
 
 57
 58
@@ -2210,11 +2205,32 @@ ou d’utilisation
 61
 62
 
-29
+Numéro CAS
 
-75-21-8
-34123-59-6
-91-20-3
+Polluant
+
+79-01-6
+67-66-3
+8001-35-2
+75-01-4
+120-12-7
+71-43-2
+
+Trichloroéthylène
+Trichlorométhane
+Toxaphène
+Chlorure de vinyle
+Anthracène
+Benzène
+
+65
+
+100-41-4
+
+Diphényléthers bromés (PBDE)
+Ethoxylates de nonylphénol (NP/NPE) et substances
+associées
+Ethylbenzène
 
 66
 67
@@ -2225,21 +2241,18 @@ ou d’utilisation
 72
 73
 
-108-88-3
-
-117-81-7
-108-95-2
-
-100-41-4
-
-65
+75-21-8
+34123-59-6
+91-20-3
 
 63
 64
 
-Numéro CAS
+29
 
-No
+117-81-7
+108-95-2
+108-88-3
 
 Oxyde d’éthylène
 Isoproturon
@@ -2250,173 +2263,24 @@ Phénols (en C total)
 Hydrocarbures aromatiques polycycliques (HAP)b
 Toluène
 
-Diphényléthers bromés (PBDE)
-Ethoxylates de nonylphénol (NP/NPE) et substances
-associées
-Ethylbenzène
-
-Trichloroéthylène
-Trichlorométhane
-Toxaphène
-Chlorure de vinyle
-Anthracène
-Benzène
-
-Polluant
-
-Registre des rejets et transferts de polluants
-
-5 000
-–
-100
-–
-10
-–
-50
-–
-
-–
-
-–
-–
-
-(en BTEX)a
-
-10
-1
-10
-50
-1
-20
-5
-200
-
-200
-
-(en BTEX)a
-
-1
-1
-
-(en BTEX)a
-
-–
-–
-1
-10
-1
-200
-
-(en BTEX)a
-
-10
-1
-10
-50
-1
-20
-5
-200
-
-200
-
-(en BTEX)a
-
-1
-1
-
-(en BTEX)a
-
-(kg/an)
-
-(kg/an)
-
-(kg/an)
-
-–
-–
-1
-10
-1
-200
-
-(colonne 1c)
-
-(colonne 1b)
-
-2 000
-500
-1
-5 000
-50
-5 000
-
-Dans le sol
-
-Dans l’eau
-
+Seuil de rejet (colonne 1)
 Dans
 l’atmosphère
 (colonne 1a)
 
-Seuil de rejet (colonne 1)
+Dans l’eau
 
-5 000
-5 000
-1
-100
-50
-2 000
-
-(en BTEX)a
-
-100
-5
-100
-50
-100
-200
-50
-2 000
-
-2 000
-(en BTEX)a
-
-5
-5
-
-(en BTEX)a
-
-(kg/an)
-
-(colonne 2)
+Dans le sol
 
 Seuil de transfert
 de polluants hors
 du site
 
-(kg/an)
+(colonne 1b)
 
-10 000
-10 000
-10 000
-10 000
-10 000
-10 000
-50
-10 000
+(colonne 1c)
 
-10 000
-
-10 000
-10 000
-
-10 000
-10 000
-1
-10 000
-50
-10 000
+(colonne 2)
 
 Seuil de
 fabrication, de
@@ -2424,16 +2288,184 @@ transformation
 ou d’utilisation
 (colonne 3)
 
+(kg/an)
+
+(kg/an)
+
+(kg/an)
+
+(kg/an)
+
+2 000
+500
+1
+5 000
+50
+5 000
+–
+–
+–
+5 000
+–
+100
+–
+10
+–
+50
+–
+
+(kg/an)
+
+–
+–
+1
+10
+1
+200
+
+–
+–
+1
+10
+1
+200
+
+5 000
+5 000
+1
+100
+50
+2 000
+
+10 000
+10 000
+1
+10 000
+50
+10 000
+
+(en BTEX)a
+
+(en BTEX)a
+
+(en BTEX)a
+
+1
+1
+
+1
+1
+
+5
+5
+
+10 000
+10 000
+
+(en BTEX)a
+
+200
+
+(en BTEX)a
+
+(en BTEX)a
+
+2 000
+
+10 000
+
+10
+1
+10
+50
+1
+20
+5
+200
+
+10
+1
+10
+50
+1
+20
+5
+200
+
+100
+5
+100
+50
+100
+200
+50
+2 000
+
+10 000
+10 000
+10 000
+10 000
+10 000
+10 000
+50
+10 000
+
+(en BTEX)a
+
+200
+
+(en BTEX)a
+
+(en BTEX)a
+
 0.814.08
 
-30
+Protection de l’équilibre écologique
+
+No
+
+Numéro CAS
+
+Polluant
+
+Seuil de rejet (colonne 1)
+Dans
+l’atmosphère
+(colonne 1a)
+(kg/an)
+
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+a
+b
 
 c
 
-b
+30
 
-a
+1582-09-8
+1330-20-7
 
+1332-21-4
+
+74-90-8
+
+Tributylétain et composés
+Triphénylétain et composés
+Carbone organique total (en C total, ou DCO/3)
+Trifluraline
+Xylènes
 Chlorures (en Cl total)
 Chlore et composés inorganiques (en HCl)
 Amiante
@@ -2443,14 +2475,11 @@ Fluor et composés inorganiques (en HF)
 Acide cyanhydrique (HCN)
 Particules (MP10)
 
-Tributylétain et composés
-Triphénylétain et composés
-Carbone organique total (en C total, ou DCO/3)
-Trifluraline
-Xylènes
-
-Polluant
-
+–
+–
+–
+–
+–
 –
 10 000
 1
@@ -2460,32 +2489,27 @@ Polluant
 200
 50 000
 
-2 Mios.
-–
-1
-50
-2 000
-–
-–
-–
+Dans l’eau
 
-(en BTEX)a
+Dans le sol
 
-1
-1
-–
-1
-200
-2 Mios.
-–
-1
-50
-2 000
-–
-–
-–
+Seuil de transfert
+de polluants hors
+du site
 
-(en BTEX)a
+(colonne 1b)
+
+(colonne 1c)
+
+(colonne 2)
+
+Seuil de
+fabrication, de
+transformation
+ou d’utilisation
+(colonne 3)
+
+(kg/an)
 
 (kg/an)
 
@@ -2499,52 +2523,23 @@ Polluant
 1
 200
 
-(colonne 1c)
-
-(colonne 1b)
-
+1
+1
 –
-–
-–
-–
-–
-
-Dans le sol
-
-Dans l’eau
-
-Dans
-l’atmosphère
-(colonne 1a)
-
-Seuil de rejet (colonne 1)
+1
+200
 
 5
 5
 –
 5
 2 000
-2 Mios.
-–
-10
-500
+
 10 000
-–
-–
-–
-
-(en BTEX)a
-
-(kg/an)
-
-(colonne 2)
-
-Seuil de transfert
-de polluants hors
-du site
-
-(kg/an)
-
+10 000
+**
+10 000
+10 000
 10 000c
 10 000
 10 000
@@ -2554,19 +2549,38 @@ du site
 10 000
 *
 
-10 000
-10 000
-**
-10 000
-10 000
+(en BTEX)a
 
-Seuil de
-fabrication, de
-transformation
-ou d’utilisation
-(colonne 3)
+(en BTEX)a
 
-0.814.08
+(en BTEX)a
+
+2 Mios.
+–
+1
+50
+2 000
+–
+–
+–
+
+2 Mios.
+–
+1
+50
+2 000
+–
+–
+–
+
+2 Mios.
+–
+10
+500
+10 000
+–
+–
+–
 
 Chacun des polluants est soumis à notification si le seuil fixé pour les substances BTEX (somme des rejets de benzène, toluène, éthylbenzène et xylène) est
 dépassé.
@@ -2575,63 +2589,28 @@ le benzo(k)fluorenthène (207-08-9) et l’indeno(1,2,3-cd)pyrène (193-39-5) (c
 Convention sur la pollution atmosphérique transfrontière à longue distance).
 Exprimé en composés inorganiques.
 
-74-90-8
-
-1332-21-4
-
-1582-09-8
-1330-20-7
-
-74
-75
-76
-77
-78
-
-79
-80
-81
-82
-83
-84
-85
-86
-
-Numéro CAS
-
-No
-
-Protection de l’équilibre écologique
+Registre des rejets et transferts de polluants
 
 0.814.08
 
-31
-
-Un double astérisque (**) indique que, pour ce polluant, il convient d’appliquer le seuil de rejet précisé dans la colonne 1b) de préférence à un
-seuil de fabrication, de transformation ou d’utilisation.
-
-Un astérisque (*) indique que, pour ce polluant, il convient d’appliquer le seuil de rejet précisé dans la colonne 1a) de préférence à un seuil de
-fabrication, de transformation ou d’utilisation.
-
-Un tiret (–) indique que le paramètre en question n’entraîne pas une obligation de notification.
-
-La colonne 3 indique les seuils visés à l’al. b du par. 1 de l’art. 7. Si le seuil indiqué dans cette colonne est dépassé pour un polluant donné, les
-Parties qui ont opté pour le système de notification décrit à l’al. b du par. 1 de l’art. 7 sont tenues de notifier les rejets et transferts hors du site de
-ce polluant, pour l’installation considérée.
-
-La colonne 2 indique les seuils visés à l’al. a ii du par. 1 de l’art. 7. Si le seuil indiqué dans cette colonne est dépassé pour un polluant donné, les
-Parties qui ont opté pour le système de notification décrit à l’al. a ii du par. 1 de l’art. 7 sont tenues de notifier le transfert hors du site de ce polluant, pour l’installation considérée.
-
+Notes explicatives:
+Le numéro CAS du polluant renvoie à l’identificateur précis du Chemical Abstracts Service.
 La colonne 1 indique les seuils visés aux al. a i et iv du par. 1 de l’art. 7. Si le seuil indiqué dans l’une des sous-colonne (atmosphère, eau ou sol)
 est dépassé, les Parties qui ont opté pour le système de notification décrit à l’al. a du par. 1 de l’art. 7, sont tenues de notifier, pour l’installation
 considérée, les rejets ou, s’il s’agit de polluants présents dans des eaux usées destinées à faire l’objet d’une épuration, les transferts dans le milieu
 correspondant à cette sous-colonne.
+La colonne 2 indique les seuils visés à l’al. a ii du par. 1 de l’art. 7. Si le seuil indiqué dans cette colonne est dépassé pour un polluant donné, les
+Parties qui ont opté pour le système de notification décrit à l’al. a ii du par. 1 de l’art. 7 sont tenues de notifier le transfert hors du site de ce polluant, pour l’installation considérée.
+La colonne 3 indique les seuils visés à l’al. b du par. 1 de l’art. 7. Si le seuil indiqué dans cette colonne est dépassé pour un polluant donné, les
+Parties qui ont opté pour le système de notification décrit à l’al. b du par. 1 de l’art. 7 sont tenues de notifier les rejets et transferts hors du site de
+ce polluant, pour l’installation considérée.
+Un tiret (–) indique que le paramètre en question n’entraîne pas une obligation de notification.
+Un astérisque (*) indique que, pour ce polluant, il convient d’appliquer le seuil de rejet précisé dans la colonne 1a) de préférence à un seuil de
+fabrication, de transformation ou d’utilisation.
+Un double astérisque (**) indique que, pour ce polluant, il convient d’appliquer le seuil de rejet précisé dans la colonne 1b) de préférence à un
+seuil de fabrication, de transformation ou d’utilisation.
 
-Le numéro CAS du polluant renvoie à l’identificateur précis du Chemical Abstracts Service.
-
-Notes explicatives:
-
-Registre des rejets et transferts de polluants
+31
 
 0.814.08
 
@@ -2867,7 +2846,7 @@ tribunal constitué à cet effet de la même façon que le premier.
 
 Protection de l’équilibre écologique
 
-Champ d’application le 31 août 2009
+Champ d’application le 6 mars 20123
 Etats parties
 
 Ratification
@@ -2875,10 +2854,12 @@ Adhésion (A)
 
 Albanie
 Allemagne
+Autriche
 Belgique*
-Communauté européenne*
+Bulgarie
 Croatie
 Danemark* a
+Espagne
 Estonie
 Finlande
 France*
@@ -2886,21 +2867,28 @@ Hongrie
 Lettonie
 Lituanie
 Luxembourg
+Macédoine
 Norvège
 Pays-Bas
+Portugal
 République tchèque
 Roumanie
 Royaume-Uni
+Serbie*
 Slovaquie
+Slovénie
 Suède
 Suisse
+Union européenne*
 
 16 juin
 28 août
+23 mars
 12 mars
-21 février
+15 janvier
 14 juillet
 13 octobre
+24 septembre
 15 août
 21 avril
 10 juillet
@@ -2908,18 +2896,25 @@ Suisse
 24 avril
 5 mars
 7 février
+2 novembre
 27 juin
 11 février
+8 octobre
 12 août
 26 août
 31 juillet
+23 novembre
 1er avril
+23 avril
 15 octobre
 27 avril
+21 février
 
 *
 
 a
+
+3
 
 36
 
@@ -2927,10 +2922,12 @@ Entrée en vigueur
 
 2009 A
 2007
+2010
 2009
-2006
+2010
 2008
 2008
+2009
 2007
 2009
 2009
@@ -2938,21 +2935,28 @@ Entrée en vigueur
 2008
 2009
 2006
+2010
 2008
 2008
 2009
 2009
 2009
+2009
+2011
 2008 A
+2010
 2008
 2007
+2006
 
 8 octobre
 8 octobre
+21 juin
+8 octobre
+15 avril
 8 octobre
 8 octobre
-8 octobre
-8 octobre
+23 décembre
 8 octobre
 8 octobre
 8 octobre
@@ -2960,40 +2964,55 @@ Entrée en vigueur
 8 octobre
 8 octobre
 8 octobre
+31 janvier
 8 octobre
 8 octobre
+6 janvier
 10 novembre
 24 novembre
 29 octobre
+21 février
+8 octobre
+22 juillet
 8 octobre
 8 octobre
 8 octobre
 
+2009
+2009
+2010
+2009
+2010
+2009
+2009
+2009
+2009
+2009
+2009
+2009
+2009
+2009
+2009
+2011
+2009
+2009
+2010
+2009
+2009
+2009
+2012
+2009
+2010
+2009
+2009
+2009
+
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies :
+anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Le Protocole ne s’applique pas aux îles Féroé et au Groenland.
 
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
-2009
+RO 2009 5168 et 2012 1665. Une version du champ d’application mise à jour est publiée
+sur le site web du DFAE (www.dfae.admin.ch/traites).
