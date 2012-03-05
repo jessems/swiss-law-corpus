@@ -4,13 +4,14 @@ sr: "0.814.08"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/603"
 title: "Protocollo del 21 maggio 2003 sui registri delle emissioni e dei trasferimenti di sostanze inquinanti (con all.)"
 lang: "it"
-version: "2009-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20091008/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20091008-it-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/603/20120306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-603-20120306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.814.08
 Traduzione1
+
+0.814.08
 
 Protocollo
 sui registri delle emissioni e dei trasferimenti
@@ -19,7 +20,7 @@ Firmato a Kiev il 21 maggio 2003
 Strumento di ratifica depositato dalla Svizzera il 27 aprile 2007
 Entrato in vigore per la Svizzera l’8 ottobre 2009
 
-(Stato 8 ottobre 2009)
+(Stato 6 marzo 2012)
 
 Le Parti del presente Protocollo,
 rammentando l’articolo 5, paragrafo 9 e l’articolo 10, paragrafo 2 della Convenzione
@@ -45,6 +46,9 @@ chimiche, ad esempio tramite registri nazionali delle emissioni e dei trasferime
 sostanze inquinanti,
 tenendo conto dell’attività del Forum intergovernativo sulla sicurezza delle sostanze
 chimiche, in particolare la dichiarazione di Bahia del 2000 sulla sicurezza delle
+sostanze chimiche, le priorità d’intervento dopo il 2000 e il piano d’azione per la
+creazione di registri delle emissioni e dei trasferimenti di sostanze inquinanti e la
+realizzazione di inventari delle emissioni,
 RU 2009 5133
 1
 Traduzione dai testi originali francese e inglese. Il testo originale francese é pubblicato
@@ -56,9 +60,6 @@ sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
 
 Protezione dell'equilibrio ecologico
 
-sostanze chimiche, le priorità d’intervento dopo il 2000 e il piano d’azione per la
-creazione di registri delle emissioni e dei trasferimenti di sostanze inquinanti e la
-realizzazione di inventari delle emissioni,
 tenendo inoltre conto delle attività intraprese nel quadro del Programma interorganizzazioni per la corretta gestione delle sostanze chimiche,
 tenendo conto altresì dell’attività dell’Organizzazione per la cooperazione e lo
 sviluppo economico (OCSE), in particolare la raccomandazione del Consiglio di tale
@@ -94,6 +95,8 @@ progressi realizzati attraverso le politiche e i programmi in materia ambientale
 ritenendo che i registri delle emissioni e dei trasferimenti di sostanze inquinanti
 possano produrre benefici tangibili per il settore industriale migliorando la gestione
 delle sostanze inquinanti,
+osservando le possibilità esistenti di utilizzare i dati dei registri delle emissioni e dei
+trasferimenti di sostanze inquinanti, unitamente alle pertinenti informazioni sanitarie, ambientali, demografiche, economiche o di altro tipo, per comprendere meglio i
 2
 3
 
@@ -106,8 +109,6 @@ Registri delle emissioni e dei trasferimenti di sostanze inquinanti
 
 0.814.08
 
-osservando le possibilità esistenti di utilizzare i dati dei registri delle emissioni e dei
-trasferimenti di sostanze inquinanti, unitamente alle pertinenti informazioni sanitarie, ambientali, demografiche, economiche o di altro tipo, per comprendere meglio i
 potenziali problemi, individuare i «punti critici», adottare misure preventive e di
 attenuazione e definire le priorità di gestione ambientale,
 riconoscendo l’importanza di tutelare la privacy delle persone fisiche identificate o
@@ -147,6 +148,8 @@ Ai fini del presente Protocollo:
 1. per «Parte» si intende, salvo diversa indicazione, uno Stato o un’organizzazione
 regionale d’integrazione economica di cui all’articolo 24 che abbia convenuto di
 essere vincolato/a dal presente Protocollo e per il/la quale il Protocollo sia in vigore;
+2. per «Convenzione» si intende la Convenzione sull’accesso alle informazioni, la
+partecipazione del pubblico ai processi decisionali e l’accesso alla giustizia in materia ambientale, conclusa ad Aarhus (Danimarca) il 25 giugno 1998;
 
 3
 
@@ -154,8 +157,6 @@ essere vincolato/a dal presente Protocollo e per il/la quale il Protocollo sia i
 
 Protezione dell'equilibrio ecologico
 
-2. per «Convenzione» si intende la Convenzione sull’accesso alle informazioni, la
-partecipazione del pubblico ai processi decisionali e l’accesso alla giustizia in materia ambientale, conclusa ad Aarhus (Danimarca) il 25 giugno 1998;
 3. per «pubblico» si intende una o più persone fisiche o giuridiche e, ai sensi della
 legislazione o prassi nazionale, le associazioni, organizzazioni o gruppi costituiti da
 tali persone;
@@ -198,19 +199,19 @@ nazionali;
 13. per «altri rifiuti» si intendono i rifiuti diversi da quelli pericolosi;
 14. per «acque reflue» si intendono le acque usate contenenti sostanze od oggetti
 disciplinate dalle leggi nazionali.
-
-4
-
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
-
 Art. 3
-
-0.814.08
 
 Disposizioni generali
 
 1. Ciascuna Parte adotta i necessari provvedimenti legislativi, regolamentari e di
 altra natura e le pertinenti misure di esecuzione al fine di attuare il presente Protocollo.
+
+4
+
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+
+0.814.08
+
 2. Le disposizioni del presente Protocollo non pregiudicano il diritto delle Parti di
 mantenere o istituire un registro delle emissioni e dei trasferimenti di sostanze
 inquinanti più ampio o più accessibile al pubblico di quanto imposto dal presente
@@ -273,11 +274,6 @@ h)
 
 è coerente e concepito in modo da permettere una consultazione agevole e
 l’accesso da parte del pubblico, anche in forma elettronica;
-5
-
-0.814.08
-
-Protezione dell'equilibrio ecologico
 
 i)
 
@@ -287,7 +283,12 @@ j)
 
 è costituito da una banca dati strutturata e computerizzata o da diverse banche dati tra loro collegate e gestite dall’autorità competente.
 
+5
+
+0.814.08
 Art. 5
+
+Protezione dell'equilibrio ecologico
 
 Concezione e struttura
 
@@ -340,9 +341,6 @@ Contenuto del registro
 
 1. Ciascuna Parte garantisce che il proprio registro comprenda le informazioni
 riguardanti:
-
-6
-
 a)
 
 l’emissione di sostanze inquinanti da comunicare ai sensi dell’articolo 7,
@@ -356,13 +354,16 @@ c)
 
 l’emissione di sostanze inquinanti da fonti diffuse di cui all’articolo 7, paragrafo 4.
 
+2. Dopo aver valutato l’esperienza acquisita nella messa a punto dei registri nazionali delle emissioni e dei trasferimenti di sostanze inquinanti e nell’attuazione del
+presente Protocollo e tenendo conto degli sviluppi pertinenti a livello internazionale,
+la riunione delle Parti riesamina le esigenze relative alla comunicazione dei dati ai
+
+6
+
 Registri delle emissioni e dei trasferimenti di sostanze inquinanti
 
 0.814.08
 
-2. Dopo aver valutato l’esperienza acquisita nella messa a punto dei registri nazionali delle emissioni e dei trasferimenti di sostanze inquinanti e nell’attuazione del
-presente Protocollo e tenendo conto degli sviluppi pertinenti a livello internazionale,
-la riunione delle Parti riesamina le esigenze relative alla comunicazione dei dati ai
 sensi del presente Protocollo e prende in considerazione gli aspetti seguenti in vista
 di un suo ulteriore sviluppo:
 a)
@@ -412,15 +413,16 @@ all’allegato II in quantità superiori alla relativa soglia di cui all’alleg
 colonna 3, di assolvere l’obbligo imposto a tale proprietario o gestore ai
 sensi del paragrafo 2.
 
+2. Ciascuna Parte impone al proprietario o al gestore di un impianto di cui al paragrafo 1 di presentare le informazioni di cui ai paragrafi 5 e 6 come prescritto nei
+paragrafi medesimi in relazione alle sostanze inquinanti e ai rifiuti per i quali è
+avvenuto il superamento delle soglie.
+
 7
 
 0.814.08
 
 Protezione dell'equilibrio ecologico
 
-2. Ciascuna Parte impone al proprietario o al gestore di un impianto di cui al paragrafo 1 di presentare le informazioni di cui ai paragrafi 5 e 6 come prescritto nei
-paragrafi medesimi in relazione alle sostanze inquinanti e ai rifiuti per i quali è
-avvenuto il superamento delle soglie.
 3. Per conseguire lo scopo del presente Protocollo una Parte può stabilire, in relazione a una particolare sostanza inquinante, di applicare una soglia di emissione
 oppure una soglia di produzione, lavorazione o utilizzo, purché ciò aumenti le pertinenti informazioni disponibili nel proprio registro riguardo alle emissioni o ai trasferimenti.
 4. Ciascuna Parte garantisce che la propria autorità competente raccolga o incarica
@@ -466,10 +468,6 @@ di recupero e di smaltimento (verrà indicato rispettivamente con la lettera «R
 dell’impianto di smaltimento o di recupero dei rifiuti e sito effettivo di
 smaltimento o di recupero che riceve i rifiuti trasferiti;
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
-
-0.814.08
-
 e)
 
 quantità di ciascuna sostanza inquinante presente nelle acque reflue per la
@@ -481,6 +479,10 @@ f)
 tipo di metodologia utilizzata per ricavare le informazioni di cui alle lettere
 da c) ad e) ai sensi dell’articolo 9, paragrafo 2, precisando se le informazioni
 sono frutto di misurazioni, calcoli o stime.
+
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+
+0.814.08
 
 6. Le informazioni di cui al paragrafo 5, lettere da c) ad e) comprendono le informazioni sulle emissioni e i trasferimenti risultanti da attività abituali e da circostanze
 straordinarie.
@@ -516,19 +518,19 @@ Raccolta e registrazione dei dati
 obblighi di comunicazione di cui all’articolo 7 di raccogliere i dati necessari per
 determinare, ai sensi del paragrafo 2 e con frequenza adeguata, le emissioni e i
 trasferimenti fuori sito effettuati dall’impianto soggetti agli obblighi di comunicazione di cui all’articolo 7 e di mantenere a disposizione delle autorità competenti,
-per i cinque anni successivi alla fine dell’anno di riferimento in questione, la docu9
-
-0.814.08
-
-Protezione dell'equilibrio ecologico
-
-mentazione contenente i dati dai quali sono state ricavate le informazioni contenute
+per i cinque anni successivi alla fine dell’anno di riferimento in questione, la documentazione contenente i dati dai quali sono state ricavate le informazioni contenute
 nei registri. Tale documentazione contiene anche una descrizione della metodologia
 utilizzata per la raccolta dei dati.
 2. Ciascuna Parte impone ai proprietari o ai gestori degli impianti soggetti agli
 obblighi di comunicazione di cui all’articolo 7 di utilizzare le migliori informazioni
 disponibili, tra cui ad esempio dati di monitoraggio, fattori di emissione, equazioni
-di bilancio di massa, monitoraggio indiretto ed altri calcoli, valutazioni ingegneristiche ed altri metodi. Ove opportuno ciò va fatto seguendo metodologie riconosciute a
+di bilancio di massa, monitoraggio indiretto ed altri calcoli, valutazioni ingegneristi9
+
+0.814.08
+
+Protezione dell'equilibrio ecologico
+
+che ed altri metodi. Ove opportuno ciò va fatto seguendo metodologie riconosciute a
 livello internazionale.
 Art. 10
 
@@ -560,20 +562,16 @@ corrispettivo in denaro per la riproduzione e l’invio postale delle informazio
 suo registro in maniera agevole e diretta con mezzi elettronici, ciascuna Parte facilita
 l’accesso elettronico al proprio registro in luoghi accessibili al pubblico, ad esempio
 biblioteche pubbliche, uffici degli enti locali o altri luoghi adatti.
-
-10
-
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
-
 Art. 12
-
-0.814.08
 
 Riservatezza
 
 1. Ciascuna Parte può autorizzare l’autorità competente a mantenere riservate le
 informazioni contenute nel registro qualora la divulgazione di tali informazioni
 possa pregiudicare:
+
+10
+
 a)
 
 le relazioni internazionali, la difesa nazionale o la sicurezza pubblica;
@@ -583,6 +581,10 @@ b)
 lo svolgimento di procedimenti giudiziari, la possibilità per qualsiasi persona
 di avere un processo equo o la possibilità per l’autorità pubblica di svolgere
 indagini di carattere penale o disciplinare;
+
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+
+0.814.08
 
 c)
 
@@ -623,13 +625,7 @@ processo decisionale; l’autorità competente tiene in debita considerazione ta
 modificare in maniera significativa il proprio registro, siano rese tempestivamente
 disponibili al pubblico informazioni riguardanti la decisione e le considerazioni su
 cui essa si fonda.
-
-11
-
-0.814.08
 Art. 14
-
-Protezione dell'equilibrio ecologico
 
 Accesso alla giustizia
 
@@ -637,6 +633,13 @@ Accesso alla giustizia
 dell’articolo 11, paragrafo 2 sia stata ignorata, immotivatamente respinta in tutto o in
 parte, non abbia ricevuto una risposta adeguata o comunque non sia stata trattata in
 modo conforme alle disposizioni di tale paragrafo, possa ricorrere dinanzi all’autorità giudiziaria o ad altro organo indipendente e imparziale istituito dalla legge.
+
+11
+
+0.814.08
+
+Protezione dell'equilibrio ecologico
+
 2. Le disposizioni del paragrafo 1 lasciano impregiudicati i diritti e gli obblighi
 delle Parti previsti dai trattati relativi all’oggetto del presente articolo applicabili tra
 esse.
@@ -696,17 +699,17 @@ Riunione delle parti
 
 1. È istituita una riunione delle Parti. La sua prima sessione ha luogo entro due anni
 dall’entrata in vigore del presente Protocollo. Successivamente, le sessioni ordinarie
+della riunione delle Parti si tengono subito prima, parallelamente o subito dopo le
+riunioni ordinarie delle Parti della convenzione, salvo diversa decisione delle Parti
+del presente Protocollo. La riunione delle Parti convoca una sessione straordinaria se
+lo decide nel corso di una sessione ordinaria oppure su richiesta scritta di qualsiasi
+Parte purché, entro sei mesi dalla data in cui il segretario esecutivo della Commissione economica per l’Europa ne abbia dato comunicazione a tutte le Parti, la richiesta ottenga il sostegno di almeno un terzo delle Parti.
 12
 
 Registri delle emissioni e dei trasferimenti di sostanze inquinanti
 
 0.814.08
 
-della riunione delle Parti si tengono subito prima, parallelamente o subito dopo le
-riunioni ordinarie delle Parti della convenzione, salvo diversa decisione delle Parti
-del presente Protocollo. La riunione delle Parti convoca una sessione straordinaria se
-lo decide nel corso di una sessione ordinaria oppure su richiesta scritta di qualsiasi
-Parte purché, entro sei mesi dalla data in cui il segretario esecutivo della Commissione economica per l’Europa ne abbia dato comunicazione a tutte le Parti, la richiesta ottenga il sostegno di almeno un terzo delle Parti.
 2. La riunione delle Parti segue in maniera costante l’attuazione e l’evoluzione del
 presente Protocollo mediante relazioni periodiche delle Parti. A tal fine essa:
 a)
@@ -763,17 +766,17 @@ disporre delle informazioni ai sensi dell’articolo 1 nonché dell’efficacia 
 dei registri nazionali delle emissioni e dei trasferimenti di sostanze inquinanti.
 4. Le Nazioni Unite, le loro agenzie specializzate e l’Agenzia internazionale
 dell’energia atomica nonché gli Stati o le organizzazioni regionali d’integrazione
-economica che, in forza dell’articolo 24, siano ammesse a firmare il presente Proto13
+economica che, in forza dell’articolo 24, siano ammesse a firmare il presente Protocollo senza tuttavia esserne Parti, nonché le organizzazioni intergovernative competenti nei campi cui si riferisce il presente Protocollo, sono ammessi a partecipare
+come osservatori alle sessioni della riunione delle Parti. L’ammissione e la partecipazione degli osservatori sono disciplinate dal regolamento interno adottato dalla
+riunione delle Parti.
+5. Qualsiasi organizzazione non governativa che abbia competenza nei settori cui si
+riferisce il presente Protocollo ed abbia espresso al segretario esecutivo della Com13
 
 0.814.08
 
 Protezione dell'equilibrio ecologico
 
-collo senza tuttavia esserne Parti, nonché le organizzazioni intergovernative competenti nei campi cui si riferisce il presente Protocollo, sono ammessi a partecipare
-come osservatori alle sessioni della riunione delle Parti. L’ammissione e la partecipazione degli osservatori sono disciplinate dal regolamento interno adottato dalla
-riunione delle Parti.
-5. Qualsiasi organizzazione non governativa che abbia competenza nei settori cui si
-riferisce il presente Protocollo ed abbia espresso al segretario esecutivo della Commissione economica per l’Europa il desiderio di essere rappresentata in una sessione
+missione economica per l’Europa il desiderio di essere rappresentata in una sessione
 della riunione delle Parti, viene ammessa a parteciparvi in qualità di osservatrice
 salvo vi si opponga un terzo delle Parti presenti alla sessione. L’ammissione e la
 partecipazione degli osservatori sono disciplinate dal regolamento interno adottato
@@ -810,13 +813,6 @@ l’adozione.
 tutti gli sforzi compiuti non sia possibile raggiungere il consenso, come ultimo
 ricorso l’emendamento è adottato a maggioranza di tre quarti delle Parti presenti alla
 sessione e votanti.
-
-14
-
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti
-
-0.814.08
-
 5. Ai fini del presente articolo, per «Parti presenti e votanti» s’intendono le Parti
 presenti che esprimano un voto favorevole o contrario.
 6. Il segretariato comunica qualsiasi emendamento del presente Protocollo adottato
@@ -824,6 +820,13 @@ a norma del paragrafo 4 al depositario, che lo trasmette a tutte le Parti, agli 
 e organizzazioni regionali d’integrazione economica che abbiano convenuto di
 essere vincolati dal presente Protocollo e per i quali il Protocollo non sia ancora
 entrato in vigore e ai firmatari.
+
+14
+
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti
+
+0.814.08
+
 7. Ogni emendamento che non riguardi un allegato entra in vigore, per le Parti che
 lo hanno ratificato, accettato o approvato, il novantesimo giorno successivo alla data
 in cui il depositario ha ricevuto gli strumenti di ratifica, accettazione o approvazione
@@ -872,17 +875,17 @@ Controllo dell'osservanza del Protocollo
 
 Nella sua prima sessione la riunione delle Parti stabilisce per consenso procedure di
 cooperazione e meccanismi istituzionali di natura extragiudiziale, non contenziosa e
-15
-
-0.814.08
-
-Protezione dell'equilibrio ecologico
-
 consultiva volti a valutare e promuovere l’osservanza delle disposizioni del presente
 Protocollo e ad affrontare i casi di mancata osservanza. Nello stabilire tali procedure
 e meccanismi, la riunione delle Parti esamina tra l’altro l’opportunità di accettare
 informazioni trasmesse dal pubblico su questioni connesse al presente Protocollo.
+
+15
+
+0.814.08
 Art. 23
+
+Protezione dell'equilibrio ecologico
 
 Risoluzione delle controversie
 
@@ -929,15 +932,16 @@ Ratifica, accettazione, approvazione e adesione
 1. Il presente Protocollo è soggetto a ratifica, accettazione o approvazione degli
 Stati e delle organizzazioni regionali di integrazione economica di cui all’articolo 24
 da cui è stato sottoscritto.
+2. Il presente Protocollo è aperto all’adesione degli Stati e delle organizzazioni
+regionali di integrazione economica di cui all’articolo 24 a decorrere dal 1° gennaio
+2004.
+
 16
 
 Registri delle emissioni e dei trasferimenti di sostanze inquinanti
 
 0.814.08
 
-2. Il presente Protocollo è aperto all’adesione degli Stati e delle organizzazioni
-regionali di integrazione economica di cui all’articolo 24 a decorrere dal 1° gennaio
-2004.
 3. Qualsiasi organizzazione regionale di integrazione economica di cui all’articolo 24 che diventi Parte del presente Protocollo senza che alcuno dei suoi Stati
 membri ne sia Parte è soggetta a tutti gli obblighi imposti dal Protocollo stesso.
 Qualora uno o più Stati membri di tale organizzazione siano Parti del presente
@@ -973,19 +977,20 @@ Trascorsi tre anni dall’entrata in vigore del presente Protocollo nei propri c
 ciascuna Parte può in qualsiasi momento denunciare il Protocollo mediante notifica
 scritta al depositario. La denuncia ha effetto a decorrere dal novantesimo giorno
 successivo alla sua ricezione presso il depositario.
-
-17
-
-0.814.08
 Art. 30
-
-Protezione dell'equilibrio ecologico
 
 Testi facenti fede
 
 L’originale del presente Protocollo, i cui testi in lingua francese, inglese e russa
 fanno ugualmente fede, è depositato presso il Segretario generale delle Nazioni
 Unite.
+
+17
+
+0.814.08
+
+Protezione dell'equilibrio ecologico
+
 In fede di che, i sottoscritti, a tal fine debitamente autorizzati, hanno firmato il presente Protocollo.
 Fatto a Kiev il ventuno maggio duemilatré.
 
@@ -1554,19 +1559,14 @@ Per «10 dipendenti» si intende l’equivalente di 10 dipendenti a tempo pieno.
 
 24
 
-25
+0.814.08
 
-8
-9
-10
-11
-12
-13
-14
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
-74-82-8
-630-08-0
-124-38-9
+Allegato II
+
+Sostanze inquinanti
+N°
 
 1
 2
@@ -1575,15 +1575,27 @@ Per «10 dipendenti» si intende l’equivalente di 10 dipendenti a tempo pieno.
 5
 6
 7
+8
+9
+10
+11
+12
+13
+14
 
-2551-62-4
-
-10024-97-2
-7664-41-7
+25
 
 Numero CAS
 
-N°
+74-82-8
+630-08-0
+124-38-9
+10024-97-2
+7664-41-7
+
+2551-62-4
+
+Sostanza inquinante
 
 Metano (CH4)
 Monossido di carbonio (CO)
@@ -1601,15 +1613,83 @@ Totale azoto
 Totale fosforo
 Idroclorofluorocarburi (HCFC)
 
-Sostanza inquinante
+Soglia di emissione
+(colonna 1)
+Nell’aria
 
-Sostanze inquinanti
+Nell’acqua
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
+(colonna 1a)
+
+(colonna 1b)
+
+(colonna 1c)
+
+Soglia di
+trasferimento
+fuori sito delle
+sostanze
+inquinanti
+(colonna 2)
 
 (kg/anno)
 
 (kg/anno)
+
+(kg/anno)
+
+(kg/anno)
+
+Nel suolo
+
+Soglia di
+produzione,
+lavorazione o
+utilizzo
+
+(kg/anno)
+
+(colonna 3)
+
+100 000
+500 000
+100 milioni
+100
+10 000
+10 000
+100 000
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+*
+*
+*
+*
+*
+10 000
+*
 
 100 000
 100
@@ -1623,9 +1703,10 @@ Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 –
 –
 –
+50 000
+5 000
 –
-–
-–
+
 –
 –
 –
@@ -1634,52 +1715,6 @@ Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 5 000
 –
 
-(colonna 1b)
-
-100 000
-500 000
-100 milioni
-100
-10 000
-10 000
-100 000
-
-Nell’acqua
-
-Nell’aria
-(colonna 1a)
-
-Soglia di emissione
-(colonna 1)
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-50 000
-5 000
-–
-
-(kg/anno)
-
-(colonna 1c)
-
-Nel suolo
-
-–
-–
-–
-–
-–
-–
-–
 –
 –
 –
@@ -1688,15 +1723,6 @@ Nel suolo
 10 000
 100
 
-(kg/anno)
-
-Soglia di
-trasferimento
-fuori sito delle
-sostanze
-inquinanti
-(colonna 2)
-
 *
 *
 *
@@ -1704,45 +1730,12 @@ inquinanti
 10 000
 10 000
 10 000
-
-*
-*
-*
-*
-*
-10 000
-*
-
-(kg/anno)
-
-(colonna 3)
-
-Soglia di
-produzione,
-lavorazione o
-utilizzo
-
-Allegato II
 
 0.814.08
 
-7440-38-2
-7440-43-9
-7440-47-3
-7440-50-8
-7439-97-6
-7440-02-0
-7439-92-1
-7440-66-6
-15972-60-8
-309-00-2
-1912-24-9
-57-74-9
-143-50-0
-470-90-6
-85535-84-8
-2921-88-2
-50-29-3
+Protezione dell'equilibrio ecologico
+
+N°
 
 15
 16
@@ -1768,7 +1761,25 @@ Allegato II
 
 Numero CAS
 
-N°
+7440-38-2
+7440-43-9
+7440-47-3
+7440-50-8
+7439-97-6
+7440-02-0
+7439-92-1
+7440-66-6
+15972-60-8
+309-00-2
+1912-24-9
+57-74-9
+143-50-0
+470-90-6
+85535-84-8
+2921-88-2
+50-29-3
+
+Sostanza inquinante
 
 Clorofluorocarburi (CFC)
 Halon
@@ -1790,66 +1801,52 @@ Cloroalcani, C10-C13
 Clorpirifos
 DDT
 
-Sostanza inquinante
-
-Protezione dell'equilibrio ecologico
-
-(colonna 1b)
-(kg/anno)
-
-(kg/anno)
-
-1
-1
-20
-10
-100
-100
-10
-50
-200
-200
-–
-1
-–
-1
-1
-–
-–
-–
-1
+Soglia di emissione
+(colonna 1)
+Nell’aria
 
 Nell’acqua
 
-Nell’aria
 (colonna 1a)
 
-Soglia di emissione
-(colonna 1)
+(colonna 1b)
 
-–
-–
-5
-5
-50
-50
-1
-20
-20
-100
-1
-1
-1
-1
-1
-1
-1
-1
-1
+(colonna 1c)
+
+Soglia di
+trasferimento
+fuori sito delle
+sostanze
+inquinanti
+(colonna 2)
 
 (kg/anno)
 
-(colonna 1c)
+(kg/anno)
+
+(kg/anno)
+
+(kg/anno)
+
+1
+1
+20
+10
+100
+100
+10
+50
+200
+200
+–
+1
+–
+1
+1
+–
+–
+–
+1
 
 Nel suolo
 
@@ -1873,7 +1870,25 @@ Nel suolo
 1
 1
 
-(kg/anno)
+–
+–
+5
+5
+50
+50
+1
+20
+20
+100
+1
+1
+1
+1
+1
+1
+1
+1
+1
 
 100
 100
@@ -1896,51 +1911,39 @@ Nel suolo
 1
 
 Soglia di
-trasferimento
-fuori sito delle
-sostanze
-inquinanti
-(colonna 2)
-
-10 000
-10 000
-50
-5
-10 000
-10 000
-5
-10 000
-50
-10 000
-10 000
-1
-10 000
-1
-1
-10 000
-10 000
-10 000
-1
+produzione,
+lavorazione o
+utilizzo
 
 (kg/anno)
 
 (colonna 3)
 
-Soglia di
-produzione,
-lavorazione o
-utilizzo
+10 000
+10 000
+50
+5
+10 000
+10 000
+5
+10 000
+50
+10 000
+10 000
+1
+10 000
+1
+1
+10 000
+10 000
+10 000
+1
 
 0.814.08
 
-27
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
-107-06-2
-75-09-2
-60-57-1
-330-54-1
-115-29-7
-72-20-8
+N°
 
 34
 35
@@ -1962,22 +1965,29 @@ utilizzo
 51
 52
 
-608-93-5
-87-86-5
-1336-36-3
-122-34-9
-127-18-4
+27
 
+Numero CAS
+
+107-06-2
+75-09-2
+60-57-1
+330-54-1
+115-29-7
+72-20-8
 76-44-8
 118-74-1
 87-68-3
 608-73-1
 58-89-9
 2385-85-5
+608-93-5
+87-86-5
+1336-36-3
+122-34-9
+127-18-4
 
-Numero CAS
-
-N°
+Sostanza inquinante
 
 1,2-dicloroetano (EDC)
 Diclorometano (DCM)
@@ -1999,35 +2009,32 @@ Bifenili policlorurati (PCB)
 Simazina
 Tetracloroetilene (PER)
 
-Sostanza inquinante
+Soglia di emissione
+(colonna 1)
+Nell’aria
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
+Nell’acqua
 
-(kg/anno)
-
-(kg/anno)
-
-10
-10
-1
-1
-1
-1
-5 000
-1
-1
-1
-1
-1
-1
-0,001
-1
-1
-0,1
-1
-–
+(colonna 1a)
 
 (colonna 1b)
+
+(colonna 1c)
+
+Soglia di
+trasferimento
+fuori sito delle
+sostanze
+inquinanti
+(colonna 2)
+
+(kg/anno)
+
+(kg/anno)
+
+(kg/anno)
+
+(kg/anno)
 
 5 000
 5 000
@@ -2049,15 +2056,27 @@ Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 –
 2 000
 
-Nell’acqua
+10
+10
+1
+1
+1
+1
+5 000
+1
+1
+1
+1
+1
+1
+0,001
+1
+1
+0,1
+1
+–
 
-Nell’aria
-(colonna 1a)
-
-Soglia di emissione
-(colonna 1)
-
-(kg/anno)
+Nel suolo
 
 10
 10
@@ -2079,12 +2098,6 @@ Soglia di emissione
 1
 –
 
-(colonna 1c)
-
-Nel suolo
-
-(kg/anno)
-
 100
 100
 1
@@ -2106,11 +2119,13 @@ Nel suolo
 5 000
 
 Soglia di
-trasferimento
-fuori sito delle
-sostanze
-inquinanti
-(colonna 2)
+produzione,
+lavorazione o
+utilizzo
+
+(kg/anno)
+
+(colonna 3)
 
 10 000
 10 000
@@ -2132,32 +2147,11 @@ inquinanti
 10 000
 10 000
 
-(kg/anno)
-
-(colonna 3)
-
-Soglia di
-produzione,
-lavorazione o
-utilizzo
-
 0.814.08
 
-56-23-5
-12002-48-1
-71-55-6
-79-34-5
-79-01-6
-67-66-3
-8001-35-2
-75-01-4
-120-12-7
-71-43-2
+Protezione dell'equilibrio ecologico
 
-100-41-4
-
-75-21-8
-34123-59-6
+N°
 
 53
 54
@@ -2170,25 +2164,20 @@ utilizzo
 61
 62
 
-63
-64
-65
-
-66
-67
-
-28
-
 Numero CAS
 
-N°
+Sostanza inquinante
 
-Ossido di etilene
-Isoproturon
-
-Eteri di difenile polibromurati (PBDE)
-Etossilati di nonilfenolo (NP/NPE) e sostanze connesse
-Etilbenzene
+56-23-5
+12002-48-1
+71-55-6
+79-34-5
+79-01-6
+67-66-3
+8001-35-2
+75-01-4
+120-12-7
+71-43-2
 
 Tetraclorometano (TCM)
 Triclorobenzeni (TCB)
@@ -2201,44 +2190,53 @@ Cloruro di vinile
 Antracene
 Benzene
 
-Sostanza inquinante
+63
+64
+65
 
-Protezione dell'equilibrio ecologico
+100-41-4
 
-(kg/anno)
+Eteri di difenile polibromurati (PBDE)
+Etossilati di nonilfenolo (NP/NPE) e sostanze connesse
+Etilbenzene
 
-(kg/anno)
+66
+67
 
-1 000
-–
+75-21-8
+34123-59-6
 
-–
-–
-–
+Ossido di etilene
+Isoproturon
 
-–
-–
-–
-–
-–
-–
-1
-10
-1
-200
-(espresso
-come
-BTEX)a
-1
-1
-200
-(espresso
-come
-BTEX)a
-10
-1
+28
+
+Soglia di emissione
+(colonna 1)
+Nell’aria
+
+Nell’acqua
+
+(colonna 1a)
 
 (colonna 1b)
+
+(colonna 1c)
+
+Soglia di
+trasferimento
+fuori sito delle
+sostanze
+inquinanti
+(colonna 2)
+
+(kg/anno)
+
+(kg/anno)
+
+(kg/anno)
+
+(kg/anno)
 
 100
 10
@@ -2251,13 +2249,12 @@ BTEX)a
 50
 1 000
 
-Nell’acqua
+–
+–
+–
 
-Nell’aria
-(colonna 1a)
-
-Soglia di emissione
-(colonna 1)
+1 000
+–
 
 –
 –
@@ -2280,13 +2277,31 @@ come
 BTEX)a
 10
 1
-
-(kg/anno)
-
-(colonna 1c)
 
 Nel suolo
 
+–
+–
+–
+–
+–
+–
+1
+10
+1
+200
+(espresso
+come
+BTEX)a
+1
+1
+200
+(espresso
+come
+BTEX)a
+10
+1
+
 5 000
 5 000
 5 000
@@ -2308,66 +2323,39 @@ come
 BTEX)a
 100
 5
-
-(kg/anno)
-
-Soglia di
-trasferimento
-fuori sito delle
-sostanze
-inquinanti
-(colonna 2)
-
-10 000
-10 000
-
-10 000
-10 000
-10 000
-
-10 000
-10 000
-10 000
-10 000
-10 000
-10 000
-1
-10 000
-50
-10 000
-
-(kg/anno)
-
-(colonna 3)
 
 Soglia di
 produzione,
 lavorazione o
 utilizzo
 
+(kg/anno)
+
+(colonna 3)
+
+10 000
+10 000
+10 000
+10 000
+10 000
+10 000
+1
+10 000
+50
+10 000
+
+10 000
+10 000
+10 000
+
+10 000
+10 000
+
 0.814.08
 
-1332-21-4
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
-79
-80
-81
-
-29
-
-1582-09-8
-1330-20-7
-
-108-88-3
-
-77
-78
-
-74
-75
-76
-
-91-20-3
+N°
 
 68
 69
@@ -2376,23 +2364,11 @@ utilizzo
 72
 73
 
-117-81-7
-108-95-2
-
 Numero CAS
 
-N°
+91-20-3
 
-Cloruri (espressi come Cl totale)
-Cloro e composti inorganici (espressi come HCl)
-Amianto
-
-Tributilstagno e composti
-Trifenilstagno e composti
-Carbonio organico totale (TOC) (espresso come C totale
-o COD/3)
-Trifluralina
-Xileni
+108-88-3
 
 Naftalene
 Composti organostannici (espressi come Sn totale)
@@ -2401,33 +2377,93 @@ Fenoli (espressi come C totale)
 Idrocarburi policiclici aromatici (IPA)b
 Toluene
 
+1582-09-8
+1330-20-7
+
+Tributilstagno e composti
+Trifenilstagno e composti
+Carbonio organico totale (TOC) (espresso come C totale
+o COD/3)
+Trifluralina
+Xileni
+
+1332-21-4
+
+Cloruri (espressi come Cl totale)
+Cloro e composti inorganici (espressi come HCl)
+Amianto
+
+117-81-7
+108-95-2
+
+74
+75
+76
+77
+78
+
+79
+80
+81
+
+29
+
 Sostanza inquinante
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
+Soglia di emissione
+(colonna 1)
+Nell’aria
+
+Nell’acqua
+
+(colonna 1a)
+
+(colonna 1b)
+
+(colonna 1c)
+
+Soglia di
+trasferimento
+fuori sito delle
+sostanze
+inquinanti
+(colonna 2)
+
+(kg/anno)
+
+(kg/anno)
+
+(kg/anno)
+
+(kg/anno)
+
+100
+–
+10
+–
+50
+–
+
+–
+–
+–
+–
+–
 
 –
 10 000
 1
 
-–
-–
+Nel suolo
 
-–
-–
-–
-
-(kg/anno)
+Soglia di
+produzione,
+lavorazione o
+utilizzo
 
 (kg/anno)
 
-1
-200
-(espresso
-come
-BTEX)a
-2 milioni
-–
-1
+(colonna 3)
 
 10
 50
@@ -2442,32 +2478,6 @@ BTEX)a
 1
 50 000
 
-(colonna 1b)
-
-100
-–
-10
-–
-50
-–
-
-Nell’acqua
-
-Nell’aria
-(colonna 1a)
-
-Soglia di emissione
-(colonna 1)
-
-1
-200
-(espresso
-come
-BTEX)a
-2 milioni
-–
-1
-
 10
 50
 1
@@ -2481,21 +2491,6 @@ BTEX)a
 1
 –
 
-(kg/anno)
-
-(colonna 1c)
-
-Nel suolo
-
-5
-2 000
-(espresso
-come
-BTEX)a
-2 milioni
-–
-10
-
 100
 50
 100
@@ -2509,18 +2504,39 @@ BTEX)a
 5
 –
 
-(kg/anno)
-
-Soglia di
-trasferimento
-fuori sito delle
-sostanze
-inquinanti
-(colonna 2)
-
-10 000c
 10 000
 10 000
+10 000
+10 000
+50
+10 000
+
+1
+200
+(espresso
+come
+BTEX)a
+2 milioni
+–
+1
+
+1
+200
+(espresso
+come
+BTEX)a
+2 milioni
+–
+1
+
+5
+2 000
+(espresso
+come
+BTEX)a
+2 milioni
+–
+10
 
 10 000
 10 000
@@ -2529,23 +2545,31 @@ inquinanti
 10 000
 **
 
+10 000c
 10 000
 10 000
-10 000
-10 000
-50
-10 000
-
-(kg/anno)
-
-(colonna 3)
-
-Soglia di
-produzione,
-lavorazione o
-utilizzo
 
 0.814.08
+
+Protezione dell'equilibrio ecologico
+
+N°
+
+82
+83
+84
+85
+86
+a
+b
+
+c
+
+Numero CAS
+
+74-90-8
+
+Sostanza inquinante
 
 Cianuri (espressi come CN totale)
 Fluoruri (espressi come F totale)
@@ -2553,53 +2577,17 @@ Fluoro e composti inorganici (espressi come HF)
 Acido cianidrico (HCN)
 Particolato (PM10)
 
-Sostanza inquinante
-
-(kg/anno)
-
-(kg/anno)
-
-50
-2 000
-–
-–
-–
-
-(colonna 1b)
-
-–
-–
-5 000
-200
-50 000
+Soglia di emissione
+(colonna 1)
+Nell’aria
 
 Nell’acqua
 
-Nell’aria
 (colonna 1a)
 
-Soglia di emissione
-(colonna 1)
-
-(kg/anno)
-
-50
-2 000
-–
-–
-–
+(colonna 1b)
 
 (colonna 1c)
-
-Nel suolo
-
-500
-10 000
-–
-–
-–
-
-(kg/anno)
 
 Soglia di
 trasferimento
@@ -2608,22 +2596,54 @@ sostanze
 inquinanti
 (colonna 2)
 
-10 000
-10 000c
-10 000
-10 000
-*
+(kg/anno)
 
 (kg/anno)
 
-(colonna 3)
+(kg/anno)
+
+(kg/anno)
+
+–
+–
+5 000
+200
+50 000
+
+50
+2 000
+–
+–
+–
+
+Nel suolo
+
+50
+2 000
+–
+–
+–
+
+500
+10 000
+–
+–
+–
 
 Soglia di
 produzione,
 lavorazione o
 utilizzo
 
-0.814.08
+(kg/anno)
+
+(colonna 3)
+
+10 000
+10 000c
+10 000
+10 000
+*
 
 Occorre comunicare i dati relativi alle singole sostanze inquinanti se viene superata la soglia per i BTEX (parametro globale che fa riferimento a benzene,
 toluene, etilbenzene e xilene).
@@ -2632,57 +2652,30 @@ il benzo(k)fluorantene (207-08-9) e l’indeno(1,2,3-cd)pirene (193-39-5) (ai se
 sull’inquinamento atmosferico transfrontaliero a grande distanza).
 Espressi come composti inorganici.
 
-74-90-8
-
-Numero CAS
-
-30
-
-La colonna 2 contiene le soglie di cui all’articolo 7, paragrafo 1, lettera a), punto ii). Se viene superata la soglia indicata in tale colonna per una
-determinata sostanza inquinante, le Parti che hanno optato per un sistema di presentazione dei dati ai sensi dell’articolo 7, paragrafo 1, lettera a),
-punto ii) hanno l’obbligo di comunicare le informazioni relative ai trasferimenti fuori sito di tale sostanza effettuati dall’impianto in questione.
-
+Note esplicative:
+Per «numero CAS» della sostanza inquinante si intende l’identificatore del Chemical Abstracts Service.
 La colonna 1 contiene le soglie di cui all’articolo 7, paragrafo 1, lettera a), punti i) e iv). Se viene superata la soglia stabilita per uno dei tre comparti (aria, acqua o suolo), le Parti che hanno optato per un sistema di presentazione dei dati ai sensi dell’articolo 7, paragrafo 1, lettera a) hanno
 l’obbligo di comunicare le informazioni relative alle emissioni o, per le sostanze inquinanti immesse nelle acque reflue destinate al trattamento, i
 trasferimenti nell’ambiente relativi a quel comparto effettuati dall’impianto in questione.
+La colonna 2 contiene le soglie di cui all’articolo 7, paragrafo 1, lettera a), punto ii). Se viene superata la soglia indicata in tale colonna per una
+determinata sostanza inquinante, le Parti che hanno optato per un sistema di presentazione dei dati ai sensi dell’articolo 7, paragrafo 1, lettera a),
+punto ii) hanno l’obbligo di comunicare le informazioni relative ai trasferimenti fuori sito di tale sostanza effettuati dall’impianto in questione.
+30
 
-Per «numero CAS» della sostanza inquinante si intende l’identificatore del Chemical Abstracts Service.
-
-Note esplicative:
-
-c
-
-b
-
-a
-
-82
-83
-84
-85
-86
-
-N°
-
-Protezione dell'equilibrio ecologico
+Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
 
 0.814.08
-
-31
-
-Il doppio asterisco (**) indica che, per la sostanza in questione, occorre fare riferimento alla soglia di emissione riportata nella colonna 1b invece
-che a una soglia di produzione, lavorazione o utilizzo.
-
-L’asterisco (*) indica che, per la sostanza in questione, occorre fare riferimento alla soglia di emissione riportata nella colonna 1a invece che a una
-soglia di produzione, lavorazione o utilizzo.
-
-Il trattino (–) indica che il parametro in questione non fa scattare automaticamente gli obblighi di comunicazione dei dati.
 
 La colonna 3 contiene le soglie di cui all’articolo 7, paragrafo 1, lettera b). Se viene superata la soglia indicata in tale colonna per una determinata
 sostanza inquinante, le Parti che hanno optato per un sistema di presentazione dei dati ai sensi dell’articolo 7, paragrafo 1, lettera b) hanno
 l’obbligo di comunicare le informazioni relative alle emissioni e ai trasferimenti fuori sito di tale sostanza effettuati dall’impianto in questione.
+Il trattino (–) indica che il parametro in questione non fa scattare automaticamente gli obblighi di comunicazione dei dati.
+L’asterisco (*) indica che, per la sostanza in questione, occorre fare riferimento alla soglia di emissione riportata nella colonna 1a invece che a una
+soglia di produzione, lavorazione o utilizzo.
+Il doppio asterisco (**) indica che, per la sostanza in questione, occorre fare riferimento alla soglia di emissione riportata nella colonna 1b invece
+che a una soglia di produzione, lavorazione o utilizzo.
 
-Registri delle emissioni e dei trasferimenti di sostanze inquinanti. Prot.
+31
 
 0.814.08
 
@@ -2913,16 +2906,17 @@ l’ha emessa, o se questo non può essere investito della questione, ad un altr
 
 Protezione dell'equilibrio ecologico
 
-Campo d’applicazione il 31 agosto 2009
+Campo d’applicazione il 6 marzo 20124
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Albania
+Austria
 Belgio*
+Bulgaria
 Ceca, Repubblica
-Comunità europea*
 Croazia
 Danimarca* a
 Estonia
@@ -2932,19 +2926,26 @@ Germania
 Lettonia
 Lituania
 Lussemburgo
+Macedonia
 Norvegia
 Paesi Bassi
+Portogallo
 Regno Unito
 Romania
+Serbia*
 Slovacchia
+Slovenia
+Spagna
 Svezia
 Svizzera
 Ungheria
+Unione europea*
 
 16 giugno
+23 marzo
 12 marzo
+15 gennaio
 12 agosto
-21 febbraio
 14 luglio
 13 ottobre
 15 agosto
@@ -2954,27 +2955,36 @@ Ungheria
 24 aprile
 5 marzo
 7 febbraio
+2 novembre
 27 giugno
 11 febbraio
+8 ottobre
 31 luglio
 26 agosto
+23 novembre
 1° aprile
+23 aprile
+24 settembre
 15 ottobre
 27 aprile
 13 luglio
+21 febbraio
 
 *
 
 a
+
+4
 
 36
 
 Entrata in vigore
 
 2009 A
+2010
 2009
+2010
 2009
-2006
 2008
 2008
 2007
@@ -2984,17 +2994,25 @@ Entrata in vigore
 2008
 2009
 2006
+2010
 2008
 2008
 2009
 2009
+2009
+2011
 2008 A
+2010
+2009
 2008
 2007
 2009
+2006
 
 8 ottobre
+21 giugno
 8 ottobre
+15 aprile
 10 novembre
 8 ottobre
 8 ottobre
@@ -3005,17 +3023,25 @@ Entrata in vigore
 8 ottobre
 8 ottobre
 8 ottobre
+31 gennaio
 8 ottobre
 8 ottobre
-8 ottobre
+6 gennaio
 29 ottobre
 24 novembre
+21 febbraio
 8 ottobre
+22 luglio
+23 dicembre
 8 ottobre
 8 ottobre
 11 ottobre
+8 ottobre
 
 2009
+2010
+2009
+2010
 2009
 2009
 2009
@@ -3026,11 +3052,15 @@ Entrata in vigore
 2009
 2009
 2009
+2011
 2009
 2009
+2010
 2009
 2009
+2012
 2009
+2010
 2009
 2009
 2009
@@ -3043,3 +3073,7 @@ può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Uni
 http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Il Prot. non si applica alle Isole Faeröer e alla Groenlandia.
+
+RU 2009 5167 e 2012 1665.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
