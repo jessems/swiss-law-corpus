@@ -4,8 +4,8 @@ sr: "131.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1136_fga"
 title: "Verfassung des Kantons Waadt, vom 14. April 2003"
 lang: "de"
-version: "2010-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20101208/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20101208-de-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20120306-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Waadt
-vom 14. April 2003 (Stand am 8. Dezember 2010)
+vom 14. April 2003 (Stand am 6. März 2012)
 
 Im Bestreben, die Entfaltung des Einzelnen in einer harmonischen Gesellschaft
 zu fördern,
@@ -56,10 +56,6 @@ Inschrift «Liberté et Patrie» («Freiheit und Vaterland»).
 
 geteilt, oben die in drei Zeilen angeordneten Worte «Liberté et Patrie»
 in goldenen schwarz umränderten Lettern.
-Art. 3
-Amtssprache
-
-Die Amtssprache des Kantons ist Französisch.
 
 Angenommen in der Volksabstimmung vom 22. Sept. 2002. Gewährleistungsbeschluss der
 BVers. vom 24. Sept. 2003 (BBl 2003 6879 3590).
@@ -72,7 +68,12 @@ entsprechenden Ausgabe dieser Sammlung.
 Kantonsverfassungen
 
 131.231
+Art. 3
+Amtssprache
+
+Die Amtssprache des Kantons ist Französisch.
 Art. 4
+
 Kantonshauptstadt
 
 Die Kantonshauptstadt ist Lausanne.
@@ -2315,6 +2316,12 @@ erhebt dafür weder Abgaben noch Gebühren.
 4 Ohne die Zustimmung der Stimmberechtigten der einzelnen betrof-
 
 fenen Gemeinden darf kein Zusammenschluss erfolgen. Die Abstimmungen finden gleichzeitig statt.
+5 In Abweichung von den Artikeln 144 und 148 kann die Dauer der
+
+Mandate der Mitglieder des Gemeinderates und der Exekutiven der
+betroffenen Gemeinden ohne Wahlgang bis zum Inkrafttreten einer
+Gemeindefusion verlängert werden, wenn diese innerhalb von sechs
+Monaten nach Beendigung dieser Gemeindemandate stattfindet.11
 Art. 152
 Initiativrecht und
 Verfahren
@@ -2338,11 +2345,22 @@ Vom Staat
 beantragter
 Zusammenschluss
 
+11
+
 Bei Bedarf und unter den vom Gesetz vorgesehenen Voraussetzungen
 kann der Staat den Stimmberechtigten der einzelnen betroffenen
 Gemeinden einen Grundsatzentscheid über den Zusammenschluss
 zweier oder mehrerer Gemeinden oder über eine Änderung ihres
 Gebiets unterbreiten.
+
+Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
+vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 6, 2011 8041).
+
+35
+
+Kantonsverfassungen
+
+131.231
 
 2. Kapitel:
 Zusammenarbeit unter Gemeinden, Gemeindeverbände
@@ -2351,12 +2369,6 @@ Art. 155
 Zusammenarbeit 1 Der Staat fördert die Zusammenarbeit unter Gemeinden, insbesondeunter Gemeinden
 
 re die Gemeindeverbände.
-
-35
-
-Kantonsverfassungen
-
-131.231
 
 2 Die Gemeinden können eine oder mehrere Aufgaben an Gemeinde-
 
@@ -2398,23 +2410,22 @@ aus benachbarten städtischen Gemeinden besteht und eine Zentrumsstadt umfasst. 
 Kontrolle der Agglomeration entsprechend den Regelungen, die für
 Gemeindeverbände gelten.
 
+36
+
+131.231
+
+Waadt
+
 3. Kapitel: Bezirke
 Art. 158
 Definition,
 Anzahl und
 Aufgaben
 
-36
-
 1 Das Kantonsgebiet ist in Bezirke aufgeteilt. Das Gesetz legt deren
 
 Anzahl fest und bestimmt die Zuordnung der einzelnen Gemeinden zu
 einem Bezirk.
-
-131.231
-
-Waadt
-
 2 Die
 
 Bezirke sind Verwaltungs- und Gerichtseinheiten, in denen
@@ -2458,22 +2469,23 @@ regelt die Einzelheiten der Kontrolle dieser juristischen Personen.
 2 Vom Staat gegründete Versicherungseinrichtungen werden autonom
 
 geführt; ihr Kapital bleibt Eigentum der Versicherten.
-Art. 163
+
+37
+
+131.231
+
+Kantonsverfassungen
+
 Haushaltsführung
 
 1 Die Haushaltsführung des Staates muss sparsam und effizient sein;
 
+Art. 163
 sie wirkt darauf hin, die Auswirkungen der Konjunkturzyklen abzumildern.
 2 Vor der Vorlage eines ausgabenwirksamen Gesetzes- oder Dekrets-
 
 entwurfs stellt der Staatsrat die Finanzierung sicher und beantragt
 gegebenenfalls die notwendigen Fiskal- oder Ausgleichsmassnahmen.
-
-37
-
-Kantonsverfassungen
-
-131.231
 Art. 164
 Verfahren für
 den Voranschlag
@@ -2510,18 +2522,19 @@ Artikel 131 vorgesehenen Wahlvorbereitungskommission vom Grossen Rat gewählt.
 der Finanzführung der vom Gesetz bezeichneten öffentlichen Einrichtungen sowie der Verwendung der öffentlichen Mittel unter dem
 Gesichtspunkt der Gesetzmässigkeit, der Ordnungsmässigkeit der
 Buchführung und der Wirtschaftlichkeit zuständig.
-3 Er legt seinen Arbeitsplan selber fest. Ausnahmsweise kann ihm der
-
-Grosse Rat Aufträge erteilen.
-4 Er veröffentlicht die Ergebnisse seiner Arbeiten, sofern dem kein
-
-überwiegendes öffentliches oder privates Interesse entgegensteht.
 
 38
 
 131.231
 
 Waadt
+
+3 Er legt seinen Arbeitsplan selber fest. Ausnahmsweise kann ihm der
+
+Grosse Rat Aufträge erteilen.
+4 Er veröffentlicht die Ergebnisse seiner Arbeiten, sofern dem kein
+
+überwiegendes öffentliches oder privates Interesse entgegensteht.
 
 3. Kapitel:
 Besteuerung und Lastenausgleich unter den Gemeinden
@@ -2571,8 +2584,13 @@ Grundsätze
 2 Er
 
 berücksichtigt den Beitrag der Kirchen und Religionsgemeinschaften zum sozialen Zusammenhalt und zur Vermittlung von Grundwerten.
-Art. 170
 
+39
+
+Kantonsverfassungen
+
+131.231
+Art. 170
 Öffentlichrechtliche
 Kirchen
 
@@ -2587,11 +2605,6 @@ Institutionen mit Rechtspersönlichkeit anerkannt.
 Aufgaben, die sie im Kanton im Dienste aller wahrnehmen.
 3 Das Gesetz legt die Leistungen des Staates und der Gemeinden fest.
 
-39
-
-Kantonsverfassungen
-
-131.231
 Art. 171
 Religionsgemeinschaften
 von öffentlichem
@@ -2639,11 +2652,6 @@ und die Amtsdauer.
 
 Schlussabstimmung findet erst statt, wenn die Stimmberechtigten die
 Wahl unter sämtlichen Varianten getroffen haben.
-5 Lehnen die Stimmberechtigten den Entwurf der neuen Verfassung
-
-ab, so erarbeitet das für die Totalrevision zuständige Organ einen
-zweiten Entwurf. Bei erneuter Ablehnung durch das Stimmvolk wird
-die Revision hinfällig.
 
 40
 
@@ -2651,6 +2659,11 @@ die Revision hinfällig.
 
 Waadt
 
+5 Lehnen die Stimmberechtigten den Entwurf der neuen Verfassung
+
+ab, so erarbeitet das für die Totalrevision zuständige Organ einen
+zweiten Entwurf. Bei erneuter Ablehnung durch das Stimmvolk wird
+die Revision hinfällig.
 Art. 174
 Teilrevision
 
@@ -2710,6 +2723,11 @@ Verfassung:
 im Frühjahr 2006 für die Gemeindebehörden; die laufende
 Legislatur endet am 30. Juni 2006;
 
+41
+
+Kantonsverfassungen
+
+131.231
 –
 
 im Frühjahr 2007 für die Kantonsbehörden; die laufende Legislatur endet am 30. Juni 2007.
@@ -2717,12 +2735,6 @@ im Frühjahr 2007 für die Kantonsbehörden; die laufende Legislatur endet am 30
 2 Artikel 115 (Präsidium des Staatsrates) ist ab Beginn der Legislatur,
 
 die auf das Inkrafttreten dieser Verfassung folgt, anwendbar.
-
-41
-
-Kantonsverfassungen
-
-131.231
 3 Bis
 
 zum Inkrafttreten der neuen Gebietsaufteilung des Kantons
@@ -2735,7 +2747,7 @@ Sitze.
 4 Die Amtsdauer der Richter und der Ersatzrichter des Kantonsge-
 
 richts und des Verwaltungsgerichts wird bis zum 31. Dezember 2007
-verlängert.11
+verlängert.12
 Art. 179
 Einzelne
 Übergangsbestimmungen
@@ -2751,17 +2763,15 @@ nach Inkrafttreten dieser Verfassung in Kraft.
 Die Vollzugsgesetzgebung zum VI. Titel Gemeinden und Bezirke
 muss innerhalb von zwei Jahren ab Inkrafttreten dieser Verfassung
 verabschiedet werden.
-3bis.12 Zu Art. 129
+3bis.13 Zu Art. 129
 Die nach Artikel 129 der Verfassung des Kantons Waadt erforderliche
 Ausführungsgesetzgebung muss spätestens bei Ablauf der in Artikel 130 des Bundesgesetzes vom 17. Juni 2005 über das Bundesgericht vorgesehenen Frist zur Anpassung der kantonalen Bestimmungen
 in Zivil- und Strafsachen erlassen sein.
 4. Zu Art. 151 Abs. 2
 Den Gemeinden, die sich innerhalb von zehn Jahren ab Veröffentlichung des Gesetzes zusammenschliessen, wird eine Prämie gewährt.
-5. Zu Art. 158
-Innerhalb von zehn Jahren ab Inkrafttreten dieser Verfassung beantragt der Staatsrat eine neue Gebietsaufteilung des Kantons im Hinblick auf die Verringerung der Anzahl der Bezirke; dabei sind die
 
-11
 12
+13
 
 42
 
@@ -2774,6 +2784,8 @@ BVers vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 3 5965).
 
 Waadt
 
+5. Zu Art. 158
+Innerhalb von zehn Jahren ab Inkrafttreten dieser Verfassung beantragt der Staatsrat eine neue Gebietsaufteilung des Kantons im Hinblick auf die Verringerung der Anzahl der Bezirke; dabei sind die
 Bedürfnisse der Bevölkerung sowie die Kommunikationsmöglichkeiten zu berücksichtigen. Die Anzahl der Bezirke wird zwischen acht
 und zwölf betragen.
 6. Zu Art. 165
@@ -2819,8 +2831,8 @@ Amnestie (Begnadigung)
 Amt, öffentliches
 – Bezirke 1
 – Dauer
-– Gemeindeexekutive, Gemeindepräsident / -präsidentin 148
-– Generalrat, Gemeinderat 144
+– Gemeindeexekutive, Gemeindepräsident / -präsidentin 148, 1515
+– Generalrat, Gemeinderat 144, 1515
 – Grosser Rat 92
 – Kantons-, Sozialversicherungs- und
 Verwaltungsgericht 131
@@ -2918,8 +2930,9 @@ Gebiet
 – Garantie an die Gemeinden 1372
 Gemeinden
 – Bezirke 158, 1795
-– Gemeindeexekutive 148–150
-– Gemeinderat oder Generalrat 144–147
+– Gemeindeexekutive 148–150, 1515
+– Gemeinderat oder Generalrat 144–147,
+1515
 – Befugnisse 146
 – Zusammensetzung 144
 – Grundsätze 137–140
@@ -2929,6 +2942,8 @@ Gemeinden
 – Zusammenarbeit unter Gemeinden
 – Agglomerationen 157
 – Gemeindeverbände 156
+– Zusammenschluss von Gemeinden
+151–154
 Gemeindepräsidentin / Gemeindepräsident
 – Grundsätze 148
 – spezielle Aufgaben 1503
@@ -2956,12 +2971,12 @@ Gesetz
 – Übergangsbestimmungen 1763
 – Volksinitiative (Gesetzesänderung) 78
 – Vollzug der Erlasse 1202
-Gesundheit
-– Gesundheitswesen 65
-– Schutz vor Passivrauchen 65a
 
 131.231
 
+Gesundheit
+– Gesundheitswesen 65
+– Schutz vor Passivrauchen 65a
 Gewalten s. Behörden, s. Vollzug
 Gewaltenteilung
 – Grundsatz 89
@@ -3011,13 +3026,13 @@ Kirche
 – römisch-katholische Kirche 170
 – spirituelle Unabhängigkeit 172
 Kirchgemeinden s. Gemeinden
-Lavaux 52a, 1791
-Legislatur 92
-Mediation 43, 1061d
 
 45
 
 131.231
+Lavaux 52a, 1791
+Legislatur 92
+Mediation 43, 1061d
 Medien
 – Medienfreiheit 20
 Mehrheit
@@ -3067,15 +3082,15 @@ Wahlrecht 75
 – Koalitionsfreiheit 23
 – Legalitätsprinzip 30, 381
 – Kunstfreiheit 18
-– Medienfreiheit 20
-– Meinungs- und Informationsfreiheit 17
-– Niederlassungsfreiheit 24
-– persönliche Freiheit 16, 17
 
 46
 
 Kantonsverfassungen
 
+– Medienfreiheit 20
+– Meinungs- und Informationsfreiheit 17
+– Niederlassungsfreiheit 24
+– persönliche Freiheit 16, 17
 – Petitionsrecht 31
 – politische Freiheit 32
 – Rechtsgleichheit 10
@@ -3124,14 +3139,14 @@ Richter
 – Recht auf einen unabhängigen und
 unparteiischen Richte 28
 – Unabhängigkeit 126
+
+Waadt
+
 Schule
 – öffentliche Schulen 46, 51
 – private Stätten 50, 51
 – Tagesschule 63a
 Schutzgebiet 52a, 1791
-
-Waadt
-
 Sicherheit und öffentliche Ordnung
 – im Allgemeinen 6
 – Staatsrat 124, 125
@@ -3179,12 +3194,11 @@ Rat 132
 – des Staatsrats
 – Genehmigung durch den Grossen
 Rat 1053
+
+131.231
 – Staatsrechnung und Anleihen 105
 – Staatsrechnung und Bilanz, Präsentation an den Grossen Rat 122
 – über die Verwaltung der Rechtspflege 107
-
-131.231
-
 Ständerat
 – Wahl der Mitglieder 771c
 Steuern und Abgaben
@@ -3192,7 +3206,7 @@ Steuern und Abgaben
 – Gemeinden 168
 Strafrecht
 – Begnadigung und die Amnestie 1091
-– Todesstrafe 121
+– Todesstrafe, Verbot 121
 Unterricht
 – Ausbildung von Erwachsenen 49
 – öffentlicher 45
@@ -3232,13 +3246,13 @@ Vollzug
 – kommunale Vollzugsgewalt 148–150
 – Kompetenzen des Gemeindepräsidenten / der Gemeindepräsidentin 150
 – Vollzugsgewalt 112–125
-Wählbarkeit
-– Grundsätze 75
-– Grosser Rat 93
 
 47
 
 131.231
+Wählbarkeit
+– Grundsätze 75
+– Grosser Rat 93
 – Wiederwahl
 – Präsidentin oder Präsident des
 Grossen Rats 94
@@ -3258,14 +3272,14 @@ Wahlen, Ernennungen
 – Staatsrat 77
 – Ständerat 77
 – Verfassungsrat 1733
-– Wahlkreise (Grosser Rat) 93
-– Wahlmodus, Wahlkörper (Staatsrat)
-114, 74
 
 48
 
 Kantonsverfassungen
 
+– Wahlkreise (Grosser Rat) 93
+– Wahlmodus, Wahlkörper (Staatsrat)
+114, 74
 Wahlrecht
 – Grundsatz 32
 – Inhalt 75, 1422
