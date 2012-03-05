@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Constitution du canton de Bâle-Campagne, du 17 mai 1984"
 lang: "fr"
-version: "2011-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20110302/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20110302-fr-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20120306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20120306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,10 +15,10 @@ Traduction1
 
 Constitution
 du canton de Bâle-Campagne
-du 17 mi 1984 (Etat le 2 mars 2011)
+du 17 mai 1984 (Etat le 6 mars 2012)
 
 Le peuple du canton de Bâle-Campagne,
-conscient d’être responsable devant Dieu de l’homme, de la communauté et du
+conscient d’être responsable devant Dieu, de l’homme, de la communauté et du
 milieu naturel,
 résolu à protéger la liberté et le droit dans le cadre de sa tradition et de son ordre
 démocratiques,
@@ -48,14 +48,14 @@ Forme d’Etat démocratique
 1 Le pouvoir réside dans l’ensemble du peuple.
 2 Il est exercé par les citoyens actifs et par les autorités.
 
-Acceptée en votation populaire du 4 nov. 1984, en vigueur depuis le 1er janv. 1987. Garantie
-par l’Ass. féd. le 11 juin 1986 (FF 1986 II 699 art. 1, 1985 II 1173).
+Acceptée en votation populaire du 4 nov. 1984, en vigueur depuis le 1er janv. 1987. Garantie de
+l’Ass. féd. du 11 juin 1986 (FF 1986 II 699 art. 1, 1985 II 1173).
 1
 Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
 recueil.
 2
-Accepté en votation populaire du 12 juin 1988. Garanti par l’Ass. féd. le 21 juin 1989 (FF
-1989 II 882 art. 1 ch. 6, I 545).
+Accepté en votation populaire du 12 juin 1988. Garantie de l’Ass. féd. du 21 juin 1989
+(FF 1989 II 882 art. 1 ch. 6, I 545).
 
 1
 
@@ -84,7 +84,7 @@ Respect de la Constitution et de la loi
 2 Leurs actes doivent être guidés par l’intérêt public et être proportionnés à leur but.
 3 Les autorités et les particuliers agissent conformément aux règles de la bonne foi.
 
-Section 2: Droits e devoirs des personnes
+Section 2: Droits et devoirs des personnes
 1. Dignité humaine
 §5
 
@@ -98,7 +98,7 @@ Dignité humaine
 
 Libertés individuelles
 
-1 L’Etat protège les libertés individuelles
+1 L’Etat protège les libertés individuelles.
 2 Sont en particulier garantis:
 
 2
@@ -165,7 +165,7 @@ ses convictions philosophiques, politiques ou religieuses.
 
 Egalité entre hommes et femmes
 
-1 L’homme et Ta femme sont égaux en droits. Le canton et les communes pourvoient
+1 L’homme et la femme sont égaux en droits. Le canton et les communes pourvoient
 
 à l’égalité.
 2 Tous les droits que la présente Constitution garantit aux personnes, tous les devoirs
@@ -200,7 +200,7 @@ c.
 
 de faire examiner la privation de liberté par un tribunal.
 
-Acceptée en votation populaire du 17 mai 2009. Garantie par l’Ass. féd. le
+Acceptée en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du
 2 mars 2011 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
 
 3
@@ -244,7 +244,7 @@ sans droit.
 
 des particuliers en souffrent un grave préjudice et qu’on ne puisse leur demander de
 le supporter seuls.
-3 Celui oui est limité de manière injustifiée et grave dans sa liberté personnelle, a
+3 Celui qui est limité de manière injustifiée et grave dans sa liberté personnelle, a
 
 droit à des dommages-intérêts et à une indemnité pour tort moral.
 4 En cas d’expropriation ou de restriction importante à la propriété, une indemnité
@@ -302,7 +302,7 @@ que les moyens nécessaires pour mener une vie conforme à la dignité humaine.
 d’aide en raison de leur âge, de leur état de santé ainsi que de leur situation économique ou sociale.
 § 17
 
-Droit à la formation, au travail, au logèrent
+Droit à la formation, au travail, au logement
 
 Dans le cadre de leurs compétences et des ressources disponibles et pour compléter
 les efforts relevant de la responsabilité et de l’initiative personnelles, le canton et les
@@ -450,7 +450,7 @@ les juges de paix.
 
 § 26
 
-Elections communal
+Elections communales
 
 1 Le peuple élit par la voie des urnes:
 
@@ -480,14 +480,14 @@ Mode de scrutin
 1 Le Grand Conseil et les conseils généraux sont élus selon le système de la représen-
 
 tation proportionnelle.
-Pour toutes les autres autres, on applique le système majoritaire à moins que le
+Pour toutes les autres autorités, on applique le système majoritaire à moins que le
 règlement communal ne prescrive le système de la représentation proportionnelle.
 
 2
 
 4
 
-Accepté en votation populaire du 7 févr. 1989. Garanti par l’Ass. féd. le 14 juin 2000
+Accepté en votation populaire du 7 févr. 1989. Garantie de l’Ass. féd. du 14 juin 2000
 (FF 2000 3419 art. 1 ch. 3 1048).
 
 7
@@ -501,7 +501,7 @@ Constitutions cantonales
 
 Principes
 
-1 1500 citoyens actifs peuvent, par une Initiative rédigée ou non rédigée, demander
+1 1500 citoyens actifs peuvent, par une initiative rédigée ou non rédigée, demander
 
 que des dispositions constitutionnelles ou légales soient édictées, modifiées ou
 abrogées.
@@ -509,7 +509,7 @@ abrogées.
 initiative constitutionnelle ou comme initiative législative.
 3 Par une initiative non rédigée, les signataires demandent au Grand Conseil de
 
-rédiger un projet conforme aux voeux de l’initiative.
+rédiger un projet conforme aux vœux de l’initiative.
 4 L’initiative visant à une révision totale de la Constitution ne peut contenir ni direc-
 
 tives, ni projet.
@@ -527,7 +527,7 @@ contraires au droit.
 
 sans aucun changement quant à la forme et au contenu. La loi règle les exceptions et
 les conséquences en cas d’inobservation de ce délai.5
-3 Si le Grand Conseil n’approuve pas une Initiative non rédigée, cette dernière est
+3 Si le Grand Conseil n’approuve pas une initiative non rédigée, cette dernière est
 
 soumise dans les deux ans au vote du peuple. Si le peuple ou le Grand Conseil approuve l’initiative, le Grand Conseil soumet au peuple dans les deux ans un projet
 qui la réalise. Il détermine si le texte sera de degré constitutionnel ou légal.
@@ -546,12 +546,12 @@ a.
 
 8
 
-les modifications de la constitution et les traités internationaux qui modifient
+les modifications de la Constitution et les traités internationaux qui modifient
 la constitution;
 
-Accepté en votation populaire du 2 déc. 2001. Garanti par l’Ass. féd. le 23 sept. 2002
+Accepté en votation populaire du 2 déc. 2001. Garantie de l’Ass. féd. du 23 sept. 2002
 (FF 2002 II 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 7 juin 1998. Garanti par l’Ass. féd. le 10 juin 1999
+Accepté en votation populaire du 7 juin 1998. Garantie de l’Ass. féd. du 10 juin 1999
 (FF 1999 4784 art. 1 ch. 4 2299).
 
 131.222.2
@@ -561,7 +561,7 @@ Bâle-Campagne
 b.
 
 les lois et les traites internationaux qui contiennent des dispositions de niveau
-légal, s’ils ont été adoptes à une majorité qui est inférieure au quatre cinquièmes des membres présents du Grand Conseil ou si celui-ci décide, par un
+légal, s’ils ont été adoptés à une majorité qui est inférieure au quatre cinquièmes des membres présents du Grand Conseil ou si celui-ci décide, par un
 arrêté séparé, de les soumettre au référendum obligatoire;
 
 c.
@@ -618,7 +618,7 @@ fois sur l’ensemble de l’acte ou de la décision et sur des dispositions iso
 
 7
 
-Acceptée en votation populaire du 7 juin 1998. Garantie par l’Ass. féd. le 10 juin 1999
+Acceptée en votation populaire du 7 juin 1998. Garantie de l’Ass. féd. du 10 juin 1999
 (FF 1999 4784 art. 1 ch. 4 2299).
 
 9
@@ -659,7 +659,7 @@ Chacun peut faire des propositions.
 2 En ce qui concerne les projets sujets à référendum, les partis politiques et les orga-
 
 nisations intéressées sont consultés.
-3 Le Conseil d’Etat assure une Information équilibrée des citoyens actifs.
+3 Le Conseil d’Etat assure une information équilibrée des citoyens actifs.
 
 § 35
 
@@ -668,7 +668,7 @@ Partis et organisations politiques
 1 Les partis et les organisations politiques contribuent à former l’opinion et la volon-
 
 té du peuple.
-2 Le canton soutient les partis politiques dans l’accomplissement de cette tâché pour
+2 Le canton soutient les partis politiques dans l’accomplissement de cette tâche pour
 
 autant que leur organisation soit conforme aux principes de la démocratie, qu’ils
 établissent qu’ils ont une activité régulière et complète dans une partie importante du
@@ -758,7 +758,7 @@ Districts administratifs
 sont chargées d’exécuter des tâches relevant de l’administration cantonale.
 8
 
-Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
+Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
 (FF 2002 II 6133 art. 1 ch. 5 3304).
 
 11
@@ -804,8 +804,10 @@ Rôle et tâches
 1 Les communes sont des corporations autonomes de droit public.
 2 Les communes municipales exécutent les taches d’importance locale dans la mesure où ces dernières ne sont pas de la compétence d’autres organisations, ainsi que les
 tâches qui leur sont déléguées par le canton.
-3 Les communes bourgeoises confèrent le droit de cité, stimulent la vie culturelle, administrent les biens bourgeoisiaux et exploitent leurs forêts. Elles collaborent avec les communes
-municipales.
+3 Les communes bourgeoises confèrent le droit de cité, stimulent la vie culturelle,
+
+administrent les biens bourgeoisiaux et exploitent leurs forêts. Elles collaborent avec
+les communes municipales.
 4 Lorsqu’il n’existe pas de commune bourgeoise, c’est la commune municipale qui
 
 confère le droit de cité.
@@ -816,11 +818,11 @@ confère le droit de cité.
 
 12
 
-Accepté en votation populaire du 22 sept. 1991. Garanti par l’Ass. féd. le 9 juin 1993
+Accepté en votation populaire du 22 sept. 1991. Garantie de l’Ass. féd. du 9 juin 1993
 (FF 1993 II 1069 art. 1, I 965).
-Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
+Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
 (FF 2002 II 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 22 sept. 1991. Garanti par l’Ass. féd. le 9 juin 1993
+Accepté en votation populaire du 22 sept. 1991. Garantie de l’Ass. féd. du 9 juin 1993
 (FF 1993 II 1069 art. 1, I 965).
 
 131.222.2
@@ -831,7 +833,7 @@ Bâle-Campagne
 
 Autonomie
 
-1 Dans les limites de la constitution et des lois, les communes ont la compétence de
+1 Dans les limites de la Constitution et des lois, les communes ont la compétence de
 
 s’organiser elles-mêmes, d’élire leurs autorités, d’engager leurs employés, d’exécuter
 leurs tâches propres selon leur libre appréciation et d’administrer de manière autonome les choses publiques qui relèvent d’elles.12
@@ -884,7 +886,7 @@ leurs règlements doivent être approuvés par le Conseil d’Etat.
 
 12
 
-Accepté en votation populaire du 23 nov. 1997. Garanti par l’Ass. féd. le 10 juin 1999
+Accepté en votation populaire du 23 nov. 1997. Garantie de l’Ass. féd. du 10 juin 1999
 (FF 1999 4784 art. 1 ch. 4 2299).
 
 13
@@ -932,7 +934,7 @@ Principe
 Les membres des autorités cantonales sont élus pour une période administrative.
 
 Les employés du canton sont, en principe, engagés sur la base d’un contrat de droit
-public, si la constitution ou la loi ne prévoit pas l’élection ou la nomination pour une
+public, si la Constitution ou la loi ne prévoit pas l’élection ou la nomination pour une
 période administrative.
 2
 
@@ -956,9 +958,9 @@ Elle peut fixer d’autres conditions pour l’élection ou l’engagement.
 
 14
 
-Accepté en votation populaire du 23 nov. 1997. Garanti par l’Ass. féd. le 10 juin 1999
+Accepté en votation populaire du 23 nov. 1997. Garantie de l’Ass. féd. du 10 juin 1999
 (FF 1999 4784 art. 1 ch. 4 2299).
-Accepté en votation populaire du 23 nov. 1997. Garanti par l’Ass. féd. le 10 juin 1999
+Accepté en votation populaire du 23 nov. 1997. Garantie de l’Ass. féd. du 10 juin 1999
 (FF 1999 4784 art. 1 ch. 4 2299).
 
 131.222.2
@@ -990,7 +992,7 @@ les parents et leurs enfants;
 
 b.
 
-les frères et soeurs;
+les frères et sœurs;
 
 c.
 
@@ -1015,7 +1017,7 @@ les partenaires enregistrés;
 h.
 
 les personnes vivant sous le régime du partenariat enregistré et les frères et
-soeurs du partenaire de ces personnes;
+sœurs du partenaire de ces personnes;
 
 i.
 
@@ -1039,13 +1041,13 @@ La période administrative est de quatre ans pour les autorités et les employé
 17
 18
 
-Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
+Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
 (FF 2002 II 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 23 nov. 1997. Garanti par l’Ass. féd. le 10 juin 1999
+Accepté en votation populaire du 23 nov. 1997. Garantie de l’Ass. féd. du 10 juin 1999
 (FF 1999 4784 art. 1 ch. 4 2299).
-Accepté en votation populaire du 11 mars 2007. Garanti par l’Ass. féd. le 6 mars 2008
+Accepté en votation populaire du 11 mars 2007. Garantie de l’Ass. féd. du 6 mars 2008
 (FF 2008 2273 art. 1 ch. 4, 2007 7197).
-Accepté en votation populaire du 23 nov. 1997. Garanti par l’Ass. féd. le 10 juin 1999
+Accepté en votation populaire du 23 nov. 1997. Garantie de l’Ass. féd. du 10 juin 1999
 (FF 1999 4784 art. 1 ch. 4 2299).
 
 15
@@ -1112,9 +1114,9 @@ Constitution et les lois.
 
 16
 
-Accepté en votation populaire du 5 mars 1989. Garanti par l’Ass. féd. le 4 déc. 1989 (FF
-1989 III 1627 art. 1 ch. 2 719).
-Accepté en votation populaire du 23 nov. 1997. Garanti par l’Ass. féd. le 10 juin 1999
+Accepté en votation populaire du 5 mars 1989. Garantie de l’Ass. féd. du 4 déc. 1989
+(FF 1989 III 1627 art. 1 ch. 2 719).
+Accepté en votation populaire du 23 nov. 1997. Garantie de l’Ass. féd. du 10 juin 1999
 (FF 1999 4784 art. 1 ch. 4 2299).
 
 131.222.2
@@ -1131,7 +1133,7 @@ du canton et des communes.21
 2 Les membres du Grand Conseil ne peuvent pas être poursuivis pour leurs déclara-
 
 tions au Grand Conseil et dans ses commissions. Le Grand Conseil peut toutefois
-lever cette Immunité à la majorité des deux tiers des membres présents s’il en est fait
+lever cette immunité à la majorité des deux tiers des membres présents s’il en est fait
 un usage manifestement abusif.
 
 2. Grand Conseil
@@ -1142,7 +1144,7 @@ Rôle
 1 Le Grand Conseil est l’autorité législative du canton. Il exerce la haute surveillance
 
 sur toutes les autorités et organes qui exécutent des tâches cantonales.
-2 II se compose de 90 membres. 22
+2 II se compose de 90 membres.22
 
 § 62
 
@@ -1173,9 +1175,9 @@ en vigueur.
 21
 22
 
-Accepté en votation populaire du 23 nov. 1997. Garanti par l’Ass. féd. le 10 juin 1999
+Accepté en votation populaire du 23 nov. 1997. Garantie de l’Ass. féd. du 10 juin 1999
 (FF 1999 4784 art. 1 ch. 4 2299).
-Accepté en votation populaire du 22 sept. 1991. Garanti par l’Ass. féd. le 9 juin 1993
+Accepté en votation populaire du 22 sept. 1991. Garantie de l’Ass. féd. du 9 juin 1993
 (FF 1993 II 1069 art. 1, I 965).
 
 17
@@ -1478,7 +1480,7 @@ des communes, à des organisations intercantonales ou intercommunales, à des en
 d’économie mixte ainsi qu’à des organisations de droit privé.
 23
 
-Accepté en votation populaire du 17 mai 2009. Garanti par l’Ass. féd. le 2 mars 2011
+Accepté en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 2 mars 2011
 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
 
 21
@@ -1554,14 +1556,14 @@ la loi.
 
 22
 
-Acceptée en votation populaire du 23 nov. 1997. Garantie par l’Ass. féd. le 10 juin 1999
+Acceptée en votation populaire du 23 nov. 1997. Garantie de l’Ass. féd. du 10 juin 1999
 (FF 1999 4784 art. 1 ch. 4 2299).
-Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
-(FF 2002 II 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
-(FF 2002 II 6133 art. 1 ch. 5 3304).
-Acceptée en votation populaire du 10 juin 2001. Garantie par l’Ass. féd. le 23 sept. 2002
-(FF 2002 II 6133 art. 1 ch. 5 3304).
+Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 5 3304).
+Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 5 3304).
+Acceptée en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 5 3304).
 
 131.222.2
 
@@ -1617,6 +1619,10 @@ d.
 
 le Tribunal cantonal.
 
+e.
+
+le Tribunal des mesures de contrainte.30
+
 2 Le Tribunal cantonal statue sur les conflits de compétences qui l’opposent aux
 
 autorités administratives.
@@ -1624,8 +1630,14 @@ autorités administratives.
 
 Juridiction constitutionnelle
 
-1 La juridiction constitutionnelle est exercée par le Tribunal cantonal.30
-2 Comme Cour constitutionnelle, le Tribunal cantonal connaît:31
+1 La juridiction constitutionnelle est exercée par le Tribunal cantonal.31
+2 Comme Cour constitutionnelle, le Tribunal cantonal connaît:32
+
+28
+29
+30
+31
+32
 
 a.
 
@@ -1640,31 +1652,29 @@ c.
 
 des recours pour violation de l’autonomie communale.
 
-3 Ne peuvent pas être attaquées:
-
-a.
-
-28
-29
-30
-31
-
-les dispositions constitutionnelles et les lois, excepté leurs actes
-d’application;
-Accepté en votation populaire du 17 mai 2009. Garanti par l’Ass. féd. le 2 mars 2011
+Accepté en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 2 mars 2011
 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
-Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
-(FF 2002 II 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
-(FF 2002 II 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
-(FF 2002 II 6133 art. 1 ch. 5 3304).
+Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 5 3304).
+Acceptée en votation populaire du 28 nov. 2010. Garantie de l’Ass. féd. du 6 mars 2012
+(FF 2012 3603 art. 1 ch. 3, 2011 7403).
+Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 5 3304).
+Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 5 3304).
 
 23
 
 131.222.2
 
 Constitutions cantonales
+
+3 Ne peuvent pas être attaquées:
+
+a.
+
+les dispositions constitutionnelles et les lois, excepté leurs actes
+d’application;
 
 b.
 
@@ -1681,21 +1691,21 @@ Organisation et procédure
 
 1 La loi règle les grandes lignes de l’organisation et la compétence des tribunaux
 
-ainsi que la procédure devant ces derniers. Un déroulement rapide et sûr de la procédure doit être garanti.32
+ainsi que la procédure devant ces derniers. Un déroulement rapide et sûr de la procédure doit être garanti.33
 2 Un tribunal peut être subdivisé en plusieurs chambres et être engagé dans plusieurs
 
 ordres de juridiction.
 3 Le Tribunal cantonal exerce la surveillance sur les tribunaux du canton et fait
 
-rapport chaque année au Grand Conseil.33
+rapport chaque année au Grand Conseil.34
 4 La loi règle les conditions et la compétence pour l’élection des membres extraordi-
 
-naires des tribunaux.34
+naires des tribunaux.35
 
 5. Médiateur
 § 88
 
-Rôle et Indépendance
+Rôle et indépendance
 
 1 Le médiateur veille à ce que les administrations du canton et des communes ainsi
 
@@ -1714,29 +1724,28 @@ examinées et s’efforce avant tout de les régler à l’amiable.
 2 Il peut formuler des critiques, signaler des défauts du droit positif et faire des
 
 recommandations. Il ne peut ni modifier, ni abroger des actes législatifs ou administratifs.
-3 Il a le droit de consulter les dossiers et de demander tous les renseignements néces-
 
-saires. Il est tenu au secret comme les autorités ou les employés concernés.35
-4 Il fait rapport au Grand Conseil au moins une fois par année.
-32
 33
 34
 35
 
 24
 
-Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
-(FF 2002 II 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 2 déc. 2001. Garanti par l’Ass. féd. le 23 sept. 2002
-(FF 2002 II 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 10 juin 2001. Garanti par l’Ass. féd. le 23 sept. 2002
-(FF 2002 II 6133 art. 1 ch. 5 3304).
-Accepté en votation populaire du 23 nov. 1997. Garanti par l’Ass. féd. le 10 juin 1999
-(FF 1999 4784 art. 1 ch. 4 2299).
+Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 5 3304).
+Accepté en votation populaire du 2 déc. 2001. Garantie de l’Ass. féd. du 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 5 3304).
+Accepté en votation populaire du 10 juin 2001. Garantie de l’Ass. féd. du 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 5 3304).
 
 131.222.2
 
 Bâle-Campagne
+
+3 Il a le droit de consulter les dossiers et de demander tous les renseignements néces-
+
+saires. Il est tenu au secret comme les autorités ou les employés concernés.36
+4 Il fait rapport au Grand Conseil au moins une fois par année.
 
 Section 6: Tâches publiques
 1. Principes
@@ -1744,8 +1753,9 @@ Section 6: Tâches publiques
 
 Base constitutionnelle
 
-Une modification de la Constitution est nécessaire pour que le canton puisse assumer une
-tâche cantonale nouvelle dont le droit fédéral ne lui impose pas l’exécution. Elle est soumise au peuple en même temps que les dispositions légales d’exécution.
+Une modification de la Constitution est nécessaire pour que le canton puisse assumer
+une tâche cantonale nouvelle dont le droit fédéral ne lui impose pas l’exécution. Elle
+est soumise au peuple en même temps que les dispositions légales d’exécution.
 § 91
 
 Collaboration
@@ -1779,8 +1789,17 @@ matières enseignées sont les mêmes pour les filles et pour les garçons.
 sur le respect mutuel des droits et de la personnalité de chacun.
 3 La loi règle la participation des parents, des enseignants et des élèves.
 4 L’ensemble des écoles est soumis à la surveillance du canton.
+36
 
+Accepté en votation populaire du 23 nov. 1997. Garantie de l’Ass. féd. du 10 juin 1999
+(FF 1999 4784 art. 1 ch. 4 2299).
+
+25
+
+131.222.2
 § 95
+
+Constitutions cantonales
 
 Fréquentation de l’école
 
@@ -1790,13 +1809,6 @@ dans les limites fixées par la loi.
 2 L’enseignement dans les écoles publiques est gratuit pour les habitants du canton.
 
 La loi détermine les exceptions.
-
-25
-
-131.222.2
-
-Constitutions cantonales
-
 3 La
 
 fréquentation des écoles publiques doit être possible sans qu’il en résulte
@@ -1836,7 +1848,7 @@ Hautes écoles et écoles spécialisées
 
 spécialisées suisses ainsi qu’en faveur de la recherche scientifique.
 2 Il veille à permettre l’accès aux hautes écoles et aux écoles spécialisées suisses.
-3 Il participe, dans les limites prévues par la loi, à l’Université de Baie,
+3 Il participe, dans les limites prévues par la loi, à l’Université de Bâle.
 
 § 99
 
@@ -1853,13 +1865,13 @@ Mesures compensatoires
 
 faveur des enfants défavorisés en raison de la situation de leur domicile, en raison
 d’une infirmité ou pour des raisons sociales.
-2 Le canton octroie des bourses et des prêts de formation.
-
 26
 
 131.222.2
 
 Bâle-Campagne
+
+2 Le canton octroie des bourses et des prêts de formation.
 
 § 101
 
@@ -1870,7 +1882,7 @@ Culture
 que la promotion et les activités culturelles.
 2 Ils s’efforcent de rendre accessibles à tous les découvertes et la production des
 
-artistes et des scientifiques
+artistes et des scientifiques.
 3 Ils peuvent entretenir des institutions à but culturel et soutenir les efforts entrepris
 
 en vue de promouvoir l’aménagement des loisirs.
@@ -1920,8 +1932,7 @@ fessionnel.
 Handicapés
 
 Le canton et les communes encouragent, en collaboration avec les organisations
-d’aide aux Invalides, l’intégration professionnelle et sociale des handicapés.
-
+d’aide aux invalides, l’intégration professionnelle et sociale des handicapés.
 27
 
 131.222.2
@@ -1929,16 +1940,16 @@ d’aide aux Invalides, l’intégration professionnelle et sociale des handicap
 
 Constitutions cantonales
 
-Logèrent
+Logement
 
-1 Le canton et les communes peuvent accorder des facilités de loyer.36
+1 Le canton et les communes peuvent accorder des facilités de loyer.37
 2 Les communes aident ceux qui cherchent un logement, et elles s’occupent des sans-
 
 logis.
 3 Le canton entretient une commission de conciliation pour les litiges concernant les
 
 baux.
-§ 106a37
+§ 106a38
 
 Encouragement de l’accession à la propriété du logement
 
@@ -1946,16 +1957,16 @@ Encouragement de l’accession à la propriété du logement
 
 et de maisons familiales destinés à l’usage personnel des particuliers (logement
 habité par son propriétaire) et les activités des maîtres d’ouvrage et des organisations
-oeuvrant à la construction de logements d’utilité publique.
+œuvrant à la construction de logements d’utilité publique.
 2 Il adopte en particulier des dispositions sur l’estimation raisonnable de la valeur
 
 locative. Ce faisant, il veille à assurer, par une réglementation simple et forfaitaire,
 l’égalité de traitement entre les propriétaires d’immeubles, les locataires et les fermiers.
 3 Il réglemente en particulier les dégrèvements accordés lors de la première acquisi-
 
-tion dans le canton d’un logement ’habité par son propriétaire ainsi qu’aux propriétaires qui habitent leur logement dont les autres revenus et la fortune non investie
-dans le bien-fonds se trouvent dans un rapport de déséquilibre durable par rapport
-aux frais d’entretien de leur propriété foncière et aux intérêts hypothécaires.
+tion dans le canton d’un logement habité par son propriétaire ainsi qu’aux propriétaires qui habitent leur logement dont les autres revenus et la fortune non investie dans
+le bien-fonds se trouvent dans un rapport de déséquilibre durable par rapport aux
+frais d’entretien de leur propriété foncière et aux intérêts hypothécaires.
 4 Il adopte en particulier des dispositions instaurant des mesures incitatives en faveur
 
 de la constitution d’une épargne à investir dans l’achat d’un logement qui sera habité
@@ -1976,14 +1987,14 @@ Etrangers
 
 Le canton et les communes favorisent, en collaboration avec les organisations privées, le bien-être et l’intégration des étrangers.
 
-36
 37
+38
 
 28
 
-Accepté en votation populaire du 19 oct. 2003. Garanti par l’Ass. féd. le 6 oct. 2005
+Accepté en votation populaire du 19 oct. 2003. Garantie de l’Ass. féd. du 6 oct. 2005
 (FF 2005 5625 art. 1 ch. 3 2715).
-Accepté en votation populaire du 19 oct. 2003. Garanti par l’Ass. féd. le 6 oct. 2005
+Accepté en votation populaire du 19 oct. 2003. Garantie de l’Ass. féd. du 6 oct. 2005
 (FF 2005 5625 art. 1 ch. 3 2715).
 
 131.222.2
@@ -2081,7 +2092,7 @@ sûr, économiquement optimal et respectueux de l’environnement, ainsi qu’un
 2 Le canton édicte une conception qui contient les principes de la politique énergéti-
 
 que cantonale. Il veille à ce qu’aucune centrale nucléaire fonctionnant selon le principe de la fission nucléaire, aucune installation servant au retraitement de combustible nucléaire et aucun dépôt de déchets moyennement et hautement radioactifs ne
-soient érigés sur le territoire cantonal ou dans son voisinage.38
+soient érigés sur le territoire cantonal ou dans son voisinage.39
 3 Le
 
 canton et les communes peuvent participer à des installations destinées à
@@ -2101,13 +2112,14 @@ l’utilisation judicieuse du sol et le maintien de lieux de détente.
 région en matière d’aménagement et qui accordent les unes avec les autres les mesures d’aménagement du canton et des communes, ainsi que des plans de détail destinés à réaliser les buts de l’aménagement.
 3 Les communes édictent les plans d’aménagement dans les limites du plan directeur.
 
-38
+39
 
 30
 
-Le par. 115, al. 2, 2e phrase a été acceptée lors de la votation populaire du 4 nov. 1984,
-sous réserve de l’art. 24quinquies de la constitution fédérale (RO 1957 1041) et de la législation fédérale qui en résulte (art. 1 de l’AF du 11 juin 1986 – FF 1986 II 699). A cette
-disposition correspond actuellement l’art. 90 de la Constitution du 18 avril 1999 (RS 101).
+2e phrase acceptée en votation populaire du 4 nov. 1984, sous réserve de l’art. 24quinquies
+de la constitution fédérale (RO 1957 1041) et de la législation fédérale qui en résulte (art.
+1 de l’AF du 11 juin 1986; FF 1986 II 699). A cette disp. correspond actuellement l’art. 90
+de la Cst. du 18 avril 1999 (RS 101).
 
 131.222.2
 
@@ -2135,7 +2147,7 @@ communes, les cantons voisins et les régions étrangères voisines. En outre, l
 
 Choses publiques
 
-1 Le canton édicté des prescriptions sur les choses publiques.
+1 Le canton édicte des prescriptions sur les choses publiques.
 2 Il exerce la souveraineté sur les routes cantonales et sur les eaux.
 
 § 119
@@ -2229,7 +2241,7 @@ f.
 
 l’octroi de crédits et l’assurance.
 
-§ 12439
+§ 12440
 
 centres
 
@@ -2243,7 +2255,7 @@ Forêts
 
 1 Le canton veille à la conservation des forêts dans leur étendue et leur répartition
 
-géographique. Il garantit que les forets puissent remplir leurs fonctions de manière
+géographique. Il garantit que les forêts puissent remplir leurs fonctions de manière
 durable.
 2 Le canton et les communes municipales soutiennent ensemble l’économie forestiè-
 
@@ -2265,19 +2277,18 @@ Régales
 
 appartiennent au canton, les régales de la chasse et de la pêche aux communes. Les
 droits privés existants sont réservés.
-
-39
+2 Les régales assurent le droit exclusif à l’activité et à l’exploitation économiques.
+40
 
 32
 
-Accepté en votation populaire du 27 sept. 1998. Garanti par l’Ass. féd. le 10 juin 1999
+Accepté en votation populaire du 27 sept. 1998. Garantie de l’Ass. féd. du 10 juin 1999
 (FF 1999 4784 art. 1 ch. 4 2299).
 
 131.222.2
 
 Bâle-Campagne
 
-2 Les régales assurent le droit exclusif à l’activité et à l’exploitation économiques.
 3 Le canton et les communes peuvent exercer eux-mêmes ce droit ou le transférer à
 
 des tiers.
@@ -2287,7 +2298,7 @@ Banque cantonale
 
 Le canton entretient une banque cantonale qui a pour but de fournir des capitaux et
 de promouvoir le développement économique et social.
-§ 127a40
+§ 127a41
 
 Installations portuaires sur le Rhin
 
@@ -2324,7 +2335,7 @@ Recettes
 tions nécessaires à l’exécution de leurs tâches.
 2 Leurs dépenses sont en outre couvertes par:
 
-40
+41
 
 a.
 
@@ -2335,15 +2346,6 @@ b.
 les contributions et les parts aux recettes de la Confédération ainsi que
 d’autres corporations, entreprises et institutions publiques;
 
-Accepté en votation populaire du 6 déc. 1992. Garanti par l’Ass. féd. le 14 déc. 1993
-(FF 1993 IV 612 art. 1 ch. 6, II 181).
-
-33
-
-131.222.2
-
-Constitutions cantonales
-
 c.
 
 d’autres revenus éventuels;
@@ -2351,6 +2353,15 @@ d’autres revenus éventuels;
 d.
 
 des emprunts.
+
+Accepté en votation populaire du 6 déc. 1992. Garantie de l’Ass. féd. du 14 déc. 1993
+(FF 1993 IV 612 art. 1 ch. 6, II 181).
+
+33
+
+131.222.2
+
+Constitutions cantonales
 
 3 Les syndicats de communes ne perçoivent pas d’impôt.
 
@@ -2388,7 +2399,7 @@ g.
 
 une taxe sur les véhicules à moteur;
 
-h.41 une taxe sur les appareils à sous, les salons de jeu et les maisons de jeu.
+h.42 une taxe sur les appareils à sous, les salons de jeu et les maisons de jeu.
 2 L’introduction de nouveaux impôts cantonaux exige une modification de la Consti-
 
 tution. Celle-ci doit être soumise au peuple en même temps que les dispositions
@@ -2420,7 +2431,7 @@ Principes régissant la perception des impôts
 
 impôts:
 
-41
+42
 
 34
 
@@ -2441,20 +2452,20 @@ d.
 
 les incidences sur la marche de l’économie et sur la concurrence;
 
-Acceptée en votation populaire du 24 sept. 2000. Garantie par l’Ass. féd. le 11 déc. 2001
+e.
+
+la possibilité de l’évasion fiscale et de la diminution de la matière fiscale;
+
+Acceptée en votation populaire du 24 sept. 2000. Garantie de l’Ass. féd. du 11 déc. 2001
 (FF 2001 6190 art. 1 ch. 5 4659).
 
 131.222.2
 
 Bâle-Campagne
 
-e.
-
-la possibilité de l’évasion fiscale et de la diminution de la matière fiscale;
-
 f.
 
-l’égalité de traitement entre les personnes morales, sans égard à leur, forme
+l’égalité de traitement entre les personnes morales, sans égard à leur forme
 juridique, sous réserve d’une exonération fiscale prévue par la loi dans des
 cas spéciaux.
 
@@ -2569,7 +2580,7 @@ droit litigieux et de contrôler les actes législatifs contestés. Cette derni�
 saisie par les membres des Eglises et par les paroisses.
 2 Les Eglises nationales peuvent permettre ou prescrire aux paroisses d’instituer une
 
-autorité de première instance,
+autorité de première instance.
 3 Les actes législatifs et les décisions de dernière instance des Eglises nationales
 
 peuvent être attaqués devant le Tribunal administratif par les membres des Eglises et
@@ -2589,7 +2600,7 @@ Bâle-Campagne
 
 Diocèse
 
-La population catholique romaine du canton fait partie du diocèse de Baie. Les
+La population catholique romaine du canton fait partie du diocèse de Bâle. Les
 rapports entre le canton et le diocèse sont réglés par les conventions des cantons
 diocésains avec la Curie pontificale.
 
@@ -2647,13 +2658,13 @@ Constitutions cantonales
 
 Abrogation de dispositions en vigueur
 
-1 La Constitution du canton de Bâle-Campagne du 4 avril 189242 est abrogée.
+1 La Constitution du canton de Bâle-Campagne du 4 avril 189243 est abrogée.
 2 Les dispositions dont le contenu est contraire à la présente Constitution, cessent
 d’avoir effet.
 
 § 148
 
-Maintien en vigueur Unité de dispositions existantes
+Maintien en vigueur limité de dispositions existantes
 
 1 Les dispositions qui ont été édictées selon une procédure qui n’est plus admise par
 
@@ -2706,7 +2717,7 @@ lement et aux élections complémentaires.
 3 Les autorités nouvelles créées par la présente Constitution doivent être élues sans
 
 retard.
-42
+43
 
 38
 
@@ -2729,14 +2740,14 @@ Base constitutionnelle
 
 Les dispositions concernant l’exécution de tâches publiques qui sont dénuées de base
 constitutionnelle conformément au § 90, restent en vigueur jusqu’à leur modification.
-§ 15543
+§ 15544
 
 Liquidation patrimoniale concernant le Laufonnais
 
 Si la liquidation patrimoniale avec le canton de Berne concernant le Laufonnais
 entraîne des dépenses pour le canton de Bâle-Campagne, elles sont définitivement
 acceptées.
-§ 15644
+§ 15645
 
 Réduction de la période administrative en raison du passage
 au modèle «ministère public»
@@ -2751,25 +2762,25 @@ b.
 
 le chef des juges d’instruction spéciaux.
 
-§ 15745
+§ 15746
 
 Période administrative du tribunal de procédure en matière pénale
 
-La période administrative 2010–2014 expirera pour les présidents et les autres membres du tribunal de procédure en matière pénale aussitôt que l’ensemble des procédures de recours au sens de l’art. 453, al. 1, du code de procédure pénale suisse46 seront
+La période administrative 2010–2014 expirera pour les présidents et les autres membres du tribunal de procédure en matière pénale aussitôt que l’ensemble des procédures de recours au sens de l’art. 453, al. 1, du code de procédure pénale suisse47 seront
 closes. La division du droit pénal du Tribunal cantonal prendra ensuite la relève du
 tribunal de procédure en matière pénale, pour autant que le droit fédéral ne prévoie
 pas d’autre juridiction.
 
-43
 44
 45
 46
+47
 
-Accepté en votation populaire du 22 sept. 1991. Garanti par l’Ass. féd. le 9 juin 1993
+Accepté en votation populaire du 22 sept. 1991. Garantie de l’Ass. féd. du 9 juin 1993
 (FF 1993 II 1069 art. 1, I 965).
-Accepté en votation populaire du 17 mai 2009. Garanti par l’Ass. féd. le 2 mars 2011
+Accepté en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 2 mars 2011
 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
-Accepté en votation populaire du 17 mai 2009. Garanti par l’Ass. féd. le 2 mars 2011
+Accepté en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 2 mars 2011
 (FF 2011 2737 art. 1 ch. 2, 2010 7239).
 RS 312.0
 
@@ -2779,276 +2790,424 @@ RS 312.0
 
 Constitutions cantonales
 
-Table des matières
-Section 1: Dispositions générales
-§ 1 ................................................................................... Rôle du canton
-§ 2 ................................................................ Forme d’Etat démocratique
-§ 3 .......................................... Collaboration intercantonale et régionale
-§ 4 ................................................ Respect de la Constitution et de la loi
+Index des matières
+Les chiffres renvoient aux articles et divisions d’articles de la constitution
+Administration
+– chancellerie d’Etat 793
+– composition 791
+– direction et administration 761, 2
+– districts administratifs 41
+– haute surveillance 61
+– juridiction administrative v. Tribunaux
+– médiateur 881
+– organisation réglé par la loi 811a
+– organismes administratifs autonomes 801
+– procédure et justice administratives 811c
+– recours administratifs 763
+– syndicats et institutions publiques ou
+d’économie mixte, participation 802
+v. aussi Conseil d’Etat
+Âge comme condition pour le droit de vote
+212
+Agriculture v. Economie
+Aide sociale 103
+Alliés et parents, incompatibilités 52
+Aménagement du territoire
+– participation 117
+– principes et buts 116
+Arrestations et perquisitions légalité 154
+Arrêtés v. Lois
+Assurances 128
+Audition des intéressés 341
+Autorités
+– autorités cantonales 49a–89
+– incompatibilités 51, 52
+– langue officielle 57
+– période administrative 53
+– promesse 59
+– publicité et information 55, 56
+– récusation 58
+– requêtes aux autorités 101
+– respect de la Constitution et de la loi 4
+– responsabilité 13, 601
+Banque cantonale 127
+Baux commission de conciliation pour les
+litiges du canton 1063
+Bruit v. Protection de l’environnement
+Budget
+– arrêté par le Grand Conseil 66b
+– préparation du budget par le Conseil
+d’Etat 733
 
-Section 2: Droits e devoirs des personnes
-1. Dignité humaine
-§ 5 ................................................................................. Dignité humaine
-
-2. Droits fondamentaux
-§ 6 ......................................................................... Libertés Individuelles
-§ 7 ................................................................................................ Egalité
-§ 8 ....................................................... Egalité entre hommes et femmes
-§ 9 ............................................................................ Protection juridique
-§ 10 ..................................................................... Requêtes aux autorités
-§ 11 .............................................................................. Non-rétroactivité
-§ 12 ............................................. Entrée en vigueur des actes législatifs
-§ 13 ............................................... Responsabilité et dommages-intérêts
-§ 14 ............................................... Réalisation des droits fondamentaux
-§ 15 ....................................................... Limite des droits fondamentaux
-
-3. Droits sociaux
-§ 16 ... Garantie des moyens nécessaires à l’existence et sécurité sociale
-§ 17 ..................................... Droit à la formation, au travail, au logèrent
-
-4. Droits de cité
-§ 18 .......................................................................... Acquisition et perte
-§ 19 ..................................................................... Naturalisation facilitée
-
-5. Devoirs personnels
-§ 20 ........................................................................... Devoirs personnels
-
-Section 3: Droits populaires
-1. Droit de vote
-§ 21 ........................................................................................ Conditions
-§ 22 ............................................................................................ Contenu
-§ 23 ............................................................................................ Exercice
 40
+
+Canton
+– administration v. Administration
+– autorités cantonales 49a–89
+– banque cantonale 127
+– chef-lieu 40
+– forme d’Etat démocratique 2
+– rôle dans la Confédération suisse 1
+– territoire 39
+– Tribunal cantonal 841d, 157
+Catastrophes, précautions 93
+Choses publiques 118
+Collaboration intercantonale et régionale 3
+Communes 44–49
+– autonomie 45
+– collaboration 48
+– communes municipales 44, 46, 47
+– communes bourgeoises
+– tâches 443
+– existence et fusion 463, 4
+– durée déterminée des charges 26 3
+– élections communales 26
+– initiative communale 285
+– notion 441
+– organisation 45, 47
+– participation dans le canton 49
+– réunion et division 46
+– tâches 44
+Compétences conflits statué par
+– la Cour constitutionnelle 862b
+– le Grand Conseil 671c
+– le Tribunal cantonal 852
+Comptes v. Budget
+Conseil d’Etat
+– élection
+– des membres du Conseil d’Etat 251b
+– du président et du vice-président 671e
+– éligibilité 50
+– incompatibilités 51, 52, 72
+– période administrative 53
+– rapports annuels, approbation par le Grand
+Conseil 671a
+– siège 402
+– tâches et attributions
+– autorité collégiale 78
+– autres attributions 77
+– décisions financières 75
+– direction et administration 76, 79
+– être membre de l’Assemblée fédérale
+722
 
 Bâle-Campagne
 
+– législation 74
+– planification 73
+– rôle 71
+– surveillance sur les autres institutions
+assumant des tâches publiques 804
+– ordonnances pour prévenir ou faire cesser des troubles actuels ou imminents
+743
+Constitution
+– initiative 281–4, 491
+– révision
+– partielle 145
+– principes et procédure 143
+– totale 144
+– juridiction constitutionnelle v. Tribunaux
+Constructions et mensurations cadastrales
+119
+Consultation des partis et organisations
+politiques 351
+Contributions v. Impôts
+Culture encouragement 101
+Décrets comme forme des dispositions
+d’exécution du Grand Conseil 633
+Délégation à d’autres organes la compétence
+d’édicter des dispositions fondamentales,
+interdiction 36
+Dignité humaine protection 5
+Diocèse de Bâle 142
+Districts administratifs 41
+Districts judiciaires 42
+Droit de cité
+– acquisition et perte 18
+– dans la commune 443, 4
+– droit de cité cantonal aux étrangers 671f
+– droit de cité cantonal aux Suisses 771f
+– naturalisation facilitée 19
+Droit d’être entendu 93
+Droit de vote
+– conditions 21
+– contenu 22
+– exercice 23
+– violation du droit de vote 37
+Droits politiques v. Droits populaires
+Droits populaires 21–38 v. aussi Délégation.
+Droit de vote. Elections. Initiative populaire.
+Votations populaires
+Droits et devoirs des personnes 5–20
+Droits fondamentaux v. Libertés individuelles
+Droits sociaux moyens nécessaires à
+l’existence, sécurité sociale, formation,
+travail, logèrent 16, 17
+
 131.222.2
 
-2. Elections par le peuple
-§ 24 .............................. Elections dans des organes de la Confédération
-§ 25 ...................... Elections dans des organes du canton et des districts
-§ 26 ......................................................................... Elections communal
-§ 27 ................................................................................ Mode de scrutin
+Droit transitoire 146–155
+– abrogation de dispositions en vigueur 147
+– maintien en vigueur limité 148
+– période administrative pour autorités et
+fonctionnaires 152
+Durée déterminée des charges des autorités
+communaux 26 3
+Eau
+– approvisionnement en eau 114
+Ecole
+– écoles privées 99
+– fréquentation de l’école 95
+– mesures compensatoires en faveur des
+enfants défavorisés 100
+– principes concernant le système scolaire
+94
+– responsables des écoles 96
+v. aussi Formation. Hautes écoles et écoles
+spécialisées
+Economie
+– agriculture 123
+– banque cantonale 127
+– buts de la politique économique 121
+– commerce de détail 122
+– économie forestière 1242
+– prescriptions de police économique 125
+– régales 126
+Egalité 7, 8
+Eglises
+– communautés religieuses
+– reconnaissance 1363
+– Eglises nationales
+– autonomie 137
+– appartenance 138
+– impôts et subventions 140
+– reconnaissance 136
+Elections
+– cercles électoraux 43
+– des organes de la Confédération 24
+– des organes du canton et des districts 25
+– élections communales 26
+– mode de scrutin 27
+Employés des autorités
+– droit du personnel 811b
+– limitations des droits fondamentaux 15
+– période administrative 53
+– principe 49a2
+– récusation 58
+– responsabilité 60
+– traitements, rentes et retraites versés,
+attribution du Grand Conseil 671d
+v. aussi Autorités
+Energie approvisionnement 115 v. aussi
+Nucléaire
 
-3. Initiative populaire
-§ 28 ........................................................................................... Principes
-§ 29 .......................................................................................... Procédure
-
-4. Votations populaires
-§ 30 ...................................................................... Votations obligatoires
-§ 31 ....................................................................... Votations facultatives
-§ 32 ........................................................................... Votations spéciales
-§ 33 .................. Procédure lors de votations portant sur plusieurs objets
-
-5. Participation à la formation de l’opinion
-§ 34 ..................................................................................... Consultation
-§ 35 ...................................................... Partis et organisations politiques
-
-6. Garantie des droits populaires
-§ 36 .............................................................. Délégation de compétences
-§ 37 ............................................................................ Contrôle judiciaire
-
-7. Dispositions d’exécution
-§ 38 .................................................................. Dispositions d’exécution
-
-Section 4: Structure du canton
-1. Territoire du canton et chef-lieu
-§ 39 .......................................................................... Territoire du canton
-§ 40 ........................................................................................... Chef-lieu
-
-2. Districts et cercles
-§ 41 ..................................................................... Districts administratifs
-§ 42 ........................................................................... Districts judiciaires
-§ 43 ............................................................................ Cercles électoraux
-
-3. Communes
-§ 44 ................................................................................... Rôle et tâches
-§ 45 ........................................................................................ Autonomie
-§ 46 .......................................................................................... Existence
-§ 47 ..................................................................................... Organisation
 41
 
 131.222.2
 
-Constitutions cantonales
-
-§ 48 .................................................................................... Collaboration
-§ 49 ............................................................. Participation dans le canton
-
-Section 5: Autorités cantonales et leurs fonctions
-1. Dispositions générales
-§ 49a .......................................................................................... Principe
-§ 50 ........................................ Conditions d’éligibilité ou d’engagement
-§ 51 ................................................................................ Incompatibilités
-§ 52 ............................................. Incompatibilités entre parents et alliés
-§ 53 ......................................................................Période administrative
-§ 54 .................................................................... Limitation des mandats
-§ 55 ........................................................................................... Publicité
-§ 56 .......................................................................................Information
-§ 57 .............................................................................. Langue officielle
-§ 58 ........................................................................................ Récusation
-§ 59 .......................................................................................... Promesse
-§ 60 .................................................................................. Responsabilité
-
-2. Grand Conseil
-§ 61 .................................................................................................. Rôle
-§ 62 ....................................................................................Indépendance
-§ 63 ........................................................................................ Législation
-§ 64 ...............................................................................................Traités
-§ 65 ..................................................................................... Planification
-§ 66 ....................................................................... Décisions financières
-§ 67 ............................................................................ Autres attributions
-§ 68 ...................................................................................... Constitution
-§ 69 .................................................................. Commissions et groupes
-§ 70 ................................................................ Organisation et procédure
-
-3. Conseil d’Etat et administration
-§ 71 .................................................................................................. Rôle
-§ 72 ................................................................................ Incompatibilités
-§ 73 ..................................................................................... Planification
-§ 74 ........................................................................................ Législation
-§ 75 ....................................................................... Décisions financières
-§ 76 ...............................................................Direction et administration
-§ 77 ............................................................................ Autres attributions
-§ 78 ............................................................................ Autorité collégiale
+Etrangers encouragement du bien-être et
+l’intégration 108
+Expropriation indemnité 134
+Famille protection 107
+Faune et la flore protection 1123
+Finances et planification financière 129,
+135
+Forêts 124
+Formation
+– recyclage professionnel 1043
+– formation professionnelle et formation des
+adultes 97
+v. aussi Ecole. Hautes écoles et écoles
+spécialisées
+Garantie des moyens nécessaires à
+l’existence 161
+Grâce et amnistie 671g
+Grand Conseil
+– approbation
+– autres attributions 67
+– des traités sujets au référendum 64
+– des activités de l’Etat 651
+– du programme de gouvernement 651
+– commissions et groupes 69
+– constitution 68
+– décisions 63–67
+– financières 66
+– élection 25
+– éligibilité 50
+– immunité 602
+– incompatibilités 51
+– indépendance 62
+– limitation des mandats 54
+– organisation et procédure 70
+– période administrative 53
+– publicité des débats 55
+– rôle et haute surveillance 61
+– siège 402
+Handicapés encouragement et intégration
+105
+Hautes écoles et écoles spécialisées 98
+Hôpitaux v. Santé
+Impôts
+– parts des communes 135
+– perception
+– impôts communaux 132
+– impôts cantonaux 131
+– principes 133
+Incompatibilités 51, 52, 72
+Information du public 341, 55, 56
+Initiative populaire
+– initiative communale 285
 
 42
 
+Constitutions cantonales
+
+– principes et contenu 28
+– procédure 29
+Juridiction v. Tribunaux
+Langue officielle 57
+Laufonnais
+– liquidation patrimoniale 155
+– v. aussi Districts judiciaires. Districts
+administratifs
+Libertés individuelles
+– comme droits fondamentaux 62
+– limitations 15
+– protection 6
+– réalisation 14
+– responsabilité à cause des limitations
+injustifiées 133
+Logèrent encouragement 106
+Lois
+– entrée en vigueur 12, 634
+– initiative législative 281, 491
+– législation 63
+– non-rétroactivité 11
+Maisons de jeu taxe 131 1/h
+Médiateur
+– accès libre 102
+– rôle et indépendance 88
+– tâches 89
+Mesures de contrainte 841c
+Ministère public 842, 156
+Nature et du paysage, protection 102
+Nomades 109
+Nucléaire, centrale nucléaire, arrêt de la
+construction 1152
+Paroisses
+– appartenance 1391
+– impôt ecclésiastique 140
+– juridiction 141
+– organisation 1393
+– recours devant le Tribunal administratif
+1413
+v. aussi Diocèse de Bâle
+Participation à la formation de l’opinion
+– audition lors de l’élaboration d’actes
+législatifs ou de décisions du Grand
+Conseil 341
+– consultation des partis politiques 342,
+351
+Partis et organisations politiques
+– consultation 342
+– dispositions d’exécution 38
+– encouragement par le canton 352
+– participation à la formation de l’opinion
+351
+Péréquation financière 134, 135
+
 Bâle-Campagne
+
+Perquisitions, arrestations et saisies légalité 154
+Pétition droit 10
+Poursuite pénale autorités 842
+Pouvoir de l’Etat 2
+Privation de liberté droit à des dommagesintérêts 94, 133
+Procureur 842
+Propriété protection et encouragement 63
+Propriété du logement encouragement 106a
+Protection de l’environnement
+– eaux usées et déchets 113
+– principes 112
+– protection contre les atteintes nuisibles et
+incommodantes 1122
+v. aussi Energie. Eaux
+Protection juridique
+– des citoyens et des organisations qui
+accomplissent des tâches publiques 80
+– des membres des Eglises et des paroisses
+1413
+– en général 9
+v. aussi Tribunaux. Médiateur
+Public /-que /-s
+– choses publiques 118
+– information 341, 56
+– publicité des dossiers officielles 552
+– tâches publiques
+– base constitutionnelle 90, 154
+– collaboration avec les communes 91
+– transports publics 1203
+Publicité des dossiers officielles 552
+Référendum
+– référendum financier 311b
+– v. aussi Votations populaires
+Régales 126
+Religion v. Eglises. Libertés individuelles
+Renseignements juridiques 92
+Requêtes aux autorités 10
+Responsabilité du canton et des communes
+13
+Revenu du canton et des communes 130
 
 131.222.2
 
-§ 79 ................................................................. Administration cantonale
-§ 80 .......................... Autres Institutions assumant des tâches publiques
-§ 81 ................................................................ Organisation et procédure
+Révision de la constitution, v. Constitution
+Rhin, portuaires sur le 127a
+Sans-logis aide par les communes 1062
+Santé
+– assurance-maladie obligatoire 1102
+– soins médicaux 1103
+– tâches du canton et des communes 111
+Sécurité publique 92
+Sécurité sociale 162, 104
+Tâches de la Confédération participation
+dans l’accomplissement 12
+Tâches publiques 90–128
+Torture interdiction 154
+Transports 120
+Traités et les accords
+– approbation 641a
+– conclusion 771d
+Travail 104
+Tribunaux
+– Cour pénale 841a
+– éligibilité 50
+– incompatibilités 51, 52
+– indépendance 82
+– juridiction administrative 85, 1413, 4
+– juridiction civile 83
+– juridiction constitutionnelle 86
+– juridiction pénale 841
+– organisation et procédure 87
+– période administrative 53
+– publicité des débats 55
+– siège du Tribunal cantonal 402
+– Tribunal cantonal 841d, 157
+– tribunal des mesures de contrainte 841c
+– tribunal des mineurs 841b
+Votations populaires
+– délai selon l’ancien droit 150
+– facultatives 31
+– obligatoires 30
+– procédure lors de votations portant sur
+plusieurs objets 33
+– révision de la constitution 1441, 3, 1452
+– votations spéciales 32
 
-4. Tribunaux
-§ 82 ....................................................................... Rôle et indépendance
-§ 83 ............................................................................... Juridiction civile
-§ 84 ....................................................................................Justice pénale
-§ 85 ................................................................. Juridiction administrative
-§ 86 ............................................................. Juridiction constitutionnelle
-§ 87 ................................................................ Organisation et procédure
-
-5. Médiateur
-§ 88 ....................................................................... Rôle et Indépendance
-§ 89 ...............................................................................................Tâches
-
-Section 6: Tâches publiques
-1. Principes
-§ 90 ...................................................................... Base constitutionnelle
-§ 91 .................................................................................... Collaboration
-
-2. Sécurité publique et précautions en prévision de
-catastrophes
-§ 92 .............................................................................. Sécurité publique
-§ 93 ......................................... Précautions en prévision de catastrophes
-
-3. Formation et culture
-§ 94 ......................................... Principes concernant le système scolaire
-§ 95 ................................................................... Fréquentation de l’école
-§ 96 ................................................................... Responsables des écoles
-§ 97 ........................ Formation professionnelle et formation des adultes
-§ 98 ................................................. Hautes écoles et écoles spécialisées
-§ 99 ................................................................................... Ecoles privées
-§ 100 ................................................................ Mesures compensatoires
-§ 101 ............................................................................................ Culture
-§ 102 ............................................. Protection de la nature et du paysage
-
-4. Sécurité sociale
-§ 103 .................................................................................... Aide sociale
-§ 104 ............................................................................................ Travail
-§ 105 ..................................................................................... Handicapés
 43
 
 131.222.2
 
-Constitutions cantonales
-
-§ 106 ......................................................................................... Logèrent
-§ 106a .......... Encouragement de l’accession à la propriété du logement
-§ 107 ................................................ Famille, jeunesse, personnes âgées
-§ 108 ........................................................................................ Etrangers
-§ 109 .........................................................................................Nomades
-
-5. Santé
-§ 110 ......................................................................................... Principes
-§ 111 ............................................................................................ Tâches
-
-6. Environnement et énergie
-§ 112 ............................... Principes de la protection de l’environnement
-§ 113 ..................................................................... Eaux usées et déchets
-§ 114 .............................................................Approvisionnement en eau
-§ 115 ...................................................... Approvisionnement en énergie
-
-7. Aménagement du territoire et transports
-§ 116 ............................................................ Aménagement du territoire
-§ 117 ....................................................... Participation à l’aménagement
-§ 118 ............................................................................Choses publiques
-§ 119 ..................................... Constructions et mensurations cadastrales
-§ 120 .......................................................................................Transports
-
-8. Economie
-§ 121 ....................................Buts de la politique économique cantonale
-§ 122 ........................................................................Commerce de détail
-§ 123 ..................................................................................... Agriculture
-§ 124 .............................................................................................. Forêts
-§ 125 ............................................... Prescriptions de police économique
-§ 126 ........................................................................................... Régales
-§ 127 ........................................................................... Banque cantonale
-§ 127a ...............................................Installations portuaires sur le Rhin
-§ 128 ..................................................................................... Assurances
-
-Section 7: Régime financier
-§ 129 ............................................... Finances et planification financière
-§ 130 .......................................................................................... Recettes
-§ 131 ........................................................................... Impôts cantonaux
-§ 132 ........................................................................ Impôts communaux
-§ 133 ..................................Principes régissant la perception des impôts
-
 44
-
-Bâle-Campagne
-
-131.222.2
-
-§ 134 ................. Péréquation financière et parts fiscales des communes
-§ 135 ......................................................................................Base légale
-
-Section 8: Etat et églises
-§ 136 ............................................... Eglises et communautés religieuses
-§ 137 .................................................. Autonomie des Eglises nationales
-§ 138 ....................... Appartenance à une Eglise nationale, droit de vote
-§ 139 ......................................................................................... Paroisses
-§ 140 .......................................................................................... Finances
-§ 141 ............................................................................................. Justice
-§ 142 ........................................................................................... Diocèse
-
-Section 9: Revision de la constitution
-§ 143 ......................................................................................... Principes
-§ 144 ................................................................................ Révision totale
-§ 145 ............................................................................Révision partielle
-
-Section 10: Dispositions transitoires
-§ 146 ........................................................................... Entrée en vigueur
-§ 147 ........................................... Abrogation de dispositions en vigueur
-§ 148 .................... Maintien en vigueur Unité de dispositions existantes
-§ 149 ............................................ Elaboration de nouvelles dispositions
-§ 150 ..................................................................... Référendum facultatif
-§ 151 ........................................................... Participation des communes
-§ 152 ............................................................. Autorités et fonctionnaires
-§ 153 ........................................................... Juridiction constitutionnelle
-§ 154 .................................................................... Base constitutionnelle
-§ 155 .......................Liquidation patrimoniale concernant le Laufonnais
-§ 156 ........ Réduction de la période administrative en raison du passage
-................................................................. au modèle «ministère public»
-§ 157 ............................Période administrative du tribunal de procédure
-..................................................................................... en matière pénale
-
-45
-
-131.222.2
-
-46
 
 Constitutions cantonales
