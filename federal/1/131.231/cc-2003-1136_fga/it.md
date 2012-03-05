@@ -4,3225 +4,3309 @@ sr: "131.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/1136_fga"
 title: "Costituzione del Cantone di Vaud, del 14 aprile 2003"
 lang: "it"
-version: "2010-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20101208/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20101208-it-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/1136_fga/20120306/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-1136_fga-20120306-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 131.231
 
-Constitution
-du canton de Vaud
-du 14 avril 2003 (Etat le 8
+Traduzione1
 
-décembre 2010)
+Costituzione
+del Cantone di Vaud
+del 14 aprile 2003 (Stato 6 marzo 2012)
 
-Pour favoriser l’épanouissement de chacun dans une société harmonieuse
-qui respecte la Création comme berceau des générations à venir,
-soit ouverte au monde et s’y sente unie,
-mesure sa force au soin qu’elle prend du plus faible de ses membres,
-et conçoive l’Etat comme l’expression de sa volonté,
-le peuple du Canton de Vaud se donne la Constitution suivante:
+Per favorire il pieno sviluppo di ognuno in una società armoniosa
+che rispetti il Creato come culla delle generazioni future,
+sia aperta al mondo e vi si senta unita,
+commisuri la sua forza alla cura che dedica al più debole dei suoi membri,
+e concepisca lo Stato come espressione della sua volontà,
+il Popolo del Cantone di Vaud si è dato la presente Costituzione:
 
-Titre I
+Titolo I
 
-Dispositions et principes généraux
+Disposizioni e principi generali
 
 Art. 1
-Le Canton
-de Vaud
+Cantone
+di Vaud
 
-1 Le Canton de Vaud est une république démocratique fondée sur la
+1 Il Cantone di Vaud è una repubblica democratica fondata sulla li-
 
-liberté, la responsabilité, la solidarité et la justice.
-2 Le peuple est souverain. Le suffrage universel est la seule source,
+bertà, sulla responsabilità, sulla solidarietà e sulla giustizia.
+2 Il Popolo è sovrano. Il suffragio universale è l’unica fonte, diretta o
 
-directe ou indirecte, du pouvoir.
-3 Le Canton de Vaud est l’un des Etats de la Confédération suisse.
-4 Il a toutes les compétences, à l’exception de celles qui sont attribuées
+indiretta, del potere.
+3 Il Cantone di Vaud è uno Stato della Confederazione Svizzera.
+4 Esso ha tutte le competenze, eccettuate quelle che la Costituzione fe-
 
-à la Confédération par la Constitution fédérale.
-5 Il est composé de communes et divisé en districts.
+derale attribuisce alla Confederazione.
+5 È composto di Comuni e suddiviso in distretti.
 
 Art. 2
-Armoiries
+Stemma
 
-1 Les armoiries du Canton consistent en un écusson blanc et vert avec
+1 Lo stemma del Cantone consiste in uno scudo bianco e verde con il
 
-la devise «Liberté et Patrie».
-2 Les armoiries du Canton de Vaud sont: coupé, au 1 d’argent chargé
+motto «Liberté et Patrie» («Libertà e Patria»).
+2 Lo scudo del Cantone di Vaud è: troncato, di colore argento nella
 
-des mots «Liberté et Patrie», rangés sur trois lignes, aux lettres d’or
-bordées de sable, au 2 de sinople.
-
-Acceptée en votation populaire du 22 sept. 2002. Garantie par l’Ass. féd. le 24 sept. 2003
-(FF 2003 6303 3167).
+partizione 1 caricata con le parole «Liberté e Patrie», disposte su tre
+righe e scritte in lettere d’oro con bordo nero, e di colore verde nella
+partizione 2.
+Art. 3
+Lingua ufficiale
 
 1
 
-Constitutions cantonales
+La lingua ufficiale del Cantone è il francese.
+
+Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
+Raccolta.
+
+1
 
 131.231
-Art. 3
-Langue officielle
 
-La langue officielle du Canton est le français.
+Costituzioni cantonali
+
 Art. 4
-
 Capitale
 
-Lausanne est la capitale du Canton.
+La capitale del Cantone è Losanna.
 Art. 5
 
-Collaborations
-et relations
-extérieures
+Collaborazioni
+e relazioni
+esterne
 
-1 Le Canton collabore avec la Confédération, les autres cantons, les
+1 Il Cantone collabora con la Confederazione, con gli altri Cantoni,
 
-régions voisines et les autres Etats ou leurs populations. Il est ouvert à
-l’Europe et au monde.
-2 L’Etat participe à la création d’institutions intercantonales ou internationales dans le respect des intérêts des communautés locales et régionales; il encourage les collaborations entre communes.
+con le regioni vicine e con gli altri Stati o le loro popolazioni. È aperto
+all’Europa e al mondo.
+2 Lo Stato partecipa alla creazione d’istituzioni intercantonali o inter-
 
+nazionali nel rispetto degli interessi delle comunità locali e regionali;
+promuove le collaborazioni intercomunali.
 Art. 6
-Buts et principes
+Scopi e principi
 
-1 L’Etat a pour buts:
-
-a.
-
-le bien commun et la cohésion cantonale;
-
-b.
-
-l’intégration harmonieuse de chacun au corps social;
-
-c.
-
-la préservation des bases physiques de la vie et la conservation durable des ressources naturelles;
-
-d.
-
-la sauvegarde des intérêts des générations futures.
-
-2 Dans ses activités, il:
+1 Lo Stato ha gli scopi seguenti:
 
 a.
 
-protège la dignité, les droits et les libertés des personnes;
+il bene comune e la coesione cantonale;
 
 b.
 
-garantit l’ordre public;
+l’integrazione armoniosa di ognuno nel corpo sociale;
 
 c.
 
-fait prévaloir la justice et la paix, et soutient les efforts de prévention des conflits;
+la preservazione delle basi fisiche della vita e la conservazione
+duratura delle risorse naturali;
 
 d.
 
-reconnaît les familles comme éléments de base de la société;
+la salvaguardia degli interessi delle generazioni future.
+
+2 Nelle sue attività, lo Stato:
+
+a.
+
+protegge la dignità, i diritti e le libertà individuali;
+
+b.
+
+garantisce l’ordine pubblico;
+
+c.
+
+fa prevalere la giustizia e la pace e sostiene gli sforzi per la
+prevenzione dei conflitti;
+
+d.
+
+riconosce la famiglia come cellula fondamentale della società;
 
 e.
 
-veille à une représentation équilibrée des femmes et des hommes au sein des autorités.
+provvede a un’equilibrata rappresentanza d’ambo i sessi in seno alle autorità.
 
 Art. 7
-Principes
-de l’activité
-de l’Etat régi
-par le droit
+Principi
+dell’attività
+dello Stato di
+diritto
 
-1 Le droit est le fondement et la limite de l’activité étatique.
-2 Cette activité est exempte d’arbitraire et répond à un intérêt public;
+1 Il diritto è fondamento e limite dell’attività dello Stato.
+2 L’attività dello Stato è scevra di arbitrarietà ed è nell’interesse pub-
 
-elle est proportionnée au but visé. Elle s’exerce conformément aux
-règles de la bonne foi et de manière transparente.
-3 Toute activité étatique respecte le droit supérieur.
+blico; è inoltre proporzionata allo scopo prefissato. Essa si esercita
+conformemente alle norme della buona fede e con trasparenza.
+3 Qualsiasi attività dello Stato rispetta il diritto di rango superiore.
+
+Art. 8
+Responsabilità
+individuale
 
 2
 
-Vaud
+1 Ogni persona fisica o giuridica è responsabile di se stessa e assume
+
+responsabilità verso gli altri.
 
 131.231
-Art. 8
 
-Responsabilité
-individuelle
+Vaud
 
-1 Toute personne physique ou morale est responsable d’elle-même et
+2 Essa contribuisce al buon andamento della collettività in cui vive e
 
-assume sa responsabilité envers autrui.
-2 Elle contribue à la bonne marche de la collectivité dans laquelle elle
+assume la sua parte di responsabilità per garantire alle generazioni future di avere anch’esse la possibilità di decidere autonomamente del
+loro destino.
+3 Assume altresì la sua parte di responsabilità nell’impiego appropria-
 
-vit et prend sa part de responsabilité pour garantir aux générations futures qu’elles auront aussi la possibilité de décider elles-mêmes de
-leur devenir.
-3 Elle assume sa part de responsabilité dans une utilisation appropriée
+to dei fondi pubblici e dei servizi finanziati con essi.
 
-des deniers publics et des services financés par ceux-ci.
+Titolo II
 
-Titre II
-
-Droits fondamentaux
+Diritti fondamentali
 
 Art. 9
-Dignité humaine
+Dignità umana
 
-La dignité humaine est respectée et protégée.
+La dignità umana è rispettata e protetta.
 Art. 10
 
-Egalité
+Uguaglianza
 
-1 Tous les êtres humains sont égaux devant la loi.
-2 Nul ne doit subir de discrimination du fait notamment de son origine,
+1 Tutti gli esseri umani sono uguali dinanzi alla legge.
+2 Nessuno dev’essere discriminato a causa segnatamente dell’origine,
 
-de son sexe, de son âge, de sa langue, de sa situation sociale, de son
-état civil, de son mode de vie, de son patrimoine génétique, de son
-aspect physique, de son handicap, de ses convictions ou de ses opinions.
-3 La femme et l’homme sont égaux en droit. La loi pourvoit à l’égalité
+del sesso, dell’età, della lingua, della sua situazione sociale, del suo
+stato civile, del suo modo di vita, del suo patrimonio genetico, dell’aspetto fisico, della sua disabilità, nonché delle sue convinzioni od
+opinioni.
+3 Donne e uomini hanno pari diritti. La legge provvede all’uguaglian-
 
-de droit et de fait, en particulier dans les domaines de la famille, de la
-formation et du travail.
-4 La femme et l’homme ont droit à un salaire égal pour un travail de
+za di diritto e di fatto, in particolare nei campi della famiglia, della formazione e del lavoro.
+4 Donne e uomini hanno diritto a un salario uguale per un lavoro di
 
-valeur égale.
+uguale valore.
 Art. 11
-Interdiction
-de l’arbitraire
-et protection
-de la bonne foi
+Divieto dell’arbitrarietà e protezione della buona fede
 
-Toute personne a le droit d’être traitée par les autorités sans arbitraire
-et conformément aux règles de la bonne foi.
+Ognuno ha il diritto d’essere trattato dalle autorità in modo non arbitrario e conforme alle norme della buona fede.
 
-Droit à la vie
-et liberté personnelle
+Diritto alla vita
+e libertà personale
 
-1 Tout être humain a droit à la vie. La peine de mort est interdite.
+1 Ogni essere umano ha diritto alla vita. La pena di morte è vietata.
 
 Art. 12
-2 Tout être humain a droit à la liberté personnelle, notamment à l’inté-
+2 Ogni essere umano ha diritto alla libertà personale, segnatamente al-
 
-grité physique et psychique et à la liberté de mouvement.
-3 La torture et tout autre traitement ou peine cruels, inhumains ou dé-
+l’integrità fisica e psichica e alla libertà di movimento.
+3 La tortura e qualsiasi altro trattamento o pena crudeli, inumani o de-
 
-gradants sont interdits.
+gradanti sono vietati.
 
 3
 
-Constitutions cantonales
-
 131.231
+
+Costituzioni cantonali
+
 Art. 13
-Protection
-des enfants
-et des jeunes
+Protezione dei
+fanciulli e dei
+giovani
 
-1 Chaque enfant et chaque jeune a droit à une protection particulière
+1 Ogni fanciullo e ogni giovane ha diritto d’essere particolarmente
 
-de son intégrité physique et psychique, et à l’encouragement de son
-développement.
-2 Il exerce lui-même ses droits dans la mesure où il est capable de dis-
+protetto nella sua integrità fisica e psichica, e d’essere promosso nel
+suo sviluppo.
+2 Egli esercita da sé i suoi diritti per quanto sia capace di discernimen-
 
-cernement, sinon par l’intermédiaire d’un représentant.
+to; altrimenti, per il tramite di un rappresentante.
 Art. 14
-Vie en commun
+Convivenza
 
-1 Le droit au mariage est garanti.
-2 La liberté de choisir une autre forme de vie en commun est reconnue.
-3 Le droit de fonder une famille est garanti.
+1 Il diritto al matrimonio è garantito.
+2 La libertà di scegliere un’altra forma di convivenza è riconosciuta.
+3 Il diritto di fondare una famiglia è garantito.
 
 Art. 15
-Protection de la
-sphère privée et
-des données
-personnelles
+Protezione della 1 Ognuno ha diritto al rispetto e alla protezione della vita privata e fasfera privata e
+dei dati personali miliare, del domicilio, della corrispondenza e delle relazioni stabilite
 
-1 Toute personne a droit au respect et à la protection de sa vie privée et
+mediante le telecomunicazioni.
 
-familiale, de son domicile, de sa correspondance et des relations établies par les télécommunications.
-2 Toute personne a le droit d’être protégée contre l’utilisation abusive
+2 Ognuno ha il diritto d’essere protetto dall’utilizzazione abusiva dei
 
-de données qui la concernent. Ce droit comprend:
+dati che lo concernono. Questo diritto comprende:
 a.
 
-la consultation de ces données;
+la consultazione di tali dati;
 
 b.
 
-la rectification de celles qui sont inexactes;
+la rettifica dei dati inesatti;
 
 c.
 
-la destruction de celles qui sont inadéquates ou inutiles.
+la distruzione dei dati inadeguati o inutili.
 
 Art. 16
-Liberté de
-conscience
-et de croyance
+Libertà di
+coscienza
+e di credo
 
-1 La liberté de conscience et de croyance est garantie.
-2 Toute personne a le droit de choisir librement sa religion, ainsi que
+1 La libertà di coscienza e di credo è garantita.
+2 Ognuno ha il diritto di scegliere liberamente la propria religione,
 
-de se forger ses convictions philosophiques et de les professer individuellement ou en communauté.
-3 Toute personne a le droit de se joindre à la communauté de son choix
+nonché di formarsi le proprie convinzioni filosofiche e di professarle
+individualmente o in comunità.
+3 Ognuno ha il diritto di aderire alla comunità di sua scelta e di abban-
 
-ou de la quitter.
-4 Toute contrainte, abus de pouvoir ou manipulation en matière de
+donarla.
+4 Qualsiasi costrizione, abuso di potere o manipolazione in materia di
 
-conscience et de croyance sont interdits.
+coscienza e di credo sono vietati.
 Art. 17
-Libertés
-d’opinion
-et d’information
+Libertà di
+opinione e
+d’informazione
 
 4
 
-1 Les libertés d’opinion et d’information sont garanties.
-2 Elles comprennent:
+1 Le libertà di opinione e d’informazione sono garantite.
+2 Esse comprendono:
 
 a.
 
-le droit de former, d’exprimer et de répandre librement son
-opinion, comme de s’en abstenir;
+il diritto di formare, esprimere e diffondere liberamente la propria opinione, e di astenersi dal farlo;
 
 b.
 
-le droit de recevoir librement des informations, de se les procurer aux sources généralement accessibles et de les diffuser;
+il diritto di ricevere liberamente informazioni, di procurarsele
+presso fonti generalmente accessibili e di diffonderle;
+
+131.231
 
 Vaud
 
-131.231
 c.
 
-le droit de consulter les documents officiels, dans la mesure où
-aucun intérêt prépondérant, public ou privé, ne s’y oppose.
+il diritto di consultare i documenti ufficiali, per quanto nessun
+interesse preponderante, pubblico o privato, vi si opponga.
 
 Art. 18
-Liberté de l’art
+Libertà dell’arte
 
-La liberté de l’art est garantie.
+La libertà dell’arte è garantita.
 Art. 19
 
-Liberté
-de la science
+Libertà della
+scienza
 
-La liberté de la recherche et de l’enseignement scientifiques est garantie.
+La libertà della ricerca e dell’insegnamento scientifici è garantita.
 Art. 20
 
-Liberté
-des médias
+Libertà dei
+mezzi di comunicazione sociale
 
-La liberté des médias et le secret de rédaction sont garantis.
+La libertà dei mezzi di comunicazione sociale e il segreto redazionale
+sono garantiti.
+
+Libertà di
+riunione e di
+manifestazione
+
+1 Ognuno ha il diritto di organizzare una riunione o una manifestazio-
+
 Art. 21
+ne e di parteciparvi. Nessuno può esservi costretto.
+2 La legge o un regolamento comunale può subordinare ad autorizza-
 
-Liberté de
-réunion et de
-manifestation
+zione le manifestazioni su suolo pubblico.
+3 Lo Stato e i Comuni possono vietarle o sottoporle a restrizioni se
 
-1 Toute personne a le droit d’organiser une réunion ou une manifesta-
-
-tion et d’y prendre part. Nul ne peut y être contraint.
-2 La loi ou un règlement communal peut soumettre à autorisation les
-
-manifestations organisées sur le domaine public.
-3 L’Etat et les communes peuvent les interdire ou les soumettre à des
-
-restrictions si l’ordre public est menacé.
+l’ordine pubblico risulti minacciato.
 Art. 22
-Liberté
-d’association
+Libertà di
+associazione
 
-1 Toute personne a le droit de créer une association, d’en faire partie et
+1 Ognuno ha il diritto di creare un’associazione, di farvi parte e di par-
 
-de participer à ses activités.
-2 Nul ne peut y être contraint.
+tecipare alle sue attività.
+2 Nessuno può esservi costretto.
 
 Art. 23
-Liberté syndicale 1 La liberté syndicale est garantie.
-2 Nul ne peut subir de préjudice du fait de son appartenance ou de son
+Libertà sindacale 1 La libertà sindacale è garantita.
+2 Nessuno deve subire pregiudizi a causa della sua appartenenza a un
 
-activité syndicale.
-3 Nul ne peut être contraint d’adhérer à un syndicat.
-4 La grève et la mise à pied collective sont licites quand elles se rap-
+sindacato o a causa della sua attività sindacale.
+3 Nessuno può essere costretto ad aderire a un sindacato.
+4 Lo sciopero e la serrata sono leciti quando si riferiscano ai rapporti
 
-portent aux relations de travail et qu’elles sont conformes aux obligations de préserver la paix du travail ou de recourir à une conciliation.
-5 La loi peut limiter ces droits pour assurer un service minimum.
+di lavoro e siano conformi agli obblighi di preservare la pace del lavoro o di ricorrere a una conciliazione.
+5 La legge può limitare questi diritti per assicurare un servizio minimo.
 
 Art. 24
-Liberté
-d’établissement
+Libertà di
+domicilio
 
-La liberté d’établissement est garantie.
+La libertà di domicilio è garantita.
 
 5
 
-Constitutions cantonales
-
 131.231
+
+Costituzioni cantonali
+
 Art. 25
-Garantie de la
-propriété
+Garanzia della
+proprietà
 
-1 La propriété est garantie.
-2 Une pleine indemnité est due en cas d’expropriation ou de restriction
+1 La proprietà è garantita.
+2 In caso di espropriazione o di equivalenti restrizioni della proprietà è
 
-de la propriété qui équivaut à une expropriation.
+dovuta piena indennità.
 Art. 26
-Liberté
-économique
+Libertà
+economica
 
-1 La liberté économique est garantie.
-2 Elle comprend notamment le libre choix de la profession, le libre
+1 La libertà economica è garantita.
+2 Essa comprende segnatamente la libera scelta della professione, il li-
 
-accès à une activité économique lucrative privée et son libre exercice.
+bero accesso a un’attività economica lucrativa privata e il suo libero
+esercizio.
 Art. 27
-Garanties
-générales
-de procédure
+Garanzie
+procedurali
+generali
 
-1 Toute personne a droit, dans une procédure judiciaire ou administra-
+1 Nei procedimenti giudiziari o amministrativi, ognuno ha diritto che
 
-tive, à ce que sa cause soit traitée équitablement et jugée dans un délai
-raisonnable.
-2 Les parties ont, dans toute procédure, le droit d’être entendues, de
+la sua causa sia trattata equamente e giudicata in termini ragionevoli.
+2 In qualsivoglia procedimento, le parti hanno il diritto d’essere senti-
 
-consulter le dossier de leur cause et de recevoir une décision motivée
-avec indication des voies de recours.
-3 Toute personne sans ressources suffisantes a droit à l’assistance judi-
+te, di consultare gli atti di causa e di ottenere una decisione motivata e
+con l’indicazione dei rimedi giuridici.
+3 Chiunque sia sprovvisto di mezzi ha diritto al gratuito patrocinio alle
 
-ciaire aux conditions fixées par la loi.
+condizioni stabilite dalla legge.
 Art. 28
-Garanties
-de procédure
-judiciaire
+Garanzie nei
+procedimenti
+giudiziari
 
-Toute personne dont la cause doit être jugée dans une procédure judiciaire a droit à ce que cette cause soit portée devant un tribunal établi
-par la loi, indépendant et impartial.
+Ogni persona la cui causa debba essere giudicata in un procedimento
+giudiziario ha diritto che la stessa sia deferita a un tribunale stabilito
+dalla legge, indipendente e imparziale.
 
-Garanties
-pénales
+Garanzie penali
 
-1 Toute
+1 Ogni persona è presunta innocente fintanto che non sia condannata
 
 Art. 29
-personne est présumée innocente tant qu’elle n’a pas été
-condamnée par un jugement entré en force.
+con sentenza passata in giudicato.
+2 Ognuno ha il diritto d’essere informato quanto prima possibile e in
 
-2 Toute personne accusée a le droit d’être informée, dans le plus bref
+modo dettagliato, in una lingua a lui comprensibile, sulle accuse che
+gli sono rivolte e sui diritti che gli spettano.
+3 Chiunque sia implicato in un procedimento penale ha diritto a un di-
 
-délai et de manière détaillée, dans une langue qu’elle comprend, des
-accusations portées contre elle et des droits qui lui appartiennent.
-3 Toute personne impliquée dans une procédure pénale a droit à un
-
-défenseur si cela est nécessaire à la sauvegarde de ses intérêts.
+fensore se necessario per tutelare i suoi propri interessi.
 Art. 30
-Garanties en cas
-de privation
-de liberté
+Garanzie in caso
+di privazione
+della libertà
 
-1 Nul ne peut être privé de sa liberté si ce n’est dans les cas et selon les
+1 Nessuno può essere privato della libertà se non nei casi e secondo le
 
-formes prévus par la loi.
-2 Toute personne privée de sa liberté a le droit d’être aussitôt infor-
+forme previsti dalla legge.
+2 Chiunque sia privato della libertà ha il diritto d’essere subito infor-
 
-mée, dans une langue qu’elle comprend, des raisons de cette privation
-et des droits qui sont les siens. Elle doit pouvoir faire valoir ses droits.
+mato, in una lingua a lui comprensibile, sulle ragioni di tale privazione
+e sui diritti che gli spettano. Egli deve poter far valere i suoi diritti. Ha
 6
+
+131.231
 
 Vaud
 
-131.231
-Elle a notamment le droit de faire informer ses proches et les tiers qui
-doivent être avisés.
-3 Toute personne mise en détention doit être présentée dans les vingt-
+segnatamente il diritto di far informare i suoi congiunti e i terzi che
+devono essere avvisati.
+3 Chi è posto in stato di arresto dev’essere tradotto entro 24 ore dinan-
 
-quatre heures à une autorité judiciaire. La personne détenue a le droit
-d’être jugée dans un délai raisonnable ou d’être libérée.
-4 Toute personne privée de sa liberté sans qu’un tribunal l’ait ordonné
+zi a un’autorità giudiziaria. Chi si trova in stato di arresto ha il diritto
+d’essere giudicato in termini ragionevoli o d’essere messo in libertà.
+4 Chiunque sia privato della libertà senza che un giudice l’abbia ordi-
 
-a le droit, en tout temps, de saisir le tribunal. Celui-ci statue dans les
-plus brefs délais sur la légalité de cette privation.
-5 Toute personne ayant subi un préjudice en raison d’une privation de
+nato ha ognora il diritto di adire il giudice. Questi decide quanto prima
+possibile sulla legalità di tale privazione.
+5 Chi ha subito un pregiudizio in seguito a una privazione ingiustifica-
 
-liberté injustifiée a le droit d’obtenir pleine réparation.
+ta della libertà ha il diritto di ottenere piena riparazione.
 Art. 31
-Droit de pétition
+Diritto di
+petizione
 
-1 Toute personne a le droit, sans encourir de préjudice, d’adresser une
+1 Ognuno ha il diritto, senza che gliene derivino pregiudizi, di rivolge-
 
-pétition aux autorités et de récolter des signatures à cet effet.
-2 Les autorités examinent les pétitions qui leur sont adressées. Les
+re petizioni alle autorità e di raccogliere firme a tal fine.
+2 Le autorità esaminano le petizioni loro rivolte. Le autorità legislative
 
-autorités législatives et exécutives sont tenues d’y répondre.
+ed esecutive sono tenute a rispondere.
 Art. 32
-Liberté politique
+Libertà politica
 
-Toute personne est libre d’exercer ses droits politiques sans encourir
-de préjudice.
+Ognuno è libero di esercitare i diritti politici senza che gliene derivino
+pregiudizi.
 Art. 33
 
-Minimum vital
-et logement
-d’urgence
+Minimo vitale
+e alloggio di
+emergenza
 
-Toute personne dans le besoin a droit à un logement d’urgence approprié et aux moyens indispensables pour mener une existence conforme
-à la dignité humaine.
+Ogni persona nel bisogno ha diritto a un alloggio d’emergenza appropriato e ai mezzi indispensabili per condurre un’esistenza conforme alla dignità umana.
 
-Soins essentiels
-et droit de
-mourir dans la
-dignité
+Cure essenziali e
+diritto di morire
+nella dignità
 
-1 Toute personne a droit aux soins médicaux essentiels et à l’assis-
+1 Ognuno ha diritto alle cure mediche essenziali e all’assistenza neces-
 
 Art. 34
-tance nécessaire devant la souffrance.
-2 Toute personne a le droit de mourir dans la dignité.
+saria nella sofferenza.
+2 Ognuno ha il diritto di morire nella dignità.
 
 Art. 35
-Maternité
+Maternità
 
-Chaque femme a droit à la sécurité matérielle avant et après l’accouchement.
+Ogni donna ha diritto alla sicurezza materiale prima e dopo il parto.
 
-Education
-et enseignement
+Educazione
+e istruzione
 
-1 Chaque enfant a droit à un enseignement de base suffisant et, dans
+1 Ogni fanciullo ha diritto a un’istruzione di base sufficiente e, nelle
 
 Art. 36
-les écoles publiques, gratuit.
+scuole pubbliche, gratuita.
 
 7
 
-Constitutions cantonales
-
 131.231
 
-2 Il a droit à une éducation et à un enseignement favorisant l’épanouis-
+Costituzioni cantonali
 
-sement de ses potentialités et son intégration sociale.
-3 La liberté de choix de l’enseignement est reconnue.
+2 Egli ha diritto a un’educazione e a un’istruzione che promuovano lo
+
+sviluppo delle sue potenzialità e la sua integrazione sociale.
+3 La libertà di scelta dell’insegnamento è riconosciuta.
 
 Art. 37
-Aide à la formation professionnelle initiale
+Aiuto alla formazione professionale iniziale
 
-Toute personne dépourvue des ressources personnelles ou familiales
-nécessaires à une formation professionnelle initiale reconnue a droit à
-une aide de l’Etat.
+Chiunque sia sprovvisto delle risorse personali o familiari necessarie a
+una formazione professionale iniziale riconosciuta ha diritto di ottenere un aiuto dallo Stato.
 
-Restriction
-des droits
-fondamentaux
+Limitazione
+dei diritti
+fondamentali
 
-1 Toute restriction d’un droit fondamental doit être fondée sur une
+1 Qualsiasi limitazione dei diritti fondamentali deve avere una base
 
 Art. 38
-base légale. Les restrictions graves doivent être prévues par une loi.
-Les cas de danger sérieux, direct et imminent sont réservés.
-2 Toute restriction doit être justifiée par un intérêt public ou par la
+legale. Le limitazioni gravi devono essere previste da una legge. Sono
+salvi i casi di pericolo serio, diretto e imminente.
+2 Qualsiasi limitazione dev’essere giustificata da un interesse pubblico
 
-protection d’un droit fondamental d’autrui.
-3 Elle doit être proportionnée au but visé.
-4 L’essence des droits fondamentaux est inviolable.
+o dalla protezione di diritti fondamentali altrui.
+3 Essa dev’essere proporzionata allo scopo prefissato.
+4 L’essenza dei diritti fondamentali è inviolabile.
 
-Titre III
-Tâches et responsabilité de l’Etat et des communes
-Chapitre 1 Principes
+Titolo III
+Compiti e responsabilità dello Stato e dei Comuni
+Capitolo 1 Principi
 Art. 39
-Service public
-et délégation
-de tâches
+Servizio
+pubblico
+e delega
+di compiti
 
-1 L’Etat et les communes assurent un service public.
-2 En tenant compte de l’initiative et de la responsabilité individuel-
+1 Lo Stato e i Comuni assicurano il servizio pubblico.
+2 Tenendo conto dell’iniziativa e della responsabilità individuali, essi
 
-les, ils assument les tâches que la Constitution et la loi leur confient.
-3 Sous leur responsabilité, ils peuvent déléguer certaines tâches.
+assumono i compiti affidati loro dalla Costituzione e dalla legge.
+3 Sotto la loro responsabilità, possono delegare certi compiti.
 
 Art. 40
-Principe
-de diligence
+Principio
+di diligenza
 
-L’Etat et les communes agissent avec diligence et conformément aux
-principes d’égalité, d’accessibilité, de qualité, d’adaptation et de
-continuité.
+Lo Stato e i Comuni agiscono con diligenza e conformemente ai principi di uguaglianza, accessibilità, qualità, adattamento e continuità.
 Art. 41
 
-Information
-du public
+Informazione
+del pubblico
 
 8
 
-L’Etat et les communes informent la population de leurs activités selon le principe de la transparence.
-
-Vaud
+Lo Stato e i Comuni informano la popolazione sulle loro attività secondo il principio della trasparenza.
 
 131.231
 
-Chapitre 2
+Vaud
 
-Justice, médiation et sécurité
+Capitolo 2
+
+Giustizia, mediazione e sicurezza
 
 Art. 42
-Justice
+Giustizia
 
-L’Etat assure à chacun une justice diligente, indépendante et accessible.
+Lo Stato assicura a ciascuno una giustizia diligente, indipendente e accessibile.
 Art. 43
 
-Médiation
-administrative
-et privée
+Mediazione
+amministrativa
+e privata
 
-1 L’Etat institue un service de médiation administrative indépendant.
+1 Lo Stato istituisce un servizio indipendente di mediazione ammini-
 
-La médiatrice ou le médiateur responsable est élu par le Grand
-Conseil.
-2 L’Etat peut encourager la médiation privée.
+strativa. Il mediatore responsabile è eletto dal Gran Consiglio.
+2 Lo Stato può promuovere la mediazione privata.
 
 Art. 44
-Sécurité et
-police
+Sicurezza e
+polizia
 
-1 Dans les limites de ses compétences, l’Etat détient le monopole de la
+1 Nei limiti delle sue competenze, lo Stato ha il monopolio della forza
 
-force publique.
-2 L’Etat et les communes assurent l’ordre public ainsi que la sécurité
+pubblica.
+2 Lo Stato e i Comuni assicurano l’ordine pubblico, nonché la sicurez-
 
-des personnes et des biens.
+za delle persone e dei beni.
 
-Chapitre 3
+Capitolo 3
 
-Enseignement et formation
+Insegnamento e formazione
 
 Art. 45
-Enseignement
-public
+Insegnamento
+pubblico
 
-1 L’Etat, en collaboration avec les communes, organise et finance un
+1 Lo Stato, in collaborazione con i Comuni, organizza e finanzia l’in-
 
-enseignement public.
-2 Cet enseignement est neutre politiquement et confessionnellement.
+segnamento pubblico.
+2 L’insegnamento pubblico è apolitico e aconfessionale.
 
 Art. 46
-Enseignement
-de base
+Istruzione
+di base
 
-1 L’enseignement de base est obligatoire et, dans les écoles publiques,
+1 L’istruzione di base è obbligatoria e, nelle scuole pubbliche, gratuita.
+2 Essa promuove lo sviluppo individuale e l’integrazione sociale; pre-
 
-gratuit.
-2 Il favorise le développement personnel et l’intégration sociale; il
+para alla vita professionale e civica.
+3 Gli obiettivi dell’istruzione di base sono la trasmissione e l’acqui-
 
-prépare à la vie professionnelle et civique.
-3 Il a pour objectif la transmission et l’acquisition de savoirs; il com-
+sizione di conoscenze; essa comprende anche discipline manuali, fisiche e artistiche.
+4 La scuola assicura, in collaborazione con i genitori, l’educazione dei
 
-prend entre autres des disciplines manuelles, corporelles et artistiques.
-4 L’école assure, en collaboration avec les parents, l’instruction des
+fanciulli. Coadiuva i genitori nel loro compito educativo.
+Art. 47
+Insegnamento
+secondario
+e formazione
+professionale
 
-enfants. Elle seconde les parents dans leur tâche éducative.
+Lo Stato organizza un insegnamento secondario superiore e una formazione professionale iniziale.
 
 9
 
-Constitutions cantonales
-
 131.231
-Art. 47
-Enseignement
-secondaire
-et formation
-professionnelle
 
-L’Etat organise un enseignement secondaire supérieur et une formation professionnelle initiale.
+Costituzioni cantonali
+
 Art. 48
+Insegnamento
+universitario e
+ricerca
 
-Enseignement
-supérieur
-et recherche
+1 Lo Stato assicura un insegnamento universitario e un insegnamento
 
-1 L’Etat assure un enseignement universitaire et un enseignement de
+di livello terziario.
+2 Esso promuove la ricerca scientifica.
+3 Lo Stato promuove altresì la collaborazione delle cerchie economi-
 
-niveau tertiaire.
-2 Il encourage la recherche scientifique.
-3 Il encourage la collaboration des milieux économiques et des per-
-
-sonnes privées avec les Hautes Ecoles et les instituts de recherche publics, dans le respect de l’indépendance éthique et scientifique de ces
-derniers.
+che e dei privati con le scuole universitarie e con gli istituti pubblici di
+ricerca, nel rispetto dell’indipendenza etica e scientifica di questi ultimi.
 Art. 49
-Formation
-des adultes
+Educazione
+degli adulti
 
-1 L’Etat encourage la formation permanente et la formation continue.
-2 Il prend des mesures permettant à tout adulte d’acquérir des connais-
+1 Lo Stato promuove la formazione permanente e la formazione conti-
 
-sances et une formation professionnelle initiale.
+nua.
+2 Esso prende provvedimenti per consentire a ogni adulto di acquisire
+
+conoscenze e una formazione professionale iniziale.
 Art. 50
-Enseignement
-privé reconnu
-d’utilité publique
+Insegnamento
+privato riconosciuto di utilità
+pubblica
 
-L’Etat peut soutenir des établissements privés qui offrent des possibilités de formations complémentaires aux siennes et dont l’utilité est
-reconnue.
-
-Aide à la formation et bourses
-
-1 L’Etat veille à ce que l’enseignement public, l’enseignement privé
-
+Lo Stato può sostenere istituti privati che offrano possibilità di formazione complementari alle sue e la cui utilità sia riconosciuta.
 Art. 51
-défini à l’art. 50 et la formation professionnelle soient accessibles à
-tous.
-2 Il met en place un système de bourses et d’autres aides à la forma-
 
-tion.
+Aiuto alla forma- 1 Lo Stato provvede affinché l’insegnamento pubblico, l’insegnamento
+zione e borse di
+privato definito nell’articolo 50 e la formazione professionale siano
+studio
 
-Chapitre 4
+accessibili a tutti.
 
-Patrimoine et environnement, culture et sport
+2 Esso attua un sistema di borse di studio e di altri aiuti alla formazio-
+
+ne.
+
+Capitolo 4
+
+Patrimonio e ambiente, cultura e sport
 
 Art. 52
-Patrimoine et
-environnement
+Patrimonio e
+ambiente
 
-1 L’Etat conserve, protège, enrichit et promeut le patrimoine naturel et
+1 Lo Stato conserva, protegge, arricchisce e promuove il patrimonio
 
-le patrimoine culturel.
-2 L’Etat
+naturale e il patrimonio culturale.
+2 Lo Stato e i Comuni salvaguardano l’ambiente naturale e ne sorve-
 
-et les communes sauvegardent l’environnement naturel et
-surveillent son évolution.
+gliano l’evoluzione.
+3 Essi lottano contro ogni forma di inquinamento nocivo all’essere
 
-3 Ils luttent contre toute forme de pollution portant atteinte à l’être
+umano o al suo ambiente.
+4 Lo Stato e i Comuni tutelano la diversità della fauna, della flora e
 
-humain ou à son environnement.
+degli ambienti naturali.
+5 La legge definisce le zone e regioni protette.
+
 10
+
+131.231
 
 Vaud
 
-131.231
-4 Ils protègent la diversité de la faune, de la flore et des milieux natu-
-
-rels.
-5 La loi définit les zones et régions protégées.
-
-Art. 52a1
-Protection de
+Art. 52a2
+Protezione di
 Lavaux
 
-1 La région de Lavaux, de la Lutrive à Corsier, est déclarée site proté-
+1 La regione di Lavaux, dalla Lutrive a Corsier, è dichiarata sito pro-
 
-gé.
-2 Toute atteinte à sa protection peut être attaquée sur le plan adminis-
+tetto.
+2 Qualsiasi intervento pregiudizievole alla sua protezione può essere
 
-tratif ou judiciaire par ceux qui sont lésés et par les associations de
-protection de la nature et celles de la protection du patrimoine.
-3 La loi d’application respecte strictement le périmètre en vigueur,
+impugnato in sede amministrativa o giudiziaria dalle persone lese e
+dalle associazioni di protezione della natura o di protezione del patrimonio naturale e culturale.
+3 La legge d’applicazione rispetta rigorosamente il perimetro in vigo-
 
-notamment par le maintien de l’aire viticole et du caractère traditionnel des villages et hameaux.
+re, segnatamente mantenendo l’area viticola e il carattere tradizionale
+dei villaggi e dei casali.
 Art. 53
-Culture et création artistique
+Cultura e
+creazione
+artistica
 
-1 L’Etat et les communes encouragent et soutiennent la vie culturelle
+1 Lo Stato e i Comuni promuovono e sostengono la vita culturale e la
 
-ainsi que la création artistique.
-2 Ils conduisent une politique culturelle favorisant l’accès et la partici-
+creazione artistica.
+2 Essi attuano una politica culturale che promuova l’accesso e la par-
 
-pation à la culture.
+tecipazione alla cultura.
 Art. 54
-L’Etat et les communes favorisent la pratique du sport.
+Lo Stato e i Comuni promuovono la pratica dello sport.
 
 Sport
 
-Chapitre 5
-Aménagement du territoire, énergie, transports
-et communications
+Capitolo 5
+Assetto territoriale, energia, trasporti e comunicazioni
 Art. 55
-Aménagement
-du territoire
+Assetto territoriale
 
-L’Etat et les communes veillent à une occupation rationnelle du territoire et à une utilisation économe du sol.
+Lo Stato e i Comuni provvedono a un’occupazione razionale del territorio e a un’utilizzazione parsimoniosa del suolo.
 Art. 56
 
-Ressources
-naturelles
-et énergie
+Risorse
+naturali
+ed energia
 
-1
+1 Lo Stato e i Comuni incitano la popolazione all’utilizzazione razio-
 
-1 L’Etat et les communes incitent la population à l’utilisation ration-
+nale e parsimoniosa delle risorse naturali, segnatamente dell’energia.
+2 Essi provvedono affinché l’approvvigionamento idrico ed energetico
 
-nelle et économe des ressources naturelles, notamment de l’énergie.
+sia sufficiente, diversificato, sicuro, economicamente ottimale e rispettoso dell’ambiente.
+3 Lo Stato e i Comuni favoriscono l’utilizzazione e lo sviluppo delle
 
-Accepté en votation populaire du 27 nov. 2005. Garanti par l'Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 5 581).
-
-11
-
-Constitutions cantonales
-
-131.231
-
-2 Ils veillent à ce que l’approvisionnement en eau et en énergie soit
-
-suffisant, diversifié, sûr, économiquement optimal et respectueux de
-l’environnement.
-3 Ils favorisent l’utilisation et le développement des énergies renou-
-
-velables.
-4 Ils collaborent aux efforts tendant à se passer de l’énergie nucléaire.
-
-Art. 57
-Transports et
-communications
-
-1 L’Etat mène une politique coordonnée des transports et des commu-
-
-nications.
-2 L’Etat et les communes tiennent compte des besoins de tous les usa-
-
-gers et des régions excentrées.
-3 L’Etat favorise les transports collectifs.
-4 L’Etat facilite l’accès aux moyens et équipements de télécommunications.
-
-Chapitre 6
-
-Economie
-
-Art. 58
-Politique
-économique
-
-1 Dans le respect du principe de la liberté économique, l’Etat crée les
-
-conditions-cadres favorisant l’emploi, la diversité des activités et
-l’équilibre entre les régions.
-2 Il encourage l’innovation technologique, ainsi que la création et la
-
-reconversion d’entreprises
-Art. 59
-Agriculture
-et sylviculture
-
-1 L’Etat prend des mesures en faveur d’une agriculture et d’une sylvi-
-
-culture performantes et respectueuses de l’environnement; il tient
-compte de leurs multiples fonctions.
-2 Il soutient notamment la recherche, la formation et la vulgarisation,
-
-ainsi que la promotion des produits.
-
-Chapitre 7
-
-Politique sociale et santé publique
-
-Art. 60
-Protection
-sociale
-
-12
-
-L’Etat et les communes assurent à chaque personne habitant le Canton
-les conditions d’une vie digne:
-
-Vaud
-
-131.231
-a.
-
-par la prévention de l’exclusion professionnelle et sociale;
-
-b.
-
-par une aide sociale en principe non remboursable;
-
-c.
-
-par des mesures de réinsertion.
-
-Art. 61
-Intégration des
-personnes
-handicapées
-
-1 L’Etat et les communes prennent en compte les besoins spécifiques
-
-des personnes handicapées et de leurs familles.
-2 Ils prennent des mesures pour assurer leur autonomie, leur intégra-
-
-tion sociale, scolaire et professionnelle, leur participation à la vie de la
-communauté ainsi que leur épanouissement dans le cadre familial.
-Art. 62
-Jeunesse
-
-L’Etat et les communes tiennent compte des besoins et des intérêts
-particuliers des enfants et des jeunes en favorisant leurs activités
-culturelles, sportives et récréatives.
-
-Familles
-
-1 L’Etat fixe les prestations minimales en matière d’allocations fami-
-
-Art. 63
-liales et veille à ce que chaque famille puisse en bénéficier.
-2 En collaboration avec les partenaires privés, l’Etat et les communes
-
-organisent un accueil préscolaire et parascolaire des enfants.
-3 L’Etat organise la protection de l’enfance, de la jeunesse et des per-
-
-sonnes dépendantes.
-Art. 63a2
-École à journée
-continue
-
-1 En collaboration avec l’État et les partenaires privés, les communes
-
-organisent un accueil parascolaire surveillé, facultatif pour les familles, sous forme d’école à journée continue dans les locaux scolaires ou
-à proximité, pendant toute la durée de la scolarité obligatoire.
-2 L’accueil peut être confié à des organismes privés.
-3 Les conditions de l’accueil parascolaire sont fixées par les commu-
-
-nes.
-4 Les parents participent au financement de l’accueil parascolaire.
+energie rinnovabili.
+4 Collaborano inoltre agli sforzi volti a rinunciare all’energia nucleare.
 
 2
 
-Accepté en votation populaire du 27 sept. 2009. Garanti par l'Ass. féd. le 8 déc. 2010
-(FF 2011 255 art. 1 ch. 3, 2010 4463).
+Accettato nella votazione popolare del 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007
+(FF 2007 4533 art. 1 n. 5 593).
+
+11
+
+131.231
+
+Costituzioni cantonali
+
+Art. 57
+Trasporti e
+comunicazioni
+
+1 Lo Stato attua una politica coordinata dei trasporti e delle comunica-
+
+zioni.
+2 Lo Stato e i Comuni tengono conto dei bisogni di tutti gli utenti e
+
+delle regioni periferiche.
+3 Lo Stato promuove i trasporti collettivi.
+4 Lo Stato agevola l’accesso ai mezzi e alle attrezzature di telecomu-
+
+nicazione.
+
+Capitolo 6
+
+Economia
+
+Art. 58
+Politica
+economica
+
+1 Nel rispetto del principio della libertà economica, lo Stato crea condizioni quadro che favoriscano l’impiego, la diversità delle attività e
+l’equilibrio interregionale.
+2 Esso promuove l’innovazione tecnologica, nonché la creazione e la
+riconversione di imprese.
+
+Art. 59
+Agricoltura
+e silvicoltura
+
+1 Lo Stato prende provvedimenti in favore di un’agricoltura e di una
+
+silvicoltura efficienti e rispettose dell’ambiente; tiene conto delle loro
+molteplici funzioni.
+2 Esso sostiene segnatamente la ricerca, la formazione e la volgarizza-
+
+zione, nonché la promozione dei prodotti.
+
+Capitolo 7
+
+Politica sociale e sanità pubblica
+
+Art. 60
+Protezione
+sociale
+
+Lo Stato e i Comuni assicurano ad ogni abitante del Cantone degne
+condizioni di vita mediante:
+a.
+
+la prevenzione dell’esclusione professionale e sociale;
+
+b.
+
+un aiuto sociale per principio non rimborsabile;
+
+c.
+
+provvedimenti di reinserimento.
+
+Art. 61
+Integrazione dei
+disabili
+
+12
+
+1 Lo Stato e i Comuni considerano i bisogni specifici dei disabili e
+
+delle loro famiglie.
+
+131.231
+
+Vaud
+
+2 Essi prendono provvedimenti per assicurare ai disabili autonomia,
+
+integrazione sociale, scolastica e professionale, partecipazione alla vita della comunità, nonché pieno sviluppo nell’ambito familiare.
+Art. 62
+Gioventù
+
+Lo Stato e i Comuni tengono conto dei bisogni e degli interessi particolari dei fanciulli e dei giovani favorendone le attività culturali, sportive e ricreative.
+
+Famiglie
+
+1 Lo Stato stabilisce le prestazioni minime in materia di assegni fami-
+
+Art. 63
+liari e provvede affinché ogni famiglia possa fruirne.
+2 In collaborazione con enti privati, lo Stato e i Comuni organizzano
+
+un’assistenza prescolastica e parascolastica per i bambini.
+3 Lo Stato organizza la protezione dell’infanzia, della gioventù e delle
+
+persone affette da dipendenza.
+Art. 63a3
+Scuola a tempo
+pieno
+
+1 In collaborazione con lo Stato e con enti privati i Comuni organizza-
+
+no nei locali scolastici o nelle vicinanze, per tutta la durata della
+scuola dell’obbligo, un’assistenza parascolastica sorvegliata, facoltativa per le famiglie, sotto forma di scuola a tempo pieno.
+2 L’assistenza può essere affidata a organizzazioni private.
+3 Le condizioni di fruizione dell’assistenza parascolastica sono stabili-
+
+te dai Comuni.
+4 I genitori partecipano al finanziamento dell’assistenza parascolastica.
+
+Art. 64
+Assicurazione
+maternità e
+congedo
+parentale
+
+1 In mancanza di un’assicurazione maternità a livello federale, lo Stato
+
+Sanità pubblica
+
+1 Lo Stato coordina e organizza il sistema sanitario.
+
+instaura un dispositivo cantonale di assicurazione maternità.
+2 Esso promuove il congedo parentale.
+
+Art. 65
+2 Per contribuire alla tutela della salute della popolazione, lo Stato e i
+
+Comuni:
+a.
+3
+
+incoraggiano ciascuno a prendere cura della propria salute;
+
+Accettato nella votazione popolare del 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 3, 2010 4295).
 
 13
 
-Constitutions cantonales
-
 131.231
-Art. 64
-Assurance
-maternité et
-congé parental
 
-1 En l’absence d’une assurance maternité fédérale, l’Etat met en place
-
-un dispositif d’assurance maternité cantonale.
-2 Il encourage le congé parental.
-
-Art. 65
-Santé publique
-
-1 L’Etat coordonne et organise le système de santé.
-2 Pour contribuer à la sauvegarde de la santé de la population, l’Etat et
-
-les communes:
-a.
-
-encouragent chacun à prendre soin de sa santé;
+Costituzioni cantonali
 
 b.
 
-assurent à chacun un accès équitable à des soins de qualité,
-ainsi qu’aux informations nécessaires à la protection de sa santé;
+assicurano a ciascuno un equo accesso a cure di qualità, nonché alle informazioni necessarie alla protezione della propria
+salute;
 
 c.
 
-favorisent le maintien des patients à domicile;
+favoriscono le cure a domicilio;
 
-cbis.3 assurent qu’il y ait des lieux d’hébergement médico-sociaux
-pour les personnes âgées ou handicapées, adéquats et adaptés
-aux attentes et besoins.
+bis 4
+
+c . assicurano che per gli anziani e i disabili vi siano adeguati
+centri di accoglienza medico-sociali, adattati alle aspettative e
+ai bisogni;
 d.
 
-soutiennent les institutions publiques et privées actives dans la
-prévention et les soins.
+sostengono le istituzioni pubbliche e private attive nell’ambito
+della prevenzione e delle cure.
 
-3 L’Etat et les communes portent une attention particulière à toute per-
+3 Lo Stato e i Comuni prestano particolare attenzione a ogni persona
 
-sonne vulnérable, dépendante, handicapée ou en fin de vie.
-Art. 65a4
-Protection contre 1 Afin de protéger l’ensemble de la population, il est interdit de fumer
-la fumée passive
+vulnerabile, affetta da dipendenza, disabile o in fin di vita.
+Art. 65a5
+Protezione dal
+fumo passivo
 
-dans les lieux publics intérieurs ou fermés.
+1 Al fine di proteggere l’insieme della popolazione, è vietato fumare
 
-2 Sont notamment concernés:
+nei luoghi pubblici interni o chiusi.
+2 Si tratta segnatamente di:
 
-3
+a.
+
+tutti gli edifici o locali pubblici dipendenti dallo Stato e dai
+Comuni, nonché di qualsiasi altra istituzione di natura pubblica;
+
+b.
+
+tutti gli edifici o locali aperti al pubblico, segnatamente quelli
+adibiti ad attività mediche, ospedaliere, paraospedialiere, culturali, ricreative o sportive, nonché ad attività di formazione,
+di svago, d’incontro o di esposizione;
+
+c.
+
+tutti gli esercizi pubblici ai sensi della legislazione sugli alberghi e sulle mescite di bevande, eccettuata la sistemazione di
+appositi locali chiusi per fumatori, senza servizio e attrezzati
+con un sistema di ventilazione adeguato;
+
+d.
+
+i trasporti pubblici e gli altri trasporti professionali di persone;
+
+e.
+
+gli altri luoghi aperti al pubblico quali definiti dalla legge.
+
+3 La legge determina le sanzioni in caso d’inosservanza del divieto di
+
+fumo e disciplina l’esecuzione del presente articolo.
+Art. 66
+Protezione dei
+consumatori
+
 4
+5
 
 14
 
-a.
+Lo Stato prende provvedimenti al fine di informare e proteggere i consumatori.
 
-tous les bâtiments ou locaux publics dépendant de l’Etat et des
-communes ainsi que de toutes autres institutions de caractère
-public;
+Accettata nella votazione popolare del 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 3, 2010 4295).
+Accettato nella votazione popolare del 30 nov. 2008. Garanzia dell’AF del 10 dic. 2009
+(FF 2009 7985 art. 1 n. 3 5165).
 
-b.
-
-tous les bâtiments ou locaux ouverts au public, notamment
-ceux affectés à des activités médicales, hospitalières, parahospitalières, culturelles, récréatives, sportives ainsi qu’à des
-activités de formation, de loisirs, de rencontres, d’exposition;
-
-Acceptée en votation populaire du 27 sept. 2009. Garantie par l'Ass. féd. le 8 déc. 2010
-(FF 2011 255 art. 1 ch. 3, 2010 4463).
-Accepté en votation populaire du 30 nov. 2008. Garanti par l'Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 3 5361
+131.231
 
 Vaud
 
-131.231
-c.
-
-tous les établissements au sens de la législation sur les auberges et débits de boissons sous réserve de l’aménagement de
-fumoirs fermés, sans service et disposant d’un système de ventilation adéquat;
-
-d.
-
-les transports publics et les autres transports professionnels de
-personnes;
-
-e.
-
-les autres lieux ouverts au public tels que définis par la loi.
-
-3 La loi fixe les sanctions en cas d’inobservation de l’interdiction de
-
-fumer et règle l’exécution du présent article.
-Art. 66
-Protection des
-consommateurs
-
-L’Etat prend des mesures destinées à informer et protéger les
-consommateurs.
-
-Logement
-
-1 L’Etat et les communes, en complément des démarches relevant de
-
 Art. 67
-la responsabilité individuelle et de l’initiative privée, veillent à ce que
-toute personne puisse disposer d’un logement approprié à des conditions supportables.
-2 Ils encouragent la mise à disposition de logements à loyer modéré et
+Alloggio
 
-la création d’un système d’aide personnalisée au logement.
-3 Ils encouragent l’accès à la propriété de son propre logement.
+1 Lo Stato e i Comuni, a complemento di quanto intrapreso in respon-
 
-Chapitre 8
+sabilità individuale e su iniziativa privata, provvedono affinché ognuno possa disporre di un’abitazione adeguata, a condizioni sopportabili.
+2 Essi promuovono l’offerta di abitazioni a pigione moderata e la crea-
 
-Intégration des étrangers et naturalisation
+zione di un sistema di aiuto personalizzato all’alloggio.
+3 Lo Stato e i Comuni promuovono l’accesso alla proprietà dell’abi-
+
+tazione.
+
+Capitolo 8
+
+Integrazione degli stranieri e naturalizzazione
 
 Art. 68
-Intégration
-des étrangers
+Integrazione
+degli stranieri
 
-1 L’Etat facilite l’accueil des étrangers.
-2 L’Etat et les communes favorisent leur intégration dans le respect
+1 Lo Stato agevola l’accoglienza degli stranieri.
+2 Lo Stato e i Comuni promuovono l’integrazione degli stranieri nel
 
-réciproque des identités et dans celui des valeurs qui fondent l’Etat de
-droit.
+rispetto reciproco delle identità e nel rispetto dei valori su cui poggia
+lo Stato di diritto.
 Art. 69
-Naturalisation
+Naturalizzazione
 
-1 L’Etat et les communes facilitent la naturalisation des étrangers.
-2 La procédure est rapide et gratuite.
-3 La loi règle la durée de résidence exigée et la procédure; elle prévoit
+1 Lo Stato e i Comuni agevolano la naturalizzazione degli stranieri.
+2 La procedura è rapida e gratuita.
+3 La legge disciplina la durata di residenza richiesta e la procedura;
 
-une instance de recours.
+prevede un’autorità di ricorso.
+
+Capitolo 9
+
+Vita associativa e volontariato
+
+Art. 70
+1 Lo Stato e i Comuni considerano il ruolo della vita associativa e ne
+
+riconoscono l’importanza.
+2 Essi possono accordare alle associazioni riconosciute un sostegno
+
+per le loro attività d’interesse generale.
+3 Possono delegare loro compiti nell’ambito di contratti di partenaria-
+
+to.
+4 Agevolano il volontariato e la formazione dei volontari.
 
 15
 
-Constitutions cantonales
-
 131.231
 
-Chapitre 9
+Costituzioni cantonali
 
-Vie associative et bénévolat
-
-Art. 70
-1 L’Etat et les communes prennent en considération le rôle de la vie
-
-associative et reconnaissent son importance.
-2 Ils
-
-peuvent accorder aux associations reconnues un soutien pour
-leurs activités d’intérêt général.
-
-3 Ils peuvent leur déléguer des tâches dans le cadre de contrats de
-
-partenariat.
-4 Ils facilitent le bénévolat et la formation des bénévoles.
-
-Chapitre 10
-Aide humanitaire et coopération au développement
+Capitolo 10
+Aiuto umanitario e cooperazione allo sviluppo
 Art. 71
-1 L’Etat et les communes collaborent, avec les autres pouvoirs pu-
+1 Lo Stato e i Comuni collaborano, con gli altri poteri pubblici e con le
 
-blics, les organisations et les entreprises concernées, à l’aide humanitaire, à la coopération au développement et à la promotion d’un commerce équitable.
-2 Ils s’engagent pour le respect des droits de la personne humaine et
+organizzazioni e imprese interessate, all’aiuto umanitario, alla cooperazione allo sviluppo e alla promozione di un commercio equo.
+2 Essi s’impegnano per il rispetto dei diritti dell’essere umano e per
 
-pour une politique de paix.
+una politica di pace.
 
-Chapitre 11 Prospective
+Capitolo 11 Questioni prospettiche
 Art. 72
-Dans le but de préparer l’avenir, l’Etat s’appuie sur un organe de
-prospective.
+Al fine di preparare l’avvenire, lo Stato si avvale della consulenza di
+un organo per le questioni prospettiche.
 
-Chapitre 12 Responsabilité de l’Etat et des communes
+Capitolo 12 Responsabilità dello Stato e dei Comuni
 Art. 73
-1 L’Etat et les communes répondent des dommages que leurs agents
+1 Lo Stato e i Comuni rispondono dei danni che i loro agenti o ausilia-
 
-ou auxiliaires causent sans droit dans l’exercice de leurs fonctions.
-2 La loi fixe les conditions auxquelles ils répondent des dommages
+ri causano illecitamente nell’esercizio delle loro funzioni.
+2 La legge stabilisce a quali condizioni essi rispondono anche dei dan-
 
-que leurs agents causent de manière licite.
+ni che i loro agenti o ausiliari causano lecitamente.
+
+Titolo IV
+Capitolo 1
+
+Popolo
+Diritti politici
+
+Art. 74
+Corpo elettorale
+
+1 Il corpo elettorale si compone dei cittadini svizzeri d’ambo i sessi
+
+domiciliati nel Cantone che abbiano compiuto i 18 anni e non siano
+interdetti per infermità o debolezza mentali.
+2 La legge prevede una procedura semplice che consenta agli interdetti
+
+di integrarsi o reintegrarsi nel corpo elettorale qualora dimostrino
+d’essere capaci di discernimento.
 
 16
 
-Vaud
-
 131.231
 
-Titre IV
-Chapitre 1
+Vaud
 
-Le peuple
-Droits politiques
-
-Art. 74
-Corps électoral
-
-1 Font partie du corps électoral cantonal les Suissesses et les Suisses
-
-domiciliés dans le Canton qui sont âgés de dix-huit ans révolus et ne
-sont pas interdits pour cause de maladie mentale ou de faiblesse
-d’esprit.
-2 La loi prévoit une procédure simple permettant à la personne inter-
-
-dite d’obtenir, en prouvant qu’elle est capable de discernement, son
-intégration ou sa réintégration dans le corps électoral.
 Art. 75
-Contenu des
-droits politiques
+Contenuto dei
+diritti politici
 
-Les droits politiques ont pour objet la participation aux élections et
-votations, l’éligibilité et la signature des demandes d’initiative et de
-référendum.
-
-Exercice des
-droits politiques
-
-1 La loi règle l’exercice des droits politiques.
-
+I diritti politici hanno per oggetto la partecipazione alle elezioni e
+votazioni, l’eleggibilità, nonché la firma delle domande d’iniziativa e
+di referendum.
 Art. 76
-2 Elle prévoit que les votes blancs, qui font l’objet d’un décompte dis-
 
-tinct dans les élections et votations, sont pris en compte dans le calcul
-de la majorité absolue pour les élections au système majoritaire.
+Esercizio dei
+diritti politici
 
-Chapitre 2
+1 La legge disciplina l’esercizio dei diritti politici.
+2 Essa prevede che i voti in bianco, conteggiati separatamente nelle
 
-Elections
+elezioni e votazioni, siano presi in considerazione per il calcolo della
+maggioranza assoluta nelle elezioni secondo il sistema maggioritario.
+
+Capitolo 2
+
+Elezioni
 
 Art. 77
-1 Le corps électoral cantonal élit:
+1 Il corpo elettorale elegge:
 
 a.
 
-les membres du Grand Conseil;
+i membri del Gran Consiglio;
 
 b.
 
-les membres du Conseil d’Etat;
+i membri del Consiglio di Stato;
 
 c.
 
-les membres vaudois du Conseil des Etats.
+i deputati vodesi al Consiglio degli Stati.
 
-2 Les membres vaudois du Conseil des Etats sont élus en même temps
+2 I deputati vodesi al Consiglio degli Stati sono eletti contemporanea-
 
-et pour la même durée que les conseillers nationaux. Le mode de
-scrutin est le même que celui de l’élection du Conseil d’Etat.
+mente ai consiglieri nazionali e per la stessa durata. La procedura elettorale è la medesima di quella applicabile all’elezione del Consiglio di
+Stato.
+
+Capitolo 3 Iniziativa e referendum popolari
+A Iniziativa popolare
+Art. 78
+Oggetto
+
+Mediante un’iniziativa popolare si può chiedere:
+a.
+
+la revisione totale o parziale della Costituzione;
+
+b.
+
+l’adozione, la modifica o l’abrogazione di una legge;
+
+c.
+
+l’apertura di negoziati per la conclusione, la revisione o la denuncia di un trattato internazionale o intercantonale sottostante
+a referendum facoltativo o sottoposto a referendum obbligatorio;
+
+d.
+
+l’adozione, la modifica o l’abrogazione di un decreto del Gran
+Consiglio sottostante a referendum facoltativo.
 
 17
 
-Constitutions cantonales
-
 131.231
 
-Chapitre 3 Initiative et référendum populaires
-A Initiative populaire
-Art. 78
-Objets
-
-L’initiative populaire peut avoir pour objet:
-a.
-
-la révision totale ou partielle de la Constitution;
-
-b.
-
-l’adoption, la modification ou l’abrogation d’une loi;
-
-c.
-
-l’ouverture de négociations en vue de la conclusion ou de la
-révision ainsi que la dénonciation d’un traité international ou
-d’un concordat, lorsqu’il est sujet au référendum facultatif ou
-soumis au référendum obligatoire;
-
-d.
-
-l’adoption, la modification ou l’abrogation d’un décret du
-Grand Conseil sujet au référendum facultatif.
+Costituzioni cantonali
 
 Art. 79
-Forme de
-l’initiative,
-signatures
+Forma
+dell’iniziativa,
+firme
 
-1 L’initiative populaire peut se présenter sous la forme d’une proposi-
+1 L’iniziativa popolare può rivestire la forma di proposta generica o, se
 
-tion conçue en termes généraux ou, sauf si elle vise la révision totale
-de la Constitution, sous la forme d’un projet rédigé de toutes pièces.
-2 Elle aboutit si elle a recueilli, dans un délai de quatre mois, 12 000
+non chiede la revisione totale della Costituzione, di progetto elaborato.
+2 Per la sua riuscita formale essa deve raccogliere, entro quattro mesi,
 
-signatures ou 18 000 si elle vise la révision totale de la Constitution.
+almeno 12 000 firme, o 18 000 se chiede la revisione totale della Costituzione.
 Art. 80
-Validité de
-l’initiative
+Validità
+dell’iniziativa
 
-1 Le Grand Conseil valide les initiatives. Il constate la nullité de celles
+1 Il Gran Consiglio dichiara valide le iniziative. Ne costata la nullità
 
-qui:
+se:
 a.
 
-sont contraires au droit supérieur;
+sono contrarie al diritto di rango superiore;
 
 b.
 
-violent l’unité de rang, de forme ou de matière.
+violano l’unità del rango, della forma o della materia.
 
-2 La décision du Grand Conseil est susceptible de recours à la Cour
+2 La decisione del Gran Consiglio è impugnabile con ricorso alla Cor-
 
-constitutionnelle.
+te costituzionale.
 Art. 81
-Procédure
+Procedura
 
-1 La loi règle le mode de traitement de l’initiative par le Grand Conseil
+1 La legge disciplina il modo di trattazione dell’iniziativa da parte del
 
-et la procédure de vote populaire lorsqu’un contre-projet est opposé à
-l’initiative.
-2 Les art. 173 et 174 sur la révision de la Constitution sont réservés.
+Gran Consiglio e la procedura di voto popolare nel caso in cui all’iniziativa sia contrapposto un controprogetto.
+2 Sono fatti salvi gli articoli 173 e 174 sulla revisione della Costitu-
 
+zione.
 Art. 82
-Délai
-de traitement
+Termine di
+trattazione
+
+1 L’iniziativa è sottoposta al voto popolare il più tardi due anni dopo il
+
+deposito.
+2 Il Gran Consiglio può prorogare di un anno questo termine se si trat-
+
+ta di un’iniziativa generica ch’esso ha approvato o di un’iniziativa elaborata cui ha deciso di contrapporre un controprogetto.
+
+B Referendum popolare
+Art. 83
+Referendum
+obbligatorio
 
 18
 
-1 L’initiative est soumise au vote populaire au plus tard dans les deux
+1 Sono sottoposti obbligatoriamente al corpo elettorale:
 
-ans qui suivent son dépôt.
+a.
+
+le revisioni totali o parziali della Costituzione;
+
+b.
+
+i trattati internazionali o intercantonali che deroghino alla Costituzione o la integrino;
+
+c.
+
+le modifiche del territorio cantonale;
+
+131.231
 
 Vaud
 
-131.231
-2 Le Grand Conseil peut prolonger ce délai d’un an lorsqu’il a ap-
-
-prouvé une initiative conçue en termes généraux ou décidé d’opposer
-un contre-projet à une initiative.
-
-B Référendum populaire
-Art. 83
-Référendum
-obligatoire
-
-1 Sont soumis au corps électoral:
-
-a.
-
-les révisions totales ou partielles de la Constitution;
-
-b.
-
-les traités internationaux et les concordats qui dérogent à la
-Constitution ou la complètent;
-
-c.
-
-les modifications du territoire cantonal;
-
 d.
 
-tout préavis, loi ou disposition générale concernant l’utilisation, le transport et l’entreposage d’énergie ou de matière nucléaires.
+qualsivoglia preavviso, legge o disposizione generale concernente l’utilizzazione, il trasporto o il deposito di energia o materia nucleari.
 
-2 Sont
+2 Sono inoltre sottoposti al voto del corpo elettorale i provvedimenti di
 
-en outre soumises au vote du corps électoral les mesures
-d’assainissement financier prévues par l’art. 165 al. 2.
+risanamento finanziario previsti dall’articolo 165 capoverso 2.
 Art. 84
+Referendum
+facoltativo
 
-Référendum
-facultatif
-
-1 Sont sujets au référendum facultatif:
-
-a.
-
-les lois et les décrets;
-
-b.
-
-les traités internationaux et les concordats qui dérogent à la loi
-ou qui la complètent.
-
-2 Ne sont toutefois pas sujets au référendum:
+1 Sottostanno a referendum facoltativo:
 
 a.
 
-les objets dont le Grand Conseil prend acte;
+le leggi e i decreti;
 
 b.
 
-le budget, les crédits supplémentaires, les emprunts, les dépenses liées et les comptes;
+i trattati internazionali e intercantonali che deroghino alla legge o la integrino.
+
+2 Non sottostanno tuttavia a referendum:
+
+a.
+
+gli oggetti di cui il Gran Consiglio prende atto;
+
+b.
+
+il bilancio di previsione, i crediti aggiuntivi, i prestiti, le spese
+vincolate e i conti;
 
 c.
 
-les élections;
+le elezioni;
 
 d.
 
-la grâce;
+la grazia;
 
 e.
 
-les naturalisations;
+le naturalizzazioni;
 
 f.
 
-les droits d’initiative et de référendum exercés par le Grand
-Conseil en vertu du droit fédéral.
+i diritti d’iniziativa e di referendum esercitati dal Gran Consiglio in virtù del diritto federale.
 
-3 La demande de référendum aboutit si elle a recueilli 12 000 signatu-
+3 Per la sua riuscita formale, la domanda di referendum deve racco-
 
-res dans un délai de quarante jours dès la publication de l’acte.
+gliere almeno 12 000 firme entro 40 giorni dalla pubblicazione dell’atto.
+
+Capitolo 4
+
+Partecipazione alla vita pubblica
+
+Art. 85
+Formazione civi- 1 Lo Stato e i Comuni preparano i fanciulli e i giovani all’esercizio dei
+ca e commissione di giovani diritti e doveri civici assicurando loro una formazione civica e pro-
+
+muovendo diverse forme di esperienze partecipative.
+
+2 Lo Stato istituisce una commissione di giovani.
+
+Art. 86
+Partiti e associazioni
+
+1 I partiti e le associazioni contribuiscono a formare l’opinione e la vo-
+
+lontà pubbliche.
+2 Essi sono consultati dallo Stato e dai Comuni sugli oggetti che li
+
+concernono.
 
 19
 
-Constitutions cantonales
-
 131.231
 
-Chapitre 4
+Costituzioni cantonali
 
-Participation à la vie publique
+3 I partiti badano ad attuare il principio della rappresentanza equilibra-
 
-Art. 85
-Formation civique et commission de jeunes
-
-1 L’Etat et les communes préparent les enfants et les jeunes à la ci-
-
-toyenneté en assurant leur formation civique et en favorisant diverses
-formes d’expériences participatives.
-2 L’Etat met en place une commission de jeunes.
-
-Art. 86
-Partis politiques
-et associations
-
-1 Les partis politiques et les associations contribuent à former l’opi-
-
-nion et la volonté publiques.
-2 Ils sont consultés par l’Etat et les communes sur les objets qui les
-
-concernent.
-3 Les partis veillent à la mise en œuvre du principe de la représenta-
-
-tion équilibrée entre femmes et hommes.
+ta dei due sessi.
 Art. 87
-Information
-publique
+Informazione
+pubblica
 
-1 Les autorités cantonales et communales publient leurs projets de ma-
+1 Le autorità cantonali e comunali pubblicano i loro progetti in modo
 
-nière à permettre la discussion publique.
-2 Elles renseignent la population sur les objets soumis au vote.
+da consentire la discussione pubblica.
+2 Esse informano la popolazione sugli oggetti sottoposti a votazione.
 
 Art. 88
-Encouragement
-à l’exercice des
-droits politiques
+Promozione
+dell’esercizio dei
+diritti politici
 
-L’Etat et les communes encouragent et facilitent l’exercice des droits
-politiques.
+Lo Stato e i Comuni promuovono e agevolano l’esercizio dei diritti
+politici.
 
-Titre V
-Chapitre 1
+Titolo V
+Capitolo 1
 
-Autorités cantonales
-Dispositions générales
+Autorità cantonali
+Disposizioni generali
 
 Art. 89
-Séparation
-des pouvoirs
+Divisione dei
+poteri
 
-1 Les autorités sont organisées selon le principe de la séparation des
+1 Le autorità sono organizzate secondo il principio della divisione dei
 
-pouvoirs.
-2 Elles comprennent:
+poteri.
+2 Le autorità comprendono:
+
+a.
+
+il potere legislativo;
+
+b.
+
+il potere esecutivo;
+
+c.
+
+il potere giudiziario.
+
+Art. 90
+Incompatibilità
+
+1 Le funzioni di membro del Gran Consiglio, del Consiglio di Stato, di
+
+un’autorità giudiziaria e della Corte dei conti, nonché di mediatore
+sono incompatibili. La legge può prevedere eccezioni per i membri
+non permanenti di un’autorità giudiziaria.
+2 I membri del Consiglio di Stato non possono esercitare alcun’altra
+
+funzione, ufficiale o lucrativa privata, né essere membri delle Camere
+federali. Sono eccettuate le funzioni esercitate nell’ambito di una
+delega.
+3 I pubblici dipendenti dell’amministrazione cantonale non possono
+
+essere membri di un’autorità giudiziaria, fatte salve le eccezioni previste dalla legge.
+4 I quadri superiori dell’amministrazione cantonale non possono essere
+
+membri del Gran Consiglio.
+5 La legge può prevedere ulteriori incompatibilità.
 
 20
 
-a.
-
-le pouvoir législatif;
-
-b.
-
-le pouvoir exécutif;
-
-c.
-
-le pouvoir judiciaire.
+131.231
 
 Vaud
 
-131.231
-Art. 90
-
-Incompatibilités
-
-1 Les fonctions de membres du Grand Conseil, du Conseil d’Etat,
-
-d’une autorité judiciaire et de la Cour des comptes ainsi que celle de
-médiatrice ou médiateur sont incompatibles. La loi peut prévoir des
-exceptions pour les membres non permanents d’une autorité judiciaire.
-2 Les membres du Conseil d’Etat ne peuvent exercer aucune autre
-
-fonction officielle ou privée lucrative, ni siéger aux Chambres fédérales. Les fonctions exercées au titre d’une délégation sont réservées.
-3 Les
-
-employés de l’administration cantonale ne peuvent pas être
-membres d’une autorité judiciaire, sous réserve d’exceptions prévues
-par la loi.
-
-4 Les cadres supérieurs de l’administration cantonale ne peuvent pas
-
-être membres du Grand Conseil.
-5 La loi peut prévoir d’autres incompatibilités.
-
-Chapitre 2 Grand Conseil
-A Principe
+Capitolo 2 Gran Consiglio
+A Principio
 Art. 91
-Le Grand Conseil est l’autorité suprême du Canton, sous réserve des
-droits du peuple.
+Il Gran Consiglio è l’autorità suprema del Cantone, fatti salvi i diritti
+del Popolo.
 
-B Composition
+B Composizione
 Art. 92
-Composition,
-législature
+Composizione,
+legislatura
 
-Le Grand Conseil est composé de cent cinquante députés, élus pour
-une durée de cinq ans.
+Il Gran Consiglio si compone di 150 deputati, eletti per un quinquennio.
 Art. 93
 
-Mode d’élection,
-arrondissements
-électoraux et
+Modo di
+elezione,
+circondari
+elettorali e
 quorum
 
-1 Les membres du Grand Conseil sont élus par le corps électoral selon
+1 I membri del Gran Consiglio sono eletti dal corpo elettorale secondo
 
-le système proportionnel.
-2 Les districts constituent les arrondissements électoraux. Les districts
+il sistema proporzionale.
+2 I distretti costituiscono i circondari elettorali. I distretti popolosi e
 
-à forte population ainsi que ceux qui comprennent des régions excentrées à faible population peuvent être subdivisés en plusieurs sous-arrondissements; ces derniers sont regroupés pour la répartition des sièges.
-3 Les sièges sont répartis entre les arrondissements proportionnelle-
+quelli comprendenti regioni periferiche poco popolate possono essere
+suddivisi in più subcircondari; questi ultimi sono raggruppati per la
+ripartizione dei seggi.
+3 I seggi sono ripartiti tra i circondari proporzionalmente alla loro po-
 
-ment à leur population résidente. Chaque sous-arrondissement dispose
-de deux sièges au moins.
+polazione residente. Ogni subcircondario dispone di almeno due seggi.
+4 Le liste che hanno raccolto meno del cinque per cento del totale dei
 
+suffragi validi emessi nel loro circondario non sono considerate per
+l’assegnazione dei seggi.
+
+C Organizzazione e statuto dei membri
+Art. 94
+Presidenza
+
+Il Gran Consiglio elegge il suo presidente per un anno. Il presidente
+uscente non è immediatamente rieleggibile.
+Art. 95
+
+Sedute
+
+1 Il Gran Consiglio si riunisce periodicamente in sedute ordinarie.
+2 Esso si riunisce in seduta straordinaria a richiesta di un quinto dei
+
+suoi membri o a richiesta del Consiglio di Stato.
+3 Il Gran Consiglio può deliberare validamente soltanto se è presente
+
+la maggioranza assoluta dei suoi membri.
 21
-
-Constitutions cantonales
 
 131.231
 
-4 Les listes qui ont recueilli moins de 5 % du total des suffrages vala-
+Costituzioni cantonali
 
-bles exprimés dans leur arrondissement ne sont pas prises en compte
-pour l’attribution des sièges.
-
-C Organisation et statut des membres
-Art. 94
-Présidence
-
-Le Grand Conseil élit sa présidente ou son président pour une année.
-Cette personne n’est pas immédiatement rééligible.
-Art. 95
-
-Séances
-
-1 Le Grand Conseil se réunit régulièrement en séances ordinaires.
-2 Il se réunit en séance extraordinaire à la demande d’un cinquième de
-
-ses membres ou du Conseil d’Etat.
-3 Il ne peut délibérer que si la majorité absolue de ses membres sont
-
-présents.
 Art. 96
-Publicité
-des séances
+Pubblicità delle
+sedute
 
-1 Les séances du Grand Conseil sont publiques.
-2 Le Grand Conseil peut décider le huis clos dans les cas prévus par la
+1 Le sedute del Gran Consiglio sono pubbliche.
+2 Il Gran Consiglio può decidere di riunirsi a porte chiuse nei casi pre-
 
-loi.
+visti dalla legge.
 Art. 97
-Groupes
-politiques
+Gruppi parlamentari
 
-Les membres du Grand Conseil peuvent former des groupes politiques.
+I membri del Gran Consiglio possono organizzarsi in gruppi.
 Art. 98
 
-Services du
-Grand Conseil
+Servizi del Gran
+Consiglio
 
-Le Grand Conseil dispose de services qui lui sont propres. Il peut faire
-appel aux services de l’administration cantonale.
+Il Gran Consiglio dispone di propri servizi. Può far capo ai servizi dell’amministrazione cantonale.
 
-Indépendance,
-publication des
-intérêts
+Indipendenza,
+pubblicazione
+dei legami con
+gruppi
+d’interesse
 
-1 Les membres du Grand Conseil exercent librement leur mandat.
+1 I membri del Gran Consiglio esercitano liberamente il loro mandato.
 
 Art. 99
-2 Ils rendent publics leurs liens avec des groupes d’intérêts.
+2 Essi rendono pubblici i loro legami con gruppi d’interesse.
 
 Art. 100
-Immunité
+Immunità
+
+I membri del Gran Consiglio si esprimono liberamente nel Consiglio
+medesimo e dinanzi ai suoi organi. Non possono essere perseguiti per
+le loro dichiarazioni, se non nelle forme previste dalla legge.
+
+Diritti dei
+deputati
+
+1 Ogni deputato, ogni gruppo parlamentare ed ogni commissione di-
+
+Art. 101
+spongono dei diritti d’iniziativa, di mozione, di postulato, d’interpellanza, d’interrogazione e di risoluzione.
+2 L’amministrazione fornisce ai deputati tutte le informazioni utili al-
+
+l’esercizio del loro mandato.
+Art. 102
+Retribuzione
+dei deputati
+
+I deputati hanno diritto a una retribuzione.
+
+D Competenze
+Art. 103
+Legislazione,
+trattati internazionali e
+intercantonali
 
 22
 
-Les membres du Grand Conseil s’expriment librement au sein de celui-ci ou devant ses organes. Ils ne peuvent être poursuivis pour leurs
-déclarations que dans les formes prévues par la loi.
+1 Il Gran Consiglio emana le leggi e i decreti.
+2 Esso approva i trattati internazionali e intercantonali, eccetto quelli
+
+di competenza esclusiva del Consiglio di Stato.
+
+131.231
 
 Vaud
 
-131.231
-Art. 101
-
-Droit des
-députés
-
-1 Toute députée et tout député, tout groupe et toute commission dis-
-
-pose des droits d’initiative, de motion, de postulat, d’interpellation, de
-question et de résolution.
-2 L’administration fournit aux députés tous les renseignements utiles à
-
-l’exercice de leur mandat.
-Art. 102
-Rétribution
-des députés
-
-Les députés ont droit à une rétribution.
-
-D Compétences
-Art. 103
-Législation,
-traités internationaux et
-concordats
-
-1 Le Grand Conseil adopte les lois et les décrets.
-
-Programme
-de législature
-et planification
-
-1 Le
-
-2 Il approuve les traités internationaux et les concordats, à l’exception
-
-de ceux qui relèvent de la seule compétence du Conseil d’Etat.
 Art. 104
-Grand Conseil prend acte du programme de législature du
-Conseil d’Etat dans les deux mois qui suivent sa présentation.
+Programma
+di legislatura
+e pianificazione
 
-2 Il adopte le plan directeur et les plans sectoriels cantonaux.
+1 Il Gran Consiglio prende atto del programma di legislatura del Con-
+
+siglio di Stato nei due mesi dopo la sua presentazione.
+2 Esso adotta il piano direttore e i piani settoriali cantonali.
 
 Art. 105
-Finances
+Finanze
 
-1 Le Grand Conseil, chaque année, prend acte de la planification fi-
+1 Il Gran Consiglio prende atto ogni anno della pianificazione finan-
 
-nancière à moyen terme et, simultanément, du rapport sur l’endettement. Dans le même temps, il adopte sur proposition du Conseil
-d’Etat:
+ziaria a medio termine e, simultaneamente, del rapporto sull’indebitamento. In pari tempo, stabilisce su proposta del Consiglio di Stato:
 a.
 
-les budgets de fonctionnement et d’investissement;
+gli importi destinati alle spese di funzionamento e d’investimento;
 
 b.
 
-la quotité de l’impôt cantonal;
+l’aliquota fiscale cantonale;
 
 c.
 
-le montant limite des nouveaux emprunts.
+il massimale dei nuovi prestiti.
 
-2 Il adopte par ailleurs, sur proposition du Conseil d’Etat:
+2 Per altro, il Gran Consiglio adotta su proposta del Consiglio di Stato:
 
 a.
 
-les crédits supplémentaires;
+i crediti aggiuntivi;
 
 b.
 
-les crédits d’investissement et leur amortissement;
+i crediti d’investimento e il loro ammortamento;
 
 c.
 
-l’acquisition et l’aliénation de biens, dans la mesure où la loi
-ne délègue pas cette compétence au Conseil d’Etat.
+l’acquisto e l’alienazione di beni, per quanto la legge non deleghi questa competenza al Consiglio di Stato.
 
-3 Le Grand Conseil approuve, chaque année, les comptes de l’Etat.
+3 Il Gran Consiglio approva annualmente i conti dello Stato.
+
+Art. 106
+Elezioni
+
+1 Il Gran Consiglio elegge:
+
+a.
+
+i suoi propri organi;
+
+b.
+
+i giudici del Tribunale cantonale;
+
+c.
+
+i membri della Corte dei conti;
+
+d.
+
+il mediatore amministrativo;
+
+e.6 il procuratore generale.
+2 Il Gran Consiglio designa inoltre i membri della Commissione per la
+
+nomina dei giudici prevista negli articoli 131 e 166.
+Art. 107
+Alta vigilanza
+
+1 Il Gran Consiglio esercita l’alta vigilanza sull’attività del Consiglio
+
+di Stato e sulla gestione del Tribunale cantonale. È fatta salva l’autonomia della giurisprudenza.
+2 Il Gran Consiglio si pronuncia annualmente sulla gestione dello Sta-
+
+to.
+6
+
+Accettata nella votazione popolare del 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 3, 2010 4295).
 
 23
 
-Constitutions cantonales
-
 131.231
-Art. 106
-Elections
 
-1 Le Grand Conseil élit:
+Costituzioni cantonali
 
-a.
+3 Esso può decidere in qualsiasi momento di indagare su un punto
 
-ses propres organes;
-
-b.
-
-les juges du Tribunal cantonal;
-
-c.
-
-les membres de la Cour des comptes;
-
-d.
-
-la médiatrice ou le médiateur administratif;
-
-e.5 le procureur général.
-2 Il désigne les membres de la commission de présentation judiciaire
-
-prévue aux art. 131 et 166.
-Art. 107
-Haute
-surveillance
-
-1 Le
-
-Grand Conseil exerce la haute surveillance sur l’activité du
-Conseil d’Etat, ainsi que sur la gestion du Tribunal cantonal. L’indépendance des jugements est réservée.
-
-2 Il se prononce annuellement sur la gestion de l’Etat.
-3 Il peut décider à tout moment d’enquêter sur un point particulier de
-
-l’activité du Conseil d’Etat.
+particolare dell’attività del Consiglio di Stato.
 Art. 108
-Participations
+Partecipazioni
 
-1 Le Grand Conseil décide de la participation de l’Etat aux personnes
+1 Il Gran Consiglio decide circa la partecipazione dello Stato alle per-
 
-morales.
-2 La loi prévoit des exceptions.6
+sone giuridiche.
+2 La legge prevede eccezioni.7
 
 Art. 109
-Autres
-compétences
+Altre
+competenze
 
-1 Le Grand Conseil accorde la grâce et l’amnistie.
-2 Il exerce les droits d’initiative et de référendum que le droit fédéral
+1 Il Gran Consiglio accorda la grazia e l’amnistia.
+2 Esso esercita i diritti d’iniziativa e di referendum che il diritto fede-
 
-accorde aux cantons.
-3 Il participe aux organismes interparlementaires de son choix.
+rale accorda ai Cantoni.
+3 Partecipa agli organismi interparlamentari di sua scelta.
 
 Art. 110
-Forme des actes
+Forma degli atti
 
-5
-6
+1 Il Gran Consiglio esercita le sue competenze mediante:
 
-24
-
-1 Le Grand Conseil exerce ses compétences sous la forme:
-
-Acceptée en votation populaire du 27 sept. 2009. Garantie par l'Ass. féd. le 8 déc. 2010
-(FF 2011 255 art. 1 ch. 3, 2010 4463).
-Accepté en votation populaire du 27 nov. 2005. Garanti par l'Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 5 581).
-
-Vaud
-
-131.231
 a.
 
-de lois pour les règles générales et abstraites de durée indéterminée;
+leggi, per le norme generali e astratte di durata indeterminata;
 
 b.
 
-de décrets pour les autres actes; les décisions de procédure interne sont réservées.
+decreti, per gli altri atti; sono eccettuate le decisioni di procedura interna.
 
-2 Il peut aussi exprimer son opinion par voie de résolution.
+2 Il Gran Consiglio può anche esprimere la sua opinione mediante ri-
 
+soluzioni.
 Art. 111
-Initiative,
-proposition et
-élaboration des
-actes
+Iniziativa,
+proposta e
+elaborazione
+degli atti
 
-1 L’initiative appartient aux membres, aux groupes et aux commis-
+1 Hanno diritto d’iniziativa i membri, i gruppi e le commissioni del
 
-sions du Grand Conseil ainsi qu’au Conseil d’Etat. Sont réservées les
-dispositions sur l’initiative populaire.
-2 Les actes destinés à être adoptés par le Grand Conseil peuvent être
+Gran Consiglio, nonché il Consiglio di Stato. Sono salve le disposizioni sull’iniziativa popolare.
+2 Gli atti la cui emanazione è di competenza del Gran Consiglio pos-
 
-élaborés soit par le Conseil d’Etat, soit par le Grand Conseil lui-même.
-3 Les membres du Grand Conseil et ceux du Conseil d’Etat peuvent
+sono essere elaborati dal Consiglio di Stato o dal Gran Consiglio medesimo.
+3 I membri del Gran Consiglio e quelli del Consiglio di Stato possono
 
-faire des propositions relatives à un objet en délibération.
-
-Chapitre 3 Conseil d’Etat
-A Principe
-Art. 112
-Le Conseil d’Etat est l’autorité exécutive supérieure du Canton.
-
-B Composition
-Art. 113
-Composition,
-durée de la
-charge
-
-1 Le Conseil d’Etat se compose de sept membres élus pour une durée
-
-de cinq ans.
-2 Tout siège vacant est repourvu dans les nonante jours, à moins que la
-
-fin de la législature n’intervienne dans les six mois.
-Art. 114
-Mode d’élection
-
-1 Les membres du Conseil d’Etat sont élus par le corps électoral en
-
-même temps que les membres du Grand Conseil.
-2 L’élection se déroule selon le système majoritaire à deux tours.
-
-Art. 115
-Présidence
-
-Le Conseil d’Etat désigne pour la durée de la législature sa présidente
-ou son président, qui assure la cohérence de l’action gouvernementale.
-
-25
-
-Constitutions cantonales
-
-131.231
-
-C Organisation
-Art. 116
-Collégialité
-et autonomie
-
-1 Le Conseil d’Etat est une autorité collégiale.
-
-Système
-départemental
-et direction de
-l’administration
-
-1 Chaque membre du Conseil d’Etat dirige un département.
-
-2 Il s’organise librement dans le cadre de la loi.
-
-Art. 117
-2 La présidente ou le président du Conseil d’Etat dispose de l’adminis-
-
-tration générale, coordonne l’activité des départements et veille à leur
-bon fonctionnement.
-Art. 118
-
-Conférence des
-affaires fédérales
-
-Le Conseil d’Etat et la députation vaudoise aux Chambres fédérales –
-ou une délégation de celle-ci – constituent, selon les modalités fixées
-par la loi, une commission permanente d’échange d’informations relatives aux affaires fédérales, dénommée «Conférence des affaires fédérales».
-
-D Compétences
-Art. 119
-Programme
-de législature
-
-1 Dans les quatre mois qui suivent son entrée en fonction, le Conseil
-
-d’Etat présente au Grand Conseil un programme de législature définissant ses objectifs et les moyens pour les atteindre, ainsi que son calendrier.
-2 Tous les membres du Conseil d’Etat sont liés par le contenu de ce
-
-programme.
-3 Le Conseil d’Etat peut amender ce programme en cours de législa-
-
-ture; il présente les modifications au Grand Conseil, qui en prend acte.
-4 Au début de chaque année, le Conseil d’Etat rapporte au Grand
-
-Conseil sur l’état de réalisation du programme de législature.
-Art. 120
-Compétences
-en matière
-législative
-
-1 Le Conseil d’Etat présente au Grand Conseil les projets soumis à sa
-
-délibération. Il rapporte sur les initiatives populaires et les initiatives
-des membres du Grand Conseil.
-2 Il édicte des règles de droit, dans la mesure où la Constitution ou la
-
-loi l’y autorisent. Il édicte les dispositions nécessaires à l’application
-des lois et des décrets.
-26
-
-Vaud
-
-131.231
-Art. 121
-
-Relations
-extérieures
-
-1 Le Conseil d’Etat représente le Canton.
-2 Il peut conclure seul des concordats et des traités internationaux
-
-lorsqu’une loi, un concordat ou un traité international approuvés par le
-Grand Conseil le prévoient.
-3 Il peut conclure des contrats administratifs avec la Confédération ou
-
-avec les autres cantons.
-Art. 122
-Finances
-
-1 Le Conseil d’Etat prépare le projet de budget et présente les comp-
-
-tes.
-2 Il décide des dépenses ainsi que des acquisitions et des aliénations du
-
-domaine public dans les limites fixées par la loi.
-Art. 123
-Compétences
-administratives
-
-Le Conseil d’Etat dirige l’administration cantonale.
-Art. 124
-
-Sécurité et
-ordre publics
-
-Le Conseil d’Etat répond de la sécurité et de l’ordre publics.
-
-Clause générale
-de police
-et situations
-extraordinaires
-
-1 Le Conseil d’Etat peut, sans base légale, prendre toutes les mesures
-
-Art. 125
-nécessaires pour parer à de graves menaces ou à d’autres situations
-d’exception.
-2 La loi fixe la procédure de ratification par le Grand Conseil.
-
-Art. 125a7
-Ministère public
-
-1 Le
-
-Ministère public est l’autorité chargée de mener l’instruction
-pénale et de soutenir l’accusation.
-
-2 Il
-
-jouit d’une totale indépendance dans l’exercice de ses tâches
-légales.
-
-3 Il est rattaché administrativement au Conseil d’État.
-4 La loi régit son organisation, son fonctionnement et ses compéten-
-
-ces.
+fare proposte relative a un oggetto in deliberazione.
 
 7
 
-Accepté en votation populaire du 27 sept. 2009. Garanti par l'Ass. féd. le 8 déc. 2010
-(FF 2011 255 art. 1 ch. 3, 2010 4463).
+24
+
+Accettato nella votazione popolare del 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007
+(FF 2007 4533 art. 1 n. 5 593).
+
+131.231
+
+Vaud
+
+Capitolo 3 Consiglio di Stato
+A Principio
+Art. 112
+Il Consiglio di Stato è l’autorità esecutiva suprema del Cantone.
+
+B Composizione
+Art. 113
+Composizione,
+durata della
+carica
+
+1 Il Consiglio di Stato si compone di sette membri eletti per un quin-
+
+quennio.
+2 I seggi divenuti vacanti nel corso del quinquennio sono assegnati
+
+entro 90 giorni, eccetto che la legislatura termini nei sei mesi successivi.
+Art. 114
+Modo di
+elezione
+
+1 I membri del Consiglio di Stato sono eletti dal corpo elettorale con-
+
+temporaneamente ai membri del Gran Consiglio.
+2 L’elezione si svolge secondo il sistema maggioritario a due turni.
+
+Art. 115
+Presidenza
+
+Il Consiglio di Stato designa per la durata della legislatura il suo presidente, il quale assicura coerenza all’operato governativo.
+
+C Organizzazione
+Art. 116
+Collegialità
+e autonomia
+
+1 Il Consiglio di Stato è un’autorità collegiale.
+
+Sistema
+dipartimentale
+e direzione
+dell’amministrazione
+
+1 Ogni membro del Consiglio di Stato dirige un dipartimento.
+
+2 Esso si organizza liberamente nei limiti fissati dalla legge.
+
+Art. 117
+2 Il presidente del Consiglio di Stato dispone dell’amministrazione ge-
+
+nerale, coordina l’attività dei dipartimenti e vigila sul loro buon funzionamento.
+
+25
+
+131.231
+
+Costituzioni cantonali
+
+Art. 118
+Conferenza degli
+affari federali
+
+Il Consiglio di Stato e la deputazione vodese alle Camere federali – o
+una delegazione di quest’ultima – costituiscono, secondo le modalità
+stabilite dalla legge, una commissione permanente per lo scambio
+d’informazioni relative agli affari federali, denominata «Conferenza
+degli affari federali».
+
+D Competenze
+Art. 119
+Programma
+di legislatura
+
+1 Nei quattro anni dopo la sua entrata in funzione, il Consiglio di Stato
+
+presenta al Gran Consiglio un programma di legislatura in cui sono
+definiti gli obiettivi governativi e i mezzi per conseguirli, nonché il
+calendario previsto.
+2 Tutti i membri del Consiglio di Stato sono vincolati al contenuto di
+
+questo programma.
+3 Il Consiglio di Stato può modificare il programma di legislatura nel
+
+corso della legislatura medesima; presenta le modifiche al Gran Consiglio, il quale ne prende atto.
+4 All’inizio di ogni anno, il Consiglio di Stato riferisce al Gran Consi-
+
+glio sullo stato di attuazione del programma di legislatura.
+Art. 120
+Competenze
+in materia
+legislativa
+
+1 Il Consiglio di Stato presenta al Gran Consiglio i progetti sui quali
+
+questo è chiamato a deliberare. Riferisce sulle iniziative popolari e su
+quelle dei membri del Gran Consiglio.
+2 Il Consiglio di Stato emana norme di diritto, per quanto la Costitu-
+
+zione o la legge lo autorizzino a farlo. Emana le disposizioni necessarie all’applicazione delle leggi e dei decreti.
+Art. 121
+Relazioni
+esterne
+
+1 Il Consiglio di Stato rappresenta il Cantone.
+2 Esso può concludere autonomamente trattati intercantonali o interna-
+
+zionali se una legge o un trattato approvato dal Gran Consiglio lo preveda.
+3 Il Consiglio di Stato può concludere contratti amministrativi con la
+
+Confederazione o con gli altri Cantoni.
+
+26
+
+131.231
+
+Vaud
+
+Art. 122
+Finanze
+
+1 Il Consiglio di Stato prepara il progetto del bilancio di previsione e
+
+presenta i conti.
+2 Esso decide circa le spese, nonché circa gli acquisti e le alienazioni
+
+di beni demaniali nei limiti stabiliti dalla legge.
+Art. 123
+Competenze
+amministrative
+
+Il Consiglio di Stato dirige l’amministrazione cantonale.
+Art. 124
+
+Sicurezza e
+ordine pubblici
+
+Il Consiglio di Stato risponde della sicurezza e dell’ordine pubblici.
+
+Clausola
+generale di
+polizia
+e situazioni
+straordinarie
+
+1 Il Consiglio di Stato può, anche senza base legale, prendere tutti i
+
+Art. 125
+provvedimenti necessari per far fronte a gravi minacce o ad altre situazioni di emergenza.
+2 La legge disciplina la procedura di ratifica da parte del Gran Consi-
+
+glio.
+Art. 125a8
+Pubblico
+ministero
+
+1 Il Pubblico ministero è l’autorità incaricata di svolgere l’istruttoria e
+
+di sostenere l’accusa.
+2 Esso fruisce di totale indipendenza nell’espletamento dei suoi com-
+
+piti legali.
+3 Sotto il profilo amministrativo, è aggregato al Consiglio di Stato.
+4 La legge ne disciplina l’organizzazione, il funzionamento e le com-
+
+petenze.
+
+Capitolo 4 Tribunali
+A Principi generali
+Art. 126
+Indipendenza
+e imparzialità
+
+1 L’indipendenza dei tribunali è garantita.
+2 I giudici esercitano le funzioni giudiziarie in modo indipendente e
+
+imparziale.
+
+8
+
+Accettato nella votazione popolare del 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 3, 2010 4295).
 
 27
 
-Constitutions cantonales
-
 131.231
 
-Chapitre 4 Tribunaux
-A Principes généraux
-Art. 126
-Indépendance
-et impartialité
+Costituzioni cantonali
 
-1 L’indépendance des tribunaux est garantie.
-2 Les juges exercent les fonctions judiciaires d’une manière indépen-
+3 Oltre alla funzione giudiziaria, essi non possono esercitare un’attività
 
-dante et impartiale.
-3 Ils ne peuvent pas exercer, en sus de leur fonction judiciaire, une ac-
-
-tivité de nature à gêner leur indépendance ou à créer une apparence de
-partialité. Les règles relatives à la composition des tribunaux paritaires
-sont réservées.
+tale da turbare la loro indipendenza o da creare un’apparenza di parzialità. Sono fatte salve le norme relative alla composizione dei tribunali paritetici.
 Art. 127
-Organisation
-judiciaire,
-interdiction
-des tribunaux
-d’exception
+Organizzazione
+giudiziaria,
+divieto dei
+tribunali
+d’eccezione
 
-1 La loi détermine le nombre, l’organisation et les compétences des
+1 La legge determina il numero, l’organizzazione e le competenze dei
 
-tribunaux.
-2 Il ne peut être instauré de tribunaux d’exception, sous quelque dé-
+tribunali.
+2 Non possono essere istituiti tribunali d’eccezione, indipendentemen-
 
-nomination que ce soit.
+te dalla loro denominazione.
 Art. 128
-Célérité et qualité de la justice
+Celerità e qualità
+della giustizia
 
-Le Grand Conseil accorde aux autorités judiciaires des moyens suffisants pour garantir la célérité et la qualité de la justice.
+Il Gran Consiglio accorda alle autorità giudiziarie mezzi sufficienti per
+garantire la celerità e la qualità della giustizia.
 
-Double instance
+Doppio grado di
+giurisdizione
 
-1 Toute décision judiciaire en matière civile ou pénale peut être portée
+1 Qualsiasi decisione giudiziaria in materia civile o penale può essere
 
 Art. 129
-devant une seconde instance au niveau cantonal.
-2 La loi veille à ce qu’il n’y ait pas plus de deux instances judiciaires
+impugnata in secondo grado a livello cantonale.
+2 La legge provvede affinché a livello cantonale non vi siano più di
 
-cantonales à trancher le fond des litiges.
+due gradi giurisdizionali competenti a decidere nel merito delle controversie.
 
-B Tribunal Cantonal
+B Tribunale cantonale
 Art. 130
-Principe
+Principio
+
+Il Tribunale cantonale è l’autorità giudiziaria suprema del Cantone.
+Art. 131
+
+Composizione,
+elezione dei
+giudici
+
+1 I giudici e i giudici supplenti del Tribunale cantonale sono eletti dal
+
+Gran Consiglio per un quinquennio a contare dal 1° gennaio dell’anno
+che segue il rinnovo del Gran Consiglio, su preavviso di una commissione di nomina.9
+2 La commissione di nomina è designata dal Gran Consiglio. È com-
+
+posta di deputati e di esperti indipendenti.
+3 La scelta dei candidati al Tribunale cantonale si fonda essenzialmen-
+
+te sulla loro formazione giuridica e sulla loro esperienza. Il Gran Consiglio bada inoltre affinché sia assicurata un’equa rappresentanza delle
+diverse sensibilità politiche.
+9
 
 28
 
-Le Tribunal cantonal est l’autorité judiciaire supérieure du Canton.
+Accettato nella votazione popolare del 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007
+(FF 2007 4533 art. 1 n. 5 593).
+
+131.231
 
 Vaud
 
-131.231
-Art. 131
+4 La legge disciplina la designazione dei giudici assessori della Corte
 
-Composition,
-élection
-des juges
-
-1 Les juges et les juges suppléants du Tribunal cantonal sont élus par
-
-le Grand Conseil pour une durée de cinq ans à compter du 1er janvier
-de l’année qui suit le renouvellement du Grand Conseil, sur préavis
-d’une commission de présentation.8
-2 Cette commission est désignée par le Grand Conseil. Elle est compo-
-
-sée de députés et d’experts indépendants.
-3 Le choix des candidats au Tribunal cantonal se fonde essentiellement
-
-sur leur formation juridique et leur expérience. Le Grand Conseil
-veille en outre à une représentation équitable des différentes sensibilités politiques.
-4 La loi régit la désignation des juges assesseurs de la Cour de droit
-
-administratif et public et de la Cour des assurances sociales du Tribunal cantonal. 9
+di diritto amministrativo e pubblico e della Corte delle assicurazioni
+sociali del Tribunale cantonale.10
 Art. 132
-Organisation
-et autonomie
+Organizzazione
+e autonomia
 
-1 Le
+1 Il
 
-Tribunal cantonal est autonome en matière d’organisation,
-d’administration et de finances dans le cadre du budget adopté par le
-Grand Conseil.
+Tribunale cantonale è autonomo in materia di organizzazione,
+amministrazione e finanze nei limiti del bilancio di previsione adottato
+dal Gran Consiglio.
 
-2 Chaque année, il soumet son budget, sa gestion et ses comptes au
+2 Ogni anno, per il tramite del Consiglio di Stato, il Tribunale cantona-
 
-Grand Conseil, par l’intermédiaire du Conseil d’Etat.
+le sottopone al Gran Consiglio il suo bilancio di previsione, la sua
+gestione e i suoi conti.
 Art. 133
-Compétences
+Competenze
 
-1 En qualité d’autorité judiciaire, le Tribunal cantonal juge:
-
-a.
-
-en première instance les causes que la loi place dans ses compétences;
-
-b.
-
-en seconde instance les autres causes, à l’exception de celles
-que la loi confie expressément à une autre autorité.
-
-2 En qualité d’autorité administrative, le Tribunal cantonal:
-
-8
-9
+1 In qualità di autorità giudiziaria, il Tribunale cantonale giudica:
 
 a.
 
-dirige et surveille l’ordre judiciaire;
+in primo grado, le cause che la legge include nelle sue competenze;
 
 b.
 
-désigne les autres magistrats et le personnel de l’ordre judiciaire.
+in secondo grado, le altre cause, eccetto quelle che la legge
+affida espressamente a un’altra autorità.
 
-Accepté en votation populaire du 27 nov. 2005. Garanti par l'Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 5 581).
-Accepté en votation populaire du 30 nov. 2008. Garanti par l'Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 3 5361
+2 In qualità di autorità amministrativa, il Tribunale cantonale:
+
+a.
+
+dirige e sorveglia l’ordine giudiziario;
+
+b.
+
+designa gli altri magistrati e il personale dell’ordine giudiziario.
+
+Art. 134
+Opinioni
+dissidenti
+
+I giudici del Tribunale cantonale possono esprimere pareri di minoranza nelle sentenze e decisioni.
+Art. 135
+
+Alta vigilanza
+
+Fatta salva l’autonomia della giurisprudenza, il Tribunale cantonale è
+sottoposto all’alta vigilanza del Gran Consiglio.
+
+C Corte costituzionale
+Art. 136
+1 La Corte costituzionale è una sezione del Tribunale cantonale.
+2 La Corte costituzionale:
+
+10
+
+Accettato nella votazione popolare del 30 nov. 2008. Garanzia dell’AF del 10 dic. 2009
+(FF 2009 7985 art. 1 n. 3 5165).
 
 29
 
-Constitutions cantonales
-
 131.231
-Art. 134
-Opinions
-dissidentes
 
-Les juges du Tribunal cantonal peuvent exprimer des avis minoritaires
-dans les jugements et arrêts.
-Art. 135
-
-Haute
-surveillance
-
-Sauf l’indépendance des jugements, le Tribunal cantonal est placé
-sous la haute surveillance du Grand Conseil.
-
-C Cour constitutionnelle
-Art. 136
-1 La Cour constitutionnelle est une section du Tribunal cantonal.
-2 Elle:
+Costituzioni cantonali
 
 a.
 
-contrôle, sur requête déposée dans les vingt jours dès leur publication, la conformité des normes cantonales au droit supérieur; la loi définit la qualité pour agir;
+controlla, su richiesta depositata entro 20 giorni dalla loro
+pubblicazione, la conformità delle norme cantonali con il diritto di rango superiore; la legge definisce la legittimazione attiva;
 
 b.
 
-juge, sur recours et en dernière instance cantonale, les litiges
-relatifs à l’exercice des droits politiques en matière cantonale
-et communale;
+giudica, su ricorso e in ultima istanza cantonale, le controversie relative all’esercizio dei diritti politici in materia cantonale
+e comunale;
 
 c.
 
-tranche les conflits de compétence entre autorités.
+risolve i conflitti di competenza tra autorità.
 
-3 Ses décisions sont publiées.
+3 Le sue decisioni sono pubblicate.
 
-Titre VI
-Communes et districts
-Chapitre 1 Communes
-A Dispositions générales
+Titolo VI
+Comuni e distretti
+Capitolo 1 Comuni
+A Disposizioni generali
 Art. 137
-Définition
-et garanties
+Definizione
+e garanzie
 
-1 Les communes sont des collectivités publiques dotées de la person-
+1 I Comuni sono enti pubblici con personalità giuridica.
+2 La loro esistenza e il loro territorio sono garantiti nei limiti della Co-
 
-nalité juridique.
-2 Leur existence et leur territoire sont garantis dans les limites de la
-
-Constitution.
+stituzione.
 Art. 138
-Tâches
+Compiti
 
-1 Outre les tâches propres qu’elles accomplissent volontairement, les
+1 Oltre ai compiti loro propri che adempiono volontariamente, i Co-
 
-communes assument les tâches que la Constitution ou la loi leur attribuent. Elles veillent au bien-être de leurs habitants et à la préservation
-d’un cadre de vie durable.
+muni assumono i compiti attribuiti loro dalla Costituzione o dalla legge. Essi si adoperano per il benessere dei loro abitanti e per la preservazione di condizioni di vita durature.
+2 Lo Stato affida ai Comuni i compiti ch’essi sono in grado di eseguire
+
+meglio dello Stato medesimo.
+Art. 139
+Autonomia
+comunale
 
 30
 
-Vaud
-
-131.231
-2 L’Etat confie aux communes les tâches qu’elles sont mieux à même
-
-d’exécuter que lui.
-Art. 139
-Autonomie
-communale
-
-Les communes disposent d’autonomie, en particulier dans:
+I Comuni dispongono di autonomia, in particolare per quanto concerne:
 a.
 
-la gestion du domaine public et du patrimoine communal;
+la gestione del demanio pubblico e del patrimonio comunale;
 
 b.
 
-l’administration de la commune;
+l’amministrazione comunale;
 
 c.
 
-la fixation, le prélèvement et l’affectation des taxes et impôts
-communaux;
+la determinazione, la riscossione e la destinazione delle tasse e
+imposte comunali;
 
 d.
 
-l’aménagement local du territoire;
+l’assetto locale del territorio;
 
 e.
 
-l’ordre public;
+l’ordine pubblico;
 
 f.
 
-les relations intercommunales.
-
-Art. 140
-Surveillance
-de l’Etat
-
-Les communes sont soumises à la surveillance de l’Etat, qui veille à ce
-que leurs activités soient conformes à la loi.
-
-B Organisation politique
-a. Généralités
-Art. 141
-Autorités
-
-1 Chaque commune est dotée d’une autorité délibérante, le conseil
-
-communal ou le conseil général, et d’une autorité exécutive, la municipalité.
-2 La loi détermine à quelles conditions elle peut se doter d’un conseil
-
-communal ou d’un conseil général.
-Art. 142
-Droits
-politiques
-
-1 Font partie du corps électoral communal, s’ils sont âgés de dix-huit
-
-ans révolus et ne sont pas interdits pour cause de maladie mentale ou
-de faiblesse d’esprit:
-a.
-
-les Suissesses et les Suisses qui sont domiciliés dans la commune;
-
-b.
-
-les étrangères et les étrangers domiciliés dans la commune qui
-résident en Suisse au bénéfice d’une autorisation depuis dix
-ans au moins et sont domiciliés dans le Canton depuis trois ans
-au moins.
-
-31
-
-Constitutions cantonales
+le relazioni intercomunali.
 
 131.231
 
-2 Les droits politiques ont pour objet la participation aux élections et
+Vaud
 
-votations, l’éligibilité ainsi que la signature des demandes d’initiative
-et, dans les communes à conseil communal, de référendum.
-3 La loi précise les modalités de l’exercice de ces droits. Les art. 74
+Art. 140
+Vigilanza
+dello Stato
 
-al. 2 et 76 al. 2 s’appliquent.
+I Comuni sottostanno alla vigilanza dello Stato, il quale si assicura che
+le loro attività siano conformi alla legge.
+
+B Organizzazione politica
+a. In genere
+Art. 141
+Autorità
+
+1 Ogni Comune ha un’autorità deliberante, il Consiglio comunale o il
+
+Consiglio generale, e un’autorità esecutiva, il Municipio.
+2 La legge determina a quali condizioni un Comune può dotarsi di un
+
+Consiglio comunale o di un Consiglio generale.
+Art. 142
+Diritti
+politici
+
+1 Fanno parte del corpo elettorale comunale, se hanno compiuto i 18
+
+anni e non sono interdetti per infermità o debolezza mentali:
+a.
+
+gli Svizzeri d’ambo i sessi domiciliati nel Comune;
+
+b.
+
+gli stranieri d’ambo i sessi domiciliati nel Comune autorizzati
+a risiedere in Svizzera da almeno dieci anni e domiciliati nel
+Cantone da almeno tre.
+
+2 I diritti politici hanno per oggetto la partecipazione alle elezioni e
+
+votazioni, l’eleggibilità e la firma delle domande d’iniziativa e, nei
+Comuni dove vi è un Consiglio comunale, di referendum.
+3 La legge precisa le modalità d’esercizio di questi diritti. Sono appli-
+
+cabili gli articoli 74 capoverso 2 e 76 capoverso 2.
 Art. 143
-Incompatibilités
+Incompatibilità
 
-1 Nul ne peut être membre à la fois de l’autorité délibérante et de
+1 Nessuno può essere contemporaneamente membro dell’autorità de-
 
-l’autorité exécutive d’une commune.
-2 Les employés supérieurs de l’administration communale ne peuvent
+liberante e dell’autorità esecutiva di un Comune.
+2 I pubblici dipendenti superiori dell’amministrazione comunale non
 
-pas siéger au conseil communal.
-3 Un règlement communal peut limiter le cumul d’un mandat exécutif
+possono far parte del Consiglio comunale.
+3 Il regolamento comunale può limitare il cumulo di un mandato ese-
 
-communal avec des mandats cantonaux ou fédéraux.
-b. Conseil communal ou conseil général
+cutivo comunale con mandati cantonali o federali.
+
+31
+
+131.231
+
+Costituzioni cantonali
+
+b. Consiglio comunale o Consiglio generale
 Art. 144
-Composition
-et organisation
-du conseil
-communal
+Composizione
+e organizzazione
+del Consiglio
+comunale
 
-1 Les membres du conseil communal sont élus par le corps électoral
+1 I membri del Consiglio comunale sono eletti dal corpo elettorale per
 
-pour une durée de cinq ans.
-2 Ils sont élus en principe selon le système proportionnel; le quorum
+un quinquennio.
+2 Essi sono eletti di norma secondo il sistema proporzionale; si applica
 
-prévu à l’art. 93 al. 4 s’applique.
-3 Le règlement communal peut prévoir le scrutin majoritaire.
+il quorum previsto dall’articolo 93 capoverso 4.
+3 Il regolamento comunale può prevedere che l’elezione si svolga se-
 
+condo il sistema maggioritario.
 Art. 145
-Composition du
-conseil général
+Composizione
+del Consiglio
+generale
 
-Tous les membres du corps électoral peuvent faire partie du conseil
-général, sauf les membres de la municipalité.
+Tutti i membri del corpo elettorale possono far parte del Consiglio generale, eccetto i membri del Municipio.
 
-Compétences
+Competenze
 
-1 Le conseil communal ou le conseil général:
+1 Il Consiglio comunale o il Consiglio generale:
 
 Art. 146
 a.
 
-édicte les règlements;
+emana i regolamenti;
 
 b.
 
-adopte l’arrêté d’imposition et le budget, et autorise les dépenses extraordinaires et les emprunts;
+adotta il decreto sull’imposizione fiscale e il bilancio di previsione, e autorizza le spese straordinarie e i prestiti;
 
 c.
 
-se prononce sur les collaborations intercommunales;
+si pronuncia sulle collaborazioni intercomunali;
 
 d.
 
-décide des projets d’acquisition et d’aliénation d’immeubles;
+decide circa i progetti di acquisto o alienazione di beni fondiari;
 
 e.
 
-contrôle la gestion;
+controlla la gestione;
 
 f.
 
-adopte les comptes.
+approva i conti.
 
-2 La loi peut lui confier d’autres compétences.
-3 Le conseil communal ou le conseil général peut, par voie de motion,
+2 La legge può conferirgli altre competenze.
+3 Il Consiglio comunale o il Consiglio generale può, mediante mozio-
 
-obliger la municipalité à lui présenter une étude ou un projet. Il peut
-fixer un délai.
+ne, obbligare il Municipio a presentargli uno studio o un progetto. Può
+impartirgli un termine a tal fine.
+Art. 147
+Referendum
+e iniziativa
+popolari
+
+1 Il corpo elettorale dispone del diritto d’iniziativa e, nei Comuni in
+
+cui vi è un Consiglio comunale, del diritto di referendum.
+2 La legge definisce l’esercizio di questi diritti e gli oggetti esclusi dal
+
+diritto di referendum o d’iniziativa.
+
 32
+
+131.231
 
 Vaud
 
-131.231
-Art. 147
-
-Référendum
-et initiative
-populaires
-
-1 Le corps électoral dispose d’un droit d’initiative et, dans les commu-
-
-nes à conseil communal, d’un droit de référendum.
-2 La loi définit l’exercice de ces droits et les objets exclus du droit de
-
-référendum ou d’initiative.
-c. Municipalité
+c. Municipio
 Art. 148
-Composition
-et durée de la
-législature
+Composizione
+e durata del
+mandato
 
-La municipalité est composée de trois membres au moins, dont la syndique ou le syndic, qui la préside. Ils sont élus pour une durée de cinq
-ans.
-
-Election
-et révocation
-
-1 Les membres de la municipalité sont élus directement par le corps
-
+Il Municipio è composto di almeno tre membri, fra cui il sindaco in
+veste di presidente. Essi sono eletti per un quinquennio.
 Art. 149
-électoral selon le système majoritaire à deux tours.
-2 La syndique ou le syndic, choisi parmi les membres de la municipa-
 
-lité, est élu par le corps électoral selon le même système, au plus tard
-un mois après l’élection de la municipalité. Son élection peut être tacite.
-3 La loi prévoit les cas et la procédure de révocation des membres de
+Elezione e
+revoca
 
-la municipalité.
+1 I membri del Municipio sono eletti direttamente dal corpo elettorale
+
+secondo il sistema maggioritario a due turni.
+2 Il sindaco, scelto fra i membri del Municipio, è eletto dal corpo elet-
+
+torale secondo lo stesso sistema, il più tardi un mese dopo l’elezione
+del Municipio. La sua elezione può essere tacita.
+3 La legge prevede i casi e la procedura di revoca dei membri del
+
+Municipio.
 Art. 150
-Organisation
+Organizzazione
 
-1 La municipalité est une autorité collégiale. Elle s’organise librement.
-2 Elle a toutes les compétences communales, à l’exception de celles
+1 Il Municipio è un’autorità collegiale. Si organizza liberamente.
+2 Esso ha tutte le competenze comunali, eccetto quelle che la Costitu-
 
-attribuées par la Constitution ou la loi à l’autorité délibérante.
-3 La syndique ou le syndic préside la municipalité, coordonne l’acti-
+zione o la legge attribuisce all’autorità deliberante.
+3 Il sindaco presiede il Municipio, coordina l’attività dei municipali e
 
-vité des conseillers municipaux et dispose de l’administration communale. La loi détermine ses autres fonctions.
+dispone dell’amministrazione comunale. La legge determina le sue altre funzioni.
 
-C Fusion de communes
+C Aggregazione di Comuni
 Art. 151
-Principes
+Principi
 
-1 L’Etat encourage et favorise les fusions de communes.
-2 A cet effet, la loi prévoit des mesures incitatives, notamment finan-
+1 Lo Stato promuove e favorisce le aggregazioni di Comuni.
+2 A tal fine, la legge prevede incentivi, segnatamente finanziari.
+3 Lo Stato agevola il processo di aggregazione; non riscuote tasse né
 
-cières.
-3 L’Etat facilite le processus de fusion; il ne perçoit aucune taxe ou
+emolumenti a tal titolo.
+4 Qualsiasi aggregazione richiede il consenso del corpo elettorale di
 
-émolument à ce titre.
+ciascun Comune coinvolto. Le votazioni nei diversi Comuni si svolgono simultaneamente.
+5 In deroga agli articoli 144 e 148, in caso di aggregazione di Comuni,
+
+la durata dei mandati dei membri del Consiglio comunale e dei Municipi dei Comuni coinvolti può essere prolungata senza elezione fino
 
 33
 
-Constitutions cantonales
-
 131.231
 
-4 Aucune fusion ne peut intervenir sans le consentement du corps
+Costituzioni cantonali
 
-électoral de chacune des communes concernées. Les scrutins ont lieu
-simultanément.
+all’entrata in vigore dell’aggregazione medesima, se questa ha luogo
+entro sei mesi dal termine di tali mandati.11
 Art. 152
-Droit d’initiative
-et procédure
+Diritto
+d’iniziativa e
+procedura
 
-Aux conditions fixées par la loi, l’autorité délibérante, la municipalité, ou une partie du corps électoral par voie d’initiative, peut proposer une fusion avec une ou plusieurs autres communes, ou une modification du territoire communal.
+Alle condizioni stabilite dalla legge, l’autorità deliberante o il Municipio, o una parte del corpo elettorale mediante iniziativa, può proporre
+un’aggregazione con uno o più altri Comuni o una modifica del territorio comunale.
 Art. 153
 
-Fusion proposée
-par une fédération de communes ou une
-agglomération
+Aggregazione
+proposta da una
+federazione di
+Comuni o da
+un’agglomerazione
 
-Une fédération de communes ou une agglomération peut proposer une
-fusion des communes membres.
+Una federazione di Comuni o un’agglomerazione può proporre l’aggregazione dei Comuni membri.
 Art. 154
 
-Fusion proposée
-par l’Etat
+Aggregazione
+proposta dallo
+Stato
 
-Si le besoin l’exige et aux conditions prévues par la loi, l’Etat peut
-soumettre le principe d’une fusion de deux ou plusieurs communes ou
-d’une modification de leur territoire au corps électoral de chacune des
-communes visées.
+Se ve ne è il bisogno e alle condizioni previste dalla legge, lo Stato
+può chiedere al corpo elettorale di ciascun Comune considerato di pronunciarsi sul principio dell’aggregazione di due o più Comuni o sul
+principio di una modifica del loro territorio.
 
-Chapitre 2
-Collaborations intercommunales, fédérations
-et agglomérations
+Capitolo 2
+Collaborazioni intercomunali, federazioni
+e agglomerazioni
 Art. 155
-1 L’Etat encourage les collaborations entre communes, en particulier
-Collaborations
-intercommunales
+Collaborazioni
+intercomunali
 
-les fédérations.
+1 Lo Stato promuove le collaborazioni tra Comuni, in particolare le
 
-2 Les communes peuvent déléguer une ou plusieurs de leurs tâches à
+federazioni.
+2 I Comuni possono delegare uno o più dei loro compiti a federazioni,
 
-des fédérations, à des agglomérations ou à d’autres types d’organisations intercommunales; elles veillent à choisir la forme la plus appropriée.
-3 La loi peut imposer une collaboration lorsqu’elle est nécessaire à
+ad agglomerazioni o ad altri tipi di organizzazioni intercomunali; essi
+fanno in modo di scegliere la forma più appropriata.
+3 La legge può imporre una collaborazione quando sia necessaria per
 
-l’accomplissement de certaines tâches ou à une répartition équitable
-des charges entre communes.
-4 La loi définit l’organisation, le financement et le contrôle démocrati-
+l’adempimento di certi compiti o per un’equa ripartizione degli oneri
+tra Comuni.
+4 La legge definisce l’organizzazione, il finanziamento e il controllo
 
-que des diverses formes de collaboration intercommunale.
+democratico delle diverse forme di collaborazione intercomunale.
+Art. 156
+Federazioni
+
+1 La federazione di Comuni è un ente di diritto pubblico composto di
+
+Comuni, di norma contigui. Ha personalità giuridica.
+11
 
 34
 
-Vaud
+Accettato nella votazione popolare del 26 set. 2010. Garanzia dell’AF del 6 mar. 2012 (FF
+2012 3443 art. 1 n. 6, 2011 7145).
 
 131.231
-Art. 156
 
-Fédérations
+Vaud
 
-1 La fédération de communes est une collectivité de droit public com-
+2 La federazione è dotata di un’autorità deliberante e di un’autorità
 
-posée de communes qui sont en principe contiguës. Elle a la personnalité juridique.
-2 La fédération est dotée d’une autorité délibérante et d’une autorité
-
-exécutive. L’autorité délibérante est élue par les législatifs des communes membres, l’autorité exécutive par l’autorité délibérante.
+esecutiva. L’autorità deliberante è eletta dai legislativi dei Comuni
+membri; l’autorità esecutiva, dall’autorità deliberante.
 3 La
 
-fédération gère seule les tâches que les communes membres
-lui délèguent. Ces tâches sont financées par des contributions communales.
+federazione gestisce autonomamente i compiti che i Comuni
+membri le delegano. Questi compiti sono finanziati con contributi comunali.
 
-4 Une commune ne peut faire partie que d’une fédération, sa partici-
+4 Un Comune può far parte di una sola federazione, fermo restando
 
-pation à d’autres formes de collaboration restant possible.
+ch’esso può nondimeno partecipare ad altre forme di collaborazione.
 Art. 157
-Agglomérations
+Agglomerazioni
 
-1 L’agglomération est une collectivité de droit public composée de
+1 L’agglomerazione è un ente di diritto pubblico composto di Comuni
 
-communes urbaines contiguës et qui comprend une ville centre. Elle a
-la personnalité juridique.
-2 La loi définit l’organisation, le financement et le contrôle démocrati-
+urbani contigui e comprendente una città quale nucleo centrale. Ha
+personalità giuridica.
+2 La legge definisce l’organizzazione, il finanziamento e il controllo
 
-que de l’agglomération par analogie avec les règles applicables aux
-fédérations.
+democratico dell’agglomerazione, analogicamente alle norme applicabili alle federazioni.
 
-Chapitre 3
+Capitolo 3
 
-Districts
+Distretti
 
 Art. 158
-Définition, nombre et fonctions
+Definizione,
+numero e
+funzioni
 
-1 Le territoire du Canton est divisé en districts. La loi en fixe le nom-
+1 Il territorio del Cantone è suddiviso in distretti. La legge ne stabilisce
 
-bre et détermine le rattachement de chaque commune à l’un d’eux.
-2 Les districts sont les entités administratives et judiciaires où s’exer-
+il numero e determina l’appartenenza di ciascun Comune a uno di essi.
+2 I distretti sono entità amministrative e giudiziarie dove si esercitano
 
-cent en principe des tâches décentralisées de l’Etat dont ils assurent les
-services de proximité.
-3 Ils constituent les arrondissements électoraux.
+di norma compiti decentralizzati dello Stato e sono assicurati i servizi
+pubblici di prossimità.
+3 I distretti costituiscono i circondari elettorali.
 
 Art. 159
-Préfet
+Prefetto
 
-1 Un préfet est nommé par le Conseil d’Etat à la tête de chaque dis-
+1 A capo di ogni distretto vi è un prefetto, nominato dal Consiglio di
 
-trict.
-2 La loi définit ses tâches.
+Stato.
+2 La legge ne definisce i compiti.
 
 Art. 160
-Modifications
-territoriales
+Modifiche
+territoriali
 
-1 Par décision de son corps électoral, toute commune peut demander
+1 Per decisione del proprio corpo elettorale, ogni Comune può doman-
 
-son rattachement à un autre district si elle en est limitrophe.
-2 La loi prévoit la procédure de rattachement.
+dare di essere incluso in un altro distretto, purché limitrofo.
+2 La legge disciplina la relativa procedura.
 
 35
 
-Constitutions cantonales
-
 131.231
 
-Titre VII
-Chapitre 1
+Costituzioni cantonali
 
-Régime des finances
-Principes généraux
+Titolo VII
+Capitolo 1
+
+Ordinamento finanziario
+Principi generali
 
 Art. 161
-Base légale
+Base legale
 
-Toute dépense doit reposer sur une base légale.
+Ogni spesa deve avere una base legale.
 Art. 162
 
-Participations
+Partecipazioni
 
-1 Pour atteindre leurs buts, l’Etat et les communes peuvent participer à
+1 Per conseguire i loro scopi, lo Stato e i Comuni possono partecipare
 
-des personnes morales ou en créer. La loi fixe les modalités de contrôle de ces personnes morales.
-2 Les établissements d’assurance créés par l’Etat sont gérés de manière
+a persone giuridiche o istituirne. La legge stabilisce le modalità di
+controllo di queste persone giuridiche.
+2 Gli istituti assicurativi creati dallo Stato sono gestiti in modo auto-
 
-autonome; leurs capitaux demeurent la propriété des assurés.
+nomo; i loro capitali rimangono di proprietà degli assicurati.
 Art. 163
-Gestion
-des finances
+Gestione
+finanziaria
 
-1 La gestion des finances de l’Etat doit être économe et efficace; elle
+1 La gestione delle finanze dello Stato dev’essere economa ed effica-
 
-tend à atténuer les effets des cycles économiques.
-2 Avant de présenter tout projet de loi ou de décret entraînant des
+ce; essa è volta ad attenuare gli effetti dei cicli economici.
+2 Prima di presentare qualsivoglia disegno di legge o di decreto che
 
-charges nouvelles, le Conseil d’Etat s’assure de leur financement et
-propose, le cas échéant, les mesures fiscales ou compensatoires nécessaires.
+comporti nuovi oneri, il Consiglio di Stato si assicura del finanziamento e propone, ove occorra, i necessari provvedimenti fiscali o
+compensativi.
 Art. 164
-Procédure
-budgétaire
+Procedura
+budgetaria
 
-1 En règle générale, le budget de fonctionnement de l’Etat doit être
+1 Di regola, il bilancio di funzionamento dello Stato dev’essere equili-
 
-équilibré.
-2 L’approbation d’un budget de fonctionnement déficitaire requiert la
+brato.
+2 L’approvazione di un bilancio di funzionamento deficitario richiede
 
-majorité absolue des membres du Grand Conseil.
-3 Dans le budget de fonctionnement, les recettes doivent dans tous les
+la maggioranza assoluta dei membri del Gran Consiglio.
+3 Nel bilancio di funzionamento, gli introiti devono in tutti i casi co-
 
-cas couvrir les charges avant amortissements.
+prire gli oneri ante ammortamenti.
 Art. 165
-Assainissement
-financier
+Risanamento
+finanziario
 
-1 Si, dans les derniers comptes, les recettes ne couvrent pas les charges
+1 Qualora, negli ultimi conti, gli introiti non coprano gli oneri ante
 
-avant amortissements, les autorités cantonales prennent sans délai des
-mesures d’assainissement portant sur le montant du dépassement.
-2 Les mesures qui nécessitent des modifications de rang législatif sont
+ammortamenti, le autorità cantonali prendono senza indugio provvedimenti di risanamento relativamente all’importo del disavanzo.
+2 I provvedimenti che richiedano modifiche di rango legislativo sono
 
-soumises au vote du corps électoral. Pour chacune de ces mesures, le
-vote oppose la modification législative proposée à une augmentation
-du coefficient de l’impôt cantonal direct d’effet équivalent.
+sottoposti al voto del corpo elettorale. Per ciascuno di questi provvedimenti, nella votazione la modifica legislativa proposta è contrapposta
+a un aumento di effetto equivalente dell’aliquota dell’imposta cantonale diretta.
 
 36
 
-Vaud
-
 131.231
 
-Chapitre 2
+Vaud
 
-Cour des comptes
+Capitolo 2
+
+Corte dei conti
 
 Art. 166
-1 La Cour des comptes se compose de cinq membres, élus pour une
+1 La Corte dei conti si compone di cinque membri, eletti per un perio-
 
-période de six ans et rééligibles une fois. Ces membres sont élus par le
-Grand Conseil, sur préavis de la commission de présentation prévue à
-l’art. 131.
-2 La Cour des comptes assure en toute indépendance le contrôle de la
+do di sei anni e rieleggibili una sola volta. Questi membri sono eletti
+dal Gran Consiglio, su preavviso della commissione di nomina di cui
+all’articolo 131.
+2 La Corte dei conti assicura in piena indipendenza il controllo della
 
-gestion des finances des institutions publiques désignées par la loi
-ainsi que de l’utilisation de tout argent public, sous l’angle de la légalité, de la régularité comptable et de l’efficacité.
-3 Elle établit elle-même son plan de travail. Exceptionnellement, le
+gestione delle finanze delle istituzioni pubbliche designate dalla legge,
+nonché dell’impiego dei fondi pubblici sotto il profilo della legalità,
+della correttezza contabile e dell’efficacia.
+3 Essa stabilisce autonomamente il suo piano di lavoro. Eccezional-
 
-Grand Conseil peut lui confier des mandats.
-4 Elle publie les résultats de ses travaux, dans la mesure où aucun inté-
+mente, il Gran Consiglio può affidarle mandati.
+4 La Corte dei conti pubblica i risultati dei suoi lavori, per quanto nes-
 
-rêt prépondérant, public ou privé, ne s’y oppose.
+sun interesse preponderante, pubblico o privato, vi si opponga.
 
-Chapitre 3
+Capitolo 3
 
-Fiscalité et péréquation intercommunale
+Fiscalità e perequazione intercomunale
 
 Art. 167
-Fiscalité
+Fiscalità
 
-1 L’Etat et les communes perçoivent les contributions prévues par la
+1 Lo Stato e i Comuni riscuotono i contributi previsti dalla legge, os-
 
-loi, soit:
+sia:
 a.
 
-des impôts pour l’exécution de leurs tâches;
+imposte per l’esecuzione dei loro compiti;
 
 b.
 
-des taxes et des émoluments liés à des prestations;
+tasse e emolumenti per le loro prestazioni;
 
 c.
 
-des taxes d’incitation dont le produit est intégralement redistribué.
+tasse d’incentivazione il cui prodotto è integralmente ridistribuito.
 
-2 Le régime fiscal respecte les principes d’universalité et d’égalité de
+2 L’ordinamento fiscale rispetta i principi di universalità e di parità di
 
-traitement. L’impôt respecte en outre le principe de la capacité contributive.
-3 La fraude fiscale est poursuivie.
-4 La loi compense les effets de la progression à froid à chaque pé-
+trattamento. L’imposta rispetta inoltre il principio della capacità contributiva.
+3 La frode fiscale è perseguita.
+4 La legge compensa gli effetti della progressione a freddo per ogni
 
-riode fiscale.
+periodo fiscale.
 Art. 168
-Impôts communaux et péréquation intercommunale
+Imposte comunali e perequazione intercomunale
 
-1 La loi détermine le pouvoir fiscal des communes. La charge fiscale
+1 La legge determina il potere fiscale dei Comuni. L’onere fiscale non
 
-ne doit pas présenter des écarts excessifs entre les communes.
-2 La péréquation financière atténue les inégalités de charge fiscale
+deve presentare eccessive divergenze tra i Comuni.
+2 La perequazione finanziaria attenua le disparità di onere fiscale do-
 
-consécutives aux différences de capacité contributive entre les communes.
+vute alla diversa capacità contributiva dei Comuni.
 
 37
 
-Constitutions cantonales
-
 131.231
 
-Titre VIII
+Costituzioni cantonali
 
-Eglises et communautés religieuses
-
+Titolo VIII Chiese e comunità religiose
 Art. 169
-Principes
+Principi
 
-1 L’Etat tient compte de la dimension spirituelle de la personne hu-
+1 Lo Stato tiene conto della dimensione spirituale dell’essere umano.
+2 Esso considera il contributo delle Chiese e delle comunità religiose
 
-maine.
-2 Il prend en considération la contribution des Eglises et communautés
-
-religieuses au lien social et à la transmission de valeurs fondamentales.
+alla coesione sociale e alla trasmissione di valori fondamentali.
 Art. 170
-Eglises de droit
-public
+Chiese di diritto
+pubblico
 
-1 L’Eglise évangélique réformée et l’Eglise catholique romaine, telles
+1 La Chiesa evangelica riformata e la Chiesa cattolica romana, quali
 
-qu’elles sont établies dans le Canton, sont reconnues comme institutions de droit public dotées de la personnalité morale.
-2 L’Etat leur assure les moyens nécessaires à l’accomplissement de
+presenti stabilmente nel Cantone, sono riconosciute come istituzioni di
+diritto pubblico con personalità giuridica.
+2 Lo Stato assicura loro i mezzi necessari per adempiere la loro mis-
 
-leur mission au service de tous dans le Canton.
-3 La loi fixe les prestations de l’Etat et des communes.
+sione al servizio di tutti nel Cantone.
+3 La legge stabilisce le prestazioni dello Stato e dei Comuni.
 
 Art. 171
-Communautés
-religieuses
-d’intérêt public
+Comunità
+religiose
+d’interesse
+pubblico
 
-La communauté israélite, telle qu’elle est établie dans le Canton, est
-reconnue comme institution d’intérêt public. A leur demande, l’Etat
-peut reconnaître le même statut à d’autres communautés religieuses; il
-tient compte de la durée de leur établissement et de leur rôle dans le
-Canton.
+La Comunità israelitica, quale presente stabilmente nel Cantone, è
+riconosciuta come istituzione d’interesse pubblico. Lo Stato può riconoscere lo stesso statuto ad altre comunità religiose che ne facciano
+richiesta; a tal fine, tiene conto della durata della loro presenza e del
+loro ruolo nel Cantone.
 
-Organisation
-et autonomie
+Organizzazione
+e autonomia
 
-1 Chaque Eglise ou communauté reconnue fait l’objet d’une loi qui lui
+1 Ogni Chiesa o comunità religiosa riconosciuta è oggetto di una legge
 
 Art. 172
-est propre.
-2 Les Eglises et communautés reconnues jouissent de l’indépendance
+specifica.
+2 Le Chiese e comunità religiose riconosciute fruiscono d’indipenden-
 
-spirituelle et s’organisent librement dans le respect de l’ordre juridique
-et de la paix confessionnelle.
-3 La reconnaissance est liée notamment au respect des principes dé-
+za spirituale e si organizzano liberamente nel rispetto dell’ordinamento giuridico e della pace confessionale.
+3 Il riconoscimento è subordinato segnatamente al rispetto dei principi
 
-mocratiques et à la transparence financière.
+democratici e alla trasparenza finanziaria.
 
-Titre IX
+Titolo IX
 
-Révision de la Constitution
+Revisione della Costituzione
 
 Art. 173
-Révision totale
+Revisione totale
 
-1 La révision totale peut être demandée par le Grand Conseil ou par
+1 La revisione totale può essere chiesta dal Gran Consiglio o mediante
 
-voie d’initiative populaire.
+iniziativa popolare.
+2 La domanda è sottoposta al corpo elettorale, il quale decide se la re-
 
+visione totale debba avvenire e, in subordine, se essa debba essere affidata al Gran Consiglio o a una Costituente.
 38
+
+131.231
 
 Vaud
 
-131.231
-2 La demande est soumise au corps électoral qui décide si la révision
+3 Se la revisione è affidata a una Costituente, questa è eletta senza in-
 
-totale doit avoir lieu et, à titre subsidiaire, si elle est confiée au Grand
-Conseil ou à une assemblée constituante.
-3 Si la révision est confiée à une assemblée constituante, celle-ci est
-élue sans délai. Les dispositions sur l’élection du Grand Conseil
-s’appliquent, à l’exception de celles sur les incompatibilités et la durée
-de fonction.
-4 Le projet de nouvelle Constitution peut comporter des variantes. Le
+dugio. Si applicano le disposizioni sull’elezione del Gran Consiglio,
+eccetto quelle sulle incompatibilità e sulla durata del mandato.
+4 Il progetto di nuova Costituzione può comportare varianti. La vota-
 
-vote final ne peut intervenir que lorsque le choix sur toutes les variantes a été opéré par le corps électoral.
-5 Si
+zione finale può avvenire soltanto quando il corpo elettorale ha operato la sua scelta riguardo a tutte le varianti.
+5 Se il corpo elettorale respinge il progetto di nuova Costituzione, l’or-
 
-le corps électoral rejette le projet de nouvelle Constitution,
-l’organe chargé de la révision totale en élabore un second. En cas de
-nouveau rejet populaire, la révision est caduque.
+gano incaricato della revisione totale ne elabora un secondo. In caso di
+nuova reiezione popolare, la revisione è considerata non riuscita.
 Art. 174
+Revisione
+parziale
 
-Révision
-partielle
+1 La revisione parziale può essere proposta dal Gran Consiglio o chie-
 
-1 La révision partielle peut être proposée par le Grand Conseil ou de-
+sta mediante iniziativa popolare.
+2 Essa può vertere su una sola disposizione costituzionale o su più di-
 
-mandée par voie d’initiative populaire.
-2 Elle peut porter sur la révision d’une disposition constitutionnelle ou
+sposizioni intrinsecamente connesse.
 
-de plusieurs si elles sont intrinsèquement liées.
+Titolo X
 
-Titre X
-
-Dispositions transitoires et finales
+Disposizioni transitorie e finali
 
 Art. 175
-Entrée
-en vigueur
+Entrata
+in vigore
 
-La présente Constitution entre en vigueur le 14 avril 2003.
+La presente Costituzione entra in vigore il 14 aprile 2003.
 Art. 176
 
-Abrogation
-et maintien
-en vigueur
-provisoire de
-l’ancien droit
+Abrogazione e
+ultrattività
+provvisoria del
+diritto anteriore
 
-1 La Constitution du Canton de Vaud du 1er mars 1885 est abrogée.
-2 De même, les dispositions de l’ancien droit qui sont contraires aux
+1 La Costituzione del Cantone di Vaud del 1° marzo 1885 è abrogata.
+2 Sono pure abrogate le disposizioni del diritto anteriore contrarie alle
+norme direttamente applicabili della presente Costituzione.
+3 Per altro, il diritto anteriore rimane in vigore fintanto che non sia
 
-règles directement applicables de la présente Constitution sont abrogées.
-3 Pour le reste, l’ancien droit demeure en vigueur tant que la législa-
-
-tion d’application requise par la présente Constitution n’aura pas été
-édictée.
+stata emanata la legislazione di applicazione richiesta dalla presente
+Costituzione.
 Art. 177
-Adoption de la
-législation
-d’application
+1 La legislazione di applicazione richiesta dalla presente Costituzione
+Emanazione
+della legislazione
+sarà emanata senza tardare, ma in ogni caso non oltre cinque anni
+di applicazione
 
-1 La législation d’application requise par la présente Constitution sera
+dopo l’entrata in vigore della Costituzione.
 
-édictée sans retard mais dans un délai de cinq ans au plus dès l’entrée
-en vigueur de la Constitution.
-2 A cette fin, le Conseil d’Etat soumet au Grand Conseil un pro-
+2 A tal fine, il Consiglio di Stato sottopone al Gran Consiglio un pro-
 
-gramme législatif avant le 14 avril 2003.
+gramma legislativo prima del 14 aprile 2003.
+Art. 178
+1 La legislazione di applicazione richiesta dal rinnovo delle autorità
+Rinnovo delle
+autorità cantonali
+dev’essere emanata entro due anni dall’entrata in vigore della presente
+e comunali
 
 39
 
-Constitutions cantonales
-
 131.231
-Art. 178
-Renouvellement
-des autorités
-cantonales et
-communales
 
-1 La législation d’application requise pour le renouvellement des auto-
+Costituzioni cantonali
 
-rités devra être adoptée dans les deux ans dès l’entrée en vigueur de la
-présente Constitution. Le renouvellement aura lieu conformément à
-cette Constitution
+Costituzione. Il rinnovo si svolgerà conformemente alla presente Costituzione:
 –
 
-au printemps 2006 pour les autorités communales, la législature en cours prenant fin le 30 juin 2006;
+nella primavera del 2006 per le autorità comunali, con termine
+della legislatura in corso fissato al 30 giugno 2006;
 
 –
 
-au printemps 2007 pour les autorités cantonales, la législature
-en cours prenant fin le 30 juin 2007.
+nella primavera del 2007 per le autorità cantonali, con termine
+della legislatura in corso fissato al 30 giugno 2007.
 
-2 L’art. 115 (présidence du Conseil d’Etat) est applicable dès le début
+2 L’articolo 115 (presidenza del Consiglio di Stato) è applicabile dal-
 
-de la législature qui suit l’entrée en vigueur de la présente Constitution.
-3 Jusqu’à
+l’inizio della legislatura che segue l’entrata in vigore della presente
+Costituzione.
+3 Sino all’entrata in vigore della nuova suddivisione territoriale del
 
-l’entrée en vigueur du nouveau découpage territorial du
-Canton (art. 179 ch. 5), les arrondissements électoraux sont ceux désignés par les art. 45 et 45a de la loi du 16 mai 1989 sur l’exercice des
-droits politiques, dans sa teneur du 8 juin 1997. Chaque district dispose de deux sièges au moins.
+Cantone (art. 179 n. 5), i circondari elettorali sono quelli designati
+dagli articoli 45 e 45a della legge del 16 maggio 1989 sull’esercizio
+dei diritti politici, nel tenore dell’8 giugno 1997. Ogni distretto dispone di almeno due seggi.
+4 Il mandato dei giudici e dei giudici supplenti del Tribunale cantonale
 
-4 Le mandat des juges et des juges suppléants du Tribunal cantonal et
-
-du Tribunal administratif est prolongé jusqu’au 31 décembre 2007.10
+e del Tribunale amministrativo è prorogato fino al 31 dicembre
+2007.12
 Art. 179
-1. ad art. 52 al. 5
-Dispositions
-transitoires
-particulières
+1. ad art. 52 cpv. 5
+Disposizioni
+transitorie
+particolari
 
-Les art. 6bis et 6ter de la Constitution du 1er mars 1885 protégeant les
-sites de Lavaux et de la Venoge demeurent en vigueur tant qu’ils n’ont
-pas été convertis en normes légales en application de l’art. 52 al. 5 de
-la présente Constitution.
-2. ad art. 64 al. 1
-L’assurance maternité cantonale doit entrer en vigueur au plus tard
-trois ans après l’entrée en vigueur de la présente Constitution.
-3. ad titre VI
-La législation d’application du titre VI Communes et districts devra
-être adoptée dans les deux ans dès l’entrée en vigueur de la présente
-Constitution.
+Gli articoli 6bis e 6ter della Costituzione del 1° marzo 1885 a tutela dei
+siti di Lavaux e della Venoge rimangono in vigore fintanto che non
+siano trasposti in norme legali in applicazione dell’articolo 52 capoverso 5 della presente Costituzione.
+2. ad art. 64 cpv. 1
+L’assicurazione cantonale maternità deve entrare in vigore il più tardi
+tre anni dopo l’entrata in vigore della presente Costituzione.
+3. ad titolo VI
+La legislazione di applicazione del titolo VI Comuni e distretti dev’essere emanata entro due anni dall’entrata in vigore della presente Costituzione.
+3bis.13
+La legislazione di applicazione richiesta dall’articolo 129 dev’essere
+emanata il più tardi alla scadenza del termine che l’articolo 130 della
+legge federale del 17 giugno 2005 sul Tribunale federale prevede per
+l’adattamento delle disposizioni cantonali in materia civile e penale.
 
-10
+12
+13
 
 40
 
-Accepté en votation populaire du 27 nov. 2005. Garanti par l'Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 5 581).
+Accettato nella votazione popolare del 27 nov. 2005. Garanzia dell’AF del 18 giu. 2007
+(FF 2007 4533 art. 1 n. 5 593).
+Accettato nella votazione popolare del 21 ott. 2007. Garanzia dell’AF del 10 dic. 2009
+(FF 2009 7985 art. 1 n. 3 5165).
+
+131.231
 
 Vaud
 
-131.231
-3bis.11
-La législation d’application requise par l’art. 129 Cst-VD doit être
-édictée au plus tard à l’échéance du délai prévu par l’art. 130 de la loi
-du 17 juin 2005 sur le Tribunal fédéral pour l’adaptation des dispositions cantonales en matière civile et pénale.
-4. ad art. 151 al. 2
-Une prime sera octroyée aux communes qui fusionneront dans les dix
-ans à partir de la promulgation de la loi.
+4. ad art. 151 cpv. 2
+Un premio sarà assegnato ai Comuni che si aggregheranno nei dieci
+anni successivi alla promulgazione della legge.
 5. ad art. 158
-Dans les dix ans dès l’entrée en vigueur de la présente Constitution, le
-Conseil d’Etat proposera un nouveau découpage administratif du
-Canton en vue de la réduction du nombre de districts, en tenant compte des besoins de la population et des facilités de communication. Le
-nombre de districts sera de huit à douze.
+Entro dieci anni dall’entrata in vigore della presente Costituzione, il
+Consiglio di Stato proporrà una nuova suddivisione amministrativa del
+Cantone in vista della riduzione del numero dei distretti, tenendo conto dei bisogni della popolazione e delle agevolazioni di comunicazione. Il numero dei distretti sarà di otto a dodici.
 6. ad art. 165
-Aussi longtemps que la nouvelle loi sur les finances n’est pas en vigueur les al. 2 à 4 de l’art. 48 de la Constitution du 1er mars 1885
-s’appliquent.
+Fintanto che la nuova legge sulle finanze non sarà entrata in vigore,
+rimangono applicabili i capoversi dal 2 al 4 dell’articolo 48 della Costituzione del 1° marzo 1885.
 7. ad art. 166
-Parallèlement à la création de la Cour des comptes, le mandat et les
-compétences du Contrôle cantonal des finances (CCF) doivent être
-adaptés.
-8. ad art. 13 et 14 Constitution du 1er mars 1885
-Le statut et les droits des bourses publiques ayant des obligations en
-matière de culte de l’Eglise évangélique réformée et de l’Eglise catholique dans les communes d’Echallens, Assens, Bottens, BioleyOrjulaz, Etagnières, Poliez-le-Grand, Poliez-Pittet, Saint-Barthélémy,
-Villars-le-Terroir et Malapalud, de même que les droits et coutumes
-établis en faveur des catholiques dans les communes précitées, continuent d’être garantis, conformément à ce que prévoyait les art. 13 al. 5
-et 14 de la Constitution du 1er mars 1885, tant qu’ils ne sont pas modifiés par la loi.
+Parallelamente alla creazione della Corte dei conti, devono essere adattati il mandato e le competenze del Controllo cantonale delle finanze (CCF).
+8. ad art. 13 e 14 della Costituzione del 1° marzo 1885
+Lo statuto e i diritti delle borse pubbliche con obblighi in materia di
+culto della Chiesa evangelica riformata e della Chiesa cattolica nei
+Comuni di Echallens, Assens, Bottens, Bioley-Orjulaz, Etagnières,
+Poliez-le-Grand, Poliez-Pittet, Saint-Barthélémy, Villars-le-Terroir e
+Malapalud, come anche i diritti e le consuetudini riconosciuti ai cattolici nei detti Comuni, continuano ad essere garantiti, conformemente a
+quanto prevedevano gli articoli 13 capoverso 5 e 14 della Costituzione
+del 1° marzo 1885, fintanto che non saranno modificati dalla legge.
+9. ad art. 81 della Costituzione del 1° marzo 1885
+Sono fatti salvi, sotto l’arbitrato del Consiglio di Stato, i diritti consuetudinari dei patriziati, fondati sull’articolo 81 della Costituzione del 1°
+marzo 1885. Le persone toccate dall’abrogazione di tale articolo sono
+informate mediante pubblicazione ufficiale.
+Art. 180
+Iniziative
+e referendum
 
-11
+1 Il diritto anteriore rimane in vigore per le iniziative e i referendum
 
-Accepté en votation populaire du 21 oct. 2007. Garanti par l'Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 3 5361
+lanciati prima dell’entrata in vigore della presente Costituzione.
+2 Qualsiasi iniziativa che chieda la revisione parziale della Costituzio-
+
+ne del 1° marzo 1885 e che sia stata lanciata prima dell’entrata in vigore della presente Costituzione sarà trasformata dal Gran Consiglio
+in progetto di revisione di quest’ultima.
 
 41
 
-Constitutions cantonales
+131.231
+
+Costituzioni cantonali
+
+Indice
+Titolo I Disposizioni e principi generali
+Cantone di Vaud
+Wappen
+Lingua ufficiale
+Capitale
+Collaborazioni e relazioni esterne
+Scopi e principi
+Principi dell’attività dello Stato di diritto
+Responsabilità individuale
+
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+
+Titolo II Diritti fondamentali
+Dignità umana
+Uguaglianza
+Divieto dell’arbitrarietà e protezione della buona fede
+Diritto alla vita e libertà personale
+Protezione dei fanciulli e dei giovani
+Convivenza
+Protezione della sfera privata e dei dati personali
+Libertà di coscienza e di credo
+Libertà di opinione e d’informazione
+Libertà dell’arte
+Libertà della scienza
+Libertà dei mezzi di comunicazione sociale
+Libertà di riunione e di manifestazione
+Libertà di associazione
+Libertà sindacale
+Libertà di domicilio
+Garanzia della proprietà
+Libertà economica
+Garanzie procedurali generali
+Garanzie nei procedimenti giudiziari
+42
+
+Art. 9
+Art. 10
+Art. 11
+Art. 12
+Art. 13
+Art. 14
+Art. 15
+Art. 16
+Art. 17
+Art. 18
+Art. 19
+Art. 20
+Art. 21
+Art. 22
+Art. 23
+Art. 24
+Art. 25
+Art. 26
+Art. 27
+Art. 28
 
 131.231
-9. ad art. 81 Constitution du 1er mars 1885
-
-Les droits coutumiers des bourgeoisies, fondées sur l’art. 81 de la
-Constitution du 1er mars 1885, sont réservés, sous l’arbitrage du
-Conseil d’Etat. Les personnes concernées par l’abrogation de cet article sont informées par publication officielle.
-Art. 180
-Initiatives
-et référendums
-
-1 L’ancien droit demeure en vigueur pour les initiatives et les référen-
-
-dums annoncés avant l’entrée en vigueur la présente Constitution.
-2 Toute initiative qui demande la révision partielle de la Constitution
-
-du 1er mars 1885 et qui aura été annoncée avant l’entrée en vigueur de
-la présente Constitution sera transformée par le Grand Conseil en
-projet de révision de cette dernière.
-
-42
 
 Vaud
 
-131.231
+Garanzie penali
+Garanzie in caso di privazione della libertà
+Diritto di petizione
+Libertà politica
+Minimo vitale e alloggio di emergenza
+Cure essenziali e diritto di morire nella dignità
+Maternità
+Educazione e istruzione
+Aiuto alla forma-zione professionale iniziale
+Limitazione dei diritti fondamentali
 
-Index des matières
-Les chiffres renvoient aux articles et divisions d’articles de la Constitution
+Art. 29
+Art. 30
+Art. 31
+Art. 32
+Art. 33
+Art. 34
+Art. 35
+Art. 36
+Art. 37
+Art. 38
 
-Accueil parascolaire 63a
-Activité économique
-– liberté 26
-Administration
-– départements 117
-– compétences du Conseil d’Etat 123
-– de la justice
-– principes généraux 126 à 129
-– séparation des pouvoirs 89
-– éligibilité 131
-– incompatibilités 90
-– haute surveillance 107
-– peine de mort 12
-– privation de liberté 30
-Age
-– condition pour l’électorat 74
-– condition d’éligibilité 76
-Agents ou auxiliaires 73
-Aide sociale 60b
-Amnistie (Grâce)
-– compétence du Grand Conseil 109
-Assemblée constituante 173
-Assistance publique
-– minimum vital 33
-– aide sociale 60 let. b
-Autorités
-cf. Pouvoirs
-Bourgeoisie
-– droits coutumiers 1799
-Budget
-– examen 1051a
-– présentation du budget 122
-– dépenses cf. dépenses
-– budget communal 1461b
-Canton
-– principe 1
-– division en districts, communes 15,
-159
-– citoyen cf. citoyen
-– Tribunal cantonal cf. tribunaux
-– Constitution cantonale cf. Constitution
-Citoyens
-– exercice de la souveraineté 1
-– égalité devant la loi 10
-– établissement
-– liberté 24
+Titolo III Compiti e responsabilità dello Stato e dei
+Comuni
+Capitolo 1 Principi
+Servizio pubblico e delega di compiti
+Principio di diligenza
+Informazione del pubblico
 
-– condition pour le droit de suffrage
-74
-– droit à l’accès à la justice 27
-– droit de suffrage 75
-– naturalisation 69
-Communes
-– généralités 137 à 140
-– conseil communal ou conseil général
-144 à 147
-– composition 144
-– compétences 146
-– municipalités 148 à 150
-– surveillance de l’Etat 140
-– collaboration intercommunale
-– fédération 156
-– agglomération 157
-– districts 158, 1795
-– églises de droit public 1703
-Comptes, rapports
-– du Conseil d’Etat
-– budget, emprunts 105
-– approbation par le grand conseil
-1053
-– comptes et bilan, présentation au
-Grand Conseil 122
-– sur l’administration de la justice 107
-– du Tribunal cantonal et du Tribunal
-administratif
-– au Conseil d’Etat, au Grand Conseil
-132
-Confédération
-– canton membre 1
-– demande de référendum contre une
-loi fédérale 1092
-– droit d’initiative 1092
-– Conseil des Etats 771c
-– Conseil national 772, 902
-Conscience, croyance
-– liberté de conscience et de croyance 16
-Conseil d’Etat
-– généralités 89, 90
-– loi sur l’organisation 116
-– membres, élection 113, 114
-– incompatibilités 90
-– séance extraordinaire du grand conseil
-952
-– budget 122
-– présentation du programme de législature 119
-– droit d’initiative 111
-– projets de lois, décrets 1112
+Art. 39
+Art. 40
+Art. 41
 
+Capitolo 2 Giustizia, mediazione e sicurezza
+Giustizia
+Mediazione amministrativa e privata
+Sicurezza e polizia
+
+Art. 42
+Art. 43
+Art. 44
+
+Capitolo 3 Insegnamento e formazione
+Insegnamento pubblico
+Istruzione di base
+Insegnamento secondario e formazione professionale
+Insegnamento universitario e ricerca
+Educazione degli adulti
+Insegnamento privato riconosciuto di utilità pubblica
+Aiuto alla formazione e borse di studio
+
+Art. 45
+Art. 46
+Art. 47
+Art. 48
+Art. 49
+Art. 50
+Art. 51
+
+Capitolo 4 Patrimonio e ambiente, cultura e sport
+Patrimonio e ambiente
+Protezione di Lavaux
+
+Art. 52
+Art. 52a
 43
 
 131.231
 
-Conseil des Etats
-– élection des membres 771c
-Constitution
-– cantonale
-– révision, généralités 173, 174
-– fédérale
-– droit de référendum 109
-– droit d’initiative 109
-Cour des assurances sociales
-– élection des juges assesseurs 1314
-Cour des comptes
-– élection des membres 1061c, 1097
-– fonction 1662
-Cour constitutionnelle cf. Tribunaux
-Décrets
-– compétence du Grand Conseil 110
-– initiative d’un des membres 111
-– adoption 103
-– crédits 1052
-– compétence du Conseil d’Etat
-– application 1202
-– décret financier 163
-Départements du Conseil d’Etat 117
-Dépenses
-– principe 161
-– compétence du Grand Conseil, du
-Conseil d’Etat 105, 122
-– supplémentaires 1052a
-– budget déficitaire 1642
-Districts
-– partage du canton 158
-Domicile
-– inviolabilité 15
-Droits
-– politiques
-– de suffrage 75
-– référendum 83, 84
-– droit d’initiative 78 à 82
-– éligibilité 75
-– d’élections cantonales, fédérales 75
-– d’élections communales 142
-– fondamentaux
-– égalité devant la loi 10
-– liberté individuelle 16, 17
-– liberté de conscience, de croyance
-16
-– liberté de l’art 18
-– liberté de la science 19
-– liberté des médias 20
-– liberté de réunion 21
-– liberté d’association 22
-– liberté syndicale 23
-– liberté d’établissement 24
-– liberté économique 26
-– liberté politique 32
-– inviolabilité du domicile 15
+Costituzioni cantonali
 
+Cultura e creazione artistica
+Sport
+
+Art. 53
+Art. 54
+
+Capitolo 5 Assetto territoriale, energia, trasporti e
+comunicazioni
+Assetto territoriale
+Risorse naturali ed energia
+Trasporti e comunicazioni
+
+Art. 55
+Art. 56
+Art. 57
+
+Capitolo 6 Economia
+Politica economica
+Agricoltura e silvicoltura
+
+Art. 58
+Art. 59
+
+Capitolo 7 Politica sociale e sanità pubblica
+Protezione sociale
+Integrazione dei disabili
+Gioventù
+Famiglie
+Scuola a tempo pieno
+Assicurazione maternità e congedo parentale
+Sanità pubblica
+Protezione dal fumo passivo
+Protezione dei consumatori
+Alloggio
+
+Art. 60
+Art. 61
+Art. 62
+Art. 63
+Art. 63a
+Art. 64
+Art. 65
+Art. 65a
+Art. 66
+Art. 67
+
+Capitolo 8 Integrazione degli stranieri e
+naturalizzazione
+Integrazione degli stranieri
+Naturalizzazione
+
+Art. 68
+Art. 69
+
+Capitolo 9 Vita associativa e volontariato
+Art. 70
+
+Capitolo 10 Aiuto umanitario e cooperazione allo
+sviluppo
+Art. 71
+
+Capitolo 11 Questioni prospettiche
+Art. 72
 44
-
-Constitutions cantonales
-
-– garantie de la propriété 25
-– séparation des pouvoirs 89
-– droit à l’accès à la justice 27
-– droit de pétition 31
-– droit à un logement d’urgence 33
-– droit aux soins médicaux et de
-mourir dans la dignité 34
-– droit à la sécurité matérielle avant et
-après l’accouchement 35
-– principe de la légalité 30, 381
-Ecoles
-– à journée continue 63a
-– publiques 46, 51
-– établissements privés 50, 51
-Eglise
-– église évangélique réformée 170
-– église catholique 170
-– libre exercice du culte 172
-– communauté israélite 171
-Elections, nominations
-– par le peuple
-– Grand Conseil 77
-– Conseil d’Etat 77
-– Conseil des Etats 77
-– Conseil général 144
-– Conseil communal 144
-– municipalité 149
-– assemblée constituante 1733
-– par le Grand Conseil
-– président du Grand Conseil 94
-– Tribunal cantonal 1311
-– par le Conseil d’Etat
-– président du Conseil d’Etat 115
-– repourvoi des sièges vacants
-– Conseil d’Etat 113
-– arrondissements électoraux (Grand
-Conseil) 93
-– corps électoral (Conseil d’Etat) 114, 74
-Eligibilité
-– généralités 75
-– Grand Conseil 93
-– réélection impossible
-– présidente ou président du Grand
-Conseil 94
-Emprunts
-– autorisation du Grand Conseil 1051c
-– communes 1461b
-Energie nucléaire 564, 831d
-Enseignement
-– droit à un - de base 36
-– public 45
-– formation des adultes 49
-Etablissement
-– liberté 24
-– condition pour le droit de suffrage 74
-
-Vaud
-
-Etat
-– généralités
-– souveraineté 1
-– écoles publiques 46
-– églises 170
-– communes 39 à 41
-– autorités cf. pouvoirs
-– territoire 55
-– division 1
-– circonscription pour l’élection du
-Grand Conseil 93
-– établissement 74
-– modification 831c
-– comptes
-– approbation 105
-– présentation 122
-– cour des comptes 166
-– impôts et taxes
-– principe 167
-– moyens pour objectifs 119
-Etrangers
-– naturalisation 69
-Exécution
-– pouvoir exécutif 112 à 125
-– pouvoir exécutif communal 148 à 150
-– des lois et décrets par le Conseil d’Etat
-120
-– compétences du syndic 150
-Finances 161 à 165
-Fonction publique
-– éligibilité 75
-– durée
-– Grand Conseil 92
-– Conseil d’Etat 113
-– Tribunal cantonal et Tribunal
-administratif 131
-– conseil général, conseil communal
-144
-– municipalité, syndic 148
-– incompatibilités 90
-Formation professionnelle initiale 37
-Fumée passive 65a
-Grand Conseil
-– généralités 91 à 111
-– éligibilité 75
-– incompatibilités 90
-– présence des membres du Conseil
-d’Etat aux séances 95
-– surveillance du Tribunal cantonal 107
-– nomination du Tribunal cantonal 131
-– compétence lors d’une revision de la
-constitution 173, 174
-Hébergement médico-social 652cbis
-Immunité
-– membres du Grand Conseil 100
 
 131.231
 
-Impôts
-– principe 167, 168
-– contributions 167
-– communes 168
-Incompatibilités
-– généralités 90
-– communes 143
-Indemnités
-– membres du Grand Conseil 102
-– pour expropriation 25
-Initiative
-– populaire 78 à 82
-– du Grand Conseil 101, 109, 111
-– revision de la constitution
-– totale 173
-– partielle 174
-Juge
-– généralités cf. Tribunaux
-– indépendance des juges 126
-– droit au juge naturel 28
-Lavaux 52a, 1791
-Législature 92
-Lois
-– égalité devant la loi 10
-– principe de la légalité 30
-– initiative législative (populaire) 78
-– acceptation par le peuple 841a
-– acceptation par le Grand Conseil 110
-– préparation par le Conseil d’Etat 111
-– exécution des lois 1202
-– dispositions transitoires 1763
-Maternité
-– assurance-maternité 64, 1792
-– sécurité matérielle 35
-Majorité
-– des votants, décisions populaires 76
-– absolue du nombre total de députés 95
-Médias
-– liberté 20
-Médiation 43, 1061d
-Ministère public 125a
-Naturalisation
-– compétence de l’Etat et des communes
-69
-– non soumise au référendum 842e
-Paroisses cf. Communes
-Pénal
-– peine de mort 121
-– amnistie, grâce 1091
-Péréquation financière
-– atténuation des inégalités entre communes 1682
+Vaud
+
+Capitolo 12 Responsabilità dello Stato e dei Comuni
+Art. 73
+
+Titolo IV Popolo
+Capitolo 1 Diritti politici
+Corpo elettorale
+Contenuto dei diritti politici
+Esercizio dei diritti politici
+
+Art. 74
+Art. 75
+Art. 76
+
+Capitolo 2 Elezioni
+Art. 77
+
+Capitolo 3 Iniziativa e referendum popolari
+A Iniziativa popolare
+Oggetto
+Forma dell’iniziativa, firme
+Validità dell’iniziativa
+Procedura
+Termine di trattazione
+
+Art. 78
+Art. 79
+Art. 80
+Art. 81
+Art. 82
+
+B Referendum popolare
+Referendum obbligatorio
+Referendum facoltativo
+
+Art. 83
+Art. 84
+
+Capitolo 4 Partecipazione alla vita pubblica
+Formazione civica e commissione di giovani
+Partiti e associazioni
+Informazione pubblica
+Promozione dell’esercizio dei diritti politici
+
+Art. 85
+Art. 86
+Art. 87
+Art. 88
+
+Titolo V Autorità cantonali
+Capitolo 1 Disposizioni generali
+Divisione dei poteri
+Incompatibilità
+
+Art. 89
+Art. 90
 
 45
 
 131.231
 
-Personnes handicapées
-– intégration 61
-Pétition 31
-Peuple
-– souveraineté 1
-– droits politiques 74 à 76
-– acceptation par le peuple
-– généralités 78, 83, 84
-– revision de la constitution 173, 174
-Pouvoirs, autorités
-– souveraineté 12
-– autorités de l’Etat
-– généralités 89, 90
-– Grand Conseil 91 à 111
-– Conseil d’Etat 112 à 125
-– autorités judiciaires 126 à 136
-– autorités communales 137 à 150
-– conflits de compétence 1362c
-– surveillance cf. surveillance
-– séparation des pouvoirs cf. séparation
-des pouvoirs
-Presse. cf. Médias
-Procureur général 1061e
-Propriété
-– garantie 25
-– biens communaux 1799
-– participations aux personnes morales
-108
-Prospective 72
-Publicité
-– séances du Grand Conseil 96
-Référendum
-– acceptation par le peuple
-– facultatif 84 1
-– obligatoire 83
-– du Grand Conseil 109
-– référendum communal 147
-– référendum financier 832
-Religion
-– église évangélique réformée, église
-catholique romaine 170
-– contribution de l’Etat 1702
-– dans l’enseignement public 452
-Représentation proportionnelle
-– Grand Conseil, élection 933
-– conseil communal, élection 1442
-– majoritaire, exception 1443
-Responsabilité
-– de l’Etat et des communes
-– pour agents et auxiliaires 73
-Revision
-– de la constitution cantonale
-– totale 173
-– partielle 174
+Costituzioni cantonali
 
+Capitolo 2 Gran Consiglio
+A Principio
+Art. 91
+
+B Composizione
+Composizione, legislatura
+Modo di elezione, circondari elettorali e quorum
+
+Art. 92
+Art. 93
+
+C Organizzazione e statuto dei membri
+Presidenza
+Sedute
+Pubblicità delle sedute
+Gruppi parlamentari
+Servizi del Gran Consiglio
+Indipendenza, pubblicazione dei legami con gruppi
+d’interesse
+Immunità
+Diritti dei deputati
+Retribuzione dei deputati
+
+Art. 99
+Art. 100
+Art. 101
+Art. 102
+
+D Competenze
+Legislazione, trattati internazionali e intercantonali
+Programma di legislatura e pianificazione
+Finanze
+Elezioni
+Alta vigilanza
+Partecipazioni
+Altre competenze
+Forma degli atti
+Iniziativa, proposta e elaborazione degli atti
+
+Art. 103
+Art. 104
+Art. 105
+Art. 106
+Art. 107
+Art. 108
+Art. 109
+Art. 110
+Art. 111
+
+Art. 94
+Art. 95
+Art. 96
+Art. 97
+Art. 98
+
+Capitolo 3 Consiglio di Stato
+A Principio
+Art. 112
+
+B Composizione
+Composizione, durata della carica
 46
 
-Constitutions cantonales
+Art. 113
 
-Ressources naturelles
-– énergie 56
-– énergie nucléaire 564, 831d
-Séances
-– du Grand Conseil 95
-– conditions de validité 953
-Sécurité et ordre public
-– en général 6
-– Conseil d’Etat 124, 125
-Séparation des pouvoirs
-– principe 89
-Site protégé 52a, 1791
-Surveillance
-– par le Grand Conseil
-– administration de l’Etat 1053, 107
-– corps de l’ordre judiciaire 107
-– par le Conseil d’Etat
-– direction de l’administration 123
-– par l’Etat
-– communes 140
-– par les conseils généraux et communaux
-– municipalités 146
-Syndics
-– généralités 148
-– élection 1492
-– attributions spéciales 1503
-Territoire
-– occupation et utilisation 55
-– garantie pour les communes 1372
-Traités et concordats 1212
-Tribunaux
-– généralités 126 à 129
-– cour constitutionnelle 802, 136
-– Tribunal cantonal et tribunal administratif
-– budget, gestion et comptes 1322
-– organisation 1321
-– composition 1313
-– nomination 1311
-– loi sur l’organisation judiciaire 1271
-– séparation des pouvoirs cf. séparation
-– incompatibilités 90
-Venoge 1791
-Vote, droit de
-– principe 32
-– contenu 75, 1422
+131.231
+
+Vaud
+
+Modo di elezione
+Presidenza
+
+Art. 114
+Art. 115
+
+C Organizzazione
+Collegialità e autonomia
+Sistema dipartimentale e direzione dell’amministrazione
+Conferenza degli affari federali
+
+Art. 116
+Art. 117
+Art. 118
+
+D Competenze
+Programma di legislatura
+Competenze in materia legislativa
+Relazioni esterne
+Finanze
+Competenze amministrative
+Sicurezza e ordine pubblici
+Clausola generale di polizia e situazioni straordinarie
+Pubblico ministero
+
+Art. 119
+Art. 120
+Art. 121
+Art. 122
+Art. 123
+Art. 124
+Art. 125
+Art. 125a
+
+Capitolo 4 Tribunali
+A Principi generali
+Indipendenza e imparzialità
+Organizzazione giudiziaria, divieto dei tribunali
+d’eccezione
+Celerità e qualità della giustizia
+Doppio grado di giurisdizione
+
+Art. 127
+Art. 128
+Art. 129
+
+B Tribunale cantonale
+Principio
+Composizione, elezione dei giudici
+Organizzazione e autonomia
+Competenze
+Opinioni dissidenti
+Alta vigilanza
+
+Art. 130
+Art. 131
+Art. 132
+Art. 133
+Art. 134
+Art. 135
+
+Art. 126
+
+C Corte costituzionale
+Art. 136
+
+47
+
+131.231
+
+Costituzioni cantonali
+
+Titolo VI Comuni e distretti
+Capitolo 1 Comuni
+A Disposizioni generali
+Definizione e garanzie
+Compiti
+Autonomia comunale
+Vigilanza dello Stato
+
+Art. 137
+Art. 138
+Art. 139
+Art. 140
+
+B Organizzazione politica
+Autorità
+Diritti politici
+Incompatibilità
+Composizione e organizzazione del Consiglio comunale
+Composizione del Consiglio generale
+Competenze
+Referendum e iniziativa popolari
+Composizione e durata del mandato
+Elezione e revoca
+Organizzazione
+
+Art. 141
+Art. 142
+Art. 143
+Art. 144
+Art. 145
+Art. 146
+Art. 147
+Art. 148
+Art. 149
+Art. 150
+
+C Aggregazione di Comuni
+Principi
+Diritto d’iniziativa e procedura
+Aggregazione proposta da una federazione di Comuni o
+da un’agglomerazione
+Aggregazione proposta dallo Stato
+
+Art. 151
+Art. 152
+Art. 153
+Art. 154
+
+Capitolo 2 Collaborazioni intercomunali, federazioni
+e agglomerazioni
+Collaborazioni intercomunali
+Federazioni
+Agglomerazioni
+
+Art. 155
+Art. 156
+Art. 157
+
+Capitolo 3 Distretti
+Definizione, numero e funzioni
+Prefetto
+48
+
+Art. 158
+Art. 159
+
+131.231
+
+Vaud
+
+Modifiche territoriali
+
+Art. 160
+
+Titolo VII Ordinamento finanziario
+Capitolo 1 Principi generali
+Base legale
+Partecipazioni
+Gestione finanziaria
+Procedura budgetaria
+Risanamento finanziario
+
+Art. 161
+Art. 162
+Art. 163
+Art. 164
+Art. 165
+
+Capitolo 2 Corte dei conti
+Art. 166
+
+Capitolo 3 Fiscalità e perequazione intercomunale
+Fiscalità
+Imposte comunali e perequazione intercomunale
+
+Art. 167
+Art. 168
+
+Titolo VIII Chiese e comunità religiose
+Principi
+Chiese di diritto pubblico
+Comunità religiose d’interesse pubblico
+Organizzazione e autonomia
+
+Art. 169
+Art. 170
+Art. 171
+Art. 172
+
+Titolo IX Revisione della Costituzione
+Revisione totale
+Revisione parziale
+
+Art. 173
+Art. 174
+
+Titolo X Disposizioni transitorie e finali
+Entrata in vigore
+Abrogazione e ultrattività provvisoria del diritto anteriore
+Emanazione della legislazione di applicazione
+Rinnovo delle autorità cantonali e comunali
+Disposizioni transitorie particolari
+Iniziative e referendum
+
+Art. 175
+Art. 176
+Art. 177
+Art. 178
+Art. 179
+Art. 180
+
+49
+
+131.231
+
+Costituzioni cantonali
+
+50
