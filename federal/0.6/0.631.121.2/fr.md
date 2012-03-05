@@ -4,8 +4,8 @@ sr: "0.631.121.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1953/42_42_42"
 title: "Convention du 15 décembre 1950 portant création d'un conseil de coopération douanière (avec annexe et protocole)"
 lang: "fr"
-version: "2009-10-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20091005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20091005-fr-pdf-a.pdf"
+version: "2012-03-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1953/42_42_42/20120306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1953-42_42_42-20120306-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,18 +20,18 @@ Approuvée par l’Assemblée fédérale le 18 juin 19521
 Instrument d’adhésion déposé par la Suisse le 19 décembre 1952
 Entrée en vigueur pour la Suisse le 19 décembre 1952
 
-(Etat le 5
+(Etat le 6
 
-octobre 2009)
+mars 2012)
 
 Les Gouvernements signataires de la présente Convention,
-Considérant qu’il convient d’assurer à leurs régimes douaniers le plus haut degré
+considérant qu’il convient d’assurer à leurs régimes douaniers le plus haut degré
 d’harmonisation et d’uniformité, et spécialement d’étudier les problèmes inhérents
 au développement et au progrès de la technique douanière et la législation y afférente,
-Convaincus qu’il y aurait intérêt pour le commerce international à promouvoir entre
+convaincus qu’il y aurait intérêt pour le commerce international à promouvoir entre
 les Gouvernements la coopération en ces matières, compte tenu à la fois des facteurs
 économiques et de la technique douanière qu’elle comporte,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 Art. I
 Il est créé un Conseil de Coopération douanière dénommé ci-après «Conseil».
 Art. II
@@ -75,23 +75,24 @@ Art. III
 Le Conseil est chargé:
 a. –
 
-D’étudier toutes questions relatives à la coopération douanière que les Parties Contractantes sont convenues de promouvoir conformément aux objectifs généraux de la présente Convention,
+d’étudier toutes questions relatives à la coopération douanière que les Parties
+Contractantes sont convenues de promouvoir conformément aux objectifs
+généraux de la présente Convention;
 
 b. –
 
-D’examiner les aspects techniques des régimes douaniers ainsi que les
-facteurs économiques qui s’y rattachent en vue de proposer à ses Membres
-des moyens pratiques pour obtenir le plus haut degré d’harmonisation et
+d’examiner les aspects techniques des régimes douaniers ainsi que les facteurs économiques qui s’y rattachent en vue de proposer à ses Membres des
+moyens pratiques pour obtenir le plus haut degré d’harmonisation et
 d’uniformité;
 
 c. –
 
-D’élaborer des projets de convention et d’amendements aux conventions
+d’élaborer des projets de convention et d’amendements aux conventions
 ainsi que d’en recommander l’adoption aux Gouvernements intéressés;
 
 d. –
 
-De faire des recommandations pour assurer l’interprétation et l’application
+de faire des recommandations pour assurer l’interprétation et l’application
 uniformes des conventions conclues à la suite de ses travaux ainsi que de la
 Convention sur la Nomenclature pour la Classification des Marchandises
 dans les Tarifs douaniers2 et de la Convention sur la Valeur en Douane des
@@ -100,25 +101,25 @@ Européenne et, à cette fin, de remplir les fonctions qui lui seraient express�
 
 e. –
 
-De faire des recommandations en tant qu’organisme de conciliation pour le
+de faire des recommandations en tant qu’organisme de conciliation pour le
 règlement des différends qui viendraient à surgir au sujet de l’interprétation
 ou de l’application des Conventions visées au par. d ci-dessus, conformément aux dispositions des dites Conventions, les Parties intéressées peuvent,
 d’un commun accord, s’engager par avance à se conformer à la recommandation du Conseil;
 
 f. –
 
-D’assurer la diffusion des renseignements concernant la réglementation et la
+d’assurer la diffusion des renseignements concernant la réglementation et la
 technique douanières;
 
 g. –
 
-De fournir aux Gouvernements intéressés, d’office ou à leur demande, des
+de fournir aux Gouvernements intéressés, d’office ou à leur demande, des
 renseignements ou des avis sur les questions douanières rentrant dans le
 cadre des objectifs généraux de la présente Convention, et de faire des recommandations à ce sujet;
 
 h. –
 
-De coopérer avec les autres organisations intergouvernementales au sujet des
+de coopérer avec les autres organisations intergouvernementales au sujet des
 matières relevant de sa compétence.
 
 Art. IV
@@ -132,10 +133,10 @@ divulgation entraverait l’application de la loi, serait contraire à l’inté
 
 2
 
-RO 1960 311. Cette convention a été dénoncée par la Suisse avec effet le 31 déc. 1988
+RO 1960 311. Cette Conv. a été dénoncée par la Suisse avec effet le 31 déc. 1988
 (RO 1988 1299). Voir actuellement la Conv. internationale du 14 juin 1983 sur le
 Système harmonisé de désignation et de codification des marchandises (RS 0.632.11).
-La Suisse n’est pas partie à cette convention.
+La Suisse n’est pas partie à cette Conv..
 
 Création d’un conseil de coopération douanière
 
@@ -149,11 +150,11 @@ Art. VI
 a. –
 
 Le Conseil élit chaque année parmi les délégués son Président et au moins
-deux Vice-Présidents;
+deux Vice-Présidents.
 
 b. –
 
-Il établit son règlement intérieur à la majorité des deux tiers de ses membres;
+Il établit son règlement intérieur à la majorité des deux tiers de ses membres.
 
 c. –
 
@@ -162,12 +163,12 @@ la Convention sur la Nomenclature pour la Classification des Marchandises
 dans les Tarifs douaniers4, ainsi qu’un Comité de la Valeur, conformément
 aux dispositions de la Convention sur la Valeur en douane des Marchandises5. Il peut en outre instituer tous autres comités qu’il juge nécessaire pour
 l’application des Conventions visées à l’art. Ill d, ou pour tout autre objet
-relevant de sa compétence;
+relevant de sa compétence.
 
 d. –
 
 Il fixe les tâches imparties au Comité technique permanent et les pouvoirs
-qu’il lui délègue;
+qu’il lui délègue.
 
 e. –
 
@@ -177,13 +178,13 @@ général les directives nécessaires en ce qui concerne ses finances.
 Art. VII
 a. –
 
-Le siège du Conseil est fixé à Bruxelles;
+Le siège du Conseil est fixé à Bruxelles.
 
 b. –
 
 Le Conseil, le Comité technique permanent et les Comités créés par le
 Conseil, peuvent se réunir en un lieu autre que le siège du Conseil, si celui-ci
-en décide ainsi;
+en décide ainsi.
 
 c. –
 
@@ -200,12 +201,12 @@ a. –
 Chaque Membre du Conseil dispose d’une voix, toutefois aucun Membre ne
 peut participer au vote sur les questions relatives à l’interprétation et à
 l’application des Conventions en vigueur, visées à l’art. Ill d ci-dessus qui ne
-lui sont pas applicables, ni sur les amendements relatifs à ces conventions,
+lui sont pas applicables, ni sur les amendements relatifs à ces conventions.
 
-RO 1960 311. Cette convention a été dénoncée par la Suisse avec effet le 31 déc. 1988
+RO 1960 311. Cette Conv. a été dénoncée par la Suisse avec effet le 31 déc. 1988
 (RO 1988 1299). Voir actuellement la Conv. internationale du 14 juin 1983 sur le
 Système harmonisé de désignation et de codification des marchandises (RS 0.632.11).
-La Suisse n’est pas partie à cette convention.
+La Suisse n’est pas partie à cette Conv.
 
 3
 
@@ -225,7 +226,7 @@ a. –
 
 Le Conseil établit avec les Nations Unies, leurs organes principaux et subsidiaires, leurs institutions spécialisées, ainsi qu’avec tous autres organismes
 intergouvernementaux, toutes relations propres à assurer une collaboration
-dans la poursuite de leurs missions respectives;
+dans la poursuite de leurs missions respectives.
 
 b. –
 
@@ -238,7 +239,7 @@ Le Comité technique permanent est composé de représentants des Membres
 du Conseil. Chaque Membre du Conseil peut nommer un délégué et un ou
 plusieurs délégués suppléants pour le représenter au Comité.
 Les représentants sont des fonctionnaires spécialisés dans les questions de
-technique douanière. Ils peuvent être assistés d’experts;
+technique douanière. Ils peuvent être assistés d’experts.
 
 b. –
 
@@ -249,7 +250,7 @@ a. –
 
 Le Conseil nomme le Secrétaire général et un Secrétaire général adjoint et
 détermine leurs attributions, leurs obligations, leur statut administratif et la
-durée de leurs fonctions;
+durée de leurs fonctions.
 
 b. –
 
@@ -260,17 +261,17 @@ Art. XII
 a. –
 
 Chaque Membre du Conseil assume les dépenses de sa propre délégation au
-Conseil, au Comité technique permanent et aux comités créés par le Conseil;
+Conseil, au Comité technique permanent et aux comités créés par le Conseil.
 
 b. –
 
-Les dépenses du Conseil sont supportées par ses Membres et réparties suivant le barème fixé par le Conseil;
+Les dépenses du Conseil sont supportées par ses Membres et réparties suivant le barème fixé par le Conseil.
 
 c. –
 
 Le Conseil peut suspendre le droit de vote de tout membre qui ne
 s’acquitterait pas de ses obligations financières dans un délai de trois mois
-après que le montant de sa contribution lui ait été notifié;
+après que le montant de sa contribution lui ait été notifié.
 
 4
 
@@ -288,12 +289,12 @@ a. –
 
 Le Conseil jouit, sur le territoire de chacun de ses Membres, de la capacité
 juridique nécessaire à l’exercice de ses fonctions, telle qu’elle est définie à
-l’Annexe de la présente Convention;
+l’Annexe de la présente Convention.
 
 b. –
 
 Le Conseil, les représentants de ses Membres, les conseillers et experts désignés pour les seconder, les fonctionnaires du Conseil jouissent des privilèges
-et immunités définis à ladite Annexe;
+et immunités définis à ladite Annexe.
 
 c. –
 
@@ -311,7 +312,7 @@ La présente Convention sera ouverte à la signature jusqu’au 3 1 mars 1951.
 Art. XVI
 a. –
 
-La présente Convention sera ratifiée,
+La présente Convention sera ratifiée.
 
 b. –
 
@@ -322,7 +323,7 @@ Art. XVII
 a. –
 
 La présente Convention entrera en vigueur dès que sept des Gouvernements
-signataires auront déposé leur instrument de ratification;
+signataires auront déposé leur instrument de ratification.
 
 b. –
 
@@ -340,13 +341,13 @@ Art. XVIII
 a. –
 
 Le Gouvernement de tout Etat non signataire de la présente Convention
-pourra y adhérer à partir du 1er avril 1951;
+pourra y adhérer à partir du 1er avril 1951.
 
 b. –
 
 Les instruments d’adhésion seront déposés auprès du Ministère des Affaires
 Etrangères de Belgique qui notifiera ce dépôt à tous les Gouvernements
-signataires et adhérents, ainsi qu’au Secrétaire général;
+signataires et adhérents, ainsi qu’au Secrétaire général.
 
 c. –
 
@@ -366,13 +367,13 @@ Art. XX
 a. –
 
 Le Conseil peut recommander aux Parties Contractantes des amendements à
-la présente Convention;
+la présente Convention.
 
 b. –
 
 Toute Partie Contractante acceptant un amendement notifiera par écrit son
 acceptation au Ministère des Affaires Etrangères de Belgique, qui avisera
-tous les Gouvernements signataires et adhérents ainsi que le Secrétaire général de la réception de la notification d’acceptation;
+tous les Gouvernements signataires et adhérents ainsi que le Secrétaire général de la réception de la notification d’acceptation.
 
 c. –
 
@@ -381,7 +382,7 @@ d’acceptation de toutes les Parties Contractantes auront été reçues par le
 Ministère des Affaires Etrangères de Belgique. Lorsqu’un amendement aura
 été ainsi accepté par toutes les Parties Contractantes, le Ministère des Affaires Etrangères de Belgique en avisera tous les Gouvernements signataires et
 adhérents, ainsi que le Secrétaire général, en leur faisant connaître la date de
-son entrée en vigueur,
+son entrée en vigueur.
 
 d. –
 
@@ -421,7 +422,7 @@ Pour l’application de la présente Annexe:
 
 Aux fins de l’art. III, les mots «biens et avoirs» s’appliquent également aux
 biens et fonds administrés par le Conseil dans l’exercice de ses attributions
-organiques;
+organiques.
 
 (ii) Aux fins de l’art. V, l’expression «représentants des membres» est considérée comme comprenant tous les représentants, représentants suppléants,
 conseillers, experts techniques et secrétaires de délégations.
@@ -433,11 +434,11 @@ Section 2
 Le Conseil possède la personnalité juridique. Il a la capacité:
 a.
 
-de contracter,
+de contracter;
 
 b.
 
-d’acquérir et de disposer des biens immobiliers et mobiliers,
+d’acquérir et de disposer des biens immobiliers et mobiliers;
 
 c.
 
@@ -606,34 +607,34 @@ Section 17
 Les fonctionnaires du Conseil:
 a.
 
-Jouiront de l’immunité de juridiction pour les actes accomplis par eux (y
+jouiront de l’immunité de juridiction pour les actes accomplis par eux (y
 compris leurs paroles et écrits) dans l’exercice de leurs fonctions et dans la
 limite de leurs attributions;
 
 b.
 
-Seront exonérés de tout impôt sur les traitements et émoluments qui leur sont
+seront exonérés de tout impôt sur les traitements et émoluments qui leur sont
 versés par le Conseil;
 
 c.
 
-Ne seront pas soumis, non plus que leur conjoint et les membres de leur
+ne seront pas soumis, non plus que leur conjoint et les membres de leur
 famille vivant à leur charge, aux mesures restrictives relatives à
 l’immigration, ni aux formalités d’enregistrement des étrangers;
 
 d.
 
-Jouiront, en ce qui concerne les facilités de change, des mêmes privilèges
+jouiront, en ce qui concerne les facilités de change, des mêmes privilèges
 que les membres des missions diplomatiques d’un rang comparable;
 
 e.
 
-Jouiront, en période de crise internationale, ainsi que leur conjoint et les
+jouiront, en période de crise internationale, ainsi que leur conjoint et les
 membres de leur famille vivant à leur charge, des mêmes facilités de rapatriement que les membres des missions diplomatiques de rang comparable;
 
 f.
 
-Jouiront du droit d’importer en franchise leur mobilier et leurs effets à
+jouiront du droit d’importer en franchise leur mobilier et leurs effets à
 l’occasion de leur première prise de fonction dans le pays intéressé et de les
 réexpédier en franchises vers leur pays de domicile lors de la cessation de
 leurs fonctions.
@@ -669,18 +670,17 @@ le temps du voyage, des privilèges, immunités et facilités nécessaires pour 
 leurs fonctions en toute indépendance, notamment de:
 a.
 
-L’immunité d’arrestation personnelle ou de détention et de saisie de leurs
-bagages,
+l’immunité d’arrestation personnelle ou de détention et de saisie de leurs bagages;
 
 b.
 
-L’immunité de juridiction en ce qui concerne les actes accomplis par eux, y
+l’immunité de juridiction en ce qui concerne les actes accomplis par eux, y
 compris leurs paroles et écrits, dans l’exercice de leurs missions et dans les
 limites de leurs attributions;
 
 c.
 
-L’inviolabilité de tous papiers et documents.
+l’inviolabilité de tous papiers et documents.
 
 Section 21
 Les privilèges, immunités et facilités sont accordés aux experts dans l’intérêt du
@@ -733,12 +733,12 @@ Section 24
 Le Conseil devra prévoir des modes de règlement appropriés pour:
 a.
 
-Les différends en matière de contrats ou autres différends de droit privé dans
+les différends en matière de contrats ou autres différends de droit privé dans
 lesquels le Conseil serait partie;
 
 b.
 
-Les différends dans lesquels serait impliqué un fonctionnaire du Conseil qui,
+les différends dans lesquels serait impliqué un fonctionnaire du Conseil qui,
 du fait de sa situation officielle, jouit de l’immunité si cette immunité n’a pas
 été levée conformément aux dispositions des sections 19 et 21.
 
@@ -805,7 +805,7 @@ les Gouvernements signataires et à tous les Gouvernements qui signeront la Conv
 
 Régime général
 
-Champ d’application le 5 octobre 20096
+Champ d’application le 6 mars 20126
 Etats parties
 
 Ratification
@@ -850,7 +850,6 @@ Chili
 Chine
 Hong Konga b
 Macaoa c
-Chypre
 
 10 août
 24 mars
@@ -891,7 +890,6 @@ Chypre
 18 juillet
 1er juillet
 7 juillet
-31 août
 
 6
 
@@ -938,7 +936,6 @@ Entrée en vigueur
 1983 A
 1987
 1993
-1967 A
 
 10 août
 24 mars
@@ -979,7 +976,6 @@ Entrée en vigueur
 18 juillet
 1er juillet
 7 juillet
-31 août
 
 2004
 1964
@@ -1020,10 +1016,11 @@ Entrée en vigueur
 1983
 1987
 1993
-1967
 
+RO 1974 1455, 1981 542, 1983 1319, 1986 718, 1987 1015, 1989 313, 1990 1492, 1991
+2335, 2004 767, 2005 3895, 2007 1403, 2010 31 et 2012 1657.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.631.121.2
 
@@ -1034,6 +1031,7 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -1064,6 +1062,7 @@ Ghana
 Grèce
 Guatemala
 Guinée
+Guinée-Bissau
 Guyana
 Haïti
 Honduras
@@ -1077,9 +1076,8 @@ Islande
 Israël
 Italie
 Jamaïque
-Japon
-Jordanie
 
+31 août
 1er juillet
 1er juillet
 2 septembre
@@ -1110,6 +1108,7 @@ Jordanie
 10 décembre
 22 février
 30 octobre
+19 août
 29 juillet
 31 janvier
 8 décembre
@@ -1123,11 +1122,10 @@ Jordanie
 23 mai
 20 novembre
 29 mars
-15 juin
-1er janvier
 
 Entrée en vigueur
 
+1967 A
 1993 A
 1993 A
 1975 A
@@ -1158,6 +1156,7 @@ Entrée en vigueur
 1951
 1985 A
 1991 A
+2010 A
 1976 A
 1958 A
 2005 A
@@ -1171,9 +1170,8 @@ Entrée en vigueur
 1958 A
 1952
 1963 A
-1964 A
-1964 A
 
+31 août
 1er juillet
 1er juillet
 2 septembre
@@ -1204,6 +1202,7 @@ Entrée en vigueur
 4 novembre
 22 février
 30 octobre
+19 août
 29 juillet
 31 janvier
 8 décembre
@@ -1217,9 +1216,8 @@ Entrée en vigueur
 23 mai
 20 novembre
 29 mars
-15 juin
-1er janvier
 
+1967
 1993
 1993
 1975
@@ -1250,6 +1248,7 @@ Entrée en vigueur
 1952
 1985
 1991
+2010
 1976
 1958
 2005
@@ -1263,8 +1262,6 @@ Entrée en vigueur
 1958
 1952
 1963
-1964
-1964
 17
 
 0.631.121.2
@@ -1276,6 +1273,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Japon
+Jordanie
 Kazakhstan
 Kenya
 Kirghizistan
@@ -1318,10 +1317,9 @@ Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas
-Antilles néerlandaises
-Pérou
 
+15 juin
+1er janvier
 30 juin
 24 mai
 10 février
@@ -1364,14 +1362,13 @@ Pérou
 8 mars
 18 mars
 3 octobre
-23 janvier
-1er juillet
-27 janvier
 
 18
 
 Entrée en vigueur
 
+1964 A
+1964 A
 1992 A
 1965 A
 2000 A
@@ -1414,10 +1411,9 @@ Entrée en vigueur
 1996 A
 2002 A
 1969 A
-1953
-2001
-1970 A
 
+15 juin
+1er janvier
 30 juin
 24 mai
 10 février
@@ -1460,10 +1456,9 @@ Entrée en vigueur
 8 mars
 18 mars
 3 octobre
-23 janvier
-1er juillet
-27 janvier
 
+1964
+1964
 1992
 1965
 2000
@@ -1506,9 +1501,6 @@ Entrée en vigueur
 1996
 2002
 1969
-1953
-2001
-1970
 
 0.631.121.2
 
@@ -1519,6 +1511,15 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
+Pays-Bas
+Antilles néerlandaises
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Pérou
 Philippines
 Pologne
 Portugal
@@ -1557,12 +1558,26 @@ Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
-Ukraine
-Uruguay
-Venezuela
-Vietnam
-Yémen
 
+23 janvier
+1er juillet
+1er juillet
+
+1953
+2001
+2001
+
+23 janvier
+1er juillet
+1er juillet
+
+1953
+2001
+2001
+
+1er juillet
+1er juillet
+27 janvier
 1er octobre
 17 juillet
 26 janvier
@@ -1601,14 +1616,10 @@ Yémen
 20 juillet
 17 mai
 6 juin
-26 juin
-16 septembre
-1er juillet
-1er juillet
-1er juillet
 
-Entrée en vigueur
-
+2001
+2001
+1970 A
 1980 A
 1974 A
 1953
@@ -1647,12 +1658,10 @@ Entrée en vigueur
 1966 A
 1993 A
 1951 A
-1992 A
-1977 A
-1996 A
-1993 A
-1993 A
 
+1er juillet
+1er juillet
+27 janvier
 1er octobre
 17 juillet
 26 janvier
@@ -1691,12 +1700,10 @@ Entrée en vigueur
 20 juillet
 17 mai
 4 novembre
-26 juin
-16 septembre
-1er juillet
-1er juillet
-1er juillet
 
+2001
+2001
+1970
 1980
 1974
 1953
@@ -1735,12 +1742,6 @@ Entrée en vigueur
 1966
 1993
 1952
-1992
-1977
-1996
-1993
-1993
-
 19
 
 0.631.121.2
@@ -1752,22 +1753,58 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
+Yémen
 Zambie
 Zimbabwe
 
-27 septembre 1978 A
+26 juin
+16 septembre
+17 novembre
+1er juillet
+1er juillet
+1er juillet
+27 septembre
 19 mars
-1981 A
-
-27 septembre 1978
-19 mars
-1981
 
 *
 a
 b
+
+c
+
+Entrée en vigueur
+
+1992 A
+1977 A
+2009 A
+1996 A
+1993 A
+1993 A
+1978 A
+1981 A
+
+26 juin
+16 septembre
+17 novembre
+1er juillet
+1er juillet
+1er juillet
+27 septembre
+19 mars
+
+1992
+1977
+2009
+1996
+1993
+1993
+1978
+1981
 
 Réserves et déclarations, voir ci-après.
 Admission selon l’art. Il a) ii) de la convention.
@@ -1778,8 +1815,6 @@ de la République populaire de Chine.
 Du 7 juillet 1993 au 19 déc. 1999, la Convention était applicable à Macao sur la base
 d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
 devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-
-c
 
 Réserves et déclarations
 Australie
