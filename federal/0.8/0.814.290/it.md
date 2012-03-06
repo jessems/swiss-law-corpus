@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Convenzione internazionale del 1990 del 30 novembre 1990 sulla preparazione, la lotta e la cooperazione in materia di inquinamento da idrocarburi (con annesso)"
 lang: "it"
-version: "2008-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20080709/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20080709-it-pdf-a.pdf"
+version: "2012-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20120307/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20120307-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale l’11 dicembre 19952
 Ratificata dalla Svizzera con strumento depositato il 4 luglio 1996
 Entrato in vigore per la Svizzera il 4 ottobre 1996
 
-(Stato 26 settembre 2008)
+(Stato 7 marzo 2012)
 
 Le Parti alla presente Convenzione,
 consapevoli della necessità di preservare l’ambiente dell’uomo in generale ed in
@@ -51,7 +51,7 @@ RU 1998 1016; FF 1995 IV 229
 Il testo originale francese è pubblicato, sotto lo stesso numero, nell’ediz. franc. della
 presente Raccolta.
 2
-Art. 1 cpv. 1 lett. a del D dell’11 dic. 1995 (RU 1998 1015).
+Art. 1 cpv. 1 lett. a del DF dell’11 dic. 1995 (RU 1998 1015).
 3
 RS 0.747.363.33
 4
@@ -104,10 +104,10 @@ Convenzione.
 2
 
 RS 0.814.291
-[RU 1998 1046. 1999 740]
+[RU 1998 1046. RU 1999 740]
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi . Conv.
+da idrocarburi. Conv.
 
 Art. 2
 
@@ -232,7 +232,7 @@ adottati dall’Organizzazione nella misura applicabile.
 4
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi . Conv.
+da idrocarburi. Conv.
 
 Art. 5
 
@@ -313,7 +313,8 @@ l’inquinamento da idrocarburi e la formazione del personale competente;
 c)
 
 piani dettagliati e mezzi di comunicazione per fare fronte agli incidenti di
-inquinamento da idrocarburi: tali mezzi dovrebbero essere disponibili in permanenza;
+inquinamento da idrocarburi: tali mezzi dovrebbero essere disponibili in
+permanenza;
 
 d)
 
@@ -355,7 +356,7 @@ necessari provvedimenti legali o amministrativi per agevolare:
 6
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi . Conv.
+da idrocarburi. Conv.
 
 0.814.290
 
@@ -477,7 +478,7 @@ assistenza tecnica:
 i) agevolare la fornitura di assistenza tecnica agli Stati che hanno in funzione dispositivi di lotta contro gli incidenti di inquinamento da idrocarburi nazionali o regionali,
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi . Conv.
+da idrocarburi. Conv.
 
 ii)
 
@@ -599,7 +600,7 @@ generale che informerà le Parti di tale notifica e della data alla quale è per
 10
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi . Conv.
+da idrocarburi. Conv.
 
 Art. 15
 
@@ -702,7 +703,7 @@ Fatto a Londra, il 30 novembre 1990.
 RS 0.120
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi . Conv.
+da idrocarburi. Conv.
 
 0.814.290
 
@@ -750,7 +751,7 @@ ogni successivo emendamento a tali Convenzioni.
 
 Protezione dell’equilibrio ecologico
 
-Campo d’applicazione il 26 settembre 200810
+Campo d’applicazione il 7 marzo 201210
 Stati partecipanti
 
 Ratifica
@@ -760,27 +761,31 @@ Albania
 Algeria
 Angola
 Antigua e Barbuda
+Arabia Saudita
 Argentina
 Australia
 Azerbaigian
 Bahamas
 Bangladesh
+Benin
 Brasile
 Bulgaria
+Camerun
 Canada
 Capo Verde
 Cile
-Cina
+Cina*
 Hong Kong
 Macao
 Colombia
 Comore
 Congo (Brazzaville)
-Congo (Kinshasa)
 Corea (Sud)
 Croazia
+Cuba
 Danimarca
 Isole Faeröer
+Dominica
 Ecuador
 Egitto
 El Salvador
@@ -790,24 +795,23 @@ Francia
 Gabon
 Georgia
 Germania
+Ghana
 Giamaica
-Giappone
-Gibuti
-Giordania
-Grecia
-Guinea
 
 2 gennaio
 8 marzo
 4 ottobre
 5 gennaio
+30 luglio
 13 luglio
 6 luglio
 16 luglio
 4 ottobre
 23 luglio
+5 febbraio
 21 luglio
 5 aprile
+18 settembre
 7 marzo
 4 luglio
 15 ottobre
@@ -817,13 +821,16 @@ Guinea
 2005 A
 2001 A
 1999 A
+2009 A
 1994
 1992 A
 2004 A
 2001 A
 2004 A
+2010 A
 1998
 2001 A
+2009 A
 1994 A
 2003 A
 1997 A
@@ -831,12 +838,13 @@ Guinea
 
 11 giugno
 5 gennaio
-7 dicembre
 7 settembre
 9 novembre
 12 gennaio
+10 aprile
 22 ottobre
 18 febbraio
+31 agosto
 29 gennaio
 29 giugno
 9 ottobre
@@ -846,21 +854,18 @@ Guinea
 12 aprile
 20 febbraio
 15 febbraio
+2 giugno
 8 settembre
-17 ottobre
-19 gennaio
-14 aprile
-7 marzo
-2 ottobre
 
 2008 A
 2000 A
 2004 A
-2004 A
 1999 A
 1998 A
+2008 A
 1996
 2003
+2001 A
 2002 A
 1992
 1995 A
@@ -870,12 +875,8 @@ Guinea
 2005 A
 1996 A
 1995
+2010
 2000 A
-1995 A
-1998 A
-2004 A
-1995
-2002
 
 10
 
@@ -887,13 +888,16 @@ Entrata in vigore
 8 giugno
 4 gennaio
 5 aprile
+30 ottobre
 13 maggio
 13 maggio
 16 ottobre
 4 gennaio
 23 ottobre
+5 maggio
 21 ottobre
 5 luglio
+18 dicembre
 13 maggio
 4 ottobre
 15 gennaio
@@ -903,11 +907,12 @@ Entrata in vigore
 11 settembre
 5 aprile
 7 dicembre
-7 settembre
 9 febbraio
 12 aprile
+10 luglio
 22 gennaio
 18 febbraio
+30 novembre
 29 aprile
 13 maggio
 9 gennaio
@@ -917,27 +922,27 @@ Entrata in vigore
 12 luglio
 20 maggio
 15 maggio
+2 settembre
 8 dicembre
-17 gennaio
-19 aprile
-14 luglio
-7 giugno
-2 gennaio
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1998 1029, 2003 2448, 2005 1671, 2008 23 4135 e 2012 1575.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2008
 2005
 2002
 1999
+2009
 1995
 1995
 2004
 2002
 2004
+2010
 1998
 2001
+2009
 1995
 2003
 1998
@@ -947,11 +952,12 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2008
 2000
 2004
-2005
 2000
 1998
+2008
 1997
 2003
+2001
 2002
 1995
 1996
@@ -961,21 +967,26 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2005
 1996
 1995
+2010
 2000
-1996
-1998
-2004
-1995
-2002
 
 Preparazione, lotta e cooperazione in materia d’inquinamento
-da idrocarburi . Conv.
+da idrocarburi. Conv.
+
+0.814.290
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Giappone
+Gibuti
+Giordania
+Grecia
+Guinea
 Guyana
 India
 Iran
@@ -994,7 +1005,6 @@ Madagascar
 Malaysia
 Malta
 Marocco
-Marocco
 Mauritania
 Maurizio
 Messico
@@ -1005,22 +1015,23 @@ Nigeria
 Norvegia
 Nuova Zelanda
 Oman
-Paesi Bassia
+Paesi Bassi*
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
+Palau
 Perù
 Polonia
 Portogallo
-Qatar
-Regno Unito
-Isola di Man
-Romania
-Saint Kitts e Nevis
-Saint Lucia
-Samoa
-Seicelle
-Senegal
-Sierra Leone
 
+17 ottobre
+19 gennaio
+14 aprile
+7 marzo
+2 ottobre
 10 dicembre
 17 novembre
 25 febbraio
@@ -1039,7 +1050,6 @@ Sierra Leone
 30 luglio
 21 gennaio
 29 aprile
-29 aprile
 22 novembre
 2 dicembre
 13 maggio
@@ -1051,25 +1061,14 @@ Sierra Leone
 2 luglio
 26 giugno
 1° dicembre
-21 luglio
-24 aprile
-12 giugno
-27 febbraio
-8 maggio
-16 settembre
-16 maggio
-17 novembre
-7 ottobre
-20 maggio
-18 maggio
-26 giugno
-24 marzo
-10 marzo
+13 ottobre
+10 ottobre
 
-0.814.290
-
-Entrata in vigore
-
+1995 A
+1998 A
+2004 A
+1995
+2002
 1997 A
 1997 A
 1998 A
@@ -1088,7 +1087,6 @@ Entrata in vigore
 1997 A
 2003
 2003
-2003
 1999 A
 1999 A
 1994 A
@@ -1100,21 +1098,14 @@ Entrata in vigore
 1999 A
 2008 A
 1994
-1993 A
-2002 A
-2003
-2006 A
-2007 A
-1997 A
-2003
-2000 A
-2004 A
-2004 A
-2004 A
-1992 A
-1994
-2008 A
+2006
+2010
 
+17 gennaio
+19 aprile
+14 luglio
+7 giugno
+2 gennaio
 10 marzo
 17 febbraio
 25 maggio
@@ -1133,7 +1124,6 @@ Entrata in vigore
 30 ottobre
 21 aprile
 29 luglio
-29 luglio
 22 febbraio
 2 marzo
 13 maggio
@@ -1145,65 +1135,77 @@ Entrata in vigore
 2 ottobre
 26 settembre
 13 maggio
+13 ottobre
+10 ottobre
+
+1996
+1998
+2004
+1995
+2002
+1998
+1998
+1998
+2001
+1995
+1996
+1999
+1999
+1999
+2002
+2005
+1996
+2004
+2003
+2002
+1997
+2003
+2003
+2000
+2000
+1995
+2000
+2006
+2007
+1995
+1995
+1999
+2008
+1995
+2006
+2010
+
+10 ottobre
+10 ottobre
+21 luglio
+29 settembre
+24 aprile
+12 giugno
+27 febbraio
+
+2010
+2010
+1993 A
+2011 A
+2002 A
+2003
+2006 A
+
+10 ottobre
+10 ottobre
 13 maggio
+29 dicembre
 24 settembre
 12 settembre
 27 maggio
-8 agosto
-16 dicembre
-16 maggio
-17 febbraio
-7 gennaio
-20 agosto
-18 agosto
-13 maggio
-13 maggio
-10 giugno
 
-1998
-1998
-1998
-2001
+2010
+2010
 1995
-1996
-1999
-1999
-1999
-2002
-2005
-1996
-2004
-2003
-2002
-1997
-2003
-2003
-2003
-2000
-2000
-1995
-2000
-2006
-2007
-1995
-1995
-1999
-2008
-1995
-1995
+2011
 2002
 2003
 2006
-2007
-1997
-2003
-2001
-2005
-2004
-2004
-1995
-1995
-2008
 15
 
 0.814.290
@@ -1215,11 +1217,23 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Qatar
+Regno Unito
+Isola di Man
+Romania
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Samoa
+Seicelle
+Senegal
+Sierra Leone
 Singapore
 Siria
 Slovenia
 Spagna
 Stati Uniti
+Sudafrica
 Svezia
 Svizzera
 Tanzania
@@ -1232,11 +1246,23 @@ Uruguay
 Vanuatu
 Venezuela
 
+8 maggio
+16 settembre
+16 maggio
+17 novembre
+18 settembre
+7 ottobre
+20 maggio
+18 maggio
+26 giugno
+24 marzo
+10 marzo
 10 marzo
 14 marzo
 31 maggio
 12 gennaio
 27 marzo
+4 luglio
 30 marzo
 4 luglio
 16 maggio
@@ -1249,19 +1275,27 @@ Venezuela
 18 febbraio
 12 dicembre
 
-a
-
 16
-
-La Convenzione è applicabile al Regno in Europa
 
 Entrata in vigore
 
+2007 A
+1997 A
+2003
+2000 A
+2009 A
+2004 A
+2004 A
+2004 A
+1992 A
+1994
+2008 A
 1999 A
 2003 A
 2001 A
 1994
 1992
+2008 A
 1992
 1996 A
 2006 A
@@ -1274,11 +1308,23 @@ Entrata in vigore
 1999 A
 1994
 
+8 agosto
+16 dicembre
+16 maggio
+17 febbraio
+18 dicembre
+7 gennaio
+20 agosto
+18 agosto
+13 maggio
+13 maggio
+10 giugno
 10 giugno
 14 giugno
 31 agosto
 13 maggio
 13 maggio
+4 ottobre
 13 maggio
 4 ottobre
 16 agosto
@@ -1291,11 +1337,23 @@ Entrata in vigore
 18 maggio
 13 maggio
 
+2007
+1997
+2003
+2001
+2009
+2005
+2004
+2004
+1995
+1995
+2008
 1999
 2003
 2001
 1995
 1995
+2008
 1995
 1996
 2006
