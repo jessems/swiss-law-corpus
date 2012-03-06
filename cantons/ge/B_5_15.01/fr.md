@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2011-10-13"
-source: "https://www.lexfind.ch/tolv/171021/fr"
+version: "2012-03-07"
+source: "https://www.lexfind.ch/tolv/171022/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -312,21 +312,25 @@ Direction du support et des opérations de vote
 
 Directeur
 
-Finances, administration et logistique
-
-Directeur administration finances et logistique
+27(31)
 
 Groupe de confiance
 
 Responsable du groupe de confiance
 
-27(28)
+27(34)
 
 Protection des données et transparence
 
 Préposé à la protection des données et à la transparence
 
-31(29)
+31(34)
+
+Service des affaires fédérales et intercantonales
+
+Chef de service
+
+27(34)
 
 27
 27
@@ -344,11 +348,10 @@ Chancellerie
 
 27
 29
-27(31)
-27
 
 Département des finances
 4.1
+
 4.2
 4.3
 4.4
@@ -370,6 +373,7 @@ OPE – Direction administration et finances
 Directeur financier – OPE
 
 32
+
 27
 27
 28
@@ -943,6 +947,7 @@ Directeur du projet administration en ligne (AeL)
 
 7.25
 7.26
+7.27
 8.
 
 Secrétariat général
@@ -956,6 +961,12 @@ Office de l'urbanisme
 Directrice générale
 
 30(33)
+
+Planification directrice cantonale et régionale
+
+Directeur
+
+27(34)
 
 Département de l’intérieur et de la mobilité (28)
 8.1
@@ -972,6 +983,8 @@ Département de l’intérieur et de la mobilité (28)
 8.11
 8.12
 8.13
+8.14
+8.15
 9.
 
 32
@@ -1022,6 +1035,8 @@ Directeur du service d’organisation et des systèmes d’information
 
 27(28)
 
+DGI – Service de la mensuration officielle
+
 Directeur du service de la mensuration officielle
 
 27(28)
@@ -1050,7 +1065,17 @@ Directeur de la sécurité civile
 
 28(31)
 
-DGI – Service de la mensuration officielle
+Mobilité
+
+Directeur de l'organisation de la mobilité
+
+27(34)
+
+Mobilité
+
+Directeur des transports collectifs
+
+27(34)
 
 Département de la solidarité et de l’emploi
 9.1
@@ -1065,6 +1090,7 @@ Département de la solidarité et de l’emploi
 
 9.10
 9.11
+9.12
 10.
 10.1
 10.2
@@ -1076,10 +1102,8 @@ Département de la solidarité et de l’emploi
 10.8
 10.9
 10.10
-10.11
-10.12
-10.13
-10.14
+
+32
 
 Secrétariat général – DSE
 
@@ -1125,7 +1149,14 @@ Secrétariat général
 
 Directeur des systèmes d'information
 
-32
+27(31)
+
+Office cantonal de l'emploi
+
+Directeur ORP
+
+27(34)
+
 27
 28(26)
 27
@@ -1135,7 +1166,6 @@ Directeur des systèmes d'information
 30
 31
 27
-27(31)
 
 Département des affaires régionales, de l'économie et de la santé (28)
 32
@@ -1189,40 +1219,19 @@ Vétérinaire cantonal
 
 28(31)
 
-Service de la promotion économique
-
-Directeur du service de la promotion économique
-
-28(31)
-
-Service de la consommation et des affaires vétérinaires
-
-Chimiste cantonal adjoint
-
-27(31)
-
-Direction générale de la santé
-
-Médecin cantonal
-
-28(31)
-
-Service des affaires extérieures
-
-Directeur du service des affaires extérieures
-
-28(31)
-
 31
 29
 28
 31(31)
 27(31)
 
+10.11
+10.12
+10.13
+10.14
 10.15
 11.
 11.1
-
 11.2
 11.3
 11.4
@@ -1253,30 +1262,48 @@ Directeur du service des affaires extérieures
 16.1
 16.2
 16.3
-16.4
 17.
 17.1
 17.2
 17.3
 17.4
 17.5
-17.6
-17.7
-17.8
-17.9
+
+Service de la promotion économique
+
+Directeur du service de la promotion économique
+
+28(31)
+
+Service de la consommation et des affaires vétérinaires
+
+Chimiste cantonal adjoint
+
+27(31)
+
+Direction générale de la santé
+
+Médecin cantonal
+
+28(31)
+
+Service des affaires extérieures
+
+Directeur du service des affaires extérieures
+
+28(31)
 
 Service de la planification et du réseau de soins
 
-17.12
+Directeur
 
 27(33)
 
 Université
-28(28)
-
-Université
 
 Secrétaire général Université
+
+28(28)
 
 Université
 
@@ -1312,7 +1339,7 @@ Directeur de la division des étudiants et de la formation
 
 28(31)
 
-27
+Université
 
 HES
 Haute école spécialisée
@@ -1346,6 +1373,9 @@ Directeur d'école HEM
 HES
 
 Directeur financier HES
+
+17.8
+17.9
 
 30
 28
@@ -1415,17 +1445,11 @@ Directeur
 
 29(29)
 
-OCAI
-
-Directeur
-
-29(29)
-
 Finances
 
 Directeur
 
-27(29)
+27(34)
 
 Hôpitaux universitaires de Genève
 DG – Direction générale
@@ -1464,20 +1488,11 @@ DIG – Direction DIG
 
 Directeur division de l’informatique
 
-17.10 DAEF – Direction des affaires économiques et financières
-17.11
+17.6
 
-Directeur
+17.7
 
-Directeur du DAEF
-
-DRH – Direction des ressources humaines
-
-Directeur des ressources humaines
-
-DLS – Direction de la logistique des soins
-
-Directrice de la logistique des soins
+27
 
 32
 28
@@ -1485,13 +1500,14 @@ Directrice de la logistique des soins
 28
 28
 31
-30
-30
-30
-31
-30
-28
 
+30
+30
+30
+
+17.10
+17.11
+17.12
 17.13
 17.14
 17.15
@@ -1528,6 +1544,25 @@ Directrice de la logistique des soins
 17.46
 17.47
 17.48
+17.49
+17.50
+17.51
+17.52
+17.53
+17.54
+17.55
+
+DAEF – Direction des affaires économiques et financières
+
+Directeur du DAEF
+
+DRH – Direction des ressources humaines
+
+Directeur des ressources humaines
+
+DLS – Direction de la logistique des soins
+
+Directrice de la logistique des soins
 
 DEXP – Département d'exploitation
 
@@ -1673,16 +1708,7 @@ AP – Secteur chirurgie orthopédique
 
 Médecin adjoint agrégé
 
-17.49 CH – Clinique de chirurgie cardio-vasculaire n-c
-17.50
-17.51
-17.52
-17.53
-17.54
-17.55
-17.56
-17.57
-17.58
+CH – Clinique de chirurgie cardio-vasculaire n-c
 
 Médecin chef de service
 
@@ -1710,18 +1736,9 @@ CH – Unité d'orthopédie et de traumatologie du spo
 
 Médecin adjoint agrégé resp. d’unité
 
-CH – Gestion service de chirurgie plastique et reco
-
-Médecin chef de service
-
-CH – Clinique de chirurgie viscérale n-c
-
-Médecin adjoint agrégé
-
-CH – Administration, centre des admissions et de f
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
+31
+30
+28
 30
 27
 27
@@ -1765,10 +1782,10 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 28
 28
 28
-28
-27
-27
 
+17.56
+17.57
+17.58
 17.59
 17.60
 17.61
@@ -1796,7 +1813,6 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 17.83
 17.84
 17.85
-
 17.86
 17.87
 17.88
@@ -1813,9 +1829,18 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 17.99
 17.100
 17.101
-17.102
-17.103
-17.104
+
+CH – Gestion service de chirurgie plastique et reco
+
+Médecin chef de service
+
+CH – Clinique de chirurgie viscérale n-c
+
+Médecin adjoint agrégé
+
+CH – Administration, centre des admissions et de f
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
 
 CH – Clinique d'orthopédie n-c
 
@@ -1989,18 +2014,9 @@ PE – Unité d’immuno-vaccinologie
 
 Médecin adjoint agrégé resp. d’unité
 
-PE – Allergologie
-
-Médecin adjoint agrégé
-
-PE – UM/Unité de néonatologie
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-PE – Unités d'endocrinologie et diabétologie pédia
-
-Médecin adj. resp. d’unité (sans privat doc.) / 7
-
+28
+27
+27
 27
 27
 27
@@ -2028,7 +2044,6 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 28
 28
 28
-
 28
 27
 27
@@ -2044,11 +2059,11 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 28
 28
 28
-27
-27
-27
 27
 
+17.102
+17.103
+17.104
 17.105
 17.106
 17.107
@@ -2062,7 +2077,6 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 17.115
 17.116
 17.117
-
 17.118
 17.119
 17.120
@@ -2093,9 +2107,18 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 17.145
 17.146
 17.147
-17.148
-17.149
-17.150
+
+PE – Allergologie
+
+Médecin adjoint agrégé
+
+PE – UM/Unité de néonatologie
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
+
+PE – Unités d'endocrinologie et diabétologie pédia
+
+Médecin adj. resp. d’unité (sans privat doc.) / 7
 
 PE – Gestion psychiatrie enfant / adolescent
 
@@ -2269,78 +2292,60 @@ ME – Service de pneumologie
 
 Médecin chef de service
 
-ME – Cardiologie invasive
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
 
-Médecin adjoint agrégé resp. d’unité
-
-ME – Unité d'onco-chirurgie
-
-Médecin adjoint agrégé resp. d’unité
-
-ME – Service d'oncologie
-
-Médecin chef de service
-
-27
-27
-27
-27
-27
-28
-28
-28
-28
-27
-27
-27
-28
-
-28
-28
-28
-28
-28
-28
-28
-27
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
+17.148
+17.149
+17.150
 
 17.151
 17.152
-
-ME – Service d'immunologie et d'allergologie
-
-Médecin chef de service
-
-ME – Unité d'électrophysiologie cardiaque
-
-Médecin adjoint agrégé resp. d’unité
-
-17.153 ME – Service d'angiologie et d'hémostase non-conso
+17.153
 17.154
 17.155
 17.156
@@ -2378,13 +2383,31 @@ Médecin adjoint agrégé resp. d’unité
 17.188
 17.189
 17.190
-
 17.191
 17.192
 17.193
-17.194
-17.195
-17.196
+
+ME – Cardiologie invasive
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Unité d'onco-chirurgie
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Service d'oncologie
+
+Médecin chef de service
+
+ME – Service d'immunologie et d'allergologie
+
+Médecin chef de service
+
+ME – Unité d'électrophysiologie cardiaque
+
+Médecin adjoint agrégé resp. d’unité
+
+ME – Service d'angiologie et d'hémostase non-conso
 
 Médecin adjoint agrégé
 
@@ -2548,17 +2571,9 @@ PS – Gestion secteur Jonction
 
 Médecin adjoint agrégé resp. d’unité
 
-PS – Gestion secteur 1 (Eaux-Vives)
-
-Médecin adjoint agrégé resp. d’unité
-
-PS – Gestion secteur Pâquis
-
-Médecin adjoint agrégé resp. d’unité
-
-PS – Gestion psychiatrie adulte
-
-Médecin adjoint agrégé
+28
+28
+28
 
 28
 28
@@ -2598,16 +2613,15 @@ Médecin adjoint agrégé
 27
 27
 27
-28
-28
-
-28
 28
 28
 28
 28
 28
 
+17.194
+17.195
+17.196
 17.197
 17.198
 17.199
@@ -2626,8 +2640,10 @@ Médecin adjoint agrégé
 17.212
 18.
 18.1
+18.2
 19.
 19.1
+19.2
 20.
 20.1
 20.2
@@ -2642,6 +2658,18 @@ Médecin adjoint agrégé
 22.1
 
 28
+
+PS – Gestion secteur 1 (Eaux-Vives)
+
+Médecin adjoint agrégé resp. d’unité
+
+PS – Gestion secteur Pâquis
+
+Médecin adjoint agrégé resp. d’unité
+
+PS – Gestion psychiatrie adulte
+
+Médecin adjoint agrégé
 
 PS – Gestion service abus de substances
 
@@ -2724,6 +2752,9 @@ Directrice de la direction des opérations
 30(33)
 
 28
+28
+28
+28
 27
 27
 27
@@ -2736,14 +2767,24 @@ Médical
 
 Médecin-chef
 
+Direction
+
+Directeur
+
 31
+29(34)
 
 Clinique genevoise de Montana
 Médical
 
 Médecin-chef
 
+Direction
+
+Directeur
+
 31
+29(34)
 
 Fondation des services d’aide et de soins à domicile
 FSASD
@@ -2778,6 +2819,8 @@ Directrice des ressources humaines
 27
 
 Fondation pour les terrains industriels de Genève
+31
+
 Direction
 
 Directeur
@@ -2786,15 +2829,14 @@ Finances, contrôle interne, ressources humaines et communication
 
 Responsable financier et administratif
 
-31
 27(28)
-
-Fondation pour l'animation socioculturelle(31)
-FASe
 
 Secrétaire général
 
 27(31)
+
+Fondation pour l'animation socioculturelle(31)
+FASe
 
 RSG
 
@@ -2899,6 +2941,10 @@ vigueur
 24.03.2011
 13.10.2011
 
+29.02.2012
+
+07.03.2012
+
 Modifications et commentaire :
 1. n. : 13A-13F, 14/2;
 n.t. : 3/1 tableau annexe, 6/1a, 6/1b;
@@ -2950,3 +2996,5 @@ a. : annexe (3.8, 4.5 ( d. : 4.6-4.13 >>
 32. n. : 11D
 33. n. : annexe (1.2, 2.4, 2.5, 2.6, 7.26, 10.15, 17.210, 17.211, 17.212);
 n.t. : annexe (barre de titre)
+34. n. : annexe (3.7, 7.27, 8.14, 8.15, 9.12, 18.2, 19.2);
+a. : annexe (3.5 (d. : 3.6-3.7 >> 3.5-3.6), 16.3 ( d. : 16.4 >> 16.3))
