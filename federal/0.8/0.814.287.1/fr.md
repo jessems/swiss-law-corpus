@@ -4,8 +4,8 @@ sr: "0.814.287.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/327"
 title: "Protocole de 1996 du 7 novembre 1996 à la Convention de 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets et d'autres matières (avec annexes)"
 lang: "fr"
-version: "2008-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20080318/fr/xml/fedlex-data-admin-ch-eli-cc-2006-327-20080318-fr-xml-2.xml"
+version: "2012-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/327/20120307/fr/xml/fedlex-data-admin-ch-eli-cc-2006-327-20120307-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole de 1996<br>à la Convention de 1972 sur la prévention de <br>la pollu
 
 Conclu à Londres le 7 novembre 1996<br>Approuvé par l’Assemblée fédérale le 7 juin 2000[^1]<br>Instrument de ratification déposé par la Suisse le 8 septembre 2000<br>Entré en vigueur pour la Suisse le 24 mars 2006
 
-(État le 18 mars 2008)
+(État le 7 mars 2012)
 
 Les Parties contractantes au présent Protocole,
 
@@ -572,7 +572,7 @@ Les parties au différend facilitent les travaux du tribunal; à cette fin, conf
 
 Le tribunal rend sa sentence dans un délai de cinq mois à dater de sa constitution, sauf s’il juge nécessaire de proroger ce délai, le nouveau délai étant de cinq mois au maximum. La sentence du tribunal est motivée. Elle est définitive et sans appel et elle est communiquée au Secrétaire général de l’Organisation qui en informe les Parties contractantes. Les parties au différend doivent s’y conformer sans délai.
 
-Champ d’application le 18 mars 2008
+Champ d’application le 7 mars 2012
 
 | États parties | Ratification Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -585,13 +585,17 @@ Champ d’application le 18 mars 2008
 | Belgique | 13 février | 2006 | 24 mars | 2006 |
 | Bulgarie | 25 janvier | 2006 A | 24 mars | 2006 |
 | Canada | 15 mai | 2000 A | 24 mars | 2006 |
+| Chili | 26 septembre | 2011 A | 26 octobre | 2011 |
 | Chine* <sup>a</sup> | 29 septembre | 2006 A | 29 octobre | 2006 |
+| Corée (Sud)* | 22 janvier | 2009 A | 21 février | 2009 |
 | Danemark <sup>b</sup> | 17 avril | 1997 Si | 24 mars | 2006 |
 | Groenland | 29 octobre | 1997 | 24 mars | 2006 |
 | Égypte | 26 mai | 2004 A | 24 mars | 2006 |
 | Espagne | 24 mars | 1999 | 24 mars | 2006 |
 | France | 7 janvier | 2004 A | 24 mars | 2006 |
 | Géorgie | 18 avril | 2000 A | 24 mars | 2006 |
+| Ghana | 2 juin | 2010 A | 2 juillet | 2010 |
+| Îles Marshall | 9 mai | 2008 A | 8 juin | 2008 |
 | Irlande | 26 avril | 2001 A | 24 mars | 2006 |
 | Islande | 21 mai | 2003 | 24 mars | 2006 |
 | Italie | 13 octobre | 2006 A | 12 novembre | 2006 |
@@ -599,8 +603,11 @@ Champ d’application le 18 mars 2008
 | Kenya | 14 janvier | 2008 A | 13 février | 2008 |
 | Luxembourg | 21 novembre | 2005 A | 24 mars | 2006 |
 | Mexique | 22 février | 2006 A | 24 mars | 2006 |
+| Nigéria | 1<sup>er</sup> octobre | 2010 A | 31 octobre | 3010 |
 | Norvège* | 16 décembre | 1999 | 24 mars | 2006 |
 | Nouvelle-Zélande* | 30 juillet | 2001 | 24 mars | 2006 |
+| Pays-Bas | 24 septembre | 2008 | 24 octobre | 2008 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
 | Royaume-Uni* | 15 décembre | 1998 | 24 mars | 2006 |
 | Bermudes | 15 décembre | 1998 | 24 mars | 2006 |
 | Guernesey | 19 octobre | 2001 | 24 mars | 2006 |
@@ -612,6 +619,7 @@ Champ d’application le 18 mars 2008
 | Montserrat | 15 décembre | 1998 | 24 mars | 2006 |
 | Sainte-Hélène et dépendances<br> (Ascension et Tristan da Cunha) | 15 décembre | 1998 | 24 mars | 2006 |
 | Saint-Kitts-et-Nevis | 7 octobre | 2004 A | 24 mars | 2006 |
+| Sierra Leone | 10 mars | 2008 A | 9 avril | 2008 |
 | Suède* | 16 octobre | 2000 | 24 mars | 2006 |
 | Suisse | 8 septembre | 2000 | 24 mars | 2006 |
 | Suriname | 11 février | 2007 A | 13 mars | 2007 |
