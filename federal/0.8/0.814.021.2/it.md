@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 25 novembre 1992"
 lang: "it"
-version: "2011-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20110804/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20110804-it-pdf-a.pdf"
+version: "2012-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20120307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20120307-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ format: "pdf"
 Traduzione1
 
 Emendamento al Protocollo di Montreal
-sulle sostanze che riducono lo strato di ozono
+sulle sostanze che impoveriscono lo strato di ozono
 Adottato dalla Quarta riunione delle Parti a Copenaghen il 25 novembre 1992
 Approvato dall’Assemblea federale l’11 giugno 19962
 Ratificato con strumento depositato dalla Svizzera il 16 settembre 1996
 Entrato in vigore per la Svizzera il 15 dicembre 1996
 
-(Stato 4 agosto 2011)
+(Stato 7 marzo 2012)
 
 Art. 1
 
@@ -111,7 +111,7 @@ zero.
 
 2
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento del Prot. di Montreal del 25 nov. 1992
 
 0.814.021.2
@@ -212,7 +212,7 @@ sia Parte contraente del presente protocollo.»
 
 RS 0.814.02
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento del Prot. di Montreal del 25 nov. 1992
 
 0.814.021.2
@@ -303,7 +303,7 @@ riguarda le sostanze degli allegati B, C ed E rispettivamente.
 elencate negli allegati A, B, C ed E e, separatamente, per ciascuna sostanza:
 6
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento del Prot. di Montreal del 25 nov. 1992
 
 0.814.021.2
@@ -353,7 +353,6 @@ All’articolo 17 del protocollo sostituire alle parole «da 2A a 2E» le parole
 Protezione dell'equilibrio ecologico
 
 EE. Allegati
-
 1. Allegato C
 II seguente allegato costituisce l’allegato C del protocollo:
 Sostanze controllate
@@ -490,7 +489,7 @@ che debbono essere utilizzati ai fini del presente protocollo.
 
 0.814.021.2
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento del Prot. di Montreal del 25 nov. 1992
 
 Gruppo
@@ -642,9 +641,9 @@ alto e il valore più basso o la stima del PRO dell’isomero con il PRO più ba
 
 0.814.021.2
 
-Protezione dell'equilibrio ecologico
-
 Gruppo
+
+Protezione dell'equilibrio ecologico
 
 Sostanza
 
@@ -727,7 +726,15 @@ Bromuro di metile
 
 Gruppo I
 CH3Br
+
+10
+
+Sostanze che impoveriscono lo strato di ozono.
+Emendamento del Prot. di Montreal del 25 nov. 1992
+
 Art. 2
+
+0.814.021.2
 
 Relazione con l’emendamento del 1990
 
@@ -735,15 +742,7 @@ Nessuno Stato o organizzazione regionale di integrazione economica può deposita
 uno strumento di ratifica, accettazione, approvazione o adesione al presente emendamento senza aver precedentemente o simultaneamente depositato tale strumento
 all’emendamento adottato nella seconda riunione delle Parti, tenuta a Londra il
 29 giugno 1990.
-
-10
-
-Sostanze che riducono lo strato di ozono.
-Emendamento del Prot. di Montreal del 25 nov. 1992
-
 Art. 3
-
-0.814.021.2
 
 Entrata in vigore
 
@@ -772,7 +771,7 @@ RS 0.814.021
 
 Protezione dell'equilibrio ecologico
 
-Campo d’applicazione il 4 agosto 20116
+Campo d’applicazione il 7 marzo 20126
 Stati partecipanti
 
 Ratifica
@@ -815,9 +814,6 @@ Ceca, Repubblica
 Centrafricana, Repubblica
 Ciad
 Cile
-Cina*
-Hong Konga
-Macao
 
 17 giugno
 25 maggio
@@ -856,9 +852,6 @@ Macao
 29 maggio
 30 maggio
 14 gennaio
-22 aprile
-6 giugno
-22 aprile
 
 6
 
@@ -903,9 +896,6 @@ Entrata in vigore
 2008
 2001
 1994
-2003 A
-1997
-2003 A
 
 15 settembre
 23 agosto
@@ -944,9 +934,6 @@ Entrata in vigore
 27 agosto
 28 agosto
 14 giugno
-21 luglio
-1° luglio
-21 luglio
 
 2004
 2006
@@ -985,17 +972,15 @@ Entrata in vigore
 2008
 2001
 1994
-2003
-1997
-2003
 
-RU 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559 e 2011 3779.
+RU 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559, 2011 3779 e
+2012 1565.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 0.814.021.2
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento del Prot. di Montreal del 25 nov. 1992
 
 Stati partecipanti
@@ -1003,6 +988,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Cina*
+Hong Konga
+Macao
 Cipro
 Colombia
 Comore
@@ -1041,13 +1029,13 @@ Giordania
 Grecia
 Grenada
 Guatemala
+Guinea
 Guinea equatoriale
 Guinea-Bissau
-Guyana
-Haiti
-Honduras
-India
 
+22 aprile
+6 giugno
+22 aprile
 2 giugno
 5 agosto
 2 dicembre
@@ -1086,15 +1074,15 @@ India
 30 gennaio
 20 maggio
 21 gennaio
+28 febbraio
 11 luglio
 12 novembre
-23 luglio
-29 marzo
-24 gennaio
-3 marzo
 
 Entrata in vigore
 
+2003 A
+1997
+2003 A
 2003
 1997
 2002 A
@@ -1133,13 +1121,13 @@ Entrata in vigore
 1995
 1999 A
 2002 A
+2012 A
 2007 A
 2002 A
-1999
-2000 A
-2002
-2003 A
 
+21 luglio
+1° luglio
+21 luglio
 31 agosto 2003
 3 novembre
 2 marzo
@@ -1178,13 +1166,13 @@ Entrata in vigore
 30 aprile
 18 agosto
 21 aprile
+28 maggio
 9 ottobre
 10 febbraio
-21 ottobre
-27 giugno
-24 aprile
-1° giugno
 
+2003
+1997
+2003
 2003
 1997
 2003
@@ -1223,11 +1211,8 @@ Entrata in vigore
 1995
 1999
 2002
+2012
 2007
-2003
-1999
-2000
-2002
 2003
 13
 
@@ -1240,6 +1225,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Guyana
+Haiti
+Honduras
+India
 Indonesia
 Iran
 Iraq
@@ -1281,11 +1270,11 @@ Mongolia
 Montenegro
 Mozambico
 Myanmar
-Namibia
-Nauru
-Nicaragua
-Niger
 
+23 luglio
+29 marzo
+24 gennaio
+3 marzo
 10 dicembre
 4 agosto
 25 giugno
@@ -1327,15 +1316,15 @@ Niger
 23 ottobre
 9 settembre
 22 maggio
-28 luglio
-10 settembre
-13 dicembre
-8 ottobre
 
 14
 
 Entrata in vigore
 
+1999
+2000 A
+2002
+2003 A
 1998 A
 1997
 2008 A
@@ -1377,11 +1366,11 @@ Entrata in vigore
 2006 S
 1994 A
 2009 A
-2003
-2004 A
-1999
-1999
 
+21 ottobre
+27 giugno
+24 aprile
+1° giugno
 10 marzo
 2 novembre
 23 settembre
@@ -1423,11 +1412,11 @@ Entrata in vigore
 3 giugno
 8 dicembre
 20 agosto
-26 ottobre
-9 dicembre
-12 marzo
-6 gennaio
 
+1999
+2000
+2002
+2003
 1999
 1997
 2008
@@ -1469,14 +1458,10 @@ Entrata in vigore
 2006
 1994
 2009
-2003
-2004
-2000
-2000
 
 0.814.021.2
 
-Sostanze che riducono lo strato di ozono.
+Sostanze che impoveriscono lo strato di ozono.
 Emendamento del Prot. di Montreal del 25 nov. 1992
 
 Stati partecipanti
@@ -1484,6 +1469,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Namibia
+Nauru
+Nicaragua
+Niger
 Nigeria
 Niue
 Norvegia
@@ -1524,11 +1513,11 @@ Siria
 Slovacchia
 Slovenia
 Somalia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
 
+28 luglio
+10 settembre
+13 dicembre
+8 ottobre
 27 settembre
 22 dicembre
 3 settembre
@@ -1569,13 +1558,13 @@ Sudafrica
 8 gennaio
 13 novembre
 1° agosto
-5 giugno
-7 luglio
-2 marzo
-13 marzo
 
 Entrata in vigore
 
+2003
+2004 A
+1999
+1999
 2001
 2003 A
 1993
@@ -1616,11 +1605,11 @@ Entrata in vigore
 1998 A
 1998
 2001 A
-1995
-1997 A
-1994
-2001 A
 
+26 ottobre
+9 dicembre
+12 marzo
+6 gennaio
 26 dicembre
 23 marzo
 14 giugno
@@ -1661,11 +1650,11 @@ Entrata in vigore
 8 aprile
 11 febbraio
 30 ottobre
-3 settembre
-5 ottobre
-14 giugno
-11 giugno
 
+2003
+2004
+2000
+2000
 2001
 2004
 1994
@@ -1706,10 +1695,6 @@ Entrata in vigore
 1998
 1999
 2001
-1995
-1997
-1994
-2001
 15
 
 0.814.021.2
@@ -1721,6 +1706,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Spagna
+Sri Lanka
+Stati Uniti
+Sudafrica
 Sudan
 Suriname
 Svezia
@@ -1750,6 +1739,10 @@ Yemen
 Zambia
 Zimbabwe
 
+5 giugno
+7 luglio
+2 marzo
+13 marzo
 2 gennaio
 29 marzo
 9 agosto
@@ -1783,6 +1776,10 @@ Zimbabwe
 
 Entrata in vigore
 
+1995
+1997 A
+1994
+2001 A
 2002 A
 2006 A
 1993
@@ -1812,6 +1809,10 @@ Entrata in vigore
 2007 A
 1994
 
+3 settembre
+5 ottobre
+14 giugno
+11 giugno
 2 aprile
 27 giugno
 14 giugno
@@ -1841,6 +1842,10 @@ Entrata in vigore
 9 gennaio
 1° settembre
 
+1995
+1997
+1994
+2001
 2002
 2006
 1994

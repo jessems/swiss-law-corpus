@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 25 novembre 1992"
 lang: "fr"
-version: "2011-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20110804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20110804-fr-pdf-a.pdf"
+version: "2012-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20120307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20120307-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 11 juin 19961
 Instrument de ratification déposé par la Suisse le 16 septembre 1996
 Entré en vigueur pour la Suisse le 15 décembre 1996
 
-(Etat le 4 août 2011)
+(Etat le 7 mars 2012)
 
 Art. 1
 
@@ -56,7 +56,7 @@ RS 0.814.021
 
 0.814.021.2
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 E. Art. 2, par. 8a) et 11
 Aux par. 8a) et 11 de l’art. 2 du Protocole, remplacer, chaque fois qu’ils apparaissent, les mots: «art. 2A à 2E» par: «art. 2A à 2H».
@@ -103,7 +103,7 @@ l’annexe C n’excède pas annuellement zéro virgule cinq pour cent de la som
 
 2
 
-Substances qui appauvrissent la couche d'ozone.
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal du 25 nov. 1992
 
 0.814.021.2
@@ -165,7 +165,7 @@ cette limite d’un maximum de dix pour cent de son niveau calculé de productio
 
 0.814.021.2
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 article ne tiennent pas compte des quantités utilisées par la Partie considérée à des
 fins sanitaires et avant le transport.
@@ -203,7 +203,7 @@ Etat non Partie au présent Protocole.
 
 RS 0.814.02
 
-Substances qui appauvrissent la couche d'ozone.
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal du 25 nov. 1992
 
 0.814.021.2
@@ -248,7 +248,7 @@ est applicable aux Parties visées au présent par. 1 du présent article;
 0.814.021.2
 c)
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 en ce qui concerne l’art. 2H, de l’année de référence, des niveaux initiaux et
 des calendriers de réglementation de la consommation et de la production de
@@ -302,7 +302,7 @@ les quantités utilisées comme matières premières,
 
 les quantités détruites par des techniques approuvées par les Parties,
 
-Substances qui appauvrissent la couche d'ozone.
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal du 25 nov. 1992
 
 –
@@ -338,7 +338,7 @@ A l’art. 17 du Protocole, remplacer: «art. 2A à 2E» par: «art. 2A à 2H».
 
 0.814.021.2
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 EE. Annexes
 
@@ -475,7 +475,7 @@ le potentiel de destruction de l’ozone doivent être utilisées aux fins du Pr
 
 0.814.021.2
 
-Substances qui appauvrissent la couche d'ozone.
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal du 25 nov. 1992
 
 Groupe
@@ -629,7 +629,7 @@ inférieure à l’estimation du potentiel de l’isomère au potentiel le plus 
 
 Groupe
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Substances
 
@@ -724,7 +724,7 @@ CH3Br
 
 10
 
-Substances qui appauvrissent la couche d'ozone.
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal du 25 nov. 1992
 
 Art. 2
@@ -762,9 +762,9 @@ RS 0.814.021
 
 0.814.021.2
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
-Champ d'application le 4 août 20115
+Champ d'application le 7 mars 20125
 Etats parties
 
 Ratification
@@ -808,7 +808,6 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine*
 
 17 juin
 13 mars
@@ -846,7 +845,6 @@ Chine*
 16 mars
 31 juillet
 14 janvier
-22 avril
 
 5
 
@@ -890,7 +888,6 @@ Entrée en vigueur
 1994
 2001 A
 1994
-2003 A
 
 15 septembre
 11 juin
@@ -928,7 +925,6 @@ Entrée en vigueur
 14 juin
 29 octobre
 14 juin
-21 juillet
 
 2004
 2001
@@ -966,15 +962,14 @@ Entrée en vigueur
 1994
 2001
 1994
-2003
 
-RO 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559 et 2011 3779.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559, 2011 3779 et
+2012 1565. Une version du champ d’application mise à jour est publiée sur le site web du
+DFAE (www.dfae.admin.ch/traites).
 
 0.814.021.2
 
-Substances qui appauvrissent la couche d'ozone.
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal du 25 nov. 1992
 
 Etats parties
@@ -984,6 +979,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Chine*
 Hong Kong a
 Macao
 Chypre
@@ -1020,14 +1016,11 @@ Ghana
 Grèce
 Grenade
 Guatemala
+Guinée
 Guinée-Bissau
 Guinée équatoriale
-Guyana
-Haïti
-Honduras
-Hongrie
-Iles Cook
 
+22 avril
 6 juin
 22 avril
 2 juin
@@ -1064,16 +1057,13 @@ Iles Cook
 30 janvier
 20 mai
 21 janvier
+28 février
 12 novembre
 11 juillet
-23 juillet
-29 mars
-24 janvier
-17 mai
-22 décembre
 
 Entrée en vigueur
 
+2003 A
 1997
 2003 A
 2003
@@ -1110,14 +1100,11 @@ Entrée en vigueur
 1995
 1999 A
 2002 A
+2012 A
 2002 A
 2007 A
-1999
-2000 A
-2002
-1994 A
-2003 A
 
+21 juillet
 1er juillet
 21 juillet
 31 août
@@ -1154,14 +1141,11 @@ Entrée en vigueur
 30 avril
 18 août
 21 avril
+28 mai
 10 février
 9 octobre
-21 octobre
-27 juin
-24 avril
-15 août
-21 mars
 
+2003
 1997
 2003
 2003
@@ -1198,18 +1182,15 @@ Entrée en vigueur
 1995
 1999
 2002
+2012
 2003
 2007
-1999
-2000
-2002
-1994
-2004
+
 13
 
 0.814.021.2
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -1218,6 +1199,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guyana
+Haïti
+Honduras
+Hongrie
+Iles Cook
 Iles Marshall
 Iles Salomon
 Inde
@@ -1254,14 +1240,12 @@ Mali
 Malte
 Maroc
 Maurice
-Mauritanie
-Mexique
-Micronésie
-Moldova
-Monaco
-Mongolie
-Monténégro
 
+23 juillet
+29 mars
+24 janvier
+17 mai
+22 décembre
 24 mai
 17 août
 3 mars
@@ -1298,18 +1282,16 @@ Monténégro
 22 décembre
 28 décembre
 30 novembre
-22 juillet
-16 septembre
-27 novembre
-25 juin
-15 juin
-mars
-23 octobre
 
 14
 
 Entrée en vigueur
 
+1999
+2000 A
+2002
+1994 A
+2003 A
 1993 A
 1999 A
 2003 A
@@ -1346,14 +1328,12 @@ Entrée en vigueur
 2003
 1995 A
 1993
-2005
-1994
-2001 A
-2001 A
-1999
-1996 A
-2006 S
 
+21 octobre
+27 juin
+24 avril
+15 août
+21 mars
 14 juin
 15 novembre
 1er juin
@@ -1390,14 +1370,12 @@ Entrée en vigueur
 21 mars
 27 mars
 14 juin
-20 octobre
-15 décembre
-25 février
-23 septembre
-13 septembre
-5 juin
-3 juin
 
+1999
+2000
+2002
+1994
+2004
 1994
 1999
 2003
@@ -1434,17 +1412,10 @@ Entrée en vigueur
 2004
 1996
 1994
-2005
-1994
-2002
-2001
-1999
-1996
-2006
 
 0.814.021.2
 
-Substances qui appauvrissent la couche d'ozone.
+Substances qui appauvrissent la couche d’ozone.
 Amendement au Prot. de Montréal du 25 nov. 1992
 
 Etats parties
@@ -1454,8 +1425,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Mauritanie
+Mexique
+Micronésie
+Moldova
+Monaco
+Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -1490,16 +1466,14 @@ Guernesey
 Iles Vierges britanniques
 Jersey
 Russie
-Rwanda
-Saint-Kitts-et-Nevis
-Sainte-Lucie
-Saint-Marin
-Saint-Siège*
-Saint-Vincent-et-les
-Grenadines
-Samoa
-Sao Tomé-et-Principe
 
+22 juillet
+16 septembre
+27 novembre
+25 juin
+15 juin
+mars
+23 octobre
 9 septembre
 22 mai
 28 juillet
@@ -1534,12 +1508,16 @@ Sao Tomé-et-Principe
 30 octobre
 4 janvier
 14 décembre
-7 janvier
-8 juillet
-24 août
-23 avril
-5 mai
 
+Entrée en vigueur
+
+2005
+1994
+2001 A
+2001 A
+1999
+1996 A
+2006 S
 1994 A
 2009 A
 2003
@@ -1574,12 +1552,14 @@ Sao Tomé-et-Principe
 1995
 1995
 2005
-2004 A
-1998 A
-1999 A
-2009 A
-2008 A
 
+20 octobre
+15 décembre
+25 février
+23 septembre
+13 septembre
+5 juin
+3 juin
 8 décembre
 20 août
 26 octobre
@@ -1614,12 +1594,14 @@ Sao Tomé-et-Principe
 30 octobre
 4 avril
 14 mars
-6 avril
-6 octobre
-22 novembre
-22 juillet
-3 août
 
+2005
+1994
+2002
+2001
+1999
+1996
+2006
 1994
 2009
 2003
@@ -1654,32 +1636,12 @@ Sao Tomé-et-Principe
 1995
 1995
 2006
-2004
-1998
-1999
-2009
-2008
 
-2 décembre
-4 octobre
-19 novembre
-
-1996 A
-2001
-2001 A
-
-2 mars
-2 janvier
-17 février
-
-1997
-2002
-2002
 15
 
 0.814.021.2
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -1688,6 +1650,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Rwanda
+Saint-Kitts-et-Nevis
+Sainte-Lucie
+Saint-Marin
+Saint-Siège*
+Saint-Vincent-et-les
+Grenadines
+Samoa
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
@@ -1720,11 +1691,34 @@ Union européenne (UE)
 Uruguay
 Vanuatu
 Venezuela
-Vietnam
-Yémen
-Zambie
-Zimbabwe
 
+7 janvier
+8 juillet
+24 août
+23 avril
+5 mai
+
+2004 A
+1998 A
+1999 A
+2009 A
+2008 A
+
+6 avril
+6 octobre
+22 novembre
+22 juillet
+3 août
+
+2004
+1998
+1999
+2009
+2008
+
+2 décembre
+4 octobre
+19 novembre
 12 août
 22 mars
 27 mai
@@ -1757,19 +1751,10 @@ Zimbabwe
 3 juillet
 21 novembre
 10 décembre
-26 janvier
-23 avril
-11 octobre
-3 juin
 
-*
-
-a
-
-16
-
-Entrée en vigueur
-
+1996 A
+2001
+2001 A
 1999 A
 2005 A
 1993
@@ -1802,11 +1787,10 @@ Entrée en vigueur
 1997 A
 1994
 1997
-1994 A
-2001 A
-2007 A
-1994
 
+2 mars
+2 janvier
+17 février
 10 novembre
 20 juin
 14 juin
@@ -1839,11 +1823,10 @@ Entrée en vigueur
 1er octobre
 19 février
 10 mars
-14 juin
-22 juillet
-9 janvier
-1er septembre
 
+1997
+2002
+2002
 1999
 2005
 1994
@@ -1876,6 +1859,51 @@ Entrée en vigueur
 1997
 1995
 1998
+
+16
+
+Entrée en vigueur
+
+0.814.021.2
+
+Substances qui appauvrissent la couche d’ozone.
+Amendement au Prot. de Montréal du 25 nov. 1992
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Vietnam
+Yémen
+Zambie
+Zimbabwe
+
+26 janvier
+23 avril
+11 octobre
+3 juin
+
+*
+
+a
+
+b
+
+Entrée en vigueur
+
+1994 A
+2001 A
+2007 A
+1994
+
+14 juin
+22 juillet
+9 janvier
+1er septembre
+
 1994
 2001
 2008
@@ -1889,23 +1917,6 @@ Section des traités internationaux, 3003 Berne.
 Du 4 avril 1995 au 30 juin 1997, l’amendement était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-
-Substances qui appauvrissent la couche d'ozone.
-Amendement au Prot. de Montréal du 25 nov. 1992
-
-Etats parties
-
-b
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-0.814.021.2
-
-Entrée en vigueur
-
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, l’amendement est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997
 Pour le Royaume en Europe.
@@ -1916,4 +1927,4 @@ Pour le Royaume en Europe.
 
 18
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
