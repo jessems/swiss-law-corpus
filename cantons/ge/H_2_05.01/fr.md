@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "H 2 05.01"
 title: "Règlement d’application de la loi sur la navigation dans les eaux genevoises"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170405/fr"
+version: "2012-03-07"
+source: "https://www.lexfind.ch/tolv/170406/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30939"
 format: "pdf"
 ---
@@ -44,9 +44,7 @@ d) émettre des préavis relatifs aux installations destinées aux bateaux de la
 e) prendre toutes décisions relatives à l'usage privatif et accru du lac et des cours d'eau publics;
 f) délivrer les autorisations à bien plaire pour l'amarrage et le dépôt des bateaux dans les eaux publiques et sur le domaine public;
 g) autoriser le louage des bateaux.
-2 Le département agit notamment par l'intermédiaire de la direction générale de la nature et du paysage (1), auquel est rattachée le service des gardes de l’environnement et de la
-capitainerie(1) (ci-après : service (1)) et les gardes-ports, dont les compétences sont décrites dans le règlement d'application de la loi sur l'organisation de la direction générale de la
-nature et du paysage (1), du 25 juin 2003.
+2 Le département agit notamment par l'intermédiaire de la direction générale de la nature et du paysage à laquelle est rattaché le service de la capitainerie (ci-après : service). (7)
 Art. 4 Ports
 1 Un port est une portion du territoire affectée à l'amarrage des bateaux, y compris les constructions et installations nécessaires à cet effet, ainsi que les dépendances telles que terrepleins, emplacements pour le stationnement d'embarcations hors eau et des planches à voile, les accès, les aires d'hivernage et d'estivage.
 2 En font également partie les zones habituelles de mouillage, les zones matérialisées par des digues et les endroits munis d'épuisoirs.
@@ -87,9 +85,11 @@ Art. 11 Places d'amarrage et places à terre
 3 Les autorisations sont délivrées « à bien plaire » par le service (1); les conditions d'usage sont définies dans des directives. (2)
 4 Les places d'amarrage et les places à terre sont attribuées en fonction des caractéristiques des bateaux (longueur, largeur, tirant d'eau, tirant d'air et poids), ainsi qu'en considération
 de la compatibilité des dimensions des bateaux avec les caractéristiques des ports genevois.(3)
+5 La procédure et les critères d'attribution sont précisés dans une directive édictée par le service et accessible au public. (7)
 Art. 12 Conditions de délivrance des autorisations
 1 Les autorisations sont délivrées aux conditions suivantes :
-a) le détenteur doit être domicilié dans le canton de Genève; (2)
+a) le détenteur doit être domicilié dans le canton de Genève. Le service peut accorder des dérogations, en particulier en cas de déménagement en dehors du canton; le service
+édicte une directive en la matière, accessible au public;(7)
 b) il doit fournir au service les caractéristiques du bateau (longueur, largeur, tirant d'eau, tirant d'air et poids); (2)
 c) le bateau doit être immatriculé dans le canton de Genève;
 
@@ -114,8 +114,7 @@ d'amarrage et ne pas créer de gêne à la navigation.
 2 Les utilisateurs veillent au bon état de leur matériel et signalent au service (1) les défectuosités qu'ils pourraient constater sur le matériel d'amarrage fourni par l'Etat.
 Art. 15 Pare-battages
 1 Les bateaux amarrés doivent être équipés de pare-battages en nombre suffisant et de dimensions en rapport avec celles des embarcations. L'usage de pneus comme pare-battages
-est interdit.
-2 Les pare-battages doivent assurer une réelle protection avec les embarcations voisines.
+est interdit.2 Les pare-battages doivent assurer une réelle protection avec les embarcations voisines.
 Art. 16 Usage et entretien des places d’amarrage et des places à terre (2)
 1 Les détenteurs de bateaux doivent maintenir en parfait état de propreté les emplacements qu'ils sont autorisés à occuper à terre. Ils veillent à ne pas polluer les eaux.
 2 Les bateaux au bénéfice d'une place à terre doivent être entreposés sur un ber ou une remorque prévue à cet effet. Les bers et remorques doivent être maintenus en parfait état
@@ -159,10 +158,7 @@ c) chaînes et corps-morts fournis et placés par l'Etat, par an
 
 409 F
 
-d) chaînes et corps-morts, ainsi que tout autre point d'amarrage, fournis et placés par un particulier, par an
-
-206 F
-
+d) chaînes et corps-morts, ainsi que tout autre point d'amarrage, fournis et placés par un particulier, par an 206 F
 e) place à terre
 
 275 F
@@ -191,8 +187,8 @@ Art. 20 Navigateurs de passage
 3 Un navigateur de passage ne peut séjourner plus de trois nuitées par mois dans les ports disposant de places pour les visiteurs.
 Art. 21 Interdiction de monter sur les bateaux
 1 Il est interdit à toute personne non autorisée par le propriétaire ou le détenteur de monter à bord du bateau d’autrui, de le déplacer ou de le détacher, si ce n’est pour porter secours.
-
 2 Les services officiels peuvent cependant monter à bord ou déplacer une embarcation dans le cadre de leurs fonctions.
+
 Art. 22 Entretien des bateaux
 1 Les bateaux dont le détenteur est au bénéfice d'une autorisation d'amarrage ou de dépôt sur le domaine public doivent être maintenus en permanence en parfait état d’entretien et de
 propreté.
@@ -268,9 +264,9 @@ Chapitre IX Dispositions finales et transitoires
 Art. 39 Clause abrogatoire
 Sont abrogés :
 a) le règlement d’application de la loi sur la navigation dans les eaux genevoises, du 14 juin 1993;
-
 b) le règlement instituant une commission des ports, du 3 mars 1964.
 Art. 40 Entrée en vigueur
+
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
 RSG
@@ -299,11 +295,13 @@ Entrée en vigueur
 10.03.2010
 18.05.2010
 19.10.2011
+29.02.2012
 
 29.01.2009
 01.06.2010
 18.05.2010
 01.01.2011
+07.03.2012
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (3/2, 11/2, 12/1b, 12/1e, 12/1f, 12/2, 13/2, 13/4, 14/2, 17/1, 20/2, 25/2, 29)
@@ -315,3 +313,4 @@ n.t. : 11/4, 12/1a, 12/1b, 12/1g, 12/1h, 16 (note), 16/2, 18, 19/a
 4. n.t. : 6/1
 5. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2, 3 (note), 3/1, 31, 32/1, 34/1)
 6. n.t. : 19
+7. n. :11/5; n.t. : 3/2, 12/1a
