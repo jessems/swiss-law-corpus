@@ -4,8 +4,8 @@ sr: "0.814.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/142"
 title: "Convenzione del 17 marzo 1992 sugli effetti transfrontalieri degli incidenti industriali (con all.)"
 lang: "it"
-version: "2008-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20080825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20080825-it-pdf-a.pdf"
+version: "2012-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20120307/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20120307-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 10 marzo 19992
 Ratificato con strumenti depositati dalla Svizzera il 21 maggio 1999
 Entrato in vigore per la Svizzera il 19 aprile 2000
 
-(Stato 25 agosto 2008)
+(Stato 7 marzo 2012)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -587,7 +587,8 @@ presentazione della controversia alla Corte internazionale di Giustizia;
 
 b)
 
-arbitrato, secondo la procedura esposta all’Annesso XIII della presente Convenzione.
+arbitrato, secondo la procedura esposta all’Annesso XIII della presente
+Convenzione.
 
 3. Qualora le Parti alla controversia abbiano accettato entrambi i mezzi di soluzione
 delle controversie di cui al paragrafo 2 del presente articolo, la controversia potrà
@@ -792,7 +793,7 @@ Fatto a Helsinki, il diciassette marzo millenovecentonovantadue.
 
 Effetti transfrontalieri degli incidenti industriali
 
-Campo d'applicazione il 25 agosto 20085
+Campo d'applicazione il 7 marzo 20125
 Stati partecipanti
 
 Ratifica
@@ -807,7 +808,6 @@ Belgio
 Bulgaria
 Ceca, Repubblica
 Cipro
-Comunità europea (CE/UE/CEE)*
 Croazia
 Danimarcaa
 Estonia
@@ -820,8 +820,10 @@ Kazakstan
 Lettonia
 Lituania
 Lussemburgo
+Macedonia
 Moldova
 Monaco
+Montenegro
 Norvegia
 Paesi Bassi* b
 Polonia
@@ -829,10 +831,12 @@ Portogallo
 Regno Unito
 Romania
 Russia
+Serbia*
 Slovacchia
 Slovenia
 Spagna
 Svezia
+Svizzera
 
 5 gennaio
 21 febbraio
@@ -843,7 +847,6 @@ Svezia
 12 maggio
 12 giugno
 31 agosto
-24 aprile
 20 gennaio
 28 marzo
 17 maggio
@@ -856,8 +859,10 @@ Svezia
 29 giugno
 2 novembre
 8 agosto
+2 marzo
 4 gennaio
 28 agosto
+19 maggio
 1° aprile
 6 novembre
 8 settembre
@@ -865,10 +870,12 @@ Svezia
 5 agosto
 22 maggio
 1° febbraio
+31 luglio
 9 settembre
 13 maggio
 16 maggio
 22 settembre
+21 maggio
 
 5
 
@@ -883,7 +890,6 @@ Entrata in vigore
 1995
 2000 A
 2005 A
-1998
 2000 A
 2001
 2000
@@ -896,8 +902,10 @@ Entrata in vigore
 2004
 2000
 1994
+2010 A
 1994 A
 2001 A
+2009 A
 1993
 2006
 2003
@@ -905,9 +913,11 @@ Entrata in vigore
 2002
 2003 A
 1994
+2009 A
 2003 A
 2002 A
 1997
+1999
 1999
 
 19 aprile
@@ -920,7 +930,6 @@ Entrata in vigore
 10 settembre
 29 novembre
 19 aprile
-19 aprile
 26 giugno
 15 agosto
 19 aprile
@@ -932,8 +941,10 @@ Entrata in vigore
 27 settembre
 1° febbraio
 19 aprile
+31 maggio
 19 aprile
 26 novembre
+17 agosto
 19 aprile
 4 febbraio
 7 dicembre
@@ -941,8 +952,10 @@ Entrata in vigore
 3 novembre
 20 agosto
 19 aprile
+29 ottobre
 8 dicembre
 11 agosto
+19 aprile
 19 aprile
 19 aprile
 
@@ -956,7 +969,6 @@ Entrata in vigore
 2000
 2005
 2000
-2000
 2001
 2000
 2000
@@ -968,8 +980,10 @@ Entrata in vigore
 2004
 2001
 2000
+2010
 2000
 2001
+2009
 2000
 2007
 2003
@@ -977,13 +991,16 @@ Entrata in vigore
 2002
 2003
 2000
+2009
 2003
 2002
+2000
 2000
 2000
 
+RU 2005 1093, 2008 4495 e 2012 1571.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 15
 
@@ -996,11 +1013,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Svizzera
 Ungheria*
+Unione Europea*
 
-21 maggio
 2 giugno
+24 aprile
 
 *
 
@@ -1011,8 +1028,8 @@ b
 
 Entrata in vigore
 
-1999
 1994
+1998
 
 19 aprile
 19 aprile
@@ -1023,7 +1040,7 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
 può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 La Conv. non è applicabile alle Isole Färöer né alla Groenlandia.
 Per il Regno in Europa.
