@@ -4,8 +4,8 @@ sr: "0.814.290"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016"
 title: "Internationales Übereinkommen von 1990 vom 30. November 1990 über Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet der Ölverschmutzung (mit Anlage)"
 lang: "de"
-version: "2008-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20080709/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20080709-de-pdf-a.pdf"
+version: "2012-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/1016_1016_1016/20120307/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-1016_1016_1016-20120307-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Dezember 19952
 Schweizerische Beitrittsurkunde hinterlegt am 4. Juli 1996
 In Kraft getreten für die Schweiz am 4. Oktober 1996
 
-(Stand am 26. September 2008)
+(Stand am 7. März 2012)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der Notwendigkeit, die menschliche Umwelt im Allgemeinen und
@@ -100,8 +100,8 @@ derzeit im Staatsdienst stehen und ausschliesslich anderen als Handelszwecken di
 SR 0.814.291
 [AS 1998 1046. 1999 740]
 
-Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
-der Ölverschmutzung – Übereink.
+Vorsorge, Bekämpfung und Zusammenarbeit
+auf dem Gebiet der Ölverschmutzung. Übereink.
 
 0.814.290
 
@@ -216,8 +216,8 @@ Luftfahrzeuge und anderen zuständigen Dienststellen oder Bediensteten an,
 der zuständigen innerstaatlichen Behörde beziehungsweise dem nächstgelegenen Küstenstaat unverzüglich jedes beobachtete Vorkommnis auf See, in
 einem Seehafen oder in einer Ölumschlaganlage, bei dem Öl ins Meer gelangt, oder das Vorhandensein von Öl im Meer zu melden;
 
-Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
-der Ölverschmutzung – Übereink.
+Vorsorge, Bekämpfung und Zusammenarbeit
+auf dem Gebiet der Ölverschmutzung. Übereink.
 
 e)
 
@@ -323,8 +323,8 @@ a)
 
 den Sitz, die Fernmeldeanschlüsse und gegebenenfalls die Zuständigkeitsbereiche der in Absatz 1 Buchstabe a genannten Behörden und sonstigen Stellen;
 
-Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
-der Ölverschmutzung – Übereink.
+Vorsorge, Bekämpfung und Zusammenarbeit
+auf dem Gebiet der Ölverschmutzung. Übereink.
 
 0.814.290
 
@@ -426,8 +426,8 @@ Die Vertragsparteien bemühen sich um den Abschluss zwei- oder mehrseitiger
 
 8
 
-Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
-der Ölverschmutzung – Übereink.
+Vorsorge, Bekämpfung und Zusammenarbeit
+auf dem Gebiet der Ölverschmutzung. Übereink.
 
 Art. 11
 
@@ -548,8 +548,8 @@ Eine Änderung eines Anhangs gilt nach Ablauf eines vom Ausschuss
 für den Schutz der Meeresumwelt zur Zeit der Beschlussfassung über
 die Änderung festzusetzenden Zeitabschnitts, der mindestens zehn Monate betragen muss, als angenommen, sofern nicht innerhalb dieser Zeit
 
-Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
-der Ölverschmutzung – Übereink.
+Vorsorge, Bekämpfung und Zusammenarbeit
+auf dem Gebiet der Ölverschmutzung. Übereink.
 
 0.814.290
 
@@ -658,8 +658,8 @@ bezeichneten längeren Zeitabschnitts wirksam.
 
 12
 
-Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
-der Ölverschmutzung – Übereink.
+Vorsorge, Bekämpfung und Zusammenarbeit
+auf dem Gebiet der Ölverschmutzung. Übereink.
 
 Art. 18
 
@@ -739,8 +739,8 @@ Rechtes und des Völkerrechts wiederzuerlangen. Hierbei sind das Internationale
 Übereinkommen von 1969 über die zivilrechtliche Haftung für Ölverschmutzungsschäden und das Internationale Übereinkommen von 1971 über die Errichtung eines
 14
 
-Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
-der Ölverschmutzung – Übereink.
+Vorsorge, Bekämpfung und Zusammenarbeit
+auf dem Gebiet der Ölverschmutzung. Übereink.
 
 0.814.290
 
@@ -753,7 +753,7 @@ spätere Änderungen dieser Übereinkommen besonders zu beachten.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 26. September 200810
+Geltungsbereich am 7. März 201210
 Vertragsstaaten
 
 Ratifikation
@@ -770,6 +770,7 @@ Australien
 Bahamas
 Bangladesch
 Brasilien
+Benin
 Bulgarien
 Chile
 China
@@ -787,6 +788,7 @@ Finnland
 Frankreich
 Gabun
 Georgien
+Ghana
 Griechenland
 Guinea
 Guyana
@@ -796,9 +798,6 @@ Irland
 Island
 Israel
 Italien
-Jamaika
-Japan
-Jordanien
 
 29. Juni
 2. Januar
@@ -811,6 +810,7 @@ Jordanien
 4. Oktober
 23. Juli
 21. Juli
+5. Februar
 5. April
 15. Oktober
 30. März
@@ -832,6 +832,7 @@ Inkrafttreten
 2001 B
 2004 B
 1998
+2010 B
 2001 B
 1997 B
 1998 B
@@ -859,6 +860,8 @@ Inkrafttreten
 2005 B
 20. Februar
 1996 B
+2. Juni
+2010
 7. März
 1995
 2. Oktober
@@ -875,11 +878,6 @@ Inkrafttreten
 1999
 2. März
 1999
-8. September 2000 B
-17. Oktober
-1995 B
-14. April
-2004 B
 
 13. Mai
 1995
@@ -903,6 +901,8 @@ Inkrafttreten
 2004
 21. Oktober
 1998
+5. Mai
+2010
 5. Juli
 2001
 15. Januar
@@ -936,6 +936,7 @@ Inkrafttreten
 2005
 20. Mai
 1996
+2. September 2010
 7. Juni
 1995
 2. Januar
@@ -954,19 +955,15 @@ Inkrafttreten
 1999
 2. Juni
 1999
-8. Dezember 2000
-17. Januar
-1996
-14. Juli
-2004
 
+AS 1998 1029, 2003 2448, 2005 1671, 2008 23 4135 und 2012 1575.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.814.290
 
-Vorsorge, Bekämpfung und Zusammenarbeit auf dem Gebiet
-der Ölverschmutzung – Übereink.
+Vorsorge, Bekämpfung und Zusammenarbeit
+auf dem Gebiet der Ölverschmutzung. Übereink.
 
 Vertragsstaaten
 
@@ -975,6 +972,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Jamaika
+Japan
+Jordanien
+Kamerun
 Kanada
 Kap Verde
 Katar
@@ -982,9 +983,9 @@ Kenia
 Kolumbien
 Komoren
 Kongo (Brazzaville)
-Kongo (Kinshasa)
 Korea (Süd-)
 Kroatien
+Kuba
 Lettland
 Libanon
 Liberia
@@ -1003,23 +1004,24 @@ Mosambik
 Namibia
 Neuseeland
 Niederlande a
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Nigeria
 Norwegen
 Oman
 Pakistan
+Palau
 Peru
 Polen
-Portugal
-Rumänien
-St. Lucia
-Samoa
-Schweden
-Schweiz
-Senegal
-Seychellen
-Sierra Leone
-Singapur
 
+8. September 2000 B
+17. Oktober 1995 B
+14. April
+2004 B
+18. September 2009 B
 7. März
 1994 B
 4. Juli
@@ -1033,14 +1035,16 @@ Singapur
 5. Januar
 2000 B
 7. Dezember 2004 B
-7. September 2004 B
 9. November 1999 B
 12. Januar
 1998 B
+10. April
+2008 B
 30. November 2001 B
 30. März
 2005
-5. Oktober 1995 B
+5. Oktober
+1995 B
 18. Juni
 2004 B
 23. Dezember 2002
@@ -1064,38 +1068,16 @@ Singapur
 2. Juli
 1999 B
 1. Dezember 1994
-25. Mai
-1993 B
-8. März
-1994
-26. Juni
-2008 B
-21. Juli
-1993 B
-24. April
-2002
-12. Juni
-2003
-27. Februar
-2006 B
-17. November 2000 B
-20. Mai
-2004 B
-18. Mai
-2004 B
-30. März
-1992
-4. Juli
-1996 B
-24. März
-1994
-26. Juni
-1992 B
-10. März
-2008 B
-10. März
-1999 B
+13. Oktober
+2006
+10. Oktober 2010
 
+8. Dezember 2000
+17. Januar
+1996
+14. Juli
+2004
+18. Dezember 2009
 13. Mai
 1995
 4. Oktober
@@ -1108,11 +1090,12 @@ Singapur
 5. April
 2000
 7. Dezember 2004
-7. September 2005
 9. Februar
 2000
 12. April
 1998
+10. Juli
+2008
 28. Februar
 2002
 30. Juni
@@ -1147,6 +1130,33 @@ Singapur
 1999
 13. Mai
 1995
+13. Oktober
+2006
+10. Oktober
+2010
+
+10. Oktober
+2010
+10. Oktober
+2010
+25. Mai
+1993 B
+8. März
+1994
+26. Juni
+2008 B
+21. Juli
+1993 B
+29. September 2011 B
+24. April
+2002
+12. Juni
+2003
+
+10. Oktober
+2010
+10. Oktober
+2010
 13. Mai
 1995
 13. Mai
@@ -1154,29 +1164,10 @@ Singapur
 26. September 2008
 13. Mai
 1995
+29. Dezember 2011
 24. Juli
 2002
 12. September 2003
-27. Mai
-2006
-17. Februar
-2001
-20. August
-2004
-18. August
-2004
-13. Mai
-1995
-4. Oktober
-1996
-13. Mai
-1995
-13. Mai
-1995
-10. Juni
-2008
-10. Juni
-1999
 17
 
 0.814.290
@@ -1190,9 +1181,22 @@ Beitritt (B)
 
 Inkrafttreten
 
+Portugal
+Rumänien
+Russland
+St. Lucia
+Samoa
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Seychellen
+Sierra Leone
+Singapur
 Slowenien
 Spanien
 St. Kitts und Nevis
+Südafrika
 Syrien
 Tansania
 Thailand
@@ -1207,11 +1211,35 @@ Vereinigte Staaten
 Vereinigtes Königreich
 Insel Man
 
+27. Februar
+2006 B
+17. November 2000 B
+18. September 2009 B
+20. Mai
+2004 B
+18. Mai
+2004 B
+30. Juli
+2009 B
+30. März
+1992
+4. Juli
+1996 B
+24. März
+1994
+26. Juni
+1992 B
+10. März
+2008 B
+10. März
+1999 B
 31. Mai
 2001 B
 12. Januar
 1994
 7. Oktober 2004 B
+4. Juli
+2008 B
 14. März
 2003
 16. Mai
@@ -1235,12 +1263,37 @@ Insel Man
 16. Mai
 2003
 
+27. Mai
+2006
+17. Februar
+2001
+18. Dezember 2009
+20. August
+2004
+18. August
+2004
+30. Oktober
+2009
+13. Mai
+1995
+4. Oktober
+1996
+13. Mai
+1995
+13. Mai
+1995
+10. Juni
+2008
+10. Juni
+1999
 31. August
 2001
 13. Mai
 1995
 7. Januar
 2005
+4. Oktober
+2008
 14. Juni
 2003
 16. August
