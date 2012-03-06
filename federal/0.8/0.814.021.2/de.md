@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 25. November 1992"
 lang: "de"
-version: "2011-08-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20110804/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20110804-de-pdf-a.pdf"
+version: "2012-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20120307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20120307-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 15. Dezember 1996
 
-(Stand am 4. August 2011)
+(Stand am 7. März 2012)
 
 Art. 1
 
@@ -758,7 +758,7 @@ SR 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 4. August 20116
+Geltungsbereich am 7. März 20126
 Vertragsstaaten
 
 Ratifikation
@@ -942,9 +942,8 @@ Côte d’Ivoire
 
 12
 
-AS 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559 und 2011 3779.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559, 2011 3779 und
+2012 1565. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
 
@@ -978,6 +977,7 @@ Ghana
 Grenada
 Griechenland
 Guatemala
+Guinea
 Guinea-Bissau
 Guyana
 Haiti
@@ -1036,6 +1036,8 @@ Katar
 1995
 21. Januar
 2002 B
+28. Februar
+2012 B
 12. November 2002 B
 23. Juli
 1999
@@ -1121,6 +1123,8 @@ Katar
 1995
 21. April
 2002
+28. Mai
+2012
 10. Februar
 2003
 21. Oktober
@@ -1162,7 +1166,6 @@ Katar
 26. September 2011
 21. April
 1996
-
 13
 
 0.814.021.2
