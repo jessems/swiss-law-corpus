@@ -4,8 +4,8 @@ sr: "0.814.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/142"
 title: "Convention du 17 mars 1992 sur les effets transfrontières des accidents industriels (avec annexes)"
 lang: "fr"
-version: "2008-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20080825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20080825-fr-pdf-a.pdf"
+version: "2012-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20120307/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20120307-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,8 +19,7 @@ Conclue à Helsinki, le 17 mars 1992
 Approuvée par l’Assemblée fédéral le 10 mars 19991
 Instrument de ratification suisse déposé le 21 mai 1999
 Entrée en vigueur pour la Suisse le 19 avril 2000
-
-(Etat le 25 août 2008)
+(Etat le 17 mars 2012)
 
 Préambule
 Les Parties à la présente Convention,
@@ -45,8 +44,6 @@ Réunion de Vienne des représentants des Etats participant à la CSCE et les r�
 de la Réunion de Sofia sur la protection de l’environnement de la CSCE, ainsi que
 les activités et mécanismes pertinents du Programme des Nations Unies pour
 l’environnement (PNUE), notamment le programme APPEL, de l’Organisation
-internationale du Travail (OIT), en particulier le Recueil de directives pratiques sur
-
 RO 2005 1079; FF 1998 4791
 1
 RO 2005 1077
@@ -55,8 +52,9 @@ RO 2005 1077
 
 0.814.04
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
+internationale du Travail (OIT), en particulier le Recueil de directives pratiques sur
 la prévention des accidents industriels majeurs, et d’autres organisations internationales compétentes,
 considérant les dispositions pertinentes de la Déclaration de la Conférence des Nations Unies sur l’environnement et en particulier le Principe 21 selon lequel les Etats
 ont, conformément à la Charte des Nations Unies2 et aux principes du droit international, le droit souverain d’exploiter leurs propres ressources selon leur politique
@@ -103,17 +101,17 @@ le terme «effets» désigne toute conséquence nocive directe ou indirecte, imm
 i) les êtres humains, la flore et la faune,
 ii) les sols, l’eau, l’air et le paysage,
 iii) l’interaction entre les facteurs visés aux al. i et ii,
-iv) les biens matériels et le patrimoine culturel, y compris les monuments
-historiques;
 
 RS 0.120
-Le texte des annexes n’est publié ni au RO, ni au RS. Des tirés à part peuvent être obtenus
+Le texte des annexes n’est publié ni au RO ni au RS. Des tirés à part peuvent être obtenus
 auprès de l’Office fédéral de l’environnement, des forêts et du paysage, 3003 Berne.
 
 Effets transfrontières des accidents industriels
 
 0.814.04
 
+iv) les biens matériels et le patrimoine culturel, y compris les monuments
+historiques;
 d)
 
 l’expression «effets transfrontières» désigne des effets graves se produisant
@@ -185,17 +183,15 @@ f)
 aux accidents causés par des activités dans le milieu marin, y compris
 l’exploration ou l’exploitation des fonds marins;
 
-g)
-
-aux déversements d’hydrocarbures ou d’autres substances nocives en mer.
-
 3
 
 0.814.04
+g)
 Art. 3
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
+aux déversements d’hydrocarbures ou d’autres substances nocives en mer.
 Dispositions générales
 
 1. Les Parties, compte tenu des efforts déjà faits aux niveaux national et international, prennent les dispositions appropriées et coopèrent dans le cadre de la présente
@@ -229,15 +225,16 @@ Convention, à moins que les Parties concernées ne conviennent d’une autre m�
 pour régler la question.
 3. En ce qui concerne les activités dangereuses, proposées ou existantes, les Parties
 appliquent les procédures décrites à l’Annexe III de la présente Convention.
-4. Lorsqu’une activité dangereuse fait l’objet d’une évaluation de l’impact sur
-l’environnement conformément à la Convention sur l’évaluation de l’impact sur
-l’environnement dans un contexte transfrontière et lorsque cette évaluation comprend notamment une évaluation des effets transfrontières d’accidents industriels
+
 4
 
 Effets transfrontières des accidents industriels
 
 0.814.04
 
+4. Lorsqu’une activité dangereuse fait l’objet d’une évaluation de l’impact sur
+l’environnement conformément à la Convention sur l’évaluation de l’impact sur
+l’environnement dans un contexte transfrontière et lorsque cette évaluation comprend notamment une évaluation des effets transfrontières d’accidents industriels
 résultant de l’activité dangereuse qui est exercée conformément aux dispositions de
 la présente Convention, la décision définitive prise aux fins de la Convention sur
 l’évaluation de l’impact sur l’environnement dans un contexte transfrontière remplit
@@ -274,20 +271,20 @@ zones susceptibles d’être touchées par les effets transfrontières d’un ac
 risques. En élaborant et en instituant ces politiques les Parties devraient prendre en
 considération les éléments énumérés à l’Annexe V, par. 2, al. 1 à 8, et à l’Annexe VI
 de la présente Convention.
+
+5
+
+0.814.04
 Art. 8
+
+Protection de l’équilibre écologique
 
 Préparation aux situations d’urgence
 
 1. Les Parties prennent des mesures appropriées pour organiser la préparation aux
 situations d’urgence et maintenir un état de préparation satisfaisant afin de pouvoir
 faire face aux accidents industriels. Les Parties veillent à ce que des mesures de préparation soient prises pour atténuer les effets transfrontières de tels accidents, les
-mesures à prendre sur le site étant du ressort des exploitants. Les mesures qui peu5
-
-0.814.04
-
-Protection de l'équilibre écologique
-
-vent être prises comprennent, entre autres, celles mentionnées à l’Annexe VII de la
+mesures à prendre sur le site étant du ressort des exploitants. Les mesures qui peuvent être prises comprennent, entre autres, celles mentionnées à l’Annexe VII de la
 présente Convention. En particulier, les Parties concernées s’informent mutuellement de leurs plans d’urgence.
 2. La Partie d’origine veille, en ce qui concerne les activités dangereuses, à
 l’élaboration et à l’application de plans d’urgence sur le site, y compris de mesures
@@ -315,17 +312,16 @@ et de préparation, et veille à ce que la possibilité offerte au public de la 
 3. Les Parties, conformément à leur système juridique et sur la base de la réciprocité
 si elles le désirent, accordent aux personnes physiques et morales qui pâtissent ou
 sont susceptibles de pâtir des effets transfrontières d’un accident industriel survenant
-sur le territoire d’une Partie l’accès, dans des conditions équivalentes, aux procédures administratives et judiciaires pertinentes que peuvent mettre en oeuvre les personnes relevant de leur propre juridiction, en leur offrant notamment la possibilité
-d’intenter une action en justice et de faire appel d’une décision portant atteinte à
-leurs droits, et leur assurent un traitement équivalent dans le cadre de ces procédures.
-
-6
+sur le territoire d’une Partie l’accès, dans des conditions équivalentes, aux procédures administratives et judiciaires pertinentes que peuvent mettre en oeuvre les per6
 
 Effets transfrontières des accidents industriels
 
-Art. 10
-
 0.814.04
+
+sonnes relevant de leur propre juridiction, en leur offrant notamment la possibilité
+d’intenter une action en justice et de faire appel d’une décision portant atteinte à
+leurs droits, et leur assurent un traitement équivalent dans le cadre de ces procédures.
+Art. 10
 
 Systèmes de notification des accidents industriels
 
@@ -364,15 +360,15 @@ pourrait fournir et les conditions d’octroi de cette assistance.
 convenue en application du par. 1 du présent article, y compris, s’il y a lieu, des mesures visant à limiter autant que possible les conséquences et les effets de l’accident
 industriel, et pour fournir une assistance de caractère général. Si les arrangements
 entre les Parties concernant l’octroi d’une assistance mutuelle ne sont pas régis par
-des accords bilatéraux ou multilatéraux, l’assistance est fournie conformément à
-l’Annexe X de la présente Convention, à moins que les Parties n’en conviennent autrement.
-
 7
 
 0.814.04
-Art. 13
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
+
+des accords bilatéraux ou multilatéraux, l’assistance est fournie conformément à
+l’Annexe X de la présente Convention, à moins que les Parties n’en conviennent autrement.
+Art. 13
 
 Responsabilité
 
@@ -425,10 +421,6 @@ Autorités compétentes et points de contact
 
 1. Chaque Partie désigne ou établit une ou plusieurs autorités compétentes aux fins
 de la présente Convention.
-2. Sans préjudice des autres arrangements conclus au niveau bilatéral ou multilatéral, chaque Partie désigne ou établit un point de contact aux fins de la notification
-des accidents industriels prévue à l’art. 10 et un point de contact aux fins de
-l’assistance mutuelle prévue à l’art. 12. Il serait préférable que le point de contact
-désigné soit le même dans les deux cas.
 
 8
 
@@ -436,6 +428,10 @@ Effets transfrontières des accidents industriels
 
 0.814.04
 
+2. Sans préjudice des autres arrangements conclus au niveau bilatéral ou multilatéral, chaque Partie désigne ou établit un point de contact aux fins de la notification
+des accidents industriels prévue à l’art. 10 et un point de contact aux fins de
+l’assistance mutuelle prévue à l’art. 12. Il serait préférable que le point de contact
+désigné soit le même dans les deux cas.
 3. Chaque Partie, dans un délai de trois mois à compter de la date à laquelle la présente Convention entre en vigueur à son égard, informe les autres Parties, par
 l’intermédiaire du secrétariat visé à l’art. 20, de l’organe (ou des organes) qu’elle a
 désigné(s) pour faire fonction de point(s) de contact et d’autorité(s) compétente(s).
@@ -483,14 +479,13 @@ e)
 à sa première réunion, étudie le règlement intérieur de ses réunions et
 l’adopte par consensus.
 
-3. Dans l’exercice de ses fonctions, la Conférence des Parties coopère aussi, lorsqu’elle le juge utile, avec les autres organisations internationales compétentes.
-
 9
 
 0.814.04
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
+3. Dans l’exercice de ses fonctions, la Conférence des Parties coopère aussi, lorsqu’elle le juge utile, avec les autres organisations internationales compétentes.
 4. A sa première réunion, la Conférence des Parties établit un programme de travail
 en tenant compte notamment des éléments mentionnés à l’Annexe XII de la présente
 Convention. En outre, la Conférence des Parties décide de la méthode de travail et
@@ -521,6 +516,9 @@ Art. 20
 Secrétariat
 
 Le Secrétaire exécutif de la Commission économique pour l’Europe exerce les fonctions de secrétariat suivantes:
+
+10
+
 a)
 
 il convoque et prépare les réunions des Parties;
@@ -533,7 +531,11 @@ c)
 
 il s’acquitte des autres fonctions que les Parties peuvent lui assigner.
 
+Effets transfrontières des accidents industriels
+
 Art. 21
+
+0.814.04
 
 Règlement des différends
 
@@ -541,12 +543,6 @@ Règlement des différends
 à l’application de la présente Convention, ces Parties recherchent une solution par
 voie de négociation ou par toute autre méthode de règlement des différends qu’elles
 jugent acceptable.
-10
-
-Effets transfrontières des accidents industriels
-
-0.814.04
-
 2. Lorsqu’elle signe, ratifie, accepte, approuve la présente Convention ou y adhère,
 ou à tout autre moment par la suite, une Partie peut signifier par écrit au Dépositaire
 que, pour les différends qui n’ont pas été réglés conformément au par. 1 du présent
@@ -588,13 +584,12 @@ Accords bilatéraux et multilatéraux
 de la présente Convention, continuer d’appliquer les accords bilatéraux ou multilatéraux ou les autres arrangements en vigueur ou en conclure de nouveaux.
 2. Les dispositions de la présente Convention ne portent pas atteinte au droit des
 Parties de prendre, en vertu d’un accord bilatéral ou multilatéral s’il y a lieu, des mesures plus rigoureuses que celles requises par la présente Convention.
-
 11
 
 0.814.04
 Art. 25
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Statut des Annexes
 
@@ -704,7 +699,7 @@ Convention. En outre, ces organisations informent le Dépositaire de toute modif
 0.814.04
 Art. 30
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Entrée en vigueur
 
@@ -749,7 +744,7 @@ Fait à Helsinki, le dix-sept mars mil neuf cent quatre-vingt-douze.
 
 Effets transfrontières des accidents industriels
 
-Champ d'application le 25 août 20084
+Champ d'application le 17 mars 20124
 Etats parties
 
 Ratification
@@ -764,10 +759,8 @@ Bélarus
 Belgique
 Bulgarie
 Chypre
-Communauté européenne
-(CE/UE/CEE)*
 Croatie
-Danemarka
+Danemark a
 Espagne
 Estonie
 Finlande
@@ -779,8 +772,10 @@ Kazakhstan
 Lettonie
 Lituanie
 Luxembourg
+Macédoine
 Moldova
 Monaco
+Monténégro
 Norvège
 Pays-Bas* b
 Pologne
@@ -791,6 +786,9 @@ Royaume-Uni
 Russie
 Slovaquie
 Slovénie
+Union européenne*
+Serbie*
+Suède
 
 5 janvier
 9 septembre
@@ -801,38 +799,6 @@ Slovénie
 6 avril
 12 mai
 31 août
-
-1994
-1998
-1997 A
-1999
-2004 A
-2003 A
-2006
-1995
-2005 A
-
-19 avril
-19 avril
-19 avril
-19 avril
-14 septembre
-23 septembre
-5 juillet
-19 avril
-29 novembre
-
-2000
-2000
-2000
-2000
-2004
-2003
-2006
-2000
-2005
-
-24 avril
 20 janvier
 28 mars
 16 mai
@@ -846,8 +812,10 @@ Slovénie
 29 juin
 2 novembre
 8 août
+2 mars
 4 janvier
 28 août
+19 mai
 1er avril
 6 novembre
 8 septembre
@@ -858,8 +826,23 @@ Slovénie
 1er février
 9 septembre
 13 mai
+24 avril
+31 juillet
+22 septembre
 
+4
+
+Entrée en vigueur
+
+1994
 1998
+1997 A
+1999
+2004 A
+2003 A
+2006
+1995
+2005 A
 2000 A
 2001
 1997
@@ -873,8 +856,10 @@ Slovénie
 2004
 2000
 1994
+2010 A
 1994 A
 2001 A
+2009 A
 1993
 2006
 2003
@@ -885,8 +870,19 @@ Slovénie
 1994
 2003 A
 2002 A
+1998
+2009 A
+1999
 
 19 avril
+19 avril
+19 avril
+19 avril
+14 septembre
+23 septembre
+5 juillet
+19 avril
+29 novembre
 19 avril
 26 juin
 19 avril
@@ -900,8 +896,10 @@ Slovénie
 27 septembre
 1er février
 19 avril
+31 mai
 19 avril
 26 novembre
+17 août
 19 avril
 4 février
 7 décembre
@@ -912,8 +910,19 @@ Slovénie
 19 avril
 8 décembre
 11 août
+19 avril
+29 octobre
+19 avril
 
 2000
+2000
+2000
+2000
+2004
+2003
+2006
+2000
+2005
 2000
 2001
 2000
@@ -927,8 +936,10 @@ Slovénie
 2004
 2001
 2000
+2010
 2000
 2001
+2009
 2000
 2007
 2003
@@ -939,36 +950,28 @@ Slovénie
 2000
 2003
 2002
+2000
+2009
+2000
 
-4
-
-Entrée en vigueur
-
+RO 2005 1093, 2008 4495 et 2012 1571.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 15
 
 0.814.04
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
-Suède
 Suisse
 
-22 septembre 1999
 21 mai
-1999
-
-19 avril
-19 avril
 
 *
 
@@ -977,13 +980,18 @@ b
 
 16
 
-2000
-2000
+Entrée en vigueur
+
+1999
+
+19 avril
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
-en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas aux Iles Féroé et au Groenland.
 Pour le Royaume en Europe
+
+2000
