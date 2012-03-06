@@ -4,8 +4,8 @@ sr: "0.814.04"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/142"
 title: "Übereinkommen vom 17. März 1992 über die grenzüberschreitenden Auswirkungen von Industrieunfällen (mit Anhängen)"
 lang: "de"
-version: "2008-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20080825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20080825-de-pdf-a.pdf"
+version: "2012-03-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/142/20120307/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-142-20120307-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 10. März 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Mai 1999
 In Kraft getreten für die Schweiz am 19. April 2000
 
-(Stand am 25. August 2008)
+(Stand am 7. März 2012)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens,
@@ -739,7 +739,7 @@ Geschehen zu Helsinki am 17. März 1992.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 25. August 20085
+Geltungsbereich am 7. März 20125
 Vertragsstaaten
 
 Ratifikation
@@ -754,8 +754,7 @@ Bulgarien
 Dänemarka
 Deutschland
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Finnland
 Frankreich*
 Griechenland
@@ -765,8 +764,10 @@ Kroatien
 Lettland
 Litauen
 Luxemburg
+Mazedonien
 Moldau
 Monaco
+Montenegro
 Niederlande* b
 Norwegen
 Österreich*
@@ -776,12 +777,12 @@ Rumänien
 Russland
 Schweden
 Schweiz
+Serbien*
 Slowakei
 Slowenien
 Spanien
 Tschechische Republik
 Ungarn*
-Vereinigtes Königreich
 
 5. Januar
 21. Februar
@@ -792,37 +793,6 @@ Vereinigtes Königreich
 28. März
 9. September
 17. Mai
-
-1994
-1997 B
-2004 B
-2003 B
-2006
-1995
-2001
-1998
-2000
-
-19. April
-19. April
-14. September
-23. September
-5. Juli
-19. April
-26. Juni
-19. April
-15. August
-
-2000
-2000
-2004
-2003
-2006
-2000
-2001
-2000
-2000
-
 24. April
 13. September
 3. Oktober
@@ -833,8 +803,10 @@ Vereinigtes Königreich
 29. Juni
 2. November
 8. August
+2. März
 4. Januar
 28. August
+19. Mai
 6. November
 1. April
 4. August
@@ -844,13 +816,28 @@ Vereinigtes Königreich
 1. Februar
 22. September
 21. Mai
+31. Juli
 9. September
 13. Mai
 16. Mai
 12. Juni
 2. Juni
-5. August
 
+5
+
+16
+
+Inkrafttreten
+
+1994
+1997 B
+2004 B
+2003 B
+2006
+1995
+2001
+1998
+2000
 1998
 1999
 2003
@@ -861,8 +848,10 @@ Vereinigtes Königreich
 2004
 2000
 1994
+2010 B
 1994 B
 2001 B
+2009 B
 2006
 1993
 1999
@@ -872,13 +861,22 @@ Vereinigtes Königreich
 1994
 1999
 1999
+2009 B
 2003 B
 2002 B
 1997
 2000 B
 1994
-2002
 
+19. April
+19. April
+14. September
+23. September
+5. Juli
+19. April
+26. Juni
+19. April
+15. August
 19. April
 19. April
 1. Januar
@@ -889,8 +887,10 @@ Vereinigtes Königreich
 27. September
 1. Februar
 19. April
+31. Mai
 19. April
 26. November
+17. August
 4. Februar
 19. April
 19. April
@@ -900,13 +900,24 @@ Vereinigtes Königreich
 19. April
 19. April
 19. April
+29. Oktober
 8. Dezember
 11. August
 19. April
 10. September
 19. April
-3. November
 
+AS 2005 1094, 2008 4495 und 2012 1571. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+2000
+2000
+2004
+2003
+2006
+2000
+2001
+2000
+2000
 2000
 2000
 2004
@@ -917,8 +928,10 @@ Vereinigtes Königreich
 2004
 2001
 2000
+2010
 2000
 2001
+2009
 2007
 2000
 2000
@@ -928,21 +941,12 @@ Vereinigtes Königreich
 2000
 2000
 2000
+2009
 2003
 2002
 2000
 2000
 2000
-2002
-
-5
-
-16
-
-Inkrafttreten
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
 
 0.814.04
 
@@ -953,8 +957,10 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Vereinigtes Königreich
 Zypern
 
+5. August
 31. August
 
 *
@@ -964,17 +970,20 @@ b
 
 Inkrafttreten
 
+2002
 2005 B
 
+3. November
 29. November
 
+2002
 2005
 
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern, bezogen werden.
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt nicht für die Färöer und Grönland.
 Für das Königreich in Europa.
 
