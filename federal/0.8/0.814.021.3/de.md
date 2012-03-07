@@ -4,8 +4,8 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 17. September 1997"
 lang: "de"
-version: "2011-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20110127/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20110127-de-pdf-a.pdf"
+version: "2012-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20120308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20120308-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 27. Januar 2011)
+(Stand am 8. März 2012)
 
 Art. 1
 
@@ -102,7 +102,7 @@ Ozonschicht führen, sind. Ist diese Bedingung bis zu dem genannten Tag nicht
 
 2
 
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1997 des Prot.
 
 0.814.021.3
 
@@ -121,7 +121,7 @@ Vertragspartei des Protokolls am neunzigsten Tag nach dem Zeitpunkt der Hinterle
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 27. Januar 20114
+Geltungsbereich am 8. März 20124
 Vertragsstaaten
 
 Ratifikation
@@ -135,6 +135,7 @@ Afghanistan
 Albanien
 Algerien
 Andorra
+Angola
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
@@ -177,6 +178,8 @@ Deutschland
 2007
 26. Januar
 2009 B
+21. Juni
+2011 B
 10. Februar
 2000
 11. Juli
@@ -229,88 +232,77 @@ Deutschland
 5. Januar
 1999
 
-15. September
+15. September 2004
 18. Oktober
+2000
 23. August
-4. November
+2006
+4. November 2007
 26. April
+2009
+19. September 2011
 10. Mai
+2000
 9. Oktober
+2007
 16. Mai
+2001
 18. März
-27. Dezember
+2009
+27. Dezember 2000
 23. Februar
-10. November
+2010
+10. November 1999
 14. Juni
-11. Juni
-25. Oktober
-10. März
-11. Juni
-9. November
-16. April
-14. Februar
-21. November
-10. November
-9. November
-28. September
-1. Juni
-22. Februar
-9. Februar
-16. Januar
-10. November
-17. August
-17. August
-17. August
-23. März
-1. März
-23. Dezember
-10. November
-
-4
-
-4
-
-2004
-2000
-2006
-2007
-2009
-2000
-2007
-2001
-2009
-2000
-2010
-1999
 2005
+11. Juni
 2001
+25. Oktober
 2001
+10. März
 2003
+11. Juni
 2007
-2004
+9. November 2004
+16. April
 2008
+14. Februar
 2008
-2004
-1999
-2003
-2004
+21. November 2004
+10. November 1999
+9. November 2003
+28. September 2004
+1. Juni
 2009
+22. Februar
 2000
+9. Februar
 2003
+16. Januar
 2002
-1999
+10. November 1999
+17. August
 2010
+17. August
 2010
+17. August
 2010
+23. März
 2004
+1. März
 2006
-2003
-1999
+23. Dezember 2003
+10. November 1999
 
-AS 2003 3291, 2004 3923, 2005 2343, 2006 845 3359, 2007 5085, 2009 3721, 2010 1463
-und 2011 697. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+4
 
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
+4
+
+AS 2003 3291, 2004 3923, 2005 2343, 2006 845 3359, 2007 5085, 2009 3721, 2010
+1463, 2011 697 und 2012 1567. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1997 des Prot.
 
 0.814.021.3
 
@@ -340,6 +332,7 @@ Ghana
 Grenada
 Griechenland
 Guatemala
+Guinea
 Guinea-Bissau
 Guyana
 Haiti
@@ -361,10 +354,7 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
-Katar
-Kenia
-Kirgisistan
-Kiribati
+Kasachstan
 
 7. März
 2006 B
@@ -398,6 +388,8 @@ Kiribati
 2006
 21. Januar
 2002 B
+28. Februar
+2012 B
 12. November 2002 B
 23. Juli
 1999
@@ -437,102 +429,77 @@ Kiribati
 1998
 31. Juli
 2001 B
-29. Januar
-2009
-12. Juli
-2000
-13. Mai
-2003
-9. August
-2004 B
+28. Juni
+2011 B
 
 5. Juni
-30. Dezember
-10. November
+2006
+30. Dezember 2009
+10. November 1999
 17. Mai
+2007
 8. März
+2001
 3. Oktober
+2005
 10. Juli
+2003
 15. Februar
+2001
 20. Mai
-16. September
+2007
+16. September 2001
 23. Oktober
+2003
 4. März
+2001
 29. Juli
+2008
 10. Oktober
-6. November
-10. November
+2000
+6. November 2005
+10. November 1999
 27. April
+2006
 21. April
+2002
+28. Mai
+2012
 10. Februar
-10. November
+2003
+10. November 1999
 27. Juni
+2000
 3. August
-13. Dezember
+2008
+13. Dezember 2007
 1. Juni
+2003
 26. April
-23. September
+2006
+23. September 2008
 15. Januar
+2002
 4. Januar
+2006
 8. Mai
+2000
 26. August
+2003
 30. Juli
-23. Dezember
-28. November
+2001
+23. Dezember 2003
+28. November 2002
 22. Juli
-10. November
+2001
+10. November 1999
 1. Mai
-19. November
-10. November
+2007
+19. November 2009
+10. November 1999
 29. Oktober
-29. April
-10. Oktober
-11. August
-7. November
-
-2006
-2009
-1999
-2007
 2001
-2005
-2003
-2001
-2007
-2001
-2003
-2001
-2008
-2000
-2005
-1999
-2006
-2002
-2003
-1999
-2000
-2008
-2007
-2003
-2006
-2008
-2002
-2006
-2000
-2003
-2001
-2003
-2002
-2001
-1999
-2007
-2009
-1999
-2001
-2009
-2000
-2003
-2004
+26. September 2011
 
 5
 
@@ -548,6 +515,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Katar
+Kenia
+Kirgisistan
+Kiribati
 Kolumbien
 Komoren
 Kongo (Brazzaville)
@@ -582,16 +553,18 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
+Myanmar
 Namibia
 Nauru
-Neuseeland
-Tokelau
-Niederlande
-Niger
-Nigeria
-Niue
-Norwegen
 
+29. Januar
+2009
+12. Juli
+2000
+13. Mai
+2003
+9. August
+2004 B
 16. Juni
 2003 B
 2. Dezember 2002 B
@@ -650,21 +623,16 @@ Norwegen
 23. Oktober
 2006 N
 11. November 2010 B
+30. Januar
+2012 B
 1. Oktober
 2007
 10. September 2004 B
-3. Juni
-1999
-3. Juni
-1999
-21. Februar
-2000
-8. Oktober
-1999
-27. September 2001
-22. Dezember 2003 B
-30. Dezember 1998
 
+29. April
+10. Oktober
+11. August
+7. November
 14. September
 2. März
 17. Januar
@@ -699,18 +667,16 @@ Norwegen
 26. Juni
 3. Juni
 9. Februar
+29. April
 30. Dezember
 9. Dezember
-10. November
-10. November
-21. Mai
-6. Januar
-26. Dezember
-21. März
-10. November
 
 6
 
+2009
+2000
+2003
+2004
 2003
 2003
 2002
@@ -745,17 +711,11 @@ Norwegen
 2002
 2006
 2011
+2012
 2007
 2004
-1999
-1999
-2000
-2000
-2001
-2004
-1999
 
-Stoffe, die zu einem Abbau der Ozonschicht führen – Änd. von 1997 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1997 des Prot.
 
 0.814.021.3
 
@@ -767,6 +727,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Neuseeland
+Tokelau
+Niederlande
+Niger
+Nigeria
+Niue
+Norwegen
 Oman
 Österreich
 Pakistan
@@ -791,6 +758,7 @@ Senegal
 Serbien
 Seychellen
 Sierra Leone
+Simbabwe
 Singapur
 Slowakei
 Slowenien
@@ -802,15 +770,18 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
-Suriname
-Swasiland
-Syrien
-Tadschikistan
-Tansania
-Thailand
-Timor-Leste
-Togo
 
+3. Juni
+1999
+3. Juni
+1999
+21. Februar
+2000
+8. Oktober
+1999
+27. September 2001
+22. Dezember 2003 B
+30. Dezember 1998
 19. Januar
 2005
 7. August
@@ -855,6 +826,8 @@ Togo
 2002 B
 29. August
 2001 B
+1. März
+2012 B
 22. September 2000 B
 3. November 1999
 15. November 1999
@@ -873,18 +846,14 @@ Togo
 11. November 2004 B
 18. Mai
 2004 B
-29. März
-2006 B
-16. Dezember 2005 B
-30. November 1999 B
-7. Mai
-2009 B
-6. Dezember 2002
-23. Juni
-2003
-16. September 2009 B
-26. November 2001
 
+10. November
+10. November
+21. Mai
+6. Januar
+26. Dezember
+21. März
+10. November
 19. April
 5. November
 1. Dezember
@@ -909,6 +878,7 @@ Togo
 20. Juni
 24. November
 27. November
+30. Mai
 21. Dezember
 1. Februar
 13. Februar
@@ -920,15 +890,14 @@ Togo
 9. August
 9. Februar
 16. August
-27. Juni
-16. März
-28. Februar
-5. August
-6. März
-22. September
-15. Dezember
-24. Februar
 
+1999
+1999
+2000
+2000
+2001
+2004
+1999
 2005
 2000
 2005
@@ -953,6 +922,7 @@ Togo
 2005
 2002
 2001
+2012
 2000
 2000
 2000
@@ -964,14 +934,6 @@ Togo
 2009
 2005
 2004
-2006
-2006
-2000
-2009
-2003
-2003
-2009
-2002
 
 7
 
@@ -987,6 +949,14 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Suriname
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Timor-Leste
+Togo
 Tonga
 Trinidad und Tobago
 Tschad
@@ -1000,6 +970,7 @@ Ukraine
 Ungarn
 Uruguay
 Usbekistan
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
@@ -1008,6 +979,17 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+29. März
+2006 B
+16. Dezember 2005 B
+30. November 1999 B
+7. Mai
+2009 B
+6. Dezember 2002
+23. Juni
+2003
+16. September 2009 B
+26. November 2001
 26. November 2003
 10. Juni
 1999
@@ -1028,6 +1010,8 @@ Zypern
 16. Februar
 2000 B
 31. Oktober 2006
+21. Juli
+2011 B
 13. Mai
 2002
 16. Februar
@@ -1040,6 +1024,14 @@ Zypern
 2. Juni
 2003
 
+27. Juni
+16. März
+28. Februar
+5. August
+6. März
+22. September
+15. Dezember
+24. Februar
 24. Februar
 10. November
 28. August
@@ -1053,6 +1045,7 @@ Zypern
 10. November
 16. Mai
 29. Januar
+19. Oktober
 11. August
 17. Mai
 30. Dezember
@@ -1065,6 +1058,14 @@ Zypern
 
 8
 
+2006
+2006
+2000
+2009
+2003
+2003
+2009
+2002
 2004
 1999
 2001
@@ -1078,6 +1079,7 @@ Zypern
 1999
 2000
 2007
+2011
 2002
 2005
 2003
