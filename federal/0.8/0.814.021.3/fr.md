@@ -4,13 +4,12 @@ sr: "0.814.021.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/455"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 17 septembre 1997"
 lang: "fr"
-version: "2011-01-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20110127/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20110127-fr-pdf-a.pdf"
+version: "2012-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/455/20120308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-455-20120308-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.814.021.3
-
 Texte original
 
 Amendement au Protocole de Montréal
@@ -21,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entré en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 27 janvier 2011)
+(Etat le 8 mars 2012)
 
 Art. 1
 
@@ -49,8 +48,7 @@ Réglementation des échanges commerciaux avec les Parties
 L’article ci-après est ajouté au Protocole en tant qu’art. 4A:
 1. Lorsque, après la date d’élimination qui lui est applicable pour une substance
 réglementée donnée, une Partie n’est pas en mesure, bien qu’ayant pris toutes les
-mesures pratiques pour s’acquitter de ses obligations en vertu du Protocole, de
-mettre un terme à la production de ladite substance destinée à la consommation intérieure, aux fins d’utilisations autres que celles que les Parties ont décidé de considéRO 2003 3288; FF 2002 906
+RO 2003 3288; FF 2002 906
 1
 RO 2003 3287
 2
@@ -62,7 +60,8 @@ RS 0.814.021
 
 Protection de l'équilibre écologique
 
-rer comme essentielles, ladite Partie interdit l’exportation de quantités utilisées,
+mesures pratiques pour s’acquitter de ses obligations en vertu du Protocole, de
+mettre un terme à la production de ladite substance destinée à la consommation intérieure, aux fins d’utilisations autres que celles que les Parties ont décidé de considérer comme essentielles, ladite Partie interdit l’exportation de quantités utilisées,
 recyclées et régénérées de ladite substance lorsque ces quantités sont destinées à
 d’autres fins que la destruction.
 2. Le par. 1 du présent article s’applique sous réserve de l’application de l’art. 11 de
@@ -104,15 +103,16 @@ Entrée en vigueur
 dépôt à cette date d’au moins 20 instruments de ratification, d’acceptation ou
 d’approbation de l’Amendement ou d’adhésion à l’Amendement par des Etats ou
 des organisations régionales d’intégration économique Parties au Protocole de
-Montréal relatif à des substances qui appauvrissent la couche d’ozone. Si à cette date
-ces conditions n’ont pas été remplies, le présent Amendement entre en vigueur le
-quatre-vingt-dixième jour suivant la date à laquelle ces conditions ont été remplies.
 2
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
+Substances qui appauvrissent la couche d’ozone.
+Amendement au Prot. de Montréal du 17 sept. 1997
 
 0.814.021.3
 
+Montréal relatif à des substances qui appauvrissent la couche d’ozone. Si à cette date
+ces conditions n’ont pas été remplies, le présent Amendement entre en vigueur le
+quatre-vingt-dixième jour suivant la date à laquelle ces conditions ont été remplies.
 2. Aux fins du par. 1, aucun desdits instruments déposés par une organisation
 régionale d’intégration économique ne doit être considéré comme un instrument
 venant s’ajouter aux instruments déjà déposés par les Etats membres de ladite organisation.
@@ -128,7 +128,7 @@ ratification, d’acceptation ou d’approbation.
 
 Protection de l'équilibre écologique
 
-Champ d’application le 27 janvier 20113
+Champ d’application le 8 mars 20123
 Etats parties
 
 Ratification
@@ -142,6 +142,7 @@ Albanie
 Algérie
 Allemagne
 Andorre
+Angola
 Antigua-et-Barbuda
 Argentine
 Arménie
@@ -169,10 +170,6 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine
-Hong Kong
-Macao
-Chypre
 
 17 juin
 11 novembre
@@ -180,6 +177,7 @@ Chypre
 6 août
 5 janvier
 26 janvier
+21 juin
 10 février
 15 février
 18 décembre
@@ -207,10 +205,6 @@ Chypre
 27 mars
 31 juillet
 17 juin
-19 mai
-19 mai
-19 mai
-2 juin
 
 3
 
@@ -224,6 +218,7 @@ Entrée en vigueur
 2007
 1999
 2009 A
+2011 A
 2000
 2001
 2008
@@ -251,10 +246,6 @@ Entrée en vigueur
 1998
 2001 A
 1998
-2010
-2010
-2010
-2003
 
 15 septembre
 9 février
@@ -262,6 +253,7 @@ Entrée en vigueur
 4 novembre
 10 novembre
 26 avril
+19 septembre
 10 mai
 16 mai
 18 mars
@@ -289,10 +281,6 @@ Entrée en vigueur
 10 novembre
 29 octobre
 10 novembre
-17 août
-17 août
-17 août
-31 août
 
 2004
 2005
@@ -300,6 +288,7 @@ Entrée en vigueur
 2007
 1999
 2009
+2011
 2000
 2001
 2009
@@ -327,19 +316,16 @@ Entrée en vigueur
 1999
 2001
 1999
-2010
-2010
-2010
-2003
 
 RO 2003 3291, 2004 3923, 2005 2343, 2006 845 3359, 2007 5085, 2009 3721,
-2010 1463 et 2011 697.
+2010 1463, 2011 697 et 2012 1567.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.814.021.3
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
+Substances qui appauvrissent la couche d’ozone.
+Amendement au Prot. de Montréal du 17 sept. 1997
 
 Etats parties
 
@@ -348,6 +334,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Chine
+Hong Kong
+Macao
+Chypre
 Colombie
 Comores
 Congo (Brazzaville)
@@ -379,6 +369,7 @@ Ghana
 Grèce
 Grenade
 Guatemala
+Guinée
 Guinée équatoriale
 Guinée-Bissau
 Guyana
@@ -386,12 +377,11 @@ Haïti
 Honduras
 Hongrie
 Iles Cook
-Iles Marshall
-Iles Salomon
-Inde
-Indonésie
-Iran
 
+19 mai
+19 mai
+19 mai
+2 juin
 16 juin
 2 décembre
 19 octobre
@@ -423,6 +413,7 @@ Iran
 27 janvier
 20 mai
 21 janvier
+28 février
 11 juillet
 12 novembre
 23 juillet
@@ -430,14 +421,13 @@ Iran
 14 septembre
 26 juillet
 22 décembre
-27 janvier
-17 août
-3 mars
-26 janvier
-17 octobre
 
 Entrée en vigueur
 
+2010
+2010
+2010
+2003
 2003 A
 2002 A
 2001 A
@@ -469,6 +459,7 @@ Entrée en vigueur
 2006
 1999 A
 2002 A
+2012 A
 2007 A
 2002 A
 1999
@@ -476,12 +467,11 @@ Entrée en vigueur
 2007 A
 1999
 2003 A
-2003 A
-1999 A
-2003 A
-2006
-2001
 
+17 août
+17 août
+17 août
+31 août
 14 septembre
 2 mars
 17 janvier
@@ -513,6 +503,7 @@ Entrée en vigueur
 27 avril
 10 novembre
 21 avril
+28 mai
 9 octobre
 10 février
 10 novembre
@@ -520,12 +511,11 @@ Entrée en vigueur
 13 décembre
 10 novembre
 23 mars
-27 avril
-15 novembre
-1er juin
-26 avril
-15 janvier
 
+2010
+2010
+2010
+2003
 2003
 2003
 2002
@@ -557,6 +547,7 @@ Entrée en vigueur
 2006
 1999
 2002
+2012
 2007
 2003
 1999
@@ -564,11 +555,6 @@ Entrée en vigueur
 2007
 1999
 2004
-2003
-1999
-2003
-2006
-2002
 5
 
 0.814.021.3
@@ -582,6 +568,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iles Marshall
+Iles Salomon
+Inde
+Indonésie
+Iran
 Iraq
 Irlande
 Islande
@@ -590,6 +581,7 @@ Italie
 Jamaïque
 Japon
 Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
@@ -618,15 +610,14 @@ Monaco
 Mongolie
 Monténégro
 Mozambique
+Myanmar
 Namibie
-Nauru
-Niger
-Nigéria
-Nioué
-Norvège
-Nouvelle-Zélande
-Tokelau
 
+27 janvier
+17 août
+3 mars
+26 janvier
+17 octobre
 25 juin
 6 octobre
 8 février
@@ -635,6 +626,7 @@ Tokelau
 24 septembre
 30 août
 3 février
+28 juin
 12 juillet
 13 mai
 9 août
@@ -663,19 +655,18 @@ Tokelau
 28 mars
 23 octobre
 11 novembre
+30 janvier
 1er octobre
-10 septembre
-8 octobre
-27 septembre
-22 décembre
-30 décembre
-3 juin
-3 juin
 
 6
 
 Entrée en vigueur
 
+2003 A
+1999 A
+2003 A
+2006
+2001
 2008 A
 2005
 2000
@@ -684,6 +675,7 @@ Entrée en vigueur
 2003 A
 2002
 1999
+2011 A
 2000
 2003
 2004 A
@@ -712,15 +704,14 @@ Entrée en vigueur
 2002
 2006 S
 2010 A
+2012 A
 2007
-2004 A
-1999
-2001
-2003 A
-1998
-1999
-1999
 
+27 avril
+15 novembre
+1er juin
+26 avril
+15 janvier
 23 septembre
 4 janvier
 8 mai
@@ -729,6 +720,7 @@ Entrée en vigueur
 23 décembre
 28 novembre
 10 novembre
+26 septembre
 10 octobre
 11 août
 7 novembre
@@ -757,15 +749,14 @@ Entrée en vigueur
 26 juin
 3 juin
 9 février
+29 avril
 30 décembre
-9 décembre
-6 janvier
-26 décembre
-21 mars
-10 novembre
-10 novembre
-10 novembre
 
+2003
+1999
+2003
+2006
+2002
 2008
 2006
 2000
@@ -774,6 +765,7 @@ Entrée en vigueur
 2003
 2002
 1999
+2011
 2000
 2003
 2004
@@ -802,18 +794,13 @@ Entrée en vigueur
 2002
 2006
 2011
+2012
 2007
-2004
-2000
-2001
-2004
-1999
-1999
-1999
 
 0.814.021.3
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 17 sept. 1997
+Substances qui appauvrissent la couche d’ozone.
+Amendement au Prot. de Montréal du 17 sept. 1997
 
 Etats parties
 
@@ -822,6 +809,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Nauru
+Niger
+Nigéria
+Nioué
+Norvège
+Nouvelle-Zélande
+Tokelau
 Oman
 Ouganda
 Ouzbékistan
@@ -858,14 +852,14 @@ Slovaquie
 Slovénie
 Somalie
 Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
-Swaziland
-Syrie
-Tadjikistan
 
+10 septembre
+8 octobre
+27 septembre
+22 décembre
+30 décembre
+3 juin
+3 juin
 19 janvier
 23 novembre
 31 octobre
@@ -902,16 +896,16 @@ Tadjikistan
 15 novembre
 1er août
 18 mai
-20 août
-12 juillet
-28 août
-29 mars
-16 décembre
-30 novembre
-7 mai
 
 Entrée en vigueur
 
+2004 A
+1999
+2001
+2003 A
+1998
+1999
+1999
 2005
 1999 A
 2006
@@ -948,14 +942,14 @@ Entrée en vigueur
 1999
 2001 A
 2004 A
-1999 A
-1999
-2002
-2006 A
-2005 A
-1999 A
-2009 A
 
+9 décembre
+6 janvier
+26 décembre
+21 mars
+10 novembre
+10 novembre
+10 novembre
 19 avril
 21 février
 29 janvier
@@ -992,14 +986,14 @@ Entrée en vigueur
 13 février
 30 octobre
 16 août
-18 novembre
-10 novembre
-26 novembre
-27 juin
-16 mars
-28 février
-5 août
 
+2004
+2000
+2001
+2004
+1999
+1999
+1999
 2005
 2000
 2007
@@ -1036,13 +1030,6 @@ Entrée en vigueur
 2000
 2001
 2004
-1999
-1999
-2002
-2006
-2006
-2000
-2009
 7
 
 0.814.021.3
@@ -1056,6 +1043,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sri Lanka
+Suède
+Suisse
+Suriname
+Swaziland
+Syrie
+Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
@@ -1070,11 +1064,20 @@ Tuvalu
 Ukraine
 Union européenne
 Uruguay
+Vanuatu
 Venezuela
 Vietnam
 Yémen
 Zambie
+Zimbabwe
 
+20 août
+12 juillet
+28 août
+29 mars
+16 décembre
+30 novembre
+7 mai
 6 décembre
 30 mai
 23 juin
@@ -1089,10 +1092,12 @@ Zambie
 4 mai
 17 novembre
 16 février
+21 juillet
 13 mai
 3 décembre
 23 avril
 11 octobre
+1er mars
 
 *
 
@@ -1100,6 +1105,13 @@ Zambie
 
 Entrée en vigueur
 
+1999 A
+1999
+2002
+2006 A
+2005 A
+1999 A
+2009 A
 2002
 2001
 2003
@@ -1114,11 +1126,20 @@ Entrée en vigueur
 2007
 2000
 2000 A
+2011 A
 2002
 2004
 2001 A
 2007 A
+2012 A
 
+18 novembre
+10 novembre
+26 novembre
+27 juin
+16 mars
+28 février
+5 août
 6 mars
 28 août
 22 septembre
@@ -1133,10 +1154,12 @@ Entrée en vigueur
 2 août
 15 février
 16 mai
+19 octobre
 11 août
 3 mars
 22 juillet
 9 janvier
+30 mai
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
@@ -1144,6 +1167,13 @@ anglais pourront être consultés à l’adresse du site Internet des Nations Un
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
+1999
+1999
+2002
+2006
+2006
+2000
+2009
 2003
 2001
 2003
@@ -1158,7 +1188,9 @@ Section des traités internationaux, 3003 Berne.
 2007
 2001
 2000
+2011
 2002
 2005
 2001
 2008
+2012
