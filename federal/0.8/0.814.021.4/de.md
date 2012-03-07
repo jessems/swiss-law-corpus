@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 3. Dezember 1999"
 lang: "de"
-version: "2011-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20110207/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20110207-de-pdf-a.pdf"
+version: "2012-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20120308/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20120308-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Juni 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 28. August 2002
 In Kraft getreten für die Schweiz am 26. November 2002
 
-(Stand am 7. Februar 2011)
+(Stand am 8. März 2012)
 
 Art. 1
 
@@ -190,7 +190,7 @@ Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1999 des Prot.
 
 0.814.021.4
 
-Geltungsbereich am 7. Februar 20114
+Geltungsbereich am 8. März 20124
 Vertragsstaaten
 
 Ratifikation
@@ -204,6 +204,7 @@ Afghanistan
 Albanien
 Algerien
 Andorra
+Angola
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
@@ -218,6 +219,7 @@ Belgien
 Belize
 Benin
 Bhutan
+Bosnien und Herzegowina
 Brasilien
 Brunei
 Bulgarien
@@ -233,8 +235,6 @@ Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
-El Salvador
-Eritrea
 
 17. Juni
 2004 B
@@ -246,6 +246,8 @@ Eritrea
 2007
 26. Januar
 2009 B
+21. Juni
+2011 B
 29. Juni
 2010 B
 11. Juli
@@ -270,6 +272,8 @@ Eritrea
 16. November 2007
 23. August
 2004 B
+11. Oktober
+2011 B
 30. Juni
 2004
 3. März
@@ -296,9 +300,6 @@ Eritrea
 2006 B
 1. Oktober
 2009
-13. November 2007 B
-5. Juli
-2005 B
 
 15. September 2004
 4. Juni
@@ -308,6 +309,7 @@ Eritrea
 4. November 2007
 26. April
 2009
+19. September 2011
 27. September 2010
 9. Oktober
 2007
@@ -331,6 +333,8 @@ Eritrea
 14. Februar
 2008
 21. November 2004
+9. Januar
+2012
 28. September 2004
 1. Juni
 2009
@@ -358,16 +362,12 @@ Eritrea
 5. Juni
 2006
 30. Dezember 2009
-11. Februar
-2008
-3. Oktober
-2005
 
 4
 
 AS 2003 3298, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723,
-2010 1465 und 2011 831. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+2010 1465, 2011 831 und 2012 1569. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -383,6 +383,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+El Salvador
+Eritrea
 Estland
 Europäische Union
 Fidschi
@@ -390,10 +392,12 @@ Finnland
 Frankreich
 Gabun
 Gambia
+Georgien
 Ghana
 Grenada
 Griechenland
 Guatemala
+Guinea
 Guinea-Bissau
 Guyana
 Heiliger Stuhl*
@@ -412,6 +416,7 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
+Kap Verde
 Katar
 Kirgisistan
 Kiribati
@@ -421,12 +426,10 @@ Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
-Kroatien
-Kuba
-Kuwait
-Laos
-Lesotho
 
+13. November 2007 B
+5. Juli
+2005 B
 22. Dezember 2003
 25. März
 2002
@@ -439,6 +442,8 @@ Lesotho
 4. Dezember 2000 B
 30. April
 2008
+8. April
+2011 B
 8. August
 2005 B
 12. Januar
@@ -447,6 +452,8 @@ Lesotho
 2006
 21. Januar
 2002 B
+28. Februar
+2012 B
 12. November 2002 B
 2. Juni
 2008
@@ -480,6 +487,7 @@ Lesotho
 2009
 9. Februar
 2001
+30. November 2011
 29. Januar
 2009
 5. Oktober
@@ -495,16 +503,11 @@ Lesotho
 13. Dezember 2001 B
 9. Januar
 2004
-25. April
-2002
-12. September 2005
-30. Juli
-2007 B
-28. Juni
-2006 B
-15. April
-2010 B
 
+11. Februar
+2008
+3. Oktober
+2005
 21. März
 2004
 23. Juni
@@ -519,6 +522,8 @@ Lesotho
 2002
 29. Juli
 2008
+7. Juli
+2011
 6. November 2005
 11. April
 2004
@@ -526,6 +531,8 @@ Lesotho
 2006
 21. April
 2002
+28. Mai
+2012
 10. Februar
 2003
 31. August
@@ -557,6 +564,8 @@ Lesotho
 19. November 2009
 25. Februar
 2002
+28. Februar
+2012
 29. April
 2009
 3. Januar
@@ -573,14 +582,6 @@ Lesotho
 2002
 8. April
 2004
-24. Juli
-2002
-11. Dezember 2005
-28. Oktober
-2007
-26. September 2006
-14. Juli
-2010
 
 6
 
@@ -596,6 +597,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kroatien
+Kuba
+Kuwait
+Laos
+Lesotho
 Lettland
 Libanon
 Liberia
@@ -618,6 +624,7 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
+Myanmar
 Namibia
 Nauru
 Neuseeland
@@ -633,13 +640,16 @@ Pakistan
 Palau
 Panama
 Paraguay
-Philippinen
-Polen
-Portugal
-Ruanda
-Rumänien
-Russland
 
+25. April
+2002
+12. September 2005
+30. Juli
+2007 B
+28. Juni
+2006 B
+15. April
+2010 B
 9. Juli
 2004
 21. November 2008 B
@@ -675,6 +685,8 @@ Russland
 23. Oktober
 2006 N
 11. November 2010 B
+30. Januar
+2012 B
 1. Oktober
 2007
 10. September 2004 B
@@ -698,17 +710,15 @@ Russland
 5. Dezember 2001
 18. Juli
 2006 B
-23. Mai
-2006
-13. April
-2006
-8. Mai
-2006
-7. Januar
-2004 B
-17. November 2005
-14. Dezember 2005
 
+24. Juli
+2002
+11. Dezember 2005
+28. Oktober
+2007
+26. September 2006
+14. Juli
+2010
 7. Oktober
 2004
 19. Februar
@@ -750,6 +760,8 @@ Russland
 2006
 9. Februar
 2011
+29. April
+2012
 30. Dezember 2007
 9. Dezember 2004
 25. Februar
@@ -775,18 +787,6 @@ Russland
 2002
 16. Oktober
 2006
-21. August
-2006
-12. Juli
-2006
-6. August
-2006
-6. April
-2004
-15. Februar
-2006
-14. März
-2006
 
 7
 
@@ -802,6 +802,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Philippinen
+Polen
+Portugal
+Ruanda
+Rumänien
+Russland
+Salomoninseln
 Sambia
 Samoa
 San Marino
@@ -812,6 +819,7 @@ Senegal
 Serbien
 Seychellen
 Sierra Leone
+Simbabwe
 Singapur
 Slowakei
 Slowenien
@@ -837,15 +845,18 @@ Tunesien
 Türkei
 Turkmenistan
 Tuvalu
-Uganda
-Ukraine
-Ungarn
-Uruguay
-Usbekistan
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten
 
+23. Mai
+2006
+13. April
+2006
+8. Mai
+2006
+7. Januar
+2004 B
+17. November 2005
+14. Dezember 2005
+22. September 2011
 11. Oktober
 2007 B
 4. Oktober
@@ -865,6 +876,8 @@ Vereinigte Staaten
 2002 B
 29. August
 2001 B
+1. März
+2012 B
 10. Januar
 2007 B
 22. Mai
@@ -906,21 +919,20 @@ Vereinigte Staaten
 2008 B
 4. Oktober
 2004
-27. Juli
-2007 B
-4. Mai
-2007
-23. April
-2002
-9. September 2003 B
-31. Oktober
-2006
-22. Dezember 2006
-16. Februar
-2005 B
-1. Oktober
-2003
 
+21. August
+2006
+12. Juli
+2006
+6. August
+2006
+6. April
+2004
+15. Februar
+2006
+14. März
+2006
+21. Dezember 2011
 9. Januar
 2008
 25. Februar
@@ -939,6 +951,8 @@ Vereinigte Staaten
 24. November 2002
 25. Februar
 2002
+30. Mai
+2012
 10. April
 2007
 20. August
@@ -988,20 +1002,6 @@ Vereinigte Staaten
 2008
 2. Januar
 2005
-25. Oktober
-2007
-2. August
-2007
-22. Juli
-2002
-8. Dezember 2003
-29. Januar
-2007
-22. März
-2007
-17. Mai
-2005
-30. Dezember 2003
 
 8
 
@@ -1017,11 +1017,36 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Uganda
+Ukraine
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten
 Vereinigtes Königreich
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
+27. Juli
+2007 B
+4. Mai
+2007
+23. April
+2002
+9. September 2003 B
+31. Oktober
+2006
+21. Juli
+2011 B
+22. Dezember 2006
+16. Februar
+2005 B
+1. Oktober
+2003
 12. Oktober
 2001
 3. Dezember 2004
@@ -1029,6 +1054,22 @@ Zypern
 2008
 2. September 2004
 
+25. Oktober
+2007
+2. August
+2007
+22. Juli
+2002
+8. Dezember 2003
+29. Januar
+2007
+19. Oktober
+2011
+22. März
+2007
+17. Mai
+2005
+30. Dezember 2003
 25. Februar
 2002
 3. März
@@ -1044,7 +1085,7 @@ a
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
 Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 

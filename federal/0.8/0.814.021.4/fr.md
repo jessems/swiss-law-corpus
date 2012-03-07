@@ -4,8 +4,8 @@ sr: "0.814.021.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/456"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 3 décembre 1999"
 lang: "fr"
-version: "2011-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20110207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20110207-fr-pdf-a.pdf"
+version: "2012-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/456/20120308/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-456-20120308-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvé par l’Assemblée fédérale le 6 juin 20021
 Instrument de ratification déposé par la Suisse le 28 août 2002
 Entrée en vigueur pour la Suisse le 26 novembre 2002
 
-(Etat le 7 février 2011)
+(Etat le 8 mars 2012)
 
 Art. 1
 
@@ -63,7 +63,7 @@ RS 0.814.021
 
 0.814.021.4
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 D. Art. 2I
 Insérer l’article ci-après à la suite de l’art. 2H du Protocole.
@@ -107,7 +107,8 @@ Au par. 4 de l’art. 5, remplacer les mots: Art. 2A à 2H par les mots: Art. 2A
 
 0.814.021.4
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
+Substances qui appauvrissent la couche d’ozone.
+Amendement au Prot. de Montréal du 3 déc. 1999
 
 K. Art. 5, par. 5 et 6
 Aux par. 5 et 6 de l’art. 5 du Protocole, remplacer les mots: Art. 2A à 2E par les
@@ -156,7 +157,7 @@ Bromochlorométhane 1
 0.814.021.4
 Art. 2
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Relation avec l’Amendement de 1997
 
@@ -191,9 +192,10 @@ RO 2004 1567
 
 0.814.021.4
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
+Substances qui appauvrissent la couche d’ozone.
+Amendement au Prot. de Montréal du 3 déc. 1999
 
-Champ d’application le 7 février 20115
+Champ d’application le 8 mars 20125
 Etats parties
 
 Ratification
@@ -205,6 +207,7 @@ Albanie
 Algérie
 Allemagne
 Andorre
+Angola
 Antigua-et-Barbuda
 Argentine
 Arménie
@@ -218,6 +221,7 @@ Belgique
 Belize
 Bénin
 Bhoutan
+Bosnie et Herzégovine
 Brésil
 Brunéi
 Bulgarie
@@ -226,16 +230,13 @@ Burundi
 Cambodge
 Cameroun
 Canada
+Cap-Vert
 Chili
 Chine
 Hong Kong
 Macao
 Chypre
 Colombie
-Comores
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corée (Nord)
 
 17 juin
 11 novembre
@@ -243,6 +244,7 @@ Corée (Nord)
 6 août
 28 octobre
 26 janvier
+21 juin
 29 juin
 28 août
 18 décembre
@@ -256,6 +258,7 @@ Corée (Nord)
 17 janvier
 16 novembre
 23 août
+11 octobre
 30 juin
 3 mars
 15 avril
@@ -264,16 +267,13 @@ Corée (Nord)
 31 janvier
 21 août
 9 février
+30 novembre
 3 mai
 19 mai
 19 mai
 19 mai
 2 septembre
 15 septembre
-2 décembre
-19 octobre
-23 mars
-13 décembre
 
 5
 
@@ -285,6 +285,7 @@ Entrée en vigueur
 2007
 2002
 2009 A
+2011 A
 2010 A
 2006
 2008
@@ -298,6 +299,7 @@ Entrée en vigueur
 2008
 2007
 2004 A
+2011 A
 2004
 2009 A
 2002 A
@@ -306,96 +308,108 @@ Entrée en vigueur
 2007 A
 2009
 2001
+2011
 2000
 2010
 2010
 2010
 2004
 2006 A
-2002 A
-2001 A
-2005 A
-2001 A
 
-15 septembre 2004
+15 septembre
 9 février
-2005
 23 août
-2006
-4 novembre 2007
+4 novembre
 26 janvier
-2003
 26 avril
-2009
-27 septembre 2010
-26 novembre 2006
+19 septembre
+27 septembre
+26 novembre
 18 mars
-2009
-15 novembre 2005
-22 décembre 2004
+15 novembre
+22 décembre
 14 juin
-2005
-22 novembre 2010
+22 novembre
 10 mars
-2003
 11 juin
-2007
 5 juillet
-2006
 16 avril
-2008
 14 février
-2008
-21 novembre 2004
-28 septembre 2004
+21 novembre
+9 janvier
+28 septembre
 1er juin
-2009
 14 juillet
-2002
 9 février
-2003
 25 février
-2002
 1er mai
-2007
-19 novembre 2009
+19 novembre
 25 février
-2002
+28 février
 25 février
-2002
 17 août
-2010
 17 août
-2010
 17 août
-2010
-1er décembre 2004
-14 décembre 2006
-2 mars
-2003
-25 février
-2002
-21 juin
-2005
-13 mars
-2002
+1er décembre
+14 décembre
 
-RO 2003 3298, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723,
-2010 1465 et 2011 831.
+2004
+2005
+2006
+2007
+2003
+2009
+2011
+2010
+2006
+2009
+2005
+2004
+2005
+2010
+2003
+2007
+2006
+2008
+2008
+2004
+2012
+2004
+2009
+2002
+2003
+2002
+2007
+2009
+2002
+2012
+2002
+2010
+2010
+2010
+2004
+2006
+
+RO 2003 3298, 2004 3925, 2005 2345, 2006 847 2975, 2007 5087, 2009 3723, 2010
+1465, 2011 831 et 2012 1569.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 5
 
 0.814.021.4
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)
 Costa Rica
 Croatie
@@ -415,10 +429,12 @@ Finlande
 France
 Gabon
 Gambie
+Géorgie
 Ghana
 Grèce
 Grenade
 Guatemala
+Guinée
 Guinée équatoriale
 Guinée-Bissau
 Guyana
@@ -435,13 +451,11 @@ Israël
 Italie
 Jamaïque
 Japon
-Jordanie
-Kirghizistan
-Kiribati
-Koweït
-Laos
-Lesotho
 
+2 décembre
+19 octobre
+23 mars
+13 décembre
 9 janvier
 1er décembre
 25 avril
@@ -461,10 +475,12 @@ Lesotho
 25 juillet
 4 décembre
 30 avril
+8 avril
 8 août
 27 janvier
 12 janvier
 21 janvier
+28 février
 11 juillet
 12 novembre
 2 juin
@@ -481,17 +497,15 @@ Lesotho
 22 octobre
 24 septembre
 30 août
-1er février
-5 octobre
-9 août
-30 juillet
-28 juin
-15 avril
 
 6
 
 Entrée en vigueur
 
+2002 A
+2001 A
+2005 A
+2001 A
 2004
 2008
 2002
@@ -511,10 +525,12 @@ Entrée en vigueur
 2003
 2000 A
 2008
+2011 A
 2005 A
 2006
 2004 A
 2002 A
+2012 A
 2007 A
 2002 A
 2008
@@ -531,13 +547,11 @@ Entrée en vigueur
 2004
 2003 A
 2002
-2001
-2005
-2004 A
-2007 A
-2006 A
-2010 A
 
+2 mars
+25 février
+21 juin
+13 mars
 8 avril
 1er mars
 24 juillet
@@ -557,10 +571,12 @@ Entrée en vigueur
 23 octobre
 25 février
 29 juillet
+7 juillet
 6 novembre
 27 avril
 11 avril
 21 avril
+28 mai
 9 octobre
 10 février
 31 août
@@ -577,13 +593,11 @@ Entrée en vigueur
 20 janvier
 23 décembre
 28 novembre
-25 février
-3 janvier
-7 novembre
-28 octobre
-26 septembre
-14 juillet
 
+2003
+2002
+2005
+2002
 2004
 2009
 2002
@@ -603,10 +617,12 @@ Entrée en vigueur
 2003
 2002
 2008
+2011
 2005
 2006
 2004
 2002
+2012
 2007
 2003
 2008
@@ -623,22 +639,23 @@ Entrée en vigueur
 2005
 2003
 2002
-2002
-2006
-2004
-2007
-2006
-2010
 
 0.814.021.4
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
+Substances qui appauvrissent la couche d’ozone.
+Amendement au Prot. de Montréal du 3 déc. 1999
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Jordanie
+Kirghizistan
+Kiribati
+Koweït
+Laos
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -660,6 +677,7 @@ Monaco
 Mongolie
 Monténégro
 Mozambique
+Myanmar
 Namibie
 Nauru
 Niger
@@ -676,14 +694,13 @@ Palaos
 Panama
 Paraguay
 Pays-Basa *
-Philippines
-Pologne
-Portugal
-Qatar
-République centrafricaine
-République dominicaine
-République tchèque
 
+1er février
+5 octobre
+9 août
+30 juillet
+28 juin
+15 avril
 9 juillet
 21 novembre
 30 novembre
@@ -705,6 +722,7 @@ République tchèque
 24 juin
 23 octobre
 11 novembre
+30 janvier
 1er octobre
 10 septembre
 25 août
@@ -721,16 +739,15 @@ République tchèque
 5 décembre
 18 juillet
 13 novembre
-23 mai
-13 avril
-8 mai
-29 janvier
-29 mai
-1er octobre
-9 mai
 
 Entrée en vigueur
 
+2001
+2005
+2004 A
+2007 A
+2006 A
+2010 A
 2004
 2008 A
 2004 A
@@ -752,6 +769,7 @@ Entrée en vigueur
 2008
 2006 S
 2010 A
+2012 A
 2007
 2004 A
 2005
@@ -768,105 +786,114 @@ Entrée en vigueur
 2001
 2006 A
 2001
-2006
-2006
-2006
-2009
-2008
-2009
-2001
 
+25 février
+3 janvier
+7 novembre
+28 octobre
+26 septembre
+14 juillet
 7 octobre
-2004
 19 février
-2009
 28 février
-2005
 22 mars
-2004
 15 juin
-2004
 25 février
-2002
 21 août
-2002
 16 avril
-2002
 25 février
-2002
 28 mai
-2009
-2 décembre 2002
+2 décembre
 23 juin
-2004
 21 mars
-2004
 22 juin
-2003
-11 décembre 2007
+11 décembre
 25 février
-2002
 5 mars
-2007
 2 juillet
-2003
-22 septembre 2008
+22 septembre
 3 juin
-2006
 9 février
-2011
-30 décembre 2007
-9 décembre 2004
-23 novembre 2005
-22 août
-2004
-21 mars
-2004
-27 février
-2002
-25 février
-2002
-25 février
-2002
-19 avril
-2005
-25 octobre
-2007
-29 janvier
-2007
-1er décembre 2005
-25 février
-2002
-5 mars
-2002
-16 octobre
-2006
-25 février
-2002
-21 août
-2006
-12 juillet
-2006
-6 août
-2006
 29 avril
-2009
-27 août
-2008
-30 décembre 2009
+30 décembre
+9 décembre
+23 novembre
+22 août
+21 mars
+27 février
 25 février
+25 février
+19 avril
+25 octobre
+29 janvier
+1er décembre
+25 février
+5 mars
+16 octobre
+25 février
+
+2002
+2006
+2004
+2007
+2006
+2010
+2004
+2009
+2005
+2004
+2004
+2002
+2002
+2002
+2002
+2009
+2002
+2004
+2004
+2003
+2007
+2002
+2007
+2003
+2008
+2006
+2011
+2012
+2007
+2004
+2005
+2004
+2004
+2002
+2002
+2002
+2005
+2007
+2007
+2005
+2002
+2002
+2006
 2002
 7
 
 0.814.021.4
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
+République tchèque
 Roumanie
 Royaume-Uni
 Russie
@@ -876,6 +903,7 @@ Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Siège*
 Saint-Vincent-et-les Grenadines
+Salomon, Iles
 Samoa
 Sao Tomé-et-Principe
 Sénégal
@@ -904,11 +932,14 @@ Turkménistan
 Turquie
 Tuvalu
 Ukraine
-Union européenne
-Uruguay
-Venezuela
-Vietnam
 
+23 mai
+13 avril
+8 mai
+29 janvier
+29 mai
+1er octobre
+9 mai
 17 novembre
 12 octobre
 14 décembre
@@ -918,6 +949,7 @@ Vietnam
 23 avril
 5 mai
 11 mai
+22 septembre
 4 octobre
 19 novembre
 8 octobre
@@ -946,15 +978,18 @@ Vietnam
 24 octobre
 4 octobre
 4 mai
-25 mars
-9 septembre
-22 décembre
-3 décembre
 
 8
 
 Entrée en vigueur
 
+2006
+2006
+2006
+2009
+2008
+2009
+2001
 2005
 2001
 2005
@@ -964,6 +999,7 @@ Entrée en vigueur
 2009 A
 2008 A
 2009 A
+2011
 2001
 2001 A
 2003
@@ -992,11 +1028,14 @@ Entrée en vigueur
 2003
 2004
 2007
-2002
-2003 A
-2006
-2004
 
+21 août
+12 juillet
+6 août
+29 avril
+27 août
+30 décembre
+25 février
 15 février
 25 février
 14 mars
@@ -1006,6 +1045,7 @@ Entrée en vigueur
 22 juillet
 3 août
 9 août
+21 décembre
 25 février
 25 février
 6 janvier
@@ -1034,12 +1074,15 @@ Entrée en vigueur
 24 janvier
 2 janvier
 2 août
-23 juin
-8 décembre
-22 mars
-3 mars
 
 2006
+2006
+2006
+2009
+2008
+2009
+2002
+2006
 2002
 2006
 2004
@@ -1048,6 +1091,7 @@ Entrée en vigueur
 2009
 2008
 2009
+2011
 2002
 2002
 2004
@@ -1076,25 +1120,34 @@ Entrée en vigueur
 2004
 2005
 2007
-2002
-2003
-2007
-2005
 
 0.814.021.4
 
-Substances qui appauvrissent la couche d’ozone Amendement au Prot. de Montréal du 3 déc. 1999
+Substances qui appauvrissent la couche d’ozone.
+Amendement au Prot. de Montréal du 3 déc. 1999
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Union européenne
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
 Yémen
 Zambie
+Zimbabwe
 
+25 mars
+9 septembre
+21 juillet
+22 décembre
+3 décembre
 13 octobre
 11 octobre
+1er mars
 
 *
 
@@ -1102,19 +1155,37 @@ a
 
 Entrée en vigueur
 
+2002
+2003 A
+2011 A
+2006
+2004
 2009 A
 2007 A
+2012 A
 
+23 juin
+8 décembre
+19 octobre
+22 mars
+3 mars
 11 janvier
 9 janvier
+30 mai
 
+2002
+2003
+2011
+2007
+2005
 2010
 2008
+2012
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
@@ -1124,4 +1195,4 @@ Pour le Royaume en Europe.
 
 10
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
