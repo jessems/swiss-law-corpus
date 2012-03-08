@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2011-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20110923/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20110923-it-pdf-a.pdf"
+version: "2012-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120309/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120309-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 23 settembre 2011)
+del 2 ottobre 2000 (Stato 9 marzo 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -291,13 +291,12 @@ http://www.un.org/sc/committees/1267/removed.shtml
 6
 
 Nuovo testo giusta il n. I dell'O del DFE del 6 mag. 2011 (RU 2011 1797). Vedi anche
-le mod. del 21 giu. 2011 (RU 2011 2933) e del 20 set. 2011, in vigore dal 23 set. 2011
-(RU 2011 4395).
+le mod. del 21 giu. 2011 (RU 2011 2933), del 20 set. 2011 (RU 2011 4395) e del
+6 mar. 2012, in vigore dal 9 mar. 2012 (RU 2012 965).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo
 dell’all. 2 nella sua ultima versione aggiornata e le modifiche successive possono
 essere ottenuti presso la Segreteria di Stato dell’economia (SECO), Sanzioni, Holzikofenweg 36, 3003 Berna. L’all. 2 e le sue modifiche si possono consultare anche all’indirizzo
-Internet:
-http://www.seco.admin.ch/themen/00513/00620/00622/00623/index.html?lang=it.
+Internet: www.seco.admin.ch/themen/00513/00620/00622/00623/index.html?lang=it.
 Fa fede la versione stampata.
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a

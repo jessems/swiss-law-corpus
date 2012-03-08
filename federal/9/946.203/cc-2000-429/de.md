@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2011-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20110923/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20110923-de-pdf-a.pdf"
+version: "2012-03-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120309/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120309-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 23. September 2011)
+vom 2. Oktober 2000 (Stand am 9. März 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -290,10 +290,10 @@ http://www.un.org/sc/committees/1267/removed.shtml
 6
 
 Fassung gemäss Ziff. I der V des EVD vom 6. Mai 2011 (AS 2011 1797). Siehe auch die
-Änd. vom 21. Juni 2011 (AS 2011 2933) und vom 20. Sept. 2011, in Kraft seit 23. Sept.
-2011 (AS 2011 4395). Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige Text des Anhangs 2 in der letzten aktualisierten Fassung sowie nachfolgende Änderungen sind beim Staatssekretariat für Wirtschaft (SECO), Ressort
-Sanktionen, Effingerstrasse 27, 3003 Bern, erhältlich. Anhang 2 und seine Änderungen
-sind auch auf folgender Internetseite zu finden:
+Änd. vom 21. Juni 2011 (AS 2011 2933), vom 20. Sept. 2011 (AS 2011 4395) und vom 6.
+März 2012, in Kraft seit 9. März 2012 (AS 2012 965). Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige Text des Anhangs 2 in der
+letzten aktualisierten Fassung sowie nachfolgende Änderungen sind beim Staatssekretariat für Wirtschaft (SECO), Ressort Sanktionen, Effingerstrasse 27, 3003 Bern, erhältlich.
+Anhang 2 und seine Änderungen sind auch auf folgender Internetseite zu finden:
 http://www.seco.admin.ch/themen/00513/00620/00622/00623/index.html?lang=de
 Verbindlich ist die gedruckte Fassung.
 
