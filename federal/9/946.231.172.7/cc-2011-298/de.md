@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Verordnung vom 18. Mai 2011 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2012-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20120207/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20120207-de-pdf-a.pdf"
+version: "2012-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20120310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20120310-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 18. Mai 2011 (Stand am 7. Februar 2012)
+vom 18. Mai 2011 (Stand am 10. März 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -606,8 +606,8 @@ Vertrauter von Mahir Al-Assad;
 Beteiligung am gewaltsamen
 Vorgehen gegen Demonstranten.
 
-Fassung gemäss Ziff. I der V des EVD vom 3. Febr. 2012, in Kraft seit 7. Febr. 2012
-(AS 2012 735).
+Fassung gemäss Ziff. I der V des EVD vom 8. März 2012, in Kraft seit 10. März 2012
+(AS 2012 1209).
 
 9
 
@@ -848,7 +848,8 @@ Leiter der Schutzeinheit des
 Präsidenten; Beteiligung am
 gewaltsamen Vorgehen gegen
 Demonstranten; Cousin ersten
-Grades von Präsident Bashar AlAssad.
+Grades von Präsident Bashar
+Al-Assad.
 Direktor von Military Housing
 Establishment; finanziert das
 Regime; Cousin ersten Grades von
@@ -952,9 +953,8 @@ Beteiligung an der Repression
 gegen Demonstranten.
 Generalmajor; Leiter der Abteilung für innere Sicherheit des
 Nachrichtendienstes, Beteiligung
-am
-gewaltsamen Vorgehen gegen die
-Zivilbevölkerung.
+am gewaltsamen Vorgehen gegen
+die Zivilbevölkerung.
 Enger Verbündeter und Onkel
 mütterlicherseits von Bashar und
 Mahir Al-Assad; Geschäftspartner
@@ -1017,8 +1017,7 @@ geboren 1935 in Aleppo
 Funktion bzw. Gründe
 
 Stellvertreter von Mahir Al-Assad;
-Befehlshaber der an der Repression beteiligten Militärpolizeieinheit
-der 4. Militärdivision.
+Befehlshaber der an der Repression beteiligten Militärpolizeieinheit der 4. Militärdivision.
 Direktor des Versorgungsbüros
 des syrischen Verteidigungsministeriums, der Beschaffungsstelle für
 sämtliche Rüstungsgüter der
@@ -1035,9 +1034,12 @@ der Repression und dem gewaltsamen Vorgehen gegen die Zivilbevölkerung in Damas
 des Präsidenten Bashar Al-Assad
 für strategische Fragen und militärnachrichtendienstliche Angelegenheiten.
 Brigadegeneral; örtlicher Leiter
-des syrischen militärischen Nachrichtendienstes (SMI) in Dayr azZor; unmittelbare Beteiligung an
-der Repression und dem gewaltsamen Vorgehen gegen die Zivilbevölkerung in Dayr az-Zor und
-Alboukamal.
+des syrischen militärischen Nachrichtendienstes (SMI) in Dayr
+az-Zor; unmittelbare Beteiligung
+an der Repression und dem
+gewaltsamen Vorgehen gegen die
+Zivilbevölkerung in Dayr az-Zor
+und Alboukamal.
 Stellvertretender Vizeminister;
 ehemaliger Verteidigungsminister;
 Sondergesandter des Präsidenten
@@ -1156,13 +1158,6 @@ Personalausweis-Nr.)
 Fares Chehabi
 (Fares Shihabi)
 
-52.
-
-Emad Ghraiwati
-
-geboren im März 1959 in
-Damaskus
-
 53.
 
 Tarif Akhras
@@ -1196,7 +1191,7 @@ Jumah Al-Ahmad
 
 58.
 
-Lu'ai al-Ali
+Lu’ai al-Ali
 
 59.
 
@@ -1207,14 +1202,16 @@ Ayyub
 
 Jasim al-Furayj
 
+61.
+
+Aous (Aws) Aslan
+
+geboren 1958
+
 Funktion bzw. Gründe
 
 Präsident der Industriekammer
 Aleppo; unterstützt das syrische
-Regime in wirtschaftlicher Hinsicht.
-Präsident der Industriekammer
-Damaskus (Zuhair Ghraiwati
-Sons); unterstützt das syrische
 Regime in wirtschaftlicher Hinsicht.
 Gründer der Akhras Group (Rohstoffe, Handel, Verarbeitung und
 Logistik), Homs; unterstützt das
@@ -1236,8 +1233,8 @@ Gewalt gegen Demonstranten in
 ganz Syrien.
 Oberst; Leiter des syrischen
 militärischen Nachrichtenwesens,
-Abteilung Dera'a; verantwortlich
-für die Gewalt gegen Demonstranten in Dera'a.
+Abteilung Dera’a; verantwortlich
+für die Gewalt gegen Demonstranten in Dera’a.
 Generalleutnant; stellvertretender
 Generalstabschef (Personal und
 Arbeitskräfte); verantwortlich für
@@ -1247,26 +1244,18 @@ Generalleutnant; Generalstabschef;
 verantwortlich für die Anwendung
 von Gewalt gegen Demonstranten
 in ganz Syrien.
+General; Bataillonskommandeur in
+der Republikanischen Garde; steht
+Mahir Al-Assad und Präsident
+Al-Assad nahe; ist an gewaltsamen
+Repressionen gegen die Zivilbevölkerung im gesamten Hoheitsgebiet Syriens beteiligt.
 
 15
 
 946.231.172.7
 
-Aussenhandel
-
 Name
 (und ggf. Aliasname)
-
-Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
-Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
-61.
-
-Aous (Aws) Aslan
-
-geboren 1958
 
 62.
 
@@ -1296,11 +1285,19 @@ Mujahed Ismail
 
 Saqr Khayr Bek
 
-General; Bataillonskommandeur in
-der Republikanischen Garde; steht
-Mahir Al-Assad und Präsident
-Al-Assad nahe; ist an gewaltsamen
-Repressionen gegen die Zivilbevölkerung im gesamten Hoheitsgebiet Syriens beteiligt.
+69.
+
+Nazih
+
+16
+
+Aussenhandel
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
 General; Sicherheitschef der
 4. Division; Berater von Mahir
 Al-Assad und Koordinator der
@@ -1339,8 +1336,11 @@ Hoheitsgebiet Syriens beteiligt.
 Stellvertretender Innenminister;
 verantwortlich für die gewaltsamen Repressionen gegen die
 Zivilbevölkerung in Syrien.
-
-16
+Generalmajor; stellvertretender
+Leiter der Direktion für allgemeines Nachrichtenwesen; verantwortlich für die Anwendung von
+Gewalt in ganz Syrien und für
+Einschüchterung und Folter von
+Demonstranten.
 
 946.231.172.7
 
@@ -1351,10 +1351,6 @@ Name
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
-
-69.
-
-Nazih
 
 70.
 
@@ -1374,7 +1370,7 @@ Tala Mustafa Tlass
 
 74.
 
-Fu'ad Tawil
+Fu’ad Tawil
 
 75.
 
@@ -1383,15 +1379,11 @@ Al-Jleilati
 Dr. Mohammad
 Nidal Al-Shaar
 
-Generalmajor; stellvertretender
-Leiter der Direktion für allgemeines Nachrichtenwesen; verantwortlich für die Anwendung von
-Gewalt in ganz Syrien und für
-Einschüchterung und Folter von
-Demonstranten.
 Bataillonskommandeur in der
 4. Division; verantwortlich für die
 gewaltsamen Repressionen gegen
-die Zivilbevölkerung in Deïr elZor.
+die Zivilbevölkerung in Deïr
+el-Zor.
 Generalmajor; Kommandeur der
 18. Panzerdivision. Verantwortlich
 für die Gewalt gegen Demonstranten in Homs.
@@ -1404,9 +1396,9 @@ Adresse: Kasaa, rue
 Anwar al Attar, al-Midani- Rechtsberater, Financier und
 Beauftragter von Rami Makhlouf
 Gebäude, Damaskus.
-und Khaldoun Makhlouf; zusamSyrischer Reisepass
+und Khaldoun Makhlouf; zusamSyrischer Reisepass Nr.
 men mit Bashar Al-Assad an der
-Nr. 004326765, ausgestellt Finanzierung eines Immobilienam 2.11.2008, gültig bis
+004326765, ausgestellt am Finanzierung eines Immobilien2.11.2008, gültig bis
 projekts in Latakia beteiligt;
 November 2014.
 unterstützt das Regime finanziell.
@@ -1432,6 +1424,12 @@ Offizier am gewaltsamen Vorgehen in Homs beteiligt.
 Generalmajor und Stellvertretender Stabschef; als Offizier am
 gewaltsamen Vorgehen in Homs
 beteiligt.
+Brigadegeneral der 14. Division;
+als Offizier am gewaltsamen
+Vorgehen in Homs beteiligt.
+Brigadegeneral der 103. Brigade
+der Division der republikanischen
+Garde; als Offizier am gewaltsamen Vorgehen in Homs beteiligt.
 
 76.
 77.
@@ -1442,6 +1440,14 @@ Fahid Al-Jassim
 
 Ibrahim Al-Hassan
 
+79.
+
+Khalil Zghraybih
+
+80.
+
+Ali Barakat
+
 Funktion bzw. Gründe
 
 17
@@ -1450,14 +1456,6 @@ Funktion bzw. Gründe
 
 Name
 (und ggf. Aliasname)
-
-79.
-
-Khalil Zghraybih
-
-80.
-
-Ali Barakat
 
 81.
 
@@ -1502,6 +1500,10 @@ Ramadan Mahmoud Ramadan
 Ahmed Yousef
 Jarad
 
+91.
+
+Naim Jasem Suleiman
+
 18
 
 Aussenhandel
@@ -1511,12 +1513,6 @@ Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
-Brigadegeneral der 14. Division;
-als Offizier am gewaltsamen
-Vorgehen in Homs beteiligt.
-Brigadegeneral der 103. Brigade
-der Division der republikanischen
-Garde; als Offizier am gewaltsamen Vorgehen in Homs beteiligt.
 Brigadegeneral der 103. Brigade
 der Division der republikanischen
 Garde; als Offizier am gewaltsamen Vorgehen in Homs beteiligt.
@@ -1536,14 +1532,14 @@ Brigadegeneral; Befehlshaber des
 154. Regiments; erteilte den
 Befehl, auf Demonstranten in
 Damaskus und Umgebung, u.a. in
-Mo'adamiyeh, Douma (Duma),
+Mo’adamiyeh, Douma (Duma),
 Abasiyeh, zu schiessen.
-Generalmajor; Befehlshaber der 4.
-Division; erteilte den Befehl, auf
-Demonstranten in Damaskus und
-Umgebung, u.a. in Mo'adamiyeh,
-Douma (Duma), Abasiyeh, zu
-schiessen.
+Generalmajor; Befehlshaber der
+4. Division; erteilte den Befehl,
+auf Demonstranten in Damaskus
+und Umgebung, u.a. in
+Mo’adamiyeh, Douma (Duma),
+Abasiyeh, zu schiessen.
 Generalmajor; Befehlshaber des
 35. Regiments der Sondereinsatzkräfte; erteilte den Befehl, auf
 Demonstranten in Baniyas und
@@ -1553,6 +1549,10 @@ Brigadegeneral; Befehlshaber der
 auf Demonstranten in Deraa zu
 schiessen und dabei Maschinengewehre und Flugabwehrgeschütze
 einzusetzen.
+Generalmajor; Befehlshaber der
+3. Division; erteilte den Befehl,
+auf Demonstranten in Douma zu
+schiessen.
 
 946.231.172.7
 
@@ -1561,10 +1561,6 @@ Massnahmen gegenüber Syrien
 Name
 (und ggf. Aliasname)
 
-91.
-
-Naim Jasem Suleiman
-
 92.
 
 Jihad Mohamed
@@ -1572,7 +1568,7 @@ Sultan
 
 93.
 
-Fo'ad Hamoudeh
+Fo’ad Hamoudeh
 
 94.
 
@@ -1599,16 +1595,13 @@ Jamal Yunes
 Mohsin Makhlouf
 
 100. Ali Dawwa
+101. Mohamed Khaddor
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
-Generalmajor; Befehlshaber der 3.
-Division; erteilte den Befehl, auf
-Demonstranten in Douma zu
-schiessen.
 Brigadegeneral; Befehlshaber der
 65. Brigade; erteilte den Befehl,
 auf Demonstranten in Douma zu
@@ -1640,13 +1633,20 @@ Menschen auf Dächern zu schiessen.
 Brigadegeneral; Befehlshaber des
 555. Regiments; Erteilte den
 Befehl, auf Demonstranten in
-Mo'adamiyeh zu schiessen.
+Mo’adamiyeh zu schiessen.
 Brigadegeneral; erteilte den
 Befehl, auf Demonstranten in
 Al-Herak zu schiessen.
 Brigadegeneral; erteilte den
 Befehl, auf Demonstranten in
 Al-Herak zu schiessen.
+Brigadegeneral; Befehlshaber der
+106. Brigade, Präsidentengarde;
+erteilte den Befehl, Demonstranten
+mit Stöcken zu schlagen und sie
+anschliessend zu verhaften; verantwortlich für die Unterdrückung
+von friedlichen Demonstranten in
+Douma.
 
 19
 
@@ -1659,8 +1659,6 @@ Aussenhandel
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
-
-101. Mohamed Khaddor
 
 102. Suheil Salman
 Hassan
@@ -1678,7 +1676,7 @@ Ibrahim
 108. Mehran (auch
 Mahran) Khwanda
 
-20
+109. Dr. Wael Nader AlHalqi
 
 geboren am 11.5.1938;
 Reisepässe: Nr. 3298 858,
@@ -1687,16 +1685,21 @@ Nr. 001452904, gültig bis
 29.11.2011;
 Nr. 006283523, gültig bis
 28.6.2017.
+geboren 1964 in der
+Provinz Daraa
+
+110. Mansour Fadlallah
+Azzam
+111. Dr. Emad AbdulGhani Sabouni
+
+geboren 1960 in der
+Provinz Sweida
+geboren 1964 in Damaskus
+
+20
 
 Funktion bzw. Gründe
 
-Brigadegeneral; Befehlshaber der
-106. Brigade, Präsidentengarde;
-erteilte den Befehl, Demonstranten
-mit Stöcken zu schlagen und sie
-anschliessend zu verhaften; verantwortlich für die Unterdrückung
-von friedlichen Demonstranten in
-Douma.
 Generalmajor; Befehlshaber der
 5. Division; erteilte den Befehl,
 auf Demonstranten im Gouvernement Deraa zu schiessen.
@@ -1723,10 +1726,67 @@ von Gefangenen.
 Eigentümer des Transportunternehmens Qadmous Transport Co.;
 unterstützt logistisch die regierungsfreundlichen Milizen
 («Schabbihas») bei der gewaltsamen Unterdrückung der Zivilbevölkerung.
+Gesundheitsminister. Unter seiner
+Verantwortung wurden Krankenhäuser angewiesen, Demonstranten die Behandlung zu verweigern.
+Präsidialamtsminister; Berater des
+Präsidenten.
+Minister für Kommunikation und
+Technologie. Unter seiner Verantwortung wird der freie Zugang zu
+den Medien ernstlich behindert.
 
 946.231.172.7
 
 Massnahmen gegenüber Syrien
+
+Name
+(und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+112. Sufian Allaw
+
+geboren 1944 in
+al-Bukamal, Deir Ezzor
+
+113. Dr. Adnan Slakho
+
+geboren 1955 in Damaskus
+
+114. Dr. Saleh AlRashed
+
+geboren 1964 in der
+Provinz Aleppo
+
+115. Dr. Fayssal Abbas
+
+geboren 1955 in der
+Provinz Hama
+
+Minister für Öl und mineralische
+Ressourcen; verantwortlich für die
+Politik in den Bereichen Öl und
+mineralische Ressourcen, die eine
+bedeutende Quelle zur finanziellen
+Unterstützung des Regimes darstellen.
+Minister für Industrie; verantwortlich für die Politik in den Bereichen Wirtschaft und Industrie, die
+eine bedeutende Quelle zur finanziellen Unterstützung des Regimes
+darstellen.
+Minister für Bildung. Unter seiner
+Verantwortung werden Schulen als
+Behelfsgefängnisse genutzt.
+Minister für Verkehr. Unter seiner
+Verantwortung wird logistische
+Unterstützung für die Repression
+geleistet.
+
+21
+
+946.231.172.7
+
+Aussenhandel
 
 B. Unternehmen und Organisationen
 Name
@@ -1778,6 +1838,8 @@ IRGC (alias QudsEinheit)
 11. Cham Investment
 Group
 
+22
+
 Adresse
 
 Postfach 108, Damaskus
@@ -1822,7 +1884,7 @@ Cham – Holding
 PO Box 9525;
 Tel.: +963 11 9962
 Tochterunternehmen der
-Cham - Holding
+Cham Holding
 (Sehanya daraa Highway,
 PO Box 9525;
 Tel.: +963 11 9962
@@ -1844,15 +1906,13 @@ Regime finanziert.
 Wirtschaftliche Einheit, die das
 Regime finanziert.
 
-21
-
 946.231.172.7
+
+Massnahmen gegenüber Syrien
 
 Name
 
 12. Real Estate Bank
-
-Aussenhandel
 
 Adresse
 
@@ -1892,7 +1952,7 @@ Tel.: +963 11 2212345;
 Fax: +963 11 44694450;
 E-Mail:
 sales@eltelme.com Website: www.eltelme.com
-16. Ramak ConstructiAnschrift: Daa'ra Highons Co.
+16. Ramak ConstructiAnschrift: Daa’ra Highons Co.
 way, Damaskus;
 Tel.: +963 11 6858111;
 Mobiltel.:
@@ -1912,8 +1972,6 @@ sorohco@gmail.com;
 Website:
 http://sites.google.com/
 site/sorohco
-
-22
 
 Gründe
 
@@ -1937,11 +1995,13 @@ und anderen Gebäuden für militärische Zwecke.
 Investitionen in örtliche Rüstungsprojekte, Herstellung von Waffenteilen und dazugehörigen Erzeugnissen; zu 100 % im Eigentum von
 Rami Makhlouf.
 
+23
+
 946.231.172.7
 
-Massnahmen gegenüber Syrien
-
 Name
+
+Aussenhandel
 
 Adresse
 
@@ -1964,6 +2024,8 @@ unterstützt.
 21.
 
 22.
+
+24
 
 Thawra Street,
 Ste Building 6. Etage,
@@ -2031,16 +2093,15 @@ die unmittelbar zur Überwachung
 von Demonstranten und Repression
 gegen Demonstranten dient.
 
-23
-
 946.231.172.7
+
+Massnahmen gegenüber Syrien
 
 Name
 
 23. Business Lab
 
 24. Industrial Solutions
-
 25. Mechanical Construction Factory
 (MCF)
 26. Syronics – Syrian
@@ -2056,10 +2117,6 @@ Corporation (GPC)
 30. Al Furat Petroleum
 Company
 
-24
-
-Aussenhandel
-
 Adresse
 
 Gründe
@@ -2071,8 +2128,7 @@ Tel.: +963 11 2725499;
 Fax: +963 11 2725399
 Baghdad Street 5,
 PO Box 6394, Damaskus;
-Tel./Fax:
-+963 11 4471080
+Tel./Fax: +963 11 4471080
 PO Box 35202,
 Industrial Zone,
 Al- Qadam Road,
@@ -2142,9 +2198,9 @@ Zu 50 % im Eigentum von GPC
 stehendes Joint Venture; unterstützt
 das Regime finanziell.
 
-946.231.172.7
+25
 
-Massnahmen gegenüber Syrien
+946.231.172.7
 
 Name
 
@@ -2166,6 +2222,10 @@ Commercial Bank
 Company
 38. Dijla Petroleum
 Company
+
+26
+
+Aussenhandel
 
 Adresse
 
@@ -2246,12 +2306,9 @@ Joint Venture von GPC; leistet
 finanzielle Unterstützung für das
 Regime.
 
-25
+Massnahmen gegenüber Syrien
 
 946.231.172.7
-
-Aussenhandel
-
 Anhang 318
 (Art. 1a Abs. 1)
 
@@ -2294,7 +2351,13 @@ Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech (z. B. Asphal
 
 18
 
-26
-
 Eingefügt durch Ziff. III der V vom 23. Sept. 2011 (AS 2011 4483). Fassung gemäss
 Ziff. I der V des EVD vom 7. Dez. 2011, in Kraft seit 9. Dez. 2011 (AS 2011 6269).
+
+27
+
+946.231.172.7
+
+28
+
+Aussenhandel

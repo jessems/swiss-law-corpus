@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordonnance du 18 mai 2011 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2012-02-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20120207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20120207-fr-pdf-a.pdf"
+version: "2012-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20120310/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20120310-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 18 mai 2011 (Etat le 7 février 2012)
+du 18 mai 2011 (Etat le 10 mars 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -533,7 +533,7 @@ l’utilisation des biens cités dans la présente liste.
 Mesures à l’encontre de la Syrie
 
 Annexe 217
-(art. 2, al. 1 et 4, al. 1)
+(art. 2, al. 1, et 4, al. 1)
 
 Personnes physiques, entreprises et entités soumises
 aux mesures prévues aux art. 2 et 4
@@ -585,7 +585,7 @@ Président de la République;
 Ordonnateur et maître
 d’œuvre de la répression
 contre les manifestants.
-Commandant de la 4e division blindée de l’armée,
+Commandant de la 4ème division blindée de l’armée,
 membre du commandement
 central du parti Baath,
 homme fort de la Garde
@@ -629,8 +629,8 @@ Mahir Al-Assad; impliqué
 dans la répression contre les
 manifestants.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 3 fév. 2012, en vigueur depuis
-le 7 fév. 2012 (RO 2012 735).
+Nouvelle teneur selon le ch. I de l’O du DFE du 8 mars 2012, en vigueur depuis
+le 10 mars 2012 (RO 2012 1209).
 
 9
 
@@ -1198,12 +1198,6 @@ Samir Hassan
 Fares Chehabi (Fares
 Shihabi)
 
-52.
-
-Emad Ghraiwati
-
-Né en mars 1959 à Damas.
-
 53.
 
 Tarif Akhras
@@ -1221,6 +1215,13 @@ Né en 1949 à Lattaquié.
 Tayseer Qala Awwad
 
 Né en1943à Damas.
+
+56.
+
+Dr. Adnan Hassan
+Mahmoud
+
+Né en 1966à Tartous
 
 Né à Lattaquié.
 
@@ -1251,11 +1252,6 @@ commerce et d’industrie
 d’Alep; apporte un soutien
 économique au régime
 syrien.
-Président de la chambre
-d’industrie de Damas (Zuhair
-Ghraiwati Sons); apporte un
-soutien économique au
-régime syrien.
 Fondateur du groupe Akhras
 (matières premières, commerce, transformation et
 logistique), Homs; apporte
@@ -1270,27 +1266,16 @@ notamment soutenu les
 politiques et les pratiques
 d’arrestation et de détention
 arbitraires.
+Ministre de l’information;
+associé au régime syrien,
+notamment par le soutien et
+la contribution qu’il a apportés à la politique de l’information de celui-ci.
 
 15
 
 946.231.172.7
 
-Commerce extérieur
-
 Nom (et alias éventuels)
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
-Fonction resp. motifs
-
-56.
-
-Dr. Adnan Hassan
-Mahmoud
-
-Né en 1966à Tartous
 
 57.
 
@@ -1316,11 +1301,22 @@ Aous (Aws) Aslan
 
 Ghassan Belal
 
-Ministre de l’information;
-associé au régime syrien,
-notamment par le soutien et
-la contribution qu’il a apportés à la politique de
-l’information de celui-ci.
+63.
+
+Abdullah Berri
+
+16
+
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Né en 1958.
+
+Fonction resp. motifs
+
 Général de division; commandant des forces spéciales;
 responsable du recours à la
 violence exercée contre des
@@ -1362,20 +1358,17 @@ répression violente exercée
 contre la population civile
 sur l’ensemble du territoire
 syrien.
-
-16
-
-Né en 1958.
+Dirige les milices de la
+famille Berri; responsable
+des milices progouvernementales impliquées dans la répression
+violente exercée contre la
+population civile à Alep.
 
 946.231.172.7
 
 Mesures à l’encontre de la Syrie
 
 Nom (et alias éventuels)
-
-63.
-
-Abdullah Berri
 
 64.
 
@@ -1401,17 +1394,16 @@ Saqr Khayr Bek
 
 Nazih
 
+70.
+
+Kifah Moulhem
+
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
 
 Fonction resp. motifs
 
-Dirige les milices de la
-famille Berri; responsable
-des milices progouvernementales impliquées dans la répression
-violente exercée contre la
-population civile à Alep.
 Membre de l’armée électronique syrienne; participation
 à la répression violente et
 appel à la violence contre la
@@ -1451,6 +1443,11 @@ l’ensemble du territoire
 syrien ainsi que de
 l’intimidation et de la torture
 de manifestants.
+Commandant de bataillon au
+sein de la 4ème division;
+responsable de la répression
+violente exercée contre la
+population civile à Deir ezZor.
 
 17
 
@@ -1463,10 +1460,6 @@ Nom (et alias éventuels)
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
-
-70.
-
-Kifah Moulhem
 
 71.
 
@@ -1497,19 +1490,18 @@ Al-Shaar
 
 Fahid Al-Jassim
 
-Commandant de bataillon au
-sein de la 4ème division;
-responsable de la répression
-violente exercée contre la
-population civile à Deir ezZor.
+78.
+
+Ibrahim Al-Hassan
+
 Général de division; commandant de la 18ème division
 blindée; responsable du
 recours à la violence exercée
 contre des manifestants à
 Homs.
-Né le 24 août 1959 à
-Dirige le cabinet Sabbagh et
-Damas. Adresse: Kasaa, rue Associés (Damas), avocat au
+Né le 24 août 1959 à DaDirige le cabinet Sabbagh et
+mas. Adresse: Kasaa, rue
+Associés (Damas), avocat au
 Anwar al Attar, immeuble al barreau de Paris; conseiller
 Midani, Damas. Passeport
 juridique et financier et
@@ -1517,7 +1509,7 @@ Syrien no 004326765
 gestionnaire des affaires de
 délivré le 2/11/2008, valable Rami Makhlouf et de Khaljusqu’en novembre 2014
 doun Makhlouf; associé à
-Bachar Al- Assad dans le
+Bachar Al-Assad dans le
 financement d’un projet
 immobilier à Lattaquié;
 fournit un soutien au financement du régime.
@@ -1549,6 +1541,9 @@ Général de corps d’armée et
 Chef d’état-major; militaire
 impliqué dans les violences
 commises à Homs.
+Général de division et Vicechef d’état-major; militaire
+impliqué dans les violences
+commises à Homs.
 
 18
 
@@ -1559,10 +1554,6 @@ Fonction resp. motifs
 Mesures à l’encontre de la Syrie
 
 Nom (et alias éventuels)
-
-78.
-
-Ibrahim Al-Hassan
 
 79.
 
@@ -1600,25 +1591,24 @@ Ghiath Fayad
 
 Jawdat Ibrahim Safi
 
+88.
+
+Muhammad Ali Durgham
+
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
 
 Fonction resp. motifs
 
-Général de division et Vicechef d’état-major; militaire
-impliqué dans les violences
-commises à Homs.
 Brigadier de la 14ème division; militaire impliqué dans
 les violences commises à
 Homs.
-Brigadier de la 103ème
-brigade de la division de la
+Brigadier de la 103ème brigade de la division de la
 Garde républicaine; militaire
 impliqué dans les violences
 commises à Homs.
-Brigadier de la 103ème
-brigade de la division de la
+Brigadier de la 103ème brigade de la division de la
 Garde républicaine. Militaire
 impliqué dans les violences
 commises à Homs.
@@ -1647,16 +1637,18 @@ de tirer sur les manifestants à
 Damas et dans ses environs,
 notamment à Mo’adamiyeh,
 Douma, Abbassieh et Duma.
+Général de division; commandant de la 4ème Division;
+a ordonné aux troupes de
+tirer sur les manifestants à
+Damas et dans ses environs,
+notamment à Mo’adamiyeh,
+Douma, Abbassieh et Duma.
 
 19
 
 946.231.172.7
 
 Nom (et alias éventuels)
-
-88.
-
-Muhammad Ali Durgham
 
 89.
 
@@ -1681,11 +1673,15 @@ Fo’ad Hamoudeh
 
 94.
 
-Bader Aqel
+Bader Aqe
 
 95.
 
 Ghassan Afif
+
+96.
+
+Mohamed Maaruf
 
 20
 
@@ -1697,12 +1693,6 @@ de passeport/carte d’identité)
 
 Fonction resp. motifs
 
-Général de division; commandant de la 4ème Division;
-a ordonné aux troupes de
-tirer sur les manifestants à
-Damas et dans ses environs,
-notamment à Mo’adamiyeh,
-Douma, Abbassieh et Duma.
 Général de division; commandant du 35ème Régiment
 des Forces spéciales; a
 ordonné aux troupes de tirer
@@ -1726,24 +1716,26 @@ manifestants à Idlib au début
 du mois de septembre 2011.
 Général de division; commandant des Forces spéciales; a ordonné aux soldats de
 ramasser les corps et de les
-remettre au "moukhabarat"
+remettre au «moukhabarat»
 (services de sécurité et de
 renseignement); responsable
 des violences à Bukamal.
-Général de brigade; commandant issu du 45ème
-Régiment; commandant des
-opérations militaires à Homs,
-Baniyas et Idlib.
+Général de brigade;
+commandant issu du
+45ème Régiment; commandant des opérations militaires
+à Homs, Baniyas et Idlib.
+Général de brigade;
+commandant issu du
+45ème Régiment; commandant des opérations militaires
+à Homs; a donné l’ordre de
+tirer sur les manifestants à
+Homs.
 
 946.231.172.7
 
 Mesures à l’encontre de la Syrie
 
 Nom (et alias éventuels)
-
-96.
-
-Mohamed Maaruf
 
 97.
 
@@ -1771,11 +1763,6 @@ de passeport/carte d’identité)
 
 Fonction resp. motifs
 
-Général de brigade; commandant issu du 45ème
-Régiment; commandant des
-opérations militaires à Homs;
-a donné l’ordre de tirer sur
-les manifestants à Homs.
 Général de brigade; commandant de la 134ème Brigade; a ordonné aux troupes de
 tirer sur des maisons et sur
 des personnes sorties sur les
@@ -1821,12 +1808,6 @@ Suweyda.
 
 Nom (et alias éventuels)
 
-Commerce extérieur
-
-Informations d’identification
-(date et lieu de naissance, numéro
-de passeport/carte d’identité)
-
 104. Ahmed Dibe
 
 105. Makhmoud al- Khattib
@@ -1839,15 +1820,18 @@ Ibrahim
 108. Mehran (ou Mahran)
 Khwanda
 
+109. Dr. Wael Nader Al –
+Halqi
+110. Mansour Fadlallah
+Azzam
+
 22
 
-né le 11.05.1938;
-Passeports: no 3298 858, a
-expiré le 09.05.2004,
-no 001452904, expirera le
-29.11.2011,
-no 006283523, expirera le
-28.06.2017.
+Commerce extérieur
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
 
 Fonction resp. motifs
 
@@ -1882,19 +1866,85 @@ que chef de la section régionale de Deraa de la Direction
 de la sécurité politique,
 responsable de la détention et
 de la torture de prisonniers.
+né le 11.05.1938;
 Propriétaire de la compagnie
+Passeports: no 3298 858, a
 de transports Qadmous
+expiré le 09.05.2004,
 Transport Co.; fournit un
-appui logistique à la répression violente exercée contre
+o
+n 001452904, expirera le
+appui logistique à la répres29.11.2011,
+sion violente exercée contre
+o
+n 006283523, expirera le
 la population civile dans les
+28.06.2017.
 zones d’action des milices
-pro-gouvernemen-tales
+pro-gouvernementales
 impliquées dans les violences
 («chabbihas»).
+Né en 1964 dans la province Ministre de la santé Sous son
+de Deraa.
+autorité, les hôpitaux ont
+reçu l’ordre de refuser de
+soigner les protestataires.
+Né en 1960 dans la province Ministre des affaires préside As- Suwayda.
+dentielles Conseiller du
+président.
 
 946.231.172.7
 
 Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+111. Dr. Emad Abdul-Ghani
+Sabouni
+
+112. Sufian Allaw
+
+113. Dr. Adnan Slakho
+
+114. Dr. Saleh Al-Rashed
+
+115. Dr. Fayssal Abbas
+
+Fonction resp. motifs
+
+Né en 1964 à Damas.
+
+Ministre des communications
+et de la technologie Sous son
+autorité, la liberté d’accès
+aux médias est gravement
+entravée.
+Né en 1944 à al-Bukamal,
+Ministre du pétrole et des
+province de Deir es-Zor.
+ressources minières Responsable des politiques concernant le pétrole et les ressources minières qui constituent
+une source importante de
+soutien financier pour le
+régime
+Né en 1955 à Damas.
+Ministre de l’industrie
+Responsable des politiques
+économiques et industrielles
+qui fournissent des ressources et un soutien au régime.
+Né en 1964 à Alep.
+Ministre de l’éducation Sous
+son autorité, les écoles sont
+utilisées comme prisons de
+fortune
+Né en 1955 dans la province Ministre des transports Sous
+de Hama.
+son autorité, un soutien
+logistique est fourni à la
+répression.
 
 B. Entreprises et entités
 Nom
@@ -1915,6 +1965,40 @@ International
 Group)
 
 3.
+
+Adresse
+
+P.O. Box 108, Damas;
+Tél.: (+ 963) 11 2110059,
++963 11 211004;
+Fax: +963 93 3333149
+Baghdad Street,
+P.O. Box 8254, Damas;
+Tél.: +963 11 2316675;
+Fax: +963 11 2318875;
+Site Internet:
+www.hamshointl. com;
+Adresse électronique:
+info@hamshointl.com;
+hamshogroup@yahoo.com
+
+Motifs
+
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Mohamed
+Hamcho ou Hamsho; source de
+financement pour le régime.
+
+23
+
+946.231.172.7
+
+Nom
 
 4.
 
@@ -1948,34 +2032,18 @@ de la révolution
 
 11. Cham Investment
 Group
+12. Real Estate Bank
+
+13. Addounia TV (ou
+Dounia TV)
+
+24
+
+Commerce extérieur
 
 Adresse
 
-P.O. Box 108, Damas;
-Tél.: (+ 963) 11 2110059,
-+963 11 211004;
-Fax: +963 93 3333149
-Baghdad Street,
-P.O. Box 8254, Damas;
-Tél.: +963 11 2316675;
-Fax: +963 11 2318875;
-Site Internet:
-www.hamshointl. com;
-Adresse électronique:
-info@hamshointl.com;
-hamshogroup@yahoo.com
-
 Motifs
-
-Sous le contrôle de Rami
-Makhlouf; source de financement
-pour le régime.
-Sous le contrôle de Rami
-Makhlouf; source de financement
-pour le régime.
-Sous le contrôle de Mohamed
-Hamcho ou Hamsho; source de
-financement pour le régime.
 
 Société de travaux publics sous le
 contrôle de Riyad Chaliche et du
@@ -2007,17 +2075,33 @@ Filiale de la Holding Cham Entité économique finançant le
 régime.
 PO Box 9525;
 Tél.: +963 11 9962
-
-23
+Insurance Bldg. Yousef
+Banque d’État apportant un soutien
+Al-azmeh sqr. Damascus,
+financier au régime.
+PO Box: 2337 Damascus,
+Syrian Arab Republic;
+Tél.: +963 11 2456777 et
+2218602;
+Fax: +963 11 2237938 et
+2211186;
+Adresse électronique
+de la banque:
+Publicrelations@reb.sy;
+Site web: www.reb.sy
+Addounia TV a incité à la violence
+Tél.: +963 11 5667274,
+contre la population civile en Syrie.
++963 11 5667271;
+Fax: +963 11 5667272
+Site web:
+http://www.addounia.tv
 
 946.231.172.7
 
+Mesures à l’encontre de la Syrie
+
 Nom
-
-12. Real Estate Bank
-
-13. Addounia TV (ou
-Dounia TV)
 
 14. Cham Holding
 
@@ -2030,31 +2114,12 @@ Company)
 (ou Soroh Al Cham
 Company)
 
-24
-
-Commerce extérieur
+18. Syriatel
 
 Adresse
 
 Motifs
 
-Insurance Bldg. Yousef
-Al-azmeh sqr. Damascus,
-PO Box: 2337 Damascus,
-Syrian Arab Republic;
-Tél.: +963 11 2456777 et
-2218602;
-Fax: +963 11 2237938 et
-2211186;
-Adresse électronique
-de la banque:
-Publicrelations@reb.sy;
-Site web: www.reb.sy
-Tél.: +963 11 5667274,
-+963 11 5667271;
-Fax: +963 11 5667272
-Site web:
-http://www.addounia.tv
 Cham Holding Building
 Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq, P.O Box 9525;
 Tél.: +963 11 9962,
@@ -2089,12 +2154,12 @@ sorohco@gmail.com;
 Site web:
 http://sites.google.com/
 site/sorohco
-
-Banque d’État apportant un soutien
-financier au régime.
-
-Addounia TV a incité à la violence
-contre la population civile en Syrie.
+Thawra Street, Ste Building 6ème étage, BP 2900;
+Tél.: +963 11 6126270;
+Fax: +963 11 23739719;
+Courriel:
+info@syriatel.com.sy;
+Site web: http://syriatel.sy
 
 Contrôlée par Rami Makhlouf;
 première société holding de Syrie,
@@ -2116,27 +2181,44 @@ d’articles connexes destinés à
 l’armement; société détenue à
 100 % par Rami Makhlouf.
 
-946.231.172.7
+Contrôlée par Rami Makhlouf;
+apporte un soutien financier au
+régime; verse 50 % de ses bénéfices au gouvernement par le biais de
+son contrat de licence.
 
-Mesures à l’encontre de la Syrie
+25
+
+946.231.172.7
 
 Nom
 
-18. Syriatel
+Commerce extérieur
+
+Adresse
 
 19. Commercial Bank
 of Syria
 
-Adresse
+Banque d’État apportant un soutien
+financier au régime.
 
-Motifs
+20.
 
-Thawra Street, Ste Building 6ème étage, BP 2900;
-Tél.: +963 11 6126270;
-Fax: +963 11 23739719;
-Courriel:
-info@syriatel.com.sy;
-Site web: http://syriatel.sy
+Chaîne de télévision participant à
+des campagnes de désinformation
+et d’incitation à la violence contre
+les manifestants.
+
+21.
+
+22.
+
+23.
+
+24.
+
+26
+
 - Succursale de Damas,
 P.O. Box 2231, Moawiya
 St., Damascus; P.O. Box
@@ -2147,14 +2229,6 @@ Box 2, Kastel Hajjarin St.,
 Aleppo;
 SWIFT/BIC CMSY SY
 DA;
-
-Contrôlée par Rami Makhlouf;
-apporte un soutien financier au
-régime; verse 50 % de ses bénéfices au gouvernement par le biais de
-son contrat de licence.
-Banque d’État apportant un soutien
-financier au régime.
-
 Tous les bureaux dans le
 monde;
 Site web:
@@ -2163,7 +2237,7 @@ Tél.: +963 11 2218890;
 Fax: +963 11 2216975;
 Direction générale:
 dir.cbs@mail.sy
-20. Cham Press TV
+Cham Press TV
 Al Qudsi building, 2ème
 étage, Baramkeh, Damas;
 Tél: +963 11 2260805;
@@ -2172,12 +2246,12 @@ Adresse électronique:
 mail@champress. com;
 Site web:
 www.champress.net
-21. Al Watan
+Al Watan
 Al Watan Newspaper,
 Damas, Duty Free Zone;
 Tél.: +963 11 2137400;
 Fax: +963 11 2139928
-22. Centre d’études et
+Centre d’études et
 Barzeh Street
 de recherches syrien P.O. Box 4470
 (CERS) (ou CERS, Damas
@@ -2185,13 +2259,21 @@ Centre d’Etude et
 de Recherche
 Scientifique; ou
 SSRC, Scientific
-Studies and Research Center; ou
+Studies and
+Research Center; ou
 Centre de Recherche de Kaboun
+Business Lab
+Maysat Square Al Rasafi
+Street, Bldg. 9,
+P.O. Box 7155, Damas;
+Tél.: +963 11 2725499;
+Fax: +963 11 2725399
+Industrial Solutions Baghdad Street 5, P.O.
+Box 6394, Damas
+Tél. /fax:
++963 11 4471080
 
-Chaîne de télévision participant à
-des campagnes de désinformation
-et d’incitation à la violence contre
-les manifestants.
+Motifs
 
 Quotidien de presse participant à
 des campagnes de désinformation
@@ -2203,15 +2285,18 @@ matériels servant directement à la
 surveillance et la répression des
 manifestants.
 
-25
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
 
 946.231.172.7
 
+Mesures à l’encontre de la Syrie
+
 Nom
-
-23. Business Lab
-
-24. Industrial Solutions
 
 25. Mechanical Construction Factory
 (MCF)
@@ -2227,23 +2312,12 @@ Corporation (GPC)
 30. Al Furat Petroleum
 Company
 
-26
-
-Commerce extérieur
+31. Industrial Bank
 
 Adresse
 
 Motifs
 
-Maysat Square Al Rasafi
-Street, Bldg. 9,
-P.O. Box 7155, Damas;
-Tél.: +963 11 2725499;
-Fax: +963 11 2725399
-Baghdad Street 5, P.O.
-Box 6394, Damas
-Tél. /fax:
-+963 11 4471080
 P.O. Box 35202,
 Industrial Zone,
 Al- Qadam Road, Damas
@@ -2270,6 +2344,9 @@ Prime Minister Building,
 Société-écran servant à
 l’acquisition de matériel sensible
 par le CERS.
+Société-écran servant à
+l’acquisition de matériel sensible
+par le CERS.
 
 New Sham-Building of
 Syrian Oil Company, P.O.
@@ -2289,16 +2366,13 @@ Tél: +963 11 6183333,
 Fax: +963 11 6184444,
 +963 11 31914444;
 afpc@afpc.net.sy
+Dar Al Muhanisen Building, 7th Floor, Maysaloun
+Street, P.O. Box 7572,
+Damas;
+Tél: +963 11 222 8200,
++963 11 222 7910;
+Fax: +963 11 222 8412
 
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
-Société-écran servant à
-l’acquisition de matériel sensible
-par le CERS.
 Société-écran servant à
 l’acquisition de matériel sensible
 par le CERS.
@@ -2314,13 +2388,13 @@ Entreprise commune détenue à
 50 % par GPC. Apporte un soutien
 financier au régime.
 
+Banque d’État. Participe au financement du régime.
+
+27
+
 946.231.172.7
 
-Mesures à l’encontre de la Syrie
-
 Nom
-
-31. Industrial Bank
 
 32. Popular Credit
 Bank
@@ -2340,16 +2414,14 @@ Company
 38. Dijla Petroleum
 Company
 
+28
+
+Commerce extérieur
+
 Adresse
 
 Motifs
 
-Dar Al Muhanisen Building, 7th Floor, Maysaloun
-Street, P.O. Box 7572,
-Damas;
-Tél: +963 11 222 8200,
-+963 11 222 7910;
-Fax: +963 11 222 8412
 Dar Al Muhanisen Building, 6th Floor, Maysaloun
 Street, Damas;
 Tél: +963 11 222 7604,
@@ -2401,8 +2473,6 @@ Banque d’État. Participe au financement du régime.
 
 Banque d’État. Participe au financement du régime.
 
-Banque d’État. Participe au financement du régime.
-
 Filiale de la Commercial Bank of
 Syria. Participe au financement du
 régime.
@@ -2418,12 +2488,9 @@ Entreprise commune de GPC.
 Apporte un soutien financier au
 régime.
 
-27
+Mesures à l’encontre de la Syrie
 
 946.231.172.7
-
-Commerce extérieur
-
 Annexe 318
 (art. 1a, al. 1)
 
@@ -2468,7 +2535,13 @@ minéral (mastics bitumineux, cut-backs, par exemple)
 
 18
 
-28
-
 Introduite par le ch. III de l’O du 23 sept. 2011 (RO 2011 4483). Nouvelle teneur selon le
 ch. I de l’O du DFE du 7 déc. 2011, en vigueur depuis le 9 déc. 2011 (RO 2011 6269).
+
+29
+
+946.231.172.7
+
+30
+
+Commerce extérieur
