@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.110"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
-version: "2012-01-29"
-source: "https://www.lexfind.ch/tolv/12596/de"
+version: "2012-03-11"
+source: "https://www.lexfind.ch/tolv/12599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3128"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Friedhofordnung
 
 Verordnung über das Bestattungs- und Friedhofwesen 1)
 (Friedhofordnung)
-Vom 30. März 1999 (Stand 29. Januar 2012)
+Vom 30. März 1999 (Stand 11. März 2012)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf § 31 des Gesetzes betreffend die Bestattungen vom 9.
 Juli 1931 2),
@@ -41,7 +41,8 @@ Die Abteilung Bestattungswesen ist zuständig für: 4)
 a)
 die Verwaltung, den Unterhalt und den Betrieb des Friedhofs
 am Hörnli und der Gottesäcker Wolf, Riehen und Bettingen,
-soweit diese Aufgaben nicht von den Gemeinden selbst wahrgenommen werden;
+soweit diese Aufgaben nicht von den Gemeinden selbst
+wahrgenommen werden;
 b)
 die Aufsicht über den israelitischen Friedhof.
 
@@ -82,9 +83,11 @@ die Friedhofplanung;
 e)
 die Rechnungsführung des gesamten Bestattungs- und Friedhofwesens sowie die Entgegennahme und Verwaltung der
 Vorauszahlungen für Grabunterhalt;
-f) 6) …
+f) 6)
+…
 g)
-die Entscheide über Beitragsgesuche entsprechend einem einfachen Sarg;
+die Entscheide über Beitragsgesuche entsprechend einem
+einfachen Sarg;
 h)
 die Führung des Bestattungsregisters.
 2
@@ -101,7 +104,8 @@ b)
 die Vereinbarung der für die Bestattung erforderlichen Anordnungen und Massnahmen mit den Angehörigen;
 c)
 die Sicherstellung des Vollzugs dieser Anordnungen und
-Massnahmen bis zur Überführung der Leiche auf einen Friedhof bzw. Gottesacker oder bis zu deren Ausfuhr;
+Massnahmen bis zur Überführung der Leiche auf einen
+Friedhof bzw. Gottesacker oder bis zu deren Ausfuhr;
 d)
 die Entgegennahme von Erklärungen für Erd- oder Feuerbestattungen;
 e) 7) …
@@ -184,7 +188,8 @@ c)
 
 ihren Verlobten bzw. seine Verlobte, Ehegatten, ihre eingetragene Partnerin oder seinen eingetragenen Partner, die in
 faktischer Lebensgemeinschaft lebende Person,
-Blutsverwandte in gerader Linie, Geschwister, Halbgeschwister oder deren Ehegatten, eingetragene Partnerin oder eingetragenen Partner oder in faktischer Lebensgemeinschaft lebende Person sowie
+Blutsverwandte in gerader Linie, Geschwister, Halbgeschwister oder deren Ehegatten, eingetragene Partnerin oder eingetragenen Partner oder in faktischer Lebensgemeinschaft
+lebende Person sowie
 Personen, die zu ihr bzw. ihm im Mündel- oder Adoptionsverhältnis stehen.
 
 Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
@@ -205,6 +210,10 @@ Anmeldeverfahren
 
 Der Todesfall ist unverzüglich beim Zivilstandsamt anzumelden unter Vorlage der ärztlichen Todesbescheinigung sowie gegebenenfalls
 der schriftlichen Spitalanzeige und von Ausweispapieren der verstorbenen Person (Familienbüchlein bzw. Familienausweis, Niederlassungsausweis oder Aufenthaltsbewilligung).
+2
+Mit der Anmeldung des Todesfalles ist das Zivilstandsamt über eine
+allfällige Belassung der Leiche im Sterbehaus in Kenntnis zu setzen.
+Es informiert seinerseits den Kantonsärztlichen Dienst. 11)
 1
 
 § 8.
@@ -229,7 +238,8 @@ Die zur Anzeige des Todes verpflichtete Person hat insbesondere
 Durchführung der Bestattung gemäss § 20 des Bestattungsgesetzes
 vorliegt;
 a)
-welche Bestattungsart (Erdbestattung oder Kremation) gewünscht wird;
+welche Bestattungsart (Erdbestattung oder Kremation)
+gewünscht wird;
 b)
 ob ein unentgeltlicher Sarg beansprucht wird;
 c)
@@ -250,10 +260,12 @@ beigesetzt werden soll.
 1
 
 10)
+11)
 
 4
 
 § 7 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
+§ 7 Abs. 2 beigefügt durch RRB vom 23. 3. 2010 (wirksam seit 11. 3. 2012).
 
 390.110
 
@@ -299,11 +311,15 @@ Wird ein unentgeltlicher Sarg beansprucht, so stellt das Zivilstandsamt den ents
 3
 Alle Särge sollen aus biologisch leicht abbaubarem Holzmaterial bestehen und mit Einschluss der Ausladungen in der Regel folgende
 Masse nicht überschreiten:
-Für Kinder un- für Kinder von für Personen
-ter 2 Jahren
-2–14 Jahren
-über 14 Jahre
 1
+
+Für Kinder unter 2 Jahren
+
+für Kinder von
+2–14 Jahren
+
+für Personen
+über 14 Jahre
 
 Länge
 
@@ -322,9 +338,13 @@ Breite
 0,70 m
 
 Höhe
+
 0,30 m
+
 0,40 m
+
 0,55 m
+
 Die Querleisten am Boden sollen 5 cm hoch sein bei Särgen für Erdbestattung und 2 cm hoch bei solchen für Feuerbestattung.
 4
 
@@ -363,9 +383,9 @@ Hause
 Die Überführung einer verstorbenen Person auf einen baselstädtischen Friedhof oder an einen geeigneten Aufbahrungsort soll in der
 Regel möglichst umgehend und auf direktem Wege erfolgen.
 2
-Eine verstorbene Person kann mit Bewilligung des Gesundheitsamtes 11) bis zur Bestattung zu Hause aufgebahrt werden. Die Bewilligung darf nur für nicht-infektiöse Leichen und für eine Dauer von
-höchstens 72 Stunden erteilt werden und nur wenn die Aufbahrung
-keinen Anlass zu hygienischen Bedenken gibt.
+Eine verstorbene Person kann unter den Voraussetzungen von § 27
+des Bestattungsgesetzes zu Hause aufgebahrt werden. Der Kantonsärztliche Dienst kann die Belassung im Sterbehaus aus hygienischen
+Gründen untersagen. 12)
 3
 Die Überführung der Leiche nach dem betreffenden Friedhof muss
 spätestens zwei Stunden vor der Bestattung erfolgen.
@@ -378,11 +398,12 @@ Aufbahrung einer verstorbenen Person
 Jede verstorbene Person wird in der Regel in einem gekühlten Aufbahrungsraum aufgebahrt.
 1
 
-11)
+12)
 
 6
 
-§ 13 Abs. 2: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000.
+§ 13 Abs. 2 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 11. 3.
+2012).
 
 Friedhofordnung
 
@@ -395,7 +416,7 @@ Muss eine Leiche in eine Tiefkühlzelle gelegt werden, ist eine Gebühr zu entri
 2
 
 VI. Die Ausfuhr und Einfuhr von Leichen und Urnen
-§ 15. 12)
+§ 15. 13)
 
 Ausfuhr von Leichen und Urnen ins Ausland
 
@@ -410,7 +431,7 @@ durch das Zivilstandsamt ausgestellt.
 
 Ausfuhr von Leichen in andere Kantone
 
-… 13)
+… 14)
 2
 Wird die Leiche zur Kremation aus dem Kanton ausgeführt, bedarf
 es einer Bescheinigung des Institutes für Rechtsmedizin, dass gegen
@@ -431,22 +452,22 @@ Ausfuhr darf nur in plombierten Urnen erfolgen.
 
 Überführung von Leichen in den Kanton
 
-In folgenden Fällen darf die Leiche einer ausserhalb des Kantonsgebiets verstorbenen Person eingeführt werden: 14)
+In folgenden Fällen darf die Leiche einer ausserhalb des Kantonsgebiets verstorbenen Person eingeführt werden: 15)
 a)
 Wenn die verstorbene Person gemäss § 14 des Gesetzes
 betreffend die Bestattungen Anspruch auf unentgeltliche Bestattung hat;
 b)
-Wenn die verstorbene Person in einem bestehenden Familienoder Reihengrab bestattet werden kann;
+Wenn die verstorbene Person in einem bestehenden Familien- oder Reihengrab bestattet werden kann;
 1
 
 § 15 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
 § 16 Abs. 1 aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
-14)
+15)
 § 18 Abs. 1 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
-12)
 13)
+14)
 
 7
 
@@ -463,10 +484,10 @@ d)
 Wenn die Leiche lediglich zu Zwecken der Kremation überführt, die Urne jedoch auswärts beigesetzt werden soll.
 2
 Wird eine Leiche gemäss Abs. 1 lit. a bis c eingeführt, ist das Zivilstandsamt vorgängig zu informieren. Bei Überführungen gemäss Abs.
-1 lit. d ist die vorgängige Information an die Abteilung Bestattungswesen zu richten. 15)
+1 lit. d ist die vorgängige Information an die Abteilung Bestattungswesen zu richten. 16)
 3
 Die für die Überführung verantwortliche Person hat eine amtliche
-Todesbescheinigung beizubringen. Soll die in den Kanton zu überführende Leiche kremiert werden, sind ferner beizubringen: 16)
+Todesbescheinigung beizubringen. Soll die in den Kanton zu überführende Leiche kremiert werden, sind ferner beizubringen: 17)
 a)
 eine Erklärung der verstorbenen Person, dass sie Kremation
 wünschte, oder eine solche der nächsten Angehörigen, dass
@@ -483,7 +504,7 @@ sie Kremation wünschen und dass ein gegenteiliger Wunsch
 der verstorbenen Person nicht geäussert wurde;
 b)
 eine Bescheinigung der zuständigen Polizeibehörde des Sterbeortes, dass gegen die Kremation keine rechtlichen Bedenken bestehen.
-§ 19. 17)
+§ 19. 18)
 
 Gebühren für eingeführte Leichen
 
@@ -494,26 +515,26 @@ eingesargten Leiche im Leichenhause, der Benützung der
 Friedhofeinrichtungen sowie der Bestattung der Leiche in einem Sarggrab oder ihrer Einäscherung nebst der Beisetzung
 der Urne;
 b)
-eine Gebühr für die Einäscherung einer Leiche einer auswärts
-verstorbenen Person im Krematorium, wenn die Urne unmittelbar nachher auswärts beigesetzt wird.
+eine Gebühr für die Einäscherung einer Leiche einer auswärts verstorbenen Person im Krematorium, wenn die Urne
+unmittelbar nachher auswärts beigesetzt wird.
 1
 
 § 18 Abs. 2 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
 § 18 Abs. 3 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
-17)
+18)
 § 19 samt Titel in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
-15)
-
 16)
+
+17)
 
 8
 
 Friedhofordnung
 
-§ 20. 18)
+§ 20. 19)
 
 390.110
 
@@ -538,7 +559,7 @@ informieren.
 Die für die Einfuhr verantwortliche Person hat einen amtlichen Todesschein und eine Kremationsbescheinigung beizubringen.
 1
 
-§ 21. 19)
+§ 21. 20)
 
 Gebühren für eingeführte Urnen
 
@@ -547,8 +568,7 @@ Für die Beisetzung eingeführter Urnen, für die nach § 14 des Gesetzes betref
 
 § 22.
 
-Umfang der unentgeltlichen Bestattung bei Ein- und Ausfuhr
-von Leichen und Urnen
+Umfang der unentgeltlichen Bestattung bei Ein- und Ausfuhr von Leichen und Urnen
 
 Werden die Leichen von Personen, denen nach § 14 des Gesetzes
 betreffend die Bestattungen ein Anspruch auf unentgeltliche Bestattung im Kantonsgebiet zusteht, ein- oder ausgeführt, so erfährt dieser
@@ -559,14 +579,14 @@ Beitrag an einen einfachen Sarg geltend gemacht (§ 15 Abs. 2
 BestattungsG), wird dieser auf entsprechendes Gesuch an die
 Stadtgärtnerei ausgerichtet;
 b)
-soll die im Todeszeitpunkt im Kanton wohnhaft gewesene und
-hier verstorbene Person nicht im Kanton Basel-Stadt beigesetzt werden, besteht lediglich Anspruch auf unentgeltliche
-Lieferung des einfachen Sarges inklusive Einsargung und eines einfachen Leichenhemdes (§ 15 Abs. 3 BestattungsG).
-Wird ein privater Sarg gekauft, gehen dessen Kosten vollumfänglich zu Lasten der Hinterlassenschaft.
+soll die im Todeszeitpunkt im Kanton wohnhaft gewesene
+und hier verstorbene Person nicht im Kanton Basel-Stadt
+beigesetzt werden, besteht lediglich Anspruch auf unentgeltliche Lieferung des einfachen Sarges inklusive Einsargung
+und eines einfachen Leichenhemdes (§ 15 Abs. 3 BestattungsG). Wird ein privater Sarg gekauft, gehen dessen Kosten vollumfänglich zu Lasten der Hinterlassenschaft.
 1
 
-18)
 19)
+20)
 
 § 20 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
 § 21 samt Titel in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
@@ -831,8 +851,8 @@ c)
 d)
 
 Familienurnengräber und -urnennischen;
-grössere Familienbeisetzungsstätten an geeigneten Stellen des
-Friedhofes.
+grössere Familienbeisetzungsstätten an geeigneten Stellen
+des Friedhofes.
 
 § 37.
 
@@ -989,7 +1009,7 @@ fallen ohne Entschädigungsanspruch an die Stadtgärtnerei bzw. an die
 Gemeinde Riehen oder Bettingen zurück.
 1
 
-§ 45a. 20)
+§ 45a. 21)
 
 Übergabe einer Urne nach Ablauf der Ruhezeit an die
 Hinterbliebenen
@@ -1001,7 +1021,7 @@ Auf spezielles Gesuch hin kann vom Bau- und Verkehrsdepartement bzw. vom zustän
 Ausschüttung die Pietät bewahrt.
 1
 
-20)
+21)
 
 § 45a samt Titel eingefügt durch RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
@@ -1018,7 +1038,7 @@ IX. Ausgrabungen und Verlegungen von Urnen und Leichen
 Ausgrabung von Urnen
 
 In folgenden Fällen wird eine Urne auf Verlangen der berechtigten
-Personen von der Abteilung Bestattungswesen ausgegraben und verlegt: 21)
+Personen von der Abteilung Bestattungswesen ausgegraben und verlegt: 22)
 a)
 Wenn eine Urne aus einem Reihengrab in ein anderes bestehendes Reihengrab eines Angehörigen, in ein Familiengrab
 oder nach einem anderen Friedhof verlegt werden soll;
@@ -1026,7 +1046,7 @@ b)
 Wenn die Urne nach Ablauf der Ruhezeit und gestützt auf
 eine entsprechende Bewilligung den Angehörigen zur Aufbewahrung zu Hause oder zur Ausschüttung ausgehändigt wird.
 2
-Die Abteilung Bestattungswesen nimmt die Ausgrabung und Verlegung vor, wenn dem Vorhaben nichts entgegensteht. 22)
+Die Abteilung Bestattungswesen nimmt die Ausgrabung und Verlegung vor, wenn dem Vorhaben nichts entgegensteht. 23)
 3
 Die Verlegung von Urnen aus Gemeinschaftsgräbern ist ausgeschlossen.
 4
@@ -1041,9 +1061,9 @@ Ausgrabung von Gebeinen
 Die Ausgrabung und Verlegung einer Leiche vor Ablauf der Ruhefrist ist unzulässig, es sei denn, sie werde von einer Gerichts- oder Polizeibehörde verlangt.
 2
 Nach Ablauf der Ruhefrist nimmt die Abteilung Bestattungswesen
-auf Verlangen der berechtigten Personen eine Ausgrabung und Verlegung vor, wenn dafür triftige Gründe vorliegen. Die Abteilung Bestattungswesen bestimmt das entsprechende Vorgehen. 23)
+auf Verlangen der berechtigten Personen eine Ausgrabung und Verlegung vor, wenn dafür triftige Gründe vorliegen. Die Abteilung Bestattungswesen bestimmt das entsprechende Vorgehen. 24)
 3
-Die Abteilung Bestattungswesen nimmt die Ausgrabung und Verlegung vor, wenn dem Vorhaben nichts entgegensteht. 24)
+Die Abteilung Bestattungswesen nimmt die Ausgrabung und Verlegung vor, wenn dem Vorhaben nichts entgegensteht. 25)
 1
 
 § 48.
@@ -1051,7 +1071,7 @@ Die Abteilung Bestattungswesen nimmt die Ausgrabung und Verlegung vor, wenn dem 
 Gebühren und Kosten für Ausgrabungen und Verlegungen
 
 Für die Vornahme der Ausgrabung und Verlegung von Urnen oder
-Gebeinen werden Gebühren erhoben. 25)
+Gebeinen werden Gebühren erhoben. 26)
 2
 Sollen ausgegrabene Gebeine nachträglich kremiert werden, so ist
 eine weitere Gebühr zu entrichten.
@@ -1059,19 +1079,19 @@ eine weitere Gebühr zu entrichten.
 
 § 46 Abs. 1 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
-22)
+23)
 § 46 Abs. 2 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
-23)
+24)
 § 47 Abs. 2 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
-24)
+25)
 § 47 Abs. 3 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
-25)
+26)
 § 48 Abs. 1 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
-21)
+22)
 
 17
 
@@ -1080,11 +1100,11 @@ eine weitere Gebühr zu entrichten.
 Bestattungen
 
 Für das leer gewordene Reihengrab ist der Abteilung Bestattungswesen bzw. der Gemeinde Bettingen oder Riehen eine Unterhaltstaxe
-für die restliche Zeit der 20jährigen Ruhefrist im Voraus zu bezahlen. 26)
+für die restliche Zeit der 20jährigen Ruhefrist im Voraus zu bezahlen. 27)
 4
 Die Kosten eines neuen Sarges und des Transportes der Gebeine
 oder Urne nach dem neuen Beisetzungsort gehen zu Lasten der die
-Ausgrabung und Verlegung veranlassenden Person. 27)
+Ausgrabung und Verlegung veranlassenden Person. 28)
 3
 
 X. Grabmäler
@@ -1129,9 +1149,9 @@ an die Stadtgärtnerei erhoben werden. Diese ist innert 30 Tagen seit
 der Bewilligungserteilung schriftlich und begründet im Doppel einzureichen.
 1
 
-26)
-
 27)
+
+28)
 
 § 48 Abs. 3 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
@@ -1222,9 +1242,11 @@ Bestattungen
 
 Für liegende Platten auf Reihengräbern gelten folgende Masse:
 Länge
+
 Breite
+
 Dicke
-Urnenreihengräber
+
 maximal 70 cm
 
 50 cm (bei Plat- mindestens 8
@@ -1235,13 +1257,17 @@ maximal 80 cm
 
 maximal 60 cm
 
+Urnenreihengräber
+
 Erdbestattungsreihengräber
 mindestens 8
 cm
-5
+
 Das Bau- und Verkehrsdepartement kann für einzelne Grabfelder
 oder Sektionen ergänzende spezielle Vorschriften erlassen. Die Käuferin oder der Käufer eines Familiengrabrechtes wird beim Erwerb
 des Nutzungsrechtes auf allfällige besondere Bestimmungen hingewiesen.
+5
+
 § 57.
 
 Inschriften
@@ -1348,18 +1374,18 @@ Entfernen von Grabmälern
 Die Entfernung von Grabmälern, welche nicht im Rahmen einer ordentlichen Grababräumung nach Ablauf der gesetzlichen Ruhefrist
 von 20 Jahren erfolgt, bedarf einer Bewilligung der Abteilung Bestattungswesen. Die beauftragte Bildhauerfirma hat eine Bescheinigung
 der Auftraggeberin oder des Auftraggebers im Doppel einzureichen,
-aus welcher der erteilte Auftrag klar ersichtlich ist. 28)
+aus welcher der erteilte Auftrag klar ersichtlich ist. 29)
 2
 Auf Verlangen ist die erteilte Bewilligung dem Friedhofpersonal
 vorzuweisen.
 3
 Wird ein Grabmal im Rahmen einer ordentlichen Grababräumung
-nach Ablauf der gesetzlichen Ruhefrist von 20 Jahren entfernt, genügt eine vorgängige Meldung an die Abteilung Bestattungswesen. 29)
+nach Ablauf der gesetzlichen Ruhefrist von 20 Jahren entfernt, genügt eine vorgängige Meldung an die Abteilung Bestattungswesen. 30)
 4
-Die Entfernung eines Grabmals zur Anbringung einer Nach- und Inschrift untersteht der Meldepflicht gemäss § 62a. 30)
+Die Entfernung eines Grabmals zur Anbringung einer Nach- und Inschrift untersteht der Meldepflicht gemäss § 62a. 31)
 1
 
-§ 62a. 31)
+§ 62a. 32)
 
 Änderungen an bestehenden Grabmälern
 
@@ -1392,13 +1418,13 @@ Gräber steht das Personal der Stadtgärtnerei zur Verfügung. Erwünscht ist au
 § 62 Abs. 1 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1.
 2012).
 § 62 Abs. 3 beigefügt durch RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
-30)
-§ 62 Abs. 4 beigefügt durch RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
 31)
+§ 62 Abs. 4 beigefügt durch RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
+32)
 § 62a eingefügt durch RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
-28)
-
 29)
+
+30)
 
 22
 
@@ -1453,7 +1479,7 @@ werfen.
 Während der Dauer einer Beisetzung sind die Arbeiten auf den benachbarten Gräbern zu unterbrechen.
 1
 
-§ 66. 32)
+§ 66. 33)
 
 Anpflanzung durch private Gärtner
 
@@ -1461,7 +1487,7 @@ Gärtnereien, die sich gewerbsmässig mit den Anpflanzungen auf den
 Basler Friedhöfen befassen wollen, haben dies der Abteilung Bestattungswesen zu melden.
 1
 
-32)
+33)
 
 § 66 in der Fassung des RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
 
@@ -1683,9 +1709,9 @@ Mit dem Erlass dieser Verordnung wird die Verordnung über das
 Bestattungs- und Friedhofwesen vom 19. Februar 1980 aufgehoben.
 1
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 33)
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 34)
 
-33)
+34)
 
 Wirksam seit 8. 4. 1999.
 
