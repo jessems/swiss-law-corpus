@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.110"
 title: "Verordnung über das Bestattungs- und Friedhofwesen"
 lang: "de"
-version: "2012-01-29"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/390.110/versions/2042/show_as_json"
+version: "2012-03-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/390.110/versions/2292/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3128"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Bestattungs- und Friedhofwesen[^1]
 
 (Friedhofordnung)
 
-Vom 30. März 1999 (Stand 29. Januar 2012)
+Vom 30. März 1999 (Stand 11. März 2012)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -97,6 +97,8 @@ erlässt folgende Verordnung:
 
 <sup>1</sup> Der Todesfall ist unverzüglich beim Zivilstandsamt anzumelden unter Vorlage der ärztlichen Todesbescheinigung sowie gegebenenfalls der schriftlichen Spitalanzeige und von Ausweispapieren der verstorbenen Person (Familienbüchlein bzw. Familienausweis, Niederlassungsausweis oder Aufenthaltsbewilligung).
 
+<sup>2</sup> Mit der Anmeldung des Todesfalles ist das Zivilstandsamt über eine allfällige Belassung der Leiche im Sterbehaus in Kenntnis zu setzen. Es informiert seinerseits den Kantonsärztlichen Dienst. \*
+
 ###### § 8 Zur Anmeldung verpflichtete Personen
 
 <sup>1</sup> Zur Anmeldung der Todesfälle beim Zivilstandsamt sind diejenigen Personen verpflichtet, denen nach den Bestimmungen der Eidgenössischen Verordnung über das Zivilstandswesen die Pflicht zur Anzeige obliegt.
@@ -167,7 +169,7 @@ erlässt folgende Verordnung:
 
 <sup>1</sup> Die Überführung einer verstorbenen Person auf einen baselstädtischen Friedhof oder an einen geeigneten Aufbahrungsort soll in der Regel möglichst umgehend und auf direktem Wege erfolgen.
 
-<sup>2</sup> Eine verstorbene Person kann mit Bewilligung des Gesundheitsamtes[^4] bis zur Bestattung zu Hause aufgebahrt werden. Die Bewilligung darf nur für nicht-infektiöse Leichen und für eine Dauer von höchstens 72 Stunden erteilt werden und nur wenn die Aufbahrung keinen Anlass zu hygienischen Bedenken gibt.
+<sup>2</sup> Eine verstorbene Person kann unter den Voraussetzungen von § 27 des Bestattungsgesetzes zu Hause aufgebahrt werden. Der Kantonsärztliche Dienst kann die Belassung im Sterbehaus aus hygienischen Gründen untersagen. \*
 
 <sup>3</sup> Die Überführung der Leiche nach dem betreffenden Friedhof muss spätestens zwei Stunden vor der Bestattung erfolgen.
 
@@ -768,7 +770,7 @@ erlässt folgende Verordnung:
 
 <sup>1</sup> Mit dem Erlass dieser Verordnung wird die Verordnung über das Bestattungs- und Friedhofwesen vom 19. Februar 1980 aufgehoben.
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^5]
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam.[^4]
 
 KB 08.04.1999
 
@@ -784,6 +786,8 @@ KB 08.04.1999
 | 23.03.2010 | 29.01.2012 | § 2 Abs. 2, lit. f) | aufgehoben | - |
 | 23.03.2010 | 29.01.2012 | § 3 Abs. 1, lit. e) | aufgehoben | - |
 | 23.03.2010 | 29.01.2012 | § 7 | totalrevidiert | - |
+| 23.03.2010 | 11.03.2012 | § 7 Abs. 2 | eingefügt | - |
+| 23.03.2010 | 11.03.2012 | § 13 Abs. 2 | geändert | - |
 | 23.03.2010 | 29.01.2012 | § 15 | totalrevidiert | - |
 | 23.03.2010 | 29.01.2012 | § 16 Abs. 1 | aufgehoben | - |
 | 23.03.2010 | 29.01.2012 | § 18 Abs. 1 | geändert | - |
@@ -818,6 +822,8 @@ KB 08.04.1999
 | § 3 Abs. 1, lit. e) | 23.03.2010 | 29.01.2012 | aufgehoben | - |
 | § 6 Abs. 5 | 11.07.2006 | 10.12.2006 | geändert | - |
 | § 7 | 23.03.2010 | 29.01.2012 | totalrevidiert | - |
+| § 7 Abs. 2 | 23.03.2010 | 11.03.2012 | eingefügt | - |
+| § 13 Abs. 2 | 23.03.2010 | 11.03.2012 | geändert | - |
 | § 15 | 23.03.2010 | 29.01.2012 | totalrevidiert | - |
 | § 16 Abs. 1 | 23.03.2010 | 29.01.2012 | aufgehoben | - |
 | § 18 Abs. 1 | 23.03.2010 | 29.01.2012 | geändert | - |
@@ -843,5 +849,4 @@ KB 08.04.1999
 [^1]: Infolge Regierungs- und Verwaltungsreform RV09 sind etliche Zuständigkeiten innerhalb der kantonalen Verwaltung geändert worden. Mit der Zuständigkeitsverordnung vom 9. 12. 2008, § 3 Ziff. 42 (wirksam seit 1. 1. 2009, publiziert am 18. 3. 2009, SG 153.110) ist die vorliegende Verordnung an die damals neuen Zuständigkeitsregelungen angepasst worden (betr. §§ 2 samt Titel, 5 Abs. 1 und 2, 11 Abs. 5, 17, 22 Abs. 1 lit a, 25 Abs. 2, 26 Abs. 3, 28 Abs. 2, 29 Abs. 1, 32 Abs. 1, 34 Abs. 1, 37 Abs. 1 und 2, 40 Abs. 1, 42 Abs. 1, 44 Abs. 1 und 2, 45 Abs. 1 und 3, 46 Abs. 1, 47 Abs. 2, 48 Abs. 1 und 3, 50 Abs. 1, 3 und 7, 56 Abs. 5, 58 Abs. 1 und 2, 59 Abs. 2, 60, 61 Abs. 3, 62 Abs. 1, 63 Abs. 1, 64 Abs. 1, 2 und 4, 66, 67 Abs. 1, 68, 69, 70 Abs. 3 und 4, 72, 73, 74, 76 lit. d, 77, 78 Abs. 1, 79, 81 und 82).
 [^2]: SG 390.100.
 [^3]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^4]: § 13 Abs. 2: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste» gemäss RRB vom 28. 11. 2000.
-[^5]: Wirksam seit 8. 4. 1999.
+[^4]: Wirksam seit 8. 4. 1999.
