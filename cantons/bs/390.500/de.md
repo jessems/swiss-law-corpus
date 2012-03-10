@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "390.500"
 title: "Verordnung über Gebühren im Bestattungswesen"
 lang: "de"
-version: "2012-01-29"
-source: "https://www.lexfind.ch/tolv/12283/de"
+version: "2012-03-11"
+source: "https://www.lexfind.ch/tolv/12284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3084"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gebühren im Bestattungswesen: Verordnung
 390.500
 
 Verordnung über Gebühren im Bestattungswesen
-Vom 14. Dezember 2004 (Stand 29. Januar 2012)
+Vom 14. Dezember 2004 (Stand 11. März 2012)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Gesetz betreffend die Bestattungen vom 9. Juli
 1931 1) und auf das Gesetz über die Verwaltungsgebühren vom 9.
@@ -145,14 +145,6 @@ Anhang
 
 390.500
 
-CHF
-CHF
-CHF
-
-35
-35
-35
-
 Anhang: Gebührentarif
 
 A. Bewilligungen und Bescheinigungen
@@ -160,8 +152,8 @@ I. Zivilstandsamt
 1.
 2.
 3.
-4. 1)
-5. 2)
+4. 1 )
+5. 2 )
 
 Erklärung über die Bestattungsart
 Ausstellen eines Leichenpasses
@@ -169,78 +161,83 @@ Ausstellen einer Einsargungsbescheinigung
 …
 …
 
-II. Gesundheitsdienste
-Bewilligung zur Belassung der Leiche im Sterbehaus
+CHF 35
+CHF 35
+CHF 35
 
-CHF 115
+II. Gesundheitsdienste 3)
+…
 
 III. Stadtgärtnerei und Friedhöfe
 a)
 b)
 
-c) 3)
+c) 4 )
 d)
-e) 4)
+
+e) 5 )
 f)
 
-g) 5)
-h) 6)
+g) 6 )
+h) 7 )
 i)
-k)
 
 Kremationsbescheinigung
 Grabmalbewilligung inkl. Standfestigkeitsprüfung
-und vorgezogene Grabmalentsorgungsgebühr pro 20
-Nutzungsjahre
+und vorgezogene Grabmalentsorgungsgebühr pro
+20 Nutzungsjahre
 …
-Bewilligung zum gewerbsmässigen Stellen und Unterhalten von Grabmälern auf den Basler Friedhöfen
+Bewilligung zum gewerbsmässigen Stellen und
+Unterhalten von Grabmälern auf den Basler
+Friedhöfen
 …
-Bewilligung zur Beisetzung einer Leiche oder einer
-Urne in bestehendes Familiengrab nach Ablauf der
-gesetzlichen Ruhefrist über die Zahl der zulässigen
-Leichen hinaus
+Bewilligung zur Beisetzung einer Leiche oder einer Urne in bestehendes Familiengrab nach Ablauf der gesetzlichen Ruhefrist über die Zahl der
+zulässigen Leichen hinaus
 …
 …
-Übertragung eines Familiengrabes auf andere Verfügungsberechtigte
-Bewilligung zur Beisetzung einer Urne ausserhalb der
-Basler Friedhöfe
+Übertragung eines Familiengrabes auf andere
+Verfügungsberechtigte
 
-CHF
-
-35
+CHF 35
 
 CHF 115
 
-CHF
+CHF 35
 
-35
+CHF 35
 
-CHF
-
-35
-
-CHF 115
 CHF 115
 
 1)
 
 Ziff. I, 4. aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
 Ziff. I, 5. aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
-Ziff. III lit. c aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
-4)
-Ziff. III lit. e aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
-5)
-Ziff. III lit. g aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
-6)
-Ziff. III lit. h aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 29. 1. 2012).
-2)
 3)
+Ziff. II aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 11. 3. 2012).
+4)
+Ziff. III lit. c aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 29. 1.
+2012).
+5)
+Ziff. III lit. e aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 29. 1.
+2012).
+6)
+Ziff. III lit. g aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 29. 1.
+2012).
+7)
+Ziff. III lit. h aufgehoben durch RRB vom 23. 3. 2010 (wirksam seit 29. 1.
+2012).
+2)
 
 1
 
 390.500 Anhang
+k)
+
+Bewilligung zur Beisetzung einer Urne ausserhalb der Basler Friedhöfe
 
 Bestattungen
+
+CHF 115
 
 B. Dienstleistungen
 1. Vorbereitungshandlungen
@@ -255,16 +252,14 @@ f)
 g)
 h)
 
-Entgegennahme eines Sarges und Benützung der Infrastruktur im Zusammenhang mit einer Bestattung
-auf dem Friedhof Hörnli oder Wolfgottesacker
-Entgegennahme einer Aschenurne und Benützung der
-Infrastruktur im Zusammenhang mit einer Bestattung
-auf dem Friedhof Hörnli oder Wolfgottesacker
+Entgegennahme eines Sarges und Benützung der
+Infrastruktur im Zusammenhang mit einer Bestattung auf dem Friedhof Hörnli oder Wolfgottesacker
+Entgegennahme einer Aschenurne und Benützung der Infrastruktur im Zusammenhang mit einer Bestattung auf dem Friedhof Hörnli oder
+Wolfgottesacker
 Aufbahrung einfach UG
 Aufbahrung in offenem Aufbahrungsraum
 Aufbahrungsraum mit Blumenschmuck
-Aufbewahrung einer Leiche in einer Tiefkühlzelle
-(pro Tag)
+Aufbewahrung einer Leiche in einer Tiefkühlzelle (pro Tag)
 Ausschmückung eines Sarges
 Orgelspiel
 bei einer Dauer der Trauerfeier bis zu 45 Min.
@@ -296,15 +291,17 @@ k)
 2
 
 Kremation
-Aufbewahrung einer Urne im Krematorium ab 2. Monat pro zusätzlichen Monat
+Aufbewahrung einer Urne im Krematorium ab 2.
+Monat pro zusätzlichen Monat
 Urnenbeisetzung (Erwachsene und Kinder)
-Beisetzung in einem Gemeinschaftsgrab (ohne Namensnennung)
+Beisetzung in einem Gemeinschaftsgrab (ohne
+Namensnennung)
 Urnengeleit
 Trauerfeier am Grab
 Ausgrabung und allfällige Ausschüttung einer
 Aschenurne
-Herausnahme einer Aschenurne aus einer Nische und
-allfällige Ausschüttung
+Herausnahme einer Aschenurne aus einer Nische
+und allfällige Ausschüttung
 Wiederbeisetzung einer Aschenurne
 Urnentransport Wolf/Riehen/Bettingen
 
@@ -349,12 +346,10 @@ Trauerfeier am Grab
 Tieferlegung der Gebeine
 Ausgrabung einer eingesargten erwachsenen Leiche
 Ausgrabung eines eingesargten Kindes
-Transport exhumierter Gebeine durch das Amt Stadtgärtnerei und Friedhöfe (nach einem anderen Basler
-Friedhof)
-Wiederbeisetzung einer eingesargten erwachsenen
-Leiche
-Wiederbeisetzung einer eingesargten Leiche eines
-Kindes in ein Familiengrab
+Transport exhumierter Gebeine durch das Amt
+Stadtgärtnerei und Friedhöfe (nach einem anderen Basler Friedhof)
+Wiederbeisetzung einer eingesargten erwachsenen Leiche
+Wiederbeisetzung einer eingesargten Leiche eines Kindes in ein Familiengrab
 
 CHF 1‘561
 CHF 2‘353
@@ -366,10 +361,7 @@ CHF 500
 CHF 2‘150
 CHF 1‘450
 
-CHF
-
-140
-
+CHF 140
 CHF 2‘353
 CHF 2‘353
 
@@ -431,13 +423,9 @@ CHF
 69
 54
 
-CHF
-CHF
-CHF
-
-144
-192
-144
+CHF 144
+CHF 192
+CHF 144
 
 CHF
 CHF
@@ -447,13 +435,9 @@ CHF
 175
 216
 
-CHF
-CHF
-CHF
-
-340
-449
-563
+CHF 340
+CHF 449
+CHF 563
 
 CHF
 CHF
@@ -463,13 +447,9 @@ CHF
 210
 252
 
-CHF
-CHF
-CHF
-
-487
-557
-715
+CHF 487
+CHF 557
+CHF 715
 
 CHF
 CHF
@@ -477,25 +457,8 @@ CHF
 93
 145
 
-CHF
-CHF
-
-253
-426
-
-CHF
-CHF
-CHF
-
-131
-115
-169
-
-CHF
-CHF
-
-484
-416
+CHF 253
+CHF 426
 
 –
 –
@@ -503,15 +466,21 @@ CHF
 CHF
 CHF
 
+CHF 131
+CHF 115
+CHF 169
 242
 173
 
-Das Entgelt für den Unterhalt und die Bepflanzung besonderer Grabstätten
-wird aufgrund der Grabausmasse im Einzelfall berechnet und vertraglich
-festgelegt.
+CHF 484
+CHF 416
+
+Das Entgelt für den Unterhalt und die Bepflanzung besonderer
+Grabstätten wird aufgrund der Grabausmasse im Einzelfall berechnet
+und vertraglich festgelegt.
 3
-Die Gebühren und Entgelte für die Bepflanzung und den Unterhalt von
-Grabstätten können bis zu 20 Jahre im Voraus bezahlt werden.
+Die Gebühren und Entgelte für die Bepflanzung und den Unterhalt
+von Grabstätten können bis zu 20 Jahre im Voraus bezahlt werden.
 2
 
 4
@@ -521,28 +490,6 @@ Gebühren im Bestattungswesen: Verordnung
 Anhang
 
 390.500
-
-CHF
-CHF
-
-310
-104
-
-CHF
-CHF
-
-431
-145
-
-CHF
-CHF
-CHF
-CHF
-
-464
-155
-35
-60
 
 C. Gebrauchsüberlassung
 1. Kapellen
@@ -567,6 +514,15 @@ Kapellenbenützung Wolfgottesacker
 Orgelbenützung (fremde Organisten)
 Solistenproben (pro angebrochene 30 Min.)
 
+CHF 310
+CHF 104
+CHF 431
+CHF 145
+CHF 464
+CHF 155
+CHF 35
+CHF 60
+
 2. Grabstätten
 a)
 b)
@@ -588,12 +544,13 @@ Gemeinschaftsgrabplatz ohne Namensnennung
 CHF 500
 Anatomiegrabplatz
 gratis
-zusätzliche Urnenstelle in einem bestehenden Reihenwahlgrab
+zusätzliche Urnenstelle in einem bestehenden
+Reihenwahlgrab
 CHF 384
 2
-Das Entgelt für grössere, von der Norm abweichende Gräber wird durch
-Vereinbarung festgelegt. Es hängt von der Grösse und Lage ab und beträgt
-im Minimum CHF 12 und im Maximum CHF 40 pro Quadratmeter und
-Jahr und deckt auch die Kosten für den Unterhalt des Grünflächenanteils.
+Das Entgelt für grössere, von der Norm abweichende Gräber wird
+durch Vereinbarung festgelegt. Es hängt von der Grösse und Lage ab
+und beträgt im Minimum CHF 12 und im Maximum CHF 40 pro Quadratmeter und Jahr und deckt auch die Kosten für den Unterhalt des
+Grünflächenanteils.
 
 5
