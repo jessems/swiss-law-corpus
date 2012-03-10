@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/76271/de"
+version: "2012-03-11"
+source: "https://www.lexfind.ch/tolv/76272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "pdf"
 ---
 
 111.1
 Verfassung des Kantons Solothurn (KV)
-Vom 8. Juni 1986 (Stand 1. Januar 2011)
+Vom 8. Juni 1986 (Stand 11. März 2012)
 
 Das Volk des Kantons Solothurn,
 im Bewusstsein seiner Verantwortung vor Gott für Mensch, Gemeinschaft
@@ -1201,6 +1201,8 @@ Wirtschaft.
 Die Belange des Umweltschutzes, der Raumordnung und der Landwirtschaft sowie der soziale Friede sind zu berücksichtigen.
 4
 Der Kanton richtet seine eigenen volkswirtschaftlich bedeutsamen Tätigkeiten auf die Ziele der kantonalen Wirtschafts- und Sozialpolitik aus.
+5
+Der Kanton trifft Massnahmen, um die Regelungsdichte und die administrative Belastung für Unternehmen, insbesondere für die kleinen und mittleren Unternehmen (KMU), so gering wie möglich zu halten.*
 Art. 122 Landwirtschaft
 1
 Der Kanton trifft Massnahmen für eine naturnahe und leistungsfähige
@@ -1214,13 +1216,13 @@ Der Kanton übt die Aufsicht über alle Waldungen aus.
 Er gewährleistet die Erhaltung der Wälder in ihrer Schutz-, Nutz- und Erholungsfunktion.
 3
 Er fördert eine naturnahe Bewirtschaftung der Wälder.
-Art. 124 Krisenvorsorge
-1
-Der Kanton trifft im Rahmen seiner Möglichkeiten Massnahmen zur Milderung von Wirtschaftskrisen und ihren Folgen.
 
 23
 
 111.1
+Art. 124 Krisenvorsorge
+1
+Der Kanton trifft im Rahmen seiner Möglichkeiten Massnahmen zur Milderung von Wirtschaftskrisen und ihren Folgen.
 Art. 125 Öffentliche Sachen
 1
 Dem Kanton steht die Hoheit über die öffentlichen Sachen zu. Er regelt
@@ -1270,13 +1272,13 @@ d)
 Aufnahme von Darlehen und Anleihen;
 e)
 allfällige weitere Einnahmen.
-2
-Zweckverbände finanzieren ihre Ausgaben aus Leistungen der Mitglieder
-sowie aus Gebühren und Beiträgen. Sie erheben keine Steuern.
-
 24
 
 111.1
+Zweckverbände finanzieren ihre Ausgaben aus Leistungen der Mitglieder
+sowie aus Gebühren und Beiträgen. Sie erheben keine Steuern.
+2
+
 Art. 132 Kantonale Steuern
 1
 Der Kanton kann folgende Steuern erheben:
@@ -1335,13 +1337,14 @@ d)
 die Selbstvorsorge, namentlich eine angemessene Vermögensbildung;
 e)
 die berufliche Weiterbildung und Umschulung.
+
+25
+
+111.1
 Art. 135 Notzeiten
 1
 In Zeiten der Not kann zur Erfüllung ausserordentlicher Staatsaufgaben
 von den ordentlichen Grundsätzen der Steuererhebung abgewichen werden, jedoch nur befristet und auf dem Weg der Gesetzgebung.
-25
-
-111.1
 Art. 136 Finanzausgleich
 1
 Durch den Finanzausgleich sind ausgewogene Verhältnisse in der Steuerbelastung und in den Leistungen der Gemeinden zu erreichen.
@@ -1386,16 +1389,14 @@ mindestens einem Monat durchgeführter Beratung dem Volk den Entwurf
 für die total revidierte Verfassung. Sie kann die Verfassung als Ganzes oder
 in Teilen, mit oder ohne Varianten, dem Volk gleichzeitig zur Abstimmung
 unterbreiten.
-5
-Lehnt das Volk die Verfassung oder einen Teil davon ab, so erarbeitet die
-Revisionsbehörde einen zweiten Entwurf. Wird auch dieser vom Volk abgelehnt, so ist das Revisionsverfahren gescheitert.
-
 26
 
-8.2. Übergangsbestimmungen
-
 111.1
+Lehnt das Volk die Verfassung oder einen Teil davon ab, so erarbeitet die
+Revisionsbehörde einen zweiten Entwurf. Wird auch dieser vom Volk abgelehnt, so ist das Revisionsverfahren gescheitert.
+5
 
+8.2. Übergangsbestimmungen
 Art. 140 Inkrafttreten
 1
 Die Verfassung tritt am 1. Januar 1988 in Kraft.
@@ -1432,13 +1433,7 @@ Art. 146 Einbürgerungsgesuche
 1
 Beim Inkrafttreten dieser Verfassung hängige Einbürgerungsgesuche von
 Schweizern werden vom Regierungsrat behandelt.
-Art. 147 Kriminalgericht
-1
-Der Kantonsrat wählt auf den 1. Januar 1988 ein Kriminalgericht, bestehend aus zwei Oberrichtern und drei ständigen Laienrichtern. Die erste
-Amtsperiode endet 1993.
-2
-Bis zur Anpassung der gesetzlichen Bestimmungen regelt das Obergericht
-die Organisation und das Verfahren.
+
 1)
 
 GS 60, 47.
@@ -1446,10 +1441,16 @@ GS 60, 47.
 27
 
 111.1
+Art. 147 Kriminalgericht
+1
+Der Kantonsrat wählt auf den 1. Januar 1988 ein Kriminalgericht, bestehend aus zwei Oberrichtern und drei ständigen Laienrichtern. Die erste
+Amtsperiode endet 1993.
+2
+Bis zur Anpassung der gesetzlichen Bestimmungen regelt das Obergericht
+die Organisation und das Verfahren.
+3
 Strafverfahren, die am 1. Januar 1988 beim Schwurgericht hängig sind,
 richten sich nach altem Recht.
-3
-
 Art. 148 Unvereinbarkeit für Richter
 1
 Bis zur Anpassung des Gesetzes über die Gerichtsorganisation dürfen dem
@@ -1483,7 +1484,8 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 28. November 2004 am 5. Oktober 2005 (SR), 6. Oktober 2004 (NR);
 25. September 2005 am 9. Juni 2006 (SR), 12. Juni 2006 (NR);
 30. November 2008 am ...;
-26. September 2010 am 12. September 2011 (SR), 29. September 2011 (NR).
+26. September 2010 am 12. September 2011 (SR), 29. September 2011 (NR);
+11. März 2012 am ...
 
 28
 
@@ -1828,9 +1830,11 @@ Art. 74
 
 26.09.2010
 26.09.2010
+11.03.2012
 
 01.01.2011
 01.01.2011
+11.03.2012
 
 Art. 74 Abs. 1,
 b)
@@ -1870,6 +1874,7 @@ Art. 90 Abs. 1,
 b)
 Art. 90 Abs. 2
 Art. 90 Abs. 3
+Art. 121 Abs. 5
 
 30
 
@@ -1952,8 +1957,9 @@ aufgehoben
 
 geändert
 geändert
+eingefügt
 
--
+GS 2012, 15
 
 -
 
@@ -2243,6 +2249,7 @@ Art. 90 Abs. 3
 Art. 91 Abs. 1,
 e)
 Art. 91bis
+Art. 121 Abs. 5
 Art. 127
 Art. 133 Abs. 1
 Art. 133 Abs. 2
@@ -2410,21 +2417,25 @@ aufgehoben
 -
 
 28.11.2004
+11.03.2012
 04.12.1994
 12.06.1994
 25.09.1988
 04.12.1994
 
 01.08.2005
+11.03.2012
 16.12.1994
 12.05.1995
 21.06.1989
 14.03.1996
 
 eingefügt
+eingefügt
 aufgehoben
 geändert
 geändert
 eingefügt
 
+GS 2012, 15
 -
