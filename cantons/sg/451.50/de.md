@@ -3,37 +3,59 @@ jurisdiction: "SG"
 number: "451.50"
 title: "Regierungsbeschluss über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2008-01-08"
-source: "https://www.lexfind.ch/tolv/83503/de"
+version: "2012-03-13"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.50/versions/42/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16911"
-format: "pdf"
+format: "lexwork"
 ---
 
 451.50
 
-Regierungsbeschluss
-über den Beitritt des Kantons St.Gallen zum Konkordat über
-Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
-vom 4. Dezember 2007 1
+Regierungsbeschluss<br>über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
+
+vom 04.12.2007 (Stand 13.03.2012)
+
 Die Regierung des Kantons St.Gallen
+
 erlässt
-gestützt auf Art. 74 Abs. 2 Bst. a der Kantonsverfassung vom 10. Juni 2001 2
-als Beschluss:
 
-1.
-1 Der Kanton St.Gallen tritt dem Konkordat über Massnahmen gegen Gewalt
-anlässlich von Sportveranstaltungen bei.
-2.
-1 Der Beitritt wird rechtsgültig, wenn mindestens ein weiterer Kanton der
-Vereinbarung beitritt, frühestens jedoch am 1. Januar 2010.
-3.
-1 Dieser Erlass untersteht der Genehmigung des Kantonsrates.3
-Im Namen der Regierung,
-Die Präsidentin:
-Kathrin Hilber
-Der Staatssekretär:
-Martin Gehrer
+gestützt auf Art. 74 Abs. 2 Bst. a der Kantonsverfassung vom 10. Juni 2001[^1]
 
-1 In Vollzug ab 8. Januar 2008.
-2 sGS 111.1.
-3 Art. 65 Bst. c KV, sGS 111.1.
+als Beschluss:[^2]
+
+###### Ziff. 1
+
+<sup>1</sup> Der Kanton St.Gallen tritt dem Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen bei.
+
+###### Ziff. 1a\*
+
+<sup>1</sup> Der Kanton St.Gallen stimmt den am 2. Februar 2012 beschlossenen Änderungen des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^3] zu.
+
+###### Ziff. 2
+
+<sup>1</sup> Der Beitritt wird rechtsgültig, wenn mindestens ein weiterer Kanton der Vereinbarung beitritt, frühestens jedoch am 1. Januar 2010.
+
+###### Ziff. 3
+
+<sup>1</sup> Dieser Erlass untersteht der Genehmigung des Kantonsrates.[^4]
+
+nGS 44-114
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 44-114 | 04.12.2007 | 01.01.2008 |
+| Ziff. 1a | eingefügt | 47-99 | 13.03.2012 | *keine Angabe* |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 04.12.2007 | 01.01.2008 | Erlass | Grunderlass | 44-114 |
+| 13.03.2012 | *keine Angabe* | Ziff. 1a | eingefügt | 47-99 |
+
+[^1]: sGS 111.1.
+[^2]: nGS 44–114. In Vollzug ab 8. Januar 2008.
+[^3]: sGS 451.51.
+[^4]: Art. 65 Bst. c KV, sGS 111.1.
