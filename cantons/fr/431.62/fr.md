@@ -1,26 +1,26 @@
 ---
 jurisdiction: "FR"
 number: "431.62"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2011/12"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für die Studiengänge der Human- und Zahnmedizin an der Universität Freiburg im akademischen Jahr 2012/13"
 lang: "fr"
-version: "2011-03-15"
-source: "https://www.lexfind.ch/tolv/19968/fr"
+version: "2012-03-13"
+source: "https://www.lexfind.ch/tolv/19970/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4606"
 format: "pdf"
 ---
 
 431.62
 Ordonnance
-du 15 mars 2011
+du 13 mars 2012
 
 concernant la capacité d’accueil et le test d’aptitudes pour
 les voies d’études de médecine humaine et dentaire à
-l’Université de Fribourg pour l’année académique 2011/12
+l’Université de Fribourg pour l’année académique 2012/13
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l’Université ;
 Considérant :
-Le 4 mars 2011, la Conférence universitaire suisse, après avoir constaté que
+Le 8 mars 2012, la Conférence universitaire suisse, après avoir constaté que
 les capacités d’accueil étaient une nouvelle fois largement dépassées et que
 des transferts d’une université à l’autre ne parvenaient pas à résoudre les
 problèmes posés, a renouvelé sa recommandation aux cantons
@@ -28,9 +28,9 @@ universitaires de Zurich, Berne, Bâle et Fribourg de procéder au test
 d’aptitudes pour les études de médecine humaine et dentaire.
 Procéder au test d’aptitudes à Fribourg assure aux étudiants et étudiantes la
 possibilité de poursuivre leurs études dans une autre université, étant donné
-qu’une grande partie des étudiants et étudiantes continuent leurs études
-dans l’une des universités alémaniques qui ont introduit le test d’aptitudes.
-Le Rectorat de l’Université de Fribourg, en sa séance du 8 février 2011, a
+qu’une grande partie d’entre eux continuent leurs études dans l’une des
+universités alémaniques qui ont introduit le test d’aptitudes.
+Le Rectorat de l’Université de Fribourg, en sa séance du 24 janvier 2012, a
 préavisé favorablement le recours au test d’aptitudes dans ces conditions.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
@@ -44,7 +44,7 @@ Art. 2
 
 Capacité d’accueil
 
-Pour l’année académique 2011/12, la capacité d’accueil a été fixée à 103
+Pour l’année académique 2012/13, la capacité d’accueil a été fixée à 103
 places pour la première année d’études de médecine humaine et à 17 places
 pour la première année d’études de médecine dentaire.
 1
@@ -79,7 +79,7 @@ Participation aux frais
 1 Les candidats et candidates doivent s’acquitter d’une participation de 200
 
 francs aux frais liés au déroulement du test d’aptitudes.
-2 Toute personne n’ayant pas versé ce montant jusqu’au 24 mai 2011 au
+2 Toute personne n’ayant pas versé ce montant jusqu’au 22 mai 2012 au
 plus tard à la Conférence des recteurs des universités suisses n’est pas
 admise à passer le test d’aptitudes. Son inscription est considérée comme
 retirée.
@@ -88,7 +88,7 @@ Art. 7
 Date du test d’aptitudes
 
 Conformément à la décision de la Conférence universitaire suisse, le test
-d’aptitudes pour l’année académique 2011/12 est fixé au 8 juillet 2011.
+d’aptitudes pour l’année académique 2012/13 est fixé au 6 juillet 2012.
 Art. 8
 
 Irrégularités pendant le test d’aptitudes
@@ -143,7 +143,7 @@ Art. 10
 
 Candidats et candidates refusés
 
-1 Les candidats et candidates qui, en raison des résultats obtenus au test
+1 Les candidats et candidates qui, en raison des résultats acquis au test
 
 d’aptitudes, n’ont pas obtenu de place d’études peuvent s’inscrire à
 nouveau aux études de médecine et répéter le test. Seuls sont pris en
@@ -192,8 +192,8 @@ Changement d’université, changement de voie d’études
 1 Les étudiants et étudiantes en médecine humaine ou dentaire d’autres
 universités qui ont été admis aux études sur la base du test d’aptitudes
 peuvent être admis dès la deuxième année dans la voie d’études
-correspondante, à condition qu’ils satisfassent aux autres conditions
-d’admission et que des places d’études soient disponibles.
+correspondante, dans la mesure où ils satisfont aux autres conditions
+d’admission et que des places d’études sont disponibles.
 2 Les étudiants et étudiantes qui désirent changer entre les voies d’études de
 médecine dentaire et humaine peuvent être admis dès la deuxième année
 d’études, à condition que les résultats obtenus au test d’aptitudes
