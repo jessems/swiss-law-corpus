@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.14"
 title: "Règlement sur les secrétaires généraux de départements et le collège des secrétaires généraux"
 lang: "fr"
-version: "2009-06-11"
-source: "https://www.lexfind.ch/tolv/173279/fr"
+version: "2012-03-14"
+source: "https://www.lexfind.ch/tolv/173280/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31225"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 31 mai 1966
 (Entrée en vigueur : 4 juin 1966)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I(2) Secrétaires généraux
@@ -37,7 +37,7 @@ Le secrétaire général doit fournir à son chef tous les renseignements propre
 
 Chapitre II(2) Collège des secrétaires généraux
 Art. 4 (2) Composition
-1 Le chancelier d'Etat, ainsi que les secrétaires généraux de la chancellerie d'Etat et des départements forment le collège des secrétaires généraux (ci-après : le collège).
+1 Le chancelier d'Etat, ainsi que les secrétaires généraux de la chancellerie d'Etat et des départements forment le collège des secrétaires généraux (ci‑après : collège).
 2 Le collège est présidé par le chancelier d’Etat; en cas d’absence ou d’empêchement de celui-ci, c’est le secrétaire général de la chancellerie d’Etat qui assure la présidence, ou, si ce
 dernier est lui-même empêché, le doyen du collège.
 Empêchement(3)
@@ -66,14 +66,15 @@ Art. 7 (2) Procédure
 
 Chapitre III(3) Collèges spécialisés
 Art. 8 (3) Compétences et composition
-1 Le collège peut constituer des collèges spécialisés chargés, à titre permanent ou temporaire, de l’examen ou du suivi d’affaires relevant de leur champ d’activités. Ceux-ci préavisent
-et soumettent toute décision utile au collège.
-2 Le collège fixe la composition et la présidence des collèges spécialisés. Ils sont composés des collaborateurs de l’administration en charge du domaine concerné.
+1 Le collège peut instituer des groupes de travail chargés, à titre temporaire, de l'examen ou du suivi d'affaires relevant de leur champ d'activités. Ceux-ci préavisent et soumettent toute
+décision utile au collège. (4)
+2 Le Conseil d'Etat peut instituer des collèges spécialisés permanents chargés d'assurer la coordination transversale dans leur domaine respectif. (4)
 3 Les collèges spécialisés peuvent associer à leurs travaux tout service de l’administration ou toute personne extérieure à celle-ci dont le concours est jugé utile.
+4 Les membres des collèges spécialisés demeurent rattachés hiérarchiquement à leur département ou à la chancellerie d’Etat. (4)
 Art. 9 (3) Séances et procédure
-1 Les collèges spécialisés élaborent leurs propositions par consensus et rapportent régulièrement au collège.
+1 Les collèges spécialisés élaborent leurs propositions par consensus. (4)
 2 Les séances des collèges spécialisés se tiennent à huis clos.
-3 Au surplus, les règles relatives au collège s’appliquent par analogie.
+3 Les collèges spécialisés informent régulièrement le collège de l'avancée de leurs travaux. (4)
 
 Chapitre IV(3) Dispositions finales et transitoires
 Art. 10(3) Clause abrogatoire
@@ -102,11 +103,14 @@ Entrée en vigueur
 01.12.2005
 
 03.06.2009
+07.03.2012
 
 11.06.2009
+14.03.2012
 
 Modifications :
 1. n.t. : 5/2
 2. n. : chap. I, II, III, ( d. : 6 >> 8) 6, 7;
 n.t. : intitulé du règlement, 4, 5, 6
 3. n. : 4/3 (sous-note), 4/4, ( d. : chap. III >> chap. IV) chap. III, ( d. : 8 >> 10) 8, 9
+4. n. : 8/4; n.t. : 8/1, 8/2, 9/1, 9/3
