@@ -4,8 +4,8 @@ sr: "0.192.110.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/896"
 title: "Convenzione del 9 dicembre 1994 sulla sicurezza del personale delle Nazioni Unite e del personale associato"
 lang: "it"
-version: "2009-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20090518/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20090518-it-pdf-a.pdf"
+version: "2012-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20120315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20120315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall'Assemblea federale il 22 giugno 20072
 Ratificata con strumenti depositati dalla Svizzera il 9 novembre 2007
 Entrata in vigore per la Svizzera il 9 dicembre 2007
 
-(Stato 18 maggio 2009)
+(Stato 15 marzo 2012)
 
 Gli Stati parte alla presente Convenzione,
 profondamente preoccupati per l’aumentato numero dei morti e dei feriti fra i membri del personale delle Nazioni Unite e del personale associato, causato da attacchi
@@ -558,7 +558,7 @@ Sicurezza del personale delle Nazioni Unite e del personale associato
 
 0.192.110.01
 
-Campo d'applicazione il 18 maggio 20094
+Campo d'applicazione il 15 marzo 20124
 Stati partecipanti
 
 Ratifica
@@ -567,6 +567,7 @@ Dichiarazione di
 successione (S)
 
 Albania
+Arabia Saudita*
 Argentina
 Australia
 Austria
@@ -594,6 +595,7 @@ Costa Rica*
 Côte d'Ivoire
 Croazia
 Danimarca
+Dominicana, Repubblica
 Ecuador
 Estonia*
 Figi
@@ -601,12 +603,9 @@ Filippine
 Finlandia
 Francia
 Germania*
-Giamaica
-Giappone
-Grecia**
-Guatemala
 
 30 marzo
+22 marzo
 6 gennaio
 4 dicembre
 6 settembre
@@ -634,6 +633,7 @@ Guatemala
 13 marzo
 27 marzo
 11 aprile
+16 marzo
 28 dicembre
 8 marzo
 1° aprile
@@ -641,16 +641,13 @@ Guatemala
 5 gennaio
 9 giugno
 22 aprile
-8 settembre
-6 giugno
-3 agosto
-23 settembre
 
 4
 
 Entrata in vigore
 
 2001 A
+2010 A
 1997
 2000
 2000 A
@@ -678,6 +675,7 @@ Entrata in vigore
 2002 A
 2000 A
 1995
+2012 A
 2000 A
 2006 A
 1999
@@ -685,12 +683,9 @@ Entrata in vigore
 2001
 2000
 1997
-2000 A
-1995
-2000 A
-2008 A
 
 29 aprile
+21 aprile
 15 gennaio
 3 gennaio
 6 ottobre
@@ -718,6 +713,7 @@ Entrata in vigore
 12 aprile
 26 aprile
 15 gennaio
+15 aprile
 27 gennaio
 7 aprile
 1° maggio
@@ -725,12 +721,9 @@ Entrata in vigore
 4 febbraio
 9 luglio
 15 gennaio
-8 ottobre
-15 gennaio
-2 settembre
-23 ottobre
 
 2001
+2010
 1999
 2001
 2000
@@ -758,6 +751,7 @@ Entrata in vigore
 2002
 2000
 1999
+2012
 2001
 2006
 1999
@@ -765,13 +759,10 @@ Entrata in vigore
 2001
 2000
 1999
-2000
-1999
-2000
-2008
 
+RU 2007 6929, 2009 3189 e 2012 1553.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 11
 
@@ -786,6 +777,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Giamaica
+Giappone
+Grecia**
+Guatemala
 Guinea
 Guyana
 Irlanda
@@ -802,6 +797,7 @@ Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
+Malawi
 Mali
 Monaco
 Mongolia
@@ -810,9 +806,12 @@ Nauru
 Nepal*
 Norvegia
 Nuova Zelanda
-Paesi Bassi* a
-Antille olandesi
+Paesi Bassi*
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Panama
 Paraguay
 Polonia
@@ -821,15 +820,11 @@ Regno Unito**
 Romania
 Russia
 Samoa
-Senegal
-Serbia
-Singapore
-Slovacchia*
-Slovenia
-Spagna
-Sri Lanka
-Svezia
 
+8 settembre
+6 giugno
+3 agosto
+23 settembre
 7 settembre
 21 maggio
 28 marzo
@@ -846,6 +841,7 @@ Svezia
 8 settembre
 30 luglio
 6 marzo
+7 ottobre
 2 gennaio
 5 marzo
 25 febbraio
@@ -857,27 +853,11 @@ Svezia
 7 febbraio
 7 febbraio
 7 febbraio
-4 aprile
-30 dicembre
-22 maggio
-14 ottobre
-6 maggio
-29 dicembre
-25 giugno
-19 agosto
-9 giugno
-31 luglio
-26 marzo
-26 giugno
-21 gennaio
-13 gennaio
-23 settembre
-25 giugno
 
-12
-
-Entrata in vigore
-
+2000 A
+1995
+2000 A
+2008 A
 2000 A
 2004 A
 2002 A
@@ -894,6 +874,7 @@ Entrata in vigore
 2000 A
 2001
 2002 A
+2009 A
 2008 A
 1999 A
 2004 A
@@ -905,23 +886,11 @@ Entrata in vigore
 2002
 2002
 2002
-1996
-2008 A
-2000
-1998
-1998
-1997
-2001
-2005
-1999
-2003 A
-1996 A
-1996
-2004 A
-1998
-2003 A
-1996
 
+8 ottobre
+15 gennaio
+2 settembre
+23 ottobre
 7 ottobre
 20 giugno
 27 aprile
@@ -938,6 +907,7 @@ Entrata in vigore
 8 ottobre
 29 agosto
 5 aprile
+6 novembre
 1° febbraio
 4 aprile
 26 marzo
@@ -949,23 +919,11 @@ Entrata in vigore
 9 marzo
 9 marzo
 9 marzo
-15 gennaio
-29 gennaio
-21 giugno
-15 gennaio
-15 gennaio
-15 gennaio
-25 luglio
-18 settembre
-9 luglio
-30 agosto
-15 gennaio
-15 gennaio
-20 febbraio
-15 gennaio
-23 ottobre
-15 gennaio
 
+2000
+1999
+2000
+2008
 2000
 2004
 2002
@@ -982,6 +940,7 @@ Entrata in vigore
 2000
 2001
 2002
+2009
 2008
 1999
 2004
@@ -993,6 +952,42 @@ Entrata in vigore
 2002
 2002
 2002
+
+7 febbraio
+7 febbraio
+4 aprile
+30 dicembre
+22 maggio
+14 ottobre
+6 maggio
+29 dicembre
+25 giugno
+19 agosto
+
+2002
+2002
+1996
+2008 A
+2000
+1998
+1998
+1997
+2001
+2005
+
+9 marzo
+9 marzo
+15 gennaio
+29 gennaio
+21 giugno
+15 gennaio
+15 gennaio
+15 gennaio
+25 luglio
+18 settembre
+
+2002
+2002
 1999
 2009
 2000
@@ -1001,14 +996,10 @@ Entrata in vigore
 1999
 2001
 2005
-1999
-2003
-1999
-1999
-2004
-1999
-2003
-1999
+
+12
+
+Entrata in vigore
 
 Sicurezza del personale delle Nazioni Unite e del personale associato
 
@@ -1019,6 +1010,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Senegal
+Serbia
+Singapore
+Slovacchia*
+Slovenia
+Spagna
+Sri Lanka
+Svezia
 Svizzera
 Togo
 Tunisia*
@@ -1029,6 +1028,14 @@ Ungheria
 Uruguay
 Uzbekistan
 
+9 giugno
+31 luglio
+26 marzo
+26 giugno
+21 gennaio
+13 gennaio
+23 settembre
+25 giugno
 9 novembre
 21 aprile
 12 settembre
@@ -1043,6 +1050,14 @@ Uzbekistan
 
 Entrata in vigore
 
+1999
+2003 A
+1996 A
+1996
+2004 A
+1998
+2003 A
+1996
 2007 A
 2008
 2000
@@ -1053,6 +1068,14 @@ Entrata in vigore
 1999
 1996 A
 
+9 luglio
+30 agosto
+15 gennaio
+15 gennaio
+20 febbraio
+15 gennaio
+23 ottobre
+15 gennaio
 9 dicembre
 21 maggio
 12 ottobre
@@ -1063,6 +1086,14 @@ Entrata in vigore
 3 ottobre
 15 gennaio
 
+1999
+2003
+1999
+1999
+2004
+1999
+2003
+1999
 2007
 2008
 2000
@@ -1075,11 +1106,10 @@ Entrata in vigore
 
 * Riserve e dichiarazioni.
 **Obiezioni.
-Le riseve, dichiarazioni ed obiezioni non sono pubblicate nella RU. Il testo, in francese
-e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Al Regno in Europa.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 13
 
