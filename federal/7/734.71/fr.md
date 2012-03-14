@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordonnance du 14 mars 2008 sur l'approvisionnement en électricité (OApEl)"
 short: "OApEl"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20111001-fr-pdf-a.pdf"
+version: "2012-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20120315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20120315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.71
 
 (OApEl)
-du 14 mars 2008 (Etat le 1er octobre 2011)
+du 14 mars 2008 (Etat le 15 mars 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 30, al. 2, de la loi fédérale du 23 mars 2007 sur l’approvisionnement en
@@ -466,8 +466,6 @@ concernées.
 3 Le calcul des intérêts annuels des valeurs patrimoniales nécessaires à l’exploitation
 des réseaux obéit aux règles qui suivent.
 
-7
-
 a.
 
 Peuvent compter comme valeurs patrimoniales nécessaires à l’exploitation
@@ -475,18 +473,19 @@ des réseaux, au maximum:
 1. les valeurs résiduelles à l’achat ou à la fabrication des installations existantes résultant des amortissements au sens de l’al. 2 à la fin de l’exercice; et
 2. le capital de roulement net nécessaire à l’exploitation.
 
-b.
+b.7 Le taux d’intérêt des valeurs patrimoniales nécessaires à l’exploitation correspond au rendement moyen, en pourcent, des obligations de la Confédération d’une durée de 10 ans au cours des 60 mois écoulés, plus une indemnité
+de risque. Cette indemnité de risque s’élèvera à 1,93 point à partir de 2009, à
+1,73 point à partir de 2011, à 1,71 point à partir de 2012 et à 1,64 point à
+partir de 2013. En cas de modification de la prime de risque de marché, le
+Département fédéral de l’environnement, des transports, de l’énergie et de la
+communication (DETEC) adapte annuellement l’indemnité de risque après
+consultation de l’ElCom.
+4 Si, exceptionnellement, il n’est plus possible de déterminer les coûts d’acquisition
 
-Le taux d’intérêt des valeurs patrimoniales nécessaires à l’exploitation correspond au rendement moyen, en pourcent, des obligations de la Confédération d’une durée de 10 ans au cours des 60 mois écoulés, plus une indemnité
-de risque. Cette indemnité s’élèvera à 1,93 points à partir de 2009, à
-1,73 points à partir de 2011 et à 1,71 points à partir de 2012.7 En cas de
-modification de la prime de risque de marché, le Département fédéral de
-l’environnement, des transports, de l’énergie et de la communication
-(DETEC) adapte annuellement l’indemnité de risque après consultation de
-l’ElCom.
+ou de fabrication des installations, il faut les calculer comme suit: les coûts de rem7
 
-Nouvelle teneur de la phrase selon l’art. 1 de l’O du DETEC du 1er mars 2011 concernant
-l’indemnité de risque pour les valeurs patrimoniales nécessaires à l’exploitation des réseaux, en vigueur depuis le 15 mars 2011 (RO 2011 839).
+Nouvelle teneur selon l'art. 1 de l'O du DETEC du 27 fév. 2012, en vigueur depuis le 15
+mars 2012 (RO 2012 925)
 
 7
 
@@ -494,9 +493,7 @@ l’indemnité de risque pour les valeurs patrimoniales nécessaires à l’expl
 
 Energie
 
-4 Si, exceptionnellement, il n’est plus possible de déterminer les coûts d’acquisition
-
-ou de fabrication des installations, il faut les calculer comme suit: les coûts de remplacement sont déterminés de manière transparente sur la base d’indices des prix
+placement sont déterminés de manière transparente sur la base d’indices des prix
 officiels et appropriés, rétroactivement à la date d’acquisition ou de fabrication. Les
 coûts déjà facturés d’exploitation ou de capital des valeurs patrimoniales nécessaires
 à l’exploitation doivent être déduits. Dans tous les cas, seule entre en considération
@@ -547,11 +544,14 @@ LApEl.
 
 directement au réseau de transport, en proportion de l’énergie électrique soutirée par
 les consommateurs finaux:
+a.9 les coûts de gestion des systèmes, de gestion des mesures, de capacité de
+démarrage autonome et de fonctionnement en îlotage des équipements pro8
+9
 
 8
 
-8
-
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 6467).
 Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
 
@@ -559,8 +559,7 @@ Approvisionnement en électricité. O
 
 734.71
 
-a.9 les coûts de gestion des systèmes, de gestion des mesures, de capacité de
-démarrage autonome et de fonctionnement en îlotage des équipements producteurs, de maintien de la tension, de réglage primaire, ainsi que les parts
+ducteurs, de maintien de la tension, de réglage primaire, ainsi que les parts
 de réserve de puissance pour les réglages secondaire et tertiaire qui ne peuvent être imputés à un groupe-bilan. Leur montant maximum est fixé chaque
 année par l’ElCom;
 b.
@@ -618,25 +617,21 @@ réseaux des niveaux inférieurs demandent au réseau de niveau supérieur.
 chaque niveau de réseau, les coûts imputables ainsi que les taxes et prestations
 fournies aux collectivités publiques de ce niveau de réseau.
 
-9
-10
-
-Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 6467).
-RS 730.0
-
-9
-
-734.71
-
-Energie
-
 3 Si un réseau de distribution subit des surcoûts disproportionnés du fait du raccor-
 
 dement ou de l’exploitation d’équipements producteurs, ces surcoûts ne doivent pas
 être assimilés aux coûts du réseau, mais supportés dans une mesure raisonnable par
 les producteurs.
+10
+
+RS 730.0
+
+9
+
+734.71
 Art. 17
+
+Energie
 
 Imputation des coûts entre réseaux et détermination de la puissance
 maximale
@@ -678,20 +673,20 @@ Démarche en cas de congestion dans les fournitures transfrontalières
 mise en œuvre des dispositions sur les fournitures prioritaires prévues aux art. 13,
 al. 3 et 17, al. 2, LApEl et elle lui fait une proposition conforme à l’art. 17, al. 5,
 LApEl pour l’affectation des recettes.
-
-10
-
-Approvisionnement en électricité. O
-
-734.71
-
 2 Lors de l’attribution des capacités du réseau transfrontalier, les importateurs ne
 
 peuvent faire valoir le caractère prioritaire de l’approvisionnement de base des
 consommateurs finaux au sens de l’art. 17, al. 2, LApEl que s’ils établissent
 l’impossibilité de faire face à leurs obligations sans les importations ainsi que
 l’absence de livraisons notifiées dans la même période à des tiers à l’étranger.
+
+10
+
+Approvisionnement en électricité. O
+
 Art. 21
+
+734.71
 
 Exceptions portant sur l’accès au réseau et le calcul des coûts de
 réseau imputables
@@ -744,6 +739,12 @@ trouver dans la zone de réglage Suisse. Tout point d’injection ou de soutirag
 
 minimales applicables aux groupes-bilan, selon des critères transparents et non
 discriminatoires. Elle le fait en tenant compte des besoins des petits groupes-bilan.
+3 Elle passe un contrat avec chaque groupe-bilan.
+4 Chaque groupe-bilan doit désigner un participant (responsable de groupe-bilan) qui
+
+le représente vis-à-vis de la société nationale du réseau de transport et vis-à-vis des
+tiers.
+
 11
 
 RS 730.0
@@ -754,11 +755,6 @@ RS 730.0
 
 Energie
 
-3 Elle passe un contrat avec chaque groupe-bilan.
-4 Chaque groupe-bilan doit désigner un participant (responsable de groupe-bilan) qui
-
-le représente vis-à-vis de la société nationale du réseau de transport et vis-à-vis des
-tiers.
 5 Pour
 
 l’électricité reprise au sens de l’art. 7a de la loi du 26 juin 1998 sur
@@ -798,6 +794,10 @@ fait l’objet d’une évaluation.
 
 société nationale du réseau de transport de prendre en charge la différence entre les
 rétributions pour l’injection au sens de l’art. 7a de la loi du 26 juin 1998 sur
+l’énergie et le prix du marché visé à l’art. 3f, al. 3, de l’ordonnance du 7 décembre
+1998 sur l’énergie, ainsi que les coûts de l’énergie d’ajustement de son groupe-bilan
+et ses coûts d’exécution.
+
 12
 13
 14
@@ -818,12 +818,9 @@ Nouvelle expression selon le ch. III de l’O du 17 août 2011, en vigueur depui
 
 Approvisionnement en électricité. O
 
-734.71
-
-l’énergie et le prix du marché visé à l’art. 3f, al. 3, de l’ordonnance du 7 décembre
-1998 sur l’énergie, ainsi que les coûts de l’énergie d’ajustement de son groupe-bilan
-et ses coûts d’exécution.
 Art. 25
+
+734.71
 
 Attribution des points d’injection
 
@@ -869,7 +866,10 @@ autre autorité.
 2 Il édicte les prescriptions techniques et administratives nécessaires.
 3 Il fait rapport au Conseil fédéral à intervalles réguliers, mais au plus tard quatre ans
 après l’entrée en vigueur de l’ordonnance, sur l’opportunité, l’efficacité et le caractère économique des mesures prévues dans la LApEl et dans l’ordonnance.
+4 Avant d’édicter des directives au sens des art. 3, al. 1 et 2, 7, al. 2, 8, al. 2, 12, al. 2,
 
+13, al. 1, 17 et 23, al. 2, les gestionnaires de réseau consultent en particulier les
+représentants des consommateurs finaux et des producteurs. Ils publient les directives sur un site internet unique librement accessible. S’ils ne peuvent pas s’entendre
 18
 
 RS 730.0
@@ -880,10 +880,6 @@ RS 730.0
 
 Energie
 
-4 Avant d’édicter des directives au sens des art. 3, al. 1 et 2, 7, al. 2, 8, al. 2, 12, al. 2,
-
-13, al. 1, 17 et 23, al. 2, les gestionnaires de réseau consultent en particulier les
-représentants des consommateurs finaux et des producteurs. Ils publient les directives sur un site internet unique librement accessible. S’ils ne peuvent pas s’entendre
 en temps utile sur les directives à adopter ou si celles-ci ne sont pas appropriées,
 l’OFEN peut fixer des dispositions d’exécution dans les domaines concernés.
 5 Les art. 23 à 25 de l’ordonnance du 7 décembre 1998 sur l’énergie19 sont applica3F
@@ -932,6 +928,7 @@ du marché au sens de l’art. 32 LApEl est soumise à l’autorisation de l’E
 proposition visée à l’art. 20, al. 1, doit faire état des autres coûts à assumer sur le
 réseau de transport et expliquer dans quelle mesure ils ne sont pas couverts par la
 rémunération perçue pour l’utilisation du réseau.
+
 19
 20
 

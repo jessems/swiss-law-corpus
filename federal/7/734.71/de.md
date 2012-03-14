@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Stromversorgungsverordnung vom 14. März 2008 (StromVV)"
 short: "StromVV"
 lang: "de"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20111001-de-pdf-a.pdf"
+version: "2012-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20120315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20120315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Stromversorgungsverordnung
 734.71
 
 (StromVV)
-vom 14. März 2008 (Stand am 1. Oktober 2011)
+vom 14. März 2008 (Stand am 15. März 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 Absatz 2 des Stromversorgungsgesetzes vom 23. März 20071
@@ -59,8 +59,7 @@ bzw. den Bezug von elektrischer Energie in einem bestimmten Zeitraum;
 b.
 
 Ausgleichsenergie: Elektrizität, die zum Ausgleich der Differenz zwischen
-dem effektiven Bezug bzw. der Lieferung einer Bilanzgruppe und deren
-Bezug bzw. deren Lieferung nach Fahrplan in Rechnung gestellt wird;
+dem effektiven Bezug bzw. der Lieferung einer Bilanzgruppe und deren Bezug bzw. deren Lieferung nach Fahrplan in Rechnung gestellt wird;
 
 AS 2008 1223
 1
@@ -78,11 +77,8 @@ Ein- bzw. Ausspeisepunkt: Netzpunkt, an welchem ein eingehender bzw. ausgehender
 
 d.
 
-Bilanzmanagement: Gesamtheit der technischen, organisatorischen und
-abrechnungstechnischen Massnahmen zur ständigen Aufrechterhaltung der
-elektrischen Energie- und Leistungsbilanz im Elektrizitätssystem; dazu
-gehören insbesondere Fahrplanmanagement, Messdatenmanagement und
-Bilanzausgleichsmanagement;
+Bilanzmanagement: Gesamtheit der technischen, organisatorischen und abrechnungstechnischen Massnahmen zur ständigen Aufrechterhaltung der
+elektrischen Energie- und Leistungsbilanz im Elektrizitätssystem; dazu gehören insbesondere Fahrplanmanagement, Messdatenmanagement und Bilanzausgleichsmanagement;
 
 e.
 
@@ -123,11 +119,9 @@ Netzanschluss
 Zuordnung von Endverbrauchern, Elektrizitätserzeugern und Netzbetreibern zu einer
 bestimmten Netzebene sowie für die minimale Qualität der Elektrizitätslieferung pro
 Netzebene fest.
-2 Sie
+2 Sie legen entsprechende Richtlinien für die Abgeltung beim Wechsel von An-
 
-legen entsprechende Richtlinien für die Abgeltung beim Wechsel von
-Anschlüssen fest.
-
+schlüssen fest.
 3 Über Streitfälle betreffend die Zuordnung von Endverbrauchern, Elektrizitätser-
 
 zeugern und Netzbetreibern sowie die Abgeltung beim Wechsel von Anschlüssen
@@ -176,8 +170,7 @@ Fall einer Gefährdung des stabilen Netzbetriebs.
 eine Vereinbarung nach Absatz 2 abzuschliessen, so verfügt die ElCom den Vertragsabschluss.
 4 Bei einer Gefährdung des stabilen Netzbetriebs hat die nationale Netzgesellschaft
 
-von Gesetzes wegen alle Massnahmen zu treffen oder anzuordnen, die für die
-Gewährleistung der Netzsicherheit notwendig sind (Artikel 20 Absatz 2 Buchstabe c
+von Gesetzes wegen alle Massnahmen zu treffen oder anzuordnen, die für die Gewährleistung der Netzsicherheit notwendig sind (Artikel 20 Absatz 2 Buchstabe c
 StromVG). Wird eine Anordnung der nationalen Netzgesellschaft nicht befolgt, so
 kann diese auf Kosten des Adressaten der Anordnung eine Ersatzmassnahme treffen.
 5 Pflichten aus Vereinbarungen nach den Absätzen 2 und 3 und die Überbindung
@@ -416,11 +409,9 @@ Art. 12
 
 Anrechenbare Betriebskosten
 
-1 Als
+1 Als anrechenbare Betriebskosten gelten zusätzlich zu jenen nach Artikel 15 Ab-
 
-anrechenbare Betriebskosten gelten zusätzlich zu jenen nach Artikel 15
-Absatz 2 StromVG die Entgelte an Dritte für Dienstbarkeiten.
-
+satz 2 StromVG die Entgelte an Dritte für Dienstbarkeiten.
 2 Die Netzbetreiber legen transparente, einheitliche und diskriminierungsfreie Richt-
 
 linien für die Ermittlung der Betriebskosten fest.
@@ -443,19 +434,15 @@ a.
 
 Als betriebsnotwendige Vermögenswerte dürfen höchstens berechnet werden:
 1. die Anschaffungs- bzw. Herstellrestwerte der bestehenden Anlagen, die
-sich aufgrund der Abschreibungen nach Absatz 2 per Ende des
-Geschäftsjahres ergeben; und
+sich aufgrund der Abschreibungen nach Absatz 2 per Ende des Geschäftsjahres ergeben; und
 2. das betriebsnotwendige Nettoumlaufvermögen.
 
-b.
-
-Der Zinssatz für die betriebsnotwendigen Vermögenswerte entspricht der
+b.7 Der Zinssatz für die betriebsnotwendigen Vermögenswerte entspricht der
 durchschnittlichen Rendite von Bundesobligationen mit einer Laufzeit von
-10 Jahren während der letzten 60 Monate in Prozent, zuzüglich einer risikogerechten Entschädigung. Diese beträgt ab dem Jahr 2009 1,93, ab dem Jahr
-2011 1,73 und ab dem Jahr 2012 1,71 Prozentpunkte.7 Nach Konsultation
-der ElCom passt sie das Eidgenössische Departement für Umwelt, Verkehr,
-Energie und Kommunikation (UVEK) bei einer Änderung der Marktrisikoprämie jährlich entsprechend an.
-
+10 Jahren während der letzten 60 Monate in Prozent, zuzüglich einer risikogerechten Entschädigung. Diese risikogerechte Entschädigung beträgt ab
+dem Jahr 2009 1.93, ab dem Jahr 2011 1.73, ab dem Jahr 2012 1.71 und ab
+dem Jahr 2013 1.64 Prozentpunkte. Nach Konsultation der ElCom passt sie
+das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) bei einer Änderung der Marktrisikoprämie jährlich entsprechend an.
 4 Können
 
 die ursprünglichen Anschaffungs- bzw. Herstellkosten für bestehende
@@ -468,12 +455,10 @@ ist höchstens der Wert einer vergleichbaren Anlage anrechenbar. Vom so ermittel
 Wert sind 20 Prozent in Abzug zu bringen.8
 
 7
-
 8
 
-Fassung des zweiten Satzes gemäss Art. 1 der V des UVEK vom 1. März 2011 über die
-risikogerechte Entschädigung für die betriebsnotwendigen Vermögenswerte, in Kraft seit
-15. März 2011 (AS 2011 839).
+Fassung gemäss Art. 1 der V des UVEK vom 27. Febr. 2012, in Kraft seit 15. März 2012
+(AS 2012 925).
 Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6467).
 
@@ -492,8 +477,7 @@ StromVG verursachten Kosten bleiben internationale Regelungen vorbehalten.
 2 Die Einnahmen aus der grenzüberschreitenden Nutzung des Übertragungsnetzes
 
 im Zusammenhang mit dem Ausgleich zwischen europäischen Übertragungsnetzbetreibern («Inter-Transmission System Operator-Compensation», ITC) sind nach
-Abzug der Aufsichtsabgabe nach Artikel 28 StromVG vollumfänglich für die
-Deckung der anrechenbaren Kosten des Übertragungsnetzes zu verwenden.
+Abzug der Aufsichtsabgabe nach Artikel 28 StromVG vollumfänglich für die Deckung der anrechenbaren Kosten des Übertragungsnetzes zu verwenden.
 3 Bei der Berechnung der Einnahmen nach Absatz 2 können nur jene Mindererlöse
 
 abgezogen werden, welche nicht einem bestimmten Verursacher zugeordnet werden
@@ -561,8 +545,8 @@ Netzebenen angeschlossenen Endverbrauchern bezogen wurde;
 
 b.
 
-zu 60 Prozent entsprechend dem jährlichen Mittelwert der tatsächlichen
-monatlichen Höchstleistungen, die jeder direkt angeschlossene Endverbraucher und jedes Netz der tieferen Netzebene vom Übertragungsnetz beansprucht;
+zu 60 Prozent entsprechend dem jährlichen Mittelwert der tatsächlichen monatlichen Höchstleistungen, die jeder direkt angeschlossene Endverbraucher
+und jedes Netz der tieferen Netzebene vom Übertragungsnetz beansprucht;
 
 c.
 
@@ -585,9 +569,8 @@ Netzebenen angeschlossenen Endverbrauchern bezogen wurde;
 
 b.
 
-zu 70 Prozent entsprechend dem jährlichen Mittelwert der tatsächlichen
-monatlichen Höchstleistungen, welche direkt angeschlossene Endverbraucher und die Netze der tieferen Netzebene vom Netz der höheren Netzebene
-beanspruchen.
+zu 70 Prozent entsprechend dem jährlichen Mittelwert der tatsächlichen monatlichen Höchstleistungen, welche direkt angeschlossene Endverbraucher
+und die Netze der tieferen Netzebene vom Netz der höheren Netzebene beanspruchen.
 
 2 Das Entgelt für die Netznutzung darf pro Netzebene die anrechenbaren Kosten
 
@@ -681,12 +664,11 @@ nationale Netzgesellschaft beschafft die Systemdienstleistungen in einem
 marktorientierten, diskriminierungsfreien und transparenten Verfahren, sofern sie
 diese nicht selber erbringt.
 
-2 Sie
+2 Sie legt die Preise für die Systemdienstleistungen so fest, dass deren Kosten ge-
 
-legt die Preise für die Systemdienstleistungen so fest, dass deren Kosten
-gedeckt werden. Resultiert aus dem Verkauf von Systemdienstleistungen ein
-Gewinn oder ein Verlust, so ist er mit den Kosten nach Artikel 15 Absatz 2 Buchstabe a zu verrechnen.
-
+deckt werden. Resultiert aus dem Verkauf von Systemdienstleistungen ein Gewinn
+oder ein Verlust, so ist er mit den Kosten nach Artikel 15 Absatz 2 Buchstabe a zu
+verrechnen.
 3 Die Netzverstärkungen, welche durch Einspeisungen von Erzeugern von Energie
 
 nach Artikel 7, 7a und 7b des Energiegesetzes vom 26. Juni 199811 notwendig
@@ -815,29 +797,22 @@ Elektrizität aus erneuerbarer Energie ein.
 
 dass ein Anreiz für einen gesamtschweizerisch effizienten Einsatz von Regelenergie
 und Regelleistungsvorhaltung besteht und Missbräuche verhindert werden. Die
-Preise für Ausgleichsenergie orientieren sich an den Kosten für Regelenergie.
-Resultiert aus dem Verkauf von Ausgleichsenergie ein Gewinn, ist er mit den Kosten nach Artikel 15 Absatz 2 Buchstabe a zu verrechnen.
+Preise für Ausgleichsenergie orientieren sich an den Kosten für Regelenergie. Resultiert aus dem Verkauf von Ausgleichsenergie ein Gewinn, ist er mit den Kosten nach
+Artikel 15 Absatz 2 Buchstabe a zu verrechnen.
 
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 27
-1 Das
+1 Das BFE vollzieht die Verordnung, soweit der Vollzug nicht einer anderen Behör-
 
-BFE vollzieht die Verordnung, soweit der Vollzug nicht einer anderen
-Behörde zugewiesen ist.
-
+de zugewiesen ist.
 2 Es erlässt die notwendigen technischen und administrativen Vorschriften.
-3 Es
-
-erstattet dem Bundesrat regelmässig, erstmals spätestens vier Jahre nach
-Inkrafttreten der Verordnung, Bericht über die Zweckmässigkeit, Wirksamkeit und
+3 Es erstattet dem Bundesrat regelmässig, erstmals spätestens vier Jahre nach Inkrafttreten der Verordnung, Bericht über die Zweckmässigkeit, Wirksamkeit und
 Wirtschaftlichkeit der Massnahmen des StromVG und der Verordnung.
-
 4 Die Netzbetreiber konsultieren vor dem Erlass von Richtlinien nach Artikel 3
 
-Absätze 1 und 2, 7 Absatz 2, 8 Absatz 2, 12 Absatz 2, 13 Absatz 1, 17 und 23
-Absatz 2 insbesondere die Vertreter der Endverbraucher und der Erzeuger. Sie
-veröffentlichen die Richtlinien über eine einzige frei zugängliche Adresse im Internet. Können sich die Netzbetreiber nicht innert nützlicher Frist auf diese Richtlinien
+Absätze 1 und 2, 7 Absatz 2, 8 Absatz 2, 12 Absatz 2, 13 Absatz 1, 17 und 23 Absatz 2 insbesondere die Vertreter der Endverbraucher und der Erzeuger. Sie veröffentlichen die Richtlinien über eine einzige frei zugängliche Adresse im Internet.
+Können sich die Netzbetreiber nicht innert nützlicher Frist auf diese Richtlinien
 einigen oder sind diese nicht sachgerecht, so kann das BFE in diesen Bereichen
 Ausführungsbestimmungen erlassen.
 5 Für den Beizug von privaten Organisationen gelten die Artikel 23–25 der Energie-
@@ -984,8 +959,7 @@ Artikel 1d Absätze 1 und 5 und Anhang 2.1 treten am 1. April 2008 in Kraft.
 
 b.
 
-Artikel 3b, 3f–3i, 3j Absätze 1 und 2, 5 Absatz 1, 17c Absatz 1 und 29
-Absätze 4 und 5 treten am 1. Mai 2008 in Kraft.
+Artikel 3b, 3f–3i, 3j Absätze 1 und 2, 5 Absatz 1, 17c Absatz 1 und 29 Absätze 4 und 5 treten am 1. Mai 2008 in Kraft.
 
 c.
 
