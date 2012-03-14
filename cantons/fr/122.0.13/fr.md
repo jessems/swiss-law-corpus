@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/29485/fr"
+version: "2012-03-15"
+source: "https://www.lexfind.ch/tolv/29488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -144,7 +144,7 @@ Unités administratives des Directions et de la Chancellerie – O
 
 e) …
 f) …
-g) le Service de planning familial et d’information sexuelle (SPFIS) ;
+g) …
 h) …
 i) le Service de la prévoyance sociale (SPS) ;
 j) le Service de l’action sociale (SASoc) ;
@@ -197,7 +197,7 @@ Chancellerie d’Etat (CHA)
 1 La Chancellerie d’Etat comprend les unités administratives subordonnées
 
 suivantes :
-a) le Service de législation ;
+a) le Service de législation (SLeg) ;
 b) le Service d’achat du matériel et des imprimés (SAMI).
 2 Lui est en outre rattachée administrativement l’Autorité cantonale de la
 transparence et de la protection des données (ATPrD).
@@ -217,14 +217,15 @@ Art. 10
 
 Organigrammes
 
-La présente ordonnance est complétée par les organigrammes des
-Directions et de la Chancellerie d’Etat figurant en annexe.
-Art. 11
+1 Les organigrammes officiels des Directions du Conseil d’Etat et de la
 
-Exécution et entrée en vigueur
-
-La Direction des finances est chargée de l’exécution de la présente
-ordonnance, qui entre en vigueur le 1er janvier 2003.
+Chancellerie d’Etat figurent en annexe à la présente ordonnance.
+2 Le Service du personnel et d’organisation édicte des directives relatives
+aux organigrammes, soumises à l’approbation du Conseil d’Etat et portant
+notamment sur :
+a) les aspects complémentaires relatifs à la présentation graphique des
+organigrammes des Directions, en vue de la diffusion de ces derniers
+sur Internet et dans d’autres publications ;
 
 5
 
@@ -232,11 +233,25 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+b) la présentation des organigrammes des unités administratives soumises
+aux règles de l’identité visuelle de l’Etat ;
+c) les processus d’établissement et de mise à jour des organigrammes ;
+d) les principes de publication des organigrammes sur les sites Internet de
+l’Etat et dans d’autres publications.
+Art. 11
+
+Exécution et entrée en vigueur
+
+La Direction des finances est chargée de l’exécution de la présente
+ordonnance, qui entre en vigueur le 1er janvier 2003.
+
 6
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
+
+Direction de l’instruction publique, de la culture et du sport (DICS)
 
 7
 
@@ -244,11 +259,76 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+Direction de la sécurité et de la justice (DSJ)
+
+Direction
+
+Direction
+de la sécurité et de la justice
+(DSJ)
+
+Secrétariat général
+
+Secrétariat général
+(SG-DSJ)
+
+Unité administrative
+subordonnée (Service)
+
+Police cantonale
+(Pol)
+
+Service
+de la protection
+de la population
+et des affaires militaires
+(SPPAM)
+
+Service
+de la population
+et des migrants
+(SPoMi)
+
+Service de la police
+du commerce
+(SPoCo)
+
+Service
+de la justice
+(SJ)
+
+Service
+de l’application
+des sanctions pénales
+et des prisons
+(SASPP)
+
+Etablissement
+cantonal d’assurance
+des bâtiments
+(ECAB)
+
+Etablissements
+de Bellechasse
+(EB)
+
+Service de probation
+(SProb)
+
+Unité rattachée
+administrativement
+
+Office de la circulation
+et de la navigation
+(OCN)
+
 8
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
+
+Direction des institutions, de l’agriculture et des forêts (DIAF)
 
 9
 
@@ -256,11 +336,127 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+Direction de l’économie et de l’emploi (DEE)
+
+Direction
+
+Secrétariat général
+
+Unité administrative
+subordonnée (Service)
+
+Direction de l’économie
+et de l’emploi
+(DEE)
+
+Secrétariat général
+(SG-DEE)
+
+Promotion économique
+du canton de Fribourg
+(PromFR)
+
+Service public
+de l’emploi
+(SPE)
+
+Service du registre
+du commerce
+(SRC)
+
+Service de la formation
+professionnelle
+(SFP)
+
+Service de l’énergie
+(SdE)
+
+Service
+de la statistique
+(SStat)
+
+Service
+du logement
+(SLog)
+
+Unité rattachée
+administrativement
+
+Caisse publique
+de chômage
+(CPCh)
+
+Haute Ecole
+fribourgeoise de technique
+et de gestion
+(HEF-TG)
+
 10
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
+
+Direction de la santé et des affaires sociales (DSAS)
+
+Direction
+
+Direction de la santé
+et des affaires sociales
+(DSAS)
+
+Secrétariat général
+
+Secrétariat général
+(SG-DSAS)
+
+Unité administrative
+subordonnée (Service)
+
+Service
+de la santé publique
+(SSP)
+
+Service du médecin
+cantonal
+(SMC)
+
+Service dentaire
+scolaire
+(SDS)
+
+Service de la
+prévoyance sociale
+(SPS)
+
+Service
+de l’action sociale
+(SASoc)
+
+Service
+de l’enfance
+et de la jeunesse
+(SEJ)
+
+hôpital fribourgeois
+(HFR)
+
+Réseau fribourgeois
+de soins en santé mentale
+(RFSM)
+
+Etablissement
+cantonal des
+assurances sociales
+(ECAS)
+
+Unité rattachée
+administrativement
+
+Bureau de l’égalité
+hommes-femmes
+et de la famille
+(BEF)
 
 11
 
@@ -268,10 +464,106 @@ Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+Direction des finances (DFIN)
+
+Direction
+
+Secrétariat général
+
+Direction des finances
+(DFIN)
+
+Secrétariat général
+(SG-DFIN)
+
+Service central
+
+Administration
+des finances
+(AFin)
+
+Service du personnel
+et d’organisation
+(SPO)
+
+Service de
+l’informatique et des
+télécommunications
+(SITel)
+
+Unité administrative
+subordonnée (Service)
+
+Service cantonal
+des contributions
+(SCC)
+
+Service des impôts
+sur les successions
+et les donations
+(SISD)
+
+Service du cadastre
+et de la géomatique
+(SCG)
+
+Registres fonciers
+(RF)
+
+Unité rattachée
+administrativement
+
+Inspection
+des finances
+(IF)
+
+Caisse de prévoyance
+du personnel de l’Etat
+(CPPEF)
+
 12
 
 Unités administratives des Directions et de la Chancellerie – O
 
 122.0.13
 
+Direction de l’aménagement, de l’environnement et des constructions
+(DAEC)
+
 13
+
+Unités administratives des Directions et de la Chancellerie – O
+
+122.0.13
+
+Chancellerie d’Etat (CHA)
+
+Direction
+
+Service central
+
+Unité rattachée
+administrativement
+
+Chancellerie d’Etat
+(CHA)
+
+Service
+de législation
+(SLeg)
+
+Service
+d’achat du matériel
+et des imprimés
+(SAMI)
+
+Service d’achat
+du matériel
+
+Autorité cantonale
+de la transparence
+et de la protection
+des données
+(ATPrD)
+
+14
