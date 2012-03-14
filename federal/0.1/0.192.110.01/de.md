@@ -4,8 +4,8 @@ sr: "0.192.110.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/896"
 title: "Übereinkommen vom 9. Dezember 1994 über die Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal"
 lang: "de"
-version: "2009-05-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20090518/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20090518-de-pdf-a.pdf"
+version: "2012-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/896/20120315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-896-20120315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20072
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. November 2007
 In Kraft getreten für die Schweiz am 9. Dezember 2007
 
-(Stand am 18. Mai 2009)
+(Stand am 15. März 2012)
 
 Die Vertragsstaaten dieses Übereinkommens,
 zutiefst besorgt über die wachsende Zahl von Todesfällen und Verletzungen durch
@@ -547,7 +547,7 @@ Sicherheit von Personal der Vereinten Nationen und beigeordnetem Personal
 
 0.192.110.01
 
-Geltungsbereich am 18. Mai 20094
+Geltungsbereich am 15. März 20124
 Vertragsstaaten
 
 Ratifikation
@@ -578,6 +578,7 @@ Costa Rica*
 Côte d’Ivoire
 Dänemark
 Deutschland*
+Dominikanische Republik
 Ecuador
 Estland*
 Fidschi
@@ -592,8 +593,6 @@ Island
 Italien
 Jamaika
 Japan
-Kanada
-Kenia
 
 30. März
 2001 B
@@ -631,6 +630,8 @@ Kenia
 1995
 22. April
 1997
+16. März
+2012 B
 28. Dezember 2000 B
 8. März
 2006 B
@@ -655,10 +656,6 @@ Kenia
 8. September 2000 B
 6. Juni
 1995
-3. April
-2002
-19. Oktober
-2004 B
 
 29. April
 2001
@@ -699,6 +696,8 @@ Kenia
 1999
 15. Januar
 1999
+15. April
+2012
 27. Januar
 2001
 7. April
@@ -726,14 +725,10 @@ Kenia
 2000
 15. Januar
 1999
-3. Mai
-2002
-18. November 2004
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2007 6929, 2009 3189 und 2012 1553. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 11
 
@@ -749,6 +744,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kanada
+Kenia
 Korea (Nord-)*
 Korea (Süd-)
 Kroatien
@@ -761,6 +758,7 @@ Libyen
 Liechtenstein
 Litauen
 Luxemburg
+Malawi
 Mali
 Mazedonien
 Monaco
@@ -771,7 +769,10 @@ Nepal*
 Neuseeland
 Niederlande* a
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Norwegen
 Österreich
 Panama
@@ -782,16 +783,15 @@ Portugal
 Rumänien
 Russland
 Samoa
+Saudi-Arabien*
 Schweden
 Schweiz
 Senegal
-Serbien
-Singapur
-Slowakei*
-Slowenien
-Spanien
-Sri Lanka
 
+3. April
+2002
+19. Oktober
+2004 B
 8. Oktober
 2003 B
 8. Dezember 1997 B
@@ -809,6 +809,8 @@ Sri Lanka
 8. September 2000 B
 30. Juli
 2001
+7. Oktober
+2009 B
 2. Januar
 2008 B
 6. März
@@ -828,40 +830,10 @@ Sri Lanka
 2002
 7. Februar
 2002
-3. Juli
-1995
-6. September 2000 B
-4. April
-1996
-30. Dezember 2008 B
-17. Juni
-1997
-22. Mai
-2000
-14. Oktober
-1998
-29. Dezember 1997
-25. Juni
-2001
-19. August
-2005
-25. Juni
-1996
-9. November 2007 B
-9. Juni
-1999
-31. Juli
-2003 B
-26. März
-1996 B
-26. Juni
-1996
-21. Januar
-2004 B
-13. Januar
-1998
-23. September 2003 B
 
+3. Mai
+2002
+18. November 2004
 7. November 2003
 15. Januar
 1999
@@ -884,6 +856,7 @@ Sri Lanka
 2000
 29. August
 2001
+6. November 2009
 1. Februar
 2008
 5. April
@@ -901,6 +874,40 @@ Sri Lanka
 1999
 9. März
 2002
+9. März
+2002
+9. März
+2002
+
+7. Februar
+2002
+7. Februar
+2002
+3. Juli
+1995
+6. September 2000 B
+4. April
+1996
+30. Dezember 2008 B
+17. Juni
+1997
+22. Mai
+2000
+14. Oktober
+1998
+29. Dezember 1997
+25. Juni
+2001
+19. August
+2005
+22. März
+2010 B
+25. Juni
+1996
+9. November 2007 B
+9. Juni
+1999
+
 9. März
 2002
 9. März
@@ -924,23 +931,13 @@ Sri Lanka
 25. Juli
 2001
 18. September 2005
+21. April
+2010
 15. Januar
 1999
 9. Dezember 2007
 9. Juli
 1999
-30. August
-2003
-15. Januar
-1999
-15. Januar
-1999
-20. Februar
-2004
-15. Januar
-1999
-23. Oktober
-2003
 
 12
 
@@ -956,6 +953,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Serbien
+Singapur
+Slowakei*
+Slowenien
+Spanien
+Sri Lanka
 Togo
 Tschechische Republik
 Tunesien*
@@ -968,6 +971,17 @@ Usbekistan
 Vereinigtes Königreich**
 Zypern**
 
+31. Juli
+2003 B
+26. März
+1996 B
+26. Juni
+1996
+21. Januar
+2004 B
+13. Januar
+1998
+23. September 2003 B
 21. April
 2008
 13. Juni
@@ -988,6 +1002,18 @@ Zypern**
 1. Juli
 2003 B
 
+30. August
+2003
+15. Januar
+1999
+15. Januar
+1999
+20. Februar
+2004
+15. Januar
+1999
+23. Oktober
+2003
 21. Mai
 2008
 15. Januar
@@ -1019,8 +1045,8 @@ Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite der Vereinten
-Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Für das Königreich in Europa.
 
 13
