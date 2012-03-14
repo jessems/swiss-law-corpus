@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/29485/de"
+version: "2012-03-15"
+source: "https://www.lexfind.ch/tolv/29488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -139,7 +139,7 @@ folgende
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
-g) der Dienst für Familienplanung und Sexualinformation (FSD);
+g) …
 h) …
 i) das Sozialvorsorgeamt (SVA);
 j) das Kantonale Sozialamt (KSA);
@@ -209,7 +209,7 @@ Staatskanzlei (SK)
 
 1 Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
 
-a) das Amt für Gesetzgebung;
+a) das Amt für Gesetzgebung (GeGA);
 b) das Amt für Drucksachen und Material (DMA).
 2 Ihr ist ausserdem die kantonale Behörde für Öffentlichkeit und
 Datenschutz (ÖDSB) administrativ zugewiesen.
@@ -225,12 +225,18 @@ e) das Hochbauamt;
 f) das Amt für Drucksachen und Material.
 Art. 10
 Organigramme
-Die Organigramme der Direktionen und der Staatskanzlei im Anhang sind
-Bestandteil dieser Verordnung.
-Art. 11
-Vollzug und Inkrafttreten
-Die Finanzdirektion wird mit dem Vollzug dieser Verordnung beauftragt,
-die am 1. Januar 2003 in Kraft tritt.
+Die offiziellen Organigramme der Direktionen und der Staatskanzlei
+werden im Anhang zu dieser Verordnung aufgeführt.
+2 Das Amt für Personal und Organisation erlässt Richtlinien zu diesen
+Organigrammen, die vom Staatsrat genehmigt werden müssen und sich auf
+folgende Punkte beziehen:
+a) weitere Aspekte der grafischen Darstellung der Organigramme der
+Direktionen, die nötig sind, damit diese im Internet und in anderen
+Publikationen verbreitet werden können;
+b) Darstellung der Organigramme der Verwaltungseinheiten nach den
+Regeln des Corporate Design des Staates;
+c) Erstellungs- und Nachführungsprozess der Organigramme;
+1
 
 5
 
@@ -238,11 +244,22 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
+d) Grundsätze der Veröffentlichung der Organigramme auf den Websites
+des Staates und in anderen Publikationen.
+Art. 11
+
+Vollzug und Inkrafttreten
+
+Die Finanzdirektion wird mit dem Vollzug dieser Verordnung beauftragt,
+die am 1. Januar 2003 in Kraft tritt.
+
 6
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
+
+Direktion für Erziehung, Kultur und Sport (EKSD)
 
 7
 
@@ -250,11 +267,114 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
+Sicherheits- und Justizdirektion (SJD)
+
+Direktion
+
+Sicherheits- und Justizdirektion
+(SJD)
+
+Generalsekretariat
+
+Generalsekretariat
+(GS-SJD)
+
+Unterstellte
+Verwaltungseinheit
+
+Kantonspolizei
+(Pol)
+
+Amt für
+Bevölkerungsschutz
+und Militär
+(BSMA)
+
+Amt für Bevölkerung
+und Migration
+(BMA)
+
+Amt für Gewerbepolizei
+(GePoA)
+
+Amt für Justiz
+(AJ)
+
+Amt für Straf- und
+Massnahmenvollzug
+und Gefängnisse
+(ASMVG)
+
+Kantonale
+Gebäudeversicherung
+(KGV)
+
+Anstalten von Bellechasse
+(AB)
+
+Amt für Bewährungshilfe
+(BHA)
+
+Administrativ
+zugewiesene Einheit
+
+Amt für Strassenverkehr
+und Schifffahrt
+(ASS)
+
 8
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
+
+Direktion der Institutionen und der Land- und Forstwirtschaft (ILFD)
+
+Direktion
+
+Direktion der Institutionen und
+der Land- und Forstwirtschaft
+(ILFD)
+
+Generalsekretariat
+
+Generalsekretariat
+(GS-ILFD)
+
+Unterstellte
+Verwaltungseinheit
+
+Amt für Zivilstandswesen
+und Einbürgerungen
+(ZEA)
+
+Amt für Gemeinden
+(GemA)
+
+Amt für
+Lebensmittelsicherheit
+und Veterinärwesen
+(LSVW)
+
+Amt für Wald, Wild
+und Fischerei
+(WaldA)
+
+Administrativ
+zugewiesene Einheit
+
+Oberämter
+
+Landwirtschaftliches
+Institut des Kantons
+Freiburg
+(LIG)
+
+Amt für Landwirtschaft
+(LwA)
+
+Nutztierversicherungsanstalt
+(Sanima)
 
 9
 
@@ -262,11 +382,113 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
+Volkswirtschaftsdirektion (VWD)
+
+Direktion
+
+Volkswirtschaftsdirektion
+(VWD)
+
+Generalsekretariat
+
+Generalsekretariat
+(GS-VWD)
+
+Unterstellte
+Verwaltungseinheit
+
+Wirtschaftsförderung
+Kanton Freiburg
+(WIF)
+
+Amt für den Arbeitsmarkt
+(AMA)
+
+Handelsregisteramt
+(HRA)
+
+Amt für Berufsbildung
+(BBA)
+
+Amt für Energie
+(AfE)
+
+Amt für Statistik
+(StatA)
+
+Wohnungsamt
+(WA)
+
+Administrativ
+zugewiesene Einheit
+
+Öffentliche
+Arbeitslosenkasse
+(ÖALK)
+
+Fachhochschule Freiburg
+für Technik
+und Wirtschaft
+(FHF-TW)
+
 10
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
+
+Direktion für Gesundheit und Soziales (GSD)
+
+Direktion
+
+Direktion für Gesundheit
+und Soziales
+(GSD)
+
+Generalsekretariat
+
+Generalsekretariat
+(GS-GSD)
+
+Unterstellte
+Verwaltungseinheit
+
+Amt für Gesundheit
+(GesA)
+
+Kantonsarztamt
+(KAA)
+
+Schulzahnpflegedienst
+(SZPD)
+
+Sozialvorsorgeamt
+(SVA)
+
+Kantonales Sozialamt
+(KSA)
+
+Jugendamt
+(JA)
+
+freiburger spital
+(HFR)
+
+Freiburger Netzwerk für
+die Pflege im Bereich
+psychische Gesundheit
+(FPN)
+
+Kantonale Sozialversicherungsanstalt
+(KSVA)
+
+Administrativ
+zugewiesene Einheit
+
+Büro für die Gleichstellung
+von Frau und Mann
+und für Familienfragen
+(GFB)
 
 11
 
@@ -274,10 +496,126 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
+Finanzdirektion (FIND)
+
+Direktion
+
+Finanzdirektion
+(FIND)
+
+Generalsekretariat
+
+Generalsekretariat
+(GS-FIND)
+
+Zentraler Dienst
+
+Finanzverwaltung
+(FinV)
+
+Amt für Personal
+und Organisation
+(POA)
+
+Amt für Informatik und
+Telekommunikation
+(ITA)
+
+Unterstellte
+Verwaltungseinheit
+
+Kantonale
+Steuerverwaltung
+(KSTV)
+
+Amt für Erbschafts- und
+Schenkungssteuern
+(ESSA)
+
+Amt für Vermessung
+und Geomatik
+(VGA)
+
+Grundbuchämter
+(GB)
+
+Administrativ
+zugewiesene Einheit
+
+Finanzinspektorat
+(FI)
+
+Pensionskasse des
+Staatspersonals
+(PKSPF)
+
 12
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
 122.0.13
 
+Raumplanungs-, Umwelt- und Baudirektion (RUBD)
+
+Direktion
+
+Raumplanungs-, Umweltund Baudirektion
+(RUBD)
+
+Generalsekretariat
+
+Generalsekretariat
+(GS-RUBD)
+
+Zentraler Dienst
+
+Hochbauamt
+(HBA)
+
+Unterstellte
+Verwaltungseinheit
+
+Bau- und
+Raumplanungsamt
+(BRPA)
+
+Amt für Mobilität
+(MobA)
+
+Tiefbauamt
+(TBA)
+
+Amt für Umwelt
+(AfU)
+
 13
+
+Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
+
+122.0.13
+
+Staatskanzlei (SK)
+
+Direktion
+
+Staatskanzlei
+(SK)
+
+Zentraler Dienst
+
+Amt für Gesetzgebung
+(GeGA)
+
+Administrativ
+zugewiesene Einheit
+
+Amt für Drucksachen
+und Material
+(DMA)
+
+Kantonale Behörde
+für Öffentlichkeit
+und Datenschutz
+(ÖDSB)
+
+14
