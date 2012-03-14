@@ -4,8 +4,8 @@ sr: "941.210.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/639"
 title: "Verordnung des EJPD vom 24. September 2010 über Messmittel für die Schallmessung"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20110101-de-pdf-a.pdf"
+version: "2012-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20120315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20120315-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung des EJPD
 
 941.210.1
 
-vom 24. September 2010 (Stand am 1. Januar 2011)
+vom 24. September 2010 (Stand am 15. März 2012)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf Artikel 9 Absatz 2 des Bundesgesetzes vom 9. Juni 19771 über das
@@ -136,7 +136,7 @@ Diese Verordnung tritt am 1. Januar 2011 in Kraft.
 Messmittel für die Schallmessung
 
 941.210.1
-Anhang
+Anhang6
 (Art. 4)
 
 Spezifische Anforderungen an Messmittel für die Schallmessung
@@ -150,7 +150,7 @@ b.
 Sie müssen die direkte oder indirekte Bestimmung des Mittelungspegels Leq
 ermöglichen.
 
-2. Messmittel für die Schallmessung müssen folgende Normen6 erfüllen:
+2. Messmittel für die Schallmessung müssen folgende Normen7 erfüllen:
 Schallpegelmesser
 IEC 61672-1
 
@@ -182,9 +182,12 @@ Kalibratoren
 IEC 60942
 
 6
+7
 
 edition 3.0, 2003, Electroacoustics – Sound calibrators
 
+Bereinigt gemäss Ziff. I der V des EJPD vom 10. Febr. 2012, in Kraft seit 15. März 2012
+(AS 2012 929).
 Der Text dieser Normen kann bei Electrosuisse, Luppmenstrasse 1, 8320 Fehraltdorf,
 oder unter der Internetadresse www.electrosuisse.ch gegen Rechnung bezogen werden.
 Die Normen können zudem beim Bundesamt für Metrologie (METAS), 3003 Bern,
@@ -201,22 +204,22 @@ Anwendungsbereich
 
 Genauigkeitsklasse
 
-Verordnung vom 19. Juni 19957 über die technischen
+Verordnung vom 19. Juni 19958 über die technischen
 Anforderungen an Strassenfahrzeuge
 
 Klasse 1
 
-Lärmschutz-Verordnung vom 15. Dezember 19868
+Lärmschutz-Verordnung vom 15. Dezember 19869
 
 Klasse 1
 
-Schall- und Laserverordnung vom 28. Februar 20079
+Schall- und Laserverordnung vom 28. Februar 200710
 
-Klasse 1
+Klasse 2
 
-7
 8
 9
+10
 
 4
 

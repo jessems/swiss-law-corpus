@@ -4,15 +4,15 @@ sr: "941.210.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/639"
 title: "Ordonnance du DFJP du 24 septembre 2010 sur les instruments de mesure des émissions sonores"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20110101-fr-pdf-a.pdf"
+version: "2012-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20120315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20120315-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.210.1
 Ordonnance du DFJP
 sur les instruments de mesure des émissions sonores
-du 24 septembre 2010 (Etat le 1er janvier 2011)
+du 24 septembre 2010 (Etat le 15 mars 2012)
 
 Le Département fédéral de justice et police (DFJP),
 vu l’art. 9, al. 2, de la loi fédérale du 9 juin 1977 sur la métrologie1,
@@ -136,7 +136,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2011.
 Instruments de mesure des émissions sonores
 
 941.210.1
-Annexe
+Annexe6
 (art. 4)
 
 Exigences spécifiques applicables aux instruments
@@ -150,7 +150,7 @@ b.
 
 permettre de déterminer directement ou indirectement le niveau moyen Leq.
 
-2. Les instruments de mesure des émissions sonores doivent satisfaire aux normes6
+2. Les instruments de mesure des émissions sonores doivent satisfaire aux normes7
 suivantes:
 Sonomètres
 IEC 61672-1
@@ -183,9 +183,12 @@ Calibreurs
 IEC 60942
 
 6
+7
 
 edition 3.0, 2003, Electroacoustics – Sound calibrators
 
+Mise à jour selon le ch. I de l'O du DFJP du 10 fév. 2012, en vigueur depuis le 15 mars
+2012 (RO 2012 929)
 Les normes techniques mentionnées ci-dessus peuvent être commandées contre paiement
 auprès de Electrosuisse, Luppmenstrasse 1, 8320 Fehraltdorf ou à l’adresse
 www.electrosuisse.ch. Elles peuvent être consultées gratuitement auprès de l’Office
@@ -204,16 +207,16 @@ Champ d’application
 Classe de précision
 
 Ordonnance du 19 juin 1995 sur les exigences techniques
-requises pour les véhicules routiers7
+requises pour les véhicules routiers8
 
 Classe 1
 
-Ordonnance du 15 décembre 1986 sur la protection contre le bruit8 Classe 1
-Ordonnance son et laser du 28 février 20079
+Ordonnance du 15 décembre 1986 sur la protection contre le bruit9 Classe 1
+Ordonnance son et laser du 28 février 200710
 
-7
 8
 9
+10
 
 4
 
@@ -221,4 +224,4 @@ RS 741.41
 RS 814.41
 RS 814.49
 
-Classe 1
+Classe 2

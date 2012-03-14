@@ -4,15 +4,15 @@ sr: "941.210.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/639"
 title: "Ordinanza del DFGP del 24 settembre 2010 concernente gli strumenti di misurazione del livello sonoro"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20110101-it-pdf-a.pdf"
+version: "2012-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/639/20120315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-639-20120315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 941.210.1
 Ordinanza del DFGP
 concernente gli strumenti di misurazione del livello sonoro
-del 24 settembre 2010 (Stato 1° gennaio 2011)
+del 24 settembre 2010 (Stato 15 marzo 2012)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visto l’articolo 9 capoverso 2 della legge federale del 9 giugno 19771
@@ -136,7 +136,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2011.
 Strumenti di misurazione del livello sonoro
 
 941.210.1
-Allegato
+Allegato6
 (art. 4)
 
 Requisiti specifici degli strumenti di misurazione
@@ -152,7 +152,7 @@ permettono di determinare direttamente o indirettamente il livello sonoro
 medio Leq.
 
 2. Gli strumenti di misurazione del livello sonoro devono rispondere ai seguenti
-requisiti6:
+requisiti7:
 Fonometri
 IEC 61672-1
 
@@ -184,9 +184,12 @@ Calibratori
 IEC 60942
 
 6
+7
 
 edizione 3.0, 2003, Electroacoustics – Sound calibrators
 
+Aggiornato dal n. I dell'O del DFGP del 10 feb. 2012, in vigore dal 15 mar. 2012
+(RU 2012 929).
 Queste norme tecniche possono essere ordinate a pagamento presso Electrosuisse,
 Luppmenstrasse 1, 8320 Fehraltdorf o all’indirizzo Internet www.electrosuisse.ch.
 Esse possono essere consultate gratuitamente presso l’Ufficio federale di metrologia
@@ -204,22 +207,22 @@ Campo d’applicazione
 
 Classe di precisione
 
-Ordinanza del 19 giugno 19957 concernente le esigenze tecniche
+Ordinanza del 19 giugno 19958 concernente le esigenze tecniche
 per i veicoli stradali
 
 Classe 1
 
-Ordinanza del 15 dicembre 19868 contro l’inquinamento fonico
+Ordinanza del 15 dicembre 19869 contro l’inquinamento fonico
 
 Classe 1
 
-Ordinanza del 28 febbraio 20079 sugli stimoli sonori e i raggi laser
+Ordinanza del 28 febbraio 200710 sugli stimoli sonori e i raggi laser
 
-Classe 1
+Classe 2
 
-7
 8
 9
+10
 
 4
 
