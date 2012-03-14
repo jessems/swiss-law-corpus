@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl)"
 short: "OAEl"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20111001-it-pdf-a.pdf"
+version: "2012-03-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20120315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20120315-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.71
 
 (OAEl)
-del 14 marzo 2008 (Stato 1° ottobre 2011)
+del 14 marzo 2008 (Stato 15 marzo 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 30 capoverso 2 della legge del 23 marzo 20071
@@ -441,15 +441,13 @@ massimo:
 ai sensi del capoverso 2, e
 2. il capitale netto d’esercizio necessario all’esercizio della rete;
 
-b.
-
-il tasso d’interesse per i beni patrimoniali necessari all’esercizio della rete
+b.7 il tasso d’interesse per i beni patrimoniali necessari all’esercizio della rete
 corrisponde al rendimento medio percentuale delle obbligazioni della Confederazione con scadenza a dieci anni durante gli ultimi 60 mesi più un
-indennizzo per i rischi. A partire dal 2009 questo ammonta a 1,93 punti percentuali, a partire dal 2011 a 1,73 punti percentuali e a partire dal 2012 a
-1,71 punti percentuali.7 In caso di variazioni del premio per il rischio di
-mercato, il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
-delle comunicazioni (DATEC) adegua ogni anno l’indennizzo, previa consultazione della ElCom.
-
+indennizzo per i rischi. A partire dal 2009 questo indennizzo per i rischi
+ammonta a 1,93 punti percentuali, a partire dal 2011 a 1,73 punti percentuali, a partire dal 2012 1,71 punti percentuali e a partire dal 2013 a 1,64
+punti percentuali. In caso di variazioni del premio per il rischio di mercato, il
+Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle
+comunicazioni (DATEC) adegua ogni anno l’indennizzo, previa consultazione della ElCom.
 4 Nel caso in cui eccezionalmente non fosse più possibile determinare i costi iniziali
 
 di acquisto e di costruzione degli impianti esistenti, occorre calcolarli nel modo
@@ -461,12 +459,10 @@ il valore di un impianto paragonabile. Dal valore così ottenuto deve essere det
 20 per cento.8
 
 7
-
 8
 
-Nuovo testo del per. giusta l’art. 1 dell’O del DATEC del 1° mar. 2011 concernente
-l’indennizzo per i rischi dei beni patrimoniali necessari all’esercizio delle reti, in vigore
-dal 15 mar. 2011 (RU 2011 839).
+Nuovo testo giusta l'art. 1 dell’O del DATEC del 27 feb. 2012, in vigore dal 15 mar. 2012
+(RU 2012 925).
 Nuovo testo giusta il n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009
 (RU 2008 6467).
 
