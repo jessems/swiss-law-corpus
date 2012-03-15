@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster)"
 lang: "de"
-version: "2011-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20110608/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20110608-de-pdf-a.pdf"
+version: "2012-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20120316/de/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20120316-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 3. Juli 1972
 In Kraft getreten für die Schweiz am 1. Oktober 1972
 
-(Stand am 8. Juni 2011)
+(Stand am 16. März 2012)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -932,7 +932,9 @@ Der Name des Ausweisinhabers ist in jedem Visum zu wiederholen.
 
 Rechtsstellung
 
-Geltungsbereich am 8. Juni 20116
+Geltungsbereich am 16. März 20126
+Inkrafttreten
+
 Vertragsstaaten
 
 Ratifikation
@@ -949,6 +951,7 @@ Australien
 Barbados*
 Belgien
 Belize
+Benin
 Bolivien
 Bosnien und Herzegowina
 Botsuana*
@@ -962,6 +965,7 @@ Ecuador
 Fidschi*
 Finnland*
 Frankreich*
+Georgien
 Griechenland
 Guatemala*
 Guinea
@@ -971,12 +975,6 @@ Italien*
 Kiribati*
 Korea (Süd-)
 Kroatien
-Lesotho*
-Lettland*
-Liberia
-Libyen
-Liechtenstein
-Litauen
 
 23. Juni
 15. Juli
@@ -988,12 +986,13 @@ Litauen
 6. März
 27. Mai
 14. September
+8. Dezember
 6. Oktober
 1. September
 25. Februar
 13. August
 
-2003
+2003 B
 1964 B
 1988 N
 1972 B
@@ -1003,6 +1002,7 @@ Litauen
 1972
 1960
 2006 B
+2011 B
 1983 B
 1993 N
 1969
@@ -1018,6 +1018,7 @@ Litauen
 30. November
 25. August
 13. Dezember
+7. März
 4. Januar
 6. März
 30. September
@@ -1033,6 +1034,7 @@ Litauen
 1960
 1960
 2006
+2012
 1984
 1992
 1966
@@ -1046,6 +1048,7 @@ Litauen
 12. Juni
 10. Oktober
 8. März
+23. Dezember
 4. November
 28. November
 21. März
@@ -1055,12 +1058,6 @@ Litauen
 29. November
 22. August
 12. Oktober
-4. November
-5. November
-11. September
-16. Mai
-25. September
-7. Februar
 
 1997
 1977
@@ -1070,6 +1067,7 @@ Litauen
 1972
 1968 B
 1960
+2011 B
 1975 B
 2000
 1962 B
@@ -1079,12 +1077,6 @@ Litauen
 1983 N
 1962 B
 1992 N
-1974
-1999 B
-1964 B
-1989 B
-2009
-2000 B
 
 1. Juli
 31. Januar
@@ -1094,6 +1086,7 @@ Litauen
 10. Oktober
 8. Januar
 6. Juni
+22. März
 2. Februar
 26. Februar
 19. Juni
@@ -1103,12 +1096,6 @@ Litauen
 12. Juli
 20. November
 8. Oktober
-4. Oktober
-3. Februar
-10. Dezember
-14. August
-24. Dezember
-7. Mai
 
 1997
 1978
@@ -1118,6 +1105,7 @@ Litauen
 1970
 1969
 1960
+2012
 1976
 2001
 1962
@@ -1127,19 +1115,13 @@ Litauen
 1979
 1962
 1991
-1966
-2000
-1964
-1989
-2009
-2000
 
 6
 
-Inkrafttreten
-
-AS 1972 2341, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
-3219, 2006 4391, 2009 3181 und 2011 3289. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1972 2341, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266,
+2004 3219, 2006 4391, 2009 3181, 2011 3289 und 2012 1551.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 23
 
@@ -1153,15 +1135,23 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Lesotho*
+Lettland*
+Liberia
+Libyen
+Liechtenstein
+Litauen
 Luxemburg
 Malawi
 Mazedonien
 Mexiko*
 Montenegro
 Niederlande*
+Nigeria
 Norwegen
 Österreich*
 Panama
+Philippinen
 Ruanda
 Rumänien*
 Sambia*
@@ -1173,27 +1163,33 @@ Simbabwe
 Slowakei*
 Slowenien
 Spanien*
-St. Vincent und die
-Grenadinen*
+St. Vincent und die Grenadinen*
 Swasiland
 Trinidad und Tobago
 Tschad
 Tschechische Republik*
 Tunesien
+Turkmenistan
 Uganda
 Ungarn*
-Uruguay
-Vereinigtes Königreich*
 
+4. November
+5. November
+11. September
+16. Mai
+25. September
+7. Februar
 27. Juni
 7. Oktober
 18. Januar
 7. Juni
 23. Oktober
 12. April
+20. September
 19. November
 8. Februar
 2. Juni
+22. September
 4. Oktober
 27. Januar
 1. November
@@ -1205,57 +1201,93 @@ Vereinigtes Königreich*
 3. April
 6. Juli
 12. Mai
+27. April
+16. November
+11. April
+12. August
+19. Juli
+29. Juli
+7. Dezember
+15. April
+21. November
 
-1960
-2011 B
-1994 N
-2000 B
-2006 N
-1962
-1956
-2008 B
-2011 B
-2006 B
-2006 B
+24
+
+Inkrafttreten
+
 1974
-1965
-1972
-2005 B
-2001 N
-1998 N
+4. Oktober
+1999 B
+3. Februar
+1964 B 10. Dezember
+1989 B 14. August
+2009
+24. Dezember
 2000 B
-1992 N
-1997 B
-
+7. Mai
+1960
 25. September
+2011 B
 5. Januar
-17. November
+1994 N 17. November
+2000 B
 5. September
+2006 N
 3. Juni
+1962
 11. Juli
+2011 B 19. Dezember
+1956
 17. Februar
+2008 B
 8. Mai
-31. August
+2011 B 31. August
+2011
+21. Dezember
+2006 B
 2. Januar
-27. April
+2006 B 27. April
+1974
 24. Oktober
+1965
 1. Juli
+1972
 1. Oktober
-20. Dezember
-27. April
-18. April
+2005 B 20. Dezember
+2001 N 27. April
+1998 N 18. April
+2000 B
 2. Juli
-25. Juni
-10. August
+1992 N 25. Juni
+1997 B 10. August
+1999 N 27. Oktober
+1999 B 14. Februar
+1966
+31. August
+1999 B 10. November
+2004 B 17. Oktober
+1969 B 27. Oktober
+2011 B
+6. März
+1965 B 14. Juli
+2001 B 19. Februar
 
+1966
+2000
+1964
+1989
+2009
+2000
 1960
 2011
 1991
 2000
 2006
 1962
+2011
 1957
 2008
+2011
 2011
 2007
 2006
@@ -1268,62 +1300,58 @@ Vereinigtes Königreich*
 2000
 1991
 1997
-
-27. April
-16. November
-11. April
-12. August
-19. Juli
-29. Juli
-15. April
-21. November
-2. April
-16. April
-
-1999 N
-1999 B
-1966
-1999 B
-2004 B
-1969 B
-1965 B
-2001 B
-2004 B
-1959
-
-27. Oktober
-14. Februar
-31. August
-10. November
-17. Oktober
-27. Oktober
-14. Juli
-19. Februar
-1. Juli
-15. Juli
-
 1979
 2000
 1962
 1999
 2004
 1969
+2012
 1965
 2002
-2004
-1959
+
+0.142.40
+
+Rechtsstellung
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Uruguay
+Vereinigtes Königreich*
+
+2. April
+16. April
 
 *
 
 a
 
-24
-
 Inkrafttreten
+
+2004 B
+1959
+
+1. Juli
+15. Juli
+
+2004
+1959
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Vom 19. März 1963 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
 dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 10. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+
+25
+
+0.142.40
+
+26
+
+Staatenlose
