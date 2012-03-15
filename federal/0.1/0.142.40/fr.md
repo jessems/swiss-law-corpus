@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convention du 28 septembre 1954 relative au statut des apatrides (avec annexe et modèle)"
 lang: "fr"
-version: "2011-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20110608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20110608-fr-pdf-a.pdf"
+version: "2012-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20120316/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20120316-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,24 +20,24 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 3 juillet 1972
 Entrée en vigueur pour la Suisse le 1er octobre 1972
 
-(Etat le 8 juin 2011)
+(Etat le 16 mars 2012)
 
 Préambule
 Les Hautes Parties contractantes,
-Considérant que la Charte des Nations Unies2 et la Déclaration universelle des droits
+considérant que la Charte des Nations Unies2 et la Déclaration universelle des droits
 de l’homme approuvée le 10 décembre 1948 par l’Assemblée générale des Nations
 Unies ont affirmé ce principe que les êtres humains, sans discrimination, doivent
 jouir des droits de l’homme et des libertés fondamentales,
-Considérant que l’Organisation des Nations Unies a, à plusieurs reprises, manifesté
+considérant que l’Organisation des Nations Unies a, à plusieurs reprises, manifesté
 la profonde sollicitude qu’elle éprouve pour les apatrides et qu’elle s’est préoccupée
 d’assurer à ceux-ci l’exercice le plus large possible des droits de l’homme et des
 libertés fondamentales,
-Considérant que seuls les apatrides qui sont aussi des réfugiés peuvent bénéficier de
+considérant que seuls les apatrides qui sont aussi des réfugiés peuvent bénéficier de
 la convention du 28 juillet 19513 relative au statut des réfugiés et qu’il existe de
 nombreux apatrides auxquels ladite Convention n’est pas applicable,
-Considérant qu’il est désirable de régler et d’améliorer la condition des apatrides par
+considérant qu’il est désirable de régler et d’améliorer la condition des apatrides par
 un accord international,
-Sont convenues des dispositions ci-après:
+sont convenues des dispositions ci-après:
 
 Chapitre 1: Dispositions générales
 Art. 1
@@ -64,21 +64,21 @@ Apatrides
 2. Cette Convention ne sera pas applicable:
 i)
 
-Aux personnes qui bénéficient actuellement d’une protection ou d’une assistance de la part d’un organisme ou d’une institution des Nations Unies autre
+aux personnes qui bénéficient actuellement d’une protection ou d’une assistance de la part d’un organisme ou d’une institution des Nations Unies autre
 que le Haut-Commissaire des Nations Unies pour les réfugiés, tant qu’elles
 bénéficieront de ladite protection ou de ladite assistance;
 
 ii)
 
-Aux personnes considérées par les autorités compétentes du pays dans lequel
+aux personnes considérées par les autorités compétentes du pays dans lequel
 ces personnes ont établi leur résidence comme ayant les droits et les obligations attachées à la possession de la nationalité de ce pays;
 
-iii) Aux personnes dont on aura des raisons sérieuses de penser:
-a) Qu’elles ont commis un crime contre la paix, un crime de guerre ou un
-crime contre l’humanité, au sens des instruments internationaux élaborés pour prévoir des dispositions relatives à ces crimes;
-b) Qu’elles ont commis un crime grave de droit commun en dehors du
-pays de leur résidence avant d’y être admises;
-c) Qu’elles se sont rendues coupables d’agissements contraires aux buts et
+iii) aux personnes dont on aura des raisons sérieuses de penser:
+a) qu’elles ont commis un crime contre la paix, un crime de guerre ou un
+crime contre l’humanité, au sens des instruments internationaux élaborés pour prévoir des dispositions relatives à ces crimes,
+b) qu’elles ont commis un crime grave de droit commun en dehors du pays
+de leur résidence avant d’y être admises,
+c) qu’elles se sont rendues coupables d’agissements contraires aux buts et
 aux principes des Nations Unies.
 Art. 2
 
@@ -110,6 +110,7 @@ L’expression «dans les mêmes circonstances»
 
 Aux fins de cette Convention, les termes «dans les mêmes circonstances» impliquent
 que toutes les conditions (et notamment celles qui ont trait à la durée et aux conditions de séjour ou de résidence) que l’intéressé devrait remplir pour pouvoir exercer
+le droit en question, s’il n’était pas un apatride, doivent être remplies par lui, à
 
 2
 
@@ -117,7 +118,6 @@ que toutes les conditions (et notamment celles qui ont trait à la durée et aux
 
 Statut
 
-le droit en question, s’il n’était pas un apatride, doivent être remplies par lui, à
 l’exception des conditions qui, en raison de leur nature, ne peuvent pas être remplies
 par un apatride.
 Art. 7
@@ -158,19 +158,19 @@ Aucune des dispositions de la présente Convention n’a pour effet d’empêche
 Etat contractant, en temps de guerre ou dans d’autres circonstances graves et exceptionnelles, de prendre provisoirement à l’égard d’une personne déterminée les mesures que cet Etat estime indispensables à la sécurité nationale, en attendant qu’il soit
 établi par ledit Etat contractant que cette personne est effectivement un apatride et
 que le maintien desdites mesures est nécessaire à son égard dans l’intérêt de la sécurité nationale.
-
-3
-
-0.142.40
 Art. 10
-
-Apatrides
 
 Continuité de résidence
 
 1. Lorsqu’un apatride a été déporté au cours de la deuxième guerre mondiale et
 transporté sur le territoire de l’un des Etats contractants et y réside, la durée de ce
 séjour forcé comptera comme résidence régulière sur ce territoire.
+3
+
+0.142.40
+
+Apatrides
+
 2. Lorsqu’un apatride a été déporté du territoire d’un Etat contractant au cours de la
 deuxième guerre mondiale et y est retourné avant l’entrée en vigueur de cette
 Convention pour y établir sa résidence, la période qui précède et celle qui suit cette
@@ -211,14 +211,15 @@ Propriété intellectuelle et industrielle
 En matière de protection de la propriété industrielle, notamment d’inventions, dessins, modèles, marques de fabrique, nom commercial, et en matière de protection de
 la propriété littéraire, artistique et scientifique, tout apatride bénéficiera dans le pays
 où il a sa résidence habituelle de la protection qui est accordée aux nationaux dudit
+pays. Dans le territoire de l’un quelconque des autres Etats contractants, il bénéficiera de la protection qui est accordée dans ledit territoire aux nationaux du pays
+dans lequel il a sa résidence habituelle.
+
 4
 
 0.142.40
 
 Statut
 
-pays. Dans le territoire de l’un quelconque des autres Etats contractants, il bénéficiera de la protection qui est accordée dans ledit territoire aux nationaux du pays
-dans lequel il a sa résidence habituelle.
 Art. 15
 
 Droit d’association
@@ -261,6 +262,7 @@ Les Etats contractants accorderont aux apatrides se trouvant régulièrement sur
 territoire un traitement aussi favorable que possible et, de toute façon, un traitement
 qui ne soit pas moins favorable que celui qui est accordé, dans les mêmes circonstances, aux étrangers en général, en ce qui concerne l’exercice d’une profession non
 salariée dans l’agriculture, l’industrie, l’artisanat et le commerce, ainsi que la création de sociétés commerciales et industrielles.
+
 5
 
 0.142.40
@@ -325,21 +327,21 @@ Législation du travail et sécurité sociale
 territoire le même traitement qu’aux nationaux en ce qui concerne les matières suivantes:
 a)
 
-Dans la mesure où ces questions sont réglementées par la législation ou dépendent des autorités administratives: la rémunération, y compris les allocations familiales lorsque ces allocations font partie de la rémunération, la
+dans la mesure où ces questions sont réglementées par la législation ou dépendent des autorités administratives: la rémunération, y compris les allocations familiales lorsque ces allocations font partie de la rémunération, la
 durée du travail, les heures supplémentaires, les congés payés, les restrictions au travail à domicile, l’âge d’admission à l’emploi, l’apprentissage et la
 formation professionnelle, le travail des femmes et des adolescents et la
 jouissance des avantages offerts par les conventions collectives;
 
 b)
 
-La sécurité sociale (les dispositions légales relatives aux accidents du travail,
+la sécurité sociale (les dispositions légales relatives aux accidents du travail,
 aux maladies professionnelles, à la maternité, à la maladie, à l’invalidité, à la
 vieillesse et au décès, au chômage, aux charges de famille, ainsi qu’à tout
 autre risque qui, conformément à la législation nationale, est couvert par un
 système de sécurité sociale), sous réserve:
-i) Des arrangements appropriés visant le maintien des droits acquis et des
+i) des arrangements appropriés visant le maintien des droits acquis et des
 droits en cours d’acquisition;
-ii) Des dispositions particulières prescrites par la législation nationale du
+ii) des dispositions particulières prescrites par la législation nationale du
 pays de résidence et visant les prestations ou fractions de prestations
 payables exclusivement sur les fonds publics, ainsi que les allocations
 versées aux personnes qui ne réunissent pas les conditions de cotisation
@@ -484,16 +486,16 @@ Nations Unies jusqu’au 31 décembre 1955.
 2. Elle sera ouverte à la signature:
 a)
 
-De tout Etat Membre de l’Organisation des Nations Unies;
+de tout Etat Membre de l’Organisation des Nations Unies;
 
 b)
 
-De tout autre Etat non membre invité à la Conférence des Nations Unies sur
+de tout autre Etat non membre invité à la Conférence des Nations Unies sur
 le statut des apatrides;
 
 c)
 
-De tout Etat auquel l’Assemblée générale des Nations Unies aurait adressé
+de tout Etat auquel l’Assemblée générale des Nations Unies aurait adressé
 une invitation à signer ou à adhérer.
 
 3. Elle devra être ratifiée et les instruments de ratification seront déposés auprès du
@@ -527,7 +529,7 @@ a)
 
 10
 
-En ce qui concerne les articles de cette Convention dont la mise en œuvre
+en ce qui concerne les articles de cette Convention dont la mise en œuvre
 relève de l’action législative du pouvoir législatif fédéral, les obligations du
 gouvernement fédéral seront, dans cette mesure, les mêmes que celle des
 parties qui ne sont pas des Etats fédératifs;
@@ -538,7 +540,7 @@ Statut
 
 b)
 
-En ce qui concerne les articles de cette Convention dont l’application relève
+en ce qui concerne les articles de cette Convention dont l’application relève
 de l’action législative de chacun des Etats, provinces ou cantons constituants, qui ne sont pas, en vertu du système constitutionnel de la fédération,
 tenus de prendre des mesures législatives, le gouvernement fédéral portera le
 plus tôt possible, et avec son avis favorable, lesdits articles à la connaissance
@@ -546,7 +548,7 @@ des autorités compétentes des Etats, provinces ou cantons;
 
 c)
 
-Un Etat fédératif partie à cette Convention communiquera, à la demande de
+un Etat fédératif partie à cette Convention communiquera, à la demande de
 tout autre Etat contractant qui lui aura été transmise par le Secrétaire général
 des Nations Unies, un exposé de la législation et des pratiques en vigueur
 dans la fédération et ses unités constituantes en ce qui concerne telle ou telle
@@ -606,28 +608,28 @@ Le Secrétaire général des Nations Unies notifiera à tous les Etats Membres d
 Nations Unies et aux Etats non membres visés à l’art. 35:
 a)
 
-Les signatures, ratifications et adhésions visées à l’art. 35;
+les signatures, ratifications et adhésions visées à l’art. 35;
 
 b)
 
-Les déclarations et les notifications visées à l’art. 36;
+les déclarations et les notifications visées à l’art. 36;
 
 c)
 
-Les réserves formulées ou retirées visées à l’art. 38;
+les réserves formulées ou retirées visées à l’art. 38;
 
 d)
 
-La date à laquelle cette Convention entrera en vigueur, en application de
+la date à laquelle cette Convention entrera en vigueur, en application de
 l’art. 39;
 
 e)
 
-Les dénonciations et les notifications visées à l’art. 40;
+les dénonciations et les notifications visées à l’art. 40;
 
 f)
 
-Les demandes de révision visées à l’art. 41.
+les demandes de révision visées à l’art. 41.
 
 En foi de quoi, les soussignés, dûment autorisés, ont signé, au nom de leurs Gouvernements respectifs, la présente Convention.
 Fait à New York, le vingt-huit septembre mil neuf cent cinquante-quatre, en un seul
@@ -983,7 +985,7 @@ Reproduire dans chaque visa le nom du titulaire.
 
 Apatrides
 
-Champ d’application le 8 juin 20115
+Champ d’application le 16 mars 20115
 Etats parties
 
 Ratification
@@ -1003,6 +1005,7 @@ Azerbaïdjan
 Barbade*
 Belgique
 Belize
+Bénin
 Bolivie
 Bosnie et Herzégovine
 Botswana*
@@ -1018,6 +1021,7 @@ Espagne*
 Fidji*
 Finlande*
 France*
+Géorgie
 Grèce
 Guatemala*
 Guinée
@@ -1026,8 +1030,6 @@ Irlande*
 Israël
 Italie*
 Kiribati*
-Lesotho*
-Lettonie*
 
 23 juin
 15 juillet
@@ -1041,6 +1043,7 @@ Lettonie*
 6 mars
 27 mai
 14 septembre
+8 décembre
 6 octobre
 1er septembre
 25 février
@@ -1058,6 +1061,7 @@ Lettonie*
 1972
 1960
 2006 A
+2011 A
 1983 A
 1993 S
 1969
@@ -1075,6 +1079,7 @@ Lettonie*
 30 novembre
 25 août
 13 décembre
+7 mars
 4 janvier
 6 mars
 30 septembre
@@ -1092,6 +1097,7 @@ Lettonie*
 1960
 1960
 2006
+2012
 1984
 1992
 1966
@@ -1107,6 +1113,7 @@ Lettonie*
 12 juin
 10 octobre
 8 mars
+23 décembre
 4 novembre
 28 novembre
 21 mars
@@ -1115,8 +1122,6 @@ Lettonie*
 23 décembre
 3 décembre
 29 novembre
-4 novembre
-5 novembre
 
 1997
 1962 A
@@ -1128,6 +1133,7 @@ Lettonie*
 1972
 1968 A
 1960
+2011 A
 1975 A
 2000
 1962 A
@@ -1136,8 +1142,6 @@ Lettonie*
 1958
 1962
 1983 S
-1974
-1999 A
 
 1er juillet
 20 novembre
@@ -1149,6 +1153,7 @@ Lettonie*
 10 octobre
 8 janvier
 6 juin
+22 mars
 2 février
 26 février
 19 juin
@@ -1157,8 +1162,6 @@ Lettonie*
 23 mars
 3 mars
 12 juillet
-4 octobre
-3 février
 
 1997
 1962
@@ -1170,6 +1173,7 @@ Lettonie*
 1970
 1969
 1960
+2012
 1976
 2001
 1962
@@ -1178,8 +1182,6 @@ Lettonie*
 1959
 1963
 1979
-1966
-2000
 
 5
 
@@ -1188,9 +1190,9 @@ Lettonie*
 Entrée en vigueur
 
 RO 1972 2395, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
-3219, 2006 4391, 2009 3181 et 2011 3289.
+3219, 2006 4391, 2009 3181, 2011 3289 et 2012 1551.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.142.40
 
@@ -1203,6 +1205,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Lesotho*
+Lettonie*
 Libéria
 Libye
 Liechtenstein
@@ -1211,11 +1215,13 @@ Macédoine
 Malawi
 Mexique*
 Monténégro
+Nigéria
 Norvège
 Ouganda
 Lituanie
 Panama
 Pays-Bas*
+Philippines
 République tchèque*
 Roumanie*
 Royaume-Uni
@@ -1231,10 +1237,13 @@ Swaziland
 Tchad
 Trinité-et-Tobago
 Tunisie
+Turkménistan
 Uruguay
 Zambie*
 Zimbabwe
 
+4 novembre
+5 novembre
 11 septembre
 16 mai
 25 septembre
@@ -1243,11 +1252,13 @@ Zimbabwe
 7 octobre
 7 juin
 23 octobre
+20 septembre
 19 novembre
 15 avril
 7 février
 2 juin
 12 avril
+22 septembre
 19 juillet
 27 janvier
 16 avril
@@ -1263,6 +1274,7 @@ Zimbabwe
 12 août
 11 avril
 29 juillet
+7 décembre
 2 avril
 1er novembre
 1er décembre
@@ -1273,6 +1285,8 @@ a
 
 Entrée en vigueur
 
+1974
+1999 A
 1964 A
 1989 A
 2009
@@ -1281,11 +1295,13 @@ Entrée en vigueur
 2009 A
 2000 A
 2006 S
+2011 A
 1956
 1965 A
 2000 A
 2011 A
 1962
+2011
 2004 A
 2006 A
 1959
@@ -1301,10 +1317,13 @@ Entrée en vigueur
 1999 A
 1966
 1969 A
+2011 A
 2004 A
 1974
 1998 S
 
+4 octobre
+3 février
 10 décembre
 14 août
 24 décembre
@@ -1313,11 +1332,13 @@ Entrée en vigueur
 5 janvier
 5 septembre
 3 juin
+19 décembre
 17 février
 14 juillet
 7 mai
 31 août
 11 juillet
+21 décembre
 17 octobre
 27 avril
 15 juillet
@@ -1333,10 +1354,13 @@ Entrée en vigueur
 10 novembre
 31 août
 27 octobre
+6 mars
 1er juillet
 24 octobre
 18 avril
 
+1966
+2000
 1964
 1989
 2009
@@ -1345,11 +1369,13 @@ Entrée en vigueur
 2010
 2000
 2006
+2011
 1957
 1965
 2000
 2011
 1962
+2011
 2004
 2006
 1959
@@ -1365,6 +1391,7 @@ Entrée en vigueur
 1999
 1962
 1969
+2012
 2004
 1964
 1980
@@ -1377,13 +1404,23 @@ Section des traités internationaux, 3003 Berne.
 Du 19 mars 1963 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
-populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1997, la Convention
-est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 
 25
 
 0.142.40
 
-26
+Etats parties
 
 Apatrides
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+populaire de Chine. En vertu de la déclaration chinoise du 10 juin 1997, la Convention
+est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+
+26
