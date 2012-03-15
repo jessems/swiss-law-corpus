@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello)"
 lang: "it"
-version: "2011-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20110608/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20110608-it-pdf-a.pdf"
+version: "2012-03-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20120316/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20120316-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 3 luglio 1972
 Entrata in vigore per la Svizzera il 1° ottobre 1972
 
-(Stato 8 giugno 2011)
+(Stato 16 marzo 2012)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -984,7 +984,7 @@ Iscrivere in ogni visto il nome del titolare.
 
 Apolidi
 
-Campo d'applicazione il 8 giugno 20116
+Campo d'applicazione il 16 marzo 20126
 Stati partecipanti
 
 Ratifica
@@ -1003,6 +1003,7 @@ Azerbaigian
 Barbados*
 Belgio
 Belize
+Benin
 Bolivia
 Bosnia e Erzegovina
 Botswana*
@@ -1017,18 +1018,13 @@ Croazia
 Danimarca*
 Ecuador
 Figi*
+Filippine
 Finlandia*
 Francia*
+Georgia
 Germania*
 Grecia
 Guatemala*
-Guinea
-Irlanda*
-Israele
-Italia*
-Kiribati*
-Lesotho*
-Lettonia*
 
 23 giugno
 15 luglio
@@ -1041,6 +1037,7 @@ Lettonia*
 6 marzo
 27 maggio
 14 settembre
+8 dicembre
 6 ottobre
 1° settembre
 25 febbraio
@@ -1059,6 +1056,7 @@ Lettonia*
 1972
 1960
 2006 A
+2011 A
 1983 A
 1993 S
 1969
@@ -1083,6 +1081,8 @@ Lettonia*
 25 agosto
 1960
 13 dicembre 2006
+7 marzo
+2012
 4 gennaio
 1984
 6 marzo
@@ -1100,18 +1100,13 @@ Lettonia*
 17 gennaio
 2 ottobre
 12 giugno
+22 settembre
 10 ottobre
 8 marzo
+23 dicembre
 2 agosto
 4 novembre
 28 novembre
-21 marzo
-17 dicembre
-23 dicembre
-3 dicembre
-29 novembre
-4 novembre
-5 novembre
 
 1997
 1962 A
@@ -1120,18 +1115,13 @@ Lettonia*
 1956
 1970
 1972
+2011
 1968 A
 1960
+2011 A
 1976
 1975 A
 2000
-1962 A
-1962 A
-1958
-1962
-1983 S
-1974
-1999 A
 
 1° luglio
 20 novembre
@@ -1140,18 +1130,13 @@ Lettonia*
 16 aprile
 31 dicembre
 10 ottobre
+21 dicembre
 8 gennaio
 6 giugno
+22 marzo
 24 gennaio
 2 febbraio
 26 febbraio
-19 giugno
-17 marzo
-23 marzo
-3 marzo
-12 luglio
-4 ottobre
-3 febbraio
 
 6
 
@@ -1166,23 +1151,18 @@ Entrata in vigore
 1956
 1970
 1970
+2011
 1969
 1960
+2012
 1977
 1976
 2001
-1962
-1963
-1959
-1963
-1979
-1966
-2000
 
 RU 1972 2171, 1975 1742, 1976 2856, 1982 2072, 1984 976, 1990 322, 1993 2266, 2004
-3219, 2006 4391, 2009 3181 e 2011 3289.
+3219, 2006 4391, 2009 3181, 2011 3289 e 2012 1551.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.142.40
 
@@ -1197,6 +1177,13 @@ successione (S)
 
 Entrata in vigore
 
+Guinea
+Irlanda*
+Israele
+Italia*
+Kiribati*
+Lesotho*
+Lettonia*
 Liberia
 Libia
 Liechtenstein
@@ -1206,6 +1193,7 @@ Macedonia
 Malawi
 Messico*
 Montenegro
+Nigeria
 Norvegia
 Paesi Bassi*
 Panama
@@ -1223,12 +1211,20 @@ Svizzera
 Swaziland
 Trinidad e Tobago
 Tunisia
+Turkmenistan
 Uganda
 Ungheria*
 Uruguay
 Zambia*
-Zimbabwe
 
+21 marzo
+1962 A
+17 dicembre 1962 A
+23 dicembre 1958
+3 dicembre 1962
+29 novembre 1983 S
+4 novembre 1974
+5 novembre 1999 A
 11 settembre 1964 A
 16 maggio
 1989 A
@@ -1245,6 +1241,7 @@ Zimbabwe
 2000 A
 23 ottobre
 2006 S
+20 settembre 2011 A
 19 novembre 1956
 12 aprile
 1962
@@ -1276,14 +1273,21 @@ Zimbabwe
 1966
 29 luglio
 1969 A
+7 dicembre 2011 A
 15 aprile
 1965 A
 21 novembre 2001 A
 2 aprile
 2004 A
 1° novembre 1974
-1° dicembre 1998 S
 
+19 giugno
+17 marzo
+23 marzo
+3 marzo
+12 luglio
+4 ottobre
+3 febbraio
 10 dicembre
 14 agosto
 24 dicembre
@@ -1293,6 +1297,7 @@ Zimbabwe
 5 gennaio
 5 settembre
 3 giugno
+19 dicembre
 17 febbraio
 11 luglio
 31 agosto
@@ -1310,12 +1315,19 @@ Zimbabwe
 14 febbraio
 31 agosto
 27 ottobre
+6 marzo
 14 luglio
 19 febbraio
 1° luglio
 24 ottobre
-18 aprile
 
+1962
+1963
+1959
+1963
+1979
+1966
+2000
 1964
 1989
 2009
@@ -1325,6 +1337,7 @@ Zimbabwe
 2010
 2000
 2006
+2011
 1957
 1962
 2011
@@ -1342,13 +1355,36 @@ Zimbabwe
 2000
 1962
 1969
+2012
 1965
 2002
 2004
 1964
-1980
+
+23
+
+0.142.40
+
+Apolidi
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
+Zimbabwe
+
+1° dicembre 1998 S
+
+18 aprile
 
 * Riserve e dichiarazioni.
+
+1980
 
 Le riserve e le dichiarazioni non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
@@ -1360,10 +1396,4 @@ una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997
 virtù della dichiarazione cinese del 10 giu. 1997, la Conv. è applicabile anche alla RAS Hong
 Kong dal 1° lug. 1997.
 
-23
-
-0.142.40
-
 24
-
-Apolidi
