@@ -1,21 +1,21 @@
 ---
 jurisdiction: "TI"
 number: "741.270"
-title: "Decreto esecutivo concernente le condizioni per l’ottenimento dei sussidi per la promozione dell’impiego parsimonioso e razionale dell’energia (efficienza energetica), della produzione e l’utilizzazione di energia da fonti indigene rinnovabili, della distribuzione di energia termica tramite reti di teleriscaldamento e per il sostegno alle politiche energetiche degli enti locali"
+title: "Decreto esecutivo concernente le condizioni per l'ottenimento dei sussidi per la promozione dell'impiego parsimonioso e razionale dell'energia (efficienza energetica), della produzione e l'utilizzazione di energia da fonti indigene rinnovabili, della distribuzione di energia termica tramite reti di teleriscaldamento e per il sostegno alle politiche energetiche degli enti locali"
 lang: "it"
-version: "2011-10-14"
-source: "https://www.lexfind.ch/tolv/128861/it"
+version: "2012-03-16"
+source: "https://www.lexfind.ch/tolv/128866/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22958"
 format: "pdf"
 ---
 
 9.1.7.1.8
 Decreto esecutivo
-concernente le condizioni per l’ottenimento dei sussidi per la
+concernente le condizioni per l'ottenimento dei sussidi per la
 promozione
-dell’impiego parsimonioso e razionale dell’energia (efficienza
+dell'impiego parsimonioso e razionale dell'energia (efficienza
 energetica),
-della produzione e l’utilizzazione di energia da fonti indigene
+della produzione e l'utilizzazione di energia da fonti indigene
 rinnovabili,
 della distribuzione di energia termica tramite reti di teleriscaldamento
 e per il sostegno alle politiche energetiche degli enti locali
@@ -23,55 +23,50 @@ e per il sostegno alle politiche energetiche degli enti locali
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamati:
-–
-il Decreto legislativo concernente lo stanziamento di un credito quadro di fr. 65’000’000.–,
-per il periodo 2011-2020, relativo all’attuazione di una politica energetica integrata
-attraverso un programma di incentivi per l’impiego parsimonioso e razionale dell’energia
-(eﬃcienza energetica), la produzione e l’utilizzazione di energia da fonti indigene
+il Decreto legislativo concernente lo stanziamento di un credito quadro di fr. 65'000'000.-,
+per il periodo 2011-2020, relativo all'attuazione di una politica energetica integrata
+attraverso un programma di incentivi per l'impiego parsimonioso e razionale dell'energia
+(eﬃcienza energetica), la produzione e l'utilizzazione di energia da fonti indigene
 rinnovabili e la distribuzione di energia termica tramite reti di teleriscaldamento, nonché
 attraverso il sostegno e la promozione della formazione, della postformazione e della
-consulenza nel settore dell’energia del 17 marzo 2011;
-–
-la Legge cantonale dell’energia dell’8 febbraio 1994;
-–
+consulenza nel settore dell'energia del 17 marzo 2011;
+la Legge cantonale dell'energia dell'8 febbraio 1994;
 la Legge sui sussidi cantonali del 22 giugno 1994;
-–
 la Legge edilizia cantonale del 13 marzo 1991;
-–
-la Legge federale sulla riduzione delle emissioni di CO2 dell’8 ottobre 1999;
+la Legge federale sulla riduzione delle emissioni di CO2 dell'8 ottobre 1999;
 d e c r e t a :
 Capitolo primo
 Generalità
 Scopo
 Art. 1
 Il presente decreto regola le condizioni e le modalità per la concessione dei sussidi
-cantonali per la promozione dell’impiego parsimonioso e razionale dell’energia, la produzione
-e l’utilizzazione di energia da fonti indigene rinnovabili, la distribuzione di energia termica
+cantonali per la promozione dell'impiego parsimonioso e razionale dell'energia, la produzione
+e l'utilizzazione di energia da fonti indigene rinnovabili, la distribuzione di energia termica
 tramite reti di teleriscaldamento e per il sostegno alle politiche energetiche degli enti locali e
 fissa il credito allo scopo destinato per il periodo 2011-2015.
 Ripartizione del credito quadro
 Art. 2
-Per il sussidiamento dei provvedimenti di cui all’art. 1 l’importo disponibile è fissato
-a fr. 30’500’000.– ed è così ripartito
+Per il sussidiamento dei provvedimenti di cui all'art. 1 l'importo disponibile è ﬁssato
+a fr. 30'500'000.- ed è così ripartito
 Efficienza energetica
-– Risanamento edifici
-– Nuovi edifici con standard Miniergie-P e/o ECO e/o
+- Risanamento edifici
+- Nuovi edifici con standard Miniergie-P e/o ECO e/o
 Minergie-A
-– Processi industriali, commercio e servizi
+- Processi industriali, commercio e servizi
 
 14.5
 
 Energie rinnovabili
-– Energia solare termica
-– Energia legno
-– Energia biomassa vegetale
-– Conversione da riscaldamento elettrico a
+- Energia solare termica
+- Energia legno
+- Energia biomassa vegetale
+- Conversione da riscaldamento elettrico a
 riscaldamento a energie rinnovabili
 
 12.0
 
 Distribuzione di energia
-– Reti di teleriscaldamento
+- Reti di teleriscaldamento
 
 3.0
 
@@ -82,52 +77,53 @@ Sensibilizzazione e politica energetica nei Comuni
 Capitolo secondo
 Autorità competenti e procedura
 Autorità competenti
-1Le decisioni di concessione dei sussidi sino a fr. 50’000.– competono alla Sezione
+1Le decisioni di concessione dei sussidi sino a fr. 50'000.- competono alla Sezione
 Art. 3
-della protezione dell’aria, dell’acqua e del suolo (SPAAS) e, per quanto riguarda l’applicazione
-dell’art. 10, alla Sezione forestale (SF). Per sussidi sino a fr. 100’000.– le decisioni sono
-emanate dalla Divisione dell’ambiente (DA) mentre per importi superiori la competenza è del
+della protezione dell'aria, dell'acqua e del suolo (SPAAS) e, per quanto riguarda l'applicazione
+dell'art. 10, alla Sezione forestale (SF). Per sussidi sino a fr. 100'000.- le decisioni sono
+emanate dalla Divisione dell'ambiente (DA) mentre per importi superiori la competenza è del
 Consiglio di Stato.
 2In ogni caso la SPAAS rispettivamente la SF istruiscono la pratica, adottano i necessari
 provvedimenti istruttori ed eseguono i controlli.
-3La DA è competente per il perseguimento delle contravvenzioni ai sensi dell’art. 21 della
+3La DA è competente per il perseguimento delle contravvenzioni ai sensi dell'art. 21 della
 Legge sui sussidi cantonali.
-4Nell’applicazione del presente decreto, le autorità competenti possono avvalersi di enti e
+4Nell'applicazione del presente decreto, le autorità competenti possono avvalersi di enti e
 specialisti esterni.
 5Le stesse possono pubblicare a scopo divulgativo i dati tecnici degli oggetti sussidiati e la loro
 ubicazione.
 Procedura
 1Le domande di sussidio devono essere presentate alla SPAAS rispettivamente, per
 Art. 4
-i sussidi di cui all’art. 10, alla SF mediante l’apposito modulo da richiedere alle stesse autorità
+i sussidi di cui all'art. 10, alla SF mediante l'apposito modulo da richiedere alle stesse autorità
 amministrative o scaricabile dal sito internet www.ti.ch/incentivi.
-2La priorità per la valutazione e l’evasione delle domande di sussidio è determinata dalla data
+2La priorità per la valutazione e l'evasione delle domande di sussidio è determinata dalla data
 di inoltro della domanda.
-3La SPAAS e la SF possono in ogni tempo chiedere, direttamente all’istante oppure a terzi,
+3La SPAAS e la SF possono in ogni tempo chiedere, direttamente all'istante oppure a terzi,
 delle informazioni supplementari su un determinato impianto, edificio o rapporto.
 Capitolo terzo
 Condizioni e ammontare dei sussidi
 Condizioni generali
 1La concessione o il versamento dei sussidi sono negati qualora i lavori di
 Art. 5
-realizzazione delle opere o delle prestazioni da sussidiare siano iniziati prima dell’emanazione
+realizzazione delle opere o delle prestazioni da sussidiare siano iniziati prima dell'emanazione
 della decisione di sussidio. Fanno eccezione i casi espressamente autorizzati dalla SPAAS o,
-per gli impianti di cui all’art. 10, dalla SF e i provvedimenti di cui all’art. 7 e 8 (standard
+per gli impianti di cui all'art. 10, dalla SF e i provvedimenti di cui all'art. 7 e 8 (standard
 MINERGIE per ediﬁci risanati e nuovi), le cui richieste devono essere presentate al più tardi
-entro sei mesi dall’ottenimento della certiﬁcazione deﬁnitiva MINERGIE. L’autorizzazione
+entro sei mesi dall'ottenimento della certiﬁcazione deﬁnitiva MINERGIE. L'autorizzazione
 preventiva non conferisce, comunque, diritto alla concessione del sussidio.
 2Salvo diversa disposizione del presente decreto, il diritto al sussidio decade se entro dodici
 mesi dalla crescita in giudicato della decisione di sussidiamento i lavori o i provvedimenti
 sussidiati non sono stati realizzati e la loro conclusione confermata alla SPAAS o alla SF
-tramite l’apposito formulario di dichiarazione d’esecuzione, debitamente compilato e
-corredato della documentazione richiesta. Dietro motivata richiesta, l’autorità che ha emanato
+tramite l'apposito formulario di dichiarazione d'esecuzione, debitamente compilato e
+corredato della documentazione richiesta. Dietro motivata richiesta, l'autorità che ha emanato
 la decisione di sussidio può prorogare il termine di decadenza del sussidio.
-3I sussidi previsti agli articoli da 6 a 8 e da 10 a 13 possono essere concessi soltanto se gli
+3I sussidi previsti agli articoli 6, 7, 8, 11, 12 e 13 possono essere concessi soltanto se gli
 interventi e le opere da sussidiare sono al beneﬁcio di una licenza edilizia cresciuta in
-giudicato. Quest’ultima deve essere allegata alla domanda di sussidio, pena l’irricevibilità
-della stessa.
+giudicato. Quest'ultima deve essere allegata alla domanda di sussidio, pena l'irricevibilità della
+stessa. [1]
 4Ogni beneﬁciario, persona ﬁsica o giuridica, può ricevere complessivamente, cumulando i
-sussidi e i contributi previsti nel presente decreto, al massimo un importo di fr. 400’000.–.
+sussidi e i contributi previsti nel presente decreto, esclusi quelli di cui agli art. 10 e 14, al
+massimo un importo di fr. 400'000.-. [2]
 Risanamento energetico degli edifici
 (sussidi complementari al Programma Edifici)
 1Per risanamenti di ediﬁci che beneﬁciano degli incentivi ﬁnanziari previsti dal
@@ -135,242 +131,203 @@ Art. 6
 Programma nazionale di risanamento degli ediﬁci (in seguito Programma Ediﬁci) i sussidi sono
 concessi nei seguenti casi:
 a)
-L’ediﬁcio da risanare si trova tra le classi G e D alla voce «eﬃcienza dell’involucro» del
+L'ediﬁcio da risanare si trova tra le classi G e D alla voce «eﬃcienza dell'involucro» del
 Certiﬁcato Energetico Cantonale degli Ediﬁci (CECE) e con il risanamento raggiunge
 almeno la classe C del CECE.
-L’ammontare del sussidio, ritenuto un massimo di fr. 50’000.–, è determinato come
-segue:
-–
-per ediﬁci che beneﬁciano di un sussidio del Programma Ediﬁci tra fr. 3’000.– e fr.
-10’000.– l’incentivo cantonale è pari al 50% della sovvenzione federale;
-– per ediﬁci che beneﬁciano di un sussidio del Programma Ediﬁci maggiore a fr. 10’000.–
-l’incentivo cantonale è pari al 40% della sovvenzione federale accordata.
+L'ammontare del sussidio, ritenuto un massimo di fr. 50'000.-, è determinato come segue:
+per ediﬁci che beneﬁciano di un sussidio del Programma Ediﬁci tra fr. 3'000.- e fr.
+10'000.- l'incentivo cantonale è pari al 50% della sovvenzione federale;
+- per ediﬁci che beneﬁciano di un sussidio del Programma Ediﬁci maggiore a fr. 10'000.l'incentivo cantonale è pari al 40% della sovvenzione federale accordata.
 
 b)
 
-L’ediﬁcio da risanare si trova tra le classi G e D alla voce «eﬃcienza dell’involucro» del
+L'ediﬁcio da risanare si trova tra le classi G e D alla voce «eﬃcienza dell'involucro» del
 CECE e con il risanamento globale raggiunge almeno la classe BB (eﬃcienza energetica
-dell’involucro ed efficienza energetica globale) del CECE.
-L’ammontare del sussidio, ritenuto un massimo di fr. 100’000.–, è determinato come
+dell'involucro ed efficienza energetica globale) del CECE.
+L'ammontare del sussidio, ritenuto un massimo di fr. 100'000.-, è determinato come
 segue:
-–
-per ediﬁci che beneﬁciano di un sussidio del Programma Ediﬁci tra fr. 3’000.– e fr.
-20’000.– l’incentivo cantonale è pari al 80% della sovvenzione federale accordata;
-– per ediﬁci che beneﬁciano di un sussidio del Programma Ediﬁci maggiore a fr. 20’000.–
-l’incentivo cantonale è pari al 60% della sovvenzione federale accordata.
+per ediﬁci che beneﬁciano di un sussidio del Programma Ediﬁci tra fr. 3'000.- e fr.
+20'000.- l'incentivo cantonale è pari al 80% della sovvenzione federale accordata;
+- per ediﬁci che beneﬁciano di un sussidio del Programma Ediﬁci maggiore a fr. 20'000.l'incentivo cantonale è pari al 60% della sovvenzione federale accordata.
 2Gli incentivi a) e b) non possono essere cumulati.
-3La certiﬁcazione CECE deve essere allestita prima dell’inizio dei lavori di risanamento. Fanno
-eccezione le richieste che ricadono sotto la norma transitoria di cui all’art. 16.
+3La certificazione CECE deve essere allestita prima dell'inizio dei lavori di risanamento. [3]
 4La concessione dei sussidi di cui alle lettere a), b) relativi ad ediﬁci che non possono essere
-certiﬁcati secondo il CECE, ma che presentano miglioramenti attestati dell’eﬃcienza
-energetica e dell’involucro analoghe a quest’ultimo, sarà valutata caso per caso dalla SPAAS.
+certiﬁcati secondo il CECE, ma che presentano miglioramenti attestati dell'efficienza
+energetica e dell'involucro analoghe a quest'ultimo, sarà valutata caso per caso dalla SPAAS.
 5Per la conversione di un impianto di riscaldamento a energia fossile in un impianto a energie
-rinnovabili o con l’allacciamento ad una rete di teleriscaldamento durante un risanamento
-dell’edificio riscaldato è accordato un sussidio se:
-–
-la conversione è eﬀettuata nell’ambito del risanamento dell’immobile riscaldato che
-beneficia di un sussidio alle lettere a) e b) e
-–
-il vecchio impianto è sostituito con una pompa di calore (aria-aria, aria-acqua, acquaacqua, salamoia-acqua) munita con il marchio di qualità FWS-GSP o con l’allacciamento
-dell’edificio a una rete di teleriscaldamento.
-Il sussidio corrisponde ad un importo forfetario di fr. 3’000.–, cumulato con gli incentivi a) o b).
+rinnovabili o con l'allacciamento ad una rete di teleriscaldamento durante un risanamento
+dell'edificio riscaldato è accordato un sussidio se:
+la conversione è eﬀettuata nell'ambito del risanamento dell'immobile riscaldato che
+beneficia di un sussidio di cui alle lettere a) o b) e
+il vecchio impianto è sostituito con una pompa di calore (aria-acqua, acqua-acqua,
+salamoia-acqua) munita con il marchio di qualità del Gruppo promozionale svizzero per le
+pompe di calore (GSP) o con l'allacciamento dell'edificio a una rete di teleriscaldamento.
+Il sussidio corrisponde ad un importo forfetario di fr. 3'000.-, cumulato con gli incentivi a) o b).
+[4]
 6Il diritto al sussidio decade se entro 24 mesi dalla data della decisione di sussidiamento i
-lavori non sono stati realizzati e la loro conclusione confermata alla SPAAS tramite l’apposito
-formulario di dichiarazione d’esecuzione, debitamente compilato e corredato della
+lavori non sono stati realizzati e la loro conclusione confermata alla SPAAS tramite l'apposito
+formulario di dichiarazione d'esecuzione, debitamente compilato e corredato della
 documentazione richiesta.
 Risanamento energetico di edifici
 con standard Minergie
 1Per risanamenti di ediﬁci certiﬁcati con lo standard Minergie con superﬁcie di
 Art. 7
 riferimento energetico (AE) minima di 50 mq, sono accordati i seguenti sussidi:
-–
 AE da 50 a 250 mq
-fr. 30’000.–
-importo forfetario
-–
-AE oltre 250 mq
-fr. 80.–
+fr. 30'000.importo forfetario
 per ogni mq eccedente
-ritenuto un importo complessivo massimo di fr. 250’000.–.
+AE oltre 250 mq
+fr. 80.ritenuto un importo complessivo massimo di fr. 250'000.-.
 2Per risanamenti di ediﬁci certiﬁcati con lo standard Minergie-ECO con superﬁcie AE minima di
 50 mq, sono accordati i seguenti sussidi:
-–
 AE da 50 a 250 mq
-fr. 40’000.–
-importo forfetario
-–
+fr. 40'000.importo forfetario
 AE oltre 250 mq
-fr. 120.–
-per ogni mq eccedente,
-ritenuto un importo complessivo massimo di fr. 250’000.–.
+fr. 120.per ogni mq eccedente,
+ritenuto un importo complessivo massimo di fr. 250'000.-.
 3Per risanamenti di ediﬁci certiﬁcati con lo standard Minergie-P o Minergie-A con superﬁcie AE
 minima di 50 mq, sono accordati i seguenti sussidi:
-–
 AE da 50 a 250 mq
-fr. 50’000.–
-importo forfetario
-–
+fr. 50'000.importo forfetario
 AE oltre 250 mq
-fr. 160.–
-per ogni mq eccedente,
-ritenuto un importo complessivo massimo di fr. 250’000.–.
-4L’incentivo è cumulabile con i sussidi previsti dall’art. 6.
+fr. 160.per ogni mq eccedente,
+ritenuto un importo complessivo massimo di fr. 250'000.-.
+4L'incentivo è cumulabile con i sussidi previsti dall'art. 6.
+5Il diritto di sussidio decade se entro 18 mesi dalla data della decisione di sussidio i lavori non
+sono stati realizzati e la loro conclusione non è stata confermata alla SPAAS tramite il
+formulario di dichiarazione d'esecuzione dell'impianto debitamente compilato e corredato
+della documentazione richiesta. [5]
 Nuovi edifici con standard Minergie-P
 o Minergie-A oppure Minergie-ECO
 1Per la realizzazione di nuovi ediﬁci certiﬁcati con lo standard Minergie-P o
 Art. 8
 Minergie-A con superficie AE minima di 50 mq, sono accordati i seguenti sussidi:
-–
 AE da 50 a 250 mq
-fr. 40’000.–
-importo forfetario
-–
+fr. 40'000.importo forfetario
 AE oltre 250 mq
-fr. 120.–
-per ogni mq eccedente,
-ritenuto un importo complessivo massimo di fr. 200’000.–.
+fr. 120.per ogni mq eccedente,
+ritenuto un importo complessivo massimo di fr. 200'000.-.
 2Per la realizzazione di nuovi ediﬁci certiﬁcati con lo standard Minergie-ECO con superﬁcie AE
 minima di 50 mq, sono accordati i seguenti sussidi:
-–
 AE da 50 a 250 mq
-fr. 30’000.–
-importo forfetario
-–
+fr. 30'000.importo forfetario
 AE oltre 250 mq
-fr. 80.–
-per ogni mq eccedente,
-ritenuto un importo complessivo massimo di fr. 200’000.–.
+fr. 80.per ogni mq eccedente,
+ritenuto un importo complessivo massimo di fr. 200'000.-.
+3Il diritto di sussidio decade se entro 18 mesi dalla data della decisione di sussidio i lavori non
+
+sono stati realizzati e la loro conclusione non è stata confermata alla SPAAS tramite il
+formulario di dichiarazione d'esecuzione dell'impianto debitamente compilato e corredato
+della documentazione richiesta. [6]
 Processi industriali, commercio e servizi
 1Per la realizzazione di studi di analisi energetica di grandi consumatori e piccoleArt. 9
 medie imprese può essere accordato il seguente sussidio:
-–
 50% del costo di studi di analisi energetica
-min. fr. 2’000.– max. fr. 10’000.–.
-2
-
+min. fr. 2'000.- max. fr. 10'000.-.
 2In alternativa al sussidiamento dello studio può essere ﬁnanziata la tassa del primo anno di
-
-adesione all’AEnEC o l’ammontare del contratto di prestazione con ENERGO per il primo anno,
-fino ad un massimo di fr. 10’000.–.
-3La SPAAS può rifiutare l’incentivo a dipendenza della pertinenza e della qualità del rapporto.
-4Il diritto al sussidio decade se entro 12 mesi dalla data della decisione di sussidiamento il
-rapporto finale non è stato inoltrato alla SPAAS corredato dagli allegati richiesti.
+adesione all'AEnEC o l'ammontare del contratto di prestazione con ENERGO per il primo anno,
+fino ad un massimo di fr. 10'000.-.
+3La SPAAS può rifiutare l'incentivo a dipendenza della pertinenza e della qualità del rapporto.
+4...[7]
 Impianti a legna
 1Per la realizzazione di impianti a legna con potenza termica nominale minima di
 Art. 10
 200 kW è accordato un sussidio se:
-–
-l’impianto è dotato di filtro per l’abbattimento di polveri sottili
-–
-l’impianto copre almeno il 75% del fabbisogno annuale di energia finale
-–
+l'impianto è dotato di filtro per l'abbattimento di polveri sottili
+l'impianto copre almeno il 75% del fabbisogno annuale di energia finale
 il combustibile è di provenienza indigena, vale a dire di produzione ticinese
-conformemente all’art. 28 LCFo (escluso il pellets).
-2Il sussidio corrisponde a 25.– fr./mq AE ritenuto un massimo pari al 40% dell’investimento
+conformemente all'art. 28 LCFo (escluso il pellets).
+2Il sussidio corrisponde a 25.- fr./mq AE ritenuto un massimo pari al 40% dell'investimento
 riconosciuto.
 3Per migliorie a centrali a legna esistenti ma tecnologicamente superate il sussidio
-corrisponde al 20% dell’investimento riconosciuto.
-4È riconosciuto un sussidio per i ﬁltri per l’abbattimento delle polveri ﬁni pari al 40%
-dell’investimento riconosciuto.
+corrisponde al 20% dell'investimento riconosciuto.
+4È riconosciuto un sussidio per i ﬁltri per l'abbattimento delle polveri ﬁni pari al 40%
+dell'investimento riconosciuto.
 5Sono escluse dagli aiuti ﬁnanziari le installazioni termiche e le rispettive superﬁci riscaldate in
 modo saltuario o adibite per la maggior parte ad imprese della lavorazione del legno
 (segherie, falegnamerie, carpenterie, imprese forestali ecc.).
-6Il sussidio può essere cumulato con il sussidio di cui all’art. 14 cpv. 1.
+6Il sussidio può essere cumulato con il sussidio di cui all'art. 14 cpv. 1.
 7Il diritto al sussidio decade se entro 18 mesi dalla data della decisione di sussidiamento non
-vengono deliberati i lavori dell’impianto.
+vengono deliberati i lavori dell'impianto.
 Impianti solari termici
-Art. 11
-Per la realizzazione di impianti solari termici che ossequiano la norma europea di
-qualità EN 12975 sono accordati i seguenti sussidi:
-–
-superficie netta dell’assorbitore tra 3 e 10 mq fr.
-2’500.– importo forfetario
-–
-superficie netta dell’assorbitore > 10 mq
-•
+Art. 11[8]
+Per la realizzazione di impianti solari termici che ossequiano il marchio di qualità
+europeo Solar Keymark sono accordati i seguenti sussidi:
+superficie netta dell'assorbitore tra 3 e 10 mq
+fr. 2'500.- importo forfetario
+superficie netta dell'assorbitore > 10 mq
 collettori piani vetrati
-fr/mq 250.–
-•
-collettori piani non vetrati, selettivi
-fr./mq 175.–
-(minimo fr. 2’500.– per
-impianto)
-•
+fr./mq 250.collettori piani non vetrati, selettivi
+fr./mq 175.(minimo fr. 2'500.- per impianto)
+collettori ibridi
+fr./mq 175.(minimo fr. 2'500.- per impianto)
 collettori con tubi sottovuoto
-fr./mq 300.–
-Impianti per lo sfruttamento della biomassa
+fr./mq 300.Impianti per lo sfruttamento della biomassa
 vegetale
 1Per la costruzione di impianti per lo sfruttamento energetico della biomassa
 Art. 12
 vegetale è accordato un sussidio se:
-–
-l’impianto tratta almeno 1’000 tonnellate di biomassa all’anno;
-–
-l’impianto è al beneficio di una licenza edilizia cresciuta in giudicato;
-–
-l’impianto è conforme al Piano di gestione rifiuti (PGR).
-2L’ammontare del sussidio è determinato in funzione dell’eﬃcienza energetica e ambientale
-della soluzione proposta, ritenuto un importo massimo di fr. 100’000.–.
+l'impianto tratta almeno 1'000 tonnellate di biomassa all'anno;
+l'impianto è al beneficio di una licenza edilizia cresciuta in giudicato;
+l'impianto è conforme al Piano di gestione rifiuti (PGR).
+2L'ammontare del sussidio è determinato in funzione dell'eﬃcienza energetica e ambientale
+della soluzione proposta, ritenuto un importo massimo di fr. 100'000.-.
 3Il diritto di sussidio decade se entro 24 mesi dalla data della decisione di sussidiamento i
 lavori non sono stati realizzati e la loro conclusione confermata alla SPAAS tramite il formulario
-di dichiarazione d’esecuzione dell’impianto debitamente compilato e corredato della
+di dichiarazione d'esecuzione dell'impianto debitamente compilato e corredato della
 documentazione richiesta.
 Conversione da riscaldamento fisso a
 resistenza elettrica a riscaldamento
-a energie rinnovabili o con l’allacciamento
+a energie rinnovabili o con l'allacciamento
 ad una rete di teleriscaldamento
-1Per la conversione di impianti di riscaldamento elettrici diretti in impianti a
-Art. 13
+1Per la conversione di impianti di riscaldamento ﬁssi a resistenza elettrica a
+Art. 13[9]
+
 energie rinnovabili è accordato un sussidio se la sostituzione avviene con una pompa di calore
-(aria-aria, aria-acqua, acqua-acqua, salamoia-acqua) o con l’allacciamento dell’ediﬁcio a una
-rete di teleriscaldamento.
-2L’ammontare del sussidio corrisponde ad un importo forfetario di fr. 3’000.–.
-3La pompa di calore dev’essere munita di marchio di qualità FWS-GSP
-4Qualora la conversione implicasse l’installazione di un sistema idraulico per la distribuzione
-del calore all’interno dell’edificio è concesso un ulteriore bonus così stabilito:
-–
+aria-aria (in tutti locali), aria-acqua, acqua-acqua, salamoia-acqua o con l'allacciamento
+dell'edificio a una rete di teleriscaldamento.
+2L'ammontare del sussidio corrisponde ad un importo forfetario di fr. 3'000.-.
+3La pompa di calore dev'essere munita di marchio di qualità del Gruppo promozionale svizzero
+per le pompe di calore (GSP).
+4Qualora la conversione implicasse l'installazione di un sistema idraulico per la distribuzione
+del calore all'interno dell'edificio è concesso un ulteriore bonus così stabilito:
 edifici con una AE fino a 150 mq
-fr. 3’000.– importo forfetario;
-–
-edifici con una AE superiore a 150 mq fr. 20.–
-/mq, massimo fr. 10’000.–.
-5
-
-5L’incentivo non può essere cumulato con gli incentivi di cui all’art. 6 cpv. 4.
+fr.
+3'000.- importo forfetario;
+edifici con una AE superiore a 150 mq
+fr.
+20.- /mq, massimo fr. 10'000.-.
+5...
 6Le residenze secondarie non possono beneficiare degli incentivi.
-
 Reti di teleriscaldamento
 1Per la realizzazione di reti di teleriscaldamento è concesso un sussidio massimo
 Art. 14
-del 20% dei costi d’investimento, sulla base di un progetto esecutivo valutato e approvato
-dall’ufficio competente.
+del 20% dei costi d'investimento, sulla base di un progetto esecutivo valutato e approvato
+dall'ufficio competente.
 2Per la realizzazione di studi per reti di teleriscaldamento può essere concesso un sussidio ﬁno
-al 50% dei costi dello studio, ritenuto un massimo di fr. 50’000.–. Il pagamento del sussidio
+al 50% dei costi dello studio, ritenuto un massimo di fr. 50'000.-. Il pagamento del sussidio
 potrà avvenire al momento della presentazione del progetto esecutivo.
-3Per l’allacciamento dell’ediﬁcio a una rete di teleriscaldamento è concesso un sussidio
-forfetario di fr. 3’000.–.
+3Per l'allacciamento dell'ediﬁcio a una rete di teleriscaldamento è concesso un sussidio
+forfetario di fr. 3'000.-.
 4Il diritto di sussidio decade se entro 18 mesi dalla data della decisione di sussidiamento i
 lavori non sono stati iniziati e se entro 36 mesi non sono stati terminati (la conclusione deve
 essere stata confermata alla SPAAS).
 Sensibilizzazione e politica energetica nei Comuni
 1Per attività di informazione e sensibilizzazione, elaborazione di strumenti di
 Art. 15
-politica energetica (Piano energetico comunale, piano illuminazione pubblica, ecc.) e
-realizzazione di progetti comunali in ambito energetico che non rientrano nelle categorie
-precedenti è concesso un sussidio se:
-–
-il comune è membro dell’associazione «Città dell’energia»;
-–
+politica energetica (Piano energetico comunale, certiﬁcazione «Città dell'energia», piano
+illuminazione pubblica ecc.) e realizzazione di progetti comunali in ambito energetico che non
+rientrano nelle categorie precedenti è concesso un sussidio se:
+il Comune è membro dell'associazione «Città dell'energia»;
 le attività di cui al capoverso 1 sono state approvate dal competente organo decisionale
-del comune.
-2L’ammontare del sussidio corrisponde al 30% dei costi eﬀettivi riconosciuti, ritenuto un
-minimo di fr. 2’000.– e un massimo fr. 10’000.– per progetto.
-3L’ammontare complessivo dei sussidi per le attività di cui al capoverso 1 è stabilito in fr.
-25’000.–.
-4La SPAAS si riserva la facoltà di riﬁutare l’incentivo a dipendenza della pertinenza e della
+del Comune. [10]
+2L'ammontare del sussidio corrisponde al 30% dei costi eﬀettivi riconosciuti, ritenuto un
+minimo di fr. 2'000.- e un massimo fr. 10'000.- per progetto.
+3L'ammontare complessivo dei sussidi per le attività di cui al capoverso 1 è stabilito in fr.
+25'000.-.
+4La SPAAS si riserva la facoltà di riﬁutare l'incentivo a dipendenza della pertinenza e della
 qualità del rapporto.
-5Il diritto di sussidio decade se entro 12 mesi dalla data della decisione di sussidiamento il
-rapporto finale non è stato realizzato e inoltrato alla SPAAS corredato dagli allegati richiesti.
+5...[11]
 6Per lo stesso progetto o attività il comune non può beneﬁciare di altri sussidi ai sensi di
 questo decreto.
 Capitolo quarto
@@ -378,15 +335,27 @@ Disposizioni finali
 Norma transitoria
 Art. 16
 I sussidi di cui agli articoli 6, 10 e 13 sono accordati anche per lavori eseguiti tra il
-10 maggio 2011 e il termine di due mesi dall’entrata in vigore del presente decreto se la
+10 maggio 2011 e il termine di due mesi dall'entrata in vigore del presente decreto se la
 richiesta è presentata entro 3 mesi dalla stessa data.
 Abrogazione ed entrata in vigore
-1Il decreto esecutivo 31 maggio 2011 concernente le condizioni per l’ottenimento
+1Il decreto esecutivo 31 maggio 2011 concernente le condizioni per l'ottenimento
 Art. 17
-dei sussidi per la promozione dello sfruttamento dell’energia solare termica è abrogato.
+dei sussidi per la promozione dello sfruttamento dell'energia solare termica è abrogato.
 2Il presente decreto è pubblicato nel Bollettino uﬃciale delle leggi e degli atti esecutivi ed
-entra immediatamente in vigore.[1]
-3Esso decade con l’esaurimento del credito o al più tardi il 31 dicembre 2015.
+entra immediatamente in vigore.[12]
+3Esso decade con l'esaurimento del credito o al più tardi il 31 dicembre 2015.
 Pubblicato nel BU 2011, 509.
 
-[1] Entrata in vigore: 14 ottobre 2011 - BU 2011, 509.
+[1] Cpv. modificato dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+
+[2] Cpv. modificato dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+[3] Cpv. modificato dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+[4] Cpv. modificato dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+[5] Cpv. introdotto dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+[6] Cpv. introdotto dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+[7] Cpv. abrogato dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+[8] Art. modificato dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+[9] Art. modificato dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+[10] Cpv. modificato dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+[11] Cpv. abrogato dal DE 13.3.2012; in vigore dal 16.3.2012 - BU 2012, 104.
+[12] Entrata in vigore: 14 ottobre 2011 - BU 2011, 509.
