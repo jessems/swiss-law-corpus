@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 2 10.02"
 title: "Règlement d'application de l'ordonnance sur l'introduction progressive de la libre circulation des personnes entre, d'une part, la Confédération suisse et, d'autre part, la Communauté européenne et ses Etats membres, ainsi qu'entre les Etats membres de l'Association européenne de libre-échange"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179521/fr"
+version: "2012-03-21"
+source: "https://www.lexfind.ch/tolv/179522/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31829"
 format: "pdf"
 ---
@@ -64,10 +64,11 @@ logement est mis à disposition par l’employeur.
 Art. 6 Professions réglementées
 Sont réservées les dispositions fédérales et cantonales applicables aux professions réglementées.
 
-Titre II Dispositions applicables aux ressortissants des pays suivants : Allemagne, Autriche, Belgique,
-Chypre, Danemark, Espagne, Finlande, France, Grande-Bretagne, Grèce, Irlande, Italie, Luxembourg, Malte,
-Pays-Bas, Portugal, Suède, Islande, Liechtenstein et Norvège
-Chapitre I(3) Prise d'emploi(3)
+Titre II(7) Dispositions applicables aux ressortissants des pays suivants : Allemagne, Autriche, Belgique,
+Chypre, Danemark, Espagne, Estonie, Finlande, France, Grèce, Hongrie, Irlande, Italie, Lettonie, Lituanie,
+Luxembourg, Malte, Pays-Bas, Pologne, Portugal, République tchèque, Royaume-Uni, Slovaquie, Slovénie,
+Suède, Islande, Liechtenstein et Norvège
+Chapitre I(3) Prise d'emploi
 Art. 7 (5) Obligation d'annonce (durée inférieure à 3 mois)
 La prise d'emploi auprès d'un employeur établi en Suisse, dont la durée n'excède pas 3 mois par année civile, doit être annoncée à l'office cantonal de la population au moyen du
 formulaire officiel au plus tard la veille du jour marquant le début de l'activité, conformément à l'article 9, alinéa 1 bis, OLCP.
@@ -88,9 +89,9 @@ a) de la construction, du génie civil et du second œuvre;
 b) de l'hôtellerie et de la restauration;
 c) du nettoyage industriel ou domestique;
 d) du secteur de la surveillance et de la sécurité;
+
 e) du commerce itinérant selon l'article 2, alinéa 1, lettres a et b, de la loi fédérale sur le commerce itinérant, du 23 mars 2001;
 f) de l'industrie du sexe.
-
 Art. 11(4) Prestations de services soumises à autorisation
 1 La procédure d’annonce ne s’applique ni aux activités des agences de placement et de location de services établies à l'étranger, ni aux services financiers dont l’exercice exige une
 autorisation préalable sur le territoire suisse et dont le prestataire est soumis à un contrôle des autorités publiques.
@@ -116,8 +117,7 @@ Les demandes d'autorisations de séjour B CE/AELE ou d'autorisations pour fronta
 population au moyen du formulaire officiel.
 [Art. 15, 16] (3)
 
-Titre III Dispositions applicables aux ressortissants des pays suivants : Bulgarie, Estonie, Hongrie,
-Lettonie, Lituanie, Pologne, Slovaquie, Slovénie, République tchèque et Roumanie(5)
+Titre III(7) Dispositions applicables aux ressortissants des pays suivants : Bulgarie et Roumanie
 Chapitre I Nombres maximums
 Art. 17 Contingent
 Les contingents spécifiques à ces pays sont utilisés pour satisfaire principalement les demandes qui tendent à pourvoir des postes de travail pour lesquels le marché de l'emploi est
@@ -156,20 +156,15 @@ d'emploi des membres de la famille entrés en Suisse au titre du regroupement fa
 
 Chapitre IIIA(5) Activité indépendante
 Art. 24A(5) Activité indépendante
-1 Les demandes d'autorisations de séjour B CE/AELE ou d'autorisations pour frontaliers G CE/AELE en vue d'exercer une activité indépendante doivent parvenir à l'office cantonal de
-la population au moyen du formulaire officiel.
-2 Jusqu'au 31 mai 2011, les demandes déposées par des ressortissants bulgares et roumains sont soumises à la période d'installation de 6 mois et, pour les autorisations de séjour B,
-au contingent.
-3 L'office cantonal de l'inspection et des relations du travail est compétent pour apprécier l'effectivité et la durabilité de l'activité indépendante à l'issue de la période d'installation,
-conformément aux articles 31 et 32 de l'annexe I, ALCP.
-4 L'office cantonal de l'inspection et des relations du travail perçoit un émolument de 150 F pour l'examen de l'exercice d'une activité indépendante.
+Les demandes d'autorisations de séjour B CE/AELE ou d'autorisations pour frontaliers G CE/AELE en vue d'exercer une activité indépendante doivent parvenir à l'office cantonal de la
+population au moyen du formulaire officiel.
 
 Chapitre IV Prestations de services inférieures à 90 jours ou à 3 mois consécutifs
-
 Art. 25 Principe
 Les dispositions du titre II, chapitre III, s'appliquent aux prestations de services dont la durée n'excède pas 90 jours par année civile ou 3 mois consécutifs.
 Art. 26 Cas particuliers soumis à autorisation (3)
 1 Les prestations de services sont soumises à autorisation lorsqu’elles touchent les secteurs de la culture et aménagement des paysages, de la construction et des branches qui y sont
+
 liées, de la surveillance et de la sécurité ou du nettoyage.
 2 Les demandes d'autorisation doivent parvenir à l'office cantonal de la population au moyen du formulaire officiel. Elles sont transmises à l'office cantonal de l'inspection et des
 relations du travail pour décision et sont soumises aux principes de l'article 29 du présent règlement, ainsi qu'aux conditions de qualification au sens de l'article 23 de la loi fédérale sur
@@ -196,18 +191,13 @@ Art. 30 Office cantonal de la population
 L'office cantonal de la population perçoit une taxe conformément au règlement relatif à la délivrance de renseignements et de documents ainsi qu'à la perception de diverses taxes, du
 23 janvier 1974.
 Art. 31 Office cantonal de l’inspection et des relations du travail (2)
-1 Un émolument administratif est perçu auprès des employeurs, respectivement des indépendants, pour chaque demande instruite par l'office cantonal de l'inspection et des relations
-du travail.(5)
+1 Un émolument administratif est perçu auprès des employeurs pour chaque demande instruite par l'office cantonal de l'inspection et des relations du travail. (7)
 2 Le montant de l'émolument est fixé selon la nature de l’autorisation de travail sollicitée.
 3 Le barème suivant est applicable :
 a) demandes d’autorisation pour frontalier, séjour de courte durée et exercice d’une première activité dans le cadre du regroupement familial 200 F (1)
 b) demandes d’autorisation de séjour de longue durée
 
 300 F (1)
-
-c) examen de l'exercice d'une activité indépendante
-
-150 F (5)
 
 4 Les demandes en reconsidération sont soumises aux mêmes émoluments que ceux applicables aux demandes initiales. (1)
 5 L'émolument est dû pour chaque demande soumise à l'office cantonal de l'inspection et des relations du travail, quelle que soit son issue. La facture de l'office fait l'objet d'une
@@ -257,6 +247,8 @@ n.t. : 7, titre III, 31/1;
 a. : 23A
 a. changement de la référence du règlement (anc. J 2 09.02)
 6. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/3, 2/4)
+7. n.t. : titre II, titre III, 31/1;
+a. : 24A/2, 24A/3, 24A/4, 31/3c
 
 07.02.2007 15.02.2007
 
@@ -271,3 +263,4 @@ Modifications :
 —
 —
 18.05.2010 18.05.2010
+14.03.2012 21.03.2012
