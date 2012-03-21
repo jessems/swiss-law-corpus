@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Übereinkommen vom 4. Januar 1960 zur Errichtung der Europäischen Freihandelsassoziation (EFTA) (mit Anhängen, Schlussakte und Erkl.)"
 lang: "de"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20120301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20120301-de-pdf-a.pdf"
+version: "2012-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20120322/de/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20120322-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 20013
 Schweizerische Ratifikationsurkunde hinterlegt am 12. April 2002
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. März 2012)
+(Stand am 22. März 2012)
 
 Die Republik Island,
 das Fürstentum Liechtenstein,
@@ -13648,8 +13648,9 @@ natürlichen Personen gleich, die Staatsangehörige eines Mitgliedstaats sind.
 Bereinigt durch die Beschlüsse Nr. 3/2004 des Rates vom 5. Nov. 2004 (AS 2005 1639
 2201), Nr. 1/2006 des Rates vom 3. Febr. 2006 (AS 2009 297), Nr. 5/2007 des Rates
 vom 13. Dez. 2007 (AS 2009 590), Nr. 4/2009 des Rates vom 19. Nov. 2009
-(AS 2012 627) und Nr. 7/2011 des Rates vom 4. Okt. 2011, in Kraft getreten für die
-Schweiz am 4. Okt. 2011 (AS 2012 907).
+(AS 2012 627), Nr. 7/2011 des Rates vom 4. Okt. 2011 (AS 2012 907) und Nr. 1/2012
+des Rates vom 22. März 2012, in Kraft getreten für die Schweiz am 22. März 2012
+(AS 2012 2897).
 
 0.632.31
 
@@ -13781,41 +13782,9 @@ Soweit die Anwendung dieses Anhangs ein gemeinsames Begriffsverständnis rechtli
 Mitgliedstaats die Berücksichtigung der nach dem 21. Juni 1999 ergangenen Rechtsprechung.
 1. Drittes Paket zur Liberalisierung des Luftverkehrs und sonstige Regeln für den
 Luftverkehr
-Nr. 2407/92
-Verordnung des Rates vom 23. Juli 1992 über den Zugang von Luftfahrtunternehmen der Gemeinschaft zu Strecken des innergemeinschaftlichen Flugverkehrs,
-geändert durch:
-–
-
-1 03 T: Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik
-Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge, geschehen am
-16. April 2003 (Abl. L 236 vom 23.9.2006, S. 33).
-(Art. 1–10, 12–15)
-Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-Die Anhänge zur Verordnung umfassen ausschliesslich Flughäfen der
-EFTA-Staaten.
-
-(Art. 1–18. Im Hinblick auf die Anwendung von Art. 13 Absatz 3 ist der Verweis
-auf Artikel 226 EGV als Verweis auf die anwendbaren Verfahren dieses Anhangs zu
-verstehen)
-
-251
-
-0.632.31
-
-Zollbehandlung EFTA
-
-Nr. 2408/92
-Verordnung des Rates vom 23. Juli 1992 über den Zugang von Luftfahrtunternehmen der Gemeinschaft zu Strecken des innergemeinschaftlichen Flugverkehrs
-(Art. 1–10, 12–15)
-Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
-Die Anhänge der Verordnung beinhalten nur die Flughäfen in den EFTA-Staaten.
-Nr. 2409/92
-Verordnung des Rates vom 23. Juli 1992 über Flugpreise und Luftfrachtraten
-(Art. 1–11)
 Nr. 2299/89
 Verordnung des Rates vom 24. Juli 1989 über einen Verhaltenskodex im Zusammenhang mit computergesteuerten Buchungssystemen, geändert durch die Verordnung (EWG) Nr. 3089/93 des Rates und durch die Verordnung Nr. 323/1999 des
-Rates vom 8. Februar 1999
+Rates vom 8. Februar 1999.
 (Art. 1–22)
 Nr. 2002/30
 Richtlinie des Europäischen Parlaments und des Rates vom 26. März 2002 über
@@ -13829,19 +13798,18 @@ Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen 
 16. April 2003 (Abl. L 236 vom 23.9.2006, S. 33).
 (Art. 1–12, 14–18)
 
+251
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Nr. 2000/79
 Richtlinie des Rates vom 27. November 2000 über die Durchführung der von der
 Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European
 Regions Airline Association (ERA) und der International Air Carrier Association
 (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation
 für das fliegende Personal der Zivilluftfahrt.
-
-252
-
-EFTA-Übereink.
-
-0.632.31
-
 Nr. 93/104
 Richtlinie des Rates vom 23. November 1993 über bestimmte Aspekte der Arbeitszeitgestaltung, geändert durch die Richtlinie 2000/34/EG vom 22. Juni 2000.
 Nr. 785/2004
@@ -13849,42 +13817,46 @@ Verordnung des Europäischen Parlaments und des Rates vom 21. April 2004 über
 Versicherungsanforderungen an Luftfahrtunternehmen und Luftfahrzeugbetreiber.
 Nr. 89/629
 Richtlinie des Rates vom 4. Dezember 1989 zur Begrenzung der Schallemission von
-zivilen Unterschallstrahlflugzeugen
+zivilen Unterschallstrahlflugzeugen.
 (Art. 1–8)
 Nr. 91/670
 Richtlinie des Rates vom 16. Dezember 1991 zur gegenseitigen Anerkennung von
-Erlaubnissen für Luftfahrtpersonal zur Ausübung von Tätigkeiten in der Zivilluftfahrt
+Erlaubnissen für Luftfahrtpersonal zur Ausübung von Tätigkeiten in der Zivilluftfahrt.
 (Art. 1–8)
 Nr. 95/93
-Verordnung des Rates vom 18. Januar 1993 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft
+Verordnung des Rates vom 18. Januar 1993 über gemeinsame Regeln für die Zuweisung von Zeitnischen auf Flughäfen in der Gemeinschaft.
 (Art. 1–12)
 Nr. 793/2004
 Verordnung des Europäischen Parlaments und des Rates vom 21. April 2004 zur
 Änderung der Verordnung 95/93 über gemeinsame Regeln für die Zuweisung von
-Zeitnischen auf Flughäfen in der Gemeinschaft. (Art. 1–2)
+Zeitnischen auf Flughäfen in der Gemeinschaft. (Art. 1–2).
 Nr. 96/67
-Richtlinie des Rates vom 15. Oktober 1996 über den Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft
+Richtlinie des Rates vom 15. Oktober 1996 über den Zugang zum Markt der Bodenabfertigungsdienste auf den Flughäfen der Gemeinschaft.
 (Art. 1–9, 11–23, 25)
-Nr. 2027/97
-Verordnung des Rates vom 9. Oktober 1997 über die Haftung von Luftfahrtunternehmen bei Unfällen
-(Art. 1–8)
-Nr. 889/2002
-Verordnung des Europäischen Parlaments und des Rates vom 13. Mai 2002 zur
-Änderung der Verordnung (EG) Nr. 2027/97 des Rates über die Haftung von Luftfahrtunternehmen bei Unfällen. (Art. 1–2)
 
-253
+252
+
+EFTA-Übereink.
 
 0.632.31
 
-Zollbehandlung EFTA
-
+Nr. 2027/97
+Verordnung des Rates vom 9. Oktober 1997 über die Haftung von Luftfahrtunternehmen bei Unfällen.
+(Art. 1–8)
+Nr. 889/2002
+Verordnung des Europäischen Parlaments und des Rates vom 13. Mai 2002 zur
+Änderung der Verordnung (EG) Nr. 2027/97 des Rates über die Haftung von Luftfahrtunternehmen bei Unfällen. (Art. 1–2).
 Nr. 285/2010
 Verordnung der Kommission vom 6. April 2010 zur Änderung der Verordnung (EG)
 Nr. 785/2004 des Europäischen Parlaments und des Rates über Versicherungsanforderungen an Luftfahrtunternehmen und Luftfahrtzeugbetreiber.
+Nr. 1008/2008
+Verordnung des Europäischen Parlaments und des Rates vom 24. September 2008
+über gemeinsame Vorschriften für die Durchführung von Luftverkehrsdiensten in
+der Gemeinschaft (Neufassung).
 2. Technische Harmonisierung
 Nr. 3922/91
 Verordnung des Rates vom 16. Dezember 1991 zur Harmonisierung der technischen
-Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt
+Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt.
 (Art. 1–3, 4 Absätze 2, 5–11, 13)
 Nr. 1899/2006
 Verordnung des Europäischen Parlaments und des Rates vom 12. Dezember 2006
@@ -13896,25 +13868,25 @@ zur Änderung der Verordnung (EWG) Nr. 3922/91 des Rates zur Harmonisierung
 der technischen Vorschriften und der Verwaltungsverfahren in der Zivilluftfahrt.
 Nr. 8/2008
 Verordnung der Kommission vom 11. Dezember 2007 zur Änderung der Verordnung (EWG) Nr. 3922/91 des Rates in Bezug auf gemeinsame technische Vorschriften und Verwaltungsverfahren für den gewerblichen Luftverkehr mit Flächenflugzeugen.
+
+253
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Nr. 859/2008
 Verordnung der Kommission vom 20. August 2008 zur Änderung der Verordnung
 3922/91 des Rates in Bezug auf gemeinsame technische Vorschriften und Verwaltungsverfahren für den gewerblichen Luftverkehr mit Flächenflugzeugen.
 3. Flugsicherheit
 Nr. 94/56
 Richtlinie des Rates vom 21. November 1994 über Grundsätze für die Untersuchung
-von Unfällen und Störungen in der Zivilluftfahrt
+von Unfällen und Störungen in der Zivilluftfahrt.
 (Art. 1–13)
 Nr. 2004/36
 Richtlinie des Europäischen Parlaments und des Rates vom 21. April 2004 über die
 Sicherheit von Luftfahrzeugen aus Drittstaaten, die Flughäfen in der Gemeinschaft
 anfliegen. (Art. 1–9, 11–14)
-
-254
-
-EFTA-Übereink.
-
-0.632.31
-
 Im Sinne dieser Konvention sind die Bestimmungen der Richtlinie folgendermassen
 zu verstehen:
 Die in dieser Richtlinie beschlossenen Massnahmen sind nicht anwendbar für die
@@ -13942,13 +13914,26 @@ c)
 
 Die Schweiz betreffend wird der Annex II der Verordnung in Bezug auf Artikel 2, Absatz 3, Ziffer a, Punkt ii) der Verordnung (EG) Nr. 1702/2003 auf
 folgende Luftfahrzeuge ausgedehnt:
-– A/c – [HB IDJ] – Typ CL600-2B19
-– A/c – [HB-IGM] – Typ Gulfstream G-V-SP
-– A/c – [HB-IIS, HB-IIY, HB-IMJ, HB-IVL, HB-IVZ, HB-JES] – Typ
+
+254
+
+EFTA-Übereink.
+
+–
+–
+–
+–
+–
+
+0.632.31
+
+A/c – [HB IDJ] – Typ CL600-2B19
+A/c – [HB-IGM] – Typ Gulfstream G-V-SP
+A/c – [HB-IIS, HB-IIY, HB-IMJ, HB-IVL, HB-IVZ, HB-JES] – Typ
 Gulfstream G-V
-– A/c – [HB-IBX, HB-IKR, HB-IMY, HB-ITF, HB-IWY] – Typ
+A/c – [HB-IBX, HB-IKR, HB-IMY, HB-ITF, HB-IWY] – Typ
 Gulfstream G-IV
-– A/c – [HB-XJF, HB-ZCW, HB-ZDF, HB-ZDO] – Typ MD 900
+A/c – [HB-XJF, HB-ZCW, HB-ZDF, HB-ZDO] – Typ MD 900
 
 Nr. 1643/2003
 Verordnung des Europäischen Parlaments und des Rates vom 22. Juli 2003 zur
@@ -13959,13 +13944,6 @@ Verordnung der Kommission vom 24. September 2003 zur Anpassung von Artikel 6
 der Verordnung (EG) Nr. 1592/2002 vom 15. Juli 2002 zur Festlegung gemeinsamer
 Vorschriften für die Zivilluftfahrt und zur Errichtung einer Europäischen Agentur
 für Flugsicherheit.
-
-255
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Nr. 334/2007
 Verordnung der Kommission vom 28. März 2007 zur Änderung der Verordnung
 (EG) Nr. 1592/2002 des Europäischen Parlaments und des Rates zur Festlegung
@@ -13982,6 +13960,13 @@ Verordnung der Kommission vom 31. Mai 2007 über die von der Europäischen
 Agentur für Flugsicherheit erhobenen Gebühren und Entgelte.
 Nr. 736/2006
 Verordnung der Kommission vom 16. Mai 2006 über die Arbeitsweise der Europäischen Agentur für Flugsicherheit bei Inspektionen zur Kontrolle der Normung.
+
+255
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Nr. 1702/2003
 Verordnung der Kommission vom 24. September 2003 zur Festlegung der Durchführungsbestimmungen für die Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie
 für die Zulassung von Entwicklungs- und Herstellungsbetrieben.
@@ -13995,13 +13980,6 @@ Zulassung von Entwicklungs- und Herstellungsbetrieben.
 Nr. 706/2006
 Verordnung der Kommission vom 8. Mai 2006 zur Änderung der Verordnung (EG)
 Nr. 1702/2003 in Bezug auf den Zeitraum, in dem die Mitgliedstaaten Genehmigungen für einen begrenzten Zeitraum ausstellen können.
-
-256
-
-EFTA-Übereink.
-
-0.632.31
-
 Nr. 335/2007
 Verordnung der Kommission vom 28. März 2007 zur Änderung der Verordnung
 (EG) Nr. 1702/2003 hinsichtlich der Durchführungsvorschriften für die Erteilung
@@ -14019,13 +13997,20 @@ und Personen, die diese Tätigkeiten ausführen.
 Nr. 707/2006
 Verordnung der Kommission vom 8. Mai 2006 zur Änderung der Verordnung (EG)
 Nr. 2042/2003 in Bezug befristete Zulassungen und die Anhänge I und III.
+
+256
+
+EFTA-Übereink.
+
+0.632.31
+
 Nr. 376/2007
 Verordnung der Kommission vom 30. März 2007 zur Änderung der Verordnung
 (EG) Nr. 2042/2003 über die Aufrechthaltung der Lufttüchtigkeit von Luftfahrzeugen und luftfahrttechnische Erzeugnissen, Teilen und Ausrüstungen und die Erteilung von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten
 ausführen.
 Nr. 2003/42
 Richtlinie des Europäischen Parlaments und des Rates vom 13. Juni 2003 über die
-Meldung von Ereignissen in der Zivilluftfahrt. (Art. 1–12)
+Meldung von Ereignissen in der Zivilluftfahrt. (Art. 1–12).
 Nr. 2111/2005
 Verordnung des Europäischen Parlaments und des Rates vom 14. Dezember 2005
 über die Erstellung einer gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen
@@ -14035,12 +14020,6 @@ Nr. 473/2006
 Verordnung der Kommission vom 22. März 2006 zur Festlegung der Durchführungsbestimmungen bezüglich der in Kapitel II der Verordnung (EG) Nr. 2111/2005
 genannten gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen die in der
 Gemeinschaft eine Betriebsuntersagung ergangen ist.
-257
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Nr. 474/2006
 Verordnung der Kommission vom 22. März 2006 zur Festlegung von Durchführungsbestimmungen bezüglich der in Kapitel II der gemäss der Verordnung (EG) Nr.
 2111/2005 des Europäischen Parlaments und des Rates genannten gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen die in der Gemeinschaft eine Betriebsuntersagung ergangen ist, zuletzt geändert durch Verordnung (EG) Nr. 715/2008 der
@@ -14051,6 +14030,13 @@ Nr. 1330/2007
 Verordnung der Kommission vom 24. September 2007 zur Festlegung von Durchführungsbestimmungen für die Weitergabe von Informationen über Ereignisse in der
 Zivilluftfahrt an interessierte Kreise nach Artikel 7 Absatz 2 der Richtlinie
 2003/42/EG des Europäischen Parlaments und des Rates.
+
+257
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Nr. 1321/2007
 Verordnung der Kommission vom 12. November 2007 zur Festlegung von Durchführungsbestimmungen für die Zusammenführung der gemäss der Richtlinie
 2003/42/EG des Europäischen Parlaments und des Rates ausgetauschten Informationen über Ereignisse in der Zivilluftfahrt in einem Zentralspeicher.
@@ -14070,18 +14056,9 @@ Nr. 1057/2008
 Verordnung der Kommission vom 27. Oktober 2008 zur Änderung von Anlage II
 des Anhangs der Verordnung 1702/2003 betreffend die Bescheinigung über die
 Prüfung der Lufttüchtigkeit (EASA-Formular 15a).
-
-258
-
-EFTA-Übereink.
-
-0.632.31
-
 Nr. 1356/2008
 Verordnung der Kommission vom 23. Dezember 2008 zur Änderung der Verordnung (EG) Nr. 593/2007 über die von der Europäischen Agentur für Flugsicherheit
 erhobenen Gebühren und Entgelte.
-Nr. 1071/2010
-Verordnung der Kommission vom 22. November 2010 zur Änderung der Verordnung (EG) Nr. 474/2006 zur Erstellung der gemeinschaftlichen Liste der Luftfahrtunternehmen, gegen die in der Gemeinschaft eine Betriebsuntersagung ergangen ist.
 Nr. 1194/2009
 Verordnung der Kommission vom 30. November 2009 zur Änderung der Verordnung (EG) Nr. 1702/2003 zur Festlegung der Durchführungsbestimmungen für die
 Erteilung von Lufttüchtigkeits- und Umweltzeugnissen für Luftfahrzeuge und zugehörige Erzeugnisse, Teile und Ausrüstungen sowie für die Zulassung von Entwicklungs- und Herstellungsbetrieben.
@@ -14090,11 +14067,27 @@ Richtlinie der Kommission vom 16. April 2008 zur Änderung von Anhang II der
 Richtlinie 2004/36/EG des Europäischen Parlaments und des Rates in Bezug auf die
 Durchführung von Flugfeldinspektionen an Luftfahrzeugen, die Flughäfen in der
 Gemeinschaft anfliegen.
+
+258
+
+EFTA-Übereink.
+
+0.632.31
+
 Nr. 127/2010
 Verordnung der Kommission vom 5. Februar 2010 zur Änderung der Verordnung
 (EG) Nr. 2042/2003 zur Aufrechthaltung der Lufttüchtigkeit von Luftfahrzeugen
 und luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung
 von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen.
+Nr. 962/2010
+Verordnung der Kommission vom 26. Oktober 2010 zur Änderung der Verordnung
+(EG) Nr. 2042/2003 über die Aufrechthaltung der Lufttüchtigkeit von Luftfahrzeugen, luftfahrttechnischen Erzeugnissen, Teilen und Ausrüstungen und die Erteilung
+von Genehmigungen für Organisationen und Personen, die diese Tätigkeiten ausführen.
+Nr. 390/2011
+Durchführungsverordnung der Kommission vom 19. April 2011 zur Änderung der
+Verordnung (EG) Nr. 474/2006 zur Erstellung der gemeinschaftlichen Liste der
+Luftfahrtunternehmen, gegen die in der Gemeinschaft eine Betriebsuntersagung
+ergangen ist.
 4. Luftsicherheit
 Nr. 300/2008
 Verordnung 300/2008 des Europäischen Parlaments und des Rates vom 11. März
@@ -14108,12 +14101,6 @@ Nr. 297/2010
 Verordnung der Kommission vom 9. April 2010 zur Änderung der Verordnung (EG)
 Nr. 272/2009 zur Ergänzung der gemeinsamen Grundstandards für die Sicherheit in
 der Zivilluftfahrt.
-259
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Nr. 18/2010
 Verordnung vom 8. Januar 2010 zur Änderung der Verordnung (EG) 300/2008 des
 Europäischen Parlaments und des Rates in Bezug auf Spezifikationen für nationale
@@ -14121,6 +14108,13 @@ Qualitätskontrollprogramme im Bereich der Luftsicherheit in der Zivilluftfahrt.
 Nr. 72/2010
 Verordnung der Kommission vom 26. Januar 2010 zur Festlegung von Verfahren für
 die Durchführung von Luftsicherheitsinspektionen.
+
+259
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Nr. 1254/2010
 Verordnung der Kommission vom 18. Dezember 2009 zur Festlegung der Bedingungen, unter denen die Mitgliedstaaten von den gemeinsamen Grundnormen für die
 Luftsicherheit in der Zivilluftfahrt abweichen und alternative Sicherheitsmassnahmen treffen können.
@@ -14135,6 +14129,44 @@ Nr. 358/2010
 Verordnung der Kommission vom 23. April 2010 zur Änderung der Verordnung
 (EU) Nr. 185/2010 vom 4. März 2010 zur Festlegung von Massnahmen für die
 Durchführung der gemeinsamen grundlegenden Normen für die Luftsicherheit.
+Nr. 573/2010
+Verordnung der Kommission vom 30. Juni 2010 zur Änderung der Verordnung (EU)
+Nr. 185/2010 zur Festlegung von detaillierten Massnahmen für die Durchführung
+der gemeinsamen Grundstandards für die Luftsicherheit.
+Nr. 334/2011
+Verordnung der Kommission vom 7. April 2011 zur Änderung der Verordnung (EU)
+Nr. 185/2010 zur Festlegung von detaillierten Massnahmen für die Durchführung
+der gemeinsamen Grundstandards für die Luftsicherheit.
+Nr. 720/2011
+Verordnung der Kommission vom 22. Juli 2011 zur Änderung der Verordnung (EG)
+Nr. 272/2009 zur Ergänzung der gemeinsamen Grundstandards für die Sicherheit in
+der Zivilluftfahrt hinsichtlich der Einführung der Kontrolle von Flüssigkeiten, Aerosolen und Gelen an EU-Flughäfen.
+Nr. 774/2010
+Beschluss (EU) der Kommission vom 13. April 2010 zur Festlegung von detaillierten Maßnahmen für die Durchführung der gemeinsamen Grundstandards für die
+Luftsicherheit mit Informationen nach Artikel 18 Buchstabe a der Verordnung (EG)
+Nr. 300/2008.
+
+260
+
+EFTA-Übereink.
+
+0.632.31
+
+Nr. 2604/2010
+Beschluss der Kommission vom 23. April 2010 zur Änderung des Beschlusses
+2010/774/EU der Kommission vom 13. April 2010 zur Festlegung detaillierter
+Massnahmen für die Durchführung der gemeinsamen Grundstandards für die Luftsicherheit mit Informationen nach Artikel 18 Buchstabe a der Verordnung (EG) Nr.
+300/2008.
+Nr. 3572/2010
+Beschluss der Kommission vom 30. Juni 2010 zur Änderung des Beschlusses
+2010/774/EU der Kommission vom 13. April 2010 zur Festlegung detaillierter
+Massnahmen für die Durchführung der gemeinsamen Grundstandards für die Luftsicherheit mit Informationen nach Artikel 18 Buchstabe a der Verordnung (EG) Nr.
+300/2008.
+Nr. 9139/2010
+Beschluss der Kommission vom 20. Dezember 2010 zur Änderung des Beschlusses
+2010/774/EU der Kommission vom 13. April 2010 zur Festlegung detaillierter
+Massnahmen für die Durchführung der gemeinsamen Grundstandards für die Luftsicherheit mit Informationen nach Artikel 18 Buchstabe a der Verordnung (EG) Nr.
+300/2008.
 5. Flugverkehrsmanagement
 Nr. 549/2004
 Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 zur
@@ -14145,20 +14177,18 @@ Nr. 550/2004
 Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 über
 die Erbringung von Flugsicherungsdiensten im einheitlichen europäischen Luftraum
 (Flugsicherungsdienste-Verordnung).
-
-260
-
-EFTA-Übereink.
-
-0.632.31
-
 Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
 a)
 
 In den Artikel 3, Absatz 2, 7, Absatz 1 und 6, 8 Absatz 1 und 10, Absatz 1
 wird der Ausdruck ‹und die EFTA-Mitgliedstaaten› hinter den Begriff ‹Gemeinschaft› eingefügt.
 
+261
+
+0.632.31
 b)
+
+Zollbehandlung EFTA
 
 Betreffend Island wird der letzte Satz von Artikel 14 wie folgt gelesen:
 ‹Dieses System ist kompatibel mit Artikel 15 der Chicago Konvention109
@@ -14170,12 +14200,12 @@ c)
 
 Betreffend Island wird folgende Ergänzung am Ende des ersten Satzes von
 Artikel 15, Absatz 2, Ziffer b angefügt:
+‹oder die Region Nord-Atlantik›
 
 d)
 
 Diese Verordnung findet keine Anwendung auf Liechtenstein.
 
-‹oder die Region Nord-Atlantik›
 Nr. 551/2004
 Verordnung des Europäischen Parlaments und des Rates vom 10. März 2004 über
 die Ordnung und Nutzung des Luftraums im einheitlichen europäischen Luftraum
@@ -14199,23 +14229,23 @@ Diese Verordnung findet keine Anwendung auf Liechtenstein.
 Nr. 2096/2005
 Verordnung der Kommission vom 20. Dezember 2005 zur Festlegung gemeinsamer
 Anforderungen bezüglich der Erbringung von Flugsicherungsdiensten.
-
-109
-
-SR 0.748.0
-
-261
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Nr. 2150/2005
 Verordnung (EG) Nr. 2150/2005 der Kommission vom 23. Dezember 2005 über
 gemeinsame Regeln für die flexible Luftraumnutzung.
 Nr. 2006/23
 Richtlinie des Europäischen Parlaments und des Rates vom 5. April 2006 über eine
 gemeinschaftliche Fluglotsenlizenz
+
+109
+
+262
+
+SR 0.748.0
+
+EFTA-Übereink.
+
+0.632.31
+
 Nr. 730/2006
 Verordnung der Kommission vom 11. Mai 2006 über die Luftraumklassifizierung
 und den Zugang von Flügen nach Sichtflugregeln zum Luftraum oberhalb der Flugfläche 195.
@@ -14240,18 +14270,18 @@ Nr. 482/2008
 Verordnung der Kommission vom 30. Mai 2008 über die Einrichtung eines Systems
 zur Gewährleistung der Software-Sicherheit durch Flugsicherungsorganisationen
 und zur Änderung von Anhang II der Verordnung 2096/2005 der Kommission.
-
-262
-
-EFTA-Übereink.
-
-0.632.31
-
 Nr. 668/2008
 Verordnung der Kommission vom 30. Juli 2008 zur Änderung der Anhänge II–V der
 Verordnung (EG) Nr. 2096/2005 der Kommission zur Festlegung gemeinsamer
 Anforderungen bezüglich der Erbringung von Flugsicherungsdiensten, betreffend
 Arbeitsmethoden und Betriebsverfahren.
+
+263
+
+0.632.31
+
+Zollbehandlung EFTA
+
 Nr. 29/2009
 Verordnung der Kommission vom 16. Januar 2009 zur Festlegung der Anforderungen der Anforderungen an Datalink-Dienste im einheitlichen europäischen Luftraum.
 Nr. 262/2009
@@ -14268,6 +14298,24 @@ Austausch von Flugdaten bezüglich der Unterstützung von Datalink-Diensten.
 Nr. 1794/2006
 Verordnung der Kommission vom 6. Dezember 2006 zur Einführung einer gemeinsamen Gebührenregelung für Flugsicherungsdienste (anwendbar für die Schweiz mit
 dem Inkrafttreten der entsprechenden schweizerischen Rechtsbestimmungen, spätestens aber am 1. Januar 2012).
+Nr. 255/2010
+Verordnung der Kommission vom 25. März 2010 zur Festlegung gemeinsamer
+Regeln für die Verkehrsflussregelung im Flugverkehr.
+Im Sinne dieser Konvention sind die Bestimmungen der Verordnung folgendermassen zu verstehen:
+Diese Verordnung ist nicht anwendbar auf dem Territorium Liechtensteins.
+Nr. 929/2010
+Verordnung der Kommission vom 18. Oktober 2010 zur Änderung der Verordnung
+(EG) Nr. 1033/2006 hinsichtlich der in Artikel 3 Absatz 1 genannten ICAOBestimmungen.
+Nr. 283/2011
+Verordnung der Kommission vom 22. März 2011 zur Änderung der Verordnung
+(EG) Nr. 633/2007 hinsichtlich der in Artikel 7 genannten Übergangsbestimmungen.
+
+264
+
+EFTA-Übereink.
+
+0.632.31
+
 6. Sonstiges
 Nr. 90/314
 Richtlinie des Rates vom 13. Juni 1990 über Pauschalreisen
@@ -14275,13 +14323,6 @@ Richtlinie des Rates vom 13. Juni 1990 über Pauschalreisen
 Nr. 93/13
 Richtlinie des Rates vom 5. April 1993 über missbräuchliche Klauseln in Verbraucherverträgen
 (Art. 1–11)
-
-263
-
-0.632.31
-
-Zollbehandlung EFTA
-
 Nr. 261/2004
 Verordnung des Europäischen Parlaments und des Rates vom 11. Februar 2004 über
 eine gemeinsame Regelung für Ausgleichs und Unterstützungsleistungen für Fluggäste im Fall der Nichtbeförderung und bei Annullierung oder großer Verspätung
@@ -14304,13 +14345,15 @@ a)
 
 Diese Verordnung ist nicht anwendbar auf dem Territorium Liechtensteins.
 
+265
+
+0.632.31
 b)
+
+Zollbehandlung EFTA
 
 Für Island und Norwegen gilt folgende Tabelle:
 Island: Liste der gemeinschaftlichen Flughäfen
-
-264
-
 ICAO Code
 
 Name des Flughafens
@@ -14341,11 +14384,10 @@ Bakki
 1
 1
 
-0.632.31
-
-EFTA-Übereink.
-
 Norwegen: Liste der gemeinschaftlichen Flughäfen
+
+266
+
 ICAO Code
 
 Name des Flughafens
@@ -14382,18 +14424,6 @@ ENRM
 ENSB
 ENSD
 ENSG
-ENSH
-ENSK
-ENSN
-ENSO
-ENSR
-ENSS
-ENST
-ENTC
-ENTO
-ENVA
-ENVD
-ENZV
 
 Ålesund Vigra
 Andenes Andøya
@@ -14425,6 +14455,61 @@ Rørvik Ryum
 Svalbard Longyear
 Sandane Anda
 Sogndal Haukåsen
+
+2
+1
+2
+1
+1
+2
+3
+0
+2
+2
+2
+1
+3
+2
+1
+0
+2
+2
+1
+0
+2
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+0.632.31
+
+EFTA-Übereink.
+
+ICAO Code
+
+Name des Flughafens
+
+Airport category in 2007
+
+ENSH
+ENSK
+ENSN
+ENSO
+ENSR
+ENSS
+ENST
+ENTC
+ENTO
+ENVA
+ENVD
+ENZV
+
 Svolvær Helle
 Stokmarknes Skagen
 Skien Geitryggen
@@ -14438,36 +14523,6 @@ Trondheim Værnes
 Vadsø
 Stavanger Sola
 
-2
-1
-2
-1
-1
-2
-3
-0
-2
-2
-2
-1
-3
-2
-1
-0
-2
-2
-1
-0
-2
-1
-1
-1
-1
-1
-1
-1
-1
-1
 1
 1
 1
@@ -14481,7 +14536,7 @@ Stavanger Sola
 1
 3
 
-265
+267
 
 0.632.31
 
@@ -14516,7 +14571,7 @@ Tätigkeit von einer zuständigen Behörde eines Mitgliedstaates gewährt wurden
 Verteilung von Gas oder Wärme oder die Versorgung dieser Netze mit
 Gas oder Wärme;
 
-266
+268
 
 0.632.31
 
@@ -14560,7 +14615,7 @@ EFTA-Überwachungsbehörde zum Schluss gekommen war, dass Norwegen die Ratsricht
 Ausnahme ist.
 111 SR 0.632.231.422. Wie in Kraft am 21. Juni 2001
 
-267
+269
 
 0.632.31
 
@@ -14612,7 +14667,7 @@ nicht Massnahmen, die durch die Entwicklung des Binnenmarktes112 der Schweiz
 
 112
 
-268
+270
 
 Diese Ausnahme deckt nur Rechtsmittelverfahren ab, die durch das BG vom 6. Okt. 1995
 über den Binnenmarkt (SR 943.02) für Beschaffungen unterhalb der Schwellenwerte eingeführt worden sind. Das Gesetz behandelt die Entwicklung des Binnenmarkts Schweiz,
@@ -14655,7 +14710,7 @@ Anhangs sicherstellen soll.
 Anlagen vorschlagen.
 3. Der Rat kann Artikel 5 dieses Anhangs und die dazugehörigen Anlagen ändern.
 
-269
+271
 
 0.632.31
 
@@ -14678,7 +14733,7 @@ oder lokalem Recht oder auf Grund von Vereinbarungen, die in Übereinstimmung
 mit diesem Recht stehen, tätig sind.
 Beispiele: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-270
+272
 
 0.632.31
 
@@ -14719,7 +14774,7 @@ SR 734.0
 SR 721.80
 [AS 1979 816, 2001 283. AS 2004 4719 Anhang Ziff. I 2]. Siehe heute: das Kernenergiegesetz vom 21. März 2003 (SR 732.1).
 
-271
+273
 
 0.632.31
 
@@ -14747,7 +14802,7 @@ AG, Cadbar SA.
 
 116
 
-272
+274
 
 SR 746.1
 
@@ -14774,7 +14829,7 @@ Beispiel: Seag AG.
 
 AS 1957 158
 
-273
+275
 
 0.632.31
 
@@ -14793,7 +14848,7 @@ Norwegen
 Schweiz
 –
 
-274
+276
 
 0.632.31
 
@@ -14822,7 +14877,7 @@ SR 742.101
 Ausgenommen sind Finanzbeteiligungen und Beteiligungen an Unternehmen, die nicht
 unmittelbar im Verkehrsbereich tätig sind.
 
-275
+277
 
 0.632.31
 
@@ -14864,7 +14919,7 @@ das BG vom 20. März 2009 (SR 745.1).
 4. Nov. 2009 über die Konzessionierung und Finanzierung der Eisenbahninfrastruktur
 (SR 742.120).
 
-276
+278
 
 EFTA-Übereink.
 
@@ -14886,7 +14941,7 @@ Beispiele: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
 SR 748.0
 
-277
+279
 
 0.632.31
 
@@ -14907,7 +14962,7 @@ Stellen gemäss Havneloven (LOV 1984-06-08 51).
 Schweiz
 –
 
-278
+280
 
 EFTA-Übereink.
 
@@ -14973,7 +15028,7 @@ Verkauf und Übertragung von Wertpapieren oder anderen Finanzinstrumenten sowie
 Dienstleistungen der Zentralbanken.
 128 Ohne Schiedsgerichts- und Schlichtungsleistungen.
 
-279
+281
 
 0.632.31
 
@@ -15016,7 +15071,7 @@ Programmelementen durch Sendeanstalten sowie Verträge über Sendezeiten.
 129
 130
 
-280
+282
 
 SR 0.632.20 Anhang 1B
 SR 0.632.231.422
@@ -15057,7 +15112,7 @@ Dienstleistungen (GATS)131 unterbreitet worden sind.
 
 SR 0.632.20 Anhang 1B
 
-281
+283
 
 0.632.31
 
@@ -15071,7 +15126,7 @@ Von der Schweiz notifizierte Massnahmen:
 
 132
 
-282
+284
 
 Die Rechtsmittel gemäss Artikel 9 des Anhangs, die auf der Grundlage des
 Bundesgesetzes über den Binnenmarkt vom 6. Oktober 1995132 in den Kantonen und Gemeinden für Aufträge unterhalb der Schwellenwerte eingeführt
@@ -15113,7 +15168,7 @@ Die Bestimmungen des Anhangs finden keine Anwendung auf Verträge oder Wettbewer
 Tätigkeiten gemäss Artikel 2 des Anhangs oder zu deren Ausübung ausserhalb jedes
 Mitgliedstaates vergeben, falls kein Netz oder das geografische Gebiet des entsprechenden Mitgliedstaates nicht benützt wird.
 
-283
+285
 
 0.632.31
 
@@ -15148,7 +15203,7 @@ Besondere Bedeutung für Anbieter im Bereich des Schienenverkehrs
 Die Bestimmungen dieses Anhangs sind nicht anwendbar auf Verträge von Beschaffungsstellen, die eine Tätigkeit gemäss Artikel 2(a) des Anhangs ausüben, falls der
 Vertrag die Refinanzierung mittels «sale and lease back» eines gemäss den Bestimmungen dieses Abkommens vergebenen Lieferauftrages zum Gegenstand hat.
 
-284
+286
 
 EFTA-Übereink.
 
@@ -15199,7 +15254,7 @@ Art. XXIV(6)(a & b) Schlussbestimmungen (Berichtigungen oder Änderungen)
 
 SR 0.632.231.422
 
-285
+287
 
 0.632.31
 
@@ -15243,7 +15298,7 @@ Ausschüsse
 144
 145
 
-286
+288
 
 Ratsentscheid Nr. 2/2010 vom 17. Mai 2010 (AS 2010 3531).
 Ratsentscheid Nr. 10/84, ergänzt durch die Ratsentscheide Nr. 8/88 und 4/94.
@@ -15276,7 +15331,7 @@ Expertengruppen
 Ratsentscheid Nr. 1/2010 vom 17. Mai 2010 (AS 2010 3989).
 Ratsentscheid Nr. 2/2010 vom 17. Mai 2010 (AS 2010 3531).
 
-287
+289
 
 0.632.31
 
@@ -15319,7 +15374,7 @@ höchstens drei Monate verlängert werden.
 10. Die Ausgaben des Schiedsgerichts inklusive die Entschädigung seiner Mitglieder
 werden von den Streitparteien zu gleichen Teilen getragen. An die Mitglieder eines
 unter diesen Artikeln eingesetzten Schiedsgerichtes ausgerichtete Honorare und
-288
+290
 
 0.632.31
 
@@ -15363,7 +15418,7 @@ gemäss Absatz 1 von gleichem Umfang sind.
 Ersuchen um Schiedsgerichtsbarkeit gemäss Absatz 2 oder innerhalb einer von den
 Streitparteien vereinbarten Frist bekannt.
 
-289
+291
 
 0.632.31
 
@@ -15411,7 +15466,7 @@ Anhang H des Übereinkommens – Notifikationsverfahren für
 Entwürfe von technischen Vorschriften und Vorschriften betreffend
 Dienste der Informationsgesellschaft
 
-290
+292
 
 EFTA-Übereink.
 
@@ -15484,7 +15539,7 @@ Verzeichnis der bilateralen Abkommen zwischen den
 Mitgliedstaaten, die vollständig oder teilweise
 Aufgaben betreffen, die in den materiellen Geltungsbereich des Anhangs fallen
 Beilage 10 Schweizer Grenzgebiet
-291
+293
 
 0.632.31
 
@@ -15554,7 +15609,7 @@ Gegenseitige Anerkennung der Konformitätsbewertungen;
 Gleichzeitige Anwendung des Anhangs I (konsolidierte Fassung) über die
 gegenseitige Anerkennung der Konformitätsbewertungen und des Abkommens über die gegenseitige Anerkennung zwischen der Schweiz und der EG;
 
-292
+294
 
 0.632.31
 
@@ -15613,7 +15668,7 @@ Inkrafttreten
 2002
 2002
 
-293
+295
 
 0.632.31
 
@@ -15631,7 +15686,7 @@ vom 21. Juni 2001 zur Ergänzung des EFTA-Übereinkommens das Übereinkommen
 mit den gemeinsamen Entwicklungen des EWR-Abkommens und der sektoriellen
 Abkommen Schweiz–EG in Übereinstimmung bringen.
 
-294
+296
 
 EFTA-Übereink.
 
@@ -15647,7 +15702,7 @@ Austausch von Informationen für die Erleichterung der wirksamen Umsetzung von
 Artikel 18 (ex-Artikel 15) des Übereinkommens. Soweit wünschbar kommt es zum
 Abschluss von Kooperationsabkommen.
 
-295
+297
 
 0.632.31
 
@@ -15661,7 +15716,7 @@ von Konformitätsbewertungen in das Übereinkommen aufzunehmen. Sie stimmen
 darin überein, dass die in Artikel 53 und 59 des Übereinkommens (konsolidierte
 Fassung) und Artikel 10 des Anhangs I getroffenen Lösungen das gute Funktionieren der Zusammenarbeit auf diesem Gebiet, einschliesslich derjenigen mit der Europäischen Gemeinschaft, nicht behindern wird. Bei Bedarf werden die Mitgliedstaaten diese Bestimmungen überprüfen.
 
-296
+298
 
 EFTA-Übereink.
 
@@ -15687,7 +15742,7 @@ werden.
 
 SR 0.946.526.81
 
-297
+299
 
 0.632.31
 
@@ -15708,7 +15763,7 @@ bald als möglich detaillierte Vereinbarungen über die gegenseitige Anerkennung
 amtlichen Überwachung dieser Prüfungen erwogen und die praktischen Modalitäten
 in einem besonderen Kapitel festgelegt werden.
 
-298
+300
 
 EFTA-Übereink.
 
@@ -15722,7 +15777,7 @@ dass ihre Vereinbarungen im Lichte ihrer Erfahrungen und Bedürfnisse nochmals
 überdacht werden. Die Schweiz wird dem Rat regelmässig entsprechende Statistiken
 und Informationen über die tatsächliche Verwendung solcher Kontingente zukommen lassen.
 
-299
+301
 
 0.632.31
 
@@ -15734,7 +15789,7 @@ Investitionsschutz in Beziehung zu Drittländern
 Die Mitgliedstaaten sind bestrebt, sich auf gemeinsame Leitlinien zu einigen, um die
 Kapitalanlagen ihrer jeweiligen Investoren in Drittstaaten zu schützen.
 
-300
+302
 
 EFTA-Übereink.
 
@@ -15748,10 +15803,10 @@ Die in den Ziffern 1.2 und 1.3 des Protokolls zur Anlage 2 zu Anhang K des EFTA�
 der Beiträge an die Arbeitslosenversicherung sollen vor Inkrafttreten des Abkommens vom 21. Juni 2001 zur Änderung des Übereinkommens zur Errichtung der
 Europäischen Freihandelsassoziation zwischen den Arbeitsmarktbehörden Norwegens und der Schweiz festgelegt werden.
 
-301
+303
 
 0.632.31
 
-302
+304
 
 Zollbehandlung EFTA
