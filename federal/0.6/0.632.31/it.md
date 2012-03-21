@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convenzione del 4 gennaio 1960 istitutiva dell'Associazione europea di libero scambio (AELS) (con allegati, Alto finale e Dichiarazioni)"
 lang: "it"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20120301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20120301-it-pdf-a.pdf"
+version: "2012-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20120322/it/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20120322-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 14 dicembre 20013
 Istrumenti di ratificazione depositati dalla Svizzera il 12 aprile 2002
 Entrata in vigore 1° giugno 2002
 
-(Stato 1° marzo 2012)
+(Stato 22 marzo 2012)
 
 La Repubblica d’Islanda,
 il Principato del Liechtenstein,
@@ -13334,8 +13334,8 @@ pubblico o privato, a eccezione delle società che non si prefiggono scopi di lu
 
 Aggiornato dalle Dec. del Consiglio n. 3/2004 del 5 nov. 2004 (RU 2005 1639 2201), n.
 1/2006 del 3 feb. 2006 (RU 2009 297), n. 5/2007 del 13 dic. 2007 (RU 2009 299), n.
-4/2009 del 19 nov. 2009 (RU 2012 627) e n. 7/2011 del 4 ott. 2011, in vigore per la
-Svizzera dal 4 ott. 2011 (RU 2012 907).
+4/2009 del 19 nov. 2009 (RU 2012 627), n. 7/2011 del 4 ott. 2011 (RU 2012 907) e n.
+1/2012 del 22 mar. 2012, in vigore per la Svizzera dal 22 mar. 2012 (RU 2012 2897).
 
 239
 
@@ -13460,42 +13460,6 @@ assicurare il buon funzionamento del presente allegato il Consiglio, su richiest
 uno Stato membro, determina le implicazioni della giurisprudenza posteriore al
 21 giugno 1999.
 1. Terzo pacchetto di misure di liberalizzazione e altre norme in materia di aviazione civile
-n. 2407/92
-Regolamento del Consiglio del 23 luglio 1992 sull’accesso dei vettori aerei della
-Comunità alle rotte intracomunitarie, nella versione modificata da:
-–
-
-1 03 T: Atto relativo alle condizioni di adesione della Repubblica ceca, della
-Repubblica di Estonia, della Repubblica di Cipro, della Repubblica di Lettonia, della Repubblica di Lituania, della Repubblica di Ungheria, della Repubblica di Malta, della Repubblica di Polonia, della Repubblica di Slovenia
-e della Repubblica slovacca e agli adattamenti dei trattati del 16 aprile 2003
-(GU L 236 del 23.9.2006, pag. 33).
-(Articoli 1–10, 12–15)
-Ai fini della presente Convenzione, le disposizioni di questo regolamento
-devono essere lette con l’adattamento seguente:
-Gli allegati di questo regolamento includono unicamente gli aeroporti situati
-negli Stati membri dell’AELS.
-(Art. 1–18; per quanto riguarda l’applicazione dell’art. 13 par. 3, il rinvio
-all’art. 226 del trattato CE va inteso come rinvio alle procedure applicabili
-del presente allegato)
-
-n. 2408/92
-Regolamento del Consiglio, del 23 luglio 1992, sull’accesso dei vettori aerei della
-Comunità alle rotte intracomunitarie
-(Art. 1–10, 12–15)
-242
-
-AELS. Conv.
-
-0.632.31
-
-Ai fini della presente Convenzione, le disposizioni di questo regolamento devono
-essere lette con l’adattamento seguente:
-Gli allegati di questo regolamento includono unicamente gli aeroporti situati negli
-Stati membri dell’AELS.
-n. 2409/92
-Regolamento del Consiglio, del 23 luglio 1992, sulle tariffe aeree per il trasporto di
-passeggeri e di merci
-(Art. 1–11)
 n. 2299/89
 Regolamento del Consiglio, del 24 luglio 1989, relativo ad un codice di comportamento in materia di sistemi telematici di prenotazione, così come modificato dal
 regolamento del Consiglio n. 3089/93 e dal regolamento n. 323/1999 del Consiglio,
@@ -13516,6 +13480,13 @@ e della Repubblica slovacca e agli adattamenti dei trattati del 16 aprile 2003
 n. 2000/79
 Direttiva del Consiglio, del 27 novembre 2000, relativa all’attuazione dell’accordo
 europeo sull’organizzazione dell’orario di lavoro del personale di volo
+
+242
+
+AELS. Conv.
+
+0.632.31
+
 nell’aviazione civile concluso da Association of European Airlines (AEA), European
 Transport Workers’ Federation (ETF), European Cockpit Association (ECA), European Regions Airline Association (ERA) e International Air Carrier Association
 (IACA).
@@ -13523,13 +13494,6 @@ n. 93/104
 Direttiva del Consiglio, del 23 novembre 1993, concernente taluni aspetti
 dell’organizzazione dell’orario di lavoro, modificata dalla direttiva 2000/34/CE del
 22 giugno 2000.
-
-243
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 n. 785/2004
 Regolamento del Parlamento europeo e del Consiglio del 21 aprile 2004 relativo ai
 requisiti assicurativi applicabili ai vettori aerei e agli esercenti di aeromobili.
@@ -13556,23 +13520,25 @@ servizi di assistenza a terra negli aeroporti della Comunità
 n. 2027/97
 Regolamento del Consiglio, del 9 ottobre 1997, sulla responsabilità del vettore aereo
 in caso di incidenti
+
+243
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 (Art. 1–8)
 n. 889/2002
 Regolamento del Parlamento europeo e del Consiglio, del 13 maggio 2002, che
 modifica il regolamento (CE) n. 2027/97 sulla responsabilità del vettore aereo in
 caso di incidenti.
 (Art. 1 e 2)
-
-244
-
-AELS. Conv.
-
-0.632.31
-
 n. 285/2010
 Regolamento della Commissione del 6 aprile 2010 che modifica il regolamento (CE)
 n. 785/2004 del Parlamento europeo e del Consiglio relativo ai requisiti assicurativi
 applicabili ai vettori aerei e agli esercenti di aeromobili.
+n. 1008/2008
+Regolamento del Parlamento europeo e del Consiglio, del 24 settembre 2008, recante norme comuni per la prestazione di servizi aerei nella Comunità (rifusione).
 2. Armonizzazione tecnica
 n. 3922/91
 Regolamento del Consiglio, del 16 dicembre 1991, concernente l’armonizzazione di
@@ -13594,6 +13560,12 @@ aeromobili.
 n. 859/2008
 Regolamento della Commissione del 20 agosto 2008 recante modifica del regolamento (CEE) n. 3922/91 per quanto riguarda i requisiti tecnici comuni e le procedure
 amministrative applicabili al trasporto commerciale mediante aeromobili.
+244
+
+AELS. Conv.
+
+0.632.31
+
 3. Sicurezza aerea
 n. 94/56
 Direttiva del Consiglio, del 21 novembre 1994, che stabilisce i principi fondamentali
@@ -13603,13 +13575,6 @@ n. 2004/36
 Direttiva del Parlamento europeo e del Consiglio del 21 aprile 2004 sulla sicurezza
 degli aeromobili di paesi terzi che utilizzano aeroporti comunitari. (Articoli 1–9, 11–
 14)
-
-245
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 Ai fini della presente Convenzione, le disposizioni di questa direttiva devono essere
 lette con l’adattamento seguente:
 Le misure contenute in questa direttiva non si applicano alle infrastrutture
@@ -13642,6 +13607,12 @@ Gulfstream G-V
 – A/c – [HB-IBX, HB-IKR, HB-IMY, HB-ITF, HB-IWY] – tipo Gulfstream G-IV
 – A/c – [HB-XJF, HB-ZCW, HB-ZDF, HB-ZDO] – tipo MD 900.
 
+245
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 n. 1643/2003
 Regolamento del Parlamento europeo e del Consiglio del 22 luglio 2003 che modifica il regolamento (CE) n. 1592/2002 recante regole comuni nel settore
 dell’aviazione civile e che istituisce un’Agenzia europea per la sicurezza aerea;
@@ -13650,13 +13621,6 @@ Regolamento della Commissione del 24 settembre 2003 che adegua l’articolo 6 de
 regolamento (CE) n. 1592/2002 del Parlamento europeo e del Consiglio recante
 regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia europea
 per la sicurezza aerea.
-
-246
-
-AELS. Conv.
-
-0.632.31
-
 n. 334/2007
 Regolamento della Commissione del 28 marzo 2007 che modifica il regolamento
 (CE) n. 1592/2002 del Parlamento europeo e del Consiglio recante regole comuni
@@ -13684,6 +13648,12 @@ progettazione e di produzione.
 Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
 Per quanto riguarda la Svizzera, la data ‹28 settembre 2003› alla quale si fa riferimento nell’articolo 2 paragrafi 3, 4, 6, 8, 10, 11, 13 e 14 è sostituita dalla data ‹1°
 dicembre 2006›.
+246
+
+AELS. Conv.
+
+0.632.31
+
 n. 381/2005
 Regolamento della Commissione, del 7 marzo 2005, che modifica il regolamento
 (CE) n. 1702/2003 che stabilisce le regole di attuazione per la certificazione di
@@ -13693,12 +13663,6 @@ n. 706/2006
 Regolamento della Commissione dell’8 maggio 2006 che modifica il regolamento
 (CE) n. 1702/2003 per quanto concerne il periodo durante il quale uno Stato membro
 può emettere approvazioni di durata limitata.
-247
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 n. 335/2007
 Regolamento della Commissione del 28 marzo 2007 recante modifica del regolamento (CE) n. 1702/2003 per quanto riguarda le regole di attuazione per la certificazione ambientale di aeromobili e relativi prodotti, parti e pertinenze.
 n. 375/2007
@@ -13721,19 +13685,18 @@ Direttiva del Parlamento europeo e del Consiglio, del 13 giugno 2003 relativa al
 segnalazione di taluni eventi nel settore dell’aviazione civile. (Art. 1–12)
 n. 2111/2005
 Regolamento del Parlamento europeo e del Consiglio del 14 dicembre 2005 relativo
-all’istituzione di un elenco comunitario di vettori aerei soggetti a un divieto operativo all’interno della Comunità e alle informazioni da fornire ai passeggeri del trasporto aereo sull’identità del vettore aereo effettivo e che abroga l’articolo 9 della direttiva 2004/36/CE.
+all’istituzione di un elenco comunitario di vettori aerei soggetti a un divieto operativo all’interno della Comunità e alle informazioni da fornire ai passeggeri del traspor247
+
+0.632.31
+
+Ordinamento tariffale AELS
+
+to aereo sull’identità del vettore aereo effettivo e che abroga l’articolo 9 della direttiva 2004/36/CE.
 N. 473/2006
 Regolamento della Commissione del 22 marzo 2006 che stabilisce le norme di
 attuazione relative all’elenco comunitario dei vettori aerei soggetti a un divieto
 operativo all’interno della Comunità ai sensi del Capo II del regolamento (CE) n.
 2111/2005 del Parlamento europeo e del Consiglio.
-
-248
-
-AELS. Conv.
-
-0.632.31
-
 n. 474/2006
 Regolamento della Commissione del 22 marzo 2006 che istituisce un elenco comunitario dei vettori aerei soggetti a un divieto operativo all’interno della Comunità ai
 sensi del Capo II del regolamento (CE) n. 2111/2005 del Parlamento europeo e del
@@ -13760,25 +13723,21 @@ definizione delle priorità per le ispezioni a terra degli aeromobili che utiliz
 aeroporti comunitari.
 n. 1056/2008
 Regolamento della Commissione del 27 ottobre 2008 recante modifica del regolamento (CE) n. 2042/2003 sul mantenimento della navigabilità di aeromobili e di
+248
+
+AELS. Conv.
+
+0.632.31
+
 prodotti aeronautici, parti e pertinenze, nonché sull’approvazione delle imprese e del
 personale autorizzato a tali mansioni.
 n. 1057/2008
 Regolamento della Commissione del 27 ottobre 2008 che modifica l’appendice II
 dell’allegato del regolamento (CE) n. 1702/2003 concernente il certificato di revisione dell’aeronavigabilità (modulo AESA 15a).
-
-249
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 n. 1356/2008
 Regolamento della Commissione del 23 dicembre 2008 che modifica il regolamento
 (CE) n. 593/2007 relativo ai diritti e agli onorari riscossi dall’Agenzia europea per la
 sicurezza aerea.
-n. 1071/2010
-Regolamento della Commissione del 22 novembre 2010 recante modifica del regolamento (CE) n. 474/2006 che istituisce un elenco comunitario dei vettori aerei
-soggetti a un divieto operativo all’interno della Comunità.
 n. 1194/2009
 Regolamento della Commissione del 30 novembre 2009 recante modifica del regolamento (CE) n. 1702/2003 che stabilisce le regole di attuazione per la certificazione
 di aeronavigabilità ed ambientale di aeromobili e relativi prodotti, parti e pertinenze,
@@ -13790,6 +13749,21 @@ n. 127/2010
 Regolamento della Commissione del 5 febbraio 2010 recante modifica del regolamento (CE) n. 2042/2003 sul mantenimento della navigabilità di aeromobili e di
 prodotti aeronautici, parti e pertinenze, nonché sull’approvazione delle imprese e del
 personale autorizzato a tali mansioni.
+n. 962/2010
+Regolamento della Commissione, del 26 ottobre 2010, recante modifica del regolamento (CE) n. 2042/2003 sul mantenimento della navigabilità di aeromobili e di
+prodotti aeronautici, parti e pertinenze, nonché sull’approvazione delle imprese e del
+personale autorizzato a tali mansioni.
+n. 390/2010
+Regolamento di esecuzione della Commissione, del 19 aprile 2010, recante modifica
+del regolamento (CE) n. 474/2006 che istituisce un elenco comunitario dei vettori
+aerei soggetti a un divieto operativo all’interno della Comunità.
+
+249
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 4. Protezione della navigazione aerea
 n. 300/2008
 Regolamento del Parlamento europeo e del Consiglio dell’11 marzo 2008 che istituisce norme comuni per la sicurezza dell’aviazione civile e che abroga il regolamento
@@ -13801,13 +13775,6 @@ n. 297/2010
 Regolamento della Commissione del 9 aprile 2010 recante modifica del regolamento
 (CE) n. 272/2009 che integra le norme fondamentali comuni in materia di sicurezza
 dell’aviazione civile.
-
-250
-
-AELS. Conv.
-
-0.632.31
-
 n. 18/2010
 Regolamento della Commissione dell’8 gennaio 2010 che modifica il regolamento
 (CE) 300/2008 del Parlamento europeo e del Consiglio in relazione alle specifiche
@@ -13828,16 +13795,42 @@ n. 357/2010
 Regolamento della Commissione del 23 aprile 2010 recante modifica del regolamento (UE) n. 185/2010, del 4 marzo 2010, che stabilisce disposizioni particolareggiate
 per l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione
 civile.
+
+250
+
+AELS. Conv.
+
+0.632.31
+
 n. 358/2010
 Regolamento della Commissione del 23 aprile 2010 recante modifica del regolamento (UE) n. 185/2010, del 4 marzo 2010, che stabilisce disposizioni particolareggiate
 per l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione
 civile.
-5. Gestione del traffico aereo
-n. 549/2004
-Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004, che stabilisce i principi generali per l’istituzione del cielo unico europeo (‹regolamento
-quadro›)
-Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
-Questo regolamento non si applica al Liechtenstein.
+n. 573/2010
+Regolamento della Commissione, del 23 aprile 2010, recante modifica del regolamento (UE) n. 185/2010, del 4 marzo 2010, che stabilisce disposizioni particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza dell’aviazione civile.
+n. 334/2011
+Regolamento della Commissione, del 23 aprile 2010, recante modifica del regolamento (UE) n. 185/2010, del 4 marzo 2010, che stabilisce disposizioni particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
+dell’aviazione civile.
+n. 720/2011
+Regolamento della Commissione, del 22 luglio 2011, recante modifica del regolamento (CE) n. 272/2009 che integra le norme fondamentali comuni in materia di
+sicurezza dell’aviazione civile in merito alla graduale introduzione di controlli su
+liquidi, aerosol e gel negli aeroporti dell’Unione europea.
+n. 774/2010
+Decisione della Commissione, del 13 aprile 2010, che stabilisce disposizioni particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
+dell’aviazione civile contenente le informazioni di cui all’articolo 18, lettera a), del
+regolamento (CE) n. 300/2008.
+n. 2604/2010
+Decisione della Commissione, del 23 aprile 2010, che modifica la decisione
+774/2010/UE della Commissione, del 13 aprile 2010, che stabilisce disposizioni
+particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
+dell’aviazione civile contenente le informazioni di cui all’articolo 18, lettera a), del
+regolamento (CE) n. 300/2008.
+n. 3572/2010
+Decisione della Commissione, del 30 aprile 2010, che modifica la decisione
+774/2010/UE della Commissione, del 13 aprile 2010, che stabilisce disposizioni
+particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
+dell’aviazione civile contenente le informazioni di cui all’articolo 18, lettera a), del
+regolamento (CE) n. 300/2008.
 
 251
 
@@ -13845,6 +13838,18 @@ Questo regolamento non si applica al Liechtenstein.
 
 Ordinamento tariffale AELS
 
+n. 9139/2010
+Decisione della Commissione, del 20 dicembre 2010 che modifica la decisione
+774/2010/UE della Commissione, del 13 aprile 2010, che stabilisce disposizioni
+particolareggiate per l’attuazione delle norme fondamentali comuni sulla sicurezza
+dell’aviazione civile contenente le informazioni di cui all’articolo 18, lettera a), del
+regolamento (CE) n. 300/2008.
+5. Gestione del traffico aereo
+n. 549/2004
+Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004, che stabilisce i principi generali per l’istituzione del cielo unico europeo (‹regolamento
+quadro›)
+Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
+Questo regolamento non si applica al Liechtenstein.
 n. 550/2004
 Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004, sulla
 fornitura di servizi di navigazione aerea nel cielo unico europeo (‹regolamento sulla
@@ -13878,6 +13883,16 @@ Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004,
 sull’organizzazione e l’uso dello spazio aereo nel cielo unico europeo (‹regolamento
 sullo spazio aereo›).
 Ai fini della Convenzione il testo del regolamento si intende modificato come segue:
+102
+
+252
+
+RS 0.748.0
+
+AELS. Conv.
+
+0.632.31
+
 Questo regolamento non si applica al Liechtenstein.
 n. 552/2004
 Regolamento del Parlamento europeo e del Consiglio, del 10 marzo 2004, relativo
@@ -13897,16 +13912,6 @@ Questo regolamento non si applica al Liechtenstein.
 n. 2096/2005
 Regolamento della Commissione, del 20 dicembre 2005, che stabilisce requisiti
 comuni per la fornitura di servizi di navigazione aerea.
-102
-
-252
-
-RS 0.748.0
-
-AELS. Conv.
-
-0.632.31
-
 n. 2150/2005
 Regolamento n. 2150/2005 della Commissione, del 23 dicembre 2005, recante
 norme comuni per l’uso flessibile dello spazio aereo.
@@ -13929,6 +13934,13 @@ Regolamento della Commissione del 7 giugno 2007 che stabilisce i requisiti per
 l’applicazione di un protocollo per il trasferimento di messaggi di volo ai fini della
 notifica, del coordinamento e del trasferimento dei voli tra gli enti di controllo del
 traffico aereo.
+
+253
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 n. 1265/2007
 Regolamento della Commissione del 26 ottobre 2007 che stabilisce le prescrizioni
 relative alla spaziatura tra i canali per le comunicazioni vocali bordo-terra per il
@@ -13940,13 +13952,6 @@ n. 2096/2005 della Commissione.
 n. 482/2008
 Regolamento della Commissione del 30 maggio 2008 che istituisce un sistema di
 garanzia della sicurezza del software obbligatorio per i fornitori di servizi di navigazione aerea e recante modifica dell’allegato II del regolamento (CE) n. 2096/2005.
-
-253
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 n. 668/2008
 Regolamento della Commissione del 30 luglio 2008 recante modifica degli allegati
 da II a V del regolamento (CE) n. 2096/2005 della Commissione che stabilisce
@@ -13969,8 +13974,28 @@ scambio di dati di volo con funzioni di supporto per i servizi di collegamento d
 n. 1794/2006
 Regolamento della Commissione del 6 dicembre 2006 che istituisce un sistema di
 tariffazione comune per i servizi di navigazione aerea (applicabile in Svizzera con
+
+254
+
+AELS. Conv.
+
+0.632.31
+
 l’entrata in vigore della legislazione svizzera in materia, al più tardi il 1° gennaio
 2012).
+n. 255/2006
+Regolamento della Commissione, del 25 marzo 2010, recante norme comuni per la
+gestione dei flussi del traffico aereo.
+Ai fini della presente Convenzione il testo del regolamento si intende modificato
+come segue:
+Questo regolamento non si applica al Liechtenstein.
+n. 929/2010
+Regolamento della Commissione, del 18 ottobre 2010, che modifica il regolamento
+(CE) n. 1033/2006 per quanto riguarda le diposizioni ICAO di cui all’articolo 3,
+paragrafo 1.
+n. 283/2011
+Regolamento della Commissione, del 22 marzo 2011, che modifica il regolamento
+(CE) n. 633/2007 per quanto riguarda le diposizioni transitorie di cui all’articolo 7.
 6. Altri
 n. 90/314
 Direttiva del Consiglio, del 13 giugno 1990, concernente i viaggi, le vacanze ed i
@@ -13979,13 +14004,6 @@ circuiti tutto compreso
 n. 93/13
 Direttiva del Consiglio, del 5 aprile 1993, concernente le clausole abusive nei contratti stipulati con i consumatori
 (Art. 1–11)
-
-254
-
-0.632.31
-
-AELS. Conv.
-
 n. 261/2004
 Regolamento del Parlamento europeo e del Consiglio, dell’11 febbraio 2004 che
 istituisce regole comuni in materia di compensazione ed assistenza ai passeggeri in
@@ -13998,6 +14016,12 @@ aereo.
 n. 437/2003
 Regolamento del Parlamento europeo e del Consiglio del 27 febbraio 2003 relativo
 alle statistiche sui trasporti aerei di passeggeri, merci e posta.
+255
+
+0.632.31
+
+Ordinamento tariffale AELS
+
 Ai fini della presente Convenzione, le disposizioni di questo regolamento devono
 essere lette con l’adattamento seguente:
 Il regolamento non è applicabile sul territorio del Liechtenstein
@@ -14044,12 +14068,6 @@ Bakki
 1
 1
 
-255
-
-0.632.31
-
-Ordinamento tariffale AELS
-
 Norvegia: Elenco degli aeroporti comunitari
 
 256
@@ -14075,6 +14093,49 @@ ENFL
 ENGM
 ENHD
 ENHF
+
+Ålesund Vigra
+Andenes Andøya
+Alta
+Førde Bringeland
+Brønnøysund Brønnøy
+Bodø
+Bergen Flesland
+Båtsfjord
+Kristiansand Kjevik
+Bardufoss
+Harstad/Narvik Evenes
+Florø
+Oslo Gardermoen
+Haugesund Karmøy
+Hammerfest
+
+2
+1
+2
+1
+1
+2
+3
+0
+2
+2
+2
+1
+3
+2
+1
+
+0.632.31
+
+AELS. Conv.
+
+Codice ICAO dell’aeroporto
+
+Denominazione dell’aeroporto
+
+Airport category in 2007
+
 ENHV
 ENKB
 ENKR
@@ -14103,21 +14164,6 @@ ENVA
 ENVD
 ENZV
 
-Ålesund Vigra
-Andenes Andøya
-Alta
-Førde Bringeland
-Brønnøysund Brønnøy
-Bodø
-Bergen Flesland
-Båtsfjord
-Kristiansand Kjevik
-Bardufoss
-Harstad/Narvik Evenes
-Florø
-Oslo Gardermoen
-Haugesund Karmøy
-Hammerfest
 Honningsvåg
 Kristiansund Kvernberget
 Kirkenes Høybuktmoen
@@ -14146,21 +14192,6 @@ Trondheim Værnes
 Vadsø
 Stavanger Sola
 
-2
-1
-2
-1
-1
-2
-3
-0
-2
-2
-2
-1
-3
-2
-1
 0
 2
 2
@@ -14188,10 +14219,12 @@ Stavanger Sola
 3
 1
 3
+
+257
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato R
 
@@ -14229,6 +14262,8 @@ di petrolio, gas, carbone o altri combustibili solidi103;
 
 103
 
+258
+
 In seguito ai cambiamenti delle norme nazionali concernenti gli enti che assicurano un
 servizio al pubblico in Norvegia, ed essendo state stabilite norme alternative che
 assicurano che gli enti preposti agli acquisti impegnati nello sfruttamento di petrolio o di
@@ -14241,11 +14276,9 @@ sua richiesta, in seguito a una Dec. dell’Autorità di vigilanza AELS che sanc
 Norvegia ha correttamente trasposto la Direttiva 94/22/CE del Parlamento europeo e del
 Consiglio del 30 mag. 1994, una condizione indispensabile per la concessione di una simile esenzione.
 
-257
-
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 (c) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP104, beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di
 uno degli Stati membri, tra le cui attività rientrino una o più di quelle citate
@@ -14289,15 +14322,14 @@ applica a quelli enumerati alle appendici 10 e 11 del presente allegato.
 
 104
 
-258
-
 RS 0.632.231.422. Testo in vigore il 21 giu. 2001.
 
+259
+
 0.632.31
-
-AELS. Conv.
-
 Art. 5
+
+Ordinamento tariffale AELS
 
 Valori soglia
 
@@ -14342,17 +14374,18 @@ allegato.
 
 105
 
+260
+
 Questa esenzione interessa unicamente le procedure di contestazione previste dalla LF del
 6 ott. 1995 sul mercato interno mediante procedure di aggiudicazione al di sotto dei valori
 soglia (RS 943.02). La legge tratta dello sviluppo del mercato interno svizzero tenendo
 conto della struttura federale della Svizzera.
 
-259
-
 0.632.31
-Art. 10
 
-Ordinamento tariffale AELS
+AELS. Conv.
+
+Art. 10
 
 Scambio d’informazioni
 
@@ -14369,11 +14402,11 @@ allegato.
 allegato e delle appendici.
 3. Il Consiglio può modificare l’articolo 5 e le appendici del presente allegato.
 
-260
+261
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato R – Appendice 1
 
@@ -14392,11 +14425,11 @@ Enti di produzione, trasporto e distribuzione di acqua potabile. Tali enti opera
 conformemente alla legislazione cantonale o locale, oppure in base ad accordi individuali conformi a tale legislazione.
 Ad esempio: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
 
-261
+262
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato R – Appendice 2
 
@@ -14428,17 +14461,17 @@ Ad esempio: CKW, ATEL, EGL.
 107
 108
 
-262
-
 RS 734.0
 RS 721.80
 [RU 1960 571, 1983 1886 art. 36 n. 2, 1987 544, 1993 901 all. n. 9, 1994 1933 art. 48
 n. 1, 1995 4954, 2002 3673 art. 17 n. 3, 2004 3503 all. n. 4. RU 2004 4719 all. n. I 1].
 Vedi ora la LF del 21 mar. 2003 sull’energia nucleare (RS 732.1).
 
+263
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato R – Appendice 3
 
@@ -14462,14 +14495,13 @@ AG, Cadbar SA.
 
 109
 
+264
+
 RS 746.1
 
-263
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Allegato R – Appendice 4
 
 Prospezione ed estrazione di petrolio o gas
@@ -14491,13 +14523,14 @@ Ad esempio : Seag AG.
 
 110
 
-264
-
 RU 1957 169
 
-AELS. Conv.
+265
 
 0.632.31
+
+Ordinamento tariffale AELS
+
 Allegato R – Appendice 5
 
 Prospezione ed estrazione di carbone e di altri combustibili
@@ -14511,11 +14544,11 @@ Norvegia
 Svizzera
 –
 
-265
+266
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato R – Appendice 6
 
@@ -14538,14 +14571,14 @@ Ad esempio: BLS, MthB, Chemin de fer du Jura, RhB, FO, GFM.
 111
 112
 
-266
-
 RS 742.101
 Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano direttamente nel settore dei trasporti.
 
+267
+
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato R – Appendice 7
 
@@ -14579,18 +14612,18 @@ sulle ferrovie.
 
 RS 742.101
 RS 744.21
-[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2 .
-RU 2009 5631 art. 64]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori
+[RU 1993 3128, 1997 2452 all. n. 6, 1998 2859, 2000 2877 n. I 2, 2006 5753 all. n. 2. RU
+2009 5631 art. 64]. Vedi ora la LF del 20 mar. 2009 sul trasporto di viaggiatori
 (RS 745.1).
 116 [RU 1996 443 2747, 1999 1070 art. 28 n. 1. RU 2009 5981 art. 26 lett. a]. Vedi ora
 l'O del 4 nov. 2009 sulle concessioni e sul finanziamentodell’infrastruttura ferroviaria
 (RS 742.120).
 
-267
+268
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato R – Appendice 8
 
@@ -14609,13 +14642,14 @@ Ad esempio: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
 117
 
-268
-
 RS 748.0
 
-AELS. Conv.
+269
 
 0.632.31
+
+Ordinamento tariffale AELS
+
 Allegato R – Appendice 9
 
 Enti contraenti nel campo degli impianti portuali marittimi
@@ -14631,11 +14665,11 @@ Enti secondo la Havneloven (LOV 1984-06-08 51).
 Svizzera
 –
 
-269
+270
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato R – Appendice 10
 
@@ -14710,10 +14744,10 @@ del paesaggio, servizi connessi di consultazione scientifica e tecnica; servizi 
 e di analisi tecnica
 Servizi pubblicitari
 
+871
+
 118
 119
-
-871
 
 Esclusi i servizi di trasporto per ferrovia.
 Esclusi i servizi di telefonia vocale, di telex, di radiotelefonia, di radioavviso e di
@@ -14723,13 +14757,13 @@ trasferimento di titoli o di altri strumenti finanziari, come pure dei servizi f
 banche centrali.
 121 Esclusi i servizi d’arbitraggio e di conciliazione.
 
-270
+271
 
 0.632.31
 
-AELS. Conv.
-
 Oggetto
+
+Ordinamento tariffale AELS
 
 Numeri di riferimento CPC (classifica
 centrale dei prodotti)
@@ -14748,10 +14782,6 @@ compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali
 negli elenchi degli impegni specifici del 15 aprile 1994 presentati nell’ambito
 dell’Accordo generale sugli scambi di servizi122.
 Il presente allegato non si applica:
-
-122
-123
-
 1.
 
 agli appalti di servizi aggiudicati a un ente che sia esso stesso un’amministrazione aggiudicatrice ai sensi del presente allegato e degli allegati 1, 2 o 3
@@ -14781,14 +14811,17 @@ all’appalto di manodopera;
 agli appalti riguardanti l’acquisto, lo sviluppo, la produzione o la coproduzione di elementi di programmi da parte di organismi radiotelevisivi e agli
 appalti relativi alle fasce orarie per le trasmissioni.
 
+122
+123
+
+272
+
 RS 0.632.20 All. 1B
 RS 0.632.231.422
 
-271
-
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato R – Appendice 11
 
@@ -14837,13 +14870,14 @@ dell’Accordo generale sugli scambi di servizi124 (GATS).
 
 124
 
-272
-
 RS 0.632.20 All. 1B
 
-AELS. Conv.
+273
 
 0.632.31
+
+Ordinamento tariffale AELS
+
 Allegato R – Appendice 12
 
 Provvedimenti notificati dagli Stati membri
@@ -14852,18 +14886,17 @@ Provvedimenti notificati dalla Svizzera:
 
 125
 
+274
+
 I mezzi di ricorso di cui all’articolo 9 dell’allegato introdotti nei Cantoni e
 nei Comuni per gli appalti inferiori alle soglie disposte dalla legge federale
 sul mercato interno del 6 ottobre 1995125.
 
 RS 943.02
 
-273
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Allegato R – Appendice 13
 
 Eccezioni
@@ -14899,11 +14932,11 @@ attribuiscono per fini diversi dal perseguimento delle loro attività di cui all
 dell’allegato, ovvero per perseguire le proprie attività al di fuori di ciascuno Stato
 membro, non utilizzando la rete o l’area geografica di tale Stato membro.
 
-274
-
-AELS. Conv.
+275
 
 0.632.31
+
+Ordinamento tariffale AELS
 
 Rivendita o affitto a terzi
 Le disposizioni dell’allegato non si applicano agli appalti aggiudicati a fini di rivendita o di affitto a terzi, quando l’ente aggiudicatore non goda di diritti speciali o
@@ -14935,11 +14968,11 @@ agli acquisti che esercitano un’attività ai sensi dell’articolo 2(a) dell�
 questi contratti hanno per oggetto il rifinanziamento secondo il modello «sale and
 lease back» di un appalto aggiudicato conformemente alle regole dell’allegato.
 
-275
+276
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Allegato R – Appendice 14
 
@@ -15020,13 +15053,14 @@ Disposizioni finali (Rettifiche o modifiche)
 
 126
 
-276
-
 RS 0.632.231.422
 
-AELS. Conv.
+277
 
 0.632.31
+
+Ordinamento tariffale AELS
+
 Allegato S
 
 Organi, comitati e altri organismi istituiti dal Consiglio
@@ -15066,6 +15100,8 @@ Comitati
 138
 139
 
+278
+
 Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 Dec. del Consiglio n. 10/84, emendata dalle Dec. n. 8/88 e 4/94.
 Dec. del Consiglio n. 8/74, emendata dalle Dec. n. 4/92.
@@ -15082,23 +15118,22 @@ Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 Dec. del Consiglio n. 2/96.
 Dec. del Consiglio n. 1/2010 (RU 2010 3989).
 
-277
+AELS. Conv.
 
 0.632.31
+
 Gruppo di esperti
 1. a 6. ...140
 
 140
 
-278
-
 Dec. del Consiglio n. 2/2010 (RU 2010 3531).
 
-Ordinamento tariffale AELS
+279
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Allegato T
 
@@ -15141,11 +15176,11 @@ formulare proposte orali.
 del tribunale arbitrale. Con l’accordo delle parti della controversia, è possibile prorogare questo termine di tre mesi.
 10. Le parti della controversia si assumono in misura uguale le spese del tribunale
 arbitrale, compresi gli onorari dei suoi membri. Gli onorari e le spese dovuti ai
-279
+280
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 membri del tribunale arbitrale fissati in virtù dei presenti articoli sottostanno alle
 tariffe stabilite dal Consiglio e in vigore al momento della costituzione del tribunale
@@ -15193,11 +15228,12 @@ un effetto equivalente al pregiudizio subìto.
 giorni dalla data della richiesta di cui al paragrafo 2 o entro un altro termine pattuito
 dalle parti della controversia.
 
-280
-
-AELS. Conv.
+281
 
 0.632.31
+
+Ordinamento tariffale AELS
+
 Allegato U
 
 Applicazione territoriale
@@ -15207,11 +15243,11 @@ dell’AELS del 21 giugno 2001, il Regno di Norvegia può esentare il territorio
 Svalbard dall’applicazione della Convenzione, eccetto nell’ambito degli scambi di
 merci.
 
-281
+282
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Atto finale
 Concluso a Vaduz il 21 giugno 2001
@@ -15245,8 +15281,6 @@ Allegato VI
 Allegato VII
 Allegato VIII
 
-282
-
 Allegato Dbis della Convenzione – Elenco delle concessioni
 tariffali relative ai prodotti agricoli
 Allegato J della Convenzione – Sementi
@@ -15271,11 +15305,22 @@ Protocollo 3
 Appendice 3 Riconoscimento reciproco delle qualifiche
 professionali (diplomi, certificati e altri titoli)
 
-AELS. Conv.
+283
 
 0.632.31
 
 Annexe IX
+Allegato X
+Allegato XI
+Allegato XII
+Allegato XIII
+
+Allegato XIV
+Allegato XV
+
+284
+
+Ordinamento tariffale AELS
 
 Allegato P della Convenzione – Riserve dell’Islanda relative agli
 investimenti e ai servizi
@@ -15323,19 +15368,9 @@ Appendice 7 Enti preposti agli acquisti nel campo dei trasporti
 urbani su rotaia, delle tramvie, delle filovie o delle
 linee d’autobus
 
-Allegato X
-Allegato XI
-Allegato XII
-Allegato XIII
-
-Allegato XIV
-Allegato XV
-
-283
-
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Appendice 8
 
@@ -15399,11 +15434,11 @@ della Norvegia e della Svizzera relativa al protocollo 1, appendice 2 dell’all
 I plenipotenziari degli Stati dell’AELS hanno infine preso atto dell’errata corrige
 allegata al presente Atto finale.
 
-284
+285
 
 0.632.31
 
-AELS. Conv.
+Ordinamento tariffale AELS
 
 Fatto a Vaduz, il 21 giugno 2001, in un solo esemplare in inglese, facente fede, che
 sarà depositato presso il Governo di Norvegia.
@@ -15424,6 +15459,8 @@ Svizzera
 8 marzo
 12 aprile
 
+286
+
 Entrata in vigore
 
 2002
@@ -15441,12 +15478,9 @@ Entrata in vigore
 2002
 2002
 
-285
+AELS. Conv.
 
 0.632.31
-
-Ordinamento tariffale AELS
-
 Dichiarazione comune
 
 Evoluzione del diritto
@@ -15461,15 +15495,16 @@ CE.
 141
 142
 
-286
-
 FF 1992 IV 481
 RS 0.142.112.681, 0.172.052.68, 0.420.513.1, 0.740.72, 0.748.127.192.68, 0.916.026.81,
 0.946.526.81
 
-AELS. Conv.
+287
 
 0.632.31
+
+Ordinamento tariffale AELS
+
 Dichiarazione comune
 
 Concorrenza
@@ -15483,11 +15518,11 @@ particolare le notifiche, le consultazioni e gli scambi di informazioni, allo sc
 facilitare un’applicazione efficace dell’articolo 18 (ex art. 15). Gli Stati membri
 concludono accordi di cooperazione qualora lo ritengano auspicabile.
 
-287
+288
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Dichiarazione comune
 
@@ -15498,11 +15533,12 @@ reciproco riconoscimento in materia di valutazione della conformità a condizion
 che le modalità previste agli articoli 53 e 59 della Convenzione (versione consolidata) e all’articolo 10 dell’allegato I non ostacolino il buon funzionamento della cooperazione in questo ambito, anche nei confronti della Comunità europea. Gli Stati
 membri riesaminano tali modalità se necessario.
 
-288
-
-AELS. Conv.
+289
 
 0.632.31
+
+Ordinamento tariffale AELS
+
 Dichiarazione comune
 
 Applicazione parallela dell’Allegato I (versione consolidata)
@@ -15518,13 +15554,13 @@ rapporti, i certificati, le autorizzazioni e i marchi di conformità rilasciati 
 
 143
 
-RS 0.946.526.81
+290
 
-289
+RS 0.946.526.81
 
 0.632.31
 
-Ordinamento tariffale AELS
+AELS. Conv.
 
 Dichiarazione comune
 
@@ -15542,18 +15578,6 @@ delle sperimentazioni cliniche nella Comunità europea, il reciproco riconoscime
 del controllo ufficiale di dette sperimentazioni dovrà essere esaminato dettagliatamente in un futuro prossimo e le modalità pratiche dovranno essere fissate in un
 capitolo distinto.
 
-290
-
-AELS. Conv.
-
-0.632.31
-Dichiarazione comune
-
-Contingenti per i veicoli pesanti
-Per quanto concerne gli articoli 8 paragrafi 2 e 3 e 26 dell’allegato P sui trasporti
-terrestri (versione consolidata), gli Stati membri dichiarano di riesaminare gli accordi conclusi in considerazione delle proprie esperienze e dei propri bisogni. La Svizzera trasmetterà regolarmente al Consiglio le statistiche e le informazioni riguardanti
-l’utilizzazione dei contingenti per i veicoli pesanti.
-
 291
 
 0.632.31
@@ -15562,15 +15586,29 @@ Ordinamento tariffale AELS
 
 Dichiarazione comune
 
+Contingenti per i veicoli pesanti
+Per quanto concerne gli articoli 8 paragrafi 2 e 3 e 26 dell’allegato P sui trasporti
+terrestri (versione consolidata), gli Stati membri dichiarano di riesaminare gli accordi conclusi in considerazione delle proprie esperienze e dei propri bisogni. La Svizzera trasmetterà regolarmente al Consiglio le statistiche e le informazioni riguardanti
+l’utilizzazione dei contingenti per i veicoli pesanti.
+
+292
+
+0.632.31
+
+AELS. Conv.
+
+Dichiarazione comune
+
 Protezione degli investimenti in relazione con Stati terzi
 Gli Stati membri intendono convenire linee direttive comuni per proteggere gli
 investimenti dei loro rispettivi investitori in Stati terzi.
 
-292
-
-AELS. Conv.
+293
 
 0.632.31
+
+Ordinamento tariffale AELS
+
 Dichiarazione
 
 Dichiarazione della Norvegia e della Svizzera
@@ -15581,10 +15619,4 @@ disoccupazione, le disposizioni di cui ai paragrafi 1.2 e 1.3 del protocollo 1, 
 mercato del lavoro di Norvegia e Svizzera prima dell’entrata in vigore dell’Accordo
 di emendamento della Convenzione istitutiva dell’AELS del 21 giugno 2001.
 
-293
-
-0.632.31
-
 294
-
-Ordinamento tariffale AELS
