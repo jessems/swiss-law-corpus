@@ -4,8 +4,8 @@ sr: "0.632.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1960/590_635_621"
 title: "Convention du 4 janvier 1960 instituant l'Association Européenne de Libre-Échange (AELE) (avec annexes, acte final et déclarations)"
 lang: "fr"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20120301-fr-pdf-a.pdf"
+version: "2012-03-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1960/590_635_621/20120322/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1960-590_635_621-20120322-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 14 décembre 20012
 Instrument de ratification déposé par la suisse le 12 avril 2002
 Entrée en vigueur le 1er juin 2002
 
-(Etat le 1er mars 2012)
+(Etat le 22 mars 2012)
 
 La République d’Islande,
 la Principauté de Liechtenstein,
@@ -2364,8 +2364,6 @@ ex
 3501.
 ex
 
-38
-
 10
 90
 90
@@ -2386,10 +2384,6 @@ Caséines, caséinates et autres dérivés des caséines; colles de caséine:
 – caséines
 – autres:
 – – caséinates et autres dérivés des caséines
-
-0.632.31
-
-AELE. Conv.
 
 Partie III
 No de position du
@@ -2431,21 +2425,6 @@ Produits de la minoterie; malt; amidons et fécules; inuline; gluten de froment
 Graines et fruits oléagineux; graines, semences et fruits divers; plantes
 industrielles ou médicinales; pailles et fourrages, à l’exclusion:
 – des graines de conifères à ensemencer(ex no 1209.99)
-– des algues (no 1212.20)
-Graisses de porc (y compris le saindoux) et graisses de volailles, autres que
-celles du no 0209 ou du no 1503
-Graisses des animaux des espèces bovine, ovine ou caprine, autres que celles
-du no 1503
-Stéarine solaire, huile de saindoux, oléo-stéarine, oléo-margarine et huile de
-suif, non émulsionnées, ni mélangées ni autrement préparées
-Autres graisses et huiles animales et leurs fractions, même raffinées, mais non
-chimiquement modifiées:
-– autres que l’huile de pied de bœuf importée pour usages techniques
-Graisses et huiles végétales et leurs fractions fixes, même raffinées, mais non
-chimiquement modifiées, à l’exclusion:
-– des huiles extraites des résidus d’olives à l’aide de produits chimiques,
-pour usages techniques (ex no 1510)
-– de l’huile de jojoba et ses fractions (no 1515.60)
 
 ex Chap. 4
 0504.
@@ -2461,6 +2440,15 @@ Chap. 10
 Chap. 11
 Chap. 12
 
+38
+
+0.632.31
+
+AELE. Conv.
+
+No de position du
+S.H.
+
 1501.
 1502.
 1503.
@@ -2468,13 +2456,6 @@ Chap. 12
 ex 1506
 1507. à
 1515.
-
-39
-
-0.632.31
-
-No de position du
-S.H.
 
 1516.
 
@@ -2498,26 +2479,24 @@ ex 1518
 ex 1603
 
 1701.
-1702.
-
-11
-19
-20
-30
-40
-60
-90
-ex
-
-90
-1703.
-
-40
-
-Régime tarifaire AELE
 
 Description des marchandises
 
+– des algues (no 1212.20)
+Graisses de porc (y compris le saindoux) et graisses de volailles, autres que
+celles du no 0209 ou du no 1503
+Graisses des animaux des espèces bovine, ovine ou caprine, autres que celles
+du no 1503
+Stéarine solaire, huile de saindoux, oléo-stéarine, oléo-margarine et huile de
+suif, non émulsionnées, ni mélangées ni autrement préparées
+Autres graisses et huiles animales et leurs fractions, même raffinées, mais non
+chimiquement modifiées:
+– autres que l’huile de pied de bœuf importée pour usages techniques
+Graisses et huiles végétales et leurs fractions fixes, même raffinées, mais non
+chimiquement modifiées, à l’exclusion:
+– des huiles extraites des résidus d’olives à l’aide de produits chimiques,
+pour usages techniques (ex no 1510)
+– de l’huile de jojoba et ses fractions (no 1515.60)
 Graisses et huiles animales ou végétales et leurs fractions, partiellement ou
 totalement hydrogénées, interestérifiées, réestérifiées ou élaïdinisées, même
 raffinées, mais non autrement préparées:
@@ -2550,33 +2529,27 @@ aquatiques
 c) jus de poissons
 Sucres de canne ou de betterave et saccharose chimiquement pur, à l’état
 solide
-Autres sucres, y compris le lactose, le maltose, le glucose et le fructose (lévulose) chimiquement purs, à l’état solide; sirops de sucres sans addition
-d’aromatisants ou de colorants; succédanés du miel, même mélangés de miel
-naturel; sucres et mélasses caramélisés:
-– lactose et sirop de lactose
-– – contenant en poids 99 % ou plus de lactose, exprimé en lactose anhydre
-calculé sur matière sèche
-– – autres
-– sucre et sirop d’érable
-– glucose et sirop de glucose, ne contenant pas de fructose ou contenant
-en poids à l’état sec moins de 20 % de fructose
-– glucose et sirop de glucose, contenant en poids à l’état sec de 20 %
-inclus à 50 % exclus de fructose, à l’exception du sucre inverti (ou
-interverti)
-– autre fructose et sirop de fructose, contenant en poids à l’état sec plus
-de 50 % de fructose, à l’exception du sucre inverti (ou interverti)
-– autres, y compris le sucre inverti (ou interverti) et les autres sucres et sirops
-de sucres contenant en poids à l’état sec 50 % de fructose:
-– – autres que le maltose chimiquement pur
-Mélasses résultant de l’extraction ou du raffinage du sucre
+
+39
 
 0.632.31
-
-AELE. Conv.
 
 No de position du
 S.H.
 
+1702.
+
+11
+19
+20
+30
+40
+60
+90
+ex
+
+90
+1703.
 1801.
 1802.
 1902.
@@ -2611,24 +2584,32 @@ ex
 2005.
 
 10
-20
-20
+
 40
 
-ex
-
-51
-59
-60
-70
-91
-99
-2006.
-2007.
-2008.
+Régime tarifaire AELE
 
 Description des marchandises
 
+Autres sucres, y compris le lactose, le maltose, le glucose et le fructose (lévulose) chimiquement purs, à l’état solide; sirops de sucres sans addition
+d’aromatisants ou de colorants; succédanés du miel, même mélangés de miel
+naturel; sucres et mélasses caramélisés:
+– lactose et sirop de lactose
+– – contenant en poids 99 % ou plus de lactose, exprimé en lactose anhydre
+calculé sur matière sèche
+– – autres
+– sucre et sirop d’érable
+– glucose et sirop de glucose, ne contenant pas de fructose ou contenant
+en poids à l’état sec moins de 20 % de fructose
+– glucose et sirop de glucose, contenant en poids à l’état sec de 20 %
+inclus à 50 % exclus de fructose, à l’exception du sucre inverti (ou
+interverti)
+– autre fructose et sirop de fructose, contenant en poids à l’état sec plus
+de 50 % de fructose, à l’exception du sucre inverti (ou interverti)
+– autres, y compris le sucre inverti (ou interverti) et les autres sucres et sirops
+de sucres contenant en poids à l’état sec 50 % de fructose:
+– – autres que le maltose chimiquement pur
+Mélasses résultant de l’extraction ou du raffinage du sucre
 Cacao en fèves et brisures de fèves, bruts ou torréfiés
 Coques, pellicules (pelures) et autres déchets de cacao
 Pâtes alimentaires, même cuites ou farcies (de viande ou d’autres substances)
@@ -2661,32 +2642,29 @@ acétique, congelés, autres que les produits du no 2006:
 Autres légumes préparés ou conservés autrement qu’au vinaigre ou à l’acide
 acétique, non congelés, autres que les produits du no 2006:
 – légumes homogénéisés
-– pommes de terre:
-– – autres que sous forme de farines, semoules ou flocons
-– pois (Pisum sativum)
-– haricots (Vigna spp., Phaseolus spp.):
-– – haricots en grains
-– – autres
-– asperges
-– olives
-– autres légumes et mélanges de légumes
-– – jets de bambou
-– – autres
-Légumes, fruits, écorces de fruits et autres parties de plantes, confits au sucre
-(égouttés, glacés ou cristallisés)
-Confitures, gelées, marmelades, purées et pâtes de fruits, obtenues par
-cuisson, avec ou sans addition de sucre ou d’autres édulcorants
-Fruits et autres parties comestibles de plantes, autrement préparés ou
-conservés, avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool,
-non dénommés ni compris ailleurs:
-– fruits à coques, arachides et autres graines, même mélangés entre eux:
-
-41
 
 0.632.31
 
+AELE. Conv.
+
 No de position du
 S.H.
+
+20
+20
+40
+
+ex
+
+51
+59
+60
+70
+91
+99
+2006.
+2007.
+2008.
 
 11
 11
@@ -2731,30 +2709,27 @@ ex
 2204.
 10
 
-ex
-
-21
-21
-
-ex
-
-29
-29
-30
-2206.
-2208.
-90
-90
-
-ex
-2209.
-
-42
-
-Régime tarifaire AELE
-
 Description des marchandises
 
+– pommes de terre:
+– – autres que sous forme de farines, semoules ou flocons
+– pois (Pisum sativum)
+– haricots (Vigna spp., Phaseolus spp.):
+– – haricots en grains
+– – autres
+– asperges
+– olives
+– autres légumes et mélanges de légumes
+– – jets de bambou
+– – autres
+Légumes, fruits, écorces de fruits et autres parties de plantes, confits au sucre
+(égouttés, glacés ou cristallisés)
+Confitures, gelées, marmelades, purées et pâtes de fruits, obtenues par
+cuisson, avec ou sans addition de sucre ou d’autres édulcorants
+Fruits et autres parties comestibles de plantes, autrement préparés ou
+conservés, avec ou sans addition de sucre ou d’autres édulcorants ou d’alcool,
+non dénommés ni compris ailleurs:
+– fruits à coques, arachides et autres graines, même mélangés entre eux:
 – – arachides:
 – – – autres que le beurre d’arachides
 – – autres, y compris les mélanges:
@@ -2788,6 +2763,51 @@ Préparations alimentaires non dénommées ni comprises ailleurs:
 Vins de raisins frais, y compris les vins enrichis en alcool; moûts de raisins
 autres que ceux du no 2009:
 – vins mousseux
+
+41
+
+0.632.31
+
+No de position du
+S.H.
+
+ex
+
+21
+21
+
+ex
+
+29
+29
+30
+2206.
+2208.
+90
+90
+
+ex
+2209.
+2302.
+2303.
+2304.
+2305.
+2306.
+2308.
+2309.
+ex
+2401.
+
+42
+
+10
+90
+90
+
+Régime tarifaire AELE
+
+Description des marchandises
+
 – autres vins; moûts de raisins dont la fermentation a été empêchée ou
 arrêtée par addition d’alcool:
 – – en récipients d’une contenance n’excédant pas 2 l:
@@ -2807,30 +2827,6 @@ de 80 % vol; eaux-de-vie, liqueurs et autres boissons spiritueuses:
 de moins de 80 % vol
 Vinaigres comestibles et succédanés de vinaigre comestibles obtenus à partir
 d’acide acétique
-
-0.632.31
-
-AELE. Conv.
-
-No de position du
-S.H.
-
-2302.
-2303.
-2304.
-2305.
-2306.
-2308.
-2309.
-ex
-2401.
-
-10
-90
-90
-
-Description des marchandises
-
 Sons, remoulages et autres résidus, même agglomérés sous forme de pellets,
 du criblage, de la mouture ou d’autres traitements des céréales ou des
 légumineuses
@@ -2853,11 +2849,9 @@ Préparations des types utilisés pour l’alimentation des animaux:
 – – autres que les solubles de poissons
 Tabacs bruts ou non fabriqués; déchets de tabac
 
-43
-
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Annexe D20
 
@@ -2952,8 +2946,6 @@ pâtes à tartiner laitières.
 
 20
 
-44
-
 23,64
 23,64
 22,39
@@ -2961,9 +2953,11 @@ pâtes à tartiner laitières.
 Mise à jour selon la D no 1/2008 du Conseil de l’AELE du 16 avril 2008, en vigueur pour
 la Suisse depuis le 1er août 2008 (RO 2008 4073).
 
+43
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 No du tarif norvégien
 
@@ -3066,6 +3060,10 @@ exempt
 
 21
 
+44
+
+Dans les limites d’un contingent tarifaire de 90 tonnes (pour l’année 2008).
+
 229 %
 10,59
 
@@ -3084,13 +3082,9 @@ exempt
 
 exempt
 
-Dans les limites d’un contingent tarifaire de 90 tonnes (pour l’année 2008).
-
-45
-
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 No du tarif norvégien
 
@@ -3197,8 +3191,6 @@ ex 1209. 19
 1209. 19 09 – – – autres (autres que graines de navets et
 rutabaga)
 
-46
-
 2,53
 1,07
 
@@ -3227,9 +3219,11 @@ exempt
 28,46
 26,66
 
+45
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 No du tarif norvégien
 
@@ -3337,6 +3331,8 @@ graisses ou d’huiles animales ou végétales ou de
 fractions de différentes graisses ou huiles du présent
 Chapitre, non dénommés ni compris ailleurs.
 
+46
+
 28,26
 17,28
 28,46
@@ -3358,11 +3354,9 @@ exempt
 exempt
 exempt
 
-47
-
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 No du tarif norvégien
 
@@ -3456,8 +3450,6 @@ concentrés ou à base de café:
 2101. 12 02 préparations à base de café
 3%
 
-48
-
 3,63
 exempt
 exempt
@@ -3479,9 +3471,11 @@ exempt
 
 exempt
 
+47
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 No du tarif norvégien
 
@@ -3556,6 +3550,8 @@ exempt
 2309. 90 80 – – – – pour animaux domestiques
 exempt
 
+48
+
 exempt
 
 exempt
@@ -3570,12 +3566,10 @@ exempt
 exempt
 exempt
 exempt
-
-49
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Tableau 3
 
@@ -3613,8 +3607,6 @@ ex
 42 10
 
 22
-
-50
 
 Chevaux, ânes, mulets et bardots, vivants:
 – chevaux:
@@ -3699,11 +3691,13 @@ l’Islande au Liechtenstein, aussi longtemps que le Traité d’union douanièr
 29 mars 1923 entre la Confédération suisse et la Principauté de Liechtenstein reste
 en vigueur (RS 0.631.112.514).
 
+49
+
 0.632.31
 
-AELE. Conv.
-
 No de tarif suisse
+
+Régime tarifaire AELE
 
 Désignation de la marchandise
 
@@ -3722,8 +3716,8 @@ ou mulassière, fraîches, réfrigérées ou congelées:
 (c. no 5)
 0406.
 Fromages et caillebotte, importés dans les limites 21.– à
-442.–
 d’un contingent tarifaire AELE de 90 tonnes23
+442.–
 0504.
 Boyaux, vessies et estomacs d’animaux, entiers ou
 en morceaux, autres que ceux de poissons, à l’état
@@ -3783,6 +3777,10 @@ imprégnés ou autrement préparés:
 
 23
 
+50
+
+Pour l’année 2008.
+
 concession
 
 MFN
@@ -3807,15 +3805,11 @@ exempt
 exempt
 exempt
 
-Pour l’année 2008.
-
-51
-
 0.632.31
 
-No de tarif suisse
+AELE. Conv.
 
-Régime tarifaire AELE
+No de tarif suisse
 
 Désignation de la marchandise
 
@@ -3897,8 +3891,6 @@ diamètre n’excédant pas 35 mm:
 10 40 – – – – du 16 mai au 29 mai
 – – – – du 30 mai au 15 mai:
 
-52
-
 concession
 
 exempt
@@ -3925,11 +3917,13 @@ exempt
 exempt
 exempt
 
+51
+
 0.632.31
 
-AELE. Conv.
-
 No de tarif suisse
+
+Régime tarifaire AELE
 
 Désignation de la marchandise
 
@@ -4006,6 +4000,8 @@ ex
 20 00 – – olives noires
 3.–
 
+52
+
 concession
 
 exempt
@@ -4029,13 +4025,11 @@ exempt
 
 exempt
 
-53
-
 0.632.31
 
-No de tarif suisse
+AELE. Conv.
 
-Régime tarifaire AELE
+No de tarif suisse
 
 Désignation de la marchandise
 
@@ -4077,8 +4071,6 @@ ex
 23 00
 24 00
 25 00
-
-54
 
 Légumes à cosse secs, écossés, même décortiqués ou
 cassés:
@@ -4175,11 +4167,13 @@ exempt
 exempt
 exempt
 
+53
+
 0.632.31
 
-AELE. Conv.
-
 No de tarif suisse
+
+Régime tarifaire AELE
 
 Désignation de la marchandise
 
@@ -4270,6 +4264,8 @@ techniques
 ex
 00 99 – – autres, pour usages techniques
 
+54
+
 concession
 
 exempt
@@ -4294,9 +4290,9 @@ exempt
 exempt
 exempt
 
-55
-
 0.632.31
+
+AELE. Conv.
 
 No de tarif suisse
 
@@ -4307,10 +4303,6 @@ No de tarif suisse
 10 10
 10 21
 10 29
-
-56
-
-Régime tarifaire AELE
 
 Désignation de la marchandise
 
@@ -4351,9 +4343,11 @@ exempt
 
 exempt
 
+55
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Annexe E
 
@@ -4404,12 +4398,13 @@ secteur à la présente annexe.
 aux dispositions de la présente annexe, les Etats membres s’engagent à en évaluer
 les conséquences.
 
-57
+56
 
 0.632.31
-Art. 5
 
-Régime tarifaire AELE
+AELE. Conv.
+
+Art. 5
 
 Comité des semences
 
@@ -4452,11 +4447,11 @@ sur leur territoire ou un Etat membre de leur territoire. Dans le cas des dérog
 de brève durée ou nécessitant une entrée en vigueur immédiate, une information a
 posteriori suffit.
 
-58
+57
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 2. En dérogation aux dispositions de l’art. 6, par. 1, un Etat membre peut décider
 d’interdire la mise dans le commerce sur son territoire de semences de variétés
@@ -4503,11 +4498,11 @@ Les Etats membres conviennent que les accords de reconnaissance mutuelle conclus
 par chaque Etat membre avec tout pays tiers ne peuvent, en aucun cas, créer des
 obligations pour l’autre Etat membre en termes d’acceptation des rapports, certificats, autorisations et marques délivrés par des organismes d’évaluation de la conformité de ce pays tiers, sauf accord formel entre les Etats membres.
 
-59
+58
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Annexe E – Appendice 1
 
@@ -4529,8 +4524,6 @@ Directive 70/457/CEE du Conseil, du 29 septembre 1970, concernant le catalogue c
 2. Textes d’application24
 
 24
-
-60
 
 –
 
@@ -4557,9 +4550,11 @@ certains systèmes de fermeture sont des «systèmes de fermetures non réutilis
 
 Le cas échéant, seulement en ce qui concerne les semences de céréales.
 
-AELE. Conv.
+59
 
 0.632.31
+
+Régime tarifaire AELE
 
 B. Dispositions de la Suisse:25
 –
@@ -4612,6 +4607,8 @@ Directive 69/208/CEE du Conseil, du 30 juin 1969, concernant la commercialisatio
 26
 27
 
+60
+
 Directive 75/502/CEE de la Commission, du 25 juillet 1975, limitant la
 commercialisation des semences de pâturin des prés (Poa pratensis L.) aux
 semences qui ont été officiellement certifiées «semences de base» ou «semences certifiées» (JO L 228, du 29.8.1975, p. 26).
@@ -4621,11 +4618,9 @@ Suisse.
 Le cas échéant, seulement en ce qui concerne les céréales.
 Le cas échéant, à l’exclusion des semences de céréales.
 
-61
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 –
 
@@ -4681,16 +4676,16 @@ Livre des semences du DFEP du 6 juin 1974, modifié en dernier lieu le
 C. Certificats exigés lors des importations:
 –
 
-62
-
 Les étiquettes officielles CE ou OCDE relatives aux emballages délivrés par
 les organismes définis à l’appendice 2 de la présente annexe ainsi que les
 bulletins oranges ou verts de l’ISTA ou un certificat d’analyse des semences
 analogue relatifs à chaque lot de semences.
 
+61
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Annexe E – Appendice 2
 
@@ -4725,12 +4720,11 @@ Dienst für Saat- und Pflanzgut
 FAL Reckenholz
 Zürich
 
-63
+62
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe E – Appendice 3
 
 Liste des pays tiers
@@ -4766,12 +4760,9 @@ Portugal
 Roumanie
 Slovaquie
 
-64
-
-AELE. Conv.
+63
 
 0.632.31
-
 Slovénie
 Afrique du Sud
 Espagne
@@ -4781,11 +4772,13 @@ Royaume-Uni
 Etats-Unis d’Amérique
 Uruguay
 
-65
+64
+
+Régime tarifaire AELE
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Annexe F
 
@@ -4834,13 +4827,12 @@ figurant à l’appendice 1.
 nationaux respectifs utilisés pour les produits biologiques en ce qui concerne tous les
 produits visés à l’art. 2 conformes aux actes juridiques de l’autre Etat membre figurant à l’appendice 1.
 
-66
+65
 
 0.632.31
-
-AELE. Conv.
-
 Art. 5
+
+Régime tarifaire AELE
 
 Etiquetage
 
@@ -4896,13 +4888,11 @@ en oeuvre.
 2. Le comité examine périodiquement l’évolution des actes juridiques respectifs des
 Etats membres dans les domaines couverts par la présente annexe. Il est en particulier responsable:
 
-67
+66
+
+AELE. Conv.
 
 0.632.31
-
-68
-
-Régime tarifaire AELE
 
 a)
 
@@ -4924,9 +4914,11 @@ d)
 
 de recommander au Conseil les modifications des appendices.
 
+67
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Annexe F – Appendice 1
 Dispositions réglementaires applicables dans les Etats de l’AELE parties
@@ -4960,23 +4952,24 @@ Exclusion du régime d’équivalence
 Produits suisses à base de composants produits dans le cadre de la conversion vers
 l’agriculture biologique.
 
+68
+
+AELE. Conv.
+
+0.632.31
+Annexe F – Appendice 2
+
+Modalités d’application
+–
+
+néant
+
 69
 
 0.632.31
 
 Régime tarifaire AELE
 
-Annexe F – Appendice 2
-Modalités d’application
-–
-
-70
-
-néant
-
-AELE. Conv.
-
-0.632.31
 Annexe G
 
 Mesures sanitaires et phytosanitaires
@@ -4987,14 +4980,13 @@ phytosanitaires de l’OMC28.
 
 28
 
+70
+
 RS 0.632.20 annexe 1A.4
 
-71
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe H
 
 Procédure de notification relative aux projets de
@@ -5041,11 +5033,11 @@ L’expression «spécification technique» recouvre également les méthodes et
 4. «Autre exigence»: une exigence, autre qu’une spécification technique, imposée à
 l’égard d’un produit pour des motifs de protection, notamment des consommateurs
 ou de l’environnement, et visant son cycle de vie après mise sur le marché, telle que
-72
-
-AELE. Conv.
+71
 
 0.632.31
+
+Régime tarifaire AELE
 
 ses conditions d’utilisation, de recyclage, de réemploi ou d’élimination lorsque ces
 conditions peuvent influencer de manière significative la composition ou la nature
@@ -5098,11 +5090,11 @@ norme nationale: norme qui est adoptée par un organisme national de normalisati
 relative aux services, y compris les dispositions administratives qui s’y appliquent,
 dont l’observation est obligatoire de jure ou de facto, pour la commercialisation, la
 prestation de services, l’établissement d’un opérateur de services ou l’utilisation
-73
+72
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 dans un Etat membre ou dans une partie importante de cet Etat membre, de même
 que, sous réserve de celles visées à l’art. 4, les dispositions législatives, réglementaires et administratives des Etats membres interdisant la fabrication, l’importation, la
@@ -5145,11 +5137,11 @@ Art. 2
 Conseil tout projet de règle technique, sauf s’il s’agit d’une simple transposition
 intégrale d’une norme internationale ou européenne, auquel cas une simple information quant à la norme concernée suffit. Ils adressent également au Conseil une notifi-
 
-74
-
-AELE. Conv.
+73
 
 0.632.31
+
+Régime tarifaire AELE
 
 cation concernant les raisons pour lesquelles l’établissement d’une telle règle technique est nécessaire, à moins que ces raisons ne ressortent déjà du projet,
 a)
@@ -5203,11 +5195,11 @@ d’établissement des prestataires de services et non sur le volet fiscal ou fi
 règle technique des observations dont cet Etat membre tiendra compte dans la mesure du possible lors de la mise au point ultérieure de la règle technique.
 3. Les Etats membres communiquent sans délai au Conseil le texte définitif d’une
 règle technique.
-75
+74
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 4. Les informations fournies au titre du présent article ne sont pas considérées
 comme confidentielles, sauf si l’Etat membre auteur de la notification demande
@@ -5250,19 +5242,18 @@ compte.
 6. Les ch. 1 et 2 ne sont pas applicables lorsqu’un Etat membre:
 a)
 
-76
-
 pour des raisons urgentes tenant à une situation grave et imprévisible qui a
 trait à la protection de la santé ou la sécurité des personnes et des animaux, à
 la préservation des végétaux et, pour les règles relatives aux services, à la sécurité, notamment la protection des mineurs, doit élaborer à très bref délai
 des règles techniques pour les arrêter et les mettre en vigueur aussitôt, sans
 qu’une consultation soit possible; ou
 
-AELE. Conv.
-
-b)
+75
 
 0.632.31
+b)
+
+Régime tarifaire AELE
 
 pour des raisons urgentes tenant à la protection de la sécurité et à l’intégrité
 du système financier, notamment la protection des déposants, des investisseurs et des assurés, doit immédiatement élaborer et mettre en vigueur des
@@ -5292,11 +5283,11 @@ correcte de la présente annexe.
 de la présente annexe.
 4. Le comité se réunit dans une composition particulière pour examiner les questions relatives aux services de la société de l’information.
 
-77
+76
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Annexe I29
 
@@ -5333,8 +5324,6 @@ Définitions
 
 29
 
-78
-
 –
 
 «Etats AELE parties à l’EEE», les Etats membres de l’Association européenne de libre-échange qui participent à l’Espace économique européen, à
@@ -5349,9 +5338,11 @@ Nouvelle teneur selon le ch. 2 de la D no 2/2009 du Conseil du 16 juin 2009
 (RO 2010 4063). Mise à jour selon le ch. 1 de la D no 01/2011 du Comité du
 31 mars 2011, en vigueur pour la Suisse depuis le 31 mars 2011 (RO 2011 2983).
 
+77
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 –
 
@@ -5396,17 +5387,18 @@ conclusion que leur législation respective était équivalente, la législation
 31
 32
 
+78
+
 RS 0.946.526.81, JO L 114, 30.4.2002, p. 369
 RO 2010 4003, JO L 147, 12.6.2010, p. 11
 S’agissant de la législation considérée comme équivalente, veuillez vous référer au par. 2
 de l’art. 1 de l’ARM CE-Suisse.
 
-79
-
 0.632.31
-Art. 533
 
-Régime tarifaire AELE
+AELE. Conv.
+
+Art. 533
 
 Origine
 
@@ -5453,17 +5445,16 @@ qu’un accord soit trouvé au sein du comité.
 33
 34
 
-80
-
 Tel que modifié par la décision no 1/2007 du comité institué par l’annexe I
 (23 avril 2007).
 http://www.efta.int/mra/recognised-cabs
 
+79
+
 0.632.31
-
-AELE. Conv.
-
 Art. 9
+
+Régime tarifaire AELE
 
 Application de l’annexe
 
@@ -5508,12 +5499,13 @@ information.
 4. Chaque Etat membre informe immédiatement les autres Etats membres des
 mesures de sauvegarde prises sur son territoire.
 
-81
+80
 
 0.632.31
-Art. 12
 
-Régime tarifaire AELE
+AELE. Conv.
+
+Art. 12
 
 Règlement des différends
 
@@ -5546,9 +5538,6 @@ Droits acquis
 
 Les Etats membres continuent de reconnaître les rapports, certificats, autorisations,
 marques de conformité et déclarations de conformité du fabricant délivrés conformément à la présente annexe dans la mesure où:
-
-82
-
 a)
 
 la demande d’engagement des travaux d’évaluation de la conformité a été
@@ -5561,9 +5550,12 @@ les rapports, certificats, autorisations, marques de conformité et déclaration
 de conformité du fabricant ont été délivrés avant que la suspension ou la
 dénonciation ne devienne effective.
 
-AELE. Conv.
+81
 
 0.632.31
+
+Régime tarifaire AELE
+
 Appendice 1
 
 Autorités de désignation35
@@ -5617,15 +5609,15 @@ Matériel électrique et compatibilité électromagnétique
 
 35
 
+82
+
 Le Gouvernement du Liechtenstein est habilité à nommer à une date ultérieure les
 organes nationaux spécifiques de l’administration qui seront responsables de la
 désignation des organismes d’évaluation de la conformité.
 
-83
-
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 1. Machines
 Etats AELE parties à l’EEE
@@ -5685,11 +5677,11 @@ Suisse:
 
 Swissmedic, Institut suisse des produits thérapeutiques
 
-84
+83
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 5. Appareils à gaz et chaudières
 Dispositions visées par l’art. 1, par. 1 (chaudières)
@@ -5753,11 +5745,11 @@ Suisse:
 
 Secrétariat d’Etat à l’économie (SECO)
 
-85
+84
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 7. Equipements terminaux de télécommunication
 Etats AELE parties à l’EEE
@@ -5796,8 +5788,6 @@ Norvège:
 
 Suisse:
 
-86
-
 Ministère des Affaires économiques
 Ministère des Transports et de la Communication
 Le Gouvernement du Liechtenstein
@@ -5810,9 +5800,11 @@ Office fédéral de la communication (OFCOM)
 (pour les aspects CEM des équipements terminaux
 de télé- et de radiocommunication)
 
+85
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 10. Engins et matériels de chantier
 Etats AELE parties à l’EEE
@@ -5872,11 +5864,11 @@ Suisse:
 
 Office fédéral des routes (OFROU)
 
-87
+86
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 13. Tracteurs agricoles ou forestiers
 Etats AELE parties à l’EEE
@@ -5932,11 +5924,11 @@ Institut de virologie et immunoprophylaxie
 (pour les produits immunobiologiques destinés à l’usage
 vétérinaire)
 
-88
+87
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 16. Produits de construction
 Etats AELE parties à l’EEE
@@ -5968,11 +5960,11 @@ Suisse:
 
 Secrétariat d’Etat à l’économie (SECO)
 
-89
+88
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Annexe J
 
@@ -6035,17 +6027,17 @@ internationales susmentionnées ou à de futures conventions concernant l’harm
 39
 40
 
-90
-
 RS 0.632.20, annexe 1C
 RS 0.232.04
 RS 0.231.15
 RS 0.231.171
 RS 0.232.121.4
 
+89
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 les activités des organisations internationales, telles que l’OMC et l’Organisation
 mondiale de la propriété intellectuelle (OMPI), et sur les relations des Etats membres avec des Etats tiers dans le domaine de la propriété intellectuelle.
@@ -6090,14 +6082,15 @@ Indications géographiques
 Les Etats membres assurent dans leurs lois nationales des moyens adéquats et effectifs de protection des indications géographiques, y compris les appellations d’origine, en ce qui concerne tous les produits et services.
 41
 
+90
+
 [RO 1977 1711]. Voir actuellement la conv. du 29 novembre 2000 (RS 0.232.142.2).
 
-91
-
 0.632.31
-Art. 6
 
-Régime tarifaire AELE
+AELE. Conv.
+
+Art. 6
 
 Acquisition et maintien des droits de propriété intellectuelle
 
@@ -6113,11 +6106,11 @@ Les Etats membres veillent à ce que leurs lois nationales comportent des dispos
 visant à faire respecter les droits de propriété intellectuelle d’un niveau identique à
 celui prévu par l’Accord ADPIC, notamment aux art. 41 à 61.
 
-92
+91
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Annexe K42
 
@@ -6173,16 +6166,17 @@ dispositions de l’art. 10 et conformément aux dispositions de l’appendice 1
 
 42
 
+92
+
 Mise à jour selon les mod. adoptées le 13 juillet 2004 (RO 2005 1525), le
 19 avril 2007 (RO 2007 4553, 2012 2373) et le 27 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2009 605).
 
-93
-
 0.632.31
-Art. 5
 
-Régime tarifaire AELE
+AELE. Conv.
+
+Art. 5
 
 Prestataire de services
 
@@ -6225,8 +6219,6 @@ mentionnés ci-dessous liés à la libre circulation des personnes:
 
 43
 
-94
-
 a)
 
 le droit à l’égalité de traitement avec les nationaux en ce qui concerne
@@ -6248,9 +6240,11 @@ le droit au séjour des membres de la famille, quelle que soit leur nationalité
 
 RS 0.632.231.422
 
+93
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 e)
 
@@ -6308,11 +6302,11 @@ des dispositions législatives, réglementaires et administratives des Etats mem
 concernant l’accès aux activités salariées et non salariées et l’exercice de celles-ci
 ainsi que la prestation de services.
 
-95
+94
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 II. Dispositions générales et finales
 Art. 10
@@ -6353,15 +6347,15 @@ la libre circulation des personnes, sont autorisés à exercer une activité éc
 44
 45
 
-96
-
 La période transitoire devrait expirer en même temps que la période correspondante dans
 l’accord entre la Suisse et la CE.
 RS 0.142.112.681
 
+95
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 sur le territoire des Etats membres. Ces derniers jouissent notamment de la mobilité
 géographique et professionnelle. Les titulaires d’un titre de séjour d’une durée
@@ -6408,11 +6402,11 @@ Comité sur la circulation des personnes
 de la gestion et de la bonne application de l’annexe. A cet effet, il formule des recommandations. Il peut constituer des groupes de travail sur la coordination des
 systèmes de sécurité sociale et sur la reconnaissance mutuelle des qualifications
 professionnelles.
-97
+96
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 2. Aux fins de la bonne exécution de la présente annexe, les Etats membres procèdent régulièrement à des échanges d’information et, à la demande d’un Etat membre,
 se consultent au sein du comité.
@@ -6455,11 +6449,11 @@ Relation avec les accords bilatéraux en matière de sécurité sociale
 Sauf disposition contraire découlant de l’appendice 2, les accords de sécurité sociale
 bilatéraux entre les Etats membres sont suspendus dès l’entrée en vigueur de la présente annexe, dans la mesure où la même matière est régie par la présente annexe.
 
-98
+97
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Art. 19
 
@@ -6494,11 +6488,11 @@ En cas de dénonciation ou de non-reconduction, les droits acquis par les partic
 ne sont pas touchés. Les Etats membres régleront d’un commun accord le sort des
 droits en cours d’acquisition.
 
-99
+98
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Annexe K – Appendice 1
 
@@ -6539,11 +6533,11 @@ Etat membre ou d’y rester après la fin d’un emploi d’une durée inférieu
 pour y chercher un emploi et y séjourner pendant un délai raisonnable, qui peut être
 de six mois qui leur permette de prendre connaissance des offres d’emplois correspondant à leurs qualifications professionnelles et de prendre, le cas échéant, les
 mesures nécessaires aux fins d’être engagés. Les chercheurs d’emploi ont le droit,
-100
+99
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 sur le territoire de l’Etat membre concerné, de recevoir la même assistance que celle
 que les bureaux d’emploi de cet Etat accordent à ses propres ressortissants. Ils peuvent être exclus de l’aide sociale pendant la durée de ce séjour.
@@ -6602,11 +6596,11 @@ personne visée au par. 1 ou qu’ils vivent sous son toit dans cet Etat.
 4. La validité du titre de séjour délivré à un membre de la famille est la même que
 celle de celui qui a été délivré à la personne dont il dépend.
 
-101
+100
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 5. Le conjoint et les enfants de moins de 21 ans ou à charge d’une personne ayant
 un droit de séjour, quelle que soit leur nationalité, ont le droit d’accéder à une activité économique.
@@ -6653,13 +6647,13 @@ une situation de chômage involontaire depuis plus de douze mois consécutifs.
 
 46
 
-102
-
 RS 0.142.112.681
+
+101
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 2. Le travailleur salarié qui occupe un emploi d’une durée supérieure à trois mois et
 inférieure à un an au service d’un employeur de l’Etat d’accueil reçoit un titre de
@@ -6706,11 +6700,11 @@ Mobilité professionnelle et géographique
 1. Les travailleurs salariés ont le droit à la mobilité professionnelle et géographique
 sur l’ensemble du territoire de l’Etat d’accueil.
 
-103
+102
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 2. La mobilité professionnelle comprend le changement d’employeur, d’emploi, de
 profession et le passage d’une activité salariée à une activité indépendante. La mobilité géographique comprend le changement de lieu de travail et de séjour.
@@ -6747,13 +6741,12 @@ sont tenues, et il bénéficie des avantages et priorités qui en découlent.
 Sa famille restée dans l’Etat de provenance est considérée, à cette fin, comme résidente de ladite région, dans la mesure où les travailleurs nationaux bénéficient d’une
 présomption analogue.
 
-104
+103
 
 0.632.31
-
-AELE. Conv.
-
 Art. 10
+
+Régime tarifaire AELE
 
 Emploi dans l’administration publique
 
@@ -6802,11 +6795,11 @@ produise la preuve aux autorités nationales compétentes qu’il exerce ou veut
 une activité indépendante. Il est prolongé pour cinq ans au moins pour autant que le
 frontalier produise la preuve qu’il exerce une activité indépendante.
 
-105
+104
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 3. Le titre spécifique est valable pour l’ensemble du territoire de l’Etat qui l’a délivré.
 Art. 13
@@ -6851,11 +6844,11 @@ i) les ressortissants des Etats membres qui sont des prestataires de services et
 ii) les travailleurs salariés, indépendamment de leur nationalité, d’un prestataire de services intégrés dans le marché régulier du travail d’un Etat
 membre et qui sont détachés pour la prestation d’un service sur le territoire d’un autre Etat membre, sans préjudice de l’art. 1.
 
-106
-
-AELE. Conv.
+105
 
 0.632.31
+
+Régime tarifaire AELE
 
 Art. 17
 Les dispositions de l’art. 16 du présent appendice s’appliquent à des sociétés qui
@@ -6896,11 +6889,11 @@ Art. 21
 appendice, les activités participant, même à titre occasionnel, à l’exercice de
 l’autorité publique dans l’Etat membre concerné.
 
-107
+106
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 2. Les dispositions des art. 16 et 18 du présent appendice, ainsi que les mesures
 prises en vertu de celles-ci ne préjugent pas de l’applicabilité des dispositions législatives, réglementaires et administratives prévoyant l’application de conditions de
@@ -6948,16 +6941,15 @@ d’autres dispositions de l’annexe reçoit un titre de séjour d’une durée
 moins, à condition qu’elle prouve aux autorités nationales compétentes qu’elle dispose pour elle-même et les membres de sa famille:
 a)
 
-108
-
 de moyens financiers suffisants pour ne devoir faire appel à l’aide sociale
 pendant leur séjour;
 
-AELE. Conv.
-
-b)
+107
 
 0.632.31
+b)
+
+Régime tarifaire AELE
 
 d’une assurance-maladie couvrant l’ensemble des risques47.
 
@@ -6992,14 +6984,14 @@ conditions prévues au par. 1.
 
 47
 
+108
+
 En Suisse, la couverture de l’assurance-maladie pour les personnes qui n’y élisent pas
 domicile doit comprendre aussi des prestations en matière d’accident et de maternité.
 
-109
-
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 VI. Acquisitions immobilières
 Art. 24
@@ -7044,11 +7036,11 @@ preuve qu’il peut exercer une activité économique. Un nouveau titre de séjo
 délivré pour autant que le travailleur salarié produise la preuve qu’il peut exercer
 une activité économique et que les limites quantitatives prévues à l’art. 10 de
 
-110
+109
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 l’annexe ne soient pas atteintes. Il n’y a pas d’obligation de quitter le pays entre
 deux contrats de travail conformément à l’art. 23 du présent appendice.
@@ -7097,14 +7089,14 @@ produise aux autorités nationales compétentes la preuve qu’il peut exercer u
 
 48
 
+110
+
 Ils ne sont pas soumis à la priorité des travailleurs indigènes, ni au contrôle du respect des
 conditions de travail et de salaire dans la branche et le lieu.
 
-111
-
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 3. Les jeunes qui ont quitté le territoire d’un Etat membre après y avoir séjourné au
 moins cinq ans avant l’âge de 21 ans auront le droit pendant un délai de quatre ans
@@ -7147,13 +7139,12 @@ preuve.
 3. Le titre spécifique est valable pour l’ensemble de la zone frontalière de l’Etat qui
 l’a délivré.
 
-112
+111
 
 0.632.31
-
-AELE. Conv.
-
 Art. 32
+
+Régime tarifaire AELE
 
 Droit au retour des indépendants
 
@@ -7179,12 +7170,11 @@ Suisse ou des ses Etats limitrophes. Les titres de séjour (pour les frontaliers
 spécifiques) préalables d’une durée de six mois ne donnent un droit qu’à la mobilité
 géographique.
 
-113
+112
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe K – Appendice 2
 
 Coordination des systèmes de sécurité sociale
@@ -7217,15 +7207,15 @@ sous réserve des conditions prévues au protocole 3 du présent appendice.
 
 49
 
-114
-
 RS 0.142.112.681
+
+113
 
 0.632.31
 
-AELE. Conv.
-
 Section A
+
+Régime tarifaire AELE
 
 Actes auxquels il est fait référence
 
@@ -7247,6 +7237,8 @@ aux membres de leur famille qui se déplacent à l’intérieur de la Communaut�
 règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
 no 1408/71;
 50
+
+114
 
 Les principes de la totalisation des droits aux allocations de chômage et de leur
 réalisation dans l’Etat du dernier emploi sont applicables indépendamment de la durée de
@@ -7280,11 +7272,9 @@ dispose des meilleures chances de réinsertion professionnelle, dans l’Etat de
 travail. Il réalise ses droits aux allocations de chômage dans l’Etat où il se met à la
 disposition du marché du travail.
 
-115
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 398 R 1223: Règlement (CE) no 1223/98 du Conseil, du 4 juin 1998 (JO L 168 du
 13.6.1998, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
@@ -7322,11 +7312,11 @@ salariés, aux travailleurs non salariés et aux membres de leur famille qui se 
 à l’intérieur de la Communauté, et le Règlement (CEE) no 574/72 du Conseil prévoyant la procédure d’exécution du règlement (CEE) no 1408/71, en ce qui concerne
 l’alignement des droits et la simplification des procédures.
 
-116
-
-AELE. Conv.
+115
 
 0.632.31
+
+Régime tarifaire AELE
 
 Aux fins de la présente convention, les dispositions du règlement sont appliquées
 avec les adaptations suivantes:
@@ -7369,13 +7359,13 @@ conjoint ou un enfant âgé de moins de 25 ans.
 
 51
 
+116
+
 RS 831.10
 
-117
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 ZB. Liechtenstein
 Pour déterminer le droit aux prestations en nature en application des dispositions du
@@ -7412,12 +7402,11 @@ b)
 
 Les allocations forfaitaires d’adoption en application de la loi sur l’assurance
 nationale.
-
-118
-
-AELE. Conv.
+117
 
 0.632.31
+
+Régime tarifaire AELE
 
 ZD. Suisse
 Les allocations de naissance et les allocations d’adoption en application des législations cantonales pertinentes sur les prestations familiales (Fribourg, Genève, Jura,
@@ -7461,16 +7450,17 @@ modifiée le 12 novembre 1992).
 ZC. Norvège
 a)
 
+118
+
 Les allocations de base et prestations de soins, conformément aux art. 6–1 à
 6–8 de la loi no 19 du 28 février 1997 sur le régime national de sécurité sociale, destinées à couvrir des dépenses supplémentaires ou à fournir des
 soins particuliers, des soins de santé ou des services d’aide à domicile à la
 suite d’une invalidité sauf lorsque le bénéficiaire reçoit du régime national
 de sécurité sociale une pension de vieillesse, de survivants ou d’invalidité.
-119
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 b)
 
@@ -7520,8 +7510,6 @@ Sans objet.
 54
 55
 
-120
-
 [RO 1965 541, 1971 32, 1972 2537 ch. III, 1974 1589, 1978 391 ch. II 2, 1985 2017,
 1986 699, 1996 2466 annexe ch. 4, 1997 2952, 2000 2687, 2002 685 ch. I 5 701 ch. I 6
 3371 annexe ch. 9 3453, 2003 3837 annexe ch. 4, 2006 979 art. 2 ch. 8, 2007 5259 ch. IV.
@@ -7530,9 +7518,11 @@ RS 831.20
 RS 831.10
 RS 831.20
 
-AELE. Conv.
+119
 
 0.632.31
+
+Régime tarifaire AELE
 
 110. Liechtenstein-Suisse
 a)
@@ -7576,6 +7566,8 @@ a)
 62
 63
 
+120
+
 L’art. 4 de la convention de sécurité sociale61 du 8 mars 1989 modifiée par
 les conventions complémentaires no 162 du 9 février 1996 et no 263 du 29 no-
 
@@ -7588,11 +7580,9 @@ RS 0.831.109.514.1
 RS 0.831.109.514.11
 RS 0.831.109.514.13
 
-121
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 vembre 2000 en ce qui concerne le paiement de prestations en espèces à des
 personnes résidant dans un Etat tiers;
@@ -7627,14 +7617,14 @@ Toutes les demandes concernant les pensions de vieillesse de base et complément
 64
 65
 
-122
-
 RS 0.837.951.4
 RS 0.831.109.598.1
 
-AELE. Conv.
+121
 
 0.632.31
+
+Régime tarifaire AELE
 
 ZB. Liechtenstein
 Toutes les demandes de pensions ordinaires au titre d’assurances vieillesse, survivants et invalidité ainsi qu’au titre du régime professionnel de pensions de vieillesse,
@@ -7663,9 +7653,6 @@ réalisation du risque et l’âge d’admission à la pension (période future)
 d’assurance accomplies sous la législation d’un autre Etat auquel s’applique ce règlement sont prises en considération pour répondre aux exigences concernant la période future comme s’il s’agissait de périodes d’assurance accomplies en Islande.
 2. Toute personne couverte par un régime spécial des fonctionnaires qui réside en
 Islande et
-
-66
-
 a.
 
 qui n’est pas soumise aux dispositions du titre III, chap. 1, sections 2 à 7, et
@@ -7674,13 +7661,15 @@ b.
 
 qui n’a pas droit à une pension islandaise,
 
+66
+
+122
+
 RS 831.40
 
-123
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 sera obligée de payer les frais résultant des prestations en nature qui sont octroyées à
 lui ou aux membres de sa famille en Islande, si ces prestations en nature sont couvertes par le régime spécial concerné et/ou par le régime d’assurance personnel qui
@@ -7721,11 +7710,11 @@ la suite d’un accident ou d’une maladie, tant qu’il demeure au Liechtenste
 il est invité à verser des contributions sur la même base qu’une personne
 n’exerçant pas d’activité lucrative.
 
-124
-
-AELE. Conv.
+123
 
 0.632.31
+
+Régime tarifaire AELE
 
 ZC. Norvège
 1. Les dispositions transitoires de la législation norvégienne prévoyant une réduction de la période d’assurance exigée pour le versement d’une pension supplémentaire complète aux personnes nées avant 1937 sont applicables aux personnes couvertes par le règlement, pour autant qu’elles aient résidé en Norvège ou aient exercé
@@ -7764,14 +7753,14 @@ ans.
 67
 68
 
+124
+
 RS 831.10
 RS 831.20
 
-125
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 2. Lorsqu’une personne cesse d’être assurée à l’assurance-vieillesse, survivants et
 invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans,
@@ -7818,11 +7807,11 @@ l’invalidité, s’il a dû renoncer à son activité lucrative en Suisse suit
 à une maladie et si l’invalidité a été constatée dans ce pays; il est tenu de payer des
 cotisations à l’assurance-vieillesse, survivants et invalidité comme s’il était domicilié en Suisse.
 
-126
-
-AELE. Conv.
+125
 
 0.632.31
+
+Régime tarifaire AELE
 
 8. Lorsqu’une personne qui exerçait en Suisse une activité lucrative salariée ou non
 salariée couvrant les besoins vitaux a dû cesser son activité suite à un accident ou
@@ -7854,11 +7843,11 @@ modifié et mis à jour par:
 397 R 118: Règlement (CE) no 118/97 du Conseil, du 2 décembre 1996 (JO L 28 du
 30.01.1997, p.1) portant modification et mise à jour du règlement (CEE) no 1408/71
 relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux
-127
+126
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur
 de la Communauté, et du règlement (CEE) no 574/72 fixant les modalités
@@ -7903,11 +7892,11 @@ règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurit�
 aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille
 qui se déplacent à l’intérieur de la Communauté (JO L 14 du 18.1.2001, p. 16).
 
-128
-
-AELE. Conv.
+127
 
 0.632.31
+
+Régime tarifaire AELE
 
 32002 R 0410: Règlement (CE) no 410/2002 de la Commission du 27.2.2002 modifiant le règlement (CEE) no 574/72 du Conseil fixant les modalités d’application du
 règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurité sociale
@@ -7943,11 +7932,11 @@ ZC. Norvège
 5. Justisdepartementet (Ministère de la Justice), Oslo
 6. Utenriksdepartementet (Ministère des Affaires étrangères) Oslo.
 
-129
+128
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 ZD. Suisse
 1. Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales,
@@ -7995,11 +7984,11 @@ les activités des caisses de pensions:
 La caisse de pensions à laquelle l’intéressé a cotisé.
 L’organe de liaison pour les caisses de pensions est le Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík
 
-130
-
-AELE. Conv.
+129
 
 0.632.31
+
+Régime tarifaire AELE
 
 4. Chômage:
 Vinnumálastofnun (Direction du Travail), Reykjavík
@@ -8062,11 +8051,11 @@ Amt für Volkswirtschaft (Office des affaires économiques)
 Liechtensteinische Familienausgleichskasse (caisse familiale de compensation du
 Liechtenstein)
 
-131
+130
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 ZC. Norvège
 1. Prestations de chômage:
@@ -8098,25 +8087,25 @@ a)
 
 69
 
-132
-
 Assurance-invalidité:
 i) Personnes résidant en Suisse:
 IV-Stelle – Office AI – Ufficio AI, du canton de résidence.
 
 RS 832.10
 
+131
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 ii)
-
-b)
 
 Personnes ne résidant pas en Suisse:
 IV-Stelle für Versicherte im Ausland, Genf – Office AI pour les assurés
 à l’étranger, Genève – Ufficio AI per gli assicurati all’estero, Ginevra.
+
+b)
 
 Prévoyance professionnelle:
 Caisse de pension à laquelle est affilié le dernier employeur.
@@ -8175,12 +8164,14 @@ i) Travailleurs salariés:
 Familienausgleichskasse – Caisse de compensation familiale – Cassa di
 compensazione familiale, à laquelle est affilié le travailleur salarié, ou
 l’employeur.
-133
+
+132
 
 0.632.31
-ii)
 
-Régime tarifaire AELE
+AELE. Conv.
+
+ii)
 
 Travailleurs non salariés:
 L’institution désignée par le canton.»
@@ -8231,13 +8222,13 @@ Liechtensteinische Invalidenversicherung (assurance invalidité du Liechtenstein
 
 b)
 
-134
-
 Régime professionnel:
 
-AELE. Conv.
+133
 
 0.632.31
+
+Régime tarifaire AELE
 
 FMA Finanzmarktaufsicht Liechtenstein (Autorité de surveillance du marché financier du Liechtenstein)
 c)
@@ -8275,12 +8266,13 @@ a)
 Assurance-invalidité:
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
 
-135
+134
 
-0.632.31
+AELE. Conv.
+
 b)
 
-Régime tarifaire AELE
+0.632.31
 
 Prévoyance professionnelle:
 Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
@@ -8330,11 +8322,11 @@ b)
 Prestations pour enfants et prestations supplémentaires pour enfant:
 Ríkisskattstjóri (directeur des contributions), Reykjavík
 
-136
-
-AELE. Conv.
+135
 
 0.632.31
+
+Régime tarifaire AELE
 
 ZB. Liechtenstein
 1. Maladie, maternité, accidents du travail et maladies professionnelles:
@@ -8379,11 +8371,11 @@ Arbeidsdirektoratet (office du travail), Oslo
 2. Dans tous les autres cas:
 Rikstrygdeverket (administration nationale des assurances), Oslo.
 
-137
+136
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 ZD. Suisse
 1. Maladie et maternité:
@@ -8431,11 +8423,11 @@ de l’art. 63, par. 3, et de l’art. 70, par. 3, du règlement (dépenses pour
 en nature servies en cas de la maladie, de maternité, d’accident du travail et de maladie professionnelle, ainsi que pour les prestations de chômage) et au titre de l’art.
 105, par. 2, du règlement d’application (dépenses pour frais de contrôle administratif
 et médical).
-138
-
-AELE. Conv.
+137
 
 0.632.31
+
+Régime tarifaire AELE
 
 108. Islande-Suisse
 Sans objet.
@@ -8464,11 +8456,11 @@ Sparebanken NOR (Union de banques de Norvège), Oslo.
 ZD. Suisse
 UBS S.A., Genf – Genève – Ginevra – Geneva.»
 
-139
+138
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 8. L’annexe 8 est complétée par le texte suivant, à la fin du point A (a):
 «L’Islande et le Liechtenstein
@@ -8505,11 +8497,11 @@ Heilbrigðis- og tryggingamálaráðuneytið (ministère de la santé et de la s
 3. Aux fins de l’application des chap. 1, 2, 3, 4, 5 et 8 du titre III du règlement et
 des dispositions liées à ces dispositions dans le règlement d’application:
 Tryggingastofnun ríkisins (Administration des assurances sociales), Reykjavík.
-140
-
-AELE. Conv.
+139
 
 0.632.31
+
+Régime tarifaire AELE
 
 4. Aux fins de l’application du chap. 6 du titre III du règlement et des dispositions
 liées à ces dispositions dans le règlement d’application:
@@ -8555,11 +8547,11 @@ Amt für Gesundheit (Office de la santé).
 7. Pour l’application de l’art. 113, par. 2, du règlement d’application:
 Amt für Gesundheit (Office de la santé).
 
-141
+140
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 ZC. Norvège
 1. Pour l’application de l’art. 14, par. 1, sous a) et b) du règlement, de l’art. 11,
@@ -8600,11 +8592,11 @@ social à Stavanger.
 et 105, par. 1, du règlement d’application:
 Rikstrygdeverket (administration nationale des assurances), Oslo
 
-142
-
-AELE. Conv.
+141
 
 0.632.31
+
+Régime tarifaire AELE
 
 9. Pour l’application des autres dispositions des chap. 1, 2, 3, 4, 5, 7 et 8, du titre
 III, du règlement et des dispositions y relatives du règlement d’application:
@@ -8652,18 +8644,19 @@ Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances soci
 2. Pour l’application de l’art. 11bis, par. 1, du règlement d’application:
 a)
 
+142
+
 en relation avec l’art. 14bis, par. 1, et l’art. 14ter, par. 2, du règlement:
 Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung –
 Caisse de compensation de l’assurance-vieillesse, survivants et invalidité –
 Cassa di compensazione dell’assicurazione vecchiaia, superstiti e invalidità
 – compétente;
 
-143
+AELE. Conv.
 
-0.632.31
 b)
 
-Régime tarifaire AELE
+0.632.31
 
 en relation avec l’art. 17 du règlement:
 Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
@@ -8715,11 +8708,11 @@ en relation avec l’art. 62, par. 1, du règlement d’application:
 Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale Suisse
 d’assurance en cas d’accidents, Lucerne – Istituto nazionale svizzero di assicurazione contro gli infortuni, Lucerna.»
 
-144
-
-AELE. Conv.
+143
 
 0.632.31
+
+Régime tarifaire AELE
 
 11. l’annexe 11 est complétée par le texte suivant:
 «ZA. Islande
@@ -8734,11 +8727,11 @@ Néant.»
 25.7.1998 p.46) relative à la sauvegarde des droits à pension complémentaire des
 travailleurs salariés et non salariés qui se déplacent à l’intérieur de la Communauté.
 
-145
+144
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 Section B
 Actes que les parties contractantes prennent en considération
@@ -8804,11 +8797,11 @@ de l’art. 16, par. 1 et 2, du règlement (CEE) no 1408/71 du Conseil relatif a
 membres du personnel de service des missions diplomatiques ou postes
 consulaires (JO no C 86 du 20.7.1974, p. 7).
 
-146
-
-AELE. Conv.
+145
 
 0.632.31
+
+Régime tarifaire AELE
 
 4.10 374 Y 0720(07): Décision no 91, du 12 juillet 1973, concernant l’interprétation de l’art. 46, par. 3, du règlement (CEE) no 1408/71 du Conseil relatif
 à la liquidation des prestations dues au titre du par. 1
@@ -8846,11 +8839,11 @@ Liechtensteinische Alters-, Hinterlassenen- und Invalidenversicherung
 Norvège
 Rikstrygdeverket (Administration nationale des assurances), Oslo.
 
-147
+146
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Suisse
 Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
@@ -8891,11 +8884,11 @@ Euro 500 pour l’institution du lieu de résidence en Islande, au Liechtenstein
 législation d’autres Etats membres pour l’acquisition, le maintien ou le
 recouvrement du droit à prestations (JO C 64 du 9.3.1988, p. 7).
 
-148
+147
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Aux fins de la présente convention, la décision est adaptée comme suit:
 L’annexe est complétée par le texte suivant:
@@ -8939,11 +8932,11 @@ le point 3 n’est pas applicable.
 4.34 391 D 0140: Décision no 144, du 9 avril 1990, concernant les modèles de formulaires nécessaires à l’application des règlements (CEE) no 1408/ 71 et
 (CEE) no 574/72 du Conseil (E 401-E 410 F) (JO L 71 du 18.3.1991, p. 1).
 
-149
+148
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 4.35 391 D 0425: Décision no 147, du 11 octobre 1990, concernant l’application de
 l’art. 76 du règlement (CEE) no 1408/71 (JO L 235 du 23.8.1991, p. 21) modifiée par: 395 D 2353: Décision no 155, du 6 juillet 1994 (E 401 à 411) (JO L
@@ -8974,11 +8967,11 @@ Genève – Cassa svizzera di compensazione, Ginevra.»
 l’art. 10bis du règlement (CEE) no 1408/71 et de l’art. 2 du règlement (CEE)
 no 1247/92 (JO L 244 du 19.9.1994, p. 1).
 
-150
+149
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Aux fins de la présente convention, la décision est adaptée comme suit:
 L’annexe est complétée par le texte suivant:
@@ -9039,11 +9032,11 @@ sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.»
 formulaires nécessaires à l’application des règlements (CEE) no 1408/71et
 (CEE) no 574/72 (E 001, E 103 – E 127) (JO L 244 du 19.9.1994, p. 22).
 
-151
+150
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 4.40 394 D 0605: Décision no 154, du 8 février 1994, concernant les modèles de
 formulaires nécessaires à l’application des règlements (CEE) no 1408/71et
@@ -9085,11 +9078,11 @@ règlement (CEE) no 1408/71 (JO L 195 du 11.7.1998, p. 35).
 apporter aux formulaires E 121 et E 127 et la suppression du formulaire
 E 122 (JO L 195 du 11.7.1998, p. 37).
 
-152
-
-AELE. Conv.
+151
 
 0.632.31
+
+Régime tarifaire AELE
 
 4.54 398 D 0444: Décision no 169 du 11 juin 1998 concernant les modes de
 fonctionnement et la composition de la commission technique pour le
@@ -9130,11 +9123,11 @@ no 574/72 du Conseil (E 128 et E 128 B) (JO L 302 du 1.12.2000, p. 65)
 l’art. 111, par. 1 et 2, du règlement (CEE) no 574/72 (JO L 302 du 1.12.2000,
 p. 71).
 
-153
+152
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 4.64 32002 D 0154: Décision no 179 du 18 avril 2000 concernant les modèles de
 formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
@@ -9178,11 +9171,11 @@ autre que l’Etat compétent ou de résidence (JO L 276, 27.10.2003, p. 1).
 4.75 32003 D 0752: Décision no 190 du 18 juin 2003 concernant les caractéristiques techniques de la carte européenne d’assurance maladie (JO L 276,
 27.10.2003, p. 4).
 
-154
-
-AELE. Conv.
+153
 
 0.632.31
+
+Régime tarifaire AELE
 
 Aux fins de la présente Convention, les dispositions de la Décision devront
 être lues avec l’adaptation suivante:
@@ -9221,11 +9214,11 @@ no 1408/71 en ce qui concerne les prestations relatives à la
 grossesse et à l’accouchement (JO L 160, 30.4.2004, p. 134), comme corrigée
 par JO L 212, 12.6.2004, p. 82.
 
-155
+154
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 4.81 32004 D 0482: Décision no 196 du 23 mars 2004 en application de l’art.
 22(1a) du règlement (CEE) no 1408/71 (JO L 160, 30.4.2004, p. 136), comme
@@ -9236,11 +9229,11 @@ et la suppression des modèles de formulaires nécessaires à l’application de
 règlements (CEE) no 1408/71 et 574/72 du Conseil (E110, E111, E111B,
 E113, E114, E119, E128, E128B) (JO L 259, 5.8.2004, p. 1).
 
-156
-
-AELE. Conv.
+155
 
 0.632.31
+
+Régime tarifaire AELE
 
 Section C
 Actes dont les Parties contractantes prennent acte
@@ -9316,11 +9309,12 @@ déplacent à l’intérieur de la Communauté (JO C 143 du 13.6.1981, p. 1).
 
 386 Y 0609(01): Mise à jour des déclarations des Etats membres prévues
 à l’art. 5 du règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif
-157
+
+156
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 à l’application des régimes de sécurité sociale aux travailleurs salariés et à leur
 famille qui se déplacent à l’intérieur de la Communauté (JO C 338 du
@@ -9357,11 +9351,11 @@ aux travailleurs non salariés et aux membres de leur famille qui se déplacent
 32003 H 0023: Recommandation no 23 du 29 octobre 2003 concernant le
 traitement des demandes de pensions (JO L 104, 8.4.2004, p.125).
 
-158
-
-AELE. Conv.
+157
 
 0.632.31
+
+Régime tarifaire AELE
 
 Protocole 1 à l’appendice 2
 Assurance-chômage
@@ -9405,15 +9399,15 @@ annuellement à la Suisse le nombre des bénéficiaires de prestations de chôma
 70
 71
 
+158
+
 RS 837.0
 Cotisations rétrocédées pour des travailleurs qui exerceront leur droit à l’assurancechômage en Suisse après avoir cotisé pendant six mois au moins – en plusieurs séjours –
 en l’espace de deux ans.
 
-159
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 2. L’art. 9 de l’Accord d’assurance-chômage entre la Confédération suisse et la
 Principauté de Liechtenstein du 15 janvier 197972 continue d’être appliqué.
@@ -9443,16 +9437,16 @@ après l’entrée en vigueur du présent appendice.
 74
 75
 
-160
-
 RS 0.837.951.4
 RS 831.10
 RS 831.20
 RS 831.42
 
-AELE. Conv.
+159
 
 0.632.31
+
+Régime tarifaire AELE
 
 Protocole 2 à l’appendice 2
 Les sections A et B sont applicables aux relations entre le Liechtenstein et la Suisse
@@ -9508,21 +9502,21 @@ soumis uniquement à la législation du Liechtenstein et de la Suisse.
 Un travailleur ou un indépendant au chômage complet qui remplit, au sens du par. 1
 de l’art. 69 du Règlement, les conditions pour l’ouverture d’un droit aux prestations
 
-161
+160
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 selon la législation d’un Etat et qui se rend dans l’autre Etat pour y chercher un emploi reçoit, en dérogation de la première phrase du par. 1 de l’art. 70 du Règlement,
 des prestations de l’institution compétente du premier Etat et doit se soumettre à ses
 prescriptions de contrôle.
 
-162
-
-AELE. Conv.
+161
 
 0.632.31
+
+Régime tarifaire AELE
 
 Protocole 3 à l’appendice 2
 Les sections A et B de l’appendice 2 sont applicables aux relations entre la Norvège
@@ -9540,11 +9534,11 @@ Rentes pour orphelin, exceptées celles de l’assurance en cas d’accidents ou
 maladies professionnels, si le travailleur salarié ou non-salarié décédé a été
 soumis uniquement à la législation de la Norvège et de la Suisse.
 
-163
+162
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Annexe K – Appendice 3
 
@@ -9588,14 +9582,14 @@ complète la directive 89/48/CEE (JO L 209 du 24.7.1992, p. 25), modifiée par:
 76
 77
 
-164
-
 FF 1992 IV 657
 RS 0.142.112.681
 
-AELE. Conv.
+163
 
 0.632.31
+
+Régime tarifaire AELE
 
 –
 
@@ -9647,17 +9641,17 @@ formation pour:
 – Technicien pour dentiste («tanntekniker»)
 Ces formations durent au moins quatorze années, inclus au moins cinq années de formation dans le cadre de cours structurés qui sont subdivisés en un
 apprentissage d’au moins trois années, en partie dans une entreprise et en
-partie dans une institution de la formation professionnelle, et un stage pro165
+partie dans une institution de la formation professionnelle, et un stage pro-
+
+164
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 fessionnel avec formation pratique, achevés par un examen de maîtrise concernant les compétences artisanales et conférant le droit de porter le titre de
 «Mester».»
 b)
-
-166
 
 Le titre «3. Secteur navigation» est complété par le texte suivant:
 i) Sous le sous-titre «a) Transports maritimes»:
@@ -9696,9 +9690,11 @@ Formation pour:
 ce qui représente une formation de neuf années d’enseignement primaire, suivi par un cours de base de deux années, complété par deux
 années de formation professionnelle spécialisée.»
 
-AELE. Conv.
+165
 
 0.632.31
+
+Régime tarifaire AELE
 
 ii)
 
@@ -9742,13 +9738,14 @@ d’apprentissage») qui aboutit au Certificat fédéral d’employé de commerc
 Après trois ans d’expérience pratique dans une entreprise avec une formation continue en cours d’emploi de quatre ans, le brevet fédéral de
 fiduciaire peut être acquis par l’examen professionnel.
 En général, la durée totale de cette formation se situe entre 16 et 19 ans.
-167
+
+166
 
 0.632.31
 
-–
+AELE. Conv.
 
-Régime tarifaire AELE
+–
 
 Prescriptions:
 La profession est réglementée par la législation nationale. Les candidats
@@ -9787,11 +9784,11 @@ activités énumérées à l’annexe A.
 En ce qui concerne la prestation de services:
 les ressortissants des Etats membres de la Communauté européenne et de l’AELE
 établis dans l’Espace économique européen,
-168
-
-AELE. Conv.
+167
 
 0.632.31
+
+Régime tarifaire AELE
 
 les sociétés constituées en vertu du droit d’un Etat membre de la Communauté
 européenne ou de l’AELE et ayant leur siège statutaire, leur administration centrale
@@ -9839,16 +9836,16 @@ l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1 du
 Aux fins du présent accord, la directive est adaptée comme suit:
 à l’art. 1, le par. 2, est complété par le texte suivant:
 
-169
+168
 
 0.632.31
+
+AELE. Conv.
 
 «En Islande:
 Au Liechtenstein:
 En Norvège:
 En Suisse:
-
-Régime tarifaire AELE
 
 «Lögmaður»,
 «Rechtsanwalt»,
@@ -9896,13 +9893,11 @@ titres (JO L 253 du 15.9.1998, p. 24).
 le système général de reconnaissance des qualifications professionnelles, et
 les directives 77/452/CEE, 77/453/CEE, 78/686/CEE, 78/687/CEE,
 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE, 85/384/CEE,
-85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil concernant les profes-
-
-170
+85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil concernant les profes169
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 sions d’infirmier responsable des soins généraux, de praticien de l’art dentaire, de vétérinaire, de sage-femme, d’architecte, de pharmacien et de médecin
 (JO L 206 du 31.7.2001, p. 1).
@@ -9925,9 +9920,6 @@ Pays
 Titre du diplôme
 
 Organisme qui délivre
-le diplôme
-
-Certificat qui accompagne
 le diplôme
 
 Islande
@@ -9964,6 +9956,11 @@ Eidgenössisches Arztdiplom
 Diploma federale di
 medico
 
+170
+
+Certificat qui accompagne
+le diplôme
+
 Certificate on the completed practical training
 issued by the competent
 authorities
@@ -9974,11 +9971,9 @@ Eidgenössisches Departement des Innern
 Dipartimento federale
 dell’interno
 
-171
-
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 II. Les titres de diplômes, certificats et autres titres de médecin spécialiste dans
 les Pays de l’AELE contenus dans le tableau suivant sont ajoutés dans
@@ -10044,14 +10039,15 @@ Pays
 
 Titre du diplôme
 
+Organisme qui
+délivre le diplôme
+
 Anesthésiologie
 Durée minimale de formation: 3 ans
 Islande
 Liechtenstein
 Norvège
 Suisse
-
-172
 
 Svæfinga- og gjörgæslulæknisfræði
 Anästhesiologie
@@ -10060,14 +10056,13 @@ Anesthésiologie
 Anästhesiologie
 Anestesiologia
 
-Organisme qui
-délivre le diplôme
+171
 
 0.632.31
 
-AELE. Conv.
-
 Pays
+
+Régime tarifaire AELE
 
 Titre du diplôme
 
@@ -10134,24 +10129,24 @@ Pays
 
 Titre du diplôme
 
-Organisme qui
-délivre le diplôme
-
 Médecine interne
 Durée minimale de formation: 5 ans
 Islande
 Liechtenstein
 Norvège
 
+172
+
 Lyflækningar
 Innere Medizin
 Indremedisin
 
-173
+Organisme qui
+délivre le diplôme
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Pays
 
@@ -10212,14 +10207,15 @@ Pays
 
 Titre du diplôme
 
+Organisme qui
+délivre le diplôme
+
 Pédiatrie
 Durée minimale de formation: 4 ans
 Islande
 Liechtenstein
 Norvège
 Suisse
-
-174
 
 Barnalækningar
 Kinderheilkunde
@@ -10228,14 +10224,13 @@ Pédiatrie
 Kinder- und Jugendmedizin
 Pediatria
 
-Organisme qui
-délivre le diplôme
+173
 
 0.632.31
 
-AELE. Conv.
-
 Pays
+
+Régime tarifaire AELE
 
 Titre du diplôme
 
@@ -10281,15 +10276,14 @@ Pays
 
 Titre du diplôme
 
-Organisme qui
-délivre le diplôme
-
 Orthopédie
 Durée minimale de formation: 5 ans
 Islande
 Liechtenstein
 Norvège
 Suisse
+
+174
 
 Bæklunarskurðlækningar
 Orthopädische Chirurgie
@@ -10299,13 +10293,14 @@ locomoteur
 Orthopädische Chirurgie und Traumatologie des Bewegungsapparates
 Chirurgia ortopedica e traumatologia del sistema motorio
 
-175
+Organisme qui
+délivre le diplôme
 
 0.632.31
 
-Pays
+AELE. Conv.
 
-Régime tarifaire AELE
+Pays
 
 Titre du diplôme
 
@@ -10372,24 +10367,24 @@ Pays
 
 Titre du diplôme
 
+Organisme qui
+délivre le diplôme
+
 Radiodiagnostic
 Durée minimale de formation: 4 ans
 Islande
 Liechtenstein
 Norvège
 
-176
-
 Geislagreining
 Medizinische Radiologie/Radiodiagnostik
 Radiologi
 
-Organisme qui
-délivre le diplôme
+175
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Pays
 
@@ -10445,9 +10440,6 @@ Titre du diplôme
 
 Medisinsk mikrobiologi
 
-Organisme qui
-délivre le diplôme
-
 Chimie biologique
 Durée minimale de formation: 4 ans
 Islande
@@ -10455,16 +10447,19 @@ Liechtenstein
 Norvège
 Suisse
 
+176
+
 Klínísk lífefnafræði
 Medisinsk biokjemi
 
-177
+Organisme qui
+délivre le diplôme
 
 0.632.31
 
-Pays
+AELE. Conv.
 
-Régime tarifaire AELE
+Pays
 
 Titre du diplôme
 
@@ -10528,24 +10523,24 @@ Pays
 
 Titre du diplôme
 
+Organisme qui
+délivre le diplôme
+
 Chirurgie pédiatrique
 Durée minimale de formation: 5 ans
 Islande
 Liechtenstein
 Norvège
 
-178
-
 Barnaskurðlækningar
 Kinderchirurgie
 Barnekirurgi
 
-Organisme qui
-délivre le diplôme
+177
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Pays
 
@@ -10603,15 +10598,14 @@ Pays
 
 Titre du diplôme
 
-Organisme qui
-délivre le diplôme
-
 Gastro-entérologie
 Durée minimale de formation: 4 ans
 Islande
 Liechtenstein
 Norvège
 Suisse
+
+178
 
 Meltingarlækningar
 Gastroenterologie
@@ -10620,13 +10614,14 @@ Gastro-entérologie
 Gastroenterologie
 Gastroenterologia
 
-179
+Organisme qui
+délivre le diplôme
 
 0.632.31
 
-Pays
+AELE. Conv.
 
-Régime tarifaire AELE
+Pays
 
 Titre du diplôme
 
@@ -10693,24 +10688,24 @@ Pays
 
 Titre du diplôme
 
+Organisme qui
+délivre le diplôme
+
 Médecine physique et de réadaptation
 Durée minimale de formation: 3 ans
 Islande
 Liechtenstein
 Norvège
 
-180
-
 Orku- og endurhæfingarlækningar
 Physikalische Medizin und Rehabilitation
 Fysikalsk medisin og rehabilitering
 
-Organisme qui
-délivre le diplôme
+179
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Pays
 
@@ -10766,9 +10761,6 @@ Pays
 
 Titre du diplôme
 
-Organisme qui
-délivre le diplôme
-
 Médecine tropicale
 Durée minimale de formation: 4 ans
 Islande
@@ -10776,18 +10768,21 @@ Liechtenstein
 Norvège
 Suisse
 
+180
+
 Tropenmedizin
 Médecine tropicale et médecine des voyages
 Tropen- und Reisemedizin
 Medicina tropicale e medicina di viaggio
 
-181
+Organisme qui
+délivre le diplôme
 
 0.632.31
 
-Pays
+AELE. Conv.
 
-Régime tarifaire AELE
+Pays
 
 Titre du diplôme
 
@@ -10851,6 +10846,9 @@ Pays
 
 Titre du diplôme
 
+Organisme qui
+délivre le diplôme
+
 Maladies contagieuses
 Durée minimale de formation: 4 ans
 Islande
@@ -10858,20 +10856,17 @@ Liechtenstein
 Norvège
 Suisse
 
-182
-
 Smitsjúkdómar
 Infektiologie
 Infeksjonssykdommer
 
-Organisme qui
-délivre le diplôme
+181
 
 0.632.31
 
-AELE. Conv.
-
 Pays
+
+Régime tarifaire AELE
 
 Titre du diplôme
 
@@ -10940,20 +10935,22 @@ Pays
 
 Titre du diplôme
 
-Organisme qui
-délivre le diplôme
-
 Allergologie
 Durée minimale de formation: 3 ans
 Islande
 Liechtenstein
 
+182
+
 Ofnæmislækningar
 Allergologie und klinische Immunologie
 
-183
+Organisme qui
+délivre le diplôme
 
 0.632.31
+
+AELE. Conv.
 
 Pays
 
@@ -10961,8 +10958,6 @@ Norvège
 Suisse
 
 Pays
-
-Régime tarifaire AELE
 
 Titre du diplôme
 
@@ -11012,6 +11007,9 @@ Pays
 
 Titre du diplôme
 
+Organisme qui
+délivre le diplôme
+
 Neurophysiologie clinique
 Durée minimale de formation: 4 ans
 Islande
@@ -11019,19 +11017,16 @@ Liechtenstein
 Norvège
 Suisse
 
-184
-
 Klínísk taugalífeðlisfræði
 Klinisk nevrofysiologi
 
-Organisme qui
-délivre le diplôme
+183
 
 0.632.31
 
-AELE. Conv.
-
 Pays
+
+Régime tarifaire AELE
 
 Titre du diplôme
 
@@ -11098,11 +11093,11 @@ les directives 77/452/CEE, 77/453/CEE, 78/686/CEE, 78/687/CEE,
 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil concernant les professions d’infirmier responsable des soins généraux, de praticien de l’art dentaire, de vétérinaire, de sage-femme, d’architecte, de pharmacien et de médecin
 (JO L 206 du 31.7.2001, p. 1).
 
-185
+184
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Aux fins du présent accord, la directive est adaptée comme suit:
 a)
@@ -11183,11 +11178,11 @@ riconosciuti dallo Stato
 les activités de l’infirmier responsable des soins généraux (JO L 176 du 15.7.1977,
 p. 8), modifiée par:
 
-186
-
-AELE. Conv.
+185
 
 0.632.31
+
+Régime tarifaire AELE
 
 –
 
@@ -11248,11 +11243,11 @@ les directives 77/452/CEE, 77/453/CEE, 78/686/CEE, 78/687/CEE,
 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil concernant les professions d’infirmier responsable des soins généraux, de praticien de l’art dentaire, de vétérinaire, de sage-femme, d’architecte, de pharmacien et de médecin
 (JO L 206 du 31.7.2001, p. 1).
 
-187
+186
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Aux fins du présent accord, la directive est adaptée comme suit:
 a)
@@ -11323,8 +11318,6 @@ Diploma federale di medicodentista
 
 c)
 
-188
-
 Certificat qui
 accompagne le
 diplôme
@@ -11333,9 +11326,11 @@ Les titres de diplômes, certificats et autres titres de praticien de l’art de
 spécialiste dans les Pays de l’AELE contenus dans le tableau suivant sont
 ajoutés dans l’Annexe B de la directive:
 
+187
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 1. Orthodontie
 Pays
@@ -11400,10 +11395,6 @@ dell’interno e Società
 Svizzera di Odontologia e
 Stomatologia
 
-Certificat qui
-accompagne le
-diplôme
-
 Islande
 Liechtenstein
 Norvège
@@ -11413,11 +11404,15 @@ Diplom für Oralchirurgie
 
 Diploma di chirurgia orale
 
-189
+188
+
+Certificat qui
+accompagne le
+diplôme
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 9. 378 L 0687: Directive 78/687/CEE du Conseil, du 25 juillet 1978, visant à la
 coordination des dispositions législatives, réglementaires et administratives concernant les activités du praticien de l’art dentaire (JO L 233 du 24.8.1978,
@@ -11480,11 +11475,11 @@ les directives 77/452/CEE, 77/453/CEE, 78/686/CEE, 78/687/CEE,
 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE, 85/384/CEE,
 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil concernant les professions d’infirmier responsable des soins généraux, de praticien de l’art dentai-
 
-190
+189
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 re, de vétérinaire, de sage-femme, d’architecte, de pharmacien et de médecin
 (JO L 206 du 31.7.2001, p. 1).
@@ -11556,11 +11551,13 @@ L 341 du 23.11.1989, p. 19).
 le système général de reconnaissance des qualifications professionnelles, et
 les directives 77/452/CEE, 77/453/CEE, 78/686/CEE, 78/687/CEE,
 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE, 85/384/CEE,
-85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil concernant les professions d’infirmier responsable des soins généraux, de praticien de l’art dentai191
+85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil concernant les professions d’infirmier responsable des soins généraux, de praticien de l’art dentai-
+
+190
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 re, de vétérinaire, de sage-femme, d’architecte, de pharmacien et de médecin
 (JO L 206 du 31.7.2001, p. 1).
@@ -11622,13 +11619,12 @@ En Suisse:
 «Hebamme»,
 «levatrice».».
 
-192
+191
 
 0.632.31
-
-AELE. Conv.
-
 b)
+
+Régime tarifaire AELE
 
 Les titres de diplômes, certificats et autres titres de sage-femme dans les
 Pays de l’AELE contenus dans le tableau suivant sont ajoutés dans l’Annexe
@@ -11708,12 +11704,13 @@ la coordination des dispositions législatives, réglementaires et administrativ
 concernant certaines activités du domaine de la pharmacie (JO L 253 du 24.9.1985,
 p. 34), modifié par:
 
-193
+192
 
 0.632.31
-–
 
-Régime tarifaire AELE
+AELE. Conv.
+
+–
 
 32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du 14 mai
 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil concernant
@@ -11778,11 +11775,11 @@ accompanied by a certificate on the completed
 practical training issued by the competent
 authorities
 
-194
+193
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Pays
 
@@ -11851,17 +11848,17 @@ les directives 77/452/CEE, 77/453/CEE, 78/686/CEE, 78/687/CEE,
 Aux fins du présent accord, la directive est adaptée comme suit:
 a)
 
+194
+
 l’art. 11 est complété par le texte suivant:
 «l) En Islande:
 les diplômes, certificats et autres titres délivrés par un autre état appliquant cette directive et répertoriés dans le présent article, complétés par
 la preuve d’une formation pratique achevée délivrée par les autorités
 compétentes;
 
-195
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 m) Au Liechtenstein:
 Les diplômes délivrés par la «Haute Ecole Spécialisée» (arch. dipl.
@@ -11906,11 +11903,11 @@ E. Commerce et intermédiaires
 Commerce et distribution des produits toxiques
 17. 374 L 0556: Directive 74/556/CEE du Conseil, du 4 juin 1974, relative aux
 modalités des mesures transitoires dans le domaine des activités relevant du commerce et de la distribution des produits toxiques et des activités comportant
-196
-
-AELE. Conv.
+195
 
 0.632.31
+
+Régime tarifaire AELE
 
 l’utilisation professionnelle de ces produits, y compris les activités d’intermédiaires
 (JO L 307 du 18.11.1974, p. 1).
@@ -11961,16 +11958,16 @@ indépendants (JO L 382 du 31.12.1986, p. 17).
 80
 81
 
+196
+
 Actuellement "loi sur les produits chimiques (RS 813.1)"
 Actuellement "O sur les produits chimiques (RS 813.11)"
 Actuellement "loi sur les produits chimiques (RS 813.1)"
 Actuellement "O sur les produits chimiques (RS 813.11)"
 
-197
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 K. Divers
 20. 385 D 0368: Décision 85/368/CEE du Conseil, du 16 juillet 1985, concernant la
@@ -12005,11 +12002,11 @@ L 346 du 27.11.1989, p. 1).
 Praticiens de l’art dentaire
 29. 378 Y 0824(01): Déclaration du Conseil relative à la directive visant à la coordination des dispositions législatives, réglementaires et administratives concernant
 les activités de praticien de l’art dentaire (JO C 202 du 24.8.1978, p. 1).
-198
-
-AELE. Conv.
+197
 
 0.632.31
+
+Régime tarifaire AELE
 
 Médecine vétérinaire
 30. 378 X 1029: Recommandation 78/1029/CEE du Conseil, du 18 décembre 1978,
@@ -12027,11 +12024,11 @@ Architecture
 33. 385 X 0386: Recommandation 85/386/CEE du Conseil, du 10 juin 1985, concernant les porteurs d’un diplôme du domaine de l’architecture délivré dans un pays
 tiers (JO L 223 du 21.8.1985, p. 28).
 
-199
+198
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 Protocole
 concernant la libre circulation des personnes
@@ -12082,11 +12079,11 @@ consolidée de la Convention AELE):
 1.1 Le Liechtenstein et la Suisse conviennent que le Liechtenstein applique aux ressortissants suisses un traitement égal à celui qu’il applique aux ressortissants de l’EEE,
 conformément à la solution spéciale dont bénéficie le Liechtenstein au sein de l’EEE.
 
-200
-
-AELE. Conv.
+199
 
 0.632.31
+
+Régime tarifaire AELE
 
 1.2 Le Liechtenstein et la Suisse conviennent que la Suisse applique au Liechtenstein l’annexe VIII de l’Accord amendant la Convention instituant l’Association européenne de libre-échange (annexe K de la version consolidée de la Convention
 AELE).
@@ -12117,11 +12114,11 @@ applique aux ressortissants de l’EEE résidant au Liechtenstein.
 de l’annexe VIII de l’Accord amendant la Convention instituant l’Association européenne de libre-échange (Annexe K de la version consolidée de la Convention
 AELE),
 2.3. Au cours de l’année suivant l’entrée en vigueur de l’Accord amendant la Convention instituant l’Association européenne de libre-échange, le Liechtenstein et la
-201
+200
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Suisse conviennent des règles applicables aux prestations transfrontalières de services de nature commerciale.
 2.4. Au cours de la deuxième, voire au plus tard de la troisième année suivant
@@ -12165,11 +12162,11 @@ Pascal Couchepin
 
 Ernst Walch
 
-202
+201
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Déclaration
 des gouvernements de la Suisse et du Liechtenstein
@@ -12191,26 +12188,25 @@ Pascal Couchepin
 
 Ernst Walch
 
-203
+202
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe L82
 
 Réserves de l’Islande relatives aux investissements et services
 
 82
 
-204
-
 Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
 de tiré à part, auprès du SECO, 3003 Berne.
 
+203
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Annexe M83
 
@@ -12218,6 +12214,20 @@ Réserves du Liechtenstein relatives aux investissements et
 services
 
 83
+
+204
+
+Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
+de tiré à part, auprès du SECO, 3003 Berne.
+
+AELE. Conv.
+
+0.632.31
+Annexe N84
+
+Réserves de la Norvège relatives aux investissements et services
+
+84
 
 Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
 de tiré à part, auprès du SECO, 3003 Berne.
@@ -12228,34 +12238,20 @@ de tiré à part, auprès du SECO, 3003 Berne.
 
 Régime tarifaire AELE
 
-Annexe N84
-
-Réserves de la Norvège relatives aux investissements et services
-
-84
-
-206
-
-Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
-de tiré à part, auprès du SECO, 3003 Berne.
-
-AELE. Conv.
-
-0.632.31
 Annexe O85
 
 Réserves de la Suisse relatives aux investissements et services
 
 85
 
+206
+
 Cette annexe n’est pas publiée dans le présent recueil mais peut être obtenue, sous forme
 de tiré à part, auprès du SECO, 3003 Berne.
 
-207
-
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Annexe P
 
@@ -12296,15 +12292,14 @@ membres.
 
 86
 
-208
-
 RS 0.740.72
 
+207
+
 0.632.31
-
-AELE. Conv.
-
 Art. 3
+
+Régime tarifaire AELE
 
 Définitions
 
@@ -12362,11 +12357,11 @@ l’itinéraire normal, par le pays dans lequel il est immatriculé;
 autorisation: autorisation, licence ou concession exigible selon la législation
 de l’Etat membre;
 
-209
+208
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 2. Transports ferroviaires
 Aux fins de la présente annexe, on entend par:
@@ -12430,13 +12425,12 @@ transport combiné: les transports de marchandises effectués par des véhicules
 fer pour une partie du trajet et par route pour les parcours initiaux et/ou
 terminaux.
 
-210
+209
 
 0.632.31
-
-AELE. Conv.
-
 Art. 4
+
+Régime tarifaire AELE
 
 Accords bilatéraux existants
 
@@ -12492,12 +12486,13 @@ l’interdiction de circuler la nuit et le dimanche.
 4. Les exemptions aux règles de la Suisse relatives à la limite de poids et à
 l’interdiction de circuler la nuit et le dimanche sont énumérées à l’appendice 6.
 
-211
+210
 
 0.632.31
-Art. 8
 
-Régime tarifaire AELE
+AELE. Conv.
+
+Art. 8
 
 Régime transitoire pour le poids des véhicules
 
@@ -12539,11 +12534,11 @@ et de toute autorisation de transport.
 des autorisations ainsi que les procédures relatives à l’assistance mutuelle sont couvertes par les dispositions du Règlement (CEE) no 881/92, telles qu’elles figurent
 dans l’accord EEE et dans l’accord Suisse-CE, et par des dispositions suisses équivalentes.
 
-212
+211
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Art. 10
 
@@ -12600,11 +12595,11 @@ concerne les normes applicables aux conducteurs et aux véhicules.
 2. Tout transporteur pour compte propre est admis à effectuer les services de transport visés à l’art. 1, point 3 de l’appendice 7 sans discrimination en raison de la
 nationalité ou du lieu d’établissement, à condition:
 
-213
+212
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 –
 
@@ -12655,13 +12650,12 @@ visé dans des accords bilatéraux conclus entre les Etats membres concernant le
 transport avec les pays tiers. Une liste de ces droits est reprise à l’appendice 8 de la
 présente annexe.
 
-214
+213
 
 0.632.31
-
-AELE. Conv.
-
 Art. 16
+
+Régime tarifaire AELE
 
 Opérations de transport entre deux points situés sur le territoire
 d’un même Etat membre
@@ -12719,11 +12713,11 @@ d’accès et/ou de transit définis par la législation communautaire à laquel
 référence dans l’appendice 1, section 4, tels qu’ils figurent dans l’accord EEE et
 dans l’accord Suisse-CE.
 
-215
+214
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 2. Les entreprises ferroviaires établies sur le territoire d’un Etat membre se voient
 accorder un droit d’accès à l’infrastructure sur le territoire des autres Etats membres
@@ -12763,13 +12757,12 @@ trajets concernés.
 empruntée.
 3. En vue de l’obtention du certificat de sécurité, l’entreprise ferroviaire doit respecter les prescriptions de la législation de l’Etat membre pour la partie du parcours
 situé sur le territoire de cet Etat membre.
-216
+215
 
 0.632.31
-
-AELE. Conv.
-
 Art. 23
+
+Régime tarifaire AELE
 
 Attribution des sillons
 
@@ -12820,12 +12813,13 @@ soit constituée.
 d’infrastructures ferroviaires. Elles en informent en outre le Comité institué par
 l’art. 29.
 
-217
+216
 
 0.632.31
-Art. 24
 
-Régime tarifaire AELE
+AELE. Conv.
+
+Art. 24
 
 Comptes et redevances d’utilisation
 
@@ -12868,13 +12862,12 @@ effectué en transit via la chaîne alpine suisse, à condition que le poids tot
 en charge du véhicule ne dépasse pas 28 tonnes, moyennant paiement d’une redevance pour l’utilisation de l’infrastructure. Cette redevance est fixée à CHF 50 en
 2001, CHF 60 en 2002, CHF 70 en 2003 et de CHF 80 en 2004. Ces trajets sont
 soumis à la procédure normale de contrôle.
-218
+217
 
 0.632.31
-
-AELE. Conv.
-
 Art. 27
+
+Régime tarifaire AELE
 
 Facilitation des contrôles aux frontières
 
@@ -12899,11 +12892,11 @@ les cas prévus dans la présente annexe.
 3. Il peut, en particulier, recommander au Conseil de modifier les dispositions des
 appendices 1 et 3 à 9 de la présente annexe.
 
-219
+218
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Annexe P – Appendice 187
 
@@ -12944,14 +12937,14 @@ Le ch. 1 (Données visibles) du chapitre IV de l’annexe I B relatif à la page
 de couverture de la carte de conducteur a la teneur suivante:
 87
 
-220
-
 Mise à jour selon le ch. 1 de la D 3/2010 du 20 sept. 2010, en vigueur depuis le
 20 sept. 2010 (RO 2011 1551).
 
+219
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 i)
 
@@ -13015,11 +13008,11 @@ no 3820/85 du Conseil ainsi que la directive 91/439/CEE du Conseil et
 abrogeant la directive 76/914/CEE du Conseil (JO L 226 du 10.9.2003,
 p. 4).
 
-221
+220
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 Les dispositions du règlement doivent être lues avec les adaptations suivantes:
 a)
@@ -13059,13 +13052,13 @@ fois au norvégien littéraire (‹yrkessjåførbevis›) et au nouveau norvégi
 Section 3:
 –
 
-222
-
 Règlement (CE) no 2411/98 du Conseil du 3 novembre 1998 relatif à la reconnaissance en circulation intracommunautaire du signe distinctif de l’Etat
 
-AELE. Conv.
+221
 
 0.632.31
+
+Régime tarifaire AELE
 
 membre d’immatriculation des véhicules à moteur et de leurs remorques
 (JO L 299 du 10.11.1998, p. 1).
@@ -13127,11 +13120,11 @@ p. 63).
 Directive 2003/26/CE de la Commission du 3 avril 2003 portant adaptation
 au progrès technique de la directive 2000/30/CE du Parlement européen et
 
-223
+222
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 du Conseil en ce qui concerne les limiteurs de vitesse et les émissions
 d’échappement des véhicules utilitaires (JO L 90, 8.4.2003, p. 37)
@@ -13178,17 +13171,17 @@ Directive 91/440/CEE du Conseil, du 29 juillet 1991, relative au développement 
 Section 5:
 –
 
-224
-
 Directive 96/49/CE du Conseil du 23 juillet 1996 relative au rapprochement
 des législations des Etats membres concernant le transport de marchandises
 dangereuses par chemin de fer (JO L 235 du 17.9.1996, p. 25), modifiée en
 dernier lieu par la directive 2006/90/CE de la Commission du 3 novembre
 2006 (JO L 305 du 4.11.2006, p. 6).
 
+223
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Annexe P – Appendice 2
 
@@ -13203,11 +13196,11 @@ au par. 3 de l’art. 8, et dont le poids total effectif en charge dépasse 34 t
 s’élèvera à 300 CHF pour un véhicule ne respectant pas les normes EURO, 240 CHF
 pour un véhicule respectant la norme EURO I et 210 CHF pour un véhicule respectant la norme EURO II.
 
-225
+224
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Annexe P – Appendice 3
 
@@ -13247,15 +13240,15 @@ Délivrée à ..................................................................
 89
 90
 
-226
-
 Signe distinctif du pays: IS (Islande), FL (Liechtenstein), N (Norvège),
 Désignés ci-après comme «les Etats de l’AELE»
 Signature et cachet de l’autorité ou de l’organisme compétent qui délivre l’autorisation
 
-AELE. Conv.
+225
 
 0.632.31
+
+Régime tarifaire AELE
 
 (Deuxième page de l’autorisation)
 La présente autorisation est délivrée en vertu du règlement (CEE) no 881/92 du Conseil, du 26 mars 1992, adapté aux fins de l’accord EEE.
@@ -13308,9 +13301,19 @@ L’autorisation doit être présentée à toute réquisition des agents chargé
 
 91
 
+226
+
 Par «véhicule» il faut entendre un véhicule à moteur immatriculé dans un Etat de l’AELE
 ou un ensemble de véhicules couplés dont au moins le véhicule tracteur est immatriculé
 dans un Etat de l’AELE, destinés exclusivement au transport de marchandises.
+
+AELE. Conv.
+
+0.632.31
+
+Le titulaire est tenu de respecter sur le territoire de chaque Etat membre de la CE et
+des Etats de l’AELE les dispositions législatives et administratives en vigueur dans
+cet Etat, notamment en matière de transport et de circulation routière.
 
 227
 
@@ -13318,15 +13321,6 @@ dans un Etat de l’AELE, destinés exclusivement au transport de marchandises.
 
 Régime tarifaire AELE
 
-Le titulaire est tenu de respecter sur le territoire de chaque Etat membre de la CE et
-des Etats de l’AELE les dispositions législatives et administratives en vigueur dans
-cet Etat, notamment en matière de transport et de circulation routière.
-
-228
-
-AELE. Conv.
-
-0.632.31
 Annexe P – Appendice 4
 
 Catégories de transport exemptées de tout système de licence et
@@ -13372,12 +13366,11 @@ l’ensemble des activités de l’entreprise.
 d’autres articles nécessaires en cas de secours d’urgence, notamment en cas de
 catastrophes naturelles.
 
-229
+228
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe P – Appendice 5
 
 Inventaire des dispositions contenues dans les accords bilatéraux
@@ -13392,13 +13385,13 @@ Art. 4: transport de marchandises
 
 92
 
-230
-
 RS 0.741.619.598
+
+229
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Annexe P – Appendice 6
 
@@ -13455,14 +13448,17 @@ b)
 avec autorisation spéciale:
 Pour les transports de marchandises qui, par leur nature, justifient des courses de nuit et, pour des motifs fondés, le dimanche:
 
-231
+230
 
-0.632.31
-
-Régime tarifaire AELE
+AELE. Conv.
 
 –
+–
+–
+–
+–
 
+0.632.31
 de produits agricoles périssables (par exemple des baies, des fruits ou
 légumes, des plantes (fleurs coupées incluses) ou des jus de fruits fraîchement pressés) pendant toute l’année calendrier,
 des porcs d’abattage et de la volaille d’abattage,
@@ -13471,22 +13467,17 @@ du matériel de cirque, des instruments de musique d’un orchestre, des
 décors de théâtre, etc.,
 des quotidiens comprenant une partie rédactionnelle et des envois postaux dans le cadre du mandat légal de prestations.
 
-–
-–
-–
-–
-
 En vue de faciliter les procédures d’autorisation, des autorisations valables
 jusqu’à 12 mois pour n’importe quel nombre de courses peuvent être délivrées pour autant que toutes les courses soient de même nature.
 4. Les exemptions de l’interdiction de circuler la nuit sont accordées de manière non
 discriminatoire et peuvent être obtenues d’un guichet unique. Elles sont octroyées
 moyennant l’acquittement d’un droit destiné à couvrir les frais administratifs.
 
-232
+231
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Annexe P – Appendice 7
 
@@ -13532,11 +13523,11 @@ L’organisation de services parallèles ou temporaires comparables aux services
 2.2. Les services visés au présent point 2 ne perdent pas le caractère de services
 occasionnels par le fait qu’ils sont effectués avec une certaine fréquence.
 
-233
+232
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 2.3. Les services occasionnels peuvent être exploités par un groupe de transporteurs
 agissant pour compte du même donneur d’ordre. Les noms de ces transporteurs ainsi
@@ -13591,11 +13582,11 @@ no 2121/98 de la Commission du 2 octobre 1998 portant modalités d’application
 règlements (CEE) no 684/92 et (CE) no 12/98 du Conseil en ce qui concerne les
 documents pour les transports de voyageurs effectués par autocar et autobus publié
 
-234
+233
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 au Journal officiel des Communautés européennes L 268 du 03/10/1998, p. 10, tel
 qu’il est intégré dans l’accord EEE et dans l’accord Suisse-CE.
@@ -13648,15 +13639,15 @@ Procédure d’autorisation
 membres sur le territoire desquelles des voyageurs sont pris en charge ou déposés.
 93
 
+234
+
 [RO 1999 721, 2000 2103 annexe ch. II 5, 2005 1167 annexe ch. II 5, 2008 3547.
 RO 2009 6027 art. 82 ch. 1]. Voir actuellement l'O du 4 nov. 2009 sur le transport de
 voyageurs (RS 745.11).
 
-235
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
 
 L’autorité délivrante fournit à ces dernières – ainsi qu’aux autorités compétentes des
 Etats membres dont le territoire est traversé sans prise en charge ni dépose de voyageurs – en même temps que son appréciation, une copie de la demande et de tous
@@ -13710,11 +13701,11 @@ l’accord du Comité, suspendre ou retirer l’autorisation d’exploiter le se
 international d’autobus et d’autocars après avoir donné un préavis de 6 mois
 au transporteur. Le fait qu’un transporteur offre des prix inférieurs à ceux offerts par d’autres transporteurs routiers, ou que la liaison en question est déjà
 
-236
+235
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 exploitée par d’autres transporteurs routiers, ne peut en lui-même constituer
 une justification pour refuser la demande.
@@ -13758,11 +13749,11 @@ les tarifs et les autres conditions d’exploitation, dans la mesure où celles-
 pas fixées par la loi, de façon à ce que ces informations soient facilement accessibles
 à tous les usagers.
 
-237
+236
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 3. Les Etats membres concernés ont la faculté d’apporter, d’un commun accord et
 en accord avec le titulaire de l’autorisation, des modifications aux conditions
@@ -13822,11 +13813,11 @@ Contrôles sur route et dans les entreprises
 1. Dans le cas d’un transport pour compte d’autrui doivent se trouver à bord du
 véhicule et être présentées à la demande des agents chargés du contrôle, la copie
 certifiée conforme de la licence d’un Etat membre, ainsi que, suivant la nature du
-238
+237
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 service, l’autorisation (ou une copie conforme de celle-ci) ou la feuille de route.
 Dans le cas d’un transport pour compte propre, l’attestation (ou une copie conforme
@@ -13877,11 +13868,11 @@ Ces sanctions sont déterminées en fonction de la gravité de l’infraction co
 le titulaire de la licence octroyée par un Etat membre et en fonction du nombre total
 des copies conformes dont il dispose au regard de son trafic international.
 
-239
+238
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 Annexe P – Appendice 8
 
@@ -13906,24 +13897,20 @@ Art. 6: interdiction du cabotage
 94
 95
 
-240
-
 RS 0.741.619.514.1
 RS 0.741.619.598
 
-AELE. Conv.
+239
 
 0.632.31
+
+Régime tarifaire AELE
+
 Annexe P – Appendice 9
 
 Liste des accords bilatéraux conclus entre les Etats membres et
 portant en tout ou en partie sur le champ d’application matériel
 de l’annexe:
-
-96
-97
-98
-
 –
 
 Accord du 26 mai 1998 entre le Conseil fédéral suisse et le gouvernement du
@@ -13939,16 +13926,19 @@ concernant la réunion de la Principauté du Liechtenstein au territoire douanie
 Accord du 4 mars 1999 entre le Conseil fédéral suisse et le gouvernement de
 la Principauté du Liechtenstein relatif aux transports internationaux de personnes par route98
 
+96
+97
+98
+
+240
+
 RS 0.741.619.598
 RS 0.631.112.514
 RS 0.741.619.514.1
 
-241
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe P – Appendice 10
 
 Zone frontière de la Suisse
@@ -13959,14 +13949,14 @@ mesuré à partir du bureau de douane99.
 
 99
 
-242
-
 Ce document peut être obtenu auprès du Ministère des transports de chaque Etat membre
 (en Suisse: Office fédéral des transports, 3003 Berne).
 
+241
+
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Annexe Q100
 
@@ -14005,16 +13995,17 @@ principal établissement sur le territoire d’un Etat membre sont assimilées a
 
 100
 
+242
+
 Mise à jour selon les D du Conseil no 3/2004 du 5 nov. 2004 (RO 2005 1639 2201),
 no 1/2006 du 3 fév. 2006 (RO 2009 297), no 5/2007 du 13 déc. 2007 (RO 2009 299),
-no 4/2009 du 19 nov. 2009 (RO 2012 627) et no 7/2011 du 4 oct. 2011, en vigueur pour la
-Suisse depuis le 4 oct. 2011 (RO 2012 907).
-
-243
+no 4/2009 du 19 nov. 2009 (RO 2012 627), no 7/2011 du 4 oct. 2011 (RO 2012 907)
+et no 1/2012 du 22 mars 2012, en vigueur pour la Suisse depuis le 22 mars 2012
+(RO 2012 2897).
 
 0.632.31
 
-Régime tarifaire AELE
+AELE. Conv.
 
 2. Par «sociétés» on entend les sociétés de droit civil ou commercial, y compris les
 sociétés coopératives et les autres personnes relevant du droit public ou privé, à
@@ -14067,11 +14058,11 @@ Surveillance
 Les autorités compétentes respectives assurent un suivi permanent de tous les systèmes d’aides existant dans l’Etat membre concerné. Chaque Etat membre veille à ce
 que les autres Etats membres soient informés de toute procédure engagée afin de
 garantir le respect des règles de l’art. 6 et, si nécessaire, peut soumettre des observations avant qu’une décision définitive soit prise. A la demande d’un Etat membre, le
-244
+243
 
 0.632.31
 
-AELE. Conv.
+Régime tarifaire AELE
 
 Conseil examine toute mesure appropriée relative à l’objet et au fonctionnement de
 la présente annexe.
@@ -14110,13 +14101,13 @@ horaire en cours à cette date.
 annexe et des règles définies par le règlement (CEE) no 2407/92 du Conseil figurant
 à l’appendice à la présente annexe ne sont pas affectés par l’expiration de la Convention ou par le retrait d’un Etat membre.
 
-245
+244
+
+AELE. Conv.
 
 0.632.31
-
-Régime tarifaire AELE
-
 Annexe Q – Appendice
+
 Aux fins du présent appendice:
 –
 
@@ -14137,43 +14128,6 @@ d’un Etat membre, détermine les implications de la jurisprudence postérieure
 21 juin 1999.
 1. Troisième paquet de libéralisation dans le domaine de l’aviation et autres règles
 applicables à l’aviation civile
-No 2407/92
-Règlement du Conseil du 23 juillet 1992 concernant l’accès des transporteurs aériens
-communautaires aux liaisons aériennes intracommunautaires, tel qu’amendé par:
-–
-
-1 03 T: acte relatif aux conditions d’adhésion de la République tchèque, de
-la République d’Estonie, de la République de Chypre, de la République de
-Lettonie, de la République de Lituanie, de la République de Hongrie, de la
-République de Malte, de la République de Pologne, de la République de
-Slovénie et de la République slovaque, et aux adaptations des traités sur lesquels est fondée l’Union européenne, adopté le 16 avril 2003 (JO L 236 du
-23.9.2006, p. 33).
-(Art. 1 à 10 et 12 à 15)
-Les dispositions du règlement seront, aux fins de la présente convention,
-lues avec l’adaptation suivante:
-Les annexes au règlement n’incluent que des aéroports situés dans les Etats
-de l’AELE.
-(Art. 1–18; en ce qui concerne l’application de l’art. 13, par. 3, la référence à
-l’art. 226 du traité CE sera interprétée comme une référence aux procédures
-applicables à la présente annexe)
-
-246
-
-AELE. Conv.
-
-0.632.31
-
-No 2408/92
-Règlement du Conseil du 23 juillet 1992 concernant l’accès des transporteurs aériens
-communautaires aux liaisons aériennes intracommunautaires.
-(Art. 1–10, 12–15)
-Aux fins de la présente Convention, les dispositions de ce règlement doivent être
-lues avec l’adaptation suivante:
-Les annexes de ce règlement n’incluent que les aéroports sis dans les Etats membres
-de l’AELE.
-No 2409/92
-Règlement du 23 juillet 1992 sur les tarifs passagers et de fret aérien.
-(Art. 1–11)
 No 2299/89
 Règlement du Conseil du 24 juillet 1989 instaurant un code de conduite pour
 l’utilisation de systèmes informatisés de réservation, tel que modifié par le règlement
@@ -14194,6 +14148,13 @@ Slovénie et de la République slovaque, et aux adaptations des traités sur les
 23.9.2006, p. 33).
 
 (Art. 1 à 12 et 14 à 18)
+
+245
+
+0.632.31
+
+Régime tarifaire AELE
+
 No 2000/79
 Directive du Conseil du 27 novembre 2000 concernant la mise en oeuvre de l’accord
 européen relatif à l’aménagement du temps de travail du personnel mobile dans
@@ -14201,13 +14162,6 @@ l’aviation civile, conclu par l’Association des compagnies européennes de n
 l’Association européenne des personnels navigants techniques (ECA), l’Association
 européenne des compagnies d’aviation des régions d’Europe (ERA) et l’Association
 internationale des charters aériens (AICA).
-
-247
-
-0.632.31
-
-Régime tarifaire AELE
-
 No 93/104
 Directive 93/104/CE du Conseil, du 23 novembre 1993, concernant certains aspects
 de l’aménagement du temps de travail, modifiée par la directive 2000/34/CE du 22
@@ -14236,17 +14190,16 @@ No 96/67
 Directive du Conseil du 15 octobre 1996 relative à l’accès au marché de l’assistance
 en escale dans les aéroports de la Communauté.
 (Art. 1–9, 11–23, 25)
-No 2027/97
-Règlement du Conseil du 9 octobre 1997 relatif à la responsabilité des transporteurs
-aériens en cas d’accident.
-(Art. 1–8)
-
-248
+246
 
 AELE. Conv.
 
 0.632.31
 
+No 2027/97
+Règlement du Conseil du 9 octobre 1997 relatif à la responsabilité des transporteurs
+aériens en cas d’accident.
+(Art. 1–8)
 No 889/2002
 Règlement (CE) no 889/2002 du Parlement européen et du Conseil du 13 mai 2002
 modifiant le règlement (CE) no 2027/97 du Conseil relatif à la responsabilité des
@@ -14256,6 +14209,10 @@ No 285/2010
 Règlement (UE) no 285/2010 de la Commission du 6 avril 2010 modifiant le règlement (CE) no 785/2004 du Parlement européen et du Conseil relatif aux exigences en
 matière d’assurance applicables aux transporteurs aériens et aux exploitants
 d’aéronefs.
+No 1008/2008
+Règlement du Parlement européen et du Conseil du 24 septembre 2008 établissant
+des règles communes pour l’exploitation de services aériens dans la Communauté
+(refonte).
 2. Harmonisation technique
 No 3922/91
 Règlement du Conseil du 16 décembre 1991 relatif à l’harmonisation de règles techniques et de procédures administratives dans le domaine de l’aviation civile.
@@ -14269,17 +14226,17 @@ l’harmonisation de règles techniques et de procédures administratives dans l
 No 8/2008
 Règlement du 11 décembre 2007 modifiant le règlement 3922/91 du Conseil en ce
 qui concerne les règles techniques et procédures administratives communes applicables au transport commercial par avion.
-No 859/2008
-Règlement 859/2008 du 20 août 2008 modifiant le règlement 3922/91 en ce qui
-concerne les règles techniques et procédures administratives communes applicables
-au transport commercial par avion.
 
-249
+247
 
 0.632.31
 
 Régime tarifaire AELE
 
+No 859/2008
+Règlement 859/2008 du 20 août 2008 modifiant le règlement 3922/91 en ce qui
+concerne les règles techniques et procédures administratives communes applicables
+au transport commercial par avion.
 3. Sécurité aérienne
 No 94/56
 Directive du Conseil du 21 novembre 1994 établissant les principes fondamentaux
@@ -14319,14 +14276,18 @@ ii), du règlement (CE) no 1702/2003:
 – A/c – [HB-IGM] – type Gulfstream G-V-SP,
 – A/c – [HB-IIS, HB-IIY, HB-IMJ, HB-IVL, HB-IVZ, HB-JES] – type
 Gulfstream G-V,
-– A/c – [HB-IBX, HB-IKR, HB-IMY, HB-ITF, HB-IWY] – type Gulfstream G-IV,
-– A/c – [HB-XJF, HB-ZCW, HB-ZDF, HB-ZDO] – type MD 900.
 
-250
+248
+
+0.632.31
 
 AELE. Conv.
 
-0.632.31
+–
+–
+
+A/c – [HB-IBX, HB-IKR, HB-IMY, HB-ITF, HB-IWY] – type Gulfstream G-IV,
+A/c – [HB-XJF, HB-ZCW, HB-ZDF, HB-ZDO] – type MD 900.
 
 No 1643/2003
 Règlement du Parlement européen et du Conseil du 22 juillet 2003 modifiant le
@@ -14360,16 +14321,17 @@ No 1702/2003
 Règlement de la Commission du 24 septembre 2003 établissant des règles
 d’application pour la certification de navigabilité et environnementale des aéronefs
 et produits, pièces et équipements associés, ainsi que pour la certification des organismes de conception et de production.
-Aux fins de la présente convention, les dispositions du règlement se liront avec les
-adaptations suivantes:
-En ce qui concerne la Suisse, la date ‹28 septembre 2003› à laquelle il est fait référence aux par. 3, 4, 6, 8, 10, 11, 13 et 14 de l’art. 2 est remplacée par la date ‹1er
-décembre 2006›.
-251
+
+249
 
 0.632.31
 
 Régime tarifaire AELE
 
+Aux fins de la présente convention, les dispositions du règlement se liront avec les
+adaptations suivantes:
+En ce qui concerne la Suisse, la date ‹28 septembre 2003› à laquelle il est fait référence aux par. 3, 4, 6, 8, 10, 11, 13 et 14 de l’art. 2 est remplacée par la date ‹1er
+décembre 2006›.
 No 381/2005
 Règlement du 7 mars 2005 modifiant le règlement (CE) no 1702/2003 établissant des
 règles d’application pour la certification de navigabilité et environnementale des
@@ -14398,16 +14360,16 @@ relatif à l’agrément des organismes et des personnels participant à ces tâ
 No 2003/42
 Directive du Parlement européen et du Conseil du 13 juin 2003 concernant les
 comptes rendus d’événements dans l’aviation civile.
-(Art. 1–12)
-No 2111/2005
-Règlement du 14 décembre 2005 concernant l’établissement d’une liste communautaire des transporteurs aériens qui font l’objet d’une interdiction d’exploitation dans
 
-252
+250
 
 AELE. Conv.
 
 0.632.31
 
+(Art. 1–12)
+No 2111/2005
+Règlement du 14 décembre 2005 concernant l’établissement d’une liste communautaire des transporteurs aériens qui font l’objet d’une interdiction d’exploitation dans
 la Communauté et l’information des passagers du transport aérien sur l’identité du
 transporteur aérien effectif, et abrogeant l’art. 9 de la directive 2004/36.
 No 473/2006
@@ -14438,28 +14400,24 @@ durée de validité visée à l’art. 2quater, par. 3, du règlement (CE) no 17
 No 351/2008
 Règlement de la Commission du 16 avril 2008 portant application de la directive
 2004/36/CE du Parlement européen et du Conseil en ce qui concerne la hiérarchisation des inspections au sol des aéronefs empruntant les aéroports communautaires.
-No 1056/2008
-Règlement 1056/2008 du 27 octobre 2008 modifiant le règlement 2042/2003 relatif
-au maintient de la navigabilité des aéronefs et des produits, pièces et équipements
-aéronautiques, et relatif à l’agrément des organismes et des personnels participant à
-ces tâches.
 
-253
+251
 
 0.632.31
 
 Régime tarifaire AELE
 
+No 1056/2008
+Règlement 1056/2008 du 27 octobre 2008 modifiant le règlement 2042/2003 relatif
+au maintient de la navigabilité des aéronefs et des produits, pièces et équipements
+aéronautiques, et relatif à l’agrément des organismes et des personnels participant à
+ces tâches.
 No 1057/2008
 Règlement du 27 octobre 2008 modifiant l’appendice II du règlement 1702/2003
 concernant le certificat de navigabilité (formulaire 15a de l’AESA).
 No 1356/2008
 Règlement de la Commission du 23 décembre 2008 portant modification du règlement (CE) no 593/2007 relatif aux honoraires et redevances perçus par l’Agence
 européenne de la sécurité aérienne.
-No 1071/2010
-Règlement de la Commission du 22 novembre 2010 modifiant le règlement (CE) no
-474/2006 établissant la liste communautaire des transporteurs aériens qui font l’objet
-d’une interdiction d’exploitation dans la Communauté.
 No 1194/2009
 Règlement de la Commission du 30 novembre 2009 modifiant le règlement (CE) no
 1702/2003 de la Commission établissant des règles d’application pour la certification de navigabilité et environnementale des aéronefs et produits, pièces et équipements associés, ainsi que pour la certification des organismes de conception et de
@@ -14471,6 +14429,21 @@ No 127/2010
 Règlement de la Commission du 5 février 2010 modifiant le règlement (CE)
 2042/2003 relatif au maintien de la navigabilité des aéronefs et des produits, pièces
 et équipements aéronautiques, et relatif à l’agrément des organismes et des personnels participant à ces tâches.
+No 962/2010
+Règlement de la Commission du 26 0ctobre 2010 modifiant le règlement (CE) no
+2042/2003 de la Commission relatif au maintien de la navigabilité des aéronefs et
+des produits, pièces et équipements aéronautiques, et relatif à l’agrément des organismes et des personnels participant à ces tâches.
+No 390/2010
+Règlement d’exécution de la Commission du 19 avril 2010 modifiant le règlement
+(CE) no 474/2006 établissant la liste communautaire des transporteurs aériens qui
+font l’objet d’une interdiction d’exploitation dans la Communauté.
+
+252
+
+AELE. Conv.
+
+0.632.31
+
 4. Sûreté aérienne
 No 300/2008
 Règlement du Parlement européen et du Conseil du 11 mars 2008 relatif à
@@ -14479,13 +14452,6 @@ abrogeant le règlement (CE) no 2320/2002.
 No 272/2009
 Règlement de la Commission du 2 avril 2009 complétant les normes de base communes en matière de sûreté de l’aviation civile figurant à l’annexe du règlement
 (CE) no 300/2008 du Parlement européen et du Conseil.
-
-254
-
-AELE. Conv.
-
-0.632.31
-
 No 297/2010
 Règlement de la Commission du 9 avril 2010 modifiant le règlement (CE)
 no 272/2009 complétant les normes de base communes en matière de sûreté de
@@ -14509,10 +14475,54 @@ No 357/2010
 Règlement de la Commission du 23 avril 2010 modifiant le règlement (UE)
 no 185/2010 du 4 mars 2010 fixant des mesures détaillées pour la mise en œuvre des
 normes de base communes dans le domaine de la sûreté de l’aviation civile.
+
+253
+
+0.632.31
+
+Régime tarifaire AELE
+
 No 358/2010
 Règlement de la Commission du 23 avril 2010 modifiant le règlement (UE)
 no 185/2010 du 4 mars 2010 fixant des mesures détaillées pour la mise en œuvre des
 normes de base communes dans le domaine de la sûreté de l’aviation civile.
+No 573/2010
+Règlement de la Commission du 23 avril 2010 modifiant le règlement (UE) no
+185/2010 du 4 mars 2010 fixant des mesures détaillées pour la mise en œuvre des
+normes de base communes dans le domaine de la sûreté de l’aviation civile.
+No 334/2011
+Règlement de la Commission du 23 avril 2010 modifiant le règlement (UE) no
+185/2010 du 4 mars 2010 fixant des mesures détaillées pour la mise en œuvre des
+normes de base communes dans le domaine de la sûreté de l’aviation civile.
+No 720/2011
+Règlement de la Commission du 22 juillet 2011 modifiant le règlement (CE) no
+272/2009 complétant les normes de base communes en matière de sûreté de l'aviation civile en ce qui concerne l’instauration progressive de l’inspection/filtrage des
+liquides, aérosols et gels dans les aéroports de l’Union européenne.
+No 774/2010
+Décision de la Commission du 13 avril 2010 fixant des mesures détaillées pour la
+mise en œuvre des règles communes dans le domaine de la sûreté aérienne contenant
+les informations détaillées mentionnées à l’art. 18, point a), du règlement (CE) no
+300/2008.
+No 2604/2010
+Décision de la Commission du 23 avril 2010 modifiant la Décision 774/2010/UE de
+la Commission du 13 avril 2010 fixant des mesures détaillées pour la mise en œuvre
+des règles communes dans le domaine de la sûreté aérienne contenant les informations détaillées mentionnées à l’art. 18, point a), du règlement (CE) no 300/2008.
+No 3572/2010
+Décision de la Commission du 30 juin 2010 modifiant la Décision 774/2010/UE de
+la Commission du 13 avril 2010 fixant des mesures détaillées pour la mise en œuvre
+des règles communes dans le domaine de la sûreté aérienne contenant les informations détaillées mentionnées à l’art. 18, point a), du règlement (CE) no 300/2008.
+No 9139/2010
+Décision de la Commission du 20 décembre 2010 modifiant la Décision
+774/2010/UE de la Commission du 13 avril 2010 fixant des mesures détaillées pour
+la mise en œuvre des règles communes dans le domaine de la sûreté aérienne contenant les informations détaillées mentionnées à l’art. 18, point a), du règlement (CE)
+no 300/2008.
+
+254
+
+AELE. Conv.
+
+0.632.31
+
 5. Gestion du trafic aérien
 No 549/2004
 Règlement du Parlement européen et du Conseil du 10 mars 2004 fixant le cadre
@@ -14520,13 +14530,6 @@ pour la réalisation du ciel unique européen (‹règlement-cadre›).
 Aux fins de la présente convention, les dispositions du règlement se liront avec
 l’adaptation suivante:
 Ce règlement ne s’applique pas au Liechtenstein.
-
-255
-
-0.632.31
-
-Régime tarifaire AELE
-
 No 550/2004
 Règlement du Parlement européen et du Conseil du 10 mars 2004 relatif à la fourniture de services de navigation aérienne dans le ciel unique européen (‹règlement sur
 la fourniture de services›).
@@ -14549,18 +14552,29 @@ c)
 
 En ce qui concerne l’Islande, la phrase suivante est ajoutée à la fin de la
 première phrase de l’art. 15, par. 2, let. b:
-‹ou la région nord-atlantique.›;
 
 d)
 
 Ce règlement ne s’applique pas au Liechtenstein.
 
+‹ou la région nord-atlantique.›;
 No 551/2004
 Règlement du Parlement européen et du Conseil du 10 mars 2004 relatif à
 l’organisation et à l’utilisation de l’espace aérien dans le ciel unique européen (‹règlement sur l’espace aérien›).
 Aux fins de la présente convention, les dispositions du règlement se liront avec
 l’adaptation suivante:
 Ce règlement ne s’applique pas au Liechtenstein.
+
+101
+
+RS 0.748.0
+
+255
+
+0.632.31
+
+Régime tarifaire AELE
+
 No 552/2004
 Règlement du Parlement européen et du Conseil du 10 mars 2004 concernant
 l’interopérabilité du réseau européen de gestion du trafic aérien (‹règlement sur
@@ -14576,16 +14590,6 @@ insérée après les termes ‹la Communauté›;
 b)
 
 Ce règlement ne s’applique pas au Liechtenstein.
-
-101
-
-256
-
-RS 0.748.0
-
-AELE. Conv.
-
-0.632.31
 
 No 2096/2005
 Règlement de la Commission du 20 décembre 2005 établissant les exigences communes pour la fourniture de services de navigation aérienne.
@@ -14612,6 +14616,13 @@ Règlement de la Commission du 7 juin 2007 établissant les exigences relatives 
 l’application d’un protocole de transfert de messages de vol utilise aux fins de la
 notification, de la coordination et du transfert des vols entre les unités de contrôle de
 la circulation aérienne.
+
+256
+
+AELE. Conv.
+
+0.632.31
+
 No 1265/2007
 Règlement de la Commission du 26 octobre 2007 établissant des exigences relatives
 à l’espacement entre canaux de communication vocale air-sol pour le ciel unique
@@ -14619,13 +14630,6 @@ européen.
 No 1315/2007
 Règlement 1315/2007 du 8 novembre 2007 relatif à la supervision de la sécurité
 dans la gestion du trafic aérien et modifiant le règlement 2096/2005.
-
-257
-
-0.632.31
-
-Régime tarifaire AELE
-
 No 482/2008
 Règlement du 30 mai 2008 établissant un système d’assurance de la sécurité des
 logiciel à mettre en œuvre par les prestataires de services de navigation aérienne et
@@ -14655,18 +14659,31 @@ Règlement de la Commission du 6 décembre établissant un système commun de
 tarification des services de navigation aérienne (à appliquer par la Suisse dès l’entrée
 en vigueur de la législation suisse en la matière mais au plus tard le 1er janvier
 2012).
+
+257
+
+0.632.31
+
+Régime tarifaire AELE
+
+No 255/2006
+Règlement de la Commission du 25 mars 2010 établissant des règles communes
+relatives à la gestion des courants de trafic aérien.
+Aux fins de la présente convention, les dispositions du règlement se liront avec
+l’adaptation suivante:
+Ce règlement ne s’applique pas au Liechtenstein.
+No 929/2010
+Règlement de la Commission du 18 octobre 2010 modifiant le règlement (CE) no
+1033/2006 en ce qui concerne les dispositions relatives à l’OACI visées à l’art. 3,
+paragraphe 1.
+No 283/2011
+Règlement du 22 mars 2011 modifiant le règlement (CE) no 633/2007 en ce qui
+concerne les dispositions transitoires visées à l’art. 7.
 6. Divers
 No 90/314
 Directive du Conseil du 13 juin 1990 concernant les voyages, vacances et circuits à
 forfait.
 (Art. 1–10)
-
-258
-
-0.632.31
-
-AELE. Conv.
-
 No 93/13
 Directive du Conseil du 5 avril 1993 concernant les clauses abusives dans les contrats conclus avec les consommateurs.
 (Art. 1–11)
@@ -14683,6 +14700,13 @@ font des voyages aériens.
 No 437/2003
 Règlement 437/2003 du 27 février 2003 sur les données statistiques relatives au
 transport de passagers, de fret et de courrier par voie aérienne.
+
+258
+
+0.632.31
+
+AELE. Conv.
+
 No 1358/2003
 Règlement 1358/2003 du 31 juillet 2003 concernant la mise en œuvre du règlement
 437/2003 sur les données statistiques relatives au transport de passagers, de fret et de
@@ -14728,16 +14752,7 @@ Bakki
 1
 1
 
-259
-
-0.632.31
-
-Régime tarifaire AELE
-
 Norvège: liste des aéroports Communautaires
-
-260
-
 Code OACI de l’aéroport
 
 Nom de l’aéroport
@@ -14763,6 +14778,60 @@ ENHV
 ENKB
 ENKR
 ENLK
+
+Ålesund Vigra
+Andenes Andøya
+Alta
+Førde Bringeland
+Brønnøysund Brønnøy
+Bodø
+Bergen Flesland
+Båtsfjord
+Kristiansand Kjevik
+Bardufoss
+Harstad/Narvik Evenes
+Florø
+Oslo Gardermoen
+Haugesund Karmøy
+Hammerfest
+Honningsvåg
+Kristiansund Kvernberget
+Kirkenes Høybuktmoen
+Leknes
+
+2
+1
+2
+1
+1
+2
+3
+0
+2
+2
+2
+1
+3
+2
+1
+0
+2
+2
+1
+259
+
+0.632.31
+
+260
+
+Régime tarifaire AELE
+
+Code OACI de l’aéroport
+
+Nom de l’aéroport
+
+Airport category in 2007
+
 ENMH
 ENML
 ENMS
@@ -14787,25 +14856,6 @@ ENVA
 ENVD
 ENZV
 
-Ålesund Vigra
-Andenes Andøya
-Alta
-Førde Bringeland
-Brønnøysund Brønnøy
-Bodø
-Bergen Flesland
-Båtsfjord
-Kristiansand Kjevik
-Bardufoss
-Harstad/Narvik Evenes
-Florø
-Oslo Gardermoen
-Haugesund Karmøy
-Hammerfest
-Honningsvåg
-Kristiansund Kvernberget
-Kirkenes Høybuktmoen
-Leknes
 Mehamn
 Molde Årø
 Mosjøen Kjærstad
@@ -14830,25 +14880,6 @@ Trondheim Værnes
 Vadsø
 Stavanger Sola
 
-2
-1
-2
-1
-1
-2
-3
-0
-2
-2
-2
-1
-3
-2
-1
-0
-2
-2
-1
 0
 2
 1
