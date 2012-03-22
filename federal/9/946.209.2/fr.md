@@ -4,8 +4,8 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordonnance du 19 mars 2002 instituant des mesures à l'encontre du Zimbabwe"
 lang: "fr"
-version: "2010-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20100311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20100311-fr-pdf-a.pdf"
+version: "2012-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20120323/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20120323-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Zimbabwe
 
 946.209.2
 
-du 19 mars 2002 (Etat le 11 mars 2010)
+du 19 mars 2002 (Etat le 23 mars 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -372,32 +372,24 @@ Fonction, autres informations
 
 1.
 
-Abu Basutu, Titus
-MJ
+Mugabe, Robert
+Gabriel
 
-Vice-général de corps aérien,
-Matebeleland Sud.
+Président, né le
+21.2.1924; passeport
+no AD001095
 
 2.
 
-Barwe, Reuben
+Abu Basutu, Titus
+Mehliswa Johna
 
 3.
 
 Bonyongwe,
-Happyton
+Happyton Mabhuya
 
 4.
-
-Bonyongwe, Willa
-(alias Willia)
-
-5.
-
-Bredenkamp, John
-Arnold
-
-6.
 
 Buka
 (alias Bhuka),
@@ -405,66 +397,57 @@ Flora
 
 13
 
-Raison de leur présence sur la
-liste
+Raison de leur présence sur la liste
 
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Journaliste à la Zimbabwe BroadA attisé la campagne de
-casting Corporation, né le
-terreur orchestrée par le
-19.3.1953, passeport BN311374.
-gouvernement avant et
-après les élections de
-2008.
-Directeur général des services
-Est lié au gouvernement et
-centraux de renseignement, né le
-complice de l’élaboration
-6.11.1960, passeport AD002214.
-ou de la mise en œuvre de
-la politique de répression
-menée par l’Etat.
-Présidente de la Commission des
-A soutenu le régime et en
-valeurs mobilières, épouse de
-a profité par le biais d’une
-Happyton Bonyongwe.
-nomination et grâce à des
-liens étroits avec un des
-principaux membres du
-gouvernement.
-Homme d’affaires, né le
-Homme d’affaires étroite11.08.1940, passeports: néerlandais ment lié au gouvernement
-(1285143, venu à expiration),
-zimbabwéen. A apporté au
-zimbabwéen (Z01024064,
-régime un appui financier
-Z153612), surinamais (367537C).
-et d’autres formes de
-soutien, notamment par le
-biais de ses entreprises
-(voir également entrées
-nos 1, 2, 3, 4, 5, 6, 7, 8, 9,
-12, 14, 20, 24, 25, 28, 29,
-31 et 32 dans la partie II).
-Cabinet du président (ancienneAncienne membre du
-ment ministre d’Etat chargée des
-gouvernement et particiaffaires spéciales, responsable de la pant, en tant que tel, à des
-question agraire et de la redistribu- activités portant gravement
-tion des terres, (anciennement
-atteinte à la démocratie, au
-ministre d’Etat au cabinet du vice- respect des droits de
-président et ministre d’Etat chargée l’homme et à l’Etat de
-du programme de réforme agraire
+Chef du gouvernement; responsable
+d’activités qui portent gravement
+atteinte à la démocratie, au respect
+des droits de l’homme et à l’État de
 droit.
-au cabinet du président),
-née le 25.2.1968.
+Général de division
+Officier supérieur, directement
+aérienne, province
+impliqué dans la campagne de terreur
+du Matebeleland
+menée avant et pendant les élections
+méridional. Né le
+dans le secteur de Gwanda. Adjoint
+2.6.1956
+du Général de corps aérien Perence
+Shiri (no 100 sur la liste).
+Directeur général des Haut responsable de la sécurité, ayant
+services centraux de des liens étroits avec la faction
+renseignement, né le ZANU-PF (Zimbabwe African
+6.11.1960; passeport National Union – Patriotic Front) du
+no AD002214; carte gouvernement, et complice de
+d’identité
+l’élaboration ou de la mise en œuvre
+no 63-374707A13
+de la politique répressive menée par
+l’État. Accusé d’avoir enlevé, torturé
+et assassiné des militants du MDC en
+juin 2008.
+Cabinet du président «Minister of State» au cabinet du
+(anciennement
+vice-président Nkomo, responsable
+«Minister of State»
+de l’organisation des violences dans
+chargée des affaires
+le secteur de Gokwe et des actes
+spéciales, responayant pris pour cible des dirigeants du
+sable de la question
+MDC en 2008.
+agraire et de la
+redistribution des
+terres, anciennement
+«Minister of State»
+au cabinet du viceprésident et «Minister of State» chargée
+de la réforme agraire
+au cabinet du président), née le
+25.2.1968
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 9 mars 2010, en vigueur depuis le
-11 mars 2010 (RO 2010 905).
+Nouvelle teneur selon le ch. I de l’O du DFE du 21 mars 2012, en vigueur depuis le
+23 mars 2012 (RO 2012 1529).
 
 7
 
@@ -474,138 +457,121 @@ Commerce extérieur
 
 Nom
 
-Fonction, autres informations
+5.
 
-Raison de leur présence sur la
-liste
+6.
 
 7.
+
+8.
+
+9.
 
 Bvudzijena,
 Wayne
 
-Préfet de police adjoint, porteparole de la police.
-
-8.
-
-Chairuka, Annie
-Flora Imagine
-
-Epouse de Paradzai Zimondi.
-
-9.
-
+«Assistant Police
+Commissioner»,
+porte-parole de la
+police; né le
+24.4.1958. Carte
+d’identité
+no 29-008792V71
 Chapfika, David
-
-Ancien vice-ministre de
-l’agriculture (anciennement:
-vice-ministre des finances),
-né le 7.4.1957.
+Ancien vice-ministre
+de l’agriculture
+(anciennement viceministre des finances), né le 7.4.1957;
+passeport
+no ZL037165.
+Carte d’identité
+no 63-052161G48
+Charamba, George Secrétaire permanent, département de
+l’information et de la
+communication, né
+le 4.4.1963; passeport no AD002226;
+passeport
+no AD001255.
+Carte d’identité
+no 07-003617B07
+Chidarikire, Faber Gouverneur de la
+Edmund
+province du Mashonaland occidental,
+ancien maire de
+Chinhoyi, né le
+6.6.1946;
+carte d’identité
+no 70-056539L70
+Chigudu, Tinaye
+Ancien gouverneur
+Elisha Nzirasha
+de la province du
+Manicaland. Né le
+13.8.1942. Passeport
+no AD000013.
+Carte d’identité
+no 63-022247R42
 
 10.
-
-Charamba, George
-
-Secrétaire permanent, département
-de l’information et de la communication, né le 4.4.1963, passeport:
-AD002226.
-
-11.
-
-Charamba, Rudo
-Grace
-
-Epouse de George Charamba,
-née le 20.06.1964.
-
-12.
-
-Charumbira,
-Fortune Zefanaya
-
-13.
-
-Chidarikire, Faber
-Edmund
-
-14.
-
-Chigudu, Tinaye
-
-Ancien vice-ministre de
-l’administration locale, des travaux
-publics et du logement,
-né le 10.6.1962.
-Gouverneur de la province du
-Mashonaland Ouest, ancien maire
-de Chinhoyi, né le 6.6.1946.
-Ancien gouverneur de la province
-de Manicaland.
-
-Membre des forces de
-sécurité et portant une
-large responsabilité dans
-les graves violations des
-droits de l’homme.
-A soutenu le régime et en
-a profité par le biais de
-liens étroits avec un des
-principaux membres du
-gouvernement.
-Anciennement membre du
-gouvernement et participant, en tant que tel, à des
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-A soutenu le régime et en
-a profité par le biais de
-liens étroits avec un des
-principaux membres du
-gouvernement.
-Ancien membre du gouvernement ayant gardé des
-liens avec ce dernier.
-
-15.
 
 Chigwedere,
 Aeneas Soko
 
-Gouverneur de la province
-de Mashonaland Est,
-né le 25.11.1939.
-
-16.
+11.
 
 Chihota, Phineas
 
-Vice-ministre de l’industrie et du
-commerce international.
-
 8
 
-Est lié au gouvernement.
-Est lié au gouvernement et
-porte une large responsabilité dans les graves violations des droits de
-l’homme.
-Ancien membre du gouvernement et participant,
-en tant que tel, à des
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
+Fonction, autres informations
+
+Gouverneur de la
+province du Mashonaland oriental,
+ancien ministre, né le
+25.11.1939.
+Carte d’identité
+no 25-15430J80
+Vice-ministre de
+l’industrie et du
+commerce international. Né le
+23.11.1950
+
+Raison de leur présence sur la liste
+
+Haut responsable de la police. Porteparole de la police. En 2008, a accusé
+le MDC d’abriter, aux sièges provinciaux et au siège national du parti,
+des personnes ayant commis des
+violences lors des élections.
+Président national du comité de la
+ZANU-PF chargé de la collecte de
+fonds; a soutenu des milices en 2008
+en apportant son appui à leurs bases
+situées dans le secteur de Hoyuyu
+(région de Mutoko).
+
+Haut fonctionnaire ayant des liens
+étroits avec la faction ZANU-PF du
+gouvernement.
+
+Ancien maire ZANU-PF de Chinhoyi
+et gouverneur de province ayant des
+liens avec la faction ZANU-PF du
+gouvernement.
+
+Ancien secrétaire permanent du
+ministère des mines et du développement minier du Zimbabwe et
+ancien gouverneur de la province du
+Manicaland. Lié à la faction ZANUPF du gouvernement. A ordonné en
+juin 2008 la répression visant les
+sympathisants du MDC.
+Gouverneur de province ayant des
+liens avec la faction ZANU-PF du
+gouvernement.
+
+Membre ZANU-PF du gouvernement. A menacé de mort des sympathisants du MDC et est impliqué dans
+des enlèvements et des actes de
+torture commis en juin 2008.
+
+946.209.2
 
 Mesures à l’encontre du Zimbabwe
 
@@ -613,134 +579,106 @@ Nom
 
 Fonction, autres informations
 
-17.
+12.
 
-Chihuri, Augustine Préfet de police, né le 10.3.1953.
+Chihuri, Augustine «Police Commissioner», né le
+10.3.1953. Passeport
+no AD000206.
+Carte d’identité
+no 68-034196M68
 
-18.
+13.
 
-Chihuri, Isobel
-(alias Isabel)
-Halima
-
-Epouse d’Augustine Chihuri,
-née le 14.4.1974.
-
-19.
-
-Chimbudzi, Alice
-
-Membre du comité du Politburo
-de la ZANU-PF.
-
-20.
-
-Chimedza, Paul
-
-Président de l’Association
-médicale zimbabwéenne, médecin,
-né le 29.6.1967.
-
-21.
-
-Chimutengwende,
-Chenhamo
-Chekezha
-
-Ancien ministre d’Etat aux affaires
-publiques et interactives (anciennement ministre de la poste et
-des télécommunications),
-né le 28.8.1943.
-
-22.
-
-Chinamasa,
-Monica
-
-Présidente de l’Union nationale
-des agriculteurs du Zimbabwe,
-épouse de Patrick Chinamasa,
-née en 1950.
-
-23.
-
-Chinamasa,
+Chinamasa14,
 Patrick Anthony
 
-Ministre de la justice, des affaires
-juridiques et parlementaires,
-né le 25.1.1947.
-
-24.
+14.
 
 ChindoriChininga,
 Edward Takaruza
-Chingoka, Peter
-Farai
 
-Ancien ministre des mines et
-du développement minier,
-né le 14.3.1955.
-Président de la Fédération
-zimbabwéenne de cricket,
-né le 2.3.1954.
+15.
 
-25.
+Chinotimba,
+Joseph
 
-946.209.2
+16.
 
-Raison de leur présence sur la
-liste
+17.
 
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Membre des forces de
-sécurité et portant une
-large responsabilité dans
-les graves violations de la
-liberté de réunion pacifique.
-A soutenu le régime et en
-a profité par le biais de
-liens étroits avec un des
-principaux membres du
-gouvernement.
-Membre du Politburo et
-étroitement liée, en tant
-que telle, au gouvernement
-et à sa politique.
-Participant à des activités
-portant gravement atteinte
-à la démocratie, au respect
-des droits de l’homme et à
-l’Etat de droit.
-Ancien membre du gouvernement et participant,
-en tant que tel, à des
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-A soutenu le régime et en
-a profité par le biais de
-liens étroits avec un des
-principaux membres du
-gouvernement et a participé à des activités portant
-atteinte à l’Etat de droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Ancien membre du gouvernement ayant gardé des
-liens avec ce dernier.
-Est lié au gouvernement et
-a participé à des activités
-portant atteinte à l’Etat de
-droit.
+14
+
+Ministre de la
+justice, des affaires
+légales et parlementaires, né le
+25.1.1947.
+Carte d’identité
+no 63-005591M42
+Ancien ministre des
+mines et du développement minier, né le
+14.3.1955. Passeport
+no AN388694.
+Carte d’identité
+no 63-377216C71
+
+Vice-président de la
+«Zimbabwe National
+Liberation War
+Veterans Association», chef de la
+milice de la ZANUPF. Né le 6.6.1957.
+Carte d’identité
+no 63-312672W11
+Chipanga,
+Ancien vice-ministre
+Tongesai Shadreck de l’intérieur, né le
+10.10.1940 ou le
+10.10.1946
+Chipwere,
+Général de brigade,
+Augustine
+ancien colonel,
+Bindura méridional
+
+Raison de leur présence sur la liste
+
+Haut responsable de la police et
+membre du Commandement des
+opérations conjointes, étroitement lié
+aux politiques répressives de la
+ZANU-PF. A reconnu publiquement
+avoir aidé la ZANU-PF, en violation
+de la loi sur la police. En juin 2009, a
+ordonné à la police d’abandonner
+toutes les poursuites concernant des
+meurtres commis au cours de la
+période qui a précédé l’élection
+présidentielle de juin 2008.
+Membre ZANU-PF du gouvernement.
+
+Ancien membre du gouvernement
+ayant conservé des liens avec la
+faction ZANU-PF du gouvernement,
+en tant que député ZANU-PF. Commandant des bases de la milice
+situées dans le district de Guruve au
+cours de la période qui a précédé les
+élections de 2008.
+Au cours des élections de 2008, a
+dirigé le groupe qui a détruit le
+domicile d’Admore Chibutu. Avec
+des militaires et des sympathisants de
+la ZANU-PF, a lancé une attaque
+contre le domicile de Tongeyi Jeremiah en mai 2008.
+Ancien membre du gouvernement et
+ancien directeur de la police secrète
+du Zimbabwe, impliqué dans un
+meurtre à caractère politique.
+Directement impliqué dans la campagne de terreur menée avant et
+pendant les élections de 2008.
+Responsable des troubles politiques
+de Bindura. Officier supérieur, promu
+par le président en 2011.
+
+L’interdiction d’entrée et de transit prévue à l’art. 4, al. 1, ne s’applique pas.
 
 9
 
@@ -752,124 +690,121 @@ Nom
 
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+Raison de leur présence sur la liste
 
-26.
-
-Chinotimba,
-Joseph
-
-Vice-président des anciens combattants de la guerre de libération
-nationale, chef des milices de la
-ZANU-PF.
-
-27.
-
-Chipanga,
-Ancien vice-ministre de l’intérieur,
-Tongesai Shadreck né le 10.10.1940.
-
-28.
-
-Chipwere,
-Augustine
-
-Colonel, Bindura Sud.
-
-29.
-
-Chiremba, Mirirai
-
-Directeur de la cellule de renseignement financier de la Banque
-centrale du Zimbabwe, né le
-14.05.1962.
-
-30.
-
-Chitakunye,
-Eliphas
-
-Haute Cour de justice.
-
-31.
-
-Chitepo, Victoria
-
-32.
+18.
 
 Chiwenga,
 Constantine
 
-Membre du comité du Politburo
-de la ZANU-PF (anciennement
-ministre de l’information, ministre
-de la poste et des télécommunications, ministre du tourisme),
-né le 27.3.1928.
-Commandant des forces de défense
-zimbabwéennes, général (anciennement général de corps d’armée,
-armée de terre), né le 25.8.1956.
+19.
 
-Participant à des activités
-portant gravement atteinte
-à la démocratie, au respect
-des droits de l’homme et à
-l’Etat de droit, notamment
-par son implication directe
-dans la campagne de
-terreur menée avant et
-après les élections.
-Ancien membre du gouvernement ayant gardé des
-liens avec ce dernier.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Est lié au gouvernement et
-complice de l’élaboration
-ou de la mise en oeuvre de
-la politique de répression
-menée par l’Etat.
-A refusé d’autoriser des
-enquêtes sur les cas
-d’enlèvement et de torture
-par les agents de sécurité.
-Membre du Politburo et
-étroitement lié, en tant que
-telle, au gouvernement et à
-sa politique.
+Chombo, Ignatius
+Morgan Chiminya
 
-33.
+Membre du Commandement des
+opérations conjointes, et complice de
+l’élaboration ou de la mise en œuvre
+de la politique répressive menée par
+l’État. A fait appel à des militaires
+pour confisquer des exploitations
+agricoles. Lors des élections de 2008,
+a été l’un des principaux maîtres
+d’œuvre des violences qui ont marqué le déroulement du deuxième tour
+du scrutin présidentiel.
+Membre ZANU-PF du gouvernement
+et responsable de l’affaiblissement du
+MDC au sein de l’administration
+locale, à la suite des restrictions
+apportées au financement du MDC et
+du harcèlement dont celui- ci a fait
+l’objet.
 
-Chiwenga,
-Jocelyn
+20.
 
-34.
+Dinha, Martin
 
-Chiweshe, George
+Commandant des
+forces de défense
+zimbabwéennes,
+général (anciennement général de
+corps d’armée,
+armée de terre), né le
+25.8.1956. Passeport
+no AD000263.
+Carte d’identité
+no 63-327568M80
+Ministre de l’administration locale et
+du développement
+urbain et rural, né le
+1.8.1952. Passeport
+no AD000500.
+Carte d’identité
+no 70-086938D70
+Gouverneur de la
+province du Mashonaland Central
+
+21.
+
+Goche, Nicholas
+Tasunungurwa
+
+22.
+
+Gono, Gideon
+
+23.
+
+Gurira, Cephas T.
 
 10
 
-Membre des forces de
-sécurité et complice de
-l’élaboration ou de la mise
-en œuvre de la politique de
-répression menée par
-l’Etat.
-Femme d’affaires née le 19.5.1955, Participant à des activités
-épouse du général Chiwenga,
-portant gravement atteinte
-commandant des forces de défense. à la démocratie, au respect
-des droits de l’homme et à
-l’Etat de droit.
-Président de la commission électo- Est lié au gouvernement et
-complice de l’élaboration
-rale du Zimbabwe (juge à la Cour
-ou de la mise en œuvre de
-suprême et président du comité
-chargé des délimitations controver- la politique de répression
-menée par l’Etat.
-sées), né le 4.6.1953.
+Ministre des transports, des communications et du développement des
+infrastructures,
+(anciennement
+«Minister of State»
+chargé de la sécurité
+nationale au cabinet
+du président), né le
+1.8.1946.
+Carte d’identité
+no 63-355978S68
+Gouverneur de la
+Reserve Bank of
+Zimbabwe (banque
+centrale), né le
+29.11.1959. Passeport no AD000854.
+Carte d’identité
+no 58-001824K07
+Général de brigade;
+ancien colonel des
+forces de défense
+zimbabwéennes.
+Né le 1.5.1963.
+Carte d’identité
+no 29-061056D29
+
+Gouverneur de province lié à la
+faction ZANU-PF du gouvernement.
+Impliqué dans les perturbations dont
+les exploitations agricoles de la
+concession villageoise de Rockwood
+ont été la cible en 2009.
+Membre ZANU-PF du gouvernement. En juin 2008, a contraint toutes
+les ONG à cesser leur travail sur le
+terrain et la distribution de nourriture.
+Responsable de la base de la milice
+située à Shamva et impliqué dans les
+violences commises dans ce secteur.
+
+Lié à la faction ZANU-PF du gouvernement et complice de
+l’élaboration ou de la mise en œuvre
+de la politique répressive menée par
+l’État. A illégalement fait parvenir
+des fonds à la ZANU-PF en 2008.
+Directement impliqué dans la campagne de terreur menée avant et
+pendant les élections de 2008.
+Responsable d’incitations à la violence à Mhondoro.
 
 Mesures à l’encontre du Zimbabwe
 
@@ -879,125 +814,116 @@ Nom
 
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+Raison de leur présence sur la liste
 
-35.
+24.
 
-Chiwewe, Willard
+Gwekwerere,
+Stephen (alias
+Steven)
 
-Ancien gouverneur de la province
-de Masvingo (anciennement
-secrétaire principal chargé des
-affaires spéciales au cabinet du
-président), né le 19.3.1949.
+Colonel, Chinhoyi
 
-36.
+25.
 
-Chombo, Ignatius
-Morgan Chiminya
+Kachepa, Newton
 
-Ministre de l’administration locale,
-des travaux publics et du développement urbain, né le 1.8.1952.
+26.
 
-37.
+Karakadzai, Mike
+Tichafa
 
-Damasane, Abigail Vice-ministre de la condition
-féminine, de la parité et du
-développement communautaire.
+27.
 
-38.
+Kasukuwere,
+Saviour
 
-Deketeke, Pikirayi
+28.
 
-Président de la Zimbabwe Broadcasting Corporation et éditorialiste
-au Journal officiel progouvernemental «The Herald».
+Kazangarare,
+Jawet
 
-39.
+Député élu dans la
+circonscription de
+Mudzi Nord. Né le
+10.2.1970.
+Carte d’identité
+no 32-088209M48
+Général de brigade
+aérienne, province
+métropolitaine de
+Harare. Né le
+7.3.1957.
+Carte d’identité
+no 63-632526N13
+Ministre de la
+jeunesse, de
+l’indigénisation et de
+l’émancipation, et
+secrétaire adjoint du
+Politburo de la
+ZANU-PF, chargé de
+la jeunesse, né le
+23.10.1970.
+Carte d’identité
+no 45-046113Q45
+Conseiller ZANU-PF
+de la circonscription
+du Hurungwe septentrional et ancien
+combattant. Né le
+12.4.1957.
+Carte d’identité
+no 38-102814B58
 
-Dinha, Martin
+Directement impliqué dans la campagne de terreur menée avant et
+pendant les élections. Faisait partie
+du groupe qui a commis des agressions contre des personnes à Chinhoyi
+en 2008.
+Député, impliqué dans le meurtre de
+Peter Tom Butao le 14 avril 2008 et
+celui de Kingswell Mateta en juillet
+2008. A fait torturer de nombreux
+sympathisants du MDC dans sa
+circonscription.
+Directement impliqué dans la campagne de terreur menée avant et
+pendant les élections, en raison du
+rôle de premier plan qu’il a joué dans
+les enlèvements et les violences
+perpétrés à Harare en 2008.
 
-40.
+29.
 
-Dokora, Lazarus
+Khumalo,
+Sibangumuzi
 
-Gouverneur de la province du
-Mashonaland Central.
-Vice-ministre de l’enseignement
-supérieur, né le 3.11.1957.
+Général de brigade,
+province du Matebeleland septentrional.
+Né le 16.8.1954.
+Carte d’identité
+no 08-448357W73
 
-Ancien membre du gouvernement ayant gardé des
-liens avec ce dernier et
-portant une large responsabilité dans les graves
-violations des droits de
-l’homme.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Membre du gouvernement
-et participant, en tant que
-telle, à des activités
-portant gravement atteinte
-à la démocratie, au respect
-des droits de l’homme et à
-l’Etat de droit.
-Est lié au gouvernement et
-a participé à des activités
-portant gravement atteinte
-à la liberté d’expression et
-à l’indépendance des
-médias.
-Est lié au gouvernement.
+Membre ZANU-PF du gouvernement. A organisé les émeutes violentes qui se sont déroulées à Harare en
+février 2011.
 
-41.
-
-Dube, Tshinga
-Judge
-
-42.
-
-Gambe,
-Theophilus
-
-43.
-
-Georgias, Aguy
-
-Responsable de Zimbabwe
-Defence Industries et candidat de
-la ZANU-PF aux élections législatives, colonel à la retraite, né le
-3.7.1941.
-Président de la commission de
-surveillance électorale.
-Vice-ministre du développement
-économique, né le 22.6.1935
-
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Est lié au gouvernement et
-complice de l’élaboration
-ou de la mise en oeuvre de
-la politique de répression
-menée par l’Etat.
-Partage la responsabilité
-des élections frauduleuses
-de 2005.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
+Directement impliqué dans la campagne de terreur orchestrée par le
+gouvernement avant et pendant les
+élections de 2008. A dirigé les
+violentes persécutions subies par des
+sympathisants du MDC dans le
+Hurungwe, y compris des viols, des
+meurtres et la destruction
+d’habitations; est notamment impliqué dans le meurtre de Tapiwa
+Mubwanda, agent électoral du MDC
+dans la circonscription du Hurungwe
+septentrional, en mai 2008.
+Directement impliqué dans la campagne de terreur menée avant et
+pendant les élections. En février
+2011, aurait été partie prenante d’une
+stratégie consistant à déclencher
+violences et terreur en déployant des
+officiers supérieurs pour coordonner
+la campagne visant à maintenir
+Mugabe au pouvoir.
 
 11
 
@@ -1009,283 +935,223 @@ Nom
 
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+30.
 
-44.
+Kunonga, Nolbert
+(alias Nobert)
 
-Goche, Nicholas
-Tasunungurwa
+Evêque anglican
+auto-proclamé
 
-Ministre de la fonction publique,
-du travail et des affaires sociales
-(anciennement ministre d’Etat
-chargé de la sécurité nationale
-au cabinet du président),
-né le 1.8.1946.
+31.
 
-45.
+Kwainona, Martin
 
-Gono, Gideon
+32.
 
-Gouverneur de la Banque centrale
-du Zimbabwe, né le 29.11.1959.
+Kwenda, R.
 
-46.
+33.
 
-Gono, Helen
-(alias Hellin)
-Mushanyuri
+Langa, Andrew
 
-Epouse de Gideon Gono,
-née le 6.5.1962.
+34.
 
-47.
+Mabunda,
+Musarashana
 
-Gula-Ndebele,
-Sobuza
+35.
 
-Ancien Procureur-Général (anciennement président de la commission
-de surveillance électorale).
+Machaya, Jason
+(alias Jaison) Max
+Kokerai
 
-48.
+36.
 
-Gumbo, Rugare
-Eleck Ngidi
-
-Ancien Ministre de l’agriculture
-(anciennement ministre du
-développement économique),
-né le 8.3.1940.
-
-49.
-
-Gurira, Cephas T.
-
-Colonel, Mhondoro
-Mubaira.
-
-50.
-
-Gwekwerere,
-Stephen
-
-Colonel, Chinhoyi.
-
-51.
-
-Hungwe, Josaya
-(alias Josiah)
-Dunira
-
-Ancien gouverneur de la province
-de Masvingo, né le 7.11.1935.
-
-52.
-
-Huni, Munyaradzi
-
-53.
-
-Jangara (alias
-Changara),
-Thomsen
-
-Journaliste au journal officiel
-progouvernemental «The Herald»,
-passeport: BN160327.
-Préfet de police adjoint,
-responsable du district de Harare
-Sud.
-
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Est lié au gouvernement et
-complice de l’élaboration
-ou de la mise en oeuvre de
-la politique de répression
-menée par l’Etat.
-A soutenu le régime et en
-a profité par le biais de
-liens étroits avec un des
-principaux membres du
-gouvernement.
-Est lié au gouvernement et
-complice de l’élaboration
-ou de la mise en œuvre de
-la politique de répression
-menée par l’Etat.
-Ancien membre du gouvernement et participant,
-en tant que tel, à des
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Est lié au gouvernement et
-porte une large responsabilité dans les graves
-violations des droits de
-l’homme.
-A attisé la campagne de
-terreur menée avant et
-après les élections.
-Membre des forces de
-sécurité et portant une
-large responsabilité dans
-les graves violations de la
-liberté de réunion
-pacifique.
+Made, Joseph
+Mtakwese
 
 12
 
+Raison de leur présence sur la liste
+
+Défenseur virulent du régime. Ses
+partisans ont reçu le soutien de la
+police lorsqu’ils commettaient des
+actes de violence contre des fidèles
+en 2011.
+Commissaire adjoint, Haut responsable de la police, a
+né le 19.1.1953;
+transmis l’ordre aux autorités locales
+passeport no
+de lancer des incitations à la violence
+AD001073.
+dans le village de Kanyuchi, district
+Carte d’identité
+du Mont Darwin, en avril 2008.
+no 63-293627V45
+Major, district de
+Directement impliqué dans la camZaka Est
+pagne de terreur menée avant et
+pendant les élections. A joué un rôle
+de premier plan dans les violences
+commises à Zaka en 2008.
+Vice-ministre de la
+Membre ZANU-PF du gouvernefonction publique
+ment. En 2005, a ouvert le feu sur 11
+(anciennement vice- membres de l’assemblée des jeunes
+ministre des transdu MDC. A procédé à des actes
+ports et des commu- d’intimidation d’électeurs un jour de
+nications). Né le
+scrutin, en 2008.
+13.1.1965.
+Carte d’identité
+no 21-017934E21
+«Assistant Police
+Membre des forces de sécurité,
+Commissioner».
+largement responsable de graves
+Né le 11.11.1958.
+violations du droit à la liberté de
+Carte d’identité
+réunion pacifique. A orchestré les
+no 22-026198T13
+bastonnades, actes de torture et de
+répression commis le 11 mars 2007.
+En juin 2008, a menacé de tuer
+Lovemore Madhuku.
+Gouverneur de la
+Gouverneur de la province des
+province des MidMidlands. Lié à la faction ZANU-PF
+lands. Ancien vicedu gouvernement. A usé de son
+ministre des mines et influence pour bloquer l’enquête sur
+du développement
+un meurtre à caractère politique que
+minier, né le
+son fils aurait commis.
+13.6.1952.
+Carte d’identité
+no 26-003018Z26
+Ministre de
+Membre ZANU-PF du gouvernel’ingénierie agricole ment.
+et de la mécanisation
+(anciennement
+ministre de
+l’agriculture et du
+développement
+rural), né le
+21.11.1954. Passeport no AN000144.
+Carte d’identité
+no 29-128547N42
+
 Mesures à l’encontre du Zimbabwe
+
+946.209.2
 
 Nom
 
 Fonction, autres informations
 
-54.
+Raison de leur présence sur la liste
 
-Kachepa, Newton
+37.
 
-Membre du Parlement pour Mudzi
-Nord.
+Madzongwe, Edna
+(alias Edina)
 
-55.
+Présidente ZANUPF du Sénat, née le
+11.7.1943.
+Carte d’identité
+no 63-748119H32
 
-Kangai, Kumbirai
+38.
 
-56.
+Mahofa, Shuvai
+Ben
 
-Karakadzai, Mike
-Tichafa
+39.
 
-57.
+Maluleke, Titus
 
-Karimanzira,
-David Ishemunyoro Godi
+40.
 
-58.
+Mangwana, Paul
+Munyaradzi
 
-Kasukuwere,
-Saviour
+41.
 
-59.
+Marumahoko,
+Reuben
 
-Kaukonde, Ray
-Joseph
+42.
 
-60.
+Mashava, G.
 
-Kazangarare,
-Jawet
+Ancienne viceministre de la jeunesse, de la parité et
+de la création
+d’emplois, née le
+4.4.1941. Passeport
+no AD000369.
+Carte d’identité
+no 27-031942V27
+Gouverneur de
+province: Masvingo
+(anciennement: viceministre de
+l’éducation, des
+sports et de la
+culture)
+Président du Comité
+constitutionnel
+restreint (COPAC) et
+ancien «Minister of
+State» chargé de
+l’indigénisation et de
+l’émancipation, né le
+10.8.1961. Passeport
+no AD000459.
+Carte d’identité
+no 22-017031E12
+Vice-ministre de
+l’intégration régionale et de la coopération internationale et
+ancien vice-ministre
+des affaires étrangères (anciennement
+vice-ministre de
+l’intérieur), né le
+4.4.1948.
+Carte d’identité
+no 63-311317Y71
+Colonel, Chiredzi
+Central
 
-61.
+Membre du Politburo de la ZANUPF. A usé de son influence pour
+justifier l’engagement de poursuites à
+caractère politique en février 2008.
+Impliquée dans les violences perpétrées à Chegutu, y compris la
+confiscation de l’exploitation
+d’agrumes «Stockdale Citrus Estate»
+en 2008; a donné des ordres directs à
+ceux qui ont mené la répression.
+A soutenu la mise en place de centres
+de torture dans la province de Masvingo. Des tortionnaires de ces
+centres ont tué Mapurisa Zvidzai et
+Tiziro Moyo, les 24 avril et 11 juin
+2008 respectivement.
 
-Kazembe, Joyce
-Laetitia
+Gouverneur de province lié à des
+membres ZANU-PF du gouvernement. A milité en faveur des invasions de terres dans la province de
+Masvingo en 2009.
+Membre ZANU-PF du gouvernement. A soutenu et orchestré les
+activités de bandes de la ZANU-PF
+qui ont semé la terreur dans le Chivi
+central en mai-juin 2008.
 
-62.
+Membre ZANU-PF du gouvernement. Commandant de la milice de la
+ZANU-PF dans le district de Hurungwe. Avec un groupe de sympathisants de la ZANU-PF et d’anciens
+combattants, a agressé des sympathisants de la MDC et détruit plusieurs
+habitations dans ce district entre avril
+et juillet 2008.
 
-Kereke, Munyaradzi
-
-63.
-
-Khumalo,
-Sibangumuzi
-
-64.
-
-Kunonga, Nolbert
-(alias Nobert)
-
-946.209.2
-
-Raison de leur présence sur la
-liste
-
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Membre du comité du Politburo de Membre du Politburo et
-la ZANU-PF, né le 17.2.1938.
-étroitement lié, en tant que
-tel, au gouvernement et à
-sa politique.
-Général de brigade aérienne,
-Directement impliqué dans
-Province de la Métropole de
-la campagne de terreur
-Harare.
-menée avant et après les
-élections.
-Gouverneur de la province de
-Est lié au gouvernement et
-Harare et secrétaire du Politburo de porte une large responla ZANU-PF, chargé des finances, sabilité dans les graves
-né le 25.5.1947.
-violations des droits de
-l’homme.
-Vice-ministre de la jeunesse et de
-Membre du gouvernement
-la création d’emplois et secrétaire
-et participant, en tant que
-adjoint du Politburo de la ZANUtel, à des activités portant
-PF, chargé de la jeunesse, né le
-gravement atteinte à la
-23.10.1970.
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Ancien Gouverneur de la province Est lié au gouvernement et
-de Mashonaland Est,
-porte une large responné le 4.3.1963.
-sabilité dans les graves
-violations des droits de
-l’homme.
-Conseiller de la ZANU-PF à
-Directement impliqué dans
-Hurungwe Nord et ancien combat- la campagne de terreur
-tant.
-orchestrée par le gouvernement avant et après les
-élections.
-Vice-présidente de la commission
-Partage la responsabilité
-électorale du Zimbabwe et préside la procédure électorale
-dente de sa section de surveillance frauduleuse de 2008.
-des médias.
-Conseiller principal auprès du
-Est lié au gouvernement et
-Gouverneur de la Banque centrale
-complice de l’élaboration
-du Zimbabwe, né le 29.7.1972.
-ou de la mise en oeuvre de
-la politique de répression
-menée par l’Etat.
-Général de brigade, Matebeleland
-Directement impliqué dans
-Nord.
-la campagne de terreur
-menée avant et après les
-élections.
-Evêque anglican auto-proclamé.
-A soutenu très énergiquement le régime. Ses fidèles
-ont commis des actes de
-violence avec l’appui de la
-police.
+A été à la tête des violences à caractère politique de Chirendzi, en 2008.
 
 13
 
@@ -1297,255 +1163,233 @@ Nom
 
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+Raison de leur présence sur la liste
 
-66.
+43.
 
-Kuruneri,
-Christopher
-Tichaona
-Kwainona, Martin
+Masuku, Angeline
 
-Ancien ministre des finances et
-du développement économique,
-né le 4.4.1949.
-Préfet adjoint, né le 19.1.1953,
-passeport AD001073.
+Gouverneur de province lié à la
+faction ZANU-PF du gouvernement.
 
-67.
+44.
 
-Kwenda, R.
+Mathema, Cain
+Ginyilitshe
+Ndabazekhaya
 
-Major, Zaka Est.
+45.
 
-68.
+Mathuthu, Thokozile (alias Sithokozile)
 
-Langa, Andrew
+46.
 
-Vice-ministre de l’environnement
-et du tourisme (anciennement viceministre des transports et des
-communications).
+Matibiri, Innocent
+Tonderai
 
-69.
+47.
 
-Lesabe, Thenjiwe
-V.
+Matiza, Joel
+Biggie
 
-Membre du comité du Politburo
-de la ZANU-PF, née en 1933.
+Gouverneur de la
+province du Matabeleland méridional et
+secrétaire du Politburo de la ZANU- PF,
+chargée des personnes handicapées et
+défavorisées, née le
+14.10.1936.
+Carte d’identité
+no 08-266228E19
+Gouverneur de la
+province de Bulawayo. Né le
+28.1.1948.
+Carte d’identité
+no 63-682168J73
+Gouverneur de
+province Matabeleland Nord et secrétaire adjoint du
+Politburo de la
+ZANU-PF, chargée
+des transports et des
+services sociaux
+Préfet de police
+adjoint. Né le
+9.10.1968.
+Carte d’identité
+no 63-729730V70
+Ancien vice-ministre
+du logement rural et
+des équipements
+sociaux, né le
+17.8.1960. Passeport
+no ZA557399
 
-70.
+48.
 
-Mabunda,
-Musarashana
+Matonga, Brighton Vice-ministre de
+(alias Bright)
+l’information et de la
+communication,
+né en 1969
 
-Préfet de police adjoint.
+49.
 
-71.
+Mhandu, Cairo
+(alias Kairo)
 
-Machaya, Jason
-(alias Jaison) Max
-Kokerai
+50.
 
-72.
-
-Made, Joseph
-Mtakwese
-
-Gouverneur de la province de
-Midlands. Ancien vice-ministre
-des mines et du développement
-minier, né le 13.6.1952.
-Ministre d’Etat chargé du génie
-rural et de la mécanisation (anciennement: ministre de l’agriculture et
-du développement rural), né le
-21.11.1954.
-
-Ancien membre du
-gouvernement ayant gardé
-des liens avec ce dernier.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Membre du Politburo et
-étroitement lié, en tant que
-tel, au gouvernement et à
-sa politique.
-Membre des forces de
-sécurité et portant une
-large responsabilité dans
-les graves violations de la
-liberté de réunion
-pacifique.
-Ancien membre du
-gouvernement ayant gardé
-des liens avec ce dernier.
-
-73.
-
-Made,
-Patricia A.
-
-Ancienne directrice d’Inter-Press
-Service, épouse de Joseph Made.
-
-74.
-
-Madzongwe, Edna
-(alias Edina)
-
-Présidente ZANU-PF du sénat, née
-le 11.7.1943.
-
-65.
+Mhonda, Fidellis
 
 14
 
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-A soutenu le régime et en
-a profité par le biais de
-liens étroits avec un des
-principaux membres du
-gouvernement et a participé à des activités portant
-atteinte à la liberté
-d’expression et à
-l’indépendance des
-médias.
-Membre du Politburo et
-étroitement liée, en tant
-que telle, au gouvernement
-et à sa politique.
+Major de l’Armée
+nationale du Zimbabwe (ZNA). Né le
+23.11.1960.
+Carte d’identité
+no 63-371574V15
+Colonel, district de
+Rushinga. Né le
+2.1.1958.
+Carte d’identité
+no 75-139696G81
+
+Gouverneur de province lié à la
+faction ZANU-PF du gouvernement.
+
+Gouverneur de province lié à la
+faction ZANU-PF du gouvernement.
+En juin 2008, a profité de sa position
+pour lancer des incitations à la haine
+contre les sympathisants du MDC.
+
+Haut responsable des forces de
+sécurité, impliqué dans le meurtre
+d’un ouvrier agricole.
+Ancien membre ZANU-PF du gouvernement. A mis sur pied des bases
+dans le district de Murehwa (ouest et
+sud), à partir desquelles des sympathisants de la ZANU-PF qu’il supervisait ont tué Edward Pfuka le 17 juin
+2008 et Moses Nyada le 19 juin 2008.
+Ancien membre ZANU-PF du
+gouvernement. Porte- parole du parti.
+A dirigé un groupe de sympathisants
+de la ZANU-PF qui a assassiné la
+femme de Dadidrayi Chipiro.
+Directement impliqué dans la campagne de terreur menée avant et après
+les élections de 2008. A dirigé un
+groupe de sympathisants et d’anciens
+combattants qui a tué Gibbs Tawenga
+et Hama Ngowani le 30 juin 2008.
+Directement impliqué dans la campagne de terreur menée avant et
+pendant les élections de 2008. A été à
+la tête de violences politiques à
+Rushinga.
 
 Mesures à l’encontre du Zimbabwe
 
+946.209.2
+
 Nom
-
-75.
-76.
-
-77.
-
-78.
-
-79.
-
-80.
-
-81.
-
-82.
-83.
-
-84.
 
 Fonction, autres informations
 
-946.209.2
+Raison de leur présence sur la liste
 
-Raison de leur présence sur la
-liste
+51.
 
-Ancien membre du gouvernement ayant gardé des
-liens avec ce dernier.
-Est lié au gouvernement et
-porte une large responsabilité dans les graves
-violations de la liberté
-d’expression et de l’indépendance des médias.
-Makwanya, Judith Journaliste à la Zimbabwe BroadA attisé la campagne de
-casting Corporation, née le
-terreur orchestrée par le
-22.10.1963.
-gouvernement avant et
-après les élections de
-2008.
-Makwavarara,
-Ancien maire de Harare.
-Est lié au gouvernement et
-Sekesai
-porte une large responsabilité dans les graves
-violations des droits de
-l’homme.
-Malinga, Joshua
-Secrétaire adjoint du Politburo de
-Membre du Politburo et
-la ZANU-PF, chargé des personnes étroitement lié, en tant que
-handicapées et défavorisées, né le
-tel, au gouvernement et à
-28.4.1944.
-sa politique.
-Maluleke, Titus
-Gouverneur de province: Masvingo Ancien membre du gou(anciennement: vice-ministre de
-vernement et participant,
-l’éducation, des sports et de la
-en tant que tel, à des
-culture).
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Mangwana, Paul
-Ministre d’Etat chargé de
-Membre du gouvernement
-Munyaradzi
-l’indigénisation et de
-et participant, en tant que
-l’autonomisation, né le 10.8.1961. tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Ancien vice-ministre de l’industrie Ancien membre du gouManyonda,
-et du commerce international, né le vernement ayant gardé des
-Kenneth
-10.8.1934.
-liens avec ce dernier.
-Vhundukai
-Marumahoko,
-Vice-ministre des affaires
-Membre du gouvernement
-Reuben
-étrangères (anciennement:
-et participant, en tant que
-vice-ministre de l’intérieur),
-tel, à des activités portant
-né le 4.4.1948.
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Masawi, Ephrahim Ancien gouverneur de la province: Est lié au gouvernement et
-Sango
-Mashonaland Central
-porte une large responsabilité dans les graves
-violations des droits de
-l’homme.
-Mahofa, Shuvai
-Ben
+Midzi, Amos
+Bernard
+(Mugenva)
 
-Ancien vice-ministre de la jeunesse, de la parité et de la création
-d’emplois, née le 4.4.1941.
-Mahoso, Tafataona Président de la Commission des
-médias et de l’information.
+Ancien ministre des
+mines et du développement minier
+(anciennement
+ministre de l’énergie
+et de l’électricité), né
+le 4.7.1952
+
+52.
+
+Mnangagwa,
+Emmerson
+Dambudzo
+
+53.
+
+Mohadi, Kembo
+Campbell Dugishi
+
+54.
+
+Moyo, Gilbert
+
+Ministre de la
+défense, né le
+15.9.1946. Passeport
+no AD00060.
+Carte d’identité
+no 63-450183P67
+Co-ministre de
+l’intérieur (anciennement vice-ministre
+de l’administration
+locale, des travaux
+publics et du logement), né le
+15.11.1949.
+Carte d’identité
+no 02-012912X02
+«Ancien combattant», chef des
+milices du ZANU-PF
+
+Président du parti ZANU-PF à
+Harare. Ancien membre du gouvernement, lié à la faction ZANU-PF du
+gouvernement. A organisé le transport de sympathisants de la ZANUPF et de soldats qui ont attaqué des
+personnes et détruit des habitations
+en juin 2008. Associé à des violences
+à Epworth; a donné son appui à des
+bases de la milice en 2008 et à
+nouveau en 2011.
+Membre ZANU-PF du gouvernement
+et membre du Commandement des
+opérations conjointes.
+
+55.
+
+Moyo, Jonathan
+Nathaniel
+
+56.
+
+Moyo, Sibusio
+Bussie
+
+Membre ZANU-PF du gouvernement
+et membre du Commandement des
+opérations conjointes.
+
+Directement impliqué dans la campagne de terreur menée avant et
+pendant les élections de 2008 dans le
+Mashonaland occidental (Chegutu);
+impliqué dans des confiscations
+d’exploitations agricoles avec violences.
+Ancien membre du gouvernement
+ZANU-PF. A incité à la violence et à
+la haine et est à l’origine de lois
+portant atteinte à la liberté
+d’expression.
+
+Ancien «Minister of
+State» chargé de
+l’information et de la
+communication au
+cabinet du président,
+né le 12.1.1957.
+Passeport
+no AD000432.
+Carte d’identité
+no 63-857281M73
+Général de brigade
+Directement impliqué dans la camde l’Armée nationale pagne de terreur menée avant et après
+du Zimbabwe (ZNA) les élections, y compris l’assassinat
+de sympathisants du MDC.
 
 15
 
@@ -1557,131 +1401,89 @@ Nom
 
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+Raison de leur présence sur la liste
 
-85.
+57.
 
-Mashava, G.
+Moyo, Simon
+Khaya
 
-Colonel, Chiredzi Central
+Membre du Politburo de la ZANUPF toujours associé à sa politique
+répressive.
 
-86.
+58.
 
-Masuku, Angeline
+Mpabanga, S.
 
-87.
+Président du Politburo de la ZANU- PF,
+Secrétaire adjoint
+chargé des affaires
+juridiques, né en
+1945. Né le
+1.10.1945. Passeport
+no ZD001512.
+Carte d’identité
+no 63-735452P56
+Lieutenant-colonel,
+Mwenezi oriental
 
-Matanyaire,
-Munyaradzi
+59.
 
-Gouverneur de province: Matabeleland Sud et secrétaire adjoint
-du Politburo de la ZANU-PF,
-chargée des personnes handicapées
-et défavorisées, née le 14.10.1936.
-Directeur général de l’agence
-Zimbabwe Inter-Africa News.
+Mpofu, Obert
+Moses
 
-88.
+60.
 
-Mathema, Cain
-Ginyilitshe
-Ndabazekhaya
+Msipa, Cephas
+George
 
-Gouverneur de la province
-Bulawayo.
+61.
 
-89.
-
-Mathuthu,
-Thokozile
-
-90.
-
-Matiza, Joel
-Biggie
-
-Gouverneur de province Matabeleland Nord et secrétaire adjoint du
-Politburo de la ZANU-PF, chargée
-des transports et des services
-sociaux.
-Vice-ministre du logement rural
-et des équipements sociaux,
-né le 17.8.1960.
-
-91.
-
-Matonga, Brighton Vice-ministre de l’information et
-de la communication, né en 1969.
-
-92.
-
-Matshalaga, Obert
-
-Vice-ministre de l’intérieur
-(anciennement: vice-ministre
-des affaires étrangères),
-né le 21.4.1951 à Mhute KraalZvishavane.
-
-93.
-
-Matshiya, Melusi
-(Mike)
-
-Secrétaire permanent, ministère
-de l’intérieur.
-
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Est lié au gouvernement et
-porte une large responsabilité dans les graves
-violations des droits de
-l’homme.
-Est lié au gouvernement et
-a participé à des activités
-portant gravement atteinte
-à la liberté d’expression et
-à l’indépendance des
-médias.
-Est lié au gouvernement et
-porte une large responsabilité dans les graves violations des droits de
-l’homme.
-Est lié au gouvernement et
-porte une large responsabilité dans les graves
-violations des droits de
-l’homme.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
+Muchena, Henry
 
 16
+
+Directement impliqué dans la campagne de terreur menée avant et
+pendant les élections. A été à la tête
+de violences politiques dans le
+district de Mwenezi.
+Ministre des mines et Membre ZANU-PF du gouvernedu développement
+ment. En mars 2008, a incité des
+minier, ancien
+sympathisants de la ZANU-PF à
+ministre de l’indusexpulser des opposants MDC de leur
+trie et du commerce
+domicile afin de les empêcher de
+international (anvoter.
+ciennement gouverneur de la province
+du Matabeleland
+septentrional)
+(Secrétaire adjoint du
+Politburo de la
+ZANU-PF, chargé de
+la sécurité nationale),
+né le 12.10.1951.
+Passeport
+no ZD001549.
+Carte d’identité
+no 08-186074F79
+Ancien gouverneur
+Ancien gouverneur provincial lié à la
+de province: Midfaction ZANU- PF du gouvernement.
+lands, né le 7.7.1931;
+Passeport
+no ZD001500,
+Carte d’identité
+no 63-358147A67
+Général de division
+Officier supérieur lié à la ZANU-PF,
+aérienne, province
+directement impliqué dans la camdes Midlands. Chef
+pagne de terreur menée avant et
+de l’intendance de la pendant les élections. A été à la tête
+ZANU-PF
+de violences à Zhombe et Gokwe en
+2008.
 
 Mesures à l’encontre du Zimbabwe
 
@@ -1691,1507 +1493,1014 @@ Nom
 
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+Raison de leur présence sur la liste
 
-94.
+62.
 
-Mavhaire,
-Dzikamai
+Muchena, Olivia
+Nyembesi (alias
+Nyembezi)
 
-Membre du comité du Politburo
-de la ZANU-PF.
+Membre ZANU-PF du gouvernement. Liée à des assassinats politiques et personnellement impliquée
+dans la destruction du domicile de
+Revai Kativhu le 1er mai 2008.
 
-95.
+63.
 
-Mbiriri, Partson
+Muchinguri,
+Oppah Chamu
+Zvipange
 
-Secrétaire permanent, ministère de
-l’administration locale, des travaux
-publics et du développement
-urbain.
+64.
 
-96.
+Muchono, C.
 
-Mhandu, Cairo
-(alias Kairo)
+Ministre de la
+condition féminine,
+de la parité et du
+développement
+communautaire,
+anciennement
+«Minister of State»
+chargée des sciences
+et de la technologie
+au cabinet du président (anciennement
+«Minister of State»
+au cabinet du viceprésident Msika),
+née le 18.8.1946.
+Passeport
+no AD000086.
+Carte d’identité
+no 63-337191X50
+Secrétaire du Politburo de la ZANUPF, chargée de
+l’égalité entre les
+sexes et de la culture
+(anciennement
+ministre de la condition féminine, de la
+parité et du développement communautaire), née le
+14.12.1958.
+Carte d’identité
+no 63-741411R50
+Lieutenant-colonel,
+Mwenezi Ouest
 
-Major de l’armée nationale
-du Zimbabwe.
+65.
 
-97.
+Mudede, Tobaiwa
+(alias Tonneth)
 
-Mhonda, Fidellis
+«Registrar General»,
+né le 22.12.1942.
+Carte d’identité
+no 36-452750E70
 
-Colonel, Rushinga
+66.
 
-98.
+Mudenge, Isack
+Stanilaus
+Gorerazvo
 
-Midzi, Amos
-Bernard
-(Mugenva)
+Ministre de
+l’enseignement
+supérieur (anciennement ministre des
+affaires étrangères),
+né le 17.12.1941 ou
+le 17.12.1948.
+Passeport no
+AD000964.
+Carte d’identité
+no 63-645385Q22
 
-Ancien ministre des mines et du
-développement minier (anciennement: ministre de l’énergie et de
-l’électricité), né le 4.7.1952.
+Ancien membre ZANU-PF du
+gouvernement, toujours membre du
+Politburo de la ZANU-PF. A joué un
+rôle majeur dans les violences commises dans la province de Masvingo
+en 2008.
 
-99.
-
-Mnangagwa,
-Emmerson
-Dambudzo
-
-Ministre du logement rural et des
-équipements sociaux (anciennement: président du parlement),
-né le 15.9.1946.
-
-100. Mohadi, Kembo
-Campbell Dugishi
-
-Ministre de l’intérieur (anciennement: vice-ministre de
-l’administration locale, des travaux
-publics et du logement),
-né le 15.11.1949.
-
-101. Mombeshora,
-Millicent
-Sibongile
-
-Responsable de la planification
-stratégique et des projets spéciaux
-de la Banque centrale du
-Zimbabwe, né le 8.7.1965,
-passeport: BN177069.
-«Ancien combattant», chef des
-milices du ZANU-PF.
-
-Membre du Politburo et
-étroitement lié, en tant que
-tel, au gouvernement et à
-sa politique.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Ancien membre du gouvernement et participant,
-en tant que tel, à des
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Est lié au gouvernement et
-complice de l’élaboration
-ou de la mise en oeuvre de
-la politique de répression
-menée par l’Etat.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections dans le Mashonaland Ouest (Chegutu).
-
-102. Moyo, Gilbert
+Directement impliqué dans la campagne de terreur menée avant et
+pendant les élections, en raison du
+rôle de premier plan qu’il a joué dans
+le district de Mwenezi en 2008.
+Lié à la faction ZANU-PF du gouvernement et complice de
+l’élaboration ou de la mise en œuvre
+de la politique menée par l’État,
+notamment en relation avec les
+fraudes électorales.
+Membre ZANU-PF du gouvernement.
 
 17
 
 946.209.2
 
-Nom
-
 Commerce extérieur
+
+Nom
 
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+Raison de leur présence sur la liste
 
-103. Moyo, Jonathan
+67.
 
-Ancien ministre d’Etat chargé de
-l’information et de la communication au cabinet du président,
-né le 12.1.1957.
+Mudonhi,
+Columbus
 
-104. Moyo, July Gabarari
+Inspecteur adjoint de
+la Police nationale
+du Zimbabwe (ZRP)
 
-Ancien ministre de l’énergie et
-de l’électricité (anciennement:
-ministre de la fonction publique,
-du travail et des affaires sociales),
-né le 7.5.1950.
-Général de brigade de l’armée
-nationale du Zimbabwe.
+68.
 
-Ancien membre du gouvernement participant à
-des activités portant
-gravement atteinte aux
-libertés fondamentales.
-Ancien membre du gouvernement ayant gardé des
-liens avec ce dernier.
+Mugabe, Grace
 
-105. Moyo, Sibusio
-Bussie
-106. Moyo, Simon
-Khaya
-107. Mpabanga, S.
+69.
 
-108. Mpofu, Obert
-Moses
+Mugariri,
+Bothwell
 
-109. Msipa, Cephas
-George
+Née le 23.7.1965;
+passeport no
+AD001159.
+Carte d’identité
+no 63-646650Q70
+Anciennement
+«Senior Assistant
+Police Commissioner»
 
-110. Muchechetere,
-Happison
+70.
 
-111. Muchena, Henry
+Mujuru, Joyce
+Teurai Ropa
 
-112. Muchena, Olivia
-Nyembesi (alias
-Nyembezi)
+Directement impliqué dans la campagne de terreur menée avant et après
+les élections, en raison du rôle de
+premier plan qu’il a joué dans le
+district de Buhera en 2008.
+Liée à la faction ZANU-PF du
+gouvernement. A confisqué Iron
+Mask Estate en 2002; soupçonnée de
+tirer illégalement d’importants profits
+de l’extraction de diamants.
+Ancien membre des forces de sécurité, largement responsable de graves
+violations du droit à la liberté de
+réunion pacifique. En tant qu’officier
+en poste à Harare, lié aux opérations
+violentes menées en mars 2007.
+Membre ZANU-PF du gouvernement.
+
+71.
+
+Mumba, Isaac
+
+72.
+
+Mumbengegwi15,
+Simbarashe
+Simbanenduku
+
+73.
+
+Murerwa, Herbert
+Muchemwa
+
+74.
+
+Musariri,
+Munyaradzi
+
+15
 
 18
 
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Ambassadeur en Afrique du Sud et Membre du Politburo
-secrétaire adjoint du Politburo de la ayant gardé des liens avec
-le gouvernement et sa
-ZANU-PF, chargé des affaires
-juridiques, né en 1945.
-politique.
-Lieutenant-colonel, Mwenezi Est.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Ministre de l’industrie et du comMembre du gouvernement
-merce international (anciennement: et participant, en tant que
-gouverneur de la province du
-tel, à des activités portant
-Matabeleland Nord) (Secrétaire
-gravement atteinte à la
-adjoint du Politburo de la ZANUdémocratie, au respect des
-PF, chargé de la sécurité
-droits de l’homme et à
-nationale), né le 12.10.1951.
-l’Etat de droit.
-Ancien gouverneur de province:
-Est lié au gouvernement et
-Midlands, né le 7.7.1931.
-porte une large responsabilité dans les graves
-violations des droits de
-l’homme.
-Directeur général par intérim
-Est lié au gouvernement et
-de la Zimbabwe Broadcasting
-a participé à des activités
-Corporation.
-portant gravement atteinte
-à la liberté d’expression et
-à l’indépendance des
-médias.
-Vice-général de corps aérien,
-Directement impliqué dans
-Midlands.
-la campagne de terreur
-menée avant et après les
-élections.
-Ministre d’Etat chargé des sciences Membre du gouvernement
-et de la technologie au cabinet du
-et participant, en tant que
-président (anciennement: ministre
-tel, à des activités portant
-d’Etat au cabinet du vice-président gravement atteinte à la
-Msika), née le 18.8.1946.
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
+Vice-présidente
+(anciennement
+ministre des ressources en eau et du
+développement des
+infrastructures), née
+le 15.4.1955.
+Carte d’identité
+no 63-445325J18
+Commissaire
+principal
+
+Ministre des affaires
+étrangères, né le
+20.7.1945. Passeport
+no AD001086.
+Carte d’identité
+no 63-677272A12
+Ministre des terres et
+du repeuplement des
+campagnes, né le
+31.7.1941. Passeport
+no AD001167.
+Carte d’identité
+no 25-021670R25
+«Assistant Police
+Commissioner»
+
+Directement impliqué dans la campagne de terreur menée avant et après
+les élections de 2008. A fait partie de
+la chaîne de commandement ayant
+organisé les violences commises dans
+le village de Soka situé dans le
+district de Muzarabani.
+Membre ZANU-PF du gouvernement.
+
+Membre ZANU-PF du gouvernement.
+
+Haut responsable des forces de
+sécurité largement responsable de
+graves violations du droit à la liberté
+de réunion pacifique, notamment à
+Murambatsvina en juillet 2005.
+
+L’interdiction d’entrée et de transit prévue à l’art. 4, al. 1, ne s’applique pas.
 
 Mesures à l’encontre du Zimbabwe
 
 Nom
 
-946.209.2
+75.
+
+76.
+
+77.
+
+78.
+
+79.
+
+Mushohwe,
+Christopher
+Chindoti
 
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+Gouverneur de
+province: Manicaland. (Anciennement
+ministre des transports et des communications, viceministre des transports et des communications), né le
+6.2.1954.
+Carte d’identité
+no 63-101480P75
+Mutasa, Didymus «Minister of State»
+Noel Edwin
+chargé des affaires
+présidentielles au
+cabinet du président,
+anciennement
+«Minister of State»
+chargé de la sécurité
+nationale, de la
+réforme agraire et de
+la redistribution des
+terres au cabinet du
+président, et secrétaire de la ZANU-PF
+chargé de
+l’administration, né
+le 27.7.1935.
+Carte d’identité
+no 63-358184Q42
+Mutezo, Munacho Ancien ministre des
+Thomas Alvar
+ressources en eau et
+du développement
+des infrastructures.
+Né le 14.2.1954.
+Passeport no
+AN187189.
+Carte d’identité
+no 29-129727W44
+Mutinhiri, Ambros Ancien ministre de la
+(alias Ambrose)
+jeunesse, de la parité
+et de la création
+d’emplois, général
+de brigade à la
+retraite. Né le
+22.2.1944. Passeport
+no AD000969.
+Carte d’identité
+no 63-285106H32
+Mutsvunguma, S. Colonel, Headlands
 
-113. Muchinguri,
-Oppah Chamu
-Zvipange
+946.209.2
 
-Secrétaire du Politburo de la
-ZANU-PF, chargée de la parité
-et de la culture (anciennement:
-ministre de la condition féminine,
-de la parité et du développement
-communautaire),
-née le 14.12.1958.
+Raison de leur présence sur la liste
 
-114. Muchono, C.
+Gouverneur de province lié à la
+ZANU-PF. En février 2009, accompagné de soldats, a déclaré aux
+membres de la communauté de
+Chiadzwa qu’ils seraient déplacés
+sans compensation.
 
-Lieutenant-colonel, Mwenezi
-Ouest.
+Membre ZANU-PF du gouvernement. Impliqué dans des meurtres au
+Manicaland.
 
-115. Mudede, Tobaiwa
-(alias Tonneth)
-
-«Registrar General»,
-né le 22.12.1942.
-
-116. Mudenge, Isack
-Stanilaus
-Gorerazvo
-
-Ministre de l’enseignement supérieur (anciennement: ministre
-des affaires étrangères),
-né le 17.12.1941.
-
-117. Mudonhi,
-Columbus
-
-Inspecteur adjoint de l’armée
-nationale du Zimbabwe.
-
-118. Mudzvova, Paul
-
-Sergent
-
-119. Mugabe, Grace
-
-Née le 23.7.1965, passeport:
-AD001159.
-
-120. Mugabe, Leo
-
-Directeur de Zimbabwe Defence
-Industries, né le a) 28.8.1962;
-28.2.1957.
-
-121. Mugabe, Robert
-Gabriel
-
-Président, né le 21.2.1924,
-passeport AD001095.
-
-Ancien membre du gouvernement et participant,
-en tant que telle, à des
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Est lié au gouvernement et
-complice de l’élaboration
-ou de la mise en œuvre de
-la politique menée par
-l’Etat.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Epouse du chef du gouvernement et participant,
-en tant que telle,
-à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Homme d’affaires étroitement lié au gouvernement
-du Zimbabwe et neveu de
-Robert Mugabe.
-Chef du gouvernement et
-responsable en tant que tel
-d’activités portant gravement atteinte à la démocratie, au respect des droits de
-l’homme et à l’Etat de
-droit.
+Ancien membre du gouvernement, lié
+à la ZANU-PF. En août 2010, a
+orchestré une campagne de terreur et
+d’intimidation visant des sympathisants du MDC dans le district de
+Chimanimani Ouest, en collaboration
+avec l’armée nationale zimbabwéenne.
+Ancien membre ZANU-PF du
+gouvernement. En mars 2008, a
+conduit un groupe de sympathisants
+de la ZANU-PF à Landas et a attaqué
+plusieurs sympathisants du MDC. A
+créé et donné son appui à des bases
+militaires dans le district de Chihota,
+où de nombreux sympathisants du
+MDC ont été attaqués et torturés.
+Directement impliqué dans la campagne de terreur menée avant et
+pendant les élections de 2008 à
+Mutare et dans les Highlands.
 
 19
 
 946.209.2
 
-Nom
-
-122. Mugabe, Sabina
-
 Commerce extérieur
+
+Nom
 
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+Raison de leur présence sur la liste
 
-Cadre du comité du Politburo de la
-ZANU-PF, née le 14.10.1934.
+80.
 
-Membre du Politburo et
-étroitement lié, en tant que
-telle, au gouvernement et à
-sa politique.
-Ancien membre des forces
-de sécurité et portant une
-large responsabilité dans
-les graves violations de la
-liberté de réunion pacifique.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Membre du gouvernement
-et participant, en tant que
-telle, à des activités
-portant gravement atteinte
-à la démocratie, au respect
-des droits de l’homme et à
-l’Etat de droit.
-Membre du Politburo et
-étroitement lié, en tant que
-tel, au gouvernement et à
-sa politique.
-A attisé la campagne de
-terreur orchestrée par le
-gouvernement avant et
-après les élections de
-2008.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Ancien membre du gouvernement et participant,
-en tant que tel, à des
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
+Mzembi, Walter
 
-123. Mugariri, Bothwell Ancien préfet de police adjoint
-principal.
+Membre ZANU-PF du gouvernement. Responsable de la mise sur
+pied de groupes de sympathisants de
+la ZANU-PF pour attaquer les habitants de la province de Masvingo
+avant les célébrations du 8e anniversaire du MDC.
 
-124. Muguti, Edwin
+81.
 
-Vice-ministre de la santé et
-de la protection de l’enfance,
-né en 1965.
+Mzilikazi,
+Morgan S.
 
-125. Mujuru, Joyce
-Teurai Ropa
+Ministre du tourisme
+et de l’hôtellerie,
+anciennement viceministre des ressources en eau et du
+développement des
+infrastructures, né le
+16.3.1964.
+Carte d’identité
+no 22-050240B22
+Colonel (MID),
+Buhera Central
 
-Vice-président (anciennement:
-ministre des ressources en eau et
-du développement des infrastructures), né le 15.4.1955.
+82.
 
-126. Mujuru, Solomon
-T.R.
+Nguni, Sylvester
+Robert
 
-Cadre du comité du Politburo de la
-ZANU-PF, née le 1.5.1949.
+83.
 
-127. Mukosi, Musoro
-Wegomo
+Nhema, Francis
+Chenayimoyo
+Dunstan
 
-Producteur auprès de la Zimbabwe
-Broadcasting Corporation.
+84.
 
-128. Mumba, Isaac
-
-Commissaire principal
-
-129. Mumbengegwi,
-Samuel Creighton
-
-Ancien ministre des finances;
-ancien ministre d’Etat chargé de
-l’indigénisation et de l’autonomisation, né le 23.10.1942.
-
-130. Mumbengegwi,
-Simbarashe
-Simbanenduku
-
-Ministre des affaires étrangères,
-né le 20.7.1945; passeport:
-AD001086.
+Nkomo, John
+Landa
 
 20
 
-Mesures à l’encontre du Zimbabwe
+«Minister of State»
+au cabinet du président, ancien ministre
+du développement
+économique (anciennement vice-ministre
+de l’agriculture), né
+le 4.8.1955 ou le
+4.5.1955. Passeport
+no ZE215371.
+Carte d’identité
+no 63-453707V32
+Ministre de
+l’environnement et
+de la gestion des
+ressources naturelles
+et anciennement
+ministre de
+l’environnement et
+du tourisme, né le
+7.4.1959 ou le
+17.4.1959. Passeport
+no AD000966.
+Carte d’identité
+no 63-117843A66
+Vice-président.
+Ancien président du
+Parlement (anciennement ministre au
+cabinet du président,
+chargé des affaires
+spéciales), président
+national de la
+ZANU-PF, né le
+22.8.1934. Passeport
+no AD000477.
+Carte d’identité
+no 63-358161Q73
 
-Nom
+Directement impliqué dans la campagne de terreur menée avant et
+pendant les élections. Impliqué dans
+les violences électorales dans les
+districts de Makoni et Buhera en
+2008. En juillet 2008, enlèvement
+d’un député MDC de Buhera Sud.
+Membre ZANU-PF du gouvernement.
+
+Membre ZANU-PF du gouvernement. En septembre 2009, a forcé des
+opérateurs de safaris à céder des parts
+dans des ranchs et des réserves.
+
+Plus ancien membre ZANU-PF du
+gouvernement.
+
+Mesures à l’encontre du Zimbabwe
 
 946.209.2
 
+Nom
+
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+Raison de leur présence sur la liste
 
-131. Murerwa, Herbert
-Muchemwa
+85.
 
-Ancien ministre des finances,
-né le 31.7.1941.
+Nyambuya,
+Michael Reuben
 
-132. Musariri,
-Munyaradzi
+Ancien membre ZANU-PF du
+gouvernement. Impliqué dans les
+violences au Manicaland; a mobilisé
+des militaires pour confisquer des
+exploitations agricoles.
 
-Préfet de police adjoint.
+86.
 
-133. Mushohwe,
-Christopher
-Chindoti
+Nyanhongo,
+Magadzire Hubert
 
-Gouverneur de province: Manicaland. (Anciennement: ministre des
-transports et des communications,
-vice-ministre des transports et des
-communications), né le 6.2.1954.
+87.
 
-134. Mutasa, Didymus
-Noel Edwin
+Nyikayaramba,
+Douglas
 
-Ministre d’Etat chargé de la
-sécurité nationale, de la réforme
-agraire et de la redistribution des
-terres au cabinet du président, et
-secrétaire de la ZANU-PF, chargé
-de l’administration,
-né le 27.7.1935.
-Colonel dans les forces de défense
-zimbabwéennes, épouse de
-Didymus Mutasa.
+Ancien ministre de
+l’énergie et de
+l’électricité (anciennement général de
+corps d’armée,
+gouverneur de
+province: Manicaland), né le
+23.7.1955. Passeport
+no AN045019.
+Carte d’identité
+no 50-013758E50
+Vice-ministre de
+l’énergie et de
+l’électricité, anciennement viceministre des transports et des communications. Né le
+26.11.1957.
+Carte d’identité
+no 34-032890W34
+Général de brigade,
+Mashonaland Est.
+Commandant de la
+3e brigade
 
-Ancien membre du gouvernement ayant gardé des
-liens avec ce dernier.
-Membre des forces de
-sécurité et portant une
-large responsabilité dans
-les graves violations de la
-liberté de réunion pacifique.
-Ancien membre du gouvernement et participant,
-en tant que tel, à des
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-A participé aux invasions
-de fermes durant lesquelles des menaces de
-mort ont été proférées.
-Est lié au gouvernement et
-a participé à des activités
-portant gravement atteinte
-à la liberté d’expression et
-à l’indépendance des
-médias.
-Ancien membre du gouvernement et participant,
-en tant que tel, à des
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
+88.
 
-135. Mutasa,
-Gertrude
-136. Mutasa, Justin
-Mutsawehuni
+Nyoni, Sithembiso
+Gile Glad
 
-Président de Zimbabwe Broadcasting Holdings et directeur général
-de Zimbabwe Newspapers, né le
-6.4.1954, passeport: BN498951.
+89.
 
-137. Mutezo, Munacho
+Parirenyatwa,
+David Pagwese
 
-Ancien ministre des ressources
-en eau et du développement des
-infrastructures.
+90.
 
-138. Mutinhiri, Ambros
-(alias Ambrose)
+Rangwani, Dani
 
-Ministre de la jeunesse, de la parité
-et de la création d’emplois, général
-de brigade à la retraite.
+Ministre du développement des petites et
+moyennes entreprises et de la création
+d’emplois, né le
+20.9.1949. Passeport
+no AD000223.
+Carte d’identité
+no 08-434871M67
+Ancien ministre de la
+santé et de la protection de l’enfance
+(anciennement viceministre), né le
+2.8.1950. Passeport
+no AD000899.
+Carte d’identité
+no 63-320762P47
+Inspecteur de police.
+Né le 11.2.1962.
+Carte d’identité
+no 70-006039V70
+
+Membre ZANU-PF du gouvernement. Impliqué dans l’organisation de
+violences à l’encontre du MDC dans
+les districts d’Epworth et de Nyanga
+en 2011. Impliqué dans un assassinat
+politique en 2008.
+
+Officier supérieur directement impliqué dans la campagne de terreur
+menée avant et pendant les élections
+de 2008. A donné l’ordre à de jeunes
+soldats de s’occuper de sympathisants
+du MDC au Manicaland.
+Membre ZANU-PF du gouvernement.
+
+Ancien membre ZANU-PF du
+gouvernement. A mis en place des
+bases de torture à Murehwa Nord et
+fourni un appui à des bandes qui ont
+assassiné Edward Pfukwa le 17 juin
+2008 et Alloys Chandisareva Sanyangore en novembre 2008.
+Membre des forces de sécurité. Lié à
+un groupe de 50 hommes payés
+directement par la ZANU-PF pour
+localiser et torturer des sympathisants
+du MDC en avril 2007.
 
 21
 
 946.209.2
 
-Nom
-
-139. Mutinhiri, Tracey
-
 Commerce extérieur
+
+Nom
 
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+Raison de leur présence sur la liste
 
-Vice-ministre de l’indigénisation et Membre du gouvernement
-de l’émancipation (anciennement:
-et participant, en tant que
-vice-présidente du Sénat).
-telle, à des activités
-portant gravement atteinte
-à la démocratie, au respect
-des droits de l’homme et à
-l’Etat de droit.
-140. Mutiwekuziva,
-Ancien vice-ministre du dévelopAncien membre du gouKenneth
-pement des petites et moyennes
-vernement et participant,
-Kaparadza
-entreprises et de la création
-en tant que tel, à des
-d’emplois, né le 27.5.1948.
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-141. Mutsvunguma, S.
-Colonel, Headlands
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-142. Muzenda, Tsitsi V. Cadre du comité du Politburo de la Membre du Politburo et
-ZANU-PF, née le 28.10.1922.
-étroitement liée, en tant
-que telle, au gouvernement
-et à sa politique.
-143. Muzonzini, Elisha Général de brigade (anciennement: Ancien membre des forces
-directeur général des services de
-de sécurité et portant une
-renseignement), né le 24.6.1957.
-large responsabilité dans
-les graves violations de la
-liberté de réunion pacifique.
-144. Mzembi, Walter
-Vice-ministre des ressources
-Membre du gouvernement
-hydriques et du développement des et participant, en tant que
-infrastructures, né le 16.3.1964.
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-145. Mzilikazi,
-Colonel (MID), Buhera Central.
-Directement impliqué dans
-Morgan S.
-la campagne de terreur
-menée avant et après les
-élections.
-146. Ncube, Abedinico Vice-ministre de la fonction
-Membre du gouvernement
-publique, du travail et des affaires
-et participant, en tant que
-sociales (anciennement: vicetel, à des activités portant
-ministre des affaires étrangères),
-gravement atteinte à la
-né le 13.10.1954.
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Membre du Politburo et
-147. Ndlovu, Naison K. Vice-président du Sénat et
-secrétaire du Politburo de la
-étroitement lié, en tant que
-ZANU-PF, chargé de la production tel, au gouvernement et à
-et du travail, né le 22.10.1930.
-sa politique.
+91.
+
+Rugeje, Engelbert
+Abel
+
+Officier supérieur directement impliqué dans la campagne de terreur
+menée avant et pendant les élections
+de 2008 pour avoir coordonné la
+plupart des incidents violents dans la
+province de Masvingo.
+
+92.
+
+Rungani, Victor
+Tapiwa Chashe
+
+Général de division,
+province de Masvingo. Directeur du
+Centre des études de
+défense, Forces
+armées du Zimbabwe. Date de naissance: le 17.7.1959.
+Carte d’identité
+no 63-539305L04
+Colonel, Chikomba.
+Né le 29.6.1949.
+Carte d’identité
+no 22-025306Z04
+
+93.
+
+Ruwodo, Richard
+
+94.
+
+Sakupwanya,
+Stanley Urayayi
+
+95.
+
+Savanhu, Tendai
 
 22
 
+Directement impliqué dans la campagne de terreur (attaques et enlèvements, notamment) menée avant et
+pendant les élections de 2008 dans le
+district de Chikomba.
+Directeur des affaires Officier supérieur directement implide vétérans au
+qué dans la campagne de terreur
+ministère de la
+menée avant et après les élections.
+défense. Général de
+Supervise les vétérans, qui, en tant
+brigade, promu le 12 que groupe, ont été utilisés pour
+août 2008 au grade
+exécuter les politiques répressives de
+de général de divisi- la faction ZANU-PF du gouverneon (à la retraite);
+ment.
+ancien Secrétaire
+d’État permanent
+faisant fonction au
+ministère de la
+défense, né le
+14.3.1954.
+Carte d’identité
+no 63-327604B50
+Secrétaire adjoint du Membre du Politburo de la ZANUPolitburo de la
+PF lié à la faction ZANU-PF du
+ZANU-PF, chargé de gouvernement. Associé aux violences
+la santé et de la
+électorales commises dans le district
+protection de
+de Makoni lors du scrutin présidentiel
+l’enfance. Né le
+de 2008. Commandant d’une base
+14.5.1939.
+dans le district de Makoni, utilisée
+Carte d’identité
+pour des interrogatoires.
+no 63-435281R50
+Secrétaire adjoint de Membre du Politburo de la ZANUla ZANU-PF, chargé PF lié à la faction ZANU-PF du
+des transports et de
+gouvernement. A mis sur pied des
+la protection sociale, milices pour mener des attaques
+né le 21.3.196
+contre des sympathisants du MDC
+dans le district de Mbare en février
+2011, lesquelles ont donné lieu à des
+actes de violence et au chaos. Impliqué dans des enlèvements de femmes
+du MDC en juin 2008.
+
 Mesures à l’encontre du Zimbabwe
-
-Nom
-
-148. Ndlovu, Richard
-
-149. Ndlovu,
-Sikhanyiso
-
-150. Nguni, Sylvester
-
-151. Nhema, Francis
-
-152. Nkala, Herbert
-
-153. Nkomo, John
-Landa
-
-154. Nyambuya,
-Michael Reuben
-
-155. Nyanhongo,
-Magadzire Hubert
-
-Fonction, autres informations
 
 946.209.2
 
-Raison de leur présence sur la
-liste
+Nom
 
-Adjoint au Politburo de la
-ZANU-PF pour l’intendance,
-né le 26.6.1942.
+Fonction, autres informations
 
-Membre du Politburo et
-étroitement lié, en tant que
-tel, au gouvernement et à
-sa politique.
-Ancien ministre de l’information et Ancien membre du goude la communication (anciennevernement et participant,
-ment: vice-ministre de
-en tant que tel, à des
-l’enseignement supérieur),
-activités portant gravement
-atteinte à la démocratie, au
-né le 20.9.1949.
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Ministre du développement
-Membre du gouvernement
-économique (anciennement:
-et participant, en tant que
-vice-ministre de l’agriculture),
-tel, à des activités portant
-né le 4.8.1955.
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Ministre de l’environnement et
-Membre du gouvernement
-du tourisme, né le 7.4.1959.
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Président de journaux
-zimbabwéens diffusant de la
-propagande d’État et président de
-First Banking Corporation.
-Ancien président du Parlement
-Ancien membre du gou(anciennement: ministre au cabinet vernement et participant,
-du président, chargé des affaires
-en tant que tel, à des
-spéciales), né le 22.8.1934.
-activités portant gravement
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Ancien ministre de l’énergie et de
-Ancien membre du goul’électricité (anciennement: général vernement et participant,
-de corps d’armée, gouverneur
-en tant que tel, à des
-de la province du Manicaland),
-activités portant gravement
-né le 23.7.1955.
-atteinte à la démocratie, au
-respect des droits de
-l’homme et à l’Etat de
-droit.
-Vice-ministre des transports et
-Membre du gouvernement
-des communications.
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
+Raison de leur présence sur la liste
+
+96.
+
+Sekeramayi,
+Sydney (alias
+Sidney) Tigere
+
+Membre ZANU-PF du gouvernement
+et du commandement des opérations
+conjointes de la ZANU-PF.
+
+97.
+
+Sekeremayi,
+Lovemore
+
+«Minister of State»
+chargé de la sécurité
+nationale au cabinet
+du président, anciennement ministre de
+la défense, né le
+30.3.1944.
+Carte d’identité
+no 63-358166W43.
+Responsable en chef
+des élections
+
+98.
+
+Shamu, Webster
+Kotiwani
+
+99.
+
+Shamuyarira,
+Nathan
+Marwirakuwa
+
+100.
+
+Shiri, Perence
+(alias Bigboy)
+Samson Chikerema
+
+Ministre des médias,
+de l’information et
+de la communication; ancien «Minister
+of State» chargé de
+la mise en œuvre des
+politiques (anciennement «Minister of
+State» chargé de la
+mise en œuvre des
+politiques au cabinet
+du président), né le
+6.6.1945. Passeport
+no AN203141.
+Carte d’identité
+no 63-676065N32
+Secrétaire du Politburo de la ZANUPF, chargé de
+l’information et de la
+communication, né
+le 29.9.1928 ou le
+29.9.1930. Passeport
+no AD000468.
+Carte d’identité
+no 63-327601Y32
+Général de corps
+aérien (armée de
+l’air), né le
+1.11.1955.
+Carte d’identité
+no 29-098876M18
+
+Lié à la faction ZANU-PF du gouvernement et complice de
+l’élaboration ou de la mise en œuvre
+de la politique oppressive menée par
+l’État dans le cadre des fraudes
+électorales en 2008.
+Membre ZANU-PF du gouvernement
+impliqué dans des activités ayant
+porté atteinte à la liberté de la presse
+en 2009.
+
+Membre du Politburo de la ZANUPF étroitement lié à la faction ZANUPF du gouvernement. Impliqué dans
+une violente tentative de confiscation
+d’une exploitation agricole en septembre 2009, qui s’est soldée par un
+incendie criminel.
+
+Officier supérieur membre du commandement des opérations conjointes
+de la ZANU-PF, complice de
+l’élaboration ou de la mise en œuvre
+de la politique oppressive menée par
+l’État. Impliqué dans des violences à
+caractère politique dans la circonscription de Chiadzwa en octobre 2008.
 
 23
 
 946.209.2
 
-Nom
-
 Commerce extérieur
+
+Nom
 
 Fonction, autres informations
 
-Raison de leur présence sur la
-liste
+101.
 
-156. Nyathi, George
+Shungu, Etherton
 
-Secrétaire adjoint du Politburo de
-la ZANU-PF, chargé des sciences
-et de la technologie.
+Général de brigade,
+Mashonaland central
 
-157. Nyawani,
-Misheck
+102.
 
-Directeur retraité.
+Sibanda, Chris
 
-158. Nyikayaramba,
-Douglas
+103.
 
-Général de brigade, Mashonaland
-Est.
+Sibanda, Jabulani
 
-159. Nyoni, Sithembiso
-Gile Glad
+104.
 
-Ministre du développement des
-petites et moyennes entreprises et
-de la création d’emploi, né le
-20.9.1949.
+Sibanda, Misheck
+Julius Mpande
 
-160. Parirenyatwa,
-Choice
+105.
 
-Mariée à David Parirenyatwa.
+Sibanda, Phillip
+Valerio (alias
+Valentine)
 
-161. Parirenyatwa,
-David Pagwese
+106.
 
-Ministre de la santé et de la protection de l’enfance (anciennement:
-vice-ministre), né le 2.8.1950.
+Sigauke, David
 
-162. Patel, Bharat
+107.
 
-Ancien procureur-général par
-intérim honoraire.
-
-163. Patel, Khantibhal
-
-Secrétaire adjoint du Politburo de
-la ZANU-PF, chargé des finances,
-né le 28.10.1928.
-
-164. Pote, Selina M.
-
-Secrétaire adjoint du Politburo de
-la ZANU-PF, chargée de l’égalité
-entre les sexes et de la culture.
-
-165. Rangwani, Dani
-
-Commissaire de police,
-
-Membre du Politburo et
-étroitement lié, en tant que
-tel, au gouvernement et à
-sa politique.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-A soutenu le régime et en
-a profité par le biais de
-liens étroits avec un des
-principaux membres du
-gouvernement.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Participant à des activités
-portant gravement atteinte
-à la démocratie, au respect
-des droits de l’homme et à
-l’Etat de droit.
-Membre du Politburo et
-étroitement lié, en tant que
-tel, au gouvernement et à
-sa politique.
-Membre du Politburo et
-étroitement liée, en tant
-que tel, au gouvernement
-et à sa politique.
-Membre des forces de
-sécurité et participant, en
-tant que tel, à des activités
-portant gravement atteinte
-à la démocratie, au respect
-des droits de l’homme et à
-l’Etat de droit.
+Sikosana, (alias
+Sikhosana),
+Absolom
 
 24
 
+Raison de leur présence sur la liste
+
+Officier supérieur auprès de
+l’Intendance de la ZANU-PF, directement impliqué dans la campagne de
+terreur menée avant et pendant les
+élections de 2008 dans le district de
+Bindura.
+Colonel, Province de Directement impliqué dans la camBulawayo
+pagne de terreur menée avant et
+pendant les élections de 2008 à Byo.
+Ancien président de Lié à la faction ZANU-PF du goul’association nationa- vernement et complice de
+le des anciens
+l’élaboration ou de la mise en œuvre
+combattants, né le
+de la politique oppressive menée par
+31.12.1970
+l’État. Impliqué dans des violences à
+l’égard de sympathisants du MDC à
+Makoni, Bikita, Masvingo et Guto,
+notamment dans le cadre de la mise
+en œuvre d’un programme
+d’information et de sensibilisation en
+2010.
+Chef de cabinet
+Lié à la faction ZANU-PF du gou(successeur de
+vernement. En mars 2010, a donné
+Charles Utete), né le comme instructions aux ministres et
+3.5.1949.
+aux chefs de cabinet de faire rapport
+Carte d’identité
+aux membres de la ZANU-PF et non
+no 63-685365X67
+au Premier ministre Morgan Tsvangirai.
+Commandant de
+Officier supérieur lié au gouvernel’armée nationale du ment et complice de l’élaboration ou
+Zimbabwe, général
+de la mise en œuvre de la politique
+de corps d’armée, né oppressive menée par l’État, a reprole 25.8.1956 ou le
+ché à des ONG d’être à l’origine de
+24.12.1954.
+troubles en septembre 2009.
+Carte d’identité
+no 63-357671H26
+Général de brigade,
+Officier supérieur directement impliprovince du Masho- qué dans la campagne de terreur
+naland occidental
+menée avant et pendant les élections,
+y compris des violences et des
+tortures à l’égard de civils dans les
+mines de diamants; a également
+menacé de faire un coup d’État si le
+MDC remportait les élections. Lié à
+des violences à Chinhoyi en 2008.
+Secrétaire du PolitMembre du Politburo de la
+buro de la ZANUZANU-PF lié à la faction ZANU-PF
+PF, chargé de la
+du gouvernement. A menacé en 2011
+jeunesse
+de déclencher des violences si les
+sanctions n’étaient pas supprimées.
+
 Mesures à l’encontre du Zimbabwe
-
-Nom
-
-166. Rautenbach,
-Muller Conrad
-(alias Billy)
-
-167. Rugeje, Engelbert
-Abel
-168. Rungani, Victor
-TC
-169. Ruwodo, Richard
-
-170. Sakabuya, Morris
-
-171. Sakupwanya,
-Stanley
-172. Samkange, Nelson
-Tapera Crispen
-
-173. Sandi E.
-
-174. Savanhu, Tendai
-
-175. Sekeramayi,
-Sydney (alias
-Sidney) Tigere
-
-Fonction, autres informations
 
 946.209.2
 
-Raison de leur présence sur la
-liste
+Nom
 
-Homme d’affaires, né le 23.9.1959, Homme d’affaires étroitePO Box CH52, Chisipite, Harare,
-ment lié au gouvernement
-passeport BN491589.
-du Zimbabwe, notamment
-par son soutien aux hauts
-fonctionnaires du régime
-pendant l’intervention du
-Zimbabwe en RDC (voir
-aussi entrée no 26 de la
-partie II).
-Général de division, Province de
-Directement impliqué dans
-Masvingo.
-la campagne de terreur
-menée avant et après les
-élections.
-Colonel, Chikomba.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Général de brigade, promu le
-Directement impliqué dans
-12 août 2008 au rang de Général de la campagne de terreur
-division (à la retraite), ancien vice- menée avant et après les
-secrétaire permanent ad intérim au élections.
-ministère de la défense.
-Vice-ministre de l’administration
-Membre du gouvernement
-locale, des travaux publics et du
-et participant, en tant que
-développement urbain.
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Secrétaire adjoint du Politburo de
-Membre du Politburo et
-la ZANU-PF, chargé de la santé et étroitement lié, en tant que
-de la protection de l’enfance.
-tel, au gouvernement et à
-sa politique.
-Ancien gouverneur de la province: Est lié au gouvernement et
-Mashonaland Ouest.
-porte une large responsabilité dans les graves
-violations des droits de
-l’homme.
-Secrétaire adjoint du Politburo de
-Membre du Politburo et
-la ZANU-PF, chargée de la
-étroitement liée, en tant
-condition féminine.
-que tel, au gouvernement
-et à sa politique.
-Secrétaire adjoint de la ZANU-PF, Membre du Politburo et
-chargé des transports et de la
-étroitement lié, en tant que
-protection sociale, né le 21.3.1968. tel, au gouvernement et à
-sa politique.
-Ministre de la défense,
-Membre du gouvernement
-né le 30.3.1944.
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
+Fonction, autres informations
+
+Raison de leur présence sur la liste
+
+108.
+
+Tarumbwa,
+Nathaniel Charles
+
+109.
+
+Tomana,
+Johannes
+
+Officier supérieur directement impliqué dans la campagne de terreur
+menée avant et pendant les élections.
+Responsable d’une base de torture à
+Makoni Ouest et à Mutasa centre en
+2007–2008.
+Membre ZANU-PF du gouvernement.
+
+110.
+
+Veterai, Edmore
+
+111.
+
+Zhuwao, Patrick
+
+Général de brigade,
+Manicaland et
+Mutare Sud. Né le
+6.10.1960.
+Carte d’identité
+no 63-849216W75
+Procureur général.
+Né le 9.9.1967.
+Carte d’identité
+no 50-036322F50.
+«Senior Assistant
+Police Commissioner», commandant
+des forces de police
+de Harare. Né le
+20.11.1962.
+Carte d’identité
+no 08-260467S04
+Ancien vice-ministre
+des sciences et de la
+technologie. Né le
+23.5.1967.
+Carte d’identité
+no 63-621736K70
+
+112.
+
+Zimondi, Paradzai
+Willings
+
+Directeur de
+l’administration
+pénitentiaire, né le
+4.3.1947.
+Carte d’identité
+no 75-145185Z47
+
+Haut responsable des forces de
+sécurité largement responsable de
+graves violations du droit à la liberté
+de réunion pacifique, et impliqué
+dans l’invasion de la «Farm Thirty».
+
+Ancien membre ZANU-PF du
+gouvernement. A perturbé la conférence sur la constitution en juillet
+2009. A terrorisé des sympathisants
+du MDC aux alentours de Norton,
+accompagné par des agents de la
+CIO.
+Membre du Commandement des
+opérations conjointes et complice de
+l’élaboration ou de la mise en œuvre
+de la politique oppressive menée par
+l’État. En 2008, a soutenu des milices
+et leur a fourni un hébergement. A
+ordonné à des fonctionnaires de
+services pénitentiaires de voter pour
+Mugabe; responsable de violations de
+droits de l’homme dans des prisons.
 
 25
 
 946.209.2
 
-Nom
-
-176. Sekeremayi (alias
-Sekeramayi),
-Tsitsi Chihuri
-177. Sekeremayi,
-Lovemore
-
-178. Shamu, Webster
-Kotiwani
-
-179. Shamuyarira,
-Nathan
-Marwirakuwa
-180. Shiri, Perence
-(alias Bigboy
-Samson
-Chikerema)
-181. Shumba, Isaiah
-Masvayamwando
-
-182. Shungu, Etherton
-
-183. Sibanda, Chris
-
-184. Sibanda, Jabulani
-
-26
-
 Commerce extérieur
-
-Fonction, autres informations
-
-Mariée à Sydney Sekeremayi,
-née en 1944.
-
-Raison de leur présence sur la
-liste
-
-A soutenu le régime et en
-a profité par le biais de
-liens étroits avec un des
-principaux membres du
-gouvernement.
-Responsable en chef des élections. Est lié au gouvernement et
-complice de l’élaboration
-ou de la mise en œuvre de
-la politique de répression
-menée par l’Etat.
-Ministre d’Etat chargé de la mise
-Membre du gouvernement
-en œuvre des politiques (ancienet participant, en tant que
-nement: ministre d’Etat chargé de
-tel, à des activités portant
-la mise en œuvre des politiques au gravement atteinte à la
-cabinet du président),
-démocratie, au respect des
-né le 6.6.1945.
-droits de l’homme et à
-l’Etat de droit.
-Secrétaire du Politburo de la
-Membre du Politburo et
-ZANU-PF, chargé de l’information étroitement lié, en tant que
-et de la communication,
-tel, au gouvernement et à
-né le 29.9.1928.
-sa politique.
-Général de corps aérien (armée de Membre des forces de
-l’air), né le 1.11.1955.
-sécurité et complice de
-l’élaboration ou de la mise
-en œuvre de la politique de
-répression menée par
-l’Etat.
-Vice-ministre de l’éducation,
-Membre du gouvernement
-des sports et de la culture,
-et participant, en tant que
-né le 3.1.1949.
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Général de brigade, Mashonaland
-Directement impliqué dans
-central.
-la campagne de terreur
-menée avant et après les
-élections.
-Colonel, Province de Bulawayo.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Ancien président de l’association
-Est lié au gouvernement et
-nationale des anciens combattants, complice de l’élaboration
-né le 31.12.1970.
-ou de la mise en œuvre de
-la politique de répression
-menée par l’Etat.
-
-Mesures à l’encontre du Zimbabwe
-
-Nom
-
-946.209.2
-
-Fonction, autres informations
-
-Raison de leur présence sur la
-liste
-
-185. Sibanda, Misheck
-Julius Mpande
-
-Chef de cabinet (successeur de
-Charles Utete), né le 3.5.1949.
-
-186. Sibanda, Phillip
-Valerio (alias
-Valentine)
-
-Commandant de l’armée nationale
-du Zimbabwe, général de corps
-d’armée, né le 25.8.1956.
-
-187. Sigauke, David
-
-Général de brigade province de
-Mash Ouest.
-
-188. Sikosana, Absolom
-
-Secrétaire du Politburo de la
-ZANU-PF, chargé de la jeunesse.
-
-189. Stamps, Timothy
-
-Conseiller pour la santé au cabinet
-du président, né le 15.10.1936.
-
-190. Tarumbwa,
-Nathaniel Charles
-
-Général de brigade, Manicaland et
-Mutare Sud.
-
-191. Tomana,
-Johannes
-
-Procureur général.
-
-192. Tonderai Matibiri,
-Innocent
-
-Préfet de police adjoint.
-
-193. Udenge, Samuel
-
-Ministre d’Etat chargé des entreprises publiques (anciennement:
-vice-ministre du développement
-économique).
-
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Membre des forces de
-sécurité et complice de
-l’élaboration ou la mise en
-œuvre de la politique de
-répression menée par
-l’Etat.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Membre du Politburo et
-étroitement lié, en tant que
-tel, au gouvernement et à
-sa politique.
-Est lié au gouvernement et
-complice de l’élaboration
-ou de la mise en œuvre de
-la politique de répression
-menée par l’Etat.
-Directement impliqué dans
-la campagne de terreur
-menée avant et après les
-élections.
-Participant à des activités
-portant gravement atteinte
-à la démocratie, au respect
-des droits de l’homme et à
-l’Etat de droit.
-Membre des forces de
-sécurité et participant, en
-tant que tel, à des activités
-portant gravement atteinte
-à la démocratie, au respect
-des droits de l’homme et à
-l’Etat de droit.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-
-27
-
-946.209.2
-
-Nom
-
-Commerce extérieur
-
-Fonction, autres informations
-
-Raison de leur présence sur la
-liste
-
-194. Utete, Charles
-
-Président du comité
-présidentiel de révision foncière
-(anciennement: chef de cabinet),
-né le 30.10.1938.
-
-195. Veterai, Edmore
-
-«Senior Assistant Police Commissioner», commandant des forces de
-police de Harare.
-
-196. Zhuwao, Patrick
-
-Vice-ministre des sciences et
-de la technologie (NB: neveu de
-Mugabe).
-
-197. Zimonte, Paradzai
-
-Directeur de l’administration
-pénitentiaire, né le 4.3.1947.
-
-198. Zvayi, Caesar
-
-Journaliste au journal officiel
-progouvernemental «The Herald».
-
-Est lié au gouvernement et
-complice de l’élaboration
-ou de la mise en œuvre de
-la politique de répression
-menée par l’Etat.
-Membre des forces de
-sécurité et portant une
-large responsabilité dans
-les graves violations de la
-liberté de réunion
-pacifique.
-Membre du gouvernement
-et participant, en tant que
-tel, à des activités portant
-gravement atteinte à la
-démocratie, au respect des
-droits de l’homme et à
-l’Etat de droit.
-Membre des forces de
-sécurité et complice de
-l’élaboration ou la mise en
-œuvre de la politique de
-répression menée par
-l’Etat.
-A attisé la campagne de
-terreur menée avant et
-après les élections.
 
 II. Liste des personnes morales soumises aux sanctions financières
+Nom
+
 1.
 2.
 
-Nom
-
-Adresse
-
-Informations additionnelles
-
-Alpha
-International (PVT)
-Ltd
-Breco (Asie
-Pacifique) Ltd
-
-Park Road, Camberley,
-Surrey GU15 2SP,
-Royaume-Uni.
-Société de l’Île de Man
-immatriculée sous le no.
-M78647 - 1st Floor, Falcon
-Cliff, Palace Road, Douglas IM2 4LB, Île de Man.
-Société de l’Île de Man
-immatriculée sous le no.
-FC0021189 - Falcon Cliff,
-Palace Road, Douglas
-IM99 1ZW, Île de Man;
-Hurst, Reading Berkshire
-RG10 0SQ, Royaume-Uni.
-Société de l’Île de Man
-immatriculée sous le no.
-Q1962 - Cumbrae House,
-Market Street, Douglas
-IM1 2PQ, Île de Man; 9
-
-Appartenant à John Arnold
-Bredenkamp.
-
 3.
 
-Breco (Europe de
-l’est) Ltd
-
 4.
-
-Breco (Afrique du
-sud) Ltd
-
-28
-
-Appartenant à John Arnold
-Bredenkamp.
-
-Appartenant à John Arnold
-Bredenkamp.
-
-Appartenant à John Arnold
-Bredenkamp.
-
-946.209.2
-
-Mesures à l’encontre du Zimbabwe
-
-Nom
 
 5.
 
 6.
 
 7.
+
 8.
 
 9.
 
 10.
 
+26
+
 Adresse
 
-Columbus Centre, Pelican
-Drive, Road Town, Tortola,
-Îles Vierges britanniques.
-Breco (RoyaumeSociété britannique immaUni) Ltd
-triculée sous le no.
-2969104 – London Road,
-Sunningdale, Ascot,
-Berkshire SL5 0DJ,
-Royaume-Uni.
-Groupe Breco
-Thetford Farm, PO Box
-HP86, Mount Pleasant,
-Harare, Zimbabwe; Sandford Lane, Hurst, Reading,
-Berks RG10 0SQ, Royaume-Uni; London Road,
-Sunningdale, Ascot, Berks,
-SL5 0DJ, Royaume-Uni.
-Breco
-25 Broad Street, St. Helier
-International
-JE2 3RR, Jersey.
-Breco Nominees
-Société britannique immaLtd
-triculée sous le no.
-2799499 – London Road,
-Sunningdale, Ascot,
-Berkshire SL5 0DJ,
-Royaume-Uni.
-Breco Services Ltd Société britannique immatriculée sous le no.
-2824946 – London Road,
-Sunningdale, Ascot,
-Berkshire SL5 0DJ,
-Royaume-Uni.
 Cold Comfort Farm 7 Cowie Road, Tynwald,
-Trust Co-operative Harare, Zimbabwe.
-
-11.
-
-Comoil (PVT) Ltd
-
-12.
-
-Corybantes Ltd
-
-13.
-
-Divine Homes
-(PVT) Ltd
-
-Informations additionnelles
-
-Appartenant à John Arnold
-Bredenkamp.
-
-Appartenant à John Arnold
-Bredenkamp.
-
-Appartenant à John Arnold
-Bredenkamp.
-Appartenant à John Arnold
-Bredenkamp.
-
-Appartenant à John Arnold
-Bredenkamp.
-
-Appartenant à Didymus Mutasa,
-Grace Mugabe également
-impliquée.
-Appartenant à Saviour
-Kasukuwere.
-
-Block D, Emerald Hill
+Trust Co-operative Harare, Zimbabwe
+Comoil (PVT) Ltd Block D, Emerald Hill
 Office, Emerald Park,
 Harare, Zimbabwe; 2nd
 Floor, Travel Plaza, 29
 Mazoe Street, Box
 CY22344, Causeway,
-Harare, Zimbabwe.
-London Road, Sunningda- Appartenant à John Arnold
-le, Ascot, Berkshire SL5
-Bredenkamp.
-0DJ, Royaume-Uni; Titlarks Hill Road, Sunningdale, Ascot, Berkshire, SL5
-0JB, Royaume-Uni.
-6 Hillside Shopping Centre, Présidée par David Chapfika.
+Harare, Zimbabwe
+Divine Homes
+6 Hillside Shopping Centre,
+(PVT) Ltd
 Harare, Zimbabwe; 31
 Kensington Highlands,
 Harare, Zimbabwe; 12
 Meredith Drive, Eastlea,
-Harare, Zimbabwe.
-
-29
-
-946.209.2
-
-Commerce extérieur
-
-Nom
-
-Adresse
-
-Informations additionnelles
-
-14.
-
-Echo Delta
-Holdings
-
-Appartenant à John Arnold
-Bredenkamp.
-
-15.
-
+Harare, Zimbabwe
 Famba Safaris
-
-16.
-
+4 Wayhill Lane, Umwisdale, Harare, Zimbabwe; PO
+Box CH273, Chisipite,
+Harare, Zimbabwe
+14 Austin Road, Coventry
 Jongwe Printing
+Road, Workington, Harare,
 and Publishing
+Zimbabwe; PO Box 5988,
 Company (PVT)
+Harare, Zimbabwe
 Ltd (alias Jongwe
 Printing and
 Publishing Co.,
@@ -3200,168 +2509,25 @@ Printing and
 Publishing
 Company)
 M & S Syndicate
-(PVT) Ltd
-
-Thetford Farm, PO Box
-HP86, Mount Pleasant,
-Harare, Zimbabwe; Sandford Lane, Hurst, Reading,
-Berks RG10 0SQ, Royaume-Uni; London Road,
-Sunningdale, Ascot, Berks,
-SL5 0DJ, Royaume-Uni.
-4 Wayhill Lane, Umwisdale, Harare, Zimbabwe; PO
-Box CH273, Chisipite,
-Harare, Zimbabwe.
-14 Austin Road, Coventry
-Road, Workington, Harare,
-Zimbabwe; PO Box 5988,
-Harare, Zimbabwe.
-
 First Floor, Victory House,
+(PVT) Ltd
 88 Robert Mugabe Road,
 Harare, Zimbabwe; PO
-Box 1275, Harare,
-Zimbabwe.
-
-Société d’investissement de la
-ZANU-PF.
-
-Société britannique immatriculée sous le no.
-2927685 – London Road,
-Sunningdale, Ascot,
-Berkshire SL5 0DJ,
-Royaume-Uni.
-Sam Nujoma Street,
-Livingston Avenue, Harare,
-Zimbabwe.
-Lonhoro House, Union
+Box 1275, Harare, Zimbabwe
+OSLEG Ltd (alias Lonhoro House, Union
 Avenue, Harare,
-Zimbabwe.
-
-Appartenant à John Arnold
-Bredenkamp.
-
-17.
-
-18.
-
-Masters
-International Ltd
-
-19.
-
-Ndlovu
-Motorways
-
-20.
-
-OSLEG Ltd (alias
-Operation Sovereign
+Operation SoveZimbabwe
+reign
 Legitimacy)
-Piedmont (
-Royaume-Uni) Ltd
-
-21.
-22.
-23.
-
-30
-
-Raceview
-Enterprises
-Ridgepoint
-Overseas
-Developments Ltd
-
-London Road, Sunningdale, Ascot, Berkshire SL5
-0DJ, Royaume-Uni.
-Zimbabwe
-C/o: Mossack Fonseca &
-Co. BVI Ltd, Akara Building, 24 DeCastro St, Road
-
-Majoritairement contrôlée par
-Webster Shamu.
-Bras éditorial du ZANU-PF.
-
-Contrôlée par Sikhanyiso
-Ndlovu.
-Contrôlée par l’armée
-zimbabwéenne.
-Appartenant à John Arnold
-Bredenkamp.
-Appartenant à John Arnold
-Bredenkamp.
-Appartenant à Billy Rautenbach.
-
-946.209.2
-
-Mesures à l’encontre du Zimbabwe
-
-Nom
-
-Adresse
-
-(alias Ridgepoint
-Overseas
-Developments Ltd)
-
-Town, Tortola, Îles Vierges
-britanniques; P.O. Box
-3136, Road Town, Tortola,
-Îles Vierges britannniques.
-124 Josiah Chinamano
-Avenue, PO Box CY3371,
-Causeway, Harare, Zimbabwe; London Road,
-Sunningdale, Berkshire
-SL5 0DJ, Royaume-Uni.
-124 Josiah Chinamano
-Avenue, PO Box CY3371,
-Causeway, Harare, Zimbabwe; London Road,
-Sunningdale, Berkshire
-SL5 0DJ, Royaume-Uni.
-730 Cowie Road, Tynwald,
-Harare, Zimbabwe; PO
-Box 3928, Harare,
-Zimbabwe.
-Société de l’Île de Man
-immatriculée sous le no.
-3547414 - Falcon Cliff,
-Palace Road, Douglas
-IM99 1ZW, Île de Man;
-King Street, Newton
-Abbot, Devon TQ12 2LG,
-Royaume-Uni; Mapstone
-Hill, Lustleigh, Newton
-Abbot, Devon TQ13 9SE,
-Royaume-Uni.
-
-24.
-
-Scottlee Holdings
-(PVT) Ltd
-
-25.
-
-Scottlee Resorts
-Ltd
-
-26.
-
 Swift
-Investments (PVT)
+730 Cowie Road, Tynwald,
+Investments (PVT) Harare, Zimbabwe; PO
 Ltd
-
-27.
-
-Timpani Export
-Ltd
-
-28.
-
-Tremalt Ltd
-
-29.
-
+Box 3928, Harare,
+Zimbabwe
+PO Box 1275, Harare,
 Zidco Holdings
+Zimbabwe
 (alias Zidco
 Holdings (PVT)
 Ltd.)
@@ -3369,56 +2535,64 @@ Zimbabwe Defence 10th Floor, Trustee House,
 Industries
 55 Samora Machel Avenue,
 PO Box 6597, Harare,
-Zimbabwe.
-Zimbabwe Mining 90 Mutare Road, PO Box
-2628, Harare, Zimbabwe.
-Development
-Corporation
-
-30.
-
-31.
-
-Thetford Farm, PO Box
-HP86, Mount Pleasant,
-Harare, Zimbabwe; Hurst
-Grove, Hurst, Reading,
-Berks RG10 0SQ, Royaume-Uni; London Road,
-Sunningdale, Ascot, Berks,
-SL5 0DJ, Royaume-Uni.
-PO Box 1275, Harare,
 Zimbabwe
 
 Informations additionnelles
 
-Appartenant à John Arnold
-Bredenkamp.
+Propriété de Didymus Mutasa;
+participation de Grace Mugabe.
+Propriété de Saviour
+Kasukuwere.
 
-Appartenant à John Arnold
-Bredenkamp.
+Président: David Chapfika.
 
-Contrôlée par la Zanu-PF; Vitalis
-Zvinavashe fait partie des
-directeurs.
-Appartenant à John Arnold
-Bredenkamp.
+Actionnaire principal: Webster
+Shamu.
+Branche éditoriale liée à la
+faction ZANU-PF du gouvernement.
 
-Appartenant à John Arnold
-Bredenkamp.
-
-Compagnie financière du
-ZANU-PF.
-Détenue à part entière par le
-gouvernement du Zimbabwe. Leo
-Mugabe et Solomon Mujuru font
-partie des directeurs.
-Détenue à part entière par le
-gouvernement du Zimbabwe.
-
-31
+Société d’investissement liée à la
+faction ZANU-PF du gouvernement.
+Sous le contrôle de l’armée
+zimbabwéenne. Liée au ministère
+de la défense et à la faction
+ZANU-PF du gouvernement.
+Liée à la faction ZANU-PF du
+gouvernement.
+Société de participation financière liée à la faction ZANU-PF du
+gouvernement.
+Liée au ministère de la défense et
+à la faction ZANU-PF du gouvernement.
 
 946.209.2
 
-32
+Mesures à l’encontre du Zimbabwe
+
+11.
+
+Nom
+
+Adresse
+
+Informations additionnelles
+
+Zimbabwe Mining
+Development
+Corporation
+
+90 Mutare Road, PO Box
+2628, Harare, Zimbabwe
+
+Liée à la faction ZANU-PF du
+gouvernement. Cette société
+relève de la responsabilité du
+ministre ZANU-PF des mines et
+du développement minier.
+
+27
+
+946.209.2
+
+28
 
 Commerce extérieur
