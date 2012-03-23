@@ -4,13 +4,12 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2011-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20110122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20110122-fr-pdf-a.pdf"
+version: "2012-03-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20120324/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20120324-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.632.401.2
-
 Texte original
 
 Protocole no 2
@@ -21,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 3 octobre 19722
 Ratification suisse communiquée le 21 décembre 1972
 Entré en vigueur pour la Suisse le 1er janvier 1973
 
-(Etat le 22 janvier 2011)
+(Etat le 24 mars 2012)
 
 Art. 1
 
@@ -46,6 +45,7 @@ partielles ou totales de droits de douane ou de charges d’un effet équivalent
 2. Si une Partie contractante applique des mesures intérieures, qui réduisent le prix
 des matières premières pour les industries de transformation, ces mesures sont prises
 en compte dans le calcul des montants des compensations de prix.
+
 RO 1972 3217; FF 1972 II 645
 1
 Nouvelle teneur selon l’art. 1 ch. 2 de l’ac. du 26 oct. 2004 entre la Confédération suisse
@@ -732,6 +732,7 @@ Protocole n° 2
 
 Tableau III8
 Prix de référence intérieurs UE et suisses
+
 Matière première agricole
 
 Blé tendre
@@ -782,46 +783,46 @@ fr. par 100 kg net
 
 € par 100 kg net
 
-48.05
+49.25
 –
-41.45
-–
-–
-97.00
-611.55
-428.95
-1055.15
+40.25
 –
 –
-43.20
-–
-
-28.20
-–
-27.40
+98.30
+616.00
+430.40
+1090.10
 –
 –
-54.50
-362.40
-297.60
-480.10
-–
-–
-28.60
+41.75
 –
 
-19.85
+25.50
+–
+28.95
+–
+–
+48.75
+366.75
+285.75
+485.55
+–
+–
+17.00
+–
+
+23.75
 1.20
-14.05
+11.30
 –
 –
-42.50
-249.15
-131.35
-575.05
+49.55
+249.25
+144.65
+604.55
 –
 38.00
-14.60
+24.75
 170.00
 
 0.00
@@ -838,8 +839,8 @@ fr. par 100 kg net
 0.00
 0.00
 
-Nouvelle teneur selon l’art. 1 let. a de la D no 1/2011 du Comité mixte
-du 14 janv. 2011, en vigueur depuis le 22 janv. 2011 (RO 2011 1217).
+Nouvelle teneur selon l’art. 1 let. a de la D no 1/2012 du Comité mixte du 15 mars 2012,
+en vigueur depuis le 24 mars 2012 (RO 2012 2561).
 
 11
 
@@ -860,9 +861,9 @@ Montants de base des matières premières agricoles pris en considération pour
 le calcul des éléments agricoles:
 Matière première agricole
 
-Appliqué du côté suisse
-selon l’art. 3, par. 2
 Montant de base appliqué
+du côté suisse
+(art. 3, par. 2)
 
 Blé tendre
 Blé dur
@@ -904,18 +905,18 @@ fr. par 100 kg net
 
 € par 100 kg net
 
-17.00
+20.00
 1.00
-12.00
+10.00
 –
 –
-36.00
+42.00
 212.00
-112.00
-489.00
+123.00
+514.00
 –
 32.00
-12.00
+21.00
 145.00
 
 0.00
@@ -938,9 +939,9 @@ N° du tarif douanier suisse10
 
 9
 
-Appliqué du côté UE
-selon l’art. 4, par. 2
 Montant de base appliqué
+du côté UE
+(art. 4, par. 2)
 
 Observations
 
@@ -948,9 +949,9 @@ Autres que chutney de mangue liquide
 
 Contenant des composants laitiers des no 0401 et 0402
 
-Mis à jour selon l’art. 1 de la D n° 2/2006 du 31 janv. 2006 (RO 2006 1163) et l'art. 1
-let. b de la D no 1/2011 du Comité mixte du 14 janv. 2011, en vigueur depuis le
-23 janv. 2011 (RO 2011 1217).
+Mis à jour selon l’art. 1 de la D n° 2/2006 du 31 janv. 2006 (RO 2006 1163), les art. 1
+let. b des D du Comité mixte no 1/2011 et 1/2012 du 14 janv. 2011 (RO 2011 1217) et du
+15 mars 2012, en vigueur depuis le 24 mars 2012 (RO 2012 2561).
 RS 632.10 annexe
 
 0.632.401.2
@@ -1001,9 +1002,20 @@ changements apportés à la nomenclature du tarif.
 
 13
 
-Appendice au tableau IV
-
 0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+Appendice au tableau IV
+Recettes standards suisses
+Les recettes standards visées au tableau IV, point a) (Régime suisse des importations) utilisées dans le calcul des éléments agricoles sont spécifiées
+dans le tableau ci-dessous.
+N° du tarif
+Observations
+douanier suisse
+
+Blé
+tendre
 
 Blé
 dur
@@ -1014,94 +1026,133 @@ Orge
 
 Maïs
 
-10
-10
-20
+Farine
+de blé
+tendre
+
+Lait
+entier en
+poudre
+
+Lait
+Beurre
+écrémé en
+poudre
+
+Sucre
+
+0403.1010
+
+6
+
 8
+
+20
+
+0403.1020
+
+10
+
+8
+
+15
+
+0403.9031
+
+20
+
+0403.9041
+
+10
+
+8
+
+0403.9049
+
+10
+
+8
+
+0403.9061
+
+20
+
+Kg de matières premières pour 100 kg net de produits finis
+
+18
+
+20
+
+15
+
+ex
+0403.9071
 
 D’une teneur en poids de
 matières grasses provenant du lait excédant 1 %
 mais n’excédant pas 3
 %
 
-D’une teneur en poids de
-matières grasses provenant du lait excédant 3 %
+8
 
-0403.9041
-
-0403.9049
-
-0403.9061
-
-ex
-0403.9071
-
-ex
-0403.9071
-
-14
-
-20
-
-0403.9031
+12
 
 15
 
-10
+ex
+0403.9071
 
-Lait
-entier en
-poudre
+D’une teneur en poids de
+matières grasses provenant du lait excédant 3 %
 
-0403.1020
+15
 
-Farine
-de blé
-tendre
+12
 
-6
+15
 
-Kg de matières premières pour 100 kg net de produits finis
+14
 
-Blé
-tendre
+œufs
 
-0403.1010
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Protocole no 2
 
 N° du tarif
 Observations
 douanier suisse
 
-12
+0.632.401.2
+Blé
+tendre
 
-12
+Blé
+dur
 
-8
+Seigle
 
-8
+Orge
 
-8
+Maïs
 
-8
+Farine
+de blé
+tendre
 
-20
-
-18
+Lait
+entier en
+poudre
 
 Lait
 Beurre
 écrémé en
 poudre
-
-15
-
-15
-
-15
-
-15
-
-20
 
 Sucre
 
@@ -1114,63 +1165,87 @@ fraîches
 Graisse
 végétale
 
-Les recettes standards visées au tableau IV, point a) (Régime suisse des importations) utilisées dans le calcul des éléments agricoles sont spécifiées
-dans le tableau ci-dessous.
-
-Recettes standards suisses
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-D’une teneur en poids
-de matières grasses de
-39 % ou plus mais
-inférieure à 75 %
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
-
-ex
-0405.2090
-
-ex
-1517.1010
-
-ex
-1517.1061
-
-ex
-1517.1069
-
-15
-
-D’une teneur en poids
-de matières grasses de
-39 % ou plus mais
-inférieure à 75 %
+Kg de matières premières pour 100 kg net de produits finis
 
 ex
 0405.2010
 
+D’une teneur en poids
+de matières grasses de
+39 % ou plus mais
+inférieure à 75 %
+
+6
+
+85
+
+9
+
+ex
+0405.2090
+
+D’une teneur en poids
+de matières grasses de
+39 % ou plus mais
+inférieure à 75 %
+
+6
+
+85
+
+9
+
+ex
+1517.1010
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+80
+
+ex
+1517.1061
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+80
+
+ex
+1517.1069
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+80
+
+15
+
+0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
+
 N° du tarif
 Observations
 douanier suisse
 
-Protocole no 2
+Blé
+tendre
 
 Blé
 dur
@@ -1181,11 +1256,6 @@ Orge
 
 Maïs
 
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
 Farine
 de blé
 tendre
@@ -1194,98 +1264,100 @@ Lait
 entier en
 poudre
 
-80
-
-15
-
-Graisse
-végétale
-
-80
-
-Pommes
-de terre
-fraîches
-
-15
-
-9
-
-œufs
-
-80
-
-85
-
-6
-
-9
-
-Sucre
-
-15
-
-85
-
-6
-
 Lait
 Beurre
 écrémé en
 poudre
 
-0.632.401.2
+Sucre
 
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
+œufs
 
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
+Pommes
+de terre
+fraîches
 
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
+Graisse
+végétale
 
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
-
-ex
-1517.1079
-
-ex
-1517.1081
-
-ex
-1517.1089
-
-ex
-1517.1091
-
-16
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
+Kg de matières premières pour 100 kg net de produits finis
 
 ex
 1517.1071
 
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+40
+
+ex
+1517.1079
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+40
+
+ex
+1517.1081
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+25
+
+ex
+1517.1089
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+25
+
+ex
+1517.1091
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+10
+
+16
+
+Protocole no 2
+
 N° du tarif
 Observations
 douanier suisse
+
+0.632.401.2
+Blé
+tendre
 
 Blé
 dur
@@ -1295,13 +1367,6 @@ Seigle
 Orge
 
 Maïs
-
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-Régime tarifaire selon les accords avec la CEE et la CECA
 
 Farine
 de blé
@@ -1311,161 +1376,106 @@ Lait
 entier en
 poudre
 
-25
-
-25
-
-10
-
-15
-
-15
-
-15
-
-Graisse
-végétale
-
-40
-
-Pommes
-de terre
-fraîches
-
-15
-
-œufs
-
-40
-
-Sucre
-
-15
-
 Lait
 Beurre
 écrémé en
 poudre
 
-0.632.401.2
+Sucre
 
-Maïs
+œufs
 
-40
+Pommes
+de terre
+fraîches
 
-1704.1030
-
-17
-
-32
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
-
-ex
-1517.9069
-
-Orge
-
-1704.1020
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
-
-ex
-1517.9061
-
-Seigle
-
-16
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
-
-ex
-1517.9010
-
-Blé
-dur
+Graisse
+végétale
 
 Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-1704.1010
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 10 % mais
-n’excédant pas 15 %
 
 ex
 1517.1099
 
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+10
+
+ex
+1517.9010
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+85
+
+ex
+1517.9061
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+85
+
+ex
+1517.9069
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 10 % mais
+n’excédant pas 15 %
+
+15
+
+85
+
+1704.1010
+
+16
+
+74
+
+1704.1020
+
+32
+
+65
+
+1704.1030
+
+40
+
+52
+
+17
+
+0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
+
 N° du tarif
 Observations
 douanier suisse
 
-Protocole no 2
-
-Farine
-de blé
+Blé
 tendre
-
-Lait
-entier en
-poudre
-
-85
-
-15
-
-52
-
-65
-
-85
-
-15
-
-Graisse
-végétale
-
-85
-
-Pommes
-de terre
-fraîches
-
-15
-
-œufs
-
-10
-
-74
-
-Sucre
-
-15
-
-Lait
-Beurre
-écrémé en
-poudre
-
-0.632.401.2
 
 Blé
 dur
@@ -1476,126 +1486,125 @@ Orge
 
 Maïs
 
-18
+Farine
+de blé
+tendre
 
-1806.2011
+Lait
+entier en
+poudre
 
-105
+Lait
+Beurre
+écrémé en
+poudre
 
-60
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Kg de matières premières pour 100 kg net de produits finis
+
+1704.9010
+
+20
 
 45
 
-1806.1020
+1704.9020
 
-11
+21
 
-90
+53
 
-61
+1704.9031
 
-1704.9060
-
-46
-
-1806.1010
-
-61
-
-1704.9050
-
-37
+16
 
 40
 
-72
+1704.9032
+
+16
+
+10
+
+1704.9041
+
+24
+
+80
+
+1704.9042
+
+56
+
+60
 
 1704.9043
+
+72
+
+37
+
+1704.9050
+
+61
+
+46
+
+1704.9060
+
+61
+
+11
+
+45
+
+1704.9091
+
+80
+
+1704.9092
 
 60
 
 1704.9093
 
-56
-
-1704.9042
-
-80
-
-10
-
 40
 
-53
+1806.1010
 
-45
+90
 
-Sucre
+1806.1020
 
 60
 
-24
+1806.2011
 
-1704.9041
+18
 
-Lait
-Beurre
-écrémé en
-poudre
+105
 
-1704.9092
+10
 
-16
-
-1704.9032
-
-20
-
-Lait
-entier en
-poudre
-
-80
-
-16
-
-1704.9031
-
-Farine
-de blé
-tendre
-
-1704.9091
-
-21
-
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-1704.9020
-
-1704.9010
+Protocole no 2
 
 N° du tarif
 Observations
 douanier suisse
 
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-10
-
-Graisse
-végétale
-
 0.632.401.2
+Blé
+tendre
 
 Blé
 dur
@@ -1606,127 +1615,130 @@ Orge
 
 Maïs
 
-70
+Farine
+de blé
+tendre
+
+Lait
+entier en
+poudre
 
 Lait
 Beurre
 écrémé en
 poudre
 
-25
+Sucre
 
-1806.2015
-
-D’une teneur en poids de
-graisses excédant 15 %
-
-ex
-1806.2095
-
-19
-
-D’une teneur en poids
-de graisses n’excédant
-pas 15 %
-
-ex
-1806.2094
-
-6
-
-11
-
-1806.2093
-
-D’une teneur en poids de
-graisses excédant 15 %
-
-20
-
-1806.2092
-
-ex
-1806.2094
-
-28
-
-1806.2091
-
-1806.2019
-
-70
-
-1806.2014
-
-8
-
-45
-
-Lait
-entier en
-poudre
-
-1806.2013
-
-Farine
-de blé
-tendre
-
-85
-
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-1806.2012
-
-N° du tarif
-Observations
-douanier suisse
-
-Protocole no 2
-
-45
-
-20
-
-8
-
-Graisse
-végétale
-
-55
+œufs
 
 Pommes
 de terre
 fraîches
 
-20
+Graisse
+végétale
 
-œufs
+Kg de matières premières pour 100 kg net de produits finis
 
-55
+1806.2012
 
-55
-
-50
-
-50
-
-10
-
-55
-
-10
-
-30
+85
 
 15
 
-Sucre
+1806.2013
+
+45
+
+30
+
+1806.2014
+
+70
+
+10
+
+1806.2015
+
+25
+
+55
+
+1806.2019
+
+70
+
+10
+
+1806.2091
+
+28
+
+50
+
+1806.2092
+
+20
+
+50
+
+1806.2093
+
+11
+
+55
+
+ex
+1806.2094
+
+D’une teneur en poids de
+graisses excédant 15 %
+
+55
+
+20
+
+ex
+1806.2094
+
+D’une teneur en poids
+de graisses n’excédant
+pas 15 %
+
+55
+
+8
+
+ex
+1806.2095
+
+D’une teneur en poids de
+graisses excédant 15 %
+
+45
+
+20
+
+19
+
+6
+
+8
 
 0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+N° du tarif
+Observations
+douanier suisse
+
+Blé
+tendre
+
+Blé
+dur
 
 Seigle
 
@@ -1734,136 +1746,133 @@ Orge
 
 Maïs
 
-50
+Farine
+de blé
+tendre
 
-28
-17
-
-1806.3211
-
-1806.3212
-
-20
-
-55
-
-1806.3129
-
-50
-
-45
-
-45
-
-1806.3121
-
-8
-
-6
-
-1806.3119
-
-15
-
-5
-
-10
-
-8
-
-Graisse
-végétale
-
-45
-
-Pommes
-de terre
-fraîches
-
-30
-
-œufs
-
-0.632.401.2
-
-45
-
-45
-
-45
-
-Sucre
-
-40
-
-2
-
-8
-
-8
+Lait
+entier en
+poudre
 
 Lait
 Beurre
 écrémé en
 poudre
 
-12
+Sucre
 
 6
 
+8
+
+45
+
 6
 
-Lait
-entier en
-poudre
+8
 
-1806.3111
+45
 
-Farine
-de blé
-tendre
+œufs
 
-55
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Kg de matières premières pour 100 kg net de produits finis
+
+ex
+1806.2095
+
+D’une teneur en poids
+de graisses excédant
+2 % mais n’excédant
+pas 15 %
+
+1806.2096
+
+8
+
+ex
+1806.2097
+
+D’une teneur en poids de
+graisses excédant 20 %
+
+45
+
+30
+
+ex
+1806.2097
 
 D’une teneur en poids
 de graisses excédant
 2 % mais n’excédant
 pas 20 %
 
-ex
-1806.2097
+45
 
-Blé
-dur
-
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
+10
 
 1806.2099
 
-D’une teneur en poids de
-graisses excédant 20 %
+55
 
-D’une teneur en poids
-de graisses excédant
-2 % mais n’excédant
-pas 15 %
+1806.3111
 
-ex
-1806.2097
+12
 
-1806.2096
+2
 
-ex
-1806.2095
+40
+
+1806.3119
+
+6
+
+8
+
+45
+
+1806.3121
+
+45
+
+1806.3129
+
+55
+
+1806.3211
+
+28
+
+50
+
+1806.3212
+
+17
+
+50
+
+20
+
+5
+
+15
+
+Protocole no 2
 
 N° du tarif
 Observations
 douanier suisse
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+0.632.401.2
+Blé
+tendre
 
 Blé
 dur
@@ -1874,140 +1883,139 @@ Orge
 
 Maïs
 
-D’une teneur en poids
-de graisses excédant
-8 % mais n’excédant
-pas 15 %
+Farine
+de blé
+tendre
 
-D’une teneur en poids de
-graisses excédant 2 %
-mais n’excédant pas 8 %
-
-ex
-1806.9021
-
-ex
-1806.9021
-
-21
-
-D’une teneur en poids de
-graisses excédant 15 %
-
-ex
-1806.9021
-
-1806.9019
-
-6
-
-8
-
-8
-
-6
-
-D’une teneur en poids de
-graisses excédant 2 %
-mais n’excédant pas 8 %
-
-12
-
-6
-
-45
-
-6
-
-12
-
-17
-
-Graisse
-végétale
-
-45
-
-Pommes
-de terre
-fraîches
-
-17
-
-œufs
-
-0.632.401.2
-
-45
-
-45
-
-45
-
-45
-
-ex
-1806.9011
-
-8
-
-6
-
-D’une teneur en poids
-de graisses excédant
-8 % mais n’excédant
-pas 15 %
-
-8
-
-6
-
-ex
-1806.9011
-
-55
-
-Sucre
-
-45
+Lait
+entier en
+poudre
 
 Lait
 Beurre
 écrémé en
 poudre
 
-D’une teneur en poids de
-graisses excédant 15 %
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Kg de matières premières pour 100 kg net de produits finis
+
+1806.3213
 
 9
 
-Lait
-entier en
-poudre
+55
+
+1806.3290
+
+55
 
 ex
 1806.9011
 
-Farine
-de blé
-tendre
+D’une teneur en poids de
+graisses excédant 15 %
 
-55
+6
 
-Kg de matières premières pour 100 kg net de produits finis
+8
 
-Blé
-tendre
+45
 
-1806.3290
+17
 
-1806.3213
+ex
+1806.9011
+
+D’une teneur en poids
+de graisses excédant
+8 % mais n’excédant
+pas 15 %
+
+6
+
+8
+
+45
+
+12
+
+ex
+1806.9011
+
+D’une teneur en poids de
+graisses excédant 2 %
+mais n’excédant pas 8 %
+
+6
+
+8
+
+45
+
+6
+
+6
+
+8
+
+45
+
+1806.9019
+ex
+1806.9021
+
+D’une teneur en poids de
+graisses excédant 15 %
+
+45
+
+17
+
+ex
+1806.9021
+
+D’une teneur en poids
+de graisses excédant
+8 % mais n’excédant
+pas 15 %
+
+45
+
+12
+
+ex
+1806.9021
+
+D’une teneur en poids de
+graisses excédant 2 %
+mais n’excédant pas 8 %
+
+45
+
+6
+
+21
+
+0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
 
 N° du tarif
 Observations
 douanier suisse
 
-Protocole no 2
+Blé
+tendre
 
 Blé
 dur
@@ -2018,34 +2026,82 @@ Orge
 
 Maïs
 
-22
+Farine
+de blé
+tendre
 
-1901.1022
+Lait
+entier en
+poudre
 
-35
+Lait
+Beurre
+écrémé en
+poudre
 
-65
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Kg de matières premières pour 100 kg net de produits finis
+
+1806.9029
 
 55
 
-10
+1901.1011
+
+30
+
+50
+
+20
+
+ex
+1901.1012
+
+D’une teneur en poids de
+matières grasses provenant du lait excédant 3 %
+mais n’excédant pas 6 %
 
 40
+
+15
+
+18
+
+20
+
+4
+
+ex
+1901.1012
 
 D’une teneur en poids
 de matières grasses
 provenant du lait
-excédant 1,5 % mais
-n’excédant pas 3 %
+excédant 6 % mais
+n’excédant pas 12 %
 
-ex
-1901.1013
+40
 
-30
+25
+
+10
+
+20
 
 4
 
-40
+ex
+1901.1013
 
 D’une teneur en poids
 de matières grasses
@@ -2053,108 +2109,58 @@ provenant du lait
 excédant 1 % mais
 n’excédant pas 1,5 %
 
+40
+
+4
+
+18
+
+20
+
+4
+
 ex
 1901.1013
-
-1901.1021
-
-25
-
-40
 
 D’une teneur en poids
 de matières grasses
 provenant du lait
-excédant 6 % mais
-n’excédant pas 12 %
-
-ex
-1901.1012
-
-18
-
-18
-
-10
-
-15
+excédant 1,5 % mais
+n’excédant pas 3 %
 
 40
 
-D’une teneur en poids de
-matières grasses provenant du lait excédant 3 %
-mais n’excédant pas 6 %
-
-ex
-1901.1012
+10
 
 18
 
 20
 
-20
+4
 
-20
+1901.1021
+1901.1022
 
-20
-
-20
-
-Sucre
-
-50
-18
-
-Lait
-Beurre
-écrémé en
-poudre
+22
 
 30
 
-Lait
-entier en
-poudre
-
-1901.1011
-
-Farine
-de blé
-tendre
-
 55
+35
 
-Kg de matières premières pour 100 kg net de produits finis
+65
 
-Blé
-tendre
+18
 
-1806.9029
+Protocole no 2
 
 N° du tarif
 Observations
 douanier suisse
 
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-4
-
-4
-
-4
-
-4
-
-Graisse
-végétale
-
 0.632.401.2
+Blé
+tendre
 
 Blé
 dur
@@ -2165,26 +2171,128 @@ Orge
 
 Maïs
 
-8
+Farine
+de blé
+tendre
+
+Lait
+entier en
+poudre
+
+Lait
+Beurre
+écrémé en
+poudre
+
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Kg de matières premières pour 100 kg net de produits finis
+
+1901.2011
+
+50
 
 10
 
+8
+
+5
+
+1901.2012
+
 50
+
+10
+
+8
+
+5
+
+1901.2018
+
+50
+
+10
+
+8
+
+5
+
+1901.2019
+
+50
+
+10
+
+8
+
+5
+
+1901.2081
+
 55
+
+5
+
+40
+
+1901.2082
+
 70
-52
 
-52
+10
 
-52
+20
+
+ex
+1901.2083
 
 D’une teneur en poids de
 matières grasses provenant du lait excédant 1 %
 mais n’excédant pas 3 %
 
+52
+
+6
+
+1
+
+15
+
+8
+
+5
+
+ex
+1901.2083
+
 D’une teneur en poids de
 matières grasses provenant du lait excédant 3 %
 mais n’excédant pas 6 %
+
+52
+
+8
+
+4
+
+15
+
+8
+
+5
+
+ex
+1901.2083
 
 D’une teneur en poids
 de matières grasses
@@ -2192,135 +2300,36 @@ provenant du lait
 excédant 6 % mais
 n’excédant pas 12 %
 
-1901.2019
+52
 
-1901.2081
+10
 
-1901.2082
+10
 
-ex
-1901.2083
+15
 
-ex
-1901.2083
+8
 
-ex
-1901.2083
+5
+
+1901.2091
 
 23
 
 50
 
-6
-
 50
 
-1901.2018
+0.632.401.2
 
-1901.2091
-
-10
-
-50
-
-5
-
-Lait
-entier en
-poudre
-
-1901.2012
-
-Farine
-de blé
-tendre
-
-50
-
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-1901.2011
+Régime tarifaire selon les accords avec la CEE et la CECA
 
 N° du tarif
 Observations
 douanier suisse
 
-Protocole no 2
-
-10
-
-10
-
-10
-
-10
-
-50
-
-10
-
-4
-
-1
-
-20
-
-40
-
-Lait
-Beurre
-écrémé en
-poudre
-
-15
-
-15
-
-15
-
-Sucre
-
-8
-
-8
-
-8
-
-8
-
-8
-
-8
-
-8
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
-5
-
-Graisse
-végétale
-
-0.632.401.2
+Blé
+tendre
 
 Blé
 dur
@@ -2331,35 +2340,72 @@ Orge
 
 Maïs
 
-60
-60
+Farine
+de blé
+tendre
 
-1901.9018
+Lait
+entier en
+poudre
 
-1901.9019
-166
+Lait
+Beurre
+écrémé en
+poudre
 
-60
+Sucre
 
-1901.9012
+œufs
 
-24
+Pommes
+de terre
+fraîches
 
-1901.9021
+Graisse
+végétale
 
-60
+Kg de matières premières pour 100 kg net de produits finis
 
-1901.9011
+1901.2092
 
-5
+50
 
-5
+22
 
-5
+25
 
-12
+ex
+1901.2093
+
+D’une teneur en poids de
+matières grasses provenant du lait excédant 1 %
+mais n’excédant pas 3 %
 
 55
+
+3
+
+20
+
+10
+
+ex
+1901.2093
+
+D’une teneur en poids de
+matières grasses provenant du lait excédant 3 %
+mais n’excédant pas 6 %
+
+55
+
+6
+
+20
+
+10
+
+ex
+1901.2093
 
 D’une teneur en poids
 de matières grasses
@@ -2367,257 +2413,75 @@ provenant du lait
 excédant 6 % mais
 n’excédant pas 12 %
 
-ex
-1901.2093
-
-90
-
-6
-
 55
 
-D’une teneur en poids de
-matières grasses provenant du lait excédant 3 %
-mais n’excédant pas 6 %
+12
 
-ex
-1901.2093
+20
+
+10
 
 1901.2099
 
-3
+90
 
-55
-
-D’une teneur en poids de
-matières grasses provenant du lait excédant 1 %
-mais n’excédant pas 3 %
-
-5
-
-Lait
-Beurre
-écrémé en
-poudre
-
-ex
-1901.2093
-
-Lait
-entier en
-poudre
-
-22
-
-Farine
-de blé
-tendre
-
-50
-
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-1901.2092
-
-N° du tarif
-Observations
-douanier suisse
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-20
-
-20
-
-20
-
-20
-
-25
-
-Sucre
-
-2
-
-2
-
-2
-
-2
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-5
-
-5
-
-5
-
-5
-
-10
-
-10
-
-10
-
-Graisse
-végétale
-
-0.632.401.2
-
-Blé
-dur
-
-Seigle
-
-Orge
-
-Maïs
-
-85
-
-5
-5
-50
-50
-15
-15
-
-1901.9034
-
-1901.9035
-
-1901.9036
-
-1901.9037
-
-1901.9041
-
-1901.9042
-
-25
-
-1901.9047
-
-1901.9046
-
-1901.9045
-12
-20
-
-10
-
-10
-
-1901.9044
-
-40
+1901.9011
 
 60
 
-40
-40
+5
 
-40
+2
 
-40
+5
 
-40
+1901.9012
 
-70
+60
 
-100
+5
 
-Lait
-Beurre
-écrémé en
-poudre
+2
 
-1901.9043
+5
 
-40
+1901.9018
 
-25
+60
 
-4
+5
 
-40
+2
 
-25
+5
 
-25
+1901.9019
 
-25
+60
 
-Lait
-entier en
-poudre
+5
 
-1901.9033
+2
 
-15
+5
 
-1901.9032
+1901.9021
 
-Farine
-de blé
-tendre
+24
 
-10
+166
 
-140
+20
 
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-1901.9031
-
-1901.9022
+Protocole no 2
 
 N° du tarif
 Observations
 douanier suisse
 
-Protocole no 2
-
-15
-
-15
-
-10
-
-10
-
-55
-
-10
-
-30
-
-Sucre
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-10
-
-Graisse
-végétale
-
 0.632.401.2
+Blé
+tendre
 
 Blé
 dur
@@ -2628,32 +2492,249 @@ Orge
 
 Maïs
 
-50
-55
+Farine
+de blé
+tendre
 
-15
-30
+Lait
+entier en
+poudre
 
-1901.9092
+Lait
+Beurre
+écrémé en
+poudre
 
-1901.9093
+1901.9031
 
-1901.9094
-
-20
-
-20
+10
 
 25
 
+100
+
+1901.9032
+
+15
+
+25
+
+70
+
+25
+
+40
+
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Kg de matières premières pour 100 kg net de produits finis
+
+1901.9022
+
+140
+
+1901.9033
+
+30
+
+1901.9034
+
 5
 
-Autres
+85
+
+10
+
+1901.9035
+
+5
+
+40
+
+55
+
+1901.9036
+
+50
+
+4
+
+1901.9037
+
+50
+
+1901.9041
+
+15
+
+25
+
+60
+
+1901.9042
+
+15
+
+40
+
+40
+
+40
+
+10
+
+40
+
+10
+
+1901.9043
+1901.9044
+
+40
+40
+
+10
+
+1901.9045
+1901.9046
+1901.9047
+
+25
+
+10
+
+10
+12
+
+15
+20
+
+15
+
+0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+N° du tarif
+Observations
+douanier suisse
+
+Blé
+tendre
+
+Blé
+dur
+
+Seigle
+
+Orge
+
+Maïs
+
+Farine
+de blé
+tendre
+
+Lait
+entier en
+poudre
+
+Lait
+Beurre
+écrémé en
+poudre
+
+Sucre
+
+1901.9081
+
+45
+
+5
+
+50
+
+1901.9082
+
+50
+
+15
+
+20
+
+1901.9089
+
+54
+
+10
+
+1901.9091
+
+35
+
+60
+
+5
+
+1901.9092
+
+50
+
+22
+
+25
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Kg de matières premières pour 100 kg net de produits finis
+
+8
+
+15
+15
+
+1901.9093
+
+15
+
+55
+
+20
+
+1901.9094
+
+30
+
+60
+
+20
+
+1901.9095
+
+20
+
+1901.9096
+
+20
 
 ex
 1902.1100
-
-26
 
 Ne contenant pas de blé
 commun, de seigle,
@@ -2665,110 +2746,43 @@ l’alimentation
 ex
 1902.1100
 
-115
+Autres
 
-20
-
-22
-
-60
-
-15
-
-15
-
-Sucre
-
-1901.9096
-
-8
-
-20
-
-50
-
-Lait
-Beurre
-écrémé en
-poudre
-
-20
-
-10
-
-15
-
-5
-
-Lait
-entier en
-poudre
-
-1901.9095
+26
 
 30
 
-35
+8
 
-1901.9091
+5
+
+20
+
+5
+8
 
 145
 
-54
+15
 
-1901.9089
+115
 
-60
+15
 
-50
+30
 
-1901.9082
-
-Farine
-de blé
-tendre
-
-45
-
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-1901.9081
+Protocole no 2
 
 N° du tarif
 Observations
 douanier suisse
 
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-15
-
-15
-
-8
-
-8
-
-œufs
-
-30
-
-Pommes
-de terre
-fraîches
-
-5
-
-20
-
-5
-
-Graisse
-végétale
-
 0.632.401.2
+Blé
+tendre
+
+Blé
+dur
 
 Seigle
 
@@ -2776,95 +2790,142 @@ Orge
 
 Maïs
 
-120
+Farine
+de blé
+tendre
 
-5
+Lait
+entier en
+poudre
 
-5
+Lait
+Beurre
+écrémé en
+poudre
 
-27
+Sucre
 
-1904.3000
+œufs
 
-3
+Pommes
+de terre
+fraîches
 
-35
+Graisse
+végétale
 
-1904.2000
+Kg de matières premières pour 100 kg net de produits finis
 
-15
-110
+ex
+1902.1900
 
-25
+Ne contenant pas de blé
+commun, de seigle,
+d’orge, de maïs ni de
+pommes de terre; autre
+que destiné à
+l’alimentation
 
-60
-
-1904.1090
-
-1904.1010
-
-1902.4090
+ex
+1902.1900
 
 Autres
 
-ex
-1902.4010
+160
+
+30
 
 130
 
-160
+1902.2000
+
+60
+
+20
+
+10
+
+1902.3000
+
+60
+
+20
+
+10
+
+20
+
+10
+
+ex
+1902.4010
 
 Destiné à la consommation humaine
 
 ex
 1902.4010
 
-30
-
-60
-
-130
-
-1902.3000
-
-30
-
-160
-
-60
-
 Autres
 
-ex
-1902.1900
+160
+30
 
-Blé
-dur
+1902.4090
+1904.1010
 
-Kg de matières premières pour 100 kg net de produits finis
+130
+60
 
-Blé
-tendre
+25
 
-1902.2000
+15
 
-Ne contenant pas de blé
-commun, de seigle,
-d’orge, de maïs ni de
-pommes de terre; autre
-que destiné à
-l’alimentation
+1904.1090
+1904.2000
+1904.3000
 
-ex
-1902.1900
+27
+
+5
+
+13
+
+110
+35
+
+5
+120
+
+5
+
+3
+
+20
+2
+
+6
+
+5
+
+0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
 
 N° du tarif
 Observations
 douanier suisse
 
-Protocole no 2
+Blé
+tendre
 
-5
+Blé
+dur
+
+Seigle
+
+Orge
+
+Maïs
 
 Farine
 de blé
@@ -2874,26 +2935,12 @@ Lait
 entier en
 poudre
 
-2
-
 Lait
 Beurre
 écrémé en
 poudre
 
-6
-
-20
-
-13
-
 Sucre
-
-20
-
-20
-
-20
 
 œufs
 
@@ -2901,210 +2948,110 @@ Pommes
 de terre
 fraîches
 
-5
-
-10
-
-10
-
-10
-
 Graisse
 végétale
 
-0.632.401.2
+Kg de matières premières pour 100 kg net de produits finis
 
-Blé
-dur
+1904.9010
 
-Seigle
+80
 
-28
+1904.9090
 
-20
+100
+
+5
+
+1905.1010
+
+136
+
+1905.1020
+
+125
+
+10
+
+ex
+1905.2010
+
+D’une teneur en poids de
+matières grasses provenant du lait excédant 1 %
+mais n’excédant pas 3 %
+
+35
 
 3
 
+25
+
+ex
+1905.2010
+
+D’une teneur en poids de
+matières grasses provenant du lait excédant 3 %
+mais n’excédant pas 9 %
+
+35
+
+8
+
+25
+
+ex
+1905.2010
+
+D’une teneur en poids de
+matières grasses provenant du lait excédant 9 %
+
+35
+
+10
+
+25
+
+1905.2020
+
+35
+
+25
+
+1905.2030
+
 50
+
+25
 
 ex
 1905.3110
+
+28
 
 D’une teneur en matières
 grasses provenant du lait
 excédant 1 % mais
 n’excédant pas 3 %
 
-25
-
-25
-
-25
-
 50
-
-10
-
-25
-
-25
-
-10
-
-Sucre
-
-1905.2030
-
-35
-
-8
-
-35
-
-Lait
-Beurre
-écrémé en
-poudre
 
 3
 
-Lait
-entier en
-poudre
-
-35
-
-Farine
-de blé
-tendre
-
-35
-
-D’une teneur en poids de
-matières grasses provenant du lait excédant 9 %
-
-ex
-1905.2010
-
-Maïs
-
-1905.2020
-
-D’une teneur en poids de
-matières grasses provenant du lait excédant 3 %
-mais n’excédant pas 9 %
-
-ex
-1905.2010
-
-125
-
-1905.1020
-
-D’une teneur en poids de
-matières grasses provenant du lait excédant 1 %
-mais n’excédant pas 3 %
-
-136
-
-100
-
-1904.9090
-
-1905.1010
-
-80
-
-ex
-1905.2010
-
-Orge
-
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-1904.9010
-
-N° du tarif
-Observations
-douanier suisse
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-12
+20
 
 15
 
-5
+12
 
-Graisse
-végétale
-
-0.632.401.2
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 6 % mais
-n’excédant pas 15 %
-
-D’une teneur en poids
-de matières grasses
-provenant du lait
-excédant 15 %
-
-D’une teneur en poids
-de matières grasses
-excédant 1 % mais
-n’excédant pas 3 %
-
-D’une teneur en poids
-de matières grasses
-excédant 3 % mais
-n’excédant pas 6 %
-
-D’une teneur en poids
-de matières grasses
-excédant 6 % mais
-n’excédant pas 15 %
-
-ex
-1905.3110
-
-ex
-1905.3110
-
-ex
-1905.3190
-
-ex
-1905.3190
-
-ex
-1905.3190
-
-29
-
-D’une teneur en poids de
-matières grasses provenant du lait excédant 3 %
-mais n’excédant pas 6 %
-
-ex
-1905.3110
+Protocole no 2
 
 N° du tarif
 Observations
 douanier suisse
 
-Protocole no 2
+0.632.401.2
+Blé
+tendre
 
 Blé
 dur
@@ -3115,55 +3062,20 @@ Orge
 
 Maïs
 
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
+Farine
+de blé
 tendre
 
-20
-
-20
-
-50
-
-50
-
-20
-
-20
-
-20
-
-50
-
-20
-
-20
-
-Sucre
-
-50
-
-15
-
-50
+Lait
+entier en
+poudre
 
 Lait
 Beurre
 écrémé en
 poudre
 
-6
-
-Lait
-entier en
-poudre
-
-50
-
-Farine
-de blé
-tendre
+Sucre
 
 œufs
 
@@ -3171,20 +3083,114 @@ Pommes
 de terre
 fraîches
 
-13
-
-5
-
-2,5
-
-3
-
-9
-
 Graisse
 végétale
 
+Kg de matières premières pour 100 kg net de produits finis
+
+ex
+1905.3110
+
+D’une teneur en poids de
+matières grasses provenant du lait excédant 3 %
+mais n’excédant pas 6 %
+
+50
+
+6
+
+20
+
+9
+
+ex
+1905.3110
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 6 % mais
+n’excédant pas 15 %
+
+50
+
+15
+
+20
+
+3
+
+ex
+1905.3110
+
+D’une teneur en poids
+de matières grasses
+provenant du lait
+excédant 15 %
+
+50
+
+20
+
+20
+
+ex
+1905.3190
+
+D’une teneur en poids
+de matières grasses
+excédant 1 % mais
+n’excédant pas 3 %
+
+50
+
+20
+
+2,5
+
+ex
+1905.3190
+
+D’une teneur en poids
+de matières grasses
+excédant 3 % mais
+n’excédant pas 6 %
+
+50
+
+20
+
+5
+
+ex
+1905.3190
+
+D’une teneur en poids
+de matières grasses
+excédant 6 % mais
+n’excédant pas 15 %
+
+50
+
+20
+
+13
+
+29
+
 0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
+
+N° du tarif
+Observations
+douanier suisse
+
+Blé
+tendre
+
+Blé
+dur
 
 Seigle
 
@@ -3192,25 +3198,78 @@ Orge
 
 Maïs
 
+Farine
+de blé
+tendre
+
+Lait
+entier en
+poudre
+
+Lait
+Beurre
+écrémé en
+poudre
+
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Kg de matières premières pour 100 kg net de produits finis
+
+ex
+1905.3190
+
+D’une teneur en poids
+de matières grasses
+excédant 15 %
+
 50
 
-1905.9072
+20
 
-30
+20
 
-50
+20
 
-1905.9071
+25
+
+1905.3210
 
 95
 
-16
+1905.3220
 
-95
+40
 
-1905.9029
+1905.4010
 
-1905.9039
+90
+
+1905.4021
+
+80
+
+5
+
+5
+
+1905.4029
+
+40
+
+25
+
+15
+
+1905.9021
 
 105
 
@@ -3218,116 +3277,59 @@ Maïs
 
 105
 
-105
-
-1905.9021
-
-1905.9032
-
-40
-
-1905.4029
-
-110
-
-80
-
-1905.4021
-
-1905.9031
-
-90
-
-1905.4010
+1905.9029
 
 16
 
-40
+95
 
-1905.3220
+1905.9031
 
-50
+110
 
-Farine
-de blé
-tendre
+1905.9032
+
+105
+
+1905.9039
+
+16
+
+5
 
 95
 
-D’une teneur en poids
-de matières grasses
-excédant 15 %
+1905.9071
 
-Blé
-dur
+50
 
-Kg de matières premières pour 100 kg net de produits finis
+10
 
-Blé
-tendre
+8
 
-1905.3210
+5
 
-ex
-1905.3190
+1905.9072
+
+50
+
+10
+
+8
+
+5
+
+30
+
+Protocole no 2
 
 N° du tarif
 Observations
 douanier suisse
 
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-Lait
-entier en
-poudre
-
-10
-
-10
-
-Lait
-Beurre
-écrémé en
-poudre
-
-25
-
-5
-
-20
-
-20
-
-Sucre
-
-8
-
-8
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-5
-
-5
-
-15
-
-5
-
-5
-
-25
-
-20
-
-Graisse
-végétale
-
 0.632.401.2
+Blé
+tendre
 
 Blé
 dur
@@ -3338,142 +3340,146 @@ Orge
 
 Maïs
 
-85
-35
-105
+Farine
+de blé
+tendre
 
-Chapelure
+Lait
+entier en
+poudre
 
-Autres que chapelure
+Lait
+Beurre
+écrémé en
+poudre
 
-Chapelure
+Sucre
 
-Autres que chapelure
+œufs
 
-Sous forme de farines,
-semoules ou flocons
+Pommes
+de terre
+fraîches
 
-Sous forme de farines,
-semoules ou flocons
+Graisse
+végétale
 
-1905.9092
+Kg de matières premières pour 100 kg net de produits finis
 
-1905.9093
+1905.9078
 
-ex
-1905.9094
+50
 
-ex
-1905.9094
+10
 
-ex
-1905.9095
+8
 
-ex
-1905.9095
+5
 
-ex
-2004.1011
+1905.9079
 
-ex
-2004.1019
+50
 
-31
+10
+
+8
 
 5
 
 1905.9091
 
-50
+5
 
-105
+1905.9092
+
+85
+
+1905.9093
 
 35
 
+370
+
+10
+8
+
+25
+
+8
+
+25
+
+8
+
+ex
+1905.9094
+
+Chapelure
+
+105
+
+ex
+1905.9094
+
+Autres que chapelure
+
+35
+
+ex
+1905.9095
+
+Chapelure
+
+105
+
+ex
+1905.9095
+
+Autres que chapelure
+
 50
 
-1905.9079
+ex
+2004.1011
 
-Farine
-de blé
-tendre
+Sous forme de farines,
+semoules ou flocons
 
-50
+5
 
-Kg de matières premières pour 100 kg net de produits finis
+570
 
-Blé
-tendre
+ex
+2004.1019
 
-1905.9078
+Sous forme de farines,
+semoules ou flocons
+
+5
+
+570
+
+31
+
+35
+
+15
+
+25
+
+0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
 
 N° du tarif
 Observations
 douanier suisse
 
-Protocole no 2
+Blé
+tendre
 
-Lait
-entier en
-poudre
-
-5
-
-5
-
-10
-
-10
-
-8
-
-Lait
-Beurre
-écrémé en
-poudre
-
-25
-
-25
-
-25
-
-Sucre
-
-8
-
-8
-
-8
-
-8
-
-œufs
-
-570
-
-570
-
-370
-
-Pommes
-de terre
-fraîches
-
-15
-
-10
-
-35
-
-5
-
-5
-
-Graisse
-végétale
-
-0.632.401.2
+Blé
+dur
 
 Seigle
 
@@ -3481,140 +3487,156 @@ Orge
 
 Maïs
 
-45
+Farine
+de blé
+tendre
 
-2
-
-32
-
-10
-
-35
-
-10
-
-Contenant en poids
-1,5 % ou plus de matières grasses provenant du
-lait, 2,5 % ou plus de
-protéines du lait, 5 % ou
-plus de sucre ou 5 % ou
-plus d’amidon
-
-410
-
-570
-
-Graisse
-végétale
-
-ex
-2101.1290
-
-5
-
-570
-
-5
-
-Pommes
-de terre
-fraîches
-
-570
-
-8
-
-œufs
-
-15
-
-20
-
-Sucre
-
-5
+Lait
+entier en
+poudre
 
 Lait
 Beurre
 écrémé en
 poudre
 
-Contenant en poids
-1,5 % ou plus de matières grasses provenant du
-lait, 2,5 % ou plus de
-protéines du lait, 5 % ou
-plus de sucre ou 5 % ou
-plus d’amidon
+Sucre
 
-2
+œufs
 
-Lait
-entier en
-poudre
+Pommes
+de terre
+fraîches
 
-ex
-2101.1210
-
-Farine
-de blé
-tendre
-
-25
-
-Sous forme de farines,
-semoules ou flocons
-Sous forme de farines,
-semoules ou flocons
-
-Blé
-dur
+Graisse
+végétale
 
 Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-0.632.401.2
-
-2008.1110
-
-2005.2012
-
-2005.2011
 
 ex
 2004.1091
 ex
 2004.1099
 
+Sous forme de farines,
+semoules ou flocons
+Sous forme de farines,
+semoules ou flocons
+
+2005.2011
+2005.2012
+
+5
+
+570
+
+5
+
+570
+
+5
+
+570
+
+2
+
+8
+
+2008.1110
+
+410
+
+2
+25
+
+ex
+2101.1210
+
+Contenant en poids
+1,5 % ou plus de matières grasses provenant du
+lait, 2,5 % ou plus de
+protéines du lait, 5 % ou
+plus de sucre ou 5 % ou
+plus d’amidon
+
+20
+
+45
+
+15
+
+ex
+2101.1290
+
+Contenant en poids
+1,5 % ou plus de matières grasses provenant du
+lait, 2,5 % ou plus de
+protéines du lait, 5 % ou
+plus de sucre ou 5 % ou
+plus d’amidon
+
+10
+
+35
+
+10
+
+32
+
+Protocole no 2
+
 N° du tarif
 Observations
 douanier suisse
 
-Régime tarifaire selon les accords avec la CEE et la CECA
+0.632.401.2
+Blé
+tendre
 
-33
+Blé
+dur
 
-ex
-2105.0000
+Seigle
 
-2104.2000
+Orge
 
-ex
-2101.2090
+Maïs
+
+Farine
+de blé
+tendre
+
+Lait
+entier en
+poudre
+
+Lait
+Beurre
+écrémé en
+poudre
+
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+40
+
+3
+
+Kg de matières premières pour 100 kg net de produits finis
 
 ex
 2101.2010
 
-Ne contenant pas de
-matières grasses provenant du lait ou contenant
-pas plus de 3 % en poids
-de matières grasses
-provenant du lait, ne
-contenant aucune autre
-matière grasse ou contenant pas plus 3 % en
-poids d’autres matières
-grasses
+ex
+2101.2090
 
 Contenant en poids
 1,5 % ou plus de matières grasses provenant du
@@ -3629,11 +3651,45 @@ protéines de lait, 5 % ou
 plus de sucre ou 5 % ou
 plus d’amidon
 
+2104.2000
+ex
+2105.0000
+
+33
+
+20
+
+55
+
+10
+
+35
+
+5
+Ne contenant pas de
+matières grasses provenant du lait ou contenant
+pas plus de 3 % en poids
+de matières grasses
+provenant du lait, ne
+contenant aucune autre
+matière grasse ou contenant pas plus 3 % en
+poids d’autres matières
+grasses
+
+10
+
+20
+
+0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
+
 N° du tarif
 Observations
 douanier suisse
 
-Protocole no 2
+Blé
+tendre
 
 Blé
 dur
@@ -3644,81 +3700,34 @@ Orge
 
 Maïs
 
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-5
-
 Farine
 de blé
 tendre
 
-20
-
-35
-
-10
-
-Sucre
-
-55
-
-10
+Lait
+entier en
+poudre
 
 Lait
 Beurre
 écrémé en
 poudre
 
-20
-
-Lait
-entier en
-poudre
+Sucre
 
 œufs
-
-40
 
 Pommes
 de terre
 fraîches
 
-3
-
 Graisse
 végétale
 
-0.632.401.2
-
-Ne contenant pas de
-matières grasses provenant du lait ou contenant
-en poids pas plus de 3 %
-de matières grasses
-provenant du lait, contenant plus de 10 % en
-poids d’autres matières
-grasses
-
-Contenant plus de 3 %
-mais pas plus de 7 % en
-poids de graisses provenant du lait
-
-Contenant plus de 7 %
-mais pas plus de 10 % en
-poids de graisses provenant du lait
+Kg de matières premières pour 100 kg net de produits finis
 
 ex
 2105.0000
-
-ex
-2105.0000
-
-ex
-2105.0000
-
-34
 
 Ne contenant pas de
 matières grasses provenant du lait ou contenant
@@ -3728,12 +3737,66 @@ provenant du lait, contenant plus de 3 % mais
 pas plus de 10 %
 d’autres matières grasses
 
+10
+
+20
+
+7
+
 ex
 2105.0000
+
+Ne contenant pas de
+matières grasses provenant du lait ou contenant
+en poids pas plus de 3 %
+de matières grasses
+provenant du lait, contenant plus de 10 % en
+poids d’autres matières
+grasses
+
+10
+
+20
+
+13
+
+ex
+2105.0000
+
+Contenant plus de 3 %
+mais pas plus de 7 % en
+poids de graisses provenant du lait
+
+10
+
+7
+
+20
+
+ex
+2105.0000
+
+Contenant plus de 7 %
+mais pas plus de 10 % en
+poids de graisses provenant du lait
+
+10
+
+11
+
+20
+
+34
+
+Protocole no 2
 
 N° du tarif
 Observations
 douanier suisse
+
+0.632.401.2
+Blé
+tendre
 
 Blé
 dur
@@ -3744,13 +3807,6 @@ Orge
 
 Maïs
 
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
 Farine
 de blé
 tendre
@@ -3759,32 +3815,12 @@ Lait
 entier en
 poudre
 
-7
-
-11
-
-10
-
-20
-
-20
-
-20
-
-10
-
-10
-
-20
-
-Sucre
-
-10
-
 Lait
 Beurre
 écrémé en
 poudre
+
+Sucre
 
 œufs
 
@@ -3792,122 +3828,122 @@ Pommes
 de terre
 fraîches
 
-13
-
-7
-
 Graisse
 végétale
 
-0.632.401.2
-
-Blé
-dur
-
-Seigle
-
-Orge
-
-Maïs
-
-5
-
-35
-
-ex
-2106.9085
-
-35
-
-100
-
-2106.9081
-
-2106.9070
-
-1
-
-19
-
-10
-
-10
-
-14
-
-10
-
-Lait
-Beurre
-écrémé en
-poudre
-
-10
-
-20
-
-20
-
-Sucre
-
-10
-
-45
-
-12
-
-Lait
-entier en
-poudre
-
-2106.9023
-15
-
-Farine
-de blé
-tendre
-
-75
-55
-
-10
-
 Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-2106.9021
-2106.9022
-
-Contenant en poids plus
-de 20 % mais pas plus de
-35 % de matières grasses
-provenant du lait
-
-Contenant plus de 13 %
-en poids de graisses
-provenant du lait
 
 ex
 2105.0000
-
-2106.1011
 
 Contenant plus de 10 %
 mais pas plus de 13 % en
 poids de graisses provenant du lait
 
+10
+
+14
+
+20
+
 ex
 2105.0000
+
+Contenant plus de 13 %
+en poids de graisses
+provenant du lait
+
+10
+
+19
+
+20
+
+2106.1011
+
+10
+
+12
+
+10
+
+10
+
+2106.9021
+2106.9022
+
+75
+55
+
+2106.9023
+
+45
+
+2106.9070
+
+15
+
+2106.9081
+ex
+2106.9085
+
+35
+
+1
+
+5
+100
+
+Contenant en poids plus
+de 20 % mais pas plus de
+35 % de matières grasses
+provenant du lait
+
+35
+
+5
+
+5
+
+5
+
+10
+40
+
+0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
 
 N° du tarif
 Observations
 douanier suisse
 
-Protocole no 2
+Blé
+tendre
 
-5
+Blé
+dur
+
+Seigle
+
+Orge
+
+Maïs
+
+Farine
+de blé
+tendre
+
+Lait
+entier en
+poudre
+
+Lait
+Beurre
+écrémé en
+poudre
+
+Sucre
 
 œufs
 
@@ -3915,21 +3951,33 @@ Pommes
 de terre
 fraîches
 
-40
-
-5
-
-5
-
 Graisse
 végétale
 
-0.632.401.2
+Kg de matières premières pour 100 kg net de produits finis
+
+ex
+2106.9085
+
+Contenant en poids plus
+de 35 % mais pas plus de
+50 % de matières grasses
+provenant du lait
+
+50
+
+ex
+2106.9086
 
 Contenant en poids plus
 de 20 % mais pas plus de
 35 % de matières grasses
 provenant du lait
+
+35
+
+ex
+2106.9086
 
 Contenant en poids plus
 de 35 % mais pas plus de
@@ -3940,44 +3988,64 @@ de 3 % mais pas plus de
 6 % de matières grasses
 provenant du lait
 
-ex
-2106.9086
-
-ex
-2106.9086
-
-Contenant en poids plus
-de 12 % mais pas plus de
-20 % de matières grasses
-provenant du lait
+50
 
 ex
 2106.9087
 
-36
+40
+
+10
+
+6
+
+5
+
+30
+
+ex
+2106.9087
 
 Contenant en poids plus
 de 6 % mais pas plus de
 12 % de matières grasses
 provenant du lait
 
-ex
-2106.9087
+10
+
+12
+
+5
+
+30
 
 ex
 2106.9087
 
 Contenant en poids plus
-de 35 % mais pas plus de
-50 % de matières grasses
+de 12 % mais pas plus de
+20 % de matières grasses
 provenant du lait
 
-ex
-2106.9085
+10
+
+20
+
+5
+
+30
+
+36
+
+Protocole no 2
 
 N° du tarif
 Observations
 douanier suisse
+
+0.632.401.2
+Blé
+tendre
 
 Blé
 dur
@@ -3988,49 +4056,18 @@ Orge
 
 Maïs
 
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
 Farine
 de blé
 tendre
-
-6
-
-12
-
-20
-
-10
-
-10
-
-50
-
-35
-
-50
-
-Lait
-Beurre
-écrémé en
-poudre
-
-10
 
 Lait
 entier en
 poudre
 
-5
-
-5
-
-5
+Lait
+Beurre
+écrémé en
+poudre
 
 Sucre
 
@@ -4040,71 +4077,108 @@ Pommes
 de terre
 fraîches
 
-30
-
-30
-
-30
-
-40
-
 Graisse
 végétale
 
-0.632.401.2
-
-Contenant en poids plus
-de 1,5 % mais pas plus
-de 3 % de matières
-grasses provenant du lait
-
-Contenant en poids plus
-de 40 % mais pas plus de
-60 % de matières grasses
-provenant du lait
-
-Contenant plus de 60 %
-en poids de matières
-grasses
-
-Contenant en poids plus
-de 10 % mais pas plus de
-25 % de matières grasses
-
-Contenant en poids plus
-de 25 % mais pas plus de
-40 % de matières grasses
+Kg de matières premières pour 100 kg net de produits finis
 
 ex
 2106.9088
-
-ex
-2106.9091
-
-ex
-2106.9091
-
-ex
-2106.9092
-
-ex
-2106.9092
-
-37
 
 Contenant en poids plus
 de 1 % mais pas plus de
 1,5 % de matières
 grasses provenant du lait
 
+10
+
+5
+
+30
+
+30
+
 ex
 2106.9088
+
+Contenant en poids plus
+de 1,5 % mais pas plus
+de 3 % de matières
+grasses provenant du lait
+
+10
+
+10
+
+30
+
+30
+
+ex
+2106.9091
+
+Contenant en poids plus
+de 40 % mais pas plus de
+60 % de matières grasses
+provenant du lait
+
+20
+
+50
+
+ex
+2106.9091
+
+Contenant plus de 60 %
+en poids de matières
+grasses
+
+20
+
+70
+
+ex
+2106.9092
+
+Contenant en poids plus
+de 10 % mais pas plus de
+25 % de matières grasses
+
+15
+
+25
+
+6
+
+18
+
+ex
+2106.9092
+
+Contenant en poids plus
+de 25 % mais pas plus de
+40 % de matières grasses
+
+15
+
+25
+
+6
+
+32
+
+37
+
+0.632.401.2
+
+Régime tarifaire selon les accords avec la CEE et la CECA
 
 N° du tarif
 Observations
 douanier suisse
 
-Protocole no 2
+Blé
+tendre
 
 Blé
 dur
@@ -4115,196 +4189,105 @@ Orge
 
 Maïs
 
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
 Farine
 de blé
 tendre
 
-6
-
-30
-
-30
-
-Graisse
-végétale
-
-25
-
-25
-
-15
-
-15
-
-6
-
-32
-
-18
-
-70
-
-Pommes
-de terre
-fraîches
-
-20
-
-30
-
-œufs
-
-50
-
-10
-
-10
-
-30
-
-Sucre
-
-20
-
-5
+Lait
+entier en
+poudre
 
 Lait
 Beurre
 écrémé en
 poudre
 
+Sucre
+
+œufs
+
+Pommes
+de terre
+fraîches
+
+Graisse
+végétale
+
+Kg de matières premières pour 100 kg net de produits finis
+
+ex
+2106.9093
+
+Contenant en poids plus
+de 1 % mais pas plus de
+5 % de matières grasses
+
 10
 
-Lait
-entier en
-poudre
+35
 
-0.632.401.2
+5
 
-Seigle
+ex
+2106.9093
 
-Orge
+Contenant en poids plus
+de 5 % mais pas plus de
+10 % de matières grasses
 
-Maïs
-
-40
+10
 
 35
 
 10
 
-Autres que les colles de
-caséine
+2106.9094
 
-Autres que les colles de
-caséine
+60
 
-ex
-3501.9010
+2106.9095
 
-ex
-3501.9090
+5
 
-38
+2106.9096
 
-Autres que les colles de
-caséine
-Autres que les colles de
-caséine
+40
+
+20
 
 ex
 3501.1010
 ex
 3501.1090
 
-2106.9096
+Autres que les colles de
+caséine
+Autres que les colles de
+caséine
 
 301
 
-301
+ex
+3501.9010
+
+Autres que les colles de
+caséine
 
 301
 
+ex
+3501.9090
+
+Autres que les colles de
+caséine
+
 301
 
-5
+38
 
 35
 
-Sucre
-
-10
-
-Lait
-Beurre
-écrémé en
-poudre
-
-35
-
-Lait
-entier en
-poudre
-
-2106.9095
-
-Farine
-de blé
-tendre
-
-60
-
-Contenant en poids plus
-de 5 % mais pas plus de
-10 % de matières grasses
-
-ex
-2106.9093
-
-Blé
-dur
-
-Kg de matières premières pour 100 kg net de produits finis
-
-Blé
-tendre
-
-2106.9094
-
-Contenant en poids plus
-de 1 % mais pas plus de
-5 % de matières grasses
-
-ex
-2106.9093
-
-N° du tarif
-Observations
-douanier suisse
-
-Régime tarifaire selon les accords avec la CEE et la CECA
-
-20
-
-œufs
-
-Pommes
-de terre
-fraîches
-
-10
-
-5
-
-Graisse
-végétale
-
-0.632.401.2
+301
 
 0.632.401.2
 
