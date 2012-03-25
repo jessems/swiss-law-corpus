@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.330.4"
 title: "Règlement d'études et d'examens du programme de formation continue en droit de la santé"
 lang: "fr"
-version: "2011-05-23"
-source: "https://www.lexfind.ch/tolv/64011/fr"
+version: "2012-03-26"
+source: "https://www.lexfind.ch/tolv/64012/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12237"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ d'études et d'examens du programme de formation
 continue en droit de la santé
 
 Etat au
-23 mai 2011
+26 mars 2012
 
 Le Conseil de la Faculté de droit,
 vu l’article 36, alinéa 2 de la loi sur l'Université, du 5 novembre 20021),
-
 arrête:
+
 Objet
 
 Article premier 1L‘Université de Neuchâtel délivre, dans le cadre de la
@@ -71,7 +71,7 @@ et candidates et l’octroi d’équivalences;
 
 o
 
-FO 2011 N 27
+FO 2010 N 5
 1)
 RSN 416.10
 
@@ -84,9 +84,13 @@ f) rédige un rapport annuel d’activités succinct.
 Admissibilité et
 admission
 
-Art. 5 1Sont admissibles au MAS les personnes titulaires d’un master ou d’un
-titre jugé équivalent et qui justifient d’une expérience pratique pertinente dans
-le domaine de la santé.
+Art. 52) 1Sont admissibles au MAS les personnes titulaires d’un master ou
+d’un titre jugé équivalent et qui justifient d’une expérience pratique pertinente
+dans le domaine de la santé.
+1bis
+
+Peuvent également être admis sur dossier, les titulaires d’un bachelor ou
+d’un titre jugé équivalent, assorti d’une expérience professionnelle significative.
 2
 
 Sont admissibles au DAS ou au CAS les personnes titulaires d’un grade
@@ -142,6 +146,14 @@ formation, la moitié du montant de celle-ci est retenue ou exigée.
 
 Si le désistement a lieu à partir du premier jour de cours, le montant total du
 prix du cours est retenu ou exigé.
+
+2)
+
+2
+
+Teneur selon A du 28 février 2012 (FO 2012 N° 15) avec effet au 26 mars 212
+
+416.330.4
 Durée des études
 
 Art. 8 1La durée maximale des études est de cinq semestres pour le MAS, de
@@ -150,9 +162,6 @@ trois semestres pour le DAS et de deux semestres pour le CAS.
 
 Sur demande écrite et motivée de l’étudiant ou de l’étudiante, accompagnée
 des pièces justificatives, le décanat, sur proposition du ou de la responsable
-2
-
-416.330.4
 du programme, peut accorder une dérogation à la durée maximale des études
 pour de justes motifs. Cette compétence appartient au ou à la responsable du
 programme pour les DAS et les CAS. La prolongation est de deux semestres
@@ -219,14 +228,14 @@ d’évaluation prévu dans le plan d’études.
 
 Chaque évaluation est sanctionnée par une note sur une échelle de 1 à 6 (la
 note minimale de réussite étant 4 et la meilleure note étant 6) ou par un
-acquis. Seule la fraction 0.5 est admise. La note 0 est réservée pour les
-absences non justifiées à l’évaluation et pour les cas de fraude ou de tentative
-de fraude. Demeurent réservées dans ce cas les autres sanctions prévues par
-les règlements de l’Université.
 
 3
 
 416.330.4
+acquis. Seule la fraction 0.5 est admise. La note 0 est réservée pour les
+absences non justifiées à l’évaluation et pour les cas de fraude ou de tentative
+de fraude. Demeurent réservées dans ce cas les autres sanctions prévues par
+les règlements de l’Université.
 3
 
 Pour acquérir les 15 crédits ECTS d’un module, l’étudiant ou l’étudiante doit
@@ -292,15 +301,16 @@ MAS de 15 ECTS.
 Dans tous ces cas, les frais d’inscription correspondent à la différence entre
 les frais d’inscription de la formation supérieure et ceux déjà versés,
 augmentée de CHF 1'000.-.
+
+4
+
+416.330.4
 Elimination
 
 Art. 16 Est éliminé définitivement le candidat ou la candidate:
 a) qui est en situation d'échec selon les articles 11 al. 4 ou 12 al. 6;
 b) qui a dépassé la durée maximale des études.
 
-4
-
-416.330.4
 Recours
 
 Art. 17 En cas de litige, les règles applicables au sein de l’Université de
@@ -320,7 +330,7 @@ transitoires
 Art. 19 1Le présent règlement entre en vigueur dès sa ratification par le
 Rectorat. Il abroge et remplace, dès son entrée en vigueur, le règlement
 d’études et d’examen du programme de formation continue en droit de la
-santé, du 29 octobre 20092).
+santé, du 29 octobre 20093).
 2
 
 Le délai de 10 semaines avant la fin du dernier semestre, prévu à l’art. 11
@@ -334,7 +344,7 @@ neuchâteloise.
 
 Règlement ratifié par le Rectorat le 23 mai 2011.
 
-2)
+3)
 
 FO 2010 N° 5
 
