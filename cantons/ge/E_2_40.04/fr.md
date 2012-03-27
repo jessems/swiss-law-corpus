@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 40.04"
 title: "Règlement relatif à la prévoyance professionnelle des magistrats du pouvoir judiciaire"
 lang: "fr"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/174526/fr"
+version: "2012-03-28"
+source: "https://www.lexfind.ch/tolv/174527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31334"
 format: "pdf"
 ---
@@ -57,6 +57,16 @@ b) restructuration de la caisse;
 c) résiliation de conventions d’affiliation.
 3 Lors de la réalisation de l’une de ces conditions, les assurés sortants ne peuvent prétendre à aucune répartition de fortune libre, ni subir une éventuelle retenue proportionnelle du
 découvert sur leur prestation de sortie.
+Art. 5B (4) Adaptation des prestations en cas de versements anticipés et de leur remboursement ou de paiement partiel des prestations de retraite sous forme de capital
+1 Les prestations sont adaptées pour tenir compte de versements anticipés en vue de l'acquisition d'un logement ou de partage dans le cadre d'un divorce et de leur remboursement,
+ainsi que du versement d'une partie des prestations sous forme de capital.
+2 Un taux de rente d'ajustement permet de calculer l'impact des retraits et des remboursements.
+3 Le taux de rente d’ajustement est déterminé selon la formule suivante :
+Montant / (1,4% du traitement assuré) / 12) * 2,25%.
+4 Le taux de rente acquis en fonction de la durée d'assurance tient compte de la somme des taux de rente d’ajustement.
+5 Un versement anticipé ou un versement partiel de prestations sous forme de capital entraînent un taux de rente d’ajustement négatif; un remboursement conduit à un taux de rente
+d’ajustement positif.
+6 Le traitement assuré déterminant pour le calcul est celui en vigueur au jour du versement anticipé, de son remboursement ou du versement de prestations sous forme de capital.
 Art. 6 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2002.
 Art. 7 (1) Dispositions transitoires
@@ -72,6 +82,10 @@ Modifications du 24 août 2011
 a) dès le 1 er septembre 2011 : 6,8%;
 b) dès le 1 er janvier 2012 : 7%;
 c) dès le 1 er janvier 2013 : 7,3%. (3)
+Modifications du 21 mars 2012
+
+4 Dans un délai d'une année à compter de l'entrée en vigueur de l'article 5B, la caisse de prévoyance des magistrats du pouvoir judiciaire procède au calcul de l'incidence des retraits
+et remboursements opérés. Elle en informe les assurés concernés.(4)
 
 RSG
 
@@ -92,12 +106,15 @@ Entrée en vigueur
 16.03.2009
 22.07.2009
 24.08.2011
+21.03.2012
 
 01.01.2009
 30.07.2009
 01.09.2011
+28.03.2012
 
 Modifications :
 1. n. : 7; n.t. : 3/1
 2. n. : 5A
 3. n. : 7/3; n.t. : 3/2
+4. n. : 5B, 7/4
