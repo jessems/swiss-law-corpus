@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "615.100"
 title: "Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/43941/de"
+version: "2012-03-29"
+source: "https://www.lexfind.ch/tolv/43944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8170"
 format: "pdf"
 ---
@@ -51,14 +51,13 @@ der Einwohnerregister zu erteilen.
 2) SR 143.1
 3) SR 143.1
 
-1.07.2010
+29.03.2012
 
 1
 
 615.100
 
-Übergangsphase,
-Identitätskarten
+(…) Identitätskarten 1)
 
 Aufteilung der
 Gebühren für
@@ -67,16 +66,14 @@ Identitätskarten
 RV über die Ausstellung von Ausweisen für Schweizer Staatsangehörige
 
 Art. 7
-1
-Während der gesetzlich vorgesehenen Übergangsphase werden die Identitätskarten in der Regel weiterhin bei der Einwohnerkontrolle der Wohnsitzgemeinde beantragt.
+1 2)
+Die Identitätskarten können bei den Gemeinden oder direkt bei den
+kantonalen Ausweiszentren beantragt werden.
 2
-Wird die Identitätskarte zusammen mit einem Pass beantragt, ist kein zusätzliches Verfahren bei der Einwohnerkontrolle der Wohnsitzgemeinde
-notwendig.
+... 3)
 3
-Das Amt für Polizeiwesen und Zivilrecht ist berechtigt, unter Berücksichtigung einer dreimonatigen Mitteilungsfrist an die Gemeinden den
-Zeitpunkt für die Anwendung des neuen Antragsverfahrens für die Identitätskarten zu bestimmen.
+... 4)
 Art. 8
-1
 Die ordentlichen dem Kanton zufallenden Gebühren für Identitätskarten
 werden zwischen den antragstellenden Behörden und der ausstellenden
 Behörde so aufgeteilt, dass die antragstellenden Behörden 25 Prozent des
@@ -84,34 +81,38 @@ Gebührenanteils erhalten.
 2
 Die Rechnungsstellung des Amtes für Polizeiwesen und Zivilrecht an die
 antragstellenden Behörden erfolgt in der Regel einmal monatlich.
+1
+
 Art. 9
-Bei eingereichten Antragsformularen für Identitätskarten, die von den
+Ausserordentliche Bei eingereichten Antragsformularen für Identitätskarten, die von den
+Kosten bei der
 antragstellenden Behörden nicht gemäss Vorgaben des Bundes ausgefüllt
-sind, kann das Amt für Polizeiwesen und Zivilrecht den antragstellenden
+Antragstellung
+durch Gemeinden sind, kann das Amt für Polizeiwesen und Zivilrecht den antragstellenden
 Behörden eine Unkostenpauschale von 20 Franken in Rechnung stellen.
 2
 Diese Kosten dürfen von der antragstellenden Behörde nicht den gesuchstellenden Personen weiterverrechnet werden.
-
-Ausserordentliche
-Kosten bei der
-Antragstellung
-durch Gemeinden
-
 1
 
 Inkrafttreten
 
-1
-
 Art. 10
 Diese Verordnung tritt zusammen mit der revidierten Ausweisgesetzgebung des Bundes am 1. März 2010 in Kraft.
 2
-Auf diesen Zeitpunkt wird die Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige vom 25. November 2002 1)
+Auf diesen Zeitpunkt wird die Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige vom 25. November 2002 5)
 aufgehoben.
+1
 
-1)
+1) Fassung gemäss RB vom 27. März 2012; am 29. März 2012 in Kraft getreten.
+2) Fassung gemäss RB vom 27. März 2012; am 29. März 2012 in Kraft getreten.
+3) Aufgehoben gemäss RB vom 27. März 2012; am 29. März 2012 in Kraft
+
+getreten.
+4) Aufgehoben gemäss RB vom 27. März 2012; am 29. März 2012 in Kraft
+
+getreten.
+5) AGS 2002, KA 2002, 3867
 
 2
 
-AGS 2002, KA 2002, 3867
-1.07.2010
+29.03.2012
