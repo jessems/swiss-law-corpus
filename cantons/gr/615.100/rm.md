@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "615.100"
 title: "Verordnung über die Ausstellung von Ausweisen für Schweizer Staatsangehörige"
 lang: "rm"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/43941/rm"
+version: "2012-03-29"
+source: "https://www.lexfind.ch/tolv/43944/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8170"
 format: "pdf"
 ---
@@ -53,31 +53,24 @@ tantas e d'abitants ch'èn necessarias per emetter ils documents d'identitad.
 2) CS 143.1
 3) CS 143.1
 
-1-7-2010
+29-3-2012
 
 1
 
 615.100
 
-Fasa transitorica,
-cartas d'identitad
+(...) Cartas
+d'identitad 1)
 
 Emissiun da documents d'identitad per burgaisas svizras e burgais
 svizzers
 Art. 7
-1
-Durant la fasa transitorica previsa da la lescha vegnan las cartas
-d'identitad per regla dumandadas er vinavant tar la controlla d'abitantas e
-d'abitants da la vischnanca da domicil.
+1 2)
+Las cartas d'identitad pon vegnir retratgas tar las vischnancas u directamain tar ils centers chantunals da documents d'identitad.
 2
-Sche la carta d'identitad vegn dumandada ensemen cun in passaport,
-n'èsi betg necessari d'iniziar ina procedura supplementara tar la controlla
-d'abitantas e d'abitants da la vischnanca da domicil.
+... 3)
 3
-Resguardond in termin da 3 mais per far ina communicaziun a las
-vischnancas, è l'uffizi da fatgs da polizia e da dretg civil autorisà da fixar
-il mument per applitgar la nova procedura da dumonda per las cartas
-d'identitad.
+... 4)
 Art. 8
 Las taxas ordinarias per las cartas d'identitad che tutgan al chantun
 vegnan repartidas tranter las autoritads petentas e las autoritads emettentas
@@ -114,11 +107,15 @@ sco la legislaziun federala davart ils documents d'identitad revedida.
 2
 Per quest termin vegn abolida l'ordinaziun davart l'emissiun d'attests
 d'identitad per burgaisas svizras e burgais svizzers dals 25 da november
-2002 1).
+2002 5).
 
-1)
+1) versiun tenor CR dals 27 da mars 2012; entrà en vigur ils 29 da mars 2012
+2) versiun tenor CR dals 27 da mars 2012; entrà en vigur ils 29 da mars 2012
+3) abolì tenor CR dals 27 da mars 2012; entrà en vigur ils 29 da mars 2012
+4) abolì tenor CR dals 27 da mars 2012; entrà en vigur ils 29 da mars 2012
+5)
 
 2
 
 CUL 2002; FUC 2002, 3867
-1-7-2010
+29-3-2012
