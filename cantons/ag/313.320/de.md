@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "313.320"
 title: "Dekret über die Entschädigung von nebenamtlich tätigen Personen im Gesundheitswesen"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/1108/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/1109/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/369"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Entschädigung von nebenamtlich tätigen Personen
 im Gesundheitswesen (DEPG)
-Vom 15. März 2005 (Stand 1. Juli 2011)
+Vom 15. März 2005 (Stand 1. April 2012)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 82 Abs. 1 lit. e der Kantonsverfassung,
@@ -62,8 +62,8 @@ UV/MV/IV-Taxpunktwert entschädigt.
 Gefängnisärztliche Verrichtungen und andere Verrichtungen, die der obligatorischen Krankenversicherung weiterverrechnet werden können, werden gemäss Tarmed zum KVG-Taxpunktwert entschädigt.
 § 4
 c) Pikettentschädigung
-Pro geleisteten Pikettdienst-Tag wird für Werktage eine Entschädigung von
-Fr. 300.– und für Wochenend- und Feiertage eine Entschädigung von Fr. 800.– ausgerichtet. *
+Pro geleisteten Pikettdienst-Tag wird für Werktage eine Entschädigung von Fr.
+300.– und für Wochenend- und Feiertage eine Entschädigung von Fr. 800.– ausgerichtet. *
 2
 Die Pikettentschädigung ist das Entgelt für die an den Pikettdienst-Tagen gewährleistete jederzeitige Erreichbarkeit für amtsärztliche Tätigkeiten sowie für die jederzeitige Bereitschaft zu einem Einsatz im Rahmen des aargauischen sanitätsdienstlichen Katastrophenbewältigungskonzepts. *
 1
@@ -187,7 +187,7 @@ Fr. 15.–
 Die monatliche Berichterstattung (statistische Meldungen) ist durch die Grundtaxe
 abgegolten.
 3
-Vorbehalten bleiben Festanstellungen von Fleischkontrolleurinnen und kontrolleuren in Grossbetrieben im Sinne von Art. 4 Abs. 5 FHyV.
+Vorbehalten bleiben Festanstellungen von Fleischkontrolleurinnen und -kontrolleuren in Grossbetrieben im Sinne von Art. 4 Abs. 5 FHyV.
 
 1)
 2)
@@ -314,51 +314,18 @@ Anpassung der Entschädigungen
 Der Regierungsrat kann die in diesem Dekret aufgeführten Entschädigungen im
 Rahmen der allgemeinen Kostenentwicklung entsprechend anpassen und dabei auch
 allfällige Veränderungen im Aufgabenbereich angemessen berücksichtigen.
-§ 17a * Übergangsrecht der Änderung vom 10. Mai 2011
-1
-Die amtlichen Tierärztinnen und Tierärzte, die über keine Festanstellung verfügen,
-erhalten eine Jahresentschädigung von Fr. 4'500.–.
-2
-Die Jahresentschädigung ist das Entgelt für:
-a)
-die generelle Bereitschaft zu amtlichen Verrichtungen;
-b)
-allgemeine Auskunfts-, Beratungs- und Überwachungstätigkeit;
-c)
-nicht einzelfallbezogene administrative Tätigkeiten;
-d)
-Berichterstattung.
-3
-Die Regelung gemäss Absatz 1 und 2 gilt bis zum 31. März 2012. § 17a ist auf
-diesen Zeitpunkt hin aufgehoben.
-§ 17b * Übergangsrecht der Änderung vom 10. Mai 2011
-Die übrigen Verrichtungen der amtlichen Tierärztinnen und Tierärzte ohne Festanstellung werden mit Fr. 150.– pro Stunde entschädigt.
-2
-Besteht eine objektive Notwendigkeit zu einem Tätigwerden ausserhalb der ordentlichen Arbeitszeit, d.h. an Werktagen zwischen 20.00 Uhr und 7.00 Uhr sowie an
-Sonn- und Feiertagen, wird ein Zuschlag von 50 % ausgerichtet.
-3
-Die Regelung gemäss Absatz 1 und 2 gilt bis zum 31. März 2012. § 17b ist auf
-diesen Zeitpunkt hin aufgehoben.
-1
-
+§ 17a * …
+§ 17b * …
 § 18
 Aufhebung bisherigen Rechts
 1
 Das Dekret über die Entschädigung der Medizinalpersonen für amtliche Verrichtungen vom 6. Dezember 1988 1) wird aufgehoben.
-
-1)
-
-6
-
-AGS Bd. 12 S. 711; Bd. 13 S. 671
-
-313.320
-
 § 19
 Publikation und Inkrafttreten
-1
 Dieses Dekret ist in der Gesetzessammlung zu publizieren. Es tritt am 1. Mai 2005
 in Kraft.
+
+1
 
 Aarau, 15. März 2005
 
@@ -367,7 +334,11 @@ LÜPOLD
 Staatsschreiber
 i.V. MEIER
 
-7
+1)
+
+6
+
+AGS Bd. 12 S. 711; Bd. 13 S. 671
 
 313.320
 
@@ -401,8 +372,8 @@ Beschluss
 10.05.2011
 10.05.2011
 10.05.2011
-
-8
+10.05.2011
+10.05.2011
 
 Inkrafttreten
 01.09.2007
@@ -432,7 +403,9 @@ Inkrafttreten
 01.07.2011
 01.07.2011
 01.07.2011
+01.04.2012
 01.07.2011
+01.04.2012
 
 Element
 § 8 Abs. 1, lit. b)
@@ -462,6 +435,8 @@ Element
 §6
 Titel 4.
 § 17a
+§ 17a
+§ 17b
 § 17b
 
 Änderung
@@ -492,7 +467,9 @@ aufgehoben
 aufgehoben
 geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 
 AGS Fundstelle
 AGS 2007 S. 136
@@ -523,6 +500,10 @@ AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
+AGS 2011/3-27
+AGS 2011/3-27
+
+7
 
 313.320
 
@@ -555,7 +536,11 @@ Element
 §9
 Titel 4.
 § 17a
+§ 17a
 § 17b
+§ 17b
+
+8
 
 Beschluss
 10.05.2011
@@ -583,6 +568,8 @@ Beschluss
 04.07.2007
 04.07.2007
 04.07.2007
+10.05.2011
+10.05.2011
 10.05.2011
 10.05.2011
 10.05.2011
@@ -615,7 +602,9 @@ Inkrafttreten
 01.09.2007
 01.07.2011
 01.07.2011
+01.04.2012
 01.07.2011
+01.04.2012
 
 Änderung
 Titel geändert
@@ -645,7 +634,9 @@ eingefügt
 aufgehoben
 geändert
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 
 AGS Fundstelle
 AGS 2011/3-27
@@ -676,5 +667,5 @@ AGS 2007 S. 137
 AGS 2011/3-27
 AGS 2011/3-27
 AGS 2011/3-27
-
-9
+AGS 2011/3-27
+AGS 2011/3-27
