@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/100495/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/100504/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -290,6 +290,26 @@ Fachleuten beiziehen.
 .3 Die Mitglieder der Expertengruppe erhalten die gleiche Entschädigung wie die Mitglieder der KJW.
 
 3.4 Einsatz von Waffen, Munition und Fallen
+Art. 17a [Eingefügt am 13. 4. 2011]
+Einschiessen
+1 Die Jägerin oder der Jäger hat sich vor jeder Jagdperiode einzuschiessen.
+
+2 Als eingeschossen gilt, wer vor der ersten Jagdaufnahme, jedoch frühestens im April, auf einem schweizerischen Schiessstand
+
+eines schweizerischen Jagd- oder Schiessvereins mit einer Jagdwaffe mindestens folgende Schüsse abgegeben hat:
+a
+
+drei Kugelschüsse auf ein 100 m oder weiter entferntes Ziel und
+
+b
+
+fünf Schrotschüsse auf ein 20 m oder weiter entferntes Ziel.
+
+3 Zeit und Ort des Einschiessens sind vor dem ersten Abschuss im Abschusskontrollheft einzutragen. Auf Verlangen ist das Eins
+
+oder einer Bestätigung des Jagd- oder Schiessvereins zu belegen.
+4 Das Jagdinspektorat kann ein im Ausland erfolgtes Einschiessen anerkennen.
+
 Art. 18
 Schussdistanzen
 1 Die maximalen Schussdistanzen betragen
@@ -318,6 +338,7 @@ hinausgetragen werden.
 3 Schusswaffen und Munition dürfen auch während der Jagdzeit, der Durchführung von Selbsthilfemassnahmen nach Artikel 5 A
 
 aufgrund einer Spezialbewilligung nur getrennt im Fahrzeug mitgeführt werden.
+
 Art. 20
 Verwendung von Fallen
 1 Jede Verwendung von Wildfallen irgendwelcher Art ist verboten.
@@ -397,6 +418,7 @@ Finder überlassen werden, soweit es nicht für kantonale Zwecke verwendet wird.
 5.1 Errichtung und Verwaltung der Hegekasse
 Art. 24
 Errichtung
+
 und Vermögensanlage
 
 1 Die Stelle, die vom LANAT [Fassung vom 22. 10. 2003] mit der Verwaltung der Hegekasse beauftragt wird, errichtet für den Zahl
@@ -414,7 +436,6 @@ Hegezuschlags und des Kassenvermögens
 
 Die Volkswirtschaftsdirektion legt die Höhe des Hegezuschlags nach Anhörung der beauftragten Stelle so fest, dass das Vermög
 Geschäftsjahrs mindestens 100'000 und höchstens 500'000 Franken beträgt.
-
 Art. 26
 Beitragsberechtigte Massnahmen,
 Empfängerinnen und Empfänger
@@ -473,6 +494,7 @@ Wildschadenzuschlags
 Die Volkswirtschaftsdirektion legt die Höhe des Wildschadenzuschlags jährlich fest.
 Art. 31
 Abschussgebühren
+
 Die Abschussgebühren sind im Anhang 2 dieser Verordnung festgelegt.
 Art. 32
 Wertersatz
@@ -590,7 +612,6 @@ Altrechtliche
 Jagdprüfungen
 
 Jägerinnen und Jäger, welche bereits vor dem Inkrafttreten dieser Vorschriften ein bernisches Jagdpatent besessen haben, dürfe
-
 Bern die Jagd ausüben.
 Art. 38
 Änderung
@@ -619,7 +640,6 @@ zu Artikel 10
 
 Anhang 2
 zu Artikel 11 und 31
-
 Abschussgebühren für Fehlabschüsse
 
 Fehlabschüsse werden auf das persönliche Abschusskontingent angerechnet und auf Grund des bei der Kontrolle ermittelten Kör
@@ -676,14 +696,11 @@ Milch tragende Rothirschkuh
 
 400
 
-Zusätzlich für jedes volle Kg Körpergewicht
-
-9.50
-
 Die Trophäen von Muttertieren, für die eine Abschussgebühr entrichtet werden musste, dürfen an Trophäenschauen nicht ausges
 Anhang 3
 zu Artikel 32
 Wertersatz
+
 Der Wertersatz für widerrechtlich erlegte, getötete oder behändigte Wildtiere gemäss Artikel 32 beträgt:
 Säugetiere
 
@@ -842,5 +859,4 @@ BAG 08–43, in Kraft am 1. 6. 2008
 16.9.2009 V
 BAG 09–104, in Kraft am 1. 12. 2009
 13.4.2011 V
-
-BAG 11–46, in Kraft am 1. 9. 2011
+BAG 11–46, in Kraft am 1. 9. 2011 bzw. 1. 4. 2012 (Art. 17a)
