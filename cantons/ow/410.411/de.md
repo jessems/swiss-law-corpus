@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.411"
 title: "Verordnungen und Reglemente über die Anerkennung von Ausbildungsabschlüssen"
 lang: "de"
-version: "2010-12-16"
-source: "https://www.lexfind.ch/tolv/68474/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/68476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13356"
 format: "pdf"
 ---
@@ -12,13 +12,13 @@ format: "pdf"
 410.411
 Verordnungen und Reglemente
 über die Anerkennung von Ausbildungsabschlüssen
-vom 11. Dezember 20071
+vom 11. Dezember 2007 1
 
 Das Bildungs- und Kulturdepartement des Kantons Obwalden,
 in Ausführung von Artikel 9 Absatz 2 der Interkantonalen Vereinbarung über
-die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 19932,
+die Anerkennung von Ausbildungsabschlüssen vom 18. Februar 1993 2,
 gestützt auf Artikel 11 des Gesetzes über die Gesetzessammlung und das
-Amtsblatt (Publikationsgesetz) vom 26. Mai 20003,
+Amtsblatt (Publikationsgesetz) vom 26. Mai 2000 3,
 beschliesst:
 Art. 1
 
@@ -34,15 +34,15 @@ Anerkennung von gymnasialen Maturitätsausweisen (MAR) vom
 b. Reglement über die Anerkennung der Abschlüsse von Fachmittelschulen vom 12. Juni 2003,
 c. Richtlinien für den Vollzug des Reglements über die Anerkennung der
 Abschlüsse von Fachmittelschulen vom 22. Januar 2004,
-d. Reglement über die Anerkennung von Berufsmaturitätsausweisen für
-die
-Zulassung
-zu
-den
-universitären
-Hochschulen
-(Passerellenreglement) vom 4. März 2004.
-2. Lehrdiplome 4
+d. Reglement über die Ergänzungsprüfung für die Zulassung von
+Inhaberinnen
+und
+Inhabern
+eines
+eidgenössischen
+Berufsmaturitätszeugnisses zu den universitären Hochschulen vom
+17. März 2011. 4
+2. Lehrdiplome 5
 2.1. Reglement über die Anerkennung der Lehrdiplome für Maturitätsschulen vom 4. Juni 1998
 2.1.1. Mindestvoraussetzungen für die fachpraktische und fachwissenschaftliche Ausbildung für Lehrpersonen des MAR-Unterrichtsfachs
 Sport vom 28. Oktober 2010
@@ -54,22 +54,24 @@ und Vertiefungsrichtung Schulische Heilpädagogik) vom 12. Juni
 2.2.1. Richtlinien für den Vollzug des Reglements über die Anerkennung der
 Diplome im Bereich der Sonderpädagogik (Vertiefungsrichtung Heilpädagogische Früherziehung und Vertiefungsrichtung Schulische
 Heilpädagogik) vom 11. September 2008
-
 1
 
 2
 3
 4
+5
 
 ABl 2007, 2112; geändert durch Nachtrag vom 16. Juli 2008, in Kraft seit 1. August
 2008 (ABl 2008, 1208), Nachtrag vom 13. Oktober 2008, in Kraft rückwirkend seit
 11. September 2008 (ABl 2008, 1645), Nachtrag vom 11. Dezember 2008, in Kraft seit
 6. bzw. 27. November 2008 (ABl 2008, 2152), Nachtrag vom 1. September 2010, in
 Kraft rückwirkend seit 29. Oktober 2009 (ABl 2010, 1654), Nachtrag vom 1. Dezember
-2010, in Kraft rückwirkend seit 28. Oktober 2010 (ABl 2010, 2323), und Nachtrag vom
-13. Dezember 2010, in Kraft seit 16. Dezember 2010 (ABl 2010, 2416)
+2010, in Kraft rückwirkend seit 28. Oktober 2010 (ABl 2010, 2323), Nachtrag vom 13.
+Dezember 2010, in Kraft seit 16. Dezember 2010 (ABl 2010, 2416), und Nachtrag vom
+30. März 2012, in Kraft seit 1. April 2012 (ABl 2012, 627)
 GDB 410.4
 GDB 131.1
+Bst. d geändert durch Nachtrag vom 30. März 2012
 Fassung von Ziff. 2 gemäss Nachtrag vom 1. Dezember 2010
 
 Verordnungen und Reglemente über die Anerkennung von
@@ -99,7 +101,7 @@ der Bologna-Reform (Titelreglement) vom 28. Oktober 2005
 2.7.3. Profil für Zusatzausbildungen Schulleitung vom 29. Oktober 2009
 2.8. Richtlinien für Weiterbildungsmaster (MAS) in der Lehrerinnen- und
 Lehrerbildung vom 15. Dezember 2005
-3. Anerkennung ausländischer Diplome5
+3. Anerkennung ausländischer Diplome 6
 3.1. Reglement über die Anerkennung ausländischer Ausbildungsabschlüsse vom 27. Oktober 2006
 
 Art. 2
@@ -112,7 +114,7 @@ GDK) erlassenen Verordnungen und Reglemente für anerkannte
 Ausbildungsabschlüsse:
 a. Profil des Fachhochschulbereichs Gesundheit (FH-Gesundheit) vom
 13. Mai 2004,
-b. ...6
+b. ... 7
 c. Verordnung
 der
 SDK
@@ -127,14 +129,15 @@ Ausbildungsabschlüssen vom 20. November 1997, in der Fassung vom
 21. Juni 2001, mit Nachtrag vom 2. Mai 2002,
 e. Bildungsverordnung Fachangestellte Gesundheit / Fachangestellter
 Gesundheit vom 6. Juni 2002,
-f. ...7
-g. ...8
+f. ... 8
+g. ... 9
 h. Reglement der GDK für die interkantonale Prüfung von Osteopathinnen
 und Osteopathen in der Schweiz vom 23. November 2006, mit
-5
+
 6
 7
 8
+9
 
 Ziff. 3 eingefügt durch Nachtrag vom 1. Dezember 2010
 Aufgehoben durch Nachtrag vom 13. Dezember 2010
@@ -149,7 +152,7 @@ Ausbildungsabschlüssen
 410.411
 
 Änderungen vom 25. Oktober 2007 (Art. 24) und 6. November 2008
-(Aufhebung Art. 25 Abs. 49). 10
+(Aufhebung Art. 25 Abs. 4 10). 11
 Art. 3
 
 Verordnungen und Reglemente SRK
@@ -166,22 +169,22 @@ Art. 4
 Einsichtnahme und Bezug
 
 Die Verordnungen und Reglemente können beim Bildungs- und Kulturdepartement oder bei der Schweizerischen Konferenz der kantonalen
-Erziehungsdirektoren (EDK)11 bzw. bei der Schweizerischen Konferenz der
-kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheitsdirektorenkonferenz, GDK)12 eingesehen und bezogen werden.
+Erziehungsdirektoren (EDK) 12 bzw. bei der Schweizerischen Konferenz der
+kantonalen Gesundheitsdirektorinnen und -direktoren (Gesundheitsdirektorenkonferenz, GDK) 13 eingesehen und bezogen werden.
 Art. 5
 
 Inkrafttreten
 
 Dieser Beschluss tritt sofort in Kraft und ersetzt den Beschluss vom
-26. August 200313. Das Inkrafttreten der einzelnen Verordnungen und
+26. August 2003 14. Das Inkrafttreten der einzelnen Verordnungen und
 Reglemente richtet sich nach den in den Erlassen angegebenen
 Zeitpunkten.
 
-9
 10
 11
 12
 13
+14
 
 Aufgehoben durch Urteil des Bundesgerichts vom 6. November 2008 (2C_561/2007 =
 ZBl 2009, 571)
