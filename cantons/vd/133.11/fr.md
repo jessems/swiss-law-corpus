@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "133.11"
 title: "LOI sur la police cantonale"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118892/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/118899/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21548"
 format: "pdf"
 ---
 
-Adopté le 17.11.1975, entrée en vigueur le 01.07.1976 - Etat au 01.01.2012 (en vigueur)
+Adopté le 17.11.1975, entrée en vigueur le 01.07.1976 - Etat au 01.04.2012 (en vigueur)
 
 LOI
 sur la police cantonale
@@ -163,6 +163,15 @@ l'exercice de ses fonctions et qu'il subisse de ce fait un dommage, l'Etat en r�
 
 Le Conseil d'Etat peut allouer une récompense au tiers qui a contribué de manière déterminante à prévenir une grave
 infraction ou à en découvrir l'auteur.
+Art. 7b
+Délégation 12
+1
+Le Conseil d'Etat peut déléguer une partie des missions incombant à la police cantonale à d'autres collectivités publiques
+ou personnes morales de droit public en charge de tâches de sécurité.
+2
+
+A cet effet, le Conseil d'Etat conclut une convention avec la collectivité ou la personne morale délégataire contenant le
+détail des tâches de police déléguées ainsi que les modalités de la délégation.
 
 Chapitre II
 
@@ -199,6 +208,11 @@ Conditions spéciales de nomination 11
 Sous réserve des exigences fixées par la loi d'organisation policière vaudoise A, le Conseil d'Etat fixe les conditions
 spéciales que les candidats doivent remplir, en plus des conditions générales d'accès aux fonctions, pour pouvoir être
 nommés fonctionnaires de police.
+
+Police
+
+133.11
+
 Art. 11
 Ecole de police 5
 1
@@ -209,11 +223,6 @@ Statut des aspirants
 1
 Au début de l'école, l'aspirant prend l'engagement écrit de servir dans la police cantonale durant trois ans au moins dès sa
 nomination comme fonctionnaire de police.
-
-Police
-
-133.11
-
 2
 
 S'il démissionne ou si, par sa faute, les rapports de service prennent fin d'une autre manière avant l'expiration de ce délai,
@@ -295,6 +304,10 @@ Les prestations peuvent être réduites ou supprimées si la maladie a été cau
 
 Il appartient également au Conseil d'Etat de définir les limites de sa contribution aux frais dentaires des policiers.
 
+133.11
+
+L. police cantonale
+
 Art. 18
 Transfert 5
 1
@@ -309,10 +322,6 @@ et définitive ou le décès s'appliquent pour le surplus.
 3
 
 Pour le surplus, les dispositions de la loi sur le personnel As'appliquent.
-
-133.11
-
-L. police cantonale
 
 Art. 18a
 Suspension préventive 5
@@ -381,6 +390,10 @@ Décès 5
 1
 Les frais d'obsèques du fonctionnaire de police décédé en fonction sont payés par l'Etat.
 
+133.11
+
+Police
+
 Chapitre III
 
 Devoirs et droits des fonctionnaires de police envers les tiers
@@ -402,11 +415,6 @@ dans l'intérêt de leur service.
 
 Si la personne n'est pas en mesure de justifier de son identité ou qu'un contrôle supplémentaire se révèle nécessaire à cet
 égard, elle peut être conduite dans un poste ou bureau de police pour y être identifiée.
-
-133.11
-
-Police
-
 Art. 21
 1
 …
@@ -481,6 +489,11 @@ Protection de la personnalité 5, 7, 9
 1
 Lorsqu'un fonctionnaire de police encourt des risques personnels ou pour sa famille du fait de sa mission, le commandant
 de la police cantonale prend les dispositions utiles pour protéger la personnalité de l'intéressé.
+
+133.11
+
+L. police cantonale
+
 2
 
 …
@@ -515,11 +528,6 @@ personnel de l'Etat de Vaud A.
 
 Elles sont associées directement et dès le départ à tout projet visant à modifier le statut des fonctionnaires de police
 assermentés ou ayant une incidence importante sur leurs conditions sociales, salariales ou professionnelles.
-
-133.11
-
-L. police cantonale
-
 Art. 29
 Négociation et médiation 5
 1
@@ -586,13 +594,17 @@ Les services généraux sont chargés d'activités qui intéressent l'ensemble d
 Ils sont créés par décision du chef du département sur proposition du commandant de la police cantonale. L'article 4
 alinéa 3 est réservé.
 3
+4
 
 Les services généraux sont subordonnés au commandant de la police cantonale.
 
-4
-
 La gendarmerie et la police de sûreté détachent dans les services généraux les fonctionnaires de police nécessaires. Ces
 fonctionnaires restent portés sur les contrôles de leurs corps respectifs.
+
+133.11
+
+Police
+
 Gendarmerie 11
 a) Caractère militaire ; uniforme
 1
@@ -618,11 +630,6 @@ Celle-ci comprend:
 1. un état-major;
 2. des services spécialisés;
 3. des postes répartis dans le canton et chargés de la police générale.
-
-133.11
-
-Police
-
 d) Loyers des postes 2
 Art. 38
 1
@@ -686,6 +693,11 @@ La loi sur l'organisation de la police cantonale du 26 mai 1943, modifiée par l
 décembre 1947 de coordination de diverses lois vaudoises avec la loi du 9 juin 1947 sur le statut général des fonctions
 publiques cantonales, par la loi du 12 décembre 1951 sur la Caisse de pensions de l'Etat de Vaud et par les lois du 8
 septembre 1954 et du 19 novembre 1956 est abrogée.
+
+133.11
+
+L. police cantonale
+
 Art. 44a
 Disposition transitoire 8
 1
@@ -702,7 +714,7 @@ Tableau des modifications ( LPol )
 133.11
 
 en vigueur
-Etat au 01.01.2012
+Etat au 01.04.2012
 
 Loi sur la police cantonale (LPol)
 du 17.11.1975
