@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordinanza del 3 giugno 2005 sugli emolumenti dell'Ufficio federale dell'ambiente (Ordinanza sugli emolumenti dell'UFAM, OE-UFAM)"
 short: "OE-UFAM"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20110401-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli emolumenti dell’Ufficio federale dell’ambiente
 814.014
 
 (Ordinanza sugli emolumenti dell’UFAM; OE-UFAM)1
-del 3 giugno 2005 (Stato 1° aprile 2011)
+del 3 giugno 2005 (Stato 1° aprile 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 48 capoverso 2 della legge federale del 7 ottobre 19832
@@ -190,7 +190,7 @@ La presente ordinanza entra in vigore il 1° agosto 2005.
 
 [RU 1996 272, 2000 548]
 [RU 2001 2877]
-Le modifiche possono essere consultate alla RU 2005 2603.
+Le mod. possono essere consultate alla RU 2005 2603.
 Introdotto dal n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE, in vigore
 dal 1° gen. 2007 (RU 2006 4889).
 
@@ -257,9 +257,10 @@ delle acque (art. 35 cpv. 3 e 48 cpv. 1)
 
 Aggiornato dal n. II 3 dell’all. 3 all’O del 22 giu. 2005 sul traffico di rifiuti (RU 2005
 4199), dal n. 5 dell’all. 2 all’O del 22 nov. 2006 sugli emolumenti dell’UFE (2006 4889,
-2007 2267), dal n. 4 dell'all. 5 all'O del 10 set. 2008 sull'emissione deliberata nell'ambiente (RU 2008 4377), dall'art. 61 n. 1 dell'O del 27 ott. 2010 sulla protezione dei vegetali
-(RU 2010 6167) e dal n. II dell’O del 11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011
-1063).
+2007 2267), dal n. 4 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente (RU 2008 4377), dall’art. 61 n. 1 dell’O del 27 ott. 2010 sulla protezione
+dei vegetali (RU 2010 6167), dai n. II delle O dell’11 mar. 2011 (RU 2011 1063) e del 26
+ott. 2011, in vigore dal 1° apr. 2012 (RU 2011 5293).
 RS 451
 RS 748.0
 RS 748.01
@@ -308,10 +309,12 @@ Atti amministrativi secondo l’ordinanza del 22 giugno
 21
 22
 23
+
 24
 25
 
 26
+
 27
 28
 
@@ -323,13 +326,17 @@ Atti amministrativi secondo l’ordinanza del 22 giugno
 
 RS 814.911
 RS 814.912
-RS 916.161
+[RU 2005 3035 4097 5211, 2006 4851, 2007 821 n. III 1469 all. 4 n. 54 1843 4541 6291,
+2008 2155 4377 all. 5 n. 11 5271, 2009 401 all. n. 3 2845, 2010 2101. RU 2010 2331 art.
+84]. Vedi ora l’O del 12 mag. 2010 (RS 916.161).
 RS 916.171
-RU 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201 4477 n. IV 69, 2005
+[RU 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201 4477 n. IV 69, 2005
 1103 1443 2603 art. 8 n. 2, 2006 2531, 2007 1469 all. 4 n. 55 2369 4477 4723 5823 n. II
-20, 2008 4377 all. 5 n. 13 5865, 2009 2593 5435, 2010 1057. RU 2010 6167 art. 60 n. 1]
-Vedi ora l'O del 27 ott. 2010 (RS 916.20).
-RS 916.307
+20, 2008 4377 all. 5 n. 13 5865, 2009 2593 5435, 2010 1057. RU 2010 6167 art. 60 n. 1].
+Vedi ora l’O del 27 ott. 2010 (RS 916.20).
+[RU 1999 1780 2748 all. 5 n. 6, 2001 3294 n. II 14, 2002 4065, 2003 4927, 2005 973
+2695 n. II 19 5555, 2007 4477 n. IV 70, 2008 3655 4377 all. 5 n. 14, 2009 2599, 2011
+2405]. Vedi ora l’O del 26 ott. 2011 (RS 916.307).
 RS 916.401
 [RU 1988 800, 1990 1357, 1993 920 art. 29 n. 5 3384 all. 4 n. 6, 1995 2050 n. III 3716
 art. 314 n. 2, 1997 1121 n. III 2, 1998 1575 all. n. 3, 1999 303 n. I 19, 2001 1337 all. n. 5
@@ -399,6 +406,14 @@ b. Rilascio di un certificato fitosanitario
 c. Trattamento di una domanda d’importazione
 
 50
+
+d. Controllo alla frontiera per merci provenienti da Stati
+terzi:
+1. emolumento minimo per invio
+2. inoltre, per ogni invio parziale
+
+50
+10
 
 4.
 
