@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/102114/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/102127/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -309,23 +309,6 @@ Lorsqu'une personne tributaire de l'aide sociale fait l'objet d'une saisie de re
 matérielle est calculé sur la base du minimum vital prescrit par le droit sur la poursuite pour dettes et la
 faillite s'il est inférieur au montant prévu par les normes CSIAS.
 
-Art. 10a [Introduit le 2. 11. 2011]
-Hypothèque légale
-Il n'existe pas d'obligation d''inscrire une hypothèque légale au registre foncier au sens de l'article 34,
-alinéa 4 LASoc dès lors que
-a
-
-la durée d'octroi de prestations sociales est connue au moment où survient le besoin d'aide
-sociale et ne dépasse pas six mois;
-
-b
-
-la vente du bien-fonds est déjà fixée ou
-
-c
-
-la valeur officielle du bien-fonds est inférieure à 50 000 francs.
-
 Art. 10
 Règlement de dettes
 1 En principe, aucune aide matérielle n'est allouée pour le règlement de dettes.
@@ -381,7 +364,6 @@ dispose d'une fortune supérieure au montant prévu au chapitre E.3–1 des norm
 
 Art. 11c [Introduit le 2. 11. 2011]
 3. Cas de rigueur
-
 Il y a cas de rigueur au sens de l'article 43, alinéa 3 LASoc notamment lorsque le remboursement
 a
 
@@ -401,6 +383,7 @@ paraît disproportionné compte tenu de la situation financière et personnelle.
 
 2.2 Compétence
 Art. 11d [Introduit le 2. 11. 2011]
+
 Domicile
 La commune dans laquelle la personne dans le besoin a déposé ses papiers est, sauf preuve contraire,
 réputée commune de domicile.
@@ -458,6 +441,7 @@ Art. 18
 2 La commune ou corporation bourgeoise est tenue de payer des contributions de biens de bourgeoisie
 
 dès l'extinction de l'aide sociale bourgeoise.
+
 3 Le retour à l'aide sociale bourgeoise est exclu.
 
 Art. 19
@@ -506,7 +490,6 @@ obligation de contribuer pour une année.
 2.3 Inspection sociale [Introduit le 2. 11. 2011]
 Art. 23a [Introduit le 2. 11. 2011]
 Profil
-
 1 Les inspecteurs sociaux et inspectrices sociales doivent avoir achevé une formation reconnue de niveau
 
 tertiaire ou une formation considérée comme équivalente
@@ -525,6 +508,7 @@ dans le domaine de la sécurité.
 2 Ils doivent disposer des connaissances juridiques requises, en particulier dans le domaine de l'aide
 
 sociale et du droit de la procédure.
+
 Art. 23b [Introduit le 2. 11. 2011]
 Mandat d'inspection sociale
 1 Les mandats d'inspection sociale sont établis en la forme écrite.
@@ -585,7 +569,6 @@ les foyers et les ménages privés prenant en charge des personnes tributaires d
 les foyers, OFoy) [RSB 862.51].
 3.2 Rétribution des prestations
 Art. 25
-
 Octroi de contributions
 1 Les prestations institutionnelles convenues avec les fournisseurs dans le cadre d'un contrat ou d'un
 
@@ -596,6 +579,7 @@ subventions cantonales (LCSu) [RSB 641.1] et par l'ordonnance du 23 mars 1994 su
 cantonales (OCSu) [RSB 641.111].
 Art. 25a [Introduit le 2. 11. 2011]
 Coûts des soins en mode résidentiel
+
 1. Contribution du canton
 1 L'Office des personnes âgées et handicapées (OPAH) rémunère les fournisseurs de prestations pour
 
@@ -697,6 +681,54 @@ Art. 25b [Introduit le 2. 11. 2011]
 2. Participation aux coûts des bénéficiaires de prestations
 La participation aux coûts des bénéficiaires de prestations ne doit pas dépasser le pourcentage fixé à
 l'article 25a, alinéa 5 de la loi fédérale du 18 mars 1994 sur l'assurance-maladie (LAMal) [RS 832.10].
+Art. 25c [Introduit le 2. 11. 2011]
+Coûts des soins en mode ambulatoire
+1. Contribution du canton
+1 L'OPAH rémunère les fournisseurs de prestations pour les soins prodigués en mode ambulatoire qui ne
+
+sont pas couverts par les assurances sociales ni par les bénéficiaires de prestations et qui sont prodigués
+à des personnes domiciliées dans le canton de Berne.
+2 Les coûts pris en charge sont les suivants:
+
+CHF par heure
+a
+
+évaluation et conseils
+
+15.95
+
+b
+
+examens et traitements
+
+15.95
+
+c
+
+soins de base
+
+15.95
+
+Art. 25d [Introduit le 2. 11. 2011]
+2. Participation aux coûts des bénéficiaires de prestations
+1 Les bénéficiaires de prestations ayant atteint l'âge de 65 ans révolus participent aux coûts dans la
+
+mesure de leur capacité financière.
+2 La participation ne doit pas dépasser le pourcentage fixé à l'article 25a, alinéa 5 LAMal.
+
+3 Les bénéficiaires de prestations sont exemptés de participer aux coûts jusqu'à concurrence d'un revenu
+
+déterminant de 50 000 francs.
+4 La participation maximale aux coûts leur est facturée à partir d'un revenu déterminant de 100 000
+
+francs.
+5 Le revenu déterminant se compose du revenu imposable additionné d'un dixième de la fortune
+
+imposable.
+6 La participation aux coûts est fixée de manière linéaire entre le tarif minimal de un franc pour un revenu
+
+déterminant de 50 001 francs et le tarif maximal en fonction du revenu et de la fortune effectifs
+déterminants selon la formule indiquée en annexe 1.
 Art. 26 [Teneur du 21. 9. 2005]
 Autorisations de dépenses
 1 Les subventions cantonales de construction et d’investissement sont autorisées par le Conseil-exécutif.
@@ -709,7 +741,6 @@ l’article 152 de l’ordonnance du 3 décembre 2003 sur le pilotage des financ
 4 Les contributions communales sont autorisées par l’organe communal compétent en matière
 
 d’autorisation de dépenses.
-
 Art. 27
 Montant des contributions
 1 Les contributions allouées aux fournisseurs de prestations sont essentiellement orientées sur les
@@ -776,7 +807,6 @@ sens de l'article 46, alinéa 4 LASoc, à l'exception des éventuels rembourseme
 4 Le canton porte à la compensation des charges la différence entre les paiements en bonus et les
 
 paiements en malus définis à l'article 80d, alinéa 3 et 4 LASoc. [Introduit le 2. 11. 2011]
-
 Art. 32a [Introduit le 2. 11. 2011]
 Inspection sociale
 1. Services d'inspection sociale des communes
@@ -822,6 +852,7 @@ Art. 32c [Introduit le 2. 11. 2011]
 3. Montant admis à la compensation des charges
 L'OAS porte à la compensation des charges les dépenses engagées au sens des articles 32a et 32b ainsi
 que les rémunérations versées aux tiers mandatés pour effectuer des inspections sociales.
+
 4.2 Charges des communes
 Art. 33
 Aide matérielle
@@ -893,9 +924,9 @@ Frais de traitement et de perfectionnement
 
 personnel spécialisé ainsi que pour les frais de traitement du personnel administratif employés par les
 services sociaux sont portées à la compensation des charges sur une base forfaitaire.
-2 Le forfait par poste de personnel spécialisé approuvé est de 181 500 francs [Teneur du 1. 3. 2011] . Il est
+2 Le forfait par poste de personnel spécialisé approuvé est de 183 900 francs [Teneur du 27. 3. 2012] . Il est
 
-réduit de 22 600 francs [Teneur du 1. 3. 2011] pour le personnel spécialisé suivant une formation en cours
+réduit de 22 900 francs [Teneur du 27. 3. 2012] pour le personnel spécialisé suivant une formation en cours
 d'emploi. [Teneur du 4. 3. 2009]
 3 La SAP adapte les forfaits le 1er janvier en fonction de l'évolution des salaires du personnel cantonal
 
@@ -924,7 +955,6 @@ spécialisé d'un service de tutelle est assimilé à celui d'un service social.
 personnes titulaires d'un autre diplôme de niveau tertiaire, à condition que le contenu de la formation soit
 en lien manifeste avec le travail social et qu'elle soit reconnue comme équivalente par l'OAS. Celui-ci peut
 lier la reconnaissance à des exigences en matière de formation continue. [Teneur du 27. 10. 2010]
-
 3 La connaissance de la méthodologie du travail social, du droit de l'aide sociale, du droit des assurances
 
 sociales et du droit de la protection de l'adulte et de l'enfant ainsi que les stages effectués sont notamment
@@ -971,6 +1001,7 @@ du besoin.
 à 100 cas par poste de personnel spécialisé et par année. Si le nombre de cas est dépassé, l'OAS peut,
 sur demande de la commune concernée et après examen de la situation globale, accorder une
 augmentation du nombre de postes. S'il est inférieur, l'OAS peut réduire le nombre de postes déterminant
+
 pour l'admission à la compensation des charges.
 5 La détermination de l’effectif en personnel spécialisé dépend du pourcentage de postes de personnel
 
@@ -996,7 +1027,6 @@ les postes sont financés par des fonds de tiers.
 
 Art. 40a [Introduit le 2. 11. 2011]
 Registre du personnel des services sociaux
-
 1 Les services sociaux annoncent les personnes pour lesquelles leurs organismes responsables font
 
 valoir un forfait, afin que l'OAS contrôle les dépenses pouvant être admises à la compensation des
@@ -1049,6 +1079,7 @@ Art. 41a [Introduit le 20. 10. 2004]
 Sont considérés comme dépenses admises à la compensation des charges découlant de la législation
 spéciale les remboursements au sens de la législation sur l'exécution des peines et des mesures ainsi que
 sur la privation de liberté à des fins d'assistance et les dépenses résultant de la législation sur l'aide au
+
 recouvrement et l'avance de contributions d'entretien.
 Art. 41b [Introduit le 2. 11. 2011]
 Evaluation de l'efficience des services sociaux
@@ -1086,7 +1117,6 @@ la statistique suisse de la superficie de l'Office fédéral de la statistique p
 population.
 
 3 La population résidante déterminante pour le calcul est définie conformément à l'article 7 LPFC.
-
 4 Le bonus et le malus sont calculés selon la formule indiquée en annexe 2.
 5 Les répercussions du système de bonus-malus sont évaluées à intervalles réguliers et ce dernier est
 
@@ -1126,6 +1156,7 @@ communes.
 2 Les adaptations des directives de l'OACOT en matière de comptabilisation de l'aide sociale sont
 
 effectuées d'entente avec l'OAS.
+
 Art. 44
 Données à fournir
 1 Les communes sont tenues de fournir à l'OAS avant la fin du mois de mars de chaque année les
@@ -1149,7 +1180,6 @@ service social) aux dispositions de la LASoc d'ici le 31 décembre 2004 au plus 
 2 Elles doivent introduire un système de controlling de l'aide sociale individuelle d'ici le 31 décembre 2004
 
 au plus tard en se fondant sur les prescriptions de la SAP.
-
 3 Les prestations de l'aide sociale institutionnelle au sens des dispositions de la LASoc doivent être mises
 
 sur pied d'ici le 31 décembre 2005 au plus tard. [Teneur du 20. 10. 2004]
@@ -1185,6 +1215,7 @@ Ne concerne que le texte allemand.
 Art. 49
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
+
 1. ordonnance du 28 juin 1995 sur le tarif des prestations médicales à la charge des autorités
 sociales (tarif médical social; RSB 811.923),
 2. ordonnance du 28 juin 1978 portant exécution de la loi fédérale sur la compétence en matière
@@ -1203,11 +1234,9 @@ Entrée en vigueur
 novembre 1996 sur les hautes écoles spécialisées (LCHES) [Abrogée par L du 19. 6. 2003 sur la Haute école
 spécialisée bernoise (LHESB); RSB 435.411].
 Berne, le 24 octobre 2001
-
 Au nom du Conseil-exécutif,
 le président: Luginbühl
 le chancelier: Nuspliger
-
 Annexe 1 [Introduite le 2. 11. 2011]
 à l'article 25d, alinéa 6
 
@@ -1249,6 +1278,7 @@ Calcul du bonus et du malus (art. 41b)
 Esta = 843 * (Péta) + 7892 * (PPCa) + 7 * (Dpopa) – 38
 (Effa en moyenne sur trois ans) < (Esta en moyenne sur trois ans) * 0.7 = bonus
 (Effa en moyenne sur trois ans) > (Esta en moyenne sur trois ans) * 1.3 = malus
+
 Dpopa Densité de population dans la région du service social a
 Effa
 
@@ -1273,7 +1303,6 @@ ROB 03–88; O sur la mise en œuvre des mesures découlant de l'Examen stratég
 publiques dans les domaines de compétence de la Direction de la police et des affaires militaires; en
 vigueur dès le 1. 1. 2004
 20.10.2004 O
-
 ROB 04–82; en vigueur dès le 1. 1. 2005
 21.9.2005 O
 ROB 05–110; en vigueur dès le 1. 1. 2006
@@ -1317,6 +1346,7 @@ au 31 décembre 2010 au plus tard pour les personnes entrées en Suisse jusqu'au
 
 4.3.2009 O
 ROB 09–31; en vigueur dès le 1. 1. 2009
+
 1.7.2009 O
 ROB 09–73; en vigueur dès le 1. 8. 2009
 14.10.2009 Oi
@@ -1331,11 +1361,10 @@ ROB 10–100; en vigueur dès le 1. 1. 2011
 1.3.2011 O
 ROB 11–26; en vigueur dès le 1. 1. 2011
 2.11.2011 O
-ROB 11–132; en vigueur dès le 1. 1. 2012
+ROB 11–132; en vigueur dès le 1. 1. 2012 et le 1. 4. 2012 (art. 25c et 25d)
 Disposition transitoire
 En 2012, l'OAS verse aux communes disposant de leur propre service d'inspection sociale un forfait de
 128 200 francs pour les frais de traitement par poste imputable.
-
 Entrée en vigueur
 1. La présente modification entre en vigueur le 1er janvier 2012, sous réserve du chiffre 2.
 2. Les articles 3a, 3b, 3c, 34, 36, 36a, 37, 38, 38a et 40 entrent en vigueur le 1er janvier 2013.
@@ -1351,3 +1380,5 @@ Entrée en vigueur
 3. Les articles 3a, 3b, 3c, 34, 36, 36a, 37, 38, 38a et 40 entrent en vigueur le 1er janvier 2013.
 4. La présente modification est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993
 sur les publications officielles (LPO) [RSB 103.1] (publication extraordinaire).
+27.3.2012 O
+ROB 12–31; en vigueur dès le 1. 1. 2012
