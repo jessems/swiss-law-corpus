@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/100495/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/100504/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -302,6 +302,27 @@ maximum trois spécialistes, nommé par la CCPFS.
 3 Les membres du groupe d'experts perçoivent la même indemnisation que les membres de la CCPFS.
 
 3.4 Utilisation d'armes, munitions et trappes
+Art. 17a [Introduit le 13. 4. 2011]
+Tir de réglage
+1 Le chasseur ou la chasseuse doit effectuer un tir de réglage avant chaque saison de chasse.
+
+2 Le tir de réglage est considéré comme effectué pour la personne qui s'est rendue avec une arme de chasse avant la première s
+
+toutefois au plus tôt en avril, sur un stand de tir suisse ou à une manifestation organisée par une société de chasseurs ou de tir su
+au moins
+a
+
+trois tirs à balle sur une cible à 100 m de distance au moins et
+
+b
+
+cinq tirs à grenaille sur une cible à 20 m de distance au moins.
+
+3 Le lieu et la date du tir de réglage doivent être inscrits avant le premier tir dans le carnet de contrôle des animaux tirés. Sur dem
+
+réglage doit être établi par présentation d'une feuille de stand ou d'une attestation émanant de la société de chasseurs ou de tir.
+4 L'Inspection de la chasse peut reconnaître comme valable un tir de réglage réalisé à l'étranger.
+
 Art. 18
 Distances de tir
 1 Les distances maximales de tir sont:
@@ -331,7 +352,6 @@ chasse en empruntant les chemins ordinaires.
 
 de mesures de défense personnelle conformément à l’article 5, alinéa 2 LCh ou la chasse sur la base d’une autorisation spéciale.
 Art. 20
-
 Utilisation de trappes
 1 L'utilisation de trappes de tout genre est interdite.
 2 Dans le cadre de la défense personnelle, il est toutefois permis d'utiliser des chatières à l'intérieur de bâtiments ainsi que sous
@@ -412,7 +432,6 @@ ou celle qui l'a trouvé, pour autant qu'il ne soit pas utilisé par le canton.
 5. Aspects financiers
 5.1 Création et gestion de la Caisse pour la protection de la faune sauvage
 Art. 24
-
 Création et placement du patrimoine
 
 1 Le service chargé par l'Office de l'agriculture et de la nature [Teneur du 22. 10. 2003] de la gestion de la Caisse pour la protectio
@@ -478,6 +497,7 @@ Art. 28
 Décompte final
 Par le décompte final annuel, le ou la bénéficiaire rend compte de l'affectation des contributions touchées.
 Art. 29
+
 Garantie de l'objectif des contributions
 
 Les dispositions de la loi du 16 septembre 1992 sur les subventions cantonales (LCSu) [RSB 641.1] sont applicables par analogi
@@ -490,7 +510,6 @@ La Direction de l'économie publique fixe chaque année le montant du supplémen
 Art. 31
 Emoluments de tir
 Les émoluments de tir sont fixés dans l'annexe 2 à la présente ordonnance.
-
 Art. 32
 Remboursement de la valeur du gibier
 1 La valeur du gibier tiré, tué ou enlevé illicitement sera remboursée au canton selon les tarifs de l'annexe 3.
@@ -556,6 +575,7 @@ volontaires de la chasse qualifiés.
 
 et leur perfectionnement.
 8. Prescriptions d'exécution
+
 Art. 36
 
 La Direction de l'économie publique édictera dans une ordonnance de direction d'autres prescriptions d'exécution, en particulier s
@@ -638,15 +658,8 @@ aux articles 11 et 31
 Emoluments pour tirs par méprise
 Les tirs par méprise sont portés au compte du contingent de tirs personnel et un émolument est exigé comme suit sur la base du
 constaté lors du contrôle (vidé, non écorché, avec la tête):
-La tête des animaux munis de trophées est en outre confisquée.
-
-Les trophées de femelles, pour lesquelles un émolument de tir a dû être acquitté, ne peuvent pas être exhibés dans des expositio
-1.
-
-Fausse catégorie:
-
+1. Fausse catégorie:
 Francs
-
 a
 
 Chamois: pour chaque kilo entier
@@ -678,25 +691,21 @@ dépassement du poids)
 
 Supplément pour chaque kilo entier dépassant 7
 50 kg
-2.
-
-Protection des femelles:
-
+La tête des animaux munis de trophées est en outre confisquée.
+2. Protection des femelles:
 a
 
 Chèvre de chamois en lactation
 
 50
 
-b
+b [Teneur du 13. 4. 2011]
 
 Biche en lactation
 
-400 [Teneur du 13. 4. 2011]
+400
 
-Supplément pour chaque kilo entier [Introduit le 9.50
-28. 6. 2006]
-
+Les trophées de femelles, pour lesquelles un émolument de tir a dû être acquitté, ne peuvent pas être exhibés dans des expositio
 Annexe 3
 à l'article 32
 
@@ -852,8 +861,8 @@ ROB 03–29; en vigueur dès le 1. 5. 2003
 Modifications
 22.10.2003 O
 
-ROB 03–97; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations publiques dans les domaines
-Direction de l'économie publique; en vigueur dès le 1. 1. 2004
+ROB 03–97; O sur la mise en œuvre des mesures découlant de l'Examen stratégique des prestations publiques dans les domaine
+la Direction de l'économie publique; en vigueur dès le 1. 1. 2004
 28.6.2006 O
 ROB 06–79; en vigueur dès le 1. 9. 2006
 9.4.2008 O
@@ -861,4 +870,4 @@ ROB 08–43; en vigueur dès le 1. 6. 2008
 16.9.2009 O
 ROB 09–104; en vigueur dès le 1. 12. 2009
 13.4.2011 O
-ROB 11–46; en vigueur dès le 1. 9. 2011
+ROB 11–46; en vigueur dès le 1. 9. 2011 et le 1. 4. 2012 (art. 17a)
