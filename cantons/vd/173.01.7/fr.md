@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.7"
 title: "RÈGLEMENT sur le port de la robe judiciaire"
 lang: "fr"
-version: "2011-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/221a21b1-c5e1-400e-969b-ecd6e0492009/html"
+version: "2012-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.01.7?id=72e074f8-620f-43fc-a053-8e984617dd87"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21057"
 format: "portal-html"
 ---
@@ -38,8 +38,10 @@ arrête
 
 ###### Art. 2[^5]
 
-<sup>1</sup> Les magistrats et collaborateurs de l'ordre judiciaire ci-après portent à ces mêmes audiences la robe ou un vêtement noir ou foncé :
+<sup>1</sup> Les magistrats et collaborateurs de l'ordre judiciaire ci-après portent à ces mêmes audiences la robe ou un vêtement noir ou foncé:
 
+- les présidents du Tribunal des mesures de contrainte ;
+- les juges d'application des peines ;
 - les juges de paix ;
 - les greffiers du Tribunal cantonal ;
 - les greffiers des tribunaux d'arrondissement ;
@@ -48,10 +50,12 @@ arrête
 
 ###### Art. 3[^6]
 
-<sup>1</sup> Les magistrats et collaborateurs de l'ordre judiciaire ci-après portent à ces mêmes audiences un vêtement noir ou foncé :
+<sup>1</sup> Les magistrats et collaborateurs de l'ordre judiciaire ci-après portent à ces mêmes audiences un vêtement noir ou foncé:
 
 - les assesseurs de la Cour de droit administratif et public ;
 - les assesseurs de la Cour des assurances sociales ;
+- les greffiers du Tribunal des mesures de contrainte ;
+- les greffiers du Juge d'application des peines ;
 - les assesseurs et les greffiers des justices de paix ;
 - les juges assesseurs et les experts du Tribunal des baux.
 
@@ -61,7 +65,7 @@ arrête
 
 ###### Art. 5[^8]
 
-<sup>1</sup> De drap noir, ample et longue, la robe, dont un modèle est déposé au greffe du Tribunal cantonal, a des manches évasées et des parements de satin gris. Elle ne comporte ni épitoge ni rabat.
+<sup>1</sup> De drap noir, ample et longue, la robe a des manches évasées et des parements de satin gris. Elle ne comporte ni épitoge ni rabat.
 
 <sup>2</sup> Pour les greffiers, la robe est noire avec, aux manches, un parement de satin noir, sans épitoge, ni rabat.
 
