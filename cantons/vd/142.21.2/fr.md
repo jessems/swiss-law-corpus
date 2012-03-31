@@ -1,20 +1,20 @@
 ---
 jurisdiction: "VD"
 number: "142.21.2"
-title: "RÈGLEMENT sur l’assistance et l’aide d’urgence octroyées en application de la loi sur l’aide aux requérants d’asile et à certaines catégories d’étrangers"
+title: "RÈGLEMENT d'application de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers --> RSV 142.21.1"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/135361/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/135362/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24202"
 format: "pdf"
 ---
 
-Adopté le 03.12.2008, entrée en vigueur le 01.01.2009 - Etat au 01.01.2009 (en vigueur)
+Adopté le 03.12.2008, entrée en vigueur le 01.01.2009 - Etat au 01.04.2012 (en vigueur)
 
 RÈGLEMENT
 142.21.2
-sur l’assistance et l’aide d’urgence octroyées en application de la loi sur l’aide aux
-requérants d’asile et à certaines catégories d’étrangers
+d'application de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines
+catégories d'étrangers
 (RLARA)
 du 3 décembre 2008
 
@@ -191,10 +191,10 @@ primes d’assurance obligatoire des soins, conformément à l'article 82a, alin
 
 Chapitre IIIbis
 
-Activité lucrative
+Activité lucrative 1
 
 Art. 11a
-Autorisation
+Autorisation 1
 1
 L'exercice d'une activité lucrative par une personne au bénéfice d'une admission provisoire ou par un requérant d'asile est
 soumis à autorisation délivrée par le service en charge de l'emploi.
@@ -203,7 +203,7 @@ soumis à autorisation délivrée par le service en charge de l'emploi.
 Le service en charge de l'emploi examine si les conditions résultant de la législation fédérale sont remplies.
 
 Art. 11b
-Personnes admises provisoirement et requérants d'asile attribués à d'autres cantons
+Personnes admises provisoirement et requérants d'asile attribués à d'autres cantons 1
 1
 Sous réserve de l'examen prévu à l'article 11a, alinéa 2, l'exercice d'une activité lucrative dans le Canton de Vaud :
 a.
@@ -216,7 +216,7 @@ et qui sont attribuées à un autre canton.
 Les requérants d'asile attribués à un autre canton ne sont pas autorisés à exercer une activité lucrative dans le Canton de
 Vaud.
 Art. 11c
-Annonce de la cessation de l'activité
+Annonce de la cessation de l'activité 1
 1
 Toute cessation d'activité lucrative doit être annoncée sans délai par l'employeur au Service de la population.
 
@@ -321,11 +321,10 @@ Tableau des modifications ( RLARA )
 142.21.2
 
 en vigueur
-Etat au 01.01.2009
+Etat au 01.04.2012
 
-Règlement sur l’assistance et l’aide d’urgence octroyées en
-application de la loi sur l’aide aux requérants d’asile et à certaines
-catégories d’étrangers (RLARA)
+Règlement d'application de la loi du 7 mars 2006 sur l'aide aux
+requérants d'asile et à certaines catégories d'étrangers (RLARA)
 
 142.21.2-01
 
@@ -379,8 +378,8 @@ en vigueur
 
 lien vers acte en vigueur
 
-Règlement sur l’assistance et l’aide d’urgence octroyées en application de la loi
-sur l’aide aux requérants d’asile et à certaines catégories d’étrangers (RLARA)
+Règlement d'application de la loi du 7 mars 2006 sur l'aide aux requérants
+d'asile et à certaines catégories d'étrangers (RLARA)
 du 03.12.2008
 Préambule
 Comm. A : Loi sur l’asile du 26.06.1998 (RS 142.31)
