@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.16"
 title: "Beschluss über das Schulgeld an den Schulen der Sekundarstufe 2"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/29327/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/29330/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6178"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ du 27 juin 1995
 
 fixant les écolages versés par les parents des élèves des
 écoles du secondaire du deuxième degré
-
 Le Conseil d’Etat du canton de Fribourg
 Vu les articles 67 et 68 de la loi du 11 avril 1991 sur l’enseignement
 secondaire supérieur (LESS) ;
@@ -37,26 +36,24 @@ culturelles.
 
 Arrête :
 Art. 1
-
 Champ d’application
-
 Le présent arrêté s’applique aux écoles suivantes : les Collèges cantonaux
 Saint-Michel, Sainte-Croix, de Gambach et du Sud ainsi que l’Ecole de
 culture générale de Fribourg.
-
-1
-
-Ecoles du secondaire du deuxième degré, écolages – A
-
-412.0.16
-
 Art. 2
 
 Ecolages
 a) Parents domiciliés dans le canton
 Pour les élèves fréquentant les écoles précitées et dont les parents sont
 domiciliés dans le canton de Fribourg, l’écolage annuel est fixé à 275
-francs.
+1
+
+Ecoles du secondaire du deuxième degré, écolages – A
+
+412.0.16
+
+francs et à 1200 francs pour le cours préparatoire à l’examen
+complémentaire permettant l’accès aux hautes écoles universitaires.
 Art. 3
 b) Parents domiciliés dans un canton conventionné
 Pour les élèves fréquentant une filière de formation dans les écoles
@@ -78,12 +75,14 @@ montant des contributions cantonales fixées par la Convention scolaire
 régionale (CSR 2009).
 2…
 3 L’admission d’un ou d’une élève domicilié-e à l’extérieur du canton ne
+
 peut être prononcée que dans la mesure où elle n’impose pas l’ouverture
 d’une classe, sous réserve d’accords intercantonaux.
 Art. 5
 Notion de domicile
 Le domicile pris en compte est celui des parents et non celui que l'élève a
 éventuellement élu dans le canton pour ses études.
+
 Art. 6
 Indexation
 Les écolages sont indexés annuellement, en septembre, à l’indice suisse des
@@ -96,34 +95,27 @@ Exemption
 En cas de circonstances exceptionnelles, la Direction de l’instruction
 publique, de la culture et du sport peut accorder l’exemption du paiement
 de l’écolage, en tout ou en partie.
-
+Art. 8
+Facturation
+Les administrations des écoles sont chargées de la facturation des écolages
+aux parents.
 2
 
 Ecoles du secondaire du deuxième degré, écolages – A
 
-Art. 8
-
 412.0.16
 
-Facturation
-
-Les administrations des écoles sont chargées de la facturation des écolages
-aux parents.
 Art. 8a
-
 Disposition transitoire
-
 L’article 4 al. 1 de l’ancien droit s’applique aux élèves ayant entamé une
 formation dans une des écoles précitées avant l’année scolaire 2010/11.
 Art. 9
-
 Abrogation et entrée en vigueur
-
 1 L’arrêté du 18 janvier 1993 fixant les écolages versés par les parents des
-
 élèves des écoles du degré secondaire supérieur (RSF 412.0.16) est abrogé.
 2 Le présent arrêté entre en vigueur le 1er septembre 1995.
 3 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 3
