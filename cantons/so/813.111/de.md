@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "813.111"
 title: "Gesetz über die Einführung des Bundesgesetzes über Arzneimittel und Medizinprodukte"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/813.111/versions/3655/show_as_json"
+version: "2012-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/813.111/versions/4020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15749"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Einführung des Bundesgesetzes über Arzneimittel und Medizinpr
 
 (Heilmittelgesetz)
 
-Vom 10.09.2003 (Stand 01.01.2008)
+Vom 10.09.2003 (Stand 01.04.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -132,13 +132,17 @@ beschliesst:
 
 ###### § 19 2. Private Apotheken a) Begriff
 
-<sup>1</sup> Als private Apotheken gelten die Apotheken der selbstdispensierenden Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen, Tierärzte und Tierärztinnen. Dafür wird vom Departement eine separate Betriebsbewilligung ausgestellt.
+<sup>1</sup> Als private Apotheken gelten die Apotheken der selbstdispensierenden Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen sowie Tierärzte und Tierärztinnen.\*
 
-<sup>2</sup> Keine separate Betriebsbewilligung ist notwendig, wenn nur die unmittelbare Anwendung von Medikamenten am Patienten oder an der Patientin sowie die Abgabe in Notfällen praktiziert wird.
+<sup>2</sup> …\*
 
 ###### § 20 b) Abgabebefugnis
 
-<sup>1</sup> Die vom Departement erteilte Berufsausübungsbewilligung für Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen sowie Tierärzte und Tierärztinnen berechtigt zur Führung einer privaten Apotheke.
+<sup>1</sup> Wer eine private Apotheke führen will, benötigt eine Bewilligung des Departements. Die Bewilligung wird erteilt, wenn Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen sowie Tierärzte und Tierärztinnen über eine Berufsausübungsbewilligung verfügen und die fachgerechte Lagerung, Überwachung und Abgabe der Arzneimittel gewährleistet sind.\*
+
+<sup>2</sup> Keine separate Bewilligung ist notwendig, wenn nur die unmittelbare Anwendung von Medikamenten am Patienten oder an der Patientin sowie die Abgabe in Notfällen praktiziert wird.\*
+
+<sup>3</sup> Die Bewilligung wird entzogen, wenn für die fachgerechte Lagerung, Überwachung und Abgabe der Arzneimittel keine Gewähr mehr besteht.\*
 
 ###### § 21 c) Wahlfreiheit
 
@@ -272,12 +276,22 @@ GS 98, 221
 | 31.01.2007 | 01.01.2008 | § 27<sup>bis</sup> | eingefügt | - |
 | 31.01.2007 | 01.01.2008 | § 27<sup>ter</sup> | eingefügt | - |
 | 31.01.2007 | 01.01.2008 | § 27<sup>quater</sup> | eingefügt | - |
+| 09.11.2011 | 01.04.2012 | § 19 Abs. 1 | geändert | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 19 Abs. 2 | aufgehoben | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 20 Abs. 1 | geändert | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 20 Abs. 2 | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 20 Abs. 3 | eingefügt | GS 2011, 31 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.09.2003 | 01.01.2004 | Erstfassung | GS 98, 221 |
+| § 19 Abs. 1 | 09.11.2011 | 01.04.2012 | geändert | GS 2011, 31 |
+| § 19 Abs. 2 | 09.11.2011 | 01.04.2012 | aufgehoben | GS 2011, 31 |
+| § 20 Abs. 1 | 09.11.2011 | 01.04.2012 | geändert | GS 2011, 31 |
+| § 20 Abs. 2 | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 20 Abs. 3 | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
 | Titel 5<sup>bis</sup> | 31.01.2007 | 01.01.2008 | eingefügt | - |
 | § 27<sup>bis</sup> | 31.01.2007 | 01.01.2008 | eingefügt | - |
 | § 27<sup>ter</sup> | 31.01.2007 | 01.01.2008 | eingefügt | - |
