@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Ordinanza del 12 dicembre 1977 su la cooperazione allo sviluppo e l'aiuto umanitario internazionali"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20120101-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e l’aiuto umanitario internazionali
 
 974.01
 
-del 12 dicembre 1977 (Stato 1° gennaio 2012)
+del 12 dicembre 1977 (Stato 1° aprile 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 15 della legge federale del 19 marzo 19761 su la cooperazione allo
@@ -154,7 +154,9 @@ Sviluppo e aiuto umanitario internazionali
 974.01
 
 coordinazione incombe all’ufficio federale competente per la conferenza, l’organizzazione o l’ente.
-2 Questo ufficio federale rappresenta la Svizzera alla conferenza, oppure nell’organizzazione o nell’ente; alle trattative partecipano, se necessario, altri uffici o servizi
+2 Questo ufficio federale rappresenta la Svizzera alla conferenza, oppure nell’orga-
+
+nizzazione o nell’ente; alle trattative partecipano, se necessario, altri uffici o servizi
 federali.
 Art. 6
 
@@ -581,8 +583,8 @@ umanitario. La SECO ha il diritto di esprimere il proprio parere nell’ambito d
 cooperazione allo sviluppo.
 2 La SECO può affidare mandati di ricerca nel quadro della sua competenza.
 
-Sezione 8:28 …
-Art. 30
+Sezione 8: …
+Art. 3028
 
 Sezione 8a:29
 Società per il sostegno alla Confederazione nella cooperazione
@@ -602,7 +604,7 @@ società.
 28
 29
 
-Abrogata dal n. II 111 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
+Abrogato dal n. II 111 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
 giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
 Introdotta dal n. II dell'O del 5 mar. 2010, in vigore dal 1° apr. 2010 (RU 2010 933).
 
@@ -699,157 +701,159 @@ RU 2010 933
 Cooperazione economica e tecnica internazionale
 
 Allegato 133
+(art. 15)
 
 Competenze finanziarie nel settore della cooperazione allo sviluppo
-(secondo l’art. 15)
-Importo
-degli
+Importo degli Competenza
 impegni
+finanziaria per
+provvedimenti di
+cooperazione
+tecnica (art. 6)
 
 Competenza finanziaria
-per provvedimenti di
-cooperazione tecnica
-(art. 6)
-
-Competenza
-Competenza finanziaria
-finanziaria per provve- per provvedimenti
-dimenti d’aiuto
+per provvedimenti
 d’aiuto finanziario
-finanziario bilaterale,
 bilaterale, per i quali è
-per i quali è competente competente la SECO
-la DSC
-(art. 7 cpv. 2)
+competente la DSC
 (art. 7 cpv. 1)
 
-Oltre
+Competenza finanziaria
+per provvedimenti
+d’aiuto finanziario
+bilaterale, per i quali è
+competente la SECO
+(art. 7 cpv. 2)
+
+Competenza finanziaria Competenza finanziaria Competenza finanziaria
+per provvedimenti
+per provvedimenti
+per provvedimenti di
+politica commerciale e
+d’aiuto finanziario
+d’aiuto finanziario
+multilaterale, per i quali multilaterale, per i quali per promuovere
+l’impiego di mezzi
+la DSC assicura la
+la SECO assicura la
+dell’economia privata
+coordinazione
+coordinazione
+(art. 8 cpv. 4)
+(art. 8 cpv. 4)
+(art. 9 e 10)
+
+oltre
+20 milioni
+di franchi
+
+Consiglio federale
+
+Consiglio federale
+
+Consiglio federale
+
+Consiglio federale
+
+oltre
 10 milioni
-di franchi
-Oltre
-5 milioni fino
-a 20 milioni
-di franchi
-
-Consiglio
-federale
-
-Consiglio
-federale
-
-Consiglio
-federale
-
-Dipartimento federale
-degli affari esteri,
-con l’accordo del
-Dipartimento federale
-delle finanze
-
 fino a
-5 milioni
+20 milioni
 di franchi
 
-DSC
+Dipartimento
+federale degli
+affari esteri, con
+l’accordo del
+Dipartimento
+federale delle
+finanze
 
 Dipartimento federale
-degli affari esteri,
-con l’accordo del
-Dipartimento federale
+degli affari esteri, con
+l’accordo del Dipartimento federale
 dell’economia e del
 Dipartimento federale
 delle finanze
-DSC
 
 Dipartimento federale Dipartimento federale
-dell’economia pubblica, degli affari esteri, con
-con l’accordo del
-l’accordo del
-Dipartimento federale Dipartimento federale
-degli affari esteri e del dell’economia e del
-Dipartimento federale Dipartimento federale
+dell’economia, con
+degli affari esteri, con
+l’accordo del Dipartil’accordo del Dipartimento federale degli
+mento federale
+affari esteri e del Dipar- dell’economia e del
+timento federale delle
+Dipartimento federale
+finanze
 delle finanze
-delle finanze
+
+Dipartimento federale Dipartimento federale
+dell’economia, con
+dell’economia, con
+l’accordo del Dipartil’accordo del Dipartimento federale degli
+mento federale delle
+affari esteri e del Dipar- finanze
+timento federale delle
+finanze
+
+fino a
+10 milioni
+di franchi
+
+DSC
+
+DSC
+
 SECO
-DSC, con l’accordo
-della SECO
+
+SECO, con l’accordo
+della DSC
 
 33
 
 12
 
-Competenza finanziaria Competenza finanziaria
-per provvedimenti
-per provvedimenti
-d’aiuto finanziario
-d’aiuto finanziario
-multilaterale, per i quali multilaterale,
-per i quali la SECO
-la DSC assicura
-assicura la
-la coordinazione
-coordinazione
-(art. 8 cpv. 4)
-(art. 8 cpv. 4)
-Consiglio
-Consiglio
-federale
-federale
-Dipartimento federale
-dell’economia, con
-l’accordo del Dipartimento federale degli
-affari esteri e del
-Dipartimento federale
-delle finanze
-SECO, con l’accordo
-della DSC
+DSC, con l’accordo
+della SECO
 
-Competenza
-finanziaria per
-provvedimenti di
-politica commerciale
-e per promuovere
-l’impiego di mezzi
-dell’economia
-privata (art. 9 e 10)
-Consiglio
-federale
-Dipartimento
-federale dell’economia, con l’accordo
-del Dipartimento
-federale delle finanze
+Nuovo testo giusta il n. II dell’O del 15 feb. 2012, in vigore dal 1° apr. 2012 (RU 2012 931).
+
+Consiglio federale
+
+Consiglio federale
+
 SECO
-
-Nuovo testo giusta il n. II dell’O del 6 mag. 1992 (RU 1992 1122). Aggiornato giusta il n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
-competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
 
 974.01
 
 Sviluppo e aiuto umanitario internazionali
 
 Allegato 234
-
-Competenze finanziarie nel quadro dell’aiuto umanitario
 (art. 16)
-Importo degli impegni
-oltre 20 milioni di franchi
-oltre 5 milioni fino a 20 milioni di
-franchi
-fino a 5 milioni di franchi
+
+Competenze finanziarie nel settore dell’aiuto umanitario
+Importo degli impegni Competenza finanziaria per provvedimenti d’aiuto umanitario
+(compresi i provvedimenti d’aiuto in caso di catastrofe all’estero)
+oltre 20 milioni
+di franchi
+
+Consiglio federale
+
+oltre 10 milioni fino a
+20 milioni di franchi
+
+Dipartimento federale degli affari esteri, con l’accordo del
+Dipartimento federale delle finanze
+
+fino a 10 milioni
+di franchi
+
+DSC
 
 34
 
-Competenza finanziaria per provvedimenti d’aiuto
-umanitario (compresi i provvedimenti d’aiuto in caso
-di catastrofe all’estero)
-Consiglio federale
-Dipartimento federale degli affari esteri, con l’accordo
-del Dipartimento federale delle finanze
-DSC
-
-Nuovo testo giusta il n. II dell’O del 6 mag. 1992 (RU 1992 1122). Aggiornato giusta il
-n. I 13 dell’O del 26 giu. 1996 sulla nuova attribuzione delle competenze decisionali
-nell’Amministrazione federale, in vigore dal 1° ago. 1996 (RU 1996 2243).
+Nuovo testo giusta il n. II dell’O del 15 feb. 2012, in vigore dal 1° apr. 2012
+(RU 2012 931).
 
 13
 
