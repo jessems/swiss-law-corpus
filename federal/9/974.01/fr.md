@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Ordonnance du 12 décembre 1977 concernant la coopération au développement et l'aide humanitaire internationales"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20120101-fr-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20120401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -150,8 +150,7 @@ commun la conception globale de la contribution suisse à la coopération intern
 Nouvelle teneur selon le ch. I de l’O du 29 avril 1987, en vigueur depuis le 1er juillet 1988
 (RO 1988 959).
 Nouvelle abréviation selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le
-1er mars 1998 (RO 1998 873). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er mars 1998 (RO 1998 873). Il a été tenu compte de cette modification dans tout le présent texte.
 
 Coopération au développement et aide humanitaire internationale. O
 
@@ -671,7 +670,7 @@ La société se finance par ses propres activités.
 Abrogée par le ch. II 111 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
 Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
-Introduite par le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er avril 2010
+Introduite par le ch. I de l’O du 5 mars 2010, en vigueur depuis le 1er avril 2010
 (RO 2010 933).
 Voir aussi les disp. trans. mod. du 5 mars 2010 à la fin du présent texte.
 
@@ -729,172 +728,190 @@ RO 2010 933
 
 11
 
-Coopération économique et technique internationale
+Ordonnance concernant la coopération au développement et l’aide humanitaire internationales
 
-974.01
+RO 2012
+
 Annexe 134
+(art. 15)
 
 Compétence financière dans le domaine de la coopération au développement
-(selon l’art. 15)
-
-Conseil fédéral
+Montant des
+engagements
 
 Compétence
-financière pour des
-mesures d’aide
-financière
+financière pour
+des mesures de
+coopération
+technique (Art. 6)
+
+Compétence financière
+pour des mesures
+d’aide financière
+bilatérale pour
+lesquelles la DDC est
+compétente
+(Art. 7, al. 1)
+
+Compétence financière
+pour des mesures
+d’aide financière
+bilatérale pour
+lesquelles le SECO est
+compétent
+(Art. 7, al. 2)
+
+Compétence financière
+pour des mesures
+d’aide financière
+multilatérale, pour
+lesquelles la DDC
+assure la coordination
+(Art. 8, al. 4)
+
+Compétence financière
+pour des mesures
+d’aide financière
 multilatérale, pour
 lesquelles le SECO
 assure la coordination
 (Art. 8, al. 4)
-Conseil fédéral
 
-Compétence
-financière pour des
-mesures de politique
-commerciale et des
-mesures en vue
-d’encourager l’engagement de ressources du secteur privé
+Compétence financière
+pour des mesures de
+politique commerciale
+et des mesures en vue
+d’encourager
+l’engagement de ressources du secteur privé
 (Art. 9 et 10)
+
+plus de
+20 millions
+de francs
+
 Conseil fédéral
 
-Département fédéral
-de l’économie, avec
-l’accord du Département fédéral des
-affaires étrangères et
-du Département
-fédéral des finances
+Conseil fédéral
 
-Département fédéral
-des affaires étrangères, avec l’accord du
+Conseil fédéral
+
+Conseil fédéral
+
+Conseil fédéral
+
+Conseil fédéral
+
+plus de
+10 millions à
+20 millions
+de francs
+
+Département
+fédéral des affaires
+étrangères, avec
+l’accord du
+Département
+fédéral des
+finances
+
+Département
+fédéral des affaires
+étrangères, avec
+l’accord du
 Département fédéral
 de l’économie et du
 Département fédéral
 des finances
 
+Département
+fédéral de l’économie,
+avec l’accord du
 Département fédéral
-de l’économie, avec
-l’accord du Département fédéral des
-affaires étrangères
+des affaires étrangères
 et du Département
 fédéral des finances
 
+Département
+fédéral des affaires
+étrangères, avec
+l’accord du
 Département fédéral
-de l’économie, avec
-l’accord du Département fédéral des
-finances
+de l’économie et du
+Département fédéral
+des finances
+
+Département
+fédéral de l’économie,
+avec l’accord du
+Département fédéral
+des affaires étrangères
+et du Département
+fédéral des finances
+
+Département
+fédéral de l’économie,
+avec l’accord du
+Département fédéral
+des finances
+
+jusqu’à
+10 millions
+de francs
+
+DDC
+
+DDC
 
 SECO
 
 DDC, avec l’accord
 du SECO
 
-SECO, avec l’accord SECO
+SECO, avec l’accord
 de la DDC
 
-Montant des
-engagements
-
-Compétence financière pour des mesures de coopération
-technique
-(Art. 6)
-
-Compétence
-financière pour
-des mesures d’aide
-financière bilatérale
-pour lesquelles la
-DDC est compétente
-(Art. 7, al. 1)
-
-Compétence
-financière pour
-des mesures d’aide
-financière bilatérale
-pour lesquelles le
-SECO est compétent
-(Art. 7, al. 2)
-
-Compétence
-financière pour
-des mesures d’aide
-financière multilatérale, pour lesquelles
-la DDC assure la
-coordination
-(Art. 8, al. 4)
-
-plus de 20 millions de
-francs
-plus de 5 millions
-à 20 millions de francs
-
-Conseil fédéral
-
-Conseil fédéral
-
-Conseil fédéral
-
-Département fédéral
-des affaires étrangères, avec l’accord du
-Département fédéral
-des finances
-
-Département fédéral
-des affaires étrangères, avec l’accord du
-Département fédéral
-de l’économie et du
-Département fédéral
-des finances
-
-jusqu’à 5 millions de
-francs
-
-DDC
-
-DDC
+SECO
 
 34
 
 12
 
-Nouvelle teneur selon le ch. II de l’O du 6 mai 1992 (RO 1992 1122). Mise à jour selon le ch. I 13 de l’O du 26 juin 1996 sur l’attribution de nouvelles
-compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
+Nouvelle teneur selon le ch. II de l’O du 15 fév. 2012, en vigueur depuis le 1er avril 2012 (RO 2012 931)
 
 974.01
 
 Coopération au développement et aide humanitaire internationale. O
 
 Annexe 235
+(art. 16)
 
 Compétence financière dans le domaine de l’aide humanitaire
-(selon l’art. 16)
 Montant des
 engagements
 
-Compétence financière pour des mesures d’aide
-humanitaire
-(y compris les mesures d’aide en cas de catastrophe
-à l’étranger)
+Compétence financière pour des mesures d’aide humanitaire
+(y compris les mesures d’aide en cas de catastrophe à l’étranger)
 
-plus de 20 millions de francs
+plus de 20 millions
+de francs
 
 Conseil fédéral
 
-plus de 5 millions
-à 20 millions de francs
+plus de 10 millions à
+20 millions de francs
 
-Département fédéral des affaires étrangères, avec l’accord
-du Département fédéral des finances
+Département fédéral des affaires étrangères, avec l’accord du
+Département fédéral des finances
 
-jusqu’à 5 millions de francs
+jusqu’à 10 millions
+de francs
 
 DDC
 
 35
 
-Nouvelle teneur selon le ch. II de l’O du 6 mai 1992 (RO 1992 1122). Mise à jour selon le
-ch. I 13 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences de décision
-dans l’administration fédérale, en vigueur depuis le 1er août 1996 (RO 1996 2243).
+Nouvelle teneur selon le ch. II de l’O du 15 fév. 2012, en vigueur depuis le 1er avril 2012
+(RO 2012 931)
 
 13
 

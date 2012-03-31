@@ -4,8 +4,8 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20120101-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über die internationale Entwicklungszusammenarbeit
 und humanitäre Hilfe
-vom 12. Dezember 1977 (Stand am 1. Januar 2012)
+vom 12. Dezember 1977 (Stand am 1. April 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15 des Bundesgesetzes vom 19. März 19761 über die
@@ -157,9 +157,9 @@ Art. 6
 
 Technische Zusammenarbeit
 
-1 Die DEZA ist für die technische Zusammenarbeit zuständig. Das Bundesamt hat
+1 Die DEZA ist für die technische Zusammenarbeit zuständig. Das SECO hat Mit-
 
-Mitspracherecht.
+spracherecht.7
 2 Stipendien für die Ausbildung in der Schweiz von Angehörigen der Entwicklungs-
 
 länder können auch aufgrund des jeweiligen Bundesbeschlusses über die Ausrichtung von Stipendien an ausländische Studierende in der Schweiz gewährt werden. In
@@ -198,10 +198,11 @@ lateralen Finanzhilfe die begünstigten Institutionen, die auf sie entfallenden 
 und die Bedingungen, unter denen die Massnahme durchgeführt wird. Sie legen
 gemeinsam die schweizerische Haltung in den leitenden Gremien der internationalen
 und regionalen Institutionen der Entwicklungsfinanzierung fest.
-3 Die DEZA koordiniert den Gesamtbereich der multilateralen Finanzhilfe, nament-
 
-lich die Vorbereitung der Bundesrats- und Parlamentsgeschäfte. Sie verwaltet die
-Rahmenkredite.
+7
+
+Fassung gemäss Ziff. I der V vom 15. Febr. 2012, in Kraft seit 1. April 2012
+(AS 2012 931).
 
 3
 
@@ -209,6 +210,10 @@ Rahmenkredite.
 
 Internationale wirtschaftliche und technische Zusammenarbeit
 
+3 Die DEZA koordiniert den Gesamtbereich der multilateralen Finanzhilfe, nament-
+
+lich die Vorbereitung der Bundesrats- und Parlamentsgeschäfte. Sie verwaltet die
+Rahmenkredite.
 4 Der Bundesrat bestimmt, welches der beiden Bundesämter für jede einzelne inter-
 
 nationale oder regionale Institution der Entwicklungsfinanzierung die Koordination
@@ -234,7 +239,7 @@ Neue Formen und Mischformen fallen je nach ihrem Charakter in die Zuständigkeit
 der DEZA oder des SECO oder anderer Bundesämter oder -stellen.
 
 3. Abschnitt: Humanitäre Hilfe
-Art. 127
+Art. 128
 
 Gesamtkonzeption
 
@@ -256,8 +261,7 @@ obliegt dem für die Konferenz, Organisation oder das Gremium zuständigen Bunde
 2 Dieses Bundesamt vertritt die Schweiz an der Konferenz, in der Organisation oder
 
 dem Gremium; andere Bundesämter und -stellen nehmen wenn nötig an den Verhandlungen teil.
-
-7
+8
 
 4
 
@@ -272,14 +276,14 @@ Art. 14
 
 Massnahmen
 
-1 Die DEZA ist für Massnahmen der humanitären Hilfe zuständig.8
+1 Die DEZA ist für Massnahmen der humanitären Hilfe zuständig.9
 2 Für die operationelle humanitäre Hilfe verfügt die DEZA über das Schweizerische
 
 Korps für Katastrophenhilfe im Ausland (SKH). Dieses wird von Delegierten für
-Katastrophenhilfe im Ausland geführt.9
-3 Die Zuständigkeiten nach dem Bundesratsbeschluss vom 26. Januar 197210 über
+Katastrophenhilfe im Ausland geführt.10
+3 Die Zuständigkeiten nach dem Bundesratsbeschluss vom 26. Januar 197211 über
 die Durchführung des internationalen Weizenabkommens von 1971 (Übereinkommen betreffend Nahrungsmittelhilfe) bleiben vorbehalten.
-4 Die DEZA und das Bundesamt für Landwirtschaft11 des Eidgenössischen Volks-
+4 Die DEZA und das Bundesamt für Landwirtschaft12 des Eidgenössischen Volks-
 
 wirtschaftsdepartementes führen die Massnahmen nach dem jeweiligen Bundesbeschluss über die Lieferung von Milchprodukten im Rahmen der Lebensmittelhilfe
 durch.
@@ -292,7 +296,7 @@ Finanzkompetenzen im Bereich der Entwicklungszusammenarbeit
 
 1 Der Bundesrat beschliesst Massnahmen, die voraussichtlich mehr als 20 Millionen
 
-Franken kosten.12
+Franken kosten.13
 2 Die Finanzkompetenzen der einzelnen Departemente und Bundesämter werden
 
 durch Anhang 1 bestimmt.
@@ -302,14 +306,12 @@ Finanzkompetenzen im Bereich der humanitären Hilfe
 
 1 Der Bundesrat beschliesst Massnahmen, die voraussichtlich mehr als 20 Millionen
 
-Franken kosten.13
+Franken kosten.14
 2 Die Finanzkompetenzen der einzelnen Departemente und der DEZA werden durch
 
-Anhang 2 bestimmt.14
-8
+Anhang 2 bestimmt.15
 9
 10
-
 11
 
 12
@@ -317,6 +319,8 @@ Anhang 2 bestimmt.14
 13
 
 14
+
+15
 
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 (AS 1988 959).
@@ -341,7 +345,7 @@ Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 
 974.01
 
-Art. 1715
+Art. 1716
 
 Internationale wirtschaftliche und technische Zusammenarbeit
 
@@ -349,7 +353,7 @@ Mehrkosten
 
 Übersteigen die Kosten von beschlossenen Massnahmen den bewilligten Kredit um
 nicht mehr als einen Viertel, so können die zuständigen Departemente oder Bundesämter im Rahmen ihrer Finanzkompetenzen die Mehrkosten beschliessen.
-Art. 1816
+Art. 1817
 
 Änderungen
 
@@ -382,14 +386,14 @@ Vertragliche Regelung
 soweit es deren Art erlaubt, Vereinbarungen getroffen.
 2 Unter dem Vorbehalt der Kreditbewilligung können die zuständigen Bundesämter
 
-privat- oder öffentlich-rechtliche sowie völkerrechtliche Vereinbarungen treffen.17
+privat- oder öffentlich-rechtliche sowie völkerrechtliche Vereinbarungen treffen.18
 3 Völkerrechtliche Vereinbarungen, die allgemeine Grundsätze der Zusammenarbeit
 
 mit einem oder mehreren Staaten oder mit einer internationalen Organisation betreffen, sind von dieser Abschlusskompetenz ausgenommen.
 
-15
 16
 17
+18
 
 6
 
@@ -415,7 +419,7 @@ Art. 23
 
 Materialbeschaffung
 
-Für die Materialbeschaffung gilt die Einkaufsverordnung vom 8. Dezember 197518.
+Für die Materialbeschaffung gilt die Einkaufsverordnung vom 8. Dezember 197519.
 Dabei sind die Verhältnisse im Partnerland und der allgemeine Entwicklungseffekt
 zu berücksichtigen.
 
@@ -423,24 +427,24 @@ zu berücksichtigen.
 Art. 24
 
 Interdepartementales Komitee
-für internationale Entwicklung und Zusammenarbeit19
+für internationale Entwicklung und Zusammenarbeit20
 
 1 Das Interdepartementale Komitee für internationale Entwicklung und Zusammen-
 
 arbeit (IKEZ) setzt sich aus Vertretern der DEZA, des SECO und der Eidgenössischen Finanzverwaltung zusammen. Vertreter weiterer Bundesstellen, namentlich
 der Politischen Direktion des Eidgenössischen Departementes für auswärtige Angelegenheiten, des Bundesamtes für Kultur, des Bundesamtes für Gesundheit und des
-Staatssekretariats für Bildung und Forschung20 des Eidgenössischen Departementes
+Staatssekretariats für Bildung und Forschung21 des Eidgenössischen Departementes
 des Innern, des Bundesamtes für Landwirtschaft des Eidgenössischen Volkswirtschaftsdepartementes, des Bundesamtes für Umwelt, Wald und Landschaft des
 Eidgenössischen Departementes für Umwelt, Verkehr, Energie und Kommunikation
 und des Generalsekretariates des Eidgenössischen Justiz- und Polizeidepartementes
 können an den Sitzungen des IKEZ teilnehmen, wenn Fragen behandelt werden, die
-ihre Zuständigkeiten berühren.21
+ihre Zuständigkeiten berühren.22
 2 Dem IKEZ obliegen insbesondere:
 
-18
 19
 20
 21
+22
 
 a.
 
@@ -482,12 +486,12 @@ Schweiz.
 Art. 25
 
 Beratende Kommission für internationale Entwicklung und
-Zusammenarbeit22
+Zusammenarbeit23
 
 1 Die beratende Kommission für internationale Entwicklung und Zusammenarbeit
 
 (beratende Kommission) setzt sich aus höchstens 25 Mitgliedern zusammen. Diese
-dürfen nicht der Bundesverwaltung angehören.23
+dürfen nicht der Bundesverwaltung angehören.24
 2 Die beratende Kommission
 
 a.
@@ -500,7 +504,7 @@ prüft namentlich Ziele, Prioritäten und Gesamtkonzeption der Zusammenarbeit;
 
 c.
 
-kann eigene Vorschläge unterbreiten.24
+kann eigene Vorschläge unterbreiten.25
 
 3 Die gemeinsamen Sitzungen mit der konsultativen Kommission für Handelspolitik
 
@@ -509,12 +513,12 @@ Kommissionen verlangt, einberufen.
 4 Die DEZA führt das Sekretariat der beratenden Kommission und der gemeinsamen
 
 Sitzungen.
-Art. 2625
+Art. 2626
 
-22
 23
 24
 25
+26
 
 8
 
@@ -537,7 +541,7 @@ Information und Pflege der Beziehungen im Inland
 1 Die zuständigen Bundesämter informieren die Öffentlichkeit über die internatio-
 
 nale Entwicklungszusammenarbeit und die humanitäre Hilfe im Allgemeinen sowie
-über den schweizerischen Beitrag.26
+über den schweizerischen Beitrag.27
 2 Sie
 
 pflegen die Beziehungen zu den Kantonen, Gemeinden und Hochschulen
@@ -572,11 +576,11 @@ sche Ausbildung und allgemein den Unterricht im Bereich der Entwicklungszusammen
 
 erteilen.
 
-8. Abschnitt:27 ...
+8. Abschnitt:28 ...
 Art. 30
 
-26
 27
+28
 
 Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 (AS 1988 959).
@@ -590,17 +594,19 @@ Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung 
 
 Internationale wirtschaftliche und technische Zusammenarbeit
 
-8a. Abschnitt:28
+8a. Abschnitt:29
 Gesellschaft zur Unterstützung des Bundes bei der wirtschaftlichen
 Zusammenarbeit in Entwicklungs- und Transitionsländern
 Art. 30a
 
 Zweck und Aufgaben
 
-1 Der Bund schafft zur Förderung des Einsatzes privatwirtschaftlicher Mittel, na-
+1 Der
 
-mentlich von Investitionen in Entwicklungsländern, eine Gesellschaft in der Form
+Bund schafft zur Förderung des Einsatzes privatwirtschaftlicher Mittel,
+namentlich von Investitionen in Entwicklungsländern, eine Gesellschaft in der Form
 einer privatrechtlichen Aktiengesellschaft.
+
 2 Der Bund hält mindestens zwei Drittel der Stimmrechte und des Kapitals der
 
 Gesellschaft.
@@ -635,15 +641,15 @@ Art. 31
 
 Aufhebung bisherigen Rechts
 
-Es wird insbesondere die Verordnung vom 13. September 197229 über die technische Zusammenarbeit mit Entwicklungsländern aufgehoben.
+Es wird insbesondere die Verordnung vom 13. September 197230 über die technische Zusammenarbeit mit Entwicklungsländern aufgehoben.
 Art. 32
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1978 in Kraft.
 
-28
 29
+30
 
 10
 
@@ -655,7 +661,7 @@ Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
 974.01
 
-Übergangsbestimmungen zur Änderung vom 5. März 201030
+Übergangsbestimmungen zur Änderung vom 5. März 201031
 1 Das EVD:
 
 a.
@@ -681,7 +687,7 @@ Vorkehrungen.
 
 2 Buchstabe b erfolgt in Rücksprache mit der Eidgenössischen Finanzverwaltung.
 
-30
+31
 
 AS 2010 933
 
@@ -691,133 +697,176 @@ AS 2010 933
 
 Internationale wirtschaftliche und technische Zusammenarbeit
 
-Anhang 131
+Anhang 132
+(Art. 15)
 
 Finanzkompetenzen im Bereich der Entwicklungszusammenarbeit
-(Art. 15)
 Verpflichtungsbetrag
 
-Finanzkompetenz Finanzkompetenz für
-Finanzkompetenz für
-Finanzkompetenz für
-für Massnahmen der Massnahmen der bilate- Massnahmen der bilate- Massnahmen der multitechnischen
-ralen Finanzhilfe, für
-ralen Finanzhilfe, für
-lateralen Finanzhilfe,
+Finanzkompetenz
+für Massnahmen
+der technischen
 Zusammenarbeit
-die die DEZA zuständig die das SECO zuständig für welche die DEZA
 (Art. 6)
-ist (Art. 7 Abs. 1)
-ist (Art. 7 Abs. 2)
-die Koordination hat
+
+Finanzkompetenz
+für Massnahmen der
+bilateralen Finanzhilfe,
+für die die DEZA
+zuständig ist
+(Art. 7 Abs. 1)
+
+Finanzkompetenz
+für Massnahmen der
+bilateralen Finanzhilfe,
+für die das SECO
+zuständig ist
+(Art. 7 Abs. 2)
+
+Finanzkompetenz
+für Massnahmen der
+multilateralen Finanzhilfe, für welche die
+DEZA die Koordination hat
 (Art. 8 Abs. 4)
 
-Finanzkompetenz für
-Finanzkompetenz für
-Massnahmen der multi- handelspolitische Masslateralen Finanzhilfe,
-nahmen und Massfür welche das SECO die nahmen zur Förderung
-Koordination hat
-des Einsatzes privatwirt(Art. 8 Abs. 4)
-schaftlicher Mittel (Art. 9
-und 10)
+Finanzkompetenz
+für Massnahmen der
+multilateralen Finanzhilfe, für welche das
+SECO die Koordination hat
+(Art. 8 Abs. 4)
+
+Finanzkompetenz
+für handelspolitische
+Massnahmen und
+Massnahmen zur
+Förderung des Einsatzes
+privatwirtschaftlicher
+Mittel
+(Art. 9 und 10)
 
 über
 20 Mio. Fr.
+
+Bundesrat
+
+Bundesrat
+
+Bundesrat
+
+Bundesrat
+
+Bundesrat
+
+Bundesrat
+
 über
-5 Mio. Fr.
+10 Mio. Fr.
 bis
 20 Mio. Fr.
 
-Bundesrat
-
-Bundesrat
-
-Bundesrat
+Eidgenössisches
+Departement
+für auswärtige
+Angelegenheiten
+mit Zustimmung
+des Eidgenössischen Finanzdepartementes
 
 Eidgenössisches
 Departement für
-auswärtige Angelegenheiten mit
+auswärtige Angelegenheiten mit Zustimmung
+des Eidgenössischen
+Volkswirtschaftsdepartementes und
+des Eidgenössischen
+Finanzdepartementes
+
+Eidgenössisches
+Volkswirtschaftsdepartement mit
+Zustimmung des
+Eidgenössischen
+Departementes für
+auswärtige Angelegenheiten und des
+Eidgenössischen
+Finanzdepartementes
+
+Eidgenössisches
+Departement für
+auswärtige Angelegenheiten mit Zustimmung
+des Eidgenössischen
+Volkswirtschaftsdepartementes und
+des Eidgenössischen
+Finanzdepartementes
+
+Eidgenössisches
+Volkswirtschaftsdepartement mit
+Zustimmung des
+Eidgenössischen
+Departementes für
+auswärtige Angelegenheiten und des
+Eidgenössischen
+Finanzdepartementes
+
+Eidgenössisches
+Volkswirtschaftsdepartement mit
 Zustimmung des
 Eidgenössischen
 Finanzdepartementes
 
-Eidgenössisches Depar- Eidgenössisches Volks- Eidgenössisches Depar- Eidgenössisches Volks- Eidgenössisches Volkstement für auswärtige
-wirtschaftsdepartement tement für auswärtige
-wirtchaftsdepartement wirtschaftsdepartement
-Angelegenheiten mit
-mit Zustimmung des
-Angelegenheiten mit
-mit Zustimmung des
-mit Zustimmung des
-Zustimmung des EidEidgenössischen Depar- Zustimmung des EidEidgenössischen Depar- Eidgenössischen Finanzgenössischen Volkswirt- tementes für auswärtige genössischen Volkswirt- tements für auswärtige departementes
-schaftsdepartementes
-Angelegenheiten und
-schaftsdepartementes
-Angelegenheiten und
-und des Eidgenösdes Eidgenössischen
-und des Eidgenösdes Eidgenössischen
-sischen Finanzdeparte- Finanzdepartementes
-sischen Finanzdeparte- Finanzdepartementes
-mentes
-mentes
-
 bis
-5 Mio. Fr.
+10 Mio. Fr.
 
 DEZA
 
 DEZA
-
-31
-
-12
-
-Bundesrat
 
 SECO
 
-Bundesrat
+DEZA mit
+Zustimmung des
+SECO
 
-Bundesrat
+SECO mit
+Zustimmung der
+DEZA
 
-DEZA mit Zustimmung SECO mit Zustimmung SECO
-des SECO
-der DEZA
+SECO
 
-Fassung gemäss Ziff. II der V vom 6. Mai 1992 (AS 1992 1122). Bereinigt gemäss Ziff. I 13 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+32
+
+12
+
+Fassung gemäss Ziff. II der V vom 15. Febr. 2012, in Kraft seit 1. April 2012 (AS 2012 931).
 
 Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
 974.01
 
-Anhang 232
+Anhang 233
+(Art. 16)
 
 Finanzkompetenzen im Bereich der humanitären Hilfe
-(Art. 16)
 Verpflichtungsbetrag
 
-Finanzkompetenz für Massnahmen der humanitären Hilfe (inkl. Massnahmen der Katastrophenhilfe im Ausland)
+Finanzkompetenz für Massnahmen der humanitären Hilfe
+(inkl. Massnahmen der Katastrophenhilfe im Ausland)
 
 über 20 Mio. Fr.
 
 Bundesrat
 
-über 5 Mio. Fr.
+über 10 Mio. Fr.
 bis 20 Mio. Fr.
 
 Eidgenössisches Departement für auswärtige Angelegenheiten mit
 Zustimmung des Eidgenössischen Finanzdepartementes
 
-bis 5 Mio. Fr.
+bis 10 Mio. Fr.
 
 DEZA
 
-32
+33
 
-Fassung gemäss Ziff. II der V vom 6. Mai 1992 (AS 1992 1122). Bereinigt gemäss Ziff. I
-13 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der
-Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
+Fassung gemäss Ziff. II der V vom 15. Febr. 2012, in Kraft seit 1. April 2012
+(AS 2012 931).
 
 13
 
