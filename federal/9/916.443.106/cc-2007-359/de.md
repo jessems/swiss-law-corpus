@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2012-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120331/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120331-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -253,11 +253,11 @@ Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541), vom
 (AS 2011 947), Ziff. I der V des BVET vom 25. Mai 2011 (AS 2011 2337), vom
 3. Aug. 2011 (AS 2011 3729), vom 26. Sept. 2011 (AS 2011 4471), vom 17. Okt. 2011
 (AS 2011 4595), vom 19. Okt. 2011 (AS 2011 4597), vom 25. Okt. 2011 (AS 2011 4775),
-vom 8. Nov. 2011 (AS 2011 4955), vom 10. Nov. 2011 (AS 2011 5041), vom 29. Dez.
-2011 (AS 2012 375), vom 14. Febr. 2012 (AS 2012 803), Ziff. II der V des EVD vom
-13. Febr. 2012 (AS 2012 807), Ziff. I der V des BVET vom 14. Febr. 2012 (AS 2012
-809), vom 28. Febr. 2012 (AS 2012 961), vom 29. März 2012 (AS 2012 1607) und vom
-16. Jan. 2012, in Kraft seit 1. April 2012 (AS 2012 461).
+vom 8. Nov. 2011 (AS 2011 4955), vom 10. Nov. 2011 (AS 2011 5041), vom
+21. Nov. 2011 (AS 2011 5479), vom 29. Dez. 2011 (AS 2012 375), vom 14. Febr. 2012
+(AS 2012 803), Ziff. II der V des EVD vom 13. Febr. 2012 (AS 2012 807), Ziff. I der V
+des BVET vom 14. Febr. 2012 (AS 2012 809), vom 28. Febr. 2012 (AS 2012 961) und
+vom 16. Jan. 2012, in Kraft seit 1. April 2012 (AS 2012 461).
 
 916.443.106
 
@@ -305,10 +305,12 @@ einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
 Eiprodukte
 
-Verordnung (EG) Nr. 798/2008 der Kommission vom 8. August 2008 zur Erstellung einer Liste von Drittländern, Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr von
-Geflügel und Geflügelerzeugnissen in die Gemeinschaft und
-ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und zur
-Festlegung der diesbezüglichen Veterinärbescheinigungen,
+Verordnung (EG) Nr. 798/2008 der Kommission vom
+8. August 2008 zur Erstellung einer Liste von Drittländern,
+Gebieten, Zonen und Kompartimenten, aus denen die Einfuhr
+von Geflügel und Geflügelerzeugnissen in die Gemeinschaft
+und ihre Durchfuhr durch die Gemeinschaft zugelassen ist, und
+zur Festlegung der diesbezüglichen Veterinärbescheinigungen,
 ABl. L 226 vom 23.8.2008, S. 1;
 zuletzt geändert durch Durchführungsverordnung
 (EU) Nr. 110/2012, ABl. L 37 vom 10.2.2012, S. 50.
@@ -812,7 +814,6 @@ zuletzt geändert durch Verordnung (EU) Nr. 189/2011,
 ABl. L 53 vom 26.2.2011, S. 56.
 Entscheidung 2005/290/EG der Kommission vom
 4. April 2005 über vereinfachte Veterinärbescheinigungen für
-die Einfuhr von Rindersperma und frischem Schweinefleisch
 
 12
 
@@ -824,6 +825,7 @@ Kategorie
 
 EU-Erlass
 
+die Einfuhr von Rindersperma und frischem Schweinefleisch
 aus Kanada sowie zur Änderung der Entscheidung
 2004/639/EG, ABl. L 93 vom 12.4.2005, S. 34;
 zuletzt geändert durch Durchführungsbeschluss 2011/630/EU,
@@ -1336,14 +1338,14 @@ Entscheidung 2002/994/EG der Kommission vom 20. Dezember 2002 über Schutzmassna
 21.12.2002, S. 154;
 zuletzt geändert durch Entscheidung 2009/799/EG, ABl. L 285
 vom 31.10.2009, S. 42.
-Durchführungsverordnung (EU) Nr. 961/2011 der
-Kommission vom 27. September 2011 zum Erlass von
-Sondervorschriften für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder Herkunft Japan ist, nach dem
-Unfall im Kernkraftwerk Fukushima und zur Aufhebung
-der Verordnung (EU) Nr. 297/2011, ABl. L 252 vom
-28.9.2011, S. 10;
+Durchführungsverordnung (EU) Nr. 961/2011 der Kommission
+vom 27. September 2011 zum Erlass von Sondervorschriften
+für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung
+oder Herkunft Japan ist, nach dem Unfall im Kernkraftwerk
+Fukushima und zur Aufhebung der Verordnung (EU)
+Nr. 297/2011, ABl. L 252 vom 28.9.2011, S. 10;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 250/2012, ABl. L 82 vom 22.3.2012, S. 3.
+Nr. 1371/2011, ABl. L 341 vom 22.12.2011, S. 41.
 
 2. Frisches Fleisch von Geflügel, Laufvögeln, Zuchtwildvögeln und Wildvögeln;
 Fleischzubereitungen und
@@ -1377,9 +1379,6 @@ Entscheidung 2002/249/EG der Kommission vom
 für den menschlichen Verzehr bestimmte Fischerei- und
 Aquakulturerzeugnisse aus Myanmar, Fassung gemäss
 ABl. L 84 vom 28.3.2002, S. 73.
-Entscheidung 2007/82/EG der Kommission vom
-2. Februar 2007 über Dringlichkeitsmassnahmen zur Aussetzung der Einfuhr von zum Verzehr bestimmten Fischereierzeugnissen aus der Republik Guinea, Fassung gemäss ABl. L
-28 vom 3.2.2007, S. 25.
 Entscheidung 2007/642/EG der Kommission vom
 4. Oktober 2007 über Sofortmassnahmen für die Einfuhr von
 zum Verzehr bestimmten Fischereierzeugnissen aus Albanien,
@@ -1387,6 +1386,9 @@ Fassung gemäss ABl. L 260 vom 5.10.2007, S. 21.
 Entscheidung 2008/630/EG der Kommission vom
 24. Juli 2008 über Sofortmassnahmen für die Einfuhr von
 zum Verzehr bestimmten Krustentieren aus Bangladesch,
+ABl. L 205 vom 1.8.2008, S. 49;
+zuletzt geändert durch Durchführungsbeschluss 2011/742/EU,
+ABl. L 297 vom 16.11.2011, S. 68.
 
 20
 
@@ -1398,9 +1400,6 @@ Kategorie
 
 EU-Erlass
 
-ABl. L 205 vom 1.8.2008, S. 49;
-zuletzt geändert durch Durchführungsbeschluss 2011/742/EU,
-ABl. L 297 vom 16.11.2011, S. 68.
 Entscheidung 2008/866/EG der Kommission vom
 12. November 2008 über Sofortmassnahmen zur Aussetzung
 der Einfuhr bestimmter Muscheln für den menschlichen
@@ -1432,77 +1431,24 @@ China ist, und zur Aufhebung der Entscheidung 2008/798/EG,
 Fassung gemäss ABl. L 311 vom 26.11.2009, S. 3, berichtigt
 in ABl. L 161 vom 29.6.2010, S. 12.
 
-7. Erzeugnisse tierischen
-Ursprungs, die für die
-Tierernährung bestimmt
-sind
-
-Entscheidung 2002/805/EG der Kommission vom
-15. Oktober 2002 über Schutzmassnahmen betreffend für die
-Tierernährung bestimmte und aus der Ukraine eingeführte
-Erzeugnisse tierischen Ursprungs, Fassung gemäss ABl. L 278
-vom 16.10.2002, S. 24.
-
-8. Präriehunde, nicht domestizierte Nagetiere und
-Eichhörnchen
-
-Entscheidung 2003/459/EG der Kommission vom
-20. Juni 2003 mit Massnahmen zum Schutz gegen Affenpocken, Fassung gemäss ABl. L 154 vom 21.6.2003, S. 112.
-
-9. Wiederkäuer, deren
-Sperma, Eizellen und
-Embryonen
-
-Entscheidung 2003/845/EG der Kommission vom
-5. Dezember 2003 über Schutzmassnahmen bei der Einfuhr
-bestimmter Tiere sowie von Sperma, Eizellen und Embryonen
-dieser Tiere aus Albanien, der ehemaligen jugoslawischen
-Republik Mazedonien sowie Serbien und Montenegro angesichts von Ausbrüchen der Blauzungenkrankheit, Fassung
-gemäss ABl. L 321 vom 6.12.2003, S. 61.
-
 21
 
 916.443.106
 
 Landwirtschaft
 
-Kategorie
-
-EU-Erlass
-
-10. Fleisch und Fleischerzeugnisse von Equiden
-
-Entscheidung 2006/27/EG der Kommission vom
-16. Januar 2006 über Sondervorschriften für die Einfuhr von
-zum Verzehr bestimmtem Fleisch und Fleischerzeugnissen von
-Equiden aus Mexiko, Fassung gemäss ABl. L 19 vom
-24.1.2006, S. 30.
-
-11. Flughunde, Hunde und
-Katzen
-
-Entscheidung 2006/146/EG der Kommission vom
-21. Februar 2006 über Schutzmassnahmen gegenüber Flughunden, Hunden und Katzen mit Herkunft aus Malaysia
-(Halbinsel) und Australien, Fassung gemäss ABl. L 55 vom
-25.2.2006, S. 44.
-
-22
-
-EDAV-Kontrollverordnung
-
-916.443.106
 Anhang 218
 
 18
 
+22
+
 Aufgehoben durch Ziff. II der V des EVD vom 31. Okt. 2008, mit Wirkung seit
 1. Jan. 2009 (AS 2008 5273).
 
-23
-
 916.443.106
 
-Landwirtschaft
+EDAV-Kontrollverordnung
 
 Anhang 319
 (Art. 5a)
@@ -1537,8 +1483,6 @@ Hornmehl) sowie Hufen und Hufprodukten (ausgenommen Hufmehl), die nicht zur Verw
 
 20
 
-24
-
 gültig ab
 
 gültig bis
@@ -1567,9 +1511,9 @@ gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreite
 und Waren, ABl. L 54 vom 26.2.2011, S. 1; zuletzt geändert durch Verordnung (EU)
 Nr. 749/2011, ABl. L 198 vom 30.7.2011, S. 3.
 
-916.443.106
+23
 
-EDAV-Kontrollverordnung
+916.443.106
 
 Fundstelle
 
@@ -1606,6 +1550,10 @@ sind, nach der Verordnung (EU) Nr. 595/201022.
 
 22
 
+24
+
+Landwirtschaft
+
 gültig ab
 
 gültig bis
@@ -1632,11 +1580,9 @@ Verordnung (EU) Nr. 595/2010 der Kommission vom 2. Juli 2010 zur Änderung der A
 und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte
 tierische Nebenprodukte, Fassung gemäss ABl. L 173 vom 8.7.2010, S. 1.
 
-25
-
 916.443.106
 
-Landwirtschaft
+EDAV-Kontrollverordnung
 
 Anhang 423
 (Art. 5b)
@@ -1736,8 +1682,6 @@ ex 1905 90
 Eingefügt durch Ziff. II der V des EVD vom 8. April 2009, in Kraft seit 1. Mai 2009
 (AS 2009 1619).
 
-26
-
 Alle
 Alle
 Alle
@@ -1762,9 +1706,11 @@ Brot, Kuchen, Biscuits und andere
 Molkereiprodukte enthalBackwaren
 tende Zubereitungen
 
+25
+
 916.443.106
 
-EDAV-Kontrollverordnung
+Landwirtschaft
 
 Zolltarifnummer
 
@@ -1877,13 +1823,14 @@ m. zusammengesetzte Erzeugnisse, die zu weniger als der Hälfte aus verarbeitete
 gar gekocht oder einer Hitzebehandlung unterzogen wurden, sodass
 keinerlei Roherzeugnis mehr enthalten ist,
 
-27
+26
 
 916.443.106
+
+EDAV-Kontrollverordnung
+
 2.
 3.
-
-Landwirtschaft
 
 eindeutig als für den menschlichen Verzehr bestimmt gekennzeichnet
 sind, und
@@ -1926,24 +1873,24 @@ Alle Drittstaaten
 ausser den Färöern
 und Island
 
-höchstens 20 kg pro Person
-oder ein ganzer, ausgenommener Fisch ohne Gewichtsbeschränkung pro Person
-höchstens 10 kg pro Person
-
 c. Lebensmittel, die nicht in Ziffer I,
 II oder III Buchstabe a und b
 aufgeführt sind, wie Eier und
 Honig.
+
+Kroatien, Färöer,
+Grönland, Island
+
+höchstens 20 kg pro Person
+oder ein ganzer, ausgenommener Fisch ohne Gewichtsbeschränkung pro Person
+höchstens 10 kg pro Person
+
 d. Lebensmittel, die in Ziffer I
 Buchstabe b aufgeführt sind,
 sowie tierische Nebenprodukte,
 die zur Verfütterung an Heimtiere
 bestimmt sind.
 
-28
-
-Kroatien, Färöer,
-Grönland, Island
 Andere
 Drittstaaten
 Kroatien, Färöer,
@@ -1951,3 +1898,11 @@ Grönland, Island
 
 höchstens 2 kg pro Person
 höchstens 10 kg pro Person
+
+27
+
+916.443.106
+
+28
+
+Landwirtschaft
