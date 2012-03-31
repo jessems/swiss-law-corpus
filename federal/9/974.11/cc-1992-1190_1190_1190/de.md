@@ -4,20 +4,20 @@ sr: "974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190"
 title: "Verordnung vom 6. Mai 1992 über die Zusammenarbeit mit den Staaten Osteuropas"
 lang: "de"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1190_1190_1190-20100401-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1190_1190_1190-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 974.11
 Verordnung
 über die Zusammenarbeit mit den Staaten Osteuropas1
-vom 6. Mai 1992 (Stand am 1. April 2010)
+vom 6. Mai 1992 (Stand am 1. April 2012)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 18 des Bundesbeschlusses vom 24. März 19952
-über die Zusammenarbeit mit den Staaten Osteuropas
-und auf Artikel 47 Absatz 2 des Verwaltungsorganisationsgesetzes 21. März 19973,4
+gestützt auf Artikel 19 des Bundesgesetzes vom 24. März 20062 über
+die Zusammenarbeit mit den Staaten Osteuropas und
+auf Artikel 47 Absatz 2 des Verwaltungsorganisationsgesetzes 21. März 19973,4
 verordnet:
 Art. 1
 
@@ -49,13 +49,12 @@ AS 1992 1190
 Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 848).
 2
-[AS 1998 868, 2000 1915 Anhang Ziff. 3. AS 2007 2387 Art. 20]. Siehe heute: das BG
-vom 24. März 2006 (SR 974.1).
+SR 974.1
 3
 SR 172.010
 4
-Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
-(AS 1998 848).
+Fassung gemäss Ziff. I der V vom 15. Febr. 2012, in Kraft seit 1. April 2012
+(AS 2012 935).
 5
 Ausdruck gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 848). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -152,14 +151,13 @@ Art. 713
 Finanzkompetenzen
 
 1 Der Bundesrat beschliesst Massnahmen, die mehr als 20 Millionen Franken kosten.
-2 Über Massnahmen, die mehr als 5 Millionen Franken, aber höchstens 20 Millionen
+2 Über Massnahmen, die mehr als 10 Millionen Franken, aber höchstens 20 Millio-
 
-Franken kosten, entscheidet das EDA bzw. das EVD im Einvernehmen mit dem
-Eidgenössischen Finanzdepartement.
-3 Massnahmen, die mehr als 1 Million oder höchstens 5 Millionen Franken kosten,
+nen Franken kosten, entscheidet das EDA bzw. das EVD im Einvernehmen mit dem
+Eidgenössischen Finanzdepartement.14
+3 Massnahmen, die mehr als 1 Million Franken, aber höchstens 10 Millionen Fran-
 
-werden von der Direktion für Entwicklung und Zusammenarbeit bzw. vom SECO
-beschlossen.
+ken kosten, werden von der DEZA bzw. vom SECO beschlossen.15
 4 Massnahmen bis zum Höchstbetrag von 1 Million Franken werden vom Leiter des
 
 Gesamtprogramms EDA bzw. EVD beschlossen.
@@ -170,7 +168,7 @@ Kostenüberschreitungen
 Überschreiten die Kosten von beschlossenen Massnahmen den vorgesehenen Betrag
 um weniger als einen Viertel, so können die zuständigen Departemente, Bundesämter oder Leiter des Gesamtprogrammes EDA bzw. EVD die Mehrkosten im
 Rahmen ihrer Finanzkompetenzen übernehmen.
-Art. 914
+Art. 916
 
 Änderungen
 
@@ -185,7 +183,7 @@ Form der Beschlüsse
 Mehrkosten und Änderungen werden schriftlich begründet und
 
 beschlossen.
-2 Vergabeentscheide stellen keine Verfügungen dar.15
+2 Vergabeentscheide stellen keine Verfügungen dar.17
 
 11
 12
@@ -193,6 +191,7 @@ beschlossen.
 
 14
 15
+16
 
 Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 848).
@@ -200,15 +199,17 @@ SR 974.01
 Fassung gemäss Ziff. I 11 der V vom 26. Juni 1996 über die Neuzuordnung von
 Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996
 (AS 1996 2243).
+Fassung gemäss Ziff. I der V vom 15. Febr. 2012, in Kraft seit 1. April 2012
+(AS 2012 935).
+Fassung gemäss Ziff. I der V vom 15. Febr. 2012, in Kraft seit 1. April 2012
+(AS 2012 935).
 Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
-(AS 1998 848).
-Eingefügt durch Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 848).
 
 3
 
 974.11
-Art. 1116
+Art. 1118
 
 Internationale wirtschaftliche und technische Zusammenarbeit
 
@@ -217,15 +218,15 @@ Zusammenarbeit in Entwicklungs- und Transitionsländern
 
 Für die wirtschaftliche Zusammenarbeit mit Osteuropa kann der Bund die Gesellschaft zur Unterstützung des Bundes bei der wirtschaftlichen Zusammenarbeit in
 Entwicklungs- und Transitionsländern nach den Artikeln 30a–30d der Verordnung
-vom 12. Dezember 197717 über die internationale Entwicklungszusammenarbeit und
+vom 12. Dezember 197719 über die internationale Entwicklungszusammenarbeit und
 humanitäre Hilfe beiziehen.
-Art. 11a18
+Art. 11a20
 
 Gebühren bei Kreditgarantien
 
 1 Die Gebühren bei Kreditgarantien richten sich nach den Ansätzen der Artikel 13,
 
-13a und 13d Absatz 1 der Verordnung vom 15. Januar 196919 über die Exportrisikogarantie.
+13a und 13d Absatz 1 der Verordnung vom 15. Januar 196921 über die Exportrisikogarantie.
 2 Für Zuschläge, Ermässigungen und die Rückerstattung von Gebühren sind sinn-
 
 gemäss die Artikel 13b, 13c Absätze 1 und 2, und Artikel 15 der Verordnung über
@@ -234,7 +235,7 @@ Zuschläge und Ermässigungen in Berücksichtigung der besonderen Lage in den
 einzelnen Staaten Osteuropas anders als nach Absatz 1 festlegen.
 3 Die Gebühr ist innert der in der Verfügung genannten Frist zu bezahlen.
 
-Art. 1220
+Art. 1222
 
 Vollzug
 
@@ -245,7 +246,7 @@ die Durchführung von Massnahmen der Zusammenarbeit treffen.
 2 Das für die Durchführung der Massnahmen notwendige Personal kann zu Lasten
 
 des Rahmenkredits angestellt werden.
-Art. 1321
+Art. 1323
 
 Verpflichtungskontrolle
 
@@ -255,17 +256,19 @@ Verpflichtungen.
 2 Das SECO meldet die Verpflichtungen, die das EVD oder es selber eingegangen
 
 sind, unverzüglich der DEZA.
-
-16
 17
 18
 19
-
 20
 21
 
+22
+23
+
 4
 
+Eingefügt durch Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
+(AS 1998 848).
 Fassung gemäss Ziff. II der V vom 5. März 2010, in Kraft seit 1. April 2010
 (AS 2010 933).
 SR 974.01
@@ -273,7 +276,7 @@ Eingefügt durch Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 848).
 [AS 1969 65, 1973 1026, 1981 59, 1985 356, 1989 628, 1991 2645, 1993 879 Anhang 3
 Ziff. 42, 1994 1509, 1996 1743 2446. AS 1998 1624 Art. 34]. Siehe heute: die V vom
-15. Juni 1998 (SR 946.111).
+25. Okt. 2006 über die Schweizerische Exportrisikoversicherung (SR 946.101).
 Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 (AS 1998 848).
 Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
@@ -297,14 +300,14 @@ Art. 15
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 23. Mai 199022 über die Massnahmen zur verstärkten Zusammenarbeit mit osteuropäischen Staaten wird aufgehoben.
+Die Verordnung vom 23. Mai 199024 über die Massnahmen zur verstärkten Zusammenarbeit mit osteuropäischen Staaten wird aufgehoben.
 Art. 16
 
 Inkrafttreten
 
 Diese Verordnung tritt am 6. Mai 1992 in Kraft.
 
-22
+24
 
 [AS 1990 862]
 
@@ -314,7 +317,7 @@ Diese Verordnung tritt am 6. Mai 1992 in Kraft.
 
 Internationale wirtschaftliche und technische Zusammenarbeit
 
-Anhang23
+Anhang25
 (Art. 3)
 
 Kompetenzbereiche DEZA/SECO im Bereiche
@@ -357,7 +360,7 @@ SECO
 – Kreditgarantien
 – Finanzsektor mit grenzüberschreitendem Verkehr
 
-23
+25
 
 6
 
