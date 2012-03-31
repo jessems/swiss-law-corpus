@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Verordnung vom 14. Oktober 2009 über die Tabakbesteuerung (Tabaksteuerverordnung, TStV)"
 short: "TStV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20120101-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 641.311
 
 (Tabaksteuerverordnung, TStV)
-vom 14. Oktober 2009 (Stand am 1. Januar 2012)
+vom 14. Oktober 2009 (Stand am 1. April 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Tabaksteuergesetz vom 21. März 19691 (TStG),
@@ -125,9 +125,33 @@ Art. 3
 Ersatzprodukte
 (Art. 1 Abs. 2 TStG)
 
-Als Ersatzprodukte gelten Erzeugnisse, die nicht oder nur teilweise aus Tabak bestehen, die aber wie Tabak oder Tabakfabrikate verwendet werden, auch wenn sie für
-den Verbrauch nicht angezündet werden müssen.
+1 Als Ersatzprodukte gelten Erzeugnisse, die nicht oder nur teilweise aus Tabak
+
+bestehen, die aber wie Tabak oder Tabakfabrikate verwendet werden, auch wenn sie
+für den Verbrauch nicht angezündet werden müssen.
+2 Nicht als Ersatzprodukte gelten:
+
+4
+
+2
+
+a.
+
+elektronische Zigaretten, die nach dem Verdampfer- oder Zerstäuberprinzip
+funktionieren, sowie deren Bestandteile;
+
+b.
+
+bei der Swissmedic registrierte Produkte zur Rauchentwöhnung.4
+
+Eingefügt durch Ziff. I der V vom 21. März 2012, in Kraft seit 1. April 2012
+(AS 2012 1477).
+
+Tabaksteuerverordnung
+
 Art. 4
+
+641.311
 
 Sortiments- und Spezialpackungen
 (Art. 10 Abs. 2 TStG)
@@ -139,12 +163,6 @@ oder verschiedener Preislagen oder Handelsmarken enthalten.
 
 Spezialpackungen gelten Packungen, die bezüglich der Aufmachung oder
 Ausstattung von den im Handel gebräuchlichen Packungen abweichen.
-
-2
-
-Tabaksteuerverordnung
-
-641.311
 
 2. Abschnitt: Steuererhebung
 Art. 5
@@ -192,32 +210,29 @@ höchsten Preis fest.
 4 Sie teilt den Steuerpflichtigen den Produktecode, die Laufnummer und den fest-
 
 gesetzten Steuersatz schriftlich mit.
+
+3
+
+641.311
 Art. 7
+
+Steuern
 
 Deklarationspflicht
 (Art. 18 Abs. 1 und 2 TStG)
 
 1 Die Hersteller von Tabakfabrikaten und die Betreiber zugelassener Steuerlager
 
-(Betreiber) müssen der Oberzolldirektion bis zum 12. Tag des Monats die Tabakfabrikate deklarieren, die im Vormonat:
+(Betreiber) müssen der Oberzolldirektion bis zum 10. Tag des Monats die Tabakfabrikate deklarieren, die im Vormonat:5
 a.
 
 verbrauchsfertig hergerichtet wurden;
 
-b.
-
-aus einem zugelassenen Steuerlager in den steuerrechtlich freien Verkehr
-übergeführt wurden;
-
+b.6 aus einem zugelassenen Steuerlager in den steuerrechtlich freien Verkehr
+übergeführt wurden; oder
 c.
 
 in einem zugelassenen Steuerlager verwendet wurden.
-
-3
-
-641.311
-
-Steuern
 
 2 Stimmt
 
@@ -260,6 +275,20 @@ Ausfuhrveranlagung
 Die Ausfuhrzollanmeldung für Tabakfabrikate, für welche die Rückerstattung der
 Steuer beantragt wird, muss die Angabe der Marke und der von der Oberzolldirektion zugeteilten Laufnummer enthalten.
 
+5
+6
+
+4
+
+Fassung gemäss Ziff. I der V vom 21. März 2012, in Kraft seit 1. April 2012
+(AS 2012 1477).
+Fassung gemäss Ziff. I der V vom 21. März 2012, in Kraft seit 1. April 2012
+(AS 2012 1477).
+
+Tabaksteuerverordnung
+
+641.311
+
 3. Abschnitt: Steuerrückerstattung und Steuererlass
 Art. 11
 
@@ -270,22 +299,8 @@ Rückerstattungsgesuch
 
 Artikel 24 Absatz 1 TStG auf amtlichem Formular innerhalb folgender Fristen bei
 der Oberzolldirektion einreichen:
-a.4 für Tabakfabrikate, die unter Zollüberwachung über die von der Zollverwaltung bestimmten Zollstellen ins Zollausland ausgeführt oder in einen inländischen Zollfreiladen nach Artikel 17 Absatz 1bis des Zollgesetzes vom
-18. März 20055 verbracht werden, innerhalb eines Jahres nach der Ausfuhrveranlagung;
-
-4
-5
-
-4
-
-Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1751).
-SR 631.0
-
-Tabaksteuerverordnung
-
-641.311
-
+a.7 für Tabakfabrikate, die unter Zollüberwachung über die von der Zollverwaltung bestimmten Zollstellen ins Zollausland ausgeführt oder in einen inländischen Zollfreiladen nach Artikel 17 Absatz 1bis des Zollgesetzes vom
+18. März 20058 verbracht werden, innerhalb eines Jahres nach der Ausfuhrveranlagung;
 b.
 
 für Tabakfabrikate, die sich noch beim Hersteller oder Importeur befinden
@@ -315,13 +330,26 @@ Erlassgesuch
 1 Gesuche um Erlass der Steuer sind schriftlich bei der Oberzolldirektion einzu-
 
 reichen.
-2 Das Erlassgesuch muss die Begehren, die Begründung, die Angabe der Beweismit-
+2 Das Erlassgesuch muss die Begehren, die Begründung, die Angabe der Beweis-
 
-tel und die Unterschrift der steuerpflichtigen Person enthalten. Die Beweismittel
+mittel und die Unterschrift der steuerpflichtigen Person enthalten. Die Beweismittel
 sind beizulegen.
 3 In Fällen nach Artikel 25 Absatz 1 Buchstabe a TStG ist das Erlassgesuch inner-
 
 halb von 30 Tagen ab der Feststellung des Schadens einzureichen.
+7
+8
+
+Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 1. Juni 2011
+(AS 2011 1751).
+SR 631.0
+
+5
+
+641.311
+
+Steuern
+
 4 In Fällen nach Artikel 25 Absatz 1 Buchstabe b TStG ist das Erlassgesuch inner-
 
 halb eines Jahres nach der Ausstellung der Veranlagungsverfügung einzureichen.
@@ -339,12 +367,6 @@ zu viel bezahlte Steuer zurück oder verrechnet sie mit offenen Forderungen.
 
 satz 1 TStG wird die Rückerstattung oder der Erlass nur gewährt, wenn für die
 Steuer kein anderweitiger Vergütungsanspruch besteht.
-
-5
-
-641.311
-
-Steuern
 
 4. Abschnitt: Zugelassene Steuerlager
 Art. 14
@@ -388,9 +410,13 @@ Bewilligungsgesuch
 1 Die steuerpflichtige Person muss das Gesuch um Bewilligung eines zugelassenen
 
 Steuerlagers bei der Oberzolldirektion einreichen.
-2 Dem Gesuch sind die für die Beurteilung wesentlichen Unterlagen beizulegen:
-
 6
+
+Tabaksteuerverordnung
+
+641.311
+
+2 Dem Gesuch sind die für die Beurteilung wesentlichen Unterlagen beizulegen:
 
 a.
 
@@ -408,11 +434,7 @@ für Steuerfreilager insbesondere:
 2. die Beschreibung des Lagers mit Gesamtplan,
 3. die Beschreibung der Geschäftstätigkeit.
 
-Tabaksteuerverordnung
-
 Art. 17
-
-641.311
 
 Bewilligung
 (Art. 26a Abs. 2 TStG)
@@ -455,7 +477,12 @@ Verzicht auf die Bewilligung
 direktion drei Monate im Voraus schriftlich mitteilen.
 2 Der Verzicht auf die Bewilligung wird auf ein Monatsende wirksam.
 
+7
+
+641.311
 Art. 20
+
+Steuern
 
 Entzug und Erlöschen der Bewilligung
 (Art. 26a Abs. 3 TStG)
@@ -480,13 +507,7 @@ durch Eröffnung des Konkurses über den Betreiber.
 3 Die Steuerschuld entsteht im Zeitpunkt des Entzugs oder des Erlöschens der Be-
 
 willigung.
-
-7
-
-641.311
 Art. 21
-
-Steuern
 
 Pflichten des Betreibers
 (Art. 26a Abs. 2 TStG)
@@ -536,7 +557,14 @@ ben.
 
 der Frist nach Artikel 24 unverändert dem auf dem Begleitschein angegebenen Ort
 (zugelassenes Steuerlager oder Zollstelle) zuführen.
+
+8
+
+Tabaksteuerverordnung
+
 Art. 23
+
+641.311
 
 Verfahren
 (Art. 26e TStG)
@@ -557,21 +585,16 @@ vollständig ausgefüllt und unterzeichnet sind.
 
 a.
 
-8
-
 für ausgeführte Tabakfabrikate im Zeitpunkt, in dem die Zollstelle die Ausfuhr auf dem Begleitschein oder den Handelsdokumenten bestätigt;
 
-Tabaksteuerverordnung
-
 b.
-
-Art. 24
-
-641.311
 
 für die übrigen Tabakfabrikate im Zeitpunkt, in dem sie im zugelassenen
 Steuerlager eingetroffen, ihr Eingang auf dem Begleitschein oder auf den
 Handelsdokumenten bestätigt und sie in der Warenbuchhaltung ordnungsgemäss verbucht worden sind.
+
+Art. 24
+
 Fristen
 (Art. 26e TStG)
 
@@ -607,6 +630,12 @@ erforderlich ist.
 2 Die Gross- und Kleinhändler von Tabakfabrikaten müssen der Oberzolldirektion
 
 alle verlangten Auskünfte erteilen und die verlangten Geschäftspapiere vorlegen.
+9
+
+641.311
+
+Steuern
+
 3 Die Oberzolldirektion ist befugt, jederzeit und ohne Voranmeldung Warenlager
 
 und andere Geschäftsräumlichkeiten zu kontrollieren.
@@ -622,13 +651,7 @@ Zollgebiet nicht gestattet.
 
 schnitttabak auf Gesuch hin Ausnahmen bewilligen. Sie legt die Bedingungen und
 Auflagen fest.
-
-9
-
-641.311
 Art. 28
-
-Steuern
 
 Zollfreilager
 (Art. 16 Abs. 4 TStG)
@@ -679,6 +702,11 @@ Vorschriftswidrige Tabakfabrikate
 (Art. 16 Abs. 4 TStG)
 
 Tabakfabrikate, die den Vorschriften des TStG und dieser Verordnung nicht entsprechen, dürfen weder eingeführt noch in den Handel gebracht werden.
+10
+
+Tabaksteuerverordnung
+
+641.311
 
 6. Abschnitt: Inlandtabak
 Art. 33
@@ -690,12 +718,6 @@ Taxierung durch regionale Kommissionen
 
 regionalen Kommissionen taxieren den angebotenen verarbeitungsfähigen
 Tabak (Tabakpartie) aufgrund der Produzentenpreise und der Qualität.
-
-10
-
-Tabaksteuerverordnung
-
-641.311
 
 2 Sie
 
@@ -752,7 +774,12 @@ die Erfolgsrechnung und die Bilanz des Finanzierungsfonds.
 
 Tabakfabrikaten mit Inlandtabak und die Fermentationsbetriebe müssen der Oberzolldirektion jederzeit die Geschäftsbücher, die Belege und die übrigen Unterlagen
 offenlegen, vollständige Auskunft erteilen und den Zutritt zu allen Geschäftsräumlichkeiten gestatten, in denen Tabak übernommen, gelagert oder fermentiert wird.
+11
+
+641.311
 Art. 36
+
+Steuern
 
 Finanzierung
 (Art. 28 Abs. 2 Bst. b TStG)
@@ -761,13 +788,6 @@ Finanzierung
 
 Inlandmarkt leisten eine Abgabe von 0,13 Rappen je Zigarette oder Fr. 1.73 je
 Kilogramm Feinschnitttabak in den Finanzierungsfonds der SOTA.
-
-11
-
-641.311
-
-Steuern
-
 2 Die Abgabe wird aufgrund der in der Steuerdeklaration oder Einfuhrzollanmeldung
 
 ausgewiesenen Mengen berechnet und ist nach den gleichen Bestimmungen wie die
@@ -812,24 +832,19 @@ Statistiken
 statistischen Zwecken verwenden. Sie beachtet dabei die Anforderungen des Datenschutzes.
 2 Sie kann die Statistiken veröffentlichen.
 
-Art. 40
-
-Gebühren
-
-Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 20076 über
-die Gebühren der Zollverwaltung.
-
-6
-
 12
-
-SR 631.035
 
 Tabaksteuerverordnung
 
-Art. 41
+Art. 40
 
 641.311
+
+Gebühren
+
+Die Gebührenerhebung richtet sich nach der Verordnung vom 4. April 20079 über
+die Gebühren der Zollverwaltung.
+Art. 41
 
 Ausnahmen von der Verzugszinspflicht
 (Art. 20 Abs. 3 TStG)
@@ -853,13 +868,13 @@ Art. 43
 
 Aufhebung bisherigen Rechts
 
-Die Tabaksteuerverordnung vom 15. Dezember 19697 wird aufgehoben.
+Die Tabaksteuerverordnung vom 15. Dezember 196910 wird aufgehoben.
 Art. 44
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…8
+…11
 Art. 45
 
 Übergangsbestimmungen
@@ -872,15 +887,12 @@ TStG angepasst wurde, werden nach dem neuen Steuertarif besteuert.
 2 Hersteller und Importeure dürfen nach bisherigem Recht versteuerten Feinschnitt-
 
 tabak bis zum 31. März 2010 an den Handel abgeben.
-Art. 46
 
-Inkrafttreten
+9
+10
+11
 
-Diese Verordnung tritt am 1. Januar 2010 in Kraft.
-
-7
-8
-
+SR 631.035
 [AS 1969 1274, 1974 1021 Art. 4 Abs. 1, 1987 2474, 1993 331 Ziff. I 5, 1996 590,
 1997 376, 2003 2465, 2007 1469 Anhang 4 Ziff. 25, 2008 3159 Ziff. II]
 Die Änderungen können unter AS 2009 5577 konsultiert werden.
@@ -888,7 +900,12 @@ Die Änderungen können unter AS 2009 5577 konsultiert werden.
 13
 
 641.311
-
-14
+Art. 46
 
 Steuern
+
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Januar 2010 in Kraft.
+
+14
