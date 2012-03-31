@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "815.21"
 title: "Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/76874/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/76875/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15417"
 format: "pdf"
 ---
@@ -14,11 +14,11 @@ Vollzugsverordnung zum Bundesgesetz
 über Lebensmittel und
 Gebrauchsgegenstände (kantonale
 Lebensmittelverordnung)
-Vom 30. August 1995 (Stand 1. Januar 2009)
+Vom 30. August 1995 (Stand 1. April 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 71 Absatz 2 der Kantonsverfassung vom 8. Juni 1986
-und auf Artikel 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (LMG) vom 9. Oktober 19921) nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 13. Juni 1995
+und auf Artikel 39 des Bundesgesetzes über Lebensmittel und Gebrauchsgegenstände (LMG) vom 9. Oktober 1992 1) nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom 13. Juni 1995
 beschliesst:
 
 1. Gegenstand der Verordnung
@@ -63,7 +63,7 @@ Die Kantonale Lebensmittelkontrolle führt die Lebensmittelkontrolle
 durch, soweit nicht nach der eidgenössischen Lebensmittelgesetzgebung
 oder dieser Verordnung andere Organe zuständig sind. Sie führt überdies
 die Kontrolle der Primärproduktion nach der Verordnung des EVD über die
-Hygiene bei der Milchproduktion vom 23. November 20053) durch.*
+Hygiene bei der Milchproduktion vom 23. November 2005 3) durch.*
 2
 In ihrem Zuständigkeitsbereich erlässt sie insbesondere die notwendigen
 Verfügungen und die öffentlichen Warnungen nach Artikel 43 LMG.
@@ -128,7 +128,7 @@ Er lässt die zu Kontrollzwecken erhobenen Proben in Laboratorien eigener Wahl u
 6
 Der Regierungsrat kann bestimmen, dass Schlachtungen von kranken Tieren in den von ihm bezeichneten Schlachtanlagen (Notschlachtanlagen)
 durchgeführt werden (Art. 12 Abs. 3 der Verordnung über das Schlachten
-und die Fleischkontrolle vom 23. November 20051)).*
+und die Fleischkontrolle vom 23. November 2005 1)).*
 2
 
 § 9
@@ -220,14 +220,12 @@ BGS 615.11.
 § 18
 Einsprache
 1
-Gegen Verfügungen über Massnahmen im Sinne des Lebensmittelgesetzes (Art. 28-30 LMG) kann innert 5 Tagen je nach Zuständigkeit bei der
-Kantonalen Lebensmittelkontrolle oder beim Kantonalen Veterinärdienst
-Einsprache erhoben werden.
+Gegen die gestützt auf die Lebensmittelgesetzgebung ergangenen Verfügungen kann innert 5 Tagen je nach Zuständigkeit bei der Kantonalen Lebensmittelkontrolle oder beim Kantonalen Veterinärdienst Einsprache erhoben werden.*
 § 19
 Beschwerde
 1
-Gegen Einspracheentscheide und gegen Verfügungen, gegen die eine
-Einsprache nach § 18 nicht zulässig ist, kann beim zuständigen Departement (§ 2) Beschwerde geführt werden.
+Gegen Einspracheentscheide kann beim zuständigen Departement (§ 2)
+Beschwerde geführt werden.*
 2
 Für Beschwerden gegen Verfügungen im Rahmen der Lebensmittelkontrolle (Art. 24 und 28-30 LMG) beträgt die Beschwerdefrist 10 Tage.
 3
@@ -257,13 +255,16 @@ Lebensmitteln und Gebrauchsgegenständen vom 9. Dezember
 b)
 Vollziehungs-Verordnung zur eidgenössischen Fleischschau-Verordnung vom 6. Dezember 19632);
 c)
-Verordnung über den Fleischmarkt vom 16. Juli 19743);
+Verordnung über den Fleischmarkt vom 16. Juli 1974 3);
 d)
 Regierungsratsbeschluss zum Verbot des Inverkehrbringens von
 Schädlingsbekämpfungsmitteln mit chlorierten persistenten Kohlenwasserstoffen vom 10. Januar 19694);
 e)
 § 40 der Vollzugsverordnung zum Bundesgesetz betreffend Massnahmen gegen die Tuberkulose vom 15. April 19395).
-
+§ 23
+Inkrafttreten
+1
+Diese Vollzugsverordnung untersteht dem fakultativen Referendum.
 1)
 2)
 3)
@@ -279,19 +280,17 @@ GS 74, 505 (BGS 816.123).
 5
 
 815.21
-§ 23
-Inkrafttreten
-1
-Diese Vollzugsverordnung untersteht dem fakultativen Referendum.
 2
+
 Sie tritt auf den 1. Januar 1996 in Kraft.
+
 Die Referendumsfrist ist am 14. Dezember 1995 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 22. Dezember 1995.
 
 6
 
 815.21
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 05.12.2007
 05.12.2007
@@ -302,6 +301,8 @@ Beschluss
 05.12.2007
 05.12.2007
 05.12.2007
+09.11.2011
+09.11.2011
 
 Inkrafttreten
 01.01.2009
@@ -313,6 +314,8 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.04.2012
+01.04.2012
 
 Element
 §3
@@ -324,6 +327,8 @@ Element
 § 13
 § 14
 § 14bis
+§ 18 Abs. 1
+§ 19 Abs. 1
 
 Änderung
 totalrevidiert
@@ -335,14 +340,17 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 eingefügt
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2011, 32
+GS 2011, 32
 
 7
 
 815.21
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 §3
 § 4 Abs. 1
@@ -353,6 +361,8 @@ Element
 § 13
 § 14
 § 14bis
+§ 18 Abs. 1
+§ 19 Abs. 1
 
 8
 
@@ -366,6 +376,8 @@ Beschluss
 05.12.2007
 05.12.2007
 05.12.2007
+09.11.2011
+09.11.2011
 
 Inkrafttreten
 01.01.2009
@@ -377,6 +389,8 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.04.2012
+01.04.2012
 
 Änderung
 totalrevidiert
@@ -388,6 +402,9 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 eingefügt
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2011, 32
+GS 2011, 32
