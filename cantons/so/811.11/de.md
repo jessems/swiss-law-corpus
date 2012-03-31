@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.11"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/3663/show_as_json"
+version: "2012-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.11/versions/3935/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16161"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesundheitsgesetz
 
-Vom 27.01.1999 (Stand 01.01.2011)
+Vom 27.01.1999 (Stand 01.04.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -86,6 +86,28 @@ beschliesst:
 
 <sup>1</sup> Der Kanton kann in Zusammenarbeit mit anderen öffentlich-rechtlichen Körperschaften oder mit öffentlichen oder privaten Institutionen im Dienste der Gesundheit wissenschaftliche Untersuchungen betreiben.
 
+<sup>2</sup> Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung kann der Kanton ein Krebsregister führen. Darin werden alle erforderlichen Daten über Krebserkrankungen im Kanton Solothurn systematisch erfasst, insbesondere Neuerkrankungen, Stadium und Verlauf der Erkrankungen sowie Informationen über durchgeführte Therapien und Lebensqualität.\*
+
+<sup>3</sup> Der Regierungsrat bezeichnet den Betreiber des Krebsregisters. Der Regierungsrat kann die Registerführung einer im Kanton Solothurn tätigen öffentlichen oder privaten Institution übertragen oder den Anschluss an ein ausserkantonales Register beschliessen.\*
+
+<sup>4</sup> Im Krebsregister können folgende Daten erfasst werden:\*
+
+- a) Name und Vorname;
+- b) Geburtsdatum;
+- c) Adresse;
+- d) Geschlecht;
+- e) Beruf;
+- f) AHV-Versichertennummer;
+- g) Datum der Diagnose;
+- h) Lokalisation, Histologie, Dignität und Grading;
+- i) Basis der Diagnose;
+- j) Anlass der Konsultation, die zur Diagnose führte;
+- k) Stadium der Ausdehnung der Erkrankung bei Diagnose;
+- l) Erst-Therapien;
+- m) Vitalstatus.
+
+<sup>5</sup> Der Betreiber des Krebsregisters trifft die für die Gewährleistung der Datensicherheit erforderlichen technischen und organisatorischen Massnahmen und regelt die Zugriffsberechtigung seiner Mitarbeitenden. Der Regierungsrat kann den Betreiber ermächtigen, die nicht anonymisierten Daten an andere von der öffentlichen Hand geführte Krebsregister weiterzuleiten.\*
+
 ###### § 8 c) Besondere Vorkehren gegen Gesundheitsschädigungen
 
 <sup>1</sup> Der Regierungsrat erlässt zur Verhütung von Gesundheitsschädigungen die erforderlichen gesundheitspolizeilichen Vorschriften, insbesondere über:
@@ -98,6 +120,16 @@ beschliesst:
 <sup>1</sup> Die Einwohnergemeinden sorgen für die ärztliche Überwachung der Gesundheit aller Kinder im letzten vorschulpflichtigen Jahr sowie der Kinder und Jugendlichen in allen Schulen und Anstalten ihres Gebietes. Für die vom Kanton betriebenen Schulen und Anstalten trifft der Regierungsrat die entsprechenden Regelungen.
 
 <sup>2</sup> Die Einwohnergemeinden sorgen für die Schulzahnpflege. Die Durchführung wird durch die Spezialgesetzgebung geregelt.
+
+# 3<sup>bis</sup> Versorgungssicherheit\*
+
+###### § 9<sup>bis</sup>\* Versorgungssicherheit
+
+<sup>1</sup> Die Spitalversorgung bzw. die stationäre Pflege in Heimen und die ambulante Pflege zu Hause erfolgen nach den Bestimmungen des Spitalgesetzes[^2] bzw. des Sozialgesetzes[^3].
+
+<sup>2</sup> Die ambulante Gesundheitsversorgung der Bevölkerung wird prioritär durch private Leistungserbringer sichergestellt. Öffentliche Leistungsanbieter nehmen im Rahmen von Leistungsaufträgen und gesetzlichen Rahmenvorgaben ergänzende Funktionen wahr.
+
+<sup>3</sup> In Bereichen, in denen eine bedarfsgerechte Versorgung der Bevölkerung anderweitig nicht gewährleistet ist, kann der Kanton den Aufbau und Betrieb ambulanter Einrichtungen mit finanziellen Beiträgen und anderen geeigneten Massnahmen unterstützen.
 
 # 4. Heilpersonen
 
@@ -129,7 +161,7 @@ beschliesst:
 <sup>1</sup> Die Bewilligung wird erteilt, wenn der Gesuchsteller oder die Gesuchstellerin:
 
 - a) handlungsfähig ist;
-- b) die körperlichen und geistigen Voraussetzungen für die Berufsausübung erfüllt;
+- b)\* vertrauenswürdig ist sowie körperlich und geistig Gewähr bietet für eine einwandfreie Berufsausübung;
 - c) die durch dieses Gesetz bzw. durch die Vollzugsgesetzgebung verlangten fachlichen Voraussetzungen erfüllt.
 
 <sup>2</sup> Die Bewilligung wird verweigert, wenn ein Entzugsgrund gemäss § 14 vorliegt.
@@ -147,6 +179,16 @@ beschliesst:
 <sup>2</sup> Der Entzug kann für die ganze oder einen Teil der Berufstätigkeit auf bestimmte Zeit oder dauernd erfolgen.
 
 <sup>3</sup> In leichteren Fällen kann eine Verwarnung mit Androhung des Bewilligungsentzugs ausgesprochen werden.
+
+###### § 14<sup>bis</sup>\* Disziplinarmassnahmen
+
+<sup>1</sup> Bei Verletzung der Vorschriften dieses Gesetzes oder der darauf gestützten Ausführungsbestimmungen kann die Aufsichtsbehörde folgende Disziplinarmassnahmen anordnen:
+
+- a) Verwarnung;
+- b) Busse bis 20'000 Franken;
+- c) Verbot der Berufsausübung für die ganze oder einen Teil der Berufstätigkeit auf bestimmte Zeit oder dauernd.
+
+<sup>2</sup> Die Gerichts- und Verwaltungsbehörden melden der Aufsichtsbehörde Vorfälle, welche die Vorschriften dieses Gesetzes oder der darauf gestützten Ausführungsbestimmungen verletzen oder bei denen ein entsprechender erhärteter Verdacht besteht.
 
 ###### § 15\* 6. Berufsausübung
 
@@ -182,6 +224,8 @@ beschliesst:
 <sup>1</sup> Die Inhaber und Inhaberinnen einer Bewilligung haben aussergewöhnliche Todesfälle unverzüglich den zuständigen Behörden zu melden. Sie sind ermächtigt, die Vormundschaftsbehörde zu benachrichtigen, wenn ihnen Missstände zur Kenntnis gelangen, die ein Einschreiten zum Zwecke des Kinderschutzes und der Jugendfürsorge erfordern.
 
 <sup>2</sup> Sie sind ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt, den zuständigen Behörden Wahrnehmungen zu melden, die auf ein Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen.
+
+<sup>2<sup>bis</sup></sup> Sie sind zu Meldungen für wissenschaftliche Untersuchungen gemäss § 7, insbesondere für die Erstellung und Führung des Krebsregisters, verpflichtet, sofern die betroffene Person der Weitergabe der Daten ausdrücklich zugestimmt hat.\*
 
 <sup>3</sup> Vorbehalten bleiben die spezialrechtlichen Meldepflichten.
 
@@ -228,6 +272,8 @@ beschliesst:
 <sup>1</sup> Die Bewilligung zur Berufsausübung als Psychotherapeut oder Psychotherapeutin wird Bewerbern und Bewerberinnen ohne Arztdiplom erteilt, die sich über ein abgeschlossenes Hochschulstudium in Psychologie einschliesslich Psychopathologie sowie eine abgeschlossene anerkannte Zusatzausbildung in Psychotherapie für Erwachsene oder Kinder und Jugendliche ausweisen können.
 
 <sup>2</sup> Der Regierungsrat regelt die ausnahmsweise Anerkennung einer von Absatz 1 abweichenden Grundausbildung sowie die weiteren Einzelheiten für die Bewilligungserteilung durch Verordnung.
+
+<sup>3</sup> Nach Inkrafttreten des Psychologieberufegesetzes wird die Bewilligung zur Berufsausübung als Psychotherapeut oder Psychotherapeutin Bewerberinnen und Bewerbern erteilt, welche die Voraussetzungen der Bundesgesetzgebung über die Psychologieberufe erfüllen.\*
 
 ## 4.4. Heilpraktiker und Heilpraktikerinnen, Homöopathen und Homöopathinnen
 
@@ -310,7 +356,7 @@ beschliesst:
 
 <sup>1</sup> Urteilsunfähigen oder unmündigen Personen dürfen keine Organe, Gewebe und Zellen entnommen werden.
 
-<sup>2</sup> Ausnahmen gemäss Artikel 13 Absatz 2 Buchstabe I des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen[^2] werden durch das Departement des Innern erteilt. Der Regierungsrat regelt das Verfahren auf dem Verordnungsweg.
+<sup>2</sup> Ausnahmen gemäss Artikel 13 Absatz 2 Buchstabe I des Bundesgesetzes über die Transplantation von Organen, Geweben und Zellen[^4] werden durch das Departement des Innern erteilt. Der Regierungsrat regelt das Verfahren auf dem Verordnungsweg.
 
 ###### § 37 7. Ablehnung durch den Patienten oder die Patientin, Patientenverfügung
 
@@ -395,6 +441,13 @@ beschliesst:
 ###### § 51<sup>bis</sup>\* d) Ethikkommission
 
 <sup>1</sup> Der Regierungsrat wählt eine kantonale Ethikkommission. Er kann die Ethikkommission eines anderen Kantons für zuständig erklären.
+
+###### § 51<sup>ter</sup>\* e) Visuelle Überwachung
+
+<sup>1</sup> Zur Sicherheit der Patienten und Patientinnen können Spitäler folgende Überwachungen durchführen:
+
+- a) auf den Intensivpflegestationen mit Echtzeitübertragung ohne Speicherung;
+- b) bei den Notfallzutritten mit Aufzeichnung und Speicherung bis zu 96 Stunden.
 
 ###### § 52 2. Besondere Bestimmungen für psychisch- und suchtkranke Personen a) Freiwilliger Klinikeintritt
 
@@ -483,9 +536,15 @@ beschliesst:
 
 <sup>1</sup> Soweit nicht besondere Strafbestimmungen anwendbar sind, wird mit Busse bestraft, wer vorsätzlich oder fahrlässig:\*
 
-- a) ohne behördliche Bewilligung einen medizinischen Beruf, einen anderen Beruf der Gesundheitspflege oder eine Heiltätigkeit ausübt oder sich dafür empfiehlt;
-- b) als Inhaber oder Inhaberin einer nach diesem Gesetz ausgestellten Bewilligung seine Befugnisse überschreitet oder gegen seine Berufspflichten verstösst;
-- c) sonstwie den gesundheitspolizeilichen Vorschriften dieses Gesetzes oder der darauf gestützten Vorschriften zuwiderhandelt.
+- a)\* ohne behördliche Bewilligung einen medizinischen Beruf oder einen anderen Beruf der Gesundheitspflege ausübt oder sich dafür empfiehlt;
+- b)\* als Inhaber oder Inhaberin einer nach diesem Gesetz ausgestellten Bewilligung seine oder ihre Befugnisse überschreitet;
+- c)\* als Inhaber oder Inhaberin einer nach diesem Gesetz ausgestellten Bewilligung gegen die Berufspflichten oder die Patientenrechte verstösst;
+- d)\* ohne behördliche Bewilligung einen nach diesem Gesetz bewilligungspflichtigen Betrieb betreibt oder sich dafür empfiehlt;
+- e)\* die Verkaufs-, Werbe- oder Sponsoringverbote für Tabakwaren gemäss § 6<sup>bis</sup> missachtet;
+- f)\* als Betreiber oder Betreiberin einer dem Rauchverbot unterliegenden Stätte oder als deren Besucher oder Besucherin gegen die Bestimmungen zum Schutz vor Passivrauchen verstösst;
+- g)\* die Zwangsmassnahmen gemäss § 60 missachtet.
+
+<sup>2</sup> Strafuntersuchungsbehörden und Gerichte haben die Strafentscheide gegen Bewilligungsinhaber und Bewilligungsinhaberinnen, welche die Berufsausübung bzw. die Voraussetzungen der Berufsausübung betreffen, dem für das Gesundheitswesen zuständigen Departement mitzuteilen.\*
 
 ###### § 64 2. Beschlagnahme
 
@@ -512,24 +571,24 @@ beschliesst:
 
 <sup>2</sup> Insbesondere werden aufgehoben:
 
-- a) das Gesetz über die Organisation des Sanitätswesens vom 30. Mai 1857;[^3]
-- b) das Gesetz über die öffentliche Gesundheitspflege und Lebensmittelpolizei vom 30. April 1882;[^4]
-- c) das Gesetz über die Tuberkulosebekämpfung vom 8. Juli 1951;[^5]
-- d) das Gesetz über das Hebammenwesen vom 13. Juni 1976;[^6]
-- e) der Volksbeschluss über die Gründung des Kantonsspitals Olten vom 16. Juni 1878 mit den seitherigen Änderungen;[^7]
-- f) der Kantonsratsbeschluss über die Festsetzung der Anzahl Direktionsmitglieder des Kantonsspitals Olten vom 11. September 1956;[^8]
-- g) der Kantonsratsbeschluss über die Vertretung der Frau in den Aufsichtskommissionen der kantonalen Anstalten vom 29. November 1949;[^9]
-- h) der Volksbeschluss über die Durchführung des klinischen Unterrichts an den Spitälern Olten und Solothurn vom 4. März 1973;[^10]
-- i) das Gesetz über die Errichtung einer kantonalen psychiatrischen Klinik vom 17. Juni 1855;[^11]
-- j) das Reglement über die Aufsichtskommission der Kantonalen Psychiatrischen Klinik, Kantonsratsbeschluss vom 30. Mai 1876 mit den seitherigen Änderungen;[^12]
-- k) der Kantonsratsbeschluss über die Organisation, Landwirtschaft, finanzielle Verhältnisse usw. der Heil- und Pflegeanstalt Rosegg vom 4. Dezember 1875;[^13]
-- l) der Kantonsratsbeschluss über die Beteiligung des Kantons an der Stiftung Solothurnische Heilstätte Allerheiligenberg vom 3. Dezember 1908;[^14]
-- m) der Kantonsratsbeschluss über die Errichtung eines kantonalen Pflegeheims im ehemaligen Kurhaus Fridau bei Egerkingen vom 29. März 1921;[^15]
-- n) der Volksbeschluss über Staatsbeiträge an den Betrieb von Schulen für Krankenpflege vom 7. Dezember 1969;[^16]
-- o) der Volksbeschluss über den Neubau einer Pflegerinnenschule mit Pflegestation in Olten vom 7. Juni 1970;[^17]
-- p) der Volksbeschluss über die Beteiligung des Kantons an der Errichtung einer Schwesternschule an der Kinderklinik des Kantonsspitals Luzern vom 7. Juni 1970;[^18]
-- q) der Volksbeschluss über den Beitrag an die Stiftung Schwesternschule Sarnen vom 6. Juni 1971;[^19]
-- r) der Volksbeschluss über den Beitrag an die Mehrkosten des Ausbaus der neuen Schwesternschule in Wilen/Sarnen vom 7. Dezember 1975.[^20]
+- a) das Gesetz über die Organisation des Sanitätswesens vom 30. Mai 1857;[^5]
+- b) das Gesetz über die öffentliche Gesundheitspflege und Lebensmittelpolizei vom 30. April 1882;[^6]
+- c) das Gesetz über die Tuberkulosebekämpfung vom 8. Juli 1951;[^7]
+- d) das Gesetz über das Hebammenwesen vom 13. Juni 1976;[^8]
+- e) der Volksbeschluss über die Gründung des Kantonsspitals Olten vom 16. Juni 1878 mit den seitherigen Änderungen;[^9]
+- f) der Kantonsratsbeschluss über die Festsetzung der Anzahl Direktionsmitglieder des Kantonsspitals Olten vom 11. September 1956;[^10]
+- g) der Kantonsratsbeschluss über die Vertretung der Frau in den Aufsichtskommissionen der kantonalen Anstalten vom 29. November 1949;[^11]
+- h) der Volksbeschluss über die Durchführung des klinischen Unterrichts an den Spitälern Olten und Solothurn vom 4. März 1973;[^12]
+- i) das Gesetz über die Errichtung einer kantonalen psychiatrischen Klinik vom 17. Juni 1855;[^13]
+- j) das Reglement über die Aufsichtskommission der Kantonalen Psychiatrischen Klinik, Kantonsratsbeschluss vom 30. Mai 1876 mit den seitherigen Änderungen;[^14]
+- k) der Kantonsratsbeschluss über die Organisation, Landwirtschaft, finanzielle Verhältnisse usw. der Heil- und Pflegeanstalt Rosegg vom 4. Dezember 1875;[^15]
+- l) der Kantonsratsbeschluss über die Beteiligung des Kantons an der Stiftung Solothurnische Heilstätte Allerheiligenberg vom 3. Dezember 1908;[^16]
+- m) der Kantonsratsbeschluss über die Errichtung eines kantonalen Pflegeheims im ehemaligen Kurhaus Fridau bei Egerkingen vom 29. März 1921;[^17]
+- n) der Volksbeschluss über Staatsbeiträge an den Betrieb von Schulen für Krankenpflege vom 7. Dezember 1969;[^18]
+- o) der Volksbeschluss über den Neubau einer Pflegerinnenschule mit Pflegestation in Olten vom 7. Juni 1970;[^19]
+- p) der Volksbeschluss über die Beteiligung des Kantons an der Errichtung einer Schwesternschule an der Kinderklinik des Kantonsspitals Luzern vom 7. Juni 1970;[^20]
+- q) der Volksbeschluss über den Beitrag an die Stiftung Schwesternschule Sarnen vom 6. Juni 1971;[^21]
+- r) der Volksbeschluss über den Beitrag an die Mehrkosten des Ausbaus der neuen Schwesternschule in Wilen/Sarnen vom 7. Dezember 1975.[^22]
 
 ###### § 67 5. Änderung bisherigen Rechts
 
@@ -543,7 +602,7 @@ beschliesst:
 
 ###### § 69 7. Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^21]
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.[^23]
 
 Die Referendumsfrist ist am 14. Mai 1999 unbenutzt abgelaufen.
 
@@ -576,6 +635,25 @@ GS 94, 739
 | 10.03.2010 | 01.01.2011 | § 41 Abs. 2 | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 63 Abs. 1 | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 64 Abs. 3 | geändert | - |
+| 09.11.2011 | 01.04.2012 | § 7 Abs. 2 | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 7 Abs. 3 | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 7 Abs. 4 | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 7 Abs. 5 | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | Titel 3<sup>bis</sup> | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 9<sup>bis</sup> | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 13 Abs. 1, b) | geändert | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 14<sup>bis</sup> | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 19 Abs. 2<sup>bis</sup> | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 26 Abs. 3 | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 51<sup>ter</sup> | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 63 Abs. 1, a) | geändert | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 63 Abs. 1, b) | geändert | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 63 Abs. 1, c) | geändert | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 63 Abs. 1, d) | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 63 Abs. 1, e) | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 63 Abs. 1, f) | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 63 Abs. 1, g) | eingefügt | GS 2011, 31 |
+| 09.11.2011 | 01.04.2012 | § 63 Abs. 2 | eingefügt | GS 2011, 31 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -583,12 +661,22 @@ GS 94, 739
 |---|---|---|---|---|
 | Erlass | 27.01.1999 | 01.01.2000 | Erstfassung | GS 94, 739 |
 | § 6<sup>bis</sup> | 26.11.2006 | 01.07.2007 | eingefügt | - |
+| § 7 Abs. 2 | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 7 Abs. 3 | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 7 Abs. 4 | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 7 Abs. 5 | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| Titel 3<sup>bis</sup> | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 9<sup>bis</sup> | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 13 Abs. 1, b) | 09.11.2011 | 01.04.2012 | geändert | GS 2011, 31 |
+| § 14<sup>bis</sup> | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
 | § 15 | 23.08.2005 | 01.04.2006 | totalrevidiert | - |
 | § 16 | 23.08.2005 | 01.04.2006 | aufgehoben | - |
 | § 18 | 23.08.2005 | 01.01.2006 | Sachüberschrift geändert | - |
 | § 18 Abs. 2 | 23.08.2005 | 01.01.2006 | geändert | - |
 | § 18 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 19 Abs. 2<sup>bis</sup> | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
 | § 23 Abs. 1 | 23.08.2005 | 01.01.2006 | geändert | - |
+| § 26 Abs. 3 | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
 | § 36<sup>bis</sup> | 26.11.2006 | 01.01.2007 | eingefügt | - |
 | § 41 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 42 Abs. 1, b) | 26.11.2006 | 01.01.2007 | geändert | - |
@@ -597,28 +685,39 @@ GS 94, 739
 | § 46 | 12.05.2004 | 01.01.2006 | aufgehoben | - |
 | § 47 | 12.05.2004 | 01.01.2006 | aufgehoben | - |
 | § 51<sup>bis</sup> | 26.11.2006 | 01.01.2007 | eingefügt | - |
+| § 51<sup>ter</sup> | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
 | § 63 Abs. 1 | 10.03.2010 | 01.01.2011 | geändert | - |
+| § 63 Abs. 1, a) | 09.11.2011 | 01.04.2012 | geändert | GS 2011, 31 |
+| § 63 Abs. 1, b) | 09.11.2011 | 01.04.2012 | geändert | GS 2011, 31 |
+| § 63 Abs. 1, c) | 09.11.2011 | 01.04.2012 | geändert | GS 2011, 31 |
+| § 63 Abs. 1, d) | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 63 Abs. 1, e) | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 63 Abs. 1, f) | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 63 Abs. 1, g) | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
+| § 63 Abs. 2 | 09.11.2011 | 01.04.2012 | eingefügt | GS 2011, 31 |
 | § 64 Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 65 Abs. 3 | 26.11.2006 | 01.01.2007 | eingefügt | - |
 
 [^1]: BGS 111.1.
-[^2]: SR 810.21.
-[^3]: BGS 811.11.
-[^4]: BGS 815.111.
-[^5]: BGS 816.121.
-[^6]: BGS 811.31.
-[^7]: BGS 817.311.
-[^8]: GS 80, 115.
-[^9]: GS 78, 60.
-[^10]: BGS 811.212.
-[^11]: BGS 817.321.
-[^12]: GS 58, 36.
-[^13]: GS 57, 406.
-[^14]: GS 64, 379.
-[^15]: BGS 817.331.
-[^16]: BGS 811.412.
-[^17]: GS 85, 153.
-[^18]: GS 85, 154.
-[^19]: GS 85, 571.
-[^20]: GS 86, 736.
-[^21]: Aufgrund der geänderten Bestimmungen über das obligatorische Gesetzesrefendum (Art. 35 und 36 der Kantonsverfassung in der Fassung vom 29. November 1998) unterliegt das Gesetz lediglich dem fakultativen Referendum.
+[^2]: BGS 811.11.
+[^3]: BGS 831.1.
+[^4]: SR 810.21.
+[^5]: BGS 811.11.
+[^6]: BGS 815.111.
+[^7]: BGS 816.121.
+[^8]: BGS 811.31.
+[^9]: BGS 817.311.
+[^10]: GS 80, 115.
+[^11]: GS 78, 60.
+[^12]: BGS 811.212.
+[^13]: BGS 817.321.
+[^14]: GS 58, 36.
+[^15]: GS 57, 406.
+[^16]: GS 64, 379.
+[^17]: BGS 817.331.
+[^18]: BGS 811.412.
+[^19]: GS 85, 153.
+[^20]: GS 85, 154.
+[^21]: GS 85, 571.
+[^22]: GS 86, 736.
+[^23]: Aufgrund der geänderten Bestimmungen über das obligatorische Gesetzesrefendum (Art. 35 und 36 der Kantonsverfassung in der Fassung vom 29. November 1998) unterliegt das Gesetz lediglich dem fakultativen Referendum.
