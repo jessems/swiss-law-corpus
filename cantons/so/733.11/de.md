@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "733.11"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2011-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/733.11/versions/3806/show_as_json"
+version: "2012-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/733.11/versions/3921/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15543"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über den Strassenverkehr
 
-Vom 03.03.1978 (Stand 01.07.2011)
+Vom 03.03.1978 (Stand 01.04.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -118,24 +118,22 @@ beschliesst:
 
 # 3. Massnahmen gegenüber Fahrzeugführern
 
-###### § 8 Abteilung Administrativmassnahmen im Strassenverkehr
+###### § 8 Administrativmassnahmen im Strassenverkehr\*
 
-<sup>1</sup> Die Abteilung Administrativmassnahmen im Strassenverkehr[^18] ist zuständig zum Erlass von Administrativmassnahmen, insbesondere:
+<sup>1</sup> Das Departement des Innern ist zuständig zum Erlass von Administrativmassnahmen.\*
 
-- a) Verwarnung;
-- b) Verweigerung und Entzug des Lernfahrausweises; bestandene Theorieprüfungen verfallen nach 2 Jahren und müssen nach Ablauf dieser Frist wiederholt werden;
-- c)\* provisorischer Entzug des Führerausweises nach Artikel 35 Absatz 3 VZV;
-- d) die Aberkennung ausländischer Führerausweise;
-- e) Entzug des Führerausweises für Motorfahrräder beziehungsweise Verbot des Führens eines Motorfahrrades;
-- f) Verbot des Führens von Motorfahrzeugen, für die ein Führerausweis nicht erforderlich ist;
-- g) Verbot des Radfahrens oder des Führens von Tierfuhrwerken;
-- h) Anordnung einer verkehrspsychologischen Eignungsuntersuchung, soweit nicht gleichzeitig der Entzug des Führerausweises verfügt wird;
-- i) Anordnung einer neuen Führerprüfung oder einer Kontrollfahrt im Sinne einer selbständigen Massnahme;
-- k)\* Aufgebot zum Verkehrsunterricht.
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
+- e)\* …
+- f)\* …
+- g)\* …
+- h)\* …
+- i)\* …
+- k)\* …
 
-###### § 9\* Departement des Innern\*
-
-<sup>1</sup> Das Departement des Innern ist zuständig für den Entzug des Führerausweises.
+###### § 9\* …\*
 
 # 4. Erlass von Verkehrsmassnahmen
 
@@ -184,7 +182,7 @@ beschliesst:
 
 ###### § 13 Grundsatz
 
-<sup>1</sup> Der Vollzug des Bundesgesetzes über Ordnungsbussen im Strassenverkehr vom 24. Juni 1970[^19] und der Verordnung des Bundesrates über Ordnungsbussen im Strassenverkehr vom 22. März 1972[^20] obliegt der Kantonspolizei und den Polizeikorps der Städte Grenchen, Olten und Solothurn.
+<sup>1</sup> Der Vollzug des Bundesgesetzes über Ordnungsbussen im Strassenverkehr vom 24. Juni 1970[^18] und der Verordnung des Bundesrates über Ordnungsbussen im Strassenverkehr vom 22. März 1972[^19] obliegt der Kantonspolizei und den Polizeikorps der Städte Grenchen, Olten und Solothurn.
 
 ###### § 14 Zuständige Polizeiorgane
 
@@ -262,7 +260,7 @@ beschliesst:
 
 ###### § 31 Ausnahmen
 
-<sup>1</sup> Vom Verbot nach § 30 sind ausgenommen:[^21]
+<sup>1</sup> Vom Verbot nach § 30 sind ausgenommen:[^20]
 
 - a) Die Verwendung von Motorfahrzeugen für:
   -  Armee, Zivilschutz, Organe der Gesamtverteidigung und der Katastrophenhilfe;
@@ -295,7 +293,7 @@ beschliesst:
 
 ###### § 34\* Schüler-Radfahrerprüfungen
 
-<sup>1</sup> Alle radfahrenden Kinder des vierten Volksschuljahres haben eine theoretische und eine praktische Radfahrerprüfung abzulegen. Der Zeitpunkt wird vom Departement für Bildung und Kultur[^22] festgelegt.
+<sup>1</sup> Alle radfahrenden Kinder des vierten Volksschuljahres haben eine theoretische und eine praktische Radfahrerprüfung abzulegen. Der Zeitpunkt wird vom Departement für Bildung und Kultur[^21] festgelegt.
 
 <sup>2</sup> Kinder, welche die Prüfung nicht bestehen oder sie nicht absolvieren, haben im fünften Volksschuljahr eine Prüfung abzulegen.
 
@@ -315,9 +313,9 @@ beschliesst:
 
 ###### § 38 Rechtsmittel
 
-<sup>1</sup> Verfügungen der Motorfahrzeugkontrolle, der Kantonspolizei und der Abteilung Administrativmassnahmen im Strassenverkehr[^23] können innert 10 Tagen mit Beschwerde an das Departement des Innern weitergezogen werden.
+<sup>1</sup> Verfügungen der Motorfahrzeugkontrolle, der Kantonspolizei und der Abteilung Administrativmassnahmen im Strassenverkehr[^22] können innert 10 Tagen mit Beschwerde an das Departement des Innern weitergezogen werden.
 
-<sup>2</sup> Verfügungen der Departemente können innert 10 Tagen durch Beschwerde an das Verwaltungsgericht weitergezogen werden. Bei Verfügungen des Bau- und Justizdepartementes bleibt § 50 Absatz 2 litera d des Gesetzes über die Gerichtsorganisation vom 13. März 1977[^24] vorbehalten.
+<sup>2</sup> Verfügungen der Departemente können innert 10 Tagen durch Beschwerde an das Verwaltungsgericht weitergezogen werden. Bei Verfügungen des Bau- und Justizdepartementes bleibt § 50 Absatz 2 litera d des Gesetzes über die Gerichtsorganisation vom 13. März 1977[^23] vorbehalten.
 
 ###### § 39 Aufhebung bisherigen Rechts
 
@@ -325,14 +323,14 @@ beschliesst:
 
 <sup>2</sup> Insbesondere werden aufgehoben:
 
-- a) die Verordnung über den Motorfahrzeug- und Fahrradverkehr vom 19. Juni 1933[^25];
-- b) die Verordnung über die Zuständigkeit und das Verfahren für den Erlass von Verkehrsmassnahmen vom 1. März 1974[^26];
-- c) die Verordnung zum Bundesgesetz vom 24. Juni 1970 und zur Verordnung vom 22. März 1972 über Ordnungsbussen im Strassenverkehr vom 14. November 1972[^27];
-- d) die Verordnung über den Schutz des Strassenverkehrs vom 31. Januar 1958[^28];
-- e) die Verordnung über die Verwendung von Raupenfahrzeugen vom 10. November 1972[^29];
-- f) die Verordnung des Bundesrates über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer vom 5. Oktober 1962 und vom 17. Januar 1964[^30];
-- g) die Verordnung über die Schüler-Radfahrerprüfungen im Kanton Solothurn vom 16. Februar 1954[^31];
-- h) § 7 Absätze 2–6 der Verordnung über die Beschränkung der Aussen- und Strassenreklame vom 14. Oktober 1954[^32].
+- a) die Verordnung über den Motorfahrzeug- und Fahrradverkehr vom 19. Juni 1933[^24];
+- b) die Verordnung über die Zuständigkeit und das Verfahren für den Erlass von Verkehrsmassnahmen vom 1. März 1974[^25];
+- c) die Verordnung zum Bundesgesetz vom 24. Juni 1970 und zur Verordnung vom 22. März 1972 über Ordnungsbussen im Strassenverkehr vom 14. November 1972[^26];
+- d) die Verordnung über den Schutz des Strassenverkehrs vom 31. Januar 1958[^27];
+- e) die Verordnung über die Verwendung von Raupenfahrzeugen vom 10. November 1972[^28];
+- f) die Verordnung des Bundesrates über die Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer vom 5. Oktober 1962 und vom 17. Januar 1964[^29];
+- g) die Verordnung über die Schüler-Radfahrerprüfungen im Kanton Solothurn vom 16. Februar 1954[^30];
+- h) § 7 Absätze 2–6 der Verordnung über die Beschränkung der Aussen- und Strassenreklame vom 14. Oktober 1954[^31].
 
 ###### § 40 Genehmigung durch den Kantonsrat
 
@@ -406,6 +404,19 @@ GS 87, 458
 | 05.04.2011 | 01.07.2011 | § 10 Abs. 5 | geändert | GS 2011,12 |
 | 05.04.2011 | 01.07.2011 | § 11 Abs. 1 | geändert | GS 2011,12 |
 | 05.04.2011 | 01.07.2011 | § 12 Abs. 1, a) | geändert | GS 2011,12 |
+| 13.12.2011 | 01.04.2012 | § 8 | Sachüberschrift geändert | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 8 Abs. 1 | geändert | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 8 Abs. 1, a) | aufgehoben | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 8 Abs. 1, b) | aufgehoben | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 8 Abs. 1, c) | aufgehoben | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 8 Abs. 1, d) | aufgehoben | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 8 Abs. 1, e) | aufgehoben | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 8 Abs. 1, f) | aufgehoben | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 8 Abs. 1, g) | aufgehoben | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 8 Abs. 1, h) | aufgehoben | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 8 Abs. 1, i) | aufgehoben | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 8 Abs. 1, k) | aufgehoben | GS 2011,66 |
+| 13.12.2011 | 01.04.2012 | § 9 | aufgehoben | GS 2011,66 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -428,10 +439,23 @@ GS 87, 458
 | § 6 Abs. 1, l) | 08.03.1994 | 01.07.1994 | geändert | - |
 | § 7 Abs. 1, e) | 08.09.1987 | 01.01.1988 | geändert | - |
 | § 7 Abs. 1, w) | 06.05.1986 | 15.05.1986 | geändert | - |
+| § 8 | 13.12.2011 | 01.04.2012 | Sachüberschrift geändert | GS 2011,66 |
+| § 8 Abs. 1 | 13.12.2011 | 01.04.2012 | geändert | GS 2011,66 |
+| § 8 Abs. 1, a) | 13.12.2011 | 01.04.2012 | aufgehoben | GS 2011,66 |
+| § 8 Abs. 1, b) | 13.12.2011 | 01.04.2012 | aufgehoben | GS 2011,66 |
 | § 8 Abs. 1, c) | 06.05.1986 | 15.05.1986 | geändert | - |
+| § 8 Abs. 1, c) | 13.12.2011 | 01.04.2012 | aufgehoben | GS 2011,66 |
+| § 8 Abs. 1, d) | 13.12.2011 | 01.04.2012 | aufgehoben | GS 2011,66 |
+| § 8 Abs. 1, e) | 13.12.2011 | 01.04.2012 | aufgehoben | GS 2011,66 |
+| § 8 Abs. 1, f) | 13.12.2011 | 01.04.2012 | aufgehoben | GS 2011,66 |
+| § 8 Abs. 1, g) | 13.12.2011 | 01.04.2012 | aufgehoben | GS 2011,66 |
+| § 8 Abs. 1, h) | 13.12.2011 | 01.04.2012 | aufgehoben | GS 2011,66 |
+| § 8 Abs. 1, i) | 13.12.2011 | 01.04.2012 | aufgehoben | GS 2011,66 |
 | § 8 Abs. 1, k) | 28.09.1993 | 01.01.1994 | geändert | - |
+| § 8 Abs. 1, k) | 13.12.2011 | 01.04.2012 | aufgehoben | GS 2011,66 |
 | § 9 | 28.09.1993 | 01.01.1994 | totalrevidiert | - |
 | § 9 | 02.07.1996 | 27.09.1996 | Sachüberschrift geändert | - |
+| § 9 | 13.12.2011 | 01.04.2012 | aufgehoben | GS 2011,66 |
 | § 10 Abs. 1 | 08.03.1994 | 01.07.1994 | geändert | - |
 | § 10 Abs. 1 | 05.04.2011 | 01.07.2011 | geändert | GS 2011,12 |
 | § 10 Abs. 2 | 06.05.1986 | 15.05.1986 | geändert | - |
@@ -479,18 +503,17 @@ GS 87, 458
 [^15]: SR 741.31.
 [^16]: SR 741.41.
 [^17]: SR 822.22.
-[^18]: Fassung vom 6. Mai 1986.
-[^19]: SR 741.03.
-[^20]: SR 741.031.
-[^21]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-[^22]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
-[^23]: Fassung vom 6. Mai 1986; GS 90, 433.
-[^24]: BGS 125.12.
-[^25]: GS 72, 609.
-[^26]: GS 86, 314.
-[^27]: GS 85, 1065.
-[^28]: GS 81, 8.
-[^29]: GS 85,1051.
-[^30]: GS 83, 5.
-[^31]: GS 79,182.
-[^32]: GS 79, 228.
+[^18]: SR 741.03.
+[^19]: SR 741.031.
+[^20]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^21]: Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
+[^22]: Fassung vom 6. Mai 1986; GS 90, 433.
+[^23]: BGS 125.12.
+[^24]: GS 72, 609.
+[^25]: GS 86, 314.
+[^26]: GS 85, 1065.
+[^27]: GS 81, 8.
+[^28]: GS 85,1051.
+[^29]: GS 83, 5.
+[^30]: GS 79,182.
+[^31]: GS 79, 228.
