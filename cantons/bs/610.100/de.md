@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "610.100"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2010-07-25"
-source: "https://www.lexfind.ch/tolv/11714/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/11715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3007"
 format: "pdf"
 ---
@@ -15,607 +15,914 @@ Finanzhaushaltgesetz
 
 Gesetz über den kantonalen Finanzhaushalt
 (Finanzhaushaltgesetz)
-Vom 16. April 1997
-Der Grosse Rat des Kantons Basel-Stadt, gestützt auf § 39 lit. d
-und e, § 40, § 47 sowie § 48 der Kantonsverfassung vom 2. Dezember
-18891), erlässt auf Antrag seiner Kommission folgendes Gesetz:
+Vom 14. März 2012 (Stand 1. April 2012)
+Der Grosse Rat des Kantons Basel-Stadt,
+nach Einsichtnahme in den Ratschlag des Regierungsrates Nr.
+11.1273.01 vom 20. September 2011 sowie in den Bericht der Finanz kommission Nr. 11.1273.02 vom 9. Februar 2012,
+beschliesst:
 
-I. Geltungsbereich und Grundsätze
+I. Allgemeine Bestimmungen
+§ 1.
+
+Gegenstand
+
+Dieses Gesetz regelt die Führung des kantonalen Finanzhaushaltes,
+insbesondere die finanzielle Steuerung, die Ausgabenkompetenzen
+sowie die Rechnungslegung.
+1
+
+§ 2.
+
 Geltungsbereich
-§ 1. Dieses Gesetz regelt die Führung des Finanzhaushaltes, insbesondere die Grundsätze des Rechnungswesens, die Finanzplanung,
-Budget und Staatsrechnung, die Ausgaben- und Vollzugskompetenzen
-sowie die Organisation und die Aufgaben der Finanzkontrolle.
-2
+
 Es gilt für die kantonalen Behörden und die Verwaltung einschliesslich deren unselbständigen öffentlich-rechtlichen Anstalten und der
 Gerichte. Vorbehalten bleiben anderslautende gesetzliche Bestimmungen.
+1
+
+§ 3.
+
 Grundsätze der Haushaltführung
-§ 2. Die Haushaltführung richtet sich nach den Grundsätzen der
-Gesetzmässigkeit, des Haushaltgleichgewichts, der Sparsamkeit und
-Dringlichkeit, der Wirtschaftlichkeit, der Verursacherfinanzierung und
-der Vorteilsabgeltung.
-Gesetzmässigkeit der Ausgaben
-§ 3. Jede Ausgabe bedarf einer rechtlichen Grundlage.
-Eine rechtliche Grundlage liegt vor, wenn die Ausgabe unmittelbar
-oder voraussehbar auf einem gültigen Rechtssatz oder auf einem vom
-zuständigen Organ gefassten Beschluss oder Entscheid beruht.
+
+Die Haushaltführung richtet sich nach den Grundsätzen der Gesetzmässigkeit, des Haushaltgleichgewichts, der Notwendigkeit, Tragbarkeit und Dringlichkeit, der Wirtschaftlichkeit, der Verursacherfinanzierung, der Vorteilsabgeltung und der ordnungsgemässen Rechnungslegung.
+1
+
+§ 4.
+
+Haushaltgleichgewicht
+
+Die Nettoschuldenquote des Kantons, definiert als Nettoschuld gemäss Jahresrechnung des Kantons relativ zum Bruttoinlandprodukt
+der Schweiz, darf nicht mehr als 6,5 Promille betragen.
 2
-
-1)
-
-Diese Verfassung ist aufgehoben. Massgebend ist jetzt die Verfassung des Kantons Basel-Stadt vom 23. 3. 2005 (SG 111.100).
+Liegt die Nettoschuldenquote im Vorjahr über dem zulässigen Wert
+gemäss Abs. 1, darf die Budgetvorgabe für das Folgejahr für das
+betriebliche Ergebnis vor Abschreibungen und ohne nicht zweckgebundenen Aufwand und Ertrag gegenüber der Budgetvorgabe für das
+laufende Jahr um höchstens die Novemberteuerung des laufenden
+Jahres wachsen. Ist für das laufende Jahr keine Budgetvorgabe festgelegt, bildet das Budget des laufenden Jahres den Ausgangspunkt für
+die Budgetvorgabe des Folgejahres.
+1
 
 1
-1. 10. 2010 85
 
 610.100
 
 Finanzordnung
 
-Haushaltführung2)
-§ 4.2) Die Nettoschuldenquote des Kantons, definiert als Nettoschuld
-des Kantons relativ zum Bruttoinlandprodukt der Schweiz, darf nicht
-mehr als 6,5 Promille betragen.
-2
 Liegt die Nettoschuldenquote im Vorjahr über dem zulässigen Wert
-gemäss Abs. 1, darf die Budgetvorgabe für das Folgejahr für den Ordentlichen Nettoaufwand gegenüber der Budgetvorgabe für das laufende Jahr um höchstens die Novemberteuerung des laufenden Jahres
-wachsen. Ist für das laufende Jahr keine Budgetvorgabe festgelegt, bildet das Budget des laufenden Jahres den Ausgangspunkt für die Budgetvorgabe des Folgejahres.
+gemäss Abs. 1, darf der Grosse Rat bei der Beschlussfassung zum
+Budget die Budgetvorgabe gemäss Abs. 2 nur mit einer Mehrheit von
+zwei Dritteln der Stimmen überschreiten. Wird diese Mehrheit nicht
+erreicht, legt der Regierungsrat bis zur nächsten Sitzung des Grossen
+Rates ein neues Budget vor, das die Budgetvorgabe gemäss Abs. 2
+einhält.
 3
-Liegt die Nettoschuldenquote im Vorjahr über dem zulässigen Wert
-gemäss Abs. 1, darf der Grosse Rat bei der Beschlussfassung zum Budget die Budgetvorgabe gemäss Abs. 2 nur mit einer Mehrheit von zwei
-Dritteln der Stimmen überschreiten. Wird diese Mehrheit nicht erreicht, legt der Regierungsrat bis zur nächsten Sitzung des Grossen
-Rats ein neues Budget vor, das die Budgetvorgabe gemäss Abs. 2 einhält.
-4
-Der Regierungsrat sorgt dafür, dass das Ergebnis der Verwaltungsrechnung im Gesamten nicht schlechter ausfällt als das Budget.
-Sparsamkeit, Dringlichkeit
-§ 5. Ausgaben sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen. Sie sind in der Reihenfolge ihrer Dringlichkeit zu tätigen.
+
+§ 5.
+
 Wirtschaftlichkeit
-§ 6. Für jedes Vorhaben ist die wirtschaftlich günstigste Lösung mit
-dem besten Verhältnis zwischen Kosten und Nutzen zu wählen.
+
+Für jedes Vorhaben ist die wirtschaftlich günstigste Lösung mit dem
+besten Verhältnis zwischen Kosten und Nutzen zu wählen.
+1
+
+§ 6.
+
 Verursacherfinanzierung und Vorteilsabgeltung
-§ 7. Die Verursacher besonderer Vorkehren oder Aufwendungen
-und die Nutzniesser besonderer Leistungen des Staates haben in der
-Regel die zumutbaren Kosten zu tragen.
+
+Die Verursacher besonderer Vorkehren oder Aufwände und die
+Nutzniesser besonderer Leistungen des Staates haben in der Regel
+die zumutbaren Kosten zu tragen.
 2
 Für besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind zumutbare Beiträge zu erheben.
+1
 
-2)
+§ 7.
 
+Generelle Aufgabenüberprüfung
+
+Der Regierungsrat überprüft die kantonalen Tätigkeiten periodisch,
+mindestens ein Mal pro Legislaturperiode, auf ihre staatliche Notwendigkeit, ihre Wirksamkeit und die Effizienz ihrer Erbringung sowie
+auf die Tragbarkeit ihrer finanziellen Auswirkungen.
 2
-
-§ 4: Titel und Abs. 2–4 in der Fassung des GRB vom 7. 12. 2005 (wirksam seit 9.
-7. 2006; Ratschlag Nr. 03.0155.01 [9220], Kommissionsbericht Nr. 03.0155.02);
-Abs. 1 in der Fassung des GRB vom 10. 6. 2010 (wirksam seit 25. 7. 2010, Geschäftsnummer 10.0544).
-
-Finanzhaushaltgesetz
-
-610.100
-
-II. Grundsätze und Aufbau des Rechnungswesens
-Grundsätze
-§ 8. Die Rechnungsführung vermittelt eine klare, vollständige und
-wahrheitsgetreue Übersicht über den Finanzhaushalt, das Vermögen
-und die Schulden.
-2
-In der Berichterstattung werden dargestellt:
-– Die Finanzplanung, einschliesslich der Investitionsplanung,
-– das Budget,
-– die Bestandesrechnung,
-– die Verwaltungsrechnung, bestehend aus einer laufenden Rechnung
-und einer Investitionsrechnung. Zusätzlich können Einnahmen und
-Ausgaben in einer Finanzrechnung ausgewiesen werden.
-– die Finanzstatistik.
+Er kann dabei Schwerpunkte vornehmen und orientiert sich an Vergleichsgrössen ausserhalb der kantonalen Verwaltung.
 3
-Für die Rechnungsführung gelten die kaufmännischen Grundsätze
-der Jährlichkeit, Vollständigkeit, Klarheit, Genauigkeit, Wahrheit,
-Bruttoverbuchung sowie der qualitativen, quantitativen und der zeitlichen Bindung der im Budget eingestellten Beträge.
-Bestandesrechnung
-§ 9. Die Bestandesrechnung enthält die Vermögenswerte und Verpflichtungen sowie das Eigenkapital oder den Bilanzfehlbetrag.
+Der Regierungsrat unterbreitet dem Grossen Rat das Ergebnis der
+Prüfung zur Kenntnisnahme und veranlasst gegebenenfalls das Erforderliche.
+1
+
+§ 8.
+
+Vorprüfung von Vorlagen auf finanzielle Auswirkungen
+
+Das zuständige Departement überprüft zuhanden des Regierungsrates die Vorlagen für Verfassungsänderungen, Gesetze, Beschlüsse
+und Verträge vor der Beschlussfassung durch den Regierungsrat oder
+den Grossen Rat auf ihre finanzielle und wirtschaftliche Tragweite.
 2
-Die Bilanz gibt Aufschluss über den Stand der Bestandesrechnung
-per Ende eines Kalenderjahres.
-Aktiven
-§ 10. Die Aktiven setzen sich zusammen aus dem Finanz- und Verwaltungsvermögen sowie dem allfälligen Bilanzfehlbetrag.
-2
-Das Finanzvermögen besteht aus jenen Vermögenswerten, die nicht
-dem Verwaltungsvermögen zugeordnet sind und nicht direkt der Erfüllung einer bestimmten Staatsaufgabe dienen und die ohne Beeinträchtigung einer dem Staat übertragenen Aufgabe erworben, veräussert
-oder umgelagert werden können.
+Es hat darauf zu achten, dass die Grundsätze der Haushaltführung
+eingehalten sind.
 3
-Das Verwaltungsvermögen umfasst jene Vermögenswerte, die unmittelbar zur Erfüllung öffentlich-rechtlich festgelegter Verwaltungsaufgaben auf längere Zeit dienen. Es sind dies insbesondere Sachanlagen, Darlehen sowie Wertschriften und Beteiligungen an privatrechtlichen Unternehmungen, wenn damit eine dauernde Einflussnahme im
-unmittelbaren kantonalen Interesse verbunden ist.
-4
-Vermögenswerte des Verwaltungsvermögens, die zur Erfüllung öffentlicher Aufgaben dauernd nicht mehr benötigt werden, sind in das
-Finanzvermögen zu übertragen.
-5
-Der Bilanzfehlbetrag besteht aus jenem Teil der Verpflichtungen, der
-die Vermögenswerte übersteigt.
+In Berichten an den Grossen Rat muss ein Hinweis auf die Einholung der Stellungnahme des zuständigen Departementes aufgenommen werden.
+1
 
-3
-1. 10. 2010 85
+II. Steuerung des Finanzhaushalts
+§ 9.
+1
 
-610.100
-
-Finanzordnung
-
-Passiven
-§ 11. Die Passiven setzen sich zusammen aus dem Fremdkapital, einschliesslich den Rückstellungen, und dem allfälligen Eigenkapital.
-2
-Das Fremdkapital umfasst sämtliche Verpflichtungen, die kurz- und
-langfristigen Schulden, die Rückstellungen sowie die Zweckvermögen,
-welche aus öffentlichen Mitteln gebildet wurden.
-3
-Rückstellungen werden zum Ausgleich drohender Verluste oder besonderer Risiken gebildet. Sie werden aufrechterhalten, soweit dies für
-die wahrheitsgetreue Rechnungsablage erforderlich ist. Der Regierungsrat bestimmt das Nähere auf dem Verordnungsweg.
-4
-Das Eigenkapital besteht aus jenem Teil des Vermögens, der die
-Summe aller Verpflichtungen und Rückstellungen übersteigt.
-Bewertungsgrundsätze
-§ 12.3) Die Aktiven und Passiven werden grundsätzlich nach den allgemein anerkannten kaufmännischen Grundsätzen bilanziert.
-2
-Sachgüter im Verwaltungsvermögen sind zu den Anschaffungs- oder
-den Herstellungskosten zu bilanzieren, unter Abzug der notwendigen
-Abschreibungen.
-3
-Darlehen und Beteiligungen im Verwaltungsvermögen sind zu den
-Anschaffungskosten zu bilanzieren, unter Abzug der notwendigen
-Wertberichtigungen. Beteiligungen im Verwaltungsvermögen mit
-Kurswert dürfen insgesamt höchstens zum Durchschnittskurs des letzten Monats vor dem Bilanzstichtag bilanziert werden.
-4
-Sachanlagen im Finanzvermögen dürfen nach dem Grundsatz der
-Einzelbewertung höchstens zu aktuellen Werten bilanziert werden. Solange die aktuellen Werte die Anschaffungs- oder Herstellungskosten
-übersteigen, sind die Wertberichtigungen erfolgsneutral zu behandeln.
-5
-Wertschriften im Finanzvermögen mit Kurswert dürfen höchstens
-zum Durchschnittskurs des letzten Monats vor dem Bilanzstichtag bilanziert werden.
-6
-Die Veräusserung von Vermögenswerten an Dritte erfolgt in der
-Regel zum Verkehrswert. Für die Zuständigkeit gelten die allgemeinen
-Kompetenzvorschriften.
-7
-Der Regierungsrat erlässt nähere Vorschriften über die Bilanzierung, Bewertung und Inventarisierung, wobei er bestimmte Gruppen
-von Vermögenswerten ausnehmen kann.
-
-3)
-
-4
-
-§ 12 Abs. 1 und 2 ersetzt durch Abs. 1 bis 5 in der Fassung des GRB vom 7. 12.
-2005 (wirksam seit 9. 7. 2006; Ratschlag Nr. 03.0155.01 [9220], Kommissionsbericht Nr. 03.0155.02); dadurch wurden die Abs. 3 und 4 zu Abs. 6 und 7.
-
-Finanzhaushaltgesetz
-
-610.100
-
-Unselbständige Zweckvermögen
-§ 13. Ausgeschiedene Vermögen, die dem Kanton von Dritten mit
-besonderer Zweckbindung und mit bestimmten Auflagen (Fonds, Legate, Stiftungen) zugewendet werden, werden in der Bestandesrechnung separat ausgewiesen. Die Ausgaben und Einnahmen sind in der
-Verwaltungsrechnung nicht enthalten.
-2
-Der Regierungsrat verwaltet die Zweckvermögen und verfügt darüber im Rahmen der Zweckbestimmung und der Auflagen, sofern
-nicht ausdrücklich eine andere Zuständigkeit vorgesehen ist.
-3
-Die Bildung von Zweckvermögen aus öffentlichen Mitteln bedarf
-ausdrücklich der Grundlage in einem Gesetz oder einem gleichgestellten Beschluss.
-Laufende Rechnung und Investitionsrechnung
-§ 14. Die laufende Rechnung enthält den Aufwand und Ertrag eines
-Rechnungsjahres. Der Saldo verändert das Eigenkapital oder den Bilanzfehlbetrag.
-2
-Die Investitionsrechnung enthält jene Ausgaben und Einnahmen
-eines Rechnungsjahres, die Vermögenswerte mit mehrjähriger Nutzung schaffen.
-3
-Die Investitionsrechnung weist die Brutto- und Nettoinvestition aus.
-4
-Die Selbstfinanzierung und der Finanzierungssaldo sind auszuweisen.
-Abschreibungen
-§ 15. Die Vermögenswerte des Verwaltungsvermögens sind unter
-Berücksichtigung der Nutzungsdauer und des optimalen Ersatzzeitpunktes abzuschreiben.
-2
-Die Abschreibung erfolgt auf dem Restbuchwert, der Bodenwert
-wird nicht abgeschrieben.
-3
-Der Regierungsrat legt die Abschreibungsmethode und die Abschreibungssätze auf dem Verordnungsweg fest.
-Interne Verrechnungen
-§ 16. Interne Verrechnungen sind Gutschriften und Belastungen zwischen Dienststellen. Sie sind nur dann vorzunehmen, wenn sie für die
-Rechnungstellung gegenüber Dritten, für die Sicherstellung der wirtschaftlichen Aufgabenerfüllung oder für die Vergleichbarkeit von
-Rechnungen erforderlich sind.
-2
-Die übrigen Verrechnungen, welche zum ausschliesslichen Zweck
-der Kosten- und Leistungsabgrenzung vorgenommen werden, sind nur
-in der Kostenrechnung zu berücksichtigen.
-
-5
-1. 10. 2010 85
-
-610.100
-
-Finanzordnung
-
-Kostenrechnung
-§ 17. Zur Ermittlung von Kosten je Verwaltungseinheit oder Staatsaufgabe wird eine gesamtstaatliche Basiskostenrechnung geführt.
-2
-Sofern es zur Ermittlung der Kosten für die Leistungserbringung
-oder Aufgabenerfüllung erforderlich ist, decken die Verwaltungseinheiten ihre innerbetrieblichen Informationsbedürfnisse durch den Aufbau einer individuellen Kostenrechnung.
-
-III. Finanzplanung, Budget und Staatsrechnung
 Finanzplan
-§ 18. Der Regierungsrat erstellt periodisch einen Finanzplan.
+
+Der Regierungsrat erstellt jährlich einen Finanzplan.
+
+2
+
+Finanzhaushaltgesetz
+
+610.100
+
 Der Finanzplan enthält insbesondere:
-a) einen Überblick über die voraussichtliche Entwicklung der Ausgaben und Einnahmen;
-b) eine detaillierte Übersicht über die Investitionen und Investitionsbeiträge;
-c) eine Schätzung des Finanzbedarfes und einen Überblick über die
-Entwicklung der Schulden.
+a)
+einen Überblick über die voraussichtliche Entwicklung der
+Aufwände und Erträge der Erfolgsrechnung;
+b)
+eine Übersicht über die Investitionen und Investitionsbeiträge;
+c)
+eine Schätzung des Finanzbedarfes und einen Überblick über
+die Entwicklung der Schulden;
+d)
+eine Darlegung der Entwicklung der Finanzkennzahlen;
+e)
+eine Übersicht über die Entwicklung der Aufgabengebiete
+pro Departement.
 3
 Der Regierungsrat leitet den Finanzplan dem Grossen Rat zur
 Kenntnis zu.
 2
 
-Budget
-§ 19. Das jährliche Budget enthält die geschätzten Einnahmen und
-Erträge sowie die voraussehbaren Ausgaben und Aufwendungen mit
-spezieller Zweckbezeichnung. Sie können als Einzel- oder Sammelposten aufgenommen und als Objekt-, Rahmen- oder Globalkredit eingestellt werden.
-2
-Globalkredite bedürfen der Grundlage in einem Gesetz. Bei der Bewilligung von Globalkrediten ist der Leistungsauftrag zu definieren.
-Die Rechnung zu den Globalkrediten umfasst auch einen Rechenschaftsbericht über die erbrachten Leistungen.
-3
-Das Budget wird gemäss dem organisatorischen Aufbau der Verwaltung, den Staatsaufgaben und nach einem einheitlichen Kontenrahmen
-gegliedert.
-4
-Grundlage für das Budget ist der Finanzplan, ergänzt mit einem
-Kommentar und einer konsolidierten statistischen Übersicht. Der Regierungsrat unterrichtet den Grossen Rat über bedeutende Änderungen gegenüber dem Finanzplan.
-5
-Genehmigt der Grosse Rat das Budget nicht, ist der Regierungsrat
-ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben
-zu tätigen.
+§ 10.
 
-6
+Budget
+
+Das jährliche Budget enthält die voraussehbaren Aufwände und Investitionsausgaben sowie die geschätzten Erträge und Investitionseinnahmen.
+2
+Das Budget wird gemäss dem organisatorischen Aufbau der Verwaltung und den Staatsaufgaben dargestellt.
+3
+Der Regierungsrat stellt im Budget einen Betrag für noch nicht bekannte Aufwände und Investitionsausgaben ein, welcher dem zweifachen Kompetenzbetrag des Grossen Rates für neue Ausgaben entspricht.
+4
+Das Budget ist identisch mit dem ersten Planjahr des Finanzplans.
+1
+
+§ 11.
+1
+
+Budgetkredit
+
+Budgetkredite werden festgelegt:
+a)
+für die Aufwandgruppen des betrieblichen Aufwandes ohne
+Abschreibungen pro Dienstelle;
+b)
+für die Investitionsausgaben pro Investitionsbereich.
+
+§ 12.
+
+Globalkredite
+
+Im Budget können Globalkredite eingestellt werden.
+Globalkredite bedürfen der Grundlage in einem Gesetz. Bei der Bewilligung von Globalkrediten ist der Leistungsauftrag zu definieren.
+1
+2
+
+§ 13.
+
+Budgetgenehmigung
+
+Der Grosse Rat genehmigt das Budget bis zum 31. Dezember des
+Vorjahres.
+2
+Genehmigt der Grosse Rat das Budget nicht fristgerecht, ist der Regierungsrat ermächtigt, die für die Verwaltungstätigkeit unerlässlichen Ausgaben zu tätigen.
+1
+
+3
+
+610.100
+§ 14.
+
+Finanzordnung
+
+Kreditüberschreitung
+
+Eine Überschreitung von Budget- und Globalkrediten kann vom Regierungsrat bewilligt werden, wenn
+a)
+die Ausgabe durch einen Rechtssatz oder Beschluss vorgeschrieben ist;
+b)
+ein Aufschub für den Kanton nicht möglich ist;
+c)
+die Ausgabe durch Fondsmittel oder Rücklagen gedeckt ist;
+d)
+die Dienststelle eine Kompensation innerhalb ihres betrieblichen Ergebnisses vor Abschreibungen vornimmt oder
+e)
+die Kreditüberschreitung unbedeutend ist.
+2
+Kreditüberschreitungen sind im Jahresbericht zu begründen.
+3
+Bei sehr grossen Kreditüberschreitungen orientiert der Regierungsrat die Finanzkommission unverzüglich.
+1
+
+§ 15.
+
+Nachtragskredit
+
+Kann eine Überschreitung von Budgetkrediten nicht mittels Kreditüberschreitung bewilligt werden, beantragt der Regierungsrat oder
+eine Kommission des Grossen Rates dem Grossen Rat in einer speziellen Vorlage die nachträgliche Aufnahme ins Budget in Form eines
+Nachtragskredits.
+2
+Der Grosse Rat beschliesst auf Antrag seiner Finanzkommission. Es
+gelten die ordentlichen Zuständigkeiten.
+1
+
+§ 16.
+
+Dringlicher Nachtragskredit
+
+In dringlichen Fällen kann der Regierungsrat der Finanzkommission
+die nachträgliche Aufnahme ins Budget in Form eines dringlichen
+Nachtragskredits beantragen.
+2
+Die Finanzkommission legt ihren Beschluss dem Grossen Rat an
+dessen nächster Sitzung zur Kenntnisnahme vor.
+1
+
+§ 17.
+
+Kreditübertragungen
+
+Nicht verwendete Budget- und Nachtragskredite verfallen grundsätzlich am Ende des Rechnungsjahres.
+2
+Nicht beanspruchte Kredite für im Budget ausgewiesene Vorhaben
+mit einmaligem Charakter, welche innerhalb der Rechnungsperiode
+nicht abgeschlossen werden, können vom Regierungsrat auf das folgende Jahr übertragen werden.
+3
+Bestand und Veränderungen von Kreditübertragungen werden dem
+Grossen Rat mit dem Jahresbericht zur Kenntnis gebracht.
+1
+
+§ 18.
+
+Rücklagen
+
+Der Regierungsrat entscheidet über die Übertragung nicht beanspruchter Globalkredite (Reservenbildung im Eigenkapital) und deren Verwendung in nachfolgenden Rechnungsperioden.
+2
+Wird ein Globalkredit überschritten, erfolgt eine angemessene Belastung der Rücklagen (Reservenauflösung).
+1
+
+4
 
 Finanzhaushaltgesetz
 
 610.100
 
-Staatsrechnung
-§ 20. Die Staatsrechnung besteht aus der Verwaltungsrechnung und
-der Bestandesrechnung.
-2
-Die Verwaltungsrechnung folgt im Aufbau dem Budget und wird
-nach den gleichen Grundsätzen geführt. Sie ist zu ergänzen durch die
-Begründung wesentlicher Abweichungen vom Budget einschliesslich
-der Nachtragskredite und Kreditübertragungen.
+Der Regierungsrat kann nach Anhörung der Finanzkommission
+Rücklagen auch für Bereiche von Dienststellen vorsehen, die nicht
+über Globalkredite gesteuert werden, sofern diese teilweise eigenwirtschaftlich tätig und dem Wettbewerb ausgesetzt sind.
 3
-Im Anhang zur Staatsrechnung sind folgende Mindestangaben enthalten:
-a) Wert der eingegangenen Bürgschaften, Garantieverpflichtungen
-und Pfandbestellungen;
-b) Versicherungswerte der Sachanlagen;
-c) Wert der gebildeten und aufgelösten Reserven;
-d) Werte der unselbständigen Zweckvermögen.
-4
-Werden für unselbständige öffentlich-rechtliche Anstalten oder für
-sonstige Teile der kantonalen Verwaltung getrennte Budgets und
-Rechnungen geführt, sind Konsolidierungsrichtlinien für die Berücksichtigung in der Staatsrechnung festzulegen und zu erläutern.
 
-IV. Ausgaben- und Vollzugskompetenzen im Verwaltungsvermögen
-ausgabenkompetenzen
-grosser rat
-Grundsatz
-§ 21. Die Zuständigkeit für die Bewilligung von Ausgaben liegt vorbehältlich der nachfolgenden Bestimmungen abschliessend beim Grossen Rat.
+§ 19.
+
+Jahresbericht
+
+Der Regierungsrat legt im Jahresbericht über die wichtigsten Entwicklungen des vergangenen Jahres im Kanton Rechenschaft ab.
 2
-Gebundene Ausgaben, welche im Budget enthalten sind, werden mit
-dessen Genehmigung bewilligt.
-Ausgabenreferendum
-§ 22. Beschlüsse des Grossen Rates, welche die Bewilligung einer
-neuen Ausgabe über Fr. 1 500 000.– enthalten, unterliegen dem fakultativen Referendum.
-2
-Bei wiederkehrenden und auf mehrere Jahre verteilten neuen Ausgaben ist die Gesamtsumme massgebend.
+Der Jahresbericht umfasst:
+a)
+den Bericht des Regierungsrates über seine Geschäftstätigkeit
+b)
+die Berichte der Dienststellen
+c)
+die Rechenschaftsberichte über die erbrachten Leistungen bei
+Globalkrediten
+d)
+die Jahresrechnung
+e)
+Berichterstattung weiterer Behörden gemäss besonderer Gesetzgebung
+f)
+die konsolidierte Rechnung
+g)
+den zusammenfassenden Bericht der Finanzkontrolle.
 3
-Beschlüsse des Grossen Rates betreffend Erwerb von und Verfügung
-über Liegenschaften im Verwaltungsvermögen unterliegen dem fakultativen Referendum erst, wenn sie das Dreifache der Wertgrenze für
-einmalige Ausgaben übersteigen.
-4
-Sind Beiträge und Leistungen Dritter zu erwarten, so bemisst sich die
-Höhe der Ausgabe ohne Berücksichtigung der Drittleistungen nach
-den Gesamtausgaben.
+Der Regierungsrat leitet dem Grossen Rat den Jahresbericht zur
+Genehmigung weiter.
+1
 
-7
-1. 10. 2010 85
+§ 20.
+
+Interne Verrechnungen
+
+Interne Verrechnungen sind erfolgswirksame Gutschriften und Belastungen zwischen Dienststellen. Sie sind nur dann vorzunehmen,
+wenn sie für die Rechnungsstellung gegenüber Dritten, für die Vergleichbarkeit von Rechnungen oder als Anreiz für eine kostenbewusste Aufgabenerfüllung erforderlich sind.
+2
+Die übrigen Verrechnungen, welche zum ausschliesslichen Zweck
+der Kosten- und Leistungsabgrenzung vorgenommen werden, sind
+nur in der Kostenrechnung zu berücksichtigen.
+1
+
+§ 21.
+1
+
+Kosten- und Leistungsrechnung
+
+Die Dienststellen führen eine Kosten- und Leistungsrechnung.
+
+§ 22.
+
+Risikobeurteilung
+
+Der Regierungsrat ist verantwortlich für eine jährliche Analyse und
+Beurteilung der Risiken des Kantons, wobei primär diejenigen Risiken erfasst werden, die einen wesentlichen Einfluss auf die finanzielle
+Situation des Kantons haben können.
+2
+Der Regierungsrat veranlasst Massnahmen zum Umgang mit diesen
+Risiken und sorgt dabei insbesondere für ein internes Kontrollsystem
+gemäss allgemein anerkannten Normen.
+1
+
+5
 
 610.100
 
 Finanzordnung
 
-Nachtragskredit
-§ 23. Ist im Budget für eine unaufschiebbare oder vordringliche Ausgabe kein oder kein ausreichender Betrag eingestellt, beantragt der
-Regierungsrat dem Grossen Rat ungeachtet der Höhe der Ausgabe in
-einer speziellen Vorlage die nachträgliche Aufnahme ins Budget in
-Form eines Nachtragskredits.
-2
-Der Grosse Rat beschliesst auf Antrag seiner Finanzkommission; es
-gelten die ordentlichen Zuständigkeiten.
-3
-Vorbehalten bleibt § 28 (Kreditüberschreitung).
+III. Ausgaben
+§ 23.
 
-regierungsrat
-Ordentliche Ausgaben
-§ 24. Der Regierungsrat kann abschliessend Ausgaben bis zu einem
-Fünftel des Kompetenzbetrages des Grossen Rates beschliessen.
+Begriff
+
+Als Ausgaben gelten Aufwand und Investitionsausgaben zur Erfüllung öffentlicher Aufgaben.
 2
-Hierfür ist im Budget pro Jahr ein Gesamtbetrag einzustellen, welcher dem zweifachen Kompetenzbetrag des Grossen Rates für einmalige neue Ausgaben entspricht. Wiederkehrende und auf mehrere Jahre
-verteilte Ausgaben sind im Jahr der Beschlussfassung mit der Gesamtsumme an den Gesamtbetrag anzurechnen.
-Dringliche Ausgaben
-§ 25. Der Regierungsrat beschliesst mit Zustimmung der Finanzkommission nicht im Budget enthaltene, dringliche Ausgaben und legt den
-Beschluss dem Grossen Rat an dessen nächster Sitzung zur Kenntnisnahme vor.
+Als Ausgaben gelten auch:
+a)
+die Umwandlung von Finanz- in Verwaltungsvermögen;
+b)
+der Abschluss von Bürgschaften und anderen Eventualverbindlichkeiten;
+c)
+Einnahmenverzichte.
+1
+
+§ 24.
+
+Voraussetzungen
+
+Jede Ausgabe setzt
+a)
+eine rechtliche Grundlage;
+b)
+einen Budgetkredit und
+c)
+eine Ausgabenbewilligung voraus.
 2
-Übersteigt eine dringliche neue Ausgabe die abschliessende Ausgabenkompetenz des Grossen Rates, so ist diesem eine spezielle Vorlage
-zu unterbreiten, das fakultative Referendum bleibt vorbehalten.
-Übertragung von Ausgabenbefugnissen
-§ 26. Der Regierungsrat kann Ausgabenbefugnisse an Verwaltungseinheiten übertragen.
+Eine rechtliche Grundlage liegt vor, wenn die Ausgabe unmittelbar
+oder voraussehbar auf einem
+a)
+Rechtssatz;
+b)
+Gerichtsentscheid oder
+c)
+auf einem vom zuständigen Organ gefassten Beschluss oder
+Entscheid beruht.
+3
+Dem Budgetkredit gleichgestellt sind Nachtragskredite, Kreditüberschreitungen und Kreditübertragungen.
+1
+
+§ 25.
+
+Neue und gebundene Ausgaben
+
+Eine Ausgabe ist neu, wenn bezüglich ihrer Vornahme oder deren
+Modalitäten, insbesondere der Höhe und des Zeitpunkts, eine verhältnismässig grosse Handlungsfreiheit besteht.
 2
-Die Ausgaben der Verwaltungseinheiten sind dem Gesamtbetrag des
-Regierungsrates anzurechnen.
-Orientierung der Finanzkommision
-§ 27. Der Regierungsrat orientiert die Finanzkommission über die
-Ausgabenbeschlüsse in seinem Kompetenzbereich.
+Eine Ausgabe ist gebunden, wenn sie nicht neu im Sinne von Abs. 1
+ist.
+3
+Im Zweifelsfall ist eine Ausgabe als neu zu betrachten.
+1
+
+§ 26.
+1
+
+Ausgabenbewilligung
+
+Die Ausgabenbewilligung erfolgt
+a)
+bei Vorhaben mit neuen Ausgaben über CHF 300'000 durch
+einen Beschluss des Grossen Rates über den gesamten Betrag
+des Vorhabens;
+b)
+bei neuen Ausgaben bis CHF 300'000 und bei gebundenen
+Ausgaben durch Beschluss des Regierungsrates;
+c)
+bei dringlichen Vorhaben mit neuen Ausgaben über
+CHF 300'000 durch Beschluss der Finanzkommission, solange
+die Grenze für das fakultative Referendum gemäss § 29 Abs. 1
+nicht erreicht ist. Die Finanzkommission legt ihren Beschluss
+dem Grossen Rat an dessen nächster Sitzung zur Kenntnis
+vor. Bei höheren Ausgaben ist das ordentliche Verfahren einzuhalten.
+
+6
+
+Finanzhaushaltgesetz
+2
+
+610.100
+
+Für die Bestimmung der Höhe der Ausgaben sind massgebend:
+a)
+bei auf mehrere Jahre verteilten einmaligen neuen Ausgaben
+deren Gesamtsumme;
+b)
+bei wiederkehrenden neuen Ausgaben die voraussichtlichen
+maximalen jährlichen Ausgaben;
+c)
+bei einer Kombination aus lit. a und b die Summe der beiden
+Beträge.
+
+§ 27.
+
+Rahmenausgabenbewilligung
+
+Der Grosse Rat kann mehrere Ausgaben und Programme mittels
+Rahmenausgabenbeschluss bewilligen.
+2
+Für die Bewilligung der einzelnen Ausgaben ist anschliessend der
+Regierungsrat zuständig.
+1
+
+§ 28.
+1
+
+Fondsbelastungen
+
+Ausgaben zu Lasten von Fonds werden vom Regierungsrat bewilligt.
+
+§ 29.
+
+Ausgabenreferendum
+
+Beschlüsse des Grossen Rates, welche die Bewilligung einer Ausgabe über CHF 1.5 Mio. enthalten, unterliegen dem fakultativen Referendum.
+2
+Beschlüsse des Grossen Rates betreffend Erwerb von Immobilien in
+das Verwaltungsvermögen unterliegen dem fakultativen Referendum
+erst, wenn sie das Dreifache der Wertgrenze für einmalige Ausgaben
+gemäss Abs. 1 übersteigen.
+3
+Die Höhe der Ausgabe bemisst sich ohne Berücksichtigung von erwarteten Drittleistungen nach den Gesamtausgaben.
+1
+
+§ 30.
+
+Ausgabenbericht/Ratschlag
+
+Für neue Ausgaben, die eine Bewilligung des Grossen Rates erfordern und die unterhalb der Grenze für das fakultative Referendum
+liegen, legt der Regierungsrat dem Grossen Rat einen Ausgabenbericht vor, für Ausgaben, die diese Grenze überschreiten, einen Ratschlag.
+1
+
+§ 31.
+
+Ausgabenbewilligung des Regierungsrates
+
+Der Regierungsrat beschliesst Ausgaben in seinem Kompetenzbereich auf Antrag eines Departements.
+2
+Er kann die Bewilligung von Ausgaben an die Verwaltungseinheiten
+übertragen.
+3
+Er orientiert die Finanzkommission über die Ausgabenbeschlüsse
+für Aufwände und Investitionsvorhaben gemäss § 10 Abs. 3.
+1
+
+7
+
+610.100
+
+Finanzordnung
+
+IV. Rechnungslegung
+1. Allgemeines
+§ 32.
+
+Zweck
+
+Mit der Rechnungslegung sollen die Vermögens-, Finanz- und Ertragslage des Kantons den tatsächlichen Verhältnissen entsprechend
+dargestellt werden.
+1
+
+§ 33.
+
+Grundsätze
+
+Die Rechnungslegung folgt den Grundsätzen der Verständlichkeit,
+der Wesentlichkeit, der Zuverlässigkeit, der Vergleichbarkeit, der
+Fortführung und der Bruttoverbuchung (ordnungsgemässe Rechnungslegung).
+2
+Alle Aufwände und Erträge werden in der Periode ihrer Verursachung erfasst.
+1
+
+§ 34.
+
+Anwendbare Normen
+
+Die Rechnungslegung erfolgt nach allgemein anerkannten Normen
+der Rechnungslegung.
+2
+Der Regierungsrat bezeichnet das anzuwendende Regelwerk und
+weist Abweichungen davon aus.
+1
+
+2. Jahresrechnung
+§ 35.
+1
+
+Elemente der Jahresrechnung
+
+Die Jahresrechnung umfasst:
+a)
+die Erfolgsrechnung;
+b)
+die Investitionsrechnung;
+c)
+die Geldflussrechnung;
+d)
+die Bilanz;
+e)
+den Eigenkapitalnachweis;
+f)
+den Anhang.
+
+§ 36.
+
+Erfolgsrechnung
+
+Die Erfolgsrechnung enthält den Aufwand und den Ertrag eines
+Rechnungsjahres. Der Saldo verändert das Eigenkapital.
+2
+Die Erfolgsrechnung gliedert sich in das Ergebnis aus betrieblicher
+Tätigkeit und das Finanzergebnis.
+1
 
 8
 
 Finanzhaushaltgesetz
 
+§ 37.
+
 610.100
 
-Kreditüberschreitung
-§ 28. Ist im Budget für eine Ausgabe ein Betrag eingestellt, zeigt sich
-jedoch, dass der bewilligte Kredit nicht ausreicht, kann der Regierungsrat die Überschreitung des Kredites bewilligen, wenn die Ausgabe
-durch einen Rechtssatz oder Beschluss vorgeschrieben und ein Aufschub für den Kanton nicht möglich ist.
-2
-Die Departemente berichten dem Regierungsrat unverzüglich nach
-Kenntnis der voraussichtlichen oder bereits eingetretenen Kreditüberschreitung und bieten innerhalb ihres Budgets wenn möglich Kompensation an.
-3
-Der Regierungsrat orientiert die Finanzkommission unverzüglich
-über Kreditüberschreitungen, in bedeutenden Fällen den Grossen Rat.
-Kreditüberschreitungen sind bei der Vorlage der Verwaltungsrechnung zu begründen.
-4
-Der Regierungsrat kann unbedeutende Kreditüberschreitungen von
-der Berichtspflicht ausnehmen. Die Überschreitung von Jahresquoten
-bewilligter Kredite ist von der Berichtspflicht ausgenommen, solange
-eine Kreditüberschreitung nicht vorauszusehen ist oder die bisher getätigten Ausgaben den Gesamtkredit nicht übersteigen.
+Investitionsrechnung
 
-vollzugskompetenzen
-grosser rat
-Ausgabenbericht
-§ 29. Der Grosse Rat genehmigt den Vollzug neuer, mit dem Budget
-bewilligter Ausgaben von Fr. 300 000.– bis Fr. 1 500 000.– auf Grund
-eines speziellen Antrages des Regierungsrates.
+Die Investitionsrechnung enthält jene Ausgaben und Einnahmen eines Rechnungsjahres, die Vermögenswerte des Verwaltungsvermögens mit mehrjähriger Nutzung schaffen.
 2
-Bei wiederkehrenden und auf mehrere Jahre verteilten Ausgaben gilt
-die Gesamtsumme.
-Kreditübertragungen
-§ 30. Nicht verwendete Budget- und Nachtragskredite sowie dringliche Kredite verfallen grundsätzlich am Ende des Rechnungsjahres.
-Vorbehalten bleiben besondere Regelungen bei Rahmen- und Globalkrediten.
+Die Investitionsrechnung weist die Brutto- und Nettoinvestition aus.
+1
+
+§ 38.
+
+Geldflussrechnung
+
+Die Geldflussrechnung informiert über die Herkunft und die Verwendung der Geldmittel.
 2
-Einmalige Ausgaben und laufende Ausgaben mit einmaligem Charakter, welche nicht in das neue Budget aufgenommen werden und für
-welche noch keine Verpflichtung eingegangen ist, können auf das folgende Jahr übertragen werden, wenn der Grosse Rat auf Antrag des
-Regierungsrates bis spätestens Ende April einen ausdrücklichen Kreditübertragungsbeschluss fasst.
+Sie ist gegliedert in:
+a)
+die betriebliche Tätigkeit;
+b)
+die Investitionstätigkeit;
+c)
+die Finanzierungstätigkeit.
+1
+
+§ 39.
+
+Bilanz
+
+Die Bilanz enthält auf der Aktivseite das Umlauf- und das Anlagevermögen, auf der Passivseite das Fremd- und das Eigenkapital.
+2
+Das Umlaufvermögen umfasst das kurzfristig realisierbare Finanzvermögen. Das Anlagevermögen ist in das nicht kurzfristig realisierbare Finanzvermögen und das Verwaltungsvermögen gegliedert.
 3
-Bei über mehrere Jahre verteilten Krediten wird nur die letzte Jahresquote übertragen.
+Das Verwaltungsvermögen besteht aus jenen Vermögenswerten, die
+unmittelbar der Erfüllung öffentlicher Aufgaben dienen. Sie können
+nicht ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden.
+4
+Das Finanzvermögen umfasst alle übrigen Vermögenswerte.
+5
+Vermögenswerte des Verwaltungsvermögens, die zur Erfüllung öffentlicher Aufgaben dauernd nicht mehr benötigt werden, sind in das
+Finanzvermögen zu übertragen.
+1
+
+§ 40.
+
+Eigenkapitalnachweis
+
+Der Eigenkapitalnachweis zeigt die Ursachen der Veränderung des
+Eigenkapitals auf.
+1
+
+§ 41.
+1
+
+Anhang
+
+Der Anhang der Jahresrechnung
+a)
+benennt die für die Rechnungslegung angewandten Normen
+und begründet Abweichungen;
+b)
+fasst die Rechnungslegungsgrundsätze, einschliesslich der wesentlichen Bilanzierungs- und Bewertungsgrundsätze, zusammen;
+c)
+bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten;
+d)
+zeigt die Veränderung der Werte der Fonds;
+e)
+enthält Angaben über die Durchführung einer Risikobeurteilung durch den Regierungsrat und
 
 9
-1. 10. 2010 85
 
 610.100
+f)
+
+§ 42.
 
 Finanzordnung
 
-regierungsrat
-Grundsatz
-§ 31. Der Vollzug der Ausgaben obliegt dem Regierungsrat.
-Über den Vollzug gebundener Ausgaben mit einem Gesamtbetrag
-von über Fr. 300 000.– fasst der Regierungsrat auf Antrag eines Departementes ausdrücklich Beschluss.4)
-2
+weist zusätzliche Angaben aus, die für die Beurteilung der
+Vermögens-, Finanz- und Ertragslage des Kantons von Bedeutung sind.
+Fonds
 
-Übertragung von Vollzugskompetenzen
-§ 32. Der Regierungsrat überträgt in der Regel Vollzugskompetenzen an die Departemente. Diese können ihre Vollzugskompetenzen
-durch schriftliche Weisungen ganz oder teilweise an ihnen nachgeordnete Verwaltungseinheiten weitergeben.
+Fonds sind ausgeschiedene Vermögen mit besonderer Zweckbindung und mit bestimmten Auflagen.
 2
-Wer eine Vollzugskompetenz übertragen erhält, ist für die Einhaltung aller Vorschriften verantwortlich. Der übertragenden Instanz obliegt die Aufsichtspflicht.
+Fonds werden nach ihrem Charakter im Fremd- oder Eigenkapital
+ausgewiesen.
 3
-Der Finanzkommission ist auf Verlangen über den Ausgabenvollzug
-in den Departementen Aufschluss zu erteilen.
+Fonds im Fremdkapital gründen auf einer Verpflichtung gegenüber
+Dritten, welche die Verwendung der Gelder an den vorbestimmten,
+eng definierten Zweck bindet.
+4
+Treuhänderisch verwaltete Gelder werden nur dann als Fonds im
+Fremdkapital ausgewiesen, wenn sie wesentlich sind.
+5
+Die Bildung von Fonds aus öffentlichen Mitteln bedarf ausdrücklich
+der Grundlage in einem Gesetz oder einem gleichgestellten Beschluss.
+6
+Der Regierungsrat verwaltet die Fonds und verfügt darüber im Rahmen der Zweckbestimmung und der Auflagen, sofern nicht ausdrücklich eine andere Zuständigkeit vorgesehen ist.
+1
 
-besondere kompetenzen
-Widmung, Entwidmung, Wertbemessung, Gantkäufe
-§ 33. Bei der Überführung von Teilen des Finanzvermögens ins Verwaltungsvermögen und umgekehrt gelten die Kompetenzgrenzen wie
-für Ausgaben; massgebend ist der Verkehrswert.
+3. Bilanzierung und Bewertung
+§ 43.
+
+Bilanzierungsgrundsätze
+
+Vermögensteile werden aktiviert, wenn
+a)
+sie einen künftigen wirtschaftlichen Nutzen hervorbringen
+oder ihre Nutzung zur Erfüllung öffentlicher Aufgaben vorgesehen ist und
+b)
+ihr Wert zuverlässig ermittelt werden kann.
 2
-Für Gantkäufe ist der Regierungsrat abschliessend zuständig.
-Dotationskapitalien, Erwerb von Beteiligungen
-§ 34. Die Kompetenzgrenzen wie für Ausgaben gelten insbesondere
-für:
-a) Dotationskapitalien;
-b) den Erwerb von Beteiligungen an Unternehmen oder Institutionen des öffentlichen oder privaten Rechts, der im staatlichen Interesse, jedoch nicht zwecks Anlage des Finanzvermögens erfolgt;
-c) den Erwerb, die Aufstockung, einen Abtausch oder eine Veräusserung von Beteiligungen an Kraftwerken zur Stromerzeugung. § 35
-findet keine Anwendung.5)
+Verpflichtungen werden passiviert, wenn
+a)
+ihr Ursprung in einem Ereignis der Vergangenheit liegt;
+b)
+ein Mittelabfluss zu ihrer Erfüllung sicher oder wahrscheinlich
+ist und
+c)
+dessen Höhe zuverlässig ermittelt werden kann.
+1
 
-4)
-5)
+§ 44.
 
-§ 31 Abs. 2: Betrag erhöht durch GRB vom 4. 6. 2003 (wirksam seit 20. 7. 2003).
-§ 34: lit c beigefügt durch GRB vom 27. 1. 1999 (wirksam seit 15. 3. 1999).
+Bewertungsgrundsätze
+
+Positionen des Finanzvermögens werden zum Verkehrswert bilanziert.
+2
+Positionen des Verwaltungsvermögens werden zum Anschaffungswert abzüglich Abschreibungen oder, wenn tiefer liegend, zum Verkehrswert bilanziert.
+1
 
 10
 
 Finanzhaushaltgesetz
 
+§ 45.
+
 610.100
 
-Kapitalerhöhungen bei Beteiligungen
-§ 35.6) Der Regierungsrat beschliesst Zeichnungen, sofern
-a) das Beteiligungsverhältnis zum gesamten Kapital der Unternehmung oder Institution nicht erhöht wird und
-b) die Kosten für die zusätzliche Beteiligung den Betrag von
-Fr. 5 000 000.– nicht übersteigen.
-2
-Die Beschlüsse werden dem Grossen Rat an dessen nächster Sitzung
-zur Kenntnisnahme vorgelegt.
-Prozessführung
-§ 36. Der Regierungsrat ist im Rahmen seiner Aufgaben zur Führung
-von Prozessen befugt. Er kann sich dabei durch ein Departement vertreten lassen.
-2
-Im Rahmen seiner spezifischen Verwaltungstätigkeit fällt die Prozessführung dem einzelnen Departement zu.
-Programmvereinbarung mit dem Bund 7)
-§ 36a.7) Für den Abschluss von Programmvereinbarungen mit dem
-Bund ist der Regierungsrat im Rahmen seiner vollziehenden und
-finanzrechtlichen Kompetenzen zuständig.
-2
-Er kann durch Verordnung die Kompetenz auf die Departemente
-übertragen.
-Ausnahmen
-§ 37. In Spezialgesetzen können die Ausgabenkompetenzen erweitert und besondere Kompetenzträger bezeichnet werden.
+Abschreibungen und Wertminderungen
 
-V. Zuständigkeit des Regierungsrates
-im Bereich des Finanzvermögens
-Grundsatz und Geltungsbereich
-§ 38. Der Regierungsrat verwaltet das Finanzvermögen des Kantons
-und verfügt darüber, soweit seine Befugnisse nicht durch die nachfolgenden Bestimmungen eingeschränkt sind.
+Die Entwertung des Verwaltungsvermögens durch Nutzung wird
+durch planmässige Abschreibung über die angenommene Nutzungsdauer berücksichtigt.
 2
-Das Finanzvermögen umfasst die Finanzanlagen und die frei verfügbaren Finanzmittel. Gleich behandelt werden auch die von Dritten geäufneten Fonds und treuhänderische Anlagen, soweit hierfür keine
-Spezialvorschriften bestehen.
+Die angenommenen Nutzungsdauern und die Abschreibungsmethoden werden periodisch überprüft.
+3
+Ist auf einer Position des Verwaltungsvermögens eine dauernde
+Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
+1
 
-6)
-7)
+4. Konsolidierte Rechnung
+§ 46.
 
-§ 35 in der Fassung des GRB vom 4. 6. 2003 (wirksam seit 20. 7. 2003).
-§ 36a eingefügt durch GRB vom 7. 11. 2007 (wirksam seit 1. 1. 2008; Ratschlag
-Nr. 06.2111.01).
+Konsolidierungskreis
+
+Die konsolidierte Rechnung umfasst den kantonalen Finanzhaushalt
+und die vom Kanton beherrschten Anstalten und weiteren Organisationen.
+2
+Eine Beherrschung liegt vor, wenn der Regierungsrat oder der Grosse Rat durch Stimmenmehrheit, Wahl der obersten Organe, Festlegung des Budgets oder anderweitig die Geschicke einer Organisation
+bestimmen und daraus Nutzen ziehen kann.
+3
+Der Regierungsrat kann nach Anhörung der Finanzkommission begründete Ausnahmen von der Konsolidierungspflicht vornehmen.
+1
+
+§ 47.
+1
+
+Elemente der konsolidierten Rechnung
+
+Die konsolidierte Rechnung umfasst:
+a)
+die Erfolgsrechnung;
+b)
+die Bilanz;
+c)
+die Geldflussrechnung;
+d)
+den Eigenkapitalnachweis;
+e)
+den Anhang.
+
+§ 48.
+
+Erstellung
+
+Die konsolidierte Rechnung wird nach den gleichen Rechnungslegungsgrundsätzen erstellt wie die Jahresrechnung.
+2
+Abweichend davon werden namhafte Beteiligungen im Verwaltungsvermögen zum anteiligen Eigenkapital bewertet.
+3
+Der Regierungsrat kann für konsolidierte Organisationen Vorschriften für die Erstellung der konsolidierten Rechnung erlassen.
+1
+
+V. Besondere Kompetenzen
+§ 49.
+
+Ausgabenbewilligung für direkt dem Grossen Rat unterstellte Behörden und Abteilungen
+
+Für die direkt dem Grossen Rat unterstellten oder zugeordneten Behörden und Abteilungen entsprechen die Kompetenzen des Grossen
+Rates denjenigen des Regierungsrates.
+1
 
 11
-1. 10. 2010 85
 
 610.100
+§ 50.
 
 Finanzordnung
 
-Finanzanlagen
-§ 39. Als Finanzanlagen gelten realisierbare Vermögenswerte, die für
-einen mittel- bis langfristigen Zeitraum erworben werden und der
-eigentlichen Verwaltungstätigkeit nicht direkt dienen, insbesondere
-Liegenschaften, Hypotheken, Guthaben und Wertschriften.
+Zuständigkeit des Regierungsrates im Bereich des Finanzvermögens
+
+Der Regierungsrat verwaltet das Finanzvermögen des Kantons und
+verfügt darüber.
 2
-Mittelfristige Finanzanlagen haben eine Laufzeit zwischen ein und
-fünf Jahren, langfristige eine solche von über fünf Jahren.
-Frei verfügbare Finanzmittel
-§ 40. Als frei verfügbare Finanzmittel gelten Vermögenswerte, die
-der Zahlungsbereitschaft während längstens eines Jahres dienen.
+Er kann die Zuständigkeit im Bereich Finanzvermögen an das zuständige Departement delegieren. Für den Erwerb und die Veräusserung von Immobilien sowie die Begründung von neuen Baurechten ist
+jeweils die Zustimmung des Regierungsrates erforderlich.
+3
+Er informiert den Grossen Rat jährlich
+a)
+im Jahresbericht über die abgewickelten Immobiliengeschäfte;
+b)
+in der Jahresrechnung über den Bestand und die Veränderungen der Anlagen.
+4
+Bei der Bewirtschaftung und Entwicklung des Finanzvermögens
+wird die wirtschaftliche, ökologische und gesellschaftliche Nachhaltigkeit berücksichtigt.
+1
+
+§ 51.
+
+Verkauf und Entwidmung von Verwaltungsvermögen
+
+Bei Verkauf oder der Überführung von Teilen des Verwaltungsvermögens ins Finanzvermögen gelten die Kompetenzgrenzen wie für
+Ausgaben; massgebend ist der Verkehrswert.
+1
+
+§ 52.
+
+Kapitalerhöhungen bei Beteiligungen
+
+Der Regierungsrat ist zuständig für Zeichnungen von Beteiligungen
+bis 5 Mio. Franken, sofern der Beteiligungsanteil im Verhältnis zum
+gesamten Kapital der Unternehmung oder Institution nicht erhöht
+wird.
 2
-Darunter fallen neben Kassa- und Postcheckbeständen auch Bankguthaben, Festgelder und ähnliches sowie Wertschriften mit einer
-Laufzeit bis zu zwölf Monaten.
-Kompetenzen
-§ 41. Der Regierungsrat entscheidet auf Antrag des zuständigen Departementes, in welchem Umfang Finanzanlagen getätigt, umdisponiert oder freigestellt werden.
+Die Beschlüsse werden dem Grossen Rat an dessen nächster Sitzung
+zur Kenntnisnahme vorgelegt.
+1
+
+§ 53.
+
+Programmvereinbarung mit dem Bund
+
+Für den Abschluss von Programmvereinbarungen mit dem Bund ist
+der Regierungsrat im Rahmen seiner vollziehenden und finanzrechtlichen Kompetenzen zuständig.
 2
-Die Durchführung der entsprechenden Regierungsratsbeschlüsse ist
-Sache des zuständigen Departementes.
-Delegation von Anlagekompetenzen
-§ 42. Der Regierungsrat kann durch Verordnung die Zuständigkeit
-für Anlagen, Veräusserungen und weitere Dispositionen delegieren.
-Diese Befugnis erstreckt sich nicht auf den Erwerb und die Veräusserung von Liegenschaften.
-Verwaltung der Liegenschaften
-§ 43. Für die Verwaltung der Liegenschaften im Finanzvermögen ist
-eine vom Regierungsrat bezeichnete Abteilung zuständig. Ihr obliegt
-insbesondere der Abschluss von Miet- und Pachtverträgen sowie die
-Bestellung von Baurechten. Für letztere ist jeweils die Zustimmung des
-Regierungsrates erforderlich.
-Verwaltung der übrigen Werte
-§ 44. Für die Verwaltung sämtlicher übrigen Werte des Finanzvermögens ist eine vom Regierungsrat bezeichnete Abteilung zuständig.
+Er kann durch Verordnung die Kompetenz auf die Departemente
+übertragen.
+1
+
+§ 54.
+
+Prozessführung
+
+Der Regierungsrat ist im Rahmen seiner Aufgaben zur Führung von
+Prozessen befugt. Er kann sich dabei durch ein Departement vertreten lassen.
 2
-Sie überwacht das Gesamtengagement des Staates bei jedem Geldnehmer und bei jeder Finanzanlage laufend und orientiert den Regierungsrat über das zuständige Departement quartalweise.
+Im Rahmen seiner spezifischen Verwaltungstätigkeit fällt die Prozessführung dem einzelnen Departement zu.
+1
 
 12
 
 Finanzhaushaltgesetz
 
+§ 55.
+
 610.100
 
-Aufgaben und Grundsätze für die Verwaltung
-§ 45. Die Aufgaben und Grundsätze für die Verwaltung des Finanzvermögens werden je in einer Verordnung für die vom Regierungsrat
-bezeichneten Abteilungen festgelegt.
-Informationspflicht
-§ 46. Der Regierungsrat informiert den Grossen Rat jährlich
-a) im Verwaltungsbericht über sämtliche abgewickelten Liegenschaftsgeschäfte einzeln,
-b) mit der Rechnungsablage über sämtliche Anlagen und übrigen
-Transaktionen.
+Zentrales Forderungsinkasso
 
-VI. Finanzkontrolle
-§ 47–52.8)
+Zwecks einheitlicher Geltendmachung öffentlich- und privatrechtlicher Forderungen des Kantons wird eine zentrale Inkassostelle geführt. Diese kann kantonsweit das Forderungsinkasso in schuldbetreibungs- und konkursrechtlichen Angelegenheiten und die Verlustscheinbewirtschaftung übernehmen.
+2
+Die Mitarbeitenden der zentralen Inkassostelle unterstehen in Bezug auf die im Rahmen der Aufgaben der Inkassostelle bearbeiteten
+Daten denselben gesetzlichen Geheimhaltungspflichten wie die Mitarbeitenden der datenliefernden Behörden.
+3
+Die Verwaltungs- und Gerichtsbehörden des Kantons liefern der
+zentralen Inkassostelle auf einzelfallweises oder allgemeines Ersuchen hin alle zur Erfüllung ihrer Aufgaben nötigen Daten und Informationen.
+1
 
-VII. Besondere Bestimmungen
+§ 56.
+
 Interessenkollisionen
-§ 53. Der Regierungsrat sorgt dafür, dass bei der Führung des Finanzhaushaltes, insbesondere im Bereich der Vermögensverwaltung, Interessenkollisionen vermieden werden.
+
+Der Regierungsrat sorgt dafür, dass bei der Führung des Finanzhaushaltes, insbesondere im Bereich der Vermögensverwaltung, Interessenkollisionen vermieden werden.
 2
 Vermögenswerte des Verwaltungsvermögens, welche vorübergehend nicht öffentlichen Aufgaben dienen, werden durch die für das
 Finanzvermögen zuständigen Instanzen verwaltet.
-Anleihen
-§ 54. Der Grosse Rat beschliesst im Rahmen seiner verfassungsmässigen Zuständigkeit über die Aufnahme und die Rückzahlung von Anleihen, welche für die Staatsbedürfnisse erforderlich werden.
-2
-Er kann den Regierungsrat ermächtigen, sich für Anleihen bis zu
-einem jeweils festgelegten Höchstbetrag zu verpflichten und Anleihen
-zurückzuzahlen.
-3
-Als Anleihen gelten die auf dem Kapitalmarkt aufgenommenen
-langfristigen Schulden, nicht jedoch die kurzfristigen Verpflichtungen
-mit einer Laufzeit von höchstens zwölf Monaten, insbesondere zur vorübergehenden Sicherung der Zahlungsbereitschaft des Kantons.
+1
 
-8)
+VI. Schlussbestimmungen
+§ 57.
 
-§§ 47–52 aufgehoben durch § 25 des Finanzkontrollgesetzes vom 17. 9. 2003
-(wirksam seit 2. 11. 2003).
+Ausführungsbestimmungen
+
+Der Regierungsrat kann, auch wenn es nicht ausdrücklich vorgesehen ist, notwendige Ausführungsbestimmungen zu diesem Gesetz erlassen.
+1
+
+§ 58.
+
+Änderung und Aufhebung bisherigen Rechts 1)
+
+1. Gesetz über die Geschäftsordnung des Grossen Rates
+Das Gesetz über die Geschäftsordnung des Grossen Rates (GO) vom
+29. Juni 2006 2) wird wie folgt geändert:
+2. Organisationsgesetz
+Das Gesetz betreffend die Organisation des Regierungsrates und der
+Verwaltung des Kantons Basel-Stadt (Organisationsgesetz, OG) vom
+22. April 1976 3) wird wie folgt geändert:
+3. Finanz- und Verwaltungskontrollgesetz
+Das Finanz- und Verwaltungskontrollgesetz (FVKG) vom 17. September 2003 4) wird wie folgt geändert:
+4. Energiegesetz
+1
+
+§ 58: Die Änderungen werden hier nicht abgedruckt.
+SG 152.100.
+SG 153.100.
+4)
+SG 610.200.
+1)
+2)
+3)
 
 13
-1. 10. 2010 85
 
 610.100
 
 Finanzordnung
 
-Vorprüfung von Erlassen mit finanziellen Auswirkungen
-§ 55. Das zuständige Departement überprüft zuhanden des Regierungsrates die Vorlagen für Verfassungsänderungen, Gesetze, Beschlüsse und Verträge vor der Beschlussfassung durch den Regierungsrat oder den Grossen Rat auf ihre finanzielle und wirtschaftliche Tragweite.
-2
-Es hat darauf zu achten, dass die Grundsätze der Haushaltführung
-eingehalten sind und dass darin insbesondere Ausführungen über die
-Gesetzmässigkeit, die Sparsamkeit, Dringlichkeit und die Wirtschaftlichkeit enthalten sind.
-3
-In Berichten an den Grossen Rat muss ein Hinweis auf die Einholung
-einer Stellungnahme des zuständigen Departementes aufgenommen
-werden.
-Ausführungsbestimmungen
-§ 56. Der Regierungsrat kann, auch wenn es nicht ausdrücklich vorgesehen ist, notwendige Ausführungsbestimmungen zu diesem Gesetz
-erlassen.
+Das Energiegesetz (EnG) vom 9. September 1998 5) wird wie folgt geändert:
+5. Finanzhaushaltgesetz
+Das Gesetz über den kantonalen Finanzhaushalt (Finanzhaushaltgesetz) vom 16. April 1997 wird aufgehoben.
+§ 59.
 
-VIII. Aufhebung bisherigen Rechts, Übergangsbestimmung
-Aufhebung bestehender Gesetze
-§ 57. Durch dieses Gesetz werden die folgenden Gesetze und Bestimmungen aufgehoben:
-a) Gesetz betreffend Organisation und Geschäftsordnung des Regierungsrates des Kantons Basel-Stadt vom 9. April 1908, §§ 4–4f.,
-b) Gesetz betreffend die Kompetenzen des Regierungsrates zum
-Kauf von Liegenschaften mit nachfolgender Weiterveräusserung
-unter Nutzungsauflagen vom 8. April 1976,
-c) Gesetz betreffend das Ausgabenreferendum vom 29. Juni 1978,
-d) Gesetz betreffend Ausgaben- und Vollzugskompetenzen vom
-29. Juni 1978 und
-e) Gesetz betreffend die Zuständigkeit des Regierungsrates im Bereiche des Finanzvermögens vom 29. Juni 1978.
-Änderung bestehender Gesetze
-§ 58. § 3 Abs. 1 des Subventionsgesetzes vom 18. Oktober 1984 erhält
-folgende Fassung:9)
 Übergangsbestimmung
-§ 59. Die Anpassungen des Rechnungswesens an die §§ 8–17 haben
-spätestens innert 5 Jahren seit Inkrafttreten dieses Gesetzes zu erfolgen.
-9)
 
-§ 58: Diese Änderung wird hier nicht abgedruckt.
+Das bisherige Finanzhaushaltgesetz gilt für den Haushaltsvollzug bis
+Ende 2012 und bis zur Genehmigung der Staatsrechnung 2012 durch
+den Grossen Rat im 2013.
+1
+
+Publikation und Wirksamkeit
+Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
+wird nach Eintritt der Rechtskraft auf den 1. April 2012 wirksam.
+
+5)
+
+SG 772.100.
 
 14
-
-Finanzhaushaltgesetz
-
-610.100
-
-IX. Inkraftsetzung
-Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum und
-wird auf den 1. Januar 1998 wirksam.
-
-15
-1. 10. 2010 85
