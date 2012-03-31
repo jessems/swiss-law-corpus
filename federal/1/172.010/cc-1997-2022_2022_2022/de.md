@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Regierungs- und Verwaltungsorganisationsgesetz vom 21. März 1997 (RVOG)"
 short: "RVOG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20120101-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,10 +16,10 @@ Verwaltungsorganisationsgesetz
 172.010
 
 (RVOG)
-vom 21. März 1997 (Stand am 1. Januar 2012)
+vom 21. März 1997 (Stand am 1. April 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 85 Ziffer 1 der Bundesverfassung1,2
+gestützt auf Artikel 173 Absatz 2 der Bundesverfassung1,2
 nach Einsicht in die Botschaft des Bundesrates vom 16. Oktober 19963,
 beschliesst:
 
@@ -53,11 +53,10 @@ lichen oder privaten Rechts, die nicht der Bundesverwaltung angehören, mit Verw
 
 AS 1997 2022
 1
-[BS 1 3]. Der genannten Bestimmung entspricht heute Art. 173 Abs. 2 der BV vom
-18. April 1999 (SR 101).
+SR 101
 2
-Fassung gemäss Ziff. I des BG vom 24. März 2000 über die Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+Fassung gemäss Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der
+elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
 3
 BBl 1996 V 1
 
@@ -1224,10 +1223,11 @@ Bundesrat legt einheitliche Kriterien für die Entschädigung der Kommissionsmit
 2 Die Höhe der Entschädigungen ist öffentlich.
 
 Viertes Kapitel:33 Datenbearbeitung
-Art. 57h34
+1. Abschnitt: Dokumentation von Schriftverkehr und Geschäften34
+Art. 57h35
 1 Zur Registrierung, Verwaltung, Indexierung und Kontrolle von Schriftverkehr und
 
-Geschäften kann jedes Bundesorgan nach dem Bundesgesetz vom 19. Juni 199235
+Geschäften kann jedes Bundesorgan nach dem Bundesgesetz vom 19. Juni 199236
 über den Datenschutz ein Informations- und Dokumentationssystem führen. Dieses
 System kann besonders schützenswerte Daten und Persönlichkeitsprofile enthalten,
 soweit sich diese aus dem Schriftverkehr oder aus der Art des Geschäftes ergeben.
@@ -1257,6 +1257,229 @@ Aufgabe brauchen.
 ser Informations- und Dokumentationssysteme sowie zum Schutz der darin erfassten
 Personendaten.
 
+32
+33
+
+34
+35
+36
+
+In Kraft seit 1. Jan. 2010 (AS 2009 6135).
+Ursprünglich 3. Kap. Eingefügt durch Ziff. I des BG vom 24. März 2000 über die
+Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
+Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
+Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der
+elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
+Ursprünglich Art. 57a.
+SR 235.1
+
+19
+
+172.010
+
+Organisation der Bundesverwaltung
+
+2. Abschnitt:37
+Bearbeitung von Personendaten bei der Nutzung der elektronischen
+Infrastruktur
+Art. 57i
+
+Verhältnis zu anderem Bundesrecht
+
+Die Vorschriften dieses Abschnittes gelten nicht, wenn ein anderes Bundesgesetz die
+Bearbeitung der bei der Nutzung der elektronischen Infrastruktur anfallenden Personendaten regelt.
+Art. 57j
+
+Grundsätze
+
+1 Bundesorgane nach dem Bundesgesetz vom 19. Juni 199238 über den Datenschutz
+
+dürfen Personendaten, die bei der Nutzung ihrer oder der in ihrem Auftrag betriebenen elektronischen Infrastruktur anfallen, nicht aufzeichnen und auswerten, ausser
+wenn dies zu den in den Artikeln 57l–57o aufgeführten Zwecken nötig ist.
+2 Die Datenbearbeitung nach diesem Abschnitt kann auch besonders schützenswerte
+
+Personendaten und Persönlichkeitsprofile umfassen.
+Art. 57k
+
+Elektronische Infrastruktur
+
+Die elektronische Infrastruktur umfasst sämtliche stationären oder mobilen Anlagen
+und Geräte, die Personendaten aufzeichnen können; zu ihr gehören insbesondere:
+a.
+
+Datenverarbeitungsanlagen, Netzwerkkomponenten sowie Software;
+
+b.
+
+Datenspeicher;
+
+c.
+
+Telefongeräte;
+
+d.
+
+Drucker, Scanner, Fax- und Kopiergeräte;
+
+e.
+
+Systeme für die Arbeitszeiterfassung;
+
+f.
+
+Systeme für die Zugangs- und Raumkontrolle;
+
+g.
+
+Systeme der Geolokalisierung.
+
+Art. 57l
+
+Aufzeichnung von Personendaten
+
+Die Bundesorgane dürfen Personendaten, die bei der Nutzung der elektronischen
+Infrastruktur anfallen, zu folgenden Zwecken aufzeichnen:
+
+37
+38
+
+20
+
+a.
+
+alle Daten, einschliesslich des Inhalts elektronischer Post: zu deren Sicherung (Backups);
+
+b.
+
+die Daten über die Nutzung der elektronischen Infrastruktur:
+1. zur Aufrechterhaltung der Informations- und Dienstleistungssicherheit,
+2. zur technischen Wartung der elektronischen Infrastruktur,
+
+Eingefügt durch Ziff. I des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der
+elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
+SR 235.1
+
+Regierungs- und Verwaltungsorganisationsgesetz
+
+3.
+4.
+5.
+
+172.010
+
+zur Kontrolle der Einhaltung von Nutzungsreglementen,
+zum Nachvollzug des Zugriffs auf Datensammlungen,
+zur Erfassung der Kosten, die durch die Benutzung der elektronischen
+Infrastruktur entstehen;
+
+c.
+
+die Daten über die Arbeitszeiten des Personals: zur Bewirtschaftung der Arbeitszeit;
+
+d.
+
+die Daten über das Betreten oder Verlassen von Gebäuden und Räumen der
+Bundesorgane und über den Aufenthalt darin: zur Gewährleistung der Sicherheit.
+
+Art. 57m
+
+Nicht personenbezogene Auswertung
+
+Die nicht personenbezogene Auswertung der aufgezeichneten Daten ist zulässig zu
+den Zwecken nach Artikel 57l.
+Art. 57n
+
+Nicht namentliche personenbezogene Auswertung
+
+Die nicht namentliche personenbezogene Auswertung der aufgezeichneten Daten ist
+stichprobenartig zulässig zu folgenden Zwecken:
+a.
+
+zur Kontrolle der Nutzung der elektronischen Infrastruktur;
+
+b.
+
+zur Kontrolle der Arbeitszeiten des Personals.
+
+Art. 57o
+
+Namentliche personenbezogene Auswertung
+
+1 Die
+
+namentliche personenbezogene Auswertung der aufgezeichneten Daten ist
+zulässig zu folgenden Zwecken:
+a.
+
+Abklärung eines konkreten Verdachts auf Missbrauch der elektronischen
+Infrastruktur und Ahndung eines erwiesenen Missbrauchs;
+
+b.
+
+Analyse und Behebung von Störungen der elektronischen Infrastruktur und
+Abwehr konkreter Bedrohungen dieser Infrastruktur;
+
+c.
+
+Bereitstellung benötigter Dienstleistungen;
+
+d.
+
+Erfassung und Fakturierung erbrachter Leistungen;
+
+e.
+
+Kontrolle der individuellen Arbeitszeiten.
+
+2 Auswertungen nach Absatz 1 Buchstabe a sind nur zulässig:
+
+a.
+
+durch Bundesorgane;
+
+b.
+
+nach schriftlicher Information der betroffenen Person.
+
+Art. 57p
+
+Verhinderung von Missbräuchen
+
+Das Bundesorgan trifft die erforderlichen präventiven technischen und organisatorischen Massnahmen zur Verhinderung von Missbräuchen.
+
+21
+
+172.010
+Art. 57q
+
+Organisation der Bundesverwaltung
+
+Ausführungsbestimmungen
+
+1 Der Bundesrat regelt insbesondere:
+
+a.
+
+die Aufzeichnung, die Aufbewahrung und die Vernichtung der Daten;
+
+b.
+
+das Verfahren der Datenbearbeitung;
+
+c.
+
+den Zugriff auf die Daten;
+
+d.
+
+die technischen und die organisatorischen Massnahmen zur Gewährleistung
+der Datensicherheit.
+
+2 Daten dürfen nur so lange wie nötig aufbewahrt werden.
+3 Soweit Daten von Mitgliedern der Bundesversammlung oder des Personals der
+
+Parlamentsdienste betroffen sind, werden diese Ausführungsbestimmungen angewendet, sofern nicht eine Verordnung der Bundesversammlung etwas anderes bestimmt.
+
 Fünfter Titel: Einzel- und Schlussbestimmungen
 Erstes Kapitel: Rechtsstellung
 Art. 58
@@ -1265,26 +1488,7 @@ Amtssitz
 
 Amtssitz des Bundesrates, der Departemente und der Bundeskanzlei ist die Stadt
 Bern.
-
-32
-33
-
-34
-35
-
-In Kraft seit 1. Jan. 2010 (AS 2009 6135).
-Ursprünglich 3. Kap. Eingefügt als durch Ziff. I des BG vom 24. März 2000 über die
-Schaffung und die Anpassung gesetzlicher Grundlagen für die Bearbeitung von
-Personendaten, in Kraft seit 1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
-Ursprünglich Art. 57a.
-SR 235.1
-
-19
-
-172.010
 Art. 59
-
-Organisation der Bundesverwaltung
 
 Wohnort der Mitglieder des Bundesrates und des Bundeskanzlers
 oder der Bundeskanzlerin
@@ -1310,8 +1514,19 @@ oder der Kontrollstelle einnehmen.
 3 Den Mitgliedern des Bundesrates sowie dem Bundeskanzler oder der Bundes-
 
 kanzlerin ist die Ausübung einer amtlichen Funktion für einen ausländischen Staat
-sowie die Annahme von Titeln und Orden ausländischer Behörden verboten.36
-Art. 6137
+sowie die Annahme von Titeln und Orden ausländischer Behörden verboten.39
+39
+
+22
+
+Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über Titel und Orden ausländischer
+Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114; BBl 1999 7922).
+
+Regierungs- und Verwaltungsorganisationsgesetz
+
+Art. 6140
+
+172.010
 
 Unvereinbarkeit in der Person
 
@@ -1333,29 +1548,10 @@ zwei Personen, deren Ehegatten, eingetragene Partnerinnen oder Partner Geschwist
 2 Diese Bestimmung gilt zwischen dem Bundeskanzler oder der Bundeskanzlerin
 
 und den Mitgliedern des Bundesrates sinngemäss.
-Art. 61a38
+Art. 61a41
 
-36
-37
-38
-
-20
-
-Eingefügt durch Ziff. I 2 des BG vom 23. Juni 2000 über Titel und Orden ausländischer
-Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114; BBl 1999 7922).
-Fassung gemäss Anhang Ziff. 4 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
-seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
-Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002 (AS 2003
-3543; BBl 2001 3467 5428). Aufgehoben durch Anhang Ziff. 2 des BG vom 17. Juni
-2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011
-4627; BBl 2010 7345 7385).
-
-Regierungs- und Verwaltungsorganisationsgesetz
-
-172.010
-
-Zweites Kapitel: Genehmigung kantonaler Erlasse39
-Art. 61b40
+Zweites Kapitel: Genehmigung kantonaler Erlasse42
+Art. 61b43
 1 Soweit ein Bundesgesetz es vorsieht, unterbreiten die Kantone dem Bund ihre
 
 Gesetze und Verordnungen zur Genehmigung; die Genehmigung ist Voraussetzung
@@ -1364,10 +1560,33 @@ der Gültigkeit.
 3 In streitigen Fällen entscheidet der Bundesrat. Er kann die Genehmigung auch mit
 Vorbehalt erteilen.
 
+40
+41
+
+42
+43
+
+Fassung gemäss Anhang Ziff. 4 des Partnerschaftsgesetzes vom 18. Juni 2004, in Kraft
+seit 1. Jan. 2007 (AS 2005 5685; BBl 2003 1288).
+Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002
+(AS 2003 3543; BBl 2001 3467 5428). Aufgehoben durch Anhang Ziff. 2 des BG vom
+17. Juni 2011 (Gesuche um Aufhebung der Immunität), mit Wirkung seit 5. Dez. 2011
+(AS 2011 4627; BBl 2010 7345 7385).
+Ursprünglich vor Art. 62. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit
+1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+Ursprünglich Art. 62, anschliessend Art. 61a. Fassung gemäss Ziff. I des BG vom
+7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
+
+23
+
+172.010
+
+Organisation der Bundesverwaltung
+
 Drittes Kapitel:
 Information über Verträge der Kantone unter sich
-oder mit dem Ausland41
-Art. 61c42
+oder mit dem Ausland44
+Art. 61c45
 
 Informationspflicht
 
@@ -1386,7 +1605,7 @@ b.
 sich in erster Linie an die Behörden richten oder administrativ-technische
 Fragen regeln.
 
-Art. 6243
+Art. 6246
 
 Verfahren
 
@@ -1399,30 +1618,6 @@ des Bundes nicht zuwiderläuft. Es teilt das Ergebnis dieser Prüfung innert zwe
 Monaten seit der Orientierung nach Absatz 1 den Vertragskantonen mit. Die am
 Vertrag nicht beteiligten Kantone (Drittkantone) teilen den Vertragskantonen ihre
 allfälligen Einwände innerhalb der gleichen Frist mit.
-39
-40
-41
-42
-43
-
-Ursprünglich vor Art. 62. Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit
-1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-Ursprünglich Art. 62, anschliessend Art. 61a. Fassung gemäss Ziff. I des BG vom
-7. Okt. 2005, in Kraft seit 1. Juni 2006 (AS 2006 1265; BBl 2004 7103).
-Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006
-(AS 2006 1265; BBl 2004 7103).
-Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006
-(AS 2006 1265; BBl 2004 7103).
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999 (AS 2000 289; BBl 1999 7922).
-Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006
-(AS 2006 1265; BBl 2004 7103).
-
-21
-
-172.010
-
-Organisation der Bundesverwaltung
-
 3 Liegen Einwände vor, so streben das Departement und die Drittkantone eine ein-
 
 vernehmliche Lösung mit den Vertragskantonen an.
@@ -1431,7 +1626,25 @@ vernehmliche Lösung mit den Vertragskantonen an.
 sechs Monaten seit der Orientierung nach Absatz 1 bei der Bundesversammlung
 Einsprache erheben.
 
-Viertes Kapitel:44 Konzentriertes Entscheidverfahren
+44
+45
+46
+
+24
+
+Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006
+(AS 2006 1265; BBl 2004 7103).
+Eingefügt durch Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006
+(AS 2006 1265; BBl 2004 7103).
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999 (AS 2000 289; BBl 1999 7922).
+Fassung gemäss Ziff. I des BG vom 7. Okt. 2005, in Kraft seit 1. Juni 2006
+(AS 2006 1265; BBl 2004 7103).
+
+Regierungs- und Verwaltungsorganisationsgesetz
+
+172.010
+
+Viertes Kapitel:47 Konzentriertes Entscheidverfahren
 Art. 62a
 
 Anhörung
@@ -1477,24 +1690,24 @@ Fristen
 1 Der Bundesrat setzt für die Verfahren, mit denen die Pläne für Bauten und Anlagen
 
 genehmigt werden, Fristen fest, innert welchen der Entscheid zu treffen ist.
-44
-
-22
-
-Ursprünglich Zweites Kapitelbis. Eingefügt durch Ziff. I 1 des BG vom 18. Juni 1999 über
-die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000
-(AS 1999 3071; BBl 1998 2591).
-
-Regierungs- und Verwaltungsorganisationsgesetz
-
-172.010
-
 2 Sofern eine dieser Fristen nicht eingehalten werden kann, teilt die Leitbehörde dem
 
 Gesuchsteller unter Angabe der Gründe mit, wann der Entscheid getroffen werden
 kann.
 
-Fünftes Kapitel:45
+47
+
+Ursprünglich Zweites Kapitelbis. Eingefügt durch Ziff. I 1 des BG vom 18. Juni 1999 über
+die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000
+(AS 1999 3071; BBl 1998 2591).
+
+25
+
+172.010
+
+Organisation der Bundesverwaltung
+
+Fünftes Kapitel:48
 Steuerbefreiung und Schutz des Eigentums des Bundes
 Art. 62d
 
@@ -1512,22 +1725,27 @@ Störung der öffentlichen Ordnung.
 
 für den Bund.
 
-Sechstes Kapitel:46 Hausrecht
+Sechstes Kapitel:49 Hausrecht
 Art. 62f
 Der Bund übt das Hausrecht in seinen Gebäuden aus.
 
-Siebtes Kapitel:47 Schlussbestimmungen
+Siebtes Kapitel:50 Schlussbestimmungen
 Art. 63
 
 Aufhebung des Verwaltungsorganisationsgesetzes
 
-Das Bundesgesetz vom 19. September 197848 über die Organisation und die Geschäftsführung des Bundesrates und der Bundesverwaltung wird aufgehoben.
+Das Bundesgesetz vom 19. September 197851 über die Organisation und die Geschäftsführung des Bundesrates und der Bundesverwaltung wird aufgehoben.
+Art. 6452
 
-45
-46
-
-47
 48
+49
+
+50
+51
+
+52
+
+26
 
 Ursprünglich Zweites Kapitelter. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
 Ursprünglich Zweites Kapitelquater. Eingefügt durch Anhang Ziff. II 3 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft seit 1. Dez. 2003 (AS 2003 3543;
@@ -1537,15 +1755,13 @@ Ursprünglich Drittes Kapitel.
 1989 2116, 1990 3 Art. 1 1530 Ziff. II 1 1587 Art. 1, 1991 362 Ziff. I, 1992 2 Art. 1 288
 Anhang Ziff. 2 510 581 Anhang Ziff. 2, 1993 1770, 1995 978 4093 Anhang Ziff. 2 4362
 Art. 1 5050 Anhang Ziff. 1, 1996 546 Anhang Ziff. 1 1486 1498 Anhang Ziff. 1]
+Aufgehoben durch Ziff. I des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts (AS 2003 187; BBl 2001 3845).
 
-23
+Regierungs- und Verwaltungsorganisationsgesetz
 
 172.010
 
-Organisation der Bundesverwaltung
-
-Art. 6449
-Art. 6550
+Art. 6553
 Art. 66
 
 Referendum und Inkrafttreten
@@ -1553,35 +1769,28 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Oktober 199751
+Datum des Inkrafttretens: 1. Oktober 199754
 
-49
-50
-51
+53
+54
 
-24
-
-Aufgehoben durch Ziff. I des BG vom 22. März 2002 über die Anpassung von Organisationsbestimmungen des Bundesrechts (AS 2003 187; BBl 2001 3845).
 Aufgehoben durch Art. 65 Ziff. 2 des Finanzhaushaltgesetzes vom 7. Okt. 2005, mit
 Wirkung seit 1. Mai 2006 (AS 2006 1275; BBl 2005 5).
 BRB vom 3. Sept. 1997
 
-Regierungs- und Verwaltungsorganisationsgesetz
+27
 
 172.010
+
+Organisation der Bundesverwaltung
+
 Anhang
 
 Änderung von anderen Bundesgesetzen
-…52
+…55
 
-52
+55
+
+28
 
 Die Änderungen können unter AS 1997 2022 konsultiert werden.
-
-25
-
-172.010
-
-26
-
-Organisation der Bundesverwaltung

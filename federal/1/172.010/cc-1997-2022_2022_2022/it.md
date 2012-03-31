@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA)"
 short: "LOGA"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20120101-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,10 +14,10 @@ format: "pdf"
 Legge
 sull’organizzazione del Governo e dell’Amministrazione
 (LOGA)
-del 21 marzo 1997 (Stato 1° gennaio 2012)
+del 21 marzo 1997 (Stato 1° aprile 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 85 numero 1 della Costituzione federale1(Cost.);2
+visto l’articolo 173 capoverso 2 della Costituzione federale1;2
 visto il messaggio del Consiglio federale del 16 ottobre 19963,
 decreta:
 
@@ -58,12 +58,11 @@ tuzione e della legge.
 
 RU 1997 2022
 1
-[CS 1 3]. A questa disp. corrisponde ora l’art. 173 cpv. 2 della Cost. del 18 apr. 1999
-(RS 101).
+RS 101
 2
-Nuovo testo giusta il n. I della LF del 24 mar. 2000 concernente l’istituzione e
-l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° set. 2000
-(RU 2000 1891; FF 1999 7979).
+Nuovo testo giusta il n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti
+dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941;
+FF 2009 7407).
 3
 FF 1996 V 1
 
@@ -333,6 +332,7 @@ e del pubblico.
 2 Provvede ad informare in modo coerente, tempestivo e continuo sulla propria valu-
 
 tazione della situazione, sulla pianificazione, sulle sue decisioni e sui suoi provvedimenti.
+
 9
 
 10
@@ -347,8 +347,7 @@ disposizioni organizzative del diritto federale, in vigore dal 1° feb. 2003
 (RU 2003 187; FF 2001 3431).
 Introdotto dal n. I 2 della LF del 17 dic. 2010 sulla partecipazione dell’Assemblea
 federale alla determinazione dell’orientamento strategico delle unità rese autonome,
-in
-vigore dal 1° gen. 2012 (RU 2011 5859; FF 2010 2933 2969).
+in vigore dal 1° gen. 2012 (RU 2011 5859; FF 2010 2933 2969).
 
 5
 
@@ -1206,30 +1205,22 @@ Indennizzo
 commissioni.
 2 L’importo degli indennizzi è di pubblico dominio.
 
-Capitolo 4:33 Trattamento dei dati
-Art. 57h34
-1 Ogni organo federale conformemente alla legge federale del 19 giugno 199235 sulla
-
-protezione dei dati può gestire un sistema d’informazione e di documentazione per la
 32
-33
-
-34
-35
 
 18
 
 In vigore dal 1° gen. 2010 (RU 2009 6135).
-Originario cap. 3. Introdotto dal n. I della LF del 24 mar. 2000 concernente l’istituzione e
-l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° sett. 2000
-(RU 2000 1891; FF 1999 7979).
-Originario art. 57a.
-RS 235.1
 
 Organizzazione del Governo e dell’Amministrazione
 
 172.010
 
+Capitolo 4:33 Trattamento dei dati
+Sezione 1: Documentazione della corrispondenza e degli affari34
+Art. 57h35
+1 Ogni organo federale conformemente alla legge federale del 19 giugno 199236 sulla
+
+protezione dei dati può gestire un sistema d’informazione e di documentazione per la
 registrazione, la gestione, l’indicizzazione e il controllo della corrispondenza e degli
 affari. Questo sistema può contenere dati personali degni di particolare protezione e
 profili della personalità, in quanto essi siano desumibili dalla corrispondenza o
@@ -1259,6 +1250,220 @@ sonali e soltanto in quanto tali dati siano necessari per adempiere i loro compi
 Consiglio federale emana disposizioni d’esecuzione sull’organizzazione e la
 gestione di questi sistemi d’informazione e di documentazione nonché sulla protezione dei dati personali ivi contenuti.
 
+Sezione 2:37
+Trattamento di dati personali derivanti dall’utilizzazione
+dell’infrastruttura elettronica
+Art. 57i
+
+Rapporto con altre leggi federali
+
+Le disposizioni della presente sezione non si applicano nel caso in cui il trattamento
+dei dati personali derivanti dall’utilizzazione dell’infrastruttura elettronica sia disciplinato in un’altra legge federale.
+
+33
+
+34
+35
+36
+37
+
+Originario cap. 3. Introdotto dal n. I della LF del 24 mar. 2000 concernente l’istituzione e
+l’adeguamento di basi legali per il trattamento di dati personali, in vigore dal 1° sett. 2000
+(RU 2000 1891; FF 1999 7979).
+Introdotto n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione
+dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
+Originario art. 57a.
+RS 235.1
+Introdotta dal n. I della LF del 1° ott. 2010 (Protezione dei dati derivanti dall’utilizzazione
+dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941; FF 2009 7407).
+
+19
+
+172.010
+Art. 57j
+
+Organizzazione dell’Amministrazione federale
+
+Principi
+
+1 Gli organi federali secondo la legge federale del 19 giugno 199238 sulla protezione
+
+dei dati non possono registrare e analizzare dati personali derivanti dall’utilizzazione
+della loro infrastruttura elettronica o dell’infrastruttura elettronica gestita su loro
+incarico, a meno che le finalità citate negli articoli 57l–57o lo richiedano.
+2 Il trattamento dei dati secondo la presente sezione può comprendere anche dati
+
+degni di particolare protezione e profili della personalità.
+Art. 57k
+
+Infrastruttura elettronica
+
+L’infrastruttura elettronica comprende tutti gli impianti e gli apparecchi fissi o
+mobili utilizzati per registrare dati personali; essa comprende in particolare:
+a.
+
+impianti di elaborazione di dati, componenti di rete e programmi;
+
+b.
+
+supporti di memoria;
+
+c.
+
+apparecchi telefonici;
+
+d.
+
+stampanti, scanner, apparecchi fax e fotocopiatrici;
+
+e.
+
+sistemi di registrazione del tempo di lavoro;
+
+f.
+
+sistemi di controllo degli accessi e dei locali;
+
+g.
+
+sistemi di geolocalizzazione.
+
+Art. 57l
+
+Registrazione di dati personali
+
+Gli organi federali possono registrare dati personali derivanti dall’utilizzazione
+dell’infrastruttura elettronica per le seguenti finalità:
+
+38
+
+20
+
+a.
+
+tutti i dati, compresi i contenuti della posta elettronica: per garantirne la salvaguardia (copie di riserva);
+
+b.
+
+i dati riguardanti l’utilizzazione dell’infrastruttura elettronica:
+1. per mantenere la sicurezza delle informazioni e dei servizi,
+2. per assicurare la manutenzione tecnica dell’infrastruttura elettronica,
+3. per controllare il rispetto dei regolamenti di utilizzazione,
+4. per risalire agli accessi a collezioni di dati,
+5. per registrare i costi derivanti dall’utilizzazione dell’infrastruttura elettronica;
+
+c.
+
+i dati concernenti i tempi di lavoro del personale: per la gestione del tempo
+di lavoro;
+
+d.
+
+i dati concernenti l’ingresso o l’uscita dagli edifici e locali degli organi federali e la permanenza al loro interno: per garantire la sicurezza.
+
+RS 235.1
+
+Organizzazione del Governo e dell’Amministrazione
+
+Art. 57m
+
+172.010
+
+Analisi non riferita a persone
+
+L’analisi dei dati registrati non riferita a persone è ammessa per le finalità di cui
+all’articolo 57l.
+Art. 57n
+
+Analisi non nominale in riferimento a persone
+
+L’analisi non nominale dei dati registrati in riferimento a persone è ammessa per
+campioni al fine di:
+a.
+
+controllare l’utilizzazione dell’infrastruttura elettronica;
+
+b.
+
+controllare i tempi di lavoro del personale.
+
+Art. 57o
+
+Analisi nominale in riferimento a persone
+
+1 L’analisi nominale dei dati registrati in riferimento a persone è ammessa al fine di:
+
+a.
+
+accertare un sospetto concreto di abuso dell’infrastruttura elettronica e perseguire un abuso dimostrato;
+
+b.
+
+analizzare e riparare guasti dell’infrastruttura elettronica nonché far fronte
+alle minacce concrete per tale infrastruttura;
+
+c.
+
+mettere a disposizione i servizi necessari;
+
+d.
+
+registrare e fatturare le prestazioni fornite;
+
+e.
+
+controllare i tempi di lavoro individuali.
+
+2 Le analisi di cui al capoverso 1 lettera a possono essere effettuate soltanto:
+
+a.
+
+da un organo federale;
+
+b.
+
+previa informazione scritta alla persona interessata.
+
+Art. 57p
+
+Prevenzione di abusi
+
+L’organo federale adotta le misure tecniche e organizzative necessarie per prevenire
+gli abusi.
+Art. 57q
+
+Disposizioni d’esecuzione
+
+1 Il Consiglio federale disciplina in particolare:
+
+a.
+
+la registrazione, la conservazione e la distruzione dei dati;
+
+b.
+
+la procedura per il trattamento dei dati;
+
+c.
+
+l’accesso ai dati;
+
+d.
+
+le misure tecniche e organizzative per garantire la sicurezza dei dati.
+
+2 I dati possono essere conservati soltanto per la durata necessaria.
+3 Sempreché
+
+un’ordinanza dell’Assemblea federale non disponga altrimenti, le
+presenti disposizioni d’esecuzione si applicano ai dati concernenti membri dell’Assemblea federale o il personale dei Servizi del Parlamento.
+
+21
+
+172.010
+
+Organizzazione dell’Amministrazione federale
+
 Titolo quinto: Disposizioni diverse e finali
 Capitolo 1: Statuto giuridico
 Art. 58
@@ -1286,17 +1491,10 @@ esercitare un’altra professione o un’industria.
 
 dell’organo di vigilanza o dell’organo di controllo di un’organizzazione che svolge
 un’attività economica.
-
-19
-
-172.010
-
-Organizzazione dell’Amministrazione federale
-
 3 È vietato ai membri del Consiglio federale e al cancelliere della Confederazione
 esercitare una funzione ufficiale per uno Stato estero o accettare titoli e insegne
-cavalleresche da autorità estere.36
-Art. 6137
+cavalleresche da autorità estere.39
+Art. 6140
 
 Incompatibilità personale
 
@@ -1317,10 +1515,25 @@ due persone i cui coniugi o partner registrati sono fratelli o sorelle.
 2 Questa regola, applicata per analogia, vale anche tra il cancelliere della Confedera-
 
 zione e i membri del Consiglio federale.
-Art. 61a38
 
-Capitolo 2: Approvazione di atti normativi cantonali39
-Art. 61b40
+39
+40
+
+22
+
+Introdotto dal n. I 2 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze
+di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114; FF 1999 6784).
+Nuovo testo giusta il n. 4 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+
+Organizzazione del Governo e dell’Amministrazione
+
+172.010
+
+Art. 61a41
+
+Capitolo 2: Approvazione di atti normativi cantonali42
+Art. 61b43
 1 Se una legge federale lo prevede, i Cantoni sottopongono alla Confederazione le
 
 loro leggi ed ordinanze per approvazione; l’approvazione è condizione di validità.
@@ -1329,36 +1542,10 @@ loro leggi ed ordinanze per approvazione; l’approvazione è condizione di vali
 
 riserva.
 
-36
-37
-38
-
-39
-40
-
-20
-
-Introdotto dal n. I 2 della LF del 23 giu. 2000 concernente le liberalità e le onorificenze
-di autorità estere, in vigore dal 1° feb. 2001 (RU 2001 114; FF 1999 6784).
-Nuovo testo giusta il n. 4 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento (RU 2003 3543;
-FF 2001 3097 4867). Abrogato dal n. 2 dell'all. alla LF del 17 giu. 2011 (Richieste di
-soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497
-6537
-Originario avanti l’art. 62. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal
-1° giu. 2006 (RU 2006 1265; FF 2004 6299).
-Originario art. 62, poi art 61a. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore
-dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
-
-Organizzazione del Governo e dell’Amministrazione
-
-172.010
-
 Capitolo 3:
 Informazione sui trattati intercantonali e sui trattati dei Cantoni
-con l’estero41
-Art. 61c42
+con l’estero44
+Art. 61c45
 
 Obbligo di informare
 
@@ -1369,6 +1556,13 @@ Confederazione prima di concluderli. Confederazione e Cantoni cercano soluzioni
 definite di comune accordo.
 2 Sono eccettuati i trattati che:
 
+41
+
+42
+43
+44
+45
+
 a.
 
 servono all’esecuzione di trattati già portati a conoscenza della Confederazione;
@@ -1377,7 +1571,25 @@ b.
 
 sono soprattutto diretti alle autorità o disciplinano questioni tecnico-amministrative.
 
-Art. 6243
+Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento (RU 2003 3543;
+FF 2001 3097 4867). Abrogato dal n. 2 dell’all. alla LF del 17 giu. 2011 (Richieste di
+soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497
+6537).
+Originario avanti l’art. 62. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal
+1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+Originario art. 62, poi art 61a. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore
+dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
+FF 2004 6299).
+Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
+FF 2004 6299).
+
+23
+
+172.010
+Art. 6246
+
+Organizzazione dell’Amministrazione federale
 
 Procedura
 
@@ -1398,25 +1610,7 @@ soluzione definita di comune accordo con i Cantoni contraenti.
 sollevare reclamo presso l’Assemblea federale entro sei mesi dalla pubblicazione di
 cui al capoverso 1.
 
-41
-42
-43
-
-Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
-FF 2004 6299).
-Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
-FF 2004 6299).
-Introdotto dal n. I della LF dell’8 ott. 1990 (RU 2000 289; FF 1999 6784). Nuovo testo
-giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
-FF 2004 6299).
-
-21
-
-172.010
-
-Organizzazione dell’Amministrazione federale
-
-Capitolo 4:44 Accentramento delle procedure decisionali
+Capitolo 4:47 Accentramento delle procedure decisionali
 Art. 62a
 
 Consultazione
@@ -1445,8 +1639,25 @@ delle divergenze; a tal fine può avvalersi di altre autorità o specialisti.
 2 Se l’eliminazione delle divergenze riesce, il suo risultato è vincolante per l’autorità
 
 direttiva.
-3 Se l’eliminazione delle divergenze fallisce, decide l’autorità direttiva; in caso di
 
+46
+
+47
+
+24
+
+Introdotto dal n. I della LF dell’8 ott. 1990 (RU 2000 289; FF 1999 6784). Nuovo testo
+giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
+FF 2004 6299).
+Originario Cap. 2bis. Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071; FF 1998 2029).
+
+Organizzazione del Governo e dell’Amministrazione
+
+172.010
+
+3 Se l’eliminazione delle divergenze fallisce, decide l’autorità direttiva; in caso di
 divergenze sostanziali tra unità amministrative di uno stesso dipartimento, questo dà
 istruzioni all’autorità direttiva sulla decisione da prendere. Se sono interessati più
 dipartimenti, questi si accordano tra di loro. I pareri divergenti vanno riportati nella
@@ -1465,19 +1676,7 @@ vazione dei piani di costruzione e degli impianti.
 
 richiedente indicandogli i motivi e il termine entro il quale la decisione sarà presa.
 
-44
-
-22
-
-Originario Cap. 2bis. Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071; FF 1998 2029).
-
-Organizzazione del Governo e dell’Amministrazione
-
-172.010
-
-Capitolo 5:45
+Capitolo 5:48
 Esenzione fiscale e protezione della proprietà della Confederazione
 Art. 62d
 
@@ -1497,40 +1696,32 @@ seguito a turbamenti dell’ordine pubblico.
 
 Confederazione.
 
-Capitolo 6:46 Diritto di polizia
+Capitolo 6:49 Diritto di polizia
 Art. 62f
 Il diritto di polizia negli edifici federali è esercitato dalla Confederazione.
 
-Capitolo 7:47 Disposizioni finali
-Art. 63
-
-Abrogazione della legge sull’organizzazione dell’amministrazione
-
-La legge federale del 19 settembre 197848 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale è abrogata.
-
-45
-46
-47
 48
+49
 
 Originario Cap. 2ter. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento,
 in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
 Originario Cap. 2quater. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002
 sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-Originario Cap. 3.
-[RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
-1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510,
-1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486
-1498 all. n. 1, 1997 2187 all. n. 2]
 
-23
+25
 
 172.010
 
 Organizzazione dell’Amministrazione federale
 
-Art. 6449
-Art. 6550
+Capitolo 7:50 Disposizioni finali
+Art. 63
+
+Abrogazione della legge sull’organizzazione dell’amministrazione
+
+La legge federale del 19 settembre 197851 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale è abrogata.
+Art. 6452
+Art. 6553
 Art. 66
 
 Referendum ed entrata in vigore
@@ -1538,14 +1729,22 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° ottobre 199751
+Data dell’entrata in vigore: 1° ottobre 199754
 
-49
 50
 51
 
-24
+52
+53
+54
 
+26
+
+Originario Cap. 3.
+[RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
+1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510,
+1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486
+1498 all. n. 1, 1997 2187 all. n. 2]
 Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni
 organizzative del diritto federale (RU 2003 187; FF 2001 3431).
 Abrogato dall’art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della Confederazione,
@@ -1558,16 +1757,16 @@ Organizzazione del Governo e dell’Amministrazione
 Allegato
 
 Modifica di altre leggi federali
-... 52
+... 55
 
-52
+55
 
 Le mod. possono essere consultate alla RU 1997 2022.
 
-25
+27
 
 172.010
 
-26
+28
 
 Organizzazione dell’Amministrazione federale
