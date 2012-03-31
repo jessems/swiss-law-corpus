@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/124838/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/124853/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -3869,11 +3869,12 @@ eine Ausnahmebewilligung nach
 Art. 24 ff. sowie 37a des
 Raumplanungsgesetzes [SR 700]
 
-2.15 [Fassung vom 9. 11. 2011]
+2.15
 
 Baupolizeiliche Fachberichte und nach Zeitaufwand
 Stellungnahmen in
 Baubewilligungsverfahren
+[Fassung vom 9. 11. 2011]
 
 2.16 [Die Ziffern 2.16 bis 2.21
 
@@ -4181,8 +4182,8 @@ b
 die
 Löschungsbewilligungen
 nicht in einem materiellen
-Zusammenhang zum
-gebührenpflichtigen
+Zusammenhang
+zumgebührenpflichtigen
 Geschäft stehen und
 
 c
@@ -5082,7 +5083,7 @@ pro Anlage
 210
 
 Anhang VB [Fassung vom 22. 1. 2003]
-Gebührentarif des Strassenverkehrs- und Schiffahrtsamtes (SVSA)
+Gebührentarif des Strassenverkehrs- und Schifffahrtsamtes (SVSA)
 Die nachstehenden Gebühren sind in Franken angegeben.
 Franken
 1.
@@ -5096,15 +5097,17 @@ Fahrzeugführerinnen und -führer
 
 1.1.1
 
-Hauptkategorien A, B, C, D, BE, CE 80.– bis 400.–
-und DE (ganze Prüfung, Teilprüfung,
-Kategorie A einzeln oder in
-Zweiergruppen)
+Hauptkategorien A, B, C, D, BE,
+CE und DE (ganze Prüfung,
+Teilprüfung, Kategorie A einzeln
+oder in Zweiergruppen)
+
+80.– bis 400.–
 
 1.1.2
 
-Unterkategorien A1, B1, C1, D1, C1E 80.– bis 400.–
-und D1E (ganze Prüfung,
+Unterkategorien A1, B1, C1, D1, 80.– bis 400.–
+C1E und D1E (ganze Prüfung,
 Teilprüfung, Kategorie A1 einzeln
 oder in Zweiergruppen)
 
@@ -5112,8 +5115,9 @@ oder in Zweiergruppen)
 
 Spezialkategorien F, G, M,
 80.– bis 400.–
-Trolleybus und Taxi (ganze Prüfung,
-Teilprüfung, Kategorie M einzeln)
+Trolleybus und Taxi (ganze
+Prüfung, Teilprüfung, Kategorie M
+einzeln)
 
 1.2
 
@@ -5134,26 +5138,38 @@ Kategorien B und C
 
 1.3
 
-Kontrollprüfungen und Kontrollfahrten Ansatz gemäss
-aller Kategorien
-Prüfungsgebühr der
-entsprechenden Kategorie
+Kontrollprüfungen und
+Kontrollfahrten aller Kategorien
+
+Ansatz gemäss Prüfungsgebühr
+der entsprechenden Kategorie
 
 1.4
 
 Andere, in diesem Tarif nicht
-ausdrücklich erwähnte praktische
-Prüfungen für Fahrzeugführerinnen
-und -führer und Schiffsführerinnen
-und -führer
-
 80.– bis 400.–
-
-1.5
-
-Theoretische Prüfungen für
+ausdrücklich erwähnte praktische
+Prüfungen für
 Fahrzeugführerinnen und -führer
-oder Schiffsführerinnen und -führer
+und Schiffsführerinnen und führer
+
+1.5 [Fassung vom 11. 1. 2012]
+
+Theoretische Prüfung für
+Führerinnen und Führer von
+Fahrzeugen oder Schiffen
+
+40.– bis 200.–
+
+a
+
+Prüfung in Gruppen
+
+30.– bis 150.–
+
+b
+
+Einzelprüfung
 
 40.– bis 200.–
 
@@ -5164,17 +5180,14 @@ Eignungsabklärungen
 1.6.1
 
 Prüfung der
-verkehrspsychologischen Eignung
-durch Mitarbeitende des
-Verkehrsprüfzentrums
-
 150.– bis 750.–
+verkehrspsychologischen
+Eignung durch Mitarbeitende des
+Verkehrsprüfzentrums
 
 1.6.2
 
-Prüfung der körperlichen Eignung
-
-gebührenfrei
+Prüfung der körperlichen Eignung gebührenfrei
 
 1.7
 
@@ -5186,13 +5199,17 @@ Fahrzeugprüfungen
 
 1.8.1
 
-Leichte Motorwagen (ganze Prüfung, 60.– bis 300.–
-Teilprüfung)
+Leichte Motorwagen (ganze
+Prüfung, Teilprüfung)
+
+60.– bis 300.–
 
 1.8.2
 
 Schwere Motorwagen (ganze
 Prüfung, Teilprüfung)
+
+120.– bis 600.–
 
 1.8.3
 
@@ -5207,22 +5224,18 @@ b
 
 gewerbliche
 
-120.– bis 600.–
-
 60.– bis 300.–
 120.– bis 600.–
 
 1.8.4
 
-Leichte Arbeitsmaschinen (ganze
+Leichte Arbeitsmaschinen (ganze 120.– bis 600.–
 Prüfung, Teilprüfung)
-
-120.– bis 600.–
 
 1.8.5
 
-Schwere Arbeitsmaschinen (ganze
-Prüfung, Teilprüfung)
+Schwere Arbeitsmaschinen
+(ganze Prüfung, Teilprüfung)
 
 120.– bis 600.–
 
@@ -5233,57 +5246,47 @@ landwirtschaftliche) bis 3'500 kg
 Gesamtgewicht (ganze Prüfung,
 Teilprüfung)
 
-60.– bis 300.–
-
 1.8.7
 
 Arbeitskarren (gewerbliche und
+120.– bis 600.–
 landwirtschaftliche) über 3'500 kg
 Gesamtgewicht (ganze Prüfung,
 Teilprüfung)
 
-120.– bis 600.–
-
 1.8.8
 
 Anhänger bis 3'500 kg
+60.– bis 300.–
 Gesamtgewicht, inkl.
 Arbeitsanhänger (ganze Prüfung,
 Teilprüfung)
-
-60.– bis 300.–
 
 1.8.9
 
 Anhänger über 3'500 kg
+120.– bis 600.–
 Gesamtgewicht, inkl.
 Arbeitsanhänger (ganze Prüfung,
 Teilprüfung)
 
-120.– bis 600.–
-
 1.8.10
 
-Tiefganganhänger (ganze Prüfung,
-Teilprüfung)
-
-120.– bis 600.–
+Tiefganganhänger (ganze
+Prüfung, Teilprüfung)
 
 1.8.11
 
 Motorräder, Kleinmotorräder,
+60.– bis 300.–
 Dreiräder, Motorfahrräder (ganze
 Prüfung, Teilprüfung)
 
-60.– bis 300.–
-
 1.8.12
 
-Periodische Nachprüfungen inkl.
+Periodische Nachprüfungen inkl. 60.– bis 300.–
 Nachprüfung nach Polizeirapport
 (alle Fahrzeugkategorien)
-
-60.– bis 300.–
 
 1.8.13
 
@@ -5298,31 +5301,29 @@ b
 mit Voranmeldung (ganze
 Prüfung)
 
+60.– bis 300.–
+
+120.– bis 600.–
+
 30.– bis 150.–
-Ansatz gemäss
-Prüfungsgebühr der
-entsprechenden Kategorie
+Ansatz gemäss Prüfungsgebühr
+der entsprechenden Kategorie
 
 1.8.14
 
 Prüfung von technischen
+60.– bis 300.–
 Aenderungen inkl. Bewilligung der
 Aenderung
-
-60.– bis 300.–
 
 1.8.15
 
 Andere Teilprüfung nach
 Beanstandung
 
-60.– bis 300.–
-
 1.8.16
 
-Rauch- und Geräuschmessungen
-
-60.– bis 300.–
+Rauch- und Geräuschmessungen 60.– bis 300.–
 
 1.8.17
 
@@ -5337,28 +5338,31 @@ b
 
 mit grösserem Aufwand
 
-30.– bis 150.– [Fassung vom
-17. 5. 2006]
+60.– bis 300.–
+
+30.– bis 150.– [Fassung vom 17.
+5. 2006]
 
 120.– bis 600.–
 
 1.9
 
-Bearbeitung von asa-Prüfberichten
-für Räder sowie von Prüfberichten
-der durch das Gewerbe geprüften
-Fahrzeuge
-
-20.– bis 80.–
+Bearbeitung von asa20.– bis 80.–
+Prüfberichten für Räder sowie von
+Prüfberichten der durch das
+Gewerbe geprüften Fahrzeuge
 
 1.10
 
-Prüfung von Fahrzeugabänderungen gebührenfrei
-für körperlich Behinderte
+Prüfung von
+Fahrzeugabänderungen für
+körperlich Behinderte
 
 1.11
 
 Schiffsprüfungen
+
+gebührenfrei
 
 1.11.1
 
@@ -5368,7 +5372,6 @@ Amtes wegen, Daten- und
 Ausrüstungskontrolle,
 Ausmessungen, Nachprüfung,
 Teilprüfung
-
 a
 
 Vergnügungsschiffe und
@@ -5376,8 +5379,10 @@ Sportboote
 
 b
 
-Schiffe für gewerbsmässigen
-Personen- und Warentransport
+Schiffe für
+gewerbsmässigen
+Personen- und
+Warentransport
 
 c
 
@@ -5418,30 +5423,29 @@ Fernbleiben von einer Prüfung
 
 Fernbleiben ohne Abmeldung
 
-Ansatz gemäss
-Prüfungsgebühr der
-entsprechenden Prüfung
+Ansatz gemäss Prüfungsgebühr
+der entsprechenden Prüfung
 
-1.13.2 [Fassung vom 20. 8.
-
-Eingang der Abmeldung später als
-auf der Prüfungseinladung
+1.13.2 [Fassung vom 20. 8. 2008] Eingang der Abmeldung später
+als auf der Prüfungseinladung
 ausdrücklich vermerkt
 
-Ansatz gemäss
-Prüfungsgebühr der
-entsprechenden Prüfung
+Ansatz gemäss Prüfungsgebühr
+der entsprechenden Prüfung
 
-2008]
+1.13.3 [Fassung vom 20. 8. 2008] Eingang der Meldung über die
+Ansatz gemäss Prüfungsgebühr
+Ausserverkehrsetzung später als der entsprechenden Prüfung
+auf der Prüfungseinladung
+ausdrücklich vermerkt
+1.14 [Eingefügt am 11. 1. 2012]
 
-1.13.3 [Fassung vom 20. 8.
-2008]
-
-Eingang der Meldung über die
-Ansatz gemäss
-Ausserverkehrsetzung später als auf Prüfungsgebühr der
-der Prüfungseinladung ausdrücklich entsprechenden Prüfung
-vermerkt
+Nichtdurchführung oder Abbruch
+einer Führer-, Fahrzeug- oder
+Schiffsprüfung infolge von
+Umständen, welche die
+betroffene Person zu vertreten
+hat
 
 2.
 
@@ -5450,13 +5454,21 @@ Aufsicht
 2.1
 
 Autorisierte Betriebe zur
-Selbstabnahme von Neufahrzeugen
-und neuen Schiffen [Fassung vom 25.
-10. 2006]
+Selbstabnahme von
+Neufahrzeugen und neuen
+Schiffen [Fassung vom 25. 10.
+
+Ansatz gemäss Prüfungsgebühr
+der entsprechenden Prüfung
+
+2006]
 
 2.1.1
 
-Instruktionskurs (pro Tag/pro Person) 60.– bis 100.–
+Instruktionskurs (pro Tag/pro
+Person)
+
+60.– bis 100.–
 
 2.1.2
 
@@ -5476,11 +5488,13 @@ Periodische Überprüfung
 
 120.– bis 300.–
 
-2.2
+2.2 [Fassung vom 11. 1. 2012]
 
-Inspektion von
+Inspektion von Fahrschulen,
 120.– bis 600.–
-Fahrschulen/Verkehrskundeunterricht
+Verkehrskundeunterricht oder der
+praktischen Grundschulung für
+Motorradfahrschüler
 
 3.
 
@@ -5488,45 +5502,38 @@ Ausweise
 
 3.1
 
-Ausweise für Führerinnen und Führer
-von Motorfahrzeugen,
-Motorfahrrädern, Schiffen sowie für
-Fahrlehrerinnen und Fahrlehrer
+Ausweise für Führerinnen und
+Führer von Motorfahrzeugen,
+Motorfahrrädern, Schiffen sowie
+für Fahrlehrerinnen und
+Fahrlehrer
 
 3.1.1
 
 Behandlung eines Gesuches
 a
 
-um Erteilung eines Lernfahroder Führerausweises (je
+um Erteilung eines
+Lernfahr- oder
+Führerausweises (je
 Kategorie)
-
-20.– bis 100.–
 
 b
 
 zum Ablegen einer Führeroder Teilführerprüfung für
-Motorfahrzeuge oder Schiffe
-im Kanton Bern durch
-ausserkantonale
-Bewerberinnen oder Bewerber
+Motorfahrzeuge oder
+Schiffe im Kanton Bern
+durch ausserkantonale
+Bewerberinnen oder
+Bewerber
 
-c
-
-um Zulassung als Fahrlehrerin
-oder Fahrlehrer
-
-d
-
-um Zulassung zur
-Fahrlehrerkontrollprüfung
+20.– bis 100.–
 
 20.– bis 60.–
 
-120.– bis 300.–
-
-120.– bis 300.–
-
+c ... [Aufgehoben am 11. 1.
+und 2012]
+d
 3.1.2
 
 Ausstellen, Austauschen oder
@@ -5534,76 +5541,81 @@ Verlängern der Gültigkeitsdauer
 eines Lernfahr- oder
 Führerausweises
 
-20.– bis 100.–
-
 3.1.3
 
-Eintragen, Umwandeln oder Löschen 20.– bis 100.–
-von Kategorien (inkl. Spezial- und
-Unterkategorien), Beschränkungen,
-Zusatzangaben (Codes) usw.
-(Freiwillige Löschungen von
-Kategorien erfolgen gebührenfrei,
-ausser bei gleichzeitigem Umtausch
-in einen Führerausweis im
+Eintragen, Umwandeln oder
+20.– bis 100.–
+Löschen von Kategorien (inkl.
+Spezial- und Unterkategorien),
+Beschränkungen, Zusatzangaben
+(Codes) usw. (Freiwillige
+Löschungen von Kategorien
+erfolgen gebührenfrei, ausser bei
+gleichzeitigem Umtausch in einen
+Führerausweis im
 Kreditkartenformat.)
 
 3.1.4
 
 Ausbildungsbewilligung für
-Ausbildnerinnen und Ausbildner von
-Lastwagenführerlehrlingen
+Ausbildnerinnen und Ausbildner
+von Lastwagenführerlehrlingen
 
-3.1.5
+20.– bis 100.–
 
-Ausstellen oder Verlängern der
-20.– bis 60.–
+3.1.5 [Fassung vom 11. 1. 2012] Ausstellen oder Verlängern der
 Gültigkeitsdauer eines
-internationalen Führerscheines oder
-eines internationalen
-Fähigkeitszeugnisses für Führerinnen
-und Führer von
-Vergnügungsfahrzeugen
+internationalen Führerausweises
+oder eines internationalen
+Zertifikats für Führerinnen und
+Führer von Sport- und
+Freizeitschiffen
+
+20.– bis 60.–
 
 3.1.6
 
+30.– bis 150.– [Fassung vom 17.
+
 Freiwilliger oder gesetzlich
-30.– bis 150.– [Fassung vom
-zwingender Umtausch des bisherigen 17. 5. 2006]
-Führerausweises in einen
-Führerausweis im Kreditkartenformat
+zwingender Umtausch des
+bisherigen Führerausweises in
+einen Führerausweis im
+Kreditkartenformat
+
+20.– bis 100.–
+
+5. 2006]
 
 3.1.7
 
 Anhang oder schriftliche
 40.– bis 120.–
-Ergänzungen zum Führerausweis im
-Kreditkartenformat
+Ergänzungen zum Führerausweis
+im Kreditkartenformat
 
 3.1.8
 
 Andere, in diesem Tarif nicht
 30.– bis 150.–
 ausdrücklich erwähnte Ausweise,
-Bewilligungen oder Bestätigungen an
-Inhaberinnen und Inhaber von
+Bewilligungen oder Bestätigungen
+an Inhaberinnen und Inhaber von
 Führerausweisen oder
 Fahrlehrerinnen und Fahrlehrer
 
 3.2
 
-Ausweise für Halterinnen und Halter
-von Motorfahrzeugen, Schiffen sowie
-Motorfahrrädern
+Ausweise für Halterinnen und
+Halter von Motorfahrzeugen,
+Schiffen sowie Motorfahrrädern
 
 3.2.1
 
-Ausstellen einer neuen Kombination
-Halterin/Halter, Fahrzeug/Schiff,
-Kontrollschild oder
-Kennzeichen/Kontrollmarke
-
-20.– bis 100.–
+Ausstellen einer neuen
+Kombination Halterin/Halter,
+Fahrzeug/Schiff, Kontrollschild
+oder Kennzeichen/Kontrollmarke
 
 20.– bis 100.–
 
@@ -5618,8 +5630,10 @@ Schiffe
 
 3.2.3
 
-Ändern der Haftpflichtversicherung, 20.– bis 60.–
-des Fahrzeugbeschriebes, Eintragen
+Ändern der
+20.– bis 60.–
+Haftpflichtversicherung, des
+Fahrzeugbeschriebes, Eintragen
 oder Löschen von Auflagen,
 Verfügungen oder Bewilligungen,
 Verlängern eines befristeten
@@ -5630,29 +5644,38 @@ Ausweises
 Gültigmachen eines annullierten
 Ausweises
 
+20.– bis 60.–
+
 3.2.5
 
-Austausch eines gültigen Ausweises 20.– bis 60.–
+Austausch eines gültigen
+Ausweises
+
+20.– bis 60.–
 
 3.2.6
 
-Ausstellen, Ändern oder Verlängern 40.– bis 200.–
-der Gültigkeitsdauer eines
-Ersatzfahrzeugausweises oder einer
-generellen Ersatzfahrzeugbewilligung
+Ausstellen, Ändern oder
+Verlängern der Gültigkeitsdauer
+eines Ersatzfahrzeugausweises
+oder einer generellen
+Ersatzfahrzeugbewilligung
 
-20.– bis 60.–
+40.– bis 200.–
 
 (Bewilligungen mit einer
 Gültigkeitsdauer bis 24 Stunden
 werden gebührenfrei ausgestellt.)
 3.2.7
 
-Ausstellen, Ändern oder Verlängern 10.– bis 50.–
-der Gültigkeitsdauer eines
-Tagesausweises für ein
-Motorfahrzeug oder einen Anhänger
-(inkl. allfällige Kontrollschilder)
+Ausstellen, Ändern oder
+Verlängern der Gültigkeitsdauer
+eines Tagesausweises für ein
+Motorfahrzeug oder einen
+Anhänger (inkl. allfällige
+Kontrollschilder)
+
+10.– bis 50.–
 
 3.2.8
 
@@ -5663,30 +5686,26 @@ Tageskontrollschildern
 
 3.2.9
 
-Internationaler Zulassungsschein
-
-20.– bis 60.–
+... [Aufgehoben am 11. 1. 2012]
 
 3.2.10
 
 Behandlung eines Gesuches um
 Erteilung eines
 Kollektivfahrzeugausweises
-
-3.2.11
-
-3.2.12
-
 a
 
 für Motorfahrzeuge und
 Anhänger
 
+200.– bis 1000.–
+
 b
+3.2.11
+
+3.2.12
 
 für Schiffe
-
-200.– bis 1000.–
 
 100.– bis 500.–
 
@@ -5711,13 +5730,14 @@ ausdrücklich erwähnte Ausweise,
 Bewilligungen oder Bestätigungen
 a
 
-an Halterinnen und Halter von
-Motorfahrzeugen oder Schiffen
+an Halterinnen und Halter
+von Motorfahrzeugen oder
+Schiffen
 
 b
 
-an Halterinnen und Halter von
-Motorfahrrädern
+an Halterinnen und Halter
+von Motorfahrrädern
 
 30.– bis 150.–
 
@@ -5729,74 +5749,65 @@ Motorfahrrädern
 
 3.2.14
 
-Ausstellen eines Mofaausweises an 10.– bis 50.–
-Halterinnen und Halter von
+Ausstellen eines Mofaausweises 10.– bis 50.–
+an Halterinnen und Halter von
 Motorfahrrädern sowie Hersteller
-oder Importeure von Motorfahrrädern
+oder Importeure von
+Motorfahrrädern
 
 3.2.15 [Eingefügt am 20. 10.
+2004]
 
 Eintrag und administrative
 Bearbeitung Code 178
 „Halterwechsel verboten“
 
+3.2.16
+
+... [Aufgehoben am 11. 1. 2012]
+
 30.– bis 60.–
 
-Aufwandentschädigung für das
-Ausstellen von Fahrtschreiberkarten
-in Zusammenarbeit mit dem
-Bundesamt für Strassen
-(Kantonsanteil)
-
-30.– bis 150.–
-
-Bewilligung, ein Fahrzeug befristet
-mit ausserkantonalen
-Kontrollschildern im Kanton Bern zu
-verwenden
-
+3.2.17 [Eingefügt am 20. 8. 2008] Bewilligung, ein Fahrzeug
 100.– bis 500.–
-
-Erstmalige Aufnahme von
+befristet mit ausserkantonalen
+Kontrollschildern im Kanton Bern
+zu verwenden
+3.2.18 [Eingefügt am 12. 8. 2009] Erstmalige Aufnahme von
 Schiffsdaten im elektronischen
 Informationssystem
 
 20.– bis 100.–
 
-2009]
-
+3.2.19 [Eingefügt am 11. 1. 2012] Ausstellen, Ändern oder
+10.– bis 50.–
+Verlängern der Gültigkeitsdauer
+einer Tagesbewilligung für Schiffe
 3.3
 
 Sonderbewilligungen:
 
 3.3.1
 
-Rad-, motor-, marschsportliche oder
-nautische Veranstaltungen sowie
-nautische Bewilligungen
-
-2004]
-
-3.2.16 [Eingefügt am 25. 10.
-2006]
-
-3.2.17 [Eingefügt am 20. 8.
-2008]
-
-3.2.18 [Eingefügt am 12. 8.
-
+Rad-, motor-, marschsportliche
+oder nautische Veranstaltungen
+sowie nautische Bewilligungen
 a
 
 lokale und regionale
 radsportliche sowie
-marschsportliche und ähnliche
-Veranstaltungen
+marschsportliche und
+ähnliche Veranstaltungen
 
 b
 
 überregionale radsportliche
 Veranstaltungen sowie
 Mehrkämpfe
+
+70.– bis 350.–
+
+100.– bis 500.–
 
 c
 
@@ -5822,11 +5833,7 @@ g
 Zuschlag für aufwändige
 Korrespondenzen,
 Besichtigungen oder
-Besprechungen [Eingefügt am
-
-70.– bis 350.–
-
-100.– bis 500.–
+Besprechungen [Eingefügt
 
 100.– bis 500.–
 
@@ -5836,16 +5843,17 @@ Besprechungen [Eingefügt am
 150.– bis 750.–
 100.– bis 500.–
 
-20. 8. 2008]
+am 20. 8. 2008]
 
 h
 
 Zuschlag für beschleunigte
 Bearbeitung von zu spät
 eingereichten Gesuchen
-[Eingefügt am 20. 8. 2008]
 
 40.– bis 100.–
+
+[Eingefügt am 20. 8. 2008]
 
 3.3.2
 
@@ -5856,17 +5864,18 @@ a
 Bewilligungen mit
 Gesamtgewicht bis 40
 Tonnen, Länge bis 25 m,
-Breite bis 3 m, Höhe bis 4 m,
-Überhang vorne bis 5 m,
-Überhang hinten bis 7 m, bis 3
-Fahrten oder Strecken,
-Gültigkeit höchstens ein Monat
+Breite bis 3 m, Höhe bis 4
+m, Überhang vorne bis 5
+m, Überhang hinten bis 7
+m, bis 3 Fahrten oder
+Strecken, Gültigkeit
+höchstens ein Monat
 
 b
 
 höchstens einjährige
-Bewilligungen entsprechend
-Buchstabe a
+Bewilligungen
+entsprechend Buchstabe a
 
 c
 
@@ -5875,27 +5884,49 @@ entsprechend Buchstabe a
 
 d
 
-Zuschläge für Bewilligungen,
-bei denen der Rahmen
-gemäss Buchstabe a
-überschritten wird:
+Zuschläge für
+Bewilligungen, bei denen
+der Rahmen gemäss
+Buchstabe a überschritten
+wird:
 
 aa Ausnahme Gewicht pro
-weitere Tonne
+weitere Tonne [Fassung
+
+50.– bis 250.–
+
+80.– bis 400.–
+
+200.– bis 1000.–
+
+2.– bis 10.–
+
+vom 11. 1. 2012]
+
 bb Ausnahme Breite und Höhe
 pro weiter 25 cm
-cc Ausnahme Länge pro weitere
-5m
+
+10.– bis 40.–
+
+cc Ausnahme Länge pro
+weitere 5 m
 dd Überhang vorne und/oder
 hinten
-ee pro zusätzliche Strecke oder
-Fahrt
+ee pro zusätzliche Strecke
+oder Fahrt
 
 3.3.3
 
+3.3.4
+
+3.3.5
+
+3.3.6
+
 ff
 
-pro weiteren Gültigkeitsmonat
+pro weiteren
+Gültigkeitsmonat
 
 e
 
@@ -5911,19 +5942,6 @@ f
 Sonderverarbeitung zu spät
 eingereichter Gesuche
 
-Sonntags- und
-Nachtfahrbewilligungen
-
-50.– bis 250.–
-
-80.– bis 400.–
-
-200.– bis 1000.–
-
-3.– bis 15.–
-
-10.– bis 40.–
-
 10.– bis 40.–
 
 10.– bis 40.–
@@ -5931,20 +5949,20 @@ Nachtfahrbewilligungen
 10.– bis 40.–
 
 20.– bis 100.–
+
 60.– bis 300.–
 
 40.– bis 100.–
 
-3.3.4
-
-3.3.5
-
+Sonntags- und
+Nachtfahrbewilligungen
 a
 
 Bewilligungen mit Gültigkeit
 bis ein Monat sowie
-Bewilligungen für Fahrten im
-Interesse der Oeffentlichkeit
+Bewilligungen für Fahrten
+im Interesse der
+Oeffentlichkeit
 
 b
 
@@ -5955,28 +5973,29 @@ mehrmonatiger Gültigkeit
 
 100.– bis 500.–
 
-Verwendung von Fahrzeugen ohne
-Kontrollschilder und ohne
-Fahrzeugausweis im werkinternen
-Verkehr auf öffentlichen Strassen
+Verwendung von Fahrzeugen
+ohne Kontrollschilder und ohne
+Fahrzeugausweis im
+werkinternen Verkehr auf
+öffentlichen Strassen
 a
 
-Bewilligung für höchstens ein
-Jahr
+Bewilligung für höchstens
+ein Jahr
 
 b
 
-Bewilligungen mit mehrjähriger
-Gültigkeit
+Bewilligungen mit
+mehrjähriger Gültigkeit
 
 80.– bis 400.–
 
 200.– bis 1000.–
 
-Andere nicht ausdrücklich erwähnte
-Sonderbewilligungen nach
-eidgenössischem oder kantonalem
-Recht
+Andere nicht ausdrücklich
+erwähnte Sonderbewilligungen
+nach eidgenössischem oder
+kantonalem Recht
 a
 
 mit geringem Aufwand
@@ -5989,15 +6008,11 @@ c
 
 mit grossem Aufwand
 
+... [Aufgehoben am 11. 1. 2012]
+
 50.– bis 250.–
 200.– bis 1000.–
 500.– bis 2000.–
-
-3.3.6
-
-Verwendung von landwirtschaftlichen gebührenfrei
-Fahrzeugen für Altstoff- und
-Altpapiersammlungen der Schulen
 
 3.3.7
 
@@ -6011,8 +6026,9 @@ Kontrollschilder und Kennzeichen
 
 Abgabe oder Ersatz von
 Kontrollschildern für ein
-Motorfahrzeug, Schiff, Motorfahrrad
-oder einen Anhänger
+Motorfahrzeug, Schiff,
+Motorfahrrad oder einen
+Anhänger
 a
 
 Einzelschild
@@ -6028,47 +6044,48 @@ Schilderpaar
 
 3.4.2
 
-Ausgabe vorübergehend hinterlegter 20.– bis 60.–
-Kontrollschilder für ein Motorfahrzeug
-oder einen Anhänger
+Ausgabe vorübergehend
+20.– bis 60.–
+hinterlegter Kontrollschilder für ein
+Motorfahrzeug oder einen
+Anhänger
 
 3.4.3
 
 Verlängerung der
-20.– bis 60.–
 Hinterlegungsdauer von
 Kontrollschildern für ein
-Motorfahrzeug oder einen Anhänger
-um ein Jahr
+Motorfahrzeug oder einen
+Anhänger um ein Jahr
 
-3.4.4 [Fassung vom 17. 5.
-2006]
+20.– bis 60.–
 
-Gebühr für die administrative
+3.4.4 [Fassung vom 17. 5. 2006] Gebühr für die administrative
 Übertragung einer
 Kontrollschildnummer unter
 Motorfahrzeug-/Schiffshalterinnen
-oder Motorfahrzeug-/Schiffshaltern
+oder Motorfahrzeug/Schiffshaltern
 a
 
 bei gleich bleibender
-Kombination Fahrzeug/Schiff
-und Kontrollschildnummer
+Kombination
+Fahrzeug/Schiff und
+Kontrollschildnummer
 
-b
-
-in allen übrigen Fällen
+b in allen übrigen Fällen
 (Die Gebühr wird nicht
 erhoben für Geschäfte im
 Zusammenhang mit der
 Übernahme von
 landwirtschaftlichen
-Fahrzeugen infolge Kauf oder
-Pacht eines Gutsbetriebes
-sowie bei der Übertragung von
+Fahrzeugen infolge Kauf
+oder Pacht eines
+Gutsbetriebes sowie bei der
+Übertragung von
 Kontrollschildern infolge
-Erbgangs bei gleich bleibender
-Kombination Fahrzeug/Kontrollschildnummer.)
+Erbgangs bei gleich
+bleibender Kombination
+Fahrzeug/Kontrollschildnummer.)
 
 100.– bis 300.–
 
@@ -6084,19 +6101,13 @@ Kombination Fahrzeug/Kontrollschildnummer.)
 
 ... [Aufgehoben am 20. 8. 2008]
 
-3.4.7 [Eingefügt am 25. 10.
-
-Zuschlag bei Expressbehandlung von 10.– bis 50.–
-Kontrollschilderbestellungen
-
-2006]
-
-3.4.8 [Eingefügt am 12. 8.
-2009]
+3.4.7 [Eingefügt am 25. 10. 2006] Zuschlag bei Expressbehandlung 10.– bis 50.–
+von Kontrollschilderbestellungen
+3.4.8 [Eingefügt am 12. 8. 2009]
 
 Rücktritt nach einem OnlineKontrollschildererwerb (Art. 26a
-StrVV) bei einem Erwerbsbetrag ab
-CHF 500.–
+StrVV) bei einem Erwerbsbetrag
+ab CHF 500.–
 
 5 bis 15 Prozent des
 Erwerbsbetrages,
@@ -6119,7 +6130,9 @@ Schiffen
 Ausstellen von Duplikaten für
 Bewilligungen oder Ausweise
 
-30.– bis 100.–
+20.– bis 100.–
+
+[Fassung vom 11. 1. 2012]
 
 3.8
 
@@ -6128,10 +6141,10 @@ gebührenfrei
 Adressdaten und Personalien in
 bestehenden Bewilligungen oder
 Ausweisen oder in den
-elektronischen Datenbanken (Ausser
-bei gleichzeitigem Umtausch in einen
-Führerausweis im
-Kreditkartenformat)
+elektronischen Datenbanken
+(Ausser bei gleichzeitigem
+Umtausch in einen Führerausweis
+im Kreditkartenformat)
 
 4.
 
@@ -6151,8 +6164,6 @@ a
 der Erteilung eines
 Lernfahrausweises
 
-100.- bis 500.-
-
 b
 
 der Zulassung zur
@@ -6160,11 +6171,15 @@ Führerprüfung
 
 c
 
-der prüfungsfreien Erteilung
-eines schweizerischen
+der prüfungsfreien
+Erteilung eines
+schweizerischen
 Führerausweises im
 Austausch gegen einen
-ausländischen Führerschein
+ausländischen
+Führerschein
+
+100.- bis 500.-
 
 100.- bis 500.-
 
@@ -6172,26 +6187,27 @@ ausländischen Führerschein
 
 4.1.2
 
-Verwarnungen gemäss SVG, VZV
+Verwarnungen gemäss SVG, VZV 80.– bis 400.–
 und BSG
 
 4.1.3
 
 Entzug oder Aberkennung des
 150.– bis 750.–
-Lernfahr-, Motorfahrzeugführer- oder
-Schiffsführerausweises, ausser bei
-vorsorglichen Entzügen oder
-Aberkennungen wegen körperlicher
-oder geistiger Krankheit
+Lernfahr-, Motorfahrzeugführeroder Schiffsführerausweises,
+ausser bei vorsorglichen
+Entzügen oder Aberkennungen
+wegen körperlicher oder geistiger
+Krankheit
 
 4.1.4
 
-Fahrverbot für Fahrzeuge, für die ein 60.– bis 300.–
-Führerausweis nicht erforderlich ist,
-und für Fuhrleute, ausser bei
-vorsorglichen Fahrverboten wegen
-körperlicher oder geistiger Krankheit
+Fahrverbot für Fahrzeuge, für die 60.– bis 300.–
+ein Führerausweis nicht
+erforderlich ist, und für Fuhrleute,
+ausser bei vorsorglichen
+Fahrverboten wegen körperlicher
+oder geistiger Krankheit
 
 4.1.5
 
@@ -6199,67 +6215,52 @@ Verkehrsunterricht
 a
 
 Anordnung nach Artikel 40
-VZV oder Weiterbildungskurs
-für Fahrzeugführerinnen und führer
+VZV oder
+Weiterbildungskurs für
+Fahrzeugführerinnen und führer
+
+100.– bis 400.–
 
 b
 
 Ausbleibegebühr
-
-80.– bis 400.–
-
-100.– bis 400.–
 
 100.– bis 400.–
 
 4.1.6
 
 Behandlung eines Gesuchs um
-80.– bis 400.–
 Rückgabe eines entzogenen
-Lernfahr- oder Führerausweises oder
-um Aufhebung eines Fahrverbotes
-oder einer Verweigerungsverfügung.
+Lernfahr- oder Führerausweises
+oder um Aufhebung eines
+Fahrverbotes oder einer
+Verweigerungsverfügung.
+
+80.– bis 400.–
 
 4.1.7
 
 Alle übrigen, in Ziffer 4.1 nicht
+ausdrücklich erwähnten
+Verfügungen und Massnahmen
+nach SVG, VZV und BSG
+
 100.– bis 500.–
-ausdrücklich erwähnten Verfügungen
-und Massnahmen nach SVG, VZV
-und BSG
 
 4.2
 
 Massnahmen gegenüber
 Fahrlehrerinnen und Fahrlehrern
 
-4.2.1 [Fassung vom 20. 8.
-
-Verwarnungen gemäss Artikel 26
+4.2.1 [Fassung vom 20. 8. 2008] Verwarnungen gemäss Artikel 26 100.– bis 500.–
 Absatz 1 der eidgenössischen
 Fahrlehrerverordnung
-
-100.– bis 500.–
-
-2008]
-
-4.2.2 [Fassung vom 20. 8.
-
-Entzug der Fahrlehrerbewilligung
-
-200.– bis 1000.–
-
-Anordnung einer Kontrollprüfung
+4.2.2 [Fassung vom 20. 8. 2008] Entzug der Fahrlehrerbewilligung 200.– bis 1000.–
+4.2.3 [Fassung vom 20. 8. 2008] Anordnung einer Kontrollprüfung
 gegenüber Fahrlehrerinnen und
 Fahrlehrern
 
 150.– bis 750.–
-
-2008]
-
-4.2.3 [Fassung vom 20. 8.
-2008]
 
 4.3
 
@@ -6276,30 +6277,25 @@ Administrativverfahren
 
 4.3.2
 
-Entscheide betreffend den Vollzug
-einer administrativen Massnahme
+Entscheide betreffend den
+Vollzug einer administrativen
+Massnahme
 
 80.– bis 400.–
 
 4.4
 
-Massnahmen gegenüber Halterinnen
-und Haltern von Fahrzeugen und
-Schiffen bzw. Inhaberinnen und
-Inhabern von Kontrollschildern,
-Kennzeichen und Ausweisen
+Massnahmen gegenüber
+Halterinnen und Haltern von
+Fahrzeugen und Schiffen bzw.
+Inhaberinnen und Inhabern von
+Kontrollschildern, Kennzeichen
+und Ausweisen
 
-4.4.1 [Fassung vom 12. 8.
-
-Entzug von Fahrzeug- oder
+4.4.1 [Fassung vom 12. 8. 2009] Entzug von Fahrzeug- oder
 Schiffsausweisen und/oder der
-Kontrollschilder bzw. Kennzeichen
-
-2009]
-
-4.4.2 [Fassung vom 20. 10.
-2004]
-
+Kontrollschilder bzw.
+Kennzeichen
 a
 
 mit geringem Aufwand
@@ -6312,25 +6308,27 @@ grossem Aufwand
 50.– bis 250.–
 250.– bis 1250.–
 
-Auftrag an die Polizei oder andere
-100.– bis 500.–
-Amtsstellen zum Einzug von Führeroder Fahrzeugausweisen,
-Kontrollschildern, Schiffsausweisen
-und -kennzeichen und/oder Auftrag
-für Zustellung und Aushändigung
+4.4.2 [Fassung vom 20. 10. 2004] Auftrag an die Polizei oder andere 100.– bis 500.–
+Amtsstellen zum Einzug von
+Führer- oder Fahrzeugausweisen,
+Kontrollschildern,
+Schiffsausweisen und kennzeichen und/oder Auftrag für
+Zustellung und Aushändigung
 nicht abgeholter,
-empfangsbedürftiger Postsendungen
-oder zur Vornahme besonderer
+empfangsbedürftiger
+Postsendungen oder zur
+Vornahme besonderer
 Abklärungen
 
 4.4.3
 
-Andere Massnahmen/Verfügungen
-gegenüber Halterinnen und Haltern
-von Fahrzeugen und Schiffen bzw.
-Inhaberinnen und Inhabern von
-Kontrollschildern, Kennzeichen und
-Ausweisen
+Andere
+Massnahmen/Verfügungen
+gegenüber Halterinnen und
+Haltern von Fahrzeugen und
+Schiffen bzw. Inhaberinnen und
+Inhabern von Kontrollschildern,
+Kennzeichen und Ausweisen
 
 50.– bis 250.–
 
@@ -6364,11 +6362,9 @@ Produktionskosten bei
 einmaliger oder
 wiederkehrender Leistung
 
-nach vertraglicher
-Vereinbarung
+nach vertraglicher Vereinbarung
 nach Aufwand
-nach vertraglicher
-Vereinbarung
+nach vertraglicher Vereinbarung
 
 5.2
 
@@ -6376,8 +6372,8 @@ Auskünfte
 
 5.2.1
 
-Halterauskünfte über elektronische
-Medien
+Halterauskünfte über
+elektronische Medien
 
 2.– bis 10.–
 je Auskunft
@@ -6389,31 +6385,27 @@ Auskünfte über TelebusinessNummern
 1.– bis 5.–
 je Auskunft
 
-5.2.3 [Eingefügt am 20. 10.
-2004]
-
-5.2.4 [Eingefügt am 12. 8.
-2009]
+5.2.3 [Eingefügt am 20. 10. 2004] Zugriff auf Daten im
+elektronischen Abrufverfahren
+5.2.4 [Eingefügt am 12. 8. 2009]
 
 5.3
 
-Zugriff auf Daten im elektronischen
-Abrufverfahren
-
-nach vertraglicher
-Vereinbarung
+nach vertraglicher Vereinbarung
 
 Halterauskünfte aufgrund von
-Nachschlagungen durch die Behörde
+Nachschlagungen durch die
+Behörde
 a
 
-geringe Anzahl gleichzeitiger,
-einfacher Abfragen (pauschal)
+geringe Anzahl
+gleichzeitiger, einfacher
+Abfragen (pauschal)
 
 b
 
-grosse Anzahl einfacher und
-komplexer Abfragen
+grosse Anzahl einfacher
+und komplexer Abfragen
 
 20.– bis 100.–
 
@@ -6426,39 +6418,42 @@ Verkehrssteuern und Gebühren
 a
 
 Halbjährliche
-Steuerveranlagung je Halbjahr
-und je Kontrollschild
+Steuerveranlagung je
+Halbjahr und je
+Kontrollschild
 
 b
 
-Behandlung von Teilzahlungsund Stundungsgesuchen bei
-Fahrzeughaltern mit grossem
-Fahrzeugbestand
-
-c
-
-schriftliche Androhung einer
-Betreibung [Eingefügt am 20.
+Behandlung von
+Teilzahlungs- und
+Stundungsgesuchen bei
+Fahrzeughaltern mit
+grossem Fahrzeugbestand
 
 10.– bis 50.–
 
 100.– bis 500.–
 
+c
+
+schriftliche Androhung
+einer Betreibung [Eingefügt
+
 30.– bis 150.–
 
-10. 2004]
+am 20. 10. 2004]
 
 5.4
 
 Verkauf von Drucksachen und
 Material
 
-nach vertraglicher
-Vereinbarung
+nach vertraglicher Vereinbarung
 
 5.5
 
-Expressporti, Nachnahmegebühren,
+Expressporti,
+Nachnahmegebühren,
 Frachtkosten
 
 nach effektivem Aufwand
@@ -6477,67 +6472,68 @@ Ortsbesichtigungen usw.)
 
 a
 
-Fahrt zu einem Kunden oder
-einer Kundin (inkl. Rückfahrt)
+Fahrt zu einem Kunden
+oder einer Kundin (inkl.
+Rückfahrt)
 
 b
 
-Fahrt zu mehreren Kundinnen
-oder Kunden
-
-Andere, in diesem Tarif nicht
-ausdrücklich genannte
-Bestätigungen, Bescheinigungen,
-Nachschlagungen oder
-Verrichtungen [Fassung vom 25. 10.
+Fahrt zu mehreren
+Kundinnen oder Kunden
 
 2.– bis 5.–
 pro km
+
 25.– bis 125.–
 je Kundin oder Kunde
 entsprechend Fahrdistanz
-20.– bis 100.–
 
-2006]
+Andere, in diesem Tarif nicht
+20.– bis 100.–
+ausdrücklich genannte
+Bestätigungen, Bescheinigungen,
+Nachschlagungen oder
+Verrichtungen [Fassung vom 25.
+10. 2006]
 
 5.8
 
 Andere, in diesem Tarif nicht
-ausdrücklich genannte Verfügungen
-
 50.– bis 250.–
-
-[Fassung vom 25. 10. 2006]
-
-5.9 [Eingefügt am 25. 10. 2006] Waagebenützung
-
-10.– bis 50.–
-
-5.10 [Eingefügt am 25. 10.
+ausdrücklich genannte
+Verfügungen [Fassung vom 25. 10.
 2006]
 
+5.9 [Eingefügt am 25. 10. 2006]
+
+Waagebenützung
+
+5.10 [Eingefügt am 25. 10. 2006] Kosten für Ersatzvornahmen,
+namentlich für das Auswassern,
+den Transport, das Lagern und
+Entsorgen von Schiffen oder das
+Entfernen von unzulässigen
+Installationen an
+Schiffsliegeplätzen
 6.
 
-Kosten für Ersatzvornahmen,
-nach Aufwand
-namentlich für das Auswassern, den
-Transport, das Lagern und Entsorgen
-von Schiffen oder das Entfernen von
-unzulässigen Installationen an
-Schiffsliegeplätzen
 Gebührenreduktion und
-Gebührenerlass [Titel Fassung vom
-12. 8. 2009]
+Gebührenerlass [Titel Fassung
+vom 12. 8. 2009]
 
 6.1
 
 Die Gebühren dieses Anhangs
-können ganz oder teilweise erlassen
-werden, wenn die Amtshandlung für
-eine Organisation mit dauerndem
-oder vorübergehendem
-gemeinnützigem oder wohltätigem
-Zweck erfolgt.
+können ganz oder teilweise
+erlassen werden, wenn die
+Amtshandlung für eine
+Organisation mit dauerndem oder
+vorübergehendem
+gemeinnützigem oder
+wohltätigem Zweck erfolgt.
+
+10.– bis 50.–
+nach Aufwand
 
 6.2 [Eingefügt am 12. 8. 2009]
 
@@ -6764,16 +6760,12 @@ Personenwagen
 
 Grundgebühren Spezialfahrzeuge 100
 
-60
-
 3.1.3
 
 Grundgebühren
 Wasserwerferfahrzeug inkl.
 Begleitmannschaft (sofern nicht
 anders geregelt)
-
-1000
 
 3.2
 
@@ -6818,6 +6810,10 @@ geregelt)
 3.3
 
 Boote
+
+60
+
+1000
 
 3.3.1
 
@@ -6956,6 +6952,8 @@ Aufschaltgebühr inkl. Erstellung
 des Einsatzdispositives, exkl.
 Brandalarmsysteme
 
+600
+
 4.3
 
 Gebühr für Fehlalarme (ohne
@@ -7021,8 +7019,6 @@ Ausweisverlustmeldung
 Herausgabe von Akten an
 Versicherungsgesellschaften
 
-600
-
 10 bis 80
 
 5.2
@@ -7038,8 +7034,6 @@ Befreiungsverfügung pro Person
 Bewilligung für die Verwendung 40
 von mehreren Diagrammscheiben
 (ausgenommen Taxi)
-
-40
 
 5.2.3
 
@@ -7069,6 +7063,10 @@ vorübergehendem
 gemeinnützigen oder wohltätigen
 Zweck erfolgt
 
+40
+
+20
+
 6.1.3
 
 der Anlass im kulturellen oder
@@ -7089,8 +7087,6 @@ Polizeikommando abschliessend.
 Diesen Betrag übersteigende
 Gesuche beurteilt die Polizei- und
 Militärdirektion (POM).
-
-20
 
 Anhang VI
 Gebührentarif der Finanzdirektion
@@ -7140,14 +7136,6 @@ bis zu einem Betrag von
 weniger als 2000 Franken
 pro Jahr
 
-gebührenfrei
-
-10 bis 40
-
-gebührenfrei
-
-gebührenfrei
-
 b
 
 ab einem Betrag von 2000
@@ -7162,6 +7150,14 @@ Franken
 Bearbeitung von
 Fristerstreckungsgesuchen in
 Steuersachen [Fassung vom 27.
+
+gebührenfrei
+
+10 bis 40
+
+gebührenfrei
+
+gebührenfrei
 
 50 bis 1000
 
@@ -7253,7 +7249,7 @@ Programme, Disketten usw.
 4.2 [Fassung vom 9. 11. 2011]
 
 Dienstleistungen im Bereich des
-Registerwesens
+Registerwesens,
 
 4.2.1 [Eingefügt am 9. 11. 2011]
 
@@ -7300,6 +7296,7 @@ Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag bere
 Multiplikation des in Artikel 4 vom allgemeinen Teil angegebenen Wertes. Für Gebühren nach Zeitaufwand
 ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
+
 1.
 
 Generalsekretariat
@@ -7414,8 +7411,6 @@ Gymnasiale Bildungsgänge
 
 Maturitätsprüfung
 
-250
-
 3.2.2
 
 Einschreibung in gymnasiale
@@ -7450,6 +7445,10 @@ Abschlussprüfung
 
 Duplikate von Diplomen und
 Ausweisen
+
+50 bis 100
+
+250
 
 50 bis 100
 
@@ -7520,9 +7519,6 @@ Mahnungen
 4.
 
 Amt für Hochschulen
-
-50 bis 100
-
 In den Gebühren unter Ziff. 4.1
 und 4.2 sind die Kosten für die
 Ausfertigung des Diploms oder
@@ -7530,6 +7526,7 @@ des Patents sowie der
 Äquivalenz- oder
 Anerkennungserklärung
 inbegriffen
+
 4.1
 
 Patent Sekundarlehrerinnen und lehrer
@@ -7704,8 +7701,6 @@ Reprographierechten für nicht
 wissenschaftliche Zwecke pro
 Aufnahme
 
-Nach Mietvertrag
-
 150
 
 5.2
@@ -7724,6 +7719,8 @@ Mal
 
 40
 
+Nach Mietvertrag
+
 Anhang VIII
 Gebührentarif der Bau-, Verkehrs- und Energiedirektion
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch
@@ -7734,6 +7731,7 @@ Kriterien durch die Fachämter vorgenommen. Für weitere, nur in Einzelfällen a
 der nachfolgenden Zusammenstellung nicht einzeln aufgeführte Gebührentatbestände, werden die Kosten
 nach dem effektiv entstehenden Aufwand berechnet.
 Die Gebühren der nicht aufgeführten Ämter der Bau-, Verkehrs- und Energiedirektion richten sich nach
+
 dem allgemeinen Teil der Gebührenverordnung.
 Taxpunkte
 1.
@@ -7796,6 +7794,14 @@ Toleranzstufe 3
 
 Toleranzstufen 4 und 5
 
+c
+
+Informationsebene
+Bodenbedeckung,
+Einzelobjekte, Rohrleitungen,
+Hoheitsgrenzen, dauernde
+Bodenverschiebungen
+
 8
 2
 0.5
@@ -7804,13 +7810,6 @@ Toleranzstufen 4 und 5
 3
 0.75
 
-c
-
-Informationsebene
-Bodenbedeckung,
-Einzelobjekte, Rohrleitungen,
-Hoheitsgrenzen, dauernde
-Bodenverschiebungen
 [Fassung vom 22. 9. 2010]
 
 -
@@ -7829,12 +7828,13 @@ d
 
 Informationsebene Höhen
 
+gemäss Tarif des Bundesamtes für
+Landestopografie (swisstopo)
+
 16
 4
 1
 
-gemäss Tarif des Bundesamtes für
-Landestopografie (swisstopo)
 e
 
 Gebäudeadressen [Eingefügt
@@ -7903,10 +7903,6 @@ Informationsebene
 Liegenschaften und
 Nomenklatur
 
-1.2
-0.4
-0.1
-
 -
 
 Toleranzstufen 1 und 2
@@ -7927,6 +7923,10 @@ Einzelobjekte, Rohrleitungen,
 Hoheitsgrenzen, dauernde
 Bodenverschiebungen,
 
+1.2
+0.4
+0.1
+
 1.8
 0.6
 0.15
@@ -7941,6 +7941,9 @@ Toleranzstufen 1 und 2
 
 Toleranzstufe 3
 
+2.4
+0.8
+
 -
 
 Toleranzstufen 4 und 5
@@ -7949,8 +7952,6 @@ d
 
 Informationsebene Höhen
 
-2.4
-0.8
 0.2
 
 gemäss Tarif des Bundesamtes für
@@ -8000,8 +8001,6 @@ Personen, die nur die
 Gebäudeadressen beziehen.
 [Eingefügt am 22. 9. 2010]
 
-gebührenfrei
-
 2.1.5
 
 Gebühren nach Ziffer 2.1.1 können
@@ -8030,6 +8029,9 @@ Vorschriften des Bundes.
 
 Geografische Daten in numerischer
 Form
+
+gebührenfrei
+
 a
 
 erster Datensatz pro
@@ -8059,13 +8061,15 @@ usw.)
 
 Zugriff mit Informatikmitteln auf
 geografische Daten je Kalenderjahr
+
+200 bis 1 000
+
 Die Jahresgebühr wird zu Beginn des
 Kalenderjahrs fällig. Wird das
 Zugriffsrecht nicht auf Beginn des
 Kalenderjahres erteilt, ist die
 Jahresgebühr im ersten Jahr pro rata
 temporis geschuldet.
-
 2.6
 
 Zugriff mit Informatikmitteln auf das
@@ -8079,9 +8083,8 @@ Jahresgebühr im ersten Jahr pro rata
 temporis geschuldet.
 a
 
-Banken
-
-200 bis 1 000
+Banken und PostFinance
+[Fassung vom 25. 1. 2012]
 
 Bemessungsgrundlage der Gebühr ist
 das Hypothekarvolumen im Kanton
@@ -8105,14 +8108,13 @@ b
 
 Gebäudeversicherung
 
-c
-
-Gemeinden [Fassung vom 14.
-
 0.008 Promille des
 Hypothekarvolumens
 5 000
 
+c
+
+Gemeinden [Fassung vom 14.
 10. 2009]
 
 Bemessungsgrundlage bildet die
@@ -8154,8 +8156,6 @@ e
 
 Notarinnen oder Notare
 
-2 000
-
 Haben mehrere Notarinnen bzw.
 Notare eines Büros mit gemeinsamer
 Buchhaltung Zugriff auf GRUDIS,
@@ -8175,6 +8175,8 @@ f
 Versorgungs- und
 Entsorgungswerke [Fassung
 vom 4. 5. 2011]
+
+2 000
 
 Bemessungsgrundlage bildet die
 Anzahl der durch das Werk
@@ -8233,6 +8235,10 @@ Bearbeitungskosten pro Stunde
 
 2.9
 
+2.10
+
+2.11
+
 40 bis 200
 
 90
@@ -8247,19 +8253,14 @@ b
 Ausarbeitung der
 Ausschreibungsunterlagen
 
-500 bis 2 500
-bis 2 Prozent des
-Vergabepreises
-
 c
-
-2.10
-
-2.11
 
 Bezug der
 Ausschreibungsunterlagen
 
+500 bis 2 500
+bis 2 Prozent des
+Vergabepreises
 100 bis 500
 
 Werkvertragswesen
@@ -8287,6 +8288,9 @@ b
 
 Express und Fax
 
+5 bis 25
+5 bis 25
+
 c
 
 Vermietung von technischen
@@ -8304,9 +8308,6 @@ Abfall [Fassung vom 29. 10. 2008]
 3.1
 
 Subventionsrückforderungen
-
-5 bis 25
-5 bis 25
 
 50 bis 250 pro Tag
 
@@ -8332,7 +8333,10 @@ nach Wasserversorgungsgesetz
 nach WVG sowie Nutzung der
 Wasserkräfte und Gebrauchswasser
 nach Wassernutzungsgesetz (WNG)
-[Fassung vom 4. 5.. 2011]
+
+120 bis 580
+
+[Fassung vom 4. 5. 2011]
 
 3.3.1
 
@@ -8454,6 +8458,7 @@ mit Benützung Ladekran und
 Abstützrohren.
 
 290
+
 360
 390
 
@@ -8472,9 +8477,10 @@ Mähschiff Wohlensee, pro
 Betriebsstunde
 Langzeiteinsätze können pauschal
 verrechnet werden. [Fassung vom 9.
-11. 2011]
 
 520
+
+11. 2011]
 
 3.4.3
 
@@ -8504,8 +8510,6 @@ Umstellungen der Wehrtore aufgrund
 spezieller Begehren [Fassung vom 9.
 11. 2011]
 
-3.6
-
 a
 
 Grundpauschale
@@ -8515,6 +8519,11 @@ b
 zusätzlicher Aufwand während
 der Arbeitszeit pro Stunde (8
 bis 17 Uhr)
+
+170
+140
+
+3.6
 
 c
 
@@ -8528,9 +8537,6 @@ d
 zusätzlicher Aufwand während
 der Nacht pro Stunde (22 bis 6
 Uhr)
-
-170
-140
 
 170
 
@@ -8555,6 +8561,9 @@ zu keinen Beanstandungen
 führen und die nachfolgend
 nicht speziell geregelt sind.
 
+120 bis 4590
+gebührenfrei
+
 Für Leistungen, die im Rahmen der
 gesetzlichen Bestimmungen dauernd
 oder gelegentlich durch Private
@@ -8562,10 +8571,6 @@ erbracht werden, können von den
 nachstehenden Gebühren
 abweichende Tarife festgelegt
 werden.
-
-120 bis 4590
-gebührenfrei
-
 3.8 [Fassung vom 9. 11. 2011] ARA-Beratung und ARA-Kontrolle:
 Gebührenfrei sind die periodischen
 Kontrollen bei Kläranlagen über 100
@@ -8578,9 +8583,6 @@ Fällen kommen folgende Gebühren
 zur Anwendung:
 
 3.9
-
-3.10 [Fassung vom 9. 11.
-2011]
 
 a
 
@@ -8614,6 +8616,20 @@ Betriebsbewilligungen für
 Reaktor- und
 Reststoffdeponien
 
+230 bis 580
+230 bis 920
+350 bis 920
+120 bis 920
+
+230 bis 3440
+
+230 bis 1720
+
+1150 bis 3340
+
+3.10 [Fassung vom 9. 11.
+2011]
+
 d
 
 Betriebsbewilligungen für
@@ -8625,17 +8641,6 @@ Bewilligungen für
 Gemeindesammelstellen
 
 Materialentnahmen (pro 100 m3)
-
-230 bis 580
-230 bis 920
-350 bis 920
-120 bis 920
-
-230 bis 3440
-
-230 bis 1720
-
-1150 bis 3340
 
 120 bis 860
 
@@ -8664,8 +8669,6 @@ Gebührenrahmens existieren
 weitere, detaillierte
 Abstufungen, die sich nach
 dem Tankinhalt richten.
-
-130 bis 3100
 
 b
 
@@ -8702,6 +8705,16 @@ Computerauszüge, je Adresse
 3.13
 
 Gewässer- und Bodenschutzlabor
+
+130 bis 3100
+
+290
+
+350
+120
+
+0,2 bis 0,6
+
 a
 
 Die Gebühr für
@@ -8731,13 +8744,6 @@ Erläuterungen zu den
 zahlenmässigen Ergebnissen
 werden dem Aufwand
 entsprechend festgesetzt.
-
-290
-
-350
-120
-
-0,2 bis 0,6
 
 d
 
@@ -8924,6 +8930,7 @@ bleiben vorbehalten. Sie
 bedürfen der Zustimmung der
 Finanzdirektion. Ausstellung
 der Verfügung
+
 120
 –
 
@@ -9074,14 +9081,13 @@ eines Berichtes, Passation und
 Eintragung von jedem
 erwerbsfähigen Mündel
 
+20
+
 3.4.1
 
 Jedes Mündel bezahlt zudem
 einen Zuschlag bei einem reinen
 Vermögen
-
-20
-
 von über Fr. 10 000.– bis Fr. 20
 000.–
 
@@ -9149,6 +9155,9 @@ wobei Bruchteile von mehr als Fr.
 500 000.– als ganze Million
 gerechnet werden, zusätzlich
 jedoch höchstens
+
+1500
+
 3.4.2
 
 Werden Vermögen mehrerer
@@ -9167,8 +9176,6 @@ für die Beistand- und Beiratschaft.
 4.
 
 Erbschaftssachen
-
-1500
 
 4.1
 
@@ -9273,9 +9280,6 @@ von über Fr. 500 000.– bis Fr. 1
 von über Fr. 1 000 000.– bis Fr. 2 150
 000 000.–
 von über Fr. 2 000 000.–
-
-250
-
 4.10
 
 Anordnung des öffentlichen
@@ -9284,6 +9288,9 @@ Kontrolle der Eingaben sowie die
 Überweisung der Akten an die
 Notarin oder den Notar bei einem
 Rohvermögen
+
+250
+
 bis Fr. 75 000.–
 
 100
@@ -9594,9 +9601,9 @@ betr. die Aufsicht über die Stiftungen und die Vorsorgeeinrichtungen, BAG 95–
 über die Durchführung des Versicherungsobligatoriums und über die Verbilligung von Prämien in der
 obligatorischen Krankenpflegeversicherung, BAG 95–102 (Art. 30), in Kraft am 1. 1. 1996
 20.12.1995 V
-
 Spielapparateverordnung, BAG 96–11 (Art. 23), in Kraft am 1. 3. 1996
 20.12.1995 V
+
 BAG 96–10, in Kraft am 1. 3. 1996
 24.4.1996 V
 BAG 96–35, in Kraft am 1. 7. 1996
@@ -9646,9 +9653,9 @@ Diese Änderungen treten mit Ausnahme der Ziffer 1.6 des Anhanges IIB auf den 1.
 Die Ziffer 1.6 des Anhanges IIB tritt auf den 1. April 1999 in Kraft.
 28.10.1998 V
 über die Besteuerung der Strassenfahrzeuge, BAG 98–77 (Art. 25), in Kraft am 1. 1. 1999
-
 18.11.1998 V
 BAG 99–1, in Kraft am 1. 2. 1999
+
 28.4.1999 V
 über den Vollzug des eidgenössischen Waffenrechts, BAG 99–42 (Art. 24), in Kraft am 1. 7. 1999
 12.5.1999 V
@@ -9698,9 +9705,9 @@ Gesundheitsverordnung, BAG 01–79 (Art. 90), in Kraft am 1. 1. 2002
 BAG 01–81, in Kraft am 1. 1. 2002
 19.6.2002 V
 BAG 02–40, in Kraft am 1. 9. 2002
-
 22.8.2002 V
 BAG 02–58, in Kraft am 22. 8. 2002
+
 23.10.2002 EV
 zur eidgenössischen Ausweisweisverordnung, BAG 02–78 (Art. 7), in Kraft am 1. 10. 2002
 23.10.2002 V
@@ -9750,9 +9757,9 @@ BAG 04–80, in Kraft am 1. 1. 2005
 20.10.2004 V
 Strassenverkehrsverordnung, BAG 04–84 (Art. 71), in Kraft am 1. 1. 2005
 20.10.2004 V
-
 BAG 04–86, in Kraft am 1. 1. 2005
 26.1.2005 V
+
 Organisationsverordnung BVE, BAG 05–11 (II.), in Kraft am 1. 4. 2005
 23.3.2005 V
 BAG 05–25, in Kraft am 1. 6. 2005
@@ -9804,9 +9811,9 @@ dem Inkrafttreten dieser Änderung erteilt worden ist.
 29.8.2007 V
 BAG 07–93, in Kraft am 1. 11. 2007
 17.10.2007 V
-
 BAG 07–108, in Kraft am 1. 1. 2008
 7.11.2007 V
+
 Mittelschulverordnung, BAG 08–9 (Art. 93), in Kraft am 1. 8. 2008
 7.5.2008 V
 Mittelschulverordnung, BAG 08–57 (II.), in Kraft am 1. 8. 2008
@@ -9856,9 +9863,9 @@ BAG 10–10, in Kraft am 1. 3. 2010
 25.8.2010 V
 Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
 22.9.2010 V
-
 BAG 10–71, in Kraft am 1. 1. 2011
 22.9.2010 V
+
 BAG 10–76, in Kraft am 1. 1. 2011
 27.10.2010 V
 über die beruflichen Tätigkeiten im Gesundheitswesen, BAG 10–96 (II.), in Kraft am 1. 1. 2011
@@ -9885,3 +9892,7 @@ BAG 11–134, in Kraft am 1. 1. 2012
 welche ab dem Schuljahr 2012/2013 abgenommen werden.
 2. Die Gebühren gemäss Ziffer II 4., 5. und 6. werden erstmals für das Frühjahressemester 2012
 nach dem neuen Tarif erhoben.
+11.1.2012 V
+BAG 12–15, in Kraft am 1. 4. 2012
+25.1.2012 V
+über das Grundstückdateninformationssystem, BAG 12–22 (II.), in Kraft am 1. 4. 2012
