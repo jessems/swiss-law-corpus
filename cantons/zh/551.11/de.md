@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.11"
 title: "Kantonspolizeiverordnung"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/123966/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/123969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22289"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ ten, Soldatinnen und Soldaten sowie Aspirantinnen und Aspiranten.
 3 Die Kommandantin oder der Kommandant und die ihr oder ihm
 direkt unterstellten Offizierinnen und Offiziere bilden das Polizeikommando.
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 1
 
@@ -92,20 +92,21 @@ Anstellung
 § 9.7 Die Anstellung als Aspirantin oder Aspirant erfolgt durch
 das Polizeikommando.
 
+Ausbildung
+
+§ 10.10 Die Aspirantinnen und Aspiranten für das Polizeikorps
+absolvieren die Zürcher Polizeischule ZHPS (Polizeischule).
+
 2
 
 Kantonspolizeiverordnung (KapoV)
 
 551.11
 
-§ 10.6 1 Die Aspirantinnen oder Aspiranten für das Polizeikorps Ausbildung
-absolvieren die Polizeischule. Aspirantinnen oder Aspiranten anderer
-Polizeikorps können zur Schule zugelassen und bei der Kantonspolizei
-ausgebildet werden, sofern sie das Auswahlverfahren der Kantonspolizei oder ein vergleichbares Verfahren abgeschlossen haben.
-2 Die Sicherheitsdirektion legt die Richtlinien für die Grundausbildung und die weitere Ausbildung fest.
-§ 11.7 Wer die Polizeischule oder die eidgenössische Fachprüfung Aufnahme in
-als Polizistin oder Polizist erfolgreich absolviert hat, wird durch Verfü- das Polizeikorps
-gung des Polizeikommandos unter Vorbehalt der Leistung des Gelübdes als Polizistin oder Polizist in das Polizeikorps aufgenommen.
+§ 11.10 Wer die Polizeischule und die eidgenössische Berufsprü- Aufnahme in
+fung als Polizistin oder Polizist erfolgreich absolviert hat, wird durch das Polizeikorps
+Verfügung des Polizeikommandos unter Vorbehalt der Leistung des
+Gelübdes als Polizistin oder Polizist in das Polizeikorps aufgenommen.
 § 12. 1 Ehemalige Korpsangehörige sowie genügend ausgebildete Wiederaktive und ehemalige Angehörige anderer Polizeikorps können unter aufnahme,
 sinngemässer Anwendung der Aufnahmebedingungen nach §§ 8 und Übernahme
 11 in das Polizeikorps aufgenommen werden.6
@@ -125,24 +126,18 @@ es» geleistet.
 B. Einreihung, Beförderung, Zulagen, Vergütungen
 § 14.6 Der Regierungsrat legt den Einreihungsplan für die Ange- Einreihungsplan
 hörigen des Polizeikorps nach den Grundsätzen des allgemeinen Personalrechts fest.
+§ 15.6 Bei der Schaffung neuer und bei wesentlicher Änderung Stellenwertdes Aufgabeninhalts bestehender Funktionen ist der Stellenwert nach stufenplan
+den im Rahmen des Projekts «Stellenbewertung Kantonspolizei» gültigen Grundsätzen und Richtlinien zu ermitteln.
+§ 16.8 Als Beförderung gilt die Verleihung eines höheren Dienst- Beförderung
+grades.
 
-1. 4. 11 - 72
+1. 4. 12 - 76
 
 3
 
 551.11
 
 Kantonspolizeiverordnung (KapoV)
-
-Stellenwertstufenplan
-
-§ 15.6 Bei der Schaffung neuer und bei wesentlicher Änderung
-des Aufgabeninhalts bestehender Funktionen ist der Stellenwert nach
-den im Rahmen des Projekts «Stellenbewertung Kantonspolizei» gültigen Grundsätzen und Richtlinien zu ermitteln.
-
-Beförderung
-
-§ 16.8 Als Beförderung gilt die Verleihung eines höheren Dienstgrades.
 
 Funktionszulage
 
@@ -180,25 +175,34 @@ privaten Motorfahrzeuge, die sie jederzeit zu dienstlichen Zwecken zur
 Verfügung stellen, angemessene Beiträge. Er leistet einen Beitrag für
 Polizeihunde der Angehörigen der Polizeikorps.
 
+C. Arbeitszeit
+Festsetzung
+
+§ 22. Das Polizeikommando setzt die Schichtung der Arbeitszeit
+fest.
+
+Überzeit
+
+§ 23. 1 Überzeitarbeit der Korpsangehörigen im Rahmen des
+ordentlichen Aufgabenbereichs kann pauschal durch Ruhetage abgegolten werden.
+2 Die Überzeit, welche Korpsangehörige sowie Aspirantinnen und
+Aspiranten für das Polizeikorps bei kommandierten und ausserordentlichen Einsätzen leisten, wird nach den Bestimmungen des allgemeinen Personalrechts ausgeglichen.6
+
 4
 
 Kantonspolizeiverordnung (KapoV)
 
 551.11
 
-C. Arbeitszeit
-§ 22. Das Polizeikommando setzt die Schichtung der Arbeitszeit Festsetzung
-fest.
-§ 23. 1 Überzeitarbeit der Korpsangehörigen im Rahmen des Überzeit
-ordentlichen Aufgabenbereichs kann pauschal durch Ruhetage abgegolten werden.
-2 Die Überzeit, welche Korpsangehörige sowie Aspirantinnen und
-Aspiranten für das Polizeikorps bei kommandierten und ausserordentlichen Einsätzen leisten, wird nach den Bestimmungen des allgemeinen Personalrechts ausgeglichen.6
-
 D. Besondere Bestimmungen
 § 24. Den Angehörigen der Kantonspolizei wird die nötige Dienst- Dienstkleidung,
 kleidung auf Staatskosten abgegeben. Die Abgabe der Waffen und der persönliche
 Ausrüstung
 übrigen Ausrüstung erfolgt leihweise.
+§ 24 a.9 Die Angehörigen der Kantonspolizei in Uniform tragen Namensschilder
+auf den dafür vorgesehenen Kleidungsstücken Namensschilder. Davon ausgenommen sind Einsätze im unfriedlichen Ordnungsdienst und
+Einsätze von Interventionseinheiten. Die Kommandantin oder der
+Kommandant kann weitere Ausnahmen festlegen.
 § 25. Der Regierungsrat erlässt ein Dienstreglement über die DienstGrundsätze der Polizeiorganisation und der Ausübung des Polizei- reglement
 dienstes4.
 
@@ -216,7 +220,13 @@ bisherigen
 Rechts
 betreffend das Kantonspolizeikorps vom 8. Mai 1974 aufgehoben.
 
-1. 4. 11 - 72
+Übergangsrecht zur Änderung vom 5. November 2008 (OS 63, 595)
+1 Korpsangehörige, die bis zum 31. Dezember 2008 der FlughafenSicherheitspolizei angehörten, behalten beim Übertritt in das Polizeikorps ihren Dienstgrad sowie ihre Einreihung in der Stellenwertstufe
+und Lohnklasse gemäss bisheriger Regelung bei der Flughafen-Sicherheitspolizei.
+2 Das Polizeikommando bietet Zusatzausbildungen an, um Angehörigen der ehemaligen Flughafen-Sicherheitspolizei zu ermöglichen,
+eine ihrer bisherigen Funktion entsprechende Funktion beim Polizeikorps zu übernehmen.
+
+1. 4. 12 - 76
 
 5
 
@@ -224,11 +234,6 @@ betreffend das Kantonspolizeikorps vom 8. Mai 1974 aufgehoben.
 
 Kantonspolizeiverordnung (KapoV)
 
-Übergangsrecht zur Änderung vom 5. November 2008 (OS 63, 595)
-1 Korpsangehörige, die bis zum 31. Dezember 2008 der FlughafenSicherheitspolizei angehörten, behalten beim Übertritt in das Polizeikorps ihren Dienstgrad sowie ihre Einreihung in der Stellenwertstufe
-und Lohnklasse gemäss bisheriger Regelung bei der Flughafen-Sicherheitspolizei.
-2 Das Polizeikommando bietet Zusatzausbildungen an, um Angehörigen der ehemaligen Flughafen-Sicherheitspolizei zu ermöglichen,
-eine ihrer bisherigen Funktion entsprechende Funktion beim Polizeikorps zu übernehmen.
 3 Das Angebot richtet sich an Angehörige der ehemaligen Flughafen-Sicherheitspolizei, denen eine entsprechende Stelle beim Polizeikorps zugesagt worden ist.
 
 1
@@ -244,6 +249,10 @@ Kraft seit 1. Januar 2009.
 seit 1. Juli 2010.
 8 Fassung gemäss RRB vom 15. Dezember 2010 (OS 66, 133; ABl 2010, 3075).
 In Kraft seit 1. März 2011.
+9 Eingefügt durch RRB vom 13. Dezember 2011 (OS 67, 104; ABl 2011, 3842).
+In Kraft seit 1. April 2012.
+10 Fassung gemäss RRB vom 13. Dezember 2011 (OS 67, 104; ABl 2011, 3842).
+In Kraft seit 1. April 2012.
 2
 
 6
