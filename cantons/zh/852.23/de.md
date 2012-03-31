@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.23"
 title: "Verordnung über die Vermittlung von Pflegeplätzen und die Bewilligung von Kinder- und Jugendheimen, Kinderkrippen und Kinderhorten"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/128775/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/128777/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22942"
 format: "pdf"
 ---
@@ -23,7 +23,6 @@ gestützt auf Art. 1 und 13 ff. der Verordnung über die Aufnahme von
 Kindern zur Pflege und Adoption vom 19. Oktober 19775 sowie §§ 10 a
 und 12 des Gesetzes über die Jugendheime und die Pflegekinderfürsorge vom 1. April 19623,
 beschliesst:
-
 A. Vermittlung von Pflegeplätzen
 § 1. 1 Eine Vermittlungstätigkeit gemäss § 10 a des Gesetzes nimmt Vermittlungstätigkeit
 wahr, wer für Minderjährige Hinweise anbietet
@@ -43,30 +42,23 @@ c. die organisatorischen Grundlagen.
 Kindes. Sie geben insbesondere Auskunft über
 a. die Auswahl der Pflege- und Heimplätze und
 b. die Zusammenarbeit mit den Beteiligten.
+§ 4. Die organisatorischen Grundlagen umfassen
+a. die Organisationsform,
+b. die personellen Mittel,
+1. 10. 12 - 78
 
-1. 4. 12 - 76
+c. Organisatorische
+Grundlagen
 
 1
 
 852.23
-c. Organisatorische
-Grundlagen
-
-a.
-b.
-c.
-d.
-e.
 
 Vermittlung Pflegeplätze, Bewilligung Kinder- und Jugendheime
 
-§ 4. Die organisatorischen Grundlagen umfassen
-die Organisationsform,
-die personellen Mittel,
-die Kompetenzregelung,
-die wirtschaftlichen Grundlagen,
-die Tarife für die Vermittlung.
-
+c. die Kompetenzregelung,
+d. die wirtschaftlichen Grundlagen,
+e. die Tarife für die Vermittlung.
 d. Fachliche
 Anforderungen
 
@@ -105,14 +97,16 @@ als fünf Kinder bis zum vollendeten 12. Lebensjahr in der Regel tagsüber aufne
 pro Woche geöffnet sind.
 
 Bewilligungspflicht und
--voraussetzungen
+-voraussetzungen für Kinderhorte und
+Kinderkrippen
 
-§ 10. 1 Das Amt bewilligt den Betrieb von Kinder- und Jugendheimen.
-2 Die Vormundschaftsbehörde der Standortgemeinde bewilligt den
-Betrieb von Kinderhorten und Kinderkrippen. Die Städte Zürich und
-Winterthur können eine andere Stelle als zuständig bezeichnen.
-3 Von Schul- oder Einheitsgemeinden geführte Kinderhorte sind
+§ 10.7 1 Die Vormundschaftsbehörde der Standortgemeinde bewilligt den Betrieb von Kinderhorten und Kinderkrippen. Die Städte Zürich
+und Winterthur können eine andere Stelle als zuständig bezeichnen.
+2 Von Schul- oder Einheitsgemeinden geführte Kinderhorte sind
 nicht bewilligungspflichtig.
+3 Die Bewilligung wird erteilt, wenn die Kinderkrippe oder der
+Kinderhort insbesondere die sozialpädagogischen Grundsätze, die institutionelle Rahmenbedingungen und die räumlichen Anforderungen
+erfüllt. Die Bildungsdirektion erlässt Richtlinien über die Bewilligungsvoraussetzungen und den Betrieb von Kinderkrippen und Kinderhorten.
 
 2
 
@@ -120,10 +114,14 @@ Vermittlung Pflegeplätze, Bewilligung Kinder- und Jugendheime
 
 852.23
 
-4 Die Bewilligung wird erteilt, wenn die Kinderkrippe oder der
-Kinderhort insbesondere die sozialpädagogischen Grundsätze, die institutionelle Rahmenbedingungen und die räumlichen Anforderungen
-erfüllt. Die Bildungsdirektion erlässt Richtlinien über die Bewilligungsvoraussetzungen und den Betrieb von Kinderkrippen und Kinderhorten.
-
+§ 10 a.6 1 Das Amt bewilligt der Trägerschaft den Betrieb von BewilligungsKinder- und Jugendheimen, wenn diese die Voraussetzungen gemäss pflicht und
+Art. 15 der Verordnung vom 19. Oktober 1977 über die Aufnahme von -voraussetzungen für KinderKindern zur Pflege und zur Adoption (PAVO)5 erfüllen.
+und Jugend2 Mit dem Bewilligungsgesuch ist ein Konzept einzureichen, das heime
+zusätzlich zu den Angaben gemäss Art. 14 PAVO5 Auskunft gibt über:
+a. die sozialpädagogischen Grundsätze,
+b. das Qualitätsmanagement.
+3 Die Bildungsdirektion erlässt Ausführungsvorschriften zu den
+Bewilligungsvoraussetzungen.
 § 11. 1 Die Aufsicht über die Kinder- und Jugendheime richtet sich Aufsicht
 nach den §§ 4 ff. der Verordnung über die Jugendheime vom 4. Oktober 19624.
 2 Kinderhorte und Kinderkrippen unterstehen der Aufsicht der
@@ -144,8 +142,12 @@ Inkrafttreten: 1. April 2012.
 3 LS 852.2.
 4 LS 852.21.
 5 SR 211.222.338.
+6 Eingefügt durch RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05).
+In Kraft seit 1. Januar 2012.
+7 Fassung gemäss RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05).
+In Kraft seit 1. Januar 2012.
 2
 
-1. 4. 12 - 76
+1. 10. 12 - 78
 
 3
