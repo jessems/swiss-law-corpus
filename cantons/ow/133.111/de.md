@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "133.111"
 title: "Ausführungsbestimmungen über die Aufgaben und Gliederung der Departemente"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/65672/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/65674/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12718"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 Ausführungsbestimmungen
 über die Aufgaben und Gliederung der
 Departemente
-vom 4. Juni 20021
+vom 4. Juni 2002 1
 
 Der Regierungsrat des Kantons Obwalden,
 gestützt auf Artikel 30, 31 und 38 der Organisationsverordnung, Fassung
-vom 2. Dezember 20012,
+vom 2. Dezember 2001 2,
 beschliesst:
 
 1. Aufgaben
@@ -30,10 +30,10 @@ Der Staatskanzlei sind folgende Aufgabenbereiche zugeteilt:
 
 a. Kanzlei:
 1. Sekretariat von Regierungsrat und Kantonsrat,
-2. Information der Öffentlichkeit, Internet,3
+2. Information der Öffentlichkeit, Internet, 3
 3. Protokoll und offizielle Anlässe,
 4. Amtsblatt,
-5. Ausweisschriften und Beglaubigungen,4
+5. Ausweisschriften und Beglaubigungen, 4
 6. Weibel- und Kurierdienste;
 b. Rechtsdienst:
 1. Rechtsberatung und -vertretung von Regierungsrat und Kantonsrat,
@@ -45,7 +45,6 @@ c. Staatsarchiv:
 Dokumentation von Kantonsrat, Regierungsrat und kantonaler
 Verwaltung sowie (teilweise) der Gerichte,
 2. Sammeln von Quellen zur Kantonsgeschichte und von Amtsdruckschriften,
-
 1
 
 2
@@ -70,8 +69,9 @@ Nachtrag vom 9. Februar 2010, in Kraft seit 1. Juli 2010 (ABl 2010, 303), die
 Ausführungsbestimmungen über die Anpassung des Verordnungsrechts des
 Regierungsrats an die Justizreform im Bereich der Zivil- und Strafrechtspflege
 (Ausführungsbestimmungen zur Justizreform) vom 6. Dezember 2010, in Kraft seit
-1. Januar 2011 (ABl 2010, 2394 Ziff. 1), und Nachtrag vom 14. Dezember 2010, in
-Kraft seit 1. Januar 2011 (ABl 2010, 2453)
+1. Januar 2011 (ABl 2010, 2394 Ziff. 1), Nachtrag vom 14. Dezember 2010, in Kraft
+seit 1. Januar 2011 (ABl 2010, 2453), und Nachtrag vom 31. Januar 2012, in Kraft seit
+1. April 2012 (ABl 2012, 227)
 GDB 133.11
 Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
@@ -95,7 +95,7 @@ und Gerichte,
 3. Mitwirkung bei der Aufsicht und beim Controlling über die
 Geschäftsführung von Regierungsrat und kantonaler Verwaltung,
 4. Sekretariat der Geschäfts- und Rechnungsprüfungskommission
-(GRPK);5
+(GRPK); 5
 e. Ratssekretariat des Kantonsrats:
 1. Planung und Organisation der Sitzungen des Kantonsrats, der
 Ratsleitung sowie in Verbindung mit der Staatskanzlei und den
@@ -106,12 +106,12 @@ Dokumentationen und Auskünften aus der Staatsverwaltung für
 Ratspräsidium, Kommissionen und Ratsmitglieder,
 4. Sekretariat der Rechtspflegekommission (RPK) sowie der
 Kommission für strategische Planung und Aussenbeziehungen
-(KSPA).6
+(KSPA). 6
 2
 
 Der Staatskanzlei ist zugewiesen:
 
-a. der oder die Beauftragte für Datenschutz.7
+a. der oder die Beauftragte für Datenschutz. 7
 Art. 2
 1
 
@@ -120,12 +120,12 @@ Finanzdepartement
 Dem Finanzdepartement (FD) sind folgende Aufgabenbereiche zugeteilt:
 
 a. Departementssekretariat:
-1. ...8
-2. E-Government;9
+1. ... 8
+2. E-Government; 9
 b. Personalamt:
 1. Personalwesen u.a. mit:
 – Personaladministration und -rekrutierung,
-– Personalrecht, Personalinformation,10
+– Personalrecht, Personalinformation, 10
 – Personalentwicklung, Lehrlinge,
 – Personenversicherungen, berufliche Vorsorge,
 2. Verwaltungsorganisation mit:
@@ -139,7 +139,7 @@ c. Finanzverwaltung:
 Verantwortlichkeit,
 Sachund
 Haftpflichtversicherungen,
-5. ...11
+5. ... 11
 6. Beschaffung von Büromaterial und -maschinen,
 7. Verwaltung des Lotterie-Fonds,
 8. allgemeine Verwaltungsgebühren, Salzregal,
@@ -163,15 +163,17 @@ AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
-9. Steuerbezug,
+9. Steuerbezug mit:
+– Inkasso in Strafsachen,
+– Inkasso in Opferhilfesachen, 12
 10. Postdienstleistungen,
 11. Banken, Bankdienstleistungen;
 d. Steuerverwaltung:
 1. Steuern,
-2. Grundstückschätzung,12
-3. Prämienverbilligung in der Krankenversicherung;13
-e. Gesundheitsamt:14
-1. Gesundheitsvorsorge (eingeschlossen Krankheitsbekämpfung, Schulgesundheitsdienst),15
+2. Grundstückschätzung, 13
+3. Prämienverbilligung in der Krankenversicherung; 14
+e. Gesundheitsamt: 15
+1. Gesundheitsvorsorge (eingeschlossen Krankheitsbekämpfung, Schulgesundheitsdienst), 16
 2. koordinierter Sanitätsdienst,
 3. Heilmittel, Betäubungsmittel (eingeschlossen Tierheilmittel),
 4. Giftinspektorat,
@@ -190,7 +192,7 @@ Viehhandel,
 Hundehaltung), Fleischhygiene, Tierseuchenkasse.
 2
 
-Dem Finanzdepartement sind zugewiesen:16
+Dem Finanzdepartement sind zugewiesen: 17
 a. Informatikleistungszentrum Obwalden/Nidwalden (ILZ):
 1. Informatikdienstleistungen,
 2. Telekommunikationsdienstleistungen;
@@ -199,21 +201,19 @@ c. Kantonsspital:
 1. Spitalmässige Grundversorgung.
 Art. 3
 
-Sicherheits- und Justizdepartement 17
+Sicherheits- und Justizdepartement 18
 
 1
-Dem Sicherheits- und Justizdepartement (SJD) sind folgende Aufgabenbereiche zugeteilt:18
+Dem Sicherheits- und Justizdepartement (SJD) sind folgende Aufgabenbereiche zugeteilt: 19
 
 a. Departementssekretariat:
-1. ...19
-b. Amt für Justiz20:
+1. ... 20
+b. Amt für Justiz 21:
 1. Verfassungsrecht,
 2. Volksrechte mit:
-– Initiative und Referendum (Durchführung durch Staatskanzlei),21
+– Initiative und Referendum (Durchführung durch Staatskanzlei), 22
 – Wahl- und Abstimmungsrecht (Durchführung durch Staatskanzlei),
-3. ...22
-4. Enteignungsrecht,
-
+3. ... 23
 12
 13
 14
@@ -226,6 +226,7 @@ b. Amt für Justiz20:
 21
 22
 
+Ziff. 9 geändert durch Nachtrag vom 31. Januar 2012
 Eingefügt durch Nachtrag vom 21. September 2004
 Geändert durch Nachtrag vom 10. Juni 2008
 Bst. e eingefügt durch Nachtrag vom 10. Juni 2008
@@ -236,44 +237,44 @@ Geändert durch Nachtrag vom 10. Juni 2008
 Aufgehoben durch Nachtrag vom 11. August 2009
 Geändert durch Nachtrag vom 14. Dezember 2010
 Geändert durch Nachtrag vom 10. Juni 2008
-Aufgehoben durch Nachtrag vom 14. Dezember 2010
 
 AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
-5. Datenschutzrecht (ohne Beauftragte oder Beauftragter für Datenschutz),23
+4. Enteignungsrecht,
+5. Datenschutzrecht (ohne Beauftragte oder Beauftragter für Datenschutz), 24
 6. Gerichtsorganisation mit:
 – Zivil-, Straf- und Verwaltungsrechtsverfahren (ohne Gerichtsverwaltung),
-7. Beurkundungsrecht und Anwaltsrecht,24
+7. Beurkundungsrecht und Anwaltsrecht, 25
 8. Strafrecht mit:
 – Straf- und Massnahmenvollzug,
-– Bewährungshilfe,25
-– Gefängnisverwaltung,26
+– Bewährungshilfe, 26
+– Gefängnisverwaltung, 27
 – Begnadigungen,
-– Inkasso in Strafsachen,
+– ... 28
 9. Bürgerrecht,
 10. Aufsicht über Gemeinden, Korporationen, Teilsamen und Alpgenossenschaften, Flurgenossenschaften (ohne technische Aufsicht)
 und
 Wasserversorgungsgenossenschaften
 (ohne
 technische
-Aufsicht), ohne Wuhrgenossenschaften,27
+Aufsicht), ohne Wuhrgenossenschaften, 29
 11. Zivilrecht mit:
 – zivilrechtliche Verhältnisse (Zivilstand, Namensänderung),
 – Schlichtungswesen (unter Vorbehalt der Aufsicht durch das
-Obergericht),28
+Obergericht), 30
 12. Einwohnerkontrolle,
 13. Schuldbetreibung und Konkurs (unter Vorbehalt der Aufsicht durch
-das Obergericht),29
+das Obergericht), 31
 14. öffentliche Versteigerung,
 15. Sekretariat Steuerrekurskommission,
-16. Opferhilfe (Entschädigung und Genugtuung).30
+16. Opferhilfe (Entschädigung und Genugtuung). 32
 c. Kantonspolizei:
 1. Kantonspolizei mit:
 – Kriminal- sowie Verkehrs- und Sicherheitspolizei,
 – Handel mit Waffen, Munition und Sprengstoffen,
-2. Militär und Bevölkerungsschutz mit: 31
+2. Militär und Bevölkerungsschutz mit: 33
 – Koordination der Partnerorganisationen im Bevölkerungsschutz,
 – Militärverwaltung mit:
 – Kreiskommando,
@@ -285,9 +286,9 @@ Feuerpolizei
 (Massnahmen
 bei
 erhöhter
-Brandgefahr), Feuerwehrkasse;32
-d. ...33
-e. ...34
+Brandgefahr), Feuerwehrkasse; 34
+d. ... 35
+e. ... 36
 
 23
 24
@@ -301,11 +302,15 @@ e. ...34
 32
 33
 34
+35
+36
 
+Aufgehoben durch Nachtrag vom 14. Dezember 2010
 Geändert durch Nachtrag vom 12. August 2008
 Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 21. September 2004
 Geändert durch Nachtrag vom 10. Juni 2008
+Aufgehoben durch Nachtrag vom 31. Januar 2012
 Geändert durch Nachtrag vom 21. September 2004
 Ziff. 11 geändert durch AB zur Justizreform vom 6. Dezember 2010
 Geändert durch AB zur Justizreform vom 6. Dezember 2010
@@ -325,14 +330,14 @@ f. Sozialamt:
 – fürsorgerischer Freiheitsentzug,
 – Aufsicht über die öffentliche Sozialhilfe,
 – Beiträge aus dem Alkoholzehntel,
-2. Beratungen mit:35
-– Opferhilfe (Anlaufstelle),36
+2. Beratungen mit: 37
+– Opferhilfe (Anlaufstelle), 38
 – Beratung Betagter, Behinderter und psychisch Kranker,
 3. Kinder- und Jugendheime (Heimvereinbarung), Behinderteneinrichtungen, Pflegekinderaufsicht,
-4. Adoption,37
+4. Adoption, 39
 5. Vormundschaftsaufsicht,
 6. Betreuung für Asylsuchende und Flüchtlinge,
-7. internationale Kindesentführungen,38
+7. internationale Kindesentführungen, 40
 8. Fachstelle Gesellschaftsfragen mit:
 – Familienförderung,
 – Jugendförderung,
@@ -345,32 +350,22 @@ Suchtberatung
 sowie
 Jugendund
 Familienberatung,
-– Ehe- und Lebensberatung,39
+– Ehe- und Lebensberatung, 41
 g. Staatsanwaltschaft
 (unter Vorbehalt der Aufsicht durch das Obergericht):
 1. Strafverfolgung;
-2. häusliche Gewalt,40
+2. häusliche Gewalt, 42
 2
 
-Dem Sicherheits- und Justizdepartement sind zugewiesen:41
-a. ...42
-b. kantonaler Führungsstab;43
-c. Verkehrssicherheitszentrum Obwalden/Nidwalden:44
+Dem Sicherheits- und Justizdepartement sind zugewiesen: 43
+a. ... 44
+b. kantonaler Führungsstab; 45
+c. Verkehrssicherheitszentrum Obwalden/Nidwalden: 46
 1. Zulassung von Personen und Fahrzeugen zum Strassenverkehr und
 zur Schifffahrt,
 2. Erhebung der Fahrzeug- und der Schiffssteuer,
-3. Administrativmassnahmen im Strassenverkehr.45
-Art. 446
+3. Administrativmassnahmen im Strassenverkehr. 47
 
-Volkswirtschaftsdepartement
-
-1
-
-Dem Volkswirtschaftsdepartement (VD) sind folgende Aufgabenbereiche
-zugeteilt:
-
-35
-36
 37
 38
 39
@@ -381,6 +376,7 @@ zugeteilt:
 44
 45
 46
+47
 
 Fassung von Ziff. 2 gemäss Nachtrag vom 14. Dezember 2010
 Geändert durch Nachtrag vom 21. September 2004
@@ -394,12 +390,19 @@ Aufgehoben durch AB zur Justizreform vom 6. Dezember 2010
 Geändert durch Nachtrag vom 10. Juni 2008
 Geändert durch Nachtrag vom 10. Juni 2008
 Ziff. 3 eingefügt durch AB zur Justizreform vom 6. Dezember 2010
-Fassung gemäss Nachtrag vom 21. September 2004
 
 AB über die Aufgaben und Gliederung der Departemente
 
+Art. 4 48
+
 133.111
 
+Volkswirtschaftsdepartement
+
+1
+
+Dem Volkswirtschaftsdepartement (VD) sind folgende Aufgabenbereiche
+zugeteilt:
 a. Departementssekretariat:
 1. Aussenbeziehungen:
 – Konferenz der Kantonsregierungen (KdK),
@@ -407,19 +410,20 @@ a. Departementssekretariat:
 – Regierungskonferenz der Gebirgskantone (RKGK),
 – Europa,
 2. Wirtschaftsförderung,
-3. wirtschaftliche Landesversorgung,47
-4. ...48
+3. wirtschaftliche Landesversorgung, 49
+4. ... 50
+
 b. Volkswirtschaftsamt:
 1. Regionalpolitik, Investitionshilfe für das Berggebiet,
 2. Binnenmarkt (mit GATT/WTO [Welthandelsabkommen]), Submissionsvorschriften,
 3. Tourismus,
 4. Wohnbau- und Eigentumsförderung,
-5. ...49
+5. ... 51
 6. Statistik,
-7. Handelsregister, Stiftungsaufsicht, Amtsnotariat,50
-8. Grundstückerwerb durch Personen im Ausland,51
-9. Grundbuch und Vermessung,52
-10. GIS-Koordination, Landinformationssystem,53
+7. Handelsregister, Stiftungsaufsicht, Amtsnotariat, 52
+8. Grundstückerwerb durch Personen im Ausland, 53
+9. Grundbuch und Vermessung, 54
+10. GIS-Koordination, Landinformationssystem, 55
 11. Öffentlicher Verkehr mit:
 – Planung und Umsetzung der Leistungen des öffentlichen Verkehrs
 (Infrastruktur, Rollmaterial und Angebot),
@@ -427,25 +431,20 @@ b. Volkswirtschaftsamt:
 – Konzessionen und kantonale Bewilligungen,
 – Angebotsbestellungen und -vereinbarungen,
 – Fahrplanwesen,
-– Tarifverbund.54
+– Tarifverbund. 56
 c. Amt für Arbeit:
 1. Arbeitsrecht, Arbeitsmarkt,
 2. Arbeitsvermittlung, Arbeitslosenversicherung, Zivildiensteinsätze,
 3. Aufenthalt und Niederlassung von ausländischen Personen mit
-Zwangsmassnahmen im Ausländerrecht,55
+Zwangsmassnahmen im Ausländerrecht, 57
 4. Transnationale Ehe- und Partnerschaftsvermittlung,
 5. Markt- und Reisendengewerbe mit:
 – Geschicklichkeitsspielautomaten,
 – Spielbanken und Spiellokale;
 6. Gastgewerbe, Handel mit alkoholischen Getränken, Campingplätze,
-7. Arbeitsinspektorat, Heimarbeit, Schutz vor Passivrauchen,56
+7. Arbeitsinspektorat, Heimarbeit, Schutz vor Passivrauchen, 58
 8. vorbeugender Brandschutz (ausgenommen Massnahmen bei
-erhöhter Brandgefahr),57
-9. Sonntagsruhe, Ladenöffnung,
-10. Eich- und Messwesen,
-11. Preiskontrolle,
-12. Konsumkredit;
-47
+erhöhter Brandgefahr), 59
 48
 49
 50
@@ -456,7 +455,9 @@ erhöhter Brandgefahr),57
 55
 56
 57
+58
 
+Fassung gemäss Nachtrag vom 21. September 2004
 Eingefügt durch Nachtrag vom 18. Oktober 2005
 Aufgehoben durch Nachtrag vom 11. August 2009
 Aufgehoben durch Nachtrag vom 10. Juni 2008
@@ -467,15 +468,18 @@ Eingefügt durch Nachtrag vom 18. Oktober 2005
 Ziff. 11 eingefügt durch Nachtrag vom 14. Dezember 2010
 Geändert durch Nachtrag vom 14. Dezember 2010
 Geändert durch AB zum BG über das Passivrauchen
-Geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 1)
 
 AB über die Aufgaben und Gliederung der Departemente
 
-133.111
-
-13. Lotterien,58
+9. Sonntagsruhe, Ladenöffnung,
+10. Eich- und Messwesen,
+11. Preiskontrolle,
+12. Konsumkredit;
+13. Lotterien, 60
 14. allgemeine Kantonsbeiträge und Vergabungen
-Entwicklungshilfe und humanitäre Hilfe).59
+Entwicklungshilfe und humanitäre Hilfe). 61
+
+133.111
 
 (eingeschlossen
 
@@ -486,7 +490,7 @@ d. Amt für Landwirtschaft und Umwelt:
 – Tierhaltung,
 – Milchwirtschaft,
 – Alpwirtschaft,
-– Pflanzenbau, Weinbau,60
+– Pflanzenbau, Weinbau, 62
 – Ökologie,
 – Tier- und Gewässerschutz in der Landwirtschaft,
 – Bodenschutz in der Landwirtschaft,
@@ -494,9 +498,9 @@ d. Amt für Landwirtschaft und Umwelt:
 3. Strukturverbesserungen und Fördermassnahmen mit:
 – Finanzhilfen (Beiträge, Investitionskredite, Betriebshilfedarlehen,
 Umschulungsbeiträge, Wohnungsbau im ländlichen Raum,
-landwirtschaftliche Betriebsleiterwohnungen im Berggebiet),61
-– Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht,62
-4. ...63
+landwirtschaftliche Betriebsleiterwohnungen im Berggebiet), 63
+– Absatzförderung, Innovationsbeiträge, Förderung der Tierzucht, 64
+4. ... 65
 5. Bodenrecht und Pachtrecht,
 6. Allgemeine und ökologische Direktzahlungen mit:
 – Agrardatenerhebung,
@@ -517,8 +521,31 @@ Dem Volkswirtschaftsdepartement ist zugewiesen:
 a. Ausgleichskasse:
 Sozialversicherung (AHV, IV, EO, eingeschlossen Ergänzungsleistungen
 und Familienausgleichskasse);
-b. ...64
+b. ... 66
+
+59
+60
+61
+62
+63
+64
+65
+66
+
+Geändert durch AB zum Feuerwehrgesetz (Anhang, Ziff. 1)
+Eingefügt durch Nachtrag vom 14. Dezember 2010
+Eingefügt durch Nachtrag vom 14. Dezember 2010
+Geändert durch Nachtrag vom 10. Juni 2008
+Geändert durch Nachtrag vom 10. Juni 2008
+Eingefügt durch Nachtrag vom 10. Juni 2008
+Aufgehoben durch Nachtrag vom 10. Juni 2008
+Aufgehoben durch Nachtrag vom 10. Juni 2008
+
+AB über die Aufgaben und Gliederung der Departemente
+
 Art. 5
+
+133.111
 
 Bildungs- und Kulturdepartement
 
@@ -536,28 +563,8 @@ folgende
 a. Departementssekretariat:
 1. höhere Fachschulen, Fachhochschulen, Hochschulen, Lehrerinnenund Lehrerbildung,
 2. Ausbildungsbeiträge (Stipendien und Darlehen),
-58
-59
-60
-61
-62
-63
-64
-
-Eingefügt durch Nachtrag vom 14. Dezember 2010
-Eingefügt durch Nachtrag vom 14. Dezember 2010
-Geändert durch Nachtrag vom 10. Juni 2008
-Geändert durch Nachtrag vom 10. Juni 2008
-Eingefügt durch Nachtrag vom 10. Juni 2008
-Aufgehoben durch Nachtrag vom 10. Juni 2008
-Aufgehoben durch Nachtrag vom 10. Juni 2008
-
-AB über die Aufgaben und Gliederung der Departemente
-
-133.111
-
 3. kirchliche Angelegenheiten;
-b. Amt für Volks- und Mittelschulen: 65
+b. Amt für Volks- und Mittelschulen: 67
 1. Kindergarten, Volksschule, Sonderschulen,
 2. Schulaufsicht,
 3. Lehrmittel, Lehrerinnen- und Lehrerweiterbildung,
@@ -566,27 +573,27 @@ b. Amt für Volks- und Mittelschulen: 65
 6. Logopädischer Dienst,
 7. Lehrerinnen- und Lehrerberatung,
 8. Kantonsschule, Mittelschulen;
-c. Amt für Berufsbildung: 66
+c. Amt für Berufsbildung: 68
 1. Lehraufsicht,
 2. berufliche Grundausbildung, Berufsmaturität,
 3. berufsorientierte und allgemeine Weiterbildung,
 4. Berufs- und Weiterbildungsberatung;
-d. Amt für Kultur und Sport: 67
+d. Amt für Kultur und Sport: 69
 1. Kulturförderung, Kulturpflege, Denkmalpflege, Archäologie, Kulturgüterschutz,
 2. Kantonsbibliothek,
 3. Medienfragen,
 4. Jugend und Sport, Schulsport, Vereinssport,
 5. Sport-Toto-Beiträge.
-e. ...68
-Art. 669
+e. ... 70
+Art. 6 71
 
 Bau- und Raumentwicklungsdepartement
 
 Dem Bau- und Raumentwicklungsdepartement (BRD) sind folgende
 Aufgabenbereiche zugeteilt:
-a. Departementssekretariat:70
-1. ...71
-2. ...72
+a. Departementssekretariat: 72
+1. ... 73
+2. ... 74
 b. Hoch und Tiefbauamt:
 1. Liegenschaftsverwaltung mit:
 – Miete, Pacht, Erwerb und Verkauf von Liegenschaften,
@@ -594,17 +601,8 @@ b. Hoch und Tiefbauamt:
 – Inanspruchnahme öffentlicher Plätze;
 2. Hochbau mit:
 – Planung und Bau,
-– Gebäudebewirtschaftung (baulicher Unterhalt, Mobiliar und
+– Gebäudebewirtschaftung (baulicher Unterhalt, Mobiliar
 Ausstattung),
-– Hauswart- und Reinigungsdienst,
-3. Energie,
-4. Bergregal,
-5. Kantons- und Nationalstrassen (inklusiv Radwege von kantonaler
-Bedeutung) mit:73
-– Projektierung, Bau, Betrieb und Unterhalt,
-– Landerwerb,
-65
-66
 67
 68
 69
@@ -612,6 +610,7 @@ Bedeutung) mit:73
 71
 72
 73
+74
 
 Fassung von Bst. b gemäss Nachtrag vom 9. Februar 2010
 Fassung von Bst. c gemäss Nachtrag vom 9. Februar 2010
@@ -621,15 +620,23 @@ Fassung gemäss Nachtrag vom 21. September 2004
 Fassung von Bst. a gemäss Nachtrag vom 18. Oktober 2005
 Aufgehoben durch Nachtrag vom 14. Dezember 2010
 Aufgehoben durch Nachtrag vom 20. Oktober 2009
-Geändert durch Nachtrag vom 14. Dezember 2010
+
+und
 
 AB über die Aufgaben und Gliederung der Departemente
 
 133.111
 
+– Hauswart- und Reinigungsdienst,
+3. Energie,
+4. Bergregal,
+5. Kantons- und Nationalstrassen (inklusiv Radwege von kantonaler
+Bedeutung) mit: 75
+– Projektierung, Bau, Betrieb und Unterhalt,
+– Landerwerb,
 6. Strassenbeiträge (aus Treibstoffzollanteilen und Verkehrsabgaben),
-7. ...74
-c. Amt für Wald und Landschaft75:
+7. ... 76
+c. Amt für Wald und Landschaft 77:
 1. Waldentwicklung,
 2. Waldnutzung und Waldpflege,
 3. Strukturverbesserungen,
@@ -648,28 +655,23 @@ Lawinenverbau),
 (eingeschlossen Aufsicht über Stauanlagen, Gewässerraum und
 Gewässerrevitalisierung);
 11. Forstpolizei, Walderhaltung.
-12. ...76
-13. ...77
-14. ...78
-15. ...79
-16. ...80
-17. ...81
-d. Amt für Raumentwicklung und Verkehr:82
+12. ... 78
+13. ... 79
+14. ... 80
+15. ... 81
+16. ... 82
+17. ... 83
+d. Amt für Raumentwicklung und Verkehr: 84
 1. Bau- und Planungsrecht (eingeschlossen Genehmigung von Bau- und
 Erschliessungsreglementen),
 2. Richtplanung, Nutzungs-, Quartier- und Spezialplanungen,
 3. Gesamtverkehrsplanung im Bereich:
 – der kantonalen Richtplanung,
-– der Beteiligung an der Sachplanung Verkehr des Bundes,83
+– der Beteiligung an der Sachplanung Verkehr des Bundes, 85
 4. Verkehrsplanung im Bereich:
 – der Rad-, Fuss- und Wanderwege von kantonaler Bedeutung,
-– der Strassen von kantonaler Bedeutung,84
-5. Transportanlagen (Seilbahnen und Skilifte), Leitungen, Luftfahrt
-(Flugeinrichtungen und -hindernisse, Aussenlandungen im Gebirge),85
-6. Telekommunikationsanlagen,86
-7. Baukoordination.87
+– der Strassen von kantonaler Bedeutung, 86
 
-74
 75
 76
 77
@@ -682,8 +684,8 @@ Erschliessungsreglementen),
 84
 85
 86
-87
 
+Geändert durch Nachtrag vom 14. Dezember 2010
 Aufgehoben durch Nachtrag vom 14. Dezember 2010
 Geändert durch Nachtrag vom 20. Oktober 2009
 Aufgehoben durch Nachtrag vom 20. Oktober 2009
@@ -695,13 +697,15 @@ Aufgehoben durch Nachtrag vom 20. Oktober 2009
 Bst. d eingefügt durch Nachtrag vom 20. Oktober 2009
 Fassung von Ziff. 3 gemäss Nachtrag vom 14. Dezember 2010
 Ziff. 4 eingefügt durch Nachtrag vom 14. Dezember 2010
-Nummerierung geändert durch Nachtrag vom 14. Dezember 2010
-Nummerierung geändert durch Nachtrag vom 14. Dezember 2010
-Nummerierung geändert durch Nachtrag vom 14. Dezember 2010
 
 AB über die Aufgaben und Gliederung der Departemente
 
 133.111
+
+5. Transportanlagen (Seilbahnen und Skilifte), Leitungen, Luftfahrt
+(Flugeinrichtungen und -hindernisse, Aussenlandungen im Gebirge), 87
+6. Telekommunikationsanlagen, 88
+7. Baukoordination. 89
 
 2. Gliederung
 Art. 7
@@ -718,13 +722,19 @@ Art. 8
 Aufhebung bisherigen Rechts
 
 Die Ausführungsbestimmungen über die Aufgaben und Gliederung der
-Departemente vom 15. September 199888 werden aufgehoben.
+Departemente vom 15. September 1998 90 werden aufgehoben.
 Art. 9
 
 Inkrafttreten
 
 Diese Ausführungsbestimmungen treten auf den 1. Juli 2002 in Kraft.
 
+87
 88
+89
+90
 
+Nummerierung geändert durch Nachtrag vom 14. Dezember 2010
+Nummerierung geändert durch Nachtrag vom 14. Dezember 2010
+Nummerierung geändert durch Nachtrag vom 14. Dezember 2010
 LB XXV, 113
