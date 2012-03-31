@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Legge federale del 19 marzo 2010 sull'organizzazione delle autorità penali della Confederazione (Legge sull'organizzazione delle autorità penali, LOAP)"
 short: "LOAP"
 lang: "it"
-version: "2011-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20111205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20111205-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 173.71
 
 (Legge sull’organizzazione delle autorità penali, LOAP)
-del 19 marzo 2010 (Stato 5 dicembre 2011)
+del 19 marzo 2010 (Stato 1° aprile 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 123 capoverso 1, 173 capoverso 2 e 191a capoversi 1 e 3
@@ -942,7 +942,7 @@ regolamento.
 
 28
 
-Abrogato dal n. 6 dell'all. alla LF del 17 giu. 2011 (Richieste di soppressione
+Abrogato dal n. 6 dell’all. alla LF del 17 giu. 2011 (Richieste di soppressione
 dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
 
 13
@@ -1189,9 +1189,22 @@ per definire i dettagli della collaborazione tra il Tribunale penale federale e 
 
 Legge sull’organizzazione delle autorità penali
 
-Art. 63
+Art. 62a30
 
 173.71
+
+Protezione dei dati derivanti dall’utilizzazione
+dell’infrastruttura elettronica
+
+1 Per
+
+l’utilizzazione dell’infrastruttura elettronica del Tribunale penale federale,
+nell’ambito della sua attività amministrativa si applicano per analogia gli articoli 57i–57q della legge del 21 marzo 199731 sull’organizzazione del Governo e
+dell’Amministrazione.
+
+2 Il Tribunale penale federale emana le disposizioni d’esecuzione necessarie.
+
+Art. 63
 
 Informazione
 
@@ -1207,7 +1220,7 @@ Art. 64
 
 Principio della trasparenza
 
-1 La legge del 17 dicembre 200430 sulla trasparenza si applica per analogia al Tribu-
+1 La legge del 17 dicembre 200432 sulla trasparenza si applica per analogia al Tribu-
 
 nale penale federale laddove esso svolga compiti amministrativi.
 2 Il Tribunale penale federale può prevedere che non venga svolta una procedura di
@@ -1221,23 +1234,23 @@ Art. 65
 
 o distaccata il Ministero pubblico della Confederazione si pronunciano, nei casi che
 sottostanno alla giurisdizione federale, su tutti i provvedimenti coercitivi di cui
-all’articolo 18 capoverso 1 CPP31.
+all’articolo 18 capoverso 1 CPP33.
 2 È competente il giudice cantonale dei provvedimenti coercitivi del luogo in cui si
 
 svolge il procedimento.
 3 Le decisioni di cui al capoverso 1 sono impugnabili con reclamo dinanzi al Tribu-
 
 nale penale federale.
-4 Se un giudice cantonale dei provvedimenti coercitivi decide in un caso che sottostà
-
-alla giurisdizione federale, la Confederazione indennizza il Cantone. L’indennizzo è
-definito caso per caso; è stabilito aumentando di un quarto l’importo delle spese
-procedurali che il giudice dei provvedimenti coercitivi fisserebbe in un caso analogo
-sottostante alla giurisdizione cantonale.
-
 30
-31
 
+31
+32
+33
+
+Introdotto dal n. II 3 della LF del 1° ott. 2010 (Protezione dei dati derivanti
+dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941;
+FF 2009 7407).
+RS 172.010
 RS 152.3
 RS 312.0
 
@@ -1246,6 +1259,13 @@ RS 312.0
 173.71
 
 Autorità giudiziarie federali
+
+4 Se un giudice cantonale dei provvedimenti coercitivi decide in un caso che sottostà
+
+alla giurisdizione federale, la Confederazione indennizza il Cantone. L’indennizzo è
+definito caso per caso; è stabilito aumentando di un quarto l’importo delle spese
+procedurali che il giudice dei provvedimenti coercitivi fisserebbe in un caso analogo
+sottostante alla giurisdizione cantonale.
 
 Titolo quarto: Disposizioni procedurali integrative
 Art. 66
@@ -1297,10 +1317,15 @@ Ricompense
 
 Possono offrire ricompense:
 a.
+18
 
 durante la procedura preliminare: il procuratore generale;
 
+Legge sull’organizzazione delle autorità penali
+
 b.
+
+173.71
 
 durante la procedura dibattimentale: chi dirige il procedimento.
 
@@ -1310,13 +1335,6 @@ Procedura in caso di arresto provvisorio di un contravventore
 
 L’arresto provvisorio di una persona colta in flagranza di contravvenzione o sorpresa
 immediatamente dopo aver commesso una contravvenzione va approvato entro tre
-
-18
-
-Legge sull’organizzazione delle autorità penali
-
-173.71
-
 ore dall’ufficiale di picchetto della Polizia giudiziaria federale o da un agente di
 polizia cui il diritto cantonale abbia conferito tale competenza.
 Art. 73
@@ -1401,27 +1419,22 @@ i.
 
 divieti di condurre.
 
-2 Nella sua decisione l’autorità penale della Confederazione designa, in applicazione
-
-degli articoli 31–36 CPP32, il Cantone cui compete l’esecuzione.
-3 Il Cantone competente prende le decisioni inerenti all’esecuzione.
-4 Il Cantone competente è autorizzato a tenere il ricavato dell’esazione di multe e
-
-dell’esecuzione di pene pecuniarie.
-
-32
-
-RS 312.0
-
 19
 
 173.71
 
 Autorità giudiziarie federali
 
-5 La Confederazione lo indennizza delle spese per l’esecuzione delle pene detentive.
-L’esecuzione è indennizzata secondo le tariffe che il Cantone cui compete l’esecuzione applicherebbe per l’esecuzione di una propria sentenza.
+2 Nella sua decisione l’autorità penale della Confederazione designa, in applicazione
 
+degli articoli 31–36 CPP34, il Cantone cui compete l’esecuzione.
+3 Il Cantone competente prende le decisioni inerenti all’esecuzione.
+4 Il Cantone competente è autorizzato a tenere il ricavato dell’esazione di multe e
+
+dell’esecuzione di pene pecuniarie.
+5 La Confederazione lo indennizza delle spese per l’esecuzione delle pene detentive.
+
+L’esecuzione è indennizzata secondo le tariffe che il Cantone cui compete l’esecuzione applicherebbe per l’esecuzione di una propria sentenza.
 Art. 75
 
 Esecuzione da parte del Ministero pubblico della Confederazione
@@ -1464,15 +1477,16 @@ nominati dal Consiglio federale conformemente al diritto anteriore è retta dal 
 anteriore.
 2 Fino alla conclusione della convenzione di cui all’articolo 62 capoverso 3, la colla-
 
-borazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 200733 tra il Tribunale federale e il Consiglio federale sulla
+borazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 200735 tra il Tribunale federale e il Consiglio federale sulla
 collaborazione nell’ambito dell’infrastruttura, conclusa in virtù dell’articolo 25a
-capoverso 3 della legge del 17 giugno 200534 sul Tribunale federale.
-
-33
+capoverso 3 della legge del 17 giugno 200536 sul Tribunale federale.
 34
+35
+36
 
 20
 
+RS 312.0
 FF 2007 4827
 RS 173.110
 
@@ -1487,9 +1501,9 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata en vigore: 1° gennaio 201135
+Data dell’entrata en vigore: 1° gennaio 201137
 
-35
+37
 
 DCF del 31 mar. 2010
 
@@ -1507,20 +1521,20 @@ I
 Le leggi federali qui appresso sono abrogate:
 1.
 
-legge del 4 ottobre 200236 sul Tribunale penale federale;
+legge del 4 ottobre 200238 sul Tribunale penale federale;
 
 2.
 
-legge federale del 21 giugno 200237 sulle sedi del Tribunale penale federale
+legge federale del 21 giugno 200239 sulle sedi del Tribunale penale federale
 e del Tribunale amministrativo federale
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-…38
+…40
 
-36
-37
 38
+39
+40
 
 22
 
