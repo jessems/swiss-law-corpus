@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordonnance du DEFR du 21 avril 2011 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2011-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20110515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20110515-fr-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20120401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la formation professionnelle initiale
 
 822.115.4
 
-du 21 avril 2011 (Etat le 15 mai 2011)
+du 21 avril 2011 (Etat le 1er avril 2012)
 
 Le Département fédéral de l’économie (DFE),
 vu l’art. 14 de l’ordonnance du 28 septembre 2007 sur la protection
@@ -384,7 +384,11 @@ assistante médicale CFC/assistant médical CFC;
 e.
 
 assistante en médecine vétérinaire CFC/assistant en médecine vétérinaire
-CFC.
+CFC;
+
+f.2
+
+aide en soins et accompagnement AFP.
 
 2 Les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à
 
@@ -425,9 +429,20 @@ Technique de la scène
 formation dans la formation professionnelle initiale de techniscéniste CFC:
 a.
 
+2
+
 les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à
 travailler au maximum cinq nuits par semaine et au maximum dix nuits par
 an;
+
+Introduit par le ch. I de l'O du DFE du 3 fév. 2012, en vigueur depuis le 1er avril 2012
+(RO 2012 927)
+
+5
+
+822.115.4
+
+Protection des travailleurs
 
 b.
 
@@ -439,11 +454,6 @@ c.
 
 une semaine comportant du travail de nuit doit être suivie d’au moins une
 semaine sans travail de nuit.
-5
-
-822.115.4
-
-Protection des travailleurs
 
 2 Les dispositions suivantes s’appliquent à l’occupation de personnes en formation le
 
@@ -464,7 +474,7 @@ Art. 13
 Abrogation du droit en vigueur
 
 L’ordonnance du DFE du 29 mai 2008 concernant les dérogations à l’interdiction du
-travail de nuit et du dimanche pendant la formation professionnelle initiale2 est
+travail de nuit et du dimanche pendant la formation professionnelle initiale3 est
 abrogée.
 Art. 14
 
@@ -472,7 +482,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 mai 2011.
 
-2
+3
 
 6
 
