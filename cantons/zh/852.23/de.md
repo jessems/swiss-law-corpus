@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.23"
 title: "Verordnung über die Vermittlung von Pflegeplätzen und die Bewilligung von Kinder- und Jugendheimen, Kinderkrippen und Kinderhorten"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/852.23-076.html"
+version: "2012-04-01"
+source: "https://zh.odat.ch/cc/852.23-078.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22942"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -89,19 +89,28 @@ Das Amt übt die Aufsicht aus.
 
 Kinderhorte und Kinderkrippen sind Einrichtungen, die mehr als fünf Kinder bis zum vollendeten 12. Lebensjahr in der Regel tagsüber aufnehmen können und während mindestens fünf halben Tagen pro Woche geöffnet sind.
 
-###### § 10 Bewilligungspflicht und-voraussetzungen
+###### § 10[^5] Bewilligungspflicht und -voraussetzungen für Kinderhorte und Kinderkrippen
 
-<sup>1</sup> Das Amt bewilligt den Betrieb von Kinder- und Jugendheimen.
+<sup>1</sup> Die Vormundschaftsbehörde der Standortgemeinde bewilligt den Betrieb von Kinderhorten und Kinderkrippen. Die Städte Zürich und Winterthur können eine andere Stelle als zuständig bezeichnen.
 
-<sup>2</sup> Die Vormundschaftsbehörde der Standortgemeinde bewilligt den Betrieb von Kinderhorten und Kinderkrippen. Die Städte Zürich und Winterthur können eine andere Stelle als zuständig bezeichnen.
+<sup>2</sup> Von Schul- oder Einheitsgemeinden geführte Kinderhorte sind nicht bewilligungspflichtig.
 
-<sup>3</sup> Von Schul- oder Einheitsgemeinden geführte Kinderhorte sind nicht bewilligungspflichtig.
+<sup>3</sup> Die Bewilligung wird erteilt, wenn die Kinderkrippe oder der Kinderhort insbesondere die sozialpädagogischen Grundsätze, die institutionelle Rahmenbedingungen und die räumlichen Anforderungen erfüllt. Die Bildungsdirektion erlässt Richtlinien über die Bewilligungsvoraussetzungen und den Betrieb von Kinderkrippen und Kinderhorten.
 
-<sup>4</sup> Die Bewilligung wird erteilt, wenn die Kinderkrippe oder der Kinderhort insbesondere die sozialpädagogischen Grundsätze, die institutionelle Rahmenbedingungen und die räumlichen Anforderungen erfüllt. Die Bildungsdirektion erlässt Richtlinien über die Bewilligungsvoraussetzungen und den Betrieb von Kinderkrippen und Kinderhorten.
+###### § 10a[^6] Bewilligungspflicht und -voraussetzungen für Kinder- und Jugendheime
+
+<sup>1</sup> Das Amt bewilligt der Trägerschaft den Betrieb von Kinder- und Jugendheimen, wenn diese die Voraussetzungen gemäss Art. 15 der Verordnung vom 19. Oktober 1977 über die Aufnahme von Kindern zur Pflege und zur Adoption (PAVO)[^3] erfüllen.
+
+<sup>2</sup> Mit dem Bewilligungsgesuch ist ein Konzept einzureichen, das zusätzlich zu den Angaben gemäss Art. 14 PAVO[^3] Auskunft gibt über:
+
+- a. die sozialpädagogischen Grundsätze,
+- b. das Qualitätsmanagement.
+
+<sup>3</sup> Die Bildungsdirektion erlässt Ausführungsvorschriften zu den Bewilligungsvoraussetzungen.
 
 ###### § 11 Aufsicht
 
-<sup>1</sup> Die Aufsicht über die Kinder- und Jugendheime richtet sich nach den §§ 4 ff. der Verordnung über die Jugendheime vom 4. Oktober 1962[^5].
+<sup>1</sup> Die Aufsicht über die Kinder- und Jugendheime richtet sich nach den §§ 4 ff. der Verordnung über die Jugendheime vom 4. Oktober 1962[^7].
 
 <sup>2</sup> Kinderhorte und Kinderkrippen unterstehen der Aufsicht der Vormundschaftsbehörde der Standortgemeinde. Die Vormundschaftsbehörden können die Aufsicht einer anderen Stelle übertragen.
 
@@ -119,4 +128,6 @@ Kinderhorte und Kinderkrippen sind Einrichtungen, die mehr als fünf Kinder bis 
 [^2]: Inkrafttreten: 1. April 2012.
 [^3]: SR 211.222.338.
 [^4]: LS 852.2.
-[^5]: LS 852.21.
+[^5]: Fassung gemäss RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
+[^6]: Eingefügt durch RRB vom 26. September 2012 (OS 67, 441; ABl 2012-10-05). In Kraft seit 1. Januar 2012.
+[^7]: LS 852.21.
