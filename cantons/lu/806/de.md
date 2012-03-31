@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "806"
 title: "Verordnung über die anderen bewilligungspflichtigen Berufe im Gesundheitswesen und über die bewilligungspflichtigen Betriebe mit solchen Berufsleuten"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/59030/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/59032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11176"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 im Gesundheitswesen und über die
 bewilligungspflichtigen Betriebe mit solchen
 Berufsleuten
-vom 28. April 2009* (Stand 1. Januar 2012)
+vom 28. April 2009* (Stand 1. April 2012)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 16 Absatz 1, 17 Absatz 2, 20 Absätze 1c und 2, 21, 22 Absatz 1,
@@ -362,7 +362,6 @@ b. Hausspezialitäten herzustellen und an das Publikum abzugeben,
 c. Medizinprodukte vorrätig zu halten und an das Publikum abzugeben,
 d. Chemikalien und Gifte vorrätig zu halten und an das Publikum abzugeben,
 e. im Rahmen der Abgabekompetenz ärztliche Verordnungen auszuführen.
-
 1
 
 2
@@ -550,15 +549,12 @@ Die Bewilligung berechtigt zur Behandlung von Störungen der sprachlichen Kommun
 Artikulation, der Stimme, des Schluckvorganges und des Redeflusses.
 
 10. Medizinischer Masseur oder medizinische Masseurin
-§ 32
+§ 32 18
 
 Bewilligungsvoraussetzungen
 Eine Bewilligung als medizinischer Masseur oder als medizinische Masseurin erhält,
-wer
-a. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule für medizinische Massage oder ein von dieser Stelle als gleichwertig anerkanntes Diplom
-erworben hat und
-b. eine zweijährige praktische Tätigkeit unter der Leitung eines medizinischen Masseurs oder einer medizinischen Masseurin nachweist, welcher oder welche die
-Zulassungsvoraussetzungen dieser Verordnung erfüllt.
+wer den eidgenössischen Fachausweis als medizinischer Masseur oder als medizinische
+Masseurin oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis erworben hat.
 
 § 33
 
@@ -572,7 +568,7 @@ physiotherapeutischen Fachkenntnisse voraussetzt.
 Bewilligungsvoraussetzungen
 Eine Bewilligung als Osteopath oder Osteopathin erhält, wer das interkantonale Diplom
 gemäss dem Reglement der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren für die interkantonale Prüfung von Osteopathinnen und
-Osteopathen in der Schweiz vom 23. November 2006 18 erworben hat.
+Osteopathen in der Schweiz vom 23. November 2006 19 erworben hat.
 § 35
 
 Tätigkeitsbereich
@@ -581,7 +577,9 @@ Die Bewilligung berechtigt dazu, osteopathische Diagnosen zu stellen sowie Patie
 behandeln.
 
 18
+19
 
+Fassung gemäss Änderung vom 13. März 2012, in Kraft seit dem 1. April 2012 (G 2012 81).
 vgl. www.gdk-cds.ch in der Rubrik «Bildung»
 
 12
@@ -597,7 +595,7 @@ Bewilligungsvoraussetzungen
 1
 
 Eine Bewilligung als Pflegefachmann oder -fachfrau erhält, wer
-a. einen nach dem Bundesgesetz über die Berufsbildung vom 13. September 2002 19
+a. einen nach dem Bundesgesetz über die Berufsbildung vom 13. September 2002 20
 anerkannten Fähigkeitsausweis, das Diplom einer vom Schweizerischen Roten
 Kreuz anerkannten Schule für Gesundheits- und Krankenpflege oder ein von dieser
 Stelle als gleichwertig anerkanntes Diplom erworben hat und
@@ -630,7 +628,7 @@ Die Pflegefachleute sorgen für die Gesundheits- und Krankenpflege zu Hause.
 2
 Sie dürfen diagnostische und therapeutische Verrichtungen nur nach ärztlicher Anordnung ausführen.
 
-19
+20
 
 SR 412.10
 
@@ -663,7 +661,7 @@ Tätigkeitsbereich
 Die Bewilligung berechtigt dazu, Massnahmen gemäss Artikel 5 der eidgenössischen
 Verordnung über Leistungen in der obligatorischen Krankenpflegeversicherung durchzuführen.
 2
-Die Dienststelle Gesundheit kann Physiotherapeutinnen und -therapeuten mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen. 20
+Die Dienststelle Gesundheit kann Physiotherapeutinnen und -therapeuten mit den entsprechenden Fachkenntnissen die Anwendung der Dry-Needling-Methode bewilligen. 21
 
 14. Podologe oder Podologin
 § 40
@@ -680,7 +678,7 @@ Tätigkeitsbereich
 Die Bewilligung berechtigt zu Arbeiten am Fuss, insbesondere an dessen Epidermis, an
 den Zehen und den Zehennägeln. Dabei können Massnahmen zum Schutz, zur Aufrechterhaltung und zur Verbesserung der Bewegungsfähigkeit der Patientinnen und
 Patienten durchgeführt werden.
-20
+21
 
 Eingefügt durch Änderung vom 9. Dezember 2011, in Kraft seit dem 1. Januar 2012 (G 2011 398).
 
@@ -711,11 +709,10 @@ a. den eidgenössischen Fähigkeitsausweis als diplomierter Rettungssanitäter H
 als diplomierte Rettungssanitäterin HF oder einen vom Bundesamt für Berufsbildung und Technologie als gleichwertig anerkannten ausländischen Fähigkeitsausweis oder
 b. das Diplom einer vom Schweizerischen Roten Kreuz anerkannten Schule oder ein
 von dieser Stelle als gleichwertig anerkanntes Diplom erworben hat.
-
 2
 
 Rettungsorganisationen erhalten eine Betriebsbewilligung, wenn sie die Minimalanforderungen der Richtlinien des Interverbandes für Rettungswesen zur Anerkennung
-von Rettungsdiensten 21 erfüllen.
+von Rettungsdiensten 22 erfüllen.
 
 § 43
 Tätigkeitsbereich
@@ -730,7 +727,7 @@ Dienststelle Gesundheit bezeichnet werden.
 Bewilligungsvoraussetzungen
 
 Eine Bewilligung als Zahntechniker oder -technikerin erhält, wer
-21
+22
 
 vgl. www.ivr.ch
 
@@ -757,7 +754,6 @@ c. Herstellung von Kieferbruchschienen und Epithesen.
 
 Zahntechnische Arbeiten dürfen mit Ausnahme der Reparatur gebrochener Gebisse und
 des Ersatzes von herausgefallenen oder zerbrochenen Zähnen von Prothesen nur aufgrund einer zahnärztlichen Verordnung am Modell ausgeführt werden.
-
 3
 
 Arbeiten am Patienten oder an der Patientin, insbesondere das Abdrucknehmen für ein
@@ -781,6 +777,7 @@ Wer vorsätzlich oder fahrlässig die Bestimmungen der §§ 2–4, 6–8, 9 Absa
 
 Die vor dem Inkrafttreten dieser Verordnung erteilten Bewilligungen bleiben in Kraft,
 soweit die Gesetzgebung nichts anderes vorsieht.
+
 2
 Rettungsorganisationen, die bereits vor dem Inkrafttreten dieser Verordnung im Kanton Luzern tätig waren, haben die Voraussetzungen von § 42 Absatz 2 innert fünf Jahren
 seit Inkrafttreten dieser Verordnung zu erfüllen.
@@ -793,11 +790,11 @@ Nr. 806
 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
-a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985 22,
+a. Verordnung über die Berufe der Gesundheitspflege vom 17. Dezember 1985 23,
 b. Verordnung über die Ausübung des Berufes einer Dentalhygienikerin vom
-27. Februar 1970 23,
+27. Februar 1970 24,
 c. Verordnung über die Zuständigkeiten im Gesundheitswesen vom 9. Dezember
-2008 24.
+2008 25.
 
 § 49
 
@@ -810,9 +807,9 @@ Im Namen des Regierungsrates
 Der Präsident: Max Pfister
 Der Staatsschreiber: Markus Hodel
 
-22
 23
 24
+25
 
 G 1985 203 (SRL Nr. 806)
 V XVII 840 (SRL Nr. 813)
