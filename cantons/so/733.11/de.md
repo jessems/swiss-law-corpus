@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "733.11"
 title: "Verordnung über den Strassenverkehr"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/77479/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/77480/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15543"
 format: "pdf"
 ---
 
 733.11
 Verordnung über den Strassenverkehr
-Vom 3. März 1978 (Stand 1. Juli 2011)
+Vom 3. März 1978 (Stand 1. April 2012)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf Artikel 106 Absätze 2 und 3, Artikel 3 Absatz 2 des Bundesgesetzes über den Strassenverkehr vom 19. Dezember 1958 1), Artikel 4 des
@@ -238,56 +238,46 @@ die Bezeichnung der Vertrauensärzte und der zur summarischen Prüfung des Gehö
 
 3. Massnahmen gegenüber Fahrzeugführern
 § 8
-Abteilung Administrativmassnahmen im Strassenverkehr
+Administrativmassnahmen im Strassenverkehr*
 1
-Die Abteilung Administrativmassnahmen im Strassenverkehr 4) ist zuständig zum Erlass von Administrativmassnahmen, insbesondere:
-a)
-Verwarnung;
-b)
-Verweigerung und Entzug des Lernfahrausweises; bestandene Theorieprüfungen verfallen nach 2 Jahren und müssen nach Ablauf dieser Frist wiederholt werden;
+Das Departement des Innern ist zuständig zum Erlass von Administrativmassnahmen.*
+a)*
+…
+b)*
+…
 c)*
-provisorischer Entzug des Führerausweises nach Artikel 35 Absatz 3
-VZV;
-d)
-die Aberkennung ausländischer Führerausweise;
-e)
-Entzug des Führerausweises für Motorfahrräder beziehungsweise
-Verbot des Führens eines Motorfahrrades;
-f)
-Verbot des Führens von Motorfahrzeugen, für die ein Führerausweis
-nicht erforderlich ist;
-g)
-Verbot des Radfahrens oder des Führens von Tierfuhrwerken;
+…
+d)*
+…
+e)*
+…
+f)*
+…
+g)*
+…
+h)*
+…
+i)*
+…
+k)*
+…
+§ 9*
 1)
 2)
 3)
-4)
 
 4
+
+…*
 
 SR 741.31.
 SR 741.41.
 SR 822.22.
-Fassung vom 6. Mai 1986.
-
-733.11
-h)
-i)
-k)*
-
-Anordnung einer verkehrspsychologischen Eignungsuntersuchung,
-soweit nicht gleichzeitig der Entzug des Führerausweises verfügt
-wird;
-Anordnung einer neuen Führerprüfung oder einer Kontrollfahrt im
-Sinne einer selbständigen Massnahme;
-Aufgebot zum Verkehrsunterricht.
-
-§ 9*
-Departement des Innern*
-1
-Das Departement des Innern ist zuständig für den Entzug des Führerausweises.
 
 4. Erlass von Verkehrsmassnahmen
+
+733.11
+
 § 10
 Zuständigkeit
 1
@@ -317,21 +307,20 @@ Der Strasseneigentümer kann Ausnahmebewilligungen erteilen; die Signalisation r
 Verfahren
 1
 Das Bau- und Justizdepartement verfügt und genehmigt die Verkehrsmassnahmen auf Antrag des Präsidenten der Verkehrskommission.*
-5
-
-733.11
+2
 Der Präsident kann zur Prüfung und Vorbereitung der Verkehrsmassnahmen den Ausschuss der Verkehrskommission beiziehen.*
 3
 Der Vollzug der Verkehrsmassnahmen obliegt dem Amt für Verkehr und
 Tiefbau und den Gemeinden.*
-2
-
 § 12
 Verkehrskommission
 1
 Zur Bearbeitung grundsätzlicher Probleme des Strassenverkehrs, insbesondere der Verkehrssicherheit und zur Behandlung von Fragen der Verkehrserziehung, wählt der Regierungsrat eine Verkehrskommission bestehend aus 15 Mitgliedern. Ihr gehören insbesondere an:*
 a)*
 der Sachbearbeiter des Bau- und Justizdepartements für Verkehrsmassnahmen, als Präsident;
+5
+
+733.11
 b)
 je ein Vertreter der Departemente Bau und Justiz und Inneres;
 c)
@@ -371,15 +360,6 @@ Die zuständigen Gemeindebehörden bezeichnen die auf den Gemeindegebieten Grenc
 Im übrigen gelten die Vereinbarungen des Regierungsrates mit den Einwohnergemeinden der Städte Grenchen, Olten und Solothurn über die
 Kompetenzausscheidung zwischen der Kantonspolizei und den städtischen
 Polizeikorps.
-1)
-2)
-
-6
-
-SR 741.03.
-SR 741.031.
-
-733.11
 § 15
 Uniformpflicht, Ausnahmen
 1
@@ -390,6 +370,15 @@ Im ruhenden Verkehr können die Polizeiorgane auch in Zivil Ordnungsbussen erheb
 Ablieferung der Bussgelder
 1
 Die von den Polizeiorganen im Strassenverkehr erhobenen Ordnungsbussen sind der Kantonalen Finanzverwaltung abzuliefern.
+1)
+2)
+
+6
+
+SR 741.03.
+SR 741.031.
+
+733.11
 § 17
 Weisungen
 1
@@ -431,10 +420,6 @@ Bei Kurven, Einmündungen sowie Ein- und Ausfahrten sind Einfriedigungen, Bäume
 Bäume und Sträucher, deren Äste über die Grenze von Kantonsstrassen
 hinausreichen, sind vom Eigentümer bis auf die Höhe von 4,20 m aufzuschneiden. Die Gemeinden können eine ähnliche Reglementsbestimmung
 aufstellen.
-
-7
-
-733.11
 § 24
 Strassenverschmutzungen
 1
@@ -451,6 +436,10 @@ Veranstaltungen längs Kantonsstrassen
 Veranstaltungen, die auf das Verkehrsgeschehen Kantonsstrassen einen
 unmittelbaren Einfluss haben, bedürfen auf einer Bewilligung der
 Kantonspolizei oder der zuständigen Stadtpolizei. Soweit nach andern Bestimmungen eine Bewilligungspflicht besteht, ist die Polizei von der Bewilligungsbehörde zu orientieren.
+
+7
+
+733.11
 § 27
 Verkaufswagen
 1
@@ -488,21 +477,12 @@ Polizei, Feuerwehr, Ölwehr;
 Sanität, Rettungswesen, medizinische Betreuung;
 4.
 Land- und Forstwirtschaft, einschliesslich Gartenbau;
-1)
-
-8
-
-Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-
-733.11
 5.
 Hoch- und Tiefbau, einschliesslich Strassenunterhalt;
 6.
 werkinternen Verkehr.
-Der Motorfahrzeugverkehr Berechtigter auf privaten Wegen, Strassen und Plätzen, die für den Verkehr bestimmt oder geeignet sind.
-
 b)
-
+Der Motorfahrzeugverkehr Berechtigter auf privaten Wegen, Strassen und Plätzen, die für den Verkehr bestimmt oder geeignet sind.
 § 32
 Ausnahmebewilligungen
 1
@@ -515,10 +495,17 @@ c)
 sportliche Zwecke: vorbehalten bleibt § 4 litera a.
 2
 Das Fahrzeug muss nach den Vorschriften des Bundes zum Verkehr zugelassen sein.
-3
+1)
+
+8
+
+Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+
+733.11
 In der Bewilligung sind erlaubte Strecke oder Region, der Verwendungszweck und allfällige Auflagen einzutragen.
 4
 Bei Missbrauch kann die Motorfahrzeugkontrolle die Bewilligung entziehen.
+3
 
 8. Verkehrserziehung der Schüler
 § 33
@@ -538,15 +525,8 @@ Die Prüfungen sind durch die Polizeiorgane und durch die vom Departement für B
 Der theoretische und praktische Verkehrsunterricht wird durch die Lehrerschaft, die Kantonspolizei und die Stadtpolizeikorps erteilt.
 § 36*
 
-1)
-
 …
 
-Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
-
-9
-
-733.11
 9. Straf- und Schlussbestimmungen
 § 37
 Strafbestimmungen
@@ -557,12 +537,24 @@ eine andere Strafbestimmung anwendbar ist, mit Haft oder Busse bestraft.
 Rechtsmittel
 1
 Verfügungen der Motorfahrzeugkontrolle, der Kantonspolizei und der
-Abteilung Administrativmassnahmen im Strassenverkehr 1) können innert
+Abteilung Administrativmassnahmen im Strassenverkehr 2) können innert
 10 Tagen mit Beschwerde an das Departement des Innern weitergezogen
 werden.
 2
 Verfügungen der Departemente können innert 10 Tagen durch Beschwerde an das Verwaltungsgericht weitergezogen werden. Bei Verfügungen des Bau- und Justizdepartementes bleibt § 50 Absatz 2 litera d des
-Gesetzes über die Gerichtsorganisation vom 13. März 1977 2) vorbehalten.
+Gesetzes über die Gerichtsorganisation vom 13. März 1977 3) vorbehalten.
+
+1)
+2)
+3)
+
+Im ganzen Erlass neue Departementsbezeichnung ab 1. August 2000.
+Fassung vom 6. Mai 1986; GS 90, 433.
+BGS 125.12.
+
+9
+
+733.11
 § 39
 Aufhebung bisherigen Rechts
 1
@@ -571,51 +563,25 @@ Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden alle damit in Wide
 Insbesondere werden aufgehoben:
 a)
 die Verordnung über den Motorfahrzeug- und Fahrradverkehr vom
-19. Juni 19333);
+19. Juni 19331);
 b)
 die Verordnung über die Zuständigkeit und das Verfahren für den
-Erlass von Verkehrsmassnahmen vom 1. März 1974 4);
+Erlass von Verkehrsmassnahmen vom 1. März 1974 2);
 c)
-die Verordnung zum Bundesgesetz vom 24. Juni 1970 und zur Verordnung vom 22. März 1972 über Ordnungsbussen im Strassenverkehr vom 14. November 19725);
+die Verordnung zum Bundesgesetz vom 24. Juni 1970 und zur Verordnung vom 22. März 1972 über Ordnungsbussen im Strassenverkehr vom 14. November 19723);
 d)
-die Verordnung über den Schutz des Strassenverkehrs vom 31. Januar 19586);
+die Verordnung über den Schutz des Strassenverkehrs vom 31. Januar 19584);
 e)
 die Verordnung über die Verwendung von Raupenfahrzeugen vom
-10. November 19727);
+10. November 19725);
 f)
 die Verordnung des Bundesrates über die Arbeits- und Ruhezeit der
 berufsmässigen Motorfahrzeugführer vom 5. Oktober 1962 und vom
-17. Januar 19648);
+17. Januar 19646);
 g)
-die Verordnung über die Schüler-Radfahrerprüfungen im Kanton Solothurn vom 16. Februar 19549);
+die Verordnung über die Schüler-Radfahrerprüfungen im Kanton Solothurn vom 16. Februar 19547);
 h)
-§ 7 Absätze 2–6 der Verordnung über die Beschränkung der Aussenund Strassenreklame vom 14. Oktober 195410).
-
-1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
-10)
-
-10
-
-Fassung vom 6. Mai 1986; GS 90, 433.
-BGS 125.12.
-GS 72, 609.
-GS 86, 314.
-GS 85, 1065.
-GS 81, 8.
-GS 85,1051.
-GS 83, 5.
-GS 79,182.
-GS 79, 228.
-
-733.11
+§ 7 Absätze 2–6 der Verordnung über die Beschränkung der Aussenund Strassenreklame vom 14. Oktober 19548).
 § 40
 Genehmigung durch den Kantonsrat
 1
@@ -633,10 +599,28 @@ Diese Verordnung tritt nach der Genehmigung der Kompetenzdelegationen durch den 
 Kompetenzdelegationen vom Kantonsrat am 30. Mai 1978 genehmigt.
 Inkrafttreten am 8. Juni 1978.
 
-11
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+8)
+
+10
+
+GS 72, 609.
+GS 86, 314.
+GS 85, 1065.
+GS 81, 8.
+GS 85,1051.
+GS 83, 5.
+GS 79,182.
+GS 79, 228.
 
 733.11
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 06.05.1986
 06.05.1986
@@ -765,7 +749,9 @@ Element
 05.04.2011
 05.04.2011
 05.04.2011
+05.04.2011
 
+01.07.2011
 01.07.2011
 01.07.2011
 01.07.2011
@@ -789,93 +775,160 @@ Element
 § 10 Abs. 4
 § 10 Abs. 5
 § 11 Abs. 1
+§ 12 Abs. 1, a)
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+Sachüberschrift
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+
+11
+
+733.11
+Beschluss
+13.12.2011
+
+Inkrafttreten
+01.04.2012
+
+Element
+§8
+
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+
+§ 8 Abs. 1
+§ 8 Abs. 1, a)
+§ 8 Abs. 1, b)
+§ 8 Abs. 1, c)
+§ 8 Abs. 1, d)
+§ 8 Abs. 1, e)
+§ 8 Abs. 1, f)
+§ 8 Abs. 1, g)
+§ 8 Abs. 1, h)
+§ 8 Abs. 1, i)
+§ 8 Abs. 1, k)
+§9
 
 12
 
 Änderung
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
 Sachüberschrift
 geändert
-aufgehoben
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
 geändert
 aufgehoben
-geändert
-geändert
-geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 GS Fundstelle
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
 
 733.11
-Beschluss
-05.04.2011
-
-Inkrafttreten
-01.07.2011
-
-Element
-§ 12 Abs. 1, a)
-
-Änderung
-geändert
-
-GS Fundstelle
-GS 2011,12
-
-13
-
-733.11
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 3 Abs. 1, e)
 § 4 Abs. 1, a)
@@ -893,10 +946,7 @@ Element
 § 6 Abs. 1, l)
 § 7 Abs. 1, e)
 § 7 Abs. 1, w)
-§ 8 Abs. 1, c)
-§ 8 Abs. 1, k)
-§9
-§9
+§8
 
 Beschluss
 06.05.1986
@@ -915,10 +965,7 @@ Beschluss
 08.03.1994
 08.09.1987
 06.05.1986
-06.05.1986
-28.09.1993
-28.09.1993
-02.07.1996
+13.12.2011
 
 Inkrafttreten
 15.05.1986
@@ -937,11 +984,57 @@ Inkrafttreten
 01.07.1994
 01.01.1988
 15.05.1986
+01.04.2012
+
+§ 8 Abs. 1
+§ 8 Abs. 1, a)
+§ 8 Abs. 1, b)
+§ 8 Abs. 1, c)
+§ 8 Abs. 1, c)
+§ 8 Abs. 1, d)
+§ 8 Abs. 1, e)
+§ 8 Abs. 1, f)
+§ 8 Abs. 1, g)
+§ 8 Abs. 1, h)
+§ 8 Abs. 1, i)
+§ 8 Abs. 1, k)
+§ 8 Abs. 1, k)
+§9
+§9
+
+13.12.2011
+13.12.2011
+13.12.2011
+06.05.1986
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+13.12.2011
+28.09.1993
+13.12.2011
+28.09.1993
+02.07.1996
+
+01.04.2012
+01.04.2012
+01.04.2012
 15.05.1986
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
 01.01.1994
+01.04.2012
 01.01.1994
 27.09.1996
 
+§9
 § 10 Abs. 1
 § 10 Abs. 1
 § 10 Abs. 2
@@ -957,6 +1050,124 @@ Inkrafttreten
 § 11 Abs. 2
 § 11 Abs. 3
 § 12 Abs. 1
+
+13.12.2011
+08.03.1994
+05.04.2011
+06.05.1986
+05.04.2011
+06.05.1986
+05.04.2011
+05.04.2011
+05.04.2011
+08.03.1994
+08.03.1994
+06.05.1986
+05.04.2011
+06.05.1986
+08.03.1994
+08.03.1994
+
+01.04.2012
+01.07.1994
+01.07.2011
+15.05.1986
+01.07.2011
+15.05.1986
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.1994
+01.07.1994
+15.05.1986
+01.07.2011
+15.05.1986
+01.07.1994
+01.07.1994
+
+Änderung
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+Sachüberschrift
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,66
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+GS 2011,12
+-
+
+13
+
+733.11
+Element
 § 12 Abs. 1, a)
 § 12 Abs. 3
 § 12 Abs. 4
@@ -970,22 +1181,11 @@ Inkrafttreten
 § 34
 § 34 Abs. 3
 § 35
+§ 36
 
-08.03.1994
-05.04.2011
-06.05.1986
-05.04.2011
-06.05.1986
-05.04.2011
-05.04.2011
-05.04.2011
-08.03.1994
-08.03.1994
-06.05.1986
-05.04.2011
-06.05.1986
-08.03.1994
-08.03.1994
+14
+
+Beschluss
 05.04.2011
 08.03.1994
 08.03.1994
@@ -999,22 +1199,9 @@ Inkrafttreten
 27.10.1987
 06.05.1986
 06.05.1986
+08.03.1994
 
-01.07.1994
-01.07.2011
-15.05.1986
-01.07.2011
-15.05.1986
-01.07.2011
-01.07.2011
-01.07.2011
-01.07.1994
-01.07.1994
-15.05.1986
-01.07.2011
-15.05.1986
-01.07.1994
-01.07.1994
+Inkrafttreten
 01.07.2011
 01.07.1994
 01.07.1994
@@ -1028,89 +1215,24 @@ Inkrafttreten
 12.11.1987
 15.05.1986
 15.05.1986
-
-14
-
-Änderung
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-totalrevidiert
-
-GS Fundstelle
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
-GS 2011,12
--
-
-733.11
-Element
-§ 36
-
-Beschluss
-08.03.1994
-
-Inkrafttreten
 01.07.1994
 
 Änderung
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+totalrevidiert
 aufgehoben
 
 GS Fundstelle
+GS 2011,12
 -
-
-15
