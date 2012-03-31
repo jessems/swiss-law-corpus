@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119549/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/119557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -364,6 +364,14 @@ lieu fixées pour la chasse (art. 16
 OCh en relation avec l'art. 31, al.
 1, lit. a LCh)
 
+16a. [Introduit le 13. 4. 2011]
+
+Manquement à l'obligation du tir
+de réglage ou ommission de
+l'inscription dans le carnet de
+contrôle des animaux tirés (art.
+17a OCh)
+
 17.
 
 Outrepasser de 11 à 30% la
@@ -403,6 +411,8 @@ protection des mammifères et
 oiseaux sauvages [LChP] [RS
 922.0])
 
+100.-
+
 20.-
 
 21.
@@ -441,7 +451,9 @@ de l'autorisation
 
 50.-
 
-100.50.-
+100.-
+
+50.-
 
 24.
 
@@ -551,3 +563,6 @@ ROB 09–44 (art. 6); O sur la protection contre le tabagisme passif (OPTP); en 
 27.10.2010 O
 ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'administration de la justice et des
 tribunaux; en vigueur dès le 1. 1. 2011
+13.4.2011 O
+
+ROB 11–46 (II.); O sur la chasse (OCh); en vigueur dès le 1. 4. 2012

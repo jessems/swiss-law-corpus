@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "324.111"
 title: "Verordnung über die Ordnungsbussen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119549/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/119557/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21670"
 format: "pdf"
 ---
@@ -381,6 +381,14 @@ Beschränkung der Jagd
 stattfinden (Art. 16 JaV i.V.m. Art.
 31 Abs. 1 Bst. a JWG)
 
+16a.
+
+Nichterfüllung der
+Einschiesspflicht oder
+Nichteintragung im
+Abschusskontrollheft (Art. 17a
+JaV) [Eingefügt am 13. 4. 2011]
+
 17.
 
 Überschreitung der maximal
@@ -403,6 +411,10 @@ Fahrzeugvignette (Art. 21 Abs. 4
 JaV i.V.m. Art. 31 Abs. 1 Bst. a
 JWG)
 
+100.-
+
+20.-
+
 20.
 
 Nichtmitführen der für Gäste
@@ -418,8 +430,6 @@ Abs. 4 des Bundesgesetzes vom
 den Schutz wildlebender
 Säugetiere und Vögel [JSG [SR
 922.0]])
-
-20.-
 
 21.
 
@@ -502,10 +512,11 @@ Verordnung vom 26. Februar
 2003 über den Wildtierschutz
 [WTSchV [BSG 922.63]] i.V.m.
 Art. 31 Abs. 1 Bst. c JWG) [Die
-Ziffern 28 bis 30 entsprechen den
-bisherigen Ziffern 26 bis 28]
 
 100.-
+
+Ziffern 28 bis 30 entsprechen den
+bisherigen Ziffern 26 bis 28]
 
 29.
 
@@ -558,6 +569,7 @@ BAG 04–42, in Kraft am 1. 8. 2004
 17.5.2006 V
 BAG 06–64, in Kraft am 1. 8. 2006
 17.5.2006 V
+
 Strassenverkehrsverordnung, BAG 06–66 (II.), in Kraft am 1. 8. 2006
 17.10.2007 V
 Polizeiverordnung, BAG 07–107 (Art. 17), in Kraft am 1. 1. 2008
@@ -567,3 +579,5 @@ BAG 08–126, in Kraft am 1. 1. 2009
 zum Schutz vor Passivrauchen, BAG 09–44 (Art. 6), in Kraft am 1. 7. 2009
 27.10.2010 V
 BAG 10–108, in Kraft am 1. 1. 2011
+13.4.2011 V
+Jagdverordnung , BAG 11–46 (II.), in Kraft am 1. 4. 2012
