@@ -4,8 +4,8 @@ sr: "974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190"
 title: "Ordinanza del 6 maggio 1992 concernente la cooperazione con gli Stati dell'Europa dell'Est"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1190_1190_1190-20100401-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1190_1190_1190-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ dell’Europa dell’Est1
 
 974.11
 
-del 6 maggio 1992 (Stato 1° aprile 2010)
+del 6 maggio 1992 (Stato 1° aprile 2012)
 
 Il Consiglio federale svizzero,
-visto l’articolo 18 del decreto federale del 24 marzo 19952 concernente
-la cooperazione con gli Stati dell’Europa dell’Est;
+visto l’articolo 19 della legge federale del 24 marzo 20062 sulla cooperazione con
+gli Stati dell’Europa dell’Est;
 visto l’articolo 47 capoverso 2 della legge del 21 marzo 19973 sull’organizzazione
 del Governo e dell’Amministrazione,4
 ordina:
@@ -56,19 +56,16 @@ RU 1992 1190
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 848).
 2
+RS 974.1
 3
-4
-5
-6
-
-[RU 1998 868, 2000 1915 all. n. 3. RU 2007 2387 art. 20]. Vedi ora: la LF del 24 mar. 2006
-(RS 974.1).
-
 RS 172.010
-Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
-(RU 1998 848).
+4
+Nuovo testo giusta il n. I dell’O del 15 feb. 2012, in vigore dal 1° mar. 2012
+(RU 2012 935).
+5
 Nuovo termine giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
-(RU 1998 848). Di detta modific è stato tenuto conto in tutto il presente testo.
+(RU 1998 848). Di detta mod. è tenuto conto in tutto il presente testo.
+6
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 
 1
@@ -143,9 +140,9 @@ alla cooperazione con l’Europa dell’Est.
 
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 848).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
-3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
+cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod.
+è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 848).
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
@@ -170,14 +167,13 @@ Competenze finanziarie
 1 Il Consiglio federale ordina i provvedimenti che comportano una spesa superiore ai
 
 20 milioni di franchi.
-2 I provvedimenti che comportano una spesa superiore ai 5 milioni di franchi ma
+2 I provvedimenti che comportano una spesa superiore ai 10 milioni di franchi ma
 
-inferiore a 20 milioni di franchi sono ordinati dal DFAE o dal DFE d’intesa con il
-Dipartimento federale delle finanze.
+inferiore ai 20 milioni di franchi sono ordinati dal DFAE o dal DFE d’intesa con il
+Dipartimento federale delle finanze.15
 3 I provvedimenti che comportano una spesa superiore a 1 milione di franchi ma
 
-inferiore a 5 milioni di franchi sono ordinati dalla Direzione dello sviluppo e della
-cooperazione o dalla SECO.
+inferiore ai 10 milioni di franchi sono ordinati dalla DSC o dalla SECO.16
 4 I provvedimenti che comportano una spesa massima di 1 milione di franchi sono
 
 ordinati dal responsabile del programma globale del DFAE o del DFE.
@@ -188,7 +184,7 @@ Sorpassi di credito
 Qualora il costo dei provvedimenti decisi superi per meno di un quarto l’importo
 preventivato, i competenti Dipartimenti, uffici o responsabili del programma globale
 del DFAE o del DFE possono, nell’ambito delle loro competenze finanziarie, assumere i costi suppletivi.
-Art. 915
+Art. 917
 
 Modifiche
 
@@ -200,7 +196,6 @@ Forma delle decisioni
 1 I provvedimenti, le spese supplementari e le modificazioni sono motivati e decisi
 
 per scritto.
-2 Le decisioni d’aggiudicazione non sono decisioni nel senso del capoverso 1.16
 
 12
 13
@@ -208,6 +203,7 @@ per scritto.
 
 15
 16
+17
 
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 848).
@@ -215,29 +211,35 @@ RS 974.01
 Nuovo testo giusta il n. I 11 dell’O del 26 giu. 1996 sulla nuova attribuzione delle
 competenze decisionali nell’Amministrazione federale, in vigore dal 1° ago. 1996
 (RU 1996 2243).
+Nuovo testo giusta il n. I dell’O del 15 feb. 2012, in vigore dal 1° mar. 2012
+(RU 2012 935).
+Nuovo testo giusta il n. I dell’O del 15 feb. 2012, in vigore dal 1° mar. 2012
+(RU 2012 935).
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 848).
-Introdotto dal n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 848).
 
 3
 
 974.11
-Art. 1117
 
 Cooperazione economica e tecnica internazionale
+
+2 Le decisioni d’aggiudicazione non sono decisioni nel senso del capoverso 1.18
+
+Art. 1119
 
 Società per il sostegno alla Confederazione nella cooperazione
 economica nei Paesi in sviluppo e in transizione
 
-Per la cooperazione economica con l’Europa dell’Est, la Confederazione può rivolgersi alla società di cui agli articoli 30a–30d dell’ordinanza del 12 dicembre 197718
+Per la cooperazione economica con l’Europa dell’Est, la Confederazione può rivolgersi alla società di cui agli articoli 30a–30d dell’ordinanza del 12 dicembre 197720
 sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali.
-Art. 11a19
+Art. 11a21
 
 Tasse sulle garanzie di credito
 
 1 Le tasse sulle garanzie di credito si basano sulle quote di cui agli articoli 13, 13a e
 
-13d capoverso 1 dell’ordinanza del 15 gennaio 196920 sulla garanzia dei rischi delle
+13d capoverso 1 dell’ordinanza del 15 gennaio 196922 sulla garanzia dei rischi delle
 esportazioni.
 2 Per i supplementi, le riduzioni e la restituzione delle tasse sono applicabili per
 
@@ -246,7 +248,7 @@ nei singoli casi, la SECO può tuttavia stabilire altrimenti i supplementi e le 
 tenendo conto della particolare situazione dei singoli Stati dell’Europa dell’Est.
 3 La tassa deve essere pagata entro il termine stabilito nella decisione.
 
-Art. 1221
+Art. 1223
 
 Esecuzione
 
@@ -258,7 +260,7 @@ tecnica per la realizzazione di provvedimenti della cooperazione.
 
 personale necessario all’esecuzione dei provvedimenti può essere assunto a
 carico del credito quadro.
-Art. 1322
+Art. 1324
 
 Controllo degli impegni
 
@@ -266,31 +268,26 @@ Controllo degli impegni
 2 La SECO annuncia tempestivamente alla DSC gli impegni che esso stesso o il
 
 DFE hanno preso.
-Art. 14
 
-Controllo dell’impiego dei mezzi finanziari
-
-1 Il DFAE o il DFE controllano l’impiego dei mezzi finanziari assegnati a enti es-
-
-terni all’amministrazione o ad altri servizi federali.
-
-17
 18
 19
 20
-
 21
 22
 
+23
+24
+
 4
 
-Nuovo testo giusta il n. II dell'O del 5 mar. 2010, in vigore dal 1° apr. 2010
+Introdotto dal n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 848).
+Nuovo testo giusta il n. II dell’O del 5 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 933).
 RS 974.01
 Introdotto dal n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998 (RU 1998 848).
 [RU 1969 68, 1973 1026, 1981 59, 1985 356, 1989 628, 1991 2645, 1993 879 all. 3 n. 42,
-1994 1509, 1996 1743 2446. RU 1998 1624 art. 34]. Vedi ora l’O del 15 giu. 1998 sulla
-garanzia dei rischi delle esportazioni (RS 946.111).
+1994 1509, 1996 1743 2446. RU 1998 1624 art. 34]. Vedi ora l’O del 25 ott. 2006
+concernente l’Assicurazione svizzera contro i rischi delle esportazioni (RS 946.101)
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
 (RU 1998 848).
 Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 1998
@@ -298,8 +295,15 @@ Nuovo testo giusta il n. I dell’O del 28 gen. 1998, in vigore dal 1° mar. 199
 
 Cooperazione con gli Stati dell’Europa dell’Est. O
 
+Art. 14
+
 974.11
 
+Controllo dell’impiego dei mezzi finanziari
+
+1 Il DFAE o il DFE controllano l’impiego dei mezzi finanziari assegnati a enti es-
+
+terni all’amministrazione o ad altri servizi federali.
 2 Se del caso essi emanano in collaborazione con il Controllo federale delle finanze
 
 speciali direttive per la giustificazione dell’impiego dei mezzi finanziari.
@@ -307,7 +311,7 @@ Art. 15
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 23 maggio 199023 concernente i provvedimenti di rafforzamento
+L’ordinanza del 23 maggio 199025 concernente i provvedimenti di rafforzamento
 della cooperazione con Stati dell’Europa dell’Est è abrogata.
 Art. 16
 
@@ -315,7 +319,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 6 maggio 1992.
 
-23
+25
 
 [RU 1990 862]
 
@@ -325,7 +329,7 @@ La presente ordinanza entra in vigore il 6 maggio 1992.
 
 Cooperazione economica e tecnica internazionale
 
-Allegato24
+Allegato26
 (art. 3)
 
 Settori di competenza DSC/SECO nell’ambito della cooperazione
@@ -369,7 +373,7 @@ pagamenti
 – Garanzie di crediti
 – Settore finanziario transfrontaliero
 
-24
+26
 
 6
 
