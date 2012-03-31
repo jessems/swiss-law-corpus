@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "914.10.41"
 title: "Verordnung über die Sömmerungsbedingungen"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/26439/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/26440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5776"
 format: "pdf"
 ---
 
 914.10.41
 Verordnung
-vom 5. April 2011
+vom 3. April 2012
 
 über die Sömmerungsbedingungen
 
@@ -24,10 +24,10 @@ gestützt auf die Verordnung des Bundes vom 23. Juni 2004 über die
 Entsorgung von tierischen Nebenprodukten (VTNP);
 gestützt auf das Landwirtschaftsgesetz vom 3. Oktober 2006 (LandwG) und
 das dazugehörige Reglement vom 27. März 2007 (LandwR);
-gestützt auf die Landwirtschaftliche Begriffsverordnung des Bundes vom
-7. Dezember 1998 (LBV);
-gestützt auf die Weisungen des Bundesamtes für Veterinärwesen vom
-5. Juni 2001 über die Kennzeichnung von Klauentieren;
+gestützt auf die Landwirtschaftliche Begriffsverordnung des Bundes vom 7.
+Dezember 1998 (LBV);
+gestützt auf die Weisungen des Bundesamtes für Veterinärwesen vom 5.
+Juni 2001 über die Kennzeichnung von Klauentieren;
 gestützt auf die Verordnung des Bundes vom 23. November 2005 über die
 Tierverkehr-Datenbank (TVD-Verordnung);
 gestützt auf das europäische Übereinkommen vom 6. November 2003 über
@@ -57,19 +57,19 @@ Art. 1
 Allgemeine Massnahmen
 1 Alle Tiere, die zur Sömmerung auf Weiden oder Alpen des Kantons
 Freiburg getrieben werden, müssen gesund und frei von ansteckenden
-Seuchen sein.
+Krankheiten sein.
 2 Tiere, die mit Fahrzeugen ins Sömmerungsgebiet gebracht werden, dürfen
 nicht mit Schlacht- oder Handelsvieh zusammen befördert werden. Der
 Transport darf nur in gereinigten und desinfizierten Tiertransportfahrzeugen
 erfolgen.
 3 Die auf der Alp verantwortlichen Tierhalter sowie das weitere Alppersonal
 sind verpflichtet, die Sömmerungstiere gewissenhaft zu beobachten und beim
-geringsten Seuchenverdacht den zuständigen Tierarzt beizuziehen.
+geringsten Krankheitsverdacht den zuständigen Tierarzt beizuziehen.
 4 Während der Sömmerung verendete Tiere sind nach den Vorschriften der
 Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) zu
-beseitigen, d.h. der Verbrennung zuzuführen oder im Einverständnis mit dem
-Kantonstierarzt zu vergraben. Über besondere Fälle entscheidet der
-Kantonstierarzt.
+beseitigen, d.h. einer regionalen Sammelstelle zuzuführen oder im
+Einverständnis mit dem Kantonstierarzt zu vergraben. Über besondere Fälle
+entscheidet der Kantonstierarzt.
 5 Die Tierschutzvorschriften, namentlich diejenigen über den Transport, die
 Haltung und die spezifische Ausbildung der Tierhalter, gelten auch während
 der Sömmerung.
@@ -231,18 +231,20 @@ Art. 10
 Melden von Tierbewegungen an die TVD
 
 a) Tiere der Rindergattung:
-Sämtliche Tierbewegungen von Tieren der Rindergattung zu
-Sömmerungsbetrieben, Hirtenbetrieben, Gemeinschaftsweidebetrieben
-und zur Sömmerung im Ausland müssen an die Tierverkehrsdatenbank
-(TVD) gemeldet werden. Die Informationen der TVD zu den
-verschiedenen Meldearten und -möglichkeiten sind zu beachten.
+Sämtliche Zu- und Abgänge von Tieren der Rindergattung zu und von
+den
+Sömmerungsbetrieben,
+Hirtenbetrieben,
+Gemeinschaftsweidebetrieben und zur Sömmerung im Ausland müssen
+an die Tierverkehrsdatenbank (TVD) über das Portal www.agate.ch
+gemeldet werden. Die Informationen der TVD zu den verschiedenen
+Meldearten und -möglichkeiten sind zu beachten.
 b) Tiere der Schweinegattung:
 Die Zugänge von Schweinen auf Sömmerungsbetrieben müssen der
 TVD über das Portal www.agate.ch oder mit Meldekarten gemeldet
 werden. In jeder Meldung müssen die Anzahl Schweine, der
 Herkunftsbetrieb und das Datum des Zugangs angegeben werden.
 c) Tiere der Pferdegattung:
-
 5
 
 Sömmerungsbedingungen – V
@@ -269,7 +271,8 @@ Rauschbrandimpfung bei Rindern
 1
 
 Die Schutzimpfung gegen den Rauschbrand ist für die Tiere der
-Rindergattung, die auf Weiden im Kanton gesömmert werden, fakultativ.
+Rindergattung, die auf Weiden im Kanton gesömmert werden, fakultativ,
+für Weiden mit erhöhtem Risiko jedoch sehr empfohlen.
 2 Ungeimpfte Tiere, die wegen Rauschbrand verenden, werden von der
 Nutztierversicherungsanstalt (Sanima) nur dann entschädigt, wenn der
 Schadenfall ausserhalb der folgenden Risikogebiete stattgefunden hat:
@@ -291,15 +294,15 @@ b) Sensebezirk
 – Plaffeien: Birchera, Oberer Krautboden, Mittlerer Krautboden,
 Unterer Krautboden, Blösch, Schönwannels;
 – Plasselb: Bruch, Laupersbergli, Obere Klewena;
-c) Vivisbachbezirk
 6
 
 Sömmerungsbedingungen – V
 
 914.10.41
 
+c) Vivisbachbezirk
 – Châtel-Saint-Denis: Sciernes-à-Besson.
-Der Tierarzt bestätigt die Impfung mit einem Zeugnis, das dem
+3 Der Tierarzt bestätigt die Impfung mit einem Zeugnis, das dem
 Begleitdokument beigelegt wird, und stellt dem Amt für
 Lebensmittelsicherheit und Veterinärwesen (LSVW) eine Liste der
 geimpften Tiere zu. Die Tierarztkosten gehen zu Lasten des Tierhalters. Die
@@ -320,8 +323,6 @@ die
 von
 der
 Tierseuchengesetzgebung vorgeschriebenen Vorkehrungen.
-3
-
 Art. 13
 
 Dasselkrankheit bei Rindern
@@ -339,9 +340,7 @@ Art. 14
 Aborte bei Rindern während der Alpung
 
 1 Jeder Abort von Tieren der Rindergattung ist als ansteckend zu betrachten.
-2
-
-Der während der Sömmerung verantwortliche Tierhalter muss jeden
+2 Der während der Sömmerung verantwortliche Tierhalter muss jeden
 Abort von Tieren der Rindergattung dem Kontrolltierarzt melden.
 3 Tiere mit Anzeichen von Verwerfen oder Tiere, die bereits verworfen
 haben, müssen sofort von der Herde abgesondert werden. Sie müssen so
@@ -354,9 +353,10 @@ vorschriftsgemäss zu entsorgen. Verunreinigte Gerätschaften sind nach
 jedem Gebrauch, das Tier sowie dessen Standplatz mehrmals gründlich zu
 reinigen.
 5
-Der Kontrolltierarzt überwacht die notwendigen Massnahmen,
+Der Kontrolltierarzt vollstreckt die notwendigen Massnahmen,
 insbesondere die Laboruntersuchungen, die Vernichtung des Fötus und der
-Nachgeburt und die Desinfektion.
+Nachgeburt und die Desinfektion. Die Tierarzt- und Laborkosten werden
+von der Sanima übernommen.
 
 7
 
@@ -384,7 +384,7 @@ c) Hirten-, Sömmerungs- und Gemeinschaftsweidebetriebe, die unter
 Verbringungssperre stehende trächtige Tiere aufnehmen, müssen durch
 die für die Sömmerung verantwortlichen Tierhalter dem Amt für
 Lebensmittelsicherheit und Veterinärwesen (LSVW), Chemin de la
-Madeleine 1, 1763 Granges-Paccot, bis zum 30. April 2011 gemeldet
+Madeleine 1, 1763 Granges-Paccot, bis zum 10. April 2012 gemeldet
 werden.
 d) Alle Tierbesitzer, die Tiere auf Sömmerungsbetriebe gemäss Buchstabe
 c verbringen, müssen von den für die Sömmerung verantwortlichen
@@ -434,7 +434,8 @@ die
 Entnahmen
 für
 die
-Laboruntersuchungen.
+Laboruntersuchungen. Die Tierarzt- und Laborkosten werden von der
+Sanima übernommen.
 Art. 17
 
 Ziegen
@@ -444,7 +445,8 @@ Ziegen
 dürfen gemeinsam gesömmert werden.
 2 Aborte müssen dem Kontrolltierarzt gemeldet werden. Er trifft die
 notwendigen Massnahmen, insbesondere die Probenentnahmen für
-Laboruntersuchungen.
+Laboruntersuchungen. Die Tierarzt- und Laborkosten werden von der
+Sanima übernommen.
 4. KAPITEL
 Sömmerung im Ausland
 Art. 18
@@ -466,14 +468,14 @@ dafür das in TRACES abgebildete Sömmerungszeugnis zu verwenden. Für
 andere Tiergattungen wurde bisher im Veterinärabkommen kein spezielles
 Zeugnis festgelegt, so dass das zu verwendende Zeugnis weiterhin mit den
 Veterinärdiensten des Bestimmungsortes abgesprochen werden muss. Das
-Gesundheitszeugnis für den Grenzweidegang bzw. den Tagesweidegang
-muss folgende Angaben enthalten:
 9
 
 Sömmerungsbedingungen – V
 
 914.10.41
 
+Gesundheitszeugnis für den Grenzweidegang bzw. den Tagesweidegang
+muss folgende Angaben enthalten:
 a) Bestätigung des Amtstierarztes, dass der Betrieb, dessen Tiere
 gesömmert werden, nicht wegen einer Rinderkrankheit gesperrt oder
 beschränkt ist;
@@ -511,24 +513,25 @@ entsprechenden Vorschriften und Abläufe orientieren.
 keine «veterinärtechnischen» Gebühren mehr im Auftrag des BVET.
 7 Der Tierhalter muss sich schriftlich verpflichten, jeden Kontakt seiner Tiere
 mit Tieren aus dem Nachbarland sowohl dem LSVW als auch den
-Veterinärbehörden im Ausland unverzüglich zu melden und die
-Veterinärbehörden im Ausland über das Ende der Weidezeit zu informieren.
 10
 
 Sömmerungsbedingungen – V
 
 914.10.41
 
+Veterinärbehörden im Ausland unverzüglich zu melden und die
+Veterinärbehörden im Ausland über das Ende der Weidezeit zu informieren.
 8 In Bezug auf BVD gelten sinngemäss die Bestimmungen des Artikels 15
-
 dieser Verordnung.
+9 Bei Sömmerungen in Frankreich müssen die spezifischen Anforderungen
+aufgrund der Blauzungenkrankheit mit den lokalen Behörden abgeklärt
+werden.
 Art. 20
 
 Massnahmen am Bestimmungsort im Ausland
 
 1 Die Tiere dürfen keinen Kontakt mit ausländischen Herden haben.
 2
-
 Die Tiere werden am Bestimmungsort von den zuständigen
 Veterinärbehörden unverzüglich amtstierärztlich kontrolliert. Der Tierhalter
 muss die ausländischen Behörden rechtzeitig über die Ankunft der Tiere
@@ -567,20 +570,20 @@ Stunden vor der Rückkehr in den Heimatbetrieb untersucht hat und dass
 sie frei von Anzeichen einer Infektionskrankheit sind;
 f) die Bestätigung des Amtstierarztes, dass die Sömmerungsweide nicht
 wegen einer Rinderkrankheit gesperrt werden musste und während der
+
+11
+
+Sömmerungsbedingungen – V
+
+914.10.41
+
 Weidezeit kein Tuberkulose-, Brucellose- oder Leukosefall aufgetreten
 ist.
 6 Die zuständige Veterinärbehörde des Sömmerungslandes meldet die
 Rückkehr der Tiere spätestens 24 Stunden vor der Abreise dem LSVW in
 Form einer TRACES-Meldung. Der Halter der Tiere verpflichtet sich, das
 LSVW rechtzeitig über das Ende der Weidezeit zu unterrichten.
-
-11
-
-Sömmerungsbedingungen – V
-
 Art. 21
-
-914.10.41
 
 Massnahmen in der Schweiz nach der Rückkehr der Tiere
 
@@ -619,17 +622,24 @@ Art. 25
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. April 2010 über die Sömmerungsbedingungen
+Die Verordnung vom 5. April 2011 über die Sömmerungsbedingungen
 (SGF 914.10.41) wird aufgehoben.
+
+12
+
+Sömmerungsbedingungen – V
+
 Art. 26
+
+914.10.41
 
 Inkrafttreten
 
 1
 
-Diese Verordnung wird rückwirkend auf den 1. April 2011 in Kraft
+Diese Verordnung wird rückwirkend auf den 1. April 2012 in Kraft
 gesetzt.
-2 Sie wird den Oberämtern, Tierärzten, dem Verantwortlichen des
+2 Sie wird den Oberämtern, den Tierärzten, dem Verantwortlichen des
 Sömmerungsgebiets, den für die Alpkreise zuständigen örtlichen
 Landwirtschaftsverantwortlichen,
 den
@@ -637,11 +647,5 @@ Polizeiposten
 und
 dem
 Freiburgischen Alpwirtschaftlichen Verein zugestellt.
-
-12
-
-Sömmerungsbedingungen – V
-
-914.10.41
 
 13
