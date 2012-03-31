@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Ordinanza del 4 marzo 2011 sui controlli di sicurezza relativi alle persone (OCSP)"
 short: "OCSP"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20120101-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui controlli di sicurezza relativi alle persone
 120.4
 
 (OCSP)
-del 4 marzo 2011 (Stato 1° gennaio 2012)
+del 4 marzo 2011 (Stato 1° aprile 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 19 capoversi 1, 3 e 4, 21 capoversi 1, 4 e 5 nonché 30 della legge
@@ -116,39 +116,57 @@ Agenti della Confederazione
 sottoposte a un controllo di sicurezza relativo alle persone.
 2 Sono fatte salve le disposizioni dei trattati internazionali.
 
-Art. 5
+Art. 56
 
 Persone soggette all’obbligo di leva, militari e militi della protezione
-civile6
+civile
 
-1 Le persone soggette all’obbligo di leva e i militari previsti per assumere una delle
+1 Sono sottoposti a un controllo di sicurezza relativo alle persone secondo la pre-
 
-funzioni di cui all’allegato 2 sono sottoposti a un controllo di sicurezza relativo alle
-persone.
-2 Tutte le altre persone soggette all’obbligo di leva sono sottoposte a un controllo di
+sente ordinanza:
+a.
 
-sicurezza relativo alle persone secondo l’articolo 113 capoverso 1 lettera d LM.
 6
 
 2
 
-Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
+le persone soggette all’obbligo di leva e i militari previsti per assumere una
+delle funzioni di cui all’allegato 2;
+
+Nuovo testo giusta il n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1153).
 
 Controlli di sicurezza relativi alle persone
 
+b.
+
 120.4
 
-3 I militari possono essere sottoposti a un controllo di sicurezza relativo alle persone
-
-secondo l’articolo 113 capoverso 1 lettera d LM.
-4 Per le persone soggette all’obbligo di leva il controllo di sicurezza relativo alle
-
-persone è eseguito in occasione del reclutamento.
-4bis I militi della protezione civile che hanno accesso a informazioni o materiale
+i militi della protezione civile che hanno accesso a informazioni o materiale
 classificati CONFIDENZIALE o SEGRETO o alla zona protetta 2 o 3 di un
-impianto militare sono sottoposti a un controllo di sicurezza relativo alle persone.7
-5 Sono fatte salve le disposizioni dei trattati internazionali.
+impianto militare.
+
+2 Su richiesta dello Stato maggiore di condotta dell’esercito, sono sottoposti a un
+
+controllo di sicurezza relativo alle persone secondo l’articolo 113 capoverso 1 lettera d LM:
+a.
+
+tutte le persone soggette all’obbligo di leva;
+
+b.
+
+tutti i membri del Servizio della Croce Rossa equipaggiati con un’arma personale;
+
+c.
+
+i militari se:
+1. sussistono seri segni o indizi che questi possano mettere in pericolo se
+stessi o terzi con l’arma personale, oppure
+2. sussistono segni o indizi di un imminente uso abusivo dell’arma personale da parte dei militari stessi o di terzi.
+
+3 Per le persone soggette all’obbligo di leva il controllo di sicurezza relativo alle
+persone è eseguito in occasione del reclutamento.
+4 Sono fatte salve le disposizioni dei trattati internazionali.
 
 Art. 6
 
@@ -177,6 +195,12 @@ sottoposti a un controllo di sicurezza relativo alle persone se sono previsti pe
 funzione nell’ambito della quale sono chiamati a collaborare direttamente a compiti
 della Confederazione secondo la LMSI.
 
+3
+
+120.4
+
+Sicurezza della Confederazione
+
 Sezione 2: Verifica preliminare e livelli di controllo
 Art. 8
 
@@ -186,25 +210,12 @@ Verifica preliminare
 
 richiedente può rinunciare al controllo di sicurezza se constata nel
 Sistema informatizzato per i controlli di sicurezza relativi alle persone (SIBAD) di
-cui agli articoli 144–149 della legge federale del 3 ottobre 20088 sui sistemi
+cui agli articoli 144–149 della legge federale del 3 ottobre 20087 sui sistemi
 d’informazione militari che la persona da controllare è già stata sottoposta a un
 controllo di sicurezza nel corso dei cinque anni precedenti la verifica preliminare.
 2 L’autorità richiedente avvia un controllo di sicurezza relativo alle persone se nel
 
-corso degli ultimi cinque anni precedenti la verifica preliminare la persona da con7
-8
-
-Introdotto dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-RS 510.91
-
-3
-
-120.4
-
-Sicurezza della Confederazione
-
-trollare non è stata sottoposta a un controllo di sicurezza o è stata sottoposta a un
+corso degli ultimi cinque anni precedenti la verifica preliminare la persona da controllare non è stata sottoposta a un controllo di sicurezza o è stata sottoposta a un
 controllo di sicurezza di livello inferiore.
 Art. 9
 
@@ -241,8 +252,14 @@ a.
 
 gli agenti della Confederazione e gli impiegati dei Cantoni che hanno regolarmente accesso a informazioni o materiale classificati CONFIDENZIALE;
 
-b.9 i militari e i militi della protezione civile nonché i terzi che hanno accesso a
+b.8 i militari e i militi della protezione civile nonché i terzi che hanno accesso a
 informazioni o materiale classificati CONFIDENZIALE;
+
+7
+8
+
+4
+
 c.
 
 le persone che hanno accesso alla zona protetta 2 di un impianto militare;
@@ -255,9 +272,24 @@ e.
 
 le persone che, in virtù di trattati internazionali, hanno accesso a informazioni o materiale classificati CONFIDENZIALE;
 
-f.10 in occasione del reclutamento, le persone soggette all’obbligo di leva previste per assumere funzioni con accesso:
-1. a informazioni o materiale classificati CONFIDENZIALE,
-2. alla zona protetta 2 di un impianto militare.
+f.9
+
+in occasione del reclutamento, le persone soggette all’obbligo di leva previste per assumere funzioni con accesso:
+
+RS 510.91
+Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+Controlli di sicurezza relativi alle persone
+
+1.
+2.
+
+120.4
+
+a informazioni o materiale classificati CONFIDENZIALE,
+alla zona protetta 2 di un impianto militare.
+
 3 L’autorità di controllo rileva i dati ai sensi dell’articolo 20 capoverso 2 lettere a e d
 
 LMSI.
@@ -265,22 +297,7 @@ LMSI.
 
 LMSI e chiedere alla persona interessata di compilare il modulo «Ulteriori dati
 personali» se:
-
-9
-10
-
-4
-
-Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-Controlli di sicurezza relativi alle persone
-
 a.
-
-120.4
 
 la persona interessata figura in uno dei registri di cui all’articolo 20 capoverso 2 LMSI;
 
@@ -308,8 +325,12 @@ a.
 
 gli agenti della Confederazione e gli impiegati dei Cantoni che hanno regolarmente accesso a informazioni o materiale classificati SEGRETO;
 
-b.11 i militari e i militi della protezione civile nonché i terzi che hanno accesso a
+b.10 i militari e i militi della protezione civile nonché i terzi che hanno accesso a
 informazioni o materiale classificati SEGRETO;
+
+9
+10
+
 c.
 
 le persone che hanno accesso alla zona protetta 3 di un impianto militare;
@@ -334,24 +355,9 @@ g.
 
 in occasione del reclutamento, le persone soggette all’obbligo di leva previste per assumere funzioni con accesso:
 1. a informazioni o materiale classificati SEGRETO,
-2. alla zona protetta 3 di un impianto militare.
 
-3 L’autorità di controllo rileva i dati ai sensi dell’articolo 20 capoverso 2 lettere a–d
-LMSI.
-4 Può inoltre rilevare i dati ai sensi dell’articolo 20 capoverso 2 lettere e ed f LMSI e
-
-chiedere alla persona interessata di compilare il modulo «Ulteriori dati personali» se:
-
-11
-
-a.
-
-la persona interessata figura in uno dei registri di cui all’articolo 20 capoverso 2 LMSI;
-
-b.
-
-i dati disponibili per la valutazione sono insufficienti;
-
+Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
 Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 5903).
 
@@ -360,6 +366,26 @@ Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen.
 120.4
 
 Sicurezza della Confederazione
+
+2.
+
+alla zona protetta 3 di un impianto militare.
+
+3 L’autorità di controllo rileva i dati ai sensi dell’articolo 20 capoverso 2 lettere a, b
+
+e d LMSI nonché i dati del Registro nazionale di polizia secondo l’ordinanza del
+15 ottobre 200811 sul Registro nazionale di polizia.12
+4 Può inoltre rilevare i dati ai sensi dell’articolo 20 capoverso 2 lettere c, e ed f
+
+LMSI e chiedere alla persona interessata di compilare il modulo «Ulteriori dati
+personali» se:13
+a.
+
+la persona interessata figura in uno dei registri di cui all’articolo 20 capoverso 2 LMSI;
+
+b.
+
+i dati disponibili per la valutazione sono insufficienti;
 
 c.
 
@@ -406,14 +432,31 @@ trasparenza.
 con audizione le persone che:
 a.
 
+11
+12
+13
+14
+
+6
+
 sono nominate dal Consiglio federale, eccettuati:
 1. i vicecancellieri della Confederazione,
 2. l’incaricato federale della protezione dei dati e della trasparenza,
-3. i membri delle commissioni extraparlamentari; anche se i membri delle
-commissioni extraparlamentari soddisfano i criteri di cui al capoverso 1
-lettere a o b, il controllo di sicurezza ampliato con audizione viene
-comunque eseguito dal servizio specializzato CSP CaF;
+3.14 i membri delle commissioni extraparlamentari; se tuttavia i membri
+delle commissioni extraparlamentari soddisfano i criteri di cui al capoRS 361.4
+Nuovo testo giusta il n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1153).
+Nuovo testo giusta il n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1153).
+RU 2012 397
 
+Controlli di sicurezza relativi alle persone
+
+120.4
+
+verso 1 lettere a o b, il controllo di sicurezza ampliato con audizione
+viene eseguito dal servizio specializzato CSP CaF,
+4.15 i presidenti, i giudici e i giudici supplenti dei tribunali militari e dei tribunali militari d’appello;
 b.
 
 appartengono alla Protezione delle informazioni e delle opere del DDPS;
@@ -436,13 +479,7 @@ rilevati.
 
 rità richiedente trasmette all’autorità di controllo competente il modulo relativo al
 controllo di sicurezza e il modulo «Ulteriori dati personali» compilati.
-6
-
-Controlli di sicurezza relativi alle persone
-
 Art. 13
-
-120.4
 
 Deroga concernente il personale soggetto all’obbligo
 di trasferimento e impiegato all’estero
@@ -462,6 +499,9 @@ Avvio
 1 L’autorità competente per l’avvio di un controllo di sicurezza relativo alle persone
 
 (autorità richiedente) è:
+
+15
+
 a.
 
 per gli agenti della Confederazione: l’autorità competente per la preparazione dell’assunzione o per l’attribuzione dei compiti;
@@ -472,11 +512,20 @@ per le persone soggette all’obbligo di leva e i militari: lo Stato maggiore di
 condotta dell’esercito (SMCOEs) in seno all’Aggruppamento Difesa del
 DDPS; possono richiedere allo SMCOEs l’avvio del controllo di sicurezza
 anche le seguenti persone: i comandanti di Grandi Unità, degli stati maggiori
-di comando, dei corpi di truppa, dei centri di competenza, dei settori «Istruzione e supporto», dei servizi di perfezionamento della truppa o dei servizi
+di comando, dei corpi di truppa, dei centri di competenza, dei settori «Istru-
+
+Introdotto dal n. I dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
+
+7
+
+120.4
+
+Sicurezza della Confederazione
+
+zione e supporto», dei servizi di perfezionamento della truppa o dei servizi
 d’istruzione di base nonché i comandanti o i capi del quartiere generale
 dell’esercito e degli stati maggiori del Consiglio federale;
-
-bbis.12 per i militi della protezione civile: l’ufficio cantonale responsabile della
+bbis.16 per i militi della protezione civile: l’ufficio cantonale responsabile della
 protezione civile;
 c.
 
@@ -498,17 +547,6 @@ corrispondente livello di controllo secondo l’articolo 9.
 
 rezza e il promemoria sulla procedura di controllo nonché, eventualmente, il modulo
 «Ulteriori dati personali».
-12
-
-Introdotta dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-7
-
-120.4
-
-Sicurezza della Confederazione
-
 5 Se acconsente al controllo di sicurezza, la persona da controllare rinvia all’autorità
 
 richiedente i moduli compilati, datati e firmati. Nel caso di terzi, il rinvio dei moduli
@@ -536,7 +574,18 @@ trolli di sicurezza ed eseguire pertinenti verifiche.
 4 Gli originali dei moduli relativi ai controlli di sicurezza sono conservati dall’auto-
 
 rità richiedente.
+
+16
+
+8
+
+Introdotta dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5903).
+
+Controlli di sicurezza relativi alle persone
+
 Art. 16
+
+120.4
 
 Revoca
 
@@ -570,15 +619,9 @@ Ripetizione
 
 a.
 
-8
-
 nel caso delle persone di cui all’articolo 11 capoverso 2 lettere a–f;
 
-Controlli di sicurezza relativi alle persone
-
 b.
-
-120.4
 
 nel caso delle persone di cui all’articolo 12 capoverso 1 lettere a–e e capoverso 2 lettere a–c.
 
@@ -603,20 +646,27 @@ Raccolta dei dati
 
 tamente accesso mediante una procedura di richiamo, nella misura stabilita dalle
 pertinenti ordinanze concernenti i registri, ai registri e alle banche dati seguenti:
+
+9
+
+120.4
+
+Sicurezza della Confederazione
+
 a.
 
 casellario giudiziale informatizzato secondo l’ordinanza VOSTRA del
-29 settembre 200613;
+29 settembre 200617;
 
 b.
 
-registro nazionale di polizia secondo l’ordinanza del 15 ottobre 200814 sul
+registro nazionale di polizia secondo l’ordinanza del 15 ottobre 200818 sul
 Registro nazionale di polizia;
 
 c.
 
 Sistema d’informazione Sicurezza interna (ISIS) secondo l’ordinanza del
-4 dicembre 200915 sui sistemi d’informazione del Servizio delle attività
+4 dicembre 200919 sui sistemi d’informazione del Servizio delle attività
 informative della Confederazione.
 
 2 Il servizio specializzato CSP DDPS può richiedere, per il tramite degli organi di
@@ -638,20 +688,6 @@ dati provenienti da autorità svizzere.
 
 4 Se i periodi di tempo sopra indicati non sono coperti da dati provenienti da autorità
 svizzere, il servizio specializzato CSP DDPS può, nel quadro di procedure di cooperazione, acquisire i dati mancanti da Stati esteri con cui la Svizzera ha concluso una
-13
-14
-15
-
-RS 331
-RS 361.4
-RS 121.2
-
-9
-
-120.4
-
-Sicurezza della Confederazione
-
 convenzione sulla protezione delle informazioni o un accordo sulla cooperazione di
 polizia.
 5 Se per il personale del DFAE assunto all’estero secondo il diritto locale non è
@@ -671,6 +707,20 @@ scritto l’autorità decisionale, il capo del dipartimento competente o il canc
 della Confederazione e la persona interessata in merito alle informazioni raccolte
 fino a quel momento nel quadro del controllo.
 
+17
+18
+19
+
+10
+
+RS 331
+RS 361.4
+RS 121.2
+
+Controlli di sicurezza relativi alle persone
+
+120.4
+
 Sezione 4: Conclusione del controllo di sicurezza
 Art. 21
 
@@ -681,9 +731,9 @@ Diritto d’essere sentiti
 capoverso 1 lettera a, l’autorità di controllo offre alla persona interessata l’opportunità di pronunciarsi per scritto sull’esito degli accertamenti.
 2 La persona interessata può visionare in qualsiasi momento il fascicolo relativo al
 
-controllo; sono fatti salvi l’articolo 9 della legge federale del 19 giugno 199216 sulla
+controllo; sono fatti salvi l’articolo 9 della legge federale del 19 giugno 199220 sulla
 protezione dei dati nonché gli articoli 27 e 28 della legge federale del 20 dicembre
-196817 sulla procedura amministrativa.
+196821 sulla procedura amministrativa.
 Art. 22
 
 Decisione
@@ -707,18 +757,6 @@ insufficienti.
 
 lettera a alla persona interessata e all’autorità richiedente a destinazione dell’autorità
 decisionale.
-16
-17
-
-10
-
-RS 235.1
-RS 172.021
-
-Controlli di sicurezza relativi alle persone
-
-120.4
-
 3 Notifica per scritto le decisioni secondo il capoverso 1 lettere b–d alla persona
 
 interessata e all’autorità decisionale.
@@ -738,6 +776,18 @@ relativo alle persone in relazione con un’altra funzione o attività, l’auto
 
 giudicato nei casi in cui ha emanato una decisione secondo l’articolo 22 capoverso 1
 lettere b–d.
+20
+21
+
+RS 235.1
+RS 172.021
+
+11
+
+120.4
+
+Sicurezza della Confederazione
+
 4 Le
 
 autorità militari competenti garantiscono l’iscrizione della dichiarazione di
@@ -747,7 +797,7 @@ personale dell’esercito.
 5 Gli uffici cantonali responsabili della protezione civile garantiscono l’iscrizione
 
 della dichiarazione di sicurezza dei militi della protezione civile e del relativo livello
-di controllo nel sistema cantonale di controllo.18
+di controllo nel sistema cantonale di controllo.22
 
 Capitolo 3: Compiti dell’autorità decisionale
 Art. 24
@@ -758,8 +808,6 @@ Autorità decisionale
 
 carica o della funzione oppure il conferimento del mandato.
 2 Nel caso di controlli di sicurezza relativi alle persone secondo l’articolo 19 capoverso 1 lettera d LMSI, l’autorità decisionale è:
-
-18
 
 a.
 
@@ -772,15 +820,7 @@ nel caso di terzi che partecipano a progetti civili classificati o sono soggetti
 al controllo in virtù di convenzioni internazionali sulla protezione delle
 informazioni: l’autorità federale che conferisce il mandato.
 
-Introdotto dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-11
-
-120.4
 Art. 25
-
-Sicurezza della Confederazione
 
 Obblighi d’informazione
 
@@ -790,11 +830,25 @@ ne. I terzi sono informati in merito alla decisione dal rispettivo datore di lav
 l’autorità di controllo emana una dichiarazione di sicurezza e l’autorità decisionale
 assegna la funzione o l’attività, nel caso di militari, militi della protezione civile e
 terzi nonché in caso di ripetizioni del controllo di sicurezza l’informazione alla
-persona interessata può essere omessa.19
+persona interessata può essere omessa.23
 2 Se l’autorità di controllo ha emanato una decisione secondo l’articolo 22 capo-
 
 verso 1 lettere b–d, l’autorità decisionale informa per scritto detta autorità in merito
 alla sua decisione.
+
+22
+23
+
+12
+
+Introdotto dal n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 5903).
+
+Controlli di sicurezza relativi alle persone
+
+120.4
 
 Capitolo 4: Fascicoli relativi ai controlli
 Art. 26
@@ -838,17 +892,6 @@ Archiviazione
 quando la persona interessata occupa il posto, esercita la funzione o collabora
 all’esecuzione del mandato, ma non oltre dieci anni. In seguito l’autorità di controllo
 offre i fascicoli all’Archivio federale.
-19
-
-12
-
-Nuovo testo giusta il n. III 1 dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 5903).
-
-Controlli di sicurezza relativi alle persone
-
-120.4
-
 2 Se prima della scadenza del termine di dieci anni l’autorità richiedente informa per
 scritto l’autorità di controllo che la persona interessata non occupa più il posto, non
 esercita più la funzione o non collabora più all’esecuzione del mandato, l’autorità di
@@ -863,6 +906,12 @@ la cui candidatura non è stata ritenuta.
 
 distrutti dall’autorità di controllo.
 
+13
+
+120.4
+
+Sicurezza della Confederazione
+
 Capitolo 5: Disposizioni finali
 Art. 30
 
@@ -874,7 +923,7 @@ Art. 31
 
 Diritto previgente: abrogazione e modifica
 
-1 L’ordinanza del 19 dicembre 200120 sui controlli di sicurezza relativi alle persone
+1 L’ordinanza del 19 dicembre 200124 sui controlli di sicurezza relativi alle persone
 
 è abrogata.
 2 La modifica del diritto vigente è disciplinata nell’allegato 3.
@@ -903,18 +952,18 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2011.
 
-20
+24
+
+14
 
 [RU 2002 377, 2005 4571, 2006 4177 art. 13 4705 n. II 1, 2008 4943 n. I 3 5747 all. n. 2,
 2009 6937 all. 4 n. II 2]
 
-13
-
 120.4
 
-Sicurezza della Confederazione
+Controlli di sicurezza relativi alle persone
 
-Allegato 1
+Allegato 125
 (art. 4 cpv. 1)
 
 Funzioni dell’Amministrazione federale per le quali è necessario
@@ -941,11 +990,15 @@ Membri dell’Organo direttivo in materia di sicurezza e loro supplenti permanen
 Direttori degli aggruppamenti e degli Uffici nonché loro supplenti
 Gestori dei rischi dei Dipartimenti e della Cancelleria federale
 
-14
+25
 
-Controlli di sicurezza relativi alle persone
+Aggiornato n. II dell'O del 9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
+
+15
 
 120.4
+
+Sicurezza della Confederazione
 
 2. Funzioni supplementari in seno alla Cancelleria federale
 e ai singoli Dipartimenti
@@ -1000,23 +1053,24 @@ Settore dei PF
 
 Presidente del Consiglio dei PF
 
-PF di Zurigo
+16
 
-Collaboratori che hanno accesso a informazioni e
-materiale a partire dal livello di classificazione
-CONFIDENZIALE oppure alle zone protette 2 o
-15
+Controlli di sicurezza relativi alle persone
 
 120.4
 
 Unità amministrative
 
-Sicurezza della Confederazione
-
 Funzioni
 
+PF di Zurigo
+
+Collaboratori che hanno accesso a informazioni e
+materiale a partire dal livello di classificazione
+CONFIDENZIALE oppure alle zone protette 2 o
 alle zone protette di livello superiore di impianti
 militari
+
 PF di Losanna
 
 Collaboratori che hanno accesso a informazioni e
@@ -1077,17 +1131,22 @@ SG-DFGP
 Stato maggiore:
 – Affari
 – Segreteria
-– Servizi linguistici
-
-16
 
 Tutte
 Tutte
-Tutte
+17
 
-Controlli di sicurezza relativi alle persone
+120.4
+
+Sicurezza della Confederazione
 
 Unità amministrative
+
+Funzioni
+
+– Servizi linguistici
+
+Tutte
 
 Risorse:
 – Risorse umane
@@ -1095,10 +1154,6 @@ Risorse:
 della gestione
 – Sicurezza e infrastruttura
 Servizio d’informazione
-
-120.4
-
-Funzioni
 
 Tutte
 Tutte
@@ -1108,12 +1163,12 @@ Tutte
 Diritto, ispettorato e compiti
 speciali:
 – Servizio giuridico e dei ricorsi Tutte
-Tutte
 – Ispettorato delle finanze
-Incaricato della trasparenza DFGP
-– Compiti speciali
 Tutte
+– Compiti speciali
+Incaricato della trasparenza DFGP
 – Informatica
+Tutte
 Centro servizi informatici
 CSI-DFGP
 
@@ -1144,6 +1199,8 @@ Ufficio federale
 della migrazione
 In generale
 
+18
+
 Capi degli ambiti direzionali e sost
 Capo dello Stato maggiore della direzione e sost
 Capo Informazione e comunicazione e sost
@@ -1156,18 +1213,17 @@ militari
 Aggiunti dei capi degli ambiti direzionali
 Assistenti dei membri della direzione
 Aggiunti dei capidivisione
-Assistenti dei capidivisione
-Addetti per la migrazione
-17
 
-120.4
-
-Sicurezza della Confederazione
+Controlli di sicurezza relativi alle persone
 
 Unità amministrative
 
+120.4
+
 Funzioni
 
+Assistenti dei capidivisione
+Addetti per la migrazione
 Servizi linguistici
 
 Tutte
@@ -1235,46 +1291,37 @@ Supporto capo del DDPS e SG
 
 Segretari del capo del DDPS e del SG
 
-Ufficio dell’uditore in capo
-
-Tutte
-
-Stato maggiore della Giunta del
-Consiglio federale in materia di
-sicurezza (SM GSic)
-Stato maggiore del capo
-del DDPS
+Stato maggiore del capo del
+DDPS
 – Vigilanza sulle attività
 informative
 – Affari del Consiglio federale
 – Affari parlamentari
 – Pianificazione e controlling
-
-Tutte
-
-18
-
-Capo e sost
-Tutte
-Tutte
-Tutte
-Tutte
-
-Controlli di sicurezza relativi alle persone
-
-Unità amministrative
-
-Funzioni
-
 – Ispettorato
 
-Tutte
+Capo e sost
 
-120.4
+Tutte
+Tutte
+Tutte
+Tutte
 
 Politica di sicurezza
 
 Tutte
+
+Tutte
+
+19
+
+120.4
+
+Sicurezza della Confederazione
+
+Unità amministrative
+
+Funzioni
 
 Comunicazione DDPS
 
@@ -1308,14 +1355,15 @@ Capo e sost
 
 Servizi centrali SG
 – Gestione delle pratiche
+
+Tutte
+
 – Informatica e sicurezza SG
-– Servizio linguistico francese
-– Servizio linguistico italiano
 
 Capo e sost
-Tutte
-Capo e sost
-Tutte
+
+– Servizi linguistici
+
 Tutte
 
 Personale SG
@@ -1326,9 +1374,9 @@ Finanze SG
 
 Tutte
 
-Servizio delle attività
-informative della
-Confederazione (SIC)
+Servizio delle attività informa- Tutte
+tive della Confederazione (SIC)
+Ufficio dell’uditore in capo
 
 Tutte
 
@@ -1372,25 +1420,26 @@ protezione della popolazione
 Direzione/stato maggiore
 
 Collaboratori
-19
-
-120.4
-
-Sicurezza della Confederazione
-
-Unità amministrative
-
-Funzioni
 
 Concezione e coordinamento
 
 Capo Concezione e coordinamento e sost
+
+20
+
+Controlli di sicurezza relativi alle persone
+
+Unità amministrative
+
+120.4
+
+Funzioni
+
 Collaboratori che hanno accesso a informazioni e
 materiale a partire dal livello di classificazione
 CONFIDENZIALE oppure alle zone protette 2 o
 alle zone protette di livello superiore di impianti
 militari
-
 Laboratorio Spiez
 
 Capo Laboratorio Spiez e collaboratori
@@ -1445,11 +1494,11 @@ Capo e sost. Sicurezza
 Incaricato della sicurezza informatica Confederazione
 Responsabile specialista SAP Dipartimento
 
-20
-
-Controlli di sicurezza relativi alle persone
+21
 
 120.4
+
+Sicurezza della Confederazione
 
 Unità amministrative
 
@@ -1515,13 +1564,14 @@ Collaboratori sezione Veicoli e tasse sul traffico
 stradale
 Collaboratori Sezione antifrode doganale
 Collaboratori team MOBE con accesso a RIPOL
-21
 
-120.4
+22
+
+Controlli di sicurezza relativi alle persone
 
 Unità amministrative
 
-Sicurezza della Confederazione
+120.4
 
 Funzioni
 
@@ -1581,13 +1631,17 @@ economico del Paese
 
 Tutte
 
-22
-
-Controlli di sicurezza relativi alle persone
-
-Ufficio federale di veterinaria
+23
 
 120.4
+
+Sicurezza della Confederazione
+
+Unità amministrative
+
+Funzioni
+
+Ufficio federale di veterinaria
 
 Direttore e direttore suppl. dell’Istituto di virologia e d’immunoprofilassi
 Capo Biosicurezza dell’Istituto di virologia e
@@ -1611,19 +1665,19 @@ Collaboratori Sicurezza informatica
 Ufficio federale dell’energia
 
 Capidivisione
-Capisezione
-Responsabili di settore
-Collaboratori Stato maggiore
+Capisezione Responsabili di settore
+Caposervizio
+Collaboratori Affari del Consiglio federale e del
+Parlamento
 Collaboratori Risorse umane
 Collaboratori Finanze e controlling
 Collaboratori Informatica
-Collaboratori Approvvigionamento energetico
-Collaboratori Safeguard
+Collaboratori Garanzie
 Collaboratori Diritto dell’energia nucleare e dei
 trasporti in condotta
-Collaboratori Sbarramenti
-Collaboratori Segreteria della Commissione
-federale per la sicurezza nucleare (CSN)
+Collaboratori Protezione in caso di emergenza
+Sbarramenti
+Collaboratori Segreteria della Commissione federale per la sicurezza nucleare (CSN)
 
 Ufficio federale dell’ambiente
 Sezione
@@ -1641,41 +1695,45 @@ Radiazioni non ionizzanti
 
 Caposezione e collaboratori scientifici
 
-Ufficio federale
-dell’aviazione civile
+24
 
-Collaboratori per le questioni di sicurezza
-Capo Strategia e politica aeronautica
-Capo Sicurezza delle infrastrutture
-
-23
+Controlli di sicurezza relativi alle persone
 
 120.4
-
-Sicurezza della Confederazione
 
 Unità amministrative
 
 Funzioni
 
+Ufficio federale dell’aviazione
+civile
+
+Collaboratori per le questioni di sicurezza
+Capo Strategia e politica aeronautica
+Capo Sicurezza delle infrastrutture
+Collaboratori che nell’ambito delle proprie
+attività di sorveglianza devono avere accesso a
+impianti militari
+
 Ufficio federale delle strade
 
-Collaboratori del livello di caposettore o
-superiore
-Collaboratori Divisione Infrastruttura stradale,
-eccettuato il personale amministrativo
+Collaboratori con accesso a informazioni e materiale a partire dal livello di classificazione
+CONFIDENZIALE oppure a impianti militari a
+partire dalla zona protetta 2
 
 Ufficio federale
 delle comunicazioni
 
-Collaboratori Gestione delle frequenze (FM)
+Capo gestione delle frequenze (FM)
 Collaboratori Pianificazione delle frequenze (FP)
 Collaboratori Assegnazione delle frequenze (FZ)
 Collaboratori Tecnologia radio (GF)
 Collaboratori Radio monitoring (RM)
-Collaboratori Servizi di telecomunicazione (TC)
+Capo Servizi di telecomunicazione (TC)
 Collaboratori Servizi fissi e servizio universale
 (FG)
+Capodivisione Radio e televisione (RTV)
+Consulente giuridico del direttore
 
 Ispettorato federale
 degli oleo- e gasdotti
@@ -1687,7 +1745,7 @@ della sicurezza nucleare
 
 Tutte
 
-3. Funzioni in seno ai Servizi del Parlamento21
+3. Funzioni in seno ai Servizi del Parlamento26
 Unità amministrative
 
 Funzioni
@@ -1708,8 +1766,21 @@ della gestione e della Delegazione
 delle Commissioni della gestione
 Controllo parlamentare
 dell’amministrazione
+26
 
 Tutte
+
+Elenco secondo comunicazione dei Servizi del Parlamento.
+
+25
+
+120.4
+
+Sicurezza della Confederazione
+
+Unità amministrative
+
+Funzioni
 
 Segreteria della vigilanza
 parlamentare sulle finanze
@@ -1727,18 +1798,6 @@ Settore Servizi scientifici
 Capo Servizi scientifici
 Segretario del Consiglio nazionale
 
-21
-
-24
-
-Elenco secondo comunicazione dei Servizi del Parlamento.
-
-Controlli di sicurezza relativi alle persone
-
-Unità amministrative
-
-Funzioni
-
 Segreteria delle Commissioni
 della politica di sicurezza
 
@@ -1748,8 +1807,6 @@ Settore Relazioni internazionali
 e lingue
 
 Capo Relazioni internazionali e lingue
-
-120.4
 
 Segreteria delle
 Tutte
@@ -1786,11 +1843,23 @@ Apprendisti
 
 Tutte
 
-4. Funzioni in seno al Tribunale penale federale
+4. Funzioni in seno al Tribunale penale federale27
 Tutte, eccettuati i giudici
 
-5. Funzioni in seno al Ministero pubblico della Confederazione
-Tutte
+5. Funzioni in seno al Ministero pubblico della Confederazione28
+Tutte, eccettuato il procuratore generale della Confederazione e il sostituto procuratore generale della Confederazione
+
+27
+28
+
+26
+
+Elenco secondo comunicazione del Tribunale penale federale.
+Elenco secondo comunicazione del Ministero pubblico della Confederazione.
+
+Controlli di sicurezza relativi alle persone
+
+120.4
 
 6. Funzioni per le quali deve essere eseguito un controllo di sicurezza
 relativo alle persone in virtù di trattati internazionali
@@ -1799,13 +1868,13 @@ internazionali sulla protezione delle informazioni o da altri accordi internazio
 Ciò può essere il caso ad esempio quando la persona interessata deve poter accedere,
 all’estero, a informazioni classificate o a zone militari vietate.
 
-25
+27
 
 120.4
 
 Sicurezza della Confederazione
 
-Allegato 222
+Allegato 229
 (art. 5 cpv. 1)
 
 Funzioni dell’esercito per le quali deve essere eseguito
@@ -1850,21 +1919,26 @@ SM reg ter, SM br, SM FOA
 
 Tutti i sottufficiali superiori e gli ufficiali
 
-3. Artiglieria (art)
+3. Fanteria (fant)
 Formazioni
 
 Funzioni
 
-Gr art fort
+SM bat gran
+
+Tutti gli ufficiali e i
+sottufficiali superiori
+
+Cp SM gran, cp gran, cp espl gran
 
 Tutte
 
-22
+29
 
-26
+28
 
-Aggiornato dal n. III 1 dell’O del 30 nov. 2011, con effetto dal 1° gen. 2012
-(RU 2011 5903).
+Aggiornato dal n. III 1 dell’O del 30 nov. 2011 (RU 2011 5903) e dal n. II dell'O del
+9 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1153).
 
 120.4
 
@@ -1939,7 +2013,7 @@ Bat log san, bat osp, cp san
 
 Tutte
 
-27
+29
 
 120.4
 
@@ -1959,14 +2033,19 @@ Formazioni
 
 Funzioni
 
-Bat dif NBC
+Dist impg KAMIR
+
+Tutti gli ufficiali e i
+sottufficiali superiori
+
+Labor dif NBC, bat dif NBC, cp interv dif NBC
 
 Tutte
 
 11. Giustizia militare (GM)
 Formazioni
 
-Funzioni
+Funzioni30
 
 SM UUC
 
@@ -1984,34 +2063,78 @@ Trib mil
 
 Tutte
 
-12. Tutte le Armi, i servizi ausiliari, l’«Istruzione e supporto»
-e gli SM del Consiglio federale
-Funzioni supplementari
+12. Istruzione e supporto
+Formazioni
 
-Cdt, sost cdt, capo impg, aiut e uff info di tutti i livelli
-nonché uff SMG e SM CF CENAL
+Funzioni
 
-28
+Tutti i dist eser del QG Es
 
 Tutte
 
-Controlli di sicurezza relativi alle persone
+Dist eser MILAK
+
+Tutti i gradi di truppa
+e i sottufficiali
+
+Dist eser BLEs, dist eser esercizi BLEs
+
+Tutte; il DDPS può
+prevedere eccezioni
+
+30
+
+30
+
+«Giudice della truppa» non è una funzione della giustizia militare.
 
 120.4
+
+Controlli di sicurezza relativi alle persone
+
+13. SM del Consiglio federale
+Formazioni
+
+Funzioni
+
+SM CF CENAL
+
+Tutte
+
+14. Tutte le formazioni
+Formazioni
+
+Funzioni
+
+Tutte
+
+Cdt, sost cdt, capo
+impg, aiut e uff info
+di tutti i livelli,
+uff SMG, giudici
+della truppa, membri
+del Servizio della
+Croce Rossa
+
+15. Funzioni per le quali è necessario un controllo di sicurezza relativo
+alle persone in virtù di trattati internazionali
+Il livello di controllo delle funzioni per le quali è necessario un controllo di sicurezza relativo alle persone in virtù di trattati internazionali si fonda sui requisiti del
+pertinente accordo.
+
+31
+
+120.4
+
+Sicurezza della Confederazione
+
 Allegato 3
 (art. 31 cpv. 2)
 
 Modifica del diritto vigente
-…23
+…31
 
-23
+31
+
+32
 
 Le mod. possono essere consultate alla RU 2011 1031.
-
-29
-
-120.4
-
-30
-
-Sicurezza della Confederazione

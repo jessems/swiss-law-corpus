@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/155"
 title: "Verordnung vom 4. März 2011 über die Personensicherheitsprüfungen (PSPV)"
 short: "PSPV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20120101-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/155/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-155-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 120.4
 
 (PSPV)
-vom 4. März 2011 (Stand am 1. Januar 2012)
+vom 4. März 2011 (Stand am 1. April 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 19 Absätze 1, 3 und 4, 21 Absätze 1, 4 und 5 sowie 30 des
@@ -45,8 +45,7 @@ der Informationsschutzverordnung vom 4. Juli 20073;
 
 b.
 
-GEHEIM klassifizierte Informationen: Informationen nach Artikel 5 der
-Informationsschutzverordnung vom 4. Juli 2007;
+GEHEIM klassifizierte Informationen: Informationen nach Artikel 5 der Informationsschutzverordnung vom 4. Juli 2007;
 
 c.
 
@@ -109,41 +108,60 @@ Bedienstete des Bundes
 heitsprüfung unterzogen.
 2 Bestimmungen in völkerrechtlichen Verträgen bleiben vorbehalten.
 
-Art. 5
+Art. 56
 
 Stellungspflichtige sowie Angehörige der Armee
-und des Zivilschutzes6
+und des Zivilschutzes
 
-1 Stellungspflichtige
-
-und Angehörige der Armee, die für eine Funktion nach
-Anhang 2 vorgesehen sind, werden einer Personensicherheitsprüfung unterzogen.
-
-2 Alle übrigen Stellungspflichtigen werden einer Personensicherheitsprüfung nach
-
-Artikel 113 Absatz 1 Buchstabe d MG unterzogen.
-3 Angehörige der Armee können einer Personensicherheitsprüfung nach Artikel 113
-
-Absatz 1 Buchstabe d MG unterzogen werden.
-4 Bei
-
-Stellungspflichtigen erfolgt die Personensicherheitsprüfung anlässlich der
-Rekrutierung.
+1 Einer Personensicherheitsprüfung nach dieser Verordnung werden unterzogen:
 
 6
 
 2
 
-Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
+a.
+
+Stellungspflichtige und Angehörige der Armee, die für eine Funktion nach
+Anhang 2 vorgesehen sind;
+
+b.
+
+Angehörige des Zivilschutzes, die Zugang zu VERTRAULICH oder
+GEHEIM klassifizierten Informationen, zu ebenso klassifiziertem Material
+oder zu Schutzzone 2 oder 3 einer militärischen Anlage haben.
+
+Fassung gemäss Ziff. I der V vom 9. März 2012, in Kraft seit 1. April 2012
+(AS 2012 1153).
 
 Personensicherheitsprüfungen
 
 120.4
 
-4bis Angehörige des Zivilschutzes, die Zugang zu VERTRAULICH oder GEHEIM
-klassifizierten Informationen, zu ebenso klassifiziertem Material oder zu Schutzzone 2 oder 3 einer militärischen Anlage haben, werden einer Personensicherheitsprüfung unterzogen.7
-5 Bestimmungen in völkerrechtlichen Verträgen bleiben vorbehalten.
+2 Einer Personensicherheitsprüfung nach Artikel 113 Absatz 1 Buchstabe d MG
+
+werden auf Antrag des Führungsstabs der Armee unterzogen:
+a.
+
+alle Stellungspflichtigen;
+
+b.
+
+alle Angehörigen des Rotkreuzdienstes, die mit einer persönlichen Waffe
+ausgerüstet werden;
+
+c.
+
+Angehörige der Armee, wenn:
+1. ernst zunehmende Anzeichen oder Hinweise bestehen, dass diese sich
+selbst oder Dritte mit der persönlichen Waffe gefährden könnten, oder
+2. Anzeichen oder Hinweise auf einen drohenden Missbrauch der persönlichen Waffe durch sie oder durch Dritte bestehen.
+
+3 Bei
+
+Stellungspflichtigen erfolgt die Personensicherheitsprüfung anlässlich der
+Rekrutierung.
+
+4 Bestimmungen in völkerrechtlichen Verträgen bleiben vorbehalten.
 
 Art. 6
 
@@ -176,19 +194,9 @@ Vorabklärung
 
 1 Stellt die ersuchende Stelle im Informationssystem Personensicherheitsprüfungen
 
-(SIBAD) nach den Artikeln 144–149 des Bundesgesetzes vom 3. Oktober 20088
-über die militärischen Informationssysteme fest, dass die zu prüfende Person innerhalb von fünf Jahren vor der Vorabklärung bereits einer Personensicherheitsprüfung
-unterzogen wurde, so kann sie auf die Personensicherheitsprüfung verzichten.
-2 Wurde die zu prüfende Person innerhalb von fünf Jahren vor der Vorabklärung
+(SIBAD) nach den Artikeln 144–149 des Bundesgesetzes vom 3. Oktober 20087
+über die militärischen Informationssysteme fest, dass die zu prüfende Person inner7
 
-keiner Personensicherheitsprüfung oder einer Personensicherheitsprüfung nach einer
-tieferen Prüfstufe unterzogen, so leitet die ersuchende Stelle die Personensicherheitsprüfung ein.
-
-7
-8
-
-Eingefügt durch Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
 SR 510.91
 
 3
@@ -197,6 +205,12 @@ SR 510.91
 
 Sicherheit der Eidgenossenschaft
 
+halb von fünf Jahren vor der Vorabklärung bereits einer Personensicherheitsprüfung
+unterzogen wurde, so kann sie auf die Personensicherheitsprüfung verzichten.
+2 Wurde die zu prüfende Person innerhalb von fünf Jahren vor der Vorabklärung
+
+keiner Personensicherheitsprüfung oder einer Personensicherheitsprüfung nach einer
+tieferen Prüfstufe unterzogen, so leitet die ersuchende Stelle die Personensicherheitsprüfung ein.
 Art. 9
 
 Prüfstufen
@@ -231,8 +245,14 @@ a.
 bei Bediensteten des Bundes und Angestellten der Kantone mit regelmässigem Zugang zu VERTRAULICH klassifizierten Informationen oder ebenso
 klassifiziertem Material;
 
-b.9 bei Angehörigen der Armee und des Zivilschutzes sowie Dritten mit Zugang
+b.8 bei Angehörigen der Armee und des Zivilschutzes sowie Dritten mit Zugang
 zu VERTRAULICH klassifizierten Informationen oder ebenso klassifiziertem Material;
+
+8
+9
+
+4
+
 c.
 
 bei Personen mit Zugang zu Schutzzone 2 einer militärischen Anlage;
@@ -245,10 +265,22 @@ e.
 
 bei Personen, die aufgrund internationaler Abkommen Zugang zu VERTRAULICH klassifizierten Informationen oder ebenso klassifiziertem Material erhalten;
 
-f.10 anlässlich der Rekrutierung bei Stellungspflichtigen, die vorgesehen sind für
+f.9
+
+anlässlich der Rekrutierung bei Stellungspflichtigen, die vorgesehen sind für
 Funktionen mit Zugang zu:
 1. VERTRAULICH klassifizierten Informationen oder ebenso klassifiziertem Material,
 2. Schutzzone 2 einer militärischen Anlage.
+
+Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+Personensicherheitsprüfungen
+
+120.4
+
 3 Die Prüfbehörde erhebt die Daten nach Artikel 20 Absatz 2 Buchstaben a und d
 
 BWIS.
@@ -258,21 +290,8 @@ BWIS erheben und von der betreffenden Person verlangen, dass sie das Formular
 «Weitere Angaben zur Person» ausfüllt, wenn:
 a.
 
-9
-10
-
-4
-
 die betreffende Person in einem Register nach Artikel 20 Absatz 2 BWIS
 verzeichnet ist:
-Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-
-Personensicherheitsprüfungen
-
-120.4
 
 b.
 
@@ -298,8 +317,11 @@ a.
 
 bei Bediensteten des Bundes und Angestellten der Kantone mit regelmässigem Zugang zu GEHEIM klassifizierten Informationen oder ebenso klassifiziertem Material;
 
-b.11 bei Angehörigen der Armee und des Zivilschutzes sowie Dritten mit Zugang
+b.10 bei Angehörigen der Armee und des Zivilschutzes sowie Dritten mit Zugang
 zu GEHEIM klassifizierten Informationen oder ebenso klassifiziertem Material;
+
+10
+
 c.
 
 bei Personen mit Zugang zu Schutzzone 3 einer militärischen Anlage;
@@ -316,36 +338,16 @@ klassifizierten Informationen oder ebenso klassifiziertem Material erhalten;
 
 f.
 
-bei Personen, die an Aufgaben nach dem BWIS oder an justiziellen oder
-polizeilichen Aufgaben mit Relevanz für die innere oder äussere Sicherheit
+bei Personen, die an Aufgaben nach dem BWIS oder an justiziellen oder polizeilichen Aufgaben mit Relevanz für die innere oder äussere Sicherheit
 mitwirken und dabei regelmässig Zugang zu besonders schützenswerten
-Personendaten haben, deren Bekanntgabe die Persönlichkeitsrechte der
-Betroffenen schwerwiegend beeinträchtigen kann;
+Personendaten haben, deren Bekanntgabe die Persönlichkeitsrechte der Betroffenen schwerwiegend beeinträchtigen kann;
 
 g.
 
 anlässlich der Rekrutierung bei Stellungspflichtigen, die vorgesehen sind für
 Funktionen mit Zugang zu:
-1. GEHEIM klassifizierten Informationen oder ebenso klassifiziertem
-Material,
+1. GEHEIM klassifizierten Informationen oder ebenso klassifiziertem Material,
 2. Schutzzone 3 einer militärischen Anlage.
-
-3 Die Prüfbehörde erhebt die Daten nach Artikel 20 Absatz 2 Buchstaben a–d BWIS.
-4 Sie kann zusätzlich die Daten nach Artikel 20 Absatz 2 Buchstaben e und f BWIS
-
-erheben und von der betreffenden Person verlangen, dass sie das Formular «Weitere
-Angaben zur Person» ausfüllt, wenn:
-
-11
-
-a.
-
-die betreffende Person in einem Register nach Artikel 20 Absatz 2 BWIS
-verzeichnet ist;
-
-b.
-
-für die Beurteilung zu wenig Daten vorhanden sind;
 
 Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 5903).
@@ -355,6 +357,22 @@ Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
 120.4
 
 Sicherheit der Eidgenossenschaft
+
+3 Die Prüfbehörde erhebt die Daten nach Artikel 20 Absatz 2 Buchstaben a, b und d
+
+BWIS sowie die Daten aus dem nationalen Polizeiindex nach der PolizeiindexVerordnung vom 15. Oktober 200811.12
+4 Sie kann zusätzlich die Daten nach Artikel 20 Absatz 2 Buchstaben c, e und f
+BWIS erheben und von der betreffenden Person verlangen, dass sie das Formular
+«Weitere Angaben zur Person» ausfüllt, wenn:13
+
+a.
+
+die betreffende Person in einem Register nach Artikel 20 Absatz 2 BWIS
+verzeichnet ist;
+
+b.
+
+für die Beurteilung zu wenig Daten vorhanden sind;
 
 c.
 
@@ -397,14 +415,32 @@ die Funktion der oder des Eidgenössischen Datenschutz- und Öffentlichkeitsbeau
 PSP BK bei Personen durchgeführt, die:
 a.
 
+11
+12
+13
+
+6
+
 vom Bundesrat ernannt werden; ausgenommen sind:
 1. die Vizekanzlerin und der Vizekanzler,
 2. die oder der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte,
-3. die Mitglieder der ausserparlamentarischen Kommissionen; treffen auf
-die Mitglieder ausserparlamentarischer Kommissionen jedoch die Kriterien nach Absatz 1 Buchstabe a oder b zu, so wird die erweiterte
-Sicherheitsprüfung mit Befragung dennoch von der Fachstelle PSP BK
-durchgeführt;
 
+SR 361.4
+Fassung gemäss Ziff. I der V vom 9. März 2012, in Kraft seit 1. April 2012
+(AS 2012 1153).
+Fassung gemäss Ziff. I der V vom 9. März 2012, in Kraft seit 1. April 2012
+(AS 2012 1153).
+
+Personensicherheitsprüfungen
+
+120.4
+
+3.
+
+die Mitglieder der ausserparlamentarischen Kommissionen; treffen auf
+die Mitglieder ausserparlamentarischer Kommissionen jedoch die Kriterien nach Absatz 1 Buchstabe a oder b zu, so wird die erweiterte Sicherheitsprüfung mit Befragung dennoch von der Fachstelle PSP BK
+durchgeführt;
+4.14 die Präsidentinnen und Präsidenten, Richterinnen und Richter sowie Ersatzrichterinnen und Ersatzrichter der Militär- und Militärappellationsgerichte;
 b.
 
 der Informations- und Objektsicherheit des VBS angehören;
@@ -424,13 +460,6 @@ nach Artikel 20 Absatz 2 Buchstabe e BWIS erheben.
 4 Die zuständige Prüfbehörde beurteilt die betreffende Person aufgrund der erhobe-
 
 nen Daten.
-
-6
-
-Personensicherheitsprüfungen
-
-120.4
-
 5 Bei der Einleitung einer erweiterten Personensicherheitsprüfung mit Befragung hat
 
 die ersuchende Stelle der zuständigen Prüfbehörde das Prüfformular sowie das
@@ -460,7 +489,17 @@ die Einleitung der Personensicherheitsprüfung sind die folgenden Stellen
 zuständig (ersuchende Stellen):
 a.
 
+14
+
 für Bedienstete des Bundes: die mit der Vorbereitung der Anstellung betraute oder die für die Aufgabenübertragung zuständige Stelle;
+Eingefügt durch Ziff. I der V vom 9. März 2012, in Kraft seit 1. April 2012
+(AS 2012 1153).
+
+7
+
+120.4
+
+Sicherheit der Eidgenossenschaft
 
 b.
 
@@ -469,7 +508,7 @@ Armee (FST A) innerhalb der Gruppe Verteidigung des VBS; Antrag auf
 Einleitung der Personensicherheitsprüfung können beim FST A auch folgende Personen stellen: die Kommandanten grosser Verbände, der Kommandostäbe, der Truppenkörper, der Kompetenzzentren, der Gefässe Ausbildung und Support, der Fortbildungsdienste der Truppe oder der Grundausbildungsdienste sowie die Kommandanten oder Chefs des Hauptquartiers
 und der Stäbe Bundesrat;
 
-bbis.12 für Angehörige des Zivilschutzes: die für den Zivilschutz zuständige Stelle
+bbis.15 für Angehörige des Zivilschutzes: die für den Zivilschutz zuständige Stelle
 des Kantons;
 c.
 
@@ -484,18 +523,6 @@ für Angestellte der Kantone: die vom Kanton bezeichnete Stelle.
 
 für die Industriesicherheit im VBS zuständige Stelle die Personensicherheitsprüfung
 ein.
-
-12
-
-Eingefügt durch Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-
-7
-
-120.4
-
-Sicherheit der Eidgenossenschaft
-
 3 Die ersuchende Stelle nennt auf dem Prüfformular den mit der Funktion oder der
 
 Erfüllung eines Auftrags verbundenen Prüfgrund und die Prüfstufe nach Artikel 9.
@@ -527,7 +554,18 @@ Person, so meldet sie dies schriftlich der zuständigen Prüfbehörde.
 sprechende Kontrollen durchführen.
 4 Die Originale der Prüfformulare bewahrt die ersuchende Stelle auf.
 
+15
+
+8
+
+Eingefügt durch Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+Personensicherheitsprüfungen
+
 Art. 16
+
+120.4
 
 Widerruf
 
@@ -542,24 +580,14 @@ Art. 17
 
 Abbruch
 
-1 Zieht
+1 Zieht die zu prüfende Person im Laufe der Personensicherheitsprüfung ihre Be-
 
-die zu prüfende Person im Laufe der Personensicherheitsprüfung ihre
-Bewerbung zurück oder kommt sie aus einem anderen Grund nicht mehr für die
-Funktion, die Aufgabe oder den Auftrag in Frage, so informiert die ersuchende
-Stelle die zuständige Prüfbehörde schriftlich.
-
+werbung zurück oder kommt sie aus einem anderen Grund nicht mehr für die Funktion, die Aufgabe oder den Auftrag in Frage, so informiert die ersuchende Stelle die
+zuständige Prüfbehörde schriftlich.
 2 Die Prüfbehörde stellt darauf die Personensicherheitsprüfung ein und vernichtet die
 
 bereits vorhandenen Daten und Akten.
-
-8
-
-Personensicherheitsprüfungen
-
 Art. 18
-
-120.4
 
 Wiederholung
 
@@ -593,22 +621,29 @@ Datenerhebung
 
 1 Die Fachstelle PSP VBS hat zur Erfüllung ihrer Aufgaben über ein Abrufverfahren
 
-direkten Zugriff auf die nachfolgend genannten Register und Datenbanken im
-Umfang der entsprechenden Registerverordnungen:
+direkten Zugriff auf die nachfolgend genannten Register und Datenbanken im Umfang der entsprechenden Registerverordnungen:
 a.
+16
 
 das automatisierte Strafregister nach der VOSTRA-Verordnung vom
-29. September 200613;
+29. September 200616;
+SR 331
+
+9
+
+120.4
+
+Sicherheit der Eidgenossenschaft
 
 b.
 
 den nationalen Polizeiindex nach der Polizeiindex-Verordnung vom
-15. Oktober 200814;
+15. Oktober 200817;
 
 c.
 
 das Informationssystem Innere Sicherheit (ISIS) nach der Verordnung vom
-4. Dezember 200915 über die Informationssysteme des Nachrichtendienstes
+4. Dezember 200918 über die Informationssysteme des Nachrichtendienstes
 des Bundes.
 
 2 Weitere Daten, für die sie kein direktes Zugriffsrecht hat, kann die Fachstelle PSP
@@ -618,11 +653,6 @@ Behörden anfordern.
 3 Die Fachstelle PSP VBS muss mindestens auf die Daten folgender Zeiträume
 
 zurückgreifen können:
-
-13
-14
-15
-
 a.
 
 bei einer Personensicherheitsprüfung nach Artikel 10: fünf Jahre bis zur Einleitung der Prüfung;
@@ -632,16 +662,6 @@ b.
 bei einer Personensicherheitsprüfung nach Artikel 11 oder 12: zehn Jahre bis
 zur Einleitung der Prüfung, wobei fünf Jahre von Schweizer Behörden abgedeckt werden müssen.
 
-SR 331
-SR 361.4
-SR 121.2
-
-9
-
-120.4
-
-Sicherheit der Eidgenossenschaft
-
 4 Soweit diese Zeiträume nicht durch Daten von Schweizer Behörden abgedeckt
 
 werden, kann die Fachstelle PSP VBS die fehlenden Daten im Rahmen von Mitwirkungsverfahren von ausländischen Staaten, mit denen die Schweiz über ein Informationsschutzabkommen oder ein Abkommen über die polizeiliche Zusammenarbeit
@@ -649,10 +669,8 @@ verfügt, beziehen.
 5 Kann eine Personensicherheitsprüfung nach Artikel 10 für das im Ausland nach
 
 lokalem Recht angestellte Personal des EDA nicht durchgeführt werden, weil die
-Fachstelle PSP VBS aufgrund fehlender Informationsschutzabkommen oder
-Abkommen über die polizeiliche Zusammenarbeit keine Daten beziehen kann,
-entscheidet das EDA im Einzelfall über die Gewährung von regelmässigem Zugang
-zu vertraulich klassifizierten Informationen.
+Fachstelle PSP VBS aufgrund fehlender Informationsschutzabkommen oder Abkommen über die polizeiliche Zusammenarbeit keine Daten beziehen kann, entscheidet das EDA im Einzelfall über die Gewährung von regelmässigem Zugang zu
+vertraulich klassifizierten Informationen.
 Art. 20
 
 Information vor Abschluss der Personensicherheitsprüfung
@@ -660,6 +678,18 @@ Information vor Abschluss der Personensicherheitsprüfung
 Hat die Prüfbehörde einen begründeten Sicherheitsvorbehalt und ist die Sache dringlich, so kann sie die entscheidende Instanz, die zuständige Departementschefin oder
 den zuständigen Departementschef beziehungsweise die Bundeskanzlerin oder den
 Bundeskanzler sowie die betroffene Person schriftlich über die bisherigen Erkenntnisse der Personensicherheitsprüfung informieren, bevor diese abgeschlossen ist.
+
+17
+18
+
+10
+
+SR 361.4
+SR 121.2
+
+Personensicherheitsprüfungen
+
+120.4
 
 4. Abschnitt: Abschluss der Personensicherheitsprüfung
 Art. 21
@@ -672,9 +702,9 @@ nicht zu erlassen, so gibt sie der betroffenen Person Gelegenheit, zum Ergebnis 
 Abklärungen schriftlich Stellung zu nehmen.
 2 Die betroffene Person kann die Prüfungsunterlagen jederzeit einsehen; vorbehalten
 
-bleiben Artikel 9 des Bundesgesetzes vom 19. Juni 199216 über den Datenschutz
+bleiben Artikel 9 des Bundesgesetzes vom 19. Juni 199219 über den Datenschutz
 sowie die Artikel 27 und 28 des Verwaltungsverfahrensgesetzes vom 20. Dezember
-196817.
+196820.
 Art. 22
 
 Verfügung
@@ -686,28 +716,15 @@ b.
 c.
 d.
 
-16
-17
-
-10
-
 Sicherheitserklärung: Die Person wird als unbedenklich beurteilt.
 Sicherheitserklärung mit Auflagen: Die Person wird als Sicherheitsrisiko mit
 Vorbehalt beurteilt.
 Risikoerklärung: Die Person wird als Sicherheitsrisiko beurteilt.
 Feststellungserklärung: Für die Beurteilung sind zu wenig Daten vorhanden.
 
-SR 235.1
-SR 172.021
-
-Personensicherheitsprüfungen
-
-120.4
-
 2 Die Prüfbehörde eröffnet Verfügungen nach Absatz 1 Buchstabe a schriftlich der
 
-betroffenen Person und der ersuchenden Stelle zuhanden der entscheidenden
-Instanz.
+betroffenen Person und der ersuchenden Stelle zuhanden der entscheidenden Instanz.
 3 Sie eröffnet Verfügungen nach Absatz 1 Buchstaben b–d schriftlich der betroffe-
 
 nen Person und der entscheidenden Instanz.
@@ -729,6 +746,18 @@ Funktion oder Tätigkeit zuständig ist, über das Resultat der Personensicherhe
 
 kraft in Fällen, in denen sie eine Verfügung nach Artikel 22 Absatz 1 Buchstaben b–d
 erlassen hat.
+19
+20
+
+SR 235.1
+SR 172.021
+
+11
+
+120.4
+
+Sicherheit der Eidgenossenschaft
+
 4 Die zuständigen militärischen Behörden stellen bei Angehörigen der Armee sicher,
 
 dass die Sicherheitserklärung mit Prüfstufe im Personalinformationssystem der
@@ -736,7 +765,7 @@ Armee eingetragen wird.
 5 Die für den Zivilschutz zuständigen Stellen der Kantone stellen bei Angehörigen
 
 des Zivilschutzes sicher, dass die Sicherheitserklärung mit Prüfstufe im kantonalen
-Kontrollsystem eingetragen wird.18
+Kontrollsystem eingetragen wird.21
 
 3. Kapitel: Aufgaben der entscheidenden Instanz
 Art. 24
@@ -752,20 +781,9 @@ den Personensicherheitsprüfungen nach Artikel 19 Absatz 1 Buchstabe d
 BWIS ist entscheidende Instanz:
 a.
 
-18
-
 bei Dritten, die an klassifizierten militärischen Projekten beteiligt sind oder
 die aufgrund internationaler Informationsschutzabkommen geprüft werden
 müssen: die für die Industriesicherheit im VBS zuständige Stelle;
-
-Eingefügt durch Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-
-11
-
-120.4
-
-Sicherheit der Eidgenossenschaft
 
 b.
 
@@ -782,11 +800,25 @@ Dritte werden von der Arbeitgeberin oder vom Arbeitgeber über den Entscheid
 informiert. Erlässt die Prüfbehörde eine Sicherheitserklärung und überträgt die
 entscheidende Instanz die Funktion oder Tätigkeit, so kann die Information an die
 betroffene Person bei Angehörigen der Armee, Angehörigen des Zivilschutzes und
-Dritten sowie bei Wiederholungen der Personensicherheitsprüfung unterbleiben.19
+Dritten sowie bei Wiederholungen der Personensicherheitsprüfung unterbleiben.22
 2 Hat die Prüfbehörde eine Verfügung nach Artikel 22 Absatz 1 Buchstaben b–d
 
 erlassen, so informiert die entscheidende Instanz die Prüfbehörde schriftlich über
 ihren Entscheid.
+
+21
+22
+
+12
+
+Eingefügt durch Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5903).
+
+Personensicherheitsprüfungen
+
+120.4
 
 4. Kapitel: Prüfungsunterlagen
 Art. 26
@@ -819,19 +851,7 @@ Verwendung
 
 Die Prüfungsunterlagen dürfen ausschliesslich zur Personensicherheitsprüfung verwendet werden; ausgenommen ist die Verwendung in einem Strafverfahren des
 Bundes gegen die betroffene Person.
-
-19
-
-12
-
-Fassung gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
-
-Personensicherheitsprüfungen
-
 Art. 29
-
-120.4
 
 Archivierung
 
@@ -854,6 +874,12 @@ Bundesarchiv zur Übernahme an.
 
 durch die Prüfbehörde vernichtet.
 
+13
+
+120.4
+
+Sicherheit der Eidgenossenschaft
+
 5. Kapitel: Schlussbestimmungen
 Art. 30
 
@@ -865,7 +891,7 @@ Art. 31
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Verordnung vom 19. Dezember 200120 über die Personensicherheitsprüfungen
+1 Die Verordnung vom 19. Dezember 200123 über die Personensicherheitsprüfungen
 
 wird aufgehoben.
 2 Die Änderung bisherigen Rechts wird im Anhang 3 geregelt.
@@ -887,30 +913,24 @@ eingeleitet worden sind, gilt das bisherige Recht.
 4 Die Funktionenlisten nach Artikel 9 Absatz 2 sind innerhalb von einem Jahr nach
 
 Inkrafttreten dieser Verordnung zu erlassen.
-
-20
-
-[AS 2002 377, 2005 4571, 2006 4177 Art. 13 4705 Ziff. II 1, 2008 4943 Ziff. I 3 5747
-Anhang Ziff. 2, 2009 6937 Anhang 4 Ziff. II 2]
-
-13
-
-120.4
 Art. 33
-
-Sicherheit der Eidgenossenschaft
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2011 in Kraft.
 
+23
+
 14
+
+[AS 2002 377, 2005 4571, 2006 4177 Art. 13 4705 Ziff. II 1, 2008 4943 Ziff. I 3 5747
+Anhang Ziff. 2, 2009 6937 Anhang 4 Ziff. II 2]
 
 120.4
 
 Personensicherheitsprüfungen
 
-Anhang 1
+Anhang 124
 (Art. 4 Abs. 1)
 
 Funktionen beim Bund, für deren Ausübung
@@ -935,6 +955,11 @@ Mitglieder der Stäbe für ausserordentliche Lagen
 Mitglieder der Lenkungsgruppe Sicherheit und deren ständige Stellvertreter/innen
 Direktorinnen/Direktoren von Gruppen und Ämtern sowie deren Stellvertreter/innen
 Risikomanager/innen der Departemente und der Bundeskanzlei
+
+24
+
+Bereinigt gemäss Ziff. II der V vom 9. März 2012, in Kraft seit 1. April 2012
+(AS 2012 1153).
 
 15
 
@@ -1204,25 +1229,16 @@ Generell
 militärisches Personal nach Artikel 47 MG
 
 GS-VBS
-Support C VBS und GS
+Support Chef/in VBS und GS
 
-Sekretärinnen und Sekretäre C VBS und GS
+Sekretärinnen/Sekretäre Chef/in VBS und GS
 
-Oberauditorat
-
-sämtliche
-
-Stab Sicherheitsausschuss
-Bundesrat (Stab SiA)
-
-sämtliche
-
-Stab C VBS
+Stab Chef/in VBS
 – Nachrichtendienstliche
 Aufsicht
 – Bundesratsgeschäfte
 – Parlamentsgeschäfte
-– Planung/ Controlling
+– Planung / Controlling
 – Inspektorat
 
 Chef/in und Stv.
@@ -1238,7 +1254,8 @@ sämtliche
 
 Kommunikation VBS
 
-Chef/in, Stv., Mediensprecher/in und Mitarbeiter/innen Kommunikationsstrategie
+Chef/in, Stv., Mediensprecher/in und
+Mitarbeiter/innen Kommunikationsstrategie
 
 Finanzen VBS
 
@@ -1249,15 +1266,6 @@ Personal VBS
 
 Chef/in und Stv.
 Chef/in
-19
-
-120.4
-
-Sicherheit der Eidgenossenschaft
-
-Verwaltungseinheiten
-
-Funktionen
 
 Informatik VBS
 
@@ -1270,6 +1278,15 @@ sämtliche
 Recht VBS
 
 Chef/in und Stv.
+19
+
+120.4
+
+Sicherheit der Eidgenossenschaft
+
+Verwaltungseinheiten
+
+Funktionen
 
 Schadenzentrum VBS
 
@@ -1277,14 +1294,15 @@ Chef/in und Stv.
 
 Dienste GS
 – Geschäftsverwaltung
+
+sämtliche
+
 – Informatik + Sicherheit GS
-– Sprachdienst Französisch
-– Sprachdienst Italienisch
 
 Chef/in und Stv.
-sämtliche
-Chef/in und Stv.
-sämtliche
+
+– Sprachdienste
+
 sämtliche
 
 Personal GS
@@ -1297,6 +1315,10 @@ sämtliche
 
 Nachrichtendienst des Bundes sämtliche
 (NDB)
+Oberauditorat
+
+sämtliche
+
 Gruppe Verteidigung
 Armeestab
 
@@ -1566,15 +1588,14 @@ Bundesamt für Energie
 
 Abteilungsleiter/innen
 Sektionschefinnen/Sektionschefs
-Bereichsleiter/innen
-Mitarbeiter/innen Stab
+Dienstleiter/innen
+Mitarbeiter/innen Bundesrats- und Parlamentsgeschäfte
 Mitarbeiter/innen Human Resources
 Mitarbeiter/innen Finanzen und Controlling
 Mitarbeiter/innen Informatik
-Mitarbeiter/innen Energieversorgung
 Mitarbeiter/innen Safeguards
 Mitarbeiter/innen Kernenergie und Rohrleitungsrecht
-Mitarbeiter/innen Talsperren
+Mitarbeiter/innen Notfallschutz Talsperren
 Mitarbeiter/innen Sekretariat Kommission für
 nukleare Sicherheit (KNS)
 
@@ -1598,19 +1619,15 @@ Bundesamt für Zivilluftfahrt
 Mitarbeiter/innen für Security-Fragen
 Leiter/in Luftfahrtentwicklung
 Leiter/in Sicherheit Infrastruktur
+Mitarbeiter/innen, die im Rahmen ihrer Aufsichtstätigkeit militärische Anlagen betreten
+müssen
 
 Bundesamt für Strassen
 
-Kadermitarbeiter/innen ab Stufe Bereichsleiter/in
-Mitarbeiter/innen der Abteilung Strasseninfrastruktur, ausgenommen administratives Personal
-
-Bundesamt
-für Kommunikation
-
-Mitarbeiter/innen Frequenzmanagement (FM)
-Mitarbeiter/innen Frequenzplanung (FP)
-Mitarbeiter/innen Frequenzzuteilung (FZ)
-Mitarbeiter/innen Grundlagen Funk (GF)
+Mitarbeiter/innen mit Zugang zu Informationen
+und Material ab Klassifizierungsstufe
+VERTRAULICH oder zu militärischen Anlagen
+ab Schutzzone 2
 
 24
 
@@ -1622,16 +1639,26 @@ Verwaltungseinheiten
 
 Funktionen
 
+Bundesamt
+für Kommunikation
+
+Leiter/in Frequenzmanagement (FM)
+Mitarbeiter/innen Frequenzplanung (FP)
+Mitarbeiter/innen Frequenzzuteilung (FZ)
+Mitarbeiter/innen Grundlagen Funk (GF)
 Mitarbeiter/innen Radiomonitoring (RM)
-Mitarbeiter/innen Telecomdienste (TC)
-Mitarbeiter/innen Festnetzdienst und Grundversorgung (FG)
+Leiter/in Telecomdienste (TC)
+Mitarbeiter/innen Festnetzdienste und Grundversorgung (FG)
+Leiter/in Radio und Fernsehen (RTV)
+Rechtsberater/in des Direktors
+
 Eidgenössisches Rohrleitungs- sämtliche
 inspektorat
 Eidgenössisches Nuklearsicherheitsinspektorat
 
 sämtliche
 
-3. Funktionen innerhalb der Parlamentsdienste21
+3. Funktionen innerhalb der Parlamentsdienste25
 Verwaltungseinheiten
 
 Funktionen
@@ -1655,8 +1682,8 @@ Parlamentarische Verwaltungskontrolle
 
 sämtliche
 
-sämtliche
 Sekretariat der
+sämtliche
 parlamentarischen Aufsicht über
 Finanzen und Alptransit
 Geschäftsleitungsbereich Information und Kommunikation
@@ -1673,6 +1700,20 @@ Sekretariat der Sicherheitspolitischen Kommissionen
 
 sämtliche
 
+25
+
+Liste gemäss Meldung der Parlamentsdienste.
+
+25
+
+120.4
+
+Sicherheit der Eidgenossenschaft
+
+Verwaltungseinheiten
+
+Funktionen
+
 Geschäftsbereich Internationale
 Beziehungen und Sprachen
 
@@ -1686,20 +1727,6 @@ sämtliche
 Sprachdienst
 
 ausgewählte Mitarbeiter/innen
-
-21
-
-Liste gemäss Meldung der Parlamentsdienste.
-
-25
-
-120.4
-
-Verwaltungseinheiten
-
-Sicherheit der Eidgenossenschaft
-
-Funktionen
 
 Geschäftsleitungsbereich ResLeiter/in und administrative/r Sekretär/in
 sourcen, Sicherheit und Logistik
@@ -1725,11 +1752,11 @@ Lernende
 
 sämtliche
 
-4. Funktionen innerhalb des Bundesstrafgerichts
+4. Funktionen innerhalb des Bundesstrafgerichts26
 Sämtliche, ausgenommen Richter/innen
 
-5. Funktionen innerhalb der Bundesanwaltschaft
-Sämtliche
+5. Funktionen innerhalb der Bundesanwaltschaft27
+Sämtliche, ausgenommen Bundesanwältin/Bundesanwalt und stellvertretende Bundesanwältin/stellvertretender Bundesanwalt
 
 6. Funktionen, für deren Ausübung aufgrund internationaler
 Abkommen eine Personensicherheitsprüfung durchgeführt werden
@@ -1740,16 +1767,22 @@ sein, wenn die betreffende Person Zugang zu im Ausland als klassifiziert geltend
 Informationen oder militärischen Sperrzonen erhalten soll.
 
 26
+27
+
+26
+
+Liste gemäss Meldung des Bundesstrafgerichts.
+Liste gemäss Meldung der Bundesanwaltschaft.
 
 120.4
 
 Personensicherheitsprüfungen
 
-Anhang 222
+Anhang 228
 (Art. 5 Abs. 1)
 
-Funktionen bei der Armee, für deren Ausübung eine
-Personensicherheitsprüfung durchgeführt werden muss
+Funktionen bei der Armee, für deren Ausübung
+eine Personensicherheitsprüfung durchgeführt werden muss
 1. Hauptquartier der Armee (HQA)
 Formationen
 
@@ -1798,10 +1831,10 @@ sämtliche höheren
 Unteroffiziere und
 Offiziere
 
-22
+28
 
-Bereinigt gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 5903).
+Bereinigt gemäss Ziff. III 1 der V vom 30. Nov. 2011 (AS 2011 5903) und Ziff. II der V
+vom 9. März 2012, in Kraft seit 1. April 2012 (AS 2012 1153).
 
 27
 
@@ -1809,12 +1842,17 @@ Bereinigt gemäss Ziff. III 1 der V vom 30. Nov. 2011, in Kraft seit 1. Jan. 201
 
 Sicherheit der Eidgenossenschaft
 
-3. Artillerie (Art)
+3. Infanterie (Inf)
 Formationen
 
 Funktionen
 
-Fest Art Abt
+Stab Gren Bat
+
+sämtliche Offiziere
+und höheren Unteroffiziere
+
+Gren Stabskp, Gren Kp, Gren Aufkl Kp
 
 sämtliche
 
@@ -1865,6 +1903,12 @@ Ristl Bat, BF
 
 sämtliche
 
+28
+
+120.4
+
+Personensicherheitsprüfungen
+
 7. Logistiktruppen (Log Trp)
 Formationen
 
@@ -1877,12 +1921,6 @@ sämtliche
 Infra Bat
 
 sämtliche
-
-28
-
-120.4
-
-Personensicherheitsprüfungen
 
 8. Sanitätstruppen (San Trp)
 Formationen
@@ -1907,14 +1945,19 @@ Formationen
 
 Funktionen
 
-ABC Abw Bat
+KAMIR Ei Det
+
+sämtliche Offiziere
+und höheren Unteroffiziere
+
+ABC Abw Labor, ABC Abw Bat, ABC Abw Ei Kp
 
 sämtliche
 
 11. Militärjustiz (MJ)
 Formationen
 
-Funktionen
+Funktionen29
 
 Stab OA
 
@@ -1932,14 +1975,9 @@ Mil Ger
 
 sämtliche
 
-12. Alle Truppengattungen, Dienstzweige, Ausbildung und Support
-sowie Stäbe Bundesrat
-Zusätzliche Funktionen
+29
 
-Kdt, Kdt Stv, Chef Ei, Adj und Nof aller Stufen
-sowie Gst Of und Stab BR NAZ
-
-sämtliche
+Truppenrichter/in ist keine Funktion der Militärjustiz.
 
 29
 
@@ -1947,14 +1985,75 @@ sämtliche
 
 Sicherheit der Eidgenossenschaft
 
+12. Ausbildung und Support (Ausb u Sup)
+Formationen
+
+Funktionen
+
+sämtliche Betr Det des HQA
+
+sämtliche
+
+Betr Det MILAK
+
+sämtliche Mannschaftsgrade und
+Unteroffiziere
+
+Betr Det LBA, Betr Det LBA Betriebe
+
+sämtliche; das VBS
+kann Ausnahmen
+vorsehen
+
+13. Stäbe Bundesrat
+Formationen
+
+Funktionen
+
+Stab BR NAZ
+
+sämtliche
+
+14. Sämtliche Formationen
+Formationen
+
+Funktionen
+
+sämtliche
+
+Kdt, Kdt Stv, Chef
+Ei, Adj und Nof aller
+Stufen, Gst Of,
+Truppenrichter/in,
+Angehörige des
+Rotkreuzdienstes
+
+15. Funktionen, für deren Ausübung aufgrund
+internationaler Abkommen eine Personensicherheitsprüfung
+durchgeführt werden muss
+Bei Funktionen, für deren Ausübung aufgrund internationaler Abkommen eine
+Personensicherheitsprüfung durchgeführt werden muss, richtet sich die Prüfstufe
+nach den Anforderungen des betreffenden internationalen Abkommens.
+
+30
+
+Personensicherheitsprüfungen
+
+120.4
 Anhang 3
 (Art. 31 Abs. 2)
 
 Änderung bisherigen Rechts
-…23
-
-23
+…30
 
 30
 
 Die Änderungen können unter AS 2011 1031 konsultiert werden.
+
+31
+
+120.4
+
+32
+
+Sicherheit der Eidgenossenschaft
