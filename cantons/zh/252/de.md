@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "252"
 title: "Verordnung des Obergerichtes über die Geschäftsführung der Grundbuchämter und die Einführung des eidgenössischen Grundbuches"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/252-071.html"
+version: "2012-04-01"
+source: "https://zh.odat.ch/cc/252-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22408"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -50,7 +50,7 @@ Bei allen Einträgen in den Haupt- und Hilfsbüchern, Registern und Verzeichniss
 
 ###### § 5 3. Kartenregister – a. Im Allgemeinen
 
-Werden bei den in Kartenform geführten Registern und Verzeichnissen oder bei den auf losen Blättern geführten Hilfsbüchern (Servitutenprotokoll u.a.) einzelne Blätter herausgenommen, so sind deren Standorte zu markieren; die herausgenommenen Bestandteile sind in der Regel täglich vor Arbeitsschluss wieder einzureihen. Ausgeschiedene Karten und Blätter sind geordnet aufzubewahren.
+Werden bei den in Kartenform geführten Registern und Verzeichnissen oder bei den auf losen Blättern geführten Hilfsbüchern (Servitutenprotokoll u. a.) einzelne Blätter herausgenommen, so sind deren Standorte zu markieren; die herausgenommenen Bestandteile sind in der Regel täglich vor Arbeitsschluss wieder einzureihen. Ausgeschiedene Karten und Blätter sind geordnet aufzubewahren.
 
 ###### § 5a b. Hauptbuch auf losen Blättern
 
@@ -280,13 +280,23 @@ Die rechtsgültigen Daten des Hauptbuches, über die jede Person ohne das Glaubh
 
 <sup>2</sup> Dieser elektronische Datenaustausch kann bereits vor Einführung des informatisierten Grundbuches erfolgen.
 
+## K. Bezug von Daten der Gebäudeversicherung des Kantons Zürich[^16]
+
+###### § 35k[^16] Zugriff im Abrufverfahren
+
+<sup>1</sup> Der Zugriff auf Daten der Gebäudeversicherung des Kantons Zürich durch die Grundbuchämter kann im Abrufverfahren erfolgen.
+
+<sup>2</sup> Die Grundbuchämter können im Rahmen ihrer Grundbuchführung durch direkten elektronischen Zugriff insbesondere folgende Daten von der Gebäudeversicherung des Kantons Zürich erheben: die Gebäudenummer, die Gemeinde / das Quartier, die Gebäudeadresse(n), den Gebäude-Zweck, die Spezialnutzung, das Erstellungsjahr, das Volumen, das Schätzungsdatum, den Schätzungsgrund, die Versicherungssumme, die Versicherungsart, den aktuellen GVZ-Index, den Basiswert, die Bauzeitversicherungssumme sowie den Vertreter.
+
+<sup>3</sup> Sie beschränken die Zahl der Zugriffsberechtigten, schützen den Zugriff und sorgen für dessen Protokollierung.
+
 # Zweiter Abschnitt: Die kantonale Übergangsordnung bis zur Einführung des eidgenössischen Grundbuches
 
 ## A. Grundprotokoll
 
 ###### § 36 I. Form und Wirkung
 
-<sup>1</sup> Bis zur Einführung des eidgenössischen Grundbuches haben die Einträge im bisherigen Grundprotokoll Grundbuchwirkung mit Ausnahme der Wirkung zugunsten gutgläubiger Dritter (Art. 48 Schlusstitel zum ZGB<sup>6, § 274 EG zum ZGB</sup>[^2]).
+<sup>1</sup> Bis zur Einführung des eidgenössischen Grundbuches haben die Einträge im bisherigen Grundprotokoll Grundbuchwirkung mit Ausnahme der Wirkung zugunsten gutgläubiger Dritter (Art. 48 Schlusstitel zum ZGB[^5], § 274 EG zum ZGB[^2]).
 
 <sup>2</sup> Das Grundprotokoll wird nach den Vorschriften des eidgenössischen Grundbuchrechtes geführt, soweit sich aus § 37 keine Abweichungen ergeben.
 
@@ -420,13 +430,13 @@ Der Grundbuchverwalter kann von einer Mitwirkung des Grundeigentümers und Dritt
 
 ###### § 60 4. Ermittlungen bei Dritten
 
-<sup>1</sup> Soweit notwendig sind auch Dritte, wie frühere Eigentümer, Nachbarn, Architekten, Geometer, Bauunternehmer, Installateure usw., um Auskunft und um die Überlassung von Plankopien usw. anzugehen, z. B. für die Ermittlung des Verlaufes von Quellfassungen, Durchleitungen usw.
+<sup>1</sup> Soweit notwendig sind auch Dritte, wie frühere Eigentümer, Nachbarn, Architekten, Geometer, Bauunternehmer, Installateure usw., um Auskunft und um die Überlassung von Plankopien usw. anzugehen, z.B. für die Ermittlung des Verlaufes von Quellfassungen, Durchleitungen usw.
 
 <sup>2</sup> Kommen auskunftspflichtige Dritte ihren Pflichten nicht nach, ordnet der Grundbuchverwalter mittels Verfügung die Herausgabe der betreffenden Akten an oder lädt den auskunftspflichtigen Dritten zur Einvernahme vor.[^3]
 
 ###### § 61 5. Zwangsmittel
 
-<sup>1</sup> Wer der Aufforderung zur Einvernahme oder Mitwirkung an der Bereinigung unentschuldigt keine Folge leistet und sich auch nicht gehörig vertreten lässt, kann nach Verwarnung vom Grundbuchverwalter nach den Bestimmungen des Gesetzes betreffend die Ordnungsstrafen vom 30. Oktober 1866[^16] mit Ordnungsbusse belegt werden.
+<sup>1</sup> Wer der Aufforderung zur Einvernahme oder Mitwirkung an der Bereinigung unentschuldigt keine Folge leistet und sich auch nicht gehörig vertreten lässt, kann nach Verwarnung vom Grundbuchverwalter nach den Bestimmungen des Gesetzes betreffend die Ordnungsstrafen vom 30. Oktober 1866[^17] mit Ordnungsbusse belegt werden.
 
 <sup>2</sup> Bleibt auch diese erfolglos, so ist gegebenenfalls von den Verfahrensmitteln gemäss den §§ 74–78 Gebrauch zu machen und die Bereinigung im Übrigen in dem Masse durchzuführen, als dies ohne Mitwirkung des Eigentümers möglich ist. Diesem bleibt die Wahrung seiner Rechte im Aufrufs- und Einspracheverfahren anheimgestellt.
 
@@ -454,7 +464,7 @@ Der Grundbuchverwalter veranlasst die zuständige Behörde zu einer genauen Auss
 
 ###### § 67 6. Flurwege
 
-<sup>1</sup> Der Gemeinderat ist zu veranlassen, dem Grundbuchamt ein Verzeichnis der Flurwege einzureichen (§§ 108 Abs. 1 lit. b und 113 Abs. 1 des Gesetzes über die Förderung der Landwirtschaft – Landwirtschaftsgesetz – vom 2. September 1979[^17]).
+<sup>1</sup> Der Gemeinderat ist zu veranlassen, dem Grundbuchamt ein Verzeichnis der Flurwege einzureichen (§§ 108 Abs. 1 lit. b und 113 Abs. 1 des Gesetzes über die Förderung der Landwirtschaft – Landwirtschaftsgesetz – vom 2. September 1979[^18]).
 
 <sup>2</sup> Die Anteilsberechtigung ist durch die Einvernahmen (§§ 56–60) zu ermitteln und nötigenfalls in dem für streitige Dienstbarkeiten vorgesehenen Verfahren zu bereinigen (§§ 74 ff.).
 
@@ -462,11 +472,11 @@ Der Grundbuchverwalter veranlasst die zuständige Behörde zu einer genauen Auss
 
 ###### § 67a 7. Genossenschaftswege
 
-Die Volkswirtschaftsdirektion des Kantons Zürich ist zu veranlassen, dem Grundbuchamt ein Verzeichnis der Genossenschaftswege einzureichen (§§ 108 Abs. 1 lit. a und 113 Abs. 2 des Gesetzes über die Förderung der Landwirtschaft – Landwirtschaftsgesetz – vom 2. September 1979[^17]).
+Die Volkswirtschaftsdirektion des Kantons Zürich ist zu veranlassen, dem Grundbuchamt ein Verzeichnis der Genossenschaftswege einzureichen (§§ 108 Abs. 1 lit. a und 113 Abs. 2 des Gesetzes über die Förderung der Landwirtschaft – Landwirtschaftsgesetz – vom 2. September 1979[^18]).
 
 ###### § 68 8. Korporationsteilrechte
 
-Das Verzeichnis der Korporationsteilrechte ist nach Massgabe der Verordnung des Obergerichtes über die Grundbuchführung betreffend die Korporationsteilrechte vom 19. April 1916[^18] zu bereinigen.
+Das Verzeichnis der Korporationsteilrechte ist nach Massgabe der Verordnung des Obergerichtes über die Grundbuchführung betreffend die Korporationsteilrechte vom 19. April 1916[^19] zu bereinigen.
 
 ###### § 69 9. Wasserrechte
 
@@ -502,9 +512,9 @@ Wird ein altrechtlicher Protokolleintrag von einem Beteiligten als hinfällig be
 
 ###### § 75[^3] b. Verfahren
 
-<sup>1</sup> Der Grundbuchverwalter führt eine Sühnverhandlung durch, bei der die Art. 201, 202, 203, 204 und 205 Abs. 1 ZPO[^19] sinngemäss anzuwenden sind. Bleibt sie erfolglos, so leitet er die Streitigkeit mit einem Bericht von Amtes wegen an das Einzelgericht im ordentlichen Verfahren beim Bezirksgericht der gelegenen Sache weiter.
+<sup>1</sup> Der Grundbuchverwalter führt eine Sühnverhandlung durch, bei der die Art. 201, 202, 203, 204 und 205 Abs. 1 ZPO[^20] sinngemäss anzuwenden sind. Bleibt sie erfolglos, so leitet er die Streitigkeit mit einem Bericht von Amtes wegen an das Einzelgericht im ordentlichen Verfahren beim Bezirksgericht der gelegenen Sache weiter.
 
-<sup>2</sup> Die Zuweisung der Parteirollen und die Umschreibung des Streitbegehrens hat der Grundbuchverwalter so vorzunehmen, dass auch bei einem Abstand von der Prozessführung ein für das Grundbuch eindeutiges Ergebnis eintritt (Art. 223, 234 ZPO[^19]).
+<sup>2</sup> Die Zuweisung der Parteirollen und die Umschreibung des Streitbegehrens hat der Grundbuchverwalter so vorzunehmen, dass auch bei einem Abstand von der Prozessführung ein für das Grundbuch eindeutiges Ergebnis eintritt (Art. 223, 234 ZPO[^20]).
 
 ###### § 76 c. Bei unauffindbarem Berechtigten
 
@@ -528,7 +538,7 @@ Aufgrund der von allen Beteiligten unterzeichneten Erklärungen oder der richter
 
 <sup>1</sup> Streitfälle über eingetragene oder neu angemeldete Rechte sind bei den beteiligten Grundstücken durch Bemerkungen zu erwähnen.
 
-<sup>2</sup> Bei Handänderungen sind sie dem neuen Eigentümer zur Kenntnis zu bringen mit dem Hinweis, dass er am Prozess als Intervenient teilnehmen könne (Art. 73–77 ZPO[^19]).[^3]
+<sup>2</sup> Bei Handänderungen sind sie dem neuen Eigentümer zur Kenntnis zu bringen mit dem Hinweis, dass er am Prozess als Intervenient teilnehmen könne (Art. 73–77 ZPO[^20]).[^3]
 
 ###### § 81 10. Verzeichnis der Streitfälle
 
@@ -630,9 +640,7 @@ Die noch streitigen dinglichen Rechte werden von Amtes wegen durch vorläufige E
 
 ###### § 98 II. Veröffentlichung
 
-Mit der Bekanntmachung ist die Anzeige zu verbinden, dass alle eintragungsbedürftigen, aber nicht eingetragenen dinglichen Rechte vom Zeitpunkt der Inkraftsetzung des Grundbuches an gegenüber gutgläubigen Dritten nicht mehr geltend gemacht werden können und dass sie, sofern sie nicht binnen zwei Jahren von dem genannten Zeitpunkt an zur Eintragung gelangen, ihre Wirkung auch unter den Parteien verlieren (
-
-§ 270 EG zum ZGB[^2]).
+Mit der Bekanntmachung ist die Anzeige zu verbinden, dass alle eintragungsbedürftigen, aber nicht eingetragenen dinglichen Rechte vom Zeitpunkt der Inkraftsetzung des Grundbuches an gegenüber gutgläubigen Dritten nicht mehr geltend gemacht werden können und dass sie, sofern sie nicht binnen zwei Jahren von dem genannten Zeitpunkt an zur Eintragung gelangen, ihre Wirkung auch unter den Parteien verlieren (§ 270 EG zum ZGB[^2]).
 
 # Vierter Abschnitt: Übergangs- und Schlussbestimmungen
 
@@ -640,15 +648,11 @@ Mit der Bekanntmachung ist die Anzeige zu verbinden, dass alle eintragungsbedür
 
 ###### § 99 I. Fortführung anhängiger Grundbucheinführungsverfahren
 
-Soweit die Grundeigentümer über Bestand und Umfang der eingetragenen und noch einzutragenden Rechtsverhältnisse befragt worden sind und das Ergebnis der Einvernahmen in den bisher geführten Grundstückverzeichnissen festgehalten ist, gelten diese als Einvernahmeprotokolle (
-
-§ 58). Im Übrigen werden die anhängigen Grundbucheinführungsverfahren nach den Vorschriften dieser Verordnung zu Ende geführt.
+Soweit die Grundeigentümer über Bestand und Umfang der eingetragenen und noch einzutragenden Rechtsverhältnisse befragt worden sind und das Ergebnis der Einvernahmen in den bisher geführten Grundstückverzeichnissen festgehalten ist, gelten diese als Einvernahmeprotokolle (§ 58). Im Übrigen werden die anhängigen Grundbucheinführungsverfahren nach den Vorschriften dieser Verordnung zu Ende geführt.
 
 ###### § 100 II. Ergänzung bestehender Grundbücher
 
-Wo das Grundbuch schon eingeführt ist, sind die öffentlichen Grundstücke und die Flurwege (
-
-§ 93) nach und nach in das Grundbuch aufzunehmen.
+Wo das Grundbuch schon eingeführt ist, sind die öffentlichen Grundstücke und die Flurwege (§ 93) nach und nach in das Grundbuch aufzunehmen.
 
 ###### § 100a III. Übertragung auf lose Hauptbuchblätter
 
@@ -666,11 +670,11 @@ Die Verwaltungskommission des Obergerichts ist ermächtigt, bis zur Einführung 
 
 ###### § 101 I. Ausserkraftsetzung früherer Erlasse
 
-Mit dem Inkrafttreten[^20] dieser Verordnung treten die folgenden Erlasse des Obergerichtes ausser Kraft: . . .[^21]
+Mit dem Inkrafttreten[^21] dieser Verordnung treten die folgenden Erlasse des Obergerichtes ausser Kraft: . . .[^22]
 
 ###### § 102 II. Inkraftsetzung
 
-Nach Genehmigung durch den Bundesrat (Art. 949 Abs. 2, Art. 953, Art. 962 Abs. 2 ZGB[^5] und Art. 108 GBV[^7]) setzt die Verwaltungskommission des Obergerichtes den Tag des Inkrafttretens[^20] dieser Verordnung fest.
+Nach Genehmigung durch den Bundesrat (Art. 949 Abs. 2, Art. 953, Art. 962 Abs. 2 ZGB[^5] und Art. 108 GBV[^7]) setzt die Verwaltungskommission des Obergerichtes den Tag des Inkrafttretens[^21] dieser Verordnung fest.
 
 [^1]: OS 40, 306 und GS II, 414. In Kraft seit 1. Juli 1958.
 [^2]: LS 230.
@@ -687,10 +691,11 @@ Nach Genehmigung durch den Bundesrat (Art. 949 Abs. 2, Art. 953, Art. 962 Abs. 2
 [^13]: Aufgehoben durch V vom 8. Dezember 1993 (OS 52, 640).
 [^14]: Eingefügt durch V vom 8. Dezember 1993 (OS 52, 640).
 [^15]: Eingefügt durch B vom 3. November 2010 (OS 65, 860; ABl 2010, 2525). In Kraft seit 1. Januar 2011.
-[^16]: LS 312.
-[^17]: LS 910.1.
-[^18]: LS 252.1.
-[^19]: SR 272.
-[^20]: Vom Bundesrat genehmigt am 28. April 1958. In Kraft gesetzt auf den 1. Juli 1958.
-[^21]: Text siehe ZG 6, 742.
-[^22]: Eingefügt durch B vom 15. Dezember 2004 (OS 60, 127). In Kraft seit 1. Januar 2005.
+[^16]: Eingefügt durch B vom 7. Dezember 2011 (OS 67, 87; ABl 2012, 24). In Kraft seit 1. April 2012.
+[^17]: LS 312.
+[^18]: LS 910.1.
+[^19]: LS 252.1.
+[^20]: SR 272.
+[^21]: Vom Bundesrat genehmigt am 28. April 1958. In Kraft gesetzt auf den 1. Juli 1958.
+[^22]: Text siehe ZG 6, 742.
+[^23]: Eingefügt durch B vom 15. Dezember 2004 (OS 60, 127). In Kraft seit 1. Januar 2005.
