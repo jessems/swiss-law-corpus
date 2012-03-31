@@ -1,390 +1,678 @@
 ---
 jurisdiction: "ZH"
 number: "414.411.9"
-title: "Weisung zur Vermietung von Räumen der Pädagogischen Hochschule Zürich"
+title: "Weisung zur externen Nutzung von Räumen und Anlagen der Pädagogischen Hochschule Zürich"
 lang: "de"
-version: "2007-12-01"
-source: "https://www.lexfind.ch/tolv/122801/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/122803/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22124"
 format: "pdf"
 ---
 
-Weisung zur Vermietung von Räumen der PHZH
+Externe Nutzung von Räumen und Anlagen der PHZH
 
 414.411.9
 
 Weisung
-zur Vermietung von Räumen der Pädagogischen
-Hochschule Zürich
-(vom 26. November 2007)1
+zur externen Nutzung von Räumen und Anlagen
+der Pädagogischen Hochschule Zürich
+(vom 12. Dezember 2011)1, 2
 Die Hochschulleitung,
-gestützt auf § 27 Fachhochschulgesetz vom 27. September 1998 (FHG)2,
+gestützt auf §§ 24 Abs. 2 und 32 Abs. 1 lit. e des Fachhochschulgesetzes
+vom 2. April 2007 (FaHG)3 und § 29 Abs. 1 der Hochschulordnung der
+Pädagogischen Hochschule Zürich vom 7. April 20084,
 beschliesst:
-§ 1. 1 Dieser Weisung unterstehen Dritte sowie Angehörige der Geltungsbereich
-Pädagogischen Hochschule Zürich (PHZH), wenn sie die von der
-PHZH genutzten Räume oder Anlagen zu hochschulfremden Zwecken
-mieten.
-2 Sie gilt für die gesamte PHZH und kann für die jeweiligen Standorte von der Verwaltungsdirektorin oder vom Verwaltungsdirektor auf
-Grund der besonderen Gegebenheiten angepasst und mit zusätzlichen
-Bestimmungen ergänzt werden.
-3 Vom Geltungsbereich ausgenommen ist das Tagungszentrum
-Schloss Au. Es gilt die Weisung zum Tagungszentrum Schloss Au der
-Pädagogischen Hochschule Zürich vom 19. März 2007.
-§ 2. 1 Bei der Nutzung der Räume und Anlagen haben Veranstal- Prioritätentungen und die weiteren betrieblichen Bedürfnisse der PHZH Vor- ordnung
-rang.
-2 Im Übrigen werden in erster Linie Veranstaltungen berücksichtigt, die der Aus- und Weiterbildung von Lehrpersonen dienen.
-§ 3. Die Nutzung von Räumen und Anlagen der PHZH ist zu Nutzungsverweigern oder von einem bereits abgeschlossenen Vertrag ist zurück- ausschluss
-zutreten,
-a. wenn Störungen des Betriebs, Schädigungen von Liegenschaften
-und Mobiliar oder die Nichteinhaltung von Auflagen zu befürchten
-oder bereits erfolgt sind oder
-b. wenn die Interessen der PHZH beeinträchtigt werden, namentlich
-eine Veranstaltung oder die dafür zeichnende Person oder Organisation eine Thematik einseitig, propagandistisch oder extrem darstellt oder sich anderweitig nicht mit dem Leitbild der PHZH vereinbaren lässt.
 
-1. 4. 08 - 60
+A. Allgemeine Bestimmungen
+§ 1. 1 Diese Weisung regelt die Nutzung der Räume und Anlagen Zweck und
+der Pädagogischen Hochschule Zürich (PHZH) durch externe Ver- Geltungsbereich
+anstaltende. Als solche gelten auch Angehörige der PHZH, wenn sie
+die Räume oder Anlagen ausserhalb ihrer Auftragserledigung, ihres
+Studiums oder ihrer Weiterbildung an der PHZH nutzen.
+2 Die Weisung kann für die einzelnen Standorte, Räume oder Anlagen von der Verwaltungsdirektorin oder dem Verwaltungsdirektor mit
+besonderen Bestimmungen ergänzt werden.
+§ 2. Die Räume und Anlagen können extern genutzt werden, wenn Grundsatz
+sie nicht für Veranstaltungen und die weiteren betrieblichen Bedürfnisse der PHZH benötigt werden.
+
+B. Nutzungsbedingungen
+§ 3. Die Verwaltungsdirektion verweigert die externe Nutzung Nutzungsausschluss
+von Räumen und Anlagen, wenn
+a. Störungen des Betriebs oder Schädigungen von Liegenschaften
+und Mobiliar zu befürchten oder bereits erfolgt sind,
+b. Auflagen, geltende Bestimmungen oder Anweisungen des Hausdienstes wiederholt oder krass missachtet werden,
+c. der falsche Eindruck eines Bezugs der Veranstaltung oder der Veranstaltenden zur PHZH entsteht oder die Veranstaltenden den
+Namen der PHZH missbräuchlich für eigene Anliegen benützen,
+1. 4. 12 - 76
 
 1
 
 414.411.9
 
-Weisung zur Vermietung von Räumen der PHZH
+Externe Nutzung von Räumen und Anlagen der PHZH
 
-Vertrag
+d. die Veranstaltenden Räume oder Anlagen weitervermieten oder
+zu einem anderen als dem angegebenen Zweck verwenden,
+e. sie mit der Nutzung von Räumen oder Anlagen durch andere Veranstaltende nicht verträglich ist,
+f. die Interessen der PHZH anderweitig beeinträchtigt werden,
+namentlich eine Nutzung oder die dafür zeichnende Person oder
+Organisation eine Thematik einseitig, propagandistisch oder extrem
+darstellt.
+Spezielle
+Nutzungsbestimmungen
 
-§ 4. 1 Mit der Mieterin bzw. dem Mieter wird ein schriftlicher Vertrag abgeschlossen. Diese Weisung samt Anhang mit den Preisen für
-Raum- und Gerätemiete der PHZH ist integrierender Bestandteil des
-Vertrages. Soweit sie keine abweichenden Regelungen trifft, sind die
-Vorschriften zur Miete gemäss Art. 253 ff. OR3 sinngemäss anwendbar.
-2 Mietinteressenten haben Anfragen an die Raumdisposition der
-PHZH zu richten.
+§ 4. 1 Für das Tagungszentrum Schloss Au gilt folgende Nutzungsregelung:
+a. Das Tagungszentrum Schloss Au kann extern genutzt werden für
+Aus- und Weiterbildungsveranstaltungen, Sitzungen, Konferenzen,
+Repräsentationsveranstaltungen, kulturelle Anlässe und weitere
+Veranstaltungen im öffentlichen Interesse sowie für Spezialanlässe
+wie Feiern und Hochzeiten.
+b. Es werden in erster Linie Veranstaltungen berücksichtigt, die der
+Aus- und Weiterbildung von Lehrpersonen dienen.
+2 Die Schulküche, die Medien- und die Werkräume (einschliesslich
+Ateliers) werden nur mit einer Zusatzvereinbarung und nach vorheriger Einführung vermietet.
 
-Beurteilung
-der Benützungsgesuche
+Nutzungsdauer
 
-§ 5. 1 In Zweifelsfällen entscheiden über Benützungsgesuche
-a. auf Vorlage durch die Raumdisposition die Abteilungsleiterin oder
-der Abteilungsleiter Logistik,
-b. auf Vorlage durch die Abteilungsleiterin oder den Abteilungsleiter
-Logistik die Verwaltungsdirektorin bzw. der Verwaltungsdirektor.
-2 Veranstaltende können ablehnende Entscheide der Raumdisposition oder der Abteilungsleiterin bzw. des Abteilungsleiters Logistik
-über Benützungsgesuche innert 10 Tagen seit Ablehnung von der Verwaltungsdirektorin oder vom Verwaltungsdirektor überprüfen lassen.
-
-Leistungen
-
-§ 6. 1 Der Vertrag gibt über die vereinbarten Leistungen Auskunft.
-Eine Rückvergütung oder der Erlass der Miete bei nicht in Anspruch
-genommenen Leistungen oder infolge einer vorzeitigen Beendigung
-einer Veranstaltung ist – vorbehältlich einer rechtzeitigen Annullierung – nicht möglich.
-2 Die Benützungsdauer richtet sich in der Regel nach den ordentlichen Öffnungszeiten der Gebäude der PHZH. Verlängerungen sind
-im Vertrag festzulegen.
-3 Die PHZH behält sich vor, der Mieterin oder dem Mieter kurzfristig andere als die bestellten Räume zuzuweisen, soweit dies zumutbar ist.
-
-Nutzungseinschränkungen
-
-§ 7. 1 Werktags ab 17.30 Uhr sowie an Samstagen ist in der Regel
-keine Betreuung durch den Hausdienst vorgesehen.
-2 Der Mieterin oder dem Mieter ist es nicht gestattet, ohne Rücksprache mit der PHZH Verpflegung anzubieten.
-3 Das Fotolabor sowie die Medien- und Werkräume mit den dazugehörenden Ateliers werden nur nach vorheriger Instruktion vermietet.
-4 Der Mieterin oder dem Mieter ist es untersagt, das PHZH-Logo
-für Werbezwecke zu benutzen sowie Werbung im Zusammenhang mit
-einer Veranstaltung ohne ausdrückliche Bewilligung der PHZH zu
-publizieren.
+§ 5. 1 Die Nutzungsdauer richtet sich in der Regel nach den ordentlichen Öffnungszeiten. Verlängerungen sind im Vertrag festzulegen.
+2 Die Öffnungszeiten der PHZH sind vorbehältlich Abs. 3:
+a. Montag bis Freitag von 7.00 bis 22.00 Uhr,
+b. Samstag von 7.00 bis 17.00 Uhr, mit Verlängerung bis 23.00 Uhr
+(die Zeiten des Samstagsbetriebs kommen auch bei Werktagen vor
+allgemeinen Feiertagen zur Anwendung).
+3 Das Tagungszentrum Schloss Au ist geöffnet von:
+a. Montag bis Freitag von 7.00 bis 18.00 Uhr, mit Verlängerung bis
+23.00 Uhr,
+b. Samstag und Sonntag von 7.00 bis 23.00 Uhr, mit Verlängerung bis
+1.00 Uhr.
+4 An allgemeinen Feiertagen bleibt die PHZH in der Regel geschlossen. Die Leiterin oder der Leiter Eventmanagement entscheidet über
+Ausnahmen.
+5 Die Verwaltungsdirektorin oder der Verwaltungsdirektor kann
+aus betrieblichen Gründen weitere Beschränkungen der Öffnungszeiten anordnen.
 
 2
 
-Weisung zur Vermietung von Räumen der PHZH
+Externe Nutzung von Räumen und Anlagen der PHZH
 
 414.411.9
 
-§ 8. 1 Preisänderungen bleiben vorbehalten, wenn der Zeitraum Preisänderunzwischen Vertragsabschluss und Veranstaltung sechs Monate über- gen und zusätzAufwenschreitet. Sie berechtigen die Mieterin oder den Mieter zum Rücktritt liche
-dungen
-vom Vertrag.
-2 Die PHZH stellt der Mieterin oder dem Mieter für Entsorgungsleistungen, ausserordentliche Reinigungsaufwendungen und für die
-Behebung von Schäden gesondert und nach Aufwand Rechnung.
-Reparaturarbeiten sind ausschliesslich Sache der PHZH.
-§ 9. 1 Annullierungen sind schriftlich mitzuteilen. Es werden fol- Annullierungen
-und Rücktritt
-gende Annullierungskosten in Rechnung gestellt:
-2 Bei Annullierungen
-a. bis einen Monat vor Veranstaltungsbeginn: es ist ein Rücktritt ohne
-Kostenfolge möglich,
-b. 29 bis 11 Tage vor Veranstaltungsbeginn: 50% des Mietpreises,
-c. bis 10 Tage oder weniger vor Veranstaltungsbeginn: 100% des Mietpreises.
-3 Die PHZH ist jederzeit berechtigt, entschädigungslos vom Vertrag zurückzutreten, wenn
-a. infolge höherer Gewalt oder dringendem Eigenbedarf weder der
-reservierte noch ein Ersatzraum zur Verfügung gestellt werden
-kann,
-b. die Mieterin oder der Mieter den Namen der PHZH missbräuchlich für eigene Anliegen benützt,
-c. Fälle von § 3 vorliegen.
-§ 10. 1 Die PHZH lehnt jede Haftung ab.
-Haftung
-2 Die Mieterin oder der Mieter haftet für alle anlässlich der Benützung entstehenden Sach- und Personenschäden. Die entsprechenden
-Risiken sind durch sie genügend zu versichern.
-3 Allfällige bestehende Mängel sind dem objektverantwortlichen
-Hausdienst umgehend zu melden. Dasselbe gilt für Schäden, die im
-Laufe der Veranstaltung verursacht werden.
-§ 11. 1 Die Mieterin oder der Mieter ist verpflichtet, die Bestim- Einhaltung
-mungen dieser Weisung und der Weisung zur Allgemeinen Hausord- der Benützungsnung der PHZH einzuhalten sowie die Anweisungen des Hausdienstes vorschriften
-und der
-zu befolgen. Die weiteren Beteiligten (Veranstaltungsteilnehmende, Allgemeinen
-Konzertbesucherinnen und -besucher, Gäste, Mitarbeitende usw.) sind Hausordnung
-entsprechend zur Einhaltung anzuhalten.
+§ 6. 1 Das Anbieten von Speisen und Getränken ist der PHZH Verpflegung
+und den von dieser zugelassenen Cateringunternehmen vorbehalten.
+Über Ausnahmen entscheidet die Leiterin oder der Leiter Eventmanagement.
+2 Verpflegung darf nur an den dafür vorgesehenen Orten stattfinden.
+§ 7. Die Veranstaltenden sind dafür verantwortlich, dass geltende Einhaltung
+Bestimmungen, Auflagen sowie Anweisungen des Hausdienstes auch der geltenden
+von den weiteren Beteiligten (Veranstaltungsteilnehmenden, Konzert- Bestimmungen
+besucherinnen und -besuchern, Gästen, Mitarbeitenden usw.) befolgt
+werden.
+§ 8. 1 Die PHZH lehnt soweit gesetzlich zulässig jegliche Haf- Haftung und
+Schäden
+tung ab.
+2 Die Veranstaltenden haben die Räume und Anlagen im gleichen
+Zustand zurückzugeben, in dem sie diese angetreten haben, und haften für alle anlässlich der Nutzung entstehenden Sach- und Personenschäden. Die entsprechenden Risiken sind durch sie genügend zu versichern.
+3 Allfällige bestehende Mängel sind dem verantwortlichen Hausdienst umgehend zu melden. Dasselbe gilt für Schäden, die im Laufe
+der Veranstaltung verursacht werden.
+4 Reparaturarbeiten sind ausschliesslich Sache der PHZH.
 
-1. 4. 08 - 60
+C. Nutzungsgesuch und Vertrag
+§ 9. Interessentinnen und Interessenten richten ihre Anfrage an Nutzungsdas Eventmanagement. Sie haben den Zweck der Nutzung und die gesuche
+hinter der Veranstaltung stehende Person oder Organisation offenzulegen.
+§ 10. 1 Das Eventmanagement entscheidet über die Nutzungs- Beurteilung
+gesuche gemäss dem Raumreservationskonzept der PHZH. Es prüft, der Nutzungsob Gründe für einen Nutzungsausschluss gemäss § 3 vorliegen, und gesuche
+kann für die Nutzung Auflagen erlassen.
+2 Interessentinnen und Interessenten können ablehnende Entscheide
+des Eventmanagements innert zehn Tagen seit Ablehnung von der Verwaltungsdirektorin oder vom Verwaltungsdirektor überprüfen lassen.
+3 Es besteht kein Anspruch auf die Nutzung von Räumlichkeiten
+und Anlagen.
+
+1. 4. 12 - 76
 
 3
 
 414.411.9
 
-Weisung zur Vermietung von Räumen der PHZH
+Externe Nutzung von Räumen und Anlagen der PHZH
 
-2 Wer die Vorschriften oder die Anweisungen des Hausdienstes
-wiederholt oder krass missachtet, kann von der Verwaltungsdirektorin
-oder vom Verwaltungsdirektor vorübergehend oder definitiv von der
-Benützung ausgeschlossen werden.
+Vertrag
 
+§ 11. 1 Das Eventmanagement schliesst mit der Veranstalterin
+oder dem Veranstalter einen schriftlichen Vertrag über die externe
+Nutzung von Räumlichkeiten oder Anlagen. Die Abschlusskompetenz
+gemäss Finanzreglement der Pädagogischen Hochschule Zürich bleibt
+vorbehalten.
+2 Eine Rückvergütung oder der Erlass der Gebühr bei nicht in
+Anspruch genommenen Leistungen oder infolge einer vorzeitigen
+Beendigung einer Veranstaltung ist – vorbehältlich einer rechtzeitigen
+Annullierung gemäss § 12 – nicht möglich.
+3 Das Eventmanagement kann der Veranstalterin oder dem Veranstalter kurzfristig andere als die bestellten Räume oder Anlagen
+zuweisen, soweit dies zumutbar ist. § 13 bleibt vorbehalten.
+
+Annullierungen
+
+§ 12. 1 Annullierungen sind dem Eventmanagement schriftlich
+mitzuteilen. Es werden die in Abs. 2 geregelten Annullierungskosten
+in Rechnung gestellt.
+2 Bei Annullierungen
+a. bis einen Monat vor Veranstaltungsbeginn fallen keine Kosten an,
+b. 29 bis 11 Tage vor Veranstaltungsbeginn: 50% des Tarifs,
+c. 10 Tage oder weniger vor Veranstaltungsbeginn: 100% des Tarifs.
+
+Rücktritt
+
+§ 13. Die Verwaltungsdirektorin oder der Verwaltungsdirektor
+ist jederzeit berechtigt, im Namen der PHZH entschädigungslos vom
+Vertrag zurückzutreten, wenn
+a. infolge höherer Gewalt oder dringenden Eigenbedarfs weder der
+reservierte noch ein Ersatzraum zur Verfügung gestellt werden
+kann,
+b. Gründe für einen Nutzungsausschluss gemäss § 3 vorliegen.
+
+D. Tarife
 Tarifordnung
 
-§ 12. Die Tarife für die Benützung der Räume und Anlagen der
-PHZH richten sich nach der Tarifordnung im Anhang dieser Weisung.
-
-Externe Kosten
-
-§ 13. Allfällige externe Kosten werden mit einer Umtriebsentschädigung von 10% weiterverrechnet (mindestens Fr. 50).
-
-Inkrafttreten
-
-§ 14. Diese Weisung tritt auf den 1. Dezember 2007 in Kraft und
-wird in der kantonalen Gesetzessammlung sowie im Intranet und im
-Internet publiziert. Sie ersetzt die Gebührenordnung für die Benützung von Räumen der Pädagogischen Hochschule vom 29. November
-2002 sowie die Weisung zur Durchführung von Veranstaltungen in den
-Pfauenhallen der Pädagogischen Hochschule Zürich vom 20. März
-2003.
-
-1
-
-OS 63, 41.
-LS 414.11; heute: LS 414.10.
-3 SR 220.
-2
+§ 14. 1 Die Tarife für die externe Nutzung von Räumen und Anlagen richten sich nach der Tarifordnung im Anhang dieser Weisung.
+2 Die Preise für das Verpflegungsangebot werden von der Leiterin
+oder dem Leiter Eventmanagement festgesetzt und publiziert.
 
 4
 
-Weisung zur Vermietung von Räumen der PHZH
+Externe Nutzung von Räumen und Anlagen der PHZH
 
 414.411.9
 
-Anhang:
+§ 15. 1 Die Hochschulleitung kann auf begründetes Gesuch hin Ermässigung
+bei Grossveranstaltungen von öffentlich-rechtlichen Institutionen oder und Erlass
+privaten Organisationen mit ideeller Zwecksetzung den Tarif ermässigen oder die Nutzungsgebühr erlassen, wenn die Durchführung der
+Veranstaltung nicht wirtschaftlichen Zielen dient und im strategischen
+Interesse der PHZH liegt.
+2 Die Verwaltungsdirektorin oder der Verwaltungsdirektor entscheidet über Folgegesuche um Ermässigung des Tarifs oder Gebührenerlass bei der erneuten Durchführung einer solchen Veranstaltung.
+Gegen ablehnende Entscheide kann innert zehn Tagen Einsprache bei
+der Hochschulleitung erhoben werden.
+3 Sitzungsräume sowie kleinere und mittlere Unterrichtsräume im
+Campus PH Zürich werden der Bildungsdirektion des Kantons Zürich,
+den Zürcher Lehrerinnen- und Lehrerorganisationen sowie den Zürcher Verbänden der Schulpräsidien und der Schulleiterinnen und -leiter für Sitzungen unentgeltlich zur Verfügung gestellt.
+§ 16. 1 Das Eventmanagement stellt den Veranstaltenden die Nut- Zusätzliche
+zung von Geräten, die nicht zur Grundausstattung eines Raums oder Gerätenutzunund Aufeiner Anlage gehören, ausserordentliche Dienstleistungen und die Be- gen
+wendungen
+hebung von Schäden nach Aufwand und gemäss Tarifordnung zusätzlich in Rechnung.
+2 Allfällige Drittkosten (Blumenschmuck, Sicherheitsdienst usw.)
+werden weiterverrechnet.
+§ 17. Tarifänderungen bleiben vorbehalten, wenn der Zeitraum Tarifzwischen Vertragsabschluss und Veranstaltung drei Monate überschrei- änderungen
+tet. Sie berechtigen die Veranstaltenden zum Rücktritt vom Vertrag
+innert zehn Tagen seit Bekanntgabe der neuen Tarife.
 
-Tarife für Raum- und Gerätemiete der Pädagogischen
-Hochschule Zürich
-I
-Allgemeine Bestimmungen
-1.1 Inbegriffene und nicht inbegriffene Leistungen
-In den Tarifen inbegriffen sind die vertragsgemässe Benützung
-der im jeweiligen Raum vorhandenen technischen Standardausstattung sowie die Endreinigung. Bei aussergewöhnlicher Verschmutzung behält sich die PHZH vor, die Reinigung zusätzlich
-und nach Aufwand zu verrechnen.
-Preise für Raum- und Gerätemiete verstehen sich ohne Personal.
-Benötigte Dienstleistungen werden nach Aufwand verrechnet,
-ebenso allfälliges Verbrauchsmaterial.
-Die Benützung der gemieteten und weiteren Räume für Vorbereitungsarbeiten am Vortag einer eintägigen Miete ist in den
-Tarifen nicht inbegriffen.
-1.2 Mehrtägige Veranstaltungen
-Als mehrtägige Vermietung gilt eine Raumvermietung für eine
-Veranstaltung, die
-a. an mehr als einem Tag stattfindet und thematisch zusammenhängend ist,
-b. regelmässig stattfindet.
-1.3 Rechnungsstellung
-Die PHZH stellt nach der Veranstaltung Rechnung. Die Zahlungsfrist beträgt 30 Tage.
-Es kann eine angemessene Vorauszahlung oder Sicherheitsleistung verlangt werden.
-II
+E. Schlussbestimmungen
+§ 18. Diese Weisung ersetzt die Weisung zur Vermietung von Räu- Aufhebung von
+men der Pädagogischen Hochschule Zürich vom 26. November 2007 Erlassen
+sowie die Weisung zum Tagungszentrum Schloss Au der Pädagogischen
+Hochschule Zürich vom 19. März 2007.
 
-RCode
-
-Tarife Raummiete
-
-Raumtyp
-
-Sitzungsräume
-2110
-Sitzungsraum
-Unterrichtsräume
-3410
-Gruppenraum
-3420
-Seminarraum klein
-3430
-Seminarraum mittel
-3450
-Hörsaal Rämistr. 59 (RAA)
-3450
-Hörsaal Lagerstr. 5 (LAA)
-
-1. 4. 08 - 60
-
-Plätze
-8
-20
-40
-80
-120
-190
-
-Bemerkung
-beweglich möbliert
-beweglich möbliert
-beweglich möbliert
-beweglich möbliert
-ansteigend, fest möbliert
-ansteigend, fest möbliert
-
-Einmalige Vermietung,
-einen Tag dauernd
-
-Mehrtägige
-Vermietung
-
-Tarif 1
-
-Tarif 2
-
-Tarif 1
-
-Tarif 2
-
-240
-
-190
-
-960
-
-770
-
-240
-350
-400
-750
-1 750
-
-190
-280
-320
-600
-1 400
-
-960
-1 400
-1 600
-2 500
-5 830
-
-770
-1 120
-1 280
-2 000
-4 660
+1. 4. 12 - 76
 
 5
 
 414.411.9
+Übergangsbestimmung
 
-RCode
+Externe Nutzung von Räumen und Anlagen der PHZH
 
+§ 19. Bis zum 31. August 2012 behalten für die externe Nutzung
+bisheriger Standorte der PHZH (Standorte ausserhalb des Campus
+PH Zürich an der Lagerstrasse 2, Zürich) die Weisung zur Vermietung
+von Räumen der Pädagogischen Hochschule Zürich vom 26. November 2007 sowie die Weisung zum Tagungszentrum Schloss Au der Pädagogischen Hochschule Zürich vom 19. März 2007 Gültigkeit.
+
+1
+
+OS 67, 89; Begründung siehe ABl 2012, 43.
+Inkrafttreten: 1. April 2012.
+3 LS 414.10.
+4 LS 414.410.
+2
+
+6
+
+Externe Nutzung von Räumen und Anlagen der PHZH
+
+414.411.9
+
+Anhang
+Tarife für die externe Nutzung von Räumen und Anlagen
+der Pädagogischen Hochschule Zürich
+1. Allgemeine Bestimmungen
+1.1 Inbegriffene Leistungen
+Mit den Nutzungstarifen gemäss Ziff. 2 und 3 dieses Anhangs werden folgende Leistungen abgegolten:
+a. Gebrauch der Räumlichkeiten zum angegebenen Zweck,
+b. Nutzung der im jeweiligen Raum vorhandenen technischen Standardausstattung (in der Regel: Beamer, Visualizer, WLAN, Flipcharts),
+c. Endreinigung.
+1.2 Nicht inbegriffene Leistungen
+Das Eventmanagement stellt über Ziff. 1.1 hinausgehende Gerätenutzungen und Leistungen bei ihrer Inanspruchnahme zusätzlich
+in Rechnung, namentlich:
+a. Reinigungsaufwand bei aussergewöhnlicher Verschmutzung der
+genutzten Räume und Anlagen,
+b. Betreuung der Veranstaltenden und der Cateringunternehmen
+durch Mitarbeitende der PHZH (Pflege der Toilettenanlagen, Garderobe, Abendkasse, technischer Support usw.),
+c. weitere zusätzliche Dienstleistungen (Hotelbuchungs- und Abholservice für Referierende oder Gäste, kulturhistorische Führungen
+durch das Landgut Schloss Au usw.),
+d. Verlängerungen und Nutzung der gemieteten und weiteren Räume
+und Anlagen für Vorbereitungsarbeiten am Vortag einer eintägigen Nutzung,
+e. Drittkosten (Sicherheitsdienst, Hotels, Blumenschmuck, Übersetzungsanlage usw.).
+Eine allfällige Mehrwertsteuer wird zusätzlich erhoben.
+1.3 Mehrtägige Veranstaltungen
+Als mehrtägig gilt eine Veranstaltung, die an mehr als einem Tag
+stattfindet und thematisch zusammenhängend ist.
+
+1. 4. 12 - 76
+
+7
+
+414.411.9
+
+Externe Nutzung von Räumen und Anlagen der PHZH
+
+1.4 Rechnungsstellung
+Das Eventmanagement stellt nach der Veranstaltung Rechnung.
+Die Zahlungsfrist beträgt 30 Tage.
+Es kann eine angemessene Vorauszahlung oder Sicherheitsleistung
+verlangen.
+2. Tarife Raum- und Anlagennutzung im Allgemeinen
+Die folgenden Tarife gelten für Veranstaltungen von Dritten sowie von
+Angehörigen der PHZH, wenn sie die Räume oder Anlagen ausserhalb ihrer Auftragserledigung, ihres Studiums oder ihrer Weiterbildung
+an der PHZH nutzen. Vorbehalten sind die Tarife für Privatveranstaltungen im Tagungszentrum Schloss Au (vgl. Ziff. 3).
+PH Zürich, Zürich
+Sitzungsräume
 Raumtyp
 
-Spezialräume
-3300
-Säli Cafeteria Rämistr. 59
-3450
-Aula Rämistr. 59
-3510
-Medien-/Informatikraum
-3570
-Fotolabor
-3610
-Lichthof Rämistr. 59
-3620
-Sporthalle Rämistr. 59
+Grösse
 
-Weisung zur Vermietung von Räumen der PHZH
-Einmalige Vermietung,
-einen Tag dauernd
-
-Mehrtägige
-Vermietung
-
+Max.
 Plätze
 
 Bemerkung
+Infrastruktur
 
-Tarif 1
+Tarif in Fr./Tag
 
-Tarif 2
+Sitzungsraum, klein
+Sitzungsraum, gross
 
-Tarif 1
+bis 50 m2
+bis 100 m2
 
-Tarif 2
-
-40
-90
-18
-6
-40
-30
+16
+38
 
 beweglich möbliert
-flach, beweglich möbliert
+beweglich möbliert
 
-650
-850
-1 200
+300
+500
+
+Raumtyp
+
+Grösse
+
+Max.
+Plätze
+
+Bemerkung
+Infrastruktur
+
+Tarif in Fr./Tag
+
+Unterrichtsraum, klein
+Unterrichtsraum, mittel
+Hörsaal klein
+Kleiner Hörsaal,
+1, 2 oder 3
+Grosser Hörsaal
+
+bis 80 m2
+bis 120 m2
+bis 100 m2
+bis 200 m2
+
+24
+48
+76
+150
+
+400
+600
 800
-650
+1500
+
+bis 500 m2
+
+440
+
+Reihenbestuhlung
+Reihenbestuhlung
+fest möbliert
+ansteigend,
+fest möbliert
+ansteigend,
+fest möbliert
+
+Unterrichtsräume
+
+2500
+
+Spezialräume und Anlagen
+Raumtyp
+
+Grösse
+
+Max.
+Plätze
+
+Bemerkung
+Infrastruktur
+
+Tarif in Fr./Tag
+
+Mensa klein
+Mensa
+Patio
+Sporthalle 4
+
+81 m2
+451 m2
+237 m2
+390 m2
+
+42
+330
+100
+387
+
+beweglich möbliert
+beweglich möbliert
+beweglich möbliert
+Einfachhalle
+
+400
+900
+500
+1000
+
+8
+
+Externe Nutzung von Räumen und Anlagen der PHZH
+
+414.411.9
+
+Raumtyp
+
+Grösse
+
+Max.
+Plätze
+
+Bemerkung
+Infrastruktur
+
+Tarif in Fr./Tag
+
+Sporthalle 1, 2 oder 3
+
+417 m2
+
 400
 
-520
-680
-960
-640
-520
-320
+1000
 
-–
-2 830
-6 400
-4 800
-2 030
-1 800
+Sporthalle 1–3
+Musik/Performance
+Schulküche
+Dachterrasse
+Atelier Kunst und
+Design
+Medien-/
+Informatikraum
 
-–
-2 260
-5 120
-3 840
-1 620
-1 440
+1251 m2
+162 m2
+112 m2
+260 m2
+68 m2
 
-beweglich möbliert
+1200
+60
+16
+60
+16
 
-Tarif 1: an Dritte
-Tarif 2: an PHZH-nahe Institutionen, Vereine und andere Hochschulen
-Für eine Vermietung von weniger als 4 Stunden wird die Hälfte des
-Tarifes 1 oder 2 verrechnet.
-III Preise Gerätemiete
-Standardausstattung
-In den Raummiettarifen ist folgende Standardausstattung inbegriffen:
+einzelne Sporthalle
+in der Dreifachhalle
+Dreifachhalle
+Sing-/Theaterraum
+inkl. Essraum
+
+bis 80 m2
+
+18
+
+2800
+500
+800
+400
+600
+
+Holz- oder
+Metallwerkstatt
+Mac- und Windows- 1000
+Arbeitsplätze
+
+PH Zürich Tagungszentrum Schloss Au, Au
+Raumtyp
+
+Grösse
+
+Max.
+Plätze
+
+Bemerkung
+Infrastruktur
+
+Tarif in Fr./Tag
+
+Unterrichtsraum
+Unterrichtsraum
+Unterrichtsraum
+(Trotte 1 und 2)
+Sitzungsraum
+Sitzungsraum
+Schlosshalle
+Gartensalon
+Salon Vert
+Herrenzimmer
+Bibliothek
+Erdgeschoss
+Ganzes Schloss
+
+bis 50 m2
+bis 80 m2
+bis 160 m2
+
+20
+35
+120
+
+250
+350
+600
+
+bis 30 m2
+bis 40 m2
+180 m2
+65 m2
+54 m2
+40 m2
+94 m2
+433 m2
+
+8
+18
+120
+48
+24
+24
+48
+
+150
+250
+für kulturelle Nutzung 600
+für Gastronomie
+300
+für Gastronomie
+250
+für Gastronomie
+250
+Lounge
+250
+800
+1200
+
+Für eine Nutzung von bis zu 4 Stunden wird 1/2 des Tarifs verrechnet.
+Bei einer mehrtägigen Nutzung wird ab dem 3. Tag ein Rabatt von 25%
+gewährt.
+Für die Nutzung an Wochenenden besteht ein Wochenendzuschlag von
+Fr. 300.
+Für Verlängerungen wird pro Stunde 1/10 des Tarifs zusätzlich verrechnet.
+
+1. 4. 12 - 76
+
+9
+
+414.411.9
+
+Externe Nutzung von Räumen und Anlagen der PHZH
+
+3. Tarife für Privatveranstaltungen im Tagungszentrum Schloss Au
+Die folgenden Tarife gelten für Veranstaltungen im Tagungszentrum
+Schloss Au von Privatpersonen, Unternehmungen und anderen privaten Organisationen zu privaten Zwecken. Für öffentliche Veranstaltungen, deren Durchführung nicht wirtschaftlichen Zwecken dient (bildungspolitische und kulturelle Anlässe sowie weitere Veranstaltungen
+im öffentlichen Interesse), richten sich die Tarife auch bei privater
+Organisation nach Ziff. 2.
+Raumtyp
+
+Grösse
+
+Max.
+Plätze
+
+Unterrichtsraum
+Unterrichtsraum
+Unterrichtsraum
+(Trotte 1 und 2)
+Sitzungsraum
+Sitzungsraum
+Schlosshalle
+Gartensalon
+Salon Vert
+Herrenzimmer
+Bibliothek
+Erdgeschoss
+Ganzes Schloss
+
+bis 50 m2
+bis 80 m2
+bis 160 m2
+
+20
+35
+60–120
+
+bis 30 m2
+bis 40 m2
+180 m2
+65 m2
+54 m2
+40 m2
+94 m2
+433 m2
+
+8
+18
+120
+48
+24
+24
+48
+
+Bemerkung
+Infrastruktur
+
+Tarif in Fr./Tag
+
+400
+600
+1000
+200
+400
+für kulturelle Nutzung 2000
+für Gastronomie
+600
+für Gastronomie
+500
+für Gastronomie
+500
+Lounge
+600
+4000
+6500
+
+Für eine Nutzung von bis zu 4 Stunden wird 1/2 des Tarifes verrechnet.
+Bei einer mehrtägigen Nutzung wird ab dem 3. Tag ein Rabatt von 25%
+gewährt.
+Für die Nutzung an Wochenenden besteht ein Wochenendzuschlag von
+Fr. 500.
+Für Verlängerungen wird pro Stunde 1/10 des Tarifs zusätzlich verrechnet.
+
+10
+
+Externe Nutzung von Räumen und Anlagen der PHZH
+
+414.411.9
+
+4. Tarife Gerätenutzung
 Geräte
-Flip-Chart oder Wandtafel
-Hellraumprojektor
-Video-/DVD-Abspielgerät (verbunden mit Monitor oder Beamer)
-Kassetten-/CD-Abspielgerät
-Beamer (ohne Computer)
-IV Dienstleistungstarife (in Fr. pro Stunde)
-Gerätespezialist
+
+Tarif in Fr.
+
+Kopierer
+
+schwarz/weiss:
+0.10 pro Seite A4
+0.20 pro Seite A3
+
+Mikrofonanlage (Headset)
+Konzertflügel
+Andere Geräte, soweit verfügbar
+(z.B. VHS, Diaprojektor usw.)
+
+farbig:
+0.20 pro Seite A4
+0.80 pro Seite A3
+100 pro Veranstaltung
+200 pro Veranstaltung
+100 pro Veranstaltung
+
+5. Dienstleistungstarife
+Dienstleistungen
+
+Tarif in Fr.
+
+Gerätespezialistin/-spezialist
+Eventmanagement (Anlassbetreuung)
 Hausdienst
 Reinigung
+Kulturhistorische Führung Schloss Au
 
-6
+100 pro Stunde
+60 pro Stunde
+60 pro Stunde
+35 pro Stunde
+250 pauschal
 
-100
-70
-35
+1. 4. 12 - 76
+
+11
