@@ -5,838 +5,391 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/105"
 title: "Ordinanza del 2 febbraio 2005 concernente la ricerca sulle cellule staminali embrionali (Ordinanza sulle cellule staminali, ORCel)"
 short: "ORCel"
 lang: "it"
-version: "2005-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/105/20050301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-105-20050301-it-pdf-a.pdf"
-format: "pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/105/20120401/it/xml/fedlex-data-admin-ch-eli-cc-2005-105-20120401-it-xml-2.xml"
+format: "akn"
 ---
 
 810.311
-Ordinanza
-concernente la ricerca sulle cellule staminali embrionali
+
+Ordinanza<br>concernente la ricerca sulle cellule staminali embrionali
+
 (Ordinanza sulle cellule staminali, ORCel)
-del 2 febbraio 2005 (Stato 15 febbraio 2005)
+
+del 2 febbraio 2005 (Stato 1° aprile 2012) (Stato 1° aprile 2012)
 
 Il Consiglio federale svizzero,
-visto l’articolo 17 della legge federale del 19 dicembre 20031 sulle cellule
-staminali (legge),
+
+visto l’articolo 17 della legge federale del 19 dicembre 2003[^1] sulle cellule <br>staminali (legge),
+
 ordina:
 
-Sezione 1: Informazione e consenso della coppia interessata
-Art. 1
+# Sezione 1: Informazione e consenso della coppia interessata
 
-Esistenza di un embrione soprannumerario
+###### Art. 1 Esistenza di un embrione soprannumerario
 
-Se un embrione non può essere utilizzato per causare una gravidanza, il medico che
-cura una coppia nell’ambito di un metodo di procreazione la informa:
-a.
+Se un embrione non può essere utilizzato per causare una gravidanza, il medico che cura una coppia nell’ambito di un metodo di procreazione la informa:
 
-che l’embrione è soprannumerario;
+- a. che l’embrione è soprannumerario;
+- b. sui motivi per cui un embrione è diventato soprannumerario; e
+- c. che l’embrione soprannumerario è distrutto se non è utilizzato conformemente alle condizioni fissate dalla legge per derivare cellule staminali in vista della realizzazione di un progetto di ricerca (derivazione di cellule staminali) o per un progetto di ricerca volto a migliorare il processo di derivazione.
 
-b.
+###### Art. 2 Informazione della coppia prima del consenso
 
-sui motivi per cui un embrione è diventato soprannumerario; e
+<sup>1</sup>
 
-c.
+Se la derivazione di cellule staminali o il progetto di ricerca volto a migliorare il processo di derivazione ha ottenuto l’autorizzazione, il medico informa la coppia oralmente e in forma comprensibile:
 
-che l’embrione soprannumerario è distrutto se non è utilizzato conformemente alle condizioni fissate dalla legge per derivare cellule staminali in vista
-della realizzazione di un progetto di ricerca (derivazione di cellule staminali)
-o per un progetto di ricerca volto a migliorare il processo di derivazione.
+- a. sul tipo, lo scopo e l’inizio previsto del progetto di ricerca;
+- b. sui diritti della coppia secondo l’articolo 5 capoverso 3 della legge e i capoversi 3 e 4 del presente articolo;
+- c. sulla gratuità conformemente all’articolo 4 della legge;
+- d. sui provvedimenti previsti nell’articolo 27 per la protezione dei dati personali della coppia;
+- e. che terzi possono acquisire diritti su cellule staminali o su prodotti da esse derivati, in conformità, ad esempio, alla legge del 25 giugno 1954[^2] sui brevetti, senza che da ciò derivino pretese per la coppia;
+- f. sulla possibilità di utilizzare le cellule staminali o i prodotti da esse derivati nella ricerca e la prassi cliniche, senza che da ciò derivino pretese per la coppia;
+- g. che le cellule staminali, conformemente all’articolo 9 capoverso 1 lettera c della legge, possono essere cedute per altri progetti di ricerca; e
+- h. sul contenuto della dichiarazione di consenso scritta conformemente all’articolo 3.
 
-Art. 2
+<sup>2</sup> Il medico consegna alla coppia un documento esplicativo e un modulo per la dichiarazione di consenso, messi a disposizione dalla persona responsabile del progetto di ricerca (direzione di progetto).
 
-Informazione della coppia prima del consenso
+<sup>3</sup> La coppia ha il diritto di porre o far porre domande alla direzione di progetto.
 
-1 Se la derivazione di cellule staminali o il progetto di ricerca volto a migliorare il
+<sup>4</sup> Alla coppia è accordato un adeguato periodo di riflessione per decidere riguardo al consenso.
 
-processo di derivazione ha ottenuto l’autorizzazione, il medico informa la coppia
-oralmente e in forma comprensibile:
-a.
+###### Art. 3 Contenuto della dichiarazione di consenso
 
-sul tipo, lo scopo e l’inizio previsto del progetto di ricerca;
+Firmando la dichiarazione di consenso, la coppia conferma di essere stata informata conformemente all’articolo 2 e acconsente che l’embrione soprannumerario sia utilizzato per derivare cellule staminali o per un progetto di ricerca volto a migliorare il processo di derivazione.
 
-b.
+###### Art. 4 Conseguenze del rifiuto o della revoca del consenso
 
-sui diritti della coppia secondo l’articolo 5 capoverso 3 della legge e i capoversi 3 e 4 del presente articolo;
+In caso di rifiuto o revoca del consenso, la coppia, rispettivamente la donna o l’uomo, non subisce alcun pregiudizio durante il seguito del trattamento nell’ambito del metodo di procreazione.
 
-c.
+# Sezione 2: Autorizzazione per la derivazione di cellule staminali embrionali
 
-sulla gratuità conformemente all’articolo 4 della legge;
+###### Art. 5 Domanda
 
-d.
+Per ottenere l’autorizzazione di derivare cellule staminali in vista della realizzazione di un progetto di ricerca (art. 7 della legge), è necessario presentare per esame all’Ufficio federale della sanità pubblica (Ufficio federale) i seguenti documenti:
 
-sui provvedimenti previsti nell’articolo 27 per la protezione dei dati personali
-della coppia;
+- a. la documentazione completa del progetto di derivazione di cellule staminali, inclusa una prova dell’idoneità degli strumenti di laboratorio;
+- b. la documentazione completa del progetto di ricerca con cellule staminali embrionali, così come è stata presentata alla competente Commissione d’etica conformemente all’articolo 17;
+- c. il preavviso favorevole sul progetto di ricerca della competente Commissione d’etica;
+- d. i motivi, fondati su un estratto del registro di cui all’articolo 18 della legge, per cui le cellule staminali embrionali disponibili in Svizzera non sono ritenute idonee per il progetto di ricerca;
+- e. i dati relativi al numero di embrioni soprannumerari presumibilmente necessari.
 
-e.
+###### Art. 6 Esame della domanda
 
-che terzi possono acquisire diritti su cellule staminali o su prodotti da esse
-derivati, in conformità, ad esempio, alla legge del 25 giugno 19542 sui brevetti, senza che da ciò derivino pretese per la coppia;
-
-RU 2005 959
-1
-RS 810.31
-2
-RS 232.14
-
-1
-
-810.311
-
-Medicina e dignità umana
-
-f.
-
-sulla possibilità di utilizzare le cellule staminali o i prodotti da esse derivati
-nella ricerca e la prassi cliniche, senza che da ciò derivino pretese per la
-coppia;
-
-g.
-
-che le cellule staminali, conformemente all’articolo 9 capoverso 1 lettera c
-della legge, possono essere cedute per altri progetti di ricerca; e
-
-h.
-
-sul contenuto della dichiarazione di consenso scritta conformemente all’articolo 3.
-
-2 Il medico consegna alla coppia un documento esplicativo e un modulo per la
-
-dichiarazione di consenso, messi a disposizione dalla persona responsabile del
-progetto di ricerca (direzione di progetto).
-3 La coppia ha il diritto di porre o far porre domande alla direzione di progetto.
-4 Alla coppia è accordato un adeguato periodo di riflessione per decidere riguardo al
-
-consenso.
-Art. 3
-
-Contenuto della dichiarazione di consenso
-
-Firmando la dichiarazione di consenso, la coppia conferma di essere stata informata
-conformemente all’articolo 2 e acconsente che l’embrione soprannumerario sia
-utilizzato per derivare cellule staminali o per un progetto di ricerca volto a migliorare
-il processo di derivazione.
-Art. 4
-
-Conseguenze del rifiuto o della revoca del consenso
-
-In caso di rifiuto o revoca del consenso, la coppia, rispettivamente la donna o l’uomo,
-non subisce alcun pregiudizio durante il seguito del trattamento nell’ambito del
-metodo di procreazione.
-
-Sezione 2:
-Autorizzazione per la derivazione di cellule staminali embrionali
-Art. 5
-
-Domanda
-
-Per ottenere l’autorizzazione di derivare cellule staminali in vista della realizzazione
-di un progetto di ricerca (art. 7 della legge), è necessario presentare per esame
-all’Ufficio federale della sanità pubblica (Ufficio federale) i seguenti documenti:
-
-2
-
-a.
-
-la documentazione completa del progetto di derivazione di cellule staminali,
-inclusa una prova dell’idoneità degli strumenti di laboratorio;
-
-b.
-
-la documentazione completa del progetto di ricerca con cellule staminali
-embrionali, così come è stata presentata alla competente Commissione d’etica
-conformemente all’articolo 17;
-
-c.
-
-il preavviso favorevole sul progetto di ricerca della competente Commissione
-d’etica;
-
-Ricerca sulle cellule staminali - O
-
-810.311
-
-d.
-
-i motivi, fondati su un estratto del registro di cui all’articolo 18 della legge,
-per cui le cellule staminali embrionali disponibili in Svizzera non sono ritenute idonee per il progetto di ricerca;
-
-e.
-
-i dati relativi al numero di embrioni soprannumerari presumibilmente
-necessari.
-
-Art. 6
-
-Esame della domanda
-
-1 L’Ufficio federale esamina se:
-
-a.
-
-la documentazione è completa;
-
-b.
-
-le condizioni fissate dalla legge per il rilascio dell’autorizzazione sono
-adempiute.
-
-2 L’Ufficio federale può chiedere documenti supplementari alla direzione di progetto.
-
-Art. 7
-
-Termini
-
-1 L’Ufficio federale decide entro 60 giorni.
-2 Se l’Ufficio federale chiede documenti supplementari alla direzione di progetto, il
-
-termine decorre a partire dalla ricezione dei suddetti documenti; in tal caso comunica
-alla direzione di progetto l’inizio del termine.
-
-Sezione 3:
-Autorizzazione per progetti di ricerca volti a migliorare il processo
-di derivazione
-Art. 8
-
-Domanda
-
-Per ottenere l’autorizzazione per un progetto di ricerca volto a migliorare il processo
-di derivazione (art. 8 della legge), è necessario presentare per esame all’Ufficio
-federale i seguenti documenti:
-a.
-
-la documentazione completa del progetto di ricerca, inclusa una prova
-dell’idoneità degli strumenti di laboratorio;
-
-b.
-
-una spiegazione dei motivi per cui il progetto permette di ottenere conoscenze
-sostanziali atte a migliorare il processo di derivazione;
-
-c.
-
-i motivi per cui non è possibile ottenere conoscenze equivalenti in altro modo,
-in particolare mediante sperimentazioni con embrioni animali;
-
-d.
-
-i dati relativi al numero di embrioni soprannumerari presumibilmente
-necessari;
-
-e.
-
-il documento esplicativo e il modulo per la dichiarazione di consenso.
-
-3
-
-810.311
-Art. 9
-
-Medicina e dignità umana
-
-Esame della domanda
-
-1 L’Ufficio federale esamina se:
-
-a.
-
-la documentazione è completa;
-
-b.
-
-il documento esplicativo e il modulo per la dichiarazione di consenso sono
-completi e comprensibili;
-
-c.
-
-le condizioni fissate dalla legge per il rilascio dell’autorizzazione sono
-adempiute.
-
-2 L’Ufficio federale può chiedere documenti supplementari alla direzione di progetto.
-
-Art. 10
-
-Termini
-
-1 L’Ufficio federale decide entro 60 giorni.
-2 Se l’Ufficio federale chiede documenti supplementari alla direzione di progetto, il
-
-termine decorre a partire dalla ricezione dei suddetti documenti; in tal caso comunica
-alla direzione di progetto l’inizio del termine.
-
-Sezione 4:
-Autorizzazione per la conservazione di embrioni soprannumerari
-Art. 11
-
-Domanda
-
-Per ottenere l’autorizzazione di conservare embrioni soprannumerari (art. 10 della
-legge), è necessario presentare per esame all’Ufficio federale i seguenti documenti:
-a.
-
-l’autorizzazione rilasciata secondo l’articolo 7 o 8 della legge;
-
-b.
-
-i motivi per cui la conservazione di embrioni soprannumerari è assolutamente
-indispensabile;
-
-c.
-
-una prova delle qualifiche del personale;
-
-d.
-
-una prova dell’idoneità degli strumenti di laboratorio.
-
-Art. 12
-
-Esame della domanda
+<sup>1</sup>
 
 L’Ufficio federale esamina se:
 
-4
+- a. la documentazione è completa;
+- b. le condizioni fissate dalla legge per il rilascio dell’autorizzazione sono adempiute.
 
-a.
+<sup>2</sup> L’Ufficio federale può chiedere documenti supplementari alla direzione di progetto.
 
-la documentazione è completa;
+###### Art. 7 Termini
 
-b.
+<sup>1</sup> L’Ufficio federale decide entro 60 giorni.
 
-le condizioni fissate dalla legge per il rilascio dell’autorizzazione sono
-adempiute.
+<sup>2</sup> Se l’Ufficio federale chiede documenti supplementari alla direzione di progetto, il termine decorre a partire dalla ricezione dei suddetti documenti; in tal caso comunica alla direzione di progetto l’inizio del termine.
 
-Ricerca sulle cellule staminali - O
+# Sezione 3: Autorizzazione per progetti di ricerca volti a migliorare il processo<br>di derivazione
 
-810.311
+###### Art. 8 Domanda
 
-Sezione 5:
-Autorizzazione per l’importazione di cellule
-staminali embrionali
-Art. 13
+Per ottenere l’autorizzazione per un progetto di ricerca volto a migliorare il processo di derivazione (art. 8 della legge), è necessario presentare per esame all’Ufficio federale i seguenti documenti:
 
-Domanda
+- a. la documentazione completa del progetto di ricerca, inclusa una prova dell’idoneità degli strumenti di laboratorio;
+- b. una spiegazione dei motivi per cui il progetto permette di ottenere conoscenze sostanziali atte a migliorare il processo di derivazione;
+- c. i motivi per cui non è possibile ottenere conoscenze equivalenti in altro modo, in particolare mediante sperimentazioni con embrioni animali;
+- d. i dati relativi al numero di embrioni soprannumerari presumibilmente necessari;
+- e. il documento esplicativo e il modulo per la dichiarazione di consenso.
 
-Per ottenere l’autorizzazione di importare cellule staminali embrionali (art. 15 della
-legge), è necessario presentare per esame all’Ufficio federale i seguenti documenti:
-a.
+###### Art. 9 Esame della domanda
 
-la documentazione completa del progetto di ricerca con cellule staminali
-embrionali, così come è stata presentata alla competente Commissione d’etica
-conformemente all’articolo 17;
-
-b.
-
-il preavviso favorevole sul progetto di ricerca della competente Commissione
-d’etica;
-
-c.
-
-il numero di cellule staminali embrionali o di linee di cellule staminali
-necessarie e la loro caratterizzazione conformemente all’articolo 29 capoverso 1 lettera b;
-
-d.
-
-la prova dell’organismo competente secondo la legislazione nazionale dello
-Stato interessato o di un altro organismo riconosciuto dallo stesso che:
-1. le cellule staminali sono state derivate da embrioni soprannumerari,
-2. la coppia interessata, dopo essere stata informata, ha dato liberamente il
-suo consenso all’utilizzazione dell’embrione per scopi di ricerca, e
-3. la coppia non riceve alcun compenso.
-
-Art. 14
-
-Esame della domanda
+<sup>1</sup>
 
 L’Ufficio federale esamina se:
-a.
 
-la documentazione è completa;
+- a. la documentazione è completa;
+- b. il documento esplicativo e il modulo per la dichiarazione di consenso sono completi e comprensibili;
+- c. le condizioni fissate dalla legge per il rilascio dell’autorizzazione sono adempiute.
 
-b.
+<sup>2</sup> L’Ufficio federale può chiedere documenti supplementari alla direzione di progetto.
 
-le condizioni fissate dalla legge per il rilascio dell’autorizzazione sono
-adempiute.
+###### Art. 10 Termini
 
-Sezione 6:
-Autorizzazione per l’esportazione di cellule staminali embrionali
-Art. 15
+<sup>1</sup> L’Ufficio federale decide entro 60 giorni.
 
-Domanda
+<sup>2</sup> Se l’Ufficio federale chiede documenti supplementari alla direzione di progetto, il termine decorre a partire dalla ricezione dei suddetti documenti; in tal caso comunica alla direzione di progetto l’inizio del termine.
 
-Per ottenere l’autorizzazione di esportare cellule staminali embrionali (art. 15 della
-legge), è necessario presentare per esame all’Ufficio federale i seguenti documenti:
-a.
+# Sezione 4: Autorizzazione per la conservazione di embrioni soprannumerari
 
-denominazione, scopo e luogo di svolgimento del progetto di ricerca con
-cellule staminali embrionali;
+###### Art. 11 Domanda
 
-b.
+Per ottenere l’autorizzazione di conservare embrioni soprannumerari (art. 10 della legge), è necessario presentare per esame all’Ufficio federale i seguenti documenti:
 
-nome e indirizzo della direzione di progetto;
+- a. l’autorizzazione rilasciata secondo l’articolo 7 o 8 della legge;
+- b. i motivi per cui la conservazione di embrioni soprannumerari è assolutamente indispensabile;
+- c. una prova delle qualifiche del personale;
+- d. una prova dell’idoneità degli strumenti di laboratorio.
 
-c.
-
-il numero di cellule staminali embrionali o di linee di cellule staminali da
-esportare e la loro caratterizzazione conformemente all’articolo 29 capoverso 1 lettera b;
-5
-
-810.311
-d.
-
-Art. 16
-
-Medicina e dignità umana
-
-la prova dell’organismo competente secondo la legislazione nazionale dello
-Stato interessato o di un altro organismo riconosciuto dallo stesso che:
-1. il progetto permette di ottenere conoscenze essenziali per accertare,
-curare o impedire gravi malattie o sulla biologia dello sviluppo
-dell’essere umano, e
-2. un organismo indipendente dalla direzione di progetto ha avvallato il
-progetto ritenendolo eticamente sostenibile.
-Esame della domanda
+###### Art. 12 Esame della domanda
 
 L’Ufficio federale esamina se:
-a.
 
-la documentazione è completa;
+- a. la documentazione è completa;
+- b. le condizioni fissate dalla legge per il rilascio dell’autorizzazione sono adempiute.
 
-b.
+# Sezione 5: Autorizzazione per l’importazione di cellule <br>staminali embrionali
 
-le condizioni fissate dalla legge per il rilascio dell’autorizzazione sono
-adempiute.
+###### Art. 13 Domanda
 
-Sezione 7:
-Preavviso della competente Commissione d’etica e nullaosta al
-progetto di ricerca
-Art. 17
+Per ottenere l’autorizzazione di importare cellule staminali embrionali (art. 15 della legge), è necessario presentare per esame all’Ufficio federale i seguenti documenti:
 
-Domanda
+- a. la documentazione completa del progetto di ricerca con cellule staminali embrionali, così come è stata presentata alla competente Commissione d’etica conformemente all’articolo 17;
+- b. il preavviso favorevole sul progetto di ricerca della competente Commissione d’etica;
+- c. il numero di cellule staminali embrionali o di linee di cellule staminali necessarie e la loro caratterizzazione conformemente all’articolo 29 capoverso 1 lettera b;
+- d.
+  la prova dell’organismo competente secondo la legislazione nazionale dello Stato interessato o di un altro organismo riconosciuto dallo stesso che:
+  - 1. le cellule staminali sono state derivate da embrioni soprannumerari,
+  - 2. la coppia interessata, dopo essere stata informata, ha dato liberamente il suo consenso all’utilizzazione dell’embrione per scopi di ricerca, e
+  - 3. la coppia non riceve alcun compenso.
 
-Per ottenere il preavviso su un progetto di ricerca con cellule staminali embrionali
-(art. 11 della legge), è necessario presentare per esame alla competente Commissione
-d’etica i seguenti documenti:
-a.
+###### Art. 14 Esame della domanda
 
-la documentazione completa del progetto di ricerca;
+L’Ufficio federale esamina se:
 
-b.
+- a. la documentazione è completa;
+- b. le condizioni fissate dalla legge per il rilascio dell’autorizzazione sono adempiute.
+- [tab]
 
-i motivi per cui non è possibile ottenere conoscenze equivalenti in altro modo;
+# Sezione 6: Autorizzazione per l’esportazione di cellule staminali embrionali
 
-c.
+###### Art. 15 Domanda
 
-il documento esplicativo e il modulo per la dichiarazione di consenso, per
-quanto per il progetto di ricerca debbano essere derivate cellule staminali
-embrionali.
+Per ottenere l’autorizzazione di esportare cellule staminali embrionali (art. 15 della legge), è necessario presentare per esame all’Ufficio federale i seguenti documenti:
 
-Art. 18
+- a. denominazione, scopo e luogo di svolgimento del progetto di ricerca con cellule staminali embrionali;
+- b. nome e indirizzo della direzione di progetto;
+- c. il numero di cellule staminali embrionali o di linee di cellule staminali da esportare e la loro caratterizzazione conformemente all’articolo 29 capoverso 1 lettera b;
+- d.
+  la prova dell’organismo competente secondo la legislazione nazionale dello Stato interessato o di un altro organismo riconosciuto dallo stesso che:
+  - 1. il progetto permette di ottenere conoscenze essenziali per accertare, curare o impedire gravi malattie o sulla biologia dello sviluppo dell’essere umano, e
+  - 2. un organismo indipendente dalla direzione di progetto ha avvallato il progetto ritenendolo eticamente sostenibile.
 
-Esame della domanda
+###### Art. 16 Esame della domanda
 
-1 La Commissione d’etica esamina se:
+L’Ufficio federale esamina se:
 
-a.
+- a. la documentazione è completa;
+- b. le condizioni fissate dalla legge per il rilascio dell’autorizzazione sono adempiute.
 
-la documentazione è completa;
+# Sezione 7: Preavviso della competente Commissione d’etica e nullaosta al <br>progetto di ricerca
 
-b.
+###### Art. 17 Domanda
 
-le condizioni fissate dalla legge per la realizzazione di un progetto di ricerca
-con cellule staminali embrionali sono adempiute.
+Per ottenere il preavviso su un progetto di ricerca con cellule staminali embrionali (art. 11 della legge), è necessario presentare per esame alla competente Commissione d’etica i seguenti documenti:
 
-Nel caso in cui il progetto di ricerca sia svolto in più centri, è sufficiente che la
-Commissione d’etica competente per il primo centro rilasci il suo preavviso in
-procedura ordinaria; le altre commissioni d’etica interessate possono pronunciarsi in
-procedura semplificata. La direzione di progetto deve presentare il preavviso favorevole della Commissione d’etica competente per il primo centro.
+- a. la documentazione completa del progetto di ricerca;
+- b. i motivi per cui non è possibile ottenere conoscenze equivalenti in altro modo;
+- c. il documento esplicativo e il modulo per la dichiarazione di consenso, per quanto per il progetto di ricerca debbano essere derivate cellule staminali embrionali.
 
-2
+###### Art. 18 Esame della domanda
 
-3 Per valutare il progetto di ricerca, la Commissione d’etica può avvalersi di periti
+<sup>1</sup>
 
-indipendenti e chiedere documenti supplementari alla direzione di progetto.
-6
+La Commissione d’etica esamina se:
 
-Ricerca sulle cellule staminali - O
+- a. la documentazione è completa;
+- b. le condizioni fissate dalla legge per la realizzazione di un progetto di ricerca con cellule staminali embrionali sono adempiute.
 
-Art. 19
+<sup>2</sup> Nel caso in cui il progetto di ricerca sia svolto in più centri, è sufficiente che la Commissione d’etica competente per il primo centro rilasci il suo preavviso in procedura ordinaria; le altre commissioni d’etica interessate possono pronunciarsi in procedura semplificata. La direzione di progetto deve presentare il preavviso favorevole della Commissione d’etica competente per il primo centro.
 
-810.311
+<sup>3</sup> Per valutare il progetto di ricerca, la Commissione d’etica può avvalersi di periti indipendenti e chiedere documenti supplementari alla direzione di progetto.
 
-Termini
+###### Art. 19 Termini
 
-1 La Commissione d’etica esprime il suo parere entro 30 giorni.
-2 Se la Commissione d’etica si avvale di periti indipendenti o chiede documenti
+<sup>1</sup> La Commissione d’etica esprime il suo parere entro 30 giorni.
 
-supplementari alla direzione di progetto, il termine decorre a partire dalla ricezione
-del parere dei periti o dei suddetti documenti; in tal caso comunica alla direzione di
-progetto l’inizio del termine.
-Art. 20
+<sup>2</sup> Se la Commissione d’etica si avvale di periti indipendenti o chiede documenti supplementari alla direzione di progetto, il termine decorre a partire dalla ricezione del parere dei periti o dei suddetti documenti; in tal caso comunica alla direzione di progetto l’inizio del termine.
 
-Nullaosta al progetto di ricerca
+###### Art. 20 Nullaosta al progetto di ricerca
 
-1 Prima di avviare il progetto di ricerca, la direzione di progetto lo notifica all’Ufficio
+<sup>1</sup>
 
-federale e gli comunica:
-a.
+Prima di avviare il progetto di ricerca, la direzione di progetto lo notifica all’Ufficio federale e gli comunica:
 
-il titolo del progetto, per quanto l’Ufficio federale disponga della documentazione relativa al progetto nell’ambito della procedura di autorizzazione
-conformemente all’articolo 5 o 13;
+- a. il titolo del progetto, per quanto l’Ufficio federale disponga della documentazione relativa al progetto nell’ambito della procedura di autorizzazione conformemente all’articolo 5 o 13;
+- b. la documentazione completa del progetto di ricerca, così come è stata presentata alla competente Commissione d’etica conformemente all’articolo 17, nonché il preavviso favorevole di quest’ultima, per quanto per il progetto di ricerca siano utilizzate cellule staminali embrionali disponibili in Svizzera.
 
-b.
+<sup>2</sup> L’Ufficio federale può chiedere documenti supplementari alla direzione di progetto.
 
-la documentazione completa del progetto di ricerca, così come è stata presentata alla competente Commissione d’etica conformemente all’articolo 17,
-nonché il preavviso favorevole di quest’ultima, per quanto per il progetto di
-ricerca siano utilizzate cellule staminali embrionali disponibili in Svizzera.
+<sup>3</sup> Se non vi si oppone, l’Ufficio federale assegna al progetto di ricerca un numero di riferimento entro 15 giorni dalla ricezione della notifica o dei documenti richiesti. Comunica tale numero alla direzione di progetto.
 
-2 L’Ufficio federale può chiedere documenti supplementari alla direzione di progetto.
-3 Se non vi si oppone, l’Ufficio federale assegna al progetto di ricerca un numero di
+<sup>4</sup> Dopo la comunicazione del numero di riferimento, il progetto di ricerca può essere avviato.
 
-riferimento entro 15 giorni dalla ricezione della notifica o dei documenti richiesti.
-Comunica tale numero alla direzione di progetto.
-4 Dopo la comunicazione del numero di riferimento, il progetto di ricerca può essere
+###### Art. 21 Nuova valutazione e ritiro del preavviso favorevole
 
-avviato.
-Art. 21
+<sup>1</sup> La Commissione d’etica può procedere a una nuova valutazione di un progetto di ricerca e, se del caso, ritirare il suo preavviso favorevole se nuove conoscenze scientifiche e una conseguente modifica della valutazione etica lo esigono.
 
-Nuova valutazione e ritiro del preavviso favorevole
+<sup>2</sup> Essa comunica senza indugio il ritiro del suo preavviso favorevole alla direzione di progetto e all’Ufficio federale.
 
-1 La Commissione d’etica può procedere a una nuova valutazione di un progetto di
+<sup>3</sup> La Commissione d’etica comunica senza indugio all’Ufficio federale eventuali irregolarità nello svolgimento del progetto di ricerca.
 
-ricerca e, se del caso, ritirare il suo preavviso favorevole se nuove conoscenze scientifiche e una conseguente modifica della valutazione etica lo esigono.
-2 Essa comunica senza indugio il ritiro del suo preavviso favorevole alla direzione di
+# Sezione 8: Modifiche di progetti
 
-progetto e all’Ufficio federale.
-3 La Commissione d’etica comunica senza indugio all’Ufficio federale eventuali
+###### Art. 22
 
-irregolarità nello svolgimento del progetto di ricerca.
+<sup>1</sup> Chi deriva cellule staminali embrionali, svolge un progetto di ricerca volto a migliorare il processo di derivazione, conserva embrioni soprannumerari oppure importa o esporta cellule staminali embrionali è tenuto a notificare all’Ufficio federale le modifiche sostanziali che prevede di apportare al progetto interessato.
 
-7
+<sup>2</sup> Chi svolge un progetto di ricerca con cellule staminali embrionali è tenuto a notificare alla Commissione d’etica e all’Ufficio federale le modifiche sostanziali che prevede di apportare al piano di ricerca.
 
-810.311
+<sup>3</sup> L’Ufficio federale rispettivamente la Commissione d’etica e l’Ufficio federale esprimono il loro parere entro 30 giorni dalla ricezione della notifica.
 
-Medicina e dignità umana
+<sup>4</sup> Un progetto di cui al capoverso 1 può essere proseguito conformemente alle modifiche previste soltanto se l’Ufficio federale rilascia una nuova autorizzazione.
 
-Sezione 8: Modifiche di progetti
-Art. 22
-1 Chi
+<sup>5</sup> Un progetto di ricerca di cui al capoverso 2 può essere proseguito conformemente al piano di ricerca modificato soltanto se la Commissione d’etica rilascia un nuovo preavviso favorevole e l’Ufficio federale rilascia un nuovo nullaosta al progetto.
 
-deriva cellule staminali embrionali, svolge un progetto di ricerca volto a
-migliorare il processo di derivazione, conserva embrioni soprannumerari oppure
-importa o esporta cellule staminali embrionali è tenuto a notificare all’Ufficio federale le modifiche sostanziali che prevede di apportare al progetto interessato.
+# Sezione 9: Obbligo di notifica e di rapporto
 
-2 Chi svolge un progetto di ricerca con cellule staminali embrionali è tenuto a noti-
+###### Art. 23 Notifica d’interruzione o di conclusione del progetto
 
-ficare alla Commissione d’etica e all’Ufficio federale le modifiche sostanziali che
-prevede di apportare al piano di ricerca.
-3 L’Ufficio
+<sup>1</sup> Chi deriva cellule staminali embrionali o svolge un progetto di ricerca volto a migliorare il processo di derivazione è tenuto a notificare entro 15 giorni all’Ufficio federale l’interruzione o la conclusione della derivazione di cellule staminali o del progetto di ricerca.
 
-federale rispettivamente la Commissione d’etica e l’Ufficio federale
-esprimono il loro parere entro 30 giorni dalla ricezione della notifica.
+<sup>2</sup> Chi svolge un progetto di ricerca con cellule staminali embrionali è tenuto a notificarne entro 15 giorni l’interruzione o la conclusione all’Ufficio federale e alla Commissione d’etica.
 
-4 Un progetto di cui al capoverso 1 può essere proseguito conformemente alle modi-
+<sup>3</sup> La notifica dell’interruzione del progetto deve indicarne i motivi.
 
-fiche previste soltanto se l’Ufficio federale rilascia una nuova autorizzazione.
-5 Un progetto di ricerca di cui al capoverso 2 può essere proseguito conformemente al
+###### Art. 24 Rapporto finale
 
-piano di ricerca modificato soltanto se la Commissione d’etica rilascia un nuovo
-preavviso favorevole e l’Ufficio federale rilascia un nuovo nullaosta al progetto.
+<sup>1</sup> Chi deriva cellule staminali embrionali o svolge un progetto di ricerca volto a migliorare il processo di derivazione è tenuto a presentare un rapporto all’Ufficio federale entro sei mesi dall’interruzione o dalla conclusione della derivazione di cellule staminali o del progetto.
 
-Sezione 9: Obbligo di notifica e di rapporto
-Art. 23
+<sup>2</sup> Chi svolge un progetto di ricerca con cellule staminali embrionali è tenuto a presentare un rapporto all’Ufficio federale e alla Commissione d’etica entro sei mesi dall’interruzione o dalla conclusione del progetto.
 
-Notifica d’interruzione o di conclusione del progetto
+<sup>3</sup> Per motivi importanti l’Ufficio federale può abbreviare il termine; può prolungarlo in casi eccezionali su domanda motivata della direzione di progetto.
 
-1 Chi deriva cellule staminali embrionali o svolge un progetto di ricerca volto a
+###### Art. 25 Contenuto del rapporto finale
 
-migliorare il processo di derivazione è tenuto a notificare entro 15 giorni all’Ufficio
-federale l’interruzione o la conclusione della derivazione di cellule staminali o del
-progetto di ricerca.
-2 Chi svolge un progetto di ricerca con cellule staminali embrionali è tenuto a noti-
+<sup>1</sup> Il rapporto finale deve documentare lo svolgimento e i risultati della derivazione di cellule staminali embrionali, del progetto di ricerca volto a migliorare il processo di derivazione o del progetto di ricerca con cellule staminali embrionali.
 
-ficarne entro 15 giorni l’interruzione o la conclusione all’Ufficio federale e alla
-Commissione d’etica.
-3 La notifica dell’interruzione del progetto deve indicarne i motivi.
+<sup>2</sup>
 
-Art. 24
+Il rapporto finale sulla derivazione di cellule staminali embrionali deve inoltre contenere:
 
-Rapporto finale
+- a. il numero di embrioni utilizzati; e
+- b. il numero di cellule staminali embrionali o di linee di cellule staminali derivate e la loro caratterizzazione conformemente all’articolo 29 capoverso 1 lettera b.
 
-1 Chi deriva cellule staminali embrionali o svolge un progetto di ricerca volto a
+<sup>3</sup>
 
-migliorare il processo di derivazione è tenuto a presentare un rapporto all’Ufficio
-federale entro sei mesi dall’interruzione o dalla conclusione della derivazione di
-cellule staminali o del progetto.
-2 Chi svolge un progetto di ricerca con cellule staminali embrionali è tenuto a pre-
+Il rapporto finale su un progetto di ricerca volto a migliorare il processo di derivazione deve inoltre contenere:
 
-sentare un rapporto all’Ufficio federale e alla Commissione d’etica entro sei mesi
-dall’interruzione o dalla conclusione del progetto.
-3 Per motivi importanti l’Ufficio federale può abbreviare il termine; può prolungarlo
+- a. il numero di embrioni utilizzati;
+- b. il numero di cellule staminali embrionali o di linee di cellule staminali derivate e la loro caratterizzazione conformemente all’articolo 29 capoverso 1 lettera b, per quanto in relazione al progetto in questione siano derivate cellule staminali;
+- c. un riassunto dei risultati positivi e negativi ottenuti.
 
-in casi eccezionali su domanda motivata della direzione di progetto.
+<sup>4</sup> Il rapporto finale su un progetto di ricerca con cellule staminali embrionali deve inoltre contenere il riassunto dei risultati positivi e negativi ottenuti.
 
-8
+###### Art. 26 Conservazione di cellule staminali embrionali
 
-Ricerca sulle cellule staminali - O
+Chi conserva cellule staminali embrionali deve notificare all’Ufficio federale, entro il 1° luglio di ogni anno, il numero di tutte le cellule entrate e uscite, il numero delle linee di cellule staminali depositate e la loro caratterizzazione conformemente all’articolo 29 capoverso 1 lettera b.
 
-Art. 25
+# Sezione 10: Protezione dei dati
 
-810.311
+###### Art. 27
 
-Contenuto del rapporto finale
+<sup>1</sup> I dati che permettono di identificare la coppia interessata non possono essere trasmessi alle persone che partecipano alla derivazione di cellule staminali e ai progetti di ricerca.
 
-1 Il rapporto finale deve documentare lo svolgimento e i risultati della derivazione di
+<sup>2</sup> La clinica, che ha eseguito la fecondazione in vitro, assegna un codice all’embrione soprannumerario per anonimizzarlo prima di cederlo per la derivazione di cellule staminali o per un progetto di ricerca volto a migliorare il processo di derivazione.
 
-cellule staminali embrionali, del progetto di ricerca volto a migliorare il processo di
-derivazione o del progetto di ricerca con cellule staminali embrionali.
-2 Il rapporto finale sulla derivazione di cellule staminali embrionali deve inoltre
+<sup>3</sup> La clinica conserva per 10 anni i dati della coppia interessata, il documento esplicativo, l’originale della dichiarazione di consenso firmata e la chiave di codifica. Le misure di sicurezza concernenti i dati devono essere conformi allo stato della tecnica.
 
-contenere:
-a.
+# Sezione 11: Registro pubblico
 
-il numero di embrioni utilizzati; e
-
-b.
-
-il numero di cellule staminali embrionali o di linee di cellule staminali derivate e la loro caratterizzazione conformemente all’articolo 29 capoverso 1
-lettera b.
-
-3 Il rapporto finale su un progetto di ricerca volto a migliorare il processo di deriva-
-
-zione deve inoltre contenere:
-a.
-
-il numero di embrioni utilizzati;
-
-b.
-
-il numero di cellule staminali embrionali o di linee di cellule staminali derivate e la loro caratterizzazione conformemente all’articolo 29 capoverso 1
-lettera b, per quanto in relazione al progetto in questione siano derivate cellule
-staminali;
-
-c.
-
-un riassunto dei risultati positivi e negativi ottenuti.
-
-4 Il rapporto finale su un progetto di ricerca con cellule staminali embrionali deve
-
-inoltre contenere il riassunto dei risultati positivi e negativi ottenuti.
-Art. 26
-
-Conservazione di cellule staminali embrionali
-
-Chi conserva cellule staminali embrionali deve notificare all’Ufficio federale, entro il
-1° luglio di ogni anno, il numero di tutte le cellule entrate e uscite, il numero delle
-linee di cellule staminali depositate e la loro caratterizzazione conformemente
-all’articolo 29 capoverso 1 lettera b.
-
-Sezione 10: Protezione dei dati
-Art. 27
-1 I dati che permettono di identificare la coppia interessata non possono essere
-trasmessi alle persone che partecipano alla derivazione di cellule staminali e ai progetti di ricerca.
-2 La clinica, che ha eseguito la fecondazione in vitro, assegna un codice all’embrione
-
-soprannumerario per anonimizzarlo prima di cederlo per la derivazione di cellule
-staminali o per un progetto di ricerca volto a migliorare il processo di derivazione.
-
-9
-
-810.311
-
-Medicina e dignità umana
-
-3 La clinica conserva per 10 anni i dati della coppia interessata, il documento espli-
-
-cativo, l’originale della dichiarazione di consenso firmata e la chiave di codifica. Le
-misure di sicurezza concernenti i dati devono essere conformi allo stato della tecnica.
-
-Sezione 11: Registro pubblico
-Art. 28
-
-Scopo del registro
+###### Art. 28 Scopo del registro
 
 Il registro di cui all’articolo 18 della legge serve in particolare per:
-a.
 
-cedere cellule staminali embrionali per progetti di ricerca svolti in Svizzera
-conformemente all’articolo 9 capoverso 1 lettera c della legge;
+- a. cedere cellule staminali embrionali per progetti di ricerca svolti in Svizzera conformemente all’articolo 9 capoverso 1 lettera c della legge;
+- b. valutare se per un progetto di ricerca sono disponibili in Svizzera cellule staminali embrionali idonee;
+- c. offrire una panoramica dei progetti di ricerca in corso o conclusi in Svizzera.
 
-b.
+###### Art. 29 Contenuto del registro
 
-valutare se per un progetto di ricerca sono disponibili in Svizzera cellule
-staminali embrionali idonee;
+<sup>1</sup>
 
-c.
+Chi deriva cellule staminali embrionali, svolge un progetto di ricerca volto a migliorare il processo di derivazione o un progetto di ricerca con cellule staminali embrionali oppure importa cellule staminali embrionali è tenuto a fornire all’Ufficio federale i seguenti dati:
 
-offrire una panoramica dei progetti di ricerca in corso o conclusi in Svizzera.
+- a.
+  la descrizione del progetto di ricerca nel cui ambito sono derivate o utilizzate le cellule staminali, specificando:
+  - 1. il titolo del progetto,
+  - 2. lo scopo del progetto,
+  - 3. il nome e l’indirizzo della direzione di progetto,
+  - 4. la data d’inizio e la durata prevista del progetto;
+- b. la caratterizzazione delle cellule staminali embrionali derivate o utilizzate nell’ambito del progetto, nonché delle linee di cellule staminali utilizzate; per linee di cellule staminali si intendono le cellule pluripotenti prelevate da cellule di un embrione precoce che possono essere coltivate e moltiplicate in vitro per generazioni e sono caratterizzate da un genotipo e un fenotipo stabili.
 
-Art. 29
+<sup>2</sup> L’Ufficio federale iscrive nel registro i dati richiesti secondo il capoverso 1 lettera a in caso di rilascio dell’autorizzazione conformemente agli articoli 5, 8 o 13 o di notifica conformemente all’articolo 20.
 
-Contenuto del registro
+<sup>3</sup> Pubblica nel registro i riassunti conformemente all’articolo 25 capoversi 3 lettera c e 4.
 
-1 Chi
+<sup>4</sup> Può esigere precisazioni sui dati presentati.
 
-deriva cellule staminali embrionali, svolge un progetto di ricerca volto a
-migliorare il processo di derivazione o un progetto di ricerca con cellule staminali
-embrionali oppure importa cellule staminali embrionali è tenuto a fornire all’Ufficio
-federale i seguenti dati:
-a.
+# Sezione 12: Emolumenti
 
-la descrizione del progetto di ricerca nel cui ambito sono derivate o utilizzate
-le cellule staminali, specificando:
-1. il titolo del progetto,
-2. lo scopo del progetto,
-3. il nome e l’indirizzo della direzione di progetto,
-4. la data d’inizio e la durata prevista del progetto;
+###### Art. 30 Calcolo degli emolumenti
 
-b.
+<sup>1</sup> Gli emolumenti sono calcolati secondo le aliquote previste nell’articolo 31. Nei limiti delle aliquote, gli emolumenti sono stabiliti in base al tempo impiegato e in considerazione delle conoscenze tecniche necessarie.
 
-la caratterizzazione delle cellule staminali embrionali derivate o utilizzate
-nell’ambito del progetto, nonché delle linee di cellule staminali utilizzate; per
-linee di cellule staminali si intendono le cellule pluripotenti prelevate da
-cellule di un embrione precoce che possono essere coltivate e moltiplicate in
-vitro per generazioni e sono caratterizzate da un genotipo e un fenotipo stabili.
+<sup>2</sup> Per le prestazioni non esplicitamente menzionate nell’articolo 31, l’importo degli emolumenti è calcolato in base al tempo impiegato. La tariffa oraria varia dai 90 ai 200 franchi a seconda delle conoscenze tecniche necessarie e della classe di funzione del personale esecutivo.
 
-2 L’Ufficio federale iscrive nel registro i dati richiesti secondo il capoverso 1 lettera a
-
-in caso di rilascio dell’autorizzazione conformemente agli articoli 5, 8 o 13 o di
-notifica conformemente all’articolo 20.
-3 Pubblica nel registro i riassunti conformemente all’articolo 25 capoversi 3 lettera c e
-
-4.
-4 Può esigere precisazioni sui dati presentati.
-
-10
-
-810.311
-
-Ricerca sulle cellule staminali - O
-
-Sezione 12: Emolumenti
-Art. 30
-
-Calcolo degli emolumenti
-
-1 Gli emolumenti sono calcolati secondo le aliquote previste nell’articolo 31. Nei
-
-limiti delle aliquote, gli emolumenti sono stabiliti in base al tempo impiegato e in
-considerazione delle conoscenze tecniche necessarie.
-2 Per le prestazioni non esplicitamente menzionate nell’articolo 31, l’importo degli
-
-emolumenti è calcolato in base al tempo impiegato. La tariffa oraria varia dai 90 ai
-200 franchi a seconda delle conoscenze tecniche necessarie e della classe di funzione
-del personale esecutivo.
-Art. 31
-
-Aliquote degli emolumenti
+###### Art. 31 Aliquote degli emolumenti
 
 L’Ufficio federale riscuote segnatamente i seguenti emolumenti:
 
-in franchi
+|  |  |  | in franchi |
+|---|---|---|---|
+|  | a.[^3] | autorizzazione per la derivazione di cellule staminali <br>embrionali da embrioni soprannumerari: rilascio, rinnovo, sospensione, revoca | <br><br>500–10 000 |
+|  | b.[^4] | autorizzazione per un progetto di ricerca volto a migliorare <br>il processo di derivazione: rilascio, rinnovo, sospensione, revoca | <br><br>500–10 000 |
+|  | c.[^5] | autorizzazione per la conservazione di embrioni soprannumerari: rilascio, rinnovo, sospensione, revoca | <br>250– 5 000 |
+|  | d.[^6] | autorizzazione per l’importazione o l’esportazione di cellule staminali embrionali: rilascio, rinnovo, sospensione, revoca | <br>500–10 000 |
+|  | e. | ispezione (senza preparazione né rapporto) per giorno | 1 000–20 000 |
+|  | f. | attestazioni, rapporti | 200– 2 000 |
 
-a.
-
-autorizzazione per la derivazione di cellule staminali
-embrionali da embrioni soprannumerari: rilascio, rinnovo,
-sospensione, revoca
-
-b.
-
-autorizzazione per un progetto di ricerca volto a migliorare il
-processo di derivazione: rilascio, rinnovo,
-sospensione, revoca
-1 000–10 000
-
-c.
-
-autorizzazione per la conservazione di embrioni
-soprannumerari: rilascio, rinnovo, sospensione, revoca
-
-d.
-
-1 000–10 000
-
-500– 5 000
-
-autorizzazione per l’importazione o l’esportazione di cellule
-staminali embrionali: rilascio, rinnovo, sospensione, revoca
-
-1 000–10 000
-
-e.
-
-ispezione (senza preparazione né rapporto) per giorno
-
-1 000–20 000
-
-f.
-
-attestazioni, rapporti
-
-Art. 32
-
-200– 2 000
-
-Supplemento
+###### Art. 32 Supplemento
 
 L’Ufficio federale può riscuotere un supplemento fino al 50 per cento degli emolumenti se:
-a.
 
-su domanda, la prestazione è fornita con urgenza o al di fuori del normale
-orario lavorativo;
+- a. su domanda, la prestazione è fornita con urgenza o al di fuori del normale orario lavorativo;
+- b. la prestazione è di portata eccezionale o comporta difficoltà particolari.
 
-b.
-
-la prestazione è di portata eccezionale o comporta difficoltà particolari.
-
-Art. 33
-
-Spese
+###### Art. 33 Spese
 
 Oltre agli emolumenti, sono fatturate le spese per le singole prestazioni, segnatamente:
-a.
 
-gli onorari per i membri delle Commissioni, i periti e gli incaricati;
+- a. gli onorari per i membri delle Commissioni, i periti e gli incaricati;
+- b. le spese per l’assunzione di prove, le analisi scientifiche, gli esami particolari o la ricerca di documenti;
+- c. le spese di viaggio e di trasporto;
+- d. le spese per analisi in laboratori propri o di terzi;
+- e. le spese per lavori che l’Ufficio federale affida a terzi.
 
-b.
+# Sezione 13: Moduli
 
-le spese per l’assunzione di prove, le analisi scientifiche, gli esami particolari
-o la ricerca di documenti;
-11
+###### Art. 34
 
-810.311
-
-Medicina e dignità umana
-
-c.
-
-le spese di viaggio e di trasporto;
-
-d.
-
-le spese per analisi in laboratori propri o di terzi;
-
-e.
-
-le spese per lavori che l’Ufficio federale affida a terzi.
-
-Sezione 13: Moduli
-Art. 34
 L’Ufficio federale può prescrivere l’impiego di moduli per:
-a.
 
-la procedura di autorizzazione secondo gli articoli 5, 8, 11, 13 e 15;
+- a. la procedura di autorizzazione secondo gli articoli 5, 8, 11, 13 e 15;
+- b. adempiere l’obbligo di notifica e di rapporto secondo gli articoli 20, 23 e 24;
+- c. la rilevazione dei dati nell’ambito del registro pubblico.
 
-b.
+# Sezione 14: Entrata in vigore
 
-adempiere l’obbligo di notifica e di rapporto secondo gli articoli 20, 23 e 24;
+###### Art. 35
 
-c.
-
-la rilevazione dei dati nell’ambito del registro pubblico.
-
-Sezione 14: Entrata in vigore
-Art. 35
 La presente ordinanza entra in vigore il 1° marzo 2005.
 
-12
+[^1]: RS 810.31
+[^2]: RS 232.14
+[^3]: Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1201).
+[^4]: Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1201).
+[^5]: Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1201).
+[^6]: Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1201).
