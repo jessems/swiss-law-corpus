@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20120301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20120301-fr-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20120401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 9 janvier 2012 (Etat le 1er mars 2012)
+du 9 janvier 2012 (Etat le 1er avril 2012)
 
 Le Département fédéral des finances (DFF),
 vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011
@@ -131,7 +131,7 @@ Sigle
 Différence
 de prix
 Suisse – UE
-fr./100 kg5
+fr./100 kg
 
 Différence
 de prix
@@ -150,13 +150,13 @@ MMP
 VMP
 BUT
 
-131.35
-249.15
-575.05
+140.15
+268.75
+628.75
 
-132.20
-285.95
-668.85
+132.15
+271.30
+675.25
 
 0.00
 0.00
@@ -164,9 +164,9 @@ BUT
 
 eUE  cUE  d 
 
-131.35
-249.15
-575.05
+140.15
+268.75
+628.75
 
 e monde  c monde  d 
 Somme
@@ -175,36 +175,15 @@ Suisse – autres pays et
 aide intérieure
 fr./100 kg
 
-132.20
-285.95
-668.85
+132.15
+271.30
+675.25
 
 3. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
-
-3
-4
-5
-
-2
-
-Mise à jour selon le ch. I de l’O du DFF du 14 fév. 2012, en vigueur depuis le
-1er mars 2012 (RO 2012 789).
-RS 632.10 annexe
-Les différences de prix Suisse – UE correspondent aux différences de prix pour la poudre
-de lait écrémé, la poudre de lait entier et le beurre reprises dans le prot. no 2 du
-22 juillet 1972 concernant certains produits agricoles transformés (RS 0.632.401.2).
-
-632.111.723.1
-
-Taux des contributions à l’exportation de produits agricoles de base
-
 Exportations vers les Etats membres de l’UE
 
 Taux graisse du lait UE 
-
-Taux en fr.
-par 100 kg
 
 MMP
 MMP
@@ -217,6 +196,11 @@ aVMP  b MMP  a MMP  b VMP
 
 Taux protéine du lait UE 
 
+3
+4
+
+2
+
 MMP
 MMP
 e VMP
@@ -226,15 +210,26 @@ UE  a
 
 b VMP  a MMP  b MMP  a VMP
 
+Taux en fr.
+par 100 kg
+
 =
 
-594.80
+646.00
 
 =
 
-378.00
+403.20
 
-Autres exportations6
+Mise à jour selon les ch. I des O du DFF du 14 fév. 2012 (RO 2012 789), et du 10 avril
+2012, en vigueur avec effet rétroactif le 1er avril 2012 (RO 2012 1813).
+RS 632.10 annexe
+
+632.111.723.1
+
+Taux des contributions à l’exportation de produits agricoles de base
+
+Autres exportations5
 
 Taux en fr.
 par 100 kg
@@ -263,11 +258,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-735.40
+678.60
 
 =
 
-379.00
+379.50
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -298,13 +293,13 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-698.00
+763.30
 
 =
 
-270.70
+281.10
 
-Autres exportations7
+Autres exportations6
 
 Taux graisse du lait monde 
 
@@ -318,9 +313,6 @@ monde  b
 
 Taux protéine du lait monde 
 
-6
-7
-
 a BUT  b VMP  a VMP  b BUT
 BUT
 BUT
@@ -332,11 +324,20 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-812.00
+820.60
 
 =
 
-299.30
+231.70
+
+5. Les taux des contributions à l’exportation calculés sont réduits du montant des
+aides intérieures et réduits de 25 %.
+6. En dérogation aux ch. 3 à 5, les taux suivants sont valables pour les matières de
+base du lait ci-après, pour autant que le produit agricole transformé présente une
+teneur en eau de plus de 60 % en poids et soit exporté vers un Etat membre de l’UE:
+
+5
+6
 
 Sous réserve de l’art. 2, al. 2.
 Sous réserve de l’art. 2, al. 2.
@@ -347,11 +348,6 @@ Sous réserve de l’art. 2, al. 2.
 
 Tarif douanier suisse
 
-5. Les taux des contributions à l’exportation calculés sont réduits du montant des
-aides intérieures.
-6. En dérogation aux ch. 3 à 5, les taux suivants sont valables pour les matières de
-base du lait ci-après, pour autant que le produit agricole transformé présente une
-teneur en eau de plus de 60 % en poids et soit exporté vers un Etat membre de l’UE:
 Numéro du tarif
 des douanes
 
@@ -366,19 +362,20 @@ fabrication de glaces comestibles
 Crème fraîche, sauf celle pour la
 fabrication de glaces comestibles
 
-21 fr. par 100 kg de matière de base
+15 fr. 80 par 100 kg de matière de
+base
+Réduction de 15 % des taux selon
+ch. 3 à 5
 
 ex 0401. 5020
 
 B
 
-Réduction de 15 % des taux selon
-ch. 3 à 5
-
 Taux des contributions à l’exportation pour les matières
 de base autres que celles du lait
 
-Les taux des contributions à l’exportation pour les produits agricoles de base suivants s’élèvent à:
+Les taux des contributions à l’exportation pour les produits agricoles de base
+suivants s’élèvent à:
 Numéro du tarif des douanes
 
 1101. 0043
@@ -408,33 +405,32 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-42.50a
-42.50a
-42.50a
-42.50a
-42.50a
-42.50a
-42.50a
-42.50a
-28.80c
+37.00a
+37.00a
+37.00a
+37.00a
+37.00a
+37.00a
+37.00a
+37.00a
+21.60c
 
-49.25b
-49.25b
-49.25b
-49.25b
-49.25b
-49.25b
-49.25b
-49.25b
-28.80c
+34.80b
+34.80b
+34.80b
+34.80b
+34.80b
+34.80b
+34.80b
+34.80b
+21.60c
 
-Le taux des contributions à l’exportation se calcule sur la base
-de la différence de prix Suisse – UE pour la farine de blé tendre
-reprise dans le prot. no 2 du 22 juillet 1972 concernant certains
-produits agricoles transformés (RS 0.632.401.2).
-Le taux des contributions à l’exportation se calcule sur la base
-de la différence de prix Suisse – Marché mondial pour la farine
-de blé tendre.
+Le taux des contributions à l’exportation se calcule sur la base de la
+différence de prix Suisse – UE pour la farine de blé tendre. Il est
+réduit de 25 %.
+Le taux des contributions à l’exportation se calcule sur la base de la
+différence de prix Suisse – Marché mondial pour la farine de blé
+tendre. Il est réduit de 25 %.
 Le taux des contributions à l’exportation correspond au droit de
-douane perçu sur les germes de froment (blé) pour dégraissage
-partiel pour l’alimentation humaine.
+douane perçu sur les germes de froment (blé) pour dégraissage partiel
+pour l’alimentation humaine. Il est réduit de 25 %.
