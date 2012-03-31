@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "813.111"
 title: "Gesetz über die Einführung des Bundesgesetzes über Arzneimittel und Medizinprodukte"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/78474/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/78478/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15749"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ format: "pdf"
 Gesetz über die Einführung des
 Bundesgesetzes über Arzneimittel und
 Medizinprodukte (Heilmittelgesetz)
-Vom 10. September 2003 (Stand 1. Januar 2008)
+Vom 10. September 2003 (Stand 1. April 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 71 und 100 der Verfassung des Kantons Solothurn vom
-8. Juni 19861) sowie auf das Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 2000 2)
+8. Juni 19861) sowie auf das Bundesgesetz über Arzneimittel und Medizinprodukte (Heilmittelgesetz) vom 15. Dezember 20002)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates
 vom1. Juli 2003 (RRB Nr. 2003/1274 )
 beschliesst:
@@ -35,7 +35,6 @@ Das Heilmittelwesen steht unter der Aufsicht des zuständigen Departementes. Es 
 diese Aufgaben nicht ausdrücklich anderen Behörden oder Organen übertragen sind.
 § 3
 Erteilung der Bewilligung
-1
 Die Bewilligung wird erteilt, wenn:
 a)
 der Gesuchsteller oder die Gesuchstellerin handlungsfähig ist;
@@ -45,13 +44,17 @@ c)
 die fachlichen Voraussetzungen für die Betriebsführung erfüllt sind.
 2
 Die Bewilligung wird verweigert, wenn ein Entzugsgrund gemäss § 4 vorliegt.
+1
+
 § 4
 Entzug der Bewilligung
-1
 Die Bewilligung wird entzogen:
 a)
 wenn die Voraussetzungen für die Erteilung der Bewilligung nicht
 mehr erfüllt sind;
+
+1
+
 1)
 2)
 
@@ -72,7 +75,6 @@ Der Entzug kann auf bestimmte Zeit oder dauernd erfolgen.
 In leichteren Fällen kann eine Verwarnung mit Androhung des Bewilligungsentzugs ausgesprochen werden.
 § 5
 Kontrolle
-1
 Es werden periodisch Betriebskontrollen durchgeführt.
 2
 Die kantonalen Kontrollorgane haben jederzeit Zutritt zu den bewilligungspflichtigen Betrieben. Sie können die zur Kontrolle notwendigen
@@ -80,10 +82,13 @@ Massnahmen ergreifen.
 3
 Das Departement kann Kontrollen besonderen Fachstellen übertragen
 oder Fachleute beiziehen.
+1
+
 § 6
 Proben
-1
 Die Kontrollorgane können entschädigungslos Proben entnehmen. Erweist sich die Probe als nicht vorschriftsgemäss, sind die Untersuchungskosten der fachtechnisch verantwortlichen Person aufzuerlegen.
+
+1
 
 2. Abgabe von Arzneimitteln
 2.1. Detailhandelsbewilligung (Art. 30 HMG)
@@ -96,17 +101,19 @@ Wer Arzneimittel in Apotheken, Drogerien und andern Detailhandelsgeschäften abg
 (Detailhandelsbewilligung).
 § 8
 2. Verkaufsverbot
-1
 Hausierer und Hausiererinnen, Reisende im Kleinhandel, Marktfahrer und
 Marktfahrerinnen sowie Strassenverkäufer und Strassenverkäuferinnen
 dürfen keine Arzneimittel abgeben.
 2
 Zur Selbstbedienung und in Automaten sind nur freiverkäufliche Arzneimittel zugelassen.
+1
+
 § 9
 3. Verantwortung
 1
 Die fachtechnisch verantwortliche Person eines Heilmittelbetriebes ist für
-die einwandfreie Zusammensetzung und Beschaffenheit der Heilmittel sowie für deren vorschriftsgemässe Herstellung und den Vertrieb verantwortlich, soweit der Betrieb daran beteiligt ist.
+die einwandfreie Zusammensetzung und Beschaffenheit der Heilmittel
+sowie für deren vorschriftsgemässe Herstellung und den Vertrieb verantwortlich, soweit der Betrieb daran beteiligt ist.
 2
 Das Departement kann Weisungen über die Präsenz der fachtechnisch
 verantwortlichen Person im Betrieb erlassen.
@@ -124,18 +131,20 @@ Das Departement kann Weisungen betreffend Einrichtungen, Ausrüstung
 und Lagerung erlassen.
 § 11
 5. Dokumentation
-1
 In den Betrieben müssen die einschlägigen Gesetze, Verordnungen und
 sonstigen Erlasse vorhanden sein.
 2
 Ausgenommen sind Spezialgeschäfte und Betriebe, in denen nur freiverkäufliche Heilmittel abgegeben werden. Weitere Ausnahmen können vom
 Departement bewilligt werden.
+1
+
 § 12
 6. Abgabebeschränkung
-1
 Bei begründetem Verdacht eines Missbrauches ist die Abgabe von Heilmitteln zu verweigern und dem Kantonsapotheker oder der Kantonsapothekerin Meldung zu erstatten.
 2
 Das Departement kann den Bezug von Arzneimitteln für Personen sperren, die solche missbrauchen.
+1
+
 § 13
 
 II. Besondere Bestimmungen
@@ -172,41 +181,58 @@ gewährleistet ist.
 813.111
 § 17
 b) Rezeptmissbrauch
-1
 Rezepte mit Verdacht auf Fälschung sind dem Kantonsapotheker oder
-der Kantonsapothekerin zur Einleitung der erforderlichen Massnahmen zuzustellen.
+der Kantonsapothekerin zur Einleitung der erforderlichen Massnahmen
+zuzustellen.
+
+1
+
 § 18
 c) Besondere Leistungen
-1
 Die Apotheken können vom Departement ermächtigt werden, präventivmedizinische Leistungen zu erbringen.
+1
+
 § 19
 
 2. Private Apotheken
 a) Begriff
 1
 Als private Apotheken gelten die Apotheken der selbstdispensierenden
-Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen, Tierärzte und Tierärztinnen. Dafür wird vom Departement eine separate Betriebsbewilligung
-ausgestellt.
+Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen sowie Tierärzte und
+Tierärztinnen.*
 2
-Keine separate Betriebsbewilligung ist notwendig, wenn nur die unmittelbare Anwendung von Medikamenten am Patienten oder an der Patientin sowie die Abgabe in Notfällen praktiziert wird.
+…*
 § 20
 b) Abgabebefugnis
+Wer eine private Apotheke führen will, benötigt eine Bewilligung des
+Departements. Die Bewilligung wird erteilt, wenn Ärzte und Ärztinnen,
+Zahnärzte und Zahnärztinnen sowie Tierärzte und Tierärztinnen über eine
+Berufsausübungsbewilligung verfügen und die fachgerechte Lagerung,
+Überwachung und Abgabe der Arzneimittel gewährleistet sind.*
+2
+Keine separate Bewilligung ist notwendig, wenn nur die unmittelbare
+Anwendung von Medikamenten am Patienten oder an der Patientin sowie
+die Abgabe in Notfällen praktiziert wird.*
+3
+Die Bewilligung wird entzogen, wenn für die fachgerechte Lagerung,
+Überwachung und Abgabe der Arzneimittel keine Gewähr mehr besteht.*
 1
-Die vom Departement erteilte Berufsausübungsbewilligung für Ärzte und
-Ärztinnen, Zahnärzte und Zahnärztinnen sowie Tierärzte und Tierärztinnen berechtigt zur Führung einer privaten Apotheke.
+
 § 21
 c) Wahlfreiheit
-1
 Die selbstdispensierenden Medizinalpersonen haben die Patienten und
-Patientinnen darauf hinzuweisen, dass die Medikamente von ihrer Privatapotheke, von einer öffentlichen Apotheke freier Wahl oder von einer
-Versandapotheke bezogen werden können.
+Patientinnen darauf hinzuweisen, dass die Medikamente von ihrer Privatapotheke, von einer öffentlichen Apotheke freier Wahl oder von einer Versandapotheke bezogen werden können.
+
+1
+
 § 22
 3. Spitalapotheken
-1
 Die Spitäler haben für ihre Apotheke eine Person mit einer Berufsausübungsbewilligung des Departementes als Apotheker oder Apothekerin zu
 bezeichnen.
 2
 Das Departement kann für Spitalapotheken von Fall zu Fall die erforderlichen Anordnungen treffen.
+1
+
 § 23
 
 4. Drogerien
@@ -218,9 +244,7 @@ durch eine Person mit einer Berufsausübungsbewilligung des Departementes als Dr
 4
 
 813.111
-
 2.2. Versandhandelsbewilligung (Art. 27 Abs. 4 HMG)
-
 § 24
 Voraussetzungen
 1
@@ -236,7 +260,8 @@ Gegenstand und Voraussetzungen
 Wer Arzneimittel nach Formula magistralis, nach Formula officinalis, nach
 eigener Formel, nach der Pharmakopöe oder nach einem anderen vom
 Schweizerischen Heilmittelinstitut (Institut) anerkannten Arzneibuch oder
-Formularium (Art. 9 Abs. 2 Bst. a, b und c HMG) herstellen will, hat eine Bewilligung des Departementes einzuholen.2)
+Formularium (Art. 9 Abs. 2 Bst. a, b und c HMG) herstellen will, hat eine
+Bewilligung des Departementes einzuholen.2)
 2
 Diese Bewilligung wird erteilt, wenn durch Inspektion festgestellt worden
 ist, dass die erforderlichen fachlichen und betrieblichen Voraussetzungen
@@ -249,7 +274,8 @@ Voraussetzungen
 1
 Das Departement erteilt Bewilligungen zur Lagerung von Blut oder Blutprodukten, wenn:
 a)
-die erforderlichen fachlichen und betrieblichen Voraussetzungen erfüllt sind;
+die erforderlichen fachlichen und betrieblichen Voraussetzungen
+erfüllt sind;
 b)
 ein geeignetes Qualitätssicherungssystem vorhanden ist.
 
@@ -288,12 +314,11 @@ beaufsichtigt die Vorräte verbotener Betäubungsmittel;
 d)
 sperrt den Bezug von Betäubungsmitteln;
 e)
-kontrolliert die dem Betäubungsmittelgesetz2) unterstehenden Personen, Firmen, Anstalten sowie Institute und verlangt periodisch die
+kontrolliert die dem Betäubungsmittelgesetz1) unterstehenden Personen, Firmen, Anstalten sowie Institute und verlangt periodisch die
 Belege für Lieferungen von Betäubungsmitteln;
 f)
 beschlagnahmt und vernichtet Betäubungsmittel.
 § 27ter* Behandlung mit Betäubungsmitteln
-1
 Ärzte und Ärztinnen dürfen betäubungsmittelabhängige Personen mit
 Betäubungsmitteln behandeln, damit die soziale Integration erleichtert
 wird.
@@ -308,32 +333,30 @@ Das Departement legt die Voraussetzungen und Bedingungen fest.
 5
 Wissenschaftlich begleitete Behandlungen können vom Kanton finanziell
 unterstützt werden.
-§ 27quater*
+1
 
-Bestandeskontrolle
-
+§ 27quater* Bestandeskontrolle
+1
 Selbstdispensierende Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen,
-Tierärzte und Tierärztinnen, Apotheker und Apothekerinnen, Krankenanstalten und wissenschaftliche Institute haben für jede einzelne Art von Betäubungsmitteln eine laufende Bestandeskontrolle zu führen.
+Tierärzte und Tierärztinnen, Apotheker und Apothekerinnen, Krankenanstalten und wissenschaftliche Institute haben für jede einzelne Art von
+Betäubungsmitteln eine laufende Bestandeskontrolle zu führen.
 2
-Tierärzte und Tierärztinnen haben dem Kantonstierarzt oder der Kantonstierärztin jährlich ihren Bestand an Betäubungsmitteln per 1. Januar
-zu melden und die Unterlagen (Kontrollblätter, Belege) einzureichen, die
+Tierärzte und Tierärztinnen haben dem Kantonstierarzt oder der Kantonstierärztin jährlich ihren Bestand an Betäubungsmitteln per 1. Januar zu
+melden und die Unterlagen (Kontrollblätter, Belege) einzureichen, die
 übrigen Medizinalpersonen und Institutionen gemäss Absatz 1 dem Kantonsapotheker oder der Kantonsapothekerin.
 3
 Betäubungsmittel müssen getrennt von allen anderen Waren unter Verschluss aufbewahrt werden. Die gelagerte Menge an Betäubungsmitteln
 muss angepasst an den aktuellen Bedarf möglichst klein gehalten werden.
 Der Kantonsapotheker oder die Kantonsapothekerin kann zusätzliche Weisungen erlassen.
-1
 
-2)
+1)
 
 6
 
 SR 812.121.
 
 813.111
-
 6. Übergangs- und Schlussbestimmungen
-
 § 28
 Strafbestimmungen
 1
@@ -351,17 +374,19 @@ Administrative Massnahmen im Sinne von § 4 dieses Gesetzes und § 64
 des Gesundheitsgesetzes bleiben vorbehalten.
 § 29
 Aufhebung bisherigen Rechts
-1
 Mit dem Inkrafttreten dieses Gesetzes treten alle damit im Widerspruch
 stehenden früheren Erlasse ausser Kraft.
 2
-Insbesondere wird die Verordnung über die Heilmittel vom 3. Juli 1978 1)
+Insbesondere wird die Verordnung über die Heilmittel vom 3. Juli 19781)
 aufgehoben.
+1
+
 § 30
 Übergangsbestimmungen (Art. 95 HMG)
 1
 Die vor Inkrafttreten dieses Gesetzes erteilten Bewilligungen bleiben bis
-zum Ablauf der Bewilligungsdauer oder spätestens bis fünf Jahre nach Inkrafttreten dieses Gesetzes gültig.
+zum Ablauf der Bewilligungsdauer oder spätestens bis fünf Jahre nach
+Inkrafttreten dieses Gesetzes gültig.
 2
 Den Drogerien ist die Abgabe nicht verschreibungspflichtiger Arzneimittel bis 1.1.2009 erlaubt.
 § 31
@@ -370,11 +395,13 @@ Vorschriften des Regierungsrates
 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes notwendigen
 Verordnungen.
 2
-Im Rahmen dieser Befugnisse kann er mit andern Kantonen sowie mit privaten Organisationen Vereinbarungen abschliessen.
+Im Rahmen dieser Befugnisse kann er mit andern Kantonen sowie mit
+privaten Organisationen Vereinbarungen abschliessen.
 § 32
 Inkrafttreten
-1
 Dieses Gesetz tritt auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft.
+1
+
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 Die Referendumsfrist ist am 27. Dezember 2003 unbenutzt abgelaufen.
 Inkrafttreten am 1. Januar 2004.
@@ -387,12 +414,17 @@ GS 87, 570 (BGS 813.11).
 7
 
 813.111
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 31.01.2007
 31.01.2007
 31.01.2007
 31.01.2007
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
 
 8
 
@@ -401,49 +433,93 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
 
 Element
 Titel 5bis
 § 27bis
 § 27ter
 § 27quater
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 20 Abs. 3
 
 Änderung
 eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
 
 GS Fundstelle
--
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
 
 813.111
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 20 Abs. 3
 Titel 5bis
 § 27bis
 § 27ter
 § 27quater
 
 Beschluss
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
 31.01.2007
 31.01.2007
 31.01.2007
 31.01.2007
 
 Inkrafttreten
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
 01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
 
 Änderung
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
 eingefügt
 
 GS Fundstelle
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
 -
 
 9
