@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "815.21"
 title: "Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/815.21/versions/3749/show_as_json"
+version: "2012-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/815.21/versions/3937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15417"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung zum Bundesgesetz über Lebensmittel und Gebrauchsgegenstände
 
 (kantonale Lebensmittelverordnung)
 
-Vom 30.08.1995 (Stand 01.01.2009)
+Vom 30.08.1995 (Stand 01.04.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -150,11 +150,11 @@ beschliesst:
 
 ###### § 18 Einsprache
 
-<sup>1</sup> Gegen Verfügungen über Massnahmen im Sinne des Lebensmittelgesetzes (Art. 28-30 LMG) kann innert 5 Tagen je nach Zuständigkeit bei der Kantonalen Lebensmittelkontrolle oder beim Kantonalen Veterinärdienst Einsprache erhoben werden.
+<sup>1</sup> Gegen die gestützt auf die Lebensmittelgesetzgebung ergangenen Verfügungen kann innert 5 Tagen je nach Zuständigkeit bei der Kantonalen Lebensmittelkontrolle oder beim Kantonalen Veterinärdienst Einsprache erhoben werden.\*
 
 ###### § 19 Beschwerde
 
-<sup>1</sup> Gegen Einspracheentscheide und gegen Verfügungen, gegen die eine Einsprache nach § 18 nicht zulässig ist, kann beim zuständigen Departement (§ 2) Beschwerde geführt werden.
+<sup>1</sup> Gegen Einspracheentscheide kann beim zuständigen Departement (§ 2) Beschwerde geführt werden.\*
 
 <sup>2</sup> Für Beschwerden gegen Verfügungen im Rahmen der Lebensmittelkontrolle (Art. 24 und 28-30 LMG) beträgt die Beschwerdefrist 10 Tage.
 
@@ -208,6 +208,8 @@ GS 93, 631
 | 05.12.2007 | 01.01.2009 | § 13 | totalrevidiert | - |
 | 05.12.2007 | 01.01.2009 | § 14 | totalrevidiert | - |
 | 05.12.2007 | 01.01.2009 | § 14<sup>bis</sup> | eingefügt | - |
+| 09.11.2011 | 01.04.2012 | § 18 Abs. 1 | geändert | GS 2011, 32 |
+| 09.11.2011 | 01.04.2012 | § 19 Abs. 1 | geändert | GS 2011, 32 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -223,6 +225,8 @@ GS 93, 631
 | § 13 | 05.12.2007 | 01.01.2009 | totalrevidiert | - |
 | § 14 | 05.12.2007 | 01.01.2009 | totalrevidiert | - |
 | § 14<sup>bis</sup> | 05.12.2007 | 01.01.2009 | eingefügt | - |
+| § 18 Abs. 1 | 09.11.2011 | 01.04.2012 | geändert | GS 2011, 32 |
+| § 19 Abs. 1 | 09.11.2011 | 01.04.2012 | geändert | GS 2011, 32 |
 
 [^1]: SR 817.0.
 [^2]: SR 817.0.
