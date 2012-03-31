@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "412.0.16"
 title: "Beschluss über das Schulgeld an den Schulen der Sekundarstufe 2"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/29327/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/29330/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6178"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Beschluss
 vom 27. Juni 1995
 
 über das Schulgeld an den Schulen der Sekundarstufe 2
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 67 und 68 des Gesetzes vom 11. April 1991 über
 den Mittelschulunterricht (MSG);
@@ -40,7 +39,9 @@ Auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten,
 
 beschliesst:
 Art. 1
+
 Geltungsbereich
+
 Dieser Beschluss gilt für folgende Schulen: die Kollegien St. Michael,
 Heilig Kreuz, Gambach und das Kollegium des Südens sowie die
 Fachmittelschule Freiburg.
@@ -50,18 +51,16 @@ Schulgeld
 a) Eltern mit Wohnsitz im Kanton
 Für die Schülerinnen und Schüler, die diese Schulen besuchen und deren
 Eltern im Kanton Freiburg wohnhaft sind, beträgt das Schulgeld 275
-Franken im Jahr.
-
+Franken im Jahr oder 1200 Franken für den Vorbereitungskurs auf die
+Ergänzungsprüfung für die Zulassung zu den universitären Hochschulen.
 1
 
 Schulen der Sekundarstufe 2, Schulgeld – B
 
-Art. 3
-
 412.0.16
 
+Art. 3
 b) Eltern mit Wohnsitz in einem Abkommenskanton
-
 Für Schülerinnen und Schüler, die diese Schulen im Rahmen des
 Regionalen Schulabkommens (RSA 2009) oder subsidiär im Rahmen der
 interkantonalen Vereinbarung über den Schulbesuch ausserhalb des
@@ -81,18 +80,16 @@ Schulgeld erhoben, das den im Regionalen Schulabkommen (RSA 2009)
 festgesetzten Kantonsbeiträgen entspricht.
 2…
 3 Schülerinnen und Schüler, die ihren Wohnsitz ausserhalb des Kantons
+
 haben, können nur aufgenommen werden, wenn dadurch keine Klasse
 eröffnet werden muss; vorbehalten sind kantonale Abkommen.
+
 Art. 5
-
 Begriff Wohnsitz
-
 Als Wohnsitz gilt der Wohnsitz der Eltern und nicht derjenige, den die
 Schülerin oder der Schüler allenfalls im Kanton für die Ausbildung wählt.
 Art. 6
-
 Indexierung
-
 Das Schulgeld wird jährlich im September dem Schweizerischen Index der
 Konsumentenpreise angepasst, sofern dieser um 5 % gestiegen ist. Als
 Referenzindex gilt derjenige vom September 2009.
@@ -112,12 +109,10 @@ Rechnung zu stellen.
 
 Schulen der Sekundarstufe 2, Schulgeld – B
 
-Art. 8a
-
 412.0.16
 
+Art. 8a
 Übergangsbestimmungen
-
 Für Schülerinnen und Schüler, die vor dem Schuljahr 2010/11 eine
 Ausbildung in einer der genannten Schulen begonnen haben, gilt der
 bisherige Artikel 4 Abs. 1.
@@ -125,12 +120,13 @@ Art. 9
 
 Aufhebung und Inkrafttreten
 
-1
-
 Der Beschluss vom 18. Januar 1993 über das Schulgeld an den
 Mittelschulen (SGF 412.0.16) wird aufgehoben.
+1
+
 2 Dieser Beschluss tritt am 1. September 1995 in Kraft.
 3 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+
 aufgenommen und im Sonderdruck herausgegeben.
 
 3
