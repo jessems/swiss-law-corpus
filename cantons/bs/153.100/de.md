@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.100"
 title: "Gesetz betreffend die Organisation des Regierungsrates und der Verwaltung des Kantons Basel-Stadt"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/11968/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/11969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3050"
 format: "pdf"
 ---
@@ -16,13 +16,13 @@ Organisationsgesetz
 Gesetz betreffend die Organisation des Regierungsrates und
 der Verwaltung des Kantons Basel-Stadt 1)
 (Organisationsgesetz, OG)
-Vom 22. April 1976 (Stand 1. Januar 2012)
+Vom 22. April 1976 (Stand 1. April 2012)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag seiner Kommission,
 erlässt folgendes Gesetz:
 
 1. Abschnitt: Regierungsrat
-1.A. Stellung, Aufgaben und Kompetenzen 2)
+(1.)A. Stellung, Aufgaben und Kompetenzen 2)
 § 1.
 
 Stellung
@@ -90,15 +90,15 @@ Der Regierungstätigkeit kommt vor allen anderen Obliegenheiten
 des Regierungsrates der Vorrang zu.
 3
 … 3)
-§ 3a. 4)
+§ 3a.
 
-Bericht zur strategischen Planung des Regierungsrates
+Bericht zur strategischen Planung des Regierungsrates 4)
 
 Der Regierungsrat legt dem Grossen Rat alle vier Jahre eine umfassende mittelfristige Planung vor sowie jährlich im Bericht zum Budget
 einen Bericht über die Schwerpunkte und die politischen Ziele pro
-Aufgaben- und Ressourcenfeld.
+Aufgabengebiet. 5)
 2
-Der Grosse Rat nimmt von der Planung Kenntnis.
+Der Grosse Rat nimmt von der Planung Kenntnis. 6)
 1
 
 § 4.
@@ -135,29 +135,33 @@ nicht nachgeordneten Behörden zur Erledigung übertragen werden
 können.
 1
 
+§ 3 Abs. 3 (beigefügt durch GRB vom 10. 1. 2001) aufgehoben durch GRB
+vom 20. 1. 2005 (wirksam seit 1. 7. 2005; Kommissionsbericht Nr. 9412).
+4)
+§ 3a Titel in der Fassung des GRB vom 7. 1. 2009 (wirksam seit 17. 5. 2009;
+Ratschlag Nr. 07.2054.01, Kommissionsbericht Nr. 07.2054.02).
+5)
+§ 3a Abs. 1 in der Fassung von Abschn. VI. Ziff. 2 des Finanzhaushaltgesetzes vom 14. 3. 2012 (wirksam seit 1. 4. 2012, SG 610.100; Geschäftsnr.
+11.1273).
+6)
+§ 3a Abs. 2 in der Fassung des GRB vom 7. 1. 2009 (wirksam seit 17. 5. 2009;
+Ratschlag Nr. 07.2054.01, Kommissionsbericht Nr. 07.2054.02).
+3)
+
+2
+
+Organisationsgesetz
+
 § 7.
+
+153.100
 
 Verwaltungsrechtspflege
 
 Der Regierungsrat entscheidet über Rekurse, soweit ihm deren Beurteilung aufgrund der gesetzlichen Bestimmungen über das Verwaltungsverfahren und die Verwaltungsgerichtsbarkeit zukommt.
 1
 
-3)
-
-4)
-
-2
-
-§ 3 Abs. 3 (beigefügt durch GRB vom 10. 1. 2001) aufgehoben durch GRB
-vom 20. 1. 2005 (wirksam seit 1. 7. 2005; Kommissionsbericht Nr. 9412).
-§ 3a samt Titel in der Fassung des GRB vom 7. 1. 2009 (wirksam seit 17. 5.
-2009; Ratschlag Nr. 07.2054.01, Kommissionsbericht Nr. 07.2054.02).
-
-Organisationsgesetz
-
-§ 8. 5)
-
-153.100
+§ 8. 7)
 
 Öffentlichkeitsarbeit
 
@@ -165,7 +169,7 @@ Der Regierungsrat sorgt für die Information der Öffentlichkeit im
 Sinne von § 20 des Informations- und Datenschutzgesetzes.
 1
 
-1.B. Regierungsdelegationen und Regierungspräsident
+(1.)B. Regierungsdelegationen und Regierungspräsident
 § 9.
 
 Delegationen
@@ -183,14 +187,14 @@ die übrigen Mitglieder des Regierungsrates durch Protokolle informiert.
 
 § 10.
 
-Regierungspräsidentin / Regierungspräsident 6)
+Regierungspräsidentin / Regierungspräsident 8)
 
 Der Regierungspräsident leitet die Tätigkeit des Regierungsrates.
 Er trägt massgeblich dazu bei, dass der Regierungsrat seine Aufgaben rechtzeitig erkennt, sachgerecht in Angriff nimmt und innert
 nützlicher Frist erledigt.
 3
 Die Regierungspräsidentin bzw. der Regierungspräsident steht dem
-Präsidialdepartement vor. 7)
+Präsidialdepartement vor. 9)
 1
 2
 
@@ -211,24 +215,17 @@ d)
 Interdepartementale Koordination,
 e)
 Zentrale Kontrollfunktionen,
-f)
-Koordination der Arbeit des Regierungsrates mit derjenigen
-des Grossen Rates,
-g)
-Koordination mit den Gemeinden,
-h)
-Vertretung des Regierungsrates nach aussen.
 1
 
 § 8 in der Fassung von § 52 Ziff. 2 des Informations- und Datenschutzgeset zes vom 9. 6. 2010 (wirksam seit 1. 1. 2012; Geschäftsnr. 08.0637).
 § 10 Titel in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009;
 Ratschlag Nr. 08.1209.01).
-7)
+9)
 § 10 Abs. 3 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
 2009; Ratschlag Nr. 08.1209.01).
-5)
+7)
 
-6)
+8)
 
 3
 
@@ -236,12 +233,19 @@ Ratschlag Nr. 08.1209.01).
 
 Regierung und Verwaltung / Verwaltungsgebühren
 
+f)
+
+Koordination der Arbeit des Regierungsrates mit derjenigen
+des Grossen Rates,
+g)
+Koordination mit den Gemeinden,
+h)
+Vertretung des Regierungsrates nach aussen.
+2
 Alle Mitglieder des Regierungsrates haben durch ihre Tätigkeit zur
 Entlastung des Regierungsratspräsidenten beizutragen und diesen bei
 der Wahrnehmung seiner Leitungsaufgabe tatkräftig zu unterstützen.
-2
-
-§ 12. 8)
+§ 12. 10)
 
 Stellvertretung der Regierungspräsidentin oder des Regierungspräsidenten
 
@@ -269,7 +273,7 @@ Entscheide gemäss lit. a sind dem Regierungsrat zur nachträglichen
 Genehmigung zu unterbreiten.
 1
 
-1.C. Geschäftsgang
+(1.)C. Geschäftsgang
 § 14.
 
 Sitzungen, Einberufung
@@ -289,7 +293,18 @@ Vorbereitung und Leitung der Sitzungen
 Die Sitzungen des Regierungsrates werden vom Regierungspräsidenten vorbereitet und geleitet.
 1
 
+10)
+
+4
+
+§ 12 samt Titel in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
+2009; Ratschlag Nr. 08.1209.01).
+
+Organisationsgesetz
+
 § 16.
+
+153.100
 
 Andere Teilnehmer der Sitzungen
 
@@ -300,18 +315,7 @@ Der Regierungsrat oder der Regierungspräsident kann im Einzelfall
 andere Sachkundige zu den Beratungen zuziehen.
 1
 
-8)
-
-4
-
-§ 12 samt Titel in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
-2009; Ratschlag Nr. 08.1209.01).
-
-Organisationsgesetz
-
 § 17.
-
-153.100
 
 Beschlussfähigkeit
 
@@ -343,7 +347,7 @@ kommt jedoch nur zustande, wenn wenigstens drei Mitglieder zustimmen.
 2
 Die Regierungspräsidentin resp. der Regierungspräsident nimmt an
 der Beschlussfassung teil; bei Abstimmungen gibt sie / er im Falle von
-Stimmengleichheit den Ausschlag. 9)
+Stimmengleichheit den Ausschlag. 11)
 3
 Für Wahlen ist in den ersten beiden Wahlgängen das absolute Mehr
 der Anwesenden erforderlich. Im dritten Wahlgang gilt das relative
@@ -357,27 +361,17 @@ Ein Beschluss kann nur rückgängig gemacht werden, wenn wenigstens vier Mitglie
 Protokoll
 
 Über die Sitzungen des Regierungsrates wird ein Protokoll geführt.
+2
 Jedes Mitglied des Regierungsrates hat das Recht, seine von einem
-Beschluss der Mehrheit abweichende Meinung zu Protokoll zu geben. 10)
+Beschluss der Mehrheit abweichende Meinung zu Protokoll zu geben. 12)
 3
 Das Protokoll steht den Mitgliedern des Grossen Rates zur Einsicht
 offen.
-4
-Über Geschäfte, für die der Regierungsrat Geheimhaltung beschliesst, wird bis zur vollständigen Erledigung ein besonderes Protokoll geführt, welches nur den Mitgliedern des Regierungsrates offensteht.
-1
-2
-
-§ 21.
-
-Unterzeichnung und Veröffentlichung der Beschlüsse
-
-Allgemeinverbindliche Verordnungen sowie wichtigere Beschlüsse
-und die Wahlen des Regierungsrates sind im Kantonsblatt zu veröffentlichen.
 1
 
-9)
+11)
 
-10)
+12)
 
 § 19 Abs. 2 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
 2009; Ratschlag Nr. 08.1209.01).
@@ -390,8 +384,18 @@ und die Wahlen des Regierungsrates sind im Kantonsblatt zu veröffentlichen.
 
 Regierung und Verwaltung / Verwaltungsgebühren
 
-Der Regierungsrat regelt die Unterzeichnung der von ihm ausgehenden Schriftstücke.
+Über Geschäfte, für die der Regierungsrat Geheimhaltung beschliesst, wird bis zur vollständigen Erledigung ein besonderes Protokoll geführt, welches nur den Mitgliedern des Regierungsrates offensteht.
+4
+
+§ 21.
+
+Unterzeichnung und Veröffentlichung der Beschlüsse
+
+Allgemeinverbindliche Verordnungen sowie wichtigere Beschlüsse
+und die Wahlen des Regierungsrates sind im Kantonsblatt zu veröffentlichen.
 2
+Der Regierungsrat regelt die Unterzeichnung der von ihm ausgehenden Schriftstücke.
+1
 
 § 22.
 
@@ -400,7 +404,7 @@ Geschäftsordnung
 Der Regierungsrat kann zur Regelung der Einzelheiten des Geschäftsganges eine interne Geschäftsordnung erlassen.
 1
 
-1.D. Verschiedene Bestimmungen
+(1.)D. Verschiedene Bestimmungen
 § 23.
 
 Zugehörigkeit zu den eidgenössischen Räten
@@ -421,42 +425,47 @@ Bei der Abstimmung über Rekurse gegen Departementsentscheide
 hat der betreffende Departementsvorsteher kein Stimmrecht.
 1
 
-§ 25. 11) Entlöhnung
+§ 25. 13)
+
+Entlöhnung
+
 Die Mitglieder des Regierungsrates unterstehen den Bestimmungen
 des Lohngesetzes und beziehen bei Beginn ihrer Tätigkeit einen Lohn
 in Lohnklasse 28, Stufe 12.
 1
 
-2. Abschnitt: Verwaltungseinheiten
-2.A. Departemente
-§ 26. 12) Grundsätze der Einteilung
-Die kantonale Verwaltung gliedert sich in das Präsidialdepartement
-und sechs weitere Departemente.
-2
-Die Verwaltungseinheiten der den Departementen unmittelbar folgenden Ebene werden, unabhängig von ihrer Benennung, in diesem
-Gesetz als Bereiche, Abteilungen und Stabsstellen bezeichnet.
-1
-
-11)
-
-12)
+13)
 
 6
 
 § 25 in der Fassung von § 32 des Lohngesetzes vom 18. 1. 1995 (wirksam seit
 1. 7. 1995).
-§ 26 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Rat schlag Nr. 08.1209.01).
 
 Organisationsgesetz
 
 153.100
 
+2. Abschnitt: Verwaltungseinheiten
+(2.)A. Departemente
+§ 26. 14)
+
+Grundsätze der Einteilung
+
+Die kantonale Verwaltung gliedert sich in das Präsidialdepartement
+und sechs weitere Departemente.
+2
+Die Verwaltungseinheiten der den Departementen unmittelbar folgenden Ebene werden, unabhängig von ihrer Benennung, in diesem
+Gesetz als Bereiche, Abteilungen und Stabsstellen bezeichnet.
+3
 Aus den Bereichen, Abteilungen und Stabsstellen werden die Departemente gebildet, wobei einerseits auf die Wahrung der Sachzusammenhänge und die Erleichterung der Arbeitsabläufe, anderseits
 auf eine möglichst gleichmässige Verteilung der Arbeitslast auf die
 Departementsvorstehenden zu achten ist.
-3
+1
 
-§ 27. 13) Zuteilung der Departemente
+§ 27. 15)
+
+Zuteilung der Departemente
+
 Die Regierungspräsidentin resp. der Regierungspräsident steht dem
 Präsidialdepartement vor. Der Regierungsrat teilt den übrigen Mitgliedern die Leitung eines Fachdepartements zu. Des Weiteren bezeichnet er für die Departementsvorstehenden ein Mitglied als Stellvertreterin bzw. Stellvertreter.
 1
@@ -469,19 +478,36 @@ Beschlüsse des Regierungsrates aufgrund der §§ 26 und 27 sind in
 angemessener Form, mindestens durch Veröffentlichung im Kantonsblatt, bekanntzumachen.
 1
 
-2.B. Organisation innerhalb der Departemente
+(2.)B. Organisation innerhalb der Departemente
 § 29.
 
-Gliederung der einzelnen Departemente, Zuteilung der Mitarbeiter
+Gliederung der einzelnen Departemente, Zuteilung der
+Mitarbeiter
 
-Die Gliederung der einzelnen Departemente in Bereiche, Abteilungen und Stabsstellen wird vom Regierungsrat bestimmt. 14)
+Die Gliederung der einzelnen Departemente in Bereiche, Abteilungen und Stabsstellen wird vom Regierungsrat bestimmt. 16)
 2
 Er bringt die diesbezüglichen Beschlüsse dem Grossen Rat zur
 Kenntnis.
-3
-Der Regierungsrat legt auch periodisch fest, welche Stellen und wie
-viele Mitarbeiter je Stelle den Bereichen, Abteilungen und Stabsstellen zur Erfüllung ihrer Aufgaben zur Verfügung stehen. 15)
 1
+
+§ 26 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Rat schlag Nr. 08.1209.01).
+§ 27 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Rat schlag Nr. 08.1209.01).
+16)
+§ 29 Abs. 1 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
+2009; Ratschlag Nr. 08.1209.01).
+14)
+
+15)
+
+7
+
+153.100
+
+Regierung und Verwaltung / Verwaltungsgebühren
+
+Der Regierungsrat legt auch periodisch fest, welche Stellen und wie
+viele Mitarbeiter je Stelle den Bereichen, Abteilungen und Stabsstellen zur Erfüllung ihrer Aufgaben zur Verfügung stehen. 17)
+3
 
 § 30.
 
@@ -499,62 +525,60 @@ Der Departementsvorsteher nimmt seine Aufgabe wahr, indem er
 insbesondere:
 a)
 periodisch Aufgaben und Ziele des Departementes festlegt;
-1
-
-§ 27 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009; Rat schlag Nr. 08.1209.01).
-§ 29 Abs. 1 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
-2009; Ratschlag Nr. 08.1209.01).
-15)
-§ 29 Abs. 3 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
-2009; Ratschlag Nr. 08.1209.01).
-13)
-
-14)
-
-7
-
-153.100
 b)
-c)
-d)
-e) 16)
-f) 17)
-g)
-h)
-
-i)
-k)
-
-§ 32.
-
-Regierung und Verwaltung / Verwaltungsgebühren
-
 die Planung und Budgetierung für das Departement sicherstellt und überwacht;
+c)
 die ihm obliegenden Entscheide trifft;
+d)
 den Regierungsrat laufend über alle wichtigen Vorgänge aus
 dem Bereich des Departementes informiert und die dem Regierungsrat zustehenden Entscheide vorbereitet;
-den Bereichen, Abteilungen und Stabsstellen des Departementes Ziele setzt und deren Erreichung kontrolliert;
-die Tätigkeit der Bereiche, Abteilungen und Stabsstellen des
+e) 18) den Bereichen, Abteilungen und Stabsstellen des Departementes Ziele setzt und deren Erreichung kontrolliert;
+f) 19) die Tätigkeit der Bereiche, Abteilungen und Stabsstellen des
 Departementes untereinander koordiniert;
+g)
 für die systematische Entwicklung und Förderung des Kaders
 des Departementes sorgt;
+h)
 die Organisation des Departementes periodisch auf ihre
 Zweckmässigkeit überprüft, sie veränderten Erfordernissen
 anpasst oder, falls die vorgesehenen Massnahmen in die Zuständigkeit des Regierungsrates fallen, diesem entsprechend
 Antrag stellt;
+i)
 dafür sorgt, dass der Regierungsrat jederzeit über die departementale Organisation orientiert ist;
+k)
 die Unterschriftsberechtigung innerhalb des Departementes
 ordnet.
-Linienorganisation 18)
+1
+
+§ 29 Abs. 3 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
+2009; Ratschlag Nr. 08.1209.01).
+§ 31 lit. e in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009;
+Ratschlag Nr. 08.1209.01).
+19)
+§ 31 lit. f in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009;
+Ratschlag Nr. 08.1209.01).
+17)
+
+18)
+
+8
+
+Organisationsgesetz
+
+§ 32.
+
+153.100
+
+Linienorganisation 20)
 
 Der Bereichs- oder Abteilungsleiter organisiert und leitet seinen Bereich bzw. seine Abteilung nach den Grundsätzen einer rechtmässigen, sachgerechten und rationellen Verwaltungsführung im Rahmen
-der vom Departementsvorsteher festgelegten Zielsetzungen. 19)
+der vom Departementsvorsteher festgelegten Zielsetzungen. 21)
 2
 Für die Wahrnehmung dieser Aufgabe gilt § 31 sinngemäss.
 3
 Dem Bereichs- oder Abteilungsleiter stehen alle Kompetenzen zu,
 die er für eine zweckmässige Erfüllung seiner Aufgabe benötigt und
-die nicht ausdrücklich einer oberen Behörde vorbehalten sind. 20)
+die nicht ausdrücklich einer oberen Behörde vorbehalten sind. 22)
 1
 
 § 33.
@@ -565,43 +589,20 @@ Stabsstellen beraten, unterstützen und entlasten den Departementsvorsteher, dem
 2
 Ausnahmsweise können ihnen auch andere Aufgaben übertragen
 werden.
-1
-
-§ 31 lit. e in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009;
-Ratschlag Nr. 08.1209.01).
-17)
-§ 31 lit. f in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009;
-Ratschlag Nr. 08.1209.01).
-18)
-§ 32 Titel in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009,
-Ratschlag Nr. 08.1209.01).
-19)
-§ 32 Abs. 1 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
-2009; Ratschlag Nr. 08.1209.01).
-20)
-§ 32 Abs. 3 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
-2009; Ratschlag Nr. 08.1209.01).
-16)
-
-8
-
-Organisationsgesetz
-
-153.100
-
+3
 Der Leiter einer Stabsstelle nimmt für diese sinngemäss die gleichen
 Organisations- und Leitungsaufgaben wahr wie ein Bereichs- oder
-Abteilungsleiter. 21)
-3
+Abteilungsleiter. 23)
+1
 
 § 34.
 
-Kommissionen 22)
+Kommissionen 24)
 
 Der Regierungsrat kann den Departementsvorstehern sowie den
 Leitern der Bereiche, Abteilungen und Stabsstellen Kommissionen
 beigeben, sofern das zwingende Bedürfnis besteht, Sachverständige
-oder Vertreter bestimmter Bevölkerungsgruppen an der Wahrnehmung einzelner Aufgaben der Öffentlichen Dienste zu beteiligen. 23)
+oder Vertreter bestimmter Bevölkerungsgruppen an der Wahrnehmung einzelner Aufgaben der Öffentlichen Dienste zu beteiligen. 25)
 2
 Vorbehältlich abweichender Vorschriften kommt den Kommissionen lediglich beratende Funktion zu.
 3
@@ -612,6 +613,31 @@ Vor Ablauf der Amtsdauer einer Kommission hat das zuständige
 Wahlorgan zu prüfen, ob sich eine Neubestellung der Kommission
 rechtfertigt, auch wenn diese durch Gesetz oder Verordnung vorgesehen ist. Verneint es diese Frage, hat eine Wahl zu unterbleiben.
 1
+
+§ 32 Titel in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1. 2009,
+Ratschlag Nr. 08.1209.01).
+§ 32 Abs. 1 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
+2009; Ratschlag Nr. 08.1209.01).
+22)
+§ 32 Abs. 3 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
+2009; Ratschlag Nr. 08.1209.01).
+23)
+§ 33 Abs. 3 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
+2009; Ratschlag Nr. 08.1209.01).
+24)
+§ 34: Bezüglich der Ausrichtung von Sitzungsgeldern vgl. Weisung betreffend Ausrichtung von Sitzungsgeldern vom 5. 2. 2002 (SG 153.115).
+25)
+§ 34 Abs. 1 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
+2009; Ratschlag Nr. 08.1209.01).
+20)
+
+21)
+
+9
+
+153.100
+
+Regierung und Verwaltung / Verwaltungsgebühren
 
 3. Abschnitt: Zusammenarbeit innerhalb der Öffentlichen Dienste
 § 35.
@@ -639,34 +665,17 @@ werden, die nicht den Öffentlichen Diensten angehören.
 
 § 37.
 
-Förderung der interdepartementalen Koordination durch den
-Regierungspräsidenten
+Förderung der interdepartementalen Koordination durch
+den Regierungspräsidenten
 
 Der Regierungspräsident überwacht und fördert die interdepartementale Koordination und gibt die erforderlichen Weisungen.
-1
-
-§ 33 Abs. 3 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
-2009; Ratschlag Nr. 08.1209.01).
-§ 34: Bezüglich der Ausrichtung von Sitzungsgeldern vgl. Weisung betreffend Ausrichtung von Sitzungsgeldern vom 5. 2. 2002 (SG 153.115).
-23)
-§ 34 Abs. 1 in der Fassung des GRB vom 10. 12. 2008 (wirksam seit 1. 1.
-2009; Ratschlag Nr. 08.1209.01).
-21)
-
-22)
-
-9
-
-153.100
-
-Regierung und Verwaltung / Verwaltungsgebühren
-
+2
 Ist ein beteiligter Departementsvorsteher mit den Weisungen des
 Regierungspräsidenten nicht einverstanden, so führt dieser unverzüglich den Entscheid des Regierungsrates herbei.
-2
+1
 
 4. Abschnitt: Verfügung und Rekurs
-4.A. Verfügungen allgemein
+(4.)A. Verfügungen allgemein
 § 38.
 
 Verfügungsbefugnis und Verfahren
@@ -680,7 +689,16 @@ Verwaltungsverfahren zu genügen, insbesondere die Grundsätze der
 Akteneinsicht und des rechtlichen Gehörs zu gewährleisten.
 1
 
-§ 38a. 24) Verfügung über Realakte
+10
+
+Organisationsgesetz
+
+§ 38a. 26)
+
+153.100
+
+Verfügung über Realakte
+
 Wer ein schutzwürdiges Interesse hat, kann von der Behörde, die für
 Handlungen zuständig ist, welche sich auf öffentliches Recht des
 Kantons stützen und Rechte und Pflichten berühren, verlangen, dass
@@ -716,18 +734,7 @@ im Sinne des Bundesgesetzes über Schuldbetreibung und Konkurs
 gleichgestellt.
 1
 
-24)
-
-§ 38a eingefügt durch Abschn. II Ziff. 1 des GRB vom 14. 10. 2009 (wirksam
-seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
-
-10
-
-Organisationsgesetz
-
-153.100
-
-4.B. Anfechtung von Verfügungen
+(4.)B. Anfechtung von Verfügungen
 § 41.
 
 Grundsatz der Anfechtbarkeit, Rekursinstanzen
@@ -745,19 +752,32 @@ auch Rekurse gegen Verfügungen der vom Grossen Rat oder vom
 Regierungsrat gewählten Kommissionen.
 1
 
-§ 42. 25) Überweisung an das Verwaltungsgericht
+26)
+
+§ 38a eingefügt durch Abschn. II Ziff. 1 des GRB vom 14. 10. 2009 (wirksam
+seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
+
+11
+
+153.100
+§ 42. 27)
+
+Regierung und Verwaltung / Verwaltungsgebühren
+
+Überweisung an das Verwaltungsgericht
+
 Ist der Regierungsrat Rekursinstanz, so können er oder das von ihm
 mit der Behandlung des Rekurses beauftragte Departement den Rekurs innert 30 Tagen seit Eingang der Rekursbegründung, unter Mitteilung an den Rekurrenten, dem Verwaltungsgericht zum Entscheid
 überweisen, falls dieses sachlich zuständig ist.
 1
 
-4.C. Verwaltungsinternes Rekursverfahren
+(4.)C. Verwaltungsinternes Rekursverfahren
 § 43.
 
 Vorbehalt des Gesetzes über die Verwaltungsrechtspflege
 
 Die nachstehenden Bestimmungen regeln das verwaltungsinterne
-Rekursverfahren; für Rekurse an das Verwaltungsgericht gilt das Gesetz über die Verwaltungsrechtspflege 26).
+Rekursverfahren; für Rekurse an das Verwaltungsgericht gilt das Gesetz über die Verwaltungsrechtspflege 28).
 1
 
 § 44.
@@ -773,21 +793,8 @@ Verfügungen, die nach § 41 Abs. 3 an den Regierungsrat weiterziehbar sind, kö
 einer durch besondere Vorschrift hiezu ermächtigten Verwaltungseinheit angefochten werden.
 1
 
-25)
-
-26)
-
-§ 42 in der Fassung von Abschn. II des GRB vom 20. 11. 1996 (Änderung
-des Verwaltungsrechtspflegegesetzes, wirksam seit 1. 2. 1997).
-§ 43: Jetziger Titel: Gesetz über die Verfassungs- und Verwaltungsrechtspflege (VRPG).
-
-11
-
-153.100
 § 45.
 1
-
-Regierung und Verwaltung / Verwaltungsgebühren
 
 Rekursgründe
 
@@ -813,7 +820,21 @@ hat.
 Auf begründetes Gesuch hin kann die Frist zur Einreichung der Rekursbegründung verlängert werden.
 1
 
+27)
+
+28)
+
+§ 42 in der Fassung von Abschn. II des GRB vom 20. 11. 1996 (Änderung
+des Verwaltungsrechtspflegegesetzes, wirksam seit 1. 2. 1997).
+§ 43: Jetziger Titel: Gesetz über die Verfassungs- und Verwaltungsrechtspflege (VRPG).
+
+12
+
+Organisationsgesetz
+
 § 47.
+
+153.100
 
 Aufschiebende Wirkung
 
@@ -852,13 +873,7 @@ Der Rekursentscheid ist schriftlich zu erlassen, ausdrücklich als solcher zu be
 versehen und den Parteien und der Vorinstanz zu eröffnen.
 1
 
-12
-
-Organisationsgesetz
-
-153.100
-
-4.D. Verschiedene Bestimmungen
+(4.)D. Verschiedene Bestimmungen
 § 50.
 
 Rekurs wegen Rechtsverweigerung oder Rechtsverzögerung
@@ -879,7 +894,12 @@ Jedermann kann Tatsachen, die ein Einschreiten gegen eine Behörde erforderlich 
 Diese gibt dem Anzeiger Auskunft über die Erledigung seiner Anzeige.
 1
 
+13
+
+153.100
 § 52.
+
+Regierung und Verwaltung / Verwaltungsgebühren
 
 Fristwahrung bei Eingaben an kantonale Verwaltungsbehörden
 
@@ -892,7 +912,7 @@ von dieser jedoch nicht mehr innert der Frist an die zuständige kantonale Verwa
 Schlussbestimmungen
 § 53.
 
-Änderung anderer Gesetze 27)
+Änderung anderer Gesetze 29)
 
 § 54.
 
@@ -908,62 +928,62 @@ dem Verordnungswege festzusetzen.
 
 Aufhebung des bisherigen Rechts
 
-Durch dieses Gesetz werden folgende Gesetze und Grossratsbeschlüsse aufgehoben: 28)
+Durch dieses Gesetz werden folgende Gesetze und Grossratsbeschlüsse aufgehoben: 30)
 1.
 Gesetz betreffend Organisation und Geschäftsordnung des
 Regierungsrates des Kantons Basel-Stadt vom 9. April 1908,
+2.
+Gesetz betreffend die Organisation des Polizeidepartementes
+vom 8. Januar 1920,
+3.
+Gesetz betreffend Organisation des Sanitätsdepartementes
+vom 14. April 1910,
+4.
+Gesetz betreffend Organisation des Departementes des Innern vom 8. November 1900,
+5.
+Gesetz betreffend die Organisation der Militärdirektion vom
+28. Januar 1915,
+6.
+Gesetz betreffend das Büropersonal der öffentlichen Verwaltung des Kantons Basel-Stadt vom 8. Juni 1916,
+7.
+Gesetz betreffend die kantonalen Versorgungs- und Erziehungsanstalten für Jugendliche vom 27. April 1911,
+8.
+Gesetz betreffend eine kantonale Erziehungsanstalt für
+schwachsinnige Jugendliche vom 12. Februar 1914,
+9.
+Gesetz betreffend die Beamten der Strafanstalt vom 29. Juni
+1893,
+10. Gesetz betreffend die Schaffung eines Stadtplanbüros vom 7.
+Mai 1931,
 1
 
-27)
-28)
+29)
+30)
 
 Die einzelnen Gesetzesänderungen werden hier nicht abgedruckt.
 § 55: Die nachfolgend aufgeführten Erlasse sind auf Gesetzesstufe aufgehoben; vgl. dazu aber § 2 der V betreffend Organisation und Kompetenzen der
 Departemente und der übrigen Verwaltungseinheiten vom 28. 6. 1977 (SG
 153.150).
 
-13
+14
 
-153.100
-2.
-3.
-4.
-5.
-6.
-7.
-8.
-9.
-10.
+Organisationsgesetz
+
 11.
 12.
 13.
 
 § 56.
 
-Regierung und Verwaltung / Verwaltungsgebühren
+153.100
 
-Gesetz betreffend die Organisation des Polizeidepartementes
-vom 8. Januar 1920,
-Gesetz betreffend Organisation des Sanitätsdepartementes
-vom 14. April 1910,
-Gesetz betreffend Organisation des Departementes des Innern vom 8. November 1900,
-Gesetz betreffend die Organisation der Militärdirektion vom
-28. Januar 1915,
-Gesetz betreffend das Büropersonal der öffentlichen Verwaltung des Kantons Basel-Stadt vom 8. Juni 1916,
-Gesetz betreffend die kantonalen Versorgungs- und Erziehungsanstalten für Jugendliche vom 27. April 1911,
-Gesetz betreffend eine kantonale Erziehungsanstalt für
-schwachsinnige Jugendliche vom 12. Februar 1914,
-Gesetz betreffend die Beamten der Strafanstalt vom 29. Juni
-1893,
-Gesetz betreffend die Schaffung eines Stadtplanbüros vom 7.
-Mai 1931,
 Gesetz betreffend den Betrieb der öffentlichen Materiallagerplätze auf dem Dreispitz vom 10. Januar 1901,
 Grossratsbeschluss betreffend die Stelle eines 3. Adjunkten
 des Steuerverwalters vom 25. Mai 1899,
 Grossratsbeschluss betreffend Anstellung von weiteren zwei
 Beamten für die Steuerkontrolle vom 13. Februar 1919.
-Organisationsrechtliche Befugnisse des Regierungsrates und
-bestehende Gesetze
+Organisationsrechtliche Befugnisse des Regierungsrates
+und bestehende Gesetze
 
 Der Regierungsrat ist, ohne hiebei an abweichende Vorschriften bestehender Gesetze gebunden zu sein, befugt:
 a)
@@ -990,13 +1010,7 @@ bestimmten Departementes oder Departementsvorstehers oder zugunsten einer bestim
 Verordnung allgemeiner zu fassen.
 1
 
-14
-
-Organisationsgesetz
-
 § 57.
-
-153.100
 
 Hängige Verwaltungs- und Rekursverfahren
 
@@ -1009,12 +1023,11 @@ Inkrafttretens der einschlägigen Bestimmungen dieses Gesetzes bereits anhängig
 Inkrafttreten
 
 Der Regierungsrat bestimmt den Zeitpunkt, auf den dieses Gesetz
-oder Teile davon in Kraft treten. 29)
+oder Teile davon in Kraft treten. 31)
 1
 
 Dieses Gesetz ist zu publizieren und unterliegt dem Referendum.
-
-29)
+31)
 
 Der RR hat mit Beschluss vom 28. 6. 1977 das Organisationsgesetz auf den 1.
 7. 1977 in Kraft gesetzt.
