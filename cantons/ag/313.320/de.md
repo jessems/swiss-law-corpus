@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "313.320"
 title: "Dekret über die Entschädigung von nebenamtlich tätigen Personen im Gesundheitswesen"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/1306/show_as_json"
+version: "2012-04-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/313.320/versions/1430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/369"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Entschädigung von nebenamtlich tätigen Personen im Gesundh
 
 (DEPG)
 
-Vom 15.03.2005 (Stand 01.07.2011)
+Vom 15.03.2005 (Stand 01.04.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -176,26 +176,9 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat kann die in diesem Dekret aufgeführten Entschädigungen im Rahmen der allgemeinen Kostenentwicklung entsprechend anpassen und dabei auch allfällige Veränderungen im Aufgabenbereich angemessen berücksichtigen.
 
-###### § 17a \* Übergangsrecht der Änderung vom 10. Mai 2011
+###### § 17a \* …
 
-<sup>1</sup> Die amtlichen Tierärztinnen und Tierärzte, die über keine Festanstellung verfügen, erhalten eine Jahresentschädigung von Fr. 4'500.–.
-
-<sup>2</sup> Die Jahresentschädigung ist das Entgelt für:
-
-- a) die generelle Bereitschaft zu amtlichen Verrichtungen;
-- b) allgemeine Auskunfts-, Beratungs- und Überwachungstätigkeit;
-- c) nicht einzelfallbezogene administrative Tätigkeiten;
-- d) Berichterstattung.
-
-<sup>3</sup> Die Regelung gemäss Absatz 1 und 2 gilt bis zum 31. März 2012. § 17a ist auf diesen Zeitpunkt hin aufgehoben.
-
-###### § 17b \* Übergangsrecht der Änderung vom 10. Mai 2011
-
-<sup>1</sup> Die übrigen Verrichtungen der amtlichen Tierärztinnen und Tierärzte ohne Festanstellung werden mit Fr. 150.– pro Stunde entschädigt.
-
-<sup>2</sup> Besteht eine objektive Notwendigkeit zu einem Tätigwerden ausserhalb der ordentlichen Arbeitszeit, d.h. an Werktagen zwischen 20.00 Uhr und 7.00 Uhr sowie an Sonn- und Feiertagen, wird ein Zuschlag von 50 % ausgerichtet.
-
-<sup>3</sup> Die Regelung gemäss Absatz 1 und 2 gilt bis zum 31. März 2012. § 17b ist auf diesen Zeitpunkt hin aufgehoben.
+###### § 17b \* …
 
 ###### § 18 Aufhebung bisherigen Rechts
 
@@ -249,7 +232,9 @@ i.V. Meier
 | 10.05.2011 | 01.07.2011 | § 6 | aufgehoben | 2011/3-27 |
 | 10.05.2011 | 01.07.2011 | Titel 4. | geändert | 2011/3-27 |
 | 10.05.2011 | 01.07.2011 | § 17a | eingefügt | 2011/3-27 |
+| 10.05.2011 | 01.04.2012 | § 17a | aufgehoben | 2011/3-27 |
 | 10.05.2011 | 01.07.2011 | § 17b | eingefügt | 2011/3-27 |
+| 10.05.2011 | 01.04.2012 | § 17b | aufgehoben | 2011/3-27 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -283,7 +268,9 @@ i.V. Meier
 | § 9 | 04.07.2007 | 01.09.2007 | aufgehoben | 2007 S. 137 |
 | Titel 4. | 10.05.2011 | 01.07.2011 | geändert | 2011/3-27 |
 | § 17a | 10.05.2011 | 01.07.2011 | eingefügt | 2011/3-27 |
+| § 17a | 10.05.2011 | 01.04.2012 | aufgehoben | 2011/3-27 |
 | § 17b | 10.05.2011 | 01.07.2011 | eingefügt | 2011/3-27 |
+| § 17b | 10.05.2011 | 01.04.2012 | aufgehoben | 2011/3-27 |
 
 [^1]: Heute: Amt für Verbraucherschutz
 [^2]: Heute: Amt für Verbraucherschutz
