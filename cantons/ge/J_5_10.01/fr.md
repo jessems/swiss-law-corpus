@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 5 10.01"
 title: "Règlement d’exécution de la loi sur les allocations familiales"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/178172/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/178174/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31679"
 format: "pdf"
 ---
@@ -24,8 +24,7 @@ vu la loi sur les allocations familiales, du 1 er mars 1996 (ci-après : la loi)
 arrête :
 
 Chapitre I Bénéficiaires
-Art. 1 Bénéficiaires d'allocations de naissance ou d'accueil –
-Art. 3A, al. 3, de la loi
+Art. 1 Bénéficiaires d'allocations de naissance ou d'accueil – Art. 3A, al. 3, de la loi
 1 La caisse d'allocations familiales pour personnes sans activité (CAFNA) verse aux personnes qui touchent les prestations prévues par la loi fédérale sur les allocations familiales dans
 l'agriculture, du 20 juin 1952, et qui sont au service d'une entreprise agricole située dans le canton ou exploitent une telle entreprise à titre indépendant :
 a) les allocations de naissance ou d'accueil prévues par les articles 5 et 6 de la loi;
@@ -34,8 +33,7 @@ b) les augmentations prévues par l'article 8, alinéa 4, de la loi, pour le tro
 par l'article 22, alinéa 1, de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982, et qui sont domiciliées dans le canton.
 
 Chapitre II Allocations
-Art. 2 (5) Prestation d'allocation pour famille nombreuse –
-Art. 8, al. 5, de la loi
+Art. 2 (5) Prestation d'allocation pour famille nombreuse – Art. 8, al. 5, de la loi
 1 Le nombre d'enfants pris en considération pour l'octroi des suppléments prévus par l'article 8, alinéa 4, de la loi est celui des enfants donnant droit aux allocations pour un même
 ayant droit en application de l'article 3B, alinéa 1, de la loi.
 2 Sur requête, les suppléments sont également octroyés à l'ayant droit dès le troisième enfant pour lequel il peut faire valoir un droit aux allocations familiales au sens de l'article 4,
@@ -52,8 +50,7 @@ uniquement versé lorsque :
 a) l'ayant droit est domicilié, avec le ou les enfants pris en considération pour l'octroi des suppléments, dans le canton de Genève, et que
 b) aucun supplément n'est versé pour le même enfant sur la base de cette autre législation cantonale, sous réserve d'un éventuel complément différentiel versé en application de
 l'article 7, alinéa 2, de la loi fédérale.
-Art. 3 Droit aux allocations en cas d'empêchement de travailler –
-Art. 10, al. 3, de la loi
+Art. 3 Droit aux allocations en cas d'empêchement de travailler – Art. 10, al. 3, de la loi
 1 La personne qui, en raison d'une maladie, d'un accident ou d'une grossesse, a dû interrompre son activité lucrative, peut toucher les allocations versées par la caisse d'allocations
 familiales pour personnes sans activité (CAFNA) pendant une durée de 720 jours suivant l'interruption de son activité. Sont déduites de cette durée les allocations touchées depuis le
 début de l'empêchement de travailler, en application de la loi fédérale sur les allocations familiales, du 24 mars 2006, et de ses dispositions d'application.
@@ -66,10 +63,23 @@ peut prétendre pour le même enfant aux allocations en tant que personne exerç
 Art. 3A (5) Indexation – Art. 8, al. 6, de la loi
 Le Conseil d'Etat indexe les montants mentionnés à l'article 8, alinéa 3, de la loi toutes les années au mois de novembre pour le 1 er janvier de l'année qui suit, en fonction de l'indice
 genevois des prix à la consommation du mois de septembre de l'année en cours.
-Art. 4 Restitution des prestations perçues sans droit –
-Art. 12, al. 2, de la loi
-Les articles 3 à 5 de l'ordonnance sur la partie générale du droit des assurances sociales, du 11 septembre 2002, s'appliquent en cas de demande de restitution de prestations perçues
-sans droit.
+Art. 4 Restitution des prestations perçues sans droit – Art. 12, al. 2, de la loi
+Les articles 3 à 5 de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11 septembre 2002, s'appliquent en cas de demande de restitution de prestations
+perçues sans droit.
+
+Chapitre IIA(6) Relation avec le droit européen
+Art. 4A (6) Résidence dans un autre Etat membre – Art. 2, lettre d, 3, al. 4, et 23, al. 2, de la loi
+1 La condition de domicile figurant aux articles 2, lettre d, et 23, alinéa 2, de la loi, concernant la personne exerçant une activité indépendante, ne s’applique pas dans les situations
+relevant de l’accord entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes, du 21 juin 1999.
+2 La condition de domicile figurant à l’article 3, alinéa 4, de la loi, concernant les enfants d’une personne sans activité lucrative, ne s’applique pas dans les situations relevant de l’accord
+entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes, du 21 juin 1999.
+Art. 4B (6) Concours de droits – Art. 3C de la loi
+En complément à l’article 3C de la loi, sont également applicables aux situations de concours de droits relevant de l’accord entre la Confédération suisse, d’une part, et la Communauté
+européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes, du 21 juin 1999 :
+a) l’article 68 du règlement n° 883/2004 du Parlement européen et du Conseil du 29 avril 2004 portant sur la coordination des systèmes de sécurité sociale, dans sa version
+adaptée;
+b) l’article 58 du règlement n° 987/2009 du Parlement européen et du Conseil du 16 septembre 2009 fixant les modalités d’application du règlement n° 883/2004 portant sur la
+coordination des systèmes de sécurité sociale, dans sa version adaptée.
 
 Chapitre III Organisation des caisses d'allocations familiales privées
 Art. 5 Procédure d’autorisation pour une caisse d’allocations familiales privée – Art. 14, al. 1, de la loi
@@ -85,6 +95,7 @@ autorisant la caisse de compensation concernée à gérer une caisse d'allocatio
 2 L'annonce doit être effectuée au plus tard 3 mois avant le début de leur activité.
 3 Le fonds cantonal de compensation des allocations familiales transmet cette annonce au département qui délivre une autorisation valable tant que la caisse se conforme aux
 exigences de la loi et de ses dispositions d'exécution. Le fonds cantonal de compensation des allocations familiales est compétent pour vérifier le respect de ces conditions.(2)
+
 Art. 7 Devoir d'information des caisses d'allocations familiales privées – Art. 16 de la loi
 1 Les caisses portent sans délai à la connaissance du département toutes les modifications des statuts et règlements, ainsi que tous les changements dans la liste de leurs
 représentants.(2)
@@ -123,8 +134,7 @@ employeurs dont le siège se situe également en dehors du canton.
 3 Le fonds cantonal de compensation des allocations familiales statue sur les demandes présentées par les caisses.
 
 Chapitre VI Couverture financière
-Art. 12 Taux de contribution et taux de frais de gestion –
-Art. 27 de la loi
+Art. 12 Taux de contribution et taux de frais de gestion – Art. 27 de la loi
 1 Le taux de contribution s'élève à 1,7% des salaires et/ou revenus soumis à cotisation AVS. L'article 13, alinéa 3, du présent règlement est réservé. (4)
 2 Le taux de frais de gestion s'élève à 0,12% des salaires et/ou revenus soumis à cotisation AVS , à l’exception de celui de la caisse d’allocations familiales pour personnes sans activité
 (CAFNA) dont le taux de frais de gestion s'élève à 5,60% des prestations versées.
@@ -160,7 +170,8 @@ ou son représentant légal.
 3 Si l'opposition ne satisfait pas aux exigences de l'article 38, alinéa 2, de la loi, ou si elle n'est pas signée, la caisse impartit un délai convenable pour réparer le vice, avec
 l'avertissement qu'à défaut l'opposition ne sera pas recevable.
 Art. 16 Effet suspensif – Art. 38 de la loi
-1 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11, alinéa 1, de l'ordonnance sur la partie générale du droit des assurances sociales, du 11 septembre 2002.
+1 L'opposition a un effet suspensif, sauf dans les cas prévus par l'article 11, alinéa 1, de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11 septembre
+2002.
 2 La caisse peut, sur requête ou d'office, retirer l'effet suspensif ou rétablir l'effet suspensif retiré dans la décision. Une telle requête doit être traitée sans délai.
 Art. 17 Décision sur opposition – Art. 38 de la loi
 1 La caisse n'est pas liée par les conclusions de l'opposant. Elle peut modifier la décision à l'avantage ou au détriment de l'opposant.
@@ -168,9 +179,10 @@ Art. 17 Décision sur opposition – Art. 38 de la loi
 Art. 18 Recours – Art. 38A de la loi
 Le recours au sens de l'article 38A, alinéa 1, de la loi doit être formé par écrit, être motivé et contenir des conclusions.
 Art. 19 Assistance juridique gratuite – Art. 38D, al. 1, de la loi
+
 1 L'assistance juridique gratuite mentionnée à l'article 38D, alinéa 1, de la loi est octroyée conformément aux prescriptions fédérales en matière de contentieux dans l'AVS, l'AI, les APG
-et les PC, lesquelles sont applicables par analogie, ainsi qu'en application de l'article 12a de l'ordonnance sur la partie générale du droit des assurances sociales, du 11 septembre
-2002.
+et les PC, lesquelles sont applicables par analogie, ainsi qu'en application de l'article 12a de l'ordonnance fédérale sur la partie générale du droit des assurances sociales, du 11
+septembre 2002.
 2 Elle ne peut être octroyée que si les conditions cumulatives suivantes sont réunies :
 a) la démarche ne paraît pas vouée à l'échec;
 b) la complexité de l'affaire l'exige;
@@ -179,7 +191,6 @@ c) l'intéressé est dans le besoin.
 justice(3).
 
 Chapitre VIII Dispositions finales et transitoires
-
 Art. 20 Clause abrogatoire
 Sont abrogés :
 a) le règlement concernant l'allocation d'encouragement à la formation, du 18 décembre 1996;
@@ -212,12 +223,14 @@ Entrée en vigueur
 01.01.2011
 27.07.2011
 16.11.2011
+21.03.2012
 
 01.01.2009
 11.11.2010
 01.01.2011
 01.01.2012
 01.01.2012
+01.04.2012
 
 Modifications :
 1. n. : 2/2, 2/3, 11A
@@ -225,3 +238,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (19/3)
 4. n.t. : 12/1
 5. n. : 2A, 3A; n.t. : 2, 14/1e
+6. n. : chap. IIA, 4A, 4B
