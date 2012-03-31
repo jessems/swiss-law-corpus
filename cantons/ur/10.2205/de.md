@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.2205"
 title: "REGLEMENT über die Ausrichtung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/89530/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/89532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18074"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Ausrichtung von Ausbildungsbeiträgen
 (Stipendienreglement)
-(vom 8. Juli 2003 1 ; Stand am 1. Januar 2011)
+(vom 8. Juli 2003 1 ; Stand am 1. April 2012)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 24 der Verordnung vom 11. Dezember 2002 über die
@@ -281,32 +281,21 @@ Kind, für dessen Unterhalt die Eltern oder der allein erziehende Elternteil
 sorgt;
 d) die Staats-, Gemeinde-, Kirchen- und Bundessteuern der massgebenden Steuerveranlagung.
 2 Der Abzug gemäss Absatz 1 Buchstabe c entfällt in den Fällen nach Artikel 9b Absatz 1 Buchstabe c und Artikel 9b Absatz 2. 17
+Artikel 13a 18 Besondere Fälle
+1 Ist ein Elternteil der gesuchstellenden Person mit einer neuen Partnerin
+
+oder einem neuen Partner verheiratet, werden die stipendienrechtlichen
+Abzüge gemäss Artikel 13 anteilmässig nach folgendem Faktor angerechnet: anrechenbares Einkommen gemäss Artikel 12 des Elternteils der gesuchstellenden Person dividiert durch das gesamte anrechenbare Einkommen gemäss Artikel 12 der neuen Ehe.
+2 Für den Abzug gemäss Artikel 13 Absatz 1 Buchstabe c gilt die anteilmässige Berechnung gemäss Absatz 1 nur für jene Kinder, die aus der neuen
+Ehe stammen.
+3 Der Regelung nach Absatz 1 sind auch eheähnliche Gemeinschaften unterstellt.
 Artikel 14
 
 Teilweise Eltern unabhängige Berechnung
 
 Bei der teilweisen Eltern unabhängigen Berechnung nach Artikel 13 Absatz 3 der Stipendienverordnung wird als Fremdleistung nur jener Teil des
 Elternbeitrages angerechnet, der nach Abzug allfälliger Beiträge an die weiteren sich in Ausbildung befindenden Kinder 40 000 Franken übersteigt.
-3. Kapitel:
 
-AUSBILDUNGSBEITRÄGE
-
-Artikel 15
-
-Höchst- und Mindestansätze
-
-1 Die Höchstansätze für die Ausbildungsbeiträge betragen: 18
-
-a) 11 000 Franken bei unmündigen gesuchstellenden Personen;
-b) 14 000 Franken bei mündigen ledigen gesuchstellenden Personen;
-c) 19 000 Franken bei verheirateten oder in eingetragener Partnerschaft
-lebenden gesuchstellenden Personen;
-d) 32 000 Franken bei verheirateten oder in eingetragener Partnerschaft
-lebenden gesuchstellenden Personen, wenn sich beide Ehegatten oder
-Partner in einer anerkannten Ausbildung befinden;
-e) zusätzlich 4 000 Franken für jedes Kind, zu dessen Unterhalt die gesuchstellende Person verpflichtet ist.
-2 Stipendien von weniger als 300 Franken und Darlehen von weniger als
-500 Franken werden nicht ausbezahlt.
 ___________
 15
 
@@ -318,12 +307,32 @@ Berichtigung gemäss RRB vom 26. Juni 2007 (AB vom 6. Juli 2007).
 Eingefügt durch RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
 (AB vom 19. November 2011).
 18
-Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 19. November 2010).
+Eingefügt durch RRB vom 6. März 2012, in Kraft gesetzt auf den 1. April 2012
+(AB vom 16. März 2012).
 
 6
 
 10.2205
+3. Kapitel:
+
+AUSBILDUNGSBEITRÄGE
+
+Artikel 15
+
+Höchst- und Mindestansätze
+
+1 Die Höchstansätze für die Ausbildungsbeiträge betragen: 19
+
+a) 11 000 Franken bei unmündigen gesuchstellenden Personen;
+b) 14 000 Franken bei mündigen ledigen gesuchstellenden Personen;
+c) 19 000 Franken bei verheirateten oder in eingetragener Partnerschaft
+lebenden gesuchstellenden Personen;
+d) 32 000 Franken bei verheirateten oder in eingetragener Partnerschaft
+lebenden gesuchstellenden Personen, wenn sich beide Ehegatten oder
+Partner in einer anerkannten Ausbildung befinden;
+e) zusätzlich 4 000 Franken für jedes Kind, zu dessen Unterhalt die gesuchstellende Person verpflichtet ist.
+2 Stipendien von weniger als 300 Franken und Darlehen von weniger als
+500 Franken werden nicht ausbezahlt.
 Artikel 16
 
 Verhältnis zwischen Stipendien und Darlehen
@@ -353,6 +362,16 @@ Artikel 18
 Zinssatz
 
 Der Zinssatz entspricht dem Satz für variable 1. Hypotheken der Urner Kantonalbank. Stichtag für die Festlegung des Satzes ist jeweils der 1. Januar.
+
+___________
+19
+
+Fassung gemäss RRB vom 9. November 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 19. November 2010).
+
+7
+
+10.2205
 Artikel 19
 
 Beginn der Rückzahlungspflicht
@@ -381,9 +400,6 @@ Gesuch
 1 Das Gesuch um Ausbildungsbeiträge ist innert der angesetzten Frist beim
 
 Direktionssekretariat der Bildungs- und Kulturdirektion einzureichen.
-7
-
-10.2205
 2 Es muss die auf dem Formular für Ausbildungsbeiträge verlangten Anga-
 
 ben und Unterlagen enthalten.
@@ -403,9 +419,21 @@ Ausfertigung des Darlehensvertrages
 1 Das Direktionssekretariat der Bildungs- und Kulturdirektion fertigt den Dar-
 
 lehensvertrag aus und unterbreitet ihn der Darlehensnehmerin oder dem
-Darlehensnehmer zur Unterzeichnung. 19
-2 Bei unmündigen Personen ist der Darlehensvertrag zusätzlich von der
+Darlehensnehmer zur Unterzeichnung. 20
+___________
+20
+
+Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
+(AB vom 23. April 2004).
+
+8
+
+10.2205
+2 Bei
+
+unmündigen Personen ist der Darlehensvertrag zusätzlich von der
 gesetzlichen Vertretung zu unterzeichnen.
+
 Artikel 24
 
 Auszahlung
@@ -420,7 +448,7 @@ Artikel 25
 
 Aufhebung bisherigen Rechts
 
-Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 20 wird aufgehoben.
+Das Reglement vom 7. Dezember 1987 über die Ausrichtung von Ausbildungsbeiträgen (Stipendienreglement) 21 wird aufgehoben.
 Artikel 26
 
 Inkrafttreten
@@ -430,12 +458,10 @@ Dieses Reglement tritt am 1. Juli 2003 in Kraft.
 Im Namen des Regierungsrates
 Frau Landammann: Dr. Gabi Huber
 Der Kanzleidirektor: Dr. Peter Huber
-___________
-19
 
-Fassung gemäss RRB vom 6. April 2004, in Kraft gesetzt auf den 1. April 2004
-(AB vom 23. April 2004).
-20
+___________
+21
+
 RB 10.2205
 
-8
+9
