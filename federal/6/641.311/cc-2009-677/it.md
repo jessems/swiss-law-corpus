@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/677"
 title: "Ordinanza del 14 ottobre 2009 sull'imposizione del tabacco (OImT)"
 short: "OImT"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20120101-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/677/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-677-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’imposizione del tabacco
 641.311
 
 (OImT)
-del 14 ottobre 2009 (Stato 1° gennaio 2012)
+del 14 ottobre 2009 (Stato 1° aprile 2012)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 21 marzo 19691 sull’imposizione del tabacco (LImT),
@@ -67,13 +67,13 @@ RU 2009 5577
 1
 RS 641.31
 2
-RS 632.10, allegato. Giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni
-ufficiali (RS 170.512), la tariffa generale e le sue mod. non sono pubblicate nella RU.
+RS 632.10, all. Giusta l’art. 5 cpv. 1 della L del 18 giu. 2004 sulle pubblicazioni ufficiali
+(RS 170.512), la tariffa generale e le sue mod. non sono pubblicate nella RU.
 Il testo può essere consultato su Internet all’indirizzo www.dogana.admin.ch
 Le mod. saranno parimenti riprese nella tariffa doganale, consultabile su Internet
 all’indirizzo www.tares.ch
 3
-Nuovo testo giusta il n. 12 dell’all. 3 all'O del 22 giu. 2011 concernente la modifica della
+Nuovo testo giusta il n. 12 dell’all. 3 all’O del 22 giu. 2011 concernente la modifica della
 tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
 
 1
@@ -127,9 +127,21 @@ Art. 3
 Prodotti di sostituzione
 (art. 1 cpv. 2 LImT)
 
-Per «prodotti di sostituzione» s’intendono i prodotti che non contengono tabacco, o
+1 Per «prodotti di sostituzione» s’intendono i prodotti che non contengono tabacco, o
+
 ne contengono poco, ma che sono utilizzati come tabacco o tabacchi manufatti,
 anche se non devono essere accesi per il consumo.
+2 Non sono considerati prodotti di sostituzione:
+
+a.
+
+le sigarette elettroniche basate sul principio della vaporizzazione o
+dell’atomizzazione, nonché i loro componenti;
+
+b.
+
+i prodotti per la disassuefazione dal fumo registrati da Swissmedic.4
+
 Art. 4
 
 Imballaggi d’assortimenti e imballaggi speciali
@@ -138,15 +150,20 @@ Imballaggi d’assortimenti e imballaggi speciali
 1 Per «imballaggi d’assortimenti» s’intendono gli imballaggi contenenti tabacchi
 
 manufatti di diversi generi, categorie di prezzo o marche commerciali.
-2 Per «imballaggi speciali» s’intendono gli imballaggi che, riguardo all’allestimento
 
-o alla presentazione, differiscono dagli imballaggi utilizzati abitualmente nel commercio.
+4
 
 2
+
+Introdotto dal n. I dell’O del 21 mar. 2012, in vigore dal 1° apr. 2012 (RU 2012 1477).
 
 Imposizione del tabacco. O
 
 641.311
+
+2 Per «imballaggi speciali» s’intendono gli imballaggi che, riguardo all’allestimento
+
+o alla presentazione, differiscono dagli imballaggi utilizzati abitualmente nel commercio.
 
 Sezione 2: Riscossione dell’imposta
 Art. 5
@@ -194,32 +211,29 @@ scorta del prezzo più elevato.
 4 Essa comunica per scritto ai contribuenti il codice del prodotto, il numero d’ordine
 
 e l’aliquota d’imposta che è stata stabilita.
+
+3
+
+641.311
 Art. 7
+
+Imposte
 
 Obbligo di dichiarazione
 (art. 18 cpv. 1 e 2 LImT)
 
 1 I fabbricanti di tabacchi manufatti e i gestori di depositi fiscali autorizzati (gestori)
 
-devono dichiarare alla Direzione generale delle dogane, entro il giorno 12 del mese,
-i tabacchi manufatti che nel corso del mese precedente sono stati:
+devono dichiarare alla Direzione generale delle dogane, entro il giorno 10 del mese,
+i tabacchi manufatti che nel corso del mese precedente sono stati:5
 a.
 
 preparati per essere pronti al consumo;
 
-b.
-
-immessi in consumo all’uscita da un deposito fiscale autorizzato;
-
+b.6 immessi in consumo all’uscita da un deposito fiscale autorizzato; oppure
 c.
 
 impiegati in un deposito fiscale autorizzato.
-
-3
-
-641.311
-
-Imposte
 
 2 Se
 
@@ -265,6 +279,20 @@ La dichiarazione d’esportazione per tabacchi manufatti, per i quali viene rich
 rimborso dell’imposta, deve contenere l’indicazione della marca e del numero
 d’ordine assegnato dalla Direzione generale delle dogane.
 
+5
+6
+
+4
+
+Nuovo testo giusta il n. I dell’O del 21 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1477).
+Nuovo testo giusta il n. I dell’O del 21 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1477).
+
+Imposizione del tabacco. O
+
+641.311
+
 Sezione 3: Rimborso e condono dell’imposta
 Art. 11
 
@@ -274,22 +302,9 @@ Domanda di rimborso
 1 Il contribuente deve presentare le domande di rimborso dell’imposta conforme-
 
 mente all’articolo 24 capoverso 1 LImT alla Direzione generale delle dogane utilizzando il modulo ufficiale e rispettando i seguenti termini:
-a.4 per i tabacchi manufatti esportati in territorio doganale estero, o introdotti in
-un negozio in zona franca di tasse in Svizzera ai sensi dell’articolo 17 capoverso 1bis della legge del 18 marzo 20055 sulle dogane, sotto vigilanza doganale, per il tramite degli uffici doganali designati dall’Amministrazione delle
+a.7 per i tabacchi manufatti esportati in territorio doganale estero, o introdotti in
+un negozio in zona franca di tasse in Svizzera ai sensi dell’articolo 17 capoverso 1bis della legge del 18 marzo 20058 sulle dogane, sotto vigilanza doganale, per il tramite degli uffici doganali designati dall’Amministrazione delle
 dogane, entro un anno dall’imposizione all’esportazione;
-4
-5
-
-4
-
-Nuovo testo giusta il n. I dell'O del 20 apr. 2011, in vigore dal 1° giu. 2011
-(RU 2011 1751).
-RS 631.0
-
-Imposizione del tabacco. O
-
-641.311
-
 b.
 
 per i tabacchi manufatti rimasti presso il fabbricante o l’importatore oppure
@@ -329,7 +344,22 @@ dei mezzi di prova e la firma del contribuente. Vanno allegati i mezzi di prova.
 deve essere presentata entro 30 giorni dalla determinazione del danno.
 4 Nei casi di cui all’articolo 25 capoverso 1 lettera b LImT, la domanda di condono
 
-deve essere presentata entro un anno dall’allestimento della decisione d’imposizione. In caso d’imposizione con obbligo di pagamento condizionato, il termine è
+deve essere presentata entro un anno dall’allestimento della decisione d’impo-
+
+7
+8
+
+Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 1° giu. 2011
+(RU 2011 1751).
+RS 631.0
+
+5
+
+641.311
+
+Imposte
+
+sizione. In caso d’imposizione con obbligo di pagamento condizionato, il termine è
 di un anno dalla conclusione del regime doganale applicato.
 Art. 13
 
@@ -337,16 +367,11 @@ Rimborso, compensazione e condono
 (art. 24 cpv. 2 e 25 cpv. 2 LImT)
 
 1 Se accoglie una domanda di rimborso, la Direzione generale delle dogane rimborsa
+
 l’imposta pagata in eccesso o la compensa con i crediti in sospeso.
 2 Nei casi di cui all’articolo 24 capoverso 1 lettera c o 25 capoverso 1 LImT, il
 
 rimborso o il condono è concesso solamente se non vi è alcun altro diritto di rimborso relativo all’imposta.
-
-5
-
-641.311
-
-Imposte
 
 Sezione 4: Depositi fiscali autorizzati
 Art. 14
@@ -395,6 +420,10 @@ autorizzazione per un deposito fiscale autorizzato.
 
 6
 
+Imposizione del tabacco. O
+
+641.311
+
 a.
 
 per le aziende di fabbricazione, in particolare:
@@ -412,11 +441,7 @@ per i depositi franchi, in particolare:
 2. la descrizione dell’azienda con il piano generale,
 3. la descrizione dell’attività.
 
-Imposizione del tabacco. O
-
 Art. 17
-
-641.311
 
 Autorizzazione
 (art. 26a cpv. 2 LImT)
@@ -468,6 +493,11 @@ Ritiro ed estinzione dell’autorizzazione
 
 ritiro dell’autorizzazione conformemente all’articolo 26a capoverso 3 LImT
 avviene mediante decisione della Direzione generale delle dogane.
+7
+
+641.311
+
+Imposte
 
 2 L’autorizzazione per un deposito fiscale autorizzato si estingue con:
 
@@ -496,17 +526,14 @@ a.
 
 i locali e gli impianti per l’esecuzione della vigilanza e le infrastrutture
 necessarie (riscaldamento, illuminazione e acqua corrente);
-7
 
-641.311
 b.
-
-Art. 22
-
-Imposte
 
 il personale idoneo necessario per la cooperazione con l’Amministrazione
 delle dogane.
+
+Art. 22
+
 Bollettino di scorta
 (art. 26e LImT)
 
@@ -541,7 +568,14 @@ nali o un determinato regime doganale.
 
 fatti intatti presso il luogo menzionato nel bollettino di scorta (deposito fiscale
 autorizzato o ufficio doganale) entro il termine previsto all’articolo 24.
+
+8
+
+Imposizione del tabacco. O
+
 Art. 23
+
+641.311
 
 Procedura
 (art. 26e LImT)
@@ -559,8 +593,6 @@ firmati.
 
 2 La procedura termina:
 
-8
-
 a.
 
 in caso di esportazione, nel momento in cui l’ufficio doganale conferma
@@ -571,11 +603,7 @@ b.
 negli altri casi, nel momento in cui la merce arriva al deposito fiscale autorizzato, la sua entrata è attestata sul bollettino di scorta o sui documenti
 commerciali ed essa è correttamente iscritta nella contabilità merci.
 
-Imposizione del tabacco. O
-
 Art. 24
-
-641.311
 
 Termini
 (art. 26e LImT)
@@ -607,6 +635,13 @@ Vigilanza del commercio all’ingrosso e al minuto
 
 di tabacchi manufatti, sempre che ciò sia necessario per garantire e sorvegliare la
 riscossione dei tributi doganali e dell’imposta.
+
+9
+
+641.311
+
+Imposte
+
 2 I commercianti all’ingrosso e al minuto di tabacchi manufatti devono fornire alla
 
 Direzione generale delle dogane tutte le informazioni e i documenti commerciali
@@ -633,12 +668,6 @@ Depositi franchi doganali
 1 L’immagazzinamento di tabacchi manufatti in un deposito franco doganale deve
 
 essere previamente notificato per scritto alla Direzione generale delle dogane.
-9
-
-641.311
-
-Imposte
-
 2 La Direzione generale delle dogane può inoltre imporre l’obbligo di notifica anche
 
 al depositario.
@@ -676,7 +705,14 @@ Indicazione del prezzo sugli imballaggi per la vendita al minuto
 Le indicazioni necessarie ai sensi dell’articolo 16 capoverso 1 LImT devono essere
 apposte, a caratteri ben leggibili e indelebili, direttamente sugli imballaggi per la
 vendita al minuto.
+
+10
+
+Imposizione del tabacco. O
+
 Art. 32
+
+641.311
 
 Tabacchi manufatti non conformi alle prescrizioni
 (art. 16 cpv. 4 LImT)
@@ -703,12 +739,6 @@ due rappresentanti della SOTA.
 4 SwissTabac e la SOTA designano a turno un presidente, scelto tra questi rappre-
 
 sentanti.
-10
-
-Imposizione del tabacco. O
-
-641.311
-
 5 Se i membri delle commissioni non riescono ad accordarsi sulla tassazione, la
 
 decisione definitiva spetta al presidente.
@@ -749,8 +779,12 @@ c.
 
 il risultato della fermentazione e l’attribuzione del tabacco fermentato ai
 fabbricanti;
+11
 
+641.311
 d.
+
+Imposte
 
 il conto economico e il bilancio del fondo di finanziamento.
 
@@ -777,13 +811,7 @@ sul tabacco.
 
 prezzi medi all’importazione, calcolati su diversi anni, per i tabacchi greggi destinati
 alla fabbricazione di sigarette.
-
-11
-
-641.311
 Art. 37
-
-Imposte
 
 Collaborazione delle organizzazioni
 (art. 29 LImT)
@@ -807,6 +835,12 @@ chilogrammo di tabacco trinciato fine al fondo di prevenzione del tabagismo.
 dichiarazione d’importazione, è versata secondo le disposizioni valide per l’imposta
 sul tabacco.
 
+12
+
+Imposizione del tabacco. O
+
+641.311
+
 Sezione 8: Statistiche, emolumenti e interesse di mora
 Art. 39
 
@@ -822,7 +856,7 @@ Art. 40
 
 Emolumenti
 
-La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 20076 sugli
+La riscossione degli emolumenti si fonda sull’ordinanza del 4 aprile 20079 sugli
 emolumenti dell’Amministrazione federale delle dogane.
 Art. 41
 
@@ -836,16 +870,6 @@ alcun interesse di mora.
 richiesta, l’Amministrazione delle dogane può rinunciare alla riscossione
 dell’interesse di mora se per il fabbricante il pagamento è insostenibile.
 
-6
-
-12
-
-RS 631.035
-
-Imposizione del tabacco. O
-
-641.311
-
 Sezione 9: Provvigione di riscossione
 Art. 42
 (art. 48 LImT)
@@ -858,13 +882,28 @@ Art. 43
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 15 dicembre 19697 sull’imposizione del tabacco è abrogata.
+L’ordinanza del 15 dicembre 196910 sull’imposizione del tabacco è abrogata.
 Art. 44
 
 Modifica del diritto vigente
 
-...8
+...11
+
+9
+10
+11
+
+RS 631.035
+[RU 1969 1286, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376,
+2003 2465, 2007 1469 all. 4 n. 25, 2008 3159].
+Le mod. possono essere consultate alla RU 2009 5577.
+
+13
+
+641.311
 Art. 45
+
+Imposte
 
 Disposizioni transitorie
 (art. 11 cpv. 3 LImT)
@@ -882,17 +921,4 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2010.
 
-7
-8
-
-[RU 1969 1286, 1974 1021 art. 4 cpv. 1, 1987 2321, 1993 331 n. I 5, 1996 590, 1997 376,
-2003 2465, 2007 1469 all. 4 n. 25, 2008 3159].
-Le mod. possono essere consultate alla RU 2009 5577.
-
-13
-
-641.311
-
 14
-
-Imposte
