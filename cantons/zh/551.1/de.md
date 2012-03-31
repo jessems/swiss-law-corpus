@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "551.1"
 title: "Polizeiorganisationsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/551.1-071.html"
+version: "2012-04-01"
+source: "https://zh.odat.ch/cc/551.1-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23258"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -223,6 +223,20 @@ Die Kantonspolizei und die kommunalen Polizeien unterstützen sich gegenseitig b
 
 <sup>3</sup> Die Kantonspolizei öffnet Stellen in Aufgabenbereichen, die in die ausschliessliche Kompetenz der Kantonspolizei fallen, auch geeigneten Mitarbeiterinnen und Mitarbeitern aus kommunalen Polizeikorps.
 
+###### § 26a[^13] Zürcher Polizeischule
+
+<sup>1</sup> Der Kanton betreibt in partnerschaftlicher Zusammenarbeit mit der Stadt Zürich die Zürcher Polizeischule. Die Schule vermittelt die Grundausbildung zur Erlangung des eidgenössischen Fachausweises für Polizistinnen und Polizisten.
+
+<sup>2</sup> Kanton und Stadt Zürich lassen ihre Polizistinnen und Polizisten an der Zürcher Polizeischule ausbilden.
+
+<sup>3</sup> Die zuständige Direktion schliesst mit der Stadt Zürich eine Vereinbarung über die Mitwirkung bei der Führung und dem Betrieb der Zürcher Polizeischule ab. Diese regelt namentlich die Führungsstruktur und die Finanzierung der Schule sowie den Einsatz korpseigener Lehrkräfte.
+
+<sup>4</sup> Die zürcherischen Gemeinden können die Angehörigen ihrer Polizeikorps an der Zürcher Polizeischule ausbilden lassen. Im Einvernehmen mit der Stadt Zürich kann die zuständige Direktion mit den Gemeinden entsprechende Vereinbarungen abschliessen und eine allfällige Mitwirkung regeln.
+
+<sup>5</sup> Soweit es die Kapazität der Schule zulässt, können auch Angehörige ausserkantonaler Polizeikorps zur Ausbildung zugelassen werden.
+
+<sup>6</sup> Die Auszubildenden werden von den zuweisenden Polizeikorps entlöhnt und unterstehen deren Personalrecht.
+
 ###### § 27 Gemeinsame Einsätze
 
 <sup>1</sup> Die Kantonspolizei leitet gemeinsame Einsätze der Kantonspolizei und der kommunalen Polizei.
@@ -301,7 +315,7 @@ Das Gesetz betreffend das Kantonspolizeikorps vom 27. Juni 1897 wird aufgehoben.
 
 ###### § 37 Änderung geltenden Rechts
 
-Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .[^13]
+Das Gerichtsverfassungsgesetz vom 13. Juni 1976, in der Fassung vom 27. Januar 2003, wird wie folgt geändert: . . .[^14]
 
 ###### § 38 Übergangsbestimmung
 
@@ -319,6 +333,7 @@ An Stelle der Übernahme der ärztlichen Behandlungskosten durch den Staat wird 
 [^10]: Eingefügt durch G vom 30. November 2010 (OS 65, 869; ABl 2008, 1408). In Kraft seit 1. Januar 2011.
 [^11]: LS 551.151.
 [^12]: LS 741.2.
-[^13]: Text siehe OS 60, 471.
-[^14]: LS 552.1.
-[^15]: SR 514.54.
+[^13]: Eingefügt durch G vom 28. März 2011 (OS 67, 102; ABl 2010, 74). In Kraft seit 1. April 2012.
+[^14]: Text siehe OS 60, 471.
+[^15]: LS 552.1.
+[^16]: SR 514.54.
