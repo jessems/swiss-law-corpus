@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/3853/show_as_json"
+version: "2012-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/4199/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.08.2011)
+Vom 25.05.2004 (Stand 01.04.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -81,6 +81,7 @@ beschliesst:
 
 - a) vom Chef oder von der Chefin des Gesundheitsamtes:
   -  Betriebs- und Berufsausübungsbewilligungen;
+  -  Massnahmen gegen Bewilligungsinhaber und Bewilli-gungsinhaberinnen;
   -  Verfügungen über die Zulassung bzw. Nicht-Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung;
   -  Beschwerdeentscheide nach der kantonalen Lebensmittelgesetzgebung;
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
@@ -97,6 +98,8 @@ beschliesst:
   -  Bewilligungen zur Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln.
 - d) vom Leiter oder von der Leiterin Rechtsdienst oder vom juristischen Sekretär oder von der juristischen Sekretärin:
   -  Entbindungen von der ärztlichen Schweigepflicht;
+  -  Bewilligungen zur Aussage vor Gericht;
+  -  Beschwerdeentscheide nach der kantonalen Lebensmittelgesetzgebung.
 - e)\* …
 - f)\* vom Chef oder der Chefin des Amtes für soziale Sicherheit
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
@@ -147,13 +150,13 @@ beschliesst:
   -  Verfügungen in Anwendung von § 4 Verordnung über den Strassenverkehr;
   -  Verfügungen in Anwendung von § 45 - 48 Gesetz über die Kantonspolizei (Bewilligungen für Privatdetektive und private Sicherheitsunternehmen[^5]);
   -  Verfügungen in Anwendung von § 3 ff. Verordnung über das Filmwesen[^6];
-  -  Verfügungen in Anwendung von § 4 Absatz 7 Verordnung über den Ladenschluss[^7].
+  -  …
 - m)\* …
-- n) vom Leiter oder von der Leiterin der Administrativmassnahmen im Strassenverkehr:
-  -  Verfügungen betreffend Entzug des Führerausweises;
-- o) vom Leiter oder von der Leiterin der Abteilung Ausländerfragen:
-  -  Verfügungen betreffend Wegweisung und Ausweisung sowie Verweigerung und Widerruf fremdenpolizeilicher Bewilligungen;
-  -  Verfügungen betreffend Verweigerung und Entzug von Ausweisen für Schweizer Staatsangehörige.
+- n)\* vom Leiter oder von der Leiterin, vom stellvertretenden Leiter oder von der stellvertretenden Leiterin oder vom Verwaltungsjuristen oder von der Verwaltungsjuristin der Administrativmassnahmen im Strassenverkehr:
+  -  Verfügungen in Anwendung von § 8 Verordnung über den Strassenverkehr[^7];
+- o)\* vom Leiter oder von der Leiterin, dem Stellvertreter oder der Stellvertreterin, dem Dienststellenleiter oder der Dienststellenleiterin der Abteilung Migration und Schweizer Ausweise, Verfügungen nach dem:
+  -  Bundesgesetz über die Ausländerinnen und Ausländer und dem Asylgesetz;
+  -  Bundesgesetz über die Ausweise für Schweizerische Staatsangehörige.
 - p)\* vom Chef oder von der Chefin Amt für Justizvollzug
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
   -  Verfügungen in Anwendung von § 3 Buchstabe a Gesetz über den Vollzug von Freiheitsstrafen.
@@ -218,6 +221,7 @@ beschliesst:
   -  Verfügungen nach der Bundesgesetzgebung über die Energie;
   -  …
   -  Verfügungen nach der Gesetzgebung über das Militär und den Bevölkerungsschutz mit Ausnahme des Bereichs Kulturgüterschutz;
+  -  Verfügungen in Anwendung von § 4 Absatz 7 der Verordnung über den Ladenschluss[^8]
 - b)\* vom Departementssekretär oder von der Departementssekretärin oder vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei:
   -  Verfügungen nach der Wald-, Jagd- und Fischereigesetzgebung;
 - c)\* vom Chef oder von der Chefin Amt für Wald, Jagd und Fischerei oder vom Kantonsoberförster oder von der Kantonsoberförsterin oder vom Kreisförster oder von der Kreisförsterin:
@@ -262,7 +266,7 @@ beschliesst:
 
 ###### § 8
 
-<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^8]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
+<sup>1</sup> Diese Verordnung tritt am 1. August 2004 in Kraft und ersetzt die Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen vom 18. Dezember 1995[^9]. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
 Die Einspruchsfrist ist am 12. August 2004 unbenutzt abgelaufen.
 
@@ -380,6 +384,16 @@ GS 99, 156
 | 07.06.2011 | 01.08.2011 | § 3 Abs. 1, e) | geändert | GS 2011, 25 |
 | 07.06.2011 | 01.08.2011 | § 3 Abs. 1, e), 2. | eingefügt | GS 2011, 25 |
 | 07.06.2011 | 01.08.2011 | § 7 Abs. 1, a), 5. | geändert | GS 2011, 25 |
+| 13.12.2011 | 01.04.2012 | § 4 Abs. 1, n) | geändert | GS 2011, 66 |
+| 13.12.2011 | 01.04.2012 | § 4 Abs. 1, n), 1. | geändert | GS 2011, 66 |
+| 17.01.2012 | 01.04.2012 | § 4 Abs. 1, a), 1<sup>bis</sup>. | eingefügt | GS 2012, 1 |
+| 17.01.2012 | 01.04.2012 | § 4 Abs. 1, d), 2. | eingefügt | GS 2012, 1 |
+| 17.01.2012 | 01.04.2012 | § 4 Abs. 1, d), 3. | eingefügt | GS 2012, 1 |
+| 17.01.2012 | 01.04.2012 | § 4 Abs. 1, o) | geändert | GS 2012, 1 |
+| 17.01.2012 | 01.04.2012 | § 4 Abs. 1, o), 1. | geändert | GS 2012, 1 |
+| 17.01.2012 | 01.04.2012 | § 4 Abs. 1, o), 2. | geändert | GS 2012, 1 |
+| 06.05.2013 | 01.01.2012 | § 4 Abs. 1, l), 7. | aufgehoben | GS 2013, 13 |
+| 06.05.2013 | 01.01.2012 | § 7 Abs. 1, a), 6. | eingefügt | GS 2013, 13 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -393,8 +407,11 @@ GS 99, 156
 | § 3 Abs. 1, e) | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
 | § 3 Abs. 1, e), 2. | 07.06.2011 | 01.08.2011 | eingefügt | GS 2011, 25 |
 | § 4 Abs. 1, a), 1. | 01.04.2008 | 01.08.2008 | geändert | - |
+| § 4 Abs. 1, a), 1<sup>bis</sup>. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, a), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, c), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 1, d), 2. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
+| § 4 Abs. 1, d), 3. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, e) | 06.06.2006 | 01.08.2006 | aufgehoben | - |
 | § 4 Abs. 1, f) | 12.07.2005 | 01.08.2005 | geändert | - |
 | § 4 Abs. 1, f) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -447,7 +464,13 @@ GS 99, 156
 | § 4 Abs. 1, l), 5. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, l), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, l), 7. | 21.09.2010 | 01.01.2011 | eingefügt | - |
+| § 4 Abs. 1, l), 7. | 06.05.2013 | 01.01.2012 | aufgehoben | GS 2013, 13 |
 | § 4 Abs. 1, m) | 21.09.2010 | 01.01.2011 | aufgehoben | - |
+| § 4 Abs. 1, n) | 13.12.2011 | 01.04.2012 | geändert | GS 2011, 66 |
+| § 4 Abs. 1, n), 1. | 13.12.2011 | 01.04.2012 | geändert | GS 2011, 66 |
+| § 4 Abs. 1, o) | 17.01.2012 | 01.04.2012 | geändert | GS 2012, 1 |
+| § 4 Abs. 1, o), 1. | 17.01.2012 | 01.04.2012 | geändert | GS 2012, 1 |
+| § 4 Abs. 1, o), 2. | 17.01.2012 | 01.04.2012 | geändert | GS 2012, 1 |
 | § 4 Abs. 1, p) | 21.09.2010 | 01.01.2011 | eingefügt | - |
 | § 4 Abs. 1, p), 3. | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
 | § 4 Abs. 1, q) | 21.03.2011 | 01.07.2011 | eingefügt | GS 2011,6 |
@@ -480,6 +503,7 @@ GS 99, 156
 | § 7 Abs. 1, a), 4. | 21.03.2011 | 01.07.2011 | aufgehoben | GS 2011,6 |
 | § 7 Abs. 1, a), 5. | 06.06.2006 | 01.08.2006 | eingefügt | - |
 | § 7 Abs. 1, a), 5. | 07.06.2011 | 01.08.2011 | geändert | GS 2011, 25 |
+| § 7 Abs. 1, a), 6. | 06.05.2013 | 01.01.2012 | eingefügt | GS 2013, 13 |
 | § 7 Abs. 1, b) | 06.06.2006 | 01.08.2006 | geändert | - |
 | § 7 Abs. 1, b) | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
 | § 7 Abs. 1, b), 1. | 21.03.2011 | 01.07.2011 | geändert | GS 2011,6 |
@@ -498,5 +522,6 @@ GS 99, 156
 [^4]: BGS 736.12.
 [^5]: BGS 511.11.
 [^6]: BGS 434.54.
-[^7]: BGS 513.431.
-[^8]: GS 93, 734 (BGS 122.218).
+[^7]: BGS 733.11.
+[^8]: BGS 513.431.
+[^9]: GS 93, 734 (BGS 122.218).
