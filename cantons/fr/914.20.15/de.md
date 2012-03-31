@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "914.20.15"
 title: "Verordnung über die Prämien der Sanima und die Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die jährliche Versicherungsperiode"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/26951/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/26952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5847"
 format: "pdf"
 ---
 
 914.20.15
 Verordnung
-vom 29. März 2011
+vom 19. März 2012
 
 über die Prämien der Sanima und die Höchstbeträge des
 Schätzungswerts der versicherten Tiergattungen für die
@@ -25,7 +25,7 @@ Gesetz über die Nutztierversicherung (NTVV);
 gestützt auf die interkantonale Übereinkunft vom 13. September 1943 über
 den Viehhandel (Viehhandelskonkordat);
 gestützt auf die Stellungnahme der Verwaltungskommission der
-Nutztierversicherungsanstalt (Sanima) vom 16. Februar 2011;
+Nutztierversicherungsanstalt (Sanima) vom 17. Februar 2012;
 auf Antrag der Direktion der Institutionen und der Land- und
 Forstwirtschaft,
 
@@ -34,16 +34,16 @@ Art. 1
 
 Prämien für die verschiedenen Tiergattungen (Art. 26 Abs. 6
 NTVG)
-1 Unter Vorbehalt von Absatz 2 dieses Artikels werden die jährlichen
-Versicherungsprämien wie folgt festgesetzt:
+1 Die jährlichen Versicherungsprämien werden wie folgt festgesetzt; Absatz
+2 dieses Artikels bleibt vorbehalten:
 a) Rindviehgattung
 Fr./Tier
 – Tiere bis 4 Monate
-4.50
+5.–
 – Tiere von 4 Monaten bis 2 Jahren
-5.50
+6.–
 – Tiere von 2 Jahren und mehr
-7.50
+8.25
 b) Pferdegattung
 – alle Tiere
 2.–
@@ -60,16 +60,16 @@ d) Ziegen- und Schafgattung
 – alle Tiere
 e) Geflügel
 – Truthühner jeden Alters
-– Junghennen, Junghähne und Küken
-(ohne Mastpoulets)
-– Legehennen, Zuchthennen und –hähne
-(Lege- und Mastlinien)
+– Junghennen, Junghähne und Küken (ohne
+Mastpoulets)
+– Legehennen, Zuchthennen und -hähne (Lege- und
+Mastlinien)
 – Mastpoulets jeden Alters
 
 914.20.15
 –.60
 –.80
-1.80
+2.–
 –.14
 –.038
 –.10
@@ -82,7 +82,7 @@ f) Fische aus Fischzuchten
 Fr./Volk
 
 g) Bienen
-2 Die Mindestprämie beträgt jedoch:
+2 Die Mindestprämie beträgt:
 
 2.20
 Fr.
@@ -100,20 +100,21 @@ Prämien der Viehhändler (Art. 27 NTVG)
 
 a) Grundgebühr
 Fr.
-– für den Handel mit Pferden, Maultieren, Eseln
-oder Grossvieh (Rindvieh über 3 Monate)
+– für den Handel mit Pferden, Maultieren, Eseln oder
+Grossvieh (Rindvieh über 3 Monate)
 100.–
 – für den Handel mit Kleinvieh (Kälber bis 3 Monate,
 Schafe, Ziegen und Schweine)
 50.–
 b) Umsatzgebühr auf dem durchschnittlichen jährlichen Viehhandel
-– für jedes umgesetzte Pferd, Maultier
-oder jeden umgesetzten Esel
+– für jedes umgesetzte Pferd, Maultier oder jeden
+umgesetzten Esel
 4.25
 – für jedes umgesetzte Stück Rindvieh über 3 Monate
 1.70
-– für jedes umgesetzte Stück Kleinvieh (Kälber
-unter 3 Monaten, Schafe, Ziegen, Zuchtund Mastschweine)
+– für jedes umgesetzte Stück Kleinvieh (Kälber unter
+3 Monaten, Schafe, Ziegen, Zucht- und
+Mastschweine)
 –.40
 2
 
@@ -134,8 +135,8 @@ Viehhandelspatents einkassiert.
 der Sanima gemäss Artikel 1 einkassiert.
 Art. 3
 
-Prämie der lokalen Kassen für die Rückversicherung bei der
-Sanima (Art. 26 Abs. 4 NTVG)
+Prämie der lokalen Kassen für die Rückversicherung
+bei der Sanima (Art. 26 Abs. 4 NTVG)
 Die Prämie der lokalen Kassen, die bei der Sanima gegen das Risiko von
 ungeniessbarem Fleisch rückversichert sind, beträgt 5.50 Franken pro
 versichertes Tier.
@@ -183,17 +184,11 @@ Art. 5
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 31. März 2009 über die Prämien der Sanima und die
+Die Verordnung vom 29. März 2011 über die Prämien der Sanima und die
 Höchstbeträge des Schätzungswerts der versicherten Tiergattungen für die
 jährliche Versicherungsperiode (SGF 914.20.15) wird aufgehoben.
 Art. 6
 Inkrafttreten
-Diese Verordnung tritt am 1. April 2011 in Kraft.
+Diese Verordnung tritt am 1. April 2012 in Kraft.
 
 3
-
-Prämien der Sanima – V
-
-914.20.15
-
-4
