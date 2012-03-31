@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "811.11"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/80029/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/80033/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16161"
 format: "pdf"
 ---
 
 811.11
 Gesundheitsgesetz
-Vom 27. Januar 1999 (Stand 1. Januar 2011)
+Vom 27. Januar 1999 (Stand 1. April 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 100 und 101 der Kantonsverfassung vom 8. Juni 1986 1)
@@ -116,6 +116,43 @@ b) Forschung
 1
 Der Kanton kann in Zusammenarbeit mit anderen öffentlich-rechtlichen
 Körperschaften oder mit öffentlichen oder privaten Institutionen im Dienste der Gesundheit wissenschaftliche Untersuchungen betreiben.
+2
+Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung kann der Kanton ein Krebsregister führen. Darin werden alle erforderlichen Daten über Krebserkrankungen im Kanton Solothurn systematisch erfasst, insbesondere Neuerkrankungen, Stadium und Verlauf der Erkrankungen sowie Informationen über durchgeführte Therapien und
+Lebensqualität.*
+3
+Der Regierungsrat bezeichnet den Betreiber des Krebsregisters. Der Regierungsrat kann die Registerführung einer im Kanton Solothurn tätigen
+öffentlichen oder privaten Institution übertragen oder den Anschluss an
+ein ausserkantonales Register beschliessen.*
+4
+Im Krebsregister können folgende Daten erfasst werden:*
+a)
+Name und Vorname;
+b)
+Geburtsdatum;
+c)
+Adresse;
+d)
+Geschlecht;
+e)
+Beruf;
+f)
+AHV-Versichertennummer;
+g)
+Datum der Diagnose;
+h)
+Lokalisation, Histologie, Dignität und Grading;
+i)
+Basis der Diagnose;
+j)
+Anlass der Konsultation, die zur Diagnose führte;
+k)
+Stadium der Ausdehnung der Erkrankung bei Diagnose;
+l)
+Erst-Therapien;
+m)
+Vitalstatus.
+5
+Der Betreiber des Krebsregisters trifft die für die Gewährleistung der Datensicherheit erforderlichen technischen und organisatorischen Massnahmen und regelt die Zugriffsberechtigung seiner Mitarbeitenden. Der Regierungsrat kann den Betreiber ermächtigen, die nicht anonymisierten Daten an andere von der öffentlichen Hand geführte Krebsregister weiterzuleiten.*
 § 8
 c) Besondere Vorkehren gegen Gesundheitsschädigungen
 1
@@ -126,6 +163,10 @@ a)
 Bau, Unterhalt und Benützung allgemein zugänglicher Einrichtungen;
 b)
 die Ausübung von Gewerben.
+
+3
+
+811.11
 § 9
 
 3. Aufgaben der Einwohnergemeinden: Schulärztlicher Dienst,
@@ -137,6 +178,19 @@ vom Kanton betriebenen Schulen und Anstalten trifft der Regierungsrat
 die entsprechenden Regelungen.
 2
 Die Einwohnergemeinden sorgen für die Schulzahnpflege. Die Durchführung wird durch die Spezialgesetzgebung geregelt.
+
+3bis Versorgungssicherheit*
+§ 9bis* Versorgungssicherheit
+1
+Die Spitalversorgung bzw. die stationäre Pflege in Heimen und die ambulante Pflege zu Hause erfolgen nach den Bestimmungen des Spitalgesetzes1) bzw. des Sozialgesetzes2).
+2
+Die ambulante Gesundheitsversorgung der Bevölkerung wird prioritär
+durch private Leistungserbringer sichergestellt. Öffentliche Leistungsanbieter nehmen im Rahmen von Leistungsaufträgen und gesetzlichen Rahmenvorgaben ergänzende Funktionen wahr.
+3
+In Bereichen, in denen eine bedarfsgerechte Versorgung der Bevölkerung
+anderweitig nicht gewährleistet ist, kann der Kanton den Aufbau und
+Betrieb ambulanter Einrichtungen mit finanziellen Beiträgen und anderen
+geeigneten Massnahmen unterstützen.
 
 4. Heilpersonen
 4.1. Gemeinsame Bestimmungen
@@ -157,7 +211,13 @@ medizinischen Berufe, die Psychotherapeuten und Psychotherapeutinnen
 (§ 26), die Heilpraktiker und Heilpraktikerinnen, Homöopathen und Homöopathinnen (§ 27) sowie die anderen Berufe der Gesundheitspflege
 nach § 28.
 
-3
+1)
+2)
+
+4
+
+BGS 811.11.
+BGS 831.1.
 
 811.11
 § 11
@@ -183,8 +243,8 @@ ihrem Wohnort aus im Kanton Solothurn ausüben.
 Die Bewilligung wird erteilt, wenn der Gesuchsteller oder die Gesuchstellerin:
 a)
 handlungsfähig ist;
-b)
-die körperlichen und geistigen Voraussetzungen für die Berufsausübung erfüllt;
+b)* vertrauenswürdig ist sowie körperlich und geistig Gewähr bietet für
+eine einwandfreie Berufsausübung;
 c)
 die durch dieses Gesetz bzw. durch die Vollzugsgesetzgebung verlangten fachlichen Voraussetzungen erfüllt.
 2
@@ -210,22 +270,34 @@ bei schwerwiegenden Widerhandlungen gegen dieses Gesetz.
 Der Entzug kann für die ganze oder einen Teil der Berufstätigkeit auf bestimmte Zeit oder dauernd erfolgen.
 3
 In leichteren Fällen kann eine Verwarnung mit Androhung des Bewilligungsentzugs ausgesprochen werden.
+§ 14bis* Disziplinarmassnahmen
+1
+Bei Verletzung der Vorschriften dieses Gesetzes oder der darauf gestützten Ausführungsbestimmungen kann die Aufsichtsbehörde folgende Disziplinarmassnahmen anordnen:
+a)
+Verwarnung;
+b)
+Busse bis 20'000 Franken;
+c)
+Verbot der Berufsausübung für die ganze oder einen Teil der Berufstätigkeit auf bestimmte Zeit oder dauernd.
+5
+
+811.11
+Die Gerichts- und Verwaltungsbehörden melden der Aufsichtsbehörde
+Vorfälle, welche die Vorschriften dieses Gesetzes oder der darauf gestützten Ausführungsbestimmungen verletzen oder bei denen ein entsprechender erhärteter Verdacht besteht.
+2
+
 § 15* 6. Berufsausübung
 1
 Die Inhaber und Inhaberinnen einer Bewilligung haben die bewilligte Tätigkeit persönlich und mit aller Sorgfalt auszuüben.
 2
 Bei Verhinderung aus persönlichen Gründen (Krankheit, Ferien, etc.) ist
 vorübergehend die Vertretung durch eine Person zulässig, welche die fachlichen und persönlichen Voraussetzungen dieses Gesetzes, der Vollzugsoder der Spezialgesetzgebung erfüllt.
-4
-
-811.11
+3
 Die Anstellung von Mitarbeiterinnen und Mitarbeitern der gleichen Berufsgattung, welche die fachlichen Voraussetzungen dieses Gesetzes, der
 Vollzugs- oder der Spezialgesetzgebung erfüllen ist zulässig; der Regierungsrat legt die maximale Anzahl der möglichen Anstellungen sowie die
 Stellenprozente fest.
 4
 Der Regierungsrat regelt die Tätigkeit der Stellvertreter und Stellvertreterinnen sowie der Mitarbeiter und Mitarbeiterinnen auf dem Verordnungsweg.
-3
-
 § 16*
 
 …
@@ -252,6 +324,10 @@ zur Durchsetzung von Honorarforderungen in Betreibungs- und Gerichtsverfahren ge
 Berufsgeheimnis erstreckt sich nur auf Daten, die prozessual von Bedeutung sind;
 3
 Die Aussageverweigerungsrechte des Bundesrechts bleiben vorbehalten.*
+
+6
+
+811.11
 § 19
 10. Anzeigepflicht und Anzeigerecht
 1
@@ -262,6 +338,9 @@ Kinderschutzes und der Jugendfürsorge erfordern.
 2
 Sie sind ohne Rücksicht auf die Bindung an das Berufsgeheimnis ermächtigt, den zuständigen Behörden Wahrnehmungen zu melden, die auf ein
 Verbrechen oder Vergehen gegen Leib und Leben, die öffentliche Gesundheit oder die sexuelle Integrität schliessen lassen.
+2bis
+Sie sind zu Meldungen für wissenschaftliche Untersuchungen gemäss §
+7, insbesondere für die Erstellung und Führung des Krebsregisters, verpflichtet, sofern die betroffene Person der Weitergabe der Daten ausdrücklich zugestimmt hat.*
 3
 Vorbehalten bleiben die spezialrechtlichen Meldepflichten.
 § 20
@@ -272,9 +351,6 @@ Die Inhaber und Inhaberinnen einer Bewilligung haben über ihre Berufstätigkeit
 Die Eintragungen müssen das Wesentliche über die einzelnen Behandlungsfälle enthalten.
 3
 Die medizinischen Akten sind während 10 Jahren aufzubewahren.
-5
-
-811.11
 § 21
 12. Bekanntmachungen
 1
@@ -301,6 +377,10 @@ Im Interesse des öffentlichen Gesundheitswesens kann in Ausnahmefällen
 die Berufsausübungsbewilligung auch Personen mit einem gleichwertigen
 anderen Diplom erteilt werden. Die Bewilligungen können mit Auflagen
 über Art, Dauer und Ort der Tätigkeit verbunden werden.
+
+7
+
+811.11
 § 24
 c) Beistandspflicht und Notfalldienst
 1
@@ -318,12 +398,7 @@ Die Ärzte und Ärztinnen, Zahnärzte und Zahnärztinnen sowie Chiropraktoren un
 Patienten und Patientinnen zu Lasten des zuständigen Gemeinwesens nach
 dem Krankenkassentarif bzw. Sozialtarif zu behandeln.
 
-6
-
-811.11
-
 4.3. Psychotherapeuten und Psychotherapeutinnen
-
 § 26
 1
 Die Bewilligung zur Berufsausübung als Psychotherapeut oder Psychotherapeutin wird Bewerbern und Bewerberinnen ohne Arztdiplom erteilt, die
@@ -332,6 +407,9 @@ ausweisen können.
 2
 Der Regierungsrat regelt die ausnahmsweise Anerkennung einer von Absatz 1 abweichenden Grundausbildung sowie die weiteren Einzelheiten für
 die Bewilligungserteilung durch Verordnung.
+3
+Nach Inkrafttreten des Psychologieberufegesetzes wird die Bewilligung
+zur Berufsausübung als Psychotherapeut oder Psychotherapeutin Bewerberinnen und Bewerbern erteilt, welche die Voraussetzungen der Bundesgesetzgebung über die Psychologieberufe erfüllen.*
 
 4.4. Heilpraktiker und Heilpraktikerinnen, Homöopathen
 und Homöopathinnen
@@ -341,7 +419,12 @@ Die Bewilligung zur Berufsausübung als Heilpraktiker oder Heilpraktikerin sowie
 wird Personen erteilt, die sich über eine umfassende Ausbildung ausweisen
 können. Der Regierungsrat regelt die Zulassungsbedingungen und die Berufsausübung durch Verordnung.
 
+8
+
 4.5. Andere Berufe der Gesundheitspflege
+
+811.11
+
 § 28
 Voraussetzungen für die Bewilligung, Berufsausübung
 1
@@ -362,18 +445,13 @@ den öffentlichen und privaten Spitälern (§§ 44, 48), in den Alters- und Pfle
 Untersuchung und Behandlung von Patienten und Patientinnen haben
 sich nach den anerkannten Berufsgrundsätzen, der Verhältnismässigkeit
 und der Wirtschaftlichkeit zu richten.
-
-7
-
-811.11
+2
 Die Patienten und Patientinnen haben Anspruch auf Achtung ihrer persönlichen Freiheit und ihrer Würde.
 3
 Die Patienten und Patientinnen haben das Recht auf Information und
 Selbstbestimmung.
 4
 Vorbehalten bleiben die Zwangsmassnahmen, die dieses Gesetz oder andere Gesetze ausdrücklich vorsehen.
-2
-
 § 31
 3. Aufklärung
 1
@@ -399,9 +477,14 @@ Der Umfang der Aufklärung richtet sich nach dem Willen der aufzuklärenden Pers
 1
 Die Patienten und Patientinnen bzw. ihre Vertreter oder Vertreterinnen
 können ihre Krankengeschichte und deren Unterlagen einsehen oder Kopien davon verlangen.
-2
+
+9
+
+811.11
 Das Einsichtsrecht besteht nicht für persönliche Notizen der Heilpersonen
 sowie für persönliche Angaben von Dritten.
+2
+
 § 33
 5. Auskunft an Dritte
 1
@@ -426,10 +509,6 @@ a) Grundsatz
 Sämtliche medizinischen und pflegerischen Massnahmen (insbesondere
 körperliche Eingriffe, Untersuchungen und Behandlungen) bedürfen der
 Zustimmung der Patienten und Patientinnen.
-
-8
-
-811.11
 § 35
 b) Nicht urteilsfähige Patienten und Patientinnen
 1
@@ -455,9 +534,14 @@ informieren.
 2
 Diese Information kann unterbleiben, wenn der Patient oder die Patientin dies aus wichtigen Gründen verlangt oder der Entmündigungsgrund in
 keinem Zusammenhang mit dem medizinischen Eingriff steht.
+
+10
+
+811.11
 § 36bis* d) Besonderer Schutz urteilsunfähiger oder unmündiger Personen
 1
-Urteilsunfähigen oder unmündigen Personen dürfen keine Organe, Gewebe und Zellen entnommen werden.
+Urteilsunfähigen oder unmündigen Personen dürfen keine Organe,
+Gewebe und Zellen entnommen werden.
 2
 Ausnahmen gemäss Artikel 13 Absatz 2 Buchstabe I des Bundesgesetzes
 über die Transplantation von Organen, Geweben und Zellen 1) werden
@@ -478,14 +562,6 @@ soweit eine gewünschte Massnahme gegen eine gesetzliche Vorschrift verstösst;
 b)
 wenn konkrete Anhaltspunkte dafür bestehen, dass der Patient oder
 die Patientin in der Zwischenzeit den Willen geändert hat.
-
-1)
-
-SR 810.21.
-
-9
-
-811.11
 § 38
 8. Ablehnung durch die Heilperson
 1
@@ -508,6 +584,14 @@ Obduktion zur Sicherung der Diagnose anordnen, insbesondere wenn Verdacht auf ei
 2
 Vorbehalten bleibt die Obduktion nach Artikel 253 der Schweizerischen
 Strafprozessordnung.*
+
+1)
+
+SR 810.21.
+
+11
+
+811.11
 § 42
 12. Beanstandung und Beschwerde
 1
@@ -532,11 +616,8 @@ Untersuchung, Behandlung und Pflege kranker oder verletzter Personen
 oder zur Geburtshilfe dienen.
 § 44*
 
-10
-
 …
 
-811.11
 § 45*
 
 …
@@ -565,6 +646,10 @@ der interne Notfalldienst im Rahmen ihres medizinischen Konzeptes
 gewährleistet ist.
 3
 Ist eine dieser Voraussetzungen nicht mehr gegeben, wird die Bewilligung nach erfolgloser Verwarnung entzogen.
+
+12
+
+811.11
 § 49
 
 V. Besondere Patientenrechte und -pflichten für Spitäler und andere stationäre und teilstationäre Einrichtungen
@@ -591,6 +676,15 @@ Besteht der Patient oder die Patientin gegen den ärztlichen Rat auf Entlassung,
 1
 Der Regierungsrat wählt eine kantonale Ethikkommission. Er kann die
 Ethikkommission eines anderen Kantons für zuständig erklären.
+§ 51ter* e) Visuelle Überwachung
+1
+Zur Sicherheit der Patienten und Patientinnen können Spitäler folgende
+Überwachungen durchführen:
+a)
+auf den Intensivpflegestationen mit Echtzeitübertragung ohne Speicherung;
+b)
+bei den Notfallzutritten mit Aufzeichnung und Speicherung bis zu
+96 Stunden.
 § 52
 
 2. Besondere Bestimmungen für psychisch- und suchtkranke Personen
@@ -598,10 +692,6 @@ a) Freiwilliger Klinikeintritt
 1
 Der freiwillige Eintritt in eine Klinik für psychisch Kranke bedarf eines
 ärztlichen Zeugnisses und der schriftlichen Zustimmung der kranken Person.
-
-11
-
-811.11
 § 53
 b) Zwangsweise Einweisung
 1
@@ -611,12 +701,15 @@ gelten die Artikel 397 a-f, 314 a und 405 a des Schweizerischen Zivilgesetzbuche
 § 54
 c) Beschränkungen
 1
-Die Freiheit der Patienten und Patientinnen darf nur eingeschränkt werden, sofern dies zum Schutz der Gesundheit oder Sicherheit des Betroffe nen oder von Dritten erforderlich ist.
-2
+Die Freiheit der Patienten und Patientinnen darf nur eingeschränkt werden, sofern dies zum Schutz der Gesundheit oder Sicherheit des Betroffenen oder von Dritten erforderlich ist.
+
+13
+
+811.11
 Die Anwendung von Zwangsmassnahmen wie physischer Zwang, Fixation,
 Isolation und Zwangsmedikation ist auf Notfälle zu beschränken. Diese
-Massnahmen dürfen nur angewendet werden, um eine unmittelbare Gefahr für Leib und Leben des Patienten oder der Patientin sowie Dritter abzuwenden oder eine schwerwiegende akute Störung des Zusammenlebens
-zu beseitigen.
+Massnahmen dürfen nur angewendet werden, um eine unmittelbare Gefahr für Leib und Leben des Patienten oder der Patientin sowie Dritter
+abzuwenden oder eine schwerwiegende akute Störung des Zusammenlebens zu beseitigen.
 3
 Zwangsmassnahmen dürfen nur so lange angewendet werden, als die
 Notsituation andauert. Sie sind in den Krankenunterlagen festzuhalten,
@@ -628,6 +721,8 @@ mit ihren Angehörigen und Dritten kann ärztlicher Kontrolle unterstellt
 und eingeschränkt werden, sofern es zum Schutz des Patienten oder der
 Patientin sowie von Drittpersonen notwendig ist. Davon ausgenommen ist
 der Verkehr mit Behörden und Rechtsvertretern oder Rechtsvertreterinnen.
+2
+
 § 55
 d) Rechtsschutz
 1
@@ -650,16 +745,18 @@ Träger beteiligen oder Errichtung und Betrieb durch Beiträge unterstützen.
 2. Bewilligungspflicht privater Einrichtungen
 1
 Der Betrieb privater Laboratorien, medizinischer Institute, privater Ausbildungsstätten für Gesundheitsberufe und anderer Einrichtungen der Gesundheitspflege bedarf einer Bewilligung des Departementes.
-12
-
-811.11
+2
 Die Bewilligung wird erteilt, wenn sich Leitung und Personal über die
 notwendigen fachlichen Fähigkeiten ausweisen, die erforderlichen Ausrüstungen vorhanden sind und eine gute Betriebsführung gewährleistet ist.
 Sind Teile dieser Voraussetzungen nicht mehr gegeben, so wird die Bewilligung nach erfolgloser Verwarnung entzogen.
-2
+
+14
 
 7. Massnahmen gegen übertragbare
 Krankheiten
+
+811.11
+
 § 58
 
 1. Zuständigkeit
@@ -707,10 +804,6 @@ die Desinfektion von Räumen, Wohnungen und Gebäuden.
 3
 Diese Zwangsmassnahmen dürfen nur angeordnet werden, wenn sich die
 Ausbreitung einer übertragbaren Krankheit auf andere Weise nicht wirksam bekämpfen lässt.
-
-13
-
-811.11
 § 61
 3. Übernahme der Kosten
 1
@@ -720,8 +813,12 @@ a-c verfügten Massnahme, soweit nicht Versicherungen leistungspflichtig
 sind.
 2
 Gesunden Personen, die durch Massnahmen gemäss § 60 Absatz 2 literae a-d einen Erwerbsausfall erleiden, entschädigt der Kanton diesen, soweit er nicht anderweitig gedeckt ist. Personen, die sich nicht an die Anordnungen der zuständigen Organe halten, ist die Entschädigung zu kürzen.
-3
+15
+
+811.11
 Untersuchungen, die vom Departement angeordnet, von den anerkannten Laboratorien durchgeführt werden und der Abklärung von übertragbaren Krankheiten dienen, bezahlt der Kanton, soweit die Kosten nicht anderweitig gedeckt sind.
+3
+
 § 62
 4. Impfungen
 1
@@ -736,15 +833,26 @@ erklären.
 1
 Soweit nicht besondere Strafbestimmungen anwendbar sind, wird mit
 Busse bestraft, wer vorsätzlich oder fahrlässig:*
-a)
-ohne behördliche Bewilligung einen medizinischen Beruf, einen anderen Beruf der Gesundheitspflege oder eine Heiltätigkeit ausübt
-oder sich dafür empfiehlt;
-b)
+a)*
+ohne behördliche Bewilligung einen medizinischen Beruf oder einen
+anderen Beruf der Gesundheitspflege ausübt oder sich dafür empfiehlt;
+b)*
 als Inhaber oder Inhaberin einer nach diesem Gesetz ausgestellten
-Bewilligung seine Befugnisse überschreitet oder gegen seine Berufspflichten verstösst;
-c)
-sonstwie den gesundheitspolizeilichen Vorschriften dieses Gesetzes
-oder der darauf gestützten Vorschriften zuwiderhandelt.
+Bewilligung seine oder ihre Befugnisse überschreitet;
+c)*
+als Inhaber oder Inhaberin einer nach diesem Gesetz ausgestellten
+Bewilligung gegen die Berufspflichten oder die Patientenrechte verstösst;
+d)*
+ohne behördliche Bewilligung einen nach diesem Gesetz bewilligungspflichtigen Betrieb betreibt oder sich dafür empfiehlt;
+e)*
+die Verkaufs-, Werbe- oder Sponsoringverbote für Tabakwaren gemäss § 6bis missachtet;
+f)*
+als Betreiber oder Betreiberin einer dem Rauchverbot unterliegenden Stätte oder als deren Besucher oder Besucherin gegen die Bestimmungen zum Schutz vor Passivrauchen verstösst;
+g)*
+die Zwangsmassnahmen gemäss § 60 missachtet.
+2
+Strafuntersuchungsbehörden und Gerichte haben die Strafentscheide gegen Bewilligungsinhaber und Bewilligungsinhaberinnen, welche die Berufsausübung bzw. die Voraussetzungen der Berufsausübung betreffen,
+dem für das Gesundheitswesen zuständigen Departement mitzuteilen.*
 § 64
 2. Beschlagnahme
 1
@@ -758,11 +866,12 @@ zur unrechtmässigen Abgabe bestimmt sind.
 Das Departement verfügt die Rückgabe der beschlagnahmten Gegenstände, sobald keine Gefahr mehr besteht. Ist mit einer dauernden Gefahr
 zu rechnen, so verfügt es die Verwertung oder die Vernichtung. Der Eigentümer oder die Eigentümerin erhält einen allfälligen Verwertungserlös
 nach Abzug der Kosten.
-3
-Vorbehalten bleiben die Vorschriften der Schweizerischen Strafprozessordnung.*
-14
+16
 
 811.11
+Vorbehalten bleiben die Vorschriften der Schweizerischen Strafprozessordnung.*
+3
+
 § 65
 3. Übergangsbestimmungen
 1
@@ -808,9 +917,6 @@ das Gesetz über die Errichtung einer kantonalen psychiatrischen Klinik vom 17. 
 j)
 das Reglement über die Aufsichtskommission der Kantonalen Psychiatrischen Klinik, Kantonsratsbeschluss vom 30. Mai 1876 mit den
 seitherigen Änderungen;10)
-k)
-der Kantonsratsbeschluss über die Organisation, Landwirtschaft, finanzielle Verhältnisse usw. der Heil- und Pflegeanstalt Rosegg vom
-4. Dezember 1875;11)
 1)
 2)
 3)
@@ -821,7 +927,6 @@ der Kantonsratsbeschluss über die Organisation, Landwirtschaft, finanzielle Ver
 8)
 9)
 10)
-11)
 
 BGS 811.11.
 BGS 815.111.
@@ -833,11 +938,11 @@ GS 78, 60.
 BGS 811.212.
 BGS 817.321.
 GS 58, 36.
-GS 57, 406.
 
-15
+17
 
 811.11
+k)
 l)
 m)
 n)
@@ -846,6 +951,8 @@ p)
 q)
 r)
 
+der Kantonsratsbeschluss über die Organisation, Landwirtschaft, finanzielle Verhältnisse usw. der Heil- und Pflegeanstalt Rosegg vom
+4. Dezember 1875;1)
 der Kantonsratsbeschluss über die Beteiligung des Kantons an der
 Stiftung Solothurnische Heilstätte Allerheiligenberg vom 3. Dezember 1908;2)
 der Kantonsratsbeschluss über die Errichtung eines kantonalen Pflegeheims im ehemaligen Kurhaus Fridau bei Egerkingen vom 29.
@@ -881,6 +988,7 @@ Die Referendumsfrist ist am 14. Mai 1999 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 2. Juli 1999.
 Inkrafttreten am 1. Januar 2000.
 
+1)
 2)
 3)
 4)
@@ -890,8 +998,9 @@ Inkrafttreten am 1. Januar 2000.
 8)
 9)
 
-16
+18
 
+GS 57, 406.
 GS 64, 379.
 BGS 817.331.
 BGS 811.412.
@@ -903,7 +1012,7 @@ Aufgrund der geänderten Bestimmungen über das obligatorische Gesetzesrefendum 
 1998) unterliegt das Gesetz lediglich dem fakultativen Referendum.
 
 811.11
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 12.05.2004
 12.05.2004
@@ -942,6 +1051,25 @@ Element
 10.03.2010
 10.03.2010
 10.03.2010
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
 
 01.01.2006
 01.01.2006
@@ -954,6 +1082,25 @@ Element
 01.01.2011
 01.01.2011
 01.01.2011
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
 
 § 18 Abs. 2
 § 23 Abs. 1
@@ -966,6 +1113,25 @@ Element
 § 41 Abs. 2
 § 63 Abs. 1
 § 64 Abs. 3
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 7 Abs. 4
+§ 7 Abs. 5
+Titel 3bis
+§ 9bis
+§ 13 Abs. 1, b)
+§ 14bis
+§ 19 Abs. 2bis
+§ 26 Abs. 3
+§ 51ter
+§ 63 Abs. 1, a)
+§ 63 Abs. 1, b)
+§ 63 Abs. 1, c)
+§ 63 Abs. 1, d)
+§ 63 Abs. 1, e)
+§ 63 Abs. 1, f)
+§ 63 Abs. 1, g)
+§ 63 Abs. 2
 
 Änderung
 aufgehoben
@@ -987,35 +1153,98 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 
 GS Fundstelle
--
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
 
-17
+19
 
 811.11
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 6bis
+§ 7 Abs. 2
+§ 7 Abs. 3
+§ 7 Abs. 4
+§ 7 Abs. 5
+Titel 3bis
+§ 9bis
+§ 13 Abs. 1, b)
+§ 14bis
 § 15
 § 16
 § 18
 
 Beschluss
 26.11.2006
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
 23.08.2005
 23.08.2005
 23.08.2005
 
 Inkrafttreten
 01.07.2007
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
 01.04.2006
 01.04.2006
 01.01.2006
 
 § 18 Abs. 2
 § 18 Abs. 3
+§ 19 Abs. 2bis
 § 23 Abs. 1
+§ 26 Abs. 3
 § 36bis
 § 41 Abs. 2
 § 42 Abs. 1, b)
@@ -1024,13 +1253,24 @@ Inkrafttreten
 § 46
 § 47
 § 51bis
+§ 51ter
 § 63 Abs. 1
+§ 63 Abs. 1, a)
+§ 63 Abs. 1, b)
+§ 63 Abs. 1, c)
+§ 63 Abs. 1, d)
+§ 63 Abs. 1, e)
+§ 63 Abs. 1, f)
+§ 63 Abs. 1, g)
+§ 63 Abs. 2
 § 64 Abs. 3
 § 65 Abs. 3
 
 23.08.2005
 10.03.2010
+09.11.2011
 23.08.2005
+09.11.2011
 26.11.2006
 10.03.2010
 26.11.2006
@@ -1039,13 +1279,24 @@ Inkrafttreten
 12.05.2004
 12.05.2004
 26.11.2006
+09.11.2011
 10.03.2010
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
+09.11.2011
 10.03.2010
 26.11.2006
 
 01.01.2006
 01.01.2011
+01.04.2012
 01.01.2006
+01.04.2012
 01.01.2007
 01.01.2011
 01.01.2007
@@ -1054,13 +1305,30 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2007
+01.04.2012
 01.01.2011
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
+01.04.2012
 01.01.2011
 01.01.2007
 
-18
+20
 
 Änderung
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
 eingefügt
 totalrevidiert
 aufgehoben
@@ -1068,7 +1336,9 @@ Sachüberschrift
 geändert
 geändert
 geändert
+eingefügt
 geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -1077,9 +1347,37 @@ aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
+eingefügt
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
 geändert
 eingefügt
 
 GS Fundstelle
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
+GS 2011, 31
 -
