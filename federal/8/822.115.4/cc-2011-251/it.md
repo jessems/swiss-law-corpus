@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordinanza del DEFR del 21 aprile 2011 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base"
 lang: "it"
-version: "2011-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20110515/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20110515-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFE
 sulle deroghe al divieto del lavoro notturno e domenicale
 durante la formazione professionale di base
-del 21 aprile 2011 (Stato 15 maggio 2011)
+del 21 aprile 2011 (Stato 1° aprile 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visto l’articolo 14 dell’ordinanza del 28 settembre 20071 sulla protezione
@@ -379,7 +379,11 @@ assistente di studio medico AFC;
 
 e.
 
-assistente di studio veterinario AFC.
+assistente di studio veterinario AFC;
+
+f.2
+
+addetta alle cure sociosanitarie CFP/addetto alle cure sociosanitarie CFP.
 
 2 Le persone in formazione a partire dai 17 anni compiuti sono autorizzate a lavorare
 
@@ -394,6 +398,9 @@ Costruzione di binari
 
 Per l’occupazione di persone che seguono la formazione professionale di base di
 costruttrice di binari AFC/costruttore di binari AFC (campo professionale Costruzione delle vie di traffico) si applicano le seguenti disposizioni:
+
+2
+
 a.
 
 le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
@@ -410,7 +417,15 @@ c.
 
 una settimana di lavoro notturno deve essere seguita da almeno una settimana di lavoro diurno.
 
+Introdotta dal n. I dell'O del DFE del 3 feb. 2012, in vigore dal 1° apr. 2012
+(RU 2012 927).
+
+5
+
+822.115.4
 Art. 12
+
+Tutela dei lavoratori
 
 Tecnica di palcoscenico
 
@@ -423,11 +438,6 @@ a.
 le persone in formazione a partire dai 16 anni compiuti sono autorizzate a
 lavorare al massimo cinque notti alla settimana e al massimo 10 notti
 all’anno;
-5
-
-822.115.4
-
-Tutela dei lavoratori
 
 b.
 
@@ -456,14 +466,14 @@ Art. 13
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DFE del 29 maggio 20082 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
+L’ordinanza del DFE del 29 maggio 20083 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
 Art. 14
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 15 maggio 2011.
 
-2
+3
 
 6
 

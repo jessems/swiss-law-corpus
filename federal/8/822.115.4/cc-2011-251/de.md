@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Verordnung des WBF vom 21. April 2011 über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung"
 lang: "de"
-version: "2011-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20110515/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20110515-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-251-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EVD
 über die Ausnahmen vom Verbot von Nacht- und
 Sonntagsarbeit während der beruflichen Grundbildung
-vom 21. April 2011 (Stand am 15. Mai 2011)
+vom 21. April 2011 (Stand am 1. April 2012)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf Artikel 14 der Jugendarbeitsschutzverordnung vom
@@ -330,6 +330,10 @@ Gesundheitswesen
 
 1 Die Bestimmungen gelten für folgende berufliche Grundbildungen:
 
+2
+
+4
+
 a.
 
 Fachfrau Gesundheit EFZ/Fachmann Gesundheit EFZ;
@@ -348,20 +352,23 @@ medizinische Praxisassistentin EFZ/medizinischer Praxisassistent EFZ;
 
 e.
 
-tiermedizinische Praxisassistentin EFZ/tiermedizinischer Praxisassistent
-EFZ.
+tiermedizinische Praxisassistentin EFZ/tiermedizinischer Praxisassistent EFZ;
 
-2 Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 2 Nächte pro Woche
+f.2
 
-und höchstens 10 Nächte pro Jahr arbeiten.
+Assistentin Gesundheit und Soziales EBA/Assistent Gesundheit und Soziales EBA.
 
-4
+Eingefügt durch Ziff. I der V des EVD vom 3. Febr. 2012, in Kraft seit 1. April 2012
+(AS 2012 927).
 
 Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit
 während der beruflichen Grundbildung
 
 822.115.4
 
+2 Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 2 Nächte pro Woche
+
+und höchstens 10 Nächte pro Jahr arbeiten.
 3 Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens einen Sonntag oder
 
 einen den Sonntagen gleichgestellten Feiertag pro Monat arbeiten, jedoch höchstens
@@ -423,26 +430,25 @@ Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 2 Sonn- oder
 Feiertage pro Monat arbeiten, jedoch höchstens 2 Feiertage pro Jahr, die
 nicht auf einen Sonntag fallen.
 
-Art. 13
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung des EVD vom 29. Mai 20082 über die Ausnahmen vom Verbot von
-Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
-
-2
-
-[AS 2008 2473, 2009 1613, 2010 533 1507]
-
 5
 
 822.115.4
-Art. 14
+Art. 13
 
 Arbeitnehmerschutz
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung des EVD vom 29. Mai 20083 über die Ausnahmen vom Verbot von
+Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
+Art. 14
 
 Inkrafttreten
 
 Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 
+3
+
 6
+
+[AS 2008 2473, 2009 1613, 2010 533 1507]
