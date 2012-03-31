@@ -4,8 +4,8 @@ sr: "910.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordinanza del 16 giugno 2006 concernente le tasse dell'Ufficio federale dell'agricoltura (Ordinanza sulle tasse UFAG)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20120101-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente le tasse dell’Ufficio federale dell’agricoltura
 (Ordinanza sulle tasse UFAG)
-del 16 giugno 2006 (Stato 1° gennaio 2012)
+del 16 giugno 2006 (Stato 1° aprile 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge federale del 21 marzo 19971 sull’organizzazione
@@ -76,8 +76,8 @@ Agricoltura
 
 disciplinate nell’allegato 6 dell’ordinanza del 26 ottobre 20117 sulle importazioni
 agricole.8
-2 ...9
-3 ...10
+2 …9
+3 …10
 
 Art. 3a11
 
@@ -253,8 +253,9 @@ del mosto d’uva parzialmente fermentato (art. 2 cpv. 1 lett. b)
 4
 
 Aggiornato dall’art. 85 n. 2 dell’O del 12 mag. 2010 sui prodotti fitosanitari
-(RU 2010 2331) e dall’art. 61 n. 2 dell’O del 27 ott. 2010 sulla protezione dei vegetali,
-in vigore dal 1° lug. 2011 (RU 2010 6167).
+(RU 2010 2331), dall’art. 61 n. 2 dell’O del 27 ott. 2010 sulla protezione dei vegetali
+(RU 2010 6167) e dal n. I dell’O del 26 ott. 2011, in vigore dal 1° apr. 2012
+(RU 2011 5293).
 RS 910.18
 RS 910.181
 RS 912.1
@@ -540,6 +541,15 @@ Rilascio di un certificato fitosanitario
 Trattamento di una domanda d’importazione
 
 50
+
+9.4
+
+Controllo alla frontiera per merci provenienti da Stati terzi:
+a. tassa minima per invio
+b. inoltre, per ogni invio parziale
+
+50
+10
 
 25
 

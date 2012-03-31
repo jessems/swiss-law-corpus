@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Verordnung vom 16. Juni 2006 über Gebühren des Bundesamtes für Landwirtschaft (GebV-BLW)"
 short: "GebV-BLW"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20120101-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 910.11
 
 (GebV-BLW)
-vom 16. Juni 2006 (Stand am 1. Januar 2012)
+vom 16. Juni 2006 (Stand am 1. April 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -97,10 +97,11 @@ Gebührenbemessung
 2 Ist in den Anhängen kein Ansatz oder statt einer Pauschale ein Gebührenrahmen
 festgelegt, so werden die Gebühren, gegebenenfalls innerhalb des Rahmens, nach
 Zeitaufwand berechnet. Der Stundenansatz beträgt je nach erforderlicher Sachkenntnis des ausführenden Personals 90–200 Franken.
-3 Verursacht eine Verfügung oder Dienstleistung, für die in den Anhängen ein An-
+3 Verursacht
 
-satz festgelegt ist, einen aussergewöhnlich hohen Aufwand, so werden die Gebühren
-nach Absatz 2 bemessen.
+eine Verfügung oder Dienstleistung, für die in den Anhängen ein
+Ansatz festgelegt ist, einen aussergewöhnlich hohen Aufwand, so werden die
+Gebühren nach Absatz 2 bemessen.
 Art. 5
 
 Gebührenzuschlag
@@ -245,8 +246,9 @@ vergorenen Traubenmost (Art. 2 Abs. 1 Bst. b)
 19
 
 Bereinigt gemäss Art. 61 Ziff. 2 der Pflanzenschutzverordnung vom 27. Okt. 2010
-(AS 2010 6167) und Art. 85 Ziff. 2 der Pflanzenschutzmittelverordnung vom 12. Mai
-2010, in Kraft seit 1. Juli 2011 (AS 2010 2331).
+(AS 2010 6167), Art. 85 Ziff. 2 der Pflanzenschutzmittelverordnung vom 12. Mai 2010
+(AS 2010 2331) und Ziff. I der V vom 26. Okt. 2011, in Kraft seit 1. April 2012
+(AS 2011 5293).
 SR 910.18
 SR 910.181
 SR 912.1
@@ -524,6 +526,15 @@ Ausstellen eines Pflanzenschutzzeugnisses
 Behandlung einer Einfuhrbewilligung
 
 50
+
+9.4
+
+Grenzkontrolle für Waren mit Herkunft aus Drittstaaten:
+a. Grundgebühr pro Sendung
+b. zusätzlich für jede Teilsendung
+
+50
+10
 
 25
 

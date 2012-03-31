@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/415"
 title: "Ordonnance du 16 juin 2006 relative aux émoluments perçus par l'Office fédéral de l'agriculture (OEmol-OFAG)"
 short: "OEmol-OFAG"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20120101-fr-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/415/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-415-20120401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ par l’Office fédéral de l’agriculture
 910.11
 
 (OEmol-OFAG)
-du 16 juin 2006 (Etat le 1er janvier 2012)
+du 16 juin 2006 (Etat le 1er avril 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -81,8 +81,8 @@ Dérogations au champ d’application
 
 produits agricoles avec permis général d’importation (PGI) sont fixés à l’annexe 6
 de l’ordonnance du 26 octobre 2011 sur les importations agricoles7.8
-2 ...9
-3 ...10
+2 …9
+3 …10
 
 Art. 3a11
 
@@ -99,9 +99,10 @@ Calcul des émoluments
 lieu d’un forfait, les émoluments sont calculés en fonction du temps consacré, le cas
 échéant dans les limites de la fourchette tarifaire. Le tarif horaire est de 90 à
 200 francs selon les connaissances requises de la part du personnel exécutant.
-3 Lorsqu’une décision ou une prestation pour laquelle un tarif est fixé dans les an-
+3 Lorsqu’une décision ou une prestation pour laquelle un tarif est fixé dans les
 
-nexes occasionne un travail d’une ampleur inhabituelle, les émoluments sont calculés selon l’al. 2.
+annexes occasionne un travail d’une ampleur inhabituelle, les émoluments sont
+calculés selon l’al. 2.
 Art. 5
 
 Supplément
@@ -138,7 +139,7 @@ Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le
 Introduit par le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2315).
 
-Emoluments perçus par l'Office fédéral de l'agriculture
+Emoluments perçus par l’Office fédéral de l’agriculture
 
 Art. 6
 
@@ -261,14 +262,14 @@ de raisin partiellement fermentés (art. 2, al. 1, let. b)
 
 4
 
-Mise à jour selon selon l’art. 61 ch. 2 de l’O du 27 oct. 2010 sur la protection des
-végétaux, (RO 2010 6167) et l’art. 85 ch. 2 de l’O du 12 mai 2010 sur les produits phytosanitaires, en vigueur le 1er juillet 2011 (RO 2010 2331).
+Mise à jour selon selon l’art. 61 ch. 2 de l’O du 27 oct. 2010 sur la protection des végétaux (RO 2010 6167), l’art. 85 ch. 2 de l’O du 12 mai 2010 sur les produits phytosanitaires (RO 2010 2331) et le ch. I de l’O du 26 oct. 2011, en vigueur le 1er avril 2012 (RO
+2011 5293).
 RS 910.18
 RS 910.181
 RS 912.1
 RS 916.145.211
 
-Emoluments perçus par l'Office fédéral de l'agriculture
+Emoluments perçus par l’Office fédéral de l’agriculture
 
 910.11
 
@@ -498,12 +499,11 @@ premier titulaire (art. 9)
 6
 
 RS 916.171
-[RO 1999 1780 2748 annexe 5 ch. 6, 2001 3294 ch. II 14, 2002 4065, 2003 4927,
-2005 973 2695 ch. II 19, 5555, 2007 4477 ch. IV 70, 2008 3655 4377 annexe 5 ch. 14,
-2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du
-26 oct. 2011 (RS 916.307).
+[RO 1999 1780 2748, 2001 3294, 2002 4065, 2003 4927, 2005 973 2695 5555, 2007
+4477, 2008 3655 4377, 2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement
+l’O du 26 oct. 2011 (RS 916.307).
 
-Emoluments perçus par l'Office fédéral de l'agriculture
+Emoluments perçus par l’Office fédéral de l’agriculture
 
 910.11
 
@@ -541,6 +541,16 @@ Etablissement d’un certificat phytosanitaire
 Traitement d’un permis d’importation
 
 50
+
+9.4
+
+Contrôle à la frontière pour les marchandises provenant d’Etats
+tiers:
+a. émolument de base par lot
+b. en plus, pour chaque lot partiel
+
+50
+10
 
 25
 
@@ -631,7 +641,7 @@ Introduite par le ch. II al. 1 de l’O du 12 mai 2010 (RO 2010 2315). Mise à j
 ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5853).
 RS 919.117.72
 
-Emoluments perçus par l'Office fédéral de l'agriculture
+Emoluments perçus par l’Office fédéral de l’agriculture
 
 910.11
 
