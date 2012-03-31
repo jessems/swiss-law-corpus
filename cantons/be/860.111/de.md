@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/102114/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/102127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -684,6 +684,54 @@ Art. 25b [Eingefügt am 2. 11. 2011]
 Die Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger an den Pflegekosten
 entspricht maximal der nach Artikel 25a Absatz 5 des Bundesgesetzes vom 18. März 1994 über die
 Krankenversicherung (KVG) [SR 832.10] zulässigen Beteiligung.
+Art. 25c [Eingefügt am 2. 11. 2011]
+Pflegekosten im ambulanten Bereich
+1. Beitrag des Kantons
+1 Das ALBA vergütet den Erbringern von Leistungen der ambulanten Pflege die nicht von den
+
+Sozialversicherungen und den Leistungsempfängerinnen und Leistungsempfängern gedeckten
+Pflegekosten der Leistungsempfängerinnen und Leistungsempfänger mit Wohnsitz im Kanton Bern.
+2 Diese betragen für
+
+CHF pro Stunde
+a
+
+Abklärung und Beratung
+
+15.95,
+
+b
+
+Behandlungspflege
+
+15.95,
+
+c
+
+Grundpflege
+
+15.95.
+
+Art. 25d [Eingefügt am 2. 11. 2011]
+2. Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
+1 Leistungsempfängerinnen und Leistungsempfänger, die das 65. Altersjahr vollendet haben, beteiligen
+
+sich im Rahmen ihrer finanziellen Leistungsfähigkeit an den Pflegekosten.
+2 Die Kostenbeteiligung entspricht maximal der nach Artikel 25a Absatz 5 KVG zulässigen Beteiligung.
+3 Bis zu einem massgebenden Einkommen von 50 000 Franken sind die Leistungsempfängerinnen und
+
+Leistungsempfänger von der Kostenbeteiligung befreit.
+4 Ab einem massgebenden Einkommen von 100 000 Franken wird die maximale Kostenbeteiligung
+
+erhoben.
+5 Das massgebende Einkommen setzt sich zusammen aus dem steuerbaren Einkommen zuzüglich eines
+
+Zehntels des steuerbaren Vermögens.
+6 Die Kostenbeteiligung wird linear zwischen dem Minimalansatz von einem Franken bei einem
+
+massgebenden Einkommen von 50 001 Franken und dem Maximalansatz entsprechend dem
+tatsächlichen massgebenden Einkommen und Vermögen gemäss der im Anhang 1 enthaltenen Formel
+festgelegt.
 Art. 26 [Fassung vom 21. 9. 2005]
 Ausgabenbefugnisse
 1 Die Bau- und Investitionsbeiträge des Kantons werden vom Regierungsrat bewilligt.
@@ -695,7 +743,6 @@ der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistun
 4 Die Beiträge der Gemeinden werden von dem für die Bewilligung der Ausgabe zuständigen
 
 Gemeindeorgan bewilligt.
-
 Art. 27
 Festsetzung der Beiträge
 1 Die Beiträge an die Leistungserbringer werden grundsätzlich leistungsorientiert und soweit möglich
@@ -731,6 +778,7 @@ Eigenmittel der Leistungserbringer.
 
 Eigenmittel zu erlassen.
 Art. 29
+
 Tarife
 1 Die Modalitäten der Tarifanwendung sind in den Leistungsverträgen zu regeln.
 2 Die GEF wird zum Erlass von Tarifvorschriften ermächtigt.
@@ -762,7 +810,6 @@ abzüglich allfälliger Kostenvergütungen Dritter.
 4 Der Kanton führt die Differenz zwischen den Bonus- und Maluszahlungen gemäss Artikel 80d Absatz 3
 
 und 4 SHG dem Lastenausgleich zu. [Eingefügt am 2. 11. 2011]
-
 Art. 32a [Eingefügt am 2. 11. 2011]
 Sozialinspektion
 1. Sozialinspektorate der Gemeinden
@@ -872,14 +919,15 @@ sowie Zahnärztinnen und Zahnärzte sind lastenausgleichsberechtigt, soweit sie 
 Sozialversicherungen getragen werden.
 Art. 34
 Besoldungs- und Weiterbildungsaufwendungen
+
 1 Die Aufwendungen der Gemeinden für die Besoldung und Weiterbildung des Fachpersonals und für die
 
 Besoldung des Administrativpersonals der Sozialdienste werden mit Pauschalbeträgen in den
 Lastenausgleich einbezogen.
-2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 181 500 Franken [Fassung vom 1. 3. 2011] .
+2 Die Pauschale beträgt für jede bewilligte Fachpersonalstelle 183 900 Franken [Fassung vom 27. 3.2012] .
 
-Für das Fachpersonal in berufsbegleitender Ausbildung wird die Pauschale um 22 600 Franken [Fassung
-vom 1. 3. 2011] gekürzt.
+Für das Fachpersonal in berufsbegleitender Ausbildung wird die Pauschale um 22 900 Franken [Fassung
+vom 27. 3.2012] gekürzt.
 3 Die GEF setzt die Pauschalen jeweils auf Jahresbeginn im Umfang der vom Regierungsrat für das
 
 Kantonspersonal beschlossenen Anpassung der Gehälter neu fest. [Fassung vom 21. 9. 2005]
@@ -911,7 +959,6 @@ Weiterbildung verbinden. [Fassung vom 27. 10. 2010]
 
 Sozialversicherungs-, Erwachsenen- und Kindesschutzrecht sowie absolvierte Ausbildungspraktika.
 [Fassung vom 27. 10. 2010]
-
 4 Ebenfalls als Fachpersonal gelten Personen ohne die erforderliche Fachausbildung, welche
 
 a
@@ -943,6 +990,7 @@ die eine Pauschale dem Lastenausgleich zugeführt werden kann.
 
 September einen Stellenplan für das Fachpersonal zur Genehmigung ein. Der Stellenplan hat die für die
 Bedarfsbeurteilung notwendigen Angaben zu enthalten.
+
 3 Das SOA überprüft den von den Trägerschaften der Sozialdienste nachzuweisenden Stellenbedarf. Es
 
 berücksichtigt die Zahl der bearbeiteten Fälle, deren Zusammensetzung und Veränderung sowie
@@ -1022,6 +1070,7 @@ Besoldungsaufwendungen für Personen, die in der entsprechenden Institution für
 Fachausbildung Praktika absolvieren, zu berücksichtigen. [Fassung vom 20. 10. 2004]
 Art. 41a [Eingefügt am 20. 10. 2004]
 2. Ohne Ermächtigung
+
 Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gelten die
 Kostenvergütungen gemäss der Gesetzgebung über den Straf- und Massnahmenvollzug sowie die
 fürsorgerische Freiheitsentziehung und die Aufwendungen im Rahmen der Gesetzgebung über die
@@ -1070,7 +1119,6 @@ Massgaben des Bevölkerungsanteils gutgeschrieben oder belastet.
 4.3 Verfahren
 Art. 42 [Fassung vom 20. 10. 2004]
 Abrechnung mit dem Sozialamt
-
 1 Jede Gemeinde rechnet mit dem SOA den lastenausgleichsberechtigten Aufwand separat ab.
 2 Gemeinden mit einem gemeinsamen Sozialdienst können die Sitzgemeinde oder die Trägerschaft des
 
@@ -1100,6 +1148,7 @@ für Gemeinden und Raumordnung (AGR) über den Finanzhaushalt der Gemeinden einh
 2 Die Weiterentwicklung der Buchungsweisungen des AGR im Bereich der Sozialhilfe erfolgt im
 
 Einvernehmen mit dem SOA.
+
 Art. 44
 Datenlieferung
 1 Die Gemeinden sind verpflichtet, dem SOA bis Ende März jedes Jahres die statistischen Angaben über
@@ -1159,6 +1208,7 @@ Sprachheilschule Münchenbuchsee, BSG 862.61] (Schulheimverordnung, SHV) wird wi
 Art. 49
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
+
 1. Verordnung vom 28. Juni 1995 über den Tarif für ärztliche Leistungen auf Kosten der
 Fürsorgebehörden (Ärztlicher Fürsorgetarif, AFT),
 2. Verordnung vom 28. Juni 1978 zum Bundesgesetz über die Zuständigkeit für die Unterstützung
@@ -1212,6 +1262,7 @@ Berechnung Bonus-Malus
 Ga = 843 * (AAusa) + 7892 * (AELa) + 7 * (BevDa) – 38
 Wenn (Ea im Dreijahresdurchschnitt) < (Ga im Dreijahresdurchschnitt) *
 0.7 = Bonus
+
 Wenn (Ea im Dreijahresdurchschnitt) > (Ga im Dreijahresdurchschnitt) *
 1.3 = Malus
 AAusa Anteil Ausländerinnen und Ausländer der Sozialdienstregion a
@@ -1243,7 +1294,6 @@ wirtschaftliche Hilfe bezogen haben, und setzen die Leistungen aufgrund der neue
 bis spätestens 30. Juni 2006 neu fest.
 2. Die erste Festsetzung der Burgergutsbeiträge nach neuem Recht erfolgt für die Periode 2007 bis
 2010 auf Grund der Bemessungsperiode 2001 bis 2004.
-
 3. Im Jahr 2006 werden die Burgergutsbeiträge noch nach den gemäss Artikel 22 der bisherigen
 Fassung festgesetzten Ansätzen für die Periode 2002-2005 erhoben.
 15.1.2007 V
@@ -1276,6 +1326,7 @@ bis spätestens 31. Dezember 2010 für vorläufig Aufgenommene, die bis am 31. D
 eingereist sind.
 
 4.3.2009 V
+
 BAG 09–31, in Kraft am 1. 1. 2009
 1.7.2009 V
 BAG 09–73, in Kraft am 1. 8. 2009
@@ -1295,7 +1346,7 @@ BAG 11–132, in Kraft am 1. 1. 2012
 Das SOA vergütet den Gemeinden, die eigene Sozialinspektorate führen, im Jahre 2012 eine
 Besoldungskostenpauschale im Betrag von 128 200 Franken pro anrechenbare Stelle.
 14.12.2011 V
-BAG 12–9, in Kraft am 1. 1. 2012
+BAG 12–9, in Kraft am 1. 1. 2012 bzw. 1. 4. 2012
 Die Änderung vom 2. November 2011 (BAG 11–132) der Verordnung vom 24. Oktober 2001 über die
 öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV) wird wie folgt geändert:
 Inkrafttreten
@@ -1304,3 +1355,5 @@ Inkrafttreten
 3. Die Artikel 3a, 3b, 3c, 34, 36, 36a, 37, 38, 38a und 40 treten am 1. Januar 2013 in Kraft.
 4. Die Änderung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar
 1993 (PuG) [BSG 103.1] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+27.3.2012 V
+BAG 12–31, in Kraft am 1. 1. 2012
