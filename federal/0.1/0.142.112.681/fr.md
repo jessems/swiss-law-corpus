@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)"
 short: "ALCP"
 lang: "fr"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20111101-fr-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20120401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er novembre 2011)
+(Etat le 1er avril 2012)
 
 La Confédération suisse,
 d’une part,
@@ -121,7 +121,7 @@ qui ne dépasse pas 90 jours de travail effectif par année civile.
 
 2
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
@@ -249,7 +249,7 @@ ressortissants des Etats membres de la Communauté européenne seront abandonné
 
 4
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
@@ -358,7 +358,7 @@ statistique des activités économiques dans la Communauté européenne (JO L 29
 24.10.1990, p. 1), modifié en dernier lieu par le règlement (CE) no 29/2002 de
 la Commission du 19.12.2001 (JO L 6 du 10.1.2002, p. 3).
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
@@ -465,7 +465,7 @@ stagiaires.
 
 0.142.112.681
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 Jusqu’au
 
@@ -637,7 +637,7 @@ en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411; FF 2008 1927).
 
 0.142.112.681
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 que de Bulgarie et de la Roumanie, les dispositions de l’art. 10, par. 4, du présent
 accord sont applicables aux ressortissants de ces nouveaux Etats membres.
@@ -738,7 +738,7 @@ Introduit par l’art. 2 let. b du prot. du 27 mai 2008 (participation de la Bul
 Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et
 en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411; FF 2008 1927).
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 Art. 12
 
@@ -840,7 +840,7 @@ suspendus dès l’entrée en vigueur du présent accord, dans la mesure où la 
 matière est régie par le présent accord.
 14
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 Art. 21
 
@@ -962,7 +962,7 @@ RS 0.420.513.1
 Cet accord est reconduit pour une durée indéterminée (voir l’art. 1 de l’AF du 13 juin
 2008 – RO 2009 2411).
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 Annexe I32
@@ -1058,7 +1058,7 @@ documents énumérés ci-dessous:
 
 18
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
@@ -1172,7 +1172,7 @@ principe chaque jour, ou au moins une fois par semaine.
 
 20
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
@@ -1263,7 +1263,7 @@ demander à l’indépendant que la présentation:
 
 22
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
@@ -1365,7 +1365,7 @@ fournir un service n’ont pas besoin de titre de séjour pour des séjours inf�
 personnes ont pénétré sur le territoire couvrent leur séjour.
 24
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
@@ -1473,7 +1473,7 @@ conditions prévues au par. 1 du présent article. Les allocations de chômage a
 En Suisse, la couverture de l’assurance-maladie pour les personnes qui n’y élisent pas
 domicile doit comprendre aussi des prestations en matière d’accident et de maternité.
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
@@ -1563,7 +1563,7 @@ le droit de prendre un emploi de durée non limitée41. Un épuisement éventuel
 Ils ne sont pas soumis à la priorité des travailleurs indigènes, ni au contrôle du respect des
 conditions de travail et de salaire dans la branche et le lieu.
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 b)
 
@@ -1665,7 +1665,7 @@ quatre ans d’y retourner et d’y exercer une activité économique.
 
 30
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 Art. 34
 
@@ -1760,7 +1760,7 @@ b.
 
 locaux professionnels ou commerciaux;
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 c.
 
@@ -1841,7 +1841,7 @@ de raccourcir ou de clôturer la période transitoire prévue au point c.
 
 34
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
@@ -1930,7 +1930,7 @@ marché immobilier d’une région donnée, la Slovénie peut demander l’autor
 prendre des mesures de protection pour redresser la situation sur ce marché.
 36
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
@@ -1977,21 +1977,27 @@ Annexe II42
 
 Coordination des systèmes de sécurité sociale
 Art. 1
-(1) Les Parties contractantes conviennent d’appliquer entre elles, dans le domaine
-de la coordination des systèmes de sécurité sociale, les actes communautaires auxquels il est fait référence tels qu’en vigueur à la date de la signature de l’accord et
-tels que modifiés par la section A de la présente annexe ou des règles équivalentes à
-ceux-ci.
-(2) Le terme «Etat(s) membre(s)» figurant dans les actes auxquels il est fait référence à la section A de la présente annexe est considéré renvoyer, en plus des Etats
-couverts par les actes communautaires en question, à la Suisse.
+1. Les parties contractantes conviennent d’appliquer entre elles, dans le domaine de
+la coordination des systèmes de sécurité sociale, les actes juridiques de l’Union
+européenne auxquels il est fait référence dans la section A de la présente annexe, tels
+que modifiés par celle-ci, ou des règles équivalentes à ceux-ci.
+2. Le terme «Etat(s) membre(s)» figurant dans les actes juridiques auxquels il est
+fait référence à la section A de la présente annexe est réputé s’appliquer, outre les
+Etats couverts par les actes juridiques pertinents de l’Union européenne, à la Suisse.
 Art. 2
-(1) Aux fins de l’application de la présente annexe, les parties contractantes prennent en considération les actes communautaires auxquels il est fait référence et tels
-qu’adaptés par la section B de la présente annexe.
-(2) Aux fins de l’application de la présente annexe, les parties contractantes prennent acte des actes communautaires auxquels il est fait référence à la section C de la
-présente annexe.
+1. Aux fins de l’application de la présente annexe, les parties contractantes prennent
+en considération les actes juridiques de l’Union européenne auxquels il est fait
+référence à la section B de la présente annexe.
+2. Aux fins de l’application de la présente annexe, les parties contractantes prennent
+acte des actes juridiques de l’Union européenne auxquels il est fait référence à la
+section C de la présente annexe.
 Art. 3
-(1) Le régime relatif à l’assurance-chômage de travailleurs communautaires bénéficiant d’un titre de séjour suisse d’une durée inférieure à un an est prévu dans un
-protocole à la présente annexe.
-(2) Le protocole fait partie intégrante de la présente annexe.
+1. Des dispositions spéciales concernant le régime transitoire d’assurance chômage
+applicable aux ressortissants de certains Etats membres de l’Union européenne
+bénéficiant d’un titre de séjour suisse d’une durée inférieure à un an, les allocations
+suisses pour impotents et les prestations de la prévoyance professionnelle viellesse,
+survivants et invalidité sont exposées dans le protocole joint à la présente annexe.
+2. Le protocole fait partie intégrante de la présente annexe.
 
 42
 
@@ -2004,66 +2010,70 @@ féd. le 17 déc. 2004 (RO 2006 995 979; FF 2004 5523 6187), l’art. 1 de la D 
 Comité mixte UE-Suisse du 6 juillet 2006 (RO 2006 5851) et l’art. 4 ch. 1 du prot. du
 27 mai 2008 (participation de la Bulgarie et de la Roumanie à la suite de leur adhésion à
 l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 1er juin 2009 (RO
-2009 2421 2411; FF 2008 1927).
+2009 2421 2411; FF 2008 1927). Nouvelle teneur selon le ch. 1 de la D no 1/2012 du
+Comité mixte du 31 mars 2012, en vigueur depuis le 1er avril 2012 (RO 2012 2345).
 
-Libre circulation des personnes – Ac. avec la CE
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
 Section A
-Actes auxquels il est fait référence
+Actes juridiques auxquels il est fait référence
 1.
 
-371 R 140843: Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971,
-relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se
-déplacent à l’intérieur de la Communauté,
+Règlement (CE) no 883/2004 du Parlement européen et du Conseil du
+29 avril 2004 portant sur la coordination des systèmes de sécurité sociale43,
+modifié par le règlement (CE) no 988/2009 du Parlement européen et du
+Conseil du 16 septembre 2009 modifiant le règlement (CE) no 883/2004 portant sur la coordination des systèmes de sécurité sociale, et déterminant le
+contenu de ses annexes44.
+Aux fins du présent accord, le règlement (CE) no 883/2004 est adapté
+comme suit:
 
-modifié et mis à jour par:
-397 R 118: Règlement (CE) no 118/97 du Conseil, du 2 décembre 1996 (JO L 28 du
-30.1.1997, p. 1) portant modification et mise à jour du règlement (CEE) no 1408/71
-relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux
-travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur
-de la Communauté, et du règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE) no 1408/71.
-397 R 1290: Règlement (CE) no 1290/97 du Conseil, du 27 juin 1997 (JO L 176 du
-4.7.1998, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71.
+a) A l’annexe I, section I, le texte suivant est ajouté:
+«Suisse
+Législations cantonales relatives aux avances sur pensions alimentaires fondées sur
+les art. 131, al. 2, et 293, al. 2, du code civil suisse.»;
+b) A l’annexe I, section II, le texte suivant est ajouté:
+«Suisse
+Les allocations de naissance et les allocations d’adoption en application des législations cantonales pertinentes, qui se fondent sur l’art. 3, al. 2, de la loi fédérale sur les
+allocations familiales.»;
+c) A l’annexe II, le texte suivant est ajouté:
+«Allemagne-Suisse
+
 43
+44
+45
+46
+47
+48
+49
 
-N.B. L’acquis tel qu’appliqué par les Etats membres de la Communauté européenne au
-sein de la Communauté européenne au moment de la signature de cet accord:
-Les principes de la totalisation des droits aux allocations de chômage et de leur réalisation
-dans l’Etat du dernier emploi sont applicables indépendamment de la durée de l’emploi.
-Les personnes qui ont occupé un emploi d’une durée inférieure à un an sur le territoire
-d’un Etat membre peuvent y séjourner après la fin de leur emploi pour y chercher un
-emploi pendant un délai raisonnable, qui peut être de six mois, et qui leur permet de
-prendre connaissance des offres correspondant à leur qualifications professionnelles et de
-prendre, le cas échéant, les mesures nécessaires aux fins d’être engagées. Elles peuvent
-également y séjourner après la fin de leur emploi, si elles disposent pour elles-mêmes et
-les membres de leurs familles de moyens financiers suffisants pour ne devoir faire appel
-à l’aide sociale pendant leur séjour et d’une assurance-maladie couvrant l’ensemble des
-risques. Les allocations de chômage auxquelles elles ont droit conformément aux
-dispositions de la législation nationale, le cas échéant complétée par les règles de la
-totalisation, sont à considérer comme des moyens financiers dans ce sens. Sont considérés
-comme suffisants les moyens financiers nécessaires qui dépassent le montant en-dessous
-duquel les nationaux, compte de leur situation personnelle et, le cas échéant, de celle des
-membres de leur famille, peuvent prétendre à des prestations d’assistance. Lorsque cette
-condition ne peut s’appliquer, les moyens financiers du demandeur sont considérés
-comme suffisants lorsqu’ils sont supérieurs au niveau de la pension minimale de sécurité
-sociale versée par l’Etat d’accueil.
-Le travailleur saisonnier peut faire valoir ses droits aux allocations de chômage dans
-l’Etat de son dernier emploi indépendamment de l’échéance de la saison. Il peut y
-séjourner après la fin de son emploi, pourvu qu’il réponde aux conditions décrites au
-paragraphe précédant. S’il se met à la disposition dans l’Etat de sa résidence, il bénéficie
-des prestations de chômage dans ce pays selon les dispositions de l’art. 71
-du règlement 1408/71.
-Le travailleur frontalier peut se mettre à la disposition du marché du travail dans l’Etat de
-sa résidence ou, s’il y a conservé des liens personnels et professionnels tels qu’il y
-dispose des meilleurs chances de réinsertion professionnelle, dans l’Etat de son dernier
-travail. Il réalise ses droits aux allocations de chômage dans l’Etat où il se met à la
-disposition du marché du travail.
+a)
+
+En ce qui concerne la convention de sécurité sociale du 25 février 196445,
+modifiée par les conventions complémentaires no 1 du 9 septembre 197546 et
+no 2 du 2 mars 198947:
+i) le point 9b, par. 1, points 1 à 4 du protocole final (législation applicable
+aux résidents de l’enclave allemande de Büsingen et droit de ceux-ci
+aux prestations de maladie en nature);
+ii) le point 9e, par. 1, let. b, 1re, 2e et 4e phrases, du protocole final (accès à
+l’assurance maladie volontaire en Allemagne suite à un transfert de
+résidence).
+
+b)
+
+En ce qui concerne la convention d’assurance chômage du 20 octobre
+198248, modifiée par le protocole additionnel du 22 décembre 199249:
+i) En application de l’art. 8, par. 5, l’Allemagne (commune de Büsingen)
+participe, à hauteur du montant de la contribution cantonale selon le
+
+JO L 166 du 30.4.2004, p. 1; RS 0.831.109.268.1.
+JO L 284 du 30.10.2009, p. 43.
+RS 0.831.109.136.1
+RS 0.831.109.136.121
+RS 0.831.109.136.122
+RS 0.837.913.6
+RS 0.837.913.61
 
 39
 
@@ -2071,85 +2081,94 @@ disposition du marché du travail.
 
 Amitié. Etablissement et séjour
 
-398 R 1223: Règlement (CE) no 1223/98 du Conseil, du 4 juin 1998 (JO L 168 du
-13.6.1998, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71.
-398 R 1606: Règlement (CE) no 1606/98 du Conseil, du 29 juin 1998 (JO L 209 du
-25.7.1998, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement
-(CEE) no 1408/71, en vue d’étendre leur application aux régimes spéciaux des fonctionnaires.
-399 R 307: Règlement (CE) no 307/1999 du Conseil, du 8 février 1999 (JO L 38 du
-12.2.1999, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71, en vue d’étendre leur application aux étudiants.
-399 R 1399: Règlement (CE) no 1399/1999 du Conseil du 29 avril 1999 modifiant le
-règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurité sociale
-aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille
-qui se déplacent à l’intérieur de la Communauté, et le règlement (CEE) no 574/72
-fixant les modalités d’application du règlement (CEE) no 1408/71 (JO L 164 du
-30.6.1999, p. 1).
-301 R 1386: Règlement (CE) no 1386/2001 du Parlement européen et du Conseil du
-5 juin 2001 modifiant le règlement (CEE) no 1408/71 du Conseil relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non
-salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le règlement (CEE) no 574/72 du Conseil fixant les modalités d’application
-du règlement (CEE) no 1408/71 (JO L 187 du 10.7.2001, p. 1).
-12003 TN 02/02/A: Acte relatif aux conditions d’adhésion à l’Union européenne de
-la République tchèque, de la République d’Estonie, de la République de Chypre, de
-la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la République de
-Slovénie et de la République slovaque, et aux adaptations des traités sur lesquels est
-fondée l’Union européenne, du 16 avril 2003.
-304 R 631: Règlement (CE) no 631/2004 du Parlement européen et du Conseil du
-31 mars 2004, modifiant le règlement (CEE) no 1408/71 du Conseil relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs
-non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
-Communauté, et le règlement (CEE) no 574/72 du Conseil fixant les modalités
-d’application du règlement (CEE) no 1408/71, en ce qui concerne l’alignement des
-droits et la simplification des procédures (JO L 100 du 6.4.2004, p.1).;
+droit suisse, au coût des places effectives de mesures relatives au marché du travail occupées par des travailleurs soumis à cette disposition.
+Espagne-Suisse
+Le point 17 du protocole final de la convention de sécurité sociale du 13 octobre
+196950, modifiée par la convention complémentaire du 11 juin 198251; les personnes
+affiliées au régime d’assurance espagnol en application de cette disposition sont
+exemptées de l’affiliation à l’assurance-maladie suisse.
+Italie-Suisse
+L’art. 9, par. 1, de la convention de sécurité sociale du 14 décembre 196252, modifiée par la convention complémentaire no 1 du 18 décembre 196353, l’accord complémentaire du 4 juillet 196954, le protocole supplémentaire du 25 février 197455 et
+l’accord complémentaire no 2 du 2 avril 198056.»;
+d) A l’annexe IV, le texte suivant est ajouté:
+«Suisse»;
+e) A l’annexe VIII, partie 1, le texte suivant est ajouté:
+«Suisse
+Toutes les demandes de rentes de vieillesse, de survivants et d’invalidité au titre du
+régime de base (loi fédérale sur l’assurance vieillesse et survivants et loi fédérale sur
+l’assurance invalidité) ainsi que les rentes de vieillesse au titre du régime obligatoire
+de prévoyance professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité).»;
+f) A l’annexe VIII, partie 2, le texte suivant est ajouté:
+«Suisse
+Les rentes de vieillesse, de survivants et d’invalidité au titre du régime obligatoire de
+prévoyance professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse,
+survivants et invalidité).»;
+g) A l’annexe IX, partie II, le texte suivant est ajouté:
+«Suisse
+Les rentes de survivants et d’invalidité au titre du régime obligatoire de prévoyance
+professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants
+et invalidité).»;
+
+50
+51
+52
+53
+54
+55
+56
 
 40
 
-Libre circulation des personnes – Ac. avec la CE
+RS 0.831.109.332.2
+RO 1983 1369
+RS 0.831.109.454.2
+RS 0.831.109.454.22
+RS 0.831.109.454.21
+RS 0.831.109.454.211
+RS 0.831.109.454.24
+
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
-Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement (CE)
-no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des sociétés, de la politique de la
-concurrence, de l’agriculture (y compris la législation vétérinaire et phytosanitaire),
-de la politique des transports, de la fiscalité, des statistiques, de l’énergie, de
-l’environnement, de la coopération dans les domaines de la justice et des affaires
-intérieures, de l’union douanière, des relations extérieures, de la politique étrangère
-et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et
-de la Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
-Aux fins du présent accord, le règlement est adapté comme suit:
-a) l’art. 95bis n’est pas applicable.
-b) l’art. 95ter n’est pas applicable.
-c) l’annexe I, section I, est complétée par le texte suivant:
-Suisse
-Si une institution suisse est l’institution compétente pour l’octroi des prestations de
-soins de santé conformément au titre III, chap. 1, du règlement:
-Est considérée comme travailleur salarié au sens de l’art. 1, point a), ii), du règlement toute personne qui est travailleur salarié au sens de la Loi fédérale sur
-l’assurance-vieillesse et survivants44.
-Est considérée comme travailleur non salarié au sens de l’art. 1, point a), ii), du
-règlement toute personne qui est travailleur non salarié au sens de la Loi fédérale sur
-l’assurance-vieillesse et survivants.
-d) l’annexe I, section II, est complétée par le texte suivant:
-Suisse
-Pour déterminer le droit aux prestations en nature en application du titre III, chap. 1,
-du règlement, le terme «membre de la famille» désigne le conjoint ainsi que les
-enfants de moins de 18 ans révolus et ceux de moins de 25 ans révolus qui fréquentent une école ou poursuivent des études ou un apprentissage.
-e) l’annexe II, section I, est complétée par le texte suivant:
-Suisse
-Les allocations familiales aux indépendants en application des législations cantonales pertinentes (Grisons, Lucerne et Saint-Gall).
+h) A l’annexe X, le texte suivant est ajouté:
+«Suisse
+1. Les prestations complémentaires (Loi fédérale sur les prestations complémentaires du 19 mars 1965) et les prestations similaires prévues par les législations cantonales.
+2. Les rentes pour cas pénibles au titre de l’assurance invalidité (art. 28, al. 1bis), de
+la loi fédérale sur l’assurance invalidité du 19 juin 1959, dans sa version révisée du 7
+octobre 1994).
+3. Les prestations non contributives de type mixte en cas de chômage, prévues par
+les législations cantonales.
+4. Les rentes extraordinaires non contributives en faveur d’invalides (art. 39 de la
+loi fédérale sur l’assurance invalidité du 19 juin 1959) qui n’ont pas été soumis,
+avant leur incapacité de travail, à la législation suisse sur la base d’une activité
+salariée ou non salariée.»;
+i) A l’annexe XI, le texte suivant est ajouté:
+«Suisse
+1. L’art. 2 de la loi fédérale sur l’assurance vieillesse et survivants ainsi que l’art. 1
+de la loi fédérale sur l’assurance invalidité, qui régissent l’assurance facultative dans
+ces branches d’assurance pour les ressortissants suisses résidant dans un Etat auquel
+le présent accord ne s’applique pas, sont applicables aux personnes résidant hors de
+Suisse qui sont des ressortissants des autres Etats auxquels le présent accord
+s’applique ainsi qu’aux réfugiés et apatrides résidant sur le territoire de ces Etats,
+lorsque ces personnes déclarent leur adhésion à l’assurance facultative au plus tard
+une année à compter du jour où elles ont cessé d’être couvertes par l’assurance
+vieillesse, survivants et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans.
+2. Lorsqu’une personne cesse d’être couverte par l’assurance vieillesse, survivants
+et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq
+ans, elle a le droit de continuer l’assurance avec l’accord de l’employeur, si elle
+travaille dans un Etat auquel le présent accord ne s’applique pas pour le compte d’un
+employeur en Suisse et si elle en fait la demande dans un délai de 6 mois à compter
+du jour où elle cesse d’être assurée.
+3. Assurance obligatoire dans l’assurance maladie suisse et possibilités d’exemptions:
+a)
 
-44
-
-RS 831.10
+Les dispositions juridiques suisses régissant l’assurance-maladie obligatoire
+s’appliquent aux personnes suivantes qui ne résident pas en Suisse:
+i) les personnes soumises aux dispositions juridiques suisses en vertu du
+titre II du règlement;
+ii) les personnes pour lesquelles la Suisse assumera la charge des prestations en vertu des art. 24, 25 et 26 du règlement;
+iii) les personnes au bénéfice de prestations de l’assurance chômage suisse;
 
 41
 
@@ -2157,174 +2176,239 @@ RS 831.10
 
 Amitié. Etablissement et séjour
 
-f) l’annexe II, section II, est complétée par le texte suivant:
-Suisse
-Les allocations de naissance et les allocations d’adoption en application des législations cantonales pertinentes sur les prestations familiales (Fribourg, Genève, Jura,
-Lucerne, Neuchâtel, Schaffhouse, Schwyz, Soleure, Uri, Valais, Vaud).
-g) l’annexe II, section III, est complétée par le texte suivant:
-Suisse
-Néant.
-h) l’annexe IIbis est complétée par le texte suivant:
-Suisse
-a)
-
-Les prestations complémentaires (loi fédérale sur les prestations complémentaires du 19 mars 196545) et les prestations similaires prévues par les
-législations cantonales.
-
-a1) L’allocation pour impotent [loi fédérale du 19 juin 1959 sur l’assurance
-invalidité (LAI)46 et loi fédérale du 20 décembre 1946 sur l’assurance vieillesse et survivants (LAVS)47 dans leurs versions révisées du 8 octobre
-1999].
+iv) les membres de la famille des personnes visées aux points i) et iii) ou
+d’un travailleur salarié ou non salarié résidant en Suisse qui est assuré
+au titre du régime d’assurance maladie suisse, sauf si ces membres de la
+famille résident dans l’un des Etats suivants: le Danemark, l’Espagne,
+la Hongrie, le Portugal, la Suède ou le Royaume-Uni;
+v) les membres de la famille des personnes visées au point ii) ou d’un titulaire de pension résidant en Suisse qui est assuré au titre du régime
+d’assurance maladie suisse, sauf si ces membres de la famille résident
+dans l’un des Etats suivants: le Danemark, le Portugal, la Suède ou le
+Royaume-Uni.
+On entend par «membres de la famille», les personnes qui sont des membres
+de la famille au sens de la législation de l’Etat de résidence.
 b)
 
-Les rentes pour cas pénibles de l’assurance-invalidité (art. 28, par. 1bis, de la
-loi fédérale sur l’assurance-invalidité du 19 juin 1959 dans sa version révisée
-du 7 octobre 199448).
+Les personnes visées au point a) peuvent, à leur demande, être exemptées de
+l’assurance obligatoire tant qu’elles résident dans l’un des Etats suivants et
+qu’elles prouvent qu’elles y bénéficient d’une couverture en cas de maladie:
+l’Allemagne, l’Autriche, la France et l’Italie et, en ce qui concerne les personnes visées au point a) iv) et v), la Finlande et, en ce qui concerne les personnes visées au point a) ii), le Portugal.
+Cette demande:
+aa) doit être déposée dans les trois mois qui suivent la survenance de
+l’obligation de s’assurer en Suisse; lorsque, dans des cas justifiés, la
+demande est déposée après ce délai, l’exemption entre en vigueur dès le
+début de l’assujettissement à l’obligation d’assurance;
+bb) vaut pour l’ensemble des membres de la famille résidant dans le même
+Etat.
 
-c)
-
-Les prestations non contributives de type mixte en cas de chômage, prévues
-par les législations cantonales.
-
-i) l’annexe III, partie A, est complétée par le texte suivant:
-Allemagne-Suisse
-a)
-
-45
-46
-47
-48
-49
-50
-51
+4. Lorsqu’une personne soumise à la législation suisse en vertu du titre II du règlement est assujettie, pour l’assurance maladie, conformément au point 3, let. b), aux
+dispositions juridiques d’un autre Etat relevant du champ d’application du présent
+accord, les coûts des prestations en nature en cas d’accident non professionnel sont
+répartis pour moitié entre l’organisme d’assurance suisse couvrant les accidents
+professionnels et non professionnels et les maladies professionnelles et l’organisme
+d’assurance maladie compétent de l’autre Etat, lorsqu’il existe un droit à prestations
+de la part des deux organismes. L’assureur suisse compétent pour les accidents
+professionnels et non professionnels et les maladies professionnelles prend à sa
+charge l’intégralité des coûts en cas d’accident professionnel, d’accident sur le
+chemin du travail ou de maladie professionnelle, même s’il existe un droit à prestations de la part d’un organisme d’assurance maladie du pays de résidence.
+5. Les personnes qui travaillent en Suisse, mais qui n’y résident pas, et qui sont
+couvertes par une assurance obligatoire dans leur Etat de résidence en vertu du point
+3, let. b), ainsi que les membres de leur famille, bénéficient des dispositions de l’art.
+19 du règlement pendant leur séjour en Suisse.
+6. Aux fins de l’application des art. 18, 19, 20 et 27 du règlement en Suisse,
+l’assureur compétent prend en charge la totalité des coûts facturés.
 
 42
 
-En ce qui concerne la convention de sécurité sociale du 25 février 196449
-modifiée par les conventions complémentaires no 150 du 9 septembre 1975 et
-no 251 du 2 mars 1989
-i) l’art. 4, par. 2, de ..., en ce qui concerne le paiement de prestations en
-espèces à des personnes résidant dans un Etat tiers;
-ii) le point 9b, par. 1, points 2 à 4, du protocole final;
-iii) le point 9e, par. 1, let. b, phrases 1, 2 et 4, du protocole final.
-
-RS 831.30
-RS 831.20
-RS 831.10
-RS 831.20
-RS 0.831.109.136.1
-RS 0.831.109.136.121
-RS 0.831.109.136.122
-
-Libre circulation des personnes – Ac. avec la CE
-
-b)
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
-En ce qui concerne l’accord d’assurance-chômage du 20 octobre 198252,
-modifié par le protocole additionnel du 22 décembre 199253,
-i) l’art. 7, par. 1;
-ii) l’art. 8, par. 5. L’Allemagne (commune de Büsingen) participe, à hauteur du montant de la contribution cantonale selon le droit suisse, au
-coût des places effectives de mesures relatives au marché du travail
-occupées par des travailleurs soumis à cette disposition.
+7. Les périodes d’assurance d’indemnités journalières accomplies dans l’assurance
+d’un autre Etat auquel le présent accord s’applique sont prises en compte pour
+réduire ou lever une éventuelle réserve dans l’assurance d’indemnités journalières en
+cas de maternité ou de maladie lorsque la personne s’assure auprès d’un assureur
+suisse dans les trois mois après sa sortie de l’assurance étrangère.
+8. Lorsqu’une personne qui exerçait en Suisse une activité lucrative salariée ou non
+salariée couvrant ses besoins vitaux a dû cesser son activité suite à un accident ou
+une maladie et qu’elle n’est plus soumise à la législation suisse sur l’assurance
+invalidité, elle est considérée comme couverte par cette assurance pour l’octroi de
+mesures de réadaptation jusqu’au paiement d’une rente d’invalidité ainsi que durant
+la période pendant laquelle elle bénéficie de ces mesures, à condition qu’elle n’ait
+pas repris une nouvelle activité hors de Suisse.».
+2.
 
-Autriche-Suisse
-L’art. 4 de la convention de sécurité sociale54 du 15 novembre 1967 modifiée par les
-conventions complémentaires no 155 du 17 mai 1973, no 256 du 30 novembre 1977,
-no 357 du 14 décembre 1987 et no 458 du 11 décembre 1996, en ce qui concerne le
-paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
-Belgique-Suisse
-a)
+Règlement (CE) no 987/2009 du Parlement européen et du Conseil du
+16 septembre 2009 fixant les modalités d’application du règlement (CE)
+no 883/2004 portant sur la coordination des systèmes de sécurité sociale57.
+Aux fins du présent accord, le règlement (CE) no 987/2009 est adapté comme suit:
 
-L’art. 3, par. 1, de la convention de sécurité sociale59 du 24 septembre 1975
-en ce qui concerne le paiement de prestations en espèces à des personnes
-résidant dans un Etat tiers.
+A l’annexe 1, le texte suivant est ajouté:
+«L’accord franco-suisse du 26 octobre 200458 fixant les modalités particulières de
+règlement des créances de soin de santé
+L’accord italo-suisse du 20 décembre 200559 fixant les modalités particulières de
+règlement des créances de soin de santé».
+3.
 
-b)
+Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à
+l’application des régimes de sécurité sociale aux travailleurs salariés, aux
+travailleurs non salariés et aux membres de leur famille qui se déplacent à
+l’intérieur de la Communauté60, modifié en dernier lieu par le règlement
+(CE) no 592/2008 du Parlement européen et du Conseil du 17 juin 200861, tel
+qu’applicable entre la Suisse et les Etats membres avant l’entrée en vigueur
+de la présente décision, dans la mesure où le règlement (CE) no 883/2004 ou
+(CE) no 987/2009 y fait référence ou lorsque des affaires qui ont eu lieu par
+le passé sont concernées.
 
-Le point 4 du protocole final de ladite convention en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
+4.
 
-Danemark-Suisse
-L’art. 6 de la convention de sécurité sociale60 du 5 janvier 1983 modifiée par les
-conventions complémentaires no 161 du 18 septembre 1985 et no 262 du 11 avril
-1996, en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
-Espagne-Suisse
-a)
+Règlement (CEE) nº 574/72 du Conseil, du 21 mars 1972, fixant les modalités d’application du règlement (CEE) no 1408/71 relatif à l’application des
+régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non
+salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
+Communauté62, modifié en dernier lieu par le règlement (CE) no 120/2009
 
-52
-53
-54
-55
-56
 57
 58
 59
 60
 61
 62
-63
-64
 
-L’art. 2 de la convention de sécurité sociale63 du 13 octobre 1969 modifiée
-par la convention complémentaire64 du 11 juin 1982, en ce qui concerne le
-paiement de prestations en espèces à des personnes résidant dans un Etat
-tiers.
-
-RS 0.837.913.6
-RS 0.837.913.61
-RS 0.831.109.163.1
-RO 1974 1168
-RO 1979 1595
-RO 1989 2437
-RO 2001 2442
-RS 0.831.109.172.1
-RS 0.831.109.314.1
-RS 0.831.109.314.111
-RS 0.831.109.314.112
-RS 0.831.109.332.2
-RO 1983 1369
+JO L 284 du 30.10.2009, p. 1; RS 0.831.109.268.11.
+Pas publié au RO.
+Pas publié au RO.
+RO 2004 121, 2008 4219 4273, 2009 4831.
+JO L 177 du 4.7.2008, p. 1.
+RO 2005 3909, 2008 4273, 2009 621 4845
 
 43
 
 0.142.112.681
-b)
 
 Amitié. Etablissement et séjour
 
-Le point 17 du protocole final à ladite convention; les personnes assurées
-dans l’assurance espagnole en application de cette disposition sont exemptées de l’affiliation à l’assurance-maladie suisse.
+du 9 février 200963, tel qu’applicable entre la Suisse et les Etats membres
+avant l’entrée en vigueur de la présente décision, dans la mesure où le
+règlement (CE) no 883/2004 ou (CE) no 987/2009 y fait référence ou lorsque
+des affaires qui ont eu lieu par le passé sont concernées.
+5.
 
-Finlande-Suisse
-L’art. 5, par. 2, de la convention de sécurité sociale65 du 28 juin 1985.
-France-Suisse
-L’art. 3, par. 1, de la convention de sécurité sociale66 du 3 juillet 1975 en ce qui
-concerne le paiement de prestations en espèces à des personnes résidant dans un Etat
-tiers.
-Grèce-Suisse
-L’art. 4 de la convention de sécurité sociale67 du 1er juin 1973 en ce qui concerne le
-paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
-Italie-Suisse
-a)
+Directive 98/49/CE du Conseil du 29 juin 1998 relative à la sauvegarde des
+droits à pension complémentaire des travailleurs salariés et non salariés qui
+se déplacent à l’intérieur de la Communauté64.
 
-L’art. 3 deuxième phrase de la convention de sécurité sociale68 du
-14 décembre 1962 modifiée par la convention complémentaire69 du
-18 décembre 1963, l’accord complémentaire no 170 du 4 juillet 1969, le protocole supplémentaire71 du 25 février 1974 et l’accord complémentaire
-no 272 du 2 avril 1980, en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers;
+Section B
+Actes juridiques que les parties contractantes
+prennent en considération
+1.
 
-b)
+Décision A1 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 12 juin 2009 concernant l’établissement
+d’une procédure de dialogue et de conciliation relative à la validité des
+documents, à la détermination de la législation applicable et au service des
+prestations au titre du règlement (CE) no 883/2004 du Parlement européen et
+du Conseil65.
 
-L’art. 9, par. 1, de ladite convention.
+2.
 
-Luxembourg-Suisse
-L’art. 4, par. 2, de la convention de sécurité sociale73 du 3 juin 1967 modifiée par la
-convention complémentaire74 du 26 mars 1976.
-Pays-Bas-Suisse
-L’art. 4, deuxième phrase, de la convention de sécurité sociale75 du 27 mai 1970.
+Décision A2 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 12 juin 2009 concernant l’interprétation de
+l’art. 12 du règlement (CE) no 883/2004 du Parlement européen et du
+Conseil relatif à la législation applicable aux travailleurs salariés détachés et
+aux travailleurs non salariés qui exercent temporairement une activité en
+dehors de l’Etat compétent66.
 
+3.
+
+Décision A3 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 17 décembre 2009 concernant la totalisation
+des périodes de détachement ininterrompues accomplies conformément au
+règlement (CEE) no 1408/71 du Conseil et au règlement (CE) no 883/2004
+du Parlement européen et du Conseil67.
+
+4.
+
+Décision E1 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 12 juin 2009 établissant les modalités pratiques concernant la période transitoire aux fins de l’échange de données par
+voie électronique visé à l’art. 4 du règlement (CE) no 987/2009 du Parlement
+européen et du Conseil68.
+
+5.
+
+Décision F1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’interprétation de
+l’art. 68 du règlement (CE) no 883/2004 du Parlement européen et du
+
+63
+64
 65
 66
 67
 68
+
+44
+
+JO L 39 du 10.2.2009, p. 29.
+JO L 209 du 25.7.1998, p. 46.
+JO C 106 du 24.4.2010, p. 1.
+JO C 106 du 24.4.2010, p. 5.
+JO C 149 du 8.6.2010, p. 3.
+JO C 106 du 24.4.2010, p. 9.
+
+Libre circulation des personnes. Ac. avec la CE
+
+0.142.112.681
+
+Conseil relatif aux règles de priorité en cas de cumul de prestations familiales69.
+6.
+
+Décision H1 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 12 juin 2009 concernant la transition des
+règlements du Conseil (CEE) no 1408/71 et (CEE) no 574/72 aux règlements
+du Parlement européen et du Conseil (CE) no 883/2004 et (CE) no 987/2009
+et l’application des décisions et recommandations de la commission administrative pour la coordination des systèmes de sécurité sociale70.
+
+7.
+
+Décision H2 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 12 juin 2009 concernant le mode de fonctionnement et la composition de la commission technique pour le traitement
+de l’information près la commission administrative pour la coordination des
+systèmes de sécurité sociale71.
+
+8.
+
+Décision H3 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 15 octobre 2009 relative à la date à prendre
+en compte pour établir les taux de change visée à l’art. 90 du règlement (CE)
+no 987/2009 du Parlement européen et du Conseil72.
+
+9.
+
+Décision H4 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 22 décembre 2009 concernant la composition et les modalités de fonctionnement de la commission des comptes près
+la commission administrative pour la coordination des systèmes de sécurité
+sociale73.
+
+10.
+
+Décision H5 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 18 mars 2010 concernant la coopération dans
+le domaine de la lutte contre les fraudes et les erreurs dans le cadre des
+règlements (CE) no 883/2004 du Conseil et (CE) no 987/2009 du Parlement
+européen et du Conseil portant sur la coordination des systèmes de sécurité
+sociale74.
+
+11.
+
+Décision P1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’interprétation de
+l’art. 50, par. 4, de l’art. 58 et de l’art. 87, par. 5, du règlement (CE)
+no 883/2004 du Parlement européen et du Conseil pour la liquidation des
+prestations d’invalidité, de vieillesse et de survivant75.
+
+12.
+
+Décision S1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant la carte européenne
+d’assurance-maladie76.
+
 69
 70
 71
@@ -2332,63 +2416,16 @@ L’art. 4, deuxième phrase, de la convention de sécurité sociale75 du 27 mai
 73
 74
 75
-
-44
-
-RS 0.831.109.345.1
-RS 0.831.109.349.1
-RS 0.831.109.372.1
-RS 0.831.109.454.2
-RS 0.831.109.454.22
-RS 0.831.109.454.21
-RS 0.831.109.454.211
-RS 0.831.109.454.24
-RS 0.831.109.518.2
-RO 1977 2094
-RS 0.831.109.636.2
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-Portugal-Suisse
-L’art. 3, deuxième phrase, de la convention de sécurité sociale76 du 11 septembre
-1975 modifiée par l’avenant77 du 11 mai 1994, en ce qui concerne le paiement de
-prestations en espèces à des personnes résidant dans un Etat tiers.
-Royaume-Uni-Suisse
-L’art. 3, par. 1 et 2, de la convention de sécurité sociale78 du 21 février 1968 en ce
-qui concerne le paiement de prestations en espèces à des personnes résidant dans un
-Etat tiers.
-Suède-Suisse
-L’art. 5, par. 2, de la convention de sécurité sociale79 du 20 octobre 1978.
-République tchèque–Suisse
-Néant
-Estonie–Suisse
-Pas de convention
-Chypre–Suisse
-Néant
-Lettonie–Suisse
-Pas de convention
-Lituanie–Suisse
-Pas de convention
-Hongrie–Suisse
-Néant
-Malte–Suisse
-Pas de convention
-Pologne–Suisse
-Pas de convention
-Slovénie–Suisse
-Néant
-
 76
-77
-78
-79
 
-RS 0.831.109.654.1
-RO 1996 949
-RS 0.831.109.367.1
-RS 0.831.109.714.1
+JO C 106 du 24.4.2010, p. 11.
+JO C 106 du 24.4.2010, p. 13.
+JO C 106 du 24.4.2010, p. 17.
+JO C 106 du 24.4.2010, p. 56.
+JO C 107 du 27.4.2010, p. 3.
+JO C 149 du 8.6.2010, p. 5.
+JO C 106 du 24.4.2010, p. 21.
+JO C 106 du 24.4.2010, p. 23.
 
 45
 
@@ -2396,183 +2433,209 @@ RS 0.831.109.714.1
 
 Amitié. Etablissement et séjour
 
-Slovaquie–Suisse
-Néant
-Bulgarie–Suisse
-Néant.
-Roumanie–Suisse
-Pas de convention.
-j) l’annexe III, partie B, est complétée par le texte suivant:
-Allemagne-Suisse
-a)
+13.
 
-En ce qui concerne la convention de sécurité sociale du 25 février 1964
-modifiée par les conventions complémentaires no 1 du 9 septembre 1975 et
-no 2 du 2 mars 1989, l’art. 4, par. 2, en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
+Décision S2 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant les caractéristiques
+techniques de la carte européenne d’assurance-maladie77.
 
-b)
+14.
 
-En ce qui concerne l’accord d’assurance-chômage du 20 octobre 1982,
-modifié par le protocole additionnel du 22 décembre 1992,
-i) l’art. 7, par. 1;
-ii) l’art. 8, par. 5. L’Allemagne (commune de Büsingen) participe, à hauteur du montant de la contribution cantonale selon le droit suisse, au
-coût des places effectives de mesures relatives au marché du travail
-occupées par des travailleurs soumis à cette disposition.
+Décision S3 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 définissant les prestations visées
+par l’art. 19, par. 1, et l’art. 27, par. 1, du règlement (CE) no 883/2004 du
+Parlement européen et du Conseil ainsi que par l’art. 25, section A, par. 3, du
+règlement (CE) no 987/2009 du Parlement européen et du Conseil78.
 
-Autriche-Suisse
-L’art. 4 de la convention de sécurité sociale du 15 novembre 1967 modifiée par les
-conventions complémentaires no 1 du 17 mai 1973, no 2 du 30 novembre 1977, no 3
-du 14 décembre 1987 et no 4 du 11 décembre 1996, en ce qui concerne le paiement
-de prestations en espèces à des personnes résidant dans un Etat tiers.
-Belgique-Suisse
-a)
+15.
 
-L’art. 3, par. 1, de la convention de sécurité sociale du 24 septembre 1975 en
-ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
+Décision S4 de la commission administrative pour la coordination des systèmes de sécurité sociale du 2 octobre 2009 concernant les modalités de
+remboursement aux fins de l’application des art. 35 et 41 du règlement (CE)
+no 883/2004 du Parlement européen et du Conseil79.
 
-b)
+16.
 
-Le point 4 du protocole final à ladite convention en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
+Décision S5 de la commission administrative pour la coordination des systèmes de sécurité sociale du 2 octobre 2009 concernant l’interprétation de la
+notion de «prestations en nature» définie à l’art. 1, point v bis), du règlement
+(CE) no 883/2004 du Parlement européen et du Conseil en cas de maladie ou
+de maternité et visée aux art. 17, 19, 20 et 22, à l’art. 24, par. 1, aux art. 25 et
+26, à l’art. 27, par. 1, 3, 4 et 5, aux art. 28 et 34 et à l’art. 36, par. 1 et 2, du
+règlement (CE) no 883/2004, et concernant la détermination des montants à
+rembourser en vertu des art. 62, 63 et 64 du règlement (CE) no 987/2009 du
+Parlement européen et du Conseil80.
 
-Danemark-Suisse
-L’art. 6 de la convention de sécurité sociale du 5 janvier 1983 modifiée par les conventions complémentaires no 1 du 18 septembre 1985 et no 2 du 11 avril 1996, en ce
-qui concerne le paiement de prestations en espèces à des personnes résidant dans un
-Etat tiers.
+17.
+
+Décision no S6 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 22 décembre 2009 concernant l’inscription
+dans l’Etat membre de résidence prévue à l’art. 24 du règlement (CE)
+no 987/2009 et l’établissement des inventaires prévus à l’art. 64, par. 4, dudit
+règlement81.
+
+18.
+
+Décision no S7 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 22 décembre 2009 concernant la transition
+des règlements (CEE) no 1408/71 et (CEE) no 574/72 aux règlements (CE)
+no 883/2004 et (CE) no 987/2009 et l’application des procédures de remboursement82.
+
+19.
+
+Décision U1 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 12 juin 2009 concernant l’art. 54, par. 3, du
+règlement (CE) nº 987/2009 du Parlement européen et du Conseil relatif aux
+majorations des prestations de chômage pour charge de famille83.
+
+20.
+
+Décision U2 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 12 juin 2009 concernant la portée de
+l’art. 65, par. 2, du règlement (CE) nº 883/2004 du Parlement européen et du
+
+77
+78
+79
+80
+81
+82
+83
 
 46
 
-Libre circulation des personnes – Ac. avec la CE
+JO C 106 du 24.4.2010, p. 26.
+JO C 106 du 24.4.2010, p. 40.
+JO C 106 du 24.4.2010, p. 52.
+JO C 106 du 24.4.2010, p. 54.
+JO C 107 du 27.4.2010, p. 6.
+JO C 107 du 27.4.2010, p. 8.
+JO C 106 du 24.4.2010, p. 42.
+
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
-Espagne-Suisse
-a)
+Conseil, relatif au droit aux prestations de chômage des personnes en chômage complet autres que les travailleurs frontaliers qui résidaient sur le territoire d’un Etat membre autre que l’Etat compétent au cours de leur dernière
+période d’emploi ou d’activité non salariée84.
+21.
 
-L’art. 2 de la convention de sécurité sociale du 13 octobre 1969 modifiée par
-la convention complémentaire du 11 juin 1982, en ce qui concerne le paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
+Décision U3 de la commission administrative pour la coordination des
+systèmes de sécurité sociale du 12 juin 2009 relative à la portée de la notion
+de «chômage partiel» applicable aux chômeurs visés à l’art. 65, par. 1, du
+règlement (CE) no 883/2004 du Parlement européen et du Conseil85.
 
-b)
+Section C
+Actes juridiques dont les parties contractantes prennent acte
+1.
 
-Le point 17 du protocole final à ladite convention; les personnes assurées
-dans l’assurance espagnole en application de cette disposition sont exemptées de l’affiliation à l’assurance-maladie suisse.
+Recommandation U1 de la commission administrative pour la coordination
+des systèmes de sécurité sociale du 12 juin 2009 relative à la législation
+applicable aux chômeurs exerçant une activité professionnelle à temps réduit
+dans un Etat membre autre que l’Etat de résidence86.
 
-Finlande-Suisse
-L’art. 5, par. 2, de la convention de sécurité sociale du 28 juin 1985.
-France-Suisse
-L’art. 3, par. 1, de la convention de sécurité sociale du 3 juillet 1975 en ce qui
-concerne le paiement de prestations en espèces à des personnes résidant dans un Etat
-tiers.
-Grèce-Suisse
-L’art. 4 de la convention de sécurité sociale du 1er juin 1973 en ce qui concerne le
-paiement de prestations en espèces à des personnes résidant dans un Etat tiers.
-Italie-Suisse
-a)
+2.
 
-L’art. 3, deuxième phrase, de la convention de sécurité sociale du 14 décembre 1962 modifiée par la convention complémentaire du 18 décembre 1963,
-l’accord complémentaire no 1 du 4 juillet 1969, le protocole supplémentaire
-du 25 février 1974 et l’accord complémentaire no 2 du 2 avril 1980, en ce
-qui concerne le paiement de prestations en espèces à des personnes résidant
-dans un Etat tiers.
+Recommandation U2 de la commission administrative pour la coordination
+des systèmes de sécurité sociale du 12 juin 2009 concernant l’application de
+l’art. 64, par. 1, point a), du règlement (CE) no 883/2004 du Parlement européen et du Conseil aux chômeurs qui accompagnent leur conjoint ou partenaire exerçant une activité professionnelle dans un Etat membre autre que
+l’Etat compétent87.
 
-b)
+Protocole
+à l’annexe II de l’accord
+I. Assurance chômage
+Les dispositions suivantes s’appliqueront aux travailleurs ressortissants de la République tchèque, de la République d’Estonie, de la République de Lettonie, de la
+République de Lituanie, de la République de Hongrie, de la République de Pologne,
+de la République de Slovénie et de la République slovaque jusqu’au 30 avril 2011 et
+aux travailleurs ressortissants de la République de Bulgarie et de la Roumanie jusqu’au 31 mai 2016.
+1.
 
-L’art. 9, par. 1, de ladite convention.
+En ce qui concerne l’assurance chômage des travailleurs salariés au bénéfice
+d’un titre de séjour d’une durée inférieure à un an, le régime suivant est
+applicable:
 
-Luxembourg-Suisse
-L’art. 4, par. 2, de la convention de sécurité sociale du 3 juin 1967 modifiée par la
-convention complémentaire du 26 mars 1976.
-Pays-Bas-Suisse
-L’art. 4, deuxième phrase, de la convention de sécurité sociale du 27 mai 1970.
-Portugal-Suisse
-L’art. 3, deuxième phrase, de la convention de sécurité sociale du 11 septembre
-1975 modifiée par l’avenant du 11 mai 1994 en ce qui concerne le paiement de
-prestations en espèces à des personnes résidant dans un Etat tiers.
-Royaume-Uni-Suisse
-L’art. 3, par. 1 et 2, de la convention de sécurité sociale du 21 février 1968 en ce qui
-concerne le paiement de prestations en espèces à des personnes résidant dans un Etat
-tiers.
+1.1
+
+Seuls les travailleurs qui ont cotisé en Suisse pendant la période minimale
+exigée par la loi fédérale sur l’assurance chômage obligatoire et l’indemnité
+
+84
+85
+86
+87
+
+JO C 106 du 24.4.2010, p. 43.
+JO C 106 du 24.4.2010, p. 45.
+JO C 106 du 24.4.2010, p. 49.
+JO C 106 du 24.4.2010, p. 51.
+
 47
 
 0.142.112.681
 
 Amitié. Etablissement et séjour
 
-Suède-Suisse
-L’art. 5, par. 2, de la convention de sécurité sociale du 20 octobre 1978.
-République tchèque–Suisse
-Néant
-Estonie–Suisse
-Pas de convention
-Chypre–Suisse
-Néant
-Lettonie–Suisse
-Pas de convention
-Lituanie–Suisse
-Pas de convention
-Hongrie–Suisse
-Néant
-Malte–Suisse
-Pas de convention
-Pologne–Suisse
-Pas de convention
-Slovénie–Suisse
-Néant
-Slovaquie–Suisse
-Néant
-Bulgarie–Suisse
-Néant.
-Roumanie–Suisse
-Pas de convention.
-k) l’annexe IV, partie A, est complétée par le texte suivant:
-Suisse
-Néant.
+en cas d’insolvabilité (LACI)88 et qui remplissent, en outre, les autres conditions du droit à l’indemnité de chômage ont droit aux prestations de
+l’assurance chômage dans les conditions prévues par la loi.
+1.2
+
+Une partie du produit des cotisations perçues pour les travailleurs ayant
+cotisé pendant une période trop courte pour avoir le droit à l’indemnité de
+chômage en Suisse conformément au point 1.1 est rétrocédée à leurs Etats
+d’origine selon les modalités prévues au point 1.3, à titre de contribution aux
+coûts des prestations versées à ces travailleurs en cas de chômage complet;
+ces travailleurs n’ont dès lors pas droit aux prestations de l’assurance chômage en cas de chômage complet en Suisse. Cependant, ils ont droit aux
+indemnités en cas d’intempéries et d’insolvabilité de l’employeur. Les prestations en cas de chômage complet sont assumées par l’Etat d’origine à
+condition que les travailleurs s’y mettent à la disposition des services de
+l’emploi. Les périodes d’assurance accomplies en Suisse sont prises en
+compte comme si elles avaient été accomplies dans l’Etat d’origine.
+
+1.3
+
+La partie des cotisations perçues pour les travailleurs visés au point 1.2 est
+remboursée annuellement conformément aux dispositions ci-après:
+a) Le produit des cotisations de ces travailleurs est calculé, par pays, sur la
+base du nombre annuel des travailleurs occupés et de la moyenne des
+cotisations annuelles versées pour chaque travailleur (cotisations de
+l’employeur et du travailleur).
+b) Du montant ainsi calculé, une partie correspondant au pourcentage des
+indemnités de chômage par rapport à toutes les autres sortes d’indemnités mentionnées au point 1.2 sera remboursée aux Etats d’origine des
+travailleurs et une partie sera retenue par la Suisse à titre de réserve
+pour les prestations ultérieures89.
+c) La Suisse transmet chaque année le décompte des cotisations rétrocédées. Elle indiquera aux Etats d’origine, si ceux-ci en font la demande,
+les bases de calcul et le montant des rétrocessions. Les Etats d’origine
+communiquent annuellement à la Suisse le nombre des bénéficiaires de
+prestations de chômage visés au point 1.2.
+
+2.
+
+En cas de difficulté pour un Etat membre, en raison de la fin du système des
+rétrocessions, ou pour la Suisse, en raison du système de la totalisation, le
+comité mixte peut être saisi par l’une des parties contractantes.
+
+II. Allocations pour impotents
+Les allocations pour impotents prévues par la loi fédérale du 19 juin 1959 sur
+l’assurance invalidité (LAI) et par la loi fédérale du 20 décembre 1946 sur
+l’assurance vieillesse et survivants (LAVS), dans leurs versions révisées du 8 octobre 1999, seront versées uniquement si la personne concernée réside en Suisse.
+
+88
+89
 
 48
 
-Libre circulation des personnes – Ac. avec la CE
+Qui est de 12 mois.
+Cotisations rétrocédées pour des travailleurs qui exercent leur droit à l’assurance chômage
+en Suisse après avoir cotisé pendant 12 mois au moins - en plusieurs séjours - en l’espace
+de deux ans.
+
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
-l) l’annexe IV, partie B, est complétée par le texte suivant:
-Suisse
-Néant.
-m) l’annexe IV, partie C, est complétée par le texte suivant:
-Suisse
-Toutes les demandes de rentes de vieillesse, survivants et invalidité du régime de
-base ainsi que de rentes de vieillesse du régime de prévoyance professionnelle.
-n) l’annexe IV, partie D2, est complétée par le texte suivant:
-Les rentes de survivants et d’invalidité selon la Loi fédérale sur la prévoyance professionnelle vieillesse, survivants et invalidité du 25 juin 198280.
-o) l’annexe VI est complétée par le texte suivant:
-1. L’art. 2 de la Loi fédérale sur l’assurance-vieillesse et survivants ainsi que l’art. 1
-de la Loi fédérale sur l’assurance-invalidité, qui régissent l’assurance facultative
-dans ces branches d’assurance pour les ressortissants suisses résidant dans un Etat
-auquel le présent accord ne s’applique pas, sont applicables aux personnes résidant
-hors de Suisse ressortissants des autres Etats auxquels le présent accord s’applique
-ainsi qu’aux réfugiés et apatrides résidant sur le territoire de ces Etats, lorsque ces
-personnes déclarent leur adhésion à l’assurance facultative au plus tard une année à
-compter du jour où elles ont cessé d’être assurées à l’assurance-vieillesse, survivants
-et invalidité suisse après une période d’assurance ininterrompue d’au moins cinq
-ans.
-2. Lorsqu’une personne cesse d’être assurée à l’assurance-vieillesse, survivants et
-invalidité suisse après une période d’assurance ininterrompue d’au moins cinq ans,
-elle a le droit de continuer l’assurance avec l’accord de l’employeur, si elle travaille
-dans un Etat auquel le présent accord ne s’applique pas pour le compte d’un employeur en Suisse et si elle en fait la demande dans un délai de six mois à compter
-du jour où elle cesse d’être assurée.
-3. Assurance obligatoire dans l’assurance maladie suisse et possibilités d’exemption.
-a)
-
-80
-
-Les dispositions légales suisses sur l’assurance maladie obligatoire sont
-applicables aux personnes suivantes qui ne résident pas en Suisse:
-i) les personnes soumises aux dispositions légales suisses en vertu du
-titre II du règlement;
-ii) les personnes pour lesquelles la Suisse est l’Etat compétent en vertu des
-art. 28, 28bis ou 29 du règlement;
-iii) les personnes admises au bénéfice de prestations de chômage de
-l’assurance suisse;
-
-RS 831.40
+III. Prévoyance professionnelle vieillesse, survivants et invalidité
+Nonobstant l’art. 10, par. 2, du règlement (CEE) no 1408/71 du Conseil, la prestation
+de sortie prévue par la loi fédérale suisse sur le libre passage dans la prévoyance
+professionnelle vieillesse, survivants et invalidité du 17 décembre 1993 sera versée,
+sur demande à un travailleur salarié ou non salarié qui a l’intention de quitter la
+Suisse définitivement et qui ne sera plus soumis à la législation suisse selon les
+dispositions du titre II du règlement, à la condition que cette personne quitte la
+Suisse dans les 5 ans suivant l’entrée en vigueur du présent accord.
 
 49
 
@@ -2580,1427 +2643,7 @@ RS 831.40
 
 Amitié. Etablissement et séjour
 
-iv) les membres de la famille des personnes visées aux points i) et iii) ou
-d’un travailleur salarié ou non salarié qui réside en Suisse et est assuré
-dans le cadre de l’assurance maladie suisse, lorsque ces membres de la
-famille ne résident pas dans l’un des Etats suivants: Danemark, Espagne, Hongrie, Portugal, Suède et Royaume-Uni;
-v) les membres de la famille, des personnes visées au point ii) ou d’un
-titulaire de pension qui réside en Suisse et est assuré dans le cadre de
-l’assurance maladie suisse, lorsque ces membres de la famille ne résident pas dans l’un des Etats suivants: Danemark, Portugal, Suède et
-Royaume-Uni.
-On entend par ‹membres de la famille› les personnes définies comme
-membres de la famille dans la législation de l’Etat de résidence.
-b)
-
-Les personnes visées au point a) peuvent sur demande être exemptées de
-l’assurance obligatoire tant qu’elles résident dans l’un des Etats suivants et
-peuvent prouver qu’elles y bénéficient d’une couverture en cas de maladie:
-Allemagne, Autriche, France, Italie et, dans les cas visés au point a) iv) et v),
-Finlande et pour les personnes visées au point a) ii), Portugal.
-
-Cette demande:
-aa) doit être déposée dans les trois mois qui suivent la survenance de l’obligation de s’assurer en Suisse; lorsque, dans des cas justifiés, la
-demande est déposée après ce délai, l’exemption déploie ses effets dès
-le début de l’assujettissement à l’assurance obligatoire;
-bb) vaut pour l’ensemble des membres de la famille qui résident dans le
-même Etat.
-3bis. Lorsqu’une personne soumise aux dispositions légales suisses en vertu du
-titre II du règlement est assujettie pour l’assurance maladie aux dispositions légales
-d’un autre Etat partie au présent accord en application du point 3 b), les coûts des
-prestations en nature en cas d’accident non professionnel sont répartis pour moitié
-entre l’assureur suisse contre les accidents professionnels et non professionnels et les
-maladies professionnelles et l’institution d’assurance maladie de l’autre Etat, lorsqu’il existe un droit à ces prestations de la part des deux organismes. L’assureur
-suisse contre les accidents professionnels et non professionnels et les maladies professionnelles prend à sa charge l’intégralité des coûts en cas d’accident professionnel, d’accident sur le chemin du travail ou de maladie professionnelle, même s’il
-existe un droit à prestations de la part d’un organisme d’assurance maladie du pays
-de résidence.
-3ter. Les personnes qui travaillent mais ne résident pas en Suisse et qui sont affiliées
-à l’assurance maladie légale de leur Etat de résidence en application du point 3 b),
-bénéficient des dispositions de l’art. 22, par. 1, point a), pour tout état venant à
-nécessiter des prestations lors d’un séjour en Suisse.
-4. Les personnes qui résident en Allemagne, Hongrie, Autriche, Belgique, France
-ou aux Pays-Bas mais qui sont assurées en Suisse pour les soins en cas de maladie
-bénéficient en cas de séjour en Suisse de l’application par analogie de l’art. 20,
-première et deuxième phrase du règlement. Dans ces cas, l’assureur suisse prend en
-charge la totalité des coûts facturés.
-50
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-5. Pour l’application des art. 22, 22a, 22b, 22c, 25 et 31 du règlement, l’assureur
-suisse prend en charge la totalité des coûts facturés.
-6. Le remboursement des prestations d’assurance-maladie versées par l’institution
-du lieu de résidence aux personnes visées au point 4 s’effectue conformément à
-l’art. 93 du règlement (CEE) no 574/72.
-7. Les périodes d’assurance d’indemnités journalières accomplies dans l’assurance
-d’un autre Etat auquel le présent accord s’applique sont prises en compte pour
-réduire ou lever une éventuelle réserve dans l’assurance d’indemnités journalières en
-cas de maternité ou de maladie lorsque la personne s’assure auprès d’un assureur
-suisse dans les trois mois après sa sortie de l’assurance étrangère.
-8. Sans préjudice des dispositions du titre III du règlement, tout travailleur salarié
-ou non salarié qui n’est plus assujetti à la législation suisse sur l’assurance invalidité
-est considéré comme assuré par cette assurance pendant une durée d’un an à compter
-du jour de l’interruption du travail ayant précédé l’invalidité s’il a dû renoncer à son
-activité lucrative en Suisse à la suite d’un accident ou d’une maladie et si l’invalidité
-a été constatée dans ce pays; il est tenu de payer des cotisations à l’assurance vieillesse, survivants et invalidité comme s’il était domicilié en Suisse. Cette disposition
-ne s’applique pas s’il est soumis à la législation d’un autre Etat membre conformément à l’art. 13, par. 2, points a) à e), aux art. 14 à 14septies ou à l’art. 17 du règlement.
-9. Lorsqu’une personne qui exerçait en Suisse une activité lucrative salariée ou non
-salariée couvrant ses besoins vitaux a dû cesser son activité à la suite d’un accident
-ou d’une maladie et qu’elle n’est plus soumise à la législation suisse sur l’assurance
-invalidité, elle est considérée comme couverte par cette assurance pour l’octroi de
-mesures de réadaptation et durant toute la période pendant laquelle elle bénéficie de
-ces mesures, à condition qu’elle n’ait pas repris une nouvelle activité hors de Suisse.
-p) l’annexe VII est complétée par le texte suivant:
-Exercice d’une activité non salariée en Suisse et d’une activité salariée dans tout
-autre Etat auquel le présent accord est applicable.
-q) l’annexe VIII est complétée par le texte suivant:
-Suisse
-Néant;
-2.
-
-372 R 0574: Règlement (CEE) no 574/72 du Conseil, du 21 mars 1972,
-fixant les modalités d’application du règlement (CEE) no 1408/71 relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés, aux
-travailleurs non salariés et aux membres de leur famille qui se déplacent à
-l’intérieur de la Communauté.
-
-mis à jour par:
-397 R 118: Règlement (CE) no 118/97 du Conseil, du 2 décembre 1996 (JO L 28 du
-30.1.1997, p. 1) portant modification et mise à jour du règlement (CEE) no 1408/71
-relatif à l’application des régimes de sécurité sociale aux travailleurs salariés, aux
-51
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur
-de la Communauté, et du règlement (CEE) no 574/72 fixant les modalités
-d’application du règlement (CEE) no 1408/71.
-397 R 1290: Règlement (CE) no 1290/97 du Conseil, du 27 juin 1997 (JO L 176 du
-4.7.1998, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71.
-398 R 1223: Règlement (CE) no 1223/98 du Conseil, du 4 juin 1998 (JO L 168 du
-13.6.1998 p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71.
-398 R 1606: Règlement (CE) no 1606/98 du Conseil, du 29 juin 1998 (JO L 209 du
-25.7.1998, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté, et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71, en vue d’étendre leur application aux régimes spéciaux des fonctionnaires.
-399 R 307: Règlement (CE) no 307/1999 du Conseil, du 8 février 1999 (JO L 38 du
-12.2.1999, p. 1), modifiant le règlement (CEE) no 1408/71 relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et
-aux membres de leur famille qui se déplacent à l’intérieur de la Communauté et le
-règlement (CEE) no 574/72 fixant les modalités d’application du règlement (CEE)
-no 1408/71, en vue d’étendre leur application aux étudiants.
-399 R 1399: Règlement (CE) no 1399/1999 du Conseil du 29 avril 1999 modifiant le
-règlement (CEE) no 1408/71 relatif à l’application des régimes de sécurité sociale
-aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille
-qui se déplacent à l’intérieur de la Communauté, et le règlement (CEE) no 574/72
-fixant les modalités d’application du règlement (CEE) no 1408/71 (JO L 164 du
-30.6.1999, p. 1).
-301 R 1386: Règlement (CE) no 1386/2001 du Parlement européen et du Conseil du
-5 juin 2001 modifiant le règlement (CEE) no 1408/71 du Conseil relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs
-non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
-Communauté, et le règlement (CEE) no 574/72 du Conseil fixant les modalités
-d’application du règlement (CEE) no 1408/71 (JO L 187 du 10.7.2001, p. 1).
-
-52
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-301 R 0089: Règlement (CE) no 89/2001 de la Commission du 17 janvier 2001
-modifiant le règlement (CEE) no 574/72 du Conseil fixant les modalités
-d’application du règlement (CEE) n° 1408/71 relatif à l’application des régimes de
-sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté (JO L 14 du
-18.1.2001, p. 16).
-302 R 0410: Règlement (CE) no 410/2002 de la Commission du 27 février 2002
-modifiant le règlement (CEE) no 574/72 du Conseil fixant les modalités
-d’application du règlement (CEE) no 1408/71 relatif à l’application des régimes de
-sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté (JO L 62 du
-5.3.2002, p. 17) et, dès que le protocole à l’accord entre la Communauté européenne
-et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur la libre
-circulation des personnes concernant la participation, en tant que parties contractantes, de la République tchèque, de la République d’Estonie, de la République de
-Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la
-République de Slovénie et de la République de Slovaquie concernant leur adhésion à
-l’Union européenne, sera entré en vigueur.
-303 R 1851: Règlement (CE) no 1851/2003 de la Commission du 17 octobre 2003,
-modifiant le règlement (CEE) no 574/72 du Conseil fixant les modalités
-d’application du règlement (CEE) no 1408/71 relatif à l’application des régimes de
-sécurité sociale aux travailleurs salariés, aux travailleurs non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la Communauté (JO L 271 du
-22.10.2003, p. 3) et, une fois que le protocole à l’accord entre la Confédération
-suisse d’une part, et la Communauté européenne et ses Etats membres, d’autre part,
-sur la libre circulation des personnes, concernant la participation, en tant que parties
-contractantes, de la République tchèque, de la République d’Estonie, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, de la
-République de Hongrie, de la République de Malte, de la République de Pologne, de
-la République de Slovénie et de la République de Slovaquie concernant leur adhésion à l’Union européenne, sera entré en vigueur.
-12003 TN 02/02/A: Acte relatif aux conditions d’adhésion à l’Union européenne de
-la République tchèque, de la République d’Estonie, de la République de Chypre, de
-la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la République de Pologne, de la République de
-Slovénie et de la République slovaque, et aux adaptations des traités sur lesquels est
-fondée l’Union européenne, du 16 avril 2003.
-304 R 631: Règlement (CE) no 631/2004 du Parlement européen et du Conseil du
-31 mars 2004, modifiant le règlement (CEE) no 1408/71 du Conseil relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs
-non salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
-Communauté, et le règlement (CEE) no 574/72 du Conseil fixant les modalités
-d’application du règlement (CEE) no 1408/71, en ce qui concerne l’alignement des
-droits et la simplification des procédures (JO L 100 du 6.4.2004, p.1).
-
-53
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement (CE)
-no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des sociétés, de la politique de la
-concurrence, de l’agriculture (y compris la législation vétérinaire et phytosanitaire),
-de la politique des transports, de la fiscalité, des statistiques, de l’énergie, de
-l’environnement, de la coopération dans les domaines de la justice et des affaires
-intérieures, de l’union douanière, des relations extérieures, de la politique étrangère
-et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et
-de la Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
-Aux fins du présent accord, le règlement est adapté comme suit:
-a) l’annexe 1 est complétée par le texte suivant:
-Suisse
-1. Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales,
-Berne – Ufficio federale delle assicurazioni sociali, Berna.
-2. Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
-l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic Affairs, Directorate of
-Labour, Berne.
-b) l’annexe 2 est complétée par le texte suivant:
-C. ALLEMAGNE
-1. Au point 2 «Assurance pension des ouvriers, assurance pension des employés et
-assurance pension des travailleurs des mines», le point a) i), première phrase, est
-complété comme suit:
-‹si l’intéressé réside en Suisse ou, étant ressortissant suisse, réside sur le territoire
-d’un Etat non membre:
-Landesversicherungsanstalt Baden-Württemberg (Office régional d’assurance du
-Bade-Wurtemberg), Karlsruhe›;
-2. au point 2 «Assurance pension des ouvriers, assurance pension des employés et
-assurance pension des travailleurs des mines», le point b) i), première phrase, est
-complété comme suit:
-‹si la dernière cotisation en vertu de la législation d’un autre Etat membre a été
-versée à une institution d’assurance pension suisse: Landesversicherungsanstalt
-Baden-Württemberg (Office régional d’assurance du Bade-Wurtemberg), Karlsruhe›
-
-54
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-Suisse
-1. Maladie et maternité
-Versicherer – Assureur – Assicuratore selon la Loi fédérale sur l’assurance-maladie81, auprès duquel l’intéressé est assuré.
-2. Invalidité
-a)
-
-Assurance-invalidité:
-i) Personnes résidant en Suisse:
-IV-Stelle – Office AI – Ufficio AI , du canton de résidence.
-ii) Personnes ne résidant pas en Suisse:
-IV-Stelle für Versicherte im Ausland, Genf – Office AI pour les assurés
-à l’étranger, Genève – Ufficio AI per gli assicurati all’estero, Ginevra.
-
-b)
-
-Prévoyance professionnelle:
-Caisse de pension à laquelle est affilié le dernier employeur.
-
-3. Vieillesse et décès
-a)
-
-Assurance-vieillesse et survivants:
-i) Personnes résidant en Suisse:
-Ausgleichskasse – Caisse de compensation – Cassa di compensazione,
-à laquelle les contributions ont été payées en dernier lieu.
-ii) Personnes ne résidant pas en Suisse:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Prévoyance professionnelle:
-Caisse de pension à laquelle est affilié le dernier employeur.
-
-4. Accidents du travail et maladies professionnelles
-a)
-
-Travailleurs salariés:
-Assureur contre les accidents auprès duquel l’employeur est assuré.
-
-b)
-
-Travailleurs non salariés:
-Assureur contre les accidents auprès duquel l’intéressé est volontairement
-assuré.
-
-5. Chômage
-
-81
-
-a)
-
-En cas de chômage complet:
-Caisse d’assurance-chômage choisie par le travailleur.
-
-b)
-
-En cas de chômage partiel:
-Caisse d’assurance-chômage choisie par l’employeur.
-
-RS 832.10
-
-55
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-6. Prestations familiales:
-a)
-
-Régime fédéral:
-i) Travailleurs salariés:
-Kantonale Ausgleichskasse – Caisse cantonale de compensation –
-Cassa cantonale di compensazione, à laquelle est affilié l’employeur.
-ii) Travailleurs non salariés:
-Kantonale Ausgleichskasse – Caisse cantonale de compensation –
-Cassa cantonale di compensazione – du canton de résidence.
-
-b)
-
-Régimes cantonaux:
-i) Travailleurs salariés:
-Familienausgleichskasse – Caisse de compensation familiale – Cassa di
-compensazione familiale, à laquelle est affilié l’employeur, ou l’employeur.
-ii) Travailleurs non salariés:
-L’institution désignée par le canton.
-
-c) l’annexe 3 est complétée par le texte suivant:
-C. ALLEMAGNE
-Au point 3 «Assurance pension», le point a) est complété comme suit:
-Relations avec la Suisse:
-Landesversicherungsanstalt Baden-Württemberg (Office régional d’assurance du
-Bade-Wurtemberg), Karlsruhe;
-Suisse
-1. Maladie et maternité
-Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal, Soleure –
-Istituzione commune LaMal, Soletta.
-2. Invalidité
-a)
-
-Assurance-invalidité:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Prévoyance professionnelle:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-3. Vieillesse et décès
-
-56
-
-a)
-
-Assurance-vieillesse et survivants:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Prévoyance professionnelle:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-4. Accidents du travail et maladies professionnelles:
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
-d’assurance en cas d’accidents, Lucerne – Cassa nazionale svizzera di assicurazione
-contro gli incidenti, Lucerna.
-5. Chômage:
-a)
-
-En cas de chômage complet:
-Caisse de chômage choisie par le travailleur salarié.
-
-b)
-
-En cas de chômage partiel:
-Caisse de chômage choisie par l’employeur.
-
-6. Prestations familiales
-L’institution désignée par le canton de résidence ou de séjour.
-d) l’annexe 4 est complétée par le texte suivant:
-C. ALLEMAGNE
-Au point 3 «Assurance pension», le point b) est complété comme suit:
-Relations avec la Suisse:
-Landesversicherungsanstalt Baden-Württemberg (Office régional d’assurance du
-Bade-Wurtemberg), Karlsruhe;
-Suisse
-1. Maladie et maternité
-Gemeinsame Einrichtung KVG, Solothurn – Institutionna commune LaMal, Soleure
-– Istituzione commune LaMal, Soletta.
-2. Invalidité
-a)
-
-Assurance-invalidité:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Prévoyance professionnelle:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-3. Vieillesse et décès
-a)
-
-Assurance-vieillesse et survivants:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Prévoyance professionnelle:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-4. Accidents du travail et maladies professionnelles
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse d’assurance en cas d’accidents, Lucerne – Cassa nazionale svizzera di assicurazione contro
-gli incidenti, Lucerna.
-
-57
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-5. Chômage
-Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
-l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic Affairs, Directorate of
-Labour, Berne.
-6. Prestations familiales
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales,
-Berne – Ufficio federale delle assicurazioni sociali, Berna.
-e) l’annexe 5 est complétée par le texte suivant:
-Suisse
-Néant.
-f) l’annexe 6 est complétée par le texte suivant:
-Suisse
-Paiement direct.
-g) l’annexe 7 est complétée par le texte suivant:
-Suisse
-UBS SA, Genève – Genf – Ginevra – Geneva.
-h) l’annexe 8 est complétée par le texte suivant:
-Suisse
-Néant.
-i) l’annexe 9 est complétée par le texte suivant:
-Suisse
-Le coût moyen annuel des prestations en nature est calculé en prenant en considération les prestations octroyées par les assureurs conformément aux dispositions de la
-législation fédérale sur l’assurance-maladie.
-j) l’annexe 10 est complétée par le texte suivant:
-Suisse
-1. Pour l’application de l’art. 11, par. 1, du règlement d’application:
-
-58
-
-a)
-
-en relation avec l’art. 14, par. 1, et l’art. 14ter, par. 1, du règlement:
-Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung –
-Caisse de compensation de l’assurance-vieillesse, survivants et invalidité –
-Cassa die compensazione dell’assicurazione vecchiaia, superstiti e invalidità
-– compétente;
-
-b)
-
-en relation avec l’art. 17 du règlement:
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances
-sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-2. Pour l’application de l’art. 11bis, par. 1, du règlement d’application:
-a)
-
-en relation avec l’art. 14bis, par. 1, et l’art. 14ter, par. 2, du règlement:
-Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung –
-Caisse de compensation de l’assurance-vieillesse, survivants et invalidité –
-Cassa die compensazione dell’assicurazione vecchiaia, superstiti e invalidità
-– compétente;
-
-b)
-
-en relation avec l’art. 17 du règlement:
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances
-sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
-
-3. Pour l’application de l’art. 12bis du règlement d’application:
-Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung – Caisse de
-compensation de l’assurance-vieillesse, survivants et invalidité – Cassa die compensazione dell’assicurazione vecchiaia, superstiti e invalidità – compétente.
-4. Pour l’application de l’art. 13, par. 2 et 3, et de l’art. 14, par. 1 et 2, du règlement
-d’application:
-Eidgenössische Ausgleichskasse, Bern – Caisse fédérale de compensation, Berne –
-Cassa federale di compensazione, Berna.
-5. Pour l’application de l’art. 38, par. 1, de l’art. 70, par. 1, de l’art. 82, par. 2, et de
-l’art. 86 par. 2 du règlement d’application:
-Gemeindeverwaltung – Administration communale – Amministrazione communale,
-du lieu de résidence.
-6. Pour l’application de l’art. 80, par. 2, et de l’art. 81, du règlement d’application:
-Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
-l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna – (State Secretariat for Economic Affairs, Directorate of
-Labour, Berne)
-7. Pour l’application de l’art. 102, par. 2, du règlement d’application:
-a)
-
-en relation avec l’art. 36 du règlement:
-Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal,
-Soleure – Istituzione commune LaMal, Soletta;
-
-b)
-
-en relation avec l’art. 63 du règlement:
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
-d’assurance en cas d’accidents, Lucerne – Cassa nazionale svizzera di assicurazione contro gli incidente, Lucerna;
-
-c)
-
-en relation avec l’art. 70 du règlement:
-Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat
-d’Etat à l’économie, Direction du travail, Berne – Segretariato di Stato
-dell’economia, Direzione del lavoro, Berna – (State Secretariat for Economic Affairs, Directorate of Labour, Berne).
-
-59
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-8. Pour l’application de l’art. 113, par. 2, du règlement d’application:
-a)
-
-en relation avec l’art. 20, par. 1, du règlement d’application:
-Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal,
-Soleure – Istituzione commune LaMal, Soletta;
-
-b)
-
-en relation avec l’art. 62, par. 1, du règlement d’application:
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
-d’assurance en cas d’accidents, Lucerne – Cassa nazionale svizzera di assicurazione contro gli incidenti, Lucerna.
-
-k) l’annexe 11 est complétée par le texte suivant:
-Suisse
-Néant.
-3.
-
-398 L 49: Directive 98/49 CE du Conseil du 29 juin 1998 (JO L 209 du
-25.7.1998, p. 46) relative à la sauvegarde des droits à pension complémentaire des travailleurs salariés et non salariés qui se déplacent à l’intérieur de
-la Communauté.
-
-Section B
-Actes que les parties contractantes prennent en considération
-4.1
-
-373 D 0919(02): Décision no 74, du 22 février 1973, concernant l’octroi des
-soins médicaux en cas de séjour temporaire, en application de l’art. 22,
-par. 1, point a), i), du règlement (CEE) no 1408/71 et de l’art. 21 du règlement (CEE) no 574/72 (JO C 75 du 19.9.1973, p. 4).
-
-4.2
-
-373 D 0919(03): Décision no 75, du 22 février 1973, concernant l’instruction
-des demandes en révision introduites sur la base de l’art. 94, par. 5, du
-règlement (CEE) no 1408/71 par les titulaires de pension d’invalidité (JO
-C 75 du 19.9.1973, p. 5).
-
-4.3
-
-373 D 0919(06): Décision no 78, du 22 février 1973, concernant
-l’interprétation de l’art. 7, par. 1, point a), du règlement (CEE) no 574/72,
-relatif aux modalités d’application des clauses de réduction ou de suspension
-(JO C 75 du 19.9.1973, p. 8).
-
-4.4
-
-373 D 0919(07): Décision no 79, du 22 février 1973, concernant
-l’interprétation de l’art. 48, par. 2, du règlement (CEE) no 1408/71, relatif à
-la totalisation des périodes d’assurance et des périodes assimilées en matière
-d’assurance invalidité-vieillesse-décès (JO C 75 du 19.9.1973, p. 9).
-
-4.5
-
-373 D 0919(09): Décision no 81, du 22 février 1973, concernant la totalisation des périodes d’assurance accomplies dans un emploi déterminé, en
-application de l’art. 45, par. 2, du règlement (CEE) no 1408/71 (JO C 75 du
-19.9.1973, p. 11).
-
-60
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-4.6
-
-373 D 0919(11): Décision no 83, du 22 février 1973, concernant l’interprétation de l’art. 68, par. 2, du règlement (CEE) no 1408/71 et de l’art. 82
-du règlement (CEE) no 574/72, relatifs aux majorations des prestations de
-chômage pour charge de famille (JO C 75 du 19.9.1973, p. 14).
-
-4.7
-
-373 D 0919(13): Décision no 85, du 22 février 1973, concernant
-l’interprétation de l’art. 57, par. 1, du règlement (CEE) no 1408/71 et de
-l’art. 67, par. 3, du règlement (CEE) no 574/72, relatif à la détermination de
-la législation applicable et de l’institution compétente pour l’octroi des prestations de maladies professionnelles (JO C 75 du 19.9.1973, p. 17).
-
-4.8
-
-373 D 1113(02): Décision no 86, du 24 septembre 1973, concernant les
-modalités de fonctionnement et la composition de la Commission des comptes près la Commission administrative des Communautés européennes pour
-la sécurité sociale des travailleurs migrants (JO C 96 du 13.11.1973, p. 2)
-modifiée par:
-395 D 0512: Décision no 159, du 3 octobre 1995 (JO L 294, 8.12.1995,
-p. 38).
-
-4.9
-
-374 D 0720(06): Décision no 89, du 20 mars 1973, concernant interprétation
-de l’art. 16, par. 1 et 2, du règlement (CEE) no 1408/71 du Conseil relatif
-aux membres du personnel de service des missions diplomatiques ou postes
-consulaires (JO no C 86 du 20.7.1974, p. 7).
-
-4.10
-
-374 D 0720(07): Décision no 91, du 12 juillet 1973, concernant l’interprétation de l’art. 46, par. 3, du règlement (CEE) no 1408/71 du Conseil relatif à
-la liquidation des prestations dues au titre du par. 1 dudit article (JO C 86 du
-20.7.1974, p. 8).
-
-4.11
-
-374 D 0823(04): Décision no 95, du 24 janvier 1974, concernant
-l’interprétation de l’art. 46, par. 2, du règlement (CEE) no 1408/71 relatif au
-calcul «prorata temporis» des pensions (JO C 99 du 23.8.1974, p. 5).
-
-4.12
-
-374 D 1017(03): Décision no 96, du 15 mars 1974, concernant la revision
-des droits aux prestations en application de l’art. 49, par. 2, du règlement
-(CEE) no 1408/71 du Conseil (JO C 126 du 17.10.1974, p. 23).
-
-4.13
-
-375 D 0705(02): Décision no 99, du 13 mars 1975, concernant
-l’interprétation de l’art. 107, par. 1, du règlement (CEE) no 574/72 quant à
-l’obligation de recalculer les prestations en cours (JO C 150 du 5.7.1975,
-p. 2).
-
-4.14
-
-375 D 0705(03): Décision no 100, du 23 janvier 1975, concernant le remboursement des prestations en espèces servies par les institutions du lieu de
-résidence ou de séjour pour le compte de l’institution compétente et les
-modalités du remboursement de ces prestations (JO C 150 du 5.7.1975, p. 3).
-
-4.15
-
-376 D 0526(03): Décision no 105, du 19 décembre 1975, concernant
-l’application de l’art. 50 du règlement (CEE) no 1408/71 (JO C 117 du
-26.5.1976, p. 3).
-
-4.16
-
-…
-
-61
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-4.17
-
-383 D 0115: Décision no 115, du 15 décembre 1982, concernant l’octroi des
-prothèses, du grand appareillage et d’autres prestations en nature de grande
-importance qui sont visés à l’art. 24, par. 2, du règlement (CEE) no 1408/71
-du Conseil (JO C 193 du 20.7.1983, p. 7).
-
-4.18
-
-383 D 0117: Décision no 117, du 7 juillet 1982, relative aux conditions
-d’application de l’art. 50, par. 1, point a), du règlement (CEE) no 574/72 du
-Conseil, du 21 mars 1972 (JO C 238 du 7.9.1983, p. 3), modifiée par:
-1 94 N: acte relatif aux conditions d’adhésion de la République d’Autriche,
-de la République de Finlande et du Royaume de Suède et aux adaptations
-des traités sur lesquels se fonde l’Union européenne (JO C 241 du
-29.8.1994, p. 21, modifié par le JO L 1 du 1.1.1995, p. 1).
-12003 TN 02/02/A: Acte relatif aux conditions d’adhésion à l’Union européenne de la République tchèque, de la République d’Estonie, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la
-République de Pologne, de la République de Slovénie et de la République
-slovaque, et aux adaptations des traités sur lesquels est fondée l’Union européenne, du 16 avril 2003 et 4.77: Décision no 192.
-Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement
-(CE) no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de
-certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des
-sociétés, de la politique de la concurrence, de l’agriculture (y compris la législation vétérinaire et phytosanitaire), de la politique des transports, de la
-fiscalité, des statistiques, de l’énergie, de l’environnement, de la coopération
-dans les domaines de la justice et des affaires intérieures, de l’union douanière, des relations extérieures, de la politique étrangère et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et de la
-Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
-Aux fins du présent accord, la décision est adaptée comme suit:
-à l’art. 2, le point 2 est complété comme suit:
-Suisse
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-4.19
-
-...
-
-4.20
-
-383 D 1102 (03): Décision no 119, du 24 février 1983, concernant
-l’interprétation des art. 76 et 79, par. 3, du règlement (CEE) no 1408/71, ainsi que de l’art. 10, par. 1, du règlement (CEE) no 574/72, relatifs aux cumuls
-de prestations ou allocations familiales (JO C 295 du 2.11. 1983, p. 3).
-
-62
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-4.21
-
-383 D 0121: Décision no 121, du 21 avril 1983, concernant l’interprétation
-de l’art. 17, par. 7, du règlement (CEE) no 574/72, relatif à l’octroi des prothèses, du grand appareillage et d’autres prestations en nature de grande
-importance (JO C 193 du 20.7.1983, p. 10).
-
-4.22
-
-386 D 0126: Décision no 126, du 17 octobre 1985, concernant l’application
-des art. 14, par. 1, point a), 14bis, par. 1, point a), et 14ter par. 1 et 2, du
-règlement (CEE) no 1408/71 (JO C 141 du 76.1986, p. 3).
-
-4.23
-
-387 Y 1009 (01): Décision no 132, du 23 avril 1987, concernant
-l’interprétation de l’art. 40, par. 3, point a), ii), du règlement (CEE)
-no 1408/71 du Conseil du 14 juin 1971 (JO C 271 du 9.10.1987, p. 3).
-
-4.24
-
-387 D 284: Décision no 133, du 2 juillet 1987, concernant l’application de
-l’art. 17, par. 7, et de l’art. 60, par. 6, du règlement (CEE) no 574/72 (JO C
-284 du 22.10.1987, p. 3, et JO C 64 du 9.3.1988, p. 13).
-
-4.25
-
-388 Y 0309 (01): Décision no 134, du 1er juillet 1987, concernant
-l’interprétation de l’art. 45, par. 2, du règlement (CEE) no 1408/71, relatif à
-la totalisation des périodes d’assurance accomplies dans une profession
-soumise à un régime spécial dans un ou plusieurs Etats membres (JO C 64
-du 9.3.1988, p. 4).
-
-4.26
-
-388 Y 0309 (03): Décision no 135, du 1er juillet 1987, concernant l’octroi
-des prestations en nature visées aux art. 17, par. 7, et 60, par. 6, du règlement
-(CEE) no 574/72 et la notion d’urgence au sens de l’art. 20 du règlement
-(CEE) no 1408/71 et d’urgence absolue au sens des art. 17, par. 7, et 60,
-par. 6, du règlement (CEE) no 574/72 (JO C 281 du 9.3.1988, p. 7), modifiée
-par:
-1 94 N: acte relatif aux conditions d’adhésion de la République d’Autriche,
-de la République de Finlande et du Royaume de Suède et aux adaptations
-des traités sur lesquels se fonde l’Union européenne (JO C 241 du
-29.8.1994, p. 21, modifié par le JO L 1 du 1.1.1995, p. 1).
-Aux fins du présent accord, la décision est adaptée comme suit:
-à l’art. 2, le point 2 est complété comme suit:
-800 francs suisses pour l’institution de résidence suisse.
-
-4.27
-
-388 D 64: Décision no 136, du 1er juillet 1987, concernant l’interprétation de
-l’art. 45, par. 1 à 3, du règlement (CEE) no 1408/71 du Conseil, relatif à la
-prise en considération des périodes d’assurance accomplies sous la législation d’autres Etats membres pour l’acquisition, le maintien ou le recouvrement du droit à prestations (JO C 64 du 9.3.1988, p. 7), modifiée par:
-1 94 N: acte relatif aux conditions d’adhésion de la République d’Autriche,
-de la République de Finlande et du Royaume de Suède et aux adaptations
-des traités sur lesquels se fonde l’Union européenne (JO C 241 du
-29.8.1994, p. 21, modifié par le JO L 1 du 1.1.1995, p. 1).
-
-63
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-12003 TN 02/02/A: Acte relatif aux conditions d’adhésion à l’Union européenne de la République tchèque, de la République d’Estonie, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la
-République de Pologne, de la République de Slovénie et de la République
-slovaque, et aux adaptations des traités sur lesquels est fondée l’Union européenne, du 16 avril 2003.
-Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement
-(CE) no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de
-certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des
-sociétés, de la politique de la concurrence, de l’agriculture (y compris la
-législation vétérinaire et phytosanitaire), de la politique des transports, de la
-fiscalité, des statistiques, de l’énergie, de l’environnement, de la coopération
-dans les domaines de la justice et des affaires intérieures, de l’union douanière, des relations extérieures, de la politique étrangère et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et de la
-Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
-Aux fins du présent accord, la décision est adaptée comme suit:
-l’annexe est complétée par le texte suivant:
-Suisse
-Néant.
-4.28
-
-389 D 606: Décision no 137, du 15 décembre 1988, concernant l’application
-de l’art. 15, par. 3, du règlement (CEE) no 574/72 (JO C 140 du 6.6.1989,
-p. 3).
-
-4.29
-
-389 Y 1115 (01): Décision no 138, du 17 février 1989, concernant l’interprétation de l’art. 22, par. 1, point c), i), du règlement (CEE) no 1408/71 du
-Conseil dans le cas de transplantation d’organes ou d’autre intervention chirurgicale qui exige des analyses d’échantillons biologiques, l’intéressé ne se
-trouvant pas dans l’Etat membre où les analyses sont effectuées (JO C 287
-du 15.11.1989, p. 3).
-
-4.30
-
-390 Y 0412 (01): Décision no 139, du 30 juin 1989, concernant la date à
-prendre en considération pour déterminer les taux de conversion visés à
-l’art. 107 du règlement (CEE) no 574/72, à appliquer lors du calcul de certaines prestations et cotisations (JO C 94 du 12.4.1990, p. 3).
-
-4.31
-
-390 Y 0412 (02): Décision no 140, du 17 octobre 1989, concernant le taux
-de conversion à appliquer par l’institution du lieu de résidence d’un travailleur frontalier en chômage complet au dernier salaire perçu par ce travailleur
-dans l’Etat compétent (JO C 94 du 12.4.1990, p. 4).
-
-4.32
-
-…
-
-64
-
-Libre circulation des personnes – Ac. avec la CE
-
-4.33
-
-0.142.112.681
-
-390 Y 0330 (01): Décision no 142, du 13 février 1990, concernant
-l’application des art. 73, 74 et 75 du règlement (CEE) no 1408/71 (JO C 80
-du 30.3.1990, p. 7).
-Aux fins du présent accord, la décision est adaptée comme suit:
-a) le point 1 n’est pas applicable;
-b) le point 3 n’est pas applicable.
-
-4.34
-
-391 D 140: Décision no 144, du 9 avril 1990, concernant les modèles de formulaires nécessaires à l’application des règlements (CEE) no 1408/ 71 et
-(CEE) no 574/72 du Conseil (E 401–E 410 F) (JO L 71 du 18.3.1991, p. 1).
-
-4.35
-
-391 D 425: Décision no 147, du 11 octobre 1990, concernant l’application de
-l’art. 76 du règlement (CEE) no 1408/71 (JO L 235 du 23.8.1991, p. 21)
-modifiée par:
-395 D 2353: Décision no 155, du 6 juillet 1994 (E 401 à 411) (JO L 209,
-5.9.1995, p. 1).
-
-4.36
-
-393 D 22: Décision no 148, du 25 juin 1992, concernant l’utilisation de
-l’attestation concernant la législation applicable (E 101) en cas de détachements n’excédant pas trois mois (JO L 22 du 30.1.1993, p. 124).
-
-4.37
-
-393 D 825: Décision no 150, du 26 juin 1992, concernant l’application des
-art. 77, 78 et 79, par. 3, du règlement (CEE) no 1408/71 et de l’art. 10, par. 1,
-point b), ii), du règlement (CEE) no 574/72 (JO C 229 du 25.8.1993, p. 5)
-modifiée par:
-1 94 N: acte relatif aux conditions d’adhésion de la République d’Autriche,
-de la République de Finlande et du Royaume de Suède et aux adaptations
-des traités sur lesquels se fonde l’Union européenne (JO C 241 du
-29.8.1994, p. 21, modifié par le JO L 1 du 1.1.1995, p. 1).
-12003 TN 02/02/A: Acte relatif aux conditions d’adhésion à l’Union européenne de la République tchèque, de la République d’Estonie, de la République de Chypre, de la République de Lettonie, de la République de Lituanie, de la République de Hongrie, de la République de Malte, de la
-République de Pologne, de la République de Slovénie et de la République
-slovaque, et aux adaptations des traités sur lesquels est fondée l’Union européenne, du 16 avril 2003.
-Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement
-(CE) no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de
-certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des
-sociétés, de la politique de la concurrence, de l’agriculture (y compris la
-législation vétérinaire et phytosanitaire), de la politique des transports, de la
-fiscalité, des statistiques, de l’énergie, de l’environnement, de la coopération
-dans les domaines de la justice et des affaires intérieures, de l’union douanière, des relations extérieures, de la politique étrangère et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et de la
-
-65
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
-Aux fins du présent accord, la décision est adaptée comme suit:
-Suisse
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-4.38
-
-394 D 602: Décision no 151, du 22 avril 1993, concernant l’application de
-l’art. 10bis du règlement (CEE) no 1408/71 et de l’art. 2 du règlement (CEE)
-no 1247/92 (JO L 244 du 19.9.1994, p. 1).
-Aux fins du présent accord, la décision est adaptée comme suit:
-l’annexe est complétée par le texte suivant:
-Suisse
-1. Invalidité, vieillesse et décès
-a) Assurance vieillesse, survivants et invalidité
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
-b) Prévoyance professionnelle
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-2. Chômage
-Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat
-d’Etat à l’économie, Direction du travail, Berne – Segretariato di Stato
-dell’economia, Direzione del lavoro, Berna/State Secretariat for Economic Affairs, Directorate of Labour, Berne;
-3. Prestations familiales
-Bundesamt für Sozialversicherung, Bern – Office fédéral des assurances sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
-
-4.39
-
-394 D 604: Décision no 153, du 7 octobre 1993, concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
-(CEE) no 574/72 (E 001, E 103–E 127) (JO L 244 du 19.9.1994, p. 22).
-
-4.40
-
-394 D 605: Décision no 154, du 8 février 1994, concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
-(CEE) no 574/72 du Conseil (E 301, E 302, E 303) (JO L 244 du 19.9.1994,
-p. 123).
-
-4.41
-
-395 D 353: Décision no 155, du 6 juillet 1994, concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
-(CEE) no 574/72 du Conseil (E 401–E 411) (JO no L 244 du 5.9.1995, p. 1).
-
-4.42
-
-395 D 0419: Décision no 156, du 7 avril 1995, concernant les règles de priorité en matière de droits à l’assurance-maladie et maternité (JO L 249 du
-17.10.1995, p. 41).
-
-66
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-4.43
-
-396 D 732: Décision no 158, du 27 novembre 1995, concernant les modèles
-de formulaires nécessaires à l’application des règlements (CEE) no 1408/71
-et (CEE) no 574/72 du Conseil (E 201–E215) (JO no L 336 du 27.12.1996,
-p. 1)
-
-4.44
-
-395 D 512: Décision no 159, du 3 octobre 1995, portant modification de la
-décision no 8/6, du 24 septembre 1973, concernant les modalités de fonctionnement et la composition de la Commission des comptes près la Commission administrative des Communautés européennes pour la sécurité
-sociale des travailleurs migrants (JO no L 294 du 8.12.1995, p. 38).
-
-4.45
-
-396 D 172: Décision no 160, du 28 novembre 1995, concernant la portée de
-l’art. 71, par. 1, point b), ii), du règlement (CEE) no 1408/71 du Conseil
-relatif au droit aux prestations de chômage des travailleurs autres que les travailleurs frontaliers qui, au cours de leur dernier emploi, résidaient sur le territoire d’un Etat membre autre que l’Etat compétent (JO C 49 du 28.2.1996,
-p. 31).
-
-4.46 et 4.47 …
-4.48
-
-…
-
-4.49
-
-397 D 533: Décision no 164, du 27 novembre 1996, concernant les modèles
-de formulaires nécessaires à l’application des règlements (CEE) no 1408/71
-et (CEE) no 574/72 (E 101 et E 102) (JO L 216 du 8.8.1997, p. 85).
-
-4.50
-
-397 D 0823: Décision no 165, du 30 juin 1997, concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
-(CEE) no 574/72 (E 128 et E 128B) (JO L 341 du 12.12.1997, p. 61).
-
-4.51
-
-398 D 0441: Décision no 166, du 2 octobre 1997, concernant la modification
-à apporter aux formulaires E 106 et E 109 (JO L 195 du 11.7.1998 p. 25).
-
-4.52
-
-398 D 0442: Décision no 167, du 2 décembre 1997, modifiant la décision
-no 146 du 10 octobre 1990 concernant l’interprétation de l’art. 94, par. 9 du
-règlement (CEE) no 1408/71 (JO no L 195 du 11.7.1998 p. 35).
-
-4.53
-
-398 D 0443: Décision no 168, du 11 juin 1998, concernant la modification à
-apporter aux formulaires E 121 et E 127 et la suppression du formulaire
-E 122 (JO no L 195 du 11.7.1998 p. 37).
-
-4.54
-
-398 D 0444: Décision no 169, du 11 juin 1998, concernant les modes de
-fonctionnement et la composition de la commission technique pour le traitement de l’information près la commission administrative pour la sécurité
-sociale des travailleurs migrants (JO no L 195 du 11.7.1998 p. 46).
-
-4.55
-
-398 D 0565: Décision no 170, du 11 juin 1998, portant révision de la décision no 141 du 17 octobre 1989, concernant l’établissement des inventaires
-prévus à l’art. 94, par. 4, et à l’art. 95, par. 4, du règlement (CEE) no 574/72
-du Conseil du 21 mars 1972 (JO no L 275 du 10.10.1998, p. 40).
-
-67
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-4.56
-
-399 D 0370: Décision no 171 du 9 décembre 1998 portant modification de la
-décision no 135 du 1er juillet 1987 concernant l’octroi des prestations en
-nature visées à l’art. 17, par. 7, et à l’art. 60, par. 6, du règlement (CEE)
-no 574/72 et la notion d’urgence au sens de l’art. 20 du règlement (CEE)
-no 1408/71 et d’urgence absolue au sens de l’art. 17, par. 7, et de l’art. 60,
-par. 6, du règlement (CEE) no 574/72 (JO L 143 du 8.6.1999, p. 11).
-
-4.57
-
-399 D 0371: Décision no 172 du 9 décembre 1998 concernant le modèle des
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
-(CEE) no 574/72 (E 101) (JO L 143 du 6.8.1999, p. 13).
-
-4.58
-
-300 D 0129(01): Décision no 173 du 9 décembre 1998 concernant les modalités communes adoptées par les États membres en vue du remboursement
-entre les institutions après le passage à l’euro (JO C 27 du 29.1.2000, p. 21).
-
-4.59
-
-300 D 0141: Décision no 174 du 20 avril 1999 concernant l’interprétation de
-l’art. 22bis du règlement (CEE) no 1408/71 (JO L 47 du 19.2.2000, p. 30).
-
-4.60
-
-300 D 0142: Décision no 175 du 23 juin 1999 concernant l’interprétation de
-la notion de ‹prestations en nature› en cas de maladie ou de maternité visée à
-l’art. 19, par. 1 et 2, aux art. 22, 22bis et 22ter, à l’art. 25, par. 1, 3 et 4, à
-l’art. 26, à l’art. 28, par. 1, ainsi qu’aux art. 28bis, 29, 31, 34 bis et 34ter du
-règlement (CEE) n° 1408/71 du Conseil et concernant la détermination des
-montants à rembourser en vertu des art. 93, 94 et 95 du règlement (CEE)
-no 574/72 ainsi que les avances à verser en application du par. 4 de l’art. 102
-du même règlement (JO L 47 du 19.2.2000, p. 32).
-
-4.61
-
-300 D 0582: Décision no 176 du 24 juin 1999 concernant le remboursement
-par l’institution compétente d’un État membre des frais exposés lors d’un
-séjour dans un autre État membre selon la procédure visée à l’art. 34, par. 4,
-du règlement (CEE) no 574/72 (96/249/CE) (JO L 243 du 28.9.2000, p. 42).
-
-4.62
-
-300 D 0748: Décision no 177 du 5 octobre 1999 concernant les formulaires
-nécessaires à l’application des règlements (CEE) no 1408/71 et (CEE)
-no 574/72 du Conseil (E 128 et E 128B) (JO L 302 du 1.12.2000, p. 65).
-
-4.63
-
-300 D 0749: Décision no 178 du 9 décembre 1999 sur l’interprétation de
-l’art. 111, par. 1 et 2, du règlement (CEE) no 574/72 (JO L 302 du
-1.12.2000, p. 71).
-
-4.64
-
-302 D 0154: Décision no 179 du 18 avril 2000 concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
-(CEE) no 574/72 du Conseil (E 111, E 111 B, E 113 à E 118 et E 125 à
-E 127) (JO L 54 du 25.2.2002, p. 1).
-
-4.65
-
-301 D 0070: Décision no 180 du 15 février 2000 concernant les modèles de
-formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et
-(CEE) no 574/72 du Conseil (E 211 et E 212) (JO L 23 du 25.1.2001, p. 33).
-
-68
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-4.66
-
-301 D 0891: Décision no 181 du 13 décembre 2000 concernant
-l’interprétation de l’art. 14, par. 1, de l’art. 14bis, par. 1, et de l’art. 14ter,
-par. 1 et 2, du règlement (CEE) no 1408/71 du Conseil relatifs à la législation
-applicable aux travailleurs salariés détachés et aux travailleurs non salariés
-qui exercent temporairement une activité en dehors de l’Etat compétent (JO
-L 329 du 14.12.2001, p. 73).
-
-4.67
-
-301 D 0655: Décision no 182 du 13 décembre 2000 concernant l’établissement d’un cadre commun pour la collecte de données sur la liquidation des
-demandes de pension (JO L 230 du 28.8.2001, p. 20).
-
-4.68
-
-...
-
-4.69
-
-Décision no 184 du 10 décembre 2001 concernant les modèles de formulaires nécessaires à l’application des règlements (CEE) no 1408/71 et (CEE)
-no 574/72 du Conseil (E 201 à E 207, E 210, E 213, et E 215) (JO L 304 du
-6.11.2002, p.1)
-
-4.70
-
-Décision no 185 du 27 juin 2002 portant modification de la décision no 153
-du 7 octobre 1993 (formulaire E 108) et de la décision no 170 du 11 juin
-1998 (établissement des inventaires prévus à l’art. 94, par. 4, et à l’art. 95,
-par. 4, du règlement (CEE) no 574/72 du Conseil du 21 mars 1972) (JO L 55
-du 1.3.2003, p.74)
-
-4.71
-
-Décision no 186 du 27 juin 2002 concernant le modèle des formulaires
-nécessaires à l’application des règlements (CEE) no 1408/71 et (CEE)
-no 574/72 du Conseil (E 101) (JO L 55 du 1.3.2003, p.80)
-
-4.72
-
-Décision no 187 du 27 juin 2002 concernant les modèles des formulaires
-nécessaires à l’application des règlements (CEE) no 1408/71 et (CEE)
-no 574/72 du Conseil (E 111 et E 111B) (JO L 93 du 10.4.2003, p.40)
-
-4.73
-
-Décision no 188 du 10 décembre 2002 concernant les modèles des formulaires nécessaires à l’application du règlement (CEE) no 574/72 du Conseil
-(E 210 et E 211) (JO L 112 du 6.5.2003, p.12)
-
-4.74
-
-Décision no 189 du 18 juin 2003 visant à remplacer par la carte européenne
-d’assurance maladie les formulaires nécessaires à l’application des règlements du Conseil (CEE) no 1408/71 et (CEE) no 574/72 en ce qui concerne
-l’accès aux soins pendant un séjour temporaire dans un Etat membre autre
-que l’Etat compétent ou de résidence (JO L 276 du 27.10.2003, p.1)
-
-4.75
-
-Décision no 190 du 18 juin 2003 concernant les caractéristiques techniques
-de la carte européenne d’assurance maladie (JO L 276 du 27.10.2003, p.4)
-
-4.76
-
-Décision no 191 du 18 juin 2003 relative au remplacement des formulaires
-E 111 et E 111B par la carte européenne d’assurance maladie (JO L 276 du
-27.10.2003, p.19)
-
-4.77
-
-Décision no 192 du 29 octobre 2003 relative aux conditions d’application de
-l’art. 50, par. 1, point b), du règlement (CEE) no 574/72 du Conseil (JO L
-104 du 8.4.2004, p.114)
-
-69
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-Section 2 (Libre circulation des personnes – Sécurité sociale) du règlement
-(CE) no 1791/2006 du Conseil du 20 novembre 2006 portant adaptation de
-certains règlements et décisions adoptés dans les domaines de la libre circulation des marchandises, de la libre circulation des personnes, du droit des
-sociétés, de la politique de la concurrence, de l’agriculture (y compris la
-législation vétérinaire et phytosanitaire), de la politique des transports, de la
-fiscalité, des statistiques, de l’énergie, de l’environnement, de la coopération
-dans les domaines de la justice et des affaires intérieures, de l’union douanière, des relations extérieures, de la politique étrangère et de sécurité commune et des institutions, en raison de l’adhésion de la Bulgarie et de la
-Roumanie, dans la mesure où ses dispositions concernent des actes communautaires visés à l’annexe II du présent accord.
-Aux fins du présent Accord, la décision est modifiée comme suit:
-le point 2.4 est complété comme suit:
-Suisse
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-4.78
-
-Décision no 193 du 29 octobre 2003 concernant le traitement des demandes
-de pension (JO L 104 du 8.4.2004, p.123)
-
-4.79
-
-Décision no 194 du 17 décembre 2003 concernant l’application uniforme de
-l’art. 22, par. 1, point a) i), du règlement (CEE) no 1408/71 dans l’Etat
-membre du séjour (JO L 104 du 8.4.2004, p.127)
-
-4.80
-
-Décision no 195 du 23 mars 2004 relative à l’application uniforme de
-l’art. 22, par. 1, point a) i), du règlement (CEE) no 1408/71 en ce qui concerne les prestations relatives à la grossesse et à l’accouchement (JO L 160 du
-30.4.2004, p.134)
-
-4.81
-
-Décision no 196 du 23 mars 2004 en application de l’art. 22, par. 1bis, du
-règlement (CEE) no 1408/71 (JO L 160 du 30.4.2004, p.135)
-
-4.82
-
-Décision no 197 du 23 mars 2004 relative aux périodes transitoires pour
-l’introduction de la carte européenne d’assurance maladie conformément à
-l’art. 5 de la décision no 191 (JO L 343 du 19.11.2004, p. 28)
-
-4.83
-
-Décision no 198 du 23 mars 2004 concernant le remplacement et la suppression des modèles de formulaires nécessaires à l’application des règlements
-(CEE) no 1408/71 et 574/72 du Conseil (E110, E111, E111B, E113, E114,
-E119, E128, E128B) (JO L 259 du 5.8.2004, p. 1);
-
-70
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-Section C
-Actes dont les Parties contractantes prennent acte
-Les parties contractantes prennent acte de la teneur des actes suivants:
-5.1
-
-Recommandation no 14, du 23 janvier 1975, concernant la délivrance du formulaire E 111 aux travailleurs détachés (adoptée par la Commission administrative au cours de sa 139e session du 23 janvier 1975).
-
-5.2
-
-Recommandation no 15, du 19 décembre 1980, concernant la détermination
-de la langue d’émission des formulaires nécessaires à l’application des
-règlements (CEE) no 1408/71 et 574/72 du Conseil (adoptée par la Commission administrative au cours de sa 176e session du 19 décembre 1980).
-
-5.3
-
-385 Y 0016: Recommandation no 16, du 12 décembre 1984, concernant la
-conclusion d’accords en vertu de l’art. 17 du règlement (CEE) no 1408/71 du
-Conseil (JO no C 273 du 24.10.1985, p. 3).
-
-5.4
-
-385 Y 0017: Recommandation no 17, du 12 décembre 1984, concernant les
-renseignements statistiques à fournir annuellement en vue de l’établissement
-des rapports de la Commission administrative (JO no C 273 du 24.10.1985,
-p. 3).
-
-5.5
-
-386 Y 0028: Recommandation no 18, du 28 février 1986, relative à la législation applicable aux chômeurs occupés à temps réduit dans un Etat membre
-autre que l’Etat de résidence (JO no C 284 du 11.11.1986, p. 4).
-
-5.6
-
-392 Y 19: Recommandation no 19, du 24 novembre 1992, concernant
-l’amélioration de la coopération entre Etats membres dans l’application de la
-réglementation communautaire (JO no 199 du 23.7.1993, p. 11).
-
-5.7
-
-396 Y 592: Recommandation no 20, du 31 mai 1996, concernant
-l’amélioration de la gestion et du règlement des créances réciproques (JO
-no L 259 du 12.10.1996, p. 19)
-
-5.8
-
-397 Y 0304(01): Recommandation no 21, du 28 novembre 1996, concernant
-l’application de l’art. 69, par. 1, point a), du règlement (CEE) no 1408/71
-aux chômeurs qui accompagnent leur conjoint employé dans un Etat membre autre que l’Etat compétent (JO no C 67 du 4.3.1997, p. 3).
-
-5.9
-
-380 Y 0609(03): Mise à jour des déclarations des Etats membres prévues à
-l’art. 5 du règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés et à leur
-famille qui se déplacent à l’intérieur de la Communauté (JO no C 139 du
-9.6.1980, p. 1).
-
-6.0
-
-381 Y 0613(01): Déclarations de la Grèce prévues à l’art. 5 du règlement
-(CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à l’application des
-régimes de sécurité sociale aux travailleurs salariés et à leur famille qui se
-déplacent à l’intérieur de la Communauté (JO no C 143 du 13.6.1981, p. 1).
-
-71
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-6.1
-
-386 Y 0338(01): Mise à jour des déclarations des Etats membres prévues à
-l’art. 5 du règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés et à leur
-famille qui se déplacent à l’intérieur de la Communauté (JO no C 338 du
-31.12.1986, p. 1).
-
-6.2
-
-C/107/87/p. 1: Déclarations des Etats membres prévues à l’art. 5 du Règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à l’application
-des régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non
-salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
-Communauté (JO no C 107 du 22.4.1987, p. 1).
-
-6.3
-
-C/323/80/p. 1: Notifications au Conseil par les gouvernements de la République fédérale d’Allemagne et du Grand-Duché de Luxembourg au sujet de
-la conclusion d’un accord entre ces deux gouvernements concernant diverses
-questions de sécurité sociale, en application des art. 8, par. 2, et 96 du
-règlement (CEE) no 1408/71 du Conseil, du 14 juin 1971, relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés et à leur
-famille qui se déplacent à l’intérieur de la Communauté (JO no C 323 du
-11.12.1980, p. 1).
-
-6.4
-
-L/90/87/p. 39: Déclaration de la République française faite en application de
-l’art. 1, point j), du règlement (CEE) no 1408/71 du Conseil relatif à
-l’application des régimes de sécurité sociale aux travailleurs salariés, aux
-travailleurs non salariés et aux membres de leur famille qui se déplacent à
-l’intérieur de la Communauté (JO no L 90 du 2.4.1987, p. 39).
-
-6.5
-
-Recommandation no 23 du 29 octobre 2003 concernant le traitement des
-demandes de pensions (JO L 104 du 8.4.2004, p.125).
-
-Protocole à l’annexe II de l’accord sur la libre circulation
-des personnes
-Assurance-chômage
-1.82
-
-En ce qui concerne l’assurance-chômage des travailleurs salariés au bénéfice
-d’un titre de séjour d’une durée inférieure à un an, le régime suivant est
-applicable:
-
-1.1
-
-Seuls les travailleurs qui ont cotisé en Suisse pendant la période minimale
-exigée par la loi fédérale sur l’assurance-chômage obligatoire et l’indemnité
-en cas d’insolvabilité83 (LACI)84 et qui remplissent en outre les autres conditions du droit à l’indemnité de chômage ont droit aux prestations de
-l’assurance-chômage dans les conditions prévues par la loi.
-
-82
-
-83
-84
-
-72
-
-Ce régime s’applique aux travailleurs ressortissants de la République de Bulgarie et de
-Roumanie jusqu’à la fin de la septième année à compter de l’entrée en vigueur du prot. du
-27 mai 2008, le 1er juin 2009.
-RS 837.0
-Actuellement 6 mois, 12 mois en cas de chômage répété.
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-1.2
-
-Une partie du produit des cotisations perçues pour les travailleurs ayant
-cotisé pendant une période trop courte pour avoir le droit à l’indemnité de
-chômage en Suisse conformément au point 1.1 sont rétrocédées à leurs Etats
-d’origine selon les modalités prévues au point 1.3, à titre de contribution aux
-coûts des prestations versées à ces travailleurs en cas de chômage complet;
-ces travailleurs n’ont dès lors pas droit aux prestations de l’assurance-chômage en cas de chômage complet en Suisse. Cependant, ils ont droit aux
-indemnités en cas d’intempéries et d’insolvabilité de l’employeur. Les prestations en cas de chômage complet sont assumées par l’Etat d’origine à
-condition que les travailleurs s’y mettent à la disposition des services
-d’emploi. Les périodes d’assurance accomplies en Suisse sont prises en
-compte comme si elles avaient été accomplies dans l’Etat d’origine.
-
-1.3
-
-La partie des cotisations perçues pour les travailleurs selon le point 1.2 est
-remboursée annuellement conformément aux dispositions légales ci-après.
-a) Le produit des cotisations de ces travailleurs est calculé, par pays, sur la
-base du nombre annuel des travailleurs occupés et de la moyenne des
-cotisations annuelles versées pour chaque travailleur (cotisations de
-l’employeur et du travailleur).
-b) Du montant ainsi calculé, une partie correspondant au pourcentage des
-indemnités de chômage par rapport à toutes les autres sortes d’indemnités mentionnées au point 1.2 sera remboursée aux Etats d’origine des
-travailleurs et une réserve pour les prestations ultérieures retenue par la
-Suisse85.
-c) La Suisse transmet chaque année le décompte des cotisations rétrocédées. Elle indiquera aux Etats d’origine, si ceux-ci en font la demande,
-les bases de calcul et le montant des rétrocessions. Les Etats d’origine
-communiquent annuellement à la Suisse le nombre des bénéficiaires de
-prestations de chômage selon le point 1.2.
-
-2.
-
-La rétrocession des cotisations des frontaliers à l’assurance-chômage suisse
-telle que réglée dans des accords bilatéraux respectifs continue d’être appliquée.
-
-3.
-
-Le régime selon les ch. 1 et 2 est applicable pour une durée de sept ans à
-partir de l’entrée en vigueur de l’accord. En cas de difficulté pour un Etat
-membre au terme de la période de sept ans avec la fin du système des rétrocessions ou pour la Suisse avec le système de la totalisation, le Comité mixte
-peut être saisi par une des parties contractantes.
-
-Allocations pour impotents
-Les allocations pour impotents de la loi fédérale sur l’assurance-vieillesse et survivants et de la loi fédérale sur l’assurance-invalidité seront inscrites dans le texte de
-l’annexe II à l’Accord sur la libre circulation des personnes, à l’annexe II bis du
-règlement no 1408/71, par décision du Comité mixte, dès l’entrée en vigueur de la
-85
-
-Cotisations rétrocédées pour des travailleurs qui exerceront leur droit à l’assurancechômage en Suisse après avoir cotisé pendant six mois au moins – en plusieurs séjours –
-en l’espace de deux ans.
-
-73
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-révision de ces lois statuant que ces prestations sont exclusivement financées par les
-pouvoirs publics.
-Prévoyance professionnelle vieillesse, survivants et invalidité
-Nonobstant l’art. 10, par. 2, du règlement no 1408/71, la prestation de sortie prévue
-par la Loi fédérale suisse sur le libre passage dans la prévoyance professionnelle
-vieillesse, survivants et invalidité du 17 décembre 199386 sera versée sur demande à
-un travailleur salarié ou non salarié qui a l’intention de quitter la Suisse définitivement et qui ne sera plus soumis à la législation suisse selon les dispositions du titre
-II du règlement, à la condition que cette personne quitte la Suisse dans les cinq ans
-après l’entrée en vigueur du présent accord.
-
-86
-
-74
-
-RS 831.42
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-Annexe III87
+Annexe III90
 
 Reconnaissance mutuelle des qualifications professionnelles
 (Diplômes, certificats et autres titres)
@@ -4034,7 +2677,9 @@ professionnelles (JO L 320 du 6.12.2007, p. 3),
 – le règlement (CE) no 755/2008 de la Commission du 31 juillet 2008
 modifiant l’annexe II de la directive 2005/36/CE du Parlement européen et du Conseil relative à la reconnaissance des qualifications professionnelles (JO L 205 du 1.8.2008, p. 10),
 
-87
+90
+
+50
 
 Nouvelle teneur selon l’art. 1 de la D no 2/2011 du Comité mixte UE-Suisse du
 30 sept. 2011, appliqué provisoirement à partir du 1er nov. 2011 (RO 2011 4859). La
@@ -4042,32 +2687,29 @@ Suisse applique sans restrictions les droits acquis en vertu de la directive 200
 conformément aux conditions énoncées dans la présente décision et dans son annexe
 (art. 2 de la dite D).
 
-75
+Libre circulation des personnes. Ac. avec la CE
+
+–
+
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+
+–
+–
+–
+–
+–
 
 0.142.112.681
-–
-
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-
-–
-–
-–
-–
-–
-
-76
-
-Amitié. Etablissement et séjour
 
 le règlement (CE) no 279/2009 de la Commission du 6 avril 2009 modifiant l’annexe II de la directive 2005/36/CE du Parlement européen et
 du Conseil relative à la reconnaissance des qualifications professionnelles (JO L 93 du 7.4.2009, p. 11),
@@ -4099,13 +2741,16 @@ la communication de la Commission – Notification de titres de formation – Di
 le rectificatif à la directive 2005/36/CE du Parlement européen et du
 Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO L 271 du 16.10.2007, p. 18),
 
-Libre circulation des personnes – Ac. avec la CE
+51
 
+0.142.112.681
 –
 
 b.
 
-0.142.112.681
+52
+
+Amitié. Etablissement et séjour
 
 le rectificatif à la directive 2005/36/CE du Parlement européen et du
 Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO L 93 du 4.4.2008, p. 28),
@@ -4148,9 +2793,7 @@ des compétences relatives au métier d’architecte,
 2. A l’art. 56, les par. 3 et 4 sont mis en œuvre comme suit:
 La Commission communique aux Etats membres les informations relatives aux autorités compétentes et au coordonnateur désignés par la
 
-77
-
-0.142.112.681
+Libre circulation des personnes. Ac. avec la CE
 
 3.
 
@@ -4158,7 +2801,7 @@ La Commission communique aux Etats membres les informations relatives aux autori
 
 c.
 
-Amitié. Etablissement et séjour
+0.142.112.681
 
 Suisse dès que cette dernière l’en a informée, en mettant le Comité mixte en copie.
 A l’art. 57, le deuxième alinéa est mis en œuvre comme suit:
@@ -4195,15 +2838,15 @@ autorisé à exercer sa profession, soit à titre d’indépendant, soit à titr
 salarié.
 – Technicien dentiste, maître, diplomierter Zahntechnikermeister, odontotecnico, maestro
 
-78
+53
 
-Libre circulation des personnes – Ac. avec la CE
+0.142.112.681
 
 –
 
 d.
 
-0.142.112.681
+Amitié. Etablissement et séjour
 
 Requiert au minimum 18 ans d’enseignement consistant en au moins
 9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
@@ -4237,12 +2880,13 @@ le tout sanctionné par un examen de formation professionnelle. Le
 détenteur de ce diplôme est autorisé à exercer sa profession à titre
 d’indépendant.»
 
-79
+54
 
 0.142.112.681
-e.
 
-Amitié. Etablissement et séjour
+Libre circulation des personnes. Ac. avec la CE
+
+e.
 
 L’annexe V, point 5.1.1., de la directive, est complétée par le texte suivant:
 
@@ -4342,17 +2986,17 @@ Anesthésiologie
 Durée minimale de formation: 3 ans
 Suisse
 
-80
-
 Anesthésiologie
 Anästhesiologie
 Anestesiologia
 
-Libre circulation des personnes – Ac. avec la CE
+55
+
+0.142.112.681
 
 Pays
 
-0.142.112.681
+Amitié. Etablissement et séjour
 
 Dénomination
 
@@ -4400,17 +3044,17 @@ Durée minimale de formation: 3 ans
 
 Suisse
 
+56
+
 Oto-rhino-laryngologie
 Oto-Rhino-Laryngologie
 Otorinolaringoiatria
 
-81
-
-0.142.112.681
+Libre circulation des personnes. Ac. avec la CE
 
 Pays
 
-Amitié. Etablissement et séjour
+0.142.112.681
 
 Dénomination
 
@@ -4458,17 +3102,17 @@ Durée minimale de formation: 4 ans
 
 Suisse
 
-82
-
 Neurologie
 Neurologie
 Neurologia
 
-Libre circulation des personnes – Ac. avec la CE
+57
+
+0.142.112.681
 
 Pays
 
-0.142.112.681
+Amitié. Etablissement et séjour
 
 Dénomination
 
@@ -4516,17 +3160,17 @@ Durée minimale de formation: 5 ans
 
 Suisse
 
+58
+
 Chirurgie pédiatrique
 Kinderchirurgie
 Chirurgia pediatrica
 
-83
-
-0.142.112.681
+Libre circulation des personnes. Ac. avec la CE
 
 Pays
 
-Amitié. Etablissement et séjour
+0.142.112.681
 
 Dénomination
 
@@ -4574,17 +3218,17 @@ Durée minimale de formation: 3 ans
 
 Suisse
 
-84
-
 Médecine physique et réadaptation
 Physikalische Medizin und Rehabilitation
 Medicina fisica e riabilitazione
 
-Libre circulation des personnes – Ac. avec la CE
+59
+
+0.142.112.681
 
 Pays
 
-0.142.112.681
+Amitié. Etablissement et séjour
 
 Dénomination
 
@@ -4632,17 +3276,17 @@ Durée minimale de formation: 4 ans
 
 Suisse
 
+60
+
 Prévention et santé publique
 Prävention und Gesundheitswesen
 Prevenzione e salute pubblica
 
-85
-
-0.142.112.681
+Libre circulation des personnes. Ac. avec la CE
 
 Pays
 
-Amitié. Etablissement et séjour
+0.142.112.681
 
 Dénomination
 
@@ -4688,13 +3332,12 @@ Mund-, Kiefer- und Gesichtschirurgie
 Chirurgia oro-maxillo-facciale
 »
 
-86
+61
 
 0.142.112.681
-
-Libre circulation des personnes – Ac. avec la CE
-
 h.
+
+Amitié. Etablissement et séjour
 
 L’annexe V, point 5.1.4, de la directive, est complétée par le texte suivant:
 
@@ -4804,12 +3447,13 @@ infermiere
 
 »
 
-87
+62
 
 0.142.112.681
-j.
 
-Amitié. Etablissement et séjour
+Libre circulation des personnes. Ac. avec la CE
+
+j.
 
 L’annexe V, point 5.3.2, de la directive, est complétée par le texte suivant:
 
@@ -4904,11 +3548,11 @@ Dipartimento federale
 dell’interno e Società Svizzera
 di Odontologia e Stomatologia
 
-88
+63
 
 0.142.112.681
 
-Libre circulation des personnes – Ac. avec la CE
+Amitié. Etablissement et séjour
 
 Oralchirurgie/Mundchirurgie
 Pays
@@ -5029,12 +3673,13 @@ Hebamme
 Levatrice
 
 »
-89
+64
 
 0.142.112.681
-n.
 
-Amitié. Etablissement et séjour
+Libre circulation des personnes. Ac. avec la CE
+
+n.
 
 L’annexe V, point 5.6.2, de la directive, est complétée par le texte suivant:
 
@@ -5087,6 +3732,14 @@ Titre de formation
 Organisme qui délivre
 le titre de formation
 
+Certificat qui
+accompagne le titre
+de formation
+
+Année
+académique de
+référence
+
 Suisse
 
 Diploma di
@@ -5134,34 +3787,27 @@ Master of Arts FHNW Fachhochschule
 in Architektur
 Nordwestschweiz
 FHNW
+
+–
+
+2007–2008
+
 Master of Arts FHZ
 in Architektur
 
-90
+–
+
+2007–2008
 
 Fachhochschule Zentralschweiz (FHZ)
 
-Certificat qui
-accompagne le titre
-de formation
-
-Année
-académique de
-référence
-
-–
-
-2007–2008
-
-–
-
-2007–2008
+65
 
 0.142.112.681
 
-Libre circulation des personnes – Ac. avec la CE
-
 Pays
+
+Amitié. Etablissement et séjour
 
 Titre de formation
 
@@ -5251,17 +3897,18 @@ faciliter l’exercice effectif de la libre prestation de services par les avoca
 modifiée par:
 – 1 79 H: acte relatif aux conditions d’adhésion de la République hellénique et aux adaptations des traités (JO L 291 du 19.11.1979, p. 91),
 
-91
+66
+
+Libre circulation des personnes. Ac. avec la CE
+
+–
+–
+
+–
+
+–
 
 0.142.112.681
-–
-–
-
-–
-
-–
-
-Amitié. Etablissement et séjour
 
 185 I: acte relatif aux conditions d’adhésion du Royaume d’Espagne et
 de la République portugaise et aux adaptations des traités (JO L 302 du
@@ -5309,12 +3956,11 @@ adaptations des traités qui fondent l’Union européenne (JO L 236 du
 adaptation de certaines directives dans le domaine de la libre circulation
 des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
 (JO L 363 du 20.12.2006, p. 141).
-
-92
-
-Libre circulation des personnes – Ac. avec la CE
+67
 
 0.142.112.681
+
+Amitié. Etablissement et séjour
 
 b.
 
@@ -5364,13 +4010,15 @@ du 1.1.1995, p. 1),
 – 1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
 République de Lettonie, de la République de Lituanie, de la République
 de Hongrie, de la République de Malte, de la République de Pologne,
-de la République de Slovénie et de la République slovaque et aux adap93
+de la République de Slovénie et de la République slovaque et aux adap-
 
-0.142.112.681
+68
+
+Libre circulation des personnes. Ac. avec la CE
 
 –
 
-Amitié. Etablissement et séjour
+0.142.112.681
 
 tations des traités qui fondent l’Union européenne (JO L 236 du
 23.9.2003, p. 33),
@@ -5413,14 +4061,14 @@ Actes dont les parties prennent acte
 Les parties contractantes prennent acte de la teneur de l’acte suivant:
 7.
 
-94
-
 389 X 0601: recommandation 89/601/CEE de la Commission, du 8 novembre 1989, concernant la formation des personnels de santé en matière de
 cancer (JO L 346 du 27.11.1989, p. 1).
 
-Libre circulation des personnes – Ac. avec la CE
+69
 
 0.142.112.681
+
+Amitié. Etablissement et séjour
 
 Protocole sur les résidences secondaires au Danemark
 Les Parties contractantes conviennent que le Protocole no 1 du Traité instituant la
@@ -5433,11 +4081,11 @@ Les Parties contractantes conviennent que le Protocole no 2 de l’Acte d’Adh�
 Finlande à l’Union Européenne concernant les îles Åland s’applique également à cet
 accord.
 
-95
+70
+
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
-
-Amitié. Etablissement et séjour
 
 Acte final
 
@@ -5469,11 +4117,11 @@ Déclaration relative à la participation de la Suisse aux Comités.
 Fait à Luxembourg, le vingt et un juin de l’an mil neuf cent quatre-vingt-dix-neuf.
 (Suivent les signatures)
 
-96
-
-Libre circulation des personnes – Ac. avec la CE
+71
 
 0.142.112.681
+
+Amitié. Etablissement et séjour
 
 Déclaration commune sur une libéralisation générale de la prestation
 de services
@@ -5494,7 +4142,7 @@ l’accord conclu entre elles.
 Déclaration commune relative à des futures négociations additionnelles
 La Communauté européenne et la Confédération suisse déclarent leur intention
 d’engager des négociations en vue de conclure des accords dans les domaines
-d’intérêt commun tels que la mise à jour du Protocole 288 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
+d’intérêt commun tels que la mise à jour du Protocole 291 de l’Accord de libreéchange de 1972, la participation suisse à certains programmes communautaires
 pour la formation, la jeunesse, les médias, les statistiques et l’environnement. Ces
 négociations devraient être préparées rapidement après la conclusion des négociations bilatérales actuelles.
 
@@ -5505,15 +4153,15 @@ Déclaration de la Suisse sur la politique de migration et d’asile
 La Suisse réaffirme sa volonté de renforcer la coopération avec l’UE et ses Etats
 membres dans le domaine de la politique de migration et d’asile. Dans cette perspective, la Suisse est prête à participer au système de coordination de l’UE en
 matière de demandes d’asile et propose l’engagement de négociations pour la
-88
+91
+
+72
 
 RS 0.632.401.2
 
-97
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
-
-Amitié. Etablissement et séjour
 
 conclusion d’une convention parallèle à la Convention de Dublin (Convention relative à la détermination de l’Etat responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres des Communautés européennes, signée à Dublin
 le 15 juin 1990).
@@ -5560,16 +4208,16 @@ votes.
 En ce qui concerne les autres Comités traitant des domaines couverts par les présents
 accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit
 l’applique par équivalence, la Commission consultera les experts de la Suisse selon
-la formule de l’art. 100 de l’accord EEE89.
-89
-
-98
+la formule de l’art. 100 de l’accord EEE92.
+92
 
 FF 1992 IV 655
 
-Libre circulation des personnes – Ac. avec la CE
+73
 
 0.142.112.681
+
+Amitié. Etablissement et séjour
 
 Déclaration conjointe
 sur l’adaptation de l’annexe III de l’accord
@@ -5587,10 +4235,4 @@ durée, au sens de l’art. 10, par. 1, de l’accord, en faveur de citoyens des
 Etats membres, à compter de la date de signature du présent protocole. Ces contingents sont de 282 permis de longue durée et de 1006 permis de courte durée par an.
 En outre, 2011 travailleurs de courte durée sont admis, par an, pour un séjour inférieur à quatre mois.
 
-99
-
-0.142.112.681
-
-100
-
-Amitié. Etablissement et séjour
+74
