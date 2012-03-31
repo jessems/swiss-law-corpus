@@ -4,8 +4,8 @@ sr: "641.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/521"
 title: "Ordonnance du 22 juin 2005 régissant l'imputation des réductions d'émissions opérées à l'étranger (Ordonnance sur l'imputation du CO<sub>2</sub>)"
 lang: "fr"
-version: "2009-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20091101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20091101-fr-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20120401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ opérées à l’étranger
 641.711.1
 
 (Ordonnance sur l’imputation du CO2)
-du 22 juin 2005 (Etat le 1er novembre 2009)
+du 22 juin 2005 (Etat le 1er avril 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 7, et 15, al. 1, de la loi du 8 octobre 1999 sur le CO21 (loi),
@@ -110,9 +110,10 @@ Art. 5
 
 Volume des réductions d’émissions imputables
 
+Art. 5, al. 1
 1 Lors du calcul des émissions selon la loi, les réductions d’émissions opérées à
 
-l’étranger peuvent être imputées aux objectifs à hauteur de 2,0 millions de t eqCO2
+l’étranger peuvent être imputées aux objectifs à hauteur de 3,0 millions de t eqCO2
 par an au plus pour la moyenne des années 2008 à 2012.4
 2 Les entreprises qui s’engagent formellement envers la Confédération à limiter leurs
 
@@ -127,11 +128,11 @@ du 8 juin 2007 sur le CO25, cette proportion est de 30 % au plus.6
 
 2
 
-Nouvelle teneur selon le ch. I de l’O du 26 août 2009, en vigueur depuis le 1er nov. 2009
-(RO 2009 4781).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012 sur l'imputation du CO2, en vigueur
+depuis le 1er avril 2012 (RO 2012 1195).
 RS 641.712
 Nouvelle teneur de la phrase selon l’art. 33 de l’O du 8 juin 2007 sur le CO2
-(RS 641.712).
+(RO 2007 2915)
 
 Imputation du CO2
 
