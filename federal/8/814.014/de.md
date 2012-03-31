@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Verordnung vom 3. Juni 2005 über die Gebühren des Bundesamtes für Umwelt (Gebührenverordnung BAFU, GebV-BAFU)"
 short: "GebV-BAFU"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20110401-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 814.014
 
 (Gebührenverordnung BAFU; GebV-BAFU)1
-vom 3. Juni 2005 (Stand am 1. April 2011)
+vom 3. Juni 2005 (Stand am 1. April 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 48 Absatz 2 des Umweltschutzgesetzes vom 7. Oktober 19832,
@@ -220,7 +220,7 @@ c. sehr aufwändige Stellungnahmen
 nach Aufwand,
 höchstens aber
 
-20°000
+20 000
 
 – Bundesgesetz vom 1. Juli 196614 über den Naturund Heimatschutz (Art. 3 Abs. 4)
 – Luftfahrtgesetz vom 21. Dezember 194815
@@ -251,8 +251,9 @@ die Umweltverträglichkeitsprüfung (Art. 12 Abs. 2)
 Bereinigt gemäss Anhang 3 Ziff. II 3 der V vom 22. Juni 2005 über den Verkehr mit Abfällen (AS 2005 4199), Anhang 2 Ziff. II 5 der V vom 22. Nov. 2006 über die Gebühren
 und Aufsichtsabgaben des Bundesamtes für Energie (AS 2006 4889), Anhang 5 Ziff. 4
 der Freisetzungsverordnung vom 10. Sept. 2008 (AS 2008 4377), Art. 61 Ziff. 1 der
-Pflanzenschutzverordnung vom 27. Okt. 2010 (AS 2010 6167) und Ziff. II der V vom
-11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1063).
+Pflanzenschutzverordnung vom 27. Okt. 2010 (AS 2010 6167), Ziff. II der V vom
+11. März 2011 (AS 2011 1063) und vom 26. Okt. 2011, in Kraft seit 1. April 2012
+(AS 2011 5293).
 SR 451
 SR 748.0
 SR 748.01
@@ -289,35 +290,37 @@ Durch- und Ausfuhr von Tieren und Tierprodukten
 (Art. 25 Abs. 3 Bst. e und 50 Abs. 2 Bst. c)
 – Waldgesetz vom 4. Oktober 199129 (Art. 49 Abs. 2)
 – Fischereigesetz vom 21. Juni 199130 (Art. 21 Abs. 4)
-2.
-
 21
 22
 23
+
 24
 25
 
 26
+
 27
 28
 
 29
 30
 
-Widerruf von Verfügungen über Bundesbeiträge
-
-500
-
 SR 814.911
 SR 814.912
-SR 916.161
+[AS 2005 3035 4097 5211, 2006 4851, 2007 821 Ziff. III 1469 Anhang 4 Ziff. 54 1843
+4541 6291, 2008 2155 4377 Anhang 5 Ziff. 11 5271, 2009 401 Anhang Ziff. 3 2845,
+2010 2101 3845. AS 2010 2331 Art. 84]. Siehe heute: die V vom 12. Mai 2010
+(SR 916.161).
 SR 916.171
 [AS 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201, 2005 1103 1443 2603
 Art. 8 Ziff. 2, 2006 2531, 2007 1469 Anhang 4 Ziff. 55 2369 4477 Ziff. IV 69 4723 5823
 Ziff. 20, 2008 4377 Anhang 5 Ziff. 13 5865, 2009 2593 5435, 2010 1057. AS 2010 6167
 Art. 60 Ziff. 1]. Siehe heute die Pflanzenschutzverordnung vom 27. Okt. 2010
 (SR 916.20).
-SR 916.307
+[AS 1999 1780 2748 Anhang 5 Ziff. 6, 2001 3294 Ziff. II 14, 2002 4065, 2003 4927,
+2005 973 2695 Ziff. II 19 5555, 2007 4477 Ziff. IV 70, 2008 3655 4377 Anhang 5
+Ziff. 14, 2009 2599, 2011 2405. AS 2011 5409 Art. 77]. Siehe heute: die V vom
+26. Okt. 2011 (SR 916.307).
 SR 916.401
 [AS 1988 800, 1990 1357, 1993 920 Art. 29 Ziff. 5 3384 Anhang 4 Ziff. 6, 1995 2050
 Ziff. III 3716 Art. 314 Ziff. 2, 1997 1121 Ziff. III 2, 1998 1575 Anhang Ziff. 3, 1999 303
@@ -336,10 +339,17 @@ Schutz des ökologischen Gleichgewichts
 
 Franken
 
+2.
+
+Widerruf von Verfügungen über Bundesbeiträge
+
 2a.
 
 Verwaltungshandlungen nach der Verordnung vom
 22. Juni 200531 über den Verkehr mit Abfällen:
+
+500
+
 a. Bewilligung für die Ausfuhr von Abfällen
 
 350–2 500
@@ -352,13 +362,11 @@ c. Bezug von 50 oder mehr elektronischen Begleitscheinen
 pro Kalenderjahr, pro Begleitschein
 3.
 
+3a.
+
 Verwaltungshandlungen nach der Freisetzungsverordnung
 vom 10. September 2008:
 a. Bewilligung von Freisetzungsversuchen
-
-3a.
-
-0.40
 
 1000–20 000
 
@@ -375,10 +383,6 @@ d. Verfügung weiterer Massnahmen
 
 1000– 5 000
 
-900
-
-Verwaltungshandlungen nach der Pflanzenschutzverordnung
-vom 27. Oktober 201032:
 a. Ausstellen eines Pflanzenpasses
 
 50
@@ -391,7 +395,12 @@ c. Behandlung einer Einfuhrbewilligung
 
 50
 
-4.
+d. Grenzkontrolle für Waren mit Herkunft aus Drittstaaten:
+1. Grundgebühr pro Sendung
+2. zusätzlich für jede Teilsendung
+
+50
+10
 
 Kontrolle der Betriebsführung im Bereich des forstlichen
 Vermehrungsguts nach der Waldverordnung
@@ -407,14 +416,14 @@ Bewilligungen nach der Jagdverordnung vom
 Bewilligung für das Einsetzen von landes- und standortfremden Fischen und Krebsen nach der Verordnung vom
 24. November 199335 zum Bundesgesetz über die Fischerei
 
-500
+6
 
-Informations- und Weiterbildungsveranstaltungen
-je Person und Tag
+900
 
-200
+Verwaltungshandlungen nach der Pflanzenschutzverordnung
+vom 27. Oktober 201032:
 
-7.
+4.
 
 31
 32
@@ -422,7 +431,7 @@ je Person und Tag
 34
 35
 
-6
+0.40
 
 SR 814.610
 SR 916.20
@@ -434,10 +443,20 @@ SR 923.01
 
 500
 
+500
+
 814.014
 
 Gebührenverordnung BAFU
 
+Franken
+
+7.
+
+Informations- und Weiterbildungsveranstaltungen
+je Person und Tag
+
+200
 Franken pro Station
 und Jahr
 

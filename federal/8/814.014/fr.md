@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/449"
 title: "Ordonnance du 3 juin 2005 sur les émoluments de l'Office fédéral de l'environnement (Ordonnance sur les émoluments de l'OFEV, OEmol-OFEV)"
 short: "OEmol-OFEV"
 lang: "fr"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20110401-fr-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/449/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-449-20120401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les émoluments de l’Office fédéral de l’environnement
 (Ordonnance sur les émoluments de l’OFEV, OEmol-OFEV)1
-du 3 juin 2005 (Etat le 1er avril 2011)
+du 3 juin 2005 (Etat le 1er avril 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 48, al. 2, de la loi fédérale du 7 octobre 1983 sur la protection de
@@ -67,7 +67,7 @@ l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
 7
 Nouvelle expression selon le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les
 émoluments de l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889). Il a été tenu
-compte de cette modification dans tout le présent texte.
+compte de cette mod. dans tout le texte.
 8
 RS 172.041.1
 
@@ -141,7 +141,7 @@ l’émolument de base peut être facturé en sus des débours.
 
 2
 
-Emoluments de l'OFEV
+Emoluments de l’OFEV
 
 Art. 7
 
@@ -187,7 +187,7 @@ La présente ordonnance entre en vigueur le 1er août 2005.
 
 [RO 1996 272, 2000 548]
 [RO 2001 2877]
-Les modifications peuvent être consultées au RO 2005 2603.
+Les mod. peuvent être consultées au RO 2005 2603.
 Introduit par le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN,
 en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
 
@@ -242,8 +242,7 @@ de l’impact sur l’environnement18 (art. 12, al. 2)
 (art. 35, al. 3 et 48, al. 1)
 – loi fédérale du 21 mars 2003 sur le génie génétique20
 (art. 21, al. 1)
-– ordonnance du 10 septembre 2008 sur la dissémination
-dans l’environnement21 (art. 44, al. 1)
+
 13
 
 14
@@ -259,9 +258,10 @@ dans l’environnement21 (art. 44, al. 1)
 Mise à jour selon le ch. II 3 de l’annexe 3 à l’O du 22 juin 2005 sur les mouvements de
 déchets (RO 2005 4199), le ch. 5 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments
 de l’OFEN (RO 2006 4889, 2007 2267), le ch. 4 de l’annexe 5 à l’O du 10 sept. 2008 sur
-la dissémination dans l’environnement (RO 2008 4377), l'art. 61 ch. 1 de l'O du 27 oct.
-2010 sur la protection des végétaux (RO 2010 6167) et le ch. II de l’O du 11 mars 2011,
-en vigueur depuis le 1er avril 2011 (RO 2011 1063).
+la dissémination dans l’environnement (RO 2008 4377), l’art. 61 ch. 1 de l’O du
+27 oct. 2010 sur la protection des végétaux (RO 2010 6167), le ch. II de l’O du
+11 mars 2011 (RO 2011 1063) et le ch. II de l’O du 26 oct. 2011, en vigueur depuis le
+1er avril 2012 (RO 2011 5293).
 RS 451
 RS 748.0
 RS 748.01
@@ -270,17 +270,16 @@ RS 814.011
 RS 814.20
 RS 814.91
 
-Emoluments de l'OFEV
+Emoluments de l’OFEV
 
 814.014
 
 francs
 
-–
-
-ordonnance du 25 août 1999 sur l’utilisation confinée22
+– ordonnance du 10 septembre 2008 sur la dissémination
+dans l’environnement21 (art. 44, al. 1)
+– ordonnance du 25 août 1999 sur l’utilisation confinée22
 (art. 17, al. 1 et 3, et art. 18, al. 1)
-
 – ordonnance du 18 mai 2005 sur les produits
 phytosanitaires23 (art. 56, al. 1 à 4)
 – ordonnance du 10 janvier 2001 sur les engrais24
@@ -299,56 +298,47 @@ d’animaux28 (art. 25, al. 3, let. e et 50, al. 2, let. c)
 – loi fédérale du 21 juin 1991 sur la pêche30
 (art. 21, al. 4)
 2.
-
-Révocation de décisions de subventionnement
-
-2a.
-
-Actes administratifs selon l’ordonnance du 22 juin 2005 sur
-les mouvements de déchets31:
-
 21
 22
 23
+
 24
 25
 
 26
+
 27
 28
 
 29
 30
-31
+
+Révocation de décisions de subventionnement
 
 500
 
-a. autorisation d’exporter des déchets
-
-350–2 500
-
-b. accord d’importer des déchets
-
-350–2500
-
 RS 814.911
 RS 814.912
-RS 916.161
+[RO 2005 3035 4097 4479 5211, 2006 4851, 2007 821 ch. III 1469 annexe 4 ch. 54 4541
+6291, 2008 2155 4377 annexe 5 ch. 11 5271, 2009 401 annexe ch. 3 2845. RO 2010 2331
+art. 84]. Voir actuellement l’O du 12 mai 2010 (RS 916.161).
 RS 916.171
 [RO 2001 1191, 2002 945, 2003 548 1858 4925, 2004 1435 2201, 2005 1103 1443 2603
 art. 8 ch. 2, 2006 2531, 2007 1469 annexe 4 ch. 55 2369 4477 4723 5823 ch. I 20, 2008
 4377 annexe 5 ch. 13 5865 ch. I à III, 2009 2593 5435, 2010 1057. RO 2010 6167 art. 60
 ch. 1]. Voir actuellement l'O du 27 oct. 2010 sur la protection des végétaux (RS 916.20).
-RS 916.307
+[RO 1999 1780 2748 annexe 5 ch. 6, 2001 3294 ch. II 14, 2002 4065, 2003 4927,
+2005 973 2695 ch. II 19 5555, 2007 4477 ch. IV 70, 2008 3655 4377 annexe 5 ch. 14,
+2009 2599, 2011 2405. RO 2011 5409 art. 77]. Voir actuellement l’O du 26 oct. 2011
+(RS 916.307)
 RS 916.401
 [RO 1988 800, 1990 1357, 1993 920 art. 29 ch. 5 3384 annexe 4 ch. 6, 1995 2050 ch. III
 3716 art. 314 ch. 2, 1997 1121 ch. III 2, 1998 1575 annexe ch. 3, 1999 303 ch. I 19,
 2001 1337 annexe ch. 5 3294 ch. II 16, 2002 1411 4065 ch. III 2, 2003 1598, 2004 3113,
 2005 5493 ch. II 4, 2006 3951 ch. III 4705 ch. II 104, 2007 1469 annexe 4 ch. 60.
-RO 2007 1847 art. 50]. Voir actuellement l'O du 18 avril 2007 (RS 916.443.10).
+RO 2007 1847 art. 50]. Voir actuellement l’O du 18 avril 2007 (RS 916.443.10).
 RS 921.0
 RS 923.0
-RS 814.610
 
 5
 
@@ -357,6 +347,18 @@ RS 814.610
 Protection de l'équilibre écologique
 
 francs
+
+2a.
+
+Actes administratifs selon l’ordonnance du 22 juin 2005 sur
+les mouvements de déchets31:
+a. autorisation d’exporter des déchets
+
+350 – 2 500
+
+b. accord d’importer des déchets
+
+350 – 2 500
 
 c. fourniture de 50 documents de suivi électroniques ou plus
 par année civile, par document de suivi
@@ -371,20 +373,20 @@ Actes administratifs selon l’ordonnance du
 l’environnement:
 a. autorisation de disséminations expérimentales
 
-1000–20 000
+1 000 – 20 000
 
 b. surveillance de disséminations expérimentales,
 par demi-journée et par personne
 
-600–900
+600 – 900
 
 c. autorisation de mise en circulation
 
-2000–40 000
+2 000 – 40 000
 
 d. décision relative à d’autres mesures
 
-1000–5000
+1 000 – 5 000
 
 Actes administratifs selon l’ordonnance du 27 octobre 2010
 sur la protection des végétaux32:
@@ -400,12 +402,20 @@ c. Traitement d’un permis d’importation
 
 50
 
+d. Contrôle à la frontière pour les marchandises provenant
+d’Etats tiers:
+1. émolument de base par lot
+2. en plus, pour chaque lot partiel
+
+50
+10
+
 4.
 
 Contrôle de la gestion du matériel forestier de reproduction
 selon l’ordonnance du 30 novembre 1992 sur les forêts33
 
-200– 1 000
+200 – 1 000
 
 5.
 
@@ -429,6 +439,7 @@ par personne et par jour
 
 7.
 
+31
 32
 33
 34
@@ -436,6 +447,7 @@ par personne et par jour
 
 6
 
+RS 814.610
 RS 916.20
 RS 921.01
 RS 922.01
@@ -443,7 +455,7 @@ RS 923.01
 
 814.014
 
-Emoluments de l'OFEV
+Emoluments de l’OFEV
 
 francs par station
 et par an
@@ -528,10 +540,8 @@ Fourniture de données sous forme numérique ou
 de représentation graphique
 Emolument de base par commande
 supplément par station, paramètre et année
-– pour moyennes journalières, moyennes mensuelles et
 
 100
-1
 
 RS 814.20
 RS 721.100
@@ -545,6 +555,7 @@ Protection de l'équilibre écologique
 
 francs
 
+– pour moyennes journalières, moyennes mensuelles et
 valeurs extrêmes, supplément par station, paramètre et mois
 – pour moyennes horaires ou chroniques, par statistiques
 des valeurs extrêmes selon procédure standard
@@ -586,20 +597,21 @@ supplément par jour
 – remorque de jaugeage complète
 
 1
+1
 15
 tarif horaire
 tarif horaire
 800
 540
-1100
+1 100
 
-3980
-4160
-300–1500
+3 980
+4 160
+300 – 1 500
 tarif horaire
 100
 15
 
-130–800
-160–450
+130 – 800
+160 – 450
 200
