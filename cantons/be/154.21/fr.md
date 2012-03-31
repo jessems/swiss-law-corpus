@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/124838/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/124853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -5487,10 +5487,22 @@ conduite de véhicules ou de
 bateaux ne figurant pas dans le
 présent tarif
 
-1.5
+1.5 [Teneur du 11. 1. 2012]
 
-Examens théoriques de conduite 40.– à 200.–
+Examens théoriques de conduite
 de véhicules et de bateaux
+a
+
+Examen en groupe
+
+b
+
+Examen individuel
+
+80.– à 400.–
+
+30.– à 150.–
+40.– à 200.–
 
 1.6
 
@@ -5542,25 +5554,24 @@ partielle)
 Tracteurs, chariots à moteur,
 monoaxes (expertise complète,
 expertise partielle)
-
-1.8.4
-
 a
 
 véhicules agricoles
+
+60.– à 300.–
 
 b
 
 véhicules industriels
 
+120.– à 600.–
+
+1.8.4
+
 Machines de travail légères
 (expertise complète, expertise
 partielle)
 
-80.– à 400.–
-
-60.– à 300.–
-120.– à 600.–
 120.– à 600.–
 
 1.8.5
@@ -5568,6 +5579,8 @@ partielle)
 Machines de travail lourdes
 (expertise complète, expertise
 partielle)
+
+120.– à 600.–
 
 1.8.6
 
@@ -5636,8 +5649,6 @@ b
 avec préavis, (expertise
 complète)
 
-120.– à 600.–
-
 30.– à 150.–
 tarif selon l'émolument applicable
 à l'expertise concernée
@@ -5648,6 +5659,8 @@ Contrôle des modifications
 techniques, y compris
 l'autorisation pour effectuer les
 modifications
+
+60.– à 300.–
 
 1.8.15
 
@@ -5664,6 +5677,7 @@ de gaz d'échappement et de bruit
 Autres expertises de véhicules
 ne figurant pas explicitement
 dans le présent tarif
+
 a
 
 exigeant une activité
@@ -5674,8 +5688,6 @@ b
 exigeant une activité
 administrative plus
 importante
-
-60.– à 300.–
 
 30.– à 150.– [Teneur du 17. 5.
 2006]
@@ -5778,6 +5790,24 @@ véhicule après le délai
 expressément notifié sur la
 convocation
 
+20.– à 100.–
+
+tarif selon l'émolument applicable
+à l'examen concerné
+
+tarif selon l'émolument applicable
+au contrôle concerné
+
+1.14 [Introduit le 11. 1. 2012]
+
+Non-exécution ou interruption
+tarif selon la taxe correspondante
+d'un examen de conduite, d'une
+expertise de véhicule ou d'une
+inspection de bateau en
+conséquence de faits imputables
+à la personne concernée
+
 2.
 
 Surveillance
@@ -5800,14 +5830,6 @@ Autorisation (entreprise)
 
 120.– à 300.–
 
-20.– à 100.–
-
-tarif selon l'émolument applicable
-à l'examen concerné
-
-tarif selon l'émolument applicable
-au contrôle concerné
-
 2.1.3
 
 Autorisation (personne)
@@ -5820,13 +5842,13 @@ Contrôle périodique
 
 120.– à 300.–
 
-2.2
+2.2 [Teneur du 11. 1. 2012]
 
-Contrôle des écoles de
-conduite/cours d'instruction en
-matière de circulation routière
-
-120.– à 600.–
+Contrôle des écoles de conduite, 120.– à 600.–
+des cours d'instruction en
+matière de circulation routière ou
+de la formation de base pratique
+des élèves motocyclistes
 
 3.
 
@@ -5862,26 +5884,13 @@ Berne par des candidats et
 candidates issus d'un
 autre canton
 
-c
-
-en vue d'obtenir un permis
-de moniteur ou de
-monitrice de conduite
-
+c ... [Abrogées le 11. 1. 2012]
+et
 d
-
-en vue d'être admis à
-l'examen de contrôle des
-moniteurs ou monitrices de
-conduite
 
 20.– à 100.–
 
 20.– à 60.–
-
-120.– à 300.–
-
-120.– à 300.–
 
 3.1.2
 
@@ -5917,14 +5926,14 @@ et instructrices d'élèves
 conducteurs ou conductrices de
 camions
 
-3.1.5
+3.1.5 [Teneur du 11. 1. 2012]
 
 Etablissement ou prolongation de 20.– à 60.–
 la durée de validité d'un permis
 de conduire international ou d'un
-certificat de capacité international
-pour conduite de véhicules de
-plaisance
+certificat international pour
+conduite de bateaux de sport et
+de plaisance
 
 3.1.6 [Teneur du 17. 5. 2006]
 
@@ -5951,6 +5960,8 @@ détentrices de permis de
 conduire ou les moniteurs et
 monitrices de conduite
 
+30.– à 150.–
+
 3.2
 
 Permis de détenteurs et
@@ -5972,6 +5983,8 @@ Etablissement d'un permis de
 60.– à 100.–
 circulation collectif pour véhicules
 à moteur, remorques ou bateaux
+
+20.– à 100.–
 
 3.2.3
 
@@ -6011,10 +6024,6 @@ véhicule de remplacement
 allant jusqu'à 24 heures sont
 établies gratuitement)
 
-30.– à 150.–
-
-20.– à 100.–
-
 3.2.7
 
 Etablissement, modification ou
@@ -6031,14 +6040,9 @@ Caution nécessaire pour la
 délivrance de plaques de
 contrôle à court terme
 
-200.– à 1000.–
+3.2.9 [Abrogé le 11. 1. 2012]
 
-3.2.9
-
-Certificat d'admission
-international
-
-20.– à 60.–
+...
 
 3.2.10
 
@@ -6061,6 +6065,8 @@ pour bateaux
 
 200.– à 1000.–
 
+200.– à 1000.–
+
 100.– à 500.–
 
 Contrôle périodique des
@@ -6076,14 +6082,15 @@ b
 
 pour bateaux
 
-200.– à 1000.–
-
-100.– à 500.–
-
 Autres permis, autorisations ou
 attestations ne figurant pas
 explicitement dans le présent
 tarif
+
+200.– à 1000.–
+
+100.– à 500.–
+
 a
 
 pour les détenteurs ou
@@ -6118,12 +6125,9 @@ Inscription et traitement code 178 30.– à 60.–
 «Changement de détenteur
 interdit»
 
-3.2.16 [Introduit le 25. 10. 2006]
+3.2.16 [Abrogé le 11. 1. 2012]
 
-Indemnisation des coûts d'octroi 30.– à 150.–
-des cartes de tachygraphe, en
-collaboration avec l'Office fédéral
-des routes (part cantonale)
+...
 
 3.2.17 [Introduit le 20. 8. 2008]
 
@@ -6140,6 +6144,17 @@ Saisie initiale de données
 relatives aux bateaux dans le
 système d'information
 électronique
+
+20.– à 100.–
+
+3.2.19 [Introduit le 11. 1. 2012]
+
+Etablissement, modification ou
+prolongation de la durée de
+validité d'une autorisation
+journalière pour bateau
+
+10.– à 50.–
 
 3.3
 
@@ -6164,6 +6179,10 @@ b
 manifestations de sport
 cycliste extra-régionales et
 polyathlon
+
+70.– à 350.–
+
+100.– à 500.–
 
 c
 
@@ -6192,12 +6211,6 @@ correspondance, visites ou
 entretiens coûteux
 (surtaxe) [Introduite le 20.
 
-20.– à 100.–
-
-70.– à 350.–
-
-100.– à 500.–
-
 100.– à 500.–
 
 200.– à 1000.–
@@ -6215,14 +6228,14 @@ h
 traitement rapide de
 demandes déposées trop
 tard (surtaxe) [Introduite le
+
+40.– à 100.–
+
 20. 8. 2008]
 
 3.3.2
 
 Véhicules et transports spéciaux
-
-40.– à 100.–
-
 a
 
 autorisations jusqu'à 40
@@ -6261,6 +6274,12 @@ données sont supérieures
 à celles figurant sous le
 point a:
 
+50.– à 250.–
+
+80.– à 400.–
+
+200.– à 1000.–
+
 aa exception relative au
 poids, par tranche d'une
 tonne
@@ -6274,34 +6293,15 @@ dd porte-à-faux avant et/ou
 arrière
 ee par parcours ou course
 supplémentaire
-ff
-
-prolongation d'un mois de
-la durée de validité
-
-50.– à 250.–
-
-80.– à 400.–
-
-200.– à 1000.–
-
-3.– à 15.–
-
-10.– à 40.–
-
-10.– à 40.–
-
-10.– à 40.–
-
-10.– à 40.–
-
-20.– à 100.–
 
 3.3.3
 
 3.3.4
 
-3.3.5
+ff
+
+prolongation d'un mois de
+la durée de validité
 
 e
 
@@ -6318,6 +6318,18 @@ f
 traitement spécial des
 demandes ayant été
 présentées trop tard
+
+2.– à 10.– [Teneur du 11. 1. 2012]
+
+10.– à 40.–
+
+10.– à 40.–
+
+10.– à 40.–
+
+10.– à 40.–
+
+20.– à 100.–
 
 60.– à 300.–
 
@@ -6361,6 +6373,8 @@ durant plusieurs années
 
 200.– à 1000.–
 
+3.3.5
+
 Autres autorisations spéciales
 relevant du droit fédéral ou
 cantonal et n'étant pas
@@ -6380,27 +6394,13 @@ c
 exigeant une grande
 activité administrative
 
-50.– à 250.–
+3.3.6 [Abrogé le 11. 1. 2012]
 
-200.– à 1000.–
-
-500.– à 2000.–
-
-3.3.6
-
-Autorisations d'utiliser des
-véhicules agricoles pour les
-collectes de vieux matériaux et
-de vieux papiers organisées par
-les écoles
-
-gratuit
+...
 
 3.3.7
 
 Courses d'essai
-
-200.– à 1000.–
 
 3.4
 
@@ -6421,6 +6421,14 @@ une seule plaque
 b
 
 un jeu de plaques
+
+50.– à 250.–
+
+200.– à 1000.–
+
+500.– à 2000.–
+
+200.– à 1000.–
 
 10.– à 50.–
 20.– à 100.–
@@ -6461,10 +6469,6 @@ b
 
 dans les autres cas
 
-100.– à 300.–
-
-50.– à 250.–
-
 (l'émolument n'est pas perçu
 lorsque des véhicules agricoles
 sont repris suite à l'achat, au
@@ -6475,6 +6479,10 @@ véhicule/numéro est inchangée)
 3.4.5 [Abrogé le 17. 5. 2006]
 
 ...
+
+100.– à 300.–
+
+50.– à 250.–
 
 3.4.6 [Abrogé le 20. 8. 2008]
 
@@ -6511,12 +6519,12 @@ des bateaux
 
 30.– à 150.–
 
-3.7
+3.7 [Teneur du 11. 1. 2012]
 
 Etablissement d'un duplicata
 d'autorisation ou de permis
 
-30.– à 100.–
+20.– à 100.–
 
 3.8
 
@@ -6605,7 +6613,6 @@ véhicules à moteur
 100.– à 400.–
 
 b émolument par suite d'absence 100.– à 400.–
-
 4.1.6
 
 Traitement d'une demande de
@@ -6682,18 +6689,17 @@ Retrait de permis de circulation
 pour des véhicules ou bateaux
 et/ou des plaques de
 contrôle/signes distinctifs
-
-4.4.2 [Teneur du 20. 10. 2004]
+a pour les cas simples
 
 100.– à 500.–
-
-a pour les cas simples
 
 50.– à 250.–
 
 b pour les cas complexes
 
 250.– à 1 250.–
+
+4.4.2 [Teneur du 20. 10. 2004]
 
 Mandat transmis à la police ou à 100.– à 500.–
 une autre autorité de saisir des
@@ -6821,6 +6827,8 @@ Frais de port exprès, taxes pour
 envoi contre remboursement,
 frais de transport
 
+en fonction des frais effectifs
+
 5.6
 
 Frais de voyage (examen de
@@ -6832,9 +6840,6 @@ d'examens, examens de conduite
 pour bateaux et inspections de
 bateaux suivant le lieu,
 inspections des lieux, etc.)
-
-en fonction des frais effectifs
-
 a voyage aller-retour pour se
 rendre chez un client ou une
 cliente
@@ -6914,7 +6919,6 @@ Les émoluments suivants sont exprimés en points. Leur équivalent en francs es
 nombre de points par la valeur du point indiquée à l'article 4, alinéa 2 de la partie générale. Les
 émoluments fixés en fonction du temps requis sont régis par l'article 8 de la partie générale.
 Points
-
 1.
 
 Travail du personnel
@@ -7027,6 +7031,8 @@ Matériel d'engagement
 
 frais effectifs
 
+selon le temps requis
+
 2.2.3
 
 Matériel photographique, par
@@ -7062,8 +7068,6 @@ Coûts de destruction du matériel frais effectifs
 2.3
 
 Appareils
-
-selon le temps requis
 
 2.3.1
 
@@ -7315,6 +7319,8 @@ est déclenché; facturation à partir
 de la deuxième fausse alarme
 survenue la même année civile
 
+600
+
 4.3.1
 
 pour les installations d'alarme
@@ -7334,8 +7340,6 @@ d'alarme privée au moyen du
 téléphone ou par un autre moyen
 (sans utilisation du système
 Alarmlink)
-
-600
 
 4.3.3
 
@@ -7416,6 +7420,14 @@ une organisation permanente ou
 provisoire d'utilité publique ou de
 bienfaisance
 
+30
+
+10 à 80
+
+40
+
+20
+
 6.1.3
 
 l'événement se situe dans
@@ -7436,19 +7448,10 @@ militaires sur les demandes
 concernant une réduction plus
 importante.
 
-30
-
-10 à 80
-
-40
-
-20
-
 Annexe VI
 Emoluments de la Direction des finances
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
-
 en fonction du temps sont régis par l'article 8 de la partie générale.
 Points
 1.
@@ -7587,13 +7590,12 @@ Fournir des conseils en matière
 d'informatique dans le domaine
 du personnel
 
+selon le temps requis
+
 4.
 
 Office d'informatique et
 d'organisation [Teneur du 27. 4.
-
-selon le temps requis
-
 2005]
 
 4.1
@@ -7647,6 +7649,7 @@ Emoluments de la Direction de l'instruction publique
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
 en fonction du temps sont régis par l'article 8 de la partie générale.
+
 Points
 1.
 
@@ -7687,15 +7690,16 @@ Rappels
 
 10 à 50
 
-200
-
-20
-
 2.
 
 Office de l'enseignement
 préscolaire et obligatoire, du
 conseil et de l'orientation
+
+200
+
+20
+
 [Teneur du 30. 6. 2004]
 
 2.1
@@ -7797,6 +7801,10 @@ certificats
 
 50 à 100
 
+250
+
+50 à 100
+
 3.6 [Teneur du 9. 11. 2011]
 
 Ecoles professionnelles,
@@ -7846,10 +7854,6 @@ Inscription
 Examen de diplôme
 
 300
-
-250
-
-50 à 100
 
 3.9 [Teneur du 9. 11. 2011]
 
@@ -7933,6 +7937,8 @@ Répétition, par branche
 
 100
 
+100
+
 4.1.8
 
 Examen propédeutique
@@ -7981,8 +7987,6 @@ Frais d'annulation après
 confirmation de l'inscription
 
 50
-
-100
 
 4.3.3
 
@@ -8078,6 +8082,7 @@ de la 2e fois
 Annexe VIII
 Emoluments de la Direction des travaux publics, des transports et de l'énergie
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est obtenu en multipliant le
+
 nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés
 en fonction du temps sont régis par l'article 8 de la partie générale.
 La détermination précise du nombre de points à l'intérieur des fourchettes indiquées incombe aux offices,
@@ -8095,9 +8100,9 @@ alinéa 2 de l'ordonnance sur les
 marchés publics (OCMP; RSB
 731.21)
 
-100
-
 2.
+
+100
 
 Emoluments de l'Office de
 l'information géographique
@@ -8172,6 +8177,9 @@ niveaux de tolérance 1 et 2
 
 niveau de tolérance 3
 
+16
+4
+
 –
 
 niveaux de tolérance 4 et 5
@@ -8181,8 +8189,6 @@ d
 Couche d'informations
 altimétrie
 
-16
-4
 1
 
 selon tarif de l'Office fédéral de
@@ -8190,12 +8196,11 @@ topographie (swisstopo)
 eIntroduite Adresses de
 le 22. 9. bâtiments
 2010
-
-gratuit
-
 2.1.2
 
 2.1.3
+
+gratuit
 
 Pour la remise de données
 graphiques, par plan et selon le
@@ -8268,14 +8273,6 @@ niveaux de tolérance 3
 
 niveaux de tolérance 4 et 5
 
-cTeneur Couche d'informations
-du 22. couverture du sol,
-9. 2010 objets divers,
-conduites, limites
-territoriales, territoires
-en mouvement
-permanent
-
 1,2
 0,4
 0,1
@@ -8284,6 +8281,13 @@ permanent
 0,6
 0,15
 
+cTeneur Couche d'informations
+du 22. couverture du sol,
+9. 2010 objets divers,
+conduites, limites
+territoriales, territoires
+en mouvement
+permanent
 –
 
 niveaux de tolérance 1 et 2
@@ -8448,7 +8452,8 @@ première année est dû pro rata
 temporis.
 a
 
-Banques
+Banques et PostFinance
+[Teneur du 25. 1. 2012]
 
 La base de calcul de l'émolument
 est le volume hypothécaire dans
@@ -8655,6 +8660,7 @@ b
 frais de traitement
 
 500 à 2500
+
 jusqu'à 4 pour mille de la somme
 du décompte
 
@@ -9117,7 +9123,6 @@ donné.
 290
 
 350
-
 120
 
 0,2 à 0,6
@@ -9198,6 +9203,7 @@ routes et de
 circulation routière,
 rapports officiels,
 rapports techniques
+
 120
 –
 
@@ -9215,7 +9221,6 @@ b
 
 Autorisations de police des
 eaux
-
 120
 –
 
@@ -9298,7 +9303,6 @@ du 29. de la surface de la
 10.
 route, points par mètre
 2008 carré
-
 k
 
 Emolument de prélèvement
@@ -9359,13 +9363,13 @@ modification, révocation
 d'autorisations de transport de
 personnes
 
-30 à 1000
-
 7. [Introduit le 20. 10. 2004]
 
 Tarifs de l'Office des
 immeubles et des
 constructions
+
+30 à 1000
 
 7.1 [Introduit le 20. 10. 2004]
 
@@ -9735,14 +9739,16 @@ construire ordinaire: un
 pour mille des frais de
 construction
 
-100 à 20 000
-
 –
 
 Demande de permis de
 construire générale: 0,7
 pour mille des frais de
 construction
+
+100 à 20 000
+
+700 à 14 000
 
 –
 
@@ -9752,8 +9758,6 @@ d'exécution), consécutive
 à l'octroi d'un permis
 général: 0,5 pour mille des
 frais de construction
-
-700 à 14 000
 
 500 à 10 000
 
@@ -9851,6 +9855,8 @@ de jeu ou une machine à sous à
 jetons dans un établissement
 d'hôtellerie et de restauration
 
+150 à 500
+
 8.3.3
 
 Emolument annuel pour tout
@@ -9893,8 +9899,6 @@ nette jusqu'à 50 000 francs
 de plus de 50 000 francs à 100
 000 francs
 
-150 à 500
-
 80
 
 de plus de 100 000 francs à 200 135
@@ -9915,9 +9919,6 @@ de plus de 800 000 francs à 900 485
 000 francs
 de plus de 900 000 francs à 1
 000 000 francs
-
-540
-
 Un équivalent de 150 points est
 en outre dû par tranche
 supplémentaire d'un million de
@@ -9934,10 +9935,14 @@ Divers
 
 ...
 
+540
+
 10.2
 
 Autorisation de transport de
 cadavre
+
+40
 
 10.3
 
@@ -9957,8 +9962,6 @@ faveur de sociétés d'assurance
 10.6 [Abrogé le 25. 10. 1995]
 
 ...
-
-40
 
 Appendice
 22.2.1995 O
@@ -9991,7 +9994,6 @@ ROB 96–41; en vigueur dès le 1. 8. 1996
 26.6.1996 O
 ROB 96–49 (art. 27); O sur les procédures de consultation et de corapport; en vigueur dès le 1. 8. 1996
 9.10.1996 O
-
 ROB 96–85 (II.); O concernant les examens d'admission à l'Université de Berne; en vigueur dès le 1. 1.
 1997
 23.10.1996 O
@@ -10002,6 +10004,7 @@ ROB 96–97; en vigueur dès le 1. 1. 1997
 ROB 97–1; en vigueur dès le 1. 2. 1997
 11.12.1996 O
 ROB 97–10; en vigueur dès le 1. 1. 1997
+
 18.12.1996 O
 ROB 97–16; en vigueur dès le 1. 4. 1997
 26.2.1997 O
@@ -10044,7 +10047,6 @@ ROB 99–51; en vigueur dès le 1. 8. 1999
 19.5.1999 O
 ROB 99–53; en vigueur dès le 1. 8. 1999
 20.10.1999 O
-
 ROB 99–90; en vigueur dès le 1. 1. 2000
 27.10.1999 O
 ROB 99–92; en vigueur dès le 1. 1. 2000
@@ -10055,6 +10057,7 @@ vigueur dès le 1. 1. 2000
 ROB 00–2 (art. 7); O sur la réclame extérieure et la réclame routière; en vigueur dès le 1. 3. 2000
 19.1.2000 O
 ROB 00–16; en vigueur dès le 1. 4. 2000 et le 1. 8. 2000
+
 5.7.2000 O
 ROB 00–60; en vigueur dès le 1. 10. 2000
 20.9.2000 O
@@ -10097,7 +10100,6 @@ ressortissants suisses (Ordonnance cantonale sur les documents d'identité, OCDI
 10. 2002
 23.10.2002 O
 ROB 02–86; en vigueur dès le 1. 1. 2003
-
 27.11.2002 O
 ROB 03–4; en vigueur dès le 1. 1. 2003
 27.11.2002 O
@@ -10108,6 +10110,7 @@ ROB 03–9; en vigueur dès le 1. 1. 2003
 18.12.2002 O
 ROB 03–11 (art. 7); O sur les exceptions à la limitation de l'admission des fournisseurs de prestations à
 pratiquer à la charge de l'assurance-maladie obligatoire (O sur les exceptions à l'admission des
+
 fournisseurs de prestations, OEA); en vigueur dès le 1. 1. 2003
 22.1.2003 O
 ROB 03–19; en vigueur dès le 1. 4. 2003
@@ -10151,7 +10154,6 @@ ROB 04–84 (art. 71); O cantonale sur la circulation routière (OCCR); en vigue
 20.10.2004 O
 ROB 04–86; O sur la mise en œuvre des mesures ESPP dans le domaine de compétence de la Direction
 des travaux publics, des transports et de l'énergie; en vigueur dès le 1. 1. 2005
-
 26.1.2005 O
 ROB 05–11 (II); O sur l'organisation et les tâches de la Direction des travaux publics, des transports et de
 l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 4. 2005
@@ -10161,6 +10163,7 @@ ROB 05–25; en vigueur dès le 1. 6. 2005
 ROB 05–32 (art. 63); O sur les écoles cantonales de maturité spécialisée (OEMSp); en vigueur dès le 1. 8.
 2005
 27.4.2005 O
+
 ROB 05–35 (II); O sur l'organisation et les tâches de la Direction des finances (O d'organisation FIN, OO
 FIN); en vigueur dès le 1. 7. 2005
 25.5.2005 O
@@ -10206,7 +10209,6 @@ GRUDIS); en vigueur dès le 1. 9. 2007
 Disposition transitoire
 L'émolument de 2007 dû par les communes pour l'accès à GRUDIS est calculé en application de la
 présente modification à condition que cela soit plus favorable pour la commune. Dans le cas contraire,
-
 l'émolument de 2007 est déterminé conformément à l'ancien droit, pour autant que le droit d'accès ait été
 accordé à la commune avant l'entrée en vigueur de la présente modification.
 29.8.2007 O
@@ -10216,6 +10218,7 @@ ROB 07–108; en vigueur dès le 1. 1. 2008
 7.11.2007 O
 ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
 7.5.2008 O
+
 ROB 08–57 (II.); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
 2.7.2008 O
 ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
@@ -10259,7 +10262,6 @@ en vigueur dès le 1. 1. 2010
 ROB 09–125 (II.); O sur le contrôle des viandes (OCoV); en vigueur dès le 1. 1. 2010
 21.10.2009 O
 ROB 09–127 (art. 21); O sur la surveillance des fondations et des institutions de prévoyance (OSFI); en
-
 vigueur dès le 1. 1. 2010
 23.12.2009 O
 ROB 10–10; en vigueur dès le 1. 3. 2010
@@ -10269,6 +10271,7 @@ ROB 10–60 (II.); O sur l'harmonisation des registres officiels (OReg); en vigu
 ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
 22.9.2010 O
 ROB 10–71; en vigueur dès le 1. 1. 2011
+
 22.9.2010 O
 ROB 10–76; en vigueur dès le 1. 1. 2011
 27.10.2010 O
@@ -10301,3 +10304,8 @@ Dispositions transitoires
 aux examens passés à partir de l'année scolaire 2012/2013.
 2. Les émoluments prévus aux chiffres II 4., 5. et 6. sont prélevés selon le nouveau tarif à partir du
 semestre de printemps 2012.
+11.1.2012 O
+ROB 12–15; en vigueur dès le 1. 4. 2012
+25.1.2012 O
+ROB 12–22 (II.); O concernant le système d'information sur les données relatives aux immeubles (O
+GRUDIS); en vigueur dès le 1. 4. 2012
