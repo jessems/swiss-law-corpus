@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "935.521"
 title: "Verordnung über die Verwendung der Mittel aus dem Lotteriegewinnfonds"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/74406/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/74407/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14734"
 format: "pdf"
 ---
@@ -35,11 +35,11 @@ der Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Er
 2005, insbesondere die Verwendung der Erträge der Swisslos sowie die Zuständigkeit und das Verfahren für die Ausrichtung von
 Beiträgen aus diesen Erträgen.
 §2
-1
 Der Anteil des Kantons an den Erträgen der Lotterien und Wetten Lotteriegeund
 gemäss § 1 wird dem Lotteriegewinnfonds sowie dem Sport-Toto- winnfonds
 Sport-TotoFonds zugewiesen.
 Fonds
+1
 
 Amtsblatt 2006, S. 1737
 Schaffhauser Rechtsbuch 1997
@@ -52,38 +52,34 @@ Schaffhauser Rechtsbuch 1997
 
 Lotteriegewinnfonds-Verordnung, LGV
 
-2
-Der Regierungsrat legt die Aufteilung der Erträge auf die beiden
+2 Der Regierungsrat legt die Aufteilung der Erträge auf die beiden
 Fonds mit separatem Beschluss fest.
 
+§3
 Verwendungszweck
 
-§3
-1
-Der Anteil des Kantons an den Erträgen der Lotterien und Wetten
+1 Der Anteil des Kantons an den Erträgen der Lotterien und Wetten
 nach § 1 wird für gemeinnützige, kulturelle und wohltätige Zwecke
 verwendet, insbesondere für:
 a) die Kulturförderung, die Kulturvermittlung und die Kulturpflege;
 b) gemeinnützige und wohltätige Projekte aller Art;
 c) humanitäre Hilfsaktionen und Katastrophenhilfe.
-2
-Die Verwendung für sportliche Zwecke gilt als gemeinnützig. Die
+2 Die Verwendung für sportliche Zwecke gilt als gemeinnützig. Die
 Ausrichtung von Beiträgen zur Förderung des Sportes sowie das
 entsprechende Verfahren richten sich nach der Sport-Toto1)
 Verordnung .
-3
-Die von den Lotterie- und Wettunternehmen zu leistende Spielsuchtabgabe wird dem Fonds für Suchtprophylaxe und Gesundheitsförderung zugewiesen.
+3 Die von den Lotterie- und Wettunternehmen zu leistende Spielsuchtabgabe wird dem Fonds für Suchtprophylaxe und Gesundheitsförderung zugewiesen.
 
 II.
-Gesuche
-
-2
 
 Gesuche um Ausrichtung von Beiträgen
 
 §4
-1
-Gesuche um Ausrichtung von finanziellen Beiträgen aus dem Lotteriegewinnfonds sind schriftlich beim zuständigen Departement
+Gesuche
+
+2
+
+1 Gesuche um Ausrichtung von finanziellen Beiträgen aus dem Lotteriegewinnfonds sind schriftlich beim zuständigen Departement
 bzw. bei der Staatskanzlei einzureichen und müssen Folgendes
 enthalten:
 a) Name und Wohnsitz des Gesuchstellers oder der Gesuchstellerin und gegebenenfalls Name des Projektverfassers oder der
@@ -99,98 +95,86 @@ e) Angaben zu den weiteren Beitragsvoraussetzungen gemäss
 
 Schaffhauser Rechtsbuch 1997
 
-935.521
-
 Lotteriegewinnfonds-Verordnung, LGV
 
-2
-In begründeten Fällen kann auf einzelne Angaben verzichtet werden oder es können weitere Angaben und Unterlagen verlangt
+935.521
+
+2 In begründeten Fällen kann auf einzelne Angaben verzichtet werden oder es können weitere Angaben und Unterlagen verlangt
 werden.
-3
-Gesuche für Projektbeiträge sind so einzureichen, dass in der
+3 Gesuche für Projektbeiträge sind so einzureichen, dass in der
 Regel vor Projektstart darüber befunden werden kann.
 
 §5
-1
-Finanzielle Beiträge können ausgerichtet werden für Projekte, Weitere Voraussetzungen
+1 Finanzielle Beiträge können ausgerichtet werden für Projekte, Weitere Voraussetzungen
 Vorhaben oder Trägerschaften,
 a) die einen klaren Bezug zum Kanton Schaffhausen aufweisen;
 b) die von überregionaler, interkantonaler oder gesamtschweizerischer Bedeutung sind.
-2
-Der Gesuchsteller oder die Gesuchstellerin hat angemessene Eigenleistungen zu erbringen und Bemühungen zur Erschliessung
+2 Der Gesuchsteller oder die Gesuchstellerin hat angemessene Eigenleistungen zu erbringen und Bemühungen zur Erschliessung
 weiterer Beiträge Dritter, insbesondere der Gemeinden, auf deren
 Gebiet ein Projekt umgesetzt wird, zu unternehmen. Die Ausrichtung von Beiträgen kann an Auflagen und Bedingungen, insbesondere an die Bedingung der finanziellen Beteiligung Dritter, geknüpft
 werden.
-3
-Startbeiträge an Institutionen oder Einrichtungen können nur gewährt werden, wenn für die Anschlussfinanzierung ein genügender
+3 Startbeiträge an Institutionen oder Einrichtungen können nur gewährt werden, wenn für die Anschlussfinanzierung ein genügender
 Nachweis erbracht ist.
-4
-Der Nachweis für die in dieser Bestimmung genannten Voraussetzungen obliegt dem Gesuchsteller oder der Gesuchstellerin.
+4 Der Nachweis für die in dieser Bestimmung genannten Voraussetzungen obliegt dem Gesuchsteller oder der Gesuchstellerin.
+
 §6
-1
 Leistungen für wohltätige Zwecke, namentlich für humanitäre Ausnahmen
 Hilfsaktionen oder für die Katastrophenhilfe, bedürfen der Voraussetzungen nach § 5 Abs. 1 nicht.
-2
-Beiträge für wohltätige Zwecke können in zeitlich dringlichen Fällen ungeachtet der Erfordernisse von § 4 und der Voraussetzungen
+2 Beiträge für wohltätige Zwecke können in zeitlich dringlichen Fällen ungeachtet der Erfordernisse von § 4 und der Voraussetzungen
 von § 5 ausgerichtet werden.
+1
 
 III. Zuständigkeit und Berichterstattung
 §7
+
+3)
+
+§8
+Leistungen aus dem Lotteriegewinnfonds können als Barleistung Form der
+oder als Defizitgarantie mit festgelegtem Höchstbetrag ausgerichtet Leistungen
 1
-Der Regierungsrat entscheidet unter Vorbehalt von Abs. 2 über Entscheid
-die Ausrichtung von Beiträgen aus dem Lotteriegewinnfonds.
-2
-Die Departemente bzw. die Staatskanzlei entscheiden im Rahmen der budgetierten Mittel über Beiträge in ihrem Zuständigkeitsbereich bis 10'000 Franken.
+
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2013
 
 3
 
 935.521
 
-Form der
-Leistungen
-
-Widerruf und
-Rückforderung
-
-Berichterstattung
-
 Lotteriegewinnfonds-Verordnung, LGV
 
-§8
-1
-Leistungen aus dem Lotteriegewinnfonds können als Barleistung
-oder als Defizitgarantie mit festgelegtem Höchstbetrag ausgerichtet
 werden und mit Auflagen oder Bedingungen versehen sein. Sie
 können als Gesamtzahlung oder in Raten ausgerichtet werden. Im
 Rahmen von befristeten Leistungsvereinbarungen können Rahmenkredite gewährt werden.
 2
 Es besteht weder ein Rechtsanspruch auf die Ausrichtung von
 Leistungen noch auf eine bestimmte Form der Ausrichtung.
-3
-Eine Beitragszusicherung verfällt nach Ablauf von zwei Jahren,
+3 Eine Beitragszusicherung verfällt nach Ablauf von zwei Jahren,
 soweit keine andere Frist festgelegt wurde.
 §9
-1
-Beitragszusagen können teilweise oder ganz widerrufen werden,
+Widerruf und
+Rückforderung
+
+1 Beitragszusagen können teilweise oder ganz widerrufen werden,
 wenn sie missbräuchlich erwirkt wurden, die zeitgerechte Unterbreitung einer aussagekräftigen Abrechnung über das Projekt nach
 erfolgter Aufforderung unterbleibt oder bei missbräuchlichem Verhalten nach der Zusage.
-2
-Ein Widerruf ist insbesondere möglich, wenn
+2 Ein Widerruf ist insbesondere möglich, wenn
 a) im Gesuch falsche oder irreführende Angaben gemacht wurden;
 b) das Projekt anders als vorgestellt verwirklicht wurde;
 c) finanzielle Mittel offensichtlich unsachgemäss eingesetzt wurden;
 d) Bedingungen oder Auflagen nicht erfüllt wurden.
-3
-Erbrachte Leistungen können unter den gleichen Voraussetzungen teilweise oder ganz zurückgefordert werden.
+3 Erbrachte Leistungen können unter den gleichen Voraussetzungen teilweise oder ganz zurückgefordert werden.
+
 § 10
+Berichterstattung
+
 Der Regierungsrat erstattet im Rahmen der Staatsrechnung oder
 auf andere angemessene Weise Bericht über die aus dem Lotteriegewinnfonds und dem Sport-Toto-Fonds Begünstigten, über die
 Art der unterstützten Projekte und über die Rechnungen der Fonds.
 
 IIII. Schlussbestimmung
+§ 11
 Aufhebung
 bisherigen
 Rechts und
@@ -198,33 +182,39 @@ Inkrafttreten
 
 4
 
-§ 11
-1
-Diese Verordnung ersetzt die folgenden Regierungsratsbeschlüsse:
+1 Diese Verordnung ersetzt die folgenden Regierungsratsbeschlüsse:
 - Regierungsratsbeschluss vom 25. September 1984 betreffend
 Verwendung der Lotteriegewinne;
+- Regierungsratsbeschluss vom 26. Januar 1993 betreffend Lotteriegewinn-Fonds/Ausrichtung von Beiträgen.
 
 Schaffhauser Rechtsbuch 1997
 
-935.521
-
 Lotteriegewinnfonds-Verordnung, LGV
 
-- Regierungsratsbeschluss vom 26. Januar 1993 betreffend Lotteriegewinn-Fonds/Ausrichtung von Beiträgen.
-2
-Sie tritt am 1. Januar 2007 in Kraft und ist im Amtsblatt zu veröf2)
+935.521
+
+2 Sie tritt am 1. Januar 2007 in Kraft und ist im Amtsblatt zu veröf2)
 fentlichen sowie in die kantonale Gesetzessammlung aufzunehmen.
-3
-Soweit finanzielle Beiträge aus dem Lotteriegewinnfonds bereits
+3 Soweit finanzielle Beiträge aus dem Lotteriegewinnfonds bereits
 zugesichert sind, findet § 4 dieser Verordnung keine Anwendung.
 
 Fussnoten:
 1) SHR 415.101.
 2) In Kraft getreten am 1. Januar 2007 (Amtsblatt 2006,
 S. 1737).
+3) Aufgehoben durch RRB vom 13. März 2012, in Kraft getreten
+am 1. April 2012 (Amtsblatt 2012, S. 381).
 
 Schaffhauser Rechtsbuch 1997
 
-1/2007
+1/2013
 
 5
+
+935.521
+
+6
+
+Lotteriegewinnfonds-Verordnung, LGV
+
+Schaffhauser Rechtsbuch 1997
