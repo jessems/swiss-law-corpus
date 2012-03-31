@@ -3,142 +3,90 @@ jurisdiction: "NW"
 number: "862.1"
 title: "Einführungsverordnung zur Bundesgesetzgebung über das Messwesen"
 lang: "de"
-version: "1994-04-24"
-source: "https://www.lexfind.ch/tolv/63335/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/63338/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12070"
 format: "pdf"
 ---
 
-862.1 Einführungsverordnung zur Bundesgesetzgebung über das Messwesen
-vom 20. Mai 1978 1
-Der Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung der Bundesgesetzgebung über das Messwesen 2 ,
+862.1 Einführungsverordnung zur Bundesgesetzgebung über das Messwesen (Kantonale
+Messwesenverordnung, kMWV)
+vom 6. März 2012 1
+Der Regierungsrat von Nidwalden,
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 9. Juni 1977 über das Messwesen
+(Messgesetz) 2 ,
 beschliesst:
-I.
-
-ALLGEMEINE BESTIMMUNGEN
-
 § 1
 
-Eichkreis
+Organisation
 
-Der Kanton bildet einen Eichkreis.
+1 Der Kanton bildet einen Eichkreis.
+2 Das Eichamt (Fachstelle) führt als Vollzugsbehörde die dem Kanton obliegenden Aufgaben im Messwesen durch,
+soweit eine Aufgabe durch die Gesetzgebung nicht ausdrücklich einer anderen Instanz übertragen wird.
+3 Die Eichmeisterinnen und Eichmeister vollziehen die ihnen durch die Gesetzgebung übertragenen Aufgaben.
+
 § 2
-
-Eichamt
-
-Das Eichamt ist die zuständige kantonale Amtsstelle für den Vollzug der Bundesgesetzgebung über das Messwesen,
-soweit eine Aufgabe durch die Gesetzgebung nicht ausdrücklich einer andern Behörde oder Amtsstelle übertragen wird.
-§ 3
 
 Aufsicht
 
-Aufsichtsbehörde über das Eichamt sowie über den Vollzug der Gesetzgebung über das Messwesen ist die
-zuständige Direktion 3 .
-1
+1 Das Amt übt die Aufsicht über die Tätigkeit der Fachstelle im Kanton aus und führt die durch die Gesetzgebung der
+Aufsichtsbehörde zugewiesenen Aufgaben durch.
+2 Die Fachstelle hat dem Amt jährlich über seine Vollzugstätigkeit Bericht zu erstatten.
+3 Das Amt verfasst zuhanden des zuständigen Bundesamtes jährlich einen Bericht über den Vollzug.
 
-2
+§ 3
+
+Zusammenarbeit
+
+1 Der Regierungsrat kann in der Form von Verwaltungsvereinbarungen mit umliegenden Kantonen die
+Zusammenarbeit im Messwesen regeln.
+2 Das Amt fördert die Zusammenarbeit mit den anderen betroffenen Behörden des Kantons und anderer Kantonen.
 
 § 4
 
-1
+Gebühren und Auslagen
 
-Sie kann Weisungen erlassen.
-Eichmeister
-1. Wahl
-Der Regierungsrat wählt einen Eichmeister und einen Stellvertreter. 4
-
-2 Die Aufgaben und Befugnisse des Eichmeisters und seines Stellvertreters können Beamten einer bestehenden
-Amtsstelle der zuständigen Direktion übertragen oder im Nebenamt ausgeübt werden.*
-3
+1 Die Eichmeisterin oder der Eichmeister erhebt die Gebühren gemäss der Eichgebührenverordnung 3 .
+2 Der Tarif der Benützungsgebühren für die öffentlichen Waagen sowie die Entschädigungsansätze für die Auslagen
+der Fachstelle sind im Anhang festgelegt.
 
 § 5
 
-Der Eichmeister und sein Stellvertreter haben das Handgelübde abzulegen.
-2. Schulung
+Rechtsmittel
 
-1 Wer als Eichmeister oder als dessen Stellvertreter gewählt werden soll, hat vorher den vom Eidgenössischen Amt
-für Messwesen veranstalteten Einführungskurs mit Erfolg zu bestehen; die Kurskosten gehen zulasten des Kantons.
-2 Der Eichmeister und sein Stellvertreter haben auf Kosten des Kantons die erforderlichen Weiterbildungskurse zu
-besuchen.
+1 Gegen Verfügungen kann binnen 20 Tagen beim Regierungsrat Beschwerde erhoben werden.
+2 Gegen Verfügungen und Beschwerdeentscheide des Regierungsrates kann binnen 20 Tagen beim
+Verwaltungsgericht Beschwerde erhoben werden.
 
 § 6
 
-3. Aufgaben
+Aufhebung bisherigen Rechts
 
-1 Der Eichmeister hat die Aufgabe, im Kanton für die richtige Anwendung der Gesetzgebung über das Messwesen zu
-sorgen.
-2
-
-Es obliegen ihm im Rahmen der Bundesgesetzgebung insbesondere:
-
-1.
-
-die Eichung (amtliche Prüfung und Stempelung) der in Handel und Verkehr benützten und bereitgehaltenen
-Messmittel;
-
-2.
-
-die Nacheichung der in Handel und Verkehr benützten Messmittel, soweit eine solche vorgeschrieben ist;
-
-3.
-
-die Nachschau, die der Überprüfung der Einhaltung der gesetzlichen Vorschriften dient;
-
-4.
-
-die Überwachung der Angaben von Mengen und Preisen in Handel und Verkehr mittels Kontrollen.
-
-3 Nacheichungen und Nachschauen sind alle vier Jahre durchzuführen, sofern durch die Bundesgesetzgebung nicht
-andere Fristen festgesetzt werden.
-
+Die Einführungsverordnung vom 20. Mai 1978 zur Bundesgesetzgebung über das Messwesen 4 und die Verfügung vom
+9. Februar 1981 betreffend die provisorische Einführung der neuen Bestimmungen über öffentliche Wiegegeräte
+(Brückenwaagen) 5 werden aufgehoben.
 § 7
 
-4. Ausrüstung
+Inkrafttreten
 
-Der Kanton stellt dem Eichmeister ein geeignetes Eichlokal sowie das erforderliche Instrumentarium für die Erfüllung
-seiner Aufgaben zur Verfügung.
-§ 8
-
-5. Besoldung und Gebühren
-
-Die Besoldung des Eichmeisters und des Stellvertreters regelt der Regierungsrat im Rahmen der
-Beamtengesetzgebung 5 oder bei nebenamtlicher Besetzung der Stellen durch freie Vereinbarung.
+Diese Verordnung tritt am 1. April 2012 in Kraft.
+Endnoten
 1
 
-2 Die vom Eichamt zu erhebenden Gebühren fallen in die Staatskasse; vorbehalten bleibt eine andere Regelung bei
-nebenamtlicher Besetzung der Stellen.
+A 2012, 430
 
-§ 9
-
-Rechtsmittel
-
-Verfügungen des Eichmeisters können binnen 20 Tagen seit ihrem Erlass schriftlich und begründet bei der
-zuständigen Direktion 6 angefochten werden, die als einzige kantonale Instanz entscheidet.
-1
-
-2 Verfügungen und Entscheide der zuständigen Direktion* können auf dem Beschwerdeweg gemäss der
-Bundesgesetzgebung über das Messwesen angefochten werden.
-
-II.
-
-ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN
-
-§ 10
-
-Änderung des Landratsbeschlusses über die Liste der geschaffenen Stellen, die durch den
-Regierungsrat zu besetzen sind 7
-
-...
-§ 11
-1
-
-Rechtskraft
-Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
-
-Sie tritt unter Vorbehalt der Genehmigung durch das Eidgenössische Finanz- und Zolldepartement gemäss Art. 46
-des Organisationsgesetzes 8 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 2
 
-3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Ausführungsverordnung
-vom 30. Dezember 1950 zum Bundesgesetz über Mass und Gewicht.
+SR 941.20
+
+3
+
+SR 941.298.1
+
+4
+
+A 1978, 950, 1281; A 1994, 682, 787, 1268
+
+5
+
+A 1981, 201
