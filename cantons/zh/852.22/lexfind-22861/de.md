@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.22"
 title: "Verordnung über die Pflegekinderfürsorge"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/128178/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/128181/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22861"
 format: "pdf"
 ---
@@ -23,10 +23,9 @@ verordnet:
 I. Zuständigkeit und Geltungsbereich
 § 1. Die Pflegekinderfürsorge ist Aufgabe der Gemeinde. Sie wird
 durch die Vormundschaftsbehörde ausgeübt.
-§ 2. 1 Pflegekinder im Sinne dieser Verordnung sind Kinder bis
-zum zurückgelegten 15. Altersjahr, die auf längere Zeit mit oder ohne
-Entgelt anderen Personen als den Eltern zur Pflege und Erziehung
-anvertraut sind und die nicht in einem Jugendheim untergebracht sind.
+§ 2. 1 Pflegekinder im Sinne von § 10 Abs. 1 des Gesetzes über die
+Jugendheime und die Pflegekinderfürsorge2 können entgeltlich oder
+unentgeltlich einer Pflegefamilie anvertraut sein.5
 2 Als Pflegekinder im Sinne dieser Verordnung gelten auch Kinder,
 die sich nur tagsüber in der Pflegefamilie aufhalten oder die das
 Wochenende nicht in der Pflegefamilie verbringen.
@@ -42,7 +41,8 @@ zur Abklärung der Verhältnisse die Dienste des Amts für Jugend und
 Berufsberatung4 beanspruchen. Die Vormundschaftsbehörde erteilt
 die Bewilligung, wenn die Pflegefamilie für zweckmässige Unterkunft,
 Pflege und Erziehung des Kindes Gewähr bietet.
-1. 1. 12 - 75
+
+1. 4. 12 - 76
 
 1
 
@@ -114,7 +114,7 @@ es vorsorglich unter Mitteilung an die Vormundschaftsbehörde sofort
 weggenommen und anderweitig untergebracht werden. Alsdann hat die
 Vormundschaftsbehörde die erforderlichen Anordnungen zu treffen.
 
-1. 1. 12 - 75
+1. 4. 12 - 76
 
 3
 
@@ -136,6 +136,8 @@ LS 852.2.
 In Kraft seit 1. Januar 2011.
 4 Fassung gemäss RRB vom 7. Dezember 2011 (OS 66, 1014; ABl 2011, 3592).
 In Kraft seit 1. Januar 2012.
+5 Fassung gemäss RRB vom 25. Januar 2012 (OS 67, 109; ABl 2012, 106). In
+Kraft seit 1. April 2012.
 2
 
 4
