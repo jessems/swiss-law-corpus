@@ -4,8 +4,8 @@ sr: "641.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/521"
 title: "Ordinanza del 22 giugno 2005 sul computo delle riduzioni delle emissioni conseguite all'estero (Ordinanza sul computo delle riduzioni di CO<sub>2</sub>)"
 lang: "it"
-version: "2009-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20091101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20091101-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ conseguite all’estero
 641.711.1
 
 (Ordinanza sul computo delle riduzioni di CO2)
-del 22 giugno 2005 (Stato 1° novembre 2009)
+del 22 giugno 2005 (Stato 1° aprile 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 7 e 15 capoverso 1 della legge dell’8 ottobre 19991
@@ -109,10 +109,10 @@ Art. 5
 
 Volume della riduzione delle emissioni computabile
 
-1 Per il calcolo delle emissioni secondo la legge, nel computo dell’obiettivo di
+1 Per il calcolo delle emissioni secondo la legge, nel computo dell’obiettivo di ridu-
 
-riduzione si può tener conto delle riduzioni delle emissioni conseguite all’estero fino a
-un massimo di 2,0 milioni di tCO2eq all’anno come media del periodo 2008–2012.4
+zione si può tener conto delle riduzioni delle emissioni conseguite all’estero fino a un
+massimo di 3,0 milioni di tCO2eq all’anno come media del periodo 2008–2012.4
 2 Le imprese che, secondo l’articolo 9 della legge, si impegnano formalmente nei
 
 confronti della Confederazione a limitare le loro emissioni possono coprire con
@@ -127,9 +127,9 @@ loro obiettivo di limitazione di CO2 (obiettivo di emissione di CO2). Per le imp
 
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 26 ago. 2009, in vigore dal 1° nov. 2009
-(RU 2009 4781).
+mod. è tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 2 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1195).
 
 Riduzione delle emissioni di CO2. O
 
@@ -154,7 +154,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2006.
 6
 
 RS 641.712
-Nuovo testo del per. giusta l’art. 33 dell’O del 8 giu. 2007 sul CO2 (RS 641.712).
+Nuovo testo del per. giusta l’art. 33 dell’O del 8 giu. 2007 sul CO2 (RU 2007 2915).
 
 3
 

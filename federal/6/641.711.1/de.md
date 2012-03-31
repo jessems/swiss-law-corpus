@@ -4,8 +4,8 @@ sr: "641.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/521"
 title: "Verordnung vom 22. Juni 2005 über die Anrechnung der im Ausland erzielten Emissionsverminderungen (CO<sub>2</sub>-Anrechnungsverordnung)"
 lang: "de"
-version: "2009-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20091101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20091101-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/521/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-521-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ erzielten Emissionsverminderungen
 641.711.1
 
 (CO2-Anrechnungsverordnung)
-vom 22. Juni 2005 (Stand am 1. November 2009)
+vom 22. Juni 2005 (Stand am 1. April 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 7 und 15 Absatz 1 des CO2-Gesetzes
@@ -103,10 +103,12 @@ Art. 5
 
 Umfang der anrechenbaren Emissionsverminderung
 
-1 Bei der Emissionsberechnung nach dem Gesetz dürfen im Ausland erzielte Emis-
+1 Bei
 
-sionsverminderungen gesamthaft im Durchschnitt der Jahre 2008–2012 bis im
-Umfang von höchstens 2,0 Mio. tCO2eq pro Jahr auf das Reduktionsziel angerechnet werden.4
+der Emissionsberechnung nach dem Gesetz dürfen im Ausland erzielte
+Emissionsverminderungen gesamthaft im Durchschnitt der Jahre 2008–2012 bis im
+Umfang von höchstens 3,0 Mio. tCO2eq pro Jahr auf das Reduktionsziel angerechnet werden.4
+
 2 Unternehmen,
 
 die sich nach Artikel 9 des Gesetzes gegenüber dem Bund zur
@@ -120,11 +122,11 @@ dieser Anteil höchstens 30 Prozent.6
 
 2
 
-Fassung gemäss Ziff. I der V vom 26. Aug. 2009, in Kraft seit 1. Nov. 2009
-(AS 2009 4781).
+Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. April 2012
+(AS 2012 1195).
 SR 641.712
 Fassung des letzten Satzes gemäss Art. 33 der CO2-Verordnung vom 8. Juni 2007
-(SR 641.712).
+(AS 2007 2915).
 
 CO2-Anrechnungsverordnung
 
