@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (mit Anhängen, Prot. und Schlussakte)"
 short: "FZA"
 lang: "de"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20111101-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. November 2011)
+(Stand am 1. April 2012)
 
 Die Schweizerische Eidgenossenschaft
 einerseits
@@ -2004,32 +2004,28 @@ Anhang II42
 
 Koordinierung der Systeme der sozialen Sicherheit
 Art. 1
-(1) Die Vertragsparteien kommen überein, im Bereich der Koordinierung der Systeme der sozialen Sicherheit untereinander die gemeinschaftlichen Rechtsakte, auf
-die Bezug genommen wird, in der zum Zeitpunkt der Unterzeichnung des Abkommens geltenden Fassung einschliesslich der in Abschnitt A dieses Anhangs genannten Änderungen oder gleichwertige Vorschriften anzuwenden.
-(2) Der Begriff «Mitgliedstaat(en)» in den Rechtsakten, auf die in Abschnitt A
-dieses Anhangs Bezug genommen wird, ist ausser auf die durch die betreffenden
-gemeinschaftlichen Rechtsakte erfassten Staaten auch auf die Schweiz anzuwenden.
+1. Die Vertragsparteien kommen überein, im Bereich der Koordinierung der Systeme der sozialen Sicherheit untereinander die in Abschnitt A dieses Anhangs genannten Rechtsakte der Europäischen Union in der durch diesen Abschnitt geänderten
+Fassung oder gleichwertige Vorschriften anzuwenden.
+2. Der Begriff «Mitgliedstaat(en)» in den Rechtsakten, auf die in Abschnitt A dieses
+Anhangs Bezug genommen wird, ist ausser auf die durch die betreffenden Rechtsakte der Europäischen Union erfassten Staaten auch auf die Schweiz anzuwenden.
 Art. 2
-(1) Zwecks Anwendung dieses Anhangs berücksichtigen die Vertragsparteien die
-gemeinschaftlichen Rechtsakte, auf die Bezug genommen wird, in der durch Abschnitt B dieses Anhangs angepassten Fassung.
-(2) Zwecks Anwendung dieses Anhangs nehmen die Vertragsparteien die gemeinschaftlichen Rechtsakte zur Kenntnis, auf die in Abschnitt C dieses Anhangs Bezug
+1. Zur Anwendung dieses Anhangs tragen die Vertragsparteien den Rechtsakten der
+Europäischen Union gebührend Rechnung, auf die in Abschnitt B dieses Anhangs
+Bezug genommen wird.
+2. Zur Anwendung dieses Anhangs nehmen die Vertragsparteien die Rechtsakte der
+Europäischen Union zur Kenntnis, auf die in Abschnitt C dieses Anhangs Bezug
 genommen wird.
 Art. 3
-(1) Die Bestimmungen zur Arbeitslosenversicherung für die Arbeitnehmer aus der
-Gemeinschaft, die eine schweizerische Aufenthaltsgenehmigung für einen Zeitraum
-von weniger als einem Jahr besitzen, sind in einem Protokoll zu diesem Anhang
-enthalten.
-(2) Das Protokoll ist Bestandteil dieses Anhangs.
+1. Besondere Übergangsregelungen, die die Arbeitslosenversicherung für Staatsangehörige bestimmter Mitgliedstaaten der Europäischen Union mit einer schweizerischen Aufenthaltsgenehmigung für einen Zeitraum von weniger als einem Jahr, die
+schweizerischen Hilflosenentschädigungen oder Leistungen der beruflichen Alters-,
+Hinterlassenen- und Invalidenvorsorge betreffen, sind in dem Protokoll zu diesem
+Anhang enthalten.
+2. Das Protokoll ist Bestandteil dieses Anhangs.
 
 42
 
-Bereinigt durch Art. 1 des Beschluss Nr. 2/2003 des Gemischten Ausschusses EUSchweiz vom 15. Juli 2003 (AS 2004 1277), Art. 5 des Prot. vom 26. Okt. 2004 über die
-Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten, von der
-BVers genehmigt am 17. Dez. 2004 (AS 2006 995 979; BBl 2004 5891 6565), Art. 1 des
-Beschlusses Nr. 1/2006 des Gemischten Ausschusses EU-Schweiz vom 6. Juli 2006 (AS
-2006 5851) sowie Art. 4 Abs. 1 des Prot. vom 27. Mai 2008 (Aufnahme von Bulgarien
-und Rumänien infolge ihres Beitritts zur EU), von der BVers genehmigt am 13. Juni 2008
-und in Kraft seit 1. Juni 2009 (AS 2009 2421 2411; BBl 2008 2135).
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2012 des Gemischten Ausschusses vom
+31. März 2012, in Kraft seit 1. April 2012 (AS 2012 2345).
 
 41
 
@@ -2041,522 +2037,118 @@ Abschnitt A:
 Rechtsakte, auf die Bezug genommen wird
 1.
 
-371 R 140843: Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni
-1971 über die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb
-der Gemeinschaft zu- und abwandern,
+Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates
+vom 29. April 200443 zur Koordinierung der Systeme der sozialen Sicherheit, geändert durch die Verordnung (EG) Nr. 988/2009 des Europäischen
+Parlaments und des Rates vom 16. September 200944 zur Änderung der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit und zur Festlegung des Inhalts ihrer Anhänge.
+Die Verordnung (EG) Nr. 883/2004 gilt für die Zwecke dieses Abkommens
+mit folgenden Anpassungen:
 
-aktualisiert durch:
-397 R 118: Verordnung (EG) Nr. 118/97 des Rates vom 2. Dezember 1996 (ABl. L
-28 vom 30.1.1997, S. 1) zur Änderung und Aktualisierung der Verordnung (EWG)
-Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer
-und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft
-zu- und abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung
-der Verordnung (EWG) Nr. 1408/71.
-
-43
-
-42
-
-N.B. Die einschlägigen Rechtsvorschriften, so wie sie von den Mitgliedstaaten der
-Europäischen Gemeinschaft innerhalb der Europäischen Gemeinschaft zum Zeitpunkt der
-Unterzeichnung dieses Abkommens angewendet werden:
-Die Grundsätze der Zusammenrechnung der Ansprüche auf Arbeitslosengeld und die
-Erbringung dieser Leistung im Land der letzten Beschäftigung werden unabhängig von
-der Dauer der Beschäftigung angewandt.
-Personen, die eine Beschäftigung von weniger als einem Jahr im Gebiet eines Mitgliedstaates ausgeübt haben, können dort nach Beendigung ihres Beschäftigungsverhältnisses zwecks Arbeitssuche noch während eines vertretbaren Zeitraums (der sechs
-Monaten betragen kann) bleiben, um die ihren beruflichen Fähigkeiten entsprechenden
-Stellenangebote zur Kenntnis zu nehmen und gegebenenfalls die für ihre Einstellung
-erforderlichen Schritte zu unternehmen. Sie können sich dort nach Beendigung ihres
-Beschäftigungsverhältnisses auch weiterhin aufhalten, wenn sie für sich und ihre
-Familienangehörigen über genügend finanzielle Mittel verfügen, um während ihres
-Aufenthalts keine Sozialhilfe in Anspruch nehmen zu müssen, und eine Krankenversicherung haben, die alle Risiken abdeckt. Die Leistungen der Arbeitslosenversicherung, auf die sie gemäss den nationalen Rechtsvorschriften, gegebenenfalls
-ergänzt durch die Regeln für die Zusammenrechnung, Anspruch haben, sind als
-finanzielle Mittel in diesem Sinne zu betrachten. Als ausreichend gelten die finanziellen
-Mittel, die den Mindestbetrag übersteigen, der den eigenen Staatsangehörigen unter
-Berücksichtigung ihrer persönlichen Situation und gegebenenfalls der ihrer Familienangehörigen Anspruch auf Fürsorgeleistungen einräumt. Ist diese Bedingung nicht
-anwendbar, so gelten die finanziellen Mittel des Antragstellers als ausreichend, wenn sie
-die von der Sozialversicherung des Aufnahmestaates gezahlte Mindestrente übersteigen.
-Der Saisonarbeiter kann seinen Anspruch auf Arbeitslosengeld im Land seiner letzten
-Beschäftigung unabhängig vom Ende der Saison geltend machen. Er kann dort nach
-Ablauf seines Beschäftigungsverhältnisses bleiben, sofern er die im vorstehenden Absatz
-genannten Voraussetzungen erfüllt. Stellt er sich in seinem Wohnland zur Verfügung,
-so hat er in diesem Land Anspruch auf Leistungen der Arbeitslosenversicherung nach den
-Bestimmungen von Artikel 71 der Verordnung (EWG) Nr. 1408/71.
-Der Grenzgänger kann sich dem Arbeitsmarkt seines Wohnlandes oder des Landes seiner
-letzten Beschäftigung zur Verfügung stellen, falls er dort weiterhin persönliche und
-berufliche Bindungen solcher Art aufrechterhält, dass er dort über die besten
-Voraussetzungen für eine berufliche Wiedereingliederung verfügt. Er erhält Arbeitslosengeld in dem Staat, in dem er sich dem Arbeitsmarkt zur Verfügung stellt.
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-397 R 1290: Verordnung (EG) Nr. 1290/97 des Rates vom 27. Juni 1997 (ABl.
-L 176 vom 4.7.1998, S. 1) zur Änderung der Verordnung (EWG) Nr. 1408/71 zur
-Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
-abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71.
-398 R 1223: Verordnung (EG) Nr. 1223/98 des Rates vom 4. Juni 1998 (ABl. L 168
-vom 13.6.1998, S. 1) zur Änderung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige
-sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71.
-398 R 1606: Verordnung (EG) Nr. 1606/98 des Rates vom 29. Juni 1998 (ABl.
-L 209 vom 25.7.1998, S. 1) zur Änderung der Verordnung (EWG) Nr. 1408/71 zur
-Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer, Selbstständige
-und deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern,
-und der Verordnung (EWG) Nr. 574/72 zur Durchführung der Verordnung (EWG)
-Nr. 1408/71 zwecks Einbeziehung der Sondersysteme für Beamte und ihnen gleichgestellte Personen.
-399 R 307: Verordnung (EG) Nr. 307/1999 des Rates vom 8. Februar 1999 (ABl.
-L 38 vom 12.02.1999 S. 1) zur Änderung der Verordnung (EWG) Nr. 1408/71 zur
-Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer, Selbstständige
-und deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern,
-und der Verordnung (EWG) Nr. 574/72 über das Verfahren zur Durchführung der
-Verordnung (EWG) Nr. 1408/71 mit dem Ziel der Ausdehnung ihrer Anwendungsbereiche auf Studierende.
-399 R 1399: Verordnung (EG) Nr. 1399/1999 des Rates vom 29. April 1999 zur
-Änderung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der
-sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, und der Verordnung
-(EWG) Nr. 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71
-(ABl. L 164 vom 30.6.1999, S. 1).
-301 R 1386: Verordnung (EG) Nr. 1386/2001 des Europäischen Parlaments und des
-Rates vom 5. Juni 2001 zur Änderung der Verordnung (EWG) Nr. 1408/71 des
-Rates zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
-Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zuund abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71 (ABl. L 187 vom 10.7.2001, S. 1).
-12003 TN 02/02/A: Akte über die Bedingungen des Beitritts der Tschechischen
-Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen,
-der Republik Slowenien und der Slowakischen Republik und die Anpassungen der
-die Europäische Union begründenden Verträge vom 16. April 2003.
-
-43
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-304 R 631: Verordnung (EG) Nr. 631/2004 des Europäischen Parlaments und des
-Rates vom 31. März 2004 zur Änderung der Verordnung (EWG) Nr. 1408/71 des
-Rates zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
-Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zuund abwandern, und der Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung der Verordnung (EWG) Nr. 1408/71 bezüglich der Angleichung der Ansprüche und Vereinfachung der Verfahren (ABl. L 100 vom 6. 4. 2004, S. 1).
-Abschnitt 2 (Freizügigkeit – Soziale Sicherheit) der Verordnung (EG)
-Nr. 1791/2006 des Rates vom 20. November 2006 zur Anpassung einiger Verordnungen, Beschlüsse und Entscheidungen in den Bereichen freier Warenverkehr,
-Freizügigkeit, Gesellschaftsrecht, Wettbewerbspolitik, Landwirtschaft (einschliesslich des Veterinär- und Pflanzenschutzrechts), Verkehrspolitik, Steuerwesen, Statistik, Energie, Umwelt, Zusammenarbeit in den Bereichen Justiz und Inneres, Zollunion, Aussenbeziehungen, Gemeinsame Aussen- und Sicherheitspolitik und Organe
-anlässlich des Beitritts Bulgariens und Rumäniens, sofern die Bestimmungen
-Rechtsakte der Gemeinschaft betreffen, die in Anhang II dieses Abkommens genannt sind.
-Die Verordnung gilt für die Zwecke dieses Abkommens mit folgender
-Anpassung:
-a) Artikel 95a findet keine Anwendung;
-b) Artikel 95b findet keine Anwendung;
-c) Anhang I Teil I wird wie folgt ergänzt:
-Schweiz
-Wenn ein schweizerischer Träger zuständiger Träger für die Gewährung von Leistungen im Falle von Krankheit und Mutterschaft nach Titel III Kapitel 1 der Verordnung ist:
-Als Arbeitnehmer im Sinne des Artikels 1 Buchstabe a Ziffer ii der Verordnung gilt
-jede Person, die im Sinne des Bundesgesetzes über die Alters- und Hinterlassenenversicherung44 Arbeitnehmer ist.
-Als Selbstständiger im Sinne des Artikels 1 Buchstabe a Ziffer ii der Verordnung
-gilt jede Person, die im Sinne des Bundesgesetzes über die Alters- und Hinterlassenenversicherung eine selbstständige Erwerbstätigkeit ausübt.
-d) Anhang I Teil II wird wie folgt ergänzt:
-Schweiz
-Für die Feststellung des Anspruchs auf Sachleistungen nach Titel III Kapitel 1 der
-Verordnung gilt als «Familienangehöriger» der Ehegatte sowie Kinder unter
-18 Jahren und Kinder unter 25 Jahren, die eine Schule besuchen, ein Studium betreiben oder eine Lehre absolvieren.
-
-44
-
-44
-
-SR 831.10
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-e) Anhang II Teil I wird wie folgt ergänzt:
-Schweiz
-Die Familienzulagen für Selbstständigerwerbende nach den einschlägigen kantonalen Rechtsvorschriften (Graubünden, Luzern und St. Gallen).
-f) Anhang II Teil II wird wie folgt ergänzt:
-Schweiz
-Die Geburtszulagen und die Adoptionszulagen nach den einschlägigen kantonalen
-Rechtsvorschriften über Familienleistungen (Freiburg, Genf, Jura, Luzern, Neuenburg, Schaffhausen, Schwyz, Solothurn, Uri, Wallis, Waadt).
-g) Anhang II Teil III wird wie folgt ergänzt:
-Schweiz
-Gegenstandslos.
-h) Anhang IIa wird wie folgt ergänzt:
-Schweiz
+a) Anhang I Teil I wird wie folgt ergänzt:
+«Schweiz
+Kantonale Rechtsvorschriften über Unterhaltsvorschüsse auf der Grundlage von
+Artikel 131 Absatz 2 und Artikel 293 Absatz 2 des Schweizerischen Zivilgesetzbuchs.»;
+b) Anhang I Teil II wird wie folgt ergänzt:
+«Schweiz
+Geburts- und Adoptionszulagen nach den einschlägigen kantonalen Rechtsvorschriften auf der Grundlage von Artikel 3 Absatz 2 des Bundesgesetzes über Familienzulagen.»;
+c) Anhang II wird wie folgt ergänzt:
+«Deutschland-Schweiz
 a)
 
-Ergänzungsleistungen (Bundesgesetz über die Ergänzungsleistungen vom
-19. März 196545) und gleichartige in den kantonalen Rechtsvorschriften
-vorgesehene Leistungen.
-
-a1) Hilflosenentschädigung [Bundesgesetz über die Invalidenversicherung
-(IVG) vom 19. Juni 195946 sowie Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 194647 in geänderter Fassung vom 8. Oktober 1999].
-b)
-
-Härtefallrenten der Invalidenversicherung (Artikel 28 Absatz 1bis des Bundesgesetzes über die Invalidenversicherung vom 19. Juni 195948 in seiner
-geänderten Fassung vom 7. Oktober 1994).
-
-c)
-
-Beitragsunabhängige Mischleistungen bei Arbeitslosigkeit nach den kantonalen Rechtsvorschriften.
-
-i) Anhang III Teil A wird wie folgt ergänzt:
-Deutschland–Schweiz
-a)
-
+43
+44
 45
 46
 47
-48
-49
-50
-51
 
-Betreffend das Abkommen vom 25. Februar 196449 über soziale Sicherheit,
-geändert durch die Zusatzabkommen Nr. 1 vom 9. September 197550 und
-Nr. 2 vom 2. März 198951,
+42
 
-SR 831.30
-SR 831.20
-SR 831.10
-SR 831.20
+Abkommen vom 25. Februar 196445 über soziale Sicherheit, geändert durch
+das Erste Zusatzabkommen vom 9. September 197546 und das Zweite Zusatzabkommen vom 2. März 198947:
+i) Nummer 9b Absatz 1 Nummern 1 bis 4 des Schlussprotokolls (geltende
+Rechtsvorschriften und Anspruch auf Sachleistungen im Krankheitsfall
+für Einwohner der deutschen Exklave Büsingen);
+ii) Nummer 9e Absatz 1 Buchstabe b Sätze 1, 2 und 4 des Schlussprotokolls (Zugang zur freiwilligen Krankenversicherung in Deutschland bei
+Verlegung des gewöhnlichen Aufenthalts nach Deutschland).
+
+ABl. L 166 vom 30.4.2004, S. 1; SR 0.831.109.268.1
+ABl. L 284 vom 30.10.2009, S. 43.
 SR 0.831.109.136.1
 SR 0.831.109.136.121
 SR 0.831.109.136.122
 
-45
+Freizügigkeit. Abk. mit der EG
+
+b)
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Abkommen vom 20. Oktober 198248 über Arbeitslosenversicherung, geändert durch das Zusatzabkommen vom 22. Dezember 199249:
+i) Artikel 8 Absatz 5, Deutschland (die Gemeinde Büsingen) beteiligt sich
+in Höhe des nach den schweizerischen Rechtsvorschriften vorgesehenen kantonalen Beitrags an den Kosten für die von Arbeitnehmern, die
+unter diese Bestimmung fallen, tatsächlich belegten Plätze in arbeitsmarktlichen Massnahmen.
 
-i)
+Spanien-Schweiz
+Nummer 17 des Schlussprotokolls zum Abkommen vom 13. Oktober 196950 über
+soziale Sicherheit, geändert durch das Zusatzabkommen vom 11. Juni 198251; die
+gemäss dieser Bestimmung in der spanischen Versicherung versicherten Personen
+sind von der Versicherung in der schweizerischen Krankenversicherung befreit.
+Italien-Schweiz
+Artikel 9 Absatz 1 des Abkommens vom 14. Dezember 196252 über soziale Sicherheit, geändert durch das Erste Zusatzabkommen vom 18. Dezember 196353, die
+Zusatzvereinbarung vom 4. Juli 196954, das Zusatzprotokoll vom 25. Februar 197455
+und die Zweite Zusatzvereinbarung vom 2. April 198056.»;
+d) Anhang IV wird wie folgt ergänzt:
+«Schweiz»;
+e) Anhang VIII Teil 1 wird wie folgt ergänzt:
+«Schweiz
+Alle Anträge auf Alters-, Hinterlassenen- und Invalidenrenten des Grundsystems
+(Bundesgesetz über die Alters- und Hinterlassenenversicherung und Bundesgesetz
+über die Invalidenversicherung) sowie auf gesetzliche Altersrenten des gesetzlichen
+Systems der beruflichen Vorsorge (Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge).»;
 
-Artikel 4 Absatz 2 in Bezug auf die Zahlung von Geldleistungen an
-Personen, die in einem Drittstaat wohnen;
-ii) Nummer 9b Absatz 1 Ziffern 2 bis 4 des Schlussprotokolls;
-iii) Nummer 9e Absatz 1 Buchstabe b Sätze 1, 2 und 4 des Schlussprotokolls.
-b)
-
-Betreffend das Abkommen vom 20. Oktober 198252 über Arbeitslosenversicherung, geändert durch das Zusatzabkommen vom 22. Dezember 199253,
-i) Artikel 7 Absatz 1;
-ii) Artikel 8 Absatz 5. Deutschland (Gemeinde Büsingen) beteiligt sich in
-Höhe des nach den schweizerischen Rechtsvorschriften vorgesehenen
-kantonalen Beitrags an den Kosten für die von Arbeitnehmern, die unter diese Bestimmung fallen, tatsächlich belegten Plätze in arbeitsmarktlichen Massnahmen.
-
-Österreich–Schweiz
-Artikel 4 des Abkommens vom 15. November 196754 über soziale Sicherheit, geändert durch die Zusatzabkommen Nr. 1 vom 17. Mai 197355, Nr. 2 vom 30. November 197756, Nr. 3 vom 14. Dezember 198757 und Nr. 4 vom 11. Dezember 199658, in
-Bezug auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat
-wohnen.
-Belgien–Schweiz
-a)
-
-Artikel 3 Absatz 1 des Abkommens vom 24. September 197559 über soziale
-Sicherheit in Bezug auf die Zahlung von Geldleistungen an Personen, die in
-einem Drittstaat wohnen.
-
-b)
-
-Nummer 4 des Schlussprotokolls zu oben genanntem Abkommen in Bezug
-auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat
-wohnen.
-
-Dänemark–Schweiz
-Artikel 6 des Abkommens vom 5. Januar 198360 über soziale Sicherheit, geändert
-durch die Zusatzabkommen Nr. 1 vom 18. September 198561 und Nr. 2 vom
-11. April 199662 in Bezug auf die Zahlung von Geldleistungen an Personen, die in
-einem Drittstaat wohnen.
-
+48
+49
+50
+51
 52
 53
 54
 55
 56
-57
-58
-59
-60
-61
-62
-
-46
 
 SR 0.837.913.6
 SR 0.837.913.61
-SR 0.831.109.163.1
-AS 1974 1169
-AS 1979 1595
-AS 1989 2437
-AS 2001 2442
-SR 0.831.109.172.1
-SR 0.831.109.314.1
-SR 0.831.109.314.111
-SR 0.831.109.314.112
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-Spanien–Schweiz
-a)
-
-Artikel 2 des Abkommens vom 13. Oktober 196963 über soziale Sicherheit,
-geändert durch das Zusatzabkommen vom 11. Juni 198264, in Bezug auf die
-Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
-
-b)
-
-Nummer 17 des Schlussprotokolls zu oben genanntem Abkommen; die gemäss dieser Bestimmung in der spanischen Versicherung versicherten Personen sind von der Versicherung in der schweizerischen Krankenversicherung befreit.
-
-Finnland–Schweiz
-Artikel 5 Absatz 2 des Abkommens vom 28. Juni 198565 über soziale Sicherheit.
-Frankreich–Schweiz
-Artikel 3 Absatz 1 des Abkommens vom 3. Juli 197566 über soziale Sicherheit in
-Bezug auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat
-wohnen.
-Griechenland–Schweiz
-Artikel 4 des Abkommens vom 1. Juni 197367 über soziale Sicherheit in Bezug auf
-die Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
-Italien–Schweiz
-a)
-
-Artikel 3 zweiter Satz des Abkommens vom 14. Dezember 196268 über soziale Sicherheit, geändert durch das Zusatzabkommen vom 18. Dezember
-196369, die Zusatzvereinbarung Nr. 1 vom 4. Juli 196970, das Zusatzprotokoll vom 25. Februar 197471 und die Zusatzvereinbarung Nr. 2 vom 2. April
-198072, in Bezug auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
-
-b)
-
-Artikel 9 Absatz 1 des oben genannten Abkommens.
-
-Luxemburg–Schweiz
-Artikel 4 Absatz 2 des Abkommens vom 3. Juni 196773 über soziale Sicherheit,
-geändert durch das Zusatzabkommen vom 26. März 197674.
-
-63
-64
-65
-66
-67
-68
-69
-70
-71
-72
-73
-74
-
 SR 0.831.109.332.2
 AS 1983 1369
-SR 0.831.109.345.1
-SR 0.831.109.349.1
-SR 0.831.109.372.1
 SR 0.831.109.454.2
 SR 0.831.109.454.22
 SR 0.831.109.454.21
 SR 0.831.109.454.211
 SR 0.831.109.454.24
-SR 0.831.109.518.2
-AS 1977 2094
 
-47
+43
 
 0.142.112.681
 
 Freundschaft. Niederlassung und Aufenthalt
 
-Niederlande–Schweiz
-Artikel 4 zweiter Satz des Abkommens vom 27. Mai 197075 über soziale Sicherheit.
-Portugal–Schweiz
-Artikel 3 zweiter Satz des Abkommens vom 11. September 197576 über soziale
-Sicherheit, geändert durch das Zusatzabkommen vom 11. Mai 199477 in Bezug auf
-die Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
-Vereinigtes Königreich–Schweiz
-Artikel 3 Absätze 1 und 2 des Abkommens vom 21. Februar 196878 über soziale
-Sicherheit in Bezug auf die Zahlung von Geldleistungen an Personen, die in einem
-Drittstaat wohnen.
-Schweden–Schweiz
-Artikel 5 Absatz 2 des Abkommens vom 20. Oktober 197879 über soziale Sicherheit.
-Tschechische Republik–Schweiz
-Keine
-Estland–Schweiz
-Gegenstandslos
-Zypern–Schweiz
-Keine
-Lettland–Schweiz
-Gegenstandslos
-Litauen–Schweiz
-Gegenstandslos
-Ungarn–Schweiz
-Keine
-Malta–Schweiz
-Gegenstandslos
-Polen–Schweiz
-Gegenstandslos
-75
-76
-77
-78
-79
-
-48
-
-SR 0.831.109.636.2
-SR 0.831.109.654.1
-AS 1996 949
-SR 0.831.109.367.1
-SR 0.831.109.714.1
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-Slowenien–Schweiz
-Keine
-Slowakei–Schweiz
-Keine
-Bulgarien-Schweiz
-Keine
-Rumänien-Schweiz
-Gegenstandslos
-j) Anhang III Teil B wird wie folgt ergänzt:
-Deutschland–Schweiz
-a)
-
-Betreffend das Abkommen vom 25. Februar 1964 über soziale Sicherheit,
-geändert durch die Zusatzabkommen Nr. 1 vom 9. September 1975 und
-Nr. 2 vom 2. März 1989, Artikel 4 Absatz 2 in Bezug auf die Zahlung von
-Geldleistungen an Personen, die in einem Drittstaat wohnen.
-
-b)
-
-Betreffend das Abkommen vom 20. Oktober 1982 über Arbeitslosenversicherung, geändert durch das Zusatzabkommen vom 22. Dezember 1992,
-i) Artikel 7 Absatz 1;
-ii) Artikel 8 Absatz 5. Deutschland (Gemeinde Büsingen) beteiligt sich in
-Höhe des nach den schweizerischen Rechtsvorschriften vorgesehenen
-kantonalen Beitrags an den Kosten für die von Arbeitnehmern, die unter diese Bestimmung fallen, tatsächlich belegten Plätze in arbeitsmarktlichen Massnahmen.
-
-Österreich–Schweiz
-Artikel 4 des Abkommens vom 15. November 1967 über soziale Sicherheit, geändert durch die Zusatzabkommen Nr. 1 vom 17. Mai 1973, Nr. 2 vom 30. November
-1977, Nr. 3 vom 14. Dezember 1987 und Nr. 4 vom 11. Dezember 1996, in Bezug
-auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
-Belgien–Schweiz
-a)
-
-Artikel 3 Absatz 1 des Abkommens vom 24. September 1975 über soziale
-Sicherheit in Bezug auf die Zahlung von Geldleistungen an Personen, die in
-einem Drittstaat wohnen.
-
-b)
-
-Nummer 4 des Schlussprotokolls zu oben genanntem Abkommen in Bezug
-auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat
-wohnen.
-
-49
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Dänemark–Schweiz
-Artikel 6 des Abkommens vom 5. Januar 1983 über soziale Sicherheit, geändert
-durch die Zusatzabkommen Nr. 1 vom 18. September 1985 und Nr. 2 vom 11. April
-1996, in Bezug auf die Zahlung von Geldleistungen an Personen, die in einem
-Drittstaat wohnen.
-Spanien–Schweiz
-a)
-
-Artikel 2 des Abkommens vom 13. Oktober 1969 über soziale Sicherheit,
-geändert durch das Zusatzabkommen vom 11. Juni 1982 in Bezug auf die
-Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
-
-b)
-
-Nummer 17 des Schlussprotokolls zu oben genanntem Abkommen; die gemäss dieser Bestimmung in der spanischen Versicherung versicherten Personen sind von der Versicherung in der schweizerischen Krankenversicherung befreit.
-
-Finnland–Schweiz
-Artikel 5 Absatz 2 des Abkommens vom 28. Juni 1985 über soziale Sicherheit.
-Frankreich–Schweiz
-Artikel 3 Absatz 1 des Abkommens vom 3. Juli 1975 über soziale Sicherheit in
-Bezug auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat
-wohnen.
-Griechenland–Schweiz
-Artikel 4 des Abkommens vom 1. Juni 1973 über soziale Sicherheit in Bezug auf die
-Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
-Italien–Schweiz
-a)
-
-Artikel 3 zweiter Satz des Abkommens vom 14. Dezember 1962 über soziale Sicherheit, geändert durch das Zusatzabkommen vom 18. Dezember 1963,
-die Zusatzvereinbarung Nr. 1 vom 4. Juli 1969, das Zusatzprotokoll vom
-25. Februar 1974 und die Zusatzvereinbarung Nr. 2 vom 2. April 1980, in
-Bezug auf die Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
-
-b)
-
-Artikel 9 Absatz 1 des oben genannten Abkommens.
-
-Luxemburg–Schweiz
-Artikel 4 Absatz 2 des Abkommens vom 3. Juni 1967 über soziale Sicherheit, geändert durch das Zusatzabkommen vom 26. März 1976.
-Niederlande–Schweiz
-Artikel 4 zweiter Satz des Abkommens vom 27. Mai 1970 über soziale Sicherheit.
-
-50
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-Portugal–Schweiz
-Artikel 3 zweiter Satz des Abkommens vom 11. September 1975 über soziale Sicherheit, geändert durch das Zusatzabkommen vom 11. Mai 1994, in Bezug auf die
-Zahlung von Geldleistungen an Personen, die in einem Drittstaat wohnen.
-Vereinigtes Königreich–Schweiz
-Artikel 3 Absätze 1 und 2 des Abkommens vom 21. Februar 1968 über soziale
-Sicherheit in Bezug auf die Zahlung von Geldleistungen an Personen, die in einem
-Drittstaat wohnen.
-Schweden–Schweiz
-Artikel 5 Absatz 2 des Abkommens vom 20. Oktober 1978 über soziale Sicherheit.
-Tschechische Republik–Schweiz
-Keine
-Estland–Schweiz
-Gegenstandslos
-Zypern–Schweiz
-Keine
-Lettland–Schweiz
-Gegenstandslos
-Litauen–Schweiz
-Gegenstandslos
-Ungarn–Schweiz
-Keine
-Malta–Schweiz
-Gegenstandslos
-Polen–Schweiz
-Gegenstandslos
-Slowenien–Schweiz
-Keine
-Slowakei–Schweiz
-Keine
-Bulgarien-Schweiz
-Keine
-51
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Rumänien-Schweiz
-Gegenstandslos
-k) Anhang IV Teil A wird wie folgt ergänzt:
-Schweiz
-Gegenstandslos
-l) Anhang IV Teil B wird wie folgt ergänzt:
-Schweiz
-Gegenstandslos
-m) Anhang IV Teil C wird wie folgt ergänzt:
-Schweiz
-Alle Anträge auf Alters-, Hinterlassenen- und Invalidenrenten des Grundsystems
-sowie auf Altersrenten des Systems der beruflichen Vorsorge.
-n) Anhang IV Teil D2 wird wie folgt ergänzt:
-Hinterlassenen- und Invalidenrenten nach dem Bundesgesetz über die berufliche
-Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 198280.
-o) Anhang VI wird wie folgt ergänzt:
+f) Anhang VIII Teil 2 wird wie folgt ergänzt:
+«Schweiz
+Alters-, Hinterlassenen- und Invalidenrenten des gesetzlichen Systems der beruflichen Vorsorge (Bundesgesetz über die berufliche Alters-, Hinterlassenen- und
+Invalidenvorsorge).»;
+g) Anhang IX Teil II wird wie folgt ergänzt:
+«Schweiz
+Hinterlassenen- und Invalidenrenten des gesetzlichen Systems der beruflichen
+Vorsorge (Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge).»;
+h) Anhang X wird wie folgt ergänzt:
+«Schweiz
+1. Ergänzungsleistungen (Bundesgesetz vom 19. März 1965 über Ergänzungsleistungen) und gleichartige in kantonalen Rechtsvorschriften vorgesehene Leistungen.
+2. Härtefallrenten der Invalidenversicherung (Artikel 28 Absatz 1bis des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung in seiner geänderten Fassung vom 7. Oktober 1994).
+3. Beitragsunabhängige Mischleistungen bei Arbeitslosigkeit nach kantonalen
+Rechtsvorschriften.
+4. Beitragsunabhängige ausserordentliche Invalidenrenten für Menschen mit Behinderungen (Artikel 39 des Bundesgesetzes vom 19. Juni 1959 über die Invalidenversicherung), die vor Eintritt ihrer Arbeitsunfähigkeit nicht aufgrund einer Tätigkeit
+als Arbeitnehmer oder Selbständige unter schweizerisches Recht gefallen sind.»;
+i) Anhang XI wird wie folgt ergänzt:
+«Schweiz
 1. Artikel 2 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung
 sowie Artikel 1 des Bundesgesetzes über die Invalidenversicherung, die die freiwillige Versicherung in diesen Versicherungszweigen für schweizerische Staatsangehörige regeln, die in einem Staat wohnen, für den dieses Abkommen nicht gilt, sind
 anwendbar auf ausserhalb der Schweiz wohnende Staatsangehörige der anderen
@@ -2564,1315 +2156,387 @@ Staaten, für die dieses Abkommen gilt, sowie auf Flüchtlinge und Staatenlose, 
 im Gebiet dieser Staaten wohnen, wenn diese Personen spätestens ein Jahr nach dem
 Tag, ab dem sie nach einer ununterbrochenen Versicherungszeit von mindestens
 fünf Jahren nicht mehr in der schweizerischen Alters-, Hinterlassenen- und Invalidenversicherung versichert sind, ihren Beitritt zur freiwilligen Versicherung erklären.
-2. Ist eine Person nach einer ununterbrochenen Versicherungszeit von mindestens
-fünf Jahren nicht mehr in der Alters-, Hinterlassenen- und Invalidenversicherung
-versichert, ist sie berechtigt, die Versicherung mit Zustimmung des Arbeitgebers
-weiterzuführen, wenn sie in einem Staat, für den dieses Abkommen nicht gilt, für
-einen schweizerischen Arbeitgeber in der Schweiz tätig ist und den Antrag innerhalb
-von sechs Monaten nach Beendigung des Versicherungsverhältnisses stellt.
-3. Versicherungspflicht in der schweizerischen Krankenversicherung und mögliche
-Befreiungen
 
-80
-
-52
-
-SR 831.40
+44
 
 Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
+2. Ist eine Person nach einer ununterbrochenen Versicherungszeit von mindestens
+fünf Jahren nicht mehr in der Alters-, Hinterlassenen- und Invalidenversicherung
+versichert, ist sie berechtigt, die Versicherung mit Zustimmung des Arbeitgebers
+weiterzuführen, wenn sie in einem Staat, für den dieses Abkommen nicht gilt, für
+einen Arbeitgeber in der Schweiz tätig ist und den Antrag innerhalb von sechs
+Monaten nach Beendigung des Versicherungsverhältnisses stellt.
+3. Versicherungspflicht in der schweizerischen Krankenversicherung und mögliche
+Befreiungen:
 a)
 
-Den Rechtsvorschriften über die Versicherungspflicht in der schweizerischen Krankenversicherung unterliegen die nachstehend genannten Personen, die nicht in der Schweiz wohnen:
+Den schweizerischen Rechtsvorschriften über die Krankenversicherungspflicht unterliegen die nachstehend genannten Personen, die nicht in der
+Schweiz wohnen:
 i) die Personen, die nach Titel II der Verordnung den schweizerischen
 Rechtsvorschriften unterliegen;
-ii) die Personen, für die nach den Artikeln 28, 28a oder 29 der Verordnung
-die Schweiz der zuständige Staat ist;
+ii) die Personen, für die nach den Artikeln 24, 25 und 26 der Verordnung
+die Schweiz die Kosten für Leistungen trägt;
 iii) die Personen, die Leistungen der schweizerischen Arbeitslosenversicherung erhalten;
-iv) die Familienangehörigen der in den Ziffern i) und iii) genannten Personen oder eines Arbeitnehmers oder Selbstständigen, der in der Schweiz
+iv) die Familienangehörigen der unter den Ziffern i und iii genannten Personen oder eines Arbeitnehmers oder Selbständigen, der in der Schweiz
 wohnt und in der schweizerischen Krankenversicherung versichert ist,
 wenn diese Familienangehörigen nicht in einem der folgenden Staaten
-wohnen: Dänemark, Spanien, Ungarn, Portugal, Schweden und Vereinigtes Königreich;
-v) die Familienangehörigen der in Ziffer ii) genannten Personen oder eines
-Rentners, der in der Schweiz wohnt und in der schweizerischen Krankenversicherung versichert ist, wenn diese Familienangehörigen nicht
-in einem der folgenden Staaten wohnen: Dänemark, Portugal, Schweden, Vereinigtes Königreich.
+wohnen: Dänemark, Spanien, Ungarn, Portugal, Schweden, Vereinigtes
+Königreich;
+v) die Familienangehörigen der unter Ziffer ii genannten Personen oder
+eines Rentners, der in der Schweiz wohnt und in der schweizerischen
+Krankenversicherung versichert ist, wenn diese Familienangehörigen
+nicht in einem der folgenden Staaten wohnen: Dänemark, Portugal,
+Schweden, Vereinigtes Königreich.
 Als Familienangehörige gelten dabei diejenigen Personen, die nach den
-Rechtsvorschriften des Wohnsitzstaates als Familienangehörige anzusehen sind.
+Rechtsvorschriften des Wohnstaates als Familienangehörige anzusehen sind.
 
 b)
 
-Die unter Buchstabe a) genannten Personen können auf Antrag von der Versicherungspflicht befreit werden, wenn und solange sie in einem der folgenden Staaten wohnen und nachweisen, dass sie dort für den Krankheitsfall
-abgesichert sind: Deutschland, Österreich, Frankreich, Italien und – was die
-unter Buchstabe a) Ziffern iv) und v) genannten Personen angeht – Finnland
-und – in den unter Buchstabe a Ziffer ii genannten Fällen – Portugal.
-
-Dieser Antrag
+Die in Buchstabe a genannten Personen können auf Antrag von der Versicherungspflicht befreit werden, wenn sie in einem der folgenden Staaten
+wohnen und nachweisen, dass sie dort für den Krankheitsfall gedeckt sind:
+Deutschland, Frankreich, Italien, Österreich und – was die unter Buchstabe a
+Ziffern iv und v genannten Personen angeht – Finnland und – was die unter
+Buchstabe a Ziffer ii genannten Personen angeht – Portugal.57
+Dieser Antrag:
 aa) ist innerhalb von drei Monaten nach Entstehung der Versicherungspflicht in der Schweiz zu stellen; wird in begründeten Fällen der Antrag
-nach diesem Zeitraum gestellt, so wird die Befreiung vom Beginn der
-Versicherungspflicht an wirksam;
-bb) schliesst sämtliche im selben Staat wohnenden Familienangehörigen
-ein.
-c)
+nach diesem Zeitraum gestellt, so wird die Befreiung ab dem Zeitpunkt
+der Entstehung der Versicherungspflicht wirksam;
 
-In Nummer 1 Buchstabe o) werden nach Ziffer 3 die folgenden neuen Absätze eingefügt:
+57
 
-3a. Unterliegt eine nach Titel II der Verordnung den schweizerischen Rechtsvorschriften unterliegende Person in Anwendung von Ziffer 3b für die Krankenversicherung den Rechtsvorschriften eines anderen Staates, für den dieses Abkommen
-gilt, so werden die Kosten für Sachleistungen bei Nichtberufsunfällen zwischen dem
-schweizerischen Träger der Versicherung gegen Berufs- und Nichtberufsunfälle und
-dem zuständigen Krankenversicherungsträger je zur Hälfte geteilt, wenn ein An53
+AS 2012 2901
+
+45
 
 0.142.112.681
 
 Freundschaft. Niederlassung und Aufenthalt
 
-spruch auf Sachleistungen gegenüber beiden Trägern besteht. Wäre bei einem Arbeitsunfall, einem Unfall von oder zu der Arbeitsstätte oder bei einer Berufskrankheit auch ein Träger der Krankenversicherung des Wohnstaates leistungspflichtig, so
-trägt der schweizerische Träger der Versicherung gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten diese Kosten dennoch allein.
-3b. Für Personen, die in der Schweiz arbeiten, aber nicht dort wohnen und die
-aufgrund von Ziffer 3 Buchstabe b) der gesetzlichen Krankenversicherung ihres
-Wohnstaates angehören, gelten während eines Aufenthalts in der Schweiz die Bestimmungen von Artikel 22 Absatz 1a für jeden Leistungen erfordernden Zustand.
-4. Für die Personen, die in Deutschland, Ungarn, Österreich, Belgien, Frankreich
-oder den Niederlanden wohnen, jedoch in der Schweiz für Krankenpflege versichert
-sind, gilt bei einem Aufenthalt in der Schweiz Artikel 20 erster und zweiter Satz der
-Verordnung sinngemäss. In diesem Fall übernimmt der schweizerische Versicherer
-den Gesamtbetrag der in Rechnung gestellten Kosten.
-5. Für die Anwendung der Artikel 22, 22a, 22b, 22c, 25 und 31 der Verordnung
-übernimmt der schweizerische Versicherer den Gesamtbetrag der in Rechnung
-gestellten Kosten.
-6. Die vom Träger des Wohnorts den unter Ziffer 4 genannten Personen gewährten
-Leistungen der Krankenversicherung werden nach Artikel 93 der Verordnung
-(EWG) Nr. 574/72 erstattet.
+bb) schliesst sämtliche im selben Staat wohnenden Familienangehörigen
+ein.
+4. Unterliegt eine nach Titel II der Verordnung den schweizerischen Rechtsvorschriften unterliegende Person in Anwendung von Nummer 3 Buchstabe b für die
+Krankenversicherung den Rechtsvorschriften eines anderen Staates, für den dieses
+Abkommen gilt, so werden die Kosten für Sachleistungen bei Nichtberufsunfällen
+zwischen dem schweizerischen Träger der Versicherung gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten und dem zuständigen Krankenversicherungsträger je zur Hälfte geteilt, wenn ein Anspruch auf Sachleistungen gegenüber beiden Trägern besteht. Bei einem Arbeitsunfall, einem Unfall von oder zu der
+Arbeitsstätte oder bei einer Berufskrankheit trägt der schweizerische Träger der
+Versicherung gegen Berufs- und Nichtberufsunfälle sowie gegen Berufskrankheiten
+die Kosten allein, selbst wenn ein Anspruch auf Leistungen eines Krankenversicherungsträgers des Wohnstaates besteht.
+5. Für Personen, die in der Schweiz arbeiten, aber nicht dort wohnen und die aufgrund von Nummer 3 Buchstabe b der gesetzlichen Krankenversicherung ihres
+Wohnstaates angehören, sowie für deren Familienangehörige gelten während eines
+Aufenthalts in der Schweiz die Bestimmungen von Artikel 19 der Verordnung.
+6. Für die Anwendung der Artikel 18, 19, 20 und 27 der Verordnung in der Schweiz
+übernimmt der zuständige schweizerische Versicherer den Gesamtbetrag der in
+Rechnung gestellten Kosten.
 7. Die bei der Versicherung eines anderen Staates, für den dieses Abkommen gilt,
 zurückgelegten Krankengeldversicherungszeiten werden berücksichtigt, um einen
 etwaigen Vorbehalt in der Krankengeldversicherung bei Mutterschaft oder Krankheit zu verringern oder aufzuheben, wenn sich die betreffende Person innerhalb von
 drei Monaten nach Beendigung des ausländischen Versicherungsverhältnisses bei
 einem schweizerischen Versicherer versichert.
-8. Ungeachtet der Bestimmungen von Titel III gilt jeder Arbeitnehmer oder Selbstständige, der den schweizerischen Rechtsvorschriften über die Invalidenversicherung nicht mehr unterliegt, als für die Dauer eines Jahres ab dem Zeitpunkt der
-Arbeitsunterbrechung mit nachfolgender Invalidität in dieser Versicherung versichert, wenn er seine Erwerbstätigkeit in der Schweiz infolge Unfalls oder Krankheit aufgeben musste und die Invalidität in diesem Lande festgestellt worden ist; er
-muss Beiträge zur Alters-, Hinterlassenen- und Invalidenversicherung entrichten, als
-hätte er seinen Wohnsitz in der Schweiz. Dies gilt nicht, wenn die betroffene Person
-gemäss den Artikeln 13 Absatz 2 Buchstaben a)–e), 14–14f oder 17 der Verordnung
-(EWG) Nr. 1408/71 den Rechtsvorschriften eines anderen Mitgliedstaates unterliegt.
-9. Ein Arbeitnehmer oder Selbstständiger, der den schweizerischen Rechtsvorschriften über die Invalidenversicherung nicht mehr unterliegt, weil er seine existenzsichernde Erwerbstätigkeit in der Schweiz infolge Unfalls oder Krankheit aufgeben
+8. Ein Arbeitnehmer oder Selbstständiger, der den schweizerischen Rechtsvorschriften über die Invalidenversicherung nicht mehr unterliegt, weil er seine existenzsichernde Erwerbstätigkeit in der Schweiz infolge Unfalls oder Krankheit aufgeben
 musste, gilt als in dieser Versicherung versichert für den Erwerb des Anspruchs auf
-Eingliederungsmassnahmen und während der Durchführung dieser Massnahmen,
-sofern er keine anderweitige Erwerbstätigkeit ausserhalb der Schweiz aufnimmt.
-
-54
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-p) Anhang VII wird wie folgt ergänzt:
-Ausübung einer selbstständigen Tätigkeit in der Schweiz und einer abhängigen
-Tätigkeit in einem anderen Staat, für den dieses Abkommen gilt.
-q) Anhang VIII wird wie folgt ergänzt:
-Schweiz
-Keine
+Eingliederungsmassnahmen bis zur Zahlung einer Invalidenrente und während der
+Durchführung dieser Massnahmen, sofern er keine anderweitige Erwerbstätigkeit
+ausserhalb der Schweiz aufnimmt.».
 2.
 
-372 R 0574: Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972
-über die Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft
-zu- und abwandern.
-
-aktualisiert durch:
-397 R 118: Verordnung (EG) Nr. 118/97 des Rates vom 2. Dezember 1996 (ABl.
-L 28 vom 30.1.97, S. 1) zur Änderung und Aktualisierung der Verordnung (EWG)
-Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer
-und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft
-zu- und abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung
-der Verordnung (EWG) Nr. 1408/71,
-397 R 1290: Verordnung (EG) Nr. 1290/97 des Rates vom 27. Juni 1997 (ABl.
-L 176 vom 4.7.98, S. 1) zur Änderung der Verordnung (EWG) Nr. 1408/71 zur
-Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
-abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71,
-398 R 1223: Verordnung (EG) Nr. 1223/98 des Rates vom 4. Juni 1998 (ABl. L 168
-vom 13.6.98, S. 1), zur Änderung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige
-sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71.
-398 R 1606: Verordnung (EG) Nr. 1606/98 des Rates vom 29. Juni 1998 (ABl.
-L 209 vom 25.7.98, S. 1), zur Änderung der Verordnung (EWG) Nr. 1408/71 zur
-Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
-abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71 zwecks Einbeziehung der Sondersysteme für
-Beamte und ihnen gleichgestellte Personen.
-399 R 307: Verordnung (EG) Nr. 307/1999 des Rates vom 8. Februar 1999 (ABl.
-L 038 vom 12.02.1999 S. 1) zur Änderung der Verordnung (EWG) Nr. 1408/71 zur
-Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer, Selbstständige
-und deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern,
-und der Verordnung (EWG) Nr. 574/72 über das Verfahren zur Durchführung der
-55
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Verordnung (EWG) Nr. 1408/71 mit dem Ziel der Ausdehnung ihrer Anwendungsbereiche auf Studierende.
-399 R 1399: Verordnung (EG) Nr. 1399/1999 des Rates vom 29. April 1999 zur
-Änderung der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der
-sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, und der Verordnung
-(EWG) Nr. 574/72 über die Durchführung der Verordnung (EWG) Nr. 1408/71
-(ABl. L 164 vom 30.6.1999, S. 1).
-301 R 1386: Verordnung (EG) Nr. 1386/2001 des Europäischen Parlaments und des
-Rates vom 5. Juni 2001 zur Änderung der Verordnung (EWG) Nr. 1408/71 des
-Rates zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
-Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zuund abwandern, und der Verordnung (EWG) Nr. 574/72 über die Durchführung der
-Verordnung (EWG) Nr. 1408/71 (ABl. L 187 vom 10.7.2001, S. 1).
-301 R 0089: Verordnung (EG) Nr. 89/2001 der Kommission vom 17. Januar 2001
-zur Änderung der Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung
-der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen
-Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige,
-die innerhalb der Gemeinschaft zu- und abwandern (ABl. L 14 vom 18.1.2001,
-S. 16).
-302 R 0410: Verordnung (EG) Nr. 410/2002 der Kommission vom 27. Februar 2002
-zur Änderung der Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung
-der Verordnung (EWG) Nr. 1408/71 zur Anwendung der Systeme der sozialen
-Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige,
-die innerhalb der Gemeinschaft zu- und abwandern (ABl. L 62 vom 5.3.2002, S. 17)
-und, nach dem Inkrafttreten des Protokolls zu dem Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit im Hinblick auf die
-Aufnahme der Tschechischen Republik, der Republik Estland, der Republik Zypern,
-der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik
-Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik
-als Vertragsparteien infolge ihres Beitritts zur Europäischen Union.
-303 R 1851: Verordnung (EG) Nr. 1851/2003 der Kommission vom 17. Oktober
-2003 zur Änderung der Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der Systeme der
-sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern (ABl. L 271 vom
-22.10.2003 S. 3) und nach dem Inkrafttreten des Protokolls zu dem Abkommen
-zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und
-der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit im
-Hinblick auf die Aufnahme der Tschechischen Republik, der Republik Estland, der
-Republik Zypern, der Republik Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen, der Republik Slowenien und der
-Slowakischen Republik als Vertragsparteien infolge ihres Beitritts zur Europäischen
-Union.
-56
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-12003 TN 02/02/A: Akte über die Bedingungen des Beitritts der Tschechischen
-Republik, der Republik Estland, der Republik Zypern, der Republik Lettland, der
-Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik Polen,
-der Republik Slowenien und der Slowakischen Republik und die Anpassungen der
-die Europäische Union begründenden Verträge vom 16. April 2003.
-304 R 631: Verordnung (EG) Nr. 631/2004 vom 31. März 2004 des Europäischen
-Parlaments und des Rates zur Änderung der Verordnung (EWG) Nr. 1408/71 des
-Rates zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
-Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zuund abwandern, und der Verordnung (EWG) Nr. 574/72 des Rates über die Durchführung der Verordnung (EWG) Nr. 1408/71 bezüglich der Angleichung der Ansprüche und Vereinfachung der Verfahren (ABl. L 100 vom 6. 4. 2004, S. 1).
-Abschnitt 2 (Freizügigkeit – Soziale Sicherheit) der Verordnung (EG)
-Nr. 1791/2006 des Rates vom 20. November 2006 zur Anpassung einiger Verordnungen, Beschlüsse und Entscheidungen in den Bereichen freier Warenverkehr,
-Freizügigkeit, Gesellschaftsrecht, Wettbewerbspolitik, Landwirtschaft (einschliesslich des Veterinär- und Pflanzenschutzrechts), Verkehrspolitik, Steuerwesen, Statistik, Energie, Umwelt, Zusammenarbeit in den Bereichen Justiz und Inneres, Zollunion, Aussenbeziehungen, Gemeinsame Aussen- und Sicherheitspolitik und Organe
-anlässlich des Beitritts Bulgariens und Rumäniens, sofern die Bestimmungen
-Rechtsakte der Gemeinschaft betreffen, die in Anhang II dieses Abkommens genannt sind.
-Die Verordnung gilt für die Zwecke dieses Abkommens mit folgenden
-Anpassungen:
-a) Anhang 1 wird wie folgt ergänzt:
-Schweiz
-1. Bundesamt für Sozialversicherungen81, Bern – Office fédéral des assurances
-sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
-2. Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
-l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic Affairs, Directorate of
-Labour, Berne.
-b) Anhang 2 wird wie folgt ergänzt:
-C. DEUTSCHLAND
-1. In Nummer 2 «Rentenversicherung der Arbeiter, Rentenversicherung der Angestellten und knappschaftliche Rentenversicherungen» wird Buchstabe a Ziffer i Satz
-1 wie folgt ergänzt:
-
-81
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
-
-57
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-‹falls die betreffende Person in der Schweiz oder als schweizerischer Staatsangehöriger im Gebiet eines Nichtmitgliedstaates wohnt:
-Landesversicherungsanstalt Baden-Württemberg, Karlsruhe›.
-2. In Nummer 2 «Rentenversicherung der Arbeiter, Rentenversicherung der Angestellten und knappschaftliche Rentenversicherungen» wird Buchstabe b Ziffer i Satz
-1 wie folgt ergänzt:
-‹falls der letzte nach den Rechtsvorschriften eines anderen Mitgliedstaats entrichtete
-Beitrag an einen schweizerischen Rentenversicherungsträger entrichtet worden ist:
-Landesversicherungsanstalt Baden-Württemberg, Karlsruhe›.
-Schweiz
-1. Krankheit und Mutterschaft
-Versicherer – Assureur – Assicuratore nach dem Bundesgesetz über die Krankenversicherung82, bei dem die betreffende Person versichert ist.
-2. Invalidität
-a)
-
-Invalidenversicherung:
-i) Personen, die in der Schweiz wohnen:
-IV-Stelle – Office AI – Ufficio AI des Wohnkantons.
-ii) Personen, die nicht in der Schweiz wohnen:
-IV-Stelle für Versicherte im Ausland, Genf – Office AI pour les assurés
-à l’étranger, Genève – Ufficio AI per gli assicurati all’estero, Ginevra.
-
-b)
-
-Berufliche Vorsorge:
-Pensionskasse, der der letzte Arbeitgeber angeschlossen ist.
-
-3 Alter und Tod
-a)
-
-Alters- und Hinterlassenenversicherung:
-i) Personen, die in der Schweiz wohnen:
-Ausgleichskasse – Caisse de compensation – Cassa di compensazione,
-an die zuletzt Beiträge entrichtet wurden.
-ii) Personen, die nicht in der Schweiz wohnen:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Berufliche Vorsorge:
-Pensionskasse, der der letzte Arbeitgeber angeschlossen ist.
-
-4. Arbeitsunfälle und Berufskrankheiten
-
-82
+Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates
+vom 16. September 200958 zur Festlegung der Modalitäten für die Durchführung der Verordnung (EG) Nr. 883/2004 über die Koordinierung der Systeme der sozialen Sicherheit
+Die Verordnung (EG) Nr. 987/2009 gilt für die Zwecke dieses Abkommens
+mit folgenden Anpassungen:
 
 58
 
-a)
+46
 
-Arbeitnehmer:
-Unfallversicherer, bei dem der Arbeitgeber versichert ist.
-
-b)
-
-Selbstständige:
-Unfallversicherer, bei dem die betreffende Person freiwillig versichert ist.
-
-SR 832.10
+ABl. L 284 vom 30.10.2009, S. 1; SR 0.831.109.268.11
 
 Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
-5. Arbeitslosigkeit
-a)
-
-Bei Vollarbeitslosigkeit:
-Vom Arbeitnehmer gewählte Arbeitslosenkasse.
-
-b)
-
-Bei Teilarbeitslosigkeit:
-Vom Arbeitgeber gewählte Arbeitslosenkasse.
-
-6. Familienleistungen:
-a)
-
-Bundesrechtliche Ordnung:
-i) Arbeitnehmer:
-Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione, der der Arbeitgeber angeschlossen ist.
-ii) Selbstständige:
-Kantonale Ausgleichskasse – Caisse cantonale de compensation – Cassa cantonale di compensazione des Wohnkantons.
-
-b)
-
-Kantonale Regelungen:
-i) 83 Arbeitnehmer:
-Familienausgleichskasse – Caisse de compensation familiale – Cassa di
-compensazione familiale, der der Arbeitgeber angeschlossen ist, oder
-der Arbeitgeber.
-ii) Selbstständige:
-Vom Kanton bestimmter Träger.
-
-c) Anhang 3 wird wie folgt ergänzt:
-C. DEUTSCHLAND
-In Nummer 3 «Rentenversicherung» wird Buchstabe a wie folgt ergänzt:
-‹Im Verhältnis zur Schweiz:
-Landesversicherungsanstalt Baden-Württemberg, Karlsruhe›.
-Schweiz
-1. Krankheit und Mutterschaft
-Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal, Soleure –
-Istituzione commune LaMal, Soletta.
-2. Invalidität
-
-83
-
-a)
-
-Invalidenversicherung:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Berufliche Vorsorge:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-AS 2003 3541
-
-59
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-3. Alter und Tod
-a)
-
-Alters- und Hinterlassenenversicherung:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Berufliche Vorsorge:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-4. Arbeitsunfälle und Berufskrankheiten:
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
-d’assurance en cas d’accidents, Lucerne – Cassa nazionale svizzera di assicurazione
-contro gli incidenti, Lucerna.
-5. Arbeitslosigkeit:
-a)
-
-Bei Vollarbeitslosigkeit:
-Vom Arbeitnehmer gewählte Arbeitslosenkasse.
-
-b)
-
-Bei Teilarbeitslosigkeit:
-Vom Arbeitgeber gewählte Arbeitslosenkasse.
-
-6. Familienleistungen
-Vom Wohn- oder Aufenthaltskanton bestimmter Träger.
-d) Anhang 4 wird wie folgt ergänzt:
-C. DEUTSCHLAND
-In Nummer 3 «Rentenversicherung» wird Buchstabe b wie folgt ergänzt:
-‹Im Verhältnis zur Schweiz:
-Landesversicherungsanstalt Baden-Württemberg, Karlsruhe›.
-Schweiz
-1. Krankheit und Mutterschaft
-Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal, Soleure –
-Istituzione commune LaMal, Soletta.
-2. Invalidität
-a)
-
-Invalidenversicherung:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Berufliche Vorsorge:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-3. Alter und Tod
-
-60
-
-a)
-
-Alters- und Hinterlassenenversicherung:
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-b)
-
-Berufliche Vorsorge:
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-4. Arbeitsunfälle und Berufskrankheiten
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
-d’assurance en cas d’accidents, Lucerne – Cassa nazionale svizzera di assicurazione
-contro gli incidenti, Lucerna.
-5. Arbeitslosigkeit
-Arbeitslosigkeit. Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’État à l’économie, Direction du travail, Berne.– Segretariato di Stato
-dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic Affairs,
-Directorate of Labour, Berne.
-6. Familienleistungen
-Bundesamt für Sozialversicherungen, Bern – Office fédéral des assurances sociales,
-Berne – Ufficio federale delle assicurazioni sociali, Berna.
-e) Anhang 5 wird wie folgt ergänzt:
-Schweiz
-Gegenstandslos.
-f) Anhang 6 wird wie folgt ergänzt:
-Schweiz
-Direkte Zahlung.
-g) Anhang 7 wird wie folgt ergänzt:
-Schweiz
-UBS SA, Genève – Genf – Ginevra – Geneva.
-h) Anhang 8 wird wie folgt ergänzt:
-Schweiz
-Gegenstandslos.
-i) Anhang 9 wird wie folgt ergänzt:
-Schweiz
-Die Jahresdurchschnittskosten für Sachleistungen werden unter Berücksichtigung
-der Leistungen berechnet, die die Versicherer gemäss den Bestimmungen des Bundesgesetzes über die Krankenversicherung gewähren.
-
-61
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-j) Anhang 10 wird wie folgt ergänzt:
-Schweiz
-1. Für die Anwendung von Artikel 11 Absatz 1 der Durchführungsverordnung:
-a)
-
-in Verbindung mit Artikel 14 Absatz 1 und Artikel 14b Absatz 1 der Verordnung:
-zuständige Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung – Caisse de compensation de l’assurance-vieillesse, survivants et
-invalidité – Cassa di compensazione dell’assicurazione vecchiaia, superstiti
-e invalidità;
-
-b)
-
-in Verbindung mit Artikel 17 der Verordnung:
-Bundesamt für Sozialversicherungen, Bern – Office fédéral des assurances
-sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
-
-2. Für die Anwendung von Artikel 11a Absatz 1 der Durchführungsverordnung:
-a)
-
-in Verbindung mit Artikel 14a Absatz 1 und Artikel 14b Absatz 2 der Verordnung:
-zuständige Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung – Caisse de compensation de l’assurance-vieillesse, survivants et
-invalidité – Cassa di compensazione dell’assicurazione vecchiaia, superstiti
-e invalidità;
-
-b)
-
-in Verbindung mit Artikel 17 der Verordnung:
-Bundesamt für Sozialversicherungen, Bern – Office fédéral des assurances
-sociales, Berne – Ufficio federale delle assicurazioni sociali, Berna.
-
-3. Für die Anwendung von Artikel 12a der Durchführungsverordnung:
-zuständige Ausgleichskasse der Alters-, Hinterlassenen- und Invalidenversicherung
-– Caisse de compensation de l’assurance-vieillesse, survivants et invalidité – Cassa
-di compensazione dell’assicurazione vecchiaia, superstiti e invalidità.
-4. Für die Anwendung von Artikel 13 Absätze 2 und 3 und Artikel 14 Absätze 1
-und 2 der Durchführungsverordnung:
-Eidgenössische Ausgleichskasse, Bern – Caisse fédérale de compensation, Berne –
-Cassa federale di compensazione, Berna.
-5. Für die Anwendung von Artikel 38 Absatz 1, von Artikel 70 Absatz 1, von
-Artikel 82 Absatz 2 und von Artikel 86 Absatz 2 der Durchführungsverordnung:
-Gemeindeverwaltung – Administration communale – Amministrazione communale,
-des Wohnortes.
-6. Für die Anwendung von Artikel 80 Absatz 2 und Artikel 81 der Durchführungsverordnung:
-Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat d’Etat à
-l’économie, Direction du travail, Berne – Segretariato di Stato dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic Affairs, Directorate of
-Labour, Berne.
-
-62
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-7. Für die Anwendung von Artikel 102 Absatz 2 der Durchführungsverordnung:
-a)
-
-in Verbindung mit Artikel 36 der Verordnung:
-Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal,
-Soleure – Istituzione commune LaMal, Soletta.
-
-b)
-
-in Verbindung mit Artikel 63 der Verordnung:
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
-d’assurance en cas d’accidents, Lucerne – Cassa nazionale svizzera di assicurazione contro gli incidenti, Lucerna;
-
-c)
-
-in Verbindung mit Artikel 70 der Verordnung:
-Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat
-d’État à l’économie, Direction du travail, Berne – Segretariato di Stato
-dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic
-Affairs, Directorate of Labour, Berne.
-
-8. Für die Anwendung von Artikel 113 Absatz 2 der Durchführungsverordnung:
-a)
-
-in Verbindung mit Artikel 20 Absatz 1 der Durchführungsverordnung:
-Gemeinsame Einrichtung KVG, Solothurn – Institution commune LaMal,
-Soleure – Istituzione commune LaMal, Soletta.
-
-b)
-
-in Verbindung mit Artikel 62 Absatz 1 der Durchführungsverordnung:
-Schweizerische Unfallversicherungsanstalt, Luzern – Caisse nationale suisse
-d’assurance en cas d’accidents, Lucerne – Cassa nazionale svizzera di assicurazione contro gli incidenti, Lucerna.
-
-k) Anhang 11 wird wie folgt ergänzt:
-Schweiz
-Gegenstandslos.
+Anhang 1 wird wie folgt ergänzt:
+«Vereinbarung zwischen der Schweiz und Frankreich vom 26. Oktober 200459 zur
+Festlegung der besonderen Verfahren für die Erstattung von Krankenpflegeleistungen
+Vereinbarung zwischen der Schweiz und Italien vom 20. Dezember 200560 zur
+Festlegung der besonderen Verfahren für die Erstattung von Krankenpflegeleistungen».
 3.
 
-398 L 49 Richtlinie 98/49/EG des Rates vom 29. Juni 1998 (ABl. L 209 vom
-25.7.98, S. 46) zur Wahrung ergänzender Rentenansprüche von Arbeitnehmern und Selbstständigen, die innerhalb der Europäischen Gemeinschaft zuund abwandern.
+Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 197161 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und
+abwandern, zuletzt geändert durch die Verordnung (EG) Nr. 592/2008 des
+Europäischen Parlaments und des Rates vom 17. Juni 200862 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden Fassung, soweit darauf in den Verordnungen
+(EG) Nr. 883/2004 oder (EG) Nr. 987/2009 Bezug genommen wird oder
+Fälle aus der Vergangenheit betroffen sind.
 
-Abschnitt B:
-Beschlüsse, die die Vertragsparteien berücksichtigen
-4.1
+4.
 
-373 D 0919(02): Beschluss Nr. 74 vom 22. Februar 1973 über die Gewährung von Sachleistungen bei vorübergehendem Aufenthalt nach Artikel 22
-Absatz 1 Buchstabe a Ziffer i der Verordnung (EWG) Nr. 1408/71 und Artikel 21 der Verordnung (EWG) Nr. 574/72 (ABl. C 75 vom 19.9.1973, S. 4).
+Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 197263 über die
+Durchführung der Verordnung (EWG) Nr. 1408/71 über die Anwendung der
+Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbständige sowie
+deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern, zuletzt geändert durch die Verordnung (EG) Nr. 120/2009 der Kommission vom 9. Februar 200964 in der zwischen der Schweiz und den Mitgliedstaaten vor dem Inkrafttreten des vorliegenden Beschlusses geltenden
+Fassung, soweit darauf in den Verordnungen (EG) Nr. 883/2004 oder (EG)
+Nr. 987/2009 Bezug genommen wird oder Fälle aus der Vergangenheit betroffen sind.
 
-4.2
+5.
 
-373 D 0919(03): Beschluss Nr. 75 vom 22. Februar 1973 über die Bearbeitung der Anträge auf Neufeststellung, die gemäss Artikel 94 Absatz 5 der
-Verordnung (EWG) Nr. 1408/71 von Personen eingereicht werden, die zum
-Bezug von Invaliditätsrenten berechtigt sind (ABl. C 75 vom 19.9.1973,
-S. 5).
+Richtlinie 98/49/EG des Rates vom 29. Juni 199865 zur Wahrung ergänzender Rentenansprüche von Arbeitnehmern und Selbständigen, die innerhalb
+der Europäischen Gemeinschaft zu- und abwandern.
+
+59
+60
+61
+62
 63
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-4.3
-
-373 D 0919(06): Beschluss Nr. 78 vom 22. Februar 1973 zur Auslegung des
-Artikels 7 Absatz 1 Buchstabe a der Verordnung (EWG) Nr. 574/72 über die
-Anwendung der Bestimmungen über die Kürzung und das Ruhen von Leistungen (ABl. C 75 vom 19.9.1973, S. 8).
-
-4.4
-
-373 D 0919(07): Beschluss Nr. 79 vom 22. Februar 1973 zur Auslegung des
-Artikels 48 Absatz 2 der Verordnung (EWG) Nr. 1408/71 über die Zusammenrechnung der Versicherungszeiten und gleichgestellten Zeiten in der
-Versicherung für den Fall der Invalidität, des Alters und des Todes (ABl.
-C 75 vom 19.9.1973, S. 9).
-
-4.5
-
-373 D 0919(09): Beschluss Nr. 81 vom 22. Februar 1973 über die Zusammenrechnung der in einer bestimmten Beschäftigung zurückgelegten Versicherungszeiten gemäss Artikel 45 Absatz 2 der Verordnung (EWG)
-Nr. 1408/71 (ABl. C 75 vom 19.9.1973, S. 11).
-
-4.6
-
-373 D 0919(11): Beschluss Nr. 83 vom 22. Februar 1973 zur Auslegung des
-Artikels 68 Absatz 2 der Verordnung (EWG) Nr. 1408/71 und des Artikels
-82 der Verordnung (EWG) Nr. 574/72 bezüglich der Familienzuschläge zu
-den Leistungen bei Arbeitslosigkeit (ABl. C 75 vom 19.9.1973, S. 14).
-
-4.7
-
-373 D 0919(13): Beschluss Nr. 85 vom 22. Februar 1973 zur Auslegung des
-Artikels 57 Absatz 1 der Verordnung (EWG) Nr. 1408/71 und des Artikels
-67 Absatz 3 der Verordnung (EWG) Nr. 574/72 über die Bestimmung der
-geltenden Rechtsvorschriften und des zuständigen Trägers für die Gewährung der Leistungen bei Berufskrankheiten (ABl. C 75 vom 19.9.1973,
-S. 17).
-
-4.8
-
-373 D 1113(02): Beschluss Nr. 86 vom 24. September 1973 über die Arbeitsweise und die Zusammensetzung des Rechnungsausschusses bei der
-Verwaltungskommission der Europäischen Gemeinschaften für die soziale
-Sicherheit der Wanderarbeitnehmer (ABl. C 96 vom 13.11.1973, S. 2), geändert durch:
-395 D 0512: Beschluss Nr. 159 vom 3. Oktober 1995 (ABl. L 294 vom
-8.12.95, S. 38).
-
-4.9
-
-374 D 0720(06): Beschluss Nr. 89 vom 20. März 1973 zur Auslegung des
-Artikels 16 Absätze 1 und 2 der Verordnung (EWG) Nr. 1408/71 des Rates
-bezüglich der Mitglieder des Geschäftspersonals der diplomatischen Vertretungen oder konsularischen Dienststellen (ABl. C 86 vom 20.7.1974, S. 7).
-
-4.10
-
-374 D 0720(07): Beschluss Nr. 91 vom 12. Juli 1973 zur Auslegung des
-Artikels 46 Absatz 3 der Verordnung (EWG) Nr. 1408/71 des Rates über die
-Feststellung der nach Absatz 1 dieses Artikels geschuldeten Leistungen
-(ABl. C 86 vom 20.7.1974, S. 8).
-
-4.11
-
-374 D 0823(04): Beschluss Nr. 95 vom 24. Januar 1974 zur Auslegung des
-Artikels 46 Absatz 2 der Verordnung (EWG) Nr. 1408/71 über die Berechnung der Renten nach dem «Zeitenverhältnis» (ABl. C 99 vom 23.8.1974,
-S. 5).
-
 64
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-4.12
-
-374 D 1017(03): Beschluss Nr. 96 vom 15. März 1974 über die Neufeststellung der Leistungsansprüche nach Artikel 49 Absatz 2 der Verordnung
-(EWG) Nr. 1408/71 des Rates (ABl. C 126 vom 17.10.1974, S. 23).
-
-4.13
-
-375 D 0705(02): Beschluss Nr. 99 vom 13. März 1975 über die Auslegung
-des Artikels 107 Absatz 1 der Verordnung (EWG) Nr. 574/72 bezüglich der
-Verpflichtung zur Neuberechnung laufender Leistungen (ABl. C 150 vom
-5.7.1975, S. 2).
-
-4.14
-
-375 D 0705(03): Beschluss Nr. 100 vom 23. Januar 1975 über die Erstattung
-der vom Träger des Aufenthalts- oder Wohnorts für Rechnung des zuständigen Trägers gewährten Geldleistungen sowie über die Art und Weise der Erstattung dieser Leistungen (ABl. C 150 vom 5.7.1975, S. 3).
-
-4.15
-
-376 D 0526(03): Beschluss Nr. 105 vom 19. Dezember 1975 zur Anwendung des Artikels 50 der Verordnung (EWG) Nr. 1408/71 (ABl. C 117 vom
-26.5.1976, S. 3).
-
-4.16
-
-…
-
-4.17
-
-383 D 0115: Beschluss Nr. 115 vom 15. Dezember 1982 über die Gewährung von Körperersatzstücken, grösseren Hilfsmitteln und anderen Sachleistungen von erheblicher Bedeutung, die unter Artikel 24 Absatz 2 der Verordnung (EWG) Nr. 1408/71 des Rates fallen (ABl. C 193 vom 20.7.1983,
-S. 7).
-
-4.18
-
-383 D 0117: Beschluss Nr. 117 vom 7. Juli 1982 über die Durchführung des
-Artikels 50 Absatz 1 Buchstabe a der Verordnung (EWG) Nr. 574/72 des
-Rates vom 21. März 1972 (ABl. C 238 vom 7.9.1983, S. 3), geändert durch:
-1 94 N: Akte über die Bedingungen des Beitritts der Republik Österreich,
-der Republik Finnland und des Königreichs Schweden und die Anpassungen
-der die Europäische Union begründenden Verträge (ABl. C 241 vom
-29.8.1994, S. 21, geändert durch das ABl. L 1 vom 1.1.1995, S. 1).
-12003 TN 02/02/A: Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik
-Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta,
-der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge vom 16. April 2003.
-Abschnitt 2 (Freizügigkeit – Soziale Sicherheit) der Verordnung (EG)
-Nr. 1791/2006 des Rates vom 20. November 2006 zur Anpassung einiger
-Verordnungen, Beschlüsse und Entscheidungen in den Bereichen freier Warenverkehr, Freizügigkeit, Gesellschaftsrecht, Wettbewerbspolitik, Landwirtschaft (einschliesslich des Veterinär- und Pflanzenschutzrechts), Verkehrspolitik, Steuerwesen, Statistik, Energie, Umwelt, Zusammenarbeit in
-den Bereichen Justiz und Inneres, Zollunion, Aussenbeziehungen, Gemeinsame Aussen- und Sicherheitspolitik und Organe anlässlich des Beitritts
-Bulgariens und Rumäniens, sofern die Bestimmungen Rechtsakte der Gemeinschaft betreffen, die in Anhang II dieses Abkommens genannt sind.
-
 65
 
+In der AS nicht veröffentlicht
+In der AS nicht veröffentlicht
+AS 2004 121, 2008 4219 4273, 2009 4831
+ABl. L 177 vom 4.7.2008, S. 1.
+AS 2005 3909, 2008 4273, 2009 621 4845
+ABl. L 39 vom 10.2.2009, S. 29.
+ABl. L 209 vom 25.7.1998, S. 46.
+
+47
+
 0.142.112.681
 
 Freundschaft. Niederlassung und Aufenthalt
 
-Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender Anpassung:
-Artikel 2 Absatz 2 wird wie folgt ergänzt:
-Schweiz
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-4.19
+Abschnitt B
+Rechtsakte, die die Vertragsparteien berücksichtigen
+1.
 
-…
+Beschluss Nr. A1 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200966 über die Einrichtung
+eines Dialog- und Vermittlungsverfahrens zu Fragen der Gültigkeit von Dokumenten, der Bestimmung der anzuwendenden Rechtsvorschriften und der
+Leistungserbringung gemäss der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates.
 
-4.20
+2.
 
-383 D 1102 (03): Beschluss Nr. 119 vom 24. Februar 1983 zur Auslegung
-des Artikels 76 und des Artikels 79 Absatz 3 der Verordnung (EWG)
-Nr. 1408/71 sowie des Artikels 10 Absatz 1 der Verordnung (EWG)
-Nr. 574/72 bezüglich des Zusammentreffens von Familienleistungen oder
--beihilfen (ABl. C 295 vom 2.11.1983, S. 3).
+Beschluss Nr. A2 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200967 zur Auslegung des Artikels 12 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
+und des Rates hinsichtlich der auf entsandte Arbeitnehmer sowie auf Selbständige, die vorübergehend eine Tätigkeit in einem anderen als dem zuständigen Mitgliedstaat ausüben, anzuwendenden Rechtsvorschriften.
 
-4.21
+3.
 
-383 D 0121: Beschluss Nr. 121 vom 21. April 1983 zur Auslegung des
-Artikels 17 Absatz 7 der Verordnung (EWG) Nr. 574/72 für die Gewährung
-von Körperersatzstücken, grösseren Hilfsmitteln und anderen Sachleistungen
-von erheblicher Bedeutung (ABl. C 193 vom 20.7.1983, S. 10).
+Beschluss Nr. A3 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 17. Dezember 200968 über die Zusammenrechnung ununterbrochener Entsendezeiten, die gemäss den Verordnungen (EWG) des Rates Nr. 1408/71 und (EG) Nr. 883/2004 des Europäischen
+Parlaments und des Rates zurückgelegt wurden.
 
-4.22
+4.
 
-386 D 0126: Beschluss Nr. 126 vom 17. Oktober 1985 zur Anwendung des
-Artikels 14 Absatz 1 Buchstabe a, des Artikels 14a Absatz 1 Buchstabe a,
-des Artikels 14b Absätze 1 und 2 der Verordnung (EWG) Nr. 1408/71 (ABl.
-C 141 vom 7.6.1986, S. 3).
+Beschluss Nr. E1 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200969 über die praktischen
+Verfahren für die Zeit des Übergangs zum elektronischen Datenaustausch
+gemäss Artikel 4 der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates.
 
-4.23
+5.
 
-387 Y 1009 (01): Beschluss Nr. 132 vom 23. April 1987 zur Auslegung von
-Artikel 40 Absatz 3 Buchstabe a Unterabsatz ii der Verordnung (EWG)
-Nr. 1408/71 des Rates vom 14. Juni 1971 (ABl. C 271 vom 9.10.1987, S. 3).
+Beschluss Nr. F1 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200970 zur Auslegung des Artikels 68 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments
+und des Rates hinsichtlich der Prioritätsregeln beim Zusammentreffen von
+Familienleistungen.
 
-4.24
+6.
 
-387 D 284: Beschluss Nr. 133 vom 2. Juli 1987 über die Anwendung des
-Artikels 17 Absatz 7 und des Artikels 60 Absatz 6 der Verordnung (EWG)
-Nr. 574/72 des Rates (ABl. C 284 vom 22.10.1987, S. 3 und ABl. C 64 vom
-9.3.1988, S. 13).
-
-4.25
-
-388 Y 309 (01): Beschluss Nr. 134 vom 1. Juli 1987 zur Auslegung des
-Artikels 45 Absatz 2 der Verordnung (EWG) Nr. 1408/71 über die Zusammenrechnung der Versicherungszeiten, die in einem oder mehreren Mitgliedstaaten in einem Beruf zurückgelegt worden sind, für den ein Sondersystem gilt (ABl. C 64 vom 9.3.1988, S. 4).
-
-4.26
-
-388 Y 309 (03): Beschluss Nr. 135 vom 1. Juli 1987 über die Gewährung
-von Sachleistungen nach Artikel 17 Absatz 7 und Artikel 60 Absatz 6 der
-Verordnung (EWG) Nr. 574/72 des Rates und den Begriff der Dringlichkeit
-im Sinne des Artikels 20 der Verordnung (EWG) Nr. 1408/71 des Rates und
-der äussersten Dringlichkeit im Sinne des Artikels 17 Absatz 7 und des Artikels 60 Absatz 6 der Verordnung (EWG) Nr. 574/72 des Rates (ABl. C 281
-vom 9.3.1988, S. 7), geändert durch:
-1 94 N: Akte über die Bedingungen des Beitritts der Republik Österreich,
-der Republik Finnland und des Königreichs Schweden und die Anpassungen
-der die Europäische Union begründenden Verträge (ABl. C 241 vom
-29.8.1994, S. 21, geändert durch das ABl. L 1 vom 1.1.1995, S. 1).
+Beschluss Nr. H1 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200971 über die Rahmenbedingungen für den Übergang von den Verordnungen (EWG) Nr. 1408/71
+und (EWG) Nr. 574/72 des Rates zu den Verordnungen (EG) Nr. 883/2004
+und (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates sowie
+über die Anwendung der Beschlüsse und Empfehlungen der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
 
 66
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender Anpassung:
-Artikel 2 Absatz 2 wird wie folgt ergänzt:
-800 Schweizer Franken für den Träger des schweizerischen Wohnortes.
-4.27
-
-388 D 64: Beschluss Nr. 136 vom 1. Juli 1987 zur Auslegung des Artikels
-45 Absätze 1 bis 3 der Verordnung (EWG) Nr. 1408/71 des Rates bezüglich
-der Berücksichtigung von Versicherungszeiten, die nach den Rechtsvorschriften anderer Mitgliedstaaten zurückgelegt worden sind, im Hinblick auf
-den Erwerb, die Aufrechterhaltung oder das Wiederaufleben des Leistungsanspruchs (ABl. C 64 vom 9.3.1988, S. 7), geändert durch:
-1 94 N: Akte über die Bedingungen des Beitritts der Republik Österreich,
-der Republik Finnland und des Königreichs Schweden und die Anpassungen
-der die Europäische Union begründenden Verträge (ABl. C 241 vom
-29.8.1994, S. 21, geändert durch das ABl. L 1 vom 1.1.1995, S. 1).
-12003 TN 02/02/A: Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik
-Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta,
-der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge vom 16. April 2003.
-Abschnitt 2 (Freizügigkeit – Soziale Sicherheit) der Verordnung (EG)
-Nr. 1791/2006 des Rates vom 20. November 2006 zur Anpassung einiger
-Verordnungen, Beschlüsse und Entscheidungen in den Bereichen freier Warenverkehr, Freizügigkeit, Gesellschaftsrecht, Wettbewerbspolitik, Landwirtschaft (einschliesslich des Veterinär- und Pflanzenschutzrechts), Verkehrspolitik, Steuerwesen, Statistik, Energie, Umwelt, Zusammenarbeit in
-den Bereichen Justiz und Inneres, Zollunion, Aussenbeziehungen, Gemeinsame Aussen- und Sicherheitspolitik und Organe anlässlich des Beitritts
-Bulgariens und Rumäniens, sofern die Bestimmungen Rechtsakte der Gemeinschaft betreffen, die in Anhang II dieses Abkommens genannt sind.
-Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender Anpassung:
-Der Anhang wird wie folgt ergänzt:
-Schweiz
-Gegenstandslos.
-
-4.28
-
-389 D 606: Beschluss Nr. 137 vom 15. Dezember 1988 über die Durchführung des Artikels 15 Absatz 3 der Verordnung (EWG) Nr. 574/72 des Rates
-(ABl. C 140 vom 6.6.1989, S. 3).
-
-4.29
-
-389 Y 1115 (01): Beschluss Nr. 138 vom 17. Februar 1989 zur Auslegung
-des Artikels 22 Absatz 1 Buchstabe c Ziffer i der Verordnung (EWG)
-Nr. 1408/71 des Rates bei Organtransplantationen oder sonstigen operativen
-Massnahmen, bei denen Untersuchungen von Proben biologischen Materials
-erforderlich sind, wobei sich die betreffende Person nicht in dem Mitglied67
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-staat befindet, in dem die Untersuchungen durchgeführt werden (ABl. C 287
-vom 15.11.1989, S. 3).
-4.30
-
-390 Y 412 (01): Beschluss Nr. 139 vom 30. Juni 1989 über den Zeitpunkt,
-der bei der Berechnung einzelner Leistungen und Beiträge für die Bestimmung der in Artikel 107 der Verordnung (EWG) Nr. 574/72 des Rates vorgesehenen Umrechnungskurse massgebend ist (ABl. C 94 vom 12.4.1990,
-S. 3).
-
-4.31
-
-390 Y 412 (02): Beschluss Nr. 140 vom 17. Oktober 1989 zu dem Umrechnungskurs, der von dem Träger des Wohnorts eines vollarbeitslosen Grenzgängers auf das letzte von diesem Arbeitnehmer in dem zuständigen Staat
-bezogene Entgelt anzuwenden ist (ABl. C 94 vom 12.4.1990, S. 4).
-
-4.32
-
-…
-
-4.33
-
-390 Y 330 (01): Beschluss Nr. 142 vom 13. Februar 1990 zur Durchführung
-der Artikel 73, 74 und 75 der Verordnung (EWG) Nr. 1408/71 des Rates
-(ABl. C 80 vom 30.3.1990, S. 7).
-Der Beschluss gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-a) Nummer 1 findet keine Anwendung.
-b) Nummer 3 findet keine Anwendung.
-
-4.34
-
-391 D 140: Beschluss Nr. 144 vom 9. April 1990 über die zur Durchführung
-der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 401–E 410 F) (ABl. L 71 vom 18.3.1991, S. 1).
-
-4.35
-
-391 D 425: Beschluss Nr. 147 vom 11. Oktober 1990 zur Durchführung des
-Artikels 76 der Verordnung (EWG) Nr. 1408/71 (ABl. L 235 vom
-23.8.1991, S. 21), geändert durch:
-395 D 2353: Beschluss Nr. 155 vom 6. Juli 1994 (E 401 bis E 411) (ABl.
-L 209 vom 5.9.1995, S. 1).
-
-4.36
-
-393 D 22: Beschluss Nr. 148 vom 25. Juni 1992 über die Verwendung der
-Bescheinigung über die geltenden Rechtsvorschriften (E 101) bei Entsendung bis zu drei Monaten (ABl. L 22 vom 30.1.1993, S. 124).
-
-4.37
-
-393 D 825: Beschluss Nr. 150 vom 26. Juni 1992 zur Anwendung des Artikels 77, des Artikels 78 und des Artikels 79 Absatz 3 der Verordnung
-(EWG) Nr. 1408/71 und des Artikels 10 Absatz 1 Buchstabe b Ziffer ii) der
-Verordnung (EWG) Nr. 574/72 (ABl. C 229 vom 25.8.1993, S. 5) geändert
-durch:
-1 94 N: Akte über die Bedingungen des Beitritts der Republik Österreich,
-der Republik Finnland und des Königreichs Schweden und die Anpassungen
-der die Europäische Union begründenden Verträge (ABl. C 241 vom
-29.8.1994, S. 21, geändert durch das ABl. L 1 vom 1.1.1995, S. 1).
-12003 TN 02/02/A: Akte über die Bedingungen des Beitritts der Tschechischen Republik, der Republik Estland, der Republik Zypern, der Republik
-Lettland, der Republik Litauen, der Republik Ungarn, der Republik Malta,
-
+67
 68
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der die Europäische Union begründenden Verträge vom 16. April 2003.
-Abschnitt 2 (Freizügigkeit – Soziale Sicherheit) der Verordnung (EG)
-Nr. 1791/2006 des Rates vom 20. November 2006 zur Anpassung einiger
-Verordnungen, Beschlüsse und Entscheidungen in den Bereichen freier Warenverkehr, Freizügigkeit, Gesellschaftsrecht, Wettbewerbspolitik, Landwirtschaft (einschliesslich des Veterinär- und Pflanzenschutzrechts), Verkehrspolitik, Steuerwesen, Statistik, Energie, Umwelt, Zusammenarbeit in
-den Bereichen Justiz und Inneres, Zollunion, Aussenbeziehungen, Gemeinsame Aussen- und Sicherheitspolitik und Organe anlässlich des Beitritts
-Bulgariens und Rumäniens, sofern die Bestimmungen Rechtsakte der Gemeinschaft betreffen, die in Anhang II dieses Abkommens genannt sind.
-Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender Anpassung:
-Schweiz
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-4.38
-
-394 D 602: Beschluss Nr. 151 vom 22. April 1993 zur Anwendung des
-Artikels 10a der Verordnung (EWG) Nr. 1408/71 und des Artikels 2 der
-Verordnung (EWG) Nr. 1247/92 (ABl. L 244 vom 19.9.1994, S. 1).
-Der Beschluss gilt für die Zwecke dieses Abkommens mit folgender Anpassung:
-Der Anhang wird wie folgt ergänzt:
-Schweiz
-1. Invalidität, Alter und Tod
-a) Alters-, Hinterlassenen- und Invalidenversicherung
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation, Genève – Cassa svizzera di compensazione, Ginevra.
-b) Berufliche Vorsorge
-Sicherheitsfonds – Fonds de garantie – Fondo di garanzia LPP.
-2. Arbeitslosigkeit
-Staatssekretariat für Wirtschaft, Direktion für Arbeit, Bern – Secrétariat
-d’État à l’économie, Direction du travail, Berne – Segretariato di Stato
-dell’economia, Direzione del lavoro, Berna – State Secretariat for Economic Affairs, Directorate of Labour, Berne.
-3. Familienleistungen
-Bundesamt für Sozialversicherungen, Bern – Office fédéral des assurances sociales, Berne – Ufficio federale delle assicurazioni sociali,
-Berna.
-
 69
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-4.39
-
-394 D 604: Beschluss Nr. 153 vom 7. Oktober 1993 über die zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke, (E 001, E 103 – E 127) (ABl. L 244 vom
-19.9.1994, S. 22).
-
-4.40
-
-394 D 605: Beschluss Nr. 154 vom 8. Februar 1994 über die zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 301, E 302, E 303) (ABl. L 244 vom
-19.9.1994, S. 123).
-
-4.41
-
-395 D 353: Beschluss Nr. 155 vom 6. Juli 1994 über die zur Durchführung
-der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 401 – E 411) (ABl. L 244 vom 5.9.1995, S. 1).
-
-4.42
-
-395 D 0419: Beschluss Nr. 156 vom 7. April 1995 über die Prioritätsregeln
-im Zusammenhang mit dem Anspruch auf Kranken- und Mutterschaftsversicherung (ABl. L 249 vom 17.10.1995, S. 41).
-
-4.43
-
-396 D 732: Beschluss Nr. 158 vom 27. November 1995 über die Muster der
-zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
-Nr. 574/72 des Rates erforderlichen Vordrucke (E 201–E 215) (ABl. L 336
-vom 27.12.1996, S. 1).
-
-4.44
-
-395 D 512: Beschluss Nr. 159 vom 3. Oktober 1995 zur Änderung des
-Beschlusses Nr. 86 vom 24. September 1973 über die Arbeitsweise und die
-Zusammensetzung des Rechnungsausschusses bei der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer (ABl. L 294 vom 8.12.1995, S. 38).
-
-4.45
-
-396 D 172: Beschluss Nr. 160 vom 28. November 1995 zum Geltungsbereich des Artikels 71 Absatz 1 Buchstabe b Ziffer ii) der Verordnung
-(EWG) Nr. 1408/71 des Rates im Zusammenhang mit dem Anspruch auf
-Leistungen wegen Arbeitslosigkeit bei anderen Arbeitnehmern als Grenzgängern, die während ihrer letzten Beschäftigung im Gebiet eines anderen
-als des zuständigen Mitgliedstaats gewohnt haben (ABl. C 49 vom
-28.2.1996, S. 31).
-
-4.46
-
-…
-
-4.47
-
-…
-
-4.48
-
-…
-
-4.49
-
-397 D 533: Beschluss Nr. 164 vom 27. November 1996 über die Muster der
-zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
-Nr. 574/72 des Rates erforderlichen Vordrucke (E 101 und E 102) (ABl.
-L 216 vom 8.8.1997, S. 85).
-
-4.50
-
-397 D 0823: Beschluss Nr. 165 vom 30. Juni 1997 über die Muster der zur
-Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
-Nr. 574/72 des Rates erforderlichen Vordrucke (E 128 und E 128B) (ABl.
-L 341 vom 12.12.1997, S. 61).
-
-4.51
-
-398 D 0441: Beschluss Nr. 166 vom 2. Oktober 1997 zur Änderung der
-Vordrucke E 106 und E 109 (ABl. L 195 vom 11.7.1998, S. 25).
-
 70
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-4.52
-
-398 D 0442: Beschluss Nr. 167 vom 2. Dezember 1997 der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der
-Wanderarbeitnehmer zur Änderung des Beschlusses Nr. 146 vom 10. Oktober 1990 zur Auslegung des Artikels 94 Absatz 9 der Verordnung (EWG)
-Nr. 1408/71 (ABl. L 195 vom 11.7.1998, S. 35).
-
-4.53
-
-398 D 0443: Beschluss Nr. 168 vom 11. Juni 1998 der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer zur Änderung der Vordrucke E 121 et E 127 und die Aufhebung des Vordrucks E 122 (ABl. L 195 vom 11.7.1998, S. 37).
-
-4.54
-
-398 D 0444: Beschluss Nr. 169 vom 11. Juni 1998 über die Arbeitsweise
-und Zusammensetzung des bei der Verwaltungskommission für die soziale
-Sicherheit der Wanderarbeitnehmer eingesetzten Fachausschusses für Datenverarbeitung (ABl. L 195 vom 11.7.1998, S. 46).
-
-4.55
-
-398 D 0565: Beschluss Nr. 170 vom 11. Juni 1998 zur Änderung des Beschlusses Nr. 141 vom 17. Oktober 1989 über die Aufstellung der in Artikel
-94 Absatz 4 und Artikel 95 Absatz 4 der Verordnung (EWG) Nr. 574/72 des
-Rates vom 21. März 1972 vorgesehenen Verzeichnisse (ABl. L 275 vom
-10.10.1998, S. 40).
-
-4.56.
-
-399 D 0370: Beschluss Nr. 171 vom 9. Dezember 1998 zur Änderung des
-Beschlusses Nr. 135 vom 1. Juli 1987 über die Gewährung von Sachleistungen nach Artikel 17 Absatz 7 und Artikel 60 Absatz 6 der Verordnung
-(EWG) Nr. 574/72 und den Begriff der Dringlichkeit im Sinne des Artikels 20 der Verordnung (EWG) Nr. 1408/71 und der äussersten Dringlichkeit im Sinne des Artikels 17 Absatz 7 und des Artikels 60 Absatz 6 der
-Verordnung (EWG) Nr. 574/72 (ABl. L 143 vom 8.6.1999, S. 11).
-
-4.57.
-
-399 D 0371: Beschluss Nr. 172 vom 9. Dezember 1998 über die Muster der
-zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
-Nr. 574/72 des Rates erforderlichen Vordrucke (E 101) (ABl. L 143 vom
-8.6.1999, S. 13).
-
-4.58.
-
-300 D 0129 (01): Beschluss Nr. 173 vom 9. Dezember 1998 über die nach
-Einführung des Euro von den Mitgliedstaaten für die Erstattungen zwischen
-Trägern angenommenen gemeinsamen Verfahren (ABl. C 27 vom
-29.1.2000, S. 1).
-
-4.59.
-
-300 D 0141: Beschluss Nr. 174 vom 20. April 1999 über die Auslegung des
-Artikels 22 der Verordnung (EWG) Nr. 1408/71 (ABl. L 47 vom 19.2.2000,
-S. 30).
-
-4.60.
-
-300 D 0142: Beschluss Nr. 175 vom 23. Juni 1999 zur Auslegung des Begriffs ‹Sachleistungen› bei Krankheit und Mutterschaft nach Artikel 19 Absätze 1 und 2, Artikel 22, 22a, Artikel 22b, Artikel 25 Absätze 1, 3 und 4,
-Artikel 26, Artikel 28 Absatz 1, Artikel 28a, Artikel 29, Artikel 31, Artikel 34a und Artikel 34b der Verordnung (EWG) Nr. 1408/71 des Rates und
-zur Ermittlung der Erstattungsbeträge nach Artikel 93, 94 und 95 der Verordnung (EWG) Nr. 574/72 sowie die nach Artikel 102 Absatz 4 dieser Verordnung zu zahlenden Vorschüsse (ABl. L 47 vom 19.2.2000, S. 32).
 71
 
+48
+
+ABl. C 106 vom 24.4.2010, S. 1.
+ABl. C 106 vom 24.4.2010, S. 5.
+ABl. C 149 vom 8.6.2010, S. 3.
+ABl. C 106 vom 24.4.2010, S.9.
+ABl. C 106 vom 24.4.2010, S.11.
+ABl. C 106 vom 24.4.2010, S.13.
+
+Freizügigkeit. Abk. mit der EG
+
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+7.
 
-4.61.
+Beschluss Nr. H2 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200972 über die Arbeitsweise
+und Zusammensetzung des Fachausschusses für Datenverarbeitung der
+Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
 
-300 D 0582: Beschluss Nr. 176 vom 24. Juni 1999 betreffend die Erstattung
-der bei Aufenthalt in einem anderen Mitgliedstaat verauslagten Kosten durch
-den zuständigen Träger eines Mitgliedstaats nach dem in Artikel 34 Absatz 4
-der Verordnung (EWG) Nr. 574/72 angegebenen Verfahren 96/249/EG
-(ABl. L 243 vom 28.9.2000, S. 42).
+8.
 
-4.62.
+Beschluss Nr. H3 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 15. Oktober 200973 über den Bezugszeitpunkt für die Festlegung der Umrechnungskurse gemäss Artikel 90 der
+Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates.
 
-300 D 0748: Beschluss Nr. 177 vom 5. Oktober 1999 über die Muster der
-zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
-Nr. 574/72 des Rates erforderlichen Vordrucke (E 128 und E 128 B) (ABl.
-L 302 vom 1.12.2000, S. 65).
+9.
 
-4.63.
+Beschluss Nr. H4 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 22. Dezember 200974 über die Zusammensetzung und die Arbeitsweise des Rechnungsausschusses der Verwaltungskommission für die Koordinierung der Systeme der sozialen Sicherheit.
 
-300 D 0749: Beschluss Nr. 178 vom 9. Dezember 1999 über die Auslegung
-von Artikel 111 Absätze 1 und 2 der Verordnung (EWG) Nr. 574/72 (ABl.
-L 302 vom 1.12.2000, S. 71).
+10.
 
-4.64.
+Beschluss Nr. H5 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 18. März 201075 über die Zusammenarbeit zur Bekämpfung von Betrug und Fehlern im Rahmen der Verordnungen (EG) Nr. 883/2004 des Rates und (EG) Nr. 987/2009 des Europäischen
+Parlaments und des Rates zur Koordinierung der Systeme der sozialen Sicherheit.
 
-302 D 0154: Beschluss Nr. 179 vom 18. April 2000 über die Muster der zur
-Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
-Nr. 574/72 des Rates erforderlichen Vordrucke (E 111, E 111 B, E 113–
-E 118, E 125–E 127) (ABl. L 54 vom 25.2.2002, S. 1).
+11.
 
-4.65.
+Beschluss Nr. P1 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200976 zur Auslegung der Artikel 50 Absatz 4, 58 und 87 Absatz 5 der Verordnung (EG) Nr. 883/2004
+des Europäischen Parlaments und des Rates hinsichtlich der Feststellung von
+Leistungen bei Invalidität und Alter sowie Leistungen an Hinterbliebene.
 
-301 D 0070: Beschluss Nr. 180 vom 15. Februar 2000 über die Muster der
-zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG)
-Nr. 574/72 des Rates erforderlichen Vordrucke (E 211–E 212) (ABl. L 23
-vom 25.1.2001, S. 33).
+12.
 
-4.66.
+Beschluss Nr. S1 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200977 betreffend die europäische Krankenversicherungskarte.
 
-301 D 0891: Beschluss Nr. 181 vom 13. Dezember 2000 zur Auslegung des
-Artikels 14 Absatz 1, des Artikels 14a Absatz 1 und des Artikels 14b Absätze 1 und 2 der Verordnung (EWG) Nr. 1408/71 des Rates hinsichtlich der
-auf entsandte Arbeitnehmer sowie auf Selbstständige, die vorübergehend eine Tätigkeit in einem anderen als dem zuständigen Mitgliedstaat ausüben,
-anzuwendenden Rechtsvorschriften (ABl. L 329 vom 14.12.2001, S. 73).
+13.
 
-4.67.
+Beschluss Nr. S2 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200978 betreffend die technischen Merkmale der europäischen Krankenversicherungskarte.
 
-301 D 0655: Beschluss Nr. 182 vom 13. Dezember 2000 über die Festlegung eines gemeinsamen Rahmens für die Erfassung von Daten über die
-Bearbeitung von Rentenanträgen (ABl. L 230 vom 28.8.2001, S. 20).
+14.
 
-4.68.
-
-…
-
-4.69
-
-Beschluss Nr. 184 vom 10. Dezember 2001 über die Muster der zur Durchführung der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des
-Rates erforderlichen Vordrucke (E 201 bis E 207, E 210, E 213 und E 215)
-(ABl. L 304 vom 6.11.2002, S. 1)
-
-4.70
-
-Beschluss Nr. 185 vom 27. Juni 2002 zur Änderung des Beschlusses Nr. 153
-vom 7. Oktober 1993 (Vordruck E 108) und des Beschlusses Nr. 170 vom
-11. Juni 1998 (Aufstellung der in Artikel 94 Absatz 4 und Artikel 95 Absatz
-4 der Verordnung (EWG) Nr. 574/72 des Rates vom 21. März 1972 vorgesehenen Verzeichnisse) (ABl. L 55 vom 1.3.2003, S. 74)
-
-4.71
-
-Beschluss Nr. 186 vom 27. Juni 2002 über die Muster der zur Durchführung
-der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 101) (ABl. L 55, 1.3.2003, S. 80)
+Beschluss Nr. S3 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200979 zur Bestimmung der
+durch Artikel 19 Absatz 1 und Artikel 27 Absatz 1 der Verordnung (EG)
+Nr. 883/2004 des Europäischen Parlaments und des Rates sowie Artikel 25
+Buchstabe A Absatz 3 der Verordnung (EG) Nr. 987/2009 des Europäischen
+Parlaments und des Rates abgedeckten Leistungen.
 
 72
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-4.72
-
-Beschluss Nr. 187 vom 27. Juni 2002 über die Muster der zur Durchführung
-der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 111 und E 111B) (ABl. L 93 vom 10.4.2003,
-S. 40)
-
-4.73
-
-Beschluss Nr. 188 vom 10. Dezember 2002 über die Muster der zur Durchführung der Verordnungen (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 210 und E 211) (ABl. L 112 vom 6.5.2003, S. 12)
-
-4.74
-
-Beschluss Nr. 189 vom 18. Juni 2003 zur Ersetzung der zur Durchführung
-der Verordnungen (EWG) Nr. 1408/71 und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke für den Zugang zu Sachleistungen bei einem vorübergehenden Aufenthalt in einem anderen Mitgliedstaat als dem zuständigen Staat oder Wohnstaat durch die Europäische Krankenversicherungskarte
-(ABl. L 276 vom 27.10.2003, S. 1)
-
-4.75
-
-Beschluss Nr. 190 vom 18. Juni 2003 betreffend die technischen Merkmale
-der Europäischen Krankenversicherungskarte (ABl. L 276 vom 27.10.2003,
-S. 4)
-
-4.76
-
-Beschluss Nr. 191 vom 18. Juni 2003 betreffend die Ersetzung der Vordrucke E 111 und E 111 B durch die Europäische Krankenversicherungskarte
-(ABl. L 276 vom 27.10.2003, S. 19)
-
-4.77
-
-Beschluss Nr. 192 vom 29. Oktober 2003 über die Durchführung des Artikels 50 Absatz 1 Buchstabe b der Verordnung (EWG) Nr. 574/72 des Rates
-(ABl. L 104 vom 8.4.2004, S. 114)
-«Abschnitt 2 (Freizügigkeit – Soziale Sicherheit) der Verordnung (EG)
-Nr. 1791/2006 des Rates vom 20. November 2006 zur Anpassung einiger
-Verordnungen, Beschlüsse und Entscheidungen in den Bereichen freier Warenverkehr, Freizügigkeit, Gesellschaftsrecht, Wettbewerbspolitik, Landwirtschaft (einschliesslich des Veterinär- und Pflanzenschutzrechts), Verkehrspolitik, Steuerwesen, Statistik, Energie, Umwelt, Zusammenarbeit in
-den Bereichen Justiz und Inneres, Zollunion, Aussenbeziehungen, Gemeinsame Aussen- und Sicherheitspolitik und Organe anlässlich des Beitritts
-Bulgariens und Rumäniens, sofern die Bestimmungen Rechtsakte der Gemeinschaft betreffen, die in Anhang II dieses Abkommens genannt sind.»
-Der Beschluss gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-Ziffer 2.4 wird wie folgt ergänzt:
-Schweiz
-Schweizerische Ausgleichskasse, Genf – Caisse suisse de compensation,
-Genève – Cassa svizzera di compensazione, Ginevra.
-
-4.78
-
-Beschluss Nr. 193 vom 29. Oktober 2003 über die Bearbeitung von Rentenanträgen (ABl. L 104 vom 8.4.2004, S. 123)
-
-4.79
-
-Beschluss Nr. 194 vom 17. Dezember 2003 zur einheitlichen Anwendung
-von Artikel 22 Absatz 1 Buchstabe a Ziffer i der Verordnung (EWG)
-Nr. 1408/71 im Aufenthaltsmitgliedstaat (ABl. L 104 vom 8.4.2004, S. 127)
 73
+74
+75
+76
+77
+78
+79
+
+ABl. C 106 vom 24.4.2010, S.17.
+ABl. C 106 vom 24.4.2010, S.56.
+ABl. C 107 vom 27.4.2010, S.3.
+ABl. C 149 vom 8.6.2010, S. 5.
+ABl. C 106 vom 24.4.2010, S.21.
+ABl. C 106 vom 24.4.2010, S.23.
+ABl. C 106 vom 24.4.2010, S.26.
+ABl. C 106 vom 24.4.2010, S.40.
+
+49
 
 0.142.112.681
 
 Freundschaft. Niederlassung und Aufenthalt
 
-4.80
+15.
 
-Beschluss Nr. 195 vom 23. März 2004 über die einheitliche Anwendung von
-Artikel 22 Absatz 1 Buchstabe a Ziffer i der Verordnung (EWG)
-Nr. 1408/71 im Zusammenhang mit Sachleistungen bei Schwangerschaft
-und Entbindung (ABl. L 160 vom 30.4.2004, S. 134)
+Beschluss Nr. S4 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 2. Oktober 200980 über Erstattungsverfahren zur Durchführung der Artikel 35 und 41 der Verordnung (EG)
+Nr. 883/2004 des Europäischen Parlaments und des Rates.
 
-4.81
+16.
 
-Beschluss Nr. 196 vom 23. März 2004 in Anwendung von Artikel 22 Absatz
-1a der Verordnung (EWG) Nr. 1408/71 (ABl. L 160 vom 30.4.2004, S. 135)
+Beschluss Nr. S5 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 2. Oktober 200981 zur Auslegung des
+in Artikel 1 Buchstabe va der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates definierten Begriffs «Sachleistungen» bei
+Krankheit und Mutterschaft gemäss den Artikeln 17, 19, 20, 22, 24 Absatz 1,
+25, 26, 27 Absätze 1, 3, 4 und 5, 28, 34 und 36 Absätze 1 und 2 der Verordnung (EG) Nr. 883/2004 sowie zur Berechnung der Erstattungsbeträge nach
+den Artikeln 62, 63 und 64 der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des Rates.
 
-4.82
+17.
 
-Beschluss Nr. 197 vom 23. März 2004 zu den Übergangszeiten für die
-Einführung der Europäischen Krankenversicherungskarte gemäß Artikel 5
-des Beschlusses Nr. 191 (ABl. L 343 vom 19.11.2004, S. 28)
+Beschluss Nr. S6 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 22. Dezember 200982 über die Eintragung im Wohnmitgliedstaat gemäss Artikel 24 der Verordnung (EG)
+Nr. 987/2009 und die Erstellung der in Artikel 64 Absatz 4 der Verordnung
+(EG) Nr. 987/2009 vorgesehenen Verzeichnisse.
 
-4.83
+18.
 
-Beschluss Nr. 198 vom 23. März 2004 über den Ersatz und die Aufhebung
-der Muster der zur Durchführung der Verordnungen (EWG) Nr. 1408/71
-und (EWG) Nr. 574/72 des Rates erforderlichen Vordrucke (E 110, E 111, E
-111 B, E 113, E 114, E 119, E 128 und E 128 B) (ABl. L 259 vom 5.8.2004,
-S. 1)
+Beschluss Nr. S7 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 22. Dezember 200983 betreffend den
+Übergang von den Verordnungen (EWG) Nrn. 1408/71 und 574/72 zu den
+Verordnungen (EG) Nrn. 883/2004 und 987/2009 sowie die Anwendung der
+Erstattungsverfahren.
 
-Abschnitt C:
-Rechtsakte, die die Vertragsparteien zur Kenntnis nehmen
-Die Vertragsparteien nehmen den Inhalt der folgenden Rechtsakte zur Kenntnis:
-5.1
+19.
 
-Empfehlung Nr. 14 vom 23. Januar 1975 über die Ausgabe des Formblatts
-E 111 an entsandte Arbeitnehmer (angenommen von der Verwaltungskommission auf ihrer 139. Tagung am 23. Januar 1975).
+Beschluss Nr. U1 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200984 zu Artikel 54 Absatz 3
+der Verordnung (EG) Nr. 987/2009 des Europäischen Parlaments und des
+Rates hinsichtlich der Familienzuschläge zu Leistungen bei Arbeitslosigkeit.
 
-5.2
+20.
 
-Empfehlung Nr. 15 vom 19. Dezember 1980 über die Festlegung der Ausgabesprache der Formblätter für die Anwendung der Verordnungen (EWG)
-Nr. 1408/71 und (EWG) Nr. 574/72 des Rates (angenommen von der Verwaltungskommission auf ihrer 176. Tagung am 19. Dezember 1980).
+Beschluss Nr. U2 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200985 zum Geltungsbereich
+des Artikels 65 Absatz 2 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates über den Anspruch auf Leistungen wegen
+Arbeitslosigkeit bei anderen Vollarbeitslosen als Grenzgängern, die während
+ihrer letzten Beschäftigung oder selbstständigen Erwerbstätigkeit im Gebiet
+eines anderen als des zuständigen Mitgliedstaats gewohnt haben.
 
-5.3
+80
+81
+82
+83
+84
+85
 
-385 Y 0016: Empfehlung Nr. 16 vom 12. Dezember 1984 zum Abschluss
-von Vereinbarungen auf Grund des Artikels 17 der Verordnung (EWG)
-Nr. 1408/71 des Rates (ABl. C 273 vom 24.10.1985, S. 3).
+50
 
-5.4
-
-385 Y 0017: Empfehlung Nr. 17 vom 12. Dezember 1984 bezüglich der
-statistischen Angaben, die alljährlich für die Berichte der Verwaltungskommission zur Verfügung gestellt werden sollen (ABl. C 273 vom 24.10.1985,
-S. 3).
-
-5.5
-
-386 Y 0028: Empfehlung Nr. 18 vom 28. Februar 1986 über die Rechtsvorschriften für Arbeitslose, die in einem anderen Mitgliedstaat als dem Wohnland eine Teilzeitbeschäftigung ausüben (ABl. C 284 vom 11.11.1986, S. 4).
-
-5.6
-
-392 Y 19: Empfehlung Nr. 19 vom 24. November 1992 über die Verbesserung der Zusammenarbeit zwischen den Mitgliedstaaten bei der Durchführung der Gemeinschaftsregelung (ABl. C 199 vom 23.7.1993, S. 11).
-
-5.7
-
-396 Y 592: Empfehlung Nr. 20 vom 31. Mai 1996 zur Verbesserung bei der
-Einreichung und Bereinigung gegenseitiger Forderungen (ABl. L 259 vom
-12.10.1996, S. 19).
-
-74
+ABl. C 106 vom 24.4.2010, S.52.
+ABl. C 106 vom 24.4.2010, S.54.
+ABl. C 107 vom 27.4.2010, S.6.
+ABl. C 107 vom 27.4.2010, S.8.
+ABl. C 106 vom 24.4.2010, S.42.
+ABl. C 106 vom 24.4.2010, S.43.
 
 Freizügigkeit. Abk. mit der EG
 
-0.142.112.681
-
-5.8
-
-397 Y 0304(01): Empfehlung Nr. 21 vom 28. November 1996 zur Anwendung von Artikel 69 Absatz 1 Buchstabe a der Verordnung (EWG)
-Nr. 1408/71 auf Arbeitslose, die ihren in einem anderen Mitgliedstaat als
-dem zuständigen Staat beschäftigten Ehepartner begleiten (ABl. C 67 vom
-4.3.1997, S. 3).
-
-5.9
-
-380 Y 0609(03): Aktualisierung der Erklärungen der Mitgliedstaaten zu
-Artikel 5 der Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971
-zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
-deren Familien, die innerhalb der Gemeinschaft zu- und abwandern (ABl.
-C 139 vom 9.6.1980, S. 1).
-
-6.0
-
-381 Y 0613(01): Erklärungen Griechenlands zu Artikel 5 der Verordnung
-(EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und deren Familien, die innerhalb der Gemeinschaft zu- und abwandern (ABl. C 143 vom 13.6.1981,
-S. 1).
-
-6.1
-
-386 Y 0338(01): Aktualisierung der Erklärungen der Mitgliedstaaten zu
-Artikel 5 der Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971
-zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
-deren Familien, die innerhalb der Gemeinschaft zu- und abwandern (ABl.
-C 338 vom 31.12.1986, S. 1).
-
-6.2
-
-C/107/87/S. 1: Erklärungen der Mitgliedstaaten zu Artikel 5 der Verordnung
-(EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern
-(ABl. C 107 vom 22.4.1987, S. 1).
-
-6.3
-
-C/323/80/S. 1: Notifizierungen seitens der Regierungen der Bundesrepublik
-Deutschland und des Grossherzogtums Luxemburg an den Rat betreffend
-den Abschluss eines Abkommens zwischen diesen beiden Regierungen über
-verschiedene Fragen der sozialen Sicherheit gemäss Artikel 8 Absatz 2 und
-Artikel 96 der Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971
-zur Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer und
-deren Familien, die innerhalb der Gemeinschaft zu- und abwandern (ABl.
-C 323 vom 11.12.1980, S. 1).
-
-6.4
-
-L/90/87/S. 39: Erklärung der Französischen Republik nach Artikel 1 Buchstabe j der Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971
-über die Anwendung der Systeme der sozialen Sicherheit auf Arbeitnehmer
-und Selbstständige sowie deren Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern (ABl. L 90 vom 2.4.1987, S. 39).
-
-6.5
-
-Empfehlung Nr. 23 vom 29. Oktober 2003 über die Bearbeitung von Rentenanträgen (ABl. L 104 vom 8.4.2004, S. 125).
-
-75
+21.
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
+Beschluss Nr. U3 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200986 zur Bedeutung des
+Begriffs «Kurzarbeit» im Hinblick auf die in Artikel 65 Absatz 1 der Verordnung (EG) Nr. 883/2004 des Europäischen Parlaments und des Rates genannten Personen.
+
+Abschnitt C
+Rechtsakte, die die Vertragsparteien zur Kenntnis nehmen
+1.
+
+Empfehlung Nr. U1 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200987 über die Rechtsvorschriften, die auf Arbeitslose anzuwenden sind, die in einem anderen Mitgliedstaat als dem Wohnstaat eine Teilzeittätigkeit ausüben.
+
+2.
+
+Empfehlung Nr. U2 der Verwaltungskommission für die Koordinierung der
+Systeme der sozialen Sicherheit vom 12. Juni 200988 zur Anwendung des
+Artikels 64 Absatz 1 Buchstabe a der Verordnung (EG) Nr. 883/2004 des
+Europäischen Parlaments und des Rates auf Arbeitslose, die ihren Ehepartner oder Partner begleiten, der in einem anderen Mitgliedstaat als dem zuständigen Staat eine Erwerbstätigkeit ausübt.
 
 Protokoll
-zu Anhang II des Abkommens über die Freizügigkeit
-Arbeitslosenversicherung
-1.84
+zu Anhang II des Abkommens
+I. Arbeitslosenversicherung
+Die folgenden Regelungen gelten für Arbeitnehmer, die Staatsangehörige der
+Tschechischen Republik, der Republik Estland, der Republik Lettland, der Republik
+Litauen, der Republik Ungarn, der Republik Polen, der Republik Slowenien und der
+Slowakischen Republik sind, bis 30. April 2011 und für Arbeitnehmer, die Staatsangehörige der Republik Bulgarien und Rumäniens sind, bis 31. Mai 2016.
+1.
 
 Betreffend die Arbeitslosenversicherung der Arbeitnehmer mit einer Aufenthaltserlaubnis mit einer Gültigkeitsdauer von weniger als einem Jahr gilt
 folgende Regelung:
@@ -3880,102 +2544,90 @@ folgende Regelung:
 1.1
 
 Nur die Arbeitnehmer, die während des vom schweizerischen Bundesgesetz
-über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG)85 vorgesehenen Mindestzeitraums86 in der Schweiz Beiträge
+über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (AVIG) vorgesehenen Mindestzeitraums89 in der Schweiz Beiträge
 entrichtet haben und auch die übrigen Voraussetzungen für den Anspruch
 auf Arbeitslosenentschädigung erfüllen, haben gemäss den gesetzlichen
 Vorschriften Anspruch auf die Leistungen der Arbeitslosenversicherung.
 
-1.2
-
-Ein Teil aller eingenommenen Beiträge für die Arbeitnehmer, die während
-eines zu kurzen Zeitraums Beiträge entrichtet haben, um gemäss Nummer
-1.1 Anspruch auf Arbeitslosenentschädigung in der Schweiz zu haben, wird
-ihren Heimatstaaten gemäss dem unter Nummer 1.3 vorgesehenen Verfahren
-als Beitrag zu den Kosten für die Leistungen erstattet, die diese Arbeitnehmer bei Vollarbeitslosigkeit erhalten; somit haben diese Arbeitnehmer bei
-Vollarbeitslosigkeit in der Schweiz keinen Anspruch auf Leistungen der Arbeitslosenversicherung. Dagegen haben sie Anspruch auf Schlechtwetterentschädigung und auf Entschädigung bei Zahlungsunfähigkeit des Arbeitgebers. Die Leistungen bei Vollarbeitslosigkeit übernimmt der Heimatstaat
-unter der Voraussetzung, dass sich die betreffenden Arbeitnehmer dort den
-Arbeitsämtern zur Verfügung stellen. Die in der Schweiz zurückgelegten
-Versicherungszeiten werden dabei so angerechnet, als ob sie im Herkunftsland zurückgelegt worden wären.
-
-1.3
-
-Der Teil der für die Arbeitnehmer gemäss Nummer 1.2 eingenommenen
-Beiträge wird jedes Jahr gemäss den nachfolgenden Bestimmungen erstattet.
-a) Der Gesamtbetrag der Beiträge dieser Arbeitnehmer wird für jedes
-Land anhand der Anzahl der pro Jahr beschäftigten Arbeitnehmer und
-der für jeden Arbeitnehmer durchschnittlich entrichteten jährlichen Beiträge (Beiträge der Arbeitgeber und der Arbeitnehmer) berechnet.
-
-84
-
-85
 86
-
-76
-
-Diese Regelung gilt für Arbeitnehmer, die Staatsangehörige der Republik Bulgariens oder
-Rumäniens sind, bis Ende des siebten Jahres nach Inkrafttreten des Prot. vom 27. Mai
-2008 am 1. Juni 2009.
-SR 837.0
-Derzeit 6 Monate, 12 Monate bei wiederholter Arbeitslosigkeit
-
-Freizügigkeit. Abk. mit der EG
-
-b)
-
-c)
-
-0.142.112.681
-
-Von dem so errechneten Betrag wird der Teil, der dem Prozentsatz der
-Arbeitslosenentschädigung verglichen mit allen übrigen unter Nummer
-1.2 genannten Entschädigungen entspricht, den Heimatstaaten der Arbeitnehmer erstattet, während die Schweiz für spätere Leistungen eine
-Rücklage einbehält87.
-Die Schweiz übermittelt jedes Jahr eine Abrechnung der erstatteten
-Beiträge. Auf Anfrage gibt sie den Heimatstaaten die Berechnungsgrundlagen sowie den Betrag der Erstattungen bekannt. Die Heimatstaaten teilen der Schweiz jährlich die Zahl der Empfänger von Arbeitslosenleistungen gemäss Nummer 1.2 mit.
-
-2.
-
-Die in den jeweiligen bilateralen Abkommen geregelte Erstattung der von
-den Grenzgängern an die schweizerische Arbeitslosenversicherung entrichteten Beiträge findet weiterhin Anwendung.
-
-3.
-
-Die unter den Nummern 1 und 2 vorgesehene Regelung gilt für die Dauer
-von sieben Jahren ab Inkrafttreten dieses Abkommens. Ergeben sich am Ende des Zeitraums von sieben Jahren für einen Mitgliedstaat wegen der Beendigung der Rückerstattungsregelung oder für die Schweiz wegen der Zusammenrechnung Schwierigkeiten, so kann der Gemischte Ausschuss von
-einer der Vertragsparteien damit befasst werden.
-
-Hilflosenentschädigung
-Die Hilflosenentschädigungen des Bundesgesetzes über die Alters- und Hinterlassenenversicherung sowie des Bundesgesetzes über die Invalidenversicherung werden
-mit Beschluss des Gemischten Ausschusses in den Anhang II zum Abkommen über
-die Freizügigkeit, Anhang IIa zur Verordnung (EWG) Nr. 1408/71, aufgenommen,
-sobald eine Änderung dieser Gesetze in Kraft tritt, wonach diese Leistungen ausschliesslich durch die öffentliche Hand finanziert werden.
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-Ungeachtet des Artikels 10 Absatz 2 der Verordnung (EWG) Nr. 1408/71 wird die
-Austrittsleistung nach dem schweizerischen Bundesgesetz über die Freizügigkeit in
-der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge vom 17. Dezember
-199388 auf Antrag einem Arbeitnehmer oder Selbstständigen, der beabsichtigt, die
-Schweiz endgültig zu verlassen, und der den schweizerischen Rechtsvorschriften
-nach den Bestimmungen des Titels II der Verordnung nicht mehr unterworfen ist,
-ausgezahlt, sofern er die Schweiz innerhalb von fünf Jahren nach Inkrafttreten dieses
-Abkommens verlässt.
-
 87
-
 88
+89
 
-Erstattete Leistungen für die Arbeitnehmer, die ihren Anspruch auf Leistungen der
-Arbeitslosenversicherung in der Schweiz geltend machen werden, nachdem sie – während
-mehrerer Aufenthalte – innerhalb eines Zeitraums von zwei Jahren mindestens sechs
-Monate lang Beiträge gezahlt haben.
-SR 831.42
+ABl. C 106 vom 24.4.2010, S.45.
+ABl. C 106 vom 24.4.2010, S.49.
+ABl. C 106 vom 24.4.2010, S.51.
+Derzeit 12 Monate.
 
-77
+51
 
 0.142.112.681
 
 Freundschaft. Niederlassung und Aufenthalt
 
-Anhang III89
+1.2
+
+Ein Teil aller eingenommenen Beiträge für die Arbeitnehmer, die während
+eines zu kurzen Zeitraums Beiträge entrichtet haben, um gemäss Nummer 1.1 Anspruch auf Arbeitslosenentschädigung in der Schweiz zu haben,
+wird ihren Heimatstaaten gemäss dem unter Nummer 1.3 vorgesehenen Verfahren als Beitrag zu den Kosten für die Leistungen erstattet, die diese Arbeitnehmer bei Vollarbeitslosigkeit erhalten; somit haben diese Arbeitnehmer bei Vollarbeitslosigkeit in der Schweiz keinen Anspruch auf Leistungen
+der Arbeitslosenversicherung. Dagegen haben sie Anspruch auf Schlechtwetterentschädigung und auf Entschädigung bei Zahlungsunfähigkeit des
+Arbeitgebers. Die Leistungen bei Vollarbeitslosigkeit übernimmt der Heimatstaat unter der Voraussetzung, dass sich die betreffenden Arbeitnehmer
+dort den Arbeitsämtern zur Verfügung stellen. Die in der Schweiz zurückgelegten Versicherungszeiten werden dabei so angerechnet, als ob sie im Herkunftsland zurückgelegt worden wären.
+
+1.3
+
+Der Teil der für die Arbeitnehmer gemäss Nummer 1.2 eingenommenen
+Beiträge wird jedes Jahr gemäss den nachfolgenden Bestimmungen erstattet:
+a) Der Gesamtbetrag der Beiträge dieser Arbeitnehmer wird für jedes
+Land anhand der Anzahl der pro Jahr beschäftigten Arbeitnehmer und
+der für jeden Arbeitnehmer durchschnittlich entrichteten jährlichen Beiträge (Beiträge der Arbeitgeber und der Arbeitnehmer) berechnet.
+b) Von dem so errechneten Betrag wird der Teil, der dem Prozentsatz der
+Arbeitslosenentschädigung verglichen mit allen übrigen unter Nummer 1.2 genannten Entschädigungen entspricht, den Heimatstaaten der
+Arbeitnehmer erstattet, während die Schweiz für spätere Leistungen eine Rücklage einbehält90.
+c) Die Schweiz übermittelt jedes Jahr eine Abrechnung der erstatteten
+Beiträge. Auf Anfrage gibt sie den Heimatstaaten die Berechnungsgrundlagen sowie den Betrag der Erstattungen bekannt. Die Heimatstaaten teilen der Schweiz jährlich die Zahl der Empfänger von Arbeitslosenleistungen gemäss Nummer 1.2 mit.
+
+2.
+
+Ergeben sich für einen unter diese Regelung fallenden Mitgliedstaat wegen
+der Beendigung der Rückerstattungsregelung oder für die Schweiz wegen
+der Zusammenrechnung Schwierigkeiten, so kann der Gemischte Ausschuss
+von einer der Vertragsparteien damit befasst werden.
+
+90
+
+Erstattete Leistungen für die Arbeitnehmer, die ihren Anspruch auf Leistungen der
+Arbeitslosenversicherung in der Schweiz geltend machen werden, nachdem sie – während
+mehrerer Aufenthalte – innerhalb eines Zeitraums von zwei Jahren mindestens 12 Monate
+lang Beiträge gezahlt haben.
+
+52
+
+Freizügigkeit. Abk. mit der EG
+
+0.142.112.681
+
+II. Hilflosenentschädigung
+Die Hilflosenentschädigungen im Rahmen des Bundesgesetzes vom 19. Juni 1959
+über die Invalidenversicherung und des Bundesgesetzes vom 20. Dezember 1946
+über die Alters- und Hinterlassenenversicherung in der geänderten Fassung vom
+8. Oktober 1999 werden nur dann gewährt, wenn die betreffende Person in der
+Schweiz wohnt.
+III. Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+Ungeachtet des Artikels 10 Absatz 2 der Verordnung (EWG) Nr. 1408/71 wird die
+Austrittsleistung nach dem schweizerischen Bundesgesetz vom 17. Dezember 1993
+über die Freizügigkeit in der beruflichen Alters-, Hinterlassenen- und Invalidenvorsorge auf Antrag einem Arbeitnehmer oder Selbständigen, der beabsichtigt, die
+Schweiz endgültig zu verlassen, und der den schweizerischen Rechtsvorschriften
+nach den Bestimmungen des Titels II der Verordnung nicht mehr unterworfen ist,
+ausgezahlt, sofern diese Person die Schweiz innerhalb von fünf Jahren nach Inkrafttreten dieses Abkommens verlässt.
+
+53
+
+0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
+
+Anhang III91
 
 Gegenseitige Anerkennung von Berufsqualifikationen
 (Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise)
@@ -4006,9 +2658,9 @@ Berufsqualifikationen (ABl. L 320 vom 6.12.2007, S. 3),
 Änderung des Anhangs II der Richtlinie 2005/36/EG des Europäischen
 Parlaments und des Rates über die Anerkennung von Berufsqualifikationen (ABl. L 205 vom 1.8.2008, S. 10),
 
-89
+91
 
-78
+54
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses
 EU-Schweiz vom 30. Sept. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4859). Die Schweiz
@@ -4074,14 +2726,14 @@ Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V)
 Berichtigung der Richtlinie 2005/36/EG des Europäischen Parlaments
 und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 271 vom 16.10.2007, S. 18),
 
-79
+55
 
 0.142.112.681
 –
 
 b.
 
-80
+56
 
 Freundschaft. Niederlassung und Aufenthalt
 
@@ -4153,7 +2805,7 @@ Fachausweises, diesen Beruf als Selbständiger oder abhängig Beschäftigter aus
 – diplomierter Orthopädie-Schuhmachermeister, Bottier-orthopédiste
 diplômé, calzolaio ortopedico diplomato
 Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
-zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie vier Jahren Lehrausbildung oder Be81
+zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie vier Jahren Lehrausbildung oder Be57
 
 0.142.112.681
 
@@ -4195,7 +2847,7 @@ Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 15 Jah
 zum Teil im Unternehmen und zum Teil an einer berufsbildenden Einrichtung absolviert wird, bzw. eine vierjährige Berufserfahrung sowie
 eine zweijährige Lehrausbildung und eine Berufsprüfung. Das Bestehen
 
-82
+58
 
 0.142.112.681
 
@@ -4300,7 +2952,7 @@ Schweiz
 Anästhesiologie
 Anesthésiologie
 Anestesiologia
-83
+59
 
 0.142.112.681
 
@@ -4354,7 +3006,7 @@ Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
 Schweiz
 
-84
+60
 
 Oto-Rhino-Laryngologie
 Oto-rhino-laryngologie
@@ -4416,7 +3068,7 @@ Neurologie
 Neurologie
 Neurologia
 
-85
+61
 
 0.142.112.681
 
@@ -4470,7 +3122,7 @@ Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
 
 Schweiz
 
-86
+62
 
 Kinderchirurgie
 Chirurgie pédiatrique
@@ -4532,7 +3184,7 @@ Physikalische Medizin und Rehabilitation
 Médecine physique et réadaptation
 Medicina fisica e riabilitazione
 
-87
+63
 
 0.142.112.681
 
@@ -4586,7 +3238,7 @@ Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
 Schweiz
 
-88
+64
 
 Prävention und Gesundheitswesen
 Prévention et santé publique
@@ -4642,7 +3294,7 @@ Chirurgie orale et maxillo-faciale
 Chirurgia oro-maxillo-facciale
 »
 
-89
+65
 
 0.142.112.681
 h.
@@ -4755,7 +3407,7 @@ infermiere
 
 »
 
-90
+66
 
 0.142.112.681
 
@@ -4851,7 +3503,7 @@ Dipartimento federale
 dell’interno e Società Svizzera
 di Odontologia e Stomatologia
 
-91
+67
 
 0.142.112.681
 
@@ -4974,7 +3626,7 @@ Sage-femme
 Levatrice
 
 »
-92
+68
 
 0.142.112.681
 
@@ -5098,7 +3750,7 @@ in Architektur
 
 Fachhochschule Zentralschweiz (FHZ)
 
-93
+69
 
 0.142.112.681
 
@@ -5193,7 +3845,7 @@ geändert durch:
 – 1 79 H: Akte über die Bedingungen des Beitritts der Republik Griechenland und die Anpassungen der Verträge (ABl. L 291 vom
 19.11.1979, S. 91),
 
-94
+70
 
 Freizügigkeit. Abk. mit der EG
 
@@ -5245,7 +3897,7 @@ Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik 
 – Richtlinie 2006/100/EG des Rates vom 20. November 2006 zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des
 Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
 S. 141).
-95
+71
 
 0.142.112.681
 
@@ -5295,7 +3947,7 @@ Verwirklichung der Niederlassungsfreiheit und des freien Dienstleistungsverkehrs
 Handels mit und der Verteilung von Giftstoffen (ABl. L 307 vom
 18.11.1974, S. 5),
 
-96
+72
 
 Freizügigkeit. Abk. mit der EG
 
@@ -5345,7 +3997,7 @@ Die Richtlinie 86/653/EWG gilt für die Zwecke dieses Abkommens mit folgenden An
 Artikel 22 findet keine Anwendung. Der Schweizer Koordinator, der gemäss
 Artikel 56 der Richtlinie 2005/36/EG von der Schweiz benannt wird, unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss über die
 Rechtsvorschriften, die auf der Grundlage der Richtlinie 86/653/EWG angenommen wurden.
-97
+73
 
 0.142.112.681
 
@@ -5356,7 +4008,7 @@ Rechtsakte, die die Vertragsparteien zur Kenntnis nehmen
 Die Vertragsparteien nehmen folgenden Rechtsakt zur Kenntnis:
 7.
 
-98
+74
 
 389 X 0601: Empfehlung 89/601/EWG der Kommission vom 8. November
 1989 über die Ausbildung des Gesundheitspersonals in Krebsfragen (ABl.
@@ -5365,6 +4017,22 @@ L 346 vom 27.11.1989, S. 1).
 Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
+
+Protokoll über Zweitwohnungen in Dänemark
+Die Vertragsparteien kommen überein, das Protokoll Nr. 1 des Vertrags zur Gründung der Europäischen Gemeinschaft betreffend den Erwerb von Immobilien in
+Dänemark auch auf dieses Abkommen betreffend den Erwerb von Zweitwohnungen
+in Dänemark durch schweizerische Staatsangehörige anzuwenden.
+
+Protokoll über die Ålandinseln
+Die Vertragsparteien kommen überein, das Protokoll Nr. 2 der Akte über den Beitritt
+Finnlands zur Europäischen Union über die Ålandinseln auch auf dieses Abkommen
+anzuwenden.
+
+75
+
+0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
 
 Schlussakte
 
@@ -5397,11 +4065,11 @@ Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 (Es folgen die Unterschriften)
 
-99
+76
+
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
 
 Gemeinsame Erklärung über eine allgemeine Liberalisierung
 der Dienstleistungen
@@ -5424,7 +4092,7 @@ Gemeinsame Erklärung über künftige zusätzliche Verhandlungen
 Die Europäische Gemeinschaft und die Schweizerische Eidgenossenschaft erklären,
 dass sie beabsichtigen, Verhandlungen aufzunehmen im Hinblick auf den Abschluss
 von Abkommen in Bereichen von gemeinsamem Interesse wie der Aktualisierung
-des Protokolls 290 des Freihandelsabkommens von 1972 und der Beteiligung der
+des Protokolls 292 des Freihandelsabkommens von 1972 und der Beteiligung der
 Schweiz an bestimmten Gemeinschaftsprogrammen in den Bereichen Bildung,
 Jugend, Medien, Statistik und Umwelt. Diese Verhandlungen sollten bald nach
 Abschluss der derzeitigen bilateralen Verhandlungen vorbereitet werden.
@@ -5433,15 +4101,15 @@ Erklärung der Schweiz über die Verlängerung des Abkommens
 Die Schweiz erklärt, dass sie nach ihren geltenden innerstaatlichen Verfahren im
 siebten Jahr der Anwendung des Abkommens ihren Standpunkt zu dessen Verlängerung festlegen wird.
 
-90
-
-100
+92
 
 SR 0.632.401.2
 
-Freizügigkeit. Abk. mit der EG
+77
 
 0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
 
 Erklärung der Schweiz zur Migrations- und Asylpolitik
 Die Schweiz bekräftigt ihren Willen zur Intensivierung der Zusammenarbeit mit der
@@ -5484,17 +4152,23 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 
-101
+78
+
+Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
-Freundschaft. Niederlassung und Aufenthalt
-
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des Artikels 100
-EWR-Abkommen91 konsultieren.
+EWR-Abkommen93 konsultieren.
 
-91
-
-102
+93
 
 BBl 1992 IV 668
+
+79
+
+0.142.112.681
+
+80
+
+Freundschaft. Niederlassung und Aufenthalt
