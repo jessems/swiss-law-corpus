@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Loi du 20 mars 2009 sur le Tribunal fédéral des brevets (LTFB)"
 short: "LTFB"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120101-fr-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Tribunal fédéral des brevets
 173.41
 
 (LTFB)
-du 20 mars 2009 (Etat le 1er janvier 2012)
+du 20 mars 2009 (Etat le 1er avril 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art.191a, al. 3, de la Constitution1,
@@ -86,6 +86,18 @@ tâches administratives; il lui facture ces prestations au prix de revient.
 2 Le personnel qui accomplit des tâches administratives pour le compte du Tribunal
 fédéral des brevets est subordonné à la direction de celui-ci.
 
+Art. 5a3
+
+Protection des données lors de l’utilisation
+de l’infrastructure électronique
+
+1 Les art. 57i à 57q de la loi du 21 mars 1997 sur l’organisation du gouvernement et
+
+de l’administration4 s’appliquent par analogie à l’utilisation de l’infrastructure
+électronique du Tribunal administratif fédéral par le Tribunal fédéral des brevets
+dans le cadre de son activité administrative.
+2 Le Tribunal fédéral des brevets édicte les dispositions d’exécution.
+
 Art. 6
 
 Lieu d’audience et lieu de service
@@ -116,7 +128,23 @@ et de juges ayant une formation technique. Les juges doivent disposer de connais
 
 bre suffisant de juges suppléants. La majorité des juges suppléants doivent avoir une
 formation technique.
+
+3
+
+4
+
+2
+
+Introduit par le ch. II 4 de la LF du 1er oct. 2010 (Protection des données lors de
+l’utilisation de l’infrastructure électronique), en vigueur depuis le 1er avril 2012
+(RO 2012 941; FF 2009 7693).
+RS 172.010
+
+Loi sur le Tribunal fédéral des brevets
+
 Art. 9
+
+173.41
 
 Election
 
@@ -128,14 +156,7 @@ Election
 4 L’IPI, les organisations spécialisées et les milieux intéressés actifs dans le domaine
 
 des brevets peuvent être consultés lors de la préparation de l’élection.
-
-2
-
-Loi sur le Tribunal fédéral des brevets
-
 Art. 10
-
-173.41
 
 Incompatibilité à raison de la fonction
 
@@ -186,6 +207,13 @@ les alliés en ligne directe et, jusqu’au troisième degré inclus, en ligne c
 2 La réglementation prévue à l’al. 1, let. d, s’applique par analogie aux personnes qui
 
 font durablement ménage commun.
+
+3
+
+173.41
+
+Autorités judiciaires fédérales
+
 Art. 13
 
 Période de fonction
@@ -193,20 +221,10 @@ Période de fonction
 1 La période de fonction des juges est de six ans. Les juges peuvent être réélus.
 2 Lorsque les juges atteignent l’âge ordinaire de la retraite selon les dispositions de
 
-la loi du 24 mars 2000 sur le personnel de la Confédération3, leur période de fonction s’achève à la fin de l’année civile. S’ils sont saisis d’une procédure pendante à
+la loi du 24 mars 2000 sur le personnel de la Confédération5, leur période de fonction s’achève à la fin de l’année civile. S’ils sont saisis d’une procédure pendante à
 cette date, ils peuvent, en accord avec la direction du tribunal, être chargés de la
 clore.
 3 Les sièges vacants sont repourvus pour le reste de la période.
-
-3
-
-RS 172.220.1
-
-3
-
-173.41
-
-Autorités judiciaires fédérales
 
 Art. 14
 
@@ -232,7 +250,7 @@ leurs devoirs.
 2 Ils prêtent serment devant la cour plénière.
 3 Le serment peut être remplacé par une promesse solennelle.
 
-Art. 164
+Art. 166
 Art. 17
 
 Rapports de travail et traitement
@@ -254,6 +272,20 @@ juges ordinaires.
 
 dans ses fonctions.
 3 Il doit avoir une formation juridique.
+
+5
+6
+
+4
+
+RS 172.220.1
+Abrogé par le ch. 5 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à
+lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+
+Loi sur le Tribunal fédéral des brevets
+
+173.41
+
 4 Il préside la Cour plénière et représente le tribunal.
 5 La suppléance est assurée par le vice-président.
 
@@ -267,19 +299,7 @@ dique et les autres membres de la direction du tribunal parmi les juges qui la c
 2 La Cour plénière ne peut siéger ou décider par voie de circulation qu’avec la
 
 participation de deux tiers des juges au moins.
-
-4
-
-4
-
-Abrogé par le ch. 5 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à
-lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
-
-Loi sur le Tribunal fédéral des brevets
-
 Art. 20
-
-173.41
 
 Direction du tribunal
 
@@ -319,6 +339,13 @@ relèvent les litiges.
 5 Sauf cas de force majeure, un juge ordinaire au moins doit être membre de la cour
 
 appelée à statuer.
+
+5
+
+173.41
+
+Autorités judiciaires fédérales
+
 Art. 22
 
 Vote
@@ -331,12 +358,6 @@ Vote
 élection ou d’un engagement, le sort en décide.
 3 Les juges suppléants et les juges ordinaires à temps partiel disposent d’une voix.
 4 Les juges qui ont un intérêt personnel dans une affaire se récusent.
-
-5
-
-173.41
-
-Autorités judiciaires fédérales
 
 Art. 23
 
@@ -364,7 +385,7 @@ retrait, un acquiescement ou une transaction;
 e.
 
 sur les actions en octroi d’une licence conformément à l’art. 40d de la loi du
-25 juin 1954 sur les brevets5.
+25 juin 1954 sur les brevets7.
 
 2 Il peut déléguer ces tâches en tout ou en partie à d’autres juges ayant une formation
 
@@ -386,15 +407,15 @@ Tribunal fédéral des brevets.
 3 Ils remplissent les autres tâches que leur attribue le règlement.
 4 Les rapports de travail et le traitement des greffiers sont régis par la loi fédérale du
 
-24 mars 2000 sur le personnel de la Confédération6.
+24 mars 2000 sur le personnel de la Confédération8.
 Art. 25
 
 Information
 
 Le Tribunal fédéral des brevets informe le public sur sa jurisprudence.
 
-5
-6
+7
+8
 
 6
 
@@ -450,13 +471,12 @@ Procédure
 Droit applicable
 
 Art. 27
-La procédure devant le Tribunal fédéral des brevets est régie par le code de procédure civile du 19 décembre 20087, à moins que la loi du 25 juin 1954 sur les brevets8
-ou la présente loi n’en dispose autrement.
+La procédure devant le Tribunal fédéral des brevets est régie par le code de procédure civile du 19 décembre 20089, à moins que la loi du 25 juin 1954 sur les brevets10 ou la présente loi n’en dispose autrement.
 
-7
-8
+9
+10
 
-RS 272; FF 2009 21
+RS 272
 RS 232.14
 
 7
@@ -481,7 +501,7 @@ Représentation des parties
 Art. 29
 1 Un conseil en brevets au sens de l’art. 2 de la loi du 20 mars 2009 sur les conseils
 
-en brevets9 peut représenter une partie devant le Tribunal fédéral des brevets dans
+en brevets11 peut représenter une partie devant le Tribunal fédéral des brevets dans
 une procédure concernant la validité d’un brevet à condition qu’il exerce sa profession en toute indépendance.
 2 A la demande du Tribunal fédéral des brevets, il doit apporter la preuve qu’il
 
@@ -528,11 +548,11 @@ experts et aux témoins.
 2 L’émolument judiciaire est calculé en fonction de la valeur litigieuse, de l’ampleur
 
 et de la difficulté de la cause, de la manière de procéder des parties et de leur situation financière.
-9
+11
 
 8
 
-RS 935.62; FF 2009 1725
+RS 935.62
 
 Loi sur le Tribunal fédéral des brevets
 
@@ -661,9 +681,9 @@ de la loi sur les brevets
 Art. 39
 1 La procédure d’octroi d’une licence ou de modification des conditions d’octroi
 
-d’une licence au sens de l’art. 40d de la loi du 25 juin 1954 sur les brevets10 est
+d’une licence au sens de l’art. 40d de la loi du 25 juin 1954 sur les brevets12 est
 ouverte par une action revêtant l’une des formes énoncées à l’art. 130 du code de
-procédure civile11.12
+procédure civile13.14
 2 Elle doit être close par décision dans le mois qui suit l’introduction de l’action.
 3 Au surplus, les dispositions relatives à la procédure sommaire du code de procé-
 
@@ -693,14 +713,14 @@ Référendum et entrée en vigueur
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
 Date de l’entrée en vigueur:
-1er mars 201013
-art. 21, 23, 26 à 32 et 34 à 41: 1er janvier 201214
+1er mars 201015
+art. 21, 23, 26 à 32 et 34 à 41: 1er janvier 201216
 
-10
-11
 12
 13
 14
+15
+16
 
 RS 232.14
 RS 272
@@ -719,9 +739,9 @@ Annexe
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
-…15
+…17
 
-15
+17
 
 12
 
