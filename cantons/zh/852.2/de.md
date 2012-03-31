@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.2"
 title: "Gesetz über die Jugendheime und die Pflegekinderfürsorge"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/852.2-069.html"
+version: "2012-04-01"
+source: "https://zh.odat.ch/cc/852.2-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22793"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -94,11 +94,22 @@ Wer ein Jugendheim eröffnen will, hat der zuständigen Direktion des Regierungs
 
 ###### § 10
 
-<sup>1</sup> Pflegekinder im Sinne dieses Gesetzes sind alle Kinder bis zum zurückgelegten 15. Altersjahr, deren Pflege und Erziehung auf längere Zeit andern Personen als den Eltern anvertraut und die nicht in einem Jugendheim untergebracht sind.
+<sup>1</sup> Pflegekinder im Sinne dieses Gesetzes sind Kinder und Jugendliche bis zum vollendeten 18. Altersjahr, deren Pflege und Erziehung für länger als zwei Monate anderen Personen als den Eltern anvertraut und die nicht in einem Jugendheim untergebracht sind.[^9]
 
 <sup>2</sup> Zur Aufnahme eines Pflegekindes ist eine Bewilligung der zuständigen Gemeindebehörde erforderlich. Die Bewilligung wird erteilt, wenn für zweckmässige Unterkunft, Pflege und Erziehung des Kindes Gewähr geboten ist. Sie wird entzogen, wenn diese Voraussetzungen nicht mehr gegeben sind.
 
 <sup>3</sup> Der Staat beaufsichtigt mit Hilfe der Gemeinden die Unterbringung der Pflegekinder.
+
+###### § 10a[^10]
+
+<sup>1</sup> Private Organisationen oder Einzelpersonen mit Sitz bzw. Wohnsitz im Kanton, die Pflegekinder gemäss § 10 Abs. 1 an Pflege- oder Heimplätze vermitteln, benötigen eine Bewilligung der zuständigen Direktion des Regierungsrates.
+
+<sup>2</sup> Die Direktion erteilt die Bewilligung, wenn die gesuchstellende Organisation oder Person
+
+- a. über ein von der Direktion anerkanntes Konzept für die Vermittlungstätigkeit verfügt und
+- b. in fachlicher und personeller Hinsicht Gewähr bietet, dass sie Kinder und Jugendliche nur an Pflege- oder Heimplätze vermittelt, an denen deren Schutz und Entwicklung sichergestellt sind.
+
+<sup>3</sup> Die Direktion erteilt die Bewilligung für längstens fünf Jahre. Sie erneuert sie auf Gesuch hin.
 
 # III. Schlussbestimmungen
 
@@ -106,15 +117,13 @@ Wer ein Jugendheim eröffnen will, hat der zuständigen Direktion des Regierungs
 
 ###### § 11
 
-Die nachstehenden Gesetze werden wie folgt abgeändert:
-
-. . .[^9]
+Die nachstehenden Gesetze werden wie folgt abgeändert: . . .[^11]
 
 ## B. Vollzugsbestimmungen
 
 ###### § 12
 
-Der Regierungsrat erlässt die Ausführungsbestimmungen[^10].
+Der Regierungsrat erlässt die Ausführungsbestimmungen[^12].
 
 ###### § 13
 
@@ -128,5 +137,7 @@ Dieses Gesetz tritt nach Annahme durch die Stimmberechtigten am Tag nach der amt
 [^6]: Aufgehoben seit 31. Dezember 2007 (OS 61, 220).
 [^7]: Aufgehoben durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft seit 1. Januar 1991 (OS 51, 350).
 [^8]: Fassung gemäss G vom 15. März 2004 (OS 59, 501). In Kraft seit 1. Januar 2005 (OS 59, 503).
-[^9]: Text siehe OS 41, 189 ff.
-[^10]: LS 852.21.
+[^9]: Fassung gemäss G vom 7. Dezember 2009 (OS 67, 107; ABl 2009, 616). In Kraft seit 1. April 2012.
+[^10]: Eingefügt durch G vom 7. Dezember 2009 (OS 67, 107; ABl 2009, 616). In Kraft seit 1. April 2012.
+[^11]: Text siehe OS 41, 189 ff.
+[^12]: LS 852.21.
