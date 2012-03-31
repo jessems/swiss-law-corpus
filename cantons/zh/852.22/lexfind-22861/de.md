@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.22"
 title: "Verordnung über die Pflegekinderfürsorge"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/852.22-075.html"
+version: "2012-04-01"
+source: "https://zh.odat.ch/cc/852.22-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22861"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -28,7 +28,7 @@ Die Pflegekinderfürsorge ist Aufgabe der Gemeinde. Sie wird durch die Vormundsc
 
 ###### § 2
 
-<sup>1</sup> Pflegekinder im Sinne dieser Verordnung sind Kinder bis zum zurückgelegten 15. Altersjahr, die auf längere Zeit mit oder ohne Entgelt anderen Personen als den Eltern zur Pflege und Erziehung anvertraut sind und die nicht in einem Jugendheim untergebracht sind.
+<sup>1</sup> Pflegekinder im Sinne von § 10 Abs. 1 des Gesetzes über die Jugendheime und die Pflegekinderfürsorge[^2] können entgeltlich oder unentgeltlich einer Pflegefamilie anvertraut sein.[^3]
 
 <sup>2</sup> Als Pflegekinder im Sinne dieser Verordnung gelten auch Kinder, die sich nur tagsüber in der Pflegefamilie aufhalten oder die das Wochenende nicht in der Pflegefamilie verbringen.
 
@@ -44,7 +44,7 @@ Wer ein Pflegekind aufnehmen will, hat vor der Aufnahme des Kindes bei der Vormu
 
 ###### § 5
 
-<sup>1</sup> Die Vormundschaftsbehörde überprüft das Gesuch. Sie kann zur Abklärung der Verhältnisse die Dienste des Amts für Jugend und Berufsberatung[^3] beanspruchen. Die Vormundschaftsbehörde erteilt die Bewilligung, wenn die Pflegefamilie für zweckmässige Unterkunft, Pflege und Erziehung des Kindes Gewähr bietet.
+<sup>1</sup> Die Vormundschaftsbehörde überprüft das Gesuch. Sie kann zur Abklärung der Verhältnisse die Dienste des Amts für Jugend und Berufsberatung[^4] beanspruchen. Die Vormundschaftsbehörde erteilt die Bewilligung, wenn die Pflegefamilie für zweckmässige Unterkunft, Pflege und Erziehung des Kindes Gewähr bietet.
 
 <sup>2</sup> Die Pflegeeltern sowie weitere, im gleichen Haushalt lebende Personen müssen einen guten Leumund geniessen und sich auf Verlangen durch ein ärztliches Zeugnis darüber ausweisen, dass sie nicht an Krankheiten leiden, welche die Pflegekinder gefährden können.
 
@@ -66,13 +66,13 @@ Sind die Voraussetzungen gemäss § 5 nicht mehr erfüllt, wird die Bewilligung 
 
 <sup>1</sup> Für die Aufnahme von Kindern, die sich nur tagsüber in der Pflegefamilie aufhalten, ist keine Bewilligung einzuholen.
 
-<sup>2</sup> Wer sich allgemein anbietet, Kinder unter 12 Jahren regelmässig tagsüber in seinem Haushalt zu betreuen, muss dies dem Amt für Jugend und Berufsberatung[^3] beziehungsweise der gemeindeeigenen Institution gemäss § 15 melden.
+<sup>2</sup> Wer sich allgemein anbietet, Kinder unter 12 Jahren regelmässig tagsüber in seinem Haushalt zu betreuen, muss dies dem Amt für Jugend und Berufsberatung[^4] beziehungsweise der gemeindeeigenen Institution gemäss § 15 melden.
 
 <sup>3</sup> Die Vormundschaftsbehörde ist in allen Fällen von Tagespflege verpflichtet einzuschreiten, wenn sie von Missständen Kenntnis erhält.
 
 ###### § 10
 
-<sup>1</sup> Die Vormundschaftsbehörde hat dem Amt für Jugend und Berufsberatung[^3] von allen Verfügungen über Pflegekinderverhältnisse (Bewilligung, Änderung, Entzug) ein Doppel zuzustellen. Das Amt für Jugend und Berufsberatung[^3] führt ein Verzeichnis der Pflegekinderverhältnisse.
+<sup>1</sup> Die Vormundschaftsbehörde hat dem Amt für Jugend und Berufsberatung[^4] von allen Verfügungen über Pflegekinderverhältnisse (Bewilligung, Änderung, Entzug) ein Doppel zuzustellen. Das Amt für Jugend und Berufsberatung[^4] führt ein Verzeichnis der Pflegekinderverhältnisse.
 
 <sup>2</sup> Die Einwohnerkontrolle der Gemeinde hat neu zugezogene Pflegekinder der Vormundschaftsbehörde zu melden.
 
@@ -96,7 +96,7 @@ Es ist Aufgabe der Pflegeeltern, dem Pflegekind Geborgenheit zu geben und seine 
 
 # IV. Die Aufsicht
 
-###### § 14[^3]
+###### § 14[^4]
 
 Die Aufsicht über die Pflegekinderfürsorge obliegt dem Amt für Jugend und Berufsberatung.
 
@@ -122,7 +122,7 @@ Jedes Pflegekind ist mindestens einmal im Jahr zu besuchen. Dabei ist zu prüfen
 
 Gegen Entscheide der zuständigen Vormundschaftsbehörden kann innert 20 Tagen beim Bezirksrat Rekurs erhoben werden. Gegen Anordnungen des Bezirksrates kann innert 20 Tagen an den Regierungsrat rekurriert werden.
 
-###### § 20[^4]
+###### § 20[^5]
 
 ###### § 21
 
@@ -130,5 +130,6 @@ Diese Verordnung tritt am 1. Oktober 1969 in Kraft. Die Verordnung über das Pfl
 
 [^1]: OS 43, 365 und GS VI, 552.
 [^2]: LS 852.2.
-[^3]: Fassung gemäss RRB vom 7. Dezember 2011 (OS 66, 1014; ABl 2011, 3592). In Kraft seit 1. Januar 2012.
-[^4]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 822; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^3]: Fassung gemäss RRB vom 25. Januar 2012 (OS 67, 109; ABl 2012, 106). In Kraft seit 1. April 2012.
+[^4]: Fassung gemäss RRB vom 7. Dezember 2011 (OS 66, 1014; ABl 2011, 3592). In Kraft seit 1. Januar 2012.
+[^5]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 822; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
