@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2012-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120301-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. März 2012)
+vom 4. April 2007 (Stand am 1. April 2012)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -721,8 +721,8 @@ EFD vom 13. Dez. 2010 (AS 2010 6389), der V der OZD vom 29. Dez. 2010 (AS 2011
 2011 (AS 2011 3717), der V des EFD vom 11. Aug. 2011 (AS 2011 3895), der V des
 EFD vom 26. Okt. 2011 (AS 2011 5017), vom 28. Nov. 2011 (AS 2011 5917), der V der
 OZD vom 28. Nov. 2011 (AS 2011 5921), vom 21. Dez. 2011 (AS 2012 349), vom 30.
-Jan. 2012 (AS 2012 701) und vom 29. Febr. 2012, in Kraft seit 1. März 2012 (AS 2012
-953).
+Jan. 2012 (AS 2012 701), vom 29. Febr. 2012 (AS 2012 953) und vom 27. März 2012, in
+Kraft seit 1. April 2012 (AS 2012 1603).
 SR 632.10 Anhang
 
 631.012
@@ -769,6 +769,7 @@ Länge von weniger als 20 cm
 0404.
 Molke in Pulverform, demineralisiert
 10 00
+
 0405.
 0407.
 
@@ -780,10 +781,6 @@ Ziegenbutter
 Bruteier
 
 Verwendung
-
-Zollansatz
-Fr. je 100 kg
-brutto
 
 zur Herstellung von
 Tierfutter für andere
@@ -799,7 +796,13 @@ Hausgeflügel)
 zur Herstellung von
 Gelatine
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 ––.10
+
+—.10
 
 zur Herstellung von
 Tierfutter für andere
@@ -837,8 +840,6 @@ Produkten
 zur Mastkükenproduktion
 
 50.—
-
-—.10
 
 —.10
 
@@ -895,6 +896,13 @@ Konfitüre
 zur Herstellung von
 Spirituosen
 
+35.—
+
+zur Herstellung von
+Spirituosen
+
+––.10
+
 0407.
 
 0408.
@@ -946,14 +954,10 @@ Kirschen
 
 Pflaumen (einschliesslich Zwetschgen)
 
-zur Herstellung von
-Spirituosen
-
 Zollansatz
 Fr. je 100 kg
 brutto
 
-35.—
 1.—
 
 1.—
@@ -964,8 +968,6 @@ brutto
 2.—
 3.—
 —.10
-
-––.10
 
 631.012
 
@@ -982,10 +984,9 @@ Früchte, nicht gekocht oder in Wasser
 20 90 Zusatz von Zucker oder anderen
 90 10 Süssstoffen
 90 29 Bemerkung:
-Die Zulassung zum ermässigten Ansatz
-setzt voraus, dass die Früchte einen
-Fabrikationsprozess durchmachen.
-Das blosse Abpacken in kleinere
+Die Zulassung zum ermässigten
+Ansatz setzt voraus, dass die Früchte
+einen Fabrikationsprozess durchmachen. Das blosse Abpacken in kleinere
 Behälter gilt nicht als Weiterverarbeitung im Sinne der Verordnung.
 0811.
 Andere Früchte, nicht gekocht oder in
@@ -1204,8 +1205,8 @@ frei
 2.50
 frei
 4.––
-3.50
-3.50
+2.50
+2.50
 
 631.012
 
@@ -1305,7 +1306,7 @@ Fr. je 100 kg
 brutto
 
 4.––
-3.50
+2.50
 20.—
 20.—
 20.—
@@ -1494,6 +1495,10 @@ Zwecken
 
 40.—
 
+––.20
+
+40.—
+
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -1520,19 +1525,19 @@ Ernährung
 zu technischen
 Zwecken
 
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-
-––.20
-
-40.—
 10.—
+
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+
+1.50
+
 1.—
-8.40
+6.60
 10.—
 10.—
 10.—
@@ -1540,7 +1545,6 @@ Futtermittelanfall
 28.80
 10.—
 
-1.50
 10.—
 
 17
@@ -1728,9 +1732,10 @@ Fette und Öle und ihre Fraktionen, von
 30 91
 30 99
 1506.
-Andere tierische Fette und Öle und ihre
-00 91 Fraktionen, auch raffiniert, aber nicht
-00 99 chemisch modifiziert
+Andere tierische Fette und Öle und
+00 91 ihre Fraktionen, auch raffiniert, aber
+00 99 nicht
+chemisch modifiziert
 1507.
 Sojaöl und seine Fraktionen,
 10 90 auch raffiniert, aber nicht chemisch
@@ -1832,10 +1837,9 @@ der über demjenigen des Sojaöls liegt,
 raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
-Vermischen mit andern Rohstoffen und
-Materialien einen Fabrikationsprozess
-durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
-bestimmte Formen für den Einzelverkauf genügt nicht.
+Vermischen mit andern Rohstoffen
+und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder
+in bestimmte Formen für den Einzelverkauf genügt nicht.
 
 20
 
@@ -1897,10 +1901,9 @@ der über demjenigen des Sojaöls liegt,
 raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
-Vermischen mit andern Rohstoffen und
-Materialien einen Fabrikationsprozess
-durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
-bestimmte Formen für den Einzelverkauf genügt nicht.
+Vermischen mit andern Rohstoffen
+und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder
+in bestimmte Formen für den Einzelverkauf genügt nicht.
 1507
 Pflanzliche Fette und Öle
 /
@@ -1978,12 +1981,10 @@ und -fetten
 umfasst eine oder
 mehrere der folgenden
 Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-
-140.20
 
 1.—
+
+140.20
 
 139.75
 
@@ -2007,10 +2008,9 @@ Schmelzpunkt, der über demjenigen
 des Erdnussöls liegt, raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
-Vermischen mit andern Rohstoffen und
-Materialien einen Fabrikationsprozess
-durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
-bestimmte Formen für den Einzelverkauf genügt nicht.
+Vermischen mit andern Rohstoffen
+und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder
+in bestimmte Formen für den Einzelverkauf genügt nicht.
 1508.
 Fraktionen von Erdnussöl, nicht
 90 19 chemisch modifiziert, mit einem
@@ -2018,10 +2018,9 @@ Schmelzpunkt, der über demjenigen
 des Erdnussöls liegt, raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
-Vermischen mit andern Rohstoffen und
-Materialien einen Fabrikationsprozess
-durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
-bestimmte Formen für den Einzelverkauf genügt nicht.
+Vermischen mit andern Rohstoffen
+und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder
+in bestimmte Formen für den Einzelverkauf genügt nicht.
 1509.
 Olivenöl und seine Fraktionen, auch
 10 91 raffiniert, aber nicht chemisch
@@ -2050,17 +2049,19 @@ Palmöl, rohes
 
 Verwendung
 
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Herstellung von
+Speiseölen und -fetten
+
+zur Herstellung von
+Speiseölen und -fetten
+
 Zollansatz
 Fr. je 100 kg
 brutto
 
-zur Herstellung von
-Speiseölen und -fetten
-
 144.90
-
-zur Herstellung von
-Speiseölen und -fetten
 
 146.15
 
@@ -2114,10 +2115,9 @@ der über demjenigen des Palmöls liegt,
 raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
-Vermischen mit andern Rohstoffen und
-Materialien einen Fabrikationsprozess
-durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
-bestimmte Formen für den Einzelverkauf genügt nicht.
+Vermischen mit andern Rohstoffen
+und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder
+in bestimmte Formen für den Einzelverkauf genügt nicht.
 1511.
 Fraktionen von Palmöl, nicht chemisch
 90 19 modifiziert, mit einem Schmelzpunkt,
@@ -2125,10 +2125,9 @@ der über demjenigen des Palmöls liegt,
 raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
-Vermischen mit andern Rohstoffen und
-Materialien einen Fabrikationsprozess
-durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
-bestimmte Formen für den Einzelverkauf genügt nicht.
+Vermischen mit andern Rohstoffen
+und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder
+in bestimmte Formen für den Einzelverkauf genügt nicht.
 1511.
 Fraktionen des Palmöls
 90 18
@@ -2288,7 +2287,8 @@ Fraktionen von Sonnenblumenöl oder
 19 18 Safloröl, auch raffiniert, aber nicht
 chemisch modifiziert, mit einem
 Schmelzpunkt, der über demjenigen
-des Sonnenblumen- oder Safloröls liegt
+des Sonnenblumen- oder Safloröls
+liegt
 
 1512.
 
@@ -2296,7 +2296,8 @@ Fraktionen von Sonnenblumenöl oder
 19 19 Safloröl, auch raffiniert, aber nicht
 chemisch modifiziert, mit einem
 Schmelzpunkt, der über demjenigen
-des Sonnenblumen- oder Safloröls liegt
+des Sonnenblumen- oder Safloröls
+liegt
 
 1512.
 
@@ -2306,17 +2307,16 @@ modifiziert, mit einem Schmelzpunkt,
 der über demjenigen des Sonnenblumen- oder Safloröls liegt, raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
-Vermischen mit andern Rohstoffen und
-Materialien einen Fabrikationsprozess
-durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
-bestimmte Formen für den Einzelverkauf genügt nicht.
+Vermischen mit andern Rohstoffen
+und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder
+in bestimmte Formen für den Einzelverkauf genügt nicht.
 1512.
 Fraktionen von Sonnenblumenöl oder
 19 19 Safloröl, aber nicht chemisch
 modifiziert, mit einem Schmelzpunkt,
 der über demjenigen des Sonnenblumen- oder Safloröls liegt, raffiniert
 Bemerkung:
-Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
+Die Zollbegünstigung wird nur ge-
 
 Verwendung
 
@@ -2377,10 +2377,10 @@ Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
-Vermischen mit andern Rohstoffen und
-Materialien einen Fabrikationsprozess
-durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
-bestimmte Formen für den Einzelverkauf genügt nicht.
+währt, wenn die Fraktionen durch
+Vermischen mit andern Rohstoffen
+und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder
+in bestimmte Formen für den Einzelverkauf genügt nicht.
 1513.
 Kokosöl (Kopraöl), Palmkernöl oder
 11 90 Babassuöl und ihre Fraktionen, auch
@@ -2673,10 +2673,9 @@ teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffinier
 raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
-Vermischen mit andern Rohstoffen und
-Materialien einen Fabrikationsprozess
-durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
-bestimmte Formen für den Einzelverkauf genügt nicht.
+Vermischen mit andern Rohstoffen
+und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder
+in bestimmte Formen für den Einzelverkauf genügt nicht.
 1516.
 Tierische oder pflanzliche Fette und
 10 99 Öle und ihre Fraktionen, andere als
@@ -2685,10 +2684,9 @@ teilweise hydriert, umgeestert, wiederverestert oder elaidiniert, auch raffinier
 raffiniert
 Bemerkung:
 Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
-Vermischen mit andern Rohstoffen und
-Materialien einen Fabrikationsprozess
-durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder in
-bestimmte Formen für den Einzelverkauf genügt nicht.
+Vermischen mit andern Rohstoffen
+und Materialien einen Fabrikationsprozess durchmachen. Das blosse Umschmelzen in kleinere Behältnisse oder
+in bestimmte Formen für den Einzelverkauf genügt nicht.
 1517.
 Flüssige, geniessbare Mischungen oder
 90 62/ Zubereitungen von tierischen oder
@@ -2700,7 +2698,6 @@ Nicht geniessbare Mischungen
 00 19 pflanzlicher Öle
 1518.
 Nichtgeniessbare Mischungen
-00 97 von tierischen Fetten
 
 Verwendung
 
@@ -2737,7 +2734,6 @@ Zwecken
 zu technischen
 Zwecken
 zu technischen
-Zwecken
 
 1.—
 1.––
@@ -2752,8 +2748,7 @@ Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
-1602.
-
+00 97 von tierischen Fetten
 Rindfleisch, gekocht und gefroren, in
 50 99 Würfeln mit einer Kantenlänge von
 ungefähr 2 cm
@@ -2779,6 +2774,8 @@ Glukose, fest, chemisch rein oder nicht
 1702.
 Glukosesirup
 30 48
+1602.
+
 1904.
 
 Getreidekörner, gebrochen und
@@ -2814,21 +2811,20 @@ SR 632.319
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
+Zwecken
 zur Herstellung von
 Gulaschsuppe
-
-––.10
-
 zur Herstellung von
 Produkten der Tarifnummer 2103.9000
 zur Herstellung von
 Mannit, Sorbit, deren
 Ester und Gluconsäure
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+––.10
 ––.10
 frei
 
@@ -2921,6 +2917,7 @@ Süsskartoffeln, geschnitten, in kochen99 99 dem Wasser gebleicht, in Zuckerlös
 Traubensaft, nicht eingedickt, nicht
 61 11 gegoren, ohne Zusatz von Alkohol, in
 Behältnissen mit einem Fassungsvermögen von mehr als 3 l
+
 2009.
 
 Andere Säfte als von tropischen
@@ -2969,7 +2966,6 @@ zur Herstellung von
 Chips
 
 10.––
-––.10
 
 zur Herstellung von
 alkoholfreiem
@@ -2986,10 +2982,11 @@ Weiterverarbeitung
 
 zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
 
-1.—
+––.10
 
 —.10
 —.10
+1.—
 
 31
 
@@ -3116,9 +3113,8 @@ oder mehr
 30 10
 
 zur Weiterverarbeitung
-zu Extrakten, Pulver
-und Flocken für die
-Lebensmittelindustrie
+zu Extrakten, Pulver und
+Flocken für die Lebensmittelindustrie
 zur Weiterverarbeitung
 
 Zollansatz
@@ -3190,7 +3186,7 @@ Stearinsäure
 Zubereitungen auf der Basis von
 90 98 Kaolin (Slurry)
 3906.
-Acrylnitril-Methacrylat-Pfropfcopoly90 90 mer auf Butadien/Acrylnitril-Elastomer
+Acrylnitril-Methacrylat-Pfropfcopoly90 90 mer auf Butadien/AcrylnitrilElastomer
 3920.
 Fasermasse aus Polyethylenfibrillen,
 10 00 in Form von rechteckigen, mit Wasser
@@ -3236,23 +3232,27 @@ brutto
 
 zur Herstellung von
 Verpackungsfolien
-zur Herstellung von
-Faserzement
 
 ––.10
 
 zur Herstellung von
+Faserzement
+
+3.80
+
+zur Herstellung von
 fotografischen Filmen,
-auch lediglich Auftragen einer Haftschicht
-für die lichtempfindliche Emulsion; Herstellung von antistatisierten
-oder beschichteten
-Folien zum Bedrucken
-oder Beschriften
+auch lediglich Auftragen
+einer Haftschicht für die
+lichtempfindliche
+Emulsion; Herstellung
+von antistatisierten oder
+beschichteten Folien
+zum Bedrucken oder
+Beschriften
 zum Gerben
 
 10.—
-
-3.80
 
 —.30
 
@@ -3271,7 +3271,6 @@ Sulfat-Holzzellstoff, anderer als
 4703.
 Sulfat-Holzzellstoff, anderer als
 21 00 solcher zum Auflösen
-
 4705.
 
 Verwendung
@@ -3314,8 +3313,8 @@ mit einem auf den gesamten Fasergehalt bezogenen Anteil an im Sulfatoder Natronv
 Quadratmetergewicht von 115 g oder
 mehr und einer minimalen Berstfestigkeit nach Mullen entsprechend den
 Werten in der Übersicht in UnternummernAnmerkung 1 zu Kapitel 48
-4804.
 Kraftpapier und Kraftpappe
+4804.
 11 00
 
 4804.
@@ -3344,7 +3343,6 @@ von 115 g und einer minimalen Berstfestigkeit nach Mullen von 393 kPa
 Karton aus Zellulose, in Rollen,
 13 10 mit einem Quadratmetergewicht
 von mehr als 150 g
-
 4810.
 
 4810.
@@ -3543,39 +3541,11 @@ Tarifnummer 6302
 gewerbsmässige
 Stickerei
 
-––.10
-
-gewerbsmässige
-Stickerei
-
-20.—
-
-zur Herstellung von
-Seilen, Kordeln,
-Bändern und Gurten
-zum Umspinnen oder
-Umzwirnen
-
-––.50
-
-zur Herstellung von
-Seilen, Kordeln,
-Bänder und Gurten
-zum Zwirnen oder
-Weben
-
-––.50
-
-zum Zwirnen oder
-Weben
-zum Umspinnen oder
-Umzwirnen
-
-40.—
-
 11 00
 22 00
 23 00
+
+5208
 
 Batist-, Calicot-, Cambric-, Mousseli11 00/ ne-, Nansooc-, Percal- und Voilegewe19 00 be aus Baumwolle, roh, mit einem
 Quadratmetergewicht von mehr als 60
@@ -3610,8 +3580,7 @@ Einzelverkauf
 5402.
 Multifilament-Garne aus Polyester, im
 20 00 Titerbereich von 220 bis 5500 Dezitex
-
-5208
+5402.
 
 Cordura, texturierte Garne aus
 31 00 Polyamid, mit einem Titer von
@@ -3620,8 +3589,7 @@ Cordura, texturierte Garne aus
 Cordura, texturierte Garne aus Polya32 00 mid, mit einem Titer von 560 dtex
 5402.
 Synthetische Filamentgarne (Elasto44 00 merfäden) aus Polyurethan, roh,
-49 00 gebleicht oder weiss mattiert, unge59 00 zwirnt, nicht texturiert, nicht in Aufmachung für den Einzelverkauf
-5402.
+49 00 gebleicht oder weiss mattiert, unge59 00 zwirnt, nicht texturiert, nicht in Auf-
 
 36
 
@@ -3629,7 +3597,37 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+––.10
+
 10.—
+
+gewerbsmässige
+Stickerei
+
+20.—
+
+zur Herstellung von
+Seilen, Kordeln,
+Bändern und Gurten
+zum Umspinnen oder
+Umzwirnen
+
+––.50
+
+zur Herstellung von
+Seilen, Kordeln,
+Bänder und Gurten
+zum Zwirnen oder
+Weben
+
+––.50
+
+zum Zwirnen oder
+Weben
+zum Umspinnen oder
+Umzwirnen
+
+40.—
 
 10.—
 
@@ -3645,45 +3643,10 @@ Tarifnummer
 
 Warenbezeichnung
 
-Verwendung
-
 5402.
 
+machung für den Einzelverkauf
 Synthetische Filamentgarne
-
-zur Herstellung von
-Kautschukfäden und
--kordeln, mit Spinnstoffen überzogen der
-Tarifnummer 5604.1000
-oder Bindfäden (Schnüren), Seilen und Tauen
-der Tarifnummer 5607
-zur Herstellung von
-Kautschukfäden und
--kordeln, mit Spinnstoffen überzogen der
-Tarifnummer 5604.1000
-oder Bindfäden (Schnüren), Seilen und Tauen
-der Tarifnummer 5607
-zum Umspinnen oder
-Umzwirnen
-
-––.10
-
-zur Herstellung von
-Bürsten- und Pinselwaren, Besen und Staubwischern
-zur Herstellung von
-Seilen, Kordeln,
-Bändern und Gurten
-zur Konfektion von
-Bettdecken (andere als
-solche mit elektrischer
-Heizvorrichtung) der
-Tarifnummer 6301 oder
-von Bettwäsche der
-Tarifnummer 6302
-gewerbsmässige
-Stickerei
-
-30.—
 
 5403.
 
@@ -3732,13 +3695,47 @@ Gewebe aus synthetischen
 91 00
 92 00
 
+Verwendung
+
+zur Herstellung von
+Kautschukfäden und
+-kordeln, mit Spinnstoffen überzogen der
+Tarifnummer 5604.1000
+oder Bindfäden (Schnüren), Seilen und Tauen
+der Tarifnummer 5607
+zur Herstellung von
+Kautschukfäden und
+-kordeln, mit Spinnstoffen überzogen der
+Tarifnummer 5604.1000
+oder Bindfäden (Schnüren), Seilen und Tauen
+der Tarifnummer 5607
+zum Umspinnen oder
+Umzwirnen
+zur Herstellung von
+Bürsten- und Pinselwaren, Besen und Staubwischern
+zur Herstellung von
+Seilen, Kordeln,
+Bändern und Gurten
+zur Konfektion von
+Bettdecken (andere als
+solche mit elektrischer
+Heizvorrichtung) der
+Tarifnummer 6301 oder
+von Bettwäsche der
+Tarifnummer 6302
+gewerbsmässige
+Stickerei
+
 Zollansatz
 Fr. je 100 kg
 brutto
 
 ––.10
 
+––.10
+
 10.—
+30.—
 
 ––.50
 ––.10
@@ -4054,7 +4051,6 @@ Draht aus Eisen oder nicht legiertem
 Elektrobleche aus Siliciumstahl, in
 11 11/ Tafeln oder Bändern, ohne Rücksicht
 19 90 auf die Breite
-
 7226.
 
 40
@@ -4090,6 +4086,7 @@ zur Herstellung von
 Filtern
 
 48.—
+27.—
 
 zum Einschmelzen und
 zur Wiedergewinnung
@@ -4124,8 +4121,6 @@ von Maschinen und
 Apparaten
 
 ––.10
-
-27.—
 
 8.––
 8.––
