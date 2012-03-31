@@ -4,8 +4,8 @@ sr: "173.711.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/315"
 title: "Ordinanza dell'Assemblea federale del 13 dicembre 2002 concernente i rapporti di lavoro e la retribuzione dei giudici del Tribunale amministrativo federale, dei giudici ordinari del Tribunale penale federale e dei giudici ordinari del Tribunale federale dei brevetti (Ordinanza sui giudici)"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20100401-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/315/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-315-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,22 +16,22 @@ giudicidel Tribunale penale federale, dei giudici del
 Tribunale amministrativo federale e dei giudici ordinari del
 Tribunale federale dei brevetti
 (Ordinanza sui giudici)1
-del 13 dicembre 2002 (Stato 1° aprile 2010)
+del 13 dicembre 2002 (Stato 1° aprile 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
-visto l’articolo 12 capoverso 3 della legge del 4 ottobre 20022 sul Tribunale penale
-federale;
-visto l’articolo 13 capoverso 3 della legge del 17 giugno 20053 sul Tribunale
+visto l’articolo 46 capoverso 3 della legge del 19 marzo 20102 sull’organizzazione
+delle autorità penali;3
+visto l’articolo 13 capoverso 3 della legge del 17 giugno 20054 sul Tribunale
 amministrativo federale;
-visto l’articolo 17 della legge del 20 marzo 20094 sul Tribunale federale dei
+visto l’articolo 17 della legge del 20 marzo 20095 sul Tribunale federale dei
 brevetti;
-visto il messaggio del Consiglio federale del 28 febbraio 20015;
+visto il messaggio del Consiglio federale del 28 febbraio 20016;
 visto il rapporto complementare della Commissione degli affari giuridici del
-Consiglio degli Stati del 23 maggio 20026,7
+Consiglio degli Stati del 23 maggio 20027,8
 decreta:
 
 Sezione 1: Oggetto
-Art. 18
+Art. 19
 
 Oggetto
 
@@ -41,24 +41,27 @@ giudici ordinari del Tribunale federale dei brevetti.
 
 RU 2003 2159
 1
-Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2010 sui giudici del Tribunale federale dei
-brevetti, in vigore dal 1° mar. 2010 (RU 2010 529: FF 2008 349).
+Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2009 sui giudici del Tribunale federale dei
+brevetti, in vigore dal 1° mar. 2010 (RU 2010 529; FF 2008 349).
 2
 RS 173.71
 3
-RS 173.32
+Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1461; FF 2011 7975 7993).
 4
-RS 173.41
+RS 173.32
 5
-FF 2001 3764
+RS 173.41
 6
-FF 2002 5273
+FF 2001 3764
 7
-Aggiornato dal n. I dell'O dell'AF del 19 mar. 2010, in vigore dal 1° apr. 2010
-(RU 2010 1213; FF 2010 1525 1535).
+FF 2002 5273
 8
-Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2010 sui giudici del Tribunale federale dei
-brevetti, in vigore dal 1° mar. 2010 (RU 2010 529: FF 2008 349).
+Aggiornato dal n. I dell’O dell’AF del 19 mar. 2010, in vigore dal 1° apr. 2010
+(RU 2010 1213; FF 2010 1525 1535).
+9
+Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2009 sui giudici del Tribunale federale dei
+brevetti, in vigore dal 1° mar. 2010 (RU 2010 529; FF 2008 349).
 
 1
 
@@ -78,7 +81,7 @@ federale, fermo restando l’accordo dell’interessato.
 
 previdenza professionale) sono determinati dalla commissione giudiziaria. Essi sono
 di regola determinati prima dell’elezione e con riserva della stessa.
-Art. 39
+Art. 310
 
 Durata della carica
 
@@ -103,54 +106,58 @@ Stipendio
 
 1 I giudici sono classificati nella classe di stipendio 33 secondo l’articolo 36 dell’or-
 
-dinanza del 3 luglio 200110 sul personale della Confederazione.
+dinanza del 3 luglio 200111 sul personale della Confederazione.
 2 Per determinare lo stipendio iniziale la commissione giudiziaria si basa innanzi
 
 tutto sull’età del giudice. Tiene inoltre conto in giusta misura della formazione e dell’esperienza professionale e di vita del giudice, nonché della situazione sul mercato
-del lavoro. Lo stipendio iniziale corrisponde almeno all’80 per cento dell’importo
-massimo del livello di valutazione A della classe di stipendio 29 secondo l’articolo 36 dell’ordinanza del 3 luglio 2001 sul personale federale.11
+del lavoro. Lo stipendio iniziale corrisponde almeno al 70 per cento dell’importo
+massimo della classe di stipendio 33 secondo l’articolo 36 dell’ordinanza del 3
+luglio 2001 sul personale federale.12 13
 
-9
 10
 11
+12
+13
 
 2
 
-Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2010 sui giudici del Tribunale federale dei
-brevetti, in vigore dal 1° mar. 2010 (RU 2010 529: FF 2008 349).
+Nuovo testo giusta l’art. 2 dell’O del 20 mar. 2009 sui giudici del Tribunale federale dei
+brevetti, in vigore dal 1° mar. 2010 (RU 2010 529; FF 2008 349).
 RS 172.220.111.3
-Nuovo testo giusta il n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 2007
+Nuovo testo del per. giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal
+1° apr. 2012 (RU 2012 1461; FF 2011 7975 7993).
+Nuovo testo giusta il n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4217; FF 2006 2021).
 
-Rapporti di lavoro e retribuzione dei giudici del Tribunale penale federale
+Ordinanza sui giudici
 
 173.711.2
 
-3 Il 1° gennaio di ogni anno lo stipendio aumenta dell’1,2 per cento dell’importo
+3 Il 1° gennaio di ogni anno lo stipendio aumenta del 3 per cento dell’importo mas-
 
-massimo del livello di valutazione A della classe di stipendio 33, fino al raggiungimento di tale importo massimo.12
-Art. 613
+simo della classe di stipendio 33, fino al raggiungimento di tale importo massimo.14
+Art. 615
 
 Assegni di presidenza
 
 1 Il presidente del Tribunale penale federale, quello del Tribunale amministrativo
 
-federale e quello del Tribunale federale dei brevetti ricevono un assegno di presidenza non assicurato di 30 000 franchi all’anno.14
+federale e quello del Tribunale federale dei brevetti ricevono un assegno di presidenza non assicurato di 30 000 franchi all’anno.16
 2 Il vicepresidente del Tribunale penale federale e quello del Tribunale amministra-
 
 tivo federale, nonché il vicepresidente del Tribunale federale dei brevetti, se si tratta
 di un giudice ordinario, ricevono un assegno di presidenza non assicurato di 20 000
-franchi all’anno.15
+franchi all’anno.17
 3 I presidenti delle corti del Tribunale penale federale e del Tribunale amministrativo
 federale ricevono un assegno di presidenza non assicurato di 10 000 franchi
 all’anno.
 4 I presidenti delle camere del Tribunale amministrativo federale ricevono un asse-
 
-gno di presidenza non assicurato di 5000 franchi all’anno.16
+gno di presidenza non assicurato di 5000 franchi all’anno.18
 5 Chi esercita simultaneamente più funzioni presidenziali riceve il più alto degli
-assegni previsti per tali funzioni.17
 
-Art. 6a18
+assegni previsti per tali funzioni.19
+Art. 6a20
 
 Assegno di funzione
 
@@ -160,36 +167,39 @@ Assegno di funzione
 2 I membri della commissione amministrativa che esercitano anche una funzione
 
 presidenziale ricevono il più alto degli assegni previsti per le loro funzioni.
-3 I capoversi 1 e 2 si applicano per analogia ai giudici ordinari membri della dire-
+3 I capoversi 1 e 2 si applicano per analogia ai giudici ordinari membri della com-
 
-zione del Tribunale federale dei brevetti.19
+missione amministrativa21 del Tribunale federale dei brevetti.22
 
-12
-
-13
 14
 15
 16
 17
 18
 19
+20
+21
 
-Nuovo testo giusta il n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 2007
-(RU 2006 4217; FF 2006 2021). Vedi anche la disp. trans. di detta modifica alla fine
-del presente testo.
+22
+
+Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1461; FF 2011 7975 7993).
 Nuovo testo giusta l’art. 2 dell’O del 17 giu. 2005 sui posti di giudice, in vigore dal
 1° gen. 2007 (RU 2006 2627; FF 2004 4229).
-Nuovo testo giusta il n. I dell'O dell'AF del 19 mar. 2010, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. I dell’O dell’AF del 19 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1213; FF 2010 1525 1535).
-Nuovo testo giusta il n. I dell'O dell'AF del 19 mar. 2010, in vigore dal 1° apr. 2010
+Nuovo testo giusta il n. I dell’O dell’AF del 19 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1213; FF 2010 1525 1535).
-Introdotto dal n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 2007
+Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4217; FF 2006 2021).
-Introdotto dal n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 2007
+Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4217; FF 2006 2021).
-Introdotto dal n. I dell’O dell'AF del 6 ott. 2006, in vigore dal 1° gen. 2007
+Introdotto dal n. I dell’O dell’AF del 6 ott. 2006, in vigore dal 1° gen. 2007
 (RU 2006 4217; FF 2006 2021).
-Introdotto dal n. I dell'O dell'AF del 19 mar. 2010, in vigore dal 1° apr. 2010
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 12 cpv.
+2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512). Di detta mod. è stato
+tenuto conto in tutto il presente testo.
+Introdotto dal n. I dell’O dell’AF del 19 mar. 2010, in vigore dal 1° apr. 2010
 (RU 2010 1213; FF 2010 1525 1535).
 
 3
@@ -213,18 +223,53 @@ determinati secondo il grado di occupazione.
 
 Sezione 4: Prestazioni sociali
 Art. 9
-Le prestazioni che il datore di lavoro versa ai giudici in caso d’impedimento al
+1 Le prestazioni che il datore di lavoro versa ai giudici in caso d’impedimento al
+
 lavoro dovuto a malattia, infortunio, invalidità, servizio militare, servizio di protezione civile, servizio civile e maternità nonché le prestazioni che il datore di lavoro
 versa ai superstiti in caso di decesso del giudice sono disciplinate dalle disposizioni
 concernenti i rapporti di lavoro del personale dell’Amministrazione federale.
+2 Fino al compimento dei 65 anni i giudici sono assicurati presso la Cassa pensioni
+
+della Confederazione PUBLICA (cassa di previdenza della Confederazione) contro
+le conseguenze economiche di vecchiaia, morte e invalidità.23
+3 Su
+
+richiesta del giudice, la previdenza per la vecchiaia è mantenuta oltre il
+65° anno di età e fino all’età legale di pensionamento. In questo caso, il Tribunale
+competente finanzia i contributi di risparmio del datore di lavoro.24
 
 Sezione 5: Tempo di lavoro, vacanze, congedi
-Art. 10
+Art. 1025
 
 Tempo di lavoro
 
-Per il computo del tempo di lavoro parziale si parte da una durata settimanale ordinaria del lavoro di 42 ore.
+1 L’orario di lavoro basato sulla fiducia e le compensazioni corrispondenti sono retti
+
+dalle disposizioni concernenti i rapporti di lavoro del personale dell’Amministrazione federale. Le deroghe al versamento di un’indennità in contanti devono essere
+approvate dalla commissione amministrativa o dalla direzione del Tribunale.
+2
+
+Per il computo del tempo di lavoro parziale si parte da una durata settimanale
+ordinaria del lavoro di 42 ore.
+
+23
+24
+25
+
+4
+
+Introdotto dal n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1461; FF 2011 7975 7993).
+Introdotto dal n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1461; FF 2011 7975 7993).
+Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1461; FF 2011 7975 7993).
+
+Ordinanza sui giudici
+
 Art. 11
+
+173.711.2
 
 Vacanze
 
@@ -248,21 +293,17 @@ d’età.
 2 Di regola, le vacanze devono essere prese nel corso dell’anno civile in cui nasce il
 
 diritto. Se non è possibile, devono essere prese l’anno successivo.
-
-4
-
-Rapporti di lavoro e retribuzione dei giudici del Tribunale penale federale
-
 Art. 12
-
-173.711.2
 
 Congedo
 
-1 Su richiesta, la direzione del Tribunale può concedere al giudice un congedo.
-2 Nell’esame della richiesta, la direzione del Tribunale tiene conto delle disposizioni
+1 Su
 
-concernenti il congedo del personale dell’Amministrazione federale.
+richiesta, la commissione amministrativa o la direzione del Tribunale può
+concedere al giudice un congedo.26
+2 Nell’esame della richiesta, la commissione amministrativa o la direzione del
+Tribunale tiene conto delle disposizioni concernenti il congedo del personale
+dell’Amministrazione federale.27
 
 Sezione 6: Rimborso delle spese
 Art. 13
@@ -272,6 +313,10 @@ loro funzione.
 2 Gli importi stabiliti dal Dipartimento federale delle finanze per il personale fede-
 
 rale si applicano per analogia per:
+
+26
+27
+
 a.
 
 pasti, alloggio e viaggi;
@@ -292,6 +337,17 @@ e.
 
 spese di rappresentanza.
 
+Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1461; FF 2011 7975 7993).
+Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1461; FF 2011 7975 7993).
+
+5
+
+173.711.2
+
+Autorità giudiziarie federali
+
 Sezione 7: Obblighi dei giudici
 Art. 14
 
@@ -305,30 +361,27 @@ Segreto d’ufficio
 1 I giudici sono tenuti a mantenere il segreto d’ufficio sui fatti di cui sono venuti a
 
 conoscenza nell’esercizio della loro funzione e che sono per loro natura confidenziali.
-2 La direzione del Tribunale federale è considerata autorità superiore competente per
+2 La commissione amministrativa o la direzione del Tribunale è considerata autorità
 
-sciogliere dal segreto d’ufficio (art. 320 n. 2 del Codice penale20).
+superiore competente per sciogliere dal segreto d’ufficio (art. 320 n. 2 del Codice
+penale28).29
 
 Sezione 8: Disposizione finale
 Art. 16
 La presente ordinanza dell’Assemblea federale entra in vigore simultaneamente alla
 legge federale del 4 ottobre 2002 sul Tribunale penale federale il 1° agosto 2003.
-20
 
-RS 311.0
-
-5
-
-173.711.2
-
-Autorità giudiziarie federali
-
-Disposizione transitoria della modifica del 6 ottobre 200621
+Disposizione transitoria della modifica del 6 ottobre 200630
 Per i giudici del Tribunale penale federale che sono stati eletti dall’Assemblea federale il 1° ottobre 2003 l’articolo 5 capoverso 3 nel tenore del 6 ottobre 2006 vale
 soltanto a partire dall’inizio del secondo mandato.
 
-21
+28
+29
+30
 
 6
 
+RS 311.0
+Nuovo testo giusta il n. I dell’O dell’AF del 16 mar. 2012, in vigore dal 1° apr. 2012
+(RU 2012 1461; FF 2011 7975 7993).
 RU 2006 4217; FF 2006 2021
