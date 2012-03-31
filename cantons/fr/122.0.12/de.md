@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/18751/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/18755/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -15,7 +15,6 @@ vom 12. März 2002
 
 über die Zuständigkeitsbereiche der Direktionen des
 Staatsrats und der Staatskanzlei (ZDirV)
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 46 und 48 Abs. 2 des Gesetzes vom 16. Oktober
 2001 über die Organisation des Staatsrates und der Verwaltung (SVOG);
@@ -34,7 +33,9 @@ f) die Finanzdirektion (FIND);
 g) die Raumplanungs-, Umwelt- und Baudirektion (RUBD).
 2. Zuständigkeitsbereiche der Direktionen und der Staatskanzlei
 Art. 2
+
 Direktion für Erziehung, Kultur und Sport
+
 Der Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport
 umfasst:
 a) die obligatorische Schule;
@@ -88,9 +89,10 @@ Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 122.0.12
 
 n) die Aufsicht über die Einrichtungen der beruflichen Vorsorge und die
-Stiftungen,
-o) …
-p) …
+Stiftungen;
+o) die Integration der Migrantinnen und Migranten und die
+Rassismusprävention ;
+p) die Entwicklungszusammenarbeit,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 4
 
@@ -124,26 +126,18 @@ Volkswirtschaftsdirektion
 
 Der Zuständigkeitsbereich der Volkswirtschaftsdirektion umfasst:
 a) die Wirtschaftsförderung;
-
 3
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
-b)
-c)
-d)
-e)
-f)
-g)
-
-die Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit;
-die Arbeitsbeziehungen;
-den Arbeitnehmerschutz;
-das Handelsregister;
-die Berufsbildung;
-den beruflichen Unterricht in den gewerblichen, industriellen,
+b) die Beschäftigungspolitik und die Bekämpfung der Arbeitslosigkeit;
+c) die Arbeitsbeziehungen;
+d) den Arbeitnehmerschutz;
+e) das Handelsregister;
+f) die Berufsbildung;
+g) den beruflichen Unterricht in den gewerblichen, industriellen,
 kaufmännischen und technischen Berufen und in den Berufen der
 Gesundheit, der sozialen Arbeit und der bildenden Kunst sowie die
 berufsorientierte Weiterbildung;
@@ -186,9 +180,12 @@ m) die Unterhaltsbeiträge;
 n) den
 Jugendschutz
 und
-die
-familienergänzenden
 Tagesbetreuungseinrichtungen;
+
+die
+
+familienergänzenden
+
 o) die Opferhilfe;
 p) die Gleichstellung von Frau und Mann und die Familie;
 q) die Aufnahme und die Betreuung von Asylsuchenden und Flüchtlingen,
@@ -219,19 +216,18 @@ Kundenbeziehungen
 zu
 den
 Postund
-Telekommunikationsunternehmen,
+Telekommunikationsunternehmen;
+r) die humanitäre Hilfe,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 
 5
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
-Art. 8
-
 122.0.12
 
+Art. 8
 Raumplanungs-, Umwelt- und Baudirektion
-
 Der Zuständigkeitsbereich der Raumplanungs-, Umwelt- und Baudirektion
 umfasst:
 a) die Raumplanung;
@@ -243,7 +239,10 @@ d) den Natur- und Landschaftsschutz;
 e) die Koordination der Schutzmassnahmen gegen Naturgefahren;
 f) den Wasserbau;
 g) die öffentlichen Sachen des Kantons;
-gbis) die Planung und Lenkung der Mobilität;
+gbis)
+
+die Planung und Lenkung der Mobilität;
+
 h) die Strassen;
 i) die Strassensignalisation und die Reklamen;
 j) die Gebäude und das Mobiliar des Staates;
@@ -287,9 +286,7 @@ Der Beschluss vom 11. Dezember 2001 über die provisorische Festlegung
 der Zuständigkeitsbereiche und Benennungen der Direktionen (SGF
 122.0.12) wird aufgehoben.
 Art. 11
-
 Vollzug
-
 Die Finanzdirektion wird zusammen mit der Konferenz
 Generalsekretäre mit dem Vollzug dieser Verordnung beauftragt.
 Art. 12
