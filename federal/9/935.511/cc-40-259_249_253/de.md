@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/40/259_249_253"
 title: "Verordnung vom 27. Mai 1924 zum Bundesgesetz betreffend die Lotterien und die gewerbsmässigen Wetten (LV)"
 short: "LV"
 lang: "de"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/259_249_253/20080801/de/pdf-a/fedlex-data-admin-ch-eli-cc-40-259_249_253-20080801-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/259_249_253/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-40-259_249_253-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und die gewerbsmässigen Wetten
 935.511
 
 (LV)1
-vom 27. Mai 1924 (Stand am 1. August 2008)
+vom 27. Mai 1924 (Stand am 1. April 2012)
 
 Der Schweizerische Bundesrat,
 in Vollziehung des Bundesgesetzes vom 8. Juni 19232 betreffend die Lotterien
@@ -33,6 +33,7 @@ Art. 25
 Art. 3
 Die Beamten des Bundes, welche in Ausübung ihrer Amtlichen Tätigkeit von einer
 Übertretung der Bestimmungen des Gesetzes und dieser Verordnung Kenntnis erhalten, sind zur Anzeige an die Polizeiabteilung des Eidgenössischen Justiz- und Polizeidepartements6 verpflichtet. Beweismittel sind beizulegen oder zu bezeichnen.
+Art. 47
 
 AS 40 259 und BS 10 267
 1
@@ -46,19 +47,19 @@ ganzen Erlass berücksichtigt.
 4
 Bezeichnung gemäss Art. 1 des BRB vom 16. Juli 1942 (AS 58 701).
 5
-Aufgehoben durch Ziff. II 105 der V vom 8. Nov. 2006 über die Anpassung von
-Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+Aufgehoben durch Ziff. II 105 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
 1. Jan. 2007 (AS 2006 4705).
 6
 Bezeichnung gemäss Art. 1 des BRB vom 16. Juli 1942 (AS 58 701).
+7
+Aufgehoben durch Ziff. IV 79 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 
 1
 
 935.511
 
 Dienstleistungsgewerbe
-
-Art. 47
 
 2. Lotterien zu gemeinnützigen oder wohltätigen Zwecken
 Art. 58
@@ -112,21 +113,15 @@ totale Lotteriesumme zu melden.
 
 gung. Es wird anhand der Angaben eine Gesamtübersicht ausarbeiten und in geeigneter Weise veröffentlichen.
 
-3. …9
-Art. 6–1210
+3. …
+Art. 6–129
 
-7
 8
 9
-10
 
 2
 
-Aufgehoben durch Ziff. IV 79 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 Fassung gemäss Art. 1 des BRB vom 6. Dez. 1948 (AS 1948 1173).
-Aufgehoben durch Ziff. IV 79 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 Aufgehoben durch Ziff. IV 79 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 
@@ -134,21 +129,26 @@ Lotterien und gewerbsmässige Wetten – V
 
 935.511
 
-Art. 13−1511
-Art. 16–2812
+Art. 131510
+Art. 16–2811
 
-4. …13
-Art. 29–3214
+4. …
+Art. 29–3212
 Art. 32
-Art. 33–3515
-Art. 3616
-Art. 3717
+Art. 33–3513
+Art. 3614
+Art. 3715
 
-5.18…
-Art. 38–42
+5. …
+Art. 38–4216
+
+6. Lotterieähnliche Unternehmungen17
+Art. 4318
+Den Lotterien sind gleichgestellt:
+
+10
 
 11
-
 12
 13
 14
@@ -163,14 +163,14 @@ Aufgehoben durch Ziff. IV 79 der V vom 22. Aug. 2007 zur formellen Bereinigung d
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 Aufgehoben durch Ziff. IV 79 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
-Aufgehoben durch Ziff. IV 79 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 Gegenstandslos infolge Zeitablaufs.
 Aufgehoben durch Ziff. IV 79 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 Gegenstandslos infolge Zeitablaufs.
 Aufgehoben durch Ziff. IV 79 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
+Fassung des Tit. gemäss BRB vom 12. Nov. 1926 (AS 42 711).
+Fassung gemäss Art. 1 des BRB vom 10. Mai 1938, in Kraft seit 1. Juli 1938 (AS 54 237).
 
 3
 
@@ -178,52 +178,50 @@ Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 
 Dienstleistungsgewerbe
 
-6. Lotterieähnliche Unternehmungen19
-Art. 4320
-Den Lotterien sind gleichgestellt:
 1.
 
-alle Veranstaltungen, bei denen das Schneeballsystem (Lawinen-, Hydra-,
-Gella- oder Multiplexsystem) zur Anwendung kommt.
-Eine solche Veranstaltung liegt vor, wenn die Lieferung von Waren, die Ausrichtung von Prämien oder andere Leistungen zu Bedingungen in Aussicht
-gestellt werden, die für die Gegenpartei des Veranstalters nur dann einen
-Vorteil bedeuten, wenn es ihr gelingt, weitere Personen zum Abschluss gleicher Geschäfte zu veranlassen;
+…19
 
 2.
 
 Preisausschreiben und Wettbewerbe jeder Art, an denen nur nach Leistung
 eines Einsatzes oder nach Abschluss eines Rechtsgeschäftes teilgenommen
-werden kann und bei denen der Erwerb oder die Höhe der ausgesetzten
-Gewinne wesentlich vom Zufall oder von Umständen abhängig ist, die der
-Teilnehmer nicht kennt;
+werden kann und bei denen der Erwerb oder die Höhe der ausgesetzten Gewinne wesentlich vom Zufall oder von Umständen abhängig ist, die der Teilnehmer nicht kennt;
 
 3.
 
 die Aufstellung und der Betrieb von Verkaufs- sowie von Spielapparaten, die
 weder Geld noch geldvertretende Gegenstände abgeben, sofern es wesentlich
-vom Zufall abhängt, ob der gegen Leistung eines Einsatzes oder bei
-Abschluss eines Rechtsgeschäftes in Aussicht gestellte Gewinn anfällt oder
-von welcher Art oder von welchem Wert er ist.
+vom Zufall abhängt, ob der gegen Leistung eines Einsatzes oder bei Abschluss eines Rechtsgeschäftes in Aussicht gestellte Gewinn anfällt oder von
+welcher Art oder von welchem Wert er ist.
 
 7. Massnahmen im Postverkehr
 Art. 44
 1 Der Bewilligungsnachweis nach Artikel 35 Absatz 1 des Gesetzes wird erbracht
 
 durch Vorweisung der von der zuständigen Behörde ausgestellten Bewilligungsurkunde bei der Aufgabepoststelle. Dieser ist eine beglaubigte Abschrift dieser
-Urkunde zu überlassen.21
-2 Wird
+Urkunde zu überlassen.20
+2 Wird der Bewilligungsnachweis nicht erbracht, oder wurde die Bewilligung zu-
 
-der Bewilligungsnachweis nicht erbracht, oder wurde die Bewilligung
-zurückgezogen, so sind die Sendungen dem Versender zurückzugeben.
+rückgezogen, so sind die Sendungen dem Versender zurückzugeben.
+Art. 4521
+Art. 4622
+Auf Sendungen betreffend Wetten (Art. 34 und 37 des Gesetzes) sind die Bestimmungen in Artikel 44 Absatz 1 sinngemäss anwendbar.
 
 19
+
 20
 21
+22
 
 4
 
-Fassung des Tit. gemäss BRB vom 12. Nov. 1926 (AS 42 711).
-Fassung gemäss Art. 1 des BRB vom 10. Mai 1938, in Kraft seit 1. Juli 1938 (AS 54 237).
+Fassung gemäss Art. 4 der V vom 12. Okt. 2011 über das Klagerecht des Bundes im
+Rahmen des BG gegen den unlauteren Wettbewerb, in Kraft seit 1. April 2012
+(AS 2011 4913).
+Fassung gemäss Ziff. II 63 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2779).
+Aufgehoben durch Ziff. II 63 der V vom 1. Dez. 1997 (AS 1997 2779).
 Fassung gemäss Ziff. II 63 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2779).
 
@@ -231,24 +229,15 @@ Lotterien und gewerbsmässige Wetten – V
 
 935.511
 
-Art. 4522
-Art. 4623
-Auf Sendungen betreffend Wetten (Art. 34 und 37 des Gesetzes) sind die Bestimmungen in Artikel 44 Absatz 1 sinngemäss anwendbar.
-
-8.24…
-Art. 47 und 48
+8. …
+Art. 47 und 4823
 
 9. Inkrafttreten
 Art. 49
 Diese Verordnung tritt gleichzeitig mit dem Gesetze am 1. Juli 1924 in Kraft.
 
-22
 23
-24
 
-Aufgehoben durch Ziff. II 63 der V vom 1. Dez. 1997 (AS 1997 2779).
-Fassung gemäss Ziff. II 63 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2779).
 Aufgehoben durch Ziff. IV 79 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2007 4477, 2008 3452).
 

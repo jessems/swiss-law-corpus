@@ -5,18 +5,19 @@ eli: "https://fedlex.data.admin.ch/eli/cc/40/259_249_253"
 title: "Ordonnance du 27 mai 1924 relative à la loi fédérale sur les loteries et les paris professionnels (OLLP)"
 short: "OLLP"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/259_249_253/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-40-259_249_253-20080801-fr-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/259_249_253/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-40-259_249_253-20120401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
-relative à la loi fédérale sur les loteries et
-les paris professionnels (OLLP)1
+relative à la loi fédérale sur les loteries
+et les paris professionnels
 
 935.511
 
-du 27 mai 1924 (Etat le 1er août 2008)
+(OLLP)1
+du 27 mai 1924 (Etat le 1er avril 2012)
 
 Le Conseil fédéral suisse,
 en exécution de la loi fédérale du 8 juin 1923 sur les loteries
@@ -43,17 +44,16 @@ Nouvelle teneur selon le ch. II 63 de l’O du 1er déc. 1997, en vigueur depuis
 RS 935.51
 3
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié). Il a été tenu compte de
-cette modification dans tout le présent texte.
+cette mod. dans tout le présent texte.
 4
-Nouvelle désignation selon l’art. 1er de l’ACF du 16 juillet 1942 (RO 58 703). Il a été tenu
-compte de cette modification dans tout le présent texte.
+Nouvelle désignation selon l’art. 1 de l’ACF du 16 juil. 1942 (RO 58 703). Il a été tenu
+compte de cette mod. dans tout le présent texte.
 5
-Abrogé par le ch. II 105 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
+Abrogé par le ch. II 105 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
+avec effet au 1er janv. 2007 (RO 2006 4705).
 6
-Abrogé par le ch. IV 79 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
+Abrogé par le ch. IV 79 de l’O du 22 août 2007 (Mise à jour formelle du droit fédéral),
+avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
 
 1
 
@@ -113,7 +113,7 @@ communiqués à l’Office fédéral de la police.
 tion des cantons. Il dresse un tableau sur la base de ces indications et le publie d’une
 manière appropriée.
 
-3. …8
+3.8 …
 Art. 6 à 129
 Art. 13 à 1510
 
@@ -124,22 +124,22 @@ Art. 13 à 1510
 
 2
 
-Nouvelle teneur selon l’art. 1er de l’ACF du 6 déc. 1948 (RO 1948 1161).
-Abrogé par le ch. IV 79 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
-Abrogés par le ch. IV 79 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
-Abrogés par le ch. II 105 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
-Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
+Nouvelle teneur selon l’art. 1 de l’ACF du 6 déc. 1948, en vigueur depuis le 1er janv. 1949
+(RO 1948 1161).
+Abrogé par le ch. IV 79 de l’O du 22 août 2007 (Mise à jour formelle du droit fédéral),
+avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
+Abrogés par le ch. IV 79 de l’O du 22 août 2007 (Mise à jour formelle du droit fédéral),
+avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
+Abrogés par le ch. II 105 de l’O du 8 nov. 2006 (Révision totale de la procédure fédérale),
+avec effet au 1er janv. 2007 (RO 2006 4705).
 
-Loteries et paris professionnels – O
+Loteries et paris professionnels. O
 
 935.511
 
 Art. 16 à 2811
 
-4. …12
+4.12 …
 Art. 29 à 3213
 Art. 33 à 3514
 Art. 3615
@@ -151,12 +151,6 @@ Art. 38 à 42
 6. Opérations analogues aux loteries18
 Art. 4319
 Sont assimilés aux loteries:
-1.
-
-toutes les opérations appliquant le procédé dit de la boule de neige (avalanche, Hydra, Gella, Multiplex).
-Sont qualifiées telles les opérations subordonnant la livraison de marchandises, la distribution de primes ou d’autres prestations à des conditions
-ne constituant un avantage pour le preneur que s’il réussit à engager d’autres
-personnes à conclure la même opération;
 
 11
 12
@@ -167,28 +161,11 @@ personnes à conclure la même opération;
 17
 18
 19
+20
 
-Abrogés par le ch. IV 79 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
-Abrogé par le ch. IV 79 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
-Abrogés par le ch. IV 79 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
-Réglementation temporaire sans objet.
-Abrogé par le ch. IV 79 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
-Réglementation temporaire sans objet.
-Abrogé par le ch. IV 79 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
-Nouvelle teneur du titre selon l’ACF du 12 nov. 1926 (RO 42 747).
-Nouvelle teneur selon l’art. 1er de l’ACF du 10 mai 1938, en vigueur depuis le
-1er juillet 1938 (RO 54 237).
+1.
 
-3
-
-935.511
-
-Services
+…20
 
 2.
 
@@ -196,11 +173,34 @@ les concours de tous genres auxquels ne peuvent participer que les personnes
 ayant fait un versement ou conclu un contrat et qui font dépendre
 l’acquisition ou le montant des prix pour une large part du hasard ou de circonstances inconnues au participant;
 
+Abrogés par le ch. IV 79 de l’O du 22 août 2007 (Mise à jour formelle du droit fédéral),
+avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
+Abrogé par le ch. IV 79 de l’O du 22 août 2007 (Mise à jour formelle du droit fédéral),
+avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
+Abrogés par le ch. IV 79 de l’O du 22 août 2007 (Mise à jour formelle du droit fédéral),
+avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
+Réglementation temporaire sans objet.
+Abrogé par le ch. IV 79 de l’O du 22 août 2007 (Mise à jour formelle du droit fédéral),
+avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
+Réglementation temporaire sans objet.
+Abrogé par le ch. IV 79 de l’O du 22 août 2007 (Mise à jour formelle du droit fédéral),
+avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
+Nouvelle teneur du titre selon l’ACF du 12 nov. 1926 (RO 42 747).
+Nouvelle teneur selon l’art. 1er de l’ACF du 10 mai 1938, en vigueur depuis le
+1er juil. 1938 (RO 54 237).
+Abrogé par l’art. 4 de l’O du 12 oct. 2011 (Droit de la Confédération d’intenter une action
+dans le cadre de la loi contre la concurrence déloyale), avec effet au 1er avr. 2012
+(RO 2011 4913).
+
+3
+
+935.511
 3.
 
-l’installation et l’exploitation d’appareils de vente ou de jeu qui ne distribuent ni argent ni objets en tenant lieu, si l’acquisition, la nature ou la
-valeur du prix promis en échange d’un versement ou lors de la conclusion
-d’un contrat dépendent pour une large part du hasard.
+Services
+
+l’installation et l’exploitation d’appareils de vente ou de jeu qui ne distribuent ni argent ni objets en tenant lieu, si l’acquisition, la nature ou la valeur du prix promis en échange d’un versement ou lors de la conclusion d’un
+contrat dépendent pour une large part du hasard.
 
 7. Mesures concernant le trafic postal
 Art. 44
@@ -208,45 +208,34 @@ Art. 44
 
 tation, au bureau postal de consignation, du document d’autorisation dressé par
 l’autorité compétente. Une copie certifiée conforme de ce document doit être remise
-à ce bureau.20
+à ce bureau.21
 2 Si la preuve de l’autorisation n’est pas fournie ou si l’autorisation a été retirée, les
 
 envois doivent être retournés à l’expéditeur.
-Art. 4521
-Art. 4622
+Art. 4522
+Art. 4623
 Les dispositions de l’art. 44, al. 1, sont applicables par analogie aux envois concernant des paris (art. 34 et 37 de la loi).
 
-8.23 …
+8.24 …
 Art. 47 et 48
-
-20
-21
-22
-23
-
-4
-
-Nouvelle teneur selon le ch. II 63 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-Abrogé par le ch. II 63 de l’O du 1er déc. 1997 (RO 1997 2779).
-Nouvelle teneur selon le ch. II 63 de l’O du 1er déc. 1997, en vigueur depuis le
-1er janv. 1998 (RO 1997 2779).
-Abrogés par le ch. IV 79 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).
-
-Loteries et paris professionnels – O
-
-935.511
 
 9. Entrée en vigueur
 Art. 49
 La présente ordonnance entrera en vigueur, en même temps que la loi, le 1er juillet
 1924.
 
-5
+21
+22
+23
+24
 
-935.511
+4
 
-6
-
-Services
+Nouvelle teneur selon le ch. II 63 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+Abrogé par le ch. II 63 de l’O du 1er déc. 1997, avec effet au 1er janv. 1998
+(RO 1997 2779).
+Nouvelle teneur selon le ch. II 63 de l’O du 1er déc. 1997, en vigueur depuis le
+1er janv. 1998 (RO 1997 2779).
+Abrogés par le ch. IV 79 de l’O du 22 août 2007 (Mise à jour formelle du droit fédéral),
+avec effet au 1er août 2008 (RO 2007 4477, 2008 3452).

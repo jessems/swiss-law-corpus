@@ -5,19 +5,17 @@ eli: "https://fedlex.data.admin.ch/eli/cc/40/259_249_253"
 title: "Ordinanza del 27 maggio 1924 relativa alla legge federale concernente le lotterie e le scommesse professionalmente organizzate (OLLS)"
 short: "OLLS"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/259_249_253/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-40-259_249_253-20080801-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/40/259_249_253/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-40-259_249_253-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza relativa alla legge federale
-concernente le lotterie e le scommesse
-professionalmente organizzate
-
 935.511
-
+Ordinanza
+relativa alla legge federale concernente
+le lotterie e le scommesse professionalmente organizzate
 (OLLS)1
-del 27 maggio 1924 (Stato 1° agosto 2008)
+del 27 maggio 1924 (Stato 1° aprile 2012)
 
 Il Consiglio federale svizzero,
 in esecuzione della legge federale dell’8 giugno 19232 concernente le lotterie
@@ -31,7 +29,7 @@ del Dipartimento federale di giustizia e polizia4.
 Art. 25
 Art. 3
 I funzionari della Confederazione che, nell’esercizio delle loro funzioni, vengono a
-conoscenza di una contravvenzione alla legge e alla presente ordinanza, sono obbligati a denunciarla all’Ufficio di polizia del Dipartimento federale di giustizia e polizia , aggiungendo o indicando le prove.
+conoscenza di una contravvenzione alla legge e alla presente ordinanza, sono obbligati a denunciarla all’Ufficio di polizia del Dipartimento federale di giustizia e polizia, aggiungendo o indicando le prove.
 Art. 46
 
 RU 40 253 e CS 10 262
@@ -41,15 +39,14 @@ Nuovo testo giusta il n. II 63 dell’O del 1° dic. 1997, in vigore dal 1° gen
 2
 RS 935.51
 3
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod.
+è tenuto conto in tutto il presente testo.
 4
-Nuova designazione giusta l’art. 1 del DCF del 16 lug. 1942 (RU 58 733). Di detta
-modifica è stato tenuto conto in tutto il presente testo.
+Nuova designazione giusta l’art. 1 del DCF del 16 lug. 1942 (RU 58 733). Di detta mod.
+è tenuto conto in tutto il presente testo.
 5
-Abrogato dal n. II 105 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
-del CF alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal
-1° gen. 2007 (RU 2006 4705).
+Abrogato dal n. II 105 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
+giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
 6
 Abrogato dal n. IV 79 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
@@ -122,22 +119,22 @@ Art. 13 a 1510
 
 2
 
-Nuovo testo giusta l’art. 1 del DCF del 6 dic. 1948 (RU 1948 1135).
+Nuovo testo giusta l’art. 1 del DCF del 6 dic. 1948, in vigore dal 1° gen. 1949
+(RU 1948 1135).
 Abrogato dal n. IV 79 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
 Abrogati dal n. IV 79 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
-Abrogati dal n. II 105 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze
-del CF alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal
-1° gen. 2007 (RU 2006 4705).
+Abrogati dal n. II 105 dell’O dell’8 nov. 2006 (revisione totale dell’organizzazione
+giudiziaria federale), con effetto dal 1° gen. 2007 (RU 2006 4705).
 
-Lotterie e scommesse professionalmente organizzate – O
+Lotterie e scommesse professionalmente organizzate. O
 
 935.511
 
 Art. 16 a 2811
 
-4. …12
+4.12 …
 Art. 29 a 3213
 Art. 33 a 3514
 Art. 3615
@@ -149,11 +146,8 @@ Art. 38 a 42
 6. Imprese affini alle lotterie18
 Art. 4319
 Sono parificate alle lotterie:
-1.
-
-tutte le operazioni nelle quali è applicato il sistema così detto «boule de neige» (Valanga, Hydra, Gella, Multiplex).
-Sono qualificate tali le operazioni che fanno dipendere la consegna di merci,
-la distribuzione di premi o d’altre prestazioni da condizioni che non costituiscono un vantaggio per il prenditore che se egli riesce ad indurre altre persone a conchiudere la stessa operazione;
+1.20 …
+2.
 
 11
 12
@@ -164,6 +158,11 @@ la distribuzione di premi o d’altre prestazioni da condizioni che non costitui
 17
 18
 19
+20
+
+i concorsi di ogni genere ai quali non possono partecipare che le persone che
+hanno fatto un versamento o conchiuso un contratto e che fanno dipendere
+l’acquisto o l’ammontare dei premi in buona parte da azzardo o da circostanze sconosciute al partecipante;
 
 Abrogati dal n. IV 79 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
 diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
@@ -180,20 +179,16 @@ diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
 Nuovo tit. giusta il DCF del 12 nov. 1926 (RU 42 735).
 Nuovo testo giusta l’art. 1 del DCF del 10 mag. 1938, in vigore dal 1° lug. 1938
 (RU 54 244).
+Abrogato dall’art. 4 dell’O del 12 ott. 2011 concernente il diritto di azione della
+Confederazione nel quadro della legge contro la concorrenza sleale, con effetto dal
+1° apr. 2012 (RU 2011 4913).
 
 3
 
 935.511
+3.
 
 Industria
-
-2.
-
-i concorsi di ogni genere ai quali non possono partecipare che le persone che
-hanno fatto un versamento o conchiuso un contratto e che fanno dipendere
-l’acquisto o l’ammontare dei premi in buona parte da azzardo o da circostanze sconosciute al partecipante;
-
-3.
 
 l’impianto e l’esercizio di apparecchi di vendita o di giuochi che non distribuiscono né denaro né oggetti che ne fanno le veci, se l’acquisto, la natura o
 il valore del premio promesso in cambio d’un versamento o all’atto della
@@ -204,45 +199,34 @@ Art. 44
 1 La prova dell’autorizzazione secondo l’articolo 35 capoverso 1 della legge è fornita
 
 dalla presentazione del documento d’autorizzazione, steso dall’autorità competente,
-all’ufficio postale d’impostazione. A quest’ufficio dovrà essere data una copia certificata conforme del detto documento.20
+all’ufficio postale d’impostazione. A quest’ufficio dovrà essere data una copia certificata conforme del detto documento.21
 2 Se la prova dell’autorizzazione non è fornita o se l’autorizzazione è stata ritirata, le
 
 spedizioni devono essere ritornate allo speditore.
-Art. 4521
-Art. 4622
+Art. 4522
+Art. 4623
 Le disposizioni dell’articolo 44 capoverso 1 sono applicabili per analogia alle spedizioni concernenti scommesse (art. 34 e 37 della legge).
 
-8.23 …
+8.24 …
 Art. 47 e 48
-
-20
-21
-22
-23
-
-4
-
-Nuovo testo giusta il n. II 63 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2779).
-Abrogato dal n. II 63 dell’O del 1° dic. 1997 (RU 1997 2779).
-Nuovo testo giusta il n. II 63 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
-(RU 1997 2779).
-Abrogato dal n. IV 79 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
-
-Lotterie e scommesse professionalmente organizzate – O
-
-935.511
 
 9. Entrata in vigore
 Art. 49
 La presente ordinanza entrerà in vigore, nello stesso tempo della legge, il 1° luglio
 1924.
 
-5
+21
+22
+23
+24
 
-935.511
+4
 
-6
-
-Industria
+Nuovo testo giusta il n. II 63 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2779).
+Abrogato dal n. II 63 dell’O del 1° dic. 1997, con effetto dal 1 gen. 1998
+(RU 1997 2779).
+Nuovo testo giusta il n. II 63 dell’O del 1° dic. 1997, in vigore dal 1° gen. 1998
+(RU 1997 2779).
+Abrogato dal n. IV 79 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del
+diritto federale, con effetto dal 1° ago. 2008 (RU 2007 4477, 2008 3453).
