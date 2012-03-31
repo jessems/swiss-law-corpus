@@ -4,8 +4,8 @@ sr: "974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190"
 title: "Ordonnance du 6 mai 1992 sur la coopération renforcée avec les Etats d'Europe de l'Est"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1190_1190_1190-20100401-fr-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1190_1190_1190/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1190_1190_1190-20120401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ avec les Etats d’Europe de l’Est1
 
 974.11
 
-du 6 mai 1992 (Etat le 1er avril 2010)
+du 6 mai 1992 (Etat le 1er avril 2012)
 
 Le Conseil fédéral suisse,
-vu l’art. 18 de l’arrêté fédéral du 24 mars 1995 concernant la coopération avec
-les Etats d’Europe de l’Est2 (arrêté fédéral),
-vu l’art. 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et de
-l’administration3,4
+vu l’art. 19 de la loi fédérale du 24 mars 2006 sur la coopération avec les Etats
+d’Europe de l’Est2,
+vu l’art. 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et
+de l’administration3,4
 arrête:
 Art. 1
 
@@ -55,19 +55,16 @@ RO 1992 1190
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1998
 (RO 1998 848).
 2
+RS 974.1
 3
-4
-5
-6
-
-[RO 1998 868, 2000 1915 annexe ch. 3. RO 2007 2387 art. 20]. Voir actuellement la LF du
-24 mars 2006 (RS 974.1).
-
 RS 172.010
-Nouvelle teneur selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1998
-(RO 1998 848).
+4
+Nouvelle teneur selon le ch. I de l’O du 15 fév. 2012, en vigueur depuis le 1er avril 2012
+(RO 2012 935).
+5
 Nouveau terme selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1998
 (RO 1998 848). Il a été tenu compte de cette modification dans tout le présent texte.
+6
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 
 1
@@ -165,13 +162,13 @@ Art. 714
 Compétences financières
 
 1 Le Conseil fédéral décide des mesures dont le coût dépasse 20 millions de francs.
-2 Le SECO ou le DFE décident en accord avec le Département fédéral des finances
+2 Le DFAE ou le DFE décident en accord avec le Département fédéral des finances
 
-des mesures dont le coût est inférieur à 20 millions mais supérieur à 5 millions de
-francs.
-3 La Direction du développement et de la coopération ou le SECO décident des
+des mesures dont le coût est de 20 millions de francs au plus mais supérieur à
+10 millions de francs.15
+3 La DDC ou le SECO décident des mesures dont le coût est de 10 millions de francs
 
-mesures dont le coût est compris entre 1 million et 5 millions de francs.
+au plus mais supérieur à 1 million de francs.16
 4 Le responsable de l’ensemble du programme au DFAE ou au DFE décide des
 
 mesures dont le coût ne dépasse pas 1 million de francs.
@@ -181,7 +178,7 @@ Dépassements de crédits
 
 Lorsque le coût d’exécution des mesures décidées ne dépasse pas de plus d’un quart
 le montant prévu, les dépenses supplémentaires peuvent être décidées par les départements, les offices fédéraux compétents ou les responsables de l’ensemble du programme au DFAE ou au DFE, dans les limites de leurs compétences financières.
-Art. 915
+Art. 917
 
 Modifications
 
@@ -193,7 +190,7 @@ Forme des décisions
 1 Les mesures, les dépassements de crédits et les modifications font l’objet de déci-
 
 sions écrites dûment motivées.
-2 Les décisions relatives à l’adjudication ne sont pas des décisions.16
+2 Les décisions relatives à l’adjudication ne sont pas des décisions.18
 
 12
 13
@@ -201,6 +198,7 @@ sions écrites dûment motivées.
 
 15
 16
+17
 
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1998
 (RO 1998 848).
@@ -208,15 +206,17 @@ RS 974.01
 Nouvelle teneur selon le ch. I 11 de l’O du 26 juin 1996 sur l’attribution de nouvelles
 compétences de décision dans l’administration fédérale, en vigueur depuis le 1er août
 1996 (RO 1996 2243).
+Nouvelle teneur selon le ch. I de l’O du 15 fév. 2012, en vigueur depuis le 1er avril 2012
+(RO 2012 935)
+Nouvelle teneur selon le ch. I de l’O du 15 fév. 2012, en vigueur depuis le 1er avril 2012
+(RO 2012 935)
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1998
-(RO 1998 848).
-Introduit par le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1998
 (RO 1998 848).
 
 3
 
 974.11
-Art. 1117
+Art. 1119
 
 Coopération économique et technique internationale
 
@@ -225,16 +225,16 @@ avec les pays en développement et les pays en transition
 
 Pour la coopération économique avec l’Europe de l’Est, la Confédération peut faire
 appel à la société visée à l’art. 30a à 30d de l’ordonnance du 12 décembre 1977
-concernant la coopération au développement et l’aide humanitaire internationales18,
+concernant la coopération au développement et l’aide humanitaire internationales20,
 qui appuie la Confédération dans la coopération économique avec les pays en développement et les pays en transition.
-Art. 11a19
+Art. 11a21
 
 Emoluments pour les garanties de crédit
 
 1 Les émoluments pour les garanties de crédit sont calculés d’après les bases figurant
 
 aux art. 13, 13a et 13d, al. 1, de l’ordonnance du 15 janvier 1969 sur la garantie
-contre les risques à l’exportation20.
+contre les risques à l’exportation22.
 2 Pour les suppléments, les rabais et la restitution des émoluments, les art. 13b, 13c,
 
 al. 1 et 2, et l’art. 15 de ladite ordonnance sont applicables par analogie; le SECO
@@ -243,7 +243,7 @@ rabais en fonction de la situation particulière qui règne dans chaque état d�
 l’Est.
 3 L’émolument est à verser pendant le délai indiqué dans la décision.
 
-Art. 1221
+Art. 1223
 
 Exécution
 
@@ -254,7 +254,7 @@ public de nature technique.
 2 Le personnel nécessaire à l’exécution des mesures peut être engagé à la charge du
 
 crédit de programme.
-Art. 1322
+Art. 1324
 
 Contrôle des engagements
 
@@ -264,25 +264,27 @@ gramme.
 2 Le SECO communique sans délai à la DDC les engagements que le DFE ou lui-
 
 même auront pris.
-
-17
 18
 19
 20
-
 21
 22
 
+23
+24
+
 4
 
-Nouvelle teneur selon le ch. II de l'O du 5 mars 2010, en vigueur depuis le 1er avril 2010
+Introduit par le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1998
+(RO 1998 848).
+Nouvelle teneur selon le ch. II de l’O du 5 mars 2010, en vigueur depuis le 1er avril 2010
 (RO 2010 933).
 RS 974.01
 Introduit par le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1998
 (RO 1998 848).
 [RO 1969 68, 1973 1026, 1981 59, 1985 356, 1989 628, 1991 2645, 1993 879 annexe 3
-ch. 42, 1994 1509, 1996 1743 2446. RO 1998 1624 art. 34]. Voir actuellement l’O du
-15 juin 1998 sur la garantie contre les risques à l’exportation (RS 946.111).
+ch. 42, 1994 1509, 1996 1743 2446. RO 1998 1624 art. 34]. Voir actuellement «l’O du
+25 oct. 2006 sur l’Assurance suisse contre les risques à l’exportation (RS 946.101)».
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1998
 (RO 1998 848).
 Nouvelle teneur selon le ch. I de l’O du 28 janv. 1998, en vigueur depuis le 1er mars 1998
@@ -307,14 +309,14 @@ Art. 15
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 23 mai 1990 concernant les mesures de renforcement de la coopération avec des Etats de l’Europe de l’Est23 est abrogée.
+L’ordonnance du 23 mai 1990 concernant les mesures de renforcement de la coopération avec des Etats de l’Europe de l’Est25 est abrogée.
 Art. 16
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 6 mai 1992.
 
-23
+25
 
 [RO 1990 862]
 
@@ -324,7 +326,7 @@ La présente ordonnance entre en vigueur le 6 mai 1992.
 
 Coopération économique et technique internationale
 
-Annexe24
+Annexe26
 (art. 3)
 
 Domaine de compétence DDC/SECO dans la coopération avec
@@ -380,7 +382,7 @@ SECO
 – garanties de crédit
 – secteur financier et bancaire extérieur
 
-24
+26
 
 6
 
