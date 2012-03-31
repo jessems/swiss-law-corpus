@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Legge del 20 marzo 2009 sul Tribunale federale dei brevetti (LTFB)"
 short: "LTFB"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120101-it-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120401-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale federale dei brevetti
 173.41
 
 (LTFB)
-del 20 marzo 2009 (Stato 1° gennaio 2012)
+del 20 marzo 2009 (Stato 1° aprile 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 191a capoverso 3 della Costituzione federale1;
@@ -80,6 +80,17 @@ Tribunale federale dei brevetti, a prezzo di costo, e fornisce il personale ammi
 2 Il personale che svolge lavori amministrativi ausiliari per il Tribunale federale dei
 brevetti è sottoposto alla direzione del Tribunale stesso.
 
+Art. 5a3
+
+Protezione dei dati derivanti dall’utilizzazione
+dell’infrastruttura elettronica
+
+1 Per l’utilizzazione dell’infrastruttura elettronica del Tribunale amministrativo fede-
+
+rale, nell’ambito dell’attività amministrativa del Tribunale federale dei brevetti si
+applicano per analogia gli articoli 57i–57q della legge del 21 marzo 19974 sull’organizzazione del Governo e dell’Amministrazione.
+2 Il Tribunale federale dei brevetti emana le disposizioni d’esecuzione necessarie.
+
 Art. 6
 
 Luogo delle sedute e luogo di servizio
@@ -107,7 +118,22 @@ in materia di diritto dei brevetti.
 sufficiente di giudici non di carriera. La maggioranza dei giudici non di carriera
 deve disporre di una formazione tecnica.
 
+3
+
+4
+
+2
+
+Introdotto dal n. II 4 della LF del 1° ott. 2010 (Protezione dei dati derivanti
+dall’utilizzazione dell’infrastruttura elettronica), in vigore dal 1° apr. 2012 (RU 2012 941;
+FF 2009 7407).
+RS 172.010
+
+Legge sul Tribunale federale dei brevetti
+
 Art. 9
+
+173.41
 
 Elezione
 
@@ -131,12 +157,6 @@ rale o di uno dei Tribunali della Confederazione.
 2 Non possono esercitare alcuna attività che pregiudichi l’adempimento della loro
 
 funzione, l’indipendenza del Tribunale o la sua dignità.
-2
-
-Legge sul Tribunale federale dei brevetti
-
-173.41
-
 3 I giudici non possono esercitare alcuna funzione ufficiale per uno Stato estero.
 4 I giudici ordinari non possono esercitare professionalmente la rappresentanza in
 
@@ -182,6 +202,13 @@ gli affini in linea retta e, fino al terzo grado compreso, in linea collaterale.
 
 regola di cui al capoverso 1 lettera d vale, applicata per analogia, anche
 riguardo alle persone che convivono stabilmente.
+
+3
+
+173.41
+
+Autorità giudiziarie federali
+
 Art. 13
 
 Durata della carica
@@ -189,7 +216,7 @@ Durata della carica
 1 I giudici stanno in carica sei anni. La rielezione è possibile.
 2 I giudici che raggiungono l’età ordinaria di pensionamento secondo le disposizioni
 
-della legge del 24 marzo 20003 sul personale federale lasciano la carica alla fine
+della legge del 24 marzo 20005 sul personale federale lasciano la carica alla fine
 dell’anno civile. D’intesa con la direzione del Tribunale, possono essere incaricati di
 portare a termine i procedimenti pendenti di cui si stanno occupando.
 3 I seggi divenuti vacanti sono riassegnati per il resto del periodo.
@@ -200,17 +227,6 @@ Destituzione
 
 L’autorità di nomina può destituire un giudice prima della scadenza del suo mandato
 se:
-
-3
-
-RS 172.220.1
-
-3
-
-173.41
-
-Autorità giudiziarie federali
-
 a.
 
 intenzionalmente o per negligenza grave ha violato gravemente i suoi doveri
@@ -230,7 +246,7 @@ dovere.
 2 I giudici prestano giuramento davanti alla Corte plenaria.
 3 Il giuramento può essere sostituito dalla promessa solenne.
 
-Art. 164
+Art. 166
 Art. 17
 
 Rapporto di lavoro e retribuzione
@@ -248,6 +264,19 @@ federale dei brevetti.
 2 Il presidente è eletto per un intero mandato. La rielezione è possibile.
 3 Il presidente deve avere una formazione giuridica.
 4 Il presidente presiede la Corte plenaria e rappresenta il Tribunale verso l’esterno.
+5
+6
+
+4
+
+RS 172.220.1
+Abrogato dal n. 5 dell'all. alla LF del 17 giu. 2011 (Richieste di soppressione
+dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+
+Legge sul Tribunale federale dei brevetti
+
+173.41
+
 5 La supplenza è assicurata dal vicepresidente.
 
 Art. 19
@@ -266,18 +295,6 @@ Art. 20
 Direzione del Tribunale
 
 1 La direzione del Tribunale è responsabile dell’amministrazione del Tribunale.
-
-4
-
-4
-
-Abrogato dal n. 5 dell'all. alla LF del 17 giu. 2011 (Richieste di soppressione
-dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
-
-Legge sul Tribunale federale dei brevetti
-
-173.41
-
 2 La direzione del Tribunale si compone di tre persone, ossia dei due giudici ordinari
 
 e del vicepresidente. Se la vicepresidenza è esercitata da un giudice ordinario, la
@@ -318,6 +335,13 @@ ambiti specifici in cui il Tribunale deve pronunciarsi.
 5 Il collegio giudicante comprende sempre almeno un giudice ordinario; sono eccet-
 
 tuati i casi di forza maggiore.
+
+5
+
+173.41
+
+Autorità giudiziarie federali
+
 Art. 22
 
 Votazione
@@ -346,11 +370,6 @@ la non entrata nel merito di azioni manifestamente inammissibili;
 b.
 
 le richieste di provvedimenti d’urgenza;
-5
-
-173.41
-
-Autorità giudiziarie federali
 
 c.
 
@@ -364,7 +383,7 @@ tramite acquiescenza o transazione;
 e.
 
 le azioni per il rilascio di una licenza ai sensi dell’articolo 40d della legge
-del 25 giugno 19545 sui brevetti.
+del 25 giugno 19547 sui brevetti.
 
 2 Il presidente può affidare tali compiti o alcuni di essi ad altri giudici con forma-
 
@@ -386,13 +405,24 @@ sultivo.
 Tribunale federale dei brevetti.
 3 Adempiono gli altri compiti che il regolamento affida loro.
 4 Il rapporto di lavoro e la retribuzione dei cancellieri sono retti dalla legge del
-24 marzo 20006 sul personale federale.
+24 marzo 20008 sul personale federale.
 
 Art. 25
 
 Informazione
 
 Il Tribunale federale dei brevetti informa il pubblico sulla sua giurisprudenza.
+7
+8
+
+6
+
+RS 232.14
+RS 172.220.1
+
+Legge sul Tribunale federale dei brevetti
+
+173.41
 
 Capitolo 4: Competenze
 Art. 26
@@ -414,19 +444,6 @@ l’esecuzione delle decisioni che ha adottato in competenza esclusiva.
 2 Gli competono anche altre azioni civili in materia brevettuale, in particolare quelle
 
 riguardanti il diritto a un brevetto o la cessione di brevetti. La competenza del Tribunale federale dei brevetti non esclude quella dei giudici cantonali.
-
-5
-6
-
-6
-
-RS 232.14
-RS 172.220.1
-
-Legge sul Tribunale federale dei brevetti
-
-173.41
-
 3 Il giudice cantonale che deve giudicare la nullità o la violazione del brevetto in via
 
 pregiudiziale o in via d’eccezione assegna alle parti un termine adeguato per promuovere dinanzi al Tribunale federale dei brevetti l’azione per violazione o l’azione
@@ -442,8 +459,20 @@ brevetti sia l’azione sia la domanda riconvenzionale.
 Capitolo 5: Procedura
 Sezione 1: Diritto applicabile
 Art. 27
-La procedura dinanzi al Tribunale federale dei brevetti è retta dal Codice di procedura civile del 19 dicembre 20087, per quanto la legge del 25 giugno 19548 sui
+La procedura dinanzi al Tribunale federale dei brevetti è retta dal Codice di procedura civile del 19 dicembre 20089, per quanto la legge del 25 giugno 195410 sui
 brevetti o la presente legge non dispongano altrimenti.
+
+9
+10
+
+RS 272
+RS 232.14
+
+7
+
+173.41
+
+Autorità giudiziarie federali
 
 Sezione 2: Ricusazione
 Art. 28
@@ -455,27 +484,12 @@ Sezione 3: Rappresentanza delle parti
 Art. 29
 1 Nei procedimenti volti ad appurare la validità di un brevetto, i consulenti in bre-
 
-vetti ai sensi dell’articolo 2 della legge del 20 marzo 20099 sui consulenti in brevetti
-possono rappresentare le parti dinanzi al Tribunale federale dei brevetti, purché
+vetti ai sensi dell’articolo 2 della legge del 20 marzo 200911 sui consulenti in brevetti possono rappresentare le parti dinanzi al Tribunale federale dei brevetti, purché
 esercitino la professione di consulente in brevetti a titolo indipendente.
 2 Su richiesta del Tribunale federale dei brevetti, il consulente in brevetti deve com-
 
 provare l’esercizio indipendente della sua professione mediante la presentazione di
 documenti idonei.
-7
-8
-9
-
-RS 272
-RS 232.14
-RS 935.62
-
-7
-
-173.41
-
-Autorità giudiziarie federali
-
 3 Durante tutte le udienze dinanzi al Tribunale federale dei brevetti, i consulenti in
 
 brevetti ai sensi dell’articolo 2 della legge del 20 marzo 2009 sui consulenti in
@@ -513,6 +527,16 @@ le spese per la copia di atti scritti, per l’invio di citazioni e di altre not
 
 della difficoltà della causa, del modo di condotta processuale e della situazione
 finanziaria delle parti.
+11
+
+8
+
+RS 935.62
+
+Legge sul Tribunale federale dei brevetti
+
+173.41
+
 3 Di regola il suo importo è di 1000–150 000 franchi.
 4 Se motivi particolari lo giustificano, nel fissare la tassa di giustizia il Tribunale
 
@@ -540,13 +564,7 @@ Liquidazione delle spese giudiziarie in caso di gratuito patrocinio
 sono liquidate come segue:
 a.
 
-8
-
 il patrocinatore d’ufficio è indennizzato adeguatamente dal Tribunale federale dei brevetti;
-
-Legge sul Tribunale federale dei brevetti
-
-173.41
 
 b.
 
@@ -579,7 +597,13 @@ giuridica.
 2 Il giudice dell’istruzione può rivolgersi in ogni momento a un giudice con forma-
 
 zione tecnica; quest’ultimo ha voto consultivo.
+
+9
+
+173.41
 Art. 36
+
+Autorità giudiziarie federali
 
 Lingua del procedimento
 
@@ -604,13 +628,6 @@ Sezione 6: Perizie
 Art. 37
 1 Il perito presenta una perizia scritta.
 2 Le parti hanno la possibilità di presentare osservazioni scritte in merito alla perizia.
-
-9
-
-173.41
-
-Autorità giudiziarie federali
-
 3 Se un giudice con formazione tecnica vanta particolari conoscenze specifiche in
 
 materia, il suo parere è messo a verbale. Le parti hanno la possibilità di pronunciarsi
@@ -621,6 +638,12 @@ Art. 38
 Chiusa l’assunzione delle prove, il Tribunale federale dei brevetti, previa richiesta
 motivata, dà alle parti facoltà di esprimersi per scritto in merito alle risultanze probatorie.
 
+10
+
+Legge sul Tribunale federale dei brevetti
+
+173.41
+
 Sezione 8:
 Procedura e decisione per il rilascio di una licenza e per la modifica
 delle condizioni per il rilascio di una licenza secondo l’articolo 40d
@@ -628,9 +651,9 @@ della legge sui brevetti
 Art. 39
 1 La procedura di rilascio di una licenza e di modifica delle condizioni per il rilascio
 
-di una licenza secondo l’articolo 40d della legge del 25 giugno 195410 sui brevetti è
+di una licenza secondo l’articolo 40d della legge del 25 giugno 195412 sui brevetti è
 avviata con un’azione proposta in una delle forme previste dall’articolo 130 del
-Codice di procedura civile11.12
+Codice di procedura civile13.14
 2 La procedura deve essere conclusa entro un mese dal promovimento dell’azione.
 3 Per il rimanente si applicano le disposizioni del Codice di procedura civile del
 
@@ -648,34 +671,25 @@ Disposizione transitoria
 
 Il Tribunale federale dei brevetti giudica, in quanto sia competente, le cause pendenti dinanzi ai giudici cantonali al momento dell’entrata in vigore della presente
 legge, purché il dibattimento non abbia ancora avuto luogo.
-
-10
-11
-12
-
-10
-
-RS 232.14
-RS 272
-RU 2010 6413
-
-Legge sul Tribunale federale dei brevetti
-
 Art. 42
-
-173.41
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° marzo 201013
-Art. 21, 23, 26–32 e 34–41: 1° gennaio 201214
+Data dell’entrata in vigore: 1° marzo 201015
+Art. 21, 23, 26–32 e 34–41: 1° gennaio 201216
 
+12
 13
 14
+15
+16
 
+RS 232.14
+RS 272
+RU 2010 6413
 DCF del 16 dic. 2009
 O dell’11 mag. 2011 (RU 2011 2241).
 
@@ -690,9 +704,9 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
-…15
+…17
 
-15
+17
 
 12
 

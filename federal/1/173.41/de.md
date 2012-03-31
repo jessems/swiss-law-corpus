@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Bundesgesetz vom 20. März 2009 über das Bundespatentgericht (Patentgerichtsgesetz, PatGG)"
 short: "PatGG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120101-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.41
 
 (Patentgerichtsgesetz, PatGG)
-vom 20. März 2009 (Stand am 1. Januar 2012)
+vom 20. März 2009 (Stand am 1. April 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 191a Absatz 3 der Bundesverfassung1,
@@ -77,13 +77,23 @@ zu Selbstkosten zur Verfügung und stellt das Personal zur Erfüllung der admini
 2 Das Personal für administrative Hilfsarbeiten ist in seiner Tätigkeit für das Bun-
 
 despatentgericht dessen Gerichtsleitung unterstellt.
+Art. 5a3
+
+Datenschutz bei der Benutzung der elektronischen Infrastruktur
+
+1 Für die Benutzung der elektronischen Infrastruktur des Bundesverwaltungsgerichts
+
+finden im Rahmen der Verwaltungstätigkeit des Bundespatentgerichts die Artikel 57i–57q des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März
+19974 sinngemäss Anwendung.
+2 Das Bundespatentgericht erlässt die Ausführungsbestimmungen.
+
 Art. 6
 
 Tagungs- und Dienstort
 
-Das Bundespatentgericht tagt am Sitz des Bundesverwaltungsgerichts. Dieser
-Tagungsort gilt auch als Dienstort für die hauptamtlichen Richterinnen und Richter,
-die Gerichtsschreiberinnen und Gerichtsschreiber sowie das Personal für administrative Hilfsarbeiten.
+Das Bundespatentgericht tagt am Sitz des Bundesverwaltungsgerichts. Dieser Tagungsort gilt auch als Dienstort für die hauptamtlichen Richterinnen und Richter, die
+Gerichtsschreiberinnen und Gerichtsschreiber sowie das Personal für administrative
+Hilfsarbeiten.
 Art. 7
 
 Besonderer Tagungsort
@@ -103,7 +113,21 @@ Patentrechts verfügen.
 2 Dem Bundespatentgericht gehören zwei hauptamtliche Richterinnen beziehungs-
 
 weise Richter sowie eine ausreichende Anzahl nebenamtlicher Richterinnen beziehungsweise Richter an. Die Mehrheit der nebenamtlichen Richterinnen beziehungsweise Richter muss technisch ausgebildet sein.
+
+3
+4
+
+2
+
+Eingefügt durch Ziff. II 4 des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der
+elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
+SR 172.010
+
+Patentgerichtsgesetz
+
 Art. 9
+
+173.41
 
 Wahl
 
@@ -115,14 +139,7 @@ der Amtssprachen zu achten.
 4 Bei der Vorbereitung der Wahl können das IGE sowie die im Patentwesen tätigen
 
 Fachorganisationen und interessierten Kreise angehört werden.
-
-2
-
-Patentgerichtsgesetz
-
 Art. 10
-
-173.41
 
 Unvereinbarkeit in der Tätigkeit
 
@@ -147,8 +164,7 @@ Art. 11
 Andere Beschäftigungen
 
 Für die Ausübung einer anderen Erwerbstätigkeit ausserhalb des Gerichts bedürfen
-hauptamtliche Richterinnen und Richter, die im Teilpensum tätig sind, einer
-Ermächtigung der Gerichtsleitung.
+hauptamtliche Richterinnen und Richter, die im Teilpensum tätig sind, einer Ermächtigung der Gerichtsleitung.
 Art. 12
 
 Unvereinbarkeit in der Person
@@ -177,6 +193,13 @@ Seitenlinie.
 2 Die Regelung von Absatz 1 Buchstabe d gilt bei dauernden Lebensgemeinschaften
 
 sinngemäss.
+
+3
+
+173.41
+
+Eidgenössische richterliche Behörden
+
 Art. 13
 
 Amtsdauer
@@ -186,17 +209,7 @@ Amtsdauer
 ist zulässig.
 2 Richterinnen und Richter scheiden am Ende des Jahres aus ihrem Amt aus, in dem
 
-sie das ordentliche Rücktrittsalter nach den Bestimmungen des Bundespersonalgesetzes vom 24. März 20003 erreichen. Sind sie zu diesem Zeitpunkt noch mit
-3
-
-SR 172.220.1
-
-3
-
-173.41
-
-Eidgenössische richterliche Behörden
-
+sie das ordentliche Rücktrittsalter nach den Bestimmungen des Bundespersonalgesetzes vom 24. März 20005 erreichen. Sind sie zu diesem Zeitpunkt noch mit
 hängigen Verfahren befasst, so können sie im Einvernehmen mit der Gerichtsleitung
 mit deren Erledigung betraut werden.
 3 Frei gewordene Stellen werden für den Rest der Amtsdauer wieder besetzt.
@@ -225,7 +238,7 @@ Pflichterfüllung vereidigt.
 2 Sie leisten den Eid vor dem Gesamtgericht.
 3 Statt des Eids kann ein Gelübde abgelegt werden.
 
-Art. 164
+Art. 166
 Art. 17
 
 Arbeitsverhältnis und Besoldung
@@ -240,6 +253,20 @@ Präsidium
 1 Die Bundesversammlung wählt eine hauptamtliche Richterin oder einen haupt-
 
 amtlichen Richter zur Präsidentin beziehungsweise zum Präsidenten des Bundespatentgerichts.
+
+5
+6
+
+4
+
+SR 172.220.1
+Aufgehoben durch Anhang Ziff. 5 des BG vom 17. Juni 2011 (Gesuche um Aufhebung
+der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+
+Patentgerichtsgesetz
+
+173.41
+
 2 Die Präsidentin oder der Präsident wird für die volle Amtsdauer gewählt. Die
 
 Wiederwahl ist zulässig.
@@ -251,19 +278,7 @@ sen.
 
 Stellvertretung wird durch die Vizepräsidentin oder den Vizepräsidenten
 ausgeübt.
-
-4
-
-4
-
-Aufgehoben durch Anhang Ziff. 5 des BG vom 17. Juni 2011 (Gesuche um Aufhebung
-der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
-
-Patentgerichtsgesetz
-
 Art. 19
-
-173.41
 
 Gesamtgericht
 
@@ -291,9 +306,10 @@ in einem Reglement vorgesehen werden.
 
 a.
 
-den Erlass von Reglementen über die Organisation und Verwaltung des
-Gerichts, die Geschäftsverteilung, die Zusammensetzung der Spruchkörper,
-die Information, die Gerichtsgebühren sowie die Entschädigungen an Parteien, amtliche Vertreterinnen und Vertreter, Sachverständige sowie Zeuginnen und Zeugen;
+den Erlass von Reglementen über die Organisation und Verwaltung des Gerichts, die Geschäftsverteilung, die Zusammensetzung der Spruchkörper, die
+Information, die Gerichtsgebühren sowie die Entschädigungen an Parteien,
+amtliche Vertreterinnen und Vertreter, Sachverständige sowie Zeuginnen
+und Zeugen;
 
 b.
 
@@ -311,6 +327,13 @@ sein muss.
 
 sonen, wobei mindestens eine Person technisch und eine Person juristisch ausgebildet sein muss, wenn dies im Interesse der Rechtsfortbildung oder der Einheit der
 Rechtsprechung angezeigt ist.
+
+5
+
+173.41
+
+Eidgenössische richterliche Behörden
+
 3 Sind im Streitfall mehrere technische Sachgebiete zu beurteilen, so entscheidet das
 
 Gericht auf präsidiale Anordnung als Spruchkörper aus bis zu sieben Personen, von
@@ -321,13 +344,7 @@ dem im Streitfall in Frage stehenden technischen Sachgebiet vorgenommen.
 5 Dem Spruchkörper muss immer mindestens eine hauptamtliche Richterin oder ein
 
 hauptamtlicher Richter angehören; ausgenommen sind Fälle höherer Gewalt.
-
-5
-
-173.41
 Art. 22
-
-Eidgenössische richterliche Behörden
 
 Abstimmung
 
@@ -370,7 +387,7 @@ Anerkennung oder Vergleichs;
 e.
 
 Klagen auf Erteilung einer Lizenz nach Artikel 40d des Patentgesetzes vom
-25. Juni 19545.
+25. Juni 19547.
 
 2 Er
 
@@ -380,7 +397,18 @@ diesen oder einzelnen dieser Aufgaben betrauen.
 3 Wenn die rechtlichen oder tatsächlichen Verhältnisse es erfordern, kann die Ein-
 
 zelrichterin beziehungsweise der Einzelrichter bei Gesuchen um vorsorgliche Massnahmen mit zwei weiteren Richterinnen oder Richtern in Dreierbesetzung entscheiden. Ist das Verständnis eines technischen Sachverhalts für den Entscheid von besonderer Bedeutung, muss in Dreierbesetzung entschieden werden.
+
+7
+
+6
+
+SR 232.14
+
+Patentgerichtsgesetz
+
 Art. 24
+
+173.41
 
 Gerichtsschreiberinnen und Gerichtsschreiber
 
@@ -393,21 +421,8 @@ rate und redigieren die Entscheide des Bundespatentgerichts.
 3 Sie erfüllen weitere Aufgaben, die ihnen in einem Reglement übertragen werden.
 4 Das Arbeitsverhältnis und die Besoldung der Gerichtsschreiberinnen und Gerichts-
 
-schreiber richten sich nach dem Bundespersonalgesetz vom 24. März 20006.
-
-5
-6
-
-6
-
-SR 232.14
-SR 172.220.1
-
-Patentgerichtsgesetz
-
+schreiber richten sich nach dem Bundespersonalgesetz vom 24. März 20008.
 Art. 25
-
-173.41
 
 Information
 
@@ -431,13 +446,9 @@ c.
 
 die Vollstreckung seiner in ausschliesslicher Zuständigkeit getroffenen Entscheide.
 
-2 Es
+2 Es ist zuständig auch für andere Zivilklagen, die in Sachzusammenhang mit Paten-
 
-ist zuständig auch für andere Zivilklagen, die in Sachzusammenhang mit
-Patenten stehen, insbesondere betreffend die Berechtigung an Patenten oder deren
-Übertragung. Die Zuständigkeit des Bundespatentgerichts schliesst diejenige der
-kantonalen Gerichte nicht aus.
-
+ten stehen, insbesondere betreffend die Berechtigung an Patenten oder deren Übertragung. Die Zuständigkeit des Bundespatentgerichts schliesst diejenige der kantonalen Gerichte nicht aus.
 3 Ist vor dem kantonalen Gericht vorfrageweise oder einredeweise die Nichtigkeit
 
 oder Verletzung eines Patents zu beurteilen, so setzt die Richterin oder der Richter
@@ -451,23 +462,21 @@ das Verfahren wieder auf und die Vorfrage oder Einrede bleibt unberücksichtigt.
 tigkeit oder der Verletzung eines Patents, so überweist das kantonale Gericht beide
 Klagen an das Bundespatentgericht.
 
-5. Kapitel: Verfahren
-1. Abschnitt: Anwendbares Recht
-Art. 27
-Das Verfahren vor dem Bundespatentgericht richtet sich nach der Zivilprozessordnung vom 19. Dezember 20087, soweit das Patentgesetz vom 25. Juni 19548 oder
-dieses Gesetz nichts anderes bestimmt.
-
-7
 8
 
-SR 272
-SR 232.14
+SR 172.220.1
 
 7
 
 173.41
 
 Eidgenössische richterliche Behörden
+
+5. Kapitel: Verfahren
+1. Abschnitt: Anwendbares Recht
+Art. 27
+Das Verfahren vor dem Bundespatentgericht richtet sich nach der Zivilprozessordnung vom 19. Dezember 20089, soweit das Patentgesetz vom 25. Juni 195410 oder
+dieses Gesetz nichts anderes bestimmt.
 
 2. Abschnitt: Ausstand
 Art. 28
@@ -480,7 +489,7 @@ Art. 29
 1 In Verfahren betreffend den Bestand eines Patents können auch Patentanwältinnen
 
 oder Patentanwälte im Sinne von Artikel 2 des Patentanwaltsgesetzes vom 20. März
-20099 als Parteivertretung vor dem Bundespatentgericht auftreten, sofern sie den
+200911 als Parteivertretung vor dem Bundespatentgericht auftreten, sofern sie den
 Patentanwaltsberuf unabhängig ausüben.
 2 Die unabhängige Ausübung ihres Berufes ist auf Aufforderung des Bundespatent-
 
@@ -495,6 +504,13 @@ Art. 30
 Prozesskosten
 
 Prozesskosten sind:
+
+9
+10
+11
+
+8
+
 a.
 
 die Gerichtskosten;
@@ -503,7 +519,15 @@ b.
 
 die Parteientschädigung.
 
+SR 272
+SR 232.14
+SR 935.62
+
+Patentgerichtsgesetz
+
 Art. 31
+
+173.41
 
 Gerichtskosten
 
@@ -522,16 +546,6 @@ für den Versand von Vorladungen und anderen Zustellungen, für Übersetzungen, 
 
 Sache, Art der Prozessführung sowie finanzieller Lage der Parteien.
 3 Sie beträgt in der Regel 1000–150 000 Franken.
-9
-
-8
-
-SR 935.62
-
-Patentgerichtsgesetz
-
-173.41
-
 4 Wenn besondere Gründe es rechtfertigen, kann das Bundespatentgericht bei der
 
 Festsetzung der Gerichtsgebühr vom Rahmen nach Absatz 3 abweichen.
@@ -577,6 +591,12 @@ Die unentgeltlich prozessführende Partei hat der Gegenpartei die Parteientschä
 bei der Gegenpartei nicht oder voraussichtlich nicht einbringlich, so wird die unentgeltliche Rechtsbeiständin oder der unentgeltliche Rechtsbeistand aus der Gerichtskasse angemessen entschädigt. Die unentgeltlich prozessführende Partei hat der
 Gerichtskasse Ersatz zu leisten, wenn sie später dazu in der Lage ist.
 
+9
+
+173.41
+
+Eidgenössische richterliche Behörden
+
 5. Abschnitt: Prozessleitung und prozessuales Handeln
 Art. 35
 
@@ -591,13 +611,7 @@ mit dieser Aufgabe betrauen.
 
 eine Richterin oder einen Richter mit technischer Ausbildung beiziehen; diese oder
 dieser hat beratende Stimme.
-
-9
-
-173.41
 Art. 36
-
-Eidgenössische richterliche Behörden
 
 Verfahrenssprache
 
@@ -632,6 +646,11 @@ technisch ausgebildeten Richters sind deren Fachvoten zu protokollieren. Die Par
 Art. 38
 Nach Abschluss der Beweisabnahme gibt das Bundespatentgericht den Parteien auf
 begründeten Antrag Gelegenheit, zum Beweisergebnis schriftlich Stellung zu nehmen.
+10
+
+Patentgerichtsgesetz
+
+173.41
 
 8. Abschnitt:
 Verfahren und Entscheid zur Erteilung und zur Änderung der
@@ -639,19 +658,9 @@ Bedingungen einer Lizenz nach Artikel 40d des Patentgesetzes
 Art. 39
 1 Das Verfahren zur Erteilung sowie zur Änderung der Bedingungen einer Lizenz
 
-nach Artikel 40d des Patentgesetzes vom 25. Juni 195410 wird durch eine Klage
-10
-
-10
-
-SR 232.14
-
-Patentgerichtsgesetz
-
-173.41
-
-eingeleitet, die in einer der Formen nach Artikel 130 der Zivilprozessordnung11 zu
-stellen ist.12
+nach Artikel 40d des Patentgesetzes vom 25. Juni 195412 wird durch eine Klage
+eingeleitet, die in einer der Formen nach Artikel 130 der Zivilprozessordnung13 zu
+stellen ist.14
 2 Es ist innerhalb eines Monats nach Anhebung der Klage durch Entscheid zu erle-
 
 digen.
@@ -679,14 +688,16 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 201013
-Die Art. 21, 23, 26–32 und 34–41 treten am 1. Januar 2012 in Kraft.14
+Datum des Inkrafttretens: 1. März 201015
+Die Art. 21, 23, 26–32 und 34–41 treten am 1. Januar 2012 in Kraft.16
 
-11
 12
 13
 14
+15
+16
 
+SR 232.14
 SR 272
 AS 2010 6413
 BRB vom 16. Dez. 2009
@@ -703,9 +714,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…15
+…17
 
-15
+17
 
 12
 
