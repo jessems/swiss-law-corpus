@@ -1,188 +1,550 @@
 ---
 jurisdiction: "VD"
 number: "142.21.1"
-title: "ARRÊTÉ sur l'activité lucrative provisoire des personnes ayant présenté une demande d'asile et des étrangers admis à titre provisoire"
+title: "RÈGLEMENT d'application de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers"
 lang: "fr"
-version: "2001-12-03"
-source: "https://www.lexfind.ch/tolv/93832/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/93842/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18641"
 format: "pdf"
 ---
 
-Adopté le 01.05.1996, entrée en vigueur le 01.05.1996 - Etat au 01.04.2004 (en vigueur)
+Adopté le 03.12.2008, entrée en vigueur le 01.01.2009 - Etat au 01.04.2012 (en vigueur)
 
-ARRÊTÉ
+RÈGLEMENT
 142.21.1
-sur l'activité lucrative provisoire des personnes ayant présenté une demande d'asile et
-des étrangers admis à titre provisoire
-(AALPA)
-du 1 mai 1996
+d'application de la loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines
+catégories d'étrangers1
+(RLARA)
+du 3 décembre 2008
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu
-la loi fédérale du 5 octobre 1979 sur l'asile A
-la loi fédérale du 26 mars 1931 sur le séjour et l'établissement des étrangers B
-la loi fédérale du 25 juin 1982 sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité C
-l'ordonnance du 31 août 1983 sur l'assurance-chômage D
-l'ordonnance du 6 octobre 1986 limitant le nombre des étrangers E
-l'ordonnance du 25 novembre 1987 sur l'admission provisoire et l'internement des étrangers F
-les ordonnances 1 et 2 du 22 mai 1991 sur l'asile G
-l'arrêté fédéral du 16 décembre 1984 sur les mesures d'économie dans le domaine de l'asile et des étrangers H
-les directives d'exécution du 15 novembre 1994 et du 22 novembre 1995 de l'ordonnance 2 sur l'asile relative au
-financement
-les préavis des Départements des institutions et des relations extérieures Iet de la santé et de l'action sociale
+vu la loi fédérale du 26 juin 1998 sur l’asile (LAsi) A
+vu la loi du 7 mars 2006 sur l’aide aux requérants d’asile et à certaines catégories d’étrangers (LARA) B
+vu la loi du 2 décembre 2003 sur l’action sociale vaudoise (LASV) C
+vu le préavis du Département de l’intérieur
 arrête
 
+Chapitre I
+
+Dispositions générales
+
 Art. 1
+Champ d’application
+1
+Le présent règlement régit l’assistance et l’aide d’urgence aux personnes visées par la loi sur l’aide aux requérants d’asile
+et à certaines catégories d’étrangers, du 7 mars 2006 A.
+Art. 2
 1
 
-Les requérants d'asile dont la demande a été enregistrée dans un autre canton ne sont en principe pas autorisés à exercer
-une activité provisoire dans le Canton de Vaud pendant la durée de la procédure d'obtention de l'asile ou d'admission
-provisoire.
-Art. 2 1
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+
+Définitions
+Demandeur d’asile : les catégories de personnes correspondant à la définition de l’article 3, alinéa 1 LARA A
+Bénéficiaires de l’aide d’urgence : les catégories de personnes citées à l'article 2, chiffre 4 LARA, ainsi que
+celles citées à l’article 82, alinéa 2 LAsi B
+Assistance : aide ordinaire correspondant à la définition de l’article 3 LARA
+Personnes assistées : personnes bénéficiant d’une "assistance" au sens du présent article
+Normes d’assistance : principes correspondant à la définition de l’article 3 LARA
+Aide d’urgence : aide minimale correspondant à la définition de l’article 3 LARA
+Le département : le département en charge de l’asile
+L’établissement : l’établissement cantonal pour l’accueil des migrants au sens du chapitre II du titre II de la
+LARA
+MNA : mineurs non accompagnés, soit des demandeurs d'asile n'ayant pas atteint l'âge de la majorité et dont
+le représentant légal ne se trouve pas sur le territoire suisse
+Décompte d’assistance : décision formelle de l’établissement portant sur l’octroi de prestations d’assistance,
+ou sur une obligation de restitution ; le décompte établit la balance entre les crédits et les débits pour une
+période déterminée relative aux relations financières entre la personne intéressée et l’établissement
+Porter sur le décompte d’assistance : Faire figurer un montant sur le décompte d’assistance, en crédit ou en
+débit
+Groupe social : Le groupe social est composé d’une ou de plusieurs personnes, membres de la même famille
+nucléaire et vivant sous le même toit, constituant l’unité déterminante en matière d’octroi d’assistance et
+d’aide d’urgence.
+
+142.21.1
+
+R. d'applic. LARA
+
 1
 
-Les requérants d'asile dont la demande a été enregistrée dans le canton de Vaud ne sont pas autorisés à y exercer une
-activité provisoire durant les trois premiers mois qui suivent le dépôt de la demande.
+…
+
+Chapitre II
 Art. 3
-1
 
-L'octroi ou la prolongation d'une autorisation provisoire d'exercer une activité lucrative est assortie de l'obligation pour
-l'employeur de prélever sur le revenu de son employé le montant des prestations perçues au titre de l'assistance.
-Art. 4 1
-1
+Normes d’assistance
+Prestations financières
 
-Les bureaux communaux de contrôle des habitants transmettent sans délai une copie de toute demande de prise d'emploi
-(formulaire 1350) déposée par un requérant d'asile ou un étranger admis à titre provisoire au Service de la population ou à
-un organisme désigné par ce service.
+Art. 4
+Compléments
+1
+Les compléments 1 et 2 figurant dans le tableau de l’article 3 du présent règlement ne sont versés qu’aux personnes de
+plus de 16 ans, ainsi qu’aux mineurs non accompagnés.
 2
 
-Le Service de la population communique au Service de prévoyance et d'aide sociales une copie de toute autorisation
-provisoire de prise d'emploi délivrée à un requérant d'asile ou à un étranger admis à titre provisoire.
+Le complément 1 peut être retenu pour le remboursement de dettes envers l’établissement. Il peut être supprimé en
+application d’une sanction pour incivilité ou pour absence de collaboration.
 3
 
-Toute cessation d'activité doit être annoncée par l'employeur au Service de la population, qui en informe le Service de
-prévoyance et d'aide sociale.
+Le complément 2 peut être retenu pour non-respect des directives en matière d’entretien et de nettoyage du logement. Il
+peut être supprimé pour non-participation aux cours de français ou aux modules de socialisation, ainsi qu’en application
+d’une sanction pour incivilité ou pour absence de collaboration.
 Art. 5
+Forfaits pour logement dans une structure d’hébergement collectif
 1
-
-Le Service de prévoyance et d'aide sociales communique à l'employeur les montants qui doivent être prélevés sur le
-revenu du requérant d'asile ou de l'étranger admis à titre provisoire.
-2
-
-Sur production d'une cession, l'employeur verse les montants ainsi prélevés mensuellement au Service de prévoyance et
-d'aide sociale.
-Art. 6
-1
-
-Les caisses de chômage, avec l'accord écrit du requérant, annoncent au Service de prévoyance et d'aide sociales
-l'admission de toutes demandes d'indemnisation déposées par un requérant d'asile ou un étranger admis à titre provisoire.
+L’établissement porte les montants journaliers suivants, exprimés en francs suisses, sur le décompte d’assistance des
+personnes logées dans des structures d’hébergement collectif :
 
 142.21.1
 
-A. activité lucrative provisoire en matière d'asile
+Réfugiés, asile
 
+Art. 6
+Forfaits pour logement dans un appartement
+1
+L’établissement porte les montants mensuels suivants, exprimés en francs suisses, sur le décompte d’assistance des
+personnes logées dans des appartements :
+
+Art. 7
+Forfait pour assurances
+1
+L’établissement porte un montant de 9 francs par mois et par personne qu’il héberge sur le décompte d’assistance pour la
+couverture des assurances incendie et responsabilité civile.
+Art. 8
+Hébergement dans les logements non fournis par l’établissement
+1
+L’établissement rembourse le loyer des personnes assistées et qui disposent d’un bail privé jusqu’à concurrence des
+montants figurant dans le tableau ci-dessous.
 2
 
-Sur production d'une cession, elles sont tenues de prélever sur les indemnités de chômage du requérant le montant des
-prestations perçues au titre de l'assistance et de le verser au Service de prévoyance et d'aide sociales.
+Il rembourse en outre forfaitairement les frais annexes liés au logement (chauffage, électricité, eau chaude, taxes diverses,
+etc.) sur la base des forfaits figurant dans le tableau ci-dessous.
 3
 
-En cas de versement de l'intégralité des indemnités de chômage, le Service de prévoyance et d'aide sociales détermine les
-montants dus par le bénéficiaire au titre de l'assistance et lui restitue le solde éventuel.
-Art. 7
+Les montants indiqués dans le tableau sont exprimés en francs suisses.
+
+4
+
+L’établissement finance le coût de l’hébergement des RA/AP non autonomes financièrement dans la limite des normes qui
+figurent à l’article 6.
+
+Chapitre III
+
+Assurance obligatoire des soins
+
+Art. 9
+Affiliation par l’établissement
 1
+Les personnes assistées sont affiliées par l’établissement dans le cadre de l’assurance obligatoire des soins, conformément
+aux articles 34 et 35 LARA A.
+2
 
-Les tâches dévolues ci-dessus au Service de prévoyance et d'aide sociales peuvent être déléguées à des institutions
-officielles ou privées.
-Art. 8
-1
+La police d’assurance est transférée au bénéficiaire, d’office ou sur demande de ce dernier, selon les conditions suivantes :
+–
+–
 
-Le présent arrêté s'applique aux demandes d'exercer une activité lucrative provisoire pendantes à la date de son entrée en
-vigueur.
-Art. 9 1
-1
+3
+4
 
-Le Département des institutions et des relations extérieures A, sous réserve des attributions spéciales confiées aux autres
-départements, est chargé de l'exécution du présent arrêté qui entre immédiatement en vigueur.
+soit, d’office, au 31 décembre pour les personnes financièrement autonomes depuis 6 mois de manière
+ininterrompue en date du 31 octobre de la même année
+soit, sur demande de l’intéressé, à la fin de chaque mois, pour les personnes financièrement
+autonomes depuis 6 mois de manière ininterrompue ou n’ayant aucun autre lien d’assistance avec
+l’établissement.
 
-Tableau des modifications ( AALPA )
+L’intéressé n’est alors plus considéré comme affilié par l’établissement.
+
+Si l’intéressé n’est plus en mesure d’assumer lui-même les charges financières relatives à sa police d’assurance, il en
+transfère la gestion à l’établissement en signant une procuration en faveur de ce dernier. L’intéressé est alors considéré
+comme affilié par l’établissement.
 
 142.21.1
+
+R. d'applic. LARA
+
+Art. 10
+Forfait pour la prise en charge des frais médicaux
+1
+La prise en charge des frais médicaux est portée sur le décompte d’assistance sous forme d’un forfait mensuel. Les
+montants suivants sont imputés, en fonction de la classe d’âge conformément à l’art. 61 LAMal A :
+–
+–
+–
+
+Adulte : Fr. 433.Jeune adulte (19 à 25 ans) : Fr. 408.Enfant : Fr. 123.-
+
+2
+
+Ce forfait couvre les primes pour l’assurance obligatoire des soins, la franchise, la quote-part (participation), les
+contributions aux frais de séjour hospitaliers (taxes hospitalières), les frais non pris en charge par l’assurance obligatoire
+des soins et les frais administratifs.
+Art. 11
+Subside
+1
+Les demandeurs d’asile affiliés par l’établissement n’ont pas droit à la réduction des primes pour le paiement de leurs
+primes d’assurance obligatoire des soins, conformément à l'article 82a, alinéa 7 LAsi A.
+
+Chapitre IIIbis
+
+Activité lucrative 1
+
+Art. 11a
+Autorisation 1
+1
+L'exercice d'une activité lucrative par une personne au bénéfice d'une admission provisoire ou par un requérant d'asile est
+soumis à autorisation délivrée par le service en charge de l'emploi.
+2
+
+Le service en charge de l'emploi examine si les conditions résultant de la législation fédérale sont remplies.
+
+Art. 11b
+Personnes admises provisoirement et requérants d'asile attribués à d'autres cantons 1
+1
+Sous réserve de l'examen prévu à l'article 11a, alinéa 2, l'exercice d'une activité lucrative dans le Canton de Vaud :
+a.
+b.
+
+est autorisé pour les réfugiés au bénéfice d'une admission provisoire attribués à un autre canton ;
+peut être autorisé pour les personnes au bénéfice d'une admission provisoire qui n'ont pas la qualité de réfugié
+et qui sont attribuées à un autre canton.
+
+2
+
+Les requérants d'asile attribués à un autre canton ne sont pas autorisés à exercer une activité lucrative dans le Canton de
+Vaud.
+Art. 11c
+Annonce de la cessation de l'activité 1
+1
+Toute cessation d'activité lucrative doit être annoncée sans délai par l'employeur au Service de la population.
+
+Chapitre IV
+
+Aide d’urgence
+
+Art. 12
+Dispositions générales
+1
+Les articles 22 à 27 LARA As’appliquent par analogie à l’aide d’urgence
+Art. 13
+Délégation de compétences
+1
+Le département en charge de l’asile est compétent pour édicter des directives d’application en matière d’aide d’urgence.
+Art. 14
+Prestations d’aide d’urgence
+1
+Les bénéficiaires de l’aide d’urgence reçoivent, en principe et en priorité, des prestations en nature.
+Art. 15
+Prestations en nature
+1
+Par prestation en nature, on entend :
+–
+–
+–
+
+le logement, en règle générale, dans un lieu d’hébergement collectif,
+la remise de denrées alimentaires et d’articles d’hygiène,
+les soins médicaux d'urgence dispensés en principe par la Policlinique Médicale Universitaire, en collaboration
+avec les Hospices cantonaux/CHUV.
+
+Art. 16
+Prestations en espèces
+1
+Les bénéficiaires de l’aide d’urgence qui, en raison de leur situation personnelle ou médicale, ne peuvent être hébergés
+dans une structure dispensant des prestations en nature, reçoivent les montants journaliers suivants de l’établissement :
+Alimentation
+
+8.00
+
+Vêtements
+
+1.00
+
+Articles d’hygiène
+
+0.50
+
+142.21.1
+
+Réfugiés, asile
+
+Total espèces
+2
+
+9.50
+
+Les autres prestations d’aide d’urgence sont octroyées en nature.
+
+Art. 17
+Prestations supplémentaires
+1
+En cas de besoin établi, d’autres prestations de première nécessité, telles que notamment des vêtements ou des bons de
+transport, peuvent être octroyées sous forme de prestations en nature ou en espèces.
+Art. 18
+Octroi de l’aide d’urgence (art. 50 al. 1 LARA)
+1
+Le département examine si les conditions d’octroi de l’aide d’urgence sont remplies. Dans ce cadre :
+–
+–
+
+il vérifie l’identité du demandeur,
+il vérifie que celui-ci ne peut prétendre à un autre régime d’assistance dans le canton de Vaud ou dans un autre
+canton.
+
+2
+
+Si les conditions sont remplies, il décide de l’octroi de l’aide d’urgence, sous réserve de la réalisation des conditions
+matérielles qui peut être examinée par l’établissement. La validité de la décision est limitée dans le temps. A son échéance,
+le bénéficiaire peut renouveler la demande auprès du département qui procédera à un nouvel examen de la réalisation des
+conditions d’octroi.
+Art. 19
+Exécution des décisions d’octroi (art. 50 al. 2 LARA)
+1
+Dans le cadre de l’exécution des décisions du département, l’établissement, en application des normes :
+a.
+b.
+c.
+
+calcule le droit effectif aux prestations financières, en tenant compte notamment d’éventuels revenus, ou droits
+à des revenus,
+décide du type et du lieu d’hébergement,
+détermine les modalités d’octroi d’éventuelles prestations supplémentaires.
+
+Chapitre V
+
+Dispositions finales
+
+Art. 20
+Abrogation
+1
+Les normes d’assistance du 29 décembre 2006, édictées par le Conseil d’Etat, modifiées le 12 décembre 2007 sont
+abrogées.
+Art. 21
+Application
+1
+Le Département de l’intérieur est chargé de l’exécution du présent règlement qui entre en vigueur le 1er janvier 2009.
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.04.2012
 
-Arrêté sur l'activité lucrative provisoire des personnes ayant
-présenté une demande d'asile et des étrangers admis à titre
-provisoire (AALPA)
+Tableau des modifications ( RLARA )
+
+142.21.1
+
+Règlement d'application de la loi du 7 mars 2006 sur l'aide aux
+requérants d'asile et à certaines catégories d'étrangers (RLARA)
 
 142.21.1-01
 
-du 01.05.1996
+du 03.12.2008
 
-(RA/FAO 1996 85)
+(RA/FAO 19.12.2008)
 
-ev le 01.05.1996
+ev le 01.01.2009
 
-(RA/FAO 1996 85)
+(RA/FAO 19.12.2008)
 
 modif. en
 
-(RA/FAO 2001 716)
+(RA/FAO 16.03.2012)
 
-ev le 03.12.2001
+ev le 01.04.2012
 
-(RA/FAO 2001 716)
+(RA/FAO 16.03.2012)
 
-bloc le 03.12.2001
+bloc le 07.03.2012
+Actes liés
 Art.
-2
-4
-9
+Titre
 
 Alinéa(s)
+
+Etat
+Modification
+
+historique
+
+C3bis
+
+Introduction
+
+historique
+
+11a
+
+Introduction
+
+historique
+
+11b
+
+Introduction
+
+historique
+
+11c
+
+Introduction
+
+historique
+
+142.21.1-02
+
+En vigueur le
+
+modif. en
+
+(RA/FAO 26.09.2014)
+
+ev le 01.10.2014
+
+(RA/FAO 26.09.2014)
+
+bloc le 10.09.2014
+Actes liés
+Art.
+2a
+
+Alinéa(s)
+
+3
 
 En vigueur le
 
 Etat
-Modification
-Modification
+Introduction
+
+historique
+
+1
+
 Modification
 
 historique
+
+6
+
+2
+
+Introduction
+
 historique
+
+8
+
+3bis
+
+Introduction
+
+historique
+
+9
+
+1-3
+
+Modification
+
+historique
+
+10
+
+3
+
+Introduction
+
+historique
+
+11
+
+1
+
+Modification
+
+historique
+
+11
+
+2
+
+Introduction
+
+historique
+
+18
+
+2
+
+Modification
+
 historique
 
 142.21.1
 
-Tableau des commentaires (AALPA)
+Tableau des commentaires (RLARA)
 
 en vigueur
 
 lien vers acte en vigueur
 
-Arrêté sur l'activité lucrative provisoire des personnes ayant présenté une
-demande d'asile et des étrangers admis à titre provisoire (AALPA)
-du 01.05.1996
+Règlement d'application de la loi du 7 mars 2006 sur l'aide aux requérants
+d'asile et à certaines catégories d'étrangers (RLARA)
+du 03.12.2008
+
 Préambule
 Comm. A : Loi sur l’asile du 26.06.1998 (RS 142.31)
-Comm. B : Actuellement loi fédérale du 16.12.2005 sur les étrangers (RS 142.20)
-Comm. C : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
-d'insolvabilité (RS 837.0)
-Comm. D : Ordonnance du 31.08.1983 sur l'assurance-chômage obligatoire et l'indemnité en cas
-d'insolvabilité (RS 837.02)
-Comm. E : Ordonnance du 06.10.1986 limitant le nombre des étrangers (RS 823.21)
-Comm. F : Actuellement ordonnance du 11.08.1999 sur l'exécution du renvoi et de l'expulsion d'étrangers
-(RS 142.281)
-Comm. G : Actuellement ordonnance 1 du 11.08.1999 sur l'asile relative à la procédure (RS 142.311) et
-Ordonnance 2 du 11.08.1999 sur l'asile relative au financement (RS 142.312)
-Comm. H : Actuellement loi sur l'asile du 26.06.1998 (RS 142.31)
-Comm. I : Actuellement Département des finances et des relations extérieures
+Comm. B : Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers ( RSV
+142.21)
+Comm. C : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
+
+Art. 1
+
+lien vers article
+
+Comm. A : Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers ( RSV
+142.21)
+
+Art. 2
+
+lien vers article
+
+Comm. A : Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers ( RSV
+142.21)
+Comm. B : Loi sur l’asile du 26.06.1998 (RS 142.31)
 
 Art. 9
 
 lien vers article
 
-Comm. A : Actuellement Département des finances et des relations extérieures
+Comm. A : Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers ( RSV
+142.21)
+
+Art. 10
+
+lien vers article
+
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
+Art. 11
+
+lien vers article
+
+Comm. A : Loi sur l’asile du 26.06.1998 (RS 142.31)
+
+Art. 12
+
+lien vers article
+
+Comm. A : Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers ( RSV
+142.21)
