@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20120101-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Januar 2012)
+vom 9. November 2001 (Stand am 1. April 2012)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -33,10 +33,8 @@ a.
 
 Pharmacopoea Europaea, 7. Ausgabe7 (Ph. Eur. 7), vom Dezember 2009,
 Nachtrag 7.1 zur Pharmacopoea Europaea vom März 2010, Nachtrag 7.2
-zur Pharmacopoea Europaea vom Juni 2010, die dringliche Änderung des
-Kapitels 5.2.8 der Pharmacopoea Europaea vom Mai 2011, Nachtrag 7.3
-zur Pharmacopoea Europaea vom November 2010 und die dringliche Änderung der Monographie Immunglobulin vom Menschen zur intravenösen
-Anwendung der Pharmacopoea Europaea vom Juni 20118;
+zur Pharmacopoea Europaea vom Juni 2010, Nachtrag 7.3 zur Pharmacopoea Europaea vom November 2010, die dringliche Änderung der Monographie Immunglobulin vom Menschen zur intravenösen Anwendung der
+Pharmacopoea Europaea vom Juni 2011 und Nachtrag 7.4 zur Pharmacopoea Europaea vom März 20118;
 
 AS 2001 3008
 1
@@ -52,8 +50,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Instituts vom 21. Sept. 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 4547).
+Fassung gemäss Ziff. I der V des Institutsrats vom 2. Dez. 2011, in Kraft seit
+1. April 2012 (AS 2012 11).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben. Die französische Originalausgabe kann beim BBL, Verkauf Bundespublikationen, 3003 Bern,
 www.bundespublikationen.ch, zu den in der Gebührenverordnung Publikationen vom

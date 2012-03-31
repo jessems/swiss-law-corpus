@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 concernant l'édiction de la pharmacopée et la reconnaissance d'autres pharmacopées"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20120101-fr-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20120401-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ la reconnaissance d’autres pharmacopées1
 
 812.214.11
 
-du 9 novembre 2001 (Etat le 1er janvier 2012)
+du 9 novembre 2001 (Etat le 1er avril 2012)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 vu l’art. 52, al. 1, de la loi du 15 décembre 2000 sur les produits thérapeutiques
@@ -26,19 +26,18 @@ domaine des médicaments (OAMéd)3,
 vu l’art. 6 de l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut
 suisse des produits thérapeutiques4,5
 arrête:
-Art. 1
+Art. 16
 
 Pharmacopée
 
 Sont reconnus au titre de pharmacopée:
 a.
 
-la Pharmacopoea Europaea, 7e édition6 (Ph. Eur. 7), de décembre 2009, le
-supplément 7.1 à la Pharmacopoea Europaea de mars 2010, le supplément 7.2 à la Pharmacopoea Europaea de juin 2010, la modification urgente
-du chap. 5.2.8 à la Pharmacopoea Europaea de mai 2011, le supplément 7.3
-à la Pharmacopoea Europaea de novembre 2010 et la modification urgente
-de la monographie Immunoglobuline humaine normale pour administration
-par voie intraveineuse à la Pharmacopoea Europaea de juin 20117;
+la Pharmacopoea Europaea, 7e édition7 (Ph. Eur. 7), de décembre 2009, le
+supplément 7.1 à la Pharmacopoea Europaea de mars 2010, le supplément 7.2 à la Pharmacopoea Europaea de juin 2010, le supplément 7.3 à la
+Pharmacopoea Europaea de novembre 2010, la modification urgente de la
+monographie Immunoglobuline humaine normale pour administration par
+voie intraveineuse à la Pharmacopoea Europaea de juin 2011 et le supplément 7.4 à la Pharmacopoea Europaea de mars 20118;
 
 RO 2001 3008
 1
@@ -56,16 +55,18 @@ Nouvelle teneur selon le ch. I de l’annexe 7 à l’O du 22 juin 2006 sur les 
 complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 6
+Nouvelle teneur selon le ch. I de l’O du Conseil de l’institut du 2 déc. 2011, en vigueur
+depuis le 1er avril 2012 (RO 2012 11).
+7
 Les versions originales de la Pharmacopoea Europaea sont publiées par le Conseil de
 l’Europe. L’édition originale française peut être obtenue auprès de l’OFCL, Vente des
 publications fédérales, 3003 Berne, www.publicationsfederales.ch, aux conditions fixées
 par l’ordonnance du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11).
 Jusqu’à la publication de la version allemande, les épreuves des textes en langue allemande peuvent être obtenues auprès de la division Pharmacopée de l’Institut suisse des
 produits thérapeutiques.
-7
-Le texte intégral des mod. peut être obtenu à la division Pharmacopée de l’Institut suisse
-des produits thérapeutiques ou à l’adresse suivante: www.swissmedic.ch > Autorisations
-d’exploitation > Pharmacopée > Informations importantes.
+8
+Ces textes peuvent être obtenu auprès de la division Pharmacopée de l’Institut suisse des
+produits thérapeutiques ou téléchargé à l’adresse suivante: www.swissmedic.ch > Autorisations d’exploitation > Pharmacopée > Informations importantes.
 
 1
 
@@ -74,12 +75,12 @@ b.
 
 Substances thérapeutiques
 
-la Pharmacopoea Helvetica, 10e édition8 (Ph. Helv. 10), de mai 2006, le
+la Pharmacopoea Helvetica, 10e édition9 (Ph. Helv. 10), de mai 2006, le
 supplément 10.1 à la Pharmacopoea Helvetica de juin 2007, le supplément
 10.2 à la Pharmacopoea Helvetica de septembre 2008 et le supplément 10.3
 à la Pharmacopoea Helvetica de mars 2010.
 
-Art. 1a9
+Art. 1a10
 
 Pharmacopées reconnues
 
@@ -91,9 +92,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2002.
 
-8
-
 9
+
+10
 
 2
 
@@ -108,38 +109,39 @@ complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 Edition de la pharmacopée et reconnaissance d’autres pharmacopées
 
 812.214.11
-Annexe10
+Annexe11
 (art. 1a)
 
 Pharmacopées reconnues
 Les ouvrages suivants sont reconnus au titre de pharmacopées ou parties d’entre
 elles spécialement délimitées:
 
-10
-
 11
 
 12
+
 13
+14
 
 a.
 
 de l’Allemagne: Homöopathisches Arzneibuch 2005 (HAB 2005), Amtliche
 Ausgabe, publié par le deutsches Bundesministerium für Gesundheit und
-Soziale Sicherheit11;
+Soziale Sicherheit12;
 
 b.
 
 de la France: Pharmacopée Française, 10e édition (Ph.F) d’octobre 2005,
-Edition Collection Afssaps; partie «Monographies de souches pour préparations homéopathiques»12;
+Edition Collection Afssaps; partie «Monographies de souches pour préparations homéopathiques»13;
 
 c.
 
 de Grande-Bretagne: British Homoeopathic Pharmacopoeia 1999
 (B.Hom.P), publié par la British Association of Homoeopathic Manufacturers (BAHM) et produite par l’Association’s Scientific Committee; procédés
-de fabrication Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 et 1213.
+de fabrication Br. 1, 2, 3, 4, 5a, 5b, 6, 8a, 11 et 1214.
 
-Introduit par le ch. II de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
+Introduit par le ch. II de l’annexe 7 à l’O du 22 juin 2006 sur les médicaments
+complémentaires et les phytomédicaments, en vigueur depuis le 1er oct. 2006
 (RO 2006 3641).
 Cette pharmacopée peut être commandée auprès du Deutschen Apotheker Verlag
 Stuttgart à l’adresse www.dav-buchhandlung.de ou auprès de Govi-Verlag –
