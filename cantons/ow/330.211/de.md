@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "330.211"
 title: "Ausführungsbestimmungen zur Gefängnisordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/65127/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/65128/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12597"
 format: "pdf"
 ---
@@ -12,14 +12,14 @@ format: "pdf"
 330.211
 Ausführungsbestimmungen
 zur Gefängnisordnung
-vom 6. Dezember 20101
+vom 6. Dezember 2010 1
 
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 19682,
+gestützt auf Artikel 75 Ziffer 2 der Kantonsverfassung vom 19. Mai 1968 2,
 Artikel 4 Absatz 5, Artikel 6a Absatz 4 und Artikel 9 Absatz 1 der
-Gefängnisordnung vom 24. Januar 19853 sowie Artikel 27a der Verordnung
+Gefängnisordnung vom 24. Januar 1985 3 sowie Artikel 27a der Verordnung
 über den Straf- und Massnahmenvollzug sowie die Bewährungshilfe vom 19.
-Oktober 19894,
+Oktober 1989 4,
 beschliesst:
 
 I. Einleitung
@@ -53,12 +53,14 @@ Die Gefängnisverwaltung untersteht dem Amt für Justiz. Zuständig für die
 Gefängnisverwaltung ist die Abteilung Straf- und Massnahmenvollzug; sie
 führt das Gefängnis.
 2
-Bei Abwesenheit der Abteilungsleitung erfolgt die Vertretung durch die
-Inkassostelle oder durch das Betreuungspersonal.
+Bei Abwesenheit der Abteilungsleitung erfolgt die Vertretung durch das
+Betreuungspersonal. 5
 3
+
 Die Vertretung der Abteilungsleitung ausserhalb der ordentlichen
 Arbeitszeiten wird durch den Pikettoffizier oder die Pikettoffizierin der
 Kantonspolizei wahrgenommen.
+
 4
 
 Das Amt für Justiz kann für das Gefängnis Sarnen eine Hausordnung
@@ -74,14 +76,20 @@ Die Gefängnisverwaltung entscheidet über die von den Behörden
 angemeldeten Einweisungen.
 
 1
+
 2
 3
 4
+5
 
-ABl 2010, 2407
+ABl 2010, 2407, geändert durch Nachtrag zu den Ausführungsbestimmungen über die
+Aufgaben und Gliederung der Departemente vom 31. Januar 2012, in Kraft seit 1. April
+2012 (ABl 2012, 227)
 GDB 101
 GDB 330.21
 GDB 330.11
+Geändert durch Nachtrag zu den Ausführungsbestimmungen über die Aufgaben und
+Gliederung der Departemente vom 31. Januar 2012
 
 AB zur Gefängnisordnung
 
@@ -268,7 +276,6 @@ Videoüberwachung
 Die Videoüberwachung dient insbesondere dem Schutze der Insassen, der
 Sicherheit des Betreuungspersonals sowie der Gewährleistung des
 ordentlichen Gefängnisbetriebs.
-
 2
 
 Die Überwachung durch die Polizei erfolgt personenbezogen und in
@@ -309,7 +316,6 @@ Kantonsärztin wahrgenommen. Es finden regelmässige Visiten statt.
 Die Anordnung einer Spitaleinweisung richtet sich nach Art. 20 Abs. 3 der
 Gefängnisordnung. Die einweisende Behörde ist darüber in Kenntnis zu
 setzen.
-
 3
 
 Eine zahnärztliche Versorgung erfolgt nur in dringenden Fällen.
@@ -397,14 +403,12 @@ Verteidigern können ausnahmsweise ausserhalb dieser Zeiten stattfinden.
 Die Insassen dürfen in der Regel pro Besuch nur zwei Personen
 empfangen.
 5
-
 Die Besucher dürfen den Insassen keine Gegenstände direkt übergeben,
 zudem dürfen sie keine Gegenstände von den Gefangenen
 entgegennehmen. Verstösse werden der einweisenden Behörde gemeldet,
 zudem kann die Gefängnisverwaltung der entsprechenden Person das
 Besuchsrecht entziehen. Die disziplinarischen und strafrechtlichen
 Sanktionen bleiben in jedem Fall vorbehalten.
-
 6
 Von der einweisenden Behörde können weitere Auflagen, insbesondere die
 Überwachung des Besuches oder die Aufzeichnung der Gespräche,
@@ -580,7 +584,7 @@ Ausführungsbestimmungen
 über
 die
 Aufenthaltsund
-Verpflegungskosten der Gefängnisinsassen vom 26. November 19915
+Verpflegungskosten der Gefängnisinsassen vom 26. November 1991 6
 werden aufgehoben.
 Art. 33
 
@@ -588,6 +592,6 @@ Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. Januar 2011 in Kraft.
 
-5
+6
 
 LB XXI, 337, XXIV, 246, ABl 2005,73
