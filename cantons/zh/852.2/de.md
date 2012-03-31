@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "852.2"
 title: "Gesetz über die Jugendheime und die Pflegekinderfürsorge"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/127728/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/127732/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22793"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ sind später wesentliche Änderungen in dieser Hinsicht zu melden.
 § 5. 1 Die Jugendheime haben Gewähr für zweckmässige Unterkunft, Pflege und Erziehung der ihnen anvertrauten Klienten zu bieten.8
 2 Die Organe des Staates wachen über die Erfüllung dieser Voraussetzungen.
 
-1. 7. 10 - 69
+1. 4. 12 - 76
 
 1
 
@@ -92,28 +92,38 @@ untergebrachten Kinder und Jugendlichen.
 2 Sie gelten nicht als öffentliche Unterstützung.
 
 II. Pflegekinderfürsorge
-§ 10. 1 Pflegekinder im Sinne dieses Gesetzes sind alle Kinder bis
-zum zurückgelegten 15. Altersjahr, deren Pflege und Erziehung auf
-längere Zeit andern Personen als den Eltern anvertraut und die nicht
-in einem Jugendheim untergebracht sind.
+§ 10. 1 Pflegekinder im Sinne dieses Gesetzes sind Kinder und
+Jugendliche bis zum vollendeten 18. Altersjahr, deren Pflege und Erziehung für länger als zwei Monate anderen Personen als den Eltern
+anvertraut und die nicht in einem Jugendheim untergebracht sind.12
 2 Zur Aufnahme eines Pflegekindes ist eine Bewilligung der zuständigen Gemeindebehörde erforderlich. Die Bewilligung wird erteilt,
 wenn für zweckmässige Unterkunft, Pflege und Erziehung des Kindes
 Gewähr geboten ist. Sie wird entzogen, wenn diese Voraussetzungen
 nicht mehr gegeben sind.
 3 Der Staat beaufsichtigt mit Hilfe der Gemeinden die Unterbringung der Pflegekinder.
-
-III. Schlussbestimmungen
-A. Abänderung anderer Gesetze
-§ 11. Die nachstehenden Gesetze werden wie folgt abgeändert:
-. . .4
-
-1. 7. 10 - 69
+§ 10 a.11 1 Private Organisationen oder Einzelpersonen mit Sitz
+bzw. Wohnsitz im Kanton, die Pflegekinder gemäss § 10 Abs. 1 an
+Pflege- oder Heimplätze vermitteln, benötigen eine Bewilligung der
+zuständigen Direktion des Regierungsrates.
+2 Die Direktion erteilt die Bewilligung, wenn die gesuchstellende
+Organisation oder Person
+a. über ein von der Direktion anerkanntes Konzept für die Vermittlungstätigkeit verfügt und
+b. in fachlicher und personeller Hinsicht Gewähr bietet, dass sie Kinder und Jugendliche nur an Pflege- oder Heimplätze vermittelt, an
+denen deren Schutz und Entwicklung sichergestellt sind.
+1. 4. 12 - 76
 
 3
 
 852.2
 
 Gesetz über Jugendheime und Pflegekinderfürsorge
+
+3 Die Direktion erteilt die Bewilligung für längstens fünf Jahre. Sie
+erneuert sie auf Gesuch hin.
+
+III. Schlussbestimmungen
+A. Abänderung anderer Gesetze
+§ 11. Die nachstehenden Gesetze werden wie folgt abgeändert:
+. . .4
 
 B. Vollzugsbestimmungen
 § 12. Der Regierungsrat erlässt die Ausführungsbestimmungen3.
@@ -138,6 +148,10 @@ seit 1. Januar 1991 (OS 51, 350).
 (OS 59, 503).
 10 Fassung gemäss G über die Anpassung des kantonalen Verwaltungsverfahrensrechts vom 22. März 2010 (OS 65, 390; ABl 2009, 801). In Kraft seit 1. Juli
 2010.
+11 Eingefügt durch G vom 7. Dezember 2009 (OS 67, 107; ABl 2009, 616). In
+Kraft seit 1. April 2012.
+12 Fassung gemäss G vom 7. Dezember 2009 (OS 67, 107; ABl 2009, 616). In
+Kraft seit 1. April 2012.
 2
 
 4
