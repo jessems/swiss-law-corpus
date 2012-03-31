@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "fr"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/23008/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/23010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -312,6 +312,8 @@ I:
 indemnité
 CI :
 contribution individuelle
+114.22.2
+
 115.1
 115.6
 
@@ -325,8 +327,10 @@ contribution individuelle
 
 411.0.1
 
-412.0.1
-
+Loi du 24 mars 2011 sur l’intégration des migrants et
+des migrantes et la prévention du racisme
+Art. 12 al. 1 : aides financières pour des projets
+d’intégration et de prévention du racisme
 …
 Loi du 22 juin 2001 sur la participation de l’Etat aux
 frais de campagne électorale (LPFC)
@@ -352,9 +356,8 @@ primaire et l’école du cycle d’orientation (loi scolaire)
 Art. 108 al. 2 : subventions aux communes pour les
 frais afférents aux services de psychologie scolaire, de
 logopédie et de psychomotricité
-Loi du 11 avril 1991 sur l’enseignement secondaire
-supérieur
-Art. 71 al. 1 : subventions aux écoles privées
+
+AF
 
 AF
 
@@ -366,12 +369,11 @@ AF
 I
 
 I
-
-AF
-
 7
 
 Subventions – R
+
+412.0.1
 
 414.4
 
@@ -384,6 +386,9 @@ Subventions – R
 
 460.1
 
+Loi du 11 avril 1991 sur l’enseignement secondaire
+supérieur
+Art. 71 al. 1 : subventions aux écoles privées
 Loi du 11 octobre 2005 relative aux subventions pour
 les constructions d’écoles enfantines, primaires et du
 cycle d’orientation
@@ -416,14 +421,11 @@ formation des adultes
 Loi du 16 juin 2010 sur le sport (LSport)
 Art. 5 : participation de l’Etat aux frais du sport
 scolaire facultatif
-Art. 7 : participation de l’Etat aux frais d’écolage pour
-des jeunes sportifs appartenant à un cadre régional ou
-national
-Art. 8 : soutien de l’Etat à des constructions sportives
-de niveau cantonal ou national
 
 616.11
 
+AF
+
 I
 
 AF
@@ -439,8 +441,6 @@ AF
 
 AF
 
-CI
-AF
 8
 
 Subventions – R
@@ -457,10 +457,12 @@ Subventions – R
 514.2
 
 52.1
-616.12
 
-741.1
-
+Art. 7 : participation de l’Etat aux frais d’écolage pour
+des jeunes sportifs appartenant à un cadre régional ou
+national
+Art. 8 : soutien de l’Etat à des constructions sportives
+de niveau cantonal ou national
 Art. 9 : soutien de l’Etat à des manifestations sportives
 d’importance
 intercantonale,
@@ -494,15 +496,12 @@ Loi du 31 décembre 1913 sur la subvention des
 exercices de tir
 Art. 1 : subventions pour les exercices de tir
 …
-Ordonnance du 10 octobre 2006 relative à diverses
-subventions de moindre importance
-Art. 1 : aides financières de moindre importance
-Loi du 15 décembre 1967 sur les routes
-Art. 136 al. 1 : subventions pour les travaux
-d’assainissement des passages à niveau dangereux
 
 616.11
 
+CI
+AF
+
 AF
 
 AF
@@ -519,12 +518,13 @@ AF
 
 AF
 
-AF
-
-AF
 9
 
 Subventions – R
+
+616.12
+
+741.1
 
 743.0.1
 770.1
@@ -533,6 +533,12 @@ Subventions – R
 
 812.1
 
+Ordonnance du 10 octobre 2006 relative à diverses
+subventions de moindre importance
+Art. 1 : aides financières de moindre importance
+Loi du 15 décembre 1967 sur les routes
+Art. 136 al. 1 : subventions pour les travaux
+d’assainissement des passages à niveau dangereux
 …
 Loi du 9 juin 2000 sur l’énergie
 Art. 23 al. 2 : subventions pour les mesures permettant
@@ -562,18 +568,12 @@ Art. 43 al. 1 : contributions financières pour
 l’acquisition de véhicules spéciaux pour le transport de
 personnes handicapées
 Loi du 18 décembre 2009 sur les eaux (LCEaux)
-Art. 16 al. 3 : indemnités pour les mesures prises
-par l’agriculture pour la protection des eaux
-I
-Art. 47 al. 1 : subventions pour l’aménagement,
-la réfection et l’entretien des cours d’eau
-AF
-Art. 48 : subventions complémentaires en
-montagne ou lors de travaux d’améliorations
-foncières
-AF
 
 616.11
+
+AF
+
+AF
 
 AF
 AF
@@ -603,10 +603,16 @@ Subventions – R
 
 831.0.1
 
-834.1.2
-
-834.2.1
-
+Art. 16 al. 3 : indemnités pour les mesures prises
+par l’agriculture pour la protection des eaux
+I
+Art. 47 al. 1 : subventions pour l’aménagement,
+la réfection et l’entretien des cours d’eau
+AF
+Art. 48 : subventions complémentaires en
+montagne ou lors de travaux d’améliorations
+foncières
+AF
 Art. 49 : subventions complémentaires pour la
 revitalisation et pour l’entretien des cours d’eau AF
 Art. 54 : subventions pour les ouvrages pour la
@@ -636,12 +642,6 @@ sociaux spécialisés ayant reçu le mandat d’octroyer
 l’aide sociale à certains groupes de personnes
 Art. 33 : aide sociale des personnes sans domicile dans
 le canton
-Loi du 20 mai 1986 d’aide aux institutions spécialisées
-pour personnes handicapées ou inadaptées
-Art. 7 al. 1 : contributions aux frais d’exploitation des
-institutions spécialisées pour personnes handicapées ou
-inadaptées et des familles d’accueil professionnelles
-Loi du 23 mars 2000 sur les établissements médicosociaux pour personnes âgées (LEMS)
 
 616.11
 
@@ -658,11 +658,13 @@ I
 I
 CI
 
-AF
-
 11
 
 Subventions – R
+
+834.1.2
+
+834.2.1
 
 834.2.2
 835.1
@@ -673,10 +675,12 @@ Subventions – R
 
 836.3
 
-841.3.1
-
-842.1.1
-
+Loi du 20 mai 1986 d’aide aux institutions spécialisées
+pour personnes handicapées ou inadaptées
+Art. 7 al. 1 : contributions aux frais d’exploitation des
+institutions spécialisées pour personnes handicapées ou
+inadaptées et des familles d’accueil professionnelles
+Loi du 23 mars 2000 sur les établissements médicosociaux pour personnes âgées (LEMS)
 Art. 22 al. 1 : contributions pour les frais
 d’accompagnement dans les établissements médicosociaux
 Art. 27 al. 3 : aides financières pour les foyers de jour
@@ -704,38 +708,34 @@ maternité (LAMat)
 Art. 2 : allocations de maternité complémentaires
 Art. 6 : allocations de maternité en faveur des femmes
 dans une situation économique modeste
-Loi du 16 novembre 1965 sur les prestations
-complémentaires à l’assurance-vieillesse, survivants et
-invalidité
-Art. 15 al. 1 : contribution de l’Etat aux prestations
-complémentaires à l’assurance-vieillesse, survivants et
-invalidité
-Loi du 24 novembre 1995 d’application de la loi
-fédérale sur l’assurance-maladie (LALAMal)
 
 616.11
 
-CI
-AF
-
-AF
-AF
-
-AF
-
-AF
 AF
 
 CI
+AF
+
+AF
+AF
+
+AF
+
+AF
+AF
 
 CI
-CI
 
+CI
 CI
 
 12
 
 Subventions – R
+
+841.3.1
+
+842.1.1
 
 842.2.4
 866.1.1
@@ -745,10 +745,14 @@ Subventions – R
 
 900.1
 
-900.3
-
-901.1
-
+Loi du 16 novembre 1965 sur les prestations
+complémentaires à l’assurance-vieillesse, survivants et
+invalidité
+Art. 15 al. 1 : contribution de l’Etat aux prestations
+complémentaires à l’assurance-vieillesse, survivants et
+invalidité
+Loi du 24 novembre 1995 d’application de la loi
+fédérale sur l’assurance-maladie (LALAMal)
 Art. 10 al.1 : subventions pour la réduction des primes
 de l’assurance-maladie
 …
@@ -776,17 +780,11 @@ Art. 15 al. 2 : contributions pour l’acquisition et
 l’équipement de terrains, pour l’acquisition, la
 construction et la mise à disposition de bâtiments
 …
-Art. 19b al. 2 : contributions financières en faveur
-d’initiatives, de programmes et de projets pour
-l’innovation régionale
-Décret du 20 novembre 1997 relatif à l’encouragement
-de la réalisation de centres régionaux de création
-d’entreprises
-Art. 1 al. 1 : contributions de l’Etat pour la réalisation
-de centres régionaux de création d’entreprises
-…
 
 616.11
+
+CI
+
 CI
 
 AF
@@ -799,14 +797,13 @@ AF
 
 AF
 
-AF
-
-AF
-
 13
 
 Subventions – R
 
+900.3
+
+901.1
 910.1
 
 910.11
@@ -816,8 +813,15 @@ Subventions – R
 
 917.1
 
-921.1
-
+Art. 19b al. 2 : contributions financières en faveur
+d’initiatives, de programmes et de projets pour
+l’innovation régionale
+Décret du 20 novembre 1997 relatif à l’encouragement
+de la réalisation de centres régionaux de création
+d’entreprises
+Art. 1 al. 1 : contributions de l’Etat pour la réalisation
+de centres régionaux de création d’entreprises
+…
 Loi du 3 octobre 2006 sur l’agriculture (LAgri)
 Art. 16ss : Fonds rural
 Art. 23ss : promotion et développement économique
@@ -843,14 +847,14 @@ Art. 179 al. 1 : subventions ordinaires pour les
 améliorations foncières imposées
 Art. 179 al. 1 : subventions pour les ouvrages servant
 au stockage des engrais de ferme
-Art. 188 : subventions par le Fonds des améliorations
-foncières
-Loi du 2 mars 1999 sur les forêts et la protection contre
-les catastrophes naturelles (LFCN)
 
 616.11
 
 AF
+
+AF
+
+AF
 AF
 AF
 AF
@@ -864,11 +868,12 @@ I
 AF
 I
 I
-AF
 
 14
 
 Subventions – R
+
+921.1
 
 923.1
 
@@ -876,6 +881,12 @@ Subventions – R
 
 951.1
 
+97.1
+
+Art. 188 : subventions par le Fonds des améliorations
+foncières
+Loi du 2 mars 1999 sur les forêts et la protection contre
+les catastrophes naturelles (LFCN)
 Art. 64 : subventions cantonales pour la régénération et
 les soins aux jeunes forêts, la fonction d’accueil du
 public dans les forêts, la protection des nappes
@@ -910,8 +921,11 @@ Art. 24 let. a : contribution annuelle de l’Etat au Fonds
 de marketing
 Art. 48 al. 1 : contribution annuelle de l’Etat au Fonds
 d’équipement touristique
+Loi du 5 octobre 2011 sur la coopération au
+développement et l’aide humanitaire internationales
 
 616.11
+AF
 
 AF
 I
@@ -931,6 +945,12 @@ AF
 
 Subventions – R
 
+Art. 10 : aides financières pour soutenir des projets
+d’institutions privées et publiques qui répondent aux
+buts formulés dans la loi
+
 616.11
+
+AF
 
 16

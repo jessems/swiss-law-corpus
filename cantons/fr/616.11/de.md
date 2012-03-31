@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/23008/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/23010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -341,6 +341,8 @@ A:
 Abgeltung
 IB:
 Individualbeitrag
+114.22.2
+
 115.1
 115.6
 
@@ -349,9 +351,16 @@ Individualbeitrag
 130.5
 
 132.6
-141.1.1
-210.1
 
+Gesetz vom 24. März 2011 über die Integration der
+Migrantinnen
+und
+Migranten
+und
+die
+Rassismusprävention
+Art. 12 Abs. 1: finanzielle Hilfe für Projekte in den
+Bereichen Integration und Rassismusprävention
 …
 Gesetz vom 22. Juni 2001 über die finanzielle
 Beteiligung des Staates an den Wahlkampfkosten
@@ -368,10 +377,8 @@ Art. 6 Abs. 1 und 2: Übernahme der Kosten der
 Institutionen, die Aufgaben auf dem Gebiet der Hilfe
 an Opfer von Straftaten erfüllen
 …
-…
-Einführungsgesetz vom 22. November 1911 zum
-Schweizerischen Zivilgesetzbuch für den Kanton
-Freiburg
+
+FH
 
 FH
 
@@ -383,6 +390,9 @@ A
 
 Subventionsreglement
 
+141.1.1
+210.1
+
 411.0.1
 
 412.0.1
@@ -392,8 +402,10 @@ Subventionsreglement
 414.5
 420.1
 
-44.1
-
+…
+Einführungsgesetz vom 22. November 1911 zum
+Schweizerischen Zivilgesetzbuch für den Kanton
+Freiburg
 Art. 55: Subventionen an die Ehe- und
 Familienberatungsstellen
 Art. 86 Abs. 3: Subventionen für die Aufsicht über die
@@ -439,32 +451,29 @@ Art. 67 Abs. 1: Beitrag des Staates für den Erwerb und
 den Bau neuer Infrastrukturen
 Art. 71 Abs. 1: Beiträge für die überbetrieblichen
 Kurse, die berufliche Weiter- und Fortbildung
-Gesetz vom 14. Februar 2008 über die Stipendien und
-Studiendarlehen (StiG)
-Art. 1: Stipendien und Studiendarlehen für Personen in
-Ausbildung, deren Mittel beschränkt sind
 
 616.11
-FH
-A
-
-A
 
 FH
+A
 
 A
 
 FH
 
 A
-A
+
 FH
 
-IB
+A
+A
+FH
 
 8
 
 Subventionsreglement
+
+44.1
 
 45.1
 
@@ -477,6 +486,10 @@ Subventionsreglement
 
 482.1
 
+Gesetz vom 14. Februar 2008 über die Stipendien und
+Studiendarlehen (StiG)
+Art. 1: Stipendien und Studiendarlehen für Personen in
+Ausbildung, deren Mittel beschränkt sind
 Gesetz vom 21. November 1997 über die
 Erwachsenenbildung (ErBG)
 Art. 6 Abs. 1 und Art. 7 Abs. 1: Subventionen für die
@@ -508,18 +521,10 @@ Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Erhaltung geschützter Kulturgüter
 Art. 13 Abs. 1 und 2: Beteiligung des Staates an den
 Kosten der Restauration geschützter Kulturgüter
-Art. 33 Bst. d: Beteiligung des Staates an der
-Finanzierung der Einrichtung und des Baus von
-Schutzräumen, die für geschützte Kulturgüter
-bestimmt sind
-Art.
-42:
-Subventionen
-für
-archäologische
-Ausgrabungen durch Dritte
 
 616.11
+
+IB
 
 FH
 
@@ -537,8 +542,6 @@ FH
 A
 FH
 
-A
-FH
 9
 
 Subventionsreglement
@@ -557,6 +560,16 @@ Subventionsreglement
 
 780.1
 
+Art. 33 Bst. d: Beteiligung des Staates an der
+Finanzierung der Einrichtung und des Baus von
+Schutzräumen, die für geschützte Kulturgüter
+bestimmt sind
+Art.
+42:
+Subventionen
+für
+archäologische
+Ausgrabungen durch Dritte
 Beschluss vom 10. April 1990 über die Erhaltung des
 Baukulturgutes der Alpen
 Art. 8: Subventionen des Staates für die Kosten zur
@@ -592,37 +605,26 @@ der
 Transportunternehmen des Regionalverkehrs
 Art. 37: Beiträge für die von regionalen
 Verkehrsverbunden vorgesehenen Investitionen
-Art. 39 und 40 Abs. 1: Betriebsbeiträge an
-Transportunternehmen des Regionalverkehrs
-Art.
-41
-Abs.
-1:
-Betriebsbeiträge
-an
-Transportunternehmen mit einem Leistungsauftrag
-eines Regionalverbunds
 
 616.11
 
-FH
-
-FH
-
-FH
-
-FH
-
-FH
-FH
-
-FH
-FH
-FH
 A
+FH
 
 FH
 
+FH
+
+FH
+
+FH
+
+FH
+FH
+
+FH
+FH
+FH
 10
 
 Subventionsreglement
@@ -635,8 +637,16 @@ Subventionsreglement
 822.0.1
 823.1
 
-831.0.1
-
+Art. 39 und 40 Abs. 1: Betriebsbeiträge an
+Transportunternehmen des Regionalverkehrs
+Art.
+41
+Abs.
+1:
+Betriebsbeiträge
+an
+Transportunternehmen mit einem Leistungsauftrag
+eines Regionalverbunds
 Art. 42 Abs. 1: Beiträge an interkantonale
 Tarifverbunde
 Art. 43 Abs. 1: Beiträge zur Anschaffung von
@@ -678,13 +688,11 @@ Art. 16 Abs. 2: Beiträge für die Hilfe und Pflege zu
 Hause
 Art. 17: Subventionen für weitere Massnahmen für den
 Verbleib zu Hause
-Sozialhilfegesetz vom 14. November 1991
-Art. 32: Sozialhilfebeiträge an die Gemeinden für
-Personen mit Wohnsitz im Kanton
-Art. 32a Bst. a und b: Subventionen an die Gemeinden
-für die Kosten der Eingliederungsmassnahmen
 
 616.11
+A
+
+FH
 FH
 FH
 
@@ -702,11 +710,11 @@ FH
 A
 FH
 
-A
-A
 11
 
 Subventionsreglement
+
+831.0.1
 
 834.1.2
 
@@ -717,8 +725,11 @@ Subventionsreglement
 
 835.5
 
-836.1
-
+Sozialhilfegesetz vom 14. November 1991
+Art. 32: Sozialhilfebeiträge an die Gemeinden für
+Personen mit Wohnsitz im Kanton
+Art. 32a Bst. a und b: Subventionen an die Gemeinden
+für die Kosten der Eingliederungsmassnahmen
 Art. 32a Bst. d: Subventionen für die Kosten der
 spezialisierten Sozialdienste, denen die Gewährung
 von Sozialhilfe an gewisse Personengruppen
@@ -758,13 +769,11 @@ Subventionen
 an
 die
 Jugendorganisationen
-Art. 27 Abs. 1: Finanzielle Unterstützung von
-Massnahmen der sozialpädagogischen Betreuung im
-Familienumfeld
-Gesetz vom 26. September 1990 über die
-Familienzulagen
 
 616.11
+
+A
+A
 
 A
 IB
@@ -781,11 +790,11 @@ FH
 
 FH
 
-FH
-
 12
 
 Subventionsreglement
+
+836.1
 
 836.3
 
@@ -801,6 +810,11 @@ Subventionsreglement
 
 900.1
 
+Art. 27 Abs. 1: Finanzielle Unterstützung von
+Massnahmen der sozialpädagogischen Betreuung im
+Familienumfeld
+Gesetz vom 26. September 1990 über die
+Familienzulagen
 Art. 24 Abs. 1: Familienzulagen zugunsten der
 nichterwerbstätigen
 Personen
@@ -845,15 +859,11 @@ Oktober
 über
 die
 Wirtschaftsförderung (WFG)
-Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
-Gründung, die Ansiedlung und die Erweiterung von
-Unternehmen und für die Innovationsförderung
-Art. 9 Abs. 1: Verbürgung von Investitionskrediten
-Art. 14 Abs. 1: Investitionshilfe zur Verbesserung der
-regionalen Attraktivität
 
 616.11
 
+FH
+
 IB
 
 IB
@@ -865,10 +875,6 @@ IB
 
 FH
 
-FH
-
-FH
-FH
 FH
 
 13
@@ -886,8 +892,12 @@ Subventionsreglement
 
 914.20.1
 
-917.1
-
+Art. 7 Abs. 1 und 11: Finanzielle Beiträge für die
+Gründung, die Ansiedlung und die Erweiterung von
+Unternehmen und für die Innovationsförderung
+Art. 9 Abs. 1: Verbürgung von Investitionskrediten
+Art. 14 Abs. 1: Investitionshilfe zur Verbesserung der
+regionalen Attraktivität
 Art. 15 Abs. 2: Beiträge für den Erwerb und die
 Erschliessung von Grundstücken, für den Erwerb, den
 Bau und die Bereitstellung von Gebäuden
@@ -916,6 +926,39 @@ Abfälle
 Art. 14 Abs. 1: Beiträge an die Infrastruktur-, Betriebsund Entsorgungskosten tierischer Abfälle
 Gesetz vom 13. Februar 2003 über die
 Nutztierversicherung (NTVG)
+
+616.11
+
+FH
+FH
+FH
+
+FH
+
+FH
+
+FH
+
+FH
+FH
+FH
+FH
+FH
+
+FH
+
+A
+
+14
+
+Subventionsreglement
+
+917.1
+
+921.1
+
+923.1
+
 Art. 21 Abs. 2: Beteiligung des Staats an den Kosten
 der Tierseuchenbekämpfung und der ausgerichteten
 Entschädigungen sowie an den Verwaltungskosten der
@@ -928,37 +971,6 @@ Mai
 über
 die
 Bodenverbesserungen
-
-616.11
-
-FH
-
-FH
-
-FH
-
-FH
-FH
-FH
-FH
-FH
-
-FH
-
-A
-
-A
-
-14
-
-Subventionsreglement
-
-921.1
-
-923.1
-
-940.2
-
 Art. 179 Abs. 1: Ordentliche Subventionen für
 freiwillige Bodenverbesserungen
 Art. 179 Abs. 1: Ordentliche Subventionen für
@@ -997,13 +1009,11 @@ Art. 64e: Subventionen für die Waldwirtschaft
 Gesetz vom 15. Mai 1979 über die Fischerei
 Art. 41 Bst. d: Finanzielle Massnahmen zur Förderung
 des Absatzes inländischer Fische
-Gesetz vom 17. März 2010 über die Ausübung der
-Prostitution
-Art. 15 und Art. 16: Subventionen für Institutionen,
-die Prostituierten Hilfe leisten, und Projekte mit
-diesem Zweck
 
 616.11
+
+A
+
 FH
 A
 A
@@ -1013,8 +1023,6 @@ FH
 A
 A
 FH
-FH
-
 FH
 
 FH
@@ -1023,8 +1031,17 @@ FH
 
 Subventionsreglement
 
+940.2
+
 951.1
 
+97.1
+
+Gesetz vom 17. März 2010 über die Ausübung der
+Prostitution
+Art. 15 und Art. 16: Subventionen für Institutionen,
+die Prostituierten Hilfe leisten, und Projekte mit
+diesem Zweck
 Gesetz vom 13. Oktober 2005 über den Tourismus
 (TG)
 Art. 9 Bst. a: Jährlicher Beitrag des Kantons an den
@@ -1033,11 +1050,20 @@ Art. 24 Bst. a: Jährlicher Beitrag des Kantons an den
 Marketingfonds
 Art. 48 Abs. 1: Jährlicher Beitrag des Kantons an den
 Tourismusförderungsfonds
+Gesetz vom 5. Oktober 2011 über die internationale
+Entwicklungszusammenarbeit und humanitäre Hilfe
+Art. 10: Finanzhilfen zur Unterstützung von Projekten
+privater und öffentlicher Institutionen, die den Zielen
+des Gesetzes entsprechen
 
 616.11
 
+FH
+
 A
 FH
+FH
+
 FH
 
 16
