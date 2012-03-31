@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "822.11.1"
 title: "RÈGLEMENT d'application de la loi du 5 juillet 2005 sur l'emploi"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/100187/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/100213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19551"
 format: "pdf"
 ---
 
-Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.01.2012 (en vigueur)
+Adopté le 07.12.2005, entrée en vigueur le 01.01.2006 - Etat au 01.04.2012 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 5 juillet 2005 sur l'emploi
@@ -84,66 +84,117 @@ Chapitre III
 Base de données informatique 4
 
 Art. 5a
-Constitution de la base de données (Art. 7a LEmp) 4
+Constitution des bases de données (Art. 7a LEmp) 4, 6
 1
-Le système d'information géré par le SDE consiste en une base de données d'entreprises et en un gestionnaire d'activités,
-en particulier dans les domaines suivants :
+Les systèmes d'information gérés par le SDE consistent en des bases de données d'entreprises et en des gestionnaires
+d'activités, en particulier dans les domaines suivants :
 a.
+
+assurance perte de gain maladie pour les bénéficiaires d'indemnités de chômage (APGM) ;
+
+822.11.1
 b.
 c.
 d.
+e.
+f.
+
+R.d'applic. Lemp
 
 protection des travailleurs ;
 mesures d'accompagnement à la libre circulation des personnes ;
 lutte contre le travail au noir ;
-procédure en cas de licenciements collectifs.
-
-822.11.1
-
-R.d'applic. Lemp
+procédure en cas de licenciements collectifs ;
+procédures d'autorisation d'exercer une activité lucrative salariée ou indépendante en application de la
+législation sur les étrangers.
 
 Art. 5b
-Contenu de la base de données (Art. 7a LEmp) 4
+Contenu des bases de données (Art. 7a LEmp) 4, 6
 1
-Le système contient les informations suivantes :
+Le système d'information relatif au domaine cité à l'article 5a, alinéa 1, lettre a du présent règlement contient les
+informations suivantes :
+a.
+
+b.
+c.
+
+les données de base personnelles de l'assuré, notamment le nom, le prénom, le domicile, la date de naissance, le
+sexe, la nationalité et, cas échéant, le type de permis, ainsi que les données nécessaires à l'éventuel versement
+des allocations familiales ;
+les données relatives au droit à l'APGM, notamment le délai-cadre, le gain assuré, les délais d'attente, le taux de
+disponibilité et le nombre de jours de prestations APGM auxquels l'assuré a droit ;
+les données relatives au paiement des prestations APGM, notamment la durée et le taux d'incapacité de travail,
+le montant de la prestation versée, les coordonnées de paiement de l'assuré, les éventuelles sanctions
+prononcées dans le cadre de l'assurance-chômage, les éventuelles prestations d'autres assurances sociales, cas
+échéant, les taux et montant de l'impôt à la source, ainsi que les informations nécessaires (coordonnées des tiers
+créanciers et montants) en cas de poursuite et/ou de cession.
+
+2
+
+Le système d'information relatif aux domaines cités à l'article 5a, alinéa 1, lettres b à e du présent règlement contient les
+informations suivantes :
 a.
 b.
 
 c.
 
-les données concernant l'identification de l'entreprise, notamment son numéro, son nom, sa raison sociale
-ou son enseigne, son adresse, sa forme juridique, son activité économique, sa taille ;
-pour chaque domaine cité à l'article 5a du présent règlement, toutes les informations concernant les
-activités suivantes :
-– contrôles,
-– autorisations,
-– gestion des infractions,
-– gestion du contentieux,
-– gestion de la procédure en cas de licenciements collectifs ;
-les facturations, documents et relevés statistiques relatifs aux entreprises et activités mentionnées sous
-lettres a et b.
+les données concernant l'identification de l'entreprise, notamment son numéro, son nom, sa raison sociale ou
+son enseigne, son adresse, sa forme juridique, son activité économique, sa taille ;
+pour chaque domaine cité à l'article 5a , alinéa 1, lettres b à e du présent règlement, toutes les informations
+concernant les activités suivantes :
+1. contrôles,
+2. autorisations,
+3. gestion des infractions,
+4. gestion du contentieux,
+5. gestion de la procédure en cas de licenciements collectifs ;
+les facturations, documents et relevés statistiques relatifs aux entreprises et activités mentionnées sous lettres a
+et b.
+
+3
+
+Le système d'information relatif au domaine cité à l'article 5a, alinéa 1, lettre f du présent règlement contient les
+informations suivantes :
+a.
+b.
+
+c.
+
+d.
+
+les données concernant l'identification de l'entreprise mentionnées à l'alinéa 2, lettre a du présent article ;
+les données concernant l'identification des travailleurs étrangers salariés ou indépendants, notamment le nom,
+le prénom, l'état civil, le sexe, la date de naissance, la nationalité, l'activité exercée, le niveau de qualification,
+la date d'arrivée en Suisse, le numéro SYMIC, les informations spécifiques au type de permis délivré ;
+toutes les informations concernant les activités suivantes :
+1. autorisations,
+2. gestion des infractions,
+3. gestion du contentieux ;
+les facturations, documents et relevés statistiques relatifs aux entreprises, travailleurs et activités mentionné(e)s
+sous lettres a, b et c.
 
 Art. 5c
-Utilisation de la base de données (Art. 7a LEmp) 4
+Utilisation des bases de données (Art. 7a LEmp) 4, 6
 1
 Les données collectées et traitées ne peuvent être utilisées à aucunes autres fins que celles découlant directement de
-l'exécution des tâches relevant des domaines cités à l'article 5a du présent règlement, lettres a à d.
+l'exécution des tâches relevant des domaines cités à l'article 5a, alinéa 1, lettres a à f du présent règlement.
 2
 
 Les personnes qui sont chargées de l'exécution de ces tâches ou qui y participent, de quelque manière que ce soit, sont
 formellement tenues de garder le secret à l'égard des tiers sur les faits qu'elles apprennent dans l'exercice de leur fonction.
+
+Protection des travailleurs
 
 TITRE II
 
 EMPLOI ET AIDE AUX CHÔMEURS
 
 Chapitre I
-
-Service public de l'emploi et chômage
-
 SECTION I
 
+Service public de l'emploi et chômage
 ORP
+
+822.11.1
 
 Art. 6
 Organisation des ORP (Art. 14 LEmp) 1
@@ -200,11 +251,7 @@ Organisation (Art. 17 LEmp)
 1
 La commission se réunit au minimum une fois par an. Elle peut se réunir plus souvent ou en urgence à la demande de
 quatre de ses membres ou de son président.
-
-Protection des travailleurs
 2
-
-822.11.1
 
 Le chef de chaque ORP, ou son remplaçant, assiste aux séances de la commission.
 
@@ -225,12 +272,153 @@ communales). Chaque délégation dispose d'une voix.
 
 Les décisions prises en application de l'article 16, alinéa 2, lettre i) LACI Asont prises à l'unanimité des délégations.
 
-Chapitre II
+822.11.1
 
-Revenu d'insertion (ci-après : RI) - Insertion professionnelle 4
+R.d'applic. Lemp
 
+Chapitre Ibis
 SECTION I
 
+Assurance perte de gain maladie pour les bénéficiaires d'indemnités de chômage
+(APGM) 6
+GÉNÉRALITÉS
+
+Art. 10a
+Indemnisation par une caisse de chômage active dans le canton (Art. 19c, al. 1 LEmp) 6
+1
+Est considérée comme active dans le canton une caisse de chômage qui indemnise les assurés inscrits auprès d'un des
+ORP prévus par l'article 6 du présent règlement.
+Art. 10b
+Dispense de l'obligation d'APGM (Art. 19c, al. 2 LEmp) 6
+1
+La demande de dispense de l'obligation d'assurance est déposée par l'assuré auprès du SDE.
+2
+
+A cet effet, il produit tout document attestant son affiliation auprès d'une autre assurance perte de gain en cas de maladie,
+ainsi que le montant et la durée des prestations prévus par cette dernière.
+3
+
+Les prestations de l'assurance perte de gain de l'assuré sont considérées comme équivalentes si elles sont au moins égales,
+en durée et en montant, aux prestations prévues par l'APGM.
+4
+
+Le SDE est compétent pour dispenser les assurés de l'obligation de s'affilier à l'APGM.
+
+Art. 10c
+Délai-cadre d'indemnisation (Art. 19d LEmp) 6
+1
+Le délai-cadre d'indemnisation prévu par l'article 19d LEmp est défini par la LACI.
+
+SECTION II
+
+PRESTATIONS
+
+Art. 10d
+Obligations de contrôle (Art. 19e, al. 1, let. b LEmp) 6
+1
+Satisfait aux obligations de contrôle l'assuré qui ne se trouve pas en incapacité de travail et qui respecte les devoirs et les
+prescriptions de contrôle prévus par l'article 17 LACI.
+Art. 10e
+Exceptions au séjour dans le lieu de domicile (Art. 19 e, al. 1, let. c LEmp) 6
+1
+Les assurés qui séjournent, sur prescription médicale, dans un établissement hospitalier ou de cure, situé hors de leur lieu
+de domicile, peuvent prétendre aux prestations de l'APGM.
+Art. 10f
+Exercice du droit aux prestations (Art. 19g LEmp) 6
+1
+Une demande de prestations est déposée par l'assuré en incapacité de travail auprès du SDE pour chaque cas de maladie.
+2
+
+Sur requête du SDE, la caisse de chômage de l'assuré transmet les documents et renseignements nécessaires à
+l'établissement du droit.
+Art. 10g
+Versement des prestations (Art. 19i, al. 1 LEmp) 6
+1
+Les prestations sont versées sur la base de la demande de l'assuré.
+2
+
+Afin de faire valoir son droit, l'assuré remet chaque mois au SDE le formulaire prévu à cet effet, accompagné d'un
+certificat médical attestant l'incapacité de travail.
+Art. 10h
+
+Versement des prestations APGM pendant une période de délai d'attente ou de suspension du droit
+aux indemnités de chômage (Art. 19i, al. 3 LEmp) 6
+1
+Si, au terme de l'incapacité de travail, l'assuré doit encore subir une période de délai d'attente ou le solde d'une période de
+suspension du droit aux indemnités de chômage, il a droit, à l'issue de celles-ci, au versement des prestations qui avait été
+suspendu en application de l'article 19i, alinéa 3 LEmp.
+
+SECTION III
+
+FINANCEMENT DE L'ASSURANCE
+
+Art. 10i
+Rétrocession des cotisations prélevées par les caisses de chômage (Art. 19m, al. 1, let. a LEmp) 6
+1
+Les caisses de chômage rétrocèdent au SDE les montants des cotisations prélevées au plus tard à la fin de chaque trimestre
+de l'année civile.
+Art. 10j
+Taux de cotisation (Art. 19m, al. 2 LEmp) 6
+1
+Le taux de cotisation prélevé sur les indemnités de chômage, ainsi que sur les prestations versées au titre de l'APGM, est
+fixé à 3%.
+Art. 10k
+Frais d'administration de l'APGM (Art. 19n, al. 2 LEmp) 6
+1
+Les frais d'administration pris en charge par le fonds cantonal d'assurance perte de gain (ci-après : le Fonds) sont :
+a.
+
+les frais que le SDE doit supporter pour réaliser les tâches lui incombant en matière d'APGM, soit les frais de
+
+Protection des travailleurs
+
+b.
+c.
+
+822.11.1
+
+personnel, de locaux, de matériel, de mobilier, de communication et d'informatique ;
+les frais que les caisses de chômage doivent supporter pour réaliser les tâches leur incombant en matière
+d'APGM ;
+l'indemnisation du médecin-conseil.
+
+2
+
+Les frais pris en charge selon l'alinéa 1, lettre a sont déterminés sur la base des coûts effectifs assumés par le SDE. Le
+SDE en établit un décompte détaillé pour chaque année civile. Ce décompte est annexé à la comptabilité du Fonds.
+3
+
+Les frais pris en charge selon l'alinéa 1, lettre b sont fixés par des tarifs couvrant équitablement les coûts supportés par les
+caisses de chômage. Ces tarifs sont déterminés par un accord de collaboration conclu entre le SDE et les caisses de
+chômage. A défaut d'accord, le Conseil d'Etat fixe les tarifs par arrêté.
+4
+
+L'indemnisation du médecin-conseil est fixée par des tarifs rémunérant équitablement les prestations fournies. Ces tarifs
+sont déterminés par une convention conclue entre le SDE et la personne ou l'organisme exerçant la fonction de
+médecin-conseil. A défaut de convention, le Conseil d'Etat fixe les tarifs par arrêté.
+Art. 10l
+Responsabilité de la gestion du fonds cantonal d'assurance perte de gain (Art. 19p LEmp) 6
+1
+Le SDE est responsable de la gestion administrative et financière du fonds cantonal d'assurance perte de gain.
+
+SECTION IV
+
+DISPOSITIONS DIVERSES
+
+Art. 10m
+Remise (Art. 19r, al. 2 LEmp) 6
+1
+Est déterminant, pour apprécier s'il y a une situation financière difficile, le moment où la décision de restitution est
+exécutoire.
+2
+
+La demande de remise doit être présentée par écrit et déposée au plus tard 30 jours à compter de l'entrée en force de la
+décision de restitution. Elle doit être motivée et accompagnée des pièces nécessaires.
+
+Chapitre II
+SECTION I
+
+Revenu d'insertion (ci-après : RI) - Insertion professionnelle 4
 COMPÉTENCES ET COLLABORATION
 
 Art. 11
@@ -269,13 +457,25 @@ Art. 12b
 Manquements et réduction des prestations (Art. 23b LEmp) 4
 1
 Les prestations financières du RI sont réduites sans procédure d'avertissement préalable en cas de :
-a. rendez-vous non respecté (y compris à la séance d'information) ;
-b. absence ou insuffisance de recherches de travail ;
-c. refus, abandon ou renvoi d'une mesure d'insertion professionnelle ;
-d. refus d'un emploi convenable ;
-e. violation de l'obligation de renseigner.
+a.
+b.
+c.
+d.
+e.
 2
+
+rendez-vous non respecté (y compris à la séance d'information) ;
+absence ou insuffisance de recherches de travail ;
+refus, abandon ou renvoi d'une mesure d'insertion professionnelle ;
+refus d'un emploi convenable ;
+violation de l'obligation de renseigner.
+
 Le refus d'observer d'autres instructions entraîne une diminution des prestations financières après un avertissement.
+
+822.11.1
+
+R.d'applic. Lemp
+
 3
 
 Le montant et la durée de la réduction, fixés en fonction du type, de la gravité et de la répétition du manquement, sont
@@ -299,11 +499,6 @@ Chaque membre d'un couple bénéficiaire du RI peut bénéficier de mesures cant
 Les personnes ayant cessé d'exercer une activité indépendante qui ne remplissent pas les conditions d'octroi du RI et qui
 n'ont le droit ni aux indemnités de l'assurance-chômage, ni aux prestations selon l'article 59d LACI A, peuvent bénéficier
 des mesures cantonales d'insertion professionnelle.
-
-822.11.1
-
-R.d'applic. Lemp
-
 Art. 14
 Mesures cantonales d'insertion professionnelle (Art. 26 LEmp) 5
 1
@@ -360,14 +555,18 @@ Soutien à la prise d'activité indépendante (Art. 31 LEmp) 2
 Le soutien à la prise d'activité indépendante (ci-après : SPAI) est accordé aux demandeurs d'emploi qui souhaitent créer
 une entreprise économiquement viable qui leur permet d'accéder à une autonomie financière.
 2
+3
 
 Le SPAI est accordé pour une durée déterminée en fonction des circonstances, mais pour 6 mois au maximum.
-
-3
 
 Pendant cette période, le demandeur d'emploi est dispensé de l'obligation d'effectuer des recherches d'emploi et d'être
 disponible au placement. Cette dispense est soumise à la condition qu'il effectue toutes les démarches en vue de la
 réalisation de son projet professionnel conformément aux exigences de l'ORP.
+
+Protection des travailleurs
+
+822.11.1
+
 4
 
 …
@@ -395,11 +594,6 @@ L'emploi d'insertion peut consister en un emploi à temps partiel pour :
 a. les personnes justifiant d'une activité professionnelle à temps partiel;
 b. les demandeurs d'emploi de plus de 50 ans;
 c. les demandeurs d'emploi au bénéfice d'une rente partielle de l'assurance-invalidité fédérale.
-
-Protection des travailleurs
-
-822.11.1
-
 Art. 24
 Formation (Art. 34, al. 2, lettre e) LEmp) 5
 1
@@ -476,6 +670,10 @@ L'organisateur, qui est inscrit de manière obligatoire ou volontaire au Registr
 d'une subvention que s'il respecte les dispositions légales sur la comptabilité commerciale prévues par le Code des
 obligations (CO).
 
+822.11.1
+
+R.d'applic. Lemp
+
 TITRE III
 
 PROTECTION DES TRAVAILLEURS
@@ -499,11 +697,6 @@ canton et de fixer des émoluments selon les mêmes critères que le canton.
 La commune n'est pas compétente pour contrôler l'application de la loi fédérale sur le travail (ci-après : LTr) B, de la loi
 fédérale sur l'assurance-accidents Cet de la loi fédérale sur la sécurité d'installations et d'appareils techniques Ddans les
 structures de l'administration publique cantonale se trouvant sur son territoire.
-
-822.11.1
-
-R.d'applic. Lemp
-
 Art. 30
 Approbation des plans (Art. 49 LEmp)
 1
@@ -544,28 +737,43 @@ personnes est rattachée administrativement au SDE. Elle effectue notamment les 
 a.
 b.
 c.
+d.
+e.
+f.
+
+g.
+
+h.
+i.
+j.
 
 elle évalue et contrôle les données relatives aux salaires et à la durée du travail ;
 elle participe à la constatation des salaires usuels dans la branche, la profession ou la localité ;
 elle favorise la mise à disposition d'outils permettant d'obtenir des informations sur les salaires en usage dans le
 canton, tel un calculateur des salaires en lignes ;
-d. elle observe le marché du travail et constate les abus au sens des articles 360a, alinéa 1, ainsi que 360b,
+elle observe le marché du travail et constate les abus au sens des articles 360a, alinéa 1, ainsi que 360b,
 alinéa 3 CO Aet de l'article 1a LECCT B;
-e. elle examine les cas individuels et recherche un accord avec l'employeur concerné, conformément à
+elle examine les cas individuels et recherche un accord avec l'employeur concerné, conformément à
 l'article 360b, alinéa 3 CO ;
-f. elle élabore des propositions aux autorités cantonales, respectivement fédérales, quant à l'adoption d'un
+elle élabore des propositions aux autorités cantonales, respectivement fédérales, quant à l'adoption d'un
 contrat-type de travail ou l'extension d'une convention collective de travail ainsi que quant à la modification ou
 l'abrogation de tels actes ;
-g. elle contrôle le respect des salaires minimaux fixés par contrats-types de travail, conformément à l'article 7,
+elle contrôle le respect des salaires minimaux fixés par contrats-types de travail, conformément à l'article 7,
 alinéa 1, lettre b) de la loi fédérale du 8 octobre 1999 sur les conditions minimales de travail et de salaires
 applicables aux travailleurs détachés en Suisse et sur les mesures d'accompagnement (loi sur les travailleurs
 détachés : ci-après : Ldét) C;
-h. elle annonce les infractions au SDE, conformément à l'article 9, alinéa 1 Ldét ;
-i. elle examine les possibilités d'abus ou d'infractions, tels les faux indépendants, les séjours inférieurs à 3 mois,
+elle annonce les infractions au SDE, conformément à l'article 9, alinéa 1 Ldét ;
+elle examine les possibilités d'abus ou d'infractions, tels les faux indépendants, les séjours inférieurs à 3 mois,
 etc ;
-j. elle établit un rapport annuel d'activité à l'intention du Conseil d'Etat et de la direction du travail du Secrétariat
+elle établit un rapport annuel d'activité à l'intention du Conseil d'Etat et de la direction du travail du Secrétariat
+
+Protection des travailleurs
+
+822.11.1
+
 d'Etat à l'économie (seco).
 2
+
 Dans le cadre de l'exécution de ses tâches, la commission collabore avec les autorités fédérales, cantonales, communales
 et avec les autres organes de contrôle.
 3
@@ -597,10 +805,6 @@ législature.
 2
 
 Ils peuvent être proposés et désignés successivement pour plusieurs périodes.
-
-Protection des travailleurs
-
-822.11.1
 
 Art. 35
 Présidence (Art. 68 LEmp)
@@ -665,6 +869,10 @@ cantonale ou communale et confier des mandats ou faire appel à des experts.
 
 Elle peut créer des groupes ou des sous-commissions qu'elle chargera de l'examen de domaines particuliers.
 
+822.11.1
+
+R.d'applic. Lemp
+
 Art. 42
 Secret de fonction (Art. 68 LEmp)
 1
@@ -692,19 +900,16 @@ TITRE V
 Art. 44
 1
 …
-2
 
 LUTTE CONTRE LE TRAVAIL AU NOIR 4
 Emoluments (Art. 79 LEmp) 4
 
+2
+
 Les personnes contrôlées qui n'ont pas respecté leurs obligations en matière d'annonce et d'autorisation visées à
 l'article 6 LTN As'acquittent d'un émolument d'un montant de CHF 100.- par heure.
 
-822.11.1
-
 TITRE VI
-
-R.d'applic. Lemp
 
 DISPOSITIONS FINALES
 
@@ -725,12 +930,12 @@ Entrée en vigueur
 1
 Le Département de l'économie est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2006.
 
+en vigueur
+Etat au 01.04.2012
+
 Tableau des modifications ( RLEmp )
 
 822.11.1
-
-en vigueur
-Etat au 01.01.2012
 
 Règlement d'application de la loi du 5 juillet 2005 sur
 l'emploi (RLEmp)
@@ -781,25 +986,28 @@ bloc le 14.02.2007
 Actes liés
 Art.
 19
-20
 
 Alinéa(s)
 4
 
-822.11.1-03
-
 En vigueur le
+
+20
+
+822.11.1-03
 
 modif. en
 
 Etat
 Abrogation
+
+historique
+
 Abrogation
 
-(RA/FAO 15.02.2008)
+historique
 
-historique
-historique
+(RA/FAO 15.02.2008)
 
 ev le 01.02.2008
 
@@ -833,61 +1041,98 @@ ev le 01.11.2008
 bloc le 01.10.2008
 Actes liés
 Art.
-Alinéa(s)
 T1, C3
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
 T2, C2
+
+Modification
+
+historique
+
 T2bis, C2bis,
 S1bis
 T5
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
 5a
+
+Introduction
+
+historique
+
 5b
+
+Introduction
+
+historique
+
 5c
+
+Introduction
+
+historique
+
 12a
+
+Introduction
+
+historique
+
 12b
+
+Introduction
+
+historique
+
 21
-1 c,i
+
+Abrogation
+
+historique
+
 32
-t,2
-44
-1
+
+1 c,i
+
+Modification
+
+historique
+
 44
 
-En vigueur le
+t,2
+
+Modification
+
+historique
+
+44
+
+1
+
+Abrogation
+
+historique
 
 822.11.1-05
 
 modif. en
-
-Etat
-Introduction
-Modification
-Introduction
-
-historique
-historique
-historique
-
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Abrogation
-Modification
-Modification
-Abrogation
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 (RA/FAO 17.01.2012)
 
@@ -899,58 +1144,235 @@ bloc le 11.01.2012
 Actes liés
 Art.
 T2, C2, S4
-14
-16
-22
-22
-23
 
 Alinéa(s)
-3
-2
-t,1,2
-3
+
+14
+16
 
 En vigueur le
 
 Etat
 Introduction
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
 
 historique
-historique
-historique
-historique
-historique
+
+3
+
+Modification
+
 historique
 
-24
-25
-26
-26
-28a
-28b
-
-1
-t,1
 2
 
 Modification
-Abrogation
+
+historique
+
+22
+
+t,1,2
+
 Modification
-Introduction
-Introduction
+
+historique
+
+22
+
+3
+
+Abrogation
+
+historique
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+Abrogation
+
+historique
+
+23
+24
+
+1
+
+25
+26
+
+t,1
+
+Modification
+
+historique
+
+26
+
+2
+
 Introduction
 
 historique
+
+28a
+
+Introduction
+
 historique
+
+28b
+
+Introduction
+
 historique
+
+822.11.1-06
+
+modif. en
+
+(RA/FAO 27.03.2012)
+
+ev le 01.04.2012
+
+(RA/FAO 27.03.2012)
+
+bloc le 22.02.2012
+Actes liés
+Art.
+Alinéa(s)
+T2bis, C1bis
+
+Etat
+Introduction
+
 historique
+
+5a
+
+Modification
+
 historique
+
+5b
+
+Modification
+
+historique
+
+5c
+
+Modification
+
+historique
+
+10a
+
+Introduction
+
+historique
+
+10b
+
+Introduction
+
+historique
+
+10c
+
+Introduction
+
+historique
+
+10d
+
+Introduction
+
+historique
+
+10e
+
+Introduction
+
+historique
+
+10f
+
+Introduction
+
+historique
+
+10g
+
+Introduction
+
+historique
+
+10h
+
+Introduction
+
+historique
+
+10i
+
+Introduction
+
+historique
+
+10j
+
+Introduction
+
+historique
+
+10k
+
+Introduction
+
+historique
+
+10l
+
+Introduction
+
+historique
+
+10m
+
+Introduction
+
+historique
+
+822.11.1-07
+
+En vigueur le
+
+modif. en
+
+(RA/FAO 28.06.2013)
+
+ev le 01.08.2013
+
+(RA/FAO 28.06.2013)
+
+bloc le 19.06.2013
+Actes liés
+Art.
+10j
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
 historique
 
 822.11.1
@@ -963,8 +1385,9 @@ lien vers acte en vigueur
 
 Règlement d'application de la loi du 5 juillet 2005 sur l'emploi (RLEmp)
 du 07.12.2005
+
 Préambule
-Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
+Comm. A : Loi du 05.07.2005 sur l'emploi (RSV 822.11)
 
 Art. 7
 
@@ -986,7 +1409,7 @@ lien vers article
 
 Comm. A : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
 d'insolvabilité (RS 837.0)
-Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 
 Art. 11
 
@@ -994,7 +1417,7 @@ lien vers article
 
 Comm. A : Loi fédérale du 25.06.1982 sur l'assurance-chômage obligatoire et l'indemnité en cas
 d'insolvabilité (RS 837.0)
-Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. B : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 
 Art. 12a
 
@@ -1021,13 +1444,13 @@ Art. 14
 
 lien vers article
 
-Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
+Comm. A : Loi du 05.07.2005 sur l'emploi (RSV 822.11)
 
 Art. 14
 
 lien vers article
 
-Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
+Comm. A : Loi du 05.07.2005 sur l'emploi (RSV 822.11)
 
 Art. 16
 
@@ -1045,7 +1468,7 @@ Art. 29
 
 lien vers article
 
-Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
+Comm. A : Loi du 05.07.2005 sur l'emploi (RSV 822.11)
 Comm. B : Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
 Comm. C : Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 Comm. D : Loi fédérale du 19.03.1976 sur la sécurité d'installations et d'appareils techniques (RS 819.1)
@@ -1077,8 +1500,7 @@ Art. 43
 
 lien vers article
 
-Comm. A : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
-
+Comm. A : Loi du 05.07.2005 sur l'emploi (RSV 822.11)
 Art. 44
 
 lien vers article
