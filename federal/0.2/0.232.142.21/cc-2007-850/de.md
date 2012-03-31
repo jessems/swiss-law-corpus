@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/850"
 title: "Ausführungsordnung vom 7. Dezember 2006 zum Europäischen Patentübereinkommen (AO EPÜ 2000) (mit Gebührenordnung)"
 short: "AO EPÜ 2000"
 lang: "de"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20110501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20110501-de-pdf-a.pdf"
+version: "2012-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/850/20120401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-850-20120401-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ zum Europäischen Patentübereinkommen
 Angenommen vom Verwaltungsrat am 7. Dezember 2006
 In Kraft getreten für die Schweiz am 13. Dezember 2007
 
-(Stand am 1. Mai 2011)
+(Stand am 1. April 2012)
 
 Erster Teil
 Ausführungsvorschriften zum Ersten Teil des Übereinkommens
@@ -40,8 +40,7 @@ Einreichung von Unterlagen; Formvorschriften
 (1) Im Verfahren vor dem Europäischen Patentamt können Unterlagen durch unmittelbare Übergabe, durch die Post oder durch technische Einrichtungen zur Nachrichtenübermittlung eingereicht werden. Der Präsident des Europäischen Patentamts legt
 die näheren Einzelheiten und Bedingungen sowie gegebenenfalls besondere formale
 und technische Erfordernisse für die Einreichung von Unterlagen fest. Er kann
-insbesondere bestimmen, dass eine Bestätigung nachzureichen ist. Wird diese Bestätigung nicht rechtzeitig eingereicht, so wird die europäische Patentanmeldung
-zurückgewiesen; nachgereichte Unterlagen gelten als nicht eingegangen.
+insbesondere bestimmen, dass eine Bestätigung nachzureichen ist. Wird diese Bestätigung nicht rechtzeitig eingereicht, so wird die europäische Patentanmeldung zurückgewiesen; nachgereichte Unterlagen gelten als nicht eingegangen.
 (2) Wo im Übereinkommen1 bestimmt ist, dass ein Schriftstück zu unterzeichnen
 ist, kann dessen Authentizität durch eigenhändige Unterschrift oder andere geeignete
 Mittel bestätigt werden, deren Benutzung vom Präsidenten des Europäischen Patentamts gestattet wurde. Ein Schriftstück, das durch solche anderen Mittel authentifiziert worden ist, erfüllt die rechtlichen Erfordernisse der Unterschrift ebenso wie ein
@@ -118,8 +117,7 @@ Einreichung von Übersetzungen und Gebührenermässigung
 nach Einreichung der europäischen Patentanmeldung einzureichen.
 (2) Eine Übersetzung nach Artikel 14 Absatz 4 ist innerhalb eines Monats
 nach Einreichung des Schriftstücks einzureichen. Dies gilt auch für Anträge nach
-Artikel 105a. Ist das Schriftstück ein Einspruch, eine Beschwerdeschrift, eine
-Beschwerdebegründung oder ein Antrag auf Überprüfung, so kann die Übersetzung
+Artikel 105a. Ist das Schriftstück ein Einspruch, eine Beschwerdeschrift, eine Beschwerdebegründung oder ein Antrag auf Überprüfung, so kann die Übersetzung
 innerhalb der Einspruchs- oder Beschwerdefrist, der Frist für die Einreichung der
 Beschwerdebegründung oder der Frist für die Stellung des Überprüfungsantrags
 eingereicht werden, wenn die entsprechende Frist später abläuft.
@@ -634,7 +632,8 @@ die Hinterlegungsstelle und die Eingangsnummer des hinterlegten biologischen Mat
 
 d)
 
-– falls das biologische Material nicht vom Anmelder hinterlegt wurde – Name und Anschrift des Hinterlegers in der Anmeldung angegeben sind und
+– falls das biologische Material nicht vom Anmelder hinterlegt wurde –
+Name und Anschrift des Hinterlegers in der Anmeldung angegeben sind und
 dem Europäischen Patentamt durch Vorlage von Urkunden nachgewiesen
 wird, dass der Hinterleger den Anmelder ermächtigt hat, in der Anmeldung
 auf das hinterlegte biologische Material Bezug zu nehmen, und vorbehaltlos
@@ -1383,27 +1382,28 @@ dieser Frist auch die Zuschlagsgebühr nach Absatz 2 entrichtet wird.
 
 (5) Ordnet die Grosse Beschwerdekammer nach Artikel 112a Absatz 5 zweiter Satz
 die Wiederaufnahme des Verfahrens vor der Beschwerdekammer an;
-a)
 
 13
 
 26
-
-wird eine Jahresgebühr, die nach Absatz 1 im Zeitraum ab dem Tag, an dem
-die mit dem Antrag auf Überprüfung angefochtene Entscheidung der Beschwerdekammer erging, bis einschliesslich zum Tag der Zustellung der
-Entscheidung der Grossen Beschwerdekammer über die Wiederaufnahme
-des Verfahrens fällig geworden wäre, erst an letzterem Tag fällig.
 
 Fassung gemäss Art. 1 Ziff. 6 des Beschlusses vom 21. Okt. 2008, in Kraft seit
 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 
 Europäisches Patentübereinkommen. Ausführungsordnung
 
+a)
+
 0.232.142.21
 
+wird eine Jahresgebühr, die nach Absatz 1 im Zeitraum ab dem Tag, an dem
+die mit dem Antrag auf Überprüfung angefochtene Entscheidung der Beschwerdekammer erging, bis einschliesslich zum Tag der Zustellung der
+Entscheidung der Grossen Beschwerdekammer über die Wiederaufnahme
+des Verfahrens fällig geworden wäre, erst an letzterem Tag fällig.
 Diese Gebühr und eine Jahresgebühr, die innerhalb von vier Monaten nach
 dem letzteren Tag fällig wird, können noch innerhalb von vier Monaten nach
 dem letzteren Tag ohne Zuschlagsgebühr entrichtet werden. Absatz 2 ist anzuwenden.
+
 b)
 
 kann eine Jahresgebühr, die an dem Tag, an dem die Entscheidung der Beschwerdekammer erging, bereits fällig war, ohne dass jedoch die Frist nach
@@ -1438,17 +1438,17 @@ Anmeldetag eingereicht werden kann.
 Berichtigung einer Prioritätserklärung jedoch nicht mehr möglich.
 (5) Die Angaben der Prioritätserklärung sind in der veröffentlichten europäischen
 Patentanmeldung und auf der europäischen Patentschrift zu vermerken.
-Regel 53
 
-Prioritätsunterlagen
-
-(1) Ein Anmelder, der eine Priorität in Anspruch nimmt, hat innerhalb von sechzehn Monaten nach dem frühesten Prioritätstag eine Abschrift der früheren Anmeldung einzureichen. Diese Abschrift und der Tag der Einreichung der früheren An27
+27
 
 0.232.142.21
+Regel 53
 
 Gewerblicher Rechtsschutz
 
-meldung sind von der Behörde, bei der die Anmeldung eingereicht worden ist, zu
+Prioritätsunterlagen
+
+(1) Ein Anmelder, der eine Priorität in Anspruch nimmt, hat innerhalb von sechzehn Monaten nach dem frühesten Prioritätstag eine Abschrift der früheren Anmeldung einzureichen. Diese Abschrift und der Tag der Einreichung der früheren Anmeldung sind von der Behörde, bei der die Anmeldung eingereicht worden ist, zu
 beglaubigen.
 (2) Die Abschrift der früheren Anmeldung gilt als ordnungsgemäss eingereicht,
 wenn eine dem Europäischen Patentamt zugängliche Abschrift dieser Anmeldung
@@ -1482,7 +1482,14 @@ genügt, so teilt das Europäische Patentamt dem Anmelder die Mängel mit und we
 ihn darauf hin, dass die Anmeldung nicht als europäische Patentanmeldung behandelt wird, wenn diese Mängel nicht innerhalb von zwei Monaten beseitigt werden.
 Leistet der Anmelder dem Folge, so wird ihm der vom Amt zuerkannte Anmeldetag
 mitgeteilt.
+
+28
+
+Europäisches Patentübereinkommen. Ausführungsordnung
+
 Regel 56
+
+0.232.142.21
 
 Fehlende Teile der Beschreibung oder fehlende Zeichnungen
 
@@ -1492,12 +1499,6 @@ genommen wird, offensichtlich fehlen, so fordert das Europäische Patentamt den
 Anmelder auf, die fehlenden Teile innerhalb von zwei Monaten nachzureichen. Aus
 der Unterlassung einer solchen Aufforderung kann der Anmelder keine Ansprüche
 herleiten.
-28
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
-0.232.142.21
-
 (2) Werden fehlende Teile der Beschreibung oder fehlende Zeichnungen nach dem
 Anmeldetag, jedoch innerhalb von zwei Monaten nach dem Anmeldetag oder, wenn
 eine Aufforderung nach Absatz 1 ergeht, innerhalb von zwei Monaten nach dieser
@@ -1540,6 +1541,12 @@ erfolgt. Das Europäische Patentamt unterrichtet den Anmelder entsprechend.
 der fehlenden Teile der Beschreibung oder der fehlenden Zeichnungen neu festgesetzt. Das Europäische Patentamt unterrichtet den Anmelder entsprechend.
 (6) Innerhalb eines Monats nach der in Absatz 2 oder 5 letzter Satz genannten
 Mitteilung kann der Anmelder die eingereichten fehlenden Teile der Beschreibung
+29
+
+0.232.142.21
+
+Gewerblicher Rechtsschutz
+
 oder fehlenden Zeichnungen zurücknehmen; in diesem Fall gilt die Neufestsetzung
 des Anmeldetags als nicht erfolgt. Das Europäische Patentamt unterrichtet den
 Anmelder entsprechend.
@@ -1548,12 +1555,6 @@ Regel 57
 Formalprüfung
 
 Steht der Anmeldetag einer europäischen Patentanmeldung fest, so prüft das Europäische Patentamt nach Artikel 90 Absatz 3, ob:
-29
-
-0.232.142.21
-
-Gewerblicher Rechtsschutz
-
 a)14 eine nach Artikel 14 Absatz 2, Regel 36 Absatz 2 Satz 2 oder Regel 40 Absatz 3 Satz 2 erforderliche Übersetzung der Anmeldung rechtzeitig eingereicht worden ist;
 b)
 
@@ -1601,15 +1602,6 @@ a)–d), h) und i), so teilt das Europäische Patentamt dies dem Anmelder mit un
 fordert ihn auf, die festgestellten Mängel innerhalb von zwei Monaten zu beseitigen.
 Die Beschreibung, die Patentansprüche und die Zeichnungen können nur insoweit
 geändert werden, als es erforderlich ist, um diese Mängel zu beseitigen.
-Regel 59
-
-Mängel bei der Inanspruchnahme der Priorität
-
-Ist das Aktenzeichen der früheren Anmeldung nach Regel 52 Absatz 1 oder die
-Abschrift dieser Anmeldung nach Regel 53 Absatz 1 nicht rechtzeitig eingereicht
-worden, so teilt das Europäische Patentamt dem Anmelder dies mit und fordert ihn
-auf, das Aktenzeichen oder die Abschrift innerhalb einer zu bestimmenden Frist
-einzureichen.
 
 14
 15
@@ -1623,9 +1615,18 @@ Fassung gemäss Art. 1 Ziff. 7 des Beschlusses vom 21. Okt. 2008, in Kraft seit
 
 Europäisches Patentübereinkommen. Ausführungsordnung
 
-Regel 60
+Regel 59
 
 0.232.142.21
+
+Mängel bei der Inanspruchnahme der Priorität
+
+Ist das Aktenzeichen der früheren Anmeldung nach Regel 52 Absatz 1 oder die
+Abschrift dieser Anmeldung nach Regel 53 Absatz 1 nicht rechtzeitig eingereicht
+worden, so teilt das Europäische Patentamt dem Anmelder dies mit und fordert ihn
+auf, das Aktenzeichen oder die Abschrift innerhalb einer zu bestimmenden Frist
+einzureichen.
+Regel 60
 
 Nachholung der Erfindernennung
 
@@ -1653,6 +1654,13 @@ jedes Schriftstücks näher gekennzeichnet.
 Anmeldetag und an oder nach dem Anmeldetag veröffentlicht worden sind.
 (4) Schriftstücke, die sich auf eine vor dem Anmeldetag der europäischen Patentanmeldung der Öffentlichkeit zugänglich gemachte mündliche Beschreibung, Benutzung oder sonstige Offenbarung beziehen, werden in dem europäischen Recherchenbericht unter Angabe des Tags einer etwaigen Veröffentlichung des
 Schriftstücks und einer nicht schriftlichen Offenbarung genannt.
+
+31
+
+0.232.142.21
+
+Gewerblicher Rechtsschutz
+
 (5) Der europäische Recherchenbericht wird in der Verfahrenssprache abgefasst.
 (6) Auf dem europäischen Recherchenbericht ist die Klassifikation des Gegenstands
 der europäischen Patentanmeldung nach der Internationalen Klassifikation anzugeben.
@@ -1661,15 +1669,7 @@ Regel 62
 Erweiterter europäischer Recherchenbericht
 
 (1) Zusammen mit dem europäischen Recherchenbericht ergeht eine Stellungnahme
-dazu, ob die Anmeldung und die Erfindung, die sie zum Gegenstand hat, die Erfor-
-
-31
-
-0.232.142.21
-
-Gewerblicher Rechtsschutz
-
-dernisse dieses Übereinkommens zu erfüllen scheinen, sofern nicht eine Mitteilung
+dazu, ob die Anmeldung und die Erfindung, die sie zum Gegenstand hat, die Erfordernisse dieses Übereinkommens zu erfüllen scheinen, sofern nicht eine Mitteilung
 nach Regel 71 Absatz 1 oder 3 erlassen werden kann.
 (2) Die Stellungnahme nach Absatz 1 wird nicht zusammen mit dem Recherchenbericht veröffentlicht.
 Regel 62a16
@@ -1699,12 +1699,7 @@ zu dem zu recherchierenden Gegenstand abzugeben.
 nicht aus, um den nach Absatz 1 festgestellten Mangel zu beseitigen, so stellt das
 Europäische Patentamt entweder in einer begründeten Erklärung fest, dass die europäische Patentanmeldung diesem Übereinkommen so wenig entspricht, dass es
 unmöglich ist, auf der Grundlage des gesamten beanspruchten Gegenstands oder
-eines Teils desselben sinnvolle Ermittlungen über den Stand der Technik durchzuführen, oder es erstellt, soweit dies durchführbar ist, einen teilweisen Recherchenbericht. Diese begründete Erklärung oder dieser teilweise Recherchenbericht gilt für
-das weitere Verfahren als europäischer Recherchenbericht.
-(3) Wurde ein teilweiser Recherchenbericht erstellt, so fordert die Prüfungsabteilung den Anmelder auf, die Patentansprüche auf den recherchierten Gegenstand zu
-beschränken, es sei denn, sie stellt fest, dass der Einwand nach Absatz 1 nicht gerechtfertigt war.
-
-16
+eines Teils desselben sinnvolle Ermittlungen über den Stand der Technik durchzuführen, oder es erstellt, soweit dies durchführbar ist, einen teilweisen Recherchen16
 17
 
 32
@@ -1716,9 +1711,13 @@ Fassung gemäss Art. 1 Ziff. 2 des Beschlusses vom 25. März 2009, in Kraft seit
 
 Europäisches Patentübereinkommen. Ausführungsordnung
 
-Regel 64
-
 0.232.142.21
+
+bericht. Diese begründete Erklärung oder dieser teilweise Recherchenbericht gilt für
+das weitere Verfahren als europäischer Recherchenbericht.
+(3) Wurde ein teilweiser Recherchenbericht erstellt, so fordert die Prüfungsabteilung den Anmelder auf, die Patentansprüche auf den recherchierten Gegenstand zu
+beschränken, es sei denn, sie stellt fest, dass der Einwand nach Absatz 1 nicht gerechtfertigt war.
+Regel 64
 
 Europäischer Recherchenbericht bei mangelnder Einheitlichkeit
 
@@ -1747,6 +1746,17 @@ Endgültiger Inhalt der Zusammenfassung
 Gleichzeitig mit der Erstellung des europäischen Recherchenberichts bestimmt das
 Europäische Patentamt den endgültigen Inhalt der Zusammenfassung und übermittelt sie dem Anmelder zusammen mit dem Recherchenbericht.
 
+18
+
+Fassung gemäss Art. 1 Ziff. 3 des Beschlusses vom 25. März 2009, in Kraft seit
+1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+
+33
+
+0.232.142.21
+
+Gewerblicher Rechtsschutz
+
 Kapitel III
 Veröffentlichung der europäischen Patentanmeldung
 Regel 67
@@ -1757,18 +1767,7 @@ Technische Vorbereitungen für die Veröffentlichung
 Vorbereitungen für die Veröffentlichung der europäischen Patentanmeldung als abgeschlossen gelten.
 (2) Die Anmeldung wird nicht veröffentlicht, wenn sie vor Abschluss der technischen Vorbereitungen für die Veröffentlichung rechtskräftig zurückgewiesen oder
 zurückgenommen worden ist oder als zurückgenommen gilt.
-
-18
-
-Fassung gemäss Art. 1 Ziff. 3 des Beschlusses vom 25. März 2009, in Kraft seit
-1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-
-33
-
-0.232.142.21
 Regel 68
-
-Gewerblicher Rechtsschutz
 
 Form der Veröffentlichung der europäischen Patentanmeldungen
 und europäischen Recherchenberichte
@@ -1793,17 +1792,6 @@ Mitteilungen über die Veröffentlichung
 (1) Das Europäische Patentamt teilt dem Anmelder den Tag mit, an dem im Europäischen Patentblatt auf die Veröffentlichung des europäischen Recherchenberichts
 hingewiesen wird, und weist ihn auf Regel 70 Absatz 1, Artikel 94 Absatz 2 und
 Regel 70a Absatz 1 hin.
-(2) Ist in der Mitteilung nach Absatz 1 ein späterer Tag der Veröffentlichung angegeben als der tatsächliche Tag der Veröffentlichung, so ist für die Fristen nach
-Regel 70 Absatz 1 und Regel 70a Absatz 1 der spätere Tag massgebend, wenn der
-Fehler nicht ohne Weiteres erkennbar war.
-Regel 70
-
-Prüfungsantrag
-
-(1) Der Anmelder kann bis zum Ablauf von sechs Monaten nach dem Tag, an dem
-im Europäischen Patentblatt auf die Veröffentlichung des europäischen Recherchenberichts hingewiesen worden ist, die Prüfung der europäischen Patentanmeldung
-beantragen. Der Antrag kann nicht zurückgenommen werden.
-
 19
 
 34
@@ -1815,6 +1803,16 @@ Europäisches Patentübereinkommen. Ausführungsordnung
 
 0.232.142.21
 
+(2) Ist in der Mitteilung nach Absatz 1 ein späterer Tag der Veröffentlichung angegeben als der tatsächliche Tag der Veröffentlichung, so ist für die Fristen nach
+Regel 70 Absatz 1 und Regel 70a Absatz 1 der spätere Tag massgebend, wenn der
+Fehler nicht ohne Weiteres erkennbar war.
+Regel 70
+
+Prüfungsantrag
+
+(1) Der Anmelder kann bis zum Ablauf von sechs Monaten nach dem Tag, an dem
+im Europäischen Patentblatt auf die Veröffentlichung des europäischen Recherchenberichts hingewiesen worden ist, die Prüfung der europäischen Patentanmeldung
+beantragen. Der Antrag kann nicht zurückgenommen werden.
 (2) Wird der Prüfungsantrag gestellt, bevor dem Anmelder der europäische Recherchenbericht übermittelt worden ist, so fordert das Europäische Patentamt den Anmelder auf, innerhalb einer zu bestimmenden Frist zu erklären, ob er die Anmeldung
 aufrechterhält, und gibt ihm Gelegenheit, zu dem Recherchenbericht Stellung zu
 nehmen und gegebenenfalls die Beschreibung, die Patentansprüche und die Zeichnungen zu ändern.
@@ -1838,7 +1836,18 @@ Recherchenbericht Stellung zu nehmen, und fordert ihn gegebenenfalls auf, innerh
 die Mängel zu beseitigen, die in der dem europäischen Recherchenbericht beiliegenden Stellungnahme festgestellt wurden, und die Beschreibung, die Patentansprüche
 und die Zeichnungen zu ändern.
 (3) Wenn der Anmelder einer Aufforderung nach Absatz 1 oder 2 weder nachkommt noch zu ihr Stellung nimmt, gilt die Anmeldung als zurückgenommen.
+
+20
+
+Eingefügt durch Art. 1 Ziff. 5 des Beschlusses vom 25. März 2009, in Kraft seit
+1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+
+35
+
+0.232.142.21
 Regel 70b21
+
+Gewerblicher Rechtsschutz
 
 Anforderung einer Kopie der Recherchenergebnisse
 
@@ -1850,20 +1859,7 @@ Monaten die Kopie einzureichen oder eine Erklärung abzugeben, dass ihm die
 Recherchenergebnisse nach Regel 141 Absatz 1 nicht vorliegen.
 (2) Unterlässt es der Anmelder, auf die Aufforderung nach Absatz 1 rechtzeitig zu
 antworten, so gilt die europäische Patentanmeldung als zurückgenommen.
-20
-21
-
-Eingefügt durch Art. 1 Ziff. 5 des Beschlusses vom 25. März 2009, in Kraft seit
-1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-Eingefügt durch Art. 1 Ziff. 2 des Beschlusses vom 28. Okt. 2009, in Kraft seit
-1. Jan. 2011 (AS 2010 4443). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-
-35
-
-0.232.142.21
 Regel 71
-
-Gewerblicher Rechtsschutz
 
 Prüfungsverfahren
 
@@ -1872,56 +1868,90 @@ Anmelder gegebenenfalls auf, die festgestellten Mängel zu beseitigen und die Be
 (2) Die Mitteilungen nach Artikel 94 Absatz 3 sind zu begründen; dabei sollen alle
 Gründe zusammengefasst werden, die der Erteilung des europäischen Patents entgegenstehen.
 (3) Bevor die Prüfungsabteilung die Erteilung des europäischen Patents beschliesst,
-teilt sie dem Anmelder mit, in welcher Fassung sie das europäische Patent zu erteilen beabsichtigt, und fordert ihn auf, innerhalb einer Frist von vier Monaten die
-Erteilungs- und Veröffentlichungsgebühr zu entrichten sowie eine Übersetzung der
-Patentansprüche in den beiden Amtssprachen des Europäischen Patentamts einzureichen, die nicht die Verfahrenssprache sind. Wenn der Anmelder innerhalb dieser
-Frist die Gebühren entrichtet und die Übersetzung einreicht, gilt dies als Einverständnis mit der für die Erteilung vorgesehenen Fassung.22
-(4) Beantragt der Anmelder innerhalb der Frist nach Absatz 3 Änderungen nach
-Regel 137 Absatz 3 oder die Berichtigung von Fehlern nach Regel 139, so hat er,
-soweit die Patentansprüche geändert oder berichtigt werden, eine Übersetzung der
-geänderten oder berichtigten Patentansprüche einzureichen. Wenn der Anmelder
-innerhalb dieser Frist die Gebühren entrichtet und die Übersetzung einreicht, gilt
-dies als Einverständnis mit der Erteilung des Patents in der geänderten oder berichtigten Fassung.
-(5) Stimmt die Prüfungsabteilung einer nach Absatz 4 beantragten Änderung oder
-Berichtigung nicht zu, so gibt sie, bevor sie eine Entscheidung trifft, dem Anmelder
-Gelegenheit, innerhalb einer zu bestimmenden Frist Stellung zu nehmen und von der
-Prüfungsabteilung für erforderlich gehaltene Änderungen und, soweit die Patentansprüche geändert werden, eine Übersetzung der geänderten Patentansprüche
-einzureichen. Reicht der Anmelder solche Änderungen ein, so gilt dies als Einverständnis mit der Erteilung des Patents in der geänderten Fassung. Wird die europäische Patentanmeldung zurückgewiesen oder zurückgenommen oder gilt sie als
-zurückgenommen, so werden die Erteilungs- und Veröffentlichungsgebühr sowie
-nach Absatz 6 entrichtete Anspruchsgebühren zurückerstattet.23
-(6) Enthält die europäische Patentanmeldung in der für die Erteilung vorgesehenen
+teilt sie dem Anmelder die Fassung, in der sie das europäische Patent zu erteilen
+beabsichtigt, und die zugehörigen bibliografischen Daten mit. In dieser Mitteilung
+fordert die Prüfungsabteilung den Anmelder auf, innerhalb einer Frist von vier
+Monaten die Erteilungs- und Veröffentlichungsgebühr zu entrichten sowie eine
+Übersetzung der Patentansprüche in den beiden Amtssprachen des Europäischen
+Patentamts einzureichen, die nicht die Verfahrenssprache sind.22
+(4) Enthält die europäische Patentanmeldung in der für die Erteilung vorgesehenen
 Fassung mehr als fünfzehn Patentansprüche, so fordert die Prüfungsabteilung den
-Anmelder auf, innerhalb der Frist nach Absatz 3 und gegebenenfalls Absatz 5 für
-jeden weiteren Patentanspruch Anspruchsgebühren zu entrichten, soweit diese nicht
-bereits nach Regel 45 oder Regel 162 entrichtet worden sind.24
+Anmelder auf, innerhalb der Frist nach Absatz 3 für den sechzehnten und jeden
+weiteren Patentanspruch Anspruchsgebühren zu entrichten, soweit diese nicht bereits nach Regel 45 oder Regel 162 entrichtet worden sind.23
+(5) Wenn der Anmelder innerhalb der Frist nach Absatz 3 die Gebühren nach Absatz 3 und gegebenenfalls Absatz 4 entrichtet und die Übersetzungen nach Absatz 3
+einreicht, gilt dies als Einverständnis mit der ihm nach Absatz 3 mitgeteilten Fassung und als Beleg für die Verifizierung der bibliografischen Daten.24
 
+21
 22
 23
 24
 
 36
 
-Fassung gemäss Art. 1 Ziff. 9 des Beschlusses vom 21. Okt. 2008, in Kraft seit
-1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-Fassung gemäss Art. 1 Ziff. 9 des Beschlusses vom 21. Okt. 2008, in Kraft seit
-1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-Fassung gemäss Art. 1 Ziff. 2 des Beschlusses vom 6. März 2008 (AS 2008 1745).
+Eingefügt durch Art. 1 Ziff. 2 des Beschlusses vom 28. Okt. 2009, in Kraft seit
+1. Jan. 2011 (AS 2010 4443). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 26. Okt. 2010, in Kraft seit
+1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 26. Okt. 2010, in Kraft seit
+1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 26. Okt. 2010, in Kraft seit
+1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 
 Europäisches Patentübereinkommen. Ausführungsordnung
 
 0.232.142.21
 
-(7) Werden die Erteilungs- und Veröffentlichungsgebühr oder die Anspruchsgebühren nicht rechtzeitig entrichtet oder wird die Übersetzung nicht rechtzeitig eingereicht, so gilt die europäische Patentanmeldung als zurückgenommen.25
-(8) Wird die Benennungsgebühr nach der Mitteilung nach Absatz 3 fällig, so wird
-der Hinweis auf die Erteilung des europäischen Patents erst bekannt gemacht, wenn
-die Benennungsgebühr entrichtet ist. Der Anmelder wird hiervon unterrichtet.26
-(9) Wird eine Jahresgebühr nach der Mitteilung nach Absatz 3 und vor dem Tag der
-frühestmöglichen Bekanntmachung des Hinweises auf die Erteilung des europäischen Patents fällig, so wird der Hinweis erst bekannt gemacht, wenn die Jahresgebühr entrichtet ist. Der Anmelder wird hiervon unterrichtet.
-(10) Die Mitteilung nach Absatz 3 enthält einen Hinweis auf die Website des Europäischen Patentamts, auf der Informationen über die Übersetzungserfordernisse der
-Vertragsstaaten nach Artikel 65 Absatz 1 veröffentlicht werden.27
-(11) In der Entscheidung, durch die das europäische Patent erteilt wird, ist die ihr
-zugrunde liegende Fassung der europäischen Patentanmeldung anzugeben.
+(6) Wenn der Anmelder innerhalb der Frist nach Absatz 3 begründete Änderungen
+oder Berichtigungen in der ihm mitgeteilten Fassung beantragt oder an der letzten
+von ihm vorgelegten Fassung festhält, so erlässt die Prüfungsabteilung im Falle ihrer
+Zustimmung eine neue Mitteilung nach Absatz 3; andernfalls nimmt sie das Prüfungsverfahren wieder auf.25
+(7) Werden die Erteilungs- und Veröffentlichungsgebühr oder die Anspruchsgebühren nicht rechtzeitig entrichtet oder die Übersetzungen nicht rechtzeitig eingereicht,
+so gilt die europäische Patentanmeldung als zurückgenommen.26
+(8)–(11) …27
+Regel 71a28
+
+Abschluss des Erteilungsverfahrens
+
+(1) Die Entscheidung über die Erteilung des europäischen Patents ergeht, wenn alle
+Gebühren entrichtet sind, eine Übersetzung der Patentansprüche in den beiden
+Amtssprachen des Europäischen Patentamts eingereicht ist, die nicht die Verfahrenssprache sind, und Einverständnis mit der für die Erteilung vorgesehenen Fassung besteht. In der Entscheidung ist die ihr zugrunde liegende Fassung der europäischen Patentanmeldung anzugeben.
+(2) Bis zur Entscheidung über die Erteilung des europäischen Patents kann die
+Prüfungsabteilung das Prüfungsverfahren jederzeit wieder aufnehmen.
+(3) Wird die Benennungsgebühr nach der Mitteilung nach Regel 71 Absatz 3 fällig,
+so wird der Hinweis auf die Erteilung des europäischen Patents erst bekannt gemacht, wenn die Benennungsgebühr entrichtet ist. Der Anmelder wird hiervon
+unterrichtet.
+(4) Wird eine Jahresgebühr nach der Mitteilung nach Regel 71 Absatz 3 und vor
+dem Tag der frühestmöglichen Bekanntmachung des Hinweises auf die Erteilung
+des europäischen Patents fällig, so wird der Hinweis erst bekannt gemacht, wenn die
+Jahresgebühr entrichtet ist. Der Anmelder wird hiervon unterrichtet.
+(5) Hat der Anmelder auf eine Aufforderung nach Regel 71 Absatz 3 hin die Erteilungs- und Veröffentlichungsgebühr oder die Anspruchsgebühren bereits entrichtet,
+so wird der entrichtete Betrag bei erneutem Ergehen einer solchen Aufforderung
+angerechnet.
+(6) Wird die europäische Patentanmeldung zurückgewiesen oder vor der Zustellung
+der Entscheidung über die Erteilung eines europäischen Patents zurückgenommen
+oder gilt sie zu diesem Zeitpunkt als zurückgenommen, so wird die Erteilungs- und
+Veröffentlichungsgebühr zurückerstattet.
+
+25
+26
+27
+28
+
+Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 26. Okt. 2010, in Kraft seit
+1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 26. Okt. 2010, in Kraft seit
+1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+Aufgehoben durch Art. 1 Ziff. 1 des Beschlusses vom 26. Okt. 2010, mit Wirkung seit
+1. April 2012 (AS 2011 3303).
+Eingefügt durch Art. 1 Ziff. 2 des Beschlusses vom 26. Okt. 2010, in Kraft seit
+1. April 2012 (AS 2011 3303). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+
+37
+
+0.232.142.21
 Regel 72
+
+Gewerblicher Rechtsschutz
 
 Erteilung des europäischen Patents an verschiedene Anmelder
 
@@ -1941,24 +1971,7 @@ gegen das europäische Patent angegeben.
 (2) Der Präsident des Europäischen Patentamts bestimmt, in welcher Form die
 Patentschrift veröffentlicht wird und welche Angaben sie enthält.
 (3) In der Patentschrift werden die benannten Vertragsstaaten angegeben.
-
-25
-26
-27
-
-Fassung gemäss Art. 1 Ziff. 9 des Beschlusses vom 21. Okt. 2008, in Kraft seit
-1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-Fassung gemäss Art. 1 Ziff. 10 des Beschlusses vom 21. Okt. 2008, in Kraft seit
-1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-Fassung gemäss Art. 1 Ziff. 9 des Beschlusses vom 21. Okt. 2008, in Kraft seit
-1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-
-37
-
-0.232.142.21
 Regel 74
-
-Gewerblicher Rechtsschutz
 
 Urkunde über das europäische Patent
 
@@ -1986,7 +1999,13 @@ Form und Inhalt des Einspruchs
 (2) Die Einspruchsschrift muss enthalten:
 a)
 
+38
+
 Angaben zur Person des Einsprechenden nach Massgabe der Regel 41 Absatz 2 c);
+
+Europäisches Patentübereinkommen. Ausführungsordnung
+
+0.232.142.21
 
 b)
 
@@ -2012,13 +2031,6 @@ Verwerfung des Einspruchs als unzulässig
 (1) Stellt die Einspruchsabteilung fest, dass der Einspruch Artikel 99 Absatz 1 oder
 Regel 76 Absatz 2 c) nicht entspricht oder das europäische Patent, gegen das Einspruch eingelegt worden ist, nicht hinreichend bezeichnet ist, so verwirft sie den
 Einspruch als unzulässig, sofern die Mängel nicht bis zum Ablauf der Einspruchsfrist beseitigt worden sind.
-
-38
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
-0.232.142.21
-
 (2) Stellt die Einspruchsabteilung fest, dass der Einspruch anderen als den in Absatz 1 bezeichneten Vorschriften nicht entspricht, so teilt sie dies dem Einsprechenden mit und fordert ihn auf, innerhalb einer zu bestimmenden Frist die festgestellten
 Mängel zu beseitigen. Werden diese nicht rechtzeitig beseitigt, so verwirft die Einspruchsabteilung den Einspruch als unzulässig.
 (3) Die Entscheidung, durch die ein Einspruch als unzulässig verworfen wird, wird
@@ -2034,7 +2046,13 @@ anzuwenden.
 (2) Ist ein Dritter nach Artikel 99 Absatz 4 in Bezug auf einen oder mehrere benannte Vertragsstaaten an die Stelle des bisherigen Patentinhabers getreten, so kann
 das im Einspruchsverfahren aufrechterhaltene europäische Patent für diesen Staat
 oder diese Staaten unterschiedliche Patentansprüche, Beschreibungen und Zeichnungen enthalten.
+
+39
+
+0.232.142.21
 Regel 79
+
+Gewerblicher Rechtsschutz
 
 Vorbereitung der Einspruchsprüfung
 
@@ -2055,12 +2073,7 @@ Unbeschadet der Regel 138 können die Beschreibung, die Patentansprüche und die
 Zeichnungen geändert werden, soweit die Änderungen durch einen Einspruchsgrund
 nach Artikel 100 veranlasst sind, auch wenn dieser vom Einsprechenden nicht
 geltend gemacht worden ist.
-39
-
-0.232.142.21
 Regel 81
-
-Gewerblicher Rechtsschutz
 
 Prüfung des Einspruchs
 
@@ -2083,29 +2096,23 @@ in geändertem Umfang beschliesst, teilt sie den Beteiligten mit, in welcher Fas
 sie das Patent aufrechtzuerhalten beabsichtigt, und fordert sie auf, innerhalb von
 zwei Monaten Stellung zu nehmen, wenn sie mit dieser Fassung nicht einverstanden
 sind.
+
+40
+
+Europäisches Patentübereinkommen. Ausführungsordnung
+
+0.232.142.21
+
 (2) Ist ein Beteiligter mit der von der Einspruchsabteilung mitgeteilten Fassung
 nicht einverstanden, so kann das Einspruchsverfahren fortgesetzt werden. Andernfalls fordert die Einspruchsabteilung den Patentinhaber nach Ablauf der Frist nach
 Absatz 1 auf, innerhalb einer Frist von drei Monaten die vorgeschriebene Gebühr zu
 entrichten und eine Übersetzung der geänderten Patentansprüche in den Amtssprachen des Europäischen Patentamts einzureichen, die nicht die Verfahrenssprache
-sind. Diese Aufforderung enthält einen Hinweis auf die Website des Europäischen
-Patentamts, auf der Informationen über die Übersetzungserfordernisse der Vertragsstaaten nach Artikel 65 Absatz 1 veröffentlicht werden.28
+sind.29
 (3) Werden die nach Absatz 2 erforderlichen Handlungen nicht rechtzeitig vorgenommen, so können sie noch innerhalb von zwei Monaten nach der Mitteilung über
 die Fristversäumung vorgenommen werden, sofern innerhalb dieser Frist eine Zuschlagsgebühr entrichtet wird. Andernfalls wird das Patent widerrufen.
 (4) In der Entscheidung, durch die das europäische Patent in geändertem Umfang
 aufrechterhalten wird, ist die ihr zugrunde liegende Fassung des Patents anzugeben.
-
-28
-
-40
-
-Fassung gemäss Art. 1 Ziff. 12 des Beschlusses vom 21. Okt. 2008, in Kraft seit
-1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
 Regel 83
-
-0.232.142.21
 
 Anforderung von Unterlagen
 
@@ -2137,7 +2144,18 @@ Regel 86
 Unterlagen im Einspruchsverfahren
 
 Die Vorschriften des Dritten Teils der Ausführungsordnung sind auf die im Einspruchsverfahren eingereichten Unterlagen entsprechend anzuwenden.
+
+29
+
+Fassung gemäss Art. 1 Ziff. 3 des Beschlusses vom 26. Okt. 2010, in Kraft seit
+1. April 2012 (AS 2011 3303).
+
+41
+
+0.232.142.21
 Regel 87
+
+Gewerblicher Rechtsschutz
 
 Inhalt und Form der neuen europäischen Patentschrift
 
@@ -2155,13 +2173,7 @@ Beteiligten.
 (2) Die Einspruchsabteilung setzt auf Antrag den Betrag der Kosten fest, die aufgrund einer rechtskräftigen Entscheidung über deren Verteilung zu erstatten sind.
 Dem Antrag sind eine Kostenberechnung und die Belege beizufügen. Zur Festsetzung der Kosten genügt es, dass sie glaubhaft gemacht werden.
 (3) Innerhalb eines Monats nach Mitteilung der Kostenfestsetzung nach Absatz 2
-kann eine Entscheidung der Einspruchsabteilung über die Kostenfestsetzung bean41
-
-0.232.142.21
-
-Gewerblicher Rechtsschutz
-
-tragt werden. Der Antrag ist schriftlich einzureichen und zu begründen. Er gilt erst
+kann eine Entscheidung der Einspruchsabteilung über die Kostenfestsetzung beantragt werden. Der Antrag ist schriftlich einzureichen und zu begründen. Er gilt erst
 als gestellt, wenn die vorgeschriebene Gebühr entrichtet worden ist.
 (4) Über einen Antrag nach Absatz 3 entscheidet die Einspruchsabteilung ohne
 mündliche Verhandlung.
@@ -2189,7 +2201,14 @@ Zuständigkeit für das Verfahren
 Über Anträge auf Beschränkung oder Widerruf des europäischen Patents nach
 Artikel 105a entscheidet die Prüfungsabteilung. Artikel 18 Absatz 2 ist entsprechend
 anzuwenden.
+
+42
+
+Europäisches Patentübereinkommen. Ausführungsordnung
+
 Regel 92
+
+0.232.142.21
 
 Antragserfordernisse
 
@@ -2198,23 +2217,12 @@ schriftlich in einer der Amtssprachen des Europäischen Patentamts zu stellen. E
 kann auch in einer Amtssprache eines Vertragsstaats eingereicht werden, sofern
 innerhalb der in Regel 6 Absatz 2 genannten Frist eine Übersetzung in einer der
 Amtssprachen des Europäischen Patentamts vorgelegt wird. Die Vorschriften des
-Dritten Teils der Ausführungsordnung sind auf die im Beschränkungs- oder Widerrufsverfahren eingereichten Unterlagen entsprechend anzuwenden.29
+Dritten Teils der Ausführungsordnung sind auf die im Beschränkungs- oder Widerrufsverfahren eingereichten Unterlagen entsprechend anzuwenden.30
 (2) Der Antrag muss enthalten:
 a)
 
-29
-
-42
-
 Angaben zur Person des antragstellenden Patentinhabers (Antragsteller)
 nach Massgabe der Regel 41 Absatz 2 c) sowie die Angabe der Vertragsstaaten, für die der Antragsteller Inhaber des Patents ist;
-
-Fassung gemäss Art. 1 Ziff. 13 des Beschlusses vom 21. Okt. 2008, in Kraft seit
-1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
-0.232.142.21
 
 b)
 
@@ -2257,7 +2265,17 @@ des europäischen Patents nicht den Erfordernissen der Regel 92 entspricht, so f
 sie den Antragsteller auf, die festgestellten Mängel innerhalb einer zu bestimmenden
 Frist zu beseitigen. Werden die Mängel nicht rechtzeitig beseitigt, so verwirft sie
 den Antrag als unzulässig.
+30
+
+Fassung gemäss Art. 1 Ziff. 13 des Beschlusses vom 21. Okt. 2008, in Kraft seit
+1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+
+43
+
+0.232.142.21
 Regel 95
+
+Gewerblicher Rechtsschutz
 
 Entscheidung über den Antrag
 
@@ -2272,17 +2290,9 @@ einmal Gelegenheit, die festgestellten Mängel zu beseitigen und die Patentanspr
 und gegebenenfalls die Beschreibung und Zeichnungen innerhalb einer zu bestimmenden Frist zu ändern.
 (3) Ist einem Antrag auf Beschränkung nach Absatz 2 stattzugeben, so teilt die
 Prüfungsabteilung dies dem Antragsteller mit und fordert ihn auf, innerhalb einer
-Frist von drei Monaten die vorgeschriebene Gebühr zu entrichten und eine Überset43
-
-0.232.142.21
-
-Gewerblicher Rechtsschutz
-
-zung der geänderten Patentansprüche in den Amtssprachen des Europäischen Patentamts einzureichen, die nicht die Verfahrenssprache sind; Regel 82 Absatz 3
+Frist von drei Monaten die vorgeschriebene Gebühr zu entrichten und eine Übersetzung der geänderten Patentansprüche in den Amtssprachen des Europäischen Patentamts einzureichen, die nicht die Verfahrenssprache sind; Regel 82 Absatz 3
 erster Satz ist entsprechend anzuwenden. Nimmt der Antragsteller diese Handlungen
-rechtzeitig vor, so beschränkt die Prüfungsabteilung das Patent. Die Aufforderung
-enthält einen Hinweis auf die Website des Europäischen Patentamts, auf der Informationen über die Übersetzungserfordernisse der Vertragsstaaten nach Artikel 65
-Absatz 1 veröffentlicht werden.30
+rechtzeitig vor, so beschränkt die Prüfungsabteilung das Patent.31
 (4) Unterlässt es der Antragsteller, auf die Mitteilung nach Absatz 2 rechtzeitig zu
 antworten oder kann dem Antrag auf Beschränkung nicht stattgegeben werden, oder
 nimmt der Antragsteller die nach Absatz 3 erforderlichen Handlungen nicht rechtzeitig vor, so weist die Prüfungsabteilung den Antrag zurück.
@@ -2303,7 +2313,18 @@ Beschwerde gegen Kostenverteilung und Kostenfestsetzung
 
 (1) Die Verteilung der Kosten des Einspruchsverfahrens kann nicht einziger Gegenstand einer Beschwerde sein.
 (2) Eine Entscheidung über die Festsetzung des Betrags der Kosten des Einspruchsverfahrens ist mit der Beschwerde nur anfechtbar, wenn der Betrag den der Beschwerdegebühr übersteigt.
+31
+
+44
+
+Fassung gemäss Art. 1 Ziff. 4 des Beschlusses vom 26. Okt. 2010, in Kraft seit
+1. April 2012 (AS 2011 3303).
+
+Europäisches Patentübereinkommen. Ausführungsordnung
+
 Regel 98
+
+0.232.142.21
 
 Verzicht oder Erlöschen des Patents
 
@@ -2316,19 +2337,8 @@ Inhalt der Beschwerdeschrift und der Beschwerdebegründung
 (1) Die Beschwerdeschrift muss enthalten:
 a)
 
-30
-
-44
-
 den Namen und die Anschrift des Beschwerdeführers nach Massgabe der
 Regel 41 Absatz 2 c);
-
-Fassung gemäss Art. 1 Ziff. 14 des Beschlusses vom 21. Okt. 2008, in Kraft seit
-1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
-0.232.142.21
 
 b)
 
@@ -2366,7 +2376,12 @@ nicht entspricht, so teilt sie dies dem Beschwerdeführer mit und fordert ihn au
 innerhalb einer zu bestimmenden Frist die festgestellten Mängel zu beseitigen.
 Werden diese nicht rechtzeitig beseitigt, so verwirft die Beschwerdekammer die
 Beschwerde als unzulässig.
+45
+
+0.232.142.21
 Regel 102
+
+Gewerblicher Rechtsschutz
 
 Form der Entscheidung der Beschwerdekammer
 
@@ -2380,12 +2395,6 @@ die Feststellung, dass sie von der Beschwerdekammer erlassen worden ist;
 b)
 
 den Tag, an dem die Entscheidung erlassen worden ist;
-
-45
-
-0.232.142.21
-
-Gewerblicher Rechtsschutz
 
 c)
 
@@ -2435,6 +2444,9 @@ Regel 104
 Weitere schwerwiegende Verfahrensmängel
 
 Ein schwerwiegender Verfahrensmangel nach Artikel 112a Absatz 2 d) kann vorliegen, wenn die Beschwerdekammer:
+
+46
+
 a)
 
 entgegen Artikel 116 eine vom Antragsteller beantragte mündliche Verhandlung nicht anberaumt hat; oder
@@ -2444,21 +2456,18 @@ b)
 über die Beschwerde entschieden hat, ohne über einen hierfür relevanten
 Antrag zu entscheiden.
 
+Europäisches Patentübereinkommen. Ausführungsordnung
+
 Regel 105
+
+0.232.142.21
 
 Straftaten
 
 Ein Antrag auf Überprüfung kann auf Artikel 112a Absatz 2 e) gestützt werden,
 wenn die Straftat durch ein zuständiges Gericht oder eine zuständige Behörde
 rechtskräftig festgestellt worden ist; einer Verurteilung bedarf es nicht.
-
-46
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
 Regel 106
-
-0.232.142.21
 
 Rügepflicht
 
@@ -2497,7 +2506,13 @@ Antrag als unzulässig.
 vor der nach Regel 12 Absatz 4 zuständigen Beschwerdekammer an. Die Grosse
 Beschwerdekammer kann anordnen, dass Mitglieder der Beschwerdekammer, die an
 der aufgehobenen Entscheidung mitgewirkt haben, zu ersetzen sind.
+
+47
+
+0.232.142.21
 Regel 109
+
+Gewerblicher Rechtsschutz
 
 Verfahren bei Anträgen auf Überprüfung
 
@@ -2506,13 +2521,6 @@ Beschwerdekammern anzuwenden, sofern nichts anderes bestimmt ist. Regel 115
 Absatz 1 Satz 2, Regel 118 Absatz 2 erster Satz und Regel 132 Absatz 2 sind nicht
 anzuwenden. Die Grosse Beschwerdekammer kann eine von Regel 4 Absatz 1 erster
 Satz abweichende Frist bestimmen.
-
-47
-
-0.232.142.21
-
-Gewerblicher Rechtsschutz
-
 (2) Die Grosse Beschwerdekammer:
 a)
 
@@ -2552,7 +2560,14 @@ versehen, dass gegen die Entscheidung die Beschwerde statthaft ist, wobei die
 Beteiligten auf die Artikel 106–108 aufmerksam zu machen sind, deren Wortlaut
 beizufügen ist. Die Beteiligten können aus der Unterlassung des Hinweises keine
 Ansprüche herleiten.
+
+48
+
+Europäisches Patentübereinkommen. Ausführungsordnung
+
 Regel 112
+
+0.232.142.21
 
 Feststellung eines Rechtsverlusts
 
@@ -2562,12 +2577,6 @@ Patents oder über die Beweisaufnahme ergangen ist, so teilt es dies dem betroff
 Beteiligten mit.
 (2) Ist der Beteiligte der Auffassung, dass die Feststellung des Europäischen Patentamts nicht zutrifft, so kann er innerhalb von zwei Monaten nach der Mitteilung nach
 Absatz 1 eine Entscheidung beantragen. Das Europäische Patentamt trifft eine
-48
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
-0.232.142.21
-
 solche Entscheidung nur dann, wenn es die Auffassung des Beteiligten nicht teilt;
 andernfalls unterrichtet es ihn.
 Regel 113
@@ -2606,7 +2615,12 @@ sofern die Beteiligten nicht mit einer kürzeren Frist einverstanden sind.
 (2) Ist ein zu einer mündlichen Verhandlung ordnungsgemäss geladener Beteiligter
 vor dem Europäischen Patentamt nicht erschienen, so kann das Verfahren ohne ihn
 fortgesetzt werden.
+49
+
+0.232.142.21
 Regel 116
+
+Gewerblicher Rechtsschutz
 
 Vorbereitung der mündlichen Verhandlung
 
@@ -2615,12 +2629,6 @@ die zu treffende Entscheidung als erörterungsbedürftig ansieht. Gleichzeitig w
 Zeitpunkt bestimmt, bis zu dem Schriftsätze zur Vorbereitung der mündlichen Verhandlung eingereicht werden können. Regel 132 ist nicht anzuwenden. Nach diesem
 Zeitpunkt vorgebrachte neue Tatsachen und Beweismittel brauchen nicht berücksichtigt zu werden, soweit sie nicht wegen einer Änderung des dem Verfahren
 zugrunde liegenden Sachverhalts zuzulassen sind.
-49
-
-0.232.142.21
-
-Gewerblicher Rechtsschutz
-
 (2) Sind dem Anmelder oder Patentinhaber die Gründe mitgeteilt worden, die der
 Erteilung oder Aufrechterhaltung des Patents entgegenstehen, so kann er aufgefordert werden, bis zu dem in Absatz 1 zweiter Satz genannten Zeitpunkt Unterlagen
 einzureichen, die den Erfordernissen des Übereinkommens genügen. Absatz 1 dritter
@@ -2642,6 +2650,9 @@ Ladung zur Vernehmung vor dem Europäischen Patentamt
 (1) Die vor dem Europäischen Patentamt zu vernehmenden Beteiligten, Zeugen
 oder Sachverständigen sind zu laden.
 (2) Die Frist zur Ladung von Beteiligten, Zeugen und Sachverständigen zur Beweisaufnahme beträgt mindestens zwei Monate, sofern diese nicht mit einer kürzeren Frist einverstanden sind. Die Ladung muss enthalten:
+
+50
+
 a)
 
 einen Auszug aus der in Regel 117 genannten Entscheidung, aus der Tag,
@@ -2658,7 +2669,11 @@ einen Hinweis darauf, dass der Beteiligte, Zeuge oder Sachverständige seine
 Vernehmung durch ein zuständiges Gericht seines Wohnsitzstaats nach Regel 120 beantragen kann, sowie eine Aufforderung, dem Europäischen Patentamt innerhalb einer zu bestimmenden Frist mitzuteilen, ob er bereit ist,
 vor dem Europäischen Patentamt zu erscheinen.
 
+Europäisches Patentübereinkommen. Ausführungsordnung
+
 Regel 119
+
+0.232.142.21
 
 Durchführung der Beweisaufnahme vor dem Europäischen
 Patentamt
@@ -2669,13 +2684,6 @@ können eines ihrer Mitglieder mit der Durchführung der Beweisaufnahme beauftra
 hingewiesen, dass das Europäische Patentamt das zuständige Gericht in ihrem
 Wohnsitzstaat um Wiederholung der Vernehmung unter Eid oder in gleichermassen
 verbindlicher Form ersuchen kann.
-
-50
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
-0.232.142.21
-
 (3) Die Beteiligten können an der Beweisaufnahme teilnehmen und sachdienliche
 Fragen an die vernommenen Personen richten.
 Regel 120
@@ -2716,6 +2724,12 @@ d)
 
 einen Hinweis auf die Rechte, die ihm nach Regel 122 Absätze 2–4 zustehen.
 
+51
+
+0.232.142.21
+
+Gewerblicher Rechtsschutz
+
 (3) Die Beteiligten erhalten eine Abschrift des schriftlichen Gutachtens.
 (4) Die Beteiligten können den Sachverständigen ablehnen. Über die Ablehnung
 entscheidet das Organ des Europäischen Patentamts, das für die Beauftragung des
@@ -2727,13 +2741,6 @@ Kosten der Beweisaufnahme
 (1) Das Europäische Patentamt kann die Beweisaufnahme davon abhängig machen,
 dass der Beteiligte, der sie beantragt hat, beim Europäischen Patentamt einen Vorschuss hinterlegt, dessen Höhe im Wege einer Schätzung der voraussichtlichen
 Kosten bestimmt wird.
-
-51
-
-0.232.142.21
-
-Gewerblicher Rechtsschutz
-
 (2) Zeugen oder Sachverständige, die vom Europäischen Patentamt geladen worden
 sind und vor diesem erscheinen, haben Anspruch auf Erstattung angemessener
 Reise- und Aufenthaltskosten. Es kann ihnen ein Vorschuss auf diese Kosten gewährt werden. Der erste Satz gilt auch für Personen, die ohne Ladung vor dem Europäischen Patentamt erscheinen und als Zeugen oder Sachverständige vernommen
@@ -2757,6 +2764,9 @@ zu treffen hat, wenn zu befürchten ist, dass die Beweisaufnahme zu einem späte
 Zeitpunkt erschwert oder unmöglich sein wird. Der Zeitpunkt der Beweisaufnahme
 ist dem Anmelder oder Patentinhaber so rechtzeitig mitzuteilen, dass er daran teilnehmen kann. Er kann sachdienliche Fragen stellen.
 (2) Der Antrag muss enthalten:
+
+52
+
 a)
 
 Angaben zur Person des Antragstellers nach Massgabe der Regel 41 Absatz 2 c);
@@ -2774,7 +2784,11 @@ d)
 
 die Angabe der Beweismittel;
 
+Europäisches Patentübereinkommen. Ausführungsordnung
+
 e)
+
+0.232.142.21
 
 die Darlegung und die Glaubhaftmachung des Grunds, der die Besorgnis rechtfertigt, dass die Beweisaufnahme zu einem späteren Zeitpunkt erschwert oder unmöglich sein wird.
 
@@ -2783,14 +2797,7 @@ worden ist.
 (4) Für die Entscheidung über den Antrag und für eine daraufhin erfolgende Beweisaufnahme ist das Organ des Europäischen Patentamts zuständig, das die Entscheidung zu treffen hätte, für die die zu beweisenden Tatsachen von Bedeutung
 sein können. Die Vorschriften über die Beweisaufnahme in Verfahren vor dem
 Europäischen Patentamt sind anzuwenden.
-
-52
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
 Regel 124
-
-0.232.142.21
 
 Niederschrift über mündliche Verhandlungen und Beweisaufnahmen
 
@@ -2820,7 +2827,12 @@ a)
 
 durch die Post nach Regel 126;
 
+53
+
+0.232.142.21
 b)
+
+Gewerblicher Rechtsschutz
 
 durch technische Einrichtungen zur Nachrichtenübermittlung nach Regel 127;
 
@@ -2837,12 +2849,7 @@ Rechtsschutz eines Vertragsstaats erfolgt nach dem von dieser Behörde in nation
 Verfahren anzuwendenden Recht.
 (4) Kann das Europäische Patentamt die formgerechte Zustellung eines Schriftstücks nicht nachweisen oder ist das Schriftstück unter Verletzung von Zustellungsvorschriften zugegangen, so gilt das Schriftstück als an dem Tag zugestellt, den das
 Europäische Patentamt als Tag des Zugangs nachweist.
-53
-
-0.232.142.21
 Regel 126
-
-Gewerblicher Rechtsschutz
 
 Zustellung durch die Post
 
@@ -2876,7 +2883,14 @@ unmittelbare Übergabe des Schriftstücks an den Empfänger bewirkt werden, der
 dabei den Empfang zu bescheinigen hat. Die Zustellung gilt auch dann als bewirkt,
 wenn der Empfänger die Annahme des Schriftstücks oder die Bescheinigung des
 Empfangs verweigert.
+
+54
+
+Europäisches Patentübereinkommen. Ausführungsordnung
+
 Regel 129
+
+0.232.142.21
 
 Öffentliche Zustellung
 
@@ -2892,13 +2906,6 @@ Zustellung an Vertreter
 
 (1) Ist ein Vertreter bestellt worden, so werden die Zustellungen an den Vertreter
 gerichtet.
-
-54
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
-0.232.142.21
-
 (2) Sind mehrere Vertreter für einen Beteiligten bestellt, so genügt die Zustellung
 an einen von ihnen.
 (3) Haben mehrere Beteiligte einen gemeinsamen Vertreter, so genügt die Zustellung an den gemeinsamen Vertreter.
@@ -2926,7 +2933,13 @@ dieses Monats ab.
 (5) Ist als Frist eine Woche oder eine Anzahl von Wochen bestimmt, so endet die
 Frist in der massgeblichen Woche an dem Tag, der durch seine Benennung dem Tag
 entspricht, an dem das Ereignis eingetreten ist.
+
+55
+
+0.232.142.21
 Regel 132
+
+Gewerblicher Rechtsschutz
 
 Vom Europäischen Patentamt bestimmte Fristen
 
@@ -2935,13 +2948,7 @@ Vom Europäischen Patentamt bestimmte Fristen
 bestimmte Frist nicht weniger als zwei und nicht mehr als vier Monate sowie, wenn
 besondere Umstände vorliegen, nicht mehr als sechs Monate. In besonderen Fällen
 kann die Frist vor Ablauf auf Antrag verlängert werden.
-
-55
-
-0.232.142.21
 Regel 133
-
-Gewerblicher Rechtsschutz
 
 Verspäteter Zugang von Schriftstücken
 
@@ -2971,18 +2978,17 @@ Europäischen Patentamt bekannt gemacht.
 der letzten zehn Tage vor Ablauf einer Frist die Zustellung oder Übermittlung der
 Post mit Wirkung für den Sitz oder Wohnsitz oder den Ort der Geschäftstätigkeit des
 Beteiligten oder seines Vertreters durch ein ausserordentliches Ereignis wie eine
-Naturkatastrophe, einen Krieg, eine Störung der öffentlichen Ordnung, einen allgemeinen Ausfall einer der vom Präsidenten des Europäischen Patentamts gemäss
-Regel 2 Absatz 1 zugelassenen technischen Einrichtungen zur Nachrichtenübermittlung oder durch ähnliche Ursachen gestört war. Ist dieser Nachweis für das Europäische Patentamt überzeugend, so gilt ein verspätet eingegangenes Schriftstück als
-rechtzeitig eingegangen, sofern der Versand spätestens am fünften Tag nach Ende
-der Störung vorgenommen wurde.
-
-56
+Naturkatastrophe, einen Krieg, eine Störung der öffentlichen Ordnung, einen allge56
 
 Europäisches Patentübereinkommen. Ausführungsordnung
 
-Regel 135
-
 0.232.142.21
+
+meinen Ausfall einer der vom Präsidenten des Europäischen Patentamts gemäss
+Regel 2 Absatz 1 zugelassenen technischen Einrichtungen zur Nachrichtenübermittlung oder durch ähnliche Ursachen gestört war. Ist dieser Nachweis für das Europäische Patentamt überzeugend, so gilt ein verspätet eingegangenes Schriftstück als
+rechtzeitig eingegangen, sofern der Versand spätestens am fünften Tag nach Ende
+der Störung vorgenommen wurde.
+Regel 135
 
 Weiterbehandlung
 
@@ -2992,7 +2998,7 @@ Weiterbehandlung
 genannten Fristen sowie die Fristen nach Regel 6 Absatz 1, Regel 16 Absatz 1 a),
 Regel 31 Absatz 2, Regel 36 Absätze 1 a), 1 b) und 2, Regel 40 Absatz 3, Regel 51
 Absätze 2‒5, Regel 52 Absätze 2 und 3, den Regeln 55, 56, 58, 59, 62a, 63, 64 und
-Regel 112 Absatz 2.31
+Regel 112 Absatz 2.32
 (3) Über den Antrag auf Weiterbehandlung entscheidet das Organ, das über die
 versäumte Handlung zu entscheiden hat.
 Regel 136
@@ -3010,20 +3016,9 @@ auf Wiedereinsetzung in den vorigen Stand.
 (4) Über den Antrag auf Wiedereinsetzung entscheidet das Organ, das über die
 versäumte Handlung zu entscheiden hat.
 
-Kapitel VI
-Änderungen und Berichtigungen
-Regel 13732
-
-Änderung der europäischen Patentanmeldung
-
-(1) Vor Erhalt des europäischen Recherchenberichts darf der Anmelder die Beschreibung, die Patentansprüche oder die Zeichnungen der europäischen Patentanmeldung nicht ändern, sofern nichts anderes bestimmt ist.
-
-31
 32
 
 Fassung gemäss Art. 1 Ziff. 6 des Beschlusses vom 25. März 2009, in Kraft seit
-1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
-Fassung gemäss Art. 1 Ziff. 7 des Beschlusses vom 25. März 2009, in Kraft seit
 1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 
 57
@@ -3032,6 +3027,13 @@ Fassung gemäss Art. 1 Ziff. 7 des Beschlusses vom 25. März 2009, in Kraft seit
 
 Gewerblicher Rechtsschutz
 
+Kapitel VI
+Änderungen und Berichtigungen
+Regel 13733
+
+Änderung der europäischen Patentanmeldung
+
+(1) Vor Erhalt des europäischen Recherchenberichts darf der Anmelder die Beschreibung, die Patentansprüche oder die Zeichnungen der europäischen Patentanmeldung nicht ändern, sofern nichts anderes bestimmt ist.
 (2) Zusammen mit Stellungnahmen, Berichtigungen oder Änderungen, die in Erwiderung auf Mitteilungen des Europäischen Patentamts nach Regel 70a Absatz 1 oder
 2 oder Regel 161 Absatz 1 vorgenommen werden, kann der Anmelder von sich aus
 die Beschreibung, die Patentansprüche und die Zeichnungen ändern.
@@ -3046,7 +3048,8 @@ Sie dürfen sich auch nicht auf gemäss Regel 62a oder Regel 63 nicht recherchie
 Gegenstände beziehen.
 Regel 138
 
-Unterschiedliche Patentansprüche, Beschreibungen und Zeichnungen für verschiedene Staaten
+Unterschiedliche Patentansprüche, Beschreibungen und
+Zeichnungen für verschiedene Staaten
 
 Wird dem Europäischen Patentamt das Bestehen eines älteren Rechts nach Artikel 139 Absatz 2 mitgeteilt, so kann die europäische Patentanmeldung oder das
 europäische Patent für diesen Staat oder diese Staaten unterschiedliche Patentansprüche und gegebenenfalls unterschiedliche Beschreibungen und Zeichnungen
@@ -3060,22 +3063,27 @@ Sprachliche Fehler, Schreibfehler und Unrichtigkeiten in den beim Europäischen
 Patentamt eingereichten Unterlagen können auf Antrag berichtigt werden. Betrifft
 der Antrag auf Berichtigung jedoch die Beschreibung, die Patentansprüche oder die
 Zeichnungen, so muss die Berichtigung derart offensichtlich sein, dass sofort erkennbar ist, dass nichts anderes beabsichtigt sein konnte als das, was als Berichtigung vorgeschlagen wird.
+33
+
+58
+
+Fassung gemäss Art. 1 Ziff. 7 des Beschlusses vom 25. März 2009, in Kraft seit
+1. April 2010 (AS 2010 83). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
+
+Europäisches Patentübereinkommen. Ausführungsordnung
+
 Regel 140
+
+0.232.142.21
 
 Berichtigung von Fehlern in Entscheidungen
 
 In Entscheidungen des Europäischen Patentamts können nur sprachliche Fehler,
 Schreibfehler und offenbare Unrichtigkeiten berichtigt werden.
 
-58
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
-0.232.142.21
-
 Kapitel VII
 Auskünfte über den Stand der Technik
-Regel 14133
+Regel 14134
 
 Auskünfte über den Stand der Technik
 
@@ -3096,6 +3104,9 @@ Regel 142
 Unterbrechung des Verfahrens
 
 (1) Das Verfahren vor dem Europäischen Patentamt wird unterbrochen:
+
+34
+
 a)
 
 im Fall des Todes oder der fehlenden Geschäftsfähigkeit des Anmelders
@@ -3109,24 +3120,21 @@ wenn der Anmelder oder Patentinhaber aufgrund eines gegen sein Vermögen
 gerichteten Verfahrens aus rechtlichen Gründen verhindert ist, das Verfahren
 fortzusetzen;
 
-c)
-
-wenn der Vertreter des Anmelders oder Patentinhabers stirbt, seine Geschäftsfähigkeit verliert oder aufgrund eines gegen sein Vermögen gerichteten Verfahrens aus rechtlichen Gründen verhindert ist, das Verfahren fortzusetzen.
-
-(2) Wird dem Europäischen Patentamt bekannt, wer in den Fällen des Absatzes 1 a)
-oder b) berechtigt ist, das Verfahren fortzusetzen, so teilt es dieser Person und gegebenenfalls den übrigen Beteiligten mit, dass das Verfahren nach Ablauf einer zu
-bestimmenden Frist wiederaufgenommen wird.
-33
-
 Fassung gemäss Art. 1 Ziff. 1 des Beschlusses vom 28. Okt. 2009, in Kraft seit
 1. Jan. 2011 (AS 2010 4443). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
 
 59
 
 0.232.142.21
+c)
 
 Gewerblicher Rechtsschutz
 
+wenn der Vertreter des Anmelders oder Patentinhabers stirbt, seine Geschäftsfähigkeit verliert oder aufgrund eines gegen sein Vermögen gerichteten Verfahrens aus rechtlichen Gründen verhindert ist, das Verfahren fortzusetzen.
+
+(2) Wird dem Europäischen Patentamt bekannt, wer in den Fällen des Absatzes 1 a)
+oder b) berechtigt ist, das Verfahren fortzusetzen, so teilt es dieser Person und gegebenenfalls den übrigen Beteiligten mit, dass das Verfahren nach Ablauf einer zu
+bestimmenden Frist wiederaufgenommen wird.
 (3) Im Fall des Absatzes 1 c) wird das Verfahren wiederaufgenommen, wenn dem
 Europäischen Patentamt die Bestellung eines neuen Vertreters des Anmelders angezeigt wird oder das Amt den übrigen Beteiligten die Bestellung eines neuen Vertreters des Patentinhabers angezeigt hat. Hat das Europäische Patentamt drei Monate
 nach dem Beginn der Unterbrechung des Verfahrens noch keine Anzeige über die
@@ -3182,6 +3190,10 @@ f)
 Angaben zur Person des Anmelders oder Patentinhabers nach Massgabe der
 Regel 41 Absatz 2 c);
 
+Europäisches Patentübereinkommen. Ausführungsordnung
+
+0.232.142.21
+
 g)
 
 Name, Vornamen und Anschrift des vom Anmelder oder Patentinhaber genannten Erfinders, sofern er nicht nach Regel 20 Absatz 1 auf das Recht verzichtet hat, als Erfinder bekannt gemacht zu werden;
@@ -3192,10 +3204,6 @@ Angaben zur Person des Vertreters des Anmelders oder Patentinhabers nach
 Massgabe der Regel 41 Absatz 2 d); im Fall mehrerer Vertreter nur die Angaben zur Person des zuerst genannten Vertreters, gefolgt von den Worten
 «und Partner» sowie im Fall eines Zusammenschlusses von Vertretern nach
 Regel 152 Absatz 11 nur Name und Anschrift des Zusammenschlusses;
-
-Europäisches Patentübereinkommen. Ausführungsordnung
-
-0.232.142.21
 
 i)
 
@@ -3263,20 +3271,19 @@ x)
 
 Tag und Art der Entscheidung über den Antrag auf Beschränkung oder Widerruf des europäischen Patents;
 
+61
+
+0.232.142.21
 y)
+
+Gewerblicher Rechtsschutz
 
 Tag und Art der Entscheidung der Grossen Beschwerdekammer über den
 Antrag auf Überprüfung.
 
 (2) Der Präsident des Europäischen Patentamts kann bestimmen, dass in das Europäische Patentregister andere als die in Absatz 1 vorgesehenen Angaben eingetragen
 werden.
-
-61
-
-0.232.142.21
 Regel 144
-
-Gewerblicher Rechtsschutz
 
 Von der Einsicht ausgeschlossene Aktenteile
 
@@ -3325,11 +3332,6 @@ Regel 147
 Anlage, Führung und Aufbewahrung von Akten
 
 (1) Zu allen europäischen Patentanmeldungen und Patenten werden vom Europäischen Patentamt Akten angelegt, geführt und aufbewahrt.
-(2) Der Präsident des Europäischen Patentamts bestimmt, in welcher Form diese
-Akten angelegt, geführt und aufbewahrt werden.
-(3) In eine elektronische Akte aufgenommene Unterlagen gelten als Originale.
-(4) Die Akten werden mindestens fünf Jahre ab dem Ende des Jahres aufbewahrt, in
-dem:
 
 62
 
@@ -3337,6 +3339,11 @@ Europäisches Patentübereinkommen. Ausführungsordnung
 
 0.232.142.21
 
+(2) Der Präsident des Europäischen Patentamts bestimmt, in welcher Form diese
+Akten angelegt, geführt und aufbewahrt werden.
+(3) In eine elektronische Akte aufgenommene Unterlagen gelten als Originale.
+(4) Die Akten werden mindestens fünf Jahre ab dem Ende des Jahres aufbewahrt, in
+dem:
 a)
 
 die Anmeldung zurückgewiesen oder zurückgenommen worden ist oder als
@@ -3376,15 +3383,16 @@ Original oder in eine Kopie gewährt; Regel 145 ist nicht anzuwenden.
 (2) Gerichte und Staatsanwaltschaften der Vertragsstaaten können in Verfahren, die
 bei ihnen anhängig sind, Dritten Einsicht in die vom Europäischen Patentamt übermittelten Akten oder Kopien der Akten gewähren. Die Akteneinsicht wird nach
 Massgabe des Artikels 128 gewährt und ist gebührenfrei.
-(3) Das Europäische Patentamt weist bei der Übermittlung der Akten auf die Beschränkungen hin, denen die Akteneinsicht durch Dritte nach Artikel 128 Absätze 1
-und 4 unterworfen sein kann.
 
 63
 
 0.232.142.21
-Regel 150
 
 Gewerblicher Rechtsschutz
+
+(3) Das Europäische Patentamt weist bei der Übermittlung der Akten auf die Beschränkungen hin, denen die Akteneinsicht durch Dritte nach Artikel 128 Absätze 1
+und 4 unterworfen sein kann.
+Regel 150
 
 Verfahren bei Rechtshilfeersuchen
 
@@ -3414,7 +3422,6 @@ Einholung des Einverständnisses gibt das zuständige Gericht oder die zuständi
 Behörde die ungefähre Höhe der Kosten an, die durch dieses Verfahren entstehen.
 Durch das Einverständnis des Europäischen Patentamts wird die Organisation verpflichtet, die entstehenden Kosten zu erstatten; andernfalls ist die Organisation zur
 Zahlung der Kosten nicht verpflichtet.
-
 64
 
 Europäisches Patentübereinkommen. Ausführungsordnung
@@ -3466,7 +3473,6 @@ einer allgemeinen Vollmacht bestimmen.
 unbeschadet anderer in diesem Übereinkommen vorgesehener Rechtsfolgen die
 Handlungen des Vertreters mit Ausnahme der Einreichung einer europäischen
 Patentanmeldung als nicht erfolgt.
-
 65
 
 0.232.142.21
@@ -3483,7 +3489,7 @@ abweichenden Bestimmung in der Anzeige über ihre Bestellung oder in der Vollmac
 Zusammenschluss tätig ist.
 Regel 153
 
-Zeugnisverweigerungsrecht34
+Zeugnisverweigerungsrecht35
 
 (1) Wird ein zugelassener Vertreter in ebendieser Eigenschaft zurate gezogen, so
 sind in Verfahren vor dem Europäischen Patentamt alle diesbezüglichen Mitteilungen zwischen dem Vertreter und seinem Mandanten oder Dritten, die unter Artikel 2
@@ -3512,7 +3518,7 @@ für das der Beitrag fällig ist, nicht entrichtet hat.
 (2) Unbeschadet der nach Artikel 134a Absatz 1 c) getroffenen Disziplinarmassnahmen wird die Eintragung eines zugelassenen Vertreters von Amts wegen nur
 gelöscht:
 
-34
+35
 
 66
 
@@ -3572,9 +3578,9 @@ Regel 157
 
 Das Europäische Patentamt als Anmeldeamt
 
-(1) Das Europäische Patentamt ist als Anmeldeamt im Sinne des PCT35 zuständig,
+(1) Das Europäische Patentamt ist als Anmeldeamt im Sinne des PCT36 zuständig,
 wenn der Anmelder Staatsangehöriger eines Vertragsstaats dieses Übereinkommens
-35
+36
 
 SR 0.232.141.1
 
@@ -3611,7 +3617,7 @@ eine internationale vorläufige Prüfung durchzuführen ist, eine zusätzliche G
 für diese Prüfung zu entrichten.
 (3) Ist eine zusätzliche Gebühr unter Widerspruch entrichtet worden, so nimmt das
 Europäische Patentamt die Prüfung des Widerspruchs nach Regel 40.2 c)–e) oder
-Regel 68.3 c)–e) PCT36 vorbehaltlich der Zahlung der vorgeschriebenen Widerspruchsgebühr vor. Weitere Einzelheiten des Verfahrens bestimmt der Präsident des
+Regel 68.3 c)–e) PCT37 vorbehaltlich der Zahlung der vorgeschriebenen Widerspruchsgebühr vor. Weitere Einzelheiten des Verfahrens bestimmt der Präsident des
 Europäischen Patentamts.
 Regel 159
 
@@ -3623,7 +3629,7 @@ von einunddreissig Monaten nach dem Anmeldetag oder, wenn eine Priorität in
 Anspruch genommen worden ist, nach dem Prioritätstag die folgenden Handlungen
 vorzunehmen:
 
-36
+37
 
 68
 
@@ -3646,7 +3652,7 @@ c)
 
 die Anmeldegebühr nach Artikel 78 Absatz 2 zu entrichten;
 
-d)37 die Benennungsgebühr zu entrichten, wenn die Frist nach Regel 39 Absatz 1
+d)38 die Benennungsgebühr zu entrichten, wenn die Frist nach Regel 39 Absatz 1
 früher abläuft;
 e)
 
@@ -3669,7 +3675,7 @@ Regel 25 einzureichen.
 
 (2) Für Entscheidungen des Europäischen Patentamts nach Artikel 25 Absatz 2 a)
 PCT sind die Prüfungsabteilungen zuständig.
-Regel 16038
+Regel 16039
 
 Folgen der Nichterfüllung bestimmter Erfordernisse
 
@@ -3678,7 +3684,7 @@ so gilt die europäische Patentanmeldung als zurückgenommen.
 (2) Stellt das Europäische Patentamt fest, dass die Anmeldung nach Absatz 1 als
 zurückgenommen gilt, so teilt es dies dem Anmelder mit. Regel 112 Absatz 2 ist
 entsprechend anzuwenden.
-Regel 16139
+Regel 16140
 
 Änderung der Anmeldung
 
@@ -3686,9 +3692,9 @@ Regel 16139
 Recherchenbehörde und, wenn ein Antrag nach Artikel 31 PCT gestellt wurde, auch
 als mit der internationalen vorläufigen Prüfung beauftragte Behörde tätig gewesen,
 so gibt es dem Anmelder Gelegenheit, zum schriftlichen Bescheid der Internationalen Recherchenbehörde oder zum internationalen vorläufigen Prüfungsbericht
-Stellung zu nehmen, und fordert ihn gegebenenfalls auf, innerhalb von sechs Monaten nach der entsprechenden Mitteilung die im schriftlichen Bescheid oder im inter37
-38
+Stellung zu nehmen, und fordert ihn gegebenenfalls auf, innerhalb von sechs Monaten nach der entsprechenden Mitteilung die im schriftlichen Bescheid oder im inter38
 39
+40
 
 Fassung gemäss Art. 1 Ziff. 18 des Beschlusses vom 21. Okt. 2008, in Kraft seit
 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
@@ -3713,7 +3719,7 @@ Anmeldung als zurückgenommen.
 sechs Monaten nach einer entsprechenden Mitteilung an den Anmelder einmal
 geändert werden. Die geänderte Anmeldung wird der ergänzenden europäischen
 Recherche zugrunde gelegt.
-Regel 16240
+Regel 16241
 
 Gebührenpflichtige Patentansprüche
 
@@ -3722,8 +3728,7 @@ zugrunde zu legen sind, mehr als fünfzehn Ansprüche, so sind für den sechzehn
 Anspruchsgebühren nach Massgabe der Gebührenordnung zu entrichten.
 (2) Werden die Anspruchsgebühren nicht rechtzeitig entrichtet, so können sie noch
 innerhalb von sechs Monaten nach einer Mitteilung über die Fristversäumung entrichtet werden. Werden innerhalb dieser Frist geänderte Ansprüche eingereicht, so
-werden die Anspruchsgebühren auf der Grundlage der geänderten Ansprüche
-berechnet.
+werden die Anspruchsgebühren auf der Grundlage der geänderten Ansprüche berechnet.
 (3) Anspruchsgebühren, die innerhalb der Frist nach Absatz 1 entrichtet werden und
 die nach Absatz 2 zweiter Satz fälligen Gebühren übersteigen, werden zurückerstattet.
 (4) Wird eine Anspruchsgebühr nicht rechtzeitig entrichtet, so gilt dies als Verzicht
@@ -3740,7 +3745,7 @@ Aktenzeichen der früheren Anmeldung oder deren Abschrift nach Regel 52 Absatz 1
 und Regel 53 nicht innerhalb der Frist nach Regel 159 Absatz 1 eingereicht worden,
 so fordert das Europäische Patentamt den Anmelder auf, das Aktenzeichen oder die
 
-40
+41
 
 70
 
@@ -3751,7 +3756,7 @@ Europäisches Patentübereinkommen. Ausführungsordnung
 
 0.232.142.21
 
-Abschrift innerhalb von zwei Monaten einzureichen. Regel 53 Absatz 2 ist anzuwenden.41
+Abschrift innerhalb von zwei Monaten einzureichen. Regel 53 Absatz 2 ist anzuwenden.42
 (3) Liegt dem Europäischen Patentamt bei Ablauf der in Regel 159 Absatz 1 genannten Frist ein dem Standard der Verwaltungsvorschriften zum PCT entsprechendes Sequenzprotokoll nicht vor, so wird der Anmelder aufgefordert, innerhalb von
 zwei Monaten ein Sequenzprotokoll einzureichen, das den vom Präsidenten des
 Europäischen Patentamts erlassenen Vorschriften entspricht. Regel 30 Absätze 2
@@ -3766,7 +3771,7 @@ Artikels 133 Absatz 2 nicht erfüllt, so fordert das Europäische Patentamt den 
 beseitigt, so wird die europäische Patentanmeldung zurückgewiesen. Wird der in
 Absatz 2 genannte Mangel nicht rechtzeitig beseitigt, so geht das Prioritätsrecht für
 die Anmeldung verloren.
-Regel 16442
+Regel 16443
 
 Prüfung der Einheitlichkeit durch das Europäische Patentamt
 
@@ -3781,8 +3786,8 @@ ergänzenden internationalen Recherchenbericht bzw. im ergänzenden europäische
 Recherchenbericht nicht behandelt wurde, so fordert sie den Anmelder auf, die
 Anmeldung auf eine einzige Erfindung zu begrenzen, die im internationalen Recherchenbericht bzw. im ergänzenden internationalen Recherchenbericht oder im ergänzenden europäischen Recherchenbericht behandelt wurde.
 
-41
 42
+43
 
 Fassung gemäss Art. 1 Ziff. 20 des Beschlusses vom 21. Okt. 2008, in Kraft seit
 1. April 2009 (AS 2009 2539). Siehe auch die UeB dieser Änd. am Schluss dieses Textes.
@@ -3803,7 +3808,7 @@ Eine Euro-PCT-Anmeldung gilt als Stand der Technik nach Artikel 54 Absatz 3,
 wenn die in Artikel 153 Absatz 3 oder 4 festgelegten Voraussetzungen erfüllt sind
 und die Anmeldegebühr nach Regel 159 Absatz 1 c) entrichtet worden ist.
 
-Übergangsbestimmungen der Änderung vom 21. Oktober 200843
+Übergangsbestimmungen der Änderung vom 21. Oktober 200844
 (1) Die mit Artikel 1 Nummern 5–8, 10–17 und 20 dieses Beschlusses neu gefassten
 Bestimmungen der Ausführungsordnung treten am 1. April 2009 in Kraft.
 (2) Die mit Artikel 1 Nummern 1–4, 9, 18 und 19 dieses Beschlusses neu gefassten
@@ -3812,7 +3817,7 @@ für europäische Patentanmeldungen, die ab diesem Zeitpunkt eingereicht werden,
 sowie für internationale Anmeldungen, die ab diesem Zeitpunkt in die regionale
 Phase eintreten.
 
-Übergangsbestimmungen der Änderung vom 25. März 200944
+Übergangsbestimmungen der Änderung vom 25. März 200945
 (1) Die in Artikel 1 dieses Beschlusses genannten Vorschriften treten am 1. April
 2010 in Kraft.
 (2) Die neue Regel 62a, die durch Artikel 1 Nummer 2 dieses Beschlusses geänderte Regel 63, die neue Regel 70a und die durch Artikel 1 Nummer 7 dieses Beschlusses geänderte Regel 137 gelten für europäische Patentanmeldungen, zu denen
@@ -3821,14 +3826,14 @@ der europäische Recherchenbericht oder der ergänzende europäische Recherchenb
 europäische Patentanmeldungen, zu denen vor dem 1. April 2010 keine Mitteilung
 nach der geltenden Regel 161 ergangen ist.
 
-Übergangsbestimmungen der Änderung vom 25. März 200945
+Übergangsbestimmungen der Änderung vom 25. März 200946
 (1) Dieser Beschluss tritt am 1. April 2010 in Kraft.
 (2) Regel 36 Absätze (1) und (2) in der durch diesen Beschluss geänderten Fassung
 sind auf Teilanmeldungen anzuwenden, die ab diesem Datum eingereicht werden.
 
-43
 44
 45
+46
 
 72
 
@@ -3840,35 +3845,44 @@ Europäisches Patentübereinkommen. Ausführungsordnung
 
 0.232.142.21
 
-Übergangsbestimmungen der Änderung vom 28. Oktober 200946
+Übergangsbestimmungen der Änderung vom 28. Oktober 200947
 (1) Die in Artikel 1 dieses Beschlusses genannten Vorschriften treten am 1. Januar
 2011 in Kraft.
 (2) Die durch Artikel 1 Absatz 1 dieses Beschlusses geänderte Regel 141 sowie die
 neue durch diesen Beschluss eingeführte Regel 70b gelten für europäische Patentanmeldungen und internationale Anmeldungen, die ab diesem Datum eingereicht
 werden.
 
-Übergangsbestimmungen der Änderung vom 26. Oktober 201047
+Übergangsbestimmungen der Änderung vom 26. Oktober 201048
 (1) Dieser Beschluss tritt am 26. Oktober 2010 in Kraft.
 (2) Unbeschadet des Artikels 3 des Beschlusses CA/D 2/09 des Verwaltungsrats gilt
 die mit Artikel 1 dieses Beschlusses neu gefasste Regel 36 Absatz 1 für ab dem
 1. April 2010 eingereichte Teilanmeldungen.
 
-Übergangsbestimmungen der Änderung vom 26. Oktober 201048
+Übergangsbestimmungen der Änderung vom 26. Oktober 201049
 (1) Dieser Beschluss tritt am 1. Mai 2011 in Kraft.
 (2) Die mit Artikel 1 dieses Beschlusses neu gefassten Regeln 161 und 162 EPÜ
 gelten für Euro-PCT-Anmeldungen, für die bis 1. Mai 2011 keine Mitteilung nach
 den geltenden Regeln 161 und 162 EPÜ ergangen ist.
 
-Geltungsbereich der Ausführungsordnung49
+Übergangsbestimmungen der Änderung vom 26. Oktober 201050
+(1) Die in Artikel 1 dieses Beschlusses genannten Bestimmungen treten am 1. April
+2012 in Kraft.
+(2) Die mit Artikel 1 dieses Beschlusses neu gefasste Regel 71 EPÜ und neu eingefügte Regel 71a EPÜ gelten für europäische Patentanmeldungen, für die bis zum
+Tag des Inkrafttretens dieser Bestimmungen keine Mitteilung nach der bisherigen
+Regel 71 Absatz (3) EPÜ versandt wurde.
 
-46
+Geltungsbereich der Ausführungsordnung51
+
 47
 48
 49
+50
+51
 
 AS 2010 4443 Art. 2
 AS 2010 5923 Art. 2
 AS 2011 1513 Art. 2
+AS 2011 3303 Art. 2
 Siehe Geltungsbereich des Europäischen Patentübereinkommens (SR 0.232.142.2).
 
 73
