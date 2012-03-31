@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "772.500"
 title: "Ausführungsbestimmungen der IWB Industrielle Werke Basel betreffend die Abgabe von Gas"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/19693/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/19695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4554"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Abgabe von Gas: Ausführungsbestimmungen
 
 Ausführungsbestimmungen der IWB Industrielle Werke Basel
 betreffend die Abgabe von Gas 1)
-Vom 28. November 2011 (Stand 1. Januar 2012)
+Vom 28. November 2011 (Stand 1. April 2012)
 Der Verwaltungsrat der IWB Industrielle Werke Basel,
 gestützt auf § 10 Abs. 2 lit. h und § 23 Abs. 1 lit. a des Gesetzes
 über die Industriellen Werke Basel (IWB-Gesetz) vom 11. Februar
@@ -30,24 +30,21 @@ durch die Industriellen Werke Basel (IWB).
 
 II. Allgemeine Bestimmungen
 II. 1. Benützerinnen und Benützer 3)
-§ 2.
-Benützerin und Benützer im Sinne dieser Ausführungsbestimmungen ist jede oder jeder, die oder der von den IWB Gas bezieht.
+§ 2. 4)
+Benützerinnen und Benützer im Sinne dieser Ausführungsbestimmungen ist jede natürliche oder juristische Person, die oder der von
+den IWB Erdgas bezieht.
 1
-
-II. 2. Schutz der Anlagen
-§ 3.
-Die Grund- bzw. Hauseigentümerschaft hat die nötigen Massnahmen zu treffen, damit die auf seinem Grundstück liegenden Teile der
-Anschlussleitung sowie die Druckregelanlagen und die Messeinrichtungen vor Beschädigung geschützt werden. Insbesondere dürfen keine Bauten über den erdverlegten Leitungen erstellt werden.
-1
-
-1)
-2)
-3)
 
 Gebührentarif (Anhang) vom Regierungsrat genehmigt am 31. 1. 2012.
 SG 772.300.
 Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
 -buchstaben.
+4)
+§ 2 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+1)
+2)
+3)
 
 1
 
@@ -55,11 +52,19 @@ Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder
 
 Energie- und Wasserversorgung
 
+II. 2. Schutz der Anlagen
+§ 3. 5)
+Die Grund- bzw. Hauseigentümerschaft hat die nötigen Massnahmen zu treffen, damit die auf seinem Grundstück liegenden Teile der
+Anschlussleitung sowie die Druckregelanlagen und die Messeinrichtungen vor Beschädigung geschützt werden. Insbesondere dürfen
+über den erdverlegten Leitungen keine Bauten erstellt und keine
+Bäume gepflanzt werden.
+1
+
 II. 3. Verhalten bei Störungen
-§ 4.
+§ 4. 6)
 Störungen und ausserordentliche Vorkommnisse an Anlagen und
 Apparaten sowie die Wahrnehmung von Gasgerüchen sind den IWB
-von den Betroffenen unverzüglich zu melden.
+von den Betroffenen unverzüglich der Netzleitstelle zu melden.
 1
 
 II. 4. Ersatzvornahme
@@ -84,18 +89,28 @@ Allfällige Durchleitungsrechte für Anschlussleitungen sind von der
 Grundeigentümerschaft zu beschaffen.
 1
 
-II. 6. Allgemeines Zutrittsrecht
-§ 7.
-Den zuständigen Organen der IWB ist der Zutritt zu den Druckregelanlagen, den Anschlussleitungen, den Hausinstallationen, den
-Messeinrichtungen und den Gasapparaten zu angemessener Zeit, in
-Sonderfällen wie z. B. Störungen jederzeit, zu ermöglichen.
-1
+5)
+
+6)
 
 2
+
+§ 3 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+§ 4 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
 
 Abgabe von Gas: Ausführungsbestimmungen
 
 772.500
+
+II. 6. Allgemeines Zutrittsrecht
+§ 7. 7)
+Den zuständigen Organen der IWB ist der Zutritt zu den Druckregelanlagen, den Anschlussleitungen, den Hausinstallationen, den
+Messeinrichtungen und den Erdgasapparaten zu angemessener Zeit,
+in Sonderfällen wie z.B. Störungen jederzeit, zu ermöglichen. Der Zugang zur Hauptabsperrarmatur und Messeinrichtung/Zähler ist stets
+frei zu halten.
+1
 
 II. 7. Auskünfte
 § 8.
@@ -121,17 +136,22 @@ Die Versorgungsleitungen werden in der Regel auf Allmend verlegt.
 Im Zweifel sowie in besonderen Einzelfällen wird die Grenze zwischen Versorgungsnetz und Anschlussleitung durch die IWB bestimmt.
 1
 
-III. 2. Arbeiten am Versorgungsnetz
-§ 11.
-Arbeiten am Versorgungsnetz werden ausschliesslich durch die IWB
-oder ihren Beauftragten ausgeführt.
-1
+7)
+
+§ 7 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
 
 3
 
 772.500
 
 Energie- und Wasserversorgung
+
+III. 2. Arbeiten am Versorgungsnetz
+§ 11. 8)
+Arbeiten am Versorgungsnetz werden gemäss Regelwerk nach dem
+Stand der Technik ausschliesslich durch die IWB oder ihren Beauftragten ausgeführt.
+1
 
 III. 3. Änderung des Versorgungsnetzes
 § 12.
@@ -157,11 +177,26 @@ oder besondere Gründe des Umweltschutzes (z. B. Grundwasserschutz) dafür sprec
 1
 
 III. 4. Beachtung von Sperrfristen
-§ 13.
+§ 13. 9)
 Neuanschlüsse oder Arbeiten an Anschlussleitungen, die Änderungen des Versorgungsnetzes in Strassen und Trottoirs mit neuen Belägen bedingen, sind von den IWB terminlich so weit hinauszuschieben,
-bis allfällige Sperrfristen im Sinne der Verordnung über die Inanspruchnahme der Allmend (Allmendverordnung) vom 4. August 2009
-abgelaufen sind.
+bis allfällige Sperrfristen von Kantonen bzw. Gemeinden abgelaufen
+sind.
 1
+
+8)
+
+9)
+
+4
+
+§ 11 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+§ 13 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+
+Abgabe von Gas: Ausführungsbestimmungen
+
+772.500
 
 III. 5. Kosten
 § 14.
@@ -176,13 +211,7 @@ Die Kosten werden nach Abschluss der Arbeiten nach Aufwand in
 Rechnung gestellt.
 1
 
-4
-
-Abgabe von Gas: Ausführungsbestimmungen
-
-772.500
-
-III. 6. Unterhalt
+III. 6. Instandhaltung 10)
 § 15.
 Das Versorgungsnetz wird, vorbehältlich abweichender vertraglicher
 Regelungen, durch die IWB auf eigene Kosten unterhalten.
@@ -201,21 +230,12 @@ Benützerinnen und Benützer an Leitungen mit Hochdruck oder erhöhtem Niederdru
 2
 Die IWB bestimmen den Aufstellungsort der Druckregelanlagen.
 Sie berücksichtigen die Wünsche der Grund- bzw. Hauseigentümerschaft, soweit dies möglich und zweckmässig ist.
-3
-Die IWB sind auch berechtigt, diesen Raum bzw. die benötigte
-Grundfläche zur Errichtung betriebseigener Anlagen zu nutzen, wobei die Benützerin oder der Benützer, welcher den Raum zur Verfügung stellt, nicht benachteiligt werden darf.
-4
-Benutzungs-, Durchgangs-, Durchfahrts- und Durchleitungsrechte
-werden durch Dienstbarkeiten begründet, die zu Lasten der IWBRechnung im Grundbuch eingetragen werden. Unter Vorbehalt des
-öffentlichen Rechts sind die Art. 676 und 730 ff. des Schweizerischen
-Zivilgesetzbuches massgebend.
 1
 
-IV. 3. Arbeiten an Druckregelanlagen
-§ 18.
-Die IWB sind zuständig für Projektierung, Bau, Betrieb und Demontage der Druckregelanlagen. Arbeiten an diesen dürfen nur von
-den IWB oder deren Beauftragte vorgenommen werden.
-1
+10)
+
+Titel vor § 15 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam
+seit 1. 4. 2012, publiziert am 5. 5. 2012).
 
 5
 
@@ -223,11 +243,24 @@ den IWB oder deren Beauftragte vorgenommen werden.
 
 Energie- und Wasserversorgung
 
+Die IWB sind auch berechtigt, diesen Raum bzw. die benötigte
+Grundfläche zur Errichtung betriebseigener Anlagen zu nutzen, wobei die Benützerin oder der Benützer, welcher den Raum zur Verfügung stellt, nicht benachteiligt werden darf.
+4
+Benutzungs-, Durchgangs-, Durchfahrts- und Durchleitungsrechte
+werden durch Dienstbarkeiten begründet, die zu Lasten der IWBRechnung im Grundbuch eingetragen werden. Unter Vorbehalt des
+öffentlichen Rechts sind die Art. 676 und 730 ff. des Schweizerischen
+Zivilgesetzbuches massgebend.
+3
+
+IV. 3. Arbeiten an Druckregelanlagen
+§ 18. 11)
+Die IWB sind zuständig für Projektierung, Bau, Betrieb, Instandhaltung und Demontage der Druckregelanlagen. Arbeiten an diesen dürfen nur von den IWB oder deren Beauftragte vorgenommen werden.
+1
+
 IV. 4. Kosten
-§ 19.
+§ 19. 12)
 Die Kosten für die Erstellung einer Druckregelanlage sowie des benötigten Raumes bzw. Schrankes gehen zu Lasten der Benützerinnen
-und Benützer, ausgenommen Haus- und Zählerregler für erhöhten
-Niederdruck.
+und Benützer. Die Haus- und Zählerregler gehen zu Lasten der IWB.
 2
 Die IWB können aufgrund der verbindlichen Projektunterlagen pauschale Kostenbeiträge festsetzen (Festpreise).
 3
@@ -237,11 +270,31 @@ Die Kosten für Erweiterungen oder Änderungen gehen zu Lasten
 der IWB, sofern sie nicht von der Benützerin oder dem Benützer veranlasst werden.
 1
 
-IV. 5. Unterhalt
-§ 20.
-Der Unterhalt der Druckregelanlagen erfolgt ausschliesslich durch
-die IWB auf ihre Kosten.
+IV. 5. Instandhaltung 13)
+§ 20. 14)
+Die Instandhaltung der Druckregelanlagen erfolgt ausschliesslich
+durch die IWB auf ihre Kosten.
 1
+
+§ 18 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+§ 19 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+13)
+Titel vor § 20 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam
+seit 1. 4. 2012, publiziert am 5. 5. 2012).
+14)
+§ 20 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+11)
+
+12)
+
+6
+
+Abgabe von Gas: Ausführungsbestimmungen
+
+772.500
 
 IV. 6. Zugänglichkeit
 § 21.
@@ -256,34 +309,45 @@ Als Anschlussleitung wird das für die Speisung einzelner Liegenschaften bestimm
 mit der Übergabestelle bezeichnet. Diese besteht aus dem Hauptabsperrorgan, das unmittelbar nach der Hauseinführung montiert wird.
 1
 
-6
-
-Abgabe von Gas: Ausführungsbestimmungen
-
-772.500
-
 V. 2. Arbeiten an Anschlussleitungen
-§ 23.
+§ 23. 15)
 Arbeiten an den Anschlussleitungen dürfen nur von den IWB oder
 ihren Beauftragten vorgenommen werden. Dies gilt auch für die Erstellung von Anschlussleitungen.
 2
 Erstellung und Änderung der Anschlussleitungen sind den IWB
 schriftlich unter Benützung der von den IWB zu beziehenden Formulare in Auftrag zu geben.
 3
-Von den IWB angeordnete Massnahmen hat die Grund- bzw. Hauseigentümerschaft unverzüglich ausführen zu lassen.
+Von den IWB angeordnete Massnahmen hat die Grund- bzw. Hauseigentümerschaft unverzüglich ausführen zu lassen. Dies gilt auch,
+wenn bestehende Installationen den jeweils gültigen techn. Vorschriften anzupassen sind.
 4
 Nicht benutzte Anschlussleitungen werden von den IWB an der Versorgungsleitung abgetrennt und verschlossen, sofern nicht eine Wiederverwendung in den nächsten 60 Monaten schriftlich zugesichert
 wird. Wird entgegen der schriftlichen Zusicherung nicht fristgerecht
 Gas bezogen, so hat die Grund- bzw. Hauseigentümerschaft die Kosten für allfällige Vorleistungen und für die Abtrennung von der Versorgungsleitung nach Aufwand zu tragen.
+5
+Die IWB erstellen nach Wunsch von Benützerinnen und Benützern
+Anschlussleitungen welche nicht unmittelbar nach Fertigstellung in
+Betrieb genommen werden. Die Benützerinnen und Benützer verpflichten sich zur Inbetriebnahme innerhalb der vereinbarten Frist,
+ansonsten wird die Leitung gemäss Abs. 4 vom Netz getrennt, wobei
+die ungedeckten Kosten aus der Neuerstellung des Anschlusses ebenfalls in Rechnung gestellt werden.
 1
 
+15)
+
+§ 23 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+
+7
+
+772.500
+
+Energie- und Wasserversorgung
+
 V. 3. Neuanschlüsse
-§ 24.
-Die IWB sind berechtigt, voraussichtlich unwirtschaftliche Neuanschlüsse abzulehnen, sofern der Interessent nicht bereit ist, die sich
-daraus ergebenden Kosten selbst zu übernehmen.
+§ 24. 16)
+Die IWB sind berechtigt, voraussichtlich unwirtschaftliche Neuanschlüsse abzulehnen, sofern die Interessentin oder der Interessent
+nicht bereit ist, die sich daraus ergebenden Kosten selbst zu übernehmen.
 2
-Die IWB bestimmen im Einvernehmen mit der Grund- bzw. Hauseigentümerschaft oder deren Bevollmächtigten den Rohrdurchmesser
-der Anschlussleitung, die Leitungsführung sowie den Ort der Hauseinführung.
+Die IWB bestimmen im Einvernehmen mit der Grund- bzw. Hauseigentümerschaft oder deren Bevollmächtigte die Leitungsführung sowie den Ort der Hauseinführung.
 3
 Die IWB erstellen für ein und dieselbe Parzelle in der Regel nur eine
 Anschlussleitung.
@@ -294,42 +358,52 @@ Fremdparzellen anzuschliessen.
 1
 
 V. 4. Abbruch von Gebäuden
-§ 25.
+§ 25. 17)
 Der Abbruch eines Gebäudes ist den IWB von der bisherigen Eigentümerin oder vom bisherigen Eigentümer so zeitig schriftlich zu melden, dass eigene und gegebenenfalls benachbarte Anschlussleitungen
-vor dem Abbruch umgelegt oder vom Netz abgetrennt werden können.
+vor dem Abbruch umgelegt oder vom Netz abgetrennt werden können. Bei normalen Verhältnissen beträgt die minimale Frist 30 Arbeitstage.
 2
 Mit den Abbrucharbeiten darf nicht vor dem Abschluss der Arbeiten der IWB begonnen werden.
 1
 
-7
-
-772.500
-
-Energie- und Wasserversorgung
-
 V. 5. Beanspruchung von Grund und Boden, Zutrittsrecht
-§ 26.
-Anschlussbegehrende Interessenten haben allenfalls erforderliche
-Durchleitungsrechte bei Beanspruchung von Grundstücken Dritter
-auf eigene Kosten zu erwerben.
+§ 26. 18)
+Anschlussbegehrende Interessentinnen oder Interessenten haben allenfalls erforderliche Durchleitungsrechte bei Beanspruchung von
+Grundstücken Dritter auf eigene Kosten zu erwerben und gegebenenfalls im Grundbuch eintragen zu lassen.
 2
 Die Grund- bzw. Hauseigentümerschaft hat den IWB den für das
 Leitungstrasse und die Anschlussstelle benötigten Raum kostenlos
 zur Verfügung zu stellen.
-3
-Die Grund- bzw. Hauseigentümerschaft hat gemeinsame Anschlussleitungen sowie die Arbeiten zur Erstellung und zum Unterhalt derselben zu dulden.
 1
 
+§ 24 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+§ 25 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+18)
+§ 26 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+16)
+
+17)
+
+8
+
+Abgabe von Gas: Ausführungsbestimmungen
+
+772.500
+
+Die Grund- bzw. Hauseigentümerschaft hat gemeinsame Anschlussleitungen sowie die Arbeiten zur Erstellung und zum Unterhalt derselben zu dulden.
+3
+
 V. 6. Kosten (vgl. Anhang)
-§ 27.
+§ 27. 19)
 
 a) Anschlussgebühr
 
 Die Grund- bzw. Hauseigentümerschaft hat die Kosten für die innerhalb der Parzelle liegenden Teile der Anschlussleitung und des
 Hauptabsperrorgans anlässlich der Erstellung zu tragen, ohne dass
-diese Teile in sein Eigentum übergehen. Die Anschlussgebühren werden aufgrund der Leitungslänge ab Parzellengrenze und des Rohrdurchmessers pauschal festgesetzt. Mit der Anschlussgebühr sind
-sämtliche Kosten für Erstellung, Erweiterung, Unterhalt, Abbruch
-und Erneuerung abgegolten.
+diese Teile in ihr Eigentum übergehen. Die Anschlussgebühren werden aufgrund der Leitungslänge ab Parzellengrenze und des Rohrdurchmessers pauschal festgesetzt. Mit der Anschlussgebühr sind
+sämtliche Kosten für Erstellung, die Instandhaltung und die Abtrennung vom Versorgungsnetz abgegolten.
 2
 Für die Berechnung des Kostenanteils gelten die Ansätze des Anhanges.
 1
@@ -354,32 +428,42 @@ c) Fälligkeit und Rechnungsstellung
 Die Kosten werden mit Abschluss der Arbeiten fällig; die IWB stel len der Grund- bzw. Hauseigentümerschaft Rechnung.
 1
 
-8
-
-Abgabe von Gas: Ausführungsbestimmungen
-
-§ 30.
-
-772.500
+§ 30. 20)
 
 d) Verstärkungen und Verlegungen
 
 Die Kosten für die Verstärkung oder die Verlegung von Anschlussleitungen hat die Verursacherin oder der Verursacher sowohl im öffentlichen als auch im privaten Grund zu tragen.
-2
-Nach 50 Jahren gelten die Anschlussleitungen bezüglich der Kostenverteilung als erneuerungsbedürftig. Soll eine Anschlussleitung vor
-diesem Zeitpunkt, jedoch nach mindestens 10 Betriebsjahren verstärkt oder verlegt werden, so beteiligen sich die IWB an den Kosten.
-Die Beteiligung beträgt 2,5 % pro Jahr ab dem 10. Betriebsjahr der
-bisherigen Leitung.
-3
-Für die Berechnung der Kostenanteile gelten die Ansätze des Anhanges.
 1
 
-§ 31.
+19)
+
+20)
+
+§ 27 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+§ 30 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+
+9
+
+772.500
+
+Energie- und Wasserversorgung
+
+Nach 50 Jahren gelten die Anschlussleitungen bezüglich der Kostenverteilung als erneuerungsbedürftig. Soll eine Anschlussleitung vor
+diesem Zeitpunkt, jedoch nach mindestens 10 Betriebsjahren verstärkt oder verlegt werden, so beteiligen sich die IWB an den Kosten.
+Die Beteiligung beträgt 2,5% pro Jahr ab dem 10. Betriebsjahr der
+bisherigen Leitung.
+3
+Es werden die kalkulierten Vollkosten verrechnet.
+2
+
+§ 31. 21)
 
 e) Besondere Verhältnisse
 
 Für Anschlussleitungen mit spezieller Verlegungsart oder Leitungsführung hat die Grund- bzw. Hauseigentümerschaft die von den IWB
-als notwendig erachteten baulichen Massnahmen zu ihren Lasten auszuführen.
+als notwendig erachteten baulichen Massnahmen zu ihren Lasten auszuführen, beziehungsweise die daraus entstehenden Kosten zu tragen.
 1
 
 V. 7. Reparaturen
@@ -389,72 +473,24 @@ der Jahresrechnung der IWB.
 1
 
 VI. Hausinstallationen
-VI. 1. Umschreibung
-§ 33.
-Als Hausinstallationen gelten alle dem Gasbezug dienenden Anlageteile nach dem Hauptabsperrorgan, jedoch ohne die Messeinrichtungen, die Druckregelanlagen und die Apparate.
-1
-
-VI. 2. Arbeiten an Hausinstallationen
-§ 34.
-Arbeiten an Hausinstallationen zwischen dem Hauptabsperrorgan
-und der Messeinrichtung dürfen nur durch die IWB oder deren Beauftragte vorgenommen werden.
+VI. 1. Definition 22)
+§ 33. 23)
+Als Hausinstallationen gelten alle dem Erdgas-Bezug dienenden Anlageteile nach der Hauptabsperrarmatur bei der Hauseinführung inklusive den Erdgasverbrauchseinrichtungen mit Ausnahme der Messund Druckregeleinrichtungen.
 2
-Arbeiten an Hausinstallationen nach der Messeinrichtung dürfen
-nur durch Unternehmen, die eine Installationsbewilligung der IWB
-besitzen, vorgenommen werden.
+Als Erdgasverbrauchseinrichtungen werden alle Geräte bezeichnet,
+die der Nutzung des Erdgases dienen.
 1
 
-9
+§ 31 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+Titel vor § 33 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam
+seit 1. 4. 2012, publiziert am 5. 5. 2012).
+23)
+§ 33 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+21)
 
-772.500
-
-Energie- und Wasserversorgung
-
-Ohne vorgängige schriftliche Bewilligung der IWB dürfen keine
-Hausinstallationen erstellt, erweitert oder geändert werden.
-4
-Die Hausinstallationen sind nach den von den eidgenössischen und
-kantonalen Behörden, vom Schweizerischen Verein des Gas- und
-Wasserfaches (SVGW) aufgestellten Richtlinien und gemäss den
-technischen Vorschriften der IWB auszuführen, zu betreiben und zu
-unterhalten.
-5
-Bedarf die Ausführung einer Installation der Genehmigung seitens
-einer dritten Behörde, so ist die Einholung der Bewilligung vor Ausführung Sache der Grund- bzw. Hauseigentümerschaft oder der oder
-des von ihr mit der Ausführung Beauftragten.
-6
-Die Hauseigentümerschaft hat ihre Hausinstallationen dauernd in
-technisch einwandfreiem Zustand zu halten und für unverzügliche
-Beseitigung festgestellter Mängel zu sorgen.
-3
-
-VI. 3. Kosten
-§ 35.
-Die Kosten für Arbeiten an Hausinstallationen gehen zu Lasten der
-Eigentümerin oder des Eigentümers der versorgten Liegenschaft bzw.
-der Benützerin oder des Benützers.
-2
-Für neue Hausinstallationen vor dem Zähler gelten die Ansätze des
-Anhanges.
-1
-
-VI. 4. Kontrolle
-§ 36.
-Alle Hausinstallationen unterstehen nach ihrer Erstellung, Erweiterung oder Änderung im Hinblick auf ihre Übereinstimmung mit den
-einschlägigen Vorschriften der Kontrolle durch die IWB.
-2
-Den zuständigen Organen der IWB ist zur Kontrolle der Hausinstallationen der Zutritt zu allen mit Gaseinrichtungen versehenen Räumen während der ordentlichen Arbeitszeit, in Sonderfällen wie z. B.
-Störungen jederzeit, zu ermöglichen.
-3
-Der Zugang zum Hauptabsperrorgan ist stets freizuhalten.
-1
-
-VI. 5. Verweigerung oder Sperrung des Anschlusses
-§ 37.
-Die IWB verweigern die Inbetriebnahme der Hausinstallationen
-oder einzelner Anlageteile, wenn sie den anwendbaren Vorschriften
-nicht entsprechen.
-1
+22)
 
 10
 
@@ -462,10 +498,226 @@ Abgabe von Gas: Ausführungsbestimmungen
 
 772.500
 
-Insbesondere verweigern oder sperren die IWB den Netzanschluss
-gasbetriebener Heizungs-, Lüftungs-, Klima- und Kühlanlagen, solange die in der Energiesparverordnung vorgeschriebenen Bewilligungen
-nicht erteilt sind.
+VI. 2. Hausinstallationen und Erdgasverbrauchseinrichtungen 24)
+§ 34. 25)
+Es dürfen nur Anlageteile (Hausinstallationen und Gasverbrauchseinrichtungen) an das Erdgas-Verteilnetz angeschlossen werden, die
+durch den Schweizerischen Verein des Gas- und Wasserfaches
+(SVGW) zertifiziert sind.
 2
+Ausnahmen können von den IWB bewilligt werden.
+1
+
+VI. 3. Installationsberechtigung 26)
+§ 35. 27)
+Hausinstallationen dürfen nur durch Personen oder Firmen ausgeführt werden, die eine Installationsbewilligung von den IWB besitzen.
+2
+Eingriffe in plombierte Anlageteile sowie die Betätigung der Hauptabsperrarmatur bleiben – ausser in Notfällen – den IWB vorbehalten.
+1
+
+VI. 4. Installationsbewilligung 28)
+§ 36. 29)
+Die Installationsbewilligung wird gemäss § 5 Abs. 3 IWB-Gesetz sowie gemäss den einschlägigen Normen des Schweizerischen Vereins
+des Gas- und Wasserfaches (SVGW) von den IWB erteilt.
+2
+In Bezug auf spezielle Hausinstallationen oder spezielle Erdgasverbrauchseinrichtungen können die IWB an Unternehmen innerhalb ihres Gasversorgungsgebietes auf bestimmte oder unbestimmte Zeit
+Spezialbewilligungen erteilen, die nur zur Ausführung der darin bezeichneten Arbeiten berechtigen.
+1
+
+Titel vor § 34 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam
+seit 1. 4. 2012, publiziert am 5. 5. 2012).
+§ 34 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+26)
+Titel vor § 35 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam
+seit 1. 4. 2012, publiziert am 5. 5. 2012).
+27)
+§ 35 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+28)
+Titel vor § 36 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam
+seit 1. 4. 2012, publiziert am 5. 5. 2012).
+29)
+§ 36 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+24)
+
+25)
+
+11
+
+772.500
+
+Energie- und Wasserversorgung
+
+VI. 5. Entzug der Installationsbewilligung 30)
+§ 37. 31)
+Der Entzug der Installationsbewilligung kann von den IWB jederzeit
+aus wichtigen Gründen verfügt werden, insbesondere wenn die Firma
+oder ihr Personal gegen allgemeine Vorschriften oder gegen spezielle
+Weisungen der IWB zuwiderhandeln; ferner wenn die Firma wiederholt und trotz vorangegangener Warnung Arbeiten nichtberechtigten
+Dritten übergibt oder von unberechtigten Drittpersonen ausgeführte
+Arbeiten unter ihrem Namen meldet.
+1
+
+VI. 6. Ausführungsbewilligung 32)
+§ 37a. 33)
+Alle Arbeiten an Hausinstallationen müssen vor der Ausführung
+durch die IWB bewilligt werden. Ohne vorgängige schriftliche Bewilligung der IWB dürfen keine Hausinstallationen erstellt, erweitert
+oder geändert werden.
+2
+Die Eigentümerin oder der Eigentümer ist dafür verantwortlich,
+dass nur Unternehmen, welche über eine entsprechende Installationsberechtigung verfügen, diese Arbeiten ausführen.
+3
+Bedarf die Ausführung einer Installation der Genehmigung seitens
+einer dritten Behörde, so ist die Einholung der Bewilligung vor Ausführung Sache der Grund- bzw. Hauseigentümerschaft oder der von
+ihr mit der Ausführung Beauftragten.
+1
+
+VI. 7. Technische Vorschriften 34)
+§ 37b. 35)
+Für die Ausführung und Prüfung der Hausinstallationen sind die
+technischen Normen des SVGW sowie die Brandschutzvorschriften
+der Vereinigung kantonaler Feuerversicherungen (VKF) massgebend.
+1
+
+Titel vor § 37 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam
+seit 1. 4. 2012, publiziert am 5. 5. 2012).
+§ 37 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+32)
+Titel vor § 37a eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit
+1. 4. 2012, publiziert am 5. 5. 2012).
+33)
+§ 37a eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4. 2012,
+publiziert am 5. 5. 2012).
+34)
+Titel vor § 37b eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit
+1. 4. 2012, publiziert am 5. 5. 2012).
+35)
+§ 37b eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4. 2012,
+publiziert am 5. 5. 2012).
+30)
+
+31)
+
+12
+
+Abgabe von Gas: Ausführungsbestimmungen
+
+772.500
+
+Lässt sich diesen keine Regelung entnehmen, sind die Anordnungen
+der kantonalen Brandschutzbehörden sowie von den IWB massgebend.
+2
+
+VI. 8. Kontrolle 36)
+§ 37c. 37)
+Alle Hausinstallationen unterstehen nach ihrer Erstellung, Erweiterung oder Änderung sowie gemäss § 41 im Hinblick auf ihre Übereinstimmung mit den technischen Vorschriften der Kontrolle durch die
+IWB.
+2
+Den zuständigen Organen der IWB ist zur Kontrolle der Hausinstallationen der Zutritt zu allen mit Gaseinrichtungen versehenen Räumen während der ordentlichen Arbeitszeit, in Sonderfällen wie z.B.
+Störungen jederzeit, zu ermöglichen.
+3
+Der Zugang zur Hauptabsperrarmatur ist stets freizuhalten.
+4
+Die IWB verweigern die Inbetriebnahme der Hausinstallationen
+oder einzelner Anlageteile, wenn sie den anwendbaren technischen
+Vorschriften nicht entsprechen.
+1
+
+VI. 9. Betrieb, Unterhalt, Reparatur und Ersatz 38)
+§ 37d. 39)
+Hausinstallationen dürfen erst in Betrieb genommen werden, wenn
+die IWB die Messeinrichtung installiert haben.
+2
+Die Hauseigentümerinnen oder -eigentümer haben ihre Hausinstallationen dauernd in technisch einwandfreiem Zustand, insbesondere
+in gasdichtem Zustand, zu halten und für unverzügliche Beseitigung
+festgestellter Mängel zu sorgen.
+3
+Die IWB können den vollständigen oder teilweisen Ersatz mangelhafter Hausinstallationen oder deren Stilllegung aus Sicherheitsgründen verfügen.
+1
+
+Titel vor § 37c eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit
+1. 4. 2012, publiziert am 5. 5. 2012).
+§ 37c eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4. 2012,
+publiziert am 5. 5. 2012).
+38)
+Titel vor § 37d eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit
+1. 4. 2012, publiziert am 5. 5. 2012).
+39)
+§ 37d eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4. 2012,
+publiziert am 5. 5. 2012).
+36)
+
+37)
+
+13
+
+772.500
+
+Energie- und Wasserversorgung
+
+VI. 10. Periodische Sicherheitskontrolle 40)
+§ 37e. 41)
+Die Hausinstallationen und Erdgasverbrauchseinrichtungen sind periodisch, mindestens jedoch alle 14 Jahre, auf ihre Betriebssicherheit
+hin zu kontrollieren.
+2
+Die Verantwortung für die Durchführung der periodischen Sicherheitskontrolle liegt bei der Hauseigentümerin bzw. Eigentümerin der
+Anlage oder beim Hauseigentümer bzw. Eigentümer der Anlage. Sie
+oder er lässt die Hausinstallation und die Erdgasverbrauchseinrichtung durch die IWB selbst oder durch zertifizierte Fachpersonen regelmässig kontrollieren.
+1
+
+VI. 11. Kosten 42)
+§ 37f. 43)
+Sämtliche Kosten für Arbeiten an Hausinstallationen nach der
+Hauptabsperrarmatur im Haus bis zu und mit den Erdgasverbrauchseinrichtungen gehen zu Lasten der Eigentümerin oder des Eigentümers der versorgten Liegenschaften bzw. der Benützerin oder des Benützers.
+2
+Die periodischen Sicherheitskontrollen der Hausinstallationen und
+Erdgasverbrauchseinrichtungen gehen zu Lasten der Eigentümerin
+oder des Eigentümers der Anlage.
+3
+Alle Kosten, die den IWB infolge des Verstosses gegen die oben genannten Bestimmungen, namentlich Ziff. 8 und 9, entstehen, sind von
+der Eigentümerin oder vom Eigentümer zu tragen.
+1
+
+VI. 12. Anpassungen der Erdgasqualität 44)
+§ 37g. 45)
+Müssen Apparate an die jeweiligen Erdgaseigenschaften angepasst
+werden, trägt die Eigentümerin oder der Eigentümer bzw. die Kundin
+oder der Kunde die Kosten.
+1
+
+Titel vor § 37e eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit
+1. 4. 2012, publiziert am 5. 5. 2012).
+§ 37e eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4. 2012,
+publiziert am 5. 5. 2012).
+42)
+Titel vor § 37f eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit
+1. 4. 2012, publiziert am 5. 5. 2012).
+43)
+§ 37f eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4. 2012,
+publiziert am 5. 5. 2012).
+44)
+Titel vor § 37g eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit
+1. 4. 2012, publiziert am 5. 5. 2012).
+45)
+§ 37g eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4. 2012,
+publiziert am 5. 5. 2012).
+40)
+
+41)
+
+14
+
+Abgabe von Gas: Ausführungsbestimmungen
+
+772.500
+
+VI. 13. Eigentum 46)
+§ 37h. 47)
+Hausinstallationen stehen im Eigentum der Hauseigentümerin oder
+des Hauseigentümers. Erdgasverbrauchseinrichtungen stehen im Eigentum der Hauseigentümerin bzw. der Kundin oder des Hauseigentümers bzw. des Kunden.
+1
 
 VII. Messeinrichtungen
 VII. 1. Umschreibung
@@ -485,18 +737,31 @@ Arbeiten an den für die Messung des Gases notwendigen Messeinrichtungen werden 
 1
 
 VII. 4. Standort und Raumbeanspruchung
-§ 41.
-Der Standort der Messeinrichtungen wird von den IWB im Einvernehmen mit der Grund- bzw. Hauseigentümerschaft bestimmt.
-2
-Den für den Einbau der Messeinrichtungen erforderlichen Platz hat
-die Grund- bzw. Hauseigentümerschaft den IWB kostenlos zur Verfügung zu stellen.
+§ 41. 48)
+Der Standort der Messeinrichtungen ist nach IWB-Merkblättern
+festzulegen.
 1
 
-11
+Titel vor § 37h eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit
+1. 4. 2012, publiziert am 5. 5. 2012).
+§ 37h eingefügt durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4. 2012,
+publiziert am 5. 5. 2012).
+48)
+§ 41 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+46)
+
+47)
+
+15
 
 772.500
 
 Energie- und Wasserversorgung
+
+Den für den Einbau der Messeinrichtungen erforderlichen Platz hat
+die Grund- bzw. Hauseigentümerschaft den IWB kostenlos zur Verfügung zu stellen.
+2
 
 VII. 5. Kosten
 § 42.
@@ -518,7 +783,7 @@ Die privaten Messeinrichtungen fallen nicht ins Eigentum der IWB
 im Sinne von § 18 Abs. 3 IWB-Gesetz.
 1
 
-VII. 7. Unterhalt
+VII. 7. Instandhaltung 49)
 § 44.
 Der Unterhalt der Messeinrichtungen, mit Ausnahme der privaten,
 erfolgt ausschliesslich durch die IWB oder deren Beauftragte zu Lasten der IWB-Rechnung.
@@ -533,7 +798,12 @@ VII. 8. Zugänglichkeit
 
 Der Zugang zu den Messeinrichtungen ist stets freizuhalten.
 
-12
+49)
+
+Titel vor § 44 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam
+seit 1. 4. 2012, publiziert am 5. 5. 2012).
+
+16
 
 Abgabe von Gas: Ausführungsbestimmungen
 
@@ -572,7 +842,7 @@ Prüfamt verlangen. In Streitfällen ist der Befund des Bundesamtes für
 Metrologie massgebend. Die Kosten der Prüfung einschliesslich Auswechslung der Zähler trägt diejenige Partei, welche durch das Prüfergebnis ins Unrecht versetzt wird.
 1
 
-13
+17
 
 772.500
 
@@ -610,48 +880,24 @@ auf, so hat die Benützerin oder der Benützer keinen Anspruch auf
 Reduktion der Gebühr des durch die Zähler registrierten Gasverbrauches.
 1
 
-14
+18
 
 Abgabe von Gas: Ausführungsbestimmungen
 
 772.500
 
-IX. Gasapparate
+IX. Gasapparate 50)
 IX. 1. Umschreibung
-§ 53.
-Als Gasapparat werden alle der Nutzung des Gases dienenden Geräte, mit Einschluss der zugehörigen Armaturen, bezeichnet.
-1
+§ 53. 51)
 
 IX. 2. Apparatezulassung
-§ 54.
-Bei Neuinstallationen und beim Ersatz von Gasgeräten dürfen nur
-mit der SVGW-Prüfmarke gezeichnete Apparate angeschlossen werden. Ausnahmen können von den IWB bewilligt werden.
-1
+§ 54. 52)
 
 IX. 3. Arbeiten an den Apparaten
-§ 55.
-Bei Arbeiten an den Apparaten sind die einschlägigen kantonalen
-Vorschriften, insbesondere die technischen Richtlinien der IWB sowie die Leitsätze des SVGW, einzuhalten.
-2
-Die Kosten für die Arbeiten an den Apparaten gehen zu Lasten des
-jeweiligen Eigentümers.
-1
+§ 55. 53)
 
 IX. 4. Unterhalt
-§ 56.
-Für den Unterhalt der Apparate, die im Privateigentum stehen, sind
-sowohl die Hauseigentümerschaft als auch die Benützerin oder der
-Benützer verantwortlich.
-2
-Allfällige selbst festgestellte Mängel hat die Hauseigentümerschaft
-bzw. die Benützerin oder Benützer zur Vermeidung von Schäden unverzüglich nach den bestehenden Vorschriften auf eigene Kosten beheben zu lassen.
-1
-
-15
-
-772.500
-
-Energie- und Wasserversorgung
+§ 56. 54)
 
 X. Lieferbedingungen und Benützungsverhältnisse
 X. 1. Allgemeines
@@ -663,14 +909,37 @@ des Gases fest.
 3
 Die Gaslieferung erfolgt in der Regel ununterbrochen und innerhalb
 der üblichen Toleranzen in Bezug auf die physikalischen und technischen Eigenschaften.
-4
+1
+
+Abschnitt IX aufgehoben durch VR-Beschluss vom 30. 3. 2012 (wirksam seit
+1. 4. 2012, publiziert am 5. 5. 2012).
+51)
+§ 53 aufgehoben durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+52)
+§ 54 aufgehoben durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+53)
+§ 55 aufgehoben durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+54)
+§ 56 aufgehoben durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+50)
+
+19
+
+772.500
+
+Energie- und Wasserversorgung
+
 Die Hauseigentümerschaft bzw. die Bezügerin oder der Bezüger ist
 verpflichtet, die Gasapparate an die jeweiligen physikalischen und
 technischen Eigenschaften des Gases anzupassen.
 5
 Macht die Änderung der internationalen Gaslieferqualitäten eine
 Anpassung der Gasapparate erforderlich, so können die IWB angemessene Beiträge an die Umstellung entrichten.
-1
+4
 
 X. 2. Beginn und Ende des Benützungsverhältnisses, Haftung
 § 58.
@@ -694,12 +963,6 @@ Will eine Benützerin oder ein Benützer kein Gas mehr beziehen, so
 hat er dies mindestens 30 Tage vor dem Abstelltermin den IWB mitzuteilen.
 1
 
-16
-
-Abgabe von Gas: Ausführungsbestimmungen
-
-772.500
-
 X. 3. Verwendung des Gases
 § 59.
 Das bezogene Gas darf nur zu den im Tarif oder im Gasliefervertrag
@@ -718,11 +981,19 @@ b)
 Betriebsstörungen;
 c)
 Mangel an Energie;
-d)
-höhere Gewalt;
-e)
-andere aussergewöhnliche Ereignisse.
 1
+
+20
+
+Abgabe von Gas: Ausführungsbestimmungen
+
+d)
+e)
+
+772.500
+
+höhere Gewalt;
+andere aussergewöhnliche Ereignisse.
 
 X. 5. Verweigerung der Gaslieferung
 § 61.
@@ -745,12 +1016,6 @@ Benützer nicht von der Erfüllung aller Verbindlichkeiten gegenüber
 den IWB.
 1
 
-17
-
-772.500
-
-Energie- und Wasserversorgung
-
 X. 6. Haftungsausschluss
 § 62.
 Die Benützerinnen und Benützer haben unter Vorbehalt abweichender Bestimmungen keinen Anspruch auf Entschädigung für mittelbaren oder unmittelbaren Schaden, der ihnen aus Einschränkung oder
@@ -763,6 +1028,12 @@ XI. 1. Tarife
 Die Rechnungsstellung für das gelieferte Gas erfolgt nach den in
 dem jeweils gültigen Gebührentarif festgelegten Ansätzen.
 1
+
+21
+
+772.500
+
+Energie- und Wasserversorgung
 
 XI. 2. Ausstellen der Rechnung
 § 64.
@@ -783,92 +1054,89 @@ XI. 4. Einsprache und Rekurs
 § 66.
 Gegen die Rechnung kann die Benützerin oder der Benützer innert
 30 Tagen nach ihrer Eröffnung mit schriftlicher Begründung Einsprache erheben.
-1
-
-18
-
-Abgabe von Gas: Ausführungsbestimmungen
-
-772.500
-
+2
 Offenkundig fehlerhafte Rechnungen können formlos beanstandet
 werden. Die Beanstandung hat vor Ablauf der Zahlungsfrist zu erfolgen.
 3
 Die IWB entscheiden über Einsprachen und abzuweisende Beanstandungen in Form einer rekursfähigen und mit Rechtsmittelbelehrung versehenen Verfügung.
 4
 Gegen Verfügungen der IWB kann beim Regierungsrat Rekurs erhoben werden.
-2
+1
 
 XI. 5. Zahlungsverzug
-§ 67.
-Die IWB sind berechtigt, für Mahnungen und die durch einen Zahlungsverzug verursachten Kosten und Umtriebe eine Gebühr zu erheben.
-2
-Die zweite Mahnung hat einen Hinweis auf die Möglichkeit der Verweigerung der Lieferung von Gas gemäss § 61 lit. d zu enthalten.
+§ 67. 55)
+Die Zahlungsfrist von Rechnungen beträgt 30 Tage.
+Nach Ablauf der Zahlungsfrist kann ein Verzugszins von 5% erhoben werden.
+3
+Für nicht rechtzeitig bezahlte Rechnungen können Mahngebühren
+und Umtriebsgebühren für Inkassomassnahmen erhoben werden.
+Diese betragen:
+a)
+erste Mahnung
+gratis
 1
+2
+
+55)
+
+§ 67 in der Fassung des VR-Beschlusses vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+
+22
+
+Abgabe von Gas: Ausführungsbestimmungen
+
+772.500
+
+b)
+Mahngebühren ab zweiter Mahnung
+je CHF 40
+c)
+Umtriebsgebühren für Inkassomassnahmen
+CHF 50
+4
+Vorbehalten bleibt die Einforderung weiterer Gebühren im Zusammenhang mit Betreibungsverfahren.
+5
+Die zweite Mahnung hat einen Hinweis auf die Möglichkeit der Verweigerung der Lieferung von Erdgas gemäss § 61 Abs. 1 lit. d zu enthalten.
 
 XI. 6. Rechnungsstellung für Anschlussgebühren
 § 68.
 Die §§ 66 und 67 sind auch in Bezug auf die Anschlussgebühren anwendbar.
 1
 
-XII. Installationsbewilligungen
+XII. Installationsbewilligungen 56)
 XII. 1. Erteilung einer Installationsbewilligung
-§ 69.
-Die Bewilligung zur Ausführung von Arbeiten an Hausinstallationen
-und Gasapparaten (Installationsbewilligung) wird von den IWB Unternehmen erteilt, die in der Lage sind, Hausinstallationsarbeiten
-fachgerecht auszuführen. Voraussetzung für die Erteilung der Bewilligung ist, dass die Inhaberin oder der Inhaber der Firma oder deren
-technische Leiterin oder technischer Leiter über die erforderlichen
-Fachkenntnisse verfügt und den Betrieb persönlich leitet.
-2
-Als Ausweis für die entsprechenden Fachkenntnisse gilt das eidgenössische Diplom als
-– Sanitärtechnikerin / Sanitärtechniker,
-– Sanitärinstallateurin / Sanitärinstallateur,
-– Sanitärzeichnerin / Sanitärzeichner
-oder eine gleichwertige Ausbildung nach den Richtlinien des Bundesamtes für Industrie, Gewerbe und Arbeit (BIGA) und des SVGW.
-1
+§ 69. 57)
 
-19
+XII. 2. Erlöschen der Installationsbewilligung
+§ 70. 58)
+
+XII. 3. Entzug der Installationsbewilligung
+§ 71. 59)
+
+XII. 4. Spezialbewilligung
+§ 72. 60)
+Abschitt XII aufgehoben durch VR-Beschluss vom 30. 3. 2012 (wirksam seit
+1. 4. 2012, publiziert am 5. 5. 2012).
+57)
+§ 69 aufgehoben durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+58)
+§ 70 aufgehoben durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+59)
+§ 71 aufgehoben durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+60)
+§ 72 aufgehoben durch VR-Beschluss vom 30. 3. 2012 (wirksam seit 1. 4.
+2012, publiziert am 5. 5. 2012).
+56)
+
+23
 
 772.500
 
 Energie- und Wasserversorgung
-
-XII. 2. Erlöschen der Installationsbewilligung
-§ 70.
-Eine Installationsbewilligung wird von den IWB für erloschen erklärt:
-a)
-wenn die Firma erlischt;
-b)
-wenn eine der Voraussetzungen, die für die Erteilung massgebend waren, dahingefallen ist, insbesondere wenn die Person,
-die sich über den Besitz der erforderlichen Fachkenntnisse
-ausgewiesen hatte, aus der Firma ausscheidet.
-1
-
-XII. 3. Entzug der Installationsbewilligung
-§ 71.
-Der Entzug der Installationsbewilligung kann von den IWB jederzeit
-aus wichtigen Gründen verfügt werden, insbesondere wenn die Firma
-oder ihr Personal gegen allgemeine Vorschriften oder gegen spezielle
-Weisungen der IWB handelt; ferner wenn die Firma wiederholt und
-trotz vorangegangener Warnung Arbeiten nichtberechtigten Dritten
-übergibt oder von unberechtigten Drittpersonen ausgeführte Arbeiten unter ihrem Namen meldet.
-1
-
-XII. 4. Spezialbewilligung
-§ 72.
-In Bezug auf spezielle Hausinstallationen oder spezielle Gasapparate können die IWB an Unternehmen innerhalb und ausserhalb ihres
-Gasversorgungsgebietes auf bestimmte oder unbestimmte Zeit Spezialbewilligungen erteilen, die nur zur Ausführung der darin bezeichneten Arbeiten berechtigen.
-2
-Die für Installationsbewilligungen geltenden Vorschriften sind sinngemäss anzuwenden. Die IWB bestimmen nach ihrem Ermessen die
-erforderlichen Fachkenntnisse und deren Nachweis. Sie können auch
-eine Prüfung anordnen.
-1
-
-20
-
-Abgabe von Gas: Ausführungsbestimmungen
-
-772.500
 
 XIII. Besondere Vereinbarungen und ergänzende Vorschriften
 XIII. 1. Besondere Bedingungen und Vereinbarungen
@@ -885,13 +1153,13 @@ Die IWB können für bestimmte Gasanwendungen zusätzliche Vorschriften erlassen
 XIV. Schlussbestimmungen
 
 Diese Ausführungsbestimmungen sind zu publizieren; sie werden am
-1. Januar 2012 wirksam. 4) Die Gebührentarife im Anhang sind gemäss § 28 Abs. 5 IWB-Gesetz vom Regierungsrat zu genehmigen.
+1. Januar 2012 wirksam. 61) Die Gebührentarife im Anhang sind gemäss § 28 Abs. 5 IWB-Gesetz vom Regierungsrat zu genehmigen.
 
-4)
+61)
 
 Publiziert am 4. 2. 2012.
 
-21
+24
 
 Abgabe von Gas: Ausführungsbestimmungen
 
