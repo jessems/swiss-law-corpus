@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "165.10"
 title: "Loi sur la profession d'avocat ou d'avocate"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60892/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/226027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11522"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Loi
 sur la profession d'avocat ou d'avocate (LAv)
 
 Etat au
-er
-1 janvier 2011
+1er avril 2012
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la libre circulation des avocats (loi sur les avocats, LLCA),
@@ -72,20 +71,12 @@ Art. 45) La commission administrative des autorités judiciaires, le Conseil de
 la magistrature et les avocat-e-s au barreau neuchâtelois par leurs
 associations professionnelles se consultent et s'informent régulièrement.
 
-o
-
-FO 2002 N 47
-1)
-RS 935.61
-2)
-RSN 101
-3)
-Teneur selon L du 28 avril 2010 (FO 2010 N° 18)
-4)
-Introduit par L du 28 avril 2010 (FO 2010 N° 18)
-5)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+FO 2002 No 47
+1) RS 935.61
+2) RSN 101
+3) Teneur selon L du 28 avril 2010 (FO 2010 N° 18)
+4) Introduit par L du 28 avril 2010 (FO 2010 N° 18)
+5) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
 
 1
 
@@ -120,10 +111,10 @@ Commission
 d'examen
 
 Art. 77) 1Le Conseil d'Etat nomme, au début de chaque période législative, le
-président ou la présidente de la commission d'examen et treize membres
-choisis parmi les magistrat-e-s de l'ordre judiciaire, les professeur-e-s de droit
-de l'Université de Neuchâtel et les avocat-e-s inscrit-e-s au rôle officiel du
-barreau neuchâtelois.
+président ou la présidente de la commission d'examen et détermine le nombre
+de membres choisis parmi les magistrat-e-s de l'ordre judiciaire, les
+professeur-e-s de droit de l'Université de Neuchâtel et les avocat-e-s inscrit-e-s
+au rôle officiel du barreau neuchâtelois.
 2
 
 Au besoin et sur requête du président ou de la présidente de la commission, il
@@ -161,10 +152,9 @@ LLCA.
 
 2
 
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-Teneur selon L du 20 février 2008 (FO 2008 N° 16)
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+Teneur selon L du 20 février 2008 (FO 2008 N° 16) et L du 24 janvier 2012 (FO 2012 N° 6)
+avec effet au 1er avril 2012
 
 165.10
 Stagiaire
@@ -394,10 +384,8 @@ candidat ou la candidate et lui fait passer l'épreuve.
 
 Introduit par L du 28 avril 2010 (FO 2010 N° 18)
 Teneur selon L du 28 avril 2010 (FO 2010 N°18)
-13)
-Introduit par L du 28 avril 2010 (FO 2010 N°18)
-14)
-Introduit par L du 28 avril 2010 (FO 2010 N°18)
+13) Introduit par L du 28 avril 2010 (FO 2010 N°18)
+14) Introduit par L du 28 avril 2010 (FO 2010 N°18)
 12)
 
 5
@@ -625,25 +613,14 @@ retiré sera puni de l'amende jusqu'à 40.000 francs.
 
 16)
 
-er
-
-Abrogés par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-18)
-RSN 152.130
-19)
-er
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-20)
-er
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-21)
-RSN 161.1
-22)
-Teneur selon L du 28 avril 2010 (FO 2010 N° 18)
-23)
-Teneur selon L du 28 avril 2010 (FO 2010 N° 18)
+Abrogés par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1er janvier 2011
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+18) RSN 152.130
+19) Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+20) Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+21) RSN 161.1
+22) Teneur selon L du 28 avril 2010 (FO 2010 N° 18)
+23) Teneur selon L du 28 avril 2010 (FO 2010 N° 18)
 17)
 
 8
@@ -683,10 +660,8 @@ L'entrée en vigueur est fixée avec effet rétroactif au 1er juin 2002.
 24)
 
 Abrogés par L du 28 avril 2010 (FO 2010 N° 18)
-er
-Abrogés par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-26)
-RLN XI 414
+Abrogés par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 er janvier 2011
+26) RLN XI 414
 25)
 
 9
@@ -771,10 +746,10 @@ CHAPITRE 6
 
 Stage
 
-Conditions d'admission .......................................................................
-Autorisation de stage ..........................................................................
+Conditions d'admission ......................................................................
+Autorisation de stage .........................................................................
 Durée du stage ...................................................................................
-Rémunération .....................................................................................
+Rémunération ....................................................................................
 Modalités ............................................................................................
 Formation ...........................................................................................
 Discipline ............................................................................................
@@ -793,7 +768,7 @@ Fonction .......................................................................
 Mandat ...............................................................................................
 Règles professionnelles .....................................................................
 Stagiaire .............................................................................................
-Responsabilité ....................................................................................
+Responsabilité ...................................................................................
 
 CHAPITRE 4
 
@@ -860,7 +835,7 @@ CHAPITRE 10
 Honoraires
 
 Notion ................................................................................................
-Abrogés...............................................................................................
+Abrogés ..............................................................................................
 Procédure, voies de droit et conciliation
 CHAPITRE 12
 
@@ -887,8 +862,8 @@ CHAPITRE 13
 
 Dispositions transitoires et finales
 
+Abrogés .............................................................................................
 Abrogés ..............................................................................................
-Abrogés...............................................................................................
 Abrogation ..........................................................................................
 Publication et entrée en vigueur .........................................................
 
