@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.1"
 title: "Verordnung über die besonderen Massnahmen in der Volksschule"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/115493/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/115519/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
@@ -248,16 +248,17 @@ für die Begabtenförderung (Art. 5 Abs. 2 Bst. e),
 
 b
 
-für die übrigen besonderen Massnahmen (Art. 5 Abs. 2 Bst. a sowie c bis f [c, d und f], Art. 6 und
-Art. 8).
+für die übrigen besonderen Massnahmen (Art. 5 Abs. 2 Bst. a sowie c bis f , Art. 6 und Art. 8).
 
-2 Die Berechnung des Lektionenpools erfolgt nach den Formeln A und D in Anhang 2.
+2 Die Berechnung des Lektionenpools (Sollwert) [Fassung vom 18. 1. 2012] erfolgt nach den Formeln A
+
+und D in Anhang 2.
 3 Mit dem Lektionenpool sind die Aufgaben gemäss Artikel 5 bis 10, ausgenommen Artikel 5 Absatz 2
 
 Buchstabe b, zu erfüllen.
-4 Das Amt für Kindergarten, Volksschule und Beratung überprüft die Höhe der zugeteilten Mittel in
+4 Das Amt für Kindergarten, Volksschule und Beratung überprüft die Höhe der zugeteilten Mittel
 
-Abständen von drei Jahren und nimmt die erforderlichen Anpassungen vor.
+periodisch [Fassung vom 18. 1. 2012] und nimmt die erforderlichen Anpassungen vor.
 Art. 15
 Lektionenpool für die Begabtenförderung
 1 Massgebend für die Berechnung des Lektionenpools für die Begabtenförderung (Art. 14 Abs. 1 Bst. a)
@@ -301,15 +302,18 @@ der Faktor Klassengrösse.
 4 Die Berechnung des Lektionenpools für die übrigen besonderen Massnahmen erfolgt gemäss der in
 
 Anhang 2 wiedergegebenen Formel C.
-5 Das Amt für Kindergarten, Volksschule und Beratung kann in begründeten Ausnahmefällen zusätzliche
+5 Das Amt für Kindergarten, Volksschule und Beratung kann die zugeteilten Mittel anpassen, wenn der
 
-Lektionen bewilligen.
+Sollwert um mehr als zehn Prozent überschritten oder um mehr als fünf Prozent unterschritten wird.
+[Fassung vom 18. 1. 2012]
+6 Es kann in begründeten Ausnahmefällen zusätzliche Lektionen bewilligen. [Eingefügt am 18. 1. 2012]
+
 Art. 17
 Verwendung der zugeteilten Mittel
 Die Erziehungsdirektion regelt das Nähere zur Verwendung des gemäss den Artikeln 14 bis 16
 zugeteilten Lektionenpools durch Verordnung.
-Art. 18
 
+Art. 18
 Lektionen für die Integration von Schülerinnen und Schülern mit einer Behinderung
 1 Die Zuteilung der Lektionen für die Unterstützung der Integration von Schülerinnen und Schülern mit
 
@@ -347,38 +351,16 @@ Artikel 23 Buchstabe a bewilligen.
 Art. 22
 Reduktion der bis anhin zur Verfügung stehenden Lektionen für die übrigen besonderen Massnahmen
 Die Gemeinden, deren Anzahl Lektionen für die übrigen besonderen Massnahmen (Art. 14 Abs. 1 Bst. b)
-den Sollwert gemäss Artikel 16 überschreitet, haben ihren Lektionenbedarf
-a
-
-bis am 1. August 2009 auf ein Mass zu reduzieren, das höchstens 122 Prozent des Sollwerts
-gemäss Artikel 16 beträgt,
-
-b
-
-bis am 1. August 2012 auf ein Mass zu reduzieren, das höchstens 110 Prozent des Sollwerts
-gemäss Artikel 16 beträgt,
-
-c
-
-bis am 1. August 2015 auf den Sollwert gemäss Artikel 16 zu reduzieren.
+den Sollwert gemäss Artikel 16 überschreitet, haben ihren Lektionenbedarf bis am 1. August 2009 auf ein
+Mass zu reduzieren, das höchstens 122 Prozent des Sollwerts gemäss Artikel 16 beträgt. [Fassung vom
+18. 1. 2012]
 
 Art. 23
 Erhöhung der bis anhin zur Verfügung stehenden Lektionen für die übrigen besonderen Massnahmen
 Die Gemeinden, deren Anzahl Lektionen für die übrigen besonderen Massnahmen (Art. 14 Abs. 1 Bst. b)
-den Sollwert gemäss Artikel 16 nicht erreicht, können ihren Lektionenbedarf
-a
-
-bis am 1. August 2009 auf ein Mass erhöhen, das höchstens 92 Prozent des Sollwerts gemäss
-Artikel 16 beträgt,
-
-b
-
-bis am 1. August 2012 auf ein Mass erhöhen, das höchstens 95 Prozent des Sollwerts gemäss
-Artikel 16 beträgt,
-
-c
-
-bis am 1. August 2015 auf den Sollwert gemäss Artikel 16 erhöhen.
+den Sollwert gemäss Artikel 16 nicht erreicht, können ihren Lektionenbedarf bis am 1. August 2009 auf ein
+Mass erhöhen, das höchstens 92 Prozent des Sollwerts gemäss Artikel 16 beträgt. [Fassung vom 18. 1.
+2012]
 
 Art. 24
 Schülerinnen und Schüler in Kleinklassen
@@ -397,6 +379,7 @@ die besonderen Klassen und den Spezialunterricht der Volksschule besuchen.
 2 Die Schulkommission hat rechtzeitig zu verfügen, wie diese Schülerinnen und Schüler ab dem 1. August
 
 2009 geschult werden.
+
 Art. 25
 Änderung eines Erlasses
 Die Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV; BSG 430.251.0) wird
@@ -526,7 +509,7 @@ Faktoren berechnet:
 (Quelle: Bundesamt für Statistik)
 4. Sesshaftigkeit (Anteil Einwohner mit > 5 Jahren gleiche Wohnadresse)
 (Quelle: Bundesamt für Statistik)
-Der Wertbereich des Sozialindexes beträgt 1.00 bis 1.70.
+Der Wertbereich des Sozialindex beträgt 1.00 bis 1.70.
 Der Sozialindex wird alle drei Jahre neu berechnet und elektronisch publiziert.
 Anhang 4
 19.9.2007 V
@@ -534,3 +517,5 @@ BAG 07–99, in Kraft am 1. 1. 2008
 Änderungen
 28.5.2008 V
 Volksschulverordnung, BAG 08–63 (Art. 29), in Kraft am 1. 8. 2008
+18.1.2012 V
+BAG 12–19, in Kraft am 1. 4. 2012

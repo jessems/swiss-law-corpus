@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "432.271.1"
 title: "Verordnung über die besonderen Massnahmen in der Volksschule"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/115493/fr"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/115519/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21151"
 format: "pdf"
 ---
@@ -13,12 +13,12 @@ format: "pdf"
 19 septembre 2007
 
 Ordonnance
-régissant les mesures pédagogiques particulières à l’école enfantine
-et à l’école obligatoire (OMPP)
+régissant les mesures pédagogiques particulières à l'école enfantine
+et à l'école obligatoire (OMPP)
 Le Conseil-exécutif du canton de Berne,
-vu l’article 17, alinéa 3 de la loi du 19 mars 1992 sur l’école obligatoire (LEO) [RSB 432.210] ainsi que
-l’article 17 de la loi du 23 novembre 1983 sur les jardins d’enfants [RSB 432.11],
-sur proposition de la Direction de l’instruction publique,
+vu l'article 17, alinéa 3 de la loi du 19 mars 1992 sur l'école obligatoire (LEO) [RSB 432.210] ainsi que
+l'article 17 de la loi du 23 novembre 1983 sur les jardins d'enfants [RSB 432.11],
+sur proposition de la Direction de l'instruction publique,
 arrête:
 1. Dispositions générales
 Art. 1
@@ -60,7 +60,7 @@ conformément à l’un des modèle indiqués dans l’annexe 1.
 2 Les communes fixent le modèle et le concept dans un acte législatif.
 
 2. Mesures pédagogiques particulières
-2.1 Mesures compensatoires et mesures destinées à favoriser le développement d’aptitudes
+2.1 Mesures compensatoires et mesures destinées à favoriser le développement d'aptitudes
 Art. 5
 1 Les mesures compensatoires et les mesures destinées à favoriser le développement d’aptitudes
 
@@ -235,7 +235,7 @@ Gratuité
 Les mesures pédagogiques particulières sont gratuites pour les élèves.
 Art. 14
 Pool de leçons
-1 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation assigne aux
+1 L'Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation assigne aux
 
 communes responsables de la scolarité obligatoire (art. 5, al. 3 LEO [RSB 432.210]) un pool de leçons
 pour financer
@@ -248,13 +248,16 @@ b
 les autres mesures pédagogiques particulières (art. 5, al. 2, lit. a, c à f [c, d et f] , art. 6 et art. 8).
 
 a
-2 Le pool de leçons est calculé conformément aux formules A et D indiquées à l’annexe 2.
-3 Les tâches définies aux articles 5 à 10, à l’exception de l’article 5, alinéa 2, lettre b, sont accomplies au
+2 Le pool de leçons (valeur de référence) [Teneur du 18. 1. 2012] est calculé conformément aux formules A
+
+et D indiquées à l'annexe 2.
+3 Les tâches définies aux articles 5 à 10, à l'exception de l'article 5, alinéa 2, lettre b, sont accomplies au
 
 moyen du pool de leçons.
-4 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation procède tous les trois
+4 L'Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation procède à intervalles
 
-ans au réexamen des ressources attribuées ainsi qu’aux ajustements nécessaires.
+réguliers [Teneur du 18. 1. 2012] au réexamen des ressources attribuées ainsi qu'aux ajustements
+nécessaires.
 Art. 15
 Pool de leçons attribué au soutien des élèves surdoués
 1 Sont déterminants pour le calcul du pool de leçons attribué au soutien des élèves surdoués (art. 14, al.
@@ -282,31 +285,34 @@ les ressources inscrites au budget,
 
 b
 
-le nombre total d’enfants et d’élèves qui fréquentent une école enfantine publique ou un
+le nombre total d'enfants et d'élèves qui fréquentent une école enfantine publique ou un
 établissement public de la scolarité obligatoire,
 
 c
 
-l’indice social reflétant la structure sociale,
+l'indice social reflétant la structure sociale,
 
 d
 
-l’effectif des classes.
+l'effectif des classes.
 
-2 L’indice social est calculé conformément au modèle à quatre indicateurs décrit dans l’annexe 3.
-3 L’effectif des classes est calculé conformément à la formule C1 indiquée dans l’annexe 2.
+2 L'indice social est calculé conformément au modèle à quatre indicateurs décrit dans l'annexe 3.
+3 L'effectif des classes est calculé conformément à la formule C1 indiquée dans l'annexe 2.
 4 Le pool de leçons attribué aux autres mesures pédagogiques particulières est calculé conformément à la
 
-formule C indiquée dans l’annexe 2.
-5 L’Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation peut dans des cas
+formule C indiquée dans l'annexe 2.
+5 L'Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation peut ajuster les
 
-exceptionnels et fondés allouer des leçons supplémentaires.
+ressources attribuées si celles-ci dépassent de plus de dix pour cent la valeur de référence ou si celles-ci
+sont inférieures de plus de cinq pour cent à la valeur de référence. [Teneur du 18. 1. 2012]
+6 Il peut dans des cas exceptionnels et fondés allouer des leçons supplémentaires. [Introduit le 18. 1. 2012]
+
 Art. 17
 Utilisation des ressources attribuées
 La Direction de l’instruction publique règle par voie d’ordonnance les détails relatifs à l’utilisation des
+
 leçons attribuées conformément aux articles 14 à 16.
 Art. 18
-
 Leçons attribuées à l’intégration des élèves présentant un handicap
 1 La répartition des leçons visant à soutenir l’intégration des élèves présentant un handicap (art. 5, al. 2,
 
@@ -343,43 +349,17 @@ vigueur de la présente ordonnance, allouer aux communes qui mettent en place de
 scolarisation à orientation intégrative lors de projets de développement scolaires ou pédagogiques une
 augmentation du pool de leçons attribué jusqu’à concurrence de la valeur de référence au sens de l’article
 23, lettre a.
-Art. 22
-Réduction du nombre de leçons disponibles jusqu’ici pour les autres mesures pédagogiques particulières
-Les communes dont le nombre de leçons attribué aux autres mesures pédagogiques particulières (art. 14,
-al. 1, lit. b) dépasse la valeur de référence au sens de l’article 16 doivent le réduire
-a
-
-à 122 pour cent au maximum de la valeur de référence au sens de l’article 16 jusqu’au 1er août
-2009,
-
-b
-
-à 110 pour cent au maximum de la valeur de référence au sens de l’article 16 jusqu’au 1er août
-2012,
-
-c
-
-à la valeur de référence au sens de l’article 16 jusqu’au 1er août 2015.
-
-Art. 23
-Augmentation du nombre de leçons disponibles jusqu’ici pour les autres mesures pédagogiques
+Art. 22 [Teneur du 18. 1. 2012]
+Réduction du nombre de leçons disponibles jusqu'ici pour les autres mesures pédagogiques particulières
+Les communes dont le pool de leçons attribué aux autres mesures pédagogiques particulières (art. 14, al.
+1, lit. b) dépasse la valeur de référence au sens de l'article 16 doivent réduire celui-ci à 122 pour cent au
+maximum de la valeur de référence au sens de l'article 16 jusqu'au 1er août 2009.
+Art. 23 [Teneur du 18. 1. 2012]
+Augmentation du nombre de leçons disponibles jusqu'ici pour les autres mesures pédagogiques
 particulières
-Les communes dont le nombre de leçons attribué aux autres mesures pédagogiques particulières (art. 14,
-al. 1, lit. b) est inférieur à la valeur de référence au sens de l’article 16 peuvent l’augmenter
-a
-
-à 92 pour cent au maximum de la valeur de référence au sens de l’article 16 jusqu’au 1er août
-2009,
-
-b
-
-à 95 pour cent au maximum de la valeur de référence au sens de l’article 16 jusqu’au 1er août
-2012,
-
-c
-
-à la valeur de référence au sens de l’article 16 jusqu’au 1er août 2015.
-
+Les communes dont le pool de leçons attribué aux autres mesures pédagogiques particulières (art. 14, al.
+1, lit. b) est inférieur à la valeur de référence au sens de l'article 16 peuvent augmenter celui-ci à 92 pour
+cent au maximum de la valeur de référence au sens de l'article 16 jusqu'au 1er août 2009.
 Art. 24
 Elèves des classes spéciales
 1 Les élèves peuvent suivre jusqu’au 31 juillet 2009 au plus tard
@@ -413,10 +393,10 @@ Au nom du Conseil-exécutif,
 le président: Gasche
 le chancelier: Nuspliger
 Annexe 1
-(relative à l’art. 4)
+(relative à l'art. 4)
 1. Modèles relatifs à la mise en œuvre des mesures particulières selon le groupe cible
 
-2. Mise en œuvre des mesures particulières dans le cadre d’un syndicat de communes ou d’une
+2. Mise en œuvre des mesures particulières dans le cadre d'un syndicat de communes ou d'une
 convention de coopération intercommunale
 Lors de la mise en œuvre intercommunale des mesures particulières, un concept général définit, en
 plus des aspects susmentionnés,
@@ -430,13 +410,13 @@ les organes et leurs compétences
 
 c
 
-les questions d’écolage
+les questions d'écolage
 
 Lors de la mise en œuvre intercommunale de mesures particulières, il convient de ne scolariser les
-élèves dont le développement est retardé dans une classe d’introduction centralisée que si cela
-n’entrave pas leur intégration sociale sur le lieu de résidence.
+élèves dont le développement est retardé dans une classe d'introduction centralisée que si cela
+n'entrave pas leur intégration sociale sur le lieu de résidence.
 CSp: classe spéciale (CdS = classe de soutien, Cdl = classe d'introduction), OAI: objectifs
-d’apprentissage individuels, SPE: Service psychologique pour enfants et adolescents, SPP: Service de
+d'apprentissage individuels, SPE: Service psychologique pour enfants et adolescents, SPP: Service de
 pédopsychiatrie
 Annexe 2
 (relative aux art. 14 à 18)
@@ -455,7 +435,7 @@ comme collectivité responsable de la scolarité obligatoire (art. 5, al. 3 LEO)
 LA =
 pool de leçons, exprimé en leçons hebdomadaires par commune [La commune est définie ici
 comme collectivité responsable de la scolarité obligatoire (art. 5, al. 3 LEO).], attribué aux autres
-mesures pédagogiques particulières, à l’exception de l’intégration des élèves présentant un
+mesures pédagogiques particulières, à l'exception de l'intégration des élèves présentant un
 handicap (art. 5, al. 2, lit. b)
 B Pool de leçons attribué aux mesures de soutien destinées aux élèves surdoués
 LS = Q • (ECo/ECa)
@@ -485,7 +465,7 @@ collectivité responsable de la scolarité obligatoire (art. 5, al. 3 LEO).]
 S
 
 =
-indice social (modèle à 4 indicateurs selon l’annexe 3, étant entendu que 1 ≤ S ≤ 1,7)
+indice social (modèle à 4 indicateurs selon l'annexe 3, étant entendu que 1 ≤ S ≤ 1,7)
 
 M
 
@@ -495,8 +475,8 @@ effectif moyen des classes
 C1 Effectif moyen des classes
 M = 1 - (MCa - MCo) • 0.03
 Augmentation ou diminution du pool de leçons attribué aux autres mesures pédagogiques particulières
-(LA) de 3% par écart entier de l’effectif moyen des classes de la commune [La commune est définie ici
-comme collectivité responsable de la scolarité obligatoire (art. 5, al. 3 LEO).] par rapport à l’effectif moyen des
+(LA) de 3% par écart entier de l'effectif moyen des classes de la commune [La commune est définie ici
+comme collectivité responsable de la scolarité obligatoire (art. 5, al. 3 LEO).] par rapport à l'effectif moyen des
 classes du canton.
 MCa =
 effectif moyen des classes dans le canton
@@ -507,10 +487,10 @@ D Formule finale
 Le pool de leçons est calculé à partir des formules précédentes conformément à la formule finale suivante:
 L = (Q • ECo/ECa) + [B • ECo /100 - S • {1 - (MCa - MCo) • 0.03}]
 Annexe 3
-(relative à l’art. 16, al. 2)
+(relative à l'art. 16, al. 2)
 
 Indice social
-Pour les communes-sièges d’écoles, l’indice social est calculé au moyen des quatre facteurs suivants:
+Pour les communes-sièges d'écoles, l'indice social est calculé au moyen des quatre facteurs suivants:
 1. pourcentage des élèves étrangers
 (Source: statistiques scolaires cantonales, enquête annuelle)
 2. pourcentage des chômeurs (>15 ans)
@@ -519,11 +499,13 @@ Pour les communes-sièges d’écoles, l’indice social est calculé au moyen d
 (Source: Office fédéral de la statistique)
 4. sédentarité (pourcentage des habitants ayant le même domicile depuis plus de 5 ans)
 (Source: Office fédéral de la statistique)
-L’indice social oscille dans une fourchette allant de 1 à 1,70.
-L’indice social est calculé tous les trois ans et publié électroniquement.
+L'indice social oscille dans une fourchette allant de 1 à 1,70.
+L'indice social est calculé tous les trois ans et publié électroniquement.
 Appendice
 19.9.2007 O
 ROB 07–99; en vigueur dès le 1. 1. 2008
-Modification
+Modifications
 28.5.2008 O
 ROB 08–63 (art. 29); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2008
+18.1.2012 O
+ROB 12–19; en vigueur dès le 1. 4. 2012
