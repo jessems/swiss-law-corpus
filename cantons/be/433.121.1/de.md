@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131767/de"
+version: "2012-04-01"
+source: "https://www.lexfind.ch/tolv/131773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -1789,6 +1789,13 @@ Ende Dezember zu bezahlen.
 ausser die Abmeldung erfolgt wegen Nichtbestehens der Berufsmaturitätsprüfung. [Fassung vom 12. 1.
 2009]
 
+Art. 123a [Eingefügt am 28. 11. 2011]
+Lehrplan
+Der Unterricht des Vorbereitungskurses auf die Ergänzungsprüfung richtet sich nach den Vorgaben zu
+den Prüfungsbereichen der Richtlinien der Schweizerischen Maturitätskommission gemäss der
+Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und
+Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen [SR
+413.14].
 Art. 124 [Fassung vom 28. 11. 2011]
 Zulassung zur Ergänzungsprüfung
 Zur Ergänzungsprüfung an der betreffenden Schule wird zugelassen, wer
@@ -1800,16 +1807,15 @@ b
 
 die im Rahmen des Unterrichts verlangten Arbeiten vollständig erledigt hat.
 
-Art. 125
+Art. 125 [Fassung vom 28. 11. 2011]
 Ergänzungsprüfungen
-1 Die Ergänzungsprüfungen richten sich nach den Bestimmungen der Verordnung vom 19. Dezember
+1 Die Ergänzungsprüfungen an der betreffenden Schule richten sich nach den Bestimmungen der
 
-2003 über die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären
-Hochschulen [SR 413.14] und den entsprechenden Richtlinien der Schweizerischen Maturitätskommission
-(SMK).
+Verordnung vom 2. Februar 2011 über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und
+Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen.
 2 Die Kantonale Maturitätskommission übernimmt für die Ergänzungsprüfungen die gleichen Aufgaben
 
-wie für die gymnasialen Maturitätsprüfungen. [Fassung vom 28. 11. 2011]
+wie für die gymnasialen Maturitätsprüfungen.
 4.2 Vorbereitungskurse auf den Eintritt in bestimmte Hochschulstudiengänge
 Art. 126
 Aufnahmeverfahren
@@ -1817,13 +1823,13 @@ Aufnahmeverfahren
 
 Direktionsverordnung vom 6. April 2006 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerDV) [BSG 435.111.1].
+
 2 Für das Aufnahmeverfahren in Vorbereitungskurse im Bereich Musik findet eine Abklärung statt, ob das
 
 Potenzial für ein Hochschulstudium vorhanden ist.
 Art. 127
 Übertritt in die Hochschulstudiengänge
 Der Übertritt in die Hochschulstudiengänge erfolgt gemäss der entsprechenden Hochschulgesetzgebung.
-
 5. Kantonale Mittelschulen
 5.1 Unterricht, Schuljahresbeginn, Unterrichts- und Klassenorganisation
 Art. 128
@@ -1975,6 +1981,7 @@ für die Übernahme spezieller Verpflichtungen im Auftrag der Schule.
 4 Die Schulleitung entscheidet.
 
 Art. 136
+
 Folgen bei unentschuldigten und nicht begründeten Absenzen
 1 Nicht begründete oder der Klassenlehrkraft nicht ordnungsgemäss gemeldete Absenzen gelten als
 
@@ -1982,7 +1989,6 @@ unentschuldigt.
 2 Bei unentschuldigten Absenzen können Massnahmen gemäss Artikel 44 MiSG [BSG 433.12] ergriffen
 
 werden.
-
 Art. 137
 Bildungsgänge, die spezifisch auf die Bedürfnisse Erwachsener ausgerichtet sind
 Für spezifisch auf die Bedürfnisse Erwachsener ausgerichtete Bildungsgänge und Bildungsgänge gemäss
@@ -2133,10 +2139,10 @@ effektiven Spesen vergütet.
 Art. 143
 Ergänzungsprüfungen Passerelle Berufsmaturität – universitäre Hochschule
 Die Entschädigung der Expertinnen und Experten sowie der prüfenden Lehrkräfte erfolgt gemäss Artikel
+
 141.
 Art. 144
 Konferenz der Schulleitungen der Gymnasien
-
 1 Der Präsidentin oder dem Präsidenten wird eine Entschädigung von 3000 Franken pro Jahr
 
 ausgerichtet. [Fassung vom 12. 1. 2009]
@@ -2194,11 +2200,11 @@ Direktionsverordnung vom 6. April 2006 über die Berufsbildung, die Weiterbildun
 (BerDV) [BSG 435.111.1]
 Art. 150
 Aufhebung von Erlassen
+
 Folgender Erlass wird aufgehoben:
 Direktionsverordnung vom 3. Juli 1997 über den gymnasialen Unterricht im 9. Schuljahr und den Unterricht
 an Maturitätsschulen (MaSDV) (BSG 433.111.1)
 Art. 151
-
 Inkrafttreten
 Diese Direktionsverordnung tritt auf den 1. August 2008 in Kraft.
 Bern, 27. Mai 2008
@@ -3506,4 +3512,4 @@ BAG 09–16, in Kraft am 1. 3. 2009
 28.6.2010 DV
 BAG 10–59, in Kraft am 1. 8. 2010
 28.11.2011 DV
-BAG 12–5, in Kraft am 1. 1. 2012
+BAG 12–5, in Kraft am 1. 1. 2012 bzw. 1. 4. 2012 (Art. 123a und Art. 125 Absatz 1)
