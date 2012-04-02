@@ -3,17 +3,15 @@ jurisdiction: "SG"
 number: "451.50"
 title: "Regierungsbeschluss über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2012-03-13"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/451.50/versions/42/show_as_json"
+version: "2012-04-03"
+source: "https://www.lexfind.ch/tolv/242899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16911"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-451.50
+Regierungsbeschluss über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-Regierungsbeschluss<br>über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
-
-vom 04.12.2007 (Stand 13.03.2012)
+vom 4. Dezember 2007 (Stand 13. März 2012)
 
 Die Regierung des Kantons St.Gallen
 
@@ -39,21 +37,19 @@ als Beschluss:[^2]
 
 <sup>1</sup> Dieser Erlass untersteht der Genehmigung des Kantonsrates.[^4]
 
-nGS 44-114
-
-# \* Änderungstabelle - Nach Bestimmung
+\* Änderungstabelle - Nach Bestimmung
 
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 44-114 | 04.12.2007 | 01.01.2008 |
-| Ziff. 1a | eingefügt | 47-99 | 13.03.2012 | *keine Angabe* |
+| Ziff. 1a | eingefügt | 47-99 | 13.03.2012 | keine Angabe |
 
-# \* Änderungstabelle - Nach Erlassdatum
+\* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 04.12.2007 | 01.01.2008 | Erlass | Grunderlass | 44-114 |
-| 13.03.2012 | *keine Angabe* | Ziff. 1a | eingefügt | 47-99 |
+| 13.03.2012 | keine Angabe | Ziff. 1a | eingefügt | 47-99 |
 
 [^1]: sGS 111.1.
 [^2]: nGS 44–114. In Vollzug ab 8. Januar 2008.
