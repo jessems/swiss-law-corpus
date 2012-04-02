@@ -3,90 +3,55 @@ jurisdiction: "SG"
 number: "451.50"
 title: "Regierungsbeschluss über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen"
 lang: "de"
-version: "2012-03-13"
-source: "https://www.lexfind.ch/tolv/184904/de"
+version: "2012-04-03"
+source: "https://www.lexfind.ch/tolv/242899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16911"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
+Regierungsbeschluss über den Beitritt des Kantons St.Gallen zum Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 
-451.50
-
-Regierungsbeschluss
-über den Beitritt des Kantons St.Gallen zum Konkordat über
-Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen
 vom 4. Dezember 2007 (Stand 13. März 2012)
 
 Die Regierung des Kantons St.Gallen
+
 erlässt
-gestützt auf Art. 74 Abs. 2 Bst. a der Kantonsverfassung vom 10. Juni 20011
-als Beschluss:2
-Ziff. 1
-Der Kanton St.Gallen tritt dem Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen bei.
-1
 
-Ziff. 1a*
-Der Kanton St.Gallen stimmt den am 2. Februar 2012 beschlossenen Änderungen des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 20073 zu.
-1
+gestützt auf Art. 74 Abs. 2 Bst. a der Kantonsverfassung vom 10. Juni 2001[^1]
 
-Ziff. 2
-Der Beitritt wird rechtsgültig, wenn mindestens ein weiterer Kanton der Vereinbarung beitritt, frühestens jedoch am 1. Januar 2010.
-1
+als Beschluss:[^2]
 
-Ziff. 3
-1
+###### Ziff. 1
 
-1
-2
-3
-4
+<sup>1</sup> Der Kanton St.Gallen tritt dem Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen bei.
 
-Dieser Erlass untersteht der Genehmigung des Kantonsrates. 4
+###### Ziff. 1a\*
 
-sGS 111.1.
-nGS 44–114. In Vollzug ab 8. Januar 2008.
-sGS 451.51.
-Art. 65 Bst. c KV, sGS 111.1.
+<sup>1</sup> Der Kanton St.Gallen stimmt den am 2. Februar 2012 beschlossenen Änderungen des Konkordats über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen vom 15. November 2007[^3] zu.
 
-nGS 44-114
+###### Ziff. 2
 
-451.50
+<sup>1</sup> Der Beitritt wird rechtsgültig, wenn mindestens ein weiterer Kanton der Vereinbarung beitritt, frühestens jedoch am 1. Januar 2010.
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
-Ziff. 1a
+###### Ziff. 3
 
-Änderungstyp
-Grunderlass
-eingefügt
+<sup>1</sup> Dieser Erlass untersteht der Genehmigung des Kantonsrates.[^4]
 
-nGS-Fundstelle
-44-114
-47-99
+\* Änderungstabelle - Nach Bestimmung
 
-Erlassdatum Vollzugsbeginn
-04.12.2007
-01.01.2008
-13.03.2012
-keine Angabe
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 44-114 | 04.12.2007 | 01.01.2008 |
+| Ziff. 1a | eingefügt | 47-99 | 13.03.2012 | keine Angabe |
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-04.12.2007
-01.01.2008
-Erlass
-13.03.2012
-keine Angabe
-Ziff. 1a
+\* Änderungstabelle - Nach Erlassdatum
 
-2
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 04.12.2007 | 01.01.2008 | Erlass | Grunderlass | 44-114 |
+| 13.03.2012 | keine Angabe | Ziff. 1a | eingefügt | 47-99 |
 
-Änderungstyp
-Grunderlass
-eingefügt
-
-nGS-Fundstelle
-44-114
-47-99
+[^1]: sGS 111.1.
+[^2]: nGS 44–114. In Vollzug ab 8. Januar 2008.
+[^3]: sGS 451.51.
+[^4]: Art. 65 Bst. c KV, sGS 111.1.
