@@ -4,15 +4,15 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/429"
 title: "Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Myanmar"
 lang: "fr"
-version: "2011-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/429/20111208/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-429-20111208-fr-pdf-a.pdf"
+version: "2012-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/429/20120403/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-429-20120403-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.157.5
 Ordonnance
 instituant des mesures à l’encontre du Myanmar
-du 28 juin 2006 (Etat le 8 décembre 2011)
+du 28 juin 2006 (Etat le 3 avril 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -635,7 +635,7 @@ exportations, ministère du commerce
 Fille du Généralissime Than Shwe
 Fille du Généralissime Than Shwe
 Fils du Généralissime Than Shwe.
-Propriétaire de J and J Company
+Propriétaire de «J and J Company»
 Epouse de Tun Naing Shwe
 Fils du Généralissime Than Shwe
 Dr., Epouse de Kyaing San Shwe
@@ -652,21 +652,6 @@ Fille du Généralissime Than Shwe
 F
 F
 
-Lieutenant-colonel; Mari de Kyi
-Kyi Shwe
-Pho La Pyae alias «full Fils de Kyi Kyi Shwe et Nay Soe
-moon» et Nay Shwe
-Maung, Directeur de Yadanabon
-Thway Aung
-Cybercity
-Maung Aye
-Vice-généralissime; Vice-président
-du SPDC, d.d.n. 25.12.1937
-Mya Mya San
-Epouse du Vice-généralissime
-
-M
-
 A1h
 A1i
 A1j
@@ -677,7 +662,7 @@ A1n
 A1o
 
 A2a
-A2b
+
 15
 
 10
@@ -690,13 +675,21 @@ F
 F
 M
 
+Lieutenant-colonel; Mari de Kyi
 M
-
+Kyi Shwe
+Pho La Pyae alias «full Fils de Kyi Kyi Shwe et Nay Soe
 M
-F
+moon» et Nay Shwe
+Maung, Directeur de Yadanabon
+Thway Aung
+Cybercity
+Maung Aye
+Vice-généralissime; Vice-président M
+du SPDC, d.d.n. 25.12.1937
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 6 déc. 2011, en vigueur depuis
-le 8 déc. 2011 (RO 2011 5983).
+Nouvelle teneur selon le ch. I de l’O du DFE du 30 mars 2012, en vigueur depuis
+le 3 avril 2012 (RO 2012 1611).
 
 946.231.157.5
 
@@ -709,46 +702,53 @@ de l’UE
 
 Nom (et alias éventuels)
 
+Informations d’identification (notamment
+fonction/titre, date et lieu de naissance (d.d.n. et
+l.d.n.), numéro de passeport/carte d’identité,
+époux/Epouse ou fils/fille de …)
+
+Sexe (M/F)
+
+A2b
+
+Mya Mya San
+
+F
+
 A2c
 
 Nandar Aye
 
 A3a
 
-Shwe Mann
+Shwe Mann*
 
 A3b
 A3c
 
-Khin Lay Thet
+Khin Lay Thet*
 Aung Thet Mann alias
-Shwe Mann Ko Ko
+Shwe Mann Ko Ko*
 
 A3d
 A3e
 
-Khin Hnin Thandar
-Toe Naing Mann
+Khin Hnin Thandar*
+Toe Naing Mann*
 
 A3f
 
-Zay Zin Latt
+Zay Zin Latt*
 
 A4a
 
 Tin Aye
 
 A4b
-A4c
 
 Kyi Kyi Ohn
-Zaw Min Aye
 
-Informations d’identification (notamment
-fonction/titre, date et lieu de naissance (d.d.n. et
-l.d.n.), numéro de passeport/carte d’identité,
-époux/Epouse ou fils/fille de …)
-
+Epouse du Vice-généralissime
 Maung Aye
 Fille du Vice-généralissime Maung
 Aye, Epouse du capitaine Pye
@@ -784,11 +784,8 @@ solidarité et du développement de
 l’Union (USDP). Président de la
 commission électorale. Ancien
 responsable des services du matériel militaire et ancien président de
-l’UMEHL.
+l’UMEHL
 Epouse de Tin Aye
-Fils de Tin Aye
-
-Sexe (M/F)
 
 F
 
@@ -804,13 +801,32 @@ F
 M
 
 F
-M
 
 11
 
 946.231.157.5
 
+Numéro
+de
+référence
+de l’UE
+
+Nom (et alias éventuels)
+
 Commerce extérieur
+
+Informations d’identification (notamment
+fonction/titre, date et lieu de naissance (d.d.n. et
+l.d.n.), numéro de passeport/carte d’identité,
+époux/Epouse ou fils/fille de …)
+
+Sexe (M/F)
+
+A4c
+Zaw Min Aye
+Fils de Tin Aye
+M
+* L’interdiction d’entrée et de transit prévue à l’art. 5 al. 1, ne s’applique pas.
 
 B. Commandants régionaux
 Numéro
@@ -866,22 +882,6 @@ B10a
 
 Soe Htut
 
-B11a
-
-Tin Maung Win
-
-B12a
-
-Soe Thein
-
-B13a
-
-Maung Maung Aye
-
-B13b
-
-San San Yee
-
 Gén. de brigade; Ancienne 77e LID,
 Bago. Commandement de Yangon –
 Mingalardon (région de Yangon)
@@ -899,23 +899,15 @@ la région du Triangle – Kentung
 Gén. de brigade; Commandement
 oriental – Taunggyi (État du ChanSud)
 Gén. de brigade; Ancien Recteur/commandant, Académie médicale des services de la défense.
-Commandement du sud-est – Mawlamyine (États de Mon et Kayin)
+Commandement du sud-est –
+Mawlamyine (États de Mon et
+Kayin)
 Gén. de brigade; Commandement de
 la région côtière – Myeik (région de
 Tanintharyi)
 Gén. de brigade; Commandement du
 sud – Taungoo (région de Bago et de
 Magwe)
-Gén. de brigade; Commandement du
-sud-ouest – Bassein (region de
-Ayeyarwady)
-Gén. de brigade; Commandement
-occidental – An (États de Rakhine et
-de Chin)
-Gén. de brigade; Commandement de
-Nay Pyi Taw – Nay Pyi Taw
-Epouse du Gén. de brigade Maung
-Maung Aye
 
 12
 
@@ -934,13 +926,6 @@ M
 
 M
 
-M
-
-M
-
-M
-F
-
 946.231.157.5
 
 Mesures à l'encontre du Myanmar
@@ -957,13 +942,45 @@ Informations d’identification
 
 Sexe (M/F)
 
+B11a
+
+Tin Maung Win
+
+M
+
+B12a
+
+Soe Thein
+
+B13a
+
+Maung Maung Aye
+
+B13b
+
+San San Yee
+
 B14a
 
 Mya Tun Oo
 
 Gén. de brigade; Commandement du
+sud-ouest – Bassein (region de
+Ayeyarwady)
+Gén. de brigade; Commandement
+occidental – An (États de Rakhine et
+de Chin)
+Gén. de brigade; Commandement de
+Nay Pyi Taw – Nay Pyi Taw
+Epouse du Gén. de brigade Maung
+Maung Aye
+Gén. de brigade; Commandement du
 centre-est – Kunming (État de Chan)
 
+M
+
+M
+F
 M
 
 C. Commandants régionaux adjoints
@@ -1019,21 +1036,6 @@ C7b
 
 Mya Mya Aye
 
-C8a
-
-Tint Swe
-
-C8b
-C8c
-C8d
-C9a
-
-Khin Thaung
-Ye Min alias Ye Kyaw
-Swar Swe
-Su Mon Swe
-Tin Hlaing
-
 Gén. de brigade; Ancien commandant régional des opérations (ROC) –
 Sittwe
 Gén. de brigade; Commandement du
@@ -1053,32 +1055,12 @@ Général de brigade; Commandement
 du sud
 Epouse du Gén. de brigade Win
 Myint
-Gén. de brigade; Commandement du
-sud-ouest
-Epouse du Gén. de brigade Tint Swe
-Fils du Gén. de brigade Tint Swe
-
-C9b
-
-Hla Than Htay
-
-Epouse de Ye Min
-Gén. de brigade; Commandement de
-l’ouest
-Epouse du Gén. de brigade Tin
-Hlaing
 
 M
 M
 M
 F
 M
-M
-F
-M
-F
-M
-F
 M
 F
 M
@@ -1102,11 +1084,35 @@ Informations d’identification
 
 Sexe (M/F)
 
+C8a
+
+Tint Swe
+
+M
+
+C8b
+C8c
+C8d
+C9a
+
+Khin Thaung
+Ye Min alias Ye Kyaw
+Swar Swe
+Su Mon Swe
+Tin Hlaing
+
+Gén. de brigade; Commandement du
+sud-ouest
+Epouse du Gén. de brigade Tint Swe
+Fils du Gén. de brigade Tint Swe
+
+C9b
+
+Hla Than Htay
+
 C10a
 
 Min Zaw
-
-M
 
 C11a
 
@@ -1120,17 +1126,24 @@ C13a
 
 Soe Win
 
-Gén. de brigade; Commandement de
+F
+M
+
+Epouse de Ye Min
+F
+Gén. de brigade; Commandement de M
+l’ouest
+Epouse du Gén. de brigade Tin
+F
+Hlaing
+Gén. de brigade; Commandement de M
 Nay Pyi Taw
-Gén. de brigade; Ancien commandant du poste de Kalay Commandement de la région côtière
-Gén. de brigade; Commandement du
+Gén. de brigade; Ancien commanM
+dant du poste de Kalay Commandement de la région côtière
+Gén. de brigade; Commandement du M
 sud-est
-Gén. de brigade; Ancien commandant du poste de Bahtoo; Commandement de Rangoon
-
-M
-
-M
-M
+Gén. de brigade; Ancien commanM
+dant du poste de Bahtoo; Commandement de Rangoon
 
 D. Gouvernement
 Numéro
@@ -1143,61 +1156,34 @@ Nom
 Informations d’identification
 (y compris ministère)
 
-Sexe (M/F)
-
 D1a
 
-Thein Sein
-
-M
+Thein Sein*
 
 D2a
 D3a
 
-Khin Khin Win
-Tin Aung Myint Oo
-
-D3b
-D3c
-
-Khin Saw Hnin
-Naing Lin Oo
-
-D3d
-D5a
-
-Hnin Yee Mon
-Hla Min
+Khin Khin Win*
+Tin Aung Myint Oo*
 
 Président et chef de l’exécutif de la
+M
 République de l’Union du Myanmar.
 Ancien Premier ministre. Ancien
 membre du SPDC. Ancien président
 du Parti de la solidarité et du développement de l’Union (USDP),
 d.d.n. 20.4.1945, Pathein
 Epouse de Thein Sein
+F
 Vice-président de la République de
+M
 l’Union du Myanmar. Ancien Premier secrétaire du SPDC. Ancien
 vice président du Parti de la solidarité et du développement de l’Union
 (USDP), d.d.n. 29.5.1950
-Epouse de Tin Aung Myint Oo
-Capitaine; Fils de Tin Aung Myint
-Oo
-Epouse du capitaine Naing Lin Oo
-Gén de division; Ministre de la
-défense. Ancien Chef du Bureau des
-opérations spéciales 3. Ancien commandant de la région sud (division
-de Bago), d.d.n. 26.1.1958
 
 14
 
-F
-M
-
-F
-M
-F
-M
+Sexe (M/F)
 
 946.231.157.5
 
@@ -1215,51 +1201,73 @@ Informations d’identification
 
 Sexe (M/F)
 
+D3b
+D3c
+
+Khin Saw Hnin*
+Naing Lin Oo*
+
+F
+M
+
+D3d
+D5a
+
+Hnin Yee Mon*
+Hla Min*
+
 D6a
 
-Ko Ko
-
-M
+Ko Ko*
 
 D6b
 D7a
 
-Sao Nwan Khun Sum
+Sao Nwan Khun Sum*
 Thein Htaik alias Hteik
-alias Htike
+alias Htike*
 
 D8a
 
-Thein Htay
+Thein Htay*
 
 D8b
 D9a
 
-Myint Myint Khine
-Soe Maung
+Myint Myint Khine*
+Soe Maung*
 
 D9b
 D10a
 
-Nang Phyu Phyu Aye
-Aye Myint
+Nang Phyu Phyu Aye*
+Aye Myint*
 
 D11a
 
-Soe Thein
+Soe Thein*
 
 D11b
 
 Khin Aye Kyin alias
-Aye Aye
-Yimon Aye
-Aye Chan
-Thida Aye
-Aung Min
+Aye Aye*
+Yimon Aye*
+Aye Chan*
+Thida Aye*
+Aung Min*
 
+Epouse de Tin Aung Myint Oo
+Capitaine; Fils de Tin Aung Myint
+Oo
+Epouse du capitaine Naing Lin Oo
+Gén de division; Ministre de la
+défense. Ancien Chef du Bureau des
+opérations spéciales 3. Ancien commandant de la région sud (division
+de Bago), d.d.n. 26.1.1958
 GCA; Ministre de l’intérieur. Ancien
 Chef du Bureau des opérations
-spéciales 3 (Pegu, Irrawaddy, Arakan), l.d.n. Mandalay, d.d.n.
+spéciales 3 (Pegu, Irrawaddy,
+Arakan), l.d.n. Mandalay, d.d.n.
 10.3.1956
 Epouse du GCA Ko Ko
 Ministre des mines. Ancien inspecteur général militaire, d.d.n.
@@ -1280,31 +1288,17 @@ D11c
 D11d
 D11e
 D14a
-D14b
-D14c
-D14d
-D15a
-
-D15b
 
 Fille de Soe Thein, d.d.n. 12.7.1980
 Fils de Soe Thein, d.d.n. 23.9.1973
 Fille de Soe Thein, d.d.n. 23.3.1979
 Ministre des transports ferroviaires,
 l.d.n. Yangon, d.d.n. 20.11.1949
-Wai Wai Thar alias Wai Epouse de Aung Min
-Wai Tha
-Aye Min Aung
-Fille de Aung Min
-Htoo Char Aung
-Fils de Aung Min
-Khin Yi
-Ministre de l’immigration et de la
-population Ancien directeur général
-de la police du Myanmar, d.d.n.
-29.12.1952, l.d.n. Myaung Mya
-Khin May Soe
-Epouse de Khin Yi
+
+F
+M
+
+M
 
 F
 M
@@ -1323,12 +1317,7 @@ F
 M
 F
 M
-F
-F
-M
-M
 
-F
 15
 
 946.231.157.5
@@ -1347,62 +1336,83 @@ Informations d’identification
 
 Sexe (M/F)
 
+D14b
+
+Epouse de Aung Min
+
+F
+
+D14c
+D14d
+D15a
+
+Wai Wai Thar alias Wai
+Wai Tha*
+Aye Min Aung*
+Htoo Char Aung*
+Khin Yi*
+
+F
+M
+M
+
+D15b
 D16a
 
-Myint Hlaing
-
-M
+Khin May Soe*
+Myint Hlaing*
 
 D17a
 
-Myint Maung
+Myint Maung*
 
 D17b
 D17c
 D17d
 D18a
 
-Aung Kyaw Soe
-Su Su Sandi
-Zin Myint Maung
-Khin Maung Myint
+Aung Kyaw Soe*
+Su Su Sandi*
+Zin Myint Maung*
+Khin Maung Myint*
 
 D18b
 D19a
 
-Win Win Nu
-Tin Naing Thein
+Win Win Nu*
+Tin Naing Thein*
 
 D19b
 D20a
 
-Aye Aye
-Kyaw Swa Khaing
+Aye Aye*
+Kyaw Swa Khaing*
 
 D20b
 D21a
 
-Khin Phyu Mar
-Than Htay
+Khin Phyu Mar*
+Than Htay*
 
 D21b
 D23a
 
-Soe Wut Yi
-Zaw Min
+Soe Wut Yi*
+Zaw Min*
 
 D23b
 D24a
-D25a
 
-Khin Mi Mi
-Khin Maung Soe
-Hla Tun
+Khin Mi Mi*
+Khin Maung Soe*
 
-D25b
-
-Khin Than Win
-
+Fille de Aung Min
+Fils de Aung Min
+Ministre de l’immigration et de la
+population Ancien directeur général
+de la police du Myanmar, d.d.n.
+29.12.1952, l.d.n. Myaung Mya
+Epouse de Khin Yi
 Ministre de l’agriculture et de
 l’irrigation. Ancien chef d’étatmajor (défense aérienne), l.d.n.
 Mogok, d.d.n. 13.8.1953
@@ -1423,20 +1433,18 @@ Epouse de Tin Naing Thein
 Ministre de l’industrie 1. Ancien
 ministre adjoint de l’industrie 2
 Epouse de Kyaw Swa Khaing
-Ministre de l’energie. Ancien ministre adjoint de l’energie, l.d.n.
-Myanaung, d.d.n. 12.11.1954
+Ministre de l’energie. Ancien ministre adjoint de l’energie, l.d.n. Myanaung, d.d.n. 12.11.1954
 Epouse de Than Htay
 Ministre de l’énergie électrique 1,
 d.d.n. 30.10.1951, l.d.n. Bago
 Epouse de Zaw Min
 Ministre de l’énergie électrique (2)
-Ministre des finances et recettes
-fiscales. Ancien ministre des finances et des recettes fiscales, d.d.n.
-11.7.1951, l.d.n. Yangon
-Epouse de Hla Tun
 
 16
 
+F
+M
+
 M
 M
 F
@@ -1455,9 +1463,6 @@ F
 M
 F
 M
-M
-
-F
 
 946.231.157.5
 
@@ -1473,57 +1478,37 @@ Nom
 Informations d’identification
 (y compris ministère)
 
+Sexe (M/F)
+
+D25a
+
+Hla Tun*
+
+M
+
+D25b
 D26a
 
-Thein Nyunt
+Khin Than Win*
+Thein Nyunt*
 
 D27a
 
 Kyin Khaing alias Kyin
-Khine
+Khine*
 (Wunna Kyaw Htin)
-Win Myint
+Win Myint*
 
-Bureau du président. Ancien ministre M
+Ministre des finances et recettes
+fiscales. Ancien ministre des finances et des recettes fiscales, d.d.n.
+11.7.1951, l.d.n. Yangon
+Epouse de Hla Tun
+Bureau du président. Ancien ministre
 de la promotion des zones frontalières, des ethnies nationales et des
 questions de développement et maire
 de Nay Pyi Taw, l.d.n. Maubin,
 d.d.n. 8.10.1948
 Epouse de Thein Nyunt
-F
-
-D28a
-
-D30a
-
-Kyaw Hsan
-
-D31b
-
-Kyi Kyi Win
-
-D32a
-D33a
-
-Win Tun
-Aung Kyi
-
-D33b
-D34a
-
-Thet Thet Swe
-Ohn Myint
-
-D34b
-D35a
-
-Nu Nu Swe
-Thein Tun alias Thein
-Htun
-Nyan Htun Aung
-
-D36a
-
 Ministre du commerce. Président de
 la Fédération des chambres du commerce et de l’industrie de l’Union du
 Myanmar (UMFCCI), propriétaire
@@ -1549,14 +1534,35 @@ Epouse de Aung Kyi
 Ministre des coopératives. Ancien
 Chef du Bureau des opérations
 spéciales 6.
-Epouse de Ohn Myint
-Ministre des communications, des
-postes et des télégraphes
-Ministre des transports
-
-Sexe (M/F)
 
 M
+
+D28a
+
+D30a
+
+Kyaw Hsan*
+
+D31b
+
+Kyi Kyi Win*
+
+D32a
+D33a
+
+Win Tun*
+Aung Kyi*
+
+D33b
+D34a
+
+Thet Thet Swe*
+Ohn Myint*
+
+F
+M
+
+F
 
 M
 
@@ -1566,17 +1572,41 @@ M
 M
 
 F
-M
-
-F
-M
 M
 
 17
 
 946.231.157.5
 
+Numéro
+de
+référence
+de l’UE
+
+Nom
+
 Commerce extérieur
+
+Informations d’identification
+(y compris ministère)
+
+Sexe (M/F)
+
+D34b
+D35a
+
+Nu Nu Swe*
+Epouse de Ohn Myint
+F
+Thein Tun alias Thein
+Ministre des communications, des
+M
+Htun*
+postes et des télégraphes
+D36a Nyan Htun Aung*
+Ministre des transports
+M
+* L’interdiction d’entrée et de transit prévue à l’art. 5 al. 1, ne s’applique pas.
 
 E. Ministres adjoints
 Numéro
@@ -1593,73 +1623,53 @@ Sexe (M/F)
 
 E1a
 
-Kyaw Nyunt
+Kyaw Nyunt*
 
 M
 
 E2a
 E3a
 
-Aung Thaw
-Zaw Win
+Aung Thaw*
+Zaw Win*
 
 E4a
 
-Maung Myint
+Maung Myint*
 
 E4b
 
-Khin Mya Win
+Khin Mya Win*
 
 E9a
 
-Win Than
+Win Than*
 
 E14a
 
-Tint Lwin
+Tint Lwin*
 
 E15a
 
-Phone Swe
+Phone Swe*
 
 E15b
 
-San San Wai
+San San Wai*
 
 E16a
 E17a
 
-Than Tun
-Myint Thein
+Than Tun*
+Myint Thein*
 
 E18a
 
-Win Shein
+Win Shein*
 
 E19a
 
-Htay Aung
-
-E20a
-E22a
-
-Thein Aung
-Thaung Lwin
-
-E23a
-
-Thant Shin
-
-E27a
-E34a
-
-Aye Kyu
-Kyaw Kyaw Win
-
-E35a
-
-Aye Myint Kyu
+Htay Aung*
 
 Gén. de division; Vice-ministre de la
 défense
@@ -1687,14 +1697,6 @@ commandant, Quartier général de la
 formation navale
 Vice-ministre de l’hôtellerie et du
 tourisme
-Vice-ministre de l’industrie 1
-Thura; Vice-ministre des transports
-ferroviaires
-Vice-ministre des transports ferroviaires
-Vice-ministre de l’éducation
-Vice-ministre de l’immigration et de
-la population
-Vice-ministre des sports
 
 18
 
@@ -1713,12 +1715,6 @@ M
 M
 
 M
-M
-M
-M
-M
-M
-M
 
 946.231.157.5
 
@@ -1731,40 +1727,50 @@ de l’UE
 
 Nom
 
+E20a
+E22a
+
+Thein Aung*
+Thaung Lwin*
+
 Informations d’identification
 (y compris ministère)
 
 Sexe (M/F)
 
-E36a
-
-Han Sein
-
+Vice-ministre de l’industrie 1
 M
-
-E37a
-
-Chan Maung
-
-E38a
-
-Khin Maung Aye
-
-E39a
-
-Kyaw Zan Myint
-
+Thura; Vice-ministre des transports
+M
+ferroviaires
+E23a Thant Shin*
+Vice-ministre des transports ferroM
+viaires
+E27a Aye Kyu*
+Vice-ministre de l’éducation
+M
+E34a Kyaw Kyaw Win*
+Vice-ministre de l’immigration et de M
+la population
+E35a Aye Myint Kyu*
+Vice-ministre des sports
+M
+E36a Han Sein*
 Vice-ministre du développement
+M
 industriel du Myanmar
+E37a Chan Maung*
 Vice-ministre du développement
+M
 industriel du Myanmar
+E38a Khin Maung Aye*
 Vice-ministre de l’élevage et des
+M
 pêches
+E39a Kyaw Zan Myint*
 Vice-ministre de l’intérieur
-
 M
-M
-M
+* L’interdiction d’entrée et de transit prévue à l’art. 5 al. 1, ne s’applique pas.
 
 F. Premiers ministres des états/régions
 Numéro
@@ -1776,6 +1782,8 @@ Nom
 
 Informations d’identification
 (y compris fonction)
+
+Sexe (M/F)
 
 F1a
 
@@ -1798,52 +1806,19 @@ Epouse de Thar Aye
 F
 
 F2b
-F2c
-F2d
-F3a
 
 Khin Pyone Win
-Kyi Tha Khin Zaw
-Su Khin Zaw
-Myint Swe
-
-F3b
-F4a
-
-Khin Thet Htay
-Zaw Min
 
 Fils de Thar Aye
-Premier ministre (Chief Minister) de
+M
+Premier ministre (Chief Minister) de M
 la région de Tanintharyi. Ancien
 responsable du Bureau des opérations spéciales 4 (Karen, Mon, Tenas
 serim), précédemment responsable
 du Bureau des opérations spéciales 6
 depuis juin 2008
 Epouse de Khin Zaw
-Fils de Khin Zaw
-Fille de Khin Zaw
-Ancien responsable du Bureau des
-opérations spéciales 5 (Rangoon/Yangon). Premier ministre
-(Chief Minister) de la région de
-Yangon
-Epouse de Myint Swe
-Brig-Gen; Premier ministre (Chief
-Minister) de l’État de Karen
-
-Sexe (M/F)
-
-M
-M
-
 F
-M
-F
-M
-
-F
-M
-
 19
 
 946.231.157.5
@@ -1862,8 +1837,32 @@ Informations d’identification
 
 Sexe (M/F)
 
+F2c
+F2d
+F3a
+
+Kyi Tha Khin Zaw
+Su Khin Zaw
+Myint Swe
+
+M
+F
+M
+
+F3b
+F4a
+
+Khin Thet Htay
+Zaw Min
+
 F4b
 F5a
+F5b
+
+Nyunt Nyunt Wai
+Hone Ngaing alias Hon
+Ngai
+Wah Wah
 
 F6a
 
@@ -1896,22 +1895,18 @@ Min Thet Oo
 Ye Myint
 
 F9b
-F11a
-F12a
 
 Myat Ngwe
-Khin Maung Oo alias
-Bu Reh
-Hla Maung Tin
 
-F13a
-
-Sao Aung Myat
-
-F14a
-
-Phone Maw Shwe
-
+Fils de Khin Zaw
+Fille de Khin Zaw
+Ancien responsable du Bureau des
+opérations spéciales 5 (Rangoon/Yangon). Premier ministre
+(Chief Minister) de la région de
+Yangon
+Epouse de Myint Swe
+Brig-Gen; Premier ministre (Chief
+Minister) de l’État de Karen
 Epouse du Colonel Zaw Min
 Premier ministre (Chief Minister) de
 l’État de Chin
@@ -1940,6 +1935,55 @@ Premier ministre (Chief Minister) de
 la région de Mandalay. Ancien chef
 de la sécurité des affaires militaires
 Epouse de Ye Myint
+
+20
+
+F
+M
+F
+M
+F
+M
+
+F
+M
+
+F
+M
+
+F
+M
+M
+M
+
+F
+
+946.231.157.5
+
+Mesures à l'encontre du Myanmar
+
+Numéro
+de
+référence
+de l’UE
+
+Nom
+
+Informations d’identification
+(y compris fonction)
+
+Sexe (M/F)
+
+F11a
+
+F13a
+
+Sao Aung Myat
+
+F14a
+
+Phone Maw Shwe
+
 Premier ministre (Chief Minister) de
 l’État de Kayah
 Premier ministre (Chief Minister) de
@@ -1949,41 +1993,17 @@ l’État de Chan
 Premier ministre (Chief Minister) de
 la région de Magway
 
-F
 M
 
-F5b
+F12a
 
-Nyunt Nyunt Wai
-Hone Ngaing alias Hon
-Ngai
-Wah Wah
+Khin Maung Oo alias
+Bu Reh
+Hla Maung Tin
 
-20
-
-F
-M
-
-F
-M
-
-F
-M
-
-F
 M
 M
 M
-
-F
-M
-M
-M
-M
-
-946.231.157.5
-
-Mesures à l'encontre du Myanmar
 
 G. Hauts responsables militaires
 Numéro
@@ -2039,18 +2059,6 @@ G8a
 
 Hla Myint Shwe
 
-G9a
-
-Mya Win
-
-G10a
-
-Nay Lin
-
-G11a
-
-Tun Tun Oo
-
 GCA; Ancien Chef du Bureau des
 opérations spéciales 2. Commandant
 en chef.
@@ -2075,16 +2083,6 @@ Gén. de division; Assistant personnel
 du président du SPDC
 Gén. de brigade; Commandant,
 Collège national de la défense
-Gén. de division; Commandant,
-Collège national de la défense.
-Directeur de l’artillerie et des blindés, membre du Conseil de
-l’UMEHL
-Gén. de division; Directeur des
-relations publiques et de la guerre
-psychologique
-Gén. de brigade; Directeur des
-relations publiques et de la guerre
-psychologique
 
 F
 M
@@ -2097,11 +2095,6 @@ F
 M
 F
 M
-M
-M
-
-M
-
 M
 
 21
@@ -2122,11 +2115,23 @@ Informations d’identification
 
 Sexe (M/F)
 
+G9a
+
+Mya Win
+
+M
+
+G10a
+
+Nay Lin
+
+G11a
+
+Tun Tun Oo
+
 G12a
 
 Thein Tun
-
-M
 
 G13a
 
@@ -2161,28 +2166,21 @@ Khin Myint Wai
 Aung Thein
 
 G18b
-G19a
 
 Htwe Yi alias Htwe
 Htwe Yi
 Than Maung
 
-G20a
-
-Win Myint
-
-G21a
-
-Sein Win
-
-G22a
-
-Than Sein
-
-G22b
-
-Rosy Mya Than
-
+Gén. de division; Commandant,
+Collège national de la défense.
+Directeur de l’artillerie et des blindés, membre du Conseil de
+l’UMEHL
+Gén. de division; Directeur des
+relations publiques et de la guerre
+psychologique
+Gén. de brigade; Directeur des
+relations publiques et de la guerre
+psychologique
 Général de division; Directeur des
 transmissions; membre du Comité de
 gestion convoquant la convention
@@ -2205,22 +2203,21 @@ réinstallation
 Epouse du Général de division Aung
 Thein
 Gén. de brigade; Commandant
-adjoint, Collège national de la défense
-Général de brigade; Recteur, Académie techn. des services de la
-défense (DSTA)
-Gén. de division; Chef d’état-major
-(défense aérienne)
-Gén. de brigade; Commandant,
-Hôpital des services de la défense,
-Mingaladon, d.d.n. 1.2.1946, l.d.n.
-Bago
-Epouse du Gén. de brigade Than
-Sein
+adjoint, Collège national de la
+défense
+
+G19a
 
 22
 
 M
 
+M
+
+M
+
+M
+
 F
 M
 M
@@ -2232,13 +2229,6 @@ F
 M
 F
 M
-
-M
-
-M
-M
-
-F
 
 946.231.157.5
 
@@ -2256,11 +2246,27 @@ Informations d’identification
 
 Sexe (M/F)
 
+G20a
+
+Win Myint
+
+M
+
+G21a
+
+Sein Win
+
+G22a
+
+Than Sein
+
+G22b
+
+Rosy Mya Than
+
 G23a
 
 Win Than
-
-M
 
 G24a
 
@@ -2300,26 +2306,17 @@ G31a
 
 Tin Soe
 
-G32a
-
-Than Aung
-
-G33a
-
-Ngwe Thein
-
-G34a
-
-Thant Shin
-
-G35a
-
-Tha Aye
-
-G36a
-
-Myat Thu
-
+Général de brigade; Recteur,
+Académie techn. des services de la
+défense (DSTA)
+Gén. de division; Chef d’état-major
+(défense aérienne)
+Gén. de brigade; Commandant,
+Hôpital des services de la défense,
+Mingaladon, d.d.n. 1.2.1946, l.d.n.
+Bago
+Epouse du Gén. de brigade Than
+Sein
 Gén. de brigade; Directeur exécutif
 de l’Union of Myanmar Economic
 Holdings, ancien directeur des achats
@@ -2348,8 +2345,115 @@ l’artillerie, ministère de la défense
 Gén. de division; Directeur des
 véhicules blindés, ministère de la
 défense
-Gén. de division; Directeur, ministère de la défense, Direction du
-personnel médical
+
+M
+M
+
+F
+M
+
+M
+
+M
+M
+
+M
+
+M
+
+M
+
+F
+F
+M
+M
+M
+
+23
+
+946.231.157.5
+
+Commerce extérieur
+
+Numéro
+de
+référence
+de l’UE
+
+Nom
+
+Informations d’identification
+(y compris fonction)
+
+Sexe (M/F)
+
+G32a
+
+Than Aung
+
+M
+
+G33a
+
+Ngwe Thein
+
+G34a
+
+Thant Shin
+
+G35a
+
+Tha Aye
+
+G36a
+
+Myat Thu
+
+G37a
+
+Nay Myo
+
+G38a
+
+Tin Hsan
+
+G39a
+
+Khin Maung Htun
+
+G40a
+
+Tint Wai
+
+G41a
+
+San Nyunt
+
+G42a
+
+Win Hsan
+
+G43a
+
+Mya Thaung
+
+G44a
+
+Aung San Win
+
+G45a
+
+Khin Aung Myint
+
+G46a
+
+Hla Htay Win
+
+G46b
+
+Mar Mar Wai
+
+Gén. de division; Directeur, ministère de la défense, Direction du personnel médical
 Gén. de division; Ministère de la
 défense
 Col; Directeur général du Cabinet du
@@ -2359,34 +2463,60 @@ défense
 Colonel; Commandant de la région
 militaire de Rangoon 1 (Rangoon
 nord)
+Colonel; Commandant de la région
+militaire 2 (Rangoon est)
+Colonel; Commandant de la région
+militaire 3 (Rangoon ouest)
+Colonel; Commandant de la région
+militaire 4 (Rangoon sud)
+Colonel; Commandant du contrôle
+des opérations Commandement no 4
+(Mawbi)
+Commandant de l’unité de soutien
+militaire no 2 des affaires de sécurité
+militaire
+Gén. de division; Directeur des
+achats
+Major; Commandant du bataillon
+Lon Htein, base 5, Mawbi
+Major; Commandant du bataillon
+Lon Htein, base 7, Circonscription
+de Thanlyin
+Gén. de division; Ancien chef d’étatmajor (forces aériennes)
+Gén. de division; Commandant de
+l’entraînement des forces armées,
+depuis le 23.6.2008. Propriétaire de
+«Htay Co.» (exploitation forestière et
+transformation du bois).
+Epouse du Général de division Hla
+Htay Win
 
+24
+
+M
+M
+M
 M
 
 M
 M
-
+M
 M
 
 M
 
+M
+M
+M
+
+M
 M
 
 F
-F
-M
-M
-M
-
-M
-
-M
-M
-M
-M
-
-23
 
 946.231.157.5
+
+Mesures à l'encontre du Myanmar
 
 Numéro
 de
@@ -2395,75 +2525,8 @@ de l’UE
 
 Nom
 
-G37a
-
-Nay Myo
-
-G38a
-G39a
-G40a
-
-G41a
-
-G42a
-G43a
-G44a
-
-G45a
-G46a
-
-G46b
 G46c
-G46d
-G47a
 
-G47b
-G48a
-
-24
-
-Commerce extérieur
-
-Informations d’identification
-(y compris fonction)
-
-Colonel; Commandant de la région
-militaire 2 (Rangoon est)
-Tin Hsan
-Colonel; Commandant de la région
-militaire 3 (Rangoon ouest)
-Khin Maung Htun
-Colonel; Commandant de la région
-militaire 4 (Rangoon sud)
-Tint Wai
-Colonel; Commandant du contrôle
-des opérations Commandement no 4
-(Mawbi)
-San Nyunt
-Commandant de l’unité de soutien
-militaire no 2 des affaires de sécurité
-militaire
-Win Hsan
-Gén. de division; Directeur des
-achats
-Mya Thaung
-Major; Commandant du bataillon
-Lon Htein, base 5, Mawbi
-Aung San Win
-Major; Commandant du bataillon
-Lon Htein, base 7, Circonscription
-de Thanlyin
-Khin Aung Myint
-Gén. de division; Ancien chef d’étatmajor (forces aériennes)
-Hla Htay Win
-Gén. de division; Commandant de
-l’entraînement des forces armées,
-depuis le 23.6.2008. Propriétaire de
-Htay Co. (exploitation forestière et
-transformation du bois).
-Mar Mar Wai
-Epouse du Général de division Hla
-Htay Win
 Kyaw Thiha alias Kyaw Fils du GCA Ohn Myint
 Thura
 Nwe Ei Ei Zin
@@ -2480,74 +2543,34 @@ Ya Pye, Ya Pyrit, Yar
 Commandant régional de l’est
 Pye et Yar Pyrit
 (État de Chan Sud)
-
-Sexe (M/F)
-
-M
-M
-M
-M
-
-M
-
-M
-M
-M
-
-M
-M
-
-F
-M
-F
-M
-
-F
-M
-
-946.231.157.5
-
-Mesures à l'encontre du Myanmar
-
-Numéro
-de
-référence
-de l’UE
-
-Nom
-
-Informations d’identification
-(y compris fonction)
-
-Sexe (M/F)
-
-G48b
-
 Thinzar Win Sein
-
-F
-
-G49a
-
-Thaung Aye
-
-G49b
-G50a
-
-Thin Myo Myo Aung
-Kyaw Phyo
-
 Epouse du GCA Yar Pyae alias Ya
 Pyae, Ya Pye, Ya Pyrit, Yar
 Pye et Yar Pyrit
+Thaung Aye
 GCA; Inspecteur général des services de la défense. Ancien Commandant régional de l’ouest (État de
 Rakhine)
+Thin Myo Myo Aung
 Epouse du GCA Thaung Aye
+Kyaw Phyo
 GCA; Chef de l’inspection des
 services de la défense et contrôleur
 général. Ancien Commandant de la
 région du Triangle (État de Chan
 Est)
+
+G46d
+G47a
+
+G47b
+G48a
+
+G48b
+
+G49a
+
+G49b
+G50a
 
 Forces navales
 G51a Nyan Tun
@@ -2564,10 +2587,11 @@ Myint Lwin
 Forces aériennes
 G54a Myat Hein
 G54b
-G55a
 
 Htwe Htwe Nyunt
-Khin Maung Tin
+
+Informations d’identification
+(y compris fonction)
 
 Vice-amiral; Commandant en chef
 (marine)
@@ -2580,25 +2604,17 @@ région navale de l’Irrawady
 GCA; Commandant en chef (Armée
 de l’air)
 Epouse du GCA Myat Hein
-Gén. de brigade; Commandant de
-l’Ecole de formation aérienne de
-Chande, Meiktila
 
-Divisions d’infanterie légère (LID)
-G56a Kyaw Htoo Lwin
-Gén. de brigade; 33e LID, Sagaing
-G57a Taut Tun
-Gén. de brigade; 44e LID
-G58a Aye Khin
-Gén. de brigade; 55e LID, Lalaw
-G59a San Myint
-Gén. de brigade; 66e LID, Pyi
-G60a Aung Kyaw Hla
-Gén. de brigade; 88e LID, Magwe
-G61a Tin Oo Lwin
-Gén. de brigade; 99e LID, Meiktila
-G62a Sein Win
-Gén. de brigade; 101e LID, Pakokku
+Sexe (M/F)
+
+M
+F
+M
+
+F
+M
+
+F
 
 M
 
@@ -2613,15 +2629,6 @@ M
 
 M
 F
-M
-
-M
-M
-M
-M
-M
-M
-M
 
 25
 
@@ -2641,134 +2648,94 @@ Informations d’identification
 
 Sexe (M/F)
 
-G63a
-G64a
-G65a
-G66a
-G67a
-G68a
+G55a
 
-Than Han
-Htwe Hla
-Han Nyunt
-Ohn Myint
-Hla Phyo
-Myat Thu
+Khin Maung Tin
+
+Gén. de brigade; Commandant de
+l’Ecole de formation aérienne de
+Chande, Meiktila
 
 M
-M
-M
-M
-M
-M
 
-G69a
-
-Htein Lin
-
-G70a
-
-Tun Hla Aung
-
-G71a
-G72a
-G72b
-G73a
-
-Aung Tun
-Thein Han
-Hnin Wutyi Aung
-Mya Win
-
-G74a
-
-Win Te
-
-G75a
-
-Soe Htway
-
-G76a
-
-Tun Aye
-
-G77a
-
-Nyan Myint Kyaw
-
+Divisions d’infanterie légère (LID)
+G56a Kyaw Htoo Lwin
+Gén. de brigade; 33e LID, Sagaing
+G57a Taut Tun
+Gén. de brigade; 44e LID
+G58a Aye Khin
+Gén. de brigade; 55e LID, Lalaw
+G59a San Myint
+Gén. de brigade; 66e LID, Pyi
+G60a Aung Kyaw Hla
+Gén. de brigade; 88e LID, Magwe
+G61a Tin Oo Lwin
+Gén. de brigade; 99e LID, Meiktila
+G62a Sein Win
+Gén. de brigade; 101e LID, Pakokku
+G63a Than Han
 Colonel; 66e LID
+G64a Htwe Hla
 Lieutenant-colonel; 66e LID
+G65a Han Nyunt
 Lieutenant-colonel; 66e LID
+G66a Ohn Myint
 Colonel; 77e LID
+G67a Hla Phyo
 Commandant; 77e LID
+G68a Myat Thu
 Colonel; Commandement tactique
 11e LID
+G69a Htein Lin
 Colonel; Commandement tactique
 11e LID
+G70a Tun Hla Aung
 Lieutenant-colonel; Commandement
 tactique 11e LID
+G71a Aung Tun
 Colonel; 66e Brigade
+G72a Thein Han
 Capitaine; 66e Brigade
+G72b Hnin Wutyi Aung
 Epouse du capitaine Thein Han
+G73a Mya Win
 Lieutenant-colonel; Commandement
 tactique 77e LID
+G74a Win Te
 Colonel; Commandement tactique
 77e LID
+G75a Soe Htway
 Colonel; Commandement tactique
 77e LID
+G76a Tun Aye
 Lieutenant-colonel; Commandant du
 702e bataillon d’infanterie légère
+G77a Nyan Myint Kyaw
 Commandant du 281e bataillon
 d’infanterie (Commune de
 Mongyang, est de l’État de Chan)
-Poste de Taikkyi
-Poste de Khamaukgyi
-MR sud, Commandant du poste de
-Toungoo
-MOC – 3, poste de Mogaung
-MOC – 7, poste de Pekon
-MOC – 5, poste de Taungup
-MOC – 9, poste de Kyauktaw
-MOC – 17, poste de Mong Pan
-MOC – 21, poste de Bhamo
-
-M
-M
-M
-
-Autres généraux de brigade
-G78a Htein Win
-G79a Khin Zaw Win
-G80a Kyaw Aung
-G81a
-G82a
-G83a
-G84a
-G85a
-G86a
 
 26
 
-Myint Hein
-Myo Lwin
-Myint Soe
-Myint Aye
-Nyunt Hlaing
-Soe Nwe
-
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
+M
 M
 M
 M
 M
 F
 M
-M
-M
-M
-M
-
-M
-F
 M
 M
 M
@@ -2785,16 +2752,25 @@ de l’UE
 
 Nom
 
-Informations d’identification
-(y compris fonction)
-
-Sexe (M/F)
-
+Autres généraux de brigade
+G78a Htein Win
+G79a Khin Zaw Win
+G80a Kyaw Aung
+G81a
+G82a
+G83a
+G84a
+G85a
+G86a
 G87a
 
+Myint Hein
+Myo Lwin
+Myint Soe
+Myint Aye
+Nyunt Hlaing
+Soe Nwe
 Than Tun
-
-M
 
 G88a
 G89a
@@ -2832,10 +2808,21 @@ G97a
 
 Myo Myint Thein
 
-G98a
+Informations d’identification
+(y compris fonction)
 
-Sein Myint
+Sexe (M/F)
 
+Poste de Taikkyi
+Poste de Khamaukgyi
+MR sud, Commandant du poste de
+Toungoo
+MOC – 3, poste de Mogaung
+MOC – 7, poste de Pekon
+MOC – 5, poste de Taungup
+MOC – 9, poste de Kyauktaw
+MOC – 17, poste de Mong Pan
+MOC – 21, poste de Bhamo
 Commandant du poste de Kyaukpadaung
 Commandant du poste d’Aungban
 MOC – 13, poste de Bokpyin
@@ -2860,8 +2847,57 @@ nouvelle fonction: directeur des
 industries de défense
 Commandant, Hôpital des services
 de la défense de Pyin Oo Lwin
+
+M
+M
+M
+M
+F
+M
+M
+M
+M
+M
+M
+M
+F
+M
+M
+M
+
+F
+M
+M
+M
+
+M
+
+27
+
+946.231.157.5
+
+Commerce extérieur
+
+Numéro
+de
+référence
+de l’UE
+
+Nom
+
+Informations d’identification
+(y compris fonction)
+
+Sexe (M/F)
+
+G98a
+
+Sein Myint
+
 Ancien Président du Conseil pour la
 paix et le développement de la division de Bago (Pegu)
+
+F
 
 Bureaux des opérations spéciales
 G99a Myint Soe
@@ -2872,67 +2908,30 @@ G100a Aung Than Htut
 GCA; Responsable du Bureau des
 opérations spéciales 2. Ancien commandant régional du nord-est (État
 de Chan (nord))
-
-M
-M
-F
-M
-M
-M
-
-F
-M
-M
-M
-
-M
-F
-
-M
-
-M
-
-27
-
-946.231.157.5
-
-Numéro
-de
-référence
-de l’UE
-
-Nom
-
 G100b Cherry
-G101a Thet Naing Win
-
-G102a Tin Ngwe
-
-G102b Khin Thida
-G103a Soe Win
-
-G103b Than Than Nwe
-
-Commerce extérieur
-
-Informations d’identification
-(y compris fonction)
-
-Sexe (M/F)
-
 Epouse du GCA Aung Than Htut
+G101a Thet Naing Win
 GCA; Responsable du Bureau des
 opérations spéciales 4. Ancien commandant régional du sud-est (État de
 Mon)
+G102a Tin Ngwe
 GCA; Responsable du Bureau des
 opérations spéciales 5. Ancien commandant régional Centre (Division
 de Mandalay)
+G102b Khin Thida
 Epouse du Gén. de division Tin
 Ngwe
+G103a Soe Win
 GCA; Responsable du Bureau des
-opérations spéciales 6. Ancien commandant régional Nord (État de
+opérations spéciales 6. Ancien
+commandant régional Nord (État de
 Kachin)
+G103b Than Than Nwe
 Epouse du GCA Soe Win
+
+M
+
+M
 
 F
 M
@@ -2962,51 +2961,14 @@ H1a
 Kyaw Kyaw
 Tun
 
-M
-
-H1b
-
-Khin May Latt
-
-H2a
-
-Zaw Win
-
-H2b
-H3a
-
-Nwe Ni San
-Aung Saw Win
-
-H4a
-
-Khin Maung Si
-
 Gén. de brigade; Directeur général
 de la police de Myanmar. Ancien
 commandant régional adjoint de
 Rangoon (Yangon)
-Epouse du Gén. de brigade Kyaw
-Kyaw Tun
-Directeur général du département
-des prisons (ministère de l’intérieur)
-depuis août 2004, précédemment DG
-adjoint de la police de Myanmar, et
-ancien général de brigade. Ancien
-militaire.
-Epouse de Zaw Win
-Directeur général, Bureau des enquêtes spéciales
-Gén. de brigade de police; Chef
-d’état-major de la police
+
+M
 
 28
-
-F
-M
-
-F
-M
-M
 
 946.231.157.5
 
@@ -3024,11 +2986,29 @@ Informations d’identification
 
 Sexe (M/F)
 
+H1b
+
+Khin May Latt
+
+F
+
+H2a
+
+Zaw Win
+
+H2b
+H3a
+
+Nwe Ni San
+Aung Saw Win
+
+H4a
+
+Khin Maung Si
+
 H5a
 
 Tin Thaw
-
-M
 
 H6a
 
@@ -3042,6 +3022,19 @@ H8a
 
 Zaw Min Aung
 
+Epouse du Gén. de brigade Kyaw
+Kyaw Tun
+Directeur général du département
+des prisons (ministère de l’intérieur)
+depuis août 2004, précédemment DG
+adjoint de la police de Myanmar, et
+ancien général de brigade. Ancien
+militaire.
+Epouse de Zaw Win
+Directeur général, Bureau des
+enquêtes spéciales
+Gén. de brigade de police; Chef
+d’état-major de la police
 Lieutenant-colonel; Commandant de
 l’Institut technique gouvernemental
 Chef de l’équipe chargée des interrogatoires relevant des affaires de
@@ -3050,6 +3043,12 @@ Directeur des centres de détention de
 Rangoon
 Police Lt. Colonel; Section spéciale
 
+M
+
+F
+M
+M
+M
 M
 
 M
@@ -3075,16 +3074,48 @@ I1a
 Aung Thein Lin alias
 Aung Thein Lynn
 
-M
-
 I1b
 I1c
-I2a
 
 Khin San Nwe
 Thidar Myo
+
+Ancien maire de Yangon et président M
+du comité de développement de la
+ville de Yangon (Secrétaire). Ancien
+membre du Comité exécutif central
+de l’USDA et ancien membre du
+Parti de la solidarité et du développement de l’Union (USDP). Membre
+du parlement. d.d.n. 1952
+Epouse de Aung Thein Lin
+F
+Fille de Aung Thein Lin
+F
+
+29
+
+946.231.157.5
+
+Commerce extérieur
+
+Numéro
+de
+référence
+de l’UE
+
+Nom
+
+Informations d’identification
+(y compris fonction)
+
+Sexe (M/F)
+
+I2a
+
 Maung Par alias Maung
 Pa
+
+M
 
 I2b
 I2c
@@ -3106,62 +3137,9 @@ I6a
 
 Soe Nyunt
 
-Ancien maire de Yangon et président
-du comité de développement de la
-ville de Yangon (Secrétaire). Ancien
-membre du Comité exécutif central
-de l’USDA et ancien membre du
-Parti de la solidarité et du développement de l’Union (USDP). Membre
-du parlement. d.d.n. 1952
-Epouse de Aung Thein Lin
-Fille de Aung Thein Lin
-Colonel; Vice-maire de la ville de
-Yangon. Développement I. Ancien
-membre du Comité exécutif central I
-Epouse du Colonel Maung Par
-Fils du Colonel Maung Par
-Ancien membre du Comité exécutif
-central
-Ancien membre du comité exécutif
-de la ville de Rangoon
-Ancien membre du comité exécutif
-de la ville de Rangoon
-Ancien officier d’état-major, Division de Yangon est
-
-F
-F
-M
-
-F
-M
-M
-M
-M
-M
-
-29
-
-946.231.157.5
-
-Commerce extérieur
-
-Numéro
-de
-référence
-de l’UE
-
-Nom
-
-Informations d’identification
-(y compris fonction)
-
-Sexe (M/F)
-
 I7a
 
 Chit Ko Ko
-
-M
 
 I8a
 
@@ -3187,38 +3165,86 @@ I13a
 
 Win Hlaing
 
-I14a
-
-San San Kyaw
-
-I15a
-
-Myint Hlaing
-
+Colonel; Vice-maire de la ville de
+Yangon. Développement I. Ancien
+membre du Comité exécutif central I
+Epouse du Colonel Maung Par
+Fils du Colonel Maung Par
+Ancien membre du Comité exécutif
+central
+Ancien membre du comité exécutif
+de la ville de Rangoon
+Ancien membre du comité exécutif
+de la ville de Rangoon
+Ancien officier d’état-major, Division de Yangon est
 Ancien président du Conseil pour la
 paix et le développement dans la
-circonscription de Mingala
-Taungnyunt
+circonscription de Mingala Taungnyunt
 Ancien secrétaire du Conseil pour la
 paix et le développement dans la
-circonscription de Mingala
-Taungnyunt
+circonscription de Mingala Taungnyunt
 Capitaine; Ancien chef des forces de
 police de la circonscription de
 Mingala Taungnyunt
 Ancien chef du Comité pour les
 affaires de développement de la
-circonscription de Mingala
-Taungnyunt
+circonscription de Mingala Taungnyunt
 Ancien chef du département de
 l’immigration et de la population de
 Mingala Taungnyunt
 Ancien secrétaire de l’USDA pour la
-circonscription de Mingala
-Taungnyunt
+circonscription de Mingala Taungnyunt
 Co-secrétaire de l’USDA pour la
-circonscription de Mingala
-Taungnyunt
+circonscription de Mingala Taungnyunt
+
+30
+
+F
+M
+M
+M
+M
+M
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+M
+
+946.231.157.5
+
+Mesures à l'encontre du Myanmar
+
+Numéro
+de
+référence
+de l’UE
+
+Nom
+
+Informations d’identification
+(y compris fonction)
+
+Sexe (M/F)
+
+I14a
+
+San San Kyaw
+
+F
+
+I15a
+
+Myint Hlaing
+
 Ancien officier d’état-major du
 service de l’information et des relations publiques du ministère de
 l’information – circonscription de
@@ -3226,27 +3252,7 @@ Mingala Taungnyunt
 GCA; Ministère de la défense.
 Ancien membre de l’USDA
 
-30
-
 M
-
-M
-
-M
-
-M
-
-M
-
-M
-
-F
-
-M
-
-946.231.157.5
-
-Mesures à l'encontre du Myanmar
 
 Ib. Union Solidarity and Develepment Party (USDP); d’autres
 dirigeants de l’USDP sont mentionnés dans d’autres rubriques
@@ -3290,33 +3296,12 @@ Khin Khin Yi
 Moe Aung
 Aye Khaing Nyunt
 
-I18e
-
-Nay Aung
-
-I18f
-I18g
-
-Khin Moe Nyunt
-Pyi Aung alias Pye
-Aung
-
-I18h
-I18i
-I18j
-
-Khin Ngu Yi Phyo
-Thu Nanda Aung
-Aye Myat Po Aung
-
 Ancien ministre de l’agriculture et de
-l’irrigation. Ancien secrétaire
-général de l’USDA. Secrétaire
-général du Parti de la solidarité et du
-développement de l’Union (USDP),
-d.d.n. 20.01.1950, l.d.n. Hintada,
-passeport no DM 105413, carte
-d’identité no 10/Khatana (N) 009325
+l’irrigation. Ancien secrétaire général de l’USDA. Secrétaire général du
+Parti de la solidarité et du développement de l’Union (USDP), d.d.n.
+20.01.1950, l.d.n. Hintada, passeport
+no DM 105413, carte d’identité no
+10/Khatana (N) 009325
 Epouse de Htay Oo
 Fils cadet de Htay Oo
 Ancien ministre des coopératives.
@@ -3332,17 +3317,6 @@ Epouse de Aung Thaung
 Commandant; Fils de Aung Thaung
 Dr, Epouse du Commandant Moe
 Aung
-Fils de Aung Thaung, homme
-d’affaires, directeur exécutif, Aung
-Yee Phyoe Co. Ltd et directeur de
-IGE Co. Ltd
-Epouse de Nay Aung
-Major; Fils de Aung Thaung (marié
-à A2c). Directeur de l’entrerpise IGE
-Co. Ltd
-Fille de Aung Thaung
-Dr, Fille de Aung Thaung
-Fille de Aung Thaung
 
 F
 M
@@ -3353,14 +3327,6 @@ M
 
 F
 M
-F
-M
-
-F
-M
-
-F
-F
 F
 
 31
@@ -3381,11 +3347,28 @@ Informations d’identification
 
 Sexe (M/F)
 
-I19a
+I18e
 
-Thaung
+Nay Aung
 
 M
+
+I18f
+I18g
+
+Khin Moe Nyunt
+Pyi Aung alias Pye
+Aung
+
+I18h
+I18i
+I18j
+I19a
+
+Khin Ngu Yi Phyo
+Thu Nanda Aung
+Aye Myat Po Aung
+Thaung
 
 I19b
 I19c
@@ -3399,6 +3382,17 @@ I20b
 
 Mu Mu Win
 
+Fils de Aung Thaung, homme
+d’affaires, directeur exécutif, Aung
+Yee Phyoe Co. Ltd et directeur de
+IGE Co. Ltd
+Epouse de Nay Aung
+Major; Fils de Aung Thaung (marié
+à A2c). Directeur de l’entrerpise IGE
+Co. Ltd
+Fille de Aung Thaung
+Dr, Fille de Aung Thaung
+Fille de Aung Thaung
 Ancien ministre des sciences et des
 technologies. Membre du Parlement
 (Chambre basse), d.d.n. 6.7.1937,
@@ -3409,6 +3403,14 @@ Ancien ministre des télécommunications, des postes et des télégraphes.
 Membre du Parlement (Chambre
 basse)
 Epouse de Thein Zaw
+
+F
+M
+
+F
+F
+F
+M
 
 F
 M
@@ -3428,30 +3430,15 @@ Nom
 Informations d’identification
 (y compris société)
 
-Sexe (M/F)
-
 J1a
 
 Tay Za
-
-M
 
 J1b
 
 Thidar Zaw
 
-J1c
-J1d
-J2a
-
-Pye Phyo Tay Za
-Ohn
-Thiha
-
-J2b
-
-Shwe Shwe Lin
-
+M
 Directeur exécutif, Htoo Trading
 Co.; Htoo Construction Co., d.d.n.
 18.7.1964; carte d’identité no MYGN
@@ -3459,25 +3446,14 @@ Co.; Htoo Construction Co., d.d.n.
 6.11.1924) Mère: Ohn (d.d.n. Père:
 Myint Swe (d.d.n. 6.11.1924). Mère:
 Ohn (d.d.n. 12.8.1934)
-Epouse de Tay Za; d.d.n. 24.2.1964,
+Epouse de Tay Za; d.d.n. 24.2.1964, F
 carte d’identité no KMYT 006865.
 Parents: Zaw Nyunt (décédé), Htoo
 (décédée)
-Fils de Tay Za, d.d.n. 29.1.1987
-Mère de Tay Za, d.d.n. 12.8.1934
-Frère de Tay Za, d.d.n. 24.06.1960.
-Directeur de Htoo Trading. Distributeur de London cigarettes (Myawaddy Trading)
-Epouse de Thiha
 
 32
 
-F
-
-M
-F
-M
-
-F
+Sexe (M/F)
 
 946.231.157.5
 
@@ -3493,35 +3469,35 @@ Nom
 Informations d’identification
 (y compris société)
 
+Sexe (M/F)
+
+J1c
+J1d
+J2a
+
+Pye Phyo Tay Za
+Ohn
+Thiha
+
+M
+F
+M
+
+J2b
 J3a
 
+Shwe Shwe Lin
 Aung Ko Win alias
 Saya Kyaung
 
 J3b
 
-J4c
+Fille de Aung Ko Win, d.d.n.
+1.6.1988
+Asia World Co., d.d.n. 15.5.1958 ou
+27.8.1960, propriétaire du club de
+football de Magway
 
-Nan Than Htwe alias
-Nan Than Htay
-Nang Lang Kham alias
-Nan Lan Khan
-Tun Myint Naing alias
-Steven Law, Htun
-Myint Naing, Htoon
-Myint Naing
-Cecilia Ng alias Ng
-Seng Hong, Seng Hong,
-ou Ng Sor Hon
-Lo Hsing-han
-
-M
-Kanbawza Bank, également Myanmar Billion Group, Nilayoma Co.
-Ltd, East Yoma Co. Ltd et agent de
-London Cigarettes dans les États de
-Chan et Kayah, ainsi que propriétaire
-du club de football de Kanbawza
-Epouse de Aung Ko Win
 F
 
 J5a
@@ -3542,33 +3518,6 @@ J6b
 
 Aye Aye Maw
 
-J6c
-
-Win Myint
-
-J6d
-
-Lay Myint
-
-J6e
-
-Kyin Toe
-
-J3c
-J4a
-
-J4b
-
-Sexe (M/F)
-
-Fille de Aung Ko Win, d.d.n.
-1.6.1988
-Asia World Co., d.d.n. 15.5.1958 ou
-27.8.1960, propriétaire du club de
-football de Magway
-
-F
-
 Epouse de Tun Myint Naing. Directrice générale de Golden
 Aaron Pte Ltd (Singapour)
 Père de Tun Myint Naing alias
@@ -3586,12 +3535,43 @@ propriétaire du Southern Myanmar
 United Football Club
 Epouse de Htay Myint, d.d.n.
 17.11.1957
-Frère de Htay Myint, d.d.n.
-29.5.1952. Directeur de Yuzana Co.
-Frère de Htay Myint, d.d.n. 6.2.1955.
-Directeur de Yuzana Co.
-Frère de Htay Myint, d.d.n.
-29.4.1957. Directeur de Yuzana Co.
+
+F
+
+J4c
+
+Nan Than Htwe alias
+Nan Than Htay
+Nang Lang Kham alias
+Nan Lan Khan
+Tun Myint Naing alias
+Steven Law, Htun
+Myint Naing, Htoon
+Myint Naing
+Cecilia Ng alias Ng
+Seng Hong, Seng Hong,
+ou Ng Sor Hon
+Lo Hsing-han
+
+Fils de Tay Za, d.d.n. 29.1.1987
+Mère de Tay Za, d.d.n. 12.8.1934
+Frère de Tay Za, d.d.n. 24.06.1960.
+Directeur de Htoo Trading. Distributeur de London cigarettes (Myawaddy Trading)
+Epouse de Thiha
+Kanbawza Bank, également Myanmar Billion Group, Nilayoma Co.
+Ltd, East Yoma Co. Ltd et agent de
+London Cigarettes dans les États de
+Chan et Kayah, ainsi que propriétaire
+du club de football de Kanbawza
+Epouse de Aung Ko Win
+
+J3c
+J4a
+
+J4b
+
+F
+M
 
 F
 
@@ -3607,9 +3587,6 @@ F
 M
 
 F
-M
-M
-M
 
 33
 
@@ -3629,11 +3606,23 @@ Informations d’identification
 
 Sexe (M/F)
 
+J6c
+
+Win Myint
+
+M
+
+J6d
+
+Lay Myint
+
+J6e
+
+Kyin Toe
+
 J6f
 
 Zar Chi Htay
-
-F
 
 J6g
 
@@ -3652,12 +3641,19 @@ alias Nang Mauk Lao
 Hsai
 Than Than Nwe
 
+Frère de Htay Myint, d.d.n.
+29.5.1952. Directeur de Yuzana Co.
+Frère de Htay Myint, d.d.n. 6.2.1955.
+Directeur de Yuzana Co.
+Frère de Htay Myint, d.d.n.
+29.4.1957. Directeur de Yuzana Co.
 Fille de Htay Myint, directrice de
 Yuzana Co., d.d.n. 17.2.1981
 Directeur Yuzana Co.; d.d.n.
 14.4.1969
-Shwe Thanlwin Trading Co. (distributeurs exclusifs des pneus de la
-fabrique de Thaton, appartenant au
+Shwe Thanlwin Trading Co.
+(distributeurs exclusifs des pneus de
+la fabrique de Thaton, appartenant au
 ministère de l’industrie 2)
 Epouse de Kyaw Win
 
@@ -3694,7 +3690,8 @@ Khine
 
 Epouse du Gén. Soe Win. Ancien
 Premier ministre (décédé)
-Fils du Gén. Soe Win. Ancien Premier ministre (décédé)
+Fils du Gén. Soe Win. Ancien
+Premier ministre (décédé)
 Fille du Gén. Soe Win. Ancien
 Premier ministre (décédé)
 Epouse de Nay Soe
@@ -3710,12 +3707,6 @@ companies et propriétaire du Delta
 United Football Club
 Directeur général de Golden Flower
 Construction Company
-Directeur et associé de Htoo Trading, d.d.n. 25.10.1947
-Propriétaire de Golden Flower Co.
-Ltd, 214 Wardan St, Lamadaw,
-Yangon
-Ruby Dragon Jade and Gems Co.
-Ltd
 
 M
 
@@ -3724,22 +3715,13 @@ J12a
 
 J13a
 
-Aung Htwe
-
-J14a
-
-Kyaw Thein
-
-J15a
-
-Kyaw Myint
-
-J16a
-
-Nay Win Tun
-
 34
 
+Aung Htwe
+
+M
+M
+F
 M
 M
 
@@ -3753,10 +3735,6 @@ M
 M
 M
 F
-
-M
-M
-M
 
 M
 
@@ -3776,11 +3754,23 @@ Informations d’identification
 
 Sexe (M/F)
 
+J14a
+
+Kyaw Thein
+
+M
+
+J15a
+
+Kyaw Myint
+
+J16a
+
+Nay Win Tun
+
 J17a
 
 Aung Zaw Ye Myint
-
-M
 
 J18a
 
@@ -3826,6 +3816,12 @@ Myint
 Win Lwin
 Sai Sam Tun
 
+Directeur et associé de Htoo Trading, d.d.n. 25.10.1947
+Propriétaire de Golden Flower Co.
+Ltd, 214 Wardan St, Lamadaw,
+Yangon
+Ruby Dragon Jade and Gems Co.
+Ltd
 Propriétaire de Yegatun Construction
 Co.
 d.d.n. 21.10.1948, l.d.n. Mongkai,
@@ -3853,37 +3849,35 @@ M
 M
 
 J23a
-J24a
 
 San San Yee (Yi)
-Myint Aung
 
 Kyaw Tha Company
 Dr, Loi Hein Co., travaille en collaboration avec le ministère de
 l’industrie no1, propriétaire du club
 de football de Yadanabon
 Super One Group of Companies
-Ancien adjudant général (promu du
-commandement régional de la division du sud-ouest)
 
 J20a
 
 M
 
-F
 M
 M
 M
 
 F
+M
+M
+M
+
+F
 
 F
 
 M
 
 F
-M
-
 35
 
 946.231.157.5
@@ -3902,16 +3896,20 @@ Informations d’identification
 
 Sexe (M/F)
 
-J25a
+J24a
 
-Khin Aung Myint
+Myint Aung
 
 M
+
+J25a
+
+Khin Aung Myint*
 
 J25b
 J26a
 
-Khin Phyone
+Khin Phyone*
 Maung Oo
 
 J26b
@@ -3929,12 +3927,12 @@ Min Thein alias Ko
 Pauk
 Soe Naing
 
-Ancien ministre de la culture.
-Membre du Parlement (Chambre
-haute), Président de la Chambre
-haute. Ancien membre du Parti de la
-solidarité et du développement de
-l’Union (USDP)
+Ancien adjudant général (promu du
+commandement régional de la division du sud-ouest)
+Ancien ministre de la culture. Membre du Parlement (Chambre haute),
+Président de la Chambre haute.
+Ancien membre du Parti de la solidarité et du développement de l’Union
+(USDP)
 Epouse de Khin Aung Myint
 Ancien ministre de l’intérieur et
 ancien ministre de l’immigration et
@@ -3966,14 +3964,6 @@ J30a
 
 Tin Maung Shwe
 
-J31a
-
-Soe Thein
-
-J32a
-
-Yan Naing
-
 Ancien ministre de l’hôtellerie et du
 tourisme. Membre du Parlement
 (Chambre basse)
@@ -3989,16 +3979,9 @@ de tourisme du Myanmar jusqu’en
 août 2004)
 Directeur général adjoint, direction
 de l’hôtellerie et du tourisme
-Directeur exécutif des services
-d’hôtellerie et de tourisme du Myanmar depuis octobre 2004
-(précédemment Responsable
-général)
-Lt-Col; Directeur général, ministère
-de l’hôtellerie et du tourisme
 
 36
 
-F
 M
 
 F
@@ -4008,12 +3991,12 @@ F
 M
 
 F
-F
-M
-F
-M
 M
 
+F
+F
+M
+F
 M
 M
 
@@ -4035,47 +4018,29 @@ Informations d’identification
 
 Sexe (M/F)
 
+J31a
+
+Soe Thein
+
+M
+
+J32a
+
+Yan Naing
+
 J33a
 
 Kyi Kyi Aye
 
+Directeur exécutif des services
+d’hôtellerie et de tourisme du
+Myanmar depuis octobre 2004
+(précédemment Responsable
+général)
+Lt-Col; Directeur général, ministère
+de l’hôtellerie et du tourisme
 Directeur de la promotion du tourisme, ministère de l’hôtellerie et du
 tourisme
-
-F
-
-Procureur du gouvernement, Cour du
-district nord
-Ancien juge en chef
-Ancien procureur général
-Conseiller juridique
-Dr, d.d.n. 2.10.1948. Ancien procureur général adjoint. Procureur
-général de l’Union
-Procureur général. Ancien procureur
-général adjoint
-Juge en chef. Ancien adjoint du juge
-en chef.
-Ancien adjoint du juge en chef.
-Membre de la Cour constitutionnelle
-de l’Union
-Ancien juge à la Cour suprême.
-Membre de la Cour constitutionnelle
-de l’Union
-Juge à la Cour suprême
-Juge à la Cour suprême
-Juge, Tribunal de la circonscription
-de Kyauktada
-Juge à la Cour du district nord;
-également secrétaire du Comité de
-travail convoquant la convention
-nationale
-Juge à la Cour du district ouest,
-Adresse: no (39) Ni-Gyaw- Da Street
-(corner of Sake-Ta-Thu-Kha Street),
-Kyar-Kwet-Thit Ward, Tamway
-Township, Rangoon, Burma
-
-M
 
 Membres du corps judiciaire
 J34a
@@ -4117,33 +4082,82 @@ J46a
 
 Thaung Nyunt
 
-J47a
+Procureur du gouvernement,
+Cour du district nord
+Ancien juge en chef
+Ancien procureur général
+Conseiller juridique
+Dr, d.d.n. 2.10.1948. Ancien
+procureur général adjoint. Procureur
+général de l’Union
+Procureur général. Ancien procureur
+général adjoint
+Juge en chef. Ancien adjoint du juge
+en chef.
+Ancien adjoint du juge en chef.
+Membre de la Cour constitutionnelle
+de l’Union
+Ancien juge à la Cour suprême.
+Membre de la Cour constitutionnelle
+de l’Union
+Juge à la Cour suprême
+Juge à la Cour suprême
+Juge, Tribunal de la circonscription
+de Kyauktada
+Juge à la Cour du district nord;
+également secrétaire du Comité de
+travail convoquant la convention
+nationale
 
-Nyi Nyi Soe
+M
+F
 
 M
 M
 M
 M
-
-M
-M
-M
-
 M
 
 M
 M
 M
+
 M
 
+M
+M
+M
 M
 
 37
 
 946.231.157.5
 
+Numéro
+de
+référence
+de l’UE
+
+Nom
+
+J47a
+
+Nyi Nyi Soe
+
 Commerce extérieur
+
+Informations d’identification
+(y compris société)
+
+Sexe (M/F)
+
+Juge à la Cour du district ouest,
+M
+Adresse: no (39) Ni-Gyaw- Da Street
+(corner of Sake-Ta-Thu-Kha Street),
+Kyar-Kwet-Thit Ward, Tamway
+Township, Rangoon, Burma
+* L’interdiction d’entrée et de transit prévue à l’art. 5 al. 1, ne s’applique pas.
 
 K. Entreprises détenues par des militaires
 Personnes physiques
@@ -4169,13 +4183,6 @@ K4c
 K4d
 K4e
 K4f
-K5a
-
-K6a
-K7a
-
-K7b
-K7c
 
 38
 
@@ -4209,23 +4216,6 @@ Wai Phyo
 Fils du Gén. de division Wai Lwin
 Lwin Yamin
 Fille du Gén. de division Wai Lwin
-Myint Thein
-Gén. de brigade Thura; Ancien
-commandant des opérations tactiques
-de Namhsan Directeur général de la
-Myanmar Economic Corporation
-(MEC)
-Ye Htut
-Colonel; Myanmar Economic Corporation (K23a)
-Myint Aung
-Colonel; Directeur général, Myawaddy Trading Co. (K22j), d.d.n.
-11.8.1949
-Nu Nu Yee
-Epouse de Myint Aung, technicienne
-de laboratoire, d.d.n. 11.11.1954
-Thiha Aung
-Fils de Myint Aung, employé par
-Schlumberger, d.d.n. 11.6.1982
 
 Sexe (M/F)
 
@@ -4242,13 +4232,6 @@ M
 F
 M
 F
-M
-
-M
-M
-
-F
-M
 
 946.231.157.5
 
@@ -4266,11 +4249,31 @@ Informations d’identification
 
 Sexe (M/F)
 
+K5a
+
+Myint Thein
+
+M
+
+K6a
+
+Ye Htut
+
+K7a
+
+Myint Aung
+
+K7b
+
+Nu Nu Yee
+
+K7c
+
+Thiha Aung
+
 K7d
 
 Nay Linn Aung
-
-M
 
 K8a
 
@@ -4306,27 +4309,24 @@ K15a
 
 Thein Htay (retraité)
 
-K16a
-
-Chit Swe (retraité)
-
-K17a
-
-Myo Nyunt
-
-K18a
-
-Myint Kyine
-
-K19a
-
-Nay Wynn
-
+Gén. de brigade Thura; Ancien
+commandant des opérations tactiques
+de Namhsan Directeur général de la
+Myanmar Economic Corporation
+(MEC)
+Colonel; Myanmar Economic Corporation (K23a)
+Colonel; Directeur général, Myawaddy Trading Co. (K22j), d.d.n.
+11.8.1949
+Epouse de Myint Aung, technicienne
+de laboratoire, d.d.n. 11.11.1954
+Fils de Myint Aung, employé par
+Schlumberger, d.d.n. 11.6.1982
 Fils de Myint Aung, marin, d.d.n.
 11.4.1981
 Colonel; Directeur exécutif, Bandoola Transportation Co. (K22k)
 Epouse du Colonel Myo Myint
-Colonel; Directeur exécutif de Myanmar Land & Development Ltd
+Colonel; Directeur exécutif de
+Myanmar Land & Development Ltd
 Colonel; Directeur exécutif, Hsinmin
 Cement Plant Construction Project
 Gén. de division; Conseil
@@ -4339,21 +4339,18 @@ Gén. de brigade; Conseil
 d’administration, Union of Myanmar
 Economic Holdings Ltd (K22a)
 Col.; Conseil d’administration,
-Union of Myanmar Economic Holdings Ltd (K22a)
+Union of Myanmar Economic
+Holdings Ltd (K22a)
 Col.; Conseil d’administration,
-Union of Myanmar Economic Holdings Ltd (K22a)
-Lieutenant-colonel; Conseil
-d’administration, Union of Myanmar
-Economic Holdings Ltd (K22a)
-Conseil d’administration, Union of
-Myanmar Economic Holdings Ltd
-(K22a)
-Conseil d’administration, Union of
-Myanmar Economic Holdings Ltd
-(K22a)
-Lieutenant-colonel; Directeur exécutif département, Myawaddy Trading
-(K22j)
+Union of Myanmar Economic
+Holdings Ltd (K22a)
 
+M
+M
+
+F
+M
+M
 M
 F
 M
@@ -4368,19 +4365,6 @@ M
 
 M
 
-M
-
-M
-
-M
-
-M
-
-Institutions financières gouvernementales
-K20a Than Nyein
-Gouverneur de la Banque centrale du M
-Myanmar (relevant du ministère des
-finances)
 39
 
 946.231.157.5
@@ -4399,22 +4383,56 @@ Informations d’identification
 
 Sexe (M/F)
 
-K21a
+K16a
 
-Maung Maung Win
+Chit Swe (retraité)
 
-K22a
+M
 
-Soe Min
+K17a
 
+Myo Nyunt
+
+K18a
+
+Myint Kyine
+
+K19a
+
+Nay Wynn
+
+Lieutenant-colonel; Conseil
+d’administration, Union of Myanmar
+Economic Holdings Ltd (K22a)
+Conseil d’administration, Union of
+Myanmar Economic Holdings Ltd
+(K22a)
+Conseil d’administration, Union of
+Myanmar Economic Holdings Ltd
+(K22a)
+Lieutenant-colonel; Directeur exécutif département, Myawaddy Trading
+(K22j)
+
+M
+
+M
+
+M
+
+Institutions financières gouvernementales
+K20a Than Nyein
+Gouverneur de la Banque centrale du M
+Myanmar (relevant du ministère des
+finances)
+K21a Maung Maung Win
 Vice-gouverneur de la Banque
 M
 centrale du Myanmar (relevant du
 ministère des finances)
+K22a Soe Min
 Directeur général de la MICB Mana- M
 ging Director Myanma Investment
 and Commercial Bank.
-
 Union of Myanmar Economic Holdings Ltd
 Numéro
 de
@@ -4448,6 +4466,19 @@ Oo. Directeur exécutif:
 Gén. de division Win
 Than
 
+40
+
+946.231.157.5
+
+Mesures à l'encontre du Myanmar
+
+Numéro
+de
+référence
+de l’UE
+
+Nom
+
 A. Entreprises manufacturières
 K22b
 Myanmar Ruby
@@ -4472,8 +4503,32 @@ K22f
 Sin Min (King
 Elephants) Cement
 Factory (Kyaukse)
+K22g
+Ngwe Pin Le (Silver
+Sea) Livestock
+Breeding And Fishery Co
+K22h
 
-40
+Granite Tile Factory
+(Kyaikto)
+
+K22i
+
+Soap Factory
+(Paung)
+
+B. Sociétés commerciales
+K22j
+Myawaddy Trading
+Ltd
+C. Sociétés de services
+K22k
+Bandoola Transportation Co Ltd
+
+Adresse
+
+Nom du directeur /
+du propriétaire / autres informations
 
 24/26, 2ND fl, Sule
 Pagoda Rd, Yangon
@@ -4487,40 +4542,8 @@ Building)
 4/A, No. 3 Main Rd,
 Mingalardon Tsp
 Yangon
-189/191 MahabanColonel (retraité) Maung
-doola Rd, corner of Maung Aye, directeur
+189/191 Mahabandoola Rd, corner of
 50th St, Yangon
-exécutif
-
-946.231.157.5
-
-Mesures à l'encontre du Myanmar
-
-Numéro
-de
-référence
-de l’UE
-
-Nom
-
-Adresse
-
-K22g
-
-Ngwe Pin Le (Silver
-Sea) Livestock
-Breeding And Fishery Co
-
-K22h
-
-Granite Tile Factory
-(Kyaikto)
-
-K22i
-
-Soap Factory
-(Paung)
-
 1093, Shwe Taung
 Gyar St, Industrial
 Zone Ii, Ward 63,
@@ -4531,34 +4554,9 @@ Yangon
 189/191 Mahabandoola Rd, corner of
 50th St,Yangon
 
-B. Sociétés commerciales
-K22j
-Myawaddy Trading
-Ltd
-C. Sociétés de services
-K22k
-Bandoola Transportation Co Ltd
-
-K22l
-K22m
-
-Myawaddy Travel
-Services
-Nawaday Hotel And
-Travel Services
-
-K22n
-
-Myawaddy Agriculture Services
-
-K22o
-
-Myanmar Ar (Power) Construction
-Services alias Myanma Ar (Power)
-Construction Services
-
-Nom du directeur /
-du propriétaire / autres informations
+Colonel (retraité) Maung
+Maung Aye, directeur
+exécutif
 
 Colonel Myint Aung
 Directeur exécutif
@@ -4574,6 +4572,32 @@ Rd, Insein Tsp.
 Yangon and/or
 Parami Rd, South
 Okkalapa, Yangon
+
+Colonel Myo Myint,
+directeur exécutif
+
+41
+
+946.231.157.5
+
+Commerce extérieur
+
+Numéro
+de
+référence
+de l’UE
+
+Nom
+
+Adresse
+
+K22l
+
+Myawaddy Travel
+Services
+Nawaday Hotel And
+Travel Services
+
 24-26 Sule Pagoda
 Rd, Yangon
 335/357, Bogyoke
@@ -4584,18 +4608,25 @@ Pabedan Tsp. Yangon
 189/191 Mahabandoola Rd, corner of
 50th St, Yangon
 
-Colonel Myo Myint,
-directeur exécutif
+K22m
+
+K22n
+
+Myawaddy Agriculture Services
+
+K22o
+
+Myanmar Ar (Power) Construction
+Services alias
+Myanma Ar (Power)
+Construction Services
+
+Nom du directeur /
+du propriétaire / autres informations
 
 Col. Colonel (retraité)
 Maung Thaung, directeur
 exécutif
-
-41
-
-946.231.157.5
-
-Commerce extérieur
 
 Entreprises communes
 Numéro
@@ -4609,7 +4640,8 @@ A. Entreprises manufacturières
 K22p Myanmar Segal International Ltd. alias Myanma
 Segal International Ltd.
 K22q Myanmar Daewoo
-International alias Myanma Daewoo International
+International alias
+Myanma Daewoo International
 K22r Rothman of Pall Mall
 Myanmar Private Ltd
 alias Rothman of Pall
@@ -4618,13 +4650,10 @@ Ltd
 K22s Myanmar Brewery Ltd.
 alias Myanma Brewery
 Ltd.
-K22t
 
-K22u
+42
 
-K22v
-
-K22w
+Adresse
 
 Nom du directeur /
 du propriétaire / autres
@@ -4648,47 +4677,10 @@ No 45, No 3, Trunk Rd
 Pyinmabin Industrial
 Zone, Mingalardon Tsp,
 Yangon
-Myanmar Posco Steel
-Plot 22, No. 3, Trunk Rd,
-Co. Ltd alias Myanma
-Pyinmabin Industrial
-Posco Steel Co. Ltd
-Zone, Mingalardon Tsp
-Yangon
-Myanmar Nouveau Steel No. 3, Trunk Rd, PyinCo. Ltd alias Myanma
-mabin Industrial Zone,
-Nouveau Steel Co. Ltd
-Mingalardon Tsp Yangon
-Berger Paint Manufacto- Plot No. 34/A, Pyinmabin
-ring
-Industrial Zone, MingaCo Ltd
-lardon Tsp Yangon
-The First Automotive Co Plot No. 47, Pyinmabin
-Ltd
-Industrial Zone, Mingalardon Tsp, Yangon
-
-B. Sociétés de services
-K22x National Development
-Corp.
-
-42
-
-Adresse
-
-3/A, Thamthumar St, 7
-Mile, Mayangone Tsp,
-Yangon
 
 LieutenantColonel (retraité)
 Ne Win, Président
 alias Nay Win
-
-Aye Cho et/ou
-Lieutenantcolonel Tun
-Myint, directeur
-exécutif
-Dr. Khin Shwe,
-président
 
 946.231.157.5
 
@@ -4701,21 +4693,61 @@ de l’UE
 
 Nom
 
+K22t
+
+Myanmar Posco Steel
+Co. Ltd alias Myanma
+Posco Steel Co. Ltd
+
+K22u
+
+K22v
+
+K22w
+
 Adresse
+
+Plot 22, No. 3, Trunk Rd,
+Pyinmabin Industrial
+Zone, Mingalardon Tsp
+Yangon
+Myanmar Nouveau Steel No. 3, Trunk Rd, PyinCo. Ltd alias Myanma
+mabin Industrial Zone,
+Nouveau Steel Co. Ltd
+Mingalardon Tsp Yangon
+Berger Paint Manufacto- Plot No. 34/A, Pyinmabin
+ring
+Industrial Zone, MingaCo Ltd
+lardon Tsp Yangon
+The First Automotive Co Plot No. 47, Pyinmabin
+Aye Cho et/ou
+Ltd
+Industrial Zone, MingaLieutenantlardon Tsp, Yangon
+colonel Tun
+Myint, directeur
+exécutif
+
+B. Sociétés de services
+K22x National Development
+Corp.
+K22y
 
 Nom du directeur /
 du propriétaire / autres
 informations
 
-K22y
+3/A, Thamthumar St, 7
+Dr. Khin Shwe,
+Mile, Mayangone Tsp,
+président
+Yangon
+No 1, Konemyinttha St, 7
+Mile, Mayangone Tsp,
+Yangon and Thiri Mingalar Rd, Insein Tsp, Yangon
 
 Hantha Waddy Golf
 Resort and Myodaw
 (City) Club Ltd
-
-No 1, Konemyinttha St, 7
-Mile, Mayangone Tsp,
-Yangon and Thiri Mingalar Rd, Insein Tsp, Yangon
 
 Myanmar Economic Corporation
 Numéro
@@ -4749,60 +4781,11 @@ Thein
 Factories Dept. Mec
 Head Office, Shwedagon Pagoda Rd, Dagon
 Tsp, Yangon
-555/B, No 4, Highway
-Rd, Hlaw Gar Ward,
-Shwe Pyi Thar Tsp,
-Yangon
-Factories Dept. Mec
-Head Office, Shwedagon Pagoda Rd, Dagon
-Tsp, Yangon
-Kant Balu
-Mindama Rd, Mingalardon Tsp, Yangon
-Pyinmanar
-Loikaw
 
 Colonel Khin Maung
 Soe
 
 K23b
-
-K23c
-
-K23d
-K23e
-K23f
-K23g
-K23h
-
-K23i
-
-K23j
-
-Dagon Brewery
-
-Mec Steel Mills
-(Hmaw Bi/Pyi/ Ywama)
-Mec Sugar Mill
-Mec Oxygen and
-Gases Factory
-Mec Marble Mine
-Mec Marble Tiles
-Factory
-Mec Myanmar Cable
-Wire Factory alias
-Mec Myanma Cable
-Wire Factory
-Mec Ship Breaking
-Service
-
-Colonel Khin Maung
-Soe
-
-No 48, Bamaw A Twin
-Wun Rd, Zone (4),
-Hlaing Thar Yar Industrial Zone, Yangon
-Thilawar, Than Nyin
-Tsp
 
 43
 
@@ -4819,21 +4802,68 @@ Nom
 
 Adresse
 
-K23k
+K23c
 
-Mec Disposable
-Syringe Factory
+Dagon Brewery
+
+555/B, No 4, Highway
+Rd, Hlaw Gar Ward,
+Shwe Pyi Thar Tsp,
+Yangon
+Factories Dept. Mec
+Head Office, Shwedagon Pagoda Rd, Dagon
+Tsp, Yangon
+Kant Balu
+Mindama Rd, Mingalardon Tsp, Yangon
+Pyinmanar
+Loikaw
+
+K23d
+K23e
+K23f
+K23g
+K23h
+
+K23i
+
+K23j
+K23k
 
 K23l
 
+Mec Steel Mills
+(Hmaw Bi/Pyi/ Ywama)
+Mec Sugar Mill
+Mec Oxygen and
+Gases Factory
+Mec Marble Mine
+Mec Marble Tiles
+Factory
+Mec Myanmar Cable
+Wire Factory alias
+Mec Myanma Cable
+Wire Factory
+Mec Ship Breaking
+Service
+Mec Disposable
+Syringe Factory
+
 Gypsum Mine
 
+Nom du directeur / du propriétaire / autres informations
+
+Colonel Khin Maung
+Soe
+
+No 48, Bamaw A Twin
+Wun Rd, Zone (4),
+Hlaing Thar Yar Industrial Zone, Yangon
+Thilawar, Than Nyin
+Tsp
 Factories Dept, Mec
 Head Office, Shwedagon Pagoda Rd, Dagon
 Tsp, Yangon
 Thibaw
-
-Nom du directeur / du propriétaire / autres informations
 
 Entreprises commerciales détenues par l’Etat
 Numéro
@@ -4851,14 +4881,14 @@ K24a
 
 Myanma Salt and
 Marine Chemicals
-Enterprise alias Myanmar Salt and Marine
-Chemicals Enterprise
+Enterprise alias
+Myanmar Salt and
+Marine Chemicals
+Enterprise
 Myanmar Defence
 Products Industry alias
 Myanma Defence
 Products Industry
-Myanma Timber
-Enterprise alias Myanma Timber Enterprise
 
 Thakayta Township,
 Yangon
@@ -4873,7 +4903,25 @@ Ngyaung Chay Dauk
 
 K25a
 
+44
+
+946.231.157.5
+
+Mesures à l'encontre du Myanmar
+
+Numéro
+de
+référence
+de l’UE
+
+Nom
+
 K26a
+
+Myanma Timber
+Enterprise alias
+Myanma Timber
+Enterprise
 
 K27a
 
@@ -4883,7 +4931,17 @@ K29a
 
 K30a
 
-44
+K31a
+
+K32a
+
+K33a
+
+K34a
+
+K35a
+
+Adresse
 
 Myanma Timber
 Enterprise Head Office,
@@ -4911,6 +4969,35 @@ Enterprise Number 2
 Head Office Building
 alias Myanma Mining 19, Naypyitaw
 Enterprise Number 2
+Myanmar Mining
+(Ministry of Mines),
+Enterprise Number 3
+Head Office Building
+alias Myanma Mining 19, Naypyitaw
+Enterprise Number 3
+Myanma Machine
+Block No. 12, Parami
+Tool and Electrical
+Rd, Hlaing Township
+Industries (MTEI) alias Yangon, Myanmar
+Myanmar Machine
+Téléphone: 095-1Tool and Electrical
+660437, 662324,
+Industries (MTEI)
+650822
+Myanmar Paper &
+Chemical Industries
+alias Myanma Paper &
+Chemical Industries
+Myanma General and
+Maintenance Industries
+alias Myanmar General
+and Maintenance
+Industries
+Road Transport Enter- (Ministry of Transport)
+prise
+
+Nom du directeur / du propriétaire / autres informations
 
 Ancien directeur
 exécutif: Win Tun.
@@ -4926,92 +5013,12 @@ Saw Lwin
 Directeur exécutif: Hla
 Theing
 
-946.231.157.5
-
-Mesures à l'encontre du Myanmar
-
-Numéro
-de
-référence
-de l’UE
-
-Nom
-
-Adresse
-
-Nom du directeur / du propriétaire / autres informations
-
-K31a
-
-Myanmar Mining
-Enterprise Number 3
-alias Myanma Mining
-Enterprise Number 3
-Myanma Machine
-Tool and Electrical
-Industries (MTEI) alias
-Myanmar Machine
-Tool and Electrical
-Industries (MTEI)
-Myanmar Paper &
-Chemical Industries
-alias Myanma Paper &
-Chemical Industries
-Myanma General and
-Maintenance Industries
-alias Myanmar General
-and Maintenance
-Industries
-Road Transport Enterprise
-Inland Water Transport
-
-(Ministry of Mines),
-Head Office Building
-19, Naypyitaw
-
 Directeur exécutif:
 San Tun
-
-Block No. 12, Parami
-Rd, Hlaing Township
-Yangon, Myanmar
-Téléphone: 095-1660437, 662324,
-650822
 
 Directeur exécutif:
 Kyaw Win
 Directeur: Win Tint
-
-K32a
-
-K33a
-
-K34a
-
-K35a
-K36a
-
-K37a
-
-K38a
-
-K39a
-
-K40a
-
-Myanma Shipyards
-alias Myanmar Shipyards, Sinmalike
-Myanma Five Star
-Line, alias Myanmar
-Five Star Line
-Myanma Automobile
-and Diesel Engine
-Industries alias Myanmar Automobile and
-Diesel Engine Industries
-Myanma Industrial
-Construction Services
-alias Myanmar Industrial Construction
-Services
 
 Directeur exécutif:
 Nyunt Aung
@@ -5019,33 +5026,8 @@ Nyunt Aung
 Directeur exécutif:
 Aye Mauk
 
-(Ministry of Transport) Directeur exécutif:
+Directeur exécutif:
 Thein Swe
-No 50, Pansodan St,
-Directeur exécutif:
-Kyauktada Township, Soe Tint
-Yangon, Union of
-Myanmar
-Bayintnaung Rd,
-Directeur exécutif:
-Kamayut Township
-Kyi Soe
-Yangon
-132-136, Theinbyu Rd, Directeur exécutif:
-P.O. Box,1221,Yangon Maung Maung Nyein
-56, Kaba Aye Pagoda
-Rd, Yankin Township,
-Yangon
-
-Directeur exécutif: Hla
-Myint Thein
-
-No. (1), Thitsa Rd,
-Yankin Township,
-Yangon, Myanmar
-
-Directeur exécutif:
-Soe Win
 
 45
 
@@ -5060,19 +5042,68 @@ de l’UE
 
 Nom
 
-Adresse
+K36a
 
-K41a
-
+Inland Water Transport No 50, Pansodan St,
+Kyauktada Township,
+Yangon, Union of
+Myanmar
+Myanma Shipyards
+Bayintnaung Rd,
+alias Myanmar ShiKamayut Township
+pyards, Sinmalike
+Yangon
+Myanma Five Star
+132-136, Theinbyu Rd,
+Line, alias Myanmar
+P.O. Box,1221,Yangon
+Five Star Line
+Myanma Automobile
+56, Kaba Aye Pagoda
+and Diesel Engine
+Rd, Yankin Township,
+Industries alias Myan- Yangon
+mar Automobile and
+Diesel Engine Industries
+Myanma Industrial
+No. (1), Thitsa Rd,
+Construction Services Yankin Township,
+alias Myanmar Indus- Yangon, Myanmar
+trial Construction
+Services
 Myanmar Machinery
-and Electric Appliances Enterprise alias
+Hlaing Township,
+and Electric ApplianYangon
+ces Enterprise alias
 Myanma Machinery
 and Electric Appliances Enterprise
 
-Hlaing Township,
-Yangon
+K37a
+
+K38a
+
+K39a
+
+K40a
+
+K41a
+
+Adresse
 
 Nom du directeur / du propriétaire / autres informations
+
+Directeur exécutif:
+Soe Tint
+
+Directeur exécutif:
+Kyi Soe
+Directeur exécutif:
+Maung Maung Nyein
+Directeur exécutif: Hla
+Myint Thein
+
+Directeur exécutif:
+Soe Win
 
 Entreprises du secteur des médias détenues par l’Etat
 Numéro
@@ -5092,43 +5123,62 @@ Myanmar News and
 Periodicals Enterprise
 alias Myanma News
 and Periodicals Enterprise
-Myanmar Radio and
-Television (MRTV)
-alias Myanma Radio
-and Television
-(MRTV)
-Myawaddy Television, Tatmadaw Telecasting Unit
-Myanma Motion
-Picture Enterprise,
-alias Myanmar Motion Picture Enterprise
 
 212 Theinbyu Rd,
 Botahtaung Township,
 Yangon
 (tel: +95-1-200810,
 +95-1-200809)
-Pyay Rd, Kamayut
-Township, Yangon (tel:
-+95-1-527122,
-+95-1-527119)
 
 Directeur exécutif: Soe
 Win (Epouse: Than
 Than Aye, membre de
 MWAF)
 
+46
+
+946.231.157.5
+
+Mesures à l'encontre du Myanmar
+
+Numéro
+de
+référence
+de l’UE
+
+Nom
+
+Adresse
+
+Nom du directeur / du propriétaire / autres informations
+
 K43a
 
-K44a
+Myanmar Radio and
+Television (MRTV)
+alias Myanma Radio
+and Television
+(MRTV)
+Myawaddy Television, Tatmadaw
+Telecasting Unit
+Myanma Motion
+Picture Enterprise,
+alias Myanmar
+Motion Picture Enterprise
 
-K45a
-
-46
+Pyay Rd, Kamayut
+Township, Yangon (tel:
++95-1-527122,
++95-1-527119)
 
 Directeur général: Khin
 Maung Htay (Epouse:
 Nwe New, membre de
 MWAF)
+
+K44a
+
+K45a
 
 Hmawbi Township,
 Yangon
@@ -5137,10 +5187,6 @@ Directeur exécutif:
 Aung Myo Myint
 (Epouse: Malar Win,
 membre de MWAF)
-
-Mesures à l'encontre du Myanmar
-
-946.231.157.5
 
 Abréviations:
 d.d.n.
