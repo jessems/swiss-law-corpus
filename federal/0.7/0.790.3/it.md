@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Convenzione del 12 novembre 1974 sull'immatricolazione degli oggetti lanciati nello spazio extra-atmosferico"
 lang: "it"
-version: "2007-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20070924/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20070924-it-pdf-a.pdf"
+version: "2012-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20120404/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20120404-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 5 dicembre 19772
 Ratificata con strumento depositato dalla Svizzera il 15 febbraio 1978
 Entrata in vigore per la Svizzera il 15 febbraio 1978
 
-(Stato 24 settembre 2007)
+(Stato 4 aprile 2012)
 
 Gli Stati partecipi della presente Convenzione,
 Riconoscendo che è interesse comune dell’umanità favorire l’esplorazione e l’impiego dello spazio extra-atmosferico per scopi pacifici,
@@ -69,7 +69,7 @@ Ritenendo che un sistema obbligatorio d’immatricolazione degli oggetti lanciat
 nello spazio extra-atmosferico faciliterebbe segnatamente l’identificazione dei detti
 oggetti e contribuirebbe all’applicazione e allo sviluppo del diritto internazionale
 sull’esplorazione e l’utilizzazione dello spazio extra-atmosferico,
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
 Art. I
 Ai fini della presente Convenzione:
 a)
@@ -249,7 +249,7 @@ hanno firmato la presente Convenzione, aperta alla firma in Nuova York il quatto
 
 Diritto spaziale
 
-Campo d'applicazione il 24 settembre 20076
+Campo d'applicazione il 4 aprile 20126
 Stati partecipanti
 
 Ratifica
@@ -274,6 +274,8 @@ Cina
 Hong Konga
 Cipro**
 Corea (Sud)
+Corea (Nord)
+Costa Rica
 Cuba
 Danimarca
 Emirati Arabi Uniti
@@ -287,15 +289,12 @@ Indonesia
 Italia
 Kazakstan
 Libano
+Libia
 Liechtenstein
 Messico
 Mongolia
 Montenegro
 Niger
-Norvegia
-Paesi Bassib
-Antille olandesi
-Aruba
 
 2 gennaio
 9 marzo
@@ -314,6 +313,8 @@ Aruba
 6 giugno
 6 luglio
 14 ottobre
+10 marzo
+14 ottobre
 10 aprile
 1° aprile
 7 novembre
@@ -327,15 +328,12 @@ Aruba
 8 dicembre
 11 gennaio
 12 aprile
+8 gennaio
 26 febbraio
 1° marzo
 10 aprile
 23 ottobre
 22 dicembre
-28 giugno
-26 gennaio
-26 gennaio
-24 dicembre
 
 6
 
@@ -360,6 +358,8 @@ Entrata in vigore
 1997 A
 1978 A
 1981 A
+2009 A
+2010 A
 1978 A
 1977
 2000 A
@@ -373,15 +373,12 @@ Entrata in vigore
 2005 A
 2001 A
 2006 A
+2010 A
 1999 A
 1977
 1985
 2006 S
 1976
-1995 A
-1981 A
-1981
-1985
 
 2 gennaio
 1979
@@ -411,6 +408,10 @@ Entrata in vigore
 1978
 14 ottobre
 1981
+10 marzo
+2009
+14 ottobre
+2010
 10 aprile
 1978
 1° aprile
@@ -434,6 +435,8 @@ Entrata in vigore
 2001
 12 aprile
 2006
+8 gennaio
+2010
 26 febbraio
 1999
 1° marzo
@@ -443,16 +446,9 @@ Entrata in vigore
 3 giugno
 2006
 22 dicembre 1976
-28 giugno
-1995
-26 gennaio
-1981
-26 gennaio
-1981
-1° gennaio 1986
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115, 2007 5197 e
+2012 2007. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 
 0.790.3
 
@@ -465,9 +461,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Nigeria
+Norvegia
+Paesi Bassib
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Perù
 Polonia
+Qatar
 Regno Unito
 Anguilla
 Territori sotto la sovranità
@@ -479,6 +484,7 @@ Serbia
 Slovacchia
 Spagna
 Stati Uniti
+Sudafrica
 Svezia
 Svizzera
 Turchia*
@@ -486,27 +492,63 @@ Ucraina
 Ungheria
 Uruguay
 
+6 luglio
+28 giugno
+
+2009 A
+1995 A
+
+6 luglio
+28 giugno
+
+2009
+1995
+
+24 dicembre
+26 gennaio
+
+1985
+1981
+
+1° gennaio
+26 gennaio
+
+1986
+1981
+
+26 gennaio
+26 gennaio
 27 febbraio
 21 marzo
 22 novembre
+14 marzo
 30 marzo
 30 marzo
 
+1981
+1981
 1986
 1979 A
 1978
+2012 A
 1978
 1978
 
+26 gennaio
+26 gennaio
 27 febbraio
 21 marzo
 22 novembre
+14 marzo
 30 marzo
 30 marzo
 
+1981
+1981
 1986
 1979
 1978
+2012
 1978
 1978
 
@@ -518,6 +560,7 @@ Uruguay
 28 maggio
 20 dicembre
 15 settembre
+27 gennaio
 9 giugno
 15 febbraio
 21 giugno
@@ -533,6 +576,7 @@ Uruguay
 1993 S
 1978 A
 1976
+2012 A
 1976
 1978
 2006 A
@@ -548,6 +592,7 @@ Uruguay
 1° gennaio
 20 dicembre
 15 settembre
+27 gennaio
 15 settembre
 15 febbraio
 21 giugno
@@ -563,6 +608,7 @@ Uruguay
 1993
 1978
 1976
+2012
 1976
 1978
 2006
@@ -590,7 +636,7 @@ dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Ho
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
-Al Reno in Europa.
+Per il Regno in Europa.
 
 7
 
