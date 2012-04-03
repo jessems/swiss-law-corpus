@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.2"
 title: "Arrêté concernant les impressions par les unités de l’administration cantonale"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/64062/fr"
+version: "2012-04-04"
+source: "https://www.lexfind.ch/tolv/64064/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12246"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant les impressions par les unités de
 l’administration cantonale
 
 Etat au
-er
-1 août 2011
+4 avril 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -96,8 +95,8 @@ CHAPITRE 3
 Organisation
 Compétences
 
-Art. 5 1Le service du matériel et des imprimés est le service central acheteur
-pour cette prestation.
+Art. 52) 1Le service d'achat, de logistique et des imprimés est le service
+central acheteur pour cette prestation.
 2
 
 Le SIEN a la responsabilité technique de la prestation.
@@ -125,19 +124,24 @@ Entrée en vigueur
 et publication
 
 Art. 8
-2
 
 1
 
 Il entre en vigueur avec effet rétroactif au 1er janvier 2010.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+2)
+
 2
 
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
+
 152.100.2
-ANNEXE2)
+ANNEXE3)
 Liste des unités de l’administration cantonale qui peuvent bénéficier de
 l'impression couleur
 Département de la justice, de la sécurité et des finances
@@ -186,7 +190,7 @@ Chancellerie d'Etat
 Secrétariat général
 Service du Grand Conseil
 
-2)
+3)
 
 er
 
