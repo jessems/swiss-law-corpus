@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/78"
 title: "Sprengstoffverordnung vom 27. November 2000 (SprstV)"
 short: "SprstV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-78-20100701-de-pdf-a.pdf"
+version: "2012-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/78/20120404/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-78-20120404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 941.411
 
 (Sprengstoffverordnung, SprstV)
-vom 27. November 2000 (Stand am 1. Juli 2010)
+vom 27. November 2000 (Stand am 4. April 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 34a und 42 des Sprengstoffgesetzes vom 25. März 19771
@@ -1982,8 +1982,8 @@ werden kann.
 28
 
 Diese Norm kann bezogen werden beim Schweiz. Informationszentrum für technische
-Regeln (switec), Bürglistrasse 29, 8400 Winterthur; Telefon 052 224 54 54; www.snv.ch
-Der Text dieser Vorschriften kann bestellt werden bei der Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, 3001 Bern; Tel. 031 320 22 22; http://www.vkf.ch
+Regeln (switec), Bürglistrasse 29, 8400 Winterthur; www.snv.ch
+Der Text dieser Vorschriften kann bestellt werden bei der Vereinigung Kantonaler Feuerversicherungen, Bundesgasse 20, 3001 Bern; http://www.vkf.ch
 Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 
@@ -2046,10 +2046,10 @@ haben.
 
 International Electrotechnical Commission; die Normen können bei der
 Schweiz. Normenvereinigung (SNV) Bürglistrasse 29, 8400 Winterthur;
-Telefon 052 224 54 54; www.snv.ch, bezogen werden.
+www.snv.ch, bezogen werden.
 Comité Européen de Normalisation Electrotechnique; die Normen können bei der
 Schweiz. Normenvereinigung (SNV) Bürglistrasse 29, 8400 Winterthur;
-Telefon 052 224 54 54; www.snv.ch, bezogen werden.
+www.snv.ch, bezogen werden.
 Die Leitsätze können bezogen werden bei: Schweizerischer Elektrotechnischer Verein,
 Luppmenstrasse 1, 8320 Fehraltorf.
 
@@ -2177,10 +2177,10 @@ Fassung gemäss Ziff. I der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 International Electrotechnical Commission; die Normen können bei der
 Schweiz. Normenvereinigung (SNV) Bürglistrasse 29, 8400 Winterthur;
-Telefon 052 224 54 54; www.snv.ch, bezogen werden.
+www.snv.ch, bezogen werden.
 Comité Européen de Normalisation Electrotechnique; die Normen können bei der
 Schweiz. Normenvereinigung (SNV) Bürglistrasse 29, 8400 Winterthur;
-Telefon 052 224 54 54; www.snv.ch, bezogen werden.
+www.snv.ch, bezogen werden.
 Die Leitsätze können bezogen werden bei: Schweizerischer Elektrotechnischer Verein,
 Luppmenstrasse 1, 8320 Fehraltorf.
 
@@ -2927,10 +2927,7 @@ abgelaufen ist, keine Konformitätserklärung vorgelegt werden. Die Befreiung vo
 dieser Pflicht gilt bis zum Ablauf der Zulassung, längstens jedoch bis zum 3. Juli
 2017.
 
-4 Die Anforderungen nach den Artikeln 20, 21 und 23 und nach Anhang 14 über die
-
-Kennzeichnung und die Rückverfolgbarkeit von Sprengstoffen müssen ab dem
-5. April 2012 erfüllt sein.
+4 …106
 5 Gibt es für einen pyrotechnischen Gegenstand die für das Konformitätsbewer-
 
 tungsverfahren nach Artikel 25 erforderlichen Normen noch nicht, so ist die ZSP für
@@ -2957,28 +2954,46 @@ richten sich jedoch nach den Bestimmungen dieser Änderung.
 stellt worden sind, und der Eintrag für besondere Sprengarbeiten zum Auslösen von
 Lawinen, bei dem das Prüfungsdatum vor dem 1. Januar 1988 liegt, berechtigen
 ausschliesslich zur Verwendung der Sprengmittel im bisherigen Umfang.
+Art. 119b107
+
+Übergangsbestimmung zur Kennzeichnung und
+Rückverfolgbarkeit von Sprengstoffen
+
+Die Anforderungen an die Kennzeichnung und die Rückverfolgbarkeit von Sprengstoffen nach den Artikeln 20, 21 und 23 und nach Anhang 14 müssen ab dem
+5. April 2013 erfüllt sein. Die Anforderungen nach Anhang 14 Ziffer 2 Absatz 5
+sowie Ziffern 12 und 13 müssen jedoch erst ab dem 5. April 2015 erfüllt sein.
 Art. 120
 
 Aufhebung bisherigen Rechts
 
-Die Sprengstoffverordnung vom 26. März 1980106 wird aufgehoben.
+Die Sprengstoffverordnung vom 26. März 1980108 wird aufgehoben.
+
+106
+
+Aufgehoben durch Ziff. I der V vom 21. März 2012, mit Wirkung seit 4. April 2012
+(AS 2012 1485).
+107 Eingefügt durch Ziff. I der V vom 21. März 2012, in Kraft seit 4. April 2012
+(AS 2012 1485).
+108 [AS 1980 536, 1990 1982, 1998 993, 2000 187 Art. 21 Ziff. 9 291 Anhang Ziff. II 8]
+
+43
+
+941.411
 Art. 121
+
+Handel
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2001 in Kraft.
 
-106
-
-[AS 1980 536, 1990 1982, 1998 993, 2000 187 Art. 21 Ziff. 9 291 Anhang Ziff. II 8]
-
-43
+44
 
 941.411
 
-Handel
+Sprengstoffverordnung
 
-Anhang 1107
+Anhang 1109
 (Art. 6 und 7)
 
 Kategorieneinteilung der pyrotechnischen Gegenstände
@@ -3018,19 +3033,19 @@ Kategorie P3
 
 Industrielle Patronen oder Hülsen, die eine Treibladung enthalten und einen mechanischen Arbeitsvorgang einleiten oder bewirken.
 
-107
-
-44
+109
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 
-Sprengstoffverordnung
+45
+
+941.411
 
 2
 2.1
 
-941.411
+Handel
 
 Feuerwerkskörper
 Kategorie 1
@@ -3065,13 +3080,12 @@ Als Anzündmittel gelten insbesondere: Anzündlitzen, Stoppinen, Anzündschnüre
 pyrotechnische Zwecke, elektrische und mechanische Anzünder. Sie sind jedoch
 keine pyrotechnischen Gegenstände im Sinne des SprstG.
 
-45
+46
+
+Sprengstoffverordnung
 
 941.411
-
-Handel
-
-Anhang 2108
+Anhang 2110
 (Art. 26 Abs. 2)
 
 Zusätzliche Angaben und Bezeichnungen
@@ -3110,18 +3124,17 @@ Feuerwerkskörper der Kategorie 1:
 Feuerwerkskörper der Kategorie 2:
 «Darf nicht an Personen unter 16 Jahren abgegeben werden.», «Nur im Freien zu verwenden» und gegebenenfalls ein oder mehrere minimale Sicherheitsabstände;
 
-108
-
-46
+110
 
 Fassung gemäss Ziff. II Abs. 1 der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 
-Sprengstoffverordnung
-
-7.
+47
 
 941.411
+7.
+
+Handel
 
 Feuerwerkskörper der Kategorie 3:
 «Darf nicht an Personen unter 18 Jahren abgegeben werden.», «Nur im Freien zu verwenden» und gegebenenfalls ein oder mehrere minimale Sicherheitsabstände;
@@ -3131,12 +3144,11 @@ Feuerwerkskörper der Kategorie 3:
 Feuerwerkskörper der Kategorie 4:
 «Darf nur auf Vorweisen eines Erwerbsscheins oder einer Abbrandbewilligung abgegeben werden. Nur von Personen mit Fachkenntnissen zu verwenden», und ein oder mehrere minimale Sicherheitsabstände.
 
-47
+48
+
+Sprengstoffverordnung
 
 941.411
-
-Handel
-
 Anhang 3
 (Art. 22)
 
@@ -3153,13 +3165,13 @@ zusammen 4,4 Ohm) und
 2.3 müssen durch einen Zündimpuls von 2500 mWs/Ohm ausgelöst werden. (Entladung eines auf 190 V aufgeladenen Kondensators von 270 µF, Metallpapier oder
 gleichwertig, über den zu prüfenden Zünder und einen Vorwiderstand von zusammen 2,0 Ohm).
 
-48
+49
 
 941.411
 
-Sprengstoffverordnung
+Handel
 
-Anhang 4109
+Anhang 4111
 (Art. 45 Abs. 1 und 47 Abs. 2)
 
 Angaben für die Erteilung Erwerbsscheins für Sprengmittel oder
@@ -3230,7 +3242,9 @@ Kategorie (bei pyrotechnischen Gegenständen)
 Verkaufsstelle
 Verwendung
 
-109
+111
+
+50
 
 –
 
@@ -3251,11 +3265,9 @@ Datum und Zeit (bei pyrotechnischen Gegenständen)
 Ursprünglich: Anhänge 4.1 und 4.2. Fassung gemäss Ziff. II Abs. 2 der V vom 12. Mai
 2010, in Kraft seit 1. Juli 2010 (AS 2010 2229).
 
-49
-
 941.411
 
-Handel
+Sprengstoffverordnung
 
 Anhang 5
 (Art. 71 Abs. 1, 74 Abs. 1 und 5, 77 Abs. 2)
@@ -3331,11 +3343,11 @@ P = Fixpunkt 4,5 m über Verkehrsweg
 S = Sprengmittellager oder -magazin
 h = Wallhöhe, mindestens Höhe Sprengmittellager oder -magazin
 
-50
+51
 
 941.411
 
-Sprengstoffverordnung
+Handel
 
 Anhang 6
 (Art. 74 Abs. 2 und 5, 76 Abs. 4)
@@ -3345,11 +3357,11 @@ in trockenem und standfestem Fels
 
 (Tabelle siehe folgende Seite)
 
-51
+52
 
 941.411
 
-Handel
+Sprengstoffverordnung
 
 Sprengstoffmenge in kg und pro Kaverne
 
@@ -3417,11 +3429,11 @@ E = 2,3 M(1/3)
 
 Die Zahlen in der Tabelle sind auf die nächste Fünfereinheit gerundet.
 
-52
+53
 
 941.411
 
-Sprengstoffverordnung
+Handel
 
 Anhang 7
 (Art. 74 Abs. 4)
@@ -3430,11 +3442,11 @@ Mindestabstände zwischen Lager- oder Magazingebäuden
 
 rK = 0,7·L(1/3)
 
-53
+54
 
 941.411
 
-Handel
+Sprengstoffverordnung
 
 Anhang 8.1
 (Art. 75 Abs. 4)
@@ -3454,11 +3466,11 @@ Armierung:
 S 500 (Norm SIA 162) Mindestdurchmesser 10 mm
 Maschenweite höchstens 10 cm (auch Netz)
 
-54
+55
 
 941.411
 
-Sprengstoffverordnung
+Handel
 
 Anhang 8.2
 (Art. 75 Abs. 2)
@@ -3472,24 +3484,13 @@ Schutzgitter:
 
 Stahldraht X 2 mm: Maschenweite 10 mm
 
-55
-
-941.411
-
-Handel
-
-Anhang 9.1
-(Art. 75 Abs. 1 und 76 Abs. 2)
-
-Lager- oder Magazingebäude über Tag
-
 56
 
 Sprengstoffverordnung
 
 941.411
-Anhang 9.2
-(Art. 77 Abs. 2 und 3)
+Anhang 9.1
+(Art. 75 Abs. 1 und 76 Abs. 2)
 
 Lager- oder Magazingebäude über Tag
 
@@ -3497,13 +3498,24 @@ Lager- oder Magazingebäude über Tag
 
 941.411
 
+Handel
+
+Anhang 9.2
+(Art. 77 Abs. 2 und 3)
+
+Lager- oder Magazingebäude über Tag
+
 58
 
-Handel
+Sprengstoffverordnung
 
 941.411
 
-Sprengstoffverordnung
+59
+
+941.411
+
+Handel
 
 Anhang 10.1
 (Art. 83 Abs. 1)
@@ -3527,11 +3539,11 @@ Maschenweite höchstens 10 cm (auch Netz)
 
 Über Tag mit Erdmaterial überdeckt oder in festem Fels
 
-59
+60
 
 941.411
 
-Handel
+Sprengstoffverordnung
 
 Anhang 10.2
 (Art. 83 Abs. 2)
@@ -3561,11 +3573,12 @@ Armierung:
 S 500 (Norm SIA 162) Mindestdurchmesser 10 mm
 Maschenweite höchstens 10 cm (auch Netz)
 
-60
-
-Sprengstoffverordnung
+61
 
 941.411
+
+Handel
+
 Anhang 11.1
 (Art. 84 Abs. 1)
 
@@ -3576,16 +3589,15 @@ A =
 B =
 C =
 
+62
+
 Fach für Zündmittel (mit dämpfendem Material ausgestattet)
 Fach für Sprengstoffe
 Sicherheitsschloss
 
-61
+Sprengstoffverordnung
 
 941.411
-
-Handel
-
 Anhang 11.2
 (Art. 84 Abs. 1, 91 Abs. 2)
 
@@ -3599,8 +3611,6 @@ D
 E
 F
 G
-
-62
 
 =
 =
@@ -3618,9 +3628,11 @@ Verschluss
 Schultertragband
 Sprengstoff
 
+63
+
 941.411
 
-Sprengstoffverordnung
+Handel
 
 Anhang 12.1
 (Art. 14 Bst. a)
@@ -3653,6 +3665,9 @@ Produkts mit den Anforderungen der Richtlinie ermöglichen. Sie müssen in dem f
 diese Bewertung erforderlichen Masse Entwurf-, Fertigungs- und Funktionsweise
 des Produkts abdecken und Folgendes enthalten, soweit dies für die Bewertung
 erforderlich ist:
+
+64
+
 –
 
 eine allgemeine Beschreibung des Baumusters;
@@ -3680,11 +3695,9 @@ die Ergebnisse der Konstruktionsberechnungen, Prüfungen usw.;
 
 Prüfbericht.
 
-63
+Sprengstoffverordnung
 
 941.411
-
-Handel
 
 4. Die benannte Stelle
 4.1 prüft die technischen Unterlagen, überprüft, ob das Baumuster in Übereinstimmung mit den technischen Unterlagen hergestellt wurde, und stellt fest, welche
@@ -3714,11 +3727,11 @@ Diese neue Zulassung wird in Form einer Ergänzung der ursprünglichen EG-Baumus
 8. Die übrigen benannten Stellen können Kopien der EG-Baumusterprüfbescheinigungen und/oder der Ergänzungen erhalten. Die Anhänge der Bescheinigungen
 werden für die übrigen benannten Stellen zur Verfügung gehalten.
 
-64
-
-Sprengstoffverordnung
+65
 
 941.411
+
+Handel
 
 9. Der Hersteller oder sein in der Gemeinschaft niedergelassener Bevollmächtigter
 bewahrt zusammen mit den technischen Unterlagen eine Kopie der EG-Baumusterprüfbescheinigung und ihrer Ergänzungen mindestens zehn Jahre lang nach Herstellung des letzten Produkts auf.
@@ -3726,13 +3739,12 @@ Sind weder der Hersteller noch sein Bevollmächtigter in der Gemeinschaft ansäs
 so fällt diese Verpflichtung zur Bereithaltung der technischen Unterlagen der Person
 zu, die für das Inverkehrbringen des Produkts auf dem Gemeinschaftsmarkt verantwortlich ist.
 
-65
+66
+
+Sprengstoffverordnung
 
 941.411
-
-Handel
-
-Anhang 12.2110
+Anhang 12.2112
 (Art. 14 Bst. a)
 
 Konformität mit der Bauart
@@ -3755,17 +3767,18 @@ genannten einschlägigen Normen oder gleichwertigen Prüfungen durchgeführt, um
 die Übereinstimmung der Produkte mit den Anforderungen der betreffenden Richtlinie zu prüfen. Stimmen eines oder mehrere der geprüften Produkte nicht mit diesen
 überein, so trifft die benannte Stelle geeignete Massnahmen.
 
-110
-
-66
+112
 
 Bereinigt gemäss Ziff. II Abs. 3 Bst. a der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 
-Sprengstoffverordnung
+67
 
 941.411
-Anhang 12.3111
+
+Handel
+
+Anhang 12.3113
 (Art. 14 Bst. a)
 
 Qualitätssicherung Produktion
@@ -3802,16 +3815,16 @@ sind systematisch und ordnungsgemäss in Form schriftlicher Massnahmen, Verfahre
 -handbücher und -berichte einheitlich ausgelegt werden.
 Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte enthalten:
 
-111
+113
+
+68
 
 Bereinigt gemäss Ziff. II Abs. 3 Bst. b der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 
-67
+Sprengstoffverordnung
 
 941.411
-
-Handel
 
 –
 
@@ -3857,11 +3870,11 @@ aus dem zugelassenen Qualitätssicherungssystem vorschriftsmässig erfüllt.
 4.2 Der Hersteller gewährt der benannten Stelle zu Inspektionszwecken Zugang zu
 den Herstellungs-, Abnahme-, Prüf- und Lagereinrichtungen und stellt ihr alle erforderlichen Unterlagen zur Verfügung. Hierzu gehören insbesondere:
 
-68
-
-Sprengstoffverordnung
+69
 
 941.411
+
+Handel
 
 –
 
@@ -3895,13 +3908,13 @@ vierter Absatz, Ziffer 4.3 und Ziffer 4.4.
 
 6. Jede benannte Stelle teilt den anderen benannten Stellen die einschlägigen Angaben über die ausgestellten bzw. zurückgezogenen Zulassungen für Qualitätssicherungssysteme mit.
 
-69
+70
 
 941.411
 
-Handel
+Sprengstoffverordnung
 
-Anhang 12.4112
+Anhang 12.4114
 (Art. 14 Bst. a)
 
 Qualitätssicherung Produkt
@@ -3941,9 +3954,7 @@ Massnahmen, Verfahren und Anweisungen zusammenzustellen. Diese Unterlagen
 über das Qualitätssicherungssystem sollen sicherstellen, dass die Qualitätssicherungsprogramme, -pläne, -handbücher und -berichte einheitlich ausgelegt werden.
 Sie müssen insbesondere eine angemessene Beschreibung folgender Punkte enthalten:
 
-112
-
-70
+114
 
 –
 
@@ -3955,9 +3966,11 @@ nach der Herstellung durchgeführte Untersuchungen und Prüfungen;
 Bereinigt gemäss Ziff. II Abs. 3 Bst. c der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 
-Sprengstoffverordnung
+71
 
 941.411
+
+Handel
 
 –
 
@@ -4005,11 +4018,11 @@ dass der Hersteller das Qualitätssicherungssystem aufrechterhält und anwendet,
 4.4 Darüber hinaus kann die benannte Stelle dem Hersteller unangemeldete Besuche abstatten. Bei diesen Besuchen kann die benannte Stelle erforderlichenfalls
 Prüfungen zur Kontrolle des ordnungsgemässen Funktionierens des Qualitätssicherungssystems durchführen oder durchführen lassen. Sie stellt dem Hersteller einen
 Bericht über den Besuch und im Fall einer Prüfung einen Prüfbericht zur Verfügung.
-71
+72
+
+Sprengstoffverordnung
 
 941.411
-
-Handel
 
 5. Der Hersteller hält mindestens zehn Jahre lang nach der letztmaligen Herstellung
 des Produkts folgende Unterlagen für die einzelstaatlichen Behörden zur Verfügung:
@@ -4028,12 +4041,13 @@ vierter Absatz, Ziffer 4.3 und Ziffer 4.4.
 
 6. Jede benannte Stelle teilt den anderen benannten Stellen die einschlägigen Angaben über die ausgestellten bzw. zurückgezogenen Zulassungen für Qualitätssicherungssysteme mit.
 
-72
-
-Sprengstoffverordnung
+73
 
 941.411
-Anhang 12.5113
+
+Handel
+
+Anhang 12.5115
 (Art. 14 Bst. a)
 
 Prüfung bei Produkten
@@ -4062,18 +4076,18 @@ ihre Übereinstimmung mit der in der EG-Baumusterprüfbescheinigung beschriebene
 4.2 Die benannte Stelle bringt an jedem zugelassenen Explosivstoff oder pyrotechnischen Gegenstand ihr Zeichen an bzw. lässt dieses anbringen und stellt eine Konformitätsbescheinigung über die vorgenommenen Prüfungen aus.
 4.3 Der Hersteller oder sein Bevollmächtigter muss auf Verlangen die Konformitätsbescheinigungen der benannten Stelle vorlegen können.
 
-113
+115
+
+74
 
 Bereinigt gemäss Ziff. II Abs. 3 Bst. d der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 
-73
-
 941.411
 
-Handel
+Sprengstoffverordnung
 
-Anhang 13114
+Anhang 13116
 (Art. 14 Bst. b)
 
 Einzelprüfung
@@ -4092,9 +4106,7 @@ mit den Anforderungen der Richtlinie sowie das Verständnis der Konzeption, der
 Herstellung und der Funktionsweise des Explosivstoffs oder pyrotechnischen Gegenstands zu ermöglichen.
 Der Inhalt der technischen Unterlagen muss Folgendes enthalten:
 
-114
-
-74
+116
 
 –
 
@@ -4128,11 +4140,13 @@ Prüfberichte.
 Bereinigt gemäss Ziff. II Abs. 3 Bst. e der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 
+75
+
 941.411
 
-Sprengstoffverordnung
+Handel
 
-Anhang 14115
+Anhang 14117
 (Art. 8 Abs. 1 Bst. abis, 20 Abs. 3, 21 Abs. 1, 23, Abs. 4 sowie
 110 Abs. 2 Bst. c und 2bis)
 
@@ -4171,7 +4185,9 @@ einer Kennzeichnung versehen ist, die den Anforderungen des Einfuhrlandes entspr
 
 a.
 
-115
+117
+
+76
 
 einen von blossem Auge lesbaren Teil mit dem Namen des Herstellers und
 einem alphanumerischen Code mit den Buchstaben CH zur Kennzeichnung
@@ -4182,11 +4198,9 @@ Produktecode und logistischen Informationen des Herstellers;
 Eingefügt durch Ziff. II Abs. 4 der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
 
-75
+Sprengstoffverordnung
 
 941.411
-
-Handel
 
 b.
 
@@ -4231,11 +4245,11 @@ Explosivstoffe in Patronen und lose Explosivstoffe
 Kennzeichnung auf einer Klebeetikette oder wird direkt auf jede Patrone oder jede
 Verpackungseinheit aufgedruckt. Eine entsprechende Etikette wird auf jeder Patronenschachtel angebracht.
 
-76
-
-Sprengstoffverordnung
+77
 
 941.411
+
+Handel
 
 2 Darüber hinaus können die Unternehmen eine passive inerte elektronische Etikette
 
@@ -4294,13 +4308,13 @@ Etikette wird auf jedem Behälter mit Primern und Boostern angebracht.
 
 benutzen, die auf jedem Primer und Booster angebracht wird, sowie eine entsprechende elektronische Etikette für jeden Behälter mit Primern und Boostern.
 
-77
+78
 
-941.411
+Sprengstoffverordnung
 
 9
 
-Handel
+941.411
 
 Sprengschnüre und Zündschläuche
 
@@ -4351,14 +4365,13 @@ besitzen, jederzeit feststellen können.
 erfassten Daten, einschliesslich der eindeutigen Kennzeichnung, werden
 gespeichert und während zehn Jahren ab Lieferung oder sofern bekannt ab dem
 letzten bekannten Datum nach Ablauf des Lebenszyklus des Explosivstoffs aufbewahrt, selbst wenn das betreffende Unternehmen seinen Betrieb eingestellt hat.
+79
 
-78
-
-Sprengstoffverordnung
+941.411
 
 13
 
-941.411
+Handel
 
 Verzeichnis
 
@@ -4389,17 +4402,17 @@ aller Explosivstoffe während deren Lebenszyklus und der gesamten Lieferkette mi
 mit, die die Auskünfte nach Absatz 6 ausserhalb der normalen Geschäftszeiten
 erteilen kann.
 
-79
+80
 
 941.411
 
-Handel
+Sprengstoffverordnung
 
-Anhang 15116
+Anhang 15118
 (Art. 1a Abs. 2)
 
 Entsprechungen von Ausdrücken in den Richtlinien
-2007/23/EG117 und 2008/43/EG118 und in der SprstV
+2007/23/EG119 und 2008/43/EG120 und in der SprstV
 Für die korrekte Auslegung der Richtlinien 2007/23/EG und 2008/43/EG, auf die
 diese Verordnung verweist, gelten die folgenden Entsprechungen von Ausdrücken:
 1. Ausdrücke im Deutschen
@@ -4478,18 +4491,18 @@ production sur site
 production dans des mélangeurs sur
 le lieu d’utilisation
 
-116
+118
 
 Eingefügt durch Ziff. II Abs. 4 der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
-117 Siehe entsprechende Fussnote zu Art. 1a Abs. 2
-118 Siehe entsprechende Fussnote zu Art. 1a Abs. 2.
+119 Siehe entsprechende Fussnote zu Art. 1a Abs. 2
+120 Siehe entsprechende Fussnote zu Art. 1a Abs. 2.
 
-80
+81
 
 941.411
 
-Sprengstoffverordnung
+Handel
 
 3. Ausdrücke im Italienischen
 In der EU verwendeter Ausdruck
@@ -4525,13 +4538,13 @@ produzione «in loco»
 produzione in caricatori sul luogo
 d’utilizzazione
 
-81
+82
 
 941.411
 
-Handel
+Sprengstoffverordnung
 
-Anhang 16119
+Anhang 16121
 (Art. 119a Abs. 5)
 
 Zulassung
@@ -4571,9 +4584,15 @@ Gebühr
 
 Für die Zulassung ist eine Gebühr von 50–3000 Franken zu entrichten.
 
-119
-
-82
+121
 
 Eingefügt durch Ziff. II Abs. 4 der V vom 12. Mai 2010, in Kraft seit 1. Juli 2010
 (AS 2010 2229).
+
+83
+
+941.411
+
+84
+
+Handel
