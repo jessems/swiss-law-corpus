@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2012-02-29"
-source: "https://www.lexfind.ch/tolv/179748/fr"
+version: "2012-04-04"
+source: "https://www.lexfind.ch/tolv/179749/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -248,8 +248,11 @@ b) instance d'indemnisation prévue par la loi fédérale sur l'aide aux victime
 5 En dérogation à l’alinéa 1, le membre de la commission foncière agricole, exerçant la fonction de secrétaire-juriste en application de l’article 2, alinéa 2, du règlement d’exécution de la
 loi d’application de la loi fédérale sur le droit foncier rural, du 26 janvier 1994, est rémunéré pour les travaux extraordinaires effectués, tels que rédaction d’un jugement, d’une décision,
 d’un arrêt ou d’un projet d’arrêté, à raison de 150 F par heure.(3)
-6 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
-est rattachée.(3)
+6 En dérogation aux alinéas 1 et 2, les membres de la commission cantonale pour les expériences sur les animaux sont rémunérés de la façon suivante :
+a) un forfait de 120 F par dossier rapporteur;
+b) un forfait de 20 F par dossier lecteur. (9)
+7 La demande de paiement est présentée, datée et signée, avec le visa d’approbation de la présidence de la commission au secrétariat général du département auquel la commission
+est rattachée.(9)
 Art. 25 Tâches extraordinaires
 1 La présidence ou le membre d’une commission qui doit fournir, en dehors des séances, des travaux de rédaction ou de recherche dépassant sensiblement le cadre des activités
 ordinaires, tels qu’un rapport détaillé ou une décision motivée sur un dossier traité en commission, a droit à une indemnité supplémentaire, sur la base d’un décompte détaillé dûment
@@ -276,10 +279,10 @@ indemnités et les aides financières, du 15 décembre 2005, pour autant que l�
 100 000 F.
 
 Chapitre V Information du public
+
 Art. 31 Conseil d’Etat
 1 Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les arrêtés de nomination des membres des commissions officielles.
 2 Conformément à l’article 14, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les rapports annuels d’activité des commissions, dans les 4 semaines qui suivent
-
 leur réception.
 Art. 32 Chancellerie d’Etat et départements
 1 La chancellerie d’Etat établit la liste des commissions officielles, disponible par voie électronique.
@@ -332,12 +335,14 @@ Entrée en vigueur
 15.06.2011
 21.09.2011
 22.02.2012
+28.03.2012
 
 20.01.2011
 14.04.2011
 23.06.2011
 29.09.2011
 29.02.2012
+04.04.2012
 
 Modifications :
 1. n. : 7/k
@@ -349,3 +354,4 @@ a. : 6/k (d. : 6/l-w >> 6/k-v)
 6. n. : 8/t; n.t. : 8/s
 7. a. : 4/v
 8. a. : 4/w
+9. n. : (d. : 24/6 >> 24/7) 24/6
