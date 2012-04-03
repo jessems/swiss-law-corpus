@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Übereinkommen vom 12. November 1974 über die Registrierung von in den Weltraum gestarteten Gegenständen"
 lang: "de"
-version: "2007-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20070924/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20070924-de-pdf-a.pdf"
+version: "2012-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20120404/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20120404-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 5. Dezember 19772
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Februar 1978
 In Kraft getreten für die Schweiz am 15. Februar 1978
 
-(Stand am 24. September 2007)
+(Stand am 4. April 2012)
 
 Die Vertragsstaaten,
 In Anerkennung des gemeinsamen Interesses der gesamten Menschheit an der Förderung der Erforschung und Nutzung des Weltraums zu friedlichen Zwecken,
@@ -86,14 +86,14 @@ Bedeutet der Ausdruck «Registerstaat» einen Startstaat, in dessen Register
 ein Weltraumgegenstand in Übereinstimmung mit Artikel II eingetragen ist.
 
 Art. II
-1 Wird ein Weltraumgegenstand in eine Erdumlaufbahn oder darüber hinaus gestar-
+1 Wird ein Weltraumgegenstand in eine Erdumlaufbahn oder darüber hinaus ge-
 
-tet, so registriert der Startstaat den Weltraumgegenstand durch eine Eintragung in
-ein entsprechendes von ihm zu führendes Register. Der Startstaat benachrichtigt den
-Generalsekretär der Vereinten Nationen von der Einrichtung dieses Registers.
-2 Gibt es in Bezug auf einen solchen Weltraumgegenstand zwei oder mehr Startstaa-
+startet, so registriert der Startstaat den Weltraumgegenstand durch eine Eintragung
+in ein entsprechendes von ihm zu führendes Register. Der Startstaat benachrichtigt
+den Generalsekretär der Vereinten Nationen von der Einrichtung dieses Registers.
+2 Gibt es in Bezug auf einen solchen Weltraumgegenstand zwei oder mehr Start-
 
-ten, so legen sie gemeinsam fest, welcher von ihnen den Gegenstand in Übereinstimmung mit Absatz 1 registriert, wobei Artikel VIII des Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung
+staaten, so legen sie gemeinsam fest, welcher von ihnen den Gegenstand in Übereinstimmung mit Absatz 1 registriert, wobei Artikel VIII des Vertrags über die Grundsätze zur Regelung der Tätigkeiten von Staaten bei der Erforschung und Nutzung
 des Weltraums einschliesslich des Mondes und anderer Himmelskörper6 zu berücksichtigen ist; entsprechende Übereinkünfte, die zwischen den Startstaaten hinsichtlich Hoheitsgewalt und Kontrolle über den Weltraumgegenstand und dessen Besatzung geschlossen worden sind oder künftig geschlossen werden, bleiben unberührt.
 3 Der Inhalt des Registers und die Bedingungen, unter denen es geführt wird, wer-
 
@@ -245,7 +245,7 @@ Zu Urkund dessen haben die von ihren Regierungen hierzu gehörig befugten Unterz
 
 Weltraumrecht
 
-Geltungsbereich am 24. September 20078
+Geltungsbereich am 4. April 20128
 Vertragsstaaten
 
 Ratifikation
@@ -266,6 +266,7 @@ Bulgarien
 Chile
 China
 Hongkonga
+Costa Rica
 Dänemark
 Deutschland
 EUMETSAT
@@ -278,20 +279,18 @@ Italien
 Japan
 Kanada
 Kasachstan
+Katar
+Korea (Nord-)
 Korea (Süd-)
 Kuba
 Libanon
+Libyen
 Liechtenstein
 Mexiko
 Mongolei
 Montenegro
 Niederlandeb
 Aruba
-Niederländische Antillen
-Niger
-Norwegen
-Österreich
-Pakistan
 
 9. März
 2007 B
@@ -312,6 +311,8 @@ Pakistan
 12. Dezember 1988 B
 6. Juni
 1997 B
+14. Oktober
+2010 B
 1. April
 1977
 16. Oktober
@@ -337,6 +338,8 @@ Pakistan
 12. Dezember 1988
 1. Juli
 1997
+14. Oktober
+2010
 1. April
 1977
 16. Oktober
@@ -360,12 +363,18 @@ Pakistan
 1976
 11. Januar
 2001 B
+14. März
+2012 B
+10. März
+2009 B
 14. Oktober
 1981 B
 10. April
 1978 B
 12. April
 2006 B
+8. Januar
+2010 B
 26. Februar
 1999 B
 1. März
@@ -374,18 +383,6 @@ Pakistan
 1985
 23. Oktober
 2006 N
-26. Januar
-1981 B
-24. Dezember 1985
-26. Januar
-1981
-22. Dezember 1976
-28. Juni
-1995 B
-6. März
-1980
-27. Februar
-1986
 
 2. Januar
 1979
@@ -402,12 +399,18 @@ Pakistan
 15. September 1976
 11. Januar
 2001
+14. März
+2012
+10. März
+2009
 14. Oktober
 1981
 10. April
 1978
 12. April
 2006
+8. Januar
+2010
 26. Februar
 1999
 1. März
@@ -416,26 +419,21 @@ Pakistan
 1985
 3. Juni
 2006
-26. Januar
-1981
+
+24. Dezember 1985
+
 1. Januar
-1986
-26. Januar
-1981
-22. Dezember 1976
-28. Juni
-1995
-6. März
-1980
-27. Februar
-1986
 
 8
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+1986
+
+AS 1978 245, 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115,
+2007 5197 und 2012 2027. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA
+www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
 
 0.790.3
 
@@ -448,8 +446,15 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
-Inkrafttreten
-
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba
+Sint Maarten
+Niger
+Nigeria
+Norwegen
+Österreich
+Pakistan
 Peru
 Polen
 Russland
@@ -460,6 +465,7 @@ Seychellen
 Slowakei
 Spanien
 St. Vincent und die Grenadinen
+Südafrika
 Tschechische Republik
 Türkei*
 Ukraine
@@ -474,6 +480,36 @@ Souveränität des Vereinigten
 Königreichs
 Zypern**
 
+26. Januar
+
+*
+**
+
+a
+
+b
+
+Inkrafttreten
+
+1981
+
+26. Januar
+
+1981
+
+26. Januar
+1981
+26. Januar
+1981
+22. Dezember 1976
+6. Juli
+2009 B
+28. Juni
+1995 B
+6. März
+1980
+27. Februar
+1986
 21. März
 1979 B
 22. November 1978
@@ -491,6 +527,8 @@ Zypern**
 20. Dezember 1978 B
 27. April
 1999 N
+27. Januar
+2012 B
 22. Februar
 1993 N
 21. Juni
@@ -507,6 +545,19 @@ Zypern**
 30. März
 1978
 
+26. Januar
+1981
+26. Januar
+1981
+22. Dezember 1976
+6. Juli
+2009
+28. Juni
+1995
+6. März
+1980
+27. Februar
+1986
 21. März
 1979
 22. November 1978
@@ -523,6 +574,8 @@ Zypern**
 20. Dezember 1978
 27. Oktober
 1979
+27. Januar
+2012
 1. Januar
 1993
 21. Juni
@@ -545,13 +598,6 @@ Zypern**
 30. März
 6. Juli
 
-*
-**
-
-a
-
-b
-
 1978
 1978 B
 
@@ -560,14 +606,12 @@ b
 
 Vorbehalte und Erklärungen
 Einwendungen
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/
-eingesehen oder bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder bei der DV/EDA,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 Vom 30. März 1978 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1.
-Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
-China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen
-seit dem 1. Juli 1997 auch in der SAR Hongkong.
+Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong.
 Für das Königreich in Europa.
 
 7

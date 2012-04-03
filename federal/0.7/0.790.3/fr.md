@@ -4,8 +4,8 @@ sr: "0.790.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/240_240_240"
 title: "Convention du 12 novembre 1974 sur l'immatriculation des objets lancés dans l'espace extra-atmosphérique"
 lang: "fr"
-version: "2007-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20070924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20070924-fr-pdf-a.pdf"
+version: "2012-04-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/240_240_240/20120404/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-240_240_240-20120404-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 5 décembre 19771
 Instrument de ratification déposé par la Suisse le 15 février 1978
 Entrée en vigueur pour la Suisse le 15 février 1978
 
-(Etat le 24 septembre 2007)
+(Etat le 4 avril 2012)
 
 Les Etats parties à la présente Convention,
 Reconnaissant qu’il est de l’intérêt commun de l’humanité tout entière de favoriser
@@ -218,9 +218,11 @@ de chaque signature, de la date du dépôt de chaque instrument de ratification 
 présente Convention ou d’adhésion à la présente Convention, de la date d’entrée en
 vigueur de la Convention, ainsi que de toute autre communication.
 Art. IX
-Tout Etat partie à la présente Convention peut proposer des amendements à la Convention. Les amendements prendront effet à l’égard de chaque Etat partie à la Convention acceptant les amendements dès qu’ils auront été acceptés par la majorité des
-Etats parties à la Convention et, par la suite, pour chacun des autres Etats parties à la
-Convention, à la date de son acceptation desdits amendements.
+Tout Etat partie à la présente Convention peut proposer des amendements à la
+Convention. Les amendements prendront effet à l’égard de chaque Etat partie à la
+Convention acceptant les amendements dès qu’ils auront été acceptés par la majorité
+des Etats parties à la Convention et, par la suite, pour chacun des autres Etats parties
+à la Convention, à la date de son acceptation desdits amendements.
 
 4
 
@@ -258,7 +260,7 @@ Suivent les signatures
 
 Droit spatial
 
-Champ d'application le 24 septembre 20075
+Champ d'application le 4 avril 20125
 Etats parties
 
 Ratification
@@ -266,6 +268,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Afrique du Sud
 Agence spatiale européenne (ASE)
 Algérie
 Allemagne
@@ -282,7 +285,9 @@ Chili
 Chine
 Hong Konga
 Chypre**
+Corée (Nord)
 Corée (Sud)
+Costa Rica
 Cuba
 Danemark
 Emirats arabes unis
@@ -298,13 +303,11 @@ Italie
 Japon
 Kazakhstan
 Liban
+Libye
 Liechtenstein
 Mexique
-Mongolie
-Monténégro
-Niger
-Norvège
 
+27 janvier
 2 janvier
 9 mars
 16 octobre
@@ -321,6 +324,8 @@ Norvège
 12 décembre
 6 juin
 6 juillet
+10 mars
+14 octobre
 14 octobre
 10 avril
 1er avril
@@ -337,12 +342,9 @@ Norvège
 20 juin
 11 janvier
 12 avril
+8 janvier
 26 février
 1er mars
-10 avril
-23 octobre
-22 décembre
-28 juin
 
 5
 
@@ -350,6 +352,7 @@ Norvège
 
 Entrée en vigueur
 
+2012 A
 1979
 2007 A
 1979
@@ -366,7 +369,9 @@ Entrée en vigueur
 1988 A
 1997 A
 1978 A
+2009 A
 1981 A
+2010 A
 1978 A
 1977
 2000 A
@@ -382,13 +387,12 @@ Entrée en vigueur
 1983 A
 2001 A
 2006 A
+2010 A
 1999 A
 1977
-1985
-2006 S
-1976
-1995 A
 
+27 janvier
+2012
 2 janvier
 1979
 9 mars
@@ -416,8 +420,12 @@ Entrée en vigueur
 1997
 6 juillet
 1978
+10 mars
+2009
 14 octobre
 1981
+14 octobre
+2010
 10 avril
 1978
 1er avril
@@ -443,20 +451,16 @@ Entrée en vigueur
 2001
 12 avril
 2006
+8 janvier
+2010
 26 février
 1999
 1er mars
 1977
-10 avril
-1985
-3 juin
-2006
-22 décembre 1976
-28 juin
-1995
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+RO 1979 1565, 1982 1738, 1985 1694, 1987 1220, 1990 1997, 2004 4115, 2007 5197 et
+2012 2027. Une version du champ d’application mise à jour est publiée sur le site web du
+DFAE (www.dfae.admin.ch/traites).
 
 0.790.3
 
@@ -469,12 +473,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Mongolie
+Monténégro
+Niger
+Nigéria
+Norvège
 Pakistan
 Pays-Basb
 Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Pologne
+Qatar
 République tchèque
 Royaume-Uni
 Anguilla
@@ -491,42 +505,82 @@ Turquie*
 Ukraine
 Uruguay
 
+10 avril
+23 octobre
+22 décembre
+6 juillet
+28 juin
 27 février
 26 janvier
 26 janvier
 24 décembre
-21 mars
-22 novembre
-22 février
-30 mars
-30 mars
+26 janvier
 
+1985
+2006 S
+1976
+2009 A
+1995 A
 1986
 1981 A
 1981
 1985
-1979 A
-1978
-1993 S
-1978
-1978
+1981
 
+10 avril
+3 juin
+22 décembre
+6 juillet
+28 juin
 27 février
 26 janvier
 26 janvier
 1er janvier
+26 janvier
+
+1985
+2006
+1976
+2009
+1995
+1986
+1981
+1981
+1986
+1981
+
+26 janvier
+26 janvier
 21 mars
 22 novembre
+14 mars
+22 février
+30 mars
+30 mars
+
+1981
+1981
+1979 A
+1978
+2012 A
+1993 S
+1978
+1978
+
+26 janvier
+26 janvier
+21 mars
+22 novembre
+14 mars
 1er janvier
 30 mars
 30 mars
 
-1986
 1981
 1981
-1986
 1979
 1978
+2012
 1993
 1978
 1978
@@ -582,13 +636,17 @@ Uruguay
 *
 **
 
+a
+
+b
+
 Entrée en vigueur
 
 Réserves et déclarations
 Objections
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Les textes originaux peuvent être consultés sous: www.untreaty.un.org/
-ou obtenus à la DDIP/DFAE, Section des traités internationaux, 3003 Berne.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes originaux
+peuvent être consultés sous: www.untreaty.un.org/ ou obtenus à la DDIP/DFAE, Section
+des traités internationaux, 3003 Berne.
 Du 30 mars 1978 au 30 juin 1997, la Convention était applicable à Hong Kong sur la base
 d'une déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
@@ -596,16 +654,4 @@ populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la Conv
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997
 Pour le Royaume en Europe
 
-a
-
-b
-
-.
-
 7
-
-0.790.3
-
-8
-
-Droit spatial
