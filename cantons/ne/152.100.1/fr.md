@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.1"
 title: "Arrêté concernant la réorganisation et la gestion des achats effectués par les unités de l’administration cantonale et les entités autonomes"
 lang: "fr"
-version: "2010-03-10"
-source: "https://www.lexfind.ch/tolv/64038/fr"
+version: "2012-04-04"
+source: "https://www.lexfind.ch/tolv/64039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12241"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 concernant la réorganisation et la gestion des achats
 effectués par les unités de l’administration cantonale et
 les entités autonomes (arrêté sur les achats)
+
+Etat au
+4 avril 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -46,7 +49,7 @@ CHAPITRE 2
 Organisation
 Commission
 
-Art. 3 1Il est créé une commission de la coordination des achats (ci-après la
+Art. 32) 1Il est créé une commission de la coordination des achats (ci-après la
 commission).
 2
 
@@ -56,16 +59,10 @@ justice, de la sécurité et des finances.
 
 Elle est composée:
 
-–
-–
-–
-–
-
-de la cheffe ou du chef de l’office d’organisation;
-de la cheffe ou du chef du service du matériel et des imprimés;
-de la cheffe ou du chef du service financier;
-de la ou du responsable des achats.
-
+a) de la cheffe ou du chef de l'office d'organisation;
+b) de la cheffe ou du chef du service d'achat, de logistique et des imprimés;
+c) de la cheffe ou du chef du service financier;
+d) de la coordinatrice ou du coordinateur des achats.
 4
 
 A la demande de la présidente ou du président, d’autres personnes peuvent
@@ -76,13 +73,15 @@ o
 FO 2010 N 11
 1)
 RSN 152.100
+2)
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
 
 1
 
 152.100.1
 5
 
-Le service du matériel et des imprimés assume le secrétariat de la
+Le service d'achat, de logistique et des imprimés assume le secrétariat de la
 commission ainsi que la préparation et le suivi des décisions prises par la
 commission.
 Compétences:
@@ -94,12 +93,12 @@ procédures d’achat.
 
 Elle communique son préavis ou ses décisions aux secrétariats généraux des
 départements.
-2. Service du
-matériel et des
-imprimés
+2. Service d'achat, Art. 53) 1Le service d'achat, de logistique et des imprimés
+de logistique et central acheteur pour les produits dont il a la responsabilité.
+des imprimés
 
-Art. 5 1Le service du matériel et des imprimés est un service central acheteur
-pour les produits dont il a la responsabilité.
+est un service
+
 2
 
 Il est également responsable de la coordination, de l'appui et de la supervision
@@ -107,19 +106,39 @@ des achats effectués par l’ensemble des unités et entités énumérées à
 l’article 2.
 3
 
-La ou le responsable des achats fait partie du service du matériel et des
-imprimés.
+Abrogé
+
 4
 
-Le service du matériel et des imprimés établit des directives opérationnelles
-qui complètent les règles de gestion.
-3. Services
+Le service d'achat, de logistique et des imprimés établit des directives
+opérationnelles qui complètent les règles de gestion.
+3. La coordinatrice Art. 5a4) 1La coordinatrice ou le coordinateur des achats fait partie du service
+ou le
+d'achat, de logistique et des imprimés.
+coordinateur
+2
+des achats
+La coordinatrice ou le coordinateur des achats participe aux processus
+
+d'acquisition de biens par les services centraux acheteurs, tels que désignés
+par la chancellerie d'Etat.
+3
+
+La coordinatrice ou le coordinateur des achats est informé des achats
+d'investissement budgétisés et peut intervenir selon les règles de gestion
+définies dans les directives.
+4
+
+La coordinatrice ou le coordinateur des achats appuie les services dans le
+domaine des achats et collabore de concert avec le service prescripteur et
+demandeur dans le cadre du processus achat.
+4. Services
 centraux
 
 Art. 6 Les services centraux acheteurs sont responsables de certaines
 familles de produits et des prestations de services pour l'ensemble de l'Etat.
 
-4. Unités
+5. Unités
 administratives
 
 Art. 7 Les unités administratives peuvent acquérir des produits et des
@@ -135,42 +154,38 @@ a) assurer la transparence des achats;
 b) respecter la législation sur les marchés publics;
 c) baisser les coûts d'achats en préservant une qualité de service;
 d) privilégier les fournisseurs orientés sur le développement durable.
-
-Règles de gestion
-
-Art. 9 Les règles de gestion à respecter sont les suivantes:
-a) évaluer, par la ou le responsable des achats, l'intérêt à établir un contratcadre pour tous les produits et prestations de services achetés plusieurs
-fois dans l'année ou en cas d'achat important représentant un montant
-supérieur à 25.000 francs;
-b) les contrats-cadres sont validés par la ou le responsable des achats;
-c) définir, par la ou le responsable des achats, pour tous les services qui ne
-possèdent pas les connaissances suffisantes, un cadre général et valider
-tous les appels d'offres supérieurs à 100.000 francs qui doivent respecter la
-législation sur les marchés publics;
-d) définir les produits et prestations de services sous la responsabilité des
-services centraux acheteurs;
+3)
+4)
 
 2
 
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
+Introduit par A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
+
 152.100.1
-e) chercher à optimaliser, lors des achats, le coût des produits et prestations
-de services avec la qualité du service;
-f) superviser, par la ou le responsable des achats, tous les achats supérieurs
-à 5000 francs qui ne sont pas gérés par les services centraux acheteurs;
-g) demander, pour les nouveaux achats d’un montant supérieur à 10.000
-francs, au minimum trois appels d’offres dans les cas où la procédure de
-gré à gré peut être appliquée;
-h) interdire aux services centraux de déléguer aux services demandeurs
-l'achat de produits et prestations de services dont ils ont la responsabilité;
-i) définir, par les services centraux acheteurs, les spécifications standards des
-produits et prestations de services dont ils ont la responsabilité.
+Règles de gestion
+
+Art. 95) Le service d'achat, de logistique et des imprimés fixe dans une
+directive les modalités pratiques concernant les achats par les services
+centraux acheteurs ainsi que les achats d'investissement, notamment les
+valeurs-seuils déterminant les compétences desdits services et les règles
+applicables aux conclusions de contrats.
+a) Abrogée
+b) Abrogée
+c) Abrogée
+d) Abrogée
+e) Abrogée
+f) Abrogée
+g) Abrogée
+h) Abrogée
+i) Abrogée.
 
 CHAPITRE 4
 Information et outil de gestion
 Information
 
-Art. 10 Un site Intranet "achats" est tenu à jour par le service du matériel et
-des imprimés.
+Art. 106) Un site Intranet "achats" est tenu à jour par le service d'achat, de
+logistique et des imprimés.
 
 Outil de gestion
 
@@ -190,5 +205,11 @@ Art. 13 1Le présent arrêté entre en vigueur immédiatement.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+5)
+6)
+
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
 
 3
