@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.05"
 title: "Règlement d’organisation du Département de l’éducation, de la culture et des sports"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/58635/fr"
+version: "2012-04-04"
+source: "https://www.lexfind.ch/tolv/58637/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11085"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d’organisation du Département de l’éducation,
 de la culture et des sports
 
 Etat au
-er
-1 août 2011
+4 avril 2012
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -239,9 +238,9 @@ l’information et de la communication dans les écoles neuchâteloises du
 degré secondaire 2, dans le cadre des lignes stratégiques définies par le
 comité de pilotage;
 f) la formation secondaire dans les écoles chargées des filières de maturité
-gymnasiale et du certificat de culture générale (degré secondaire 2),
-supervisée par le bureau des lycées académiques neuchâtelois;
+gymnasiale et du certificat de culture générale (degré secondaire 2);
 g) l'enseignement universitaire;
+
 9)
 
 Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
@@ -250,7 +249,9 @@ RSN 410.131.6
 er
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
 er
-2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+2010, A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011 et A du 4
+er
+avril 2012 (FO 2012 N° 15) avec effet au 1 mai 2012
 10)
 
 3
@@ -260,7 +261,10 @@ h) la recherche du niveau tertiaire;
 i) les hautes écoles spécialisées;
 j) la formation initiale et continue du corps enseignant en HEP;
 k) l'information et le conseil des jeunes et des adultes, dans le respect de la loi
-sur l'orientation scolaire et professionnelle.
+sur l'orientation scolaire et professionnelle;
+l) l'aide à l'insertion en formation professionnelle des jeunes de moins de 30
+ans, dans le respect de la loi sur le fonds pour l'insertion professionnelle
+des personnes de moins de 30 ans.
 Service des
 hautes écoles et
 de la recherche
@@ -310,10 +314,7 @@ Service des sports
 Art. 12 Le service des sports a pour champ d’activité:
 a) l'encouragement, la promotion et la coordination des activités sportives, en
 collaboration avec les autorités et organisations compétentes en la matière;
-b) la surveillance des projets de construction et du développement des
-installations sportives, en collaboration avec les communes, les écoles et
-les organisations sportives;
-c) la responsabilité du mouvement Jeunesse et Sport;
+
 12)
 
 er
@@ -336,6 +337,10 @@ RSN 451.20
 4
 
 152.100.05
+b) la surveillance des projets de construction et du développement des
+installations sportives, en collaboration avec les communes, les écoles et
+les organisations sportives;
+c) la responsabilité du mouvement Jeunesse et Sport;
 d) l’administration des fonds provenant de la Confédération, du canton ou de
 toute autre source.
 Statistiques
