@@ -4,8 +4,8 @@ sr: "0.812.121.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/76"
 title: "Übereinkommen vom 20. Dezember 1988 der Vereinten Nationen gegen den unerlaubten Verkehr mit Betäubungsmitteln und psychotropen Stoffen (mit Anlage)"
 lang: "de"
-version: "2007-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20070417/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20070417-de-pdf-a.pdf"
+version: "2012-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20120405/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20120405-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 16. März 20052
 Schweizerische Ratifikationsurkunde hinterlegt am 14. September 2005
 In Kraft getreten für die Schweiz am 13. Dezember 2005
 
-(Stand am 17. April 2007)
+(Stand am 5. April 2012)
 
 Die Vertragsparteien dieses Übereinkommens,
 tief besorgt über Ausmass und Zunahme der unerlaubten Gewinnung von Betäubungsmitteln und psychotropen Stoffen, der unerlaubten Nachfrage nach solchen
@@ -78,14 +78,11 @@ in Erkenntnis der Notwendigkeit, die Massnahmen zu verstärken und zu ergänzen,
 im Einheitsübereinkommen von 1961 über Betäubungsmittel3, in jenem Übereinkommen in der durch das Protokoll von 1972 zur Änderung des Einheitsübereinkommens von 19614 geänderten Fassung5 sowie im Übereinkommen von 1971 über
 psychotrope Stoffe6 vorgesehen sind, um dem Ausmass und Umfang des unerlaubten
 Verkehrs sowie seinen schwerwiegenden Folgen entgegenzuwirken;
-sowie in Erkenntnis der Bedeutung, die einer Verstärkung und einem Ausbau wirksamer rechtlicher Mittel für die internationale Zusammenarbeit in Strafsachen
-zukommt, um die internationalen kriminellen Tätigkeiten des unerlaubten Verkehrs
-zu bekämpfen;
+sowie in Erkenntnis der Bedeutung, die einer Verstärkung und einem Ausbau wirksamer rechtlicher Mittel für die internationale Zusammenarbeit in Strafsachen zukommt, um die internationalen kriminellen Tätigkeiten des unerlaubten Verkehrs zu
+bekämpfen;
 in dem Wunsch, ein umfassendes, wirksames und anwendbares internationales
-Übereinkommen zu schliessen, das besonders gegen den unerlaubten Verkehr
-gerichtet ist und den verschiedenen Erscheinungsformen des Gesamtproblems
-Rechnung trägt, insbesondere solchen, die in den im Bereich der Betäubungsmittel
-und psychotropen Stoffen bestehenden Verträgen nicht behandelt sind,
+Übereinkommen zu schliessen, das besonders gegen den unerlaubten Verkehr gerichtet ist und den verschiedenen Erscheinungsformen des Gesamtproblems Rechnung trägt, insbesondere solchen, die in den im Bereich der Betäubungsmittel und
+psychotropen Stoffen bestehenden Verträgen nicht behandelt sind,
 kommen hiermit wie folgt überein:
 
 3
@@ -137,8 +134,7 @@ Wirtschafts- und Sozialrats der Vereinten Nationen;
 
 f)
 
-der Ausdruck «Einziehung», der gegebenenfalls den Verfall umfasst,
-bezeichnet die dauernde Entziehung von Vermögensgegenständen aufgrund
+der Ausdruck «Einziehung», der gegebenenfalls den Verfall umfasst, bezeichnet die dauernde Entziehung von Vermögensgegenständen aufgrund
 einer von einem Gericht oder einer anderen zuständigen Behörde getroffenen
 Entscheidung;
 
@@ -233,9 +229,8 @@ der aufgrund von Änderungen nach Artikel 12 jeweils gültigen Fassung;
 
 u)
 
-der Ausdruck «Transitstaat» bezeichnet einen Staat, durch dessen Hoheitsgebiet unerlaubte Suchtstoffe, psychotrope Stoffe und in Tabelle I und
-Tabelle II aufgeführte Stoffe befördert werden und der weder Ursprungsort
-noch endgültiger Bestimmungsort dieser Stoffe ist.
+der Ausdruck «Transitstaat» bezeichnet einen Staat, durch dessen Hoheitsgebiet unerlaubte Suchtstoffe, psychotrope Stoffe und in Tabelle I und Tabelle II aufgeführte Stoffe befördert werden und der weder Ursprungsort noch
+endgültiger Bestimmungsort dieser Stoffe ist.
 
 Art. 2
 
@@ -271,7 +266,8 @@ das Gewinnen, Herstellen, Ausziehen, Zubereiten, Anbieten, Feilhalten,
 Verteilen, Verkaufen, Liefern – gleichviel zu welchen Bedingungen –,
 Vermitteln, Versenden – auch im Transit –, Befördern, Einführen oder
 Ausführen eines Betäubungsmittels oder psychotropen Stoffes entgegen
-dem Übereinkommen von 1961, dem Übereinkommen von 1961 in seiner geänderten Fassung oder dem Übereinkommen von 1971,
+dem Übereinkommen von 1961, dem Übereinkommen von 1961 in
+seiner geänderten Fassung oder dem Übereinkommen von 1971,
 ii) das Anbauen des Opiummohns, des Cocastrauchs oder der Cannabispflanze zum Zweck der Gewinnung von Betäubungsmitteln entgegen
 dem Übereinkommen von 1961 und dem Übereinkommen von 1961 in
 seiner geänderten Fassung,
@@ -307,9 +303,8 @@ c)
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-das Verbergen oder Verschleiern der wahren Beschaffenheit, des
-Ursprungs, des Ortes oder der Bewegung der Vermögensgegenstände,
-der Verfügung darüber oder der Rechte oder des Eigentums daran in der
+das Verbergen oder Verschleiern der wahren Beschaffenheit, des Ursprungs, des Ortes oder der Bewegung der Vermögensgegenstände, der
+Verfügung darüber oder der Rechte oder des Eigentums daran in der
 Kenntnis, dass diese Vermögensgegenstände aus einer oder mehreren in
 Übereinstimmung mit Buchstabe a umschriebenen Straftaten oder aus
 der Teilnahme an einer oder mehreren dieser Straftaten stammen;
@@ -322,12 +317,10 @@ ii) den Besitz von Gerät, Material oder in Tabelle I und Tabelle II aufgeführt
 diese Stoffe bei dem unerlaubten Anbau oder der unerlaubten Gewinnung oder Herstellung von Betäubungsmitteln oder psychotropen Stoffen oder für diese Zwecke verwendet werden oder verwendet werden
 sollen,
 iii) das öffentliche Aufstacheln oder Verleiten anderer – gleichviel durch
-welche Mittel –, eine in Übereinstimmung mit diesem Artikel
-umschriebene Straftat zu begehen oder Betäubungsmittel oder psychotrope Stoffe unerlaubt zu gebrauchen,
-iv) die Teilnahme an einer in Übereinstimmung mit diesem Artikel
-umschriebenen Straftat sowie die Vereinigung, die Verabredung, den
-Versuch, die Beihilfe, die Anstiftung, die Erleichterung und die Beratung
-in Bezug auf die Begehung einer solchen Straftat.
+welche Mittel –, eine in Übereinstimmung mit diesem Artikel umschriebene Straftat zu begehen oder Betäubungsmittel oder psychotrope
+Stoffe unerlaubt zu gebrauchen,
+iv) die Teilnahme an einer in Übereinstimmung mit diesem Artikel umschriebenen Straftat sowie die Vereinigung, die Verabredung, den Versuch, die Beihilfe, die Anstiftung, die Erleichterung und die Beratung in
+Bezug auf die Begehung einer solchen Straftat.
 
 (2) Jede Vertragspartei trifft vorbehaltlich ihrer Verfassungsgrundsätze und der
 Grundzüge ihrer Rechtsordnung die notwendigen Massnahmen, um nach ihrem
@@ -344,9 +337,7 @@ b)
 
 6
 
-Die Vertragsparteien können vorsehen, dass sich der Täter neben der Verurteilung oder Bestrafung wegen einer in Übereinstimmung mit Absatz 1
-umschriebenen Straftat Massnahmen wie zur Behandlung, Aufklärung und
-Erziehung, Nachsorge, Rehabilitation oder sozialen Wiedereingliederung
+Die Vertragsparteien können vorsehen, dass sich der Täter neben der Verurteilung oder Bestrafung wegen einer in Übereinstimmung mit Absatz 1 umschriebenen Straftat Massnahmen wie zur Behandlung, Aufklärung und Erziehung, Nachsorge, Rehabilitation oder sozialen Wiedereingliederung
 unterziehen muss.
 
 Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
@@ -355,8 +346,7 @@ Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
 
 c)
 
-Ungeachtet der Buchstaben a und b können die Vertragsparteien im Fall
-weniger schwerer Straftaten anstelle der Verurteilung oder Bestrafung Massnahmen wie zur Aufklärung und Erziehung, Rehabilitation oder sozialen
+Ungeachtet der Buchstaben a und b können die Vertragsparteien im Fall weniger schwerer Straftaten anstelle der Verurteilung oder Bestrafung Massnahmen wie zur Aufklärung und Erziehung, Rehabilitation oder sozialen
 Wiedereingliederung sowie in Fällen des Betäubungsmittel-missbrauchs zur
 Behandlung und Nachsorge vorsehen.
 
@@ -449,8 +439,7 @@ Gerichtsbarkeit
 a)
 
 trifft die notwendigen Massnahmen, um ihre Gerichtsbarkeit über die in
-Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten zu
-begründen:
+Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten zu begründen:
 i) wenn die Straftat in ihrem Hoheitsgebiet begangen worden ist,
 ii) wenn die Straftat an Bord eines Schiffes, das zur Tatzeit ihre Flagge
 führt, oder eines Luftfahrzeugs, das zur Tatzeit nach ihrem Recht eingetragen ist, begangen worden ist;
@@ -458,8 +447,7 @@ führt, oder eines Luftfahrzeugs, das zur Tatzeit nach ihrem Recht eingetragen i
 b)
 
 kann die notwendigen Massnahmen treffen, um ihre Gerichtsbarkeit über die
-in Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten zu
-begründen,
+in Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten zu begründen,
 i) wenn die Straftat von einem ihrer Staatsangehörigen oder von einer
 Person, die ihren gewöhnlichen Aufenthalt in ihrem Hoheitsgebiet hat,
 begangen worden ist,
@@ -481,9 +469,8 @@ Hoheitsgebiets zu begehen.
 a)
 
 trifft ferner die notwendigen Massnahmen, um ihre Gerichtsbarkeit über die
-in Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten zu
-begründen, wenn der Verdächtige sich in ihrem Hoheitsgebiet befindet und
-sie ihn nicht an eine andere Vertragspartei ausliefert, weil:
+in Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten zu begründen, wenn der Verdächtige sich in ihrem Hoheitsgebiet befindet und sie
+ihn nicht an eine andere Vertragspartei ausliefert, weil:
 i) die Straftat in ihrem Hoheitsgebiet oder an Bord eines Schiffes, das zur
 Tatzeit ihre Flagge führt, oder eines Luftfahrzeugs, das zur Tatzeit nach
 ihrem Recht eingetragen ist, begangen worden ist oder
@@ -492,8 +479,7 @@ ii) die Straftat von einem ihrer Staatsangehörigen begangen worden ist;
 b)
 
 kann ferner die notwendigen Massnahmen treffen, um ihre Gerichtsbarkeit
-über die in Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten zu begründen, wenn der Verdächtige sich in ihrem Hoheitsgebiet
-befindet und sie ihn nicht an eine andere Vertragspartei ausliefert.
+über die in Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten zu begründen, wenn der Verdächtige sich in ihrem Hoheitsgebiet befindet und sie ihn nicht an eine andere Vertragspartei ausliefert.
 
 (3) Dieses Übereinkommen schliesst die Ausübung einer Strafgerichtsbarkeit, die
 von einer Vertragspartei nach innerstaatlichem Recht begründet ist, nicht aus.
@@ -512,9 +498,8 @@ Wert demjenigen solcher Erträge entspricht;
 b)
 
 von Betäubungsmitteln und psychotropen Stoffen, Material und Gerät oder
-anderen Tatwerkzeugen, die zur Begehung der in Übereinstimmung mit
-Artikel 3 Absatz 1 umschriebenen Straftaten verwendet wurden oder
-bestimmt waren, zu ermöglichen.
+anderen Tatwerkzeugen, die zur Begehung der in Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten verwendet wurden oder bestimmt
+waren, zu ermöglichen.
 
 (2) Jede Vertragspartei trifft auch die gegebenenfalls notwendigen Massnahmen, um
 es ihren zuständigen Behörden zu ermöglichen, die in Absatz 1 genannten Erträge,
@@ -539,8 +524,7 @@ ii)
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-das Ersuchen an ihre zuständigen Behörden weiterleiten, um eine Einziehungsentscheidung zu erwirken und diese Entscheidung, falls sie
-erlassen wird, auszuführen oder
+das Ersuchen an ihre zuständigen Behörden weiterleiten, um eine Einziehungsentscheidung zu erwirken und diese Entscheidung, falls sie erlassen wird, auszuführen oder
 eine von der ersuchenden Vertragspartei nach Absatz 1 erlassene Einziehungsentscheidung an ihre zuständigen Behörden weiterleiten, damit
 diese Entscheidung im Rahmen des Ersuchens ausgeführt wird, soweit
 sie sich auf die in Absatz 1 genannten Erträge, Vermögensgegenstände,
@@ -556,8 +540,11 @@ Buchstabe a gestellten Ersuchens – aufgrund einer Entscheidung der ersuchten V
 
 c)
 
-Die unter den Buchstaben a und b vorgesehenen Entscheidungen oder Massnahmen werden von der ersuchten Vertragspartei nach Massgabe und vorbehaltlich ihres innerstaatlichen Rechts und ihrer Verfahrensregeln oder der
-zwei- oder mehrseitigen Verträge, Abkommen oder sonstigen Vereinbarungen getroffen, an die sie gegebenenfalls in Bezug auf die ersuchende Vertragspartei gebunden ist.
+Die unter den Buchstaben a und b vorgesehenen Entscheidungen oder
+Massnahmen werden von der ersuchten Vertragspartei nach Massgabe und
+vorbehaltlich ihres innerstaatlichen Rechts und ihrer Verfahrensregeln oder
+der zwei- oder mehrseitigen Verträge, Abkommen oder sonstigen Vereinbarungen getroffen, an die sie gegebenenfalls in Bezug auf die ersuchende
+Vertragspartei gebunden ist.
 
 d)
 
@@ -577,8 +564,7 @@ um die ersucht wird.
 
 e)
 
-Jede Vertragspartei übermittelt dem Generalsekretär den Wortlaut ihrer
-Gesetze und sonstigen Vorschriften zur Durchführung dieser Bestimmungen
+Jede Vertragspartei übermittelt dem Generalsekretär den Wortlaut ihrer Gesetze und sonstigen Vorschriften zur Durchführung dieser Bestimmungen
 sowie den Wortlaut jeder späteren Änderung dieser Gesetze und sonstigen
 Vorschriften.
 
@@ -594,13 +580,11 @@ sie dieses Übereinkommen als notwendige und ausreichende Vertragsgrundlage an.
 
 g)
 
-Die Vertragsparteien bemühen sich, zwei- oder mehrseitige Verträge,
-Abkommen oder sonstige Vereinbarungen zu schliessen, um die Wirksamkeit
+Die Vertragsparteien bemühen sich, zwei- oder mehrseitige Verträge, Abkommen oder sonstige Vereinbarungen zu schliessen, um die Wirksamkeit
 der internationalen Zusammenarbeit aufgrund dieses Artikels zu erhöhen.
 
 (5) a) Über die von einer Vertragspartei nach Absatz 1 oder 4 eingezogenen Erträge
-oder Vermögensgegenstände verfügt diese Vertragspartei nach ihrem
-innerstaatlichen Recht und Verfahren.
+oder Vermögensgegenstände verfügt diese Vertragspartei nach ihrem innerstaatlichen Recht und Verfahren.
 b)
 
 Wird eine Vertragspartei auf Ersuchen einer anderen Vertragspartei nach
@@ -642,8 +626,8 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 mit den Grundsätzen ihres innerstaatlichen Rechts und der Art der Gerichts- und
 anderen Verfahren vereinbar ist.
 (8) Dieser Artikel darf nicht so ausgelegt werden, als stehe er den Rechten gutgläubiger Dritter entgegen.
-(9) Dieser Artikel lässt den Grundsatz unberührt, dass die darin bezeichneten Massnahmen in Übereinstimmung mit dem innerstaatlichen Recht einer Vertragspartei und
-vorbehaltlich dieses Rechts festgelegt und durchgeführt werden.
+(9) Dieser Artikel lässt den Grundsatz unberührt, dass die darin bezeichneten
+Massnahmen in Übereinstimmung mit dem innerstaatlichen Recht einer Vertragspartei und vorbehaltlich dieses Rechts festgelegt und durchgeführt werden.
 Art. 6
 
 Auslieferung
@@ -688,8 +672,7 @@ Gerichtsbarkeit muss die Vertragspartei, in deren Hoheitsgebiet ein Verdächtige
 angetroffen wird, folgende Massnahmen treffen:
 a)
 
-wenn sie ihn wegen einer in Übereinstimmung mit Artikel 3 Absatz 1
-umschriebenen Straftat aus den in Artikel 4 Absatz 2 Buchstabe a dargelegten
+wenn sie ihn wegen einer in Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftat aus den in Artikel 4 Absatz 2 Buchstabe a dargelegten
 Gründen nicht ausliefert, unterbreitet sie den Fall ihren zuständigen Behörden
 zum Zweck der Strafverfolgung, sofern mit der ersuchenden Vertragspartei
 nichts anderes vereinbart ist;
@@ -747,8 +730,7 @@ Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 f)
 
 Überlassung von Originalen oder beglaubigten Abschriften einschlägiger
-Schriftstücke und Akten, einschliesslich Bank-, Finanz-, Firmen- und
-Geschäftsunterlagen;
+Schriftstücke und Akten, einschliesslich Bank-, Finanz-, Firmen- und Geschäftsunterlagen;
 
 g)
 
@@ -806,18 +788,15 @@ Zustellung gerichtlicher Schriftstücke;
 
 d)
 
-eine Beschreibung der erbetenen Rechtshilfe und Einzelheiten über
-bestimmte Verfahren, die auf Wunsch der ersuchenden Vertragspartei angewendet werden sollen;
+eine Beschreibung der erbetenen Rechtshilfe und Einzelheiten über bestimmte Verfahren, die auf Wunsch der ersuchenden Vertragspartei angewendet werden sollen;
 
 e)
 
-soweit möglich, Identität, Aufenthaltsort und Staatsangehörigkeit jeder
-betroffenen Person;
+soweit möglich, Identität, Aufenthaltsort und Staatsangehörigkeit jeder betroffenen Person;
 
 f)
 
-den Zweck, zu dem die Beweismittel, Informationen oder Massnahmen
-erbeten werden.
+den Zweck, zu dem die Beweismittel, Informationen oder Massnahmen erbeten werden.
 
 (11) Die ersuchte Vertragspartei kann ergänzende Angaben anfordern, wenn dies für
 die Erledigung des Ersuchens nach ihrem innerstaatlichen Recht notwendig erscheint
@@ -848,9 +827,7 @@ Ordnung (ordre public) oder andere wesentliche Interessen zu beeinträchtigen;
 c)
 
 wenn es den Behörden der ersuchten Vertragspartei nach ihrem innerstaatlichen Recht untersagt wäre, die Massnahme, um die ersucht wurde, in Bezug
-auf eine vergleichbare Straftat zu ergreifen, die Gegenstand von
-Ermittlungen, Strafverfolgungen oder Gerichtsverfahren unter ihrer eigenen
-Gerichtsbarkeit wäre;
+auf eine vergleichbare Straftat zu ergreifen, die Gegenstand von Ermittlungen, Strafverfolgungen oder Gerichtsverfahren unter ihrer eigenen Gerichtsbarkeit wäre;
 
 d)
 
@@ -915,8 +892,7 @@ Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
 
 0.812.121.03
 
-Vertragsparteien dies für zweckmässig erachten – der Verbindungen zu
-anderen Straftaten zu erleichtern;
+Vertragsparteien dies für zweckmässig erachten – der Verbindungen zu anderen Straftaten zu erleichtern;
 b)
 
 bei folgenden Ermittlungen in Bezug auf die in Übereinstimmung mit Artikel 3 Absatz 1 umschriebenen Straftaten internationaler Art zusammenarbeiten:
@@ -937,8 +913,7 @@ diesen Fällen achten die beteiligten Vertragsparteien darauf, dass die Souverä
 
 d)
 
-gegebenenfalls die erforderlichen Mengen an Stoffe zu Analyse- oder
-Ermittlungszwecken zur Verfügung stellen;
+gegebenenfalls die erforderlichen Mengen an Stoffe zu Analyse- oder Ermittlungszwecken zur Verfügung stellen;
 
 e)
 
@@ -979,8 +954,7 @@ Stoffe sowie der bei der Begehung dieser Straftaten verwendeten oder dazu
 bestimmten Tatwerkzeuge;
 e)
 
-Methoden zur Übertragung, Verheimlichung oder Verschleierung dieser
-Erträge, Vermögensgegenstände und Tatwerkzeuge;
+Methoden zur Übertragung, Verheimlichung oder Verschleierung dieser Erträge, Vermögensgegenstände und Tatwerkzeuge;
 
 f)
 
@@ -1054,8 +1028,7 @@ welche die Streichung eines Stoffes aus Tabelle I oder Tabelle II oder die Über
 (3) Der Generalsekretär übermittelt die Notifikation und alle ihm erheblich erscheinenden Angaben den Vertragsparteien, der Kommission und, wenn die Notifikation
 von einer Vertragspartei ausging, dem Organ. Die Vertragsparteien leiten dem
 Generalsekretär ihre Stellungnahmen zu der Notifikation sowie alle ergänzenden
-Angaben zu, die dem Organ für eine Bewertung und der Kommission für die
-Beschlussfassung dienlich sein können.
+Angaben zu, die dem Organ für eine Bewertung und der Kommission für die Beschlussfassung dienlich sein können.
 (4) Stellt das Organ bei der Prüfung des Umfangs, der Bedeutung und der Vielfalt der
 erlaubten Verwendung des Stoffes sowie der Möglichkeit der leichten Verwendung
 anderer Stoffe sowohl für erlaubte Zwecke als auch für die unerlaubte Herstellung
@@ -1067,12 +1040,9 @@ oder eines psychotropen Stoffes verwendet wird;
 
 b)
 
-dass Ausmass und Umfang der unerlaubten Herstellung eines Betäubungsmittels oder eines psychotropen Stoffes ernste volksgesundheitliche oder
-soziale Probleme aufwirft, die ein internationales Vorgehen rechtfertigen, so
+dass Ausmass und Umfang der unerlaubten Herstellung eines Betäubungsmittels oder eines psychotropen Stoffes ernste volksgesundheitliche oder soziale Probleme aufwirft, die ein internationales Vorgehen rechtfertigen, so
 leitet es der Kommission eine Bewertung des Stoffes zu, wobei es auf die zu
-erwartenden Auswirkungen der Aufnahme des Stoffes in Tabelle I oder
-Tabelle II sowohl für die erlaubte Verwendung als auch für die unerlaubte
-Herstellung hinweist, und gibt gegebenenfalls Empfehlungen zu Überwachungsmassnahmen ab, die angesichts seiner Bewertung angebracht
+erwartenden Auswirkungen der Aufnahme des Stoffes in Tabelle I oder Tabelle II sowohl für die erlaubte Verwendung als auch für die unerlaubte Herstellung hinweist, und gibt gegebenenfalls Empfehlungen zu Überwachungsmassnahmen ab, die angesichts seiner Bewertung angebracht
 wären.
 
 (5) Die Kommission kann unter Berücksichtigung der von den Vertragsparteien
@@ -1092,10 +1062,8 @@ innerhalb von 180 Tagen nach dem Datum der Notifikation des Beschlusses
 beantragt. Der Antrag auf Nachprüfung ist zusammen mit allen ihn begründenden erheblichen Angaben beim Generalsekretär zu stellen.
 b)
 
-Der Generalsekretär leitet der Kommission, dem Organ und allen Vertragsparteien Abschriften des Nachprüfungsantrags und die diesbezüglichen
-Angaben mit der Aufforderung zu, binnen 90 Tagen hierzu Stellung zu
-nehmen. Alle eingehenden Stellungnahmen werden dem Rat zur Prüfung
-vorgelegt.
+Der Generalsekretär leitet der Kommission, dem Organ und allen Vertragsparteien Abschriften des Nachprüfungsantrags und die diesbezüglichen Angaben mit der Aufforderung zu, binnen 90 Tagen hierzu Stellung zu nehmen.
+Alle eingehenden Stellungnahmen werden dem Rat zur Prüfung vorgelegt.
 
 c)
 
@@ -1130,13 +1098,12 @@ a)
 
 Sie errichtet und unterhält ein System zur Überwachung des internationalen
 Handels mit den in Tabelle I und Tabelle II aufgeführten Stoffen, um die
-Aufdeckung verdächtiger Geschäfte zu erleichtern. Diese Überwachungs-
+Aufdeckung verdächtiger Geschäfte zu erleichtern. Diese Überwachungssysteme werden in enger Zusammenarbeit mit Herstellern, Importeuren,
 
 Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
 
 0.812.121.03
 
-systeme werden in enger Zusammenarbeit mit Herstellern, Importeuren,
 Exporteuren, Grosshändlern und Einzelhändlern angewandt, welche die zuständigen Behörden über verdächtige Aufträge und Geschäfte unterrichten;
 b)
 
@@ -1185,6 +1152,7 @@ Eine Vertragspartei kann strengere oder schärfere als in diesem Absatz vorgeseh
 (11) Übermittelt eine Vertragspartei einer anderen Vertragspartei Angaben nach den
 Absätzen 9 und 10, so kann die Vertragspartei, welche die Angaben macht, von der
 Vertragspartei, die sie erhält, verlangen, dass sie alle Handels-, Geschäfts-, Wirtschafts- oder Berufsgeheimnisse oder Vertriebsverfahren vertraulich behandelt.
+
 21
 
 0.812.121.03
@@ -1259,7 +1227,8 @@ technischer Informationen sowie die Durchführung von Forschungsarbeiten
 
 c)
 
-Haben Vertragsparteien gemeinsame Grenzen, so bemühen sie sich, bei Programmen zur Ausmerzung des unerlaubten Anbaus in ihren jeweiligen
+Haben Vertragsparteien gemeinsame Grenzen, so bemühen sie sich, bei
+Programmen zur Ausmerzung des unerlaubten Anbaus in ihren jeweiligen
 Grenzgebieten zusammenzuarbeiten.
 
 (4) Die Vertragsparteien treffen geeignete Massnahmen, die darauf gerichtet sind, die
@@ -1286,8 +1255,7 @@ dazu benutzt werden, die in Übereinstimmung mit Artikel 3 Absatz 1 umschriebene
 Straftaten zu begehen; diese Massnahmen können besondere Vereinbarungen mit
 gewerblichen Beförderungsunternehmern umfassen.
 (2) Jede Vertragspartei fordert die gewerblichen Beförderungsunternehmer auf,
-zweckdienliche Vorsichtsmassnahmen zu treffen, um zu verhindern, dass ihre
-Beförderungsmittel für die Begehung von in Übereinstimmung mit Artikel 3 Absatz 1
+zweckdienliche Vorsichtsmassnahmen zu treffen, um zu verhindern, dass ihre Beförderungsmittel für die Begehung von in Übereinstimmung mit Artikel 3 Absatz 1
 umschriebenen Straftaten benutzt werden. Diese Vorsichtsmassnahmen können
 folgendes umfassen:
 23
@@ -1330,8 +1298,7 @@ Rechnungen, Ladeverzeichnisse, Zollunterlagen, Frachtbriefe und sonstige Versand
 von 1971 aufgeführten Bezeichnungen der ausgeführten Betäubungsmittel und
 psychotropen Stoffe, die ausgeführte Menge und den Namen und die Anschrift des
 Exporteurs, des Importeurs und, soweit bekannt, des Empfängers enthalten.
-(2) Jede Vertragspartei verlangt, dass zur Ausfuhr bestimmte Sendungen von
-Betäubungsmitteln und psychotropen Stoffen nicht falsch gekennzeichnet sind.
+(2) Jede Vertragspartei verlangt, dass zur Ausfuhr bestimmte Sendungen von Betäubungsmitteln und psychotropen Stoffen nicht falsch gekennzeichnet sind.
 Art. 17
 
 Unerlaubter Verkehr auf See
@@ -1356,9 +1323,8 @@ unerlaubten Verkehr benutzt wird, kann dies dem Flaggenstaat anzeigen, eine Best
 Genehmigung ersuchen, geeignete Massnahmen im Hinblick auf dieses Schiff zu
 ergreifen.
 (4) Nach Absatz 3 oder in Übereinstimmung mit den zwischen ihnen geltenden
-Verträgen oder anderweitig zwischen diesen Vertragsparteien geschlossenen
-Abkommen oder sonstigen Vereinbarungen kann der Flaggenstaat den ersuchenden
-Staat unter anderem ermächtigen:
+Verträgen oder anderweitig zwischen diesen Vertragsparteien geschlossenen Abkommen oder sonstigen Vereinbarungen kann der Flaggenstaat den ersuchenden Staat
+unter anderem ermächtigen:
 a)
 
 das Schiff anzuhalten;
@@ -1389,9 +1355,8 @@ innerhalb eines Monats über den Generalsekretär notifiziert.
 (8) Eine Vertragspartei, die eine Massnahme in Übereinstimmung mit diesem Artikel
 getroffen hat, unterrichtet den betroffenen Flaggenstaat sofort von den Ergebnissen
 dieser Massnahme.
-(9) Die Vertragsparteien erwägen den Abschluss zweiseitiger oder regionaler
-Abkommen oder sonstiger Vereinbarungen zur Durchführung oder zur Verstärkung
-der Wirksamkeit der Bestimmungen dieses Artikels.
+(9) Die Vertragsparteien erwägen den Abschluss zweiseitiger oder regionaler Abkommen oder sonstiger Vereinbarungen zur Durchführung oder zur Verstärkung der
+Wirksamkeit der Bestimmungen dieses Artikels.
 (10) Massnahmen nach Absatz 4 werden nur von Kriegsschiffen oder Militärluftfahrzeugen oder von anderen Schiffen oder Luftfahrzeugen durchgeführt, die deutlich
 als im Staatsdienst stehend gekennzeichnet und als solche erkennbar sind und die
 hierzu befugt sind.
@@ -1402,8 +1367,7 @@ hierzu befugt sind.
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-(11) Jede nach diesem Artikel getroffene Massnahme trägt der Notwendigkeit
-gebührend Rechnung, die Rechte und Pflichten sowie die Ausübung der Hoheitsbefugnisse der Küstenstaaten in Übereinstimmung mit dem Seevölkerrecht nicht zu
+(11) Jede nach diesem Artikel getroffene Massnahme trägt der Notwendigkeit gebührend Rechnung, die Rechte und Pflichten sowie die Ausübung der Hoheitsbefugnisse der Küstenstaaten in Übereinstimmung mit dem Seevölkerrecht nicht zu
 behindern oder zu beeinträchtigen.
 Art. 18
 
@@ -1430,8 +1394,7 @@ Tabelle II aufgeführten Stoffe zu enthalten;
 c)
 
 Überwachungssysteme in den Hafen- und Anlegebereichen, auf Flughäfen
-und an den Grenzkontrollstellen in Freihandelszonen und Freihäfen zu
-errichten und zu unterhalten.
+und an den Grenzkontrollstellen in Freihandelszonen und Freihäfen zu errichten und zu unterhalten.
 
 Art. 19
 
@@ -1480,11 +1443,9 @@ des Übereinkommens erlassen werden;
 
 b)
 
-Auskünfte mit Einzelheiten über Fälle unerlaubten Verkehrs in ihrem
-Hoheitsbereich, die sie wegen der Aufdeckung neuer Entwicklungen, der in
-Betracht kommenden Mengen, der Bezugsquellen der Stoffe oder der
-Methoden, deren sich die darin verwickelten Personen bedient haben, für
-wichtig halten.
+Auskünfte mit Einzelheiten über Fälle unerlaubten Verkehrs in ihrem Hoheitsbereich, die sie wegen der Aufdeckung neuer Entwicklungen, der in
+Betracht kommenden Mengen, der Bezugsquellen der Stoffe oder der Methoden, deren sich die darin verwickelten Personen bedient haben, für wichtig
+halten.
 
 (2) Die Kommission bestimmt, in welcher Weise und wann die Vertragsparteien die
 Angaben einzureichen haben.
@@ -1511,8 +1472,7 @@ kann die Kommission das Organ auf jede mit dessen Aufgaben zusammenhängende Ang
 d)
 
 trifft die Kommission in jeder ihr vom Organ nach Artikel 22 Absatz 1
-Buchstabe b zugewiesenen Angelegenheit die von ihr für zweckmässig
-erachteten Massnahmen;
+Buchstabe b zugewiesenen Angelegenheit die von ihr für zweckmässig erachteten Massnahmen;
 
 e)
 
@@ -1548,9 +1508,8 @@ b)
 
 hinsichtlich der Artikel 12, 13 und 16:
 i) kann das Organ, nachdem es aufgrund des Buchstabens a tätig geworden
-ist, die betreffende Vertragspartei auffordern, wenn es dies für
-erforderlich erachtet, die unter den gegebenen Umständen zur Durchführung der Artikel 12, 13 und 16 erforderlichen Abhilfemassnahmen zu
-treffen;
+ist, die betreffende Vertragspartei auffordern, wenn es dies für erforderlich erachtet, die unter den gegebenen Umständen zur Durchführung der
+Artikel 12, 13 und 16 erforderlichen Abhilfemassnahmen zu treffen;
 ii) behandelt das Organ, bevor es nach Ziffer iii tätig wird, seinen nach
 Buchstabe a und Ziffer i mit der betreffenden Vertragspartei geführten
 Schriftverkehr als vertraulich;
@@ -1627,8 +1586,7 @@ c)
 
 für Organisationen der regionalen Wirtschaftsintegration, die für die Aushandlung, den Abschluss und die Anwendung internationaler Übereinkünfte
 über Angelegenheiten zuständig sind, die in den Geltungsbereich dieses
-Übereinkommens fallen; Bezugnahmen in dem Übereinkommen auf Vertragsparteien, Staaten oder innerstaatliche Dienste gelten auch für diese
-Organisationen innerhalb der Grenzen ihrer Zuständigkeit.
+Übereinkommens fallen; Bezugnahmen in dem Übereinkommen auf Vertragsparteien, Staaten oder innerstaatliche Dienste gelten auch für diese Organisationen innerhalb der Grenzen ihrer Zuständigkeit.
 
 Art. 27
 
@@ -1813,13 +1771,12 @@ Schwefelsäure sind ausgenommen).
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
 
-Geltungsbereich am 17. April 20078
+Geltungsbereich am 5. April 20128
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -1831,7 +1788,7 @@ Andorra*
 Angola
 Antigua und Barbuda
 Argentinien
-Armenien
+Armenien*
 Aserbaidschan
 Äthiopien
 Australien
@@ -1858,7 +1815,7 @@ Hongkong
 Macau
 Cook-Inseln*
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark* **
 Deutschland* **
 
@@ -1997,8 +1954,8 @@ Deutschland* **
 
 34
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 2006 531, 2007 4217 und 2012 2375. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
 
@@ -2008,8 +1965,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -2020,8 +1976,7 @@ Ecuador
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Fidschi
 Finnland**
 Frankreich* **
@@ -2036,6 +1991,7 @@ Guinea
 Guinea-Bissau
 Guyana
 Haiti
+Heiliger Stuhl*
 Honduras
 Indien
 Indonesien*
@@ -2055,7 +2011,6 @@ Kanada
 Kap Verde
 Kasachstan
 Katar
-Kenia
 
 30. Juni
 1993 B
@@ -2070,19 +2025,6 @@ Kenia
 2002 B
 12. Juli
 0200 B
-
-28. September 1993
-20. Dezember 1993
-23. Mai
-2001
-11. November 1990
-19. August
-1993
-30. April
-2002
-10. Oktober
-2000
-
 31. Dezember 1990
 25. März
 1993 B
@@ -2108,6 +2050,8 @@ Kenia
 19. März
 1993 B
 18. September 1995 B
+25. Januar
+2012
 11. Dezember 1991
 27. März
 1990 B
@@ -2140,9 +2084,18 @@ Kenia
 1997 B
 4. Mai
 1990 B
-19. Oktober
-1992 B
 
+28. September 1993
+20. Dezember 1993
+23. Mai
+2001
+11. November 1990
+19. August
+1993
+30. April
+2002
+10. Oktober
+2000
 31. März
 1991
 23. Juni
@@ -2171,6 +2124,8 @@ Kenia
 17. Juni
 1993
 17. Dezember 1995
+24. April
+2012
 10. März
 1992
 11. November 1990
@@ -2202,8 +2157,6 @@ Kenia
 28. Juli
 1997
 11. November 1990
-17. Januar
-1993
 
 35
 
@@ -2215,11 +2168,11 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kenia
 Kirgisistan
 Kolumbien*
 Komoren
@@ -2246,6 +2199,7 @@ Malediven
 Mali
 Malta
 Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mazedonien
@@ -2257,13 +2211,12 @@ Mongolei
 Montenegro
 Mosambik
 Myanmar*
+Namibia
 Nepal
 Neuseeland
-Nicaragua
-Niederlande* **
-Aruba*
-Niederländische Antillen*
 
+19. Oktober
+1992 B
 7. Oktober
 1994 B
 10. Juni
@@ -2312,6 +2265,7 @@ Niederländische Antillen*
 1996 B
 28. Oktober
 1992
+5. November 2010 B
 1. Juli
 1993
 6. März
@@ -2334,17 +2288,14 @@ Niederländische Antillen*
 1998 B
 11. Juni
 1991 B
+6. März
+2009 B
 24. Juli
 1991 B
 16. Dezember 1998
-4. Mai
-1990
-8. September 1993
-10. März
-1999
-10. März
-1999
 
+17. Januar
+1993
 5. Januar
 1995
 8. September 1994
@@ -2391,6 +2342,8 @@ Niederländische Antillen*
 1996
 26. Januar
 1993
+3. Februar
+2011
 29. September 1993
 4. Juni
 2001
@@ -2408,15 +2361,11 @@ Niederländische Antillen*
 2006
 6. September 1998
 9. September 1991
+4. Juni
+2009
 22. Oktober
 1991
 16. März
-1999
-11. November 1990
-7. Dezember 1993
-10. März
-1999
-10. März
 1999
 
 36
@@ -2429,11 +2378,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Nicaragua
+Niederlande* **
+Aruba*
+Curaçao*
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)*
+Sint Maarten*
 Niger
 Nigeria
 Norwegen
@@ -2470,14 +2425,26 @@ St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika*
-Sudan
-Suriname
-Swasiland
-Syrien*
-Tadschikistan
-Tansania*
-Thailand*
 
+4. Mai
+1990
+8. September 1993
+10. März
+1999
+10. März
+1999
+
+11. November 1990
+7. Dezember 1993
+10. März
+1999
+10. März
+1999
+
+10. März
+1999
+10. März
+1999
 10. November 1992 B
 1. November 1989
 14. November 1994
@@ -2542,19 +2509,11 @@ Thailand*
 17. Mai
 1994 B
 14. Dezember 1998 B
-19. November 1993
-28. Oktober
-1992
-3. Oktober
-1995 B
-3. September 1991 B
-6. Mai
-1996 B
-17. April
-1996
-3. Mai
-2002 B
 
+10. März
+1999
+10. März
+1999
 8. Februar
 1993
 11. November 1990
@@ -2616,19 +2575,6 @@ Thailand*
 1994
 14. März
 1999
-17. Februar
-1994
-26. Januar
-1993
-1. Januar
-1996
-2. Dezember 1991
-4. August
-1996
-16. Juli
-1996
-1. August
-2002
 
 37
 
@@ -2640,11 +2586,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sudan
+Suriname
+Swasiland
+Syrien*
+Tadschikistan
+Tansania*
+Thailand*
 Togo
 Tonga
 Trinidad und Tobago
@@ -2676,6 +2628,18 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern*
 
+19. November 1993
+28. Oktober
+1992
+3. Oktober
+1995 B
+3. September 1991 B
+6. Mai
+1996 B
+17. April
+1996
+3. Mai
+2002 B
 1. August
 1990
 29. April
@@ -2732,6 +2696,19 @@ Zypern*
 25. Mai
 1990
 
+17. Februar
+1994
+26. Januar
+1993
+1. Januar
+1996
+2. Dezember 1991
+4. August
+1996
+16. Juli
+1996
+1. August
+2002
 11. November 1990
 28. Juli
 1996
@@ -2787,11 +2764,12 @@ Zypern*
 
 38
 
-Vorbehalte und Erklärungen
-Einwendungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die Originaltexte können unter: www.untreaty.un.org/ eingesehen oder
-bei der DV/EDA, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vorbehalte und Erklärungen.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
+Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
+Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Unerlaubter Verkehr mit Betäubungsmitteln und psychotropen Stoffen
 

@@ -4,8 +4,8 @@ sr: "0.812.121.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/76"
 title: "Convention du 20 décembre 1988 des Nations Unies contre le trafic illicite de stupéfiants et de substances psychotropes (avec annexe)"
 lang: "fr"
-version: "2007-04-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20070417/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20070417-fr-pdf-a.pdf"
+version: "2012-04-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/76/20120405/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-76-20120405-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 16 mars 20051
 Instrument de ratification déposé par la Suisse le 14 septembre 2005
 Entrée en vigueur pour la Suisse le 13 décembre 2005
 
-(Etat le 17 avril 2007)
+(Etat le 5 avril 2012)
 
 Les Parties à la présente Convention,
 profondément préoccupées par l’ampleur et l’augmentation de la production, de la
@@ -77,18 +77,9 @@ graves conséquences;
 reconnaissant aussi qu’il importe de renforcer et d’accroître les moyens juridiques
 efficaces de coopération internationale en matière pénale pour mettre fin aux activités criminelles internationales que représente le trafic illicite;
 désirant conclure une convention internationale globale, efficace et opérationnelle
-visant spécifiquement à lutter contre le trafic illicite, dans laquelle il soit tenu
-compte des divers aspects de l’ensemble du problème, en particulier de ceux qui ne
-sont pas traités dans les instruments internationaux existant dans le domaine des
-stupéfiants et des substances psychotropes,
+visant spécifiquement à lutter contre le trafic illicite, dans laquelle il soit tenu compte des divers aspects de l’ensemble du problème, en particulier de ceux qui ne sont
+pas traités dans les instruments internationaux existant dans le domaine des stupéfiants et des substances psychotropes,
 conviennent de ce qui suit:
-Art. 1
-
-Définitions
-
-Sauf indication expresse en sens contraire ou sauf si le contexte exige qu’il en soit
-autrement, les définitions ci-après s’appliquent à toutes les dispositions de la présente Convention:
-a)
 
 2
 3
@@ -97,8 +88,6 @@ a)
 
 2
 
-Le terme «Organe» désigne l’Organe international de contrôle des stupéfiants établi par la Convention unique sur les stupéfiants de 1961 et cette
-
 RS 0.812.121.0
 RS 0.812.121
 RS 0.812.121.01
@@ -106,78 +95,78 @@ RS 0.812.121.02
 
 Trafic illicite de stupéfiants et de substances psychotropes
 
+Art. 1
+
 0.812.121.03
 
-Convention telle que modifiée par le Protocole de 1972 portant amendement
-de la Convention unique sur les stupéfiants de 1961;
+Définitions
+
+Sauf indication expresse en sens contraire ou sauf si le contexte exige qu’il en soit
+autrement, les définitions ci-après s’appliquent à toutes les dispositions de la présente Convention:
+a)
+
+le terme «Organe» désigne l’Organe international de contrôle des stupéfiants
+établi par la Convention unique sur les stupéfiants de 1961 et cette Convention telle que modifiée par le Protocole de 1972 portant amendement de la
+Convention unique sur les stupéfiants de 1961;
+
 b)
 
-L’expression «plante de cannabis» désigne toute plante du genre cannabis;
+l’expression «plante de cannabis» désigne toute plante du genre cannabis;
 
 c)
 
-Le terme «cocaïer» désigne toute espèce d’arbustes du genre érythroxylon;
+le terme «cocaïer» désigne toute espèce d’arbustes du genre érythroxylon;
 
 d)
 
-L’expression «transporteur commercial» désigne toute personne ou entité
-publique, privée ou autre qui assure le transport de personnes, de biens ou de
+l’expression «transporteur commercial» désigne toute personne ou entité publique, privée ou autre qui assure le transport de personnes, de biens ou de
 courrier à titre onéreux;
 
 e)
 
-Le terme «Commission» désigne la Commission des stupéfiants du Conseil
+le terme «Commission» désigne la Commission des stupéfiants du Conseil
 économique et social de l’Organisation des Nations Unies;
 
 f)
 
-Le terme «confiscation» désigne la dépossession permanente de biens sur
-décision d’un tribunal ou d’une autre autorité compétente;
+le terme «confiscation» désigne la dépossession permanente de biens sur décision d’un tribunal ou d’une autre autorité compétente;
 
 g)
 
-L’expression «livraison surveillée» désigne les méthodes consistant à permettre le passage par le territoire d’un ou de plusieurs pays de stupéfiants ou
-de substances psychotropes, de substances inscrites au Tableau I ou au Tableau II annexés à la présente Convention, ou de substances qui leur sont
-substituées, expédiés illicitement ou suspectés de l’être, au su et sous le
-contrôle des autorités compétentes desdits pays, en vue d’identifier les personnes impliquées dans la commission des infractions établies conformément au paragraphe 1 de l’art. 3 de la Convention;
+l’expression «livraison surveillée» désigne les méthodes consistant à permettre le passage par le territoire d’un ou de plusieurs pays de stupéfiants ou de
+substances psychotropes, de substances inscrites au Tableau I ou au Tableau
+II annexés à la présente Convention, ou de substances qui leur sont substituées, expédiés illicitement ou suspectés de l’être, au su et sous le contrôle
+des autorités compétentes desdits pays, en vue d’identifier les personnes impliquées dans la commission des infractions établies conformément au paragraphe 1 de l’art. 3 de la Convention;
 
 h)
 
-L’expression «Convention de 1961» désigne la Convention unique sur les
+l’expression «Convention de 1961» désigne la Convention unique sur les
 stupéfiants de 1961;
 
 i)
 
-L’expression «Convention de 1961 telle que modifiée» désigne la Convention unique sur les stupéfiants de 1961 telle que modifiée par le Protocole de
+l’expression «Convention de 1961 telle que modifiée» désigne la Convention unique sur les stupéfiants de 1961 telle que modifiée par le Protocole de
 1972 portant amendement de la Convention unique sur les stupéfiants de
 1961;
 
 j)
 
-L’expression «Convention de 1971» désigne la Convention de 1971 sur les
+l’expression «Convention de 1971» désigne la Convention de 1971 sur les
 substances psychotropes;
 
 k)
 
-Le terme «Conseil» désigne le Conseil économique et social de l’Organisation des Nations Unies;
+le terme «Conseil» désigne le Conseil économique et social de l’Organisation des Nations Unies;
 
 l)
 
-Les termes «gel» ou «saisie» désignent l’interdiction temporaire du transfert,
+les termes «gel» ou «saisie» désignent l’interdiction temporaire du transfert,
 de la conversion, de la disposition ou du mouvement de biens ou le fait
 d’assumer temporairement la garde ou le contrôle de biens sur décision d’un
 tribunal ou d’une autre autorité compétente;
 
-m) L’expression «trafic illicite» désigne les infractions visées aux par. 1 et 2 de
+m) l’expression «trafic illicite» désigne les infractions visées aux par. 1 et 2 de
 l’art. 3 de la présente Convention;
-n)
-
-Le terme «stupéfiant» désigne toute substance, qu’elle soit d’origine naturelle ou de synthèse, figurant au Tableau I ou au Tableau II de la Convention
-de 1961 et de la Convention de 1961 telle que modifiée;
-
-o)
-
-L’expression «pavot à opium» désigne la plante de l’espèce Papaver somniferum L.;
 
 3
 
@@ -185,35 +174,47 @@ L’expression «pavot à opium» désigne la plante de l’espèce Papaver somn
 
 Substances thérapeutiques
 
+n)
+
+le terme «stupéfiant» désigne toute substance, qu’elle soit d’origine naturelle
+ou de synthèse, figurant au Tableau I ou au Tableau II de la Convention de
+1961 et de la Convention de 1961 telle que modifiée;
+
+o)
+
+l’expression «pavot à opium» désigne la plante de l’espèce Papaver somniferum L.;
+
 p)
 
-Le terme «produit» désigne tout bien provenant directement ou indirectement de la commission d’une infraction établie conformément au par. 1 de
-l’art. 3 ou obtenu directement ou indirectement en la commettant;
+le terme «produit» désigne tout bien provenant directement ou indirectement
+de la commission d’une infraction établie conformément au par. 1 de l’art. 3
+ou obtenu directement ou indirectement en la commettant;
 
 q)
 
-Le terme «biens» désigne tous les types d’avoirs, corporels ou incorporels,
+le terme «biens» désigne tous les types d’avoirs, corporels ou incorporels,
 meubles ou immeubles, tangibles ou intangibles, ainsi que les actes juridiques
 ou documents attestant la propriété de ces avoirs ou des droits y relatifs;
 
 r)
 
-L’expression «substance psychotrope» désigne toute substance, qu’elle soit
+l’expression «substance psychotrope» désigne toute substance, qu’elle soit
 d’origine naturelle ou de synthèse, ou tout produit naturel du Tableau I, II,
 III ou IV de la Convention de 1971 sur les substances psychotropes;
 
 s)
 
-Le terme «Secrétaire général» désigne le Secrétaire général de l’Organisation des Nations Unies;
+le terme «Secrétaire général» désigne le Secrétaire général de l’Organisation
+des Nations Unies;
 
 t)
 
-Les expressions «Tableau I» et «Tableau II» désignent les listes de substances annexées à la présente Convention, qui pourront être modifiées de temps
+les expressions «Tableau I» et «Tableau II» désignent les listes de substances annexées à la présente Convention, qui pourront être modifiées de temps
 à autre conformément à l’art. 12;
 
 u)
 
-L’expression «Etat de transit» désigne un Etat sur le territoire duquel des
+l’expression «Etat de transit» désigne un Etat sur le territoire duquel des
 substances illicites – stupéfiants, substances psychotropes et substances inscrites au Tableau I et au Tableau II – sont déplacées et qui n’est ni le point
 d’origine ni la destination finale de ces substances.
 
@@ -233,7 +234,14 @@ manière compatible avec les principes de l’égalité souveraine et de l’int
 d’autres Etats.
 3. Toute Partie s’abstient d’exercer sur le territoire d’une autre Partie une compétence ou des fonctions qui sont exclusivement réservées aux autorités de cette autre
 Partie par son droit interne.
+
+4
+
+Trafic illicite de stupéfiants et de substances psychotropes
+
 Art. 3
+
+0.812.121.03
 
 Infractions et sanctions
 
@@ -242,29 +250,23 @@ d’infractions pénales conformément à son droit interne, lorsque l’acte a 
 intentionnellement:
 a)
 
-4
-
 i)
 
-A la production, à la fabrication, à l’extraction, à la préparation, à
+à la production, à la fabrication, à l’extraction, à la préparation, à
 l’offre, à la mise en vente, à la distribution, à la vente, à la livraison à
 quelque condition que ce soit, au courtage, à l’expédition, à l’expédition en transit, au transport, à l’importation ou à l’exportation de tout
-
-Trafic illicite de stupéfiants et de substances psychotropes
-
-0.812.121.03
-
 stupéfiant ou de toute substance psychotrope en violation des dispositions de la Convention de 1961, de la Convention de 1961 telle que
 modifiée ou de la Convention de 1971;
-ii) A la culture du pavot à opium, du cocaïer ou de la plante de cannabis
+ii) à la culture du pavot à opium, du cocaïer ou de la plante de cannabis
 aux fins de la production de stupéfiants en violation des dispositions de
 la Convention de 1961 et de la Convention de 1961 telle que modifiée;
-iii) A la détention ou à l’achat de tout stupéfiant ou de toute substance psychotrope aux fins de l’une des activités énumérées au sous-al. i)
+iii) à la détention ou à l’achat de tout stupéfiant ou de toute substance psychotrope aux fins de l’une des activités énumérées au sous-al. i)
 ci-dessus;
-iv) A la fabrication, au transport ou à la distribution d’équipements, de matériels ou de substances inscrites au Tableau I et au Tableau II, dont celui qui s’y livre sait qu’ils doivent être utilisés dans ou pour la culture,
+iv) à la fabrication, au transport ou à la distribution d’équipements, de matériels ou de substances inscrites au Tableau I et au Tableau II, dont celui qui s’y livre sait qu’ils doivent être utilisés dans ou pour la culture,
 la production ou la fabrication illicites de stupéfiants ou de substances
 psychotropes;
-v) A l’organisation, à la direction ou au financement de l’une des infractions énumérées aux sous-al. i), ii), iii) ou iv) ci-dessus;
+v) à l’organisation, à la direction ou au financement de l’une des infractions énumérées aux sous-al. i), ii), iii) ou iv) ci-dessus;
+
 b)
 
 i)
@@ -273,28 +275,22 @@ ii)
 
 c)
 
-A la conversion ou au transfert de biens dont celui qui s’y livre sait
+à la conversion ou au transfert de biens dont celui qui s’y livre sait
 qu’ils proviennent d’une des infractions établies conformément à l’al. a)
 du présent paragraphe ou d’une participation à sa commission, dans le
 but de dissimuler ou de déguiser l’origine illicite desdits biens ou
 d’aider toute personne qui est impliquée dans la commission de l’une
 de ces infractions à échapper aux conséquences juridiques de ses actes;
-A la dissimulation ou au déguisement de la nature, de l’origine, de
+à la dissimulation ou au déguisement de la nature, de l’origine, de
 l’emplacement, de la disposition, du mouvement, ou de la propriété réels de biens ou de droits y relatifs, dont l’auteur sait qu’ils proviennent
 de l’une des infractions établies conformément à l’al. a) du présent paragraphe ou d’une participation à une de ces infractions;
 
-Sous réserve de ses principes constitutionnels et des concepts fondamentaux
+sous réserve de ses principes constitutionnels et des concepts fondamentaux
 de son système juridique,
-i) A l’acquisition, à la détention ou à l’utilisation de biens, dont celui qui
+i) à l’acquisition, à la détention ou à l’utilisation de biens, dont celui qui
 les acquiert, les détient ou les utilise sait, au moment où il les reçoit,
 qu’ils proviennent de l’une des infractions établies conformément à
 l’al. a) du présent paragraphe ou de la participation à l’une de ces infractions;
-ii) A la détention d’équipements, de matériels ou de substances inscrites
-au Tableau I ou au Tableau II, dont celui qui les détient sait qu’ils sont
-ou doivent être utilisés dans ou pour la culture, la production ou la fabrication illicites de stupéfiants ou de substances psychotropes;
-iii) Au fait d’inciter ou d’amener publiquement autrui, par quelque moyen
-que ce soit, à commettre l’une des infractions établies conformément au
-présent article ou à faire illicitement usage de stupéfiants ou de substances psychotropes;
 
 5
 
@@ -302,7 +298,15 @@ présent article ou à faire illicitement usage de stupéfiants ou de substances
 
 Substances thérapeutiques
 
-iv) A la participation à l’une des infractions établies conformément au présent article ou à toute association, entente, tentative ou complicité par
+ii)
+
+à la détention d’équipements, de matériels ou de substances inscrites au
+Tableau I ou au Tableau II, dont celui qui les détient sait qu’ils sont ou
+doivent être utilisés dans ou pour la culture, la production ou la fabrication illicites de stupéfiants ou de substances psychotropes;
+iii) au fait d’inciter ou d’amener publiquement autrui, par quelque moyen
+que ce soit, à commettre l’une des infractions établies conformément au
+présent article ou à faire illicitement usage de stupéfiants ou de substances psychotropes;
+iv) à la participation à l’une des infractions établies conformément au présent article ou à toute association, entente, tentative ou complicité par
 fourniture d’une assistance, d’une aide ou de conseils en vue de sa
 commission.
 2. Sous réserve de ses principes constitutionnels et des concepts fondamentaux de
@@ -318,13 +322,13 @@ d’une des infractions visées au par. 1 du présent article peut être déduit
 
 Chaque Partie rend les infractions établies conformément au par. 1 du présent article punissables de sanctions tenant compte de leur gravité, telles que
 l’emprisonnement ou d’autres peines privatives de liberté, l’imposition
-d’amendes et la confiscation;
+d’amendes et la confiscation.
 
 b)
 
 Les Parties peuvent prévoir que, comme mesures complémentaires de la
 condamnation ou de la sanction pénale prononcées pour une infraction établie conformément au par. 1 du présent article, l’auteur de l’infraction sera
-soumis à des mesures de traitement, d’éducation, de postcure, de réadaptation ou de réinsertion sociale;
+soumis à des mesures de traitement, d’éducation, de postcure, de réadaptation ou de réinsertion sociale.
 
 c)
 
@@ -332,7 +336,7 @@ Nonobstant les dispositions des alinéas précédents, dans les cas appropriés
 d’infractions de caractère mineur, les Parties peuvent notamment prévoir, au
 lieu d’une condamnation ou d’une sanction pénale, des mesures d’éducation
 de réadaptation ou de réinsertion sociale, ainsi que, lorsque l’auteur de
-l’infraction est un toxicomane, des mesures de traitement et de postcure;
+l’infraction est un toxicomane, des mesures de traitement et de postcure.
 
 d)
 
@@ -344,48 +348,46 @@ soit s’y ajouteront.
 5. Les Parties font en sorte que leurs tribunaux et autres autorités compétentes
 puissent tenir compte de circonstances factuelles conférant une particulière gravité
 aux infractions établies conformément au par. 1 du présent article telles que:
-
 6
-
-a)
-
-La participation à la commission de l’infraction d’une organisation de malfaiteurs à laquelle l’auteur de l’infraction appartient;
-
-b)
-
-La participation de l’auteur de l’infraction à d’autres activités criminelles
-organisées internationales;
-
-c)
-
-La participation de l’auteur de l’infraction à d’autres activités illégales facilitées par la commission de l’infraction;
-
-d)
-
-L’usage de la violence ou d’armes par l’auteur de l’infraction;
 
 Trafic illicite de stupéfiants et de substances psychotropes
 
-e)
-
 0.812.121.03
 
-Le fait que l’auteur de l’infraction assume une charge publique et que
+a)
+
+la participation à la commission de l’infraction d’une organisation de malfaiteurs à laquelle l’auteur de l’infraction appartient;
+
+b)
+
+la participation de l’auteur de l’infraction à d’autres activités criminelles organisées internationales;
+
+c)
+
+la participation de l’auteur de l’infraction à d’autres activités illégales facilitées par la commission de l’infraction;
+
+d)
+
+l’usage de la violence ou d’armes par l’auteur de l’infraction;
+
+e)
+
+le fait que l’auteur de l’infraction assume une charge publique et que
 l’infraction est liée à ladite charge;
 
 f)
 
-La victimisation ou l’utilisation de mineurs;
+la victimisation ou l’utilisation de mineurs;
 
 g)
 
-Le fait que l’infraction a été commise dans un établissement pénitentiaire
+le fait que l’infraction a été commise dans un établissement pénitentiaire
 dans un établissement d’enseignement, dans un centre de services sociaux ou
 dans leur voisinage immédiat ou en d’autres lieux où des écoliers et des étudiants se livrent à des activités éducatives, sportives ou sociales;
 
 h)
 
-Dans la mesure où le droit interne d’une Partie le permet, les condamnations
+dans la mesure où le droit interne d’une Partie le permet, les condamnations
 antérieures, en particulier pour des infractions analogues, dans le pays ou à
 l’étranger.
 
@@ -411,27 +413,26 @@ déroulement de la procédure pénale nécessaire.
 et en particulier de la coopération en vertu des art. 5 à 7 et 9, les infractions établies
 conformément au présent article ne sont pas considérées comme des infractions
 fiscales ou politiques, ni considérées comme ayant des motifs politiques, sans préjudice des limites constitutionnelles et de la législation fondamentale des Parties.
-11. Aucune disposition du présent article ne porte atteinte au principe selon lequel
-la définition des infractions qui y sont visées et des moyens juridiques de défense y
-relatifs relève exclusivement du droit interne de chaque Partie et selon lequel lesdites infractions sont poursuivies et punies conformément audit droit.
 
 7
 
 0.812.121.03
-Art. 4
 
 Substances thérapeutiques
+
+11. Aucune disposition du présent article ne porte atteinte au principe selon lequel
+la définition des infractions qui y sont visées et des moyens juridiques de défense y
+relatifs relève exclusivement du droit interne de chaque Partie et selon lequel lesdites infractions sont poursuivies et punies conformément audit droit.
+Art. 4
 
 Compétence
 
 1. Chaque Partie:
 a)
 
-Adopte les mesures nécessaires pour établir sa compétence en ce qui
-concerne les infractions qu’elle a établies conformément au par. 1 de l’art. 3
-lorsque:
-i) L’infraction a été commise sur son territoire;
-ii) L’infraction a été commise à bord d’un navire battant son pavillon ou
+Adopte les mesures nécessaires pour établir sa compétence en ce qui concerne les infractions qu’elle a établies conformément au par. 1 de l’art. 3 lorsque:
+i) l’infraction a été commise sur son territoire;
+ii) l’infraction a été commise à bord d’un navire battant son pavillon ou
 d’un aéronef immatriculé conformément à sa législation au moment où
 l’infraction a été commise;
 
@@ -440,13 +441,13 @@ b)
 Peut adopter les mesures nécessaires pour établir sa compétence en ce qui
 concerne les infractions qu’elle a établies conformément au par. 1 de l’art. 3
 lorsque:
-i) L’infraction a été commise par un de ses nationaux ou par une personne
+i) l’infraction a été commise par un de ses nationaux ou par une personne
 résidant habituellement sur son territoire;
-ii) L’infraction a été commise à bord d’un navire contre lequel cette Partie
+ii) l’infraction a été commise à bord d’un navire contre lequel cette Partie
 a été autorisée à prendre des mesures appropriées en vertu de l’art. 17,
 sous réserve que cette compétence ne soit exercée que sur la base des
 accords ou arrangements visés aux par. 4 et 9 dudit article;
-iii) L’infraction est l’une de celles qui sont établies conformément à l’al. c)
+iii) l’infraction est l’une de celles qui sont établies conformément à l’al. c)
 iv) du par. 1 de l’art. 3 et a été commise hors de son territoire en vue de
 la commission sur son territoire d’une des infractions établies conformément au par. 1 de l’art. 3.
 
@@ -485,12 +486,12 @@ Confiscation
 confiscation:
 a)
 
-Des produits tirés d’infractions établies conformément au par. 1 de l’art. 3
-ou des biens dont la valeur correspond à celle desdits produits;
+des produits tirés d’infractions établies conformément au par. 1 de l’art. 3 ou
+des biens dont la valeur correspond à celle desdits produits;
 
 b)
 
-Des stupéfiants, substances psychotropes, matériels et équipements ou autres
+des stupéfiants, substances psychotropes, matériels et équipements ou autres
 instruments utilisés ou destinés à être utilisés de quelque manière que ce soit
 pour les infractions établies conformément au par. 1 de l’art. 3.
 
@@ -509,12 +510,12 @@ qui a compétence pour connaître d’une infraction établie conformément au
 par. 1 de l’art. 3, la Partie sur le territoire de laquelle sont situés des produits,
 des biens, des instruments ou toutes autres choses visés au par. 1 du présent
 article:
-i) Transmet la demande à ses autorités compétentes en vue de faire prononcer une décision de confiscation et, si cette décision intervient, la
-fait exécuter, ou
-ii) Transmet à ses autorités compétentes, afin qu’elle soit exécutée dans les
+i) transmet la demande à ses autorités compétentes en vue de faire prononcer une décision de confiscation et, si cette décision intervient, la
+fait exécuter; ou
+ii) transmet à ses autorités compétentes, afin qu’elle soit exécutée dans les
 limites de la demande, la décision de confiscation prise par la Partie requérante conformément au par. 1 du présent article, pour ce qui est des
 produits, des biens, des instruments ou toutes autres choses visés au par.
-1 situés sur le territoire de la Partie requise;
+1 situés sur le territoire de la Partie requise.
 
 b)
 
@@ -522,13 +523,13 @@ Lorsqu’une demande est faite en vertu du présent article par une autre Partie
 qui a compétence pour connaître d’une infraction établie conformément au
 par. 1 de l’art. 3, la Partie requise prend des mesures pour identifier, détecter
 et geler ou saisir les produits, les biens, les instruments ou toutes autres choses visés au par. 1 du présent article, aux fins de confiscation éventuelle ordonnée soit par la Partie requérante, soit, suite à une demande formulée en
-vertu de l’al. a) du présent paragraphe, par la Partie requise;
+vertu de l’al. a) du présent paragraphe, par la Partie requise.
 
 c)
 
 Les décisions ou mesures prévues aux al. a) et b) du présent paragraphe sont
 prises par la Partie requise conformément à son droit interne et selon les dispositions dudit droit, et conformément à ses règles de procédure ou à tout
-traité, accord ou arrangement bilatéral ou multilatéral la liant à la Partie requérante;
+traité, accord ou arrangement bilatéral ou multilatéral la liant à la Partie requérante.
 
 9
 
@@ -541,23 +542,23 @@ d)
 Les dispositions des par. 6 à 19 de l’art. 7 s’appliquent mutatis mutandis.
 Outre les renseignements visés au par. 10 de l’art. 7, les demandes faites
 conformément au présent article contiennent les renseignements suivants:
-i) Lorsque la demande relève de l’al. a) i) du présent paragraphe, une description des biens à confisquer et un exposé des faits sur lesquels se
+i) lorsque la demande relève de l’al. a) i) du présent paragraphe, une description des biens à confisquer et un exposé des faits sur lesquels se
 fonde la Partie requérante qui permette à la Partie requise de faire prononcer une décision de confiscation dans le cadre de son droit interne;
-ii) Lorsque la demande relève de l’al. a) ii), une copie légalement admissible de la décision de confiscation rendue par la Partie requérante sur laquelle la demande est fondée, un exposé des faits, et des renseignements indiquant dans quelles limites il est demandé d’exécuter la
+ii) lorsque la demande relève de l’al. a) ii), une copie légalement admissible de la décision de confiscation rendue par la Partie requérante sur laquelle la demande est fondée, un exposé des faits, et des renseignements indiquant dans quelles limites il est demandé d’exécuter la
 décision;
-iii) Lorsque la demande relève de l’al. b), un exposé des faits sur lesquels
-se fonde la Partie requérante et une description des mesures demandées;
+iii) lorsque la demande relève de l’al. b), un exposé des faits sur lesquels se
+fonde la Partie requérante et une description des mesures demandées.
 
 e)
 
 Chaque Partie communique au Secrétaire général le texte de ses lois et règlements qui donnent effet au présent paragraphe ainsi que le texte de toute
-modification ultérieurement apportée à ces lois et règlements;
+modification ultérieurement apportée à ces lois et règlements.
 
 f)
 
 Si une Partie décide de subordonner l’adoption des mesures visées aux al. a)
 et b) du présent paragraphe à l’existence d’un traité en la matière elle considère la présente Convention comme une base conventionnelle nécessaire et
-suffisante;
+suffisante.
 
 g)
 
@@ -567,25 +568,25 @@ Les Parties s’efforcent de conclure des traités, accords ou arrangements bila
 
 Toute Partie qui confisque des produits ou des biens en application du par. 1
 ou du par. 4 du présent article en dispose conformément à son droit interne
-et à ses procédures administratives;
+et à ses procédures administratives.
 
 b)
 
 Lorsqu’une Partie agit à la demande d’une autre Partie en application du
 présent article, elle peut envisager spécialement de conclure des accords
 prévoyant:
-i) De verser la valeur de ces produits et biens, ou les fonds provenant de
+i) de verser la valeur de ces produits et biens, ou les fonds provenant de
 leur vente, ou une partie substantielle de la valeur desdits produits et
 biens, à des organismes intergouvernementaux spécialisés dans la lutte
 contre le trafic illicite et l’abus des stupéfiants et des substances psychotropes;
-ii) De partager avec d’autres Parties, systématiquement ou au cas par cas,
+ii) de partager avec d’autres Parties, systématiquement ou au cas par cas,
 ces produits ou ces biens, ou les fonds provenant de leur vente, conformément à son droit interne, ses procédures administratives ou aux accords bilatéraux ou multilatéraux conclus à cette fin.
 
 6. a)
 
 Si des produits ont été transformés ou convertis en d’autres biens, ces biens
 peuvent faire l’objet des mesures visées au présent article en lieu et place de
-ces produits;
+ces produits.
 
 10
 
@@ -597,14 +598,14 @@ b)
 
 Si des produits ont été mêlés à des biens acquis légitimement, ces biens, sans
 préjudice de tous pouvoirs de saisie ou de gel, peuvent être confisqués à
-concurrence de la valeur estimée des produits qui y ont été mêlés;
+concurrence de la valeur estimée des produits qui y ont été mêlés.
 
 c)
 
 Les revenus et autres avantages tirés:
-i) Des produits,
-ii) Des biens en lesquels ces produits ont été transformés ou convertis, ou
-iii) Des biens auxquels ont été mêlés des produits
+i) des produits;
+ii) des biens en lesquels ces produits ont été transformés ou convertis; ou
+iii) des biens auxquels ont été mêlés des produits;
 peuvent aussi faire l’objet des mesures visées au présent article de la même
 manière et dans la même mesure que des produits.
 
@@ -661,14 +662,14 @@ droit interne, une Partie sur le territoire de laquelle se trouve l’auteur pr�
 infraction doit:
 a)
 
-Si, pour les motifs énoncés à l’al. a) du par. 2 de l’art. 4, elle ne l’extrade pas
+si, pour les motifs énoncés à l’al. a) du par. 2 de l’art. 4, elle ne l’extrade pas
 pour une infraction établie conformément au par. 1 de l’art. 3, soumettre
 l’affaire à ses autorités compétentes pour l’exercice de l’action pénale, à
 moins qu’il n’en soit convenu autrement avec la Partie requérante;
 
 b)
 
-Si elle ne l’extrade pas pour une telle infraction et qu’elle a établi sa compétence en ce qui concerne cette infraction conformément à l’al. b) du par. 2 de
+si elle ne l’extrade pas pour une telle infraction et qu’elle a établi sa compétence en ce qui concerne cette infraction conformément à l’al. b) du par. 2 de
 l’art. 4, soumettre l’affaire à ses autorités compétentes pour l’exercice de
 l’action pénale, à moins que la Partie requérante ne demande qu’il en soit
 autrement afin de préserver sa compétence légitime.
@@ -700,33 +701,33 @@ Trafic illicite de stupéfiants et de substances psychotropes
 demandée aux fins suivantes:
 a)
 
-Recueillir des témoignages ou des dépositions;
+recueillir des témoignages ou des dépositions;
 
 b)
 
-Signifier des actes judiciaires;
+signifier des actes judiciaires;
 
 c)
 
-Effectuer des perquisitions et des saisies;
+effectuer des perquisitions et des saisies;
 
 d)
 
-Examiner des objets et visiter des lieux;
+examiner des objets et visiter des lieux;
 
 e)
 
-Fournir des informations et des pièces à conviction;
+fournir des informations et des pièces à conviction;
 
 f)
 
-Fournir des originaux ou des copies certifiées conformes de documents et
+fournir des originaux ou des copies certifiées conformes de documents et
 dossiers pertinents, y compris des relevés bancaires, documents comptables,
 dossiers de sociétés et documents commerciaux;
 
 g)
 
-Identifier ou détecter des produits, des biens, des instruments ou d’autres
+identifier ou détecter des produits, des biens, des instruments ou d’autres
 choses afin de recueillir des éléments de preuve.
 
 3. Les Parties peuvent s’accorder entre elles toute autre forme d’entraide judiciaire
@@ -745,13 +746,15 @@ d’appliquer à leur place les dispositions des par. 8 à 19 du présent articl
 8. Les Parties désignent une autorité ou, si besoin est, des autorités qui ont la responsabilité et le pouvoir de répondre aux demandes d’entraide judiciaire ou de les
 transmettre aux autorités compétentes pour exécution. L’autorité ou les autorités
 désignées à cette fin font l’objet d’une notification adressée au Secrétaire général. La
-transmission des demandes d’entraide judiciaire et de toute communication y relative se fait entre les autorités désignées par les Parties; la présente disposition
-s’entend sans préjudice du droit de toute Partie d’exiger que ces demandes et communications lui soient adressées par la voie diplomatique et dans des cas urgents, si
-les Parties en conviennent, par l’intermédiaire de l’OIPC/Interpol si cela est possible.
+transmission des demandes d’entraide judiciaire et de toute communication y relative se fait entre les autorités désignées par les Parties; la présente disposition s’entend
+sans préjudice du droit de toute Partie d’exiger que ces demandes et communications
+lui soient adressées par la voie diplomatique et dans des cas urgents, si les Parties en
+conviennent, par l’intermédiaire de l’OIPC/Interpol si cela est possible.
 9. Les demandes sont adressées par écrit, dans une langue acceptable pour la Partie
 requise. La ou les langues acceptables pour chaque Partie sont notifiées au Secrétaire
 général. En cas d’urgence et si les Parties en conviennent, les demandes peuvent être
 faites oralement, mais doivent être confirmées sans délai par écrit.
+
 13
 
 0.812.121.03
@@ -761,30 +764,30 @@ Substances thérapeutiques
 10. Les demandes d’entraide judiciaire doivent contenir les renseignements suivants:
 a)
 
-La désignation de l’autorité dont émane la demande;
+la désignation de l’autorité dont émane la demande;
 
 b)
 
-L’objet et la nature de l’enquête, des poursuites pénales ou de la procédure
+l’objet et la nature de l’enquête, des poursuites pénales ou de la procédure
 judiciaire auxquelles se rapporte la demande et le nom et les fonctions de
 l’autorité qui en est chargée;
 
 c)
 
-Un résumé des faits pertinents, sauf pour les demandes adressées aux fins de
+un résumé des faits pertinents, sauf pour les demandes adressées aux fins de
 la signification d’actes judiciaires;
 
 d)
 
-Une description de l’assistance requise et le détail de toute procédure particulière que la Partie requérante souhaite voir appliquer;
+une description de l’assistance requise et le détail de toute procédure particulière que la Partie requérante souhaite voir appliquer;
 
 e)
 
-Si possible, l’identité, l’adresse et la nationalité de toute personne visée; et
+si possible, l’identité, l’adresse et la nationalité de toute personne visée; et
 
 f)
 
-Le but dans lequel le témoignage, les renseignements ou les mesures sont
+le but dans lequel le témoignage, les renseignements ou les mesures sont
 demandés.
 
 11. La Partie requise peut demander un complément d’information lorsque cela lui
@@ -802,23 +805,21 @@ requise ne peut satisfaire à cette exigence, elle en informe sans délai la Par
 15. L’entraide judiciaire peut être refusée:
 a)
 
-Si la demande n’est pas faite conformément aux dispositions du présent article;
+si la demande n’est pas faite conformément aux dispositions du présent article;
 
 b)
 
-Si la Partie requise estime que l’exécution de la demande peut porter atteinte
+si la Partie requise estime que l’exécution de la demande peut porter atteinte
 à sa souveraineté, à sa sécurité, à son ordre public ou à d’autres intérêts essentiels;
 
 c)
 
-Au cas où la législation de la Partie requise interdirait à ses autorités de
-prendre les mesures demandées s’il s’était agi d’une infraction analogue
-ayant fait l’objet d’une enquête, de poursuites pénales ou d’une procédure
-judiciaire dans le cadre de leur propre compétence;
+au cas où la législation de la Partie requise interdirait à ses autorités de prendre les mesures demandées s’il s’était agi d’une infraction analogue ayant
+fait l’objet d’une enquête, de poursuites pénales ou d’une procédure judiciaire dans le cadre de leur propre compétence;
 
 d)
 
-Au cas où il serait contraire au système juridique de la Partie requise concernant l’entraide judiciaire d’accepter la demande.
+au cas où il serait contraire au système juridique de la Partie requise concernant l’entraide judiciaire d’accepter la demande.
 
 16. Tout refus d’entraide judiciaire doit être motivé.
 
@@ -867,7 +868,7 @@ a)
 
 Elles établissent et maintiennent des canaux de communication entre les organismes et services nationaux compétents en vue de faciliter l’échange sûr
 et rapide de renseignements concernant tous les aspects des infractions établies conformément au par. 1 de l’art. 3, y compris, si les Parties intéressées
-le jugent approprié, les liens de ce trafic avec d’autres activités délictueuses;
+le jugent approprié, les liens de ce trafic avec d’autres activités délictueuses.
 
 15
 
@@ -880,12 +881,12 @@ b)
 Elles coopèrent entre elles, s’agissant d’infractions établies conformément
 au par. 1 de l’art. 3 et ayant un caractère international, en menant des enquêtes concernant:
 i) L’identité, le lieu où se trouvent et les activités qu’exercent des personnes soupçonnées des infractions établies conformément au par. 1 de
-l’art. 3,
+l’art. 3;
 ii) Le mouvement des produits et des biens provenant de la commission
-desdites infractions,
+desdites infractions;
 iii) Le mouvement des stupéfiants, substances psychotropes, substances
 inscrites au Tableau I et au Tableau II de la présente Convention et instruments utilisés ou destinés à être utilisés dans la commission de ces
-infractions;
+infractions.
 
 c)
 
@@ -894,12 +895,12 @@ créent compte tenu de la nécessité de protéger la sécurité des personnes e
 des opérations, des équipes mixtes chargées de mettre en œuvre les dispositions du présent paragraphe. Les agents de toute Partie membres de telles
 équipes se conforment aux indications des autorités compétentes de la Partie
 sur le territoire de laquelle l’opération se déroule. Dans tous ces cas, les Parties intéressées veillent à ce que soit pleinement respectée la souveraineté de
-la Partie sur le territoire de laquelle l’opération se déroule;
+la Partie sur le territoire de laquelle l’opération se déroule.
 
 d)
 
 Elles fournissent, lorsqu’il y a lieu, les quantités nécessaires de substances à
-des fins d’analyse ou d’enquête;
+des fins d’analyse ou d’enquête.
 
 e)
 
@@ -916,26 +917,26 @@ l’art. 3. Ces programmes devront porter notamment sur les points suivants:
 
 a)
 
-Les méthodes employées pour détecter et réprimer les infractions établies
+les méthodes employées pour détecter et réprimer les infractions établies
 conformément au par. 1 de l’art. 3;
 
 b)
 
-Les itinéraires empruntés et les techniques employées par les personnes
+les itinéraires empruntés et les techniques employées par les personnes
 soupçonnées des infractions établies conformément au par. 1 de l’art. 3, en
 particulier dans les Etats de transit, et les mesures de lutte appropriées;
 
 c)
 
-Le contrôle de l’importation et de l’exportation des stupéfiants, substances
+le contrôle de l’importation et de l’exportation des stupéfiants, substances
 psychotropes et substances inscrites au Tableau I et au Tableau II;
 
 d)
 
-La détection et le contrôle du mouvement des produits et des biens provenant de la commission des infractions établies conformément au par. 1 de
-l’art. 3, et des stupéfiants, substances psychotropes substances inscrites au
-Tableau I et au Tableau II et instruments utilisés ou destinés à être utilisés
-pour commettre lesdites infractions;
+la détection et le contrôle du mouvement des produits et des biens provenant
+de la commission des infractions établies conformément au par. 1 de l’art. 3,
+et des stupéfiants, substances psychotropes substances inscrites au Tableau I
+et au Tableau II et instruments utilisés ou destinés à être utilisés pour commettre lesdites infractions;
 
 Trafic illicite de stupéfiants et de substances psychotropes
 
@@ -943,20 +944,20 @@ Trafic illicite de stupéfiants et de substances psychotropes
 
 e)
 
-Les méthodes employées pour transférer, dissimuler ou déguiser ces pro
+les méthodes employées pour transférer, dissimuler ou déguiser ces pro
 duits, biens et instruments;
 
 f)
 
-Le rassemblement des éléments de preuve;
+le rassemblement des éléments de preuve;
 
 g)
 
-Les techniques de contrôle dans les zones franches et les ports francs;
+les techniques de contrôle dans les zones franches et les ports francs;
 
 h)
 
-Les techniques modernes de détection et de répression.
+les techniques modernes de détection et de répression.
 
 3. Les Parties s’entraident pour planifier et exécuter des programmes de formation
 et de recherche leur permettant d’échanger des connaissances spécialisées dans les
@@ -1025,12 +1026,12 @@ utilisations licites de la substance et après avoir examiné s’il serait poss
 d’utiliser des substances de remplacement, tant à des fins licites que pour la fabrication illicite de stupéfiants ou de substances psychotropes, constate:
 a)
 
-Que la substance est fréquemment utilisée dans la fabrication illicite d’un
-stupéfiant ou d’une substance psychotrope, et
+que la substance est fréquemment utilisée dans la fabrication illicite d’un
+stupéfiant ou d’une substance psychotrope; et
 
 b)
 
-Que la fabrication illicite d’un stupéfiant ou d’une substance psychotrope,
+que la fabrication illicite d’un stupéfiant ou d’une substance psychotrope,
 par leur volume et leur ampleur, crée de graves problèmes de santé publique
 ou sociaux, justifiant ainsi une action au plan international,
 
@@ -1058,12 +1059,12 @@ Les décisions prises par la Commission en vertu du présent article sont
 soumises au Conseil pour révision si une Partie en fait la demande dans les
 180 jours suivant la date de leur notification. La demande doit être adressée
 au Secrétaire général accompagnée de tous renseignements pertinents qui la
-motivent;
+motivent.
 
 b)
 
 Le Secrétaire général communique copie de la demande et des renseignements pertinents à la Commission, à l’Organe et à toutes les Parties, en les
-invitant à présenter leurs observations dans les 90 jours. Toutes les observations reçues sont communiquées au Conseil pour examen;
+invitant à présenter leurs observations dans les 90 jours. Toutes les observations reçues sont communiquées au Conseil pour examen.
 
 c)
 
@@ -1076,17 +1077,17 @@ l’Organe.
 Sans préjudice du caractère général des dispositions du par. 1 du présent
 article et des dispositions de la Convention de 1961, de la Convention de
 1961 telle que modifiée et de la Convention de 1971, les Parties prennent les
-mesures qu’elles jugent appropriées pour contrôler, sur leur territoire, la fabrication et la distribution des substances inscrites au Tableau I et au Tableau II;
+mesures qu’elles jugent appropriées pour contrôler, sur leur territoire, la fabrication et la distribution des substances inscrites au Tableau I et au Tableau II.
 
 b)
 
 A cette fin, les Parties peuvent:
-i) Exercer une surveillance sur toutes les personnes et entreprises se livrant à la fabrication et à la distribution desdites substances,
-ii) Soumettre à un régime de licence les établissements et les locaux dans
-lesquels cette fabrication ou distribution peuvent se faire,
-iii) Exiger que les titulaires d’une licence obtiennent une autorisation pour
-se livrer aux opérations susmentionnées,
-iv) Empêcher l’accumulation par des fabricants et des distributeurs de
+i) exercer une surveillance sur toutes les personnes et entreprises se livrant à la fabrication et à la distribution desdites substances;
+ii) soumettre à un régime de licence les établissements et les locaux dans
+lesquels cette fabrication ou distribution peuvent se faire;
+iii) exiger que les titulaires d’une licence obtiennent une autorisation pour
+se livrer aux opérations susmentionnées;
+iv) empêcher l’accumulation par des fabricants et des distributeurs de
 quantités desdites substances excédant celles que requièrent le fonctionnement normal de leur entreprise et la situation du marché.
 
 9. En ce qui concerne les substances inscrites au Tableau I et au Tableau II chaque
@@ -1096,13 +1097,13 @@ a)
 Elle établit et maintient un système de surveillance du commerce international des substances inscrites au Tableau I et au Tableau II afin de faciliter la
 détection des opérations suspectes. Ces systèmes de surveillance doivent être
 mis en œuvre en étroite coopération avec les fabricants importateurs, exportateurs, grossistes et détaillants, qui signalent aux autorités compétentes les
-commandes et opérations suspectes;
+commandes et opérations suspectes.
 
 b)
 
 Elle prévoit la saisie de toute substance inscrite au Tableau I et au Tableau II
 s’il existe des preuves suffisantes qu’elle est destinée à servir à la fabrication
-illicite d’un stupéfiant ou d’une substance psychotrope;
+illicite d’un stupéfiant ou d’une substance psychotrope.
 
 c)
 
@@ -1116,14 +1117,14 @@ Substances thérapeutiques
 
 transit en vue de la fabrication illicite de stupéfiants ou de substances psychotropes, notamment en leur fournissant des informations sur les modes de
 paiement utilisés et tous autres éléments essentiels sur lesquels repose sa
-conviction;
+conviction.
 d)
 
 Elle exige que les envois faisant l’objet d’importations et d’exportations
 soient correctement marqués et accompagnés des documents nécessaires.
 Les documents commerciaux tels que factures, manifestes, documents douaniers, de transport et autres documents d’expédition doivent indiquer les
 noms des substances faisant l’objet de l’importation ou de l’exportation tels
-qu’ils figurent au Tableau I ou au Tableau II, la quantité importée ou exportée, ainsi que le nom et l’adresse de l’exportateur, de l’importateur et, lorsqu’il est connu, ceux du destinataire;
+qu’ils figurent au Tableau I ou au Tableau II, la quantité importée ou exportée, ainsi que le nom et l’adresse de l’exportateur, de l’importateur et, lorsqu’il est connu, ceux du destinataire.
 
 e)
 
@@ -1135,12 +1136,12 @@ général par la Partie intéressée, chaque Partie du territoire de laquelle un
 substance inscrite au Tableau I doit être exportée veille à ce qu’avant
 l’exportation les renseignements ci-après soient fournis par ses autorités
 compétentes aux autorités compétentes du pays importateur:
-i) Le nom et l’adresse de l’exportateur et de l’importateur et, lorsqu’il est
-connu, ceux du destinataire,
-ii) La désignation de la substance telle qu’elle figure au Tableau I,
-iii) La quantité de la substance exportée,
-iv) Le point d’entrée et la date d’expédition prévus,
-v) Tous autres renseignements mutuellement convenus entre les Parties;
+i) le nom et l’adresse de l’exportateur et de l’importateur et, lorsqu’il est
+connu, ceux du destinataire;
+ii) la désignation de la substance telle qu’elle figure au Tableau I;
+iii) la quantité de la substance exportée;
+iv) le point d’entrée et la date d’expédition prévus;
+v) tous autres renseignements mutuellement convenus entre les Parties.
 b)
 
 Toute Partie peut adopter des mesures de contrôle plus strictes ou plus sévères que celles qui sont prévues au présent paragraphe si elle le juge souhaitable ou nécessaire.
@@ -1155,17 +1156,17 @@ ou professionnel ou procédé commercial qu’ils peuvent contenir.
 
 a)
 
-Les quantités de substances inscrites au Tableau I et au Tableau II qui ont
-été saisies et, si elle est connue, leur origine;
+les quantités de substances inscrites au Tableau I et au Tableau II qui ont été
+saisies et, si elle est connue, leur origine;
 
 b)
 
-Toute autre substance qui n’est pas inscrite au Tableau I ou au Tableau II
+toute autre substance qui n’est pas inscrite au Tableau I ou au Tableau II
 mais qui a été identifiée comme ayant servi à la fabrication illicite de stupéfiants ou de substances psychotropes et que la Partie considère comme suffisamment importante pour être portée à l’attention de l’Organe;
 
 c)
 
-Les méthodes de détournement et de fabrication illicite.
+les méthodes de détournement et de fabrication illicite.
 
 Trafic illicite de stupéfiants et de substances psychotropes
 
@@ -1208,13 +1209,13 @@ cas échéant, l’appui à un développement rural intégré aboutissant à des
 cultures de remplacement économiquement viables. Avant d’appliquer de
 tels programmes de développement rural, on devra tenir compte de facteurs
 tels que l’accès au marché, les ressources disponibles et la situation socioéconomique. Les Parties peuvent convenir d’autres mesures appropriées de
-coopération;
+coopération.
 
 b)
 
 Les Parties facilitent aussi l’échange de renseignements scientifiques et
 techniques et l’exécution de travaux de recherche sur l’élimination de la
-culture illicite;
+culture illicite.
 
 c)
 
@@ -1232,10 +1233,8 @@ illicite. Ces mesures peuvent être notamment fondées sur les recommandations d
 l’Organisation des Nations Unies, des institutions spécialisées des Nations Unies
 comme l’Organisation mondiale de la santé, et d’autres organisations internationales
 compétentes, et sur le Schéma multidisciplinaire complet adopté par la Conférence
-internationale sur l’abus et le trafic illicite des drogues tenue en 1987, dans la mesure où celui-ci concerne les efforts des organismes gouvernementaux et non gouvernementaux et l’initiative privée dans les domaines de la prévention, du traitement
-et de la réadaptation. Les Parties peuvent conclure des accords ou arrangements
-bilatéraux ou multilatéraux visant à supprimer ou à réduire la demande illicite de
-stupéfiants et de substances psychotropes.
+internationale sur l’abus et le trafic illicite des drogues tenue en 1987, dans la mesure où celui-ci concerne les efforts des organismes gouvernementaux et non gouvernementaux et l’initiative privée dans les domaines de la prévention, du traitement et
+de la réadaptation. Les Parties peuvent conclure des accords ou arrangements bilatéraux ou multilatéraux visant à supprimer ou à réduire la demande illicite de stupéfiants et de substances psychotropes.
 5. Les Parties peuvent aussi prendre les mesures nécessaires pour la destruction
 rapide ou l’utilisation licite des stupéfiants, des substances psychotropes et des
 substances inscrites au Tableau I et au Tableau II qui ont été saisis ou confisqués et
@@ -1254,18 +1253,18 @@ commission des infractions établies conformément au par. 1 de l’art. 3. Ces 
 
 a)
 
-Si le transporteur commercial a son établissement principal sur le territoire
+si le transporteur commercial a son établissement principal sur le territoire
 de cette Partie:
-i) A former du personnel qui soit à même d’identifier les envois ou les
+i) à former du personnel qui soit à même d’identifier les envois ou les
 personnes suspects,
-ii) A stimuler l’intégrité du personnel;
+ii) à stimuler l’intégrité du personnel;
 
 b)
 
-Si le transporteur commercial opère sur le territoire de cette Partie:
-i) A déposer les manifestes à l’avance, chaque fois que cela est possible,
-ii) A employer, pour les conteneurs, des scellés infalsifiables et susceptibles d’un contrôle distinct,
-iii) A informer les autorités compétentes dans les meilleurs délais de toute
+si le transporteur commercial opère sur le territoire de cette Partie:
+i) à déposer les manifestes à l’avance, chaque fois que cela est possible,
+ii) à employer, pour les conteneurs, des scellés infalsifiables et susceptibles d’un contrôle distinct,
+iii) à informer les autorités compétentes dans les meilleurs délais de toute
 circonstance suspecte pouvant être liée à la commission des infractions
 établies conformément au par. 1 de l’art. 3.
 
@@ -1313,15 +1312,15 @@ est confirmée, demander l’autorisation à cet Etat de prendre les mesures app
 pavillon peut notamment autoriser l’Etat requérant à:
 a)
 
-Arraisonner le navire;
+arraisonner le navire;
 
 b)
 
-Visiter le navire;
+visiter le navire;
 
 c)
 
-Si des preuves de participation à un trafic illicite sont découvertes, prendre
+si des preuves de participation à un trafic illicite sont découvertes, prendre
 les mesures appropriées à l’égard du navire, des personnes qui se trouvent à
 bord et de la cargaison.
 23
@@ -1366,7 +1365,7 @@ a)
 
 24
 
-De surveiller le mouvement des marchandises et des personnes dans les zones franches et les ports francs et, à cette fin, habilitent les autorités compétentes à procéder à la visite des chargements et des navires entrant et sortant,
+de surveiller le mouvement des marchandises et des personnes dans les zones franches et les ports francs et, à cette fin, habilitent les autorités compétentes à procéder à la visite des chargements et des navires entrant et sortant,
 y compris les navires de plaisance et de pêche, de même que les aéronefs et
 véhicules et, lorsqu’il y a lieu, à fouiller les membres de l’équipage et les
 passagers ainsi que leurs bagages;
@@ -1377,14 +1376,14 @@ Trafic illicite de stupéfiants et de substances psychotropes
 
 b)
 
-D’établir et de maintenir un système qui permette de déceler les expéditions
+d’établir et de maintenir un système qui permette de déceler les expéditions
 suspectées de contenir des stupéfiants, des substances psychotropes ou des
 substances inscrites au Tableau I et au Tableau II qui entrent dans les zones
 franches et les ports francs ou qui en sortent;
 
 c)
 
-D’établir et de maintenir des systèmes de surveillance dans les bassins et entrepôts portuaires ainsi qu’aux aéroports et aux postes frontière dans les zones franches et les ports francs.
+d’établir et de maintenir des systèmes de surveillance dans les bassins et entrepôts portuaires ainsi qu’aux aéroports et aux postes frontière dans les zones franches et les ports francs.
 
 Art. 19
 
@@ -1396,19 +1395,19 @@ services postaux aux fins du trafic illicite et coopèrent entre elles à cette 
 2. Les mesures visées au par. 1 du présent article comprennent notamment:
 a)
 
-Une action coordonnée pour la prévention et la répression de l’utilisation des
+une action coordonnée pour la prévention et la répression de l’utilisation des
 services postaux aux fins du trafic illicite;
 
 b)
 
-L’adoption et la mise en œuvre, par les services de détection et de répression
+l’adoption et la mise en œuvre, par les services de détection et de répression
 à ce habilités, de techniques d’enquête et de contrôle devant permettre de
 déceler dans les envois postaux les expéditions illicites de stupéfiants, de
 substances psychotropes et de substances inscrites au Tableau I et au Tableau II;
 
 c)
 
-Des mesures législatives permettant le recours à des moyens appropriés pour
+des mesures législatives permettant le recours à des moyens appropriés pour
 réunir les preuves nécessaires aux poursuites judiciaires.
 
 Art. 20
@@ -1420,54 +1419,55 @@ des renseignements sur l’application de la présente Convention sur leur terri
 en particulier:
 a)
 
-Le texte des lois et règlements promulgués pour donner effet à la présente
+le texte des lois et règlements promulgués pour donner effet à la présente
 Convention;
 
 b)
 
-Des détails sur les affaires de trafic illicite relevant de leur compétence
+des détails sur les affaires de trafic illicite relevant de leur compétence
 qu’elles jugent importantes parce que ces affaires révèlent de nouvelles tendances, en indiquant les quantités dont il s’agit, les sources dont pro viennent les substances ou les méthodes utilisées par les personnes qui se livrent
 au trafic illicite.
 
 2. Les Parties fournissent ces renseignements de la manière et aux dates que fixe la
 Commission.
-
-25
-
-0.812.121.03
 Art. 21
-
-Substances thérapeutiques
 
 Fonctions de la Commission
 
 La Commission est habilitée à examiner toutes les questions ayant trait aux buts de
 la présente Convention, et en particulier:
+
+25
+
+0.812.121.03
+
+Substances thérapeutiques
+
 a)
 
 Sur la base des renseignements présentés par les Parties conformément à
-l’art. 20, la Commission suit la mise en œuvre de la présente Convention;
+l’art. 20, la Commission suit la mise en œuvre de la présente Convention.
 
 b)
 
 La Commission peut faire des suggestions et des recommandations générales
-fondées sur l’examen des renseignements reçus des Parties;
+fondées sur l’examen des renseignements reçus des Parties.
 
 c)
 
 La Commission peut appeler l’attention de l’Organe sur toutes les questions
-qui peuvent avoir trait aux fonctions de celui-ci;
+qui peuvent avoir trait aux fonctions de celui-ci.
 
 d)
 
 La Commission prend les mesures qu’elle juge appropriées en ce qui
 concerne toute question qui lui est renvoyée par l’Organe en application du
-par. lb) de l’art. 22;
+par. lb) de l’art. 22.
 
 e)
 
 La Commission peut, conformément aux procédures énoncées à l’art. 12
-modifier le Tableau I et le Tableau II;
+modifier le Tableau I et le Tableau II.
 
 f)
 
@@ -1481,40 +1481,38 @@ Fonctions de l’Organe
 1. Sans préjudice des fonctions incombant à la Commission en vertu de l’art. 21 et
 sans préjudice des fonctions incombant à l’Organe et à la Commission en vertu de la
 Convention de 1961, de la Convention de 1961 telle que modifiée et de la Convention de 1971:
-
-26
-
 a)
 
 Si, après examen des renseignements dont disposent l’Organe, le Secrétaire
 général ou la Commission, ou des renseignements communiqués par des organismes de l’Organisation des Nations Unies, l’Organe a des raisons de
 croire qu’il n’est pas répondu aux buts de la présente Convention dans les
 domaines relevant de sa compétence, il peut inviter une Partie ou des Parties
-à fournir tous renseignements pertinents;
+à fournir tous renseignements pertinents.
 
 b)
 
 En ce qui concerne les art. 12, 13 et 16:
-i) Après avoir agi conformément à l’al. a) du présent paragraphe,
-l’Organe peut, s’il le juge nécessaire, demander à la Partie intéressée de
-prendre les mesures correctives qui, en raison des circonstances, paraissent nécessaires pour assurer l’exécution des dispositions des art. 12, 13
-et 16,
-ii) Avant d’agir conformément à l’al. iii) ci-dessous, l’Organe considérera
+i) après avoir agi conformément à l’al. a) du présent paragraphe, l’Organe
+peut, s’il le juge nécessaire, demander à la Partie intéressée de prendre
+les mesures correctives qui, en raison des circonstances, paraissent nécessaires pour assurer l’exécution des dispositions des art. 12, 13 et 16,
+ii) avant d’agir conformément à l’al. iii) ci-dessous, l’Organe considérera
 comme confidentielles les communications qu’il aura échangées avec la
 Partie intéressée en vertu des alinéas qui précèdent,
-iii) S’il constate que la Partie intéressée n’a pas pris les mesures correctives
+iii) s’il constate que la Partie intéressée n’a pas pris les mesures correctives
 qu’elle a été invitée à prendre conformément au présent alinéa,
-l’Organe peut appeler l’attention des Parties, du Conseil et de la Com-
+l’Organe peut appeler l’attention des Parties, du Conseil et de la Commission sur la question. Tout rapport publié en vertu du présent alinéa
+contiendra aussi l’avis de la Partie intéressée si celle-ci le demande.
+
+2. Toute Partie sera invitée à se faire représenter aux séances de l’Organe au cours
+desquelles une question l’intéressant directement doit être examinée en application
+du présent article.
+
+26
 
 Trafic illicite de stupéfiants et de substances psychotropes
 
 0.812.121.03
 
-mission sur la question. Tout rapport publié en vertu du présent alinéa
-contiendra aussi l’avis de la Partie intéressée si celle-ci le demande.
-2. Toute Partie sera invitée à se faire représenter aux séances de l’Organe au cours
-desquelles une question l’intéressant directement doit être examinée en application
-du présent article.
 3. Dans les cas où une décision de l’Organe adoptée en vertu du présent article n’est
 pas unanime, l’opinion de la minorité doit être exposée.
 4. Les décisions de l’Organe en vertu du présent article doivent être prises à la
@@ -1555,30 +1553,31 @@ antérieurs
 
 Les dispositions de la présente Convention ne dérogent à aucun droit ou obligation
 que la Convention de 1961, la Convention de 1961 telle que modifiée ou la Convention de 1971 reconnaissent ou imposent aux Parties à la présente Convention.
-
-27
-
-0.812.121.03
 Art. 26
-
-Substances thérapeutiques
 
 Signature
 
 La présente Convention sera ouverte, du 20 décembre 1988 au 28 février 1989, à
 l’Office des Nations Unies à Vienne et ensuite, jusqu’au 20 décembre 1989, au
 Siège de l’Organisation des Nations Unies à New York, à la signature:
+
+27
+
+0.812.121.03
+
+Substances thérapeutiques
+
 a)
 
-De tous les Etats;
+de tous les Etats;
 
 b)
 
-De la Namibie, représentée par le Conseil des Nations Unies pour la Namibie;
+de la Namibie, représentée par le Conseil des Nations Unies pour la Namibie;
 
 c)
 
-Des organisations régionales d’intégration économique ayant compétence en
+des organisations régionales d’intégration économique ayant compétence en
 matière de négociation, de conclusion et d’application d’accords inter nationaux relatifs à des questions faisant l’objet de la présente Convention les références dans la Convention aux Parties, Etats ou services nationaux étant
 applicables à ces organisations dans la limite de leur compétence.
 
@@ -1615,16 +1614,16 @@ Entrée en vigueur
 suivra la date du dépôt, auprès du Secrétaire général, du vingtième instrument de
 ratification, d’acceptation, d’approbation ou d’adhésion par des Etats ou par la
 Namibie, représentée par le Conseil pour la Namibie.
-28
+2. Pour chacun des Etats et pour la Namibie, représentée par le Conseil pour la
+Namibie, qui ratifieront, accepteront ou approuveront la présente Convention ou y
+adhéreront après le dépôt du vingtième instrument de ratification, d’acceptation,
+d’approbation ou d’adhésion, la Convention entrera en vigueur le quatre-vingt28
 
 Trafic illicite de stupéfiants et de substances psychotropes
 
 0.812.121.03
 
-2. Pour chacun des Etats et pour la Namibie, représentée par le Conseil pour la
-Namibie, qui ratifieront, accepteront ou approuveront la présente Convention ou y
-adhéreront après le dépôt du vingtième instrument de ratification, d’acceptation,
-d’approbation ou d’adhésion, la Convention entrera en vigueur le quatre-vingtdixième jour après le dépôt de son instrument de ratification, d’acceptation
+dixième jour après le dépôt de son instrument de ratification, d’acceptation
 d’approbation ou d’adhésion.
 3. Pour chaque organisation régionale d’intégration économique visée à l’al. c) de
 l’art. 26 qui déposera un instrument relatif à un acte de confirmation formelle ou un
@@ -1665,6 +1664,9 @@ Règlement des différends
 l’interprétation ou l’application de la présente Convention, les Parties se consultent
 en vue de régler ce différend par voie de négociation, d’enquête, de médiation, de
 conciliation, d’arbitrage ou de recours à des organismes régionaux, par voie judiciaire ou par d’autres moyens pacifiques de leur choix.
+2. Tout différend de cette nature qui ne peut être réglé par les moyens prévus au par.
+1 du présent article est soumis, à la demande de l’un quelconque des Etats Parties au
+différend, à la Cour internationale de Justice, pour décision.
 
 6
 
@@ -1676,9 +1678,6 @@ RS 0.120
 
 Substances thérapeutiques
 
-2. Tout différend de cette nature qui ne peut être réglé par les moyens prévus au par.
-1 du présent article est soumis, à la demande de l’un quelconque des Etats Parties au
-différend, à la Cour internationale de Justice, pour décision.
 3. Si une organisation régionale d’intégration économique visée à l’al. c) de l’art. 26
 est partie à un différend qui ne peut être réglé de la manière prévue au par. 1 du
 présent article, elle peut, par l’intermédiaire d’un Etat Membre de l’Organisation des
@@ -1757,15 +1756,13 @@ sulfurique sont expressément exclus).
 
 Substances thérapeutiques
 
-Champ d'application le 17 avril 20077
+Champ d'application le 5 avril 20127
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Afghanistan
 Afrique du Sud*
@@ -1777,7 +1774,7 @@ Angola
 Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine
-Arménie
+Arménie*
 Australie
 Autriche* **
 Azerbaïdjan
@@ -1803,71 +1800,95 @@ Cameroun
 Canada
 Cap-Vert
 Chili
+Chine*
+Hong Kong
+Macao
 
 14 février
-1992
-14 décembre 1998 A
+14 décembre
 27 juin
-2001 A
 9 mai
-1995
-30 novembre 1993
+30 novembre
 23 juillet
-1999 A
 26 octobre
-2005 A
 5 avril
-1993 A
 9 janvier
-1992 A
 28 juin
-1993
-13 septembre 1993 A
-16 novembre 1992
+13 septembre
+16 novembre
 11 juillet
-1997
-22 septembre 1993 A
+22 septembre
 30 janvier
-1989
 7 février
-1990
 11 octobre
-1990
 15 octobre
-1992 A
 15 octobre
-1990
 25 octobre
-1995
 24 juillet
-1996 A
 23 mai
-1997 A
 27 août
-1990 A
 20 août
-1990
-1er septembre 1993 S
+1er septembre
 13 août
-1996 A
 17 juillet
-1991
-12 novembre 1993
-24 septembre 1992
+12 novembre
+24 septembre
 2 juin
-1992 A
 18 février
-1993 A
 7 juillet
-2005 A
 28 octobre
-1991
 5 juillet
-1990
 8 mai
-1995 A
 13 mars
+25 octobre
+6 juin
+15 décembre
+
+7
+
+32
+
+Entrée en vigueur
+
+1992
+1998 A
+2001 A
+1995
+1993
+1999 A
+2005 A
+1993 A
+1992 A
+1993
+1993 A
+1992
+1997
+1993 A
+1989
 1990
+1990
+1992 A
+1990
+1995
+1996 A
+1997 A
+1990 A
+1990
+1993 S
+1996 A
+1991
+1993
+1992
+1992 A
+1993 A
+2005 A
+1991
+1990
+1995 A
+1990
+1989
+1997
+1999
 
 14 mai
 14 mars
@@ -1905,10 +1926,9 @@ Chili
 11 novembre
 6 août
 11 novembre
-
-7
-
-32
+11 novembre
+1er juillet
+20 décembre
 
 1992
 1999
@@ -1946,9 +1966,12 @@ Chili
 1990
 1995
 1990
+1990
+1997
+1999
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+RO 2006 531, 2007 4217, 2012 2375. Une version du champ d’application mise à jour est
+publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.812.121.03
 
@@ -1961,15 +1984,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
-Chine*
-Hong Kong
-Macao
 Chypre*
 Colombie*
-Communauté européenne
-(CE/UE/CEE)
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -2006,32 +2022,14 @@ Guinée-Bissau
 Guyana
 Haïti
 Honduras
+Hongrie
+Iles Cook*
+Iles Marshall
+Inde
+Indonésie*
 
-25 octobre
-6 juin
-15 décembre
 25 mai
 10 juin
-
-1989
-1997
-1999
-1990
-1994
-
-11 novembre
-1er juillet
-20 décembre
-11 novembre
-8 septembre
-
-1990
-1997
-1999
-1990
-1994
-
-31 décembre
 1er mars
 3 mars
 28 octobre
@@ -2068,8 +2066,16 @@ Honduras
 19 mars
 18 septembre
 11 décembre
+15 novembre
+22 février
+5 novembre
+27 mars
+23 février
+
+Entrée en vigueur
 
 1990
+1994
 2000 A
 2004 A
 2005
@@ -2106,8 +2112,14 @@ Honduras
 1993 A
 1995 A
 1991
+1996
+2005 A
+2010 A
+1990 A
+1999
 
-31 mars
+11 novembre
+8 septembre
 30 mai
 1er juin
 26 janvier
@@ -2144,8 +2156,14 @@ Honduras
 17 juin
 17 décembre
 10 mars
+13 février
+23 mai
+3 février
+11 novembre
+24 mai
 
-1991
+1990
+1994
 2000
 2004
 2006
@@ -2182,6 +2200,11 @@ Honduras
 1993
 1995
 1992
+1997
+2005
+2011
+1990
+1999
 
 33
 
@@ -2196,10 +2219,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Hongrie
-Iles Cook*
-Inde
-Indonésie*
 Iran*
 Iraq
 Irlande**
@@ -2239,11 +2258,11 @@ Monaco
 Mongolie
 Monténégro
 Mozambique
+Myanmar*
+Namibie
+Népal
+Nicaragua
 
-15 novembre
-22 février
-27 mars
-23 février
 7 décembre
 22 juillet
 3 septembre
@@ -2283,15 +2302,15 @@ Mozambique
 25 juin
 23 octobre
 8 juin
+11 juin
+6 mars
+24 juillet
+4 mai
 
 34
 
 Entrée en vigueur
 
-1996
-2005 A
-1990 A
-1999
 1992
 1998 A
 1996
@@ -2331,14 +2350,11 @@ Entrée en vigueur
 2003 A
 2006 S
 1998 A
+1991 A
+2009 A
+1991 A
+1990
 
-13 février
-1997
-23 mai
-2005
-11 novembre 1990
-24 mai
-1999
 7 mars
 1993
 20 octobre
@@ -2405,10 +2421,16 @@ Entrée en vigueur
 3 juin
 2006
 6 septembre 1998
-
-Trafic illicite de stupéfiants et de substances psychotropes
+9 septembre 1991
+4 juin
+2009
+22 octobre
+1991
+11 novembre 1990
 
 0.812.121.03
+
+Trafic illicite de stupéfiants et de substances psychotropes
 
 Etats parties
 
@@ -2419,9 +2441,6 @@ succession (S)
 
 Entrée en vigueur
 
-Myanmar*
-Népal
-Nicaragua
 Niger
 Nigéria
 Norvège
@@ -2433,8 +2452,11 @@ Pakistan
 Panama*
 Paraguay
 Pays-Bas* **
-Antilles néerlandaises*
 Aruba*
+Curaçao*
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)*
+Sint Maarten*
 Pérou*
 Philippines
 Pologne
@@ -2459,90 +2481,38 @@ Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin*
+Saint-Siège*
 Saint-Vincent-et-les Grenadines
 Samoa
-Sao Tomé-et-Principe
 
-11 juin
-1991 A
-24 juillet
-1991 A
-4 mai
-1990
-10 novembre 1992 A
-1er novembre 1989
-14 novembre 1994
-16 décembre 1998
+10 novembre
+1er novembre
+14 novembre
+16 décembre
 15 mars
-1991 A
 20 août
-1990 A
 24 août
-1995 A
 25 octobre
-1991
 13 janvier
-1994
 23 août
-1990
-8 septembre 1993
+8 septembre
 10 mars
-1999
 10 mars
-1999
-16 janvier
-1992
-7 juin
-1996
-26 mai
-1994
-3 décembre 1991
-4 mai
-1990 A
-15 octobre
-2001 A
-21 septembre 1993 A
-30 décembre 1993 S
-21 janvier
-1993 A
-28 juin
-1991
-8 février
-1995
-8 février
-1995
-3 avril
-2002
-2 décembre 1993
-8 février
-1995
-8 février
-1995
-8 février
-1995
-7 juillet
-1997
-8 février
-1995
-17 décembre 1990
-13 mai
-2002 A
-21 août
-1995 A
-19 avril
-1995 A
-10 octobre
-2000 A
-17 mai
-1994 A
-19 août
-2005 A
-20 juin
-1996 A
 
-9 septembre
-22 octobre
-11 novembre
+1992 A
+1989
+1994
+1998
+1991 A
+1990 A
+1995 A
+1991
+1994
+1990
+1993
+1999
+1999
+
 8 février
 11 novembre
 12 février
@@ -2554,6 +2524,83 @@ Sao Tomé-et-Principe
 13 avril
 21 novembre
 7 décembre
+10 mars
+10 mars
+
+1993
+1990
+1995
+1999
+1991
+1990
+1995
+1992
+1994
+1990
+1993
+1999
+1999
+
+10 mars
+10 mars
+16 janvier
+7 juin
+26 mai
+3 décembre
+4 mai
+15 octobre
+21 septembre
+30 décembre
+21 janvier
+28 juin
+8 février
+8 février
+3 avril
+2 décembre
+8 février
+8 février
+8 février
+7 juillet
+8 février
+17 décembre
+13 mai
+21 août
+19 avril
+10 octobre
+25 janvier
+17 mai
+19 août
+
+1999
+1999
+1992
+1996
+1994
+1991
+1990 A
+2001 A
+1993 A
+1993 S
+1993 A
+1991
+1995
+1995
+2002
+1993
+1995
+1995
+1995
+1997
+1995
+1990
+2002 A
+1995 A
+1995 A
+2000 A
+2012
+1994 A
+2005 A
+
 10 mars
 10 mars
 15 avril
@@ -2580,24 +2627,10 @@ Sao Tomé-et-Principe
 19 novembre
 18 juillet
 8 janvier
+24 avril
 15 août
 17 novembre
-18 septembre
 
-1991
-1991
-1990
-1993
-1990
-1995
-1999
-1991
-1990
-1995
-1992
-1994
-1990
-1993
 1999
 1999
 1992
@@ -2624,9 +2657,9 @@ Sao Tomé-et-Principe
 1995
 1995
 2001
+2012
 1994
 2005
-1996
 
 35
 
@@ -2641,6 +2674,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
@@ -2666,14 +2700,16 @@ Tunisie
 Turkménistan
 Turquie* **
 Ukraine
+Union européenne (UE)
 Uruguay
 Vanuatu
 Venezuela*
-Vietnam*
-Yémen*
+Vietnam**
+Yémen**
 Zambie
 Zimbabwe
 
+20 juin
 27 novembre
 12 mars
 27 février
@@ -2699,6 +2735,7 @@ Zimbabwe
 21 février
 2 avril
 28 août
+31 décembre
 10 mars
 26 janvier
 16 juillet
@@ -2714,6 +2751,7 @@ Zimbabwe
 
 Entrée en vigueur
 
+1996 A
 1989
 2001 S
 1992 A
@@ -2739,6 +2777,7 @@ Entrée en vigueur
 1996 A
 1996
 1991
+1990
 1995
 2006 A
 1991
@@ -2747,6 +2786,7 @@ Entrée en vigueur
 1993
 1993 A
 
+18 septembre
 11 novembre
 27 avril
 27 mai
@@ -2772,6 +2812,7 @@ Entrée en vigueur
 21 mai
 1er juillet
 26 novembre
+31 mars
 8 juin
 26 avril
 14 octobre
@@ -2780,6 +2821,7 @@ Entrée en vigueur
 26 août
 28 octobre
 
+1996
 1990
 1992
 1992
@@ -2805,6 +2847,7 @@ Entrée en vigueur
 1996
 1996
 1991
+1991
 1995
 2006
 1991
@@ -2817,7 +2860,7 @@ Réserves et déclarations
 Objections
 Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
 publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du
-site Internet des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit
+site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit
 international public (DDIP), Section des traités internationaux, 3003 Berne.
 
 Trafic illicite de stupéfiants et de substances psychotropes
