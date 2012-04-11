@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convenzione internazionale del 19 ottobre 2005 contro il doping nello sport (con allegato e appendici)"
 lang: "it"
-version: "2011-08-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20110802/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20110802-it-pdf-a.pdf"
+version: "2012-04-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20120412/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20120412-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 giugno 20082
 Ratificata dalla Svizzera con strumenti depositati il 23 ottobre 2008
 Entrata in vigore per la Svizzera il 1° dicembre 2008
 
-(Stato 2 agosto 2011)
+(Stato 12 aprile 2012)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’Educazione,
 la Scienza e la Cultura (qui di seguito denominata «UNESCO»), riunita a Parigi dal
@@ -1604,7 +1604,7 @@ all’AMA le domande mediche presentate da sportivi di livello internazionale co
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo di applicazione il 2 agosto 20119
+Campo di applicazione 12 aprile 20129
 Stati partecipanti
 
 Ratifica
@@ -1627,6 +1627,9 @@ Bangladesh
 Barbados
 Belarus
 Belgio
+Belize
+Benin
+Bhutan
 Bolivia
 Bosnia e Erzegovina
 Botswana
@@ -1645,11 +1648,6 @@ Cile
 Cina
 Cipro
 Colombia
-Congo (Kinshasa)
-Corea (Nord)
-Corea (Sud)
-Côte d'Ivoire
-Croazia
 
 31 dicembre
 29 dicembre
@@ -1668,6 +1666,9 @@ Croazia
 21 dicembre
 18 febbraio
 19 giugno
+16 dicembre
+4 agosto
+14 novembre
 15 novembre
 22 aprile
 6 agosto
@@ -1686,11 +1687,6 @@ Croazia
 9 ottobre
 8 settembre
 31 agosto
-28 settembre
-19 ottobre
-5 febbraio
-29 luglio
-3 ottobre
 
 9
 
@@ -1715,6 +1711,9 @@ Entrata in vigore
 2006
 2009 A
 2008
+2011
+2011
+2011
 2006
 2009
 2009 A
@@ -1733,11 +1732,6 @@ Entrata in vigore
 2006 A
 2009
 2009
-2010
-2010 A
-2007
-2008
-2007
 
 1° febbraio 2007
 1° febbraio 2007
@@ -1762,6 +1756,10 @@ Entrata in vigore
 2009
 1° agosto
 2008
+1° febbraio 2012
+1° ottobre
+2011
+1° gennaio 2012
 1° febbraio 2007
 1° giugno
 2009
@@ -1789,16 +1787,10 @@ Entrata in vigore
 1° novembre 2009
 1° ottobre
 2009
-1° novembre 2010
-1° dicembre 2010
-1° aprile
-2007
-1° settembre 2008
-1° dicembre 2007
 
-RU 2009 552, 2010 245 3167 e 2011 3777.
+RU 2009 521, 2010 245 3167, 2011 3777 e 2012 2377.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.812.122.2
 
@@ -1809,8 +1801,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Congo (Kinshasa)
+Corea (Nord)
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
+Croazia
 Cuba
 Danimarcaa
+Dominica
 Ecuador
 Egitto
 El Salvador
@@ -1843,20 +1842,18 @@ Iran
 Irlanda
 Islanda
 Isole Cook
+Israele
 Italia
-Kazakistan
-Kenya
-Kirghizistan
-Kuwait
-Lettonia
-Libia
-Lituania
-Lussemburgo
-Macedonia
-Malawi
 
+28 settembre
+19 ottobre
+5 febbraio
+27 febbraio
+29 luglio
+3 ottobre
 28 luglio
 15 dicembre
+28 novembre
 22 marzo
 23 maggio
 5 settembre
@@ -1889,22 +1886,20 @@ Malawi
 18 luglio
 10 febbraio
 15 febbraio
+26 gennaio
 27 febbraio
-8 febbraio
-25 agosto
-4 marzo
-13 agosto
-10 aprile
-30 maggio
-2 agosto
-11 dicembre
-9 ottobre
-19 marzo
 
 Entrata in vigore
 
+2010
+2010 A
+2007
+2012
+2008
+2007
 2008 A
 2005
+2011 A
 2007 A
 2007
 2008 A
@@ -1937,20 +1932,20 @@ Entrata in vigore
 2008
 2006 A
 2006 A
+2012 A
 2008
-2010
-2009
-2011 A
-2007 A
-2006 A
-2007
-2006
-2006
-2008
-2009
 
+1° novembre 2010
+1° dicembre 2010
+1° aprile
+2007
+1° aprile
+2012
+1° settembre 2008
+1° dicembre 2007
 1° settembre 2008
 1° febbraio 2007
+1° gennaio 2012
 1° maggio
 2007
 1° luglio
@@ -1999,23 +1994,11 @@ Entrata in vigore
 1° settembre 2008
 1° febbraio 2007
 1° febbraio 2007
+1° marzo
+2012
 1° aprile
 2008
-1° aprile
-2010
-1° ottobre
-2009
-1° maggio
-2011
-1° settembre 2007
-1° febbraio 2007
-1° luglio
-2007
-1° febbraio 2007
-1° febbraio 2007
-1° dicembre 2008
-1° maggio
-2009
+
 33
 
 0.812.122.2
@@ -2027,8 +2010,20 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Kazakistan
+Kenya
+Kirghizistan
+Kuwait
+Lettonia
+Liberia
+Libia
+Lituania
+Lussemburgo
+Macedonia
+Malawi
 Malaysia
 Mali
+Malta
 Marocco
 Maurizio
 Messico
@@ -2049,32 +2044,29 @@ Oman
 Paesi Bassi
 Aruba
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan
 Palau
 Panama
 Papua Nuova Guinea
 Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito
-Bermuda
-Guernesey
-Isola di Man
-Isole Caimane
-Isole Falkland
-Jersey
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
 
+8 febbraio
+25 agosto
+4 marzo
+13 agosto
+10 aprile
+6 ottobre
+30 maggio
+2 agosto
+11 dicembre
+9 ottobre
+19 marzo
 20 dicembre
 30 maggio
+6 dicembre
 15 aprile
 6 luglio
 11 aprile
@@ -2095,36 +2087,21 @@ Saint Vincent e Grenadine
 1° gennaio
 17 novembre
 12 maggio
-12 maggio
-4 febbraio
-23 settembre
-27 novembre
-6 settembre
-13 ottobre
-16 ottobre
-17 gennaio
-30 aprile
-24 agosto
-25 aprile
-25 aprile
-25 aprile
-25 aprile
-25 aprile
-25 aprile
-25 aprile
-23 ottobre
-12 aprile
-29 dicembre
-14 aprile
-7 dicembre
-25 agosto
 
-34
-
-Entrata in vigore
-
+2010
+2009
+2011 A
+2007 A
+2006 A
+2011
+2007
+2006
+2006
+2008
+2009
 2006
 2007
+2011
 2009
 2006
 2007
@@ -2145,12 +2122,205 @@ Entrata in vigore
 1000
 2006
 2009
+
+1° aprile
+1° ottobre
+1° maggio
+1° settembre
+1° febbraio
+1° dicembre
+1° luglio
+1° febbraio
+1° febbraio
+1° dicembre
+1° maggio
+1° febbraio
+1° luglio
+1° febbraio
+1° giugno
+1° febbraio
+1° giugno
+1° aprile
+1° febbraio
+1° dicembre
+1° agosto
+1° febbraio
+1° maggio
+1° febbraio
+1° febbraio
+1° marzo
+1° febbraio
+1° febbraio
+1° febbraio
+1° febbraio
+1° settembre
+1° gennaio
+1° febbraio
+12 maggio
+
+12 maggio
+12 maggio
+4 febbraio
+23 settembre
+27 novembre
+6 settembre
+13 ottobre
+
+2009
 2009
 2008
 2008 A
 2007
 2010
 2008
+
+12 maggio
+2009
+12 maggio
+2009
+1° aprile
+2008
+1° novembre 2008
+1° gennaio 2008
+1° novembre 2010
+1° dicembre 2008
+
+34
+
+Entrata in vigore
+
+2010
+2009
+2011
+2007
+2007
+2011
+2007
+2007
+2007
+2008
+2009
+2007
+2007
+2012
+2009
+2007
+2007
+2008
+2007
+2007
+2009
+2007
+2010
+2007
+2007
+2010
+2007
+2007
+2007
+2007
+2007
+1000
+2007
+2009
+
+0.812.122.2
+
+Doping nello sport. Conv. internazionale
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Bermuda
+Guernesey
+Isola di Man
+Isole Caimane
+Isole Falkland
+Jersey
+Romania
+Ruanda
+Russia
+Saint Kitts e Nevis
+Saint Lucia
+Saint Vincent e Grenadine
+Samoa
+San Marino
+Seicelle
+Senegal
+Serbia
+Singapore
+Slovacchia
+Slovenia
+Somalia
+Spagna
+Sri Lanka
+Stati Uniti*
+Sudafrica
+Sudan
+Suriname
+Svezia
+Svizzera
+Swaziland
+Thailandia
+Togo
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Ucraina
+
+16 ottobre
+17 gennaio
+30 aprile
+24 agosto
+25 aprile
+25 aprile
+25 aprile
+25 aprile
+25 aprile
+25 aprile
+25 aprile
+23 ottobre
+12 aprile
+29 dicembre
+14 aprile
+7 dicembre
+25 agosto
+8 agosto
+22 febbraio
+5 luglio
+29 aprile
+19 giugno
+5 novembre
+26 gennaio
+18 settembre
+14 ottobre
+25 ottobre
+9 marzo
+25 agosto
+30 novembre
+27 settembre
+20 luglio
+9 novembre
+23 ottobre
+13 dicembre
+15 gennaio
+3 dicembre
+9 marzo
+26 dicembre
+9 giugno
+3 novembre
+8 novembre
+
+Entrata in vigore
+
 2006
 2007 A
 2007
@@ -2168,45 +2338,32 @@ Entrata in vigore
 2008
 2007
 2009 A
+2007
+2010 A
+2006
+2008
+2009
+2007 A
+2007
+2008 A
+2009
+2006
+2011 A
+2008
+2006
+2011
+2009 A
+2005
+2008 A
+2010
+2007
+2009
+2007 A
+2006
+2009
+2010
+2006
 
-1° febbraio 2007
-1° luglio
-2007
-1° giugno
-2009
-1° febbraio 2007
-1° giugno
-2007
-1° aprile
-2008
-1° febbraio 2007
-1° dicembre 2007
-1° agosto
-2009
-1° febbraio 2007
-1° maggio
-2010
-1° febbraio 2007
-1° febbraio 2007
-1° marzo
-2010
-1° febbraio 2007
-1° febbraio 2007
-1° febbraio 2007
-1° febbraio 2007
-1° settembre 2007
-1° gennaio 1000
-1° febbraio 2007
-12 maggio
-2009
-12 maggio
-2009
-1° aprile
-2008
-1° novembre 2008
-1° gennaio 2008
-1° novembre 2010
-1° dicembre 2008
 1° febbraio 2007
 1° marzo
 2007
@@ -2230,122 +2387,6 @@ Entrata in vigore
 1° febbraio 2008
 1° ottobre
 2009
-
-0.812.122.2
-
-Doping nello sport. Conv. internazionale
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Samoa
-San Marino
-Seicelle
-Senegal
-Serbia
-Singapore
-Slovacchia
-Slovenia
-Somalia
-Spagna
-Sri Lanka
-Stati Uniti*
-Sudafrica
-Suriname
-Svezia
-Svizzera
-Swaziland
-Thailandia
-Togo
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam
-Zambia
-
-8 agosto
-22 febbraio
-5 luglio
-29 aprile
-19 giugno
-5 novembre
-26 gennaio
-18 settembre
-14 ottobre
-25 ottobre
-9 marzo
-25 agosto
-30 novembre
-20 luglio
-9 novembre
-23 ottobre
-13 dicembre
-15 gennaio
-3 dicembre
-9 marzo
-26 dicembre
-9 giugno
-3 novembre
-8 novembre
-27 ottobre
-29 agosto
-28 aprile
-29 aprile
-26 gennaio
-13 agosto
-2 ottobre
-2 dicembre
-
-*
-
-a
-b
-
-Entrata in vigore
-
-2007
-2010 A
-2006
-2008
-2009
-2007 A
-2007
-2008 A
-2009
-2006
-2011 A
-2008
-2006
-2009 A
-2005
-2008 A
-2010
-2007
-2009
-2007 A
-2006
-2009
-2010
-2006
-2008 A
-2007
-2008
-2011
-2011
-2009
-2009 A
-2008 A
-
 1° ottobre
 2007
 1° aprile
@@ -2366,6 +2407,7 @@ Entrata in vigore
 1° ottobre
 2008
 1° febbraio 2007
+1° novembre 2011
 1° settembre 2009
 1° febbraio 2007
 1° dicembre 2008
@@ -2380,19 +2422,76 @@ Entrata in vigore
 2009
 1° gennaio 2011
 1° febbraio 2007
-1° dicembre 2008
-1° ottobre
+
+35
+
+0.812.122.2
+
+Sostanze terapeutiche. Materiale medico e di laboratorio
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uganda
+Ungheria
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Zambia
+Zimbabwe
+
+27 ottobre
+29 agosto
+28 aprile
+29 aprile
+26 gennaio
+13 agosto
+2 ottobre
+2 dicembre
+13 dicembre
+
+*
+
+a
+b
+
+36
+
+Entrata in vigore
+
+2008 A
 2007
-1° giugno
 2008
-1° giugno
 2011
-1° marzo
 2011
-1° ottobre
 2009
-1° dicembre 2009
-1° febbraio 2009
+2009 A
+2008 A
+2011
+
+1° dicembre
+1° ottobre
+1° giugno
+1° giugno
+1° marzo
+1° ottobre
+1° dicembre
+1° febbraio
+1° febbraio
+
+2008
+2007
+2008
+2011
+2011
+2009
+2009
+2009
+2012
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
@@ -2401,11 +2500,3 @@ l’educazione, la scienza e la cultura (UNESCO): http://portal.unesco.org («Le
 Sezione Trattati internazionali, 3003 Berna.
 La Conv. non si applica alla Groenlandia e alle Isole Faeröer.
 La Conv. non si applica a Tokelau.
-
-35
-
-0.812.122.2
-
-36
-
-Sostanze terapeutiche. Materiale medico e di laboratorio
