@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 4 04.01"
 title: "Règlement d'exécution de la loi sur l'insertion et l'aide sociale individuelle"
 lang: "fr"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/178964/fr"
+version: "2012-04-14"
+source: "https://www.lexfind.ch/tolv/178965/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31755"
 format: "pdf"
 ---
@@ -321,8 +321,8 @@ Art. 17 Personnes étrangères sans autorisation de séjour
 autorisation de séjour qui remplit les conditions cumulatives suivantes :
 a) s’annoncer à l’office cantonal de la population (ci-après : l’office);
 b) obtenir de l’office une attestation l’autorisant à séjourner pendant le temps nécessaire à l’examen de sa demande.
-2 Lorsqu'une personne interjette recours contre une décision négative de l'office auprès de la commission cantonale de recours de police des étrangers, une aide financière lui est
-accordée si elle est autorisée à séjourner en Suisse jusqu’à droit jugé sur son recours.
+2 Lorsqu'une personne interjette recours contre une décision négative de l'office auprès du Tribunal administratif de première instance (8), une aide financière lui est accordée si elle est
+autorisée à séjourner en Suisse jusqu’à droit jugé sur son recours.
 3 Si la personne fait l'objet d'une décision de renvoi, une aide financière peut lui être accordée jusqu’à ce que la décision de renvoi soit exécutoire. Les personnes qui font l'objet d'un
 délai de départ sont invitées à s’adresser au Bureau d’aide au départ de la Croix-Rouge.
 4 Sont exclues de l'aide financière exceptionnelle prévue par la présente disposition les personnes dont la demande d’asile a été définitivement rejetée.
@@ -683,16 +683,19 @@ Cumul de prestations
 3 En application de l'article 60, alinéa 7, de la loi et pendant les 36 mois suivant son entrée en vigueur, les personnes bénéficiaires des prestations transitoires au sens de l'article 60,
 alinéa 3 et suivants, ne peuvent se voir octroyer de suppléments d'intégration au sens de l'article 25, alinéa 1, lettre a, de la loi, ni de franchise sur le revenu au sens de l'article 22,
 alinéa 2, lettre f, de la loi.
+Loyers et charges – Modifications du 4 avril 2012
+
+4 Pour les personnes déjà au bénéfice des prestations d'aide financière au moment de l'entrée en vigueur du règlement du 25 janvier 2012 modifiant le règlement d'exécution de la loi
+sur l'aide sociale individuelle, du 25 juillet 2007, et dont la situation serait péjorée en raison de l'application de l'article 3, alinéa 1, et de l'article 19, alinéa 2, lettre e, les limites de loyer
+antérieures à la modification du 25 janvier 2012 sont maintenues jusqu'à la cessation du versement des prestations. (9)
 
 RSG
 
 Intitulé
 
 Date
-d'adoption
-
 Entrée en
-vigueur
+d'adoption vigueur
 
 J 4 04.01
 
@@ -702,23 +705,28 @@ R d’exécution de la loi sur l’insertion et l’aide sociale individuelle
 
 Modifications :
 1. n. : (d. : 9/12f >> 9/12g) 9/12f, section 1A du chap. V, 29A, 29B, 29C, 29D, 29E;
-10.12.2007 01.01.2008
 n.t. : 4/1, 4/2, 19/2f, chap. V, section I du chap. V, 25/2, 26, 30/2, 30/3, 33
 2. n.t. : rectification selon 7C/1, B 2 05
-11.11.2008 11.11.2008
 (22 (note), 22/1, 22/3)
 3. n. : (d. : 7 >> 7A) 7, 13/5, 14/6, 19/2g, 19/3, 19/4, 36/2, 39A;
-17.06.2009 01.07.2009
 n.t. : 5/4, 6, 7A, 8, 13/1, 19/2 phr. 1, 19/2f, 20
 4. n. : 4/4; n.t. : 4/3
-28.10.2009 01.01.2010
 5. n. : (d. : chap. VIII >> chap. IX) chap. VIII, ( d. : 40-41 >> 41-42) 40
-16.12.2009 01.02.2010
 6. n. : 2°cons.; n.t. : 2/1, 19/2a
-07.12.2010 01.01.2011
-7. n. : 4A, (d. : 7A/3c >> 7A/3d) 7A/3c,
-25.01.2012 01.02.2012
-(d. : 19/2g >> 19/2h) 19/2g, 19/3g, 19/3h, ( d. : chap. V-IX >> chap. VI-X) chap. V, section 1 du chap. V, 23A, 23B, 23C, section 2 du chap. V, 23D, 23E, section 3 du chap. V,
-23F, 23G, section 4 du chap. V, 23H, (d. : 29E >> 29F) 29E, 43;
+7. n. : 4A, (d. : 7A/3c >> 7A/3d) 7A/3c, ( d. : 19/2g >> 19/2h) 19/2g, 19/3g, 19/3h, ( d. : chap. V-IX >> chap. VI-X) chap. V, section 1 du chap. V, 23A, 23B, 23C, section 2 du
+chap. V, 23D, 23E, section 3 du chap. V, 23F, 23G, section 4 du chap. V, 23H, (d. : 29E >> 29F) 29E, 43;
 n.t. : intitulé du règlement, 1°cons., 3/1, 5/1, 5/6, 9/1, 9/7, 9/12d, 9/13, 9/16, 19/2e, 19/3e, 24, 29, 29A, 29F;
 a. : 21
+8. n.t. : rectification selon 7C/1, B 2 05 (17/2)
+9. n. : 43/4
+
+10.12.2007 01.01.2008
+11.11.2008 11.11.2008
+17.06.2009 01.07.2009
+28.10.2009 01.01.2010
+16.12.2009 01.02.2010
+07.12.2010 01.01.2011
+25.01.2012 01.02.2012
+
+21.02.2012 21.02.2012
+04.04.2012 14.04.2012
