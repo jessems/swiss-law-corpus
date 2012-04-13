@@ -1,19 +1,21 @@
 ---
 jurisdiction: "ZG"
 number: "740.16"
-title: "Kantonsratsbeschluss betreffend Rahmenkredit zur Förderung von Massnahmen für geringeren Energiebedarf"
+title: "Kantonsratsbeschluss betreffend zweiten Rahmenkredit zur Förderung von Massnahmen für geringeren Energiebedarf"
 lang: "de"
-version: "2011-07-16"
-source: "https://bgs.zg.ch/api/de/texts_of_law/740.16/versions/798/show_as_json"
+version: "2012-04-14"
+source: "https://bgs.zg.ch/api/de/texts_of_law/740.16/versions/2892/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21250"
 format: "lexwork"
 ---
 
 740.16
 
-Kantonsratsbeschluss betreffend Rahmenkredit zur Förderung von Massnahmen für geringeren Energiebedarf
+Kantonsratsbeschluss betreffend zweiten Rahmenkredit zur Förderung von Massnahmen für geringeren Energiebedarf
 
-Vom 29. Oktober 2009 (Stand 16. Juli 2011)
+(KRB Energiebeiträge II)
+
+Vom 26. Januar 2012 (Stand 14. April 2012)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -21,73 +23,67 @@ gestützt auf § 41 Bst. b der Kantonsverfassung[^1] und auf § 5 Abs. 1 und 2 d
 
 beschliesst:
 
-###### § 1 Rahmenkredit
+###### § 1 Zweck
 
-<sup>1</sup> Für die Förderung von privaten Massnahmen zur Verminderung des Energiebedarfs bei Gebäuden und bei steuerungs- und sonstigen technischen Einrichtungen in bestehenden Gebäuden und Betriebsstätten wird ein Rahmenkredit von 6 Mio. Franken mit einer Laufzeit bis Ende des Jahres 2013 bewilligt. \*
+<sup>1</sup> Der Kanton Zug unterstützt Massnahmen zur Verminderung des Energiebedarfs in bestehenden privaten, mindestens zehn Jahre alten Gebäuden. Er verstärkt damit das landesweite Gebäudeprogramm und gemeindliche Massnahmen.
 
-###### § 2 Beitragsobjekte – Aussenhülle von Gebäuden
+###### § 2 Rahmenkredit
 
-<sup>1</sup> Wer die Aussenhülle seines Gebäudes mit neuer oder besserer Wärmedämmung und neuen Fenstern versieht und damit die Anforderungen für neue Gebäude erreicht, hat Anspruch auf einen kantonalen Beitrag, so lange die ausgewiesenen Planungs- und Baukosten durch allfällig erhältliche gemeindliche oder eidgenössische Beiträge nicht zu einem Drittel gedeckt sind.
+<sup>1</sup> Für die kantonalen Massnahmen wird ein Rahmenkredit von 10 Mio. Franken bereitgestellt.
 
-<sup>2</sup> Der maximale kantonale Förderbeitrag beträgt Fr. 80 000.– pro Gebäude.
+###### § 3 Massnahmen – Gebäudehülle
 
-<sup>3</sup> Bei speziellen Bedingungen ist ausnahmsweise auch die Unterstützung eines einzelnen Bauteils möglich, wenn dies gemäss der nach § 6 eingeholten Empfehlung der Energiefachleute zu einer energietechnisch sinnvollen Lösung führt.
+<sup>1</sup> Für die Sanierung der gesamten Gebäudehülle wird ein kantonaler Beitrag von 20 % der Planungs-, Beschaffungs- und Installationskosten ausgerichtet, höchstens jedoch Fr. 80’000.– pro Gebäude.
 
-###### § 3 Beitragsobjekte – Steuerungstechnische Einrichtungen in Gebäuden
+###### § 4 Massnahmen – Sonnenkollektor-Anlagen zur Wärmegewinnung
 
-<sup>1</sup> Wer die steuerungstechnischen Einrichtungen seines Gebäudes insgesamt überprüft und danach energieeffiziente Verbesserungen installiert, hat Anspruch auf einen kantonalen Förderbeitrag im Umfang von einem Drittel der Planungs-, Beschaffungs- und Installationskosten bis zum maximalen Betrag von Fr. 80 000.– pro Gebäude.
+<sup>1</sup> Für die nachträgliche Installation von Sonnenkollektor-Anlagen wird ein kantonaler Beitrag von 20 % der Planungs-, Beschaffungs- und Installationskosten ausgerichtet, höchstens jedoch Fr. 80’000.– pro Gebäude.
 
-###### § 4 Beitragsobjekte – Elektrotechnische Einrichtungen in Betriebsstätten
+###### § 5 Massnahmen – Wärmepumpen-Anlagen zur Wärmegewinnung
 
-<sup>1</sup> Wer elektrotechnische Einrichtungen für die Produktion, namentlich Motoren, in gewerblichen und industriellen Betriebsstätten erneuert oder ersetzt, so dass der Energiebedarf bei im Wesentlichen unveränderter Anwendung voraussichtlich um wenigstens 20 % abnimmt, hat Anspruch auf einen kantonalen Förderbeitrag an die Verbesserung oder Ersatzbeschaffung im Umfang von einem Drittel der Planungs-, Beschaffungs- und Installationskosten bis zum maximalen Betrag von Fr. 80 000.– pro Gebäude.
+<sup>1</sup> Für die nachträgliche Installation von Wärmepumpen-Anlagen anstelle einer mit fossilen Energieträgern oder ausschliesslich mit Elektrizität betriebenen Heizung wird ein kantonaler Beitrag von 20 % der Planungs-, Beschaffungs- und Installationskosten ausgerichtet, höchstens jedoch Fr. 80’000.– pro Gebäude.
 
-###### § 5 Beitragsobjekte – Sonstige technische Einrichtungen in Gebäuden
+<sup>2</sup> Das Gebäude muss über eine wärmetechnisch genügende Gebäudehülle verfügen.
 
-<sup>1</sup> Wer nachträglich und erstmals sein mindestens zehn Jahre altes Gebäude mit
+###### § 6 Anrechnung von anderen Beiträgen
 
-- a) Sonnenkollektoranlagen zur Wärmegewinnung,
-- b) kontrollierter Lüftung mehrerer Räume oder
-- c) einer Wärmepumpenanlage an Stelle einer mit fossilen Energieträgern oder ausschliesslich mit Elektrizität betriebenen Anlage
+<sup>1</sup> Bei den in den Paragraphen 3, 4 und 5 festgesetzten Kantonsbeiträgen sind allfällige andere Beiträge der öffentlichen Hand in Abzug zu bringen.
 
-versieht, hat Anspruch auf einen kantonalen Förderbeitrag im Umfang von einem Drittel der Planungs-, Beschaffungs- und Installationskosten bis zum maximalen Betrag von Fr. 80 000.– pro Gebäude.
+###### § 7 Technische Anforderungen
 
-###### § 6 Beitragsvoraussetzungen
+<sup>1</sup> Der Regierungsrat legt die technischen Anforderungen an die Gebäudehülle, die Sonnenkollektor- und die Wärmepumpen-Anlagen auf dem Verordnungsweg fest.
 
-<sup>1</sup> Dem Beitragsgesuch sind beizulegen:
-
-- a) die Empfehlung von Energiefachleuten, wobei notwendige Auslagen zulasten des Rahmenkredits gehen;
-- b) die von der Baudirektion bezeichneten Unterlagen.
-
-###### § 7 Anpassung der kantonalen Förderbeiträge und ihrer Voraussetzungen
-
-<sup>1</sup> Der Regierungsrat kann die kantonalen Förderbeiträge gemäss den §§ 2, 3, 4 und 5 sowie die Beitragsvoraussetzungen gemäss § 6 anpassen, um die notwendige Übereinstimmung mit eidgenössischen Förderprogrammen zu gewährleisten.
-
-<sup>2</sup> Der maximale Förderbeitrag von jeweils Fr. 80 000.– pro Gebäude ist nicht kumulierbar und von Anpassungen durch den Regierungsrat ausgenommen.
+<sup>2</sup> Er berücksichtigt dabei gesamtschweizerische Standards.
 
 ###### § 8 Vollzug
 
-<sup>1</sup> Die Baudirektion vollzieht diesen Beschluss, erteilt dazu Aufträge an Dritte und veranstaltet Schulungen von Fachleuten, die Massnahmen nach diesem Beschluss ausführen wollen; die Kosten gehen zulasten des Rahmenkredits.
+<sup>1</sup> Die Beitragsgesuche sind auf amtlichem Formular der Baudirektion zu unterbreiten, die über die Gesuche entscheidet.
 
-###### § 9 Inkrafttreten
+<sup>2</sup> Für die Gesuchsprüfung und für Kontrollen zieht die Baudirektion Fachleute bei.
 
-<sup>1</sup> Dieser Kantonsratsbeschluss tritt nach unbenützter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^3].
+###### § 9 Übergangsbestimmung
 
-GS 30, 401
+<sup>1</sup> Für Gesuche nach dem Kantonsratsbeschluss betreffend Rahmenkredit zur Förderung von Massnahmen für geringeren Energiebedarf vom 29. Oktober 2009[^3], die vollständig bis zum 30. Juni 2011 bei der Baudirektion eingetroffen sind, ist der Rahmenkredit gemäss § 2 hievor heranzuziehen, falls der bisherige Rahmenkredit erschöpft ist.
+
+###### § 10 In-Kraft-Treten
+
+<sup>1</sup> Dieser Kantonsratsbeschluss tritt nach unbenützter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft.[^4]
+
+GS 31, 457
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 29.10.2009 | 09.01.2010 | Erlass | Erstfassung | GS 30, 401 |
-| 05.05.2011 | 16.07.2011 | § 1 Abs. 1 | geändert | GS 31, 187 |
+| 26.01.2012 | 14.04.2012 | Erlass | Erstfassung | GS 31, 457 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 29.10.2009 | 09.01.2010 | Erstfassung | GS 30, 401 |
-| § 1 Abs. 1 | 05.05.2011 | 16.07.2011 | geändert | GS 31, 187 |
+| Erlass | 26.01.2012 | 14.04.2012 | Erstfassung | GS 31, 457 |
 
 [^1]: BGS 111.1
 [^2]: BGS 740.1
-[^3]: In-Kraft-Treten am 9. Januar 2010
+[^3]: BGS 740.16
+[^4]: In-Kraft-Treten am 14. April 2012
