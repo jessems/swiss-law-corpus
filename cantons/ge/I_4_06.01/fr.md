@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 06.01"
 title: "Règlement d'exécution de la loi pour la construction de logements d'utilité publique"
 lang: "fr"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/179562/fr"
+version: "2012-04-14"
+source: "https://www.lexfind.ch/tolv/179563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31834"
 format: "pdf"
 ---
@@ -105,8 +105,11 @@ a) veille à la qualité des logements et de leur environnement, ainsi qu’à l
 b) tient compte de leur implantation dans le territoire genevois au regard des objectifs de mixité territoriale;
 c) se réfère à la situation financière et patrimoniale des requérants.
 Art. 16 Remise de terrains en droit de superficie
-Les terrains acquis par l’exercice du droit de préemption de l’Etat et financés par le Fonds peuvent être cédés ou accordés sous forme d’un droit de superficie à une fondation de droit
+1 Les terrains acquis par l’exercice du droit de préemption de l’Etat et financés par le Fonds peuvent être cédés ou accordés sous forme d’un droit de superficie à une fondation de droit
 public et à une commune. Un droit de superficie peut être accordé à un organisme sans but lucratif aux fins d’y réaliser des logements d’utilité publique.
+2 Lorsque l'Etat possède des droits à bâtir qu'il compte remettre en droit de superficie à un organisme sans but lucratif aux fins de construction de logements d'utilité publique, le
+département publie un appel à candidatures dans la Feuille d'avis officielle. La commission d'attribution visée à l'article 14 examine les offres reçues en présence d'un représentant des
+milieux des coopératives et rend un préavis au département, qui statue.(1)
 Art. 17 Octroi de prestations LUP
 1 L’octroi d’une prestation LUP fait l’objet d’un arrêté départemental qui, en principe, soumet l’immeuble à la catégorie 1 de l’article 16 de la loi générale sur le logement (HBM) pendant
 toute la durée de la prestation, mais au minimum pour 50 ans.
@@ -177,6 +180,7 @@ b) les plans techniques et financiers ainsi que l’état locatif initial agré�
 c) des clauses pénales en cas de dénonciation anticipée de la convention ou d’inobservation grave des conditions légales, règlementaires et/ou contractuelles;
 d) un taux d’occupation lors de l’accès au logement au maximum de 2 pièces de plus que le nombre de personnes;
 e) un taux d’occupation en cours de bail autorisant 1 pièce de plus que celui prévu par la loi générale sur le logement, soit 3 pièces de plus que le nombre de personnes;
+
 f) un taux d’effort équivalant en tout temps à ceux prévus au chapitre III du présent règlement;
 g) des conséquences attachées au non respect des taux d’effort et d’occupation en cours de bail, dont, par exemple, les conditions de la résiliation du bail;
 h) des conséquences attachées au non respect des taux d’effort et d’occupation en cours de bail, dont, par exemple, une rente foncière majorée.
@@ -194,10 +198,17 @@ I 4 06.01
 
 R d’exécution de la loi pour la construction de logements d’utilité publique
 
-Modification : néant
-
 Date d'adoption
-23.11.2009
 
 Entrée en vigueur
+
+23.11.2009
+
 01.12.2009
+
+04.04.2012
+
+14.04.2012
+
+Modification :
+1. n. : 16/2
