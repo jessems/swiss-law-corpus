@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "430.11"
 title: "Statuten der Universität Freiburg"
 lang: "de"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/29569/de"
+version: "2012-04-17"
+source: "https://www.lexfind.ch/tolv/29572/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6201"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ Status
 
 1 Die Universität ist eine juristische Person des öffentlichen Rechts.
 2 Sie ist im Rahmen des Gesetzes autonom und organisiert sich gemäss den
-vorliegenden Statuten.
 
+vorliegenden Statuten.
 Art. 2
 
 Mitglieder der Universitätsgemeinschaft
@@ -43,11 +43,12 @@ c) die wissenschaftlichen Mitarbeiter und Mitarbeiterinnen;
 d) die Studierenden und die Hörer und Hörerinnen;
 e) das administrative und technische Personal.
 Art. 3
+
 Zentrale Organe
+
 Die zentralen Organe sind:
 a) der Senat;
 b) das Rektorat;
-
 1
 
 Universität – Statuten
@@ -57,8 +58,11 @@ Universität – Statuten
 c) die Plenarversammlung;
 d) die Rekurskommission.
 Art. 4
+
 Fakultäten
+
 1 Die Universität umfasst folgende fünf Fakultäten:
+
 a) die Theologische Fakultät;
 b) die Rechtswissenschaftliche Fakultät;
 c) die Wirtschafts- und Sozialwissenschaftliche Fakultät;
@@ -66,11 +70,7 @@ d) die Philosophische Fakultät;
 e) die Mathematisch-Naturwissenschaftliche Fakultät.
 2 Der Bereich der Informatik fällt unter die Verantwortung der Wirtschaftsund Sozialwissenschaftlichen Fakultät und der MathematischNaturwissenschaftlichen Fakultät.
 Art. 5
-
 Zuwendungen
-
-1
-
 Zuwendungen an eigene Fonds der Universität, der Fakultäten,
 Departemente oder Institute werden von diesen unter der Kontrolle eines
 unabhängigen Organs verwaltet. Der von diesem Organ erarbeitete
@@ -79,17 +79,18 @@ jährliche Revisionsbericht wird dem Rektorat vorgelegt.
 oder sich nicht mehr erreichen lässt, bestimmt der Begünstigte im Rahmen
 des Gesetzes und im Einvernehmen mit dem Rektorat über die weitere
 Verwendung, die den Interessen der Universität dienen muss.
+1
+
 II. KAPITEL
 Die Universitätsgemeinschaft
 1. ABSCHNITT
 Rechte und Pflichten der Mitglieder der Universitätsgemeinschaft
 Art. 6
 Gleichberechtigung
-Frauen und Männer haben im Studium sowie bei Anstellungen und
+1 Frauen und Männer haben im Studium sowie bei Anstellungen und
 Ernennungen die gleichen Rechte und Pflichten.
 2 Die Universität fördert innerhalb der Universitätsgemeinschaft eine
 ausgewogene Vertretung der beiden Geschlechter.
-1
 
 2
 
@@ -98,27 +99,21 @@ ausgewogene Vertretung der beiden Geschlechter.
 Universität – Statuten
 
 Art. 7
-
 Benutzung des Universitätsbereichs
-
-1
-
-Soweit diese Statuten nichts Abweichendes bestimmen, haben die
+1 Soweit diese Statuten nichts Abweichendes bestimmen, haben die
 Mitglieder der Universitätsgemeinschaft im Rahmen der Reglemente das
 Recht die Räumlichkeiten, Einrichtungen und Grundstücke der Universität
 zu benützen und dort Versammlungen abzuhalten.
 2 Nichtmitglieder der Universität haben nur mit Genehmigung des Rektors
 das Recht zur Benutzung des Universitätsbereichs.
 Art. 8
-
 Rechtliches Gehör
-
 1 Jedes Mitglied der Universitätsgemeinschaft hat das Recht angehört zu
-
 werden, bevor ein Entscheid zu seinen Ungunsten getroffen wird.
 2 Solche Entscheide werden schriftlich mit Rechtsmittelbelehrung
 mitgeteilt.
 3 Die Examensvorschriften bleiben vorbehalten.
+
 Art. 9
 
 Öffentlichkeit der Entscheide
@@ -147,36 +142,35 @@ beachten
 
 die
 
-Art. 11
-Die universitären Körperschaften
-Die universitären Körperschaften sind:
 a) die Körperschaft der Professoren und Professorinnen;
 b) die Körperschaft der wissenschaftlichen Mitarbeiterinnen
 Mitarbeiter;
-c) die Studierendenschaft der Universität Freiburg (AGEF);
-d) der Verein des administrativen und technischen Personals (APU).
 
 und
 
 2. ABSCHNITT
 Die universitären Körperschaften
+Art. 11
 
+Die universitären Körperschaften
+
+Die universitären Körperschaften sind:
+
+c) die Studierendenschaft der Universität Freiburg (AGEF);
+d) der Verein des administrativen und technischen Personals (APU).
 3
 
 Universität – Statuten
 
-Art. 12
-
 430.11
 
+Art. 12
 Definition und Struktur
-
-1 Die
-
-universitären Körperschaften sind Körperschaften des öffentlichen
+1 Die universitären Körperschaften sind Körperschaften des öffentlichen
 Rechts.
 2 Sie geben sich Statuten.
-3 Sie dürfen nur Mitgliederbeiträge erheben, wenn ihre Statuten deren
+
+Sie dürfen nur Mitgliederbeiträge erheben, wenn ihre Statuten deren
 Betrag festsetzen.
 4 Bestimmungen zur Wahl der Vertreter oder Vertreterinnen einer
 universitären Körperschaft in die universitären Organe und Kommissionen
@@ -187,6 +181,8 @@ Revisionsbericht an das Rektorat.
 6 Unter Vorbehalt der Artikel 92–97 setzen die Statuten jeder universitären
 Körperschaft die auf ihre Organe anwendbaren Verfahrensbestimmungen
 fest.
+3
+
 Art. 13
 
 Zugehörigkeit
@@ -285,8 +281,11 @@ und einen schriftlich begründeten Wahlvorschlag vor; jede Minderheit in
 der Berufungskommission kann verlangen, dass ihr Standpunkt der Fakultät
 ebenfalls vorgelegt werde.
 Art. 18
+
 Beschlüsse der Fakultät und des Rektorats
+
 1 Die Wahl eines Kandidaten oder einer Kandidatin bedarf im Fakultätsrat
+
 der doppelten einfachen Mehrheit: der Mehrheit der anwesenden Mitglieder
 sowie der Mehrheit der anwesenden Mitglieder der Professorenschaft.
 2 Das Dossier des oder der von der Fakultät ausgewählten Kandidaten oder
@@ -294,7 +293,7 @@ Kandidatinnen werden dem Staatsrat vom Rektorat zusammen mit dessen
 Stellungnahme und dem Bericht des Dekans oder der Dekanin übermittelt.
 Art. 19
 Aufgaben und Pflichten der Mitglieder der Professorenschaft
-1 Die vollamtlich angestellten Mitglieder der Professorenschaft müssen
+Die vollamtlich angestellten Mitglieder der Professorenschaft müssen
 während der Lehr- und Prüfungszeiten mindestens vier Tage in der Woche
 für die Universität verfügbar sein. Ausserhalb dieser Zeiten müssen sie eine
 regelmässige Anwesenheit an der Universität gewährleisten.
@@ -308,6 +307,8 @@ diesbezüglichen Richtlinien zu berücksichtigen sind.
 4 Im Weiteren werden ihre gesetzlichen Aufgaben und Pflichten in einem
 vom Dekan oder der Dekanin sowie dem Rektor oder der Rektorin zu
 unterzeichnenden Pflichtenheft festgehalten.
+1
+
 Art. 20
 
 Unterbrechung der Tätigkeit an der Universität
@@ -315,11 +316,13 @@ Unterbrechung der Tätigkeit an der Universität
 1 Die Mitglieder der Professorenschaft teilen dem Dekan oder der Dekanin
 
 jede Unterbrechung ihrer Lehrtätigkeit mit, die eine Woche übersteigt.
-2 Ausserhalb der gesetzlichen Ferienzeit bedarf jede freiwillige
+Ausserhalb der gesetzlichen Ferienzeit bedarf jede freiwillige
 Unterbrechung der Tätigkeit an der Universität von einer bis vier Wochen
 einer Bewilligung durch das Rektorat, das die diesbezüglichen Modalitäten
 regelt; übersteigt die Unterbrechung vier Wochen, ist sie vom Staat zu
 bewilligen.
+
+2
 
 6
 
@@ -330,22 +333,17 @@ Universität – Statuten
 3 Den Mitgliedern der Professorenschaft kann ein Studienurlaub zu den in
 
 einem Reglement des Senats festgehaltenen Bedingungen gewährt werden.
+
 Art. 21
-
 Kündigung
-
 Ausser mit Zustimmung des Staatsrates auf Grund einer Stellungnahme des
 Dekans oder der Dekanin können die Mitglieder der Professorenschaft
 ihren Rücktritt nur auf das durch das Rektorat festgelegte administrative
 Semesterende hin mittels einer sechs Monate vorher auf dem Dienstweg an
 den Staatsrat gerichteten Kündigung einreichen.
 Art. 22
-
 Beibehaltung des Titels
-
-1 Die
-
-Mitglieder der Professorenschaft im Ruhestand erhalten den Titel
+1 Die Mitglieder der Professorenschaft im Ruhestand erhalten den Titel
 eines emeritierten Professors oder einer emeritierten Professorin.
 2 Treten sie vorher zurück, kann auf ihren Antrag hin die Fakultät dem
 Staatsrat vorschlagen, ihnen die Bewilligung zu erteilen, den
@@ -359,18 +357,28 @@ angestellte Lehrkräfte.
 2 Über diese Stunden hinaus können sie von ihrer Fakultät auch mit der
 Abnahme von Prüfungen betraut werden; sie sind dann Mitglieder der
 Prüfungskommissionen.
+3 Gemäss Artikel 20 Abs. 3 des Gesetzes vom 19. November 1997 über die
+Universität kann Lehrbeauftragten unter gewissen Bedingungen der Titel
+eines Titularprofessors oder einer Titularprofessorin verliehen werden. Der
+Titel kann so lange geführt werden, als der Inhaber oder die Inhaberin einer
+bezahlten Lehrtätigkeit an der Universität Freiburg nachgeht. Nimmt ein
+Titularprofessor oder eine Titularprofessorin nach einer Unterbrechung
+wieder einen Lehrauftrag an der Universität wahr, darf er oder sie den Titel
+erneut führen.
 Art. 24
-
 Die Gastprofessoren und Gastprofessorinnen
-
 Lehrbeauftragte, die an einer andern Universität als Professoren tätig sind,
 erhalten den Titel eines Gastprofessors oder einer Gastprofessorin.
+
+7
+
+Universität – Statuten
+
+430.11
+
 Art. 25
-
 Habilitation
-
 1 Die Habilitation ist der Akt, mit dem die Professorenschaft einer Fakultät
-
 einer Person die für einen Universitätsprofessor oder eine
 Universitätsprofessorin erforderlichen wissenschaftlichen und didaktischen
 Fähigkeiten bescheinigt und ihr das Recht zu lehren verleiht (venia
@@ -382,16 +390,10 @@ und
 qualitativ
 anspruchsvolle
 wissenschaftliche
-
-7
-
-Universität – Statuten
-
-430.11
-
 Forschungsleistung (Habilitationsschrift oder gleichwertige Publikationen)
 sowie den Nachweis didaktischer Fähigkeiten.
 3 Jede Fakultät erlässt ein Habilitationsreglement.
+
 Art. 26
 
 Die Privatdozenten oder Privatdozentinnen
@@ -422,7 +424,15 @@ d) die Oberassistenten und -assistentinnen;
 e) die wissenschaftlichen Bibliothekare und Bibliothekarinnen;
 f) die Lektoren und Lektorinnen;
 g) die Lehr- und Forschungsräte und -rätinnen.
+
+8
+
+Universität – Statuten
+
+430.11
+
 2 Die wissenschaftlichen Mitarbeiter und Mitarbeiterinnen unterstützen die
+
 Professorenschaft bei der Betreuung der Studierenden und in der Lehre; sie
 betreiben Forschung. Die Stellen der Diplomassistenten und -assistentinnen
 und der Doktorassistenten und -assistentinnen sind ausserdem für die
@@ -431,20 +441,11 @@ Ausarbeitung einer Dissertation oder Habilitationsschrift bestimmt.
 Pflichtenheft.
 4 Sofern die Bedingungen des Geldgebers dies nicht ausschliessen, haben
 die aus Drittmitteln finanzierten wissenschaftlichen Mitarbeiter und
-
-8
-
-Universität – Statuten
-
-430.11
-
 Mitarbeiterinnen einen Status, der dem ihrer aus dem Budget der
 Universität finanzierten Kollegen analog ist.
 Art. 28
 
 Die Diplomassistenten und -assistentinnen
-
-1
 
 Die Diplomassistenten und -assistentinnen müssen im Besitz eines
 Masters oder eines gleichwertigen Ausweises sein.
@@ -460,6 +461,8 @@ verpflichtet, die andere Hälfte ihrer Arbeitszeit für die Ausarbeitung einer
 Doktorarbeit und für ihre wissenschaftliche Weiterbildung zu verwenden.
 4 Die Dauer ihrer Anstellung darf fünf Jahre nicht überschreiten;
 ausnahmsweise kann sie um ein Jahr verlängert werden.
+1
+
 Art. 29
 
 Die Medizinerassistenten und -assistentinnen
@@ -477,6 +480,12 @@ Die Doktorassistenten und -assistentinnen
 Doktorats sein.
 2 Die Doktorassistenten und -assistentinnen verwenden die Hälfte ihrer
 Arbeitszeit an der Universität für die ihnen von ihrem oder ihrer
+9
+
+Universität – Statuten
+
+430.11
+
 Vorgesetzten anvertrauten Aufgaben in den Bereichen von Lehre,
 Forschung und Verwaltung; sie sind gehalten unter der Verantwortung
 eines Professors oder einer Professorin während der Vorlesungszeit
@@ -485,15 +494,7 @@ wöchentlich mindestens eine und höchstens zwei Stunden zu unterrichten.
 die andere Hälfte ihrer Arbeitszeit für die Ausarbeitung einer
 Habilitationsschrift und für ihre wissenschaftliche Weiterbildung zu
 verwenden.
-
-9
-
-Universität – Statuten
-
-430.11
-
 4 Ausnahmsweise können die Doktorassistenten und -assistentinnen von der
-
 Ausarbeitung einer Habilitationsschrift und von den Lehraufgaben
 zugunsten von Forschungsarbeiten befreit werden (Doktorassistenten und
 -assistentinnen für Forschung). In diesem Fall müssen sie ihre gesamte Zeit
@@ -506,12 +507,8 @@ verlängert werden; war der Doktorassistent oder die Doktorassistentin
 jedoch zuvor als Assistent oder Assistentin angestellt, darf die Gesamtdauer
 der Anstellung elf Jahre nicht überschreiten.
 Art. 31
-
 Die Oberassistenten und Oberassistentinnen
-
-1
-
-Die Oberassistenten und Oberassistentinnen müssen Inhaber eines
+1 Die Oberassistenten und Oberassistentinnen müssen Inhaber eines
 Doktorats sein.
 2 Sie erfüllen die ihnen von ihrem oder ihrer Vorgesetzten anvertrauten
 Aufgaben in Lehre, Forschung und Verwaltung.
@@ -525,6 +522,13 @@ an Dritte zu stellen.
 5 Die Gesamtdauer der Anstellung eines Oberassistenten oder einer
 Oberassistentin darf fünf Jahre nicht übersteigen. Ausnahmsweise ist eine
 Ernennung möglich.
+
+10
+
+Universität – Statuten
+
+430.11
+
 Art. 32
 Die wissenschaftlichen Bibliothekare und Bibliothekarinnen
 1 Die wissenschaftlichen Bibliothekare und Bibliothekarinnen müssen eine
@@ -535,13 +539,7 @@ und bringen sie zur Geltung; sie unterstützen die Forscher sowie die
 Lehrpersonen bei der Beschaffung von Dokumenten.
 3 Die Dauer ihrer Anstellung kann unbefristet sein.
 
-10
-
-Universität – Statuten
-
 Art. 33
-
-430.11
 
 Die Lektoren und Lektorinnen
 
@@ -569,11 +567,20 @@ betraut werden; sie sind dann Mitglieder der Prüfungskommission.
 angestellt werden.
 Art. 34
 Die Lehr- und Forschungsräte und -rätinnen
-Lehr- und Forschungsräte und -rätinnen müssen im Besitz eines
+1 Die Lehr- und Forschungsräte und -rätinnen müssen im Besitz eines
 Doktorats sein; sie müssen ihre wissenschaftliche Eignung durch
 zusätzliche Veröffentlichungen ausgewiesen haben und über eine vertiefte
 Erfahrung in universitärer Lehre und Forschung verfügen.
-2 Sie erfüllen im Einvernehmen mit ihrem oder ihrer Vorgesetzten die
+
+11
+
+Universität – Statuten
+
+430.11
+
+2 Sie
+
+erfüllen im Einvernehmen mit ihrem oder ihrer Vorgesetzten die
 Aufgaben in Lehre, Forschung und Verwaltung, die in einem Pflichtenheft
 festgehalten sind, das von ihrem Departement oder ihrem Institut
 genehmigt werden muss.
@@ -582,20 +589,12 @@ davon zwei im Rahmen eines unbezahlten Lehrauftrags, der ihnen eine
 selbständige Lehre erlaubt.
 4 Sie können mit der Abnahme von Prüfungen betraut werden und sind
 dann Mitglied der Prüfungskommission.
-1 Die
-
-11
-
-Universität – Statuten
-
-430.11
-
 5 Im Einverständnis mit ihrem oder ihrer Vorgesetzten haben die Lehr- und
-
 Forschungsräte und -rätinnen das Recht, auf eigene Verantwortung
 Forschungsprojekte durchzuführen und finanzielle Gesuche an Dritte zu
 stellen.
 6 Sie können für eine unbefristete Dauer angestellt werden.
+
 Art. 35
 
 Reglement der wissenschaftlichen Mitarbeiter und
@@ -619,23 +618,10 @@ Die Studierenden
 1 Personen, die an der Universität für das laufende Semester immatrikuliert
 
 sind, haben den Status von Studierenden.
+
 2 Sie folgen einem Unterricht zur Erlangung eines Abschlusses, der einen
+
 universitären Grad verleiht, oder eines anderen Schlussdiploms.
-Art. 38
-
-Die Gaststudierenden
-
-Die Universität kann Personen auswärtiger Universitäten, die einen Teil
-ihrer Studien in Freiburg absolvieren, mit dem Status eines oder einer
-Gaststudierenden aufnehmen.
-Art. 39
-Die Hörer und Hörerinnen
-Wer mindestens achtzehn Jahre alt ist, kann als Hörer oder Hörerin
-zugelassen werden; diese haben kein Recht Examen abzulegen.
-Art. 40
-Rechte und Pflichten
-1 Vorbehaltlich der Vorschriften des Rektorats oder der Fakultäten sind
-Studierende und Gaststudierende zum Besuch aller Lehrveranstaltungen
 
 12
 
@@ -643,6 +629,25 @@ Universität – Statuten
 
 430.11
 
+Art. 38
+Die Gaststudierenden
+Die Universität kann Personen auswärtiger Universitäten, die einen Teil
+ihrer Studien in Freiburg absolvieren, mit dem Status eines oder einer
+Gaststudierenden aufnehmen.
+Art. 39
+
+Die Hörer und Hörerinnen
+
+Wer mindestens achtzehn Jahre alt ist, kann als Hörer oder Hörerin
+zugelassen werden; diese haben kein Recht Examen abzulegen.
+Art. 40
+
+Rechte und Pflichten
+
+1 Vorbehaltlich der
+
+Vorschriften des Rektorats oder der Fakultäten sind
+Studierende und Gaststudierende zum Besuch aller Lehrveranstaltungen
 sowie zur Benutzung der ihnen zur Verfügung stehenden Einrichtungen und
 Laboratorien berechtigt.
 2 Die Hörer und Hörerinnen können die Lehrveranstaltungen, zu denen sie
@@ -654,36 +659,42 @@ Ermässigungen.
 7. ABSCHNITT
 Das administrative und technische Personal
 Art. 41
+
 Aufgaben
+
 1 Das einer Fakultät angehörende administrative und technische Personal
+
 erledigt die für die Fakultät nötigen administrativen oder technischen
 Aufgaben.
 2 Das administrative und technische Personal der zentralen Organe ist für
 die gesamte Universitätsgemeinschaft tätig.
 3 Jedes Mitglied des administrativen und technischen Personals erhält ein
 Pflichtenheft.
+
+13
+
+Universität – Statuten
+
+430.11
+
 III. KAPITEL
 Organisation
 1. ABSCHNITT
 Die zentralen Organe
 A. Der Senat
 Art. 42
+
 Wahl der Professoren oder Professorinnen
+
 1 Die Vertreter oder Vertreterinnen der Professoren und Professorinnen im
+
 Senat werden von der Generalversammlung der Körperschaft der
 Professoren und Professorinnen für vier Jahre gewählt.
 2 Jedes zweite Jahr wird die Hälfte der Vertreter oder Vertreterinnen neu
 gewählt.
 3 Im Übrigen werden die Wahlmodalitäten in den Statuten der Körperschaft
 der Professoren und Professorinnen festgelegt.
-
-13
-
-Universität – Statuten
-
 Art. 43
-
-430.11
 
 Wahl der wissenschaftlichen Mitarbeiter und Mitarbeiterinnen
 
@@ -694,7 +705,9 @@ Körperschaft der wissenschaftlichen Mitarbeiter und Mitarbeiterinnen für
 zwei Jahre gewählt.
 2 Jedes Jahr wird die Hälfte der Vertreter oder Vertreterinnen neu gewählt.
 3 Im Übrigen werden die Wahlmodalitäten in den Statuten der Körperschaft
+
 der wissenschaftlichen Mitarbeiter und Mitarbeiterinnen festgelegt.
+
 Art. 44
 
 Wahl der Studierenden
@@ -706,18 +719,25 @@ Freiburg gewählt.
 2 Jedes Jahr wird die Hälfte der Vertreter oder Vertreterinnen neu gewählt.
 3 Im Übrigen werden die Wahlmodalitäten in den Statuten der
 Studierendenschaft der Universität Freiburg festgelegt.
+
 Art. 45
 Einberufung
 1 Der Präsident oder die Präsidentin beruft den Senat mindestens zweimal
 im Semester ein.
+
+14
+
+Universität – Statuten
+
+430.11
+
 2 Er oder sie ist zudem zur Einberufung verpflichtet, wenn drei Senatoren
+
 oder Senatorinnen unter Angabe des zu behandelnden Geschäfts dies
 verlangen.
 Art. 46
 
 Eingeladene Personen
-
-1
 
 Hat der Senat eine Angelegenheit zu behandeln, die eine Fakultät
 besonders betrifft, wird der Dekan oder die Dekanin zur Teilnahme mit
@@ -731,24 +751,16 @@ technischen Personals an die Sitzung eingeladen, um mit beratender
 Stimme teilzunehmen.
 3 Der Präsident oder die Präsidentin kann auf Antrag des Senats oder von
 sich aus andere Personen einladen.
-
-14
-
-Universität – Statuten
-
-Art. 47
-
-430.11
-
-Abstimmungen
-
 1
 
-Die Abstimmungen erfolgen durch Handerheben; ein Fünftel der
+Art. 47
+Abstimmungen
+1 Die Abstimmungen erfolgen durch Handerheben; ein Fünftel der
 anwesenden Mitglieder kann die geheime Stimmabgabe verlangen.
 2 Die Beschlüsse werden durch die Mehrheit der Stimmen gefasst; bei
 Stimmengleichheit entscheidet der Präsident oder die Präsidentin.
 3 Enthaltungen oder leere Stimmzettel zählen nicht.
+
 Art. 48
 
 Wahlen
@@ -760,8 +772,12 @@ geheime Stimmabgabe.
 2 Die Einzelwahl ist die Regel; der Senat kann jedoch die Listenwahl
 beschliessen.
 3 Leere Stimmzettel oder Enthaltungen zählen nicht.
-4 Die absolute Stimmenmehrheit ist erforderlich; im dritten Wahlgang
+
+Die absolute Stimmenmehrheit ist erforderlich; im dritten Wahlgang
 genügt jedoch das relative Mehr.
+
+4
+
 Art. 49
 
 Protokoll
@@ -770,17 +786,22 @@ Protokoll
 2 Das Protokoll wird vom Protokollführer oder von der Protokollführerin
 
 unterzeichnet.
+
+15
+
+Universität – Statuten
+
+430.11
+
 Art. 50
-
 Auszeichnungen
-
 1 Der Senat kann auf Vorschlag von drei seiner Mitglieder den Titel eines
-
 Ehrensenators oder einer Ehrensenatorin verleihen.
 2 Er kann auch, auf Vorschlag des Rektorats oder von mindestens zehn
 Mitgliedern der Professorenschaft, den Titel eines Ehrenmitglieds der
 Universität verleihen.
 3 Die Verleihung dieser Titel bedarf der Zweidrittelmehrheit der Mitglieder.
+
 Art. 51
 Reglement des Senats
 Im Übrigen konstituiert sich der Senat selbst und nimmt, unter Vorbehalt
@@ -788,21 +809,15 @@ der Artikel 92–98, ein Reglement an.
 B. Das Rektorat
 Art. 52
 Zusammensetzung
-1 Dem Rektorat gehören der Rektor oder die Rektorin an sowie ein
+Dem Rektorat gehören der Rektor oder die Rektorin an sowie ein
 Vizerektor oder eine Vizerektorin von jeder Fakultät, welcher der Rektor
 oder die Rektorin nicht angehört.
-15
-
-Universität – Statuten
-
-430.11
-
-2
-
-Der Akademische Direktor oder die Akademische Direktorin, der
+2 Der Akademische Direktor oder die Akademische Direktorin, der
 Administrative Direktor oder die Administrative Direktorin sowie der
 Generalsekretär oder die Generalsekretärin nehmen mit beratender Stimme
 an den Sitzungen teil.
+1
+
 Art. 53
 
 Amtsdauer
@@ -826,6 +841,12 @@ Rektorat:
 a) die Wahrnehmung der Aufgaben, die der Universität durch die
 Gesetzgebung über das Dienstverhältnis des Staatspersonals
 zugeschrieben werden; es kann diese schriftlich abtreten;
+16
+
+Universität – Statuten
+
+430.11
+
 b) die Organisation einer Ausbildung im Bereich der universitären
 Didaktik;
 c) die Organisation des Universitätsarchivs;
@@ -839,19 +860,15 @@ geschaffenen Einrichtungen, sofern es diese durch Erlass oder
 Genehmigung ihrer Statuten und Reglemente anerkannt hat.
 C. Die Plenarversammlung
 Art. 55
+
 Einberufung
+
 1 Fünfzehn Monate vor Ablauf der Amtszeit des Rektors oder der Rektorin,
+
 oder in Dringlichkeitsfällen kurzfristig, legt der Präsident oder die
 Präsidentin der Plenarversammlung das Datum fest und lädt die vertretenen
 Körperschaften ein, ihre Vertreter und Vertreterinnen zu bezeichnen.
-16
-
-Universität – Statuten
-
-430.11
-
 2
-
 Diese
 Vertreter
 und
@@ -879,6 +896,13 @@ Stimmen auf sich vereinigt, wird dem Senat vorgeschlagen.
 vereinigt, werden Namen und Ergebnisse der drei Kandidaten und
 Kandidatinnen, welche am meisten Stimmen erhielten, dem Senat
 mitgeteilt.
+
+17
+
+Universität – Statuten
+
+430.11
+
 D. Rekurskommission
 Art. 58
 
@@ -898,21 +922,16 @@ im Sinne des Artikels 58 in seinen Interessen betroffen ist und ein
 schutzwürdiges Interesse an der Aufhebung oder Änderung dieser
 Entscheidung hat.
 Art. 60
+
 Beschwerdegründe
+
 Der Beschwerdeführer oder die Beschwerdeführerin kann geltend machen:
 a) Rechtsverletzungen, einschliesslich Überschreitung oder Missbrauch
 des Ermessens, und/oder
 b) unrichtige oder unvollständige Feststellung des rechtserheblichen
 Sachverhaltes, und/oder
 c) die Unangemessenheit einer Disziplinarverfügung.
-
-17
-
-Universität – Statuten
-
 Art. 61
-
-430.11
 
 Frist
 
@@ -925,15 +944,20 @@ Zusammensetzung der Kommission
 1 Die Rekurskommission setzt sich bei ihrer Tätigkeit aus fünf Personen
 
 zusammen:
-– dem Präsidenten oder der Präsidentin bzw. dem/der Stellvertreter/in;
-– zwei
+–
+–
+–
+–
+
+dem Präsidenten oder der Präsidentin bzw. dem/der Stellvertreter/in;
+zwei
 Beisitzern
 oder
 Beisitzerinnen
 bzw.
 Ersatzbeisitzern/Ersatzbeisitzerinnen aus der Körperschaft der
 Professoren und Professorinnen;
-– einem
+einem
 Beisitzer
 oder
 einer
@@ -945,7 +969,7 @@ der
 Körperschaft
 der
 wissenschaftlichen Mitarbeiter und Mitarbeiterinnen;
-– einem
+einem
 Beisitzer
 oder
 einer
@@ -953,40 +977,38 @@ Beisitzerin
 bzw.
 Ersatzbeisitzer/Ersatzbeisitzerin aus der Studierendenschaft der
 Universität Freiburg.
-2 Die Rekurskommission verfügt über einen Sekretär/eine Sekretärin und
-einen Stellvertreter/eine Stellvertreterin, die von der Rekurskommission
-gewählt werden. Sie müssen über eine juristische Ausbildung verfügen.
-Art. 63
-Kosten
-1 Für das Beschwerdeverfahren werden keine Kosten erhoben. Die
-Rekurskommission kann jedoch dem unterliegenden Beschwerdeführer in
-gewissen Fällen einen Teil der Kosten des Beschwerdeverfahrens
-auferlegen.
-2 Die Rekurskommission kann Bussen im Betrage von maximal 500
-Franken gegenüber Personen ausfällen, die in offensichtlich unzulässiger
-Weise ein Beschwerdeverfahren eingeleitet oder verzögert haben.
-Art. 64
-
-Organisation und Tätigkeit
-
-Organisation, Verfahren und Tätigkeit der Rekurskommission werden in
-einem Reglement des Senats geregelt.
-E. Die Universitätskommissionen
-Art. 65
-
-Einsetzung
-
-1
-
-Der Senat und das Rektorat können ständige oder befristete
-Kommissionen einsetzen.
-
 18
 
 Universität – Statuten
 
 430.11
 
+2 Die Rekurskommission verfügt über einen Sekretär/eine Sekretärin und
+
+einen Stellvertreter/eine Stellvertreterin, die von der Rekurskommission
+gewählt werden. Sie müssen über eine juristische Ausbildung verfügen.
+Art. 63
+
+Kosten
+
+Für das Beschwerdeverfahren werden keine Kosten erhoben. Die
+Rekurskommission kann jedoch dem unterliegenden Beschwerdeführer in
+gewissen Fällen einen Teil der Kosten des Beschwerdeverfahrens
+auferlegen.
+2 Die Rekurskommission kann Bussen im Betrage von maximal 500
+Franken gegenüber Personen ausfällen, die in offensichtlich unzulässiger
+Weise ein Beschwerdeverfahren eingeleitet oder verzögert haben.
+1
+
+Art. 64
+Organisation und Tätigkeit
+Organisation, Verfahren und Tätigkeit der Rekurskommission werden in
+einem Reglement des Senats geregelt.
+E. Die Universitätskommissionen
+Art. 65
+Einsetzung
+1 Der Senat und das Rektorat können ständige oder befristete
+Kommissionen einsetzen.
 2 Sie statten die ständigen Kommissionen mit einem Reglement aus.
 3 In die Zuständigkeit des Senats fallen namentlich:
 
@@ -994,16 +1016,24 @@ a) die Forschungskommission des Nationalfonds;
 b) die Kommission für die Gleichstellung von Frau und Mann;
 c) …
 4 In die Zuständigkeit des Rektorats fallen namentlich:
+
 a) …
-b) die Informatikkommission;
+b) …
 c) …
 d) die Weiterbildungskommission;
 e) die Kommission der evangelisch-reformierten Seelsorge;
 f) die Kommission der katholischen Seelsorge;
-g) die Mobilitätskommission;
+g) die Kommission internationale Beziehungen;
 h) die Kommission für Sozialberatung und Studienbeihilfen;
+
+19
+
+Universität – Statuten
+
+430.11
+
 i) …
-j) die Sportkommission;
+j) …
 k) die Kommission des Studierendenzentrums;
 l) die Kommission für Ermässigungen der Einschreibegebühren;
 m) die Forschungsförderungs-Kommission;
@@ -1027,16 +1057,10 @@ der
 Forschungskommission des Nationalfonds kann ausgeschlossen werden.
 3 Die Mitglieder der Universitätskommissionen werden von der
 Körperschaft, die sie zu vertreten haben, gemäss den in den Statuten der
-
-19
-
-Universität – Statuten
-
-430.11
-
 jeweiligen Körperschaft vorgesehenen Verfahren vorgeschlagen. Bestimmt
 werden sie von dem Organ, dem die Kommission zugeordnet ist.
 4 Es können Stellvertreter oder Stellvertreterinnen ernannt werden.
+
 Art. 67
 
 Dauer und Auftrag der Universitätskommissionen
@@ -1052,18 +1076,25 @@ Freiburg werden auf zwei Jahre gewählt.
 nicht für die nächste Periode gewählt werden.
 4 Verlangen besondere Aufgaben einzelner Kommissionen den Erlass
 spezieller Vorschriften, so bleiben diese vorbehalten.
+
+20
+
+Universität – Statuten
+
+430.11
+
 2. ABSCHNITT
 Die Fakultäten
 A. Allgemeines
 Art. 68
+
 Auftrag
+
 Die Fakultäten sind die hauptsächlichen Lehr- und Forschungseinheiten der
 Universität. Sie sorgen für den wissenschaftlichen Nachwuchs und tragen
 zur Weiterbildung auf universitärem Niveau bei.
 Art. 69
-
 Statuten
-
 Sie organisieren sich nach Massgabe ihrer eigenen Statuten, welche die
 folgenden Vorschriften zu beachten haben.
 Art. 70
@@ -1078,15 +1109,9 @@ Privatdozenten und Privatdozentinnen;
 c) die dort zugeordneten wissenschaftlichen Mitarbeiter und
 Mitarbeiterinnen;
 d) die dort eingeschriebenen Studierenden;
-
-20
-
-Universität – Statuten
-
-430.11
-
 e) das ihr zugeordnete administrative und technische Personal.
 2 Die Studierenden sowie die Hörer und Hörerinnen, die Vorlesungen an
+
 verschiedenen Fakultäten besuchen, gehören zur Fakultät ihres
 Hauptstudiengangs.
 3 Die
@@ -1105,6 +1130,12 @@ Organe
 
 a) der Fakultätsrat;
 b) der Dekan oder die Dekanin;
+21
+
+Universität – Statuten
+
+430.11
+
 c) der Dekanatsrat;
 d) die anderen von den Fakultätsstatuten vorgesehenen Organe.
 2 Die Fakultätsstatuten müssen vorsehen, dass ein Organ oder eine Person
@@ -1113,12 +1144,8 @@ Lehre, Forschung, Weiterbildung, Nachwuchsförderung, Bibliotheken und
 Öffentlichkeitsarbeit. Eine Delegation der Zuständigkeit an die
 Departemente ist möglich.
 Art. 72
-
 Struktur
-
-1
-
-Zur Wahrnehmung ihrer ordentlichen Aufgaben gliedern sich die
+1 Zur Wahrnehmung ihrer ordentlichen Aufgaben gliedern sich die
 Fakultäten in Departemente.
 2
 Die Fakultäten können zudem dauerhafte interdisziplinäre
@@ -1130,26 +1157,23 @@ Zusammenarbeit einrichten.
 Departementen angegliedert werden.
 5 Mehr als zwei Fakultäten zugeordnete Institute können im administrativen
 Bereich dem Rektorat unterstellt sein.
-
-21
-
-Universität – Statuten
-
 Art. 73
-
-430.11
 
 Beziehungen zum Staat und zu den zentralen Organen
 
 1 Mit den kantonalen Behörden verkehren die Fakultäten über das Rektorat.
 2 Falls das Rektorat in seiner Stellungnahme zu einer Eingabe der Fakultät
+
 von deren Meinung abweicht, informiert es den Dekan oder die Dekanin.
-3 In Angelegenheiten, die in die Zuständigkeit des Senats oder des
+In Angelegenheiten, die in die Zuständigkeit des Senats oder des
 Rektorats fallen und eine Fakultät besonders betreffen, wird diese angehört
 und hat das Recht, Vorschläge zu unterbreiten.
+3
 
 Art. 74
+
 Kommissionen
+
 Auf die ständigen oder zeitlich befristeten Kommissionen der Fakultäten,
 der Departemente und der Institute findet der Artikel 66 sinngemäss
 Anwendung. Artikel 79 bleibt vorbehalten.
@@ -1161,11 +1185,18 @@ Zusammensetzung
 1 Der Fakultätsrat besteht aus:
 
 a) den Mitgliedern der Professorenschaft;
+22
+
+Universität – Statuten
+
+430.11
+
 b) den Vertretern und den Vertreterinnen der wissenschaftlichen
 Mitarbeiter und Mitarbeiterinnen;
 c) den Vertretern und den Vertreterinnen der Studierenden und der Hörer
 und Hörerinnen.
 2 Die Statuten der Fakultäten können vorsehen, dass
+
 a) die ausserordentlichen und die assoziierten Professoren und
 Professorinnen nicht in ihrer Gesamtheit Mitglieder des Fakultätsrates
 sind, sondern Vertreter oder Vertreterinnen entsenden;
@@ -1185,14 +1216,7 @@ d) die Lehrbeauftragten, die Privatdozenten und Privatdozentinnen sowie
 die Vertreter und Vertreterinnen des administrativen und technischen
 Personals eingeladen werden, mit beratender Stimme an den Sitzungen
 teilzunehmen.
-
-22
-
-Universität – Statuten
-
 Art. 76
-
-430.11
 
 Einberufung
 
@@ -1218,10 +1242,20 @@ a) mindestens der Hälfte der grössten durch vier teilbaren Zahl, die in der
 Zahl der Sitze der Professorenschaft enthalten ist;
 b) höchstens zwei Dritteln der grössten durch drei teilbaren Zahl, die in
 der Zahl der Sitze der Professorenschaft enthalten ist.
+23
+
+Universität – Statuten
+
+430.11
+
 3 Sie wird hälftig unter den beiden Gruppen aufgeteilt.
+
 Art. 78
+
 Zuständigkeiten
+
 1 Der Fakultätsrat hat folgende Zuständigkeiten und Aufgaben:
+
 a) Annahme der Fakultätsstatuten und der für die gesamte Fakultät
 geltenden Reglemente, insbesondere derjenigen, welche die Verleihung
 universitärer Grade regeln;
@@ -1236,13 +1270,6 @@ e) Wahl des Dekans oder der Dekanin und der Mitglieder des
 Dekanatsrats;
 f) Vorschlag zur Anstellung oder zur Ernennung von Mitgliedern der
 Professorenschaft, der Lehr- und Forschungsräte und -rätinnen, der
-
-23
-
-Universität – Statuten
-
-430.11
-
 Oberassistenten und Oberassistentinnen, der Lektoren und Lektorinnen
 sowie der wissenschaftlichen Bibliothekare und Bibliothekarinnen;
 g) Ausübung der anderen Aufgaben und Zuständigkeiten, die ihm durch
@@ -1261,6 +1288,13 @@ d) Wahl des Dekans oder der Dekanin und der Mitglieder des
 Dekanatsrats;
 e) Vorschlag zur Anstellung oder zur Ernennung von Mitgliedern der
 Professorenschaft.
+
+24
+
+Universität – Statuten
+
+430.11
+
 Art. 79
 
 Ausschliessliche Zuständigkeiten der Mitglieder der
@@ -1281,12 +1315,6 @@ Fakultät, unter Vorbehalt der Zuständigkeit der zentralen Organe, des
 Fakultätsrats und des Dekanatsrats.
 2 Er oder sie wird von einem Dekanatsrat unterstützt, dessen
 Zusammensetzung durch die Fakultätsstatuten bestimmt wird. Die
-24
-
-Universität – Statuten
-
-430.11
-
 Mitglieder des Dekanatsrats werden aus dem Kreise der Mitglieder der
 Professorenschaft gewählt. Ein Mitglied des Rektorats kann nicht gewählt
 werden.
@@ -1294,16 +1322,18 @@ Art. 81
 
 Wahl des Dekans oder der Dekanin
 
-1
-
 Der Dekan oder die Dekanin wird aus den Mitgliedern der
 Professorenschaft gewählt. Ein Mitglied des Rektorats kann nicht gewählt
 werden.
 2 Der Dekan oder die Dekanin wird für mindestens zwei Jahre gewählt; er
 oder sie ist wiederwählbar.
+1
+
 3 Er oder sie tritt sein/ihr Amt am 1. August an.
 4 Er oder sie wird teilweise von seinen/ihren Lehr- und Forschungsaufgaben
+
 befreit.
+
 Art. 82
 
 Zuständigkeiten des Dekans oder der Dekanin
@@ -1311,8 +1341,17 @@ Zuständigkeiten des Dekans oder der Dekanin
 1 Der Dekan oder die Dekanin sorgt für einen guten Betrieb der Fakultät
 
 und ergreift alle dafür erforderlichen Massnahmen und Initiativen.
+
 2 Er oder sie leitet den Fakultätsrat und führt dessen Beschlüsse aus.
+
+25
+
+Universität – Statuten
+
+430.11
+
 3 Er oder sie vertritt die Fakultät im Rahmen des Gesetzes und der Statuten,
+
 wobei er oder sie sich vertreten lassen kann, und verkehrt mit dem Rektorat
 in Bezug auf alles, was die Fakultät betrifft.
 4 Er oder sie legt zu Beginn des akademischen Jahres, das seinem/ihrem
@@ -1328,7 +1367,9 @@ Budgetentwürfe zuhanden des Fakultätsrats.
 Aufgaben aus.
 D. Die Departemente
 Art. 84
+
 Aufgaben und Organisation
+
 Die
 Departemente
 koordinieren
@@ -1338,23 +1379,15 @@ einen
 ordnungsgemässen Ablauf von Lehre und Forschung. Sie übernehmen die
 administrativen Aufgaben, die ihnen durch die Fakultätsstatuten
 zugewiesen sind.
-
-1
-
-25
-
-Universität – Statuten
-
-430.11
-
 2 Zuständigkeiten, Aufgaben und Organisation der Departemente werden
-
 durch die Fakultätsstatuten bestimmt.
 3 Delegieren diese Statuten Zuständigkeiten des Fakultätsrats an die
 Departemente, müssen die Departemente diese in einem Rat ausüben,
 wobei die Artikel 75–77 und 79 sinngemäss angewendet werden.
 4 Im Übrigen organisieren die Departemente sich gemäss ihren Statuten und
 Reglementen.
+1
+
 Art. 85
 
 Zusammensetzung
@@ -1365,10 +1398,20 @@ a) die dort den grössten Teil ihrer Lehrtätigkeit verrichtenden Mitglieder
 der Professorenschaft;
 b) die dort tätigen Lehrbeauftragten und die Privatdozenten und
 Privatdozentinnen;
-c) die ihm zugeordneten wissenschaftlichen Mitarbeiter und
+c) die
+ihm zugeordneten
+wissenschaftlichen Mitarbeiter
+und
 Mitarbeiterinnen;
 d) das ihm zugeordnete administrative und technische Personal.
+26
+
+Universität – Statuten
+
+430.11
+
 2 Die Fakultätsstatuten können vorsehen, dass die Studierenden, Hörer und
+
 Hörerinnen gleichfalls zum Departement gehören, in dem sie ihre Studien
 belegen. Sie regeln den Fall, wenn ein Studierender oder eine Studierende,
 ein Hörer oder eine Hörerin verschiedenen Departementen angehört.
@@ -1383,26 +1426,16 @@ Teilnahme mit beratender Stimme an den Sitzungen eines anderen
 Departements berechtigen.
 E. Die Institute
 Art. 86
-
 Aufgaben und Organisation
-
 1 Die Institute fördern in dauerhafter und interdisziplinärer Weise Lehre,
-
 Forschung, Weiterbildung und Dienstleistungen in den durch die Fakultät
 definierten Gebieten.
-
-26
-
-Universität – Statuten
-
-430.11
-
-2 Die
-
-Zuständigkeiten, die Aufgaben und die Organisation der Institute
+2 Die Zuständigkeiten, die Aufgaben und die Organisation der Institute
 werden in den Statuten der Fakultäten festgelegt.
 3 Die Artikel 75–77 und 79 finden sinngemäss Anwendung.
-4 Im Übrigen organisieren sich die Institute gemäss ihren Statuten und
+4 Im
+
+Übrigen organisieren sich die Institute gemäss ihren Statuten und
 Reglementen.
 Art. 87
 
@@ -1416,6 +1449,13 @@ der Artikel 72 Abs. 5 bleibt vorbehalten.
 jährlich ein Tätigkeitsprogramm und einen Jahresbericht vor. Die mehr als
 zwei Fakultäten angeschlossenen Institute legen diese Dokumente zudem
 dem Rektorat vor.
+
+27
+
+430.11
+
+Universität – Statuten
+
 F. Lehre, universitäre Grade und Diplome
 Art. 88
 
@@ -1425,17 +1465,31 @@ Zuständigkeit der Fakultäten
 
 Gegebenheiten
 der
-allgemeinen
-Universitätspolitik
-und
-des
 Entwicklungskonzepts:
+
+allgemeinen
+
+Universitätspolitik
+
+und
+
+des
+
 a) die Festlegung der Lehrprogramme;
 b) die Organisation der Prüfungen unter Vorbehalt von Artikel 91;
 c) die Verleihung universitärer Grade:
-– Bachelor;
-– Master;
-– Doktorat;
+–
+
+Bachelor;
+
+–
+
+Master;
+
+–
+
+Doktorat;
+
 d) die Verleihung von Diplomen unter Vorbehalt von Artikel 90;
 e) die Verleihung des Doktorats honoris causa;
 f) die Habilitation gemäss Artikel 25 Abs. 1.
@@ -1445,15 +1499,7 @@ und d möglich.
 Abschlüsse.
 4 Die Reglemente regeln im Einzelnen, welche Fächer zu belegen, welche
 Arbeiten zu erstellen und welche Prüfungen zu bestehen sind.
-
-27
-
-Universität – Statuten
-
-430.11
-
 5 Sie bestimmen die einzuhaltenden Fristen sowie die Normaldauer eines
-
 Studienganges.
 6 Das Abkommen zwischen den kirchlichen Behörden und dem Staat
 betreffend das Statut der Theologischen Fakultät bleibt vorbehalten.
@@ -1477,57 +1523,71 @@ Prüfungen
 
 jeder mündlichen Prüfung, die zur Erlangung eines akademischen
 Grades erforderlich ist, nimmt ein Beisitzer oder eine Beisitzerin teil.
-2 In der Regel werden die Beisitzer oder Beisitzerinnen aus den Mitgliedern
-der Professorenschaft, der Lehrbeauftragten und der Privatdozenten und
-Privatdozentinnen sowie der wissenschaftlichen Mitarbeiter und
-Mitarbeiterinnen gewählt.
-3. ABSCHNITT
-Gemeinsame Bestimmungen für die Versammlungen und die
-Kollegialorgane
-Art. 92
-Begriffe der Versammlung und der Kollegialorgane
-1 Als Versammlungen gelten:
-– die Plenarversammlung;
-– die Generalversammlungen oder die Versammlungen der Delegierten
-der universitären Körperschaften.
-2 Als Kollegialorgane gelten:
-– der Senat;
-– die Fakultätsräte, die Departementsräte und die Institutsräte.
-Art. 93
-
-Grundsatz
-
-Die Bestimmungen über die Versammlungen und die Kollegialorgane
-dürfen nicht von den nachfolgenden Bestimmungen abweichen.
-
 28
 
 Universität – Statuten
 
-Art. 94
-
 430.11
 
-Traktandenliste
+2 In der Regel werden die Beisitzer oder Beisitzerinnen aus den Mitgliedern
 
+der Professorenschaft, der Lehrbeauftragten und der Privatdozenten und
+Privatdozentinnen sowie der wissenschaftlichen Mitarbeiter und
+Mitarbeiterinnen gewählt.
+
+3. ABSCHNITT
+Gemeinsame Bestimmungen für die Versammlungen und die
+Kollegialorgane
+Art. 92
+
+Begriffe der Versammlung und der Kollegialorgane
+
+1 Als Versammlungen gelten:
+
+–
+–
+
+die Plenarversammlung;
+die Generalversammlungen oder die Versammlungen der Delegierten
+der universitären Körperschaften.
+
+2 Als Kollegialorgane gelten:
+
+–
+
+der Senat;
+
+–
+
+die Fakultätsräte, die Departementsräte und die Institutsräte.
+
+Art. 93
+Grundsatz
+Die Bestimmungen über die Versammlungen und die Kollegialorgane
+dürfen nicht von den nachfolgenden Bestimmungen abweichen.
+Art. 94
+Traktandenliste
 Über einen nicht in der Traktandenliste aufgeführten Gegenstand darf kein
 Beschluss gefasst werden. Die anwesenden Mitglieder können jedoch zu
 Beginn der Sitzung die Traktandenliste einstimmig abändern.
 Art. 95
-
 Stimm- und Vorschlagsrecht
-
 1 Jedes Mitglied verfügt nur über eine Stimme; es ist nicht an Weisungen
-
 gebunden.
 2 Jedes Mitglied kann Vorschläge einbringen.
+
 Art. 96
-
 Vertraulichkeit
-
 Soweit persönliche Interessen berührt werden, sind die Beratungen
 hinsichtlich des Gegenstandes und des Ergebnisses vertraulich; der Artikel
 9 Abs. 3 bleibt vorbehalten.
+
+29
+
+Universität – Statuten
+
+430.11
+
 Art. 97
 Ausstand
 1 In Angelegenheiten, welche die persönlichen Interessen eines Mitgliedes
@@ -1535,13 +1595,10 @@ oder dessen Angehörigen im Sinne des kantonalen Gesetzes über die
 Gerichtsorganisation berühren, nimmt der oder die Betroffene weder an den
 Beratungen noch an der Abstimmung teil.
 2 Das Mitglied ist jedoch vorher anzuhören.
+
 Art. 98
-
 Sonderbestimmungen für Kollegialorgane
-
-1
-
-Das Quorum ist erreicht, wenn die Hälfte der Mitglieder mit
+1 Das Quorum ist erreicht, wenn die Hälfte der Mitglieder mit
 beschliessender Stimme anwesend ist.
 2 Stellt der Präsident oder die Präsidentin fest, dass das Quorum nicht
 erreicht ist, fehlt dem Kollegialorgan die Beschlussfähigkeit.
@@ -1551,19 +1608,13 @@ Fragen beschlossen werden kann.
 IV. KAPITEL
 Die Universitätsordnung
 Art. 99
+
 Verstösse gegen die Universitätsordnung
+
 1 Gegen die Universitätsordnung verstösst, wer vorsätzlich:
-a) die Freiheit von Lehre und Forschung, die Freiheit
+
+a) die Freiheit von Lehre und Forschung, die Freiheit von
 Meinungsäusserungen oder von Information beeinträchtigt;
-
-von
-
-29
-
-Universität – Statuten
-
-430.11
-
 b) den geregelten Ablauf des Unterrichts, des Studiums oder der
 wissenschaftlichen Bildung in schwerwiegender Weise stört oder
 verhindert;
@@ -1574,12 +1625,23 @@ e) Veranstaltungen in den Universitätsgebäuden stört oder verhindert;
 f) im Universitätsbereich oder gegen Universitätsmitglieder strafrechtlich
 strafbare Handlungen begeht oder vorbereitet.
 2 Gegen die Universitätsordnung verstösst ferner, wer
+
 a) Personen, die sich im Universitätsbereich befinden, gefährdet oder
 verletzt;
 b) Gebäude oder Einrichtungen der Universität gefährdet oder beschädigt.
-3 Die Verstösse gegen die wissenschaftliche Redlichkeit sowie der
+
+30
+
+Universität – Statuten
+
+430.11
+
+Die Verstösse gegen die wissenschaftliche Redlichkeit sowie der
 Prüfungsbetrug werden den Verstössen gegen die Universitätsordnung
 gleichgestellt.
+
+3
+
 Art. 100
 
 Aufrechterhaltung oder Wiederherstellung der Ordnung
@@ -1593,52 +1655,65 @@ Art. 101
 
 Disziplinarstrafen
 
-1 Das Rektorat befasst sich von Amts wegen mit den von Studierenden
+1 Das Rektorat befasst sich von Amts
 
+wegen mit den von Studierenden
 sowie Hörern und Hörerinnen gegen die Universitätsordnung begangenen
 Verstössen; es führt die Untersuchung und kann Disziplinarstrafen
 verhängen.
+
 2 Disziplinarstrafen sind:
-– die Verwarnung;
-– der Verweis;
-– eine Busse bis maximal 300 Franken;
-– die Suspendierung für ein Semester oder für ein Jahr;
-– der Ausschluss.
 
-30
+–
 
-Universität – Statuten
+die Verwarnung;
 
-430.11
+–
 
-3
+der Verweis;
 
+–
+
+eine Busse bis maximal 300 Franken;
+
+–
+
+die Suspendierung für ein Semester oder für ein Jahr;
+
+–
+
+der Ausschluss.
 Das Rektorat kann nur dann eine Geldbusse verhängen, wenn es
 ausdrücklich bekannt gemacht hat, dass ein Verstoss mit einer Busse belegt
 wird.
+3
+
 V. KAPITEL
 Übergangs- und Schlussbestimmungen
 Art. 102 Aufhebung
 Die Statuten vom 20. Mai 1986 der Universität Freiburg werden
 aufgehoben.
-Art. 103
-
-Anpassung der Statuten und Reglemente
-
+Art. 103 Anpassung der Statuten und Reglemente
 1 Die Reglemente der Universität sowie die Statuten und Reglemente der
-
 universitären Körperschaften, der Fakultäten, der Departemente und
 Institute werden innert zwei Jahren mit den vorliegenden Statuten in
 Einklang gebracht.
+
+31
+
+430.11
+
+Universität – Statuten
+
 2 Die Fakultäten bringen ihre Reglemente für Studiengänge, die nach dem
+
 Bologna-System organisiert sind, vor dem 31. Dezember 2006 mit Artikel
 88 Abs. 1 Bst. c der vorliegenden Statuten in Einklang, unter Vorbehalt, für
 die Rechtswissenschaftliche Fakultät, der Änderung des Bundesgesetzes
 vom 23. Juni 2000 über die Freizügigkeit der Anwältinnen und Anwälte.
-Art. 103a Universitäre Grade
-1
 
-Bis zur Änderung des Bundesgesetzes vom 23. Juni 2000 über die
+Art. 103a Universitäre Grade
+1 Bis zur Änderung des Bundesgesetzes vom 23. Juni 2000 über die
 Freizügigkeit
 der
 Anwältinnen
@@ -1653,6 +1728,9 @@ abgeschlossen haben, wird ein Lizentiat oder, für die MathematischNaturwissensc
 Art. 104
 
 Erworbene Rechte
+
+1 Artikel
+
 16 Abs. 2 ist nur auf die nach Inkrafttreten der vorliegenden
 Statuten angestellten ausserordentlichen Professoren und Professorinnen
 anwendbar.
@@ -1660,16 +1738,7 @@ anwendbar.
 vorliegenden Statuten einen Lehrauftrag ausüben, können innert einer Frist
 von drei Monaten den Status eines Lehr- und Forschungsrates oder einer
 Lehr- und Forschungsrätin beantragen.
-1 Artikel
-
-31
-
-430.11
-
-Universität – Statuten
-
 3 Die neuen Bestimmungen betreffend die Rekurskommission wenden sich
-
 nur auf nach Inkrafttreten der vorliegenden Statuten eingeleitete Verfahren
 an.
 Art. 105
@@ -1683,15 +1752,17 @@ Art. 106 Dauer der Amtszeit in den ständigen Kommissionen
 Die vor dem Inkrafttreten der vorliegenden Statuten in einer ständigen
 Kommission verbrachten Jahre werden für die Berechnung des Mandates
 im Sinne des Artikels 67 in Betracht gezogen.
-Art. 107
-
-Inkrafttreten
-
+Art. 107 Inkrafttreten
 Die vorliegenden Statuten treten mit der Genehmigung des Staatsrates in
 Kraft.
 ———————
+32
+
+Universität – Statuten
+
+430.11
 
 Genehmigung
 Diese Statuten sind vom Staatsrat am 27.6.2000 genehmigt worden.
 
-32
+33

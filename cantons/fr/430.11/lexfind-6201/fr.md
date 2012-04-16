@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "430.11"
 title: "Statuten der Universität Freiburg"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/29569/fr"
+version: "2012-04-17"
+source: "https://www.lexfind.ch/tolv/29572/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6201"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ Statut
 
 1 L’Université est une personne morale de droit public.
 2 Elle est autonome dans les limites de la loi et s’organise selon les présents
-statuts.
 
+statuts.
 Art. 2
 
 Membres de la communauté universitaire
@@ -43,11 +43,12 @@ c) les collaborateurs et collaboratrices scientifiques ;
 d) les étudiants et étudiantes et les auditeurs et auditrices ;
 e) le personnel administratif et technique.
 Art. 3
+
 Organes centraux
+
 Les organes centraux sont :
 a) le Sénat ;
 b) le Rectorat ;
-
 1
 
 Université – Statuts
@@ -57,8 +58,11 @@ Université – Statuts
 c) l’Assemblée plénière ;
 d) la Commission de recours.
 Art. 4
+
 Facultés
+
 1 L’Université comprend les cinq facultés suivantes :
+
 a) la Faculté de théologie ;
 b) la Faculté de droit ;
 c) la Faculté des sciences économiques et sociales ;
@@ -67,8 +71,11 @@ e) la Faculté des sciences.
 2 Le domaine de l’informatique est placé sous la responsabilité de la Faculté
 des sciences économiques et sociales et de la Faculté des sciences.
 Art. 5
+
 Libéralités
+
 1 Les libéralités faites aux fonds propres de l’Université, des facultés, des
+
 départements ou des instituts sont gérées par leur destinataire, sous le
 contrôle d’un organe indépendant. Le rapport annuel de révision établi par
 cet organe est transmis au Rectorat.
@@ -81,20 +88,26 @@ La communauté universitaire
 SECTION PREMIÈRE
 Droits et devoirs des membres de la communauté universitaire
 Art. 6
+
 Egalité des sexes
+
 1 Les femmes et les hommes ont les mêmes droits et les mêmes devoirs
+
 dans les études et lors des procédures d’engagement et de nomination.
 2 L’Université favorise une représentation équitable des deux sexes au sein
 de la communauté universitaire.
+
 Art. 7
 Utilisation du domaine universitaire
-1 Sauf dispositions contraires des présents statuts, les membres de la
+Sauf dispositions contraires des présents statuts, les membres de la
 communauté universitaire ont le droit, dans le cadre des règlements,
+1
+
 2
 
-Université – Statuts
-
 430.11
+
+Université – Statuts
 
 d’utiliser les locaux, installations et terrains universitaires et d’y organiser
 des réunions.
@@ -110,9 +123,10 @@ avant qu’une décision ne soit prise en sa défaveur.
 2 De telles décisions sont communiquées par écrit et avec indication des
 voies et délais de recours.
 3 Les prescriptions relatives aux examens sont réservées.
+
 Art. 9
 Publicité des décisions
-1 Les décisions des organes universitaires sont publiées lorsqu’elles
+Les décisions des organes universitaires sont publiées lorsqu’elles
 concernent des affaires d’intérêt général.
 2 Les procès-verbaux et autres documents concernant les séances des
 organes et commissions universitaires peuvent être consultés par les
@@ -120,12 +134,17 @@ membres de ceux-ci.
 3 Les organes et commissions universitaires peuvent imposer à leurs
 membres le secret des délibérations, même en dehors des cas visés par
 l’article 96.
+1
+
 Art. 10
-
 Respect de l’ordre universitaire
-
-Les membres de la communauté universitaire respectent l’ordre
+Les membres de la communauté universitaire
 universitaire.
+
+respectent
+
+l’ordre
+
 SECTION 2
 Les corps universitaires
 Art. 11
@@ -219,11 +238,8 @@ limitée un poste complémentaire d’enseignement et de recherche, rattaché à
 un poste principal ou directement à une faculté, un département ou un
 institut.
 Art. 17
-
 Procédure d’appel
-
 1 Lorsqu’elle veut pourvoir un poste de membre du corps professoral, la
-
 faculté se détermine sur le profil du poste et les moyens affectés à celui-ci
 et soumet son rapport pour approbation au Rectorat.
 2 Le poste est mis au concours public ; la mise au concours est
@@ -243,14 +259,11 @@ commission peut exiger que son point de vue soit également présenté.
 
 Université – Statuts
 
-Art. 18
-
 430.11
 
+Art. 18
 Décisions de la faculté et du Rectorat
-
 1 En conseil de faculté, une candidature doit réunir une double majorité
-
 simple : celle des membres présents et celle des membres présents du corps
 professoral.
 2 Le dossier de la ou des personnes retenues est transmis au Conseil d’Etat
@@ -276,7 +289,7 @@ concrétisées dans un cahier des charges signé par le doyen ou la doyenne et
 le recteur ou la rectrice.
 Art. 20
 Interruption des activités à l’Université
-Les membres du corps professoral communiquent à leur doyen ou
+1 Les membres du corps professoral communiquent à leur doyen ou
 doyenne toute interruption d’enseignement qui dépasse une semaine.
 2 Hormis les vacances légales, une interruption volontaire d’une à quatre
 semaines des activités à l’Université nécessite l’autorisation du Rectorat,
@@ -284,12 +297,8 @@ qui en règle les modalités ; au-delà de quatre semaines, l’interruption doi
 être autorisée par l’Etat.
 3 Les membres du corps professoral peuvent être mis au bénéfice d’un
 congé scientifique, aux conditions fixées dans un règlement du Sénat.
-1
-
 Art. 21
-
 Démission
-
 Sauf accord du Conseil d’Etat sur le préavis du doyen ou de la doyenne, les
 membres du corps professoral ne peuvent donner leur démission que pour
 la fin administrative d’un semestre, telle qu’elle est fixée par le Rectorat,
@@ -300,14 +309,11 @@ hiérarchique, au Conseil d’Etat.
 
 Université – Statuts
 
-Art. 22
-
 430.11
 
+Art. 22
 Maintien du titre
-
 1 Les membres du corps professoral ayant pris leur retraite reçoivent le titre
-
 de professeur-e émérite.
 2 S’ils renoncent à leur poste auparavant, la faculté peut, à leur demande,
 proposer au Conseil d’Etat de leur permettre de conserver le titre de
@@ -321,6 +327,12 @@ pour un nombre déterminé d’heures hebdomadaires.
 2 En plus de ces heures, ils ou elles peuvent être appelés par leur faculté à
 fonctionner comme examinateurs ou examinatrices et sont alors membres
 des commissions d’examens.
+3 Conformément à l’article 20 al. 3 de la loi du 19 novembre 1997 sur
+l’Université, le titre de professeur-e titulaire peut être octroyé aux chargé-es de cours à certaines conditions. Le titre de professeur-e titulaire peut être
+porté tant que le ou la titulaire a une activité d’enseignement rémunérée à
+l’Université de Fribourg. Si le ou la professeur-e titulaire assume, après une
+interruption, une nouvelle charge de cours à l’Université, il ou elle peut à
+nouveau porter le titre.
 Art. 24
 
 Les professeur-e-s invités
@@ -343,17 +355,6 @@ recherches scientifiques approfondies et de haute qualité (thèse
 d’habilitation ou ensemble de publications équivalentes) et la preuve de
 qualités didactiques.
 3 Chaque faculté adopte un règlement d’habilitation.
-Art. 26
-
-Les privat-docents et privat-docentes
-
-1
-
-Les titulaires d’une habilitation ont le droit d’enseigner dans leur
-discipline au sein de leur faculté, même sans être chargés de cours ; ils ou
-elles portent alors le titre de privat-docent ou privat-docente.
-2 Une matière obligatoire ne peut être enseignée qu’avec l’accord de la
-faculté.
 
 7
 
@@ -361,8 +362,14 @@ Université – Statuts
 
 430.11
 
+Art. 26
+Les privat-docents et privat-docentes
+1 Les titulaires d’une habilitation ont le droit d’enseigner dans leur
+discipline au sein de leur faculté, même sans être chargés de cours ; ils ou
+elles portent alors le titre de privat-docent ou privat-docente.
+2 Une matière obligatoire ne peut être enseignée qu’avec l’accord de la
+faculté.
 3 Les titulaires d’une habilitation qui n’ont pas donné de cours pendant
-
 quatre semestres perdent le titre de privat-docent ou privat-docente.
 4 Les facultés tiennent à jour le tableau de leurs privat-docents et privatdocentes.
 SECTION 5
@@ -391,19 +398,6 @@ charges.
 l’empêchent pas, les collaborateurs et collaboratrices scientifiques financés
 par des fonds de tiers ont un statut analogue à celui de leurs collègues
 financés par le budget de l’Université.
-Art. 28
-
-Les assistants et assistantes diplômés
-
-1 Les assistants et assistantes diplômés doivent être titulaires d’un master
-
-ou d’un titre équivalent.
-2 Pendant la moitié de leur temps de travail à l’Université, les assistants et
-
-assistantes diplômés accomplissent les tâches qui leur sont confiées par leur
-supérieur-e dans les domaines de l’enseignement, de la recherche et de
-l’administration ; exceptionnellement, ils ou elles peuvent se voir confier,
-sous la responsabilité d’un ou d’une professeur-e, un enseignement
 
 8
 
@@ -411,6 +405,15 @@ Université – Statuts
 
 430.11
 
+Art. 28
+Les assistants et assistantes diplômés
+1 Les assistants et assistantes diplômés doivent être titulaires d’un master
+ou d’un titre équivalent.
+2 Pendant la moitié de leur temps de travail à l’Université, les assistants et
+assistantes diplômés accomplissent les tâches qui leur sont confiées par leur
+supérieur-e dans les domaines de l’enseignement, de la recherche et de
+l’administration ; exceptionnellement, ils ou elles peuvent se voir confier,
+sous la responsabilité d’un ou d’une professeur-e, un enseignement
 (proséminaire, exercices, séminaire) de deux heures par semaine au
 maximum.
 3 Durant l’autre moitié de leur temps de travail, les assistants et assistantes
@@ -446,6 +449,12 @@ poursuivre leur formation scientifique.
 libérés du devoir de faire une thèse d’habilitation et de tâches
 d’enseignement au profit de travaux de recherche (assistants ou assistantes
 docteur-e-s de recherche). Dans ce cas, ils ou elles doivent consacrer
+9
+
+Université – Statuts
+
+430.11
+
 l’entier de leur temps de travail aux activités de recherche confiées par le
 ou la supérieur-e. Il en est tenu compte par l’octroi d’un salaire plus élevé.
 5 La durée de l’engagement des assistants et assistantes docteur-e-s ne peut
@@ -453,21 +462,14 @@ excéder cinq ans. Elle peut exceptionnellement être prolongée d’un an ;
 toutefois, si l’assistant ou l’assistante docteur-e a d’abord été engagé-e
 comme assistant ou assistante, la durée totale de l’engagement ne peut
 excéder onze ans.
-
-9
-
-Université – Statuts
-
 Art. 31
-
-430.11
 
 Les maîtres assistants et maîtresses assistantes
 
 1 Les maîtres assistants et maîtresses assistantes doivent être titulaires d’un
 
 doctorat.
-2 Ils ou elles accomplissent les tâches d’enseignement, de recherche et
+ou elles accomplissent les tâches d’enseignement, de recherche et
 d’administration qui leur sont confiées par leur supérieur-e.
 3 Leur charge d’enseignement est en principe de quatre heures par semaine
 de cours ; ils ou elles peuvent être appelés à fonctionner comme
@@ -480,11 +482,11 @@ tiers.
 5 Les maîtres assistants et maîtresses assistantes ne peuvent être engagés
 comme employé-e-s que pour une durée de cinq ans au total.
 Exceptionnellement, une nomination est possible.
+2 Ils
+
 Art. 32
 
 Les bibliothécaires scientifiques
-
-1
 
 Les bibliothécaires scientifiques doivent disposer d’une formation
 académique et d’une formation complémentaire dans le domaine
@@ -493,7 +495,10 @@ bibliothéconomique.
 documentation qui leur sont confiées et apportent leur soutien aux
 chercheurs ou chercheuses et aux enseignants ou enseignantes pour les
 recherches documentaires.
+1
+
 3 La durée de leur engagement peut être indéterminée.
+
 Art. 33
 
 Les lecteurs et lectrices
@@ -502,13 +507,6 @@ Les lecteurs et lectrices
 
 équivalent, ou d’un doctorat, et de qualifications professionnelles
 appropriées.
-2 Les lecteurs et lectrices dispensent un enseignement spécialisé ou
-complémentaire et font, sous la responsabilité d’un ou d’une professeur-e,
-de la recherche appliquée. Des tâches d’administration peuvent leur être
-confiées.
-3 La charge d’enseignement d’un lecteur ou d’une lectrice est en principe de
-douze heures par semaine de cours ; elle correspond, compte tenu du temps
-de préparation, aux deux tiers du temps annuel d’activité.
 
 10
 
@@ -516,8 +514,14 @@ Université – Statuts
 
 430.11
 
+Les lecteurs et lectrices dispensent un enseignement spécialisé ou
+complémentaire et font, sous la responsabilité d’un ou d’une professeur-e,
+de la recherche appliquée. Des tâches d’administration peuvent leur être
+confiées.
+3 La charge d’enseignement d’un lecteur ou d’une lectrice est en principe de
+douze heures par semaine de cours ; elle correspond, compte tenu du temps
+de préparation, aux deux tiers du temps annuel d’activité.
 4 Les lecteurs et lectrices de langue peuvent en outre être appelés à assumer,
-
 en dehors des périodes de cours, un enseignement équivalant au maximum
 à douze heures par semaine durant huit semaines, imputable sur le tiers
 restant du temps annuel d’activité.
@@ -530,9 +534,15 @@ examinateurs ou examinatrices et font alors partie de la commission
 d’examens.
 7 Les lecteurs et lectrices peuvent être engagés pour une durée
 indéterminée.
+2
+
 Art. 34
+
 Les maîtres et maîtresses d’enseignement et de recherche
-1 Les maîtres et maîtresses d’enseignement et de recherche doivent être
+
+1 Les
+
+maîtres et maîtresses d’enseignement et de recherche doivent être
 titulaires d’un doctorat ; ils ou elles doivent avoir confirmé leur
 qualification scientifique par des publications supplémentaires et disposer
 d’une expérience approfondie dans l’enseignement et la recherche
@@ -550,26 +560,30 @@ examinatrices et font alors partie de la commission d’examens.
 et de recherche ont le droit d’entreprendre des travaux de recherche sous
 leur propre responsabilité et de formuler des requêtes de financement
 auprès de tiers.
-6 Ils ou elles peuvent être engagés pour une durée indéterminée.
-Art. 35
-Règlement des collaborateurs et collaboratrices scientifiques
-1 Pour le reste, le statut des collaborateurs et collaboratrices scientifiques
-est précisé par un règlement du Sénat.
-
 11
 
 Université – Statuts
 
 430.11
 
-2 Ce règlement régit également les cas où, exceptionnellement, un poste
+6 Ils ou elles peuvent être engagés pour une durée indéterminée.
 
+Art. 35
+
+Règlement des collaborateurs et collaboratrices scientifiques
+
+1 Pour le reste, le statut des collaborateurs et collaboratrices scientifiques
+
+est précisé par un règlement du Sénat.
+2 Ce règlement régit également les cas où, exceptionnellement, un poste
 d’assistant ou d’assistante diplômé-e ne peut pas être pourvu par un
 candidat ou une candidate au doctorat.
 SECTION 6
 Les étudiants et étudiantes et les auditeurs et auditrices
 Art. 36
+
 Admission et inscription
+
 Les conditions d’admission, l’inscription dans une voie d’études et
 l’immatriculation à l’Université sont régies par un règlement du Sénat, sous
 réserve des compétences du Conseil d’Etat.
@@ -580,9 +594,7 @@ le statut d’étudiants ou d’étudiantes.
 2 Elles suivent un enseignement en vue d’obtenir un diplôme conférant un
 grade universitaire ou un autre diplôme de fin d’études.
 Art. 38
-
 Les étudiants et étudiantes hôtes
-
 L’Université peut également accueillir, avec le statut d’étudiants ou
 étudiantes hôtes, des personnes venant d’une autre université et qui
 effectuent une partie de leurs études à Fribourg.
@@ -596,16 +608,13 @@ Art. 40
 
 Droits et devoirs
 
-1 Les
-
-étudiants et étudiantes hôtes ont le droit de fréquenter tous les
+Les étudiants et étudiantes hôtes ont le droit de fréquenter tous les
 enseignements et, sous réserve des prescriptions émises par le Rectorat ou
 les facultés, d’utiliser les équipements mis à leur disposition et les
 laboratoires.
 2 Les auditeurs et auditrices peuvent suivre les enseignements pour lesquels
 ils ou elles ont été admis.
-3 Tous et toutes sont tenus de payer les taxes prévues par les règlements,
-sous réserve des dispenses ou réductions accordées par le Rectorat.
+1
 
 12
 
@@ -613,11 +622,17 @@ Université – Statuts
 
 430.11
 
+3 Tous et toutes sont tenus de payer les taxes prévues par les règlements,
+
+sous réserve des dispenses ou réductions accordées par le Rectorat.
 SECTION 7
 Le personnel administratif et technique
 Art. 41
+
 Tâches
+
 1 Le personnel administratif et technique rattaché aux facultés accomplit les
+
 tâches administratives ou techniques nécessaires au fonctionnement des
 facultés.
 2 Le personnel administratif et technique des organes centraux assume ses
@@ -630,19 +645,20 @@ SECTION PREMIÈRE
 Les organes centraux
 A. Le Sénat
 Art. 42
+
 Election des professeur-e-s
+
 1 Les représentants et représentantes des professeur-e-s au Sénat sont élus
+
 pour quatre ans par l’assemblée générale de l’Association du corps
 professoral.
 2 La moitié des membres est soumise à élection tous les deux ans.
 3 Pour le reste, les modalités de l’élection sont fixées par les statuts de
 l’Association du corps professoral.
+
 Art. 43
-
 Election des collaborateurs et collaboratrices scientifiques
-
 1 Les collaborateurs et collaboratrices scientifiques membres du Sénat sont
-
 élus pour deux ans par l’assemblée générale du corps des collaborateurs et
 collaboratrices scientifiques.
 2 La moitié des membres est soumise à élection chaque année.
@@ -653,18 +669,16 @@ corps des collaborateurs et collaboratrices scientifiques.
 
 Université – Statuts
 
-Art. 44
-
 430.11
 
+Art. 44
 Election des étudiants et étudiantes
-
 1 Les étudiants et étudiantes membres du Sénat sont élus pour deux ans par
-
 le conseil des étudiants et étudiantes de l’Association générale des étudiante-s de l’Université de Fribourg.
 2 La moitié des membres est soumise à élection chaque année.
 3 Pour le reste, les modalités de l’élection sont fixées par les statuts de
 l’Association générale des étudiant-e-s de l’Université de Fribourg.
+
 Art. 45
 Convocation
 1 Le président ou la présidente convoque le Sénat au moins deux fois par
@@ -687,15 +701,13 @@ la séance pour y participer avec voix consultative.
 3 Le président ou la présidente peut, à la demande du Sénat ou de son
 propre gré, inviter d’autres personnes.
 Art. 47
-
 Votations
-
 1 Les votes ont lieu à main levée, à moins que le scrutin secret ne soit
-
 demandé par le cinquième des membres présents.
 2 Les décisions sont prises à la majorité des suffrages ; en cas d’égalité, le
 président ou la présidente tranche.
 3 Les abstentions ou les bulletins blancs ne comptent pas.
+
 Art. 48
 
 Elections
@@ -703,19 +715,23 @@ Elections
 1 Les élections ont lieu au scrutin secret, à moins que le Sénat n’en décide
 
 autrement.
+
 2 Chaque fonction à repourvoir fait l’objet d’un scrutin distinct, à moins que
+
 le Sénat ne décide de recourir au scrutin de liste.
+
 3 Les bulletins blancs ou les abstentions ne sont pas pris en compte.
+
 14
 
 Université – Statuts
 
 430.11
 
-4
-
 La majorité absolue est nécessaire ; cependant, au troisième tour de
 scrutin, la majorité relative suffit.
+
+4
 
 Art. 49
 
@@ -732,6 +748,7 @@ de sénateur ou sénatrice honoraire.
 moins du corps professoral, octroyer le titre de membre d’honneur de
 l’Université.
 3 L’octroi de ces titres requiert la majorité des deux tiers des membres.
+
 Art. 51
 
 Règlement du Sénat
@@ -740,8 +757,11 @@ Pour le reste, le Sénat se constitue lui-même et se dote d’un règlement, so
 réserve des dispositions des articles 92 à 98.
 B. Le Rectorat
 Art. 52
+
 Composition
+
 1 Le Rectorat comprend le recteur ou la rectrice ainsi qu’un vice-recteur ou
+
 une vice-rectrice issu-e de chacune des facultés à laquelle le recteur ou la
 rectrice n’appartient pas.
 2 Le directeur académique ou la directrice académique, le directeur
@@ -784,8 +804,11 @@ s’il les a reconnues par l’adoption ou la ratification de leurs statuts et
 règlements.
 C. L’Assemblée plénière
 Art. 55
+
 Convocation
+
 1 Quinze mois avant l’expiration du mandat du recteur ou de la rectrice ou,
+
 en cas d’urgence, dans les plus brefs délais, le président ou la présidente de
 l’Assemblée plénière fixe la date de celle-ci et invite les corps
 universitaires qui doivent y être représentés à désigner leurs représentants
@@ -808,7 +831,9 @@ Majorité
 1 Le candidat ou la candidate qui recueille la majorité absolue des suffrages
 
 est proposé-e au Sénat.
+
 2 Si, après cinq tours de scrutin, personne n’obtient cette majorité, les noms
+
 et les résultats des trois personnes candidates les mieux placées sont
 communiqués au Sénat.
 
@@ -820,15 +845,15 @@ Université – Statuts
 
 D. La Commission de recours
 Art. 58
+
 Compétences
+
 En sus des compétences qui lui sont attribuées par la loi et sous réserve de
 la législation sur le statut du personnel de l’Etat, la Commission de recours
 connaît des recours de toute personne touchée dans ses intérêts par une
 décision prise en dernière instance par un organe d’un corps universitaire.
 Art. 59
-
 Qualité pour recourir
-
 A qualité pour recourir toute personne touchée par une décision susceptible
 de recours au sens de l’article 58 et ayant un intérêt digne de protection à ce
 que cette décision soit annulée ou modifiée.
@@ -854,10 +879,12 @@ Composition de la Commission
 1 La Commission de recours siège à cinq, soit :
 
 –
+
+le président ou la présidente, ou son suppléant ou sa suppléante ;
+
 –
 –
 
-le président ou la présidente, ou son suppléant ou sa suppléante ;
 deux assesseur-e-s professeur-e-s, ou leurs suppléants ou suppléantes ;
 un ou une assesseur-e, ou son suppléant ou sa suppléante, représentant
 le corps des collaborateurs et collaboratrices scientifiques ;
@@ -871,23 +898,18 @@ personnes doivent avoir une formation juridique.
 
 Université – Statuts
 
-Art. 63
-
 430.11
 
+Art. 63
 Frais
-
 1 La procédure de recours est gratuite. La Commission de recours peut
-
 toutefois mettre à la charge du recourant ou de la recourante qui succombe
 une participation aux frais de la procédure dans certains cas.
 2 La Commission de recours peut infliger une amende d’un maximum de
 500 francs aux personnes qui, de manière manifestement abusive, ont
 introduit une procédure ou en ont retardé le déroulement.
 Art. 64
-
 Organisation et fonctionnement
-
 L’organisation, la procédure et le fonctionnement de la Commission de
 recours sont régis par un règlement du Sénat.
 E. Les commissions universitaires
@@ -898,22 +920,25 @@ Constitution
 1 Le Sénat et le Rectorat peuvent constituer des commissions permanentes
 
 ou temporaires.
+
 2 Ils dotent leurs commissions permanentes d’un règlement.
 3 Relèvent notamment du Sénat :
+
 a) la Commission de recherche du Fonds national ;
 b) la Commission de l’égalité entre femmes et hommes ;
 c) …
 4 Relèvent notamment du Rectorat :
+
 a) …
-b) la Commission de l’informatique ;
+b) …
 c) …
 d) la Commission de la formation continue ;
 e) la Commission de l’aumônerie réformée ;
 f) la Commission de l’aumônerie catholique ;
-g) la Commission de mobilité ;
+g) la Commission des relations internationales ;
 h) la Commission de conseil social et subsides d’études ;
 i) …
-j) la Commission des sports ;
+j) …
 k) la Commission du Centre estudiantin ;
 l) la Commission de réduction des taxes d’inscription ;
 18
@@ -926,7 +951,7 @@ m) la Commission pour la promotion de la recherche ;
 n) la Commission Langues.
 Art. 66
 Composition
-1 L’Association du corps professoral, le corps des collaborateurs et
+L’Association du corps professoral, le corps des collaborateurs et
 collaboratrices scientifiques et l’Association générale des étudiant-e-s de
 l’Université de Fribourg ont le droit d’être représentés avec voix
 délibérative dans chaque commission universitaire. Il en va de même pour
@@ -938,7 +963,10 @@ ainsi que celle des collaborateurs et collaboratrices scientifiques peuvent
 3 Les membres des commissions universitaires sont proposés par le corps
 qu’ils représentent, selon des modalités fixées par les statuts de ce corps. Ils
 sont désignés par l’organe dont relève la commission.
+1
+
 4 Des membres suppléants peuvent être désignés.
+
 Art. 67
 
 Durée du mandat dans les commissions permanentes
@@ -966,12 +994,10 @@ formation continue de niveau universitaire.
 
 Université – Statuts
 
-Art. 69
-
 430.11
 
+Art. 69
 Statuts
-
 Les facultés s’organisent selon les statuts qu’elles se donnent et qui doivent
 respecter les dispositions suivantes.
 Art. 70
@@ -1018,13 +1044,12 @@ Structure
 1 Pour l’exécution de leurs tâches ordinaires, les facultés s’organisent en
 
 départements.
+
 20
 
 Université – Statuts
 
 430.11
-
-2
 
 Les facultés peuvent aussi mettre en place des centres de gravité
 interdisciplinaires durables en créant des instituts.
@@ -1035,6 +1060,8 @@ collaboration.
 plusieurs départements.
 5 Les instituts relevant de plus de deux facultés peuvent dépendre, d’un
 point de vue administratif, du Rectorat.
+2
+
 Art. 73
 
 Relations avec l’Etat et les organes centraux
@@ -1042,11 +1069,13 @@ Relations avec l’Etat et les organes centraux
 1 Les facultés communiquent avec les autorités de l’Etat par l’intermédiaire
 
 du Rectorat.
-2 Lorsque le Rectorat, appelé à donner son préavis, entend s’écarter de
+le Rectorat, appelé à donner son préavis, entend s’écarter de
 l’avis d’une faculté, il en informe le doyen ou la doyenne.
 3 Dans les affaires qui sont de la compétence du Sénat ou du Rectorat et qui
 touchent spécialement une faculté, celle-ci est consultée et a le droit de
 faire des propositions.
+2 Lorsque
+
 Art. 74
 
 Commissions
@@ -1056,14 +1085,18 @@ départements et des instituts sont régies par l’article 66, applicable par
 analogie. L’article 79 est réservé.
 B. Le Conseil de faculté
 Art. 75
+
 Composition
+
 1 Siègent au Conseil de faculté :
+
 a) les membres du corps professoral ;
 b) les personnes représentant les collaborateurs et collaboratrices
 scientifiques ;
 c) les personnes représentant les étudiants et étudiantes et les auditeurs et
 auditrices.
 2 Les statuts de la faculté peuvent prévoir que :
+
 a) les professeur-e-s extraordinaires et les professeur-e-s associés ne
 siègent pas tous, mais envoient des représentants ou représentantes ;
 b) lorsqu’un corps est présent au Conseil de faculté par des représentants
@@ -1081,19 +1114,14 @@ d) les chargé-e-s de cours, les privat-docents et privat-docentes ainsi que
 des personnes représentant le personnel administratif et technique sont
 invités à assister aux séances avec voix consultative.
 Art. 76
-
 Convocation
-
 1 Le doyen ou la doyenne convoque le Conseil de faculté au moins deux
-
 fois par semestre.
 2 Il ou elle doit, en outre, le convoquer lorsque le quart au moins des
 membres de ce Conseil le requiert en indiquant l’objet à traiter.
 Art. 77
 
 Modalités de la participation
-
-1
 
 Les personnes représentant les collaborateurs et collaboratrices
 scientifiques ainsi que celles qui représentent les étudiants et étudiantes et
@@ -1106,7 +1134,10 @@ a) au minimum, à la moitié du plus grand multiple de 4 compris dans le
 nombre des sièges du corps professoral ;
 b) au maximum, aux deux tiers du plus grand multiple de 3 compris dans
 ce nombre.
+1
+
 3 Il est divisé par moitié entre les deux groupes.
+
 Art. 78
 
 Compétences
@@ -1173,20 +1204,17 @@ peut pas être élu.
 
 Université – Statuts
 
-Art. 81
-
 430.11
 
+Art. 81
 Election du doyen ou de la doyenne
-
-1
-
-Le doyen ou la doyenne est choisi-e parmi les membres du corps
+1 Le doyen ou la doyenne est choisi-e parmi les membres du corps
 professoral. Un membre du Rectorat ne peut pas être élu.
 2 Le doyen ou la doyenne est élu-e pour au moins deux ans et est rééligible.
 3 Il ou elle entre en fonction le 1er août.
 4 Il ou elle est libéré-e partiellement de ses tâches d’enseignement et de
 recherche.
+
 Art. 82
 
 Compétences du doyen ou de la doyenne
@@ -1194,7 +1222,9 @@ Compétences du doyen ou de la doyenne
 1 Le doyen ou la doyenne veille à la bonne marche de la faculté et prend
 
 toutes les mesures et initiatives utiles à cette fin.
+
 2 Il ou elle préside le Conseil de faculté et met en œuvre les décisions de
+
 celui-ci.
 3 Il ou elle représente la faculté dans le cadre de la loi et des statuts, avec
 pouvoir de substitution, et correspond avec le Rectorat pour tout ce qui
@@ -1203,12 +1233,8 @@ concerne la faculté.
 présente son programme au Conseil de faculté. Il ou elle fait rapport à
 celui-ci à la fin de chaque année académique.
 Art. 83
-
 Compétences du Conseil décanal
-
-1
-
-Le Conseil décanal est présidé par le doyen ou la doyenne. Il est
+1 Le Conseil décanal est présidé par le doyen ou la doyenne. Il est
 compétent pour élaborer, à l’intention du Conseil de faculté, les documents
 définissant la politique générale de la faculté et les grandes lignes du
 développement de celle-ci ainsi que les projets de budget.
@@ -1219,8 +1245,6 @@ Art. 84
 
 Missions et organisation
 
-1
-
 Les départements coordonnent l’enseignement et la recherche et en
 assurent le bon fonctionnement. Ils assument les tâches administratives qui
 leur sont confiées par les statuts de la faculté.
@@ -1229,16 +1253,18 @@ par les statuts de la faculté.
 3 Si ces statuts délèguent aux départements des compétences appartenant au
 Conseil de faculté, le département doit les exercer dans un conseil auquel
 les articles 75 à 77 et 79 s’appliquent par analogie.
+1
+
 24
 
 Université – Statuts
 
 430.11
 
-4
-
 Pour le reste, les départements s’organisent selon leurs statuts et
 règlements.
+4
+
 Art. 85
 
 Composition
@@ -1266,12 +1292,16 @@ leur droit de vote et d’éligibilité que dans un département.
 à participer, avec voix consultative, aux séances d’un autre département.
 E. Les instituts
 Art. 86
+
 Missions et organisation
-1 Les instituts développent de manière durable et interdisciplinaire
+
+Les instituts développent de manière durable et interdisciplinaire
 l’enseignement, la recherche, la formation continue et les activités de
 service dans les domaines définis par la faculté.
 2 Les compétences, les tâches et l’organisation des instituts sont fixées par
 les statuts de la faculté.
+1
+
 3 Les articles 75 à 77 et 79 s’appliquent par analogie.
 4 Pour le reste, les instituts s’organisent selon leurs statuts et règlements.
 
@@ -1279,14 +1309,11 @@ les statuts de la faculté.
 
 Université – Statuts
 
-Art. 87
-
 430.11
 
+Art. 87
 Surveillance
-
 1 Les instituts sont placés sous la surveillance de la ou des facultés ou du ou
-
 des départements dont ils dépendent ; l’article 72 al. 5 est réservé.
 2 Le directeur ou la directrice de l’institut présente chaque année un
 programme d’activités et un rapport à l’organe de surveillance. Les instituts
@@ -1303,10 +1330,20 @@ politique générale de l’Université et des grandes lignes du développement
 de celle-ci :
 a) l’adoption des programmes d’enseignement ;
 b) l’organisation des examens, sous réserve de l’article 91 ;
+
 c) l’octroi des grades universitaires :
-– bachelor ;
-– master ;
-– doctorat ;
+–
+
+bachelor ;
+
+–
+
+master ;
+
+–
+
+doctorat ;
+
 d) l’octroi de diplômes, sous réserve de l’article 90 ;
 e) l’octroi de doctorats honoris causa ;
 f) l’habilitation selon l’article 25 al. 1.
@@ -1318,30 +1355,26 @@ l’Université.
 les examens à subir.
 5 Ils déterminent les délais à respecter et la durée normale des études.
 6 L’accord passé entre les autorités ecclésiales et l’Etat au sujet du statut de
+
 la Faculté de théologie est réservé.
+
 Art. 89
 Langue d’enseignement
 Les facultés veillent à assurer dans l’enseignement un équilibre linguistique
 approprié.
-
 26
 
 Université – Statuts
 
-Art. 90
-
 430.11
 
+Art. 90
 Compétences des instituts
-
 Les instituts peuvent délivrer des diplômes particuliers selon les règlements
 arrêtés par la ou les facultés dont ils dépendent.
 Art. 91
-
 Examens
-
 1 Tout examen oral en vue de l’obtention d’un grade académique se déroule
-
 en présence d’un ou d’une assesseur-e.
 2 En principe, les assesseur-e-s sont choisis parmi les membres du corps
 professoral, les chargé-e-s de cours et les privat-docents ou privat-docentes
@@ -1349,13 +1382,29 @@ ainsi que les collaborateurs et collaboratrices scientifiques.
 SECTION 3
 Règles communes aux assemblées et collèges
 Art. 92
+
 Notions d’assemblée et de collège
+
 1 Sont réputées assemblées :
-– l’Assemblée plénière ;
-– les assemblées générales ou de délégué-e-s des corps universitaires.
+
+–
+
+l’Assemblée plénière ;
+
+–
+
+les assemblées générales ou de délégué-e-s des corps universitaires.
+
 2 Sont réputés collèges :
-– le Sénat ;
-– les conseils de faculté, de départements et d’instituts.
+
+–
+
+le Sénat ;
+
+–
+
+les conseils de faculté, de départements et d’instituts.
+
 Art. 93
 
 Principe
@@ -1379,12 +1428,10 @@ instructions.
 
 Université – Statuts
 
-Art. 96
-
 430.11
 
+Art. 96
 Confidentialité
-
 Lorsque des intérêts personnels sont en cause, les délibérations sont
 confidentielles quant à leur objet et à leur résultat ; l’article 9 al. 3 est
 réservé.
@@ -1397,21 +1444,34 @@ Récusation
 membres ne participent pas aux délibérations ni au vote sur des
 affaires qui touchent leurs intérêts personnels ou ceux de leurs proches au
 sens de la loi cantonale d’organisation judiciaire.
+
 2 Ils doivent toutefois être entendus auparavant.
+
 Art. 98
+
 Règles propres aux collèges
+
 1 Le quorum est atteint si la moitié des membres ayant voix délibérative est
+
 présente.
+
 2 Si le président ou la présidente ou un membre fait constater que le quorum
+
 n’est pas atteint, le collège ne peut pas prendre de décisions.
+
 3 Dans ce cas, une nouvelle séance est convoquée où, sans égard au nombre
+
 des membres présents, des décisions peuvent être prises sur les affaires
 laissées en suspens.
 CHAPITRE IV
 L’ordre universitaire
+
 Art. 99
+
 Atteintes à l’ordre universitaire
+
 1 Porte atteinte à l’ordre universitaire la personne qui, intentionnellement :
+
 a) entrave la liberté d’enseignement et de recherche, la liberté
 d’expression ou la liberté d’information ;
 b) perturbe gravement ou empêche le déroulement régulier des études, de
@@ -1451,25 +1511,40 @@ Sanctions disciplinaires
 par les étudiants ou étudiantes et les auditeurs ou auditrices, procède à
 l’enquête et peut prononcer des sanctions disciplinaires.
 2 Les sanctions disciplinaires sont :
-– la mise en garde ;
-– le blâme ;
-– une amende jusqu’à 300 francs ;
-– la suspension pour un semestre ou pour une année ;
-– l’exclusion.
+
+–
+
+la mise en garde ;
+
+–
+
+le blâme ;
+
+–
+
+une amende jusqu’à 300 francs ;
+
+–
+
+la suspension pour un semestre ou pour une année ;
+
+–
+
+l’exclusion.
+
 3 Le Rectorat ne peut infliger une amende que s’il a expressément rendu
+
 public le fait qu’une violation de l’interdiction sera sanctionnée d’une
 amende.
 CHAPITRE V
 Dispositions transitoires et finales
-Art. 102 Abrogation
+Art. 102
+
+Abrogation
+
 Les statuts du 20 mai 1986 de l’Université de Fribourg sont abrogés.
-Art. 103
-
-Adaptation des statuts et règlements
-
-1 Les règlements
-
-de l’Université ainsi que les statuts et règlements des
+Art. 103 Adaptation des statuts et règlements
+1 Les règlements de l’Université ainsi que les statuts et règlements des
 corps universitaires et des facultés, départements et instituts sont adaptés
 aux présents statuts dans un délai de deux ans.
 
@@ -1479,15 +1554,15 @@ Université – Statuts
 
 430.11
 
-2
-
 Les facultés adaptent leurs règlements relatifs aux voies d’études
 organisées selon le système de Bologne à l’article 88 al. 1 let. c des
 présents statuts d’ici au 31 décembre 2006, sous réserve, pour la Faculté de
 droit, de la modification de la loi fédérale du 23 juin 2000 sur la libre
 circulation des avocats.
-Art. 103a Grades universitaires
 
+2
+
+Art. 103a Grades universitaires
 1 D’ici à la modification de la loi fédérale du 23 juin 2000 sur la libre
 
 circulation des avocats, la Faculté de droit octroie la licence (master
@@ -1495,13 +1570,9 @@ européen) en droit.
 2 Les étudiants et étudiantes qui ont achevé le 2e cycle hors du système de
 Bologne se voient octroyer une licence ou, pour la Faculté des sciences, un
 diplôme.
-Art. 104
 
-Droits acquis
-
-1
-
-article 16 al. 2 ne s’applique qu’aux professeur-e-s extraordinaires
+Art. 104 Droits acquis
+1 L’article 16 al. 2 ne s’applique qu’aux professeur-e-s extraordinaires
 engagés après l’entrée en vigueur des présents statuts.
 2 Les maîtres assistants et maîtresses assistantes au bénéfice d’une charge
 de cours autonome à l’entrée en vigueur des présents statuts peuvent
@@ -1514,10 +1585,7 @@ Art. 105 Echéance du mandat des personnes élues au Sénat
 Au cours du semestre suivant l’entrée en vigueur des présents statuts, les
 corps universitaires précisent l’échéance du mandat des personnes qu’ils
 ont élues au Sénat.
-Art. 106
-
-Durée du mandat dans les commissions permanentes
-
+Art. 106 Durée du mandat dans les commissions permanentes
 Les années passées dans une commission permanente avant l’entrée en
 vigueur des présents statuts sont prises en compte pour le calcul de la durée
 du mandat au sens de l’article 67.
