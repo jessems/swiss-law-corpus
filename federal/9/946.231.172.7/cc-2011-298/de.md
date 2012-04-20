@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Verordnung vom 18. Mai 2011 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2012-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20120310/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20120310-de-pdf-a.pdf"
+version: "2012-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20120421/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20120421-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 18. Mai 2011 (Stand am 10. März 2012)
+vom 18. Mai 2011 (Stand am 21. April 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -606,8 +606,9 @@ Vertrauter von Mahir Al-Assad;
 Beteiligung am gewaltsamen
 Vorgehen gegen Demonstranten.
 
-Fassung gemäss Ziff. I der V des EVD vom 8. März 2012, in Kraft seit 10. März 2012
-(AS 2012 1209).
+Fassung gemäss Ziff. I der V des EVD vom 8. März 2012 (AS 2012 1209). Bereinigt
+gemäss Ziff. I der V des EVD vom 19. April 2012, in Kraft seit 21. April 2012
+(AS 2012 2339).
 
 9
 
@@ -720,13 +721,12 @@ Diplomatenpass-Nr.
 
 Leiter der politischen Sicherheit in
 Banyas; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten in Baida.
-Syrischer Geschäftsmann; zählt
-zum engeren Kreis um Mahir
-Al-Assad; Cousin von Präsident
-Bashar Al-Assad; finanziert das
-Regime, wodurch das gewaltsame
-Vorgehen gegen Demonstranten
-ermöglicht wird.
+Syrischer Geschäftsmann; Cousin
+von Präsident Bashar Al-Assad;
+kontrolliert den Investmentfonds
+Al Mashreq sowie Bena Properties, Cham Holding, Syriatel und
+Souruh Company und finanziert
+und unterstützt damit das Regime.
 Leiter des syrischen militärischen
 Nachrichtendienstes; Beteiligung
 an der Repression gegen die
@@ -769,8 +769,6 @@ Funktion bzw. Gründe
 19.
 
 Mohamed Hamcho
-(alias Mohamed
-Hamsho)
 
 geboren am 20.5.1966;
 Reisepass-Nr. 002954347
@@ -798,18 +796,28 @@ Dawud Rajiha
 Ihab (alias Ehab,
 Iehab) Makhlouf
 
-geboren am 21.1.1973
-in Damaskus;
-Reisepass-Nr.
-N002848852
+Syrischer Geschäftsmann und
+lokaler Vertreter mehrerer ausländischer Gesellschaften; zählt zum
+engen Kreis um Maher Al-Assad,
+verwaltet zum Teil dessen finanzielle und wirtschaftliche Interessen und finanziert damit das
+Regime.
+Bruder von Rami Makhlouf und
+Offizier in der Direktion für
+allgemeine Nachrichtengewinnung; Beteiligung an der Repression gegen die Zivilbevölkerung.
+Berater des Präsidenten für strategische Angelegenheiten; Beteiligung an der Repression gegen die
+Zivilbevölkerung.
+Stabschef der Streitkräfte; verantwortlich für die militärische
+Beteiligung an der Repression
+gegen friedliche Demonstranten.
+Präsident von Syriatel, die im
+Rahmen ihres Lizenzvertrags 50 %
+ihres Gewinns an die syrische
+Regierung abführt.
 
 24.
 
 Zoulhima Chaliche
 (alias Dhu AlHimma Shalish)
-
-geboren 1951 oder 1946
-in Kerdaha
 
 25.
 
@@ -827,23 +835,16 @@ alias Ja’fari, Mohammad Ali; alias
 Jafari-Najafabadi,
 Mohammad Ali)
 
-Schwager von Mahir Al-Assad;
-Geschäftsmann und lokaler Vertreter mehrerer ausländischer Gesellschaften; finanziert das Regime,
-wodurch die Repression gegen
-Demonstranten ermöglicht wird.
-Bruder von Rami Makhlouf und
-Offizier in der Direktion für
-allgemeine Nachrichtengewinnung; Beteiligung an der Repression gegen die Zivilbevölkerung.
-Berater des Präsidenten für strategische Angelegenheiten; Beteiligung an der Repression gegen die
-Zivilbevölkerung.
-Stabschef der Streitkräfte; verantwortlich für die militärische
-Beteiligung an der Repression
-gegen friedliche Demonstranten.
-Vizepräsident von SyriaTel und
-Geschäftsführer von Rami
-Makhloufs US-amerikanischer
-Firma; finanziert das Regime,
-wodurch das gewaltsame Vorgehen gegen Demonstranten ermöglicht wird.
+geboren am 21.1.1973
+in Damaskus;
+Reisepass-Nr.
+N002848852
+geboren 1951 oder 1946
+in Kerdaha
+
+geboren am 1.9.1957
+in Yazd, Iran
+
 Leiter der Schutzeinheit des
 Präsidenten; Beteiligung am
 gewaltsamen Vorgehen gegen
@@ -857,9 +858,6 @@ Präsident Bashar Al-Assad.
 Brigadebefehlshaber; Generalbefehlshaber des Korps der iranischen Revolutionsgarden, beteiligt
 an der Bereitstellung von Ausrüstungen und Unterstützung für das
 syrische Regime für das gewaltsame Vorgehen gegen Demonstranten in Syrien.
-
-geboren am 1.9.1957
-in Yazd, Iran
 
 11
 
@@ -894,11 +892,14 @@ Hossein Ta’eb)
 Khalid Qaddur
 
 30.
-31.
 
 Ra’if Al-Quwatli
 (alias Ri’af
-Al-Quwatli)
+Al-Quwatli; alias
+Raeef Al-Kouatly)
+
+31.
+
 Mohammad Mufleh
 
 32.
@@ -947,7 +948,9 @@ Syrien.
 Geschäftspartner von Mahir
 Al-Assad; finanziert das Regime.
 Geschäftspartner von Mahir
-Al-Assad; finanziert das Regime.
+Al-Assad; verantwortlich für die
+Verwaltung einiger seiner Geschäftsinteressen; finanziert das
+Regime.
 Leiter des militärischen Abschirmdienstes der Stadt Hama;
 Beteiligung an der Repression
 gegen Demonstranten.
@@ -1162,13 +1165,16 @@ Fares Chehabi
 
 Tarif Akhras
 
-geboren 1949 in Homs
+geboren am 2. Juni 1951
+in Homs;
+Reisepass-Nr.
+0000092405
 
 54.
 
 Issam Anbouba
 
-geboren 1949 in Lattakia
+geboren 1952 in Homs
 
 55.
 
@@ -1202,23 +1208,24 @@ Ayyub
 
 Jasim al-Furayj
 
-61.
-
-Aous (Aws) Aslan
-
-geboren 1958
-
 Funktion bzw. Gründe
 
 Präsident der Industriekammer
 Aleppo; unterstützt das syrische
 Regime in wirtschaftlicher Hinsicht.
-Gründer der Akhras Group (Rohstoffe, Handel, Verarbeitung und
-Logistik), Homs; unterstützt das
-syrische Regime in wirtschaftlicher Hinsicht.
-Präsident von Issam Anbouba Est.
-(Agrarindustrie); unterstützt das
-syrische Regime in wirtschaftlicher Hinsicht.
+Bekannter Geschäftsmann, Nutzniesser und Unterstützer des
+Regimes. Gründer der Akhras
+Group (Rohstoffe, Handel, Verarbeitung und Logistik) und ehemaliger Vorsitzender der Handelskammer in Homs. Enge
+Geschäftsbeziehungen zur Familie
+von Präsident Al-Assad. Mitglied
+des Vorstands des syrischen
+Handelskammerverbands. Stellte
+Industrie- und Wohnanlagen für
+improvisierte Internierungslager
+sowie logistische Unterstützung
+für das Regime (Busse und Transportfahrzeuge für Panzer) bereit.
+Präsident von Anbouba for Agricultural Industries Co. Unterstützt
+das syrische Regime finanziell.
 Justizminister; Verbindungen zum
 syrischen Regime, unterstützt u.a.
 dessen Politik und Praxis der
@@ -1244,18 +1251,26 @@ Generalleutnant; Generalstabschef;
 verantwortlich für die Anwendung
 von Gewalt gegen Demonstranten
 in ganz Syrien.
-General; Bataillonskommandeur in
-der Republikanischen Garde; steht
-Mahir Al-Assad und Präsident
-Al-Assad nahe; ist an gewaltsamen
-Repressionen gegen die Zivilbevölkerung im gesamten Hoheitsgebiet Syriens beteiligt.
 
 15
 
 946.231.172.7
 
+Aussenhandel
+
 Name
 (und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+61.
+
+Aous (Aws) Aslan
+
+geboren 1958
 
 62.
 
@@ -1285,19 +1300,11 @@ Mujahed Ismail
 
 Saqr Khayr Bek
 
-69.
-
-Nazih
-
-16
-
-Aussenhandel
-
-Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
-Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
+General; Bataillonskommandeur in
+der Republikanischen Garde; steht
+Mahir Al-Assad und Präsident
+Al-Assad nahe; ist an gewaltsamen
+Repressionen gegen die Zivilbevölkerung im gesamten Hoheitsgebiet Syriens beteiligt.
 General; Sicherheitschef der
 4. Division; Berater von Mahir
 Al-Assad und Koordinator der
@@ -1336,11 +1343,8 @@ Hoheitsgebiet Syriens beteiligt.
 Stellvertretender Innenminister;
 verantwortlich für die gewaltsamen Repressionen gegen die
 Zivilbevölkerung in Syrien.
-Generalmajor; stellvertretender
-Leiter der Direktion für allgemeines Nachrichtenwesen; verantwortlich für die Anwendung von
-Gewalt in ganz Syrien und für
-Einschüchterung und Folter von
-Demonstranten.
+
+16
 
 946.231.172.7
 
@@ -1351,6 +1355,10 @@ Name
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
+
+69.
+
+Nazih
 
 70.
 
@@ -1379,6 +1387,11 @@ Al-Jleilati
 Dr. Mohammad
 Nidal Al-Shaar
 
+Generalmajor; stellvertretender
+Leiter der Direktion für allgemeines Nachrichtenwesen; verantwortlich für die Anwendung von
+Gewalt in ganz Syrien und für
+Einschüchterung und Folter von
+Demonstranten.
 Bataillonskommandeur in der
 4. Division; verantwortlich für die
 gewaltsamen Repressionen gegen
@@ -1388,20 +1401,18 @@ Generalmajor; Kommandeur der
 18. Panzerdivision. Verantwortlich
 für die Gewalt gegen Demonstranten in Homs.
 geboren am 24. August
-Leitet die Kanzlei Sabbagh et
+Rechtsberater, Financier und
 1959 in Damaskus.
-Associés (Damaskus); Mitglied
-der Anwaltschaft von Paris;
-Adresse: Kasaa, rue
-Anwar al Attar, al-Midani- Rechtsberater, Financier und
 Beauftragter von Rami Makhlouf
-Gebäude, Damaskus.
-und Khaldoun Makhlouf; zusamSyrischer Reisepass Nr.
-men mit Bashar Al-Assad an der
-004326765, ausgestellt am Finanzierung eines Immobilien2.11.2008, gültig bis
+und Khaldoun Makhlouf; zusamAdresse: Kasaa, rue
+Anwar al Attar, al-Midani- men mit Bashar Al-Assad an der
+Finanzierung eines ImmobilienGebäude, Damaskus.
 projekts in Latakia beteiligt;
-November 2014.
+Syrischer Reisepass
 unterstützt das Regime finanziell.
+Nr. 004326765, ausgestellt
+am 2.11.2008, gültig bis
+November 2014.
 Generalleutnant; stellvertretender
 Generalstabschef (Logistik and
 Versorgung); verantwortlich für
@@ -1424,12 +1435,6 @@ Offizier am gewaltsamen Vorgehen in Homs beteiligt.
 Generalmajor und Stellvertretender Stabschef; als Offizier am
 gewaltsamen Vorgehen in Homs
 beteiligt.
-Brigadegeneral der 14. Division;
-als Offizier am gewaltsamen
-Vorgehen in Homs beteiligt.
-Brigadegeneral der 103. Brigade
-der Division der republikanischen
-Garde; als Offizier am gewaltsamen Vorgehen in Homs beteiligt.
 
 76.
 77.
@@ -1440,14 +1445,6 @@ Fahid Al-Jassim
 
 Ibrahim Al-Hassan
 
-79.
-
-Khalil Zghraybih
-
-80.
-
-Ali Barakat
-
 Funktion bzw. Gründe
 
 17
@@ -1456,6 +1453,14 @@ Funktion bzw. Gründe
 
 Name
 (und ggf. Aliasname)
+
+79.
+
+Khalil Zghraybih
+
+80.
+
+Ali Barakat
 
 81.
 
@@ -1500,10 +1505,6 @@ Ramadan Mahmoud Ramadan
 Ahmed Yousef
 Jarad
 
-91.
-
-Naim Jasem Suleiman
-
 18
 
 Aussenhandel
@@ -1513,6 +1514,12 @@ Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
+Brigadegeneral der 14. Division;
+als Offizier am gewaltsamen
+Vorgehen in Homs beteiligt.
+Brigadegeneral der 103. Brigade
+der Division der republikanischen
+Garde; als Offizier am gewaltsamen Vorgehen in Homs beteiligt.
 Brigadegeneral der 103. Brigade
 der Division der republikanischen
 Garde; als Offizier am gewaltsamen Vorgehen in Homs beteiligt.
@@ -1549,10 +1556,6 @@ Brigadegeneral; Befehlshaber der
 auf Demonstranten in Deraa zu
 schiessen und dabei Maschinengewehre und Flugabwehrgeschütze
 einzusetzen.
-Generalmajor; Befehlshaber der
-3. Division; erteilte den Befehl,
-auf Demonstranten in Douma zu
-schiessen.
 
 946.231.172.7
 
@@ -1560,6 +1563,10 @@ Massnahmen gegenüber Syrien
 
 Name
 (und ggf. Aliasname)
+
+91.
+
+Naim Jasem Suleiman
 
 92.
 
@@ -1595,13 +1602,16 @@ Jamal Yunes
 Mohsin Makhlouf
 
 100. Ali Dawwa
-101. Mohamed Khaddor
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
+Generalmajor; Befehlshaber der
+3. Division; erteilte den Befehl,
+auf Demonstranten in Douma zu
+schiessen.
 Brigadegeneral; Befehlshaber der
 65. Brigade; erteilte den Befehl,
 auf Demonstranten in Douma zu
@@ -1640,13 +1650,6 @@ Al-Herak zu schiessen.
 Brigadegeneral; erteilte den
 Befehl, auf Demonstranten in
 Al-Herak zu schiessen.
-Brigadegeneral; Befehlshaber der
-106. Brigade, Präsidentengarde;
-erteilte den Befehl, Demonstranten
-mit Stöcken zu schlagen und sie
-anschliessend zu verhaften; verantwortlich für die Unterdrückung
-von friedlichen Demonstranten in
-Douma.
 
 19
 
@@ -1659,6 +1662,8 @@ Aussenhandel
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
+
+101. Mohamed Khaddor
 
 102. Suheil Salman
 Hassan
@@ -1678,6 +1683,8 @@ Mahran) Khwanda
 
 109. Dr. Wael Nader AlHalqi
 
+20
+
 geboren am 11.5.1938;
 Reisepässe: Nr. 3298 858,
 gültig bis 9.5.2004;
@@ -1688,18 +1695,15 @@ Nr. 006283523, gültig bis
 geboren 1964 in der
 Provinz Daraa
 
-110. Mansour Fadlallah
-Azzam
-111. Dr. Emad AbdulGhani Sabouni
-
-geboren 1960 in der
-Provinz Sweida
-geboren 1964 in Damaskus
-
-20
-
 Funktion bzw. Gründe
 
+Brigadegeneral; Befehlshaber der
+106. Brigade, Präsidentengarde;
+erteilte den Befehl, Demonstranten
+mit Stöcken zu schlagen und sie
+anschliessend zu verhaften; verantwortlich für die Unterdrückung
+von friedlichen Demonstranten in
+Douma.
 Generalmajor; Befehlshaber der
 5. Division; erteilte den Befehl,
 auf Demonstranten im Gouvernement Deraa zu schiessen.
@@ -1728,11 +1732,6 @@ unterstützt logistisch die regierungsfreundlichen Milizen
 («Schabbihas») bei der gewaltsamen Unterdrückung der Zivilbevölkerung.
 Gesundheitsminister. Unter seiner
 Verantwortung wurden Krankenhäuser angewiesen, Demonstranten die Behandlung zu verweigern.
-Präsidialamtsminister; Berater des
-Präsidenten.
-Minister für Kommunikation und
-Technologie. Unter seiner Verantwortung wird der freie Zugang zu
-den Medien ernstlich behindert.
 
 946.231.172.7
 
@@ -1745,6 +1744,14 @@ Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
 
 Funktion bzw. Gründe
+
+110. Mansour Fadlallah
+Azzam
+111. Dr. Emad AbdulGhani Sabouni
+
+geboren 1960 in der
+Provinz Sweida
+geboren 1964 in Damaskus
 
 112. Sufian Allaw
 
@@ -1765,6 +1772,33 @@ Provinz Aleppo
 geboren 1955 in der
 Provinz Hama
 
+116. Anisa Al-Assad
+(alias Anisah AlAssad)
+
+geboren 1934;
+Geburtsname: Makhlouf
+
+117. Bushra Al-Assad
+(alias Bushra
+Shawkat)
+
+geboren am 24.10.1960
+
+118. Asma Al-Assad
+(alias Asma Fawaz
+Al Akhras)
+
+geboren am 11.8.1975 in
+London, UK;
+Reisepass Nr. 707512830,
+gültig bis 22.9.2020;
+Geburtsname: Al Akhras
+
+Präsidialamtsminister; Berater des
+Präsidenten.
+Minister für Kommunikation und
+Technologie. Unter seiner Verantwortung wird der freie Zugang zu
+den Medien ernstlich behindert.
 Minister für Öl und mineralische
 Ressourcen; verantwortlich für die
 Politik in den Bereichen Öl und
@@ -1781,12 +1815,123 @@ Minister für Verkehr. Unter seiner
 Verantwortung wird logistische
 Unterstützung für die Repression
 geleistet.
+Mutter von Präsident Al-Assad.
+Angesichts der engen persönlichen
+Beziehung und inhärenten finanziellen Beziehung zum syrischen
+Präsidenten, Bashar Al-Assad,
+profitiert sie vom syrischen Regime und ist mit ihm verbunden.
+Schwester von Bashar Al-Assad
+und Ehefrau von Asif Shawkat,
+dem stellvertretenden Stabschef
+für Sicherheit und Aufklärung.
+Angesichts der engen persönlichen
+Beziehung und inhärenten finanziellen Beziehung zum syrischen
+Präsidenten, Bashar Al-Assad,
+sowie zu weiteren Schlüsselfiguren des syrischen Regimes profitiert sie vom syrischen Regime
+und ist mit ihm verbunden.
+Ehefrau von Bashar Al-Assad.
+Angesichts der engen persönlichen
+Beziehung und inhärenten finanziellen Beziehung zum syrischen
+Präsidenten, Bashar Al-Assad,
+profitiert sie vom syrischen Regime und ist mit ihm verbunden.
 
 21
 
 946.231.172.7
 
 Aussenhandel
+
+Name
+(und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+119. Manal Al-Assad
+(alias Manal Al
+Ahmad)
+
+geboren am 2.2.1970 in
+Damaskus;
+Syrischer Reisepass Nr.
+0000000914;
+Geburtsname: Al-Jada’an
+geboren am 1.8.1961 nahe
+Damaskus
+
+Ehefrau von Maher Al-Assad;
+profitiert als solche vom Regime
+und ist eng mit diesem verbunden.
+
+120. Imad Mohammad
+Deeb Khamis
+121. Omar Ibrahim
+Ghalawanji
+
+geboren 1954 in Tartus
+
+122. Joseph Suwaid
+
+geboren 1958 in Damaskus
+
+123. Ghiath Jeraatli
+
+geboren 1950 in Salamiya
+
+124. Hussein Mahmoud
+Farzat
+
+geboren 1957 in Hama
+
+125. Yousef Suleiman
+Al-Ahmad
+
+geboren 1956 in Hasaka
+
+126. Hassan al-Sari
+
+geboren 1953 in Hama
+
+127. Mazen al-Tabba
+
+geboren am 1.1.1958 in
+Damaskus;
+Syrischer Reisepass Nr.
+004415063, gültig bis
+6.5.2015
+
+22
+
+Minister für Elektrizität. Verantwortlich für den Einsatz von
+Stromabschaltungen als Mittel der
+Repression.
+Minister für kommunale Verwaltung. Verantwortlich für kommunale Behörden und somit verantwortlich für die Unterdrückung der
+Zivilbevölkerung durch die kommunalen Behörden.
+Staatsminister und als solcher eng
+mit der Politik des Regimes
+verbunden.
+Staatsminister und als solcher eng
+mit der Politik des Regimes
+verbunden.
+Staatsminister und als solcher eng
+mit der Politik des Regimes
+verbunden.
+Staatsminister und als solcher eng
+mit der Politik des Regimes
+verbunden.
+Staatsminister und als solcher eng
+mit der Politik des Regimes
+verbunden.
+Geschäftspartner von Ihab Makhlouf und Nizar al-Assad; gemeinsam mit Rami Makhlouf. Miteigentümer des
+Devisenunternehmens Al-Diyar
+lil- Saraafa, das die Politik der
+syrischen Zentralbank unterstützt.
+
+946.231.172.7
+
+Massnahmen gegenüber Syrien
 
 B. Unternehmen und Organisationen
 Name
@@ -1837,8 +1982,6 @@ IRGC (alias QudsEinheit)
 
 11. Cham Investment
 Group
-
-22
 
 Adresse
 
@@ -1906,13 +2049,15 @@ Regime finanziert.
 Wirtschaftliche Einheit, die das
 Regime finanziert.
 
-946.231.172.7
+23
 
-Massnahmen gegenüber Syrien
+946.231.172.7
 
 Name
 
 12. Real Estate Bank
+
+Aussenhandel
 
 Adresse
 
@@ -1943,15 +2088,17 @@ Fax: +963 11 673274;
 E-Mail:
 info@chamholding.sy
 www.chamholding.sy
-15. El-Tel Co. (alias El- Anschrift: Dair Ali Jordan
+15. El-Tel Co. (alias El- Dair Ali Jordan Highway,
 Tel Middle East
-Highway, P.O. Box 13052,
+P.O. Box 13052,
 Company)
 Damaskus;
 Tel.: +963 11 2212345;
 Fax: +963 11 44694450;
 E-Mail:
-sales@eltelme.com Website: www.eltelme.com
+sales@eltelme.com;
+Website:
+www.eltelme.com
 16. Ramak ConstructiAnschrift: Daa’ra Highons Co.
 way, Damaskus;
 Tel.: +963 11 6858111;
@@ -1973,6 +2120,8 @@ Website:
 http://sites.google.com/
 site/sorohco
 
+24
+
 Gründe
 
 Im staatlichen Eigentum stehende
@@ -1987,21 +2136,18 @@ Makhlouf; grösste Holdinggesellschaft Syriens, zieht Nutzen aus
 dem Regime und unterstützt es.
 
 Herstellung und Lieferung von
-Telekommunikationsausrüstung für
-das Militär.
+Kommunikations- und Fernleitungsmasten und anderer Ausrüstung für das syrische Militär.
 
 Bau von Kasernen, Grenzposten
 und anderen Gebäuden für militärische Zwecke.
 Investitionen in örtliche Rüstungsprojekte, Herstellung von Waffenteilen und dazugehörigen Erzeugnissen; zu 100 % im Eigentum von
 Rami Makhlouf.
 
-23
-
 946.231.172.7
 
-Name
+Massnahmen gegenüber Syrien
 
-Aussenhandel
+Name
 
 Adresse
 
@@ -2024,8 +2170,6 @@ unterstützt.
 21.
 
 22.
-
-24
 
 Thawra Street,
 Ste Building 6. Etage,
@@ -2093,9 +2237,9 @@ die unmittelbar zur Überwachung
 von Demonstranten und Repression
 gegen Demonstranten dient.
 
-946.231.172.7
+25
 
-Massnahmen gegenüber Syrien
+946.231.172.7
 
 Name
 
@@ -2116,6 +2260,10 @@ Corporation (GPC)
 
 30. Al Furat Petroleum
 Company
+
+26
+
+Aussenhandel
 
 Adresse
 
@@ -2198,9 +2346,9 @@ Zu 50 % im Eigentum von GPC
 stehendes Joint Venture; unterstützt
 das Regime finanziell.
 
-25
-
 946.231.172.7
+
+Massnahmen gegenüber Syrien
 
 Name
 
@@ -2222,10 +2370,6 @@ Commercial Bank
 Company
 38. Dijla Petroleum
 Company
-
-26
-
-Aussenhandel
 
 Adresse
 
@@ -2306,6 +2450,55 @@ Joint Venture von GPC; leistet
 finanzielle Unterstützung für das
 Regime.
 
+27
+
+946.231.172.7
+
+Name
+
+39. Syrian Petroleum
+company
+
+Aussenhandel
+
+Adresse
+
+Anschrift: Dummar
+Province, Expansion
+Square, Island 19 – Building 32, P.O. BOX: 2849
+oder 3378;
+Tel.: +963 11 3137935
+oder 3137913;
+Fax: +963 11 3137979
+oder 3137977;
+E-Mail:
+spccom1@scs-net.org oder
+spccom2@scs-net.org
+Website: www.spc.com.sy
+oder www.spc-sy.com
+40. Mahrukat Company Hauptsitz: Al Adawi st.,
+(The Syrian ComPetroleum building,
+pany for the Storage Damaskus;
+and Distribution of Tel.: +963 11 44451348,
+Petroleum Products) 4451349;
+Fax: +963 11 4445796;
+E-Mail:
+mahrukat@net.sy;
+Website:
+www. mahrukat.gov.sy/indexeng.php
+
+28
+
+Gründe
+
+Staatliche Erdölgesellschaft.
+Unterstützt das syrische Regime
+finanziell.
+
+Staatliche Erdölgesellschaft.
+Unterstützt das syrische Regime
+finanziell.
+
 Massnahmen gegenüber Syrien
 
 946.231.172.7
@@ -2354,10 +2547,10 @@ Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech (z. B. Asphal
 Eingefügt durch Ziff. III der V vom 23. Sept. 2011 (AS 2011 4483). Fassung gemäss
 Ziff. I der V des EVD vom 7. Dez. 2011, in Kraft seit 9. Dez. 2011 (AS 2011 6269).
 
-27
+29
 
 946.231.172.7
 
-28
+30
 
 Aussenhandel

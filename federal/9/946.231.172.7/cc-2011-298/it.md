@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordinanza del 18 maggio 2011 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2012-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20120310/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20120310-it-pdf-a.pdf"
+version: "2012-04-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20120421/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20120421-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-del 18 maggio 2011 (Stato 10 marzo 2012)
+del 18 maggio 2011 (Stato 21 aprile 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -604,8 +604,8 @@ Capo della direzione della
 sicurezza politica; coinvolto nella
 repressione dei manifestanti.
 
-Nuovo testo giusta il n. I dell'O del DFE dell'8 mar. 2012, in vigore dal 10 mar. 2012
-(RU 2012 1209).
+Nuovo testo giusta il n. I dell’O del DFE dell’8 mar. 2012 (RU 2012 1209). Aggiornato
+dal n. I dell’O del DFE del 19 apr. 2012, in vigore dal 21 apr. 2012 (RU 2012 2339).
 
 9
 
@@ -692,17 +692,10 @@ Nato il 10.12.1938
 Muhammad Nasif
 Khayrbik
 
-19.
-
-Mohamed Hamcho (alias
-Mohamed Hamsho)
-
 Nato il 10.4.1937 (oppure
 il 20.5.1937) a Hama;
 passaporto diplomatico
 n. 0002250
-Nato il 20.5.1966;
-passaporto n. 002954347
 
 10
 
@@ -711,10 +704,13 @@ Funzione o motivi
 Capo della sicurezza politica a
 Banyas, coinvolto nella repressione
 dei manifestanti a Baida.
-Uomo d’affari siriano; associato a
-Mahir Al-Assad; cugino del presidente Bashar Al-Assad; finanzia il
-regime che permette la repressione
-dei manifestanti.
+Uomo d’affari siriano; cugino del
+presidente Bashar Al-Assad;
+controlla il fondo d’investimento
+Al Mahreq, come anche Bena
+Properties, Cham Holding, Syriatel,
+Souruh Company e a questo titolo
+finanzia e sostiene il regime.
 Capo dell’intelligence militare
 siriana (SMI); coinvolto nella
 repressione della popolazione
@@ -745,11 +741,6 @@ popolazione civile.
 Stretto consigliere del regime;
 coinvolto nella repressione della
 popolazione civile.
-Cognato di Mahir Al-Assad; uomo
-d’affari e agente locale di varie
-società straniere; finanzia il regime
-che permette la repressione dei
-manifestanti.
 
 946.231.172.7
 
@@ -764,6 +755,14 @@ di passaporto/carta d’identità)
 
 Funzione o motivi
 
+19.
+
+Mohamed
+Hamcho
+
+Nato il 20.5.1966;
+passaporto n. 002954347
+
 20.
 
 Iyad (alias Eyad)
@@ -773,6 +772,13 @@ Nato il 21.1.1973
 a Damasco;
 passaporto n. N001820740
 
+Uomo d’affari siriano e agente
+locale di varie società straniere;
+collaboratore di Maher al-Assad, di
+cui gestisce parte degli interessi
+finanziari ed economici; in quanto
+tale, fonte di finanziamenti per il
+regime.
 Fratello di Rami Makhlouf e agente
 del GID, coinvolto nella repressione della popolazione civile.
 
@@ -832,11 +838,10 @@ civile.
 Capo di Stato maggiore
 dell’esercito responsabile
 dell’impegno militare nella repressione di pacifici manifestanti.
-Vicepresidente di SyriaTel e
-curatore temporaneo della società
-statunitense di Rami Makhlouf;
-finanzia il regime, permettendo in
-tal modo la repressione dei manifestanti.
+Presidente di Syriatel, che versa il
+50% dei suoi utili al governo
+siriano attraverso il suo contratto di
+licenza a tale titolo.
 Capo della protezione presidenziale; coinvolto nella repressione
 dei manifestanti; cugino di primo
 grado del presidente Bashar
@@ -864,8 +869,6 @@ da parte del regime siriano.
 28.
 
 29.
-30.
-31.
 
 Commercio con l'estero
 
@@ -898,9 +901,15 @@ coinvolto nella fornitura di attrezzature e sostegno per aiutare la
 repressione delle proteste in Siria
 da parte del regime siriano.
 
+30.
+
 Ra’if Al-Quwatli
 (alias Ri’af
-Al-Quwatli)
+Al-Quwatli, alias
+Raeef Al-Kouatly)
+
+31.
+
 Mohammad
 Mufleh
 
@@ -943,8 +952,10 @@ Ali Al-Salim
 Socio d’affari di Mahir Al-Assad.
 Fonte di finanziamenti per il
 regime.
-Socio d’affari di Mahir Al-Assad.
-Fonte di finanziamenti per il
+Socio d’affari di Maher Al-Assad e
+responsabile della gestione di
+alcuni suoi interessi commerciali;
+fonte di finanziamenti per il
 regime.
 Capo dell’intelligence militare
 siriana della città di Hama,
@@ -1078,12 +1089,6 @@ nella provincia di Idlib.
 Nome (ed eventuali
 pseudonimi)
 
-Commercio con l'estero
-
-Informazioni sull’identità
-(data e luogo di nascita, numero
-di passaporto/carta d’identità)
-
 45.
 
 Husam Sukkar
@@ -1119,18 +1124,20 @@ Fares Chehabi
 
 Tarif Akhras
 
-Nato nel 1949 a Homs,
-Siria
-
-54.
-
-Issam Anbouba
-
-Nato nel 1949 a Lattakia
-
 14
 
+Commercio con l'estero
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
 Nato a Latakia
+
+Nato il 2 giugno 1951
+a Homs;
+Passaporto siriano
+n. 0000092405
 
 Funzione o motivi
 
@@ -1167,11 +1174,16 @@ il regime siriano.
 Presidente della camera di commercio e dell’industria di Aleppo.
 Sostiene economicamente il regime
 siriano.
-Fondatore del gruppo Akhras
-(materie prime, commercio, lavorazione e logistica), Homs. Sostiene economicamente il regime
-siriano.
-Presidente dell’Issam Anbouba Est.
-(industria agraria). Sostiene economicamente il regime siriano.
+Imprenditore di spicco che trae
+vantaggio dal regime e che lo
+sostiene. Fondatore del gruppo
+Akhras (materie prime, commercio,
+lavorazione e logistica) ed ex presidente della Camera di commercio
+di Homs. Stretti rapporti d’affari
+con la famiglia del presidente
+Al-Assad. Membro del Consiglio
+direttivo della Federazione delle
+camere di commercio siriane. Ha
 
 946.231.172.7
 
@@ -1184,7 +1196,11 @@ Informazioni sull’identità
 (data e luogo di nascita, numero
 di passaporto/carta d’identità)
 
-Funzione o motivi
+54.
+
+Issam Anbouba
+
+Nato nel 1952 a Homs
 
 55.
 
@@ -1225,10 +1241,19 @@ Aous (Aws) Aslan
 
 Ghassan Belal
 
-63.
+Nato nel 1958
 
-Abdullah Berri
+Funzione o motivi
 
+messo a disposizione edifici
+industriali e residenziali per campi
+di detenzione improvvisati e fornito
+sostegno logistico al regime (autobus e veicoli per il trasporto di carri
+armati).
+Presidente della Anbouba for
+Agricultural Industries Co.;
+fornisce sostegno finanziario al
+regime siriano.
 Ministro della giustizia. Associato
 al regime siriano; sostiene le
 politiche e le pratiche dell’arresto e
@@ -1267,14 +1292,6 @@ sicurezza. Responsabile della
 repressione violenta perpetrata
 contro la popolazione civile in tutto
 il territorio della Siria.
-Comanda le milizie della famiglia
-Berri. Responsabile delle milizie
-filogovernative coinvolte nella
-repressione violenta perpetrata
-contro la popolazione civile ad
-Aleppo.
-
-Nato nel 1958
 
 15
 
@@ -1282,6 +1299,10 @@ Nato nel 1958
 
 Nome (ed eventuali
 pseudonimi)
+
+63.
+
+Abdullah Berri
 
 64.
 
@@ -1325,6 +1346,12 @@ di passaporto/carta d’identità)
 
 Funzione o motivi
 
+Comanda le milizie della famiglia
+Berri. Responsabile delle milizie
+filogovernative coinvolte nella
+repressione violenta perpetrata
+contro la popolazione civile ad
+Aleppo.
 Membro del cyber esercito siriano.
 Coinvolto nella repressione violenta e nell’istigazione alla violenza
 contro la popolazione civile in tutto
@@ -1381,14 +1408,23 @@ Funzione o motivi
 
 Bassam Sabbagh
 
-Nato il 24.8.1959
-a Damasco.
+Nato il 24 agosto 1959 a
+Damasco;
 Indirizzo: Kasaa, via
 Anwar al Attar, stabile al
-Midani, Damasco. Passaporto siriano n. 004326765
-emesso il 2/11/2008,
-valido fino al novembre
-2014.
+Midani, Damasco;
+Passaporto siriano
+n. 004326765, emesso il
+2.11.2008, valido fino al
+novembre 2014.
+
+Consulente giuridico, finanziario e
+amministrativo degli affari di Rami
+Makhlouf e di Khaldoun Makhlouf.
+Socio di Bashar al-Assad nel
+finanziamento di un progetto
+immobiliare a Laodicea. Fornisce
+sostegno finanziario al regime.
 
 73.
 
@@ -1404,14 +1440,34 @@ Mohammad AlJleilati
 Dr. Mohammad
 Nidal Al-Shaar
 
-Dirige lo studio Sabbagh et Associés (Damasco), avvocato del foro
-di Parigi. Consulente giuridico,
-finanziario e amministrativo degli
-affari di Rami Makhlouf e di
-Khaldoun Makhlouf. Socio di
-Bashar Al-Assad nel finanziamento
-di un progetto immobiliare a
-Lattakia. Fornisce sostegno finanziario al regime.
+76.
+77.
+
+Fahid Al-Jassim
+
+78.
+
+Ibrahim Al-Hassan
+
+79.
+
+Khalil Zghraybih
+
+80.
+
+Ali Barakat
+
+81.
+
+Talal Makhluf
+
+82.
+
+Nazih Hassun
+
+Nato nel 1945 a Damasco
+Nato nel 1956 ad Aleppo
+
 Tenente generale. Vicecapo di
 Stato maggiore (logistica e approvvigionamenti). Responsabile
 dell’uso della violenza contro i
@@ -1446,34 +1502,6 @@ Brigadiere. Intelligence
 dell’aeronautica militare siriana.
 Esponente militare coinvolto nelle
 violenze a Homs.
-
-76.
-77.
-
-Fahid Al-Jassim
-
-78.
-
-Ibrahim Al-Hassan
-
-79.
-
-Khalil Zghraybih
-
-80.
-
-Ali Barakat
-
-81.
-
-Talal Makhluf
-
-82.
-
-Nazih Hassun
-
-Nato nel 1945 a Damasco
-Nato nel 1956 ad Aleppo
 
 17
 
@@ -1788,7 +1816,121 @@ Provvedimenti nei confronti della Siria
 Nome (ed eventuali
 pseudonimi)
 
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
+Funzione o motivi
+
 115. Dr. Fayssal Abbas
+
+§
+
+116. Anisa Al Assad
+(alias Anisah Al
+Assad)
+
+Nata nel 1934;
+Cognome da nubile:
+Makhlouf
+
+117. Bushra Al Assad
+(alias Bushra
+Shawkat)
+
+Nata il 24.10.1960
+
+Ministro dei trasporti. Sotto la sua
+responsabilità viene fornito appoggio logistico per la repressione.
+Madre del presidente Al-Assad.
+Date le strette relazioni personali e
+le intrinseche relazioni finanziarie
+con il presidente siriano Bashar Al
+Assad, trae vantaggio dal regime
+siriano ed è ad esso associata.
+Sorella di Bashar al Assad e moglie
+di Asif Shawkat, vice capo di stato
+maggiore per la sicurezza e il
+riconoscimento. Date le strette
+relazioni personali e le intrinseche
+relazioni finanziarie con il presidente siriano Bashar Al Assad e
+con altre figure centrali del regime
+siriano, trae vantaggio dal regime
+ed è ad esso associata.
+Moglie di Bashar Al Assad. Date le
+strette relazioni personali e le
+intrinseche relazioni finanziarie
+con il presidente siriano Bashar Al
+Assad, trae vantaggio dal regime
+siriano ed è ad esso associata.
+
+118. Asma Al Assad
+Nata l’11.08.1975 a
+(alias Asma Fawaz Londra, UK;
+Al Akhras)
+Numero di passaporto:
+707512830, scadenza:
+22.9.2020
+Cognome da nubile:
+Al Akhras
+119. Manal Al Assad
+Nato il 2.2.1970
+(alias Manal Al
+a Damasco;
+Ahmad)
+Numero di passaporto
+(siriano): 0000000914;
+Cognome da nubile:
+Al-Jada’an
+120. Imad Mohammad Nato il 1° agosto 1961
+Deeb Khamis
+vicino a Damasco
+121. Omar Ibrahim
+Ghalawanji
+
+Nato nel 1954 a Tartus
+
+122. Joseph Suwaid
+
+Nato nel 1958 a Damasco
+
+123. Ghiath Jeraatli
+
+Nato nel 1950 a Salamiya
+
+124. Hussein Mahmoud Nato nel 1957 a Hama
+Farzat
+
+Moglie di Maher Al Assad, in
+quanto tale trae vantaggio dal
+regime e vi è strettamente
+associata.
+Ministro dell’energia elettrica.
+Responsabile dell’utilizzo delle
+interruzioni della fornitura di elettricità come metodo di repressione.
+Ministro degli enti locali. Responsabile delle autorità amministrative
+locali, in quanto tale responsabile
+della repressione esercitata dalle
+autorità locali nei confronti della
+popolazione civile.
+Ministro di Stato, in quanto tale
+strettamente associato alla politica
+del regime.
+Ministro di Stato, in quanto tale
+strettamente associato alla politica
+del regime.
+Ministro di Stato, in quanto tale
+strettamente associato alla politica
+del regime.
+
+21
+
+946.231.172.7
+
+Nome (ed eventuali
+pseudonimi)
+
+Commercio con l'estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -1796,11 +1938,35 @@ di passaporto/carta d’identità)
 
 Funzione o motivi
 
-Nato nel 1955 nella
-provincia di Hama
+125. Yousef Suleiman
+Al-Ahmad
 
-Ministro dei trasporti. Sotto la sua
-responsabilità viene fornito appoggio logistico per la repressione.
+Nato nel 1956 a Hasaka
+
+126. Hassan al-Sari
+
+Nato il 1953 a Hama
+
+127. Mazen al-Tabba
+
+Nato l’1.1.1958
+a Damasco;
+Numero di passaporto
+(siriano): 004415063,
+scadenza: 6.5.2015
+
+Ministro di Stato, in quanto tale
+strettamente associato alla politica
+del regime.
+Ministro di Stato, in quanto tale
+strettamente associato alla politica
+del regime.
+Socio d’affari di Ihab Makhlouf e
+Nizar al-Assad; titolare, insieme a
+Rami Makhlouf, della società di
+cambio Al- Diyar lil-Saraafa, che
+sostiene la politica della Banca
+centrale siriana.
 
 B. Imprese e organizzazioni
 Nome
@@ -1841,18 +2007,10 @@ generali
 Direzione delle
 informazioni
 militari
-Direzione delle
-informazioni
-dell’aeronautica
-militare
-Forza Qods
-dell’IRGC (altrimenti detta: Forza
-Quds)
 
 7.
-8.
 
-9.
+22
 
 Indirizzo
 
@@ -1891,21 +2049,26 @@ di finanziamenti per il regime.
 Servizio dello Stato siriano direttamente coinvolto nella repressione.
 Servizio dello Stato siriano direttamente coinvolto nella repressione.
 Servizio dello Stato siriano direttamente coinvolto nella repressione.
-Servizio dello Stato siriano direttamente coinvolto nella repressione.
-La forza Qods (o Quds) è un
-braccio speciale del corpo delle
-guardie rivoluzionarie islamiche
-iraniane (IRGC). La forza Qods è
-coinvolta nell’approvvigionamento
-e nel sostegno del regime siriano
-per la repressione delle proteste in
-Siria.
-
-21
 
 946.231.172.7
 
+Provvedimenti nei confronti della Siria
+
 Nome
+
+8.
+
+9.
+
+Indirizzo
+
+Direzione delle
+informazioni
+dell’aeronautica
+militare
+Forza Qods
+dell’IRGC (altrimenti detta: Forza
+Quds)
 
 10. Mada Transport
 
@@ -1922,15 +2085,9 @@ Dounia TV)
 Middle East
 Company)
 
-16. Ramak Constructions Co.
-
-22
-
-Commercio con l'estero
-
-Indirizzo
-
 Motivi
+
+Servizio dello Stato siriano direttamente coinvolto nella repressione.
 
 Filiale della Holding
 Cham, Sehanya daraa
@@ -1971,11 +2128,15 @@ Fax: +963 11 44694450
 E-mail:
 sales@eltelme.com
 Sito: www.eltelme.com
-Indirizzo: Daa’ra
-Highway, Damasco, Siria;
-Tel.: +963 11 6858111;
-Cell.: +963 933 240231
 
+La forza Qods (o Quds) è un
+braccio speciale del corpo delle
+guardie rivoluzionarie islamiche
+iraniane (IRGC). La forza Qods è
+coinvolta nell’approvvigionamento
+e nel sostegno del regime siriano
+per la repressione delle proteste in
+Siria.
 Entità economica che finanzia il
 regime.
 Entità economica che finanzia il
@@ -1990,18 +2151,18 @@ Maggiore società holding siriana;
 controllata da Rami Makhlouf, trae
 vantaggio dal regime e lo sostiene.
 
-Produzione e fornitura di apparecchiature di telecomunicazione per
-l’esercito.
+Produzione e fornitura di torri di
+comunicazione e di trasmissione e
+di altre apparecchiature per
+l’esercito siriano.
 
-Costruzione di caserme, baraccamenti ai posti di frontiera e di altri
-edifici per le esigenze dell’esercito.
+23
 
 946.231.172.7
 
-Provvedimenti nei confronti della Siria
-
 Nome
 
+16. Ramak Constructions Co.
 17. Souruh Company
 (altrimenti detta
 Soroh Al Cham
@@ -2014,12 +2175,18 @@ of Syria
 
 20. Cham Press TV
 
-21. Al Watan
+24
+
+Commercio con l'estero
 
 Indirizzo
 
 Motivi
 
+Indirizzo: Daa’ra
+Highway, Damasco, Siria;
+Tel.: +963 11 6858111;
+Cell.: +963 933 240231
 Indirizzo: Adra Free Zone
 Area Damasco;
 Tel.: +963 11 5327266;
@@ -2065,11 +2232,9 @@ Fax: +963 11 2260806;
 E-mail:
 mail@champress.com;
 Sito: www.champress.net
-Al Watan Newspaper,
-Damasco, Duty Free Zone;
-Tel: +963 11 2137400;
-Fax: +963 11 2139928
 
+Costruzione di caserme, baraccamenti ai posti di frontiera e di altri
+edifici per le esigenze dell’esercito.
 Investimenti in progetti industriali,
 militari locali, fabbricazione di
 pezzi di armamenti e di prodotti
@@ -2089,19 +2254,34 @@ campagne di disinformazione e
 istigazione alla violenza contro i
 manifestanti.
 
-Quotidiano che partecipa a campagne di disinformazione e incitazione alla violenza contro i manifestanti.
-
-23
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome
 
-Commercio con l'estero
+21. Al Watan
+
+22.
+
+23.
+
+24.
+
+25.
+26.
+
+27.
+
+28.
 
 Indirizzo
 
-22. Centre d’études et
+Al Watan Newspaper,
+Damasco, Duty Free Zone;
+Tel: +963 11 2137400;
+Fax: +963 11 2139928
+Centre d’études et
 Barzeh Street, PO Box
 de recherches syrien 4470, Damasco
 (CERS) (alias
@@ -2113,28 +2293,28 @@ and Research
 Center; alias Centre
 de Recherche de
 Kaboun)
-23. Business Lab
+Business Lab
 Maysat Square, Al Rasafi
 Street, Bldg. 9, PO Box
 7155, Damasco;
 Tel: +963 11 2725499;
 Fax: +963 11 2725399
-24. Industrial Solutions Baghdad Street 5, PO Box
+Industrial Solutions Baghdad Street 5, PO Box
 6394, Damasco;
 Tel/fax:
 +963 11 4471080
 PO Box 35202, Industrial
-25. Mechanical ConZone, Al-Qadam Road,
+Mechanical ConZone, Al-Qadam Road,
 struction Factory
 (MCF)
 Damasco
-26. Syronics – Syrian
+Syronics – Syrian
 Kaboon Street, PO Box
 Arab Co. for Elec5966, Damasco;
 tronic Industries
 Tel: +963 11 5111352;
 Fax: +963 11 5110117
-27. Handasieh – OrgaPO Box 5966, Abou Bakr
+Handasieh – OrgaPO Box 5966, Abou Bakr
 nization for Engine- Al Seddeq Street, Damaering Industries
 sco;
 PO Box 2849 Al Moutanabi Street, Damasco;
@@ -2145,25 +2325,14 @@ Tel: +963 11 2121816,
 +963 11 2214650,
 +963 11 2212743,
 +963 11 5110117
-28. Syria Trading Oil
+Syria Trading Oil
 Prime Minister Building,
 Company (Sytrol)
 17 Street Nissan, Damasco
-29. General Petroleum
-Corporation (GPC)
-
-24
-
-New Sham-Building of
-Syrian Oil Company,
-PO Box 60694, Damasco
-Tel: +963 11 3141635;
-Fax: +963 11 3141634;
-E-mail:
-info@gpc-sy.com
 
 Motivi
 
+Quotidiano che partecipa a campagne di disinformazione e incitazione alla violenza contro i manifestanti.
 Sostiene l’esercito siriano
 nell’acquisizione di materiale per
 la sorveglianza e la repressione
@@ -2183,14 +2352,15 @@ CERS per l’acquisizione di materiale sensibile.
 Impresa statale responsabile della
 totalità delle esportazioni siriane di
 petrolio. Fornisce sostegno finanziario al regime.
-Società petrolifera statale. Fornisce
-sostegno finanziario al regime.
+
+25
 
 946.231.172.7
 
-Provvedimenti nei confronti della Siria
-
 Nome
+
+29. General Petroleum
+Corporation (GPC)
 
 30. Al Furat Petroleum
 Company
@@ -2204,13 +2374,21 @@ Bank
 
 34. Agricultural Cooperative Bank
 
-35. Syrian Lebanese
-Commercial Bank
+26
+
+Commercio con l'estero
 
 Indirizzo
 
 Motivi
 
+New Sham-Building of
+Syrian Oil Company,
+PO Box 60694, Damasco
+Tel: +963 11 3141635;
+Fax: +963 11 3141634;
+E-mail:
+info@gpc-sy.com
 Dummar - New Sham Western Dummer 1st.
 Island, Property 2299,
 AFPC Building,
@@ -2248,15 +2426,9 @@ Tel: +963 11 221 3462,
 Fax: +963 11 224 1261;
 Website:
 www.agrobank.org
-Syrian Lebanese Commercial Bank Building, 6th
-Floor, Makdessi Street,
-Hamra, P.O. Box 11-8701,
-Beirut, Libano;
-Tel: +961 1 741666;
-Fax: +961 1 738228,
-+961 1 753215,
-+961 1 736629;
-Website: www.slcb.com.lb
+
+Società petrolifera statale. Fornisce
+sostegno finanziario al regime.
 
 Joint venture detenuta per il 50 %
 dalla GPC. Fornisce sostegno
@@ -2278,15 +2450,14 @@ Banca di proprietà dello Stato.
 Partecipa al finanziamento del
 regime.
 
-Filiale della Commercial Bank of
-Syria. Partecipa al finanziamento
-del regime.
-
-25
-
 946.231.172.7
 
+Provvedimenti nei confronti della Siria
+
 Nome
+
+35. Syrian Lebanese
+Commercial Bank
 
 36. Deir ez-Zur Petroleum Company
 
@@ -2294,15 +2465,28 @@ Nome
 Company
 38. Dijla Petroleum
 Company
+39. Syrian Petroleum
+company
 
-26
-
-Commercio con l'estero
+40. Mahrukat Company
+(Società siriana per
+lo stoccaggio e la
+distribuzione dei
+prodotti petroliferi)
 
 Indirizzo
 
 Motivi
 
+Syrian Lebanese Commercial Bank Building, 6th
+Floor, Makdessi Street,
+Hamra, P.O. Box 11-8701,
+Beirut, Libano;
+Tel: +961 1 741666;
+Fax: +961 1 738228,
++961 1 753215,
++961 1 736629;
+Website: www.slcb.com.lb
 Dar Al Saadi Building 1st,
 5th, and 6th Floor Zillat
 Street, Mazza Area, P.O.
@@ -2317,6 +2501,31 @@ Tel: +963 116691100
 Building No. 653, 1st
 Floor, Daraa Highway,
 P.O. Box 81, Damasco
+Dummar Province, Expansion Square, Island 19,
+Building 32,
+P.O. BOX: 2849 o 3378
+Tel.: +963 11 3137935 o
+3137913;
+Fax: +963 11 3137979 o
+3137977;
+E-mail:
+spccom2@scs-net.org o
+spccom1@scs-net.org
+Sito: www.spc.com.sy o
+www.spc-sy.com
+Adawi st., Petroleum
+building, Damasco;
+Tel.: +963 11 44451348 o
+4451349;
+Fax: +963 11 4445796;
+E-mail: mahrukat@net.sy
+Sito:
+www.mahrukat.gov.sy/ind
+exeng.php
+
+Filiale della Commercial Bank of
+Syria. Partecipa al finanziamento
+del regime.
 
 Joint venture della GPC. Fornisce
 sostegno finanziario al regime.
@@ -2325,10 +2534,20 @@ Joint venture della GPC. Fornisce
 sostegno finanziario al regime.
 Joint venture della GPC. Fornisce
 sostegno finanziario al regime.
+Società petrolifera statale. Fornisce
+sostegno finanziario al regime
+siriano.
 
-Provvedimenti nei confronti della Siria
+Società petrolifera statale. Fornisce
+sostegno finanziario al regime
+siriano.
+
+27
 
 946.231.172.7
+
+Commercio con l'estero
+
 Allegato 318
 (art. 1a cpv. 1)
 
@@ -2370,13 +2589,7 @@ minerale (ad esempio: mastici bituminosi, «cut-backs»).
 
 18
 
-Introdotto dal n. III dell'O del 23 set. 2011 (RU 2011 4483). Nuovo testo giusta il n. I
-dell'O del DFE del 7 dic. 2011, in vigore dal 9 dic. 2011 (RU 2011 6269).
-
-27
-
-946.231.172.7
-
 28
 
-Commercio con l'estero
+Introdotto dal n. III dell'O del 23 set. 2011 (RU 2011 4483). Nuovo testo giusta il n. I
+dell'O del DFE del 7 dic. 2011, in vigore dal 9 dic. 2011 (RU 2011 6269).
