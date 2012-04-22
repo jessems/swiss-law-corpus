@@ -4,13 +4,14 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Convenzione internazionale del 26 ottobre 1961 sulla protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione"
 lang: "it"
-version: "2009-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20090402/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20090402-it-pdf-a.pdf"
+version: "2012-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20120423/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20120423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.231.171
 Testo ufficiale italiano1
+
+0.231.171
 
 Convenzione internazionale
 sulla protezione degli artisti interpreti
@@ -21,7 +22,7 @@ Appprovata dall’Assemblea federale il 4 giugno 19922
 Strumento di adesione depositato dalla Svizzera il 24 giugno 1993
 Entrata in vigore per la Svizzera il 24 settembre 1993
 
-(Stato 17 giugno 2009)
+(Stato 23 aprile 2012)
 
 Gli Stati contraenti,
 animati dal desiderio di proteggere i diritti degli artisti interpreti o esecutori, dei
@@ -620,7 +621,7 @@ opere letterarie ed artistiche.
 Protezione degli artisti interpreti o esecutori, dei produttori
 di fonogrammi e degli organismi di radiodiffusione
 
-Campo d'applicazione il 17 giugno 20099
+Campo d'applicazione il 23 aprile 20129
 Stati partecipanti
 
 Ratifica
@@ -653,7 +654,7 @@ Cipro
 Colombia
 Congo (Brazzaville)*
 Corea (Sud)*
-Costa Rica
+Costa Rica*
 Croazia*
 Danimarca*
 Dominica
@@ -665,7 +666,6 @@ Estonia*
 Figi*
 Filippine
 Finlandia*
-Francia*
 
 1° giugno
 22 gennaio
@@ -704,7 +704,6 @@ Francia*
 11 gennaio
 25 giugno
 21 luglio
-3 aprile
 
 9
 
@@ -747,7 +746,6 @@ Entrata in vigore
 1972 A
 1984 A
 1983
-1987
 
 1° settembre
 22 aprile
@@ -786,7 +784,6 @@ Entrata in vigore
 11 aprile
 25 settembre
 21 ottobre
-3 luglio
 
 2000
 2007
@@ -825,10 +822,10 @@ Entrata in vigore
 1972
 1984
 1983
-1987
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1993 2696, 1995 1396, 2004 2751, 2006 2025, 2009 2501 e 2012 2555.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 13
 
@@ -843,6 +840,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Francia*
 Georgia
 Germania*
 Giamaica
@@ -854,6 +852,7 @@ Irlanda*
 Islanda*
 Israele*
 Italia*
+Kazakistan
 Kirghizistan
 Lesotho*
 Lettonia*
@@ -885,9 +884,8 @@ Romania*
 Russia*
 Saint Lucia*
 Serbia
-Siria*
-Slovacchia*
 
+3 aprile
 14 maggio
 21 luglio
 27 ottobre
@@ -899,6 +897,7 @@ Slovacchia*
 15 marzo
 30 settembre
 8 gennaio
+30 marzo
 13 maggio
 26 ottobre
 20 maggio
@@ -930,13 +929,12 @@ Slovacchia*
 26 febbraio
 17 maggio
 10 marzo
-13 febbraio
-28 maggio
 
 14
 
 Entrata in vigore
 
+1987
 2004 A
 1966
 1993 A
@@ -948,6 +946,7 @@ Entrata in vigore
 1994
 2002
 1975
+2012 A
 2003 A
 1989 A
 1999 A
@@ -979,9 +978,8 @@ Entrata in vigore
 2003 A
 1996 A
 2003
-2006 A
-1993 S
 
+3 luglio
 14 agosto
 21 ottobre
 27 gennaio
@@ -993,6 +991,7 @@ Entrata in vigore
 15 giugno
 30 dicembre
 8 aprile
+30 giugno
 13 agosto
 26 gennaio
 20 agosto
@@ -1024,9 +1023,8 @@ Entrata in vigore
 26 maggio
 17 agosto
 10 giugno
-13 maggio
-1° gennaio
 
+1987
 2004
 1966
 1994
@@ -1038,6 +1036,7 @@ Entrata in vigore
 1994
 2002
 1975
+2012
 2003
 1990
 1999
@@ -1069,8 +1068,6 @@ Entrata in vigore
 2003
 1996
 2003
-2006
-1993
 
 0.231.171
 
@@ -1084,6 +1081,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Siria
+Slovacchia*
 Slovenia*
 Spagna*
 Svezia*
@@ -1097,6 +1096,8 @@ Uruguay
 Venezuela
 Vietnam*
 
+13 febbraio
+28 maggio
 9 luglio
 14 agosto
 13 luglio
@@ -1114,6 +1115,8 @@ Vietnam*
 
 Entrata in vigore
 
+2006 A
+1993 S
 1996 A
 1991
 1962
@@ -1127,6 +1130,8 @@ Entrata in vigore
 1995 A
 2006 A
 
+13 maggio
+1° gennaio
 9 ottobre
 14 novembre
 18 maggio
@@ -1140,6 +1145,8 @@ Entrata in vigore
 30 gennaio
 1° marzo
 
+2006
+1993
 1996
 1991
 1964
@@ -1154,7 +1161,7 @@ Entrata in vigore
 2007
 
 Riserve e dichiarazioni.
-Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
