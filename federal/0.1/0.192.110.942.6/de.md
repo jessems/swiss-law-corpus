@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006"
 title: "Protokoll vom 1. Dezember 1986 über die Vorrechte und Immunitäten der Europäischen Organisation für die Nutzung von meteorologischen Satelliten (EUMETSAT)"
 short: "EUMETSAT"
 lang: "de"
-version: "2008-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20081207/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20081207-de-pdf-a.pdf"
+version: "2012-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20120423/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20120423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Abgeschlossen in Darmstadt am 1. Dezember 1986
 Schweizerische Ratifikationsurkunde hinterlegt am 23. März 1992
 In Kraft getreten für die Schweiz am 22. April 1992
 
-(Stand am 7. Dezember 2008)
+(Stand am 23. April 2012)
 
 Die Vertragsstaaten
 des am 24. Mai 19832 in Genf zur Unterzeichnung aufgelegten und am 19. November 2000 in Kraft getretenen Übereinkommens zur Gründung einer europäischen
@@ -572,11 +572,11 @@ diese übermittelt allen Unterzeichnerstaaten und allen beitretenden Staaten beg
 
 10
 
-0.192.110.942.6
-
 Vorrechte und Immunitäten der EUMETSAT
 
-Geltungsbereich des Protokolls am 7. Dezember 200814
+0.192.110.942.6
+
+Geltungsbereich am 23. April 201214
 Vertragsstaaten
 
 Ratifikation
@@ -594,16 +594,20 @@ Frankreich
 Griechenland
 Irland
 Italien*
+Kroatien
+Lettland
 Luxemburg
 Niederlande
 Norwegen
 Österreich
 Portugal*
+Rumänien
 Schweden
 Schweiz*
 Slowakei
 Slowenien
 Spanien*
+Tschechische Republik
 Türkei*
 Ungarn
 Vereinigtes Königreicha
@@ -621,6 +625,9 @@ Vereinigtes Königreicha
 1993
 30. März
 1993
+8. Dezember 2006 B
+26. Mai
+2009 B
 9. Juli
 2002 B
 6. Dezember 1988 U
@@ -628,6 +635,7 @@ Vereinigtes Königreicha
 29. Dezember 1993 B
 7. Februar
 1996 B
+29. November 2010 B
 1. September 1987
 23. März
 1992
@@ -636,6 +644,8 @@ Vereinigtes Königreicha
 19. Februar
 2008 B
 27. November 1991
+12. Mai
+2010 B
 3. Juli
 2000
 7. November 2008 B
@@ -655,6 +665,10 @@ Vereinigtes Königreicha
 17. September 1993
 29. April
 1993
+7. Januar
+2007
+25. Juni
+2009
 8. August
 2002
 5. Januar
@@ -665,6 +679,7 @@ Vereinigtes Königreicha
 1994
 8 März
 1996
+29. Dezember 2010
 5. Januar
 1989
 22. April
@@ -674,6 +689,8 @@ Vereinigtes Königreicha
 20. März
 2008
 27. Dezember 1991
+11. Juni
+2010
 2. August
 2000
 7. Dezember 2008
@@ -684,11 +701,23 @@ Vereinigtes Königreicha
 
 a
 
+14
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen Texte können beim Eidgenössischen Departement
 für auswärtige Angelegenheiten, Direktion für Völkerrecht, 3003 Bern, bezogen werden.
 Gilt nur für das Vereinigte Königreich von Grossbritannien und Nordirland.
+
+AS 1992 1006, 1994 1090, 2005 109, 2008 589 und 2012 2551.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
+
+11
+
+0.192.110.942.6
+
+Internationale Organisation
 
 Vorbehalte und Erklärungen
 Schweiz
@@ -696,15 +725,4 @@ Die Schweiz betrachtet als feststellbare Warenumsatzsteuer im Sinne von Artikel 
 des Protokolls die Steuer, die auf der Lieferung von Waren im Werte von mehr als
 500 Schweizerfranken an die EUMETSAT erhoben wird.
 
-14
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
-
-11
-
-0.192.110.942.6
-
 12
-
-Internationale Organisation

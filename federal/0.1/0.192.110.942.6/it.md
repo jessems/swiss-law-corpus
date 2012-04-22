@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006"
 title: "Protocollo del 1<sup>o</sup> dicembre 1986 relativo ai privilegi e alle immunità dell'Organizzazione europea per l'esercizio di satelliti meteorologici (EUMETSAT)"
 short: "EUMETSAT"
 lang: "it"
-version: "2008-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20081207/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20081207-it-pdf-a.pdf"
+version: "2012-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20120423/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20120423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Concluso a Darmstadt il 1° dicembre 1986
 Istrumento di ratificazione depositato dalla Svizzera il 23 marzo 1992
 Entrato in vigore per la Svizzera il 22 aprile 1992
 
-(Stato 7 dicembre 2008)
+(Stato 23 aprile 2012)
 
 Gli Stati parte alla Convenzione
 relativa alla creazione di un’organizzazione europea per l’esercizio di satelliti meteorologici (Eumetsat), aperto alla firma a Ginevra il 24 maggio 19832, nella versione
@@ -64,7 +64,7 @@ della presente Raccolta.
 2
 RS 0.425.43
 3
-Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
+Nuovo testo giusta la Dec. del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
 
 1
 
@@ -137,8 +137,8 @@ f)
 
 in caso di un’eventuale attività commerciale da parte dell’Eumetsat.
 
-Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
-Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
+Nuovo testo giusta la Dec. del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
+Nuovo testo giusta la Dec. del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
 
 Privilegi e immunità dell’EUMETSAT
 
@@ -342,8 +342,8 @@ d)
 di un trattamento di controllo doganale dei bagagli personali analogo a quello
 concesso agli agenti diplomatici.
 
-Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
-Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
+Nuovo testo giusta la Dec. del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
+Nuovo testo giusta la Dec. del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
 
 5
 
@@ -414,8 +414,8 @@ all’anno, i nomi e la cittadinanza dei membri del personale e degli esperti.
 
 6
 
-Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
-Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
+Nuovo testo giusta la Dec. del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
+Nuovo testo giusta la Dec. del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
 
 Privilegi e immunità dell’EUMETSAT
 
@@ -473,7 +473,7 @@ all’articolo 15 della Convenzione, qualsiasi controversia:10
 
 10
 
-Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
+Nuovo testo giusta la Dec. del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
 
 7
 
@@ -500,10 +500,11 @@ Art. 2311
 Composizione delle controversie relative all’interpretazione
 o all’applicazione del presente Protocollo
 
-Qualsiasi controversia tra uno Stato membro e l’Eumetsat o tra due o più Stati membri, relativa all’interpretazione o all’applicazione del presente Protocollo, che non sia
-stata risolta mediante negoziati o con la mediazione del Consiglio, verrà sottoposta, a
-richiesta di una delle Parti, ad arbitrato secondo la procedura prevista nell’articolo 15
-della Convenzione.
+Qualsiasi controversia tra uno Stato membro e l’Eumetsat o tra due o più Stati
+membri, relativa all’interpretazione o all’applicazione del presente Protocollo, che
+non sia stata risolta mediante negoziati o con la mediazione del Consiglio, verrà
+sottoposta, a richiesta di una delle Parti, ad arbitrato secondo la procedura prevista
+nell’articolo 15 della Convenzione.
 Art. 24
 
 Entrata in vigore
@@ -545,17 +546,17 @@ adesione, trenta giorni dopo la data della firma o del deposito di detti strumen
 
 8
 
-Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
+Nuovo testo giusta la Dec. del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
 RS 0.120
-Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
+Nuovo testo giusta la Dec. del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
 
 Privilegi e immunità dell’EUMETSAT
 
 0.192.110.942.6
 
 (5) Il presente Protocollo rimane in vigore contemporaneamente alla Convenzione.
-(6) Qualsiasi denuncia della Convenzione da parte di uno Stato membro, conformemente all’articolo 19 della Convenzione, comporta automaticamente la denuncia, da
-parte di questo Stato, del presente Protocollo.14
+(6) Qualsiasi denuncia della Convenzione da parte di uno Stato membro, conformemente all’articolo 19 della Convenzione, comporta automaticamente la denuncia,
+da parte di questo Stato, del presente Protocollo.14
 In fede di che i sottoscritti plenipotenziari, debitamente autorizzati a tal fine, hanno
 firmato il presente Protocollo.
 Fatto a Darmstadt il I’ dicembre 1986 nelle lingue inglese e francese, i due testi facenti
@@ -566,7 +567,7 @@ a tutti gli Stati firmatari o aderenti.
 
 14
 
-Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
+Nuovo testo giusta la Dec. del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 107).
 
 9
 
@@ -574,7 +575,7 @@ Nuovo testo giusta la D del 26 giu. 2001, in vigore dal 1° gen. 2004 (RU 2005 1
 
 Organizzazioni internazionali
 
-Campo d’applicazione il 7 dicembre 200815
+Campo d’applicazione il 23 aprile 201215
 Stati partecipanti
 
 Ratifica
@@ -584,6 +585,8 @@ di ratificazione (F)
 
 Austria
 Belgio
+Ceca, Repubblica
+Croazia
 Danimarca
 Finlandia
 Francia
@@ -591,11 +594,13 @@ Germania*
 Grecia
 Irlanda
 Italia*
+Lettonia
 Lussemburgo
 Norvegia
 Paesi Bassi
 Portogallo*
-Regno Unito* a
+Regno Unitoa
+Romania
 Slovacchia
 Slovenia
 Spagna*
@@ -606,6 +611,8 @@ Ungheria
 
 29 dicembre
 21 gennaio
+12 maggio
+8 dicembre
 14 marzo
 6 ottobre
 27 novembre
@@ -613,11 +620,13 @@ Ungheria
 17 settembre
 18 agosto
 30 marzo
+26 maggio
 9 luglio
 1° dicembre
 6 dicembre
 7 febbraio
 17 ottobre
+29 novembre
 24 gennaio
 19 febbraio
 27 novembre
@@ -630,10 +639,16 @@ Ungheria
 
 a
 
+15
+
+10
+
 Entrata in vigore
 
 1993 A
 1992
+2010 A
+2006 A
 1988 F
 1988
 1989
@@ -641,11 +656,13 @@ Entrata in vigore
 2002 A
 1993
 1993
+2009 A
 2002 A
 1986 F
 1988 F
 1996 A
 1988
+2010 A
 2006 A
 2008 A
 1991
@@ -656,6 +673,8 @@ Entrata in vigore
 
 28 gennaio
 20 febbraio
+11 giugno
+7 gennaio
 5 gennaio
 5 gennaio
 27 dicembre
@@ -663,11 +682,13 @@ Entrata in vigore
 17 ottobre
 17 settembre
 29 aprile
+25 giugno
 8 agosto
 5 gennaio
 5 gennaio
 8 marzo
 5 gennaio
+29 dicembre
 23 febbraio
 20 marzo
 27 dicembre
@@ -678,6 +699,8 @@ Entrata in vigore
 
 1994
 1992
+2010
+2007
 1989
 1989
 1989
@@ -685,11 +708,13 @@ Entrata in vigore
 2002
 1993
 1993
+2009
 2002
 1989
 1989
 1996
 1989
+2010
 2006
 2008
 1991
@@ -704,14 +729,23 @@ RU. Possono essere consultate presso la Sezione trattati internazionali, Direzio
 internazionale pubblico, Dipartimento federale degli affari esteri, 3003 Berna.
 Applicabile solamente al Regno Unito di Gran Bretagna ed all’Irlanda del nord.
 
+RU 1992 1006, 1994 1090, 2005 109, 2008 589 e 2012 2551.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
+
+Privilegi e immunità dell’EUMETSAT
+
+0.192.110.942.6
+
 Riserve e dichiarazioni
 Svizzera
 La Svizzera ritiene che l’imposta sulla cifra d’affari identificabile, ai sensi dell’articolo 5, concerne la fornitura di merci ad Eumetsat, di un valore superiore a
 500 franchi svizzeri.
 
-15
+11
 
-10
+0.192.110.942.6
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+12
+
+Organizzazioni internazionali
