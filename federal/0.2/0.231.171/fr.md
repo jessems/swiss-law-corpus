@@ -4,8 +4,8 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Convention internationale du 26 octobre 1961 sur la protection des artistes interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion"
 lang: "fr"
-version: "2009-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20090402/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20090402-fr-pdf-a.pdf"
+version: "2012-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20120423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20120423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvée par l’Assemblée fédérale le 4 juin 19921
 Instrument d’adhésion déposé par la Suisse le 24 juin 1993
 Entrée en vigueur pour la Suisse le 24 septembre 1993
 
-(Etat le 17
+(Etat le 23
 
-juin 2009)
+avril 2012)
 
 Les Etats contractants,
 animés du désir de protéger les droits des artistes interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion,
@@ -604,7 +604,7 @@ de phonogrammes et des organismes de radiodiffusion
 
 0.231.171
 
-Champ d’application le 17 juin 20098
+Champ d’application le 23 avril 20128
 Etats parties
 
 Ratification
@@ -637,7 +637,7 @@ Chypre
 Colombie
 Congo (Brazzaville)*
 Corée (Sud)*
-Costa Rica
+Costa Rica*
 Croatie*
 Danemark*
 Dominique
@@ -648,8 +648,6 @@ Espagne*
 Estonie*
 Fidji*
 Finlande*
-France*
-Géorgie
 
 1er juin
 22 janvier
@@ -687,8 +685,6 @@ Géorgie
 28 janvier
 11 janvier
 21 juillet
-3 avril
-14 mai
 
 8
 
@@ -730,8 +726,6 @@ Entrée en vigueur
 2000 A
 1972 A
 1983
-1987
-2004 A
 
 1er septembre
 22 avril
@@ -769,8 +763,6 @@ Entrée en vigueur
 28 avril
 11 avril
 21 octobre
-3 juillet
-14 août
 
 2000
 2007
@@ -808,11 +800,10 @@ Entrée en vigueur
 2000
 1972
 1983
-1987
-2004
 
+RO 1993 2696, 1995 1396, 2004 2751, 2006 2025, 2009 2501 et 2012 2555.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 13
 
@@ -827,6 +818,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+France*
+Géorgie
 Grèce
 Guatemala
 Honduras
@@ -837,6 +830,7 @@ Israël*
 Italie*
 Jamaïque
 Japon*
+Kazakhstan
 Kirghizistan
 Lesotho*
 Lettonie*
@@ -868,10 +862,9 @@ Royaume-Uni*
 Bermudes*
 Gibraltar*
 Ile de Man
-Russie*
-Sainte-Lucie*
-Serbie
 
+3 avril
+14 mai
 6 octobre
 14 octobre
 16 novembre
@@ -882,6 +875,7 @@ Serbie
 8 janvier
 27 octobre
 26 juillet
+30 mars
 13 mai
 26 octobre
 20 mai
@@ -910,6 +904,8 @@ Serbie
 30 septembre
 22 juillet
 
+1987
+2004 A
 1992 A
 1976 A
 1989 A
@@ -920,6 +916,7 @@ Serbie
 1975
 1993 A
 1989 A
+2012 A
 2003 A
 1989 A
 1999 A
@@ -948,6 +945,8 @@ Serbie
 1993 S
 1998 A
 
+3 juillet
+14 août
 6 janvier
 14 janvier
 16 février
@@ -958,6 +957,7 @@ Serbie
 8 avril
 27 janvier
 26 octobre
+30 juin
 13 août
 26 janvier
 20 août
@@ -986,6 +986,8 @@ Serbie
 1er janvier
 22 octobre
 
+1987
+2004
 1993
 1977
 1990
@@ -996,6 +998,7 @@ Serbie
 1975
 1994
 1989
+2012
 2003
 1990
 1999
@@ -1027,30 +1030,18 @@ Serbie
 10 mars
 20 décembre
 28 avril
-26 février
-17 mai
-10 mars
 
 1970
 1966
 1999
-2003 A
-1996 A
-2003
 
 10 juin
 20 mars
 28 juillet
-26 mai
-17 août
-10 juin
 
 1970
 1967
 1999
-2003
-1996
-2003
 
 14
 
@@ -1066,6 +1057,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Russie*
+Sainte-Lucie*
+Serbie
 Slovaquie*
 Slovénie*
 Suède*
@@ -1079,6 +1073,9 @@ Uruguay
 Venezuela
 Vietnam*
 
+26 février
+17 mai
+10 mars
 28 mai
 9 juillet
 13 juillet
@@ -1098,6 +1095,9 @@ Vietnam*
 
 Entrée en vigueur
 
+2003 A
+1996 A
+2003
 1993 S
 1996 A
 1962
@@ -1111,6 +1111,9 @@ Entrée en vigueur
 1995 A
 2006 A
 
+26 mai
+17 août
+10 juin
 1er janvier
 9 octobre
 18 mai
@@ -1124,6 +1127,9 @@ Entrée en vigueur
 30 janvier
 1er mars
 
+2003
+1996
+2003
 1993
 1996
 1964
@@ -1143,6 +1149,12 @@ RO. Les textes en français et en anglais pourront être consultés à l’adres
 des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
 
+15
+
+0.231.171
+
+Droit d’auteur
+
 Réserves et déclarations
 Suisse
 ad art. 5
@@ -1157,10 +1169,4 @@ l’étendue et la durée de la protection prévue à l’art. 12, à celles de 
 ce dernier Etat accorde aux phonogrammes fixés pour la première fois par un ressortissant suisse, conformément aux dispositions du point iv) de l’al. a) du par. 1 de
 l’art. 16 de la convention.
 
-15
-
-0.231.171
-
 16
-
-Droit d’auteur
