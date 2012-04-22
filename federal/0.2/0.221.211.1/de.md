@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Übereinkommen der Vereinten Nationen vom 11. April 1980 über Verträge über den internationalen Warenkauf"
 lang: "de"
-version: "2009-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20090304/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20090304-de-pdf-a.pdf"
+version: "2012-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20120423/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20120423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 6. Oktober 19892
 Schweizerische Beitrittsurkunde hinterlegt am 21. Februar 1990
 In Kraft getreten für die Schweiz am 1. März 1991
 
-(Stand am 4. März 2009)
+(Stand am 23. April 2012)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Hinblick auf die allgemeinen Ziele der Entschliessungen, die von der Sechsten
@@ -1437,16 +1437,18 @@ befugten Bevollmächtigten dieses Übereinkommen unterschrieben.
 
 Obligationenrecht
 
-Geltungsbereich am 4. März 20093
+Geltungsbereich am 23. April 20123
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Ägypten
 6. Dezember 1982 B
+Albanien
+13. Mai
+2009 B
 Argentinien*
 19. Juli
 1983 B
@@ -1457,7 +1459,8 @@ Australien*
 1988 B
 Australische Aussenbesitzungen
 mit Ausnahme der Weihnachtsinsel, der Kokos-Inseln
-(Keeling) und der Ashmoreund Cartier-Inseln
+(Keeling) und der Ashmore- und
+Cartier-Inseln
 17. März
 1988
 Bundesstaaten Australiens und
@@ -1471,6 +1474,9 @@ Belarus*
 Belgien
 31. Oktober
 1996 B
+Benin
+29. Juli
+2011 B
 Bosnien und Herzegowina
 12. Januar
 1994 N
@@ -1489,6 +1495,9 @@ Dänemark*
 1989
 Deutschland*
 21. Dezember 1989
+Dominikanische Republik
+7. Juni
+2010 B
 Ecuador
 27. Januar
 1992 B
@@ -1526,13 +1535,6 @@ Israel
 2002 B
 Italien
 11. Dezember 1986
-Japan
-1. Juli
-2008 B
-Kanada*
-23. April
-1991 B
-
 3
 
 30
@@ -1540,11 +1542,13 @@ Kanada*
 Inkrafttreten
 
 1. Januar
+1. Juni
 1. Januar
 1. Januar
 1. April
 
 1988
+2010
 1988
 2010
 1989
@@ -1557,6 +1561,8 @@ Inkrafttreten
 1989
 1. November 1990
 1. November 1997
+1. August
+2012
 6. März
 1992
 1. August
@@ -1571,6 +1577,8 @@ Inkrafttreten
 1990
 1. Januar
 1991
+1. Juli
+2011
 1. Februar
 1993
 1. Dezember 2007
@@ -1596,13 +1604,10 @@ Inkrafttreten
 2003
 1. Januar
 1988
-1. August
-2009
-1. Mai
-1992
 
+AS 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659 und 2012 2553.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.221.211.1
 
@@ -1612,11 +1617,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Japan
+Kanada*
 Kirgisistan
 Kolumbien
 Korea (Süd-)
@@ -1645,7 +1651,7 @@ Polen
 Rumänien
 Russland*
 Sambia
-St. Vincent und die Grenadinen*
+San Marino
 Schweden*
 Schweiz
 Serbien
@@ -1653,13 +1659,17 @@ Singapur*
 Slowakei*
 Slowenien
 Spanien
+St. Vincent und die Grenadinen*
 Syrien
 Tschechische Republik*
+Türkei
 Uganda
 Ukraine*
-Ungarn*
-Uruguay
 
+1. Juli
+2008 B
+23. April
+1991 B
 11. Mai
 1999 B
 10. Juli
@@ -1706,7 +1716,8 @@ Uruguay
 1990 B
 6. Juni
 1986 B
-12. September 2000 B
+22. Februar
+2012 B
 15. Dezember 1987
 21. Februar
 1990 B
@@ -1720,18 +1731,21 @@ Uruguay
 1994 N
 24. Juli
 1990 B
+12. September 2000 B
 19. Oktober
 1982 B
 30. September 1993 N
+7. Juli
+2010 B
 12. Februar
 1992 B
 3. Januar
 1990 B
-16. Juni
-1983
-25. Januar
-1999 B
 
+1. August
+2009
+1. Mai
+1992
 1. Juni
 2000
 1. August
@@ -1782,8 +1796,8 @@ Uruguay
 1. September 1991
 1. Januar
 1988
-1. Oktober
-2001
+1. März
+2013
 1. Januar
 1989
 1. März
@@ -1798,19 +1812,18 @@ Uruguay
 1991
 1. August
 1991
+1. Oktober
+2001
 1. Januar
 1988
 1. Januar
 1993
+1. August
+2011
 1. März
 1993
 1. Februar
 1991
-1. Januar
-1988
-1. Februar
-2000
-
 31
 
 0.221.211.1
@@ -1821,20 +1834,29 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Ungarn*
+Uruguay
 Usbekistan
 Vereinigte Staaten*
 Zypern
 
+16. Juni
+1983
+25. Januar
+1999 B
 27. November 1996 B
 11. Dezember 1986
 7. März
 2005 B
 
+1. Januar
+1988
+1. Februar
+2000
 1. Dezember 1997
 1. Januar
 1988
@@ -1846,6 +1868,6 @@ Zypern
 32
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die
-französischen und englischen Texte können auf der Internet-Seite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
