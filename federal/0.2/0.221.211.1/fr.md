@@ -4,14 +4,13 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convention des Nations Unies du 11 avril 1980 sur les contrats de vente internationale de marchandises"
 lang: "fr"
-version: "2009-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20090304/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20090304-fr-pdf-a.pdf"
+version: "2012-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20120423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20120423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.221.211.1
+Texte original
 
 Convention des Nations Unies
 sur les contrats de vente internationale
@@ -21,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 6 octobre 19891
 Instrument d’adhésion déposé par la suisse le 21 février 1990
 Entrée en vigueur pour la Suisse le 1er mars 1991
 
-(Etat le 4 mars 2009)
+(Etat le 23 avril 2012)
 
 Les Etats parties à la présente Convention
 ayant présent à l’esprit les objectifs généraux inscrits dans les résolutions relatives à
@@ -127,7 +126,7 @@ ou lésions corporelles causés à quiconque par les marchandises.
 
 2
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -217,7 +216,7 @@ clairement indiqué le contraire.
 
 4
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -316,7 +315,7 @@ Art. 23
 Le contrat est conclu au moment où l’acceptation d’une offre prend effet conformément aux dispositions de la présente Convention.
 6
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -397,7 +396,7 @@ l’acheteur avis de l’expédition en désignant spécifiquement les marchandi
 
 8
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -502,7 +501,7 @@ marchandises à leur nouvelle destination.
 
 10
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -608,7 +607,7 @@ demandée au moment de la dénonciation du défaut de conformité faite conform�
 
 12
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -712,7 +711,7 @@ accepte d’en prendre livraison en tout ou en partie, il doit la payer au tarif
 
 14
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -811,7 +810,7 @@ lorsque le vendeur se prévaut d’un des moyens dont il dispose en cas de contr
 
 16
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -917,7 +916,7 @@ lorsqu’il retire les marchandises ou, s’il ne le fait pas en temps voulu, à
 moment où les marchandises sont mises à sa disposition et où il commet une contravention au contrat en n’en prenant pas livraison.
 18
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -1017,7 +1016,7 @@ qui demande des dommages-intérêts peut, si elle n’a pas procédé à un acha
 entre le prix fixé dans le contrat et le prix courant au moment de la résolution ainsi
 20
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -1114,7 +1113,7 @@ b)
 si les marchandises ont péri ou sont détériorées, en totalité ou en partie, en
 conséquence de l’examen prescrit à l’art. 38; ou
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 c)
 
@@ -1203,7 +1202,7 @@ Etats parties à cet accord.
 
 24
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -1298,7 +1297,7 @@ mois suivant l’expiration d’un délai de six mois à compter de la date de l
 
 26
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 0.221.211.1
 
@@ -1392,9 +1391,9 @@ En foi de quoi, les plénipotentiaires soussignés, dûment autorisés par leurs
 
 0.221.211.1
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
-Champ d’application le 4 mars 20092
+Champ d’application le 23 avril 20122
 Etats parties
 
 Ratification
@@ -1402,107 +1401,109 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Albanie
 Allemagne*
-21 décembre
 Argentine*
-19 juillet
 Arménie*
-2 décembre
 Australie*
-17 mars
 Etats australiens et
 Territoires continentaux
 australiens
-17 mars
 Territoires australiens
 extérieurs, à l’exception de
-l’Ile Christmas, des Iles Cocos
-(Keeling) et des Iles Ashmore
-et Cartier
-17 mars
+l’Ile Christmas, des Iles
+Cocos (Keeling) et des Iles
+Ashmore et Cartier
 Autriche
-29 décembre
 Bélarus*
-9 octobre
 Belgique
-31 octobre
+Bénin
 Bosnie et Herzégovine
-12 janvier
 Bulgarie
-9 juillet
 Burundi
-4 septembre
 Canada*
-23 avril
 Chili*
-7 février
 Chine*
-11 décembre
 Chypre
-7 mars
 Colombie
-10 juillet
 Corée (Sud)
-17 février
 Croatie
-8 juin
 Cuba
-2 novembre
 Danemark*
-14 février
 Egypte
-6 décembre
 El Salvador
-27 novembre
 Equateur
-27 janvier
 Espagne
-24 juillet
 Estonie*
-20 septembre
 Etats-Unis*
-11 décembre
 Finlande*
-15 décembre
 France
-6 août
 Gabon
-15 décembre
-Géorgie
-16 août
-Grèce
-12 janvier
-Guinée
-23 janvier
-2
 
-Entrée en vigueur
+13 mai
+21 décembre
+19 juillet
+2 décembre
+17 mars
 
+2009 A
 1989
 1983 A
 2008 A
 1988 A
 
+1er juin
 1er janvier
 1er janvier
 1er janvier
 1er avril
 
+2010
 1991
 1988
 2010
 1989
 
+17 mars
+
 1988
 
 1er avril
 
 1989
 
+17 mars
+29 décembre
+9 octobre
+31 octobre
+29 juillet
+12 janvier
+9 juillet
+4 septembre
+23 avril
+7 février
+11 décembre
+7 mars
+10 juillet
+17 février
+8 juin
+2 novembre
+14 février
+6 décembre
+27 novembre
+27 janvier
+24 juillet
+20 septembre
+11 décembre
+15 décembre
+6 août
+15 décembre
+
 1988
 1987
 1989 A
 1996 A
+2011 A
 1994 S
 1990 A
 1998 A
@@ -1524,14 +1525,12 @@ Entrée en vigueur
 1987
 1982
 2004 A
-1994 A
-1998 A
-1991 A
 
 1er avril
 1er janvier
 1er novembre
 1er novembre
+1er août
 6 mars
 1er août
 1er octobre
@@ -1553,14 +1552,12 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er janvier
-1er septembre
-1er février
-1er février
 
 1989
 1989
 1990
 1997
+2012
 1992
 1991
 1999
@@ -1582,12 +1579,14 @@ Entrée en vigueur
 1989
 1988
 2006
-1995
-1999
-1992
 
+2
+
+Entrée en vigueur
+
+RO 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659 et 2012 2553.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 29
 
@@ -1602,6 +1601,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Géorgie
+Grèce
+Guinée
 Honduras
 Hongrie*
 Iraq
@@ -1631,9 +1633,11 @@ Pays-Bas
 Aruba
 Pérou
 Pologne
+République dominicaine
 République tchèque*
 Roumanie
 Russie*
+Saint-Marin
 Saint-Vincent-et-les Grenadines*
 Serbie
 Singapour*
@@ -1641,8 +1645,10 @@ Slovaquie*
 Slovénie
 Suède*
 Suisse
-Syrie
 
+16 août
+12 janvier
+23 janvier
 10 octobre
 16 juin
 5 mars
@@ -1672,9 +1678,11 @@ Syrie
 13 décembre
 25 mars
 19 mai
+7 juin
 30 septembre
 22 mai
 16 août
+22 février
 12 septembre
 12 mars
 16 février
@@ -1682,12 +1690,14 @@ Syrie
 7 janvier
 15 décembre
 21 février
-19 octobre
 
 30
 
 Entrée en vigueur
 
+1994 A
+1998 A
+1991 A
 2002 A
 1983
 1990 A
@@ -1717,9 +1727,11 @@ Entrée en vigueur
 1990
 1999 A
 1995
+2010 A
 1993 S
 1991 A
 1990 A
+2012 A
 2000 A
 2001 S
 1995
@@ -1727,8 +1739,10 @@ Entrée en vigueur
 1994 S
 1987
 1990 A
-1982 A
 
+1er septembre
+1er février
+1er février
 1er novembre
 1er janvier
 1er avril
@@ -1758,9 +1772,11 @@ Entrée en vigueur
 1er janvier
 1er avril
 1er juin
+1er juillet
 1er janvier
 1er juin
 1er septembre
+1er mars
 1er octobre
 27 avril
 1er mars
@@ -1768,8 +1784,10 @@ Entrée en vigueur
 25 juin
 1er janvier
 1er mars
-1er janvier
 
+1995
+1999
+1992
 2003
 1988
 1991
@@ -1799,9 +1817,11 @@ Entrée en vigueur
 1992
 2000
 1996
+2011
 1993
 1992
 1991
+2013
 2001
 1992
 1996
@@ -1809,9 +1829,8 @@ Entrée en vigueur
 1991
 1989
 1991
-1988
 
-Vente internationale de marchandises – Conv. des Nations Unies
+Vente internationale de marchandises. Conv. des Nations Unies
 
 Etats parties
 
@@ -1820,10 +1839,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Syrie
+Turquie
 Ukraine*
 Uruguay
 Zambie
 
+19 octobre
+7 juillet
 3 janvier
 25 janvier
 6 juin
@@ -1834,14 +1857,20 @@ Zambie
 
 Entrée en vigueur
 
+1982 A
+2010 A
 1990 A
 1999 A
 1986 A
 
+1er janvier
+1er août
 1er février
 1er février
 1er janvier
 
+1988
+2011
 1991
 2000
 1988
@@ -1849,7 +1878,7 @@ Entrée en vigueur
 Réserves et déclarations
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et
 en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
 31
