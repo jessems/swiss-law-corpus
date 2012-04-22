@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convenzione delle Nazioni Unite dell'11 aprile 1980 sui contratti di compravendita internazionale di merci"
 lang: "it"
-version: "2009-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20090304/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20090304-it-pdf-a.pdf"
+version: "2012-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20120423/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20120423-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 6 ottobre 19892
 Strumento di adesione depositato dalla Svizzera il 21 febbraio 1990
 Entrata in vigore per la Svizzera il 1° marzo 1991
 
-(Stato 4 marzo 2009)
+(Stato 23 aprile 2012)
 
 Gli Stati partecipi della presente Convenzione,
 visti gli obiettivi generali iscritti nelle risoluzioni relative all’instaurazione di un
@@ -126,7 +126,7 @@ La presente Convenzione non si applica alla responsabilità del venditore per mo
 lesioni corporali causate dalla merce a una persona.
 2
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -217,7 +217,7 @@ all’offerta, a meno che il proponente non abbia chiaramente indicato il contra
 
 4
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -311,7 +311,7 @@ esplica effetti conformemente alle disposizioni della presente Convenzione.
 
 6
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -398,7 +398,7 @@ spedizione designando singolarmente le merci.
 
 8
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -507,7 +507,7 @@ alla nuova destinazione.
 
 10
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -620,7 +620,7 @@ vole per l’adempimento degli obblighi.
 
 12
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -725,7 +725,7 @@ Convenzione, a pagare il prezzo e ad accettare la fornitura.
 
 14
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -827,7 +827,7 @@ esercitato un diritto incompatibile con tali esigenze.
 
 16
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -933,7 +933,7 @@ e l’acquirente sa che le merci sono poste a sua disposizione in questo luogo.
 rate essere state poste a disposizione del compratore soltanto dopo essere state chiaramente identificate ai fini del contratto.
 18
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -1026,7 +1026,7 @@ il prezzo corrente al momento della presa di possesso e non il prezzo corrente a
 momento dello scioglimento.
 20
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -1129,7 +1129,7 @@ se il compratore, prima del momento nel quale ha rilevato o avrebbe dovuto
 rilevare il vizio di conformità, ha venduto tutte o parte delle merci nel quadro di un’operazione commerciale normale o ha consumato o trasformato le
 merci, del tutto o in parte, conformemente all’uso normale.
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -1223,7 +1223,7 @@ e resterà aperta alla firma di tutti gli Stati alla sede dell’Organizzazione 
 
 24
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -1322,7 +1322,7 @@ ogni momento ritirarla con una notificazione formale indirizzata per scritto al 
 
 26
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 0.221.211.1
@@ -1404,10 +1404,10 @@ la presente Convenzione.
 
 0.221.211.1
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
-Campo d’applicazione il 4 marzo 20093
+Campo d’applicazione il 23 aprile 20123
 Stati partecipanti
 
 Ratifica
@@ -1415,101 +1415,110 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania
 Argentina*
-19 luglio
 Armenia*
-2 dicembre
 Australia*
-17 marzo
 Stati australiani e territori continentali australiani
-17 marzo
 Territori australiani esteri, ad
 eccezione dell’Isola Christmas,
 delle Isole Cocos (Keeling) e
-delle Isole Ashmore e Cartier 17 marzo
+delle Isole Ashmore e Cartier
 Austria
-29 dicembre
 Belarus*
-9 ottobre
 Belgio
-31 ottobre
+Benin
 Bosnia e Erzegovina
-12 gennaio
 Bulgaria
-9 luglio
 Burundi
-4 settembre
 Canada*
-23 aprile
+Ceca, Repubblica*
 Cile*
-7 febbraio
 Cina*
-11 dicembre
 Cipro
-7 marzo
 Colombia
-10 luglio
 Corea (Sud)
-17 febbraio
 Croazia
-8 giugno
 Cuba
-2 novembre
 Danimarca*
-14 febbraio
+Dominicana, Repubblica
 Ecuador
-27 gennaio
 Egitto
-6 dicembre
 El Salvador
-27 novembre
 Estonia*
-20 settembre
 Finlandia*
-15 dicembre
 Francia
-6 agosto
 Gabon
-15 dicembre
 Georgia
-16 agosto
 Germania*
-21 dicembre
-Giappone
-1° luglio
-Grecia
-12 gennaio
 
-3
+13 maggio
+19 luglio
+2 dicembre
+17 marzo
 
-Entrata in vigore
-
+2009 A
 1983 A
 2008 A
 1988 A
 
+1° giugno
 1° gennaio
 1° gennaio
 1° aprile
 
+2010
 1988
 2010
 1989
 
+17 marzo
+
 1988
 
 1° aprile
 
 1989
+
+17 marzo
+29 dicembre
+9 ottobre
+31 ottobre
+29 luglio
+12 gennaio
+9 luglio
+4 settembre
+23 aprile
+30 settembre
+7 febbraio
+11 dicembre
+7 marzo
+10 luglio
+17 febbraio
+8 giugno
+2 novembre
+14 febbraio
+7 giugno
+27 gennaio
+6 dicembre
+27 novembre
+20 settembre
+15 dicembre
+6 agosto
+15 dicembre
+16 agosto
+21 dicembre
 
 1988
 1987
 1989 A
 1996 A
+2011 A
 1994 S
 1990 A
 1998 A
 1991 A
+1993 S
 1990
 1986
 2005 A
@@ -1518,6 +1527,7 @@ Entrata in vigore
 1998 S
 1994 A
 1989
+2010 A
 1992 A
 1982 A
 2006 A
@@ -1527,67 +1537,57 @@ Entrata in vigore
 2004 A
 1994 A
 1989
-2008 A
-1998 A
 
 1° aprile
-1° gennaio
-1° novembre
-1° novembre
+1989
+1° gennaio 1989
+1° novembre 1990
+1° novembre 1997
+1° agosto
+2012
 6 marzo
+1992
 1° agosto
+1991
 1° ottobre
+1999
 1° maggio
+1992
+1° gennaio 1993
 1° marzo
-1° gennaio
+1991
+1° gennaio 1988
 1° aprile
-1° agosto
-1° marzo
-8 ottobre
-1° dicembre
-1° marzo
-1° febbraio
-1° gennaio
-1° dicembre
-1° ottobre
-1° gennaio
-1° gennaio
-1° gennaio
-1° settembre
-1° gennaio
-1° agosto
-1° febbraio
-
-1989
-1989
-1990
-1997
-1992
-1991
-1999
-1992
-1991
-1988
 2006
+1° agosto
 2002
+1° marzo
 2005
+8 ottobre
 1991
-1995
+1° dicembre 1995
+1° marzo
 1990
-1993
-1988
-2007
+1° luglio
+2011
+1° febbraio 1993
+1° gennaio 1988
+1° dicembre 2007
+1° ottobre
 1994
-1989
-1988
-2006
-1995
-1991
-2009
-1999
+1° gennaio 1989
+1° gennaio 1988
+1° gennaio 2006
+1° settembre 1995
+1° gennaio 1991
 
+3
+
+Entrata in vigore
+
+RU 1991 307, 1993 2057, 1995 1215, 2004 3455, 2006 2021, 2009 1659 e 2012 2553.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 29
 
@@ -1602,6 +1602,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Giappone
+Grecia
 Guinea
 Honduras
 Iraq
@@ -1628,10 +1630,10 @@ Aruba
 Paraguay*
 Perù
 Polonia
-Repubblica Ceca*
 Romania
 Russia*
 Saint Vincent e Grenadine*
+San Marino
 Serbia
 Singapore*
 Siria
@@ -1641,10 +1643,12 @@ Spagna
 Stati Uniti*
 Svezia*
 Svizzera
+Turchia
 Ucraina*
 Uganda
-Ungheria*
 
+1° luglio
+12 gennaio
 23 gennaio
 10 ottobre
 5 marzo
@@ -1671,10 +1675,10 @@ Ungheria*
 13 gennaio
 25 marzo
 19 maggio
-30 settembre
 22 maggio
 16 agosto
 12 settembre
+22 febbraio
 12 marzo
 16 febbraio
 19 ottobre
@@ -1684,14 +1688,16 @@ Ungheria*
 11 dicembre
 15 dicembre
 21 febbraio
+7 luglio
 3 gennaio
 12 febbraio
-16 giugno
 
 30
 
 Entrata in vigore
 
+2008 A
+1998 A
 1991 A
 2002 A
 1990 A
@@ -1718,10 +1724,10 @@ Entrata in vigore
 2006 A
 1999 A
 1995
-1993 S
 1991 A
 1990 A
 2000 A
+2012 A
 2001 S
 1995
 1982 A
@@ -1731,99 +1737,79 @@ Entrata in vigore
 1986
 1987
 1990 A
+2010 A
 1990 A
 1992 A
-1983
 
-1° febbraio
-1° novembre
-1° aprile
-1° giugno
-1° febbraio
-1° gennaio
-1° giugno
-1° gennaio
 1° agosto
-1° dicembre
-1° ottobre
-1° febbraio
-1° febbraio
-17 novembre
-1° settembre
-1° gennaio
-1° novembre
-1° gennaio
-3 giugno
-1° agosto
-1° ottobre
-1° gennaio
-1° gennaio
-1° febbraio
-1° aprile
-1° giugno
-1° gennaio
-1° giugno
-1° settembre
-1° ottobre
-27 aprile
-1° marzo
-1° gennaio
-1° gennaio
-25 giugno
-1° agosto
-1° gennaio
-1° gennaio
-1° marzo
-1° febbraio
-1° marzo
-1° gennaio
-
-1992
-2003
-1991
-2002
-2003
-1988
-2000
-1988
-1998
 2009
-2006
-1996
+1° febbraio 1999
+1° febbraio 1992
+1° novembre 2003
+1° aprile
+1991
+1° giugno
+2002
+1° febbraio 2003
+1° gennaio 1988
+1° giugno
+2000
+1° gennaio 1988
+1° agosto
 1998
-1991
-2000
-1989
-1995
-1999
+1° dicembre 2009
+1° ottobre
 2006
+1° febbraio 1996
+1° febbraio 1998
+17 novembre 1991
+1° settembre 2000
+1° gennaio 1989
+1° novembre 1995
+1° gennaio 1999
+3 giugno
+2006
+1° agosto
 1989
+1° ottobre
 1995
-1992
-1992
-2007
+1° gennaio 1992
+1° gennaio 1992
+1° febbraio 2007
+1° aprile
 2000
+1° giugno
 1996
-1993
+1° giugno
 1992
-1991
+1° settembre 1991
+1° ottobre
 2001
+1° marzo
+2013
+27 aprile
 1992
+1° marzo
 1996
-1988
+1° gennaio 1988
+1° gennaio 1993
+25 giugno
+1991
+1° agosto
+1991
+1° gennaio 1988
+1° gennaio 1989
+1° marzo
+1991
+1° agosto
+2011
+1° febbraio 1991
+1° marzo
 1993
-1991
-1991
-1988
-1989
-1991
-1991
-1993
-1988
 
 0.221.211.1
 
-Contratti di compravendita internazionale di merci –
+Contratti di compravendita internazionale di merci.
 Conv. delle Nazioni Unite
 
 Stati partecipanti
@@ -1833,10 +1819,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ungheria*
 Uruguay
 Uzbekistan
 Zambia
 
+16 giugno
 25 gennaio
 27 novembre
 6 giugno
@@ -1845,14 +1833,17 @@ Zambia
 
 Entrata in vigore
 
+1983
 1999 A
 1996 A
 1986 A
 
+1° gennaio
 1° febbraio
 1° dicembre
 1° gennaio
 
+1988
 2000
 1997
 1988
