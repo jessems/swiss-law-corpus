@@ -4,8 +4,8 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Internationales Abkommen vom 26. Oktober 1961 über den Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen"
 lang: "de"
-version: "2009-04-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20090402/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20090402-de-pdf-a.pdf"
+version: "2012-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20120423/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20120423-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Juni 19921
 Schweizerische Beitrittsurkunde hinterlegt am 24. Juni 1993
 In Kraft getreten für die Schweiz am 24. September 1993
 
-(Stand am 17. Juni 2009)
+(Stand am 23. April 2012)
 
 Die vertragsschliessenden Staaten,
 von dem Wunsche geleitet, die Rechte der ausübenden Künstler, der Hersteller von
@@ -203,7 +203,7 @@ Die Hersteller von Tonträgern geniessen das Recht, die unmittelbare oder mittel
 Vervielfältigung ihrer Tonträger zu erlauben oder zu verbieten.
 Art. 11
 Wenn ein vertragsschliessender Staat in seiner nationalen Gesetzgebung als Voraussetzung für den Schutz der Rechte der Hersteller von Tonträgern oder der ausübenden Künstler oder beider mit Bezug auf Tonträger die Erfüllung von Förmlichkeiten
-fordert, sind diese Erfordernisse als erfüllt anzusehen, wenn alle im Handel befindlichen Vervielfältigungsstücke des veröffentlichten Tonträgers oder ihre Umhüllungen einen Vermerk tragen, der aus dem Kennzeichen ] in Verbindung mit der Angabe des Jahres der ersten Veröffentlichung besteht und in einer Weise angebracht ist,
+fordert, sind diese Erfordernisse als erfüllt anzusehen, wenn alle im Handel befindlichen Vervielfältigungsstücke des veröffentlichten Tonträgers oder ihre Umhüllungen einen Vermerk tragen, der aus dem Kennzeichen  in Verbindung mit der Angabe des Jahres der ersten Veröffentlichung besteht und in einer Weise angebracht ist,
 die klar erkennen lässt, dass der Schutz vorbehalten wird. Wenn die Vervielfältigungsstücke oder ihre Umhüllungen den Hersteller des Tonträgers oder den Inhaber
 des vom Hersteller eingeräumten Nutzungsrechts nicht – mit Hilfe des Namens, der
 Marke oder jeder anderen geeigneten Bezeichnung – erkennen lassen, muss der
@@ -588,7 +588,7 @@ Internationalen Verbandes zum Schutze von Werken der Literatur und der Kunst.
 Schutz der ausübenden Künstler, der Hersteller von Tonträgern
 und der Sendeunternehmen
 
-Geltungsbereich am 17. Juni 20098
+Geltungsbereich am 23. April 20128
 Vertragsstaaten
 
 Ratifikation
@@ -614,7 +614,7 @@ Brasilien
 Bulgarien*
 Burkina Faso
 Chile
-Costa Rica
+Costa Rica*
 Dänemark*
 Deutschland*
 Dominica
@@ -767,8 +767,9 @@ Italien*
 
 8
 
+AS 1993 2696, 1995 1396, 2004 2751, 2006 2025, 2009 2501 und 2012 2555.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -788,6 +789,7 @@ Jamaika
 Japan*
 Kanada*
 Kap Verde
+Kasachstan
 Kirgisistan
 Kolumbien
 Kongo (Brazzaville)*
@@ -819,13 +821,13 @@ Polen*
 Portugal
 Rumänien*
 Russland*
-St. Lucia*
 Schweden*
 Schweiz*
 Serbien
 Slowakei*
 Slowenien*
 Spanien*
+St. Lucia*
 Syrien
 
 27. Oktober
@@ -836,6 +838,8 @@ Syrien
 1998 B
 3. April
 1997 B
+30. März
+2012 B
 13. Mai
 2003 B
 17. Juni
@@ -891,8 +895,6 @@ Syrien
 1998 B
 26. Februar
 2003 B
-17. Mai
-1996 B
 13. Juli
 1962
 24. Juni
@@ -905,6 +907,8 @@ Syrien
 1996 B
 14. August
 1991
+17. Mai
+1996 B
 13. Februar
 2006 B
 
@@ -916,6 +920,8 @@ Syrien
 1998
 3. Juli
 1997
+30. Juni
+2012
 13. August
 2003
 17. September 1976
@@ -972,8 +978,6 @@ Syrien
 1998
 26. Mai
 2003
-17. August
-1996
 18. Mai
 1964
 24. September 1993
@@ -984,6 +988,8 @@ Syrien
 9. Oktober
 1996
 14. November 1991
+17. August
+1996
 13. Mai
 2006
 
@@ -1079,12 +1085,11 @@ Zypern
 2007
 2009
 
-Vorbehalte und Erklärungen siehe hiernach.
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr eingesehen
-oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Erklärungen
 Schweiz
@@ -1098,13 +1103,13 @@ Artikels 12 nicht anwenden wird für Tonträger, deren Hersteller nicht Angehör
 eines vertragsschliessenden Staates ist.
 Ebenso erklärt die Schweizerische Regierung hinsichtlich der Tonträger, deren
 Hersteller Angehöriger eines anderen vertragsschliessenden Staates ist, dass sie den
-Umfang und die Dauer des in Artikel 12 vorgesehenen Schutzes gemäss den Be15
+Umfang und die Dauer des in Artikel 12 vorgesehenen Schutzes gemäss den Bestimmungen von Artikel 16 Absatz 1 Buchstabe a Ziffer iv des Abkommens auf den
+15
 
 0.231.171
 
 Urheberrecht
 
-stimmungen von Artikel 16 Absatz 1 Buchstabe a Ziffer iv des Abkommens auf den
 Umfang und die Dauer beschränken wird, den dieser Staat den Tonträgern gewährt,
 die erstmals von einem schweizerischen Staatsangehörigen festgelegt worden sind.
 
