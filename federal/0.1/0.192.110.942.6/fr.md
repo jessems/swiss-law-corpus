@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006"
 title: "Protocole du 1<sup>er</sup> décembre 1986 relatif aux privilèges et immunités de l'Organisation européenne pour l'exploitation de satellites météorologiques (EUMETSAT)"
 short: "EUMETSAT"
 lang: "fr"
-version: "2008-12-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20081207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20081207-fr-pdf-a.pdf"
+version: "2012-04-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1006_1006_1006/20120423/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1006_1006_1006-20120423-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Conclu à Darmstadt le 1er décembre 1986
 Instrument de ratification déposé par la Suisse le 23 mars 1992
 Entré en vigueur pour la Suisse le 22 avril 1992
 
-(Etat le 7 décembre 2008)
+(Etat le 23
+
+avril 2012)
 
 Les Etats Parties à la Convention
 Les Etats parties à la Convention portant création d’une Organisation européenne
@@ -46,8 +48,7 @@ b)
 
 Le terme «archives» désigne l’ensemble des dossiers, y compris la correspondance, les documents, les manuscrits, les photographies, les films, les
 enregistrements optiques et magnétiques, les enregistrements de données et
-les programmes informatiques appartenant à EUMETSAT ou détenus par
-elle;
+les programmes informatiques appartenant à EUMETSAT ou détenus par elle;
 
 c)
 
@@ -568,7 +569,7 @@ Nouvelle teneur selon la D du 26 juin 2001, en vigueur depuis le 1er janv. 2004
 
 Organisations internationales
 
-Champ d'application le 7 décembre 200814
+Champ d'application le 23 avril 201214
 Etats parties
 
 Ratification
@@ -582,6 +583,7 @@ Entrée en vigueur
 Allemagne*
 Autriche
 Belgique
+Croatie
 Danemark
 Espagne*
 Finlande
@@ -590,11 +592,14 @@ Grèce
 Hongrie
 Irlande
 Italie*
+Lettonie
 Luxembourg
 Norvège
 Pays-Bas
 Portugal*
-Royaume-Uni* a
+République tchèque
+Roumanie
+Royaume-Unia
 Slovaquie
 Slovénie
 Suède
@@ -605,6 +610,7 @@ Turquie*
 29 décembre 1993 A
 21 janvier
 1992
+8 décembre 2006 A
 14 mars
 1988 Si
 27 novembre 1991
@@ -617,12 +623,17 @@ Turquie*
 1993
 30 mars
 1993
+26 mai
+2009 A
 9 juillet
 2002 A
 1er décembre 1986 Si
 6 décembre 1988 Si
 7 février
 1996 A
+12 mai
+2010 A
+29 novembre 2010 A
 17 octobre
 1988
 24 janvier
@@ -638,6 +649,7 @@ Turquie*
 9 décembre
 28 janvier
 20 février
+7 janvier
 5 janvier
 27 décembre
 5 janvier
@@ -646,10 +658,13 @@ Turquie*
 7 décembre
 17 septembre
 29 avril
+25 juin
 8 août
 5 janvier
 5 janvier
 8 mars
+11 juin
+29 décembre
 5 janvier
 23 février
 20 mars
@@ -661,9 +676,14 @@ Turquie*
 
 a
 
+14
+
+10
+
 1989
 1994
 1992
+2007
 1989
 1991
 1989
@@ -672,10 +692,13 @@ a
 2008
 1993
 1993
+2009
 2002
 1989
 1989
 1996
+2010
+2010
 1989
 2006
 2008
@@ -687,7 +710,16 @@ Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes peuvent être obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-Applicable seulement au Royaume-Uni de Grande-Bretagne et d'Irlande du Nord.
+Applicable seulement au Royaume-Uni de Grande-Bretagne et d’Irlande du Nord.
+
+RO 1992 1006, 1994 1090, 2005 109, 2008 589 et 2012 2551.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+Privilèges et immunités de l’Organisation européenne
+pour l’exploitation de satellites météorologiques (EUMETSAT)
+
+0.192.110.942.6
 
 Réserves et déclarations
 Suisse
@@ -695,9 +727,10 @@ La Suisse considère que l’impôt sur le chiffre d’affaires identifiable, au
 l’art. 5, est celui qui frappe la livraison à EUMETSAT de marchandises d’une valeur
 supérieure à 500 francs suisses.
 
-14
+11
 
-10
+0.192.110.942.6
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+12
+
+Organisations internationales
