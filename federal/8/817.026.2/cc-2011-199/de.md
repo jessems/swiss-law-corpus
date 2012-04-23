@@ -4,18 +4,17 @@ sr: "817.026.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/199"
 title: "Verordnung des BLV vom 30. März 2011 über die Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan"
 lang: "de"
-version: "2012-01-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20120118/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20120118-de-pdf-a.pdf"
+version: "2012-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/199/20120424/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-199-20120424-de-pdf-a.pdf"
 format: "pdf"
 ---
+
+817.026.2
 
 Verordnung des BAG
 über die Einfuhr von Lebensmitteln
 mit Ursprung oder Herkunft Japan
-
-817.026.2
-
-vom 30. März 2011 (Stand am 18. Januar 2012)
+vom 30. März 2011 (Stand am 24. April 2012)
 
 Das Bundesamt für Gesundheit (BAG),
 gestützt auf Artikel 68 Absatz 1 der Lebensmittel- und
@@ -30,59 +29,70 @@ Geltungsbereich
 nommen sind Lebensmittel, die:
 a.
 
-vor dem 11. März 2011 geerntet oder verarbeitet wurden; oder
+Lebensmittel, die vor dem 11. März 2011 geerntet oder verarbeitet wurden;
 
 b.
 
-Japan vor dem 31. März 2011 verlassen haben.
+Lebensmittel, die Japan vor dem 31. März 2011 verlassen haben;
+
+c.
+
+Sake, der unter die KN-Codes ex 2206 00 39 (schäumend), ex 2206 00 59
+(andere, in Behältnissen mit einem Inhalt von 2 l oder weniger) oder ex
+2206 00 89 (andere, in Behältnissen mit einem Inhalt von mehr als 2 l) fällt;
+
+d.
+
+Whiskey, der unter den KN-Code 2208 30 fällt;
+
+e.
+
+Shochu, der unter die KN-Codes
+ex 2208 90 77 oder ex 2208 90 78 fällt.2
+
+ex 2208 90 56,
+
+ex
+
+2208 90 69,
 
 2 Für die Einfuhr von Lebensmitteln tierischer Herkunft und von Lebensmitteln mit
 
 einem Anteil von Lebensmitteln tierischer Herkunft mit Ursprung oder Herkunft
 Japan gelten die besonderen Bestimmungen der EDAV-Kontrollverordnung vom
-16. Mai 20072.
-Art 1a3
-
-Höchstwerte
-
-1 Lebensmittel
-
-nach Artikel 1 dürfen die in Anhang II der Verordnung (EU)
-Nr. 961/20114 genannten Höchstwerte nicht überschreiten.5
-
-2 Überschreiten sie die Höchstwerte, so dürfen sie nicht in Verkehr gebracht werden.
+16. Mai 20073.
 
 AS 2011 1295
 1
 SR 817.02
 2
-SR 916.443.106
+Fassung gemäss Ziff. I der V des BAG vom 20. April 2012, in Kraft seit 24. April 2012
+(AS 2012 2333).
 3
-Eingefügt durch Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. April 2011
-(AS 2011 1569).
-4
-Verordnung (EU) Nr. 961/2011 der Kommission vom 27. Sept. 2011 zum Erlass von
-Sondervorschriften für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
-Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
-der Verordnung (EU) 297/2011, ABl. L 252 vom 28.9.2011, S. 10, zuletzt geändert durch
-Verordnung (EU) Nr. 1371/2011, ABl. L 341 vom 22.12.2011, S. 41.
-5
-Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
-(AS 2012 455).
+SR 916.443.106
 
 1
 
 817.026.2
-Art. 2
+Art 1a4
 
 Lebensmittel und Gebrauchsgegenstände
+
+Höchstwerte
+
+1 Lebensmittel nach Artikel 1 dürfen die in den Anhängen II und III der Durchfüh-
+
+rungsverordnung (EU) Nr. 284/20125 genannten Höchstwerte nicht überschreiten.6
+2 Überschreiten sie die Höchstwerte, so dürfen sie nicht in Verkehr gebracht werden.
+
+Art. 2
 
 Erklärung
 
 1 Ein Lebensmittel nach Artikel 1 darf nur in die Schweiz eingeführt werden, wenn
 
-es von einer Erklärung nach Anhang I der Verordnung (EU) Nr. 961/20116 begleitet
-wird.7
+es von einer Erklärung nach Anhang I der Durchführungsverordnung (EU)
+Nr. 284/20127 begleitet wird.8
 2 Die Erklärung muss auf Deutsch, Französisch, Italienisch oder Englisch abgefasst
 
 sein.
@@ -96,21 +106,58 @@ der zuständigen japanischen Behörde; oder
 b.
 
 einer Stelle, die von der zuständigen japanischen Behörde bevollmächtigt ist
-und unter der Aufsicht und Kontrolle dieser Behörde steht.8
+und unter der Aufsicht und Kontrolle dieser Behörde steht.9
 
 4 Ist der Erklärung ein Analysebericht nach Artikel 3 beizulegen, so muss eine nach
 
-Absatz 3 bevollmächtigte Person bestätigen, dass der Gehalt an den Radionukliden
-Caesium-134 und Caesium-137 die in Artikel 2 Absatz 3 der Verordnung (EU)
-Nr. 961/2011 genannten Höchstwerte nicht überschreitet.9
-Art. 310
+Absatz 3 Buchstabe a bevollmächtigte Person bestätigen, dass der Gehalt an den
+Radionukliden Caesium-134 und Caesium-137 die in Artikel 4 der Durchführungsverordnung (EU) Nr. 284/2012 genannten Höchstwerte nicht überschreitet.10
+Art. 311
 
 Analysebericht
 
 Stammt das Lebensmittel aus den Präfekturen Fukushima, Gunma, Ibaraki, Tochigi,
 Miyagi, Yamanashi, Saitama, Tokio, Chiba, Kanagawa oder Shizuoka, einschliesslich der Küstengewässer dieser Präfekturen, so ist der Erklärung ein Analysebericht
 über die Radionukliden Caesium-134 und Caesium-137 beizufügen.
+4
+5
+
+6
+7
+
+8
+9
+10
+11
+
+2
+
+Eingefügt durch Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. April 2011
+(AS 2011 1569).
+Durchführungsverordnung (EU) Nr. 284/2012 der Kommission vom 30. März 2012 mit
+Sondervorschriften für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
+Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
+der Durchführungsverordnung (EU) Nr. 961/2011; ABl. L 92 vom 29.3.2012, S. 16.
+Fassung gemäss Ziff. I der V des BAG vom 20. April 2012, in Kraft seit 24. April 2012
+(AS 2012 2333).
+Durchführungsverordnung (EU) Nr. 284/2012 der Kommission vom 30. März 2012 mit
+Sondervorschriften für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
+Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
+der Durchführungsverordnung (EU) Nr. 961/2011; ABl. L 92 vom 29.3.2012, S. 16.
+Fassung gemäss Ziff. I der V des BAG vom 20. April 2012, in Kraft seit 24. April 2012
+(AS 2012 2333).
+Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
+(AS 2012 455).
+Fassung gemäss Ziff. I der V des BAG vom 20. April 2012, in Kraft seit 24. April 2012
+(AS 2012 2333).
+Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
+(AS 2012 455).
+
+Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan
+
 Art. 4
+
+817.026.2
 
 Codierung der Sendung
 
@@ -120,34 +167,11 @@ Code gekennzeichnet sein.
 2 Der Code ist auf die Erklärung, gegebenenfalls auf den zusammenfassenden Be-
 
 richt mit den Ergebnissen der Probenahme und der Analyse sowie auf alle Begleitpapiere zu übertragen.
-
-6
-7
-8
-9
-10
-
-2
-
-Siehe Fussnote zu Art. 1a Abs. 1.
-Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
-(AS 2012 455).
-Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
-(AS 2012 455).
-Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
-(AS 2012 455).
-Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
-(AS 2012 455).
-
-Einfuhr von Lebensmitteln mit Ursprung oder Herkunft Japan
-
-Art. 511
-
-817.026.2
+Art. 512
 
 Anmeldung bei den Zollämtern
 
-Sendungen mit Lebensmitteln nach Artikel 1 müssen dem betroffenen Zollamt12
+Sendungen mit Lebensmitteln nach Artikel 1 müssen dem betroffenen Zollamt13
 angemeldet werden.
 Art. 6
 
@@ -157,30 +181,47 @@ Kontrolltätigkeiten bei der Einfuhr
 
 a.
 
-eine systematische Dokumentenprüfung und eine Nämlichkeitskontrolle;
+eine systematische Dokumentenprüfung bei allen Sendungen;
 
-b.13 Warenuntersuchungen, einschliesslich Laboranalysen zum Nachweis von
-Caesium-134 und Caesium-137, und zwar:14
-1. bei mindestens 10 Prozent der Sendungen von Lebensmitteln aus den
+b.
+
+Warenuntersuchungen und Nämlichkeitskontrollen, einschliesslich Laboranalysen zum Nachweis von Caesium-134 und Caesium-137:
+1. bei mindestens 5 Prozent der Sendungen von Lebensmitteln aus den
 Präfekturen und Küstengewässern nach Artikel 3,
-2. bei mindestens 20 Prozent der Sendungen von Lebensmitteln, die nicht
+2. bei mindestens 10 Prozent der Sendungen von Lebensmitteln, die nicht
 aus einer Präfektur oder einem Küstengewässer nach Artikel 3 stammen,
-3. bei mindestens 20 Prozent der Sendungen von Lebensmitteln, die aus
+3. bei mindestens 10 Prozent der Sendungen von Lebensmitteln, die aus
 einer Präfektur nach Artikel 3 versendet wurden, nicht aber aus einer
 dieser Präfekturen oder einem Küstengewässer dieser Präfekturen
 stammen und während der Beförderung keiner radioaktiven Strahlung
-ausgesetzt waren.
+ausgesetzt waren.14
+
 2 Die Vollzugsbehörde gibt eine Sendung erst frei, wenn:
 
 a.
+
+12
+13
+14
 
 das Lebensmittelunternehmen oder sein Vertreter der Vollzugsbehörde die
 ordnungsgemäss unterschriebene und gestempelte Erklärung vorgelegt hat;
 und
 
+Fassung gemäss Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. April 2011
+(AS 2011 1569).
+www.ezv.admin.ch/kontakt/
+Fassung gemäss Ziff. I der V des BAG vom 20. April 2012, in Kraft seit 24. April 2012
+(AS 2012 2333).
+
+3
+
+817.026.2
+
+Lebensmittel und Gebrauchsgegenstände
+
 b.15 die Warenuntersuchung ergeben hat, dass der Gehalt an den Radionukliden
-Caesium-134 und Caesium-137 die in Artikel 2 Absatz 3 der Verordnung
-(EU) Nr. 961/201116 genannten Höchstwerte nicht überschreitet.
+Caesium-134 und Caesium-137 die in Artikel 4 der Durchführungsverordnung (EU) Nr. 284/201216 genannten Höchstwerte nicht überschreitet.
 3 Die Vollzugsbehörde gibt das Lebensmittel mit Unterzeichnung und Stempelung
 
 der Erklärung frei.
@@ -190,34 +231,41 @@ Gebühren
 
 Die Gebühren für die Warenuntersuchungen richten sich nach den Artikeln 71–73
 LGV.
+Art. 7a17
 
-11
-12
-13
-14
-15
-16
+Übergangsbestimmung zur Änderung vom 20. April 2012
 
-Fassung gemäss Ziff. I der V des BAG vom 13. April 2011, in Kraft seit 14. April 2011
-(AS 2011 1569).
-www.ezv.admin.ch/kontakt/
-Fassung gemäss Ziff. I der V des BAG vom 1. Juni 2011, in Kraft seit 2. Juni 2011
-(AS 2011 2359).
-Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
-(AS 2012 455).
-Fassung gemäss Ziff. I der V des BAG vom 16. Jan. 2012, in Kraft seit 18. Jan. 2012
-(AS 2012 455).
-Siehe Fussnote zu Art. 1a Abs. 1.
+Lebensmittel nach Artikel 1 dürfen nach bisherigem Recht eingeführt werden, wenn
+sie:
+a.
 
-3
+Japan vor Inkrafttreten der Änderung vom 20. April 2012 verlassen haben;
+oder
 
-817.026.2
+b.
+
+von einer nach bisherigem Recht ausgestellten Erklärung begleitet werden,
+die vor dem Inkrafttreten der Änderung vom 20. April 2012 verfasst worden
+ist.
+
 Art. 8
-
-Lebensmittel und Gebrauchsgegenstände
 
 Inkrafttreten
 
 Diese Verordnung tritt am 31. März 2011 in Kraft.
 
+15
+16
+
+17
+
 4
+
+Fassung gemäss Ziff. I der V des BAG vom 20. April 2012, in Kraft seit 24. April 2012
+(AS 2012 2333).
+Durchführungsverordnung (EU) Nr. 284/2012 der Kommission vom 30. März 2012 mit
+Sondervorschriften für die Einfuhr von Lebens- und Futtermitteln, deren Ursprung oder
+Herkunft Japan ist, nach dem Unfall im Kernkraftwerk Fukushima und zur Aufhebung
+der Durchführungsverordnung (EU) Nr. 961/2011; ABl. L 92 vom 29.3.2012, S. 16.
+Eingefügt durch Ziff. I der V des BAG vom 20. April 2012, in Kraft seit 24. April 2012
+(AS 2012 2333).
