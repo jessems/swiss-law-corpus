@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 21.01"
 title: "Règlement d’exécution de la loi sur la restauration, le débit de boissons et l’hébergement"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/171491/fr"
+version: "2012-04-25"
+source: "https://www.lexfind.ch/tolv/171493/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31041"
 format: "pdf"
 ---
@@ -277,13 +277,11 @@ L’annonce du changement de propriétaire et de la cessation d’exploitation (
 Art. 37A(5) Restrictions d’accès fondées sur l’âge
 1 L’exploitant doit prendre toutes les mesures utiles pour respecter les prescriptions relatives aux différentes limites d’âge (art. 29, 49, al. 1, lettre a, 61, 64 et 66, de la loi). (13)
 2 En cas de doute, il est tenu d’exiger la production d’une pièce d’identité.
-Art. 37B(13) Restrictions relatives aux dancings autorisés à admettre les
-mineurs
+Art. 37B(13) Restrictions relatives aux dancings autorisés à admettre les mineurs
 1 Les dancings autorisés à admettre les mineurs dès 16 ans doivent fermer leurs portes à 2 h au plus tard.
 2 Lorsque la danse est organisée spécialement à l'intention de mineurs de 16 à 18 ans, le service est habilité à déroger à l'alinéa 1 et, au besoin, à assortir sa décision de charges et
 conditions, notamment en interdisant le débit de boissons alcooliques.(29)
-Art. 37C(13) Restrictions relatives aux cabarets-dancings autorisés à
-admettre des mineurs de moins de 18 ans
+Art. 37C(13) Restrictions relatives aux cabarets-dancings autorisés à admettre des mineurs de moins de 18 ans
 1 Les cabarets-dancings autorisés à admettre les mineurs dès 16 ans doivent fermer leurs portes à 2 h au plus tard.
 2 Lorsque les attractions sont organisées spécialement à l'intention de mineurs de 16 à 18 ans, le service est habilité à déroger à l'alinéa 1 et, au besoin, à assortir sa décision de
 charges et conditions, notamment en interdisant le débit de boissons alcooliques.(29)
@@ -314,8 +312,8 @@ L'exploitant est tenu d'annoncer par écrit au service toute modification des st
 [Art. 45, 46, 47, 48] (19)
 
 Titre III Hébergement
-
 Chapitre I Obligations du propriétaire
+
 Art. 49 Renvoi
 Le propriétaire est soumis aux obligations prévues par les articles 29 et 30 du présent règlement.
 
@@ -354,20 +352,20 @@ Les autorités mentionnées à l'article 1 du présent règlement sont habilité
 a) autorisation d'exploiter :
 1° buvettes temporaires
 
-51 F
+60 F
 
 2° autres établissements
 
-257 F
+310 F (34)
 
 b) accord de principe de création
 
-123 F
+150 F (34)
 
 c) autorisation de prolongation de l'horaire d'exploitation :
 1° ponctuelles
 
-20 F
+24 F(34)
 
 2° autres
 
@@ -376,24 +374,24 @@ c) autorisation de prolongation de l'horaire d'exploitation :
 d) autorisation de danse :
 1° ponctuelles pour un soir
 
-20 F
+50 F
 
 2° autres
 
-102 F
+120 F (34)
 
 e) autorisation d'animation et de présentation de spectacles :
 1° ponctuelles pour un soir
 
-20 F
+50 F
 
 2° autres
 
-102 F
+120 F (34)
 
 f) certificat de capacité
 
-308 F
+340 F (34)
 
 Chapitre II Taxes
 Art. 57 Montant
@@ -402,12 +400,13 @@ a) établissements voués à la restauration et au débit de boissons :
 Etablissements dont la surface utile
 est :
 
+A Cafés-restaurants
+
 inférieure à
 50 m2
 
-comprise entre
-50
-et 100 m2
+comprise entre 50 et 100
+m2
 
 comprise entre 101 et 150
 m2
@@ -418,153 +417,144 @@ m2
 comprise entre 301 et 500
 m2
 
-supérieure à 500
-m2
+supérieure
+à
+500 m 2
 
-A Cafés-restaurants
+1 020 F
 
-890 F
+1 280 F
 
-1120 F
+1 540 F
 
-1340 F
+2 050 F
 
-1790 F
+2 570 F
 
-2240 F
-
-2690 F
+3 080 F
 
 B Cantines
 
-220 F
+250 F
 
-330 F
+380 F
 
-440 F
+500 F
 
-670 F
+760 F
 
-890 F
+1 010 F
 
-1120 F
+1 270 F
 
 C Cercles
 
-440 F
+540 F
 
-560 F
+680 F
 
-670 F
+820 F
 
-890 F
+1 090 F
 
-1120 F
+1 370 F
 
-1340 F
+1 640 F
 
 D Clubs sportifs
 
-890 F
+1 040 F
 
-1120 F
+1 310 F
 
-1340 F
+1 560 F
 
-1790 F
+2 090 F
 
-2240 F
+2 600 F
 
-2690 F
+3 130 F
 
 F Dancings
 
-1330 F
+1 570 F
 
-1780 F
+2 100 F
 
-2230 F
+2 650 F
 
-2670 F
+3 180 F
 
-3120 F
+3 720 F
 
-3570 F
+4 260 F
 
 G Cabarets-dancings
 
-1330 F
+1 570 F
 
-1780 F
+2 100 F
 
-2230 F
+2 650 F
 
-2670 F
+3 180 F
 
-3120 F
+3 720 F
 
-3570 F
+4 260 F
 
 H Buvettes permanentes
 
-440 F
+510 F
 
-560 F
+650 F
 
-670 F
+780 F
 
-890 F
+1 030 F
 
-1120 F
-
-1340 F
+1 300 F 1 550 F(34)
 
 b) établissements voués à l'hébergement :
-Etablissements dont la capacité d’hébergement
-est :
+Etablissements dont la capacité d’hébergement est :
 
-inférieure à 30 personnes
-
-comprise entre 30 et
-99 personnes
-
-comprise entre 100 et 300 personnes supérieure à 300 personnes
+inférieure à comprise entre 30 et 99 personnes comprise entre 100 et 300 personnes supérieure à 300 personnes
+30 personnes
 
 K
 
 Hôtels
 
-520 F
+600 F
 
-780 F
+910 F
 
-1050 F
-
-1310 F
+1 230 F
 
 L
 
 Résidences
 
-520 F
+600 F
 
-780 F
+910 F
 
-1050 F
+1 230 F
 
-1310 F
+1 550 F
+1 550 F
 
 P
 
 Campings
 
-260 F
+310 F
 
-390 F
+460 F
 
-520 F
+610 F
 
-650 F (32)
+750 F (34)
 
 2 (19)
 3 Les exploitants de cafés-restaurants et de dancings sont tenus d'adresser au service leur tarif des consommations avant le 1 er mars de chaque année. En cas d'ouverture d'un nouvel
@@ -668,11 +658,13 @@ R d’exécution de la loi sur la restauration, le débit de boissons et l’hé
 18.05.2010
 03.11.2010
 01.01.2011
+18.04.2012
 
 01.06.2010
 18.05.2010
 11.11.2010
 01.01.2011
+25.04.2012
 
 Modifications :
 1. n.t. : 43/2
@@ -715,3 +707,4 @@ a. : 1/3
 31. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 32. n.t. : 31/1, 38, 56, 57/1
 33. n.t. : rectification selon 7C/1, B 2 05 (24/2)
+34. n.t. : 56/a, 56/b, 56/c 1°, 56/d, 56/e, 56/f, 57/1a, 57/1b
