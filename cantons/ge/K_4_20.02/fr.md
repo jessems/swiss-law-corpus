@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 20.02"
 title: "Règlement relatif à l’application de la loi fédérale sur les stupéfiants et les substances psychotropes"
 lang: "fr"
-version: "2012-02-01"
-source: "https://www.lexfind.ch/tolv/176889/fr"
+version: "2012-04-25"
+source: "https://www.lexfind.ch/tolv/176890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31550"
 format: "pdf"
 ---
@@ -103,8 +103,12 @@ Art. 14 Autorisations spéciales
 une entité spécialisée de l'institution, la prescription étant placée sous la responsabilité du médecin responsable de l'institution ou de ladite entité spécialisée.
 3 La demande d'autorisation spéciale doit être adressée au médecin cantonal.
 Art. 15 Formulaire d'annonce
-1 Tout médecin doit annoncer, dans un délai de 5 jours ouvrables, au médecin cantonal, les traitements qu'il initie, au moyen d'un formulaire d'annonce.
-2 Le formulaire doit être cosigné par le médecin, par son remplaçant, par le pharmacien qui délivre le stupéfiant et par le patient.
+1 Tout médecin doit annoncer, dans un délai de 5 jours ouvrables, au médecin cantonal les traitements qu'il initie, modifie ou clôt, au moyen d'un formulaire d'annonce électronique. Ce
+formulaire doit mentionner le médecin, son remplaçant, la pharmacie en principe sise dans le canton qui délivre le stupéfiant, ainsi que le patient. Le formulaire doit être imprimé et
+cosigné par le médecin et le patient. Le médecin conserve le formulaire dans le dossier du patient. Le médecin remplaçant et la pharmacie acceptent le traitement en le validant
+électroniquement.(4)
+2 A titre exceptionnel, l'annonce peut être faite sur un formulaire papier. Dans ce cas, il doit être cosigné par le médecin, son remplaçant, le pharmacien qui délivre le stupéfiant et le
+patient. (4)
 3 Le médecin qui prend en charge un patient hospitalisé ou incarcéré n'est pas tenu d'annoncer les traitements tels que prévus à l'alinéa 1.
 Art. 16 Poursuite du traitement
 Sauf décision contraire du médecin cantonal dans les 10 jours suivant la réception du formulaire, le traitement peut se poursuivre.
@@ -174,9 +178,14 @@ Entrée en vigueur
 01.01.2011
 01.02.2012
 
+18.04.2012
+
+25.04.2012
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/2)
 2. n.t. : rectification selon 7C/1, B 2 05 (23/1)
 3. n. : 4/2, 4/3, 6A;
 n.t. : 2°cons., 3°cons., 2, 3, 4/1, 5/2, chap. III, 7, 8, 10, 11, 12, 23/2;
 a. : 9, 13, 20/2
+4. n.t. : 15/1, 15/2
