@@ -4,8 +4,8 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Convention n<sup>o</sup> 29 du 28 juin 1930 concernant le travail forcé ou obligatoire"
 lang: "fr"
-version: "2008-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20080109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20080109-fr-pdf-a.pdf"
+version: "2012-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20120425/fr/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20120425-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,16 @@ Instrument de ratification déposé par la Suisse le 23 mai 1940
 Entrée en vigueur pour la Suisse le 23 mai 1941
 Amendée par les conventions nos 803 et 1164
 
-(Etat le 5 mars 2008)
+(Etat le 25
 
-La Conférence générale de l’Organisation internationale du Travail, Convoquée à
-Genève par le Conseil d’administration du Bureau international du Travail, et s’y
-étant réunie le 10 juin 1930 en sa quatorzième session,
-Après avoir décidé d’adopter diverses propositions relatives au travail forcé ou obligatoire, question comprise dans le premier point de l’ordre du jour de la session, et
-Après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
-Adopte, ce vingt-huitième jour de juin mil neuf cent trente, la convention ci-après,
+avril 2012)
+
+La Conférence générale de l’Organisation internationale du Travail,
+convoquée à Genève par le Conseil d’administration du Bureau international du
+Travail, et s’y étant réunie le 10 juin 1930 en sa quatorzième session,
+après avoir décidé d’adopter diverses propositions relatives au travail forcé ou obligatoire, question comprise dans le premier point de l’ordre du jour de la session, et
+après avoir décidé que ces propositions prendraient la forme d’une convention internationale,
+adopte, ce vingt-huitième jour de juin mil neuf cent trente, la convention ci-après,
 qui sera dénommée Convention sur le travail forcé, 1930, à ratifier par les membres
 de l’Organisation internationale du Travail conformément aux dispositions de la
 Constitution de l’Organisation internationale du Travail5:
@@ -541,13 +543,14 @@ Les textes français et anglais de la présente convention feront foi l’un et 
 12
 
 Nouvelle teneur selon l’art. 1 de la conv. no 116 du 26 juin 1961, approuvée par l’Ass.
-féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962 (RS 0.822.721.6).
+féd. le 2 oct. 1962 et en vigueur pour la Suisse depuis le 5 nov. 1962
+(RO 1962 1403 1404; BBl 1962 I 1412).
 
 0.822.713.9
 
 Le travail forcé ou obligatoire
 
-Champ d’application le 5 mars 20087
+Champ d’application le 25 avril 20127
 Etats parties
 
 Ratification
@@ -589,8 +592,6 @@ Chili
 Chine
 Hong Konga
 Macaob
-Chypre
-Colombie
 
 5 mars
 25 juin
@@ -720,27 +721,22 @@ Colombie
 
 6 juin
 13 juillet
-23 septembre
-4 mars
 
 1997
 1999
-1960 S
-1969
 
 1er juillet
 1997
 20 décembre 1999
-23 septembre 1960
-4 mars
-1970
 
 7
 
 Entrée en vigueur
 
+RO 1973 1652, 1975 2492, 1982 830, 1985 287, 1991 622, 2002 2915, 2005 5013,
+2008 635 et 2012 2567.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 13
 
@@ -754,6 +750,8 @@ Ratification
 Déclaration de
 succession (S)
 
+Chypre
+Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -794,9 +792,9 @@ Guatemala
 Guinée
 Guinée-Bissau
 Guinée équatoriale
-Guyana
-Haïti
 
+23 septembre
+4 mars
 23 octobre
 10 novembre
 20 septembre
@@ -837,13 +835,13 @@ Haïti
 21 janvier
 21 février
 13 août
-8 juin
-4 mars
 
 14
 
 Entrée en vigueur
 
+1960 S
+1969
 1978 S
 1960 S
 1960 S
@@ -884,9 +882,10 @@ Entrée en vigueur
 1959 S
 1977
 2001
-1966 S
-1958
 
+23 septembre 1960
+4 mars
+1970
 23 octobre
 1978
 10 novembre 1960
@@ -961,10 +960,6 @@ Entrée en vigueur
 1977
 13 août
 2002
-8 juin
-1966
-4 mars
-1959
 
 0.822.713.9
 
@@ -978,6 +973,8 @@ succession (S)
 
 Entrée en vigueur
 
+Guyana
+Haïti
 Honduras
 Hongrie
 Inde
@@ -1018,9 +1015,11 @@ Moldova
 Mongolie
 Monténégro
 Mozambique
-Myanmar
-Namibie
 
+8 juin
+1966 S
+4 mars
+1958
 21 février
 1957
 8 juin
@@ -1086,13 +1085,14 @@ Namibie
 15 mars
 2005
 3 juin
-2006
+2006 S
 16 juin
 2003
-4 mars
-1955
-15 novembre 2000
 
+8 juin
+1966
+4 mars
+1959
 21 février
 1958
 8 juin
@@ -1161,9 +1161,6 @@ Namibie
 2007
 16 juin
 2004
-4 mars
-1956
-15 novembre 2001
 
 15
 
@@ -1177,6 +1174,8 @@ Ratification
 Déclaration de
 succession (S)
 
+Myanmar
+Namibie
 Nauru
 Népal
 Nicaragua
@@ -1196,7 +1195,11 @@ Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Antilles néerlandaises
-Arubac
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -1214,10 +1217,9 @@ Guernesey
 Ile de Man
 Iles Falkland
 Iles Vierges britanniques
-Jersey
-Montserrat
-Sainte-Hélène
 
+4 mars
+15 novembre
 5 septembre
 3 janvier
 12 avril
@@ -1237,7 +1239,11 @@ Sainte-Hélène
 28 août
 31 mars
 31 mars
+31 mars
+31 mars
 
+1955
+2000
 1968 S
 2002
 1934
@@ -1257,53 +1263,12 @@ Sainte-Hélène
 1967
 1933
 1933
+1933
+1933
 
-1er février
-15 juillet
-30 juillet
-26 juin
-12 mars
-27 octobre
-5 décembre
-1er janvier
-28 mai
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-3 juin
-
-1960
-2005
-1958
+4 mars
 1956
-1998
-1960 S
-1956
-1993 S
-1957
-1931
-1931
-1931
-1931
-1931
-1931
-1931
-1931
-1931
-1931
-1931
-
-16
-
-Entrée en vigueur
-
+15 novembre 2001
 5 septembre 1968
 3 janvier
 2003
@@ -1337,44 +1302,93 @@ Entrée en vigueur
 1934
 31 mars
 1934
-1er janvier 1986
+31 mars
+1934
+31 mars
+1934
+
+31 mars
+31 mars
 1er février
-1961
 15 juillet
-2006
 30 juillet
-1959
 26 juin
-1957
 12 mars
-1999
 27 octobre
-1960
-5 décembre 1957
-1er janvier 1993
+5 décembre
+1er janvier
 28 mai
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+
+1933
+1933
+1960
+2005
 1958
+1956
+1998
+1960 S
+1956
+1993 S
+1957
+1931
+1931
+1931
+1931
+1931
+1931
+1931
+1931
+
+31 mars
+31 mars
+1er février
+15 juillet
+30 juillet
+26 juin
+12 mars
+27 octobre
+5 décembre
+1er janvier
+28 mai
 3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+3 juin
+
+16
+
+Entrée en vigueur
+
+1934
+1934
+1961
+2006
+1959
+1957
+1999
+1960
+1957
+1993
+1958
 1932
-3 juin
 1932
-3 juin
 1932
-3 juin
 1932
-3 juin
 1932
-3 juin
 1932
-3 juin
 1932
-3 juin
-1932
-3 juin
-1932
-3 juin
-1932
-3 juin
 1932
 
 0.822.713.9
@@ -1387,6 +1401,9 @@ Ratification
 Déclaration de
 succession (S)
 
+Jersey
+Montserrat
+Sainte-Hélène
 Russie
 Rwanda*
 Saint-Kitts-et-Nevis
@@ -1394,6 +1411,7 @@ Saint-Marin
 Saint-Vincent-et-les Grenadines
 Sainte-Lucie
 Salomon, Iles
+Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
@@ -1414,13 +1432,21 @@ Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
+Timor-Leste
 Togo
 Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
 Ukraine
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
 
+3 juin
+3 juin
+3 juin
 23 juin
 23 mai
 12 octobre
@@ -1428,6 +1454,7 @@ Ukraine
 21 octobre
 14 mai
 6 août
+30 juin
 4 mai
 4 novembre
 24 novembre
@@ -1448,15 +1475,23 @@ Ukraine
 30 janvier
 10 novembre
 26 février
+16 juin
 7 juin
 24 mai
 17 décembre
 15 mai
 30 octobre
 10 août
+6 septembre
+28 août
+20 novembre
+5 mars
 
 Entrée en vigueur
 
+1931
+1931
+1931
 1956
 2001 S
 2000
@@ -1464,6 +1499,7 @@ Entrée en vigueur
 1998 S
 1980 S
 1985 S
+2008
 2005
 1960 S
 2000 S
@@ -1484,80 +1520,91 @@ Entrée en vigueur
 1962 S
 1960 S
 1969
+2009
 1960 S
 1963 S
 1962
 1997
 1998
 1956
-
-23 juin
-23 mai
-12 octobre
-1er février
-31 mai
-14 mai
-6 août
-4 mai
-4 novembre
-24 novembre
-6 février
-13 juin
-25 octobre
-1er janvier
-29 mai
-18 novembre
-18 juin
-5 avril
-22 décembre
-23 mai
-25 novembre
-26 avril
-30 octobre
-26 novembre
-30 janvier
-10 novembre
-26 février
-7 juin
-24 mai
-17 décembre
-15 mai
-30 octobre
-10 août
-
-1957
-2002
-2001
-1996
 1995
-1980
-1985
 2006
-1960
-2000
-1978
-1961
-1965
-1993
-1992
-1960
-1958
-1951
+1944
+2007
+
+3 juin
 1932
-1941
-1975
-1978
-1961
-1993
-1962
-1960
-1970
-1960
-1963
-1963
-1998
-1999
+3 juin
+1932
+3 juin
+1932
+23 juin
 1957
+23 mai
+2002
+12 octobre
+2001
+1er février
+1996
+31 mai
+1995
+14 mai
+1980
+6 août
+1985
+30 juin
+2009
+4 mai
+2006
+4 novembre 1960
+24 novembre 2000
+6 février
+1978
+13 juin
+1961
+25 octobre
+1965
+1er janvier 1993
+29 mai
+1992
+18 novembre 1960
+18 juin
+1958
+5 avril
+1951
+22 décembre 1932
+23 mai
+1941
+25 novembre 1975
+26 avril
+1978
+30 octobre
+1961
+26 novembre 1993
+30 janvier
+1962
+10 novembre 1960
+26 février
+1970
+16 juin
+2010
+7 juin
+1960
+24 mai
+1963
+17 décembre 1963
+15 mai
+1998
+30 octobre
+1999
+10 août
+1957
+6 septembre 1996
+28 août
+2007
+20 novembre 1945
+5 mars
+2008
 
 17
 
@@ -1571,18 +1618,10 @@ Ratification
 Déclaration de
 succession (S)
 
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
 Yémen
 Zambie
 Zimbabwe
 
-6 septembre
-28 août
-20 novembre
-5 mars
 29 juillet
 2 décembre
 27 août
@@ -1593,36 +1632,26 @@ a
 
 b
 
-c
-
 18
 
 Entrée en vigueur
 
-1995
-2006
-1944
-2007
 1976
 1964 S
 1998
 
-6 septembre 1996
-28 août
-2007
-20 novembre 1945
-5 mars
-2008
 29 juillet
-1977
-2 décembre 1964
+2 décembre
 27 août
+
+1977
+1964
 1999
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation internationale
-du travail: http://www.ilo.org/ilolex/french/convdisp1.htm
+du travail: www.ilo.org/ilolex/french/convdisp1.htm
 ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Du 3 juin 1931 au 30 juin 1997, la convention était applicable à Hong Kong sur la base
@@ -1633,6 +1662,3 @@ applicable à la RAS Hong Kong à partir du 1er juillet 1997
 En vertu d’une déclaration de la République populaire de Chine du 13 juillet 1999, la
 convention est applicable à la Région administrative spéciale de Macao, à partir du
 20 déc. 1999.
-Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
-fonctionnement des relations constitutionnelles internes au sein du Royaume
