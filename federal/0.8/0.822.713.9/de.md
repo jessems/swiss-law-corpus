@@ -4,8 +4,8 @@ sr: "0.822.713.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/56/956_1002_1260"
 title: "Übereinkommen Nr. 29 vom 28. Juni 1930 über Zwangs- oder Pflichtarbeit"
 lang: "de"
-version: "2008-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20080109/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20080109-de-pdf-a.pdf"
+version: "2012-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/56/956_1002_1260/20120425/de/pdf-a/fedlex-data-admin-ch-eli-cc-56-956_1002_1260-20120425-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 23. Mai 1940
 In Kraft getreten für die Schweiz am 23. Mai 1941
 Geändert durch die Übereinkommen Nr. 804 und 1165
 
-(Stand am 5. März 2008)
+(Stand am 25. April 2012)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation,
 die vom Verwaltungsrate des Internationalen Arbeitsamtes nach Genf einberufen
@@ -112,7 +112,7 @@ Als «zuständige Behörde» im Sinne dieses Übereinkommens gilt entweder eine
 Behörde des Mutterlandes oder die oberste Zentralbehörde des betreffenden Gebietes.
 2
 
-Zwangs- – oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit
 
 0.822.713.9
 
@@ -203,7 +203,7 @@ durch die Arbeit oder Dienstleistung die gegenwärtige Bevölkerung nicht
 übermässig belastet wird; dabei ist die Zahl der verfügbaren Arbeitskräfte
 und ihre Eignung für die geforderte Arbeit zu berücksichtigen;
 
-Zwangs- – oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit
 
 0.822.713.9
 
@@ -300,7 +300,7 @@ selbst für sich zu sorgen. Diese Behörde ist ferner verpflichtet, Massnahmen z
 treffen, um für den Fall, dass ein solcher Arbeiter infolge seiner Beschäftigung
 6
 
-Zwangs- – oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit
 
 0.822.713.9
 
@@ -404,7 +404,7 @@ Gebietes, durch das ihr Weg führt, und der klimatischen Verhältnisse.
 3. Die zuständige Behörde hat ferner dafür zu sorgen, dass die regelmässige Tagesleistung dieser Arbeiter nicht über eine Entfernung hinausgeht, die einer durchschnittlichen achtstündigen Arbeitsleistung entspricht, wobei neben der beförderten
 8
 
-Zwangs- – oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit
 
 0.822.713.9
 
@@ -490,7 +490,7 @@ Erklärung ganz oder teilweise fallen zu lassen.
 
 SR 0.820.1
 
-Zwangs- – oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit
 
 0.822.713.9
 
@@ -525,7 +525,7 @@ Der Verwaltungsrat des Internationalen Arbeitsamtes hat, sooft er es für nötig
 9
 
 Fassung gemäss Art. 1 des Übereink. Nr. 116 vom 26. Juni 1961, von der BVers
-genehmigt am 2. Okt. 1962 (SR 0.822.721.6).
+genehmigt am 2. Okt. 1962 (AS 1962 1359 1357; BBl 1962 I 1365).
 
 11
 
@@ -551,9 +551,9 @@ Der französische und der englische Wortlaut dieses Übereinkommens sind in glei
 
 0.822.713.9
 
-Zwangs- – oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit
 
-Geltungsbereich am 5. März 200810
+Geltungsbereich am 25. April 201210
 Vertragsstaaten
 
 Ratifikation
@@ -599,8 +599,6 @@ Dänemark
 Färöer
 Grönland
 Deutschland
-Dominica
-Dominikanische Republik
 
 29. November 1955
 25. Juni
@@ -717,9 +715,6 @@ Dominikanische Republik
 1932
 13. Juni
 1956
-28. Februar
-1983 N
-5. Dezember 1956
 
 1. Juli
 1997
@@ -735,14 +730,12 @@ Dominikanische Republik
 1933
 13. Juni
 1957
-28. Februar
-1983
-5. Dezember 1957
 
 10
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1973 1652, 1975 2492, 1982 830, 1985 287, 1991 622, 2002 2915, 2005 5013,
+2008 635 und 2012 2567. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -758,6 +751,8 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Dominica
+Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
@@ -799,10 +794,10 @@ Jemen
 Jordanien
 Kambodscha
 Kamerun
-Kap Verde
-Kasachstan
-Katar
 
+28. Februar
+1983 N
+5. Dezember 1956
 3. August
 1978 N
 6. Juli
@@ -880,13 +875,10 @@ Katar
 1969 N
 7. Juni
 1960 N
-3. April
-1979 N
-18. Mai
-2001
-12. März
-1998
 
+28. Februar
+1983
+5. Dezember 1957
 3. August
 1978
 6. Juli
@@ -964,18 +956,12 @@ Katar
 1969
 7. Juni
 1960
-3. April
-1979
-18. Mai
-2002
-12. März
-1999
 
 14
 
 0.822.713.9
 
-Zwangs- – oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit
 
 Vertragsstaaten
 
@@ -985,6 +971,9 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Kap Verde
+Kasachstan
+Katar
 Kenia
 Kirgisistan
 Kiribati
@@ -1026,10 +1015,13 @@ Cook-Inseln
 Niue
 Tokelau
 Nicaragua
-Niederlande
-Arubac
-Niederländische Antillen
 
+3. April
+1979 N
+18. Mai
+2001
+12. März
+1998
 13. Januar
 1964 N
 31. März
@@ -1081,7 +1073,7 @@ Niederländische Antillen
 15. März
 2005
 3. Juni
-2006
+2006 N
 16. Juni
 2003
 4. März
@@ -1098,9 +1090,13 @@ Niederländische Antillen
 1956
 12. April
 1934
-31. März
-1933
 
+3. April
+1979
+18. Mai
+2002
+12. März
+1999
 13. Januar
 1964
 31. März
@@ -1169,17 +1165,6 @@ Niederländische Antillen
 1956
 12. April
 1935
-31. März
-1934
-1. Januar
-1986
-31. März
-1934
-
-31. März
-
-1933
-
 15
 
 0.822.713.9
@@ -1192,8 +1177,12 @@ Ratifikation
 Nachfolgeerklärung
 (N)
 
-Inkrafttreten
-
+Niederlande
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -1212,6 +1201,7 @@ Rumänien
 Russland
 Salomoninseln
 Sambia
+Samoa
 San Marino
 São Tomé und Príncipe
 Saudi-Arabien
@@ -1231,14 +1221,23 @@ Sri Lanka
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Suriname
-Swasiland
-Syrien
-Tadschikistan
-Tansania
 
+31. März
+31. März
+31. März
+
+16
+
+Inkrafttreten
+
+1933
+1933
+1933
+
+31. März
+1933
+31. März
+1933
 27. Februar
 1961 N
 17. Oktober
@@ -1273,6 +1272,8 @@ Tansania
 6. August
 1985 N
 2. Dezember 1964 N
+30. Juni
+2008
 1. Februar
 1995
 4. Mai
@@ -1307,20 +1308,19 @@ Tansania
 1980 N
 21. Oktober
 1998 N
-5. März
-1997
-18. Juni
-1957
-15. Juni
-1976 N
-26. April
-1978 N
-30. Oktober
-1961 N
-26. November 1993 N
-30. Januar
-1962 N
 
+31. März
+31. März
+31. März
+
+1934
+1934
+1934
+
+31. März
+1934
+31. März
+1934
 27. Februar
 1961
 17. Oktober
@@ -1354,6 +1354,8 @@ Tansania
 6. August
 1985
 2. Dezember 1964
+30. Juni
+2009
 1. Februar
 1996
 4. Mai
@@ -1388,24 +1390,10 @@ Tansania
 1980
 31. Mai
 1995
-5. März
-1998
-18. Juni
-1958
-25. November 1975
-26. April
-1978
-30. Oktober
-1961
-26. November 1993
-30. Januar
-1962
-
-16
 
 0.822.713.9
 
-Zwangs- – oder Pflichtarbeit
+Zwangs- oder Pflichtarbeit
 
 Vertragsstaaten
 
@@ -1415,7 +1403,15 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Südafrika
+Sudan
+Suriname
+Swasiland
+Syrien
+Tadschikistan
+Tansania
 Thailand
+Timor-Leste
 Togo
 Trinidad und Tobago
 Tschad
@@ -1435,20 +1431,31 @@ Vereinigtes Königreich
 Anguilla
 Bermudas
 Britische Jungferninseln
-Brunei
 Falklandinseln
 Gibraltar
-Gilbert- und Ellice-Inseln
 Guernsey
 Insel Man
 Jersey
 Montserrat
 St. Helena
-Vietnam
-Zentralafrikanische Republik
 
+5. März
+1997
+18. Juni
+1957
+15. Juni
+1976 N
+26. April
+1978 N
+30. Oktober
+1961 N
+26. November 1993 N
+30. Januar
+1962 N
 26. Februar
 1969
+16. Juni
+2009
 7. Juni
 1960 N
 24. Mai
@@ -1497,17 +1504,23 @@ Zentralafrikanische Republik
 1931
 3. Juni
 1931
-3. Juni
-1931
-3. Juni
-1931
-5. März
-2007
-27. Oktober
-1960 N
 
+5. März
+1998
+18. Juni
+1958
+25. November 1975
+26. April
+1978
+30. Oktober
+1961
+26. November 1993
+30. Januar
+1962
 26. Februar
 1970
+16. Juni
+2010
 7. Juni
 1960
 24. Mai
@@ -1556,14 +1569,6 @@ Zentralafrikanische Republik
 1932
 3. Juni
 1932
-3. Juni
-1932
-3. Juni
-1932
-5. März
-2008
-27. Oktober
-1960
 
 17
 
@@ -1579,10 +1584,20 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Vietnam
+Zentralafrikanische Republik
 Zypern
 
+5. März
+2007
+27. Oktober
+1960 N
 23. September 1960 N
 
+5. März
+2008
+27. Oktober
+1960
 23. September 1960
 
 *
@@ -1590,21 +1605,15 @@ Zypern
 a
 
 b
-c
 
 18
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Internationalen Arbeitsorganisation: http://www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Vom 3. Juni 1931 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das
-Übereink. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Internationalen Arbeitsorganisation: www.ilo.org/ilolex/french/convdisp1.htm eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Vom 3. Juni 1931 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
+1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
+China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit
+dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Auf Grund einer Erklärung der Volksrepublik China vom 13. Juli 1999 ist das Übereink.
 seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
-Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war,
-die innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd. betrifft nur
-die internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der
-Niederlande.
