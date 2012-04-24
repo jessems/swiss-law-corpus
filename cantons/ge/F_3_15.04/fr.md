@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 15.04"
 title: "Règlement sur la propreté, la salubrité et la sécurité publiques"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/175776/fr"
+version: "2012-04-25"
+source: "https://www.lexfind.ch/tolv/175777/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31451"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 17 juin 1955
 (Entrée en vigueur : 8 juillet 1955)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 125 de la constitution de la République et canton de Genève, du 24 mai 1847, (35)
 arrête :
 
@@ -37,12 +37,11 @@ Art. 3 Projectiles divers
 2 La vente des confettis a lieu au moyen d’emballages dont chacun ne contient que des confettis d’une seule couleur. Sauf autorisation exceptionnelle, la vente et l’usage sur la voie
 publique de confettis et autres objets analogues sont interdits.(22)
 Art. 4 Dépôts divers
-1 Il est interdit de répandre ou déposer sur les voies et promenades publiques, de même que dans les chemins privés, des immondices, balayures, résidus et débris quelconques,
+Il est interdit de répandre ou déposer sur les voies et promenades publiques, de même que dans les chemins privés, des immondices, balayures, résidus et débris quelconques,
 matériaux, ferrailles et autres objets, notamment les récipients à ordures(14) ainsi que toutes matières pouvant produire des émanations désagréables, insalubres ou dangereuses.
-Réclames
-
-2 Sous réserve de l’article 11A du règlement concernant la tranquillité publique et l’exercice des libertés publiques, du 8 août 1956, il est interdit, sous quelque forme que ce soit, de
-distribuer sur la voie publique, sur les emplacements de marché et dans les jardins publics, notamment des réclames, prospectus, échantillons et cadeaux.(27)
+Art. 4A (37) Réclames
+Sous réserve de l’article 5 du règlement d'exécution de la loi sur les manifestations sur le domaine public, du 15 octobre 2008, il est interdit, sous quelque forme que ce soit, de
+distribuer sur la voie publique, sur les emplacements de marché et dans les jardins publics, notamment des réclames, prospectus, échantillons et cadeaux.
 Art. 5 Matériaux de démolition
 1 En cas de démolition, transformation ou réparations d’immeubles, il est interdit de déverser à ciel ouvert des matières pulvérulentes : notamment mortiers et plâtras. Une coulisse et
 un arrosage suffisants sont obligatoires.
@@ -69,9 +68,9 @@ Art. 9A (27) Réparations sur la voie publique
 Tous travaux de réparation ou d’entretien de véhicules sur la voie publique sont interdits, cas d’urgence réservés.
 Art. 10 Transports des détritus (35)
 Le transport sur la voie publique des détritus de cuisine ne peut se faire que dans des récipients hermétiquement fermés.
-Art. 11(24) Fumier(35)
+Art. 11(37) Fumier(35)
 Sauf à la campagne, l’enlèvement et le transport de fumier ne peuvent avoir lieu qu’au moyen de véhicules soigneusement bâchés, les jours ouvrables et en dehors des heures de
-pointe de la circulation, soit de 11 h 30 à 12 h 30, de 13 h 30 à 14 h 30 et de 17 h à 19 h.
+pointe de la circulation, soit de 7 h à 8 h 30, de 11 h 30 à 14 h 30 et de 17 h à 19 h 30.
 Art. 12(28) Os et chiffons
 Tout dépôt intérieur ou extérieur d’os, chiffons ou matières insalubres doit être autorisé par le département chargé de l’environnement (36).
 Art. 13 Cardage
@@ -88,8 +87,8 @@ publique.
 2 Il est interdit de jeter quoi que ce soit par les fenêtres.
 Art. 15B(10) Pigeons
 Il est interdit de déposer, sur le territoire de la ville de Genève et de la ville de Carouge, en quelque endroit que ce soit, de la nourriture destinée aux pigeons bizets, à l’exception de
-graines traitées.
 
+graines traitées.
 Art. 16 Fontaines publiques
 Il est interdit de laver quoi que ce soit dans les bassins des fontaines publiques qui ne sont pas spécialement affectés à cet usage par l’autorité.
 Art. 17 Fumiers
@@ -106,10 +105,10 @@ Art. 19 Balayage des trottoirs
 Sur le territoire de la ville de Genève, ainsi qu’en bordure des routes cantonales, dans toutes les agglomérations, les trottoirs bordant les immeubles et les propriétés doivent être
 balayés avant 8 h 30. Ce travail incombe aux propriétaires, aux locataires d’arcades, aux concierges ou, à leur défaut, à toutes autres personnes désignées à cet effet par le régisseur
 ou par le propriétaire.
-Art. 20
+Art. 20 Etablissements publics(37)
 Les trottoirs situés devant les établissements publics, tels que terrasses de cafés, restaurants et salles de spectacles, doivent être balayés avant 8 h du matin et les détritus doivent être
 déposés dans les poubelles de l’immeuble.
-Art. 21
+Art. 21 Interdiction du balayage à sec (37)
 Le balayage à sec des trottoirs, allées, escaliers et locaux ouverts au public est interdit. Toutefois, en cas de gel, il est toléré pour les trottoirs.
 Art. 22 Nettoyage en cas de neige et verglas
 1 En cas de chute de neige ou de verglas, les trottoirs doivent être nettoyés le plus rapidement possible. Ce travail incombe aux propriétaires, aux locataires d’arcades, aux concierges
@@ -264,8 +263,10 @@ Entrée en vigueur
 01.11.2008
 
 31.08.2010
+18.04.2012
 
 31.08.2010
+25.04.2012
 
 Modifications :
 1. n.t. : 41/3-4
@@ -305,3 +306,6 @@ Modifications :
 35. n.t. : cons., 10 (note), 11 (note), 42;
 a. : 30, 31A
 36. n.t. : rectification selon 7C/1, B 2 05 (12, 17/3)
+37. n. : 4A, 20 (note), 21 (note);
+n.t. : 11;
+a. : 4/2
