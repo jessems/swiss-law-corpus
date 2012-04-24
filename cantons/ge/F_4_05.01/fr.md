@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2011-09-06"
-source: "https://www.lexfind.ch/tolv/174584/fr"
+version: "2012-04-25"
+source: "https://www.lexfind.ch/tolv/174585/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -407,8 +407,19 @@ varier entre 1,50 m et 2 m.
 5 Les propriétaires sont tenus de laisser les communes poser des plaques aux endroits voulus, choisis en
 fonction des bâtiments, sans avoir droit à une indemnité.
 
-Chapitre VI(16) Frais d’intervention
-Art. 45(16) Facturation
+Chapitre VI(22) Intervention
+Art. 45(22) Répartition des interventions
+1 La sécurité civile détermine la répartition des interventions entre les services de défense, selon qu'ils
+
+interviennent seuls ou de manière mixte.
+2 Le commandement de l'intervention échoit au service de défense responsable de l'intervention, selon la
+
+répartition prévue à l'alinéa 1.
+3 Lors d'interventions mixtes selon la répartition prévue à l'alinéa 1, le commandement de l'intervention échoit
+au service d'incendie et de secours.
+4 En tout temps, le commandement de l'intervention peut être délégué à un autre service de défense.
+
+Art. 46(22) Facturation
 1 Les catégories d'intervention des services de défense qui, à teneur de l'article 14B de la loi, peuvent donner
 
 lieu à une participation financière à la charge de leur bénéficiaire, ainsi que leurs tarifs, sont fixés comme suit :
@@ -426,19 +437,19 @@ l'intervention.
 3 La facturation est établie par la commune dont dépend le service de défense qui est intervenu.
 
 Chapitre VII(16) Directives techniques
-Art. 46(16)
-
+Art. 47(22) Etablissement des directives techniques(22)
 Le département de l’intérieur et de la mobilité(20) établit les directives techniques nécessaires à l’application
+
 du présent règlement.
 
 Chapitre VIII(16) Dispositions finales et transitoires
-Art. 47(16) Clause abrogatoire
+Art. 48(22) Clause abrogatoire
 Les règlements suivants sont abrogés :
 a) le règlement d’exécution de la loi sur la défense contre les incendies et les sinistres dus aux éléments
 naturels, du 4 octobre 1960;
 b) le règlement concernant les entreprises et exploitations publiques ou privées importantes ou
 présentant des risques spéciaux en matière de défense contre l’incendie, du 12 mai 1970.
-Art. 48(16) Entrée en vigueur
+Art. 49(22) Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er août 1990.
 
@@ -470,6 +481,7 @@ La consigne doit être protégée par une vitre ou du plexiglas et placée notam
 Le graphisme officiel est représenté aux points 1.10 à 1.14. Le fond est blanc, les flammes sont rouge orangé,
 le texte est noir et les logos en couleurs.
 Des consignes particulières peuvent être réalisées mais doivent toujours obtenir l'approbation du service de la
+
 police du feu avant leur impression.(17)
 1.5. Consigne pour hôtels, pensions, hôpitaux et assimilés
 1.6. Consigne « réception »
@@ -478,7 +490,6 @@ comment :
 – l’alarme est annoncée depuis les chambres, couloirs ou autres locaux (téléphone, etc.);
 – l’alarme est transmise aux sapeurs-pompiers :
 par bouton-poussoir d’alarme directe et par appel téléphonique No 118;
-
 – le personnel de sécurité est alerté;
 
 – l’évacuation du personnel ou le transfert des patients sont ordonnés et réalisés (directives nos 2 et 4).
@@ -1385,3 +1396,10 @@ sur décision du DIM
 06.09.2011
 
 06.09.2011
+
+22. n. : (d. : 45-48 >> 46-49) 45, 47 (note);
+n.t. : chap. VI
+
+18.04.2012
+
+25.04.2012
