@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protocole du 24 juin 1998 à la Convention sur la pollution atmosphérique transfrontière à longue distance, de 1979, relatif aux polluants organiques persistants (avec annexes)"
 lang: "fr"
-version: "2010-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20101213/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20101213-fr-pdf-a.pdf"
+version: "2012-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20120426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20120426-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,9 +22,9 @@ Approuvé par l’Assemblée fédérale le 19 septembre 20001
 Instrument de ratification déposé par la Suisse le 14 novembre 2000
 Entré en vigueur pour la Suisse le 23 octobre 2003
 
-(Etat le 13
+(Etat le 26
 
-décembre 2010)
+avril 2012)
 
 Les Parties,
 déterminées à appliquer la Convention du 13 novembre 1979 sur la pollution atmosphérique transfrontière à longue distance2,
@@ -58,7 +58,7 @@ RS 0.814.32
 
 0.814.325
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 réaffirmant que les Etats, conformément à la Charte des Nations Unies du 26 juin
 19453 et aux principes du droit international, ont le droit souverain d’exploiter leurs
@@ -100,7 +100,7 @@ et technique afin de parvenir à mieux comprendre ces questions,
 RS 0.120
 RS 0.814.05
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 
@@ -160,7 +160,7 @@ RS 0.814.322
 
 0.814.325
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 9. On entend par «émission» le rejet dans l’atmosphère d’une substance à partir
 d’une source ponctuelle ou diffuse;
@@ -218,7 +218,7 @@ déchets dangereux, en particulier de la Convention de Bâle sur le
 contrôle des mouvements transfrontières de déchets dangereux et de
 leur élimination;
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 c)
 
@@ -268,7 +268,7 @@ l’annexe V. Toute Partie peut, sinon, appliquer des stratégies de réduction 
 
 0.814.325
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 v)
 
@@ -319,7 +319,7 @@ publique, à condition:
 i) que la Partie concernée ne dispose d’aucun autre moyen approprié pour
 faire face à la situation;
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 
@@ -389,7 +389,7 @@ par. 3 ci-dessus.
 0.814.325
 Art. 5
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Echange d’informations et de technologies
 
@@ -459,7 +459,7 @@ Protocole à son égard, élabore des stratégies, politiques et programmes afin
 s’acquitter des obligations qu’elle a contractées en vertu du présent Protocole.
 8
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 
@@ -530,7 +530,7 @@ les méthodes permettant de prendre en considération les facteurs socioéconomi
 
 0.814.325
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 f)
 
@@ -587,7 +587,7 @@ seront conformes à la décision relative à la présentation et à la teneur de
 
 10
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 
@@ -639,7 +639,7 @@ règlement ci-après ou les deux à l’égard de toute Partie acceptant la mêm
 
 0.814.325
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 a)
 
@@ -693,7 +693,7 @@ jour qui suit la date à laquelle deux tiers des Parties ont déposé leur instr
 d’acceptation de ces amendements auprès du Dépositaire. Les amendements entrent
 12
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 
@@ -746,7 +746,7 @@ individuellement.
 0.814.325
 Art. 16
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Ratification, acceptation, approbation et adhésion
 
@@ -794,7 +794,7 @@ Fait à Aarhus (Danemark) le vingt-quatre juin mil neuf cent quatre-vingt-dix-hu
 
 14
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 Annexe I
@@ -886,7 +886,7 @@ l’utilisation
 
 Substance
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Régime d’application
 Mettre fin à
@@ -963,7 +963,7 @@ a
 Les Parties conviennent de réévaluer dans le cadre du Protocole avant
 le 31 déc. 2004 la production et l’utilisation de polychloroterphényles et d’«ugilec».
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 Annexe II
@@ -1044,7 +1044,7 @@ des grumes.
 
 Substance
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Régime d’application
 Réservée aux utilisations ci-après
@@ -1104,7 +1104,7 @@ appareils visés à l’al. a) de façon
 Les Parties conviennent de réévaluer dans le cadre du Protocole avant
 le 31 déc. 2004 la production et l’utilisation de polychloroterphényles et d’«ugilec».
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 Annexe III
@@ -1150,7 +1150,7 @@ remplacés par un nombre d’atomes de chlore allant de un à huit.
 
 0.814.325
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe IV
 
@@ -1189,7 +1189,7 @@ déchets dangereux (incinération de plus de 1 t/h)
 
 20
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 Annexe V6
@@ -1250,7 +1250,7 @@ pour le Canada et la République tchèque (RO 2011 623). Ces deux Etats continue
 
 0.814.325
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 –
 
@@ -1325,7 +1325,7 @@ les hydrocarbures aromatiques polycycliques (HAP).
 Les définitions correspondantes sont fournies à l’annexe III du présent Protocole.
 22
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 
@@ -1396,7 +1396,7 @@ la combustion de combustibles chlorés dans les fours.
 
 0.814.325
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe VI
 
@@ -1419,7 +1419,7 @@ pour les sources fixes existantes: huit ans après la date d’entrée en vigueu
 du présent Protocole. Au besoin, ce délai pourra être prolongé pour des
 sources fixes particulières existantes conformément au délai d’amortissement prévu à cet égard par la législation nationale.
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 Annexe VII7
@@ -1434,7 +1434,7 @@ primitive (voir RO 2003 4425).
 
 0.814.325
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe VIII
 
@@ -1484,11 +1484,11 @@ total des émissions de HAP (tels qu’ils sont définis à l’annexe III)
 
 26
 
-Pollution atmosphérique transfrontière à longue distance - Prot. de 1998
+Pollution atmosphérique transfrontière à longue distance. Prot. de 1998
 
 0.814.325
 
-Champ d'application le 5 décembre 20078
+Champ d'application le 26 avril 20128
 Etats parties
 
 Ratification
@@ -1502,6 +1502,7 @@ Canada
 Chypre
 Croatie
 Danemark
+Espagne*
 Estonie*
 Finlande*
 France
@@ -1512,12 +1513,15 @@ Lettonie
 Liechtenstein*
 Lituanie
 Luxembourg*
+Macédoine
 Moldova
+Monténégro
 Norvège*
-Pays-Basa
+Pays-Bas* a
 République tchèque
 Roumanie*
 Royaume-Uni
+Serbie
 Slovaquie*
 Slovénie
 Suède
@@ -1532,6 +1536,7 @@ Union européenne
 2 septembre
 6 septembre
 6 juillet
+15 février
 11 mai
 3 septembre
 25 juillet
@@ -1542,12 +1547,15 @@ Union européenne
 23 décembre
 16 juin
 1er mai
+1er novembre
 1er octobre
+9 février
 16 décembre
 23 juin
 6 août
 5 septembre
 2 septembre
+26 mars
 30 décembre
 15 novembre
 19 janvier
@@ -1570,6 +1578,7 @@ Entrée en vigueur
 2004
 2007
 2001
+2011
 2005 A
 2002
 2003
@@ -1580,12 +1589,15 @@ Entrée en vigueur
 2003
 2006
 2000
+2010 A
 2002
+2012 A
 1999
 2000
 2002
 2003
 2005
+2012 A
 2002
 2005
 2000
@@ -1606,6 +1618,8 @@ Entrée en vigueur
 5 décembre 2007
 23 octobre
 2003
+16 mai
+2011
 9 août
 2005
 23 octobre
@@ -1624,8 +1638,12 @@ Entrée en vigueur
 14 septembre 2006
 23 octobre
 2003
+30 janvier
+2011
 23 octobre
 2003
+9 mai
+2012
 23 octobre
 2003
 23 octobre
@@ -1635,6 +1653,8 @@ Entrée en vigueur
 23 octobre
 2003
 1er décembre 2005
+24 juin
+2012
 23 octobre
 2003
 13 février
@@ -1649,12 +1669,12 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
+http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
-
+RO 2003 4425, 2005 4445, 2008 4139 et 2012 2565.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 27
 
@@ -1662,4 +1682,4 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 28
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
