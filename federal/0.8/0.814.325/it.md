@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protocollo del 24 giugno 1998 alla Convenzione del 1979 sull'inquinamento atmosferico attraverso le frontiere a lunga distanza, relativo agli inquinanti organici persistenti (con Allegati)"
 lang: "it"
-version: "2010-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20101213/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20101213-it-pdf-a.pdf"
+version: "2012-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20120426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20120426-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 19 settembre 20002
 Ratificato con strumenti depositati dalla Svizzera il 14 novembre 2000
 Entrato in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 13 dicembre 2010)
+(Stato 26 aprile 2012)
 
 Le Parti,
 determinate ad applicare la Convenzione del 13 novembre 19793 sull’inquinamento
@@ -1489,15 +1489,17 @@ delle emissioni di HAP (come definiti all’annesso III).
 
 26
 
-0.814.325
-
 Inquinanti organici persistenti. Prot. del 1998
 
-Campo d'applicazione il 5 dicembre 20079
+0.814.325
+
+Campo d'applicazione il 26 aprile 20129
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+
+Entrata in vigore
 
 Austria*
 Belgio
@@ -1517,84 +1519,74 @@ Lettonia
 Liechtenstein*
 Lituania
 Lussemburgo*
+Macedonia
 Moldova
+Montenegro
 Norvegia*
-Paesi Bassia
+Paesi Bassi* a
 Regno Unito
 Romania*
+Serbia
 Slovacchia*
 Slovenia
+Spagna*
 Svezia
 Svizzera
 Ungheria
 Unione europea
 
 27 agosto
+2002
 25 maggio
-5 dicembre
-18 dicembre
+2006
+5 dicembre 2001
+18 dicembre 1998
 6 agosto
-2 settembre
-6 settembre
+2002
+2 settembre 2004
+6 settembre 2007
 6 luglio
+2001
 11 maggio
-3 settembre
-25 luglio
-25 aprile
-29 maggio
-20 giugno
-28 ottobre
-23 dicembre
-16 giugno
-1° maggio
-1° ottobre
-16 dicembre
-23 giugno
-2 settembre
-5 settembre
-30 dicembre
-15 novembre
-19 gennaio
-14 novembre
-7 gennaio
-30 aprile
-
-*
-
-a
-
-9
-
-Entrata in vigore
-
-2002
-2006
-2001
-1998
-2002
-2004
-2007
-2001
 2005 A
-2002
+3 settembre 2002
+25 luglio
 2003
+25 aprile
 2002
+29 maggio
 2003
+20 giugno
 2006
+28 ottobre
 2004
-2003
+23 dicembre 2003
+16 giugno
 2006
+1° maggio
 2000
+1° novembre 2010 A
+1° ottobre
 2002
-1999
+9 febbraio
+2012 A
+16 dicembre 1999
+23 giugno
 2000
-2005
-2003
-2002
-2005
+2 settembre 2005
+5 settembre 2003
+26 marzo
+2012 A
+30 dicembre 2002
+15 novembre 2005
+15 febbraio
+2011
+19 gennaio
 2000
-2000
+14 novembre 2000
+7 gennaio
 2004
+30 aprile
 2004
 
 23 ottobre
@@ -1615,13 +1607,17 @@ Entrata in vigore
 22 marzo
 14 settembre
 23 ottobre
+30 gennaio
 23 ottobre
+9 maggio
 23 ottobre
 23 ottobre
 1° dicembre
 23 ottobre
+24 giugno
 23 ottobre
 13 febbraio
+16 maggio
 23 ottobre
 23 ottobre
 6 aprile
@@ -1645,27 +1641,34 @@ Entrata in vigore
 2004
 2006
 2003
+2011
 2003
+2012
 2003
 2003
 2005
 2003
+2012
 2003
 2006
+2011
 2003
 2003
 2004
 2004
+
+*
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si
-possono consultare sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ od ottenere presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
-Al Regno in Europa.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
+9
+
+RU 2003 4425, 2005 4445, 2008 4139 e 2012 2565.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (www.dfae.admin.ch/trattati).
 
 27
 
