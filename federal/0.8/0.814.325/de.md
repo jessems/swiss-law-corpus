@@ -4,8 +4,8 @@ sr: "0.814.325"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/664"
 title: "Protokoll vom 24. Juni 1998 zu dem Übereinkommen von 1979 über weiträumige grenzüberschreitende Luftverunreinigung, betreffend persistente organische Schadstoffe (mit Anhängen)"
 lang: "de"
-version: "2010-12-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20101213/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20101213-de-pdf-a.pdf"
+version: "2012-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/664/20120426/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-664-20120426-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. September 20002
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. November 2000
 In Kraft getreten für die Schweiz am 23. Oktober 2003
 
-(Stand am 13. Dezember 2010)
+(Stand am 26. April 2012)
 
 Die Vertragsparteien,
 entschlossen, das Übereinkommen vom 13. November 19793 über weiträumige
@@ -1451,7 +1451,7 @@ Kategorie bei einer Vertragspartei nicht signifikant zu den PAK-Gesamtemissionen
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 5. Dezember 20079
+Geltungsbereich am 26. April 20129
 Vertragsstaaten
 
 Ratifikation
@@ -1475,15 +1475,19 @@ Lettland
 Liechtenstein*
 Litauen
 Luxemburg*
+Mazedonien
 Moldau
-Niederlande
+Montenegro
+Niederlande* a
 Norwegen*
 Österreich*
 Rumänien*
 Schweden
 Schweiz
+Serbien
 Slowakei*
 Slowenien
+Spanien*
 Tschechische Republik
 Ungarn
 Vereinigtes Königreich
@@ -1516,8 +1520,11 @@ Zypern
 2006
 1. Mai
 2000
+1. November 2010 B
 1. Oktober
 2002
+9. Februar
+2012 B
 23. Juni
 2000
 16. Dezember 1999
@@ -1527,8 +1534,12 @@ Zypern
 19. Januar
 2000
 14. November 2000
+26. März
+2012 B
 30. Dezember 2002
 15. November 2005
+15. Februar
+2011
 6. August
 2002
 7. Januar
@@ -1565,6 +1576,12 @@ Zypern
 14. September 2006
 23. Oktober
 2003
+30. Januar
+2011
+23. Oktober
+2003
+9. Mai
+2012
 23. Oktober
 2003
 23. Oktober
@@ -1577,12 +1594,14 @@ Zypern
 2003
 23. Oktober
 2003
-23. Oktober
-2003
+24. Juni
+2012
 23. Oktober
 2003
 13. Februar
 2006
+16. Mai
+2011
 23. Oktober
 2003
 6. April
@@ -1592,15 +1611,18 @@ Zypern
 
 *
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+a
 
 9
 
-AS 2003 4481 und 2005 4445. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/eda/vertraege).
-
 28
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
+Für das Königreich in Europa.
+
+AS 2003 4425, 2005 4445, 2008 4139 und 2012 2565. Eine aktualisierte Fassung des
+Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/eda/vertraege).
