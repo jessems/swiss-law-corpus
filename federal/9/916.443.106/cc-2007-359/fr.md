@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2012-04-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120406/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120406-fr-pdf-a.pdf"
+version: "2012-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120427-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 6 avril 2012)
+du 16 mai 2007 (Etat le 27 avril 2012)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -185,8 +185,8 @@ La présente ordonnance entre en vigueur le 1er juillet 2007.
 
 Introduit par le ch. I de l’O du DFE du 27 août 2008, en vigueur depuis le 1er oct. 2008
 (RO 2008 4443).
-Introduit par le ch. I de l’O du DFE du 8 avril 2009, en vigueur depuis le
-1er mai 2009 (RO 2009 1619).
+Introduit par le ch. I de l’O du DFE du 8 avril 2009, en vigueur depuis le 1er mai 2009
+(RO 2009 1619).
 Les mod. peuvent être consultées au RO 2007 2717.
 Abrogé par le ch. I de l’O du DFE du 31 oct. 2008, avec effet au 1er janv. 2009
 (RO 2008 5273).
@@ -253,18 +253,18 @@ modifiée en dernier lieu par le règlement d’exécution
 
 4
 
-Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097).
-Mise à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), du 10 déc.
-2010 (RO 2010 6291), le ch. I al. 1 de l’O de l’OVF du 2 mars 2011 (RO 2011 947),
-le ch. I des O de l’OVF du 25 mai 2011 (RO 2011 2337), du 3 août 2011 (RO 2011
-3729), du 15 août 2011 (RO 2011 3799 3803), du 26 sept. 2011 (RO 2011 4471),
-du 17 oct. 2011 (RO 2011 4595), du 19 oct. 2011 (RO 2011 4597), du 25 oct. 2011
-(RO 2011 4775), du 8 nov. 2011 (RO 2011 4955), du 10 nov. 2011 (RO 2011 5041),
-du 21 nov. 2011 (RO 2011 5479), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012
-(RO 2012 461), le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 803), le ch. II de l’O
-du DFE du 13 fév. 2012 (RO 2012 807), le ch. I de l’O de l’OVF du 14 fév. 2012
-(RO 2012 809), du 28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607),
-et du 5 avril 2012, en vigueur depuis le 6 avril 2012 (RO 2012 1771).
+Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097). Mise
+à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), du 10 déc. 2010
+(RO 2010 6291), le ch. I al. 1 de l’O de l’OVF du 2 mars 2011 (RO 2011 947), le ch. I
+des O de l’OVF du 25 mai 2011 (RO 2011 2337), du 3 août 2011 (RO 2011 3729), du
+15 août 2011 (RO 2011 3799 3803), du 26 sept. 2011 (RO 2011 4471), du 17 oct. 2011
+(RO 2011 4595), du 19 oct. 2011 (RO 2011 4597), du 25 oct. 2011 (RO 2011 4775), du
+8 nov. 2011 (RO 2011 4955), du 10 nov. 2011 (RO 2011 5041), du 21 nov. 2011
+(RO 2011 5479), du 29 déc. 2011 (RO 2012 375), du 16 janv. 2012 (RO 2012 461),
+le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 803), le ch. II de l’O du DFE du
+13 fév. 2012 (RO 2012 807), le ch. I de l’O de l’OVF du 14 fév. 2012 (RO 2012 809), du
+28 fév. 2012 (RO 2012 961), du 29 mars 2012 (RO 2012 1607), du 5 avril 2012
+(RO 2012 1771) et du 26 avril 2012, en vigueur depuis le 27 avril 2012 (RO 2012 2413).
 
 Ordonnance sur les contrôles OITE
 
@@ -546,11 +546,8 @@ Décision 2006/766/CE de la Commission du 6 novembre 2006
 établissant les listes des pays tiers et territoires en provenance
 desquels l’importation de mollusques bivalves, d’échinodermes, de tuniciers, de gastéropodes marins et de produits de
 la pêche est autorisée, JO L 320 du 18.11.2006, p. 53;
-modifiée en dernier lieu par la décision 2011/131/UE de la
-Commission du 25 février 2011 modifiant l’annexe II de la
-décision 2006/766/CE en ce qui concerne l’inclusion des Fidji
-dans la liste des pays tiers et territoires en provenance desquels
-l’importation des produits de la pêche destinés à la consommation humaine est autorisée, JO L 53 du 26.02.2011, p.73.
+modifiée en dernier lieu par la décision d’exécution
+2012/203/UE, JO L 109 du 21.4.2012, p. 24.
 
 8
 
@@ -1448,6 +1445,16 @@ Commission du 30 novembre 2010 modifiant les décisions
 2009/494/CE relatives à l’influenza aviaire, JO L 316 du
 2.12.2010, p. 10.
 
+20
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
+
 3. mollusques bivalves
 vivants
 
@@ -1456,19 +1463,9 @@ Décision 2008/866/CE de la Commission du 12 novembre
 l’importation de certains mollusques bivalves destinés à la
 consommation humaine en provenance du Pérou, JO L 307 du
 18.11.2008, p. 9;
-
-20
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif de l’UE
-
 modifiée en dernier lieu par la décision d’exécution
 2011/723/UE, JO L 288 du 5.11.2011, p. 26.
+
 4. produits de la pêche et
 de l’aquaculture
 
@@ -1514,6 +1511,16 @@ et suspendant les importations dans la Communauté de lots de
 certains animaux d’aquaculture en provenance de Malaisie,
 version du JO L 337 du 16.12.2008, p. 76.
 
+21
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif de l’UE
+
 6. denrées alimentaires ou
 aliments pour animaux
 contenant du lait ou des
@@ -1524,16 +1531,6 @@ Règlement (CE) no 1135/2009 de la Commission du
 particulières et abrogeant la décision 2008/798/CE, version du
 JO L 311 du 26.11.2009, p. 3, rectifié au JO L 161 du
 29.6.2010, p. 12
-
-21
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif de l’UE
 
 7. produits d’origine animale
 destinés à l’alimentation

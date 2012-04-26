@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2012-04-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120406/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120406-it-pdf-a.pdf"
+version: "2012-04-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20120427/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20120427-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 6 aprile 2012)
+del 16 maggio 2007 (Stato 27 aprile 2012)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -261,8 +261,9 @@ del 3 ago. 2011 (2011 3729), del 26 set. 2011 (RU 2011 4471), del 17 ott. 2011 (
 2011 (RU 2011 4955), del 10 nov. 2011 (RU 2011 5041), del 29 dic. 2011 (RU 2012
 375), del 16 gen. 2012 (RU 2012 461), del 14 feb. 2012, (RU 2012 803), dal n. II dell’O
 del DFE del 13 feb. 2012 (RU 2012 807), dai n. I delle O dell’UFV del 14 feb. 2012
-(RU 2012 809), del 28 feb. 2012 (RU 2012 961), del 29 mar. 2012 (RU 2012 1607), e
-del 5 apr. 2012, in vigore dal 6 apr. 2012 (RU 2012 1771).
+(RU 2012 809), del 28 feb. 2012 (RU 2012 961), del 29 mar. 2012 (RU 2012 1607), del
+5 apr. 2012 (RU 2012 1771) e del 26 apr. 2012, in vigore dal 27 apr. 2012 (RU 2012
+2413).
 
 916.443.106
 
@@ -540,10 +541,8 @@ Decisione 2006/766/CE della Commissione, del 6 novembre
 cui sono autorizzate le importazioni di molluschi bivalvi,
 echinodermi, tunicati, gasteropodi marini e prodotti della
 pesca, GU L 320 del 18.11.2006, pag. 53;
-modificata in ultimo dalla decisione 2011/131/UE della Commissione, del 25 febbraio 2011, che modifica l’allegato II della
-decisione 2006/766/CE per quanto concerne l’inserimento delle
-Figi nell’elenco dei paesi terzi e dei territori da cui sono autorizzate le importazioni di prodotti della pesca destinati al
-consumo umano, GU L 53 del 26.02.2011, pag. 73.
+modificata in ultimo dalla decisione di esecuzione
+2012/203/UE, GU L 109 del 21.4.2012, pag. 24.
 
 17. cani, gatti e furetti
 
