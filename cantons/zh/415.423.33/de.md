@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.423.33"
 title: "Promotionsverordnung über das Doktorat in Neuroökonomie an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/415.423.33-071.html"
+version: "2012-05-01"
+source: "https://zh.odat.ch/cc/415.423.33-077.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23792"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,10 +42,10 @@ Die Fakultät erlässt eine Doktoratsordnung, welche die ausführenden Bestimmun
 
 ###### § 5 Doktoratsausschuss
 
-<sup>1</sup> Die Fakultät bestimmt für das Doktorat in Neuroökonomie einen Doktoratsausschuss, welcher aus zwei Professorinnen oder Professoren und einer oder einem Vorsitzenden besteht. Der Doktoratsausschuss hat folgende Aufgaben:
+<sup>1</sup> Die Fakultät bestimmt für das Doktorat in Neuroökonomie einen Doktoratsausschuss, welcher aus zwei Professorinnen oder Professoren und einer oder einem Vorsitzenden besteht. Der Doktoratsausschuss hat folgende Aufgaben:[^3]
 
 - a. Zulassungsentscheide gemäss §§ 6–9,
-- b. Bestimmung der Betreuung gemäss §§ 10–11,
+- b. Entscheide im Zusammenhang mit der Beurteilung der Dissertation gemäss §§ 28–31,
 - c. Festsetzung des Termins zur Verteidigung gemäss § 34,
 - d. Nachträgliche Änderungen bei der genehmigten Dissertation gemäss § 38,
 - e. Anträge im Zusammenhang mit der Erbringung, Anerkennung und Anrechnung von Leistungen.
@@ -70,7 +70,7 @@ Die Fakultät erlässt eine Doktoratsordnung, welche die ausführenden Bestimmun
 
 <sup>1</sup> Neben den formalen und inhaltlichen Kriterien gemäss § 6 Abs. 1 muss folgende Zulassungsvoraussetzung erfüllt sein: Eine Professorin oder ein Professor des Lehrbereichs erklärt sich bereit, die Dissertation der Bewerberin oder des Bewerbers als Referentin oder Referent zu betreuen.
 
-<sup>2</sup> Die Zuteilung einer Betreuerin oder eines Betreuers erfolgt bei der Zulassung.
+<sup>2</sup> Die Zuteilung einer Referentin oder eines Referenten erfolgt bei der Zulassung.[^3]
 
 <sup>3</sup> Die Zulassung kann vom Nachweis ausreichender Sprachkenntnisse abhängig gemacht werden.
 
@@ -78,7 +78,7 @@ Die Fakultät erlässt eine Doktoratsordnung, welche die ausführenden Bestimmun
 
 <sup>1</sup> Abhängig von der Qualifikation und den Vorkenntnissen der Bewerberin oder des Bewerbers kann der Doktoratsausschuss die Zulassung an Bedingungen und/oder Auflagen knüpfen. Auflagen können während der Doktoratsstufe, Bedingungen müssen vor Eintritt in die Doktoratsstufe erfüllt werden. Wer die Auflagen oder die Bedingungen nicht innerhalb der in der Doktoratsordnung genannten Bestimmungen erfüllt, wird zum Doktoratsprogramm an der Universität Zürich nicht zugelassen oder vom Doktoratsprogramm ausgeschlossen.
 
-<sup>2</sup> Bringt eine Bewerberin oder ein Bewerber einschlägige wissenschaftliche Vorkenntnisse auf Doktoratsstufe mit, so kann die oder der Vorsitzende des Doktoratsausschusses bereits erbrachte Leistungen dem curricularen Anteil der Doktoratsstufe anrechnen (vgl. § 22).
+<sup>2</sup> ...[^4]
 
 ###### § 9 Zulassungshindernisse
 
@@ -117,13 +117,13 @@ Wer an der Wirtschaftswissenschaftlichen Fakultät oder in einem gleichen oder g
 
 <sup>2</sup> Inhalte und Umfang des Lehrveranstaltungsprogramms werden in der Doktoratsordnung festgelegt.
 
-###### § 13 Dauer
+###### § 13[^3] Dauer
 
-<sup>1</sup> Das Doktorat dauert drei bis maximal sechs Jahre. Es beginnt mit den Lehrveranstaltungen des ersten Semesters und endet mit dem Tag der Anmeldung zum Doktoratsabschluss.
+<sup>1</sup> Das Doktorat dauert maximal sechs Jahre. Es beginnt mit den Lehrveranstaltungen des ersten Semesters und endet mit dem Tag der Anmeldung zum Doktoratsabschluss.
 
 <sup>2</sup> Bei einem Überschreiten der maximalen Studiendauer gilt das Doktorat als nicht bestanden und hat den Ausschluss vom Doktorat in Neuroökonomie bzw. der Wirtschaftswissenschaften zur Folge.
 
-<sup>3</sup> Die oder der Vorsitzende des Doktoratsausschusses entscheidet in begründeten Fällen auf schriftlichen Antrag über eine Verlängerung der maximalen Studiendauer.
+<sup>3</sup> Die oder der Vorsitzende des Doktoratsausschusses entscheidet auf schriftlichen Antrag in begründeten Fällen über eine Verlängerung der maximalen Studiendauer.
 
 # VI. Module und ECTS Credits
 
@@ -133,9 +133,9 @@ Wer an der Wirtschaftswissenschaftlichen Fakultät oder in einem gleichen oder g
 
 <sup>2</sup> Die Doktoratsordnung kann eine Frist festlegen, in der die Pflichtmodule erfolgreich abgeschlossen sein müssen. Wird die Frist überschritten, gilt die Leistung als nicht erbracht und hat den Ausschluss vom Doktorat in Neuroökonomie bzw. der Wirtschaftswissenschaften zur Folge.
 
-###### § 15 Information
+###### § 15[^3] Information
 
-Für jedes Modul wird insbesondere in geeigneter Form bekannt gegeben, welche Qualifikationen es vermittelt, unter welchen Voraussetzungen es absolviert werden kann, wie viele ECTS Credits erworben werden können und welche Leistungen für das Bestehen erforderlich sind.
+Für jedes Modul wird in geeigneter Form bekannt gegeben, welche Qualifikationen es vermittelt, unter welchen Voraussetzungen es absolviert werden kann, wie viele ECTS Credits erworben werden können und welche Leistungen für das Bestehen erforderlich sind.
 
 ###### § 16 Leistungsbewertung
 
@@ -173,7 +173,7 @@ Für das Absolvieren jedes Moduls ist eine Anmeldung erforderlich. Modalitäten 
 
 <sup>1</sup> Tritt vor Beginn eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist dem Dekanat unverzüglich ein schriftlich begründetes Abmeldegesuch einzureichen.
 
-<sup>2</sup> Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während eines Leistungsnachweises ein, so ist dies der Prüferin oder dem Prüfer schriftlich mitzuteilen. Das Abmeldungsgesuch bzw. die schriftliche Mitteilung ist innerhalb von zwei Arbeitstagen zusammen mit den entsprechenden Bestätigungen (z. B. Arztzeugnisse) dem Dekanat einzureichen.
+<sup>2</sup> Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während eines Leistungsnachweises ein, so ist dies der Prüferin oder dem Prüfer schriftlich mitzuteilen. Das Abmeldungsgesuch bzw. die schriftliche Mitteilung ist innerhalb von zwei Arbeitstagen zusammen mit den entsprechenden Bestätigungen (z.B. Arztzeugnisse) dem Dekanat einzureichen.
 
 <sup>3</sup> Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis vorzulegen. In Zweifelsfällen kann die oder der Vorsitzende des Doktoratsausschusses eine Ärztin oder einen Arzt seines Vertrauens beiziehen.
 
@@ -208,6 +208,10 @@ Für das Absolvieren jedes Moduls ist eine Anmeldung erforderlich. Modalitäten 
 <sup>1</sup> Nach Abschluss jedes Semesters erhalten die Doktorierenden einen Leistungsausweis («Transcript of Records») ihrer bisherigen Leistungen. Dieser enthält eine Aufstellung über alle bisher absolvierten Module mit den dafür vergebenen ECTS Credits und Noten. Er weist sowohl die bestandenen als auch die nicht bestandenen Module aus.
 
 <sup>2</sup> Allfällige Unstimmigkeiten bezüglich der neu ausgewiesenen Leistungen sind dem Dekanat innerhalb von 30 Tagen schriftlich zur Prüfung anzuzeigen. Der Entscheid des Dekanats unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
+
+###### § 23a[^5] Prüfungseinsicht
+
+Zur Sicherstellung der Geheimhaltung von Prüfungsfragen können die Herausgabe der Prüfungsunterlagen und die Herstellung von Kopien oder Abschriften eingeschränkt oder verweigert sowie die Dauer der Einsichtnahme beschränkt werden.
 
 ###### § 24 Betrugshandlungen
 
@@ -302,7 +306,7 @@ Eine ungenügende Dissertation muss innerhalb eines Jahres überarbeitet und ern
 
 ###### § 35 Benotung und Prädikate
 
-Für die Bewertung wird die Gesamtnote aus der Note der Verteidigung und dem Durchschnitt der Gutachten zur Dissertation im Verhältnis 1:3 gewichtet. Für die Gesamtnote wird ein Prädikat verliehen:
+Für die Bewertung wird die Gesamtnote aus der Note der Verteidigung und dem Durchschnitt der Gutachten zur Dissertation im Verhältnis 1: 3 gewichtet. Für die Gesamtnote wird ein Prädikat verliehen:
 
 5,5 bis 6: summa cum laude (mit Auszeichnung),
 
@@ -352,7 +356,7 @@ Nach der Promotionssitzung des Fakultätsausschusses wird der Kandidatin oder de
 
 <sup>3</sup> Mit der Urkunde wird eine durch die Universität autorisierte englische Übersetzung der Urkunde durch die Abteilung Studierende abgegeben.
 
-<sup>4</sup> Die Führung des Titels «Dr. sc.» vor Aushändigung der Urkunde ist untersagt.
+<sup>4</sup> Die Führung des Titels «Dr. sc.» vor Aushändigung der Urkunde ist untersagt. Die Verwendung von «Dr. des.» ist nicht erlaubt.[^3]
 
 ###### § 43 Diploma Supplement (Diplomzusatz)
 
@@ -366,3 +370,6 @@ Fälle, die von dieser Promotionsverordnung nicht oder nicht ausreichend erfasst
 
 [^1]: OS 65, 719; Begründung siehe ABl 2010, 2243.
 [^2]: Inkrafttreten: 1. Januar 2011.
+[^3]: Fassung gemäss URB vom 23. Januar 2012 (OS 67, 132; ABl 2012, 120). In Kraft seit 1. Mai 2012.
+[^4]: Aufgehoben durch URB vom 23. Januar 2012 (OS 67, 132; ABl 2012, 120). In Kraft seit 1. Mai 2012.
+[^5]: Eingefügt durch URB vom 23. Januar 2012 (OS 67, 132; ABl 2012, 120). In Kraft seit 1. Mai 2012.
