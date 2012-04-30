@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordonnance de l'OFCOM du 9 mars 2007 sur la gestion des fréquences et les concessions de radiocommunication (OOGC)"
 short: "OOGC"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20120101-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de radiocommunication
 
 784.102.11
 
-du 9 mars 2007 (Etat le 1er janvier 2012)
+du 9 mars 2007 (Etat le 1er mai 2012)
 
 L’Office fédéral de la communication,
 vu les art. 8, al. 2, 10, al. 4, 12, 16 al. 1, 32, et 56, al. 2, de l’ordonnance du
@@ -774,8 +774,8 @@ Applications inductives
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 sept. 2007 (RO 2007 4429). Mise à jour selon le ch. II de l’O de l’OFCOM du 30 nov. 2007,
 (RO 2007 7087), le ch. I des O de l’OFCOM du 28 avril 2008 (RO 2008 1915) du 5 déc. 2008 (RO 2008 6475), le ch. II al. 1 de l’O de l’OFCOM du
 18 mars 2009 (RO 2009 1089), le ch. I des O de l’OFCOM du 17 août 2009 (RO 2009 4231), du 4 déc. 2009 (RO 2009 6545), du 15 mars 2010 (RO 2010 961),
-du 16 août 2010 (RO 2010 3551), du 1er nov. 2010 (RO 2010 5069), du 7 avril 2011 (RO 2011 1395), du 5 sept. 2011 (RO 2011 4341) et le ch. II de l’O de
-l’OFCOM du 14 nov. 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 5267).
+du 16 août 2010 (RO 2010 3551), du 1er nov. 2010 (RO 2010 5069), du 7 avril 2011 (RO 2011 1395), du 5 sept. 2011 (RO 2011 4341), le ch. II de l’O de
+l’OFCOM du 14 nov. 2011 (RO 2011 5267) et le ch. I de l’O de l’OFCOM du 12 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1923).
 Voir RS 784.101.21 annexe 2
 
 784.102.11
@@ -2584,6 +2584,20 @@ Applications ferroviaires (AVI)
 
 1002-01
 
+2483,500
+
+– 2500,000
+
+MHz
+
+mW EIRP
+
+Implants médicaux avec LBT (Listen Before Talk)
+et AFA (Adaptative Frequency Agility)
+(Duty Cycle max 10 %)
+
+1006-09
+
 2500,000
 
 – 2690,000
@@ -2649,31 +2663,17 @@ dBm/50MHz (crête)
 Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des bâtiments
 
-1023-02
-
-2700,000
-
-– 3400,000
-
-MHz –70
-–36
-
-dBm/MHz EIRP (moyenne)
-dBm/50MHz (crête)
-
-Applications à bande ultra-large (UWB) pour une
-utilisation à l’intérieur des véhicules routiers et
-ferroviaires
-
-1023-03
-
 16
 
 4
 
+10
+
 1,9
 
 0510-10
+
+1023-02
 
 784.102.11
 
@@ -2688,6 +2688,22 @@ ou valeur de champ maximale
 Utilisation
 
 RIR
+
+1023-03
+
+2700,000
+
+– 3400,000
+
+MHz –70
+–36
+
+dBm/MHz EIRP (moyenne)
+dBm/50MHz (crête)
+
+Applications à bande ultra-large (UWB) pour une
+utilisation à l’intérieur des véhicules routiers et
+ferroviaires
 
 2700,000
 
@@ -2801,7 +2817,23 @@ dBm/50MHz (crête)
 Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des bâtiments
 
+17
+
 1023-02
+
+784.102.11
+
+Télécommunications
+
+Gamme de fréquences
+(fréquences collectives)
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
 
 3800,000
 
@@ -2833,22 +2865,6 @@ Applications à bande ultra-large (UWB) pour une
 utilisation à l’intérieur des bâtiments
 
 1023-02
-
-17
-
-784.102.11
-
-Télécommunications
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
 
 4200,000
 
@@ -2882,8 +2898,6 @@ ferroviaires avec TPC (transmit Power Control)
 
 1023-03
 
-1004-09
-
 4500,000
 
 – 7000,000
@@ -2893,6 +2907,8 @@ MHz –41,3
 dBm EIRP/MHz
 
 Cuve avec détection de niveau par onde radio
+
+1004-09
 
 4800,000
 
@@ -2962,6 +2978,24 @@ mW EIRP/MHz
 Systèmes de transmission de données à large bande
 (à l’intérieur des bâtiments)
 
+18
+
+1010-05
+
+784.102.11
+
+Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
+
+Gamme de fréquences
+(fréquences collectives)
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
+
 5470,000
 
 – 5725,000
@@ -3004,24 +3038,6 @@ W EIRP
 Télématique des transports et du trafic routiers
 
 1012-01
-
-18
-
-1010-05
-
-784.102.11
-
-Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
 
 5815,000
 
@@ -3151,6 +3167,22 @@ utilisation à l’intérieur des bâtiments
 
 1023-02
 
+19
+
+784.102.11
+
+Télécommunications
+
+Gamme de fréquences
+(fréquences collectives)
+
+Puissance maximale ou densité maximale
+ou valeur de champ maximale
+
+Utilisation
+
+RIR
+
 8500,000
 
 – 10600,000
@@ -3178,22 +3210,6 @@ dBm EIRP/MHz
 Cuves avec détection de niveau par onde radio
 
 1004-10
-
-19
-
-784.102.11
-
-Télécommunications
-
-Gamme de fréquences
-(fréquences collectives)
-
-Puissance maximale ou densité maximale
-ou valeur de champ maximale
-
-Utilisation
-
-RIR
 
 9200,000
 
@@ -3224,6 +3240,8 @@ Réflecteurs radar actifs
 0604-04
 
 9500,000
+
+20
 
 – 9975,000
 
@@ -3430,6 +3448,17 @@ dBm/MHz EIRP
 Systèmes de transmissions de données à large bande 1010-07
 (installations fixes à l’extérieur des bâtiments exclues)
 
+784.102.11
+
+Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
+
+Gamme de fréquences
+(fréquences collectives)
+
+Utilisation
+
+RIR
+
 58,000
 
 –
@@ -3480,23 +3509,10 @@ dBW EIRP/MHz
 
 64,010
 
-20
-
-784.102.11
-
-Gestion des fréquences et concessions de radiocommunication. O de l’OFCOM
-
-Gamme de fréquences
-(fréquences collectives)
-
 21
 
 Puissance maximale ou densité maximale
 ou valeur de champ maximale
-
-Utilisation
-
-RIR
 
 75,000
 

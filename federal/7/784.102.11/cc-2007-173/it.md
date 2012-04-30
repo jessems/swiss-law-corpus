@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Ordinanza dell'UFCOM del 9 marzo 2007 sulla gestione delle frequenze e sulle concessioni di radiocomunicazione (OOGC)"
 short: "OOGC"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20120101-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di radiocomunicazione
 
 784.102.11
 
-del 9 marzo 2007 (Stato 1° gennaio 2012)
+del 9 marzo 2007 (Stato 1° maggio 2012)
 
 L’Ufficio federale delle comunicazioni,
 visti gli articoli 8 capoverso 2, 10 capoverso 4, 12, 16 capoverso 1, 32 e
@@ -123,7 +123,7 @@ radioamatori 1 o 2:
 2
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 18 mar. 2009, in vigore dal
-1°apr. 2009 (RU 2009 1089).
+1° apr. 2009 (RU 2009 1089).
 
 Gestione delle frequenze e concessioni di radiocomunicazione.
 O dell’UFCOM
@@ -677,11 +677,11 @@ Applicazioni induttive
 
 Applicazioni induttive
 
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 set. 2007 (RU 2007 4429). Aggiornato dal n. II dell’O dell’UFCOM del 30 nov. 2007 (RU 2007 7087),
-dai n. I delle O dell’UFCOM del 28 apr. 2008 (RU 2008 1915), del 5 dic. 2008 (RU 2008 6475), dal n. II cpv. 1 dell’O dell’UFCOM del 18 mar. 2009
-(RU 2009 1089), dai n. I delle O dell’UFCOM del 17 ago. 2009 (RU 2009 4231), del 4 dic. 2009 (RU 2009 6545), del 15 mar. 2010 (RU 2010 961), dai n. II
-delle O dell’UFCOM del 16 ago. 2010 (RU 2010 3551), del 1° nov. 2010 (RU 2010 5069), del 7 apr. 2011 (RU 2011 1395), del 5 set. 2011 (RU 2011 4341)
-e del 14 nov. 2011, in vigore dal 1° gen. 2012 (RU 2011 5267).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 set. 2007 (RU 2007 4429). Aggiornato dal n. II dell’O dell’UFCOM del 30 nov. 2007 (RU 2007 7087), dai
+n. I delle O dell’UFCOM del 28 apr. 2008 (RU 2008 1915), del 5 dic. 2008 (RU 2008 6475), dal n. II cpv. 1 dell’O dell’UFCOM del 18 mar. 2009 (RU 2009
+1089), dai n. I delle O dell’UFCOM del 17 ago. 2009 (RU 2009 4231), del 4 dic. 2009 (RU 2009 6545), del 15 mar. 2010 (RU 2010 961), del 16 ago. 2010 (RU
+2010 3551), del 1° nov. 2010 (RU 2010 5069), del 7 apr. 2011 (RU 2011 1395), del 5 set. 2011 (RU 2011 4341), dal n. II dell’O dell’UFCOM del 14 nov. 2011
+(RU 2011 5267) e dal n. I dell’O dell’UFCOM del 12 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 1923).
 Vedi RS 784.101.21, all. 2.
 
 784.102.11
@@ -1953,6 +1953,16 @@ Applicazioni ferroviarie (AVI)
 
 1002-01
 
+2483,500 – 2500,000 MHz
+
+10 mW EIRP
+
+Dispositivi medici impiantati con LBT (Listen Before
+Talk) e AFA (Adaptative Frequency Agility)
+(Duty Cycle max 10 %)
+
+1006-09
+
 2500,000 – 2690,000 MHz
 
 –65 dBm/MHz EIRP (media)
@@ -2011,16 +2021,6 @@ all’interno dei veicoli stradali e per ferrovia
 
 1023-03
 
-2700,000 – 3400,000 MHz
-
-–82 dBm/MHz EIRP (media)
-–42 dBm/50MHz (picco)
-
-Applicazioni d’analisi di materiali di costruzione (BMA)
-a banda ultra larga (UWB)
-
-1023-05
-
 dBm/4750 kHz EIRP
 
 784.102.11
@@ -2038,6 +2038,16 @@ o valore di campo massimo
 Utilizzo
 
 RIR
+
+2700,000 – 3400,000 MHz
+
+–82 dBm/MHz EIRP (media)
+–42 dBm/50MHz (picco)
+
+Applicazioni d’analisi di materiali di costruzione (BMA)
+a banda ultra larga (UWB)
+
+1023-05
 
 2700,000 – 3400,000 MHz
 
@@ -2273,8 +2283,6 @@ Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
 Gamma di frequenze
 (frequenze collettive)
 
-19
-
 Potenza massima o densità massima
 o valore di campo massimo
 
@@ -2387,6 +2395,24 @@ Riflettore radar attivo
 
 0604-04
 
+25 mW EIRP
+
+Rilevamento di movimento
+
+1004-03
+
+500 mW EIRP
+
+Rilevamento di movimento
+
+1004-04
+
+9500,000 – 9975,000 MHz
+10,450 –
+19
+
+10,500 GHz
+
 784.102.11
 
 Telecomunicazioni
@@ -2394,28 +2420,12 @@ Telecomunicazioni
 Gamma di frequenze
 (frequenze collettive)
 
-9500,000 – 9975,000 MHz
-
 Potenza massima o densità massima
 o valore di campo massimo
 
 Utilizzo
 
 RIR
-
-25 mW EIRP
-
-Rilevamento di movimento
-
-1004-03
-
-10,500 GHz
-
-500 mW EIRP
-
-Rilevamento di movimento
-
-1004-04
 
 10,500 –
 
@@ -2570,25 +2580,6 @@ Cisterna con rilevamento di livello via radio
 
 1004-13
 
-10,450 –
-
-dBm EIRP
-
-30 dBW EIRP/MHz
-
-20
-
-784.102.11
-
-Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
-
-Gamma di frequenze
-(frequenze collettive)
-
-Utilizzo
-
-RIR
-
 76,000 –
 
 77,000 GHz
@@ -2608,6 +2599,23 @@ Telematica dei trasporti e del traffico stradali
 Telematica dei trasporti e del traffico stradali
 
 1012-04
+
+dBm EIRP
+
+30 dBW EIRP/MHz
+
+20
+
+784.102.11
+
+Gestione delle frequenze e concessioni di radiocomunicazione. O dell’UFCOM
+
+Gamma di frequenze
+(frequenze collettive)
+
+Utilizzo
+
+RIR
 
 122,000 –
 
