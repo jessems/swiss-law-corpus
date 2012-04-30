@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680"
 title: "Ordonnance du 9 septembre 1981 concernant l'Inventaire fédéral des sites construits à protéger en Suisse (OISOS)"
 short: "OISOS"
 lang: "fr"
-version: "2011-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20110515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20110515-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des sites construits à protéger en Suisse
 451.12
 
 (OISOS)
-du 9 septembre 1981 (Etat le 15 mai 2011)
+du 9 septembre 1981 (Etat le 1er mai 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 5 de la loi fédérale du 1er juillet 1966 sur la protection de la nature
@@ -112,15 +112,15 @@ Kirchinhard als Dorf
 Kyburg als Dorf
 Laufen, Schloss als Spezialfall
 Lützelsee als Weiler
-Marthalen als Dorf
 
 Mise à jour selon le ch. I des O du 18 janv. 1984 (RO 1984 175), du 16 déc. 1985
 (RO 1986 77), du 2 mars 1987 (RO 1987 622), du 25 mai 1988 (RO 1988 934),
 du 24 avril 1991 (RO 1991 1044) du 19 fév. 1992 (RO 1992 488), du 21 oct. 1992
 (RO 1992 1976), du 9 nov. 1994 (RO 1994 2726), du 24 mai 1995 (RO 1995 2612),
 du 25 juin 1997 (RO 1997 1628), du 19 avril 2000 (RO 2000 1383), du 2 nov. 2005,
-(RO 2005 5023), du 25 fév. 2009 (RO 2009 1015), du 31 mars 2010 (RO 2010 1477) et
-du 20 avril 2011, en vigueur depuis le 15 mai 2011 (RO 2011 1659).
+(RO 2005 5023), du 25 fév. 2009 (RO 2009 1015), du 31 mars 2010 (RO 2010 1477), du
+20 avril 2011 (RO 2011 1659) et du 4 avril 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1789).
 
 3
 
@@ -128,6 +128,7 @@ du 20 avril 2011, en vigueur depuis le 15 mai 2011 (RO 2011 1659).
 
 Protection de la nature et du paysage
 
+Marthalen als Dorf
 Maschwanden als Dorf
 Mülenen (Richterswil) als Spezialfall
 Mutzmalen als Weiler
@@ -179,12 +180,12 @@ Bönigen als Dorf
 Brienz als verstädtertes Dorf
 Brienzwiler als Dorf
 Brünigen (Meiringen) als Weiler
-Därstetten Kirche/Moos als Spezialfall
 
 451.12
 
 Inventaire fédéral des sites construits
 
+Därstetten Kirche/Moos als Spezialfall
 Diemtigen als Dorf
 Erlenbach im Simmental als Dorf
 Gimmelwald (Lauterbrunnen) als Weiler
@@ -232,13 +233,13 @@ Büren zum Hof als Dorf
 Burgdorf als Stadt
 Bütikofen (Kirchberg) als Weiler
 Chlyrot (Untersteckholz) als Weiler
-Deisswil bei Münchenbuchsee als Weiler
 5
 
 451.12
 
 Protection de la nature et du paysage
 
+Deisswil bei Münchenbuchsee als Weiler
 Dürrenroth als Dorf
 Elisried (Wahlern) als Weiler
 Flüelen (Lützelflüh) als Weiler
@@ -285,13 +286,13 @@ Niederösch als Dorf
 Oberbipp als Dorf
 Oberbütschel (Rüeggisberg) als Weiler
 Oberdettigen (Wohlen) als Weiler
-Oberdiessbach als verstädtertes Dorf
 6
 
 451.12
 
 Inventaire fédéral des sites construits
 
+Oberdiessbach als verstädtertes Dorf
 Oberösch als Weiler
 Ochlenberg als Weiler
 Ranflüh (Rüderswil/Lützelflüh) als Dorf
@@ -339,13 +340,13 @@ als Spezialfall
 Epsach als Dorf
 Erlach als Kleinstadt
 Gäserz (Brüttelen) als Weiler
-Gottstatt (Orpund) als Spezialfall
 7
 
 451.12
 
 Protection de la nature et du paysage
 
+Gottstatt (Orpund) als Spezialfall
 Ins als Dorf
 Jolimontgut (Gals) als Spezialfall
 Leuzigen als Dorf
@@ -641,10 +642,10 @@ Vuippens considéré en tant que cas particulier
 Kanton Solothurn:
 
 Aetingen als Dorf
-Balm bei Messen als Dorf
+Balm bei Messen als Weiler
 Balsthal als Kleinstadt/Flecken
+Beinwil, Kulturlandschaft (Beinwil) als Spezialfall
 Büren als Dorf
-Einsiedelei (Rüttenen) als Spezialfall
 Goetheanum (Dornach) als Spezialfall
 Gossliwil als Dorf
 Grenchen als verstädtertes Dorf
@@ -652,8 +653,7 @@ Hessigkofen als Dorf
 Hochwald als Dorf
 Höngen (Laupersdorf) als Weiler
 Innere Klus (Balsthal) als Spezialfall
-Kloster Beinwil als Spezialfall
-Kreuzen (Rüttenen) als Spezialfall
+Kyburg-Buchegg als Spezialfall
 Lüsslingen als Dorf
 Mariastein (Metzerlen) als Spezialfall
 Meltingen als Dorf
@@ -665,20 +665,20 @@ Neuendorf als Dorf
 Niederbuchsiten als Dorf
 Niedererlinsbach als Dorf
 Nuglar (Nuglar-St. Pantaleon) als Dorf
-Oberbuchsiten als Dorf
 Oberdorf als Dorf
-Olten als Kleinstadt
+Olten als Stadt
 Rodersdorf als Dorf
 St. Pantaleon (Nuglar-St. Pantaleon) als Dorf
 St. Wolfgang als Spezialfall
-Schloss Waldegg/Feldbrunnen/St. Niklaus als
-Spezialfall
 Schnottwil als Dorf
 Schönenwerd-Niedergösgen als verstädtertes
 Dorf
 Seewen als Dorf
 Solothurn als Stadt
 Tscheppach als Dorf
+Verenaschlucht, Kulturlandschaft (Rüttenen) als
+Spezialfall
+Waldegg-Feldbrunnen als Spezialfall
 
 13
 
