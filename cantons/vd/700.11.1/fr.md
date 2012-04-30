@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "700.11.1"
 title: "RÈGLEMENT d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions"
 lang: "fr"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/97165/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/97176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19108"
 format: "pdf"
 ---
 
-Adopté le 19.09.1986, entrée en vigueur le 01.01.1987 - Etat au 01.03.2008 (en vigueur)
+Adopté le 19.09.1986, entrée en vigueur le 01.01.1987 - Etat au 01.05.2012 (en vigueur)
 
 RÈGLEMENT
 700.11.1
@@ -78,7 +78,10 @@ réalisation.
 Lors de l'élaboration des plans, l'autorité tient compte des propositions qui lui sont faites dans la mesure compatible avec
 les objectifs poursuivis (loi, art. 4 A).
 
+700.11.1
 Chapitre II
+
+R. d'applic. LATC
 
 Plans directeurs (Loi, articles 25 à 42)
 
@@ -95,11 +98,6 @@ régionaux.
 
 Les modifications relatives aux éléments essentiels du plan directeur cantonal sont adoptées par le Grand Conseil. Les
 autres modifications relèvent du Conseil d'Etat. Le département procède à la mise à jour des textes explicatifs.
-
-700.11.1
-
-R. d'applic. LATC
-
 Art. 5a
 Etablissement et forme des plans directeurs communaux 6
 1
@@ -168,6 +166,11 @@ technique des communes concernées.
 
 Un exemplaire est tenu à disposition du public au greffe municipal. Un exemplaire du plan directeur régional peut
 également être consulté au service en charge de l'aménagement du territoire et de la police des constructions.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11.1
+
 Art. 10
 Réexamen
 1
@@ -179,11 +182,9 @@ d. les dispositions d'un nouveau plan d'aménagement approuvé influent sur les 
 directeur.
 
 Chapitre III
-
-Plans d'affectation (Loi, articles 43 à 74)
-
 SECTION I
 
+Plans d'affectation (Loi, articles 43 à 74)
 DISPOSITIONS GÉNÉRALES DE PROCÉDURE
 
 Art. 11
@@ -191,11 +192,6 @@ Concordance avec les plans directeurs (Loi, art. 43)
 1
 Les plans d'affectation (loi, art. 43, 44 et 46 A) sont élaborés sur la base des plans directeurs et tiennent compte du
 développement souhaité. Ils fixent les mesures adéquates pour atteindre les objectifs d'aménagement recherchés.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11.1
-
 2
 
 Lorsque l'étude d'un plan d'affectation est en relation avec la mise en oeuvre d'options régionales ou cantonales de
@@ -260,6 +256,11 @@ texte de cette publication fait foi.
 
 Les observations et oppositions doivent être consignées sur la feuille d'enquête ou adressées au greffe municipal. Elles
 doivent mentionner lisiblement le nom et l'adresse exacte de l'auteur, être datées et signées.
+
+700.11.1
+
+R. d'applic. LATC
+
 4
 
 …
@@ -297,11 +298,6 @@ Plans de quartier équivalant à un permis de construire 6
 1
 Les plans de quartier équivalant à un permis de construire contiennent les pièces et les indications mentionnées à l'article
 69 du règlement.
-
-700.11.1
-
-R. d'applic. LATC
-
 Art. 17
 Plans d'affectation cantonaux 6
 1
@@ -354,17 +350,19 @@ Plans de quartier de compétence municipale équivalant à un permis de construi
 Les plans de quartier de compétence municipale équivalant à un permis de construire contiennent les pièces et les
 indications mentionnées à l'article 69 du règlement.
 
+Aménagement du territoire et droit de la construction en général
+
 TITRE II
 
 DES CONSTRUCTIONS (LOI, ARTICLES 86 À 129)
 
 Chapitre I
-
-Dispositions générales de construction
-
 SECTION I
 
+Dispositions générales de construction
 SOLIDITÉ, SÉCURITÉ DES CONSTRUCTIONS (LOI, ARTICLES 89 À 93)
+
+700.11.1
 
 Art. 20
 Solidité et sécurité des constructions 3
@@ -397,11 +395,6 @@ Sécurité du chantier 6
 Le règlement cantonal de prévention des accidents dus aux chantiers fixe les mesures qui doivent être prises pour assurer
 la sécurité sur le chantier Aet ses abords et leurs contrôles par les municipalités. L'entrepreneur est responsable des
 installations utilisées par son personnel.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11.1
-
 Art. 24
 Aménagement et entretien des bâtiments
 1
@@ -443,13 +436,17 @@ Volume des pièces d'habitation
 Tout local susceptible de servir à l'habitation ou au travail sédentaire doit avoir une capacité d'au moins 20 m³. Les
 chambres à coucher occupées par plus d'une personne auront une capacité d'au moins 15 m³ par occupant.
 2
+3
 
 Dans les combles, le cube n'est compté qu'à partir d'une hauteur minimale de 1,30 m sous le plafond ou sous les chevrons.
 
-3
-
 Des exceptions peuvent être consenties par les municipalités pour des constructions de montagne et pour les constructions
 anciennes.
+
+700.11.1
+
+R. d'applic. LATC
+
 Art. 26
 Prescriptions spéciales
 1
@@ -498,11 +495,7 @@ baies représentant une surface qui n'est pas inférieure au 1/8e de la superfic
 proportion peut être réduite au 1/15e de la surface du plancher et à 0,80 m² au minimum pour les lucarnes et les tabatières.
 Si les contraintes de l'état existant l'imposent, des dérogations peuvent être admises pour les fenêtres, les lucarnes et les
 tabatières.
-
-700.11.1
 2
-
-R. d'applic. LATC
 
 Les conditions fixées par l'alinéa 1 peuvent être satisfaites par une véranda ou une serre accolée à l'immeuble.
 
@@ -530,6 +523,11 @@ Locaux sanitaires et cuisines 6, 9
 Les locaux sanitaires qui n'ont pas d'ouverture directe sur l'extérieur doivent être ventilés mécaniquement ou
 naturellement. Les installations respecteront les dispositions figurant dans le règlement d'application de la loi cantonale sur
 l'énergie (RLVLEne) A.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11.1
+
 2
 
 A défaut de prescriptions contraires édictées par le Conseil d'Etat, les installations sanitaires sont conçues et
@@ -590,11 +588,7 @@ matériaux pierreux (loi, art. 47, lettre j A).
 Ces zones sont délimitées de manière à éviter les atteintes au voisinage; elles tiennent compte des besoins de l'agriculture
 et des dispositions légales sur la protection des sites, de l'environnement et des eaux B.
 
-Aménagement du territoire et droit de la construction en général
-
 SECTION III
-
-700.11.1
 
 SUPPRESSION DES BARRIÈRES ARCHITECTURALES (LOI, ARTICLES 94 À 96)
 
@@ -629,7 +623,10 @@ Transformations ou agrandissements 6, 10
 1
 En cas de transformation ou d'agrandissement de bâtiments existants, l'article 36 du règlement est applicable.
 
+700.11.1
 SECTION IV
+
+R. d'applic. LATC
 
 DÉPENDANCES DE PEU D'IMPORTANCE
 
@@ -696,10 +693,7 @@ Conditions d'aménagement 6
 Le traitement des surfaces et les éléments paysagers (arbres, haie, mur) doivent assurer une bonne intégration des places
 de stationnement dans le paysage.
 
-700.11.1
 SECTION VI
-
-R. d'applic. LATC
 
 AMÉNAGEMENTS DE PARCELLES, TERRASSEMENTS ET DÉPÔTS DE DÉBLAIS D'EXCAVATION
 (DÉCHARGES TERREUSES)
@@ -730,36 +724,43 @@ de transmission thermique (valeurs limites ponctuelles) meilleures que celles ex
 On entend par performances énergétiques sensiblement supérieures aux normes en vigueur (art. 97, al. 4 LATC), un
 bâtiment certifié selon le standard Minergie® ou une autre norme équivalente reconnue par le service cantonal en charge de
 l'énergie.
+
+Aménagement du territoire et droit de la construction en général
+
 3
+
+700.11.1
 
 Le supplément d'isolation par rapport aux valeurs limites ponctuelles (art. 97, al. 3 LATC) est cumulable avec le bonus de
 5% accordé aux bâtiments neufs ou rénovés atteignant des performances énergétiques sensiblement supérieures aux normes
 en vigueur (art. 97, al. 4 LATC).
 
-Aménagement du territoire et droit de la construction en général
-
 700.11.1
+
+R. d'applic. LATC
 
 Chapitre II
 
 Utilisation rationnelle et économie d'énergie dans les constructions (Loi, articles 97 à
 102)
-
-SECTION I
-
 ISOLATION THERMIQUE (LOI, ARTICLE 98)
 
+SECTION I
 Art. 41 6, 7, 9 …
 
 SECTION II
 
 INSTALLATIONS DE CLIMATISATION ET DE VENTILATION (LOI, ARTICLE 98, LETTRE B)
 
-Art. 42 7, 9
+Art. 42
+
+7, 9
 
 …
 
-Art. 43 9
+Art. 43
+
+9
 
 …
 
@@ -771,13 +772,15 @@ Art. 45 9
 
 …
 
-Art. 46 9
+9
 
 …
 
 Art. 47 9
 
 …
+
+Art. 46
 
 SECTION III
 
@@ -792,7 +795,7 @@ Art. 49 3, 9
 
 …
 
-Art. 50 3, 9
+3, 9
 
 …
 
@@ -800,15 +803,15 @@ Art. 51 3, 9
 
 …
 
+Art. 50
+
 SECTION IV
-Art. 52
-
-3, 6, 7, 9
-
-Art. 52a 3, 9
 
 DÉCOMPTE INDIVIDUEL DES FRAIS DE CHAUFFAGE ET D'EAU CHAUDE SANITAIRE
-…
+
+Art. 52 3, 6, 7, 9 …
+Art. 52a 3, 9
+
 …
 
 Art. 52b 3, 9 …
@@ -816,11 +819,15 @@ Art. 53 9
 
 …
 
-Art. 54 9
+Art. 54
+
+9
 
 …
 
-Art. 55 3
+Art. 55
+
+3
 
 …
 
@@ -832,11 +839,15 @@ Art. 56 9
 
 …
 
-Art. 57 9
+Art. 57
+
+9
 
 …
 
-Art. 58 9
+Art. 58
+
+9
 
 …
 
@@ -852,7 +863,7 @@ Art. 60 9
 
 …
 
-Art. 61 9
+9
 
 …
 
@@ -860,27 +871,27 @@ Art. 62 9
 
 …
 
+Art. 61
+
 SECTION VII
 
 INSTALLATION DE CHAUFFAGE À DISTANCE OU COLLECTIF (LOI, ARTICLES 98, LETTRE G, ET 100)
-
-700.11.1
-
-R. d'applic. LATC
 
 Art. 63 9
 
 …
 
-Art. 64 9
+9
 
 …
+
+Art. 64
 
 SECTION VIII
 
 PISCINES (LOI, ARTICLE 98, LETTRE H)
 
-3
+Art. 65 3
 
 …
 
@@ -888,18 +899,20 @@ Art. 66 9
 
 …
 
-Art. 67 3, 9
+Art. 67
+
+3, 9
 
 …
 
-Art. 65
+Aménagement du territoire et droit de la construction en général
 
 Chapitre III
-
-Formalités relatives à la construction (Loi, articles 103 à 129)
-
 SECTION I
 
+700.11.1
+
+Formalités relatives à la construction (Loi, articles 103 à 129)
 PERMIS DE CONSTRUIRE (LOI, ARTICLES 103 À 123)
 
 Art. 68
@@ -907,6 +920,7 @@ Autorisations municipales 10
 1
 Sont notamment subordonnées à l'autorisation de la municipalité, sous réserve de l'article 68a :
 a.
+
 b.
 c.
 d.
@@ -915,6 +929,8 @@ f.
 g.
 h.
 i.
+
+Art. 68a
 
 les constructions nouvelles, les transformations intérieures ou extérieures, les reconstructions ou les
 agrandissements affectant des bâtiments ou leurs annexes, ainsi que les ouvrages mentionnés aux
@@ -932,15 +948,18 @@ doit se prolonger au-delà de quatre jours ;
 les dépôts de tous genres destinés notamment aux machines de chantier, au matériel de construction, au
 matériel de camping (y compris les caravanes), à la vente ou à la démolition de véhicules à moteur et à tous
 autres objets encombrants.
-
-Non assujettissement à autorisation 6, 10
+Non assujettissement à autorisation{6}{10} 11
 a) Objets non soumis à autorisation
+
 1
+
 Tout projet de construction ou de démolition doit être soumis à la municipalité. Celle-ci, avant de décider s'il nécessite
 une autorisation
-Art. 68a
-
 a.
+
+b.
+
+2
 
 vérifie
 – si les travaux sont de minime importance au sens de l'alinéa 2 ;
@@ -948,16 +967,17 @@ vérifie
 régions archéologiques, des sites naturels ou construits et des monuments historiques ou à des intérêts
 privés dignes de protection tels ceux des voisins ;
 – et s'ils n'ont pas d'influence sur l'équipement et l'environnement.
-b. soumet sans délai le dossier pour consultation au service en charge de l'aménagement du territoire et de la
+soumet sans délai le dossier pour consultation au service en charge de l'aménagement du territoire et de la
 police des constructions Asi le projet est situé hors de la zone à bâtir et au service en charge des régions
 archéologiques, des monuments et des sites si le projet se situe dans une région archéologique, dans un site
 protégé ou si le bâtiment est inscrit à l'inventaire ou présente un intérêt local en raison de sa valeur
 architecturale, paysagère, historique ou culturelle.
-2
+
 Peuvent ne pas être soumis à autorisation :
 a.
 
 b.
+
 c.
 
 les constructions et les installations de minime importance ne servant pas à l'habitation ou à l'activité
@@ -970,35 +990,42 @@ bâtiment ou unité de maisons jumelles ou groupées ;
 – fontaines, sculptures, cheminées de jardin autonomes ;
 – sentiers piétonniers privés ;
 – panneaux solaires d'une surface maximale de 8 m² ;
+– panneaux solaires d'une surface maximale de 32 m² intégrés dans le plan du toit et ne dépassant pas de
+plus de 10 cm la couverture de celui-ci ;
 les aménagements extérieurs, les excavations et les travaux de terrassement de minime importance tels que
 – clôtures ne dépassant pas 1,20 m de hauteur ;
 – excavations et travaux de terrassement ne dépassant pas la hauteur de 0,50 m et le volume de 10 m³ ;
 les constructions et les installations mises en place pour une durée limitée telles que
-
-Aménagement du territoire et droit de la construction en général
+– chenilles ou tunnels maraîchers saisonniers liés à une exploitation agricole ou horticole ne dépassant pas
 
 700.11.1
 
-–
+R. d'applic. LATC
 
-chenilles ou tunnels maraîchers saisonniers liés à une exploitation agricole ou horticole ne dépassant pas
 une hauteur de 3 m ;
-– filets anti-grêle liés à une exploitation agricole déployés temporairement ;
-– constructions mobilières comme halles de fête, chapiteaux de cirque, tribunes et leurs installations annexes
+filets anti-grêle liés à une exploitation agricole déployés temporairement ;
+constructions mobilières comme halles de fête, chapiteaux de cirque, tribunes et leurs installations annexes
 pour 3 mois au maximum ;
 – stationnement de bateaux, de caravanes et de mobilhomes non utilisés, pendant la saison morte ;
-d. les démolitions de bâtiments de minime importance au sens de l'article 72d, alinéa 1, du règlement.
+les démolitions de bâtiments de minime importance au sens de l'article 72d, alinéa 1, du règlement.
+–
+–
+
+d.
 3
+
 Le requérant doit fournir à l'appui de sa demande :
 a.
 b.
 
+Art. 68b
+
 un extrait cadastral ou une copie du plan de situation à jour et
 un descriptif avec photographies ou croquis.
-
 b) Inapplication des règles relatives au coefficient d'occupation du sol et aux distances 10
-Art. 68b
+
 1
+
 Les constructions et installations au sens de l'article 68a, alinéa 2 lettre a ne comptent pas dans le calcul du coefficient
 d'occupation du sol et peuvent être implantées dans les espaces réglementaires et entre bâtiments et limites de propriété.
 Art. 69
@@ -1052,40 +1079,46 @@ les coupes nécessaires à la compréhension du projet comprenant les
 profils du terrain naturel et aménagé ;
 4.
 les dessins de toutes les façades ;
+
+Aménagement du territoire et droit de la construction en général
+
 5.
+
+6.
+
+7.
+
+8.
+9.
+
+10.
+11.
+
+700.11.1
+
 Les plans des canalisations d'eau et d'égouts sur lesquels figureront les
 différents réseaux, dessinés en utilisant les symboles de la
 recommandation SIA n° 410, ainsi que les indications des pentes et des
 diamètres jusqu'au raccordement avec les canalisations principales ou,
 dans les cas exceptionnels, avec les installations privées, autorisées par le
 département en charge de la gestion des eaux A;
-6.
 le questionnaire général, complètement rempli, ainsi que les
 questionnaires particuliers, auxquels renvoie au besoin le questionnaire
 général ;
-
-700.11.1
-
-R. d'applic. LATC
-
-7.
-
 les documents et pièces démontrant que la construction est conforme aux
 dispositions applicables à l'utilisation rationnelle et aux économies
 d'énergie, ainsi qu'aux énergies renouvelables dans les constructions (voir
 la loi cantonale sur l'énergie Bet son règlement d'application C) ;
-8.
 les plans des aménagements extérieurs avec le tracé précis du
 raccordement au réseau routier ;
-9.
 pour les transformations, agrandissements, surélévations d'immeubles, les
 plans fourniront les indications suivantes :
 - état ancien : teinte grise
 - démolition : teinte jaune
 - ouvrage projeté : teinte rouge
-10. le rapport d'impact sur l'environnement quand l'ouvrage est soumis à
+le rapport d'impact sur l'environnement quand l'ouvrage est soumis à
 l'étude d'impact sur l'environnement ;
-11. pour les projets touchant des locaux à usage sensible au bruit au sens de
+pour les projets touchant des locaux à usage sensible au bruit au sens de
 l'article 2, alinéa 6, de l'ordonnance sur la protection contre le bruit (OPB
 D), des pièces renseignant sur :
 a. le bruit extérieur, dans la mesure où les valeurs limites d'immissions
@@ -1093,7 +1126,10 @@ sont dépassées ;
 b. l'affectation des locaux ;
 c. les éléments extérieurs et les éléments de séparation des locaux à usage
 sensible au bruit ;
-12. La proposition du constructeur relative au degré de sensibilité et le
+
+12.
+
+La proposition du constructeur relative au degré de sensibilité et le
 préavis du Service de l'environnement et de l'énergie, lorsqu'il y a lieu à
 détermination cas par cas des degrés de sensibilité au bruit en vertu de
 l'article 44, alinéa 3, de l'ordonnance fédérale sur la protection contre le
@@ -1126,46 +1162,38 @@ Enquête, publication officielle, délai d'intervention 2, 3, 6, 10
 1
 Les avis d'enquête publiés dans la Feuille des avis officiels, le journal local et affichés au pilier public devront indiquer :
 a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-k.
-l.
 
 le district, la commune, le lieu dit et (ou) la rue et son numéro, les coordonnées géographiques,
-le(s) numéro(s) de parcelle(s) sur le(s)quel(s) se réalisera le projet,
-le(s) numéro(s) d'assurance incendie et la(les) note(s) au recensement architectural (NRA) pour les bâtiments
-concernés par le projet,
-le(s) propriétaire(s) et promettant(s) acquéreur(s) éventuel(s) ou le(s) bénéficiaire(s) d'un droit distinct et
-permanent,
-l'auteur des plans (personne physique),
-la destination précise de l'ouvrage et la nature des travaux,
-les dérogations requises, avec l'indication des dispositions légales ou réglementaires sur lesquelles elles sont
-fondées,
-...
-le cas échéant, s'il s'agit d'une demande qui suit une autorisation d'implantation, ou d'une enquête
-complémentaire, le numéro de référence de l'enquête précédente,
-la mention que le projet est soumis à étude d'impact et que le rapport d'impact est mis à disposition du public,
-la mention que le projet contient une proposition de détermination cas par cas des degrés de sensibilité au bruit,
-en application de l'article 44, alinéa 3, de l'ordonnance fédérale sur la protection contre le bruit (OPB A),
-la mention que le projet contient une demande d'autorisation de défrichement ou d'abattage de haies, d'arbres ou
-d'autres atteintes à un biotope,
-
-Aménagement du territoire et droit de la construction en général
 
 700.11.1
 
+R. d'applic. LATC
+
+b.
+c.
+
+le(s) numéro(s) de parcelle(s) sur le(s)quel(s) se réalisera le projet,
+le(s) numéro(s) d'assurance incendie et la(les) note(s) au recensement architectural (NRA) pour les bâtiments
+concernés par le projet,
+d. le(s) propriétaire(s) et promettant(s) acquéreur(s) éventuel(s) ou le(s) bénéficiaire(s) d'un droit distinct et
+permanent,
+e. l'auteur des plans (personne physique),
+f. la destination précise de l'ouvrage et la nature des travaux,
+g. les dérogations requises, avec l'indication des dispositions légales ou réglementaires sur lesquelles elles sont
+fondées,
+h. ...
+i. le cas échéant, s'il s'agit d'une demande qui suit une autorisation d'implantation, ou d'une enquête
+complémentaire, le numéro de référence de l'enquête précédente,
+j. la mention que le projet est soumis à étude d'impact et que le rapport d'impact est mis à disposition du public,
+k. la mention que le projet contient une proposition de détermination cas par cas des degrés de sensibilité au bruit,
+en application de l'article 44, alinéa 3, de l'ordonnance fédérale sur la protection contre le bruit (OPB A),
+l. la mention que le projet contient une demande d'autorisation de défrichement ou d'abattage de haies, d'arbres ou
+d'autres atteintes à un biotope,
 m. la mention que l'ouvrage est prévu en dehors de la zone à bâtir.
-La demande de permis de construire et ses annexes, au sens de l'article 69, sont tenues à disposition du public, pendant le
-délai d'enquête, au greffe municipal ou au service technique de la commune concernée.
 2
 
+La demande de permis de construire et ses annexes, au sens de l'article 69, sont tenues à disposition du public, pendant le
+délai d'enquête, au greffe municipal ou au service technique de la commune concernée.
 3
 
 Le délai d'intervention ou d'opposition court dès le lendemain de la publication dans la Feuille des avis officiels. Lorsque
@@ -1234,6 +1262,10 @@ relative à une demande impliquant une ou plusieurs autorisations spéciales.
 
 Les avis rectificatifs mentionneront toujours le numéro de référence de l'enquête sur laquelle porte la rectification.
 
+Aménagement du territoire et droit de la construction en général
+
+700.11.1
+
 4
 
 En cas de publication d'un avis rectificatif, les délais des articles 113 et 114 de la loi Ane commencent à courir qu'à partir
@@ -1246,18 +1278,26 @@ intérêt public prépondérant ne soit touché et qu'ils ne soient pas suscepti
 protection, en particulier à ceux des voisins :
 –
 
+–
+–
+
+–
+–
+
 les constructions et installations de minime importance ne servant pas à l'habitation ou à l'activité
 professionnelle, telles que cabane, garage à deux voitures, place de stationnement pour trois voitures, chemin
 d'accès privé pour véhicules motorisés, piscine non couverte, clôture fixe ou mur de clôture, ouvrage lié à
 l'utilisation des énergies renouvelables et antenne réceptrice privée ou collective de petites dimensions ;
-– les constructions et installations mobilières ou provisoires telles que tente, dépôt de matériel, stationnement de
+les constructions et installations mobilières ou provisoires telles que tente, dépôt de matériel, stationnement de
 caravanes ou mobilhomes non utilisés pour une durée de 3 à 6 mois, non renouvelable ;
-– les travaux de transformation de minime importance d'un bâtiment existant consistant en travaux de rénovation,
+les travaux de transformation de minime importance d'un bâtiment existant consistant en travaux de rénovation,
 d'agrandissement, de reconstruction, tels que la création d'un avant-toit, d'un balcon, d'une saillie, d'une
 isolation périphérique, d'une rampe d'accès ;
-– les aménagements extérieurs tels que la modification de minime importance de la topographie d'un terrain ;
-– les autres ouvrages de minime importance tels que les excavations et les travaux de terrassement.
+les aménagements extérieurs tels que la modification de minime importance de la topographie d'un terrain ;
+les autres ouvrages de minime importance tels que les excavations et les travaux de terrassement.
+
 2
+
 L'alinéa 1 n'est pas applicable aux demandes de permis de construire accompagnées de demandes de dérogation (loi, art.
 85 A).
 3
@@ -1265,11 +1305,6 @@ L'alinéa 1 n'est pas applicable aux demandes de permis de construire accompagn�
 A l'exception des constructions de minime importance au sens de l'article 106 de la loi, les objets dispensés d'enquête
 publique sont élaborés par des architectes (loi, art. 107) ou des ingénieurs pour les plans particuliers relevant de leur
 spécialité (loi, art. 107a).
-
-700.11.1
-
-R. d'applic. LATC
-
 4
 
 Sous réserve des objets non soumis à autorisation selon l'article 68a du règlement, les objets dispensés d'enquête publique
@@ -1315,60 +1350,81 @@ Autorisations spéciales
 Le délai de trente jours prévu à l'article 122, alinéa 2, de la loi Aest prolongé d'office lorsque les investigations
 indispensables pour l'autorisation spéciale le requièrent (expertise, profilement par exemple) ou lorsque des délais plus
 longs sont nécessités par l'application du droit fédéral ou cantonal pour certains objets particuliers.
-Délégation des autorisations spéciales 10
-a) Objets et conditions
-1
-Le Conseil d'Etat est l'autorité compétente pour déléguer aux communes les autorisations spéciales mentionnées à
-l'annexe II au règlement.
+
+700.11.1
 Art. 74a
 
+R. d'applic. LATC
+
+Délégation des autorisations spéciales 10
+a) Objets et conditions
+
+1
+
+Le Conseil d'Etat est l'autorité compétente pour déléguer aux communes les autorisations spéciales mentionnées à
+l'annexe II au règlement.
 2
 
 Les conditions générales à l'octroi d'une délégation sont les suivantes :
 a.
+b.
+
+3
 
 La commune dispose du personnel en nombre suffisant et au bénéfice d'une formation et d'une expérience
 adéquates ;
-b. l'administration possède l'équipement nécessaire pour assurer un suivi des dossiers, notamment sur le plan
+l'administration possède l'équipement nécessaire pour assurer un suivi des dossiers, notamment sur le plan
 informatique.
-3
+
 La décision de délégation peut contenir des conditions ou restrictions particulières. Le Conseil d'Etat établit des directives.
-b) Forme de la demande et décision 10
+
 Art. 74b
+
+b) Forme de la demande et décision 10
+
 1
+
 La commune adresse une demande de délégation motivée au département. En principe, elle communique simultanément
 toutes les demandes de délégation.
 2
 
 Le département transmet au Conseil d'Etat les demandes de délégation de la commune avec les préavis des départements
 compétents pour délivrer les autorisations spéciales.
-c) Révocation et renonciation 10
 Art. 74c
 1
+
+c) Révocation et renonciation 10
+
 La délégation peut être révoquée par le Conseil d'Etat :
-a. lorsque les conditions générales ou particulières ne sont durablement plus remplies ;
-b. lorsque la commune manque aux devoirs découlant de la délégation.
+a.
+b.
+
+lorsque les conditions générales ou particulières ne sont durablement plus remplies ;
+lorsque la commune manque aux devoirs découlant de la délégation.
+
 2
+
 Le Conseil d'Etat adresse un avertissement à la municipalité en lui impartissant un délai suffisant pour régulariser la
 situation.
 3
 
 La commune peut renoncer en tout temps à la délégation en informant le Conseil d'Etat par écrit au moins six mois à
 l'avance.
-d) Mention dans le permis de construire 10
 Art. 74d
+
+d) Mention dans le permis de construire 10
+
 1
+
 Les autorisations spéciales délivrées par la municipalité doivent faire l'objet d'une mention distincte dans le permis de
 construire.
-
-Aménagement du territoire et droit de la construction en général
-
-700.11.1
-
-e) Liste 10
 Art. 74e
 1
+
+e) Liste 10
+
 La CAMAC tient une liste des délégations commune par commune.
+
 Art. 75
 Octroi du permis d'implantation ou du permis de construire 2, 6, 8
 1
@@ -1406,6 +1462,11 @@ municipalité de l'état d'avancement des travaux en vue des vérifications d'im
 
 Cet avis est donné après l'établissement des gabarits délimitant l'implantation, puis lorsque l'ouvrage atteint le niveau de la
 première dalle.
+
+Aménagement du territoire et droit de la construction en général
+
+700.11.1
+
 3
 
 Les communes qui n'ont pas de service technique font exécuter ces vérifications par un ingénieur géomètre breveté
@@ -1454,10 +1515,6 @@ l'économie.
 Les permis d'exploiter prévus par d'autres dispositions légales pour des constructions ou installations spéciales sont
 réservés.
 
-700.11.1
-
-R. d'applic. LATC
-
 Chapitre IV
 
 Constructions hors des zones à bâtir (Loi, articles 52, 54, 81 et 120)
@@ -1491,6 +1548,11 @@ un autre bâtiment d'habitation sur le même domaine agricole dont faisait parti
 
 Le département peut toutefois accorder une dérogation, si le propriétaire apporte la preuve, avant la cession ou la remise
 de son immeuble, que les impératifs de l'exploitation agricole le justifient.
+
+700.11.1
+
+R. d'applic. LATC
+
 Art. 86
 Charge foncière
 1
@@ -1536,11 +1598,7 @@ Entrée en vigueur
 1
 Le présent règlement d'application de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions entre
 en vigueur le 1er janvier 1987.
-
-Aménagement du territoire et droit de la construction en général
 2
-
-700.11.1
 
 Sont abrogés:
 – le règlement du 10 mars 1944 d'application de la loi du 5 février 1941 sur les constructions et l'aménagement
@@ -2107,12 +2165,12 @@ qu’aux dispositions des articles 42 à 47 RLATC.
 
 Chiffres 9 et 10 : inchangés.
 
+en vigueur
+Etat au 01.05.2012
+
 Tableau des modifications ( RLATC )
 
 700.11.1
-
-en vigueur
-Etat au 01.03.2008
 
 Règlement d'application de la loi du 4 décembre 1985 sur
 l'aménagement du territoire et les constructions (RLATC)
@@ -2161,86 +2219,146 @@ ev le 01.10.1990
 bloc le 27.08.1990
 Art.
 Annexe
-5
-11a
-13
-13
-14
-69
-70a
-70
-72
-72a
-72b
-72c
-73
-73a
-73
-75
-88a
-88b
-88c
 
 Alinéa(s)
 
 En vigueur le
 
+Etat
+Modification
+
+historique
+
+5
+
+Modification
+
+historique
+
+11a
+
+Introduction
+
+historique
+
+13
+
 2
-1
+
+Abrogation
+
+historique
+
+13
+
 1
 
+Modification
+
+historique
+
+14
+
+1
+
+Modification
+
+historique
+
+69
+
+Modification
+
+historique
+
+70a
+
+Introduction
+
+historique
+
+70
+
+Modification
+
+historique
+
+72
+
+Modification
+
+historique
+
+72a
+
+Introduction
+
+historique
+
+72b
+
+Introduction
+
+historique
+
+72c
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+73
+
 2,3
+
+73a
+73
+
 4,5
+
+Abrogation
+
+historique
+
+75
+
 4
+
+Introduction
+
+historique
+
+88a
+
+Introduction
+
+historique
+
+88b
+
+Introduction
+
+historique
+
+88c
+
+Introduction
+
+historique
 
 700.11.1-03
 
 modif. en
 
-Etat
-Modification
-Modification
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
-Abrogation
-Introduction
-Introduction
-Introduction
-Introduction
-
 (RA/FAO 1993 627)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.02.1994
 
@@ -2249,94 +2367,155 @@ ev le 01.02.1994
 bloc le 23.12.1993
 Art.
 Annexe
+
+Etat
+Modification
+
+historique
+
 13
+
+Modification
+
+historique
+
 14
-20
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
 24a
+
+Introduction
+
+historique
+
 29
+
+Modification
+
+historique
+
 40a
+
+Introduction
+
+historique
+
 49
+
+Modification
+
+historique
+
 50
+
+Modification
+
+historique
+
 51
+
+Modification
+
+historique
+
 52
+
+Modification
+
+historique
+
 52a
+
+Introduction
+
+historique
+
 52b
+
+Introduction
+
+historique
+
 55
+
+Abrogation
+
+historique
+
 65
-67
-69
-72
-72b
+
+Abrogation
+
+historique
+
+20
 
 Alinéa(s)
 
 2
 
-2
-1 ch.11-13
-1 k-l,2-7
-1
-
 En vigueur le
 
-Etat
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Abrogation
-Abrogation
-Modification
-Introduction
-Introduction
+67
+
+2
+
 Modification
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+69
+
+1 ch.11-13
+
+Introduction
+
 historique
 
-73
+72
+
+1 k-l,2-7
+
+Introduction
+
+historique
+
+72b
+
+1
+
+Modification
+
+historique
+
 73
 
 2-4
-5
-
-700.11.1-04
 
 Modification
+
+historique
+
+73
+
+5
+
 Introduction
+
+historique
+
+700.11.1-04
 
 modif. en
 
 (RA/FAO 1994 41)
-
-historique
-historique
 
 ev le 09.02.1994
 
@@ -2346,22 +2525,33 @@ bloc le 09.02.1994
 Il s'agit d'une modiﬁcation a titre transitoire et provisoire eﬀectuée par arrêté qui a pour but de rendre la procédure de requête conforme aux exigences
 de l'art.6 paragraphe 1 CEDH
 Art.
-Alinéa(s)
-En vigueur le
-Etat
-Modification
-historique
 13
-7
-Modification
-historique
+
+Alinéa(s)
+
 14
-1,2
-Modification
-historique
 15
 
+Etat
+Modification
+
+historique
+
+7
+
+Modification
+
+historique
+
+1,2
+
+Modification
+
+historique
+
 700.11.1-05
+
+En vigueur le
 
 modif. en
 
@@ -2397,240 +2587,428 @@ ev le 14.05.2001
 bloc le 14.05.2001
 Art.
 Annexe
-3
-5
-5a
-5b
-7a
-8
-9
-12
-12
-13
-14
-14
-15
-16a
-17
-18
-19
-19a
-19b
-23
-27
-28
-29
-30
-31
-31
-31
-36
-36
-37
-38
-39
-40
-40a
-40a
-40b
-40c
-41
-41
-52
-68a
 
 Alinéa(s)
-2
-2
 
-1
-1,2
-4
-1,2,7
-4
-1
-
-1,2,4
-
-2
-1
-4,5
 3
-1
-2,3
-
-2,5
-1
-1,2
-3
-
-4
-1
-6
-
-En vigueur le
+5
 
 Etat
 Modification
+
+historique
+
+2
+
 Modification
+
+historique
+
+2
+
 Modification
-Introduction
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Modification
-Modification
-Abrogation
-Modification
-Introduction
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Modification
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Introduction
+
+historique
+
+5a
+
 Introduction
 
+historique
+
+5b
+
+Introduction
+
+historique
+
+7a
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+8
+
+1
+
+9
+
+En vigueur le
+
+12
+
+1,2
+
+Modification
+
+historique
+
+12
+
+4
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+13
+14
+
+1,2,7
+
+Modification
+
+historique
+
+14
+
+4
+
+Abrogation
+
+historique
+
+15
+
+1
+
+Modification
+
+historique
+
+16a
+
+Introduction
+
+historique
+
+17
+
+Modification
+
+historique
+
+18
+
+Modification
+
+historique
+
+19
+
+Modification
+
+historique
+
+19a
+
+Introduction
+
+historique
+
+19b
+
+Introduction
+
+historique
+
+23
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+28
+
+Modification
+
+historique
+
+29
+
+Modification
+
+historique
+
+27
+
+1,2,4
+
+30
+
+2
+
+Modification
+
+historique
+
+31
+
+1
+
+Modification
+
+historique
+
+31
+
+4,5
+
+Introduction
+
+historique
+
+31
+
+3
+
+Abrogation
+
+historique
+
+36
+
+1
+
+Modification
+
+historique
+
+36
+
+2,3
+
+Introduction
+
+historique
+
+37
+
+Abrogation
+
+historique
+
+38
+
+Modification
+
+historique
+
+39
+
+2,5
+
+Modification
+
+historique
+
+40
+
+1
+
+Modification
+
+historique
+
+40a
+
+1,2
+
+Modification
+
+historique
+
+40a
+
+3
+
+Introduction
+
+historique
+
+40b
+
+Introduction
+
+40c
+
+Introduction
+
+historique
 Ancien art.40a
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+41
+
+4
+
+Introduction
+
 historique
 
+41
+
+1
+
+Modification
+
+historique
+
+52
+
+6
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+68a
 69
-71
-72
-72a
-72b
-72c
-72d
-72
-73
-73a
-75
-75
-77
-79
-82
-88
-91
 
 1 ch.1
 c,d,ch.7, ch.12
+
+71
+72
+
 1 h,m,3
+
+72a
+72b
+
 1
+
+Modification
+
+historique
+
+72c
+
 2
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+72d
+72
+
 6
+
+Abrogation
+
+historique
+
+73
+
 2-4
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+73a
+75
+
 3
+
+Modification
+
+historique
+
+75
+
 4
+
+Abrogation
+
+historique
+
+77
+
 3
+
+Modification
+
+historique
+
+79
+
 1d
+
+Modification
+
+historique
+
+82
+
 1
+
+Modification
+
+historique
+
+88
+
+Abrogation
+
+historique
+
+91
+
+Modification
+
+historique
 
 700.11.1-07
 
 modif. en
-
-Modification
-
-historique
-
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Abrogation
-Modification
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 (RA/FAO 2004 995)
 
@@ -2641,53 +3019,82 @@ ev le 01.12.2004
 bloc le 16.12.2004
 Art.
 Annexe
-3
-40c
-41
-42
-44
-52
-69
-82
 
 Alinéa(s)
 
+3
+
 En vigueur le
 
+Etat
+Modification
+
+historique
+
 2
+
+Modification
+
+historique
+
+40c
+
 2
+
+Modification
+
+historique
+
+41
+
 3
+
+Modification
+
+historique
+
+42
+
 2
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+44
+52
+
 6
+
+Modification
+
+historique
+
+69
+
 1 ch.5
+
+Modification
+
+historique
+
+82
+
 1
+
+Modification
+
+historique
 
 700.11.1-08
 
 modif. en
 
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-
 (RA/FAO 27.01.2006)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.02.2006
 
@@ -2696,15 +3103,38 @@ ev le 01.02.2006
 bloc le 21.12.2005
 Art.
 73
-73
-75
-79
 
 Alinéa(s)
 1bis
+
+73
+
+Etat
+Introduction
+
+historique
+
 3
+
+Abrogation
+
+historique
+
+75
+
 3
+
+Modification
+
+historique
+
+79
+
 2
+
+Modification
+
+historique
 
 700.11.1-09
 
@@ -2712,18 +3142,7 @@ En vigueur le
 
 modif. en
 
-Etat
-Introduction
-Abrogation
-Modification
-Modification
-
 (RA/FAO 27.10.2006)
-
-historique
-historique
-historique
-historique
 
 ev le 01.11.2006
 
@@ -2732,103 +3151,207 @@ ev le 01.11.2006
 bloc le 04.10.2006
 Art.
 T2, C1, S7
-Annexe
-28
-30
-31
-40d
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
 
 Alinéa(s)
 
-2
-1
-t,1
+Annexe
 
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
 Modification
+
+historique
+
+28
+
+2
+
 Introduction
+
+historique
+
+30
+
+1
+
 Modification
+
+historique
+
+31
+
+t,1
+
 Modification
+
+historique
+
+40d
+
 Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Abrogation
+
+historique
+
+41
+
 Abrogation
 
 historique
+
+42
+
+Abrogation
+
 historique
+
+43
+
+Abrogation
+
 historique
+
+44
+
+Abrogation
+
 historique
+
+45
+
+Abrogation
+
 historique
+
+46
+
+Abrogation
+
 historique
+
+47
+
+Abrogation
+
 historique
+
+48
+
+Abrogation
+
 historique
+
+49
+
+Abrogation
+
 historique
+
+50
+
+Abrogation
+
 historique
+
+51
+
+Abrogation
+
 historique
+
+52
+
+Abrogation
+
 historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+53
 
 Abrogation
 
 historique
 
 54
-56
-57
-58
-59
-60
-61
-62
-63
-64
-66
-67
-69
 
 Abrogation
+
+historique
+
+56
+
 Abrogation
+
+historique
+
+57
+
 Abrogation
+
+historique
+
+58
+
 Abrogation
+
+historique
+
+59
+
 Abrogation
+
+historique
+
+60
+
 Abrogation
+
+historique
+
+61
+
 Abrogation
+
+historique
+
+62
+
 Abrogation
+
+historique
+
+63
+
 Abrogation
+
+historique
+
+64
+
 Abrogation
+
+historique
+
+66
+
 Abrogation
+
+historique
+
+67
+
 Abrogation
+
+historique
+
 Modification
+
+historique
+
+69
 
 1 ch.7
 
@@ -2838,20 +3361,6 @@ modif. en
 
 (RA/FAO 22.02.2008)
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
 ev le 01.03.2008
 
 (RA/FAO 22.02.2008)
@@ -2860,180 +3369,365 @@ bloc le 06.02.2008
 Actes liés
 Art.
 Annexe
-5
-5
-7a
-9
-11a
-12
-13
-14
-15
-18
-19a
-22
-26a
-32
-32
-36
-36
-38
-39
-40a
-40c
-68
-68a
-68a
-68b
-69
-69
-72
-72
-72a
-72d
-73
-74a
-74b
-74c
-74d
-74e
-83
-83
-84
-85
-88a
-88b
-88c
 
 Alinéa(s)
 1-3
+
+5
+
+Etat
+Modification
+
+historique
+
 3
+
+Modification
+
+historique
+
+5
+
 2
+
+Abrogation
+
+historique
+
+7a
+
 1
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+9
+
+En vigueur le
+
+11a
+
 2-3
-1,3
-1
-1bis
-1bis
-3
-1
-1-2
-1bis
-1-2
-2bis
-1
-t,1
-t,1,2
-2
-1
-1-2
-3
-1g
-1 ch.1bis
-1l
-1 h,4
-1
-1,4
-4
+
+Modification
+
+historique
+
+12
 
 1,3
+
+Modification
+
+historique
+
+13
+
+1
+
+Modification
+
+historique
+
+14
+
+1bis
+
+Introduction
+
+historique
+
+Abrogation
+
+historique
+
+15
+18
+
+1bis
+
+Introduction
+
+historique
+
+19a
+
+3
+
+Modification
+
+historique
+
+22
+
+1
+
+Modification
+
+historique
+
+Introduction
+
+historique
+
+26a
+32
+
+1-2
+
+Modification
+
+historique
+
+32
+
+1bis
+
+Introduction
+
+historique
+
+36
+
+1-2
+
+Modification
+
+historique
+
+36
+
+2bis
+
+Introduction
+
+historique
+
+38
+
+1
+
+Modification
+
+historique
+
+39
+
+t,1
+
+Modification
+
+historique
+
+40a
+
+t,1,2
+
+Modification
+
+historique
+
+40c
+
 2
+
+Modification
+
+historique
+
+68
+
 1
+
+Modification
+
+historique
+
+68a
+
+1-2
+
+Modification
+
+historique
+
+68a
+
+3
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+68b
+69
+
+1g
+
+Modification
+
+historique
+
+69
+
+1 ch.1bis
+
+Introduction
+
+historique
+
+72
+
+1l
+
+Modification
+
+historique
+
+72
+
+1 h,4
+
+Abrogation
+
+historique
+
+72a
+
 1
+
+Modification
+
+historique
+
+72d
+
+1,4
+
+Modification
+
+historique
+
+73
+
+Modification
+
+historique
+
+74a
+
+4
+
+Introduction
+
+historique
+
+74b
+
+Introduction
+
+historique
+
+74c
+
+Introduction
+
+historique
+
+74d
+
+Introduction
+
+historique
+
+74e
+
+Introduction
+
+historique
+
+83
+
+1,3
+
+Modification
+
+historique
+
+83
+
+2
+
+Abrogation
+
+historique
+
+84
+
+1
+
+Modification
+
+historique
+
+85
+
+1
+
+Modification
+
+historique
+
+88a
+
+Abrogation
+
+historique
+
+88b
+
+Abrogation
+
+historique
+
+88c
+
+Abrogation
+
+historique
+
+700.11.1-11
+
+modif. en
+
+(RA/FAO 08.05.2012)
+
+ev le 01.05.2012
+
+(RA/FAO 08.05.2012)
+
+bloc le 02.05.2012
+Actes liés
+Art.
+68a
+
+Alinéa(s)
+2a
 
 En vigueur le
 
 Etat
 Modification
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Abrogation
-Introduction
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Modification
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Modification
-Introduction
-Introduction
-Introduction
-Introduction
-Introduction
-Modification
-Abrogation
-Modification
-Modification
-Abrogation
-Abrogation
-Abrogation
 
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 historique
 
 700.11.1
@@ -3047,40 +3741,41 @@ lien vers acte en vigueur
 Règlement d'application de la loi du 4 décembre 1985 sur l'aménagement du
 territoire et les constructions (RLATC)
 du 19.09.1986
+
 Préambule
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
-Comm. B : Actuellement Département des infrastructures
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. B : Actuellement Département des infrastructures et des ressources humaines
 
 Art. 1
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 2
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 3
 
 lien vers article
 
-Comm. A : Actuellement Département des infrastructures
+Comm. A : Actuellement Département des infrastructures et des ressources humaines
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 5
 
 lien vers article
 
 Comm. A : Ordonnance du 28.06.2000 sur l'aménagement du territoire (RS 700.1)
-Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 7a
 
@@ -3092,20 +3787,21 @@ Art. 11
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 11a
 
 lien vers article
 
 Comm. A : Service du développement territorial
-Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 13
 
 lien vers article
 
 Comm. A : Service du développement territorial
+
 Comm. B : Ordonnance du 28.06.2000 sur l'aménagement du territoire (RS 700.1)
 
 Art. 14
@@ -3118,19 +3814,19 @@ Art. 15
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 16
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 17
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 Comm. B : Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11)
 Comm. C : Loi du 10.05.1926 sur le marchepied le long des lacs et sur les plans riverains ( RSV 721.09)
 
@@ -3151,7 +3847,7 @@ Art. 23
 
 lien vers article
 
-Comm. A : Règlement du 21.05.2003 de prévention des accidents dus aux chantiers ( RSV 819.31.1)
+Comm. A : Règlement du 21.05.2003 de prévention des accidents dus aux chantiers (RSV 819.31.1)
 
 Art. 24a
 
@@ -3159,7 +3855,7 @@ lien vers article
 
 Comm. A : Ordonnance du 16.12.1985 sur la protection de l’air (RS 814.318.142.1)
 Comm. B : Règlement du 11.06.1997 sur le contrôle obligatoire des installations d'ampliﬁcation du son et à
-rayon laser ( RSV 935.31.4)
+rayon laser (RSV 935.31.4)
 
 Art. 26
 
@@ -3177,13 +3873,13 @@ Art. 30
 
 lien vers article
 
-Comm. A : Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie ( RSV 730.01.1)
+Comm. A : Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (RSV 730.01.1)
 
 Art. 31
 
 lien vers article
 
-Comm. A : Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie ( RSV 730.01.1)
+Comm. A : Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (RSV 730.01.1)
 
 Art. 33
 
@@ -3196,7 +3892,7 @@ Art. 35
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 Comm. B : Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites ( RSV 450.11), loi
 fédérale du 07.10.1983 sur la protection de l'environnement (RS 814.01), ordonnance du
 15.12.1986 sur la protection contre le bruit (RS 814.41), ordonnance du 16.12.1985 sur la
@@ -3208,34 +3904,34 @@ lien vers article
 
 Comm. A : Loi fédérale du 13.12.2002 sur l'élimination des innégalités frappant les personnes
 handicapées (RS 151.3)
-Comm. B : Actuellement loi du 05.07.2005 sur l'emploi ( RSV 822.11) et l'ensemble de la section RSV 82
+Comm. B : Actuellement loi du 05.07.2005 sur l'emploi (RSV 822.11) et l'ensemble de la section RSV 82
 
 Art. 39
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
-Comm. B : Code rural et foncier du 08.12.1987 ( RSV 211.41)
-Comm. C : Loi du 30.11.1910 d'introduction dans le Canton de Vaud du Code civil suisse ( RSV 211.01)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. B : Code rural et foncier du 08.12.1987 (RSV 211.41)
+Comm. C : Actuellement Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.02)
 Comm. D : Loi du 27.05.1970 sur la prévention des incendies et les dangers résultant des éléments
-naturels ( RSV 963.11) et le reste de la section
+naturels (RSV 963.11) et le reste de la section
 Comm. E : Loi du 11.09.1978 sur les campings et caravanings résidentiels ( RSV 935.61) et règlement du
-23.04.1980 d’application de la loi du 11.09.1978 sur les campings et caravanings résidentiels (
-RSV 935.61.1)
+23.04.1980 d’application de la loi du 11.09.1978 sur les campings et caravanings résidentiels
+(RSV 935.61.1)
 
 Art. 40c
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
-Comm. B : Département de la sécurité et de l'environnement
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. B :
 
 Art. 40d
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
-Comm. B : Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie ( RSV 730.01.1)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
+Comm. B : Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (RSV 730.01.1)
 
 Art. 68a
 
@@ -3247,9 +3943,10 @@ Art. 69
 
 lien vers article
 
-Comm. A : Département de la sécurité et de l'environnement
-Comm. B : Loi du 16.05.2006 sur l'énergie ( RSV 730.01)
-Comm. C : Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie ( RSV 730.01.1)
+Comm. A :
+Comm. B : Loi du 16.05.2006 sur l'énergie (RSV 730.01)
+
+Comm. C : Règlement du 04.10.2006 d'application de la loi du 16.05.2006 sur l'énergie (RSV 730.01.1)
 Comm. D : Ordonnance du 15.12.1986 sur la protection contre le bruit (RS 814.41)
 Comm. E : Loi fédérale du 04.10.1991 sur les forêts (RS 921.0)
 
@@ -3258,37 +3955,37 @@ Art. 72
 lien vers article
 
 Comm. A : Ordonnance du 15.12.1986 sur la protection contre le bruit (RS 814.41)
-Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. B : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 72c
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 72d
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 73
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 74
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 79
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 82
 
@@ -3300,13 +3997,13 @@ Art. 84
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Art. 88b
 
 lien vers article
 
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
+Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (RSV 700.11)
 
 Annexe 1
 au règlement du 19 septembre 1986
