@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.310"
 title: "Règlement des examens pour les titres antérieurs à la Déclaration de Bologne de la faculté des lettres et sciences humaines de l'Université de Neuchâtel"
 lang: "fr"
-version: "2007-12-03"
-source: "https://www.lexfind.ch/tolv/56952/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/225829/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10782"
 format: "pdf"
 ---
@@ -19,6 +19,9 @@ des examens pour les titres antérieurs à la
 Déclaration de Bologne de la faculté des lettres et
 sciences humaines de l'Université de Neuchâtel
 
+Etat au
+1er mai 2012
+
 Le Conseil de faculté,
 vu les articles 17, alinéa 6, et 32 à 39 de la loi sur l'Université (LU), du
 5 novembre 20021),
@@ -26,17 +29,17 @@ arrête:
 
 CHAPITRE PREMIER
 Dispositions générales
-Article premier Sur la proposition du décanat de la faculté des lettres et
+Article premier2) Sur la proposition du décanat de la faculté des lettres et
 sciences humaines, l'Université confère les titres suivants:
 a) la licence ès lettres et sciences humaines;
 b) le certificat d'études supérieures de lettres et sciences humaines;
 c) le doctorat ès lettres et le doctorat en sciences humaines;
 d) le diplôme pour l'enseignement du français langue étrangère;
 e) le certificat d'études françaises;
-f) le diplôme d'orthophonie-logopédie;
+f) abrogé;
 g) le certificat de formation permanente en psychologie et sciences de
 l'éducation.
-Art. 2 1La licence ès lettres et sciences humaines, le certificat d'études
+Art. 23) 1La licence ès lettres et sciences humaines, le certificat d'études
 supérieures de lettres et sciences humaines et le doctorat sont régis par le
 présent règlement.
 2
@@ -44,10 +47,10 @@ présent règlement.
 Le diplôme pour l'enseignement du français langue étrangère et le certificat
 d'études françaises de l'ILCF font l'objet des dispositions particulières du
 règlement de l'Institut de langue et civilisation françaises (ILCF) de l'Université
-de Neuchâtel, du 13 juin 20072).
+de Neuchâtel, du 13 juin 20074).
 3
 
-Le diplôme d'orthophonie-logopédie est régi par un règlement spécial.
+Abrogé.
 
 4
 
@@ -55,17 +58,17 @@ Le certificat de formation permanente en psychologie et sciences de
 l'éducation est régi par un règlement spécial.
 
 FO 2008 No 14
-1)
-RSN 416.10
-2)
-RSN 416.315
+1) RSN 416.10
+2) Teneur selon A du 25 septembre 2012 (FO 2012 N° 45) avec effet rétroactif au 1 er mai 2012
+3) Teneur selon A du 25 septembre 2012 (FO 2012 N° 45) avec effet rétroactif au 1 er mai 2012
+4) RSN 416.315
 
 1
 
 416.310
 Art. 3 L'accès aux études en faculté des lettres et sciences humaines relève
 de la compétence du rectorat (art. 2 à 13 du règlement général de l'Université
-(RGU), du 10 septembre 19973)).
+(RGU), du 10 septembre 19975)).
 Art. 4 Les épreuves à passer pour l'obtention de la licence (art. 10 à 22) et du
 certificat (art. 23 à 28) sont soumises aux règles générales des articles 5 à 7
 qui suivent. Les dispositions relatives au doctorat figurent aux articles 29 à 34.
@@ -114,7 +117,7 @@ La durée des études est de 8 semestres au moins et de 14 semestres au
 plus, sous réserve de parcours d'études particuliers établis en accord avec le
 décanat.
 
-3)
+5)
 
 2
 
@@ -348,12 +351,12 @@ licence (art. 20).
 CHAPITRE 4
 Dispositions finales
 Art. 28 Le présent règlement remplace le règlement des examens de la
-faculté des lettres et sciences humaines, du 1er juillet 19994).
+faculté des lettres et sciences humaines, du 1er juillet 19996).
 Art. 29 1Le présent règlement entre en vigueur dès sa ratification par le
 rectorat.
 2
 
-Pour les étudiants qui étaient soumis au règlement du 31 janvier 19675), le
+Pour les étudiants qui étaient soumis au règlement du 31 janvier 19677), le
 premier semestre de durée des études selon l'article 10, alinéa 3, est réputé
 être celui au cours duquel le présent règlement est adopté par le Conseil de
 faculté.
@@ -361,8 +364,8 @@ faculté.
 Règlement approuvé par le Conseil de faculté le 25 octobre 2007 et ratifié par
 le rectorat le 3 décembre 2007.
 
-4)
-5)
+6)
+7)
 
 6
 
