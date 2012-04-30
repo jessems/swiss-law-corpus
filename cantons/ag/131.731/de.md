@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "131.731"
 title: "Verordnung über die Wahl des Einwohnerrates"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.731/versions/848/show_as_json"
+version: "2012-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/131.731/versions/2967/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/67"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Wahl des Einwohnerrates
 
-Vom 05.12.1988 (Stand 01.01.2009)
+Vom 05.12.1988 (Stand 01.05.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 \* Kandidatenstimmensystem
 
-<sup>1</sup> Einwohnerrat wird nach dem Kandidatenstimmensystem gewählt.
+<sup>1</sup> Der Einwohnerrat wird nach dem Kandidatenstimmensystem gewählt.
 
 <sup>2</sup> Der Stimmberechtigte hat so viele Stimmen, wie im Wahlkreis Mandate zu vergeben sind. Jede Stimme für einen Kandidaten zählt für jene Partei, welcher er angehört.
 
@@ -221,7 +221,7 @@ beschliesst:
 
 <sup>2</sup> Bei Wahlen in Gemeinden mit mehreren Wahlkreisen bilden die Listen mit gleicher Bezeichnung im Gemeindegebiet eine Listengruppe.
 
-<sup>3</sup> Bei Wahlen in Gemeinden mit mehreren Wahlkreisen wird die Parteistimmenzahl einer Liste durch die Zahl der im betreffenden Wahlkreis zu vergebenden Mandate geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis heisst Wählerzahl der Liste. In jeder Listengruppe werden die Wählerzahlen der Listen zusammengezählt. Die Summe wird durch den Gemeinde-Wahlschlüssel geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze der betreffenden Listengruppe.
+<sup>3</sup> Bei Wahlen in Gemeinden mit mehreren Wahlkreisen wird die Parteistimmenzahl einer Liste durch die Zahl der im betreffenden Wahlkreis zu vergebenden Mandate geteilt. Das Ergebnis heisst Wählerzahl der Liste. In jeder Listengruppe werden die Wählerzahlen der Listen zusammengezählt. Die Summe wird durch den Gemeinde-Wahlschlüssel geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze der betreffenden Listengruppe. \*
 
 <sup>4</sup> Das Wahlbüro berechnet den Gemeinde-Wahlschlüssel so, dass sich beim Vorgehen gemäss Absatz 1 oder 3 genau die Zahl der in der Gemeinde zu vergebenden Sitze ergibt.
 
@@ -270,9 +270,9 @@ beschliesst:
 
 <sup>1</sup> Das Wahlbüro hat den Gewählten eine schriftliche Anzeige zu machen und die Wahlannahmeerklärung zu verlangen.
 
-<sup>2</sup> Die Wahlergebnisse und Namen der Gewählten sind sofort nach ihrer Ermittlung vom Wahlbüro zu veröffentlichen unter Hinweis auf die Beschwerdemöglichkeit.
+<sup>2</sup> Die Wahlergebnisse und Namen der Gewählten sind sofort nach ihrer Ermittlung vom Wahlbüro zu veröffentlichen unter Hinweis auf die Beschwerdemöglichkeit. Die Wahlergebnisse sind dem Departement Volkswirtschaft und Inneres mitzuteilen. \*
 
-<sup>3</sup> Die Wahlprotokolle sind dem Departement Volkswirtschaft und Inneres zur Genehmigung einzureichen. Wo Verdacht auf ein unrichtiges Wahlergebnis besteht, lässt das Departement Volkswirtschaft und Inneres eine Nachzählung vornehmen. \*
+<sup>3</sup> Besteht Verdacht auf ein unrichtiges Wahlergebnis, lässt das Departement Volkswirtschaft und Inneres eine Nachzählung vornehmen. \*
 
 ###### § 32 \* Beschwerdeführung
 
@@ -367,6 +367,9 @@ Bd. 12 S. 741
 | 19.11.2008 | 01.01.2009 | § 32 | totalrevidiert | 2008 S. 525 |
 | 19.11.2008 | 01.01.2009 | § 33 | totalrevidiert | 2008 S. 525 |
 | 19.11.2008 | 01.01.2009 | § 33a | eingefügt | 2008 S. 525 |
+| 07.03.2012 | 01.05.2012 | § 27 Abs. 3 | geändert | 2012/2-04 |
+| 07.03.2012 | 01.05.2012 | § 31 Abs. 2 | geändert | 2012/2-04 |
+| 07.03.2012 | 01.05.2012 | § 31 Abs. 3 | geändert | 2012/2-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -401,6 +404,7 @@ Bd. 12 S. 741
 | § 25 | 15.09.2004 | 01.11.2004 | aufgehoben | 2004 S. 130 |
 | § 26 | 30.05.2001 | 01.08.2001 | aufgehoben | 2001 S. 145 |
 | § 27 | 19.11.2008 | 01.01.2009 | totalrevidiert | 2008 S. 525 |
+| § 27 Abs. 3 | 07.03.2012 | 01.05.2012 | geändert | 2012/2-04 |
 | § 27a | 19.11.2008 | 01.01.2009 | totalrevidiert | 2008 S. 525 |
 | § 28 | 15.09.2004 | 01.11.2004 | aufgehoben | 2004 S. 130 |
 | § 29 | 19.11.2008 | 01.01.2009 | totalrevidiert | 2008 S. 525 |
@@ -413,7 +417,9 @@ Bd. 12 S. 741
 | § 30 Abs. 1, lit. f) | 19.11.2008 | 01.01.2009 | aufgehoben | 2008 S. 525 |
 | § 30 Abs. 1, lit. g) | 15.09.2004 | 01.11.2004 | eingefügt | 2004 S. 130 |
 | § 30 Abs. 2 | 19.11.2008 | 01.01.2009 | geändert | 2008 S. 525 |
+| § 31 Abs. 2 | 07.03.2012 | 01.05.2012 | geändert | 2012/2-04 |
 | § 31 Abs. 3 | 15.08.2005 | 01.09.2005 | geändert | 2005 S. 350 |
+| § 31 Abs. 3 | 07.03.2012 | 01.05.2012 | geändert | 2012/2-04 |
 | § 32 | 19.11.2008 | 01.01.2009 | totalrevidiert | 2008 S. 525 |
 | § 33 | 19.11.2008 | 01.01.2009 | totalrevidiert | 2008 S. 525 |
 | § 33a | 19.11.2008 | 01.01.2009 | eingefügt | 2008 S. 525 |
