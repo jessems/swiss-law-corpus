@@ -3,13 +3,15 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/65392/de"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/65394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "pdf"
 ---
 
-611.1 Gesetz über die Raumplanung und das öffentliche Baurecht (Baugesetz)
+611.1 Gesetz über die Raumplanung und das öffentliche Baurecht (Baugesetz, BauG)
+30
+
 vom 24. April 1988 1
 Die Landsgemeinde,
 gestützt auf Art. 21, 22, 30, 31 und 52 der Kantonsverfassung, in Ausführung der Bundesgesetzgebung über die
@@ -193,7 +195,7 @@ Art. 8
 
 Art. 9
 
-Informations- und Auskunftspflicht der Planungs-organe
+Informations- und Auskunftspflicht der Planungsorgane
 
 Die Planungsorgane geben einander Kenntnis von allen wichtigen Planungsarbeiten und liefern auf Verlangen die zur
 Zusammenarbeit erforderlichen Angaben über ihre Vorhaben.
@@ -554,9 +556,9 @@ Art. 34
 
 Änderung oder Aufhebung 17
 
-1 Zwischen zwei Gesamtüberprüfungen der Zonenpläne und der Vorschriften kann der
-Gemeinderat Änderungsanträge zurückstellen. Änderungsanträge sind jedoch spätestens binnen drei Jahren seit der
-Einreichung der Gemeindeversammlung vorzulegen.
+1 Zwischen zwei Gesamtüberprüfungen der Zonenpläne und der Vorschriften kann der Gemeinderat
+Änderungsanträge zurückstellen. Änderungsanträge sind jedoch spätestens binnen drei Jahren seit der Einreichung der
+Gemeindeversammlung vorzulegen.
 2 Auf die öffentliche Bekanntmachung und Auflage der verbindlichen Pläne sowie der zugehörigen Vorschriften kann
 verzichtet werden, wenn es sich um unwesentliche Änderungen handelt, alle Betroffenen bekannt sind und sie schriftlich
 ihr Einverständnis zur geplanten Änderung erklärt haben.
@@ -1128,7 +1130,7 @@ Art. 68
 l) Zone für Sport- und Freizeitanlagen
 
 1 Die Zone für Sport- und Freizeitanlagen ist bestimmt für Sport- und Spielanlagen, Skipisten, Camping- und
-Rastplätze, Familiengärten, Bauten und Anlagen von Jugend- und Freitzeitorganisationen und dergleichen
+Rastplätze, Familiengärten, Bauten und Anlagen von Jugend- und Freizeitorganisationen und dergleichen
 (einschliesslich die zugehörige Infrastruktur).
 2 Die Nutzung einer solchen Zone ist konkret zu umschreiben.
 3 Die Grundstücke, für die um die Erteilung des Enteignungsrechtes gemäss Art. 83 Abs. 5 nachgesucht werden kann,
@@ -1877,11 +1879,12 @@ Bund, Kanton usw. die Gesamtkosten nicht übersteigen.
 
 Art. 128
 
-Pfandrecht
+Pfandrecht 30
 
 Gemeinden, Gemeindeverbände, Genossenschaften und Versorgungsunternehmen haben für ihre Beitragsforderungen
-ein gesetzliches, allen eingetragenen Belastungen vorgehendes Pfandrecht ohne Eintragung im Grundbuch, und zwar
-für Baukosten auf zehn und für Betriebs- und Unterhaltskosten auf zwei Jahre.
+ein gesetzliches, allen eingetragenen Belastungen vorgehendes Pfandrecht ohne Eintragung im Grundbuch im Sinne
+von Art. 117 des Einführungsgesetzes zum Zivilgesetzbuch 5 , und zwar für Baukosten auf zehn und für Betriebs- und
+Unterhaltskosten auf zwei Jahre.
 Art. 129
 
 Ergänzendes Recht
@@ -1929,21 +1932,25 @@ anzuzeigen.
 
 Art. 132
 
-Strassenbenennung, Häusernumerierung
+Benennung von Strassen, Häusernummerierungen 26
 
-1 Die Benennung der öffentlichen und privaten Strassen, Plätze und Wege sowie die Häusernumerierung sind Sache
-des Gemeinderates, der begründete Wünsche nach Möglichkeit zu berücksichtigen hat.
-2 Die Schreibweise wird von der Nomenklaturkommission festgelegt. 17
+1 Die Benennung von Strassen nach Art. 3 lit. f GeoNV 27 und die Häusernummerierung ist Sache des
 
+Gemeinderates.
+2 Er berücksichtigt nach Möglichkeit begründete Wünsche; wo möglich sind geografische Namen der amtlichen
+Vermessung zu übernehmen.
+3 Sofern für die Schreibweise der Strassennamen Elemente geografischer Namen der amtlichen Vermessung
+
+übernommen werden, entscheidet die Direktion nach den Vorschriften der Geoinformationsgesetzgebung 28 , 29 .
 Art. 133
 
 Reklameverordnung
 
 1 Der Landrat erlässt für das ganze Kantonsgebiet eine Reklameverordnung. Sie regelt das Anbringen und Entfernen
 sowie die Gestaltung von Reklamen im Freien.
+
 2 Die Reklameverordnung dient der Verkehrssicherheit sowie dem Schutz des Orts- und Landschaftsbildes, der Kulturund Naturdenkmäler und der Aussichtspunkte.
 3 Sie umschreibt die Bewilligungspflicht und das Bewilligungsverfahren.
-
 4 Für die Bewilligung kann eine angemessene Gebühr erhoben werden, bei deren Bemessung insbesondere der
 Standort und die Grösse sowie die Dauer der Aufstellung der Reklame zu berücksichtigen sind. Der Gebührentarif ist in
 der Reklameverordnung festzusetzen.
@@ -2034,9 +2041,9 @@ Art. 139
 
 1 Die Abstellplätze müssen auf dem Baugrundstück oder in nützlicher Entfernung davon liegen.
 2 Sie müssen auch unter Berücksichtigung eines künftigen Strassenausbaus verkehrssicher angelegt sein; in
-
 Bereichen von Strassenabständen dürfen Abstellplätze nur liegen, wenn die spätere Verlegung auf Kosten des
 Pflichtigen möglich ist und rechtlich gesichert wird.
+
 Art. 140
 
 Gestaltung 17
@@ -2116,6 +2123,7 @@ Art. 144
 Begriff
 
 1 Der Grenzabstand ist die kürzeste horizontale Entfernung zwischen der Grundstückgrenze und der Fassade.
+
 2 … 17
 3 Über die Fassade vorspringende Gebäudeteile wie Dachvorsprünge, Balkone, Erker, Treppen usw. werden nur
 soweit mitberechnet, als ihre Ausladung 1,3 m übersteigt; vorbehalten bleiben die Art. 146 und 147.
@@ -2126,6 +2134,7 @@ Grenzabstand
 1. ordentlicher
 
 1 Der Grenzabstand beträgt 40 Prozent der Fassadenhöhe, mindestens jedoch 3 m. Die Gemeinden können für
+
 einzelne Bauzonen den Mindestabstand bis auf 4 m erhöhen. 17
 2 Die Höhe der Fassade ist in ihrer Mitte ab gewachsenem oder tiefer gelegtem Terrain bis zur Oberkante der
 Fusspfette zu messen, wobei grössere Unebenheiten im Terrain auszumitteln sind; bei Giebelfassaden ist die Höhe des
@@ -2179,7 +2188,7 @@ werden; die Abänderung ist im Grundbuch als Grunddienstbarkeit einzutragen.
 
 Art. 149
 
-5. bei Bauten und Anlagen am Bauzonenrand 15
+5. bei Bauten und Anlagen am Bauzonenrand15
 
 Bei Bauten und Anlagen am Bauzonenrand sind von der Grenze zwischen den Bauzonen und den Nichtbauzonen die in
 den Artikeln 145–147 vorgeschriebenen Grenzabstände einzuhalten.
@@ -2190,11 +2199,11 @@ Art. 150
 1 Wo die geschlossene Bauweise zulässig ist, müssen die seitlichen Umfassungsmauern (Brandmauern) der Gebäude
 auf oder an die Grenze gestellt werden. Wird nicht in der ganzen Tiefe an die Grenze gebaut, beträgt der seitliche
 Abstand, gemessen ab der Fassade beziehungsweise weiter vorspringenden Gebäudeteilen, ohne Rücksicht auf die
+
 Höhe der Gebäude mindestens 3 m von der Grenze.
 2 Wo die geschlossene Bauweise oder der Grenzbau zulässig ist, können die Nachbarn sich gegenseitig das Recht
 und die Pflicht zum Zusammenbau einräumen. Ein solches gegenseitiges Grenzbaurecht bedarf der öffentlichen
 Beurkundung und der Genehmigung durch den Gemeinderat; es ist im Grundbuch als öffentlichrechtliche
-
 Eigentumsbeschränkung einzutragen.
 3 Ohne Bewilligung des Gemeinderates und gegen den Willen des Nachbarn dürfen an einer Mauer, die auf oder an
 der Grenze steht, keine Fenster oder Türen angebracht oder später ausgebrochen werden; das gleiche gilt für Mauern,
@@ -2286,6 +2295,7 @@ in andern in diesem Gesetz vorgesehenen oder in ausserordentlichen Fällen.
 Interessen nicht wesentlich beeinträchtigt werden.
 3 Steht auf einem Nachbargrundstück bereits eine Baute in einem geringeren Abstand von der gemeinsamen Grenze,
 als dieses Gesetz vorschreibt, kann der Gemeinderat ausnahmsweise einen kleineren Gebäudeabstand bewilligen,
+
 sofern der neue Bau mindestens den gesetzlichen Grenzabstand einhält und die Unterdistanz zum Nachbargebäude
 unter den Gesichtspunkten der Gesundheit, des Feuerschutzes sowie des Schutzes des Orts- und Landschaftsbildes
 tragbar erscheint.
@@ -2477,6 +2487,7 @@ Abstand gegenüber Hochspannungsleitungen
 
 1 Der Bauabstand gegenüber Hochspannungsleitungen ist die kürzeste horizontale Entfernung zwischen dem
 nächsthängenden Leiter und der Fassade.
+
 2 Der Bauabstand von Hochspannungsleitungen beträgt mindestens 5 m.
 
 5.
@@ -2512,12 +2523,10 @@ Gebäudehöhe; Begriff und Berechnung
 Geschäfts- und Gewerbebetrieben darf diese Höhe je Vollgeschoss aus betrieblichen Gründen so weit überschritten
 werden, als die Gebäudehöhe dadurch nicht um mehr als 3 m grösser wird. 17
 3 Ein Dach- oder Attikageschoss darf, gemessen ab der Oberkante des Geschossbodens bis zur Oberkante der
-
 Firstpfette, höchstens 7 m hoch sein. 17
 4 Die Gebäudehöhe kann auch in Metermassen umschrieben werden. Sie ist die ausgemittelte Höhe der Fassaden
 gemäss Art. 145 Abs. 2.
 5 Im Bau- und Zonenreglement oder in einem Bebauungs- oder Gestaltungsplan können die Absätze 3 und 4 durch
-
 andere Regelungen ersetzt werden. 17
 6 Bei gestaffelten Baukörpern wird die zulässige Gebäudehöhe für jeden der versetzten Gebäudeteile separat
 berechnet.
@@ -2559,12 +2568,13 @@ Schutz von bedeutenden Gebäuden und historischen Ortskernen
 1 Bei Veränderungen an Gebäuden oder Gebäudeteilen von geschichtlicher, kunstgeschichtlicher oder besonderer
 architektonischer Bedeutung ist der Bausubstanz, dem Charakter, der Gestalt und der optischen Wirkung dieser Bauten
 Rechnung zu tragen. Dies gilt auch für Neubauten und Änderungen an bestehenden anderen Bauten in der Umgebung
+
 solcher Bauten.
 2 In historischen Ortskernen sind Neubauten und bauliche Veränderungen im Massstab, im Material und in der
 Farbgebung der bestehenden Bebauung anzupassen. Gebäude dürfen erst abgebrochen werden, wenn die
 Baubewilligung für den Neubau erteilt ist. Das gleiche gilt für Gebäude, die sich in einer Zone zum Schutze des
-
 Ortsbildes befinden.
+
 Art. 167
 
 Stark- und Schwachstromanlagen, Antennen
@@ -2648,13 +2658,13 @@ Art. 172
 Benützung der Bauten und Anlagen
 
 Der Gemeinderat kann jederzeit die Benützung von Räumen verbieten, wenn sie gesundheitsschädlich oder mit Gefahr
+
 verbunden ist.
 Art. 173
 
 Belichtung und Belüftung
 
 1 Räume, die zum dauernden Aufenthalt von Menschen bestimmt sind, müssen genügend belichtet und lüftbar sein.
-
 2 Wohn- und Schlafräume müssen mit Fenstern versehen sein, die unmittelbar ins Freie führen und geöffnet werden
 können. Die Fensterfläche hat mindestens zehn Prozent der Bodenfläche zu betragen.
 3 Für Geschäfts-, Industrie- und Gewerbebetriebe und dergleichen sowie für Küchen, Badezimmer, Toiletten und
@@ -2733,6 +2743,7 @@ Erstellungspflicht; Sicherung 17
 
 1 Bei Gebäuden und Überbauungen mit vier und mehr Wohnungen sind auf privatem Grund besonnte und nach
 Möglichkeit abseits vom Verkehr liegende Spielplätze oder andere Freizeitanlagen im Ausmasse von mindestens 10
+
 Prozent der gesamten Bruttogeschossfläche zu erstellen und zu unterhalten.
 2 Nach Möglichkeit sind gemeinsame, mehreren Bauten dienende Spielplätze oder Freizeitanlagen zu erstellen.
 3 In besonderen Fällen kann der Gemeinderat von der Pflicht gemäss Abs. 1 befreien.
@@ -2749,9 +2760,9 @@ Reglement festzulegen.
 4 Der Erlös der Ersatzabgaben darf nur für die Erstellung von öffentlichen Spielplätzen und Freizeitanlagen verwendet
 werden.
 
-Umweltschutz 17
-
 c)
+
+Umweltschutz 17
 
 Art. 180
 
@@ -2810,19 +2821,19 @@ sich die nach dem Bau- und Zonenreglement zulässigen Bauziffern um 10 Prozent u
 Geschosshöhe auf 3.30 m.
 2 Ist keine Bauziffer festgelegt, erhöht sich die zulässige Gebäudelänge um 5 Prozent und die zulässige,
 durchschnittliche Geschosshöhe auf 3.30 m.
+
 3 Die übrigen kantonalen und kommunalen Bau- und Nutzungsvorschriften sind einzuhalten.
 4 Der Nutzungsbonus kann nicht zusätzlich zum Bonus gemäss Art. 97 gewährt werden.
 
 Art. 186 –192
-
-… 18
-
 10.
 
 Hochhäuser
 
 Art. 193 –195
 11.
+
+… 18
 
 … 17
 
@@ -2844,7 +2855,6 @@ Art. 197
 Allgemeine Voraussetzungen
 
 1 Die Baubewilligung für ein Einkaufszentrum mit einer Nettofläche von mehr als 2000 m2 darf nur in Berücksichtigung
-
 eines Bebauungsplanes erteilt werden, der am betreffenden Ort ein Einkaufszentrum mit Angabe der maximalen
 Nettofläche vorsieht.
 2 Der Bebauungsplan hat die Eingliederung eines Einkaufszentrums in das Konzept der Orts-, Regional- und
@@ -2903,7 +2913,6 @@ Begriff der Campingplätze
 
 Als Campingplätze gelten Grundstücke, die regelmässig für Wohnwagen, Wohnmobile oder Zelte zur Verfügung gestellt
 werden.
-
 Art. 202
 
 Voraussetzungen für die Bewilligung von Campingplätzen
@@ -2986,17 +2995,18 @@ Art. 209
 Verfahren für Bauten und Anlagen ausserhalb der Bauzonen
 
 1 Der Gemeinderat übermittelt alle Baugesuche für Bauten und Anlagen ausserhalb der Bauzonen nach Durchführung
+
 des öffentlichen Auflageverfahrens gemäss Art. 221 oder des Verfahrens gemäss Art. 229 der zuständigen Direktion 15 .
 Einzureichen sind die Beilagen des Baugesuches nach Art. 217, allfällige Einsprachen und ein begründeter Antrag.
+
 2 Wenn das Bauvorhaben dem Zweck der Nutzungszone entspricht, stellt die zuständige Direktion 15 in einer
 
 Verfügung fest, dass für das Bauvorhaben keine Ausnahmebewilligung im Sinne der Raumplanungsgesetzgebung
 erforderlich ist; die Verfügung ist binnen fünf Arbeitstagen seit der Zustellung des Gesuches auszufertigen für
 Bauvorhaben, bei denen eine erste Prüfung ergibt, dass sie dem Zweck der Nutzungszone entsprechen.
-
 3 In den übrigen Fällen erteilt die zuständige Direktion 15 unter Berücksichtigung von Art. 207 eine
-
 Ausnahmebewilligung oder verweigert eine solche.
+
 Art. 210
 
 Veröffentlichung der Ausnahmebewilligungen
@@ -3083,14 +3093,13 @@ Bauplatzinstallation
 Bauplatzinstallationen (Baubaracken, Krane, Bauwasser, Baustrom, Bautelefon, Toilettenanlagen und dergleichen)
 gelten mit der Erteilung der Baubewilligung als bewilligt.
 2 Wird für Bauinstallationen, Gerüste oder Abschrankungen Boden benötigt, der nicht zum Baugrundstück gehört, ist
-die Benützung dem zuständigen Eigentümer vorher anzuzeigen.
 
+die Benützung dem zuständigen Eigentümer vorher anzuzeigen.
 Art. 214
 
 Abbrucharbeiten 20
 
 1 Der Abbruch von Bauten oder Anlagen bedarf der Bewilligung durch den Gemeinderat. In geschützten Ortsbildern
-
 hat der Gemeinderat vorgängig die verbindliche Stellungnahme der Fachstelle für Denkmalpflege einzuholen.
 2 Stehen dem Abbruch öffentlichrechtliche Vorschriften oder berechtigte Interessen der Denkmalpflege entgegen, ist
 die Vornahme von Abbrucharbeiten zu untersagen.
@@ -3170,6 +3179,7 @@ Einsprache
 1. Frist; Arten 17
 
 1 Während der Auflagefrist kann beim Gemeinderat oder bei der von ihm bezeichneten Stelle schriftlich, begründet und
+
 im Doppel Einsprache eingereicht werden. 17
 2 Mit der öffentlichrechtlichen Einsprache kann die Verletzung öffentlichrechtlicher Bestimmungen, mit der
 privatrechtlichen Einsprache die Verletzung privater Rechte geltend gemacht werden.
@@ -3229,7 +3239,6 @@ vorsätzlich oder grobfahrlässig Bedingungen und Auflagen aufgenommen, die sich
 Nutzungsvorschriften abstützen lassen, entsteht für den Gesuchsteller ein Schadenersatzanspruch, sofern er eine
 Korrektur nur über den Rechtsmittelweg erreichen kann.
 2 Das zuständige Gemeinwesen haftet für den sich daraus ergebenden Schaden; das Regressrecht des
-
 Gemeinwesens richtet sich nach dem Haftungsgesetz 9 .
 3 Schadenersatzansprüche sind nach den Vorschriften des Haftungsgesetzes geltend zu machen.
 
@@ -3239,9 +3248,8 @@ Vereinfachtes Baubewilligungsverfahren
 
 1 Bei Bauten und Anlagen, die offensichtlich keine privaten Interessen Dritter und keine wesentlichen öffentlichen
 Interessen berühren, kann der Gemeinderat ein vereinfachtes Baugesuch gestatten, auf das Baugespann verzichten und
-
 von der öffentlichen Auflage absehen. Das gleiche gilt für zeitlich befristete Bauten und Anlagen sowie bei Bauten deren
-Baukosten unter Fr. 100‘000.– veranschlagt sind. Der Regierungsrat passt diese Summe alle fünf Jahre dem bei der
+Baukosten unter Fr. 100'000.– veranschlagt sind. Der Regierungsrat passt diese Summe alle fünf Jahre dem bei der
 Kantonalen Sachversicherung zur Anwendung gelangenden Baukostenindex an. 17
 2 Den Anstössern und allfällig weiteren betroffenen Grundeigentümern ist Gelegenheit zu geben, binnen zehn Tagen
 schriftlich und begründet Einsprache zu erheben, sofern sie nicht zum voraus unterschriftlich dem Baugesuch
@@ -3309,6 +3317,7 @@ kann verzichtet werden, wenn alle betroffenen Grundeigentümer unterschriftlich 
 und keine öffentlichrechtlichen Vorschriften verletzt werden.
 3 Geringfügige Abweichungen kann der Gemeinderat von sich aus gestatten, wenn eine Beeinträchtigung öffentlicher
 oder privater Interesse ausser Frage steht.
+
 4 Dem Bauherrn ist mit dem Entscheid ein Satz der geänderten Pläne zuzustellen, die mit dem Genehmigungsvermerk
 versehen sind.
 
@@ -3413,8 +3422,8 @@ Entscheides ein schutzwürdiges Interesse haben;
 andere Personen, Behörden und Organisationen, welche die Rechtsordnung dazu ermächtigt.
 
 2 Im Baubewilligungsverfahren können Dritte nur dann Verwaltungsbeschwerde einreichen, wenn sie rechtzeitig beim
-
 Gemeinderat Einsprache erhoben haben. 17
+
 VIII.
 
 VOLLZUG, AUFSICHT, STRAFEN
@@ -3427,8 +3436,8 @@ Vollzug
 2 Er sorgt für die Koordination der Verfahren bei kantonalen Instanzen, die für Bauvorhaben eine Bewilligung erteilen
 müssen.
 3 Zur Sicherstellung der Koordination wird der Landrat ermächtigt, Art. 209 und Art. 226 hinsichtlich des
-Verfahrensablaufes zu ändern. 17
 
+Verfahrensablaufes zu ändern. 17
 Art. 240
 
 Wiederherstellung des gesetzmässigen Zustandes
@@ -3440,8 +3449,8 @@ beseitigen.
 
 des gesetzmässigen Zustandes zu sorgen.
 3 Für die entstehenden Kosten steht der Gemeinde an der Liegenschaft ein gesetzliches, allen eingetragenen
-Belastungen vorgesehenes Pfandrecht ohne Eintragung im Grundbuch zu, welches fünf Jahre nach der rechtskräftigen
-Festsetzung erlischt.
+Belastungen vorgesehenes Pfandrecht ohne Eintragung im Grundbuch im Sinne von Art. 117 des Einführungsgesetzes
+zum Zivilgesetzbuch 5 zu, welches fünf Jahre nach der rechtskräftigen Festsetzung erlischt. 30
 
 Art. 241
 
@@ -3458,13 +3467,14 @@ anzudrohen.
 
 Art. 242
 
-Anmerkung öffentlichrechtlicher Eigentumsbeschränkungen 16
+Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen 30
 
-1 Zum Zwecke des Vollzugs des Raumplanungsgesetzes, der Raumplanungsverordnung, dieses Gesetz und der sich
-darauf stützenden Vorschriften kann die zuständige Behörde oder Amtsstelle ihre Massnahmen, Auflagen und
-Bedingungen als öffentlichrechtliche Eigentumsbeschränkungen im Grundbuch anmerken lassen.
-2 Sie kann die öffentlichrechtlichen Eigentumsbeschränkungen aufheben und im Grundbuch löschen lassen, wenn die
-Voraussetzungen dahingefallen sind.
+1 Zum Zwecke des Vollzugs des Raumplanungsgesetzes, der Raumplanungsverordnung, dieses Gesetzes und der
+sich darauf stützenden Vorschriften hat die zuständige Behörde oder Amtsstelle die öffentlich-rechtlichen
+Eigentumsbeschränkungen gemäss Art. 20 Abs. 1 des Gesetzes über das Grundbuch 31 im Grundbuch anmerken zu
+lassen.
+2 Fällt die Eigentumsbeschränkungen dahin, so muss die Behörde oder Amtsstelle die Löschung der Anmerkung
+veranlassen.
 
 Art. 243
 
@@ -3472,25 +3482,24 @@ Verfahrenskosten; Parteientschädigung
 
 1 Für die Erfüllung ihrer planungs- und baurechtlichen Aufgaben erheben Kanton und Gemeinden Gebühren.
 2 Im Einspracheverfahren gemäss Art. 100 sowie Art. 222 und folgende richtet sich die Tragung der amtlichen Kosten
-
 und der Parteientschädigung sinngemäss nach § 123 und § 124 der Verwaltungsrechtspflegeverordnung 8 . 17
 3 Der Landrat erlässt auf dem Verordnungsweg Bestimmungen über die amtlichen Kosten und die
-
 Parteientschädigung. 17
+
 Art. 244
 
 Aufsicht
 
 Der Regierungsrat übt die Aufsicht über die Anwendung der Bau- und Nutzungsvorschriften aus. Er überwacht
 insbesondere die Erfüllung der Aufgaben, die dem Gemeinderat als Baubewilligungsbehörden obliegen.
+
 Art. 245
 
 Strafbestimmung 17
 
 1 Vorsätzliche und fahrlässige Widerhandlungen gegen Vorschriften dieses Gesetzes sowie gestützt darauf erlassene
 Ausführungsbestimmungen oder Verfügungen werden mit Busse 21 bestraft.
-2 In besonders schweren Fällen und bei Rückfall kann auf Busse bis Fr. 40‘000.– erkannt werden.
-
+2 In besonders schweren Fällen und bei Rückfall kann auf Busse bis Fr. 40'000.– erkannt werden.
 3 Versuch und Gehilfenschaft sind strafbar.
 4 Anstelle einer juristischen Person, einer Kollektiv- oder einer Kommanditgesellschaft sind die natürlichen Personen
 strafbar, die für sie gehandelt haben oder hätten handeln sollen. Können diese nicht festgestellt werden, wird die
@@ -3658,3 +3667,28 @@ Fassung gemäss Landratsbeschluss vom 16. Dezember 2009, A 2009, 2237, A 2010, 7
 25
 
 SR 730; NG 641.1; NG 641.11
+
+26
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1727, A 2012, 558; in Kraft seit 1. Mai 2012
+
+27
+
+SR 510.625
+
+28
+
+SR 510.62
+
+29
+
+SR 510.620
+
+30
+
+Fassung gemäss Landratsbeschluss vom 14. Dezember 2011, A 2011, 1769; A 2012, 558, in Kraft seit 1. Januar 2012;
+vom Bund genehmigt am 25. Mai 2012
+
+31
+
+NG 214.1
