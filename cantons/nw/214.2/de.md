@@ -1,62 +1,412 @@
 ---
 jurisdiction: "NW"
 number: "214.2"
-title: "Verordnung über die amtliche Vermessung und das Landinformationssystem"
+title: "Gesetz über Geoinformation"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/67202/de"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/67206/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13092"
 format: "pdf"
 ---
 
-214.2 Verordnung über die amtliche Vermessung und das Landinformationssystem
-(Vermessungsverordnung)
-vom 22. Mai 1996 1
-Der Landrat,
-gestützt auf Art. 60 der Kantonsverfassung, in Ausführung der eidgenössischen Verordnung vom 18. November 1992
-über die amtliche Vermessung (VAV) 2 ,
+214.2 Gesetz über Geoinformation (Kantonales Geoinformationsgesetz, kGeoIG)
+vom 14. Dezember 2011 1
+Der Landrat von Nidwalden,
+gestützt auf Art. 60 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 5. Oktober 2007 über
+Geoinformation (Geoinformationsgesetz, GeoIG) 2 und der eidgenössischen Verordnung vom 18. November 1992 über
+die amtliche Vermessung (VAV) 3 ,
 beschliesst:
 I.
 
+ALLGEMEINE BESTIMMUNGEN
+
+Art. 1
+
+Gegenstand
+
+1 Dieses Gesetz regelt den Vollzug der Bundesgesetzgebung über Geoinformation und enthält insbesondere
+Vorschriften über:
+
+1.
+
+den Betrieb des Geoinformationssystems;
+
+2.
+
+die geografischen Namen;
+
+3.
+
+den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen;
+
+4.
+
+die amtliche Vermessung.
+2 Es schafft eigenständiges kantonales Recht über die kantonalen und kommunalen Geodaten.
+
+Art. 2
+
+Zweck
+
+Dieses Gesetz bezweckt, Geodaten den Behörden von Bund, Kanton und Gemeinden sowie der Wirtschaft, der
+Gesellschaft und der Wissenschaft für eine breite Nutzung nachhaltig, aktuell, rasch und einfach in der erforderlichen
+Qualität und zu angemessenen Kosten zur Verfügung zu stellen.
+Art. 3
+
+Geltungsbereich
+
+Dieses Gesetz gilt für:
+1.
+
+die Geobasisdaten des Bundesrechts, die von einer Stelle des Kantons oder der Gemeinden bearbeitet werden;
+
+2.
+
+die Geobasisdaten des kantonalen und des kommunalen Rechts sowie andere Geodaten des Kantons und der
+Gemeinden, soweit das übrige Recht nichts anderes vorschreibt.
+
+Art. 4
+
+Übertragung von Vollzugsaufgaben
+
+1 Der Regierungsrat kann Vollzugsaufgaben des Kantons ganz oder teilweise Dritten übertragen und mit anderen
+Kantonen zusammenarbeiten.
+2 Er ist dabei nicht an seine verfassungsmässige Finanzkompetenz gebunden.
+
+Art. 5
+
+Anwendbarkeit von Bundesrecht
+
+Soweit das kantonale Geoinformationsrecht keine Bestimmungen enthält, gelten für Geodaten des kantonalen und
+kommunalen Rechts die Vorschriften des Geoinformationsgesetzes 2 und seiner Ausführungserlasse, insbesondere Art.
+20 GeoIG sowie Art. 33 und 51 der Verordnung über Geoinformation (Geoinformationsverordnung, GeoIV) 4 .
+II.
+
+ORGANISATION
+
+Art. 6
+
+Regierungsrat
+
+Der Regierungsrat übt die Aufsicht über den Vollzug des Geoinformationsrechts aus.
+Art. 7
+
+Direktion
+
+Die Direktion vollzieht alle dem Kanton nach dem Geoinformationsrecht zufallenden Aufgaben, soweit sie nicht einer
+anderen Instanz übertragen sind.
+III.
+
+GEOINFORMATIONSSYSTEM, GEODATEN, GEOBASISDATEN
+
+Art. 8
+
+Geoinformationssystem
+
+Der Kanton führt zum Vollzug des Geoinformationsrechts ein elektronisches Geoinformationssystem; daraus können die
+Geobasisdaten von Bund, Kanton und Gemeinden und weitere Geodaten in elektronischer Form bezogen werden.
+Art. 9
+
+Geodaten Dritter
+
+1 Der Regierungsrat bestimmt, unter welchen Voraussetzungen Geodaten von allgemeinem Interesse von Dritten in
+das Geoinformationssystem aufgenommen werden können.
+2 Ein Rechtsanspruch auf Aufnahme von Geodaten in das Geoinformationssystem besteht nicht.
+3 Rechtswidrige, persönlichkeitsverletzende, den guten Sitten widersprechende oder das Informatiksystem übermässig
+belastende Daten werden entschädigungslos aus dem Geoinformationssystem gelöscht.
+
+Art. 10
+
+Meldepflicht
+
+1 Der Regierungsrat legt in der Vollzugsverordnung das Meldewesen und die Nachführungsfristen für das
+Geoinformationssystem fest.
+2 Er kann dabei auch Privatpersonen der Meldepflicht unterstellen.
+
+Art. 11
+
+Nachführungsgrundsatz
+
+1 Die Bestandteile des Geoinformationssystems unterliegen der Nachführungspflicht.
+2 Sie sind laufend nachzuführen, soweit ein entsprechendes Meldewesen organisiert ist. Andernfalls erfolgt die
+Nachführung periodisch.
+
+Art. 12
+
+Zugang, Nutzung, Einschränkung
+
+1 Die Geodaten sind öffentlich zugänglich und können von jeder Person genutzt werden, sofern:
+
+1.
+
+die kantonale Gesetzgebung keine abweichende Bestimmung enthält; oder
+
+2.
+
+keine überwiegenden öffentlichen oder privaten Interessen entgegenstehen.
+
+2 Der Regierungsrat bezeichnet die frei zugänglichen Geobasisdaten des kantonalen Rechts und regelt, für welche
+Geodaten der Zugang, die Nutzung oder die Weitergabe verwehrt, eingeschränkt oder von einem Einwilligungsverfahren
+abhängig gemacht werden kann. Er bezeichnet jene kantonalen Geodaten, die mittels Download- oder
+Darstellungsdienst zugänglich sind.
+3 Für die Geobasisdaten des kommunalen Rechts und die anderen Geodaten der Gemeinde trifft der Gemeinderat die
+entsprechenden Festlegungen.
+
+Art. 13
+
+Veröffentlichung
+
+Kanton und Gemeinden können Geobasisdaten, die der Bevölkerung zur Kenntnis gebracht werden müssen, im
+Geoinformationssystem veröffentlichen. Der Veröffentlichung kommt nur informativer Charakter zu.
+Art. 14
+
+Geobasisdaten des kantonalen und des kommunalen Rechts
+
+1 Der Regierungsrat:
+
+1.
+
+legt in der Vollzugsverordnung den Katalog der Geobasisdaten des kantonalen Rechts sowie die entsprechenden
+Zugriffsarten und -berechtigungen fest;
+
+2.
+
+bestimmt die Stelle, die über die Zugangsgewährung entscheidet;
+
+3.
+
+bezeichnet die für die Erhebung, Nachführung und Verwaltung der Geobasisdaten des Bundesrechts und des
+kantonalen Rechts zuständigen Stellen;
+
+4.
+
+bezeichnet die Stelle und das Verfahren betreffend die Anfertigung von Auszügen und Beglaubigungen;
+
+5.
+
+schliesst mit dem Bund den Vertrag über Modalitäten und die Bemessung der Ausgleichszahlungen nach Art. 14
+Abs. 3 GeoIG 2 ab.
+
+2 Der Gemeinderat legt den Katalog der Geobasisdaten des kommunalen Rechts sowie die entsprechenden
+Zugriffsarten und -berechtigungen fest; er bezeichnet die für die Erhebung, Nachführung und Verwaltung der
+Geobasisdaten des kommunalen Rechts zuständige Stelle.
+3 Die Art und Weise der Archivierung, die Art und Periodizität der Historisierung sowie die qualitativen und technischen
+Anforderungen an Geobasisdaten des kantonalen und des kommunalen Rechts richten sich sinngemäss nach dem
+
+Bundesrecht, die Zuständigkeiten nach der kantonalen Archivierungsgesetzgebung 5 .
+IV.
+
+GEOGRAFISCHE NAMEN
+
+Art. 15
+
+Grundsatz
+
+Die einheitliche Verwendung von geografischen Namen im amtlichen Verkehr und in allen Informationsträgern richtet
+sich nach den Vorschriften der eidgenössischen Verordnung über die geografischen Namen (GeoNV) 6 .
+Art. 16
+
+Nomenklaturkommission
+
+Der Regierungsrat wählt als kantonale Fachstelle eine Nomenklaturkommission von fünf Mitgliedern auf die
+verfassungsmässige Amtsdauer.
+Art. 17
+
+Verfahren
+
+1 Die für die amtliche Vermessung zuständige Stelle leitet die von ihr erhobenen, nachgeführten und verwalteten
+geografischen Namen an die Direktion weiter.
+2 Diese legt die geografischen Namen nach Anhörung der betroffenen politischen Gemeinden, der
+Nomenklaturkommission und gegebenenfalls der eidgenössischen Vermessungsdirektion fest.
+3 Die Direktion veröffentlicht die geografischen Namen unter Hinweis auf die Einsprachemöglichkeit während der
+Auflagefrist von 30 Tagen im Amtsblatt und legt die Unterlagen in den Standortgemeinden während der Auflagefrist
+öffentlich auf.
+4 Im Einzelfall kann auf die Veröffentlichung verzichtet werden. Stattdessen sind die Betroffenen unter Hinweis auf die
+Einsprachemöglichkeit während 30 Tage persönlich anzuschreiben.
+
+V. KATASTER DER ÖFFENTLICH-RECHTLICHEN
+EIGENTUMSBESCHRÄNKUNGEN
+Art. 18
+
+Inhalt
+
+1 Der Regierungsrat regelt die Organisation des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen
+(ÖREB-Kataster) und bezeichnet die für den Kataster verantwortliche Stelle.
+2 Er regelt insbesondere:
+
+1.
+
+die Aufnahme der Daten in den Kataster, deren Nachführung und das Meldewesen;
+
+2.
+
+die Erstellung, Beglaubigung und Abgabe von Auszügen.
+3 Der Regierungsrat legt gestützt auf Art. 16 Abs. 3 GeoIG 2 die zusätzlichen eigentümerverbindlichen Geobasisdaten
+
+des kantonalen und des kommunalen Rechts fest, die Gegenstand des ÖREB-Katasters sind. Die Gemeinden sind
+bezüglich Festlegung der kommunalen Daten vorgängig anzuhören.
+Art. 19
+
+Haftung, Regress
+
+1 Die Haftung gegenüber gutgläubigen Dritten für die Führung des Katasters richtet sich nach dem Bundesrecht.
+2 Dem Kanton steht gegenüber den Datenlieferantinnen und Datenlieferanten ein Regressrecht zu, soweit der
+Schaden durch eine unrichtige oder verspätete Datenlieferung verursacht wurde.
+
+VI.
+
 AMTLICHE VERMESSUNG
 
-§ 1
+1.
 
-Inhalt (Art. 5 und 10 VAV)
+Allgemeine Bestimmungen
 
-1 Der Mindestinhalt der amtlichen Vermessung (AV) richtet sich nach den Bestimmungen des Bundesrechts.
-2 Als kantonale Mehranforderung wird die Informationsebene Dienstbarkeiten bestimmt, sofern dieselben lagemässig
-eindeutig definiert sind.
-3 Der Regierungsrat kann im Rahmen der vom Landrat bewilligten Kredite weitere kantonale Mehranforderungen
-festlegen.
-4 Die zuständige Direktion bezeichnet die für die kantonalen Mehranforderungen zu erhebenden Daten sowie deren
-Anforderungen.
+Art. 20
 
-§ 2
+Inhalt
 
-Plan für das Grundbuch (Art. 7 VAV)
+1 Der Mindestinhalt der amtlichen Vermessung ergibt sich aus dem Bundesrecht.
+2 Zusätzlich zu den Daten der amtlichen Vermessung werden auch die Dienstbarkeitsgrenzen im Plan für das
 
-Der Inhalt des Planes für das Grundbuch ergibt sich aus dem Bundesrecht.
-§ 3
+Grundbuch dargestellt, sofern diese lagemässig eindeutig definiert sind. Art. 732 Abs. 2 ZGB 7 bleibt vorbehalten.
+3 Der Regierungsrat kann im Rahmen des Budgets den durch das Bundesrecht vorgeschriebenen Inhalt der amtlichen
+Vermessung im Rahmen der bundesrechtlichen Vorgaben erweitern und weitergehende Anforderungen an die
+Vermessung vorschreiben.
 
-Vermessungsprogramm (Art. 3 und 21 VAV)
+Art. 21
 
-1 Die zuständige Direktion vereinbart mit dem Bund ein Jahresprogramm und ein langfristiges Programm der
-Vermessungsvorhaben.
-2 Das langfristige Programm gilt als Absichtserklärung; das Jahresprogramm ist unter dem Vorbehalt der vom Landrat
-bewilligten Kredite verbindlich.
+Plan für das Grundbuch
 
-§ 4
+Der Plan für das Grundbuch enthält die Angaben nach dem Bundesrecht sowie die Dienstbarkeiten und Erweiterungen
+gemäss Art. 20 Abs. 2 und 3.
+2.
 
-Duldungspflicht der Grundeigentümer
+Organisation
 
-1 Die Grundeigentümer haben Arbeiten der amtlichen Vermessung zu dulden.
+Art. 22
+
+Regierungsrat
+
+1 Der Regierungsrat:
+
+1.
+
+genehmigt gemäss Art. 29 VAV 3 die Daten der amtlichen Vermessung;
+
+2.
+
+wählt die Nachführungsgeometerin oder den Nachführungsgeometer und regelt deren beziehungsweise dessen
+Rechte und Pflichten in einem Vertrag;
+
+3.
+
+regelt die Koordination zwischen den Nachführungsgeometerinnen und -geometern sowie dem Grundbuchamt;
+
+4.
+
+vereinbart mit den Bahnunternehmungen die Entschädigung für Leistungen im Rahmen von Art. 46 VAV.
+
+2 Er wählt die Kantonsgeometerin oder den Kantonsgeometer. Zu diesem Zweck kann er mit dem Bund, anderen
+Kantonen oder Privaten Vereinbarungen abschliessen.
+
+Art. 23
+
+Vermessungsaufsicht
+
+Die Kantonsgeometerin oder der Kantonsgeometer nimmt die Aufgaben der Vermessungsaufsicht im Sinne der
+Bundesgesetzgebung wahr und hat insbesondere folgende Aufgaben:
+1.
+
+Leitung, Überwachung und Verifizierung der Arbeiten der amtlichen Vermessung;
+
+2.
+
+Koordination der amtlichen Vermessung mit dem Geoinformationssystem und anderen Vermessungsvorhaben;
+
+3.
+
+Sicherstellung der Durchführung der amtlichen Vermessung nach dem Vermessungsprogramm.
+
+Art. 24
+
+Nachführungsgeometerin, Nachführungsgeometer
+
+Die Nachführungsgeometerin oder der Nachführungsgeometer haben insbesondere folgende Aufgaben:
+1.
+
+den Bestand und die Qualität der Daten der amtlichen Vermessung zu sichern. Bis die erneuerten oder periodisch
+nachgeführten Daten bei der Nachführungsgeometerin beziehungsweise dem Nachführungsgeometer eingetroffen
+sind, ist hierfür die damit beauftragte patentierte Ingenieur-Geometerin oder der damit beauftragte patentierte
+Ingenieur-Geometer verantwortlich.
+
+2.
+
+die Daten der amtlichen Vermessung für jede Gemeinde laufend nachzuführen und zu unterhalten;
+
+3.
+
+den Zugang zu den Daten der amtlichen Vermessung im Rahmen von Art. 36 VAV 3 (amtliche
+Vermessungsschnittstelle) sicherzustellen;
+
+4.
+
+die Ergebnisse der Erneuerung sowie der laufenden und periodischen Nachführung in das Geoinformationssystem
+einzuspeisen;
+
+5.
+
+den Unterhalt:
+a)
+
+der Fixpunkt- und Grenzzeichen;
+
+b)
+
+der Grunddatensätze der amtlichen Vermessung;
+
+c)
+
+des Grundbuchplanes und weiterer zum Zwecke der Grundbuchführung erstellten Auszüge aus dem
+Grunddatensatz;
+
+d)
+
+der zu erstellenden Auszüge und Dokumentationen gemäss Art. 64 der eidgenössischen technischen
+Verordnung über die amtliche Vermessung (TVAV) 8 .
+
+Art. 25
+
+GIS Daten AG
+
+1 Der Kanton überträgt die Führung des Geoinformationssystems der gemischtwirtschaftlichen Aktiengesellschaft GIS
+Daten AG mit Sitz im Kanton und beteiligt sich an dieser.
+2 Die GIS Daten AG hat insbesondere folgende Aufgaben:
+
+1.
+
+das Geoinformationssystem zu vervollständigen und nachzuführen;
+
+2.
+
+Einsicht in die Geodaten zu gewähren und Auszüge sowie Auswertungen davon zu erstellen.
+
+3 Sie kann gewerblich tätig sein.
+
+3.
+
+Verfahren
+
+Art. 26
+
+Duldungspflicht von Grundeigentümerinnen und Grundeigentümern
+
+1 Die Grundeigentümerinnen und Grundeigentümer haben Arbeiten der amtlichen Vermessung zu dulden.
 2 Sie haben insbesondere:
 
 1.
 
-den mit der Durchführung der Vermarkung und Vermessung beauftragten Personen nach vorgängiger Orientierung
-Zutritt zu ihrem Grundstück zu gewähren;
+den mit der Durchführung der Vermarkung und Vermessung beauftragten Personen Zutritt zu ihrem Grundstück zu
+gewähren;
 
 2.
 
@@ -69,206 +419,103 @@ unentgeltlich zu dulden, dass Fixpunktzeichen und Grenzzeichen auf ihrem Grundst
 werden sowie unverändert bestehen bleiben.
 3 Erhebliche dauernde Schädigungen werden nach den Grundsätzen des Enteignungsrechts vergütet.
 
-§ 5
+Art. 27
 
-Vermarkung (Art. 11 und 12 VAV)
+Vermarkung
+1. Festlegung von Hoheitsgrenzen
 
-1 Jeder Grundeigentümer und jeder Inhaber eines selbständigen und dauernden Rechts, das zu vermarken ist, hat bei
-der Vermarkung mitzuwirken und die erforderlichen Auskünfte zu erteilen.
-2 Die Vermarkung ist nicht selbständig anfechtbar. Die Klage beim Zivilrichter bleibt vorbehalten.
+1 Das Verfahren und die Zuständigkeit für die Festlegung und Bereinigung von Gemeindegrenzen richten sich nach
+dem Gesetz über Organisation und Verwaltung der Gemeinden (Gemeindegesetz, GemG) 9 .
+2 Der Regierungsrat kann mit anderen Kantonen die Bereinigung der Kantonsgrenze vereinbaren. Die Genehmigung
+des Landrates sowie die Zustimmungen des Bundesrates und der Gemeinde bleiben vorbehalten.
 
-§ 6
+Art. 28
 
-Grenzfeststellung (Art. 13 VAV)
+2. Grenzfeststellung bei Liegenschaften und Rechten
 
-1 Die Grenzen werden durch den beauftragten patentierten Ingenieur-Geometer in der Regel an Ort und Stelle in
-Anwesenheit der betroffenen Grundeigentümer festgestellt. Die Beteiligten sind rechtzeitig und schriftlich dazu
-einzuladen.
-2 Die Grenzen können gestützt auf Pläne, Luftbilder oder andere geeignete Grundlagen festgestellt werden, wenn die
-betroffenen Grundeigentümer damit einverstanden sind.
+1 Die Grenzen von Liegenschaften und flächenmässig ausgeschiedenen selbständigen und dauernden Rechten
+werden in der Regel an Ort und Stelle durch den beauftragten Nachführungsgeometer oder die beauftragte
+Nachführungsgeometerin im Beisein der betroffenen Grundeigentümerinnen und Grundeigentümer festgestellt.
+2 In den Fällen von Art. 13 Abs. 2 VAV 3 können die Grenzen gestützt auf Pläne, Luftbilder oder andere geeignete
+Grundlagen ohne Feldbegehung festgestellt werden.
 
-§ 7
+Art. 29
 
-Grenzzeichen (Art. 15–17 VAV)
+3. Mitwirkungspflicht
 
-1 Ist der Grenzverlauf bestimmt, werden die Grenzzeichen angebracht. Keine Grenzzeichen müssen gesetzt werden:
+1 Die Grundeigentümerinnen und Grundeigentümer sowie die Inhaberinnen und Inhaber von selbständigen und
+dauernden Rechten, die zu vermarken sind, haben bei der Vermarkung mitzuwirken und die erforderlichen Auskünfte zu
+erteilen.
+2 Die Vermarkung ist nicht selbstständig anfechtbar. Die Klage beim Zivilgericht bleibt vorbehalten.
 
+Art. 30
+
+4. Grenzzeichen
+
+1 Sind die Grenzen bestimmt, sind an den Grenzpunkten in der Regel Grenzzeichen anzubringen, deren Art die
+Kantonsgeometerin oder der Kantonsgeometer bestimmt.
+2 Zusätzlich zum Anwendungsfall nach Art. 17 Abs. 1 VAV 3 ist in der Regel auf das Anbringen von Grenzzeichen zu
+
+verzichten:
 1.
+
+in Gebieten, in denen Liegenschaften sowie flächenmässig ausgeschiedene selbständige und dauernde Rechte
+zusammengelegt werden müssten;
+
+2.
 
 für Liegenschaften sowie flächenmässig ausgeschiedene selbständige und dauernde Rechte, auf denen die
 Grenzzeichen durch landwirtschaftliche Nutzung oder durch andere Einwirkungen dauernd gefährdet sind;
 
-2.
-
-in Landwirtschafts- und Forstwirtschaftsgebieten im Berggebiet gemäss Viehwirtschaftskataster;
-
 3.
 
-in Alp- und Weidegebieten sowie in unproduktiven Gebieten.
-2 Der Kantonsgeometer bestimmt die Art der Grenzzeichen.
+in Landwirtschafts- und Forstwirtschaftsgebieten im Berg- und Sömmerungsgebiet gemäss landwirtschaftlichem
+Produktionskataster, sowie in unproduktiven Gebieten.
 
-§ 8
+3 Die Nachführungsgeometerin oder der Nachführungsgeometer hat verschwundene oder beschädigte Grenzzeichen
+von Amtes wegen zu ersetzen, sofern auf deren Anbringung nicht verzichtet werden kann.
 
-Ersatz von Grenzzeichen
+Art. 31
 
-Der Nachführungsgeometer hat verschwundene oder beschädigte Grenzzeichen von Amtes wegen zu ersetzen.
-II.
-
-LANDINFORMATIONSSYSTEM NIDWALDEN
-
-§ 9
-
-Zweck und Inhalt (Art. 1 Abs. 2 VAV)
-
-1 Das Landinformationssystem für den Kanton Nidwalden (LIS NW) bezweckt den rationellen und koordinierten
-Umgang mit raumbezogenen Daten, namentlich deren Beschaffung, Nachführung, Verwaltung und Weitergabe.
-2 Das LIS NW umfasst:
-
-1.
-
-den Grunddatensatz der amtlichen Vermessung nach dem Bundesrecht;
-
-2.
-
-die kantonalen Mehranforderungen der amtlichen Vermessung;
-
-3.
-
-weitere Informationsebenen, die von allgemeinem Interesse sind und dem Zweck des LIS NW dienen,
-insbesondere Raumplanung, öffentlichrechtliche Eigentumsbeschränkungen sowie Bodennutzung.
-
-§ 10
-
-Mittel
-
-Das LIS NW wird mit den Mitteln der Informatik geführt.
-III.
-§ 11
-
-ORGANISATION
-Regierungsrat (Art. 42 und 43 VAV)
-
-1 Der Regierungsrat ist die administrative Aufsichtsbehörde über die amtliche Vermessung.
-2 Er bestimmt den Kantonsgeometer. Zu diesem Zweck kann er mit dem Bund, mit anderen Kantonen oder mit
-Privaten Vereinbarungen abschliessen.
-
-§ 12
-
-Zuständige Direktion (Art. 43 VAV)
-
-Die zuständige Direktion erfüllt jene Aufgaben der amtlichen Vermessung, die nicht einer andern Instanz übertragen
-sind.
-§ 13
-
-Kantonsgeometer (Art. 42 VAV)
-
-1 Als kantonale Vermessungsaufsicht leitet, überwacht und verifiziert der Kantonsgeometer die Arbeiten der amtlichen
-Vermessung. Er sorgt für die Koordination der amtlichen Vermessung mit dem LIS NW und mit anderen
-Vermessungsvorhaben.
-2 Er hat insbesondere sicherzustellen, dass
-
-1.
-
-die amtliche Vermessung gemäss dem Vermessungsprogramm durchgeführt wird;
-
-2.
-
-Arbeiten im Bereich der Informationsebenen Fixpunkte, Liegenschaften, Nomenklatur und administrative und
-technische Einteilung sowie der Unterhalt der amtlichen Vermessung durch patentierte Ingenieur-Geometer
-erfolgen (Art. 44 Abs. 2 VAV);
-
-3.
-
-Erneuerungen sowie periodische Nachführungen in der Regel auf dem Submissionsweg vergeben werden (Art. 45
-VAV). Dabei sind die kantonalen Bestimmungen über das öffentliche Beschaffungswesen sinngemäss
-anzuwenden.
-
-3 Im Rahmen seiner Aufgaben kann er Weisungen erlassen. Diese gelten für alle Personen und Organisationen, die
-Arbeiten im Zusammenhang mit der amtlichen Vermessung leisten, insbesondere auch für die LIS Nidwalden AG.
-
-§ 14
-
-Nachführungsgeometer
-
-1 Der Regierungsrat regelt die Rechte und Pflichten des Nachführungsgeometers in einem Vertrag.
-2 Der Nachführungsgeometer hat insbesondere folgende Aufgaben:
-
-1.
-
-die Daten der amtlichen Vermessung für jede politische Gemeinde nach den Bestimmungen des Bundesrechts und
-dieser Verordnung laufend nachzuführen und zu unterhalten;
-
-2.
-
-die amtliche Vermessungsschnittstelle sicherzustellen (Art. 36 Abs. 1 VAV);
-
-3.
-
-die Ergebnisse der Erneuerung sowie der laufenden und periodischen Nachführung der LIS Nidwalden AG
-weiterzuleiten.
-
-§ 15
-
-LIS Nidwalden AG, Institution und Aufgaben
-
-1 Für die Führung des LIS NW wird eine gemischtwirtschaftliche Aktiengesellschaft mit Sitz im Kanton gegründet. Der
-Kanton beteiligt sich an der LIS Nidwalden AG.
-2 Die Aufgaben der LIS Nidwalden AG sind durch den Regierungsrat in einem Vertrag zu umschreiben. Die LIS
-Nidwalden AG hat insbesondere folgende Aufgaben:
-
-1.
-
-das LIS NW im Rahmen dieser Verordnung aufzubauen und nachzuführen;
-
-2.
-
-Einsicht in die Daten des LIS NW zu gewähren sowie Auszüge und Auswertungen davon zu erstellen;
-
-3.
-
-die Schnittstellen des LIS NW sicherzustellen.
-
-3 Der Vertrag regelt im weiteren den Nutzungsbeitrag der LIS Nidwalden AG an die Kosten der Erneuerung und
-Nachführung der Daten der amtlichen Vermessung im Rahmen von § 36.
-4 Soweit die übertragenen Aufgaben das erfordern, ist die LIS Nidwalden AG befugt, hoheitlich zu handeln.
-5 Im übrigen bleibt die marktwirtschaftliche Tätigkeit der LIS Nidwalden AG gewahrt.
-
-IV.
-§ 16
-
-ERNEUERUNG DER AMTLICHEN VERMESSUNG
-Etappenweise Ausführung (Art. 21 VAV)
+Erneuerung
+1. etappenweise Ausführung
 
 1 Die Erneuerung der amtlichen Vermessung kann in Etappen ausgeführt werden.
 2 Im Rahmen des Bundesrechts und der vereinbarten Vermessungsprogramme bestimmt der Regierungsrat den Inhalt
-der einzelnen Etappen. Er schliesst die entsprechenden Verträge ab.
+der einzelnen Etappen.
 
-§ 17
+Art. 32
 
-Verifikation (Art. 26 und 27 VAV)
+2. Verifikation, Vorprüfung
 
-1 Der Kantonsgeometer prüft sämtliche Bestandteile der amtlichen Vermessung.
-2 Allfällige Mängel sind vom ausführenden patentierten Ingenieur-Geometer zu beheben. Soweit Grundeigentümer in
-ihren Rechten berührt sind, ist ihr Einverständnis erforderlich.
-3 Nach der Mängelbehebung unterbreitet der Kantonsgeometer das Vermessungswerk der eidgenössischen
-Vermessungsdirektion zur Vorprüfung.
+1 Die Kantonsgeometerin oder der Kantonsgeometer prüft sämtliche Bestandteile der amtlichen Vermessung nach den
+Vorgaben des Bundesrechts.
+2 Mängel sind durch die Nachführungsgeometerin oder den Nachführungsgeometer zu beheben. Soweit
+Grundeigentümerinnen oder Grundeigentümer in ihren Rechten berührt sind, ist deren Einverständnis erforderlich.
+3 Nach der Mängelbehebung unterbreitet die Kantonsgeometerin oder der Kantonsgeometer das Vermessungswerk
 
-§ 18
+gestützt auf Art. 27 VAV 3 dem Bund zur Vorprüfung.
+Art. 33
 
-Auflage- und Rechtsmittelverfahren (Art. 28 VAV)
-1. öffentliche Auflage
+3. Einspracheverfahren
+a) öffentliche Auflage, Publikation, Verzicht
 
-1 Sind durch die Erneuerung Grundeigentümer in ihren Rechten berührt, legt die zuständige Direktion die für die
-Grundbuchführung erstellten Auszüge nach erfolgter Verifikation öffentlich auf.
-2 Die Auflagefrist beträgt 30 Tage. Beginn, Ort und Dauer der Auflage sind im Amtsblatt zu veröffentlichen.
+1 Nach Abschluss der Erneuerung der amtlichen Vermessung oder der Behebung von Widersprüchen im Sinne von
+Art. 14a VAV 3 , bei denen Grundeigentümerinnen und Grundeigentümer in ihren dinglichen Rechten berührt sind,
+werden der Plan für das Grundbuch des betreffenden Perimeters und weitere zum Zweck der Grundbuchführung
+erstellte Auszüge aus den Daten der amtlichen Vermessung während 30 Tagen bei der Direktion öffentlich aufgelegt.
+2 Die Auflage ist unter Hinweis auf die Einsprachemöglichkeit während der Auflagefrist amtlich zu publizieren.
+3 Auf die Durchführung der öffentlichen Auflage kann verzichtet werden, wenn alle betroffenen Grundeigentümerinnen
+und Grundeigentümer sowie weitere an den Grundstücken dinglich berechtigte Personen der Erneuerung oder
+Behebung von Widersprüchen schriftlich zugestimmt haben.
 
-§ 19
+Art. 34
 
-2. Mitteilung
+b) Information
 
-1 Die zuständige Direktion orientiert die beteiligten Grundeigentümer mit eingeschriebenem Brief über die öffentliche
-Auflage.
-2 Diese Mitteilung muss mindestens enthalten:
+1 Grundeigentümerinnen und Grundeigentümer, deren Adressen bekannt sind, werden von der Direktion zusätzlich mit
+normaler Post über die öffentliche Auflage und die ihnen zustehenden Rechtsmittel informiert.
+2 Diese Mitteilung hat mindestens zu enthalten:
 
 1.
 
@@ -283,271 +530,265 @@ den Hinweis auf die öffentliche Planauflage samt der Auflagefrist;
 eine Rechtsmittelbelehrung, verbunden mit dem Hinweis, dass die Vermessung in Rechtskraft erwachse, wenn
 dagegen während der Auflagefrist nicht Einsprache erhoben wird.
 
-3 Auf Verlangen ist dem Grundeigentümer zu seinen Lasten eine Ausschnittkopie des Plans über die betroffenen
-Liegenschaften oder die flächenmässig ausgeschiedenen selbständigen und dauernden Rechte zuzustellen.
+3 Grundeigentümerinnen und Grundeigentümern wird auf Verlangen eine Ausschnittskopie aus dem Plan für das
+Grundbuch zugestellt.
 
-§ 20
+Art. 35
 
-3. Einsprache
+c) Einsprache
 
-Während der Auflagefrist kann der betroffene Grundeigentümer bei der zuständigen Direktion schriftlich und begründet
-Einsprache gegen die Vermessung erheben.
-§ 21
+Während der Auflagefrist können betroffene Grundeigentümerinnen und Grundeigentümer gegen die Vermessung
+schriftlich und begründet bei der Direktion Einsprache erheben.
+Art. 36
 
-Genehmigung und Anerkennung (Art. 29 und 30 VAV)
+4. Genehmigung, Anerkennung
 
-1 Sind das öffentliche Auflage- und das Einspracheverfahren abgeschlossen, genehmigt der Regierungsrat die zum
-Zweck der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz, ungeachtet der gerichtlich zu erledigenden
-Streitfälle.
-2 Die Genehmigung erfolgt unter dem Vorbehalt der Anerkennung durch den Bund.
+1 Die Genehmigung der Daten der amtlichen Vermessung und der daraus erstellten Auszüge richtet sich nach Art. 29
 
-V.
-§ 22
+VAV 3 .
+2 Die Anerkennung des Vermessungswerkes durch den Bund richtet sich nach Art. 30 VAV.
 
-NACHFÜHRUNG DER AMTLICHEN VERMESSUNG UND DES LIS NW
-Nachführungsgrundsatz (Art. 22–24 VAV)
+Art. 37
 
-Sämtliche Bestandteile der amtlichen Vermessung und des LIS NW unterliegen der Nachführungspflicht. Sie sind
-laufend nachzuführen, soweit ein entsprechendes Meldewesen organisiert werden kann. Andernfalls erfolgt die
-Nachführung periodisch.
-§ 23
+Nachführung
+1. Periodische Nachführung
 
-Meldewesen der AV
+Der Regierungsrat bestimmt im Rahmen von Art. 24 VAV 3 Zeitpunkt, Umfang und Gebiet der periodischen
+Nachführung der amtlichen Vermessung.
+Art. 38
 
-Der Regierungsrat organisiert das Meldewesen der amtlichen Vermessung in einem Reglement. Dabei kann er auch
-Privatpersonen der Meldepflicht unterstellen.
-§ 24
+2. Nachführung im Grundbuch
 
-Periodische Nachführung der AV (Art. 24 VAV)
+1 Nachführungen nach Art. 25 Abs. 1 VAV 3 gründen auf Mutationsurkunden, die in der Regel aufgrund der
+vorausgegangenen Vermarkung und Vermessung der neuen Grenzpunkte erstellt worden sind.
 
-Der Regierungsrat bestimmt den Zeitpunkt, den Umfang und das Gebiet der periodischen Nachführung der amtlichen
-Vermessung. Er schliesst die entsprechenden Verträge ab.
-§ 25
+2 Bei vorangegangenen Projektmutationen sind die Grenzen von der Nachführungsgeometerin oder vom
+Nachführungsgeometer den tatsächlichen Verhältnissen anzupassen.
+3 Mutationsurkunden verlieren ihre Gültigkeit, wenn sie nicht binnen eines Jahres seit ihrer Erstellung beim
+Grundbuchamt zur Anmeldung eingereicht werden.
+4 Die Parteien tragen die damit verbundenen Kosten, insbesondere die Kosten zur Wiederherstellung des alten
+Zustandes. Die Frist zur Anmeldung beim Grundbuchamt kann auf begründetes Gesuch hin durch die
+Grundbuchverwalterin oder den Grundbuchverwalter erstreckt werden.
+5 Im Übrigen regelt der Regierungsrat den Geschäftsverkehr zwischen der Nachführungsgeometerin oder dem
+Nachführungsgeometer und dem Grundbuchamt in der Vollzugsverordnung.
 
-Nachführung und Grundbuch (Art. 25 VAV)
+VII.
 
-1 Der Grundbuchverwalter darf die Teilung oder Vereinigung von Liegenschaften und von flächenmässig
-ausgeschiedenen selbständigen und dauernden Rechten im Grundbuch nur vornehmen, wenn die vom
-Nachführungsgeometer unterzeichnete Mutationsurkunde vorgelegt wird.
-2 Die Mutationsurkunde wird in der Regel aufgrund der vorausgegangenen Vermarkung und Vermessung der neuen
-Grenzpunkte erstellt.
-3 Mutationsurkunden verlieren ihre Gültigkeit, wenn sie nicht binnen eines Jahres seit Erstellung beim Grundbuchamt
-zur Anmeldung eingereicht werden. Die Parteien tragen die damit verbundenen Kosten, insbesondere die Kosten zur
-Wiederherstellung des alten Zustandes. Die Frist zur Anmeldung beim Grundbuchamt kann auf begründetes Gesuch hin
-durch den Grundbuchverwalter erstreckt werden.
-4 Im übrigen regelt der Regierungsrat den Geschäftsverkehr zwischen dem Nachführungsgeometer und dem
-Grundbuchamt.
+FINANZIELLE BESTIMMUNGEN
 
-§ 26
+Art. 39
 
-Nachführung des LIS NW
+Kostentragung
 
-Für die Nachführung der Informationsebenen des LIS NW sind unter Vorbehalt der Bestimmungen über die Nachführung
-der amtlichen Vermessung die Dateneigentümer verantwortlich.
-VI.
-§ 27
-
-UNTERHALT DER AMTLICHEN VERMESSUNG UND DES LIS NW
-Amtliche Vermessung (Art. 31 VAV)
-
-1 Der Nachführungsgeometer sichert den Bestand und die Qualität sämtlicher Daten der amtlichen Vermessung. Bis
-die erneuerten oder periodisch nachgeführten Daten beim Nachführungsgeometer eingetroffen sind, ist der damit
-beauftragte patentierte Ingenieur-Geometer hiefür verantwortlich.
-2 Der Nachführungsgeometer ist verantwortlich für den Unterhalt:
+1 Der Kanton trägt die Kosten für:
 
 1.
 
-der Fixpunkt- und Grenzzeichen;
+die Durchführung der amtlichen Vermessung;
 
 2.
 
-des Grunddatensatzes der amtlichen Vermessung;
+die Führung des Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen;
 
 3.
 
-des Planes für das Grundbuch und der weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem
-Grunddatensatz;
+den Aufbau und den Betrieb des Geoinformationssystems.
+
+2 Die Kosten der Aufbereitung, Nachführung, Historisierung und Archivierung von Geobasisdaten und der Daten des
+Katasters der öffentlich-rechtlichen Eigentumsbeschränkungen trägt dasjenige Gemeinwesen oder diejenige
+Trägerschaft, das beziehungsweise die für die entsprechenden Daten zuständig ist.
+3 Dritte tragen die Kosten für die Aufnahme ihrer Geodaten in das Geoinformationssystem gemäss Art. 9.
+
+Art. 40
+
+Gebühren
+1. Grundsätze
+
+1 Der Zugang zu den Geobasisdaten des Geoinformationssystems und zu den Daten im Kataster der öffentlichrechtlichen Eigentumsbeschränkungen ist gebührenpflichtig.
+2 Der elektronische Zugang zu den öffentlich zugänglichen Geodaten ist kostenlos.
+3 Kantonale und kommunale Stellen, deren selbständige öffentlich-rechtlichen Körperschaften und Anstalten sowie
+privatrechtliche Dritte, denen die Erfüllung gesetzlicher Aufgaben des Kantons oder der Gemeinden übertragen worden
+ist, sind von der Nutzungsgebühr befreit.
+4 Der Regierungsrat und die GIS Daten AG können mit wirtschaftlich erheblich Interessierten wie Banken,
+Versicherungen und dergleichen Pauschalvereinbarungen über die Nutzung von Daten aus dem ÖREB-Kataster
+beziehungsweise dem Geoinformationssystem abschliessen.
+
+Art. 41
+
+2. Gebührentarif
+
+1 Die Gebühren bemessen sich nach den Grundsätzen von Art. 15 Abs. 2 und 3 GeoIG 2 und Art. 44–47 GeoIV 4 .
+2 Der Gebührentarif der GIS Daten AG bedarf der Genehmigung durch den Regierungsrat und ist zu veröffentlichen.
+3 Gebühren für Dienstleistungen, die im Tarif nicht aufgeführt werden, sind nach dem Zeitaufwand zu bemessen.
+Richtlinie für den Stundenansatz ist der kantonale Honorartarif für Ingenieure.
+
+Art. 42
+
+Kosten von Vermarkung, Erneuerung
+und periodischer Nachführung
+
+1 Die Kosten der Vermarkung tragen die Grundeigentümerinnen und Grundeigentümer.
+2 Die Kosten des Ersatzes verschwundener oder beschädigter Grenzzeichen gehen zu Lasten der Verursacherin oder
+des Verursachers.
+3 Die Kosten der Erneuerung und der periodischen Nachführung der amtlichen Vermessung, die nach Abzug der
+Bundesbeiträge verbleiben, gehen zu Lasten des Kantons.
+
+Art. 43
+
+Laufende Nachführung
+
+1 Die Kosten der laufenden Nachführung der amtlichen Vermessung tragen die Verursacherinnen und Verursacher.
+
+2 Die nicht überwälzbaren Kosten der Nachführung, die nach Abzug der Bundesbeiträge verbleiben, gehen zu Lasten
+des Kantons.
+
+Art. 44
+
+Förderung von Ausbildung und Forschung
+
+Der Regierungsrat fördert im Rahmen der bewilligten Kredite Ausbildung und Forschung im Bereich der Geoinformation
+mit Beiträgen.
+Art. 45
+
+Gewerbliche Leistungen
+
+Regierungsrat und Gemeinderat können ihre Verwaltungsstellen und die von ihnen beauftragten privaten Dritten nach
+den Grundsätzen von Art. 19 GeoIG 2 ermächtigen, ihre Geodaten und weitere Leistungen im Bereich der
+Geoinformation gewerblich anzubieten.
+VIII.
+
+DATENSCHUTZ-, STRAF-, RECHTSSCHUTZ- UND SCHLUSSBESTIMMUNGEN
+
+Art. 46
+
+Datenschutz
+
+Der Datenschutz richtet sich unter dem Vorbehalt der Geoinformationsgesetzgebung nach dem Gesetz über den
+Datenschutz (Kantonales Datenschutzgesetz, kDSG) 10 .
+Art. 47
+
+Strafbestimmungen
+
+Mit Busse wird bestraft, wer vorsätzlich:
+1.
+
+sich oder Dritten widerrechtlich Zugang zu Geodaten verschafft;
+
+2.
+
+die Meldepflicht im Sinne von Art. 10 verletzt;
+
+3.
+
+einwilligungspflichtige Geodaten gemäss Art. 12 ohne Einwilligung nutzt oder weitergibt;
 
 4.
 
-der zu erstellenden technischen Dokumentation gemäss Art. 64 der technischen Verordnung über die amtliche
-Vermessung 3 .
+Geodienste ohne Einwilligung nutzt;
 
-§ 28
+5.
 
-LIS NW
+Auszüge im Sinne von Art. 25 Abs. 2 Ziff. 2 zweckwidrig verwendet;
 
-Die LIS Nidwalden AG hat Bestand und Qualität sämtlicher Daten des LIS NW zu unterhalten und zu sichern.
-VII.
+6.
 
-AUSZÜGE UND AUSWERTUNGEN
+die Duldungspflicht im Sinne von Art. 26 verletzt;
 
-§ 29
+7.
 
-Einsichtsrecht (Art. 34 VAV)
+die Mitwirkungspflicht im Sinne von Art. 29 verletzt.
 
-1 Die Daten der amtlichen Vermessung und des LIS NW sind öffentlich.
-2 Auf Verlangen ist jeder Person Einsicht in diese Daten zu gewähren. Vorbehalten bleiben überwiegende öffentliche
-Interessen, die dem Begehren entgegenstehen.
-
-§ 30
-
-Abgabe von Auszügen und Auswertungen (Art. 34 und 36 VAV)
-
-1 Die LIS Nidwalden AG hat auf Verlangen Auszüge und Auswertungen aus den Daten der amtlichen Vermessung und
-des LIS NW zu erstellen. Diese Auszüge und Auswertungen dürfen nur für den im Gesuch angegebenen Zweck
-verwendet werden.
-2 Die LIS Nidwalden AG kann den direkten Zugriff mit Informatikmitteln auf diese Daten bewilligen. Art. 36 Abs. 2 VAV
-bleibt vorbehalten und gilt auch für die Daten des LIS NW.
-
-§ 31
-
-Gewerbliche Nutzung (Art. 39 VAV)
-
-Die LIS Nidwalden AG bewilligt die gewerbliche Nutzung der Daten der amtlichen Vermessung und jener des LIS NW im
-Sinne der eidgenössischen Verordnung über die gewerbliche Nutzung der Daten der amtlichen Vermessung 4 .
-§ 32
-
-Gebühren (Art. 38 VAV)
-
-1 Für die Abgabe von Auszügen und Auswertungen aus den Daten der amtlichen Vermessung und des LIS NW erhebt
-die LIS Nidwalden AG Gebühren.
-2 Die Gebühren werden durch die LIS Nidwalden AG in einem Tarif festgelegt, welcher der Genehmigung durch den
-Regierungsrat bedarf. Pauschalgebühren sind zulässig.
-3 Gebühren für Dienstleistungen, die im Tarif nicht aufgeführt werden, sind nach dem Zeitaufwand zu bemessen.
-Richtlinie für den Stundenansatz ist der kantonale Honorartarif für Ingenieure.
-4 Für die gewerbliche Nutzung bleibt die eidgenössische Verordnung über die gewerbliche Nutzung der Daten der
-amtlichen Vermessung vorbehalten.
-
-VIII.
-§ 33
-
-KOSTEN
-Vermarkung
-
-Die Kosten der Vermarkung tragen die Grundeigentümer.
-§ 34
-
-Erneuerung 5
-
-1 Die Kosten der Erneuerung der amtlichen Vermessung, die nach Abzug des Beitrages der LIS Nidwalden AG und
-der Bundesbeiträge verbleiben, gehen zulasten des Kantons.
-2 Die nicht überwälzbaren Kosten der Nachführung, die nach Abzug des Beitrages der LIS Nidwalden AG und der
-Bundesbeiträge verbleiben, gehen zulasten des Kantons.
-
-§ 35
-
-Nachführung
-
-1 Die Kosten der Nachführung der amtlichen Vermessung trägt der Verursacher.
-2 Bei der Erteilung einer Baubewilligung sind 80 % der provisorisch berechneten Nachführungskosten als
-Akontozahlung durch die politische Gemeinde einzuziehen.
-3 Die nicht überwälzbaren Kosten der Nachführung, die nach Abzug des Beitrages der LIS Nidwalden AG und der
-
-Bundesbeiträge verbleiben, tragen je zur Hälfte der Kanton und die zuständige politische Gemeinde.
-§ 36
-
-Beitrag der LIS Nidwalden AG
-
-Soweit die Ertragslage der LIS Nidwalden AG es erlaubt, hat sie einen Nutzungsbeitrag an die Kosten der Erneuerung
-und Nachführung der Daten der amtlichen Vermessung zu bezahlen. Die Beitragsleistung hat mit Rücksicht auf das
-dauernde Gedeihen der Gesellschaft und auf die Ausrichtung einer möglichst gleichmässigen Dividende zu erfolgen.
-IX.
-
-RECHTSSCHUTZ
-
-§ 37
+Art. 48
 
 Rechtsmittel
 
-1 Verfügungen und Entscheide des Kantons-, des Nachführungsgeometers sowie der LIS Nidwalden AG können
-binnen 20 Tagen nach erfolgter Zustellung mit Verwaltungsbeschwerde bei der zuständigen Direktion angefochten
-werden.
-2 Gegen Verfügungen und Entscheide der zuständigen Direktion kann binnen 20 Tagen nach erfolgter Zustellung
+1 Gegen erstinstanzliche Verfügungen kann binnen 20 Tagen nach erfolgter Zustellung Beschwerde beim
+Regierungsrat erhoben werden.
+2 Gegen die Verfügungen und Entscheide des Regierungsrates kann binnen 20 Tagen nach erfolgter Zustellung
 Beschwerde beim Verwaltungsgericht erhoben werden.
 
-X.
+Art. 49
 
-STRAF- UND SCHLUSSBESTIMMUNGEN
+Vollzug
 
-§ 38
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen, insbesondere den
+Gebührentarif.
+Art. 50
 
-Strafbestimmung
+Änderung des Baugesetzes
 
-1 Mit Busse 9 wird bestraft, wer vorsätzlich:
+Das Gesetz vom 24. April 1988 über die Raumplanung und das öffentliche Baurecht (Baugesetz) 11 wird wie folgt
+geändert: …
+Art. 51
 
+Aufhebung bisherigen Rechts
+
+Folgende Erlasse werden aufgehoben:
 1.
 
-die Duldungspflicht im Sinne von § 4 verletzt;
+Verordnung vom 22. Mai 1996 über die amtliche Vermessung und das Landesinformationssystem
+(Vermessungsverordnung) 12 ;
 
 2.
 
-die Mitwirkungspflicht im Sinne von § 5 verletzt;
+Verordnung vom 20. Mai 1987 über die Erhebung und Schreibweise der Lokalnamen (Nomenklaturverordnung) 13 .
 
-3.
+Art. 52
 
-die Meldepflicht im Sinne von § 23 verletzt;
+Referendum, Inkrafttreten
 
-4.
-
-Auszüge und Auswertungen im Sinne von § 30 zweckwidrig verwendet.
-2 Das Verfahren richtet sich nach den Bestimmungen der Schweizerischen Strafprozessordnung 6 . 10
-
-§ 39
-
-Vollzug und Ausführungsbestimmungen
-
-1 Der Regierungsrat vollzieht das Bundesrecht und diese Verordnung. Er erlässt die erforderlichen
-Ausführungsbestimmungen.
-2 Der Regierungsrat wird ermächtigt, mit den Bahnunternehmungen Entschädigungen im Sinne von Art. 46 VAV zu
-vereinbaren.
-
-§ 40
-
-Rechtskraft
-
-1 Diese Verordnung untersteht dem fakultativen Referendum; sie ist im Amtsblatt zu veröffentlichen.
-2 Sie tritt gemäss Art. 46 des Organisationsgesetzes 7 in Kraft und ist in die Gesetzessammlung aufzunehmen.
-3 Alle mit ihr in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere die Einführungsverordnung
-vom 30. März 1974 zur Bundesgesetzgebung über die Grundbuchvermessung 8 .
+1 Dieses Gesetz untersteht dem fakultativen Referendum.
+2 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Endnoten
 1
 
-A 1996, 1101, 1642
+A 2011, 1727; A 2012, 558, in Kraft seit 1. Mai 2012
 
 2
 
-SR 211.432.2
+SR 510.62
 
 3
 
-SR 211.432.21
+SR 211.432.2
 
 4
 
-SR 510.622
+SR 510.620
 
 5
 
-Fassung gemäss Landratsbeschluss vom 3. Juni 1998, A 1998, 1028, 1530; in Kraft seit 1. Januar 1999
+NG 323.1
 
 6
 
-SR 312.0
+SR 510.625
 
 7
 
-NG 151.1 (heute aufgehoben)
+SR 210
 
 8
 
-A 1974, 464
+SR 211.432.21
 
 9
 
-Fassung gemäss Landratsbeschluss vom 25. Oktober 2006, A 2006, 1705, A 2007, 5; in Kraft seit 1. Januar 2007
+NG 171.1
 
 10
 
-Fassung gemäss Landratsbeschluss vom 9. Juni 2010, A 2010, 1031, 1575; in Kraft seit 1. Januar 2011
+NG 232.1
+
+11
+
+NG 611.1
+
+12
+
+A 1996, 1101
+
+13
+
+A 1987, 800
