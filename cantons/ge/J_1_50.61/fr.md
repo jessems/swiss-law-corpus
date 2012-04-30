@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.61"
 title: "Convention collective de travail du secteur des parcs et jardins, des pépinières et de l'arboriculture du canton de Genève"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/179176/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/179178/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31775"
 format: "pdf"
 ---
@@ -90,27 +90,23 @@ Rapports de travail
 Art. 6 – Engagement et congé
 Le temps d’essai est de deux mois. Celui-ci peut être porté à trois mois, par accord écrit.
 Les délais de congé sont les suivants :
-– pendant le temps d’essai :
-
-de sept jours
-
+– pendant le temps d’essai : de sept jours
 – après le temps d’essai :
-– pendant la 1 re année :
-
-d’un mois pour la fin d’un mois;
-
-– dès la 2 e année :
+– pendant la d’un mois pour la fin d’un mois;
+1 re année :
+– dès la 2 e
+année :
 
 de deux mois pour la fin d’un mois;
 
-– dès la 10 e année de travail et l’âge de 40 ans révolus :
-
-de trois mois pour la fin d’un mois.
-
+– dès la 10 e
+année de
+travail et
+l’âge de 40
+ans révolus : de trois mois pour la fin d’un mois.
 Les congés devront être signifiés par écrit.
 En cas de licenciement économique exclusivement, l’employeur accorde trois heures payées par semaine pour la recherche d’un nouvel emploi, cependant avec la réserve que
 l’ouvrier lui présente un justificatif prouvant ses démarches.
-
 6.1 – Résiliation immédiate
 Pourront être congédiés sur-le-champ les travailleurs coupables de manquements aux règlements du chantier, aux ordres et instructions donnés, aux règles de la convenance ou qui
 se présentent sur le chantier en état d’ivresse.
@@ -125,122 +121,69 @@ Chapitre 3
 
 Salaires et indemnités
 
-Les salaires réels et minimaux de toutes les catégories professionnelles, à l’exception des apprentis, sont augmentés de 1% dès le 1 er
-juillet 2011.(6)
-Art. 8 (6) – Salaires (tarifs minima)
-Les salaires minimaux sont fixés comme suit dès le 1 er juillet 2011 :
-
-a)
-
-b)
-
-c)
-
-d)
-
-e)
-
+Tous les salaires réels et minimaux de toutes les catégories professionnelles, à l’exception des apprentis, sont augmentés de 0,8% dès le 1 er janvier 2012.(7)
+Art. 8 (7) – Salaires (tarifs minima)
+Les salaires minimaux sont fixés comme suit dès le 1 er janvier 2012 :
 Salaires horaires
 
 Salaires mensuels
 
 1 re année de pratique
 
-28,36 F
+28,59 F
 
-5 223 F
+5 265 F
 
 2 e année de pratique
 
-28,97 F
+29,20 F
 
-5 335 F
+5 378 F
 
 3 e année de pratique
 
-29,33 F
+29,56 F
 
-5 407 F
+5 450 F
 
-Chef d’équipe :
+a) Chef d’équipe :
 
-Jardinier avec CFC ou diplôme équivalent :
-1 re année de pratique après l’apprentissage
+b) Jardinier avec CFC ou diplôme équivalent :
+1 re année de pratique après l’apprentissage 25,20 F 4 638 F
+2 e année de pratique après l’apprentissage 26,48 F 4 879 F
+3 e année de pratique après l’apprentissage 27,51 F 5 069 F
+4 e année de pratique après l’apprentissage 27,76 F 5 111 F
 
-25,00 F
-
-4 601 F
-
-2 e année de pratique après l’apprentissage
-
-26,27 F
-
-4 840 F
-
-3 e année de pratique après l’apprentissage
-
-27,29 F
-
-5 029 F
-
-4 e année de pratique après l’apprentissage
-
-27,54 F
-
-5 070 F
-
-1 re année de pratique
-
-23,87 F
-
-4 397 F
-
+c) Aide-jardinier :
+1 re année de pratique 24,06 F 4 432 F
 Dès le 4 e mois
 
-24,13 F
+24,32 F 4 474 F
 
-4 438 F
+2 e année de pratique 24,52 F 4 514 F
+3 e année de pratique 24,78 F 4 565 F
+4 e année de pratique 25,55 F 4 699 F
 
-2 e année de pratique
-
-24,33 F
-
-4 478 F
-
-3 e année de pratique
-
-24,58 F
-
-4 529 F
-
-4 e année de pratique
-
-25,35 F
-
-4 662 F
-
-Aide-jardinier :
-
-Nouvelles catégories professionnelles pour autant qu’il s’agisse de l’activité prépondérante :
+d) Nouvelles catégories professionnelles pour autant qu’il s’agisse de l’activité prépondérante :
 Chauffeur poids lourd
 
-29,58 F
+29,82 F
 
-5 447 F
+5 491 F
 
 Machiniste avec permis petites machines
 
-28,87 F
+29,10 F
 
-5 315 F
+5 358 F
 
 Paysagiste avec CFC de maçon
 
-30,70 F
+30,95 F
 
-5 651 F
+5 696 F
 
-Apprentis :
+e) Apprentis :
 1 re année
 
 1 273 F
@@ -269,6 +212,7 @@ b) pour les travaux du dimanche et des jours fériés
 
 Le nombre d’heures supplémentaires doit figurer sur les bulletins de salaire.
 Art. 11 – Allocation de fin d’année
+
 1. En fin d’année, ou au départ du travailleur, les entreprises verseront à tous les travailleurs rémunérés à l’heure un montant correspondant à 8,33% du salaire brut total réalisé au
 cours de l’année.
 2. Les travailleurs rémunérés au mois recevront un montant correspondant au salaire brut mensuel moyen réalisé au cours de l’année.
@@ -276,7 +220,6 @@ Lorsque les rapports de travail n’ont pas duré pendant toute une année civil
 concernée.
 11.1 – Calcul
 Les prestations versées par la Caisse de compensation pour les vacances et absences justifiées ne sont pas comprises dans le calcul du salaire brut au sens de l’article 11.
-
 Art. 12 – Travaux spéciaux
 1. Un supplément de salaire horaire est versé pour les travaux suivants :
 – Indemnité pour les travaux exécutés dans l’eau avec des bottes
@@ -329,10 +272,7 @@ La perte de salaire résultant d’absences justifiées est compensée à 100% p
 14.1 – Avis de retour
 En cas d’absence prolongée, le travailleur devra avertir son employeur 24 heures avant la reprise du travail.
 
-Chapitre 4
-
-Prestations sociales
-
+Chapitre 4 Prestations sociales
 Art. 15 – Vacances
 15.1 – Droit aux vacances
 L’employeur accorde aux travailleurs 5 semaines de vacances annuelles payées sur une période s’étendant du 1 er juillet au 30 juin de chaque année.
@@ -391,15 +331,14 @@ assurant une ou plusieurs charges légales effectives de famille
 
 journée de recrutement pour les jeunes travailleurs
 
+100%
+
 17.1 – Droits aux indemnités
 Le droit aux indemnités est acquis à tout travailleur ayant travaillé pendant 300 jours au moins dans la profession dans le canton de Genève, dont au moins 150 dans l’année
 précédant immédiatement le cours. Une école de recrues ne peut être invoquée pour réduire ces délais.
 L’article 324a CO est réservé pour les cas où le travailleur ne remplirait pas les conditions posées par cette disposition.
 Art. 18 – Allocations familiales
 Les travailleurs assujettis à la loi genevoise sur les allocations familiales ont droit aux prestations fixées par la loi et les statuts ou règlements de la caisse de compensation.
-
-100%
-
 Le versement des allocations est assuré par la caisse de compensation concernée à laquelle est obligatoirement affilié l’employeur.
 
 Chapitre 5
@@ -474,6 +413,7 @@ En outre, les travailleurs et les employeurs peuvent constater, après la Commis
 Commission paritaire professionnelle peut constater qu’une déclaration de soumission à la présente convention signée en son temps par l’entreprise en cause est devenue caduque
 par la faute de celle-ci. Une telle constatation peut être portée à la connaissance des travailleurs de l’employeur en question, ainsi que des administrations publiques intéressées.
 Art. 26 – Contribution professionnelle
+
 Pour couvrir les frais résultant de l’application de la présente convention, ainsi que pour financer diverses actions concernant l’apprentissage combiné et le perfectionnement
 professionnel, il est institué une contribution professionnelle dont le montant est fixé à :
 – pour le travailleur : 0,7% du salaire brut, selon décompte AVS, retenu à chaque paie par l’employeur;
@@ -481,7 +421,6 @@ professionnel, il est institué une contribution professionnelle dont le montant
 – pour l’employeur : 0,5% du salaire brut de l’ensemble des travailleurs, selon décompte AVS.
 Cette contribution est ensuite versée par l’employeur au fonds paritaire géré par la Commission paritaire professionnelle, conformément à un règlement ad hoc signé par les parties
 contractantes.
-
 Les caisses de compensation professionnelles garantissent la répartition trimestrielle des fonds recueillis, entre la Commission paritaire professionnelle et chaque syndicat reconnu,
 après déduction d’une participation aux frais d’administration.
 La Commission paritaire décide seule de l’utilisation des fonds et en assume la gestion, conformément au règlement d’application.
@@ -561,8 +500,8 @@ Intitulé
 
 J 1 50.61
 
-Convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture conclue
-à Genève le 21 février 2007
+Convention collective de travail du secteur des parcs et jardins, des pépinières et de l’arboriculture du
+canton de Genève
 
 Date
 d'adoption
@@ -580,6 +519,7 @@ vigueur
 21.04.2010
 28.07.2010
 08.06.2011
+08.02.2012
 
 01.06.2008
 01.05.2009
@@ -587,6 +527,7 @@ vigueur
 01.07.2010
 01.10.2010
 01.08.2011
+01.05.2012
 
 a. ad 1, 16 : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -597,3 +538,4 @@ Modifications :
 4. n. : 21 bis; n.t. : 8, 27
 5. n. : chap. 3 phr. liminaire
 6. n.t. : chap. 3 phr. liminaire, 8
+7. n.t. : chap. 3 phr. liminaire, 8
