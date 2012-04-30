@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "393.111"
 title: "Verordnung über den Vollzug der eidgenössischen Tierschutzgesetzgebung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/393.111/versions/1003/show_as_json"
+version: "2012-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/393.111/versions/1278/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1004"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Vollzug der eidgenössischen Tierschutzgesetzgebung
 
-Vom 07.06.1982 (Stand 01.01.2011)
+Vom 07.06.1982 (Stand 01.05.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -87,22 +87,7 @@ beschliesst:
 
 <sup>3</sup> Die kantonale Kommission arbeitet im Bedarfsfall mit den Kommissionen benachbarter Kantone zusammen, welche die Aufgaben der kantonalen Kommission auch gänzlich übernehmen können.
 
-###### § 8a \* Massnahmen gegen gefährliche Hunde
-
-<sup>1</sup> Die Meldepflicht gemäss Art. 34a Abs. 1 der Tierschutzverordnung (TSchV) vom 27. Mai 1981[^5] gilt auch für die Polizeiorgane der Gemeinden und die Gemeinderäte.
-
-<sup>2</sup> Zuständig für die Kontrollen sowie die Anordnung von Massnahmen im Sinne von Art. 34b Abs. 3 TSchV ist der kantonale Veterinärdienst. Er kann insbesondere folgende Massnahmen anordnen:
-
-- a) Durchführung einer Prüfung des Hundes auf Verhaltensstörungen,
-- b) Verpflichtung des Tierhalters zum Besuch von Kursen mit oder ohne Hund,
-- c) Bezeichnung der Personen, welche den Hund ausführen dürfen,
-- d) Verpflichtung des Tierhalters, auf öffentlich zugänglichem Grund dem Hund einen Maulkorb anzulegen und/oder ihn an der Leine zu führen,
-- e) Verbot, den Hund zum Schutzdienst auszubilden oder zu verwenden,
-- f) Verpflichtung des Tierhalters, bauliche oder andere Vorkehrungen zu treffen, die verhindern, dass der Hund sich vom privaten Grund entfernen kann,
-- g) vorübergehende Platzierung des Hundes in einem Tierheim oder in einer anderen geeigneten Tierhaltung zur Beobachtung,
-- h) Entzug des Hundes zur Neuplatzierung,
-- i) Sterilisation, Kastration oder Euthanasie des Hundes,
-- k) befristetes oder unbefristetes Verbot zur Haltung von Hunden bestimmter Hunderassen (eingeschlossen Mischlingen).
+###### § 8a \* …
 
 # 2. Tierpfleger (Art. 8–11 TSchV)
 
@@ -173,7 +158,7 @@ beschliesst:
 
 - a) die Wildtiere, deren Haltung nach den Art. 39 und 40 TSchV einer Bewilligung bedarf;
 - b) Hunde und Katzen;
-- c) \* Papageien und Sittiche (Art. 9 Abs. 1 Tierseuchenverordnung vom 27. Juni 1995[^6]).
+- c) \* Papageien und Sittiche (Art. 9 Abs. 1 Tierseuchenverordnung vom 27. Juni 1995[^5]).
 
 <sup>2</sup> Für die Führung der Tierbestandeskontrolle in Tierhandlungen gelten die Bestimmungen von § 12 dieser Verordnung (Art. 49 Abs. 2 TSchV).
 
@@ -256,7 +241,7 @@ beschliesst:
 - f) \* Beizug einer Fachperson im Sinne von § 3 Abs. 5
 - g) \* Tierschutzkontrollen, die zu einer Beanstandung führen
 - h) \* Bewilligung im Sinne von Art. 76 Abs. 1ter TschV
-- i) \* Massnahmen im Sinne von § 8a Abs. 2
+- i) \* …
 
 <sup>3</sup> Die Gebühren des für die Landwirtschaft und die Jagd zuständigen Departementes betragen: \*
 
@@ -276,13 +261,13 @@ beschliesst:
 
 <sup>1</sup> Die Vollzugsorgane haben den erforderlichen Zutritt zu den Räumen, Einrichtungen, Fahrzeugen, Gegenständen und Tieren (Art. 39 TSchG). \*
 
-<sup>2</sup> Wird der Zutritt nicht gewährt, finden die Bestimmungen der Schweizerischen Strafprozessordnung[^7] über die Hausdurchsuchung Anwendung. \*
+<sup>2</sup> Wird der Zutritt nicht gewährt, finden die Bestimmungen der Schweizerischen Strafprozessordnung[^6] über die Hausdurchsuchung Anwendung. \*
 
 # 10. Übergangs- und Schlussbestimmungen
 
 ###### § 24a \* Übergangsrecht zur Änderung vom 5. Juli 2006
 
-<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung gestützt auf die Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom 19. März 1915[^8] bei den Gemeinden hängigen Verfahren werden dem kantonalen Veterinärdienst zur weiteren Bearbeitung nach neuem Recht überwiesen.
+<sup>1</sup> Die im Zeitpunkt des Inkrafttretens dieser Änderung gestützt auf die Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom 19. März 1915[^7] bei den Gemeinden hängigen Verfahren werden dem kantonalen Veterinärdienst zur weiteren Bearbeitung nach neuem Recht überwiesen.
 
 <sup>2</sup> Zuständig für die Vollstreckung von Verfügungen, die gestützt auf die Vollziehungsverordnung zum Gesetz über das Halten und Besteuern der Hunde vom 19. März 1915 erlassen wurden, ist die nach bisherigem Recht zuständige Behörde.
 
@@ -389,6 +374,8 @@ Bd. 10 S. 703
 | 21.05.2008 | 01.01.2009 | § 23 Abs. 2 | aufgehoben | 2008 S. 462 |
 | 23.06.2010 | 01.01.2011 | § 24 Abs. 1 | geändert | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 24 Abs. 2 | geändert | 2010/5-12 |
+| 07.03.2012 | 01.05.2012 | § 8a | aufgehoben | 2012/2-06 |
+| 07.03.2012 | 01.05.2012 | § 22 Abs. 2, lit. i) | aufgehoben | 2012/2-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -418,6 +405,7 @@ Bd. 10 S. 703
 | § 8 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 404 |
 | § 8 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 404 |
 | § 8a | 05.07.2006 | 01.07.2006 | eingefügt | 2006 S. 47 |
+| § 8a | 07.03.2012 | 01.05.2012 | aufgehoben | 2012/2-06 |
 | § 9 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 755 |
 | § 9 Abs. 1, lit. a) | 26.02.2003 | 27.04.2003 | geändert | 2003 S. 98 |
 | § 9 Abs. 1, lit. b) | 26.02.2003 | 27.04.2003 | geändert | 2003 S. 98 |
@@ -454,6 +442,7 @@ Bd. 10 S. 703
 | § 22 Abs. 2, lit. g) | 05.07.2006 | 01.07.2006 | geändert | 2006 S. 47 |
 | § 22 Abs. 2, lit. h) | 26.02.2003 | 27.04.2003 | eingefügt | 2003 S. 98 |
 | § 22 Abs. 2, lit. i) | 05.07.2006 | 01.07.2006 | eingefügt | 2006 S. 47 |
+| § 22 Abs. 2, lit. i) | 07.03.2012 | 01.05.2012 | aufgehoben | 2012/2-06 |
 | § 22 Abs. 3 | 30.06.1993 | 01.08.1993 | geändert | Bd. 14 S. 378 |
 | § 22 Abs. 3, lit. a) | 25.03.1998 | 01.05.1998 | aufgehoben | 1998 S. 151 |
 | § 22 Abs. 3, lit. b) | 26.02.2003 | 27.04.2003 | geändert | 2003 S. 98 |
@@ -469,7 +458,6 @@ Bd. 10 S. 703
 [^2]: SAR 661.110
 [^3]: AS 1981 562; aufgehoben (AS 2008 2965)
 [^4]: AS 1981 572; aufgehoben (AS 2008 2985)
-[^5]: AS 1981 572; aufgehoben (AS 2008 2985)
-[^6]: SR 916.401
-[^7]: SR 312.0
-[^8]: SAR 393.311
+[^5]: SR 916.401
+[^6]: SR 312.0
+[^7]: SAR 393.311
