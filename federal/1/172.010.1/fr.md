@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20120101-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er janvier 2012)
+du 25 novembre 1998 (Etat le 1er mai 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47 et 57g, al. 1, de la loi du 21 mars 1997 sur l’organisation
@@ -2717,7 +2717,6 @@ DFI
 
 Commission d’experts pour l’analyse génétique humaine
 Commission des produits radiopharmaceutiques
-Commission des professions médicales
 
 62
 
@@ -2726,9 +2725,10 @@ de l’O du 30 juin 2010 (RO 2010 3175). Voir aussi les disp. trans. de la mod. 
 Mise à jour selon le ch. I des O du 20 oct. 2010 (RO 2010 4961), du 20 avril 2011
 (RO 2011 1941), du 10 juin 2011 (RO 2011 3319), le ch. 1 de l’annexe à l’O du
 23 mars 2011 sur l’organisation du SESA (RO 2011 4589), le ch. I 8.1 de l’O du
-9 nov. 2011 (Réexamen des commissions extraparlementaires (RO 2011 5227) et le ch.II
-1 de l’annexe 2 à l’O du 16 nov. 2011 (Formation dans le secteur vétérinaire public), en
-vigueur depuis le 1er janv. 2012 (RO 2011 5803).
+9 nov. 2011 (Réexamen des commissions extraparlementaires (RO 2011 5227), le ch.II 1
+de l’annexe 2 à l’O du 16 nov. 2011 (Formation dans le secteur vétérinaire public;
+RO 2011 5803) et le ch. I de l’O du 18 avril 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1775).
 
 43
 
@@ -2741,6 +2741,8 @@ Organisation de l’administration fédérale
 
 Commission
 
+Commission des professions médicales
+Commission des professions de la psychologie
 Commission fédérale d’experts du secret professionnel
 en matière de recherche médicale
 Commission fédérale de protection contre les radiations
@@ -2771,7 +2773,7 @@ Commission fédérale du Parc national
 
 DFAE
 
-Commission en matière d’indemnités étrangères
+Commission d’indemnités étrangères63
 
 DFF
 
@@ -2792,7 +2794,12 @@ Commission d’examen de médecine humaine
 Commission d’examen de médecine vétérinaire
 Commission d’examen de pharmacie
 
+63
+
 44
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 Organisation du gouvernement et de l’administration. O
 
@@ -2810,8 +2817,8 @@ Commission
 DDPS
 
 Commission de l’armement
-Commission du service militaire sans arme pour raisons
-de conscience
+Commission fédérale du service militaire sans arme pour raisons
+de conscience64
 Commission fédérale des enquêtes auprès de la jeunesse et des
 recrues
 Commission fédérale de la télématique dans le domaine du sauvetage et de la sécurité
@@ -2848,11 +2855,12 @@ Commission fédérale de maturité professionnelle
 Commission fédérale des appellations d’origine
 et des indications géographiques
 Commission fédérale des écoles supérieures
-Commission fédérale des hautes écoles spécialisées
-Commission fédérale du logement
-Commission fédérale du travail
-Commission fédérale pour les affaires relatives à
-la Convention sur la conservation des espèces
+
+64
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+
 45
 
 172.010.1
@@ -2864,6 +2872,11 @@ Organisation de l’administration fédérale
 
 Commission
 
+Commission fédérale des hautes écoles spécialisées
+Commission fédérale du logement
+Commission fédérale du travail
+Commission fédérale pour les affaires relatives à
+la Convention sur la conservation des espèces
 Commission fédérale pour les expériences sur animaux
 Commission fédérale pour les responsables
 de la formation professionnelle
@@ -2902,11 +2915,6 @@ et invalidité
 Commission fédérale de la fondation Gottfried Keller
 Commission fédérale de la prévoyance professionnelle
 Commission fédérale des analyses, moyens et appareils
-Commission fédérale des beaux-arts
-Commission fédérale des bourses pour étudiants étrangers
-Commission fédérale des médicaments
-Commission fédérale des prestations générales et
-des principes
 
 46
 
@@ -2919,6 +2927,11 @@ compétent
 
 Commission
 
+Commission fédérale des beaux-arts
+Commission fédérale des bourses pour étudiants étrangers
+Commission fédérale des médicaments
+Commission fédérale des prestations générales et
+des principes
 Commission fédérale du cinéma
 Commission fédérale du design
 Commission fédérale pour l’enfance et la jeunesse
@@ -2978,9 +2991,6 @@ DETEC
 Commission fédérale
 de la communication
 Commission fédérale
-de l’électricité
-Commission de haute surveillance
-de la prévoyance professionnelle
 
 M2/A
 
@@ -2990,20 +3000,7 @@ M2/A
 
 150 000
 
-Commission
-pour la technologie et l’innovation
-
-M2/B
-
-225 000
-
-160 000
-
-135 000
-
 DETEC
-DFI
-DFE
 
 47
 
@@ -3013,6 +3010,32 @@ Organisation de l’administration fédérale
 
 Département Commission
 compétent
+
+DFI
+DFE
+DETEC
+DETEC
+DETEC
+DFJP
+DFJP
+
+48
+
+de l’électricité
+Commission de haute surveillance
+de la prévoyance professionnelle
+Commission
+pour la technologie et l’innovation
+Autorité indépendante d’examen
+des plaintes en matière de radiotélévision
+Commission d’arbitrage
+dans le domaine des chemins de fer
+Commission Offices de poste
+Commission arbitrale fédérale
+pour la gestion de droits d’auteurs
+et de droits voisins
+Commission fédérale
+des maisons de jeu
 
 Type
 
@@ -3026,7 +3049,13 @@ Vice-président Membre
 en francs
 en francs
 
-DETEC
+M2/B
+
+225 000
+
+160 000
+
+135 000
 
 M1
 
@@ -3034,32 +3063,14 @@ M1
 
 140 000
 
-DETEC
-DETEC
-DFJP
-DFJP
-
-48
-
-Autorité indépendante d’examen
-des plaintes en matière de radiotélévision
-Commission d’arbitrage
-dans le domaine des chemins de fer
-Commission Offices de poste
-Commission arbitrale fédérale
-pour la gestion de droits d’auteurs
-et de droits voisins
-Commission fédérale
-des maisons de jeu
-
 120 000
 
 Organisation du gouvernement et de l’administration. O
 
 172.010.1
-Annexe 363
+Annexe 365
 
-63
+65
 
 Introduite par l’O du 27 nov. 2009 (RO 2009 6137). Abrogée par le ch. II al. 2 de l’O du
 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3175).
