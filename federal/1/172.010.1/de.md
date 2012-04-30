@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20120101-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. Januar 2012)
+vom 25. November 1998 (Stand am 1. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -476,12 +476,9 @@ Sie regelt die Schweigepflicht.
 
 gbis.16 Sie hält fest, welcher Entschädigungskategorie die Kommission nach den
 Artikeln 8n und 8p sowie dem Anhang 2 angehört.
-h.
 
 15
 16
-
-Sie legt die Verwendungsrechte des Bundes an allenfalls entstehenden urheberrechtlich geschützten Werken und Verfahren fest.
 
 Fassung gemäss Ziff. I der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6137).
@@ -491,9 +488,14 @@ Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 7
 
 172.010.1
-i.
 
 Organisation der Bundesverwaltung
+
+h.
+
+Sie legt die Verwendungsrechte des Bundes an allenfalls entstehenden urheberrechtlich geschützten Werken und Verfahren fest.
+
+i.
 
 Sie regelt wenn nötig die Beziehungen der Kommission zu Kantonen und
 Parteien sowie zu anderen Organisationen.
@@ -549,13 +551,6 @@ Jahre. Sie fällt mit der Legislaturperiode des Nationalrates zusammen.
 2 Das Mandat von Mitgliedern, die während der Amtsdauer gewählt werden, endet
 
 mit deren Ablauf.
-Art. 8h
-
-Gesamterneuerungswahlen
-
-1 Der Bundesrat nimmt für jede neue Amtsdauer der ausserparlamentarischen Kom-
-
-missionen Gesamterneuerungswahlen vor.
 
 17
 18
@@ -572,8 +567,15 @@ Fassung gemäss Ziff. I 8.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparl
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
+Art. 8h
+
 172.010.1
 
+Gesamterneuerungswahlen
+
+1 Der Bundesrat nimmt für jede neue Amtsdauer der ausserparlamentarischen Kom-
+
+missionen Gesamterneuerungswahlen vor.
 2 Die Bundeskanzlei koordiniert die Gesamterneuerungswahlen. Sie erlässt dazu die
 
 entsprechenden Weisungen und gibt diese den Geschäftsprüfungskommissionen der
@@ -2647,9 +2649,10 @@ Eidgenössische Kommission für Strahlenschutz und Überwachung
 der Radioaktivität
 Expertenkommission für genetische Untersuchungen beim
 Menschen
-Nationale Ethikkommission im Bereich der Humanmedizin
 Fachkommission für Radiopharmazeutika
+Nationale Ethikkommission im Bereich der Humanmedizin
 Medizinalberufekommission
+Psychologieberufekommission
 Schweizerischer Akkreditierungsrat
 Schweizerischer Wissenschafts- und Technologierat
 
@@ -2667,8 +2670,6 @@ UVEK
 
 Eidgenössische Energieforschungskommission
 Eidgenössische Fachkommission für biologische Sicherheit
-Eidgenössische Ethikkommission für die Biotechnologie im Ausserhumanbereich
-Eidgenössische Natur- und Heimatschutzkommission
 
 64
 
@@ -2676,9 +2677,10 @@ Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. I
 Abs. 1 der V vom 30. Juni 2010 (AS 2010 3175). Siehe auch die UeB dieser Änd. hievor.
 Bereinigt gemäss Ziff. I der V vom 20. Okt. 2010 (AS 2010 4961), vom 20. April 2011
 (AS 2011 1941), vom 10. Juni 2011 (AS 2011 3319), Anhang Ziff. 1 der Organisationsverordnung SUST vom 23. März 2011 (AS 2011 4589) und Ziff. I 8.1 der V vom
-9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen) (AS 2011 5227)
-und Anhang 2 Ziff. II 1 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung
-der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
+9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen) (AS 2011 5227),
+Anhang 2 Ziff. II 1 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der
+Personen im öffentlichen Veterinärwesen (AS 2011 5803) und Ziff. I der V vom
+18. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 1775).
 
 43
 
@@ -2691,6 +2693,8 @@ Organisation der Bundesverwaltung
 
 Ausserparlamentarische Kommission
 
+Eidgenössische Ethikkommission für die Biotechnologie im Ausserhumanbereich
+Eidgenössische Natur- und Heimatschutzkommission
 Eidgenössische Kommission für nukleare Sicherheit
 Schweizerische Unfalluntersuchungsstelle
 VBS
@@ -2740,7 +2744,13 @@ Vorschulung
 Eidgenössische Kommission für Ingenieur-Geometerinnen
 und -Geometer
 
+44
+
+Regierungs- und Verwaltungsorganisationsverordnung
+
 1.3
+
+172.010.1
 
 Einstufung G1, Taggeld 200 Franken
 
@@ -2753,19 +2763,8 @@ EDA
 
 Beratende Kommission für internationale
 Entwicklungszusammenarbeit
-
-44
-
-Regierungs- und Verwaltungsorganisationsverordnung
-
-Zuständiges
-Departement
-
-172.010.1
-
-Ausserparlamentarische Kommission
-
 Schweizerische UNESCO-Kommission
+
 EDI
 
 Aufsichtskommission für die Sammlung Oskar Reinhart Am Römerholz in Winterthur
@@ -2798,13 +2797,7 @@ Eidgenössische Stipendienkommission für ausländische Studierende
 Expertenkommission für den Tabakpräventionsfonds
 Fachkommission Filmförderung
 Kommission der Schweizerischen Nationalbibliothek
-Kommission für die Bundesstatistik
-Kommission für die Förderung der Ausbildung junger Auslandschweizerinnen und Auslandschweizer
 
-EFD
-
-Kommission für die Harmonisierung der direkten Steuern des
-Bundes, der Kantone und der Gemeinden
 45
 
 172.010.1
@@ -2816,8 +2809,15 @@ Organisation der Bundesverwaltung
 
 Ausserparlamentarische Kommission
 
+Kommission für die Bundesstatistik
+Kommission für die Förderung der Ausbildung junger Auslandschweizerinnen und Auslandschweizer
+EFD
+
+Kommission für die Harmonisierung der direkten Steuern des
+Bundes, der Kantone und der Gemeinden
 Schlichtungskommission nach Gleichstellungsgesetz
 Mehrwertsteuer-Konsultativgremium
+
 EJPD
 
 Eidgenössische Kommission für das Messwesen
@@ -2852,14 +2852,6 @@ Kommission für Wirtschaftspolitik
 Kommission für das Beschaffungswesen Bund-Kantone
 Landwirtschaftlicher Forschungsrat
 Schweizerisches FAO-Komitee
-Tripartite Kommission des Bundes im Rahmen der flankierenden
-Massnahmen zum freien Personenverkehr
-Zollexpertenkommission
-
-UVEK
-
-Eidgenössische Arbeitszeitgesetzkommission
-Eidgenössische Kommission für die Wählbarkeit in den öffentlichen
 
 46
 
@@ -2872,19 +2864,28 @@ Departement
 
 Ausserparlamentarische Kommission
 
+Tripartite Kommission des Bundes im Rahmen der flankierenden
+Massnahmen zum freien Personenverkehr
+Zollexpertenkommission
+UVEK
+
+Eidgenössische Arbeitszeitgesetzkommission
+Eidgenössische Kommission für die Wählbarkeit in den öffentlichen
 Forstdienst
 Eidgenössische Kommission für Lufthygiene
 Eidgenössische Kommission für Lärmbekämpfung
 Fachkommission für die VOC-Lenkungsabgabe
 Kommission für Forschung im Strassenwesen
 Nationale Plattform Naturgefahren
+
 VBS
 
 Eidgenössische Kommission für Jugend- und Rekrutenbefragungen
 Eidgenössische Kommission für Telematik im Bereich Rettung und
 Sicherheit
 Rüstungskommission
-Fachkommission Waffenloser Militärdienst aus Gewissensgründen
+Eidgenössische Fachkommission Waffenloser Militärdienst aus
+Gewissensgründen65
 
 2. Marktorientierte Kommissionen: Entschädigungskategorien,
 Pauschalen und Zuordnung zu den Departementen
@@ -2944,6 +2945,39 @@ EJPD
 
 Eidgenössische Schiedskommission M1
 für die Verwertung von Urheberrechten und verwandten Schutzrechten
+
+200 000
+
+140 000
+
+120 000
+
+UVEK
+UVEK
+
+65
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+
+47
+
+172.010.1
+
+Organisation der Bundesverwaltung
+
+Zuständiges Ausserparlamentarische Kommission
+Departement
+
+EJPD
+UVEK
+UVEK
+UVEK
+
+48
+
+Einstufung
+
 Eidgenössische Spielbankenkommission
 M1
 Schiedskommission im
@@ -2952,37 +2986,32 @@ Kommission Poststellen
 Unabhängige Beschwerdeinstanz für
 Radio und Fernsehen
 
+Präsident/in VizepräsiMitglied
+(100 %)
+dent/in (100 %) (100 %)
+in Franken in Franken
+in Franken
+
 200 000
 
 140 000
 
 120 000
 
-200 000
-
-140 000
-
-120 000
-
-UVEK
-UVEK
-
-EJPD
-UVEK
-UVEK
-UVEK
-
-47
+Regierungs- und Verwaltungsorganisationsverordnung
 
 172.010.1
+Anhang 366
 
-Organisation der Bundesverwaltung
-
-Anhang 365
-
-65
-
-48
+66
 
 Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Aufgehoben durch Ziff. II
 Abs. 2 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3175).
+
+49
+
+172.010.1
+
+50
+
+Organisation der Bundesverwaltung

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20120101-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° gennaio 2012)
+del 25 novembre 1998 (Stato 1° maggio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -2129,7 +2129,6 @@ Laboratoire fédéral d’essai des matériaux et de recherche
 (EMPA)
 Laboratorio federale di prova dei materiali e di ricerca
 (EMPA)
-Institut federal da controlla da material e da perscrutaziun
 
 32
 
@@ -2137,6 +2136,7 @@ Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
 
+Institut federal da controlla da material e da perscrutaziun
 (EMPA)
 2.2.6 Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG)
 Institut fédéral pour l’aménagement, l’épuration et la
@@ -2179,7 +2179,6 @@ Uffizi federal da giustia (UFG)
 Office fédéral de la police (fedpol)
 Ufficio federale di polizia (fedpol)
 Uffizi federal da polizia (fedpol)
-
 33
 
 172.010.1
@@ -2612,6 +2611,7 @@ Commissione di esperti per gli esami genetici sull’essere umano
 Commissione nazionale d’etica in materia di medicina umana
 Commissione tecnica per i radiofarmaci
 Commissione delle professioni mediche
+Commissione delle professioni psicologiche
 Consiglio svizzero di accreditamento
 Consiglio svizzero della scienza e della tecnologia
 
@@ -2632,8 +2632,6 @@ DATEC
 
 Commissione federale per la ricerca energetica
 Commissione federale per la sicurezza biologica
-Commissione federale d’etica per la biotecnologia nel settore non
-umano
 
 Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Nuovo testo giusta il n. II cpv. 1
 dell’O del 30 giu. 2010 (RU 2010 3175). Vedi anche la disp. trans. della mod. del
@@ -2641,9 +2639,10 @@ dell’O del 30 giu. 2010 (RU 2010 3175). Vedi anche la disp. trans. della mod. 
 20 apr. 2011 (RU 2011 1941) e del 10 giu. 2011(RU 2011 3319), dal n. 1 dell’all. all’O
 del 23 mar. 2011 sull’organizzazione del SISI (RU 2011 4589), dal n. I 8.1 dell’O del
 9 nov. 2011 (Verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012
-(RU 2011 5227) e dal n. II 1 dell'all. 2 all'O del 16 nov. 2011 concernente la formazione,
-il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
-pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+(RU 2011 5227), dal n. II 1 dell'all. 2 all'O del 16 nov. 2011 concernente la formazione, il
+perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
+pubblico (RU 2011 5803) e dal n. I dell'O del 18 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 1775).
 
 43
 
@@ -2656,6 +2655,8 @@ Organizzazione dell’Amministrazione federale
 
 Commissione extraparlamentare
 
+Commissione federale d’etica per la biotecnologia nel settore non
+umano
 Commissione federale per la protezione della natura e del paesaggio
 Commissione federale per la sicurezza nucleare
 Servizio d’inchiesta sugli infortuni
@@ -2677,7 +2678,7 @@ Commissione extraparlamentare
 
 DFAE
 
-Commissione in materia di indennità estere
+Commissione delle indennità estere63
 
 DFI
 
@@ -2707,7 +2708,12 @@ DDPS
 Commissione federale di vigilanza sull’istruzione aeronautica preparatoria
 Commissione federale degli ingegneri geometri
 
+63
+
 44
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -2844,8 +2850,8 @@ Commissione federale per la telematica in ambito di salvataggio e
 sicurezza
 Commissione federale delle inchieste presso i giovani e le reclute
 Commissione dell’armamento
-Commissione del servizio militare non armato per motivi di
-coscienza
+Commissione federale del servizio militare non armato per motivi di
+coscienza64
 
 2. Commissioni di vigilanza sul mercato: categoria di indennizzo,
 importo forfetario e attribuzione ai dipartimenti
@@ -2893,8 +2899,6 @@ M2/A
 
 150 000
 
-DFE
-
 Commissione per la
 tecnologia e l’innovazione
 
@@ -2906,23 +2910,14 @@ M2/B
 
 135 000
 
-DFGP
-
-Commissione arbitrale
-federale per la gestione
-dei diritti d’autore e dei
-diritti affini
-
-M1
-
-200 000
-
-140 000
-
-120 000
-
 DATEC
 DATEC
+DFE
+
+64
+
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
+3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
 47
 
@@ -2945,7 +2940,12 @@ Vicepresidente Membro
 in franchi
 in franchi
 
-DATEC
+DFGP
+
+Commissione arbitrale
+federale per la gestione
+dei diritti d’autore e dei
+diritti affini
 
 M1
 
@@ -2953,7 +2953,9 @@ M1
 
 140 000
 
-48
+120 000
+
+DATEC
 
 Commissione d’arbitrato
 in materia ferroviaria
@@ -2963,14 +2965,22 @@ Autorità indipendente
 di ricorso in materia
 radiotelevisiva
 
+M1
+
+200 000
+
+140 000
+
 120 000
+
+48
 
 Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
-Allegato 363
+Allegato 365
 
-63
+65
 
 Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Abrogato dal n. II cpv. 2 dell’O del
 30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
