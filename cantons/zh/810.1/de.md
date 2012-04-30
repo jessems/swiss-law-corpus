@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/810.1-075.html"
+version: "2012-05-01"
+source: "https://zh.odat.ch/cc/810.1-080.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -253,8 +253,6 @@ Die Direktion sorgt für die regelmässige Information der Bevölkerung über de
 
 ###### § 25a[^4][^7] Privatapotheken
 
-\*
-
 Zur Führung einer ärztlichen Privatapotheke ist eine Bewilligung der Direktion erforderlich. Die Bewilligung wird praxisberechtigten Ärztinnen und Ärzten sowie ambulanten gemeinnützigen Instituten erteilt. Die Inhaberinnen und Inhaber von ärztlichen Privatapotheken dürfen Arzneimittel nur an Patientinnen und Patienten abgeben, die bei ihnen in Behandlung stehen. Die Abgabe hat unter ärztlicher Aufsicht und Verantwortung zu erfolgen.
 
 ###### § 26 Drogistinnen und Drogisten
@@ -265,7 +263,7 @@ Die Bewilligung zur selbstständigen Tätigkeit als Drogistin oder Drogist setzt
 
 <sup>1</sup> Die Bewilligung zur selbstständigen nichtärztlichen psychotherapeutischen Tätigkeit setzt in fachlicher Hinsicht voraus, dass sich die Gesuchstellerin oder der Gesuchsteller ausweist über:
 
-- a. ein abgeschlossenes Psychologiestudium einschliesslich Psychopathologie an einer eidgenössisch anerkannten Hochschule oder einer von der Direktion als gleichwertig eingestuften ausländischen Hochschule, \*Das Verwaltungsgericht hat eine Beschwerde gegen die Inkraftsetzung dieser Bestimmung abgewiesen und das Inkrafttreten neu auf 1. Mai 2012 festgelegt ( VB.2011.00722 vom 17. Januar 2012). Das Bundesgericht hat der dagegen erhobenen Beschwerde keine aufschiebende Wirkung zuerkannt.
+- a. ein abgeschlossenes Psychologiestudium einschliesslich Psychopathologie an einer eidgenössisch anerkannten Hochschule oder einer von der Direktion als gleichwertig eingestuften ausländischen Hochschule,
 - b. eine integrale Spezialausbildung in mindestens einer anerkannten, bei der Behandlung von psychischen und psychosomatischen Krankheiten und Störungen bewährten Psychotherapiemethode, umfassend Theorie, Selbsterfahrung und Supervision, und
 - c. eine mindestens zweijährige klinische psychotherapeutische Tätigkeit in unselbstständiger Stellung an einer anerkannten Institution unter psychiatrischer oder psychotherapeutischer Leitung oder in einer anerkannten psychotherapeutischen Fachpraxis.
 
@@ -638,7 +636,7 @@ Die Bewilligung zur selbstständigen chiropraktorischen Tätigkeit setzt in fach
 [^4]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
 [^5]: LS 413.31.
 [^6]: SR 811.11.
-[^7]: Fassung gemäss Änderung vom 30. November 2008 (OS 66, 652; ABl 2007, 2060). In Kraft seit 1. Januar 2012.
+[^7]: Fassung gemäss Änderung vom 30. November 2008 (OS 66, 652; ABl 2007, 2060). In Kraft seit 1. Mai 2012 (gemäss Urteil des Verwaltungsgerichts VB.2011.00722 vom 17. Januar 2012).
 [^8]: SR 832.10.
 [^9]: SR 812.21.
 [^10]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
