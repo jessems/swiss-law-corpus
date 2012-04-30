@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "812.1"
 title: "Heilmittelverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/121388/de"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/121394/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21946"
 format: "pdf"
 ---
@@ -283,13 +283,12 @@ Heilmittelverordnung (HMV)
 
 812.1
 
-§ 25. 1 Ärztinnen und Ärzte, die eine Privatapotheke führen wol- Privatlen, benötigen eine Detailhandelsbewilligung der Kantonalen Heil- apotheken
-mittelkontrolle. Die Bewilligung wird auf Gesuch hin praxisberechtig- a. Bewilligung
-Ärztinnen
-ten Personen, ambulanten ärztlichen Institutionen und Polikliniken für
+§ 25. 1 Ärztinnen und Ärzte, die eine Privatapotheke führen wollen, Privatbenötigen eine Detailhandelsbewilligung der Kantonalen Heilmittel- apotheken
+kontrolle. Die Bewilligung wird auf Gesuch hin praxisberechtigten Per- a. Bewilligung
+für Ärztinnen
+sonen, ambulanten ärztlichen Institutionen und Polikliniken erteilt.
 und Ärzte
-erteilt.
-2 . . .19*
+2 . . .19
 § 26. Wer eine zahnärztliche Privatapotheke führen will, benötigt b. Bewilligung
 eine Detailhandelsbewilligung der Kantonalen Heilmittelkontrolle. Die für Zahnärztinund ZahnBewilligung wird auf Gesuch hin praxisberechtigten Zahnärztinnen nen
 ärzte
@@ -311,11 +310,11 @@ ten verwaltet oder auf ärztliches Rezept hin beschafft, ist keine Bewilligung e
 eidgenössisch anerkannten ausländischen Apothekerdiploms ist. Werden Arzneimittel nicht selber hergestellt oder nicht direkt an Patientinnen oder Patienten bzw. Tierhalterinnen oder Tierhalter abgegeben,
 so kann die Apotheke durch eine Inhaberin oder einen Inhaber eines
 eidgenössischen oder eidgenössisch anerkannten ausländischen Arztbzw. Tierarztdiploms geführt werden.
-* Das Verwaltungsgericht hat eine Beschwerde gegen die Inkraftsetzung von § 25 a
-des Gesundheitsgesetzes gemäss Medikamenten-Initiative abgewiesen und das
-Inkrafttreten neu auf 1. Mai 2012 festgelegt (VB.2011.00722 vom 17. Januar
-2012). Das Bundesgericht hat die dagegen erhobene Beschwerde mit Urteil
-2C_158/2012 vom 20. April 2012 abgewiesen.
+4 Wird die Apotheke in einem Spital oder Heim durch eine Ärztin
+oder einen Arzt, in einem Tierspital durch eine Tierärztin oder einen
+Tierarzt geführt, ist periodisch eine Person mit eidgenössischem oder
+eidgenössisch anerkanntem ausländischen Apothekerdiplom konsiliarisch beizuziehen. Gleiches gilt im Fall von Abs. 1 Satz 2.
+
 1. 7. 12 - 77
 
 7
@@ -323,11 +322,6 @@ Inkrafttreten neu auf 1. Mai 2012 festgelegt (VB.2011.00722 vom 17. Januar
 812.1
 
 Heilmittelverordnung (HMV)
-
-4 Wird die Apotheke in einem Spital oder Heim durch eine Ärztin
-oder einen Arzt, in einem Tierspital durch eine Tierärztin oder einen
-Tierarzt geführt, ist periodisch eine Person mit eidgenössischem oder
-eidgenössisch anerkanntem ausländischen Apothekerdiplom konsiliarisch beizuziehen. Gleiches gilt im Fall von Abs. 1 Satz 2.
 
 C. Drogerien
 Definition
@@ -360,6 +354,12 @@ a. klinische Versuche mit Heilmitteln an menschlichen Lebewesen
 sowie an deren einzelnen Zellen, Geweben oder Organen,
 b. klinische Versuche der Transplantation menschlicher Organe, Gewebe oder Zellen,
 c. Forschungsprojekte mit embryonalen Stammzellen.
+2 Für die übrigen medizinischen Forschungsuntersuchungen ist das
+Patientinnen- und Patientengesetz vom 5. April 20043 massgebend.
+
+b. Beurteilungen
+
+§ 36. Die Gesundheitsdirektion kann die Kantonale Ethikkommission mit der Beurteilung weiterer medizinischer und ethischer Fragen im Bereiche des gesamten Gesundheitswesens beauftragen.
 
 8
 
@@ -367,11 +367,6 @@ Heilmittelverordnung (HMV)
 
 812.1
 
-2 Für die übrigen medizinischen Forschungsuntersuchungen ist das
-Patientinnen- und Patientengesetz vom 5. April 20043 massgebend.
-
-§ 36. Die Gesundheitsdirektion kann die Kantonale Ethikkom- b. Beurteilungen
-mission mit der Beurteilung weiterer medizinischer und ethischer Fragen im Bereiche des gesamten Gesundheitswesens beauftragen.
 § 37. 1 Der Regierungsrat wählt die aus sechs bis fünfzehn Mit- Wahl und
 gliedern bestehende Kantonale Ethikkommission. Ihre Zusammenset- Zusammenzung richtet sich nach den Bestimmungen der Verordnung über klini- setzung
 sche Versuche mit Heilmitteln vom 17. Oktober 200114.
@@ -391,6 +386,13 @@ Heilmitteln oder bezüglich Räumlichkeiten und Einrichtungen verletzt.
 3 Versuch, Anstiftung und Gehilfenschaft sind strafbar.
 4 In besonders leichten Fällen kann auf Bestrafung verzichtet werden.
 
+6. Abschnitt: Schlussbestimmungen
+A. Vollzug
+§ 40. 1 Falls nicht anders bestimmt, werden die in dieser Verord- Bewilligungen
+nung erwähnten Bewilligungen sowie Versandhandelsbewilligungen
+im Sinne von Art. 27 HMG8 auf längstens zehn Jahre befristet erteilt
+und auf Gesuch hin erneuert, wenn die Voraussetzungen weiterhin
+erfüllt sind.
 1. 7. 12 - 77
 
 9
@@ -399,14 +401,6 @@ Heilmitteln oder bezüglich Räumlichkeiten und Einrichtungen verletzt.
 
 Heilmittelverordnung (HMV)
 
-6. Abschnitt: Schlussbestimmungen
-A. Vollzug
-Bewilligungen
-
-§ 40. 1 Falls nicht anders bestimmt, werden die in dieser Verordnung erwähnten Bewilligungen sowie Versandhandelsbewilligungen
-im Sinne von Art. 27 HMG8 auf längstens zehn Jahre befristet erteilt
-und auf Gesuch hin erneuert, wenn die Voraussetzungen weiterhin
-erfüllt sind.
 2 Die Bewilligungen können mit Einschränkungen fachlicher, zeitlicher und räumlicher Art sowie mit Auflagen verbunden werden. Die
 Bewilligungen fallen ohne Weiteres dahin, wenn die Bewilligungsinhaberin oder der Bewilligungsinhaber über keine gültige Berufsausübungsoder Betriebsbewilligung mehr verfügt oder die Tätigkeit aufgibt.
 3 Veränderungen, die eine Anpassung der Bewilligung erforderlich
@@ -433,23 +427,23 @@ b. illegale und nicht den Vorschriften entsprechende Heilmittel einzuziehen,
 c. Beweismittel zu erheben,
 d. zu widerrechtlicher Tätigkeit verwendete Räumlichkeiten zu verschliessen,
 e. in Detailhandelsgeschäften oder anderswo entschädigungslos Proben von Heilmitteln zu entnehmen.
+3 Die Wareninhaberin oder der Wareninhaber kann in Fällen gemäss
+Abs. 2 lit. e verlangen, dass ihr oder ihm für entnommene Proben eine
+Quittung ausgestellt wird.
 
+Gebühren
+
+§ 43.17 1 Die Gesundheitsdirektion erlässt eine Gebührenordnung für das Heilmittelwesen.
+2 Die Gebühr beträgt:
+a. bis Fr. 1000 für eine Detailhandelsbewilligung,
+b. bis Fr. 1000 für eine Herstellungsbewilligung,
+c. bis Fr. 1000 pro Meldung im Sinne von § 4,
 10
 
 Heilmittelverordnung (HMV)
 
 812.1
 
-3 Die Wareninhaberin oder der Wareninhaber kann in Fällen gemäss
-Abs. 2 lit. e verlangen, dass ihr oder ihm für entnommene Proben eine
-Quittung ausgestellt wird.
-
-§ 43.17 1 Die Gesundheitsdirektion erlässt eine Gebührenord- Gebühren
-nung für das Heilmittelwesen.
-2 Die Gebühr beträgt:
-a. bis Fr. 1000 für eine Detailhandelsbewilligung,
-b. bis Fr. 1000 für eine Herstellungsbewilligung,
-c. bis Fr. 1000 pro Meldung im Sinne von § 4,
 d. bis Fr. 400 für eine Bewilligung zur Lagerung von Blut und Blutprodukten,
 e. bis Fr. 300 für eine Bewilligung im Sinne von Art. 14 BetmG6,
 f. bis Fr. 30 für einen Betäubungsmittelrezeptblock,
@@ -473,6 +467,14 @@ OS 63, 228; Begründung siehe ABl 2008, 821.
 LS 810.1.
 3 LS 813.13.
 4 SR 220.
+5 SR 811.11.
+6 SR 812.121.
+7 SR 812.121.1.
+8 SR 812.21.
+9 SR 812.211.
+10 SR 812.212.1.
+11 SR 812.212.21.
+12 SR 812.212.27.
 2
 
 1. 7. 12 - 77
@@ -481,20 +483,12 @@ LS 810.1.
 
 812.1
 
-5
+13
 
 Heilmittelverordnung (HMV)
 
-SR 811.11.
-SR 812.121.
-7 SR 812.121.1.
-8 SR 812.21.
-9 SR 812.211.
-10 SR 812.212.1.
-11 SR 812.212.21.
-12 SR 812.212.27.
-13 SR 812.214.11.
-14 SR 812.214.2.
+SR 812.214.11.
+SR 812.214.2.
 15 SR 817.024.1.
 16 SR 832.10.
 17 Fassung gemäss RRB vom 24. November 2010 (OS 66, 120; ABl 2010, 2910).
@@ -502,7 +496,7 @@ In Kraft seit 1. März 2011.
 18 Aufgehoben durch RRB vom 24. November 2010 (OS 66, 120; ABl 2010,
 2910). In Kraft seit 1. März 2011.
 19 Aufgehoben durch RRB vom 5. Oktober 2011 (OS 66, 883; ABl 2011, 2950).
-In Kraft seit 1. Januar 2012.
-6
+In Kraft seit 1. Mai 2012 (OS 67, 235; ABl 2012, 1152).
+14
 
 12
