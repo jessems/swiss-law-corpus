@@ -3,18 +3,18 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/77817/de"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/77822/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "pdf"
 ---
 
 129.11
 Notariatsverordnung
-Vom 21. August 1959 (Stand 1. Februar 2011)
+Vom 21. August 1959 (Stand 1. Mai 2012)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf §§ 11, 33 und 371 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 4. April 19541)
+gestützt auf §§ 11, 33 und 371 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch (EG ZGB) vom 4. April 1954 1)
 beschliesst:
 
 1. Allgemeine Bestimmungen
@@ -78,7 +78,8 @@ Hierauf wird ihm die Bewilligung zur Berufsausübung durch den Regierungsrat aus
 § 6
 VI. Stempel
 1
-Jeder berufsausübende Notar erhält auf seine Kosten in den von ihm gewünschten Sprachen von der Staatskanzlei1) einen Notariatsstempel.
+Jeder berufsausübende Notar erhält auf seine Kosten in den von ihm
+gewünschten Sprachen von der Staatskanzlei1) einen Notariatsstempel.
 2
 Der Notariatsstempel soll nur im Beurkundungsverfahren und nicht zu
 andern Zwecken verwendet werden.
@@ -204,7 +205,7 @@ Erklärungen abgeben, die nötigen Aufschlüsse erhalten und nicht in Unkenntnis
 VI. Sorgfaltspflicht des Notars
 1. Prüfung der Geschäftsfähigkeit
 1
-Der Notar hat sich über die Fähigkeit und über die Berechtigung der Parteien zur Abgabe rechtsgeschäftlicher Erklärungen möglichst zuverlässige
+Der Notar hat sich über die Fähigkeit und über die Berechtigung der Par teien zur Abgabe rechtsgeschäftlicher Erklärungen möglichst zuverlässige
 Kenntnis zu verschaffen, ebenso über das Vorhandensein der an etwaige
 Mitwirkende durch die Gesetze gestellten Anforderungen. Er hat ferner
 die Bevollmächtigung der Parteivertreter zu prüfen.
@@ -257,7 +258,7 @@ ohne Verzug.
 § 23
 I. Sprache der Urkunde
 1
-Die öffentliche Urkunde muss in einer der 3 Amtssprachen des Bundes
+Die öffentliche Urkunde muss in einer der drei Amtssprachen des Bundes
 verfasst sein.*
 § 24* II. Übersetzung
 1
@@ -269,18 +270,18 @@ Notar nicht selbst die Übersetzung vornehmen kann, ein Übersetzer beigezogen w
 Der Übersetzer kann, unter Vorbehalt von § 13 dieser Verordnung, zugleich Zeuge sein.*
 § 25* III. Personenbezeichnung
 1
-I In der Urkunde sind die Namen der Parteien sowie allfälliger Zeugen,
-Vertreter, Beistände, Bevollmächtigter, Übersetzer und Sachverständiger
-zu bezeichnen.
+In der Urkunde sind die Namen der Parteien sowie allfälliger Zeugen, Vertreter, Beistände, Bevollmächtigter, Übersetzer und Sachverständiger zu
+bezeichnen.
 2
 Die Personenbezeichnung soll enthalten:
-a)
-bei natürlichen Personen: den Namen, mindestens einen ausgeschriebenen Vornamen, das Geburtsdatum, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder nicht, den Heimatort oder die Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten Frauen
-den angestammten Namen oder den Namen, den sie vor der Heirat
-trugen;
-b)
-bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die
-Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die Firmennummer, wenn eine solche vom Handelsregister geführt wird.
+a)*
+bei natürlichen Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschlecht, die Angabe, ob die Person verheiratet oder
+nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder
+nicht, den Heimatort oder die Staatszugehörigkeit, den Wohnort
+und die Adresse sowie bei verheirateten Frauen den angestammten
+Namen oder den Namen, den sie vor der Heirat trugen;
+b)* bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die
+Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die UID.
 
 5
 
@@ -401,7 +402,7 @@ dergleichen besteht in der Erklärung, dass sie mit dem Original übereinstimme.
 7
 
 129.11
-Der Notar darf die Beglaubigung nur vornehmen, wenn er die Originalurkunde eingesehen und verglichen hat (§ 29 EG ZGB).
+Der Notar darf die Beglaubigung nur vornehmen, wenn er die Originalur kunde eingesehen und verglichen hat (§ 29 EG ZGB).
 2
 
 § 39
@@ -475,7 +476,7 @@ Erbverträge dürfen den Parteien nicht herausgegeben werden.
 § 46
 3. Wechselproteste
 1
-Abschriften von Wechselprotesten im Sinne von Artikel 1040 des Bundesgesetzes über das Obligationenrecht vom 30. März 19111) sind mit einer besonderen Ordnungsnummer zu versehen; sie sind in angemessenen
+Abschriften von Wechselprotesten im Sinne von Artikel 1040 des Bundesgesetzes über das Obligationenrecht vom 30. März 1911 1) sind mit einer besonderen Ordnungsnummer zu versehen; sie sind in angemessenen
 Zeiträumen einbinden zu lassen.
 2
 Die Abschrift kann in einem Schreibmaschinen-Durchschlag bestehen.
@@ -514,7 +515,7 @@ SR 220.
 V. Registrierung
 1. Allgemeines Register
 1
-Der Notar hat alle Originalurkunden, die von ihm nach dieser Verordnung geordnet aufbewahrt werden müssen, sofort nach der Errichtung in
+Der Notar hat alle Originalurkunden, die von ihm nach dieser Verord nung geordnet aufbewahrt werden müssen, sofort nach der Errichtung in
 ein Register einzutragen.
 2
 Das Register muss enthalten:
@@ -603,7 +604,7 @@ Der Notar ist berechtigt, für seine Bemühungen eine Entschädigung und
 den vollen Ersatz der gehabten Auslagen zu verlangen. Er kann vor Ausübung des Auftrages einen angemessenen Kostenvorschuss verlangen.
 2
 Die Höhe der vom Notar zu beziehenden Gebühren wird durch einen vom
-Regierungsrat zu genehmigenden Gebührentarif bestimmt.1)
+Regierungsrat zu genehmigenden Gebührentarif bestimmt. 1)
 3
 Für Bemühungen, die im Gebührentarif nicht vorgesehen sind, berechnet
 der Notar eine Entschädigung, wobei der Arbeitsaufwand, die Bedeutung
@@ -738,7 +739,7 @@ ein vollständiger Bericht im Doppel auszuhändigen.
 5. Geheimhaltungspflicht
 1
 Die Inspektionsorgane sind verpflichtet, über ihre Wahrnehmungen
-sstrengste Verschwiegenheit zu wahren.
+strengste Verschwiegenheit zu wahren.
 
 9. Übergangs- und Schlussbestimmungen
 § 71* I. Sicherstellung
@@ -769,7 +770,7 @@ Inkrafttreten am 6. November 1959.
 14
 
 129.11
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 31.01.1964
 11.09.1966
@@ -802,6 +803,8 @@ Beschluss
 09.11.2010
 09.11.2010
 09.11.2010
+23.01.2012
+23.01.2012
 
 Inkrafttreten
 keine Angabe
@@ -835,6 +838,8 @@ keine Angabe
 01.02.2011
 01.02.2011
 01.02.2011
+01.05.2012
+01.05.2012
 
 Element
 § 37bis
@@ -868,6 +873,8 @@ Element
 § 47 Abs. 2
 § 49 Abs. 3
 § 51
+§ 25 Abs. 2, a)
+§ 25 Abs. 2, b)
 
 Änderung
 eingefügt
@@ -901,14 +908,17 @@ geändert
 aufgehoben
 aufgehoben
 totalrevidiert
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2012, 3
+GS 2012, 3
 
 15
 
 129.11
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 1
 § 4 Abs. 3
@@ -921,6 +931,8 @@ Element
 § 24
 § 24 Abs. 2
 § 25
+§ 25 Abs. 2, a)
+§ 25 Abs. 2, b)
 § 28 Abs. 1
 § 30
 § 30 Abs. 1
@@ -956,6 +968,8 @@ Beschluss
 27.11.1979
 09.11.2010
 09.11.2010
+23.01.2012
+23.01.2012
 09.11.2010
 27.11.1979
 09.11.2010
@@ -989,6 +1003,8 @@ Inkrafttreten
 01.01.1980
 01.02.2011
 01.02.2011
+01.05.2012
+01.05.2012
 01.02.2011
 01.01.1980
 01.02.2011
@@ -1023,6 +1039,8 @@ totalrevidiert
 geändert
 totalrevidiert
 geändert
+geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -1044,4 +1062,6 @@ totalrevidiert
 totalrevidiert
 
 GS Fundstelle
+GS 2012, 3
+GS 2012, 3
 -
