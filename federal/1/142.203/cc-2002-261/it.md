@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/261"
 title: "Ordinanza del 22 maggio 2002 concernente la libera circolazione delle persone tra la Svizzera e l'Unione europea e i suoi Stati membri, tra la Svizzera e il Regno Unito e tra gli Stati membri dell'Associazione europea di libero scambio (Ordinanza sulla libera circolazione delle persone, OLCP)"
 short: "OLCP"
 lang: "it"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20110601-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/261/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-261-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ e i suoi Stati membri nonché gli Stati membri dell’Associazione europea
 di libero scambio
 (Ordinanza sull’introduzione della libera circolazione delle persone,
 OLCP)
-del 22 maggio 2002 (Stato 1° giugno 2011)
+del 22 maggio 2002 (Stato 1° maggio 2012)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 16 dicembre 20052 sugli stranieri (LStr);
@@ -99,13 +99,15 @@ Deroghe al campo d’applicazione
 
 familiari il cui statuto è disciplinato dall’articolo 43 capoversi 1 lettere a–d, 2 e 3
 dell’ordinanza del 24 ottobre 200715 sull’ammissione, il soggiorno e l’attività lucrativa (OASA).
-2 Le disposizioni sui contingenti massimi, sulla priorità dei lavoratori indigeni e sul
+2 Le disposizioni sui contingenti massimi risultanti dall’attuazione dell’articolo 10
 
-controllo delle condizioni salariali e lavorative del Protocollo del 27 maggio 200816
+paragrafo 4a, primo periodo, dell’Accordo sulla libera circolazione delle persone
+non si applicano ai cittadini di Estonia, Lettonia, Lituania, Polonia, Repubblica ceca,
+Slovacchia, Slovenia e Ungheria il cui statuto è disciplinato dall’articolo 43 capoverso 1 lettere e–h OASA.16
+3 Le disposizioni sui contingenti massimi, sulla priorità dei lavoratori indigeni e sul
+
+controllo delle condizioni salariali e lavorative del Protocollo del 27 maggio 2008
 relativo all’estensione dell’Accordo sulla libera circolazione delle persone alla
-Bulgaria e alla Romania non si applicano ai cittadini di Bulgaria e Romania il cui
-statuto è disciplinato dall’articolo 43 capoverso 1 lettere e–h OASA.17
-
 9
 10
 
@@ -115,8 +117,6 @@ statuto è disciplinato dall’articolo 43 capoverso 1 lettere e–h OASA.17
 14
 15
 16
-
-17
 
 2
 
@@ -134,15 +134,15 @@ Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 200
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5533).
 RS 142.201
-Nuovi Stati membri dell’UE al momento della firma del Prot. del 27.5.2008 relativo
-all’estensione dell’Acc. sulla libera circolazione delle persone alla Bulgaria e alla
-Romania.
-Nuovo testo giusta il n. I dell’O del del 30 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1371).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 2391).
 
 Introduzione della libera circolazione delle persone
 
 142.203
+
+Bulgaria e alla Romania non si applicano ai cittadini di Bulgaria e Romania il cui
+statuto è disciplinato dall’articolo 43 capoverso 1 lettere e–h OASA.17
 
 Sezione 2: Tipi di permessi e documenti di legittimazione
 Art. 4
@@ -175,13 +175,8 @@ lavoro può autorizzare un’attività temporanea fuori della zona di frontiera.
 svolgono un’attività lucrativa in Svizzera per un massimo di tre mesi complessivi
 per anno civile non necessitano di un permesso di soggiorno di breve durata
 UE/AELS.25
-Art. 526
 
-Permesso di domicilio UE/AELS
-
-Ai cittadini dell'UE e dell’AELS e ai loro familiari è rilasciato un permesso di domicilio UE/AELS illimitato in virtù dell’articolo 34 LStr e gli articoli 60–63 della
-OASA27, nonché in conformità degli accordi di domicilio conclusi dalla Svizzera.
-
+17
 18
 19
 20
@@ -190,12 +185,12 @@ OASA27, nonché in conformità degli accordi di domicilio conclusi dalla Svizzer
 23
 24
 25
-26
-27
 
+Introdotto dal n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 2391).
 Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5533). Di detta mod. é tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 2 mag. 2007 (RU 2007 2231).
+Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007
+(RU 2007 2231).
 Stati membri al momento della firma del Prot. del 26.8.2004 relativo all’estensione
 dell’Acc. sulla libera circolazione delle persone Bulgaria e Romania.
 Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
@@ -204,19 +199,22 @@ Nuova espr. giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 201
 (RU 2011 1371). Di detta mod. é tenuto conto in tutto il presente testo.
 Le zone di frontiera sono determinate in base agli accordi conclusi con i Paesi limitrofi in
 materia di frontalieri, cfr. RS 0.142.113.498, 0.631.256.913.63, 0.631.256.916.33.
-Introdotto dal n. I dell’O del 2 mag. 2007 (RU 2007 2231).
+Introdotto dal n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007 (RU 2007 2231).
 Introdotto dal n. I dell’O del 18 feb. 2004 (RU 2004 1569). Nuovo testo giusta il n. I
 dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011 (RU 2011 1371).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
-RS 142.201
 
 3
 
 142.203
-Art. 628
+Art. 526
 
 Cittadinanza. Domicilio. Dimora
+
+Permesso di domicilio UE/AELS
+
+Ai cittadini dell'UE e dell’AELS e ai loro familiari è rilasciato un permesso di domicilio UE/AELS illimitato in virtù dell’articolo 34 LStr e gli articoli 60–63 della
+OASA27, nonché in conformità degli accordi di domicilio conclusi dalla Svizzera.
+Art. 628
 
 Documenti di legittimazione
 
@@ -249,71 +247,68 @@ rilascio del visto. Il visto è rilasciato allorquando sono adempiute le condizi
 rilascio di un permesso di soggiorno di breve durata UE/AELS o di un permesso di
 dimora UE/AELS secondo le disposizioni dell’Accordo sulla libera circolazione
 delle persone o della Convenzione AELS.
-Art. 832
 
-Assicurazione del permesso
-(all. I art. 1 par. 1 e 27 par. 2 in combinato disposto con l’art. 10 par. 2b dell’Acc. sulla libera
-circolazione delle persone)33
-
-Per l’entrata in vista dell’esercizio di un’attività lucrativa che necessita di un permesso di dimora UE/AELS, i cittadini Bulgaria e Romania possono chiedere
-l’assicurazione del permesso (art. 5 OASA34).
-
+26
+27
 28
 29
 30
 31
-32
-33
-34
 
 4
 
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5533).
 RS 142.201
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5533).
+RS 142.201
 Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009
 (RU 2009 1825).
 RS 142.204
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
-Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1371).
-RS 142.201
 
 Introduzione della libera circolazione delle persone
 
-Art. 9
+Art. 832
 
 142.203
 
-Procedure di notificazione e di permesso35
+Assicurazione del permesso
+(art. 1 par. 1 e 27 par. 2 all. I in combinato disposto con l’art. 10 par. 2b e 4a
+dell’Acc. sulla libera circolazione delle persone)
+
+Per l’entrata in Svizzera in vista dell’esercizio di un’attività lucrativa che necessita
+di un permesso di dimora UE/AELS, i cittadini degli Stati membri dell’UE menzionati all’articolo 3 capoverso 2 e i cittadini di Bulgaria e Romania possono chiedere
+l’assicurazione del permesso (art. 5 OASA33).
+Art. 9
+
+Procedure di notificazione e di permesso34
 (all. I art. 2 par. 4 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 2 par. 4
-della Conv. AELS)36
+della Conv. AELS)35
 
 1 Le procedure di notificazione e di permesso sono rette dagli articoli 10–15 LStr e
 
-dagli articoli 9, 10, 12, 13, 15 e 16 OASA37.38
+dagli articoli 9, 10, 12, 13, 15 e 16 OASA36.37
 1bis In caso di assunzione d’impiego sul territorio svizzero per una durata che non
 
 superi tre mesi per anno civile oppure in caso di prestazioni di servizi per il conto di
-un fornitore indipendente della durata massima di 90 giorni per anno civile, è applicabile per analogia la procedura di notificazione (obbligo di notificazione, procedura, elementi, termini) di cui all’articolo 6 della legge dell’8 ottobre 199939 sui
-lavoratori distaccati in Svizzera e all’articolo 6 dell’ordinanza del 21 maggio 200340
+un fornitore indipendente della durata massima di 90 giorni per anno civile, è applicabile per analogia la procedura di notificazione (obbligo di notificazione, procedura, elementi, termini) di cui all’articolo 6 della legge dell’8 ottobre 199938 sui
+lavoratori distaccati in Svizzera e all’articolo 6 dell’ordinanza del 21 maggio 200339
 sui lavoratori distaccati in Svizzera. In caso di assunzione d’impiego sul territorio
 svizzero per una durata che non superi tre mesi per anno civile, la notificazione
-avviene tuttavia al più tardi la vigilia del giorno in cui ha inizio l’attività.41
+avviene tuttavia al più tardi la vigilia del giorno in cui ha inizio l’attività.40
 1ter L’articolo 6 capoverso 4 della legge dell’8 ottobre 1999 sui lavoratori distaccati
 in Svizzera è applicabile per analogia alla trasmissione della notificazione alla Commissione tripartita cantonale nonché, se del caso, alla Commissione paritetica istituita da contratti collettivi di obbligatorietà generale (art. 9 cpv. 1bis primo periodo
-OLCP).42
+OLCP).41
 2 Per le notificazioni dei Cantoni e dei Comuni si applica l’articolo 5 dell’ordinanza
 
-SIMIC del 12 aprile 200643.44
+SIMIC del 12 aprile 200642.43
 3 I frontalieri sono tenuti a notificare il cambiamento di posto di lavoro all’autorità
 
 competente nel luogo di lavoro.
-4 I frontalieri che durante la settimana dimorano in Svizzera sono tenuti a notificarsi
-
-presso l’autorità competente nel luogo di dimora. Il capoverso 1 si applica per analogia.
-
+32
+33
+34
 35
 36
 37
@@ -323,8 +318,10 @@ presso l’autorità competente nel luogo di dimora. Il capoverso 1 si applica p
 41
 42
 43
-44
 
+Nuovo testo giusta il n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 2391).
+RS 142.201
 Nuovo testo giusta il n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009
 (RU 2009 1825).
 Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
@@ -346,14 +343,20 @@ d’informazione centrale sulla migrazione, in vigore dal 29 mag. 2006 (RU 2006 
 
 Cittadinanza. Domicilio. Dimora
 
+4 I frontalieri che durante la settimana dimorano in Svizzera sono tenuti a notificarsi
+
+presso l’autorità competente nel luogo di dimora. Il capoverso 1 si applica per analogia.
+
 Sezione 4: Dimora con attività lucrativa
-(Bulgaria e Romania)45
-Art. 1046
+(Bulgaria e Romania)44
+Art. 1045
 
 Computo sui contingenti massimi
-(art. 10 par. 3b e 4c dell’Acc. sulla libera circolazione delle persone)47
+(art. 10 par. 3b, 4a e 4c dell’Acc. sulla libera circolazione delle persone)46
 
-Il permesso non è computato sui contingenti fissati nell’Accordo sulla libera circolazione delle persone se il cittadino della Bulgaria o della Romania:48
+Il permesso non è computato sui contingenti definiti in applicazione dell’Accordo
+sulla libera circolazione delle persone se il cittadino di uno Stato membro dell’UE
+menzionato all’articolo 3 capoverso 2, o il cittadino della Bulgaria o della Romania:47
 a.
 
 non è entrato in Svizzera e ha rinunciato al posto di lavoro;
@@ -362,29 +365,28 @@ b.
 
 ha lasciato la Svizzera entro 90 giorni lavorativi dall’assunzione d’impiego.
 
-Art. 1149
+Art. 1148
 
 Contingenti massimi
 
-L’Ufficio federale della migrazione (UFM) ripartisce i contingenti massimi stabiliti
-all’articolo 10 dell’Accordo sulla libera circolazione delle persone tra i cittadini di
+L’Ufficio federale della migrazione (UFM) ripartisce i contingenti massimi definiti
+in applicazione dell’Accordo sulla libera circolazione delle persone tra i cittadini
+degli Stati membri dell’UE menzionati all’articolo 3 capoverso 2 e tra i cittadini di
 Bulgaria e Romania.
 Art. 12
 
 Deroghe ai contingenti massimi
-(art. 10 par. 3b e 4c e 13 dell’Acc. sulla libera circolazione delle persone)50
+(art. 10 par. 3b, 4a e 4c e 13 dell’Acc. sulla libera circolazione delle persone)49
 
-1 Per i contingenti massimi per cittadini di Bulgaria e Romania, le deroghe previste
+1 Per i contingenti massimi per i cittadini degli Stati membri dell’UE menzionati
 
-dalla LStr e dall’OASA51 si applicano per analogia.52
-2 I permessi di dimora UE/AELS rilasciati a cittadini di Bulgaria e Romania in virtù
-dell’articolo 27 paragrafo 3 lettera a dell’Allegato I dell’Accordo sulla libera circolazione delle persone sono eccettuati dai contingenti massimi.53
-3 I contingenti massimi non si applicano ai cittadini di Bulgaria e Romania che
+all’articolo 3 capoverso 2 e per i cittadini di Bulgaria e Romania, le deroghe previste
+dalla LStr e dall’OASA50 si applicano per analogia.51
+2 I permessi di dimora UE/AELS rilasciati a cittadini degli Stati membri dell’UE
 
-svolgono un’attività lucrativa in qualità di dottorandi o postdottorandi presso università, scuole universitarie o scuole universitarie professionali svizzere anche quando
-cambiano posto o professione.54
-4 I contingenti massimi non si applicano ai cittadini del Liechtenstein.55
+menzionati all’articolo 3 capoverso 2 e a cittadini di Bulgaria e Romania in virtù
 
+44
 45
 46
 47
@@ -392,55 +394,54 @@ cambiano posto o professione.54
 49
 50
 51
-52
-53
-54
-55
 
 6
 
-Nuovo testo giusta il n. I dell’O del 2 mag. 2007 (RU 2007 2231).
-Nuovo testo giusta il n. I dell’O del 2 mag. 2007 (RU 2007 2231).
-Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1371).
-Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1371).
-Nuovo testo giusta il n. I dell’O del 2 mag. 2007 (RU 2007 2231).
-Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1371).
+Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007
+(RU 2007 2231).
+Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007
+(RU 2007 2231).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 2391).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 2391).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 2391).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 2391).
 RS 142.201
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
-Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1371).
-Introdotto dal n. I dell’O del 18 feb. 2004 (RU 2004 1569). Nuovo testo giusta il n. I
-dell’O del 2 mag. 2007 (RU 2007 2231).
-Introdotto dal n. II dell’O del 10 dic. 2004 (RU 2004 5397). Nuovo testo giusta il n. I
-dell’O del 2 mag. 2007 (RU 2007 2231).
+Nuovo testo giusta il n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 2391).
 
 Introduzione della libera circolazione delle persone
 
 142.203
 
+dell’articolo 27 paragrafo 3 lettera a dell’Allegato I dell’Accordo sulla libera circolazione delle persone sono eccettuati dai contingenti massimi.52
+3 I contingenti massimi non si applicano ai cittadini degli Stati membri dell’UE
+menzionati all’articolo 3 capoverso 2, e ai cittadini di Bulgaria e Romania, che
+svolgono un’attività lucrativa in qualità di dottorandi o postdottorandi presso università, scuole universitarie o scuole universitarie professionali svizzere, anche quando
+cambiano posto o professione.53
+4 I contingenti massimi non si applicano ai cittadini del Liechtenstein.54
 5 Se adempiono le condizioni in materia di qualifiche di cui all’articolo 23 LStr, i
 
 cittadini di Bulgaria e Romania possono essere ammessi per un periodo massimo di
 quattro mesi indipendentemente dai contingenti massimi per permessi di soggiorno
 di breve durata. Se non adempiono tali condizioni, possono essere ammessi
-nell’ambito dei contingenti massimi56 per dimoranti temporanei.57
+nell’ambito dei contingenti massimi55 per dimoranti temporanei.56
 
 Sezione 5: Prestazione transfrontaliera di servizi
-Art. 1358
+Art. 1357
 
 Prestazione di servizi nel contesto di un pertinente accordo
 (art. 5 dell’Acc. sulla libera circolazione delle persone e art. 5 all. K della Conv. AELS)
 
 Le persone che forniscono un servizio transfrontaliero nel contesto di un accordo di
-prestazione di servizi tra la Svizzera e l'UE59 o l’AELS non necessitano di un permesso di soggiorno di breve durata per i soggiorni fino a 90 giorni lavorativi per
+prestazione di servizi tra la Svizzera e l'UE58 o l’AELS non necessitano di un permesso di soggiorno di breve durata per i soggiorni fino a 90 giorni lavorativi per
 anno civile. Se il servizio supera i 90 giorni lavorativi, è rilasciato un permesso di
 soggiorno di breve durata UE/AELS o un permesso di dimora UE/AELS per la
 durata del servizio.
-Art. 1460
+Art. 1459
 
 Prestazioni di servizi fino a 90 giorni lavorativi
 
@@ -448,25 +449,22 @@ Prestazioni di servizi fino a 90 giorni lavorativi
 
 assenza di un accordo sulla prestazione di servizi, i cittadini dell'UE e
 dell’AELS e i prestatori di servizi giusta l’articolo 2 capoverso 3 non necessitano di
-un permesso di soggiorno di breve durata UE/AELS per la prestazione transfrontaliera di servizi fino a 90 giorni lavorativi per anno civile.
 
-2 I cittadini di Bulgaria e Romania nonché i lavoratori inviati in Svizzera per una
-
-prestazione transfrontaliera di servizi da una società la cui sede statutaria, amministrazione centrale o sede principale si trova nel territorio della Bulgaria o della
-Romania necessitano di un permesso di soggiorno di breve durata UE/AELS, se
-forniscono prestazioni nell’ambito dei servizi connessi all’orticultura, dell’edilizia
-incluse le attività collegate, dei servizi di vigilanza o dei servizi di pulizia e disinfestazione.61 Il permesso è rilasciato se sono rispettati la priorità concessa ai lavoratori
-integrati nel mercato regolare del lavoro, i controlli delle condizioni salariali e
-lavorative, nonché le condizioni in materia di qualifiche secondo l’articolo 23
-LStr.62
+52
+53
+54
+55
 56
 57
 58
 59
-60
-61
-62
 
+Nuovo testo giusta il n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 2391).
+Introdotto dal n. I dell’O del 18 feb. 2004 (RU 2004 1569). Nuovo testo giusta il n. I
+dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 2391).
+Introdotto dal n. II dell’O del 10 dic. 2004 (RU 2004 5397). Nuovo testo giusta il n. I
+dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007 (RU 2007 2231).
 Contingenti massimi secondo l’art. 10 par. 3a e 4a dell’Acc. sulla libera circolazione
 delle persone.
 Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2006 923). Nuovo testo giusta il n. I dell’O
@@ -477,17 +475,24 @@ Stati membri al momento della firma dell’Acc. del 21 giu. 1999 sulla libera ci
 delle persone.
 Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006
 (RU 2006 923).
-Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1371).
-Nuovo testo del per. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
 
 7
 
 142.203
-Art. 15
 
 Cittadinanza. Domicilio. Dimora
+
+un permesso di soggiorno di breve durata UE/AELS per la prestazione transfrontaliera di servizi fino a 90 giorni lavorativi per anno civile.
+2 I cittadini di Bulgaria e Romania nonché i lavoratori inviati in Svizzera per una
+
+prestazione transfrontaliera di servizi da una società la cui sede statutaria, amministrazione centrale o sede principale si trova nel territorio della Bulgaria o della
+Romania necessitano di un permesso di soggiorno di breve durata UE/AELS, se
+forniscono prestazioni nell’ambito dei servizi connessi all’orticultura, dell’edilizia
+incluse le attività collegate, dei servizi di vigilanza o dei servizi di pulizia e disinfestazione.60 Il permesso è rilasciato se sono rispettati la priorità concessa ai lavoratori
+integrati nel mercato regolare del lavoro, i controlli delle condizioni salariali e
+lavorative, nonché le condizioni in materia di qualifiche secondo l’articolo 23
+LStr.61
+Art. 15
 
 Prestazioni di servizi di oltre 90 giorni lavorativi
 (art. 20 all. I dell’Acc. sulla libera circolazione delle persone e art. 19 all. K appendice 1 della
@@ -497,8 +502,8 @@ Conv. AELS)
 
 supera i 90 giorni lavorativi, ai cittadini dell’UE e dell’AELS e alle persone di cui
 all’articolo 2 capoverso 3 può essere rilasciato, per la durata del servizio, un permesso di soggiorno di breve durata UE/AELS o un permesso di dimora UE/AELS
-giusta l’articolo 4.63
-2 Per l’ammissione sono applicabili le disposizioni della LStr e dell’OASA64.65
+giusta l’articolo 4.62
+2 Per l’ammissione sono applicabili le disposizioni della LStr e dell’OASA63.64
 
 Sezione 6: Dimora senza attività lucrativa
 Art. 16
@@ -510,12 +515,37 @@ Mezzi finanziari
 
 familiari sono considerati sufficienti se superiori alle prestazioni d’assistenza concesse a un richiedente svizzero e se del caso ai suoi familiari, tenuto conto della loro
 situazione personale conformemente alle direttive CSIAS sull’impostazione e sul
-calcolo dell’aiuto sociale66.
+calcolo dell’aiuto sociale65.
 2 I mezzi finanziari a disposizione di un cittadino dell'UE o dell’AELS avente diritto
 
 a una rendita o dei suoi familiari sono considerati sufficienti se superano l’importo
+60
+61
+62
+63
+64
+65
+
+8
+
+Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1371).
+Nuovo testo del per. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5533).
+Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1371).
+RS 142.201
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5533).
+Queste direttive possono essere ordinate presso la Conferenza svizzera delle istituzioni
+dell’azione sociale (CSIAS), Mühlenplatz 3, 3000 Berna 13.
+
+Introduzione della libera circolazione delle persone
+
+142.203
+
 che autorizzerebbe un richiedente svizzero e se del caso i suoi familiari a percepire
-le prestazioni complementari giusta la legge federale del 19 marzo 196567 sulle
+le prestazioni complementari giusta la legge federale del 19 marzo 196566 sulle
 prestazioni complementari all’assicurazione per la vecchiaia, i superstiti e l’invalidità.
 Art. 17
 
@@ -524,32 +554,7 @@ Rinnovo del permesso di dimora UE/AELS
 appendice 1 della Conv. AELS)
 
 Già dopo i primi due anni, le autorità competenti possono, se lo ritengono necessario, esigere il rinnovo del permesso di dimora UE/AELS per i soggiorni senza attività lucrativa.
-
-63
-64
-65
-66
-67
-
-8
-
-Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1371).
-RS 142.201
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
-Queste direttive possono essere ordinate presso la Conferenza svizzera delle istituzioni
-dell’azione sociale (CSIAS), Mühlenplatz 3, 3000 Berna 13.
-[RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
-1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837
-all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35]. Vedi ora la LF del
-6 ott. 2006 (RS 831.30).
-
-Introduzione della libera circolazione delle persone
-
 Art. 18
-
-142.203
 
 Soggiorni dedicati alla ricerca di un impiego
 (art. 2 all. I dell’Acc. sulla libera circolazione delle persone e art. 2 all. K appendice 1 della
@@ -585,25 +590,24 @@ Se non sono adempite le condizioni per l’ammissione in vista di un soggiorno s
 attività lucrativa giusta l’Accordo sulla libera circolazione delle persone o la Convenzione AELS, possono essere rilasciati permessi di dimora UE/AELS se motivi
 gravi lo giustificano.
 
-Sezione 7: Assunzione di un’attività lucrativa da parte di famigliari68
-Art. 2169
-In caso di assunzione di un’attività lucrativa, ai familiari dei cittadini di Bulgaria e
-Romania titolari del permesso di soggiorno di breve durata si applicano le disposizioni relative alle condizioni salariali e lavorative secondo l’articolo 10 paragrafo 2b
-dell’Accordo sulla libera circolazione delle persone.
+66
 
-68
-69
-
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006
-(RU 2006 923).
-Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1371).
+[RU 1965 535, 1972 2314 n. III, 1974 1589, 1978 391 n. II 2, 1985 2017, 1986 699,
+1996 2466 all. n. 4, 1997 2952, 2000 2687, 2002 701 n. I 6 3371 all. n. 9 3453, 2003 3837
+all. n. 4, 2006 979 art. 2 n. 8, 2007 5259 n. IV. RU 2007 6055 art. 35]. Vedi ora la LF del
+6 ott. 2006 (RS 831.30).
 
 9
 
 142.203
 
 Cittadinanza. Domicilio. Dimora
+
+Sezione 7: Assunzione di un’attività lucrativa da parte di famigliari67
+Art. 2168
+In caso di assunzione di un’attività lucrativa, ai familiari dei cittadini di Bulgaria e
+Romania titolari del permesso di soggiorno di breve durata si applicano le disposizioni relative alle condizioni salariali e lavorative secondo l’articolo 10 paragrafo 2b
+dell’Accordo sulla libera circolazione delle persone.
 
 Sezione 8: Diritto di rimanere in Svizzera
 (art. 4 all. I dell’Acc. sulla libera circolazione delle persone e art. 4 all. K appendice 1 della Conv. AELS)
@@ -618,7 +622,7 @@ Art. 23
 
 Cessazione delle condizioni per il diritto di soggiorno
 (all. I art. 6 par. 6 dell’Acc. sulla libera circolazione delle persone e all. K app. 1 art. 6 par. 6
-della Conv. AELS)70
+della Conv. AELS)69
 
 1 I permessi di soggiorno di breve durata UE/AELS, i permessi di dimora UE/AELS
 
@@ -626,8 +630,29 @@ e i permessi per frontalieri UE/AELS possono essere revocati o non essere prorog
 se non sono più adempite le condizioni per il loro rilascio.
 2 Per quanto concerne il permesso di domicilio UE/AELS si applica l’articolo 63
 
-LStr.71
-Art. 2472
+LStr.70
+
+67
+68
+69
+70
+
+10
+
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006
+(RU 2006 923).
+Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1371).
+Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1371).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5533).
+
+Introduzione della libera circolazione delle persone
+
+Art. 2471
+
+142.203
 
 Misure di allontanamento o di respingimento
 (art. 5 all. I dell’Acc. sulla libera circolazione delle persone e art. 5 all. K appendice I della
@@ -645,30 +670,13 @@ Conv. AELS)
 Dopo il cambiamento di Cantone, il nuovo Cantone è competente in materia di
 misure di allontanamento o di respingimento.
 
-70
-71
-72
-
-10
-
-Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1371).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
-
-Introduzione della libera circolazione delle persone
-
-142.203
-
 Sezione 10: Procedura e competenza
 Art. 26
 
 Competenza
 
 I permessi giusta la presente ordinanza sono rilasciati dalle autorità cantonali competenti.
-Art. 2773
+Art. 2772
 
 Decisione preliminare relativa ai permessi
 
@@ -676,13 +684,13 @@ Prima che la competente autorità cantonale rilasci a un cittadino della Bulgari
 della Romania un permesso per l’esercizio di un’attività lucrativa dipendente,
 l’autorità cantonale preposta al mercato del lavoro stabilisce mediante decisione
 formale se sono adempiuti i presupposti per il rilascio del permesso sotto il profilo
-del mercato del lavoro.74 La procedura è retta dal diritto cantonale.
-Art. 2875
+del mercato del lavoro.73 La procedura è retta dal diritto cantonale.
+Art. 2874
 
 Controllo dei permessi
 
 Il controllo dei permessi dei cittadini dell'UE e dell’AELS da parte dell’UFM è retto
-dall’articolo 99 LStr e dagli articoli 83 e 85 OASA76.
+dall’articolo 99 LStr e dagli articoli 83 e 85 OASA75.
 Art. 29
 
 Competenza dell’UFM
@@ -690,7 +698,28 @@ Competenza dell’UFM
 L’UFM è competente per:
 a.
 
+71
+72
+73
+74
+75
+
 i casi giusta l’articolo 12 capoverso 1 non computati sui contingenti massimi;
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5533).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006
+(RU 2006 923).
+Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
+(RU 2011 1371).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5533).
+RS 142.201
+
+11
+
+142.203
+
+Cittadinanza. Domicilio. Dimora
 
 b.
 
@@ -701,36 +730,15 @@ c.
 
 il controllo dei permessi giusta l’articolo 28.
 
-Art. 3077
+Art. 3076
 
-73
-74
-75
-76
-77
-
-Nuovo testo giusta il n. I dell’O del 2 nov. 2005, in vigore dal 1° apr. 2006
-(RU 2006 923).
-Nuovo testo giusta il n. I dell’O del 30 mar. 2011, in vigore dal 1° mag. 2011
-(RU 2011 1371).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5533).
-RS 142.201
-Abrogato dal n. II dell’O del 20 ott. 2002 (RU 2002 3985).
-
-11
-
-142.203
-
-Cittadinanza. Domicilio. Dimora
-
-Sezione 11:78 …
+Sezione 11:77 …
 Art. 31
 
-Sezione 12: Disposizioni penali e sanzioni amministrative79
-Art. 3280
+Sezione 12: Disposizioni penali e sanzioni amministrative78
+Art. 3279
 Le sanzioni amministrative sono rette dall’articolo 122 LStr.
-Art. 32a81
+Art. 32a80
 È punito con una multa fino a 5000 franchi chiunque, intenzionalmente o per negligenza, viola gli obblighi di notificazione previsti all’articolo 9 capoverso 1bis.
 
 Sezione 13: Esecuzione
@@ -739,23 +747,19 @@ L’UFM sorveglia l’esecuzione della presente ordinanza.
 
 Sezione 14: Abrogazione del diritto previgente
 Art. 34
-L’ordinanza del 23 maggio 200182 sull’introduzione della libera circolazione delle
+L’ordinanza del 23 maggio 200181 sull’introduzione della libera circolazione delle
 persone è abrogata.
+76
+77
 
-Sezione 15: Modifica del diritto vigente
-Art. 35
-Le seguenti ordinanze sono modificate come segue:
-…83
 78
-
 79
 80
 81
-82
-83
 
 12
 
+Abrogato dal n. II dell’O del 20 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3985).
 Abrogata dal n. II 3 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
 Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
 con effetto dal 1° gen. 2007 (RU 2006 4705).
@@ -765,11 +769,15 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 (RU 2007 5533).
 Introdotto dal n. I dell’O del 13 mar. 2009, in vigore dal 1° giu. 2009 (RU 2009 1825).
 [RU 2002 1729]
-Le mod. possono essere consultate alla RU 2002 1741.
 
 Introduzione della libera circolazione delle persone
 
 142.203
+
+Sezione 15: Modifica del diritto vigente
+Art. 35
+Le seguenti ordinanze sono modificate come segue:
+…82
 
 Sezione 16: Disposizioni transitorie
 Art. 36
@@ -793,45 +801,34 @@ Art. 38
 
 Disciplinamento transitorio
 (art. 10 dell’Acc. sulla libera circolazione delle persone e art. 26–34 all. I Acc. sulla libera
-circolazione delle persone)84
+circolazione delle persone)83
 
-1 ...85
-2 ...86
-3 ...87
-3bis ...88
+1 ...84
+2 ...85
+3 ...86
+3bis ...87
 4 Le disposizioni transitorie relative alla priorità dei lavoratori indigeni, al controllo
 
 della qualifica e delle condizioni salariali e lavorative, ai contingenti progressivi, al
 rinnovo e alla trasformazione dei permessi, al diritto al ritorno, nonché alle zone
 frontaliere, previste per la Bulgaria e la Romania dall’Accordo sulla libera circolazione delle persone, si applicano soltanto durante i primi sette anni dopo l’entrata in
-vigore del Protocollo del 27 maggio 2008 relativo all’estensione dell’Accordo sulla
-libera circolazione delle persone alla Bulgaria e alla Romania.89
-5 Le disposizioni transitorie relative alle zone frontaliere, previste dall’Accordo sulla
 
-libera circolazione delle persone per i frontalieri cittadini di Bulgaria e Romania che
-esercitano un’attività lucrativa indipendente sul territorio svizzero, si applicano
-soltanto durante i primi sette anni dopo l’entrata in vigore del Protocollo del
-27 maggio 2008 relativo all’estensione dell’Accordo sulla libera circolazione delle
-persone alla Bulgaria e alla Romania.90
-
+82
+83
 84
 85
 86
 87
-88
-89
-90
 
-Nuovo testo giusta il n. I dell’O del 2 mag. 2007 (RU 2007 2231).
+Le mod. possono essere consultate alla RU 2002 1741.
+Nuovo testo giusta il n. I dell’O del 2 mag. 2007, in vigore dal 1° giu. 2007
+(RU 2007 2231).
 Abrogato dal n. I dell’O del 18 feb. 2004, con effetto dal 1° giu. 2004 (RU 2004 1569).
-Abrogato dal n. I dell’O del 2 mag. 2007 (RU 2007 2231).
+Abrogato dal n. I dell’O del 2 mag. 2007, con effetto dal 1° giu. 2007 (RU 2007 2231).
 Introdotto dal n. I dell’O del 2 nov. 2005 (RU 2006 923). Abrogato dal n. I dell’O del 30
 mar. 2011, con effetto dal 1° mag. 2011 (RU 2011 1371).
 Introdotto dal n. I dell’O del 2 mag. 2007 (RU 2007 2231). Abrogato dal n. I dell’O del
 30 mar. 2011, con effetto dal 1° mag. 2011 (RU 2011 1371).
-Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta il n. I
-dell’O del 30 mar. 2011, in vigore dal 1° giu. 2011 (RU 2011 1371).
-Introdotto dal n. I dell’O del 30 mar. 2011, in vigore dal 1° giu. 2011 (RU 2011 1371).
 
 13
 
@@ -839,8 +836,31 @@ Introdotto dal n. I dell’O del 30 mar. 2011, in vigore dal 1° giu. 2011 (RU 2
 
 Cittadinanza. Domicilio. Dimora
 
+vigore del Protocollo del 27 maggio 2008 relativo all’estensione dell’Accordo sulla
+libera circolazione delle persone alla Bulgaria e alla Romania.88
+5 Le disposizioni transitorie relative alle zone frontaliere, previste dall’Accordo sulla
+
+libera circolazione delle persone per i frontalieri cittadini di Bulgaria e Romania che
+esercitano un’attività lucrativa indipendente sul territorio svizzero, si applicano
+soltanto durante i primi sette anni dopo l’entrata in vigore del Protocollo del
+27 maggio 2008 relativo all’estensione dell’Accordo sulla libera circolazione delle
+persone alla Bulgaria e alla Romania.89
+6 In applicazione dell’articolo 10 paragrafo 4a, primo periodo, dell’Accordo sulla
+libera circolazione delle persone, il contingente massimo per nuovi permessi di
+dimora UE/AELS rilasciati fino al 30 aprile 2013 ai lavoratori, salariati o indipendenti, degli Stati membri dell’UE menzionati all’articolo 3 capoverso 2 è fissato a
+2180 unità.90
+
 Sezione 17: Entrata in vigore
 Art. 39
 La presente ordinanza entra in vigore il 1° giugno 2002.
 
+88
+89
+90
+
 14
+
+Introdotto dal n. I dell’O del 13 mar. 2009 (RU 2009 1825). Nuovo testo giusta il n. I
+dell’O del 30 mar. 2011, in vigore dal 1° giu. 2011 (RU 2011 1371).
+Introdotto dal n. I dell’O del 30 mar. 2011, in vigore dal 1° giu. 2011 (RU 2011 1371).
+Introdotto dal n. I dell’O del 25 apr. 2012, in vigore dal 1° mag. 2012 (RU 2012 2391).
