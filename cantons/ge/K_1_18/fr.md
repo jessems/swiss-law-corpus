@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18"
 title: "Loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2009-10-31"
-source: "https://www.lexfind.ch/tolv/179499/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/179501/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31826"
 format: "pdf"
 ---
@@ -53,7 +53,7 @@ b) les cellules de détention et d'internement;
 c) les chambres d'hôtels et d’autres lieux d'hébergement;
 d) les chambres d'hôpitaux, de cliniques et d’autres lieux de soins, dans lesquels les patients séjournent de manière prolongée et dont ils ne peuvent aisément sortir compte tenu
 de leur état de santé.
-2 L'exploitant ou le responsable de ces lieux soumet pour approbation au département chargé de la santé (ci-après : département) les modalités d'application des exceptions qu'il
+2 L'exploitant ou le responsable de ces lieux soumet pour approbation au département chargé de l’économie (1) (ci-après : département) les modalités d'application des exceptions qu'il
 entend prévoir.
 Cercles
 
@@ -70,7 +70,7 @@ Sont visés par l'interdiction de fumer de la présente loi les produits fabriqu
 
 Chapitre II Mise en œuvre
 Art. 6 Rôle de l'exploitant ou du responsable
-1 L'exploitant ou le responsable des lieux publics signale de façon visible l'interdiction de fumer par voie d'affichage,notamment à l'entrée.
+1 L'exploitant ou le responsable des lieux publics signale de façon visible l'interdiction de fumer par voie d'affichage, notamment à l'entrée.
 2 Il enjoint aux usagers de ne pas fumer.
 3 En cas de non-respect, il peut faire appel aux forces de l'ordre.
 4 Il est tenu de laisser libre accès à ses locaux aux agents chargés des inspections et prend toute mesure utile à cet effet.
@@ -86,7 +86,7 @@ au sens de la loi sur la restauration, le débit de boissons et l’hébergement
 Art. 8 Sanctions pénales
 1 Est passible d'une amende de 100 à 1 000 F :
 a) celui qui contrevient à l'interdiction de fumer;
-b) l'exploitant ou le responsable des lieux publics qui viole ses obligations de signaler l'interdiction de fumer et /ou de laisser libre accès à ses locaux, telles que définies par la
+b) l'exploitant ou le responsable des lieux publics qui viole ses obligations de signaler l'interdiction de fumer et/ou de laisser libre accès à ses locaux, telles que définies par la
 présente loi;
 c) l'exploitant ou le responsable des lieux publics qui aménage des lieux ou des locaux fumeurs qui ne remplissent pas les conditions définies par la présente loi.
 2 Le service des contraventions est compétent pour prononcer l'amende.
@@ -112,10 +112,17 @@ K 1 18
 
 L sur l’interdiction de fumer dans les lieux publics
 
-Modification : néant
-
 Date d'adoption
-22.01.2009
 
 Entrée en vigueur
+
+22.01.2009
+
 31.10.2009
+
+01.05.2012
+
+01.05.2012
+
+Modification :
+1. n.t. : rectification selon 7C/1, B 2 05 (4/2)
