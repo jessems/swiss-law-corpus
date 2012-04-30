@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "129.11"
 title: "Notariatsverordnung"
 lang: "de"
-version: "2011-02-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/3672/show_as_json"
+version: "2012-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/129.11/versions/4018/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15638"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Notariatsverordnung
 
-Vom 21.08.1959 (Stand 01.02.2011)
+Vom 21.08.1959 (Stand 01.05.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -173,7 +173,7 @@ beschliesst:
 
 ###### § 23 I. Sprache der Urkunde
 
-<sup>1</sup> Die öffentliche Urkunde muss in einer der 3 Amtssprachen des Bundes verfasst sein.\*
+<sup>1</sup> Die öffentliche Urkunde muss in einer der drei Amtssprachen des Bundes verfasst sein.\*
 
 ###### § 24\* II. Übersetzung
 
@@ -183,12 +183,12 @@ beschliesst:
 
 ###### § 25\* III. Personenbezeichnung
 
-<sup>1</sup> I In der Urkunde sind die Namen der Parteien sowie allfälliger Zeugen, Vertreter, Beistände, Bevollmächtigter, Übersetzer und Sachverständiger zu bezeichnen.
+<sup>1</sup> In der Urkunde sind die Namen der Parteien sowie allfälliger Zeugen, Vertreter, Beistände, Bevollmächtigter, Übersetzer und Sachverständiger zu bezeichnen.
 
 <sup>2</sup> Die Personenbezeichnung soll enthalten:
 
-- a) bei natürlichen Personen: den Namen, mindestens einen ausgeschriebenen Vornamen, das Geburtsdatum, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder nicht, den Heimatort oder die Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten Frauen den angestammten Namen oder den Namen, den sie vor der Heirat trugen;
-- b) bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die Firmennummer, wenn eine solche vom Handelsregister geführt wird.
+- a)\* bei natürlichen Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschlecht, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder nicht, den Heimatort oder die Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten Frauen den angestammten Namen oder den Namen, den sie vor der Heirat trugen;
+- b)\* bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die UID.
 
 ###### § 26 IV. Beschaffenheit der Urkunde 1. Papier
 
@@ -550,6 +550,8 @@ GS 81, 168
 | 09.11.2010 | 01.02.2011 | § 47 Abs. 2 | aufgehoben | - |
 | 09.11.2010 | 01.02.2011 | § 49 Abs. 3 | aufgehoben | - |
 | 09.11.2010 | 01.02.2011 | § 51 | totalrevidiert | - |
+| 23.01.2012 | 01.05.2012 | § 25 Abs. 2, a) | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 25 Abs. 2, b) | geändert | GS 2012, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -567,6 +569,8 @@ GS 81, 168
 | § 24 | 27.11.1979 | 01.01.1980 | totalrevidiert | - |
 | § 24 Abs. 2 | 09.11.2010 | 01.02.2011 | geändert | - |
 | § 25 | 09.11.2010 | 01.02.2011 | totalrevidiert | - |
+| § 25 Abs. 2, a) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 25 Abs. 2, b) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 28 Abs. 1 | 09.11.2010 | 01.02.2011 | geändert | - |
 | § 30 | 27.11.1979 | 01.01.1980 | totalrevidiert | - |
 | § 30 Abs. 1 | 09.11.2010 | 01.02.2011 | geändert | - |
