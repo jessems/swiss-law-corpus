@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "133.11"
 title: "LOI sur la police cantonale"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/118899/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/118906/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21548"
 format: "pdf"
 ---
 
-Adopté le 17.11.1975, entrée en vigueur le 01.07.1976 - Etat au 01.04.2012 (en vigueur)
+Adopté le 17.11.1975, entrée en vigueur le 01.07.1976 - Etat au 01.05.2012 (en vigueur)
 
 LOI
 sur la police cantonale
@@ -433,6 +433,49 @@ En cas de refus de la personne, la décision d'un officier de police est nécess
 
 …
 
+Art. 21a
+Recherches préliminaires secrètes 13
+1
+Avant l'ouverture d'une instruction pénale par le Ministère public, la police cantonale peut mener des recherches
+préliminaires de façon secrète, aux conditions suivantes :
+a.
+b.
+c.
+
+des soupçons suffisants laissent penser qu'une infraction pourrait être commise ;
+la gravité ou la particularité de l'infraction visée justifie l'emploi de la méthode ;
+d'autres moyens employés jusqu'alors n'ont pas abouti ou les recherches envisageables, à défaut d'être secrètes,
+n'auraient aucune chance d'aboutir ou seraient excessivement difficiles.
+2
+Seul un membre de la police judiciaire peut procéder à des recherches préliminaires de façon secrète.
+3
+
+Le commandant de la police cantonale peut doter le policier d'une identité d'emprunt.
+
+4
+
+La mise en œuvre des recherches préliminaires entreprises par la police cantonale repose sur une autorisation du Tribunal
+des mesures de contrainte, sollicitée par l'intermédiaire du Ministère public.
+5
+
+Sous réserve des dispositions précitées, les articles 141, 151 et 286 à 298 CPP A s'appliquent par analogie.
+
+Art. 21b
+Observation préventive 13
+1
+Avant l'ouverture d'une instruction pénale par le Ministère public, la police cantonale peut observer secrètement des
+personnes, des choses et des lieux librement accessibles et effectuer des enregistrements audio et vidéo aux conditions
+suivantes :
+a. elle dispose d'indices concrets laissant présumer que des crimes ou des délits pourraient être commis ;
+b. d'autres formes d'investigations n'auraient aucune chance d'aboutir ou seraient excessivement difficiles.
+2
+Si l'observation préventive nécessite d'effectuer des enregistrements audio et/ou vidéo, l'autorisation du Ministère public
+est nécessaire dès la mise en oeuvre de ces moyens par la police cantonale. Le Ministère public détermine la durée de la
+mesure, qui peut être renouvelée.
+3
+
+Sous réserve des dispositions précitées, les articles 141, 282 et 283 CPP A s'appliquent par analogie.
+
 Art. 22
 Droit d'intervenir d'urgence dans un domicile
 1
@@ -448,6 +491,11 @@ Accès aux lieux ouverts au public 9
 1
 Les fonctionnaires de police ont accès en tout temps, pour les besoins du service, aux lieux, manifestations et
 établissements ouverts au public.
+
+133.11
+
+L. police cantonale
+
 2
 
 …
@@ -489,11 +537,6 @@ Protection de la personnalité 5, 7, 9
 1
 Lorsqu'un fonctionnaire de police encourt des risques personnels ou pour sa famille du fait de sa mission, le commandant
 de la police cantonale prend les dispositions utiles pour protéger la personnalité de l'intéressé.
-
-133.11
-
-L. police cantonale
-
 2
 
 …
@@ -565,11 +608,16 @@ La procédure d'arbitrage est gratuite; les éventuels frais sont à la charge d
 
 Les parties concluent une clause compromissoire réglant notamment les modalités de désignation du ou des arbitres et la
 procédure d'arbitrage applicable.
+
+133.11
+
+Police
+
 Art. 31 5
 
-Chapitre V
-
 …
+
+Chapitre V
 
 Organisation
 
@@ -594,17 +642,13 @@ Les services généraux sont chargés d'activités qui intéressent l'ensemble d
 Ils sont créés par décision du chef du département sur proposition du commandant de la police cantonale. L'article 4
 alinéa 3 est réservé.
 3
-4
 
 Les services généraux sont subordonnés au commandant de la police cantonale.
 
+4
+
 La gendarmerie et la police de sûreté détachent dans les services généraux les fonctionnaires de police nécessaires. Ces
 fonctionnaires restent portés sur les contrôles de leurs corps respectifs.
-
-133.11
-
-Police
-
 Gendarmerie 11
 a) Caractère militaire ; uniforme
 1
@@ -662,6 +706,10 @@ Elle a en outre dans ses attributions, notamment:
 1. la police préventive;
 2. des tâches de police administrative.
 
+133.11
+
+L. police cantonale
+
 b) Organisation; tenue civile
 Art. 42
 1
@@ -693,11 +741,6 @@ La loi sur l'organisation de la police cantonale du 26 mai 1943, modifiée par l
 décembre 1947 de coordination de diverses lois vaudoises avec la loi du 9 juin 1947 sur le statut général des fonctions
 publiques cantonales, par la loi du 12 décembre 1951 sur la Caisse de pensions de l'Etat de Vaud et par les lois du 8
 septembre 1954 et du 19 novembre 1956 est abrogée.
-
-133.11
-
-L. police cantonale
-
 Art. 44a
 Disposition transitoire 8
 1
@@ -714,7 +757,7 @@ Tableau des modifications ( LPol )
 133.11
 
 en vigueur
-Etat au 01.04.2012
+Etat au 01.05.2012
 
 Loi sur la police cantonale (LPol)
 du 17.11.1975
@@ -1203,11 +1246,38 @@ Art.
 
 Alinéa(s)
 
+133.11-13
+
 En vigueur le
+
+modif. en
 
 Etat
 Introduction
 
+(RA/FAO 09.03.2012)
+
+historique
+
+ev le 01.05.2012
+
+(RA/FAO 08.05.2012)
+
+bloc le 21.02.2012
+Actes liés
+Art.
+21a
+21b
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
+Introduction
+
+historique
 historique
 
 133.11
@@ -1221,31 +1291,37 @@ lien vers acte en vigueur
 Loi sur la police cantonale (LPol)
 du 17.11.1975
 Art. 1c lien vers article
-Comm. A : Loi du 22.02.2005 sur les subventions ( RSV 610.15)
+Comm. A : Loi du 22.02.2005 sur les subventions (RSV 610.15)
 
 Art. 10 lien vers article
-Comm. A : Loi du 13.09.2011 sur l'organisation policière vaudoise ( RSV 133.05)
+Comm. A : Loi du 13.09.2011 sur l'organisation policière vaudoise (RSV 133.05)
 
 Art. 13 lien vers article
 Comm. A : Constitution fédérale de la Confédération suisse du 18.04.1999 (RS 101)
-Comm. B : Constitution du Canton de Vaud du 14.04.2003 ( RSV 101.01)
+Comm. B : Constitution du Canton de Vaud du 14.04.2003 (RSV 101.01)
 
 Art. 17 lien vers article
 Comm. A : Règlement du 30.06.1976 d'application de la loi du 17.11.1975 sur la police cantonale ( RSV
 133.11.1)
 
 Art. 18 lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 18d lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 Comm. B : Loi du 18.06.1984 sur la Caisse de pensions de l'Etat de Vaud ( RSV 172.43)
 
+Art. 21a lien vers article
+Comm. A : Code de procédure pénale suisse du 05.10.2007 (RS 312.0)
+
+Art. 21b lien vers article
+Comm. A : Code de procédure pénale suisse du 05.10.2007 (RS 312.0)
+
 Art. 22 lien vers article
-Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse ( RSV 312.01)
+Comm. A : Actuellement loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (RSV 312.01)
 
 Art. 28 lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 30 lien vers article
 Comm. A : Loi du 28.10.2003 sur la prévention et le règlement des conflits collectifs ( RSV 821.01)
