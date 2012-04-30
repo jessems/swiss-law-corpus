@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/390"
 title: "Ordinanza dell'Ufficio federale di topografia del 26 maggio 2008 sulla geoinformazione (OGI-swisstopo)"
 short: "OGI-swisstopo"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/390/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-390-20080701-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/390/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-390-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sulla geoinformazione
 510.620.1
 
 (OGI-swisstopo)
-del 26 maggio 2008 (Stato 1° luglio 2008)
+del 26 maggio 2008 (Stato 1° maggio 2012)
 
 L’Ufficio federale di topografia,
 visti gli articoli 3 capoverso 1, 4 capoverso 2, 5 capoverso 3, 6 capoverso 2,
@@ -242,21 +242,21 @@ geodati).4
 4
 
 Il testo delle norme può essere ottenuto presso l’Associazione svizzera di normalizzazione
-(SNV).
-Il testo della norma può essere ottenuto presso l’Associazione svizzera di normalizzazione
-(SNV).
+(snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
+Il testo delle norme può essere ottenuto presso l’Associazione svizzera di normalizzazione
+(snv); Bürglistrasse 29, 8400 Winterthur; www.snv.ch.
 
 3
 
 510.620.1
-Art. 7
+Art. 75
 
 Organizzazione e amministrazione
 
 Requisiti minimi per i geoservizi
 
 I geoservizi giusta gli articoli 34–36 OGI soddisfano almeno la norma eCH-0056
-Profilo d’applicazione di geoservizi (stato il 15 dicembre 2006).5
+Profilo d’applicazione di geoservizi (stato il 19 gennaio 2011)6.
 Art. 8
 
 Entrata in vigore
@@ -264,8 +264,11 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° luglio 2008.
 
 5
+6
 
 4
 
+Nuovo testo giusta il n. I dell'O di swisstopo del 5 mar. 2012, in vigore dal 1° mag. 2012
+(RU 2012 1811).
 Il testo della norma può essere ottenuto presso l’Associazione eCH, Mainaustrasse 30,
-8034 Zurigo.
+8034 Zurigo; www.ech.ch.

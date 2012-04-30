@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/390"
 title: "Ordonnance de l'Office fédéral de topographie du 26 mai 2008 sur la géoinformation (OGéo-swisstopo)"
 short: "OGéo-swisstopo"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/390/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-390-20080701-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/390/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-390-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ sur la géoinformation
 510.620.1
 
 (OGéo-swisstopo)
-du 26 mai 2008 (Etat le 1er juillet 2008)
+du 26 mai 2008 (Etat le 1er mai 2012)
 
 L’Office fédéral de topographie,
 vu les art. 3, al. 1, 4, al. 2, 5, al. 3, 6, al. 2, 10, al. 2, 15, al. 4, 17, al. 2, 34, al. 2 et
@@ -85,8 +85,8 @@ Organisation et administration
 
 c.
 
-le point fondamental au centre méridien de l’ancien observatoire astronomique de Berne a pour longitude λ = 7°26’22.50" et pour latitude
-ϕ = 46°57’08.66" sur l’ellipsoïde; la cote ellipsoïdique du point fondamental
+le point fondamental au centre méridien de l’ancien observatoire astronomique de Berne a pour longitude  = 726’22.50" et pour latitude
+ = 4657’08.66" sur l’ellipsoïde; la cote ellipsoïdique du point fondamental
 se déduit de l’altitude du «Repère Pierre du Niton» (art. 5, al. 2, OGéo) et de
 la cote du géoïde N = 0 m à Schwerzenbach (y = 691 971 m et
 x = 248 240 m);
@@ -139,8 +139,8 @@ c.
 
 le point fondamental se trouve à la géostation de Zimmerwald (BE); ses
 coordonnées ellipsoïdiques sont définies de manière que le centre de la projection cartographique au centre méridien idéal de l’ancien observatoire
-astronomique de Berne se voie associer la longitude λ = 7°26’22.50" et la
-latitude ϕ = 46°57’08,66" sur l’ellipsoïde; la cote ellipsoïdique du point
+astronomique de Berne se voie associer la longitude  = 726’22.50" et la
+latitude  = 4657’08,66" sur l’ellipsoïde; la cote ellipsoïdique du point
 fondamental est h = 897.361 m;
 
 d.
@@ -240,22 +240,22 @@ Modèle de métadonnées GM03 – Modèle de métadonnées suisse pour les géod
 3
 4
 
-Le texte des normes peut être obtenu auprès de l’Association suisse de normalisation
-(SNV).
-Le texte de la norme peut être obtenu auprès de l’Association suisse de normalisation
-(SNV).
+Le texte des normes peut être obtenu auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
+Le texte des normes peut être obtenu auprès de l’Association suisse de normalisation,
+Bürglistrasse 29, 8400 Winterthour, www.snv.ch.
 
 3
 
 510.620.1
-Art. 7
+Art. 75
 
 Organisation et administration
 
 Exigences minimales applicables aux géoservices
 
 Les géoservices au sens des art. 34 à 36 OGéo respectent au moins la norme
-eCH-0056 Profil d’application de géoservices (état au 15 décembre 2006)5.
+eCH-0056 Profil d’application de géoservices (état au 19 janvier 2011)6.
 Art. 8
 
 Entrée en vigueur
@@ -263,8 +263,11 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juillet 2008.
 
 5
+6
 
 4
 
+Nouvelle teneur selon le ch. I de l’O de swisstopo du 5 mars 2012, en vigueur depuis le
+1er mai 2012 (RO 2012 1811).
 Le texte de la norme peut être obtenu auprès de l’Association eCH, Mainaustrasse 30,
-8034 Zurich.
+8034 Zurich ou consulté à l’adresse Internet www.ech.ch.
