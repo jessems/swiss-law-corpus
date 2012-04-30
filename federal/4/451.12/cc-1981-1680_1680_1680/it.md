@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680"
 title: "Ordinanza del 9 settembre 1981 riguardante l'inventario degli insediamenti svizzeri da proteggere (OISOS)"
 short: "OISOS"
 lang: "it"
-version: "2011-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20110515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20110515-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/1680_1680_1680/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-1680_1680_1680-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ da proteggere1
 451.12
 
 (OISOS)
-del 9 settembre 1981 (Stato 15 maggio 2011)
+del 9 settembre 1981 (Stato 1° maggio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 5 della legge federale del 1° luglio 19662 sulla protezione della natura
@@ -118,7 +118,8 @@ del 24 apr. 1991 (RU 1991 1044), del 19 feb. 1992 (RU 1992 488), del 21 ott. 199
 (RU 1992 1976), del 9 nov. 1994 (RU 1994 2726), del 24 mag. 1995 (RU 1995 2612),
 del 25 giu. 1997 (RU 1997 1628), del 19 apr. 2000 (RU 2000 1383), del 2 nov. 2005
 (RU 2005 5023), del 25 feb. 2009 (RU 2009 1015), del 31 mar. 2010 (RU 2010 1477) e
-del 20 apr. 2011, in vigore dal 15 mag. 2011 (RU 2011 1659).
+del 20 apr. 2011 (RU 2011 1659) e del 4 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 1789).
 
 3
 
@@ -506,7 +507,6 @@ Berchtwil (Risch) als Weiler
 Cham als verstädtertes Dorf
 Frauental, Kloster (Cham) als Spezialfall
 Gubel, Kloster (Menzingen) als Spezialfall
-Hofsiedlungslandschaft Schwand (Menzingen,
 
 10
 
@@ -514,6 +514,7 @@ Inventario federale degli abitati meritevoli di protezione
 
 451.12
 
+Hofsiedlungslandschaft Schwand (Menzingen,
 Neuheim) als Spezialfall
 Lorzenweid, Fabrikanlage (Cham) als Spezialfall
 Meisterswil/Talacher (Hünenberg) als Weiler
@@ -566,13 +567,13 @@ Broc-Vieille Cure (Broc) considéré en tant que cas
 particulier
 Bulle considéré en tant que petite ville
 Châtel-Saint-Denis considéré en tant que petite ville
-Corbières considéré en tant que cas particulier
 11
 
 451.12
 
 Protezione della natura e del paesaggio
 
+Corbières considéré en tant que cas particulier
 Cressier considéré en tant que village
 Estavannens considéré en tant que village
 Fribourg/Freiburg considéré en tant que ville
@@ -615,24 +616,23 @@ Kanton Solothurn:
 12
 
 Aetingen als Dorf
-Balm bei Messen als Dorf
+Balm bei Messen als Weiler
 Balsthal als Kleinstadt/Flecken
+Beinwil, Kulturlandschaft (Beinwil) als Spezialfall
 Büren als Dorf
-Einsiedelei (Rüttenen) als Spezialfall
 Goetheanum (Dornach) als Spezialfall
 Gossliwil als Dorf
 Grenchen als verstädtertes Dorf
-Hessigkofen als Dorf
 
 Inventario federale degli abitati meritevoli di protezione
 
 451.12
 
+Hessigkofen als Dorf
 Hochwald als Dorf
 Höngen (Laupersdorf) als Weiler
 Innere Klus (Balsthal) als Spezialfall
-Kloster Beinwil als Spezialfall
-Kreuzen (Rüttenen) als Spezialfall
+Kyburg-Buchegg als Spezialfall
 Lüsslingen als Dorf
 Mariastein (Metzerlen) als Spezialfall
 Meltingen als Dorf
@@ -644,19 +644,19 @@ Neuendorf als Dorf
 Niederbuchsiten als Dorf
 Niedererlinsbach als Dorf
 Nuglar (Nuglar-St. Pantaleon) als Dorf
-Oberbuchsiten als Dorf
 Oberdorf als Dorf
-Olten als Kleinstadt
+Olten als Stadt
 Rodersdorf als Dorf
-St. Pantaleon (Nuglar-St. Pantaleon) als Dorf
-St. Wolfgang als Spezialfall
-Schloss Waldegg/Feldbrunnen/St. Niklaus
-als Spezialfall
 Schnottwil als Dorf
 Schönenwerd-Niedergösgen als verstädtertes Dorf
 Seewen als Dorf
 Solothurn als Stadt
+St. Pantaleon (Nuglar-St. Pantaleon) als Dorf
+St. Wolfgang als Spezialfall
 Tscheppach als Dorf
+Verenaschlucht, Kulturlandschaft (Rüttenen)
+als Spezialfall
+Waldegg-Feldbrunnen als Spezialfall
 Kanton Basel-Stadt:
 
 Basel als Stadt
@@ -1689,13 +1689,14 @@ Montmirail (Thielle-Wavre) en tant que cas
 particulier
 Môtiers considéré en tant que village
 Neuchâtel considéré en tant que ville
-Préfargier (Marin-Epagnier) en tant que cas
+
 31
 
 451.12
 
 Protezione della natura e del paesaggio
 
+Préfargier (Marin-Epagnier) en tant que cas
 particulier
 Sagne, La en tant que village
 Saint-Blaise en tant que village urbanisé
