@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/68"
 title: "Kernenergieverordnung vom 10. Dezember 2004 (KEV)"
 short: "KEV"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20110101-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/68/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-68-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Kernenergieverordnung
 732.11
 
 (KEV)
-vom 10. Dezember 2004 (Stand am 1. Januar 2011)
+vom 10. Dezember 2004 (Stand am 1. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 101 Absatz 1 des Kernenergiegesetzes vom
@@ -23,7 +23,7 @@ gestützt auf Artikel 101 Absatz 1 des Kernenergiegesetzes vom
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+Art. 12
 
 Geltungsbereich für Kernmaterialien
 
@@ -32,22 +32,39 @@ Geltungsbereich für Kernmaterialien
 a.
 
 die Ausgangsmaterialien:
-1. Natururan, d. h. Uran mit der in der Natur auftretenden Isotopenmischung,
-2. abgereichertes Uran, d. h. Uran, das einen geringeren Anteil an
-Uran 235 hat als Natururan,
+1. Natururan, d.h. Uran mit der in der Natur auftretenden Isotopenmischung,
+2. abgereichertes Uran, d.h. Uran, das einen geringeren Anteil an Uran235 hat als Natururan,
 3. Thorium,
-4. Stoffe, welche die genannten Materialien in irgendeiner Form enthalten;
+4. die Stoffe nach den Ziffern 1–3 in Form von Metall, Legierungen, chemischen Verbindungen oder Konzentraten sowie andere Materialien,
+welche einen oder mehrere der oben genannten Stoffe in einer von der
+Internationalen Atomenergie-Organisation bezeichneten Konzentration
+oder höher enthalten;
 
 b.
 
 die besonderen spaltbaren Materialien:
-1. Plutonium 239,
-2. Uran 233,
-3. Uran 235,
-4. angereichertes Uran, d.h. Uran, in welchem der Anteil an Uran 233,
-Uran 235 oder beiden Isotopen zusammen grösser ist als derjenige von
-Uran 235 in Natururan,
-5. Stoffe, welche die genannten Materialien in irgendeiner Form enthalten.
+1. Plutonium-239,
+2. Uran-233,
+3. Uran-235,
+4. angereichertes Uran, d.h. Uran, in dem der Anteil an Uran-233,
+Uran-235 oder beiden Isotopen zusammen höher als in Natururan ist,
+5. die Stoffe nach den Ziffern 1–4 in Form von Metall, Legierungen, chemischen Verbindungen oder Konzentraten sowie andere Materialien,
+welche einen oder mehrere der oben genannten Stoffe in einer von der
+Internationalen Atomenergie-Organisation bezeichneten Konzentration
+oder höher enthalten.
+
+AS 2005 601
+1
+SR 732.1
+2
+Fassung gemäss Anhang 6 Ziff. II 2 der Safeguardsverordnung vom 21. März 2012, in
+Kraft seit 1. Mai 2012 (AS 2012 1703).
+
+1
+
+732.11
+
+Kernenergie
 
 2 Nicht als Kernmaterialien gelten:
 
@@ -57,23 +74,14 @@ Uran- und Thoriumerze;
 
 b.
 
-Ausgangsmaterialien, die nicht zur Energiegewinnung mittels Kernspaltungsprozessen verwendet werden, namentlich Ausgangsmaterialien für Analysen
+Ausgangsmaterialien sowie Erzeugnisse aus Ausgangsmaterialien, die nicht
+zur Energiegewinnung mittels Kernspaltungsprozessen verwendet werden,
+insbesondere Abschirmungen, Fühler in Messinstrumenten, Keramikverbindungen und Legierungen;
 
-AS 2005 601
-1
-SR 732.1
-
-1
-
-732.11
-
-Energie
-
-und Messungen, Abschirmungen oder die Herstellung industrieller Produkte,
-sowie diese Produkte selber;
 c.
 
-besondere spaltbare Materialien bis zu einer Menge von 15 g.
+besondere spaltbare Materialien bis zu einer Menge von 15 g sowie Erzeugnisse aus besonderen spaltbaren Materialien, die nicht zur Energiegewinnung mittels Kernspaltungsprozessen benutzt werden, insbesondere Fühler
+in Messinstrumenten und sonstige Fertigerzeugnisse, aus denen nur mit einem technisch oder wirtschaftlich unverhältnismässigem Aufwand besondere spaltbare Materialien rückgewinnbar sind.
 
 Art. 2
 
@@ -116,16 +124,18 @@ Sachplan geologische Tiefenlager
 
 Der Bund legt in einem Sachplan die Ziele und Vorgaben für die Lagerung der
 radioaktiven Abfälle in geologischen Tiefenlagern für die Behörden verbindlich fest.
-Art. 62
+
+2
+
+732.11
+
+Verordnung
+
+Art. 63
 
 Aufsichtsbehörden
 
 Aufsichtsbehörden sind:
-
-2
-
-2
-
 a.
 
 in Bezug auf nukleare Sicherheit und Sicherung das Eidgenössische
@@ -134,13 +144,6 @@ Nuklearsicherheitsinspektorat (ENSI);
 b.
 
 das Bundesamt für die übrigen Bereiche beim Vollzug des KEG.
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-Kernenergieverordnung
-
-732.11
 
 2. Kapitel: Grundsätze der nuklearen Sicherheit und der Sicherung
 Art. 7
@@ -183,6 +186,17 @@ Anlage Schutzmassnahmen zu treffen.
 störung, Kühlmittelverlust, Verlust der Wärmesenke, Brand, Überflutung, mechanische Einwirkungen infolge Komponentenversagen, Beschädigung von Hüllrohren
 bei der Handhabung von Brennelementen, Versagen von Betriebssystemen, unerwünschtes Ansprechen oder fehlerhaftes Funktionieren von Sicherheitssystemen und
 Fehler des Personals.
+3
+
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+3
+
+732.11
+
+Kernenergie
+
 3 Als Störfälle mit Ursprung ausserhalb der Anlage gelten insbesondere Störfälle, die
 
 ausgelöst werden können durch Erdbeben, Überflutung, unfallbedingten Absturz
@@ -191,17 +205,7 @@ Druckwelle, Brand, Verlust der externen Stromversorgung und Beeinträchtigung
 oder Unterbruch der externen Kühlwasserzufuhr.
 4 Für die Auslegung einer Kernanlage nach Artikel 7 Buchstabe c sind die Störfälle
 
-nach den Absätzen 2 und 3 nach den Häufigkeiten des Artikels 94 der Strahlenschutzverordnung vom 22. Juni 1994 (StSV)3 einzuteilen. Zusätzlich zum auslösen3
-
-SR 814.501
-
-3
-
-732.11
-
-Energie
-
-den Ereignis ist ein unabhängiger Einzelfehler anzunehmen. Es ist nachzuweisen,
+nach den Absätzen 2 und 3 nach den Häufigkeiten des Artikels 94 der Strahlenschutzverordnung vom 22. Juni 1994 (StSV)4 einzuteilen. Zusätzlich zum auslösenden Ereignis ist ein unabhängiger Einzelfehler anzunehmen. Es ist nachzuweisen,
 dass die Dosen nach Artikel 94 Absätze 2–5 StSV eingehalten werden können.
 5 Mittels probabilistischer Nachweise ist zu zeigen, dass das Kriterium von Arti-
 
@@ -232,14 +236,22 @@ Grundsätze für die Auslegung von Kernkraftwerken
 
 1 Für Kernkraftwerke gelten insbesondere folgende Grundsätze:
 
+a.
+
 4
 
-a.
+4
 
 Sicherheitsfunktionen müssen auch bei Eintreten eines beliebigen vom auslösenden Ereignis unabhängigen Einzelfehlers wirksam bleiben, und zwar
 auch dann, wenn eine Komponente wegen Instandhaltung nicht verfügbar
 ist; als Einzelfehler gilt das zufällige Versagen einer Komponente, das zum
 Verlust ihrer Fähigkeit führt, die vorgesehene Sicherheitsfunktion zu erfüllen; Folgefehler aus diesem zufälligen Versagen werden als Teil des Einzelfehlers betrachtet.
+
+SR 814.501
+
+732.11
+
+Verordnung
 
 b.
 
@@ -255,10 +267,6 @@ und Lüftung.
 d.
 
 Die zur Erfüllung einer Sicherheitsfunktion eingesetzten redundanten Stränge müssen soweit möglich von den anderen räumlich getrennt sein.
-
-Kernenergieverordnung
-
-732.11
 
 e.
 
@@ -293,7 +301,7 @@ Störfällen nach Artikel 7 Buchstabe d denjenigen zur Linderung der Konsequenze
 
 2 Das ENSI wird beauftragt, spezifische Auslegungsgrundsätze für Leichtwasser-
 
-reaktoren in Richtlinien zu regeln.4
+reaktoren in Richtlinien zu regeln.5
 Art. 11
 
 Grundsätze für die Auslegung von geologischen Tiefenlagern
@@ -301,6 +309,9 @@ Grundsätze für die Auslegung von geologischen Tiefenlagern
 1 Der Standort für ein geologisches Tiefenlager muss zur Gewährleistung der Lang-
 
 zeitsicherheit folgende Eigenschaften aufweisen:
+
+5
+
 a.
 
 ausreichende Ausdehnung von geeignetem Wirtgestein;
@@ -309,13 +320,19 @@ b.
 
 günstige hydrogeologische Verhältnisse;
 
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+5
+
+732.11
 c.
+
+Kernenergie
 
 geologische Langzeitsstabilität.
 
 2 Ein geologisches Tiefenlager ist so auszulegen, dass:
-
-4
 
 a.
 
@@ -335,19 +352,10 @@ d.
 
 das Lager innert einiger Jahre verschlossen werden kann.
 
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-5
-
-732.11
-
-Energie
-
 3 Das
 
 ENSI wird beauftragt, spezifische Auslegungsgrundsätze für geologische
-Tiefenlager in Richtlinien zu regeln.5
+Tiefenlager in Richtlinien zu regeln.6
 
 Art. 12
 
@@ -370,7 +378,7 @@ eine genügende Lagerkapazität für den absehbaren Bedarf vorliegt.
 
 3 Das ENSI wird beauftragt, bei Bedarf spezifische Auslegungsgrundsätze für ein-
 
-zelne Arten von Kernanlagen in Richtlinien zu regeln.6
+zelne Arten von Kernanlagen in Richtlinien zu regeln.7
 
 3. Kapitel: Nukleare Güter
 Art. 13
@@ -397,6 +405,20 @@ Bewilligung für die Ausfuhr und Vermittlung von Technologie
 bedarf es einer Bewilligung.
 2 Bewilligungsbehörde ist das Bundesamt.
 
+6
+7
+
+6
+
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+732.11
+
+Verordnung
+
 Art. 15
 
 Gesuch und Gesuchsunterlagen
@@ -408,12 +430,6 @@ der Beförderer und der Transportorganisator zu stellen.
 2 Die Unterlagen müssen alle zur Beurteilung des Gesuchs erforderlichen Angaben
 
 enthalten, insbesondere über:
-
-5
-6
-
-6
-
 a.
 
 die Zusammensetzung und die Eigenschaften des Materials;
@@ -422,13 +438,6 @@ b.
 
 die technischen Einzelheiten der Ausrüstung;
 
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-Kernenergieverordnung
-
 c.
 
 den Ort der Herstellung;
@@ -436,8 +445,6 @@ den Ort der Herstellung;
 d.
 
 den Bestimmungsort und den Abnehmer;
-
-732.11
 
 e.
 
@@ -500,19 +507,18 @@ Vorabklärungen
 1 Auf Antrag des Gesuchstellers führt das Bundesamt Vorabklärungen durch, ob und
 
 unter welchen Voraussetzungen eine Bewilligung nach diesem Kapitel erteilt werden könnte.
+7
+
+732.11
+
+Kernenergie
+
 2 Vorabklärungen geben keinen Rechtsanspruch auf die Bewilligung.
 3 Bereits
 
 überprüfte Bewilligungsvoraussetzungen werden für den Bewilligungsentscheid nur dann anders beurteilt, wenn die tatsächlichen oder rechtlichen Verhältnisse sich seit der Vorabklärung verändert haben oder neue Tatsachen bekannt
 geworden sind.
-
-7
-
-732.11
-
-Energie
-
-Art. 177
+Art. 178
 
 Diplomatische oder konsularische Vertretungen, internationale
 Organisationen, Zolllager, Zollfreilager und Zollausschlussgebiete
@@ -547,7 +553,7 @@ Ausfuhrgesuche von grundsätzlicher, insbesondere politischer Tragweite
 entscheidet das Bundesamt im Einvernehmen mit den zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten, des Eidgenössischen
 Volkswirtschaftsdepartements, des Eidgenössischen Departements für Verteidigung,
 Bevölkerungsschutz und Sport sowie nach Anhörung des Nachrichtendienstes des
-Bundes.8
+Bundes.9
 
 2 Kommt keine Einigung zustande, entscheidet auf Antrag des Departements der
 
@@ -557,20 +563,28 @@ Art. 20
 Aufbewahrung von Unterlagen
 
 Alle für die Bewilligung wesentlichen Unterlagen sind nach Erteilung der Bewilligung während 5 Jahren aufzubewahren und den zuständigen Behörden auf Verlangen auszuhändigen.
+
+8
+9
+
+8
+
+Fassung gemäss Anhang 4 Ziff. 31 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Anhang 4 Ziff. II 21 der V vom 4. Dez. 2009 über den Nachrichtendienst
+des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
+
+732.11
+
+Verordnung
+
 Art. 21
 
 Meldepflicht
 
 1 Der Bewilligungsinhaber hat dem ENSI insbesondere die folgenden Ereignisse und
 
-Befunde aus dem Sicherheitsbereich beim Transport von Kernmaterialien zu melden:9
-
-7
-8
-9
-
-8
-
+Befunde aus dem Sicherheitsbereich beim Transport von Kernmaterialien zu melden:10
 a.
 
 Überschreitung der Dosisleistungs-, Aktivitäts- oder Kontaminationsgrenzwerte;
@@ -579,24 +593,13 @@ b.
 
 technische Mängel an zulassungspflichtigen Transportbehältern;
 
-Fassung gemäss Anhang 4 Ziff. 31 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-Fassung gemäss Anhang 4 Ziff. II 21 der V vom 4. Dez. 2009 über den Nachrichtendienst
-des Bundes, in Kraft seit 1. Jan. 2010 (AS 2009 6937).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-Kernenergieverordnung
-
 c.
-
-732.11
 
 sonstige Ereignisse und Befunde, die die Sicherheit beeinträchtigen oder beeinträchtigen können.
 
 2 Er hat dem ENSI die folgenden Ereignisse und Befunde aus dem Sicherungs-
 
-bereich unverzüglich zu melden:10
+bereich unverzüglich zu melden:11
 a.
 
 Sabotage und Sabotageversuch;
@@ -622,7 +625,7 @@ sonstige Ereignisse und Befunde, die die Sicherung beeinträchtigen oder beeintr
 
 Bericht über Ereignisse und Befunde zum Sicherheitsbereich ist nach Anhang 6 zu
 erstatten. Der Bericht zum Sicherungsbereich ist innert 30 Tagen einzureichen und
-zu klassifizieren.11
+zu klassifizieren.12
 
 4. Kapitel: Kernanlagen
 1. Abschnitt: Rahmenbewilligung
@@ -635,11 +638,31 @@ Kernanlagen mit geringem Gefährdungspotential
 bedürfen keiner Rahmenbewilligung, wenn die Häufigkeit aller
 Störfälle nach Artikel 8 Absätze 2 und 3 mit einer resultierenden Dosis von über
 1 mSv für nichtberuflich strahlenexponierte Personen höchstens 10-6 pro Jahr beträgt; bei Zwischenlagern und geologischen Tiefenlagern darf zudem die Summe der
-Aktivitäten aller einzulagernden Nuklide 1013 LE nach Anhang 3 Spalte 9 StSV12
+Aktivitäten aller einzulagernden Nuklide 1013 LE nach Anhang 3 Spalte 9 StSV13
 nicht übersteigen.
+
+10
+11
+12
+13
+
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+SR 814.501
+
+9
+
+732.11
+
+Kernenergie
+
 2 Das ENSI wird beauftragt, die Methodik und die Randbedingungen für die nach
 
-Absatz 1 erforderliche Störfallanalyse in Richtlinien zu regeln.13
+Absatz 1 erforderliche Störfallanalyse in Richtlinien zu regeln.14
 Art. 23
 
 Gesuchsunterlagen
@@ -648,37 +671,14 @@ Der Gesuchsteller für eine Rahmenbewilligung hat folgende Gesuchsunterlagen
 einzureichen:
 a.
 
-10
-11
-12
-13
-
 den Sicherheits- und den Sicherungsbericht, aus denen hervorgehen:
 1. die Standorteigenschaften;
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-SR 814.501
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+2. der Zweck und die Grundzüge des Projektes;
+3. die voraussichtliche Strahlenexposition in der Umgebung der Anlage;
+4. die wichtigen personellen und organisatorischen Angaben;
+5. bei geologischen Tiefenlagern zudem die Langzeitsicherheit;
 
-9
-
-732.11
-
-Energie
-
-2.
-3.
-4.
-5.
 b.
-
-der Zweck und die Grundzüge des Projektes;
-die voraussichtliche Strahlenexposition in der Umgebung der Anlage;
-die wichtigen personellen und organisatorischen Angaben;
-bei geologischen Tiefenlagern zudem die Langzeitsicherheit;
 
 den Umweltverträglichkeitsbericht;
 
@@ -717,6 +717,10 @@ nach Artikel 22 erfüllt sind.
 
 2 Dazu hat er folgende Unterlagen einzureichen:
 
+14
+
+10
+
 a.
 
 die Unterlagen für die Baubewilligung nach Anhang 4;
@@ -737,6 +741,13 @@ e.
 
 das Notfallschutzkonzept;
 
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+732.11
+
+Verordnung
+
 f.
 
 den Plan für die Stilllegung oder das Projekt für die Beobachtungsphase und
@@ -748,20 +759,8 @@ den Bericht zur Übereinstimmung des Projektes mit der Rahmenbewilligung.
 
 3 Das ENSI wird beauftragt, Art, Inhalt, Darstellung und Anzahl der Gesuchsunter-
 
-lagen in Richtlinien zu regeln.14
-
-14
-
-10
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-Kernenergieverordnung
-
+lagen in Richtlinien zu regeln.15
 Art. 25
-
-732.11
 
 Qualitätsmanagementprogramm
 
@@ -777,14 +776,14 @@ dustriestandards von externen Stellen periodisch überprüfen zu lassen und wenn
 notwendig anzupassen.
 4 Das ENSI wird beauftragt, die detaillierten Anforderungen an das Qualitätsmana-
 
-gementprogramm in Richtlinien zu regeln.15
+gementprogramm in Richtlinien zu regeln.16
 Art. 26
 
 Freigaben
 
 1 Bei den in der Baubewilligung festgelegten freigabepflichtigen Bauten und Anla-
 
-geteilen erteilt das ENSI Freigaben für:16
+geteilen erteilt das ENSI Freigaben für:17
 a.
 
 die Erstellung von Bauteilen einschliesslich einbetonierter Befestigungselemente und Verlegen der Armierung oder Montage von Stahlbauteilen sowie
@@ -804,21 +803,14 @@ ihrer Leittechnik sowie für Sicherungsausrüstungen.
 derlichen Unterlagen nach Anhang 4 einzureichen.
 3 Das ENSI wird beauftragt, Art, Inhalt, Darstellung und Anzahl der Gesuchsunter-
 
-lagen in Richtlinien zu regeln.17
-Art. 27
-
-Baudokumentation
-
-1 Der Bewilligungsinhaber hat die Erstellung der Bauten sowie die Herstellung und
-
-die Montage der technischen Ausrüstungen sowie die durchgeführten Kontrollen
-und Prüfungen jederzeit nachvollziehbar zu dokumentieren.
-2 Er hat die Dokumentation bis zum Abschluss der Stilllegung bzw. bis zum Verschluss oder bis nach Ablauf der Überwachungsfrist sicher aufzubewahren.
-
+lagen in Richtlinien zu regeln.18
 15
 16
 17
+18
 
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
 Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
@@ -829,18 +821,26 @@ Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 11
 
 732.11
+Art. 27
 
-Energie
+Kernenergie
 
+Baudokumentation
+
+1 Der Bewilligungsinhaber hat die Erstellung der Bauten sowie die Herstellung und
+
+die Montage der technischen Ausrüstungen sowie die durchgeführten Kontrollen
+und Prüfungen jederzeit nachvollziehbar zu dokumentieren.
+2 Er hat die Dokumentation bis zum Abschluss der Stilllegung bzw. bis zum Verschluss oder bis nach Ablauf der Überwachungsfrist sicher aufzubewahren.
 3 Änderungen an der Anlage einschliesslich Stilllegung oder Verschluss sind in der
 
 Dokumentation nachzuführen.
 4 Nach Abschluss der Stilllegung hat der Bewilligungsinhaber die Dokumentation
 
-dem ENSI zu übergeben, nach dem Verschluss oder nach Ablauf der Überwachungsfrist dem Departement.18
+dem ENSI zu übergeben, nach dem Verschluss oder nach Ablauf der Überwachungsfrist dem Departement.19
 5 Das ENSI wird beauftragt, die detaillierten Anforderungen an die Dokumentation
 
-und deren Aufbewahrung in Richtlinien zu regeln.19
+und deren Aufbewahrung in Richtlinien zu regeln.20
 
 3. Abschnitt: Betriebsbewilligung
 Art. 28
@@ -869,7 +869,7 @@ Baubewilligung.
 
 2 Das ENSI wird beauftragt, Art, Inhalt, Darstellung und Anzahl der Gesuchsunter-
 
-lagen in Richtlinien zu regeln.20
+lagen in Richtlinien zu regeln.21
 Art. 29
 
 Freigaben
@@ -878,9 +878,9 @@ Freigaben
 
 me eine Freigabepflicht vor:
 
-18
 19
 20
+21
 
 12
 
@@ -891,6 +891,17 @@ die erste Einlagerung des nuklearen Brennstoffs;
 b.
 
 das erste Brennstoffladen;
+
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+732.11
+
+Verordnung
 
 c.
 
@@ -913,23 +924,12 @@ g.
 die Einlagerung von Transport- und Lagerbehältern mit abgebrannten
 Brennelementen oder hochaktiven Abfällen.
 
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-Kernenergieverordnung
-
-732.11
-
 2 Für eine Freigabe hat der Antragsteller die für die Beurteilung des Gesuchs erfor-
 
 derlichen Unterlagen nach Anhang 4 einzureichen.
 3 Das ENSI wird beauftragt, Art, Inhalt, Darstellung und Anzahl der Gesuchsunter-
 
-lagen in Richtlinien zu regeln.21
+lagen in Richtlinien zu regeln.22
 Art. 30
 
 Anforderungen an die Organisation
@@ -992,20 +992,9 @@ Bereich menschliche Faktoren analysiert, Massnahmen vorschlägt und deren Umsetz
 4 Er hat eine Stelle für den technischen Betrieb der Kernanlage zu bezeichnen, die
 
 mit den erforderlichen Kompetenzen und Mitteln ausgestattet ist und für die Entscheide in Bezug auf Sicherheit und Sicherung verantwortlich ist.
-5 Das ENSI wird beauftragt, die detaillierten Anforderungen an die Organisation in
 
-Richtlinien zu regeln.22
-Art. 31
-
-Qualitätsmanagement-System für den Betrieb
-
-Das Qualitätsmanagement-System für den Betrieb muss insbesondere folgende
-Anforderungen erfüllen:
-21
 22
 
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
 Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 
@@ -1013,8 +1002,17 @@ Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 
 732.11
 
-Energie
+Kernenergie
 
+5 Das ENSI wird beauftragt, die detaillierten Anforderungen an die Organisation in
+
+Richtlinien zu regeln.23
+Art. 31
+
+Qualitätsmanagement-System für den Betrieb
+
+Das Qualitätsmanagement-System für den Betrieb muss insbesondere folgende
+Anforderungen erfüllen:
 a.
 
 Für die Abläufe in der Organisation sind eindeutige Zuordnungen der Verantwortlichkeiten und der Kompetenzen zu beschreiben.
@@ -1068,7 +1066,16 @@ Systematische Sicherheits- und Sicherungsbewertungen
 
 den Gebiete zu erstellen:
 
+23
+
 14
+
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+732.11
+
+Verordnung
 
 a.
 
@@ -1097,10 +1104,6 @@ f.
 
 Kriterien nach Artikel 44 Absatz 1.
 
-Kernenergieverordnung
-
-732.11
-
 2 Er hat systematische Sicherungsbewertungen für die folgenden Gebiete zu erstellen:
 
 a.
@@ -1113,7 +1116,7 @@ Sicherungsmassnahmen.
 
 3 Das ENSI wird beauftragt, die detaillierten Anforderungen an die systematischen
 
-Sicherheits- und Sicherungsbewertungen in Richtlinien zu regeln.23
+Sicherheits- und Sicherungsbewertungen in Richtlinien zu regeln.24
 Art. 34
 
 Umfassende Sicherheitsüberprüfung für Kernkraftwerke
@@ -1150,8 +1153,22 @@ Organisation und Personal.
 
 3 Das ENSI wird beauftragt, die detaillierten Anforderungen an die PSÜ in Richt-
 
-linien zu regeln.24
+linien zu regeln.25
+
+24
+25
+
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+15
+
+732.11
 Art. 35
+
+Kernenergie
 
 Alterungsüberwachung
 
@@ -1166,25 +1183,7 @@ auf Alterungseinflüsse zu dokumentieren und das Programm entsprechend dem
 aktuellen Stand der Anlage periodisch nachzuführen.
 4 Das ENSI wird beauftragt, Methoden und Umfang der Alterungsüberwachung in
 
-Richtlinien zu regeln.25
-
-23
-24
-25
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-15
-
-732.11
-
-Energie
-
+Richtlinien zu regeln.26
 Art. 36
 
 Verfolgen des Standes von Wissenschaft und Technik sowie der
@@ -1224,24 +1223,34 @@ Periodische Berichterstattung
 
 1 Der Bewilligungsinhaber hat dem ENSI die Berichte zur Beurteilung des Zustan-
 
-des und des Betriebs der Anlage nach Anhang 5 einzureichen.26
+des und des Betriebs der Anlage nach Anhang 5 einzureichen.27
 2 Das ENSI wird beauftragt, die Anforderungen an Art, Inhalt, Darstellung und
 
-Anzahl der Berichte in Richtlinien zu regeln.27
-Art. 3828
-
-Meldepflichten im Sicherheitsbereich
-
-1 Der Inhaber einer Betriebsbewilligung hat dem ENSI insbesondere folgende Tätig-
-
-keiten vor deren Ausführung zu melden:
-
+Anzahl der Berichte in Richtlinien zu regeln.28
 26
 27
 28
 
 16
 
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+732.11
+
+Verordnung
+
+Art. 3829
+
+Meldepflichten im Sicherheitsbereich
+
+1 Der Inhaber einer Betriebsbewilligung hat dem ENSI insbesondere folgende Tätig-
+
+keiten vor deren Ausführung zu melden:
 a.
 
 geplante Reaktorabschaltungen;
@@ -1269,17 +1278,6 @@ Planung und Durchführung von Notfallübungen;
 g.
 
 Versuche an sicherheitsrelevanten Systemen oder Komponenten.
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-Kernenergieverordnung
-
-732.11
 
 2 Er hat dem ENSI folgende Tätigkeiten zu melden:
 
@@ -1313,13 +1311,17 @@ Anhang 6 einzureichen.
 
 2 und bei der Einstufung der Ereignisse und Befunde nach Absatz 3 in Richtlinien
 zu regeln.
-Art. 3929
+Art. 3930
 
 Meldepflichten im Sicherungsbereich
 
 1 Der Inhaber einer Betriebsbewilligung hat dem ENSI insbesondere folgende Tätig-
 
 keiten vor deren Ausführung zu melden:
+
+29
+30
+
 a.
 
 bauliche und anlagentechnische Änderungen oder Neueinrichtungen, für die
@@ -1332,6 +1334,17 @@ Durchführung von sicherungsrelevanten Übungen mit militärischen, kantonalen o
 c.
 
 ausserordentliche sicherungsrelevante Tätigkeiten.
+
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+17
+
+732.11
+
+Kernenergie
 
 2 Er hat dem ENSI die folgenden Ereignisse und Befunde unverzüglich zu melden:
 
@@ -1368,17 +1381,7 @@ beeinträchtigen können.
 3 Zu jedem Ereignis oder Befund hat er dem ENSI innert 30 Tagen einen Bericht
 
 einzureichen. Der Bericht ist zu klassifizieren.
-29
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-17
-
-732.11
 Art. 40
-
-Energie
 
 Freigabepflichtige Änderungen
 
@@ -1386,6 +1389,9 @@ Freigabepflichtige Änderungen
 
 nicht wesentliche von einer Bewilligung abweichende freigabepflichtige
 Änderungen nach Artikel 65 Absatz 3 KEG gelten in der Regel insbesondere:
+
+18
+
 a.
 
 Änderungen an sicherheits- oder sicherungstechnisch klassierten Bauwerken, Anlageteilen, Systemen und Ausrüstungen sowie an Einrichtungen mit
@@ -1413,6 +1419,10 @@ inhaltliche Änderungen an den folgenden Dokumenten:
 4. Technische Spezifikation;
 5. Vorschriften und Weisungen im Sicherungsbereich.
 
+732.11
+
+Verordnung
+
 2 Für eine Freigabe der Änderungen nach Absatz 1 Buchstaben a und b hat der
 
 Antragsteller die für die Beurteilung des Gesuchs erforderlichen Unterlagen nach
@@ -1426,20 +1436,8 @@ welcher Methode und welchen technischen Kriterien er die Auswirkungen der
 Änderungen auf die Sicherheit der Anlage beurteilt.
 5 Das ENSI wird beauftragt, Art, Inhalt, Darstellung und Anzahl der Gesuchsunter-
 
-lagen in Richtlinien zu regeln.30
-
-30
-
-18
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-Kernenergieverordnung
-
+lagen in Richtlinien zu regeln.31
 Art. 41
-
-732.11
 
 Dokumentation
 
@@ -1454,10 +1452,10 @@ zu dokumentieren.
 3 Er hat die Dokumentation bis zum Abschluss der Stilllegung bzw. bis zum Verschluss oder bis nach Ablauf der Überwachungsfrist sicher aufzubewahren.
 4 Nach Abschluss der Stilllegung hat er die Dokumentation dem ENSI zu übergeben,
 
-nach dem Verschluss oder nach Ablauf der Überwachungsfrist dem Departement.31
+nach dem Verschluss oder nach Ablauf der Überwachungsfrist dem Departement.32
 5 Das ENSI wird beauftragt, die detaillierten Anforderungen an die Dokumentation
 
-und deren Aufbewahrung in Richtlinien zu regeln.32
+und deren Aufbewahrung in Richtlinien zu regeln.33
 Art. 42
 
 Nachführen des Plans oder Projekts für Stilllegung und Verschluss
@@ -1469,7 +1467,24 @@ anlage oder bei einem geologischen Tiefenlager das Projekt für die Beobachtungs
 
 a.
 
+31
+32
+33
+
 wesentliche Änderungen an der Anlage vorgenommen wurden;
+
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+19
+
+732.11
+
+Kernenergie
 
 b.
 
@@ -1490,21 +1505,7 @@ Kraftwerksreglementes erfüllt ist.
 2 Er darf den Betrieb mit einer Reaktorleistung von mehr als 5 Prozent erst wieder
 
 aufnehmen, wenn er die erforderlichen Massnahmen getroffen hat.
-
-31
-32
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-19
-
-732.11
 Art. 44
-
-Energie
 
 Kriterien für die vorläufige Ausserbetriebnahme und Nachrüstung
 von Kernreaktoren
@@ -1558,6 +1559,10 @@ c.
 
 das Vorgehen zur Trennung der radioaktiven von den nicht radioaktiven Abfällen und die Entsorgung der radioaktiven Abfälle;
 
+732.11
+
+Verordnung
+
 d.
 
 die Massnahmen zum radiologischen Schutz der Arbeitnehmenden und zur
@@ -1583,10 +1588,6 @@ Organisationsstruktur mit klarer Zuweisung der Verantwortlichkeiten;
 h.
 
 das Qualitätsmanagementprogramm;
-
-Kernenergieverordnung
-
-732.11
 
 i.
 
@@ -1653,8 +1654,13 @@ die Aufhebung von Sicherungsmassnahmen;
 f.
 
 bei der Stilllegung von Kernkraftwerken zudem die Demontage des Reaktordruckbehälters und der ihn umgebenden Gebäudeteile.
+21
 
-Art. 4833
+732.11
+
+Kernenergie
+
+Art. 4834
 
 Berichterstattung über die Stilllegung
 
@@ -1665,17 +1671,6 @@ Art. 49
 Meldepflichten
 
 Für die Meldepflichten bei der Stilllegung gelten Artikel 38 und 39 sinngemäss.
-
-33
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-21
-
-732.11
-
-Energie
 
 5. Kapitel: Radioaktive Abfälle
 1. Abschnitt: Allgemeines
@@ -1726,12 +1721,18 @@ Entsorgungsprogramm
 1 Die Entsorgungspflichtigen haben im Entsorgungsprogramm Angaben zu machen
 
 über:
+a.
+34
 
 22
 
-a.
-
 Herkunft, Art und Menge der radioaktiven Abfälle;
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+732.11
+
+Verordnung
 
 b.
 
@@ -1756,22 +1757,16 @@ den Finanzplan für die Entsorgungsarbeiten bis zur Ausserbetriebnahme der
 Kernanlagen, mit Angaben über:
 1. die zu tätigenden Arbeiten;
 2. die Höhe der Kosten;
+3. die Art der Finanzierung;
 
-Kernenergieverordnung
-
-3.
 g.
-
-732.11
-
-die Art der Finanzierung;
 
 das Informationskonzept.
 
 2 Die Entsorgungspflichtigen haben das Programm alle fünf Jahre anzupassen.
 3 Zuständig für die Überprüfung und für die Überwachung der Einhaltung des Pro-
 
-gramms sind das ENSI und das Bundesamt.34
+gramms sind das ENSI und das Bundesamt.35
 
 2. Abschnitt: Freimessung und Konditionierung
 Art. 53
@@ -1785,10 +1780,10 @@ dokumentieren.
 2 Materialmengen von mehr als 1000 kg oder mehr als 1 m3 sind dem ENSI mindes-
 
 tens zehn Tage vor dem vorgesehenen Abtransport aus der Kernanlage zu melden.
-Die entsprechenden Nachweise sind der Meldung beizulegen.35
+Die entsprechenden Nachweise sind der Meldung beizulegen.36
 3 Das ENSI wird beauftragt, die detaillierten Anforderungen an die Freimessung und
 
-die Meldepflicht in Richtlinien zu regeln.36
+die Meldepflicht in Richtlinien zu regeln.37
 Art. 54
 
 Konditionierung
@@ -1797,32 +1792,11 @@ Konditionierung
 
 meln von unkonditionierten Abfällen im Hinblick auf periodische Konditionierungskampagnen ist gestattet.
 2 Konditionierte Abfallgebinde müssen transport-, zwischen- und endlagerfähig sein.
-3 Jedes Abfallgebinde ist zu kennzeichnen und mit einer Dokumentation zu verse-
 
-hen, die die Herstellung, Zusammensetzung und Eigenschaften des Abfallgebindes
-umschreibt. Die Dokumentation ist aufzubewahren und der Unternehmung zu übergeben, welche die weiteren Entsorgungsschritte durchführt.
-4 Zur Herstellung eines konditionierten Abfallgebindes ist beim ENSI ein Gesuch
-
-um Typen- oder Einzelgenehmigung einzureichen.37
-5 Dem Gesuch sind alle zur Beurteilung erforderlichen Unterlagen beizulegen, die
-
-insbesondere Angaben enthalten über:
-
-34
 35
 36
 37
 
-a.
-
-das Konditionierungsverfahren;
-
-b.
-
-das Abfallgebinde und seine Komponenten;
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
 Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
@@ -1834,7 +1808,25 @@ Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 
 732.11
 
-Energie
+Kernenergie
+
+3 Jedes Abfallgebinde ist zu kennzeichnen und mit einer Dokumentation zu verse-
+
+hen, die die Herstellung, Zusammensetzung und Eigenschaften des Abfallgebindes
+umschreibt. Die Dokumentation ist aufzubewahren und der Unternehmung zu übergeben, welche die weiteren Entsorgungsschritte durchführt.
+4 Zur Herstellung eines konditionierten Abfallgebindes ist beim ENSI ein Gesuch
+
+um Typen- oder Einzelgenehmigung einzureichen.38
+5 Dem Gesuch sind alle zur Beurteilung erforderlichen Unterlagen beizulegen, die
+
+insbesondere Angaben enthalten über:
+a.
+
+das Konditionierungsverfahren;
+
+b.
+
+das Abfallgebinde und seine Komponenten;
 
 c.
 
@@ -1846,7 +1838,7 @@ die Dokumentation.
 
 6 Das ENSI wird beauftragt, die detaillierten Anforderungen an die Konditionierung
 
-und an die Gesuchsunterlagen in Richtlinien zu regeln.38
+und an die Gesuchsunterlagen in Richtlinien zu regeln.39
 
 3. Abschnitt: Umgang mit radioaktiven Abfällen
 Art. 55
@@ -1873,6 +1865,12 @@ Durchfuhr von radioaktiven Abfällen haben gemeinsam der Versender, der Empfäng
 2 Die Unterlagen müssen alle zur Beurteilung des Gesuchs erforderlichen Angaben
 
 enthalten, insbesondere über:
+
+38
+39
+
+24
+
 a.
 
 die Zusammensetzung und die Eigenschaften der radioaktiven Abfälle;
@@ -1889,6 +1887,15 @@ d.
 
 den Transport, insbesondere den Nachweis über die Einhaltung der Anforderungen an die Beförderung gefährlicher Güter.
 
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+732.11
+
+Verordnung
+
 Art. 57
 
 Vorabklärungen, Gültigkeitsdauer, Aufbewahrung von Unterlagen
@@ -1903,17 +1910,6 @@ Gesuchsunterlagen
 
 Der Gesuchsteller für Bewilligungen für erdwissenschaftliche Untersuchungen hat
 folgende Gesuchsunterlagen einzureichen:
-38
-
-24
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-Kernenergieverordnung
-
-732.11
-
 a.
 
 ein Untersuchungsprogramm;
@@ -1982,6 +1978,12 @@ a.
 seismische und weitere geophysikalische Aufnahmen wie gravimetrische,
 geoelektrische und elektromagnetische Messungen;
 
+25
+
+732.11
+
+Kernenergie
+
 b.
 
 geologische Aufnahmen an der Oberfläche und in bestehenden UntertageBauwerken einschliesslich der Entnahme von Gesteinsproben;
@@ -1998,12 +2000,6 @@ Bodengasmessungen.
 
 zur Ausführung dieser Tätigkeiten erforderliche Bewilligungen nach
 kantonalem oder Bundesrecht bleiben vorbehalten.
-
-25
-
-732.11
-
-Energie
 
 5. Abschnitt: Besondere Bestimmungen für geologische Tiefenlager
 Art. 62
@@ -2060,7 +2056,13 @@ erproben und deren Funktionstüchtigkeit nachzuweisen. Das betrifft insbesondere
 
 a.
 
+26
+
 das Einbringen des Verfüllmaterials;
+
+732.11
+
+Verordnung
 
 b.
 
@@ -2080,13 +2082,6 @@ Pilotlager
 1 Im Pilotlager ist das Verhalten der Abfälle, der Verfüllung und des Wirtgesteins
 
 bis zum Ablauf der Beobachtungsphase zu überwachen. Bei der Überwachung sind
-
-26
-
-Kernenergieverordnung
-
-732.11
-
 im Hinblick auf den Verschluss Daten zur Erhärtung des Sicherheitsnachweises zu
 ermitteln.
 2 Die Ergebnisse der Überwachung müssen auf die Vorgänge im Hauptlager über-
@@ -2133,7 +2128,13 @@ Dauer der Beobachtungsphase vorzuschlagen.
 2 Das Departement ordnet die Überwachung an und legt die Dauer der Beobach-
 
 tungsphase fest. Es kann diese bei Bedarf verlängern.
+
+27
+
+732.11
 Art. 69
+
+Kernenergie
 
 Verschluss
 
@@ -2160,12 +2161,6 @@ d.
 die Gewährleistung der Langzeitsicherheit.
 
 3 Mit dem Verschluss hat er insbesondere zu gewährleisten, dass:
-
-27
-
-732.11
-
-Energie
 
 a.
 
@@ -2211,6 +2206,13 @@ löschen.
 4 Das Departement erteilt Bewilligungen für die Durchführung von Vorhaben, die
 
 den Schutzbereich berühren. Voraussetzung für die Erteilung einer solchen Bewilligung ist, dass die langfristige Sicherheit des geologischen Tiefenlagers nicht beeinträchtigt wird.
+
+28
+
+732.11
+
+Verordnung
+
 Art. 71
 
 Dokumentation
@@ -2220,8 +2222,6 @@ Dokumentation
 len, die für eine langfristige Sicherstellung der Kenntnisse über das geologische
 Tiefenlager geeignet ist.
 2 Die Dokumentation muss enthalten:
-
-28
 
 a.
 
@@ -2240,10 +2240,6 @@ d.
 
 Grundlagen und Ergebnisse der endgültigen Analyse der Langzeitsicherheit.
 
-Kernenergieverordnung
-
-732.11
-
 3 Er hat die Dokumentation nach dem Verschluss des Lagers oder nach Ablauf der
 
 Überwachungsfrist dem Departement zu übergeben.
@@ -2260,7 +2256,7 @@ erdwissenschaftliche Daten abgeben muss, regeln vertraglich den Zugang zu diesen
 Daten und deren Verwendung.
 
 6. Kapitel: Verfahren, Information und Förderung
-Art. 7339
+Art. 7340
 
 Stellungnahmen des ENSI
 
@@ -2271,6 +2267,9 @@ Behandlungsfristen
 
 Für die Behandlung von Gesuchen um Erteilung von Bewilligungen und Genehmigung von Projekten nach den Artikeln 49–63 KEG gelten in der Regel folgende
 Fristen:
+
+40
+
 a.
 
 vom Eingang des vollständigen Gesuchs bis zur Übermittlung an die betroffenen Kantone und Bundesstellen oder bis zur Publikation und öffentlichen
@@ -2279,6 +2278,15 @@ Auflage: ein Monat;
 b.
 
 vom Abschluss des Instruktionsverfahrens bis zum Entscheid: sechs Monate.
+
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+29
+
+732.11
+
+Kernenergie
 
 Art. 75
 
@@ -2295,29 +2303,14 @@ b.
 
 das Gesuch um Typen- oder Einzelgenehmigung nach Artikel 54 Absatz 4.
 
-2 Das ENSI unterbreitet den Antrag oder das Gesuch gegebenenfalls den Fachstellendes Bundes zur Stellungnahme. Es setzt dafür eine angemessene Frist.40
+2 Das ENSI unterbreitet den Antrag oder das Gesuch gegebenenfalls den Fachstellendes Bundes zur Stellungnahme. Es setzt dafür eine angemessene Frist.41
 3 Voraussetzung für eine Freigabe ist, dass die Voraussetzungen der einer Freigabe
 zu Grunde liegenden Bewilligung oder Verfügung nach wie vor eingehalten werden
-
-39
-40
-
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-29
-
-732.11
-
-Energie
-
 und die in der Bewilligung oder Verfügung enthaltenen Auflagen berücksichtigt
 sind.
-4 …41
+4 …42
 
-Art. 7642
+Art. 7643
 
 Pflicht zur Information über besondere Ereignisse und Befunde
 in Bezug auf die nukleare Sicherheit
@@ -2347,7 +2340,27 @@ Förderung der Forschung, Lehre und Ausbildung
 der angewandten Forschung, Lehre und Ausbildung von Fachleuten in den Bereichen der Sicherheit und der Sicherung der Kernanlagen sowie der nuklearen Entsorgung.
 2 Die Unterstützung erfolgt in Form von Finanzhilfen oder der Mitwirkung von
 
-Mitarbeitenden des Bundesamtes oder des ENSI.43
+Mitarbeitenden des Bundesamtes oder des ENSI.44
+
+41
+42
+43
+44
+
+30
+
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Aufgehoben durch Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, mit Wirkung seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
+Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
+
+732.11
+
+Verordnung
 
 7. Kapitel: Straf- und Schlussbestimmungen
 Art. 78
@@ -2362,44 +2375,27 @@ Art. 79
 Das Departement kann die Anhänge 2 und 6 nach Massgabe von Beschlüssen der
 von der Schweiz unterstützten Exportkontrollregimes und von Empfehlungen der
 Internationalen Atomenergie-Organisation ändern.
-41
-42
-43
-
-30
-
-Aufgehoben durch Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, mit Wirkung seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-Fassung gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
-Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
-
-Kernenergieverordnung
-
 Art. 80
-
-732.11
 
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 11. Juli 197944 über das Rahmenbewilligungsverfahren für
+Verordnung vom 11. Juli 197945 über das Rahmenbewilligungsverfahren für
 Atomanlagen mit Standortbewilligung;
 
 2.
 
-Verordnung vom 27. November 198945 über vorbereitende Handlungen;
+Verordnung vom 27. November 198946 über vorbereitende Handlungen;
 
 3.
 
-Atomverordnung vom 18. Januar 198446;
+Atomverordnung vom 18. Januar 198447;
 
 4.
 
-Verordnung vom 14. März 198347 betreffend die Aufsicht über Kernanlagen.
+Verordnung vom 14. März 198348 betreffend die Aufsicht über Kernanlagen.
 
 Art. 81
 
@@ -2418,10 +2414,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Februar 2005 in Kraft.
 
-44
 45
 46
 47
+48
 
 [AS 1979 972]
 [AS 1989 2476]
@@ -2433,7 +2429,7 @@ Diese Verordnung tritt am 1. Februar 2005 in Kraft.
 
 732.11
 
-Energie
+Kernenergie
 
 Anhang 1
 (Art. 4)
@@ -2441,7 +2437,7 @@ Anhang 1
 Begriffe
 In dieser Verordnung bedeuten:
 
-48
+49
 
 32
 
@@ -2458,7 +2454,7 @@ der die Sicherheit beeinträchtigen kann;
 c.
 
 Freimessung: messtechnischer Nachweis, dass Materialien nicht mehr in den
-Geltungsbereich der StSV48 fallen.
+Geltungsbereich der StSV49 fallen.
 
 d.
 
@@ -2506,9 +2502,9 @@ SR 814.501
 
 732.11
 
-Kernenergieverordnung
+Verordnung
 
-Anhang 249
+Anhang 250
 (Art. 9 Abs. 2)
 
 Grundsätze für die Sicherung von Kernanlagen,
@@ -2530,7 +2526,7 @@ Durchfahrschutzareal
 
 Die verschiedenen Sicherungsschranken haben folgende Funktionen:
 
-49
+50
 
 –
 
@@ -2553,7 +2549,7 @@ Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 
 732.11
 
-Energie
+Kernenergie
 
 Bei den Zwischenlagern und bei den geologischen Tiefenlagern entscheidet das
 ENSI, ob auf einzelne Sicherungsschranken verzichtet werden kann.
@@ -2640,7 +2636,7 @@ als 15 g
 
 732.11
 
-Kernenergieverordnung
+Verordnung
 
 Material
 
@@ -2703,7 +2699,7 @@ Verantwortung für den Transport.
 
 732.11
 
-Energie
+Kernenergie
 
 Kategorie III
 Verwendung und Lagerung innerhalb eines Bereichs, dessen Zugang überwacht
@@ -2715,10 +2711,11 @@ Verantwortung für den Transport.
 
 36
 
-Kernenergieverordnung
-
 732.11
-Anhang 350
+
+Verordnung
+
+Anhang 351
 (Art. 28 und 41)
 
 Betriebsdokumentation
@@ -2773,7 +2770,7 @@ Der Sicherungsbericht der Kernanlagen legt den aktuellen Stand der
 Sicherungsmassnahmen gemäss den Vorgaben des ENSI dar.
 Der Sicherungsbericht ist zu klassifizieren.
 
-50
+51
 
 Bereinigt gemäss Anhang Ziff. 12 der V vom 12. Nov. 2008 über das Eidgenössische
 Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
@@ -2782,7 +2779,7 @@ Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 
 732.11
 
-Energie
+Kernenergie
 
 Technische
 Spezifikation
@@ -2856,7 +2853,7 @@ externen Stellen festgehalten.
 
 732.11
 
-Kernenergieverordnung
+Verordnung
 
 Anhang 4
 (Art. 24, 26, 28, 29, 40)
@@ -2926,7 +2923,7 @@ MB
 
 732.11
 
-Energie
+Kernenergie
 
 1. Unterlagen nach Art des Gesuchs und nach Fachgebieten
 Fach- G
@@ -3057,7 +3054,7 @@ P4
 
 732.11
 
-Kernenergieverordnung
+Verordnung
 
 2. Unterlagen nach Fachgebieten
 Gesamtanlage
@@ -3161,7 +3158,7 @@ R Reaktortechnik
 
 732.11
 
-Energie
+Kernenergie
 
 B Bautechnik
 B1
@@ -3273,7 +3270,7 @@ S Systemtechnik
 
 732.11
 
-Kernenergieverordnung
+Verordnung
 
 M Maschinentechnik
 M1
@@ -3373,7 +3370,7 @@ Instandhaltungsprogramme
 
 732.11
 
-Energie
+Kernenergie
 
 U Strahlenschutz, Abfallbewirtschaftung, Notfallschutz
 U1
@@ -3476,7 +3473,7 @@ Integration Sicherungsbericht
 
 732.11
 
-Kernenergieverordnung
+Verordnung
 
 P Betriebsorganisation Personal
 P1
@@ -3567,7 +3564,7 @@ können.
 
 732.11
 
-Energie
+Kernenergie
 
 3.2 Erdbebenklassen (EK)
 Mechanische und elektrische Ausrüstungen werden aufgrund ihrer Sicherheitsfunktion in 2 Erdbebenklassen (EK) eingestuft:
@@ -3605,9 +3602,9 @@ Erdbeben nicht klassierte Ausrüstungen eingebaut sind.
 
 732.11
 
-Kernenergieverordnung
+Verordnung
 
-Anhang 551
+Anhang 552
 (Art. 37)
 
 Periodische Berichterstattung
@@ -3654,7 +3651,7 @@ mit Abluft und Abwasser, die Umgebungsüberwachung, die radioaktiven Abfälle, K
 Instandhaltungsarbeiten.
 Einzureichen bis spätestens zum Ende des Folgemonats zum Berichtsquartal.
 
-51
+52
 
 Periodizität
 
@@ -3665,7 +3662,7 @@ Nuklearsicherheitsinspektorat, in Kraft seit 1. Jan. 2009 (AS 2008 5747).
 
 732.11
 
-Energie
+Kernenergie
 
 Bericht
 
@@ -3741,7 +3738,7 @@ Kalenderjahr
 
 732.11
 
-Kernenergieverordnung
+Verordnung
 
 Bericht
 
@@ -3811,9 +3808,9 @@ folgenden Jahres.
 
 732.11
 
-Energie
+Kernenergie
 
-Anhang 652
+Anhang 653
 (Art. 21 und 38)
 
 Berichterstattung über Ereignisse und Befunde
@@ -3865,7 +3862,7 @@ eingestuft.
 
 1. …
 
-52
+53
 
 50
 
@@ -3874,7 +3871,7 @@ Nuklearsicherheitsinspektorat (AS 2008 5747) und Art. 20 Ziff. 3 der Notfallschu
 
 732.11
 
-Kernenergieverordnung
+Verordnung
 
 2. Internationale Bewertungsskala nach IAEA-INES
 Stufe
@@ -3957,7 +3954,7 @@ erwarten war.
 
 732.11
 
-Energie
+Kernenergie
 
 Stufe
 
@@ -4063,7 +4060,7 @@ Monatsbericht2
 innerhalb von 24 Stunden zwischen 08:00 bis 17:00 Uhr
 sofern kein Monatsbericht erforderlich ist, im Quartals- oder im Jahresbericht
 
-Kernenergieverordnung
+Verordnung
 
 732.11
 Anhang 7
@@ -4071,9 +4068,9 @@ Anhang 7
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…53
+…54
 
-53
+54
 
 Die Änderungen können unter AS 2005 601 konsultiert werden.
 
@@ -4083,4 +4080,4 @@ Die Änderungen können unter AS 2005 601 konsultiert werden.
 
 54
 
-Energie
+Kernenergie
