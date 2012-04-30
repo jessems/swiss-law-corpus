@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Verordnung vom 2. Oktober 2000 über Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban"
 lang: "de"
-version: "2012-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120319/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120319-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 über Massnahmen gegenüber Personen und
 Organisationen mit Verbindungen zu Usama bin Laden,
 der Gruppierung «Al-Qaïda» oder den Taliban1
-vom 2. Oktober 2000 (Stand am 19. März 2012)
+vom 2. Oktober 2000 (Stand am 1. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -35,31 +35,30 @@ oder Ausbildung im Zusammenhang mit militärischen Tätigkeiten an die in Anhang
 
 13. Dezember 19968 sowie das Kriegsmaterialgesetz vom 13. Dezember 19969 und
 deren Ausführungsverordnungen anwendbar sind.
-Art. 1a10
 
 AS 2000 1646
 1
-Fassung gemäss Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
+Fassung gemäss Ziff. I der V vom 1. Mai 2002, in Kraft seit 2. Mai 2002 (AS 2002 1646).
 2
 SR 946.231
 3
 Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3955).
 4
-Fassung gemäss Ziff. I der V vom 11. April 2001 (AS 2001 1353).
+Fassung gemäss Ziff. I der V vom 11. April 2001, in Kraft seit 12. April 2001
+(AS 2001 1353).
 5
-Fassung gemäss Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
+Fassung gemäss Ziff. I der V vom 1. Mai 2002, in Kraft seit 2. Mai 2002 (AS 2002 1646).
 6
-Aufgehoben durch Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
+Aufgehoben durch Ziff. I der V vom 1. Mai 2002, mit Wirkung seit 2. Mai 2002
+(AS 2002 1646).
 7
-Fassung gemäss Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
+Fassung gemäss Ziff. I der V vom 1. Mai 2002, in Kraft seit 2. Mai 2002 (AS 2002 1646).
+(AS 2002 1646).
 8
 SR 946.202
 9
 SR 514.51
-10
-Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353). Aufgehoben durch
-Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
 
 1
 
@@ -67,6 +66,7 @@ Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
 
 Aussenhandel
 
+Art. 1a10
 Art. 211
 Art. 2a–2b12
 Art. 313
@@ -105,38 +105,40 @@ fallen, müssen diese dem SECO unverzüglich melden.14
 3 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.15
+10
+11
+12
+13
+14
+15
+
+2
+
+Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353). Aufgehoben durch
+Ziff. I der V vom 1. Mai 2002, mit Wirkung seit 2. Mai 2002 (AS 2002 1646).
+Aufgehoben durch Ziff. I der V vom 1. Mai 2002, mit Wirkung seit 2. Mai 2002
+(AS 2002 1646).
+Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353). Aufgehoben durch
+Ziff. I der V vom 1. Mai 2002, mit Wirkung seit 2. Mai 2002 (AS 2002 1646).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2579).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2579).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2579).
+
+Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
+Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
+
 Art. 4a16
+
+946.203
 
 Ein- und Durchreise
 
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
 Anhang 2 aufgeführten natürlichen Personen verboten.17
-
-11
-12
-13
-14
-15
-16
-17
-
-2
-
-Aufgehoben durch Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
-Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353). Aufgehoben durch
-Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
-Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
-Eingefügt durch Ziff. I der V vom 11. April 2001 (AS 2001 1353).
-Fassung gemäss Ziff. I der V vom 1. Mai 2002 (AS 2002 1646).
-
-Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
-Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban
-
-946.203
-
 2 Das Bundesamt für Migration18 kann in Übereinstimmung mit den Beschlüssen
 des Sicherheitsrates der Vereinten Nationen oder zur Wahrung schweizerischer
 Interessen Ausnahmen gewähren.
@@ -169,7 +171,29 @@ Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
 Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
 c.
 
+16
+17
+18
+19
+20
+
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten;
+
+Eingefügt durch Ziff. I der V vom 11. April 2001, in Kraft seit 12. April 2001
+(AS 2001 1353).
+Fassung gemäss Ziff. I der V vom 1. Mai 2002, in Kraft seit 2. Mai 2002 (AS 2002 1646).
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3
+der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
+Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2579).
+Fassung gemäss Ziff. I der V vom 30. Nov. 2001, in Kraft seit 1. Dez. 2001
+(AS 2002 155).
+
+3
+
+946.203
+
+Aussenhandel
 
 d.21 wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
 ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
@@ -177,26 +201,7 @@ Buchstabe b;
 e.22 Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
 zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
 Verkaufs, des Vermietens oder des Verpfändens solcher Ressourcen.
-
-18
-19
-20
-21
-22
-
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3
-der Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
-Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
-Fassung gemäss Ziff. I der V vom 30. Nov. 2001 (AS 2002 155).
-Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
-Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2579).
-
-3
-
-946.203
 Art. 5a23
-
-Aussenhandel
 
 Kontrolle
 
@@ -225,6 +230,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 3. Oktober 2000 in Kraft.
 
+21
+22
 23
 24
 25
@@ -232,11 +239,16 @@ Diese Verordnung tritt am 3. Oktober 2000 in Kraft.
 
 4
 
+Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2579).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2579).
 Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3955).
 Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3955).
-Aufgehoben durch Ziff. I der V vom 30. Okt. 2002 (AS 2002 3955).
+Aufgehoben durch Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003
+(AS 2002 3955).
 Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3955).
 
@@ -249,7 +261,8 @@ Anhang 127
 
 27
 
-Aufgehoben durch Ziff. III Abs. 1 der V vom 1. Mai 2002 (AS 2002 1646).
+Aufgehoben durch Ziff. III Abs. 1 der V vom 1. Mai 2002, mit Wirkung seit 2. Mai 2002
+(AS 2002 1646).
 
 5
 
@@ -288,12 +301,12 @@ www.un.org/sc/committees/1988/list.shtml
 
 6
 
-Fassung gemäss Ziff. I der V des EVD vom 6. März 2012, in Kraft seit 19. März 2012
-(AS 2012 1031). Der aktualisierte Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige Text von Anhang 2 in der letzten aktualisierten Fassung sowie
-nachfolgende Änderungen sind beim Staatssekretariat für Wirtschaft (SECO), Ressort
-Sanktionen, Holzikofenweg 36, 3003 Bern, erhältlich. Anhang 2 und seine Änderungen
-sind auch unter folgender Internetadresse abrufbar: www.seco.admin.ch > Themen >
-Aussenwirtschaft > Sanktionen / Embargos > Sanktionsmassnahmen > Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban.
+Fassung gemäss Ziff. I der V des EVD vom 6. März 2012 (AS 2012 1031). Siehe auch
+die Änd. vom 27. April 2012, in Kraft seit 1. Mai 2012 (AS 2012 2415). Der aktualisierte
+Anhang 2 wird alle sechs Monate in der AS veröffentlicht. Der vollständige Text von Anhang 2 in der letzten aktualisierten Fassung sowie nachfolgende Änderungen sind beim
+Staatssekretariat für Wirtschaft (SECO), Ressort Sanktionen, Holzikofenweg 36, 3003
+Bern, erhältlich. Anhang 2 und seine Änderungen sind auch unter folgender Internetadresse abrufbar: www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen / Embargos > Sanktionsmassnahmen > Massnahmen gegenüber Personen und Organisationen
+mit Verbindungen zu Usama bin Laden, der Gruppierung «Al-Qaïda» oder den Taliban.
 Verbindlich ist die gedruckte Fassung.
 
 Massnahmen gegenüber Personen und Organisationen mit Verbindungen zu
@@ -5428,7 +5441,8 @@ Anhang 329
 29
 
 Eingefügt durch Ziff. II Abs. 2 der V vom 11. April 2001 (AS 2001 1353). Aufgehoben
-durch Ziff. III Abs. 1 der V vom 1. Mai 2002 (AS 2002 1646).
+durch Ziff. III Abs. 1 der V vom 1. Mai 2002, mit Wirkung seit 2. Mai 2002
+(AS 2002 1646).
 
 115
 
