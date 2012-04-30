@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/46960/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/46961/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -153,14 +153,22 @@ Légalisation de signature
 
 2.
 
-Démarches auprès d'autorités d'autres
-cantons
+Démarches auprès d'autorités d'autres cantons
 
 100
 
 à
 
 300
+
+3.21) Acte lié à l'utilisation du guichet virtuel sécurisé
+(sous réserve d'un accord contractuel contraire)
+
+20
+
+à
+
+500
 
 CHAPITRE III : Unités administratives
 Service de
@@ -263,23 +271,23 @@ base contractuelle
 
 1 000
 
+3.
+4.
+
+3
+
+176.21
+7.
+
+Vérification annuelle des travaux des
+géomètres conservateurs
+
 20
 
 à
 
 2 000
 
-3.
-4.
-
-7.
-
-Vérification annuelle des travaux des
-géomètres conservateurs
-
-3
-
-176.21
 8.
 
 Décision en matière de droit foncier rural
@@ -425,8 +433,6 @@ professionnels de véhicules automobiles :
 
 8.2.
 
-9.
-
 Dispense de l'obligation de tenir le livret
 de travail - rapport journalier - (art. 16
 OTR1 et 19 OTR2)
@@ -439,6 +445,18 @@ de travail extraordinaire, par heure
 
 selon l'article 5
 
+4
+
+176.21
+9.
+
+10.
+
+11.
+
+12.
+13.
+
 Crédit à la consommation
 9.1.
 
@@ -447,29 +465,6 @@ Autorisation
 9.2.
 
 Renouvellement de l'autorisation
-
-1 000
-
-à
-
-1 500
-
-250
-
-à
-
-500
-
-4
-
-176.21
-
-10.
-
-11.
-
-12.
-13.
 
 9.3.
 
@@ -524,6 +519,16 @@ dansantes les jours de grande fête
 
 950
 
+à
+
+1 500
+
+250
+
+à
+
+500
+
 Commerce professionnel des valeurs à
 lots
 
@@ -557,7 +562,7 @@ Autorisation d'exploiter un salon de jeu
 
 16.
 
-17.
+1 000
 
 10 % de la valeur
 des prix proposés
@@ -620,6 +625,11 @@ Les émoluments et frais perçus en
 matière de main-d'œuvre étrangère sont
 à la charge exclusive de l'employeur
 
+5
+
+176.21
+17.
+
 Taxes et émoluments prélevés en vertu de la loi
 sur les auberges
 17.1.
@@ -636,10 +646,6 @@ traiteur
 à
 
 1 000
-5
-
-176.21
-17.1.2.
 
 Restaurants publicitaires et de
 dégustation
@@ -647,6 +653,8 @@ dégustation
 30
 
 à
+
+1 000
 
 17.1.3.
 
@@ -749,6 +757,9 @@ Autres établissements
 
 Autorisation annuelle d'organiser des
 spectacles à titre professionnel
+
+17.1.2.
+
 a. Taxe de base
 b. Supplément par spectacle, selon
 la capacité d'accueil des lieux
@@ -756,8 +767,17 @@ la capacité d'accueil des lieux
 - par tranche de 200 personnes
 supplémentaires
 c. Taxe maximale
+17.3.
 
-1 000
+Taxe annuelle de licence
+
+17.3.1.
+
+Vente de boissons alcooliques
+distillées
+- par tranche de 50 m2 de surface
+commerciale*
+- taxe maximale
 
 700
 
@@ -771,20 +791,12 @@ c. Taxe maximale
 50
 2 000
 
-17.3.
-
-Taxe annuelle de licence
-
-17.3.1.
-
-Vente de boissons alcooliques
-distillées
-- par tranche de 50 m2 de surface
-commerciale*
-- taxe maximale
-
 200
 4 000
+6
+
+176.21
+17.3.2.
 
 Vente de boissons alcooliques non
 distillées
@@ -795,14 +807,8 @@ commerciale*
 100
 2 000
 
-17.3.2.
-
 * La surface commerciale comprend les surfaces accessibles au public et
 affectées au commerce de détail
-
-6
-
-176.21
 
 18.
 
@@ -851,6 +857,8 @@ du travail
 Service des
 communes
 
+Frais administratifs liés à la
+surveillance
 Contrôles du marché du travail
 Frais d'inspection
 Contrôle en cas de non-respect des
@@ -871,17 +879,6 @@ Art. 11 Le Service des communes perçoit les émoluments suivants :
 
 4.
 
-5.
-
-Service des
-contributions
-et Recette et
-Administration
-de district
-
-Frais administratifs liés à la
-surveillance
-
 Révision de comptes communaux opérée sur
 demande des autorités communales,
 dans les cas présentant une importance ou une
@@ -896,8 +893,13 @@ tenant compte des critères de la loi sur les
 émoluments, ainsi que du montant de la fortune
 nette totale de la commune, y compris les fonds
 spéciaux et forestiers.
+Examen préalable et approbation des
+règlements, si la procédure cause un travail
+considérable
 
 300
+
+à
 
 4 700
 
@@ -914,15 +916,22 @@ max. 10 000
 
 2 000
 
-Examen préalable et approbation des
-règlements, si la procédure cause un travail
-considérable
+max. 3 000
+
+7
+
+176.21
+5.
+
+Service des
+contributions
+et Recette et
+Administration
+de district
+
 Approbation des crédits de construction et des
 emprunts
 
-à
-
-max. 3 000
 80
 
 à
@@ -932,10 +941,6 @@ max. 3 000
 Art. 12
 Le Service des contributions, respectivement la Recette et
 Administration de district, perçoit les émoluments suivants :
-
-7
-
-176.21
 1.
 
 2.
@@ -1078,7 +1083,6 @@ Dans cette fourchette, l'émolument est fixé en
 tenant compte des critères de la loi sur les
 émoluments, ainsi que de la durée du permis
 octroyé.
-Pour les enfants et les jeunes en formation
 
 15
 
@@ -1086,6 +1090,10 @@ Pour les enfants et les jeunes en formation
 
 750
 
+8
+
+176.21
+Pour les enfants et les jeunes en formation
 15.
 
 max. 50
@@ -1094,18 +1102,14 @@ Loteries
 15.1. Petites loteries et tombolas dont le
 montant d'émission n'excède pas 6 000
 francs
+15.2. Loteries et tombolas au montant
+d'émission supérieur à 6 000 francs
 
 100
 
 à
 
 500
-
-8
-
-176.21
-15.2. Loteries et tombolas au montant
-d'émission supérieur à 6 000 francs
 
 1,5 % du surplus
 de ce montant,
@@ -1188,11 +1192,6 @@ Art. 13 Le Service de l’économie rurale perçoit les émoluments suivants :
 
 2.
 
-3.
-
-4.
-5.
-
 Autorisation de procéder à une modification de
 droit ou à une modification effective de l’ancien
 état des propriétés
@@ -1214,9 +1213,17 @@ cantonale et fédérale demeure réservée)
 
 850
 
-Appréciation, par les experts cantonaux, des
-animaux en dehors des concours généraux, par
-tête
+9
+
+176.21
+3.
+
+4.
+5.
+6.
+
+Service de
+l'enseignement
 
 25
 
@@ -1233,27 +1240,22 @@ espèces animales
 
 50
 
-Décisions rendues en application de la
-législation sur les améliorations structurelles
-
 100
 
 à
 
 2 000
-9
-
-176.21
-6.
-
-Service de
-l'enseignement
 
 50
 
 à
 
 1 200
+
+Décisions rendues en application de la
+législation sur les améliorations structurelles
+Décisions rendues en application de la
+législation sur le bail à ferme agricole
 
 Art. 14 Le Service de l'enseignement perçoit les émoluments suivants :
 1.
@@ -1318,8 +1320,9 @@ suivent un enseignement en milieu privé
 Office de
 l'environnement
 
-Décisions rendues en application de la
-législation sur le bail à ferme agricole
+Appréciation, par les experts cantonaux, des
+animaux en dehors des concours généraux, par
+tête
 
 Art. 15 L'Office de l’environnement perçoit les émoluments suivants :
 1.
@@ -1384,6 +1387,21 @@ ou une difficulté particulières
 
 3 000
 
+max. 5 000
+10
+
+176.21
+
+2.
+
+3.
+4.
+5.
+
+6.
+
+7.
+
 1.5.
 
 Installation de chauffage ou climatisation
@@ -1415,6 +1433,8 @@ de rayonnement non ionisant
 
 1 000
 
+1.8.
+
 Citerne
 
 100
@@ -1423,22 +1443,7 @@ Citerne
 
 1 500
 
-1.8.
-
-max. 5 000
-
-10
-
-176.21
 1.9.
-
-2.
-
-3.
-4.
-5.
-
-6.
 
 Petite station d'épuration, émolument de
 base (auquel s'ajoute l'émolument prévu
@@ -1543,29 +1548,7 @@ actes au sens du présent article, par heure
 a) personnel
 b) matériel
 c) véhicule, par kilomètre
-
-7.
-
 Attestation
-
-8.
-
-Lutte contre les dégâts dus aux hydrocarbures
-8.1.
-8.1.1.
-
-8.1.2.
-
-Utilisation de véhicules
-Taxe de base (dans la mesure où les
-véhicules doivent participer à une
-intervention)
-Tarif horaire
-camions équipés en matériel pour
-lutter contre les dégâts dus aux
-hydrocarbures, sans chauffeur
-remorques munies du même genre
-d'équipement
 
 max. 5 000
 
@@ -1582,13 +1565,16 @@ selon l’article 5
 
 500
 
-150
-
-165
-115
 11
 
 176.21
+8.
+
+Lutte contre les dégâts dus aux hydrocarbures
+8.1.
+8.1.1.
+
+8.1.2.
 
 8.1.3.
 8.2.
@@ -1596,6 +1582,30 @@ selon l’article 5
 8.3.
 9.
 
+Utilisation de véhicules
+Taxe de base (dans la mesure où les
+véhicules doivent participer à une
+intervention)
+Tarif horaire
+camions équipés en matériel pour
+lutter contre les dégâts dus aux
+hydrocarbures, sans chauffeur
+remorques munies du même genre
+d'équipement
+citernes à aspiration et citernes à
+pression
+véhicules pour le contrôle des
+citernes
+(lorsque les circonstances le
+justifient, ces taux peuvent être
+remplacés par un montant forfaitaire)
+Indemnité supplémentaire pour les
+véhicules à moteur, par kilomètre
+
+150
+
+165
+115
 90
 45
 
@@ -1674,6 +1684,16 @@ d'une modification de la situation
 
 500
 
+9.4.
+9.5.
+9.6.
+
+12
+
+176.21
+9.7.
+10.
+
 Extinction d’une concession
 
 200
@@ -1709,33 +1729,16 @@ relatif au pétrole et au gaz naturel
 
 40 000
 
-9.4.
-9.5.
-9.6.
-9.7.
-10.
-
-citernes à aspiration et citernes à
-pression
-véhicules pour le contrôle des
-citernes
-(lorsque les circonstances le
-justifient, ces taux peuvent être
-remplacés par un montant forfaitaire)
-Indemnité supplémentaire pour les
-véhicules à moteur, par kilomètre
-
-Mines
-
-12
-
-176.21
 10.4. Concession relative au pétrole et au gaz
 naturel
 
 8 000
 
 à
+
+120 000
+
+Mines
 
 10.5. Titulaire de permis de prospection et
 d’exploration relatif au pétrole et au gaz
@@ -1744,8 +1747,6 @@ naturel, redevance annuelle par km2
 concession ou d'un permis de prospection
 ou d'exploration
 11.
-
-120 000
 
 40
 max. ¼ du montant
@@ -1830,6 +1831,39 @@ de forêt et des tiers (art. 25, al. 4, LFOR)
 
 500
 
+14.
+
+15.
+16.
+
+17.
+18.
+
+Circulation des véhicules à moteur en forêt (art.
+20 et suivants LFOR)
+16.1. Approbation des plans de signalisation
+routière (art. 9 du décret sur les forêts;
+DFOR)
+16.2. Autorisation spéciale pour une durée
+limitée (art. 10 DFOR)
+
+13
+
+176.21
+19.
+
+20.
+21.
+
+22.
+23.
+
+24.
+
+25.
+
+Service juridique
+
 Décision ordonnant des soins minimaux ou
 d'autres mesures préventives et curatives, en
 cas d'exécution par substitution (art. 29, al. 1, et
@@ -1868,39 +1902,6 @@ LFOR)
 à
 
 1 000
-
-14.
-
-15.
-16.
-
-17.
-18.
-19.
-
-20.
-21.
-
-22.
-
-Circulation des véhicules à moteur en forêt (art.
-20 et suivants LFOR)
-16.1. Approbation des plans de signalisation
-routière (art. 9 du décret sur les forêts;
-DFOR)
-16.2. Autorisation spéciale pour une durée
-limitée (art. 10 DFOR)
-
-13
-
-176.21
-23.
-
-24.
-
-25.
-
-Service juridique
 
 Autorisation, prolongation ou attestation pour la
 formation minimale à la sécurité au travail (art. 26
@@ -1982,6 +1983,7 @@ conformément à l’article 882 du Code civil
 suisse, par heure
 
 3.
+4.
 
 30
 
@@ -2004,7 +2006,9 @@ par des personnes domiciliées à l’étranger
 à
 
 1 500
+14
 
+176.21
 5.
 
 Décision en matière de droit foncier rural
@@ -2028,11 +2032,26 @@ Décision d'approbation en matière de bail
 7.
 
 Surveillance des fondations
-
-4.
-
 7.1.
 7.2.19)
+
+7.3.
+7.4.
+7.5.
+
+7.6.
+
+7.7.
+7.8.
+7.9.
+
+7.10.19)
+7.11.19)
+7.12.
+
+8.
+
+9.
 
 Acceptation ou transfert de la
 surveillance, ouverture du dossier
@@ -2050,122 +2069,77 @@ montant de la fortune de la fondation.
 
 1 500
 
-14
-
-176.21
-
-7.3.
-7.4.
-7.5.
-
-7.6.
-
-7.7.
-7.8.
-7.9.
-
-7.10.
-
-1
-
-9)
-
-7.11.
-9)
-
-7.12.
-
-8.
-
-9.
-10.
-
-1
-
 …20)
 Approbation d'une modification des
 statuts
-Examen ou approbation d'un règlement,
-d'une modification de règlement, de
-contrat et de convention
+100
+à
+500
+Examen ou approbation d'un
+règlement, d'une modification de
+règlement, de contrat et de convention
+100
+à
+500
 Décisions relatives à des mesures
 propres à éliminer des insuffisances
-constatées, notamment nomination d'un
-commissaire
-…20)
+constatées, notamment nomination
+d'un commissaire
+400
+à
+1 500
+20)
+…
 Décision en matière de dispense
 d'organe de révision
+30
 Frais de rappel et de sommation
 concernant notamment les comptes
 annuels, les rapports de l'organe de
 contrôle, les rapports d'activité ou
 d'autres documents, décision avec
 commination d'amende
+50
+à
+200
 Décisions ordonnant la mise en
 liquidation et la radiation
-Autres décisions
-
-100
-
-à
-
-500
-
-100
-
-à
-
-500
-
-400
-
-à
-
-1 500
-
-30
-
-50
-
-à
-
-200
 300
-
+Autres décisions
 50
 à
 300
 En dérogation aux articles 18 de la loi sur les émoluments et
-222 du Code de procédure administrative, la renonciation ou la
-remise de l'émolument ne peut intervenir pour une fondation
-que si elle reçoit dans l'année concernée des subventions de la
-Confédération, du canton ou d'une commune.
+222 du Code de procédure administrative, la renonciation ou
+la remise de l'émolument ne peut intervenir pour une fondation
+que si elle reçoit dans l'année concernée des subventions de
+la Confédération, du canton ou d'une commune.
 
 Décision en matière d'exécution des peines et
 des mesures, sous réserve de cas particuliers
 (notamment décisions similaires d'allégement
 d'une même peine, cas de rigueur)
-
-max. 1 500
-
 Renouvellement ou modification d'une signature
 de notaire
+
+max. 1 500
+150
+15
+
+176.21
+10.
+11.
+12.
+Police cantonale
+
 Autorisation de faire les opérations de prêt et de
 crédit sur l'engagement du bétail
 
-150
 300
 
 à
 
 1 500
-
-15
-
-176.21
-11.
-12.
-Police cantonale
 
 Décision sur des demandes de modération
 d'honoraires de notaires (taxation officielle)
@@ -4509,11 +4483,20 @@ RSJU 752.461
 RSJU 188.11
 18)
 RSJU 170.41
+2)
+
+38
+
+176.21
+
 19)
+
 Nouvelle teneur selon le ch. I du décret du 22 juin 2011, en vigueur depuis le 1er janvier
 2012
 20)
 Abrogé par le ch. I du décret du 22 juin 2011, en vigueur depuis le 1er janvier 2012
-2)
+21)
+Introduit par l'art. 25 de la loi du 26 octobre 2011 concernant le guichet virtuel sécurisé, en
+vigueur depuis le 1er mai 2012 (RSJU 170.42)
 
-38
+39
