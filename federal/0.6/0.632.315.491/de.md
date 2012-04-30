@@ -4,8 +4,8 @@ sr: "0.632.315.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/433"
 title: "Abkommen vom 19. Juni 1997 zwischen den EFTA-Staaten und dem Königreich Marokko (mit Verständigungsprotokoll, Prot. und Anhängen)"
 lang: "de"
-version: "2010-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/433/20101008/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-433-20101008-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/433/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-433-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 10. März 19982
 Ratifikationsurkunde von der Schweiz hinterlegt am 14. Mai 1998
 In Kraft getreten für die Schweiz am 1. Dezember 1999
 
-(Stand am 8. Oktober 2010)
+(Stand am 1. Mai 2012)
 
 Präambel
 Die Republik Island,
@@ -1021,9 +1021,9 @@ for a movement certificate EUR-MED
 Annex IV A – Text of the invoice declaration
 
 Diese Dokumente werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS
-noch der SR veröffentlicht. Sie sind in englischer und französischer Originalsprache
-verfügbar und können eingesehen werden auf der Internetseite der EFTA unter folgender
-Adresse: http://www.efta.int/legal-texts/free-trade-relations/morocco/
+noch der SR veröffentlicht (siehe AS 2012 2613 2615). Sie sind in englischer und französischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite
+der EFTA unter folgender Adresse:
+www.efta.int/free-trade/free-trade-agreements/morocco/
 
 23
 
@@ -1042,6 +1042,8 @@ to imports of certain products subject to the scheme for building up compulsory
 reserves
 Referred to in Article 36 – Territorial application
 
+No 2-10
+No 1-10
 No 7-04
 No 6-04
 No 5-04
@@ -1058,6 +1060,8 @@ No 2-00
 No 1-00
 
 Joint Committee Decisions
+Amendments to Protocol B
+Amendments to Protocol B
 Amendments to Protocol B
 Deletion of Annex IV
 Amendments of Tables A, B, C and E to Annex III

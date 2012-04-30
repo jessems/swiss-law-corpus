@@ -4,8 +4,8 @@ sr: "0.632.315.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/433"
 title: "Accordo del 19 giugno 1997 tra gli Stati dell'AELS e il Regno del Marocco (con prot. d'intesa, prot. e allegati)"
 lang: "it"
-version: "2010-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/433/20101008/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-433-20101008-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/433/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-433-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 10 marzo 19982
 Ratificato con strumenti depositati dalla Svizzera il 14 maggio 1998
 Entrato in vigore per la Svizzera il 1° dicembre 1999
 
-(Stato 8 ottobre 2010)
+(Stato 1° maggio 2012)
 
 Preambolo
 La Repubblica d’Islanda,
@@ -997,7 +997,6 @@ Annex V
 Annex VI
 Annex VII
 Annex VIII
-
 Protocol A
 
 Protocol B
@@ -1040,14 +1039,18 @@ Annex III B – Specimens of movement certificate EUR-MED and application
 for a movement certificate EUR-MED
 Annex IV A – Text of the invoice declaration
 
-Questi doc. (con l’eccezione del protocollo d’intesa) non sono pubblicati né nella RU né
-nella RS. Sono disponibili solo in inglese e francese e possono essere consultati sul sito
-Internet dell’AELS, all’indirizzo seguente:
-http://www.efta.int/legal-texts/free-trade-relations/morocco/
+Questo doc. (con l’eccezione del protocollo d’intesa) non è pubblicato né nella RU né
+nella RS (vedi anche RU 2012 2613 2615).
+Può essere ottenuto in inglese presso l’Ufficio federale delle costruzioni e della logistica,
+Vendita di pubblicazioni, 3003 Berna. È inoltre disponibile in Internet sul sito del
+Segretariato dell’AELS, all’indirizzo seguente:
+www.efta.int/free-trade/free-trade-agreements/morocco/jcdsenglish.aspxwww.efta.int/free-trade/free-trade-agreements/morocco/jcds-english.aspx/
 
 21
 
 0.632.315.491
+
+Protocol B
 
 Ordinamento tariffale AELS
 
@@ -1062,6 +1065,8 @@ to imports of certain products subject to the scheme for building up compulsory
 reserves
 Referred to in Article 36 – Territorial application
 
+No 2-10
+No 1-10
 No 7-04
 No 6-04
 No 5-04
@@ -1078,6 +1083,8 @@ No 2-00
 No 1-00
 
 Joint Committee Decisions
+Amendments to Protocol B
+Amendments to Protocol B
 Amendments to Protocol B
 Deletion of Annex IV
 Amendments of Tables A, B, C and E to Annex III
@@ -1115,6 +1122,10 @@ Svizzera
 
 *
 
+22
+
+Riserva qui appresso.
+
 Entrata in vigore
 
 1998
@@ -1135,11 +1146,20 @@ Entrata in vigore
 1999
 1999
 
-Riserva qui appresso.
+Acc. tra gli Stati dell’AELS e il Marocco
+
+0.632.315.491
 
 Riserva
 Norvegia
 Conformemente al Protocollo E dell’Accordo di libero scambio tra gli Stati
 dell’AELS e il Regno del Marocco, il Regno di Norvegia esclude l’applicazione del
 presente accordo al territorio di Svalbard ad eccezione del commercio di merci.
-22
+
+23
+
+0.632.315.491
+
+24
+
+Ordinamento tariffale AELS
