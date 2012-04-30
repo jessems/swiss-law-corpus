@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "212.472"
 title: "Verordnung über die Führung des Grundbuches"
 lang: "de"
-version: "2009-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/212.472/versions/3429/show_as_json"
+version: "2012-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/212.472/versions/3951/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16337"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Führung des Grundbuches
 
-Vom 26.09.1995 (Stand 01.05.2009)
+Vom 26.09.1995 (Stand 01.05.2012)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -25,25 +25,25 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Diese Verordnung ergänzt die Verordnung des Bundesrates betreffend das Grundbuch vom 22. Februar 1910 (GBV)[^3].
+<sup>1</sup> Diese Verordnung ergänzt die Grundbuchverordnung des Bundesrates vom 23. September 2011 (GBV)[^3].\*
 
 <sup>2</sup> Beide Verordnungen gelten für die Führung des eidgenössischen und des kantonalen Grundbuches (§ 398 des Gesetzes vom 10. Dezember 1911 betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 10. Dezember 1907[^4] (aEG ZGB)), soweit für das kantonale Grundbuch nicht etwas anderes bestimmt wird.
 
 # 2. Aufnahme der Grundstücke und Anlage des Hauptbuches
 
-###### § 2 Bestand an Gebäuden, Schätzungen (Art. 4 Abs. 4 GBV)
+###### § 2 Bestand an Gebäuden, Schätzungen (Art. 20 Abs. 3 GBV)\*
 
-<sup>1</sup> Die Solothurnische Gebäudeversicherung meldet dem Grundbuchverwalter Veränderungen im Bestand von Gebäuden zur Eintragung in die Grundstücksbeschreibung.
+<sup>1</sup> Veränderungen im Bestand von Gebäuden, der Katasterwert und die Schätzung der Solothurnischen Gebäudeversicherung werden auf dem Weg der elektronischen Übermittlung periodisch bezogen.\*
 
-<sup>2</sup> Der Katasterwert und die Schätzung der Solothurnischen Gebäudeversicherung werden nicht in die Grundstücksbeschreibung aufgenommen; sie werden auf dem Weg der elektronischen Übermittlung periodisch bezogen.
+<sup>2</sup> …\*
 
-###### § 3 Grundstücke in mehreren Gemeinden (Art. 6 GBV)
+###### § 3 Grundstücke in mehreren Gemeinden\*
 
-<sup>1</sup> Liegt eine Liegenschaft in mehreren Gemeinden, so ist das Grundbuchblatt in derjenigen Gemeinde zu führen, in der der grössere Teil der Liegenschaft liegt; in den andern Gemeinden ist ein Hauptbuchblatt (Nebenaufnahme) zu führen, in dem auf die Eintragungen der Hauptaufnahme verwiesen wird.
+<sup>1</sup> Liegt eine Liegenschaft in mehreren Gemeinden, so ist das Grundbuchblatt in derjenigen Gemeinde zu führen, in der der grössere Teil der Liegenschaft liegt. In der Grundstücksbeschreibung ist auf diesen Umstand hinzuweisen.\*
 
-###### § 4 Wasserrechte
+###### § 4 Wasserrechte (Art. 22 Abs. 1 und 71 GBV)\*
 
-<sup>1</sup> Die ehehaften und die auf wenigstens 30 Jahre verliehenen Wasserrechte an öffentlichen Gewässern können als selbständige und dauernde Rechte in das Grundbuch aufgenommen werden (Art. 934 Ziff. 2 ZGB, Art. 59 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^5]).
+<sup>1</sup> Die ehehaften und die auf wenigstens 30 Jahre verliehenen Wasserrechte an öffentlichen Gewässern können als selbständige und dauernde Rechte in das Grundbuch aufgenommen werden (Art. 59 des Bundesgesetzes über die Nutzbarmachung der Wasserkräfte vom 22. Dezember 1916[^5]).\*
 
 <sup>2</sup> Sofern solche Rechte dem jeweiligen Eigentümer eines Grundstückes zustehen, können sie auf dem Hauptbuchblatt des berechtigten Grundstücks angemerkt werden.
 
@@ -51,9 +51,9 @@ beschliesst:
 
 # 3. Anmeldung, Einschreibung in das Tagebuch
 
-###### § 5 Gesetzliche Pfandrechte
+###### § 5 Gesetzliche Pfandrechte (Art. 76 Abs. 1 GBV)\*
 
-<sup>1</sup> Der Ausweis für die Eintragung eines gesetzlichen Grundpfandrechts nach § 284 EG ZGB wird durch die Urkunden geleistet, die zur Begründung der Forderungen, für die das Grundpfandrecht eingetragen werden soll, nötig sind.
+<sup>1</sup> Der Ausweis für die Eintragung eines gesetzlichen Grundpfandrechts nach § 283 ff. EG ZGB wird durch die Urkunden geleistet, die zur Begründung der Forderungen, für die das Grundpfandrecht eingetragen werden soll, nötig sind.\*
 
 ###### § 6 Grundstücke in mehreren Grundbuchkreisen
 
@@ -61,13 +61,13 @@ beschliesst:
 
 <sup>2</sup> Die erforderlichen Anzeigen an Beteiligte sowie die Meldungen nach § 15 sind von den jeweiligen Grundbuchverwaltern zu erlassen, in deren Kreis die Grundstücke liegen.
 
-###### § 7 Einschreibung in das Tagebuch (Art. 14 GBV)
+###### § 7 Einschreibung in das Tagebuch (Art. 81 GBV)\*
 
 <sup>1</sup> Jede Einschreibung in das Tagebuch muss mit einem Hinweis auf die Belege versehen werden.
 
 # 4. Die Eintragungen
 
-###### § 8 Ordnung der Belege (Art. 29 Abs. 2 GBV)
+###### § 8 Ordnung der Belege (Art. 37 GBV)\*
 
 <sup>1</sup> Die vom Amtschreiber errichteten Urkunden werden nach den Bestimmungen der Amtschreibereiverordnung[^6] abgelegt und aufbewahrt.
 
@@ -81,21 +81,19 @@ beschliesst:
 
 <sup>2</sup> Änderungen im Bestand der Erbengemeinschaft werden in der Abteilung Eigentum unter Erwerbsgrund, mit einem Hinweis auf den Beleg, vermerkt.
 
-###### § 10 Vollzug der Eintragung (Art. 25 GBV)
+###### § 10\* …
 
-<sup>1</sup> Jede Eintragung im Hauptbuch soll im Tagebuch als vollzogen vermerkt werden.
+###### § 11 Kontrolle des Grundbuchverwalters (Art. 91 Abs. 3 GBV)\*
 
-###### § 11 Kontrollzeichen des Grundbuchverwalters
+<sup>1</sup> Jede Eintragung im Grundbuch ist durch den Grundbuchverwalter oder eine für die Grundbuchkontrolle ermächtigte Person (§ 297 Abs. 4 EG ZGB) im System zu validieren.\*
 
-<sup>1</sup> Jede Eintragung im Grundbuch wird mit einem Kontrollzeichen des Grundbuchverwalters versehen.
-
-###### § 12 Stichwort für Dienstbarkeiten und Grundlasten (Art. 35 GBV)
+###### § 12 Stichwort für Dienstbarkeiten und Grundlasten (Art. 98 Abs. 3 und 100 Abs. 3 GBV)\*
 
 <sup>1</sup> Die Aufsichtsbehörde erstellt ein Stichwortverzeichnis.
 
 <sup>2</sup> Der Grundbuchverwalter legt das Stichwort zur Bezeichnung von Dienstbarkeiten und Grundlasten im Einzelfall fest.
 
-###### § 13 Pfandrecht in mehreren Grundbuchkreisen (Art. 42 Abs. 4 GBV)
+###### § 13 Pfandrecht in mehreren Grundbuchkreisen (Art. 110 Abs. 4 GBV)\*
 
 <sup>1</sup> Soll ein Grundpfandrecht auf mehreren in verschiedenen Grundbuchkreisen des Kantons gelegene Grundstücke errichtet werden, so hat der Grundbuchverwalter, der die erste Anmeldung entgegengenommen hat, von Amtes wegen die Eintragung des Pfandrechtes in den anderen Grundbuchkreisen zu veranlassen.
 
@@ -111,15 +109,15 @@ beschliesst:
 - b) Handänderungen sowie Änderungen der Grundbuchnummer von Gebäudegrundstücken der Solothurnischen Gebäudeversicherung;
 - c) Handänderungen sowie Änderungen der Grundbuchnummer von Grundstücken mit der Anmerkung Altertümerschutz der zuständigen kantonalen Stelle;
 - d) Handänderungen sowie Änderungen der Grundbuchnummer von Grundstücken mit der Anmerkung eines öffentlichen Vermessungszeichens dem Kantonsgeometer;
-- e) rechtsgeschäftliche Übertragungen von Wasserrechten an öffentlichen Gewässern dem Amt für Wasserwirtschaft zuhanden des Wasserrechtskatasters;
-- f)\* Handänderungen, an denen eine solothurnische Gemeinde als Partei beteiligt ist, mit Angabe der Gegenleistung, dem Amt für Gemeinden und soziale Sicherheit.
+- e)\* rechtsgeschäftliche Übertragungen von Wasserrechten an öffentlichen Gewässern dem Amt für Umwelt zuhanden des Wasserrechtskatasters;
+- f)\* Handänderungen, an denen eine solothurnische Gemeinde als Partei beteiligt ist, mit Angabe der Gegenleistung, dem Amt für Gemeinden;
 - g)\* Handänderungen an die Einwohnergemeinde, in deren Gebiet das Grundstück liegt.
 
 <sup>2</sup> Weitere Meldungen sind in den von der Spezialgesetzgebung vorgesehenen Fällen zu erlassen.
 
 ###### § 15<sup>bis</sup>\* Ausstellung von Bestätigungen bei Stockwerkeigentum
 
-<sup>1</sup> Der Amtschreiberei-Inspektor ist zuständig zur Ausstellung der in Artikel 33b Absatz 2 der eidgenössischen Grundbuchverordnung[^8] vorgesehenen amtlichen Bestätigung bei Stockwerkeigentum.
+<sup>1</sup> Der Amtschreiberei-Inspektor ist zuständig zur Ausstellung der in Artikel 68 Absatz 2 der eidgenössischen Grundbuchverordnung[^8] vorgesehenen amtlichen Bestätigung bei Stockwerkeigentum.\*
 
 # 5. Teilung, Vereinigung und Umschreibung
 
@@ -131,72 +129,58 @@ beschliesst:
 
 ###### § 17\* Organe
 
-<sup>1</sup> Die Aufsicht über die Geschäftsführung der Grundbuchämter richtet sich nach § 22 des Gesetzes über die Organisation des Regierungsrates und der Verwaltung vom 7. Februar 1999 und nach dem vom Obergericht erlassenen Pflichtenheft des Amtschreiberei-Inspektors oder der Amtschreiberei-Inspektorin[^9].
+<sup>1</sup> Die Aufsicht über die Geschäftsführung der Grundbuchämter richtet sich nach § 22 des Gesetzes über die Organisation des Regierungsrates und der Verwaltung vom 7. Februar 1999 und nach dem vom Obergericht erlassenen Pflichtenheft des Amtschreiberei-Inspektors oder der Amtschreiberei-Inspektorin.\*
 
-# 7. Auszüge, Form des Hauptbuches, Hilfsregister
+# 7. Aufbewahrung und Sicherung, Daten\*
 
-###### § 18 Form des Hauptbuches
+###### § 18\* …
 
-<sup>1</sup> Das Hauptbuch wird auf losen Blättern geführt (Art. 107 Abs. 2 GBV).
+###### § 19 Aufbewahrung und Sicherung (Art. 36 und 37 GBV)\*
 
-<sup>2</sup> Es darf nur das vom Obergericht vorgeschriebene und vom Bund genehmigte Formular verwendet werden.
-
-###### § 19 Aufbewahrung und Sicherung
-
-<sup>1</sup> Die Hauptbuchblätter sind gemeindeweise in Schränken oder Behältern aufzubewahren, die feuerhemmend sind und vor Wasserschaden schützen.
+<sup>1</sup> Die Grundbücher und die Grundbuchbelege sind dauernd sicher aufzubewahren.\*
 
 <sup>2</sup> …\*
 
-###### § 20 Hilfsregister 1. Arten
+<sup>3</sup> Die Grundbücher und die Grundbuchbelege können im Staatsarchiv aufbewahrt werden.\*
 
-<sup>1</sup> Zum eidgenössischen und zum kantonalen Grundbuch werden ein Eigentümerregister und ein Gläubigerregister geführt.
+###### § 20\* …
 
-<sup>2</sup> Das Eigentümerregister wird für jeden Grundbuchkreis nach Weisung der Aufsichtsbehörde auf Karten oder computerunterstützt geführt.
+###### § 21 2. Daten (Art. 90 GBV)\*
 
-<sup>3</sup> Das Gläubigerregister wird auf dem Hauptbuchblatt in der Abteilung Grundpfandrechte geführt (Art. 66 Abs. 2 GBV).
+<sup>1</sup> Im Grundbuch werden folgende Personendaten aufgenommen:\*
 
-###### § 21 2. Daten (Art. 108 Abs. 4 GBV)
+- a)\* von natürlichen Personen: der Name, die Vornamen, das Geburtsdatum, das Geschlecht, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder nicht, der Heimatort oder die Staatszugehörigkeit, der Wohnort und die Adresse sowie bei verheirateten Frauen der angestammte Name oder der Name, den sie vor der Heirat trugen;
+- b)\* von juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder der Name, der Sitz mit Adresse und die Rechtsform, sowie die UID.
 
-<sup>1</sup> In den Hilfsregistern werden folgende Personendaten aufgenommen:
+###### § 22\* …
 
-- a)\* von natürlichen Personen: der Name, mindestens ein ausgeschriebener Vorname, das Geschlecht, das Geburtsdatum, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder nicht, der Heimatort oder die Staatszugehörigkeit, der Wohnort und die Adresse sowie bei verheirateten Frauen der angestammte Name oder der Name, den sie vor der Heirat trugen;
-- b) von juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder der Name, der Sitz mit Adresse und die Rechtsform, sowie die Firmennummer, wenn eine solche vom Handelsregister geführt wird.
-
-###### § 22 Unterhalt und Sicherung der Daten der Hilfsregister (Art. 108 Abs. 5 GBV)
-
-<sup>1</sup> Der Regierungsrat regelt Unterhalt und Sicherung der Daten der Hilfsregister.
-
-###### § 23 Zugriff des Nachführungsgeometers (Art. 109 Abs. 3 GBV)
-
-<sup>1</sup> Der Regierungsrat regelt die Art des Zugriffs des Nachführungsgeometers auf Daten des Eigentümerregisters.
+###### § 23\* …
 
 # 8. Besondere Bestimmungen zur Führung des Grundbuchs mit elektronischer Datenverarbeitung
 
 ###### § 24 Grundsatz, Datenschutz und Datensicherheit
 
-<sup>1</sup> Der Regierungsrat kann für den ganzen Kanton oder Teile davon die Führung des Grundbuches mit elektronischer Datenverarbeitung anordnen (EDV-Grundbuch, Art. 111 GBV).
+<sup>1</sup> Das Grundbuch wird mittels elektronischer Datenverarbeitung geführt.\*
 
-<sup>2</sup> Der Schutz und die Sicherung der Daten des EDV-Grundbuches richten sich nach dem vom Regierungsrat genehmigten Konzept (Art. 111i Abs. 2 GBV).
+<sup>2</sup> Der Schutz und die Sicherung der Daten des EDV-Grundbuches richten sich nach dem vom Regierungsrat genehmigten Konzept (Art. 35 GBV).\*
 
 <sup>3</sup> Die Rechtsgrundausweise für Grundbucheinträge sind laufend vollständig elektronisch zu erfassen.\*
 
-###### § 25 Verhältnis zu den vorangehenden Abschnitten
-
-<sup>1</sup> Soweit dieser Abschnitt keine besonderen Bestimmungen über die Führung des Grundbuchs mit elektronischer Datenverarbeitung enthält, gelten die übrigen Bestimmungen dieser Verordnung.
+###### § 25\* …
 
 ###### § 26\* …
 
-###### § 27 Zugriff im Abrufverfahren, Datenbezug, Meldewesen
+###### § 27 Zugriff im Abrufverfahren, Datenbezug, Meldewesen (Art. 28, 29 und 30 GBV)\*
 
-<sup>1</sup> Der Amtschreiberei-Inspektor bewilligt den Zugriff auf die Daten des informatisierten Grundbuchs im elektronischen Abrufverfahren. Er schliesst mit den Zugriffberechtigten eine Vereinbarung nach Art. 111m Abs. 4 der eidg. Verordnung betreffend das Grundbuch vom 22. Februar 1910 (GBV)[^10] ab.\*
+<sup>1</sup> Das Finanzdepartement bewilligt den Zugriff auf die Daten des informatisierten Grundbuchs im elektronischen Abrufverfahren. Das Finanzdepartement schliesst mit den Zugriffberechtigten eine Vereinbarung nach Art. 29 der Grundbuchverordnung des Bundesrates vom 23. September 2011 (GBV)[^9] ab.\*
 
-<sup>2</sup> Das Grundbuchamt darf die Daten der Grundstücksbeschreibung sowie die Adressen der Personen, denen Rechte an Grundstücken zustehen, auf dem Weg der elektronischen Übermittlung beziehen (Art. 4 Abs. 4, 108 Abs. 4 GBV).
+<sup>2</sup> Das Grundbuchamt darf die Daten der Grundstücksbeschreibung sowie die Adressen der Personen, denen Rechte an Grundstücken zustehen, auf dem Weg der elektronischen Übermittlung beziehen (Art. 20 Abs. 3 GBV).\*
 
 <sup>3</sup> Meldungen des Grundbuchverwalters nach § 15 dürfen elektronisch übermittelt werden.
 
-###### § 28 Meldung von Änderungen (Art. 111p GBV)
+###### § 28 Meldung von Änderungen (Art. 15 GBV)\*
 
-<sup>1</sup> Der Grundbuchinspektor meldet dem Eidgenössischen Amt für Grundbuch- und Bodenrecht wesentliche Änderungen des Systems zur Führung des EDV-Grundbuchs.
+<sup>1</sup> Das Finanzdepartement meldet dem Eidgenössischen Amt für Grundbuch- und Bodenrecht wesentliche Änderungen des Systems zur Führung des EDV-Grundbuchs.\*
 
 # 9. Schlussbestimmungen
 
@@ -208,8 +192,8 @@ beschliesst:
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) die §§ 20<sup>bis</sup> - 20<sup>sexies</sup>, 40 - 147, 148 - 152 sowie 155 der Verordnung über die Anlage des eidgenössischen Grundbuches vom 3. Dezember 1940[^11];
-- b) die Weisung des Regierungsrates an die Grundbuchämter über die grundbuchliche Behandlung der Gebäudeschätzung vom 25. Mai 1954[^12].
+- a) die §§ 20<sup>bis</sup> - 20<sup>sexies</sup>, 40 - 147, 148 - 152 sowie 155 der Verordnung über die Anlage des eidgenössischen Grundbuches vom 3. Dezember 1940[^10];
+- b) die Weisung des Regierungsrates an die Grundbuchämter über die grundbuchliche Behandlung der Gebäudeschätzung vom 25. Mai 1954[^11].
 
 ###### § 31 Inkrafttreten
 
@@ -217,7 +201,7 @@ beschliesst:
 
 <sup>2</sup> Sie tritt am 1. Januar 1996 in Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrates.
 
-<sup>3</sup> Ab Inkrafttreten dieser Verordnung wird das Grundbuch auf Papier nach der Verordnung des Bundesrates betreffend das Grundbuch in der Fassung vom 23. November 1994[^13] geführt.
+<sup>3</sup> Ab Inkrafttreten dieser Verordnung wird das Grundbuch auf Papier nach der Verordnung des Bundesrates betreffend das Grundbuch in der Fassung vom 23. November 1994[^12] geführt.
 
 Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 3. Januar 1996.
 
@@ -242,6 +226,47 @@ GS 93, 655
 | 23.10.2006 | 01.01.2007 | § 26 | aufgehoben | - |
 | 24.02.2009 | 01.05.2009 | § 19 Abs. 2 | aufgehoben | - |
 | 24.02.2009 | 01.05.2009 | § 24 Abs. 3 | eingefügt | - |
+| 23.01.2012 | 01.05.2012 | § 1 Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 2 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 2 Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 2 Abs. 2 | aufgehoben | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 3 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 3 Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 4 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 4 Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 5 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 5 Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 7 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 8 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 10 | aufgehoben | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 11 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 11 Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 12 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 13 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 15 Abs. 1, e) | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 15 Abs. 1, f) | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 15<sup>bis</sup> Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 17 Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | Titel 7. | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 18 | aufgehoben | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 19 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 19 Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 19 Abs. 3 | eingefügt | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 20 | aufgehoben | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 21 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 21 Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 21 Abs. 1, a) | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 21 Abs. 1, b) | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 22 | aufgehoben | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 23 | aufgehoben | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 24 Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 24 Abs. 2 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 25 | aufgehoben | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 27 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 27 Abs. 1 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 27 Abs. 2 | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 28 | Sachüberschrift geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 28 Abs. 1 | geändert | GS 2012, 3 |
 | 06.11.2066 | 01.01.2007 | § 27 Abs. 1 | geändert | - |
 
 # \* Änderungstabelle - Nach Artikel
@@ -249,26 +274,66 @@ GS 93, 655
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 26.09.1995 | 01.01.1996 | Erstfassung | GS 93, 655 |
+| § 1 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 2 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 2 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 2 Abs. 2 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
+| § 3 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 3 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 4 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 4 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 5 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 5 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 7 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 8 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 10 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
+| § 11 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 11 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 12 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 13 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 15 Abs. 1, e) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 15 Abs. 1, f) | 18.05.1999 | 01.09.1999 | eingefügt | - |
+| § 15 Abs. 1, f) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 15 Abs. 1, g) | 01.06.2004 | 01.10.2004 | eingefügt | - |
 | § 15<sup>bis</sup> | 09.11.1999 | 01.02.2000 | eingefügt | - |
+| § 15<sup>bis</sup> Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 17 | 09.11.1999 | 01.02.2000 | totalrevidiert | - |
+| § 17 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| Titel 7. | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 18 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
+| § 19 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 19 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 19 Abs. 2 | 24.02.2009 | 01.05.2009 | aufgehoben | - |
+| § 19 Abs. 3 | 23.01.2012 | 01.05.2012 | eingefügt | GS 2012, 3 |
+| § 20 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
+| § 21 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 21 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 21 Abs. 1, a) | 23.10.2006 | 01.01.2007 | geändert | - |
+| § 21 Abs. 1, a) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 21 Abs. 1, b) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 22 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
+| § 23 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
+| § 24 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 24 Abs. 2 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 24 Abs. 3 | 24.02.2009 | 01.05.2009 | eingefügt | - |
+| § 25 | 23.01.2012 | 01.05.2012 | aufgehoben | GS 2012, 3 |
 | § 26 | 23.10.2006 | 01.01.2007 | aufgehoben | - |
+| § 27 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 27 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 27 Abs. 1 | 06.11.2066 | 01.01.2007 | geändert | - |
+| § 27 Abs. 2 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 28 | 23.01.2012 | 01.05.2012 | Sachüberschrift geändert | GS 2012, 3 |
+| § 28 Abs. 1 | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 
 [^1]: SR 210.
 [^2]: BGS 211.1.
-[^3]: SR 211.432.1; AS 1995, 14.
+[^3]: SR 211.432.1; AS 2011 4659.
 [^4]: BGS 211.2.
 [^5]: SR 721.80.
 [^6]: BGS 123.21.
 [^7]: GS 61, 21.
 [^8]: SR 211.432.1.
-[^9]: BGS 212.471.21.
-[^10]: SR 211.432.1.
-[^11]: GS 75, 152 (BGS 212.471.1).
-[^12]: GS 79, 197 (BGS 212.473.71).
-[^13]: AS 1995, 14ff.
+[^9]: SR 211.432.1.
+[^10]: GS 75, 152 (BGS 212.471.1).
+[^11]: GS 79, 197 (BGS 212.473.71).
+[^12]: AS 1995, 14ff.
