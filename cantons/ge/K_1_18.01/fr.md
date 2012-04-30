@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 18.01"
 title: "Règlement d'application relatif à la loi sur l'interdiction de fumer dans les lieux publics"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179295/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/179296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31795"
 format: "pdf"
 ---
@@ -24,7 +24,8 @@ vu l'article 178B de la constitution de la République et canton de Genève, du 
 vu la loi sur l'interdiction de fumer dans les lieux publics, du 22 janvier 2009, (ci-après : la loi),
 arrête :
 Art. 1 Autorités compétentes
-1 Le département chargé de la santé, soit pour lui la direction générale de la santé (ci-après : la direction générale), est chargé de l'application de la loi et du présent règlement.
+1 Le département chargé de l'économie, soit pour lui la direction générale des affaires économiques (ci-après : la direction générale), est chargé de l'application de la loi et du présent
+règlement. La direction générale peut déléguer cette compétence au service du commerce. (2)
 2 Afin de procéder aux inspections et contrôles nécessaires, la direction générale peut requérir la collaboration de la police et des agents de la police municipale, ainsi que des agents
 publics du service de la consommation et des affaires vétérinaires, du service du commerce et du service de protection de l'air.
 3 Les autorités compétentes collaborent entre elles et se concertent pour assurer une bonne exécution de la loi.
@@ -34,8 +35,8 @@ d'aménagement du lieu à caractère privatif fumeur prévue par l'article 4, al
 2 Cette demande doit être accompagnée des plans d'aménagement, du descriptif du système de ventilation et de toutes les pièces permettant le contrôle du respect des prescriptions
 de la loi et du présent règlement.
 3 La direction générale statue sur l'approbation de ces modalités d'aménagement.
-4 Les dispositions en matière de construction et de protection des travailleurs prévues par d'autres lois et règlements sont réservées. Leur application ressortit aux départements
-compétents.
+4 Les dispositions en matière de construction, de sécurité, de santé, d'environnement et de protection des travailleurs prévues par d'autres lois et règlements sont réservées. Leur
+application ressortit aux départements compétents et conditionne l'ouverture de toute procédure d'approbation visée à l'article 4, alinéa 2, de la loi. (2)
 Art. 3 Conception des locaux fumeurs
 1 Les locaux fumeurs au sein de lieux publics au sens des articles 4, alinéas 1, lettre a, 4 et 5 de la loi doivent :
 a) être dotés de portes à fermeture automatique, être séparés hermétiquement des pièces contiguës et ne pas constituer un lieu de passage;
@@ -90,8 +91,11 @@ Entrée en vigueur
 31.10.2009
 
 01.01.2011
+25.04.2012
 
 01.01.2011
+01.05.2012
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
+2. n.t. : 1/1, 2/4
