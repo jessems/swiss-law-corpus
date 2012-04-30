@@ -4,8 +4,8 @@ sr: "641.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/387"
 title: "Verordnung vom 8. Juni 2007 über die CO<sub>2</sub>-Abgabe (CO<sub>2</sub>-Verordnung)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20120101-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung
 641.712
 
 (CO2-Verordnung)
-vom 8. Juni 2007 (Stand am 1. Januar 2012)
+vom 8. Juni 2007 (Stand am 1. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6, 7 Absatz 3, 10, 11, 15 und 15bis Absatz 1 des
@@ -557,13 +557,14 @@ Art. 25b15
 Entschädigung der Versicherer
 
 Für den Vollzugsaufwand nach dieser Verordnung sowie nach der Verordnung vom
-12. November 199716 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen werden die Versicherer pro versicherte Person, die per 1. Januar des Erhebungsjahres die Voraussetzungen nach Artikel 25 Absatz 5 erfüllt, mit insgesamt
-30 Rappen entschädigt.
-12
+12. November 199716 über die Lenkungsabgabe auf flüchtigen organischen Verbindungen und der Verordnung vom 16. Dezember 201117 über die Verminderung der
+CO2-Emissionen von Personenwagen werden die Versicherer pro versicherte Per12
 13
 14
 15
+
 16
+17
 
 8
 
@@ -571,16 +572,20 @@ SR 832.10
 SR 833.1
 Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 1945).
-Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2011
-(AS 2011 1945).
+Eingefügt durch Ziff. I der V vom 11. Mai 2011 (AS 2011 1945). Fassung gemäss Art. 29
+der V vom 16. Dez. 2011 über die Verminderung der CO2-Emissionen von Personenwagen, in Kraft seit 1. Mai 2012 (AS 2012 355).
 SR 814.018
+SR 641.714
 
 641.712
 
 CO2-Verordnung
 
-6. Abschnitt: Verteilung des Anteils der Wirtschaft am Abgabeertrag17
-Art. 2618
+son, die per 1. Januar des Erhebungsjahres die Voraussetzungen nach Artikel 25
+Absatz 5 erfüllt, mit insgesamt 30 Rappen entschädigt.
+
+6. Abschnitt: Verteilung des Anteils der Wirtschaft am Abgabeertrag18
+Art. 2619
 
 Ertragsanteil der Wirtschaft
 
@@ -597,7 +602,7 @@ positiver und abzüglich negativer Zinsen per 31. Dezember.
 4 Die Ausgleichskassen verteilen den Ertragsanteil der Wirtschaft bis zum 30. Juni
 
 des Erhebungsjahres. In begründeten Fällen kann das BAFU diese Frist auf Gesuch
-hin angemessen erstrecken.19
+hin angemessen erstrecken.20
 5 Sie verteilen den Ertragsanteil der Wirtschaft entsprechend dem zwei Jahre vor
 
 dem Erhebungsjahr abgerechneten massgebenden Lohn der Arbeitnehmerinnen und
@@ -607,18 +612,14 @@ werden nicht berücksichtigt.
 
 den im Erhebungsjahr fälligen Beitragsabrechnungen der Arbeitgeber verrechnen
 oder ihn an die Arbeitgeber auszahlen. Beträge, die nicht verrechnet werden können,
-werden ab einer Höhe von 50 Franken ausgezahlt.20
+werden ab einer Höhe von 50 Franken ausgezahlt.21
 Art. 27
 
 Organisation
 
 1 Das BAFU teilt den Ausgleichskassen jährlich den Verteilungsfaktor mit.
-2 …21
-3 Die Ausgleichskassen informieren die anspruchsberechtigten Arbeitgeber jährlich
+2 …22
 
-über den Verteilungsfaktor und die ausbezahlte Summe.22
-
-17
 18
 19
 20
@@ -635,15 +636,17 @@ Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 1945).
 Aufgehoben durch Ziff. I der V vom 11. Mai 2011, mit Wirkung seit 1. Jan. 2012
 (AS 2011 1945).
-Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 1945).
 
 9
 
 641.712
-Art. 28
 
 Steuern
+
+3 Die Ausgleichskassen informieren die anspruchsberechtigten Arbeitgeber jährlich
+
+über den Verteilungsfaktor und die ausbezahlte Summe.23
+Art. 28
 
 Entschädigung der Ausgleichskassen
 
@@ -658,7 +661,7 @@ abrechnungspflichtigen Arbeitgeber der betroffenen Ausgleichskassen berücksicht
 Aufwand, den die Einführung der Organisation der Verteilung des Abgabeertrags
 verursacht, mit Pauschalen gesondert entschädigt.
 
-6a. Abschnitt:23
+6a. Abschnitt:24
 Globale Finanzhilfen für Massnahmen zur Verminderung der
 CO2-Emissionen bei Gebäuden
 Art. 28a
@@ -682,6 +685,12 @@ Angaben des Kantons
 
 Wenn ein Kanton vom Bund eine Finanzhilfe erhalten will, muss er dem BAFU
 Angaben machen über:
+
+23
+24
+
+10
+
 a.
 
 die geschätzte CO2-Reduktionsleistung, die mit den Massnahmen während
@@ -690,6 +699,14 @@ der Dauer der Programmvereinbarung voraussichtlich erreicht werden kann;
 b.
 
 die geplante Umsetzung des Programms.
+
+Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 1945).
+Eingefügt durch Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
+
+641.712
+
+CO2-Verordnung
 
 Art. 28c
 
@@ -700,10 +717,6 @@ Programmvereinbarung
 gestützt auf die Angaben nach Artikel 28b eine Programmvereinbarung zur Gewährung der Finanzhilfe ab.
 2 Gegenstand der Programmvereinbarung sind insbesondere:
 
-23
-
-10
-
 a.
 
 das Programmziel;
@@ -711,12 +724,6 @@ das Programmziel;
 b.
 
 die Leistung des Kantons;
-
-Eingefügt durch Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
-
-641.712
-
-CO2-Verordnung
 
 c.
 
@@ -775,7 +782,12 @@ a.
 die erzielten CO2-Reduktionen insgesamt und aufgeteilt nach den einzelnen
 Massnahmen;
 
+11
+
+641.712
 b.
+
+Steuern
 
 die verwendeten Beträge insgesamt und aufgeteilt nach den einzelnen Massnahmen;
 
@@ -796,12 +808,6 @@ die Ausführung einzelner Massnahmen;
 b.
 
 die Verwendung der Finanzhilfe.
-
-11
-
-641.712
-
-Steuern
 
 3 Der Kanton stellt dem BAFU die notwendigen Unterlagen zum Bericht auf Ver-
 
@@ -833,7 +839,7 @@ Leistung mangelhaft erbracht hat, so verlangt das BAFU eine Nachbesserung. Es
 setzt dem Kanton eine angemessene Frist.
 3 Werden die Mängel nicht behoben, so richtet sich die Rückforderung nach Arti-
 
-kel 28 des Subventionsgesetzes vom 5. Oktober 199024.
+kel 28 des Subventionsgesetzes vom 5. Oktober 199025.
 Art. 28j
 
 Zusammenarbeit
@@ -841,7 +847,7 @@ Zusammenarbeit
 Bund und Kantone arbeiten bei der Umsetzung des Gebäudeprogramms eng zusammen.
 
 7. Abschnitt: Vollzug
-Art. 2925
+Art. 2926
 
 Vollzugsbehörden
 
@@ -851,35 +857,29 @@ ben die Absätze 2–4.
 2 Das BAFU vollzieht die Bestimmungen über die Abgabebefreiung nach den Arti-
 
 keln 4–12 und 18 sowie die Bestimmungen über die Verteilung des Abgabeertrags.
-2bis Das Bundesamt für Sozialversicherungen unterstützt das BAFU beim Vollzug
-
-der Bestimmungen über die Verteilung des Anteils der Wirtschaft am Abgabeertrag.26
-3 Das BFE und die von ihm nach den Artikeln 16 und 18 des Energiegesetzes vom
-
-26. Juni 199827 beauftragten privaten Agenturen (Agenturen) unterstützen das
-BAFU beim Vollzug der Bestimmungen über die Abgabebefreiung, namentlich bei
-24
 25
 26
-27
 
 12
 
 SR 616.1
 Fassung gemäss Ziff. I der V vom 5. März 2010, in Kraft seit 1. Jan. 2010 (AS 2010 953).
-Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
-(AS 2011 1945).
-SR 730.0
 
 641.712
 
 CO2-Verordnung
 
+2bis Das Bundesamt für Sozialversicherungen unterstützt das BAFU beim Vollzug
+der Bestimmungen über die Verteilung des Anteils der Wirtschaft am Abgabeertrag.27
+3 Das BFE und die von ihm nach den Artikeln 16 und 18 des Energiegesetzes vom
+
+26. Juni 199828 beauftragten privaten Agenturen (Agenturen) unterstützen das
+BAFU beim Vollzug der Bestimmungen über die Abgabebefreiung, namentlich bei
 der Festlegung der Zielgrössen nach Artikel 8 sowie beim Monitoring nach Artikel 11.
 4 Das BAFU und das BFE vollziehen die Bestimmungen über die globalen Finanz-
 
 hilfen für Massnahmen zur Verminderung der CO2-Emissionen bei Gebäuden.
-Art. 3028
+Art. 3029
 
 Aufwandsentschädigung
 
@@ -914,16 +914,16 @@ Art. 33
 
 Änderung bisherigen Rechts
 
-…29
-Art. 34
+…30
 
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Juli 2007 in Kraft.
-
+27
 28
 29
+30
 
+Eingefügt durch Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 1945).
+SR 730.0
 Fassung gemäss Ziff. I der V vom 11. Mai 2011, in Kraft seit 1. Jan. 2012
 (AS 2011 1945).
 Die Änderung kann unter AS 2007 2915 konsultiert werden.
@@ -931,10 +931,15 @@ Die Änderung kann unter AS 2007 2915 konsultiert werden.
 13
 
 641.712
+Art. 34
 
 Steuern
 
-Übergangsbestimmung zur Änderung vom 12. Mai 201030
+Inkrafttreten
+
+Diese Verordnung tritt am 1. Juli 2007 in Kraft.
+
+Übergangsbestimmung zur Änderung vom 12. Mai 201031
 1 Der Abgabeertrag des Jahres 2008 wird nach bisherigem Recht verteilt.
 2 Der geschätzte Abgabeertrag des Jahres 2009 wird gemeinsam mit dem geschätz-
 
@@ -945,12 +950,12 @@ und dem tatsächlichen Abgabeertrag des Jahres 2009 wird im Jahr 2011 ausgeglich
 
 zum 30. April 2010 ausgerichtet.
 
-Übergangsbestimmung zur Änderung vom 11. Mai 201131
+Übergangsbestimmung zur Änderung vom 11. Mai 201132
 Der Ertragsanteil der Bevölkerung wird den Versicherern im Jahr 2011 bis zum
 30. Juni anteilsmässig ausgerichtet.
 
-30
 31
+32
 
 14
 
@@ -961,11 +966,11 @@ AS 2011 1945
 
 CO2-Verordnung
 
-Anhang32
+Anhang33
 (Art. 3 Abs. 2)
 
 CO2-Abgabetarif Brennstoffe: 36 Franken pro Tonne CO2
-Zolltarifnummer33
+Zolltarifnummer34
 
 Warenbezeichnung
 
@@ -1017,9 +1022,9 @@ bei 15 °C
 1991
 1992
 
-32
-
 33
+
+34
 
 Erdöle oder Öle aus bituminösen Mineralien, andere als rohe
 Öle; anderweit weder genannte noch inbegriffene Zubereitungen mit einem Gewichtsanteil an Erdölen oder Ölen aus
