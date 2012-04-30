@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171"
 title: "Ordonnance du 19 juin 1995 concernant les exigences techniques requises pour les tracteurs agricoles et leurs remorques (OETV 2)"
 short: "OETV 2"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20100401-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4171_4171_4171/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4171_4171_4171-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ pour les tracteurs agricoles et leurs remorques
 741.413
 
 (OETV 2)1
-du 19 juin 1995 (Etat le 1er avril 2010)
+du 19 juin 1995 (Etat le 1er mai 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 9, al. 1, 25 et 106 de la loi fédérale du 19 décembre 1958
@@ -48,6 +48,9 @@ déterminés et qui sont destinés à être utilisés dans des exploitations agr
 1.1.1.36 Les remorques qui sont soumises à la présente ordonnance sont affectées
 au transport de choses (art. 20 de l’O du 19 juin 1995 concernant les exigences techniques requises pour les véhicules routiers, OETV7) ou servent
 d’engins de travail (art. 22 OETV).
+1.1.2
+
+Les dispositions de la présente ordonnance ne visent pas les véhicules suivants:
 
 RO 1995 4171
 1
@@ -73,11 +76,7 @@ RS 741.41
 
 741.413
 
-1.1.2
-
 Circulation routière
-
-Les dispositions de la présente ordonnance ne visent pas les véhicules suivants:
 
 1.1.2.18 Les tracteurs agricoles et leurs remorques pour lesquels il n’existe pas de
 réception générale CE ou de certificat de conformité de la CE, et ceux pour
@@ -109,21 +108,26 @@ CE selon l’annexe III de la directive 2003/37/CE. A défaut, la conformité
 aux exigences techniques peut être attestée par la production de réceptions
 partielles CE, de réceptions internationales équivalentes ou de déclarations
 de conformité.
-1.2.1.2
-
-Dans la mesure où aucune exigence technique n’est définie dans la présente ordonnance, l’OETV est applicable.
-
+1.2.1.212 Dans la mesure où la présente ordonnance ne contient aucune exigence,
+l’OETV est applicable.
 1.2.2
 
 La réception par type des véhicules pour lesquels des exigences techniques
 sont fixées dans la présente ordonnance se fonde sur l’ordonnance du
-19 juin 199512 sur la réception par type des véhicules routiers (ORT).
+19 juin 199513 sur la réception par type des véhicules routiers (ORT).
+
+1.2.314
+
+Les dimensions et poids fixés dans la directive 2009/63/CE sont déterminants comme paramètres techniques, même s’ils diffèrent des prescriptions
+suisses.
 
 8
 9
 10
 11
 12
+13
+14
 
 2
 
@@ -133,26 +137,25 @@ Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1e
 (RO 2005 4181).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4181).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5797).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1915).
 RS 741.511
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+(RO 2009 5797).
 
 Exigences techniques pour les tracteurs agricoles et leurs remorques
 
 741.413
 
-1.2.313
-
-Les dimensions et poids fixés dans la directive 2009/63/CE sont déterminants comme paramètres techniques, même s’ils diffèrent des prescriptions
-suisses.
-
 1.3
 
-...14
+...15
 
 1.4
 
-Déclaration du DETEC15 donnant force obligatoire à des prescriptions
+Déclaration du DETEC16 donnant force obligatoire à des prescriptions
 internationales
 
 1.4.1
@@ -162,7 +165,7 @@ de la communication (DETEC) est habilité à:
 
 1.4.1.1
 
-...16
+...17
 
 1.4.1.2
 
@@ -175,7 +178,7 @@ ont force obligatoire en Suisse.
 Les autorités intéressées sont consultées. En cas de divergences entre des
 autorités de la Confédération, il appartient au Conseil fédéral de trancher.
 
-1.517
+1.518
 
 Classification selon le droit de la CE
 
@@ -207,20 +210,22 @@ Catégorie T3
 Tracteurs dont la vitesse maximale par construction n’est pas supérieure à
 40 km/h et d’un poids à vide en ordre de marche inférieur ou égal à 600 kg;
 
-13
-14
-15
+1.5.1.4
 
+Catégorie T4
+Tracteurs ayant une affectation particulière et dont la vitesse maximale par
+construction n’est pas supérieure à 40 km/h (tels que définis à
+l’appendice 1 de la directive no 2003/37/CE);
+
+15
 16
 17
+18
 
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
-(RO 2009 5797).
-Abrogé par le ch. I de l’O du 2 sept. 1998 (RO 1998 2475).
+Abrogé par le ch. I de l’O du 2 sept. 1998, avec effet au 1er oct. 1998 (RO 1998 2475).
 Nouvelle expression selon l’art. 1 ch. 9 de l’O du 22 juin 1998, en vigueur depuis le
-1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Abrogé par le ch. I de l’O du 21 août 2002 (RO 2002 3182).
+1er janv. 1998 (RO 1998 1796). Il a été tenu compte de cette mod. dans tout le texte.
+Abrogé par le ch. I de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 3182).
 Introduit par le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4181).
 
@@ -229,13 +234,6 @@ Introduit par le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2
 741.413
 
 Circulation routière
-
-1.5.1.4
-
-Catégorie T4
-Tracteurs ayant une affectation particulière et dont la vitesse maximale par
-construction n’est pas supérieure à 40 km/h (tels que définis à
-l’appendice 1 de la directive no 2003/37/CE);
 
 1.5.1.5
 
@@ -316,15 +314,15 @@ supérieure à 40 km/h.
 
 4
 
-741.413
-
 Exigences techniques pour les tracteurs agricoles et leurs remorques
 
 2
 
+741.413
+
 Exigences techniques
 
-2.118
+2.119
 
 Les prescriptions de la CE (directives CE), de la Commission économique
 pour l’Europe (règlements ECE) ou de l’Organisation de coopération et de
@@ -332,53 +330,113 @@ développement économiques (normes OCDE) – mentionnées ci-après aux
 ch. 2.4 à 2.15 – s’appliquent aux exigences techniques requises pour les
 tracteurs agricoles et leurs remorques.
 
-2.1a19
+2.1a20
 
 Lorsque des règlements ECE fixent des exigences ou des délais transitoires divergents, les exigences ou les délais transitoires des directives CE
 correspondantes sont applicables.
 
-2.220
+2.221
 
 Les textes cités des directives de la CE, des règlements de l’ECE et des
 normes de l’OCDE, ne sont publiés ni au Recueil officiel (RO) ni au
 Recueil systématique du droit fédéral (RS). Ils peuvent être consultés
-auprès de l’OFROU21. Les textes des directives de la CE peuvent être
+auprès de l’OFROU22. Les textes des directives de la CE peuvent être
 obtenus contre paiement auprès du Centre suisse d’information pour les
 règles techniques (switec), Bürglistrasse 29, 8400 Winterthour, et ceux des
-règlements de l’ECE auprès de l’Office fédéral des routes, 3003 Berne.22
+règlements de l’ECE auprès de l’Office fédéral des routes, 3003 Berne.23
 
-2.323
+2.324
 
 Les dates de la publication et des modifications des directives de la CE et
 des règlements de l’ECE sont indiquées dans l’annexe 2 OETV.
 
-2.424
-
-Dimensions/Poids/Identification
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE25
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.4.126
-
-Poids total
-
-2.4.227 Poids de charge
-(lestage)
-
-18
 19
 20
 21
 22
 23
 24
-25
+
+Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
+(RO 2005 4181).
+Introduit par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 15 oct. 2000
+(RO 2000 2398).
+Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2475).
+Nouvelle expression selon l’art. 1 ch. 9 de l’O du 22 juin 1998, en vigueur depuis le
+1er janv. 1998 (RO 1998 1796).
+Nouvelle teneur de la phrase selon le ch. I de l’O du 21 août 2002, en vigueur depuis le
+1er oct. 2002 (RO 2002 3182).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
+(RO 2002 3182).
+
+5
+
+741.413
+2.425
+
+Circulation routière
+
+Dimensions/poids/identification
+Texte législatif
+de base UE26
+
+A appliquer aux catégories
+de véhicules
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+2.4.127
+
+Poids total
+
+2.4.228 Poids de charge
+(lestage)
+2.4.329 Dimensions et
+poids
+remorquable
+2.4.430 Plaquette du
+constructeur
+2.4.531 Plaque arrière
+
+2.532
+
 26
 27
+28
+29
+30
+31
+32
+33
+34
 
-No du règl.
-ECE
+6
+
+S
+
+x x
+
+2009/144/CE x x x x x x x x x
+
+x x
+
+2009/63/CE, x x x x x x x x x
+annexe II
+
+x x
+
+Propulsion/gaz d’échappement/niveau sonore
+
+Régulateur de
+régime
+2.5.234 Niveau sonore
+du dispositif
+d’échappement
+2.5.335 Niveau sonore à
+hauteur d’oreille
+du conducteur
+
+25
 
 C4.1 R
 
@@ -387,148 +445,78 @@ annexe I
 2009/63/CE, x x
 x x x x x x
 annexe IV
+2009/144/CE x x x x x x x x x
 
-S
+Texte législatif
+de base UE ou
+norme OCDE
 
-x x
-
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4181).
-Introduit par le ch. I de l’O du 6 sept. 2000, en vigueur depuis le 15 oct. 2000
-(RO 2000 2398).
-Nouvelle teneur selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2475).
-Nouvelle expression selon l’art. 1 ch. 9 de l’O du 22 juin 1998, en vigueur depuis le
-1er janv. 1998 (RO 1998 1796).
-Nouvelle teneur de la phrase selon le ch. I de l’O du 21 août 2002, en vigueur depuis le
-1er oct. 2002 (RO 2002 3182).
-Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 3182).
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4181).
-Nouvelle expression selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril
-2010 (RO 2009 5797). Il été tenu compte de cette modification dans tout le présent texte.
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
-(RO 2009 5797).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
-(RO 2009 5797).
-
-5
-
-741.413
-
-Circulation routière
-
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.4.3
-
-Dimensions et
-poids
-remorquable
-2.4.4
-Plaquette du
-constructeur
-2.4.528 Plaque arrière
-
-2.529
+2.5.133
 
 No du règl.
 ECE
 
+A appliquer aux catégories
+de véhicules
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+No du règl.
+ECE
 C4.1 R
 
 S
 
-89/173/CEE, x x x x x x x x x
-annexe I
-89/173/CEE, x x x x x x x x x
-annexe V
-2009/63/CE, x x x x x x x x x
-annexe II
-
-x x
-x x
-
-Propulsion/Gaz d’échappement/Niveau sonore
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE ou
-norme OCDE
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.5.1
-
-Régulateur de
-régime
-2.5.230 Niveau sonore
-du dispositif
-d’échappement
-2.5.331 Niveau sonore à
-hauteur d’oreille
-du conducteur
-2.5.432 Réservoir de
-carburant
-2.5.5
-Emissions diesel
-*
-
-28
-29
-30
-31
-32
-
-6
-
-C4.1 R
-
-89/173/CEE, x x x x x x x x x
-annexe II
+2009/144/CE x x x x x x x x x
 2009/63/CE, x x x x x x x x x
 annexe VI
-2009/76/CE x x x x x x x x x
+2009/76/CE
 ou norme
 no V
-2009/63/CE, x x x x x x x x x
-annexe III
-2000/25/CE x x x x x x x x x
-
-No du règl.
-ECE
-S
 
 ECE-R 51
 
-ECE-R 96
-ECE-R 49*
-ECE-R 96*
+x x x x x x x x x
 
-Seulement pour les phases indiquées dans la directive concernée.
-
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
+(RO 2005 4181).
+Nouvelle expression selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mars
+2012 (RO 2012 1915). Il été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+(RO 2009 5797).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+(RO 2009 5797).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1915).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1915).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5797).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4181).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
-(RO 2009 5797).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
-(RO 2009 5797).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1915).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5797).
 
 741.413
 
 Exigences techniques pour les tracteurs agricoles et leurs remorques
 
-2.633
+Texte législatif
+de base UE ou
+norme OCDE
 
-Transmission
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE
+2.5.436 Réservoir de
+carburant
+2.5.5
+Emissions diesel
+*
+
+2.637
+
+A appliquer aux catégories
+de véhicules
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.6.1
 
 Mesure de la
 74/152/CEE
@@ -537,16 +525,19 @@ vitesse maximale
 Prise de force et 86/297/CEE
 dispositifs de
 protection
-2.6.334 Dispositifs de
 2009/58/CE
+2.6.338 Dispositifs de
 remorquage et
 marche arrière
 
-2.735
+A appliquer aux catégories
+de véhicules
+
+38
+39
 
 No du règl.
 ECE
-
 C4.1 R
 
 S
@@ -555,116 +546,142 @@ x x x x x x x x x
 x x x x x x x x x
 x x x x x x x x x
 
-Essieux/Suspension
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE
+A appliquer aux catégories
+de véhicules
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+37
+
+ECE-R 49*
+ECE-R 96*
+
+Essieux/suspension
+Texte législatif
+de base UE
+
+36
+
+ECE-R 96
+
+Transmission
+
+2.6.1
+
+35
+
+S
+
+Seulement pour les phases indiquées dans la directive concernée.
+
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 2.7.1
 
-Charges
-par essieu
+C4.1 R
 
-2.836
+2009/63/CE, x x x x x x x x x
+annexe III
+2000/25/CE x x x x x x x x x
 
-Roues/Pneumatiques
+Texte législatif
+de base UE
+
+2.739
 
 No du règl.
 ECE
 
-C4.1 R
-
-S
+Charges
+par essieu
 
 2009/63/CE, x x x x x x x x
 annexe I
 
+No du règl.
+ECE
+C4.1 R
+
+S
+
 ECE-R 79
 
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+(RO 2009 5797).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+(RO 2009 5797).
+Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
+(RO 2005 4181).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+(RO 2009 5797).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+(RO 2009 5797).
+
+7
+
+741.413
+2.840
+
+Circulation routière
+
+Roues/pneumatiques
+Texte législatif
+de base UE
+
+A appliquer aux catégories
+de véhicules
+
+No du règl.
+ECE
+
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 2.8.1
 
-33
-34
-35
-36
-
 Pneumatiques
+
+2.941
+
+Direction
 
 …/…/CE
 
 x x x
 
+Texte législatif
+de base UE
+
+A appliquer aux catégories
+de véhicules
+
 x
-
-No du règl.
-ECE
-
-C4.1 R
-
-S
-
-x x
-
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4181).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
-(RO 2009 5797).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
-(RO 2009 5797).
-Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
-(RO 2005 4181).
-
-7
-
-741.413
-
-2.937
-
-Circulation routière
-
-Direction
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.9.1
 
 Systèmes de
 direction
+
+2.1042
+
+Freins
 
 2009/66/CE
 
 x x x
 
+Texte législatif
+de base UE
+
+A appliquer aux catégories
+de véhicules
+
 No du règl.
 ECE
-
-C4.1 R
-
-S
-
-x
-
-ECE-R 79
-
-2.1038 Freins
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.10.1
 
 Dispositif de
 freinage
 
-2.10.2
-
-Raccord de frein
+2.10.243 Raccord de frein
 à la remorque
+
+2.1144
 
 76/432/CEE
 
@@ -673,14 +690,11 @@ x x x x x x
 No du règl.
 ECE
 
-C4.1 R
+43
+44
+45
 
-x x
-
-71/320/CEE
-x
-89/173/CEE, x x x x x x x x x
-annexe VI
+8
 
 S
 
@@ -688,148 +702,145 @@ x x ECE-R 13
 ECE-R 13
 x x
 
-2.1139 Carrosserie
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+Carrosserie
 
-2.11.140 Pont de
+2.11.145 Pont de
 chargement
-2.11.2 Vitres
 
-2009/60/CE
+42
 
 C4.1 R
 
-38
-39
-40
-41
+x x
 
-8
+A appliquer aux catégories
+de véhicules
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+41
 
 S
 
-x x x x x x x x x
+ECE-R 79
 
-89/173/CEE, x x x x x x
-x x
-annexe III
-Vitres
-92/22/CEE
+71/320/CEE
 x
-2.11.3 Champ de vision/ 74/347/CEE x x x x x x x x x
-Essuie-glace
-2.11.3a 41
-2008/2/CE** x x x x x x
+2009/144/CE x x x x x x x x x
 
-37
+Texte législatif
+de base UE
+
+40
+
+C4.1 R
+
+x
+
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+2.10.1
+
+S
+
+x x
+
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+2.9.1
+
+C4.1 R
+
+2009/60/CE
 
 No du règl.
 ECE
+C4.1 R
 
-ECE-R 43*
-ECE-R 43*
-ECE-R 71
-ECE-R 71
+S
 
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+x x x x x x
+
+Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
+(RO 2005 4181).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5797).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4181).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1915).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4181).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
-(RO 2009 5797).
-Introduit par le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
-(RO 2009 5797).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1915).
 
 741.413
 
 Exigences techniques pour les tracteurs agricoles et leurs remorques
 
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+Texte législatif
+de base UE
 
-2.11.4
-2.11.5
-2.11.6
-2.11.7
-
-C4.1 R
+A appliquer aux catégories
+de véhicules
 
 No du règl.
 ECE
+
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+C4.1 R
+
 S
 
-Protection
-89/173/CEE, x x x x x x x x x
+2.11.246 Vitres
+2009/144/CE x x x x x x
+ECE-R 43
+Vitres
+92/22/CEE
+x
+ECE-R 43
+ECE-R 71
+2.11.3 Champ de vision/ 74/347/CEE x x x x x x x x x
+Essuie-glace
+2.11.3a 47
+2008/2/CE* x x x x x x
+ECE-R 71
+2.11.448 Protection
+2009/144/CE x x x x x x
 des éléments
-annexe II,
 d’entraînement
-numéro 2
-Anti-projection
 91/226/CEE
 x
 x
-Protection
+2.11.5 Anti-projection
+2.11.6 Protection
 …/…/CE
 x
 arrière
-Protection
+2.11.7 Protection
 89/297/CEE
 x
 x
 latérale
 *
-A l’exception des pare-brise en verre trempé.
-** A partir du 1er mai 2008, remplace la directive 74/347/CEE pour les catégories
+A partir du 1er mai 2008, remplace la directive 74/347/CEE pour les catégories
 de véhicules désignées.
 
-2.1242 Habitacle
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+2.1249
 
-2.12.1
+Habitacle
+Texte législatif
+de base UE
 
-2.12.2
-2.12.3
-2.12.4
-2.12.5
-2.12.6
-2.12.7
-2.12.8
+A appliquer aux catégories
+de véhicules
 
-42
-
-Espace de
-manœuvre et
-accès au siège
-du conducteur
-Siège du
-conducteur
-Sièges des
-passagers
-Montage des
-dispositifs de
-commande
-Ancrages des
-ceintures
-de sécurité
-Ceintures
-de sécurité
-Compteur de
-vitesse et marche
-arrière
-Dispositifs limiteurs de vitesse
-
-C4.1 R
+No du règl.
+ECE
 
 80/720/CEE
 
-x x x x x x x x x
+x x x x x x
 
 78/764/CEE
 
@@ -847,26 +858,45 @@ x x x x x x x x x
 
 x x x
 
-No du règl.
-ECE
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+2.12.150 Espace de
+manœuvre et
+accès au siège
+du conducteur
+2.12.2 Siège du
+conducteur
+2.12.3 Sièges des
+passagers
+2.12.4 Montage des
+dispositifs de
+commande
+2.12.5 Ancrages des
+ceintures
+de sécurité
+
+46
+47
+48
+49
+50
+
+C4.1 R
+
 S
 
 x x
 
-77/541/CEE
-
-x
-
-75/443/CEE
-
-x
-
-92/24/CEE
-
-x
-
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1915).
+Introduit par le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+(RO 2009 5797).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1915).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4181).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1915).
 
 9
 
@@ -874,12 +904,40 @@ Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1e
 
 Circulation routière
 
-2.1343 Eclairage
-Texte législatif A appliquer aux catégories de véhicules
-de base CE/CEE
+Texte législatif
+de base UE
+
+A appliquer aux catégories
+de véhicules
+
+No du règl.
+ECE
+
 T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
-2.13.1
+2.12.6
+2.12.7
+2.12.8
+
+Ceintures
+77/541/CEE
+de sécurité
+Compteur de
+75/443/CEE
+vitesse et marche
+arrière
+Dispositifs limi- 92/24/CEE
+teurs de vitesse
+
+2.1351
+
+x
+x
+
+A appliquer aux catégories
+de véhicules
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
 2.13.2
 
 Installation du
@@ -890,12 +948,7 @@ dispositifs
 d’éclairage
 *
 
-No du règl.
-ECE
-
-C4.1 R
-
-2009/61/CE
+2.1452
 
 x x x x x x x x x
 
@@ -903,9 +956,23 @@ x x x x x x x x x
 
 x x x x x x x x x
 
+54
+55
+
+10
+
 S
 
 x x ECE-R 86*
+
+Autres exigences et équipements supplémentaires
+A appliquer aux catégories
+de véhicules
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
+53
+
+C4.1 R
 
 x x ECE-R 1,
 3, 4, 6, 7,
@@ -915,87 +982,98 @@ x x ECE-R 1,
 Seulement pour les dispositifs d’éclairage auxquels la directive
 concernée s’applique.
 
-2.1444 Autres exigences et équipements supplémentaires
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
-
-2.14.145 Antiparasitage
-2.14.246 Rétroviseur
-2.14.347 Avertisseur
+2.14.153 Antiparasitage
+2.14.254 Rétroviseur
+2.14.355 Avertisseur
 acoustique
-2.14.4 Dispositif
-d’attelage/charge
-du timon
 
-43
-44
-45
-46
-47
-
-10
-
-2009/64/CE
-2009/59/CE
-2009/63/CE,
-annexe V
-89/173/CEE,
-annexe IV
+52
 
 No du règl.
 ECE
 
-C4.1 R
+2009/61/CE
+
+Texte législatif
+de base UE
+
+51
 
 S
 
-x x x x x x x x x
-x x x x x x x x x
-x x x x x x x x x
-x x x x x x x x x
+Eclairage
+Texte législatif
+de base UE
+
+2.13.1
+
+C4.1 R
+
+x
+
+No du règl.
+ECE
+C4.1 R
+
+2009/64/CE x x x x x x x x x
+2009/59/CE x x x x x x x x x
+2009/63/CE, x x x x x x x x x
+annexe V
+
+S
 
 ECE-R 10
 ECE-R 28
-x x
 
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5797).
 Nouvelle teneur selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er oct. 2005
 (RO 2005 4181).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5797).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5797).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5797).
 
 741.413
 
 Exigences techniques pour les tracteurs agricoles et leurs remorques
 
-2.1548 Dispositifs de protection du conducteur
-Texte législatif de A appliquer aux catégories de véhicules
-base CE/CEE ou
-norme OCDE
-T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+Texte législatif
+de base UE
 
-C4.1 R
+A appliquer aux catégories
+de véhicules
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
 
 No du règl.
 ECE
-S
+C4.1 R
 
-2.15.149 Essai dynamique
+2.14.456 Dispositif
+2009/144/CE x x x x x x
+d’attelage/charge
+du timon
 
-2009/57/CE* x
+2.1557
+
+Dispositifs de protection du conducteur
+Texte législatif
+de base UE ou
+norme OCDE
+
+A appliquer aux catégories
+de véhicules
+T1 T2 T3 T4.1 T4.2 T4.3 T5 C
+
 x x x x
+2.15.158 Essai dynamique 2009/57/CE* x
 ou norme
-o
-OCDE n III*
-2.15.250 Essai statique
-2009/75/CE* x
+OCDE no III*
 x x x x
+2.15.259 Essai statique
+2009/75/CE* x
 ou norme
 OCDE no IV*
 86/298/CEE*
@@ -1003,8 +1081,9 @@ x
 x x
 2.15.3 Dispositif de
 protection monté ou norme
+o
 à l’arrière
-OCDE no VII*
+OCDE n VII*
 87/402/CEE*
 x
 x x
@@ -1013,8 +1092,8 @@ protection monté ou norme
 o
 à l’avant
 OCDE n VI*
-x x
 …/…/CE*
+x
 2.15.5 Dispositif de
 protection des
 ou norme
@@ -1028,15 +1107,30 @@ x
 renversement
 * En relation avec la directive no 76/115/CEE.
 
-48
-49
-50
+56
+57
+58
+59
 
+S
+
+x x
+
+No du règl.
+ECE
+C4.1 R
+
+S
+
+x
+
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1915).
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2007, en vigueur depuis le
 1er juillet 2007 (RO 2007 2181).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5797).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5797).
 
 11
@@ -1065,21 +1159,21 @@ Dispositions transitoires
 
 3.3.1
 
-Les véhicules mis en circulation avant le 1er octobre 1995 doivent satisfaire
+Les véhicules mis en cirulation avant le 1er octobre 1995 doivent satisfaire
 aux exigences du droit antérieur. Lesdits véhicules bénéficient des allégements accordés par la présente ordonnance, dès lors qu’ils satisfont aux
 charges et conditions dont ils pourraient être assortis. Par conséquent,
 s’agissant de l’application des réglementations internationales mentionnées
-dans l’annexe 2 OETV51 52, on se référera aux dispositions transitoires de
+dans l’annexe 2 OETV60 61, on se référera aux dispositions transitoires de
 ces réglementations; toutefois, la date de l’importation ou de la construction en Suisse est déterminante pour l’immatriculation.
 
 3.3.2
 
 Les réceptions générales CE, réceptions partielles CE, et les autres réceptions et marques de conformité, qui ont été délivrées par des Etats étrangers selon le droit international, mentionné dans l’annexe 2 OETV, ainsi
-que les déclarations de conformité selon les art. 2, let. f53, et 14 ORT,
+que les déclarations de conformité selon les art. 2, let. f62, et 14 ORT,
 seront reconnues dès le 1er juillet 1995, dans le cadre de la procédure de
 réception par type.
 
-3.3.354
+3.3.363
 
 S’agissant de l’application des réglementations internationales mentionnées dans l’annexe 2 OETV, on se référera aux dispositions transitoires
 desdites réglementations; toutefois, la date de l’importation ou de la construction en Suisse est déterminante pour l’immatriculation.
@@ -1087,29 +1181,31 @@ desdites réglementations; toutefois, la date de l’importation ou de la constr
 3.4
 
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1 octobre 1995.
+La présente ordonnance entre en vigueur le 1er octobre 1995.
 
-51
-52
-53
-54
+60
+61
+62
+63
 
 12
 
 RS 741.41
 Nouveau terme selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
-(RO 2002 3182). Il a été tenu compte de cette modification dans tout le présent texte.
-Nouveau terme selon le ch. I de l’O du 2 sept. 1998 (RO 1998 2475).
-Introduit par le ch. I de l’O du 2 sept. 1998 (RO 1998 2475).
+(RO 2002 3182). Il a été tenu compte de cette mod. dans tout le texte.
+Nouveau terme selon le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2475).
+Introduit par le ch. I de l’O du 2 sept. 1998, en vigueur depuis le 1er oct. 1998
+(RO 1998 2475).
 
 Exigences techniques pour les tracteurs agricoles et leurs remorques
 
 741.413
-Annexe55
+Annexe64
 
-55
+64
 
-Abrogée par le ch. II de l’O du 21 août 2002 (RO 2002 3182).
+Abrogée par le ch. II de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 3182).
 
 13
 
