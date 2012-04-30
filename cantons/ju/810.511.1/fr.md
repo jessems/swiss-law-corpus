@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "810.511.1"
 title: "Ordonnance concernant les unités de soins psychiatriques"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/49236/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/49238/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9293"
 format: "pdf"
 ---
@@ -62,11 +62,10 @@ Demeurent réservés les cas où l'exploitation d'une unité psychiatrique
 est confiée à un tiers.12)
 2
 
-A cet égard, il demande à la commission de gestion et de surveillance
-des établissements psychiatriques cantonaux d’étudier, de présenter et
-de préaviser les projets.
 Centre médicopsychologique
 a) Principe
+
+…15)
 
 Art. 4 1 Le Centre médico-psychologique est un établissement cantonal
 sans personnalité juridique.
@@ -126,9 +125,9 @@ et le Centre médico-psychologique.
 2
 
 Les unités de soins psychiatriques sont des établissements hospitaliers
-au sens de la loi sur les hôpitaux5). Demeurent réservées les unités de
-vie de psychogériatrie soumises à la législation sur l'organisation
-gérontologique.13)
+au sens de la loi sur les établissements hospitaliers5). Demeurent
+réservées les unités de vie de psychogériatrie soumises à la législation
+sur l'organisation gérontologique.13)16)
 b) Moyens
 
 Art. 9 Pour accomplir leurs tâches, les unités de soins psychiatriques
@@ -216,16 +215,8 @@ sur l'organisation gérontologique.13)
 
 810.511.1
 
-Unité hospitalière
-de soins aigus
-
-Art. 13a11) La prise en charge des soins psychiatriques aigus et des
-mesures de privation de liberté à des fins d'assistance est assurée par
-une unité hospitalière de soins aigus dénommée "Unité hospitalière
-médico-psychologique" dont l'exploitation est confiée à l'Hôpital du Jura
-sur la base d'un contrat de droit administratif.
+Art. 13a11)15)
 SECTION 4 : Bâtiments, équipement, personnel
-
 Bâtiments,
 équipement
 
@@ -238,16 +229,14 @@ L’Etat peut louer des bâtiments pour autant que cette solution soit plus
 avantageuse sur le plan financier.
 3
 
-La procédure d’élaboration des projets et d’octroi des crédits est régie
-par la législation hospitalière.
 Personnel
 a) Médecinschefs,
 administrateur
 
-Art. 15 1 Le Gouvernement nomme l'administrateur et les médecinschefs des unités psychiatriques, à l'exclusion du médecin-chef de l'Unité
-hospitalière médico-psychologique, après avoir soumis leurs
-candidatures au préavis de la commission de gestion et de
-surveillance.12)
+Demeure réservé le financement des unités confiées à des tiers.16)
+
+Art. 15 1 Le Gouvernement nomme l'administrateur et les médecinschefs des unités psychiatriques dont la gestion n'est pas confiée à des
+tiers.12)16)
 2
 
 Les rapports de service entre l'Etat et les médecins-chefs sont réglés
@@ -272,11 +261,6 @@ jurassiennes de soins et des services d’aide et de soins à domicile.
 Les chefs de clinique et médecins-assistants sont engagés par un
 contrat de droit administratif qui s’inspire du contrat-type de travail pour
 les médecins-assistants7).
-
-5
-
-810.511.1
-
 4
 
 Les temporaires, auxiliaires et stagiaires sont engagés sur la base d’un
@@ -286,6 +270,11 @@ contrat de travail relevant du Code des obligations8).
 Le personnel médical et soignant est engagé par le chef du
 Département sur proposition du ou des médecins-chefs et de
 l’administrateur des unités de soins psychiatriques.
+
+5
+
+810.511.1
+
 c) Création de
 postes
 
@@ -301,24 +290,13 @@ Demeurent réservés les cas des unités dont l'exploitation est confiée à
 des tiers ainsi que les unités de vie de psychogériatrie soumises à la
 législation sur l'organisation gérontologique.11)13)
 SECTION 5 : Financement et gestion
-Dépenses de
-construction et
-d'équipement
-
-Art. 18 1 Les dépenses de construction et d’équipement en matière de
-structures psychiatriques du secteur public sont entièrement assumées
-par I'Etat, conformément aux dispositions de l’article 78 de la loi sur les
-hôpitaux5).13)
-2
-
-Demeurent réservées les dispositions constitutionnelles en matière de
-compétences financières.
+Art. 1815)
 Dépenses
 d'exploitation
 
 Art. 1912) 1 L'Etat supporte les excédents de charges résultant de
-l’exploitation des structures psychiatriques, conformément à l’article 79
-de la loi sur les hôpitaux5).
+l’exploitation des structures psychiatriques dont la gestion n'est pas
+confiée à des tiers.16)
 2
 
 Le Gouvernement règle, dans le cadre du contrat de droit administratif
@@ -332,17 +310,17 @@ Art. 20 Les rapports entre les unités de soins psychiatriques et leurs
 usagers sont précisés dans un règlement interne soumis à l’approbation
 du Département.
 
-6
-
-810.511.1
-
 Responsabilité
 
 Art. 2112) L’Etat répond du dommage causé sans droit par le personnel
 des unités, à l'exclusion de celles dont l'exploitation est confiée à des
 tiers.
-SECTION 7 : Disposition finale
 
+6
+
+810.511.1
+
+SECTION 7 : Disposition finale
 Entrée en
 vigueur
 
@@ -394,5 +372,13 @@ Abrogé par le ch. l de l'ordonnance du 16 août 2011, en vigueur depuis le 1er 
 7
 
 810.511.1
+
+15)
+
+Abrogé par l'art. 62 de l'ordonnance du 20 mars 2012 sur les établissements
+hospitaliers, en vigueur depuis le 1er mai 2012 (RSJU 810.111.1)
+16)
+Nouvelle teneur selon l'art. 62 de l'ordonnance du 20 mars 2012 sur les
+établissements hospitaliers, en vigueur depuis le 1er mai 2012 (RSJU 810.111.1)
 
 8
