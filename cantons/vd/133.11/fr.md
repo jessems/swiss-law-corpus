@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.11"
 title: "LOI sur la police cantonale"
 lang: "fr"
-version: "2012-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/57323957-b54d-4754-bf4a-b107662a4f7b/html"
+version: "2012-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/59439ee1-d655-4603-b81f-83346f5292a6/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21548"
 format: "portal-html"
 ---
@@ -261,13 +261,40 @@ décrète
 
 <sup>4</sup> …
 
+###### Art. 21a Recherches préliminaires secrètes[^35]
+
+<sup>1</sup> Avant l'ouverture d'une instruction pénale par le Ministère public, la police cantonale peut mener des recherches préliminaires de façon secrète, aux conditions suivantes :
+
+- a. des soupçons suffisants laissent penser qu'une infraction pourrait être commise ;
+- b. la gravité ou la particularité de l'infraction visée justifie l'emploi de la méthode ;
+- c. d'autres moyens employés jusqu'alors n'ont pas abouti ou les recherches envisageables, à défaut d'être secrètes, n'auraient aucune chance d'aboutir ou seraient excessivement difficiles.
+
+<sup>2</sup> Seul un membre de la police judiciaire peut procéder à des recherches préliminaires de façon secrète.
+
+<sup>3</sup> Le commandant de la police cantonale peut doter le policier d'une identité d'emprunt.
+
+<sup>4</sup> La mise en œuvre des recherches préliminaires entreprises par la police cantonale repose sur une autorisation du Tribunal des mesures de contrainte, sollicitée par l'intermédiaire du Ministère public.
+
+<sup>5</sup> Sous réserve des dispositions précitées, les articles 141, 151 et 286 à 298 CPP[^36] s'appliquent par analogie.
+
+###### Art. 21b Observation préventive[^37]
+
+<sup>1</sup> Avant l'ouverture d'une instruction pénale par le Ministère public, la police cantonale peut observer secrètement des personnes, des choses et des lieux librement accessibles et effectuer des enregistrements audio et vidéo aux conditions suivantes :
+
+- a. elle dispose d'indices concrets laissant présumer que des crimes ou des délits pourraient être commis ;
+- b. d'autres formes d'investigations n'auraient aucune chance d'aboutir ou seraient excessivement difficiles.
+
+<sup>2</sup> Si l'observation préventive nécessite d'effectuer des enregistrements audio et/ou vidéo, l'autorisation du Ministère public est nécessaire dès la mise en oeuvre de ces moyens par la police cantonale. Le Ministère public détermine la durée de la mesure, qui peut être renouvelée.
+
+<sup>3</sup> Sous réserve des dispositions précitées, les articles 141, 282 et 283 CPP[^36] s'appliquent par analogie.
+
 ###### Art. 22 Droit d'intervenir d'urgence dans un domicile
 
 <sup>1</sup> S'il apparaît qu'il se commet dans un domicile un crime ou délit ou un désordre grave, ou si l'on appelle au secours de l'intérieur, les fonctionnaires de police sont en droit d'y pénétrer, au besoin par la force, pour porter secours, rétablir l'ordre et appréhender l'auteur.
 
 <sup>2</sup> Les dispositions du Code de procédure pénale sont réservées.
 
-###### Art. 23 Accès aux lieux ouverts au public[^35]
+###### Art. 23 Accès aux lieux ouverts au public[^38]
 
 <sup>1</sup> Les fonctionnaires de police ont accès en tout temps, pour les besoins du service, aux lieux, manifestations et établissements ouverts au public.
 
@@ -293,7 +320,7 @@ décrète
 
 <sup>2</sup> Le fonctionnaire de police qui a fait usage de son arme en avise dès que possible ses supérieurs. Il leur adresse un rapport circonstancié à l'intention du commandant de la police cantonale.
 
-###### Art. 26a Protection de la personnalité[^36]
+###### Art. 26a Protection de la personnalité[^39]
 
 <sup>1</sup> Lorsqu'un fonctionnaire de police encourt des risques personnels ou pour sa famille du fait de sa mission, le commandant de la police cantonale prend les dispositions utiles pour protéger la personnalité de l'intéressé.
 
@@ -303,13 +330,13 @@ décrète
 
 # Chapitre IV Résolution des conflits
 
-###### Art. 27 Grève[^37]
+###### Art. 27 Grève[^40]
 
 <sup>1</sup> Les fonctionnaires de police ne peuvent recourir à la grève.
 
 <sup>2</sup> Est considéré comme grève tout débrayage ou arrêt de travail, sous quelque forme que ce soit.
 
-###### Art. 28 Lien entre les associations et le Conseil d'Etat[^38]
+###### Art. 28 Lien entre les associations et le Conseil d'Etat[^41]
 
 <sup>1</sup> Les associations représentant les fonctionnaires de police sont reconnues par le Conseil d'Etat dès le moment où leur taux de représentativité dépasse les 40% du secteur ou de l'entité administrative concernée au sein de la police cantonale.
 
@@ -317,7 +344,7 @@ décrète
 
 <sup>3</sup> Elles sont associées directement et dès le départ à tout projet visant à modifier le statut des fonctionnaires de police assermentés ou ayant une incidence importante sur leurs conditions sociales, salariales ou professionnelles.
 
-###### Art. 29 Négociation et médiation[^39]
+###### Art. 29 Négociation et médiation[^42]
 
 <sup>1</sup> Les conflits collectifs de travail sont réglés par la négociation.
 
@@ -325,9 +352,9 @@ décrète
 
 <sup>3</sup> Un ou plusieurs médiateurs sont désignés, d'un commun accord entre les parties.
 
-###### Art. 30 Arbitrage[^40]
+###### Art. 30 Arbitrage[^43]
 
-<sup>1</sup> En cas d'échec de la médiation, les parties se soumettent à une procédure d'arbitrage, au sens de la loi sur la prévention et le règlement des conflits collectifs[^41] .
+<sup>1</sup> En cas d'échec de la médiation, les parties se soumettent à une procédure d'arbitrage, au sens de la loi sur la prévention et le règlement des conflits collectifs[^44] .
 
 <sup>2</sup> Selon la nature et l'importance du litige, les parties désignent un arbitre unique ou trois arbitres. Dans ce dernier cas, chaque partie désigne un arbitre. Les deux arbitres désignés choisissent un surarbitre.
 
@@ -339,7 +366,7 @@ décrète
 
 <sup>6</sup> Les parties concluent une clause compromissoire réglant notamment les modalités de désignation du ou des arbitres et la procédure d'arbitrage applicable.
 
-###### Art. 31 …[^42]
+###### Art. 31 …[^45]
 
 # Chapitre V Organisation
 
@@ -365,7 +392,7 @@ décrète
 
 <sup>4</sup> La gendarmerie et la police de sûreté détachent dans les services généraux les fonctionnaires de police nécessaires. Ces fonctionnaires restent portés sur les contrôles de leurs corps respectifs.
 
-###### Art. 35 Gendarmerie[^43] – a) Caractère militaire ; uniforme
+###### Art. 35 Gendarmerie[^46] – a) Caractère militaire ; uniforme
 
 <sup>1</sup> Le corps de la gendarmerie est organisé selon des principes militaires.
 
@@ -387,7 +414,7 @@ décrète
 - 2. des services spécialisés;
 - 3. des postes répartis dans le canton et chargés de la police générale.
 
-###### Art. 38 d) Loyers des postes[^44]
+###### Art. 38 d) Loyers des postes[^47]
 
 <sup>1</sup> Les loyers des postes sont à la charge de l'Etat.
 
@@ -399,7 +426,7 @@ décrète
 
 <sup>2</sup> Ils reçoivent une indemnité de logement et, lors des transferts, une indemnité de déménagement dont le Conseil d'Etat fixe le montant et les modalités.
 
-###### Art. 40 …[^45]
+###### Art. 40 …[^48]
 
 ###### Art. 41 Police de sûreté – a) Attributions
 
@@ -422,7 +449,7 @@ décrète
 
 <sup>3</sup> La police de sûreté accomplit son service en tenue civile.
 
-# Chapitre VI Dispositions transitoires et finales[^46]
+# Chapitre VI Dispositions transitoires et finales[^49]
 
 ###### Art. 43 Dispositions d'application
 
@@ -432,7 +459,7 @@ décrète
 
 <sup>1</sup> La loi sur l'organisation de la police cantonale du 26 mai 1943, modifiée par la loi du 17 décembre 1946, par la loi du 17 décembre 1947 de coordination de diverses lois vaudoises avec la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales, par la loi du 12 décembre 1951 sur la Caisse de pensions de l'Etat de Vaud et par les lois du 8 septembre 1954 et du 19 novembre 1956 est abrogée.
 
-###### Art. 44a Disposition transitoire[^47]
+###### Art. 44a Disposition transitoire[^50]
 
 <sup>1</sup> Dans un délai de deux ans à compter de l'entrée en vigueur de l'article 1b, les frais d'intervention de la police cantonale liés à certaines manifestations peuvent faire l'objet d'une exonération décidée par le Conseil d'Etat.
 
@@ -474,20 +501,22 @@ décrète
 [^32]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18g; entrée en vigueur au 01.01.2003)
 [^33]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 18h; entrée en vigueur au 01.01.2003)
 [^34]: Historique: Modif. 9 du 19.05.2009 (Abrogation Al. 1,4; entrée en vigueur au 01.01.2011; Modification Al. 2; entrée en vigueur au 01.01.2011)
-[^35]: Historique: Modif. 9 du 19.05.2009 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
-[^36]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 26a; entrée en vigueur au 01.01.2003) / Modif. 7 du 05.04.2005 (Introduction Al. 3; entrée en vigueur au 15.06.2005) / Modif. 9 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2,3; entrée en vigueur au 01.01.2011)
-[^37]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 27; entrée en vigueur au 01.01.2003)
-[^38]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 28; entrée en vigueur au 01.01.2003)
-[^39]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 29; entrée en vigueur au 01.01.2003)
-[^40]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 30; entrée en vigueur au 01.01.2003)
-[^41]: Loi du 28.10.2003 sur la prévention et le règlement des conflits collectifs (BLV 821.01)
-[^42]: Historique: Modif. 5 du 21.05.2002 (Abrogation Art. 31; entrée en vigueur au 01.01.2003)
-[^43]: Historique: Modif. 11 du 13.09.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012)
-[^44]: Historique: Modif. 2 du 23.11.1982 (Modification Art. 38; entrée en vigueur au 01.01.1983)
-[^45]: Historique: Modif. 11 du 13.09.2011 (Abrogation Art. 40; entrée en vigueur au 01.01.2012)
-[^46]: Historique: Modif. 8 du 31.03.2009 (Modification ; entrée en vigueur au 01.07.2009)
-[^47]: Historique: Modif. 8 du 31.03.2009 (Introduction Art. 44a; entrée en vigueur au 01.07.2009)
-[^48]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
-[^49]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
-[^50]: Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (BLV 172.43)
-[^51]: Code de procédure pénale suisse du 05.10.2007 (RS 312.0)
+[^35]: Historique: Modif. 13 du 21.02.2012 (Introduction Art. 21a; entrée en vigueur au 01.05.2012)
+[^36]: Code de procédure pénale suisse du 05.10.2007 (RS 312.0)
+[^37]: Historique: Modif. 13 du 21.02.2012 (Introduction Art. 21b; entrée en vigueur au 01.05.2012)
+[^38]: Historique: Modif. 9 du 19.05.2009 (Abrogation Al. 2; entrée en vigueur au 01.01.2011)
+[^39]: Historique: Modif. 5 du 21.05.2002 (Introduction Art. 26a; entrée en vigueur au 01.01.2003) / Modif. 7 du 05.04.2005 (Introduction Al. 3; entrée en vigueur au 15.06.2005) / Modif. 9 du 19.05.2009 (Modification Al. 1; entrée en vigueur au 01.01.2011; Abrogation Al. 2,3; entrée en vigueur au 01.01.2011)
+[^40]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 27; entrée en vigueur au 01.01.2003)
+[^41]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 28; entrée en vigueur au 01.01.2003)
+[^42]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 29; entrée en vigueur au 01.01.2003)
+[^43]: Historique: Modif. 5 du 21.05.2002 (Modification Art. 30; entrée en vigueur au 01.01.2003)
+[^44]: Loi du 28.10.2003 sur la prévention et le règlement des conflits collectifs (BLV 821.01)
+[^45]: Historique: Modif. 5 du 21.05.2002 (Abrogation Art. 31; entrée en vigueur au 01.01.2003)
+[^46]: Historique: Modif. 11 du 13.09.2011 (Modification Al. 2; entrée en vigueur au 01.01.2012)
+[^47]: Historique: Modif. 2 du 23.11.1982 (Modification Art. 38; entrée en vigueur au 01.01.1983)
+[^48]: Historique: Modif. 11 du 13.09.2011 (Abrogation Art. 40; entrée en vigueur au 01.01.2012)
+[^49]: Historique: Modif. 8 du 31.03.2009 (Modification ; entrée en vigueur au 01.07.2009)
+[^50]: Historique: Modif. 8 du 31.03.2009 (Introduction Art. 44a; entrée en vigueur au 01.07.2009)
+[^51]: Constitution fédérale de la Confédération suisse du 18.04.1999, RS 101
+[^52]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
+[^53]: Loi du 18.06.2013 sur la Caisse de pensions de l'Etat de Vaud (BLV 172.43)
