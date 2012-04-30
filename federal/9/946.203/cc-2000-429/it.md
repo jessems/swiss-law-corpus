@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordinanza del 2 ottobre 2000 che istituisce provvedimenti nei confronti delle persone e delle organizzazioni legate a Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban"
 lang: "it"
-version: "2012-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120319/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120319-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordinanza
 che istituisce provvedimenti nei confronti
 delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban1
-del 2 ottobre 2000 (Stato 19 marzo 2012)
+del 2 ottobre 2000 (Stato 1° maggio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20022 sull’applicazione di
@@ -40,31 +40,31 @@ Taliban.
 
 federale del 13 dicembre 19968 sul controllo dei beni a duplice impiego e la legge
 del 13 dicembre 19969 sul materiale bellico con le relative ordinanze d’esecuzione.
-Art. 1a10
 
 RU 2000 2642
 1
-Nuovo testo giusta il n. I dell’O del 1° mag. 2002 (RU 2002 1646).
+Nuovo testo giusta il n. I dell’O del 1° mag. 2002, in vigore dal 2 mag. 2002
+(RU 2002 1646).
 2
 RS 946.231
 3
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3955).
 4
-Nuovo testo giusta il n. I dell’O dell’11 apr. 2001 (RU 2001 1353).
+Nuovo testo giusta il n. I dell’O dell’11 apr. 2001, in vigore dal 12 apr. 2001
+(RU 2001 1353).
 5
-Nuovo testo giusta il n. I dell’O del 1° mag. 2002 (RU 2002 1646).
+Nuovo testo giusta il n. I dell’O del 1° mag. 2002, in vigore dal 2 mag. 2002
+(RU 2002 1646).
 6
-Abrogato dal n. I dell’O del 1° mag. 2002 (RU 2002 1646).
+Abrogato dal n. I dell’O del 1° mag. 2002, con effetto dal 2 mag. 2002 (RU 2002 1646).
 7
-Nuovo testo giusta il n. I dell’O del 1° mag. 2002 (RU 2002 1646).
+Nuovo testo giusta il n. I dell’O del 1° mag. 2002, in vigore dal 2 mag. 2002
+(RU 2002 1646).
 8
 RS 946.202
 9
 RS 514.51
-10
-Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogato dal n. I dell’O del
-1° mag. 2002 (RU 2002 1646).
 
 1
 
@@ -72,6 +72,7 @@ Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogato dal n.
 
 Commercio con l’estero
 
+Art. 1a10
 Art. 211
 Art. 2a e 2b12
 Art. 313
@@ -109,13 +110,8 @@ capoverso 1 devono dichiararli senza indugio alla SECO.15
 3 La dichiarazione deve indicare il nome del beneficiario, l’oggetto e l’importo degli
 
 averi e delle risorse economiche bloccati.16
-Art. 4a17
 
-Entrata in Svizzera e transito
-
-1 L’entrata in Svizzera e il transito attraverso la Svizzera sono vietati alle persone
-
-fisiche menzionate nell’allegato 2.18
+10
 11
 12
 13
@@ -123,28 +119,35 @@ fisiche menzionate nell’allegato 2.18
 
 15
 16
-17
-18
 
 2
 
-Abrogato dal n. I dell’O del 1° mag. 2002 (RU 2002 1646).
+Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogato dal n. I dell’O del
+1° mag. 2002, con effetto dal 2 mag. 2002 (RU 2002 1646).
+Abrogato dal n. I dell’O del 1° mag. 2002, con effetto dal 2 mag. 2002 (RU 2002 1646).
 Introdotti dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogati dal n. I dell’O del
-1° mag. 2002 (RU 2002 1646).
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004 (RU 2004 2579).
+1° mag. 2002, con effetto dal 2 mag. 2002 (RU 2002 1646).
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004
+(RU 2004 2579).
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto
 conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell’O del 18 mag. 2004 (RU 2004 2579).
-Introdotto dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
-Introdotto dal n. I dell’O dell’11 apr. 2001 (RU 2001 1353).
-Nuovo testo giusta il n. I dell’O del 1° mag. 2002 (RU 2002 1646).
+Nuovo testo giusta il n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004
+(RU 2004 2579).
+Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2579).
 
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
 
+Art. 4a17
+
 946.203
 
+Entrata in Svizzera e transito
+
+1 L’entrata in Svizzera e il transito attraverso la Svizzera sono vietati alle persone
+
+fisiche menzionate nell’allegato 2.18
 2 L’Ufficio
 
 federale della migrazione19 può, in conformità con le decisioni del
@@ -180,27 +183,32 @@ istituti finanziari;
 d.22 risorse economiche: i valori patrimoniali di ogni genere, indipendentemente
 dal fatto che siano materiali o immateriali, mobili o immobili, in particolare
 gli immobili e i beni di lusso, fatti salvi gli averi di cui alla lettera b;
-e.23 blocco delle risorse economiche: l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
 
+17
+18
 19
 20
 21
 22
-23
 
+Introdotto dal n. I dell’O dell’11 apr. 2001, in vigore dal 12 apr. 2001 (RU 2001 1353).
+Nuovo testo giusta il n. I dell’O del 1° mag. 2002, in vigore dal 2 mag. 2002
+(RU 2002 1646).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Introdotto dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2001 (RU 2002 155).
-Introdotta dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
-Introdotta dal n. I dell’O del 18 mag. 2004 (RU 2004 2579).
+Introdotto dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2579).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2001, in vigore dal 1° dic. 2001
+(RU 2002 155).
+Introdotta dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2579).
 
 3
 
 946.203
-Art. 5a24
 
 Commercio con l’estero
+
+e.23 blocco delle risorse economiche: l’impedimento del loro impiego per acquisire averi, merci o servizi, ivi comprese la vendita, la locazione o la costituzione in pegno di tali risorse.
+Art. 5a24
 
 Controllo
 
@@ -229,6 +237,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 3 ottobre 2000.
 
+23
 24
 25
 26
@@ -236,23 +245,25 @@ La presente ordinanza entra in vigore il 3 ottobre 2000.
 
 4
 
+Introdotta dal n. I dell’O del 18 mag. 2004, in vigore dal 20 mag. 2004 (RU 2004 2579).
 Introdotto dal n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3955).
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3955).
-Abrogati dal n. I dell’O del 30 ott. 2002 (RU 2002 3955).
+Abrogati dal n. I dell’O del 30 ott. 2002, con effetto dal 1° gen. 2003 (RU 2002 3955).
 Nuovo testo giusta il n. I dell’O del 30 ott. 2002, in vigore dal 1° gen. 2003
 (RU 2002 3955).
 
+946.203
+
 Provvedimenti nei confronti delle persone e delle organizzazioni legate a
 Osama bin Laden, al gruppo «Al-Qaïda» o ai Taliban
-
-946.203
 
 Allegato 128
 
 28
 
-Abrogato dal n. III cpv. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
+Abrogato dal n. III cpv. 1 dell’O del 1° mag. 2002, con effetto dal 2 mag. 2002
+(RU 2002 1646).
 
 5
 
@@ -289,7 +300,8 @@ www.un.org/sc/committees/1988/list.shtml
 6
 
 Nuovo testo giusta il n. I dell'O del DFE del 6 mar. 2012, in vigore dal 19 mar. 2012
-(RU 2012 1031).
+(RU 2012 1031). Vedi anche le mod. del 27 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 2415).
 L’aggiornamento dell’all. 2 è pubblicato ogni sei mesi nella RU. Il testo completo
 dell’all. 2 nella sua ultima versione aggiornata e le modifiche successive possono
 essere ottenuti presso la Segreteria di Stato dell’economia (SECO), Sanzioni, Holzikofenweg 36, 3003 Berna. L’all. 2 e le sue modifiche si possono consultare anche all’indirizzo
@@ -5553,7 +5565,7 @@ Allegato 330
 30
 
 Introdotto dal n. II cpv. 2 dell’O dell’11 apr. 2001 (RU 2001 1353). Abrogato dal
-n. III cpv. 1 dell’O del 1° mag. 2002 (RU 2002 1646).
+n. III cpv. 1 dell’O del 1° mag. 2002, con effetto dal 2 mag. 2002 (RU 2002 1646).
 
 115
 

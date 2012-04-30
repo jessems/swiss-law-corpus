@@ -4,8 +4,8 @@ sr: "946.203"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/429"
 title: "Ordonnance du 2 octobre 2000 instituant des mesures à l'encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban"
 lang: "fr"
-version: "2012-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120319-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/429/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-429-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ au groupe «Al-Qaïda» ou aux Taliban1
 
 946.203
 
-du 2 octobre 2000 (Etat le 19 mars 2012)
+du 2 octobre 2000 (Etat le 1er mai 2012)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi fédérale du 22 mars 2002 sur l’application de sanctions
@@ -43,27 +43,35 @@ et morales, aux groupes ou aux entités cités à l’annexe 2 sont interdits.7
 
 le contrôle des biens8, la loi fédérale du 13 décembre 1996 sur le matériel de guerre9
 ainsi que leurs ordonnances d’application ne sont pas applicables.
+Art. 1a10
 
 RO 2000 2642
 1
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2002 (RO 2002 1646).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 2 mai 2002
+(RO 2002 1646).
 2
 RS 946.231
 3
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3955).
 4
-Nouvelle teneur selon le ch. I de l’O du 11 avril 2001 (RO 2001 1353).
+Nouvelle teneur selon le ch. I de l’O du 11 avril 2001, en vigueur depuis le 12 avril 2001
+(RO 2001 1353).
 5
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2002 (RO 2002 1646).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 2 mai 2002
+(RO 2002 1646).
 6
-Abrogé par le ch. I de l’O du 1er mai 2002 (RO 2002 1646).
+Abrogé par le ch. I de l’O du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
 7
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2002 (RO 2002 1646).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 2 mai 2002
+(RO 2002 1646).
 8
 RS 946.202
 9
 RS 514.51
+10
+Introduit par le ch. I de l’O du 11 avril 2001 (RO 2001 1353). Abrogé par le ch. I de l’O
+du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
 
 1
 
@@ -71,7 +79,6 @@ RS 514.51
 
 Commerce extérieur
 
-Art. 1a10
 Art. 211
 Art. 2a et 2b12
 Art. 313
@@ -107,7 +114,6 @@ dont il faut admettre qu’elles tombent sous le coup du gel des ressources éco
 
 avoirs et des ressources économiques gelés.15
 
-10
 11
 12
 13
@@ -116,14 +122,15 @@ avoirs et des ressources économiques gelés.15
 
 2
 
-Introduit par le ch. I de l’O du 11 avril 2001 (RO 2001 1353). Abrogé par le ch. I de l’O
-du 1er mai 2002 (RO 2002 1646).
-Abrogé par le ch. I de l’O du 1er mai 2002 (RO 2002 1646).
+Abrogé par le ch. I de l’O du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
 Introduits par le ch. I de l’O du 11 avril 2001 (RO 2001 1353). Abrogés par le ch. I de l’O
-du 1er mai 2002 (RO 2002 1646).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004 (RO 2004 2579).
-Nouvelle teneur selon le ch. I de l’O du 18 mai 2004 (RO 2004 2579).
-Introduit par le ch. I de l’O du 18 mai 2004 (RO 2004 2579).
+du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
+(RO 2004 2579).
+Nouvelle teneur selon le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
+(RO 2004 2579).
+Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
+(RO 2004 2579).
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
@@ -171,26 +178,26 @@ parts à des fonds ou à d’autres ressources financières et tout autre instru
 de financement des exportations;
 c.
 
-Gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
-l’utilisation des avoirs, à l’exception des actions administratives normales
-effectuées par des instituts financiers;
-
-d.21 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. b;
-
 16
 17
 18
 19
 20
-21
 
-Introduit par le ch. I de l’O du 11 avril 2001 (RO 2001 1353).
-Nouvelle teneur selon le ch. I de l’O du 1er mai 2002 (RO 2002 1646).
+Gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
+l’utilisation des avoirs, à l’exception des actions administratives normales
+effectuées par des instituts financiers;
+
+Introduit par le ch. I de l’O du 11 avril 2001, en vigueur depuis le 12 avril 2001
+(RO 2001 1353).
+Nouvelle teneur selon le ch. I de l’O du 1er mai 2002, en vigueur depuis le 2 mai 2002
+(RO 2002 1646).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Introduit par le ch. I de l’O du 18 mai 2004 (RO 2004 2579).
-Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001 (RO 2002 155).
-Introduite par le ch. I de l’O du 18 mai 2004 (RO 2004 2579).
+Introduit par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
+(RO 2004 2579).
+Nouvelle teneur selon le ch. I de l’O du 30 nov. 2001, en vigueur depuis le 1er déc. 2001
+(RO 2002 155).
 
 3
 
@@ -198,6 +205,7 @@ Introduite par le ch. I de l’O du 18 mai 2004 (RO 2004 2579).
 
 Commerce extérieur
 
+d.21 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. b;
 e.22 gel des ressources économiques: toute action visant à empêcher leur utilisation afin d’obtenir des avoirs, des biens ou des services de quelque manière
 que ce soit, y compris par leur vente, leur location ou leur hypothèque.
 Art. 5a23
@@ -231,6 +239,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 3 octobre 2000.
 
+21
 22
 23
 24
@@ -239,12 +248,15 @@ La présente ordonnance entre en vigueur le 3 octobre 2000.
 
 4
 
-Introduite par le ch. I de l’O du 18 mai 2004 (RO 2004 2579).
+Introduite par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
+(RO 2004 2579).
+Introduite par le ch. I de l’O du 18 mai 2004, en vigueur depuis le 20 mai 2004
+(RO 2004 2579).
 Introduit par le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3955).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3955).
-Abrogés par le ch. I de l’O du 30 oct. 2002 (RO 2002 3955).
+Abrogés par le ch. I de l’O du 30 oct. 2002, avec effet au 1er janv. 2003 (RO 2002 3955).
 Nouvelle teneur selon le ch. I de l’O du 30 oct. 2002, en vigueur depuis le 1er janv. 2003
 (RO 2002 3955).
 
@@ -257,7 +269,8 @@ Annexe 127
 
 27
 
-Abrogée par le ch. III al. 1 de l’O du 1er mai 2002 (RO 2002 1646).
+Abrogée par le ch. III al. 1 de l’O du 1er mai 2002, avec effet au 2 mai 2002
+(RO 2002 1646).
 
 5
 
@@ -295,12 +308,13 @@ www.un.org/french/sc/committees/1988/list.shtml
 
 6
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 6 mars 2012, en vigueur depuis le 19
-mars 2012 (RO 2012 1031).
-Une mise à jour de l’annexe 2 est publiée au RO tous les six mois. La version la plus récente du texte complet de l’annexe 2 ainsi que les modifications subséquentes peuvent
-être obtenues auprès du Secrétariat d’Etat à l’économie (SECO), Secteur Sanctions, Holzikofenweg 36, 3003 Berne. L’annexe 2 et ses modifications peuvent également être consultées à l’adresse Internet suivante: www.seco.admin.ch > Thèmes > Politique économique extérieure > Sanctions / Embargos > Sanctions de la Suisse > Mesures à l’encontre de
-personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban.
-Seule la version imprimée fait foi.
+Nouvelle teneur selon le ch. I de l’O du DFE du 6 mars 2012 (RO 2012 1031). Voir aussi
+les mod. du 27 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 2415).
+Une mise à jour de l’annexe 2 est publiée au RO tous les six mois. Sa version la plus récente ainsi que ses mod. subséquentes peuvent être obtenues auprès du Secrétariat d’Etat
+à l’économie (SECO), Secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consultées à
+l’adresse suivante: www.seco.admin.ch > Thèmes > Politique économique extérieure >
+Sanctions / Embargos > Sanctions de la Suisse > Mesures à l’encontre de personnes et entités liées à Oussama ben Laden, au groupe «Al-Qaïda» ou aux Taliban. Seule la version
+imprimée fait foi.
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
@@ -1702,6 +1716,8 @@ TI.M.26.01. Name: 1: AMIR KHAN 2: MOTAQI 3: na 4: na
 Title: Mullah Designation: a) Minister of Education under the Taliban regime
 b) Taliban representative in UN-led talks under the Taliban regime DOB: Approximately 1968 POB: a) Zurmat District, Paktia Province, Afghanistan b) Shin Kalai
 village, Nad-e-Ali District, Helmand Province, Afghanistan Good quality a.k.a.:
+Amir Khan Muttaqi Low quality a.k.a.: na Nationality: Afghan Passport no.: na
+National identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on
 32
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -1709,8 +1725,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-Amir Khan Muttaqi Low quality a.k.a.: na Nationality: Afghan Passport no.: na
-National identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on
 3 Sep. 2003, 21 Sep. 2007, 29 Nov. 2011) Other information: Member of the
 Taliban Supreme Council as at June 2007. Believed to be in Afghanistan/Pakistan
 border area. Belongs to Sulaimankhel tribe. Review pursuant to Security Council
@@ -1752,14 +1766,14 @@ Pakistan DOB: 1958 POB: Zere Kohi area, Shindand District, Farah Province,
 Afghanistan Good quality a.k.a.: na Low quality a.k.a.: Najib Ullah Nationality:
 Afghan Passport no.: Afghan passport number 000737, issued on 20 Oct. 1996
 National identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on
+3 Sep. 2003, 25 Jul. 2006, 23 Apr. 2007, 21 Sep. 2007, 29 Nov. 2011) Other
+information: Member of Taliban Peshawar Military Council as at 2010. Believed to
 33
 
 946.203
 
 Commerce extérieur
 
-3 Sep. 2003, 25 Jul. 2006, 23 Apr. 2007, 21 Sep. 2007, 29 Nov. 2011) Other
-information: Member of Taliban Peshawar Military Council as at 2010. Believed to
 be in Afghanistan/Pakistan border area. Review pursuant to Security Council resolution 1822 (2008) was concluded on 21 Jul. 2010.
 TI.N.13.01. Name: 1: MOHAMMAD 2: NAIM BARICH 3: na 4: na
 Title: Mullah Designation: Deputy Minister of Civil Aviation under the Taliban
@@ -1798,6 +1812,8 @@ Title: Mufti Designation: First Secretary, Taliban Consulate General, Karachi,
 Pakistan DOB: Approximately 1963 POB: Ghazni Province, Afghanistan Good
 quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na
 National identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on
+3 Sep. 2003, 21 Sep. 2007, 29 Nov. 2011) Other information: Review pursuant to
+Security Council resolution 1822 (2008) was concluded on 29 Jul. 2010.
 34
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -1805,8 +1821,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-3 Sep. 2003, 21 Sep. 2007, 29 Nov. 2011) Other information: Review pursuant to
-Security Council resolution 1822 (2008) was concluded on 29 Jul. 2010.
 TI.N.154.11. Name: 1: MALIK 2: NOORZAI 3: na 4: na
 Title: Haji Designation: na DOB: a) 1957 b) 1960 POB: na Good quality a.k.a.:
 Hajji Malik Noorzai; Hajji Malak Noorzai; Haji Malek Noorzai Low quality a.k.a.:
@@ -1840,16 +1854,16 @@ Rawud District, Uruzgan Province, Afghanistan b) Noori village, Maiwand District
 Kandahar Province, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na
 Nationality: Afghan Passport no.: na National identification no.: na Address: na
 Listed on: 31 Jan. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007, 29 Nov. 2011)
+Other information: Left eye missing. Brother-in-law of Ahmad Jan Akhundzada
+Shukoor Akhundzada (TI.A.109.01). Believed to be in Afghanistan/Pakistan border
+area. Belongs to Hotak tribe. Review pursuant to Security Council resolution 1822
+(2008) was concluded on 27 Jul. 2010.
 35
 
 946.203
 
 Commerce extérieur
 
-Other information: Left eye missing. Brother-in-law of Ahmad Jan Akhundzada
-Shukoor Akhundzada (TI.A.109.01). Believed to be in Afghanistan/Pakistan border
-area. Belongs to Hotak tribe. Review pursuant to Security Council resolution 1822
-(2008) was concluded on 27 Jul. 2010.
 TI.O.88.01. Name: 1: ABDUL JABBAR 2: OMARI 3: na 4: na
 Title: Maulavi Designation: Governor of Baghlan Province under the Taliban
 regime DOB: Approximately 1958 POB: Zabul Province, Afghanistan Good quality a.k.a.: na Low quality a.k.a.: a) Mullah Jabbar b) Muawin Jabbar Nationality:
@@ -1887,17 +1901,19 @@ Other information: Deputy to Mullah Mohammed Omar (TI.O.4.01). Review
 pursuant to Security Council resolution 1822 (2008) was concluded on 21 Jul. 2010.
 TI.A.107.01. Name: 1: AMINULLAH 2: AMIN 3: QUDDUS 4: na
 Title: Maulavi Designation: Governor of Saripul Province under the Taliban regime
-DOB: Approximately 1973 POB: Loy Karez village, Spin Boldak District, Kanda36
+DOB: Approximately 1973 POB: Loy Karez village, Spin Boldak District, Kandahar Province, Afghanistan Good quality a.k.a.: a) Muhammad Yusuf b) Aminullah
+Amin (previously listed as) Low quality a.k.a.: na Nationality: Afghan Passport
+no.: na National identification no.: na Address: na Listed on: 23 Feb. 2001
+(amended on 3 Sep. 2003, 21 Sep. 2007, 29 Nov. 2011) Other information: Mem-
+
+36
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-har Province, Afghanistan Good quality a.k.a.: a) Muhammad Yusuf b) Aminullah
-Amin (previously listed as) Low quality a.k.a.: na Nationality: Afghan Passport
-no.: na National identification no.: na Address: na Listed on: 23 Feb. 2001
-(amended on 3 Sep. 2003, 21 Sep. 2007, 29 Nov. 2011) Other information: Member of Taliban Supreme Council as at 2011. Belongs to Nurzai tribe. Review pursuant to Security Council resolution 1822 (2008) was concluded on 27 Jul. 2010.
+ber of Taliban Supreme Council as at 2011. Belongs to Nurzai tribe. Review pursuant to Security Council resolution 1822 (2008) was concluded on 27 Jul. 2010.
 TI.H.27.01. Name: 1: ABDUL SALAM 2: HANAFI 3: ALI MARDAN 4: QUL
 Title: a) Mullah b) Maulavi Designation: Deputy Minister of Education under the
 Taliban regime DOB: Approximately 1968 POB: a) Darzab District, Faryab Province, Afghanistan b) Qush Tepa District, Jawzjan Province, Afghanistan Good
@@ -1931,16 +1947,16 @@ Title: Mullah Designation: Governor of Kandahar Province under the Taliban
 regime DOB: Approximately 1963 POB: a) Deh Rawud District, Uruzgan Province, Afghanistan b) Chora District, Uruzgan Province, Afghanistan Good quality
 a.k.a.: Gud Mullah Mohammad Hassan Low quality a.k.a.: na Nationality:
 Afghan Passport no.: na National identification no.: na Address: na Listed on:
-23 Feb. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007, 29 Nov. 2011) Other infor37
+23 Feb. 2001 (amended on 3 Sep. 2003, 21 Sep. 2007, 29 Nov. 2011) Other information: Has a prosthetic right leg. Member of Taliban Supreme Council and a
+deputy of Mullah Mohammed Omar (TI.O.4.01) as of Mar. 2010. Believed to be in
+Afghanistan/Pakistan border area. Belongs to Achakzai tribe. Review pursuant to
+Security Council resolution 1822 (2008) was concluded on 23 Jul. 2010.
+37
 
 946.203
 
 Commerce extérieur
 
-mation: Has a prosthetic right leg. Member of Taliban Supreme Council and a
-deputy of Mullah Mohammed Omar (TI.O.4.01) as of Mar. 2010. Believed to be in
-Afghanistan/Pakistan border area. Belongs to Achakzai tribe. Review pursuant to
-Security Council resolution 1822 (2008) was concluded on 23 Jul. 2010.
 TI.R.84.01. Name: 1: HABIBULLAH 2: RESHAD 3: na 4: na
 Title: Mullah Designation: Head of Investigation Department, Ministry of Security
 (Intelligence) under the Taliban regime DOB: Between 1968 and 1973 POB:
@@ -1978,6 +1994,11 @@ Review pursuant to Security Council resolution 1822 (2008) was concluded on
 TI.S.133.01. Name: 1: ABDUL WALI 2: SEDDIQI 3: na 4: na
 Title: Qari Designation: Third Secretary, Taliban Consulate General, Peshawar,
 Pakistan DOB: 1974 POB: Zilzilay village, Andar District, Ghazni Province,
+Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan
+Passport no.: Afghan passport number D 000769 issued on 2 Feb. 1997 National
+identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on 3 Sep.
+2003, 25 Jul. 2006, 21 Sep. 2007, 29 Nov. 2011) Other information: Believed to be
+
 38
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -1985,10 +2006,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-Afghanistan Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Afghan
-Passport no.: Afghan passport number D 000769 issued on 2 Feb. 1997 National
-identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on 3 Sep.
-2003, 25 Jul. 2006, 21 Sep. 2007, 29 Nov. 2011) Other information: Believed to be
 in Afghanistan/Pakistan border area. Review pursuant to Security Council resolution
 1822 (2008) was concluded on 29 Jul. 2010.
 TI.S.98.01. Name: 1: ABDUL WAHED 2: SHAFIQ 3: na 4: na
@@ -2025,15 +2042,15 @@ Security Council resolution 1822 (2008) was concluded on 21 Jul. 2010.
 TI.S.103.01. Name: 1: SHAMSUDDIN 2: na 3: na 4: na
 Title: a) Maulavi b) Qari Designation: Governor of Wardak (Maidan) Province
 under the Taliban regime DOB: Approximately 1968 POB: Keshim District,
-39
+Badakhshan Province, Afghanistan Good quality a.k.a.: Pahlawan Shamsuddin
+Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed on: 23 Feb. 2001 (amended on 3 Sep. 2003,
+21 Sep. 2007, 29 Nov. 2011) Other information: Believed to be in Afghani39
 
 946.203
 
 Commerce extérieur
 
-Badakhshan Province, Afghanistan Good quality a.k.a.: Pahlawan Shamsuddin
-Low quality a.k.a.: na Nationality: Afghan Passport no.: na National identification no.: na Address: na Listed on: 23 Feb. 2001 (amended on 3 Sep. 2003,
-21 Sep. 2007, 29 Nov. 2011) Other information: Believed to be in Afghanistan/Pakistan border area. Review pursuant to Security Council resolution 1822
+stan/Pakistan border area. Review pursuant to Security Council resolution 1822
 (2008) was concluded on 23 Jul. 2010.
 TI.H.118.01. Name: 1: HAMIDULLAH 2: AKHUND 3: SHER MOHAMMAD
 4: na
@@ -2070,6 +2087,9 @@ was concluded on 27 Jul. 2010.
 TI.T.75.01. Name: 1: ABDUL RAQIB 2: TAKHARI 3: na 4: na
 Title: Maulavi Designation: Minister of Repatriation under the Taliban regime
 DOB: Between 1968 and 1973 POB: Takhar Province, Afghanistan Good quality
+a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National
+identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on 3 Sep.
+2003, 21 Sep. 2007, 29 Nov. 2011) Other information: Member of Taliban Supreme Council responsible for Takhar and Badakhshan provinces as at Dec. 2009.
 40
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -2077,9 +2097,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-a.k.a.: na Low quality a.k.a.: na Nationality: Afghan Passport no.: na National
-identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on 3 Sep.
-2003, 21 Sep. 2007, 29 Nov. 2011) Other information: Member of Taliban Supreme Council responsible for Takhar and Badakhshan provinces as at Dec. 2009.
 Believed to be in Afghanistan/Pakistan border area. Belongs to Tajik ethnic group.
 Review pursuant to Security Council resolution 1822 (2008) was concluded on
 21 Jul. 2010.
@@ -2117,17 +2134,16 @@ Address: na Listed on: 6 Jan. 2012 Other information: Key commander of the
 Haqqani Network, which is based in Afghanistan/Pakistan border area. Acts as
 deputy, spokesperson and advisor for Haqqani Network senior leader Sirajuddin
 Jallaloudine Haqqani (TI.H.144.07). Liaises with the Taliban Supreme Council. Has
-
+travelled abroad. Liaises with and provides Taliban commanders in Ghazni Province, Afghanistan, with money, weapons, communications equipment and supplies.
+TI.A.85.01. Name: 1: AHMED JAN 2: AKHUNDZADA 3: WAZIR 4: na
+Title: Maulavi Designation: Minister of Water and Electricity under the Taliban
+regime DOB: Between 1953 and 1958 POB: a) Kandahar Province, Afghanistan
 41
 
 946.203
 
 Commerce extérieur
 
-travelled abroad. Liaises with and provides Taliban commanders in Ghazni Province, Afghanistan, with money, weapons, communications equipment and supplies.
-TI.A.85.01. Name: 1: AHMED JAN 2: AKHUNDZADA 3: WAZIR 4: na
-Title: Maulavi Designation: Minister of Water and Electricity under the Taliban
-regime DOB: Between 1953 and 1958 POB: a) Kandahar Province, Afghanistan
 b) Tirin Kot District, Uruzgan Province, Afghanistan Good quality a.k.a.: a) Haji
 Ahmad Jan b) Ahmed Jan Akhund (previously listed as) Low quality a.k.a.: na
 Nationality: Afghan Passport no.: na National identification no.: na Address: na
@@ -2167,6 +2183,11 @@ DOB: 1971 POB: Logar Province, Afghanistan Good quality a.k.a.: na Low
 quality a.k.a.: na Nationality: Afghan Passport no.: Afghan passport number D
 001206, issued on 17 Jul. 2000 National identification no.: na Address: na Listed
 on: 25 Jan. 2001 (amended on 3 Sep. 2003, 25 Jul. 2006, 21 Sep. 2007, 29 Nov.
+2011) Other information: Believed to be in Afghanistan/Pakistan border area.
+Review pursuant to Security Council resolution 1822 (2008) was concluded on
+29 Jul. 2010.
+TI.M.153.11. Name: 1: FAIZULLAH 2: KHAN 3: NOORZAI 4: na
+Title: Haji Designation: na DOB: a) 1966 b) 1961 c) Between 1968 and 1970
 42
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -2174,11 +2195,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-2011) Other information: Believed to be in Afghanistan/Pakistan border area.
-Review pursuant to Security Council resolution 1822 (2008) was concluded on
-29 Jul. 2010.
-TI.M.153.11. Name: 1: FAIZULLAH 2: KHAN 3: NOORZAI 4: na
-Title: Haji Designation: na DOB: a) 1966 b) 1961 c) Between 1968 and 1970
 POB: a) Lowy Kariz, Spin Boldak District, Kandahar Province, Afghanistan
 b) Kadanay, Spin Boldak District, Kandahar Province, Afghanistan Good quality
 a.k.a.: a) Hajji Faizullah Khan Noorzai; Haji Faizuulah Khan Norezai; Haji Faizullah Khan; Haji Fiazullah b) Haji Faizullah Noori c) Haji Faizullah Noor d) Faizullah
@@ -2210,17 +2226,17 @@ Good quality a.k.a.: na Low quality a.k.a.: Giuseppe Nationality: Algerian Passp
 (amended on 26 Nov. 2004, 12 Apr. 2006, 7 Apr. 2008, 25 Jan. 2010, 16 May 2011)
 Other information: Italian authorities issued bench warrant for him on 2 Jul. 2008.
 Considered a fugitive from justice by the Italian authorities as of 5 Jul. 2008.
+Reportedly deceased in 2000. Father’s name is Mokhtar. Mother’s name is Abbou
+Aicha. Brother of Moustafa Abbes (QI.A.163.04). Review pursuant to Security
+Council resolution 1822 (2008) was concluded on 22 Jul. 2010.
+QI.A.12.01. Name: 1: NASHWAN 2: ABD AL-RAZZAQ 3: ABD AL-BAQI 4: na
+Title: na Designation: na DOB: 1961 POB: Mosul, Iraq Good quality a.k.a.:
 43
 
 946.203
 
 Commerce extérieur
 
-Reportedly deceased in 2000. Father’s name is Mokhtar. Mother’s name is Abbou
-Aicha. Brother of Moustafa Abbes (QI.A.163.04). Review pursuant to Security
-Council resolution 1822 (2008) was concluded on 22 Jul. 2010.
-QI.A.12.01. Name: 1: NASHWAN 2: ABD AL-RAZZAQ 3: ABD AL-BAQI 4: na
-Title: na Designation: na DOB: 1961 POB: Mosul, Iraq Good quality a.k.a.:
 a) Abdal Al-Hadi Al-Iraqi b) Abd Al-Hadi Al-Iraqi Low quality a.k.a.: Abu Abdallah Nationality: Iraqi Passport no.: na National identification no.: na Address: na
 Listed on: 6 Oct. 2001 (amended on 14 May 2007, 27 Jul. 2007) Other information: Al-Qaida senior official. In custody of the United States of America, as of July
 2007. Review pursuant to Security Council resolution 1822 (2008) was concluded
@@ -2255,6 +2271,10 @@ identification no.: na Address: na Listed on: 17 Oct. 2001 Other information:
 Pakistan. Review pursuant to Security Council resolution 1822 (2008) was concluded on 15 Jun. 2010.
 QI.A.289.11. Name: 1: SAID JAN 2: ’ABD AL-SALAM 3: na 4: na
 Title: na Designation: na DOB: a) 5 Feb. 1981 b) 1 Jan. 1972 POB: na Good
+quality a.k.a.: a) Sa’id Jan ’Abd-al-Salam b) Dilawar Khan Zain Khan, born 1 Jan.
+1972 Low quality a.k.a.: a) Qazi ’Abdallah b) Qazi Abdullah c) Ibrahim Walid
+d) Qasi Sa’id Jan e) Said Jhan f) Farhan Khan g) Aziz Cairo h) Nangiali Nationality: Afghan Passport no.: a) Afghan passport number OR801168, issued on 28 Feb.
+2006, expires 27 Feb. 2011, under name Said Jan ’Abd al-Salam b) Pakistani passport number 4117921, issued on 9 Sep. 2008, expires 9 Sep. 2013, issued under
 44
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -2262,10 +2282,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-quality a.k.a.: a) Sa’id Jan ’Abd-al-Salam b) Dilawar Khan Zain Khan, born 1 Jan.
-1972 Low quality a.k.a.: a) Qazi ’Abdallah b) Qazi Abdullah c) Ibrahim Walid
-d) Qasi Sa’id Jan e) Said Jhan f) Farhan Khan g) Aziz Cairo h) Nangiali Nationality: Afghan Passport no.: a) Afghan passport number OR801168, issued on 28 Feb.
-2006, expires 27 Feb. 2011, under name Said Jan ’Abd al-Salam b) Pakistani passport number 4117921, issued on 9 Sep. 2008, expires 9 Sep. 2013, issued under
 name Dilawar Khan Zain Khan National identification no.: Kuwaiti Civil Identification number 281020505755, under name Said Jan ’Abd al-Salam Address: na
 Listed on: 9 Feb. 2011 Other information: In approximately 2005, ran a «basic
 training» camp for Al-Qaida (QE.A.4.01.) in Pakistan.
@@ -2301,18 +2317,19 @@ Address: Believed to be in Pakistan or Afghanistan Listed on: 29 Sep. 2005
 (amended on 13 Dec. 2011) Other information: Member of Egyptian Islamic Jihad
 (QE.A.3.01). Review pursuant to Security Council resolution 1822 (2008) was
 concluded on 1 Jun. 2010.
-45
-
-946.203
-
-Commerce extérieur
-
 QI.A.54.01. Name: 1: MAJEED 2: ABDUL CHAUDHRY 3: na 4: na
 Title: na Designation: na DOB: a) 15 Apr. 1939 b) 1938 POB: na Good quality
 a.k.a.: a) Majeed, Abdul b) Majeed Chaudhry Abdul c) Majid, Abdul Low quality
 a.k.a.: na Nationality: Pakistani Passport no.: na National identification no.: na
 Address: na Listed on: 24 Dec. 2001 Other information: Review pursuant to
 Security Council resolution 1822 (2008) was concluded on 1 Jun. 2010.
+
+45
+
+946.203
+
+Commerce extérieur
+
 QI.A.109.03. Name: 1: ZULKIFLI 2: ABDUL HIR 3: na 4: na
 Title: na Designation: na DOB: a) 5 Jan. 1966 b) 5 Oct. 1966 POB: Muar Johor,
 Malaysia Good quality a.k.a.: a) Musa Abdul Hir b) Muslimin Abdulmotalib
@@ -2349,6 +2366,10 @@ Mohamad Iqbal Abdurrahman (QI.A.86.03.).
 QI.A.229.07. Name: 1: ALY 2: SOLIMAN 3: MASSOUD 4: ABDUL SAYED
 Title: na Designation: na DOB: 1969 POB: Tripoli, Libyan Arab Jamahiriya Good
 quality a.k.a.: a) Ibn El Qaim b) Mohamed Osman Low quality a.k.a.: Adam
+Nationality: Libyan Passport no.: Libyan Passport No. 96/184442 National identification no.: na Address: Ghout El Shamal, Tripoli, Libyan Arab Jamahiriya Listed
+on: 8 Jun. 2007 (amended on 13 Dec. 2011) Other information: Member of Libyan
+Islamic Fighting Group (QE.L.11.01). Review pursuant to Security Council resolution 1822 (2008) was concluded on 24 Nov. 2009.
+
 46
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -2356,9 +2377,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-Nationality: Libyan Passport no.: Libyan Passport No. 96/184442 National identification no.: na Address: Ghout El Shamal, Tripoli, Libyan Arab Jamahiriya Listed
-on: 8 Jun. 2007 (amended on 13 Dec. 2011) Other information: Member of Libyan
-Islamic Fighting Group (QE.L.11.01). Review pursuant to Security Council resolution 1822 (2008) was concluded on 24 Nov. 2009.
 QI.A.86.03. Name: 1: MOHAMAD 2: IQBAL 3: ABDURRAHMAN 4: na
 Title: na Designation: na DOB: a) 17 Aug. 1957 b) 17 Aug. 1958 POB: a) Korleko-Lombok Timur, Indonesia b) Tirpas-Selong Village, East Lombok, Indonesia
 Good quality a.k.a.: a) Rahman, Mohamad Iqbal b) A Rahman, Mohamad Iqbal
@@ -2388,16 +2406,17 @@ a.k.a.: a) Yaser Hassan, born 1 Feb. 1966 in Hasmija b) Abu Ali Abu Mohamed
 Dhees, born 1 Feb. 1966 in Hasmija c) Mohamed Abu Dhess, born 1 Feb. 1966 in
 Hashmija, Iraq Low quality a.k.a.: na Nationality: Jordanian Passport no.:
 a) German International travel document no.: 0695982, expired b) German International travel document no.: 0785146, valid until 8 Apr. 2004 National identification
+no.: na Address: Germany Listed on: 23 Sep. 2003 (amended on 23 Dec. 2008,
+11 Mar. 2010, 10 Jun. 2011) Other information: Father’s name is Mouhemad
+Saleh Hassan. Mother’s name is Mariam Hassan, neé Chalabia. Associated with
+Ismail Abdallah Sbaitan Shalabi (QI.S.128.03.), Djamel Moustfa (QI.M.129.03.) and
+
 47
 
 946.203
 
 Commerce extérieur
 
-no.: na Address: Germany Listed on: 23 Sep. 2003 (amended on 23 Dec. 2008,
-11 Mar. 2010, 10 Jun. 2011) Other information: Father’s name is Mouhemad
-Saleh Hassan. Mother’s name is Mariam Hassan, neé Chalabia. Associated with
-Ismail Abdallah Sbaitan Shalabi (QI.S.128.03.), Djamel Moustfa (QI.M.129.03.) and
 Aschraf Al-Dagma (QI.A.132.03.). Review pursuant to Security Council resolution
 1822 (2008) was concluded on 19 Jan. 2010.
 QI.A.224.06. Name: 1: ISMAIL 2: MOHAMED 3: ISMAIL 4: ABU SHAWEESH
@@ -2432,17 +2451,16 @@ a.k.a.: na Nationality: Iraqi Passport no.: na National identification no.: na
 Address: Heimdalsgate 36-V, 0578 Oslo, Norway Listed on: 7 Dec. 2006 Other
 information: Review pursuant to Security Council resolution 1822 (2008) was
 concluded on 20 May 2010.
-
-48
+QI.A.237.08. Name: 1: JABER 2: ABDALLAH 3: JABER 4: AHMAD ALJALAHMAH
+Title: na Designation: na DOB: 24 Sep. 1959 POB: Al-Khitan area, Kuwait Good
+quality a.k.a.: a) Jaber Al-Jalamah b) Abu Muhammad Al-Jalahmah c) Jabir Abdallah Jabir Ahmad Jalahmah d) Jabir ’Abdallah Jabir Ahmad Al-Jalamah e) Jabir Al48
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-QI.A.237.08. Name: 1: JABER 2: ABDALLAH 3: JABER 4: AHMAD ALJALAHMAH
-Title: na Designation: na DOB: 24 Sep. 1959 POB: Al-Khitan area, Kuwait Good
-quality a.k.a.: a) Jaber Al-Jalamah b) Abu Muhammad Al-Jalahmah c) Jabir Abdallah Jabir Ahmad Jalahmah d) Jabir ’Abdallah Jabir Ahmad Al-Jalamah e) Jabir AlJalhami Low quality a.k.a.: a) Abdul-Ghani b) Abu Muhammad Nationality:
+Jalhami Low quality a.k.a.: a) Abdul-Ghani b) Abu Muhammad Nationality:
 Kuwaiti Passport no.: a) 101423404 b) Kuwaiti passport number 2541451, valid
 until 16 Feb. 2017 c) Kuwaiti passport number 002327881 National identification
 no.: Kuwaiti national identification number 259092401188 Address: Kuwait,
@@ -2479,17 +2497,17 @@ Good quality a.k.a.: a) Akli Amine Mohamed b) Killech Shamir c) Kali Sami Low
 quality a.k.a.: Elias Nationality: Algerian Passport no.: na National identification no.: na Address: Algeria Listed on: 25 Jun. 2003 (amended on 12 Apr. 2006,
 17 Oct. 2007, 16 May 2011) Other information: Father’s name is Lounes.
 Mother’s name is Kadidja. Inadmissible to the Schengen area. Deported from Spain
+to Algeria in Aug. 2009. Review pursuant to Security Council resolution 1822
+(2008) was concluded on 15 Jun. 2010.
+QI.A.236.08. Name: 1: HAMID 2: ABDALLAH 3: AHMAD 4: AL-ALI
+Title: na Designation: na DOB: 20 Jan. 1960 POB: Kuwait Good quality a.k.a.:
+a) Dr. Hamed Abdullah Al-Ali b) Hamed Al-’Ali c) Hamed bin ’Abdallah Al-’Ali
 49
 
 946.203
 
 Commerce extérieur
 
-to Algeria in Aug. 2009. Review pursuant to Security Council resolution 1822
-(2008) was concluded on 15 Jun. 2010.
-QI.A.236.08. Name: 1: HAMID 2: ABDALLAH 3: AHMAD 4: AL-ALI
-Title: na Designation: na DOB: 20 Jan. 1960 POB: Kuwait Good quality a.k.a.:
-a) Dr. Hamed Abdullah Al-Ali b) Hamed Al-’Ali c) Hamed bin ’Abdallah Al-’Ali
 d) Hamid ’Abdallah Al-’Ali e) Hamid ’Abdallah Ahmad Al-’Ali f) Hamid bin
 Abdallah Ahmed Al-Ali g) Hamid Abdallah Ahmed Al-Ali Low quality a.k.a.: Abu
 Salim Nationality: Kuwaiti Passport no.: Kuwaiti passport number 1739010 issued
@@ -2529,6 +2547,11 @@ quality a.k.a.: na Nationality: Saudi Arabian Passport no.: a) Passport number C
 1415363 – issued on 21 May 2000 (16/2/1421H) b) Passport number E 839024,
 issued on 3 Jan. 2004, expired on 8 Nov. 2008 National identification no.: na
 Address: Saudi Arabia (as at Apr. 2009) Listed on: 6 Jul. 2004 (amended on
+23 Apr. 2007, 17 Jul. 2009, 13 Dec. 2011) Other information: In detention in
+Saudi Arabia as at Nov. 2010. Review pursuant to Security Council resolution 1822
+(2008) was concluded on 19 Oct. 2009.
+QI.A.291.11. Name: 1: IBRAHIM 2: HASSAN 3: TALI 4: AL-ASIRI
+Title: na Designation: na DOB: a) 19 Apr. 1982 b) 18 Apr. 1982 c) 24/06/1402
 50
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -2536,11 +2559,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-23 Apr. 2007, 17 Jul. 2009, 13 Dec. 2011) Other information: In detention in
-Saudi Arabia as at Nov. 2010. Review pursuant to Security Council resolution 1822
-(2008) was concluded on 19 Oct. 2009.
-QI.A.291.11. Name: 1: IBRAHIM 2: HASSAN 3: TALI 4: AL-ASIRI
-Title: na Designation: na DOB: a) 19 Apr. 1982 b) 18 Apr. 1982 c) 24/06/1402
 (Hijri Calendar) POB: Riyadh, Saudi Arabia Good quality a.k.a.: a) Ibrahim Hassan Tali Asiri b) Ibrahim Hasan Talea Aseeri c) Ibrahim Hassan al-Asiri d) Ibrahim
 Hasan Tali Asiri e) Ibrahim Hassan Tali Assiri f) Ibrahim Hasan Tali’A ’Asiri
 g) Ibrahim Hasan Tali al-’Asiri h) Ibrahim al-’Asiri i) Ibrahim Hassan Al Asiri Low
@@ -2573,16 +2591,16 @@ from Italy to Tunisia on 13 Apr. 2006. Mother’s name is Fatima al-Tumi. Inadmi
 QI.A.94.03. Name: 1: MONDHER 2: BEN MOHSEN 3: BEN ALI 4: ALBAAZAOUI
 Title: na Designation: na DOB: 18 Mar. 1967 POB: Kairouan, Tunisia Good
 quality a.k.a.: a) Manza Mondher, born 18 Aug. 1968 in Tunisia b) Hanza Mondher, born 18 Aug. 1968 in Tunisia c) Al Yamani Noman, born 28 May 1961 in
+Yemen Low quality a.k.a.: a) Hamza b) Abdellah Nationality: Tunisian Passport
+no.: Tunisian passport number K602878, issued on 5 Nov. 1993, expired on 9 June
+2001 National identification no.: na Address: 17 Boulevard Soustre, 04000 Digneles-Bains, France Listed on: 25 Jun. 2003 (amended on 20 Dec. 2005, 17 Oct. 2007,
+10 Aug. 2009, 1 Dec. 2010) Other information: Extradited from Italy to France on
 51
 
 946.203
 
 Commerce extérieur
 
-Yemen Low quality a.k.a.: a) Hamza b) Abdellah Nationality: Tunisian Passport
-no.: Tunisian passport number K602878, issued on 5 Nov. 1993, expired on 9 June
-2001 National identification no.: na Address: 17 Boulevard Soustre, 04000 Digneles-Bains, France Listed on: 25 Jun. 2003 (amended on 20 Dec. 2005, 17 Oct. 2007,
-10 Aug. 2009, 1 Dec. 2010) Other information: Extradited from Italy to France on
 4 Sep. 2003. Review pursuant to Security Council resolution 1822 (2008) was
 concluded on 15 Jun. 2010.
 QI.A.179.04. Name: 1: SULIMAN 2: HAMD 3: SULEIMAN 4: AL-BUTHE
@@ -2620,6 +2638,10 @@ no.: Libyan national identification number 220334 Address: Bab Ben Ghasheer,
 Tripoli, Libyan Arab Jamahiriya Listed on: 8 Jun. 2007 (amended on 13 Dec. 2011)
 Other information: Mother’s name is Kalthoum Abdul Salam al-Shaftari. Senior
 member of Libyan Islamic Fighting Group (QE.L.11.01) and member of Al-Qaida
+(QE.A.4.01). Review pursuant to Security Council resolution 1822 (2008) was
+concluded on 24 Nov. 2009.
+QI.A.132.03. Name: 1: ASCHRAF 2: AL-DAGMA 3: na 4: na
+Title: na Designation: na DOB: 28 Apr. 1969 POB: Abasan, Gaza Strip, Palestinian Territories Good quality a.k.a.: Aschraf Al-Dagma, born 28 Apr. 1969 in
 52
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -2627,10 +2649,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-(QE.A.4.01). Review pursuant to Security Council resolution 1822 (2008) was
-concluded on 24 Nov. 2009.
-QI.A.132.03. Name: 1: ASCHRAF 2: AL-DAGMA 3: na 4: na
-Title: na Designation: na DOB: 28 Apr. 1969 POB: Abasan, Gaza Strip, Palestinian Territories Good quality a.k.a.: Aschraf Al-Dagma, born 28 Apr. 1969 in
 Kannyouiz, Palestinian Territories Low quality a.k.a.: na Nationality: Unresolved/Palestinian origin Passport no.: Refugee travel document issued by Landratsamt Altenburger Land (Altenburg County Administration Office),Germany, dated
 30 Apr. 2000 National identification no.: na Address: Germany Listed on:
 23 Sep. 2003 (amended on 23 Dec. 2008, 11 Mar. 2010, 10 Jun. 2011) Other
@@ -2665,17 +2683,17 @@ Al-Faqih g) Saad Al Faqih h) Saad Al-Fagih i) Saad Al-Fakih Low quality a.k.a.:
 na Nationality: Saudi Arabian Passport no.: Passport number 760620, issued on
 15 Sep. 1991, expired on 22 Jul. 1996 National identification no.: na Address:
 London, United Kingdom Listed on: 23 Dec. 2004 (amended on 23 Apr. 2007,
+17 Jul. 2009, 13 Dec. 2011) Other information: Head of Movement for Reform in
+Arabia (QE.M.120.05). Review pursuant to Security Council resolution 1822 (2008)
+was concluded on 29 Jul. 2010.
+QI.A.59.02. Name: 1: KHALID 2: ABD AL-RAHMAN 3: HAMD 4: AL-FAWAZ
+Title: na Designation: na DOB: 24 Aug. 1962 POB: Kuwait Good quality a.k.a.:
 53
 
 946.203
 
 Commerce extérieur
 
-17 Jul. 2009, 13 Dec. 2011) Other information: Head of Movement for Reform in
-Arabia (QE.M.120.05). Review pursuant to Security Council resolution 1822 (2008)
-was concluded on 29 Jul. 2010.
-QI.A.59.02. Name: 1: KHALID 2: ABD AL-RAHMAN 3: HAMD 4: AL-FAWAZ
-Title: na Designation: na DOB: 24 Aug. 1962 POB: Kuwait Good quality a.k.a.:
 a) Al-Fauwaz, Khaled b) Al-Fauwaz, Khaled A. c) Al-Fawwaz, Khalid d) Al Fawwaz, Khalik e) Al-Fawwaz, Khaled f) Al Fawwaz, Khaled g) Khalid Abdulrahman
 H. Al Fawaz Low quality a.k.a.: na Nationality: Saudi Arabian Passport no.:
 Passport number 456682, issued on 6 Nov. 1990, expired on 13 Sep. 1995 National
@@ -2711,6 +2729,11 @@ Tunisia Good quality a.k.a.: a) Fethi ben Assen Haddad b) Fathy Hassan al Haddad
 Low quality a.k.a.: na Nationality: Tunisian Passport no.: Tunisian passport
 number L183017, issued on 14 Feb. 1996, expired on 13 Feb. 2001 National identification no.: na Address: a) Number 184 Via Fulvio Testi – Cinisello Balsamo
 (MI), Italy b) Number 1 Via Porte Giove – Mortara (PV), Italy, (Domicile) Listed
+on: 17 Mar. 2004 (amended on 26 Nov. 2004, 20 Dec. 2005, 21 Dec. 2007, 25 Jan.
+2010, 16 May 2011) Other information: Italian Fiscal Code:
+HDDFTH63H28Z352V. Review pursuant to Security Council resolution 1822
+(2008) was concluded on 30 Jul. 2009.
+
 54
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -2718,10 +2741,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-on: 17 Mar. 2004 (amended on 26 Nov. 2004, 20 Dec. 2005, 21 Dec. 2007, 25 Jan.
-2010, 16 May 2011) Other information: Italian Fiscal Code:
-HDDFTH63H28Z352V. Review pursuant to Security Council resolution 1822
-(2008) was concluded on 30 Jul. 2009.
 QI.A.98.03. Name: 1: IBRAHIM 2: BEN HEDHILI 3: BEN MOHAMED 4: ALHAMAMI
 Title: na Designation: na DOB: 20 Nov. 1971 POB: Koubellat, Tunisia Good
 quality a.k.a.: na Low quality a.k.a.: na Nationality: Tunisian Passport no.:
@@ -2756,16 +2775,16 @@ e) Abdulrahman Mohammad Jaffar Low quality a.k.a.: a) ’Ali Al-Khal b) Abu
 Muhammad Al-Khal Nationality: Bahraini Passport no.: na National identification no.: na Address: na Listed on: 10 Oct. 2008 Other information: Bahrainbased financier and facilitator for Al-Qaida (listed under permanent reference number QE.A.4.01). In Jan. 2008, convicted by the Bahraini High Criminal Court for
 financing terrorism, undergoing terrorist training, facilitating the travel of others to
 receive terrorist training abroad, and for membership in a terrorist organization.
+Released after Court verdict and completion of his sentence. Located in Bahrain (as
+of May 2008).
+QI.A.21.01. Name: 1: AHMED 2: MOHAMMED 3: HAMED 4: ALI
+Title: na Designation: na DOB: 13 Jan. 1967 POB: Badari, Asyout, Egypt Good
 55
 
 946.203
 
 Commerce extérieur
 
-Released after Court verdict and completion of his sentence. Located in Bahrain (as
-of May 2008).
-QI.A.21.01. Name: 1: AHMED 2: MOHAMMED 3: HAMED 4: ALI
-Title: na Designation: na DOB: 13 Jan. 1967 POB: Badari, Asyout, Egypt Good
 quality a.k.a.: a) Abdurehman, Ahmed Mohammed b) Ahmed Hamed c) Ali,
 Ahmed Mohammed d) Ali, Hamed e) Hemed, Ahmed f) Shieb, Ahmed Low quality
 a.k.a.: a) Abu Fatima b) Abu Islam c) Abu Khadiijah d) Ahmed The Egyptian
@@ -2802,6 +2821,11 @@ Security Council resolution 1822 (2008) was concluded on 1 Jun. 2010.
 QI.A.176.04. Name: 1: IMAD 2: BEN BECHIR 3: BEN HAMDA 4: ALJAMMALI
 Title: na Designation: na DOB: 25 Jan. 1968 POB: Manzal Tmim, Nabul, Tunisia
 Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Tunisian Passport
+no.: Tunisian passport number K693812, issued on 23 Apr. 1999, expired on
+22 Apr. 2004 National identification no.: na Address: 4 Qistantiniyah Street,
+Manzal Tmim, Nabul, Tunisia (home address) Listed on: 23 Jun. 2004 (amended on
+20 Dec. 2005, 31 Jul. 2006, 17 Oct. 2007, 13 Dec. 2011) Other information: Italian
+Fiscal Code: JMM MDI 68A25 Z352D. In detention in Tunis (Tunisia) as at Dec.
 56
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -2809,11 +2833,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-no.: Tunisian passport number K693812, issued on 23 Apr. 1999, expired on
-22 Apr. 2004 National identification no.: na Address: 4 Qistantiniyah Street,
-Manzal Tmim, Nabul, Tunisia (home address) Listed on: 23 Jun. 2004 (amended on
-20 Dec. 2005, 31 Jul. 2006, 17 Oct. 2007, 13 Dec. 2011) Other information: Italian
-Fiscal Code: JMM MDI 68A25 Z352D. In detention in Tunis (Tunisia) as at Dec.
 2009. Mother’s name is Jamilah. Italian Judicial Authorities have issued a warrant of
 arrest against him, which had not been executed as of Sep. 2007. Review pursuant to
 Security Council resolution 1822 (2008) was concluded on 9 Apr. 2010.
@@ -2846,17 +2865,17 @@ QI.A.233.07. Name: 1: FAHD 2: MUHAMMAD 3: ’ABD AL-’AZIZ 4: ALKHASHIBAN
 Title: na Designation: na DOB: 16 Oct. 1966 POB: Oneiza, Saudi Arabia Good
 quality a.k.a.: a) Fahad H. A. Khashayban b) Fahad H. A. Kheshaiban c) Fahad
 Mohammad Abdulaziz Alkhoshiban d) Fahad H. A. al-Khashiban e) Fahad H. A.
-Kheshayban f) Fahad H. A. al-Khosiban g) Fahad H. A. Khasiban h) Fahd Muhammad ’Abd Al-’Aziz al-Khashayban i) Fahd Muhammad’Abd al-’Aziz alKhushayban j) Fahad al-Khashiban k) Fahd Khushaiban l) Fahad Muhammad A. al57
+Kheshayban f) Fahad H. A. al-Khosiban g) Fahad H. A. Khasiban h) Fahd Muhammad ’Abd Al-’Aziz al-Khashayban i) Fahd Muhammad’Abd al-’Aziz alKhushayban j) Fahad al-Khashiban k) Fahd Khushaiban l) Fahad Muhammad A. alKhoshiban m) Fahad Mohammad A. al-Khoshiban Low quality a.k.a.: a) Shaykh
+Abu Thabit b) Abu Thabit c) Shaykh Thabet d) Abdur Abu Rahman e) Abu Abdur
+Rahman Nationality: Saudi Arabian Passport no.: Saudi Arabian passport number
+G477835, issued on 26 Jun. 2006, expired on 3 May 2011 National identification
+no.: na Address: Saudi Arabia Listed on: 9 Oct. 2007 (amended on 20 Feb. 2008,
+57
 
 946.203
 
 Commerce extérieur
 
-Khoshiban m) Fahad Mohammad A. al-Khoshiban Low quality a.k.a.: a) Shaykh
-Abu Thabit b) Abu Thabit c) Shaykh Thabet d) Abdur Abu Rahman e) Abu Abdur
-Rahman Nationality: Saudi Arabian Passport no.: Saudi Arabian passport number
-G477835, issued on 26 Jun. 2006, expired on 3 May 2011 National identification
-no.: na Address: Saudi Arabia Listed on: 9 Oct. 2007 (amended on 20 Feb. 2008,
 13 Dec. 2011) Other information: Involved in the financing of and otherwise
 provided assistance to the Abu Sayyaf Group (QE.A.1.01.). Review pursuant to
 Security Council resolution 1822 (2008) was concluded on 14 Sep. 2009.
@@ -2892,7 +2911,10 @@ Akram Turki Al-Hishan Low quality a.k.a.: a) Abu Jarrah b) Abu Akram Nationality
 Syrian Arab Republic Listed on: 11 Mar. 2010 Other information: Other possible
 date of birth: 1979. He is a cousin of Ghazy Fezza Hishan Al Mazidih
 (QI.A.277.10).
-
+QI.A.277.10. Name: 1: GHAZY 2: FEZZA 3: HISHAN 4: AL-MAZIDIH
+Title: na Designation: na DOB: a) 1974 b) 1975 POB: na Good quality a.k.a.: a)
+Ghazy Fezzaa Hishan b) Mushari Abd Aziz Saleh Shlash Low quality a.k.a.: a)
+Abu Faysal b) Abu Ghazzy Nationality: na Passport no.: na National identification no.: na Address: Zabadani, Syrian Arab Republic Listed on: 11 Mar. 2010
 58
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -2900,10 +2922,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-QI.A.277.10. Name: 1: GHAZY 2: FEZZA 3: HISHAN 4: AL-MAZIDIH
-Title: na Designation: na DOB: a) 1974 b) 1975 POB: na Good quality a.k.a.: a)
-Ghazy Fezzaa Hishan b) Mushari Abd Aziz Saleh Shlash Low quality a.k.a.: a)
-Abu Faysal b) Abu Ghazzy Nationality: na Passport no.: na National identification no.: na Address: Zabadani, Syrian Arab Republic Listed on: 11 Mar. 2010
 Other information: He is a cousin of Akram Turki Hishan Al Mazidih
 (QI.A.276.10).
 QI.A.225.06. Name: 1: ABD AL HAMID 2: SULAIMAN 3: MUHAMMED
@@ -2937,17 +2955,17 @@ Title: na Designation: na DOB: 25 Mar. 1988 POB: Saudi Arabia Good quality
 a.k.a.: a) Nayif Bin-Muhammad al-Qahtani b) Nayef Bin Muhammad al-Qahtani
 c) Nayif Muhammad al-Qahtani d) Nayf Mohammed al-Qahtani e) Naif Mohammad
 Said al-Qahtani Alkodri f) Naif Mohammed Saeed al-Kodari al-Qahtani g) Nayef
-Bin Mohamed al-Khatani h) Mohammed Naif al-Khatani i) Nayef bin Mohamed alKhatany j) Al-Qahtani Abohemem Low quality a.k.a.: a) Abi Hamam b) AbuHamam c) Abu-Humam d) Abu-Hammam e) Abu Hammam al-Qahtani National59
+Bin Mohamed al-Khatani h) Mohammed Naif al-Khatani i) Nayef bin Mohamed alKhatany j) Al-Qahtani Abohemem Low quality a.k.a.: a) Abi Hamam b) AbuHamam c) Abu-Humam d) Abu-Hammam e) Abu Hammam al-Qahtani Nationality: Saudi Arabian Passport no.: Saudi Arabian passport number G449745, issued
+on 30 May 2006, valid until 6 Apr. 2011 National identification no.: na Address:
+Yemen Listed on: 11 May 2010 Other information: Associated with Al-Qaida in
+the Arabian Peninsula (QE.A.129.10.) and its leader, Nasir ’abd-al-Karim ’Abdullah
+Al-Wahishi (QI.A.274.10.).
+59
 
 946.203
 
 Commerce extérieur
 
-ity: Saudi Arabian Passport no.: Saudi Arabian passport number G449745, issued
-on 30 May 2006, valid until 6 Apr. 2011 National identification no.: na Address:
-Yemen Listed on: 11 May 2010 Other information: Associated with Al-Qaida in
-the Arabian Peninsula (QE.A.129.10.) and its leader, Nasir ’abd-al-Karim ’Abdullah
-Al-Wahishi (QI.A.274.10.).
 QI.A.288.10. Name: 1: FAHD 2: MOHAMMED 3: AHMED 4: AL-QUSO
 Title: na Designation: na DOB: 12 Nov. 1974 POB: Aden, Yemen Good quality
 a.k.a.: a) Fahd al-Quso b) Fahd Mohammed Ahmen al-Quso Low quality a.k.a.:
@@ -2983,7 +3001,12 @@ Passport no.: 621570 National identification no.: 200310/I Address: Al
 Nawafaliyyin, Jarraba Street, Taqsim Al Zuruq, Tripoli, Libyan Arab Jamahiriya
 Listed on: 17 Oct. 2001 (amended on 31 Jul. 2006, 16 Dec. 2010) Other information: Review pursuant to Security Council resolution 1822 (2008) was concluded on
 21 Jun. 2010.
-
+QI.A.5.01. Name: 1: SA’D 2: ABDULLAH 3: HUSSEIN 4: AL-SHARIF
+Title: na Designation: na DOB: 11 Feb. 1964 POB: Al-Medinah, Saudi Arabia
+Good quality a.k.a.: Sa’d al-Sharif Low quality a.k.a.: na Nationality: Saudi
+Arabian Passport no.: a) Passport number G 649385, issued on 8 Sep. 2006, expiring on 17 Jul. 2011 b) Passport number B 960789 National identification no.: na
+Address: na Listed on: 25 Jan. 2001 (amended on 23 Apr. 2007, 16 May 2011)
+Other information: Brother-in-law and close associate of Usama bin Laden
 60
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -2991,12 +3014,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-QI.A.5.01. Name: 1: SA’D 2: ABDULLAH 3: HUSSEIN 4: AL-SHARIF
-Title: na Designation: na DOB: 11 Feb. 1964 POB: Al-Medinah, Saudi Arabia
-Good quality a.k.a.: Sa’d al-Sharif Low quality a.k.a.: na Nationality: Saudi
-Arabian Passport no.: a) Passport number G 649385, issued on 8 Sep. 2006, expiring on 17 Jul. 2011 b) Passport number B 960789 National identification no.: na
-Address: na Listed on: 25 Jan. 2001 (amended on 23 Apr. 2007, 16 May 2011)
-Other information: Brother-in-law and close associate of Usama bin Laden
 (QI.B.8.01.). Said to be head of Usama bin Laden’s financial organization. Review
 pursuant to Security Council resolution 1822 (2008) was concluded on 21 Jun. 2010.
 QI.A.275.10. Name: 1: SAID 2: ALI 3: AL-SHIHRI 4: na
@@ -3033,17 +3050,17 @@ been released from detention. Mother’s name is Hamdah Ahmad Haidoos.
 QI.A.234.07. Name: 1: ABDUL RAHIM 2: na 3: na 4: AL-TALHI
 Title: na Designation: na DOB: 8 Dec. 1961 POB: Al-Shefa, Al-Taif, Saudi Arabia
 Good quality a.k.a.: a) ’Abdul-Rahim Hammad al-Talhi b) Abd’ Al-Rahim Hamad
+al-Tahi c) Abdulrheem Hammad A Altalhi d) Abe Al-Rahim al-Talahi e) Abd AlRahim Al Tahli f) ’Abd al-Rahim al-Talhi g) Abdulrahim Al Tahi h) Abdulrahim alTalji i) ’Abd-Al-Rahim al Talji j) Abdul Rahim Hammad Ahmad Al-Talhi Low
+quality a.k.a.: a) Abdul Rahim b) Abu Al Bara’a Al Naji c) Shuwayb Junayd
+Nationality: Saudi Arabian Passport no.: Saudi Arabian passport number F275043,
+issued on 29 May 2004, expired 5 Apr. 2009 National identification no.: na
+Address: Buraydah, Saudi Arabia Listed on: 9 Oct. 2007 (amended on 20 Feb.
 61
 
 946.203
 
 Commerce extérieur
 
-al-Tahi c) Abdulrheem Hammad A Altalhi d) Abe Al-Rahim al-Talahi e) Abd AlRahim Al Tahli f) ’Abd al-Rahim al-Talhi g) Abdulrahim Al Tahi h) Abdulrahim alTalji i) ’Abd-Al-Rahim al Talji j) Abdul Rahim Hammad Ahmad Al-Talhi Low
-quality a.k.a.: a) Abdul Rahim b) Abu Al Bara’a Al Naji c) Shuwayb Junayd
-Nationality: Saudi Arabian Passport no.: Saudi Arabian passport number F275043,
-issued on 29 May 2004, expired 5 Apr. 2009 National identification no.: na
-Address: Buraydah, Saudi Arabia Listed on: 9 Oct. 2007 (amended on 20 Feb.
 2008, 13 Dec. 2011) Other information: Involved in the financing of, arms supply
 to and otherwise provided assistance to the Abu Sayyaf Group (QE.A.1.01.). Review
 pursuant to Security Council resolution 1822 (2008) was concluded on 14 Sep.
@@ -3080,13 +3097,6 @@ Salah, born 1 Apr. 1966 in Tunisia j) Hasnaoui Mellit, born in 1972 in Morocco
 k) Arouri Taoufik ben Taieb, born 9 Feb. 1964 in Tunisia l) Abouechiba Brahim,
 born 2 Sep. 1966 in Lebanon m) Farid Arouri, born 2 Jun. 1964 in Tunisia n) Ben
 Magid, born 2 Jun. 1966 in Lebanon o) Maci Ssassi, born 2 Jun. 1972 in Libya
-62
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 p) Salah ben Anan, born 2 Apr. 1966 in Tunisia q) Hasnaui Mellit, born in 1972 in
 Morocco Low quality a.k.a.: Abou Djarrah Nationality: Tunisian Passport no.:
 Tunisian passport number G827238, issued on 1 Jun. 1996, expired on 31 May 2001
@@ -3094,6 +3104,13 @@ National identification no.: na Address: Libya Street Number 9, Manzil Tmim,
 Nabeul, Tunisia Listed on: 12 Nov. 2003 (amended on 20 Dec. 2005, 10 Aug. 2009,
 16 May 2011) Other information: Extradited from Italy to Tunisia on 13 Dec.
 2008. Inadmissible to the Schengen area. Mother’s name is Mabrukah al-Yazidi.
+62
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 Review pursuant to Security Council resolution 1822 (2008) was concluded on
 22 Apr. 2010.
 QI.A.172.04. Name: 1: HASSAN 2: ABDULLAH 3: HERSI 4: AL-TURKI
@@ -3135,19 +3152,26 @@ Abu Baseer al-Wehaishi h) Abu Basir Nasser al-Wuhishi i) Abdul Kareem Abdullah
 Al-Woohaishi j) Nasser Abdelkarim Saleh Al Wahichi Low quality a.k.a.: a) Abu
 Basir b) Abu Bashir Nationality: Yemeni Passport no.: Yemeni passport number
 40483, issued on 5 Jan. 1997 National identification no.: na Address: na Listed
-63
-
-946.203
-
-Commerce extérieur
-
 on: 19 Jan. 2010 Other information: Since 2007, leader of Al-Qaida in Yemen
 (AQY). Since Jan. 2009, leader of Al-Qaida in the Arabian Peninsula
 (QE.A.129.10.) operating in Yemen and Saudi Arabia. His deputy is Said Ali alShihri (QI.A.275.10.). Associated with senior Al-Qaida (QE.A.4.01.) leadership,
 claims he was secretary to Usama Bin Laden (QI.B.8.01.) prior to 2003. Arrested in
 Iran and extradited to Yemen in 2003, where he escaped from prison in 2006 and
-remains fugitive as at Jan. 2010. INTERPOL Orange Notice (file
+
+63
+
+946.203
+remains fugitive as at Jan. 2010. INTERPOL
 #2009/52/OS/CCC, #75) has been issued for him.
+
+Commerce extérieur
+
+Orange
+
+Notice
+
+(file
+
 QI.A.15.01. Name: 1: MAHFOUZ 2: OULD 3: AL-WALID 4: na
 Title: na Designation: na DOB: 1 Jan. 1975 POB: Mauritania Good quality a.k.a.:
 a) Abu Hafs the Mauritanian b) Khalid Al-Shanqiti c) Mafouz Walad Al-Walid Low
@@ -3184,6 +3208,11 @@ Title: Sheikh Designation: na DOB: 1950 POB: Yemen Good quality a.k.a.:
 a) Abdelmajid Al-Zindani b) Shaykh ’Abd Al-Majid Al-Zindani c) Sheikh Abd AlMeguid Al-Zandani Low quality a.k.a.: na Nationality: Yemeni Passport no.:
 Yemeni passport number A005487, issued on 13 Aug. 1995 National identification
 no.: na Address: P.O. Box 8096, Sana’a, Yemen Listed on: 27 Feb. 2004 (amended
+on 25 Jul. 2006, 10 Jun. 2011) Other information: Review pursuant to Security
+Council resolution 1822 (2008) was concluded on 2 Jun. 2010.
+QI.A.152.03. Name: 1: SAIFI 2: AMMARI 3: na 4: na
+Title: na Designation: na DOB: a) 1 Jan. 1968 b) 24 Apr. 1968 POB: a) Kef Rih,
+Algeria b) Guelma, Algeria Good quality a.k.a.: a) Abdalarak b) El Para (combat
 64
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -3191,11 +3220,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-on 25 Jul. 2006, 10 Jun. 2011) Other information: Review pursuant to Security
-Council resolution 1822 (2008) was concluded on 2 Jun. 2010.
-QI.A.152.03. Name: 1: SAIFI 2: AMMARI 3: na 4: na
-Title: na Designation: na DOB: a) 1 Jan. 1968 b) 24 Apr. 1968 POB: a) Kef Rih,
-Algeria b) Guelma, Algeria Good quality a.k.a.: a) Abdalarak b) El Para (combat
 name) c) Abderrezak Le Para d) Abou Haidara e) El Ourassi f) Abderrezak
 Zaimeche g) Abdul Rasak ammane Abu Haidra Low quality a.k.a.: na Nationality:
 Algerian Passport no.: na National identification no.: na Address: Algeria Listed
@@ -3230,18 +3254,17 @@ QI.A.265.08. Name: 1: HAJI 2: MUHAMMAD 3: ASHRAF 4: na
 Title: na Designation: na DOB: 1 Mar. 1965 POB: na Good quality a.k.a.: Haji
 M. Ashraf Low quality a.k.a.: na Nationality: Pakistani Passport no.: na National
 identification no.: na Address: na Listed on: 10 Dec. 2008 (amended on 17 Jul.
-
+2009) Other information: Chief of finance of Lashkar-e-Tayyiba (QE.L.118.05.).
+His father’s name is Noor Muhammad.
+QI.A.24.01. Name: 1: MUHSIN 2: MOUSSA 3: MATWALLI 4: ATWAH
+DEWEDAR
+Title: na Designation: na DOB: 19 Jun. 1964 POB: Dakahliya, Egypt Good quality a.k.a.: a) Al-Muhajir, Abdul Rahman b) Al-Namer, Mohammed K.A. c) Mohsen
 65
 
 946.203
 
 Commerce extérieur
 
-2009) Other information: Chief of finance of Lashkar-e-Tayyiba (QE.L.118.05.).
-His father’s name is Noor Muhammad.
-QI.A.24.01. Name: 1: MUHSIN 2: MOUSSA 3: MATWALLI 4: ATWAH
-DEWEDAR
-Title: na Designation: na DOB: 19 Jun. 1964 POB: Dakahliya, Egypt Good quality a.k.a.: a) Al-Muhajir, Abdul Rahman b) Al-Namer, Mohammed K.A. c) Mohsen
 Moussa Metwaly Atwa Dwedar Low quality a.k.a.: a) Abdel Rahman b) Abdul
 Rahman Nationality: Egyptian Passport no.: na National identification no.: na
 Address: na Listed on: 17 Oct. 2001 (amended on 26 Nov. 2004, 18 Jul. 2007,
@@ -3280,21 +3303,20 @@ d) Abdus Somad Low quality a.k.a.: na Nationality: Indonesian Passport no.: na
 National identification no.: na Address: na Listed on: 21 Apr. 2006 Other
 information: Review pursuant to Security Council resolution 1822 (2008) was
 concluded on 8 Jun. 2010.
-
-66
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 QI.B.293.11. Name: 1: ABDUL RAHIM 2: BA’AYSIR 3: na 4: na
 Title: na Designation: na DOB: a) 16 Nov. 1977 b) 16 Nov. 1974 POB: a) Solo,
 Indonesia b) Sukoharjo, Central Java, Indonesia Good quality a.k.a.: a) Abdul
 Rahim Bashir b) ’Abd Al-Rahim Ba’asyir c) ’Abd Al-Rahim Bashir d) Abdurrahim
 Ba’asyir e) Abdurrahim Bashir f) Abdul Rachim Ba’asyir g) Abdul Rachim Bashir
 h) Abdul Rochim Ba’asyir i) Abdul Rochim Bashir j) Abdurochim Ba’asyir
-k) Abdurochim Bashir l) Abdurrochim Ba’asyir m) Abdurrochim Bashir n) Abdurrahman Ba’asyir o) Abdurrahman Bashir Low quality a.k.a.: na Nationality:
+k) Abdurochim Bashir l) Abdurrochim Ba’asyir m) Abdurrochim Bashir n) Abdur66
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
+rahman Ba’asyir o) Abdurrahman Bashir Low quality a.k.a.: na Nationality:
 Indonesian Passport no.: na National identification no.: na Address: Indonesia
 Listed on: 19 Jul. 2011 Other information: Senior Jemaah Islamiyah (QE.J.92.02.)
 leader. Father’s name is Abu Bakar Ba’asyir (QI.B.217.06.).
@@ -3327,12 +3349,6 @@ Title: na Designation: na DOB: a) 1 Jul. 1946 b) 1 Jun. 1946 POB: Jeddah, Saudi
 Arabia Good quality a.k.a.: a) ’Adil Al-Battarjee b) Adel Batterjee c) ’Adil ’Abd al
 Jalil Batarji d) Adel AbdulJaleel I. Batterjee Low quality a.k.a.: na Nationality:
 Saudi Arabian Passport no.: Passport number F 572010, issued on 22 Dec. 2004,
-67
-
-946.203
-
-Commerce extérieur
-
 expiring on 28 Oct. 2009 National identification no.: na Address: 2 Helmi Kutbi
 Street, Jeddah, Saudi Arabia Listed on: 23 Dec. 2004 (amended on 23 Apr. 2007)
 Other information: Review pursuant to Security Council resolution 1822 (2008)
@@ -3340,6 +3356,12 @@ was concluded on 14 Sep. 2009.
 QI.B.279.10. Name: 1: MOHAMED 2: BELKALEM 3: na 4: na
 Title: na Designation: na DOB: 19 Dec. 1969 POB: Hussein Dey, Algiers, Algeria
 Good quality a.k.a.: na Low quality a.k.a.: a) Abdelali Abou Dher b) El Harrachi
+67
+
+946.203
+
+Commerce extérieur
+
 Nationality: Algerian Passport no.: na National identification no.: na Address:
 Mali Listed on: 22 Apr. 2010 Other information: Convicted in absentia by Algerian tribunal on 28 Mar. 1996. Algerian international arrest warrant number 03/09 of
 6 Jun. 2009 issued by the Tribunal of Sidi Mhamed, Algiers, Algeria. Algerian
@@ -3374,13 +3396,6 @@ Hadi b) Hadi Nationality: Algerian Passport no.: na National identification no.:
 na Address: Algeria Listed on: 17 Mar. 2004 (amended on 26 Nov. 2004, 21 Dec.
 2007, 7 Apr. 2008, 2 Dec. 2008, 25 Jan. 2010, 16 May 2011) Other information:
 Deported from Italy to Algeria on 13 Sep. 2008. Review pursuant to Security Council resolution 1822 (2008) was concluded on 28 Sep. 2009.
-68
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 QI.B.68.02. Name: 1: ADEL 2: BEN AL-AZHAR 3: BEN YOUSSEF 4: BEN
 SOLTANE
 Title: na Designation: na DOB: 14 Jul. 1970 POB: Tunis, Tunisia Good quality
@@ -3388,7 +3403,14 @@ a.k.a.: na Low quality a.k.a.: Zakariya Nationality: Tunisian Passport no.: Tuni
 National identification no.: na Address: Tunisia Listed on: 3 Sep. 2002 (amended
 on 20 Dec. 2005, 7 Jun. 2007, 23 Dec. 2010) Other information: Italian Fiscal
 Code: BNSDLA70L14Z352B. Deported from Italy to Tunisia on 28 February 2004.
-Serving a 12-year prison sentence in Tunisia for membership in a terrorist organization abroad as at Jan. 2010. Review pursuant to Security Council resolution 1822
+Serving a 12-year prison sentence in Tunisia for membership in a terrorist organiza68
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
+tion abroad as at Jan. 2010. Review pursuant to Security Council resolution 1822
 (2008) was concluded on 21 Jun. 2010.
 QI.B.81.02. Name: 1: RAMZI 2: MOHAMED 3: ABDULLAH 4: BINALSHIBH
 Title: na Designation: na DOB: a) 1 May 1972 b) 16 Sep. 1973 POB: a) Gheil
@@ -3421,12 +3443,6 @@ quality a.k.a.: na Nationality: na Passport no.: na National identification no.:
 Address: na Listed on: 25 Jan. 2001 Other information: Senior lieutenant of
 UBL. Review pursuant to Security Council resolution 1822 (2008) was concluded
 on 21 Jun. 2010.
-69
-
-946.203
-
-Commerce extérieur
-
 QI.B.117.03. Name: 1: ZULKEPLI 2: BIN MARZUKI 3: na 4: na
 Title: na Designation: na DOB: 3 Jul. 1968 POB: Selangor, Malaysia Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Malaysian Passport no.: A
 5983063 National identification no.: 680703-10-5821 Address: Taman Puchong
@@ -3434,6 +3450,12 @@ Perdana, State of Selangor, Malaysia Listed on: 9 Sep. 2003 (amended on 3 May
 2004, 23 Feb. 2009, 10 Aug. 2009, 16 May 2011) Other information: Review
 pursuant to Security Council resolution 1822 (2008) was concluded on 19 Jun. 2009.
 QI.B.63.02. Name: 1: AL-MOKHTAR 2: BEN MOHAMED 3: BEN ALMOKHTAR 4: BOUCHOUCHA
+69
+
+946.203
+
+Commerce extérieur
+
 Title: na Designation: na DOB: 13 Oct. 1969 POB: Tunis, Tunisia Good quality
 a.k.a.: Bushusha, Mokhtar Low quality a.k.a.: na Nationality: Tunisian Passport
 no.: Tunisian passport number K754050, issued on 26 May 1999, expired on
@@ -3468,14 +3490,7 @@ QI.B.267.09. Name: 1: IBRAHIM 2: ABDUL SALAM 3: MOHAMED
 Title: na Designation: na DOB: 1 Sep. 1962 POB: Benghazi, Libyan Arab Jamahiriya Good quality a.k.a.: a) Abu Al-Banaan b) Ibrahim Bouisir c) Ibrahim Buisir
 d) Ibrahim Abdul Salem Mohamed Buisir e) Ibrahim Buwisir f) Ibrhm Buwisir,
 born on 1 September 1962, Irish passport number L038300 issued in Dublin, Ireland
-on 4 September 2002, cancelled on 14 May 2009 Low quality a.k.a.: na National70
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
-ity: a) Libyan b) Irish Passport no.: na National identification no.: Irish Personal
+on 4 September 2002, cancelled on 14 May 2009 Low quality a.k.a.: na Nationality: a) Libyan b) Irish Passport no.: na National identification no.: Irish Personal
 Public Service number 6977094P Address: 20 Hillview Grove, Ballinteer, Dublin
 16, Ireland Listed on: 4 Feb. 2009 (amended on 13 Mar. 2009, 13 Dec. 2011) Other
 information: A close associate of Usama Muhammed Awad Bin Laden
@@ -3484,6 +3499,13 @@ Fighting Group (QE.L.11.01.) and Egyptian Islamic Jihad (QE.A.3.01.).
 QI.B.239.08. Name: 1: SUHAYL 2: FATILLOEVICH 3: BURANOV 4: na
 Title: na Designation: na DOB: 1983 POB: Tashkent, Uzbekistan Good quality
 a.k.a.: Suhayl Fatilloyevich Buranov Low quality a.k.a.: na Nationality: Uzbek
+70
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 Passport no.: na National identification no.: na Address: Massiv Kara-Su-6,
 building 12, apt. 59, Tashkent, Uzbekistan Listed on: 21 Apr. 2008 (amended on
 13 Dec. 2011) Other information: He was one of the leaders of the Islamic Jihad
@@ -3517,12 +3539,6 @@ Bonn, 53129, Germany, (previous) Listed on: 25 Jan. 2012 Other information:
 Associated with Islamic Movement of Uzbekistan (QE.I.10.01.). Brother of Monir
 Chouka (QI.C.300.12.). Arrest warrant issued by the investigating judge of the
 German Federal Court of Justice on 5 Oct. 2010.
-71
-
-946.203
-
-Commerce extérieur
-
 QI.C.141.03. Name: 1: MAXAMED 2: CABDULLAAH 3: CIISE 4: na
 Title: na Designation: na DOB: 8 Oct. 1974 POB: Kismaayo, Somalia Good
 quality a.k.a.: a) Maxamed Cabdullaahi Ciise b) Maxammed Cabdullaahi c) Cabdullah Mayamed Ciise Low quality a.k.a.: na Nationality: Somali Passport no.:
@@ -3531,6 +3547,12 @@ Address: Somalia Listed on: 12 Nov. 2003 (amended on 9 Sep. 2005, 30 Jan. 2009,
 20 Apr. 2009, 21 Oct. 2010) Other information: Present in Somalia as of Apr.
 2009 following transfer from United Kingdom. Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 21 Jun. 2010.
+71
+
+946.203
+
+Commerce extérieur
+
 QI.M.146.03. Name: 1: MOHAMMED 2: DAKI 3: na 4: na
 Title: na Designation: na DOB: 29 Mar. 1965 POB: Casablanca, Morocco Good
 quality a.k.a.: na Low quality a.k.a.: na Nationality: Moroccan Passport no.:
@@ -3563,13 +3585,6 @@ Title: na Designation: na DOB: a) 2 May 1976 b) 1974 POB: Al-Ebada village,
 Damascus, Syrian Arab Republic Good quality a.k.a.: Abu al-Ghadiya Low quality a.k.a.: Suleiman Darwish Nationality: Syrian Passport no.: a) Syrian passport
 number 3936712 b) Syrian passport number 11012 National identification no.: na
 Address: Syria Listed on: 28 Jan. 2005 (amended on 2 Dec. 2008, 13 Dec. 2011)
-72
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 Other information: Father’s name is Khalid Darwish bin Qasim. Reportedly
 deceased in 2005 in Iraq. Review pursuant to Security Council resolution 1822
 (2008) was concluded on 29 Jul. 2010.
@@ -3578,6 +3593,13 @@ Title: na Designation: na DOB: 17 Jan. 1967 POB: Anser, Wilaya (province) of
 Jijel, Algeria Good quality a.k.a.: Abd El Illah Low quality a.k.a.: na Nationality:
 Algerian Passport no.: na National identification no.: na Address: na Listed on:
 3 Jul. 2008 (amended on 24 Mar. 2009) Other information: Belongs to the leadership and is the finance chief of the Organization of Al-Qaida in the Islamic Maghreb
+72
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 (listed under permanent reference number QE.T.14.01.). Mother’s name: Zakia
 Chebira. Father’s name: Lakhdar.
 QI.D.246.08. Name: 1: REDENDO 2: CAIN 3: DELLOSA 4: na
@@ -3612,12 +3634,6 @@ concluded on 28 Sep. 2009.
 QI.D.245.08. Name: 1: PIO 2: ABOGNE 3: DE VERA 4: na
 Title: na Designation: na DOB: 19 Dec. 1969 POB: Bagac, Bagamanok, Catanduanes, Philippines Good quality a.k.a.: Ismael De Vera Low quality a.k.a.:
 a) Khalid b) Ismael c) Ismail d) Manex e) Tito Art f) Dave g) Leo Nationality:
-73
-
-946.203
-
-Commerce extérieur
-
 Filipino Passport no.: na National identification no.: na Address: Concepcion,
 Zaragosa, Nueva Ecija, Philippines Listed on: 4 Jun. 2008 (amended on 3 Jun.
 2009, 13 Dec. 2011) Other information: Member of the Rajah Solaiman Movement (QE.R.128.08.), Abu Sayyaf Group (QE.A.1.01.) and Jemaah Islamiyah
@@ -3626,6 +3642,12 @@ In detention in the Philippines as of May 2011. Review pursuant to Security Coun
 resolution 1822 (2008) was concluded on 13 May 2010.
 QI.D.167.04. Name: 1: KAMEL 2: DJERMANE 3: na 4: na
 Title: na Designation: na DOB: 12 Oct. 1965 POB: Oum el Bouaghi, Algeria
+73
+
+946.203
+
+Commerce extérieur
+
 Good quality a.k.a.: a) Bilal b) Adel c) Fodhil d) Abou Abdeljalil Low quality
 a.k.a.: na Nationality: Algerian Passport no.: na National identification no.: na
 Address: Algeria Listed on: 3 May 2004 (amended on 7 Apr. 2008, 13 Dec. 2011)
@@ -3661,14 +3683,6 @@ no.: na National identification no.: na Address: France Listed on: 25 Jun. 2003
 6 Aug. 2010) Other information: In custody in France as of May 2004. Sentenced
 to 25 years imprisonment in France in 2007. Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 15 Jun. 2010.
-
-74
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 QI.D.111.03. Name: 1: AGUS 2: DWIKARNA 3: na 4: na
 Title: na Designation: na DOB: 11 Aug. 1964 POB: Makassar, South Sulawesi,
 Indonesia Good quality a.k.a.: na Low quality a.k.a.: na Nationality: Indonesian
@@ -3678,6 +3692,13 @@ sentenced 12 July 2002 in the Philippines. Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 25 May 2010.
 QI.E.169.04. Name: 1: DHOU 2: EL-AICH 3: na 4: na
 Title: na Designation: na DOB: 5 Aug. 1964 POB: Blida, Algeria Good quality
+74
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 a.k.a.: Abdel Hak Low quality a.k.a.: na Nationality: Algerian Passport no.: na
 National identification no.: na Address: na Listed on: 3 May 2004 (amended on
 12 Apr. 2006, 7 Apr. 2008, 13 Dec. 2011) Other information: Confirmed to have
@@ -3713,12 +3734,6 @@ QI.E.7.01. Name: 1: SOBHI 2: ABDEL AZIZ 3: MOHAMED 4: EL GOHARY
 ABU SINNA
 Title: na Designation: na DOB: 17 Jan. 1958 POB: El Behira, Egypt Good quality
 a.k.a.: a) Sobhi Abdel Aziz Mohamed Gohary Abou Senah b) Mohamed Atef
-75
-
-946.203
-
-Commerce extérieur
-
 c) Sheik Taysir Abdullah Low quality a.k.a.: a) Abu Hafs Al Masri b) Abu Hafs Al
 Masri El Khabir c) Taysir Nationality: Egyptian Passport no.: na National identification no.: na Address: na Listed on: 25 Jan. 2001 (amended on 26 Nov. 2004,
 24 Mar. 2009, 13 May 2011) Other information: Senior lieutenant to Usama bin
@@ -3727,6 +3742,12 @@ Security Council resolution 1822 (2008) was concluded on 29 Jul. 2010.
 QI.E.262.08. Name: 1: REDOUANE 2: EL HABHAB 3: na 4: na
 Title: na Designation: na DOB: 20 Dec. 1969 POB: Casablanca, Morocco Good
 quality a.k.a.: Abdelrahman Low quality a.k.a.: na Nationality: a) German
+75
+
+946.203
+
+Commerce extérieur
+
 b) Moroccan Passport no.: German passport number 1005552350, issued on 27
 Mar. 2001 by Municipality of Kiel, Germany, expiring on 26 Mar. 2011 National
 identification no.: German federal identity card number 1007850441, issued on 27
@@ -3761,14 +3782,7 @@ a) Es Sayed, Kader b) Abdel Khader Mahmoud Mohamed el Sayed Low quality
 a.k.a.: na Nationality: Egyptian Passport no.: na National identification no.: na
 Address: na Listed on: 24 Apr. 2002 (amended on 26 Nov. 2004, 7 Jun. 2007,
 16 May 2011) Other information: Italian Fiscal Code: SSYBLK62T26Z336L.
-Sentenced to 8 years imprisonment in Italy on 2 February 2004. Considered a fugi76
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
-tive from justice by the Italian authorities. Review pursuant to Security Council
+Sentenced to 8 years imprisonment in Italy on 2 February 2004. Considered a fugitive from justice by the Italian authorities. Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 22 Apr. 2010.
 QI.E.64.02. Name: 1: SAMI 2: BEN KHAMIS 3: BEN SALEH 4: ELSSEID
 Title: na Designation: na DOB: 10 Feb. 1968 POB: Menzel Jemil, Bizerte, Tunisia
@@ -3777,6 +3791,13 @@ Tunisian Passport no.: Tunisian passport number K929139, issued on 14 Feb. 1995,
 expired on 13 Feb. 2000 National identification no.: 00319547 issued on 8 Dec.
 1994 Address: Ibn Al-Haythman Street, Number 6, Manubah, Tunis, Tunisia Listed
 on: 24 Apr. 2002 (amended on 10 Apr. 2003, 26 Nov. 2004, 9 Sep. 2005, 20 Dec.
+76
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 2005, 7 Jun. 2007, 21 Dec. 2007, 10 Aug. 2009, 23 Dec. 2010) Other information:
 Italian Fiscal Code: SSDSBN68B10Z352F. Mother’s name is Beya Al-Saidani.
 Deported from Italy to Tunisia on 2 Jun. 2008. Review pursuant to Security Council
@@ -3808,12 +3829,6 @@ c) Khalid d) Man, Nu e) Yussrr, Abu f) Al-Nubi, Abu Nationality: Kenyan Passport
 number 201735161 Address: na Listed on: 17 Oct. 2001 (amended on 2 Jul. 2007,
 16 Dec. 2010) Other information: Review pursuant to Security Council resolution
 1822 (2008) was concluded on 21 Jun. 2010.
-77
-
-946.203
-
-Commerce extérieur
-
 QI.F.97.03. Name: 1: RACHID 2: FETTAR 3: na 4: na
 Title: na Designation: na DOB: 16 Apr. 1969 POB: Boulogin, Algeria Good
 quality a.k.a.: a) Amine di Napoli b) Amine del Belgio Low quality a.k.a.:
@@ -3825,6 +3840,12 @@ Security Council resolution 1822 (2008) was concluded on 21 Jun. 2010.
 QI.G.251.08. Name: 1: SALAH 2: GASMI 3: na 4: na
 Title: na Designation: na DOB: 13 Apr. 1971 POB: Zeribet El Oued, Wilaya
 (province) of Biskra, Algeria Good quality a.k.a.: Abou Mohamed Salah Low
+77
+
+946.203
+
+Commerce extérieur
+
 quality a.k.a.: Bounouadher Nationality: Algerian Passport no.: na National
 identification no.: na Address: na Listed on: 3 Jul. 2008 (amended on 24 Mar.
 2009) Other information: Belongs to the leadership and is a chief propagandist of
@@ -3857,13 +3878,6 @@ no.: na Address: United States of America Listed on: 17 Oct. 2001 (amended on
 custody for trial in the United States of America, as at October 2010. Review pursuant to Security Council resolution 1822 (2008) was concluded on 21 Jun. 2010.
 QI.G.218.06. Name: 1: GUN GUN 2: RUSMAN 3: GUNAWAN 4: na
 Title: na Designation: na DOB: 6 Jul. 1977 POB: Cianjur, West Java, Indonesia
-78
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 Good quality a.k.a.: a) Gunawan, Rusman b) Abd Al-Hadi c) Abdul Hadi d) Abdul
 Karim e) Bukhori f) Bukhory Low quality a.k.a.: na Nationality: Indonesian
 Passport no.: na National identification no.: na Address: na Listed on: 21 Apr.
@@ -3873,6 +3887,13 @@ was concluded on 8 Jun. 2010.
 QI.H.3.01. Name: 1: SALIM 2: AHMAD 3: SALIM 4: HAMDAN
 Title: na Designation: na DOB: 1965 POB: a) Al-Mukalla, Yemen b) AI-Mukala,
 Yemen Good quality a.k.a.: a) Saqr Al-Jaddawi b) Saqar Al Jadawi c) Saqar Aljawadi d) Salem Ahmed Salem Hamdan Low quality a.k.a.: na Nationality: Yemeni Passport no.: Yemeni passport number 00385937 National identification no.:
+78
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 na Address: a) Shari Tunis, Sana’a, Yemen, (previous address) b) Located in
 Yemen since Nov. 2008 Listed on: 25 Jan. 2001 (amended on 25 Jul. 2006, 23 Apr.
 2007, 30 Jan. 2009, 17 Jul. 2009, 25 Jan. 2010) Other information: Driver and
@@ -3903,13 +3924,7 @@ QI.H.268.09. Name: 1: ABDUL 2: HAQ 3: na 4: na
 Title: na Designation: na DOB: 10 Oct. 1971 POB: Chele County, Khuttan Area,
 Xinjiang Uighur Autonomous Region, China Good quality a.k.a.: a) Maimaitiming
 Maimaiti b) Abdul Heq c) Abuduhake d) Abdulheq Jundullah e) ’Abd Al-Haq
-f) Memetiming Memeti g) Memetiming Aximu h) Memetiming Qekeman i) Maiu79
-
-946.203
-
-Commerce extérieur
-
-maitimin Maimaiti j) Abdul Saimaiti k) Muhammad Ahmed Khaliq Low quality
+f) Memetiming Memeti g) Memetiming Aximu h) Memetiming Qekeman i) Maiumaitimin Maimaiti j) Abdul Saimaiti k) Muhammad Ahmed Khaliq Low quality
 a.k.a.: a) Maimaiti Iman b) Muhelisi c) Qerman d) Saifuding Nationality: Chinese
 Passport no.: na National identification no.: Chinese national identity card number 653225197110100533 Address: na Listed on: 15 Apr. 2009 (amended on
 13 Dec. 2011) Other information: Location (as at Apr. 2009): Pakistan. Overall
@@ -3918,6 +3933,12 @@ Involved in fundraising and recruitment for this organization. Reportedly deceas
 in Pakistan in February 2010.
 QI.H.269.09. Name: 1: BEKKAY 2: HARRACH 3: na 4: na
 Title: na Designation: na DOB: 4 Sep. 1977 POB: Berkane, Morocco Good quality a.k.a.: a) Abu Talha al Maghrabi b) al Hafidh Abu Talha der Deutsche («the
+79
+
+946.203
+
+Commerce extérieur
+
 German») Low quality a.k.a.: na Nationality: German Passport no.: German
 passport number 5208116575 issued in Bonn valid until 7 Sep. 2013 National
 identification no.: a) German national identity card number (Bundespersonalausweis Nr.) 5209243072, issued in Bonn, Germany, valid until 7 Sep. 2013
@@ -3948,13 +3969,6 @@ American) Nationality: Jordanian Passport no.: na National identification no.:
 a) United States Social Security Number: 548-91-5411 b) National number
 9681029476 Address: na Listed on: 17 Oct. 2001 (amended on 10 Apr. 2003,
 16 May 2011) Other information: In custody in Jordan as at Mar. 2010. Father’s
-80
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 name is Mohammad Hijazi. Mother’s name is Sakina. Review pursuant to Security
 Council resolution 1822 (2008) was concluded on 21 Jun. 2010.
 QI.H.221.06. Name: 1: JAMAL 2: HOUSNI 3: na 4: na
@@ -3966,6 +3980,13 @@ Uccelli di Nemi n. 33, Milan b) via F. De Lemene n. 50, Milan Listed on: 2 Aug.
 Milano Custody Order n. 5236/02 R.G.N.R of 25 Nov. 2003 1511/02 R.G.GIP.
 Convicted and sentenced on 21 Sep. 2006 to seven years of detention by the Milan
 Assizes Court, Italy, for belonging to a criminal association with terrorist aims and
+80
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 receiving stolen goods. The sentence was confirmed on 17 Jul. 2007 by the Milan
 Assizes Appeal Court. In custody as at 16 Jun. 2009. Review pursuant to Security
 Council resolution 1822 (2008) was concluded on 20 Jul. 2009.
@@ -3998,12 +4019,6 @@ Title: na Designation: na DOB: 15 Apr. 1958 POB: Alexandria, Egypt Good
 quality a.k.a.: a) Mustafa Kamel Mustafa b) Adam Ramsey Eaman c) Kamel
 Mustapha Mustapha d) Mustapha Kamel Mustapha e) Abu Hamza f) Mostafa Kamel
 Mostafa Low quality a.k.a.: a) Abu Hamza Al-Masri b) Al-Masri, Abu Hamza c)
-81
-
-946.203
-
-Commerce extérieur
-
 Al-Misri, Abu Hamza Nationality: British Passport no.: na National identification no.: na Address: a) 9 Aldbourne Road, Shepherds Bush, London, W12 OLW,
 United Kingdom b) 8 Adie Road, Hammersmith, London, W6 OPW, United Kingdom Listed on: 24 Apr. 2002 (amended on 26 Nov. 2004, 25 Jul. 2006, 14 Mar.
 2008, 21 Oct. 2010) Other information: In detention in the United Kingdom as at
@@ -4012,7 +4027,13 @@ concluded on 22 Apr. 2010.
 QI.I.87.03. Name: 1: NURJAMAN 2: RIDUAN 3: ISAMUDDIN 4: na
 Title: na Designation: na DOB: 4 Apr. 1964 POB: Cianjur, West Java, Indonesia
 Good quality a.k.a.: a) Hambali b) Nurjaman c) Isomuddin, Nurjaman Riduan
-d) Hambali Bin Ending e) Encep Nurjaman (birth name) f) Hambali Ending Hambali g) Isamuddin Riduan h) Isamudin Ridwan Low quality a.k.a.: na Nationality:
+d) Hambali Bin Ending e) Encep Nurjaman (birth name) f) Hambali Ending Ham81
+
+946.203
+
+Commerce extérieur
+
+bali g) Isamuddin Riduan h) Isamudin Ridwan Low quality a.k.a.: na Nationality:
 Indonesian Passport no.: na National identification no.: na Address: na Listed
 on: 28 Jan. 2003 (amended on 2 Jul. 2007, 27 Jul. 2007, 16 May 2011) Other
 information: Senior leader of Jemaah Islamiyah (QE.J.92.02.). Brother of Gun Gun
@@ -4045,13 +4066,6 @@ Nuoro, Italy Listed on: 25 Jun. 2003 (amended on 26 Nov. 2004, 20 Dec. 2005,
 information: Detained in Italy since 9 Aug. 2008 for his implication in a case
 related to terrorism. Review pursuant to Security Council resolution 1822 (2008)
 was concluded on 15 Jun. 2010.
-82
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 QI.J.100.03. Name: 1: MOUNIR 2: BEN HABIB 3: BEN AL-TAHER
 4: JARRAYA
 Title: na Designation: na DOB: 25 Oct. 1963 POB: Sfax, Tunisia Good quality
@@ -4062,6 +4076,14 @@ Via Ariosto Number 8, Casalecchio di Reno (Bologna), Italy Listed on: 25 Jun.
 2003 (amended on 20 Dec. 2005, 17 Oct. 2007, 16 May 2011) Other information:
 Review pursuant to Security Council resolution 1822 (2008) was concluded on
 15 Jun. 2010.
+
+82
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 QI.J.79.02. Name: 1: WA’EL 2: HAMZA 3: ABD AL-FATAH 4: JULAIDAN
 Title: na Designation: na DOB: a) 22 Jan. 1958 b) 20 Jan. 1958 POB: AlMadinah, Saudi Arabia Good quality a.k.a.: a) Wa’il Hamza Julaidan b) Wa’el
 Hamza Jalaidan c) Wa’il Hamza Jalaidan d) Wa’el Hamza Jaladin e) Wa’il Hamza
@@ -4093,12 +4115,6 @@ a.k.a.: na Low quality a.k.a.: Salmane Nationality: Tunisian Passport no.: Tunis
 National identification no.: na Address: Via Masina Number 7, Milan, Italy
 Listed on: 3 Sep. 2002 (amended on 20 Dec. 2005, 7 Jun. 2007, 23 Dec. 2010)
 Other information: Italian Fiscal Code: KMMMHD68D03Z352N. Deported from
-83
-
-946.203
-
-Commerce extérieur
-
 Italy to Tunisia on 22 July 2005. Serving an eight-year prison term in Tunisia for
 membership of a terrorist organization abroad as at Jan. 2010. Review pursuant to
 Security Council resolution 1822 (2008) was concluded on 21 Jun. 2010.
@@ -4108,6 +4124,12 @@ Good quality a.k.a.: Mevluet Kar Low quality a.k.a.: a) Abu Obaidah b) Obeidah
 Al Turki c) Al-Turki d) Al Turki Kyosev e) Yanal Yusov f) Abu Udejf el-Turki
 g) Abu Obejd el-Turki h) Abdurrahman Almanci Nationality: Turkish Passport
 no.: Turkish passport number TR-M842033 issued in Mainz, Germany by the Turkish Consulate General, issued on 2 May 2002, expired on 24 Jul. 2007 National
+83
+
+946.203
+
+Commerce extérieur
+
 identification no.: na Address: Güngören Merkez Mahallesi Toros Sokak 6/5,
 Istanbul, Turkey, (previous as at Aug. 2009) Listed on: 25 Jan. 2012 Other information: Associated with Islamic Jihad Group (QE.I.119.05.). Arrest warrant issued
 by the investigating judge of the German Federal Court of Justice on 17 Aug. 2009.
@@ -4141,13 +4163,6 @@ G866537 (MISUSE) issued in Rawalpindi, issued on 12 Aug. 1991 k) Passport
 number C-267185 issued in Karachi in Jul.1996 l) Passport number H-123259
 issued in Rawalpindi in Jul. 2001 m) Passport number G-869537 issued in Rawalpindi n) Passport number KC-285901 National identification no.: na Address:
 a) Karachi/Pakistan, White House, Near Saudi Mosque, Clifton b) House Nu 37 –
-84
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 30th Street – defence, Housing Authority Karachi Pakistan c) Palatial bungalow in
 the hilly area of Noorabad in Karachi d) Property at Margalla Raod F 6/2 Street no.
 22, House number 29 in Karachi Listed on: 3 Nov. 2003 (amended on 21 Mar.
@@ -4156,7 +4171,14 @@ arrest warrant issued by the Government of India. Review pursuant to Security
 Council resolution 1822 (2008) was concluded on 20 May 2010.
 QI.K.115.03. Name: 1: ABDUL MANAF 2: KASMURI 3: na 4: na
 Title: na Designation: na DOB: 28 May 1955 POB: Selangor, Malaysia Good
-quality a.k.a.: na Low quality a.k.a.: a) Muhammad Al-Filipini b) Intan Nationality: Malaysian Passport no.: A 9226483 National identification no.: 550528-105991 Address: Klang. Selangor, Malaysia Listed on: 9 Sep. 2003 Other information: Review pursuant to Security Council resolution 1822 (2008) was concluded on
+quality a.k.a.: na Low quality a.k.a.: a) Muhammad Al-Filipini b) Intan Nationality: Malaysian Passport no.: A 9226483 National identification no.: 550528-1084
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
+5991 Address: Klang. Selangor, Malaysia Listed on: 9 Sep. 2003 Other information: Review pursuant to Security Council resolution 1822 (2008) was concluded on
 29 Jul. 2010.
 QI.K.158.04. Name: 1: ABDERRAHMANE 2: KIFANE 3: na 4: na
 Title: na Designation: na DOB: 7 Mar. 1963 POB: Casablanca, Morocco Good
@@ -4186,12 +4208,6 @@ Ahmad Low quality a.k.a.: na Nationality: Pakistani Passport no.: na National
 identification no.: na Address: na Listed on: 17 Oct. 2001 (amended on 16 May
 2011) Other information: Founder of Al-Rashid Trust (QE.A.5.01). Reportedly
 deceased in Pakistan on 18 Feb. 2002. Review pursuant to Security Council resolution 1822 (2008) was concluded on 29 Jul. 2010.
-85
-
-946.203
-
-Commerce extérieur
-
 QI.L.264.08. Name: 1: ZAKI-UR-REHMAN 2: LAKHVI 3: na 4: na
 Title: na Designation: na DOB: 30 Dec. 1960 POB: Okara, Pakistan Good quality
 a.k.a.: a) Zakir Rehman Lakvi b) Zaki Ur-Rehman Lakvi c) Kaki Ur-Rehman d)
@@ -4201,6 +4217,12 @@ Tehsil and District Islamabad, Pakistan, (location as at May 2008) b) Chak
 No. 18/IL, Rinala Khurd, Tehsil Rinala Khurd, District Okara, Pakistan, (previous
 location) Listed on: 10 Dec. 2008 Other information: Chief of operations of
 Lashkar-e-Tayyiba (listed under permanent reference number QE.L.118.05.).
+85
+
+946.203
+
+Commerce extérieur
+
 QI.L.247.08. Name: 1: RUBEN 2: PESTANO 3: LAVILLA, JR 4: na
 Title: Sheik Designation: na DOB: 4 Oct. 1972 POB: Sitio Banga Maiti, Barangay
 Tranghawan, Lambunao, Iloilo, Philippines Good quality a.k.a.: a) Reuben Lavilla
@@ -4232,13 +4254,6 @@ QI.M.296.11. Name: 1: MATI UR-REHMAN 2: na 3: na 4: na
 Title: na Designation: na DOB: Approximately 1977 POB: na Good quality
 a.k.a.: a) Mati-ur Rehman b) Mati ur Rehman c) Matiur Rahman d) Matiur Rehman
 e) Matti al-Rehman f) Abdul Samad g) Samad Sial h) Abdul Samad Sial Low quality a.k.a.: na Nationality: Pakistani Passport no.: na National identification no.:
-86
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 na Address: na Listed on: 22 Aug. 2011 Other information: Mati ur-Rehman is
 the chief operational commander of Lashkar i Jhangvi (LJ) (QE.L.96.03.).
 QI.M.286.10. Name: 1: HAKIMULLAH 2: MEHSUD 3: na 4: na
@@ -4249,6 +4264,13 @@ Passport no.: na National identification no.: na Address: na Listed on: 21 Oct.
 Waziristan, Pakistan, and believed to be residing in Pakistan. Leader of Tehrik-e
 Taliban Pakistan (TTP) (QE.T.132.11.), an organization based in the tribal areas
 along the Afghanistan/Pakistan border.
+86
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 QI.M.102.03. Name: 1: FETHI 2: BEN AL-RABEI 3: BEN ABSHA 4: MNASRI
 Title: na Designation: na DOB: 6 Mar. 1969 POB: Al-Sanadil Farm, Nefza, Governorate of Baja, Tunisia Good quality a.k.a.: a) Mnasri Fethi ben Rebai, born
 6 Mar. 1963 in Tunisia b) Mnasri Fethi ben Rebai, born 3 Jun. 1969 in Algeria
@@ -4280,12 +4302,6 @@ s) Haroun Fazil t) Harun Fazul u) Khan Fazhl v) Farun Fahdl w) Harun Fahdl
 x) Abdulah Mohamed Fadl y) Fadil Abdallah Muhammad z) Abdallah Muhammad
 Fadhul aa) Fedel Abdullah Mohammad Fazul ab) Fadl Allah Abd Allah ac) Haroon
 Fadl Abd Allah ad) Mohamed Fadl Low quality a.k.a.: a) Abu Aisha b) Abu Seif
-87
-
-946.203
-
-Commerce extérieur
-
 Al Sudani c) Haroon d) Harun e) Abu Luqman f) Haroun g) Harun Al-Qamry
 h) Abu Al-Fazul Al-Qamari i) Haji Kassim Fumu j) Yacub Nationality: Comorian
 Passport no.: Reported to possess multiple fraudulent Kenyan and Comorian passports. National identification no.: na Address: a) Reported to operate in Southern
@@ -4295,6 +4311,12 @@ have been involved in the attacks on the United States embassies in Nairobi and 
 es Salaam in August 1998, and further attacks in Kenya in 2002. Has reportedly
 undergone plastic surgery. Review pursuant to Security Council resolution 1822
 (2008) was concluded on 21 Jun. 2010.
+87
+
+946.203
+
+Commerce extérieur
+
 QI.A.202.05. Name: 1: MAZEN 2: SALAH 3: MOHAMMED 4: na
 Title: na Designation: na DOB: 18 May 1981 POB: Arbil, Iraq Good quality
 a.k.a.: a) Mazen Ali Hussein, born 1 Jan. 1982 in Baghdad, Iraq b) Issa Salah
@@ -4327,13 +4349,6 @@ a.k.a.: a) Ali Barkani, born 22 Aug. 1973 in Morocco b) Kalad Belkasam, born
 Djamel, born 26 Sep. 1973 in Mahdia, Algeria e) Mustafa Djamel, born 31 Dec.
 1979 in Mascara, Algeria f) Balkasam Kalad, born 26 Aug. 1973 in Algiers, Algeria
 g) Bekasam Kalad, born 26 Aug. 1973 in Algiers, Algeria h) Belkasam Kalad, born
-88
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 26 Aug. 1973 in Algiers, Algeria i) Damel Mostafa, born 31 Dec. 1979 in Algiers,
 Algeria j) Djamal Mostafa, born 31 Dec. 1979 in Maskara, Algeria k) Djamal
 Mostafa, born 10 Jun. 1982 l) Djamel Mostafa, born 31 Dec. 1979 in Maskara,
@@ -4345,6 +4360,13 @@ licence no. 20645897, made out to Ali Barkani, born on 22 Aug. 1973 in Morocco
 b) Algerian birth certificate, issued for Djamel Mostefa, born on 25 Sep. 1973 in
 Mehdia, Tiaret province, Algeria National identification no.: na Address: Algeria
 Listed on: 23 Sep. 2003 (amended on 7 Sep. 2007, 7 Apr. 2008, 25 Jan. 2010,
+88
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 16 May 2011) Other information: Father’s name is Djelalli Moustfa. Mother’s
 name is Kadeja Mansore. Associated with Ismail Abdallah Sbaitan Shalabi
 (QI.S.128.03), Mohamed Abu Dhess (QI.A.130.03) and Aschraf Al-Dagma
@@ -4374,12 +4396,6 @@ Mishkhas Sanad Al-Bazali f) Mobarak Meshkhas Sanad Al-Bthaly Low quality
 a.k.a.: Abu Abdulrahman Nationality: Kuwaiti Passport no.: a) Kuwaiti passport
 number 101856740, issued on 12 May 2005 and expired on 11 May 2007 b) Kuwaiti passport number 002955916 National identification no.: Kuwaiti national
 identification number 261122400761 Address: Al-Salibekhat area, Kuwait, (residence as at Mar. 2009) Listed on: 16 Jan. 2008 (amended on 1 Jul. 2008, 23 Jul.
-89
-
-946.203
-
-Commerce extérieur
-
 2008, 25 Jan. 2010) Other information: Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 14 Sep. 2009.
 QI.M.272.09. Name: 1: MOHAMMED 2: YAHYA 3: MUJAHID 4: na
@@ -4389,6 +4405,13 @@ Nationality: Pakistani Passport no.: na National identification no.: Pakistani
 national identification number 35404-1577309-9 Address: na Listed on: 29 Jun.
 2009 Other information: Associated with Lashkar-e-Tayyiba (QE.L.118.05.). In
 detention as at June 2009.
+
+89
+
+946.203
+
+Commerce extérieur
+
 QI.M.119.03. Name: 1: ARIS 2: MUNANDAR 3: na 4: na
 Title: na Designation: na DOB: a) 1 Jan. 1971 b) Between 1962 and 1968 POB:
 Sambi, Boyolali, Java, Indonesia Good quality a.k.a.: na Low quality a.k.a.: na
@@ -4420,13 +4443,6 @@ a.k.a.: na Nationality: Moroccan Passport no.: Moroccan passport number F
 Morocco Listed on: 10 Jun. 2003 (amended on 26 Nov. 2004, 18 Aug. 2006,
 10 Jun. 2011) Other information: Father’s name is Abdeslam Ahmed. Mother’s
 name is Aicha Hammou. After his acquittal he left Germany for Morocco in Jun.
-90
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 2005. Review pursuant to Security Council resolution 1822 (2008) was concluded
 on 29 Jul. 2010.
 QI.N.165.04. Name: 1: YACINE 2: AHMED 3: NACER 4: na
@@ -4435,7 +4451,16 @@ a.k.a.: Yacine di Annaba Low quality a.k.a.: a) Il Lungo b) Naslano Nationality:
 Algerian Passport no.: na National identification no.: na Address: Number 6 Rue
 Mohamed Khemisti, Annaba, Algeria Listed on: 17 Mar. 2004 (amended on
 26 Nov. 2004, 21 Dec. 2007, 25 Jan. 2010, 16 May 2011) Other information:
-Reportedly residing in Algeria as of 2009. Father’s name is Ahmed Nacer Abderrahmane. Mother’s name is Hafsi Mabrouka. Review pursuant to Security Council
+Reportedly residing in Algeria as of 2009. Father’s name is Ahmed Nacer Abder-
+
+90
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
+rahmane. Mother’s name is Hafsi Mabrouka. Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 28 Sep. 2009.
 QI.N.280.10. Name: 1: TAYEB 2: NAIL 3: na 4: na
 Title: na Designation: na DOB: Approximately 1972 POB: Faidh El Batma,
@@ -4467,12 +4492,6 @@ The Organization of Al-Qaida in the Islamic Maghreb (QE.T.14.01.). Wanted by
 Mauritanian authorities.
 QI.P.242.08. Name: 1: DINNO AMOR 2: ROSALEJOS 3: PAREJA 4: na
 Title: na Designation: na DOB: 19 Jul. 1981 POB: Cebu City, Philippines Good
-91
-
-946.203
-
-Commerce extérieur
-
 quality a.k.a.: a) Johnny Pareja b) Khalil Pareja Low quality a.k.a.: a) Mohammad
 b) Akmad c) Mighty d) Rash Nationality: Filipino Passport no.: na National
 identification no.: na Address: Atimonana, Quezon Province, Philippines Listed
@@ -4480,6 +4499,12 @@ on: 4 Jun. 2008 (amended on 3 Jun. 2009, 13 Dec. 2011) Other information:
 Member of the Rajah Solaiman Movement (QE.R.128.08.). Father’s name is Amorsolo Jarabata Pareja. Mother’s name is Leonila Cambaya Rosalejos. Review pursuant to Security Council resolution 1822 (2008) was concluded on 13 May 2010.
 QI.P.294.11. Name: 1: UMAR 2: PATEK 3: na 4: na
 Title: na Designation: na DOB: 1970 POB: Central Java, Indonesia Good quality
+91
+
+946.203
+
+Commerce extérieur
+
 a.k.a.: Omar Patek Low quality a.k.a.: a) Pa’tek b) Pak Taek c) Umar Kecil d) Al
 Abu Syekh Al Zacky e) Umangis Mike Nationality: Indonesian Passport no.: na
 National identification no.: na Address: a) Indonesia b) Philippines Listed on:
@@ -4513,13 +4538,6 @@ Passport no.: Libyan passport number 681819/88 National identification no.:
 Libyan national identification number 5617/87 Address: Wadi ’Ataba, Libya,
 (previous location in 2004) Listed on: 15 Sep. 2011 Other information: Senior AlQaida (QE.A.4.01.) leader who, as of late 2010, was responsible for the supervision
 of other senior Al-Qaida officials. As of 2010, Al-Qaida commander in Pakistan and
-92
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 provider of financial assistance to Al-Qaida fighters in Afghanistan. Has also been a
 top Al-Qaida strategist and field commander in Afghanistan, and instructor at AlQaida training camp. Mother’s name is Al-Zahra Amr Al-Khouri (a.k.a. al Zahra’
 ’Umar).
@@ -4528,6 +4546,13 @@ Title: na Designation: na DOB: 12 Sep. 1974 POB: Bologhine, Algeria Good
 quality a.k.a.: a) Rarrbo Abdallah b) Rarrbo Abdullah c) Rarrbo Ahmed Hosni,
 born 12 Sep. 1974 in France Low quality a.k.a.: na Nationality: Algerian Passport
 no.: na National identification no.: na Address: Algeria Listed on: 25 Jun. 2003
+92
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 (amended on 17 Oct. 2007, 7 Apr. 2008, 21 Oct. 2010) Other information: Review
 pursuant to Security Council resolution 1822 (2008) was concluded on 15 Jun. 2010.
 QI.A.199.05. Name: 1: ATA 2: ABDOULAZIZ 3: RASHID 4: na
@@ -4559,19 +4584,19 @@ QI.R.150.03. Name: 1: AL-AZHAR 2: BEN KHALIFA 3: BEN AHMED
 Title: na Designation: na DOB: 20 Nov. 1975 POB: Sfax, Tunisia Good quality
 a.k.a.: na Low quality a.k.a.: a) Salmane b) Lazhar Nationality: Tunisian Passport no.: Tunisian passport number P182583, issued on 13 Sep. 2003, expired on
 12 Sep. 2007 National identification no.: na Address: Tunisia Listed on: 12 Nov.
-93
-
-946.203
-
-Commerce extérieur
-
 2003 (amended on 20 Dec. 2005, 21 Dec. 2007, 30 Jan. 2009, 16 May 2011) Other
 information: Sentenced to six years and ten months of imprisonment for membership of a terrorist association by the Appeal Court of Milan, Italy, on 7 Feb. 2008.
 Considered a fugitive from justice by the Italian authorities as at Jul. 2008. Under
 administrative control measure in Tunisia as at 2010. Review pursuant to Security
 Council resolution 1822 (2008) was concluded on 21 Jun. 2010.
 QI.R.186.05. Name: 1: ABU 2: RUSDAN 3: na 4: na
-Title: na Designation: na DOB: 16 Aug. 1960 POB: Kudus, Central Java, Indonesia Good quality a.k.a.: a) Abu Thoriq b) Rusdjan c) Rusjan d) Rusydan e) Thoriquddin f) Thoriquiddin g) Thoriquidin h) Toriquddin Low quality a.k.a.: na
+Title: na Designation: na DOB: 16 Aug. 1960 POB: Kudus, Central Java, Indonesia Good quality a.k.a.: a) Abu Thoriq b) Rusdjan c) Rusjan d) Rusydan e) Thori93
+
+946.203
+
+Commerce extérieur
+
+quddin f) Thoriquiddin g) Thoriquidin h) Toriquddin Low quality a.k.a.: na
 Nationality: na Passport no.: na National identification no.: na Address: na
 Listed on: 16 May 2005 Other information: Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 8 Jun. 2010.
@@ -4605,13 +4630,6 @@ Saeed Low quality a.k.a.: Hafiz Ji Nationality: Pakistani Passport no.: na
 National identification no.: Pakistani national identification number
 3520025509842-7 Address: House No. 116E, Mohalla Johar, Lahore, Tehsil,
 Lahore City, Lahore District, Pakistan, (location as at May 2008) Listed on: 10 Dec.
-94
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 2008 (amended on 17 Jul. 2009) Other information: Muhammad Saeed is the
 leader of Lashkar-e-Tayyiba (QE.L.118.05.).
 QI.S.208.05. Name: 1: RADULAN 2: SAHIRON 3: na 4: na
@@ -4621,6 +4639,13 @@ b) Radulan Sahirun c) Radulan Sajirun d) Commander Putol Low quality a.k.a.: na
 Nationality: Filipino Passport no.: na National identification no.: na Address: na
 Listed on: 6 Dec. 2005 Other information: Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 8 Jun. 2010.
+94
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 QI.S.222.06. Name: 1: NESSIM 2: BEN ROMDHANE 3: SAHRAOUI 4: na
 Title: na Designation: na DOB: 3 Aug. 1973 POB: Bizerta, Tunisia Good quality
 a.k.a.: a) Dass b) Nasim al-Sahrawi Low quality a.k.a.: na Nationality: Tunisian
@@ -4655,12 +4680,6 @@ Mother’s name is Fatima. Review pursuant to Security Council resolution 1822
 (2008) was concluded on 21 Jun. 2010.
 QI.S.209.05. Name: 1: JAINAL 2: ANTEL 3: SALI JR. 4: na
 Title: na Designation: na DOB: 1 Jun. 1965 POB: Barangay Lanote, Bliss, Isabela,
-95
-
-946.203
-
-Commerce extérieur
-
 Basilan, the Philippines Good quality a.k.a.: a) Abu Solaiman b) Abu Solayman c)
 Apong Solaiman d) Apung Low quality a.k.a.: na Nationality: Filipino Passport
 no.: na National identification no.: na Address: na Listed on: 6 Dec. 2005
@@ -4670,6 +4689,12 @@ Review pursuant to Security Council resolution 1822 (2008) was concluded on
 QI.S.244.08. Name: 1: HILARION 2: DEL ROSARIO 3: SANTOS III 4: na
 Title: Amir Designation: na DOB: 12 Mar. 1966 POB: 686 A. Mabini Street,
 Sangandaan, Caloocan City, Philippines Good quality a.k.a.: a) Akmad Santos
+95
+
+946.203
+
+Commerce extérieur
+
 b) Ahmed Islam c) Ahmad Islam Santos d) Abu Hamsa e) Hilarion Santos III f) Abu
 Abdullah Santos g) Faisal Santos Low quality a.k.a.: a) Lakay b) Aki c) Aqi
 Nationality: Filipino Passport no.: Filipino passport number AA780554 National
@@ -4702,13 +4727,6 @@ passport number 7020142921 issued in Ulm, Germany, valid until 3 Dec. 2011
 National identification no.: German national identity card number (Bundespersonalausweis Nr.) 702092811, issued in Ulm, Germany, expired on 6 Apr. 2010
 Address: Kauteräckerweg 5, 89077 Ulm, Germany Listed on: 18 Jun. 2009
 (amended on 25 Jan. 2010, 13 Dec. 2011) Other information: Member of the
-96
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 Islamic Jihad Union (IJU), also known as the Islamic Jihad Group (QE.I.119.05.). In
 detention in Germany as of Jun. 2010.
 QI.S.128.03. Name: 1: ISMAIL 2: ABDALLAH 3: SBAITAN 4: SHALABI
@@ -4718,6 +4736,13 @@ Sbaitan Shalabi, born 30 Apr. 1973 in Beckum Low quality a.k.a.: na Nationality:
 Jordanian of Palestinian origin Passport no.: a) Passport of the Hashemite Kingdom
 of Jordan no. E778675, issued in Rusaifah on 23 Jun. 1996, valid until 23 Jun. 2001
 b) Passport of the Hashemite Kingdom of Jordan no. H401056, JOR 9731050433,
+96
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 issued on 11 Apr. 2001, valid until 10 Apr. 2006 National identification no.: na
 Address: Germany Listed on: 23 Sep. 2003 (amended on 10 Jun. 2011) Other
 information: Father’s name is Abdullah Shalabi. Mother’s name is Ammnih Shalabi. Associated with Djamel Moustfa (QI.M.129.03.), Mohamed Abu Dhess
@@ -4747,13 +4772,7 @@ Arabia Good quality a.k.a.: a) Muhammad’ Abdallah Salih Al-Sughayir b) Muhamma
 d) Mohd Al-Saghir e) Muhammad Al-Sugayer f) Muhammad ’Abdallah Salih AlSughair g) Muhammad ’Abdallah Salih Al-Sugair h) Muhammad ’Abdallah Salih
 Al-Suqayr i) Mohammad Abdullah S Ssughayer Low quality a.k.a.: a) Abu Bakr
 b) Abu Abdullah Nationality: Saudi Arabian Passport no.: Saudi Arabian passport
-number E864131, issued on 30 Dec. 2001, expired on 6 Nov. 2006 National identi97
-
-946.203
-
-Commerce extérieur
-
-fication no.: na Address: Saudi Arabia Listed on: 9 Oct. 2007 (amended on
+number E864131, issued on 30 Dec. 2001, expired on 6 Nov. 2006 National identification no.: na Address: Saudi Arabia Listed on: 9 Oct. 2007 (amended on
 20 Feb. 2008, 13 Dec. 2011) Other information: Involved in the financing of, arms
 supply to, recruitment for and otherwise provided assistance to the Abu Sayyaf
 Group (QE.A.1.01.). Review pursuant to Security Council resolution 1822 (2008)
@@ -4762,6 +4781,12 @@ QI.S.35.01. Name: 1: SHEIKH 2: AHMED 3: SALIM 4: SWEDAN
 Title: Sheikh Designation: na DOB: 9 Apr. 1960 POB: Mombasa, Kenya Good
 quality a.k.a.: a) Ahmed Ally b) Sheikh Ahmad Salem Suweidan c) Sheikh Swedan
 d) Sheikh Ahmed Salem Swedan e) Ally Ahmad f) Muhamed Sultan g) Sheik
+97
+
+946.203
+
+Commerce extérieur
+
 Ahmed Salim Sweden h) Sleyum Salum i) Sheikh Ahmed Salam Low quality
 a.k.a.: a) Ahmed The Tall b) Bahamad c) Sheik Bahamad d) Sheikh Bahamadi
 e) Sheikh Bahamad Nationality: Kenyan Passport no.: Kenyan passport number
@@ -4792,14 +4817,7 @@ Philippines Good quality a.k.a.: a) Calib Trinidad b) Kalib Trinidad Low quality
 a.k.a.: a) Abdul Khalil b) Abdukahlil c) Abu Khalil d) Anis Nationality: Filipino
 Passport no.: na National identification no.: na Address: 3111 Ma. Bautista,
 Punta, Santa Ana, Manila, Philippines Listed on: 4 Jun. 2008 (amended on 13 Dec.
-2011) Other information: Distinguishing marks include scars on both legs. Mem98
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
-ber of the Rajah Solaiman Movement (QE.R.128.08.), and associated with the Abu
+2011) Other information: Distinguishing marks include scars on both legs. Member of the Rajah Solaiman Movement (QE.R.128.08.), and associated with the Abu
 Sayyaf Group (QE.A.1.01.) and the Jemaah Islamiyah (QE.J.92.02.). In detention in
 the Philippines as of May 2011. Review pursuant to Security Council resolution
 1822 (2008) was concluded on 13 May 2010.
@@ -4808,6 +4826,13 @@ Title: na Designation: na DOB: 5 May 1930 POB: na Good quality a.k.a.:
 a) Tufail, S.M. b) Tuffail, Sheik Mohammed Low quality a.k.a.: na Nationality:
 Pakistani Passport no.: na National identification no.: na Address: na Listed on:
 24 Dec. 2001 (amended on 19 Jan. 2011) Other information: Served as a director
+98
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 of Ummah Tameer e-Nau (UTN) (QE.U.68.01). Review pursuant to Security Council resolution 1822 (2008) was concluded on 1 Jun. 2010.
 QI.U.197.05. Name: 1: MADHAT 2: MURSI 3: AL-SAYYID 4: UMAR
 Title: na Designation: na DOB: 19 Oct. 1953 POB: Alexandria, Egypt Good
@@ -4840,12 +4865,6 @@ Address: United Kingdom (since 1993) Listed on: 17 Oct. 2001 (amended on
 14 Mar. 2008, 24 Mar. 2009, 25 Jan. 2010) Other information: Associated with AlQaida-related groups in the United Kingdom and other countries. Convicted in
 absentia in Jordan for involvement in terrorist acts in 1998. Arrested in Feb. 2001 in
 the United Kingdom, was further detained between Oct. 2002 and Mar. 2005 and
-99
-
-946.203
-
-Commerce extérieur
-
 between Aug. 2005 and Jun. 2008. In custody in the United Kingdom since Dec.
 2008 pending the outcome of deportation proceedings (as at Mar. 2009). Review
 pursuant to Security Council resolution 1822 (2008) was concluded on 19 Oct. 2009.
@@ -4854,6 +4873,13 @@ Title: na Designation: na DOB: 23 Sep. 1960 POB: Kelantan, Malaysia Good
 quality a.k.a.: na Low quality a.k.a.: a) Abu Hafis b) Wan Halim c) Abu Hidayah
 Nationality: Malaysian Passport no.: A 9703399 National identification no.:
 600923-03-5527 Address: Ulu Tiram, Johor, Malaysia Listed on: 9 Sep. 2003
+
+99
+
+946.203
+
+Commerce extérieur
+
 Other information: Review pursuant to Security Council resolution 1822 (2008)
 was concluded on 29 Jul. 2010.
 QI.Y.37.01. Name: 1: ABDUL RAHMAN 2: YASIN 3: na 4: na
@@ -4888,13 +4914,6 @@ Title: na Designation: na DOB: 1967 POB: Namangan city, Uzbekistan Good
 quality a.k.a.: Yuldashev, Takhir Low quality a.k.a.: na Nationality: Uzbek
 Passport no.: na National identification no.: na Address: na Listed on: 17 Oct.
 2001 (amended on 16 May 2011) Other information: Former leader of Islamic
-100
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 Movement of Uzbekistan (QE.I.10.01.). Confirmed to have died in Pakistan in Aug.
 2009. Review pursuant to Security Council resolution 1822 (2008) was concluded
 on 21 Jun. 2010.
@@ -4903,6 +4922,13 @@ Title: na Designation: na DOB: a) 1 Mar. 1961 b) 16 Jun. 1960 POB: Qaylubiyah,
 Egypt Good quality a.k.a.: a) Hani Yousef Al-Sebai b) Hani Youssef c) Hany
 Youseff d) Hani Yusef e) Hani al-Sayyid Al-Sabai f) Hani al-Sayyid El Sebai
 g) Hani al-Sayyid Al Siba’i h) Hani al-Sayyid El Sabaay i) El-Sababt j) Abu Tusnin
+100
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 k) Abu Akram l) Hani El Sayyed Elsebai Yusef m) Abu Karim n) Hany Elsayed
 Youssef Low quality a.k.a.: na Nationality: Egyptian Passport no.: na National
 identification no.: na Address: London, United Kingdom Listed on: 29 Sep. 2005
@@ -4937,12 +4963,6 @@ Mali on 19 Sep. 2006. Review pursuant to Security Council resolution 1822 (2008)
 was concluded on 27 Jul. 2010.
 QI.Z.223.06. Name: 1: MERAI 2: ZOGHBAI 3: na 4: na
 Title: na Designation: na DOB: a) 4 Apr. 1969 b) 4 Apr. 1960 c) 4 Jun. 1960 POB:
-101
-
-946.203
-
-Commerce extérieur
-
 Bengasi, Libyan Arab Jamahiriya Good quality a.k.a.: a) Mohamed Lebachir, born
 14 Jan. 1968 in Morocco b) Meri Albdelfattah Zgbye, born 4 Jun. 1960 in Bendasi,
 Libyan Arab Jamahiriya c) Zoghbai Merai Abdul Fattah d) Lazrag Faraj, born
@@ -4951,6 +4971,12 @@ Libyan Arab Jamahiriya f) Muhammed El Besir Low quality a.k.a.: a) F’raji di
 Singapore b) F’raji il Libico c) Farag d) Fredj, born 13 Nov. 1960 in Libyan Arab
 Jamahiriya Nationality: na Passport no.: na National identification no.: na
 Address: na Listed on: 2 Aug. 2006 (amended on 3 Jun. 2009, 1 Sep. 2009, 13 Dec.
+101
+
+946.203
+
+Commerce extérieur
+
 2011) Other information: Considered a fugitive from justice by the Italian authorities and sentenced in absentia to 6 years imprisonment on 20 Nov. 2008. Member of
 Libyan Islamic Fighting Group (QE.L.11.01). Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 20 Jul. 2009.
@@ -4980,6 +5006,13 @@ QE.A.121.05. Name: AL-AKHTAR TRUST INTERNATIONAL
 A.k.a.: a) Al Akhtar Trust b) Al-Akhtar Medical Centre c) Akhtarabad Medical
 Camp d) Pakistan Relief Foundation e) Pakistani Relief Foundation f) Azmat-ePakistan Trust g) Azmat Pakistan Trust F.k.a.: na Address: a) ST-1/A, Gulsahn-eIqbal, Block 2, Karachi, 25300, Pakistan b) Gulistan-e-Jauhar, Block 12, Karachi,
 Pakistan Listed on: 17 Aug. 2005 (amended on 10 Dec. 2008, 13 Dec. 2011) Other
+information: Regional offices in Pakistan: Bahawalpur, Bawalnagar, Gilgit,
+Islamabad, Mirpur Khas, Tando-Jan-Muhammad. Akhtarabad Medical Camp is in
+Spin Boldak, Afghanistan. Registered by members of Jaish-i-Mohammed
+(QE.J.19.01). Associated with Harakat ul-Mujahidin/ HUM (QE.H.8.01), Lashkar I
+Jhanghvi (LJ) (QE.L.96.03) and Lashkar-e-Tayyiba (QE.L.118.05). Banned in
+Pakistan. Review pursuant to Security Council resolution 1822 (2008) was concluded on 14 Sep. 2009.
+
 102
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -4987,12 +5020,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-information: Regional offices in Pakistan: Bahawalpur, Bawalnagar, Gilgit,
-Islamabad, Mirpur Khas, Tando-Jan-Muhammad. Akhtarabad Medical Camp is in
-Spin Boldak, Afghanistan. Registered by members of Jaish-i-Mohammed
-(QE.J.19.01). Associated with Harakat ul-Mujahidin/ HUM (QE.H.8.01), Lashkar I
-Jhanghvi (LJ) (QE.L.96.03) and Lashkar-e-Tayyiba (QE.L.118.05). Banned in
-Pakistan. Review pursuant to Security Council resolution 1822 (2008) was concluded on 14 Sep. 2009.
 QE.A.107.04. Name: AL FURQAN
 A.k.a.: a) Dzemilijati Furkan b) Dzem’ijjetul Furqan c) Association for Citizens
 Rights and Resistance to Lies d) Dzemijetul Furkan e) Association of Citizens for
@@ -5028,16 +5055,16 @@ FOUNDATION
 A.k.a.: a) Al Haramain Al Masjed Al Aqsa b) Al Haramayn Al Masjid Al Aqsa
 c) Al-Haramayn and Al Masjid Al Aqsa Charitable Foundation d) Al Harammein Al
 Masjed Al-Aqsa Charity Foundation F.k.a.: na Address: a) Branch Address: 2A
-Hasiba Brankovica, Sarajevo, Bosnia and Herzegovina b) 14 Bihacka Street, Sara103
+Hasiba Brankovica, Sarajevo, Bosnia and Herzegovina b) 14 Bihacka Street, Sarajevo, Bosnia and Herzegovina c) 64 Potur mahala Street, Travnik, Bosnia and Herzegovina d) Zenica, Bosnia and Herzegovina Listed on: 28 Jun. 2004 (amended on
+26 Nov. 2004, 16 Sep. 2008, 24 Mar. 2009) Other information: Used to be officially registered in Bosnia and Herzegovina under registry number 24. Al-Haramain
+& Al Masjed Al-Aqsa Charity Foundation ceased its work by decision of the Ministry of Justice of the Bosnia and Herzegovina Federation (decision on cessation of
+operation number 03-05-2-203/04). It was no longer in existence as at Dec. 2008. Its
+103
 
 946.203
 
 Commerce extérieur
 
-jevo, Bosnia and Herzegovina c) 64 Potur mahala Street, Travnik, Bosnia and Herzegovina d) Zenica, Bosnia and Herzegovina Listed on: 28 Jun. 2004 (amended on
-26 Nov. 2004, 16 Sep. 2008, 24 Mar. 2009) Other information: Used to be officially registered in Bosnia and Herzegovina under registry number 24. Al-Haramain
-& Al Masjed Al-Aqsa Charity Foundation ceased its work by decision of the Ministry of Justice of the Bosnia and Herzegovina Federation (decision on cessation of
-operation number 03-05-2-203/04). It was no longer in existence as at Dec. 2008. Its
 premises and humanitarian activities were transferred under Government supervision to a new entity called Sretna Buducnost. Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 22 Jun. 2010.
 QE.A.112.04. Name: AL-HARAMAIN: BANGLADESH BRANCH
@@ -5075,6 +5102,13 @@ Review pursuant to Security Council resolution 1822 (2008) was concluded on
 19 Oct. 2009.
 QE.A.71.02. Name: AL-HARAMAIN ISLAMIC FOUNDATION
 A.k.a.: a) Vazir b) Vezir F.k.a.: na Address: a) 64 Poturmahala, Travnik, Bosnia
+and Herzegovina b) Sarajevo, Bosnia and Herzegovina Listed on: 13 Mar. 2002
+(amended on 26 Dec. 2003, 16 Sep. 2008, 16 Jun. 2011) Other information: Under
+criminal investigation by the authorities of Bosnia and Herzegovina as of Nov. 2007.
+Employees and associates include Najib Ben Mohamed Ben Salem Al-Waz (listed
+under permanent reference number QI.A.104.03.). Review pursuant to Security
+Council resolution 1822 (2008) was concluded on 22 Jun. 2010.
+
 104
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -5082,12 +5116,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-and Herzegovina b) Sarajevo, Bosnia and Herzegovina Listed on: 13 Mar. 2002
-(amended on 26 Dec. 2003, 16 Sep. 2008, 16 Jun. 2011) Other information: Under
-criminal investigation by the authorities of Bosnia and Herzegovina as of Nov. 2007.
-Employees and associates include Najib Ben Mohamed Ben Salem Al-Waz (listed
-under permanent reference number QI.A.104.03.). Review pursuant to Security
-Council resolution 1822 (2008) was concluded on 22 Jun. 2010.
 QE.A.72.02. Name: AL-HARAMAIN ISLAMIC FOUNDATION (SOMALIA)
 A.k.a.: na F.k.a.: na Address: Somalia Listed on: 13 Mar. 2002 (amended on
 13 Dec. 2011) Other information: The founder and former leader is Aqeel Abdulaziz Aqeel al-Aqeel (QI.A.171.04). Review pursuant to Security Council resolution
@@ -5121,18 +5149,18 @@ A.k.a.: a) AQI b) al-Tawhid c) the Monotheism and Jihad Group d) Qaida of the
 Jihad in the Land of the Two Rivers e) Al-Qaida of Jihad in the Land of the Two
 Rivers f) The Organization of Jihad’s Base in the Country of the Two Rivers g) The
 Organization Base of Jihad/Country of the Two Rivers h) The Organization Base of
-105
-
-946.203
-
-Commerce extérieur
-
 Jihad/Mesopotamia i) Tanzim Qa’idat Al-Jihad fi Bilad al-Rafidayn j) Tanzeem
 Qa’idat al Jihad/Bilad al Raafidaini k) Jama’at Al-Tawhid Wa’al-Jihad l) JTJ
 m) Islamic State of Iraq n) ISI o) al-Zarqawi network F.k.a.: na Address: na Listed
 on: 18 Oct. 2004 (amended on 2 Dec. 2004, 5 Mar. 2009, 13 Dec. 2011) Other
 information: Review pursuant to Security Council resolution 1822 (2008) was
 concluded on 25 May 2010.
+105
+
+946.203
+
+Commerce extérieur
+
 QE.A.129.10. Name: AL-QAIDA IN THE ARABIAN PENINSULA (AQAP)
 A.k.a.: a) Al-Qaida of Jihad Organization in the Arabian Peninsula b) Tanzim
 Qa’idat al-Jihad fi Jazirat al-Arab c) Al-Qaida Organization in the Arabian Peninsula
@@ -5170,14 +5198,6 @@ Ledahyanoy (QI.L.30.01). Associated with Jaish-i-Mohammed (QE.J.19.01).
 Banned in Pakistan since Oct. 2001. Despite the closure of its offices in Pakistan in
 February 2007 it has continued its activities. Review pursuant to Security Council
 resolution 1822 (2008) was concluded on 6 May 2010.
-
-106
-
-Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
-au groupe «Al-Qaïda» ou aux Taliban
-
-946.203
-
 QE.A.98.03. Name: ANSAR AL-ISLAM
 A.k.a.: a) Devotees of Islam b) Jund al-Islam c) Soldiers of Islam d) Kurdistan
 Supporters of Islam e) Supporters of Islam in Kurdistan f) Followers of Islam in
@@ -5186,6 +5206,13 @@ Ansar al-Sunna k) Ansar al-Sunna F.k.a.: na Address: na Listed on: 24 Feb. 2003
 (amended on 31 Mar. 2004, 5 Mar. 2009, 18 Mar. 2009, 21 Oct. 2010, 13 Dec.
 2011) Other information: The founder is Najmuddin Faraj Ahmad (QI.A.226.06).
 Associated with Al-Qaida in Iraq (QE.J.115.04). Located and primarily active in
+106
+
+Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
+au groupe «Al-Qaïda» ou aux Taliban
+
+946.203
+
 northern Iraq but maintains a presence in western and central Iraq. Review pursuant
 to Security Council resolution 1822 (2008) was concluded on 21 Jun. 2010.
 QE.A.6.01. Name: ARMED ISLAMIC GROUP
@@ -5221,17 +5248,18 @@ QE.B.95.02. Name: BOSANSKA IDEALNA FUTURA
 A.k.a.: a) BIF-Bosnia b) Bosnian Ideal Future F.k.a.: na Address: na Listed on:
 21 Nov. 2002 (amended on 24 Mar. 2009, 28 Apr. 2011) Other information:
 Bosanska Idealna Futura was officially registered in Bosnia and Herzegovina as an
+association and humanitarian organization under registry number 59. It was the legal
+successor of the Bosnia and Herzegovina offices of Benevolence International
+Foundation (QE.B.93.02.), doing business as BECF Charitable Educational Center,
+Benevolence Educational Center. Bosanska Idealna Futura was no longer in existence as at Dec. 2008. Review pursuant to Security Council resolution 1822 (2008)
+was concluded on 22 Jun. 2010.
+
 107
 
 946.203
 
 Commerce extérieur
 
-association and humanitarian organization under registry number 59. It was the legal
-successor of the Bosnia and Herzegovina offices of Benevolence International
-Foundation (QE.B.93.02.), doing business as BECF Charitable Educational Center,
-Benevolence Educational Center. Bosanska Idealna Futura was no longer in existence as at Dec. 2008. Review pursuant to Security Council resolution 1822 (2008)
-was concluded on 22 Jun. 2010.
 QE.D.102.03. Name: DJAMAT HOUMAT DAAWA SALAFIA (DHDS)
 A.k.a.: Djamaat Houmah Al-Dawah Al-Salafiat F.k.a.: Katibat el Ahouel Address:
 Algeria Listed on: 11 Nov. 2003 (amended on 26 Nov. 2004, 7 Apr. 2008, 25 Jan.
@@ -5269,6 +5297,10 @@ A.k.a.: a) HUJI b) Movement of Islamic Holy War c) Harkat-ul-Jihad-al Islami
 d) Harkat-al-Jihad-ul Islami e) Harkat-ul-Jehad-al-Islami f) Harakat ul Jihad-eIslami F.k.a.: a) Harakat-ul-Ansar b) HUA Address: na Listed on: 6 Aug. 2010
 (amended on 13 Dec. 2011) Other information: Was established in Afghanistan in
 1980. In 1993, Harakat-ul Jihad Islami merged with Harakat ul-Mujahidin
+(QE.H.8.01) to form Harakat ul-Ansar. In 1997, Harakat-ul Jihad Islami split from
+Harakat ul-Ansar and resumed using its former name. Operations are in India, Pakistan and Afghanistan. Banned in Pakistan.
+QE.H.8.01. Name: HARAKAT UL-MUJAHIDIN / HUM
+A.k.a.: a) Al-Faran b) Al-Hadid c) Al-Hadith d) Harakat Ul-Ansar e) HUA f) Harakat Ul- Mujahideen F.k.a.: na Address: Pakistan Listed on: 6 Oct. 2001 (amended
 108
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
@@ -5276,10 +5308,6 @@ au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-(QE.H.8.01) to form Harakat ul-Ansar. In 1997, Harakat-ul Jihad Islami split from
-Harakat ul-Ansar and resumed using its former name. Operations are in India, Pakistan and Afghanistan. Banned in Pakistan.
-QE.H.8.01. Name: HARAKAT UL-MUJAHIDIN / HUM
-A.k.a.: a) Al-Faran b) Al-Hadid c) Al-Hadith d) Harakat Ul-Ansar e) HUA f) Harakat Ul- Mujahideen F.k.a.: na Address: Pakistan Listed on: 6 Oct. 2001 (amended
 on 13 Dec. 2011) Other information: Associated with Jaish-i-Mohammed
 (QE.J.19.01), Lashkar i Jhangvi (LJ) (QE.L.96.03) and Lashkar-e-Tayyiba
 (QE.L.118.05). Active in Pakistan and Afghanistan. Banned in Pakistan. Review
@@ -5314,18 +5342,18 @@ Philippines e) Basilan, Philippines f) Cotabato City, Philippines Listed on: 4 A
 2006 (amended on 13 Dec. 2011) Other information: Associated with the Abu
 Sayyaf Group (QE.A.1.01) and Jemaah Islamiyah (QE.J.92.02). All offices closed in
 2006 but as of early 2009, the IIRO office in Manila, the Philippines had reopened.
-109
-
-946.203
-
-Commerce extérieur
-
 Review pursuant to Security Council resolution 1822 (2008) was concluded on
 28 Jun. 2010.
 QE.I.9.01. Name: ISLAMIC ARMY OF ADEN
 A.k.a.: na F.k.a.: na Address: na Listed on: 6 Oct. 2001 Other information:
 Review pursuant to Security Council resolution 1822 (2008) was concluded on
 9 Jul. 2010.
+109
+
+946.203
+
+Commerce extérieur
+
 QE.I.99.03. Name: ISLAMIC INTERNATIONAL BRIGADE (IIB)
 A.k.a.: a) The Islamic Peacekeeping Brigade b) The Islamic Peacekeeping Army
 c) The International Brigade d) Islamic Peacekeeping Battalion e) International
@@ -5358,18 +5386,18 @@ QE.J.20.01. Name: JAM’YAH TA’AWUN AL-ISLAMIA
 A.k.a.: a) Society of Islamic Cooperation b) Jam’iyat Al Ta’awun Al Islamiyya
 c) Jit F.k.a.: na Address: Kandahar City, Afghanistan Listed on: 17 Oct. 2001
 (amended on 13 Dec. 2011) Other information: Founded by Usama Mohammad
-110
+Awad bin Laden (QI.B.8.01) in 2001. Review pursuant to Security Council resolution 1822 (2008) was concluded on 21 Jun. 2010.
+QE.J.92.02. Name: JEMAAH ISLAMIYAH
+A.k.a.: a) Jema’ah Islamiyah b) Jemaah Islamiya c) Jemaah Islamiah d) Jamaah
+Islamiyah e) Jama’ah Islamiyah F.k.a.: na Address: na Listed on: 25 Oct. 2002
+(amended on 13 Dec. 2011) Other information: Operates in Southeast Asia, includ110
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-Awad bin Laden (QI.B.8.01) in 2001. Review pursuant to Security Council resolution 1822 (2008) was concluded on 21 Jun. 2010.
-QE.J.92.02. Name: JEMAAH ISLAMIYAH
-A.k.a.: a) Jema’ah Islamiyah b) Jemaah Islamiya c) Jemaah Islamiah d) Jamaah
-Islamiyah e) Jama’ah Islamiyah F.k.a.: na Address: na Listed on: 25 Oct. 2002
-(amended on 13 Dec. 2011) Other information: Operates in Southeast Asia, including Indonesia, Malaysia and the Philippines. Associated with the Abu Sayyaf Group
+ing Indonesia, Malaysia and the Philippines. Associated with the Abu Sayyaf Group
 (QE.A.1.01). Review pursuant to Security Council resolution 1822 (2008) was
 concluded on 25 May 2010.
 QE.L.97.03. Name: LAJNAT AL DAAWA AL ISLAMIYA
@@ -5404,18 +5432,18 @@ was concluded on 21 Jun. 2010.
 QE.M.89.02. Name: MOROCCAN ISLAMIC COMBATANT GROUP
 A.k.a.: a) Groupe Islamique Combattant Marocain b) GICM F.k.a.: na Address:
 Morocco Listed on: 10 Oct. 2002 (amended on 5 Mar. 2009) Other information:
-111
-
-946.203
-
-Commerce extérieur
-
 Associated with the Organization of Al-Qaida in the Islamic Maghreb (QE.T.14.01).
 Review pursuant to Security Council resolution 1822 (2008) was concluded on
 20 May 2010.
 QE.M.120.05. Name: MOVEMENT FOR REFORM IN ARABIA
 A.k.a.: a) Movement for Islamic Reform in Arabia b) MIRA c) Al Islah (Reform) d)
 MRA e) Al-Harakat al-Islamiyah lil-Islah f) Islamic Movement for Reform
+111
+
+946.203
+
+Commerce extérieur
+
 g) Movement for (Islamic) Reform in Arabia Ltd h) Movement for Reform in Arabia Ltd F.k.a.: na Address: BM Box: MIRA, London WC1N 3XX, United Kingdom, Alternate Address: Safiee Suite, EBC House, Townsend Lane, London, NW9
 8LL, United Kingdom Listed on: 15 Jul. 2005 Other information: Email address:
 info@islah.org, Tel: 020 8452 0303, Fax: 020 8452 0808, UK Company number
@@ -5449,19 +5477,19 @@ Afghanistan offices of this entity are designated. Associated with Abu Bakr al-J
 (QI.A.58.02) and Afghan Support Committee (ASC) (QE.A.69.02). Review pursuant to Security Council resolution 1822 (2008) was concluded on 8 Jun. 2010.
 QE.R.100.03. Name: RIYADUS-SALIKHIN RECONNAISSANCE AND
 SABOTAGE BATTALION OF CHECHEN MARTYRS (RSRSBCM)
-A.k.a.: a) Riyadus-Salikhin Reconnaissance and Sabotage Battalion b) Riyadh-as112
+A.k.a.: a) Riyadus-Salikhin Reconnaissance and Sabotage Battalion b) Riyadh-asSaliheen c) The Sabotage and Military Surveillance Group of the Riyadh al-Salihin
+Martyrs d) Firqat al-Takhrib wa al-Istitla al-Askariyah li Shuhada Riyadh al-Salihin
+e) Riyadus-Salikhin Reconnaissance and Sabotage battalion of Shahids (martyrs)
+F.k.a.: na Address: na Listed on: 4 Mar. 2003 (amended on 25 Jul. 2006, 13 Dec.
+2011) Other information: Associated with the Islamic International Brigade (IIB)
+(QE.I.99.03), the Special Purpose Islamic Regiment (SPIR) (QE.S.101.03) and
+112
 
 Mesures à l'encontre de personnes et entités liées à Oussama ben Laden,
 au groupe «Al-Qaïda» ou aux Taliban
 
 946.203
 
-Saliheen c) The Sabotage and Military Surveillance Group of the Riyadh al-Salihin
-Martyrs d) Firqat al-Takhrib wa al-Istitla al-Askariyah li Shuhada Riyadh al-Salihin
-e) Riyadus-Salikhin Reconnaissance and Sabotage battalion of Shahids (martyrs)
-F.k.a.: na Address: na Listed on: 4 Mar. 2003 (amended on 25 Jul. 2006, 13 Dec.
-2011) Other information: Associated with the Islamic International Brigade (IIB)
-(QE.I.99.03), the Special Purpose Islamic Regiment (SPIR) (QE.S.101.03) and
 Emarat Kavkaz (QE.E.131.11). Review pursuant to Security Council resolution
 1822 (2008) was concluded on 17 May 2010.
 QE.S.124.06. Name: SANABEL RELIEF AGENCY LIMITED
@@ -5493,17 +5521,17 @@ Hadzici, Sarajevo, Bosnia and Herzegovina. The organization was officially regis
 by decision of the Ministry of Justice of the Bosnia and Herzegovina Federation
 (decision on cessation of operation number 03-05-2-70/03). Review pursuant to
 Security Council resolution 1822 (2008) was concluded on 21 Jun. 2010.
+QE.T.132.11. Name: TEHRIK-E TALIBAN PAKISTAN (TTP)
+A.k.a.: a) Tehrik-I-Taliban Pakistan b) Tehrik-e-Taliban c) Pakistani Taliban
+d) Tehreek-e-Taliban F.k.a.: na Address: na Listed on: 29 Jul. 2011 Other information: Tehrik-e Taliban is based in the tribal areas along the Afghanistan/Pakistan
+border. Formed in 2007, its leader is Hakimullah Mehsud (QI.M.286.10.). Wali Ur
+Rehman (QI.U.287.10.) is the Emir of TTP for South Waziristan.
 113
 
 946.203
 
 Commerce extérieur
 
-QE.T.132.11. Name: TEHRIK-E TALIBAN PAKISTAN (TTP)
-A.k.a.: a) Tehrik-I-Taliban Pakistan b) Tehrik-e-Taliban c) Pakistani Taliban
-d) Tehreek-e-Taliban F.k.a.: na Address: na Listed on: 29 Jul. 2011 Other information: Tehrik-e Taliban is based in the tribal areas along the Afghanistan/Pakistan
-border. Formed in 2007, its leader is Hakimullah Mehsud (QI.M.286.10.). Wali Ur
-Rehman (QI.U.287.10.) is the Emir of TTP for South Waziristan.
 QE.T.14.01. Name: THE ORGANIZATION OF AL-QAIDA IN THE ISLAMIC
 MAGHREB
 A.k.a.: a) AQIM b) Al Qaïda au Maghreb islamique (AQMI) F.k.a.: a) Le Groupe
@@ -5542,7 +5570,7 @@ Annexe 329
 29
 
 Introduite par le ch. II al. 2 de l’O du 11 avril 2001 (RO 2001 1353). Abrogée par le
-ch. III al. 1 de l’O du 1er mai 2002 (RO 2002 1646).
+ch. III al. 1 de l’O du 1er mai 2002, avec effet au 2 mai 2002 (RO 2002 1646).
 
 115
 
