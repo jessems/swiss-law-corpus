@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "171.211"
 title: "Règlement du Parlement de la République et Canton du Jura"
 lang: "fr"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/45850/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/45853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8565"
 format: "pdf"
 ---
@@ -696,9 +696,17 @@ fait ses propositions au plénum du Parlement.
 3
 
 Elle représente le Parlement jurassien dans les organes
-interparlementaires chargés de veiller au respect des conventions
-intercantonales et de contrôler le fonctionnement des institutions
-intercantonales d'application, sous réserve de l'article 40, alinéa 3.
+interparlementaires chargés de l'examen des projets de concordats et dans
+ceux chargés de veiller au respect des conventions intercantonales et de
+contrôler le fonctionnement des institutions intercantonales d'application,
+sous réserve de l'article 40, alinéa 3.7)
+4
+
+Pour compléter les délégations jurassiennes dans les commissions
+interparlementaires de contrôle, le Bureau, sur requête de la commission
+des affaires extérieures et de la réunification, peut désigner des députés
+ou suppléants qui ne sont pas membres ni remplaçants de ladite
+commission.8)
 
 Commission de
 l’économie
@@ -713,6 +721,10 @@ Commission
 de la santé
 
 Art. 43 1 La commission de la santé se compose de sept membres.
+
+12
+
+171.211
 2
 
 Elle examine les affaires dont le Parlement doit connaître et qui ont trait à
@@ -721,10 +733,6 @@ comptes et le rapport d'activité de l'Hôpital du Jura, les crédits
 d’investissements pour les constructions hospitalières et la planification
 sanitaire et hospitalière. Elle fait ses propositions au plénum du
 Parlement.3)
-
-12
-
-171.211
 
 Commission de
 la formation
@@ -767,8 +775,12 @@ Art. 48 1 L’initiative parlementaire est déposée par écrit, signée et
 accompagnée d’un exposé des motifs, sur le bureau du président.
 2
 
-Elle est traitée au plus tard quatre mois après avoir été déposée, à moins
-que le Parlement n’en décide autrement.
+Elle est traitée au plus tard lors de la séance qui suit un délai de quatre
+mois après son dépôt, sous réserve de l'article 59a du présent règlement.7)
+
+13
+
+171.211
 
 Commission
 
@@ -780,10 +792,6 @@ cantonale.
 
 L’auteur d’une initiative parlementaire siège au sein de la commission
 avec voix consultative s’il n’en fait pas partie à un autre titre.
-
-13
-
-171.211
 
 Consultation du
 Gouvernement
@@ -830,6 +838,15 @@ plenum.
 Durant les vacances parlementaires, les délais de traitement des
 interventions parlementaires sont suspendus.
 
+7
+
+Le texte d'une motion, d'un postulat, d'une interpellation ou d'une motion
+interne ne peut plus être modifié après le dépôt de l'intervention.8)
+
+14
+
+171.211
+
 Motion et
 postulat
 
@@ -837,21 +854,19 @@ Art. 53 1 Motions et postulats sont déposés écrits et signés sur le bureau
 du président, qui les communique aux députés dans un délai de huit jours.
 2
 
-Ils sont traités au plus tard quatre mois après avoir été déposés, à moins
-que le Parlement n’en décide autrement.
+Ils sont traités au plus tard lors de la séance qui suit un délai de quatre
+mois après leur dépôt, sous réserve de l'article 59a du présent règlement.7)
+
 3
 
-Le Gouvernement doit faire connaître sa position sur les motions et les
-postulats portés à l’ordre du jour au moins dix jours avant la séance où ils y
-figurent.
+Sous réserve de l'article 59a, alinéa 4, le Gouvernement doit faire
+connaître sa position sur les motions et les postulats portés à l’ordre du
+jour au moins dix jours avant la séance où ils y figurent.7)
 4
 
 Les motions et les postulats liés à un objet en délibération sont portés
 simultanément à l’ordre du jour de la séance.
 
-14
-
-171.211
 5
 
 Sur proposition d’un député ou du Gouvernement, le Parlement peut
@@ -886,6 +901,10 @@ ouverte que sur décision du Parlement.
 Lorsqu’une motion ou un postulat est susceptible de fractionnement, les
 divers points peuvent donner lieu à des votes séparés, moyennant l’accord
 de l’auteur ou du député qui a développé cette intervention.
+
+15
+
+171.211
 10
 
 Réalisation
@@ -899,17 +918,13 @@ s’agit d’une motion et dans les douze mois s’il s’agit d’un postulat.
 
 L’auteur d’une motion ou d’un postulat siège au sein de la commission
 avec voix consultative s’il n’en fait pas partie à un autre titre.
+
 3
 
 Le Gouvernement dresse, dans un rapport bisannuel, l’état de réalisation
 des motions et des postulats acceptés par le Parlement. Les postulats sont
 réputés réalisés lorsque le rapport du Gouvernement est remis aux
 députés.
-
-15
-
-171.211
-
 Interpellation
 
 Art. 55 1 L’interpellation, écrite et signée, est déposée sur le bureau du
@@ -948,14 +963,16 @@ dans un délai de deux mois.
 
 L’auteur d’une question écrite déclare ensuite s’il est satisfait,
 partiellement satisfait ou non satisfait de la réponse.
-
-Question orale
-
 4
 
 La discussion est ouverte si douze députés le demandent à main levée.
 
+16
+
+171.211
 5
+
+Question orale
 
 La question écrite ne donne lieu à aucun vote.
 
@@ -974,9 +991,6 @@ La discussion n’est pas ouverte.
 L’auteur d’une question orale déclare ensuite s’il est satisfait,
 partiellement satisfait ou non satisfait de la réponse.
 
-16
-
-171.211
 4
 
 Résolution
@@ -1012,6 +1026,32 @@ au Bureau ou à une commission qui doit statuer dans les deux ans.
 Lorsque le Parlement veut exercer ses compétences en matière fédérale,
 prévues à l’article 84, lettres o et p, de la Constitution cantonale2), il adopte
 une motion interne.
+
+17
+
+171.211
+
+SECTION 7bis : Procédure d'urgence8)
+
+Urgence
+
+Art. 59a8) 1 Toute intervention sous forme d'initiative parlementaire, de
+motion, de postulat ou de motion interne peut être déclarée urgente si, lors
+de son dépôt, son auteur présente une demande écrite et motivée à ce
+sujet.
+2
+
+Le Bureau décide si l'intervention doit être traitée en urgence.
+
+3
+
+Si l'urgence est décidée, l'intervention est traitée lors de la séance du
+Parlement suivant son dépôt.
+4
+
+Le Bureau donne au Gouvernement un délai approprié pour prendre
+position sur les motions et postulats. Il peut notamment déroger au terme
+fixé à l'article 53, alinéa 3, du présent règlement.
 SECTION 8 : Votes
 Mise aux voix
 
@@ -1032,10 +1072,6 @@ S’il y a plus de deux propositions principales, elles sont mises aux voix
 ensemble et chaque député ne peut voter que pour l’une d’entre elles. Si
 aucune n’atteint la majorité absolue, celle qui a obtenu le moins de voix est
 éliminée. En cas d’égalité, le président décide de la proposition à éliminer.
-
-17
-
-171.211
 2
 
 On continue à voter sur les propositions restantes jusqu’à ce que l’une
@@ -1048,6 +1084,10 @@ Vote final
 Art. 62 Lorsqu’aucune proposition n’est faite et que la discussion n’est pas
 demandée lors de la deuxième lecture, le Parlement procède
 immédiatement au vote final.
+
+18
+
+171.211
 
 Mode de vote
 
@@ -1089,15 +1129,10 @@ procès-verbal.
 Le vote secret a lieu si quinze députés présents en font la demande.
 Dans ce cas, les écrans électroniques n'affichent que le résultat global du
 vote.
-
 9
 
 Lorsque le vote nominal et le scrutin secret sont demandés pour un
 même objet, le Parlement choisit le mode de vote au scrutin secret.
-
-18
-
-171.211
 10
 
 En ce qui concerne les recours en grâce, le vote a lieu au scrutin secret
@@ -1108,6 +1143,10 @@ matière n’est pas sanctionnée par un vote.
 
 Le vote a lieu au scrutin secret pour lever l’immunité d’un parlementaire.
 L’entrée en matière n’est pas sanctionnée par un vote.
+
+19
+
+171.211
 
 Vote du
 président
@@ -1146,6 +1185,7 @@ ni des bulletins nuls. Sont déclarés nuls les bulletins illisibles ou
 équivoques et les bulletins contenant une mention étrangère à la
 désignation des candidats. Les suffrages donnés à une personne non
 éligible ne sont pas pris en compte.
+
 5
 
 Si le nombre de candidats ayant obtenu la majorité absolue dépasse
@@ -1156,15 +1196,16 @@ voix sont éliminés.
 Le premier tour du scrutin est libre. Dès le deuxième tour, seules
 demeurent éligibles les personnes ayant obtenu au moins une voix lors du
 premier tour.
-
-19
-
-171.211
 7
 
 A l'issue du deuxième tour et de chaque tour suivant, les candidats qui
 n'ont pas obtenu un nombre de voix équivalent au moins au dixième des
 bulletins valables sont éliminés.
+
+20
+
+171.211
+
 8
 
 Si lors d'un tour, tous les candidats recueillent un nombre de voix
@@ -1173,7 +1214,6 @@ obtenu le moins de voix est éliminé. Si plusieurs candidats ont obtenu le
 même nombre de voix, un scrutin de ballotage détermine lequel d'entre
 eux doit être éliminé. Si, lors de ce scrutin de ballotage, les candidats
 obtiennent le même nombre de voix, le sort décide.
-
 9
 
 Lorsque le nombre de candidats présentés en vue de la constitution
@@ -1204,7 +1244,7 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : André Henzelin
 Le vice-chancelier : Jean-Claude Montavon
 
-20
+21
 
 171.211
 
@@ -1217,6 +1257,10 @@ Le vice-chancelier : Jean-Claude Montavon
 5)
 6)
 
+7)
+
+8)
+
 RSJU 171.21
 RSJU 101
 Nouvelle teneur selon le ch. l du règlement du 13 décembre 2006, en vigueur depuis le
@@ -1226,103 +1270,114 @@ Introduit par le ch. l du règlement du 13 décembre 2006, en vigueur depuis le 
 Nouvelle teneur selon le ch. l du règlement du 17 novembre 2010
 Abrogé par l'article 17 de la loi du 17 novembre 2010 concernant l'usage de la langue
 française, en vigueur depuis le 1er février 2011 (RSJU 170.61)
+Nouvelle teneur selon le ch. l du règlement du 28 mars 2012, en vigueur depuis le
+1er mai 2012
+Introduit(e) par le ch. l du règlement du 28 mars 2012, en vigueur depuis le 1er mai
+2012
 
-21
+22
 
 171.211
 
 TABLE DES MATIERES
 Article
 SECTION 1 : Séance constitutive
-Ouverture de la législature .............................................................................................1
-Validation des élections..................................................................................................2
-Appel ..............................................................................................................................3
-Promesse solennelle ......................................................................................................4
-Discours inaugural..........................................................................................................5
-Election du président, des vice-présidents et des scrutateurs........................................6
+Ouverture de la législature............................................................................................. 1
+Validation des élections ................................................................................................. 2
+Appel ............................................................................................................................. 3
+Promesse solennelle ..................................................................................................... 4
+Discours inaugural ......................................................................................................... 5
+Election du président, des vice-présidents et des scrutateurs ....................................... 6
 SECTION 2 : Séance plénière (plenum)
-Envoi de la convocation......................................................................................................7
-Séances .............................................................................................................................8
-Feuille de présence ............................................................................................................9
-Quorum ..............................................................................................................................9
-Hôtes du Parlement..........................................................................................................10
-Observateurs ....................................................................................................................11
-Public................................................................................................................................12
-Scrutateurs .......................................................................................................................13
-Procès-verbal ...................................................................................................................14
-Enregistrement et publication des débats.........................................................................15
+Envoi de la convocation ..................................................................................................... 7
+Séances ............................................................................................................................. 8
+Feuille de présence............................................................................................................ 9
+Quorum .............................................................................................................................. 9
+Hôtes du Parlement ......................................................................................................... 10
+Observateurs ................................................................................................................... 11
+Public ............................................................................................................................... 12
+Scrutateurs....................................................................................................................... 13
+Procès-verbal................................................................................................................... 14
+Enregistrement et publication des débats ........................................................................ 15
 SECTION 3 : Débats
-Introduction des objets à traiter ....................................................................................16
-Forme de la discussion ................................................................................................17
-Orateurs .......................................................................................................................18
-Ordre de la discussion..................................................................................................19
-Durée des exposés ......................................................................................................20
-Participation du président .............................................................................................21
-Propositions..................................................................................................................22
-Motion d’ordre ..............................................................................................................23
-Clôture de la discussion ...............................................................................................24
-Interruption de séance..................................................................................................26
-Réouverture de la discussion .......................................................................................26
-Programme de législature ............................................................................................27
-Programme de développement économique................................................................28
-Rapports annuels .........................................................................................................29
-Autres rapports.............................................................................................................30
-Consultations fédérales................................................................................................31
-
-22
-
-171.211
-Article
-SECTION 4 : Bureau
-Compétences............................................................................................................... 32
-SECTION 5 : Commissions
-Organisation ................................................................................................................ 33
-Répartition des sièges ................................................................................................. 34
-Droits des commissions............................................................................................... 35
-Délégation d’affaires .................................................................................................... 36
-Commissions permanentes ......................................................................................... 37
-Commission de gestion et des finances ...................................................................... 38
-Commission de l’environnement et de l’équipement.................................................... 39
-Commission de la justice ............................................................................................. 40
-Commission des affaires extérieures et de la réunification.......................................... 41
-Commission de l’économie .......................................................................................... 42
-Commission de la santé .............................................................................................. 43
-Commission de la formation ........................................................................................ 44
-Commissions spéciales ............................................................................................... 45
-(article 46 abrogé)
-Commission d’enquête ................................................................................................ 47
-SECTION 6 : Initiative parlementaire
-Forme .......................................................................................................................... 48
-Commission ................................................................................................................. 49
-Consultation du Gouvernement ................................................................................... 50
-Contre-projet gouvernemental ..................................................................................... 51
-SECTION 7 : Autres interventions parlementaires
-Forme .......................................................................................................................... 52
-Motion et postulat ........................................................................................................ 53
-Réalisation ................................................................................................................... 54
-Interpellation ................................................................................................................ 55
-Question écrite............................................................................................................. 56
-Question orale ............................................................................................................. 57
-Résolution.................................................................................................................... 58
-Motion interne .............................................................................................................. 59
-SECTION 8 : Votes
-Mise aux voix ............................................................................................................... 60
+Introduction des objets à traiter.................................................................................... 16
+Forme de la discussion................................................................................................ 17
+Orateurs....................................................................................................................... 18
+Ordre de la discussion ................................................................................................. 19
+Durée des exposés...................................................................................................... 20
+Participation du président ............................................................................................ 21
+Propositions ................................................................................................................. 22
+Motion d’ordre.............................................................................................................. 23
+Clôture de la discussion............................................................................................... 24
+Interruption de séance ................................................................................................. 26
+Réouverture de la discussion....................................................................................... 26
+Programme de législature............................................................................................ 27
+Programme de développement économique ............................................................... 28
+Rapports annuels......................................................................................................... 29
+Autres rapports ............................................................................................................ 30
+Consultations fédérales ............................................................................................... 31
 
 23
 
 171.211
 Article
-Ordre des votes............................................................................................................61
-Vote final ......................................................................................................................62
-Mode de vote................................................................................................................63
-Vote du président
-a) au Parlement............................................................................................................64
-b) au Bureau et dans les commissions.........................................................................65
-SECTION 9 : Elections
-Procédure.....................................................................................................................66
-SECTION 10 : Dispositions finales
-Revision .......................................................................................................................67
-Abrogation ....................................................................................................................68
-Entrée en vigueur .........................................................................................................69
+SECTION 4 : Bureau
+Compétences ...............................................................................................................32
+SECTION 5 : Commissions
+Organisation .................................................................................................................33
+Répartition des sièges..................................................................................................34
+Droits des commissions ...............................................................................................35
+Délégation d’affaires.....................................................................................................36
+Commissions permanentes ..........................................................................................37
+Commission de gestion et des finances .......................................................................38
+Commission de l’environnement et de l’équipement ....................................................39
+Commission de la justice..............................................................................................40
+Commission des affaires extérieures et de la réunification ..........................................41
+Commission de l’économie...........................................................................................42
+Commission de la santé ...............................................................................................43
+Commission de la formation .........................................................................................44
+Commissions spéciales................................................................................................45
+(article 46 abrogé)
+Commission d’enquête.................................................................................................47
+SECTION 6 : Initiative parlementaire
+Forme...........................................................................................................................48
+Commission..................................................................................................................49
+Consultation du Gouvernement....................................................................................50
+Contre-projet gouvernemental......................................................................................51
+SECTION 7 : Autres interventions parlementaires
+Forme...........................................................................................................................52
+Motion et postulat .........................................................................................................53
+Réalisation....................................................................................................................54
+Interpellation.................................................................................................................55
+Question écrite .............................................................................................................56
+Question orale ..............................................................................................................57
+Résolution ....................................................................................................................58
+Motion interne...............................................................................................................59
+
+SECTION 7bis : Procédure d'urgence
+Urgence......................................................................................................................59a
 
 24
+
+171.211
+Article
+SECTION 8 : Votes
+Mise aux voix ............................................................................................................... 60
+Ordre des votes ........................................................................................................... 61
+Vote final...................................................................................................................... 62
+Mode de vote ............................................................................................................... 63
+Vote du président
+a) au Parlement ........................................................................................................... 64
+b) au Bureau et dans les commissions ........................................................................ 65
+SECTION 9 : Elections
+Procédure .................................................................................................................... 66
+SECTION 10 : Dispositions finales
+Revision ....................................................................................................................... 67
+Abrogation ................................................................................................................... 68
+Entrée en vigueur ........................................................................................................ 69
+
+25
+
+171.211
+
+26
