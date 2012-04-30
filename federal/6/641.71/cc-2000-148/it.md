@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/148"
 title: "Legge federale dell' 8 ottobre 1999 sulla riduzione delle emissioni di CO<sub>2</sub> (Legge sul CO<sub>2</sub>)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20110101-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla riduzione delle emissioni di CO2
 641.71
 
 (Legge sul CO2)
-dell’8 ottobre 1999 (Stato 1° gennaio 2011)
+dell’8 ottobre 1999 (Stato 1° maggio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 74 e 89 della Costituzione federale1;
@@ -444,6 +444,162 @@ Legge sul CO2
 
 menti in energie rinnovabili effettuati in Svizzera.
 
+Sezione 2b:17 Riduzione delle emissioni di CO2 delle automobili
+Art. 11d
+
+Principio
+
+1 Le emissioni di CO2 delle automobili immatricolate per la prima volta (automobili)
+
+devono essere ridotte a una media di 130 g di CO2/km entro la fine del 2015.
+
+2 Il Consiglio federale presenta all’Assemblea federale un rapporto sul grado di
+
+raggiungimento dell’obiettivo di cui al capoverso 1 la prima volta nel 2016 e successivamente ogni tre anni.
+3 Esso sottopone per tempo all’Assemblea federale proposte per un’ulteriore ridu-
+
+zione delle emissioni di CO2 delle automobili da attuare dopo il 2019. Tiene conto
+delle norme dell’Unione europea.
+Art. 11e
+
+Obiettivo individuale
+
+1 Il Consiglio federale stabilisce un metodo di calcolo che consente di attribuire a
+
+ogni importatore e a ogni costruttore un obiettivo individuale relativo alle emissioni
+medie di CO2 delle automobili importate o fabbricate in Svizzera. Il calcolo si basa
+sulle automobili dell’importatore o del costruttore immatricolate per la prima volta
+durante l’anno corrispondente (parco auto).
+2 Per stabilire il metodo di calcolo, il Consiglio federale considera in particolare:
+
+a.
+
+le caratteristiche delle automobili importate o fabbricate in Svizzera, quali il
+peso a vuoto, il piano di appoggio o le innovazioni ecologiche;
+
+b.
+
+le norme dell’Unione europea.
+
+3 Gli importatori e i costruttori possono costituire un raggruppamento. In tal caso è
+
+calcolato l’obiettivo individuale per il parco auto del raggruppamento.
+4 Per gli importatori e i costruttori che importano o fabbricano meno di 50 auto-
+
+mobili all’anno, l’obiettivo individuale è stabilito per ogni singola automobile in
+base al metodo di calcolo di cui al capoverso 1.
+Art. 11f
+
+Calcolo dell’obiettivo individuale e delle emissioni medie di CO2
+
+1 Alla fine di ogni anno, l’Ufficio federale dell’energia calcola per ogni importatore,
+
+costruttore o raggruppamento:
+
+17
+
+a.
+
+l’obiettivo individuale di cui all’articolo 11e capoverso 1;
+
+b.
+
+le emissioni medie di CO2 del parco auto corrispondente.
+
+Introdotta dal n. I della LF del 18 mar. 2011, in vigore dal 1° mag. 2012 (RU 2012 351;
+FF 2010 855).
+
+7
+
+641.71
+
+Imposte
+
+2 Il Consiglio federale stabilisce le informazioni che devono fornire gli importatori o
+i costruttori di automobili senza approvazione del tipo per i calcoli di cui al capoverso 1. Se le informazioni non sono fornite entro il termine fissato, esso può stabilire che il calcolo di cui al capoverso 1 lettera b si basi su un livello di emissioni
+forfettario.
+3 Per gli anni 2012–2014, il calcolo delle emissioni medie di CO2 si basa sulle
+seguenti quote del parco auto con le emissioni di CO2 più basse:
+
+a.
+
+per il 2012: 65 per cento;
+
+b.
+
+per il 2013: 75 per cento;
+
+c.
+
+per il 2014: 80 per cento.
+
+4 Il Consiglio federale può stabilire in che misura le automobili con emissioni di
+
+CO2 molto basse siano da considerare in modo particolare nel calcolo di cui al
+capoverso 1 lettera b.
+Art. 11g
+
+Sanzione in caso di superamento dell’obiettivo individuale
+
+1 Se le emissioni medie di CO2 del parco auto di un importatore, di un costruttore o
+
+di un raggruppamento superano l’obiettivo individuale, l’importatore, il costruttore o
+il raggruppamento deve versare alla Confederazione i seguenti importi per ogni
+automobile immatricolata per la prima volta durante l’anno civile corrispondente:
+a.
+
+per gli anni 2012–2018:
+1. per il primo grammo di CO2/km in eccesso: 7.50 franchi,
+2. per il secondo grammo di CO2/km in eccesso: 22.50 franchi,
+3. per il terzo grammo di CO2/km in eccesso: 37.50 franchi,
+4. per il quarto e ogni ulteriore grammo di CO2/km in eccesso:
+142.50 franchi;
+
+b.
+
+a partire dal 1° gennaio 2019, per ogni grammo di CO2/km in eccesso:
+142.50 franchi.
+
+2 Per gli importatori e i costruttori che importano o fabbricano meno di 50 auto-
+
+mobili all’anno, gli importi di cui al capoverso 1 si applicano a ogni singola automobile. Per gli anni 2012–2014, gli importi sono moltiplicati per le percentuali di
+cui all’articolo 11f capoverso 3.
+3 I membri dei raggruppamenti rispondono in solido del pagamento della sanzione.
+4 Per il rimanente, si applicano per analogia gli articoli 10 e 11 della legge federale
+
+del 21 giugno 199618 sull’imposizione degli oli minerali.
+5 Nel caso in cui la sanzione fosse stabilita in base alle emissioni di CO2 della
+
+singola automobile, il Consiglio federale può prevedere l’obbligo di indicare nella
+documentazione di vendita delle automobili l’importo da pagare conformemente ai
+capoversi 1 e 2.
+
+18
+
+8
+
+RS 641.61
+
+641.71
+
+Legge sul CO2
+
+Art. 11h
+
+Procedura
+
+Il Consiglio federale disciplina la procedura di esecuzione della sanzione.
+Art. 11i
+
+Impiego dei proventi della sanzione
+
+1 I proventi della sanzione, compresi gli interessi e dopo deduzione delle spese di
+
+esecuzione, sono distribuiti equamente alla popolazione.
+2 Il Consiglio federale disciplina le modalità e la procedura di distribuzione. Può
+
+incaricare della distribuzione i Cantoni, enti di diritto pubblico o privati.
+
 Sezione 3: Disposizioni penali e finali
 Art. 12
 
@@ -483,34 +639,40 @@ omette di dichiarare o dichiari in modo errato dati e oggetti determinanti per
 la riscossione della tassa,
 
 è punito con la multa sino a 10 000 franchi in quanto per il fatto non sia comminata
-una pena più severa da un’altra disposizione.17
+una pena più severa da un’altra disposizione.19
 2 In casi gravi o di recidiva può essere pronunciata la multa sino a 30 000 franchi o
 
 sino al valore della tassa messa in pericolo, purché ne risulti un importo più elevato.
+
+19
+
+Nuovo testo della comminatoria giusta il n. I della LF del 18 giu. 2010, in vigore dal
+1° gen. 2011 (RU 2011 13; FF 2008 7579).
+
+9
+
+641.71
+Art. 13a20
+
+Imposte
+
+False dichiarazioni sulle automobili
+
+1 Chi fornisce intenzionalmente false dichiarazioni per i calcoli di cui all’articolo 11f
+
+è punito con una multa fino a 30 000 franchi.
+2 Se l’autore ha agito per negligenza, la pena è una multa.
+
 Art. 14
 
 Rapporto con la legge federale sul diritto penale amministrativo
 
 1 Le infrazioni sono perseguite e giudicate conformemente alla legge federale del 22
 
-marzo 197418 sul diritto penale amministrativo.
+marzo 197421 sul diritto penale amministrativo.
 2 L’Amministrazione federale delle dogane è l’autorità competente per il persegui-
 
 mento e il giudizio delle infrazioni.
-
-17
-18
-
-Nuovo testo della comminatoria giusta il n. I della LF del 18 giu. 2010, in vigore dal
-1° gen. 2011 (RU 2011 13; FF 2008 7579).
-RS 313.0
-
-7
-
-641.71
-
-Imposte
-
 3 Se il fatto costituisce contemporaneamente un’infrazione giusta il capoverso 1 e
 
 un’infrazione doganale o un’infrazione per il cui perseguimento è competente l’Amministrazione federale delle dogane in base a un altro atto normativo federale in
@@ -528,7 +690,7 @@ i Cantoni e le cerchie interessate.
 3 Nella misura in cui la difesa integrata lo esiga, il Consiglio federale disciplina
 
 mediante ordinanza le deroghe alle disposizioni della presente legge.
-Art. 15bis19
+Art. 15bis22
 
 Versamento del prodotto della tassa a destinazione vincolata
 
@@ -538,7 +700,7 @@ lettera a avviene sulla base di un accordo programmatico con i Cantoni, i quali
 garantiscono un’attuazione armonizzata.
 2 Il versamento degli aiuti finanziari globali di cui all’articolo 10 capoverso 1bis
 
-lettera b avviene giusta l’articolo 15 della legge del 26 giugno 199820 sull’energia.
+lettera b avviene giusta l’articolo 15 della legge del 26 giugno 199823 sull’energia.
 Art. 16
 
 Disposizione transitoria
@@ -546,6 +708,26 @@ Disposizione transitoria
 Sono sottoposti alla tassa tutti gli agenti energetici fossili per i quali il credito fiscale
 relativo agli oli minerali o l’obbligo di pagare il dazio sorge dopo l’entrata in vigore
 della tassa CO2.
+20
+21
+22
+
+23
+
+10
+
+Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° mag. 2012 (RU 2012 351;
+FF 2010 855).
+RS 313.0
+Introdotto dal n. I della LF del 12 giu. 2009 (Incentivi per l’adozione di misure
+di efficienza energetica negli edifici), in vigore dal 1° gen. 2010 (RU 2010 951;
+FF 2009 945 965).
+RS 730.0
+
+641.71
+
+Legge sul CO2
+
 Art. 17
 
 Referendum ed entrata in vigore
@@ -553,17 +735,16 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° maggio 200021
+Data dell’entrata in vigore: 1° maggio 200024
 
-19
+24
 
-20
-21
-
-8
-
-Introdotto dal n. I della LF del 12 giu. 2009 (Incentivi per l’adozione di misure
-di efficienza energetica negli edifici), in vigore dal 1° gen. 2010 (RU 2010 951;
-FF 2009 945 965).
-RS 730.0
 DCF del 5 apr. 2000.
+
+11
+
+641.71
+
+12
+
+Imposte

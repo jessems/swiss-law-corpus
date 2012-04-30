@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/148"
 title: "Bundesgesetz vom 8. Oktober 1999 über die Reduktion der CO<sub>2</sub>-Emissionen (CO<sub>2</sub>-Gesetz)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20110101-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Bundesgesetz
 641.71
 
 (CO2-Gesetz)
-vom 8. Oktober 1999 (Stand am 1. Januar 2011)
+vom 8. Oktober 1999 (Stand am 1. Mai 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 74 und 89 der Bundesverfassung1,
@@ -295,9 +295,11 @@ der Massnahmen.9
 
 4
 
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
+Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame
+Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
 BBl 2009 1205 1225).
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
+Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame
+Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
 BBl 2009 1205 1225).
 
 641.71
@@ -318,9 +320,10 @@ verteilt.12
 teilt. Der Bundesrat regelt Art und Verfahren der Verteilung. Er kann die Kantone,
 öffentlichrechtliche Körperschaften oder Private gegen angemessene Entschädigung
 mit der Verteilung beauftragen.
-4 Der Anteil der Wirtschaft wird an die Arbeitgeber und Arbeitgeberinnen entspre-
+4 Der
 
-chend dem abgerechneten massgebenden Lohn der Arbeitnehmer und Arbeitnehmerinnen (Art. 5 des BG vom 20. Dez. 1946 über die Alters- und Hinterlassenenversicherung13) über die AHV-Ausgleichskassen ausgerichtet. Diese werden angemessen entschädigt.
+Anteil der Wirtschaft wird an die Arbeitgeber und Arbeitgeberinnen entsprechend dem abgerechneten massgebenden Lohn der Arbeitnehmer und Arbeitnehmerinnen (Art. 5 des BG vom 20. Dez. 1946 über die Alters- und Hinterlassenenversicherung13) über die AHV-Ausgleichskassen ausgerichtet. Diese werden
+angemessen entschädigt.
 5 Wer nach Artikel 9 oder 11a von der Abgabe befreit ist, erhält keinen Anteil am
 Abgabeertrag nach Absatz 4.14
 
@@ -351,9 +354,11 @@ vom 21. Juni 199615.
 14
 15
 
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
+Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame
+Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
 BBl 2009 1205 1225).
-Fassung gemäss Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
+Fassung gemäss Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame
+Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
 BBl 2009 1205 1225).
 Eingefügt durch Art. 10 des BG vom 25. Sept. 2009 über befristete konjunkturelle
 Stabilisierungsmassnahmen in den Bereichen des Arbeitsmarkts, der Informationsund Kommunikationstechnologien sowie der Kaufkraft, in Kraft vom 1. Jan. 2010
@@ -409,12 +414,9 @@ Art. 11c
 
 Kompensationsvertrag
 
-1 Die
+1 Die Einzelheiten der Kompensationsverpflichtung werden in einem Vertrag zwi-
 
-Einzelheiten der Kompensationsverpflichtung werden in einem Vertrag
-zwischen dem Kraftwerkbetreiber und dem Bund geregelt. Der Vertrag kann im
-Bewilligungsverfahren für Kraftwerke nicht überprüft werden.
-
+schen dem Kraftwerkbetreiber und dem Bund geregelt. Der Vertrag kann im Bewilligungsverfahren für Kraftwerke nicht überprüft werden.
 2 Hält ein Kraftwerkbetreiber die Verpflichtung nicht ein, so schuldet er eine im
 
 Vertrag festgesetzte Konventionalstrafe. Deren Höhe richtet sich nach den geschätzten Kosten der nicht erbrachten Kompensationsleistungen.
@@ -422,14 +424,6 @@ Vertrag festgesetzte Konventionalstrafe. Deren Höhe richtet sich nach den gesch
 
 sationsmassnahmen anrechnen.
 
-3. Abschnitt: Straf- und Schlussbestimmungen
-Art. 12
-
-Abgabenhinterziehung
-
-1 Wer vorsätzlich sich oder einem anderen einen unrechtmässigen Abgabevorteil
-
-verschafft, namentlich die CO2-Abgabe hinterzieht oder eine unrechtmässige
 16
 
 6
@@ -441,7 +435,174 @@ BBl 2008 8741).
 
 CO2-Gesetz
 
-Befreiung, Vergütung oder Rückerstattung von Abgaben erwirkt, wird mit Busse bis
+2b. Abschnitt:17
+Verminderung der CO2-Emissionen von Personenwagen
+Art. 11d
+
+Grundsatz
+
+1 Die CO2-Emissionen von Personenwagen, die erstmals in Verkehr gesetzt werden
+
+(Personenwagen), sind bis Ende 2015 auf durchschnittlich 130 g CO2/km zu vermindern.
+
+2 Der Bundesrat erstattet der Bundesversammlung erstmals im Jahr 2016 und an-
+
+schliessend alle drei Jahre Bericht, inwieweit der Zielwert nach Absatz 1 erreicht
+worden ist.
+3 Er unterbreitet der Bundesversammlung rechtzeitig Vorschläge zu einer weiterge-
+
+henden Verminderung der CO2-Emissionen von Personenwagen für die Zeit nach
+dem Jahr 2019. Dabei berücksichtigt er die Vorschriften der Europäischen Union.
+Art. 11e
+
+Individuelle Zielvorgabe
+
+1 Der Bundesrat legt eine Berechnungsmethode fest, nach der für jeden Importeur
+
+oder Hersteller von Personenwagen eine individuelle Zielvorgabe für die durchschnittlichen CO2-Emissionen der eingeführten oder in der Schweiz hergestellten
+Personenwagen berechnet wird. Die Berechnung bezieht sich auf die im jeweiligen
+Jahr erstmals in Verkehr gesetzten Personenwagen des Importeurs oder Herstellers
+(Personenwagenflotte).
+2 Bei der Festlegung der Berechnungsmethode berücksichtigt der Bundesrat insbe-
+
+sondere:
+a.
+
+die Eigenschaften der eingeführten oder in der Schweiz hergestellten Personenwagen wie Leergewicht, Standfläche oder Ökoinnovationen;
+
+b.
+
+die Vorschriften der Europäischen Union.
+
+3 Importeure und Hersteller können sich zu Emissionsgemeinschaften zusammen-
+
+schliessen. In diesem Fall wird die individuelle Zielvorgabe für die Personenwagenflotte der einzelnen Emissionsgemeinschaft berechnet.
+4 Im Falle von Importeuren und Herstellern, die jährlich weniger als 50 Personen-
+
+wagen einführen oder herstellen, wird die individuelle Zielvorgabe anhand der
+Berechnungsmethode nach Absatz 1 für jeden einzelnen Personenwagen festgelegt.
+Art. 11f
+
+Berechnung der individuellen Zielvorgabe und
+der durchschnittlichen CO2-Emissionen
+
+1 Das Bundesamt für Energie berechnet am Ende des jeweiligen Jahres für jeden
+
+Importeur oder Hersteller beziehungsweise für jede Emissionsgemeinschaft:
+
+17
+
+Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Mai 2012
+(AS 2012 351; BBl 2010 973).
+
+7
+
+641.71
+
+Steuern
+
+a.
+
+die individuelle Zielvorgabe nach Artikel 11e Absatz 1;
+
+b.
+
+die durchschnittlichen CO2-Emissionen der betreffenden Personenwagenflotte.
+
+2 Der Bundesrat legt fest, welche Angaben die Importeure oder Hersteller von Per-
+
+sonenwagen, für die keine Typengenehmigung vorliegt, für die Berechnungen nach
+Absatz 1 machen müssen. Er kann für die Berechnung nach Absatz 1 Buchstabe b
+einen pauschalen Emissionswert festlegen für den Fall, dass die Angaben nicht
+innerhalb einer bestimmten Frist eingereicht werden.
+3 Für die Berechnung der durchschnittlichen CO2-Emissionen werden für die Jahre
+
+2012–2014 folgende Anteile der Personenwagenflotte mit den tiefsten CO2-Emissionen berücksichtigt:
+a.
+
+für das Jahr 2012: 65 Prozent;
+
+b.
+
+für das Jahr 2013: 75 Prozent;
+
+c.
+
+für das Jahr 2014: 80 Prozent.
+
+4 Der
+
+Bundesrat kann festlegen, inwieweit Personenwagen mit sehr tiefen
+CO2-Emissionen bei der Berechnung nach Absatz 1 Buchstabe b besonders berücksichtigt werden.
+Art. 11g
+
+Sanktion bei Überschreiten der individuellen Zielvorgabe
+
+1 Überschreiten
+
+die durchschnittlichen CO2-Emissionen der Personenwagenflotte
+eines Importeurs oder Herstellers beziehungsweise einer Emissionsgemeinschaft die
+individuelle Zielvorgabe, so muss der Hersteller, der Importeur oder die Emissionsgemeinschaft dem Bund pro im jeweiligen Kalenderjahr erstmals in Verkehr gesetzten Personenwagen folgende Beträge entrichten:
+a.
+
+für die Jahre 2012–2018:
+1. für das erste Gramm CO2/km über der individuellen Zielvorgabe:
+7.50 Franken,
+2. für das zweite Gramm CO2/km über der individuellen Zielvorgabe:
+22.50 Franken,
+3. für das dritte Gramm CO2/km über der individuellen Zielvorgabe:
+37.50 Franken,
+4. für das vierte und jedes weitere Gramm CO2/km über der individuellen
+Zielvorgabe: 142.50 Franken;
+
+b.
+
+ab dem 1. Januar 2019: für jedes Gramm CO2/km über der individuellen
+Zielvorgabe: 142.50 Franken.
+
+2 Für Importeure und Hersteller, die jährlich weniger als 50 Personenwagen einfüh-
+
+ren oder herstellen, gelten die Beträge nach Absatz 1 für jeden einzelnen Personenwagen. Für die Jahre 2012–2014 werden die Beträge mit den Prozentsätzen nach
+Artikel 11f Absatz 3 multipliziert.
+
+8
+
+641.71
+
+CO2-Gesetz
+
+3 Die Mitglieder von Emissionsgemeinschaften haften solidarisch.
+4 Im Übrigen gelten die Artikel 10 und 11 des Mineralölsteuergesetzes vom 21. Juni
+
+199618 sinngemäss.
+5 Der Bundesrat kann vorsehen, dass in den Verkaufsunterlagen für Personenwagen
+
+der Betrag anzugeben ist, der nach Massgabe der Absätze 1 und 2 zu entrichten
+wäre, wenn die Sanktion aufgrund der CO2-Emissionen des einzelnen Personenwagens festgesetzt würde.
+Art. 11h
+
+Verfahren
+
+Der Bundesrat regelt das Verfahren für den Vollzug der Sanktion.
+Art. 11i
+
+Verwendung des Ertrags aus der Sanktion
+
+1 Der Ertrag aus der Sanktion wird einschliesslich der Zinsen nach Abzug der Voll-
+
+zugskosten gleichmässig an die Bevölkerung verteilt.
+2 Der Bundesrat regelt Art und Verfahren der Verteilung. Er kann die Kantone,
+
+öffentlich-rechtliche Körperschaften oder Private mit der Verteilung beauftragen.
+
+3. Abschnitt: Straf- und Schlussbestimmungen
+Art. 12
+
+Abgabenhinterziehung
+
+1 Wer vorsätzlich sich oder einem anderen einen unrechtmässigen Abgabevorteil
+
+verschafft, namentlich die CO2-Abgabe hinterzieht oder eine unrechtmässige Befreiung, Vergütung oder Rückerstattung von Abgaben erwirkt, wird mit Busse bis
 zum Dreifachen des unrechtmässigen Vorteils bestraft.
 2 Versuch und Gehilfenschaft sind strafbar.
 3 Wer durch fahrlässiges Verhalten für sich oder einen anderen einen unrechtmäs-
@@ -454,7 +615,21 @@ Abgabegefährdung
 
 1 Sofern die Tat nicht nach einer andern Bestimmung mit höherer Strafe bedroht ist,
 
-wird mit einer Busse bis zu 10 000 Franken bestraft, wer vorsätzlich oder fahrlässig:17
+wird mit einer Busse bis zu 10 000 Franken bestraft, wer vorsätzlich oder fahrlässig:19
+
+18
+19
+
+SR 641.61
+Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2011 13;
+BBl 2008 8741).
+
+9
+
+641.71
+
+Steuern
+
 a.
 
 sich gesetzeswidrig nicht als abgabepflichtige Person meldet;
@@ -469,16 +644,29 @@ c.
 in einem Antrag auf Befreiung, Vergütung oder Rückerstattung von Abgaben oder als auskunftspflichtige Person unwahre Angaben macht, erhebliche
 Tatsachen verschweigt, über solche Tatsachen unwahre Belege vorlegt; oder
 
-d. für die Abgabeerhebung massgebende Daten und Gegenstände nicht oder unrichtig deklariert.
+d.
+
+für die Abgabeerhebung massgebende Daten und Gegenstände nicht oder
+unrichtig deklariert.
+
 2 In schweren Fällen oder bei Rückfall kann eine Busse bis zu 30 000 Franken oder,
 
 sofern dies einen höheren Betrag ergibt, bis zum Einfachen der gefährdeten Abgabe
 ausgesprochen werden.
+Art. 13a20
+
+Falschangaben über Personenwagen
+
+1 Wer für die Berechnungen nach Artikel 11f vorsätzlich falsche Angaben macht,
+
+wird mit Busse bis zu 30 000 Franken bestraft.
+2 Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse.
+
 Art. 14
 
 Verhältnis zum Verwaltungsstrafrechtsgesetz
 
-1 Widerhandlungen werden nach dem Bundesgesetz vom 22. März 197418 über das
+1 Widerhandlungen werden nach dem Bundesgesetz vom 22. März 197421 über das
 
 Verwaltungsstrafrecht verfolgt und beurteilt.
 2 Verfolgende und urteilende Behörde ist die Eidgenössische Zollverwaltung.
@@ -495,34 +683,34 @@ Vollzug
 
 Erlass der Ausführungsvorschriften hört er die Kantone und die interessierten Kreise
 an.
-
-17
-18
-
-Fassung gemäss Ziff. I des BG vom 18. Juni 2010, in Kraft seit 1. Jan. 2011 (AS 2011 13;
-BBl 2008 8741).
-SR 313.0
-
-7
-
-641.71
-
-Steuern
-
 2 Er kann für bestimmte Aufgaben die Kantone und private Organisationen beizie-
 
 hen.
 3 Soweit die Gesamtverteidigung es erfordert, regelt der Bundesrat durch Verord-
 
 nung die Ausnahmen von Bestimmungen dieses Gesetzes.
-Art. 15bis19
+
+20
+21
+
+10
+
+Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Mai 2012
+(AS 2012 351; BBl 2010 973).
+SR 313.0
+
+641.71
+
+CO2-Gesetz
+
+Art. 15bis22
 
 Ausrichtung des zweckgebundenen Abgabeertrages
 
 1 Die Ausrichtung der globalen Finanzhilfen gemäss Artikel 10 Absatz 1bis Buch-
 
 stabe a erfolgt durch eine Programmvereinbarung mit den Kantonen, die eine harmonisierte Umsetzung gewährleisten.
-2 Die Ausrichtung der globalen Finanzhilfen gemäss Artikel 10 Absatz 1bis Buchstabe b erfolgt gemäss Artikel 15 des Energiegesetzes vom 26. Juni 199820.
+2 Die Ausrichtung der globalen Finanzhilfen gemäss Artikel 10 Absatz 1bis Buchstabe b erfolgt gemäss Artikel 15 des Energiegesetzes vom 26. Juni 199823.
 
 Art. 16
 
@@ -536,16 +724,23 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Mai 200021
+Datum des Inkrafttretens: 1. Mai 200024
 
-19
+22
 
-20
-21
+23
+24
 
-8
-
-Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
+Eingefügt durch Ziff. I des BG vom 12. Juni 2009 (Anreize für energetisch wirksame
+Massnahmen im Gebäudebereich), in Kraft seit 1. Jan. 2010 (AS 2010 951;
 BBl 2009 1205 1225).
 SR 730.0
 BRB vom 5. April 2000
+
+11
+
+641.71
+
+12
+
+Steuern
