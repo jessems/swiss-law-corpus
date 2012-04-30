@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.3"
 title: "Weisungen über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.211.3/versions/757/show_as_json"
+version: "2012-05-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.211.3/versions/849/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2650"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Weisungen<br>über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen
 
-vom 26.05.2010 (Stand 01.08.2010)
+vom 26.05.2010 (Stand 01.05.2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -54,9 +54,11 @@ beschliesst:
 <sup>2</sup> An Stelle des Mitarbeitendengesprächs wird in den folgenden Fällen eine Laufbahnqualifikation eingeleitet:
 
 - a) generell im ersten Jahr nach dem Anstellungsbeginn;
-- b) jeweils im zweiten Semester der 3., 5., 10. und 15. Laufbahnstufe;
+- b) \* jeweils im zweiten Semester der 5., 10., 15. und 20. Laufbahnstufe;
 - c) falls im Rahmen des Mitarbeitendengesprächs die Leistungen nicht als gut beurteilt werden;
 - d) jederzeit auf Anordnung der Schulleitung oder auf Antrag der oder des Lehrenden.
+
+<sup>3</sup> Unter Vorbehalt von Abs. 2 lit. c) und d) liegt zwischen zwei Laufbahnqualifikationsverfahren ein zeitlicher Abstand von mindestens drei Jahren. Der Zeitpunkt von Laufbahnqualifikationen nach Abs. 2 lit. b) wird gegebenenfalls entsprechend angepasst. \*
 
 ###### Art. 6 Besoldungsrelevanz; individuelle Lohnmassnahmen
 
@@ -123,30 +125,30 @@ beschliesst:
 
 ###### Art. 14 Laufbahnstufen und Besoldungshöhe
 
-<sup>1</sup> Der Arbeitgeber richtet den Lehrenden der Kategorie A[^11] bei vollem Pensum jährlich die folgende Besoldung aus[^12] :
+<sup>1</sup> Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorie A[^11] bei vollem Pensum jährlich die folgende Besoldung aus[^12]:
 
 | Laufbahnstufe | Besoldungshöhe |
 |---|---|
-| 1 | 92 850 |
-| 2 | 98 167 |
-| 3 | 103 485 |
-| 4 | 110 498 |
-| 5 | 113 761 |
-| 6 | 119 201 |
-| 7 | 121 497 |
-| 8 | 123 675 |
-| 9 | 124 763 |
-| 10 | 125 618 |
-| 11 | 134 697 |
-| 12 | 136 876 |
-| 13 | 139 057 |
-| 14 | 141 237 |
-| 15 | 143 418 |
-| 16 | 149 959 |
-| 17 | 152 437 |
-| 18 | 153 529 |
-| 19 | 154 322 |
-| 20 | 155 995 |
+| 1 | 93 221 |
+| 2 | 98 560 |
+| 3 | 103 899 |
+| 4 | 110 940 |
+| 5 | 114 216 |
+| 6 | 119 678 |
+| 7 | 121 983 |
+| 8 | 124 170 |
+| 9 | 125 262 |
+| 10 | 126 120 |
+| 11 | 135 236 |
+| 12 | 137 424 |
+| 13 | 139 613 |
+| 14 | 141 802 |
+| 15 | 143 992 |
+| 16 | 150 559 |
+| 17 | 153 047 |
+| 18 | 154 143 |
+| 19 | 154 939 |
+| 20 | 156 619 |
 
 <sup>2</sup> Für die Lehrenden der Kategorien B, C und D[^13] gelten die entsprechend tieferen Besoldungswerte.
 
@@ -182,12 +184,16 @@ Lf. Nr. / Abl. 1161
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 26.05.2010 | 01.08.2010 | Erlass | Erstfassung | 1161 |
+| 20.03.2012 | 01.05.2012 | Art. 5 Abs. 2, b) | geändert | 1218 / 2012, S. 364 |
+| 20.03.2012 | 01.05.2012 | Art. 5 Abs. 3 | eingefügt | 1218 / 2012, S. 364 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 26.05.2010 | 01.08.2010 | Erstfassung | 1161 |
+| Art. 5 Abs. 2, b) | 20.03.2012 | 01.05.2012 | geändert | 1218 / 2012, S. 364 |
+| Art. 5 Abs. 3 | 20.03.2012 | 01.05.2012 | eingefügt | 1218 / 2012, S. 364 |
 
 [^1]: BVO (bGS 142.211)
 [^2]: Art. 1 Abs. 2 Anstellungsverordnung Volksschule (bGS 412.21)
@@ -200,7 +206,7 @@ Lf. Nr. / Abl. 1161
 [^9]: VRPG (bGS 143.1)
 [^10]: Art. 69 Personalgesetz (PG; bGS 142.21)
 [^11]: Art. 18 Abs. 2 BVO
-[^12]: Per 1. Januar 2012 (RRB vom 6. Dezember 2011; Abl. 2011, S. 1421)
+[^12]: Stand per 1. Januar 2014 (RRB vom 10. Dezember 2013; Abl. 2013, S. 1392)
 [^13]: Art. 18 Abs. 2 BVO
 [^14]: Art. 35 Abs. 3 Personalgesetz (PG; bGS 142.21)
 [^15]: Art. 24 Abs. 2 BVO
