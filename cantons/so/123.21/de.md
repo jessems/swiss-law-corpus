@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "123.21"
 title: "Verordnung über die Geschäftsführung der Amtschreibereien"
 lang: "de"
-version: "2009-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/123.21/versions/3753/show_as_json"
+version: "2012-05-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/123.21/versions/3949/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15643"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Geschäftsführung der Amtschreibereien
 
 (Amtschreibereiverordnung)
 
-Vom 17.02.1958 (Stand 01.05.2009)
+Vom 17.02.1958 (Stand 01.05.2012)
 
 Das Obergericht des Kantons Solothurn
 
@@ -207,8 +207,8 @@ verordnet:
 
 <sup>2</sup> Die Personenbezeichnung der Parteien soll enthalten:
 
-- a)\* bei natürlichen Personen: den Namen, mindestens einen ausgeschriebenen Vornamen, das Geburtsdatum, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder nicht, den Heimatort oder die Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten Frauen den angestammten Namen oder den Namen, den sie vor der Heirat trugen;
-- b) bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die Firmennummer wenn eine solche vom Handelsregister geführt wird.
+- a)\* bei natürlichen Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschlecht, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder nicht, den Heimatort oder die Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten Frauen den angestammten Namen oder den Namen, den sie vor der Heirat trugen;
+- b)\* bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die UID.
 
 ###### § 26\* 2. Vorbereitung
 
@@ -1095,6 +1095,8 @@ GS 81, 13
 | 14.11.2006 | 01.01.2007 | § 1 Abs. 1<sup>bis</sup> | aufgehoben | - |
 | 14.11.2006 | 01.01.2007 | § 153 | totalrevidiert | - |
 | 24.02.2009 | 01.05.2009 | § 38<sup>ter</sup> | aufgehoben | - |
+| 23.01.2012 | 01.05.2012 | § 25 Abs. 2, a) | geändert | GS 2012, 3 |
+| 23.01.2012 | 01.05.2012 | § 25 Abs. 2, b) | geändert | GS 2012, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1124,6 +1126,8 @@ GS 81, 13
 | § 24 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
 | § 25 | 26.09.1995 | 01.01.1996 | totalrevidiert | - |
 | § 25 Abs. 2, a) | 23.10.2006 | 01.01.2007 | geändert | - |
+| § 25 Abs. 2, a) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
+| § 25 Abs. 2, b) | 23.01.2012 | 01.05.2012 | geändert | GS 2012, 3 |
 | § 26 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
 | § 27 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
 | § 29 | 27.08.1986 | 01.01.1987 | totalrevidiert | - |
