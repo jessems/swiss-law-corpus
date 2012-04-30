@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/389"
 title: "Ordonnance du 21 mai 2008 sur la géoinformation (OGéo)"
 short: "OGéo"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120101-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/389/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-389-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la géoinformation
 510.620
 
 (OGéo)
-du 21 mai 2008 (Etat le 1er janvier 2012)
+du 21 mai 2008 (Etat le 1er mai 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 3 al. 2, 5, 6, 9, al. 2, 12, al. 2, 13, al. 1 à 4, 14, al. 2, 15, al. 3, et
@@ -1232,6 +1232,18 @@ c.
 les organisations d’utilité publique exonérées d’impôt, pour toute utilisation
 à l’exception de la transmission à des tiers.
 
+1bis L’utilisation de données de la mensuration nationale cartographique est exemptée de tout émolument dans les cas suivants:
+
+a.
+
+les données subissent de profondes transformations et leur exportation est
+prouvée; ou
+
+b.
+
+les données subissent de profondes transformations à l’étranger et elles y
+sont commercialisées.20
+
 2 Un émolument peut être perçu dans les cas visés à l’al. 1 si les demandes d’accès et
 d’utilisation:
 
@@ -1254,7 +1266,7 @@ Organe de coordination
 
 1 Un organe de coordination au sens de l’art. 55 de la loi du 21 mars 1997 sur
 
-l’organisation du gouvernement et de l’administration20 est instauré pour coordonner
+l’organisation du gouvernement et de l’administration21 est instauré pour coordonner
 le domaine de la géoinformation au niveau fédéral.
 2 Il accomplit les tâches suivantes:
 
@@ -1283,6 +1295,19 @@ conseil des services cantonaux.
 
 rie fédérale, du domaine des écoles polytechniques fédérales et de l’Office fédéral de
 topographie. Chacune de ces autorités désigne elle-même ses représentants.
+20
+21
+
+16
+
+Introduit par le ch. I de l’O du 28 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1791).
+RS 172.010
+
+Ordonnance sur la géoinformation
+
+510.620
+
 5 Il est administrativement subordonné à l’Office fédéral de topographie et dispose
 
 de son propre centre opérationnel.
@@ -1292,18 +1317,7 @@ Identificateur
 
 Un identificateur numérique unique est affecté à toutes les géodonnées de base.
 L’identificateur est défini dans l’annexe 1.
-
-20
-
-16
-
-RS 172.010
-
-Ordonnance sur la géoinformation
-
 Art. 50
-
-510.620
 
 Participation des cantons, audition des organisations
 
@@ -1359,20 +1373,6 @@ Dispositions transitoires
 nance est accordé aux cantons pour la mise en œuvre des art. 3, 8 à 19 et 34 à 36. Si
 l’ordonnance renvoie à des normes techniques et à des prescriptions non encore
 disponibles lors de l’entrée en vigueur de la présente ordonnance, le délai de transition court à compter de la date à laquelle elles sont communiquées aux cantons.
-1bis Pour les géodonnées de base reproduisant des restrictions de droit public à la
-
-propriété foncière, les art. 25 à 30 de l’ordonnance du 2 septembre 2009 sur le
-cadastre des restrictions de droit public à la propriété foncière21 s’appliquent.22
-2 Les délais de transition ci-après sont fixés pour le passage des systèmes et cadres
-
-de référence planimétriques de CH1903/MN03 à CH1903+/MN95:
-
-21
-22
-
-RS 510.622.4
-Introduit par le ch. 2 de l’annexe à l’O du 2 sept. 2009 sur le cadastre des restrictions de
-droit public à la propriété foncière, en vigueur depuis le 1er oct. 2009 (RO 2009 4723).
 
 17
 
@@ -1380,6 +1380,13 @@ droit public à la propriété foncière, en vigueur depuis le 1er oct. 2009 (RO
 
 Organisation et administration
 
+1bis Pour les géodonnées de base reproduisant des restrictions de droit public à la
+
+propriété foncière, les art. 25 à 30 de l’ordonnance du 2 septembre 2009 sur le
+cadastre des restrictions de droit public à la propriété foncière22 s’appliquent.23
+2 Les délais de transition ci-après sont fixés pour le passage des systèmes et cadres
+
+de référence planimétriques de CH1903/MN03 à CH1903+/MN95:
 a.
 
 pour la conversion des données de référence, jusqu’au 31 décembre 2016;
@@ -1391,7 +1398,7 @@ pour la conversion des autres géodonnées de base, jusqu’au 31 décembre
 
 3 L’art. 4, al. 1, let. a cesse d’être en vigueur le 1er janvier 2021.
 
-Art. 53a23
+Art. 53a24
 
 Dispositions transitoires pour la modification du 18 novembre 2009
 
@@ -1407,10 +1414,15 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2008.
 
+22
 23
+24
 
 18
 
+RS 510.622.4
+Introduit par le ch. 2 de l’annexe à l’O du 2 sept. 2009 sur le cadastre des restrictions de
+droit public à la propriété foncière, en vigueur depuis le 1er oct. 2009 (RO 2009 4723).
 Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6189).
 
@@ -1418,7 +1430,7 @@ Introduit par le ch. I de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 
 
 Ordonnance sur la géoinformation
 
-Annexe 124
+Annexe 125
 (art. 1, al. 2)
 
 Service
@@ -1433,16 +1445,17 @@ Service de téléchargement
 
 Identificateur
 
-Convention pour la protection du patrimoine mondial
-culturel et naturel
-(UNESCO)
+Convention pour la protection du patrimoine mondial culturel et naturel
+(UNESCO sites naturels)
 Convention relative aux
 zones humides d’importance internationale,
 particulièrement comme
 habitats des oiseaux d’eau
 (Convention de Ramsar)
 Convention des Alpes
-Cartes et plans aéronautiques
+Cartes conformes au droit
+de la navigation aérienne
+(Cartes et plans aéronautiques)
 
 RS 0.451.41
 
@@ -1466,13 +1479,13 @@ X
 
 RS 0.700.1
 RS 0.748.0
-art. 37, annexes 4,
-11, 14 et 15
+art. 37
+RS 510.626.1
+art. 10
 RS 0.748.0
 art. 37,
-annexes 11 et 15
-RS 0.748.0
-art. 37, annexe 15
+annexes 4, 11, 14
+et 15
 RS 210 art. 949a,
 al. 3, 970, al. 2
 RS 211.432.1
@@ -1480,7 +1493,8 @@ art. 26, al. 1,
 let. a, 27
 
 ARE
-OFAC
+swisstopo
+[OFAC]
 
 A
 A
@@ -1496,12 +1510,6 @@ A
 
 5
 
-OFAC
-
-A
-
-6
-
 Cantons
 [OFJ]
 
@@ -1516,9 +1524,12 @@ B
 
 8
 
+OFS
+
+B
+
 Données aéronautiques
-Données électroniques sur
-les obstacles et le terrain
+
 Registre foncier: désignation de l’immeuble,
 descriptif de l’immeuble,
 propriétaire, forme de
@@ -1527,13 +1538,17 @@ d’acquisition
 Registre foncier: autres
 données selon eGRISDM
 
-24
-
-RS 210 art. 949a
+RS 210 art. 949a,
 al. 3, 970
 RS 211.432.1
 art. 26, al. 1, let. b
 et c, 98, 101 ss.
+Registre fédéral des
+RS 431.01 art. 10
+bâtiments et des logements RS 431.841
+art. 1 ss.
+
+25
 
 Cadastre RDPPF
 
@@ -1549,55 +1564,20 @@ d’accès
 
 Catalogue des géodonnées de base relevant du droit fédéral
 
-Mise à jour selon le ch. II de l’O du 6 mai 2009 (RO 2009 1835), le ch. 2 de l’annexe à
-l’O du 2 sept. 2009 sur le cadastre des restrictions de droit public à la propriété foncière
-(RO 2009 4723), le ch. I de l’O du 14 avril 2010 (RO 2010 1649), le ch. 4 de l’annexe à
-l’O du 14 avril 2010 concernant l’inventaire fédéral des voies de communication historiques de la Suisse (RO 2010 1593), le ch III de l’O du 30 juin 2010 (RO 2010 3223),
-l’art. 20 ch. 6 de l’O du 20 oct. 2010 sur la protection d’urgence (RO 2010 5191 5445) et
-le ch. 3 de l’annexe à l’O du 23 sept. 2011 sur le registre foncier, en vigueur depuis le
-1er janv. 2012 (RO 2011 4659).
+X
+
+9
+
+Nouvelle teneur selon le ch. II de l’O du 28 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1791).
 
 19
 
 510.620
 
-Service
-compétent
-(RS 510.62,
-art. 8, al. 1)
-[Service
-spécialisé de la
-Confédération]
-
-Service de téléchargement
+20
 
 Identificateur
-
-Registre fédéral des
-bâtiments et des logements
-
-RS 431.01 art. 10
-RS 431.841
-art. 1 ss.
-RS 431.01 art. 10
-RS 431.903
-art. 1 ss.
-RS 431.012.1
-annexe
-RS 431.012.1
-annexe
-RS 431.012.1
-annexe
-RS 431.012.1
-annexe
-
-OFS
-
-B
-
-X
-
-9
 
 OFS
 
@@ -1697,27 +1677,42 @@ X
 
 21
 
-Registre des entreprises et
-des établissements
-Recensements fédéraux
-des entreprises
-Statistique de la superficie
-de la Suisse
-Comptage de la circulation
-routière – réseau principal
-Comptage de la circulation
-routière – réseau régional
-et local
-Recensements fédéraux de
-la population
-Inventaire fédéral des
-voies de communication
-historiques
+OFEV
 
-RS 431.112
+A
+
+X
+
+22
+
+Cadastre RDPPF
+
+Service de téléchargement
+
+RS 431.01 art. 10
+RS 431.903
 art. 1 ss.
+Recensements fédéraux
+RS 431.012.1
+des entreprises
+annexe
+Statistique de la superficie RS 431.012.1
+de la Suisse
+annexe
+Comptage de la circulation RS 431.012.1
+routière – réseau principal annexe
+Comptage de la circulation RS 431.012.1
+routière – réseau régional
+annexe
+et local
+Recensements fédéraux de RS 431.112
+la population
+art. 1 ss.
+Inventaire fédéral des
 RS 451 art. 5
+voies de communication
 RS 451.1
+historiques
 art. 23, al. 1, let. c
 RS 451.13
 Inventaire des voies de
@@ -1740,18 +1735,35 @@ d’importance nationale
 art. 1 ss.
 Inventaire fédéral des
 RS 451 art. 18a
-hauts-marais et des marais RS 451.32 art. 1
-de transition d’importance ss.
+hauts-marais et des marais RS 451.32
+de transition d’importance art. 1 ss.
 nationale
-Inventaire fédéral des bas- RS 451 art. 18a
-marais d’importance
+Inventaire fédéral des
+RS 451 art. 18a
+bas-marais d’importance
 RS 451.33
 nationale
 art. 1 ss.
+Inventaire fédéral des sites RS 451 art. 18a
+de reproduction de
+RS 451.34
+batraciens d’importance
+art. 1 ss.
+nationale
 
-20
+Service
+compétent
+(RS 510.62,
+art. 8, al. 1)
+[Service
+spécialisé de la
+Confédération]
 
-Cadastre RDPPF
+Niveau d’autorisation
+d’accès
+
+Registre des entreprises et
+des établissements
 
 Base légale
 
@@ -1759,9 +1771,6 @@ Géodonnées
 de référence
 
 Désignation
-
-Niveau d’autorisation
-d’accès
 
 Organisation et administration
 
@@ -1779,31 +1788,36 @@ Service de téléchargement
 
 Identificateur
 
+Autres biotopes
+d’importance régionale et
+locale
 Inventaire fédéral des sites
-de reproduction de
+marécageux d’une beauté
+particulière et d’importance nationale
+Inventaire fédéral des sites
+construits à protéger en
+Suisse (ISOS)
+Inventaire cantonal des
+zones alluviales d’importance nationale, régionale
+et locale
+Inventaire cantonal des
+hauts-marais et des marais
+de transition d’importance
+nationale, régionale et
+locale
+Inventaire cantonal des
+bas-marais d’importance
+nationale, régionale et
+locale
+Inventaire cantonal des
+sites de reproduction de
 batraciens d’importance
-nationale
-
-RS 451 art. 18a
-RS 451.34
-art. 1 ss.
-
-OFEV
-
-A
-
-X
-
-22
-
-Biotopes d’importance
-régionale et locale
+nationale, régionale et
+locale
+Parc national suisse
+Plan sectoriel militaire
 
 RS 451 art. 18b
-RS 451.1 art. 18
-RS 451 art. 23b
-RS 451.35
-art. 1 ss.
 
 Cantons
 [OFEV]
@@ -1814,6 +1828,10 @@ X
 
 23
 
+RS 451 art. 23b
+RS 451.35
+art. 1 ss.
+
 OFEV
 
 A
@@ -1822,13 +1840,15 @@ X
 
 24
 
-RS 451.12 art. 1
-ss.
+RS 451.12
+art. 1 ss.
 
 OFC
 
 A
 
+RS 451
+art. 18a, 18b
 RS 451.31 art. 3
 
 Cantons
@@ -1840,6 +1860,8 @@ X
 
 26
 
+RS 451
+art. 18a, 18b
 RS 451.32 art. 3
 
 Cantons
@@ -1851,6 +1873,8 @@ X
 
 27
 
+RS 451
+art. 18a, 18b
 RS 451.33 art. 3
 
 Cantons
@@ -1862,6 +1886,8 @@ X
 
 28
 
+RS 451
+art. 18a, 18b
 RS 451.34 art. 5
 
 Cantons
@@ -1873,17 +1899,6 @@ X
 
 29
 
-RS 451.35 art. 3
-
-Cantons
-[OFEV]
-
-A
-
-X
-
-30
-
 RS 454 art. 1 ss.
 RS 510.51 art. 6
 RS 700.1
@@ -1891,12 +1906,19 @@ art. 14 ss.
 RS 510.62
 art. 22 ss.
 RS 510.626
-art. 1 ss. et 7
+art. 2 ss.
 RS 510.620
-art. 4 s.
+art. 4 ss.
+RS 510.62
+art. 22 ss.
+RS 510.626
+art. 2 ss.
+RS 510.620
+art. 4 ss.
 
 OFEV
 DDPS
+[ARE]
 
 A
 A
@@ -1907,45 +1929,14 @@ X
 31
 32
 
-A
-
-X
-
-33
-
-Inventaire fédéral des sites
-marécageux d’une beauté
-particulière et d’importance nationale
-Inventaire fédéral des sites
-construits à protéger en
-Suisse (ISOS)
-Inventaire cantonal des
-zones alluviales d’importance nationale et régionale
-Inventaire cantonal des
-hauts-marais et des marais
-de transition d’importance
-nationale et régionale
-Inventaire cantonal des
-bas-marais d’importance
-nationale et régionale
-Inventaire cantonal des
-sites de reproduction de
-batraciens d’importance
-nationale et régionale
-Inventaire cantonal des
-sites marécageux d’une
-beauté particulière et
-d’importance nationale
-Parc national suisse
-Plan sectoriel militaire
-
 Systèmes de référence
 géodésiques
 (mensuration nationale)
 
-swisstopo
-
-X
+Cadres de référence
+géodésiques (points fixes
+et réseaux permanents –
+mensuration nationale)
 
 Cadastre RDPPF
 
@@ -1963,6 +1954,26 @@ Ordonnance sur la géoinformation
 
 25
 
+swisstopo
+
+X
+
+A
+
+X
+
+33
+
+swisstopo
+
+X
+
+A
+
+X
+
+34
+
 21
 
 510.620
@@ -1979,16 +1990,9 @@ Service de téléchargement
 
 Identificateur
 
-Cadres de référence
-géodésiques (points fixes
-et réseaux permanents –
-mensuration nationale)
+Orthophotos
+(mensuration nationale)
 
-RS 510.62 art. 22
-ss. RS 510.626
-art. 1 ss. et 7
-RS 510.620
-art. 4 s.
 RS 510.62
 art. 22 ss.
 RS 510.626 art. 7
@@ -2003,13 +2007,16 @@ art. 22 ss.
 RS 510.626 art. 7
 RS 510.62
 art. 22 ss.
-RS 510.626 art. 7
+RS 510.626
+art. 7, 13 ss.
 RS 510.62
 art. 22 ss.
 RS 510.626 art. 7
 RS 510.62
 art. 22 ss.
 RS 510.626 art. 7
+RS 748.131.1
+art. 58b, al. 3
 RS 510.62
 art. 22 ss.
 RS 510.626 art. 8
@@ -2025,16 +2032,6 @@ RS 510.62
 art. 22 ss.
 RS 510.626
 art. 23
-
-swisstopo
-
-X
-
-A
-
-X
-
-34
 
 swisstopo
 
@@ -2112,8 +2109,6 @@ X
 
 42
 
-Orthophotos
-(mensuration nationale)
 Photos aériennes
 (Mensuration nationale)
 Images satellite
@@ -2123,18 +2118,19 @@ paysage
 (mensuration nationale)
 Limites territoriales
 (mensuration nationale)
+
 Noms géographiques
 (mensuration nationale)
 Données altimétriques
 (mensuration nationale)
+
 Cartes nationales du
 1:25 000 au 1:1 000 000
 Atlas de la Suisse
 
 Atlas hydrologique
 
-Atlas climatologique de
-la Suisse
+Cartes géologiques
 
 22
 
@@ -2154,7 +2150,9 @@ Organisation et administration
 
 36
 
-swisstopo
+Ecole
+polytechnique fédérale
+de Zurich
 
 A
 
@@ -2166,67 +2164,6 @@ A
 
 44
 
-MeteoSuisse
-
-A
-
-45
-
-510.620
-
-Service
-compétent
-(RS 510.62,
-art. 8, al. 1)
-[Service
-spécialisé de la
-Confédération]
-
-Service de téléchargement
-
-Identificateur
-
-Cartes géologiques
-
-RS 510.62
-art. 22 ss.
-RS 510.626
-art. 23
-RS 510.62
-art. 22 ss.
-RS 510.626
-art. 23
-RS 510.62 art. 22
-ss. et.27 s.
-RS 510.626
-art. 23
-RS 510.624
-art. 10
-RS 510.62
-art. 22 ss.
-RS 510.626.1
-art. 10
-RS 510.62
-art. 27 ss.
-RS 510.624
-art. 5, let. a
-RS 510.62
-art. 29 ss.
-RS 211.432.2
-art. 5
-RS 510.62
-art. 29 ss.
-RS 211.432.2
-art. 5
-RS 510.62
-art. 29 ss.
-RS 510.626
-art. 2
-RS 510.62
-art. 29 ss.
-RS 211.432.2
-art. 6
-
 swisstopo
 
 A
@@ -2234,6 +2171,10 @@ A
 X
 
 46
+
+510.620
+
+Ordonnance sur la géoinformation
 
 swisstopo
 
@@ -2255,13 +2196,6 @@ A
 
 50
 
-RS 510.62,
-art. 29 ss.
-RS 211.432.2
-art. 6
-
-Cartes géophysiques
-
 Cartes géotechniques
 
 Cartes historiques
@@ -2281,8 +2215,10 @@ Points fixes (PFP1, PFA1)
 Points fixes (PFP2, PFA2,
 PFP3, PFA3)
 (mensuration officielle)
-
 Couverture du sol
+(mensuration officielle)
+
+Objets divers
 (mensuration officielle)
 
 swisstopo
@@ -2290,6 +2226,66 @@ swisstopo
 X
 
 swisstopo
+
+Identificateur
+
+RS 510.62
+art. 22 ss.
+RS 510.626
+art. 23
+RS 510.62
+art. 22 ss. et.27 s.
+RS 510.626
+art. 23
+RS 510.624
+art. 10
+RS 510.62
+art. 22 ss.
+RS 510.626.1
+art. 10
+RS 510.62
+art. 27 ss.
+RS 510.624
+art. 5, let. a
+RS 510.62
+art. 29 ss.
+RS 211.432.2
+art. 5
+RS 510.62
+art. 29 ss.
+RS 211.432.2
+art. 5
+RS 510.62
+art. 22 ss.
+RS 510.626
+art. 2
+RS 510.62
+art. 29 ss.
+RS 211.432.2
+art. 6
+RS 510.62,
+art. 29 ss.
+RS 211.432.2
+art. 6
+RS 510.62
+art. 29 ss.
+RS 211.432.2
+art. 6
+
+Service de téléchargement
+
+Cartes géophysiques
+
+Niveau d’autorisation
+d’accès
+
+Service
+compétent
+(RS 510.62,
+art. 8, al. 1)
+[Service
+spécialisé de la
+Confédération]
 
 Cadastre RDPPF
 
@@ -2299,11 +2295,6 @@ Géodonnées
 de référence
 
 Désignation
-
-Niveau d’autorisation
-d’accès
-
-Ordonnance sur la géoinformation
 
 Cantons
 [D+M]
@@ -2359,6 +2350,17 @@ X
 
 55
 
+Cantons
+[D+M]
+
+X
+
+A
+
+X
+
+56
+
 23
 
 510.620
@@ -2375,7 +2377,7 @@ Service de téléchargement
 
 Identificateur
 
-Objets divers
+Altimétrie
 (mensuration officielle)
 
 RS 510.62
@@ -2410,23 +2412,8 @@ RS 510.62
 art. 29 ss.
 RS 211.432.2
 art. 6
-RS 510.62
-art. 29 ss.
-RS 211.432.2
-art. 6
 RS 746.1 art. 1
 RS 520.31 art. 3
-
-Cantons
-[D+M]
-
-X
-
-A
-
-X
-
-56
 
 Cantons
 [D+M]
@@ -2516,9 +2503,6 @@ X
 
 64
 
-Altimétrie
-(mensuration officielle)
-
 Nomenclature
 (mensuration officielle)
 
@@ -2542,7 +2526,7 @@ Conduites
 
 Inventaire suisse des biens
 culturels d’importance
-nationale et régionale
+nationale (et régionale)
 Inventaire de l’approvisionnement en eau potable
 en temps de crise
 
@@ -2579,74 +2563,6 @@ C
 
 510.620
 
-Ordonnance sur la géoinformation
-
-Agriculture (données de
-base)
-Plan sectoriel des dépôts
-en couches géologiques
-profondes
-
-RS 700.1 art. 14
-
-RS 700.1
-art. 14 ss.
-RS 732.11 art. 5
-Chemins pour piétons et de RS 704 art. 4 et
-randonnée pédestre
-16
-
-Niveau d’autorisation
-d’accès
-
-Service de téléchargement
-
-Identificateur
-
-Réseaux de voies cyclables RS 700 art. 3,
-al. 3, let. c et 6,
-al. 3
-RS 172.217.1
-art. 10, al. 3, let. a
-Surfaces d’assolement
-RS 700 art. 6
-selon le plan sectoriel SA
-al. 2, let. a
-RS 700.1
-art. 26 ss.
-RS 700.1 art. 28,
-al. 2
-Plans directeurs des
-RS 700 art. 6 ss.
-cantons
-RS 700.1
-art. 4 ss.
-Plan sectoriel des transRS 700 art. 13
-ports Partie ensemble des
-RS 700.1
-transports
-art. 14 ss.
-Plan sectoriel des transRS 700 art. 13
-ports Partie rail/TP
-RS 700.1
-art. 14 ss.
-RS 742.104
-RS 700 art. 13
-Plan sectoriel des transports Partie route
-Plans d’affectation
-RS 700
-(cantonaux/communaux)
-art. 14, 26
-Etat de l’équipement
-RS 700 art. 19
-RS 700.1
-art. 31 s.
-Périmètre de
-RS 700 art. 20
-remembrement
-Zones réservées
-RS 700 art. 27
-
 Service
 compétent
 (RS 510.62,
@@ -2654,6 +2570,32 @@ art. 8, al. 1)
 [Service
 spécialisé de la
 Confédération]
+
+Service de téléchargement
+
+Identificateur
+
+Réseaux de voies cyclables
+
+RS 700 art. 3,
+al. 3, let. c et 6,
+al. 3
+RS 172.217.1
+art. 10, al. 3, let. a
+RS 700 art. 6,
+al. 2, let. a
+RS 700.1
+art. 26 ss.
+RS 700.1 art. 28,
+al. 2
+RS 700 art. 6 ss.
+RS 700.1
+art. 4 ss.
+RS 700 art. 13
+RS 700.1
+art. 14 ss.
+RS 742.104
+RS 700 art. 13
 
 Cantons
 [OFROU]
@@ -2678,30 +2620,60 @@ Cantons
 
 A
 
-ARE
-
-A
-
-X
-
-70
-
 OFT
+[ARE]
 
 A
-
-X
-
-71
 
 OFROU
+[ARE]
+Cantons
+[ARE]
+Cantons
+[ARE]
 
 A
 
-Cantons
-[ARE]
-Cantons
-[ARE]
+Surfaces d’assolement
+selon le plan sectoriel SA
+
+Plans directeurs des
+cantons
+Plan sectoriel des transports Partie infrastructure
+rail
+Plan sectoriel des transports Partie route
+Plans d’affectation
+(cantonaux/communaux)
+Etat de l’équipement
+
+Zones réservées
+Agriculture (données de
+base)
+Plan sectoriel des dépôts
+en couches géologiques
+profondes
+Chemins pour piétons et
+de randonnée pédestre
+Protection et sécurité en
+cas de crues (données de
+base)
+
+RS 700
+art. 14, 26
+RS 700 art. 19
+RS 700.1
+art. 31 s.
+RS 700 art. 27
+RS 700.1 art. 14
+RS 700.1
+art. 14 ss.
+RS 732.11 art. 5
+RS 704 art. 4 et
+16
+RS 721.100
+art. 13
+RS 721.100.1
+art. 26
 
 Cadastre RDPPF
 
@@ -2712,9 +2684,18 @@ de référence
 
 Désignation
 
+Niveau d’autorisation
+d’accès
+
+Ordonnance sur la géoinformation
+
 X
 
 69
+
+X
+
+71
 
 72
 
@@ -2732,15 +2713,7 @@ X
 
 Cantons
 [ARE]
-Cantons
-[ARE]
 OFAG
-
-A
-
-X
-
-75
 
 A
 
@@ -2755,6 +2728,7 @@ X
 77
 
 OFEN
+[ARE]
 
 A
 
@@ -2764,6 +2738,7 @@ X
 
 Cantons
 [OFROU]
+OFEV
 
 A
 
@@ -2771,108 +2746,15 @@ X
 
 79
 
+A
+
+80
+
 25
 
 510.620
 
-Plans d’ouvrages, lignes
-électriques en câbles
-Plan d’ensemble des
-installations électriques
-Plan sectoriel des lignes de
-transport d’électricité
-
-Lieux des accidents de la
-circulation routière
-Zones réservées
-des installations
-ferroviaires
-
-26
-
-RS 721.821 art. 5
-RS 725.11 art. 9
-RS 725.11
-art. 14
-RS 725.11
-art. 22
-RS 725.11 art. 39
-RS 725.116.21
-art. 16 et annexe 2
-RS 732.1
-art. 1 ss.
-RS 734.0 art. 3
-RS 734.31 art. 62
-RS 734.0 art. 3
-et 16
-RS 734.25 art. 14
-RS 734.0
-art. 16, al. 5
-RS 700.1
-art. 14 ss.
-RS 741.57
-RS 742.101
-art. 18n
-
-Identificateur
-
-Zones OCFH
-Plan directeur des routes
-nationales
-Zones réservées des routes
-nationales
-Alignements des routes
-nationales
-Plan d’expropriation pour
-les routes nationales
-Réseau des routes
-principales
-Centrales nucléaires
-
-Service de téléchargement
-
-RS 721.100
-art. 13
-RS 721.100.1
-art. 26
-Protection et sécurité en
-RS 721.100
-cas de crues (autres
-art. 14
-relevés)
-RS 721.100.1
-art. 27
-Tableaux des aménageRS 721.80
-ments hydro-électriques
-art. 29a
-Tableaux des prélèvements RS 721.80
-d’eau
-art. 29a
-Registre des droits d’eau
-RS 721.80 art. 31
-
-Niveau d’autorisation
-d’accès
-
-Protection et sécurité en
-cas de crues (données de
-base)
-
-Service
-compétent
-(RS 510.62,
-art. 8, al. 1)
-[Service
-spécialisé de la
-Confédération]
-
-OFEV
-
-A
-
-X
-
-80
+Organisation et administration
 
 Cantons
 [OFEV]
@@ -2887,18 +2769,94 @@ X
 
 82
 
-Cantons
-[OFEN]
-Cantons
-[OFEN]
-OFEN
-OFROU
-
+A
 A
 
 X
+X
 
-83
+85
+86
+
+Tableaux des aménagements hydro-électriques
+Zones OCFH
+Routes nationales
+
+Zones réservées des routes
+nationales
+Alignements des routes
+nationales
+Réseau des routes
+principales
+Centrales nucléaires
+Plans d’ouvrages, lignes
+électriques en câbles
+Plan d’ensemble des
+installations électriques
+
+RS 734.0 art. 3
+et 16
+RS 734.25 art. 14
+Plan sectoriel des lignes de RS 734.0
+transport d’électricité
+art. 16, al. 5
+RS 700.1
+art. 14 ss.
+Lieux des accidents de la
+RS 741.57
+circulation routière
+Zones réservées
+RS 742.101
+des installations
+art. 18n
+ferroviaires
+
+26
+
+OFEN
+OFROU
+
+X
+
+Identificateur
+
+RS 721.100
+art. 14
+RS 721.100.1
+art. 27
+RS 721.80
+art. 29a
+RS 721.821 art. 5
+RS 725.11 art. 11
+RS 725.113.11
+annexe
+RS 725.11
+art. 14
+RS 725.11
+art. 22
+RS 725.116.21
+art. 16 et annexe 2
+RS 732.1
+art. 1 ss.
+RS 734.0 art. 3
+RS 734.31 art. 62
+
+Service de téléchargement
+
+Protection et sécurité en
+cas de crues (autres
+relevés)
+
+Niveau d’autorisation
+d’accès
+
+Service
+compétent
+(RS 510.62,
+art. 8, al. 1)
+[Service
+spécialisé de la
+Confédération]
 
 Cadastre RDPPF
 
@@ -2909,24 +2867,7 @@ de référence
 
 Désignation
 
-Organisation et administration
-
 81
-
-B
-
-X
-
-84
-
-A
-A
-
-X
-X
-
-85
-86
 
 OFROU
 
@@ -2949,13 +2890,8 @@ X
 88
 
 OFROU
-OFROU
 
 X
-
-B
-
-89
 
 A
 
@@ -2963,7 +2899,7 @@ A
 
 OFEN
 
-B
+A
 
 Exploitants
 de réseaux
@@ -2981,6 +2917,7 @@ B
 93
 
 OFEN
+[ARE]
 
 A
 
@@ -3016,56 +2953,62 @@ art. 18q
 
 OFT
 
-RS 742.121
-art. 525
+RS 510.625
+art. 28
+RS 742.12026
+art.4
+RS 745.1 art. 13
+al. 2
 RS 743.011
 art. 10
-RS 747.201
-art. 3 et 5
-RS 747.219.1
-art. 5
-RS 748,0 art. 37a,
-al. 5
-RS 748.131.1
-art. 3a
-RS 700.1
-art. 14 ss.
-RS 748
-art. 37n à 37p
-RS 748
-art. 37q à 37s
-RS 748.131.1
-art. 60 et 61
-RS 748.131.1
-art. 62
+RS 747.201 art. 3
 
-Réseau des voies d’eau
-navigables
-Plan sectoriel des voies
-navigables
+Installations à câbles à
+concession fédérale
+Restrictions pour la
+navigation intérieure
+Plan sectoriel des transports Partie infrastructure
+des voies navigables
 Plan sectoriel des transports Partie aéronautique
 (plan sectoriel de l’infrastructure aéronautique)
 
-Zones réservées des
-installations aéroportuaires
-Alignements des
-installations aéroportuaires
-Carte et liste des obstacles
-à la navigation aérienne
-Cadastres des surfaces de
-limitation d’obstacles à la
-navigation aérienne
-Cadastres des surfaces de
-la mensuration
-Plan de la zone de sécurité
-des aéroports
-Plans des réseaux des
-émetteurs de radio et de
-télévision
-Sites des installations
-(données de service)
+RS 747.219.1
+art. 5
 
-25
+RS 748.0
+art. 8, al. 3, 36c,
+al. 2, 37, al. 5,
+40a
+RS 748.131.1
+art. 3a, 25, 27d,
+54
+RS 700.1
+art. 14 ss.
+Zones réservées des
+RS 748.0
+installations aéroportuaires art. 37n à 37p
+RS 748.131.1
+art. 27h
+Alignements des
+RS 748.0
+installations aéroportuaires art. 37q à 37s
+Cadastres des surfaces de
+RS 748.131.1
+limitation d’obstacles
+art. 62
+Cadastres des surfaces de
+RS 748.131.1
+la mensuration
+art. 62a
+Plan de la zone de sécurité RS 748.0 art. 42
+RS 748.131.1
+art. 71 à 73
+Plans des réseaux des
+RS 784.10 art. 13,
+émetteurs de radio et de
+24 s.
+télévision
+26
 
 X
 
@@ -3093,7 +3036,8 @@ X
 
 Cantons
 [OFT]
-ARE
+OFT
+[ARE]
 
 A
 
@@ -3108,8 +3052,13 @@ X
 101
 
 OFAC
+[ARE]
 
 A
+
+X
+
+102
 
 Géodonnées
 de référence
@@ -3119,9 +3068,8 @@ Identificateur
 Alignements
 des installations
 ferroviaires
-Lignes de chemin de fer et
-gares
-Téléphériques
+Réseau ferré et arrêts des
+transports publics
 
 Service de téléchargement
 
@@ -3141,8 +3089,6 @@ Base légale
 Cadastre RDPPF
 
 Désignation
-
-102
 
 OFAC
 
@@ -3168,48 +3114,21 @@ OFAC
 
 A
 
-105
-
-OFAC
-
-B
-
 106
 
-RS 748.131.1
-art. 62a
-RS 748.131.1
-Art. 71 à 73
-
 OFAC
-
-B
-
-107
-
-RS 784.10 art. 13,
-24 s.
-
-OFCOM
 
 A
 
-109
-
-RS 784.10
-art. 13a
-RS 784.102.1
-art 13 et 17
-
-OFCOM
-
-B
-
-110
+107
 
 OFAC
 
+OFCOM
+
 X
+
+A
 
 A
 
@@ -3217,8 +3136,9 @@ X
 
 108
 
-[RO 1999 689. RO 2009 5981 art. 26 let. c]. Voir actuellement l’art. 4 de l’O du 4 nov.
-2009 sur les concessions et le financement de l’infrastructure ferroviaire (RS 742.120).
+109
+
+[RO 1999 689, 2009 5981, art. 26, let. c].
 
 27
 
@@ -3228,59 +3148,26 @@ Organisation et administration
 
 OFCOM
 
+B
+
+110
+
+OFCOM
+
 A
 
 111
 
-RS 814.01 art. 10
-RS 814.012
-art. 17
-RS 814.01 art. 10
-RS 814.012
-art. 16
-RS 814.01 art. 31
-RS 814.600
-art. 17 et 18
-RS 814.01 art. 31
-RS 814.600
-art. 23
-RS 814.01
-art. 32c
-RS 814.680
-art 5
-RS 814.01
-art. 32c
-RS 814.680
-art. 5
-RS 814.01
-art. 32c
-RS 814.680
-art. 5
-RS 814.01
-art. 32c
-RS 814.680
-art. 5
-RS 814.41
-Art. 45a
-RS 814.01 Art. 44
-RS 814.01 art. 44
-RS 814.318.142.1
-art. 39
-RS 814.01 art. 44
-RS 814.318.142.1
-art. 27
-RS 814.01 art. 44
-
 OFEV
 
-C
+B
 
 112
 
 Cantons
 [OFEV]
 
-C
+B
 
 113
 
@@ -3302,48 +3189,76 @@ X
 
 115
 
+Cadastre des antennes des
+réseaux publics de téléphonie mobile
+Données collectées par
+RS 814.01 art. 10
+l’office selon l’ordonnance RS 814.012
+sur les accidents majeurs
+art. 17
 Cadastre des risques
+RS 814.01 art. 10
 (relevés des cantons)
-Installations d’élimination
+RS 814.012
+art. 16
+Installations d’élimination RS 814.01 art. 31
 des déchets
+RS 814.600
+art. 17 et 18
 Inventaire des décharges
+RS 814.01 art. 31
 contrôlées
+RS 814.600
+art. 23
 Cadastre des sites pollués
-
+RS 814.01
+art. 32c
+RS 814.680
+art 5
 Cadastre des sites pollués
+RS 814.01
 – domaine militaire
+art. 32c
+RS 814.680
+art. 5
 Cadastre des sites pollués
-– domaine des aérodromes
+RS 814.01
+– domaine des aérodromes art. 32c
 civils
+RS 814.680
+art. 5
 Cadastre des sites pollués
+RS 814.01
 –domaine des transports
+art. 32c
 publics
+RS 814.680
+art. 5
 Cartes de bruit – vue
+RS 814.41
 d’ensemble nationale
-Réseau national d’observation des polluants
-atmosphériques (NABEL)
-Relevés cantonaux de la
-pollution atmosphérique
-(réseaux de mesure)
-Cartes nationales sur la
-pollution atmosphérique
+art. 45a
+RS 814.01 art. 44
+Réseau national d’obserRS 814.01 art. 44
+vation des polluants
+RS 814.318.142.1
+atmosphériques (NABEL) art. 39
 
 28
 
 Identificateur
 
 RS 784.10
+art. 13a
+RS 784.102.1
+art. 13 et 17
+RS 784.10
 art. 24 s.
 
 Service de téléchargement
 
-Cadastre des antennes des
-réseaux publics de
-téléphonie mobile et des
-stations de radio
-Cadastre des risques
-(données collectées par
-l’office)
+Sites des installations
+(données de service)
 
 Niveau d’autorisation
 d’accès
@@ -3413,15 +3328,38 @@ OFEV
 
 A
 
-120
-
 OFEV
 
 A
 
+120
+
 X
 
 121
+
+510.620
+
+Service
+compétent
+(RS 510.62,
+art. 8, al. 1)
+[Service
+spécialisé de la
+Confédération]
+
+Service de téléchargement
+
+Identificateur
+
+Relevés cantonaux de la
+pollution atmosphérique
+(réseaux de mesure)
+
+RS 814.01 art. 44
+RS 814.318.142.1
+art. 27
+RS 814.01 art. 44
 
 Cantons
 [OFEV]
@@ -3438,9 +3376,8 @@ A
 
 123
 
-510.620
-
-Ordonnance sur la géoinformation
+RS 814.01 art. 44
+RS 814.12 art. 3
 
 OFEV
 
@@ -3449,8 +3386,14 @@ A
 124
 
 RS 814.01 art. 44
-RS 814.12.
+RS 814.12
 art. 4.
+RS 814.01 art. 44
+RS 814.41
+art. 37 et 45
+RS 814.01 art. 46,
+al. 2
+RS 814.017 art. 8
 
 Cantons
 [OFEV]
@@ -3458,13 +3401,6 @@ Cantons
 A
 
 125
-
-RS 814.01 art. 44
-RS 814.41
-art. 37 et 45
-RS 814.01 art. 46,
-al. 2
-RS 814.017 art. 8
 
 OFT
 [OFEV]
@@ -3528,6 +3464,16 @@ X
 
 130
 
+Cartes nationales sur la
+pollution atmosphérique
+Résultats du réseau de
+référence pour
+l’observation des atteintes
+portées aux sols (NABO)
+Résultats de la surveillance par les cantons des
+atteintes portées aux sols
+Cadastres de bruit des
+installations ferroviaires
 Registre des rejets de
 polluants et des transferts
 de déchets et de polluants
@@ -3551,42 +3497,8 @@ Qualité de l’eau (relevés
 d’intérêt national)
 Qualité de l’eau (autres
 relevés)
-Conditions hydrologiques
-(relevés d’intérêt national)
 
 RS 814.20 art. 58
-RS 814.20 art. 57
-RS 721.100
-art. 13
-
-Identificateur
-
-RS 814.01 art. 44
-RS 814.12 art. 3
-
-Service de téléchargement
-
-Résultats du réseau de
-référence pour
-l’observation des atteintes
-portées aux sols (NABO)
-Résultats de la surveillance
-par les cantons des
-atteintes portées aux sols
-(FABO)
-Cadastres de bruit des
-installations ferroviaires
-
-Niveau d’autorisation
-d’accès
-
-Service
-compétent
-(RS 510.62,
-art. 8, al. 1)
-[Service
-spécialisé de la
-Confédération]
 
 Cadastre RDPPF
 
@@ -3596,6 +3508,11 @@ Géodonnées
 de référence
 
 Désignation
+
+Niveau d’autorisation
+d’accès
+
+Ordonnance sur la géoinformation
 
 Cantons
 [OFEV]
@@ -3629,24 +3546,45 @@ X
 
 Cantons
 [OFEV]
-OFEV
 
 B
-A
 
 134
-X
-
-135
 
 29
 
 510.620
 
+Service
+compétent
+(RS 510.62,
+art. 8, al. 1)
+[Service
+spécialisé de la
+Confédération]
+
+Service de téléchargement
+
+Identificateur
+
+Conditions hydrologiques
+(relevés d’intérêt national)
+
+RS 814.20 art. 57
+RS 721.100
+art. 13
 RS 814.20 art. 58
 RS 721.100
 art. 14
 RS 814.20 art. 57
+
+OFEV
+
+A
+
+X
+
+135
 
 Cantons
 [OFEV]
@@ -3664,6 +3602,44 @@ Cantons
 
 B
 
+Conditions hydrologiques
+(autres relevés)
+Approvisionnement en eau
+potable (relevés d’intérêt
+national)
+Approvisionnement en eau
+potable (autres relevés)
+Inventaire des nappes
+souterraines et des installations servant à l’approvisionnement en eau
+Inventaire des prélèvements d’eau existants
+
+RS 814.20 art. 58
+RS 814.20 art. 58
+
+Cadastre RDPPF
+
+Base légale
+
+Géodonnées
+de référence
+
+Désignation
+
+Niveau d’autorisation
+d’accès
+
+Organisation et administration
+
+A
+
+RS 721.80
+art. 29a
+RS 814.20 art. 82
+RS 814.201
+art. 36 et 40
+RS 814.201
+art. 30
+
 Cantons
 [OFEV]
 
@@ -3673,6 +3649,33 @@ Cantons
 [OFEV]
 
 A
+
+RS 814.41 art. 37
+et 45
+RS 814.01 art. 41
+Cadastres de bruit pour des RS 814.41 art. 37
+aérodromes militaires
+et 45
+RS 814.01 art. 44
+Cadastres de bruit pour
+RS 814.41 art. 37
+les routes principales et les et 45
+autres routes
+RS 814.01 art. 44
+RS 814.41
+Degré de sensibilité au
+bruit (dans les zones
+art. 43
+d’affectation)
+Registre des disséminaRS 814.911
+tions expérimentales
+art.56, al.1
+autorisées
+Cadastre de la production
+RS 910.1 art. 4
+agricole
+RS 912.1
+art. 1 et 5
 
 OFROU
 [OFEV]
@@ -3689,101 +3692,27 @@ Cantons
 
 A
 
-Approvisionnement en eau
-potable (relevés d’intérêt
-national)
-Approvisionnement en eau
-potable (autres relevés)
-Inventaire des nappes
-souterraines et des installations servant à l’approvisionnement en eau
-Inventaire des prélèvements d’eau existants
-
-RS 814.20 art. 58
-RS 814.20 art. 58
-
-RS 814.20 art. 82
-RS 814.201
-art. 36 et 40
 Résurgences, captages et
-RS 814.201
-installations d’alimentation art. 30
-artificielle
-Cadastres de bruit pour les RS 814.41 art. 37
+installations d’alimentation artificielle
+Cadastres de bruit pour les
 routes nationales
-et 45
-RS 814.01 art. 41
-Cadastres de bruit pour des RS 814.41 art. 37
-aérodromes militaires
-et 45
-RS 814.01 art. 44
-Cadastres de bruit pour les RS 814.41 art. 37
-routes principales et les
-et 45
-autres routes
-RS 814.01 art. 44
-Degré de sensibilité au
-RS 814.41
-bruit (dans les zones
-art. 43
-d’affectation)
-RS 814.710
-Fiche de site des stations
-art. 11
-de base des réseaux
-publics de téléphonie
-mobile (données de
-conception)
-RS 814.911
-Registre des disséminaart. 35, al.1
-tions expérimentales
-autorisées
-Registre des organismes
-RS 814.911,
-génétiquement modifiés
-art. 35, al. 2
-directement récoltés dont
-la mise dans le commerce
-a été autorisée
 
 30
 
 Cantons
 [OFEV]
 
-A
-
 X
 
 A
 
-Identificateur
+OFEV
 
-Conditions hydrologiques
-(autres relevés)
+A
 
-Niveau d’autorisation
-d’accès
+OFAG
 
-Service
-compétent
-(RS 510.62,
-art. 8, al. 1)
-[Service
-spécialisé de la
-Confédération]
-
-Cadastre RDPPF
-
-Base légale
-
-Géodonnées
-de référence
-
-Désignation
-
-Service de téléchargement
-
-Organisation et administration
+A
 
 136
 
@@ -3812,25 +3741,11 @@ X
 X
 
 145
-
-Cantons
-[OFEV]
-
-B
-
-146
-
-OFEV
-
-A
-
 147
 
-OFEV
+X
 
-B
-
-148
+149
 
 510.620
 
@@ -3846,12 +3761,12 @@ Service de téléchargement
 
 Identificateur
 
-Cadastre de la production
-agricole
+Registre des appellations
+d’origine (AOC) et des
+indications géographiques
+(IGP)
+Cadastre viticole
 
-RS 910.1 art. 4
-RS 912.1
-art. 1 et 5
 RS 910.1 art. 16
 RS 910.12 art. 13
 
@@ -3861,36 +3776,35 @@ A
 
 X
 
-149
-
-OFAG
-
-A
-
 150
 
 RS 910.1 art. 61
-et 63
-RS 916.140
-art. 11 et 13
+RS 916.140 art. 4
 RS 910.13 art. 36,
 38 et 39
-RS 910.13 art. 40,
+RS 910.1
+art. 70
+RS 910.13
+art. 7 al. 3 et 5,
+37, 40 al. 3,
 annexe 1.2
-RS 916.20 art. 28,
-annexe 2
-RS 916.401
-art. 65
-RS 921.0 art. 10
-RS 921.01 art. 12
-RS 921.0
-art. 13
-RS 921.0 art. 14
+RS 910.14
+art. 3, 4,
+annexe 1 et 2
+RS 910.17
+RS 910.91
+art. 6, 13, 14, 16,
+24
+RS 910.133
+art. 3, 5, 9, 14
+RS 916.20 art. 41
 
 Cantons
 [OFAG]
 
 A
+
+X
 
 151
 
@@ -3898,22 +3812,30 @@ Cantons
 [OFAG]
 Cantons
 [OFAG]
-Cantons
-[OFAG]
-OVF
 
 A
 
-Registre des appellations
-d’origine (AOC) et des
-indications géographiques
-(IGP)
-Cadastre viticole
+X
+
+152
+
+A
+
+X
+
+153
+
+A
+
+X
+
+154
 
 Terrains en pente et en
 forte pente
 Surfaces agricoles
 cultivées
+
 Surveillance du territoire,
 organismes nuisibles
 Epizooties soumises à
@@ -3922,8 +3844,6 @@ Constatation de la nature
 forestière
 Limites de la forêt
 (dans des zones à bâtir)
-Zones forestières à accès
-limité (zones protégées)
 Distances par rapport
 à la forêt
 Réserves forestières
@@ -3931,11 +3851,13 @@ Réserves forestières
 Planification forestière
 (conditions de station,
 fonctions de la forêt)
-Relevés forestiers cantonaux (données de base)
-Inventaire forestier
-national
-(données de base)
 
+RS 916.401
+art. 65
+RS 921.0 art. 10
+RS 921.01 art. 12
+RS 921.0
+art. 13
 RS 921.0
 art. 17
 RS 921.0 art. 20,
@@ -3944,12 +3866,6 @@ RS 921.01 art. 41
 RS 921.0 art. 20
 RS 921.01 art. 18,
 al. 2
-RS 921.0 art. 33
-et 34
-RS 921.0 art. 33
-et 34
-RS 921.01
-art. 37a
 
 Cadastre RDPPF
 
@@ -3966,7 +3882,8 @@ d’accès
 Ordonnance sur la géoinformation
 
 Cantons
-[OFEV]
+[OFAG]
+OVF
 Cantons
 [OFEV]
 Cantons
@@ -3975,20 +3892,8 @@ Cantons
 [OFEV]
 Cantons
 [OFEV]
-
-X
-
-X
-
-152
-
-A
-
-153
-
-C
-
-154
+Cantons
+[OFEV]
 
 A
 
@@ -3998,17 +3903,15 @@ A
 
 156
 
+X
+
 A
 
 X
 
 157
 
-A
-
 X
-
-158
 
 A
 
@@ -4022,29 +3925,11 @@ X
 
 160
 
-Cantons
-[OFEV]
-
 A
 
 X
 
 161
-
-Cantons
-[OFEV]
-FNP
-[OFEV]
-
-A
-
-162
-
-B
-
-163
-
-X
 
 31
 
@@ -4052,16 +3937,25 @@ X
 
 Inventaire forestier
 national
-(rapport sur les résultats)
+(données de base)
 
 RS 921.0 art. 33
 et 34
 RS 921.01
 art. 37a
-Recherche à long terme sur RS 921.0 art. 33
-la forêt et les écosystèmes et 34
-– inventaire Sanasilva
+Inventaire forestier
+RS 921.0 art. 33
+national
+et 34
+(rapport sur les résultats)
 RS 921.01
+art. 37a
+Recherche à long terme
+RS 921.0 art. 33
+sur la forêt et les écosyset 34
+tèmes – inventaire
+RS 921.01
+Sanasilva
 art. 37a
 Cartes des dangers
 RS 921.0 art. 36
@@ -4077,9 +3971,7 @@ RS 921.01
 art. 15 ss.
 RS 721.100.1
 art. 21, 27
-Territoires de chasse et
-RS 922.0
-districts francs cantonaux
+Districts francs cantonaux RS 922.0
 art. 3 et 11
 Colonies de bouquetins
 RS 922.0 art. 7,
@@ -4101,12 +3993,6 @@ Réserves d’oiseaux
 RS 922.0 art. 11,
 cantonales
 al. 4
-RS 922.0 art. 12
-Zones de protection
-individuelle contre les
-RS 922.01 art. 9
-dégâts causés par la faune
-sauvage
 RS 923 art. 4,
 Zones de protection pour
 al. 3
@@ -4139,6 +4025,13 @@ de référence
 Désignation
 
 Organisation et administration
+
+FNP
+[OFEV]
+
+B
+
+163
 
 FNP
 [OFEV]
@@ -4211,14 +4104,7 @@ X
 
 172
 
-Cantons
-[OFEV]
-
 A
-
-A
-
-173
 
 X
 
@@ -4256,6 +4142,33 @@ IFSN
 
 A
 
+X
+
+178
+
+OFC
+
+A
+
+X
+
+179
+
+OFS
+
+A
+
+swisstopo
+
+A
+
+Cantons
+[OFSP]
+Cantons
+[ElCom]
+
+B
+
 Cadastre RDPPF
 
 Service de téléchargement
@@ -4263,16 +4176,61 @@ Service de téléchargement
 RS 520.19
 art. 4
 RS 814.41
-Art. 37, 45
-RS 814.01 Art. 44
+art. 37, 45
+RS 814.01 art. 44
 Cadastres de bruit pour
 RS 814.41
-les places d’armes, de tir et Art. 37, 45
+les places d’armes, de tir et art. 37, 45
 d’exercice militaires
-RS 814.01 Art. 44
+RS 814.01 art. 44
 Plans des zones d’urgence RS 732.2
-aux environs des centrales art. 1 ss
-nucléaires
+au voisinage des installaart. 1 ss.
+tions nucléaires
+Convention pour la protec- RS 0.451.41
+tion du patrimoine mondial culturel et naturel
+(UNESCO sites culturels)
+Atlas statistique de la
+RS 510.62
+Suisse
+art. 22 ss.
+RS 510.626
+art. 23
+RS 510.625
+Répertoire officiel des
+art. 24
+localités avec le code
+postal et le périmètre
+Banque de données du
+RS 814.501
+radon
+art. 118a
+Sécurité de l’approvision- RS 734.7
+nement en électricité:
+art. 5, al. 1
+Zones de desserte
+Itinéraires cantonaux pour RS 741.11
+convois exceptionnels
+art. 78 ss.
+Défrichement et compenRS 921.0
+sation du défrichement
+art. 5, 7
+RS 921.01
+art. 7, 8
+Inventaire fédéral des
+RS 451
+prairies et pâturages secs
+art. 18a
+d’importance nationale
+RS 451.37
+art. 1 ss.
+Parcs d’importance natio- RS 451.
+nale
+art. 23e–23h
+Inventaire cantonal des
+RS 520.31 art. 3
+biens culturels
+d’importance régionale et
+locale
 
 Service
 compétent
@@ -4297,25 +4255,200 @@ de référence
 
 Désignation
 
+180
+
 X
 
-178
+181
+182
+
+A
+
+X
+
+183
+
+OFROU
+
+A
+
+X
+
+184
+
+Cantons
+[OFEV]
+
+A
+
+OFEV
+
+A
+
+Cantons
+[OFEV]
+Cantons
+[OFPP]
+
+A
+
+187
+
+A
+
+188
+
+185
+
+X
+
+186
 
 33
 
 510.620
 
+Service
+compétent
+(RS 510.62,
+art. 8, al. 1)
+[Service
+spécialisé de la
+Confédération]
+
+Service de téléchargement
+
+Identificateur
+
+Inventaire cantonal des
+prairies et pâturages secs
+d’importance nationale,
+régionale et locale
+Espace réservé aux eaux
+
+RS 451
+art. 18a, 18b
+RS 451.37 art. 4
+
+Cantons
+[OFEV]
+
+A
+
+X
+
+189
+
+RS 814.20
+art. 36a
+RS 814.201
+art. 41a, 41b
+RS 814.20
+art. 38a
+RS 814.201
+art. 41d
+RS 814.20
+art. 83b
+RS 814.201
+art. 41f, 42b
+RS 923.01 art. 9b
+RS 721.10
+art. 3bis
+RS 721.102
+art. 1, 21
+RS 721.10
+art. 3bis
+RS 721.102
+art. 1, 21
+
+Cantons
+[OFEV]
+
+A
+
+X
+
+190
+
+Cantons
+[OFEV]
+
+A
+
+X
+
+191
+
+Cantons
+[OFEV]
+
+A
+
+OFEN
+
+A
+
+X
+
+193
+
+Cantons
+[OFEN]
+
+A
+
+X
+
+194
+
+Planification de la revitalisation des eaux
+
+Planification et rapport de
+l’assainissement des
+centrales hydroélectriques
+
+Barrages sous surveillance
+de la Confédération
+
+Barrages sous surveillance
+des cantons
+
+34
+
+Cadastre RDPPF
+
+Base légale
+
+Géodonnées
+de référence
+
+Désignation
+
+Niveau d’autorisation
+d’accès
+
 Organisation et administration
 
+192
+
+Ordonnance sur la géoinformation
+
+510.620
 Annexe 2
 (art. 52)
 
 Modifications du droit en vigueur
 Les ordonnances suivantes sont modifiées comme suit:
-...26
+...27
 
-26
-
-34
+27
 
 Les mod. peuvent être consultées au RO 2008 2809.
+
+35
+
+510.620
+
+36
+
+Organisation et administration
