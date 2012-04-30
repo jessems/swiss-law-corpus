@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordnungsbussenverordnung (OBV) vom 4. März 1996"
 short: "OBV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20120101-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordnungsbussenverordnung
 741.031
 
 (OBV)
-vom 4. März 1996 (Stand am 1. Januar 2012)
+vom 4. März 1996 (Stand am 1. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3, 3a und 12 des Ordnungsbussengesetzes
@@ -182,8 +182,8 @@ Ziff. I der V vom 15. Nov. 2000 (AS 2000 2880), Ziff. II der V vom 11. April 200
 der V vom 29. Nov. 2002 über die Beförderung gefährlicher Güter auf der Strasse
 (AS 2002 4212), Ziff. I der V vom 3. Juli 2002 (AS 2002 3210), vom 30. Juni 2004
 (AS 2004 3517), vom 17. Aug. 2005 (AS 2005 4481) vom 29. März 2006
-(AS 2006 1669), vom 14. Okt. 2009 (AS 2009 5699) und vom 12. Okt. 2011, in Kraft seit
-1. Jan. 2012 (AS 2011 4931).
+(AS 2006 1669), vom 14. Okt. 2009 (AS 2009 5699), vom 12. Okt. 2011 (AS 2011 4931)
+und vom 2. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1819).
 Strassenverkehrsgesetz vom 19. Dezember 1958 (SR 741.01).
 Verkehrsregelnverordnung vom 13. November 1962 (SR 741.11).
 V vom 5. September 1979 über die Strassensignalisation (SR 741.21).
@@ -2233,9 +2233,6 @@ Benützen eines Motorfahrrades ohne bestehende Versicherung
 4.
 701. 1.
 2.
-3.
-4.
-702.
 
 20
 20
@@ -2256,24 +2253,30 @@ zum Gebrauch (Art. 90 VZV)
 
 120
 
+702.
+
 Fahren mit nicht gut lesbarem Kontrollschild (Art. 57 Abs. 2 VRV
 und Art. 175 Abs. 5 VTS)
 
 20
 
-Glocke (Art. 175 Abs. 1 und 218 Abs. 2 VTS)
-Diebstahlsicherung (Art. 175 Abs. 1 und 218 Abs. 3 VTS)
+703.
 
-20
-20
+Fahren ohne
+Glocke (Art. 175 Abs. 1 und 218 Abs. 2 VTS)
+…
+
+3.
+4.
+
+1.
+2.
+22
 
 60
 80
 
-703.
-1.
-2.
-22
+20
 
 Ordnungsbussenverordnung
 
