@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/124451/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/124466/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "pdf"
 ---
 
-Adopté le 24.11.2003, entrée en vigueur le 01.01.2005 - Etat au 01.10.2011 (en vigueur)
+Adopté le 24.11.2003, entrée en vigueur le 01.01.2005 - Etat au 01.05.2012 (en vigueur)
 
 LOI
 sur l'organisation et le financement de la politique sociale
@@ -47,7 +47,7 @@ d'instituer un Conseil de politique sociale ;
 de définir les types de dépenses faisant partie de la répartition financière entre l'Etat et les communes ;
 de régler les modalités de financement de ces coûts.
 
-Art. 2 3, 4, 5, 6, 7, 8
+Art. 2 3, 4, 5, 6, 7, 8, 9
 1
 
 La présente loi s'applique à la législation suivante :
@@ -70,8 +70,9 @@ m. ...
 n. loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA) J ;
 o. loi du 29 mai 1985 sur la santé publique (LSP) K ;
 p. loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF) L;
-q. loi du 23 novembre 2010 sur lesprestations complémentaires cantonales pour familles et les prestations
-cantonales de la rente-pont (LPCFam).
+q. loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles et les prestations
+cantonales de la rente-pont (LPCFam) M ;
+r. loi du 24 avril 2012 sur le financement résiduel des soins de longue durée en EMS (LFR-EMS) N.
 a.
 b.
 c.
@@ -382,7 +383,7 @@ Tableau des modifications ( LOF )
 850.01
 
 en vigueur
-Etat au 01.10.2011
+Etat au 01.05.2012
 
 Loi sur l'organisation et le financement de la politique sociale (LOF)
 du 24.11.2003
@@ -734,6 +735,31 @@ Art.
 Alinéa(s)
 1q
 
+850.01-09
+
+En vigueur le
+
+modif. en
+
+Etat
+Introduction
+
+(RA/FAO 03.07.2012)
+
+historique
+
+ev le 01.05.2012
+
+(RA/FAO 03.07.2012)
+
+bloc le 24.04.2012
+Actes liés
+Art.
+2
+
+Alinéa(s)
+1r
+
 En vigueur le
 
 Etat
@@ -755,17 +781,17 @@ Art. 2
 
 lien vers article
 
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
 RSV 850.61)
-Comm. C : Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires ( RSV 850.36)
+Comm. C : Loi du 10.02.2004 sur le recouvrement et les avances sur pensions alimentaires (RSV 850.36)
 Comm. D : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
 prestations cantonales en faveur de la famille (RSV 836.01)
 Comm. E : Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( RSV 832.01)
 Comm. F : Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et
 invalidité (RSV 831.21)
-Comm. G : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
-Comm. H : Loi du 05.07.2005 sur l'emploi ( RSV 822.11)
+Comm. G : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (RSV 850.11)
+Comm. H : Loi du 05.07.2005 sur l'emploi (RSV 822.11)
 Comm. I : Loi du 24.02.2009 d'application
 victimes d'infractions (RSV 312.41)
 
@@ -789,34 +815,37 @@ aux
 
 Comm. J : Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers ( RSV
 142.21)
-Comm. K : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. K : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 Comm. L : Loi du 11.09.1973 sur l'aide aux études et à la formation professionnelle ( RSV 416.11)
+Comm. M : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations
+cantonales de la rente-pont (RSV 850.053)
+Comm. N : Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS ( RSV 810.04)
 
 Art. 4
 
 lien vers article
 
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 
 Art. 5
 
 lien vers article
 
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 
 Art. 10 lien vers article
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 
 Art. 15 lien vers article
-Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. A : Loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 Comm. B : Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas
 d’insolvabilité (RS 837.0)
 
 Art. 17a lien vers article
 Comm. A : Décret du 02.10.2007 réglant les modalités d'application de l'impact ﬁnancier de la RPT sur les
-communes vaudoises pour la facture sociale ( RSV 175.516)
-Comm. B : Loi du 04.05.2004 sur la protection des mineurs ( RSV 850.41)
+communes vaudoises pour la facture sociale ( RSV 175.517)
+
+Comm. B : Loi du 04.05.2004 sur la protection des mineurs (RSV 850.41)
 
 Art. 18 lien vers article
-
-Comm. A : Loi du 15.06.2010 sur les péréquations intercommunales ( RSV 175.51)
+Comm. A : Loi du 15.06.2010 sur les péréquations intercommunales (RSV 175.51)
