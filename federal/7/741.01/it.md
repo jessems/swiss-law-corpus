@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1959/679_705_685"
 title: "Legge federale del 19 dicembre 1958 sulla circolazione stradale (LCStr)"
 short: "LCStr"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20120101-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/679_705_685/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-679_705_685-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla circolazione stradale
 741.01
 
 (LCStr)
-del 19 dicembre 1958 (Stato 1° gennaio 2012)
+del 19 dicembre 1958 (Stato 1° maggio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto gli articoli 34ter, 37bis, 64 e 64bis della Costituzione federale1;2
@@ -899,9 +899,9 @@ b.
 
 l’infrazione commessa è medio grave o grave secondo gli articoli 16b e 16c.
 
-2 Per stabilire la durata della revoca della licenza devono essere adegu-
+2 Per stabilire la durata della revoca della licenza devono essere ade-
 
-atamente considerate le conseguenze, per la persona interessata, del
+guatamente considerate le conseguenze, per la persona interessata, del
 divieto di condurre pronunciato all’estero. La durata minima della
 revoca può essere ridotta. Per le persone che non figurano nel registro
 delle misure amministrative (art. 104b), la durata della revoca non può
@@ -3823,21 +3823,48 @@ d.
 
 requisizione e locazione di veicoli a favore dell’esercito, della
 protezione civile e dell’approvvigionamento economico del
-Paese.
+Paese;
 
+e.192 esecuzione della riduzione delle emissioni di CO2 delle automobili.
 3 Il registro comprende tutti i veicoli immatricolati attualmente e in
 
 passato in Svizzera, i nomi, le date di nascita, gli indirizzi e i Paesi
 d’origine dei detentori come pure le indicazioni relative alla loro
-assicurazione di responsabilità civile.192
+assicurazione di responsabilità civile.193
 4 Oltre all’ufficio federale competente per la gestione del registro, le
 
 autorità seguenti trattano nel registro i dati personali e i dati relativi ai
 veicoli:
 a.
 
+187
+188
+189
+190
+191
+192
+193
+
 le autorità federali e cantonali competenti per il rilascio e la
 revoca delle licenze di circolazione;
+
+Abrogato dal n. I della LF del 18 giu. 1999 (RU 2000 2795; FF 1997 IV 1029).
+Abrogato dal n. I della LF del 20 mar. 1975 (RU 1975 1257; FF 1973 II 1053).
+Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° ott. 2003 (RU 2000 2795 311,
+2003 3368; FF 1997 IV 1029).
+RS 641.51
+Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003 (RU 2003 222
+3368; FF 2002 4093).
+Introdotta dal n. II della LF del 18 mar. 2011, in vigore dal 1° mag. 2012 (RU 2012 351;
+FF 2010 855).
+Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003 (RU 2003 222
+3368; FF 2002 4093).
+
+57
+
+741.01
+
+Circolazione stradale
 
 b.
 
@@ -3848,27 +3875,6 @@ il capoverso 2 lettera d.
 
 servizi seguenti possono accedere ai dati contenuti nel registro
 mediante procedura di richiamo:
-
-187
-188
-189
-
-Abrogato dal n. I della LF del 18 giu. 1999 (RU 2000 2795; FF 1997 IV 1029).
-Abrogato dal n. I della LF del 20 mar. 1975 (RU 1975 1257; FF 1973 II 1053).
-Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° ott. 2003 (RU 2000 2795 311,
-2003 3368; FF 1997 IV 1029).
-190 RS 641.51
-191 Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003 (RU 2003 222
-3368; FF 2002 4093).
-192 Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003 (RU 2003 222
-3368; FF 2002 4093).
-
-57
-
-741.01
-
-Circolazione stradale
-
 a.
 
 autorità federali e cantonali competenti per gli esami dei veicoli;
@@ -3878,19 +3884,23 @@ b.
 Ufficio federale di statistica per quanto attiene ai dati relativi ai
 veicoli;
 
-c.193 Ufficio nazionale di assicurazione e Fondo nazionale di garanzia, nella misura in cui ciò sia necessario per l’adempimento
+c.194 Ufficio nazionale di assicurazione e Fondo nazionale di garanzia, nella misura in cui ciò sia necessario per l’adempimento
 dei loro compiti. Essi possono trasmettere a terzi i dati del
 registro nell’ambito delle disposizioni della presente legge.
-d.194 autorità doganali e di polizia, nonché il Servizio delle attività
-informative della Confederazione (SIC)195 per quanto attiene
+d.195 autorità doganali e di polizia, nonché il Servizio delle attività
+informative della Confederazione (SIC)196 per quanto attiene
 ai dati necessari per il controllo dell’ammissione alla circolazione, l’identificazione del detentore e del suo assicuratore
 come anche la ricerca;
 e.
 
 autorità doganali per quanto attiene ai dati necessari per il controllo dello sdoganamento e dell’imposizione ai sensi della
-legge federale del 21 giugno 1996 sull’imposizione degli autoveicoli.
+legge federale del 21 giugno 1996 sull’imposizione degli autoveicoli;
 
+f.197 l’Ufficio federale dell’energia per l’esecuzione della riduzione
+delle emissioni di CO2 delle automobili.
 6 Il Consiglio federale fissa le modalità, segnatamente:
+
+194
 
 a.
 
@@ -3913,7 +3923,25 @@ e.
 l’organizzazione e la gestione del sistema informatizzato di
 trattamento dei dati;
 
-f.196 la collaborazione con le autorità e le organizzazioni interessate;
+Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003 (RU 2003 222
+3368; FF 2002 4093).
+195 Nuovo testo giusta il n. I 7 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+196 Nuova espr. giusta il n. I 8 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali
+in seguito all’istituzione del Servizio delle attività informative della Confederazione, in
+vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente
+testo.
+197 Introdotta dal n. II della LF del 18 mar. 2011, in vigore dal 1° mag. 2012 (RU 2012 351;
+FF 2010 855).
+
+58
+
+741.01
+
+Legge federale
+
+f.198 la collaborazione con le autorità e le organizzazioni interessate;
 g.
 
 le autorità cui i dati possono essere di caso in caso comunicati;
@@ -3926,28 +3954,7 @@ la sicurezza dei dati.
 
 Liechtenstein che svolgono i compiti enumerati nei capoversi 4 e 5 a
 partecipare alla gestione e all’utilizzazione del registro.
-
-193
-
-Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003 (RU 2003 222
-3368; FF 2002 4093).
-194 Nuovo testo giusta il n. I 7 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-195 Nuova espr. giusta il n. I 8 dell’O del 4 dic. 2009 sull’adeguamento di disposizioni legali
-in seguito all’istituzione del Servizio delle attività informative della Confederazione, in
-vigore dal 1° gen. 2010 (RU 2009 6921). Di detta mod. é tenuto conto in tutto il presente
-testo.
-196 Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003 (RU 2003 222
-3368; FF 2002 4093).
-
-58
-
-741.01
-
-Legge federale
-
-Art. 104b197
+Art. 104b199
 Registro delle
 misure
 amministrative
@@ -3955,7 +3962,7 @@ amministrative
 1 L’Ufficio federale delle strade gestisce in collaborazione con i Can-
 
 toni un registro
-(ADMAS).198
+(ADMAS).200
 
 automatizzato
 
@@ -3984,7 +3991,7 @@ allestimento della statistica delle misure amministrative.
 
 3 Il registro comprende tutte le misure amministrative decise da autori-
 
-tà svizzere oppure ordinate da autorità straniere contro persone residenti in Svizzera:199
+tà svizzere oppure ordinate da autorità straniere contro persone residenti in Svizzera:201
 a.
 
 rifiuto e revoca di licenze e permessi;
@@ -4018,6 +4025,23 @@ h.
 
 nuovo esame di conducente;
 
+198
+
+Nuovo testo giusta il n. I della LF del 4 ott. 2002, in vigore dal 1° ott. 2003 (RU 2003 222
+3368; FF 2002 4093).
+199 Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2001(RU 2000 2795;
+FF 1997 IV 1029).
+200 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005
+(RU 2002 2767, 2004 5053 art. 1 cpv. 2; FF 1999 3837).
+201 Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005
+(RU 2002 2767, 2004 5053 art. 1 cpv. 2; FF 1999 3837).
+
+59
+
+741.01
+
+Circolazione stradale
+
 i.
 
 partecipazione a corsi d’educazione stradale come formazione
@@ -4027,39 +4051,13 @@ j.
 
 revoca o modifica delle misure ai sensi delle lettere a–i;
 
-k.200 proroga del termine della licenza di condurre in prova;
-l.201 scadenza della licenza di condurre in prova;
-m.202 abrogazione o modifica delle misure ai sensi delle lettere a–l.
-197
-198
-199
-200
-201
-202
-
-Introdotto dal n. I della LF del 18 giu. 1999, in vigore dal 1° gen. 2001(RU 2000 2795;
-FF 1997 IV 1029).
-Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005
-(RU 2002 2767, 2004 5053 art. 1 cpv. 2; FF 1999 3837).
-Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005
-(RU 2002 2767, 2004 5053 art. 1 cpv. 2; FF 1999 3837).
-Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005 (RU 2002 2767,
-2004 5053 art. 1 cpv. 2; FF 1999 3837).
-Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005 (RU 2002 2767,
-2004 5053 art. 1 cpv. 2; FF 1999 3837).
-Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005 (RU 2002 2767,
-2004 5053 art. 1 cpv. 2; FF 1999 3837).
-
-59
-
-741.01
-
-Circolazione stradale
-
+k.202 proroga del termine della licenza di condurre in prova;
+l.203 scadenza della licenza di condurre in prova;
+m.204 abrogazione o modifica delle misure ai sensi delle lettere a–l.
 4 Oltre all’Ufficio federale delle strade, le autorità della Confederazio-
 
 ne e dei Cantoni competenti per il rilascio e la revoca delle licenze di
-condurre trattano dati personali contenuti nel registro.203
+condurre trattano dati personali contenuti nel registro.205
 5 Nell’ambito di procedure per il giudizio delle infrazioni in materia di
 
 circolazione stradale, le autorità preposte al perseguimento penale e
@@ -4104,7 +4102,7 @@ la sicurezza dei dati.
 
 Liechtenstein che svolgono i compiti enumerati nei capoversi 4 e 5 a
 partecipare alla gestione e all’utilizzazione del registro.
-Art. 104c204
+Art. 104c206
 Registro delle
 autorizzazioni a
 condurre
@@ -4113,6 +4111,29 @@ condurre
 
 un registro automatizzato delle autorizzazioni a condurre (FABER).
 2 Il registro serve all’adempimento dei compiti legali seguenti:
+
+202
+203
+204
+205
+206
+
+60
+
+Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005 (RU 2002 2767,
+2004 5053 art. 1 cpv. 2; FF 1999 3837).
+Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005 (RU 2002 2767,
+2004 5053 art. 1 cpv. 2; FF 1999 3837).
+Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005 (RU 2002 2767,
+2004 5053 art. 1 cpv. 2; FF 1999 3837).
+Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005
+(RU 2002 2767, 2004 5053 art. 1 cpv. 2; FF 1999 3837).
+Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003 (RU 2002 2767;
+FF 1999 3837).
+
+741.01
+
+Legge federale
 
 a.
 
@@ -4129,8 +4150,6 @@ allestimento della statistica delle autorizzazioni a condurre.
 
 3 Il registro contiene:
 
-203
-
 a.
 
 le autorizzazioni a condurre rilasciate da autorità svizzere o da
@@ -4141,17 +4160,6 @@ b.
 le attuali revoche di licenze di condurre, gli attuali rifiuti, i non
 riconoscimenti e i divieti di circolazione decisi da autorità
 svizzere;
-
-Nuovo testo giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° dic. 2005
-(RU 2002 2767, 2004 5053 art. 1 cpv. 2; FF 1999 3837).
-204 Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003 (RU 2002 2767;
-FF 1999 3837).
-
-60
-
-741.01
-
-Legge federale
 
 c.
 
@@ -4212,11 +4220,17 @@ h.
 
 la sicurezza dei dati.
 
+61
+
+741.01
+
+Circolazione stradale
+
 7 Il Consiglio federale può autorizzare le autorità del Principato del
 
 Liechtenstein, che adempiono i compiti di cui ai capoversi 4 e 5, a
 partecipare alla gestione e all’esercizio del registro.
-Art. 104d205
+Art. 104d207
 Registro dei tipi
 di veicoli
 
@@ -4227,18 +4241,8 @@ tipi di veicoli (TARGA).
 
 seguenti:
 a.
-205
 
 immatricolazione del veicolo;
-
-Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° feb. 2005 (RU 2002 2767,
-2004 5053 art. 1 cpv. 1; FF 1999 3837).
-
-61
-
-741.01
-
-Circolazione stradale
 
 b.
 
@@ -4279,10 +4283,13 @@ a.
 
 le autorità federali e cantonali competenti per l’immatricolazione come anche i servizi incaricati dell’esecuzione dei controlli ufficiali dei veicoli;
 
-b.206 le autorità di polizia e doganali, nonché il SIC.
+b.208 le autorità di polizia e doganali, nonché il SIC.
 5 Il Consiglio federale disciplina i particolari, segnatamente per quanto
 
 concerne:
+
+207
+
 a.
 
 la responsabilità del trattamento dei dati;
@@ -4298,6 +4305,18 @@ la procedura di notificazione;
 d.
 
 la rettifica dei dati;
+
+Introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° feb. 2005 (RU 2002 2767,
+2004 5053 art. 1 cpv. 1; FF 1999 3837).
+208 Nuovo testo giusta il n. I 7 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
+legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
+prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
+
+62
+
+741.01
+
+Legge federale
 
 e.
 
@@ -4319,19 +4338,6 @@ la sicurezza dei dati.
 6 Il Consiglio federale può autorizzare le autorità del Principato del
 
 Liechtenstein, che adempiono i compiti di cui al capoverso 4, a partecipare all’esercizio del registro.
-
-206
-
-62
-
-Nuovo testo giusta il n. I 7 dell’O del 12 dic. 2008 sull’adeguamento delle disposizioni
-legali in seguito al trasferimento delle unità di informazioni del Servizio di analisi e
-prevenzione nel DDPS, in vigore dal 1° gen. 2009 (RU 2008 6261).
-
-741.01
-
-Legge federale
-
 Art. 105
 Imposte e tasse
 
@@ -4342,7 +4348,7 @@ riscuotere tasse. Le tasse cantonali di transito sono tuttavia vietate.
 
 trasferito in un altro Cantone, competente a riscuotere l’imposta è il
 nuovo Cantone di stanza. Il Cantone di precedente stanza deve rimborsare le imposte che ha riscosso dopo l’inizio di detto mese.
-3 ... 207
+3 ... 209
 4 I Cantoni possono riscuotere imposte sui veicoli a motore della Con-
 
 federazione per l’uso fuori servizio. I velocipedi della Confederazione
@@ -4362,30 +4368,18 @@ legge
 1 Il Consiglio federale emana le necessarie prescrizioni esecutive della
 
 presente legge e designa le autorità federali competenti per eseguirla.
-Può autorizzare l’Ufficio federale delle strade a disciplinare i particolari.208
+Può autorizzare l’Ufficio federale delle strade a disciplinare i particolari.210
 2 Per il rimanente, i Cantoni sono incaricati di eseguire la presente
 
 legge. Essi prendono le misure necessarie a tale scopo e designano le
 autorità cantonali competenti.
-3 I Cantoni rimangono competenti a emanare prescrizioni completive
 
-sulla circolazione stradale, in quanto non concernano i veicoli a
-motore, i velocipedi e i veicoli ferrotranviari.
-4 Il Consiglio federale può sottoporre a periti o a commissioni speciali
-
-problemi concernenti l’esecuzione della presente legge. …209
-5 Il Consiglio federale è autorizzato a prendere provvisoriamente, fin-
-
-che la materia sia disciplinata per legge, tutte le misure imposte dai
-progressi tecnici nel settore della circolazione stradale e dall’esecuzione di convenzioni internazionali.
-207
+209
 
 Abrogato dal n. I della LF del 1° ott.2010, con effetto dal 1° gen. 2012 (RU 2011 4925;
 FF 2010 3633 3645).
-208 Nuovo testo del per. giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003
+210 Nuovo testo del per. giusta il n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003
 (RU 2002 2767; FF 1999 3837).
-209 Secondo e terzo per. abrogati dal n. I della LF del 14 dic. 2001 (RU 2002 2767;
-FF 1999 3837).
 
 63
 
@@ -4393,6 +4387,17 @@ FF 1999 3837).
 
 Circolazione stradale
 
+3 I Cantoni rimangono competenti a emanare prescrizioni completive
+
+sulla circolazione stradale, in quanto non concernano i veicoli a
+motore, i velocipedi e i veicoli ferrotranviari.
+4 Il Consiglio federale può sottoporre a periti o a commissioni speciali
+
+problemi concernenti l’esecuzione della presente legge. …211
+5 Il Consiglio federale è autorizzato a prendere provvisoriamente, fin-
+
+che la materia sia disciplinata per legge, tutte le misure imposte dai
+progressi tecnici nel settore della circolazione stradale e dall’esecuzione di convenzioni internazionali.
 6 Per le persone che godono di privilegi e immunità diplomatici, il
 
 Consiglio federale può disciplinare diversamente la competenza delle
@@ -4413,7 +4418,7 @@ prevedere autorizzazioni per viaggi di veicoli svizzeri o esteri
 con pesi superiori a quelli stabiliti nell’articolo 9 della presente
 legge; rilascia le autorizzazioni soltanto in via eccezionale e
 nella misura in cui sia consentito dagli interessi della sicurezza
-della circolazione e della protezione dell’ambiente.210 211
+della circolazione e della protezione dell’ambiente.212 213
 
 8 Il
 
@@ -4421,7 +4426,7 @@ Consiglio federale può vietare, contingentare, sottomettere ad
 autorizzazione o ad altre restrizioni i viaggi di veicoli stranieri, se uno
 Stato estero ordina tali provvedimenti nei confronti dei veicoli svizzeri
 e dei loro conducenti, oppure applica loro prescrizioni di circolazione
-più severe rispetto a quelle applicate ai propri veicoli e loro conducenti.212
+più severe rispetto a quelle applicate ai propri veicoli e loro conducenti.214
 
 9 Il Consiglio federale può concludere accordi internazionali concer-
 
@@ -4429,39 +4434,28 @@ nenti la costruzione e l’equipaggiamento dei veicoli, l’equipaggiamento degl
 dell’energia e delle comunicazioni può aderire agli emendamenti dei
 regolamenti tecnici relativi a questi accordi ove non sia necessario
 adattare il diritto svizzero. Può anche riprendere le modifiche degli
-allegati dell’Accordo europeo del 30 settembre 1957213 relativo al
-trasporto internazionale su strada delle merci pericolose.214 215
-10 Il Consiglio federale può sottoporre ad autorizzazione determinati
-lavori ai veicoli, nella misura in cui lo esigano la sicurezza della circolazione o la protezione dell’ambiente. Esso fissa le esigenze poste al
-rilascio dell’autorizzazione e disciplina la sorveglianza.216
 
-210
+Secondo e terzo per. abrogati dal n. I della LF del 14 dic. 2001 (RU 2002 2767;
+FF 1999 3837).
+212 Nuovo testo del per. n. I della LF del 14 dic. 2001, in vigore dal 1° feb. 2005
+(RU 2002 2767, 2004 5053 art. 1 cpv. 1; FF 1999 3837).
+213 Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
+(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
+214 Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257
+1268 art. 1; FF 1973 II 1053).
 211
-212
-213
-214
-215
-216
 
 64
-
-Nuovo testo del per. n. I della LF del 14 dic. 2001, in vigore dal 1° feb. 2005
-(RU 2002 2767, 2004 5053 art. 1 cpv. 1; FF 1999 3837).
-Nuovo testo giusta il n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975
-(RU 1975 1257 1268 art. 1; FF 1973 II 1053).
-Introdotto dal n. I della LF del 20 mar. 1975, in vigore dal 1° ago. 1975 (RU 1975 1257
-1268 art. 1; FF 1973 II 1053).
-RS 0.741.621
-Per. introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003
-(RU 2002 2767; FF 1999 3837).
-Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71;
-FF 1986 III 185).
-Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1993 3330,
-1994 815; FF 1993 I 609).
 
 741.01
 
 Legge federale
+
+allegati dell’Accordo europeo del 30 settembre 1957215 relativo al
+trasporto internazionale su strada delle merci pericolose.216 217
+10 Il Consiglio federale può sottoporre ad autorizzazione determinati
+lavori ai veicoli, nella misura in cui lo esigano la sicurezza della circolazione o la protezione dell’ambiente. Esso fissa le esigenze poste al
+rilascio dell’autorizzazione e disciplina la sorveglianza.218
 
 Art. 107
 Disposizioni
@@ -4475,25 +4469,25 @@ sente legge.
 adeguare alla presente legge i contratti di assicurazione per la responsabilità civile esistenti.
 3 Sono abrogate tutte le disposizioni contrarie alla presente legge, in
 
-particolare la legge federale del 15 marzo 1932217 sulla circolazione
+particolare la legge federale del 15 marzo 1932219 sulla circolazione
 degli autoveicoli e dei velocipedi.
-Art. 108218
+Art. 108220
 Disposizione
 transitoria della
 revisione del
 1980
 
-I nuovi articoli 76219 e 76a220 s’applicano, dalla loro entrata in vigore,
+I nuovi articoli 76221 e 76a222 s’applicano, dalla loro entrata in vigore,
 anche ai sinistri accaduti prima e non ancora liquidati. Il Consiglio
 federale disciplina i particolari.
 Data dell’entrata in vigore:
-art. 10 cpv. 3, 104 a 107: 1° ottobre 1959221
-art. 58 a 75, 77 a 89, 96, 97, 99 n. 4: 1° gennaio 1960222
-art. 8, 9, 93, 100, 101, 103: 1° novembre 1960223
-art. 10 cpv. 1, 2, 4, art. 95, 99 n. 3: 1° dicembre 1960224
-le rimanenti disposizioni, salvo l’art. 12: 1° gennaio 1963225
-art. 12: 1° marzo 1967226
+art. 10 cpv. 3, 104 a 107: 1° ottobre 1959223
+art. 58 a 75, 77 a 89, 96, 97, 99 n. 4: 1° gennaio 1960224
+art. 8, 9, 93, 100, 101, 103: 1° novembre 1960225
+art. 10 cpv. 1, 2, 4, art. 95, 99 n. 3: 1° dicembre 1960226
 
+215
+216
 217
 218
 219
@@ -4505,19 +4499,24 @@ art. 12: 1° marzo 1967226
 225
 226
 
+RS 0.741.621
+Per. introdotto dal n. I della LF del 14 dic. 2001, in vigore dal 1° apr. 2003
+(RU 2002 2767; FF 1999 3837).
+Introdotto dal n. I della LF del 6 ott. 1989, in vigore dal 1° feb. 1991 (RU 1991 71;
+FF 1986 III 185).
+Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° apr. 1994 (RU 1993 3330,
+1994 815; FF 1993 I 609).
 [CS 7 535 555; RU 1948 478, 1949 II 1525 art. 4, 1960 1205 art. 28 cpv. 1 n. 1, 1365
 art. 4 cpv. 6, 1962 art. 99 cpv. 3]
 Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1509;
 FF 1980 I 469).
 Questo art. ha ora un nuovo testo.
-I cpv. 1 - 3 hanno ora un nuovo testo.
+I cpv. 1 – 3 hanno ora un nuovo testo.
 N. 4 del DCF del 25 ago. 1959 (RU 1959 725).
 Art. 61 cpv. 1 dell’O del 20 nov. 1959 (RS 741.31). Vedi nondimeno gli art. 71 cpv. 1 e 73
 cpv. 1 di questa O.
 Art. 29 cpv. 1 lett. a, art. 30 del DCF del 21 ott. 1960 (RU 1960 1205).
 Art. 4 cpv. 1 del DCF dell’8 nov. 1960 (RU 1960 1365).
-Art. 99 cpv. 2 dell’O del 13 nov. 1962 (RS 741.11).
-Art. 14 cpv. 1 del DCF del 22 nov. 1966 (RU 1966 1531).
 
 65
 
@@ -4525,7 +4524,10 @@ Art. 14 cpv. 1 del DCF del 22 nov. 1966 (RU 1966 1531).
 
 Circolazione stradale
 
-Disposizione finale della modifica del 23 giugno 1995227
+le rimanenti disposizioni, salvo l’art. 12: 1° gennaio 1963227
+art. 12: 1° marzo 1967228
+
+Disposizione finale della modifica del 23 giugno 1995229
 1 L’articolo 63 capoverso 3 lettera a modificato è applicabile a tutti i
 
 sinistri che si verificano dopo l’entrata in vigore della presente modificazione. Sono inefficaci le disposizioni del contratto d’assicurazione
@@ -4534,7 +4536,7 @@ aventi tenore diverso.
 
 capoverso 3 lettera a modificato, entro la fine dell’anno di assicurazione.
 
-Disposizioni finali della modifica del 14 dicembre 2001228
+Disposizioni finali della modifica del 14 dicembre 2001230
 1 Le disposizioni della presente modifica si applicano al conducente
 che dopo l’entrata in vigore della stessa commette un’infrazione lieve,
 mediograve o grave delle prescrizioni sulla circolazione stradale.
@@ -4549,8 +4551,12 @@ secondo il previgente articolo 16 capoverso 3 lettera e.
 
 227
 228
+229
+230
 
 66
 
+Art. 99 cpv. 2 dell’O del 13 nov. 1962 (RS 741.11).
+Art. 14 cpv. 1 del DCF del 22 nov. 1966 (RU 1966 1531).
 RU 1995 5462; FF 1995 I 29
 RU 2002 2767, 2004 2849 5053; FF 1999 3837
