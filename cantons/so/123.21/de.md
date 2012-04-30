@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "123.21"
 title: "Verordnung über die Geschäftsführung der Amtschreibereien"
 lang: "de"
-version: "2009-05-01"
-source: "https://www.lexfind.ch/tolv/77862/de"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/77864/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15643"
 format: "pdf"
 ---
@@ -13,10 +13,10 @@ format: "pdf"
 Verordnung über die Geschäftsführung
 der Amtschreibereien
 (Amtschreibereiverordnung)
-Vom 17. Februar 1958 (Stand 1. Mai 2009)
+Vom 17. Februar 1958 (Stand 1. Mai 2012)
 
 Das Obergericht des Kantons Solothurn
-gestützt auf §§ 10 und 17bis des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 19541)
+gestützt auf §§ 10 und 17 bis des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches vom 4. April 19541)
 verordnet:
 
 1. Organisatorische Bestimmungen
@@ -75,7 +75,7 @@ Amtschreibers oder seines Stellvertreters. Die Zuweisung der Arbeiten erfolgt du
 I. Aufklärungspflicht
 1
 Die Beamten und Angestellten haben die Beteiligten nach bestem Wissen
-zu beraten und ihre Interessen unparteiisch zu wahren. In schwierigen Fällen hat der Angestellte den Amtschreiber oder dessen Stellvertreter beizuziehen.
+zu beraten und ihre Interessen unparteiisch zu wahren. In schwierigen Fäl len hat der Angestellte den Amtschreiber oder dessen Stellvertreter beizuziehen.
 § 6
 II. Schweigepflicht
 1
@@ -217,9 +217,8 @@ Die Beurkundung hat am Amtssitz zu erfolgen. Ausnahmsweise kann der
 Amtschreiber Verträge über Grundstücke seines Amtskreises an einem andern Ort des Kantons beurkunden (§ 5 EG ZGB).*
 4
 Der Amtschreiber, der ein Rechtsgeschäft über Rechte an Grundstücken
-beurkundet, von denen sich einzelne in andern Grundbuchkreisen des Kantons befinden, hat von Amtes wegen und unter Zustellung eines Auszuges
-aus dem beurkundeten Rechtsgeschäft die Eintragung bei den andern
-Grundbuchämtern zu veranlassen.*
+beurkundet, von denen sich einzelne in andern Grundbuchkreisen des
+Kantons befinden, hat von Amtes wegen und unter Zustellung eines Auszuges aus dem beurkundeten Rechtsgeschäft die Eintragung bei den andern Grundbuchämtern zu veranlassen.*
 § 16* 2. in andern Fällen
 1
 In allen andern Fällen ist der Amtschreiber zuständig, der zuerst darum
@@ -326,12 +325,14 @@ bezeichnen.
 2
 Die Personenbezeichnung der Parteien soll enthalten:
 a)*
-bei natürlichen Personen: den Namen, mindestens einen ausgeschriebenen Vornamen, das Geburtsdatum, die Angabe, ob die Person verheiratet oder nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder nicht, den Heimatort oder die Staatszugehörigkeit, den Wohnort und die Adresse sowie bei verheirateten Frauen
-den angestammten Namen oder den Namen, den sie vor der Heirat
-trugen;
-b)
+bei natürlichen Personen: den Namen, die Vornamen, das Geburtsdatum, das Geschlecht, die Angabe, ob die Person verheiratet oder
+nicht verheiratet ist bzw. in eingetragener Partnerschaft lebt oder
+nicht, den Heimatort oder die Staatszugehörigkeit, den Wohnort
+und die Adresse sowie bei verheirateten Frauen den angestammten
+Namen oder den Namen, den sie vor der Heirat trugen;
+b)*
 bei juristischen Personen sowie Kollektiv- und Kommanditgesellschaften: die Firma oder den Namen, den Sitz mit Adresse und die
-Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die Firmennummer wenn eine solche vom Handelsregister geführt wird.
+Rechtsform, wenn diese nicht aus dem Namen oder der Firma hervorgeht, sowie die UID.
 § 26* 2. Vorbereitung
 1
 Der Amtschreiber hat die Beurkundung mit aller Sorgfalt vorzubereiten.
@@ -347,18 +348,18 @@ Der Amtschreiber kann die Urkunde durch qualifizierte Angestellte vorbereiten la
 Die Beurkundung ist ohne wesentliche Unterbrechung durchzuführen.
 2
 Vor der Unterzeichnung ist die Urkunde in Anwesenheit des Amtschreibers den Beteiligten vorzulesen oder von ihnen selbst durchzulesen.
+3
+Der Amtschreiber vergewissert sich, dass der Inhalt der Urkunde verstanden worden ist und dem wirklichen Willen der Parteien entspricht.
 
 6
 
 123.21
-Der Amtschreiber vergewissert sich, dass der Inhalt der Urkunde verstanden worden ist und dem wirklichen Willen der Parteien entspricht.
-4
 Die Parteien haben die Urkunde vor dem Amtschreiber zu unterzeichnen.
 Weitergehende Vorschriften des Bundesrechts bleiben vorbehalten (§ 14
 EG ZGB).
 5
 Für Zeugen gelten die Ausstandsgründe nach § 17.
-3
+4
 
 § 28
 4. Unterzeichnung durch Mehrere
@@ -394,7 +395,7 @@ durchzulesen und auf derselben sowohl diesen Umstand als auch die Zustimmung zum
 2
 Ist sie nicht imstande, die Urkunde selbst zu lesen, ist sie ihr durch einen
 Sachverständigen deutlich zur Kenntnis zu bringen, worauf sie sowohl diesen Umstand als auch die Zustimmung zum Inhalt der Urkunde durch ihre
-Unterschrift zu bezeugen hat. Der Sachverständige hat durch seine Unterschrift zu bezeugen, dass er den Inhalt der Urkunde der betreffenden Partei gewissenhaft zur Kenntnis gebracht habe und er von ihr verstanden
+Unterschrift zu bezeugen hat. Der Sachverständige hat durch seine Unterschrift zu bezeugen, dass er den Inhalt der Urkunde der betreffenden Par tei gewissenhaft zur Kenntnis gebracht habe und er von ihr verstanden
 worden sei.
 § 33* 9. Abschluss der Beurkundung
 1
@@ -535,7 +536,7 @@ Preis hiefür auszuscheiden.
 § 50
 8. Behandlung von Vorkaufsrechten
 1
-Ist im Grundbuch ein Vorkaufsrecht vorgemerkt, so soll der Grundbuchverwalter darauf hinwirken, dass er im Kaufsakte vom Verkäufer ermächtigt wird, die Anzeige nach Artikel 681 Absatz 2 des Schweizerischen Zivilgesetzbuches zu erlassen und eine allfällige Ausübungs- oder Verzichtserklärung rechtsgültig entgegenzunehmen.
+Ist im Grundbuch ein Vorkaufsrecht vorgemerkt, so soll der Grundbuchverwalter darauf hinwirken, dass er im Kaufsakte vom Verkäufer ermächtigt wird, die Anzeige nach Artikel 681 Absatz 2 des Schweizerischen Zivil gesetzbuches zu erlassen und eine allfällige Ausübungs- oder Verzichtserklärung rechtsgültig entgegenzunehmen.
 2
 Wenn der Verkäufer nichts anderes verlangt, was im Kaufsakt festzuhalten ist, hat die Anmeldung zur Eintragung im Grundbuch erst nach unbenutztem Ablauf der einmonatigen Frist oder nach Eintreffen der Verzichtserklärung zu erfolgen.*
 3
@@ -578,7 +579,7 @@ Bei der Veräusserung von Grundstücken von unter Mitwirkungsbeiratschaft stehen
 § 53
 11. Veröffentlichung
 1
-Jeder Kauf-, Tausch- oder Schenkungsvertrag über ein Grundstück ist unter Angabe des Namens des Veräusserers und des Erwerbers sowie der Bezeichnung des Grundstückes in der nächsten Nummer des Amtsblattes zu
+Jeder Kauf-, Tausch- oder Schenkungsvertrag über ein Grundstück ist unter Angabe des Namens des Veräusserers und des Erwerbers sowie der Be zeichnung des Grundstückes in der nächsten Nummer des Amtsblattes zu
 veröffentlichen, sofern nicht wichtige öffentliche Interessen eine Veröffentlichung als unerwünscht erscheinen lassen und soweit es sich nicht um
 Kaufverträge handelt, die lediglich zufolge Anlage oder Veränderung von
 Strassen, Wegen, Kanälen und dergleichen notwendig werden (§ 313 EG
@@ -922,7 +923,8 @@ d) Anrechnungswert von Grundstücken
 1
 Können sich die Erben über den Anrechnungswert der Grundstücke nicht
 verständigen, so lässt ihn der Amtschreiber durch einen oder mehrere
-Sachverständige festlegen. Vorbehalten bleibt die landwirtschaftliche Sondergesetzgebung (§ 222 EG ZGB).
+Sachverständige festlegen. Vorbehalten bleibt die landwirtschaftliche
+Sondergesetzgebung (§ 222 EG ZGB).
 
 17
 
@@ -948,7 +950,7 @@ ist dies im Inventar festzuhalten (§ 200 EG ZGB).*
 § 94
 c) Konkursamtliche Liquidation
 1
-Schlagen alle nächsten gesetzlichen Erben die Erbschaft aus, sind die Akten dem Konkursrichter mit dem Antrag auf Eröffnung der konkursamtlichen Liquidation zu übermitteln (§ 201 EG ZGB).
+Schlagen alle nächsten gesetzlichen Erben die Erbschaft aus, sind die Ak ten dem Konkursrichter mit dem Antrag auf Eröffnung der konkursamtlichen Liquidation zu übermitteln (§ 201 EG ZGB).
 § 95
 d) Annahme der Erbschaft durch nachfolgende Erben
 1
@@ -1086,8 +1088,7 @@ Wenn der Erblasser das Testament zum Zwecke der Vernichtung herausverlangt, ist 
 XIII Andere Urkunden
 1. Beurkundung von Beschlüssen
 1
-Bei Beurkundung von Beschlüssen hat der Amtschreiber der Versammlung
-persönlich beizuwohnen und ein genaues Protokoll über die gefassten Beschlüsse zu führen.*
+Bei Beurkundung von Beschlüssen hat der Amtschreiber der Versammlung persönlich beizuwohnen und ein genaues Protokoll über die gefassten Beschlüsse zu führen.*
 2
 Dieses hat sich zu beziehen auf Ort und Zeit der Versammlung sowie auf
 das Zustandekommen jedes einzelnen Beschlusses.
@@ -1416,13 +1417,13 @@ dem kantonalen Grundbuchinspektorat schriftlich mitzuteilen.
 6. Amtschreiberkonferenz
 § 153* Führung der Amtschreibereien
 1
-Die Führung der Amtschreibereien richtet sich nach § 18bis und § 18ter der
+Die Führung der Amtschreibereien richtet sich nach § 18 bis und § 18ter der
 Verordnung über die Organisation des Regierungsrates und der Verwaltung1).
 § 154* 2. Formulargestaltung
 1
 Der Amtschreiberei-Inspektor erstellt Vorlagen für öffentliche Urkunden.
 Die Fach-Amtschreiberkonferenz2) (§ 18ter Absatz 2 der Verordnung über
-die Organisation des Regierungsrates und der Verwaltung3)) nimmt zu den
+die Organisation des Regierungsrates und der Verwaltung 3)) nimmt zu den
 Entwürfen Stellung.
 
 7. Übergangsbestimmungen
@@ -1455,7 +1456,7 @@ Vom Bund genehmigt:
 28
 
 123.21
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 27.08.1986
 27.08.1986
@@ -1725,6 +1726,7 @@ Beschluss
 14.11.2006
 14.11.2006
 24.02.2009
+23.01.2012
 
 30
 
@@ -1781,6 +1783,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.05.2009
+01.05.2012
 
 Element
 § 84
@@ -1835,6 +1838,7 @@ Element
 § 1 Abs. 1bis
 § 153
 § 38ter
+§ 25 Abs. 2, a)
 
 Änderung
 totalrevidiert
@@ -1889,12 +1893,31 @@ geändert
 aufgehoben
 totalrevidiert
 aufgehoben
+geändert
 
 GS Fundstelle
--
+GS 2012, 3
 
 123.21
-Änderungstabelle - Nach Artikel
+Beschluss
+23.01.2012
+
+Inkrafttreten
+01.05.2012
+
+Element
+§ 25 Abs. 2, b)
+
+Änderung
+geändert
+
+GS Fundstelle
+GS 2012, 3
+
+31
+
+123.21
+* Änderungstabelle - Nach Artikel
 Element
 § 1 Abs. 1
 § 1 Abs. 1bis
@@ -1920,6 +1943,8 @@ Element
 § 24
 § 25
 § 25 Abs. 2, a)
+§ 25 Abs. 2, a)
+§ 25 Abs. 2, b)
 § 26
 § 27
 § 29
@@ -1943,9 +1968,8 @@ Element
 § 60
 § 61
 § 63
-§ 64
-§ 65
-§ 66
+
+32
 
 Beschluss
 11.04.2000
@@ -1987,6 +2011,8 @@ GS Fundstelle
 27.08.1986
 26.09.1995
 23.10.2006
+23.01.2012
+23.01.2012
 27.08.1986
 27.08.1986
 27.08.1986
@@ -2010,9 +2036,6 @@ GS Fundstelle
 27.08.1986
 27.08.1986
 27.08.1986
-27.08.1986
-27.08.1986
-27.08.1986
 
 01.01.1987
 01.01.1987
@@ -2033,6 +2056,8 @@ GS Fundstelle
 01.01.1987
 01.01.1996
 01.01.2007
+01.05.2012
+01.05.2012
 01.01.1987
 01.01.1987
 01.01.1987
@@ -2056,9 +2081,6 @@ GS Fundstelle
 01.01.1987
 01.01.1987
 01.01.1987
-01.01.1987
-01.01.1987
-01.01.1987
 
 geändert
 geändert
@@ -2078,6 +2100,8 @@ geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
+geändert
 geändert
 totalrevidiert
 totalrevidiert
@@ -2102,16 +2126,16 @@ aufgehoben
 totalrevidiert
 totalrevidiert
 totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
 
+GS 2012, 3
+GS 2012, 3
 -
-
-31
 
 123.21
 Element
+§ 64
+§ 65
+§ 66
 § 70
 § 71
 § 72 Abs. 2
@@ -2163,11 +2187,11 @@ Element
 § 146
 § 151
 § 153
-§ 154
-
-32
 
 Beschluss
+27.08.1986
+27.08.1986
+27.08.1986
 27.08.1986
 27.08.1986
 27.08.1986
@@ -2219,7 +2243,6 @@ Beschluss
 27.08.1986
 27.08.1986
 14.11.2006
-09.11.1999
 
 Inkrafttreten
 01.01.1987
@@ -2236,6 +2259,9 @@ Inkrafttreten
 01.01.1987
 01.01.1987
 01.01.1987
+01.01.1987
+01.01.1987
+01.01.1987
 01.01.1988
 01.01.1988
 01.01.1987
@@ -2273,9 +2299,11 @@ Inkrafttreten
 01.01.1987
 01.01.1987
 01.01.2007
-01.02.2000
 
 Änderung
+totalrevidiert
+totalrevidiert
+totalrevidiert
 totalrevidiert
 totalrevidiert
 eingefügt
@@ -2327,6 +2355,25 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
+
+GS Fundstelle
+-
+
+33
+
+123.21
+Element
+§ 154
+
+34
+
+Beschluss
+09.11.1999
+
+Inkrafttreten
+01.02.2000
+
+Änderung
 totalrevidiert
 
 GS Fundstelle
