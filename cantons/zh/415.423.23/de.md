@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.423.23"
 title: "Promotionsverordnung über das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2009-02-01"
-source: "https://zh.odat.ch/cc/415.423.23-064.html"
+version: "2012-05-01"
+source: "https://zh.odat.ch/cc/415.423.23-077.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23625"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -91,12 +91,12 @@ Die Fakultät erlässt eine Doktoratsordnung, welche die Einzelheiten für das D
 <sup>1</sup> Der Doktoratsausschuss entscheidet über die Zulassung nach folgenden Kriterien:
 
 - a. Studierende mit einem Abschluss gemäss § 8 Abs. 1
-  - 1. formale Zulassungsvoraussetzungen erfüllt,
-  - 2. eine Professorin oder ein Professor des Lehrbereichs erklärt sich bereit, die Dissertation der Bewerberin oder des Bewerbers als Referentin oder Referent zu betreuen,
+  - 1. formale Zulassungsvoraussetzungen erfüllt;
+  - 2. eine Professorin oder ein Professor des Lehrbereichs erklärt sich bereit, die Dissertation der Bewerberin oder des Bewerbers als Referentin oder Referent zu betreuen;
   - 3. die Bewerberin oder der Bewerber verfügt nach Auffassung des Doktoratsausschusses über die notwendigen wissenschaftlichen Voraussetzungen für ein Doktorat.
 - b. Studierende mit einem Bachelorabschluss gemäss § 8 Abs. 2
-  - 1. Die Bewerberin oder der Bewerber verfügt über einen Abschluss einer Hochschule, der generell oder im Einzelfall als gleichwertig zu einem Bachelorabschluss an der Universität Zürich anerkannt worden ist.
-  - 2. Die Bewerberin oder der Bewerber verfügt nach Auffassung des Doktoratsausschusses über eine erheblich über dem Durchschnitt liegende Qualifikation sowie über die notwendigen wissenschaftlichen Voraussetzungen für ein Doktorat.
+  - 1. die Bewerberin oder der Bewerber verfügt über einen Abschluss einer Hochschule, der generell oder im Einzelfall als gleichwertig zu einem Bachelorabschluss an der Universität Zürich anerkannt worden ist;
+  - 2. die Bewerberin oder der Bewerber verfügt nach Auffassung des Doktoratsausschusses über eine erheblich über dem Durchschnitt liegende Qualifikation sowie über die notwendigen wissenschaftlichen Voraussetzungen für ein Doktorat.
 
 <sup>2</sup> Für einzelne Programme kann die Zulassung vom Nachweis ausreichender Sprachkenntnisse abhängig gemacht werden.
 
@@ -235,6 +235,10 @@ Module der Doktoratsstufe können einmal wiederholt werden, sofern das Modul wei
 
 <sup>2</sup> Allfällige Unstimmigkeiten bezüglich der neu ausgewiesenen Leistungen sind dem Dekanat innerhalb von 30 Tagen schriftlich anzuzeigen. Der Entscheid des Dekanats unterliegt dem Rekurs an die Rekurskommission der Zürcher Hochschulen.
 
+###### § 28a[^2] Prüfungseinsicht
+
+Zur Sicherstellung der Geheimhaltung von Prüfungsfragen können die Herausgabe der Prüfungsunterlagen und die Herstellung von Kopien oder Abschriften eingeschränkt oder verweigert sowie die Dauer der Einsichtnahme beschränkt werden.
+
 # VII. Anrechnung von Leistungen
 
 ###### § 29 Extern erbrachte Leistungen
@@ -263,7 +267,7 @@ Für das Absolvieren jedes Moduls ist eine Anmeldung erforderlich. Modalitäten 
 
 ###### § 33 Unvorhersehbare Verhinderung, Abbruch und unentschuldigtes Fernbleiben
 
-<sup>1</sup> Tritt vor Beginn einer Prüfung ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, reicht die Kandidatin oder der Kandidat dem Lehrbereichssekretariat unverzüglich ein schriftliches, begründetes Abmeldungsgesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die Kandidatin oder der Kandidat dies der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis beizulegen oder innerhalb von zwei Arbeitstagen dem Lehrbereichssekretariat nachzureichen. In Zweifelsfällen kann der Doktoratsausschuss eine Ärztin oder einen Arzt seines Vertrauens beiziehen.
+<sup>1</sup> Tritt vor Beginn einer Prüfung ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, reicht die Kandidatin oder der Kandidat dem Lehrbereichssekretariat unverzüglich ein schriftliches, begründetes Abmeldegesuch ein. Tritt ein solcher Verhinderungsgrund unmittelbar vor oder während einer Prüfung ein, so hat die Kandidatin oder der Kandidat dies der Prüferin oder dem Prüfer (bei Klausuren der Prüfungsaufsicht) schriftlich mitzuteilen. Werden medizinische Gründe geltend gemacht, ist ein ärztliches Zeugnis beizulegen. Das Abmeldegesuch bzw. die schriftliche Mitteilung ist umgehend zusammen mit den entsprechenden Bestätigungen dem Lehrbereichssekretariat nachzureichen. Die Einzelheiten regelt die Doktoratsordnung.[^3]
 
 <sup>2</sup> Die verspätete Geltendmachung von Gründen, die sich auf eine bereits abgelegte Prüfung beziehen, ist ausgeschlossen.
 
@@ -359,7 +363,7 @@ Für das Absolvieren jedes Moduls ist eine Anmeldung erforderlich. Modalitäten 
 
 <sup>1</sup> Die an der Verteidigung anwesenden Professorinnen und Professoren des Lehrbereichs legen anschliessend die endgültigen Noten in den Gutachten für die Dissertation, die Gesamtnote und das Prädikat für die Promotion fest. Bei den Gutachten bedürfen Abweichungen vom Notenvorschlag der Zustimmung der Person, die das Gutachten verfasst hat.
 
-<sup>2</sup> Die Gesamtnote ergibt sich aus dem gewichteten Durchschnitt der in den Gutachten vergebenen Noten für die Dissertation und der Note für die Verteidigung, gerundet auf eine Nachkommastelle. Dabei werden die Dissertation und die Verteidigung im Verhältnis von 2 :1 gewichtet.
+<sup>2</sup> Die Gesamtnote ergibt sich aus dem gewichteten Durchschnitt der in den Gutachten vergebenen Noten für die Dissertation und der Note für die Verteidigung, gerundet auf eine Nachkommastelle. Dabei werden die Dissertation und die Verteidigung im Verhältnis von 2:1 gewichtet.
 
 <sup>3</sup> Für die Gesamtnote wird ein Prädikat verliehen:
 
@@ -419,7 +423,7 @@ Der Diplomzusatz («Diploma supplement») ist eine standardisierte Erläuterung 
 
 ###### § 50 Anlass
 
-Für hervorragende Verdienste um die Informatik oder Wirtschaftsinformatik in theoretischer oder praktischer Beziehung kann die Fakultät die Würde der Doktorin oder des Doktors ehrenhalber (Doctor honoris causa, abgekürzt Dr. h. c.) verleihen.
+Für hervorragende Verdienste um die Informatik oder Wirtschaftsinformatik in theoretischer oder praktischer Beziehung kann die Fakultät die Würde der Doktorin oder des Doktors ehrenhalber (Doctor honoris causa, abgekürzt Dr. h.c.) verleihen.
 
 ###### § 51 Antrag
 
@@ -441,7 +445,7 @@ Fälle, die von dieser Promotionsverordnung nicht oder nicht ausreichend erfasst
 
 ###### § 54 Übergangs- und Übertrittsbestimmungen
 
-<sup>1</sup> Doktorierende, die noch nach der Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^2] ihr Doktorat absolvieren und vor dem Inkrafttreten dieser Promotionsverordnung begonnen haben, können ihr Doktorat noch bis spätestens 31. Juli 2013 nach PPO 2001 abschliessen.
+<sup>1</sup> Doktorierende, die noch nach der Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^4] ihr Doktorat absolvieren und vor dem Inkrafttreten dieser Promotionsverordnung begonnen haben, können ihr Doktorat noch bis spätestens 31. Juli 2013 nach PPO 2001 abschliessen.
 
 <sup>2</sup> Auf Antrag kann der Doktoratsausschuss Doktorierende des Doktoratsstudiums nach PPO 2001 zum Doktorat nach dieser Promotionsverordnung zulassen und gegebenenfalls bereits erbrachte curriculare Leistungen anrechnen.
 
@@ -451,7 +455,9 @@ Fälle, die von dieser Promotionsverordnung nicht oder nicht ausreichend erfasst
 
 <sup>1</sup> Die vorliegende Promotionsordnung tritt auf 1. Februar 2009 in Kraft.
 
-<sup>2</sup> Auf den gleichen Zeitpunkt werden die Bestimmungen für das Doktorat in Informatik und die Ehrenpromotion in der Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^2] aufgehoben. Sie gelten jedoch als Übergangsordnung für Studierende, welche das Doktorat vor dem Inkrafttreten dieser Promotionsverordnung begonnen haben, bis längstens 31. Juli 2013 weiter.
+<sup>2</sup> Auf den gleichen Zeitpunkt werden die Bestimmungen für das Doktorat in Informatik und die Ehrenpromotion in der Prüfungs- und Promotionsordnung für das Diplomstudium und das Doktorat in Informatik an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 26. Februar 2001 (PPO 2001)[^4] aufgehoben. Sie gelten jedoch als Übergangsordnung für Studierende, welche das Doktorat vor dem Inkrafttreten dieser Promotionsverordnung begonnen haben, bis längstens 31. Juli 2013 weiter.
 
 [^1]: OS 64, 90.
-[^2]: LS 415.423.2.
+[^2]: Eingefügt durch URB vom 23. Januar 2012 (OS 67, 131; ABl 2012, 125). In Kraft seit 1. Mai 2012.
+[^3]: Fassung gemäss URB vom 23. Januar 2012 (OS 67, 131; ABl 2012, 125). In Kraft seit 1. Mai 2012.
+[^4]: LS 415.423.2.
