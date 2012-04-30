@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "611"
 title: "Gesetz über Controlling und Rechnungslegung"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/128401/de"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/128404/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22892"
 format: "pdf"
 ---
@@ -26,8 +26,9 @@ Geltungsbereich
 a. die Steuerung von staatlichen Leistungen und Finanzen (Controlling),
 b. die Ausgaben und ihre Bewilligung,
 c. die Rechnungslegung.
-2 Es gilt für den Regierungsrat, die kantonale Verwaltung und,
-soweit dies andere Gesetze vorsehen, andere Behörden und Organisationen des kantonalen öffentlichen Rechts.14
+2 Es gilt für den Regierungsrat, die kantonale Verwaltung und, soweit
+dies andere Gesetze vorsehen, andere Behörden und Organisationen
+des kantonalen öffentlichen Rechts.14
 § 2.12 1 Verfassung und Gesetz binden die staatlichen Organe bei Allgemeine
 der Steuerung von Leistungen und Finanzen. Diese erfolgt nach den Grundsätze
 a. Grundsätze
@@ -45,7 +46,7 @@ ursachen, tragen in der Regel die zumutbaren Kosten.
 2 Bei der Kostenüberwälzung wird insbesondere auf die sozialen
 und wirtschaftlichen Verhältnisse Rücksicht genommen.
 
-1. 4. 09 - 64
+1. 7. 12 - 77
 
 1
 
@@ -58,20 +59,18 @@ c. Haushaltsgleichgewicht
 § 4.12 1 Die Rechnung ist mittelfristig auszugleichen. Massgebend
 ist die konsolidierte Erfolgsrechnung gemäss § 54.
 2 Ist der mittelfristige Ausgleich gefährdet, prüft der Regierungsrat
-die Ausgabenbedürfnisse erneut auf ihre sachliche und zeitliche Dringlichkeit. Er erstattet dem Kantonsrat Bericht und beantragt ihm Massnahmen zur dauerhaften Senkung der Ausgaben, insbesondere die
-Änderung von gesetzlichen Verpflichtungen.
-3 Weist die konsolidierte Rechnung einen Bilanzfehlbetrag aus,
-wird dieser jährlich um mindestens 20 Prozent abgetragen. Die
-entsprechenden Beträge werden in das Budget aufgenommen.
+die Ausgabenbedürfnisse erneut auf ihre sachliche und zeitliche Dringlichkeit. Er erstattet dem Kantonsrat Bericht und beantragt ihm Massnahmen zur dauerhaften Senkung der Ausgaben, insbesondere die Änderung von gesetzlichen Verpflichtungen.
+3 Weist die konsolidierte Rechnung einen Bilanzfehlbetrag aus, wird
+dieser jährlich um mindestens 20 Prozent abgetragen. Die entsprechenden Beträge werden in das Budget aufgenommen.
 
 d. Verbot der
 Zweckbindung
 von Hauptsteuern
 
-§ 5.12 Zur Deckung einzelner Ausgaben dürfen keine festen
-Anteile der Einkommens- und Vermögenssteuern der natürlichen
-Personen, der Ertrags- und Kapitalsteuern der juristischen Personen
-sowie der Erbschafts- und Schenkungssteuern verwendet werden.
+§ 5.12 Zur Deckung einzelner Ausgaben dürfen keine festen Anteile
+der Einkommens- und Vermögenssteuern der natürlichen Personen,
+der Ertrags- und Kapitalsteuern der juristischen Personen sowie der
+Erbschafts- und Schenkungssteuern verwendet werden.
 
 B. Controlling
 I. Allgemeines
@@ -143,12 +142,11 @@ Leistungsdie Aufgaben der Leistungsgruppe und die Rahmenbedingungen der
 gruppen
 der Aufgabenerfüllung,
 die angestrebten Wirkungen und Leistungen samt Beurteilungskriterien (Indikatoren),
-die Leistungen vergleichbarer Leistungserbringer, soweit dies
-zweckmässig und mit verhältnismässigem Aufwand möglich ist,
+die Leistungen vergleichbarer Leistungserbringer, soweit dies zweckmässig und mit verhältnismässigem Aufwand möglich ist,
 die Entwicklungsschwerpunkte,
 die benötigten finanziellen Mittel.
 
-1. 4. 09 - 64
+1. 7. 12 - 77
 
 3
 
@@ -156,9 +154,8 @@ die benötigten finanziellen Mittel.
 
 Gesetz über Controlling und Rechnungslegung (CRG)
 
-2 Erbringt eine Leistungsgruppe ausschliesslich finanzielle Leistungen, hat sie eine blosse Verrechnungsfunktion oder werden deren
-Wirkungen bei anderen Leistungsgruppen dargestellt, werden einzig
-die benötigten finanziellen Mittel ausgewiesen.
+2 Erbringt eine Leistungsgruppe ausschliesslich finanzielle Leistungen, hat sie eine blosse Verrechnungsfunktion oder werden deren Wirkungen bei anderen Leistungsgruppen dargestellt, werden einzig die
+benötigten finanziellen Mittel ausgewiesen.
 
 Verfahren
 
@@ -181,7 +178,8 @@ Planjahr des KEF.
 Inhalt
 
 § 15.12 1 Das Budget enthält die Leistungsgruppenbudgets mit je
-einem Budgetkredit der Erfolgsrechnung und der Investitionsrechnung sowie Indikatoren.
+einem Budgetkredit der Erfolgsrechnung und der Investitionsrechnung
+sowie Indikatoren.
 2 Der Budgetkredit der Erfolgsrechnung wird als Saldo zwischen
 Aufwand und Ertrag angegeben. Aufwand und Ertrag werden separat
 ausgewiesen. Einlagen in Fonds, Entnahmen aus Fonds sowie kantonale Erträge zum Ausgleich der Erfolgsrechnung werden nicht eingerechnet.
@@ -227,14 +225,13 @@ werden.
 
 Budgetkredite dürfen grundsätzlich nicht überschritten Grundsatz
 
-§ 21.12 1 Der Regierungsrat kann dem Kantonsrat einen Nach- Nachtragskredite
-tragskredit beantragen, wenn ein Budgetkredit nicht ausreicht.
-2 Nachtragskreditbegehren unterhalb der Beträge gemäss § 18
-Abs. 2 sind nicht zulässig.
+§ 21.12 1 Der Regierungsrat kann dem Kantonsrat einen Nachtrags- Nachtragskredite
+kredit beantragen, wenn ein Budgetkredit nicht ausreicht.
+2 Nachtragskreditbegehren unterhalb der Beträge gemäss § 18 Abs. 2
+sind nicht zulässig.
 § 22.12 1 Der Regierungsrat kann in folgenden Fällen Kreditüber- Kreditüberschreitungen
 schreitungen bewilligen:
-a. bei dringlichen Vorhaben, wenn der Aufschub für den Kanton
-nachteilige Folgen hätte,
+a. bei dringlichen Vorhaben, wenn der Aufschub für den Kanton nachteilige Folgen hätte,
 b. wenn das Bundesrecht eine Ausgabe zwingend vorschreibt,
 c. gestützt auf einen rechtskräftigen Entscheid eines Gerichts,
 d. für durchlaufende Beiträge,
@@ -243,7 +240,7 @@ e. für Abschreibungen sowie Wertberichtigungen.
 innerhalb des bewilligten Budgetkredits unverhältnismässige Folgen
 hätte.
 
-1. 4. 09 - 64
+1. 7. 12 - 77
 
 5
 
@@ -256,32 +253,31 @@ Gesetz über Controlling und Rechnungslegung (CRG)
 IV. Rücklagen und Kreditübertragung
 Rücklagen
 
-§ 23.12 1 Schliesst eine Leistungsgruppe auf Grund effizienter
-Leistungserbringung besser ab als budgetiert, kann der Regierungsrat
-für sie einen angemessenen Teil der Saldodifferenz als Rücklage beantragen. Entsprechende Begehren sind zu begründen.
+§ 23.12 1 Schliesst eine Leistungsgruppe auf Grund effizienter Leistungserbringung besser ab als budgetiert, kann der Regierungsrat für
+sie einen angemessenen Teil der Saldodifferenz als Rücklage beantragen. Entsprechende Begehren sind zu begründen.
 2 Der Kantonsrat beschliesst über den Antrag des Regierungsrates
 im Rahmen der Behandlung des Geschäftsberichts.
 3 Der Regierungsrat regelt die Verwendung und die Auflösung von
-Rücklagen. Er sorgt dafür, dass die Rücklagen eine angemessene
-Höhe nicht übersteigen.
+Rücklagen. Er sorgt dafür, dass die Rücklagen eine angemessene Höhe
+nicht übersteigen.
 
 Ausserordentliche Rücklagen
 
-§ 24 .12 1 Setzt sich eine Leistungsgruppe aus mehreren Organisationseinheiten zusammen und erbringt eine von diesen eine besonders
-effiziente Leistung, so kann der Regierungsrat für sie eine ausserordentliche Rücklage beantragen, selbst wenn die gesamte Leistungsgruppe nicht besser abschneidet als budgetiert.
+§ 24.12 1 Setzt sich eine Leistungsgruppe aus mehreren Organisationseinheiten zusammen und erbringt eine von diesen eine besonders
+effiziente Leistung, so kann der Regierungsrat für sie eine ausserordentliche Rücklage beantragen, selbst wenn die gesamte Leistungsgruppe
+nicht besser abschneidet als budgetiert.
 2 Der Regierungsrat regelt die Einzelheiten.
 3 Der Kantonsrat beschliesst über den Antrag des Regierungsrates
 zusammen mit den Rücklagen gemäss § 23.
 
 Kreditübertragung
 
-§ 25.12 1 Kann ein Vorhaben innerhalb der Rechnungsperiode
-nicht abgeschlossen werden, können die im Budgetkredit dafür eingestellten, noch nicht beanspruchten Mittel auf die neue Rechnung
-übertragen werden.
+§ 25.12 1 Kann ein Vorhaben innerhalb der Rechnungsperiode nicht
+abgeschlossen werden, können die im Budgetkredit dafür eingestellten, noch nicht beanspruchten Mittel auf die neue Rechnung übertragen werden.
 2 Bestand und Veränderungen von Kreditübertragungen werden
 mit dem Geschäftsbericht dem Kantonsrat zur Kenntnis gebracht.
-3 Übertragene Kredite dürfen nur für das ursprünglich vorgesehene Vorhaben verwendet werden. Wird dieses mit anderen Mitteln
-finanziert oder nicht weiterverfolgt, verfällt die Kreditübertragung.
+3 Übertragene Kredite dürfen nur für das ursprünglich vorgesehene
+Vorhaben verwendet werden. Wird dieses mit anderen Mitteln finanziert oder nicht weiterverfolgt, verfällt die Kreditübertragung.
 4 Der Regierungsrat regelt die Einzelheiten.
 
 6
@@ -291,8 +287,8 @@ Gesetz über Controlling und Rechnungslegung (CRG)
 611
 
 V. Berichterstattung
-§ 26.12 1 Der Regierungsrat erstellt zweimal jährlich einen ZwischenZwischenbericht über die finanzielle Entwicklung des Kantons, bedeu- bericht
-tende Veränderungen in der Leistungsentwicklung sowie über Kreditüberschreitungen und Nachtragskredite.
+§ 26.12 1 Der Regierungsrat erstellt zweimal jährlich einen Zwi- Zwischenschenbericht über die finanzielle Entwicklung des Kantons, bedeutende bericht
+Veränderungen in der Leistungsentwicklung sowie über Kreditüberschreitungen und Nachtragskredite.
 2 Er leitet die Zwischenberichte dem Kantonsrat zur Kenntnisnahme
 zu und unterbreitet diesem Vorschläge zur nachhaltigen Senkung des
 Aufwands.
@@ -311,15 +307,16 @@ VI. Kosten-Leistungs-Rechnung
 § 28.12 1 In den Leistungsgruppen werden Aufwände und Erträge Allgemeines
 in einer Kosten-Leistungs-Rechnung den Leistungen zugeordnet. Der
 Regierungsrat kann Ausnahmen festlegen.
-2 Die Kosten-Leistungs-Rechnung unterstützt die operative Führung und liefert Grundlagen für die Erarbeitung und die Beurteilung
-von Budget und Rechenschaftsablage.
+2 Die Kosten-Leistungs-Rechnung unterstützt die operative Führung
+und liefert Grundlagen für die Erarbeitung und die Beurteilung von
+Budget und Rechenschaftsablage.
 § 29.12 1 Interne Verrechnungen sind Gutschriften und Belastun- Interne
 Verrechnungen
 gen zwischen Leistungsgruppen für intern erbrachte Leistungen.
 2 Sie werden vorgenommen, wenn sie für die Aufwand- und Ertragsbestimmung oder die wirtschaftliche Leistungserbringung wesentlich
 sind.
 
-1. 4. 09 - 64
+1. 7. 12 - 77
 
 7
 
@@ -393,14 +390,11 @@ des Zeitpunktes ihrer Vornahme oder anderer wesentlicher Umstände gebundene
 Ausgaben
 eine verhältnismässig grosse Handlungsfreiheit besteht.
 2 Eine Ausgabe gilt jedoch als gebunden, wenn
-a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwingend erforderlich ist und namentlich der Beschaffung
-und Erneuerung der für die Verwaltungstätigkeit erforderlichen
-personellen und sachlichen Mittel dient,
+a. sie zur Erfüllung von gesetzlich vorgeschriebenen Verwaltungsaufgaben zwingend erforderlich ist und namentlich der Beschaffung und Erneuerung der für die Verwaltungstätigkeit erforderlichen personellen und sachlichen Mittel dient,
 b. sie zur Erhaltung und zeitgemässen Ausstattung der vorhandenen
 Bausubstanz nötig ist,
-c. sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden,
-d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines
-Vorhabens betrifft.
+c.15 sie für Mietverträge erforderlich ist, die zwecks Erfüllung staatlicher Aufgaben abgeschlossen werden; vorbehalten bleiben Finanzierungsleasinggeschäfte,
+d. sie die Planungs- und Projektierungskosten zur Vorbereitung eines Vorhabens betrifft.
 § 38.12 1 Der Verpflichtungskredit ist die Ermächtigung, für ein Verpflichtungsbestimmtes Vorhaben und bis zu einer bestimmten Summe finanzielle kredit
 a. Zweck
 Verpflichtungen einzugehen.
@@ -410,7 +404,7 @@ wenn er unter dem Vorbehalt bestimmter finanzieller Beiträge bewilligt wird.
 4 Verpflichtungskredite können eine Bestimmung enthalten, wonach
 sich die bewilligte Ausgabe der Teuerung anpasst (Preisstandsklausel).
 
-1. 4. 09 - 64
+1. 7. 12 - 77
 
 9
 
@@ -425,9 +419,8 @@ a. bei einem Einzelvorhaben als Objektkredit,
 b. bei einem Programm als Rahmenkredit für die gesamten Ausgaben
 und als Objektkredite für die Ausgaben der einzelnen Teile des
 Programms.
-2 Der Regierungsrat entscheidet über die Aufteilung eines Rahmenkredits in einzelne Objektkredite. Der Kantonsrat kann sich bei
-der Bewilligung eines Rahmenkredits die Aufteilung in einzelne
-Objektkredite vorbehalten.
+2 Der Regierungsrat entscheidet über die Aufteilung eines Rahmenkredits in einzelne Objektkredite. Der Kantonsrat kann sich bei der
+Bewilligung eines Rahmenkredits die Aufteilung in einzelne Objektkredite vorbehalten.
 
 c. Grundsatz der
 Einheit
@@ -439,14 +432,14 @@ d. Zusatzkredit
 
 § 41.12 1 Reicht ein Verpflichtungskredit nicht aus, um ein Vorhaben zu verwirklichen, ist ein Entscheid zur Herabsetzung der Leistung
 oder vor dem Eingehen neuer finanzieller Verpflichtungen ein Zusatzkredit einzuholen.
-2 Über den Zusatzkredit entscheidet der Kantonsrat. Bei dringlichen Vorhaben entscheidet der Regierungsrat. Er informiert den
-Kantonsrat unverzüglich.
+2 Über den Zusatzkredit entscheidet der Kantonsrat. Bei dringlichen
+Vorhaben entscheidet der Regierungsrat. Er informiert den Kantonsrat unverzüglich.
 
 e. Kürzung und
 Aufhebung
 
-§ 42.12 Wird ein vom Kantonsrat oder von den Stimmberechtigten bewilligter Verpflichtungskredit nicht beansprucht, entscheidet
-über seine Kürzung oder Aufhebung
+§ 42.12 Wird ein vom Kantonsrat oder von den Stimmberechtigten bewilligter Verpflichtungskredit nicht beansprucht, entscheidet über
+seine Kürzung oder Aufhebung
 a. der Kantonsrat auf Antrag des Regierungsrates, sofern die Herabsetzung die Grenze des fakultativen Finanzreferendums übersteigt,
 b. der Regierungsrat in den übrigen Fällen.
 
@@ -500,10 +493,12 @@ den Anhang.
 
 § 49.12 1 Die Bilanz enthält auf der Aktivseite die Vermögens- Bilanz
 werte, auf der Passivseite die Verpflichtungen und das Eigenkapital.
-2 Die Vermögenswerte werden gegliedert in Finanz- und Verwaltungsvermögen. Das Finanzvermögen besteht aus jenen Vermögenswerten, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung veräussert werden können. Das Verwaltungsvermögen umfasst
-jene Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung dienen.
+2 Die Vermögenswerte werden gegliedert in Finanz- und Verwaltungsvermögen. Das Finanzvermögen besteht aus jenen Vermögenswerten, die ohne Beeinträchtigung der öffentlichen Aufgabenerfüllung
+veräussert werden können. Das Verwaltungsvermögen umfasst jene
+Vermögenswerte, die unmittelbar der öffentlichen Aufgabenerfüllung
+dienen.
 3 Fonds werden dem Eigen- oder Fremdkapital zugerechnet.
-1. 4. 09 - 64
+1. 7. 12 - 77
 
 11
 
@@ -513,8 +508,8 @@ Gesetz über Controlling und Rechnungslegung (CRG)
 
 Erfolgsrechnung
 
-§ 50.12 1 Die Erfolgsrechnung enthält den Aufwand und den
-Ertrag einer Rechnungsperiode. Der Saldo verändert das Eigenkapital.
+§ 50.12 1 Die Erfolgsrechnung enthält den Aufwand und den Ertrag
+einer Rechnungsperiode. Der Saldo verändert das Eigenkapital.
 2 Die Gliederung erfolgt nach Aufwand- und Ertragsarten.
 3 Die Erfolgsrechnung enthält:
 a. das Ergebnis aus betrieblicher Tätigkeit,
@@ -536,20 +531,24 @@ Verwendung der Geldmittel. Sie ist nach betrieblicher Tätigkeit, Investitions- 
 
 Anhang
 
+a.
+b.
+c.
+d.
+
 § 53.12 Der Anhang der Jahresrechnung
-a. nennt das für die Rechnungslegung angewandte Regelwerk und
+nennt das für die Rechnungslegung angewandte Regelwerk und
 begründet Abweichungen,
-b. fasst die Rechnungslegungsgrundsätze einschliesslich die wesentlichen Bilanzierungs- und Bewertungsgrundsätze zusammen,
-c. bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
-d. enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung sind.
+fasst die Rechnungslegungsgrundsätze einschliesslich die wesentlichen Bilanzierungs- und Bewertungsgrundsätze zusammen,
+bezeichnet die von der Jahresrechnung erfassten Organisationseinheiten,
+enthält zusätzliche Angaben, die für die Beurteilung der Vermögens-, Finanz- und Ertragslage von Bedeutung sind.
 
 III. Konsolidierte Rechnung
 § 54.12 1 Die konsolidierte Rechnung umfasst:
 a. den Regierungsrat und die Verwaltung gemäss § 47,
 b. die Rechtspflege sowie die kantonalen Behörden, die von der
 Jahresrechnung nicht erfasst sind,
-c. Anstalten und weitere Organisationen, denen der Kanton wesentliche Betriebsbeiträge leistet und die er gleichzeitig wesentlich
-beeinflussen kann.
+c. Anstalten und weitere Organisationen, denen der Kanton wesentliche Betriebsbeiträge leistet und die er gleichzeitig wesentlich beeinflussen kann.
 
 12
 
@@ -565,9 +564,8 @@ erlassen, soweit das für die konsolidierte Rechnung erforderlich ist.
 
 IV. Bilanzierung und Bewertung
 § 55.12 1 Vermögensteile werden aktiviert, wenn
-Bilanzierungsa. sie einen künftigen wirtschaftlichen Nutzen hervorbringen oder grundsätze
-ihre Nutzung zur Erfüllung öffentlicher Aufgaben vorgesehen ist
-und
+Bilanzierungsa. sie einen künftigen wirtschaftlichen Nutzen hervorbringen oder ihre grundsätze
+Nutzung zur Erfüllung öffentlicher Aufgaben vorgesehen ist und
 b. deren Wert verlässlich ermittelt werden kann.
 2 Verpflichtungen werden passiviert, wenn deren Ursprung in einem
 Ereignis der Vergangenheit liegt, ein Mittelabfluss zur Erfüllung sicher
@@ -585,7 +583,7 @@ Nutzungsdauer berücksichtigt.
 3 Ist auf einer Position des Verwaltungsvermögens eine dauernde
 Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.
 
-1. 4. 09 - 64
+1. 7. 12 - 77
 
 13
 
@@ -613,8 +611,7 @@ und Staatskanzlei
 verantwortlich für:
 a. die bestimmungsgemässe Verwendung der Kredite,
 b. die Geltendmachung finanzieller Ansprüche gegenüber Dritten,
-c. die vorschriftsgemässe Belegerstellung, Belegarchivierung und
-Inventarführung, soweit keine andere Stelle damit beauftragt ist,
+c. die vorschriftsgemässe Belegerstellung, Belegarchivierung und Inventarführung, soweit keine andere Stelle damit beauftragt ist,
 d. Bereitstellung der Unterlagen und Abrechnungen für die Rechnungslegung.
 
 Einzelne
@@ -673,7 +670,7 @@ für die Rechnungslegung 2008 bis zur Genehmigung der Rechnung
 2008 durch den Kantonsrat weiter.
 Die mit dem CRG, der Rechnungslegungsverordnung vom 29. August 2007 und der Finanzcontrollingverordnung vom 5. März 2008 aufgehobenen Erlasse werden am 1. Juli 2009 aus der Loseblattsammlung
 entfernt.
-1. 4. 09 - 64
+1. 7. 12 - 77
 
 15
 
@@ -705,6 +702,8 @@ gesetzt auf 1. April 2008 (OS 63, 134).
 Kraft seit 1. April 2009.
 14 Fassung gemäss G vom 24. November 2008 (OS 64, 111; ABl 2008, 405). In
 Kraft seit 1. April 2009.
+15 Fassung gemäss G vom 31. Oktober 2011 (OS 67, 136; ABl 2010, 2079). In
+Kraft seit 1. Mai 2012.
 2
 
 16
