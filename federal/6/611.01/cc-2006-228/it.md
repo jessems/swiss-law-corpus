@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Ordinanza del 5 aprile 2006 sulle finanze della Confederazione (OFC)"
 short: "OFC"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20120101-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle finanze della Confederazione
 611.01
 
 (OFC)
-del 5 aprile 2006 (Stato 1° gennaio 2012)
+del 5 aprile 2006 (Stato 1° maggio 2012)
 
 Il Consiglio federale svizzero,
 vista la legge federale del 7 ottobre 20051 sulle finanze della Confederazione (LFC),
@@ -952,16 +952,24 @@ prestazione.
 centro di prestazioni di servizi dell’Amministrazione federale.
 Art. 37b22
 
-Approvazione elettronica e autorizzazione all’interno
-dell’Amministrazione
-(art. 39 LFC)
+Approvazione e autorizzazione per via elettronica del traffico dei
+pagamenti all’interno dell’Amministrazione
 
-1 L’approvazione e l’autorizzazione per via elettronica di giustificativi contabili,
+L’approvazione e l’autorizzazione per via elettronica di giustificativi contabili,
+mandati di pagamento e rimunerazioni all’interno dell’Amministrazione sono equiparate alla firma autografa se:
+a.
 
-mandati di pagamento e rimunerazioni all’interno dell’Amministrazione sono equiparate alla firma autografa.
-2 L’Amministrazione delle finanze emana istruzioni sulle esigenze tecniche d’intesa
+l’identificazione, l’autenticazione e l’autorizzazione delle persone che concedono approvazioni e autorizzazioni sono garantite;
 
-con l’Organo strategia informatica della Confederazione e il Controllo delle finanze.
+b.
+
+la procedura di approvazione è documentata; e
+
+c.
+
+l’integrità dei dati riguardanti i giustificativi registrati e della procedura di
+approvazione documentata è assicurata.
+
 Art. 38
 
 Competenze in materia di giustificativi e di mandati di pagamento
@@ -978,9 +986,9 @@ b.
 il rilascio e la firma di mandati di pagamento.
 
 2 Per i mandati di pagamento, i nomi, le firme e le identificazioni elettroniche delle
-
 persone autorizzate a firmare devono essere comunicati all’Amministrazione delle
 finanze.
+
 Art. 39
 
 Firma e conferma dei conti annui
@@ -990,10 +998,6 @@ Firma e conferma dei conti annui
 
 della propria unità amministrativa, con conto economico e bilancio, e li consegnano
 all’Amministrazione delle finanze e al Controllo delle finanze.
-2 Il capo del Dipartimento federale delle finanze (Dipartimento delle finanze) e il
-
-direttore dell’Amministrazione delle finanze confermano al Controllo delle finanze
-che il conto annuale della Confederazione è redatto e chiuso conformemente alle
 
 21
 22
@@ -1001,12 +1005,17 @@ che il conto annuale della Confederazione è redatto e chiuso conformemente alle
 14
 
 Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Introdotto dal n. I dell’O del 5 dic. 2008 (RU 2008 6455). Nuovo testo giusta il n. I dell'O
+del 21 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1599).
 
 Finanze della Confederazione. O
 
 611.01
 
+2 Il capo del Dipartimento federale delle finanze (Dipartimento delle finanze) e il
+
+direttore dell’Amministrazione delle finanze confermano al Controllo delle finanze
+che il conto annuale della Confederazione è redatto e chiuso conformemente alle
 prescrizioni legali e che espone la situazione reale inerente al patrimonio, alle finanze e ai ricavi.
 
 Sezione 4: Trasparenza dei costi
@@ -1614,16 +1623,48 @@ di pagamento con doppia firma; nel caso di rappresentanze all’estero, l’Ammi
 3 Le unità amministrative sono tenute ad adempiere tempestivamente i loro obblighi
 
 di pagamento.
+Art. 65a29
+
+Approvazione e autorizzazione per via elettronica di pagamenti a
+destinatari esterni all’Amministrazione
+
+L’approvazione e l’autorizzazione per via elettronica di pagamenti a destinatari
+esterni all’Amministrazione sono equiparate alla firma autografa se:
+a.
+
+l’identificazione, l’autenticazione e l’autorizzazione delle persone che concedono le approvazioni e le autorizzazioni sono garantite;
+
+b.
+
+la procedura di approvazione è documentata; e
+
+c.
+
+l’integrità dei dati riguardanti i giustificativi registrati e della procedura di
+approvazione documentata è assicurata.
+
 Art. 66
 
 Gestione della cassa
 (art. 57 e 59 cpv. 1 LFC)
 
 1 Se il funzionamento regolare dell’esercizio lo esige, le unità amministrative sono
+
 autorizzate a tenere proprie casse. L’Amministrazione delle finanze concede gli
 anticipi di cassa necessari.
 2 L’avere in cassa è limitato allo stretto necessario. Tutte le liquidità devono essere
 custodite al sicuro.
+
+29
+
+Introdotto dal n. I dell'O del 21 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1599).
+
+23
+
+611.01
+
+Gestione finanziaria
+
 3 Nelle casseforti della Confederazione non possono essere custoditi valori patrimo-
 
 niali privati; sono salvi i depositi di associazioni e comitati del personale federale,
@@ -1636,18 +1677,7 @@ Termini di pagamento e diffide
 (art. 57 LFC)
 
 I termini di pagamento e le diffide sono retti dall’articolo 12 capoversi 2–4
-dell’ordinanza generale dell’8 settembre 200429 sugli emolumenti.
-
-29
-
-RS 172.041.1
-
-23
-
-611.01
-
-Gestione finanziaria
-
+dell’ordinanza generale dell’8 settembre 200430 sugli emolumenti.
 Art. 68
 
 Servizio centrale d’incasso
@@ -1682,6 +1712,16 @@ all’esecuzione per crediti della Confederazione.
 
 o contro di essa incombono all’Amministrazione delle finanze.
 
+30
+
+24
+
+RS 172.041.1
+
+Finanze della Confederazione. O
+
+611.01
+
 Sezione 3: Tesoreria
 Art. 70
 
@@ -1695,7 +1735,7 @@ Confederazione.
 
 collocati presso la Confederazione, sempre che non siano già stabiliti in leggi, ordinanze o contratti. Al riguardo, tiene conto della situazione del mercato, come anche
 del tipo e della durata degli averi.
-Art. 70a30
+Art. 70a31
 
 Rischi di cambio
 (art. 60 LFC)
@@ -1705,16 +1745,8 @@ Rischi di cambio
 estera, di regola l’Amministrazione delle finanze garantisce il rischio di cambio
 qualora:
 a.
-30
-
-24
 
 i pagamenti complessivi superino il valore di 50 milioni di franchi;
-Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
-
-Finanze della Confederazione. O
-
-611.01
 
 b.
 
@@ -1750,7 +1782,17 @@ deve essere resa credibile.
 3 I titoli devono però essere incassati entro 20 anni; i tagliandi d’interesse, entro
 
 10 anni dopo l’esigibilità.
+
+31
+
+Introdotto dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+
+25
+
+611.01
 Art. 72
+
+Gestione finanziaria
 
 Cassa di risparmio del personale federale
 (art. 60 LFC)
@@ -1780,13 +1822,6 @@ Investimenti
 
 importo fisso, segnatamente averi bancari, prestiti obbligazionari (compresi quelli
 con diritti di conversione o di opzione) o riconoscimenti di debito, indipendentemente dal fatto che siano o no certificati da titoli.
-
-25
-
-611.01
-
-Gestione finanziaria
-
 2 L’investimento in fondi obbligazionari è autorizzato se gli attivi dei fondi sono
 investiti esclusivamente in crediti di cui al capoverso 1.
 3 I ricavi da investimenti sono incassati esclusivamente dall’Amministrazione delle
@@ -1803,6 +1838,8 @@ Esecuzione
 
 nanza.
 2 Essa emana istruzioni segnatamente:
+
+26
 
 a.
 
@@ -1825,8 +1862,12 @@ e.
 
 per il sistema di controllo interno (art. 36 cpv. 2);
 
-f.31 i limiti di tolleranza, le esigenze tecniche relative all’approvazione e
-all’autorizzazione per via elettronica (art. 37 cpv. 3 e 37b);
+Finanze della Confederazione. O
+
+611.01
+
+f.32 per i limiti di tolleranza e le esigenze tecniche relative all’approvazione e
+all’autorizzazione per via elettronica (art. 37 cpv. 3, 37b e 65a);
 g.
 
 per la rimunerazione tra unità amministrative (art. 41);
@@ -1838,27 +1879,24 @@ GEMAP (art. 48);
 
 i.
 
-sui requisiti formali relativi alla costituzione e alla gestione delle garanzie
+per i requisiti formali relativi alla costituzione e alla gestione delle garanzie
 (art. 49);
 
 j.
 
 per l’assunzione del rischio e la liquidazione dei danni (art. 50 cpv. 3);
 
-k.32 la conclusione di contratti di leasing (art. 52 cpv. 2) e la collaborazione con
-privati (art. 52a cpv. 2);
+k.33
+
+per la conclusione di contratti di leasing (art. 52 cpv. 2) e la collaborazione
+con privati (art. 52a cpv. 2);
+
 l.
 
-per l’ammissibilità di iscrizioni collettive all’attivo e al passivo (art. 55
-cpv. 3);
+per l’ammissibilità di iscrizioni collettive all’attivo e al passivo
+(art. 55 cpv. 3);
 
 m. per i principi e le dimensioni di valutazione (art. 57 cpv. 2);
-
-31
-32
-
-26
-
 n.
 
 per gli ammortamenti e le rettificazioni di valore (art. 59);
@@ -1867,60 +1905,41 @@ o.
 
 per la pubblicazione nell’allegato al conto annuale (art. 60);
 
-Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6455).
-Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6455).
-
-Finanze della Confederazione. O
-
-611.01
-
-obis.33 il rapporto sul consuntivo consolidato (art. 64d);
+obis.34per il rapporto sul consuntivo consolidato (art. 64d);
 p.
 
 per l’incasso e l’esecuzione forzata (art. 67–69);
 
-q. 34
-
-la garanzia dei rischi di cambio (art. 70a).
-
+q. 35 per la garanzia dei rischi di cambio (art. 70a).
 Art. 76
 
 Diritto previgente: abrogazione
 
-L’ordinanza dell’11 giugno 199035 sulle finanze della Confederazione è abrogata.
+L’ordinanza dell’11 giugno 199036 sulle finanze della Confederazione è abrogata.
 Art. 77
 
 Modifica del diritto vigente
 
-...36
+...37
 Art. 78
 
 Disposizione transitoria
 
-L’ordinanza dell’11 giugno 199037 sulle finanze della Confederazione continua ad
+L’ordinanza dell’11 giugno 199038 sulle finanze della Confederazione continua ad
 applicarsi:
-a.
 
-all’esecuzione dell’ultimo preventivo deciso prima dell’entrata in vigore della legge del 7 ottobre 2005 sulle finanze della Confederazione, incluse le relative aggiunte;
-
-b.
-
-alla preparazione, presentazione e approvazione del rispettivo consuntivo.
-
-Art. 79
-
-Entrata in vigore
-
-La presente ordinanza entra in vigore il 1° maggio 2006.
-
+32
 33
 34
 35
 36
 37
+38
 
+Nuovo testo giusta il n. I dell'O del 21 mar. 2012, in vigore dal 1° mag. 2012
+(RU 2012 1599).
+Nuovo testo giusta il n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6455).
 Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 Introdotta dal n. I dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
 [RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
@@ -1935,7 +1954,27 @@ La mod. può essere consultata alla RU 2006 1295.
 
 Gestione finanziaria
 
-Allegato 138
+a.
+
+all’esecuzione dell’ultimo preventivo deciso prima dell’entrata in vigore della legge del 7 ottobre 2005 sulle finanze della Confederazione, incluse le relative aggiunte;
+
+b.
+
+alla preparazione, presentazione e approvazione del rispettivo consuntivo.
+
+Art. 79
+
+Entrata in vigore
+
+La presente ordinanza entra in vigore il 1° maggio 2006.
+
+28
+
+611.01
+
+Finanze della Confederazione. O
+
+Allegato 139
 (art. 33)
 
 Piano contabile generale della Confederazione (articolazione per tipi)
@@ -1953,9 +1992,9 @@ breve termine
 107
 109
 
-38
+39
 
-28
+29
 
 2
 
@@ -1974,9 +2013,9 @@ Limitazione
 205 Accantonamenti a
 contabile attiva
 breve termine
-206 Impegni finanziari a
-Investimenti finanlungo termine
+Investimenti finan206 Impegni finanziari a
 ziari a lungo termine
+lungo termine
 Crediti verso fondi a 208 Accantonamenti a
 lungo termine
 destinazione vincolata nel capitale di terzi
@@ -2082,11 +2121,12 @@ Partecipazioni
 Alienazione di
 partecipazioni
 
-Nuovo testo giusta il n. II cpv. 1 dell’O del 5 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6455).
+Nuovo testo giusta il n. II cpv. 1 dell’O del 5 dic. 2008 (RU 2008 6455). Aggiornato dal n. II cpv. 1 dell'O del 21 mar. 2012, in vigore dal 1° mag. 2012
+(RU 2012 1599).
 
 611.01
 
-Finanze della Confederazione. O
+Gestione finanziaria
 
 Bilancio
 1
@@ -2105,7 +2145,7 @@ immateriali
 144 Mutui
 145 Partecipazioni
 
-29
+30
 
 2
 
@@ -2171,8 +2211,9 @@ proprio
 35
 292 Riserve da
 preventivo globale
-295 Riserve di rivaluta- 36
-zione
+...
+...
+36
 296 Riserve di nuove
 valutazioni
 299 Eccedenza/disavanzo 38
@@ -2200,9 +2241,9 @@ straordinari
 
 611.01
 
-Gestione finanziaria
+Finanze della Confederazione. O
 
-Allegato 239
+Allegato 240
 (art. 53 cpv. 2)
 
 Deroghe del conto della Confederazione agli IPSAS
@@ -2257,9 +2298,8 @@ delle operazioni finanziarie straordinarie (art. 7 LFC).
 
 15
 
-Strumenti finanziari: pubblicazione ed esposizione in bilancio
-
-15
+Strumenti finanziari: pubblicazio- 15
+ne ed esposizione in bilancio
 
 Espressione al netto: nel finanziamento di terzi aggio e disaggio
 vengono reciprocamente compensati e contabilizzati come spese o
@@ -2285,16 +2325,17 @@ secondo il principio della conformità temporale (Accrual Accounting).
 18.1 I dati sui settori di compiti si
 basano sull’ottica di finanziamento.
 
-39
-
-30
+40
 
 Nuovo testo giusta il n. II cpv. 1 dell’O del 5 dic. 2008 (RU 2008 6455). Aggiornato dal
-n. I dell’O del 20 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 445).
+n. I dell’O del 20 gen. 2010 (RU 2010 445) e dal n. II cpv. 2 dell'O del 21 mar. 2012, in
+vigore dal 1° mag. 2012 (RU 2012 1599).
+
+31
 
 611.01
 
-Finanze della Confederazione. O
+Gestione finanziaria
 
 N.
 
@@ -2344,8 +2385,8 @@ esposti nell’allegato al conto
 annuale negli impegni eventuali
 (rinuncia all’iscrizione a bilancio).
 
-Norme di riferimento complementari del conto
-della Confederazione
+Conto della Confederazione: norme di riferimento
+complementari
 Oggetto
 
 Norma di riferimento
@@ -2355,53 +2396,35 @@ Stato
 Valutazione degli strumenti
 finanziari in generale
 
-Direttive del 14 dicembre
-1994 della Commissione
-federale delle banche40 concernenti le prescrizioni
-sull’allestimento dei conti
-articoli 23–27 OBCR (PACCFB)
+Direttive della Commissione
+federale delle banche41 del
+14 dicembre 1994 sulle
+prescrizioni concernenti
+l’allestimento dei conti
+(art. 23–27 OBCR)
+(DAC-CFB)
 
 25 marzo 2004
 
-Voci contabili strategiche
-nel settore degli strumenti
+Posizioni strategiche nel
+settore degli strumenti
 finanziari derivati
 
-Numero 23b PAC-CFB
+Numero 23b DAC-CFB
 
 31 dicembre 1996
 
-40
-
-Ora: Autorità federale di vigilanza sui mercati finanziari.
-
-31
-
-611.01
-
-Gestione finanziaria
-
-Oggetto
-
-Norma di riferimento
-
-Stato
-
-Valutazione degli investimenti immateriali
-
-International Accounting
-Standards (IAS) 38, valori
-patrimoniali immateriali
-
-31 marzo 2004
+41
 
 32
+
+Ora: Autorità federale di vigilanza sui mercati finanziari.
 
 611.01
 
 Finanze della Confederazione. O
 
-Allegato 341
+Allegato 342
 (art. 64c cpv. 2)
 
 Deroghe del consuntivo consolidato della Confederazione
@@ -2464,10 +2487,11 @@ nel consolidamento secondo il
 metodo equity (capitale proprio
 proporzionale).
 
-41
+42
 
 Introdotto dal n. II cpv. 2 dell’O del 5 dic. 2008 (RU 2008 6455). Aggiornato dal n. I
-dell’O del 20 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 445).
+dell’O del 20 gen. 2010 (RU 2010 445) e dal n. II cpv. 2 dell'O del 21 mar. 2012, in vigore dal
+1° mag. 2012 (RU 2012 1599).
 
 33
 
@@ -2552,8 +2576,8 @@ annuale negli impegni eventuali
 
 Finanze della Confederazione. O
 
-Norme di riferimento complementari del consuntivo consolidato
-della Confederazione
+Consuntivo consolidato della Confederazione: norme di
+riferimento complementari
 Oggetto
 
 Norma di riferimento
@@ -2561,39 +2585,34 @@ Norma di riferimento
 Valutazione degli strumenti
 finanziari in generale
 
-25 marzo 2004
-Direttive del 14 dicembre
-1994 della Commissione
-federale delle banche42 concernenti le prescrizioni
-sull’allestimento dei conti
-articoli 23–27 OBCR (PACCFB).
-1° gennaio 2005
+Direttive della Commissione 25 marzo 2004
+federale delle banche43 del
+14 dicembre 1994 sulle
+prescrizioni concernenti
+l’allestimento dei conti
+(art. 23–27 OBCR)
+(DAC-CFB)
 International Accounting
+1° gennaio 2005
 Standards (IAS) 39, strumenti
-finanziari: approccio e valutazione
+finanziari: rilevazione e
+valutazione
 
-Voci contabili strategiche
-nel settore degli strumenti
+Posizioni strategiche nel
+settore degli strumenti
 finanziari derivati
 
-Numero 23b PAC-CFB
 31 dicembre 1996
-International Accounting
+Numero 23b DAC-CFB
 1° gennaio 2005
-Standards (IAS) 39, strumenti
-finanziari: approccio e valutazione
-
-Valutazione degli investimenti immateriali
-
 International Accounting
-Standards (IAS) 38, valori
-patrimoniali immateriali
+Standards (IAS) 39, strumenti
+finanziari: rilevazione e
+valutazione
 
-42
+43
 
 Stato
-
-31 marzo 2004
 
 Ora: Autorità federale di vigilanza sui mercati finanziari.
 
