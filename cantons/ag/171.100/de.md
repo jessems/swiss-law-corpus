@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "171.100"
 title: "Gesetz über die Einwohnergemeinden"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/1461/show_as_json"
+version: "2012-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/171.100/versions/1463/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/816"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Einwohnergemeinden
 
 (Gemeindegesetz)
 
-Vom 19.12.1978 (Stand 01.01.2012)
+Vom 19.12.1978 (Stand 01.05.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -386,7 +386,7 @@ beschliesst:
 
 <sup>1</sup> Der Gemeindeammann steht der Gemeinde vor. \*
 
-<sup>2</sup> Der Gemeindeamman \*
+<sup>2</sup> Der Gemeindeammann \*
 
 - a) \* sorgt für den Vollzug der von den Gemeindeorganen gefassten Beschlüsse,
 - b) \* erledigt die von den Aufsichtsbehörden erteilten Aufträge,
@@ -526,7 +526,7 @@ beschliesst:
 
 <sup>3</sup> Die Gemeindeordnung kann für das Gemeindepersonal die Unvereinbarkeit mit der Mitgliedschaft im Einwohnerrat vorsehen. \*
 
-<sup>4</sup> Die Wahl erfolgt nach den Grundsätzen für die Wahl des Grossen Rates. Organisation und Vorverfahren regelt der Regierungsrat in einer Verordnung. \*
+<sup>4</sup> Die Wahl erfolgt nach den Grundsätzen für die Wahl des Grossen Rates. Die Festlegung eines Quorums ist nicht zulässig. Organisation und Vorverfahren der Wahl regelt der Regierungsrat durch Verordnung. \*
 
 ###### § 66 2. Zuständigkeit
 
@@ -1162,6 +1162,7 @@ Bd. 10 S. 169
 | 21.09.2010 | 01.07.2011 | § 98 Abs. 2 | geändert | 2011/3-07 |
 | 21.09.2010 | 01.07.2011 | § 98 Abs. 3 | geändert | 2011/3-07 |
 | 21.09.2010 | 01.07.2011 | § 119 | eingefügt | 2011/3-05 |
+| 07.06.2011 | 01.05.2012 | § 65 Abs. 4 | geändert | 2012/2-02 |
 | 08.11.2011 | 01.01.2012 | § 8a Abs. 1 | geändert | 2012/3-01 |
 | 08.11.2011 | 01.01.2012 | § 8a Abs. 1, lit. a) | eingefügt | 2012/3-01 |
 | 08.11.2011 | 01.01.2012 | § 8a Abs. 1, lit. b) | eingefügt | 2012/3-01 |
@@ -1229,6 +1230,7 @@ Bd. 10 S. 169
 | § 65 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 65 Abs. 3 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-08 |
 | § 65 Abs. 4 | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 128 |
+| § 65 Abs. 4 | 07.06.2011 | 01.05.2012 | geändert | 2012/2-02 |
 | § 66 Abs. 4 | 10.03.1992 | 01.01.1993 | eingefügt | Bd. 14 S. 189 |
 | Titel 2.4. | 18.01.2005 | 01.01.2006 | geändert | 2005 S. 690 |
 | § 71a | 18.01.2005 | 01.01.2006 | eingefügt | 2005 S. 690 |
