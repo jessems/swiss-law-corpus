@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordinanza del 4 marzo 1996 concernente le multe disciplinari (OMD)"
 short: "OMD"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20120101-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente le multe disciplinari
 741.031
 
 (OMD)
-del 4 marzo 1996 (Stato 1° gennaio 2012)
+del 4 marzo 1996 (Stato 1° maggio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 3, 3a e 12 della legge del 24 giugno 19701
@@ -101,7 +101,7 @@ RU 2001 1372
 
 741.031
 
-Multe disciplinari. OMD
+Multe disciplinari. O
 
 Allegato 17
 (art. 1)
@@ -191,8 +191,8 @@ dal n. I dell’O del 15 nov. 2000 (RU 2000 2880), dal n. II dell’O dell’11 
 (RU 2001 1372), dai n. I delle O del 15 mag. 2002 (RU 2002 1928), del 3 lug. 2002
 (RU 2002 3210), dall'art 29 cpv. 2 dell'O del 29 nov. 2002 (RU 2002 4212), dal n. I delle
 O del 30 giu. 2004 (RU 2004 3517), del 17 ago. 2005 (RU 2005 4481), del 29 mar. 2006,
-(RU 2006 1669) del 14 ott. 2009 (RU 2009 5699) e del 12 ott. 2011, in vigore dal 1° gen.
-2012 (RU 2011 4931).
+(RU 2006 1669), del 14 ott. 2009 (RU 2009 5699), del 12 ott. 2011 (RU 2011 4931) e del
+2 mar. 2012, in vigore dal 1° mag. 2012 (RU 2012 1819).
 LF del 19 dic. 1958 sulla circolazione stradale (RS 741.01)
 O del 13 nov. 1962 sulle norme della circolazione stradale (RS 741.11).
 O del 5 set. 1979 sulla segnaletica stradale (RS 741.21).
@@ -285,6 +285,8 @@ per trasporti SDR (art. 21 lett. c SDR)
 
 140
 
+105.
+
 Omissione di togliere o coprire i pannelli di colore arancione
 in caso di trasporto di merci non pericolose (art. 21 lett. d SDR)
 
@@ -298,8 +300,6 @@ permesso (art. 15 cpv. 4 e 26 cpv. 1 OAC)
 
 20
 
-2.
-
 Omissione di notificare o notificazione tardiva di un cambiamento
 di domicilio al nuovo domicilio svizzero (art. 26 cpv. 2 OAC14)
 
@@ -308,9 +308,12 @@ di domicilio al nuovo domicilio svizzero (art. 26 cpv. 2 OAC14)
 1.
 2.
 3.
-105.
+
+2.
 
 13
+
+14
 
 4
 
@@ -321,8 +324,9 @@ di domicilio al nuovo domicilio svizzero (art. 26 cpv. 2 OAC14)
 422 n. II, 1998 1796 art. 1 n. 18 e art. 6, 1999 751 n. II, 2002 419 1183.
 RU 2002 4212 art. 29 cpv. 1]. Vedi ora l’O del 29 nov. 2002 concernente il trasporto di
 merci pericolose su strada (RS 741.621).
+O del 27 ott. 1976 sull’admissione alla circolazione di persone e veicoli (RS 741.51).
 
-Multe disciplinari. OMD
+Multe disciplinari. O
 
 741.031
 
@@ -370,8 +374,7 @@ c. più di 4 ore, ma non più di 10 ore
 3.
 203. 1.
 2.
-
-14
+3.
 
 Parcheggiare una seconda volta (art. 48 OSStr)
 sullo stesso tratto di strada nella zona blu, senza avere prima
@@ -398,6 +401,8 @@ Indicare un’ora d’arrivo errata sul disco di parcheggio
 (art. 48 cpv. 4 OSStr)
 Mutare l’ora d’arrivo indicata, senza lasciare libero il parcheggio
 (art. 48 cpv. 4 OSStr)
+Omissione di mettere in marcia il parchimetro (art. 48 cpv. 6
+OSStr)
 
 20
 20
@@ -420,9 +425,7 @@ Mutare l’ora d’arrivo indicata, senza lasciare libero il parcheggio
 40
 40
 40
-
-O del 27 ott. 1976 sull’admissione alla circolazione di persone e veicoli (RS 741.51).
-
+40
 5
 
 741.031
@@ -431,13 +434,10 @@ Circolazione stradale
 
 Fr.
 
-3.
 4.
 5.
 204.
 
-Omissione di mettere in marcia il parchimetro (art. 48 cpv. 6
-OSStr)
 Pagare la tassa una seconda volta ove sia vietato (art. 48 cpv. 8
 OSStr)
 Pagare la tassa ove la durata del parcheggio sia scaduta
@@ -445,7 +445,6 @@ Pagare la tassa ove la durata del parcheggio sia scaduta
 Fermata in luoghi senza visibilità, segnatamente in prossimità di
 curve o di dossi (art. 18 cpv. 2 lett. a ONC)
 
-40
 40
 40
 80
@@ -482,6 +481,7 @@ Fermata su un tratto riservato alla preselezione
 212. 1.
 2.
 213. 1.
+2.
 
 6
 
@@ -515,43 +515,44 @@ passaggio largo almeno 3 m (art. 18 cpv. 2 lett. c ONC)
 Parcheggio a un’intersezione (art. 18 cpv. 2 lett. d e
 art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
 Fermata a un’intersezione (art. 18 cpv. 2 lett. d ONC)
+
+80
+
+80
+
+80
+120
+80
+
 Parcheggio prima di un’intersezione a meno di 5 m dalla
 carreggiata trasversale (art. 18 cpv. 2 lett. d e art. 19 cpv. 2 lett. a
 ONC) fino a 60 minuti
 Fermata prima di un’intersezione a meno di 5 m dalla carreggiata
 trasversale (art. 18 cpv. 2 lett. d ONC)
+
+120
+
 Parcheggio dopo un’intersezione a meno di 5 m dalla carreggiata
 trasversale (art. 18 cpv. 2 lett. d e art. 19 cpv. 2 lett. a ONC) fino a
 60 minuti
-
-80
-
-80
-
-80
-120
-80
-
-120
-80
+Fermata dopo un’intersezione a meno di 5 m dalla carreggiata
+trasversale (art. 18 cpv. 2 lett. d ONC)
 
 120
 
-Multe disciplinari. OMD
+80
+
+80
+
+Multe disciplinari. O
 
 741.031
 
 Fr.
 
-2.
 214. 1.
 2.
 215. 1.
-
-Fermata dopo un’intersezione a meno di 5 m dalla carreggiata
-trasversale (art. 18 cpv. 2 lett. d ONC)
-
-80
 
 Parcheggio su un passaggio pedonale (art. 18 cpv. 2 lett. e
 ed art. 19 cpv. 2 lett. a ONC) fino a 60 minuti
@@ -649,6 +650,7 @@ merci, a lato di veicoli parcheggiati lungo il margine della strada
 80
 
 80
+
 7
 
 741.031
@@ -746,7 +748,7 @@ Fermata su una corsia riservata ai bus (art. 34 cpv. 1 OSStr)
 120
 80
 
-Multe disciplinari. OMD
+Multe disciplinari. O
 
 741.031
 
@@ -956,7 +958,7 @@ b. più di 2 ore, ma non più di 4 ore
 40
 60
 
-Multe disciplinari. OMD
+Multe disciplinari. O
 
 741.031
 
@@ -1143,7 +1145,7 @@ con peso totale superiore a 3500 kg
 100
 250
 
-Multe disciplinari. OMD
+Multe disciplinari. O
 
 741.031
 
@@ -1342,7 +1344,7 @@ lett. fbis OSStr)
 100
 100
 
-Multe disciplinari. OMD
+Multe disciplinari. O
 
 741.031
 
@@ -1577,7 +1579,7 @@ in galleria illuminata
 
 16
 
-Multe disciplinari. OMD
+Multe disciplinari. O
 
 741.031
 
@@ -1813,7 +1815,7 @@ Circolare senza contrassegno che indichi la velocità massima
 
 O del 19 giu. 1995 concernente le esigenze tecniche per i veicoli stradali (RS 741.41).
 
-Multe disciplinari. OMD
+Multe disciplinari. O
 
 741.031
 
@@ -2054,7 +2056,7 @@ art. 24 cpv. 1 lett. a OSStr)
 30
 30
 
-Multe disciplinari. OMD
+Multe disciplinari. O
 
 741.031
 
@@ -2286,7 +2288,7 @@ Lasciar usare ad altri un ciclomotore senza contrassegno valido
 80
 120
 
-Multe disciplinari. OMD
+Multe disciplinari. O
 
 741.031
 
@@ -2306,7 +2308,7 @@ art. 175 cpv. 5 OETV)
 
 Circolare senza
 campanello (art. 175 cpv. 1 e 218 cpv. 2 OETV)
-dispositivo antifurto (art. 175 cpv. 1 e 218 cpv. 3 OETV)
+...
 catarifrangente fissato stabilmente (art. 180 cpv. 1 lett. b e
 217 cpv. 1 OETV)
 specchio retrovisore necessario per ciclomotori (art. 181 cpv. 1
@@ -2316,7 +2318,6 @@ per ruota
 
 8.
 
-20
 20
 20
 40
@@ -2471,7 +2472,7 @@ Inosservanza della precedenza ai pedoni (art. 50a cpv. 2 ONC)
 
 741.031
 
-Multe disciplinari. OMD
+Multe disciplinari. O
 
 Allegato 216
 (art. 3)

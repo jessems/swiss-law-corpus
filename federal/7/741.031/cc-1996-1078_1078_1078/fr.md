@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078"
 title: "Ordonnance du 4 mars 1996 sur les amendes d'ordre (OAO)"
 short: "OAO"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20120101-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/1078_1078_1078/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1996-1078_1078_1078-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les amendes d’ordre
 741.031
 
 (OAO)
-du 4 mars 1996 (Etat le 1er janvier 2012)
+du 4 mars 1996 (Etat le 1er mai 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 3, 3a et 12 de la loi du 24 juin 1970 sur les amendes d’ordre (LAO)1,
@@ -105,7 +105,7 @@ RO 2001 1372
 
 741.031
 
-Amendes d’ordre
+Amendes d’ordre. O
 
 Annexe 17
 (art. 1)
@@ -186,8 +186,8 @@ le ch. I de l’O du 15 nov. 2000 (RO 2000 2880), le ch. II de l’O du 11 avril
 l’O du 29 nov. 2002 relative au transport des marchandises dangereuses par route
 (RO 2002 4212), le ch. I des O du 3 juillet 2002 (RO 2002 3210), du 30 juin 2004,
 (RO 2004 3517), du 17 août 2005 (RO 2005 4481), du 29 mars 2006 (RO 2006 1669), du
-14 oct. 2009 (RO 2009 5699) et du 12 oct. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 4931).
+14 oct. 2009 (RO 2009 5699), du 12 oct. 2011 (RO 2011 4931) et du 2 mars 2012,
+en vigueur depuis le 1er mai 2012 (RO 2012 1819).
 LF du 19 déc. 1958 sur la circulation routière (RS 741.01).
 O du 13 nov. 1962 sur les règles de la circulation routière (RS 741.11).
 O du 5 sept. 1979 sur la signalisation routière (RS 741.21).
@@ -294,7 +294,7 @@ transports SDR (art. 21, let. c, SDR)
 RO 2002 4212 art. 29 al. 1]. Voir actuellement l’O du 29 nov. 2002 relative au transport
 des marchandises dangereuses par route (RS 741.621).
 
-Amendes d’ordre
+Amendes d’ordre. O
 
 741.031
 
@@ -512,7 +512,7 @@ passage de 3 m de largeur au moins (art. 18, al. 2, let. c, OCR)
 120
 80
 
-Amendes d’ordre
+Amendes d’ordre. O
 
 741.031
 
@@ -725,7 +725,7 @@ S’arrêter sur le trottoir, s’il ne reste pas un passage d’au moins
 120
 80
 
-Amendes d’ordre
+Amendes d’ordre. O
 
 741.031
 
@@ -934,9 +934,9 @@ localité (art. 19, al. 2, let. e, OCR)
 60
 100
 
-741.031
+Amendes d’ordre. O
 
-Amendes d’ordre
+741.031
 
 Fr.
 
@@ -1118,7 +1118,7 @@ dix heures
 60
 100
 
-Amendes d’ordre
+Amendes d’ordre. O
 
 741.031
 
@@ -1314,7 +1314,7 @@ art. 19, al. 1, let. e, OSR)
 100
 100
 
-Amendes d’ordre
+Amendes d’ordre. O
 
 741.031
 
@@ -1533,7 +1533,7 @@ interdiction de parquer ou de s’arrêter et que la route soit large
 
 60
 
-Amendes d’ordre
+Amendes d’ordre. O
 
 741.031
 
@@ -1784,7 +1784,7 @@ au transport de choses ou sur un véhicule agricole (art. 61 OCR)
 60
 60
 
-Amendes d’ordre
+Amendes d’ordre. O
 
 741.031
 
@@ -2019,7 +2019,7 @@ Se placer devant une file de voitures arrêtées (art. 42, al. 3, OCR)
 20
 20
 
-Amendes d’ordre
+Amendes d’ordre. O
 
 741.031
 
@@ -2266,7 +2266,7 @@ la bande cyclable
 20
 30
 
-Amendes d’ordre
+Amendes d’ordre. O
 
 741.031
 
@@ -2345,7 +2345,7 @@ Circuler avec une plaque de contrôle pas bien lisible
 
 Circuler sans
 sonnette (art. 175, al. 1 et art. 218, al. 2, OETV)
-dispositif antivol (art. 175, al. 1 et art. 218, al. 3, OETV)
+...
 catadioptre fixé à demeure (art. 180, al. 1, let. b et art. 217, al. 1,
 OETV)
 le miroir rétroviseur prescrit pour les cyclomoteurs
@@ -2366,7 +2366,6 @@ OCR)
 60
 80
 
-20
 20
 40
 20
@@ -2491,7 +2490,7 @@ manière à gêner les autres usagers (art. 50, al. 2, OCR)
 20
 20
 
-Amendes d’ordre
+Amendes d’ordre. O
 
 741.031
 
