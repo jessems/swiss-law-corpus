@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.211.3"
 title: "Weisungen über die Kriterien zur individuellen Lohnbestimmung für Lehrende an kantonalen Schulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/9484/de"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/9489/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2650"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Weisungen
 über die Kriterien zur individuellen
 Lohnbestimmung für Lehrende an kantonalen
 Schulen
-vom 26. Mai 2010 (Stand 1. August 2010)
+vom 26. Mai 2010 (Stand 1. Mai 2012)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf Art. 18 Abs. 5 der Besoldungsverordnung vom 30. Oktober
@@ -50,12 +50,12 @@ Diese Weisungen dienen der Überprüfung, Erhaltung und Verbesserung
 der Schulqualität.
 
 1)
-2)
 
 BVO (bGS 142.211)
 Art. 1 Abs. 2 Anstellungsverordnung Volksschule (bGS 412.21)
-
-1161
+* vgl. Änderungstabelle am Schluss des Erlasses
+Lf. Nr. / Abl. 1161
+2)
 
 1
 
@@ -96,18 +96,34 @@ Im Rahmen des Laufbahnqualifikationsverfahrens wird die Qualität der Erfüllung
 An Stelle des Mitarbeitendengesprächs wird in den folgenden Fällen eine
 Laufbahnqualifikation eingeleitet:
 a)
-b)
-c)
-d)
-
 generell im ersten Jahr nach dem Anstellungsbeginn;
-jeweils im zweiten Semester der 3., 5., 10. und 15. Laufbahnstufe;
+b) * jeweils im zweiten Semester der 5., 10., 15. und 20. Laufbahnstufe;
+c)
 falls im Rahmen des Mitarbeitendengesprächs die Leistungen nicht als
 gut beurteilt werden;
+d)
 jederzeit auf Anordnung der Schulleitung oder auf Antrag der oder des
 Lehrenden.
+3
+
+Unter Vorbehalt von Abs. 2 lit. c) und d) liegt zwischen zwei Laufbahnqualifikationsverfahren ein zeitlicher Abstand von mindestens drei Jahren. Der
+Zeitpunkt von Laufbahnqualifikationen nach Abs. 2 lit. b) wird gegebenenfalls entsprechend angepasst. *
+
+1)
+
+2)
+
+2
+
+Art. 55 Personalgesetz (PG; bGS 142.21), Art. 21 Personalverordnung (PGV;
+bGS 142.212)
+Anhang 3 zur Personalverordnung (PGV; bGS 142.212)
+
+Ausserrhodische Gesetzessammlung
 
 Art. 6
+
+142.211.3
 
 Besoldungsrelevanz; individuelle Lohnmassnahmen
 
@@ -118,28 +134,14 @@ auf der nächst höheren Laufbahnstufe gemäss Art. 14 besoldet, wenn:
 a)
 b)
 
-1)
-
-2)
-
-2
-
 im Rahmen des Mitarbeitendengesprächs die Leistungen als gut beurteilt worden sind;
 aufgrund des Ergebnisses des Laufbahnqualifikationsverfahrens eine
 Beförderung erfolgt ist.
 
-Art. 55 Personalgesetz (PG; bGS 142.21), Art. 21 Personalverordnung (PGV;
-bGS 142.212)
-Anhang 3 zur Personalverordnung (PGV; bGS 142.212)
-
-Ausserrhodische Gesetzessammlung
-
-142.211.3
-
 2
 
 Lohnmassnahmen nach Abs. 1 können ausgesetzt werden, wenn der Regierungsrat im Rahmen der Gesamtsumme, die für Lohnerhöhungen oder
--kürzungen zur Verfügung steht3), keinen Anteil für individuelle Lohnmassnahmen vorsieht.
+-kürzungen zur Verfügung steht1), keinen Anteil für individuelle Lohnmassnahmen vorsieht.
 3
 
 Das Departement Bildung informiert den Regierungsrat jährlich über die individuellen Lohnmassnahmen, die Nichtbeförderungen und die zusätzlichen
@@ -177,7 +179,16 @@ Handen der Schulleitung schriftlich Stellung nehmen.
 In besonderen Fällen können die Beurteilungsinstrumente auf Antrag der
 oder des Lehrenden oder auf Anordnung der Schulleitung spezifisch ausgestaltet werden (Anpassen oder Weglassen von Instrumenten nach Abs. 1
 resp. Hinzufügen von zusätzlichen Instrumenten).
+1)
+
+Art. 35 Abs. 2 Personalgesetz (PG; bGS 142.21)
+
+3
+
+142.211.3
 Art. 9
+
+Ausserrhodische Gesetzessammlung
 
 Strukturiertes Beurteilungsgespräch zur Laufbahnqualifikation
 
@@ -188,16 +199,6 @@ Am Ende des Laufbahnqualifikationsverfahrens wird ein strukturiertes Beurteilung
 
 Grundlagen sind die Instrumente der Laufbahnqualifikation nach Art. 8; Gegenstand die Ergebnisse des Verfahrens (insbesondere die Beurteilung der
 Leistung und des Verhaltens) sowie allfällige Massnahmen.
-3)
-
-Art. 35 Abs. 2 Personalgesetz (PG; bGS 142.21)
-
-3
-
-142.211.3
-
-Ausserrhodische Gesetzessammlung
-
 3
 
 Am Gespräch nehmen das beurteilende Mitglied der Schulleitung und die
@@ -236,30 +237,24 @@ Einsprache und Verfügung
 
 Lehrende, die mit Entscheiden nach Art. 11 nicht einverstanden sind, können bei der Schulleitung innert 14 Tagen schriftlich und unter Angabe der
 Gründe Einsprache erheben.
-2
-
-Kommt keine Einigung zustande, erlässt die Schulleitung eine anfechtbare
-Verfügung.2) Hinsichtlich der aufschiebenden Wirkung, der Kosten und der
-weiteren Verfahrensbestimmungen kommen das Personalgesetz3) und das
-Gesetz über die Verwaltungsrechtspflege4) zur Anwendung.
 
 1)
 
-Art. 7 Abs. 1 BVO
-Art. 70 Abs. 1 Personalgesetz (PG; bGS 142.21)
-3)
-insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
-4)
-VRPG (bGS 143.1)
-2)
-
 4
+
+Art. 7 Abs. 1 BVO
 
 Ausserrhodische Gesetzessammlung
 
-Art. 13
-
 142.211.3
+
+2
+
+Kommt keine Einigung zustande, erlässt die Schulleitung eine anfechtbare
+Verfügung.1) Hinsichtlich der aufschiebenden Wirkung, der Kosten und der
+weiteren Verfahrensbestimmungen kommen das Personalgesetz2) und das
+Gesetz über die Verwaltungsrechtspflege3) zur Anwendung.
+Art. 13
 
 Folgen bei Ausbleiben von guten Leistungen oder Nichtbestehen der Laufbahnqualifikation
 
@@ -275,7 +270,7 @@ Wiederholung der Laufbahnqualifikation an. Individuelle Lohnmassnahmen
 werden erst dann wieder gewährt, wenn das Laufbahnqualifikationsverfahren bestanden ist.
 3
 
-Bei wiederholter Nichtbeförderung oder bei deutlich ungenügenden Leistungen prüft die Schulleitung die Auflösung des Arbeitsverhältnisses. Vorbehalten bleiben weitere Massnahmen.1)
+Bei wiederholter Nichtbeförderung oder bei deutlich ungenügenden Leistungen prüft die Schulleitung die Auflösung des Arbeitsverhältnisses. Vorbehalten bleiben weitere Massnahmen.4)
 
 III. Besoldung
 Art. 14
@@ -286,48 +281,33 @@ Laufbahnstufen und Besoldungshöhe
 
 1
 
-Der Arbeitgeber richtet den Lehrenden der Kategorie A2) bei vollem Pensum jährlich die folgende Besoldung aus:
+Der Arbeitgeber richtet den kantonalen Lehrenden der Kategorie A5) bei
+vollem Pensum jährlich die folgende Besoldung aus6):
 Laufbahnstufe
 
 Besoldungshöhe
 
 1
 
-91 563
+93 221
 
 2
 
-96 808
-
-3
-
-102 052
-
-4
-
-108 967
-
-5
-
-112 186
-
-6
-
-117 550
-
-7
-
-119 813
-
-8
-
-121 961
+98 560
 
 1)
-2)
 
+Art. 70 Abs. 1 Personalgesetz (PG; bGS 142.21)
+insb. Art. 70 Abs. 4 und 5 Personalgesetz (PG; bGS 142.21)
+VRPG (bGS 143.1)
+4)
 Art. 69 Personalgesetz (PG; bGS 142.21)
+5)
 Art. 18 Abs. 2 BVO
+6)
+Stand per 1. Januar 2014 (RRB vom 10. Dezember 2013; Abl. 2013, S. 1392)
+2)
+3)
 
 5
 
@@ -339,53 +319,77 @@ Laufbahnstufe
 
 Besoldungshöhe
 
+3
+
+103 899
+
+4
+
+110 940
+
+5
+
+114 216
+
+6
+
+119 678
+
+7
+
+121 983
+
+8
+
+124 170
+
 9
 
-123 035
+125 262
 
 10
 
-123 878
+126 120
 
 11
 
-132 831
+135 236
 
 12
 
-134 980
+137 424
 
 13
 
-137 131
+139 613
 
 14
 
-139 281
+141 802
 
 15
 
-141 432
+143 992
 
 16
 
-147 882
+150 559
 
 17
 
-150 325
+153 047
 
 18
 
-151 402
+154 143
 
 19
 
-152 185
+154 939
 
 20
 
-153 834
+156 619
 
 2
 
@@ -397,17 +401,7 @@ Lehrende, welche in der zweiten Hälfte des Kalenderjahres in eine kantonale Sch
 4
 
 Sofern der Regierungsrat im Rahmen des Budgets generelle Lohnmassnahmen für die kantonalen Angestellten beschliesst2), werden die Tabellenwerte von Abs. 1 entsprechend angepasst und im Amtsblatt veröffentlicht.
-5
 
-Erbringen einzelne Lehrende aussergewöhnlich gute Leistungen, kann ihnen die Schulleitung einen zusätzlichen Anstieg in der Laufbahnstufe bewilligen.
-Art. 15
-
-Besoldungseinstufung bei Beginn der Tätigkeit
-
-1
-
-Die Anfangseinstufung erfolgt auf der Laufbahnstufe 1 oder unter Anrechnung von früherer Berufstätigkeit oder Kindererziehung in der Familie auf einer höheren Stufe. Zusatzqualifikationen wie Promotion oder Zweitstudium
-können angemessen berücksichtigt werden.
 1)
 2)
 
@@ -420,6 +414,17 @@ Ausserrhodische Gesetzessammlung
 
 142.211.3
 
+5
+
+Erbringen einzelne Lehrende aussergewöhnlich gute Leistungen, kann ihnen die Schulleitung einen zusätzlichen Anstieg in der Laufbahnstufe bewilligen.
+Art. 15
+
+Besoldungseinstufung bei Beginn der Tätigkeit
+
+1
+
+Die Anfangseinstufung erfolgt auf der Laufbahnstufe 1 oder unter Anrechnung von früherer Berufstätigkeit oder Kindererziehung in der Familie auf einer höheren Stufe. Zusatzqualifikationen wie Promotion oder Zweitstudium
+können angemessen berücksichtigt werden.
 2
 
 Eine frühere Tätigkeit in einem Lehr- oder Erziehungsberuf und eine andere Berufstätigkeit vor der Ausbildung in einem Lehrberuf werden voll, eine
@@ -456,3 +461,57 @@ später angetreten.
 Art. 24 Abs. 2 BVO
 
 7
+
+142.211.3
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+20.03.2012
+20.03.2012
+
+8
+
+Inkrafttreten
+01.05.2012
+01.05.2012
+
+Element
+Art. 5 Abs. 2, b)
+Art. 5 Abs. 3
+
+Änderung
+geändert
+eingefügt
+
+Lf. Nr. / Abl.
+1218 / 2012, S. 364
+1218 / 2012, S. 364
+
+Ausserrhodische Gesetzessammlung
+
+142.211.3
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 5 Abs. 2, b)
+Art. 5 Abs. 3
+
+Beschluss
+20.03.2012
+20.03.2012
+
+Inkrafttreten
+01.05.2012
+01.05.2012
+
+Änderung
+geändert
+eingefügt
+
+Lf. Nr. / Abl.
+1218 / 2012, S. 364
+1218 / 2012, S. 364
+
+9
