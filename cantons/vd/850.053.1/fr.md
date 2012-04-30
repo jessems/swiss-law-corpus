@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.053.1"
 title: "RÈGLEMENT d'application de la loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/135935/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/135939/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24271"
 format: "pdf"
 ---
 
-Adopté le 17.08.2011, entrée en vigueur le 01.10.2011 - Etat au 01.10.2011 (en vigueur)
+Adopté le 17.08.2011, entrée en vigueur le 01.10.2011 - Etat au 01.05.2012 (en vigueur)
 
 RÈGLEMENT
 850.053.1
@@ -26,11 +26,9 @@ vu le préavis du Département de la santé et de l'action sociale
 arrête
 
 Chapitre I
-
-PRESTATIONS COMPLEMENTAIRES CANTONALES POUR FAMILLES
-
 SECTION I
 
+PRESTATIONS COMPLEMENTAIRES CANTONALES POUR FAMILLES
 DISPOSITIONS GÉNÉRALES
 
 Art. 1
@@ -43,15 +41,16 @@ Art. 2
 Suspension du ménage commun (art. 3, al. 4 loi)
 1
 Le ménage commun n'est pas considéré comme interrompu lorsque l'ayant droit ou un membre de la famille au sens de
-l'article 7 LPCFam A séjourne ou est hébergé notamment :
+l'article 7 LPCFam Aséjourne ou est hébergé notamment :
 a.
 b.
+
 c.
 
 dans un établissement médico-social, un home non médicalisé, une institution, un hôpital, ou tout autre
 établissement sanitaire ou apparenté, situé dans le canton ou hors canton ;
 hors canton, pour accomplir une formation au sens de l’article 25, alinéa 5 de la loi fédérale
-du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS) B et de ses dispositions d'application,
+du 20 décembre 1946 sur l’assurance-vieillesse et survivants (LAVS) Bet de ses dispositions d'application,
 jusqu'à la fin de celle-ci ;
 hors canton pour des raisons professionnelles, soit à la demande de son employeur, soit pour effectuer des
 mesures relatives au marché du travail allouées par l’assurance chômage, pour autant qu’il conserve son
@@ -62,14 +61,17 @@ Personnes au bénéfice d’une admission provisoire (art. 3, al. 5 loi)
 1
 Les personnes admises provisoirement ont droit aux prestations complémentaires cantonales pour familles (ci-après : PC
 Familles) si elles remplissent cumulativement les conditions suivantes :
+a.
+b.
+c.
+2
+
 elles répondent aux conditions de l'article 3, alinéa 1 LPCFam A ;
 elles sont autonomes financièrement de l'Etablissement vaudois d'accueil des migrants (EVAM) depuis six
 mois au moins ;
-c. elles ne sont pas affiliées à l'assurance obligatoire des soins par l'EVAM.
-2
+elles ne sont pas affiliées à l'assurance obligatoire des soins par l'EVAM.
+
 L’autonomie financière doit être atteinte indépendamment de l’octroi des PC Familles.
-a.
-b.
 
 3
 
@@ -84,6 +86,10 @@ bénéficier des PC Familles.
 
 La renonciation peut être révoquée en tout temps par une déclaration écrite.
 
+850.053.1
+
+R. d'applic. LPCFam
+
 Art. 5
 Garde partagée de façon équivalente (art. 5, al. 3 loi)
 1
@@ -95,15 +101,10 @@ Familles.
 Dans le calcul de la prestation complémentaire annuelle pour familles (ci-après : la PC Familles annuelle), pour chacun
 des enfants dont la garde est partagée de façon équivalente :
 a.
-
-le montant destiné à la couverture des besoins vitaux est pris en compte par moitié sur la base du forfait pour
-
-850.053.1
 b.
 c.
 
-R. d'applic. LPCFam
-
+le montant destiné à la couverture des besoins vitaux est pris en compte par moitié sur la base du forfait pour
 le 1er enfant de la famille ;
 les frais de loyer prennent en compte l’enfant à part entière ;
 les revenus, les frais d’obtention du revenu et la fortune personnelle de l’enfant sont pris en compte par moitié.
@@ -121,7 +122,7 @@ Art. 7
 Enfants à charge de plus de 16 ans (art. 7 loi)
 1
 Les enfants économiquement dépendants entre 16 et 18 ans et ceux qui accomplissent une formation au sens de
-l’article 25, alinéa 5 LAVS A et de ses dispositions d'application sont considérés comme membre de la famille au sens de
+l’article 25, alinéa 5 LAVS Aet de ses dispositions d'application sont considérés comme membre de la famille au sens de
 l’article 7, alinéa 1, lettre c LPCFam B ; sont assimilés les enfants recueillis au sens de l'article 3, alinéa 3, lettre c LPCFam.
 
 SECTION II
@@ -132,20 +133,19 @@ Art. 8
 Dispositions applicables
 1
 Les dispositions du chapitre I, lettre A, section II de l’ordonnance du 15 janvier 1971 sur les prestations complémentaires
-à l’assurance-vieillesse, survivant et invalidité (ci-après : OPC-AVS/AI) A sont, sauf dispositions contraires de la LPCFam B
+à l’assurance-vieillesse, survivant et invalidité (ci-après : OPC-AVS/AI) Asont, sauf dispositions contraires de la LPCFam
+B
 ou du présent règlement, applicables par analogie à la fixation des dépenses reconnues et du revenu déterminant.
 
 Sous-section I
+Art. 9 1
 
 Dépenses reconnues
 
-Art. 9
-
-Couverture des besoins vitaux et montant maximum de la PC Familles annuelle (art. 9, al. 1 et 10,
-al. 1, let. a loi)
 1
-Les montants annuels destinés à la couverture des besoins vitaux, fixés conformément à l’article 10, alinéa 1, lettre a
-LPCFam A, sont réduits de 15%. Le barème pour besoins vitaux de la famille figure en annexe au présent règlement.
+
+Les montants annuels destinés à la couverture des besoins vitaux sont fixés conformément à l'article 10, alinéa 1, lettre a
+LPCFam A. Le barème pour besoins vitaux de la famille figure en annexe au présent règlement.
 2
 
 Figurent en outre en annexe les montants maximaux de la prestation complémentaire annuelle au sens de l’article 9,
@@ -185,9 +185,13 @@ alloués en principe au prorata de l’activité lucrative ;
 les frais de transport jusqu’au lieu de travail. Les frais de transport publics sont remboursés sur la base des
 tarifs les plus bas correspondant au trajet en transports publics. Les frais d’un véhicule privé ne sont pris en
 compte que si la personne ne peut se déplacer par les transports publics, entre autres lorsqu’ils ne desservent
+
+850.053.1
+
+Aide sociale
+
 pas la région ou que leurs horaires sont incompatibles avec l’horaire de travail. Ils sont fixés à hauteur de
 montants forfaitaires établis par le département.
-
 Art. 13
 Pensions alimentaires versées en vertu du droit de la famille (art. 10, al. 1, let. c loi)
 1
@@ -195,19 +199,12 @@ Les prestations d’entretien fondées sur le droit de la famille sont considér
 de leur paiement ait été apportée.
 
 Sous-section II
-
 Revenu déterminant
-
 Art. 14
 Revenu de l’activité lucrative (art. 11, al. 1, let. a loi)
 1
 Le revenu en nature et en espèces provenant de l’exercice d’une activité lucrative est déterminé selon les prescriptions
-valables pour l’assurance-vieillesse et survivants, sauf dispositions contraires de la LPCFam A ou du présent règlement.
-
-Aide sociale
-
-850.053.1
-
+valables pour l’assurance-vieillesse et survivants, sauf dispositions contraires de la LPCFam Aou du présent règlement.
 Art. 15
 Fortune (art. 11, al. 1, let. b loi)
 1
@@ -233,11 +230,11 @@ Art. 18
 Aide aux études et à la formation (art. 11, al. 1, let. f loi)
 1
 Les bourses d’études versées conformément à la loi du 11 septembre 1973 sur l’aide aux études et à la formation
-professionnelle (LAEF) A et les autres subsides à la formation sont pris en compte au titre de revenu.
+professionnelle (LAEF) Aet les autres subsides à la formation sont pris en compte au titre de revenu.
 2
 
 Les frais liés directement aux études au sens de l’article 12 du règlement du 21 février 1975 d’application de la LAEF
-(RLAEF) B ne sont pas pris en compte.
+(RLAEF) Bne sont pas pris en compte.
 Art. 19
 Indemnités journalières d’assurance (art. 11, al. 1, let. g loi)
 1
@@ -253,7 +250,7 @@ Art. 21
 Allocations familiales (art. 11, al. 1, let. i loi)
 1
 Les allocations familiales versées au titre de la loi fédérale du 24 mars 2006 sur les allocations familiales A, de la loi
-fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture B ou d’une loi cantonale correspondante C, pour les
+fédérale du 20 juin 1952 sur les allocations familiales dans l’agriculture Bou d’une loi cantonale correspondante C, pour les
 enfants inclus dans le calcul de la prestation complémentaire cantonale, sont prises en compte à titre de revenu.
 2
 
@@ -266,13 +263,18 @@ Les revenus de substitution assimilés au revenu de l’activité lucrative sont
 de l’article 19 du présent règlement, des allocations versées au titre de la loi du 25 septembre 1952 sur les allocations pour
 perte de gain en cas de service et de maternité A, ainsi que des allocations versées conformément à l'article 20 de la loi
 du 23 septembre 2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en
-faveur de la famille (LVLAFam) B. La franchise au sens de l'article 11, alinéa 1, lettre a LPCFam C n'est pas appliquée à ces
+faveur de la famille (LVLAFam) B. La franchise au sens de l'article 11, alinéa 1, lettre a LPCFam Cn'est pas appliquée à ces
 revenus de substitution.
+
+850.053.1
+
+R. d'applic. LPCFam
+
 Art. 23
 Revenu d’apprentissage ou d’appoint des jeunes en formation (art. 11, al. 2 et al. 3 loi)
 1
-Les revenus bruts d’apprentissage ou les revenus d’appoint des enfants au sens de l'article 7 LPCFam A qui effectuent une
-formation au sens de l’article 49bis RAVS B sont inclus dans le revenu déterminant de la famille, sous réserve d’une
+Les revenus bruts d’apprentissage ou les revenus d’appoint des enfants au sens de l'article 7 LPCFam Aqui effectuent une
+formation au sens de l’article 49bis RAVS Bsont inclus dans le revenu déterminant de la famille, sous réserve d’une
 franchise identique à celle fixée par le Conseil d'Etat en application de l'article 10a RLAEF C. Lesdits revenus ne sont pas
 pris en compte pour le calcul de la franchise et du revenu hypothétique prévus à l'article 11, alinéa 1, lettre a et
 alinéa 2 LPCFam.
@@ -291,10 +293,7 @@ proportionnellement à l'incapacité de travail durant au maximum un an.
 Afin de pouvoir bénéficier de cette réduction, un certificat médical circonstancié, indiquant le pourcentage de l’incapacité
 de travail et sa durée probable, doit être mis à disposition de la Caisse.
 
-850.053.1
 SECTION III
-
-R. d'applic. LPCFam
 
 MODALITÉS D'OCTROI ET DE RÉVISION
 
@@ -330,14 +329,18 @@ Révision extraordinaire (art. 12, al. 3 loi)
 1
 Une révision extraordinaire est effectuée en cours de période :
 a.
+b.
+
+2
 
 en cas de modification des conditions personnelles (notamment l’âge des enfants, le domicile, la composition
 familiale) ;
-b. lors d’une diminution ou d’une augmentation notable des revenus déterminants ou des dépenses reconnues
+lors d’une diminution ou d’une augmentation notable des revenus déterminants ou des dépenses reconnues
 ayant servi de base de calcul. Est considérée comme notable une modification financière d’au minimum
 CHF 1200.- par période.
-2
+
 Est considérée comme période la durée de 12 mois au sens de l'article 28.
+
 Art. 30
 Modification de la PC Familles annuelle (art. 12 loi)
 1
@@ -349,14 +352,17 @@ durant lequel ce changement survient.
 Si la révision périodique ou extraordinaire aboutit à une diminution du montant de la PC Familles annuelle, la décision y
 relative prend effet au début du mois qui suit celui durant lequel elle est rendue.
 3
+4
 
 Est réservée la restitution lorsque l’obligation de renseigner a été violée.
-
-4
 
 Est en outre réservé le cas de révision de la décision lorsque le bénéficiaire reçoit rétroactivement des revenus pris en
 compte dans le calcul du revenu déterminant, notamment de la part d'une assurance sociale cantonale ou fédérale ou de
 régimes sociaux.
+
+850.053.1
+
+Aide sociale
 
 SECTION IV
 
@@ -371,7 +377,7 @@ Art. 32
 Modalités d’octroi du remboursement des frais de garde (art. 14, al. 3 et al.5 loi)
 1
 Pour être remboursée, la garde doit en principe être accomplie dans un milieu d’accueil de jour au sens de l’article 2 de la
-loi du 20 juin 2006 sur l’accueil de jour des enfants A ou dans le cadre de devoirs surveillés organisés par l’école, une
+loi du 20 juin 2006 sur l’accueil de jour des enfants Aou dans le cadre de devoirs surveillés organisés par l’école, une
 commune ou un organisme reconnu d’utilité publique. D’autres modes de prise en charge, notamment durant les vacances
 scolaires, peuvent être admis pour autant qu’ils soient organisés par les communes ou par un organisme reconnu d’utilité
 publique.
@@ -387,10 +393,6 @@ d’emploi ou d’une formation.
 Le remboursement doit être demandé auprès de l'agence sur la base de justificatifs dans les trois mois à compter de la
 facturation et pour autant que les frais soient intervenus à une période pendant laquelle l’ayant droit remplissait les
 conditions d’octroi au sens de l’article 14 LPCFam.
-
-850.053.1
-
-Aide sociale
 4
 
 Le remboursement est en principe effectué sur le compte bancaire ou le compte postal de l’ayant droit. Pour garantir une
@@ -410,6 +412,8 @@ e.
 
 f.
 g.
+
+2
 
 les frais de traitements dentaire et orthodontique. Les frais de traitement dentaire sont soumis à une procédure
 d’estimation et de remboursement fixée par le département. Le remboursement des frais de traitement dentaire
@@ -437,13 +441,16 @@ II. en transports publics au lieu de traitement médical le plus proche ou en au
 situation de handicap de la personne l’exige ;
 les frais liés à l’acquisition et à la location de moyens auxiliaires, pour autant qu’il s’agisse de modèles simples
 et adéquats, ainsi que leur réparation ;
-la participation prévue par l’article 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) A
-aux coûts des prestations remboursées par l’assurance obligatoire des soins en vertu de l’article 24 LAMal.
-
-2
+la participation prévue par l’article 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) Aaux
+coûts des prestations remboursées par l’assurance obligatoire des soins en vertu de l’article 24 LAMal.
 
 Pour chacun des membres de la famille au sens de l’article 15, alinéa 1 LPCFam B, le montant maximal remboursé par
 année correspond au montant fixé à l’article 14, alinéa 3, lettre a, ch. 3 LPC C.
+
+850.053.1
+
+R. d'applic. LPCFam
+
 3
 
 Le remboursement doit être demandé auprès de l'agence dans les quinze mois à compter de la facturation et pour autant
@@ -461,8 +468,8 @@ PRESTATIONS CANTONALES DE LA RENTE-PONT
 Art. 34
 Dispositions applicables
 1
-Les dispositions du chapitre I, lettre A, section II de l’OPC-AVS/AI A sont, sauf dispositions contraires de la LPCFam B
-ou du présent règlement, applicables par analogie à la fixation des dépenses reconnues et du revenu déterminant.
+Les dispositions du chapitre I, lettre A, section II de l’OPC-AVS/AI Asont, sauf dispositions contraires de la LPCFam Bou
+du présent règlement, applicables par analogie à la fixation des dépenses reconnues et du revenu déterminant.
 2
 
 Sont pris en compte dans le cadre du calcul de la fortune, la valeur de rachat des assurances sur la vie, les capitaux
@@ -490,11 +497,6 @@ Le requérant transmet à l’agence une formule officielle de demande, signée 
 
 L’agence, après avoir vérifié au sens de l’article 41 du présent règlement la demande ainsi que les documents y relatifs,
 les transmet à la Caisse.
-
-850.053.1
-
-R. d'applic. LPCFam
-
 Art. 37
 Décision et versement (art. 19 loi)
 1
@@ -528,19 +530,21 @@ dernière révision périodique.
 Une révision extraordinaire peut être effectuée avant cette échéance en cas de modification des conditions personnelles ou
 financières ; les conditions et les effets de la nouvelle décision sont déterminés conformément à l’article 25 OPC-AVS/AI
 A
-, sauf dispositions contraires de la LPCFam B ou du présent règlement.
+, sauf dispositions contraires de la LPCFam Bou du présent règlement.
 3
 
 Est réservée la restitution lorsque l’obligation de renseigner a été violée, ou la révision de la décision lorsque le
 bénéficiaire reçoit rétroactivement des revenus pris en compte dans le calcul du revenu déterminant, notamment de la part
 d'une assurance sociale cantonale ou fédérale ou de régimes sociaux.
 
+850.053.1
+
+Aide sociale
+
 Chapitre III
-
-DISPOSITIONS COMMUNES
-
 SECTION I
 
+DISPOSITIONS COMMUNES
 ORGANISATION, OBLIGATION DE RENSEIGNER ET FINANCEMENT
 
 Art. 41
@@ -562,7 +566,7 @@ complémentaire pour familles ou de la rente-pont et que tous les documents util
 4
 
 Elles peuvent faire appel au dispositif d’enquête constitué au sens de la loi du 26 mai 1965 sur l’organisation de la Caisse
-cantonale de compensation B et du RAAS.
+cantonale de compensation Bet du RAAS.
 Art. 42
 Conditions de versement du montant à la Caisse (art. 20, al. 3 loi)
 1
@@ -592,10 +596,6 @@ Obligation de renseigner (art. 22 loi)
 1
 Chaque bénéficiaire doit communiquer sans retard à l'agence tout changement dans la situation personnelle et matérielle
 de nature à modifier le montant des prestations allouées ou à justifier leur suppression.
-
-850.053.1
-
-Aide sociale
 2
 
 La Caisse ou l'agence peuvent en tout temps exiger de l’ayant droit qu’il fournisse par écrit les renseignements justifiant
@@ -621,7 +621,7 @@ La perception des cotisations est effectuée par les caisses d’allocations fam
 B
 3
 
-La Caisse peut mandater le Fonds de surcompensation créé par l’article 7, alinéa 1 LVLAFam C pour l’encaissement des
+La Caisse peut mandater le Fonds de surcompensation créé par l’article 7, alinéa 1 LVLAFam Cpour l’encaissement des
 cotisations auprès des caisses d’allocations familiales.
 4
 
@@ -633,26 +633,37 @@ alinéa 2 RAVS D.
 La Caisse verse à l'Etat, au 1er jour ouvrable de chaque mois, l'équivalent du montant des cotisations encaissées le mois
 précédent.
 
+850.053.1
 SECTION II
+
+R. d'applic. LPCFam
 
 COMMISSION D’ÉVALUATION
 
 Art. 46
 Commission permanente (art. 27, al.1 loi)
 1
-La Commission d’évaluation de la LPCFam A (ci-après : Commission) est une commission permanente au sens de la loi
+La Commission d’évaluation de la LPCFam A(ci-après : Commission) est une commission permanente au sens de la loi
 du 11 février 1970 sur l'organisation du Conseil d'Etat B.
 Art. 47
 Composition (art. 27, al. 2 et 3 loi)
 1
 La Commission est composée :
-a. du chef du département qui préside la Commission,
-b. de 2 représentants d’associations d’employeurs,
-c. de 2 représentants d’associations d’employés,
-d. de 2 représentants des communes vaudoises,
-e. de 2 représentants de l’Etat de Vaud.
+a.
+b.
+c.
+d.
+e.
 2
+
+du chef du département qui préside la Commission,
+de 2 représentants d’associations d’employeurs,
+de 2 représentants d’associations d’employés,
+de 2 représentants des communes vaudoises,
+de 2 représentants de l’Etat de Vaud.
+
 Le Conseil d’Etat désigne les membres sur proposition du département.
+
 3
 
 En cas de démission ou de vacance, le Conseil d’Etat procède aux remplacements nécessaires. Les nouveaux membres
@@ -674,7 +685,7 @@ relevant de sa compétence. L’article 48, alinéa 1 est applicable.
 Art. 50
 Association et information des autorités (art. 27, al. 6 loi)
 1
-La Commission associe les autorités d’application de la LPCFam A à ses travaux selon ses besoins.
+La Commission associe les autorités d’application de la LPCFam Aà ses travaux selon ses besoins.
 2
 
 Elle est renseignée par ces autorités sur toute donnée utile à son travail.
@@ -699,10 +710,6 @@ En cas d’urgence, le président peut recourir à une procédure de décision p
 5
 
 Pour ses délibérations, la Commission peut accorder aux mandataires une voix consultative.
-
-850.053.1
-
-R. d'applic. LPCFam
 
 Art. 52
 Rattachement (art. 27, al. 6 loi)
@@ -731,6 +738,11 @@ Disposition transitoire
 1
 Un arrêté du Conseil d’Etat règle, pour la période du 1er octobre au 31 décembre 2011, l’assiette et le taux des cotisations
 à charge des employeurs, des salariés et des indépendants au sens de l’article 23 LPCFam.
+
+Aide sociale
+
+850.053.1
+
 Art. 55
 Entrée en vigueur
 1
@@ -751,14 +763,14 @@ chaque enfant
 supplémentaire
 
 Couple
-29'575.33'933.38'005.41'577.45'149.48'720.-
+34'794.39'921.44'712.48'914.53'116.57'318.-
 
 Parent seul
-24'800.30'197.34'646.38'803.42'451.46'098.-
+29'176.35'526.40'760.45'651.49'942.54'233.-
 
-+ 3'572.-
++ 4'202.-
 
-+ 3'647.-
++ 4'291.-
 
 Montants limites de la PC Familles annuelle (art. 9, al. 1 loi; art. 9, al. 2
 règlement) Montants annuels en francs
@@ -774,14 +786,14 @@ chaque enfant
 supplémentaire
 
 Couple
-29'575.33'933.38'005.41'577.45'149.48'720.-
+34'794.39'921.44'712.48'914.53'116.57'318.-
 
 Parent seul
-24'800.30'197.34'646.38'803.42'451.46'098.-
+29'176.35'526.40'760.45'651.49'942.54'233.-
 
-+ 3'572.-
++ 4'202.-
 
-+ 3'647.-
++ 4'291.-
 
 Familles avec enfant(s) de 6 à 16 ans (aucun enfant de moins de 6 ans)
 avec
@@ -795,25 +807,28 @@ chaque enfant
 supplémentaire
 
 Couple
-5'286.9'644.13'716.17'288.20'860.24'432.-
+6'219.11'346.16'137.20'339.24'541.28'743.-
 
 Parent seul
-8'607.14'005.18'453.22'611.26'258.29'906.-
+10'126.16'476.21'710.26'601.30'892.35'183.-
 
-+ 3'572.-
++ 4'202.-
 
-+ 3'647.-
++ 4'291.-
 
-850.053.1
+en vigueur
+Etat au 01.05.2012
 
 Tableau des modifications ( RLPCFam )
 
-en vigueur
-Etat au 01.10.2011
+850.053.1
 
 Règlement d'application de la loi du 23 novembre 2010 sur les
 prestations complémentaires cantonales pour familles et les
 prestations cantonales de la rente-pont (RLPCFam)
+
+850.053.1-01
+
 du 17.08.2011
 
 (RA/FAO 23.08.2011)
@@ -821,6 +836,92 @@ du 17.08.2011
 ev le 01.10.2011
 
 (RA/FAO 23.08.2011)
+
+modif. en
+
+(RA/FAO 15.05.2012)
+
+ev le 01.05.2012
+
+(RA/FAO 15.05.2012)
+
+bloc le 02.05.2012
+Actes liés
+Art.
+Annexe
+
+Alinéa(s)
+
+9
+
+1
+
+850.053.1-02
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
+
+(RA/FAO 16.07.2013)
+
+ev le 01.08.2013
+
+(RA/FAO 16.07.2013)
+
+bloc le 03.07.2013
+Art.
+10
+
+Alinéa(s)
+1
+
+14
+
+En vigueur le
+
+Etat
+Modification
+
+historique
+
+2,3
+
+Introduction
+
+historique
+
+32
+
+3
+
+Modification
+
+historique
+
+33
+
+1h
+
+Introduction
+
+historique
+
+45
+
+3
+
+Modification
+
+historique
 
 850.053.1
 
@@ -834,9 +935,10 @@ Règlement d'application de la loi du 23 novembre 2010 sur les prestations
 complémentaires cantonales pour familles et les prestations cantonales de la
 rente-pont (RLPCFam)
 du 17.08.2011
+
 Préambule
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 1
 
@@ -849,7 +951,7 @@ Art. 2
 lien vers article
 
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 Comm. B : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 3
@@ -857,7 +959,7 @@ Art. 3
 lien vers article
 
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 7
 
@@ -865,7 +967,7 @@ lien vers article
 
 Comm. A : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 Comm. B : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 8
 
@@ -874,27 +976,27 @@ lien vers article
 Comm. A : Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
 survivants et invalidité (RS 831.301)
 Comm. B : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 9
 
 lien vers article
 
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 10
 
 lien vers article
 
-Comm. A : Actuellement loi du 02.12.2003 sur l'action sociale vaudoise ( RSV 850.051)
+Comm. A : Actuellement loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
 
 Art. 14
 
 lien vers article
 
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 18
 
@@ -902,7 +1004,7 @@ lien vers article
 
 Comm. A : Loi du 11.09.1973 sur l'aide aux études et à la formation professionnelle ( RSV 416.11)
 Comm. B : Règlement du 21.02.1975 d'application de la loi du 11.09.1973 sur l'aide aux études et à la
-formation professionnelle ( RSV 416.11.1)
+formation professionnelle (RSV 416.11.1)
 
 Art. 21
 
@@ -922,17 +1024,17 @@ maternité (RS 834.1)
 Comm. B : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
 prestations cantonales en faveur de la famille (RSV 836.01)
 Comm. C : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 23
 
 lien vers article
 
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 Comm. B : Règlement du 31.10.1947 sur l’assurance vieillesse et survivants (RS 831.101)
 Comm. C : Règlement du 21.02.1975 d'application de la loi du 11.09.1973 sur l'aide aux études et à la
-formation professionnelle ( RSV 416.11.1)
+formation professionnelle (RSV 416.11.1)
 
 Art. 26
 
@@ -945,28 +1047,27 @@ Art. 32
 
 lien vers article
 
-Comm. A : Loi du 20.06.2006 sur l'accueil de jour des enfants ( RSV 211.22)
+Comm. A : Loi du 20.06.2006 sur l'accueil de jour des enfants (RSV 211.22)
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 33
 
 lien vers article
 
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-Comm. B : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
-Comm. C : Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 
+Comm. B : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
+prestations cantonales de la rente-pont (RSV 850.053)
+Comm. C : Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
 Art. 34
 
 lien vers article
 
 Comm. A : Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
 survivants et invalidité (RS 831.301)
-
 Comm. B : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 Comm. C : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 35
@@ -974,7 +1075,7 @@ Art. 35
 lien vers article
 
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 40
 
@@ -983,28 +1084,28 @@ lien vers article
 Comm. A : Ordonnance du 15.01.1971 sur les prestations complémentaires à l'assurance-vieillesse,
 survivants et invalidité (RS 831.301)
 Comm. B : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 41
 
 lien vers article
 
 Comm. A : Règlement du 28.10.2004 sur les agences d'assurances sociales ( RSV 831.15.1)
-Comm. B : Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation ( RSV 831.11)
+Comm. B : Loi du 26.05.1965 sur l'organisation de la Caisse cantonale de compensation (RSV 831.11)
 
 Art. 43
 
 lien vers article
 
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 45
 
 lien vers article
 
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 Comm. B : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 Comm. C : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
 prestations cantonales en faveur de la famille ( RSV 836.01)
@@ -1015,21 +1116,21 @@ Art. 46
 lien vers article
 
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
-Comm. B : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
+prestations cantonales de la rente-pont (RSV 850.053)
+Comm. B : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (RSV 172.115)
 
 Art. 50
 
 lien vers article
 
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
-prestations cantonales de la rente-pont ( RSV 850.053)
+prestations cantonales de la rente-pont (RSV 850.053)
 
 Art. 53
 
 lien vers article
 
-Comm. A : Arrêté du 19.10.1977 sur les commissions ( RSV 172.115.5 )
+Comm. A : Arrêté du 19.10.1977 sur les commissions (RSV 172.115.5 )
 
 Annexe
 Barème pour besoins vitaux de la famille (art. 10, al. 1, let. a loi; art. 9, al. 1
@@ -1045,14 +1146,14 @@ chaque enfant
 supplémentaire
 
 Couple
-29'575.33'933.38'005.41'577.45'149.48'720.-
+34'794.39'921.44'712.48'914.53'116.57'318.-
 
 Parent seul
-24'800.30'197.34'646.38'803.42'451.46'098.-
+29'176.35'526.40'760.45'651.49'942.54'233.-
 
-+ 3'572.-
++ 4'202.-
 
-+ 3'647.-
++ 4'291.-
 
 Montants limites de la PC Familles annuelle (art. 9, al. 1 loi; art. 9, al. 2
 règlement) Montants annuels en francs
@@ -1068,14 +1169,14 @@ chaque enfant
 supplémentaire
 
 Couple
-29'575.33'933.38'005.41'577.45'149.48'720.-
+34'794.39'921.44'712.48'914.53'116.57'318.-
 
 Parent seul
-24'800.30'197.34'646.38'803.42'451.46'098.-
+29'176.35'526.40'760.45'651.49'942.54'233.-
 
-+ 3'572.-
++ 4'202.-
 
-+ 3'647.-
++ 4'291.-
 
 Familles avec enfant(s) de 6 à 16 ans (aucun enfant de moins de 6 ans)
 avec
@@ -1089,11 +1190,11 @@ chaque enfant
 supplémentaire
 
 Couple
-5'286.9'644.13'716.17'288.20'860.24'432.-
+6'219.11'346.16'137.20'339.24'541.28'743.-
 
 Parent seul
-8'607.14'005.18'453.22'611.26'258.29'906.-
+10'126.16'476.21'710.26'601.30'892.35'183.-
 
-+ 3'572.-
++ 4'202.-
 
-+ 3'647.-
++ 4'291.-
