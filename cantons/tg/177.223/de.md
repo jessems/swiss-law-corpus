@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.223"
 title: "Verordnung des Regierungsrates zur Besoldungsverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/90944/de"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/90946/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18323"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Das Departement bestimmt alle übrigen Zuordnungen.
 
 1. Januar 2011.
 
-1/2011
+2/2012
 
 Stellenplan,
 Stellenbesetzungsplan
@@ -110,7 +110,7 @@ Die Arbeitsbewertung berücksichtigt:
 
 in Kraft gesetzt auf den
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -156,26 +156,31 @@ per 1. Januar vorgenommen.
 3
 In begründeten Fällen können im Laufe des Jahres Besoldungsanpassungen vorgenommen werden, insbesondere wenn die Einarbeitungszeit oder
 eine Ausbildung abgeschlossen ist oder ein Funktionswechsel stattfindet.
-§ 8
-1
-Lohnerhöhnungen setzen gute Leistungen voraus.
 
 Gesamtlohnsumme
 
 Verfahren
 
-Lohnerhöhungen
-
 1) 177.22
 
-1/2011
+2/2012
 
 3
 
 177.223
 
+Lohnerhöhungen
+
+Lohnsenkungen
+
+Streitigkeiten
+
 Besoldungsverordnung - RRV
 
+§ 8
+1
+Lohnerhöhnungen setzen gute Leistungen voraus.
+2
 Als sehr gut oder gut gelten Leistungen, die mit den Prädikaten «A» und
 «B» beurteilt werden.
 1)3 Der Aufstieg in die Leistungszone IV und Lohnerhöhungen in dieser
@@ -183,12 +188,6 @@ Zone setzen sehr gute Leistungen, welche mit dem Prädikat «A» beurteilt
 werden, voraus.
 2)4 Als Beförderung gilt, wenn Mitarbeiterinnen oder Mitarbeiter in eine
 höhere Lohnklasse eingewiesen werden.
-2
-
-Lohnsenkungen
-
-Streitigkeiten
-
 § 9
 1
 Bei erstmals teilweise genügenden Leistungen, die mit dem Prädikat «C»
@@ -219,13 +218,12 @@ Staatskanzlei, dem Ober- oder dem Verwaltungsgericht eingereicht werden.
 3
 Das Gesuch wird an die Paritätische Begutachtungskommission weitergeleitet, sofern die umstrittene Besoldungsanpassung nicht zugunsten der
 darum ersuchenden Person direkt geändert wird.
-
 1) Fassung gemäss RRV vom 9. November 1999.
 2) Fassung gemäss RRV vom 5. Dezember 2000.
 
 4
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -278,7 +276,7 @@ Leistungsprämien
 
 1) Fassung gemäss RRV vom 25. Mai 2004.
 
-1/2011
+2/2012
 
 5
 
@@ -331,7 +329,7 @@ familiären Gründen aufgelöst wird.
 
 6
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -384,7 +382,7 @@ Berechnungsgrundlagen
 
 2006.
 
-1/2011
+2/2012
 
 7
 
@@ -447,7 +445,7 @@ gemäss RRV vom 23. November 2010, in Kraft gesetzt auf den
 
 8
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -502,7 +500,7 @@ Bereitschaftsdienst
 1) Fassung gemäss RRV vom 5. Dezember 2000.
 2) Indexstand 101.8 Punkte (Basis: 1993)
 
-1/2011
+2/2012
 
 9
 
@@ -562,7 +560,7 @@ Regierungsrat bestimmten Verwaltungseinheiten oder Personalkategorien.
 
 10
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -612,7 +610,7 @@ zweiten Jahr
 
 1) 177.22
 
-1/2011
+2/2012
 
 11
 
@@ -671,7 +669,7 @@ zu erteilen und Unterlagen zur Verfügung zu stellen.
 
 12
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -722,7 +720,7 @@ oder Unfall
 1) Fassung gemäss RRV vom 28. Juni 2005.
 2) 177.22
 
-1/2011
+2/2012
 
 13
 
@@ -779,7 +777,7 @@ Urlaub gewährt.
 
 14
 
-1/2011
+2/2012
 
 177.223
 
@@ -830,7 +828,7 @@ mit dem Tag der vorgesehenen Auflösung des Dienstverhältnisses.
 
 1. Januar 2009.
 
-1/2011
+2/2012
 
 Anspruch nach
 Kündigung
@@ -889,7 +887,7 @@ Der 13. Monatslohn ist in sämtlichen Jahresgrundbesoldungen inbegriffen.
 
 16
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -936,7 +934,7 @@ der RRV über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den
 2006.
 3) 177.22
 
-1/2011
+2/2012
 
 17
 
@@ -992,7 +990,7 @@ der RRV über die Rechtsstellung des Staatspersonals, in Kraft gesetzt auf den
 
 18
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -1043,7 +1041,7 @@ Arbeitsverhinderung
 
 2006.
 
-1/2011
+2/2012
 
 19
 
@@ -1063,52 +1061,46 @@ unbefristet angestellte Mitarbeiterinnen.
 Praktikantinnen
 und Praktikanten
 
-Anfangsbesoldung
+Besoldungsrahmen
 
 Polizeiaspirantinnen
 und -aspiranten
 
-§ 55
+Auszubildende
+
+§ 55 2)
 1
-Massgebend für die Besoldung ist die Funktion, welche die Praktikantin
-oder der Praktikant ausübt. Sie werden in die entsprechende Besoldungsklassen eingewiesen.
+Massgebend für die Besoldung ist die Funktion, welche Praktikantinnen
+und Praktikanten ausüben. Sie werden mit einem Anfangsanteil in die entsprechende Besoldungsklasse eingewiesen.
 2
-Der Regierungsrat kann für bestimmte Gruppen von Praktikantinnen und
-Praktikanten Spezialregelungen vorsehen.
+Die Besoldungsentwicklung während der Ausbildungszeit wird entsprechend der Berufserfahrung festgelegt.
 3
-Die Besoldungsentwicklung während der Ausbildungszeit wird entsprechend Einsatz und Leistung festgelegt.
-4
 Die Besoldung bei Arbeitsverhinderung richtet sich nach § 54.
-§ 56
-Die Anfangsbesoldung richtet sich nach dem Minimum der Besoldungsklasse. Sie wird in der Regel im Sinne eines Anlaufsanteils reduziert,
-höchstens aber auf einen Minimalsatz von
-1. 25 % bei Personal ohne abgeschlossene Ausbildung für die ausgeübte
-Funktion und ohne Berufserfahrung,
-2. 50 % bei Personal mit abgeschlossener Ausbildung ohne Berufserfahrung,
-3. 75 % bei Personal mit abgeschlossener Ausbildung und Berufserfahrung.
+§ 56 2)
+Das Departement für Finanzen und Soziales legt den Besoldungsrahmen
+fest.
 § 57
 Die Besoldung der Polizeiaspirantinnen und -aspiranten wird vom Departement für Justiz und Sicherheit im Rahmen der Besoldungsklasse 12
 festgelegt.
-
-1) Fassung gemäss RRV vom 28. Juni 2005.
-
-20
-
-1/2011
-
-Besoldungsverordnung - RRV
-
-§ 58 1)
+§ 58 3)
 Die Besoldungen der Auszubildenden orientieren sich an den Ansätzen
 oder Empfehlungen der massgebenden Berufsverbände oder entsprechenden Vereinbarungen.
 
-177.223
+1) Fassung gemäss RRV vom 28. Juni 2005.
+2) Fassung gemäss RRV vom 17. April 2012, in Kraft gesetzt auf den 1. Mai 2012.
+3) Fassung gemäss RRV vom 25. Mai 2004.
 
-Auszubildende
+20
+
+2/2012
+
+Besoldungsverordnung - RRV
+
+177.223
 
 VI. Auslagen zu dienstlichen Zwecken
 § 59
-2)1 Die im Rahmen der dienstlichen Tätigkeit entstandenen Auslagen werden ersetzt.
+1)1 Die im Rahmen der dienstlichen Tätigkeit entstandenen Auslagen werden ersetzt.
 2
 Sind mit dienstlichen Tätigkeiten notwendigerweise andere Auslagen als
 solche für Verpflegung oder Fahrt verbunden, wie Übernachtung, Kurs-,
@@ -1120,40 +1112,14 @@ Die Spesenrechnungen sind von der vorgesetzten Stelle zu genehmigen.
 4
 Der Regierungsrat kann für einzelne Bereiche oder Personalkategorien
 von den nachstehenden Bestimmungen abweichende Entschädigungsansätze oder pauschale Spesenentschädigungen vorsehen.
-§ 59a 2)
+§ 59a 1)
 Der Regierungsrat kann Entschädigungsregelungen vorsehen, gemäss
 welchen Auslagen, die vor oder nach der eigentlichen Arbeitstätigkeit
 anfallen, ersetzt werden.
 § 60
 Für eine Hauptmahlzeit werden Fr. 20.– vergütet, wenn wegen einer
 dienstlichen Abwesenheit die auswärtige Einnahme dieser Mahlzeit notwendig ist; höhere Auslagen müssen belegt werden.
-
-Spesen
-
-Berufsauslagen
-
-Verpflegung
-
-1) Fassung gemäss RRV vom 25. Mai 2004.
-2) Fassung gemäss RRV vom 28. November 2006.
-
-1/2011
-
-21
-
-177.223
-
-Fahrtkosten
-
-Öffentliche
-Verkehrsmittel
-
-Fahrzeuge
-
-Besoldungsverordnung - RRV
-
 § 61
-1
 Die Vergütung der Fahrtkosten wird grundsätzlich vom Dienstort aus
 berechnet. Dienstfahrten am Dienstort geben ebenfalls Anspruch auf Entschädigung.
 1)2 Mitarbeiterinnen und Mitarbeiter können an Tagen, an welchen sie
@@ -1161,6 +1127,33 @@ ausserhalb des gewöhnlichen Dienstortes tätig sind, grundsätzlich die
 Fahrtkosten für die effektive Distanz vom Wohnort bis zum Einsatzort,
 jedoch maximal die Distanz vom gewöhnlichen Dienstort bis zum
 Einsatzort beanspruchen.
+1
+
+Spesen
+
+Berufsauslagen
+
+Verpflegung
+
+Fahrtkosten
+
+1) Fassung gemäss RRV vom 28. November 2006.
+
+2/2012
+
+21
+
+177.223
+
+Öffentliche
+Verkehrsmittel
+
+Fahrzeuge
+
+Kilometerentschädigung
+
+Besoldungsverordnung - RRV
+
 § 62
 1
 Für Dienstfahrten mit öffentlichen Verkehrsmitteln werden die Billettkosten 2. Klasse vergütet. Beträgt die einfache Reisedistanz mehr als 75
@@ -1188,15 +1181,6 @@ Wenn ausnahmsweise auf Ersuchen der Verwaltungseinheit das private
 Fahrzeug für eine dienstliche Fahrt zur Verfügung gestellt wird, besteht
 auch Anspruch auf eine Kilometerentschädigung vom Wohnort bis zum
 Dienstort.
-
-1) Fassung gemäss RRV vom 28. November 2006.
-
-22
-
-1/2011
-
-Besoldungsverordnung - RRV
-
 § 64 1)
 Sämtliche Kosten der Benützung privater Fahrzeuge für Dienstfahrten
 werden mit einer pauschalen Kilometerentschädigung nach folgenden Ansätzen abgegolten:
@@ -1207,7 +1191,19 @@ anschliessend 60 Rp./km;
 50 Rp./km;
 3. Kleinmotorrad
 30 Rp./km.
-§ 65 2)
+
+1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
+
+2006.
+
+22
+
+2/2012
+
+Besoldungsverordnung - RRV
+
+§ 65 1)
+1
 Schäden an eigenen Fahrzeugen der Mitarbeiterinnen und Mitarbeiter
 sind im Rahmen der vom Kanton abgeschlossenen Motorfahrzeug-Kaskoversicherung gedeckt, sofern die Fahrten mit dem Privatfahrzeug im
 Auftrag und Interesse des Kantons erfolgt sind und sofern dafür eine
@@ -1222,8 +1218,6 @@ der Unfallrapport einzureichen.
 4
 Bei grobfahrlässigem Selbstverschulden oder bei Vorsatz entsteht kein
 Entschädigungsanspruch.
-1
-
 § 66
 1
 Wird eine Arbeitskleidung vorgeschrieben, wird diese vom Kanton
@@ -1232,10 +1226,22 @@ ausgerichtet.
 2
 Für besonders beschwerliche und schmutzige Arbeiten können Spezialausrüstungen zur Verfügung gestellt oder Beiträge zu deren Beschaffung
 abgegeben werden.
+§ 67
+Mitarbeiterinnen und Mitarbeitern werden in der Regel der notwendige
+Büroraum und die Arbeitseinrichtungen zur Verfügung gestellt.
+2
+Müssen Büroraum und Arbeitseinrichtungen selbst zur Verfügung gestellt werden, besteht Anspruch auf eine vom Regierungsrat festzusetzende Entschädigung.
+3
+Für die private Nutzung des vom Kanton zur Verfügung gestellten Büroraumes und der Arbeitseinrichtungen ist eine angemessene Entschädigung
+zu entrichten. Der Regierungsrat erlässt entsprechende Weisungen.
+1
+
+§ 68
+Für Dienstwohnungen ist der ortsübliche Mietwert vergleichbarer
+Wohnungen massgebend. Der Regierungsrat legt die Entschädigung auf
+Antrag des Departementes für Finanzen und Soziales fest.
 
 177.223
-
-Kilometerentschädigung
 
 Schäden an
 Privatfahrzeugen
@@ -1244,38 +1250,21 @@ bei Dienstfahrten
 Arbeitskleider
 und Spezialausrüstungen
 
-1) Fassung gemäss RRV vom 16. Januar 2006, in Kraft gesetzt auf den 1. Januar
-
-2006.
-
-2) Fassung gemäss RRV vom 25. Mai 2004.
-
-1/2011
-
-23
-
-177.223
-
 Büroentschädigung,
 Arbeitseinrichtungen
 
 Dienstwohnungen
 
+1) Fassung gemäss RRV vom 25. Mai 2004.
+
+2/2012
+
+23
+
+177.223
+
 Besoldungsverordnung - RRV
 
-§ 67
-1
-Mitarbeiterinnen und Mitarbeitern werden in der Regel der notwendige
-Büroraum und die Arbeitseinrichtungen zur Verfügung gestellt.
-2
-Müssen Büroraum und Arbeitseinrichtungen selbst zur Verfügung gestellt werden, besteht Anspruch auf eine vom Regierungsrat festzusetzende Entschädigung.
-3
-Für die private Nutzung des vom Kanton zur Verfügung gestellten Büroraumes und der Arbeitseinrichtungen ist eine angemessene Entschädigung
-zu entrichten. Der Regierungsrat erlässt entsprechende Weisungen.
-§ 68
-Für Dienstwohnungen ist der ortsübliche Mietwert vergleichbarer
-Wohnungen massgebend. Der Regierungsrat legt die Entschädigung auf
-Antrag des Departementes für Finanzen und Soziales fest.
 § 69 1)
 
 2. Teil: Zentrale Justizinstanzen, Rekurskommissionen,
@@ -1283,6 +1272,13 @@ Bezirksgerichte und Kreisämter 2)
 I. Allgemeine Bestimmungen
 Geschäftslast,
 Stundenansätze
+
+Weiteres Personal
+
+Besoldung
+während der
+Einführung
+in das Amt
 
 § 70
 1
@@ -1292,21 +1288,6 @@ nach Stundenansätzen festgesetzt.
 3)3 Lässt sich die Besoldung nicht auf der Basis der Geschäftslast berechnen, wird sie, wie auch die Besoldung der stellvertretenden Personen,
 nach dem Stundenaufwand gemäss dem altersabhängigen Stundenteiler
 festgelegt.
-
-1) Fassung gemäss RRV vom 6. Dezember 2005.
-2) Fassung gemäss RRV vom 23. November 2010,
-
-1. Januar 2011.
-3) Fassung gemäss RRV vom 5. Dezember 2000.
-
-24
-
-in Kraft gesetzt auf den
-
-1/2011
-
-Besoldungsverordnung - RRV
-
 § 71
 1
 Weiteres Personal wird im Rahmen des ordentlichen Budgetverfahrens
@@ -1324,19 +1305,26 @@ Minimums der für das Amt massgebenden Besoldungsklasse nicht überschreiten.
 Erfolgt die Einführung nach dem Amtsantritt nicht auf dem eigenen
 Kreisamt der Amtsinhaberin oder des -inhabers, besteht nur Anspruch auf
 die Besoldung gemäss Absatz 1.
+1) Fassung gemäss RRV vom 6. Dezember 2005.
+2) Fassung gemäss RRV vom 23. November 2010,
+
+1. Januar 2011.
+3) Fassung gemäss RRV vom 5. Dezember 2000.
+
+24
+
+in Kraft gesetzt auf den
+
+2/2012
+
+Besoldungsverordnung - RRV
+
 § 73
 Bei Kombinationsämtern darf die Summe der Besoldungsteile aus den
 einzelnen Ämtern die höchstmögliche Besoldung eines Einzelamtes nicht
 überschreiten.
 
 177.223
-
-Weiteres Personal
-
-Besoldung
-während der
-Einführung
-in das Amt
 
 Kombinationsämter
 
@@ -1348,27 +1336,10 @@ betroffenen Richterinnen und Richtern festgesetzt.
 
 Stundenaufwand
 
-1) Fassung
-
-gemäss RRV vom 23. November 2010, in Kraft gesetzt auf den
-1. Januar 2011.
-
-1/2011
-
-25
-
-177.223
-
-Besoldungsverordnung - RRV
-
 III. Bezirksämter 1)
 §§ 77 – 79 1)
 
 IV. Grundbuchämter und Notariate
-Zuordnung
-
-Personal
-
 § 80
 Grundbuchverwalterinnen und -verwalter, Notarinnen und Notare werden
 vom Departement für Justiz und Sicherheit im Rahmen der Richtpositionskette «Abteilungsleiter» eingereiht.
@@ -1382,12 +1353,35 @@ Die Besoldungsanpassungen gemäss § 12 der Besoldungsverordnung des
 Grossen Rates 2) werden auf Vorschlag der leitenden Amtspersonen der
 Grundbuchämter und Notariate vom Inspektorat vorgenommen.
 
+Zuordnung
+
+Personal
+
+1) Fassung
+
+gemäss RRV vom 23. November 2010, in Kraft gesetzt auf den
+1. Januar 2011.
+2) 177.22
+
+2/2012
+
+25
+
+177.223
+
+Besoldungsverordnung - RRV
+
 V. Friedensrichter- und Betreibungsämter
 Zuordnung
 Betreibungsamt
 
 Zuordnung
 Friedensrichteramt
+
+Konkursentschädigung
+
+Gebühren
+und Auslagen
 
 § 82
 1
@@ -1401,27 +1395,10 @@ Die Besoldung der Friedensrichterinnen und -richter erfolgt nach der
 Anzahl der eingegangenen Vorstandsbegehren.
 1)2 Die Grundbesoldung beträgt jährlich Fr. 4 200.– und umfasst die Erledigung von 20 Begehren. Für jedes weitere erledigte Begehren wird ein
 Betrag von Fr. 210.– ausgerichtet.
-
-1) Fassung
-
-gemäss RRV vom 23. November 2010, in Kraft gesetzt auf den
-1. Januar 2011.
-2) 177.22
-
-26
-
-1/2011
-
-Besoldungsverordnung - RRV
-
-177.223
-
+3
 Die Grundbesoldung wird jeweils Ende Januar oder am Ende des auf den
 Stellenantritt folgenden Monats ausbezahlt. Die Auszahlung der von den
-weiteren Vorstandsbegehren abhängigen Besoldung erfolgt nach Abrechnung im Folgemonat 1).
-
-3
-
+weiteren Vorstandsbegehren abhängigen Besoldung erfolgt nach Abrechnung im Folgemonat 2).
 § 84
 Die Konkursarbeiten der Betreibungsbeamtinnen und -beamten werden
 entsprechend dem zeitlichen Aufwand im Stundenlohn nach dem Ansatz
@@ -1438,6 +1415,19 @@ dem Kanton abzuliefern.
 Betreibungsbeamtinnen und -beamten, Friedensrichterinnen und -richter
 und deren Angestellte haben Anspruch auf Ersatz ihrer Auslagen gemäss
 dieser Verordnung.
+
+1) Fassung
+
+gemäss RRV vom 23. November 2010, in Kraft gesetzt auf den
+1. Januar 2011.
+2) Fassung gemäss RRV vom 5. Dezember 2000.
+
+26
+
+2/2012
+
+Besoldungsverordnung - RRV
+
 § 86
 1
 Das Personal der Betreibungsämter wird den einzelnen Ämtern vom
@@ -1445,30 +1435,27 @@ Konkursamt zugeteilt und nach den gleichen Grundsätzen wie das
 Personal der Zentralverwaltung zugeordnet.
 2
 Die Besoldungsanpassungen gemäss § 12 der Besoldungsverordnung des
-Grossen Rates 2) werden auf Vorschlag der leitenden Amtspersonen der
+Grossen Rates 1) werden auf Vorschlag der leitenden Amtspersonen der
 Betreibungsämter vom Konkursamt vorgenommen.
-
-Konkursentschädigung
-
-Gebühren
-und Auslagen
-
-Personal
-
-1) Fassung gemäss RRV vom 5. Dezember 2000.
-2) 177.22
-
-1/2011
-
-27
 
 177.223
 
-Besoldungsverordnung - RRV
+Personal
 
 3. Teil: Übergangs- und Schlussbestimmungen
-§ 87 1)
-§ 88 2)
+§ 87 2)
+§ 88 3)
+§ 89
+Die Verordnung des Regierungsrates zur Besoldungsverordnung vom
+4. Dezember 1990 wird aufgehoben.
+§ 90 4)
+Allfällige in Anstellungsentscheiden und Arbeitsverträgen zugesicherte
+Ansprüche im Zusammenhang mit Entschädigungen für Auslagen zu
+dienstlichen Zwecken werden unter Wahrung der entsprechenden Kündigungsfristen den ab 1. Dezember 2006 geltenden Entschädigungsregelungen angepasst.
+§ 90a 5)
+Für Mitarbeiterinnen, welche den Urlaub bei Schwangerschaft und
+Niederkunft vor dem 1. Juli 2005 antreten, richtet sich der Anspruch
+während der ganzen Dauer des Urlaubes nach bisherigem Recht.
 
 Aufhebung
 bisherigen
@@ -1478,36 +1465,34 @@ Rechtes
 
 Übergangsrecht
 
-Inkrafttreten
-
-§ 89
-Die Verordnung des Regierungsrates zur Besoldungsverordnung vom
-4. Dezember 1990 wird aufgehoben.
-§ 90 3)
-Allfällige in Anstellungsentscheiden und Arbeitsverträgen zugesicherte
-Ansprüche im Zusammenhang mit Entschädigungen für Auslagen zu
-dienstlichen Zwecken werden unter Wahrung der entsprechenden Kündigungsfristen den ab 1. Dezember 2006 geltenden Entschädigungsregelungen angepasst.
-§ 90a 4)
-Für Mitarbeiterinnen, welche den Urlaub bei Schwangerschaft und
-Niederkunft vor dem 1. Juli 2005 antreten, richtet sich der Anspruch
-während der ganzen Dauer des Urlaubes nach bisherigem Recht.
-§ 91
-Diese Verordnung tritt am 1. Januar 2000 in Kraft.
-
-1) Änderung bisherigen Rechtes, ABl. 2008, Seite 2732, in Kraft gesetzt auf den
+1) 177.22
+2) Änderung bisherigen Rechtes, ABl. 2008, Seite 2732, in Kraft gesetzt auf den
 
 1. Januar 2009.
 
-2) Fassung gemäss RRV vom 25. Mai 2004.
-3) Änderung bisherigen Rechtes, ABl. 1999,
+3) Fassung gemäss RRV vom 25. Mai 2004.
+4) Änderung bisherigen Rechtes, ABl. 1999,
 
 Seite 2025 f., ABl. 2005, Seite
 1377 f.; wieder eingefügt durch RRV vom 28. November 2006.
-4) Fassung gemäss RRV vom 28. Juni 2005.
+5) Fassung gemäss RRV vom 28. Juni 2005.
+
+2/2012
+
+27
+
+177.223
+
+Besoldungsverordnung - RRV
+
+Inkrafttreten
+
+§ 91
+Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
 28
 
-1/2011
+2/2012
 
 177.223
 
@@ -1539,7 +1524,7 @@ Selbständiges Bearbeiten komplexer Aufgaben und Führen schwieriger
 Verhandlungen. Abfassen anspruchsvoller Berichte usw.
 Mitarbeitendenführung, Stellvertretung der Hauptabteilungsleitung, Projektleitung und/oder -mitarbeit.
 
-1/2011
+2/2012
 
 29
 
@@ -1579,7 +1564,7 @@ Informatik, Personalwesen und Organisation.
 
 30
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -1610,7 +1595,7 @@ mit kaufmännischer Erfahrung. Erledigen der allgemeinen Sekretariatsaufgaben (K
 Telefonvermittlung, Sitzungsorganisation, einfache Protokollführung)
 und/oder Betreuen eines enger begrenzten Sachgebietes.
 
-1/2011
+2/2012
 
 31
 
@@ -1649,7 +1634,7 @@ für das Amt / die Anstalt.
 
 32
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -1665,8 +1650,7 @@ höhere Ausbildung, vertiefte Fach- und Spezialkenntnisse. Zumeist langjährige 
 Selbständiges Bearbeiten komplexer Aufgaben und Führen schwieriger
 Verhandlungen. Abfassen anspruchsvoller Berichte usw.
 Mitarbeitendenführung, Stellvertretung der Hauptabteilungsleitung, Projektleitung und/oder -mitarbeit.
-Wissenschaftliche Sachbearbeiterinnen und Sach
-bearbeiter
+Wissenschaftliche Sachbearbeiterinnen und Sachbearbeiter
 Klassen 19–25
 Stabs- und/oder Sachbearbeitungsfunktion.
 Akademische Ausbildung in naturwissenschaftlicher oder technischer
@@ -1685,7 +1669,7 @@ Durchführen von Kostenvoranschlägen, Beratungen und Auskunftserteilung. Eventu
 Lösen qualifizierter Sonderaufgaben. Ausführen anspruchsvoller Kontrollaufgaben, die theoretisch fundierte Kenntnisse und langjährige Erfahrung
 voraussetzen.
 
-1/2011
+2/2012
 
 33
 
@@ -1723,7 +1707,7 @@ Auswertung von Untersuchungsergebnissen und Abfassen einfacher Berichte. Oft wei
 
 34
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -1737,8 +1721,7 @@ Ausführen einfacher technischer Hilfsarbeiten, z.B. im Labor.
 Arbeiten, die in erster Linie Exaktheit und Zuverlässigkeit verlangen; teilweise erschwerte Arbeitsbedingungen.
 
 Handwerk und Hauswirtschaft
-Hauswirtschaftliche Betriebsleiterinnen und Betriebs
-leiter
+Hauswirtschaftliche Betriebsleiterinnen und Betriebsleiter
 Klassen 15–19
 Leiten des hauswirtschaftlichen Dienstes eines Kollektivhaushaltes (z.B.
 Konvikt).
@@ -1762,7 +1745,7 @@ Handwerkliche Berufslehre und/oder vertiefte Fach- und Spezialkenntnisse mit lä
 Organisation des Arbeitsablaufes mit zum Teil administrativen Arbeiten.
 Zumeist volle eigene Mitarbeit.
 
-1/2011
+2/2012
 
 35
 
@@ -1805,7 +1788,7 @@ Motorfahrzeugen. Eventuell Übertragung eines Bereiches (z.B. Strassenstrecke) z
 
 36
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -1840,7 +1823,7 @@ Anspruchsvolle interne und externe Einzel- und Gruppenkontakte.
 Mitarbeitendenführung und Projektmanagement. Gesamtverantwortung
 für das Amt/die Anstalt.
 
-1/2011
+2/2012
 
 37
 
@@ -1883,7 +1866,7 @@ eventuell Erteilen von Unterricht an Landwirtschaftlicher Schule.
 
 38
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -1913,7 +1896,7 @@ Administration.
 Übernahme von speziellen Fachaufgaben. Erhöhte Anforderungen an das
 physische Arbeitsvermögen unter oft erschwerten Umweltbedingungen.
 
-1/2011
+2/2012
 
 39
 
@@ -1952,7 +1935,7 @@ Regel erschwerten Umweltbedingungen.
 
 40
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -1990,7 +1973,7 @@ Ausführen einfacher bis vielfältiger landwirtschaftlicher Arbeiten auf dem
 Feld und im Stall. Betreuen eines Viehstandes. Erledigen spezieller Aufgaben (z.B. Bedienen und Revision von Maschinen).
 Hohe Anforderungen an das physische Arbeitsvermögen unter oft erschwerten Umweltbedingungen.
 
-1/2011
+2/2012
 
 41
 
@@ -2031,7 +2014,7 @@ für das Amt/die Anstalt.
 
 42
 
-1/2011
+2/2012
 
 Besoldungsverordnung - RRV
 
@@ -2071,7 +2054,7 @@ Arbeitsgänge, längere Erfahrung.
 Arbeitsdisposition vor allem auf dem Arbeitsplatz, Anleiten bei der
 Arbeitserfüllung bzw. eigene aktive Mitarbeit.
 
-1/2011
+2/2012
 
 43
 
@@ -2112,7 +2095,7 @@ für das Amt/die Anstalt.
 
 44
 
-1/2011
+2/2012
 
 177.223
 
@@ -2149,7 +2132,7 @@ Pädagogische Therapeutinnen und Therapeuten
 Klassen 17–21
 Ausführung heilpädagogischer Massnahmen (z.B. Logopädie, Legasthenie, Psychomotorik-Therapie).
 
-1/2011
+2/2012
 
 45
 
@@ -2200,7 +2183,7 @@ gemäss RRV vom 23. November 2010, in Kraft gesetzt auf den
 
 46
 
-1/2011
+2/2012
 
 177.223
 
@@ -2253,7 +2236,7 @@ Klassen 19–25
 Leiterin oder Leiter eines anspruchsvollen Bereiches mit verschiedenartigen Aufgaben und Mitarbeiterinnen und Mitarbeitern mit höherer
 Ausbildung.
 
-1/2011
+2/2012
 
 47
 
@@ -2312,4 +2295,4 @@ Klasse 13
 
 48
 
-1/2011
+2/2012
