@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20120101-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Januar 2012)
+vom 14. Juni 2002 (Stand am 1. Mai 2012)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -556,7 +556,6 @@ RIR0809
 RIR1001
 RIR1002
 RIR1003
-RIR1004
 
 Technische Schnittstellenanforderungen: Basisdokument
 Flugfunk
@@ -585,7 +584,6 @@ Satellitennavigationssysteme (RNSS)
 Alarmanlagen
 Eisenbahnanwendungen
 Suchen, Verfolgen und Erfassen von Daten
-Funkortung
 
 5
 5
@@ -594,27 +592,26 @@ Funkortung
 1
 8
 11
-6
-15
+7
+16
 9
 5
 5
 3
-9
+10
 3
 6
-5
+6
 5
 3
 4
 3
-5
-8
+6
+9
 1
 6
 6
 6
-10
 
 27
 
@@ -626,8 +623,9 @@ Fassung gemäss Ziff. I der V des BAKOM vom 5. Dez 2008 (AS 2008 6471). Bereinig
 gemäss Ziff. II der V des BAKOM vom 17. Aug. 2009 (AS 2009 4229), Ziff. I der V des
 BAKOM vom 30. Nov. 2009 (AS 2009 6543), vom 15. März 2010 (AS 2010 959), vom
 16. Aug. 2010 (AS 2010 3549), vom 1. Nov. 2010 (AS 2010 5067), Ziff. II der V des
-BAKOM vom 7. April 2011 (AS 2011 1391), vom 5. Sept. 2011 (AS 2011 4339) und
-Ziff. I der V des BAKOM vom 14. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5265).
+BAKOM vom 7. April 2011 (AS 2011 1391), vom 5. Sept. 2011 (AS 2011 4339), Ziff. I
+der V des BAKOM vom 14. Nov. 2011 (AS 2011 5265) und vom 12. April 2012, in Kraft
+seit 1. Mai 2012 (AS 2012 1921).
 Die vorgeschriebenen Schnittstellen können beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel, oder unter www.bakom.ch > Das BAKOM >
 Rechtliche Grundlagen > Vollzugspraxis > Geräte & Anlagen > Technische Schnittstellenanforderungen (RIR) bezogen werden.
@@ -642,6 +640,7 @@ Titel der technischen Anforderung
 
 Ausgabe
 
+RIR1004
 RIR1005
 RIR1006
 RIR1007
@@ -653,6 +652,7 @@ RIR1012
 RIR1013
 RIR1021
 
+Funkortung
 Induktive Anwendungen
 Drahtlose Anwendungen im Gesundheitswesen
 Modell-Fernsteuerungen
@@ -670,8 +670,9 @@ Amateurfunkanlagen
 CB-Funkanlagen
 Funkortung (zivil)
 
+10
 7
-7
+8
 4
 9
 14
@@ -687,7 +688,7 @@ RIR1101
 RIR1102
 RIR1108
 
-4
+5
 7
 4
 3
