@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/1230/show_as_json"
+version: "2012-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/1276/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Delegation von Kompetenzen des Regierungsrates
 
-Vom 08.11.1982 (Stand 01.01.2012)
+Vom 08.11.1982 (Stand 01.05.2012)
 
 Der Regierungsrat des Kantons Aargau
 
@@ -119,7 +119,8 @@ beschliesst:
 - b) Departement Bildung, Kultur und Sport:
   -  Beschwerden gegen Aufnahme-, Disziplinar- und Promotionsentscheide der Schulleitungen der Mittelschulen;
 - c) \* Departement Gesundheit und Soziales:
-  -  Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und Amtsärzte und Amtstierärztinnen und Amtstierärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung
+  -  Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und Amtsärzte und Amtstierärztinnen und Amtstierärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung;
+  -  Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden und des kantonalen Veterinärdienstes im Vollzugsbereich der Hundegesetzgebung.
 - d) \* Departement Bau, Verkehr und Umwelt:
   -  Beschwerden gegen Entscheide der Gemeinderäte: in Anwendung der Bau- und Umweltschutzgesetzgebung einschliesslich der Gemeindebauvorschriften und der Vorschriften aus dem Bereich der Wasserversorgung; in Anwendung der Gewässerschutzgesetzgebung; über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^15]; über Verkehrsbeschränkungen und -anordnungen,
   -  Entscheid über Einwendungen und bereinigte Strassenbauprojekte für Kantonsstrassen mit Baukosten bis zu Fr. 100'000.– sowie Entscheid über Einwendungen und bereinigte Wasserbauprojekte mit Baukosten bis zu Fr. 1'000'000.–,
@@ -207,6 +208,8 @@ Bd. 10 S. 734
 | 16.11.2011 | 01.01.2012 | § 1 Abs. 1, lit. a), 18. | aufgehoben | 2011/6-27 |
 | 16.11.2011 | 01.01.2012 | § 1 Abs. 1, lit. a), 20. | aufgehoben | 2011/6-27 |
 | 16.11.2011 | 01.01.2012 | § 2 Abs. 1, lit. a), 3. | aufgehoben | 2011/6-27 |
+| 07.03.2012 | 01.05.2012 | § 2 Abs. 1, lit. c), 1. | geändert | 2012/2-06 |
+| 07.03.2012 | 01.05.2012 | § 2 Abs. 1, lit. c), 2. | eingefügt | 2012/2-06 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -255,6 +258,8 @@ Bd. 10 S. 734
 | § 2 Abs. 1, lit. a), 11. | 28.09.2011 | 01.01.2012 | eingefügt | 2011/6-14 |
 | § 2 Abs. 1, lit. b), 1. | 11.05.2011 | 01.07.2011 | geändert | 2011/3-29 |
 | § 2 Abs. 1, lit. c) | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 412 |
+| § 2 Abs. 1, lit. c), 1. | 07.03.2012 | 01.05.2012 | geändert | 2012/2-06 |
+| § 2 Abs. 1, lit. c), 2. | 07.03.2012 | 01.05.2012 | eingefügt | 2012/2-06 |
 | § 2 Abs. 1, lit. d) | 23.09.2009 | 01.01.2010 | geändert | 2009 S. 334 |
 | § 2 Abs. 1, lit. d), 1. | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 2 Abs. 1, lit. d), 2. | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
