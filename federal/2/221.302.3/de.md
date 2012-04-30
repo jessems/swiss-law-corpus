@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Verordnung vom 22. August 2007 über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsverordnung, RAV)"
 short: "RAV"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20110401-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ der Revisorinnen und Revisoren
 221.302.3
 
 (Revisionsaufsichtsverordnung, RAV)
-vom 22. August 2007 (Stand am 1. April 2011)
+vom 22. August 2007 (Stand am 1. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 10 Absatz 2, 15 Absatz 2, 21 Absatz 3, 33 Absatz 2,
@@ -101,13 +101,15 @@ b.
 
 bestehende Verlustscheine.
 
-Art. 5
+Art. 54
 
 Abschluss eines Universitäts- oder Fachhochschulstudiums
 
-Als Abschluss eines Universitäts- oder Fachhochschulstudiums gilt der Abschluss
-als Bachelor, Master, Rechtsanwältin oder Rechtsanwalt sowie ein Lizentiat.
-Art. 64
+Als Abschlüsse eines Universitäts- oder Fachhochschulstudiums (Art. 4 Abs. 2
+Bst. c RAG) gelten Abschlüsse der ersten Studienstufe (Bachelorstudium) mit
+180 Kreditpunkten oder der zweiten Studienstufe (Masterstudium) mit zusätzlichen
+90 bis 120 Kreditpunkten nach dem Europäischen Kredittransfersystem (ECTS).
+Art. 65
 
 Nachweis der notwendigen Kenntnisse des schweizerischen Rechts
 
@@ -123,9 +125,12 @@ oder der Gesuchsteller einer Fachperson, welche die gesetzlichen Anforderungen
 erfüllt, formell unterstellt war und die Tätigkeit weisungsgebunden ausgeübt hat.
 
 4
+5
 
 2
 
+Fassung gemäss Ziff. I der V vom 18. April 2012, in Kraft seit 1. Mai 2012
+(AS 2012 1777).
 Fassung gemäss Ziff. I der V vom 10. Nov. 2010, in Kraft seit 1. Dez. 2010
 (AS 2010 5171).
 
@@ -164,7 +169,7 @@ der Qualitätssicherung überwacht.
 2 Revisionsunternehmen, in denen nur eine Person über die notwendige Zulassung
 
 verfügt, müssen sich einem System der regelmässigen Beurteilung ihrer Prüftätigkeit
-durch gleichrangige Berufsleute unterziehen.5
+durch gleichrangige Berufsleute unterziehen.6
 Art. 10
 
 Anerkennung ausländischer Aufsichtsbehörden
@@ -190,7 +195,7 @@ eine gleichwertige finanzielle Sicherheit verfügt.
 
 muss mindestens betragen:
 
-5
+6
 
 a.
 
@@ -282,7 +287,7 @@ Handelsregisterämter, gegebenenfalls die Börse sowie diejenigen Aufsichtsbehö
 erteilt haben.
 
 2. Abschnitt: Revisorenregister
-Art. 166
+Art. 167
 Art. 17
 
 Anforderungen an das Register
@@ -309,7 +314,7 @@ Natürliche Personen
 
 Der Eintrag natürlicher Personen enthält folgende Angaben:
 
-6
+7
 
 a.
 
@@ -344,7 +349,7 @@ mit Wirkung seit 1. Jan. 2009 (AS 2008 5363).
 
 Ergänzungs- und Ausführungserlasse zum OR
 
-g.7 gegebenenfalls Firma oder Name gemäss Eintrag im Handelsregister, Adresse und Unternehmens-Identifikationsnummer des Revisionsunternehmens,
+g.8 gegebenenfalls Firma oder Name gemäss Eintrag im Handelsregister, Adresse und Unternehmens-Identifikationsnummer des Revisionsunternehmens,
 dessen Inhaberin oder Teilhaberin die Person ist, bei der sie angestellt ist
 oder mit der sie in ähnlicher Form verbunden ist;
 h.
@@ -361,7 +366,7 @@ Art. 20
 Revisionsunternehmen
 
 Der Eintrag von Revisionsunternehmen enthält folgende Angaben:
-a.8 Unternehmens-Identifikationsnummer;
+a.9 Unternehmens-Identifikationsnummer;
 b.
 
 Firma oder Name und Rechtsform gemäss Eintrag im Handelsregister;
@@ -412,8 +417,8 @@ ebenfalls.
 
 gesetzliche Zulassungen von Personen und Unternehmen.
 
-7
 8
+9
 
 6
 
@@ -431,9 +436,9 @@ a.
 den Namen und Vornamen der Person oder die Firma oder den Namen des
 Unternehmens gemäss Eintrag im Handelsregister;
 
-b.9 die Registernummer der Person oder die Unternehmens-Identifikationsnummer des Unternehmens;
-c.10 die Art und die Rechtsgrundlage der Zulassung; und
-d.11 das Datum der Zulassung.
+b.10 die Registernummer der Person oder die Unternehmens-Identifikationsnummer des Unternehmens;
+c.11 die Art und die Rechtsgrundlage der Zulassung; und
+d.12 das Datum der Zulassung.
 4 Die spezialgesetzlichen Aufsichtsbehörden und die Aufsichtsbehörde teilen einan-
 
 der den befristeten oder unbefristeten Entzug und jede andere Änderung einer Zulassung mit.
@@ -479,9 +484,9 @@ Elektronische Aufbewahrung
 
 1 Die Aufsichtsbehörde kann die Akten elektronisch erfassen und aufbewahren.
 
-9
 10
 11
+12
 
 Fassung gemäss Anhang Ziff. 2 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
 Fassung gemäss Anhang Ziff. 5 der Finanzmarktprüfverordnung vom 15. Okt. 2008,
@@ -660,7 +665,7 @@ Bei Revisionsunternehmen, die sich freiwillig der Aufsicht unterstellt haben, ü
 Publikumsgesellschaften sind.
 
 4. Abschnitt: Aufsichtsbehörde
-Art. 3412
+Art. 3413
 
 Anerkennung von Lehrgängen
 
@@ -703,7 +708,7 @@ Organisation des paritätischen Organs für das Vorsorgewerk der Aufsichtsbehör
 Bei gemeinschaftlichen Vorsorgewerken legen die Arbeitgeber ihre Regelungen
 gemeinsam fest.
 
-12
+13
 
 10
 
@@ -732,7 +737,7 @@ Grundsatz
 gen Gebühren.
 2 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 200413.
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200414.
 Art. 38
 
 Zulassung
@@ -774,7 +779,7 @@ werden nach Zeitaufwand festgelegt.
 licher Sachkenntnis zwischen 1000 und 2500 Franken pro Person. Der Tagessatz für
 beigezogene Drittpersonen richtet sich nach den marktüblichen Ansätzen.
 
-13
+14
 
 SR 172.041.1
 
@@ -920,7 +925,7 @@ Prüfung nicht bis zum 31. August 2008 erfolgreich abgeschlossen wurden.
 mehrheitlich für ein Revisionsunternehmen mit Sitz in der Schweiz tätig und haben
 sie vorwiegend Revisionsdienstleistungen nach schweizerischem Recht erbracht, so
 müssen sie weder einen Lehrgang noch eine Prüfung zum Nachweis der notwendigen Kenntnisse des schweizerischen Rechts absolvieren.
-Art. 4914
+Art. 4915
 
 Qualitätssicherungssystem
 
@@ -939,7 +944,7 @@ Revisionsexpertinnen oder Revisionsexperten oder als Revisorinnen oder Revisoren
 zugelassen werden, wenn sie nachweisen, dass sie:
 a.
 
-am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 199215 über die
+am 1. Juli 1992 über eine der Ausbildungen und die entsprechende Fachpraxis nach Artikel 1 Absatz 1 der Verordnung vom 15. Juni 199216 über die
 fachlichen Anforderungen an besonders befähigte Revisoren verfügt haben;
 
 b.
@@ -954,17 +959,17 @@ Art. 51
 Rotationspflicht
 
 Die Frist von sieben Jahren für die Rotation der leitenden Revisorin oder des leitenden Revisors (Art. 730a Abs. 2 OR) beginnt mit dem Inkrafttreten der Änderung des
-Obligationenrechts vom 16. Dezember 200516 zu laufen. Die leitende Revisorin oder
+Obligationenrechts vom 16. Dezember 200517 zu laufen. Die leitende Revisorin oder
 der leitende Revisor darf nach dem Inkrafttreten höchstens noch sieben Jahresrechnungen prüfen.
-14
 15
 16
+17
 
 14
 
 Fassung gemäss Ziff. I der V vom 19. Aug. 2009, in Kraft seit 1. Sept. 2009
 (AS 2009 3965).
-AS 1992 1210
+[AS 1992 1210]
 AS 2007 4791
 
 Revisionsaufsichtsverordnung
@@ -995,13 +1000,13 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 I
-Die Verordnung vom 15. Juni 199217 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
+Die Verordnung vom 15. Juni 199218 über die fachlichen Anforderungen an besonders befähigte Revisoren wird aufgehoben.
 II
 Die nachfolgenden Verordnungen werden wie folgt geändert:
-…18
+…19
 
-17
 18
+19
 
 16
 
