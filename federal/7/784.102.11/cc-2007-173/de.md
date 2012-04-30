@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/173"
 title: "Verordnung des BAKOM vom 9. März 2007 über Frequenzmanagement und Funkkonzessionen (VFKV)"
 short: "VFKV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20120101-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/173/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-173-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 des Bundesamtes für Kommunikation
 über Frequenzmanagement und Funkkonzessionen
-vom 9. März 2007 (Stand am 1. Januar 2012)
+vom 9. März 2007 (Stand am 1. Mai 2012)
 
 Das Bundesamt für Kommunikation (BAKOM),
 gestützt auf die Artikel 8 Absatz 2, 10 Absatz 4, 12, 16 Absatz 1, 32 und 56
@@ -697,7 +697,8 @@ Fassung gemäss Ziff. I der V des BAKOM vom 17. Sept. 2007 (AS 2007 4429). Berei
 (AS 2007 7087), Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1915), Ziff. I der V des BAKOM vom 5. Dez. 2008 (AS 2008 6475), Ziff. II Abs. 1
 der V des BAKOM vom 18. März 2009 (AS 2009 1089), Ziff. I der V des BAKOM vom 17. Aug. 2009 (AS 2009 4231), vom 4. Dez. 2009 (AS 2009 6545),
 vom 15. März 2010 (AS 2010 961), vom 16. Aug. 2010 (AS 2010 3551), vom 1. Nov. 2010 (AS 2010 5069), vom 7. April 2011 (AS 2011 1395), vom
-5. Sept. 2011 (AS 2011 4341) und Ziff. II der V des BAKOM vom 14. Nov. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5267).
+5. Sept. 2011 (AS 2011 4341), Ziff. II der V des BAKOM vom 14. Nov. 2011 (AS 2011 5267) und Ziff. I der V des BAKOM vom 12. April 2012, in Kraft seit
+1. Mai 2012 (AS 2012 1923).
 Siehe SR 784.101.21 Anhang 2
 
 784.102.11
@@ -759,9 +760,7 @@ Induktive Anwendungen
 
 1005-08
 
-148,500 –
-
-5000,000
+148,500 – 5000,000
 
 kHz
 
@@ -815,9 +814,7 @@ Lawinenverschütteten-Suchgeräte
 
 1003-01
 
-516,000 –
-
-8516,000
+516,000 – 8516,000
 
 kHz
 
@@ -829,9 +826,7 @@ Eisenbahnanwendungen (Euroloop)
 
 1002-03
 
-984,000 –
-
-7484,000
+984,000 – 7484,000
 
 kHz
 
@@ -843,9 +838,7 @@ Eisenbahnanwendungen (Eurobalise)
 
 1002-04
 
-3155,000 –
-
-3400,000
+3155,000 – 3400,000
 
 kHz
 
@@ -869,9 +862,7 @@ Induktive Anwendungen
 
 1005-13
 
-6765,000 –
-
-6795,000
+6765,000 – 6795,000
 
 kHz
 
@@ -883,9 +874,7 @@ Induktive Anwendungen
 
 1005-02
 
-6765,000 –
-
-6795,000
+6765,000 – 6795,000
 
 kHz
 
@@ -907,9 +896,7 @@ dBµA/m (10m) @ 13547 kHz Eisenbahnanwendungen (Euroloop)
 
 1002-05
 
-7400,000 –
-
-8800,000
+7400,000 – 8800,000
 
 kHz
 
@@ -1008,9 +995,7 @@ kHz
 
 mW ERP
 
-Fernsteuern, Fernmessen und Datenübertragung
-
-1021-01
+Fernsteuern, Fernmessen und Datenübertragung 1021-01
 
 26957,000 – 27283,000
 
@@ -1026,6 +1011,8 @@ Induktive Anwendungen
 
 26957,000 – 27283,000
 
+1008-03
+
 kHz
 
 10
@@ -1034,17 +1021,13 @@ mW ERP
 
 Allgemeiner Kurzstreckenfunk
 
-1008-03
-
 26990,000 – 27760,000* kHz
 
 100
 
 mW ERP
 
-Fernsteuern, Fernmessen und Datenübertragung
-
-1021-02
+Fernsteuern, Fernmessen und Datenübertragung 1021-02
 
 26990,000 – 27200,000* kHz
 
@@ -1158,9 +1141,7 @@ MHz
 
 mW ERP
 
-Fernsteuern, Fernmessen und Datenübertragung
-
-1021-03
+Fernsteuern, Fernmessen und Datenübertragung 1021-03
 
 40,710 –
 
@@ -1171,8 +1152,6 @@ Fernsteuern, Fernmessen und Datenübertragung
 mW ERP
 
 Modell-Fernsteuerungen (Flugzeuge)
-
-1007-04
 
 40,710 –
 
@@ -1186,6 +1165,8 @@ Modell-Fernsteuerungen (Fahrzeuge und Boote) 1007-05
 
 In diesem Frequenzbereich werden nur die in der RIR angegebenen Kanäle von der Konzessionspflicht ausgenommen.
 In diesem Frequenzbereich werden nur die in der RIR angegebenen Kanäle von der Konzessionspflicht ausgenommen.
+
+1007-04
 
 784.102.11
 
@@ -1354,6 +1335,7 @@ mW ERP
 Personenhilferuf
 
 1001-08
+1001-01
 
 170,4875 –
 
@@ -1365,8 +1347,6 @@ mW ERP
 
 Alarmanlagen
 
-1001-01
-
 173,0875 –
 
 173,1125 MHz
@@ -1375,9 +1355,7 @@ Alarmanlagen
 
 W ERP
 
-Fernsteuern, Fernmessen und Datenübertragung
-
-1021-09
+Fernsteuern, Fernmessen und Datenübertragung 1021-09
 
 173,0875 –
 
@@ -1387,9 +1365,7 @@ Fernsteuern, Fernmessen und Datenübertragung
 
 mW ERP
 
-Fernsteuern, Fernmessen und Datenübertragung
-
-1021-04
+Fernsteuern, Fernmessen und Datenübertragung 1021-04
 
 174,000 –
 
@@ -1590,10 +1566,8 @@ RIR
 
 mW ERP
 
-Fernsteuern, Fernmessen und Datenübertragung
+Fernsteuern, Fernmessen und Datenübertragung 1021-05
 (Sprache und Audio ausgeschlossen)
-
-1021-05
 
 433,2375 –
 
@@ -1607,10 +1581,8 @@ Fernsteuern, Fernmessen und Datenübertragung
 
 W ERP
 
-Fernsteuern, Fernmessen und Datenübertragung
+Fernsteuern, Fernmessen und Datenübertragung 1021-06
 (Sprache und Audio ausgeschlossen)
-
-1021-06
 
 434,040 –
 
@@ -2216,9 +2188,7 @@ Gewässern verkehren
 
 0501-14
 
-1600,000 –
-
-2700,000
+1600,000 – 2700,000
 
 MHz
 
@@ -2233,9 +2203,7 @@ im Innern von Gebäuden
 
 1023-02
 
-1600,000 –
-
-2700,000
+1600,000 – 2700,000
 
 MHz
 
@@ -2250,9 +2218,7 @@ im Innern von Strassenfahrzeugen und Zügen
 
 1023-03
 
-1785,000 –
-
-1800,000
+1785,000 – 1800,000
 
 MHz
 
@@ -2264,9 +2230,7 @@ Drahtlose Mikrofonanlagen
 
 1009-09
 
-1785,000 –
-
-1800,000
+1785,000 – 1800,000
 
 MHz
 
@@ -2279,9 +2243,7 @@ drahtlose Mikrofonanlagen
 
 1009-09
 
-1795,000 –
-
-1800,000
+1795,000 – 1800,000
 
 MHz
 
@@ -2293,9 +2255,7 @@ Drahtlose Audioanlagen
 
 1013-18
 
-1805,000 –
-
-1880,000
+1805,000 – 1880,000
 
 MHz
 
@@ -2326,9 +2286,7 @@ Anwendung
 
 RIR
 
-1805,000 –
-
-1880,000
+1805,000 – 1880,000
 
 MHz
 
@@ -2342,9 +2300,7 @@ Gewässern verkehren
 
 0501-15
 
-1880,000 –
-
-1900,000
+1880,000 – 1900,000
 
 MHz
 
@@ -2356,9 +2312,7 @@ DECT-Anwendungen
 
 0503-01
 
-2110,000 –
-
-2170,000
+2110,000 – 2170,000
 
 MHz
 
@@ -2373,9 +2327,7 @@ Personen dienen
 
 0501-10
 
-2200,000 –
-
-2500,000
+2200,000 – 2500,000
 
 MHz
 
@@ -2389,9 +2341,7 @@ Baumaterialanalysen (BMA) mittels UltraBreitband (UWB)
 
 1023-05
 
-2400,000 –
-
-2483,500
+2400,000 – 2483,500
 
 MHz
 
@@ -2403,9 +2353,7 @@ Allgemeiner Kurzstreckenfunk
 
 1008-11
 
-2400,000 –
-
-2483,500
+2400,000 – 2483,500
 
 MHz
 
@@ -2417,9 +2365,7 @@ Drahtlose Telefone (DECT)
 
 0503-04
 
-2400,000 –
-
-2483,500
+2400,000 – 2483,500
 
 MHz
 
@@ -2431,9 +2377,7 @@ Bewegungsmelder
 
 1004-01
 
-2400,000 –
-
-2483,500
+2400,000 – 2483,500
 
 MHz
 
@@ -2445,9 +2389,7 @@ Breitband-Datenübertragungssysteme
 
 1010-01
 
-2446,000 –
-
-2454,000
+2446,000 – 2454,000
 
 MHz
 
@@ -2459,7 +2401,9 @@ Hochfrequenz-Identifikationsanlagen (RFID)
 
 1011-01
 
-2446,000 – 2454,000
+2446,000
+
+– 2454,000
 
 MHz
 
@@ -2467,14 +2411,10 @@ MHz
 
 W EIRP
 
-Hochfrequenz-Identifikationsanlagen (RFID)
-(im Innern von Gebäuden)
+Hochfrequenz-Identifikationsanlagen (RFID) (im 1011-01
+Innern von Gebäuden)
 
-1011-01
-
-2446,000 –
-
-2454,000
+2446,000 – 2454,000
 
 MHz
 
@@ -2486,37 +2426,19 @@ Eisenbahnanwendungen (AVI)
 
 1002-01
 
-2500,000 –
-
-2690,000
+2483,500 – 2500,000
 
 MHz
 
-–65
-–25
+10
 
-dBm/MHz (average)
-dBM/MHz (peak)
+mW EIRP
 
-Baumaterialanalysen (BMA) mittels UltraBreitband (UWB)
+Medizinal-Implantate mit LBT (Listen Before
+Talk) und AFA (Adaptative Frequency Agility)
+(Duty Cycle max 10 %)
 
-1023-05
-
-2500,000 –
-
-2690,000
-
-MHz
-
-–50
-–10
-
-dBm/MHz (average)
-dBM/MHz (peak)
-
-Baumaterialanalysen (BMA) mittels UltraBreitband (UWB) mit LBT (Listen before Talk)
-
-1023-05
+1006-09
 
 784.102.11
 
@@ -2530,29 +2452,40 @@ Frequenzbereich
 Maximale Leistung maximale Dichte
 oder maximale Feldstärke
 
-2500,000 –
-
-2690,000
-
-MHz
-
-2690,000 –
-
-2700,000
-
-MHz
-
-2700,000 –
-
-3400,000
-
-2700,000 –
-
-1,9
-
 Anwendung
 
 RIR
+
+1023-05
+
+2500,000 – 2690,000
+
+MHz
+
+–65
+–25
+
+dBm/MHz (average)
+dBM/MHz (peak)
+
+Baumaterialanalysen (BMA) mittels UltraBreitband (UWB)
+
+2500,000 – 2690,000
+
+MHz
+
+–50
+–10
+
+dBm/MHz (average)
+dBM/MHz (peak)
+
+Baumaterialanalysen (BMA) mittels Ultra1023-05
+Breitband (UWB) mit LBT (Listen before Talk)
+
+2500,000 – 2690,000
+
+MHz
 
 dBm/4750 kHz EIRP
 
@@ -2560,6 +2493,10 @@ GSM Basisstationen, die ausschliesslich ab
 0510-10
 3000 m Höhe über Grund an Bord von Luftfahrzeugen betrieben werden, die der Beförderung
 von Personen dienen.
+
+2690,000 – 2700,000
+
+MHz
 
 –55
 –15
@@ -2570,6 +2507,8 @@ dBm/50MHz EIRP (peak)
 Baumaterialanalysen (BMA) mittels UltraBreitband (UWB)
 
 1023-05
+
+2700,000 – 3400,000
 
 MHz
 
@@ -2584,7 +2523,7 @@ im Innern von Gebäuden
 
 1023-02
 
-3400,000
+2700,000 – 3400,000
 
 MHz
 
@@ -2599,9 +2538,7 @@ im Innern von Strassenfahrzeugen und Zügen
 
 1023-03
 
-2700,000 –
-
-3400,000
+2700,000 – 3400,000
 
 MHz
 
@@ -2615,9 +2552,7 @@ Baumaterialanalysen (BMA) mittels UltraBreitband (UWB)
 
 1023-05
 
-2700,000 –
-
-3400,000
+2700,000 – 3400,000
 
 MHz
 
@@ -2627,13 +2562,10 @@ MHz
 dBm/MHz EIRP (average)
 dBm/50MHz EIRP (peak)
 
-Baumaterialanalysen (BMA) mittels UltraBreitband (UWB) mit LBT (Listen before Talk)
+Baumaterialanalysen (BMA) mittels Ultra1023-05
+Breitband (UWB) mit LBT (Listen before Talk)
 
-1023-05
-
-3100,000 –
-
-3800,000
+3100,000 – 3800,000
 
 MHz
 
@@ -2644,9 +2576,7 @@ dBm/MHz EIRP (average)
 Ultra-Breitband-Anwendungen (UWB) mit DAA 1023-01
 (Detect And Avoid)
 
-3400,000 –
-
-3800,000
+3400,000 – 3800,000
 
 MHz
 
@@ -2659,41 +2589,9 @@ dBm/50MHz (peak)
 Ultra-Breitband-Anwendungen (UWB) im
 Innern von Gebäuden
 
+1,9
+
 1023-02
-
-3400,000 –
-
-3800,000
-
-MHz
-
-–80
-–40
-
-dBm/MHz EIRP (average)
-dBm/50MHz (peak)
-
-Ultra-Breitband-Anwendungen (UWB) im
-Innern von Strassenfahrzeugen und Zügen
-
-1023-03
-
-3400,000 –
-
-4800,000
-
-MHz
-
-–41,3
-0
-
-dBm/MHz EIRP (average)
-dBm/50MHz EIRP (peak)
-
-Ultra-Breitband-Anwendungen (UWB) mit
-LDC (Low Duty Cycle)
-
-1023-01
 
 784.102.11
 
@@ -2711,9 +2609,37 @@ Anwendung
 
 RIR
 
-3400,000 –
+3400,000 – 3800,000
 
-4800,000
+MHz
+
+–80
+–40
+
+dBm/MHz EIRP (average)
+dBm/50MHz (peak)
+
+Ultra-Breitband-Anwendungen (UWB) im
+Innern von Strassenfahrzeugen und Zügen
+
+1023-03
+
+3400,000 – 4800,000
+
+MHz
+
+–41,3
+0
+
+dBm/MHz EIRP (average)
+dBm/50MHz EIRP (peak)
+
+Ultra-Breitband-Anwendungen (UWB) mit
+LDC (Low Duty Cycle)
+
+1023-01
+
+3400,000 – 4800,000
 
 MHz
 
@@ -2727,9 +2653,7 @@ Baumaterialanalysen (BMA) mittels UltraBreitband (UWB)
 
 1023-05
 
-3800,000 –
-
-4200,000
+3800,000 – 4200,000
 
 MHz
 
@@ -2744,9 +2668,7 @@ Innern von Gebäuden
 
 1023-02
 
-3800,000 –
-
-4200,000
+3800,000 – 4200,000
 
 MHz
 
@@ -2761,9 +2683,7 @@ Innern von Strassenfahrzeugen und Zügen
 
 1023-03
 
-4200,000 –
-
-4800,000
+4200,000 – 4800,000
 
 MHz
 
@@ -2778,9 +2698,7 @@ Innern von Gebäuden
 
 1023-02
 
-4200,000 –
-
-4800,000
+4200,000 – 4800,000
 
 MHz
 
@@ -2795,9 +2713,7 @@ Innern von Strassenfahrzeugen und Zügen
 
 1023-03
 
-4200,000 –
-
-4800,000
+4200,000 – 4800,000
 
 MHz
 
@@ -2813,9 +2729,7 @@ mit TPC (Transmit Power Control)
 
 1023-03
 
-4500,000 –
-
-7000,000
+4500,000 – 7000,000
 
 MHz
 
@@ -2827,9 +2741,7 @@ Tank mit drahtloser Füllstandsmessung
 
 1004-09
 
-4800,000 –
-
-5000,000
+4800,000 – 5000,000
 
 MHz
 
@@ -2843,9 +2755,7 @@ Baumaterialanalysen (BMA) mittels UltraBreitband (UWB)
 
 1023-05
 
-4800,000 –
-
-6000,000
+4800,000 – 6000,000
 
 MHz
 
@@ -2859,40 +2769,6 @@ Ultra-Breitband-Anwendungen (UWB) im
 Innern von Gebäuden
 
 1023-02
-
-4800,000 –
-
-6000,000
-
-MHz
-
-–70
-–30
-
-dBm/MHz EIRP (average)
-dBm/50MHz (peak)
-
-Ultra-Breitband-Anwendungen (UWB) im
-Innern von Strassenfahrzeugen und Zügen
-
-1023-03
-
-5000,000 –
-
-8000,000
-
-MHz
-
-–50
-–10
-
-dBm/MHz EIRP (average)
-dBM/50 MHz EIRP (peak)
-
-Baumaterialanalysen (BMA) mittels
-Ultra-Breitband (UWB)
-
-1023-05
 
 784.102.11
 
@@ -2910,6 +2786,40 @@ Anwendung
 
 RIR
 
+4800,000 – 6000,000
+
+MHz
+
+–70
+–30
+
+dBm/MHz EIRP (average)
+dBm/50MHz (peak)
+
+Ultra-Breitband-Anwendungen (UWB) im
+Innern von Strassenfahrzeugen und Zügen
+
+1023-03
+
+5000,000 – 8000,000
+
+MHz
+
+–50
+–10
+
+dBm/MHz EIRP (average)
+dBM/50 MHz EIRP (peak)
+
+Baumaterialanalysen (BMA) mittels
+Ultra-Breitband (UWB)
+
+1023-05
+
+5150,000 – 5350,000
+
+MHz
+
 200
 
 mW EIRP/MHz
@@ -2918,17 +2828,8 @@ Breitband-Datenübertragungssysteme
 (innerhalb von Gebäuden)
 
 1010-05
-1010-04
 
-5150,000 –
-
-5350,000
-
-MHz
-
-5470,000 –
-
-5725,000
+5470,000 – 5725,000
 
 MHz
 
@@ -2938,22 +2839,9 @@ W EIRP
 
 Breitband-Datenübertragungssysteme
 
-5725,000 –
+1010-04
 
-5795,000
-
-MHz
-
-23
-
-dBm EIRP/MHz
-
-Ortsfeste breitbandige drahtlose Zugangssysteme 0301-05
-(BFWA – broadband fixed wireless access)
-
-5815,000 –
-
-5875,000
+5725,000 – 5795,000
 
 MHz
 
@@ -2964,9 +2852,18 @@ dBm EIRP/MHz
 Ortsfeste breitbandige drahtlose Zugangssysteme 0301-05
 (BFWA – broadband fixed wireless access)
 
-5855,000 –
+5815,000 – 5875,000
 
-5875,000
+MHz
+
+23
+
+dBm EIRP/MHz
+
+Ortsfeste breitbandige drahtlose Zugangssysteme 0301-05
+(BFWA – broadband fixed wireless access)
+
+5855,000 – 5875,000
 
 MHz
 
@@ -2976,13 +2873,10 @@ MHz
 dBm EIRP
 dBm/MHz EIRP
 
-Intelligente Transportsysteme mit LBT (Listen
-0510-02
+Intelligente Transportsysteme mit LBT (Listen 0510-02
 Before Talk) und TPC (Transmit Power Control)
 
-5875,000 –
-
-5905,000
+5875,000 – 5905,000
 
 MHz
 
@@ -2992,13 +2886,10 @@ MHz
 dBm EIRP
 dBm/MHz EIRP
 
-Intelligente Transportsysteme mit LBT (Listen
-0510-01
+Intelligente Transportsysteme mit LBT (Listen 0510-01
 Before Talk) und TPC (Transmit Power Control)
 
-5905,000 –
-
-5925,000
+5905,000 – 5925,000
 
 MHz
 
@@ -3008,13 +2899,10 @@ MHz
 dBm EIRP
 dBm/MHz EIRP
 
-Intelligente Transportsysteme mit LBT (Listen
-0510-03
+Intelligente Transportsysteme mit LBT (Listen 0510-03
 Before Talk) und TPC (Transmit Power Control)
 
-6000,000 –
-
-8500,000
+6000,000 – 8500,000
 
 MHz
 
@@ -3029,9 +2917,7 @@ Innern von Gebäuden
 
 1023-02
 
-6000,000 –
-
-8500,000
+6000,000 – 8500,000
 
 MHz
 
@@ -3046,9 +2932,18 @@ Innern von Strassenfahrzeugen und Zügen
 
 1023-03
 
-6000,000 –
+784.102.11
 
-8500,000
+Fernmeldeverkehr
+
+Frequenzbereich
+(Sammelfrequenzen)
+
+Anwendung
+
+RIR
+
+6000,000 – 8500,000
 
 MHz
 
@@ -3079,24 +2974,6 @@ Innern von Gebäuden
 
 1023-02
 
-784.102.11
-
-Fernmeldeverkehr
-
-Frequenzbereich
-(Sammelfrequenzen)
-
-20
-
-Maximale Leistung maximale Dichte
-oder maximale Feldstärke
-
-Anwendung
-
-RIR
-
-1023-03
-
 8500,000 – 10600,000
 
 MHz
@@ -3110,6 +2987,8 @@ dBm/50MHz (peak)
 Ultra-Breitband-Anwendungen (UWB) im
 Innern von Strassenfahrzeugen und Zügen
 
+1023-03
+
 8500,000 – 10600,000
 
 MHz
@@ -3122,9 +3001,7 @@ Tank mit drahtloser Füllstandsmessung
 
 1004-10
 
-9200,000 –
-
-9500,000
+9200,000 – 9500,000
 
 MHz
 
@@ -3136,9 +3013,7 @@ Bewegungsmelder
 
 1004-02
 
-9300,000 –
-
-9500,000
+9300,000 – 9500,000
 
 MHz
 
@@ -3150,9 +3025,12 @@ Aktiver Radarreflektor
 
 0604-04
 
-9500,000 –
+9500,000 – 9975,000
 
-9975,000
+20
+
+Maximale Leistung maximale Dichte
+oder maximale Feldstärke
 
 MHz
 
@@ -3231,6 +3109,8 @@ mW EIRP
 
 Breitband-Datenübertragungssysteme
 
+1010-03
+
 21,650 –
 
 26,650
@@ -3259,8 +3139,6 @@ Allgemeiner Kurzstreckenfunk
 
 1008-13
 
-1010-03
-
 24,000 –
 
 24,250
@@ -3288,6 +3166,22 @@ dBm EIRP/MHz
 Tank mit drahtloser Füllstandsmessung
 
 1004-11
+
+784.102.11
+
+Frequenzmanagement und Funkkonzessionen. V des BAKOM
+
+Frequenzbereich
+(Sammelfrequenzen)
+
+21
+
+Maximale Leistung maximale Dichte
+oder maximale Feldstärke
+
+Anwendung
+
+RIR
 
 34,200 –
 
@@ -3334,22 +3228,6 @@ Anlagen ausserhalb von Gebäuden ausgeschlossen)
 
 1010-07
 
-784.102.11
-
-Frequenzmanagement und Funkkonzessionen. V des BAKOM
-
-Frequenzbereich
-(Sammelfrequenzen)
-
-21
-
-Maximale Leistung maximale Dichte
-oder maximale Feldstärke
-
-Anwendung
-
-RIR
-
 58,000 –
 
 63,000
@@ -3384,13 +3262,13 @@ Allgemeiner Kurzstreckenfunk
 
 GHz
 
-Punkt-zu-Punkt-Richtfunkanlagen
-
-0302-45
-
 55
 
 dBW EIRP
+
+Punkt-zu-Punkt-Richtfunkanlagen
+
+0302-45
 
 30
 
