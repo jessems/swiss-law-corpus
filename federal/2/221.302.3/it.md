@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/534"
 title: "Ordinanza del 22 agosto 2007 sull'abilitazione e la sorveglianza dei revisori (Ordinanza sui revisori, OSRev)"
 short: "OSRev"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20110401-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/534/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-534-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’abilitazione e la sorveglianza dei revisori
 221.302.3
 
 (Ordinanza sui revisori, OSRev)1
-del 22 agosto 2007 (Stato 1° aprile 2011)
+del 22 agosto 2007 (Stato 1° maggio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 10 capoverso 2, 15 capoverso 2, 21 capoverso 3, 33 capoverso 2,
@@ -105,14 +105,18 @@ b.
 
 gli atti di carenza beni esistenti.
 
-Art. 5
+Art. 55
 
-Conclusione di una formazione universitaria o di una formazione
-in una scuola universitaria professionale
+Diploma rilasciato da un’università o da una scuola universitaria
+professionale
 
-Una formazione universitaria o una formazione in una scuola universitaria professionale è considerata conclusa con l’ottenimento di un bachelor, di un master, della
-patente di avvocato o di una licenza.
-Art. 65
+Per diploma rilasciato da un’università o da una scuola universitaria professionale
+(art. 4 cpv. 2 lett. c LSR) si intende il diploma rilasciato alla conclusione del primo
+livello di studi (studio di bachelor) con 180 punti di credito o del secondo livello di
+studi (studio di master) con 90–120 punti di credito supplementari, conformemente al
+sistema europeo di trasferimento dei crediti (European Credit Transfer System,
+ECTS).
+Art. 66
 
 Prova delle conoscenze necessarie del diritto svizzero
 
@@ -132,23 +136,25 @@ Iscrizione nel registro di commercio
 1 Le persone fisiche possono fornire a titolo indipendente servizi di revisione soltanto
 
 se sono iscritte nel registro di commercio come ditte individuali.
-2 Le imprese di revisione con sede all’estero possono fornire servizi di revisione
-
-secondo il diritto svizzero soltanto se dispongono di una succursale registrata in
-Svizzera.
-
 5
+6
 
 2
 
+Nuovo testo giusta il n. I dell’O del 18 apr. 2012, in vigore dal 1° mag. 2012
+(RU 2012 1777).
 Nuovo testo giusta il n. I dell’O del 10 nov. 2010, in vigore dal 1° dic. 2010
 (RU 2010 5171).
 
 Ordinanza sui revisori
 
-Art. 9
-
 221.302.3
+
+2 Le imprese di revisione con sede all’estero possono fornire servizi di revisione
+
+secondo il diritto svizzero soltanto se dispongono di una succursale registrata in
+Svizzera.
+Art. 9
 
 Struttura dirigenziale
 
@@ -167,7 +173,7 @@ sorveglia l’adeguatezza e l’efficacia dei principi e delle misure di assicur
 
 imprese di revisione in cui soltanto una persona dispone dell’abilitazione
 necessaria devono sottoporsi a un sistema di valutazione periodica della loro attività
-di controllo da parte di professionisti di pari grado.6
+di controllo da parte di professionisti di pari grado.7
 
 Art. 10
 
@@ -210,14 +216,8 @@ c.
 
 statale ha registrato nel suo ultimo conto annuale approvato, per servizi di revisione
 forniti a società con azioni quotate in borsa.
-4 Il capoverso 2 lettera c si applica alle imprese di revisione sotto sorveglianza statale
 
-che non hanno registrato alcun onorario versato da società con azioni quotate in borsa.
-5 In singoli casi l’autorità di sorveglianza può aumentare l’importo di copertura se non
-
-è adeguato all’attività commerciale, ai rischi a essa connessi e alla gestione dei rischi.
-
-6
+7
 
 Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 2009
 (RU 2009 3965).
@@ -228,6 +228,12 @@ Nuovo testo giusta il n. I dell’O del 19 ago. 2009, in vigore dal 1° set. 200
 
 Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
+4 Il capoverso 2 lettera c si applica alle imprese di revisione sotto sorveglianza statale
+
+che non hanno registrato alcun onorario versato da società con azioni quotate in borsa.
+5 In singoli casi l’autorità di sorveglianza può aumentare l’importo di copertura se non
+
+è adeguato all’attività commerciale, ai rischi a essa connessi e alla gestione dei rischi.
 6 L’autorità di sorveglianza determina nei singoli casi quali garanzie finanziarie sono
 
 da considerare equivalenti ai sensi del capoverso 1.
@@ -286,7 +292,7 @@ Ordinanza sui revisori
 221.302.3
 
 Sezione 2: Registro dei revisori
-Art. 167
+Art. 168
 Art. 17
 
 Esigenze relative al registro
@@ -317,8 +323,8 @@ Persone fisiche
 
 L’iscrizione concernente una persona fisica contiene i dati seguenti:
 
-7
 8
+9
 
 a.
 
@@ -344,7 +350,7 @@ f.
 
 l’eventuale menzione di un’abilitazione provvisoria;
 
-g.8
+g.9
 
 se del caso ditta o nome secondo iscrizione nel registro di commercio, indirizzo e numero d’identificazione delle imprese attribuito all’impresa di revisione di cui la persona è titolare o contitolare, di cui è dipendente o a cui è
 legata in forma analoga;
@@ -373,7 +379,7 @@ Art. 20
 Imprese di revisione
 
 L’iscrizione concernente un’impresa di revisione contiene i dati seguenti:
-a.9 numero d’identificazione delle imprese;
+a.10 numero d’identificazione delle imprese;
 b.
 
 ditta o nome e forma giuridica secondo iscrizione nel registro di commercio;
@@ -431,13 +437,13 @@ a.
 il cognome e il nome della persona oppure la ditta o il nome dell’impresa
 secondo iscrizione nel registro di commercio;
 
-b.10 il numero di registrazione personale della persona o il numero d’identificazione delle imprese attribuito all’impresa;
-c.11 il tipo e la base legale dell’abilitazione; e
-d.12 la data dell’abilitazione.
-9
+b.11 il numero di registrazione personale della persona o il numero d’identificazione delle imprese attribuito all’impresa;
+c.12 il tipo e la base legale dell’abilitazione; e
+d.13 la data dell’abilitazione.
 10
 11
 12
+13
 
 6
 
@@ -598,14 +604,14 @@ Rispetto di standard di controllo
 
 1 Nel fornire servizi di revisione a società con azioni quotate in borsa, le imprese di
 
-revisione sotto sorveglianza statale devono rispettare gli standard di revisione.13
+revisione sotto sorveglianza statale devono rispettare gli standard di revisione.14
 2 Gli standard sono determinati dall’autorità di sorveglianza, che si basa su standard
 
 riconosciuti a livello nazionale e internazionale. Se non esistono standard o se questi
 si rivelano insufficienti, l’autorità di sorveglianza può emanarne di propri oppure
 prevedere estensioni o deroghe a standard esistenti.
 
-13
+14
 
 8
 
@@ -673,7 +679,7 @@ azioni non quotate in borsa.
 Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
 Sezione 4: Autorità di sorveglianza
-Art. 3414
+Art. 3415
 
 Riconoscimento di regolamenti di esame
 
@@ -732,7 +738,7 @@ Principio
 1 L’autorità di sorveglianza riscuote emolumenti per le sue decisioni, controlli e
 
 prestazioni.
-14
+15
 
 10
 
@@ -746,7 +752,7 @@ Ordinanza sui revisori
 2 Nella misura in cui la presente ordinanza non prevede una regolamentazione parti-
 
 colare, sono applicabili le disposizioni dell’ordinanza generale dell’8 settembre
-200415 sugli emolumenti.
+200416 sugli emolumenti.
 Art. 38
 
 Abilitazione
@@ -805,7 +811,7 @@ Adeguamento al rincaro
 
 Il Dipartimento federale di giustizia e polizia può adeguare gli emolumenti al rincaro.
 
-15
+16
 
 RS 172.041.1
 
@@ -936,7 +942,7 @@ servizi di revisione sulla base del diritto svizzero.
 
 Disposizioni di complemento e d’applicazione del Codice delle obbligazioni
 
-Art. 4916
+Art. 4917
 
 Sistema di assicurazione della qualità
 
@@ -953,7 +959,7 @@ applicazione dell’articolo 43 capoverso 6 LSR, se dimostrano che:
 a.
 
 entro il 1° luglio 1992 hanno potuto seguire una delle formazioni e la relativa
-pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 199217
+pratica di cui all’articolo 1 capoverso 1 dell’ordinanza del 15 giugno 199218
 sui requisiti professionali dei revisori particolarmente qualificati;
 
 b.
@@ -969,7 +975,7 @@ Art. 51
 Obbligo di rotazione
 
 Il termine di sette anni per la rotazione dei capi revisori (art. 730a cpv. 2 CO) decorre
-dall’entrata in vigore della modifica del 16 dicembre 200518 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
+dall’entrata in vigore della modifica del 16 dicembre 200519 del Codice delle obbligazioni. Dopo l’entrata in vigore il capo revisore può verificare ancora sette conti
 annuali al massimo.
 Art. 52
 
@@ -982,9 +988,9 @@ temporaneamente all’articolo 8 LSR.
 3 L’articolo 21 entra in vigore il 1° settembre 2009.
 4 I numeri II/7, II/8 e II/9 dell’allegato entrano in vigore il 1° gennaio 2008.
 
-16
 17
 18
+19
 
 14
 
@@ -1001,16 +1007,16 @@ Allegato
 
 Abrogazione e modifica del diritto vigente
 I
-L’ordinanza del 15 giugno 199219 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
+L’ordinanza del 15 giugno 199220 sui requisiti professionali dei revisori particolarmente qualificati è abrogata.
 II
 Le seguenti ordinanze sono modificate come segue:
-…20
+…21
 
-19
 20
+21
 
 [RU 1992 1210]
-Le modifiche possono essere consultate alla RU 2007 3989.
+Le mod. possono essere consultate alla RU 2007 3989.
 
 15
 
