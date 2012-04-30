@@ -4,18 +4,17 @@ sr: "641.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/387"
 title: "Ordonnance du 8 juin 2007 sur la taxe sur le CO<sub>2</sub> (Ordonnance sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20120101-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance
-sur la taxe sur le CO2
-
 641.712
 
+Ordonnance
+sur la taxe sur le CO2
 (Ordonnance sur le CO2)
-du 8 juin 2007 (Etat le 1er janvier 2012)
+du 8 juin 2007 (Etat le 1er mai 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 6, 7, al. 3, 10, 11 15 et 15bis, al. 1, de la loi fédérale du 8 octobre 1999 sur
@@ -54,7 +53,8 @@ Art. 3
 
 Montant de la taxe
 
-1 Le montant de la taxe5 s’élève par tonne de CO2:
+1 Le montant de la taxe5 s’élève par tonne de CO :
+2
 
 a.
 
@@ -101,7 +101,7 @@ l’une des années suivantes.
 3 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
 
 communication (DETEC) adapte l’annexe en fonction de l’augmentation échelonnée
-du montant de la taxe. 6
+du montant de la taxe.6
 
 Section 2
 Exemption des entreprises qui ont pris un engagement formel selon
@@ -190,9 +190,11 @@ Art. 7
 
 Ampleur de la limitation
 
-1 L’ampleur de la limitation des émissions de CO2 est déterminée en fonction de
+1 L’ampleur de la limitation des émissions de CO
 
+2 est déterminée en fonction de
 l’art. 9, al. 4, de la loi. Elle est également déterminée par:
+
 a.
 
 les économies réalisées depuis 1990 et le potentiel de réduction restant;
@@ -218,9 +220,12 @@ Valeurs cibles
 absolu (objectif d’émission de CO2) et un indicateur de l’efficacité des mesures
 (objectif d’intensité en CO2). Plusieurs entreprises peuvent en outre fixer un objectif
 commun d’émission de CO2.
-2 L’OFEV adapte chaque année les objectifs d’émission de CO2 à l’évolution de la
+2 L’OFEV adapte chaque année les objectifs d’émission de CO
+
+2 à l’évolution de la
 production de l’entreprise ou des entreprises qui se sont regroupées. Les objectifs
 d’émission seront adaptés une dernière fois en 2010.
+
 3 Les petites entreprises peuvent prendre un engagement formel sans fixer ni adapter
 
 d’objectif d’émission de CO2 si les frais pour ce faire sont disproportionnés. Un
@@ -252,12 +257,12 @@ Etablissement d’un rapport et monitoring
 l’année suivante, les données requises par l’intermédiaire des agences mandatées au
 sens de l’art. 29, al. 3; ces données portent notamment sur les émissions de CO2 et
 sur l’intensité en CO2. Les données doivent être publiées dans un tableau synoptique
-en regard de celles des années précédentes. 7
+en regard de celles des années précédentes.7
 2 L’OFEV peut demander d’autres renseignements à tout moment.
 3 Les entreprises doivent tenir une comptabilité marchandises.
 4 Elles doivent établir un rapport pour le 1er juin de l’année où elles ont été exemp-
 
-tées de la taxe pour la première fois. Ce rapport doit présenter: 8
+tées de la taxe pour la première fois. Ce rapport doit présenter:8
 a.
 
 l’évolution des émissions de CO2 et de l’intensité en CO2 par rapport aux
@@ -295,11 +300,11 @@ ficats d’émission. Toute transaction doit être inscrite au registre pour êt
 
 4
 
-Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
 (RO 2010 953).
-Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
 (RO 2010 953).
-Nouvelle teneur selon le ch. I de l'O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
+Nouvelle teneur selon le ch. I de l’O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
 (RO 2010 953).
 
 Ordonnance sur le CO2
@@ -401,7 +406,8 @@ b.
 lorsque l’objectif spécial fixé conformément à l’art. 8, al. 3, est atteint par
 plusieurs entreprises en commun ou par certaines entreprises individuellement.
 
-2 Le non-respect de l’objectif d’émission de CO2 ou de l’objectif spécial fixé
+2 Le non-respect de l’objectif d’émission de CO ou de l’objectif spécial fixé
+2
 conformément à l’art. 8, al. 3, peut être compensé:
 
 a.
@@ -593,15 +599,16 @@ Art. 25b16
 Indemnisation des assureurs
 
 Les assureurs reçoivent, à titre d’indemnisation des tâches qu’ils accomplissent en
-application de la présente ordonnance et de l’ordonnance du 12 novembre 1997 sur
-la taxe d’incitation sur les composés organiques volatils17, un montant total de
-30 centimes par assuré qui remplit, au 1er janvier de l’année de prélèvement, les
-conditions fixées à l’art. 25, al. 5.
+application de la présente ordonnance, de l’ordonnance du 12 novembre 1997 sur la
+taxe d’incitation sur les composés organiques volatils17 et de l’ordonnance du
+16 décembre 2011 sur la réduction des émissions de CO2 des voitures de tourisme18,
+un montant total de 30 centimes par assuré qui remplit, au 1er janvier de l’année de
+prélèvement, les conditions fixées à l’art. 25, al. 5.
 
 Section 6
 Redistribution de la part du produit de la taxe revenant aux
-entreprises18
-Art. 2619
+entreprises19
+Art. 2620
 
 Part des entreprises
 
@@ -615,22 +622,22 @@ estimé revenant aux entreprises, corrigée de la part estimée deux ans plus t�
 
 produit annuel. La différence entre le montant estimé et le montant effectif est
 compensée lors de la redistribution du produit de la taxe deux ans plus tard.
-3 L’estimation
-
-du produit annuel se fonde sur une projection des recettes au
-31 décembre, y compris les intérêts positifs et négatifs.
 
 15
 16
+
 17
 18
 19
+20
 
 Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012
 (RO 2011 1945).
-Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2011
-(RO 2011 1945).
+Introduit par le ch. I de l’O du 11 mai 2011 (RO 2011 1945). Nouvelle teneur selon l’art.
+29 de l’O du 16 déc. 2011 sur la réduction des émissions de CO2 des voitures de tourisme,
+en vigueur depuis le 1er mai 2012 (RO 2012 355).
 RS 814.018
+RS 641.714
 Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er avril 2010
 (RO 2010 2167).
 Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er avril 2010
@@ -642,10 +649,15 @@ Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er
 
 Impôts
 
+3 L’estimation
+
+du produit annuel se fonde sur une projection des recettes au
+31 décembre, y compris les intérêts positifs et négatifs.
+
 4 Les caisses de compensation redistribuent la part des entreprises au plus tard le
 
 30 juin de l’année de prélèvement. Dans des cas fondés, sur demande, l’OFEV peut
-prolonger le délai de manière appropriée.20
+prolonger le délai de manière appropriée.21
 5 Elles redistribuent la part des entreprises proportionnellement au salaire détermi-
 
 nant versé aux employés deux ans avant l’année de prélèvement. La masse salariale
@@ -654,7 +666,7 @@ corrigée après un contrôle des employeurs n’est pas prise en compte.
 
 des cotisations dues par l’employeur pour l’année de prélèvement ou en la versant à
 l’employeur. Les montants ne pouvant pas être compensés sont versés à partir d’un
-montant de 50 francs. 21
+montant de 50 francs.22
 Art. 27
 
 Organisation
@@ -662,10 +674,10 @@ Organisation
 1 L’OFEV communique chaque année le facteur de répartition aux caisses de com-
 
 pensation.
-2 ... 22
+2 ...23
 3 Les caisses de compensation communiquent chaque année aux employeurs ayant
 
-droit au remboursement de la taxe le facteur de répartition et la somme versée. 23
+droit au remboursement de la taxe le facteur de répartition et la somme versée.24
 Art. 28
 
 Indemnisation des caisses de compensation
@@ -683,10 +695,10 @@ d’employeurs tenus de remettre un décompte des caisses de compensation concer
 sées forfaitairement et séparément des frais découlant de la nouvelle organisation de
 la répartition du produit de la taxe.
 
-20
 21
 22
 23
+24
 
 10
 
@@ -703,7 +715,7 @@ Ordonnance sur le CO2
 
 641.712
 
-Section 6a24
+Section 6a25
 Aides financières globales pour des mesures visant à réduire
 les émissions de CO2 dans les bâtiments
 Art. 28a
@@ -774,7 +786,7 @@ res de manière uniforme dans toutes les conventions-programmes.
 5 Les cantons fixent les taux de contribution pour les différentes mesures de manière
 
 uniforme.
-24
+25
 
 Introduite par le ch. I de l’O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
 (RO 2010 953).
@@ -878,7 +890,7 @@ insuffisante, l’OFEV en exige l’exécution correcte. Il fixe un délai raiso
 canton.
 3 Si le canton ne remédie pas aux insuffisances, la restitution est régie par l’art. 28 de
 
-la loi du 5 octobre 1990 sur les subventions25.
+la loi du 5 octobre 1990 sur les subventions26.
 Art. 28j
 
 Collaboration
@@ -890,7 +902,7 @@ Section 7
 
 Exécution
 
-Art. 2926
+Art. 2927
 
 Autorités d’exécution
 
@@ -903,26 +915,26 @@ aux art. 4 à 12 et 18, ainsi que les dispositions sur la répartition du produi
 2bis L’Office fédéral des assurances sociales soutient l’OFEV dans l’application des
 
 dispositions sur la redistribution de la part du produit de la taxe qui revient aux
-entreprises. 27
+entreprises.28
 3 L’OFEN et les agences privées mandatées par lui en vertu des art. 16 et 18 de la loi
 
-du 26 juin 1998 sur l’énergie28 soutiennent l’OFEV dans l’application des dispositions concernant l’exemption de la taxe, notamment pour l’établissement des valeurs
+du 26 juin 1998 sur l’énergie29 soutiennent l’OFEV dans l’application des dispositions concernant l’exemption de la taxe, notamment pour l’établissement des valeurs
 cibles selon l’art. 8 et le monitoring selon l’art. 11.
 4 L’OFEV et l’OFEN exécutent les dispositions concernant les aides financières
 
 globales pour des mesures visant à réduire les émissions de CO2 dans les bâtiments.
-Art. 3029
+Art. 3030
 
 Indemnisation des frais
 
 Les autorités d’exécution reçoivent ensemble chaque année 2 % du total des recettes
 (produit brut) à titre d’indemnisation de leurs frais.
 
-25
 26
 27
 28
 29
+30
 
 RS 616.1
 Nouvelle teneur selon le ch. I de l’O du 5 mars 2010, en vigueur depuis le 1er janv. 2010
@@ -969,14 +981,14 @@ Art. 33
 
 Modification du droit en vigueur
 
-...30
+...31
 Art. 34
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 2007.
 
-Disposition transitoire de la modification du 12 mai 201031
+Disposition transitoire de la modification du 12 mai 201032
 1 Le produit de la taxe de l’année 2008 est redistribué en vertu de l’ancien droit.
 2 Le produit estimé de la taxe de l’année 2009 est redistribué en même temps que le
 
@@ -990,23 +1002,23 @@ droit.
 
 plus tard le 30 avril 2010.
 
-30
 31
+32
 
 14
 
-La modification peut être consultée au RO 2007 2915.
+La mod. peut être consultée au RO 2007 2915.
 RO 2010 2167
 
 Ordonnance sur le CO2
 
 641.712
 
-Disposition transitoire de la modification du 11 mai 201132
+Disposition transitoire de la modification du 11 mai 201133
 La part de la population est versée en 2011, proportionnellement, aux assureurs au
 plus tard le 30 juin.
 
-32
+33
 
 RO 2011 1945
 
@@ -1016,13 +1028,13 @@ RO 2011 1945
 
 Impôts
 
-Annexe33
+Annexe34
 (art. 3, al. 2)
 
 Tarif de la taxe sur le CO2 appliquée aux combustibles:
 36 francs par tonne de CO2
 N° du tarif
-des douanes34
+des douanes35
 
 Désignation de la marchandise
 
@@ -1074,9 +1086,9 @@ par 1000 l
 1991
 1992
 
-33
-
 34
+
+35
 
 16
 

@@ -4,8 +4,8 @@ sr: "641.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/387"
 title: "Ordinanza dell' 8 giugno 2007 relativa alla tassa sul CO<sub>2</sub> (Ordinanza sul CO<sub>2</sub>)"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20120101-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/387/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-387-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ relativa alla tassa sul CO2
 641.712
 
 (Ordinanza sul CO2)
-dell’8 giugno 2007 (Stato 1° gennaio 2012)
+dell’8 giugno 2007 (Stato 1° maggio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6, 7 capoverso 3, 10, 11, 15 e 15bis capoverso 1 della legge
@@ -598,15 +598,16 @@ Art. 25b15
 
 Indennizzo degli assicuratori
 
-Per le spese d’esecuzione secondo la presente ordinanza e l’ordinanza del 12 novembre 199716 relativa alla tassa d’incentivazione sui composti organici volatili, gli
-assicuratori sono indennizzati, complessivamente, con 30 centesimi per persona
-assicurata che il 1° gennaio dell’anno di riscossione soddisfava i presupposti di cui
-all’articolo 25 capoverso 5.
+Per le spese d’esecuzione secondo la presente ordinanza, l’ordinanza del
+12 novembre 199716 relativa alla tassa d’incentivazione sui composti organici volatili e l’ordinanza del 16 dicembre 201117 sulla riduzione delle emissioni di CO2 delle
+automobili, gli assicuratori sono indennizzati, complessivamente, con 30 centesimi
+per persona assicurata che il 1° gennaio dell’anno di riscossione soddisfaceva i
+presupposti di cui all’articolo 25 capoverso 5.
 
 Sezione 6:
 Distribuzione della quota del prodotto della tassa spettante
-all’economia17
-Art. 2618
+all’economia18
+Art. 2619
 
 Quota spettante all’economia
 
@@ -621,19 +622,21 @@ stimata due anni prima.
 
 annuo. La differenza tra il prodotto annuo stimato e quello effettivo è compensata al
 momento della distribuzione del prodotto della tassa di due anni dopo.
-3 La stima del prodotto annuo si basa su una previsione di entrata al 31 dicembre,
-
-compresi gli interessi attivi e dedotti gli interessi passivi.
 
 14
 15
+
 16
 17
 18
+19
 
 Introdotto dal n. I dell'O dell'11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 1945).
-Introdotto dal n. I dell'O dell'11 mag. 2011, in vigore dal 1° gen. 2011 (RU 2011 1945).
+Introdotto dal n. I dell'O dell'11 mag. 2011 (RU 2011 1945). Nuovo testo giusta l'art. 29
+dell'O del 16 dic. 2011 sulla riduzione delle emissioni di CO2 delle automobili, in vigore
+dal 1° mag. 2012 (RU 2012 355).
 RS 814.018
+RS 641.714
 Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° apr. 2010
 (RU 2010 2167).
 Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° apr. 2010
@@ -645,14 +648,18 @@ Nuovo testo giusta il n. I dell'O del 12 mag. 2010, in vigore dal 1° apr. 2010
 
 Imposte
 
+3 La stima del prodotto annuo si basa su una previsione di entrata al 31 dicembre,
+
+compresi gli interessi attivi e dedotti gli interessi passivi.
 4 Le casse di compensazione distribuiscono la quota spettante all’economia entro il
+
 30 giugno dell’anno di riscossione. Su richiesta, in casi giustificati, l’UFAM può
-prorogare adeguatamente tale termine.19
+prorogare adeguatamente tale termine.20
 5 Le casse di compensazione distribuiscono la quota spettante all’economia in base
 alla massa salariale determinante conteggiata due anni prima dell’anno di riscossione. Successive modifiche della massa salariale a seguito di controlli presso i
 datori di lavoro non sono prese in considerazione.
 6 Le casse di compensazione distribuiscono la quota spettante all’economia, detraendola dai conteggi dei contributi dei datori di lavoro esigibili nell’anno di riscossione o versandola ai datori di lavoro. Gli importi non detraibili sono versati a partire
-da un importo di 50 franchi.20
+da un importo di 50 franchi.21
 
 Art. 27
 
@@ -661,10 +668,10 @@ Organizzazione
 1 L’UFAM comunica annualmente il fattore di distribuzione alle casse di compen-
 
 sazione.
-2 ...21
+2 ...22
 3 Le casse di compensazione comunicano annualmente ai datori di lavoro aventi
 
-diritto il fattore di distribuzione e l’importo versato.22
+diritto il fattore di distribuzione e l’importo versato.23
 Art. 28
 
 Indennizzo spettante alle casse di compensazione
@@ -683,10 +690,10 @@ interessate.
 indennizzati separatamente con importi forfettari per i costi sostenuti per introdurre
 l’organizzazione della distribuzione del prodotto della tassa.
 
-19
 20
 21
 22
+23
 
 10
 
@@ -701,7 +708,7 @@ Nuovo testo giusta il n. I dell'O dell'11 mag. 2011, in vigore dal 1° gen. 2012
 
 Ordinanza sul CO2
 
-Sezione 6a:23
+Sezione 6a:24
 Aiuti finanziari globali per provvedimenti di riduzione delle emissioni
 di CO2 negli edifici
 Art. 28a
@@ -773,7 +780,7 @@ finanziari in tutti gli accordi programmatici.
 
 dimenti.
 
-23
+24
 
 Introdotta dal n. I dell'O del 5 mar. 2010, in vigore dal 1° gen. 2010 (RU 2010 953).
 
@@ -879,7 +886,7 @@ cagiona per colpa propria una grave inadempienza nella sua prestazione.
 propria prestazione soltanto in modo parziale, l’UFAM ne esige la corretta esecuzione. Quest’ultimo fissa al Cantone un termine adeguato.
 3 Se le lacune non sono colmate, la restituzione è retta dall’articolo 28 della legge
 
-del 5 ottobre 199024 sui sussidi.
+del 5 ottobre 199025 sui sussidi.
 Art. 28j
 
 Collaborazione
@@ -887,7 +894,7 @@ Collaborazione
 La Confederazione e i Cantoni collaborano strettamente per attuare il programma.
 
 Sezione 7: Esecuzione
-Art. 2925
+Art. 2926
 
 Autorità esecutive
 
@@ -900,26 +907,26 @@ coli 4–12 e 18, nonché quelle concernenti la distribuzione del prodotto della
 2bis L’Ufficio federale delle assicurazioni sociali sostiene l’UFAM nell’esecuzione
 
 delle disposizioni sulla distribuzione della quota del prodotto della tassa spettante
-all’economia.26
+all’economia.27
 3 L’UFE e le agenzie private (agenzie) da esso incaricate secondo gli articoli 16 e 18
 
-della legge del 26 giugno 199827 sull’energia sostengono l’UFAM nell’ambito
+della legge del 26 giugno 199828 sull’energia sostengono l’UFAM nell’ambito
 dell’esecuzione delle disposizioni sull’esenzione dalla tassa, in particolare per la
 determinazione delle grandezze obiettivo di cui all’articolo 8, nonché per il monitoraggio di cui all’articolo 11.
 4 L’UFAM e l’UFE eseguono le disposizioni relative agli aiuti finanziari globali per
 
 i provvedimenti volti a ridurre le emissioni di CO2 negli edifici.
-Art. 3028
+Art. 3029
 
 Indennizzo
 
 Ogni anno, le autorità esecutive ricevono insieme il 2 per cento delle entrate complessive (prodotto lordo) a titolo di indennizzo per l’onere assunto.
 
-24
 25
 26
 27
 28
+29
 
 RS 616.1
 Nuovo testo giusta il n. I dell'O del 5 mar. 2010, in vigore dal 1° gen. 2010
@@ -963,14 +970,14 @@ Art. 33
 
 Modifica del diritto vigente
 
-…29
+…30
 Art. 34
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-Disposizione transitoria relativa alla modifica del 12 maggio 201030
+Disposizione transitoria relativa alla modifica del 12 maggio 201031
 1 Il prodotto della tassa del 2008 è distribuito secondo il diritto anteriore.
 2 Il prodotto della tassa stimato per il 2009 è distribuito assieme al prodotto della
 
@@ -982,8 +989,8 @@ in base alla massa salariale determinante conteggiata nel 2008.
 
 assicuratori entro il 30 aprile 2010.
 
-29
 30
+31
 
 14
 
@@ -994,11 +1001,11 @@ Ordinanza sul CO2
 
 641.712
 
-Disposizione transitoria della modifica dell’11 maggio 201131
+Disposizione transitoria della modifica dell’11 maggio 201132
 Nel 2011, la quota spettante alla popolazione è versata agli assicuratori, in rapporto
 alla loro quota, entro il 30 giugno.
 
-31
+32
 
 RU 2011 1945
 
@@ -1008,14 +1015,14 @@ RU 2011 1945
 
 Imposte
 
-Allegato32
+Allegato33
 (art. 3 cpv. 2)
 
 Tariffa della tassa CO2 sui combustibili:
 36 franchi per tonnellata di CO2
 Voce della
 tariffa
-doganale33
+doganale34
 
 Designazione della merce
 
@@ -1072,9 +1079,9 @@ a 15°C
 1292
 1299
 
-32
-
 33
+
+34
 
 16
 
