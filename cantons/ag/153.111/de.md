@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/3761/de"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/3762/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "pdf"
 ---
@@ -13,15 +13,15 @@ format: "pdf"
 
 Verordnung
 über die Delegation von Kompetenzen des Regierungsrates
-Vom 8. November 1982 (Stand 1. Januar 2012)
+Vom 8. November 1982 (Stand 1. Mai 2012)
 
 Der Regierungsrat des Kantons Aargau
 beschliesst:
 § 1
 1
 Gestützt auf die §§ 13 und 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 1)
-nimmt der Regierungsrat folgende Kompetenzdelegationen vor: 2)
-a) 3) an das Departement Volkswirtschaft und Inneres:
+nimmt der Regierungsrat folgende Kompetenzdelegationen vor: *
+a) * an das Departement Volkswirtschaft und Inneres:
 1.
 Genehmigung der Gemeindeordnungen,
 2.
@@ -30,75 +30,60 @@ Genehmigung der Satzungen und der Auflösung von Gemeindeverbänden mit Zustimmu
 Genehmigung der vertraglichen Vereinbarungen und deren Auflösung
 betreffend Abwasser- und Abfallbeseitigungsanlagen mit Zustimmung
 des Departements Bau, Verkehr und Umwelt,
-4. 4) …
+4. * …
 5.
 Genehmigung und Inkraftsetzung der Grundbücher,
 6.
 Herabsetzung und Erlass von Grundbuchabgaben,
 7.
 Namensänderung,
-8. 5) Festlegung des Wahltages für Ersatzwahlen für Behörden der Bezirke,
+8. * Festlegung des Wahltages für Ersatzwahlen für Behörden der Bezirke,
 in Absprache mit der Staatskanzlei,
 9.
 Genehmigung von Reglementen und Vorschriften der Gemeinden
 betreffend Energieversorgung,
 10. Aufsicht über die Grundbuchämter,
-
+11. Inpflichtnahme und Entlassung von Bezirksamtmännern und deren
+Stellvertreterinnen oder Stellvertretern,
+12. * Anstellung und Entlassung von Staatsanwältinnen und Staatsanwälten
+sowie von Jugendanwältinnen und Jugendanwälten,
+13. * Erlass administrativer Weisungen betreffend die Amtsführung der
+Staatsanwaltschaften und der Jugendanwaltschaft,
 1)
-2)
-3)
-
-4)
-5)
 
 SAR 153.100
-Fassung vom 25. Mai 2011, in Kraft seit 1. September 2011 (AGS 2011/4-2)
-Fassung gemäss Verordnung vom 4. März 2009, in Kraft seit 1. Mai 2009 (AGS 2009
-S. 75).
-Aufgehoben am 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-27)
-Fassung vom 28. September 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-14)
 
+* Änderungstabellen am Schluss des Erlasses
 AGS Bd. 10 S. 734
 
 1
 
 153.111
-11.
 
-b) 4)
-c) 6)
+b) *
 
-1)
-2)
-3)
-4)
+c) *
 
-5)
+d) *
 
-6)
+e) *
 
 2
 
-Inpflichtnahme und Entlassung von Bezirksamtmännern und deren
-Stellvertreterinnen oder Stellvertretern,
-12. 1) Anstellung und Entlassung von Staatsanwältinnen und Staatsanwälten
-sowie von Jugendanwältinnen und Jugendanwälten,
-13. 1) Erlass administrativer Weisungen betreffend die Amtsführung der
+14. * Kontrolle des Geschäftsgangs der Staatsanwaltschaften und der Jugendanwaltschaft,
+15. * Behandeln von Aufsichtsbeschwerden betreffend die Amtsführung der
 Staatsanwaltschaften und der Jugendanwaltschaft,
-14. 1) Kontrolle des Geschäftsgangs der Staatsanwaltschaften und der Jugendanwaltschaft,
-15. 1) Behandeln von Aufsichtsbeschwerden betreffend die Amtsführung der
-Staatsanwaltschaften und der Jugendanwaltschaft,
-16. 1) Disziplinierung der vom Regierungsrat angestellten Staatsanwältinnen
+16. * Disziplinierung der vom Regierungsrat angestellten Staatsanwältinnen
 und Staatsanwälte beziehungsweise der Jugendanwältinnen und Jugendanwälte,
-17. 1) Wahl von Vertreterinnen und Vertretern der Arbeitgeber- und Arbeitnehmerverbände in den Arbeitsgerichten,
-18. 2) …
-19. 3) Patentierung und Inpflichtnahme von Notarinnen und Notaren,
-20. 2) …
-21. 3) Vertretung des Kantons in der Konkordatsbehörde der interkantonalen
+17. * Wahl von Vertreterinnen und Vertretern der Arbeitgeber- und Arbeitnehmerverbände in den Arbeitsgerichten,
+18. * …
+19. * Patentierung und Inpflichtnahme von Notarinnen und Notaren,
+20. * …
+21. * Vertretung des Kantons in der Konkordatsbehörde der interkantonalen
 Polizeischule Hitzkirch (IPH), bezüglich der Abnahme der Jahresrechnung der IPH im Einvernehmen mit dem Departement Finanzen und
 Ressourcen;
 an das Amt für Wirtschaft und Arbeit (AWA):
-1. 5) …
+1. * …
 2.
 Bewilligungen nach Ladenschlussgesetz;
 an das Departement Bildung, Kultur und Sport:
@@ -111,38 +96,7 @@ und Ressourcen,
 3.
 Vertretung des Kantons im Hochschulrat der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH), bezüglich der Abnahme der
 Jahresrechnung der HfH im Einvernehmen mit dem Departement Finanzen und Ressourcen,
-
-Fassung vom 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
-Aufgehoben am 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-27)
-Eingefügt am 23. Juni 2010, in Kraft seit 1. Januar 2011 (AGS 2010/5-12)
-Fassung gemäss Verordnung vom 26. Februar 2003, in Kraft seit 1. April 2003 (AGS 2003
-S. 69).
-Aufgehoben durch Verordnung vom 26. September 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 381).
-Fassung gemäss Ziff. II./1. der Verordnung zum Kulturgesetz (VKG) vom 4. November
-2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 378).
-
-153.111
 4.
-
-d) 1)
-
-e) 3)
-
-f) 4)
-
-1)
-
-2)
-
-3)
-
-4)
-
-5)
-6)
-7)
-
 Vertretung des Kantons im Konkordatsrat der Schweizerischen Hochschule für Landwirtschaft (SHL), bezüglich der Abnahme der Jahresrechnung der SHL im Einvernehmen mit dem Departement Finanzen
 und Ressourcen,
 5.
@@ -151,7 +105,7 @@ an das Departement Finanzen und Ressourcen:
 1.
 Genehmigung der Jahresrechnung von Vereinen, Stiftungen und andern
 Institutionen,
-2. 2) Vertretung des Kantons an Eigentümerversammlungen;
+2. * Vertretung des Kantons an Eigentümerversammlungen;
 an das Departement Gesundheit und Soziales:
 1.
 Ernennung von Zivilkommissären,
@@ -159,7 +113,20 @@ Ernennung von Zivilkommissären,
 Genehmigung der Militärpflichtersatzabrechnung,
 3.
 Bewilligung zur Führung einer Privatapotheke,
+
+153.111
 4.
+
+f) *
+
+1)
+2)
+3)
+4)
+5)
+6)
+7)
+
 Befreiung von der Anschlusspflicht an eine Familienausgleichskasse
 bzw. Aufhebung derselben,
 5.
@@ -168,46 +135,28 @@ Anerkennung von Familienausgleichskassen,
 Genehmigung von Kassenvorschriften und deren Änderungen,
 7.
 Genehmigung der Vereinigung und Auflösung von Familienausgleichskassen,
-8. 2) Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der Kantonsspital Aarau AG, der Kantonsspital Baden AG
+8. * Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der Kantonsspital Aarau AG, der Kantonsspital Baden AG
 und der Psychiatrischen Dienste Aargau AG;
 an das Departement Bau, Verkehr und Umwelt:
 1.
-Erwerb und Veräusserung von Liegenschaften bis zum Preise von
-Fr. 20'000.–,
+Erwerb und Veräusserung von Liegenschaften bis zum Preise von Fr.
+20'000.–,
 2.
 Genehmigung von Abrechnungen über Strassenbauten,
 3.
 Genehmigung der kommunalen Abwasserpläne,
 4.
-Entscheide gemäss § 8 des Reusstalgesetzes vom 15. Oktober 1969 5),
-5. 6) …
+Entscheide gemäss § 8 des Reusstalgesetzes vom 15. Oktober 1969 1),
+5. * …
 6.
-Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den Natur- und Landschaftsschutz vom 26. Februar 1985 7),
-
-Fassung gemäss Ziff. 1 der Verordnung 2 über die Umsetzung der Regierungsreform vom
-23. November 2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 742).
-Eingefügt durch Verordnung vom 7. März 2007, in Kraft seit 1. Mai 2007 (AGS 2007
-S. 22).
-Fassung gemäss Ziff. 10 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 353).
-Fassung gemäss Ziff. 2. der Verordnung über die Anpassung der kantonalen Verordnungen
-an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 448).
-SAR 761.600
-Aufgehoben am 25. Mai 2011, in Kraft seit 1. September 2011 (AGS 2011/4-2)
-SAR 785.110
-
-3
-
-153.111
+Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den Natur- und Landschaftsschutz vom 26. Februar 1985 2),
 7.
-
 Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum
-Schutze des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret) vom 13. Dezember 1977 1), § 10 des Dekrets über
-den Schutz der Reuss und ihrer Ufer vom 17. März 1966 2), § 11 des
-Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986 3) und § 13 des Dekrets über den Schutz des
+Schutze des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret) vom 13. Dezember 1977 3), § 10 des Dekrets über
+den Schutz der Reuss und ihrer Ufer vom 17. März 1966 4), § 11 des
+Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986 5) und § 13 des Dekrets über den Schutz des
 Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD)
-vom 28. Februar 1989 4) bis zu einer Höhe von Fr. 10'000.–,
+vom 28. Februar 1989 6) bis zu einer Höhe von Fr. 10'000.–,
 8.
 Beschluss über Ausgaben für Einzelmassnahmen technischer Natur zu
 Gunsten des öffentlichen Verkehrs bis zum Betrag von Fr. 500'000.–,
@@ -216,98 +165,68 @@ Bestimmung der Präsidentin oder des Präsidenten der Kommission für
 Landschafts- und Ortsbildschutz,
 10. Bewilligung von Globalkrediten bis 3 Mio. Franken für Strassenbauvorhaben (Projektierung und Vorbereitung, Realisierung) und Unterhaltsmassnahmen im Sinne der Strassengesetzgebung; vorbehalten
 bleibt die Zuständigkeit des Grossen Rats gemäss § 2 des Gesetzes für
-die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 5),
+die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969 7),
 11. Rodungsbewilligungen,
 12. Bewilligung zu zweckentfremdenden Entnahmen aus der Forstreserve,
-13. Entscheid über Einlagen und Entnahmen betreffend den kantonalen
-Aufforstungsfonds,
-14. Bewilligung der Veräusserung von Gemeinde-, Gerechtigkeits- und
-Genossenschaftswaldungen,
-15. Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der AEW Energie AG, der Axpo Holding AG und der
-BDWM Transport AG,
-16. 6) Vertretung des Kantons im A-Welle-Rat des Tarifverbunds A-Welle,
-bezüglich der Abnahme der Jahresrechnung des Tarifverbunds A-Welle
-im Einvernehmen mit dem Departement Finanzen und Ressourcen,
-17. 7) Vertretung des Kantons in der Konsortialversammlung der Sondermülldeponie Kölliken, bezüglich der Abnahme der Jahresrechnung der Sondermülldeponie Kölliken im Einvernehmen mit dem Departement Finanzen und Ressourcen;
 
-1)
-2)
-3)
-4)
-5)
-6)
-
-4
-
+SAR 761.600
+SAR 785.110
 SAR 787.320
 SAR 761.520
 SAR 787.350
 SAR 761.530
 SAR 751.100
-Fassung gemäss Verordnung vom 3. März 2010, in Kraft seit 1. Juli 2010 (AGS 2010
-S. 75).
+
+3
 
 153.111
-g)
+13.
 
+Entscheid über Einlagen und Entnahmen betreffend den kantonalen
+Aufforstungsfonds,
+14. Bewilligung der Veräusserung von Gemeinde-, Gerechtigkeits- und
+Genossenschaftswaldungen,
+15. Vertretung von 50 % der Stimmen des Kantons an den Generalversammlungen der AEW Energie AG, der Axpo Holding AG und der
+BDWM Transport AG,
+16. * Vertretung des Kantons im A-Welle-Rat des Tarifverbunds A-Welle,
+bezüglich der Abnahme der Jahresrechnung des Tarifverbunds A-Welle
+im Einvernehmen mit dem Departement Finanzen und Ressourcen,
+17. * Vertretung des Kantons in der Konsortialversammlung der Sondermülldeponie Kölliken, bezüglich der Abnahme der Jahresrechnung der Sondermülldeponie Kölliken im Einvernehmen mit dem Departement Finanzen und Ressourcen;
+g)
 an das zuständige Departement, unter Vorbehalt der Zustimmung der Finanzverwaltung 1):
 1.
 Bewilligung von unbezahltem Urlaub an Beamte und Lehrer, Gewährung einer Entschädigung an Beamte für Überzeitarbeit,
 2.
 Besoldungsbezug während Krankheit und Unfall;
-3. 2) …
-h) 3) an das zuständige Departement:
+3. * …
+h) * an das zuständige Departement:
 1.
 Wahl von Mitgliedern in bestehende regierungsrätliche Kommissionen
 mit beratender Funktion,
 2.
 Einsetzung von Kommissionen gemäss § 34 Abs. 3 des Organisationsgesetzes;
-i) 4) an die Staatskanzlei:
+i) * an die Staatskanzlei:
 1.
-Bewilligung zur vorzeitigen Urnenöffnung gemäss § 20 Abs. 4 des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992 5);
-k) 6) an den Kantonalen Führungsstab (KFS):
+Bewilligung zur vorzeitigen Urnenöffnung gemäss § 20 Abs. 4 des Gesetzes über die politischen Rechte (GPR) vom 10. März 1992 2);
+k) * an den Kantonalen Führungsstab (KFS):
 1.
 Stellen von Hilfsbegehren für militärische Katastrophenhilfe an die
 Armee.
 2
 Die gestützt auf die vorstehende Kompetenzdelegation getroffenen Verfügungen
 sind mittels Verwaltungsbeschwerde innert 30 Tagen seit Zustellung an den Regierungsrat weiterziehbar, sofern nicht nachfolgend in § 2 eine Ausnahme statuiert
-wird. 7)
+wird. *
 3
 Können sich die Departemente bei den zustimmungsbedürftigen Geschäften nicht
-einigen, entscheidet der Regierungsrat. 8)
+einigen, entscheidet der Regierungsrat. *
 
 1)
 2)
 
-3)
-
-4)
-
-5)
-6)
-
-7)
-
-8)
+4
 
 Heute: Abteilung Finanzen
-Aufgehoben durch § 17 Abs. 1 der Verordnung über Spesen, Sitzungsgelder und übrige
-Entschädigungen vom 31. Januar 2001, in Kraft seit 1. April 2001 (AGS 2001 S. 20).
-Fassung gemäss Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 523).
-Eingefügt durch Verordnung vom 19. November 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 523).
 SAR 131.100
-Eingefügt durch Verordnung vom 4. März 2009, in Kraft seit 1. Mai 2009 (AGS 2009
-S. 75).
-Fassung gemäss Ziff. 2. der Verordnung über die Anpassung der kantonalen Verordnungen
-an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 448).
-Eingefügt durch Verordnung vom 29. April 1998, in Kraft seit 1. Mai 1998 (AGS 1998
-S. 161).
-
-5
 
 153.111
 § 2
@@ -315,16 +234,16 @@ S. 161).
 Gemäss § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) und § 13 Abs. 2 des Organisationsgesetzes delegiert der Regierungsrat seine Kompetenz zur Beurteilung von
 Einwendungen und Beschwerden in den nachfolgenden Fällen an die Departemente.
 Wo der angefochtene Entscheid auf einer verbindlichen Weisung oder einem Teilentscheid eines Departements beruht und sich ein Beschwerdeantrag dagegen richtet, bleibt es bei der Zuständigkeit des Regierungsrats. Soweit die Departemente
-erstinstanzlich zuständig sind, verzichtet der Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz. 2)
+erstinstanzlich zuständig sind, verzichtet der Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz. *
 a)
 Departement Volkswirtschaft und Inneres:
 1.
 Beurteilung von Verwaltungsbeschwerden und Gemeindebeschwerden
-gemäss § 109 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 3),
+gemäss § 109 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978 2),
 2.
 Beschwerden gegen die von den Gemeinden festgelegten Gebühren
-gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 4),
-3. 5) …
+gemäss § 17 des Dekrets über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 3),
+3. * …
 4.
 Beschwerden gegen Verfügungen der Grundbuchämter,
 5.
@@ -340,55 +259,34 @@ Beschwerden aus dem Bereich der Energieversorgung,
 Beschwerden gegen Verfügungen und Entscheide betreffend Immissionen, soweit weder das Departement Gesundheit und Soziales noch das
 Departement Bau, Verkehr und Umwelt zuständig sind,
 10. Beschwerden gegen Verfügungen des Gemeinderats betreffend die Verlängerung der Öffnungszeiten eines Gastgewerbebetriebs für einen bestimmten Anlass;
-
+11. * Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden
+gemäss § 71 Abs. 2 des Gesetzes über die politischen Rechte (GPR)
+vom 10. März 1992 4).
+b)
+Departement Bildung, Kultur und Sport:
+1. * Beschwerden gegen Aufnahme-, Disziplinar- und Promotionsentscheide
+der Schulleitungen der Mittelschulen;
 1)
 2)
 3)
 4)
-5)
-
-6
 
 SAR 271.200
-Fassung vom 28. September 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-14)
 SAR 171.100
 SAR 661.710
-Aufgehoben am 16. November 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-27)
+SAR 131.100
+
+5
 
 153.111
-
-b)
-c) 4)
-
-d) 5)
-
-2
-
-1)
-2)
-3)
-4)
-
-5)
-
-6)
-7)
-8)
-
-11. 1) Stimmrechtsbeschwerden sowie Wahl- und Abstimmungsbeschwerden
-gemäss § 71 Abs. 2 des Gesetzes über die politischen Rechte (GPR)
-vom 10. März 1992 2).
-Departement Bildung, Kultur und Sport:
-1. 3) Beschwerden gegen Aufnahme-, Disziplinar- und Promotionsentscheide
-der Schulleitungen der Mittelschulen;
-Departement Gesundheit und Soziales:
-1.
-Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und Amtsärzte und Amtstierärztinnen und Amtstierärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung
-Departement Bau, Verkehr und Umwelt:
-1. 6) Beschwerden gegen Entscheide der Gemeinderäte: in Anwendung der
+c) * Departement Gesundheit und Soziales:
+1. * Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und Amtsärzte und Amtstierärztinnen und Amtstierärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung;
+2. * Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden und des kantonalen Veterinärdienstes im Vollzugsbereich der Hundegesetzgebung.
+d) * Departement Bau, Verkehr und Umwelt:
+1. * Beschwerden gegen Entscheide der Gemeinderäte: in Anwendung der
 Bau- und Umweltschutzgesetzgebung einschliesslich der Gemeindebauvorschriften und der Vorschriften aus dem Bereich der Wasserversorgung; in Anwendung der Gewässerschutzgesetzgebung; über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des
-Strassenverkehrsrechtes vom 6. März 1984 7); über Verkehrsbeschränkungen und -anordnungen,
-2. 4) Entscheid über Einwendungen und bereinigte Strassenbauprojekte für
+Strassenverkehrsrechtes vom 6. März 1984 1); über Verkehrsbeschränkungen und -anordnungen,
+2. * Entscheid über Einwendungen und bereinigte Strassenbauprojekte für
 Kantonsstrassen mit Baukosten bis zu Fr. 100'000.– sowie Entscheid
 über Einwendungen und bereinigte Wasserbauprojekte mit Baukosten
 bis zu Fr. 1'000'000.–,
@@ -396,39 +294,33 @@ bis zu Fr. 1'000'000.–,
 Beschwerden gegen forstpolizeiliche Verfügungen der Kreisforstämter
 über: Bestand und Umfang eines Verbots oder die Pflicht zur Einholung
 einer Bewilligung; Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
-
-… 8)
-
-Eingefügt am 28. September 2011, in Kraft seit 1. Januar 2012 (AGS 2011/6-14)
-SAR 131.100
-Fassung vom 11. Mai 2011, in Kraft seit 1. Juli 2011 (AGS 2011/3-29)
-Fassung gemäss Ziff. II./1. der Verordnung zum Gesundheitsgesetz (GesV) vom 11. November 2009, in Kraft seit 1. Januar 2010 (AGS 2009 S. 412).
-Fassung gemäss Ziff. II./2. der Verordnung zum Jagdgesetz des Kantons Aargau (Jagdverordnung des Kantons Aargau, AJSV) vom 23. September 2009, in Kraft seit 1. Januar 2010
-(AGS 2009 S. 334).
-Fassung vom 25. Mai 2011, in Kraft seit 1. September 2011 (AGS 2011/4-2)
-SAR 991.100
-Aufgehoben durch Ziff. 2. der Verordnung über die Anpassung der kantonalen Verordnungen an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 448).
-
-7
-
-153.111
-§ 2a 1)
-1
+2
+…*
+§ 2a *
 Die Departemente instruieren Einwendungen, Einsprachen sowie Beschwerden
-gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats. 4)
+gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats. *
 2
 Der Rechtsdienst des Regierungsrats und die Departemente sind in Fällen, wo sie
 Einwendungen, Einsprachen oder Beschwerden für den Regierungsrat instruieren,
 befugt, bei Gegenstandslosigkeit des Verfahrens, bei Beschwerderückzug oder bei
-Abschluss eines Vergleichs den Entscheid zu fällen und die Verfahrens- und Parteikosten zu verlegen. 2)
+Abschluss eines Vergleichs den Entscheid zu fällen und die Verfahrens- und Parteikosten zu verlegen. *
+1
+
+1)
+
+6
+
+SAR 991.100
+
+153.111
+
 § 3
 1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 1983 in Kraft.
 2
 Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom
-13. August 1971 3) und die Änderungsverordnungen vom 6. Mai 1974 4) und vom
-5. Juli 1976 5) sind aufgehoben.
+13. August 1971 1) und die Änderungsverordnungen vom 6. Mai 1974 2) und vom
+5. Juli 1976 3) sind aufgehoben.
 
 Aarau, den 8. November 1982
 
@@ -439,18 +331,551 @@ Staatsschreiber:
 i.V. SALM
 
 1)
-
 2)
 3)
-4)
-5)
 
-8
-
-Eingefügt durch Ziff. 2. der Verordnung über die Anpassung der kantonalen Verordnungen
-an das Verwaltungsrechtspflegegesetz vom 21. Mai 2008, in Kraft seit 1. Januar 2009
-(AGS 2008 S. 448).
-Fassung vom 25. Mai 2011, in Kraft seit 1. September 2011 (AGS 2011/4-2)
 Sammlung der Amtsblattbeilagen 1968/71 Nr. 69
 Sammlung der Amtsblattbeilagen 1972/75 Nr. 53
 Sammlung der Amtsblattbeilagen 1976/79 Nr. 6
+
+7
+
+153.111
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+29.04.1998
+27.09.2000
+31.01.2001
+26.02.2003
+10.08.2005
+23.11.2005
+07.03.2007
+07.03.2007
+26.09.2007
+21.05.2008
+21.05.2008
+21.05.2008
+21.05.2008
+21.05.2008
+19.11.2008
+19.11.2008
+04.03.2009
+04.03.2009
+23.09.2009
+04.11.2009
+11.11.2009
+03.03.2010
+03.03.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+11.05.2011
+25.05.2011
+25.05.2011
+25.05.2011
+25.05.2011
+25.05.2011
+25.05.2011
+25.05.2011
+28.09.2011
+28.09.2011
+28.09.2011
+16.11.2011
+16.11.2011
+16.11.2011
+16.11.2011
+07.03.2012
+07.03.2012
+
+8
+
+Inkrafttreten
+01.05.1998
+01.11.2000
+01.04.2001
+01.04.2003
+01.09.2005
+01.01.2006
+01.05.2007
+01.05.2007
+01.01.2008
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.01.2009
+01.05.2009
+01.05.2009
+01.01.2010
+01.01.2010
+01.01.2010
+01.07.2010
+01.07.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.07.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.01.2012
+01.05.2012
+01.05.2012
+
+Element
+§ 1 Abs. 3
+§ 1 Abs. 1
+§ 1 Abs. 1, lit. g), 3.
+§ 1 Abs. 1, lit. b)
+§ 1 Abs. 1, lit. e)
+§ 1 Abs. 1, lit. d)
+§ 1 Abs. 1, lit. d), 2.
+§ 1 Abs. 1, lit. e), 8.
+§ 1 Abs. 1, lit. b), 1.
+§ 1 Abs. 1, lit. f)
+§ 1 Abs. 2
+§ 2 Abs. 1
+§ 2 Abs. 2
+§ 2a
+§ 1 Abs. 1, lit. h)
+§ 1 Abs. 1, lit. i)
+§ 1 Abs. 1, lit. a)
+§ 1 Abs. 1, lit. k)
+§ 2 Abs. 1, lit. d)
+§ 1 Abs. 1, lit. c)
+§ 2 Abs. 1, lit. c)
+§ 1 Abs. 1, lit. f), 16.
+§ 1 Abs. 1, lit. f), 17.
+§ 1 Abs. 1, lit. a), 8.
+§ 1 Abs. 1, lit. a), 12.
+§ 1 Abs. 1, lit. a), 13.
+§ 1 Abs. 1, lit. a), 14.
+§ 1 Abs. 1, lit. a), 15.
+§ 1 Abs. 1, lit. a), 16.
+§ 1 Abs. 1, lit. a), 17.
+§ 1 Abs. 1, lit. a), 18.
+§ 1 Abs. 1, lit. a), 19.
+§ 1 Abs. 1, lit. a), 20.
+§ 1 Abs. 1, lit. a), 21.
+§ 2 Abs. 1, lit. b), 1.
+§ 1 Abs. 1
+§ 1 Abs. 1, lit. f), 5.
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. d), 1.
+§ 2 Abs. 1, lit. d), 2.
+§ 2a Abs. 1
+§ 2a Abs. 2
+§ 1 Abs. 1, lit. a), 8.
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. a), 11.
+§ 1 Abs. 1, lit. a), 4.
+§ 1 Abs. 1, lit. a), 18.
+§ 1 Abs. 1, lit. a), 20.
+§ 2 Abs. 1, lit. a), 3.
+§ 2 Abs. 1, lit. c), 1.
+§ 2 Abs. 1, lit. c), 2.
+
+Änderung
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+
+AGS Fundstelle
+AGS 1998 S. 161
+AGS 2000 S. 273
+AGS 2001 S. 20
+AGS 2003 S. 69
+AGS 2005 S. 353
+AGS 2005 S. 742
+AGS 2007 S. 22
+AGS 2007 S. 22
+AGS 2007 S. 381
+AGS 2008 S. 448
+AGS 2008 S. 448
+AGS 2008 S. 448
+AGS 2008 S. 448
+AGS 2008 S. 448
+AGS 2008 S. 523
+AGS 2008 S. 523
+AGS 2009 S. 75
+AGS 2009 S. 75
+AGS 2009 S. 334
+AGS 2009 S. 378
+AGS 2009 S. 412
+AGS 2010 S. 75
+AGS 2010 S. 75
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2011/3-29
+AGS 2011/4-2
+AGS 2011/4-2
+AGS 2011/4-2
+AGS 2011/4-2
+AGS 2011/4-2
+AGS 2011/4-2
+AGS 2011/4-2
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-14
+AGS 2011/6-27
+AGS 2011/6-27
+AGS 2011/6-27
+AGS 2011/6-27
+AGS 2012/2-6
+AGS 2012/2-6
+
+153.111
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 1 Abs. 1
+§ 1 Abs. 1
+§ 1 Abs. 1, lit. a)
+§ 1 Abs. 1, lit. a), 4.
+§ 1 Abs. 1, lit. a), 8.
+§ 1 Abs. 1, lit. a), 8.
+§ 1 Abs. 1, lit. a), 12.
+§ 1 Abs. 1, lit. a), 13.
+§ 1 Abs. 1, lit. a), 14.
+§ 1 Abs. 1, lit. a), 15.
+§ 1 Abs. 1, lit. a), 16.
+§ 1 Abs. 1, lit. a), 17.
+§ 1 Abs. 1, lit. a), 18.
+§ 1 Abs. 1, lit. a), 18.
+§ 1 Abs. 1, lit. a), 19.
+§ 1 Abs. 1, lit. a), 20.
+§ 1 Abs. 1, lit. a), 20.
+§ 1 Abs. 1, lit. a), 21.
+§ 1 Abs. 1, lit. b)
+§ 1 Abs. 1, lit. b), 1.
+§ 1 Abs. 1, lit. c)
+§ 1 Abs. 1, lit. d)
+§ 1 Abs. 1, lit. d), 2.
+§ 1 Abs. 1, lit. e)
+§ 1 Abs. 1, lit. e), 8.
+§ 1 Abs. 1, lit. f)
+§ 1 Abs. 1, lit. f), 5.
+§ 1 Abs. 1, lit. f), 16.
+§ 1 Abs. 1, lit. f), 17.
+§ 1 Abs. 1, lit. g), 3.
+§ 1 Abs. 1, lit. h)
+§ 1 Abs. 1, lit. i)
+§ 1 Abs. 1, lit. k)
+§ 1 Abs. 2
+§ 1 Abs. 3
+§ 2 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 1
+§ 2 Abs. 1, lit. a), 3.
+§ 2 Abs. 1, lit. a), 11.
+§ 2 Abs. 1, lit. b), 1.
+§ 2 Abs. 1, lit. c)
+§ 2 Abs. 1, lit. c), 1.
+§ 2 Abs. 1, lit. c), 2.
+§ 2 Abs. 1, lit. d)
+§ 2 Abs. 1, lit. d), 1.
+§ 2 Abs. 1, lit. d), 2.
+§ 2 Abs. 2
+§ 2a
+§ 2a Abs. 1
+§ 2a Abs. 2
+
+Beschluss
+27.09.2000
+25.05.2011
+04.03.2009
+16.11.2011
+23.06.2010
+28.09.2011
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+23.06.2010
+16.11.2011
+23.06.2010
+23.06.2010
+16.11.2011
+23.06.2010
+26.02.2003
+26.09.2007
+04.11.2009
+23.11.2005
+07.03.2007
+10.08.2005
+07.03.2007
+21.05.2008
+25.05.2011
+03.03.2010
+03.03.2010
+31.01.2001
+19.11.2008
+19.11.2008
+04.03.2009
+21.05.2008
+29.04.1998
+21.05.2008
+25.05.2011
+28.09.2011
+16.11.2011
+28.09.2011
+11.05.2011
+11.11.2009
+07.03.2012
+07.03.2012
+23.09.2009
+25.05.2011
+25.05.2011
+21.05.2008
+21.05.2008
+25.05.2011
+25.05.2011
+
+Inkrafttreten
+01.11.2000
+01.09.2011
+01.05.2009
+01.01.2012
+01.01.2011
+01.01.2012
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2011
+01.04.2003
+01.01.2008
+01.01.2010
+01.01.2006
+01.05.2007
+01.09.2005
+01.05.2007
+01.01.2009
+01.09.2011
+01.07.2010
+01.07.2010
+01.04.2001
+01.01.2009
+01.01.2009
+01.05.2009
+01.01.2009
+01.05.1998
+01.01.2009
+01.09.2011
+01.01.2012
+01.01.2012
+01.01.2012
+01.07.2011
+01.01.2010
+01.05.2012
+01.05.2012
+01.01.2010
+01.09.2011
+01.09.2011
+01.01.2009
+01.01.2009
+01.09.2011
+01.09.2011
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2000 S. 273
+AGS 2011/4-2
+AGS 2009 S. 75
+AGS 2011/6-27
+AGS 2010/5-12
+AGS 2011/6-14
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2011/6-27
+AGS 2010/5-12
+AGS 2010/5-12
+AGS 2011/6-27
+AGS 2010/5-12
+AGS 2003 S. 69
+AGS 2007 S. 381
+AGS 2009 S. 378
+AGS 2005 S. 742
+AGS 2007 S. 22
+AGS 2005 S. 353
+AGS 2007 S. 22
+AGS 2008 S. 448
+AGS 2011/4-2
+AGS 2010 S. 75
+AGS 2010 S. 75
+AGS 2001 S. 20
+AGS 2008 S. 523
+AGS 2008 S. 523
+AGS 2009 S. 75
+AGS 2008 S. 448
+AGS 1998 S. 161
+AGS 2008 S. 448
+AGS 2011/4-2
+AGS 2011/6-14
+AGS 2011/6-27
+AGS 2011/6-14
+AGS 2011/3-29
+AGS 2009 S. 412
+AGS 2012/2-6
+AGS 2012/2-6
+AGS 2009 S. 334
+AGS 2011/4-2
+AGS 2011/4-2
+AGS 2008 S. 448
+AGS 2008 S. 448
+AGS 2011/4-2
+AGS 2011/4-2
+
+9
