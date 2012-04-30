@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2012-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120401-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er avril 2012)
+du 4 avril 2007 (Etat le 1er mai 2012)
 
 Le Département fédéral des finances,
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -710,54 +710,33 @@ buts médicaux
 
 10.—
 
-Morceaux parés de la cuisse de boeuf,
-30 99 désossés, frais ou réfrigérés
-0202.
-Morceaux parés de la cuisse de bœuf,
-30 99 désossés, congelés
-0206.
-Abats comestibles des animaux des
-22 90 espèces bovine, porcine et ovine,
-29 90 congelés
-41 91
-41 99
-49 91
-49 99
-90 90
-
 pour la fabrication de
 viande séchée
 pour la fabrication
 de viande séchée
-pour la fabrication de
-fourrages pour animaux
-autres que de rente
-(Sont considérés comme
-animaux de rente: les
-animaux des espèces
-chevaline, bovine,
-porcine, ovine et
-caprine, ainsi que les
-lapins et les volailles
-domestiques)
 
 1190.––
 
 0201.
 
+10 90
+91 90
+
+Morceaux parés de la cuisse de boeuf,
+30 99 désossés, frais ou réfrigérés
+0202.
+Morceaux parés de la cuisse de bœuf,
+30 99 désossés, congelés
+
 13
 
 14
-
-10 90
-91 90
 
 Taux du droit
 Fr. par 100 kg
 brut
 
 1190.––
-—.10
 
 Mise à jour selon le ch. I des O du DFF du 29 mai 2007 (RO 2007 2691), de la DGD du
 6 juin 2007 (RO 2007 2883), du DFF du 29 juin 2007 (RO 2007 3413), de la DGD du
@@ -785,8 +764,10 @@ ch. I des O de la DGD du 30 août 2010 (RO 2010 3979), du 28 sept. 2010
 (RO 2011 489), du 27 mai 2011 (RO 2011 2353), du 27 juillet 2011 (RO 2011 3717), du
 DFF du 11 août 2011 (RO 2011 3895), du DFF du 26 oct. 2011 (RO 2011 5017), du
 28 nov. 2011 (RO 2011 5917), de la DGD du 28 nov. 2011 (RO 2011 5921), du
-21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012 (RO 2012
-953) et du 27 mars 2012, en vigueur depuis le 1er avril 2012 (RO 2012 1603).
+21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
+(RO 2012 953), du 27 mars 2012 (RO 2012 1603), de la DGD du 25 avril 2012
+(RO 2012 2395) et du DFF du 27 avril 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 2581).
 RS 632.10 annexe
 
 11
@@ -795,11 +776,22 @@ RS 632.10 annexe
 
 No du tarif
 
-0206.
-
 Régime général
 
 Désignation de la marchandise
+
+0206.
+
+Abats comestibles des animaux des
+22 90 espèces bovine, porcine et ovine,
+29 90 congelés
+41 91
+41 99
+49 91
+49 99
+90 90
+
+0206.
 
 Abats comestibles des animaux des
 22 90 espèces bovine, porcine et ovine,
@@ -833,28 +825,22 @@ Viandes et abats comestibles de lapins
 Truitelles arc-en-ciel (Oncorhynchus
 91 00 mykiss) d’un poids unitaire
 n’excédant pas 100 g et d’une longueur n’excédant pas 20 cm
-0404.
-Lactosérum en poudre, déminéralisé
-10 00
-
-0405.
-0407.
 
 12
 
-10 19
-11 10
-19 10
-
-Beurre de chèvre
-Œufs à couver
-
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
-
+pour la fabrication de
+fourrages pour animaux
+autres que de rente
+(Sont considérés comme
+animaux de rente: les
+animaux des espèces
+chevaline, bovine,
+porcine, ovine et
+caprine, ainsi que les
+lapins et les volailles
+domestiques)
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
@@ -868,9 +854,6 @@ lapins et les volailles
 domestiques)
 pour la fabrication
 de gélatine
-
-—.10
-
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
@@ -897,7 +880,34 @@ pour l’élevage piscicole
 de poissons de
 consommation
 
+Taux du droit
+Fr. par 100 kg
+brut
+
 —.10
+
+—.10
+
+—.10
+—.10
+
+—.10
+
+2.40
+
+631.012
+
+Ordonnance sur les allégements douaniers
+
+No du tarif
+
+Désignation de la marchandise
+
+Emploi
+
+0404.
+
+Lactosérum en poudre, déminéralisé
 
 pour la fabrication de
 denrées alimentaires ou
@@ -910,39 +920,63 @@ pharmaceutiques
 pour la production
 de poussins
 d’engraissement
-
-50.—
-
-—.10
-
-—.10
-
-2.40
-
-20.––
-1.—
-
-631.012
-
-Ordonnance sur les allégements douaniers
-
-No du tarif
-
-Désignation de la marchandise
-
-Emploi
-
-0407.
-
-Œufs d’oiseaux, en coquilles, frais
-
 œufs de transformation
 destinés à l’industrie
 alimentaire
 
-35.—
+0405.
+0407.
+0407.
+
+0407.
+
+0408.
+
+0511.
+
+0601.
+0804.
+0805.
+
+10 00
+
+10 19
+11 10
+19 10
+21 10
+29 10
+21 10
+29 10
+
+19 10
+
+91 10
+99 19
+
+10 10
+20 20
+
+Beurre de chèvre
+Œufs à couver
+Œufs d’oiseaux, en coquilles, frais
 
 Œufs d’oiseaux, en coquilles, frais
+
+Jaunes d’œufs liquides
+
+Marchandises de ces numéros
+
+Oignons de tulipes, en repos végétatif
+Figues sèches
+
+Oranges amères, non enveloppées, en
+10 00 chargements à découvert
+0809.
+Cerises
+21 10
+21 11
+29 10
+29 11
 
 œufs de transformation
 destinés à l’industrie
@@ -978,59 +1012,17 @@ confitures
 pour la fabrication
 de spiritueux
 
-1.—
-
-0407.
-
-0408.
-
-0511.
-
-0601.
-0804.
-0805.
-
-21 10
-29 10
-21 10
-29 10
-
-19 10
-
-91 10
-99 19
-
-10 10
-20 20
-
-Jaunes d’œufs liquides
-
-Marchandises de ces numéros
-
-Oignons de tulipes, en repos végétatif
-Figues sèches
-
-Oranges amères, non enveloppées, en
-10 00 chargements à découvert
-0809.
-Cerises
-21 10
-21 11
-29 10
-29 11
-0809.
-Prunes
-40 12
-40 13
-40 92
-40 93
-
-pour la fabrication
-de spiritueux
-
 Taux du droit
 Fr. par 100 kg
 brut
+
+50.—
+
+20.––
+1.—
+35.—
+
+1.—
 
 1.—
 
@@ -1041,19 +1033,65 @@ brut
 3.—
 —.10
 
-––.10
-
 13
 
 631.012
 
+Régime général
+
 No du tarif
+
+Désignation de la marchandise
+
+Emploi
+
+0809.
+
+Prunes
+
+pour la fabrication
+de spiritueux
+
+––.10
+
+pour la mise en œuvre
+industrielle
+
+––.10
+
+pour la fabrication de
+produits du numéro de
+tarif 2007
+
+––.10
+
+pour la fabrication
+d’assaisonnements,
+d’hydrolysats de
+protéines, de soupes, de
+sauces, de préparations
+vitaminées
+
+3.—
+
+pour la fabrication de
+blé soufflé et grillé
+pour la fabrication
+de boulgour
+
+11.—
+
+pour la fabrication
+de blé dur précuit
+
+5.28
 
 0811.
 
-Régime général
-
-Désignation de la marchandise
+40 12
+40 13
+40 92
+40 93
 
 Fruits, non cuits ou cuits à l’eau ou à
 10 00 la vapeur, congelés, non additionnés
@@ -1104,43 +1142,9 @@ d’emploi.
 
 14
 
-Emploi
-
 Taux du droit
 Fr. par 100 kg
 brut
-
-pour la mise en œuvre
-industrielle
-
-––.10
-
-pour la fabrication de
-produits du numéro de
-tarif 2007
-
-––.10
-
-pour la fabrication
-d’assaisonnements,
-d’hydrolysats de
-protéines, de soupes, de
-sauces, de préparations
-vitaminées
-
-3.—
-
-pour la fabrication de
-blé soufflé et grillé
-pour la fabrication
-de boulgour
-
-11.—
-
-pour la fabrication
-de blé dur précuit
-
-5.28
 
 6.37
 
@@ -1183,10 +1187,9 @@ Froment tendre
 1002.
 1002.
 1003.
+1004.
 1005.
 1007.
-
-1008.
 
 1008.
 
@@ -1194,10 +1197,9 @@ Froment tendre
 10 00
 90 29
 90 49
+10 00
 90 29
 90 29
-
-10 29
 
 10 29
 
@@ -1205,10 +1207,9 @@ Epeautre
 Seigle à ensemencer
 Seigle
 Orge
+Avena Strigosa Schreb.
 Grains de maïs
 Sorgho à grains
-
-Sarrasin
 
 Sarrasin
 
@@ -1246,6 +1247,8 @@ succédanés de café
 pour la fabrication
 d’extraits de malt pour
 denrées alimentaires
+pour l’enrichissement
+par engrais verts
 pour la fabrication de
 pop-corn
 pour la fabrication de
@@ -1255,10 +1258,6 @@ l’affouragement
 pour la fabrication de
 denrées alimentaires
 sans résidus pour
-l’affouragement
-pour la fabrication de
-denrées alimentaires
-avec résidus pour
 l’affouragement
 
 2.—
@@ -1270,12 +1269,11 @@ l’affouragement
 exempt
 2.—
 1.85
+––.10
 —.50
-2.––
+1.––
 
 —.60
-
-2.50
 
 15
 
@@ -1291,7 +1289,7 @@ Emploi
 
 1008.
 
-Millet
+Sarrasin
 
 pour la fabrication de
 denrées alimentaires
@@ -1317,6 +1315,10 @@ pour la fabrication de
 denrées alimentaires
 avec résidus pour
 l’affouragement
+pour la fabrication de
+denrées alimentaires
+avec résidus pour
+l’affouragement
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
@@ -1326,6 +1328,8 @@ pour l’affouragement
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
+
+1008.
 
 1008.
 
@@ -1342,6 +1346,8 @@ pour l’affouragement
 1102.
 1103.
 
+10 29
+
 29 29
 
 30 20
@@ -1357,6 +1363,8 @@ pour l’affouragement
 20 10
 90 51
 90 61
+
+Millet
 
 Alpiste
 
@@ -1380,7 +1388,6 @@ forme de pellets, de céréales
 11 99 – – autres
 13 90 – – de maïs
 13 90 – – de maïs
-– – d’autres céréales
 
 16
 
@@ -1399,17 +1406,19 @@ Taux du droit
 Fr. par 100 kg
 brut
 
+2.50
+
 exempt
 
 4.—
 
-2.50
+2.—
 
-2.50
+2.—
 
-4.––
+3.50
 
-2.50
+2.—
 
 20.—
 20.—
@@ -1429,6 +1438,7 @@ No du tarif
 
 Désignation de la marchandise
 
+– – d’autres céréales
 19 19 – – – de seigle, de méteil ou de
 triticale
 19 19 – – – de seigle, de méteil ou de
@@ -1575,6 +1585,10 @@ en flocons ou moulus
 
 Emploi
 
+Taux du droit
+Fr. par 100 kg
+brut
+
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
@@ -1592,17 +1606,9 @@ pour l’affouragement
 pour la fabrication de
 corn flakes
 
-Taux du droit
-Fr. par 100 kg
-brut
-
 10.—
-7.20
 
 —.60
-
-10.—
-—.20
 
 pour usages techniques
 
@@ -1642,8 +1648,13 @@ pour usages techniques
 
 1.00
 
+7.20
+
 10.—
-6.60
+—.20
+
+10.—
+7.20
 
 10.—
 10.—
@@ -2336,6 +2347,8 @@ de tarif 2104.1000
 
 1512.
 
+1512.
+
 90 18
 
 Huile de palme et ses fractions,
@@ -2344,19 +2357,26 @@ Huile de palme et ses fractions,
 90 98
 90 98
 
-Huile de palme, autre que brute
-Huile de palme, autre que brute
-
-Huiles de tournesol, de carthame ou de
-11 90 coton et leurs fractions, même raffi19 18 nées, mais non chimiquement modi19 19 fiées
+11 90
+19 18
+19 19
 19 98
 19 99
 21 90
 29 91
 29 99
-1512.
-Huiles de tournesol, de carthame ou de
-19 98 coton et leurs fractions, même raffi29 91 nées, mais non chimiquement modifiées
+
+Huile de palme, autre que brute
+Huile de palme, autre que brute
+
+Huiles de tournesol, de carthame ou
+de
+coton et leurs fractions, même raffinées, mais non chimiquement modifiées
+
+Huiles de tournesol, de carthame ou
+19 98 de coton et leurs fractions, même
+29 91 raffinées, mais non chimiquement
+modifiées
 
 (Par raffinage subséquent, on entend une ou
 plusieurs des étapes
@@ -2599,9 +2619,9 @@ Régime général
 Désignation de la marchandise
 
 Fractions des huiles de palmiste ou de
-29 18 babassu, non chimiquement modifiées,
-ayant un point de fusion situé audessus de celui des huiles de palmiste
-ou de babassu, raffinées
+29 18 babassu, non chimiquement modifiées, ayant un point de fusion situé
+au-dessus de celui des huiles de
+palmiste ou de babassu, raffinées
 Remarque:
 L’allégement douanier n’est octroyé
 que si les fractions subissent un
@@ -2613,9 +2633,9 @@ des formes déterminées pour la vente
 au détail ne suffit pas.
 1513.
 Fractions des huiles de palmiste ou de
-29 19 babassu, non chimiquement modifiées,
-ayant un point de fusion situé audessus de celui des huiles de palmiste
-ou de babassu, raffinées
+29 19 babassu, non chimiquement modifiées, ayant un point de fusion situé
+au-dessus de celui des huiles de
+palmiste ou de babassu, raffinées
 Remarque:
 L’allégement douanier n’est octroyé
 que si les fractions subissent un
@@ -3053,8 +3073,8 @@ Aloe vera
 Patates douces, tranchées, blanchies
 99 99 dans de l’eau cuite, immergées
 dans une solution sucrée et congelées
-2009.
 Jus de raisin, non concentré, non
+2009.
 61 11 fermenté, sans addition d’alcool, en
 récipients d’une contenance
 excédant 3 l
@@ -3068,8 +3088,12 @@ Jus autres que de fruits tropicaux,
 
 Emploi
 
-pour la mise en œuvre et
-conditionnement dans
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour la mise en œuvre
+et conditionnement dans
 des récipients hermétiquement fermés
 n’excédant pas 5 kg
 ainsi que fabrication
@@ -3087,17 +3111,7 @@ industrielle
 pour la mise en œuvre
 industrielle
 
-Taux du droit
-Fr. par 100 kg
-brut
-
 exempt
-
-exempt
-4.50
-
-3.—
-––.10
 
 pour la fabrication de
 produits du numéro de
@@ -3125,6 +3139,12 @@ produits du numéro de
 tarif 2007
 
 15.—
+
+exempt
+4.50
+
+3.—
+––.10
 
 ––.10
 
@@ -3303,8 +3323,8 @@ pour les aliments pour
 animaux des espèces
 bovine, ovine, caprine,
 porcine et équine ainsi
-que pour les lapins et les
-volailles de basse-cour
+que pour les lapins et
+les volailles de bassecour
 
 2302.
 
@@ -3351,8 +3371,8 @@ butadiène-acrylonitrile
 Masse fibreuse formée de fibrilles
 10 00 en polyéthylène, sous forme de
 plaques rectangulaires, imbibées d’eau
-Autres plaques, feuilles et pellicules
 3920.
+Autres plaques, feuilles et pellicules
 10 00/ en matières plastiques non alvéolaires,
 73 00 autres qu’en fibre vulcanisée, non
 79 90/ renforcées ni stratifiées ni pareille99 00 ment
@@ -3436,10 +3456,8 @@ Pâtes chimiques de bois, au sulfate,
 4703.
 Pâtes chimiques de bois, au sulfate,
 21 00 autres que la pâte à dissoudre
-4705.
-
 Pâtes mi-chimiques de bois, obtenues
-00 00 par traitement chimique, thermique et
+par traitement chimique, thermique et
 mécanique (CTMP = Chemical
 Thermo-Mecanical Pulp)
 4802.
@@ -3458,7 +3476,7 @@ sous-positions 1 du chap. 48
 4804.
 Papiers et cartons Kraft
 11 00
-
+4804.
 4804.
 
 Taux du droit
@@ -3472,9 +3490,11 @@ brut
 
 4703.
 
-4804.
+4705.
 
 Emploi
+
+00 00
 
 19 00
 
@@ -3654,6 +3674,8 @@ broderie chimique
 
 ––.10
 
+25.—
+
 tissus de fond pour la
 broderie chimique
 
@@ -3667,8 +3689,6 @@ fils, ficelles et cordages
 du numéro du tarif 5607
 
 ––.10
-
-25.—
 
 631.012
 
@@ -3738,9 +3758,11 @@ broderie industrielle
 
 pour la confection de
 couvertures de lits
-(autres que les couvertures chauffantes électriques) du numéro du tarif
-6301 ou de linge de lit
-du numéro du tarif 6302
+(autres que les couvertures chauffantes
+électriques) du numéro
+du tarif 6301 ou de
+linge de lit du numéro
+du tarif 6302
 
 ––.10
 
@@ -3869,9 +3891,11 @@ cordes, cordelettes,
 rubans et sangles
 pour la confection de
 couvertures de lits
-(autres que les couvertures chauffantes électriques) du numéro du tarif
-6301 ou de linge de lit
-du numéro du tarif 6302
+(autres que les couvertures chauffantes
+électriques) du numéro
+du tarif 6301 ou de
+linge de lit du numéro
+du tarif 6302
 
 Taux du droit
 Fr. par 100 kg
@@ -4020,9 +4044,11 @@ Tissus en fibres discontinues de
 
 pour la confection de
 couvertures de lits
-(autres que les couvertures chauffantes électriques) du numéro du tarif
-6301 ou de linge de lit
-du numéro du tarif 6302
+(autres que les couvertures chauffantes
+électriques) du numéro
+du tarif 6301 ou de
+linge de lit du numéro
+du tarif 6302
 
 Taux du droit
 Fr. par 100 kg
@@ -4075,10 +4101,6 @@ pièces
 Etoffes pour cardes, avec intercalation
 10 00 ou recouvrement de caoutchouc ou de
 matières similaires
-6006.
-Autres étoffes de bonneterie de coton
-21 00
-23 00
 
 40
 
@@ -4101,14 +4123,6 @@ pour la fabrication de
 garnitures de cardes
 
 104.––
-
-pour la confection de
-couvertures de lits
-(autres que les couvertures chauffantes électriques) du numéro du tarif
-6301 ou de linge de lit
-
-––.10
-
 38.—
 5. —
 
@@ -4118,90 +4132,32 @@ Ordonnance sur les allégements douaniers
 
 No du tarif
 
-6006.
-
 Désignation de la marchandise
-
-Autres étoffes de bonneterie de fibres
-31 00 synthétiques
-33 00
-
-6210.
-
-Vêtements en nontissés de
-10 00 polypropylène ou de polyéthylène,
-à usage unique
-6307.
-Autres articles confectionnés
-90 99 en nontissés de polypropylène ou de
-polyéthylène, à usage unique
-6307.
-Masques d’hygiène ou masques
-90 99 chirurgicaux de type II ou IIR
-(norme européenne EN14683)
-6309.
-Articles de friperie en matières texti00 00 les, portant des traces appréciables
-d’usage et présentés en vrac ou en
-balles, sacs ou conditionnements
-similaires
-6403.
-Souliers
-19 00
-7019.
-
-Sacs-filtres en nontissé de polyester
-90 90 avec couches intermédiaires en fibres
-de verre
-7106.
-Argent, sous formes mi-ouvrées
-92 90
-7108.
-7110.
-7110.
-
-13 00
-
-Or, sous autres formes mi-ouvrées
-
-Platine, sous formes brutes ou en
-11 00 poudre
-21 00
-29 00
-
-Palladium
-
-7113.
-
-Articles de bijouterie ou de joaillerie
-19 00 et leurs parties, en autres métaux
-précieux
-7114.
-Articles d’orfèvrerie et leurs parties,
-19 90 en autres métaux précieux
-7115.
-
-90 20
-
-Autres ouvrages en or ou en platine
 
 Emploi
 
-du numéro du tarif 6302
+6006.
+
+Autres étoffes de bonneterie de coton
+
 pour la confection de
 couvertures de lits
-(autres que les couvertures chauffantes électriques) du numéro du tarif
-6301 ou de linge de lit
-du numéro du tarif 6302
+(autres que les couvertures chauffantes
+électriques) du numéro
+du tarif 6301 ou de
+linge de lit du numéro
+du tarif 6302
+pour la confection de
+couvertures de lits
+(autres que les couvertures chauffantes
+électriques) du numéro
+du tarif 6301 ou de
+linge de lit du numéro
+du tarif 6302
 pour utilisation dans les
 hôpitaux et cliniques
 
-Taux du droit
-Fr. par 100 kg
-brut
-
 ––.10
-
-40.––
 
 pour utilisation dans les
 hôpitaux et cliniques
@@ -4241,19 +4197,77 @@ précieux
 pour la fonte et la
 récupération des métaux
 précieux
-pour la fonte et la
-récupération des métaux
-précieux
-pour la fonte et la
-récupération des métaux
-précieux
 
 8.––
+
+6006.
+
+21 00
+23 00
+
+Autres étoffes de bonneterie de fibres
+31 00 synthétiques
+33 00
+
+6210.
+
+Vêtements en nontissés de
+10 00 polypropylène ou de polyéthylène,
+à usage unique
+6307.
+Autres articles confectionnés
+90 99 en nontissés de polypropylène ou de
+polyéthylène, à usage unique
+6307.
+Masques d’hygiène ou masques
+90 99 chirurgicaux de type II ou IIR
+(norme européenne EN14683)
+6309.
+Articles de friperie en matières texti00 00 les, portant des traces appréciables
+d’usage et présentés en vrac ou en
+balles, sacs ou conditionnements
+similaires
+6403.
+Souliers
+19 00
+7019.
+
+Sacs-filtres en nontissé de polyester
+90 90 avec couches intermédiaires en fibres
+de verre
+7106.
+Argent, sous formes mi-ouvrées
+92 90
+7108.
+7110.
+7110.
+7113.
+
+13 00
+
+Or, sous autres formes mi-ouvrées
+
+Platine, sous formes brutes ou en
+11 00 poudre
+21 00
+29 00
+
+Palladium
+
+Articles de bijouterie ou de joaillerie
+19 00 et leurs parties, en autres métaux
+précieux
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+––.10
+
+40.––
 
 27.—
 
-8.––
-8.––
 8.––
 8.––
 8.––
@@ -4265,23 +4279,28 @@ précieux
 
 No du tarif
 
+7114.
+7115.
+
 Régime général
 
 Désignation de la marchandise
 
-Emploi
+Articles d’orfèvrerie et leurs parties,
+19 90 en autres métaux précieux
+90 20
 
-Taux du droit
-Fr. par 100 kg
-brut
+Autres ouvrages en or ou en platine
+
+7204.
 
 Véhicules automobiles, usagés, en fer
 49 00 ou en acier
 7217.
 Fils en fer ou en aciers non alliés
 10 10
-Tôles magnétiques en acier au sili7225.
-11 11/ cium,
+7225.
+Tôles magnétiques en acier au sili11 11/ cium,
 19 90 en feuilles ou en bandes, sans égard à
 la largeur
 7226.
@@ -4290,7 +4309,30 @@ la largeur
 7601.
 Aluminium sous forme brute
 20 00
+7605.
+8408.
 
+42
+
+21 00
+
+Fils en aluminium
+
+Moteurs à piston, à allumage par
+20 10 compression (moteur diesel)
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
+pour la fonte et la
+récupération des métaux
+précieux
+pour la fonte et la
+récupération des métaux
+précieux
 pour découpage au
 shredder
 pour la fabrication de
@@ -4299,14 +4341,14 @@ construction de parties
 électriques de machines
 et d’appareils
 
+8.––
+
 exempt
 
 pour matriçage,
 laminage ou étirage
 
 10.—
-
-7605.
 
 pour l’étirage et pour
 la mise en œuvre
@@ -4319,18 +4361,7 @@ position du tarif 8704
 
 —.60
 
-7204.
-
-8408.
-
-42
-
-21 00
-
-Fils en aluminium
-
-Moteurs à piston, à allumage par
-20 10 compression (moteur diesel)
+8.––
 
 ––.10
 —.20
