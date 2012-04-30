@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20120101-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er janvier 2012)
+du 14 juin 2002 (Etat le 1er mai 2012)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -158,8 +158,7 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 7081).
 Nouveau terme selon le ch. I de l’O de l’OFCOM du 6 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5839). Il a été tenu compte de cette mod. dans tout le présent
-texte.
+1er janv. 2010 (RO 2009 5839). Il a été tenu compte de cette mod. dans tout le texte.
 
 Installations de télécommunication. O de l’OFCOM
 
@@ -575,22 +574,22 @@ Recherche, suivi et acquisition de données
 1
 8
 11
-6
-15
+7
+16
 9
 5
 5
 3
-9
+10
 3
 6
-5
+6
 5
 3
 4
 3
-5
-8
+6
+9
 1
 6
 6
@@ -606,9 +605,8 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 5 déc. 2008 (RO 2008 64
 à jour selon le ch. II de l’O de l’OFCOM du 17 août 2009 (RO 2009 4229), le ch. I des
 O de l’OFCOM du 30 nov. 2009 (RO 2009 6543), du 15 mars 2010 (RO 2010 959), du
 16 août 2010 (RO 2010 3549), du 1er nov. 2010 (RO 2010 5067), le ch. II des O de
-l’OFCOM du 7 avril 2011 (RO 2011 1391) et du 5 sept. 2011 (RO 2011 4339) et le ch. I
-de l’O de l’OFCOM du 14 nov. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 5265).
+l’OFCOM du 7 avril 2011 (RO 2011 1391) et du 5 sept. 2011 (RO 2011 4339), le ch. I
+des O de l’OFCOM du 14 nov. 2011 (RO 2011 5265) et du 12 avril 2012, en vigueur depuis le 1er mai 2012 (RO 2012 1921).
 Les interfaces prescrites peuvent être obtenues auprès de l’Office fédéral de la
 communication, 44, rue de l’Avenir, case postale, 2501 Bienne ou à l’adresse Internet
 suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière
@@ -646,7 +644,7 @@ Radiorepérage
 Applications inductives
 7
 Applications sans fil dans le domaine de la santé
-7
+8
 Télécommandes de modèles réduits
 4
 Applications à courte portée non spécifiques
@@ -663,7 +661,7 @@ Télématique des transports et du trafic routiers
 Applications audio sans fil
 Télécommande, transmission de données et télémétrie à puissance élevée 7
 Abrogé
-4
+5
 Applications à bande ultra-large (UWB)
 Equipements radioamateurs
 7

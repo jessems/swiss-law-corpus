@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20120101-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° ottobre 2011)
+del 14 giugno 2002 (Stato 1° maggio 2012)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -39,7 +39,7 @@ Art. 1a6
 Impianti terminali di telecomunicazione collegati per filo basati
 sulla tecnologia CPL
 
-Le prescrizioni tecniche e amministrative concernenti l'installazione e l’esercizio di
+Le prescrizioni tecniche e amministrative concernenti l’installazione e l’esercizio di
 impianti terminali di telecomunicazione collegati per filo basati sulla tecnologia
 CPL conformemente all’articolo 5a OIT sono elencate nell’allegato 5.
 Art. 2
@@ -297,7 +297,7 @@ LTC).
 4
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
-Introdotto dal n. I dell'O dell'UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
+Introdotto dal n. I dell’O dell’UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
 (RU 2011 1391).
 
 Impianti di telecomunicazione. O dell’UFCOM
@@ -359,7 +359,7 @@ RS 784.102.1
 Introdotto dal n. I dell’O dell’UFCOM del 15 dic. 2003 (RU 2003 5193). Nuovo testo
 giusta il n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
 Introdotto dal n. I dell’O dell’UFCOM del 9 mar. 2007 (RU 2007 1001).
-Nuovo testo giusta il n. I dell'O dell'UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
 (RU 2011 1391).
 
 5
@@ -416,7 +416,7 @@ La presente ordinanza entra in vigore il 1° luglio 2002.
 
 [RU 1998 485, 2000 1077 3017, 2001 968 2881]
 Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
-Nuovo testo giusta il n. I dell'O dell'UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011
 (RU 2011 1391).
 
 Impianti di telecomunicazione. O dell’UFCOM
@@ -541,7 +541,6 @@ RIR0809
 RIR1001
 RIR1002
 RIR1003
-RIR1004
 
 Prescrizioni tecniche d’interfacce: documento di base
 5
@@ -556,11 +555,11 @@ Sistemi d’emergenza aeronautica
 Emittenti di radiodiffusione terrestre
 8
 Impianti ausiliari di radiodiffusione (ENG/OB e SAP/SAB)
-10
-6
+11
+7
 Ponti radio punto a multipunto
 Ponti radio punto a punto
-14
+16
 Telefonia digitale cellulare
 9
 Telefoni senza filo
@@ -569,13 +568,13 @@ Impianti di radiocomunicazione del servizio di emergenza
 5
 Impianti di ricerca di persona (Pager)
 3
-8
+10
 Impianti di radiocomunicazione PMR/PAMR
 Sistemi intelligenti di trasporto (ITS)
 3
 Stazioni terminali per il sistema mondiale di soccorso e sicurezza in mare 6
 Comunicazione marittima
-5
+6
 Navigazione marittima
 5
 Sonde meteorologiche
@@ -585,8 +584,8 @@ Radar meteorologici
 Wind-Profiler
 3
 Stazioni terrestri fisse di comunicazioni via satellite (FSS)
-5
-7
+6
+9
 Stazioni terrestri mobili di comunicazioni via satellite (MSS)
 Sistemi di navigazione satellitare (RNSS)
 1
@@ -596,8 +595,6 @@ Applicazioni ferroviarie
 6
 Ricerca, seguito ed acquisizione di dati
 6
-Radiodeterminazione
-10
 
 27
 
@@ -609,14 +606,15 @@ Edizione
 
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 5 dic. 2008 (RU 2008 6471).
 Aggiornato dal n. II dell’O dell’UFCOM del 17 ago. 2009 (RU 2009 4229), dai n. I delle
-O dell'UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959),
-del 16 ago. 2010 (RU 2010 3549), del 1° nov. 2010 (RU 2010 5067), dai n. II delle O
-dell'UFCOM del 7 apr. 2011 (RU 2011 1391) e del 5 set. 2011, in vigore dal 1° ott. 2011
-(RU 2011 4339).
+O dell’UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959), del
+16 ago. 2010 (RU 2010 3549), del 1° nov. 2010 (RU 2010 5067), dal n. II dell’O dell’
+UFCOM del 7 apr. 2011 (RU 2011 1391), del 5 set. 2011 (RU 2011 4339), dai n. I delle
+O dell’UFCOM del 14 nov. 2011 (RU 2011 5265) e del 12 apr. 2012, in vigore dal 1°
+mag. 2012 (RU 2012 1921).
 Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet
-«www.ufcom.ch» alla rubrica «L’UFCOM», e in seguito «Basi legali», «Prassi
-d’esecuzione», «Apparecchi e impianti», «Prescrizioni tecniche delle interfacce (RIR)».
+www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e
+impianti > Prescrizioni tecniche delle interfacce (RIR).
 
 Impianti di telecomunicazione. O dell’UFCOM
 
@@ -628,6 +626,7 @@ Titolo del documento
 
 Edizione
 
+RIR1004
 RIR1005
 RIR1006
 RIR1007
@@ -644,6 +643,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Radiodeterminazione
 Applicazioni induttive
 Applicazioni senza filo nel settore sanitario
 Telecomandi di modelli ridotti
@@ -660,17 +660,18 @@ Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
+10
 7
-6
+8
 4
 9
 14
 9
 7
 5
-8
-6
-4
+9
+7
+5
 7
 4
 3
@@ -733,7 +734,7 @@ reciproco riconoscimento della loro conformità. L’illustrazione è puramente 
 31
 
 Introdotto dal n. II cpv. 2 dell’O dell’UFCOM del 28 apr. 2008 (RU 2008 1907).
-GU L 91 del 7.4.1999, pag. 27. Il testo di questa direttiva è ottenibile presso l'UFCOM,
+GU L 91 del 7.4.1999, pag. 27. Il testo di questa direttiva è ottenibile presso l’UFCOM,
 rue de l’Avenir, casella postale, 2501 Bienne.
 
 11
@@ -755,8 +756,8 @@ PTA 5.1
 
 Prescrizioni tecniche e amministrative concernenti gli impianti terminali di
 telecomunicazione collegati per filo basati sulla tecnologia delle correnti portanti
-on line (CPL) nell'ambito dei servizi di telecomunicazione e delle reti private che
-si estendono a diversi edifici non contigui.
+on line (CPL) nell’ambito dei servizi di telecomunicazione e delle reti private
+che si estendono a diversi edifici non contigui.
 
 32
 33
