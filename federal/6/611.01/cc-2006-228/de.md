@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/228"
 title: "Finanzhaushaltverordnung vom 5. April 2006 (FHV)"
 short: "FHV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20120101-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/228/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-228-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Finanzhaushaltverordnung
 611.01
 
 (FHV)
-vom 5. April 2006 (Stand am 1. Januar 2012)
+vom 5. April 2006 (Stand am 1. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Bundesgesetz vom 7. Oktober 20051 über den eidgenössischen
@@ -584,16 +584,16 @@ b.
 
 Sie begründen Notwendigkeit und Ausmass der Kreditbegehren sowie gegebenenfalls Abweichungen zum Vorjahr und zum Finanzplan.
 
+c.
+
+Sie stellen die Berechnungsgrundlagen und die Unsicherheitsfaktoren dar.
+
 Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 6455).
 
 611.01
 
 Verordnung
-
-c.
-
-Sie stellen die Berechnungsgrundlagen und die Unsicherheitsfaktoren dar.
 
 d.
 
@@ -965,14 +965,23 @@ Art. 37b22
 
 Elektronische Genehmigung und Freigabe im
 verwaltungsinternen Verkehr
-(Art. 39 FHG)
 
-1 Die elektronische Genehmigung und Freigabe von Rechnungsbelegen, Zahlungs-
+Die elektronische Genehmigung und Freigabe von Rechnungsbelegen, Zahlungsanweisungen und Vergütungen im verwaltungsinternen Verkehr ist der eigenhändigen
+Unterschrift gleichgestellt, wenn:
+a.
 
-anweisungen und Vergütungen im verwaltungsinternen Verkehr ist der eigenhändigen Unterschrift gleichgestellt.
-2 Die Finanzverwaltung erlässt im Einvernehmen mit dem Informatikstrategieorgan
+die Identifizierung, Authentisierung und Autorisierung der Personen, die
+Genehmigungen erteilen beziehungsweise Freigaben bewilligen, gewährleistet sind;
 
-Bund und der Finanzkontrolle Weisungen über die technischen Anforderungen.
+b.
+
+die Genehmigung nachvollziehbar ist; und
+
+c.
+
+die Integrität der Daten über erfasste Belege und der dokumentierten
+Genehmigungsvorgänge sichergestellt ist.
+
 Art. 38
 
 Zuständigkeiten bei Belegen und Zahlungsanweisungen
@@ -984,7 +993,20 @@ Direktoren und Direktorinnen der Verwaltungseinheiten bestimmen, wer
 zuständig ist:
 a.
 
+21
+22
+
+14
+
 zur Erfassung und zur Unterzeichnung von Belegen;
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6455).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008 (AS 2008 6455). Fassung gemäss Ziff. I
+der V vom 21. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1599).
+
+611.01
+
+Verordnung
 
 b.
 
@@ -993,20 +1015,6 @@ zur Freigabe und zur Unterzeichnung von Zahlungsanweisungen.
 2 Die Namen, Unterschriften und elektronischen Identifikationen der Zeichnungs-
 
 berechtigten für Zahlungsanweisungen sind der Finanzverwaltung zuzustellen.
-21
-22
-
-14
-
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-
-611.01
-
-Verordnung
-
 Art. 39
 
 Unterzeichnung und Bestätigung der Jahresabschlüsse
@@ -1062,6 +1070,13 @@ Vergütungen zwischen Verwaltungseinheiten
 
 Finanzverwaltung kann eine zwischen Verwaltungseinheiten vereinbarte
 kreditwirksame Leistungsverrechnung zulassen, wenn die Leistungen:
+
+15
+
+611.01
+
+Finanzhaushalt
+
 a.
 
 betragsmässig wesentlich sind;
@@ -1074,12 +1089,6 @@ können; und
 c.
 
 kommerziellen Charakter haben.
-
-15
-
-611.01
-
-Finanzhaushalt
 
 2 Sie nimmt die verrechenbaren Leistungen in einen zentralen Leistungskatalog auf.
 3 Die Leistungen werden zu Vollkosten verrechnet. Für Unterbringungskosten wird
@@ -1131,12 +1140,6 @@ Finanzverwaltung dem Bundesrat Antrag zuhanden der Bundesversammlung.
 2 Die Bildung und Verwendung allgemeiner und zweckgebundener Reserven ist in
 
 der Staatsrechnung auszuweisen und zu begründen.
-Art. 46
-
-Verfall zweckgebundener Reserven
-(Art. 46 Abs. 1 Bst. a FHG)
-
-Ein bei Beendigung des Projekts nicht beanspruchter Restbetrag der zweckgebundenen Reserve verfällt.
 
 16
 
@@ -1144,6 +1147,12 @@ Ein bei Beendigung des Projekts nicht beanspruchter Restbetrag der zweckgebunden
 
 Verordnung
 
+Art. 46
+
+Verfall zweckgebundener Reserven
+(Art. 46 Abs. 1 Bst. a FHG)
+
+Ein bei Beendigung des Projekts nicht beanspruchter Restbetrag der zweckgebundenen Reserve verfällt.
 Art. 47
 
 Verwendung allgemeiner Reserven
@@ -1203,6 +1212,13 @@ Risikomanagement
 1 Die Departemente und die Bundeskanzlei bewirtschaften die Risiken in ihrem
 
 Zuständigkeitsbereich nach den Weisungen des Bundesrates.
+
+17
+
+611.01
+
+Finanzhaushalt
+
 2 Der Bund trägt das Risiko für Schäden an seinen Vermögenswerten und für die
 
 haftpflichtrechtlichen Folgen seiner Tätigkeit grundsätzlich selbst.
@@ -1215,12 +1231,6 @@ den Abschluss von Versicherungsverträgen in besonderen Fällen;
 b.
 
 die vertragliche Übernahme der Haftung für Schäden Dritter;
-
-17
-
-611.01
-
-Finanzhaushalt
 
 c.
 
@@ -1265,6 +1275,17 @@ die Möglichkeit einer vertraglich geregelten längerfristigen Zusammenarbeit mi
 privaten Partnern.
 2 Die Eidgenössische Finanzverwaltung (EFV) regelt die Einzelheiten in Weisungen.
 
+23
+
+18
+
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6455).
+
+611.01
+
+Verordnung
+
 4. Kapitel: Rechnungslegung
 1. Abschnitt: Standards und Grundsätze
 Art. 53
@@ -1279,18 +1300,7 @@ Standards (IPSAS).
 
 a.
 
-23
-
-18
-
 die Abweichungen von den IPSAS;
-
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-
-611.01
-
-Verordnung
 
 b.
 
@@ -1340,6 +1350,13 @@ Gesetz oder Verordnung ergeben, werden sie von der Finanzverwaltung festgelegt.
 3 Die Finanzverwaltung regelt, unter welchen Voraussetzungen ausnahmsweise eine
 
 Sammelaktivierung oder -passivierung zulässig ist.
+
+19
+
+611.01
+
+Finanzhaushalt
+
 Art. 56
 
 Aktivierungs- und Passivierungsgrenzen
@@ -1362,16 +1379,14 @@ für immaterielle Anlagen: ab 100 000 Franken.
 2 Rückstellungen sind ab einem Betrag von 500 000 Franken zu bilden.
 3 Zeitliche Abgrenzungen sind vorzunehmen:
 
-19
-
-611.01
 a.
-
-Finanzhaushalt
 
 im verwaltungseigenen Bereich: ab einem Betrag von 100 000 Franken;
 
-b.24 im Subventionsbereich: ab einem Betrag von 1 Million Franken im Einvernehmen mit der Finanzverwaltung;
+b.24
+
+im Subventionsbereich: ab einem Betrag von 1 Million Franken im Einvernehmen mit der Finanzverwaltung;
+
 c.25 im Bereich der Fiskaleinnahmen: ab einem Betrag von 1 Million Franken.
 Art. 57
 
@@ -1411,6 +1426,21 @@ nommen.
 
 zelnen Forderung. Die übrigen Forderungen werden nach ihrem Alter pauschal
 gestützt auf Erfahrungswerte wertberichtigt.
+
+24
+25
+
+20
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6455).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6455).
+
+611.01
+
+Verordnung
+
 3 Die Investitionsbeiträge werden im gleichen Rechnungsjahr, in dem sie ausbezahlt
 
 worden sind, vollständig wertberichtigt. Sie erscheinen nicht in der Bilanz.
@@ -1428,21 +1458,6 @@ ihren wirtschaftlichen Wert ganz oder teilweise eingebüsst haben.
 
 men, wenn der entsprechende Betrag zuverlässig und nachvollziehbar ermittelt
 werden kann.
-
-24
-25
-
-20
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-
-611.01
-
-Verordnung
-
 Art. 60
 
 Offenlegung
@@ -1481,13 +1496,26 @@ rechnung über Bilanzkonten abrechnen wollen, bedürfen dafür einer Bewilligung
 der Finanzverwaltung.
 2 Die Bewilligung wird erteilt, wenn:
 
-26
-
 a.
 
+26
+
 die Drittleistung:
-1. auf einem Forschungs- und Entwicklungsauftrag oder einem Kooperationsvertrag beruht, und
-2. kein Entgelt für kostenpflichtige Leistungen der Verwaltung darstellt;
+
+Fassung gemäss Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6455).
+
+21
+
+611.01
+
+Finanzhaushalt
+
+1.
+2.
+
+auf einem Forschungs- und Entwicklungsauftrag oder einem Kooperationsvertrag beruht, und
+kein Entgelt für kostenpflichtige Leistungen der Verwaltung darstellt;
 
 b.
 
@@ -1498,15 +1526,6 @@ c.
 
 sich aus den Umständen ergibt, dass der Dritte seine Leistung von der
 Abrechnung ausserhalb der Erfolgsrechnung abhängig macht.
-
-Fassung gemäss Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-
-21
-
-611.01
-
-Finanzhaushalt
 
 Art. 64
 
@@ -1552,6 +1571,21 @@ Rechnungslegungsgrundsätze
 
 Die Grundsätze nach Artikel 54 sowie die Bestimmungen über die Bilanzierung und
 Bewertung (Art. 55–60) gelten für die konsolidierte Rechnung sinngemäss.
+
+27
+28
+
+22
+
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6455).
+Fassung gemäss Anhang 3 Ziff. 7 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
+(AS 2010 3175).
+
+611.01
+
+Verordnung
+
 Art. 64c
 
 Rechnungslegungsstandards
@@ -1573,20 +1607,6 @@ ergänzende Standards, soweit die IPSAS keine Regelung enthalten.
 3 Abweichungen und Ergänzungen nach Absatz 2 werden im Anhang der konsoli-
 
 dierten Rechnung begründet.
-27
-28
-
-22
-
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-Fassung gemäss Anhang 3 Ziff. 7 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
-
-611.01
-
-Verordnung
-
 Art. 64d
 
 Berichterstattung
@@ -1612,6 +1632,37 @@ den Auslandvertretungen kann die Finanzverwaltung ausnahmsweise die Bewilligung 
 3 Die
 
 Verwaltungseinheiten sind gehalten, ihren Zahlungsverpflichtungen fristgerecht nachzukommen.
+Art. 65a29
+
+Elektronische Genehmigung und Freigabe von Zahlungen an
+verwaltungsexterne Empfänger
+
+Die elektronische Genehmigung und Freigabe ist bei Zahlungen an verwaltungsexterne Empfänger der eigenhändigen Unterschrift gleichgestellt, wenn:
+a.
+
+29
+
+die Identifizierung, Authentisierung und Autorisierung der Personen, die
+Genehmigungen erteilen beziehungsweise Freigaben bewilligen, gewährleistet sind;
+
+Eingefügt durch Ziff. I der V vom 21. März 2012, in Kraft seit 1. Mai 2012
+(AS 2012 1599).
+
+23
+
+611.01
+
+Finanzhaushalt
+
+b.
+
+die Genehmigung nachvollziehbar ist; und
+
+c.
+
+die Integrität der Daten über erfasste Belege und der dokumentierten
+Genehmigungsvorgänge sichergestellt ist.
+
 Art. 66
 
 Kassenführung
@@ -1635,18 +1686,7 @@ Art. 67
 Zahlungsfristen und Mahnungen
 (Art. 57 FHG)
 
-Zahlungsfristen und Mahnungen richten sich nach Artikel 12 Absätze 2–4 der Allgemeinen Gebührenverordnung vom 8. September 200429.
-
-29
-
-SR 172.041.1
-
-23
-
-611.01
-
-Finanzhaushalt
-
+Zahlungsfristen und Mahnungen richten sich nach Artikel 12 Absätze 2–4 der Allgemeinen Gebührenverordnung vom 8. September 200430.
 Art. 68
 
 Zentrale Inkassostelle
@@ -1671,6 +1711,16 @@ Betreibungsrechtliche Vorkehren
 1 Bei Betreibungen gegen den Bund ordnen die Verwaltungseinheiten dringliche
 
 betreibungsrechtliche Vorkehren an. Insbesondere erheben sie Rechtsvorschlag. Im
+30
+
+24
+
+SR 172.041.1
+
+611.01
+
+Verordnung
+
 Einvernehmen mit der Finanzverwaltung können sie Betreibungen für Forderungen
 des Bundes durchführen.
 2 Im Übrigen sind die Vorkehren bei Betreibungen für und gegen den Bund Aufgabe
@@ -1689,7 +1739,7 @@ Geldbeschaffung und Verzinsung
 haben beim Bund, soweit sie nicht in Gesetzen, Verordnungen oder Verträgen
 festgelegt sind. Sie berücksichtigt dabei die Marktverhältnisse sowie die Art und die
 Dauer der Guthaben.
-Art. 70a30
+Art. 70a31
 
 Fremdwährungsrisiken
 (Art. 60 FHG)
@@ -1700,18 +1750,7 @@ geleistet werden, so sichert die Finanzverwaltung in der Regel das Währungsrisi
 ab, wenn:
 a.
 
-30
-
-24
-
 die Zahlungen insgesamt den Gegenwert von 50 Millionen Franken überschreiten;
-
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-
-611.01
-
-Verordnung
 
 b.
 
@@ -1731,7 +1770,17 @@ entscheidet die zuständige Verwaltungseinheit nach Rücksprache mit der Finanzv
 tungskredites durch die Bundesversammlung vorzunehmen.
 4 Die Finanzverwaltung regelt die Einzelheiten in Weisungen.
 
+31
+
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6455).
+
+25
+
+611.01
 Art. 71
+
+Finanzhaushalt
 
 Verjährte Anleihensschulden
 (Art. 60 FHG)
@@ -1776,13 +1825,6 @@ Anlagen
 
 lauten, namentlich Bankguthaben, Anleihensobligationen (einschliesslich solcher
 mit Wandel- oder Optionsrechten) oder Schuldverschreibungen, anlegen, unabhängig davon, ob sie wertpapiermässig verurkundet sind oder nicht.
-
-25
-
-611.01
-
-Finanzhaushalt
-
 2 Die Anlage in Obligationenfonds ist gestattet, wenn die Fondsaktiven ausschliess-
 
 lich in Forderungen nach Absatz 1 angelegt werden.
@@ -1798,6 +1840,12 @@ Vollzug
 
 1 Die Finanzverwaltung vollzieht diese Verordnung.
 2 Sie erlässt Weisungen namentlich:
+
+26
+
+611.01
+
+Verordnung
 
 a.
 
@@ -1819,11 +1867,8 @@ e.
 
 zum internen Kontrollsystem (Art. 36 Abs. 2);
 
-f.31
-
-zu den Toleranzgrenzen und zu den technischen Anforderungen für die
-elektronische Genehmigung und Freigabe (Art. 37 Abs. 3 und 37b);
-
+f.32 zu den Toleranzgrenzen und zu den technischen Anforderungen für die
+elektronische Genehmigung und Freigabe (Art. 37 Abs. 3, 37b und 65a);
 g.
 
 zu den Vergütungen zwischen Verwaltungseinheiten (Art. 41);
@@ -1841,22 +1886,13 @@ j.
 
 zur Risikotragung und Schadenerledigung (Art. 50 Abs. 3);
 
-k.32
-
-zum Abschluss von Leasingverträgen (Art. 52 Abs. 2) und zur Zusammenarbeit mit Privaten (Art. 52a Abs. 2);
-
+k.33 zum Abschluss von Leasingverträgen (Art. 52 Abs. 2) und zur Zusammenarbeit mit Privaten (Art. 52a Abs. 2);
 l.
 
 zur Zulässigkeit von Sammelaktivierungen und -passivierungen (Art. 55
 Abs. 3);
 
 m. zu den Bewertungsgrundsätzen und -grössen (Art. 57 Abs. 2);
-
-31
-32
-
-26
-
 n.
 
 zu den Abschreibungen und Wertberichtigungen (Art. 59);
@@ -1865,21 +1901,12 @@ o.
 
 zur Offenlegung im Anhang der Jahresrechnung (Art. 60);
 
-Fassung gemäss Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-Fassung gemäss Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-
-611.01
-
-Verordnung
-
-obis.33 zur Berichterstattung über die konsolidierte Rechnung (Art. 64d);
+obis.34 zur Berichterstattung über die konsolidierte Rechnung (Art. 64d);
 p.
 
 zum Inkasso und zur Zwangsvollstreckung (Art. 67–69);
 
-q.34
+q.35
 
 zur Absicherung von Fremdwährungsrisiken (Art. 70a).
 
@@ -1887,17 +1914,41 @@ Art. 76
 
 Aufhebung bisherigen Rechts
 
-Die Finanzhaushaltverordnung vom 11. Juni 199035 wird aufgehoben.
+Die Finanzhaushaltverordnung vom 11. Juni 199036 wird aufgehoben.
+
+32
+33
+34
+35
+36
+
+Fassung gemäss Ziff. I der V vom 21. März 2012, in Kraft seit 1. Mai 2012
+(AS 2012 1599).
+Fassung gemäss Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6455).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6455).
+Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6455).
+[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
+1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
+2004 4471 Art. 15]
+
+27
+
+611.01
 Art. 77
+
+Finanzhaushalt
 
 Änderung bisherigen Rechts
 
-…36
+…37
 Art. 78
 
 Übergangsbestimmung
 
-Die Finanzhaushaltverordnung vom 11. Juni 199037 bleibt anwendbar auf:
+Die Finanzhaushaltverordnung vom 11. Juni 199038 bleibt anwendbar auf:
 a.
 
 den Vollzug des letzten vor Inkrafttreten des Finanzhaushaltgesetzes vom
@@ -1914,31 +1965,21 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Mai 2006 in Kraft.
 
-33
-34
-35
-
-36
 37
+38
 
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-Eingefügt durch Ziff. I der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6455).
-[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
-1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
-2004 4471 Art. 15]
+28
+
 Die Änderung kann unter AS 2006 1295 konsultiert werden.
 [AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
 1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
 2004 4471 Art. 15]
 
-27
-
-Finanzhaushalt
-
 611.01
-Anhang 138
+
+Verordnung
+
+Anhang 139
 (Art. 33)
 
 Kontenrahmen des Bundes (Artengliederung)
@@ -1952,9 +1993,9 @@ Aktiven
 107
 109
 
-38
+39
 
-28
+29
 
 Passiven
 
@@ -2071,11 +2112,12 @@ Erfolgsrechnung
 
 43
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 5. Dez. 2008, in Kraft seit 1. Jan. 2009 (AS 2008 6455).
+Fassung gemäss Ziff. II Abs. 1 der V vom 5. Dez. 2008 (AS 2008 6455). Bereinigt gemäss Ziff. II Abs. 1 der V vom 21. März 2012, in Kraft seit 1. Mai 2012
+(AS 2012 1599).
+
+Finanzhaushalt
 
 611.01
-
-Verordnung
 
 Bilanz
 1
@@ -2169,13 +2211,15 @@ Fonds im Eigenkapital
 144 Darlehen
 145 Beteiligungen
 
-29
+30
 
-295 Aufwertungsreserven 36
+… …
 296 Neubewertungsreserven
 299 Bilanzüberschuss/
-38
 -fehlbetrag
+
+36
+38
 
 Ausserordentlicher Ertrag
 
@@ -2183,9 +2227,9 @@ Ausserordentlicher Ertrag
 
 611.01
 
-Finanzhaushalt
+Verordnung
 
-Anhang 239
+Anhang 240
 (Art. 53 Abs. 2)
 
 Abweichungen der Bundesrechnung von den IPSAS
@@ -2258,15 +2302,16 @@ nach dem Grundsatz der Periodengerechtigkeit (Accrual Accounting).
 
 18.1 Angaben zu den Aufgabengebieten basieren auf der Finanzierungssicht.
 
-39
+40
 
-30
+Fassung gemäss Ziff. II Abs. 1 der V vom 5. Dez. 2008 (AS 2008 6455, 2009 855). Bereinigt gemäss Ziff. I der V vom 20. Jan. 2010 (AS 2010 445) und Ziff. II Abs. 2 der V
+vom 21. März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1599).
 
-Fassung gemäss Ziff. II Abs. 1 der V vom 5. Dez. 2008 (AS 2008 6455, 2009 855). Bereinigt gemäss Ziff. I der V vom 20. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 445).
+31
 
 611.01
 
-Verordnung
+Finanzhaushalt
 
 Nr.
 
@@ -2319,7 +2364,7 @@ Standard
 Bewertung der Finanzinstrumente im Allgemeinen
 
 25. März 2004
-Richtlinien der Eidgenössischen Bankenkommission40
+Richtlinien der Eidgenössischen Bankenkommission41
 zu den Rechnungslegungsvorschriften der Art. 23–27
 BankV vom 14. Dezember
 1994 (RRV-EBK)
@@ -2330,28 +2375,21 @@ Finanzinstrumente
 
 Ziffer 23b RRV-EBK
 
-31. Dezember 1996
+41
 
-Bewertung der immateriellen Anlagen
-
-International Accounting
-Standards (IAS) 38, Immaterielle Vermögenswerte
-
-31. März 2004
-
-40
-
-Stand
+32
 
 Heute: Eidgenössische Finanzmarktaufsicht.
 
-31
+Stand
+
+31. Dezember 1996
 
 611.01
 
-Finanzhaushalt
+Verordnung
 
-Anhang 341
+Anhang 342
 (Art. 64c Abs. 2)
 
 Abweichungen der Konsolidierten Rechnung Bund
@@ -2413,17 +2451,18 @@ und Darstellung.
 Nettodarstellung: Agio und Disagio werden bei der Fremdfinanzierung miteinander verrechnet und
 als Aufwand oder Aufwandminderung verbucht.
 
-41
-
-32
+42
 
 15
 
-Eingefügt durch Ziff. II Abs. 2 der V vom 5. Dez. 2008 (AS 2008 6455, 2009 855). Bereinigt gemäss Ziff. I der V vom 20. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 445).
+Eingefügt durch Ziff. II Abs. 2 der V vom 5. Dez. 2008 (AS 2008 6455, 2009 855). Bereinigt gemäss Ziff. I der V vom 20. Jan. 2010 (AS 2010 445) und Ziff. II der V vom 21.
+März 2012, in Kraft seit 1. Mai 2012 (AS 2012 1599).
+
+33
 
 611.01
 
-Verordnung
+Finanzhaushalt
 
 Nr.
 
@@ -2468,6 +2507,8 @@ verbucht (Cash Accounting).
 
 25
 
+34
+
 Leistungen zugunsten der Arbeitnehmenden.
 
 25
@@ -2480,11 +2521,9 @@ den Eventualverbindlichkeiten
 ausgewiesen (Verzicht auf eine
 Bilanzierung).
 
-33
-
 611.01
 
-Finanzhaushalt
+Verordnung
 
 Ergänzende Standards Konsolidierte Rechnung Bund
 Gegenstand
@@ -2493,13 +2532,13 @@ Standard
 
 Bewertung der Finanzinstrumente im Allgemeinen
 
-Richtlinien der Eidgenös25. März 2004
-sischen Bankenkommission42
+25. März 2004
+Richtlinien der Eidgenössischen Bankenkommission43
 zu den Rechnungslegungsvorschriften der Art. 23–27
 BankV vom 14. Dezember
 1994 (RRV-EBK)
-International Accounting
 1. Januar 2005
+International Accounting
 Standards (IAS) 39, Finanzinstrumente: Ansatz und
 Bewertung
 
@@ -2512,20 +2551,19 @@ International Accounting
 Standards (IAS) 39, Finanzinstrumente: Ansatz und
 Bewertung
 
+43
+
+Stand
+
 31. Dezember 1996
 1. Januar 2005
 
-Bewertung der immateriellen Anlagen
-
-International Accounting
-Standards (IAS) 38, Immaterielle Vermögenswerte
-
-31. März 2004
-
-42
-
-34
-
 Heute: Eidgenössische Finanzmarktaufsicht.
 
-Stand
+35
+
+611.01
+
+36
+
+Finanzhaushalt
