@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.20"
 title: "Verordnung über die Studiengebühren an der Zürcher Fachhochschule"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/126124/de"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/126126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22575"
 format: "pdf"
 ---
@@ -38,8 +38,8 @@ Masterstudiengänge beträgt Fr. 100.
 2 Wer sich nach erfolgreich absolviertem Aufnahmeverfahren auf
 den nächstmöglichen Termin für den Studiengang einschreibt, bezahlt
 keine Einschreibegebühr.
-§ 4. Die Studiengebühr für das Bachelor- und Masterstudium Semestergebühr
-beträgt Fr. 680 pro Semester. Darin enthalten ist eine pauschale Prüfungsgebühr.
+§ 4.6 Die Studiengebühr für das Bachelor- und das Masterstudium Semestergebühr
+beträgt Fr. 720 pro Semester. Darin enthalten ist eine pauschale Prüfungsgebühr.
 § 4 a.5 1 Die Hochschulen sind Mitglied des Akademischen Sport- Akademischer
 Sportverband
 verbandes Zürich (ASVZ).
@@ -48,7 +48,7 @@ des ASVZ zu nutzen.
 3 Der Beitrag der Studierenden beträgt Fr. 25. Er wird mit der
 Semestergebühr erhoben.
 
-1. 4. 10 - 68
+1. 7. 12 - 77
 
 1
 
@@ -70,9 +70,7 @@ dieser Vereinbarung4.
 b. Ausländische
 Studierende
 
-§ 6. Ausländische Studierende mit zivilrechtlichem Wohnsitz
-ausserhalb der Schweiz zahlen eine zusätzliche Semestergebühr von
-Fr. 500.
+§ 6. Ausländische Studierende mit zivilrechtlichem Wohnsitz ausserhalb der Schweiz zahlen eine zusätzliche Semestergebühr von Fr. 500.
 
 Auditorinnen
 und Auditoren
@@ -106,6 +104,8 @@ LS 414.10.
 4 Einsichtnahme in den Anhang unter www.edk.ch.
 5 Eingefügt durch RRB vom 13. Januar 2010 (OS 65, 89; ABl 2010, 115). In
 Kraft seit 1. Februar 2010.
+6 Fassung gemäss RRB vom 6. März 2012 (OS 67, 156; ABl 2012, 354). In Kraft
+seit 1. Mai 2012.
 2
 
 2
