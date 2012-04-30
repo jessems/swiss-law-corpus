@@ -4,8 +4,8 @@ sr: "641.71"
 eli: "https://fedlex.data.admin.ch/eli/cc/2000/148"
 title: "Loi fédérale du 8 octobre 1999 sur la réduction des émissions de CO<sub>2</sub> (Loi sur le CO<sub>2</sub>)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20110101-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/148/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-148-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la réduction des émissions de CO2
 641.71
 
 (Loi sur le CO2)
-du 8 octobre 1999 (Etat le 1er janvier 2011)
+du 8 octobre 1999 (Etat le 1er mai 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 74 et 89 de la Constitution1,
@@ -38,10 +38,12 @@ Art. 2
 
 Objectifs
 
-1 D’ici à l’an 2010, les émissions de CO2 dues à l’utilisation énergétique des agents
+1 D’ici à l’an 2010, les émissions de CO
 
+2 dues à l’utilisation énergétique des agents
 fossiles doivent être dans l’ensemble réduites de 10 % par rapport à 1990. La
 moyenne des années 2008 à 2012 est déterminante.
+
 2 Les émissions dues à l’utilisation énergétique des combustibles fossiles doivent
 être dans l’ensemble réduites de 15 % et les émissions dues à l’utilisation énergétique des carburants fossiles (sans le kérosène utilisé pour les vols internationaux), de
 8 %.
@@ -119,7 +121,9 @@ la population, de l’économie et du trafic.
 Phrase introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2011 13; FF 2008 7873).
 
-Réduction des émissions de CO2 – LF
+641.71
+
+Réduction des émissions de CO2. LF
 
 Section 2
 
@@ -128,8 +132,6 @@ Taxe sur le CO2
 Art. 6
 
 Introduction de la taxe
-
-641.71
 
 1 S’il est prévisible que les mesures mentionnées à l’art. 3, al. 1, ne permettront pas,
 
@@ -161,12 +163,15 @@ Art. 7
 
 Objet et montant de la taxe
 
-1 Sont soumises à la taxe sur le CO2 la fabrication, l’extraction et l’importation de
+1 Sont soumises à la taxe sur le CO
 
+2 la fabrication, l’extraction et l’importation de
 charbon ainsi que des combustibles et des carburants fossiles énumérés à l’art. 2 de
 la loi du 21 juin 1996 sur l’imposition des huiles minérales4, dans la mesure où ils
 sont commercialisés à des fins d’utilisation énergétique.
-2 Le montant de la taxe n’excédera pas 210 francs par tonne de CO2.
+
+2 Le montant de la taxe n’excédera pas 210 francs par tonne de CO .
+2
 
 3 En fonction du degré de réalisation des objectifs fixés, le Conseil fédéral peut fixer
 
@@ -279,20 +284,22 @@ Art. 10
 
 Utilisation du produit de la taxe
 
-1 Par produit de la taxe, on entend la somme des recettes tirées de la taxe sur le CO2,
+1 Par produit de la taxe, on entend la somme des recettes tirées de la taxe sur le CO ,
 
 y compris les intérêts, après déduction de tous les frais d’exécution.
 
-1bis Un tiers du produit de la taxe, mais au plus 200 millions de francs par an, est
+2
 
+1bis Un tiers du produit de la taxe, mais au plus 200 millions de francs par an, est
 affecté au financement des mesures de réduction des émissions de CO2 dans le
 bâtiment. A cet effet, la Confédération accorde aux cantons des aides financières
 globales destinées à:
+
 4
 
-Réduction des émissions de CO2 – LF
-
 641.71
+
+Réduction des émissions de CO2. LF
 
 a.
 
@@ -309,7 +316,7 @@ l’efficacité des mesures. 9
 1quater Le versement des aides financières aux cantons est limité à dix ans à compter
 de l’entrée en vigueur de la modification du 12 juin 2009 de la présente loi. Cinq ans
 après l’entrée en vigueur, le Conseil fédéral fait rapport au Parlement sur l’efficacité
-des aides financières. 10
+des aides financières.10
 2 Le solde du produit de la taxe est réparti entre la population et les milieux écono-
 
 miques en fonction du montant qu’ils ont versé. 11
@@ -323,7 +330,7 @@ part revenant aux milieux économiques est versée aux employeurs, par
 l’intermédiaire des caisses de compensation AVS, proportionnellement au salaire
 déterminant versé aux employés (art. 5 de la LF du 20 déc. 1946 sur l’assurancevieillesse et survivants13). Les caisses de compensation AVS sont indemnisées en
 conséquence.
-5 Quiconque est exempté de la taxe sur le CO2 en vertu des art. 9 ou 11a ne reçoit
+5 Quiconque est exempté de la taxe sur le CO
 
 pas la part visée à l’al. 4.14
 
@@ -339,6 +346,8 @@ pas la part visée à l’al. 4.14
 
 13
 14
+
+2 en vertu des art. 9 ou 11a ne reçoit
 
 Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
 économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010
@@ -422,8 +431,9 @@ b.
 exploiter la centrale selon l’état actuel de la technique; le Conseil fédéral
 détermine le rendement total minimal.
 
-2 Les émissions de CO2 peuvent être compensées par des réductions d’émissions à
+2 Les émissions de CO
 
+2 peuvent être compensées par des réductions d’émissions à
 l’étranger à raison de 30 % au plus.
 
 15
@@ -435,7 +445,7 @@ RS 641.61
 Introduite par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 1er janv. 2011
 (RO 2011 13; FF 2008 7873).
 
-Réduction des émissions de CO2 – LF
+Réduction des émissions de CO2. LF
 
 Art. 11c
 
@@ -453,6 +463,168 @@ tion des émissions de CO2 sont redevables d’une peine conventionnelle dont le
 montant dépend des coûts auxquels sont estimées les prestations compensatoires non
 fournies.
 3 Le Conseil fédéral peut considérer un investissement fait en Suisse dans les énergies renouvelables comme une mesure compensatoire.
+
+Section 2b17
+Réduction des émissions de CO2 des voitures
+de tourisme
+Art. 11d
+
+Principe
+
+1 Les émissions de CO
+
+2 des voitures de tourisme immatriculées pour la première fois
+(voitures) sont réduites en moyenne à 130 g de CO2/km d’ici à la fin de 2015.
+
+2 Le
+
+Conseil fédéral présente tous les trois ans à partir de 2016 un rapport à
+l’Assemblée fédérale sur le respect de la valeur cible fixée à l’al. 1.
+
+3 Il soumet à l’Assemblée fédérale, en lui laissant un délai suffisant, des propositions
+
+visant à poursuivre la réduction des émissions de CO2 des voitures après 2019. Il
+prend en considération à cet égard les réglementations de l’Union européenne.
+Art. 11e
+
+Valeur cible spécifique
+
+1 Le Conseil fédéral fixe une méthode de calcul permettant d’attribuer à chaque
+
+importateur et à chaque constructeur une valeur cible spécifique pour les émissions
+moyennes de CO2 des voitures importées ou construites en Suisse. Le calcul porte
+sur l’ensemble des voitures de l’importateur ou du constructeur qui sont immatriculées pour la première fois au cours de l’année considérée (parc de voitures).
+2 Le Conseil fédéral tient notamment compte des données suivantes:
+
+a.
+
+les caractéristiques des voitures importées ou construites en Suisse, telles
+que le poids à vide, le plan d’appui et les innovations écologiques;
+
+b.
+
+les réglementations de l’Union européenne.
+
+3 Les importateurs et les constructeurs peuvent s’associer en groupements. Dans ce
+
+cas, la valeur cible spécifique est calculée pour le parc de voitures du groupement.
+
+17
+
+Introduite par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er mai 2012
+(RO 2012 351; FF 2010 885).
+
+7
+
+641.71
+
+Impôts
+
+4 Les importateurs et les constructeurs dont l’activité concerne moins de 50 voitures
+par an se voient fixer une valeur cible spécifique pour chacune de leurs voitures
+selon la méthode visée à l’al. 1.
+
+Art. 11f
+
+Calcul de la valeur cible spécifique et des émissions moyennes
+de CO2
+
+1 L’Office fédéral de l’énergie calcule à la fin de chaque année pour tout importa-
+
+teur, tout constructeur et tout groupement:
+a.
+
+la valeur cible spécifique, selon la méthode visée à l’art. 11e, al. 1;
+
+b.
+
+les émissions moyennes de CO2 de leur parc de voitures.
+
+2 Le Conseil fédéral définit les indications que les importateurs et les constructeurs
+
+de voitures qui n’ont pas fait l’objet d’une réception par type doivent fournir aux
+fins de l’al. 1. Il peut prévoir que la quantité d’émissions de CO2 visée à l’al. 1,
+let. b, est fixée de manière forfaitaire lorsque les indications ne sont pas fournies
+dans le délai imparti.
+3 De 2012 à 2014, le calcul des émissions moyennes de CO se fonde sur les pour2
+centages suivants des voitures du parc ayant les émissions les plus faibles:
+
+a.
+
+en 2012: 65 %;
+
+b.
+
+en 2013: 75 %;
+
+c.
+
+en 2014: 80 %;
+
+4 Le Conseil fédéral peut préciser la manière de tenir compte, dans le calcul visé à
+
+l’al. 1, let. b, des voitures à très faibles émissions de CO2.
+Art. 11g
+
+Sanction en cas de dépassement de la valeur cible spécifique
+
+1 Si les émissions moyennes de CO
+
+2 du parc de voitures d’un importateur, d’un
+constructeur ou d’un groupement dépassent la valeur cible spécifique, ceux-ci sont
+tenus de verser à la Confédération les montants suivants pour chaque nouvelle
+voiture immatriculée dans l’année civile:
+
+a.
+
+de 2012 à 2018:
+1. pour le premier gramme supplémentaire de CO2/km: 7.50 francs,
+2. pour le deuxième gramme supplémentaire de CO2/km: 22.50 francs,
+3. pour le troisième gramme supplémentaire de CO2/km: 37.50 francs,
+4. pour le quatrième gramme supplémentaire de CO2/km et pour chaque
+gramme en plus: 142.50 francs;
+
+b.
+
+à partir du 1er janvier 2019: 142.50 francs pour chaque gramme supplémentaire de CO2/km.
+
+2 Pour
+
+les importateurs et les constructeurs dont l’activité concerne moins de
+50 voitures par an, les montants fixés à l’al. 1 s’appliquent à chacune de leurs voitures. De 2012 à 2014, ces montants sont multipliés par les pourcentages définis à
+l’art. 11f, al. 3.
+
+8
+
+Réduction des émissions de CO2. LF
+
+641.71
+
+3 Les membres d’un groupement répondent solidairement de la sanction.
+4 Pour le reste, les art. 10 et 11 de la loi du 21 juin 1996 sur l’imposition des huiles
+
+minérales18 s’appliquent par analogie.
+5 Le Conseil fédéral peut prévoir l’obligation d’indiquer dans les documents de
+
+vente de chaque voiture le montant qui devrait être payé à titre de sanction en vertu
+des al. 1 et 2 si le calcul se fondait sur les émissions de cette seule voiture.
+Art. 11h
+
+Procédure
+
+Le Conseil fédéral fixe la procédure d’exécution de la sanction.
+Art. 11i
+
+Utilisation du produit de la sanction
+
+1 Le
+
+produit de la sanction, y compris les intérêts et déduction faite des frais
+d’exécution, est redistribué équitablement à la population.
+
+2 Le Conseil fédéral règle les modalités et la procédure de redistribution. Il peut
+
+charger les cantons, des collectivités de droit public ou des particuliers de redistribuer les montants concernés.
 
 Section 3
 
@@ -479,6 +651,9 @@ Mise en péril de la taxe
 
 plus élevée, sera puni d’une amende pouvant atteindre 10 000 francs, celui qui,
 intentionnellement ou par négligence,
+
+18
+
 a.
 
 ne se sera pas, en violation de la loi, annoncé comme assujetti à la taxe;
@@ -487,6 +662,14 @@ b.
 
 n’aura pas tenu régulièrement, établi, conservé ou produit dûment les livres
 de comptes, pièces justificatives, papiers d’affaires et autres documents requis, ou n’aura pas rempli son devoir d’information;
+
+RS 641.61
+
+9
+
+641.71
+
+Impôts
 
 c.
 
@@ -501,20 +684,23 @@ biens déterminants pour la perception de la taxe.
 
 francs ou la valeur de la taxe mise en péril, pour autant qu’il en résulte un montant
 plus élevé, pourra être prononcée.
+Art. 13a19
 
-7
+Fausses déclarations concernant les voitures
 
-641.71
+1 Quiconque fournit intentionnellement de fausses indications pour les calculs défi-
+
+nis à l’art. 11f est puni d’une amende de 30 000 francs au plus.
+2 Si l’auteur a agi par négligence, la peine est une amende.
+
 Art. 14
-
-Impôts
 
 Relation avec la loi fédérale sur le droit pénal administratif
 
 1 Les
 
 infractions sont poursuivies et jugées conformément à la loi fédérale du
-22 mars 1974 sur le droit pénal administratif17.
+22 mars 1974 sur le droit pénal administratif20.
 
 2 La poursuite et le jugement de ces infractions incombent à l’Administration fédé-
 
@@ -535,7 +721,20 @@ d’exécution. Avant d’édicter celles-ci, il consulte les cantons et les mil
 3 Pour autant que la défense générale l’exige, le Conseil fédéral règle par voie
 d’ordonnance les dérogations aux dispositions de la présente loi.
 
-Art. 15bis18
+19
+20
+
+10
+
+Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er mai 2012
+(RO 2012 351; FF 2010 885).
+RS 313.0
+
+Réduction des émissions de CO2. LF
+
+Art. 15bis 21
+
+641.71
 
 Versement de la part affectée du produit de la taxe
 
@@ -545,51 +744,40 @@ base de conventions-programmes conclues avec les cantons qui garantissent une
 mise en œuvre harmonisée.
 2 Les aides financières globales prévues à l’art. 10, al. 1bis, let. b, sont versées
 
-conformément à l’art. 15 de la loi du 26 juin 1998 sur l’énergie19.
+conformément à l’art. 15 de la loi du 26 juin 1998 sur l’énergie22.
 Art. 16
 
 Disposition transitoire
 
 Sont taxés tous les agents fossiles soumis à la loi du 21 juin 1996 sur l’imposition
-des huiles minérales20 ou aux droits de douane après l’entrée en vigueur de la taxe
+des huiles minérales23 ou aux droits de douane après l’entrée en vigueur de la taxe
 sur le CO2.
+Art. 17
 
-17
-18
+Référendum et entrée en vigueur
 
-19
-20
+1 La présente loi est sujette au référendum.
+2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-8
+Date de l’entrée en vigueur: 1er mai 200024
 
-RS 313.0
+21
+
+22
+23
+24
+
 Introduit par le ch. I de la LF du 12 juin 2009 (Mesures incitatives visant à encourager les
 économies d’énergie dans le bâtiment), en vigueur depuis le 1er janv. 2010
 (RO 2010 951; FF 2009 995 1015).
 RS 730.0
 RS 641.61
-
-Réduction des émissions de CO2 – LF
-
-Art. 17
-
-641.71
-
-Référendum et entrée en vigueur
-
-1 La présente loi est sujette au référendum facultatif.
-2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
-
-Date de l’entrée en vigueur: 1er mai 200021
-
-21
-
 ACF du 5 avril 2000
 
-9
+11
 
 641.71
 
-10
+12
 
 Impôts
