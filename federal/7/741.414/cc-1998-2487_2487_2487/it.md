@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487"
 title: "Ordinanza del 2 settembre 1998 concernente le esigenze tecniche per motoveicoli, quadricicli leggeri a motore, quadricicli a motore e tricicli a motore (OETV 3)"
 short: "OETV 3"
 lang: "it"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20100401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20100401-it-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20120501-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e tricicli a motore
 741.414
 
 (OETV 3)
-del 2 settembre 1998 (Stato 1° aprile 2010)
+del 2 settembre 1998 (Stato 1° maggio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoverso 1, 9 capoversi 1 e 3, 18 capoverso 2 nonché 106
@@ -182,16 +182,15 @@ direttiva n. 2002/24/CE del Parlamento europeo e del Consiglio, del
 18 marzo 2002, relativa all’omologazione dei veicoli a motore a due
 o tre ruote e che abroga la direttiva n. 92/61/CEE del Consiglio.
 
-1.2.1.2
+1.2.1.27
 
-Nella misura in cui nella presente ordinanza non sia definita nessuna
-esigenza tecnica, si applica l’OETV.
+Nella misura in cui la presente ordinanza non prevede alcuna esigenza, si applica l’OETV.
 
 1.2.2
 
 L’approvazione del tipo dei veicoli per i quali sono definite le
 esigenze tecniche nella presente ordinanza si fonda sull’ordinanza
-del 19 giugno 19957 concernente l’approvazione del tipo di veicoli
+del 19 giugno 19958 concernente l’approvazione del tipo di veicoli
 stradali (OATV).
 
 1.3
@@ -206,7 +205,7 @@ delle comunicazioni (DATEC) è autorizzato a:
 
 1.3.1.1
 
-...8
+...9
 
 1.3.1.2
 
@@ -242,16 +241,15 @@ a motore» (art. 15 cpv. 1 OETV).
 La definizione «Quadricicli leggeri» corrisponde nel diritto svizzero
 a «Quadricicli leggeri a motore» (art. 15 cpv. 2 OETV).
 
-1.4.5
-
-La definizione «Quadricicli» corrisponde nel diritto svizzero a
-«Quadricicli a motore» (art. 15 cpv. 3 OETV).
-
 7
 8
+9
 
+Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° mag. 2012
+(RU 2012 1919).
 RS 741.511
-Abrogato dal n. I dell’O del 21 ago. 2002 (RU 2002 3184).
+Abrogato dal n. I dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002
+(RU 2002 3184).
 
 3
 
@@ -259,11 +257,16 @@ Abrogato dal n. I dell’O del 21 ago. 2002 (RU 2002 3184).
 
 Circolazione stradale
 
+1.4.5
+
+La definizione «Quadricicli» corrisponde nel diritto svizzero a
+«Quadricicli a motore» (art. 15 cpv. 3 OETV).
+
 2
 
 Esigenze tecniche
 
-2.19
+2.110
 
 Alle singole esigenze tecniche per motoveicoli, quadricicli leggeri a
 motore, quadricicli a motore e tricicli a motore, corrispondentemente
@@ -278,7 +281,7 @@ n. 2002/24/CE del Parlamento europeo e del Consiglio, del
 18 marzo 2002, relativa all’omologazione dei veicoli a motore a due
 o tre ruote e che abroga la direttiva n. 92/61/CEE del Consiglio.
 
-2.1a10
+2.1a11
 
 Laddove nei regolamenti ECE sono previste esigenze o termini
 transitori divergenti, si applicano le esigenze o i termini transitori
@@ -293,9 +296,9 @@ l’Ufficio federale delle strade (USTRA). I testi delle direttive CE
 possono essere ottenuti, contro pagamento, presso il Centro svizzero
 d’informazioni sulle norme tecniche (switec), Bürglistrasse 29,
 8400 Winterthur, e i regolamenti ECE presso l’Ufficio federale delle
-strade, 3003 Berna.11
+strade, 3003 Berna.12
 
-2.312
+2.313
 
 Le date di pubblicazione e modifica di direttive CEE/CE e di regolamenti ECE sono indicate nell’allegato 2 OETV.
 
@@ -303,7 +306,7 @@ Le date di pubblicazione e modifica di direttive CEE/CE e di regolamenti ECE son
 
 Dimensioni/Pesi/Contrassegno
 Atto legislativo di
-base CE/CEE13
+base UE14
 
 2.4.1
 
@@ -311,13 +314,12 @@ Dimensioni e pesi
 
 93/93/CEE
 
-2.4.214
+2.4.215
 
 Dati prescritti
 
-2009/62/CE
+2009/139/CE
 
-9
 10
 11
 12
@@ -338,10 +340,8 @@ Nuovo testo del per. giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1°
 (RU 2002 3184).
 Nuovo testo giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002
 (RU 2002 3184).
-Nuova espr. giusta il n. I dell'O dell'14 ott. 2009, in vigore dal 1° apr. 2010
-(RU 2009 5803). Di detta modifica è stato tenuto conto in tutto il presente testo.
-Nuovo testo giusta il n. I dell'O dell'14 ott. 2009, in vigore dal 1° apr. 2010
-(RU 2009 5803).
+Nuova espr. giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° mag. 2012
+(RU 2012 1919). Di detta mod. è tenuto conto in tutto il presente testo.
 
 741.414
 
@@ -349,17 +349,17 @@ Esigenze tecniche per motoveicoli, quadricicli leggeri a motore,
 quadricicli a motore e tricicli a motore
 
 Atto legislativo di
-base CE/CEE
+base UE
 
 Capitolo
 
-2.4.315
+2.4.316
 
 Posto per il montaggio
 della targa ufficiale
 posteriore
 
-2.516
+2.517
 
 Propulsione/Gas di scarico/Livello sonoro
 
@@ -397,16 +397,6 @@ Ruote/Pneumatici
 
 Pneumatici
 
-2009/62/CE
-
-95/1/CE
-
-2002/51/CE
-
-97/24/CE
-
-1
-
 2.7
 
 Freni
@@ -419,7 +409,17 @@ Impianti di frenatura
 
 Carrozzeria/Telaio
 
-2.8.1
+2009/62/CE
+
+95/1/CE
+
+2002/51/CE
+
+97/24/CE
+
+1
+
+93/14/CEE
 
 Sporgenze esterne
 
@@ -447,13 +447,8 @@ disappannamento
 
 12
 
-15
 16
-
-Reg. ECE
-n.
-
-93/14/CEE
+17
 
 ECE-R 30
 ECE-R 54
@@ -461,8 +456,17 @@ ECE-R 64
 ECE-R 75
 ECE-R 78
 
+2.8.1
+
+15
+
+Reg. ECE
+n.
+
 ECE-R 16
 
+Nuovo testo giusta il n. I dell'O del 2 mar. 2012, in vigore dal 1° mag. 2012
+(RU 2012 1919).
 Nuovo testo giusta il n. I dell'O dell'14 ott. 2009, in vigore dal 1° apr. 2010
 (RU 2009 5803).
 Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1°ago. 2003
@@ -475,13 +479,13 @@ Nuovo testo giusta il n. I dell’O del 16 giu. 2003, in vigore dal 1°ago. 2003
 Circolazione stradale
 
 Atto legislativo di
-base CE/CEE
+base UE
 
 2.9
 
 Dispositivi d’illuminazione
 
-2.9.117
+2.9.118
 
 Installazione dei dispositivi 2009/67/CE
 di illuminazione e di
@@ -519,7 +523,7 @@ Altre esigenze ed equipaggiamenti supplementari
 
 Specchio retrovisore
 
-2.10.218
+2.10.219
 
 Identificazione dei comandi, 2009/80/CE
 luci-spia e indicatori
@@ -533,7 +537,7 @@ acustico
 
 ECE-R 28
 
-2.10.419
+2.10.420
 
 Supporti
 
@@ -575,9 +579,9 @@ Sopportabilità elettromagnetica
 
 8
 
-17
 18
 19
+20
 
 6
 
@@ -604,14 +608,14 @@ Esigenze tecniche per motoveicoli, quadricicli leggeri a motore,
 quadricicli a motore e tricicli a motore
 
 Atto legislativo di
-base CE/CEE
+base UE
 
 2.10.10
 
 Dispositivi d’agganciamento 97/24/CE
 per rimorchi
 
-2.10.1120
+2.10.1121
 
 Indicatore di velocità
 
@@ -620,6 +624,8 @@ Indicatore di velocità
 Disposizioni penali e finali
 
 3.1
+
+Disposizioni penali
 
 Capitolo
 
@@ -632,9 +638,7 @@ n.
 
 ECE-R 39
 
-Disposizioni penali
 Si applicano le disposizioni penali dell’articolo 219 OETV.
-
 3.2
 
 Esecuzione
@@ -656,7 +660,7 @@ facilitazioni.
 3.3.2
 
 Per l’applicazione dei regolamenti internazionali menzionati in
-Allegato 2 OETV21 22 vigono le disposizioni transitorie di detti
+Allegato 2 OETV22 23 vigono le disposizioni transitorie di detti
 regolamenti; tuttavia la data dell’importazione o della costruzione in
 Svizzera è determinante per l’immatricolazione.
 
@@ -665,9 +669,9 @@ Svizzera è determinante per l’immatricolazione.
 Entrata in vigore
 La presente ordinanza entra in vigore il 1° ottobre 1998.
 
-20
 21
 22
+23
 
 Introdotto dal n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2002 (RU 2002 3184).
 RS 741.41
@@ -680,10 +684,11 @@ Nuovo termine giusta il n. I dell’O del 21 ago. 2002, in vigore dal 1° ott. 2
 
 Circolazione stradale
 
-Allegato23
+Allegato24
 
-23
+24
 
 8
 
-Abrogato dal n. II dell’O del 21 ago. 2002 (RU 2002 3184).
+Abrogato dal n. II dell’O del 21 ago. 2002, con effetto dal 1° ott. 2002
+(RU 2002 3184).
