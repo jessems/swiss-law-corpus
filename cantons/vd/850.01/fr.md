@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2011-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/72b09a10-9213-4762-8f29-bf4398ad6c1f/html"
+version: "2012-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6159dcc8-2eab-4a36-b567-121755bdffe1/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "portal-html"
 ---
@@ -55,7 +55,8 @@ décrète
 - n. loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA)[^10] ;
 - o. loi du 29 mai 1985 sur la santé publique (LSP)[^11] ;
 - p. loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF)[^12] ;
-- q. loi du 23 novembre 2010 sur lesprestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (LPCFam).
+- q. loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (LPCFam)[^13] ;
+- r. loi du 24 avril 2012 sur le financement résiduel des soins de longue durée en EMS (LFR-EMS)[^14] .
 
 ###### Art. 3 Catégorisation des prestations
 
@@ -85,7 +86,7 @@ décrète
 
 # Chapitre II Conseil de politique sociale
 
-###### Art. 5 Conseil de politique sociale[^13]
+###### Art. 5 Conseil de politique sociale[^15]
 
 <sup>1</sup> Un Conseil de politique sociale (ci-après : le Conseil) est institué.
 
@@ -101,7 +102,7 @@ décrète
 
 <sup>7</sup> Le Conseil est nommé pour la durée de la législature.
 
-###### Art. 6 Présidence[^14]
+###### Art. 6 Présidence[^16]
 
 <sup>1</sup> Le 7e membre mentionné à l'article 5 ci-dessus assume la présidence du Conseil.
 
@@ -111,7 +112,7 @@ décrète
 
 <sup>1</sup> Le Conseil fixe son organisation dans un règlement.
 
-###### Art. 8 Fonctionnement[^15]
+###### Art. 8 Fonctionnement[^17]
 
 <sup>1</sup> Le Conseil ne peut délibérer que pour autant que deux représentants au moins de l'Etat respectivement des communes soient présents.
 
@@ -125,7 +126,7 @@ décrète
 
 <sup>1</sup> Le secrétariat du Conseil est assuré par le département chargé des affaires sociales (ci-après : le département).
 
-###### Art. 10 Compétences[^16]
+###### Art. 10 Compétences[^18]
 
 <sup>1</sup> Le Conseil :
 
@@ -178,7 +179,7 @@ décrète
 
 <sup>2</sup> Les dépenses prises en compte sont les dépenses de l'exercice en cours.
 
-###### Art. 15 Types de dépenses[^17]
+###### Art. 15 Types de dépenses[^19]
 
 <sup>1</sup> Font partie de la répartition financière entre l'Etat et les communes les types de dépenses suivants :
 
@@ -193,11 +194,11 @@ décrète
 - i. ...
 - j. ...
 - k. les traitements et charges sociales du personnel des services de l'Etat qui effectuent des tâches similaires à celles assumées par les institutions, lieux et associations cités aux lettres d et g du présent article ;
-- l. la participation financière cantonale prévue par la LACI[^18] .
+- l. la participation financière cantonale prévue par la LACI[^20] .
 
 <sup>2</sup> Un règlement précise la nature des dépenses afférentes aux différentes lois énumérées à l'article 2.
 
-###### Art. 16 Revenus et remboursements[^19]
+###### Art. 16 Revenus et remboursements[^21]
 
 <sup>1</sup> Tous les revenus et remboursements liés aux dépenses mentionnées à l'article 15 sont à déduire des dépenses faisant partie de la répartition financière entre l'Etat et les communes.
 
@@ -209,13 +210,13 @@ décrète
 
 <sup>3</sup> Un règlement précise la nature des revenus et remboursements afférents aux différentes lois énumérées à l'article 2.
 
-###### Art. 17 Répartition entre Etat et communes[^20]
+###### Art. 17 Répartition entre Etat et communes[^22]
 
 <sup>1</sup> Les dépenses de l'Etat engagées en vertu de l'article 15 sont à la charge des communes à raison de cinquante pour cent.
 
 <sup>2</sup> Un règlement fixe les modalités de la facturation aux communes et celles du versement de la contribution financière de celles-ci.
 
-###### Art. 17a Adaptations de la répartition[^21]
+###### Art. 17a Adaptations de la répartition[^23]
 
 <sup>1</sup> Dès l'entrée en vigueur de la loi du 2 juin 2009 modifiant la présente loi, la répartition prévue à l'article 17 est adaptée comme suit :
 
@@ -226,11 +227,11 @@ décrète
 - c. les conséquences financières découlant des lettres a) et b) font l'objet d'une validation par l'Etat et les communes ;
 - d. le Contrôle cantonal des finances tient compte des dispositions qui précèdent dans son examen annuel de la conformité de la facture sociale.
 
-###### Art. 18 Répartition entre communes[^22]
+###### Art. 18 Répartition entre communes[^24]
 
-<sup>1</sup> La contribution annuelle de chaque commune est calculée conformément aux articles 2, 3, 4, 5 et 6 de la loi du 15 juin 2010 sur les péréquations intercommunales[^23] .
+<sup>1</sup> La contribution annuelle de chaque commune est calculée conformément aux articles 2, 3, 4, 5 et 6 de la loi du 15 juin 2010 sur les péréquations intercommunales[^25] .
 
-###### Art. 19 …[^24]
+###### Art. 19 …[^26]
 
 # Chapitre V Dispositions finales
 
@@ -250,17 +251,17 @@ décrète
 [^10]: Loi du 07.03.2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (BLV 142.21)
 [^11]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [^12]: Loi du 01.07.2014 sur l'aide aux études et à la formation professionnelle (BLV 416.11)
-[^13]: Historique: Modif. 11 du 14.03.2017 (Modification Al. 2,4,5,6; entrée en vigueur au 01.07.2017; Introduction Al. 4bis, 4ter; entrée en vigueur au 01.07.2017; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.07.2017)
-[^14]: Historique: Modif. 12 du 06.10.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
-[^15]: Historique: Modif. 11 du 14.03.2017 (Introduction Art. 5, Al. 4bis, 4ter; entrée en vigueur au 01.07.2017; Modification Al. 1,2; entrée en vigueur au 01.07.2017; Introduction Al. 1bis; entrée en vigueur au 01.07.2017)
-[^16]: Historique: Modif. 13 du 08.12.2020 (Modification Al. 1, b; entrée en vigueur au 01.01.2021; Introduction Al. 1, cbis; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021)
-[^17]: Historique: Modif. 4 du 21.02.2006 (Modification Al. 1j; entrée en vigueur au 01.09.2006) / Modif. 6 du 02.06.2009 (Modification Al. 1 i; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Abrogation Al. 1 i,j; entrée en vigueur au 01.01.2011) / Modif. 13 du 08.12.2020 (Introduction Art. 10, Al. 1, cbis; entrée en vigueur au 01.01.2021; Abrogation Al. 1, g,h,k; entrée en vigueur au 01.01.2022; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021)
-[^18]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
-[^19]: Historique: Modif. 6 du 02.06.2009 (Modification Al. 2 c; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Modification Al. 2 c; entrée en vigueur au 01.01.2011)
-[^20]: Historique: Modif. 13 du 08.12.2020 (Introduction Art. 10, Al. 1, cbis; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021)
-[^21]: Historique: Modif. 6 du 02.06.2009 (Introduction Art. 17a; entrée en vigueur au 01.01.2010) / Modif. 10 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014; Introduction Al. 2-5; entrée en vigueur au 01.01.2014) / Modif. 13 du 08.12.2020 (Introduction Art. 10, Al. 1, cbis; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 2-5; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025)
-[^22]: Historique: Modif. 2 du 28.06.2005 (Modification Art. 18; entrée en vigueur au 01.01.2006) / Modif. 7 du 15.06.2010 (Modification Art. 18; entrée en vigueur au 01.01.2011) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025)
-[^23]: Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
-[^24]: Historique: Modif. 1 du 24.05.2005 (Abrogation Art. 19; entrée en vigueur au 01.01.2006)
-[^25]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
-[^26]: Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS (BLV 810.04)
+[^13]: Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (BLV 850.053)
+[^14]: Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS (BLV 810.04)
+[^15]: Historique: Modif. 11 du 14.03.2017 (Modification Al. 2,4,5,6; entrée en vigueur au 01.07.2017; Introduction Al. 4bis, 4ter; entrée en vigueur au 01.07.2017; Introduction Art. 8, Al. 1bis; entrée en vigueur au 01.07.2017)
+[^16]: Historique: Modif. 12 du 06.10.2020 (Modification Al. 1; entrée en vigueur au 01.01.2021)
+[^17]: Historique: Modif. 11 du 14.03.2017 (Introduction Art. 5, Al. 4bis, 4ter; entrée en vigueur au 01.07.2017; Modification Al. 1,2; entrée en vigueur au 01.07.2017; Introduction Al. 1bis; entrée en vigueur au 01.07.2017)
+[^18]: Historique: Modif. 13 du 08.12.2020 (Modification Al. 1, b; entrée en vigueur au 01.01.2021; Introduction Al. 1, cbis; entrée en vigueur au 01.01.2021; Modification Al. 2; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021)
+[^19]: Historique: Modif. 4 du 21.02.2006 (Modification Al. 1j; entrée en vigueur au 01.09.2006) / Modif. 6 du 02.06.2009 (Modification Al. 1 i; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Abrogation Al. 1 i,j; entrée en vigueur au 01.01.2011) / Modif. 13 du 08.12.2020 (Introduction Art. 10, Al. 1, cbis; entrée en vigueur au 01.01.2021; Abrogation Al. 1, g,h,k; entrée en vigueur au 01.01.2022; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021)
+[^20]: Loi fédérale du 25.06.1982 sur l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (RS 837.0)
+[^21]: Historique: Modif. 6 du 02.06.2009 (Modification Al. 2 c; entrée en vigueur au 01.01.2010) / Modif. 7 du 15.06.2010 (Modification Al. 2 c; entrée en vigueur au 01.01.2011)
+[^22]: Historique: Modif. 13 du 08.12.2020 (Introduction Art. 10, Al. 1, cbis; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021)
+[^23]: Historique: Modif. 6 du 02.06.2009 (Introduction Art. 17a; entrée en vigueur au 01.01.2010) / Modif. 10 du 05.11.2013 (Modification Al. 1; entrée en vigueur au 01.01.2014; Introduction Al. 2-5; entrée en vigueur au 01.01.2014) / Modif. 13 du 08.12.2020 (Introduction Art. 10, Al. 1, cbis; entrée en vigueur au 01.01.2021; Modification tArt; entrée en vigueur au 01.01.2021; Abrogation Al. 2-5; entrée en vigueur au 01.01.2021; Introduction Art. 17b; entrée en vigueur au 01.01.2021; Introduction Art. 17b, tArt; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 1; entrée en vigueur au 01.01.2021; Introduction Art. 17b, Al. 2; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, a-b; entrée en vigueur au 01.01.2022; Introduction Art. 17b, Al. 2, c; entrée en vigueur au 01.01.2023; Introduction Art. 17b, Al. 3; entrée en vigueur au 01.01.2021; Introduction Art. 19a; entrée en vigueur au 01.01.2021) / Modif. 14 du 04.06.2024 (Modification Al. 1; entrée en vigueur au 01.01.2025; Introduction Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025)
+[^24]: Historique: Modif. 2 du 28.06.2005 (Modification Art. 18; entrée en vigueur au 01.01.2006) / Modif. 7 du 15.06.2010 (Modification Art. 18; entrée en vigueur au 01.01.2011) / Modif. 14 du 04.06.2024 (Introduction Art. 17a, Al. 1bis; entrée en vigueur au 01.01.2025; Introduction Art. 17b, Al. 2, d; entrée en vigueur au 01.01.2025; Modification Al. 1; entrée en vigueur au 01.01.2025)
+[^25]: Loi du 15.06.2010 sur les péréquations intercommunales (BLV 175.51)
+[^26]: Historique: Modif. 1 du 24.05.2005 (Abrogation Art. 19; entrée en vigueur au 01.01.2006)
