@@ -4,8 +4,8 @@ sr: "0.632.315.491"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/433"
 title: "Accord du 19 juin 1997 entre les États de l'AELE et le Royaume de Maroc (avec prot. d'Accord, prot. et annexes)"
 lang: "fr"
-version: "2010-10-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/433/20101008/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-433-20101008-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/433/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-433-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 10 mars 19981
 Instrument de ratification déposé par la Suisse le 14 mai 1998
 Entré en vigueur pour la Suisse le 1er décembre 1999
 
-(Etat le 8 octobre 2010)
+(Etat le 1er mai 2012)
 
 Préambule
 La République d’Islande,
@@ -1032,9 +1032,10 @@ Annexe IV A – Texte de la déclaration sur facture
 Annexe IV B – Texte de la déclaration sur facture EUR-MED
 Annexe V – Liste des pays ou territoires EURO-MED
 
-Ces documents (à l’exception du protocole d’accord) ne sont publiés ni au RO ni au RS.
-Ils sont disponibles en français et anglais et peuvent être consultés sur le site Internet de
-l’AELE, à l’adresse suivante: http://www.efta.int/legal-texts/free-trade-relations/morocco/
+Ces documents (à l’exception du protocole d’accord) ne sont publiés ni au RO ni au RS
+(voir RO 2012 2613 2615). Ils sont disponibles en français et anglais et peuvent être
+consultés sur le site Internet de l’AELE, à l’adresse suivante:
+www.efta.int/free-trade/free-trade-agreements/morocco/
 
 21
 
@@ -1044,6 +1045,9 @@ Protocol C
 Protocol D
 Protocol E
 
+No 2/10
+No 1/10
+No 7-04
 No 1-00
 No 2-00
 No 3-00
@@ -1057,7 +1061,6 @@ No 3-04
 No 4-04
 No 5-04
 No 6-04
-No 7-04
 
 Régime tarifaire AELE
 
@@ -1066,6 +1069,9 @@ Concernant le traitement susceptible d’être appliqué par le Liechtenstein et
 Suisse à l’importation de certains produits soumis aux réserves obligatoires
 Mentionné à l’Article 36 – Application territoriale
 Décisions du Comité Mixte
+Amendements au Protocole B
+Amendements au Protocole B
+Amendements au Protocole B
 Règles de procédure du Comité mixte
 Etablissement d’un Sous-comité pour les questions de douane et d’origine
 Amendement à l’Annexe II
@@ -1081,7 +1087,6 @@ Correction à la Décision no. 4 de 2000
 Suppression de la Liste F de l’Annexe III à l’Accord
 Amendements aux Listes A, B, C and E à l’Annexe III de l’Accord
 Suppression d’Annexe IV
-Amendements au Protocole B
 
 Champ d’application du 1er décembre 1999
 Etats parties
