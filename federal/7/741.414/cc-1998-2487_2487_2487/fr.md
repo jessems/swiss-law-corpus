@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487"
 title: "Ordonnance du 2 septembre 1998 concernant les exigences techniques requises pour les motocycles, quadricycles légers à moteur, quadricycles à moteur et tricycles à moteur (OETV 3)"
 short: "OETV 3"
 lang: "fr"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20100401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20100401-fr-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20120501-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ quadricycles à moteur et tricycles à moteur
 741.414
 
 (OETV 3)
-du 2 septembre 1998 (Etat le 1er avril 2010)
+du 2 septembre 1998 (Etat le 1er mai 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 8, al. 1, 9, al. 1 et 3, 18, al. 2 et 106, al. 1, 6 et 10, de la loi fédérale
@@ -74,7 +74,7 @@ RS 741.01
 2
 RS 741.41
 3
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5803).
 
 1
@@ -185,16 +185,15 @@ ou trois roues et abrogeant la directive no 92/61/CEE du Conseil.7
 En outre, la conformité aux exigences techniques peut être attestée
 par la production de réceptions partielles CE, de réceptions internationales équivalentes ou de déclarations de conformité.
 
-1.2.1.2
+1.2.1.28
 
-Dans la mesure où aucune exigence technique n’est définie dans la
-présente ordonnance, l’OETV est applicable.
+Dans la mesure où la présente ordonnance ne contient aucune exigence, l’OETV est applicable.
 
 1.2.2
 
 La réception par type des véhicules pour lesquels des exigences
 techniques sont fixées dans la présente ordonnance se fonde sur
-l’ordonnance du 19 juin 19958 sur la réception par type des véhicules
+l’ordonnance du 19 juin 19959 sur la réception par type des véhicules
 routiers (ORT).
 
 1.3
@@ -209,7 +208,7 @@ de l’énergie et de la communication (DETEC) est habilité à:
 
 1.3.1.1
 
-...9
+...10
 
 1.3.1.2
 
@@ -239,11 +238,14 @@ Le terme «cyclomoteurs» correspond, en droit suisse, au terme
 7
 8
 9
+10
 
 Nouvelle teneur selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3184).
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1919).
 RS 741.511
-Abrogé par le ch. I de l’O du 21 août 2002 (RO 2002 3184).
+Abrogé par le ch. I de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 3184).
 
 3
 
@@ -270,7 +272,7 @@ Le terme «quadricycles» correspond, en droit suisse, au terme
 
 Exigences techniques
 
-2.110
+2.111
 
 Les prescriptions de la CE (directives CEE/CE) ou de la
 Commission économique pour l’Europe (règlements ECE) –
@@ -286,7 +288,7 @@ du Parlement européen et du Conseil du 18 mars 2002, relative à la
 réception des véhicules à moteur à deux ou trois roues et abrogeant
 la directive no 92/61/CEE du Conseil.
 
-2.1a11
+2.1a12
 
 Lorsque des règlements ECE fixent des exigences ou des délais
 transitoires divergents, les exigences ou les délais transitoires des
@@ -301,18 +303,18 @@ de l’Office fédéral des routes (OFROU). Les textes des directives de
 la CE peuvent être obtenus contre paiement auprès du Centre suisse
 d’information pour les règles techniques (switec), Bürglistrasse 29,
 8400 Winterthour, et ceux des règlements de l’ECE auprès de
-l’Office fédéral des routes, 3003 Berne.12
+l’Office fédéral des routes, 3003 Berne.13
 
-2.313
+2.314
 
 Les dates de la publication et des modifications des directives de la
 CEE/CE et des règlements de l’ECE sont indiquées dans l’annexe 2
 OETV.
 
-10
 11
 12
 13
+14
 
 4
 
@@ -331,31 +333,40 @@ Motocycles, quadricycles et tricycles à moteur. Exigences techniques
 
 Dimensions/poids/identification
 Texte législatif de
-base CE/CEE14
-
-Chapitre
+base UE15
 
 2.4.1
 
 Dimensions et poids
 
-2.4.215
+2.4.216
 
-Inscriptions réglementaires 2009/62/CE
+Inscriptions réglementaires 2009/139/CE
 
-2.4.316
+2.4.317
 
 Emplacement pour le
 montage de la plaque
 d’immatriculation arrière
 
-2.517
-
-Propulsion/gaz d’échappement/niveau sonore
-
-2009/62/CE
+2.518
 
 Chapitre
+
+No du
+règl. ECE
+
+Chapitre
+
+No du
+règl. ECE
+
+93/93/CEE
+2009/62/CE
+
+Propulsion/gaz d’échappement/niveau sonore
+Texte législatif de
+base UE
 
 2.5.1
 
@@ -384,35 +395,24 @@ atmosphérique
 
 2.6
 
+16
+17
+18
+
+95/1/CE
+
 Roues/pneumatiques
 
 2.6.1
 
 15
-16
-17
-
-Pneumatiques
-
-No du
-règl. ECE
-
-93/93/CEE
-
-Texte législatif de
-base CE/CEE
-
-14
 
 741.414
 
-No du
-règl. ECE
-
-95/1/CE
+Pneumatiques
 
 Texte législatif de
-base CE/CEE
+base UE
 
 Chapitre
 
@@ -428,12 +428,11 @@ ECE-R 54
 ECE-R 64
 ECE-R 75
 
-Nouvelle expression selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le
-1er avril 2010 (RO 2009 5803). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
-(RO 2009 5803).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle expression selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le
+1er mai 2012 (RO 2012 1919). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle teneur selon le ch. I de l’O du 2 mars 2012, en vigueur depuis le 1er mai 2012
+(RO 2012 1919).
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5803).
 Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1er août 2003
 (RO 2003 1824).
@@ -441,31 +440,28 @@ Nouvelle teneur selon le ch. I de l’O du 16 juin 2003, en vigueur depuis le 1e
 5
 
 741.414
-
 2.7
 
 Circulation routière
 
 Freins
 Texte législatif de
-base CE/CEE
+base UE
 
 2.7.1
-
-Dispositifs de freinage
-
 2.8
 
-Carrosserie/châssis
+Dispositifs de freinage
 
 Chapitre
 
 93/14/CEE
 
-Texte législatif de
-base CE/CEE
-
 ECE-R 78
+
+Carrosserie/châssis
+Texte législatif de
+base UE
 
 Chapitre
 
@@ -498,11 +494,7 @@ dégivrage et de désembuage
 
 2.9
 
-Eclairage
-Texte législatif de
-base CE/CEE
-
-2.9.118
+2.9.119
 
 Installation des dispositifs
 d’éclairage et de
@@ -513,9 +505,18 @@ signalisation lumineuse
 Dispositifs d’éclairage et de 97/24/CE
 signalisation lumineuse
 
-18
-
 6
+
+No du
+règl. ECE.
+
+ECE-R 16
+
+Eclairage
+Texte législatif de
+base UE
+
+19
 
 No du
 règl. ECE
@@ -523,11 +524,6 @@ règl. ECE
 Chapitre
 
 2009/67/CE
-
-No du
-règl. ECE.
-
-ECE-R 16
 
 No du
 règl. ECE
@@ -547,7 +543,7 @@ ECE-R 57
 ECE-R 72
 ECE-R 82
 
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5803).
 
 741.414
@@ -558,7 +554,7 @@ Motocycles, quadricycles et tricycles à moteur. Exigences techniques
 
 Autres exigences et équipement supplémentaire
 Texte législatif de
-base CE/CEE
+base UE
 
 Chapitre
 
@@ -575,7 +571,7 @@ Rétroviseurs
 
 97/24/CE
 
-2.10.219
+2.10.220
 
 Identification des
 commandes, témoins et
@@ -594,7 +590,7 @@ acoustiques
 
 ECE-R 28
 
-2.10.420
+2.10.421
 
 Béquille
 
@@ -646,7 +642,7 @@ remorques
 
 10
 
-2.10.1121
+2.10.1122
 
 Compteur de vitesse
 
@@ -671,13 +667,13 @@ Exécution
 Sont applicables les dispositions d’exécution des art. 220 et 221
 OETV.
 
-19
 20
 21
+22
 
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5803).
-Nouvelle teneur selon le ch. I de l'O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
+Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er avril 2010
 (RO 2009 5803).
 Introduit par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 3184).
@@ -703,7 +699,7 @@ ils pourraient être assortis
 3.3.2
 
 S’agissant de l’application des réglementations internationales
-mentionnées dans l’annexe 2 OETV22 23, on se référera aux
+mentionnées dans l’annexe 2 OETV23 24, on se référera aux
 dispositions transitoires desdites réglementations; toutefois, la date
 de l’importation ou de la construction en Suisse est déterminante
 pour l’immatriculation.
@@ -713,8 +709,8 @@ pour l’immatriculation.
 Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er octobre 1998.
 
-22
 23
+24
 
 8
 
@@ -725,11 +721,11 @@ Nouveau terme selon le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er
 Motocycles, quadricycles et tricycles à moteur. Exigences techniques
 
 741.414
-Annexe24
+Annexe25
 
-24
+25
 
-Abrogée par le ch. II de l’O du 21 août 2002 (RO 2002 3184).
+Abrogée par le ch. II de l’O du 21 août 2002, avec effet au 1er oct. 2002 (RO 2002 3184).
 
 9
 

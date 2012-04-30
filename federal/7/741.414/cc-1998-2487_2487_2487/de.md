@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487"
 title: "Verordnung vom 2. September 1998 über technische Anforderungen an Motorräder, Leicht-, Klein- und dreirädrige Motorfahrzeuge (TAFV 3)"
 short: "TAFV 3"
 lang: "de"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20100401-de-pdf-a.pdf"
+version: "2012-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2487_2487_2487/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2487_2487_2487-20120501-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Leicht-, Klein- und dreirädrige Motorfahrzeuge
 741.414
 
 (TAFV 3)
-vom 2. September 1998 (Stand am 1. April 2010)
+vom 2. September 1998 (Stand am 1. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 8 Absatz 1, 9 Absätze 1 und 3, 18 Absatz 2
@@ -145,7 +145,6 @@ Fahrzeuge, die unter den Geltungsbereich dieser Verordnung fallen,
 müssen vollumfänglich den in den Ziffern 2.4–2.10 aufgeführten
 Vorschriften der EG (EWG/EG-Richtlinien) oder der Wirtschaftskommission für Europa (ECE-Reglemente) sowie den Angaben des
 Herstellers oder der Herstellerin nach der umfassenden Liste nach
-Anhang I der Richtlinie Nr. 92/61/EWG des Rates vom
 
 4
 5
@@ -164,6 +163,7 @@ Klein- und dreirädige Motorfarzeuge
 
 741.414
 
+Anhang I der Richtlinie Nr. 92/61/EWG des Rates vom
 30. Juni 1992 über die Betriebserlaubnis für zweirädrige oder dreirädrige Kraftfahrzeuge oder nach der umfassenden Liste nach
 Anhang I der Richtlinie Nr. 2002/24/EG des Europäischen
 Parlaments und des Rates vom 18. März 2002 über die Typgenehmigung für zweirädrige oder dreirädrige Kraftfahrzeuge und
@@ -180,16 +180,15 @@ Nr. 92/61/ EWG des Rates beigebracht wird.7 Ausserdem kann die
 Übereinstimmung mit den technischen Anforderungen durch EGTeilgenehmigungen, gleichwertigen internationalen Genehmigungen
 oder Konformitätserklärungen nachgewiesen werden.
 
-1.2.1.2
+1.2.1.28
 
-Soweit in dieser Verordnung keine technischen Anforderungen
-definiert sind, gilt die VTS.
+Soweit diese Verordnung keine Anforderungen enthält, gilt die VTS.
 
 1.2.2
 
 Die Typengenehmigung von Fahrzeugen, für die in dieser
 Verordnung technische Anforderungen definiert sind, richtet sich
-nach der Verordnung vom 19. Juni 19958 über die Typengenehmigung von Strassenfahrzeugen (TGV).
+nach der Verordnung vom 19. Juni 19959 über die Typengenehmigung von Strassenfahrzeugen (TGV).
 
 1.3
 
@@ -203,7 +202,7 @@ Kommunikation (UVEK) wird ermächtigt:
 
 1.3.1.1
 
-...9
+…10
 
 1.3.1.2
 
@@ -215,6 +214,25 @@ Schweiz verbindlich zu erklären.
 
 Die mitinteressierten Behörden sind anzuhören. Bei Meinungsverschiedenheiten zwischen Bundesbehörden entscheidet der Bundesrat.
 
+7
+8
+9
+10
+
+Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
+(AS 2002 3184).
+Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012
+(AS 2012 1919).
+SR 741.511
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2002, mit Wirkung seit 1. Okt. 2002
+(AS 2002 3184).
+
+3
+
+741.414
+
+Strassenverkehr
+
 1.4
 
 Begriffe nach EG- bzw. schweizerischem Recht
@@ -223,21 +241,6 @@ Begriffe nach EG- bzw. schweizerischem Recht
 
 Der Begriff «Krafträder» entspricht im schweizerischen Recht dem
 Begriff «Motorräder» (Art. 14 Bst. a VTS).
-
-7
-8
-9
-
-Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
-(AS 2002 3184).
-SR 741.511
-Aufgehoben durch Ziff. I der V vom 21. Aug. 2002 (AS 2002 3184).
-
-3
-
-741.414
-
-Strassenverkehr
 
 1.4.2
 
@@ -266,7 +269,7 @@ schweizerischen Recht dem Begriff «Kleinmotorfahrzeuge»
 
 Technische Anforderungen
 
-2.110
+2.111
 
 Für die einzelnen technischen Anforderungen an die Motorräder,
 Leicht-, Klein- und dreirädrigen Motorfahrzeuge gelten, entsprechend ihrer Klasseneinteilung, die in den Ziffern 2.4–2.10 aufgeführten Vorschriften der EG (EWG/EG-Richtlinien) oder der Wirtschaftskommission für Europa (ECE-Reglemente) und die Angaben
@@ -279,7 +282,7 @@ Rates vom 18. März 2002 über die Typgenehmigung für zweirädrige
 oder dreirädrige Kraftfahrzeuge und zur Aufhebung der Richtlinie
 Nr. 92/61/EWG des Rates.
 
-2.1a 11
+2.1a 12
 
 Wo in ECE-Reglementen abweichende Anforderungen oder Übergangsfristen vorgesehen sind, gelten die Anforderungen oder die
 Übergangsfristen der entsprechenden EG-Richtlinien.
@@ -288,10 +291,10 @@ Wo in ECE-Reglementen abweichende Anforderungen oder Übergangsfristen vorgesehe
 
 Die Texte der zitierten EWG/EG-Richtlinien und ECE-Reglemente
 sind weder in der Amtlichen Sammlung (AS) noch in der Systematischen Sammlung (SR) des Bundesrechts veröffentlicht. Sie können
-beim Bundesamt für Strassen (ASTRA) eingesehen werden. Textausgaben der EG-Richtlinien können beim Schweizerischen Informationszentrum für technische Regeln (switec), Bürglistrasse 29,
+beim Bundesamt für Strassen (ASTRA) eingesehen werden. Textausgaben der EG-Richtlinien können beim Schweizerischen Infor-
 
-10
 11
+12
 
 4
 
@@ -305,28 +308,29 @@ Eingefügt durch Ziff. I der V vom 6. Sept. 2000, in Kraft seit 15. Okt. 2000
 Technische Anforderungen an Motorräder, Leicht-,
 Klein- und dreirädige Motorfarzeuge
 
+mationszentrum für technische Regeln (switec), Bürglistrasse 29,
 8400 Winterthur, und der ECE-Reglemente beim Bundesamt für
-Strassen, 3003 Bern, gegen Bezahlung bezogen werden.12
-2.313
+Strassen, 3003 Bern, gegen Bezahlung bezogen werden.13
+2.314
 
 Publikations- und Änderungsdaten von EG-Richtlinien und ECEReglementen sind dem Anhang 2 VTS zu entnehmen.
 
 2.4
 
 Abmessungen/Gewichte/Kennzeichnung
-EG/EWGGrunderlass14
+EU-Grunderlass15
 
 2.4.1
 
 Massen und Abmessungen 93/93/EWG
 
-2.4.215
+2.4.216
 
 Vorgeschriebene Angaben
 
-2009/62/EG
+2009/139/EG
 
-2.4.316
+2.4.317
 
 Anbringungsstelle des
 amtlichen Kennzeichens
@@ -334,10 +338,10 @@ an der Rückseite
 
 2009/62/EG
 
-2.517
+2.518
 
 Antrieb/Abgase/Geräusche
-EG/EWGGrunderlass
+EU-Grunderlass
 
 Kapitel
 
@@ -380,21 +384,21 @@ Verunreinigung der Luft
 
 2002/51/EG
 
-12
 13
 14
 15
 16
 17
+18
 
 Fassung des dritten Satzes gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit
 1. Okt. 2002 (AS 2002 3184).
 Fassung gemäss Ziff. I der V vom 21. Aug. 2002, in Kraft seit 1. Okt. 2002
 (AS 2002 3184).
-Ausdruck gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5803). Diese Anpassung wurde im ganzen Erlass vorgenommen.
-Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
-(AS 2009 5803).
+Ausdruck gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012
+(AS 2012 1919). Diese Anpassung wurde im ganzen Erlass vorgenommen.
+Fassung gemäss Ziff. I der V vom 2. März 2012, in Kraft seit 1. Mai 2012
+(AS 2012 1919).
 Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
 (AS 2009 5803).
 Fassung gemäss Ziff. I der V vom 16. Juni 2003, in Kraft seit 1. Aug. 2003
@@ -441,7 +445,7 @@ ECE-R 54
 ECE-R 64
 ECE-R 75
 
-EG/EWGGrunderlass
+EU-Grunderlass
 
 Kapitel
 
@@ -449,7 +453,7 @@ ECERegl. Nr.
 
 93/14/EWG
 
-EG/EWGGrunderlass
+EU-Grunderlass
 
 ECE-R 78
 
@@ -478,11 +482,11 @@ Scheibenwascher, Entfrostungs- und Trocknungsanlagen
 2.9
 
 Beleuchtung
-EG/EWGGrunderlass
+EU-Grunderlass
 
-2.9.118
+2.9.119
 
-18
+19
 
 6
 
@@ -536,7 +540,7 @@ Beleuchtungs- und Lichtsignaleinrichtungen
 2.10
 
 Weitere Anforderungen und Zusatzausrüstung
-EG/EWGGrunderlass
+EU-Grunderlass
 
 Kapitel
 
@@ -552,7 +556,7 @@ Rückspiegel
 
 97/24/EG
 
-2.10.219
+2.10.220
 
 Kennzeichnung der
 Betätigungseinrichtungen,
@@ -571,7 +575,7 @@ Einrichtungen für Schallzeichen
 
 ECE-R 28
 
-2.10.420
+2.10.421
 
 Ständer
 
@@ -614,8 +618,8 @@ Elektromagnetische Verträglichkeit
 
 8
 
-19
 20
+21
 
 ECE-R 62
 
@@ -630,7 +634,7 @@ Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. April 2010
 
 Strassenverkehr
 
-EG/EWGGrunderlass
+EU-Grunderlass
 
 Kapitel
 
@@ -643,7 +647,7 @@ Anhänger
 
 97/24/EG
 
-2.10.1121
+2.10.1122
 
 Geschwindigkeitsmesser
 
@@ -681,7 +685,7 @@ Bedingungen und Auflagen erfüllen.
 
 3.3.2
 
-Für die Anwendung der im Anhang 2 VTS22 aufgeführten internationalen Regelungen gelten die in den jeweiligen Regelungen
+Für die Anwendung der im Anhang 2 VTS23 aufgeführten internationalen Regelungen gelten die in den jeweiligen Regelungen
 enthaltenen Übergangsbestimmungen, wobei für die Zulassung auf
 den Zeitpunkt der Einfuhr oder der Herstellung in der Schweiz
 abgestellt wird.
@@ -691,8 +695,8 @@ abgestellt wird.
 Inkrafttreten
 Diese Verordnung tritt am 1. Oktober 1998 in Kraft.
 
-21
 22
+23
 
 8
 
@@ -705,11 +709,12 @@ Klein- und dreirädige Motorfarzeuge
 
 741.414
 
-Anhang 23
+Anhang 24
 
-23
+24
 
-Aufgehoben durch Ziff. II der V vom 21. Aug. 2002 (AS 2002 3184).
+Aufgehoben durch Ziff. II der V vom 21. Aug. 2002, mit Wirkung seit 1. Okt. 2002
+(AS 2002 3184).
 
 9
 
