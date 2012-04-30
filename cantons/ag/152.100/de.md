@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.100"
 title: "Gesetz über die Wahl des Grossen Rates"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.100/versions/1234/show_as_json"
+version: "2012-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/152.100/versions/3570/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/842"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Wahl des Grossen Rates
 
 (Grossratswahlgesetz)
 
-Vom 08.03.1988 (Stand 01.01.2012)
+Vom 08.03.1988 (Stand 01.05.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -126,13 +126,15 @@ beschliesst:
 
 <sup>1</sup> Die Sitzverteilung erfolgt durch die Staatskanzlei.
 
-###### § 13 \* b) Listengruppen
+###### § 13 \* b) Listengruppen, Quorum \*
 
 <sup>1</sup> Listen mit gleicher Bezeichnung bilden im Kanton eine Listengruppe.
 
+<sup>2</sup> Eine Listengruppe nimmt an der Sitzverteilung nur teil, wenn ihre Listen wenigstens in einem Bezirk mindestens 5 % aller Parteistimmen des betreffenden Bezirks erhalten oder wenn sie eine Wählerzahl erreicht, die gesamtkantonal einem Wähleranteil von mindestens 3 % entspricht. \*
+
 ###### § 14 \* c) Oberzuteilung auf die Listengruppen
 
-<sup>1</sup> Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Bezirk zu vergebenden Mandate geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis heisst Wählerzahl der Liste.
+<sup>1</sup> Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Bezirk zu vergebenden Mandate geteilt. Das Ergebnis heisst Wählerzahl der Liste. \*
 
 <sup>2</sup> In jeder Listengruppe werden die Wählerzahlen der Listen zusammengezählt. Die Summe wird durch den Kantons-Wahlschlüssel geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das Ergebnis bezeichnet die Zahl der Sitze der betreffenden Listengruppe.
 
@@ -258,6 +260,9 @@ Bd. 12 S. 679
 | 16.03.2010 | 01.01.2012 | § 7 Abs. 3 | aufgehoben | 2010/5-03 |
 | 16.03.2010 | 01.01.2012 | § 15 Abs. 1 | geändert | 2010/5-03 |
 | 03.05.2011 | 01.01.2012 | § 3 Abs. 1 | aufgehoben | 2011/6-05 |
+| 07.06.2011 | 01.05.2012 | § 13 | Titel geändert | 2012/2-02 |
+| 07.06.2011 | 01.05.2012 | § 13 Abs. 2 | eingefügt | 2012/2-02 |
+| 07.06.2011 | 01.05.2012 | § 14 Abs. 1 | geändert | 2012/2-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -278,7 +283,10 @@ Bd. 12 S. 679
 | § 11 Abs. 1, lit. b) | 08.06.2004 | 01.11.2004 | geändert | 2004 S. 120 |
 | § 12 | 18.09.2007 | 01.07.2008 | totalrevidiert | 2008 S. 71 |
 | § 13 | 18.09.2007 | 01.07.2008 | totalrevidiert | 2008 S. 71 |
+| § 13 | 07.06.2011 | 01.05.2012 | Titel geändert | 2012/2-02 |
+| § 13 Abs. 2 | 07.06.2011 | 01.05.2012 | eingefügt | 2012/2-02 |
 | § 14 | 18.09.2007 | 01.07.2008 | totalrevidiert | 2008 S. 71 |
+| § 14 Abs. 1 | 07.06.2011 | 01.05.2012 | geändert | 2012/2-02 |
 | § 14a | 18.09.2007 | 01.07.2008 | eingefügt | 2008 S. 71 |
 | § 14b | 18.09.2007 | 01.07.2008 | eingefügt | 2008 S. 71 |
 | § 15 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 355 |
