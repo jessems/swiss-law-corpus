@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "642.11.9.1"
 title: "RÈGLEMENT sur la détermination de la valeur locative"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/96597/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/96600/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19035"
 format: "pdf"
 ---
 
-Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2012 (en vigueur)
+Adopté le 11.12.2000, entrée en vigueur le 01.01.2001 - Etat au 01.01.2013 (en vigueur)
 
 RÈGLEMENT
 sur la détermination de la valeur locative
@@ -73,9 +73,9 @@ tableaux annexés au présent règlement.
 
 L'absence manifeste de confort du logement ou un environnement exceptionnellement défavorable sont des éléments qui,
 s'ils sont réalisés, ont chacun pour effet une réduction de 10 % de la valeur locative.
-Art. 4
-{1}{2}{3}{4}{5}{6}{7}{8}{9} 10
+Art. 4 1, 2, 3, 4, 5, 6, 7, 8, 9, 10
 1
+
 Le taux d'adaptation de la valeur locative fondée sur les données du recensement fédéral de 1990 est fixé à 23% (indice
 123) pour la période fiscale 2001-2002, respectivement à 27% (indice 127) pour la période fiscale 2003.
 2
@@ -124,1386 +124,7 @@ Art. 6
 
 Le Département des finances est chargé de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2001.
 
-Tableau 1 (recensement fédéral 1990)2
-Calcul de la valeur locative de base déterminant pour les périodes fiscales
-2001-2002 et 2003
-Surface
-en m2
-10
-12
-14
-16
-18
-20
-22
-24
-26
-28
-30
-32
-34
-36
-38
-40
-42
-44
-46
-48
-50
-52
-54
-56
-58
-60
-62
-64
-66
-
-Loyer
-annuel
-3 119
-3 638
-4 127
-4 588
-5 022
-5 432
-5 819
-6 185
-6 532
-6 861
-7 174
-7 473
-7 758
-8 032
-8 295
-8 549
-8 795
-9 035
-9 269
-9 498
-9 725
-9 948
-10 170
-10 392
-10 614
-10 836
-11 061
-11 287
-11 517
-
-Surface
-en m2
-68
-70
-72
-74
-76
-78
-80
-82
-84
-86
-88
-90
-92
-94
-96
-98
-100
-102
-104
-106
-108
-110
-112
-114
-116
-118
-120
-122
-124
-
-Loyer
-annuel
-11 749
-11 986
-12 227
-12 473
-12 724
-12 981
-13 243
-13 510
-13 784
-14 064
-14 349
-14 641
-14 938
-15 241
-15 549
-15 863
-16 181
-16 504
-16 831
-17 162
-17 496
-17 832
-18 171
-18 510
-18 850
-19 190
-19 528
-19 865
-20 198
-
-1
-
-Surface
-Loyer
-en m2
-annuel
-126
-20 528
-128
-20 852
-130
-21 170
-135
-21 931
-140
-22 625
-145
-23 232
-150
-23 727
-155
-24 267
-160
-24 792
-165
-25 301
-170
-25 794
-175
-26 270
-180
-26 730
-185
-27 175
-190
-27 603
-195
-28 015
-200
-28 411
-210
-29 154
-220
-29 833
-230
-30 467
-240
-31 016
-250
-31 667
-260
-32 318
-270
-32 969
-280
-33 620
-290
-34 271
-300
-34 922
-plus de 300 m2
-par 10 m2
-supplémentaires
-651 fr.
-
-Tableau 2 (recensement fédéral 1990) 2
-Coefficient lié à l’âge du bâtiment déterminant pour les périodes fiscales
-2001-2002 et 2003
-Année de construction
-
-Coefficient
-
-1920 et avant
-1921 - 1930
-1931 - 1940
-1941 - 1950
-1951 - 1954
-1955 - 1958
-1959 - 1962
-1963 - 1966
-1967 - 1970
-1971
-1972
-1973
-1974
-1975
-1976
-1977
-1978
-1979
-1980
-1981
-1982
-1983
-1984
-1985
-1986
-1987
-1988
-1989
-1990 et après
-
-0,66
-0,67
-0,69
-0,72
-0,74
-0,76
-0,77
-0,78
-0,80
-0,81
-0,82
-0,83
-0,83
-0,83
-0,84
-0,85
-0,86
-0,87
-0,88
-0,88
-0,90
-0,91
-0,91
-0,92
-0,94
-0,95
-0,97
-0,98
-1,00
-
-2
-
-Tableau 3 (recensement fédéral 1990) 2
-Coefficient communal (Canton de Vaud : 1.00) déterminant pour les
-périodes fiscales 2001-2002 et 2003
-L’Abbaye
-L’Abergement
-Aclens
-Agiez
-Aigle
-Allaman
-Apples
-Arnex-sur-Nyon
-Arnex-sur-Orbe
-Arrissoules
-Arzier
-Assens
-Aubonne
-Avenches
-Ballaigues
-Ballens
-Bassins
-Baulmes
-Bavois
-Begnins
-Bellerive
-Belmont-sur-Lausanne
-Belmont-sur-Yverdon
-Bercher
-Berolle
-Bettens
-Bex
-Bière
-Bioley-Magnoux
-Bioley-Orjulaz
-Blonay
-Bofflens
-Bogis-Bossey
-Bonvillars
-Borex
-Bottens
-Bougy-Villars
-
-0,72
-0,81
-1,04
-0,79
-0,93
-1,08
-0,89
-1,14
-0,79
-0,74
-1,14
-1,00
-0,98
-0,88
-0,68
-0,89
-1,14
-0,81
-0,97
-1,14
-0,86
-1,08
-0,87
-0,88
-0,89
-0,97
-0,79
-0,93
-0,74
-1,00
-1,04
-0,79
-1,14
-0,81
-1,20
-1,02
-1,03
-
-Boulens
-Bournens
-Boussens
-Bremblens
-Brenles
-Bretigny-sur-Morrens
-Bretonnières
-Buchillon
-Bullet
-Bursinel
-Bursins
-Burtigny
-Bussigny-près-Lausanne
-Bussigny-sur-Oron
-Bussy-Chardonney
-Bussy-sur-Moudon
-Carrouge
-Cerniaz
-Chabrey
-Chamblon
-Champagne
-Champmartin
-Champtauroz
-Champvent
-Chanéaz
-Chapelle-sur-Moudon
-Chardonne
-Château-d’Oex
-Châtillens
-La Chaux (Cossonay)
-Chavannes-de-Bogis
-Chavannes-des-Bois
-Chavannes-le-Chêne
-Chavannes-le-Veyron
-Chavannes-près-Renens
-Chavannes-sur-Moudon
-Chavornay
-
-3
-
-0,86
-0,97
-0,97
-1,11
-0,85
-1,02
-0,79
-1,15
-0,70
-1,08
-1,08
-1,08
-1,11
-0,97
-1,15
-0,95
-0,97
-0,71
-0,86
-0,89
-0,86
-0,86
-0,71
-0,89
-0,74
-0,86
-1,02
-0,88
-0,97
-0,89
-1,14
-1,14
-0,74
-0,89
-1,04
-0,95
-0,97
-
-Chêne-Pâquier
-Le Chenit
-Chesalles-sur-Moudon
-Chesalles-sur-Oron
-Cheseaux-Noréaz
-Cheseaux-sur-Lausanne
-Chéserex
-Chessel
-Chevilly
-Chevroux
-Chexbres
-Chigny
-Clarmont
-Les Clées
-Coinsins
-Colombier
-Combremont-le-Grand
-Combremont-le-Petit
-Commugny
-Concise
-Constantine
-Coppet
-Corbeyrier
-Corcelles-le-Jorat
-Corcelles-près-Concise
-Corcelles-près-Payerne
-Corcelles-sur-Chavornay
-Correvon
-Corseaux
-Corsier-sur-Vevey
-Cossonay
-Cottens
-Crans-près-Céligny
-Crassier
-Cremin
-Crissier
-Cronay
-Croy
-Cuarnens
-Cuarny
-
-0,74
-0,64
-0,85
-0,97
-0,88
-1,05
-1,20
-0,91
-0,99
-0,88
-0,97
-1,04
-1,04
-0,79
-1,14
-1,04
-0,71
-0,71
-1,14
-0,81
-0,86
-1,14
-0,89
-0,97
-0,81
-0,82
-0,97
-0,86
-1,02
-1,00
-1,04
-0,89
-1,14
-1,20
-0,85
-1,03
-0,74
-0,79
-0,89
-0,74
-
-Cudrefin
-Cugy
-Les Cullayes
-Cully
-Curtilles
-Daillens
-Démoret
-Denens
-Denezy
-Denges
-Dizy
-Dommartin
-Dompierre
-Donatyre
-Donneloye
-Duillier
-Dully
-Echallens
-Echandens
-Echichens
-Eclagnens
-Eclépens
-Ecoteaux
-Ecublens
-Epalinges
-Ependes
-Epesses
-Essert-Pittet
-Essert-sous-Champvent
-Essertes
-Essertines-sur-Rolle
-Essertines-sur-Yverdon
-Etagnières
-Etoy
-Eysins
-Faoug
-Féchy
-Ferlens
-Ferreyres
-Fey
-
-4
-
-0,86
-1,09
-0,97
-0,95
-0,85
-0,97
-0,74
-1,15
-0,85
-1,11
-0,99
-1,02
-0,85
-0,82
-0,74
-1,20
-1,08
-1,01
-1,11
-1,04
-1,00
-0,99
-0,97
-1,04
-1,10
-0,87
-1,00
-0,87
-0,89
-0,97
-1,08
-0,88
-1,00
-1,15
-1,20
-0,82
-1,03
-0,97
-0,99
-0,88
-
-Fiez
-Fontaines-sur-Grandson
-Fontanezier
-Forel (Lavaux)
-Forel-sur-Lucens
-Founex
-Froideville
-Genolier
-Giez
-Gilly
-Gimel
-Gingins
-Givrins
-Gland
-Gollion
-Gossens
-Goumoens-la-Ville
-Goumoens-le-Jux
-Grancy
-Grandcour
-Grandevent
-Grandson
-Grandvaux
-Granges-près-Marnand
-Grens
-Gressy
-Gryon
-Henniez
-Hermenches
-L’Isle
-Jongny
-Jouxtens-Mézery
-Juriens
-Lausanne
-Lavey-Morcles
-Lavigny
-Leysin
-Le Lieu
-Lignerolle
-Lonay
-
-Longirod
-Lovatens
-Lucens
-Luins
-Lully
-Lussery-Villars
-Lussy-sur-Morges
-Lutry
-Malapalud
-Maracon
-Marchissy
-Marnand
-Martherenges
-Mathod
-Mauborget
-Mauraz
-Mex
-Mézery-près-Donneloye
-Mézières
-Mies
-Missy
-Moiry
-Mollens
-Molondin
-Monnaz
-Mont-la-Ville
-Le Mont-sur-Lausanne
-Mont-sur-Rolle
-Montagny-près-Yverdon
-Montaubion-Chardonney
-Montcherand
-Montherod
-Montmagny
-Montpreveyres
-Montreux
-Montricher
-Morges
-Morrens
-Moudon
-Mur
-
-0,86
-0,86
-0,81
-1,00
-0,85
-1,14
-1,09
-1,14
-0,86
-1,08
-0,93
-1,20
-1,20
-1,11
-0,89
-0,87
-1,00
-1,00
-0,89
-0,88
-0,86
-0,88
-1,00
-0,71
-1,20
-0,87
-0,93
-0,71
-0,95
-0,89
-1,02
-1,05
-0,79
-1,01
-0,78
-1,15
-0,88
-0,72
-0,81
-1,11
-
-5
-
-1,09
-0,85
-0,85
-1,08
-1,15
-0,99
-1,15
-1,14
-1,02
-0,97
-1,09
-0,71
-0,86
-0,89
-0,86
-0,89
-0,97
-0,74
-0,92
-1,14
-0,88
-0,99
-0,89
-0,74
-1,04
-0,89
-1,05
-1,08
-0,89
-0,86
-0,97
-1,09
-0,86
-0,97
-1,00
-0,89
-1,03
-1,02
-0,87
-0,86
-
-Mutrux
-Naz
-Neyruz-sur-Moudon
-Novalles
-Noville
-Nyon
-Ogens
-Oleyres
-Ollon
-Onnens
-Oppens
-Orbe
-Orges
-Ormont-Dessous
-Ormont-Dessus
-Orny
-Oron-la-Ville
-Oron-le-Châtel
-Orzens
-Oulens-sous-Echallens
-Oulens-sur-Lucens
-Pailly
-Palézieux
-Pampigny
-Paudex
-Payerne
-Peney-le-Jorat
-Penthalaz
-Penthaz
-Penthéréaz
-Perroy
-Peyres-Possens
-Pizy
-Poliez-le-Grand
-Poliez-Pittet
-Pompaples
-Pomy
-Prahins
-Prangins
-La Praz
-
-Premier
-Préverenges
-Prévonloup
-Prilly
-Provence
-Puidoux
-Pully
-Rances
-Renens
-Rennaz
-Reverolle
-Riex
-La Rippe
-Rivaz
-Roche
-La Rogivue
-Rolle
-Romainmôtier-Envy
-Romairon
-Romanel-sur-Lausanne
-Romanel-sur-Morges
-Ropraz
-Rossenges
-Rossens
-Rossinière
-Rougemont
-Rovray
-Rueyres
-Saint-Barthélemy
-Saint-Cergue
-Saint-Cierges
-Saint-George
-Saint-Légier-La Chiésaz
-Saint-Livres
-Saint-Oyens
-Saint-Prex
-Saint-Saphorin (Lavaux)
-Saint-Saphorin-sur-Morges
-Saint-Sulpice
-Sainte-Croix
-
-0,81
-0,88
-0,85
-0,86
-0,91
-1,05
-0,86
-0,82
-0,90
-0,81
-0,87
-0,87
-0,89
-0,82
-0,82
-0,99
-0,97
-0,97
-0,87
-1,00
-0,85
-0,88
-0,84
-0,89
-1,08
-0,83
-0,97
-0,92
-1,00
-0,88
-1,08
-0,86
-1,09
-1,02
-1,02
-0,99
-0,87
-0,74
-1,05
-0,79
-
-6
-
-0,79
-1,11
-0,85
-1,03
-0,81
-0,95
-1,12
-0,81
-1,03
-0,91
-1,04
-1,00
-1,20
-0,97
-0,91
-0,97
-0,98
-0,79
-0,86
-1,05
-1,04
-0,97
-0,95
-0,71
-0,90
-0,90
-0,74
-0,88
-1,00
-1,20
-0,86
-1,09
-1,04
-1,03
-1,09
-1,13
-0,97
-1,04
-1,11
-0,70
-
-La Sarraz
-Sarzens
-Sassel
-Saubraz
-Savigny
-Sédeilles
-Seigneux
-Senarclens
-Sergey
-Servion
-Sévery
-Signy-Avenex
-Sottens
-Suchy
-Sugnens
-Sullens
-Suscévaz
-Syens
-Tannay
-Tartegnin
-Les Tavernes
-Thierrens
-Les Thioleyres
-Tolochenaz
-La Tour-de-Peilz
-Trélex
-Trey
-Treycovagnes
-Treytorrens
-Ursins
-Valeyres-sous-Montagny
-Valeyres-sous-Rances
-Valeyres-sous-Ursins
-Vallamand
-Vallorbe
-Le Vaud
-Vaugondry
-Vaulion
-Vaux-sur-Morges
-
-Vevey
-Veytaux
-Vich
-Villars-Bramard
-Villars-Burquin
-Villars-Epeney
-Villars-le-Comte
-Villars-le-Grand
-Villars-le-Terroir
-Villars-Mendraz
-Villars-Sainte-Croix
-Villars-sous-Champvent
-Villars-sous-Yens
-Villars-Tiercelin
-Villarzel
-Villeneuve
-Villette
-Vinzel
-Vuarrens
-Vucherens
-Vufflens-la-Ville
-Vufflens-le-Château
-Vugelles-La Mothe
-Vuibroye
-Vuiteboeuf
-Vulliens
-Vullierens
-Yens
-Yverdon-les-Bains
-Yvonand
-Yvorne
-
-0,99
-0,85
-0,71
-1,09
-0,98
-0,71
-0,71
-0,89
-0,81
-0,97
-0,89
-1,20
-0,86
-0,87
-0,88
-0,97
-0,89
-0,95
-1,14
-1,08
-0,97
-0,86
-0,97
-1,03
-1,00
-1,20
-0,83
-0,89
-0,71
-0,87
-0,89
-0,81
-0,87
-0,86
-0,71
-1,14
-0,86
-0,68
-1,04
-
-7
-
-0,96
-1,00
-1,14
-0,71
-0,86
-0,74
-0,85
-0,86
-1,00
-0,86
-1,11
-0,89
-1,15
-1,02
-0,71
-1,01
-1,00
-1,08
-0,88
-0,95
-1,00
-1,04
-0,89
-0,97
-0,81
-0,97
-1,04
-1,15
-0,88
-0,89
-0,89
-
-Tableau 1a (recensement fédéral 2000) 2
-Calcul de la valeur locative de base déterminant dès la période fiscale
-2004
-Surface
-en m2
-
-Loyer
-annuel
-
-Surface
-en m2
-
-Loyer
-annuel
-
-Surface
-en m2
-
-Loyer
-annuel
-
-10
-12
-14
-
-3'094
-3'611
-4'098
-
-68
-70
-72
-
-11'879
-12'144
-12'414
-
-126
-128
-130
-
-22'361
-22'726
-23'083
-
-16
-18
-20
-
-4'559
-4'994
-5'405
-
-74
-76
-78
-
-12'690
-12'971
-13'259
-
-135
-140
-145
-
-23'934
-24'707
-25'376
-
-22
-24
-26
-
-5'796
-6'166
-6'518
-
-80
-82
-84
-
-13'322
-13'618
-13'919
-
-150
-155
-160
-
-25'918
-26'504
-27'073
-
-28
-30
-32
-
-6'854
-7'175
-7'483
-
-86
-88
-90
-
-14'228
-14'542
-14'863
-
-165
-170
-175
-
-27'624
-28'158
-28'673
-
-34
-36
-38
-
-7'779
-8'064
-8'341
-
-92
-94
-96
-
-15'190
-15'523
-15'861
-
-180
-185
-190
-
-29'170
-29'650
-30'112
-
-40
-42
-44
-
-8'609
-8'872
-9'128
-
-98
-100
-102
-
-16'205
-16'553
-16'906
-
-195
-200
-210
-
-30'555
-30'981
-31'780
-
-46
-48
-50
-
-9'381
-9'631
-9'655
-
-104
-106
-108
-
-17'263
-17'623
-17'987
-
-220
-230
-240
-
-32'587
-33'441
-34'296
-
-52
-54
-56
-
-9'896
-10'137
-10'378
-
-110
-112
-114
-
-18'352
-18'719
-19'087
-
-250
-260
-270
-
-35'150
-36'005
-36'860
-
-58
-60
-62
-
-10'621
-10'866
-11'113
-
-116
-118
-120
-
-19'454
-19'821
-21'232
-
-280
-290
-300
-
-37'714
-38'569
-39'424
-
-64
-66
-
-11'365
-11'620
-
-122
-124
-
-21'613
-21'989
-
-plus de 300 m2
-par 10 m2
-supplémentaires 855 fr.
-
-8
-
-Tableau 2a (recensement fédéral 2000) 2
-Coefficient lié à l'âge du bâtiment déterminant dès la période fiscale
-2004
-
-Année de construction
-
-Coefficient
-
-1930 et avant
-
-0.89
-
-1931 - 1942
-
-0.90
-
-1943 - 1967
-
-0.91
-
-1968 - 1976
-
-0.92
-
-1977 - 1981
-
-0.93
-
-1982 - 1985
-
-0.94
-
-1986 - 1989
-
-0.95
-
-1990 - 1992
-
-0.96
-
-1993 - 1994
-
-0.97
-
-1995 - 1996
-
-0.98
-
-1997 - 1999
-
-0.99
-
-2000 et après
-
-1.00
-
-9
-
-Tableau 3a (recensement fédéral 2000) 2
+Tableau 3a (recensement fédéral 2000)
 Coefficient communal déterminant dès la période fiscale 2004
 L'Abbaye
 L'Abergement
@@ -1542,6 +163,7 @@ Bonvillars
 Borex
 Bottens
 Bougy-Villars
+Boulens
 
 0.72
 0.78
@@ -1580,10 +202,9 @@ Bougy-Villars
 1.15
 1.00
 1.01
+0.80
 
-10
-
-Boulens
+Bourg-en-Lavaux (dès l'an 2012)
 Bournens
 Boussens
 Bremblens
@@ -1620,8 +241,9 @@ Chavannes-près-Renens
 Chavannes-sur-Moudon
 Chavornay
 Chêne-Paquier
+Le Chenit
 
-0.80
+1.01
 0.99
 0.99
 1.10
@@ -1658,8 +280,8 @@ Chêne-Paquier
 0.87
 0.91
 0.78
+0.72
 
-Le Chenit
 Chesalles-sur-Moudon
 Chesalles-sur-Oron
 Cheseaux-Noréaz
@@ -1697,8 +319,11 @@ Crissier
 Cronay
 Croy
 Cuarnens
+Cuarny
+Cudrefin
+Cugy
+Les Cullayes
 
-0.72
 0.77
 0.92
 0.89
@@ -1736,13 +361,11 @@ Cuarnens
 0.78
 0.77
 0.88
+0.78
+0.80
+1.03
+0.92
 
-11
-
-Cuarny
-Cudrefin
-Cugy
-Les Cullayes
 Cully
 Curtilles
 Daillens
@@ -1777,11 +400,14 @@ Etoy
 Eysins
 Faoug
 Féchy
+Ferlens
+Ferreyres
+Fey
+Fiez
+Fontaines-sur-Grandson
+Fontanezier
+Forel (Lavaux)
 
-0.78
-0.80
-1.03
-0.92
 0.99
 0.77
 0.99
@@ -1816,14 +442,14 @@ Féchy
 1.15
 0.79
 1.01
+0.92
+0.95
+0.85
+0.81
+0.81
+0.85
+1.03
 
-Ferlens
-Ferreyres
-Fey
-Fiez
-Fontaines-sur-Grandson
-Fontanezier
-Forel (Lavaux)
 Forel-sur-Lucens
 Founex
 Froideville
@@ -1838,6 +464,7 @@ Gollion
 Gossens
 Goumoens-la-Ville
 Goumoens-le-Jux
+Goumoëns (dès l'an 2012)
 Grancy
 Grandcour
 Grandevent
@@ -1851,16 +478,20 @@ Henniez
 Hermenches
 L'Isle
 Jongny
+Jorat-Menthue (dès l'an 2012)
 Jouxtens-Mézery
 Juriens
+Lausanne
+Lavey-Morcles
+Lavigny
+Leysin
+Le Lieu
+Lignerolle
+Lonay
+Longirod
+Lovatens
+Lucens
 
-0.92
-0.95
-0.85
-0.81
-0.81
-0.85
-1.03
 0.77
 1.11
 1.03
@@ -1875,6 +506,7 @@ Juriens
 0.79
 0.98
 0.98
+0.98
 0.91
 0.77
 0.81
@@ -1883,26 +515,25 @@ Juriens
 0.72
 1.15
 0.79
-0.89
+0,89
 0.72
 0.87
 0.88
 1.03
+0.81
 1.05
 0.77
+1.02
+0.74
+1.07
+0.80
+0.72
+0.78
+1.10
+0.98
+0.77
+0.77
 
-12
-
-Lausanne
-Lavey-Morcles
-Lavigny
-Leysin
-Le Lieu
-Lignerolle
-Lonay
-Longirod
-Lovatens
-Lucens
 Luins
 Lully
 Lussery-Villars
@@ -1929,17 +560,22 @@ Mont-La-Ville
 Le Mont-sur-Lausanne
 Mont-sur-Rolle
 Montagny-près-Yverdon
+Montanaire (dès l'an 2013)
+Montaubion-Chardonney
+Montcherand
+Montherod
+Montilliez (dès l'an 2012)
+Montmagny
+Montpreveyres
+Montreux
+Montricher
+Morges
+Morrens
+Moudon
+Mur
+Mutrux
+Naz
 
-1.02
-0.74
-1.07
-0.80
-0.72
-0.78
-1.10
-0.98
-0.77
-0.77
 1.07
 1.07
 0.95
@@ -1966,20 +602,22 @@ Montagny-près-Yverdon
 1.05
 1.09
 0.84
+0.77
+0.80
+0.91
+0.98
+0.96
+0.80
+0.92
+0.96
+0.88
+1.05
+1.00
+0.82
+0.80
+0.85
+0.85
 
-Montaubion-Chardonney
-Montcherand
-Montherod
-Montmagny
-Montpreveyres
-Montreux
-Montricher
-Morges
-Morrens
-Moudon
-Mur
-Mutrux
-Naz
 Neyruz-sur-Moudon
 Novalles
 Noville
@@ -1995,6 +633,7 @@ Ormont-Dessous
 Ormont-Dessus
 Orny
 Oron-la-Ville
+Oron (dès l'an 2012)
 Oron-le-Châtel
 Orzens
 Oulens-sous-Echallens
@@ -2004,47 +643,6 @@ Palézieux
 Pampigny
 Paudex
 Payerne
-
-0.80
-0.91
-0.98
-0.80
-0.92
-0.96
-0.88
-1.05
-1.00
-0.82
-0.80
-0.85
-0.85
-0.77
-0.81
-0.85
-1.10
-0.80
-0.79
-0.86
-0.85
-0.79
-0.86
-0.84
-0.77
-0.77
-0.95
-0.92
-0.92
-0.79
-0.98
-0.77
-0.85
-0.83
-0.88
-1.08
-0.78
-
-13
-
 Peney-le-Jorat
 Penthalaz
 Penthaz
@@ -2061,6 +659,49 @@ Prangins
 La Praz
 Premier
 Préverenges
+
+0.77
+0.81
+0.85
+1.10
+0.80
+0.79
+0.86
+0.85
+0.79
+0.86
+0.84
+0.77
+0.77
+0.95
+0.92
+0.88
+0.92
+0.79
+0.98
+0.77
+0.85
+0.83
+0.88
+1.08
+0.78
+0.92
+0.95
+1.02
+0.85
+1.09
+0.80
+0.98
+1.00
+1.00
+0.95
+0.79
+0.78
+1.10
+0.77
+0.77
+1.10
+
 Prévonloup
 Prilly
 Provence
@@ -2082,45 +723,6 @@ Romanel-sur-Morges
 Ropraz
 Rossenges
 Rossens
-
-0.92
-0.95
-1.02
-0.85
-1.09
-0.80
-0.98
-1.00
-1.00
-0.95
-0.79
-0.78
-1.10
-0.77
-0.77
-1.10
-0.77
-1.04
-0.85
-0.97
-1.10
-0.78
-1.04
-0.85
-0.99
-1.03
-1.15
-1.03
-0.85
-1.03
-0.77
-0.81
-1.05
-0.99
-0.92
-0.87
-0.72
-
 Rossinière
 Rougemont
 Rovray
@@ -2141,24 +743,28 @@ La Sarraz
 Sarzens
 Sassel
 Saubraz
-Savigny
-Sédeilles
-Seigneux
-Senarclens
-Sergey
-Servion
-Sévery
-Signy-Avenex
-Sottens
-Suchy
-Sugnens
-Sullens
-Suscévaz
-Syens
-Tannay
-Tartegnin
-Les Tavernes
 
+0.77
+1.04
+0.85
+0.97
+1.10
+0.78
+1.04
+0.85
+0.99
+1.03
+1.15
+1.03
+0.85
+1.03
+0.77
+0.81
+1.05
+0.99
+0.92
+0.87
+0.72
 0.74
 0.74
 0.78
@@ -2179,6 +785,49 @@ Les Tavernes
 0.77
 0.72
 0.98
+
+Savigny
+Sédeilles
+Seigneux
+Senarclens
+Sergey
+Servion
+Sévery
+Signy-Avenex
+Sottens
+Suchy
+Sugnens
+Sullens
+Suscévaz
+Syens
+Tannay
+Tartegnin
+Les Tavernes
+Thierrens
+Les Thioleyres
+Tolochenaz
+La Tour-de-Peilz
+Tévenon (dès l'an 2012)
+Trélex
+Trey
+Treycovagnes
+Treytorrens
+Ursins
+Valbroye (dès l'an 2012)
+Valeyres-sous-Montagny
+Valeyres-sous-Rances
+Valeyres-sous-Ursins
+Vallamand
+Vallorbe
+Le Vaud
+Vaugondry
+Vaulion
+Vaux-sur-Morges
+Vevey
+Veytaux
+Vich
+Villars-Bramard
+
 1.03
 0.72
 0.72
@@ -2196,31 +845,31 @@ Les Tavernes
 1.11
 1.07
 0.92
+0.80
+0.92
+1.05
+1.01
+0.88
+1.15
+0.78
+0.84
+0.72
+0.79
+0.72
+0.84
+0.78
+0.79
+0.80
+0.73
+1.03
+0.81
+0.67
+0.99
+0.99
+0.96
+1.03
+0.72
 
-14
-
-Thierrens
-Les Thioleyres
-Tolochenaz
-La Tour-de-Peilz
-Trélex
-Trey
-Treycovagnes
-Treytorrens
-Ursins
-Valeyres-sous-Montagny
-Valeyres-sous-Rances
-Valeyres-sous-Ursins
-Vallamand
-Vallorbe
-Le Vaud
-Vaugondry
-Vaulion
-Vaux-sur-Morges
-Vevey
-Veytaux
-Vich
-Villars-Bramard
 Villars-Burquin
 Villars-Epeney
 Villars-le-Comte
@@ -2236,29 +885,20 @@ Villeneuve
 Villette
 Vinzel
 Vuarrens
+Vucherens
+Vufflens-la-Ville
+Vufflens-le-Château
+Vugelles-La-Mothe
+Vuibroye
+Vuiteboeuf
+Vulliens
+Vullierens
+Vully-les-lacs (dès l'an 2012)
+Yens
+Yverdon-les-Bains
+Yvonand
+Yvorne
 
-0.80
-0.92
-1.05
-1.01
-1.15
-0.78
-0.84
-0.72
-0.79
-0.84
-0.78
-0.79
-0.80
-0.73
-1.03
-0.81
-0.67
-0.99
-0.99
-0.96
-1.03
-0.72
 0.81
 0.78
 0.77
@@ -2274,20 +914,6 @@ Vuarrens
 1.03
 1.07
 0.85
-
-Vucherens
-Vufflens-la-Ville
-Vufflens-le-Château
-Vugelles-La-Mothe
-Vuibroye
-Vuiteboeuf
-Vulliens
-Vullierens
-Yens
-Yverdon-les-Bains
-Yvonand
-Yvorne
-
 0.87
 1.02
 0.99
@@ -2296,19 +922,18 @@ Yvorne
 0.78
 0.92
 0.99
+0.80
 1.07
 0.89
 0.83
 0.85
-
-15
 
 Tableau des modifications ( RVLoc )
 
 642.11.9.1
 
 en vigueur
-Etat au 01.01.2012
+Etat au 01.01.2013
 
 Règlement sur la détermination de la valeur locative (RVLoc)
 
@@ -2578,6 +1203,55 @@ Art.
 Alinéa(s)
 2
 
+642.11.9.1-11
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 15.05.2012)
+
+historique
+
+ev le 01.05.2012
+
+(RA/FAO 15.05.2012)
+
+bloc le 09.05.2012
+Actes liés
+Art.
+Annexe
+
+Alinéa(s)
+
+642.11.9.1-12
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 14.12.2012)
+
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 14.12.2012)
+
+bloc le 05.12.2012
+Actes liés
+Art.
+4
+
+Alinéa(s)
+2
+
 En vigueur le
 
 Etat
@@ -2615,1386 +1289,7 @@ Loi du 04.07.2000 sur les impôts directs cantonaux ( RSV 642.11)
 
 en vigueur
 
-Tableau 1 (recensement fédéral 1990)2
-Calcul de la valeur locative de base déterminant pour les périodes fiscales
-2001-2002 et 2003
-Surface
-en m2
-10
-12
-14
-16
-18
-20
-22
-24
-26
-28
-30
-32
-34
-36
-38
-40
-42
-44
-46
-48
-50
-52
-54
-56
-58
-60
-62
-64
-66
-
-Loyer
-annuel
-3 119
-3 638
-4 127
-4 588
-5 022
-5 432
-5 819
-6 185
-6 532
-6 861
-7 174
-7 473
-7 758
-8 032
-8 295
-8 549
-8 795
-9 035
-9 269
-9 498
-9 725
-9 948
-10 170
-10 392
-10 614
-10 836
-11 061
-11 287
-11 517
-
-Surface
-en m2
-68
-70
-72
-74
-76
-78
-80
-82
-84
-86
-88
-90
-92
-94
-96
-98
-100
-102
-104
-106
-108
-110
-112
-114
-116
-118
-120
-122
-124
-
-Loyer
-annuel
-11 749
-11 986
-12 227
-12 473
-12 724
-12 981
-13 243
-13 510
-13 784
-14 064
-14 349
-14 641
-14 938
-15 241
-15 549
-15 863
-16 181
-16 504
-16 831
-17 162
-17 496
-17 832
-18 171
-18 510
-18 850
-19 190
-19 528
-19 865
-20 198
-
-1
-
-Surface
-Loyer
-en m2
-annuel
-126
-20 528
-128
-20 852
-130
-21 170
-135
-21 931
-140
-22 625
-145
-23 232
-150
-23 727
-155
-24 267
-160
-24 792
-165
-25 301
-170
-25 794
-175
-26 270
-180
-26 730
-185
-27 175
-190
-27 603
-195
-28 015
-200
-28 411
-210
-29 154
-220
-29 833
-230
-30 467
-240
-31 016
-250
-31 667
-260
-32 318
-270
-32 969
-280
-33 620
-290
-34 271
-300
-34 922
-plus de 300 m2
-par 10 m2
-supplémentaires
-651 fr.
-
-Tableau 2 (recensement fédéral 1990) 2
-Coefficient lié à l’âge du bâtiment déterminant pour les périodes fiscales
-2001-2002 et 2003
-Année de construction
-
-Coefficient
-
-1920 et avant
-1921 - 1930
-1931 - 1940
-1941 - 1950
-1951 - 1954
-1955 - 1958
-1959 - 1962
-1963 - 1966
-1967 - 1970
-1971
-1972
-1973
-1974
-1975
-1976
-1977
-1978
-1979
-1980
-1981
-1982
-1983
-1984
-1985
-1986
-1987
-1988
-1989
-1990 et après
-
-0,66
-0,67
-0,69
-0,72
-0,74
-0,76
-0,77
-0,78
-0,80
-0,81
-0,82
-0,83
-0,83
-0,83
-0,84
-0,85
-0,86
-0,87
-0,88
-0,88
-0,90
-0,91
-0,91
-0,92
-0,94
-0,95
-0,97
-0,98
-1,00
-
-2
-
-Tableau 3 (recensement fédéral 1990) 2
-Coefficient communal (Canton de Vaud : 1.00) déterminant pour les
-périodes fiscales 2001-2002 et 2003
-L’Abbaye
-L’Abergement
-Aclens
-Agiez
-Aigle
-Allaman
-Apples
-Arnex-sur-Nyon
-Arnex-sur-Orbe
-Arrissoules
-Arzier
-Assens
-Aubonne
-Avenches
-Ballaigues
-Ballens
-Bassins
-Baulmes
-Bavois
-Begnins
-Bellerive
-Belmont-sur-Lausanne
-Belmont-sur-Yverdon
-Bercher
-Berolle
-Bettens
-Bex
-Bière
-Bioley-Magnoux
-Bioley-Orjulaz
-Blonay
-Bofflens
-Bogis-Bossey
-Bonvillars
-Borex
-Bottens
-Bougy-Villars
-
-0,72
-0,81
-1,04
-0,79
-0,93
-1,08
-0,89
-1,14
-0,79
-0,74
-1,14
-1,00
-0,98
-0,88
-0,68
-0,89
-1,14
-0,81
-0,97
-1,14
-0,86
-1,08
-0,87
-0,88
-0,89
-0,97
-0,79
-0,93
-0,74
-1,00
-1,04
-0,79
-1,14
-0,81
-1,20
-1,02
-1,03
-
-Boulens
-Bournens
-Boussens
-Bremblens
-Brenles
-Bretigny-sur-Morrens
-Bretonnières
-Buchillon
-Bullet
-Bursinel
-Bursins
-Burtigny
-Bussigny-près-Lausanne
-Bussigny-sur-Oron
-Bussy-Chardonney
-Bussy-sur-Moudon
-Carrouge
-Cerniaz
-Chabrey
-Chamblon
-Champagne
-Champmartin
-Champtauroz
-Champvent
-Chanéaz
-Chapelle-sur-Moudon
-Chardonne
-Château-d’Oex
-Châtillens
-La Chaux (Cossonay)
-Chavannes-de-Bogis
-Chavannes-des-Bois
-Chavannes-le-Chêne
-Chavannes-le-Veyron
-Chavannes-près-Renens
-Chavannes-sur-Moudon
-Chavornay
-
-3
-
-0,86
-0,97
-0,97
-1,11
-0,85
-1,02
-0,79
-1,15
-0,70
-1,08
-1,08
-1,08
-1,11
-0,97
-1,15
-0,95
-0,97
-0,71
-0,86
-0,89
-0,86
-0,86
-0,71
-0,89
-0,74
-0,86
-1,02
-0,88
-0,97
-0,89
-1,14
-1,14
-0,74
-0,89
-1,04
-0,95
-0,97
-
-Chêne-Pâquier
-Le Chenit
-Chesalles-sur-Moudon
-Chesalles-sur-Oron
-Cheseaux-Noréaz
-Cheseaux-sur-Lausanne
-Chéserex
-Chessel
-Chevilly
-Chevroux
-Chexbres
-Chigny
-Clarmont
-Les Clées
-Coinsins
-Colombier
-Combremont-le-Grand
-Combremont-le-Petit
-Commugny
-Concise
-Constantine
-Coppet
-Corbeyrier
-Corcelles-le-Jorat
-Corcelles-près-Concise
-Corcelles-près-Payerne
-Corcelles-sur-Chavornay
-Correvon
-Corseaux
-Corsier-sur-Vevey
-Cossonay
-Cottens
-Crans-près-Céligny
-Crassier
-Cremin
-Crissier
-Cronay
-Croy
-Cuarnens
-Cuarny
-
-0,74
-0,64
-0,85
-0,97
-0,88
-1,05
-1,20
-0,91
-0,99
-0,88
-0,97
-1,04
-1,04
-0,79
-1,14
-1,04
-0,71
-0,71
-1,14
-0,81
-0,86
-1,14
-0,89
-0,97
-0,81
-0,82
-0,97
-0,86
-1,02
-1,00
-1,04
-0,89
-1,14
-1,20
-0,85
-1,03
-0,74
-0,79
-0,89
-0,74
-
-Cudrefin
-Cugy
-Les Cullayes
-Cully
-Curtilles
-Daillens
-Démoret
-Denens
-Denezy
-Denges
-Dizy
-Dommartin
-Dompierre
-Donatyre
-Donneloye
-Duillier
-Dully
-Echallens
-Echandens
-Echichens
-Eclagnens
-Eclépens
-Ecoteaux
-Ecublens
-Epalinges
-Ependes
-Epesses
-Essert-Pittet
-Essert-sous-Champvent
-Essertes
-Essertines-sur-Rolle
-Essertines-sur-Yverdon
-Etagnières
-Etoy
-Eysins
-Faoug
-Féchy
-Ferlens
-Ferreyres
-Fey
-
-4
-
-0,86
-1,09
-0,97
-0,95
-0,85
-0,97
-0,74
-1,15
-0,85
-1,11
-0,99
-1,02
-0,85
-0,82
-0,74
-1,20
-1,08
-1,01
-1,11
-1,04
-1,00
-0,99
-0,97
-1,04
-1,10
-0,87
-1,00
-0,87
-0,89
-0,97
-1,08
-0,88
-1,00
-1,15
-1,20
-0,82
-1,03
-0,97
-0,99
-0,88
-
-Fiez
-Fontaines-sur-Grandson
-Fontanezier
-Forel (Lavaux)
-Forel-sur-Lucens
-Founex
-Froideville
-Genolier
-Giez
-Gilly
-Gimel
-Gingins
-Givrins
-Gland
-Gollion
-Gossens
-Goumoens-la-Ville
-Goumoens-le-Jux
-Grancy
-Grandcour
-Grandevent
-Grandson
-Grandvaux
-Granges-près-Marnand
-Grens
-Gressy
-Gryon
-Henniez
-Hermenches
-L’Isle
-Jongny
-Jouxtens-Mézery
-Juriens
-Lausanne
-Lavey-Morcles
-Lavigny
-Leysin
-Le Lieu
-Lignerolle
-Lonay
-
-Longirod
-Lovatens
-Lucens
-Luins
-Lully
-Lussery-Villars
-Lussy-sur-Morges
-Lutry
-Malapalud
-Maracon
-Marchissy
-Marnand
-Martherenges
-Mathod
-Mauborget
-Mauraz
-Mex
-Mézery-près-Donneloye
-Mézières
-Mies
-Missy
-Moiry
-Mollens
-Molondin
-Monnaz
-Mont-la-Ville
-Le Mont-sur-Lausanne
-Mont-sur-Rolle
-Montagny-près-Yverdon
-Montaubion-Chardonney
-Montcherand
-Montherod
-Montmagny
-Montpreveyres
-Montreux
-Montricher
-Morges
-Morrens
-Moudon
-Mur
-
-0,86
-0,86
-0,81
-1,00
-0,85
-1,14
-1,09
-1,14
-0,86
-1,08
-0,93
-1,20
-1,20
-1,11
-0,89
-0,87
-1,00
-1,00
-0,89
-0,88
-0,86
-0,88
-1,00
-0,71
-1,20
-0,87
-0,93
-0,71
-0,95
-0,89
-1,02
-1,05
-0,79
-1,01
-0,78
-1,15
-0,88
-0,72
-0,81
-1,11
-
-5
-
-1,09
-0,85
-0,85
-1,08
-1,15
-0,99
-1,15
-1,14
-1,02
-0,97
-1,09
-0,71
-0,86
-0,89
-0,86
-0,89
-0,97
-0,74
-0,92
-1,14
-0,88
-0,99
-0,89
-0,74
-1,04
-0,89
-1,05
-1,08
-0,89
-0,86
-0,97
-1,09
-0,86
-0,97
-1,00
-0,89
-1,03
-1,02
-0,87
-0,86
-
-Mutrux
-Naz
-Neyruz-sur-Moudon
-Novalles
-Noville
-Nyon
-Ogens
-Oleyres
-Ollon
-Onnens
-Oppens
-Orbe
-Orges
-Ormont-Dessous
-Ormont-Dessus
-Orny
-Oron-la-Ville
-Oron-le-Châtel
-Orzens
-Oulens-sous-Echallens
-Oulens-sur-Lucens
-Pailly
-Palézieux
-Pampigny
-Paudex
-Payerne
-Peney-le-Jorat
-Penthalaz
-Penthaz
-Penthéréaz
-Perroy
-Peyres-Possens
-Pizy
-Poliez-le-Grand
-Poliez-Pittet
-Pompaples
-Pomy
-Prahins
-Prangins
-La Praz
-
-Premier
-Préverenges
-Prévonloup
-Prilly
-Provence
-Puidoux
-Pully
-Rances
-Renens
-Rennaz
-Reverolle
-Riex
-La Rippe
-Rivaz
-Roche
-La Rogivue
-Rolle
-Romainmôtier-Envy
-Romairon
-Romanel-sur-Lausanne
-Romanel-sur-Morges
-Ropraz
-Rossenges
-Rossens
-Rossinière
-Rougemont
-Rovray
-Rueyres
-Saint-Barthélemy
-Saint-Cergue
-Saint-Cierges
-Saint-George
-Saint-Légier-La Chiésaz
-Saint-Livres
-Saint-Oyens
-Saint-Prex
-Saint-Saphorin (Lavaux)
-Saint-Saphorin-sur-Morges
-Saint-Sulpice
-Sainte-Croix
-
-0,81
-0,88
-0,85
-0,86
-0,91
-1,05
-0,86
-0,82
-0,90
-0,81
-0,87
-0,87
-0,89
-0,82
-0,82
-0,99
-0,97
-0,97
-0,87
-1,00
-0,85
-0,88
-0,84
-0,89
-1,08
-0,83
-0,97
-0,92
-1,00
-0,88
-1,08
-0,86
-1,09
-1,02
-1,02
-0,99
-0,87
-0,74
-1,05
-0,79
-
-6
-
-0,79
-1,11
-0,85
-1,03
-0,81
-0,95
-1,12
-0,81
-1,03
-0,91
-1,04
-1,00
-1,20
-0,97
-0,91
-0,97
-0,98
-0,79
-0,86
-1,05
-1,04
-0,97
-0,95
-0,71
-0,90
-0,90
-0,74
-0,88
-1,00
-1,20
-0,86
-1,09
-1,04
-1,03
-1,09
-1,13
-0,97
-1,04
-1,11
-0,70
-
-La Sarraz
-Sarzens
-Sassel
-Saubraz
-Savigny
-Sédeilles
-Seigneux
-Senarclens
-Sergey
-Servion
-Sévery
-Signy-Avenex
-Sottens
-Suchy
-Sugnens
-Sullens
-Suscévaz
-Syens
-Tannay
-Tartegnin
-Les Tavernes
-Thierrens
-Les Thioleyres
-Tolochenaz
-La Tour-de-Peilz
-Trélex
-Trey
-Treycovagnes
-Treytorrens
-Ursins
-Valeyres-sous-Montagny
-Valeyres-sous-Rances
-Valeyres-sous-Ursins
-Vallamand
-Vallorbe
-Le Vaud
-Vaugondry
-Vaulion
-Vaux-sur-Morges
-
-Vevey
-Veytaux
-Vich
-Villars-Bramard
-Villars-Burquin
-Villars-Epeney
-Villars-le-Comte
-Villars-le-Grand
-Villars-le-Terroir
-Villars-Mendraz
-Villars-Sainte-Croix
-Villars-sous-Champvent
-Villars-sous-Yens
-Villars-Tiercelin
-Villarzel
-Villeneuve
-Villette
-Vinzel
-Vuarrens
-Vucherens
-Vufflens-la-Ville
-Vufflens-le-Château
-Vugelles-La Mothe
-Vuibroye
-Vuiteboeuf
-Vulliens
-Vullierens
-Yens
-Yverdon-les-Bains
-Yvonand
-Yvorne
-
-0,99
-0,85
-0,71
-1,09
-0,98
-0,71
-0,71
-0,89
-0,81
-0,97
-0,89
-1,20
-0,86
-0,87
-0,88
-0,97
-0,89
-0,95
-1,14
-1,08
-0,97
-0,86
-0,97
-1,03
-1,00
-1,20
-0,83
-0,89
-0,71
-0,87
-0,89
-0,81
-0,87
-0,86
-0,71
-1,14
-0,86
-0,68
-1,04
-
-7
-
-0,96
-1,00
-1,14
-0,71
-0,86
-0,74
-0,85
-0,86
-1,00
-0,86
-1,11
-0,89
-1,15
-1,02
-0,71
-1,01
-1,00
-1,08
-0,88
-0,95
-1,00
-1,04
-0,89
-0,97
-0,81
-0,97
-1,04
-1,15
-0,88
-0,89
-0,89
-
-Tableau 1a (recensement fédéral 2000) 2
-Calcul de la valeur locative de base déterminant dès la période fiscale
-2004
-Surface
-en m2
-
-Loyer
-annuel
-
-Surface
-en m2
-
-Loyer
-annuel
-
-Surface
-en m2
-
-Loyer
-annuel
-
-10
-12
-14
-
-3'094
-3'611
-4'098
-
-68
-70
-72
-
-11'879
-12'144
-12'414
-
-126
-128
-130
-
-22'361
-22'726
-23'083
-
-16
-18
-20
-
-4'559
-4'994
-5'405
-
-74
-76
-78
-
-12'690
-12'971
-13'259
-
-135
-140
-145
-
-23'934
-24'707
-25'376
-
-22
-24
-26
-
-5'796
-6'166
-6'518
-
-80
-82
-84
-
-13'322
-13'618
-13'919
-
-150
-155
-160
-
-25'918
-26'504
-27'073
-
-28
-30
-32
-
-6'854
-7'175
-7'483
-
-86
-88
-90
-
-14'228
-14'542
-14'863
-
-165
-170
-175
-
-27'624
-28'158
-28'673
-
-34
-36
-38
-
-7'779
-8'064
-8'341
-
-92
-94
-96
-
-15'190
-15'523
-15'861
-
-180
-185
-190
-
-29'170
-29'650
-30'112
-
-40
-42
-44
-
-8'609
-8'872
-9'128
-
-98
-100
-102
-
-16'205
-16'553
-16'906
-
-195
-200
-210
-
-30'555
-30'981
-31'780
-
-46
-48
-50
-
-9'381
-9'631
-9'655
-
-104
-106
-108
-
-17'263
-17'623
-17'987
-
-220
-230
-240
-
-32'587
-33'441
-34'296
-
-52
-54
-56
-
-9'896
-10'137
-10'378
-
-110
-112
-114
-
-18'352
-18'719
-19'087
-
-250
-260
-270
-
-35'150
-36'005
-36'860
-
-58
-60
-62
-
-10'621
-10'866
-11'113
-
-116
-118
-120
-
-19'454
-19'821
-21'232
-
-280
-290
-300
-
-37'714
-38'569
-39'424
-
-64
-66
-
-11'365
-11'620
-
-122
-124
-
-21'613
-21'989
-
-plus de 300 m2
-par 10 m2
-supplémentaires 855 fr.
-
-8
-
-Tableau 2a (recensement fédéral 2000) 2
-Coefficient lié à l'âge du bâtiment déterminant dès la période fiscale
-2004
-
-Année de construction
-
-Coefficient
-
-1930 et avant
-
-0.89
-
-1931 - 1942
-
-0.90
-
-1943 - 1967
-
-0.91
-
-1968 - 1976
-
-0.92
-
-1977 - 1981
-
-0.93
-
-1982 - 1985
-
-0.94
-
-1986 - 1989
-
-0.95
-
-1990 - 1992
-
-0.96
-
-1993 - 1994
-
-0.97
-
-1995 - 1996
-
-0.98
-
-1997 - 1999
-
-0.99
-
-2000 et après
-
-1.00
-
-9
-
-Tableau 3a (recensement fédéral 2000) 2
+Tableau 3a (recensement fédéral 2000)
 Coefficient communal déterminant dès la période fiscale 2004
 L'Abbaye
 L'Abergement
@@ -4033,6 +1328,7 @@ Bonvillars
 Borex
 Bottens
 Bougy-Villars
+Boulens
 
 0.72
 0.78
@@ -4071,10 +1367,9 @@ Bougy-Villars
 1.15
 1.00
 1.01
+0.80
 
-10
-
-Boulens
+Bourg-en-Lavaux (dès l'an 2012)
 Bournens
 Boussens
 Bremblens
@@ -4111,8 +1406,9 @@ Chavannes-près-Renens
 Chavannes-sur-Moudon
 Chavornay
 Chêne-Paquier
+Le Chenit
 
-0.80
+1.01
 0.99
 0.99
 1.10
@@ -4149,8 +1445,8 @@ Chêne-Paquier
 0.87
 0.91
 0.78
+0.72
 
-Le Chenit
 Chesalles-sur-Moudon
 Chesalles-sur-Oron
 Cheseaux-Noréaz
@@ -4188,8 +1484,11 @@ Crissier
 Cronay
 Croy
 Cuarnens
+Cuarny
+Cudrefin
+Cugy
+Les Cullayes
 
-0.72
 0.77
 0.92
 0.89
@@ -4227,13 +1526,11 @@ Cuarnens
 0.78
 0.77
 0.88
+0.78
+0.80
+1.03
+0.92
 
-11
-
-Cuarny
-Cudrefin
-Cugy
-Les Cullayes
 Cully
 Curtilles
 Daillens
@@ -4268,11 +1565,14 @@ Etoy
 Eysins
 Faoug
 Féchy
+Ferlens
+Ferreyres
+Fey
+Fiez
+Fontaines-sur-Grandson
+Fontanezier
+Forel (Lavaux)
 
-0.78
-0.80
-1.03
-0.92
 0.99
 0.77
 0.99
@@ -4307,14 +1607,14 @@ Féchy
 1.15
 0.79
 1.01
+0.92
+0.95
+0.85
+0.81
+0.81
+0.85
+1.03
 
-Ferlens
-Ferreyres
-Fey
-Fiez
-Fontaines-sur-Grandson
-Fontanezier
-Forel (Lavaux)
 Forel-sur-Lucens
 Founex
 Froideville
@@ -4329,6 +1629,7 @@ Gollion
 Gossens
 Goumoens-la-Ville
 Goumoens-le-Jux
+Goumoëns (dès l'an 2012)
 Grancy
 Grandcour
 Grandevent
@@ -4342,16 +1643,20 @@ Henniez
 Hermenches
 L'Isle
 Jongny
+Jorat-Menthue (dès l'an 2012)
 Jouxtens-Mézery
 Juriens
+Lausanne
+Lavey-Morcles
+Lavigny
+Leysin
+Le Lieu
+Lignerolle
+Lonay
+Longirod
+Lovatens
+Lucens
 
-0.92
-0.95
-0.85
-0.81
-0.81
-0.85
-1.03
 0.77
 1.11
 1.03
@@ -4366,6 +1671,7 @@ Juriens
 0.79
 0.98
 0.98
+0.98
 0.91
 0.77
 0.81
@@ -4374,26 +1680,25 @@ Juriens
 0.72
 1.15
 0.79
-0.89
+0,89
 0.72
 0.87
 0.88
 1.03
+0.81
 1.05
 0.77
+1.02
+0.74
+1.07
+0.80
+0.72
+0.78
+1.10
+0.98
+0.77
+0.77
 
-12
-
-Lausanne
-Lavey-Morcles
-Lavigny
-Leysin
-Le Lieu
-Lignerolle
-Lonay
-Longirod
-Lovatens
-Lucens
 Luins
 Lully
 Lussery-Villars
@@ -4420,17 +1725,22 @@ Mont-La-Ville
 Le Mont-sur-Lausanne
 Mont-sur-Rolle
 Montagny-près-Yverdon
+Montanaire (dès l'an 2013)
+Montaubion-Chardonney
+Montcherand
+Montherod
+Montilliez (dès l'an 2012)
+Montmagny
+Montpreveyres
+Montreux
+Montricher
+Morges
+Morrens
+Moudon
+Mur
+Mutrux
+Naz
 
-1.02
-0.74
-1.07
-0.80
-0.72
-0.78
-1.10
-0.98
-0.77
-0.77
 1.07
 1.07
 0.95
@@ -4457,20 +1767,22 @@ Montagny-près-Yverdon
 1.05
 1.09
 0.84
+0.77
+0.80
+0.91
+0.98
+0.96
+0.80
+0.92
+0.96
+0.88
+1.05
+1.00
+0.82
+0.80
+0.85
+0.85
 
-Montaubion-Chardonney
-Montcherand
-Montherod
-Montmagny
-Montpreveyres
-Montreux
-Montricher
-Morges
-Morrens
-Moudon
-Mur
-Mutrux
-Naz
 Neyruz-sur-Moudon
 Novalles
 Noville
@@ -4486,6 +1798,7 @@ Ormont-Dessous
 Ormont-Dessus
 Orny
 Oron-la-Ville
+Oron (dès l'an 2012)
 Oron-le-Châtel
 Orzens
 Oulens-sous-Echallens
@@ -4495,47 +1808,6 @@ Palézieux
 Pampigny
 Paudex
 Payerne
-
-0.80
-0.91
-0.98
-0.80
-0.92
-0.96
-0.88
-1.05
-1.00
-0.82
-0.80
-0.85
-0.85
-0.77
-0.81
-0.85
-1.10
-0.80
-0.79
-0.86
-0.85
-0.79
-0.86
-0.84
-0.77
-0.77
-0.95
-0.92
-0.92
-0.79
-0.98
-0.77
-0.85
-0.83
-0.88
-1.08
-0.78
-
-13
-
 Peney-le-Jorat
 Penthalaz
 Penthaz
@@ -4552,6 +1824,49 @@ Prangins
 La Praz
 Premier
 Préverenges
+
+0.77
+0.81
+0.85
+1.10
+0.80
+0.79
+0.86
+0.85
+0.79
+0.86
+0.84
+0.77
+0.77
+0.95
+0.92
+0.88
+0.92
+0.79
+0.98
+0.77
+0.85
+0.83
+0.88
+1.08
+0.78
+0.92
+0.95
+1.02
+0.85
+1.09
+0.80
+0.98
+1.00
+1.00
+0.95
+0.79
+0.78
+1.10
+0.77
+0.77
+1.10
+
 Prévonloup
 Prilly
 Provence
@@ -4573,45 +1888,6 @@ Romanel-sur-Morges
 Ropraz
 Rossenges
 Rossens
-
-0.92
-0.95
-1.02
-0.85
-1.09
-0.80
-0.98
-1.00
-1.00
-0.95
-0.79
-0.78
-1.10
-0.77
-0.77
-1.10
-0.77
-1.04
-0.85
-0.97
-1.10
-0.78
-1.04
-0.85
-0.99
-1.03
-1.15
-1.03
-0.85
-1.03
-0.77
-0.81
-1.05
-0.99
-0.92
-0.87
-0.72
-
 Rossinière
 Rougemont
 Rovray
@@ -4632,24 +1908,28 @@ La Sarraz
 Sarzens
 Sassel
 Saubraz
-Savigny
-Sédeilles
-Seigneux
-Senarclens
-Sergey
-Servion
-Sévery
-Signy-Avenex
-Sottens
-Suchy
-Sugnens
-Sullens
-Suscévaz
-Syens
-Tannay
-Tartegnin
-Les Tavernes
 
+0.77
+1.04
+0.85
+0.97
+1.10
+0.78
+1.04
+0.85
+0.99
+1.03
+1.15
+1.03
+0.85
+1.03
+0.77
+0.81
+1.05
+0.99
+0.92
+0.87
+0.72
 0.74
 0.74
 0.78
@@ -4670,6 +1950,49 @@ Les Tavernes
 0.77
 0.72
 0.98
+
+Savigny
+Sédeilles
+Seigneux
+Senarclens
+Sergey
+Servion
+Sévery
+Signy-Avenex
+Sottens
+Suchy
+Sugnens
+Sullens
+Suscévaz
+Syens
+Tannay
+Tartegnin
+Les Tavernes
+Thierrens
+Les Thioleyres
+Tolochenaz
+La Tour-de-Peilz
+Tévenon (dès l'an 2012)
+Trélex
+Trey
+Treycovagnes
+Treytorrens
+Ursins
+Valbroye (dès l'an 2012)
+Valeyres-sous-Montagny
+Valeyres-sous-Rances
+Valeyres-sous-Ursins
+Vallamand
+Vallorbe
+Le Vaud
+Vaugondry
+Vaulion
+Vaux-sur-Morges
+Vevey
+Veytaux
+Vich
+Villars-Bramard
+
 1.03
 0.72
 0.72
@@ -4687,31 +2010,31 @@ Les Tavernes
 1.11
 1.07
 0.92
+0.80
+0.92
+1.05
+1.01
+0.88
+1.15
+0.78
+0.84
+0.72
+0.79
+0.72
+0.84
+0.78
+0.79
+0.80
+0.73
+1.03
+0.81
+0.67
+0.99
+0.99
+0.96
+1.03
+0.72
 
-14
-
-Thierrens
-Les Thioleyres
-Tolochenaz
-La Tour-de-Peilz
-Trélex
-Trey
-Treycovagnes
-Treytorrens
-Ursins
-Valeyres-sous-Montagny
-Valeyres-sous-Rances
-Valeyres-sous-Ursins
-Vallamand
-Vallorbe
-Le Vaud
-Vaugondry
-Vaulion
-Vaux-sur-Morges
-Vevey
-Veytaux
-Vich
-Villars-Bramard
 Villars-Burquin
 Villars-Epeney
 Villars-le-Comte
@@ -4727,29 +2050,20 @@ Villeneuve
 Villette
 Vinzel
 Vuarrens
+Vucherens
+Vufflens-la-Ville
+Vufflens-le-Château
+Vugelles-La-Mothe
+Vuibroye
+Vuiteboeuf
+Vulliens
+Vullierens
+Vully-les-lacs (dès l'an 2012)
+Yens
+Yverdon-les-Bains
+Yvonand
+Yvorne
 
-0.80
-0.92
-1.05
-1.01
-1.15
-0.78
-0.84
-0.72
-0.79
-0.84
-0.78
-0.79
-0.80
-0.73
-1.03
-0.81
-0.67
-0.99
-0.99
-0.96
-1.03
-0.72
 0.81
 0.78
 0.77
@@ -4765,20 +2079,6 @@ Vuarrens
 1.03
 1.07
 0.85
-
-Vucherens
-Vufflens-la-Ville
-Vufflens-le-Château
-Vugelles-La-Mothe
-Vuibroye
-Vuiteboeuf
-Vulliens
-Vullierens
-Yens
-Yverdon-les-Bains
-Yvonand
-Yvorne
-
 0.87
 1.02
 0.99
@@ -4787,9 +2087,8 @@ Yvorne
 0.78
 0.92
 0.99
+0.80
 1.07
 0.89
 0.83
 0.85
-
-15
