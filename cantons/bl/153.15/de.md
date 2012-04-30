@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "153.15"
 title: "Verordnung über den Auslagenersatz"
 lang: "de"
-version: "2011-12-01"
-source: "https://www.lexfind.ch/tolv/11888/de"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/11889/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3036"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Dezember 2011
+1. Mai 2012
 
 153.15
 
@@ -88,7 +88,7 @@ zweckmässiger ist.
 GS 32.1008, SGS 150
 Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 
-88 - 1.1.2012
+89 - 1.9.2012
 
 2
 
@@ -104,34 +104,81 @@ In der Regel ist die Bewilligung der zuständigen Instanz für Auslagen einzuhol
 3
 Kleinere Auslagen, die sich unmittelbar aus der Aufgabenwahrnehmung ergeben, gelten in der Regel als bewilligt, sofern von Seiten der zuständigen
 Instanz keine anders lautenden Weisungen bestehen.
+§ 3a1
+Pauschalspesen
+Der Regierungsrat kann für Auslagen an Stelle der Einzelabrechnung Pauschalen beschliessen.
+2
+Der Beschluss legt fest, welche Auslagen mit den Pauschalspesen abgedeckt
+werden und welche weiterhin geltend gemacht werden können.
+3
+Mit der Ausrichtung einer Pauschale können Kleinauslagen bis 50 Fr. dieser Art
+auf keinen Fall mehr geltend gemacht werden.
+4
+Beschlüsse über Pauschalspesen werden der Steuerverwaltung und dem
+Personalamt zur Kenntnis gebracht.
+
+1
+
 §4
 Spesenabrechnung
 Die Spesenabrechnung ist von der Mitarbeiterin bzw. dem Mitarbeiter zu unterschreiben. Nicht pauschalierte Beträge sind mittels Rechnungen usw. zu belegen.
+§5
+Kontrolle
+1
+Die Spesenabrechnungen sind durch die von den Anstellungsbehörden bezeichneten Stellen zu überprüfen.2
+2
+Die Überprüfung der Finanzkontrolle bleibt vorbehalten.
 
 3
 
 153.15
 
+§7
+Fahrtkosten
+1
+Für die Benutzung der öffentlichen Verkehrsmittel werden die Entschädigungen
+wie folgt ausgerichtet:
+a. bei Reisezielen im Bereich des Tarifverbundes Nordwestschweiz die Kosten
+für Fahrten 2. Klasse,
+b.1 bei sonstigen Bahnfahrten die Fahrtkosten der 2. oder 1. Klasse. Dabei
+werden die Kosten für die tatsächlich benutzte Klasse ausgerichtet.
+2
+
+Übersteigen die Auslagen für das öffentliche Verkehrsmittel in einem Kalenderjahr den doppelten Preis für ein einjähriges Halbtaxabonnement (Preis am 1.
+Januar des jeweiligen Jahres), werden für den darüber liegenden Betrag nur noch
 die Halbtax-Preise und bei Auslandreisen die allfällig reduzierten Preise
-erstattet.1
+erstattet.2
 2 bis
-Den Inhaberinnen und Inhabern von privaten Halbtax- und Generalabonnementen wird der gleiche Betrag ausgerichtet, als hätten sie kein solches Abonnement.2
+Den Inhaberinnen und Inhabern von privaten Halbtax- und Generalabonnementen wird der gleiche Betrag ausgerichtet, als hätten sie kein solches Abonnement.3
 2 ter
 W ird den Mitarbeitenden ein übertragbares Abonnement zur Verfügung
 gestellt (unpersönliches Generalabonnement, U-Abo usw.), so ist dieses zu
-nutzen und es entsteht kein weiterer Anspruch auf eine Entschädigung.3
-3 4
+nutzen und es entsteht kein weiterer Anspruch auf eine Entschädigung.4
+3 5
 Bei Benützung privater Motorfahrzeuge werden pro effektiv gefahrenen Kilometer, für Dienstfahrten und Piketteinsätze, folgende Entschädigungen ausgerichtet:
 a. Personenwagen Fr. 0.70
 b. Motorräder Fr. 0.25
 4
 
-§5
-Kontrolle
-1
-Die Spesenabrechnungen sind durch die von der Anstellungsbehörde bezeichneten Stelle materiell zu überprüfen.
+Bei Flugreisen werden die Kosten der günstigsten Flugverbindung entschädigt.6
+W ird der Gebrauch des Privatfahrzeuges dem Einsatz des öffentlichen Verkehrsmittels vorgezogen, obwohl letzteres zweckmässiger gewesen wäre,
+werden nur die Entschädigungen gemäss Absatz 1 ausgerichtet.
+6
+...7
+
+5
+
+§8
+Schadenregelung
+Ereignet sich bei der Verwendung eines vom Kanton zur Verfügung gestellten
+oder eines dienstlich eingesetzten privaten Motorfahrzeuges an diesem ein
+Schaden, der nicht von Dritten gedeckt ist, haben die Anstellungsbehörden oder
+die Bildungs-, Kultur- und Sportdirektion bei den Schulen einen Selbstbehalt von
+500 Fr. zu tragen.8
 2
-Die Überprüfung der Finanzkontrolle bleibt vorbehalten.
+Die Anstellungsbehörde oder die Bildungs-, Kultur- und Sportdirektion bei
+
+1
 
 II.
 
@@ -145,52 +192,11 @@ des Besuchs von Kursen, Konferenzen, Tagungen, Fachmessen, Zusammenkünften von 
 2
 Fahrten vom W ohnort zum vertraglich vereinbarten Arbeitsort und zurück gelten
 nicht als Dienstreisen. Die Anstellungsbehörde kann Ausnahmen bewilligen.
-§7
-Fahrtkosten
-Für die Benutzung der öffentlichen Verkehrsmittel werden die Entschädigungen
-wie folgt ausgerichtet:
-a. bei Reisezielen im Bereich des Tarifverbundes Nordwestschweiz die Kosten
-für Fahrten 2. Klasse,
-b.1 bei sonstigen Bahnfahrten die Fahrtkosten der 2. oder 1. Klasse. Dabei
-werden die Kosten für die tatsächlich benutzte Klasse ausgerichtet.
-
 1
-
 2
 
-Übersteigen die Auslagen für das öffentliche Verkehrsmittel in einem Kalenderjahr den doppelten Preis für ein einjähriges Halbtaxabonnement (Preis am 1.
-Januar des jeweiligen Jahres), werden für den darüber liegenden Betrag nur noch
-1
-
-Bei Flugreisen werden die Kosten der günstigsten Flugverbindung entschädigt.5
-5
-W ird der Gebrauch des Privatfahrzeuges dem Einsatz des öffentlichen Verkehrsmittels vorgezogen, obwohl letzteres zweckmässiger gewesen wäre,
-werden nur die Entschädigungen gemäss Absatz 1 ausgerichtet.
-6
-Der Regierungsrat kann in Ausnahmefällen für nicht gedeckte Auslagen zusätzlich zum übrigen Auslagenersatz auch Pauschalen beschliessen. Der Beschluss
-legt fest, welche Auslagen mit den Pauschalspesen abgedeckt werden und
-welche weiterhin geltend gemacht werden können.6
-
-Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
-
-§8
-Schadenregelung
-Ereignet sich bei der Verwendung eines vom Kanton zur Verfügung gestellten
-oder eines dienstlich eingesetzten privaten Motorfahrzeuges an diesem ein
-Schaden, der nicht von Dritten gedeckt ist, haben die Anstellungsbehörden oder
-die Bildungs-, Kultur- und Sportdirektion bei den Schulen einen Selbstbehalt von
-500 Fr. zu tragen.7
-2
-Die Anstellungsbehörde oder die Bildungs-, Kultur- und Sportdirektion bei
-Lehrpersonen können auf Antrag der Kommission zur Selbstbehaltregelung bei
-Fahrzeugschäden den Selbstbehalt den Mitarbeitenden ganz oder teilweise
-weiterbelasten, sofern der Schaden von ihnen rechtswidrig und vorsätzlich oder
-grobfahrlässig verursacht worden ist.8
-3
-Meldungen über Schäden an vom Kanton zur Verfügung gestellten Fahrzeugen
-sind unter Beilage eines Unfallrapports, einer Situationsskizze sowie des von der
-Dienststellenleitung unterzeichneten Schadenformulars umgehend dem Tiefbauamt einzureichen. Das Tiefbauamt schickt der Koordinationsstelle Sach- und
-1
+Ergänzung vom 24. April 2012 (GS 37.890), in Kraft seit 1. Mai 2012.
+Fassung vom 24. April 2012 (GS 37.890), in Kraft seit 1. Mai 2012.
 
 1
 2
@@ -202,33 +208,48 @@ Dienststellenleitung unterzeichneten Schadenformulars umgehend dem Tiefbauamt ei
 8
 
 Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
+Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 Ergänzung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 Ergänzung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 Fassung vom 19. Dezember 2006 (GS 35.1127), in Kraft seit 1. Januar 2007.
 Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
-Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
+Aufgehoben am 24. April 2012 (GS 37.890), mit Wirkung ab 1. Mai 2012.
 Fassung vom 19. Dezember 2006 (GS 35.1127), in Kraft seit 1. Januar 2007.
-Fassung vom 22. November 2011 (GS 37.716), in Kraft seit 1. Dezember 2011.
 
-88 - 1.1.2012
+89 - 1.9.2012
 
 4
 
 153.15
 
+5
+
+Lehrpersonen können auf Antrag der Kommission zur Selbstbehaltregelung bei
+Fahrzeugschäden den Selbstbehalt den Mitarbeitenden ganz oder teilweise
+weiterbelasten, sofern der Schaden von ihnen rechtswidrig und vorsätzlich oder
+grobfahrlässig verursacht worden ist.1
+3
+Meldungen über Schäden an vom Kanton zur Verfügung gestellten Fahrzeugen
+sind unter Beilage eines Unfallrapports, einer Situationsskizze sowie des von der
+Dienststellenleitung unterzeichneten Schadenformulars umgehend dem Tiefbauamt einzureichen. Das Tiefbauamt schickt der Koordinationsstelle Sach- und
 Haftpflichtversicherungen umgehend eine Kopie der eingehenden Schadenmeldung und informiert diese umgehend nach Abschluss von Kasko-Schäden über
-die Schadensumme.1
+die Schadensumme.2
 3bis
 Meldungen über Schäden an dienstlich eingesetzten privaten Motorfahrzeugen sind unter Beilage der in Absatz 3 genannten Dokumente der Koordinationsstelle Sach- und Haftpflichtversicherungen bei der Finanzverwaltung zu
-melden.2
+melden.3
 4
 Ereignet sich bei der Verwendung eines privaten Motorfahrzeugs ein Haftpflichtschaden, so ist der Mitarbeiterin bzw. dem Mitarbeiter der Verlust des Versicherungsbonus zu ersetzen, sofern ihr bzw. ihm nicht grobe Fahrlässigkeit vorgeworfen werden kann. Die Finanz- und Kirchendirektion entscheidet nach
 Rücksprache mit der entsprechenden Anstellungsbehörde und der schadenverursachenden Mitarbeiterin bzw. dem schadenverursachenden Mitarbeiter, ob die
 durch die Rückstufung entstandene Mehrprämie oder die von der Haftpflichtversicherung bezahlte Entschädigung übernommen wird.
 
+a.
+b.
+c.
+
 III.
 
-Verpflegung und Unterkunft, Nebenauslagen
+Verpflegung und Unterkunft, Nebenauslagen, besondere
+Auslagen 4
 
 §9
 Voraussetzungen der Entschädigung
@@ -241,10 +262,32 @@ Muss aus arbeitsorganisatorischen Gründen auswärts übernachtet werden,
 besteht Anspruch auf die Übernahme der effektiv anfallenden Kosten für Unterkunft und Morgenessen.
 1
 
-5
+§ 10
+Pauschale Entschädigungen
+Die pauschalen Entschädigungen für die Verpflegung betragen:
+
+1
+2
+3
+4
+
+Fassung vom 22. November 2011 (GS 37.716), in Kraft seit 1. Dezember 2011.
+Fassung vom 19. Dezember 2006 (GS 35.1127), in Kraft seit 1. Januar 2007.
+Ergänzung vom 19. Dezember 2006 (GS 35.1127), in Kraft seit 1. Januar 2007.
+Fassung vom 24. April 2012 (GS 37.890), in Kraft seit 1. Mai 2012.
 
 153.15
+Morgenessen 7 Fr.
+Mittagessen 20 Fr.
+Nachtessen 20 Fr.
 
+§ 11
+Effektiventschädigungen
+Mitarbeitende, welche Sitzungen, Konferenzen, Verhandlungen, Einvernahmen,
+Augenscheine oder Versammlungen organisieren, werden für die Auslagen für
+angemessene Konsumationen in der effektiv entstandenen Höhe entschädigt.1
+2
+Erwachsen einer Mitarbeiterin oder einem Mitarbeiter ausnahmsweise Auslagen
 für Dritte, so sind diese bis zu einem Betrag von maximal 60 Fr. pro Person
 entschädigungsberechtigt. Der Auslagenersatz für Dritte, die ebenfalls beim
 Kanton arbeiten, ist von dieser Regelung ausgeschlossen.
@@ -254,10 +297,11 @@ gelten diese Ansätze.
 4
 Mitarbeitenden, die gemäss § 9 Anspruch auf eine Pauschalentschädigung
 haben und nicht selbst wählen können, wo sie essen, werden ausnahmsweise
-die effektiven Kosten erstattet, wenn sie eine sachliche Begründung erbringen.1
-§ 11a 2
-Kleiderentschädigung
+die effektiven Kosten erstattet, wenn sie eine sachliche Begründung erbringen.2
 1
+
+§ 11a 3
+Kleiderentschädigung
 Die Anschaffung spezieller und vom Kanton verlangter Arbeitskleidung erfolgt
 in der Regel durch die Anstellungsbehörde. Erfolgt die Anschaffung ausnahmsweise durch die Mitarbeiterin oder den Mitarbeiter, leistet die Anstellungsbehörde
 gegen Rechnungsstellung einen entsprechenden Ersatz.
@@ -268,7 +312,9 @@ Anstellungsbehörde eine jährliche Pauschalentschädigung fest oder übernimmt
 die Kosten gegen Rechnungsstellung.
 3
 Für die Instandhaltung und Reinigung der Polizeiuniform legt die Justiz-, Polizeiund Militärdirektion eine jährliche Pauschalentschädigung fest.
-§ 11b3
+1
+
+§ 11b4
 Barauslagen
 W eitere funktionsbedingte Auslagen von geringem W ert, die weder über eine
 vorgesehene Beschaffungsstelle noch per Rechung getätigt werden können,
@@ -276,51 +322,44 @@ werden den Mitarbeitenden gegen Vorlage des Originalbelegs bzw. gegen einen
 Eigenbeleg, sofern die Beibringung eines Originalbelegs nicht möglich oder
 zumutbar ist, zurückerstattet.
 
-§ 10
-Pauschale Entschädigungen
-Die pauschalen Entschädigungen für die Verpflegung betragen:
-a. Morgenessen 7 Fr.
-b. Mittagessen 20 Fr.
-c. Nachtessen 20 Fr.
-
-IV.
-
-§ 11
-Effektiventschädigungen
-Mitarbeitende, welche Sitzungen, Konferenzen, Verhandlungen, Einvernahmen,
-Augenscheine oder Versammlungen organisieren, werden für die Auslagen für
-angemessene Konsumationen in der effektiv entstandenen Höhe entschädigt.3
-2
-Erwachsen einer Mitarbeiterin oder einem Mitarbeiter ausnahmsweise Auslagen
-
-§ 13
-Inkrafttreten
-Diese Verordnung tritt am 1. August 1999 in Kraft.
-
-1
-
-1
-2
-3
-
-Fassung vom 19. Dezember 2006 (GS 35.1127), in Kraft seit 1. Januar 2007.
-Ergänzung vom 19. Dezember 2006 (GS 35.1127), in Kraft seit 1. Januar 2007.
-Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
-
-Schlussbestimmungen
-
-§ 12
-Aufhebung bisherigen Rechts
-Die Verordnung vom 13. Dezember 1983 4 über den Auslagenersatz (Spesenverordnung) wird aufgehoben.
-
 1
 2
 3
 4
 
+Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 Ergänzung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 Ergänzung vom 16. November 2004 (GS 35.314), in Kraft seit 1. Januar 2005.
 Ergänzung vom 22. November 2011 (GS 37.716), in Kraft seit 1. Dezember 2011.
-GS 28.428, SGS 157.81
 
-88 - 1.1.2012
+89 - 1.9.2012
+
+6
+
+153.15
+
+§ 11c 1
+Feuerwehrersatzabgabe
+Die Anstellungsbehörden können Mitarbeitenden, welche aufgrund ihrer Funktion keinen Feuerwehrdienst leisten dürfen, eine Entschädigung in Höhe der
+Feuerwehrersatzabgabe ausrichten.
+2
+Die Vergütung ist steuer- und sozialversicherungspflichtig.
+
+1
+
+IV.
+
+Schlussbestimmungen
+
+§ 12
+Aufhebung bisherigen Rechts
+Die Verordnung vom 13. Dezember 1983 2 über den Auslagenersatz (Spesenverordnung) wird aufgehoben.
+§ 13
+Inkrafttreten
+Diese Verordnung tritt am 1. August 1999 in Kraft.
+
+1
+2
+
+Ergänzung vom 24. April 2012 (GS 37.890), in Kraft seit 1. Mai 2012.
+GS 28.428, SGS 157.81
