@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/126765/fr"
+version: "2012-05-01"
+source: "https://www.lexfind.ch/tolv/126779/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
 
-Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2012 (en vigueur)
+Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2013 (en vigueur)
 
 LOI
 d'aide aux personnes recourant à l'action médico-sociale
@@ -27,7 +27,7 @@ décrète
 TITRE I
 
 GÉNÉRALITÉS
-3
+3, 7
 
 Art. 1
 But
@@ -35,9 +35,12 @@ But
 La loi a pour but de garantir l'accès à un encadrement médico-social de qualité à domicile et lors d'hébergement.
 2
 
-Sont réservées les législations sur la planification et le financement des établissements sanitaires d'intérêt public
-(ci-après : LPFES) A, sur la santé publique (ci-après : LSP) B, sur l'Association vaudoise d'aide et de soins à domicile
-(ci-après : LAVASAD) C, sur les mesures d'aide et d'intégration pour personnes handicapées (ci-après : LAIH) D.
+Sont réservées les législations sur la planification et le financement des établissements sanitaires d’intérêt public (LPFES)
+, sur la santé publique (LSP) B, sur l’Association vaudoise d’aide et de soins à domicile (LAVASAD) C, sur les mesures
+d’aide et d’intégration pour personnes handicapées (LAIH) Det sur le financement résiduel des soins de longue durée en
+EMS (LFR-EMS) E.
+A
+
 Art. 2
 Objet 3
 1
@@ -88,18 +91,18 @@ notamment sur l'aide à la famille, les repas à domicile, l'aide au ménage et 
 
 Les prestations sont fournies sur la base d'une évaluation de la situation du requérant et de son entourage. Le revenu
 déterminant donnant droit à la réduction est fixé par analogie à celui qui ouvre le droit au subside tel que prévu par la
-législation d'application vaudoise de la loi fédérale sur l'assurance-maladie (LVLAMal) A.
+législation d'application vaudoise de la loi fédérale sur l'assurance-maladie (LVLAMal).
+
+850.11
+
+L.personnes recourant à l'action médico-sociale
+
 Art. 5
 Conventions tarifaires
 1
 En principe, les aides financières accordées aux bénéficiaires des régimes sociaux, notamment les prestations
 complémentaires à l'AVS/AI (ci-après : PC AVS/AI) et les aides individuelles versées au titre de la loi, sont fixées dans le
 cadre de conventions tarifaires conclues entre le département et les fournisseurs de prestations.
-
-850.11
-
-L.personnes recourant à l'action médico-sociale
-
 2
 
 Le Conseil d'Etat fixe les règles sur lesquelles se fondent les conventions, relativement aux montants que peuvent facturer
@@ -174,6 +177,11 @@ Prestations d'aide au maintien à domicile
 Les prestations d'aide au maintien à domicile, au sens de la loi, sont celles qui permettent d'éviter, de retarder ou
 d'interrompre l'hébergement en établissement médico-social, en home non médicalisé ou en structure d'accueil au sens de la
 LAIH A.
+
+Politique et action médico-sociale
+
+850.11
+
 2
 
 Il s'agit notamment :
@@ -195,10 +203,6 @@ assurance sociale fédérale.
 3
 
 Le règlement Cdéfinit le détail de ces prestations.
-
-Politique et action médico-sociale
-
-850.11
 
 Art. 11
 Aide individuelle
@@ -281,6 +285,10 @@ les personnes handicapées psychiques.
 
 Le règlement Afixe les modalités.
 
+850.11
+
+L.personnes recourant à l'action médico-sociale
+
 Art. 17
 Aide individuelle
 1
@@ -303,10 +311,7 @@ Elle est accordée sur la base d'un contrat conclu entre le résident et la stru
 
 Le règlement Aprécise les modalités.
 
-850.11
 SECTION IV
-
-L.personnes recourant à l'action médico-sociale
 
 COURT SÉJOUR
 
@@ -377,6 +382,8 @@ e. l’évaluation, le suivi et le contrôle.
 3
 Le règlement Cprécise les modalités.
 
+Politique et action médico-sociale
+
 TITRE III
 
 HÉBERGEMENT
@@ -384,6 +391,8 @@ HÉBERGEMENT
 Chapitre I
 
 Dispositions générales
+
+850.11
 
 Art. 21
 Etablissement médico-social
@@ -395,11 +404,6 @@ Home non médicalisé
 1
 Un home non médicalisé est un home au bénéfice d'une autorisation d'exploiter au sens de l'article 23 et qui accueille au
 minimum six personnes, qui ne peuvent se suffire à elles-mêmes et ne nécessitent pas de soins continus.
-
-Politique et action médico-sociale
-
-850.11
-
 Art. 23
 Autorisation d'exploiter d'un home non médicalisé
 1
@@ -478,6 +482,10 @@ membres demeure à domicile, l'aide accordée doit garantir à ce dernier le mai
 
 Le règlement Afixe les modalités.
 
+850.11
+
+L.personnes recourant à l'action médico-sociale
+
 Art. 31
 Contribution de tiers en cas de libéralités
 1
@@ -497,11 +505,7 @@ Avances en attente de prestations
 1
 Le département peut octroyer une avance aux résidents en attente de prestations d'assurances sociales. Cette avance est
 remboursable dans tous les cas. Elle peut être compensée avec une aide octroyée en vertu de la présente loi.
-
-850.11
 2
-
-L.personnes recourant à l'action médico-sociale
 
 L'Etat est subrogé dans les droits du bénéficiaire à concurrence des montants versés.
 
@@ -578,6 +582,8 @@ Sanction administrative
 1
 Celui qui exerce sans autorisation d'exploiter ou qui ne remplit pas les conditions légales fixées par la présente loi est
 passible d'une sanction administrative.
+
+Politique et action médico-sociale
 2
 
 Les sanctions administratives suivantes peuvent être prononcées par le département :
@@ -591,6 +597,8 @@ e. le retrait de la qualité de responsable d'un home non médicalisé.
 
 L'amende est cumulable avec les sanctions prévues aux lettres c à e.
 
+850.11
+
 Art. 40
 Fausses déclarations, contraventions
 1
@@ -602,11 +610,7 @@ pas requis l'autorisation nécessaire ou aura gravement failli à ses obligation
 
 La procédure est régie par la loi sur les contraventions A.
 
-Politique et action médico-sociale
-
 TITRE VI
-
-850.11
 
 DISPOSITIONS TRANSITOIRES ET FINALES
 
@@ -626,7 +630,7 @@ Tableau des modifications ( LAPRAMS )
 850.11
 
 en vigueur
-Etat au 01.01.2012
+Etat au 01.01.2013
 
 Loi d'aide aux personnes recourant à l'action médicosociale (LAPRAMS)
 EMPL :
@@ -829,6 +833,56 @@ Art.
 Alinéa(s)
 1
 
+850.11-07
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 08.05.2012)
+
+historique
+
+ev le 01.05.2012
+
+(RA/FAO 03.07.2012)
+
+bloc le 24.04.2012
+Actes liés
+Art.
+1
+
+Alinéa(s)
+2
+
+850.11-08
+
+En vigueur le
+
+modif. en
+
+Etat
+Modification
+
+(RA/FAO 26.06.2012)
+
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 21.08.2012)
+
+bloc le 29.05.2012
+Actes liés
+Art.
+1
+
+Alinéa(s)
+2
+
 En vigueur le
 
 Etat
@@ -858,6 +912,9 @@ Comm. B : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
 Comm. C : Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile ( RSV 801.11)
 Comm. D : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour les personnes handicapées ( RSV
 417.51)
+Comm. E : Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS ( RSV 810.04)
+Comm. F : Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (
+RSV 211.251)
 
 Art. 4
 
@@ -867,7 +924,9 @@ Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide 
 l'action médico-sociale ( RSV 850.11.1)
 
 Art. 4a lien vers article
-Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+d'aide à la formation et au logement cantonales vaudoises ( RSV 850.03)
+Comm. B : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 7
 
@@ -937,11 +996,11 @@ Comm. C : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide 
 l'action médico-sociale ( RSV 850.11.1)
 
 Art. 21 lien vers article
+
 Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissements sanitaires d'intérêt
 public et des réseaux de soins ( RSV 810.01)
 
 Art. 23 lien vers article
-
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 l'action médico-sociale ( RSV 850.11.1)
 
