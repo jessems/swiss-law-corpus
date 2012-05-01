@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03.04"
 title: "Règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé et ses services"
 lang: "fr"
-version: "2011-08-30"
-source: "https://www.lexfind.ch/tolv/178783/fr"
+version: "2012-05-02"
+source: "https://www.lexfind.ch/tolv/178784/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31737"
 format: "pdf"
 ---
@@ -31,16 +31,15 @@ a) autorisation de pratiquer une profession de la santé :
 
 900 F
 
-2° autre profession, à l'exception des assistants pharmaciens, des droguistes, des opticiens et des préparateurs en pharmacie
+2° autre profession, à l'exception des assistants pharmaciens, des droguistes, des opticiens, des optométristes et des préparateurs en pharmacie
 
 500 F
 
-Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu.
+Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (9)
 3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
 
 100 à
-400 F
-(4)
+400 F (4)
 
 4° professionnel déjà autorisé dans un autre canton
 
@@ -51,11 +50,11 @@ Au cas où l'autorisation est limitée dans le temps, un émolument inférieur p
 50 F(4)
 
 b) autorisation d'exploiter une institution de santé :
-1° toute institution de santé, à l'exception des pharmacies, drogueries, commerces d'opticien et laboratoires d'analyses médicales
+1° toute institution de santé, à l'exception des pharmacies, drogueries, commerces d'optique et laboratoires d'analyses médicales
 2° organisation d'aide et de soins à domicile
 3° modification d'autorisation d'exploiter toute institution de santé (selon nature de la modification)
 
-1 650 F
+1 650 F(9)
 550 F
 200 à
 500 F (1)
@@ -80,6 +79,7 @@ d) autorisations diverses en fonction du temps consacré
 1 500 F
 
 e) dépôt de dossiers de patients auprès du médecin cantonal :
+
 1° dossiers en ordre
 
 1 500 F
@@ -164,11 +164,11 @@ a) autorisation de pratiquer une profession de la santé :
 
 900 F
 
-2° assistant-pharmacien, droguiste, opticien, préparateur en pharmacie
+2° assistant-pharmacien, droguiste, opticien, optométriste, préparateur en pharmacie
 
 500 F
 
-Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu.
+Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (9)
 3° modification d'un arrêté (à l'exception des modifications relatives à l'état civil, qui sont gratuites, selon nature de la modification)
 
 100 à
@@ -183,10 +183,13 @@ Au cas où l'autorisation est limitée dans le temps, un émolument inférieur p
 50 F(4)
 
 b) autorisation d'exploiter une institution de santé :
-1° pharmacie, droguerie, commerce d'opticien, laboratoire d'analyses médicales
-2° modification de l'autorisation d'exploiter précitée (selon nature de la modification)
+1° pharmacie, droguerie, commerce d'optique, laboratoire d'analyses médicales
 
 1 500 F
+
+Au cas où l'autorisation est limitée dans le temps, un émolument inférieur peut être perçu. (9)
+2° modification de l'autorisation d'exploiter précitée (selon nature de la modification)
+
 200 à
 500 F (1)
 
@@ -393,7 +396,6 @@ commerce zoologique
 200 F à 2 000 F
 
 13° fourrière cantonale :
-
 – taxe d’entrée administrative (séquestre, mesure, levée de corps, etc.)
 40 F
 – taxe de garde de jour
@@ -524,8 +526,10 @@ santé et ses services
 18.05.2010
 
 27.07.2011
+25.04.2012
 
 30.08.2011
+02.05.2012
 
 Modifications :
 1. n.t. : 1/a 3°, 1/b, 1/e, 1/j, 1/l, 2/1a 3°, 2/1b 2°, 2/1d 1°, 2/1e 1°, 2/1h, 2/1j, 3/1c 1°, 3/1f 1°, 2°, 3°, 4°, 5°
@@ -540,3 +544,4 @@ a. : 1/j ( d. : 1/k-n >> 1/j-m)
 7. n.t. : rectification selon 7C/1, B 2 05
 (intitulé du règlement, 1 phr. 1, 2 phr. 1, 3 phr. 1, 4)
 8. n.t. : 3/1f 2°
+9. n.t. : 1/a 2°, 1/b 1°, 2/1a 2°, 2/1b 1°
