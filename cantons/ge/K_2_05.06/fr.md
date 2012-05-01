@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 2 05.06"
 title: "Règlement sur les institutions de santé"
 lang: "fr"
-version: "2011-06-16"
-source: "https://www.lexfind.ch/tolv/178749/fr"
+version: "2012-05-02"
+source: "https://www.lexfind.ch/tolv/178750/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31735"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ Titre I Dispositions générales
 Chapitre I Autorisations et inscriptions
 Art. 1 Autorités compétentes
 Les demandes d’autorisation d’exploiter une institution visée à l’article 100 de la loi sont adressées :
-a) au pharmacien cantonal pour les laboratoires d’analyses ou de recherches médicales, les pharmacies publiques, les drogueries et les commerces d’opticien;
+a) au pharmacien cantonal pour les laboratoires d'analyses ou de recherches médicales, les pharmacies publiques, les drogueries et les commerces d'optique; (9)
 b) au médecin cantonal pour les autres institutions.
 Art. 2 Demande d’autorisation
 1 La demande doit être signée par le futur exploitant et le professionnel de la santé désigné comme responsable.
@@ -242,9 +242,9 @@ Art. 34A(5) Prélèvement de sang
 2 Les techniciens en analyses biomédicales diplômés ES (école supérieure) dûment annoncés auprès du pharmacien cantonal peuvent effectuer le prélèvement cité à l'alinéa 1, au sein
 du laboratoire et sous la responsabilité du chef de laboratoire.
 Art. 35 Dossiers
-1 Les demandes d'analyses doivent être conservées au moins un an, cinq ans pour l'immunohématologie et dix ans pour la cyto/histopathologie.
-2 Les rapports relatifs aux analyses effectuées doivent être conservés au moins deux ans et dix ans lorsque les directives de la Croix-Rouge suisse s'appliquent.
-3 Le matériel d'analyses utilisé en cyto/histopathologie doit être conservé au moins dix ans.
+1 Les demandes d'analyses doivent être conservées au moins 1 an, 5 ans pour l'immunohématologie et 10 ans pour la cyto/histopathologie.
+2 Les rapports relatifs aux analyses effectuées doivent être conservés au moins 2 ans et 10 ans lorsque les directives de la Croix-Rouge suisse s'appliquent.
+3 Le matériel d'analyses utilisé en cyto/histopathologie doit être conservé au moins 10 ans.
 
 Section 4 Laboratoire de fabrication et de vente de produits biologiques
 Art. 36 Condition spécifique d'autorisation
@@ -381,7 +381,7 @@ b) est placée sous la responsabilité d'un pharmacien inscrit qui assume person
 
 Section 2 Personnel
 Art. 56 Pharmacien responsable
-1 Le pharmacien responsable d'une pharmacie (ci-après : le pharmacien responsable) doit être inscrit dans le registre des pharmaciens et justifier, au moyen de certificats, de 2 ans de
+1 Le pharmacien responsable d'une pharmacie (ci-après : pharmacien responsable) doit être inscrit dans le registre des pharmaciens et justifier, au moyen de certificats, de 2 ans de
 pratique à plein temps en qualité de pharmacien. Il doit être au bénéfice d'une assurance responsabilité civile professionnelle telle que prévue à l'article 85 de la loi.
 2 Un pharmacien ne peut être responsable que d'une seule pharmacie.
 3 Deux pharmaciens, au plus, peuvent se partager la responsabilité d'une même pharmacie, à condition de remplir tous deux les conditions personnelles liées à l'autorisation
@@ -488,7 +488,7 @@ Les médicaments et les substances particulièrement recherchés à des fins de 
 Art. 74 Limitation du libre-service
 1 La présentation en libre-service de médicaments dont la dispensation au public est réservée aux pharmacies est interdite.
 2 Certains médicaments de la catégorie de remise D peuvent également faire l'objet d'une interdiction sur décision du pharmacien cantonal.
-Art. 75 Usage exclusif du terme «pharmacie»
+Art. 75 Usage exclusif du terme « pharmacie »
 Le mot « pharmacie » ou toute appellation similaire, ainsi que la traduction de l’un de ces termes ne peuvent être utilisés que pour une pharmacie.
 Art. 76 Enseignes et autres supports
 1 Toute pharmacie doit être signalée par une enseigne lumineuse du type « croix verte », visible de la voie publique.
@@ -618,49 +618,47 @@ Art. 97 Activités relevant d'autres professions et pratiques complémentaires
 1 Il n'est pas autorisé d'exercer, dans la droguerie, des activités relevant d'une autre profession de la santé.
 2 L'exercice des pratiques complémentaires est interdit dans les locaux d'une droguerie.
 
-Chapitre XI Commerces d'opticien
+Chapitre XI(9) Commerce d'optique
 Section 1 Autorisation
-Art. 98 Autorisation d'exploiter un commerce d'opticien ou de créer un rayon ou département d'opticien
-L'autorisation d'exploiter un commerce d'opticien prévue à l'article 3 ou de créer un rayon ou département d'opticien dans un autre commerce est accordée lorsque celui-ci :
+Art. 98(9) Autorisation d'exploiter un commerce d'optique ou de créer un rayon ou département d'optique
+L'autorisation d'exploiter un commerce d'optique prévue à l'article 3 ou de créer un rayon ou département d'optique dans un autre commerce est accordée lorsque celui-ci :
 a) est installé conformément aux exigences des lois et règlements en vigueur;
-b) est placé sous la responsabilité d'un opticien inscrit qui assume personnellement la surveillance du commerce d'opticien.
+b) est placé sous la responsabilité d'un opticien inscrit qui assume personnellement la surveillance du commerce d'optique.
 
 Section 2 Personnel
-Art. 99 Opticien responsable
-1 L'opticien responsable d'un commerce d'opticien (ci-après : opticien responsable) doit être inscrit au registre des opticiens a si le commerce compte à la fois des opticiens du groupe a
-et b. Il peut appartenir au groupe b si le commerce ne compte que des opticiens du groupe b. Il doit être au bénéfice d'une assurance responsabilité civile professionnelle telle que
-prévue à l'article 85 de la loi.
+Art. 99 Responsable du commerce d’optique (9)
+1 Le responsable d'un commerce d'optique (ci-après : responsable) doit être inscrit au registre des opticiens a ou des optométristes. Il ne peut être inscrit au registre des opticiens b que
+si le commerce ne compte que des opticiens du groupe b. Il doit être au bénéfice d'une assurance responsabilité civile professionnelle telle que prévue à l'article 85 de la loi.(9)
 2 Un opticien ne peut être responsable que d'un seul commerce.
 3 Deux opticiens au plus peuvent se partager la responsabilité d'un même commerce, à condition de remplir tous les deux les conditions personnelles liées à l'autorisation d'exploitation.
-4 Le titulaire de l'autorisation d'exploitation d'un commerce d'opticien informe immédiatement le pharmacien cantonal de tout changement concernant l'opticien responsable.
-Art. 100 Remplacement de l'opticien responsable
-Lorsque l'absence de l'opticien responsable dépasse trente jours consécutifs, un autre responsable doit être désigné.
-Art. 101 Ouverture au public
-Un commerce d'opticien ne peut être ouvert au public que si un opticien a ou b inscrit est présent.
+4 Le titulaire de l'autorisation d'exploitation d'un commerce d'optique informe immédiatement le pharmacien cantonal de tout changement concernant le responsable.(9)
+Art. 100 (9) Remplacement du responsable
+Lorsque l'absence du responsable dépasse 30 jours consécutifs, un autre responsable doit être désigné.
+Art. 101 (9) Ouverture au public
+Un commerce d'optique ne peut être ouvert au public que si un optométriste, un opticien a ou un opticien b inscrit est présent.
 
 Section 3 Locaux et équipements
-Art. 102 Locaux et équipements
-1 Les locaux du commerce d'opticien doivent être bien éclairés et propres et séparés de toute institution de santé. Une pharmacie peut toutefois exploiter un rayon d'optique.
-2 Les commerces d'opticien procédant aux activités réservées aux opticiens a nouvellement créés comprennent au minimum :
+Art. 102 (9) Locaux et équipements
+1 Les locaux du commerce d'optique doivent être bien éclairés et propres et séparés de toute institution de santé.
+2 Les commerces d'optiqueprocédant aux activités réservées aux opticiens a et aux optométristes nouvellement créés comprennent au minimum :
 a) un local de vente;
 b) un local technique muni des instruments nécessaires à l'adaptation technique des lunettes;
 c) un local pour les examens subjectifs et objectifs de la vue muni des instruments nécessaires.
-3 Les commerces d'opticien n'effectuant pas les activités réservées aux opticiens a n'ont besoin que des deux premiers locaux.
-Art. 103 Documentation
-Chaque commerce d'opticien doit détenir ou pouvoir se référer instantanément et facilement aux législations fédérales et cantonales en vigueur dans sa sphère d'activités.
+3 Les commerces d'optique n'effectuant que les activités réservées aux opticiens b n'ont besoin que des deux premiers locaux.
+Art. 103 (9) Documentation
+Chaque commerce d'optique doit détenir ou pouvoir se référer instantanément et facilement aux législations fédérales et cantonales en vigueur dans sa sphère d'activités.
 
 Section 4 Exploitation
-Art. 104 Dossier patient
-Les opticiens doivent tenir pour chaque patient un dossier contenant au minimum les informations relatives à l'exécution de la prescription d'un médecin ophtalmologue et le cas
+Art. 104 (9) Dossier patient
+Les responsables doivent tenir pour chaque patient un dossier contenant au minimum les informations relatives à l'exécution de la prescription d'un médecin ophtalmologue et le cas
 échéant aux examens de la vue et à l'adaptation des lentilles de contact.
 Art. 105 Enseignes et autres supports
-1 Conformément à l’article 17, le nom de l'opticien responsable, suivi de la mention « opticien responsable » écrite en toutes lettres, doit être inscrit lisiblement sur la porte d’entrée et la
-devanture du commerce d'opticien, ainsi que sur les autres supports cités dans ce même article.
-2 Les titres de maître opticien ou d'opticien diplômé peuvent, le cas échéant, être utilisés, à l'exception de toute autre spécialisation technico-médicale ou scientifique particulière.
-3 Outre les règles fixées dans les dispositions générales, la réclame pour les opticiens ne doit pas créer ou entretenir dans l'esprit du public une confusion entre l'activité d'opticien et
-celle de médecin ophtalmologue.
-Art. 106 Stockage des dispositifs médicaux
-L'opticien responsable doit s'assurer de l'état de conservation des dispositifs médicaux qu'il vend ou qu'il utilise. A ce titre, il doit éliminer tout produit périmé.
+1 Conformément à l’article 16, le nom du responsable, suivi de la mention « opticien responsable » , respectivement « optométriste responsable », écrite en toutes lettres, doit être
+inscrit lisiblement sur la porte d’entrée et la devanture du commerce d'optique, ainsi que sur les autres supports cités dans ce même article.(9)
+2 Outre les règles fixées dans les dispositions générales, la réclame pour les commerces d'optique ne doit pas créer ou entretenir dans l'esprit du public une confusion entre l'activité
+d'opticien ou d'optométristeet celle de médecin ophtalmologue. (9)
+Art. 106 (9) Stockage des dispositifs médicaux
+Le responsable doit s'assurer de l'état de conservation des dispositifs médicaux qu'il vend ou qu'il utilise. A ce titre, il doit éliminer tout produit périmé.
 
 Chapitre XII(8) Sanctions
 Art. 107 (8) Sanctions
@@ -668,8 +666,8 @@ Toute infraction au présent règlement peut faire l'objet de sanctions prévues
 
 Chapitre XIII(8) Dispositions finales et transitoires
 Art.108(8) Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er septembre 2006.
 
+Le présent règlement entre en vigueur le 1 er septembre 2006.
 Art. 109 (8) Dispositions transitoires
 1 Les institutions de santé au sens de l'article 100 de la loi, dont les activités n'étaient pas réglementées jusqu'alors, mais qui entendent les poursuivre, sont assujetties aux dispositions
 du présent règlement dès son entrée en vigueur.
@@ -719,6 +717,9 @@ a. : 60/3e (d. : 60/3f-g >> 60/3e-f)
 n.t. : section 1 du chap. V du titre II, 39 (note), 40 phr. 1, 40/a, 40/c, 40/d, 40/e, 41, 42, 43, 44/2, 44/3, 44/4, 44/5, 44/6, section 3 du chap. V du titre II, 45, 46, 47,
 48;
 a. : 39/3
+9. n.t. : 1/a, chap. XI du titre II, 98, 99 (note), 99/1, 99/4, 100, 101, 102, 103, 104, 105/1, 105/2, 106;
+25.04.2012
+a. : 105/2 (d. : 105/3 >> 105/2)
 
 01.07.2007
 05.07.2007
@@ -731,3 +732,5 @@ Modifications :
 01.04.2010
 18.05.2010
 16.06.2011
+
+02.05.2012
