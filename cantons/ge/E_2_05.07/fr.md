@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.07"
 title: "Règlement fixant le nombre des juges assesseurs à élire au Tribunal administratif de première instance"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/178501/fr"
+version: "2012-05-02"
+source: "https://www.lexfind.ch/tolv/178502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31710"
 format: "pdf"
 ---
@@ -34,8 +34,13 @@ faveur des locataires et de l’emploi), du 25 janvier 1996, dont :
 – 3 architectes représentant les milieux professionnels de leur branche,
 – 3 représentants d'organisation de sauvegarde du patrimoine et de l'environnement,
 – 3 représentants des milieux immobiliers,
-– 3 représentants des organisations de défense des locataires.
-Art. 2 Entrée en vigueur
+– 3 représentants des organisations de défense des locataires;
+e) 10 juges assesseurs spécialisés en matière immobilière pour statuer en matière d'estimation et d'indemnisation en cas d'expropriation. (2)
+Art. 2 (2) Clause abrogatoire
+Sont abrogés :
+a) le règlement sur les indemnités des membres de la commission cantonale de conciliation et d'estimation en matière d'expropriation, du 22 décembre 1964;
+b) le règlement désignant l'autorité chargée d'appliquer l'article 15 de la loi fédérale sur l'expropriation, du 29 mars 2006.
+Art. 3 (2) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2009.
 
 RSG
@@ -58,6 +63,11 @@ Entrée en vigueur
 
 01.01.2011
 
+25.04.2012
+
+02.05.2012
+
 Modifications :
 1. n. : rectification selon 7C/1, B 2 05 et 140, E 2 05 (cons.)
 n.t. : rectification selon 7C/1, B 2 05 et 140, E 2 05 (intitulé, 1 phr. 1)
+2. n. : 1/e, ( d. : 2 >> 3) 2
