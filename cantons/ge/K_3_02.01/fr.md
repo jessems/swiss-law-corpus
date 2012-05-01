@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2011-10-20"
-source: "https://www.lexfind.ch/tolv/178727/fr"
+version: "2012-05-02"
+source: "https://www.lexfind.ch/tolv/178728/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -46,6 +46,7 @@ b) les autres professionnels de la santé :
 – infirmiers,
 – logopédistes,
 – opticiens,
+– optométristes,(8)
 – ostéopathes,
 – physiothérapeutes,
 – podologues,
@@ -57,7 +58,7 @@ b) les autres professionnels de la santé :
 – thérapeutes en psychomotricité.(4)
 Art. 2 Autorités compétentes
 1 Les demandes d’autorisation de pratiquer l’une des professions de la santé visées à l’article 1 sont adressées à la direction générale de la santé. Celle-ci les adresse pour préavis :
-a) au pharmacien cantonal pour les professions de pharmacien, de préparateur en pharmacie, d’opticien, d’assistant-pharmacien et de droguiste;
+a) au pharmacien cantonal pour les professions de pharmacien, d'assistant-pharmacien, de droguiste, d'opticien, d'optométriste et de préparateur en pharmacie; (8)
 b) au médecin cantonal pour les autres professions de la santé.
 2 Sur préavis du médecin cantonal ou du pharmacien cantonal, le département des affaires régionales, de l’économie et de la santé (6) (ci-après : département) délivre l’autorisation de
 pratiquer, sous la forme d’un arrêté, dans les limites des compétences attestées par les diplômes produits.
@@ -99,8 +100,8 @@ un service de garde :
 santé.
 Art. 6 Formation continue
 1 En application de l’article 86 de la loi, tout professionnel de la santé doit suivre une formation continue en concertation avec son association professionnelle.
-2 Au besoin, la direction générale de la santé peut émettre des directives pour en préciser les modalités.
 
+2 Au besoin, la direction générale de la santé peut émettre des directives pour en préciser les modalités.
 Art. 7 (4)
 
 Chapitre II Locaux, inspection, information
@@ -180,8 +181,8 @@ registre de sa profession.
 Chapitre III Pharmaciens
 Art. 22(4) Titre
 Toute personne qui veut exercer la profession de pharmacien à titre indépendant, ou à titre dépendant sous sa propre responsabilité, doit être titulaire du diplôme fédéral de pharmacien
-ou d'un diplôme reconnu en vertu du droit fédéral.
 
+ou d'un diplôme reconnu en vertu du droit fédéral.
 Art. 23 Droits
 1 Sous réserve des dispositions de la loi et de ses règlements, seuls les pharmaciens inscrits ont le droit d’honorer des ordonnances pour des médicaments. Ils ont, de plus, le droit :
 a) de préparer et de remettre les médicaments au public;
@@ -262,8 +263,8 @@ administratives.(4)
 
 Chapitre IIA(4) Assistants-médecins
 Art. 29A(5) Titre
-1 L'exercice de la profession d'assistant-médecin est réservé aux personnes en possession du master en médecine ou d'un titre jugé équivalent.
 
+1 L'exercice de la profession d'assistant-médecin est réservé aux personnes en possession du master en médecine ou d'un titre jugé équivalent.
 2 Une commission désignée par la direction générale de la santé définit les titres et formations jugés équivalents au master en médecine. Elle émet des préavis non contraignants à
 l'intention du département dans le cadre de l'octroi d'autorisation de pratiquer.
 3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
@@ -422,33 +423,35 @@ Art. 58 Droits
 a) d’examiner, d’évaluer et de traiter des patients atteints dans leurs capacités de communication, souffrant de troubles du langage oral et/ou écrit ainsi que des troubles de la
 sphère ORL;
 b) de prévenir ou atténuer les conséquences handicapantes de ces troubles, tant sur le plan personnel et social que scolaire et professionnel.
-2 Dans l’exécution des traitements prescrits par les médecins traitants, les logopédistes se conforment aux directives et prescriptions de ces derniers.
 
+2 Dans l’exécution des traitements prescrits par les médecins traitants, les logopédistes se conforment aux directives et prescriptions de ces derniers.
 Art. 59(4) Lieu de pratique
 Les logopédistes inscrits ont le droit de pratiquer leur profession à titre indépendant, ou dans le cabinet d’un médecin, ou dans une institution de santé au sens de l’article 100 de la loi.
 
-Chapitre XV Opticiens
+Chapitre XV(8) Opticiens et optométristes
 Art. 60 Titre
-L'exercice de la profession d'opticien est réservé :
+1 L'exercice de la profession d'opticien est réservé :
 a) pour les opticiens du groupe a, aux titulaires du diplôme fédéral d'opticien ou d'un titre étranger reconnu par l'autorité fédérale;
 b) pour les opticiens du groupe b, aux titulaires du certificat fédéral de capacité d'opticien ou d'un titre étranger reconnu par l'autorité fédérale.
-Art. 61 Droits
-1 Sous réserve des dispositions de la loi et de ses règlements, seuls les opticiens du groupe a ont le droit :
+2 L'exercice de la profession d'optométriste est réservé aux titulaires du bachelor of science HES en optométrie ou d'un titre étranger reconnu par l'autorité fédérale. (8)
+Art. 61(8) Droits
+1 Sous réserve des dispositions de la loi et de ses règlements, seuls les opticiens du groupe a et les optométristes ont le droit :
 a) de procéder aux examens subjectifs et objectifs de la vue, ainsi que d'effectuer les tests visuels pour les permis de conduire et de navigation;
 b) de procéder à l'adaptation et à la remise des lentilles de contact;
 c) d'utiliser des instruments de mesure n'entrant pas directement en contact avec les yeux afin de dépister d'éventuels troubles ou anomalies oculaires et d'en référer aux
 médecins traitants.
-2 Sous réserve des dispositions de la loi et de ses règlements seuls les opticiens des groupes a et b ont le droit :
+2 Sous réserve des dispositions de la loi et de ses règlements , seuls les opticiens des groupes a et b et les optométristes ont le droit :
 a) de préparer, d'adapter et de remettre au public des lunettes à foyer et à verre correcteur, dits verres d'optique;
 b) d'exécuter les ordonnances des médecins;
 c) de remettre des lentilles de contact pour courte durée d'utilisation (ex. : lentilles journalières).
-3 Les opticiens n'ont pas le droit :
+3 Les opticiens et les optométristes n'ont pas le droit :
 a) de formuler un diagnostic ophtalmologique;
 b) de prescrire ou d'administrer des médicaments;
 c) de modifier les ordonnances médicales sans l'accord des médecins;
 d) de donner les soins d'urgence.
-Art. 62 Devoirs
-Lorsqu’ils soupçonnent ou constatent la présence de symptômes ou de signes de pathologie oculaire, les opticiens doivent diriger leurs clients vers un médecin ophtalmologue.
+Art. 62(8) Devoirs
+Lorsqu'ils soupçonnent ou constatent la présence de symptômes ou de signes de pathologie oculaire, les opticiens et les optométristes doivent diriger leurs clients vers un médecin
+ophtalmologue.
 
 Chapitre XVI Ostéopathes
 Art. 63(4) Titre
@@ -504,11 +507,11 @@ compétente et qui ont suivi une formation postgraduée reconnue en psychologie 
 2 Une commission, désignée par la direction générale de la santé, définit les titres et formations jugés équivalents, ainsi que les formations postgraduées exigées pour les
 spécialisations visées à l'alinéa 1. Cette commission émet des préavis non contraignants à l'intention du département dans le cadre de l'octroi d'autorisation de pratiquer.(5)
 3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010. (5)
+
 Art. 72 Droits
 1 Sous réserve des dispositions de la loi et de ses règlements, les psychologues inscrits ont le droit :
 a) de mener des actions de prévention;
 b) de procéder à des évaluations à l’aide de tests psychologiques;
-
 c) de traiter les états de souffrance et les troubles psychiques par des méthodes psychologiques.
 2 Les psychologues inscrits n’ont pas le droit :
 a) de formuler un diagnostic médical;
@@ -594,10 +597,10 @@ Chapitre XXIII Techniciens en radiologie médicale
 Art. 82 Titre
 L’exercice de la profession de technicien en radiologie médicale est réservé aux titulaires des diplômes de technicien en radiologie médicale délivrés par une école suisse ou étrangère,
 reconnus par l’autorité fédérale compétente.
+
 Art. 83 Droits
 1 La profession de technicien en radiologie médicale ne peut être exercée qu'à titre dépendant sous la responsabilité d’un médecin inscrit. (4)
 2 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur diplôme, les techniciens en radiologie médicale inscrits ont le
-
 droit :
 a) de documenter et de procurer aux médecins les informations nécessaires pour établir un diagnostic (images, acquisition de données anatomophysiologiques diverses);
 b) de réaliser de manière autonome ou en collaboration avec le médecin, les examens et les traitements en radiologie médicale (radiodiagnostic, médecine nucléaire, radiooncologie);
@@ -664,6 +667,8 @@ a. : 3/1e, 4/3, 7, 42, chap. XXV du titre III, 85A, 85B, 85C, 85D, 89
 5. n. : 71/3; n.t. : 29A, 30, 38, 40, 71/2
 6. n.t. : rectification selon 7C/1, B 2 05 (2/2)
 7. n.t. : 31
+8. n.t. : 1/b, 2/1a, chap. XV du titre III, 61, 62;
+n. : 60/2
 
 13.09.2006 21.09.2006
 13.06.2007 01.07.2007
@@ -673,3 +678,4 @@ a. : 3/1e, 4/3, 7, 42, chap. XXV du titre III, 85A, 85B, 85C, 85D, 89
 10.03.2010 01.06.2010
 18.05.2010 18.05.2010
 12.10.2011 20.10.2011
+25.04.2012 02.05.2012
