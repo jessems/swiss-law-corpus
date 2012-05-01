@@ -4,8 +4,8 @@ sr: "946.231.169.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/295"
 title: "Ordinanza del 13 maggio 2009 che istituisce provvedimenti nei confronti della Somalia"
 lang: "it"
-version: "2011-08-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20110823/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20110823-it-pdf-a.pdf"
+version: "2012-05-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/295/20120502/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-295-20120502-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Somalia
 
 946.231.169.4
 
-del 13 maggio 2009 (Stato 23 agosto 2011)
+del 13 maggio 2009 (Stato 2 maggio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb)
@@ -234,12 +234,12 @@ Allegato5
 Persone fisiche, imprese e organizzazioni alle quali si applicano
 i provvedimenti di cui agli articoli 1, 2 e 4
 Abbreviazioni
-DOB («Date of birth»)
+DOB (date of birth)
 Nato il: data di nascita, comprese altre date possibili
 alt DOB: data di nascita alternativa
-POB («Place of birth»)
+POB (place of birth)
 Luogo di nascita: luogo di nascita, compresi altri luoghi possibili
-a.k.a. (a.k.a. = «also known as»)
+a.k.a. (also known as)
 Alias: alias (noto anche sotto il nome o i nomi di)
 Nationality
 Nazionalità: indica la cittadinanza/nazionalità
@@ -249,7 +249,7 @@ Cittadino
 Passport no.
 N. di passaporto: numero/i di passaporto
 ID Card no.
-N. nazionale d’identificazione: numero di carta d’identità, d’assicurazione sociale,
+N. nazionale d’identificazione: numero di carta d’identità, d’assicurazione sociale
 ecc.
 Place of issue
 Luogo di emissione
@@ -261,8 +261,8 @@ illegale) dell’interessato
 alt. Location: indirizzo alternativo
 5
 
-Nuovo testo giusta il n. I dell'O del DFE del 19 ago. 2011, in vigore dal 23 ago 2011
-(RU 2011 3915).
+Nuovo testo giusta il n. I dell'O del DFE del 27 apr. 2012, in vigore dal 2 mag. 2012
+(RU 2012 2547).
 
 5
 
@@ -274,7 +274,7 @@ Other information
 Altre informazioni: dati supplementari, in aggiunta a quelli riportati nelle altre
 categorie.
 
-A. Elenco delle persone fisiche (10 persone)
+A. Elenco delle persone fisiche (11 persone)
 Yasin Ali Baynah
 a.k.a.: ALI, Yasin Baynah; a.k.a.: ALI, Yassin Mohamed; a.k.a.: BAYNAH,
 Yasin; a.k.a.: BAYNAH, Yassin; a.k.a.: BAYNAX, Yasiin Cali; a.k.a.: BEENAH,
@@ -302,6 +302,10 @@ Fuad Khalaf; aka: Fuad Shongale; a.k.a.: Fuad Shongole; a.k.a.: Fuad Shangole;
 a.k.a.: Fuad Songale; a.k.a.: Fouad Shongale; a.k.a.: Fuad Muhammad Khalaf
 Shongole; Nationality: Somali; Location: Mogadishu, Somalia; alt. Location:
 Somalia.
+Bashir Mohamed Mahamoud
+a.k.a.: Bashir Mohamed Mahmoud; a.k.a.: Bashir Mahmud Mohammed; a.k.a.:
+Bashir Mohamed Mohamud; a.k.a.: Bashir Mohamed Mohamoud; a.k.a.: Bashir
+Yare; a.k.a.: Bashir Qorgab; a.k.a.: Gure Gap; a.k.a.: «Abu Muscab»; a.k.a.:
 
 6
 
@@ -309,10 +313,6 @@ Provvedimenti nei confronti della Somalia
 
 946.231.169.4
 
-Bashir Mohamed Mahamoud
-a.k.a.: Bashir Mohamed Mahmoud; a.k.a.: Bashir Mahmud Mohammed; a.k.a.:
-Bashir Mohamed Mohamud; a.k.a.: Bashir Mohamed Mohamoud; a.k.a.: Bashir
-Yare; a.k.a.: Bashir Qorgab; a.k.a.: Gure Gap; a.k.a.: «Abu Muscab»; a.k.a.:
 «Qorgab»; DOB: circa 1979–1982; alt. DOB: 1982; Nationality: Somali; Location: Mogadishu, Somalia.
 Mohamed Sa’id
 a.k.a.: «Atom»; a.k.a.: Mohamed Sa’id Atom; a.k.a.: Mohamed Siad Atom; DOB:
@@ -320,34 +320,36 @@ circa 1966; POB: Galgala, Somalia; Location: Galgala, Somalia; alt. Location:
 Badhan, Somalia.
 Fares Mohammed Mana’a
 a.k.a.: Faris Mana’a; a.k.a.: Fares Mohammed Manaa; DOB: 8 February 1965;
-POB: Sadah, Yemen; Passport No.: 00514146; Place of Issue: Sanaa, Yemen; ID
-Card No.: 1417576; Place of Issue: Al-Amana, Yemen; Date of Issue: 7 January
+POB: Sadah, Yemen; Passport no.: 00514146; Place of Issue: Sanaa, Yemen; ID
+Card no.: 1417576; Place of Issue: Al-Amana, Yemen; Date of Issue: 7 January
 1996.
 Hassan Mahat Omar
 a.k.a.: Hassaan Hussein Adam; a.k.a.: Hassane Mahad Omar; a.k.a.: Xassaan
 Xuseen Adan; a.k.a.: Asan Mahad Cumar; a.k.a.: Abu Salman; a.k.a.: Abu Salmaan; a.k.a.: Sheikh Hassaan Hussein; DOB: 10 April 1979; POB: Garissa, Kenya;
-Nationality: Possibly Ethiopian; Passport No.: A1180173 ( Kenya), exp. 20 Aug
-2017; ID Card No.: 23446085 Location: Nairobi, Kenya.
+Nationality: Possibly Ethiopian; Passport no.: A1180173 ( Kenya), exp. 20 Aug
+2017; ID Card no.: 23446085 Location: Nairobi, Kenya.
 Omar Hammami
 a.k.a.: Abu Maansuur Al-Amriki; a.k.a.: Abu Mansour Al-Amriki; a.k.a.: Abu
 Mansuur Al-Amriki; a.k.a.: Umar Hammami; a.k.a.: Abu Mansur Al-Amriki;
 DOB: 6 May 1984; POB: Alabama, United States; Nationality: United States; alt.
-Nationality: also believed to hold Syrian nationality; Passport No.: 403062567
-(US); ID Card No.: 423-31-3021 (US Social Security Number); Location: Somalia.
+Nationality: also believed to hold Syrian nationality; Passport no.: 403062567
+(US); ID Card no.: 423-31-3021 (US Social Security Number); Location: Somalia.
 Lived in Egypt in 2005 and moved to Somalia in 2009; Other information: Married to a Somali woman.
+Jim’ale, Ali Ahmed Nur
+a.k.a.: JIM’ALE, Ahmed Ali; a.k.a.: JIM’ALE, Ahmad Nur Ali; a.k.a.: JIM’ALE,
+Sheikh Ahmed; a.k.a.: JIM’ALE, Ahmad Ali; a.k.a.: JIM’ALE, Shaykh Ahmed
+Nur; DOB: 1954; POB: Eilbur, Somalia; Nationality: Somalia; alt. Nationality:
+Djibouti; Passport no.: A0181988 (Somalia), exp. 23 January 2011; Location:
+Djibouti, Republic of Djibouti.
 
 B. Elenco delle imprese e organizzazioni (1 organizzazione)
 AL-SHABAAB
-a.k.a.: AL-SHABAB; a.k.a.: SHABAAB; a.k.a.: THE YOUTH; a.k.a.:
-MUJAHIDIN AL-SHABAAB MOVEMENT; a.k.a.: MUJAHIDEEN YOUTH
-MOVEMENT; a.k.a.: MUJAHIDIN YOUTH MOVEMENT; a.k.a.: MYM; a.k.a.:
-HARAKAT SHABAB AL-MUJAHIDIN; a.k.a.: HIZBUL SHABAAB; a.k.a.:
-HISB’UL SHABAAB; a.k.a.: AL-SHABAAB AL-ISLAMIYA; a.k.a.: YOUTH
-WING; a.k.a.: AL-SHABAAB AL-ISLAAM; a.k.a.: AL-SHABAAB AL-JIHAAD;
-a.k.a.: THE UNITY OF ISLAMIC YOUTH; a.k.a.: HARAKAT AL-SHABAAB
-AL-MUJAAHIDIIN; a.k.a.: HARAKATUL SHABAAB AL MUJAAHIDIIN;
-a.k.a.: MUJAAHIDIIN YOUTH MOVEMENT; Location: Somalia.
-
+a.k.a.: AL-SHABAB; a.k.a.: SHABAAB; a.k.a.: THE YOUTH; a.k.a.: MUJAHIDIN
+AL-SHABAAB MOVEMENT; a.k.a.: MUJAHIDEEN YOUTH MOVEMENT; a.k.a.:
+MUJAHIDIN YOUTH MOVEMENT; a.k.a.: MYM; a.k.a.: HARAKAT SHABAB ALMUJAHIDIN; a.k.a.: HIZBUL SHABAAB; a.k.a.: HISB’UL SHABAAB; a.k.a.: ALSHABAAB AL-ISLAMIYA; a.k.a.: YOUTH WING; a.k.a.: AL-SHABAAB ALISLAAM; a.k.a.: AL-SHABAAB AL-JIHAAD; a.k.a.: THE UNITY OF ISLAMIC
+YOUTH; a.k.a.: HARAKAT AL-SHABAAB AL-MUJAAHIDIIN; a.k.a.:
+HARAKATUL SHABAAB AL MUJAAHIDIIN; a.k.a.: MUJAAHIDIIN YOUTH
+MOVEMENT; Location: Somalia.
 7
 
 946.231.169.4
