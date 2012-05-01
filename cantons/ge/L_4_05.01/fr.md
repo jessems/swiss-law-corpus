@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.01"
 title: "Règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2011-11-15"
-source: "https://www.lexfind.ch/tolv/172245/fr"
+version: "2012-05-02"
+source: "https://www.lexfind.ch/tolv/172246/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31125"
 format: "pdf"
 ---
@@ -319,14 +319,16 @@ réhabilitation, mais en tous les cas avant l'ouverture du chantier.
 3 La décision du département est notifiée au requérant. Elle n'est pas publiée.
 4 Au terme des travaux, un dossier de pièces justificatives est remis au département. Il est accompagné d'un rapport final et d'un dossier documentaire détaillé, comprenant notamment
 un reportage photographique (état des lieux avant et après les travaux). (16)
-5 La subvention est versée après contrôle, par le département, de la conformité des travaux exécutés au projet soumis lors de la demande et après vérification des factures qui s'y
-rapportent.
+5 Les propriétaires qui ne communiquent pas au département les pièces justificatives dans un délai d'un an après en avoir été requis sont réputés renoncer au versement de la
+subvention.(25)
+6 La subvention est versée après contrôle, par le département, de la conformité des travaux exécutés au projet soumis lors de la demande et après vérification des factures qui s'y
+rapportent.(25)
 Art. 39E (15) Autre subvention
 L'octroi d'une subvention au sens des articles 42A à 42H de la loi exclut, en principe, le bénéfice de celle instituée par l'article 22 de ladite loi.
 Art. 39F(15) Compte rendu
 La commission établit chaque année à l'intention du Conseil d'Etat un rapport sur son activité durant l'exercice écoulé.
 
-Section 7 Dispositions finales et transitoires
+Chapitre III Dispositions finales et transitoires
 Art. 40 Clause abrogatoire
 Le règlement d’application de la loi pour la conservation des monuments et la protection des sites, du 25 juillet 1962, est abrogé.
 Art. 41 Entrée en vigueur
@@ -403,10 +405,12 @@ Entrée en vigueur
 18.05.2010
 06.04.2011
 15.11.2011
+25.04.2012
 
 18.05.2010
 14.04.2011
 15.11.2011
+02.05.2012
 
 Modifications :
 1. n.t. : 5/2d, 21/1 phr. 1, 22-23
@@ -439,3 +443,4 @@ a. : 4/2, 4/5, 8
 22. n.t. : rectification selon 7C/1, B 2 05 (1/a, 2 (note), 2, 31/1)
 23. n.t. : 15
 24. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 31/1)
+25. n. : (d. : 39D/5 >> 39D/6) 39D/5
