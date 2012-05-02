@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "de"
-version: "2011-05-12"
-source: "https://www.lexfind.ch/tolv/29702/de"
+version: "2012-05-03"
+source: "https://www.lexfind.ch/tolv/29704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "pdf"
 ---
 
 612.21
 Verordnung
-vom 17. Mai 2011
+vom 8. Mai 2012
 
 über die massgebenden Beträge gemäss der letzten
 Staatsrechnung
@@ -21,12 +21,12 @@ gestützt auf die Artikel 45 und 46 der Verfassung des Kantons Freiburg
 vom 16. Mai 2004;
 gestützt auf die Artikel 141 und 198 Abs. 2 des Grossratsgesetzes vom 6.
 September 2006;
-gestützt auf den Artikel 134b des Gesetzes vom 6. April 2001 über die
+gestützt auf Artikel 134b des Gesetzes vom 6. April 2001 über die
 Ausübung der politischen Rechte;
 gestützt auf die Artikel 30, 43 und 44 des Gesetzes vom 25. November
 1994 über den Finanzhaushalt des Staates;
-gestützt auf das Dekret vom 11. Mai 2011 zur Staatsrechnung des Kantons
-Freiburg für das Jahr 2010;
+gestützt auf das Dekret vom 2. Mai 2012 zur Staatsrechnung des Kantons
+Freiburg für das Jahr 2011;
 in Erwägung:
 Die Gesamtausgaben oder der Gesamtaufwand der Staatsrechnung dienen
 laut der Kantonsverfassung und den oben genannten Gesetzen als
@@ -47,7 +47,7 @@ beschliesst:
 
 612.21
 
-Beträge gemäss der letzten Staatsrechnung – V
+Massgebende Beträge gemäss der letzten Staatsrechnung – V
 
 Art. 1
 Für die Berechnung der Beträge nach Artikel 2 ist die Staatsrechnung
@@ -55,8 +55,8 @@ massgebend, die vom Grossen Rat vor der Annahme des Gesetzes- oder
 Dekretsentwurfs durch den Staatsrat oder vor dem Entscheid des Staatsrats
 genehmigt worden ist.
 Art. 2
-Auf der Grundlage der Staatsrechnung 2010 des Kantons Freiburg, die vom
-Grossen Rat am 11. Mai 2011 genehmigt worden ist, gelten die folgenden
+Auf der Grundlage der Staatsrechnung 2011 des Kantons Freiburg, die vom
+Grossen Rat am 2. Mai 2012 genehmigt worden ist, gelten die folgenden
 massgebenden Beträge:
 Rechtsgrundlagen
 
@@ -64,10 +64,12 @@ Satz
 
 Bezugsgrundlage
 
-Massgebende Beträge
+Massgebende
+Beträge
 Fr.
 
-Verfassung des Kantons Freiburg vom 16. Mai 2004 (Art. 45 und 46)
+Verfassung des Kantons Freiburg vom 16. Mai 2004
+(Art. 45 und 46)
 – obligatorisches
 Finanzreferendum
 
@@ -75,9 +77,7 @@ Finanzreferendum
 
 Gesamtausgaben 1)
 
->
-
-34 372 130.92
+> 37 091 118
 
 – fakultatives
 Finanzreferendum
@@ -88,10 +88,11 @@ Gesamtausgaben 1)
 
 >
 
-8 593 032.73
+9 272 780
 
 Grossratsgesetz vom 6. September 2006 (Art. 141)
-– einmalige Ausgaben
+– einmalige
+Ausgaben
 
 >⅛%
 
@@ -99,7 +100,7 @@ Gesamtausgaben 1)
 
 >
 
-4 296 516.36
+4 636 390
 
 – wiederkehrende
 Ausgaben
@@ -110,15 +111,17 @@ Gesamtausgaben 1)
 
 >
 
-859 303.27
+927 278
 
-– Einnahmenreduktionen > ⅛ %
+– Einnahmenreduktionen
+
+>⅛%
 
 Gesamtausgaben 1)
 
 >
 
-4 296 516.36
+4 636 390
 
 Gesetz vom 6. April 2001 über die Ausübung der politischen Rechte
 (Art. 134b)
@@ -130,13 +133,13 @@ Gesamtausgaben 1)
 
 >
 
-1 718 606.54
+1 854 556
 
 2
 
 612.21
 
-Beträge gemäss der letzten Staatsrechnung – V
+Massgebende Beträge gemäss der letzten Staatsrechnung – V
 
 Rechtsgrundlagen
 
@@ -144,18 +147,17 @@ Satz
 
 Bezugsgrundlage
 
-Massgebende Beträge
+Massgebende
+Beträge
 Fr.
 
 Gesetz vom 25. November 1994 über den Finanzhaushalt des Staates
 – Art. 30:
-Verpflichtungskredit
-für
-Investitionsausgaben,
-Ausgaben für Umbau
-und Renovierung
-sowie für
-Investitionsbeiträge
+Verpflichtungskredit für Investitionsausgaben,
+Ausgaben für
+Umbau und
+Renovierung sowie
+für Investitionsbeiträge
 
 >⅛%
 
@@ -163,20 +165,18 @@ Gesamtausgaben 1)
 
 >
 
-4 296 516.36
-
  Erwerb und
 Veräusserung von
 Vermögenswerten
-des Finanzvermögens > ½ %
+des Finanz>½%
+vermögens
 
 Gesamtaufwand 2)
 
->
+> 17 222 257
 
-16 089 879.15
-
- weitere finanzielle
+ weitere
+finanzielle
 Befugnisse
 
 > 0,2 ‰
@@ -185,31 +185,31 @@ Gesamtaufwand 2)
 
 >
 
-643 595.16
-
  Erwerb und
 Veräusserung von
 Vermögenswerten
-des Finanzvermögens  ½ %
+des Finanz½%
+vermögens
 
 Gesamtaufwand 2)
 
-
+ 17 222 257
 
-16 089 879.15
-
- weitere finanzielle
+ weitere
+finanzielle
 Befugnisse
 
 Gesamtaufwand 2)
 
 
 
-643 595.16
+4 636 390
 
 – Art. 43: finanzielle
 Befugnisse des
 Grossen Rates
+
+688 890
 
 – Art. 44: finanzielle
 Befugnisse des
@@ -217,20 +217,24 @@ Staatsrates
 
  0,2 ‰
 
-1) Gesamtausgaben
-
-der Verwaltungsrechnung 2010: Seite 4 des Sonderdrucks zur
-Staatsrechnung 2010 des Kantons Freiburg.
-2) Gesamtaufwand der Laufenden Rechnung 2010: Seite 4 des Sonderdrucks zur
-Staatsrechnung 2010 des Kantons Freiburg.
+688 890
 
 3
 
-Beträge gemäss der letzten Staatsrechnung – V
+Massgebende Beträge gemäss der letzten Staatsrechnung – V
 
 612.21
 
+1) Gesamtausgaben 2011: Seite 1 des Sonderdrucks zur Staatsrechnung 2011 des
+
+Kantons Freiburg.
+
+2) Gesamtaufwand
+
+der Erfolgsrechnung 2011: Seite 1 des Sonderdrucks zur
+Staatsrechnung 2011 des Kantons Freiburg.
+
 Art. 3
-Diese Verordnung wird rückwirkend auf den 12. Mai 2011 in Kraft gesetzt.
+Diese Verordnung wird rückwirkend auf den 3. Mai 2012 in Kraft gesetzt.
 
 4
