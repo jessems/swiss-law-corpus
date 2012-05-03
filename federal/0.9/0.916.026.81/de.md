@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2011-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20111201-de-pdf-a.pdf"
+version: "2012-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20120504/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20120504-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. Dezember 2011)
+(Stand am 4. Mai 2012)
 
 Die Schweizerische Eidgenossenschaft,
 im Folgenden «Schweiz» genannt, und
@@ -424,41 +424,42 @@ Anlage 3
 Ausnahmeregelungen
 Anlage 4
 Liste der Drittländer
-Handel mit Weinbauerzeugnissen
+Betreffend den Handel mit Weinbauerzeugnissen
 Anlage 1
-Verzeichnis der Rechtsakte über Weinbauerzeugnisse
-gemäss Artikel 4
-Geschützte Namen gemäss Artikel 6
+Weinbauerzeugnisse gemäss Artikel 2
 Anlage 2
+In Artikel 3 Buchstaben a und b genannte besondere
+Bestimmungen
 Anlage 3
-Anhang betreffend Artikel 6 und 25
+Verzeichnisse der Rechtsakte und technischen Vorschriften
+für Weinbauerzeugnisse gemäss Artikel 4
+Geschützte Namen gemäss Artikel 5
 Anlage 4
-Anhang betreffend Artikel 2
 Anlage 5
-In Artikel 3 Buchstaben a und b genannte besondere Bestimmungen
+Bedingungen und Verfahren gemäss Artikel 8 Absatz 9
+und Artikel 25 Absatz 1 Buchstabe b
 Über die gegenseitige Anerkennung und den Schutz der Bezeichnungen im
 Sektor Spirituosen und aromatisierte weinhaltige Getränke
 Anlage 1
-Geschützte Bezeichnungen für Spirituosen mit Ursprung in der
-Gemeinschaft
+Geografische Angaben für Spirituosen mit Ursprung
+in der Europäischen Union
 Anlage 2
-Geschützte Bezeichnungen für Spirituosen mit Ursprung in der
-Schweiz
+Geschützte Bezeichnungen für Spirituosen mit Ursprung
+in der Schweiz
 Anlage 3
 Geschützte Bezeichnungen für aromatisierte Getränke mit
 Ursprung in der Gemeinschaft
 Anlage 4
 Geschützte Bezeichnungen für aromatisierte Getränke mit
 Ursprung in der Schweiz
-Anhang betreffend Artikel 2
 Anlage 5
 Landwirtschaftliche Erzeugnisse und Lebensmittel aus ökologischem
 Landbau
 Anlage 1
 Verzeichnis der Rechtsvorschriften gemäss Artikel 3, die
 landwirtschaftliche Erzeugnisse und Lebensmittel aus ökologischem Landbau betreffen
-Durchführungsvorschriften
 Anlage 2
+Durchführungsvorschriften
 Anerkennung der Kontrolle der Konformität mit den Vermarktungsnormen
 für frisches Obst und Gemüse
 Anlage
@@ -2023,9 +2024,7 @@ Landwirtschaft vom 31. März 2011, in Kraft seit 1. April 2011 (AS 2011 1613).
 Die Grundbeträge, auf die sich der Abbau der Ausfuhrsubventionen gründete, wurden in
 gemeinsamem Einvernehmen der Parteien auf der Grundlage der Differenz der voraussichtlich zum Zeitpunkt des Inkrafttretens des Abkommens geltenden institutionellen
 Milchpreise einschliesslich der Zulage für die zu Käse verarbeitete Milch berechnet und
-anhand der für die Herstellung der betreffenden Käse erforderlichen Milchmenge
-ermittelt, wobei der Betrag, um den die Zölle durch die Gemeinschaft gesenkt wurden, in
-Abzug gebracht wird, ausgenommen beim unter ein Kontingent fallenden Käse.
+anhand der für die Herstellung der betreffenden Käse erforderlichen Milchmenge ermittelt, wobei der Betrag, um den die Zölle durch die Gemeinschaft gesenkt wurden, in Abzug gebracht wird, ausgenommen beim unter ein Kontingent fallenden Käse.
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -3759,11 +3758,11 @@ Angleichung der Rechtsvorschriften
 56
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2010 des Gemischten Ausschusses für
-Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011 (AS 2011
-471).
+Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011
+(AS 2011 471).
 Fassung gemäss Art. 2 des Beschlusses Nr. 2/2010 des Gemischten Ausschusses für
-Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011 (AS 2011
-471).
+Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011
+(AS 2011 471).
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -3965,8 +3964,8 @@ Entscheidung 81/675/EWG der Kommission vom 28. Juli 1981 zur Feststellung, dass 
 vom 29.8.1981, S. 26).
 
 Fassung gemäss Art. 3 des Beschlusses Nr. 2/2010 des Gemischten Ausschusses für
-Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011 (AS 2011
-471).
+Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011
+(AS 2011 471).
 Jeder Verweis auf einen Rechtsakt ist – sofern nicht anders angegeben – als Verweis auf
 die vor dem 31. Juli 2010 zuletzt geänderte Fassung des betreffenden Rechtsakts zu verstehen.
 
@@ -4130,8 +4129,8 @@ E-Mail: meb@pdir.dk
 41
 
 Fassung gemäss Art. 3 des Beschlusses Nr. 2/2010 des Gemischten Ausschusses für
-Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011 (AS 2011
-471).
+Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011
+(AS 2011 471).
 
 63
 
@@ -4387,15 +4386,14 @@ S. 13)
 43
 
 Fassung gemäss Art. 3 des Beschlusses Nr. 2/2010 des Gemischten Ausschusses für
-Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011 (AS 2011
-471).
+Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011
+(AS 2011 471).
 Jeder Verweis auf einen Rechtsakt ist – sofern nicht anders angegeben – als Verweis auf
 die vor dem 31. Juli 2010 zuletzt geänderte Fassung des betreffenden Rechtsakts zu verstehen.
 
 69
 
 0.916.026.81
-
 –
 –
 –
@@ -4510,8 +4508,8 @@ Vereinigte Staaten von Amerika
 72
 
 Fassung gemäss Art. 3 des Beschlusses Nr. 2/2010 des Gemischten Ausschusses für
-Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011 (AS 2011
-471).
+Landwirtschaft vom 13. Dez. 2010, in Kraft für die Schweiz seit 1. Jan. 2011
+(AS 2011 471).
 Die Anerkennung basiert bezüglich der Feldbesichtigung der Samenträgerbestände und
 der Saatgutkontrollen auf der Entscheidung 2003/17/EG des Rates (ABl. L 8 vom
 14.1.2003, S. 10) sowie bezüglich der Kontrolle der Sortenerhaltungszüchtung auf der
@@ -4520,42 +4518,46 @@ Entscheidung 2005/834/EG des Rates (ABl. L 312 vom 29.11.2005, S. 41). Für Norw
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-Anhang 7
+Anhang 746
 
-Handel mit Weinbauerzeugnissen
+Betreffend den Handel mit Weinbauerzeugnissen
 Art. 1
-Die Parteien kommen überein, auf der Grundlage der Nichtdiskriminierung und der
-Gegenseitigkeit, den Handel mit Weinbauerzeugnissen mit Ursprung in ihren Hoheitsgebieten nach den Bestimmungen dieses Anhangs zu erleichtern und zu fördern.
-Art. 246
-Dieser Anhang gilt für Weinbauerzeugnisse, die in den Rechtsvorschriften gemäss
-Anlage 4 definiert sind.
+
+Ziele
+
+Die Parteien kommen überein, den Handel mit Weinbauerzeugnissen mit Ursprung
+in ihren Hoheitsgebieten nach den Bestimmungen dieses Anhangs auf der Grundlage
+der Nichtdiskriminierung und der Gegenseitigkeit zu erleichtern und zu fördern.
+Art. 2
+
+Geltungsbereich
+
+Dieser Anhang gilt für die Weinbauerzeugnisse, die in den in Anlage 1 aufgeführten
+Rechtsvorschriften definiert sind.
 Art. 3
-Im Sinne dieses Anhangs sind, vorbehaltlich anderslautender Angaben in diesem
-Anhang:
-a)47 «Weinbauerzeugnis mit Ursprung in», gefolgt vom Namen einer der Parteien: ein Erzeugnis im Sinne von Artikel 2, das gemäss den Bestimmungen
+
+Begriffsbestimmungen
+
+Im Sinne dieses Anhangs gelten vorbehaltlich anderslautender Angaben in diesem
+Anhang folgende Begriffsbestimmungen:
+(a) «Weinbauerzeugnis mit Ursprung in», gefolgt vom Namen einer der Parteien: ein Erzeugnis im Sinne von Artikel 2, das gemäss den Bestimmungen
 dieses Anhangs im Gebiet der betreffenden Partei aus Weintrauben bereitet
-worden ist, die in diesem Gebiet oder in einem in Anlage 5 definierten Gebiet geerntet wurden.
-b)48 «geografische Angabe»: jede Angabe im Sinne von Artikel 22 des Übereinkommens über handelsbezogene Aspekte der Rechte des geistigen Eigentums im Anhang zum Übereinkommen zur Errichtung der Welthandelsorganisation49 (nachstehend «TRIPS-Übereinkommen» genannt), einschliesslich
+worden ist, die vollständig in diesem Gebiet oder in einem in Anlage 2 definierten Gebiet geerntet wurden;
+(b) «geografische Angabe»: jede Angabe im Sinne von Artikel 22 des Übereinkommens über handelsbezogene Aspekte der Rechte des geistigen Eigentums im Anhang zum Übereinkommen zur Errichtung der Welthandelsorganisation47 (nachstehend «TRIPS-Übereinkommen» genannt), einschliesslich
 einer Ursprungsbezeichnung, die gemäss den Rechts- oder Verwaltungsvorschriften einer Partei zum Zweck der Bezeichnung und Aufmachung eines in Artikel 2 genannten Weinbauerzeugnisses anerkannt ist, das seinen
-Ursprung im Gebiet dieser Partei oder in einem in Anlage 5 definierten Gebiet hat.
-c)
-
-46
-
-47
-48
-49
-
-«traditioneller Begriff»: ein traditionell verwendeter Name, der sich insbesondere auf die Erzeugungsmethode oder die Qualität, die Farbe oder die Art
-eines in Artikel 2 genannten Weinbauerzeugnisses bezieht und der in den
+Ursprung im Gebiet dieser Partei oder in einem in Anlage 2 definierten Gebiet hat;
+(c) «traditioneller Begriff»: ein traditionell verwendeter Name, der insbesondere
+auf die Erzeugungsmethode oder die Qualität, die Farbe oder die Art eines in
+Artikel 2 genannten Weinbauerzeugnisses Bezug nimmt und der in den
 Rechts- und Verwaltungsvorschriften einer Partei zum Zweck der Bezeichnung und Aufmachung eines solchen Erzeugnisses anerkannt ist, das seinen
 Ursprung im Gebiet dieser Partei hat;
+(d) «geschützter Name»: eine geografische Angabe oder ein traditioneller Begriff gemäss Buchstabe b bzw. c, die auf Grund dieses Anhangs geschützt
+sind;
+46
+47
 
-Fassung gemäss Art. 1 Ziff. 7 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens,
-in Kraft seit 1. Juni 2009 (AS 2009 4925).
-Fassung gemäss Art. 1 Ziff. 1 Bst. a des Beschlusses Nr. 1/2009 des Gemischten Ausschusses für Landwirtschaft vom 9. Dez. 2009, in Kraft seit 1. Aug. 2010 (AS 2010 793).
-Fassung gemäss Art. 1 Ziff. 1 Bst. b des Beschlusses Nr. 1/2009 des Gemischten Ausschusses für Landwirtschaft vom 9. Dez. 2009, in Kraft seit 1. Aug. 2010 (AS 2010 793).
+Fassung gemäss Art. 1 des Beschlusses Nr. 1/2012 des Gemischten Ausschusses für
+Landwirtschaft vom 3. Mai 2012, in Kraft seit 4. Mai 2012 (AS 2012 3263).
 SR 0.632.20 Anhang 1.C
 
 73
@@ -4564,297 +4566,414 @@ SR 0.632.20 Anhang 1.C
 
 Landwirtschaft
 
-d)
-
-«geschützte Bezeichnung»: eine geographische Angabe oder ein traditioneller Begriff gemäss Buchstaben b bzw. c, die auf Grund dieses Anhangs geschützt sind;
-
-e)
-
-«Bezeichnung»: die Namen, die auf der Etikettierung, in den Begleitpapieren beim Transport, in den Geschäftspapieren, insbesondere den Rechnungen und Lieferscheinen, sowie in der Werbung für ein in Artikel 2 genanntes
+(e) «Bezeichnung»: die Namen, die auf der Etikettierung, in den Begleitpapieren beim Transport, in den Geschäftspapieren, insbesondere den Rechnungen und Lieferscheinen, sowie in der Werbung für ein in Artikel 2 genanntes
 Weinbauerzeugnis verwendet werden;
-
-f)
-
-«Etikettierung»: alle Bezeichnungen und anderen Begriffe, Zeichen, Muster
+(f) «Etikettierung»: alle Bezeichnungen und anderen Begriffe, Zeichen, Muster
 oder Handelsmarken, die der Unterscheidung eines in Artikel 2 genannten
 Weinbauerzeugnisses dienen und die auf demselben Behältnis, einschliesslich seines Verschlusses, des Schildchens am Behältnis oder des Überzugs
 des Flaschenhalses, erscheinen;
-
-g)
-
-«Aufmachung»: die Namen, die auf den Behältnissen, einschliesslich ihres
+(g) «Aufmachung»: die Namen, die auf den Behältnissen, einschliesslich ihres
 Verschlusses, auf der Etikettierung und auf der Verpackung verwendet werden;
-
-h)
-
-«Verpackung»: die schützenden Umhüllungen, wie Einschlagpapier, Strohhülsen aller Art, Kartons und Kisten, die zum Transport eines oder mehrerer
+(h) «Verpackung»: die schützenden Umhüllungen, wie Einschlagpapier, Strohhülsen aller Art, Kartons und Kisten, die zum Transport eines oder mehrerer
 Behältnisse und/oder zu ihrer Feilbietung im Hinblick auf den Verkauf an
-den Endverbraucher verwendet werden.
+den Endverbraucher verwendet werden;
+(i)
+
+«Vorschriften über den Handel mit Weinbauerzeugnissen»: sämtliche in diesem Anhang vorgesehenen Vorschriften;
+
+(j)
+
+«zuständige Stelle»: jede Behörde oder Dienststelle, die von einer Partei mit
+der Kontrolle der Einhaltung der Vorschriften für die Erzeugung von und
+den Handel mit Weinbauerzeugnissen beauftragt worden ist;
+
+(k) «Kontaktstelle»: die zuständige Behörde oder Dienststelle, die von einer
+Partei benannt worden ist, um für die geeigneten Verbindungen zu der Kontaktstelle der anderen Partei zu sorgen;
+(l)
+
+«ersuchende Stelle»: die von einer Partei bezeichnete zuständige Behörde,
+die ein Amtshilfeersuchen im Regelungsbereich dieses Titels stellt;
+
+(m) «ersuchte Stelle»: die von einer Partei bezeichnete zuständige Dienststelle
+oder Behörde, an die ein Amtshilfeersuchen im Regelungsbereich dieses Titels gerichtet wird;
+(n) «Zuwiderhandlungen»: alle Verstösse oder versuchten Verstösse gegen die
+Vorschriften für die Erzeugung von und den Handel mit Weinbauerzeugnissen.
 
 Titel I
 Einfuhr und Vermarktung
 Art. 4
-1. Der Handel zwischen den Parteien mit den in Artikel 2 genannten Weinbauerzeugnissen mit Ursprung in ihren jeweiligen Gebieten erfolgt gemäss den in diesem
-Anhang vorgesehenen technischen Vorschriften. Unter technischer Vorschrift werden alle in Anlage 1 genannten Vorschriften verstanden, die sich auf die Begriffsbestimmung von Weinbauerzeugnissen, auf önologische Verfahren, auf die Zusammensetzung dieser Erzeugnisse und auf ihre Beförderungs- und Vermarktungsbedingungen beziehen.
-2. Der Ausschuss kann beschliessen, die Regelungsbereiche des Absatzes 1 auszudehnen.
-3. Die Bestimmungen der in Anlage 1 genannten Rechtsakte über das Inkrafttreten
-oder die Anwendung dieser Rechtsakte gelten nicht für diesen Anhang.
-4. Die Anwendung des einzelstaatlichen oder gemeinschaftlichen Steuerrechts sowie die diesbezüglichen Kontrollmassnahmen bleiben von diesem Anhang unberührt.
 
-74
+Etikettierung, Aufmachung und Begleitpapiere
+
+(1) Der Handel zwischen den Parteien mit den in Artikel 2 genannten Weinbauerzeugnissen mit Ursprung in ihren jeweiligen Gebieten erfolgt gemäss den in diesem
+Anhang vorgesehenen technischen Vorschriften. Unter technischer Vorschrift werden alle in Anlage 3 genannten Vorschriften verstanden, die sich auf die Begriffsbestimmung von Weinbauerzeugnissen, auf önologische Verfahren, auf die Zusam74
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
+mensetzung dieser Erzeugnisse, auf ihre Begleitpapiere und auf ihre Beförderungsund Vermarktungsbedingungen beziehen.
+(2) Der Ausschuss kann beschliessen, die Definition der «technischen Vorschriften»
+gemäss Absatz 1 zu ändern.
+(3) Die Bestimmungen der in Anlage 3 genannten Rechtsakte über das Inkrafttreten
+oder die Anwendung dieser Rechtsakte gelten nicht für diesen Anhang.
+(4) Die Anwendung des einzelstaatlichen oder EU-Steuerrechts sowie die diesbezüglichen Kontrollmassnahmen bleiben von diesem Anhang unberührt.
+
 Titel II
-Gegenseitiger Schutz der Namen der in Artikel 2
-genannten Weinbauerzeugnisse
-Art. 550
-(1) Die Parteien treffen alle erforderlichen Massnahmen, um gemäss diesem Anhang den gegenseitigen Schutz der in Artikel 6 aufgeführten Namen, die zur Bezeichnung und Aufmachung der Weinbauerzeugnisse nach Artikel 2 mit Ursprung
-im Gebiet der Parteien verwendet werden, zu gewährleisten. Zu diesem Zweck setzt
-jede Partei geeignete Rechtsmittel ein, um einen wirksamen Schutz sicherzustellen
-und die Verwendung einer geografischen Angabe oder eines traditionellen Begriffs
-zur Bezeichnung eines Weinbauerzeugnisses zu verhindern, für das die betreffende
-Angabe bzw. der betreffende Begriff nicht gilt.
-(2) Vorbehaltlich der Absätze 3–8 sind die geschützten Namen einer Partei ausschliesslich den Erzeugnissen mit Ursprung im Gebiet der Partei, für die die Namen
-gelten, vorbehalten, und dürfen nur unter den Bedingungen verwendet werden, die
-in den Rechts- und Verwaltungsvorschriften dieser Partei vorgesehen sind.
-(3) Der Schutz gemäss den Absätzen 1 und 2 schliesst insbesondere jede Verwendung eines geschützten Namens für Weinbauerzeugnisse nach Artikel 2 aus, denen
-der Name nicht vorbehalten ist, auch wenn:
-–
+Gegenseitiger Schutz der Namen der in Artikel 2 genannten
+Weinbauerzeugnisse
+Art. 5
 
-der tatsächliche Ursprung des Erzeugnisses angegeben ist;
+Geschützte Namen
 
-–
+Bei Weinbauerzeugnissen mit Ursprung in der Europäischen Union und in der
+Schweiz sind folgende in Anlage 4 aufgeführten Namen geschützt:
+(a) je nach Ursprung des Weins der Name des betreffenden Mitgliedstaats der
+Europäischen Union oder der Schweiz oder Bezugnahmen auf den betreffenden Mitgliedstaat der Europäischen Union oder die Schweiz;
+(b) die besonderen Begriffe;
+(c) die Ursprungsbezeichnungen und geografischen Angaben;
+(d) die traditionellen Begriffe.
+Art. 6
 
-eine geografische Angabe in Übersetzung verwendet wird;
+Namen oder Bezugnahmen auf Mitgliedstaaten der Europäischen
+Union und die Schweiz
 
-–
-
-der Name in Verbindung mit Begriffen wie «Art», «Typ», «Fasson», «Nachahmung», «Methode» oder ähnlichen Ausdrücken angegeben wird.
-
-(4) Bei Übereinstimmung von geografischen Angaben gilt Folgendes:
-a)
-
-Stimmen zwei gemäss diesem Anhang geschützte Angaben miteinander
-überein, so werden beide Angaben geschützt, sofern der Verbraucher nicht
-hinsichtlich des tatsächlichen Ursprungs der Weinbauerzeugnisse irregeführt
-wird;
-
-b)
-
-stimmt eine gemäss diesem Anhang geschützte Angabe mit dem Namen eines geografischen Gebiets ausserhalb der Gebiete der Parteien überein, so
-darf dieser Name zur Bezeichnung und Aufmachung eines in dem betreffenden geografischen Gebiet erzeugten Weines verwendet werden, sofern diese
-Verwendung herkömmlich und üblich und vom Ursprungsland geregelt ist
-und beim Verbraucher nicht den Eindruck erweckt, der Wein stamme aus
-dem Gebiet der betreffenden Partei.
-
-(5) Der Schutz eines traditionellen Begriffs gilt nur in der (den) Sprache(n), in der
-(denen) er in Anlage 2 aufgeführt ist.
-
-50
-
-Fassung gemäss Art. 1 Ziff. 8 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens,
-in Kraft seit 1. Juni 2009 (AS 2009 4925).
+(1) Zur Ermittlung der Herkunft von Weinbauerzeugnissen in der Schweiz sind die
+Namen der oder Bezugnahmen auf die Mitgliedstaaten der Europäischen Union, die
+zur Bezeichnung dieser Erzeugnisse dienen:
+(a) den Weinen mit Ursprung in dem betreffenden Mitgliedstaat vorbehalten;
+(b) ausschliesslich für Erzeugnisse mit Ursprung in der Europäischen Union unter Beachtung der Rechts- und Verwaltungsvorschriften der Europäischen
+Union zu verwenden.
+(2) Zur Ermittlung der Herkunft von Weinbauerzeugnissen in der Europäischen
+Union sind der Name der oder Bezugnahmen auf die Schweiz, die zur Bezeichnung
+dieser Erzeugnisse dienen:
+(a) den Weinen mit Ursprung in der Schweiz vorbehalten;
+(b) ausschliesslich für Erzeugnisse mit Ursprung in der Schweiz unter Beachtung der Rechts- und Verwaltungsvorschriften der Schweiz zu verwenden.
 
 75
 
 0.916.026.81
+Art. 7
 
 Landwirtschaft
 
-(6) Der Schutz eines traditionellen Begriffs gilt nur zur Verwendung für die Weinkategorie(n), mit der (denen) er in Anlage 2 assoziiert ist.
-(7) Bei Übereinstimmung von traditionellen Begriffen gilt folgendes:
-a)
+Sonstige Begriffe
 
-Stimmen zwei gemäss diesem Anhang geschützte Begriffe miteinander
-überein, so werden beide Begriffe geschützt, sofern der Verbraucher nicht
-hinsichtlich des tatsächlichen Ursprungs der Weinbauerzeugnisse irregeführt
-wird.
+(1) Die Begriffe «geschützte Ursprungsbezeichnung» und «geschützte geografische
+Bezeichnung», einschliesslich ihrer Abkürzungen «g.U.» und «g.g.A.» sowie die
+Begriffe «Sekt» und «Crémant» gemäss der Verordnung (EG) Nr. 607/200948 der
+Kommission sind den Weinen mit Ursprung in dem betreffenden Mitgliedstaat
+vorbehalten und ausschliesslich unter Beachtung der Rechts- und Verwaltungsvorschriften der Europäischen Union zu verwenden.
+(2) Unbeschadet des Artikels 10 sind die Begriffe «kontrollierte Ursprungsbezeichnung», einschliesslich ihrer Abkürzung «KUB», und «Landwein» gemäss Artikel 63
+des Bundesgesetzes über die Landwirtschaft49 den Weinen mit Ursprung in der
+Schweiz vorbehalten und ausschliesslich unter Beachtung der schweizerischen
+Rechtsvorschriften zu verwenden.
+Der Begriff «Tafelwein» gemäss Artikel 63 des Bundesgesetzes über die Landwirtschaft ist Weinen mit Ursprung in der Schweiz vorbehalten und ausschliesslich unter
+Beachtung der schweizerischen Rechtsvorschriften zu verwenden.
+Art. 8
 
-b)
+Schutz der Ursprungsbezeichnungen und geografischen Angaben
 
-Stimmt ein gemäss diesem Anhang geschützter Begriff mit einem Namen
-überein, der für ein nicht aus den Gebieten der Parteien stammendes Weinbauerzeugnis verwendet wird, so darf dieser Name zur Bezeichnung und
-Aufmachung des Erzeugnisses verwendet werden, sofern diese Verwendung
-herkömmlich und üblich und vom Ursprungsland geregelt ist und beim
-Verbraucher nicht den Eindruck erweckt, der Wein stamme aus dem Gebiet
-der betreffenden Partei.
+(1) In der Schweiz sind die in Anlage 4 Teil A aufgeführten Ursprungsbezeichnungen und geografischen Angaben der Europäischen Union:
+I.
 
-(8) Erforderlichenfalls kann der Ausschuss die praktischen Verwendungsbedingungen für die Unterscheidung der übereinstimmenden Angaben bzw. Begriffe gemäss
-den Absätzen 4 und 7 festlegen, wobei der Notwendigkeit Rechnung getragen werden muss, die betreffenden Erzeuger angemessen zu behandeln und die Verbraucher
-nicht irrezuführen.
-(9) Die Parteien verzichten darauf, die Bestimmungen von Artikel 24 Absätze 4, 6
-und 7 des TRIPS-Übereinkommens in Anspruch zu nehmen, um den Schutz eines
-Namens der anderen Partei abzulehnen.
-(10) Der ausschliessliche Schutz nach den Absätzen 1, 2 und 3 dieses Artikels gilt
-für den Namen «Champagne», wie er im Verzeichnis der Gemeinschaft in Anlage 2
-zu diesem Anhang aufgeführt ist. Dieser ausschliessliche Schutz steht jedoch der
-Verwendung des Wortes «Champagne» zur Bezeichnung und Aufmachung bestimmter Weine mit Ursprung im schweizerischen Kanton Waadt (Vaud) während
-einer Übergangszeit von zwei Jahren nach Inkrafttreten dieses Abkommens am
-1. Juni 2002 nicht entgegen, sofern diese Weine nicht im Gebiet der Gemeinschaft
-vermarktet werden und der Verbraucher nicht hinsichtlich ihres tatsächlichen Ursprungs irregeführt wird.
-Art. 651
-Folgende Namen sind geschützt:
-a)
+für Weine mit Ursprung in der Europäischen Union geschützt;
 
-51
+II.
+
+Weinbauerzeugnissen der Europäischen Union vorbehalten und ausschliesslich unter Beachtung der Rechts- und Verwaltungsvorschriften der Europäischen Union zu verwenden.
+
+In der Europäischen Union sind die in Anlage 4 Teil B aufgeführten Ursprungsbezeichnungen und geografischen Angaben der Schweiz:
+I.
+
+für Weine mit Ursprung in der Schweiz geschützt;
+
+II.
+
+Weinbauerzeugnissen der Schweiz vorbehalten und ausschliesslich unter
+Beachtung der Rechts- und Verwaltungsvorschriften der Schweiz zu verwenden.
+
+(2) Die Parteien treffen alle erforderlichen Massnahmen, um gemäss diesem Anhang den gegenseitigen Schutz der in Anlage 4 aufgeführten Ursprungsbezeichnungen und geografischen Angaben, die zur Bezeichnung und Aufmachung von Weinen
+mit Ursprung im Gebiet der Parteien verwendet werden, zu gewährleisten. Zu diesem Zweck setzt jede Partei geeignete Rechtsmittel ein, um einen wirksamen Schutz
+sicherzustellen und die Verwendung einer in Anlage 4 aufgeführten Ursprungsbezeichnung oder geografischen Angabe zur Bezeichnung eines Weins zu verhindern,
+der nicht aus dem in der betreffenden Ursprungsbezeichnung oder geografischen
+Angabe genannten Ort stammt.
+
+48
+49
 
 76
 
-bei Weinbauerzeugnissen mit Ursprung in der Gemeinschaft:
-– die Begriffe, die sich auf den Mitgliedstaat beziehen, in dem das Weinbauerzeugnis seinen Ursprung hat,
-– die besonderen Begriffe in Anlage 2,
-– die geografischen Angaben in Anlage 2,
-
-Fassung gemäss Art. 1 Ziff. 8 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens,
-in Kraft seit 1. Juni 2009 (AS 2009 4925).
+ABl. L 193 vom 24.7.2009, S. 60–139
+SR 910.1
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-–
-
 0.916.026.81
 
-die traditionellen Begriffe in Anlage 2;
-
-b) bei Weinbauerzeugnissen mit Ursprung in der Schweiz:
-– die Begriffe «Suisse», «Schweiz», «Svizzera», «Svizra» oder jeder andere Name zur Bezeichnung dieses Landes,
-– die besonderen Begriffe in Anlage 2,
-– die geografischen Angaben in Anlage 2,
-– die traditionellen Begriffe in Anlage 2.
-Art. 752
-(1) Die Eintragung einer Marke für ein Weinbauerzeugnis im Sinne von Artikel 2,
-die eine geografische Angabe oder einen traditionellen Begriff enthält oder aus ihr
-besteht, die bzw. der gemäss diesem Anhang geschützt ist, wird abgelehnt, wenn das
-betreffende Erzeugnis:
-–
-
-nicht aus dem in der geografischen Angabe genannten Ort stammt; oder
-
-–
-
-nicht aus dem Ort stammt, in dem der traditionelle Begriff rechtmässig verwendet wird.
-
-Marken, die unter Verstoss gegen Unterabsatz 1 eingetragen wurden, werden auf
-Antrag eines Betroffenen gelöscht.
-(2) Marken, auf die einer der in Absatz 1 genannten Fälle zutrifft und die vor dem
-Zeitpunkt des Schutzes der geografischen Angabe oder des traditionellen Begriffs
-der anderen Partei im Gebiet einer Partei einschliesslich der Mitgliedstaaten der
-Gemeinschaft in gutem Glauben angemeldet, eingetragen oder durch gutgläubige
-Verwendung erworben wurden, dürfen ungeachtet des Schutzes der geografischen
-Angabe oder des traditionellen Begriffs, die neben der betreffenden Marke verwendet werden können, weiter benutzt werden.
-Art. 8
-Werden Weinbauerzeugnisse mit Ursprung in den Parteien ausgeführt und ausserhalb ihrer Gebiete vermarktet, so ergreifen die Parteien alle erforderlichen Massnahmen, um zu gewährleisten, dass die gemäss diesem Anhang geschützten Namen
-einer Partei nicht zur Bezeichnung und Aufmachung eines Erzeugnisses mit Ursprung in der anderen Partei verwendet werden.
+(3) Der Schutz gemäss Absatz 1 gilt auch, wenn:
+(a) der tatsächliche Ursprung des Weins angegeben ist;
+(b) die betreffende Ursprungsbezeichnung oder geografische Angabe in Übersetzung, Transkription oder Transliteration verwendet wird; oder
+(c) die Angabe in Verbindung mit Begriffen wie «Art», «Typ», «Fasson»,
+«Nachahmung», «Methode» oder dergleichen verwendet wird.
+(4) Sind in Anlage 4 aufgeführte Ursprungsbezeichnungen oder geografische Angaben homonym, so wird jede Bezeichnung bzw. Angabe geschützt, sofern sie in
+gutem Glauben verwendet wird und nach praktischen Bedingungen, die von den
+Parteien im Rahmen des Ausschusses festzulegen sind, gewährleistet ist, dass die
+betreffenden Erzeuger gleich behandelt und die Verbraucher nicht irregeführt werden.
+(5) Wenn eine in Anlage 4 aufgeführte geografische Angabe homonym mit einer
+geografischen Angabe eines Drittlandes ist, so findet Artikel 23 Absatz 3 des TRIPsÜbereinkommens Anwendung.
+(6) Dieser Anhang beeinträchtigt in keiner Weise das Recht einer Person, im Handel ihren Namen oder den Namen ihres Geschäftsvorgängers zu verwenden, sofern
+dieser Name nicht in einer die Verbraucher irreführenden Weise verwendet wird.
+(7) Dieser Anhang verpflichtet die Parteien nicht, eine in Anlage 4 aufgeführte
+Ursprungsbezeichnung oder geografische Angabe der anderen Partei zu schützen,
+die in ihrem Ursprungsland nicht oder nicht mehr geschützt ist oder dort ungebräuchlich geworden ist.
+(8) Die Parteien bekräftigen, dass die Rechte und Pflichten im Rahmen dieses
+Anhangs für keine anderen als die in Anlage 4 aufgeführten Ursprungsbezeichnungen und geografischen Angaben gelten.
+(9) Unbeschadet des TRIPS-Übereinkommens werden in diesem Anhang die Rechte und Pflichten ergänzt und präzisiert, die im Gebiet jeder Partei für den Schutz der
+geografischen Angaben gelten.
+Die Parteien verzichten jedoch darauf, die Bestimmungen von Artikel 24 Absätze 4,
+6 und 7 des TRIPS-Übereinkommens in Anspruch zu nehmen, um den Schutz
+eines Namens der anderen Partei abzulehnen, ausgenommen in den Fällen gemäss
+Anlage 5 dieses Anhangs.
+(10) Der ausschliessliche Schutz gemäss diesem Artikel gilt für den Namen
+«Champagne», wie er im Verzeichnis der Europäischen Union in Anlage 4 dieses
+Anhangs aufgeführt ist.
 Art. 9
-Soweit es die einschlägigen Rechtsvorschriften der Parteien zulassen, wird der
-Schutz auf Grund dieses Anhangs auch natürlichen und juristischen Personen sowie
-Verbänden, Vereinigungen und Organisationen von Herstellern, Händlern oder
-Verbrauchern mit Sitz im Gebiet der anderen Partei gewährt.
 
-52
+Beziehung von Ursprungsbezeichnungen und geografischen
+Angaben zu Marken
 
-Fassung gemäss Art. 1 Ziff. 8 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens,
-in Kraft seit 1. Juni 2009 (AS 2009 4925).
-
+(1) Die Parteien sind nicht zum Schutz einer Ursprungsbezeichnung oder geografischen Angabe verpflichtet, wenn der Schutz aufgrund des Ansehens, das eine frühere Marke geniesst, geeignet ist, den Verbraucher in Bezug auf die tatsächliche Identität des betreffenden Weins irrezuführen.
 77
 
 0.916.026.81
 
 Landwirtschaft
 
+(2) Die Eintragung einer Handelsmarke für ein Weinbauerzeugnis im Sinne von
+Artikel 2, die eine Ursprungsbezeichnung oder geografische Angabe gemäss Anlage
+4 enthält oder aus ihr besteht, wird von Amts wegen oder auf Antrag der betroffenen
+Partei entsprechend den einschlägigen Rechtsvorschriften jeder Partei ganz oder
+teilweise abgelehnt, wenn das betreffende Erzeugnis nicht aus dem in der Ursprungsbezeichnung oder geografischen Angabe genannten Ort stammt.
+(3) Eine eingetragene Marke für ein Weinbauerzeugnis im Sinne von Artikel 2, die
+eine Ursprungsbezeichnung oder geografische Angabe gemäss Anlage 4 enthält oder
+aus ihr besteht, wird von Amts wegen oder auf Antrag der betroffenen Partei entsprechend den einschlägigen Rechtsvorschriften jeder Partei ganz oder teilweise für
+ungültig erklärt, wenn sich die betreffende Marke auf ein Erzeugnis bezieht, das die
+Anforderungen für die Verwendung dieser Ursprungsbezeichnung oder geografischen Angabe nicht erfüllt.
+(4) Eine Marke, auf deren Verwendung einer der in Absatz 3 aufgeführten Tatbestände zutrifft und die vor dem Zeitpunkt des Schutzes der Ursprungsbezeichnung
+oder geografischen Angabe der anderen Partei durch den vorliegenden Anhang in
+gutem Glauben angemeldet, eingetragen oder, sofern dies nach den einschlägigen
+Rechtsvorschriften vorgesehen ist, durch gutgläubige Verwendung im Gebiet einer
+Partei (einschliesslich der Mitgliedstaaten der Europäischen Union) erworben wurde, darf ungeachtet des Schutzes der Ursprungsbezeichnung oder geografischen
+Angabe weiter verwendet werden, sofern für die Marke keine Gründe für die Ungültigerklärung gemäss den Rechtsvorschriften der betreffenden Partei vorliegen.
 Art. 10
-1. Steht die Bezeichnung oder Aufmachung eines Weinbauerzeugnisses, insbesondere auf dem Etikett, in amtlichen Dokumenten, in Geschäftspapieren oder in der
-Werbung im Widerspruch zu diesem Anhang, so leiten die Parteien die erforderlichen Verwaltungsmassnahmen oder Gerichtsverfahren ein, um insbesondere den
-unlauteren Wettbewerb zu bekämpfen oder die missbräuchliche Verwendung des
-geschützten Namens auf jede andere Weise zu verbieten.
-2. Die in Absatz 1 genannten Massnahmen und Verfahren werden insbesondere
-eingeleitet, wenn
-a)
 
-die Übersetzung von Angaben, die in den Rechtsvorschriften der Gemeinschaft oder der Schweiz vorgesehen sind, in einer der Sprachen der anderen
-Partei ein Wort ergibt, das eine Irreführung über den Ursprung des so bezeichneten oder aufgemachten Weinbauerzeugnisses hervorrufen kann;
+Schutz der traditionellen Begriffe
 
-b)
-
-Angaben, Marken, Namen, Aufschriften oder Abbildungen, die mittelbar
-oder unmittelbar falsche oder irreführende Angaben über Herkunft, Ursprung, Art oder wesentliche Eigenschaften des Erzeugnisses enthalten, auf
-den Behältnissen oder der Verpackung, in der Werbung oder in den amtlichen Dokumenten oder den Geschäftspapieren für Erzeugnisse verwendet
-werden, deren Namen auf Grund dieses Anhangs geschützt sind;
-
-c)
-
-Behältnisse oder Verpackungen verwendet werden, die eine Irreführung über
-den Ursprung des Weinbauerzeugnisses hervorrufen können.
-
-Art. 11
-Dieser Anhang schliesst nicht aus, dass die Parteien den auf Grund dieses Anhangs
-geschützten Angaben in ihren innerstaatlichen Rechtsvorschriften oder in internationalen Übereinkünften jetzt oder künftig einen weitergehenden Schutz gewähren.
-
-Titel III
-Gegenseitige Amtshilfe der Kontrollbehörden
-Untertitel I
-Präliminarbestimmungen
-Art. 12
-Im Sinne dieses Titels sind
+(1) In der Schweiz werden die in Anlage 4 Teil A aufgeführten traditionellen Begriffe aus der Europäischen Union:
+(a) nicht zur Bezeichnung oder Aufmachung eines Weins mit Ursprung in der
+Schweiz verwendet;
+(b) nicht zur Bezeichnung oder Aufmachung eines Weins mit Ursprung in der
+Europäischen Union verwendet, mit Ausnahme der Weine des Ursprungs
+und der Kategorie, die in der Anlage in der dort genannten Sprache aufgeführt sind, sowie unter Beachtung der in den Rechts- und Verwaltungsvorschriften der Europäischen Union festgelegten Bedingungen.
+In der Europäischen Union werden die in Anlage 4 Teil B aufgeführten traditionellen Begriffe aus der Schweiz:
+(a) nicht zur Bezeichnung oder Aufmachung eines Weins mit Ursprung in der
+Europäischen Union verwendet;
+(b) nicht zur Bezeichnung oder Aufmachung eines Weins mit Ursprung in der
+Schweiz verwendet, mit Ausnahme der Weine des Ursprungs und der Kategorie, die in der Anlage in der dort genannten Sprache aufgeführt sind, sowie unter Beachtung der in den Rechts- und Verwaltungsvorschriften der
+Schweiz festgelegten Bedingungen.
 
 78
-
-a)
-
-«Vorschriften über den Handel mit Weinbauerzeugnissen»: sämtliche in diesem Anhang vorgesehenen Vorschriften;
-
-b)
-
-«zuständige Stelle»: jede Behörde oder Dienststelle, die von einer Partei mit
-der Kontrolle der Einhaltung der Vorschriften des Handels mit Weinbauerzeugnissen beauftragt worden ist;
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
-c)
+(2) Die Parteien treffen alle erforderlichen Massnahmen, um gemäss diesem Abkommen den gegenseitigen Schutz der in Anlage 4 aufgeführten traditionellen
+Begriffe, die zur Bezeichnung und Aufmachung von Weinen mit Ursprung im
+Gebiet der Parteien verwendet werden, zu gewährleisten. Zu diesem Zweck setzt
+jede Partei geeignete Rechtsmittel ein, um einen wirksamen Schutz sicherzustellen
+und um zu verhindern, dass traditionelle Begriffe zur Bezeichnung von Weinen
+verwendet werden, die nicht mit diesen traditionellen Begriffen bezeichnet werden
+dürfen, selbst wenn diese Begriffe in Verbindung mit Angaben wie «Art», «Typ»,
+«Fasson», «Nachahmung», «Methode» oder dergleichen verwendet werden.
+(3) Der Schutz traditioneller Begriffe erstreckt sich nur auf:
+(a) die Sprachfassung(en) nach Anlage 4;
+(b) die Weine der jeweiligen Kategorie, die nach Anlage 4 in der Europäischen
+Union geschützt ist, oder die Weine der jeweiligen Klasse, die nach Anlage
+4 in der Schweiz geschützt ist.
+(4) Sind in Anlage 4 aufgeführte traditionelle Begriffe homonym, so wird jeder
+traditionelle Begriff geschützt, sofern er in gutem Glauben verwendet wird und nach
+praktischen Bedingungen, die von den Parteien im Rahmen des Ausschusses festzulegen sind, gewährleistet ist, dass die betreffenden Erzeuger gleich behandelt und die
+Verbraucher nicht irregeführt werden.
+(5) Ist ein in Anlage 4 aufgeführter traditioneller Begriff homonym mit einem
+Namen, der für ein nicht aus den Gebieten der Parteien stammendes Weinbauerzeugnis verwendet wird, so darf ein solcher Name zur Bezeichnung und Aufmachung des Weinbauerzeugnisses verwendet werden, sofern diese Verwendung
+herkömmlich und üblich und vom Ursprungsland geregelt ist und der Verbraucher in
+Bezug auf den genauen Ursprung des betreffenden Weins nicht irregeführt wird.
+(6) Dieser Anhang beeinträchtigt in keiner Weise das Recht einer Person, im Handel ihren Namen oder den Namen ihres Geschäftsvorgängers zu verwenden, sofern
+dieser Name nicht in einer die Verbraucher irreführenden Weise verwendet wird.
+(7) Die Eintragung einer Marke für ein Weinbauerzeugnis im Sinne von Artikel 2,
+die einen traditionellen Begriff gemäss Anlage 4 enthält oder aus ihm besteht, wird
+von Amts wegen oder auf Antrag der betroffenen Partei entsprechend den einschlägigen Rechtsvorschriften jeder Partei ganz oder teilweise abgelehnt, wenn sich die
+betreffende Marke nicht auf Weinbauerzeugnisse bezieht, die aus dem in der geografischen Angabe, die mit dem traditionellen Begriff zusammenhängt, genannten Ort
+stammen.
+Eine eingetragene Marke für ein Weinbauerzeugnis im Sinne von Artikel 2, die
+einen traditionellen Begriff gemäss Anlage 4 enthält oder aus ihm besteht, wird von
+Amts wegen oder auf Antrag der betroffenen Partei entsprechend den einschlägigen
+Rechtsvorschriften jeder Partei ganz oder teilweise für ungültig erklärt, wenn sich
+die betreffende Marke nicht auf Weinbauerzeugnisse bezieht, die aus dem in der
+geografischen Angabe, die mit dem traditionellen Begriff zusammenhängt, genannten Ort stammen.
+Eine Marke, auf deren Verwendung einer der im vorstehenden Unterabsatz aufgeführten Tatbestände zutrifft und die vor dem Zeitpunkt des Schutzes des traditionel79
 
-«Kontaktstelle»: die zuständige Behörde oder Dienststelle, die von einer
-Partei benannt worden ist, um für die geeigneten Verbindungen zu der Kontaktstelle der anderen Partei zu sorgen;
+0.916.026.81
 
-d)
+Landwirtschaft
 
-«ersuchende Stelle»: die von einer Partei bezeichnete zuständige Behörde,
-die ein Amtshilfeersuchen im Regelungsbereich dieses Titels stellt;
+len Begriffs der anderen Partei durch den vorliegenden Anhang in gutem Glauben
+angemeldet, eingetragen oder durch gutgläubige Verwendung im Gebiet einer Partei
+(einschliesslich der Mitgliedstaaten der Europäischen Union) erworben wurde, darf
+weiter verwendet werden, sofern dies nach den einschlägigen Rechtsvorschriften der
+betreffenden Partei vorgesehen ist.
+(8) Dieser Anhang verpflichtet die Parteien nicht, einen in Anlage 4 aufgeführten
+traditionellen Begriff zu schützen, der in seinem Ursprungsland nicht oder nicht
+mehr geschützt ist oder dort ungebräuchlich geworden ist.
+Art. 11
 
-e)
+Schutzmassnahmen
 
-«ersuchte Stelle»: die von einer Partei bezeichnete zuständige Dienststelle
-oder Behörde, an die ein Amtshilfeersuchen im Regelungsbereich dieses Titels gerichtet wird;
+(1) Werden Weinbauerzeugnisse mit Ursprung in den Parteien ausgeführt und
+ausserhalb ihrer Gebiete vermarktet, so ergreifen die Parteien alle erforderlichen
+Massnahmen, um zu gewährleisten, dass die gemäss diesem Anhang geschützten
+Namen einer Partei nicht zur Bezeichnung und Aufmachung eines Erzeugnisses mit
+Ursprung in der anderen Partei verwendet werden.
+(2) Soweit es die einschlägigen Rechtsvorschriften der Parteien zulassen, wird der
+Schutz aufgrund dieses Anhangs auch natürlichen und juristischen Personen sowie
+Verbänden, Vereinigungen und Organisationen von Erzeugern, Händlern oder
+Verbrauchern mit Sitz im Gebiet der anderen Partei gewährt.
+(3) Steht die Bezeichnung oder Aufmachung eines Weinbauerzeugnisses, insbesondere auf dem Etikett, in amtlichen Dokumenten, in Geschäftspapieren oder in der
+Werbung im Widerspruch zu diesem Anhang, so leiten die Parteien die erforderlichen Verwaltungsmassnahmen oder Gerichtsverfahren ein, um insbesondere den
+unlauteren Wettbewerb zu bekämpfen oder die missbräuchliche Verwendung des
+geschützten Namens auf jede andere Weise zu verbieten.
+(4) Die in Absatz 3 genannten Massnahmen und Verfahren werden insbesondere
+eingeleitet, wenn:
+(a) die Übersetzung von Angaben, die in den Rechtsvorschriften der Europäischen Union oder der Schweiz vorgesehen sind, in einer der Sprachen der
+anderen Partei ein Wort ergibt, das eine Irreführung über den Ursprung des
+so bezeichneten oder aufgemachten Weinbauerzeugnisses hervorrufen kann;
+(b) Angaben, Marken, Namen, Aufschriften oder Abbildungen, die mittelbar
+oder unmittelbar falsche oder irreführende Angaben über Herkunft, Ursprung, Art, oder wesentliche Eigenschaften des Erzeugnisses enthalten, auf
+den Behältnissen oder der Verpackung, in der Werbung oder in den amtlichen Dokumenten oder den Geschäftspapieren für Erzeugnisse verwendet
+werden, deren Namen aufgrund dieses Anhangs geschützt sind;
+(c) Behältnisse oder Verpackungen verwendet werden, die eine Irreführung über
+den Ursprung des Weinbauerzeugnisses hervorrufen können.
+(5) Dieser Anhang schliesst nicht aus, dass die Parteien den aufgrund dieses Anhangs geschützten Angaben in ihren innerstaatlichen Rechtsvorschriften oder in
+internationalen Übereinkünften jetzt oder künftig einen weitergehenden Schutz
+gewähren.
+80
 
-f)
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-«Zuwiderhandlungen»: alle Verstösse oder versuchten Verstösse gegen die
-Vorschriften für den Handel mit Weinbauerzeugnissen.
+0.916.026.81
 
+Titel III
+Kontrolle und gegenseitige Amtshilfe der Kontrollstellen
+Art. 12
+
+Gegenstand und Einschränkungen
+
+(1) Die Parteien leisten einander Amtshilfe nach dem Verfahren und unter den
+Bedingungen dieses Titels. Durch gegenseitige Amtshilfe, die Aufdeckung von
+Verstössen gegen die Rechtsvorschriften über den Handel mit Weinbauerzeugnissen
+und die Durchführung der erforderlichen Ermittlungen tragen sie insbesondere für
+die ordnungsgemässe Anwendung dieser Vorschriften Sorge.
+(2) Die in diesem Titel vorgesehene Amtshilfe gilt unbeschadet der strafrechtlichen
+Bestimmungen oder der zwischen den Parteien für Strafsachen vereinbarten Rechtshilferegelung.
+(3) Dieser Titel berührt nicht die einzelstaatlichen Rechtsvorschriften über die
+Geheimhaltungspflicht bei gerichtlichen Ermittlungen.
+
+Untertitel I
+Zuständige Stellen, kontrollierte Personen und gegenseitige Amtshilfe
 Art. 13
-1. Die Parteien leisten einander Amtshilfe in der Form und unter den Voraussetzungen, die in diesem Titel vorgesehen sind. Die ordnungsgemässe Einhaltung der
-Vorschriften für den Handel mit Weinbauerzeugnissen wird insbesondere durch
-Amtshilfe, Aufdeckung und Ermittlung von Zuwiderhandlungen gegen diese Vorschriften gewährleistet.
-2. Die Amtshilfe im Sinne dieses Titels berührt weder die Vorschriften über das
-Strafverfahren noch die gegenseitige Rechtshilfe der Parteien in Strafsachen.
+
+Kontaktstellen
+
+(1) Beauftragt eine Partei mehrere zuständige Stellen mit der Kontrolle, so gewährleistet sie die Koordinierung von deren Tätigkeiten.
+(2) Jede Partei benennt eine einzige Kontaktstelle. Diese Stelle:
+–
+
+übermittelt den Kontaktstellen der anderen Parteien die Zusammenarbeitsersuchen im Hinblick auf die Durchführung dieses Titels;
+
+–
+
+nimmt die Zusammenarbeitsersuchen der vorgenannten Stellen entgegen und
+leitet sie an die zuständige(n) Stelle(n) der Partei weiter, deren Zuständigkeit
+sie unterliegen;
+
+–
+
+vertritt diese Partei gegenüber der anderen Partei im Rahmen der Zusammenarbeit gemäss diesem Titel;
+
+–
+
+teilt der anderen Partei die Massnahmen mit, die gemäss Artikel 11 getroffen
+wurden.
+
+Art. 14
+
+Zuständige Stellen und Laboratorien
+
+Die Parteien:
+(a) übermitteln einander folgende regelmässig von ihnen aktualisierten Verzeichnisse:
+– die Verzeichnisse der Stellen, die für die Ausstellung der Dokumente VI 1 und der sonstigen Begleitpapiere für die Beförderung von
+Weinbauerzeugnissen gemäss Artikel 4 Absatz 1 dieses Anhangs und
+
+81
+
+0.916.026.81
+
+–
+–
+–
+
+Landwirtschaft
+
+der einschlägigen EU-Vorschriften gemäss Anlage 3 Teil A zuständig
+sind,
+die Verzeichnisse der zuständigen Stellen und der Kontaktstellen gemäss Artikel 3 Buchstaben j und k,
+die Verzeichnisse der Laboratorien, die zur Durchführung der Analysen
+gemäss Artikel 17 Absatz 2 befugt sind,
+das Verzeichnis der in Feld 4 des Begleitpapiers genannten schweizerischen Behörden, die für die Beförderung von Weinbauerzeugnissen mit
+Ursprung in der Schweiz zuständig sind, gemäss Anlage 3 Teil B;
+
+(b) konsultieren und unterrichten einander im Einzelnen über die Massnahmen,
+die sie zur Anwendung dieses Anhangs erlassen. Insbesondere übermitteln
+sie einander die nationalen Vorschriften und eine Zusammenfassung der
+Verwaltungs- und Rechtsentscheidungen von besonderer Bedeutung für die
+ordnungsgemässe Anwendung des Abkommens.
+Art. 15
+
+Kontrollierte Personen
+
+Natürliche und juristische Personen sowie Vereinigungen dieser Personen, deren
+berufliche Tätigkeit den in diesem Titel genannten Kontrollen unterzogen werden
+kann, dürfen diese Kontrollen in keiner Weise behindern und müssen sie jederzeit
+erleichtern.
 
 Untertitel II
-Von den Parteien durchzuführende Kontrollen
-Art. 14
-1. Die Parteien treffen die erforderlichen Massnahmen, um die Amtshilfe nach
-Massgabe von Artikel 13 durch geeignete Kontrollen zu gewährleisten.
-2. Die Kontrollen werden entweder systematisch oder stichprobenartig durchgeführt. Bei stichprobenartigen Kontrollen stellen die Parteien durch die Anzahl, die
+Kontrollmassnahmen
+Art. 16
+
+Kontrollmassnahmen
+
+(1) Die Parteien treffen die erforderlichen Massnahmen, um die Amtshilfe nach
+Massgabe von Artikel 12 durch geeignete Kontrollen zu gewährleisten.
+(2) Die Kontrollen werden entweder systematisch oder stichprobenartig durchgeführt. Bei stichprobenartigen Kontrollen stellen die Parteien durch die Anzahl, die
 Art und die Häufigkeit der Kontrollen sicher, dass diese Kontrollen repräsentativ
 sind.
-3. Die Parteien treffen geeignete Massnahmen, um die Tätigkeit der Bediensteten
-ihrer zuständigen Stellen zu erleichtern und insbesondere sicherzustellen, dass sie
+(3) Die Parteien treffen geeignete Massnahmen, um die Tätigkeit der Bediensteten
+ihrer zuständigen Stellen zu erleichtern und insbesondere sicherzustellen, dass sie:
+
+82
+
 –
 
 Zugang zu den Rebflächen, den Anlagen zur Erzeugung, Bereitung, Lagerung und Verarbeitung der Weinbauerzeugnisse und den Transportmitteln
@@ -4869,11 +4988,10 @@ die zu ihrer Herstellung bestimmt sind, zum Verkauf vorrätig hält, vermarktet 
 
 Bestandsaufnahmen der Weinbauerzeugnisse und der zu ihrer Bereitung
 verwendeten Stoffe oder Erzeugnisse erstellen können;
-79
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 –
 
@@ -4886,152 +5004,57 @@ Unterlagen Einsicht nehmen und Kopien oder Auszüge anfertigen können;
 
 –
 
-geeignete einstweilige Massnahmen in Bezug auf die Erzeugung, die Bereitung, die Bevorratung, den Transport, die Bezeichnung, die Aufmachung
+geeignete einstweilige Massnahmen in Bezug auf die Erzeugung, die Bereitung, die Vorratshaltung, den Transport, die Bezeichnung, die Aufmachung
 und den Export an andere Parteien und die Vermarktung der Weinbauerzeugnisse oder eines zu ihrer Herstellung bestimmten Erzeugnisses ergreifen
 können, wenn begründeter Verdacht für einen schwerwiegenden Verstoss
 gegen Vorschriften dieses Anhangs besteht, insbesondere bei Fälschungen
 oder bei einer Gefahr für die öffentliche Gesundheit.
 
-Art. 15
-1. Beauftragt eine Partei mehrere zuständige Stellen mit der Kontrolle, so gewährleistet sie die Koordinierung von deren Tätigkeiten.
-2. Jede Partei benennt eine einzige Kontaktstelle. Diese Stelle
-–
+Art. 17
 
-übermittelt den Kontaktstellen der anderen Parteien die Zusammenarbeitsersuchen im Hinblick auf die Durchführung dieses Titels;
+Probenahme
 
-–
-
-nimmt die Zusammenarbeitsersuchen der vorgenannten Stellen entgegen und
-leitet sie an die zuständige(n) Stelle(n) der betreffenden Partei weiter, deren
-Zuständigkeit sie unterliegen;
-
-–
-
-vertritt diese Partei gegenüber der anderen Partei im Rahmen der Zusammenarbeit nach Untertitel III;
-
-–
-
-teilt der anderen Partei die Massnahmen mit, die gemäss Artikel 14 getroffen
-wurden.
+(1) Eine zuständige Stelle einer Partei kann eine zuständige Stelle der anderen
+Partei um eine Probenahme gemäss den einschlägigen Rechtsvorschriften dieser
+Partei ersuchen.
+(2) Die ersuchte Stelle verwahrt die gemäss Absatz 1 entnommenen Proben und
+bestimmt insbesondere das Laboratorium, in dem die Proben untersucht werden. Die
+ersuchende Stelle kann ein anderes Laboratorium bestimmen, um Parallelproben
+untersuchen zu lassen. Zu diesem Zweck stellt die ersuchte Stelle der ersuchenden
+Stelle eine entsprechende Zahl von Proben zur Verfügung.
+(3) Bei Unstimmigkeiten zwischen der ersuchenden Stelle und der ersuchten Stelle
+hinsichtlich der Ergebnisse der Untersuchung nach Absatz 2 wird von einem gemeinsam bestellten Laboratorium eine Schiedsanalyse erstellt.
 
 Untertitel III
-Amtshilfe zwischen Kontrollstellen
-Art. 16
-1. Auf ein Amtshilfeersuchen hin erteilt die ersuchte Stelle der ersuchenden Stelle
-alle zweckdienlichen Auskünfte, die es ihr ermöglichen, die ordnungsgemässe
-Anwendung der Vorschriften für den Handel mit Weinbauerzeugnissen zu überprüfen, einschliesslich Auskünfte über festgestellte oder beabsichtigte Handlungen, die
-gegen diese Vorschriften verstossen oder verstossen würden.
-2. Auf begründeten Antrag der ersuchenden Stelle veranlasst die ersuchte Stelle die
-besondere Überwachung oder Kontrollen, die es ermöglichen, die angestrebten Ziele
-durchzusetzen.
-3. Die gemäss den Absätzen 1 und 2 ersuchte Stelle verfährt so, als handle sie in
-eigener Sache oder auf Ersuchen einer Stelle ihres eigenen Landes.
+Verfahren
+Art. 18
 
-80
+Massgeblicher Tatbestand
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+Erhält eine zuständige Stelle einer Partei davon Kenntnis oder hegt den begründeten
+Verdacht:
+–
+
+dass ein Erzeugnis nicht mit den Vorschriften über den Handel mit Weinbauerzeugnissen übereinstimmt oder dass die Beschaffung oder die Vermarktung eines solchen Erzeugnisses auf einer Betrugshandlung beruht; und
+
+–
+
+dass dieser Verstoss gegen die Vorschriften für eine Partei von besonderem
+Interesse und geeignet ist, Verwaltungsmassnahmen oder eine Strafverfolgung auszulösen, so unterrichtet diese zuständige Stelle über die Kontaktstelle, der sie untersteht, hiervon unverzüglich die Kontaktstelle der betroffenen Partei.
+
+83
 
 0.916.026.81
-
-4. Im Einvernehmen mit der ersuchten Stelle kann die ersuchende Stelle eigene
-Bedienstete oder Bedienstete in einer anderen von ihr vertretenen Stelle der Partei
-dazu bestimmen,
-–
-
-entweder in den Räumlichkeiten der zuständigen Stellen, die der Partei unterstehen, in der die ersuchte Stelle ihren Sitz hat, Auskünfte über die
-Überwachung der ordnungsgemässen Anwendung der Vorschriften für den
-Handel mit Weinbauerzeugnissen einzuholen oder Tätigkeiten, einschliesslich der Anfertigung von Kopien der Transport- oder sonstigen Dokumente
-oder von Ein- und Ausgangsbüchern, zu kontrollieren
-
-–
-
-oder den gemäss Absatz 2 gewünschten Massnahmen beizuwohnen.
-
-Die im ersten Gedankenstrich genannten Kopien können nur nach Zustimmung der
-ersuchten zuständigen Stelle angefertigt werden.
-5. Die ersuchende Stelle, die einen gemäss Absatz 4 Unterabsatz 1 benannten Bediensteten in das Land einer anderen Partei entsenden möchte, damit er den Kontrollmassnahmen im Sinne von Absatz 4 Unterabsatz 1 zweiter Gedankenstrich
-beiwohnt, unterrichtet hier die ersuchte Stelle rechtzeitig vor Beginn dieser Kontrollen. Die Bediensteten der ersuchten Stelle sind jederzeit für die Durchführung der
-Kontrollen zuständig.
-Die Bediensteten der ersuchenden Stelle
-–
-
-legen eine schriftliche Vollmacht vor, in der ihre Personalien und ihre
-dienstliche Stellung angegeben sind;
-
-–
-
-verfügen im Rahmen der Beschränkungen, die die Partei der ersuchten Stelle
-ihren eigenen Bediensteten für die Durchführung der betreffenden Kontrollen auferlegt,
-– über die Zugangsrechte gemäss Artikel 14 Absatz 3,
-– über ein Recht auf Information über die Ergebnisse der Kontrollen, die
-von den Bediensteten der ersuchten Stelle gemäss Artikel 14 Absatz 3
-durchgeführt werden;
-
-–
-
-nehmen bei der Kontrolle eine Haltung ein, die mit den Regeln und Gepflogenheiten vereinbar ist, die für die Bediensteten der Partei gelten, in deren
-Hoheitsgebiet die Kontrolle durchgeführt wird.
-
-6. Die begründeten Amtshilfeersuchen im Sinne dieses Artikels sind über die Kontaktstelle der betreffenden Partei an die ersuchte Stelle zu richten. Dasselbe Verfahren gilt für
-–
-
-die Beantwortung dieser Anträge und
-
-–
-
-die Mitteilungen über die Anwendung der Absätze 2, 4 und 5.
-
-Die Parteien können abweichend von Unterabsatz 1 im Interesse einer zügigeren und
-wirksameren Zusammenarbeit in bestimmten Fällen, in denen dies angezeigt ist,
-gestatten, dass eine zuständige Stelle
-–
-
-ihre begründeten Anträge oder ihre Mitteilungen direkt an eine zuständige
-Stelle der anderen Partei richtet;
-
-81
-
-0.916.026.81
-–
+Art. 19
 
 Landwirtschaft
 
-die begründeten Anträge oder die Mitteilungen, die ihr von einer zuständigen Stelle der anderen Partei zugeleitet werden, direkt beantwortet.
+Amtshilfeersuchen
 
-In diesem Fall informieren diese Stellen unverzüglich die Kontaktstelle der betreffenden Partei.
-7.53 Die Informationen aus den analytischen Datenbanken der beiden Parteien,
-einschliesslich der bei der Analyse ihrer Weinbauerzeugnisse gewonnenen Daten,
-werden den von den Parteien für diesen Zweck benannten Laboratorien auf Antrag
-mitgeteilt.
-Die Mitteilung bezieht sich nur auf die analytischen Daten, die zur Auswertung der
-Analyse einer Probe mit vergleichbaren Merkmalen und vergleichbarem Ursprung
-benötigt werden.
-Art. 17
-Erhält eine zuständige Stelle einer Partei davon Kenntnis oder hegt den begründeten
-Verdacht,
-–
-
-dass ein unter dieses Protokoll fallendes Erzeugnis nicht mit den Vorschriften über den Handel mit Weinbauerzeugnissen übereinstimmt oder dass die
-Beschaffung oder die Vermarktung eines solchen Erzeugnisses auf einer Betrugshandlung beruht; und
-
-–
-
-dass dieser Verstoss gegen die Vorschriften für eine oder mehrere andere
-Parteien von besonderem Interesse und geeignet ist, Verwaltungsmassnahmen oder eine Strafverfolgung auszulösen,
-
-so unterrichtet diese zuständige Stelle über die Kontaktstelle, der sie untersteht,
-hievon unverzüglich die Kontaktstelle der betroffenen Partei.
-Art. 18
-1. Amtshilfeersuchen gemäss diesem Titel sind schriftlich zu stellen. Dem Ersuchen
-sind alle Unterlagen beizufügen, die zu seiner Bearbeitung erforderlich sind. In
+(1) Amtshilfeersuchen gemäss diesem Titel sind schriftlich zu stellen. Dem Ersuchen sind alle Unterlagen beizufügen, die zu seiner Bearbeitung erforderlich sind. In
 dringenden Fällen können mündliche Ersuchen zugelassen werden, die jedoch
 unverzüglicher schriftlicher Bestätigung bedürfen.
-2. Amtshilfeersuchen gemäss Absatz 1 müssen folgende Angaben enthalten:
-
-53
-
-82
-
+(2) Amtshilfeersuchen gemäss Absatz 1 müssen folgende Angaben enthalten:
 –
 
 Bezeichnung der ersuchenden Stelle;
@@ -5042,7 +5065,7 @@ Massnahme, um die ersucht wird;
 
 –
 
-Gegenstand und Grund des Ersuchens;
+Gegenstand oder Grund des Ersuchens;
 
 –
 
@@ -5051,256 +5074,214 @@ einschlägige Rechts- und Verwaltungsvorschriften;
 –
 
 möglichst genaue und umfassende Angaben zu den natürlichen oder juristischen Personen, gegen die ermittelt wird;
-Fassung gemäss Art. 1 Ziff. 9 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen
-Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens,
-in Kraft seit 1. Juni 2009 (AS 2009 4925).
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 –
-
-0.916.026.81
 
 Zusammenfassung des wesentlichen Sachverhalts.
 
-3. Die Amtshilfeersuchen werden in einer der Amtssprachen der Parteien gestellt.
-4. Entspricht ein Amtshilfeersuchen nicht den Formvorschriften, so kann eine
+(3) Die Amtshilfeersuchen werden in einer der Amtssprachen der Parteien gestellt.
+(4) Entspricht ein Amtshilfeersuchen nicht den Formvorschriften, so kann eine
 Berichtigung oder Ergänzung verlangt werden; die Anordnung vorsorglicher Massnahmen ist jedoch möglich.
-Art. 19
-1. Die ersuchte Stelle teilt der ersuchenden Stelle das Ergebnis ihrer Ermittlungen in
-Form von Schriftstücken, beglaubigten Kopien, Berichten oder dergleichen mit.
-2. Anstelle der in Absatz 1 genannten Schriftstücke können für denselben Zweck
-erstellte EDV-Unterlagen in jedweder Form verwendet werden.
 Art. 20
-1. Die Partei, der die ersuchte Stelle untersteht, kann die Amtshilfe nach Massgabe
+
+Verfahren
+
+(1) Auf ein Amtshilfeersuchen hin erteilt die ersuchte Stelle der ersuchenden Stelle
+alle zweckdienlichen Auskünfte, die es ihr ermöglichen, die ordnungsgemässe
+Anwendung der Vorschriften für den Handel mit Weinbauerzeugnissen zu überprüfen, einschliesslich Auskünfte über festgestellte oder beabsichtigte Handlungen, die
+gegen diese Vorschriften verstossen oder verstossen würden.
+(2) Auf begründeten Antrag der ersuchenden Stelle veranlasst die ersuchte Stelle
+die besondere Überwachung oder Kontrollen, die es ermöglichen, die angestrebten
+Ziele durchzusetzen.
+(3) Die gemäss den Absätzen 1 und 2 ersuchte Stelle verfährt so, als handle sie in
+eigener Sache oder auf Ersuchen einer Stelle ihres eigenen Landes.
+(4) Im Einvernehmen mit der ersuchten Stelle kann die ersuchende Stelle eigene
+Bedienstete oder Bedienstete in einer anderen von ihr vertretenen Stelle der Partei
+dazu bestimmen:
+
+84
+
+–
+
+entweder in den Räumlichkeiten der zuständigen Stellen, die der Partei unterstehen, in der die ersuchte Stelle ihren Sitz hat, Auskünfte über die Überwachung der ordnungsgemässen Anwendung der Vorschriften für den Handel mit Weinbauerzeugnissen einzuholen oder Tätigkeiten, einschliesslich
+der Anfertigung von Kopien der Transport- oder sonstigen Dokumente oder
+von Ein- und Ausgangsbüchern, zu kontrollieren;
+
+–
+
+oder den gemäss Absatz 2 gewünschten Massnahmen beizuwohnen.
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Die im ersten Gedankenstrich genannten Kopien können nur nach Zustimmung der
+ersuchten zuständigen Stelle angefertigt werden.
+(5) Die ersuchende Stelle, die einen gemäss Absatz 4 Unterabsatz 1 benannten
+Bediensteten in das Land einer anderen Partei entsenden möchte, damit er den
+Kontrollmassnahmen im Sinne von Absatz 4 Unterabsatz 1 zweiter Gedankenstrich
+beiwohnt, unterrichtet hier die ersuchte Stelle rechtzeitig vor Beginn dieser Kontrollen. Die Bediensteten der ersuchten Stelle sind jederzeit für die Durchführung der
+Kontrollen zuständig.
+Die Bediensteten der ersuchenden Stelle:
+–
+
+legen eine schriftliche Vollmacht vor, in der ihre Personalien und ihre
+dienstliche Stellung angegeben sind;
+
+–
+
+verfügen im Rahmen der Beschränkungen, die die Partei der ersuchten Stelle
+ihren eigenen Bediensteten für die Durchführung der betreffenden Kontrollen auferlegt:
+– über die Zugangsrechte gemäss Artikel 16 Absatz 3,
+– über ein Recht auf Information über die Ergebnisse der Kontrollen, die
+von den Bediensteten der ersuchten Stelle gemäss Artikel 16 Absatz 3
+durchgeführt werden;
+
+–
+
+nehmen bei der Kontrolle eine Haltung ein, die mit den Regeln und Gepflogenheiten vereinbar ist, die für die Bediensteten der Partei gelten, in deren
+Hoheitsgebiet die Kontrolle durchgeführt wird.
+
+(6) Die begründeten Amtshilfeersuchen im Sinne dieses Artikels sind über die
+Kontaktstelle der betreffenden Partei an die ersuchte Stelle zu richten. Dasselbe
+Verfahren gilt für:
+–
+
+die Beantwortung dieser Anträge; und
+
+–
+
+die Mitteilungen über die Anwendung der Absätze 2, 4 und 5.
+
+Die Parteien können abweichend von Unterabsatz 1 im Interesse einer zügigeren und
+wirksameren Zusammenarbeit in bestimmten Fällen, in denen dies angezeigt ist,
+gestatten, dass eine zuständige Stelle:
+–
+
+ihre begründeten Anträge oder ihre Mitteilungen direkt an eine zuständige
+Stelle der anderen Partei richtet;
+
+–
+
+die begründeten Anträge oder die Mitteilungen, die ihr von einer zuständigen Stelle der anderen Partei zugeleitet werden, direkt beantwortet.
+
+In diesem Fall informieren diese Stellen unverzüglich die Kontaktstelle der betreffenden Partei.
+(7) Die Informationen aus den analytischen Datenbanken der beiden Parteien,
+einschliesslich der bei der Analyse ihrer Weinbauerzeugnisse gewonnenen Daten,
+werden den von den Parteien für diesen Zweck benannten Laboratorien auf Antrag
+mitgeteilt. Die Mitteilung bezieht sich nur auf die analytischen Daten, die zur Auswertung der Analyse einer Probe mit vergleichbaren Merkmalen und vergleichbarem
+Ursprung benötigt werden.
+
+85
+
+0.916.026.81
+Art. 21
+
+Landwirtschaft
+
+Entscheidung über die Amtshilfe
+
+(1) Die Partei, der die ersuchte Stelle untersteht, kann die Amtshilfe nach Massgabe
 dieses Titels verweigern, wenn diese die Souveränität, die öffentliche Ordnung, die
 Sicherheit oder andere wesentliche Interessen beeinträchtigen könnte oder Währungs- oder Steuervorschriften betrifft.
-2. Ersucht eine Stelle um Amtshilfe, die sie selbst im Fall eines Ersuchens nicht
+(2) Ersucht eine Stelle um Amtshilfe, die sie selbst im Fall eines Ersuchens nicht
 leisten könnte, so weist sie im Ersuchen auf diesen Umstand hin. Die Erledigung
 eines derartigen Ersuchens steht im Ermessen der ersuchten Stelle.
-3. Wird die Amtshilfe nicht gewährt oder verweigert, so ist der ersuchenden Stelle
+(3) Wird die Amtshilfe nicht gewährt oder verweigert, so ist der ersuchenden Stelle
 die betreffende Entscheidung samt Begründung unverzüglich mitzuteilen.
-Art. 21
-1. Den in den Artikeln 16 und 17 genannten Informationen werden Unterlagen oder
-andere sachdienliche Beweisstücke sowie Angaben über etwaige verwaltungsbehördliche oder gerichtliche Massnahmen beigefügt. Sie beziehen sich vor allem
+Art. 22
+
+Informationen und Unterlagen
+
+(1) Die ersuchte Stelle teilt der ersuchenden Stelle das Ergebnis ihrer Ermittlungen
+in Form von Schriftstücken, beglaubigten Kopien, Berichten oder dergleichen mit.
+(2) Anstelle der in Absatz 1 genannten Schriftstücke können für denselben Zweck
+erstellte EDV-Unterlagen in jedweder Form verwendet werden.
+(3) Den in den Artikeln 18 und 20 genannten Informationen werden Unterlagen
+oder andere sachdienliche Beweisstücke sowie Angaben über etwaige verwaltungsbehördliche oder gerichtliche Massnahmen beigefügt. Sie beziehen sich vor allem
 auf folgende Aspekte des betreffenden Weinbauerzeugnisses:
 –
 
-Zusammensetzung und organoleptische Eigenschaften,
+Zusammensetzung und organoleptische Eigenschaften;
 
 –
 
-Bezeichnung und Aufmachung,
+Bezeichnung und Aufmachung;
 
 –
 
-Einhaltung der Herstellungs- und Vermarktungsvorschriften.
+Einhaltung der Erzeugungs-, Herstellungs- und Vermarktungsvorschriften.
 
-2. Die Kontaktstellen, die von der Angelegenheit, deretwegen die Amtshilfe gemäss
-den Artikeln 16 und 17 eingeleitet worden ist, betroffen sind, unterrichten einander
-unverzüglich
+(4) Die Kontaktstellen, die von der Angelegenheit, deretwegen die Amtshilfe gemäss den Artikeln 18 und 20 eingeleitet worden ist, betroffen sind, unterrichten
+einander unverzüglich:
 –
 
 über den Verlauf der Untersuchungen, vornehmlich in Form von Berichten
-und anderen Unterlagen oder Informationsträgern, und
+und anderen Unterlagen oder Informationsträgern;
 
 –
 
 über die administrativen oder rechtlichen Folgen der betreffenden Vorgänge.
 
-3. Die in Anwendung dieses Titels entstehenden Reisekosten gehen zu Lasten der
-Partei, die im Zusammenhang mit den Massnahmen gemäss Artikel 16 Absätze 2
-und 4 einen Bediensteten benannt hat.
-83
-
-0.916.026.81
-
-Landwirtschaft
-
-4. Dieser Artikel berührt nicht die einzelstaatlichen Rechtsvorschriften über die
-Geheimhaltungspflicht bei gerichtlichen Ermittlungen.
-
-Untertitel IV
-Allgemeine Vorschriften
-Art. 22
-1. In Durchführung der Untertitel II und III kann eine zuständige Stelle einer Partei
-eine zuständige Stelle der anderen Partei um eine Probenahme gemäss den einschlägigen Rechtsvorschriften dieser Partei ersuchen.
-2. Die ersuchte Stelle verwahrt die gemäss Absatz 1 entnommenen Proben und
-bestimmt unter anderem das Laboratorium, in dem die Proben untersucht werden.
-Die ersuchende Stelle kann ein anderes Laboratorium bestimmen, um Parallelproben
-untersuchen zu lassen. Zu diesem Zweck stellt die ersuchte Stelle der ersuchenden
-Stelle eine entsprechende Zahl von Proben zur Verfügung.
-3. Bei Unstimmigkeiten zwischen der ersuchenden Stelle und der ersuchten Stelle
-hinsichtlich der Ergebnisse der Untersuchung nach Absatz 2 wird von einem gemeinsam bestellten Laboratorium eine Schiedsanalyse erstellt.
 Art. 23
-1. Sämtliche Auskünfte, die nach Massgabe dieses Titels in beliebiger Form erteilt
-werden, sind vertraulich. Sie unterliegen dem Amtsgeheimnis und geniessen den
-Schutz, den das innerstaatliche Recht der Partei, die sie erhalten hat, bzw. die entsprechenden für die Gemeinschaftsbehörden geltenden Vorschriften für derartige
-Auskünfte gewähren.
-2. Dieser Titel verpflichtet eine Partei mit strengeren Rechts- und Verwaltungsvorschriften für den Schutz von Industrie- und Geschäftsgeheimnissen als die in diesem
-Titel niedergelegten Vorschriften nicht, Auskünfte zu liefern, wenn die ersuchende
-Partei keine Vorkehrungen zur Einhaltung dieser strengeren Massstäbe trifft.
-3. Die erlangten Auskünfte dürfen nur für Zwecke dieses Titels verwendet werden;
-zu anderen Zwecken dürfen sie im Gebiet einer Partei nur mit vorheriger schriftlicher Zustimmung der auskunfterteilenden Stelle und gegebenenfalls mit von dieser
-Stelle auferlegten Einschränkungen verwendet werden.
-4. Absatz 1 steht der Verwendung von Auskünften bei Gerichts- und Verwaltungsverfahren wegen Straftaten nicht entgegen, soweit sie im Rahmen eines internationalen Rechtshilfeverfahrens erlangt wurden.
-5. Die Parteien dürfen die auf Grund dieses Titels erhaltenen Auskünfte und eingesehenen Schriftstücke als Beweismittel in Protokollen, Berichten, im Rahmen von
-Zeugenvernehmungen sowie in gerichtlichen Verfahren und Ermittlungen verwenden.
 
-84
+Kosten
+
+Die in Anwendung dieses Titels entstehenden Reisekosten gehen zu Lasten der
+Partei, die im Zusammenhang mit den Massnahmen gemäss Artikel 20 Absätze 2
+und 4 einen Bediensteten benannt hat.
+Art. 24
+
+Vertraulichkeit
+
+(1) Sämtliche Auskünfte, die nach Massgabe dieses Titels in beliebiger Form erteilt
+werden, sind vertraulich. Sie unterliegen dem Amtsgeheimnis und geniessen den
+Schutz, den das innerstaatliche Recht der Partei, die sie erhalten hat, bzw. die entsprechenden für die EU-Behörden geltenden Vorschriften für derartige Auskünfte
+gewähren.
+86
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
-Art. 24
-Natürliche und juristische Personen sowie Vereinigungen dieser Personen, deren
-berufliche Tätigkeit den in diesem Titel genannten Kontrollen unterzogen werden
-kann, dürfen diese Kontrollen in keiner Weise behindern und müssen sie jederzeit
-erleichtern.
+(2) Dieser Titel verpflichtet eine Partei mit strengeren Rechts- und Verwaltungsvorschriften für den Schutz von Industrie- und Geschäftsgeheimnissen als die in diesem
+Titel niedergelegten Vorschriften nicht, Auskünfte zu liefern, wenn die ersuchende
+Partei keine Vorkehrungen zur Einhaltung dieser strengeren Massstäbe trifft.
+(3) Die erlangten Auskünfte dürfen nur für Zwecke dieses Titels verwendet werden;
+zu anderen Zwecken dürfen sie im Gebiet einer Partei nur mit vorheriger schriftlicher Zustimmung der auskunfterteilenden Stelle und gegebenenfalls mit von dieser
+Stelle auferlegten Einschränkungen verwendet werden.
+(4) Absatz 1 steht der Verwendung von Auskünften bei Gerichts- und Verwaltungsverfahren wegen Straftaten nicht entgegen, soweit sie im Rahmen eines internationalen Rechtshilfeverfahrens erlangt wurden.
+(5) Die Parteien dürfen die aufgrund dieses Titels erhaltenen Auskünfte und eingesehenen Schriftstücke als Beweismittel in Protokollen, Berichten, im Rahmen von
+Zeugenvernehmungen sowie in gerichtlichen Verfahren und Ermittlungen verwenden.
 
 Titel IV
 Allgemeine Vorschriften
 Art. 25
-Die Titel I und II gelten nicht für in Artikel 2 genannte Weinbauerzeugnisse, die
-a)
 
-sich auf der Durchfuhr durch das Gebiet einer Partei befinden
+Ausschlüsse
 
-b)
-
-ihren Ursprung im Gebiet einer Partei haben und in kleinen Mengen nach
-den in Anlage 3 dieses Anhangs genannten Bedingungen und Verfahren
+(1) Die Titel I und II gelten nicht für in Artikel 2 genannte Weinbauerzeugnisse,
+die:
+(a) sich auf der Durchfuhr durch das Gebiet einer Partei befinden; oder
+(b) ihren Ursprung im Gebiet einer Partei haben und in kleinen Mengen nach
+den in Anlage 5 dieses Anhangs genannten Bedingungen und Verfahren
 zwischen den Parteien versandt werden.
-
-oder
-
+(2) Die Anwendung des Briefwechsels zwischen der Gemeinschaft und der Schweiz
+über die Zusammenarbeit bei der amtlichen Kontrolle von Weinen, der am 15. Oktober 198450 in Brüssel unterzeichnet wurde, wird ausgesetzt, solange dieser Anhang
+in Kraft ist.
 Art. 26
-Die Parteien
-a)
 
-übermitteln einander zum Zeitpunkt des Inkrafttretens dieses Anhangs:
-– die Verzeichnisse der Stellen, die für die Ausstellung der Begleitpapiere
-für die Beförderung von Weinbauerzeugnissen gemäss Artikel 4 Absatz
-1 zuständig sind;
-– die Verzeichnisse der Stellen, die für die Bescheinigung der Ursprungsbezeichnung in den Begleitpapieren für die Beförderung von Weinbauerzeugnissen gemäss Artikel 4 Absatz 1 zuständig sind;
-– die Verzeichnisse der zuständigen Stellen und der Kontaktstellen gemäss Artikel 12 Buchstaben b und c;
-– die Verzeichnisse der Laboratorien, die zur Durchführung der Analysen
-gemäss Artikel 22 Absatz 2 befugt sind,
+Konsultationen
 
-b)
-
-konsultieren und unterrichten einander im einzelnen über die Massnahmen,
-die sie zur Anwendung dieses Anhangs erlassen. Insbesondere übermitteln
-sie einander die nationalen Vorschriften und eine Zusammenfassung der
-Verwaltungs- und Rechtsentscheidungen von besonderer Bedeutung für die
-ordnungsgemässe Anwendung des Abkommens.
-
-Art. 27
-1. Die gemäss Artikel 6 Absatz 7 des Abkommens eingerichtete Arbeitsgruppe
-«Weinbauerzeugnisse», im Folgenden Arbeitsgruppe genannt, prüft alle Fragen im
-Zusammenhang mit diesem Anhang und seiner Umsetzung.
-
-85
-
-0.916.026.81
-
-Landwirtschaft
-
-2. Die Arbeitsgruppe prüft regelmässig die Entwicklung der innerstaatlichen
-Rechts- und Verwaltungsvorschriften der Parteien in den Regelungsbereichen dieses
-Anhangs. Sie arbeitet insbesondere Vorschläge zur Anpassung und Aktualisierung
-der Anlagen zu diesem Anhang aus und legt diese dem Ausschuss vor.
-Art. 28
-1. Unbeschadet Artikel 5 Absatz 8 dürfen die Weinbauerzeugnisse, die bei Inkrafttreten dieses Anhangs gemäss den innerstaatlichen Rechtsvorschriften der Parteien
-in einer Weise erzeugt, bereitet, bezeichnet und aufgemacht sind, die nach dem
-Anhang nicht mehr zulässig ist, bis zur Ausschöpfung der Bestände vermarktet
-werden.
-2. Unbeschadet etwaiger vom Ausschuss zu erlassender anderslautender Vorschriften dürfen Weinbauerzeugnisse, die gemäss den zum Zeitpunkt des Vermarktens
-geltenden Vorschriften dieses Anhangs erzeugt, bereitet, bezeichnet und aufgemacht
-sind, deren Erzeugung, Bereitung, Bezeichnung und Aufmachung jedoch nach einer
-Änderung des Anhangs diesen Bestimmungen nicht mehr entspricht, bis zur Ausschöpfung der Bestände vermarktet werden.
-Art. 29
-1. Ist eine Partei der Ansicht, dass die andere Partei einer Verpflichtung aus diesem
+(1) Ist eine Partei der Ansicht, dass die andere Partei einer Verpflichtung aus diesem
 Anhang nicht nachgekommen ist, so finden Konsultationen zwischen den Parteien
 statt.
-2. Die Partei, die die Konsultationen beantragt, übermittelt der anderen Partei alle
+(2) Die Partei, die die Konsultationen beantragt, übermittelt der anderen Partei alle
 erforderlichen Angaben für eine eingehende Prüfung des betreffenden Falles.
-3. Falls eine Verzögerung eine Gefahr für die menschliche Gesundheit bedeuten
-oder die Wirksamkeit der Massnahmen zur Betrugsbekämpfung beeinträchtigen
-könnte, können ohne vorherige Konsultationen geeignete vorläufige Schutzmassnahmen getroffen werden, sofern Konsultationen unmittelbar nach Ergreifen dieser
-Massnahme stattfinden.
-4. Haben die Parteien nach Ablauf der Konsultationen gemäss den Absätzen 1 und 3
-keine Einigung erzielt, so kann die Partei, die die Konsultationen beantragt oder die
-in Absatz 3 genannten Massnahmen getroffen hat, geeignete Schutzmassnahmen
-ergreifen, um die ordnungsgemässe Anwendung dieses Anhangs zu ermöglichen.
-Art. 30
-Die Anwendung des Briefwechsels zwischen der Gemeinschaft und der Schweiz
-über die Zusammenarbeit bei der amtlichen Kontrolle von Weinen, der am 15. Oktober 198454 in Brüssel unterzeichnet wurde, wird ausgesetzt, solange dieser Anhang
-in Kraft ist.
 
-54
+50
 
-86
-
-SR 0.817.423
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-Anlage 155
-
-Verzeichnis der Rechtsakte über Weinbauerzeugnisse gemäss
-Artikel 456
-A. Rechtsakte betreffend die Einfuhr in die Schweiz und die
-Vermarktung von Weinbauerzeugnissen mit Ursprung in der
-Gemeinschaft
-Rechtsakte, auf die Bezug genommen wird:
-
-55
-
-56
-
-1.
-
-Richtlinie 75/106/EWG des Rates vom 19. Dezember 1974 zur Angleichung
-der Rechtsvorschriften der Mitgliedstaaten über die Abfüllung bestimmter
-Flüssigkeiten nach Volumen in Fertigpackungen (ABl. L 42 vom 15.2.1975
-S. 1), zuletzt geändert durch die Richtlinie 89/676/EWG (ABl. L 398 vom
-30.12.1989, S. 18).
-
-2.
-
-Richtlinie 89/107/EWG des Rates vom 21. Dezember 1988 zur Angleichung
-der Rechtsvorschriften der Mitgliedstaaten über Zusatzstoffe, die in Lebensmitteln verwendet werden dürfen (ABl. L 40 vom 11.2.1989, S. 27), berichtigt im ABl. L 100 vom 1.4.1998, S. 72, und zuletzt geändert durch die Verordnung (EG) Nr. 1882/2003 des Europäischen Parlaments und des Rates
-(ABl. L 284 vom 31.10.2003, S. 1).
-
-3.
-
-Richtlinie 89/396/EWG des Rates vom 14. Juni 1989 über Angaben oder
-Marken, mit denen sich das Los, zu dem ein Lebensmittel gehört, feststellen
-lässt (ABl. L 186 vom 30.6.1989, S. 21), zuletzt geändert durch die Richtlinie 92/11/EWG (ABl. L 65 vom 11.3.1992, S. 32).
-
-4.
-
-Richtlinie 94/36/EG des Europäischen Parlaments und des Rates vom
-30. Juni 1994 über Farbstoffe, die in Lebensmitteln verwendet werden dürfen (ABl. L 237 vom 10.9.1994, S. 13), berichtigt in ABl. L 259 vom
-7.10.1994, S. 33, ABl. L 252 vom 4.10.1994, S. 23 und ABl. L 124 vom
-25.5.2000, S. 66.
-
-5.
-
-Richtlinie Nr. 95/2/EG des Europäischen Parlaments und des Rates vom
-20. Februar 1995 über andere Lebensmittelzusatzstoffe als Farbstoffe und
-Süsssungsmittel (ABl. L 61 vom 18.3.1995, S. 1), berichtigt im ABl. L 248
-vom 14.10.1995, S. 60 und Richtlinie 94/35/EG über Süsssungsmittel, die in
-Lebensmitteln verwendet werden dürfen (ABl. L 237 vom 10.9.1994, S. 3)
-zuletzt geändert durch die Richtlinie 2006/52/EG des Europäischen Parlaments und des Rates vom 5. Juli 2006 (ABl. L 204 vom 26.7.2006, S. 10)
-berichtigt im ABl. L 78 vom 17.3.2007, S. 32.
-
-Fassung gemäss Art. 1 Ziff. 10 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
-Rechtsvorschriften der Gemeinschaft: Stand 5. Sept. 2006; Rechtsvorschriften der
-Schweiz: Stand 31. Dez. 2006.
+AS 1984 1317
 
 87
 
@@ -5308,91 +5289,55 @@ Schweiz: Stand 31. Dez. 2006.
 
 Landwirtschaft
 
-6.
+(3) Falls eine Verzögerung eine Gefahr für die menschliche Gesundheit bedeuten
+oder die Wirksamkeit der Massnahmen zur Betrugsbekämpfung beeinträchtigen
+könnte, können ohne vorherige Konsultationen geeignete vorläufige Schutzmassnahmen getroffen werden, sofern Konsultationen unmittelbar nach Ergreifen dieser
+Massnahme stattfinden.
+(4) Haben die Parteien nach Ablauf der Konsultationen gemäss den Absätzen 1
+und 3 keine Einigung erzielt, so kann die Partei, die die Konsultationen beantragt
+oder die in Absatz 3 genannten Massnahmen getroffen hat, geeignete Schutzmassnahmen ergreifen, um die ordnungsgemässe Anwendung dieses Anhangs zu ermöglichen.
+Art. 27
 
-Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates vom
-20. März 2000 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
-über die Etikettierung und Aufmachung von Lebensmitteln sowie die Werbung hierfür (ABl. L 109 vom 6.5.2000, S. 29), geändert durch die Richtlinie 2003/89/EG (ABl. L 308 vom 25.11.2003, S. 1).
+Arbeitsgruppe
 
-7.
+(1) Die gemäss Artikel 6 Absatz 7 des Abkommens eingerichtete Arbeitsgruppe
+«Weinbauerzeugnisse», im folgenden Arbeitsgruppe genannt, prüft alle Fragen im
+Zusammenhang mit diesem Anhang und seiner Umsetzung.
+(2) Die Arbeitsgruppe prüft regelmässig die Entwicklung der innerstaatlichen
+Rechts- und Verwaltungsvorschriften der Parteien in den Regelungsbereichen dieses
+Anhangs. Sie arbeitet insbesondere Vorschläge zur Anpassung und Aktualisierung
+der Anlagen dieses Anhangs aus und legt diese dem Ausschuss vor.
+Art. 28
 
-Richtlinie 2002/63/EG der Kommission vom 11. Juli 2002 zur Festlegung
-gemeinschaftlicher Probenahmemethoden zur amtlichen Kontrolle von Pestizidrückständen in und auf Erzeugnissen pflanzlichen und tierischen Ursprungs und zur Aufhebung der Richtlinie 79/700/EWG (ABl. L 187 vom
-16.7.2002, S. 30).
+Übergangsbestimmungen
 
-8.
+(1) Unbeschadet Artikel 8 Absatz 10 dürfen die Weinbauerzeugnisse, die bei Inkrafttreten dieses Anhangs gemäss den innerstaatlichen Rechtsvorschriften der
+Parteien in einer Weise erzeugt, bereitet, bezeichnet und aufgemacht sind, die nach
+dem Anhang nicht mehr zulässig ist, bis zur Ausschöpfung der Bestände vermarktet
+werden.
+(2) Unbeschadet etwaiger vom Ausschuss zu erlassender anderslautender Vorschriften dürfen Weinbauerzeugnisse, die gemäss den zum Zeitpunkt des Vermarktens
+geltenden Vorschriften dieses Anhangs erzeugt, bereitet, bezeichnet und aufgemacht
+sind, deren Erzeugung, Bereitung, Bezeichnung und Aufmachung jedoch nach einer
+Änderung des Anhangs diesen Bestimmungen nicht mehr entspricht, bis zur Ausschöpfung der Bestände vermarktet werden.
 
-Verordnung (EG) Nr. 1935/2004 des Europäischen Parlaments und des Rates vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG (ABl. L 338 vom
-13.11.2004, S. 4).
-
-9.
-
-Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates
-vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder
-auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur
-Änderung der Richtlinie 91/414/EWG des Rates (ABl. L 70 vom 16.3.2005,
-S. 1).
-
-10. Verordnung (EWG) Nr. 315/93 des Rates vom 8. Februar 1993 zur Festlegung von gemeinschaftlichen Verfahren zur Kontrolle von Kontaminanten
-in Lebensmitteln (ABl. L 37 vom 13.2.1993, S. 1), zuletzt geändert durch
-die Verordnung (EG) Nr. 1882/2003 des Europäischen Parlaments und des
-Rates (ABl. L 284 vom 31.10.2003, S. 1).
-11. Verordnung (EG) Nr. 1493/1999 des Rates vom 17. Mai 1999 über die gemeinsame Marktorganisation für Wein (ABl. L 179 vom 14.7.1999,
-S. 1), zuletzt geändert durch die Verordnung (EG) Nr. 1791/2006 vom
-20. November 2006 (ABl. L 363 vom 20.12.2006, S. 1).
-12. Verordnung (EWG) Nr. 1907/85 der Kommission vom 10. Juli 1985 über
-das Verzeichnis der Rebsorten und Gebiete, von bzw. aus denen zur
-Schaumweinherstellung in der Gemeinschaft eingeführter Wein stammt
-(ABl. L 179 vom 11.7.1985, S. 21).
-13. Verordnung (EWG) Nr. 2676/90 der Kommission vom 17. September 1990
-zur Festlegung gemeinsamer Analysemethoden für den Weinsektor (ABl.
-L 272 vom 3.10.1990, S. 1), zuletzt geändert durch die Verordnung (EG)
-Nr. 1293/2005 (ABl. L 205 vom 6.8.2005, S. 12).
-14. Verordnung (EG) Nr. 1227/2000 der Kommission vom 31. Mai 2000 mit
-Durchführungsbestimmungen zur Verordnung (EG) Nr. 1493/1999 des Rates über die gemeinsame Marktorganisation für Wein hinsichtlich des Produktionspotentials (ABl. L 143 vom 16.6.2000, S. 1), zuletzt geändert durch
-die Verordnung (EG) Nr. 1216/2005 (ABl. L 199 vom 29.7.2005, S. 32).
-15. Verordnung (EG) Nr. 1607/2000 der Kommission vom 24. Juli 2000 mit
-Durchführungsbestimmungen zur Verordnung (EG) Nr. 1493/1999 über die
 88
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
+Anlage 1
 
-gemeinsame Marktorganisation für Wein, insbesondere für Qualitätsweine
-bestimmter Anbaugebiete (ABl. L 185 vom 25.7.2000, S. 17).
-16. Verordnung (EG) Nr. 1622/2000 der Kommission vom 24. Juli 2000 mit
-Durchführungsbestimmungen zur Verordnung (EG) Nr. 1493/1999 über die
-gemeinsame Marktorganisation für Wein und zur Einführung eines Gemeinschaftskodex der önologischen Verfahren und Behandlungen (ABl. L 194
-vom 31.7.2000, S. 1), zuletzt geändert durch die Verordnung (EG)
-Nr. 1507/2006 (ABl. L 280 vom 12.10.2006, S. 9).
-17. Verordnung (EG) Nr. 884/2001 der Kommission vom 24. April 2001 mit
-Durchführungsbestimmungen zu den Begleitdokumenten für die Beförderung von Weinbauerzeugnissen und zu den Ein- und Ausgangsbüchern im
-Weinsektor (ABl. L 128 vom 10.5.2001, S. 32), zuletzt geändert durch die
-Verordnung (EG) Nr. 1507/2006 (ABl. L 280 vom 12.10.2006, S. 9).
-Die Verordnung gilt für die Zwecke dieses Anhangs mit folgenden Anpassungen:
-a) Gilt gemäss Artikel 7 der Verordnung das Begleitpapier als Bescheinigung der Ursprungsbezeichnung, so werden die Angaben im Fall
-von Artikel 7 Absatz 1 Buchstabe c erster Gedankenstrich beglaubigt,
-und zwar
-– auf den Ausfertigungen 1, 2 und 4, wenn das Muster nach der
-Verordnung (EWG) Nr. 2719/92 verwendet wird, oder
-– auf den Ausfertigungen 1 und 2, wenn das Muster nach der Verordnung (EWG) Nr. 3649/92 verwendet wird.
-b) Bei der Beförderung nach Artikel 8 Absatz 2 finden folgende Bestimmungen Anwendung:
-i) bei Verwendung des Musters nach der Verordnung (EWG)
-Nr. 2719/92:
-– Die Ausfertigung 2 begleitet das Erzeugnis vom Verladen bis
-zum Entladen in der Schweiz und wird dem Empfänger oder
-seinem Vertreter übergeben,
-– die Ausfertigung 4 oder eine beglaubigte Kopie der Ausfertigung 4 wird den zuständigen schweizerischen Behörden vom
-Empfänger übergeben;
-ii) bei Verwendung des Musters nach der Verordnung (EWG)
-Nr. 3649/92:
-– Die Ausfertigung 2 begleitet das Erzeugnis vom Verladen bis
-zum Entladen in der Schweiz und wird dem Empfänger oder
-seinem Vertreter übergeben,
-– eine beglaubigte Kopie der Ausfertigung 2 wird den zuständigen schweizerischen Behörden vom Empfänger übergeben;
-c) zusätzlich zu den Angaben nach Artikel 3 enthält das Begleitpapier gemäss der Richtlinie 89/396/EWG des Rates (ABl. L 186 vom
-30.6.1989, S. 21) eine Angabe, mit der sich das Los, zu dem das Weinbauerzeugnis gehört, feststellen lässt.
+Weinbauerzeugnisse gemäss Artikel 2
+Für die Europäische Union:
+Verordnung (EG) Nr. 1234/2007 des Rates vom 22. Oktober 2007 über eine gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für bestimmte
+landwirtschaftliche Erzeugnisse (Verordnung über die einheitliche GMO) (ABl.
+L 299 vom 16.11.2007, S. 1), zuletzt geändert durch die Verordnung (EU)
+Nr. 1234/2010 des Europäischen Parlaments und des Rates vom 15. Dezember 2010
+(ABl. L 346 vom 30.12.2010, S. 11). Erzeugnisse der KN-Codes 2009 61, 2009 69
+und 2204 (ABl. L 256 vom 7.9.1987, S. 1).
+Für die Schweiz:
+Kapitel 2 der Verordnung des Eidgenössischen Departements des Innern (EDI) vom
+23. November 2005 über alkoholische Getränke, zuletzt geändert am 15. Dezember 2010 (AS 2010 6391), für Erzeugnisse der schweizerischen Zolltarif nummern 2009.60 und 2204.
 
 89
 
@@ -5400,12968 +5345,44 @@ c) zusätzlich zu den Angaben nach Artikel 3 enthält das Begleitpapier gemäss 
 
 Landwirtschaft
 
-18. Verordnung (EG) Nr. 753/2002 der Kommission vom 29. April 2002
-mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 1493/1999 des
-Rates hinsichtlich der Beschreibung, der Bezeichnung, der Aufmachung und
-des Schutzes bestimmter Weinbauerzeugnisse (ABl. L 118 vom 4.5.2002,
-S. 1), zuletzt geändert durch die Verordnung (EG) Nr. 1951/2006
-(ABl. L 367 vom 22.12.2006, S. 46).
+Anlage 2
 
-B. Rechtsakte betreffend die Einfuhr in die Gemeinschaft und die
-Vermarktung von Weinbauerzeugnissen mit Ursprung in der Schweiz
-Rechtsakte, auf die Bezug genommen wird:
-1. Bundesgesetz vom 29. April 1998 über die Landwirtschaft, zuletzt geändert am
-24. März 2006 (AS (Amtliche Sammlung) 2006 3861).
-2. Verordnung vom 7. Dezember 1998 über den Rebbau und die Einfuhr von Wein
-(AS 2005 2159).
-3. Verordnung des Bundesamtes für Landwirtschaft (BLW) vom 7. Dezember 1998
-über das Rebsortenverzeichnis und über die Prüfung der Rebsorten (AS 1999 535).
-4. Verordnung vom 28. Mai 1997 über die Kontrolle des Handels mit Wein, zuletzt
-geändert am 8. November 2006 (AS 2006 4705).
-5. Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG), zuletzt geändert am 16. Dezember 2005
-(AS 2006 2363).
-6. Lebensmittel- und Gebrauchsgegenständeverordnung vom 23. November 2005
-(LGV), zuletzt geändert am 15. November 2006 (AS 2006 4909).
-7. Verordnung des Eidgenössischen Departements des Innern (EDI) vom
-23. November 2005 über alkoholische Getränke, zuletzt geändert am 15. November
-2006 (AS 2006 4967).
-Abweichend von Artikel 10 der Verordnung gelten für die Bezeichnung und Aufmachung die in den folgenden Verordnungen genannten Regeln für Erzeugnisse aus
-Drittländern:
-(1) Verordnung (EG) Nr. 1493/1999 des Rates vom 17. Mai 1999 über die gemeinsame Marktorganisation für Wein (ABl. L 179 vom 14.7.1999, S. 1),
-Titel V Kapitel II und Anhänge VII und VIII, zuletzt geändert durch die
-Verordnung (EG) Nr. 1795/2003 (ABl. L 262 vom 14.10.2003, S. 1).
-Die Verordnung gilt für die Zwecke dieses Anhangs mit folgenden Anpassungen:
-aa) abweichend von Anhang VII Teil A Nummer 2 Buchstaben a und b
-können die Begriffe «Tafelwein» und «Landwein» einschliesslich ihrer
-Übersetzungen unter den in den schweizerischen Rechtsvorschriften
-festgelegten Bedingungen für schweizerische Weine der Kategorie 2
-verwendet werden;
-
-90
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-bb) wenn der schweizerische Wein in Behältnissen mit einem Nennvolumen von bis zu 60 Litern abgefüllt wurde, kann die in Anhang VII Teil
-A Nummer 3 Buchstabe b vorgesehene Angabe des Importeurs durch
-jene des Erzeugers, der Weinkellerei, des Händlers oder des Abfüllers
-in der Schweiz ersetzt werden;
-(2) Verordnung (EG) Nr. 753/2002 der Kommission vom 29. April 2002 mit
-Durchführungsbestimmungen zur Verordnung (EG) Nr. 1493/1999 des Rates hinsichtlich der Beschreibung, der Bezeichnung, der Aufmachung und
-des Schutzes bestimmter Weinbauerzeugnisse (ABl. L 118 vom 4.5.2002,
-S. 1), zuletzt geändert durch die Verordnung (EG) Nr. 316/2004 vom
-20. Februar 2004 (ABl. L 55 vom 24.2.2004, S. 16).
-Die Verordnung gilt für die Zwecke dieses Anhangs mit folgenden Anpassungen:
-aa) Abweichend von Artikel 12 Absatz 4 kann der Alkoholgehalt in Volumenprozenten durch Zehnteleinheiten angegeben werden;
-bb) abweichend von Artikel 16 Absatz 1 können die Begriffe «halbtrocken»
-und «lieblich» durch «leicht süss» bzw. «halbsüss» ersetzt werden;
-cc) abweichend von Artikel 18 ist die Angabe eines Jahrgangs für Weine
-der Kategorien 1 und 2 zulässig, wenn mindestens 85 % der für die Bereitung des Weins verwendeten Trauben in dem betreffenden Jahr geerntet wurden;
-dd) abweichend von Artikel 19 ist die Angabe einer oder mehrerer Rebsorten zulässig, wenn der schweizerische Wein zu mindestens 85 % aus
-den angegebenen Sorten gewonnen wurde. Bei Angabe mehrerer Sorten
-sind diese in mengenmässig absteigender Reihenfolge zu nennen;
-der in der Verordnung genannte Begriff «Erzeugermitgliedstaat(en)» gilt
-ebenfalls für die Schweiz.
-8. Verordnung des Eidgenössischen Departements des Innern (EDI) vom
-23. November 2005 über die Kennzeichnung und Anpreisung von Lebensmitteln
-(LKV), zuletzt geändert am 15. November 2006 (AS 2006 4981).
-9. Verordnung des Eidgenössischen Departements des Innern (EDI) vom
-23. November 2005 über die in Lebensmitteln zulässigen Zusatzstoffe (Zusatzstoffverordnung, ZuV) (AS 2005 6191).
-10. Verordnung des Eidgenössischen Departements des Innern (EDI) vom 26. Juni
-1995 über Fremd- und Inhaltsstoffe in Lebensmitteln (Fremd- und Inhaltsstoffverordnung, FIV), zuletzt geändert am 29. September 2006 (AS 2006 4099).
-11. Richtlinie 75/106/EWG des Rates vom 19. Dezember 1974 zur Angleichung der
-Rechtsvorschriften der Mitgliedstaaten über die Abfüllung bestimmter Flüssigkeiten
-nach Volumen in Fertigpackungen (ABl. L 42 vom 15.2.1975 S. 1), zuletzt geändert
-durch die Richtlinie 89/676/EWG (ABl. L 398 vom 30.12.1989, S. 18).
-
-91
-
-0.916.026.81
-
-Landwirtschaft
-
-12. Verordnung (EG) Nr. 884/2001 der Kommission vom 24. April 2001 mit
-Durchführungsbestimmungen zu den Begleitdokumenten für die Beförderung von
-Weinbauerzeugnissen und zu den Ein- und Ausgangsbüchern im Weinsektor (ABl.
-L 128 vom 10.5.2001, S. 32), zuletzt geändert durch die Verordnung (EG)
-Nr. 908/2004 (ABl. L 163 vom 30.4.2004, S. 56).
-Die Verordnung gilt für die Zwecke dieses Anhangs mit folgenden Anpassungen:
-
-92
-
-a)
-
-Bei allen Einfuhren von Weinbauerzeugnissen mit Ursprung in der Schweiz
-in die Gemeinschaft ist ein Begleitpapier entsprechend dem Beschluss der
-Kommission vom 29. Dezember 2004 (ABl. L 4 vom 6.1.2005, S. 12) vorzulegen;
-
-b)
-
-dieses Begleitpapier ersetzt das Dokument VI1 gemäss der Verordnung (EG)
-Nr. 883/2001 der Kommission vom 24. April 2001 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 1493/1999 des Rates hinsichtlich
-der Handelsregelung für Erzeugnisse des Weinsektors mit Drittländern (ABl.
-L 128 vom 10.5.2001, S. 1), zuletzt geändert durch die Verordnung (EG)
-Nr. 908/2004 (ABl. L 163 vom 30.4.2004, S. 56);
-
-c)
-
-die in der Verordnung genannten Begriffe «Mitgliedstaat(en)» und «gemeinschaftliche und (oder) einzelstaatliche Vorschriften (Bestimmungen)» gelten
-ebenfalls für die Schweiz bzw. die schweizerischen Rechtsvorschriften.
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-Anlage 257
-
-Geschützte Namen gemäss Artikel 6
-
-A. Geschützte Namen von Weinbauerzeugnissen mit Ursprung
-in der Gemeinschaft
-I. Besondere traditionelle Begriffe der Gemeinschaft
-1.1
-
-Folgende Begriffe, die in der Verordnung (EG) Nr. 1493/1999 des Rates
-vom 17. Mai 1999 über die gemeinsame Marktorganisation für Wein
-(ABl. L 179 vom 14.7.1999, S. 1), zuletzt geändert durch die Verordnung
-(EG) Nr. 1791/2006 vom 20. November 2006 (ABl. L 363 vom 20.12.2006,
-S. 1), genannt sind:
-(i) der Begriff «Qualitätswein bestimmter Anbaugebiete», einschliesslich
-seiner Abkürzung «Qualitätswein b. A.», sowie die entsprechenden
-Begriffe und Abkürzungen in den anderen Sprachen der Gemeinschaft;
-(ii) der Begriff «Qualitätsschaumwein bestimmter Anbaugebiete», einschliesslich seiner Abkürzung «Qualitätsschaumwein b. A.», sowie die
-entsprechenden Begriffe und Abkürzungen in den anderen Sprachen der
-Gemeinschaft, und der Begriff «Sekt bestimmter Anbaugebiete» oder
-«Sekt b. A.»;
-(iii) der Begriff «Qualitätsperlwein bestimmter Anbaugebiete», einschliesslich seiner Abkürzung «Qualitätsperlwein b. A.», sowie die entsprechenden Begriffe und Abkürzungen in den anderen Sprachen der Gemeinschaft;
-(iv) der Begriff «Qualitätslikörwein bestimmter Anbaugebiete», einschliesslich seiner Abkürzung «Qualitätslikörwein b. A.», sowie die entsprechenden Begriffe und Abkürzungen in den anderen Sprachen der Gemeinschaft.
-
-1.2
-
-Folgende Begriffe, die in der Verordnung (EG) Nr. 1493/1999 des Rates
-vom 17. Mai 1999 über die gemeinsame Marktorganisation für Wein
-(ABl. L 179 vom 14.7.1999, S. 1), zuletzt geändert durch die Verordnung
-(EG) Nr. 1791/2006 vom 20. November 2006 (ABl. L 363 vom 20.12.2006,
-S. 1), genannt sind:
-– «  »
-– «vino generoso»
-– «vino generoso de licor»
-– «vinho generoso»
-– «vino dulce natural»
-
-57
-
-Fassung gemäss Art. 1 Ziff. 11-13 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
-
-93
-
-0.916.026.81
-–
-–
-–
-1.3
-
-Landwirtschaft
-
-«vino dolce naturale»
-«vinho dolce natural»
-«vin doux naturel».
-
-Der Begriff «Crémant».
-
-II. Geographische Angaben und traditionelle Begriffe
-der Mitgliedstaaten
-I.
-
-Weine mit Ursprung in Deutschland
-
-II.58
-
-Weine mit Ursprung in Frankreich
-
-III.
-
-Weine mit Ursprung in Spanien
-
-IV.
-
-Weine mit Ursprung in Griechenland
-
-V.
-
-Weine mit Ursprung in Italien
-
-VI.
-
-Weine mit Ursprung in Luxemburg
-
-VII.
-
-Weine mit Ursprung in Portugal
-
-VIII.
-
-Weine mit Ursprung im Vereinigten Königreich
-
-IX.
-
-Weine mit Ursprung in Österreich
-
-X.
-
-Weine mit Ursprung in der Tschechischen Republik
-
-XI.
-
-Weine mit Ursprung in Zypern
-
-XII.
-
-Weine mit Ursprung in Ungarn
-
-XIII.
-
-Weine mit Ursprung in Malta
-
-XIV.
-
-Weine mit Ursprung in der Slowakei
-
-XV.
-
-Weine mit Ursprung in Slowenien
-
-XVI.
-
-Weine mit Ursprung in Belgien
-
-XVII.
-
-Weine mit Ursprung in Bulgarien
-
-XVIII.
-
-Weine mit Ursprung in Rumänien
-
-58
-
-94
-
-Gemäss Verordnung (EG) Nr. 753/2002: Art. 14 Abs. 1 Bst. c, Art. 24, Art. 28 und
-Art. 29 für traditionelle Begriffe der Gemeinschaft sowie Art. 28 Bst. a und Art. 31 für
-geografische Angaben.
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-I. Weine mit Ursprung in der Bundesrepublik Deutschland
-A. Geographische Angaben
-1
-
-Qualitätsweine bestimmter Anbaugebiete
-
-1.1
-
-Namen der bestimmten Anbaugebiete
-
-Ahr
-Baden
-Franken
-Hessische Bergstrasse
-Mittelrhein
-Mosel-Saar-Ruwer
-Nahe
-Rheinpfalz
-Rheingau
-Rheinhessen
-Saale-Unstrut
-Sachsen
-Württemberg
-1.2
-
-Namen der Bereiche, Gemeinden oder Ortsteile
-
-1.2.1
-
-Bestimmtes Anbaugebiet Ahr
-
-(a) Bereich:
-Bereich Walporzheim/Ahrtal
-(b) Grosslage:
-Klosterberg
-(c) Einzellagen:
-Blume
-Burggarten
-Goldkaul
-Hardtberg
-Herrenberg
-Laacherberg
-
-Mönchberg
-Pfaffenberg
-Sonnenberg
-Steinkaul
-Übigberg
-
-(d) Gemeinden oder Ortsteile:
-Ahrbrück
-Ahrweiler
-Altenahr
-Bachem
-Bad Neuenahr-Ahrweiler
-Dernau
-Ehlingen
-Heimersheim
-Heppingen
-
-Lohrsdorf
-Marienthal
-Mayschoss
-Neuenahr
-Pützfeld
-Rech
-Reimerzhoven
-Walporzheim
-
-95
-
-0.916.026.81
-
-1.2.2
-
-Landwirtschaft
-
-Bestimmtes Anbaugebiet Hessische Bergstrasse
-
-(a) Bereiche:
-Bereich Starkenburg
-Bereich Umstadt
-(b) Grosslagen:
-Rott
-Schlossberg
-Wolfsmagen
-(c) Einzellagen:
-Eckweg
-Fürstenlager
-Guldenzoll
-Hemsberg
-Herrenberg
-Höllberg
-Kalkgasse
-(d) Gemeinden oder Ortsteile:
-Alsbach
-Bensheim
-Bensheim-Auerbach
-Bensheim-Schönberg
-Dietzenbach
-Erbach
-Gross-Umstadt
-1.2.3
-
-Maiberg
-Paulus
-Steingeröll
-Steingerück
-Steinkopf
-Stemmler
-Streichling
-Hambach
-Heppenheim
-Klein-Umstadt
-Rossdorf
-Seeheim
-Zwingenberg
-
-Bestimmtes Anbaugebiet Mittelrhein
-
-(a) Bereiche:
-Bereich Loreley
-Bereich Siebengebirge
-(b) Grosslagen:
-Burg-Hammerstein
-Burg Rheinfels
-Gedeonseck
-Herrenberg
-Lahntal
-Loreleyfelsen
-
-96
-
-Marxburg
-Petersberg
-Schloss Reichenstein
-Schloss Schönburg
-Schloss Stahleck
-
-(c) Einzellagen:
-Brünnchen
-Fürstenberg
-Gartenlay
-Klosterberg
-Römerberg
-
-Schloss Stahlberg
-Sonne
-St. Martinsberg
-Wahrheit
-Wolfshöhle
-
-(d) Gemeinden oder Ortsteile:
-Ariendorf
-
-Bacharach
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Bacharach-Steeg
-Bad Ems
-Bad Hönningen
-Boppard
-Bornich
-Braubach
-Breitscheid
-Brey
-Damscheid
-Dattenberg
-Dausenau
-Dellhofen
-Dörscheid
-Ehrenbreitstein
-Ehrental
-Ems
-Engenhöll
-Erpel
-Fachbach
-Filsen
-Hamm
-Hammerstein
-Henschhausen
-Hirzenach
-Kamp-Bornhofen
-Karthaus
-Kasbach-Ohlenberg
-Kaub
-Kestert
-Koblenz
-Königswinter
-Lahnstein
-Langscheid
-Leubsdorf
-Leutesdorf
-Linz
-1.2.4
-
-0.916.026.81
-
-Manubach
-Medenscheid
-Nassau
-Neurath
-Niederburg
-Niederdollendorf
-Niederhammerstein
-Niederheimbach
-Nochern
-Oberdiebach
-Oberdollendorf
-Oberhammerstein
-Obernhof
-Oberheimbach
-Oberwesel
-Osterspai
-Patersberg
-Perscheid
-Rheinbreitbach
-Rheinbrohl
-Rheindiebach
-Rhens
-Rhöndorf
-Sankt-Goar
-Sankt-Goarshausen
-Schloss Fürstenberg
-Spay
-Steeg
-Trechtingshausen
-Unkel
-Urbar
-Vallendar
-Weinähr
-Wellmich
-Werlau
-Winzberg
-
-Bestimmtes Anbaugebiet Mosel-Saar-Ruwer
-
-(a) Allgemein:
-Mosel
-Moseltaler
-Ruwer
-Saar
-(b) Bereiche:
-Bereich Bernkastel
-Bereich Moseltor
-Bereich Obermosel
-97
-
-0.916.026.81
-
-Landwirtschaft
-
-Bereich Saar-Ruwer
-Bereich Zell
-(c) Grosslagen:
-Badstube
-Gipfel
-Goldbäumchen
-Grafschaft
-Köningsberg
-Kurfürstlay
-Münzlay
-Nacktarsch
-Probstberg
-(d) Einzellagen:
-Abteiberg
-Adler
-Altarberg
-Altärchen
-Altenberg
-Annaberg
-Apotheke
-Auf der Wiltingerkupp
-Blümchen
-Bockstein
-Brauneberg
-Braunfels
-Brüderberg
-Bruderschaft
-Burg Warsberg
-Burgberg
-Burglay
-Burglay-Felsen
-Burgmauer
-Busslay
-Carlsfelsen
-Doctor
-Domgarten
-Domherrenberg
-Edelberg
-Elzhofberg
-Engelgrube
-Engelströpfchen
-Euchariusberg
-Falkenberg
-Falklay
-Felsenkopf
-Fettgarten
-Feuerberg
-98
-
-Römerlay
-Rosenhang
-Sankt Michael
-Scharzlay
-Schwarzberg
-Schwarze Katz
-Vom heissem Stein
-Weinhex
-
-Frauenberg
-Funkenberg
-Geisberg
-Goldgrübchen
-Goldkupp
-Goldlay
-Goldtröpfchen
-Grafschafter Sonnenberg
-Grosser Herrgott
-Günterslay
-Hahnenschrittchen
-Hammerstein
-Hasenberg
-Hasenläufer
-Held
-Herrenberg
-Herrenberg
-Herzchen
-Himmelreich
-Hirschlay
-Hirtengarten
-Hitzlay
-Hofberger
-Honigberg
-Hubertusberg
-Hubertuslay
-Johannisbrünnchen
-Juffer
-Kapellchen
-Kapellenberg
-Kardinalsberg
-Karlsberg
-Kätzchen
-Kehrnagel
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Kirchberg
-Kirchlay
-Klosterberg
-Klostergarten
-Klosterkammer
-Klosterlay
-Klostersegen
-Königsberg
-Kreuzlay
-Krone
-Kupp
-Kurfürst
-Lambertuslay
-Laudamusberg
-Laurentiusberg
-Lay
-Leiterchen
-Letterlay
-Mandelgraben
-Marienberg
-Marienburg
-Marienburger
-Marienholz
-Maximiner
-Maximiner Burgberg
-Maximiner
-Meisenberg
-Monteneubel
-Moullay-Hofberg
-Mühlenberg
-Niederberg
-Niederberg-Helden
-Nonnenberg
-Nonnengarten
-Osterlämmchen
-Paradies
-Paulinsberg
-Paulinslay
-Pfirsichgarten
-(e) Gemeinden oder Ortsteile:
-Alf
-Alken
-Andel
-Avelsbach
-Ayl
-Bausendorf
-Beilstein
-
-0.916.026.81
-
-Quiriniusberg
-Rathausberg
-Rausch
-Rochusfels
-Römerberg
-Römergarten
-Römerhang
-Römerquelle
-Rosenberg
-Rosenborn
-Rosengärtchen
-Rosenlay
-Roterd
-Sandberg
-Schatzgarten
-Scheidterberg
-Schelm
-Schiesslay
-Schlagengraben
-Schleidberg
-Schlemmertröpfchen
-Schloss Thorner Kupp
-Schlossberg
-Sonnenberg
-Sonnenlay
-Sonnenuhr
-St. Georgshof
-St. Martin
-St. Matheiser
-Stefanslay
-Steffensberg
-Stephansberg
-Stubener
-Treppchen
-Vogteiberg
-Weisserberg
-Würzgarten
-Zellerberg
-
-Bekond
-Bengel
-Bernkastel-Kues
-Beuren
-Biebelhausen
-Biewer
-Bitzingen
-99
-
-0.916.026.81
-Brauneberg
-Bremm
-Briedel
-Briedern
-Brodenbach
-Bruttig-Fankel
-Bullay
-Burg
-Burgen
-Cochem
-Cond
-Detzem
-Dhron
-Dieblich
-Dreis
-Ebernach
-Ediger-Eller
-Edingen
-Eitelsbach
-Ellenz-Poltersdorf
-Eller
-Enkirch
-Ensch
-Erden
-Ernst
-Esingen
-Falkenstein
-Fankel
-Fastrau
-Fell
-Fellerich
-Filsch
-Filzen
-Fisch
-Flussbach
-Franzenheim
-Godendorf
-Gondorf
-Graach
-Grewenich
-Güls
-Hamm
-Hatzenport
-Helfant-Esingen
-Hetzerath
-Hockweiler
-Hupperath
-100
-
-Landwirtschaft
-
-Igel
-Irsch
-Kaimt
-Kanzem
-Karden
-Kasel
-Kastel-Staadt
-Kattenes
-Kenn
-Kernscheid
-Kesten
-Kinheim
-Kirf
-Klotten
-Klüsserath
-Kobern-Gondorf
-Koblenz
-Köllig
-Kommlingen
-Könen
-Konz
-Korlingen
-Kövenich
-Köwerich
-Krettnach
-Kreuzweiler
-Kröv
-Krutweiler
-Kues
-Kürenz
-Langsur
-Lay
-Lehmen
-Leiwen
-Liersberg
-Lieser
-Löf
-Longen
-Longuich
-Lorenzhof
-Lörsch
-Lösnich
-Maring-Noviand
-Maximin Grünhaus
-Mehring
-Mennig
-Merl
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Mertesdorf
-Merzkirchen
-Mesenich
-Metternich
-Metzdorf
-Meurich
-Minheim
-Monzel
-Morscheid
-Moselkern
-Moselsürsch
-Moselweiss
-Müden
-Mühlheim
-Neef
-Nehren
-Nennig
-Neumagen-Dhron
-Niederemmel
-Niederfell
-Niederleuken
-Niedermennig
-Nittel
-Noviand
-Oberbillig
-Oberemmel
-Oberfell
-Obermennig
-Oberperl
-Ockfen
-Olewig
-Olkenbach
-Onsdorf
-Osann-Monzel
-Palzem
-Pellingen
-Perl
-Piesport
-Platten
-Pölich
-Poltersdorf
-Pommern
-Portz
-Pünderich
-Rachtig
-Ralingen
-Rehlingen
-
-0.916.026.81
-
-Reil
-Riol
-Rivenich
-Riveris
-Ruwer
-Saarburg
-Scharzhofberg
-Schleich
-Schoden
-Schweich
-Sehl
-Sehlem
-Sehndorf
-Sehnhals
-Senheim
-Serrig
-Soest
-Sommerau
-St. Aldegund
-Staadt
-Starkenburg
-Tarforst
-Tawern
-Temmels
-Thörnich
-Traben-Trarbach
-Trarbach
-Treis-Karden
-Trier
-Trittenheim
-Ürzig
-Valwig
-Veldenz
-Waldrach
-Wasserliesch
-Wawern
-Wehlen
-Wehr
-Wellen
-Wiltingen
-Wincheringen
-Winningen
-Wintersdorf
-Wintrich
-Wittlich
-Wolf
-Zell
-101
-
-0.916.026.81
-Zeltingen-Rachtig
-1.2.5
-
-Landwirtschaft
-
-Zewen-Oberkirch
-
-Bestimmtes Anbaugebiet Nahe
-
-(a) Bereiche:
-Bereich Kreuznach
-Bereich Schloss Böckelheim
-Bereich Nahetal
-(b) Grosslagen:
-Burgweg
-Kronenberg
-Paradiesgarten
-Pfarrgarten
-Rosengarten
-Schlosskapelle
-Sonnenborn
-(c) Einzellagen:
-Abtei
-Alte Römerstrasse
-Altenberg
-Altenburg
-Apostelberg
-Backöfchen
-Becherbrunnen
-Berg
-Bergborn
-Birkenberg
-Domberg
-Drachenbrunnen
-Edelberg
-Felsenberg
-Felseneck
-Forst
-Frühlingsplätzchen
-Galgenberg
-Graukatz
-Herrenzehntel
-Hinkelstein
-Hipperich
-Hofgut
-Hölle
-Höllenbrand
-Höllenpfad
-Honigberg
-Hörnchen
-Johannisberg
-Kapellenberg
-102
-
-Karthäuser
-Kastell
-Katergrube
-Katzenhölle
-Klosterberg
-Klostergarten
-Königsgarten
-Königsschloss
-Krone
-Kronenfels
-Lauerweg
-Liebesbrunnen
-Löhrer Berg
-Lump
-Marienpforter
-Mönchberg
-Mühlberg
-Narrenkappe
-Nonnengarten
-Osterhöll
-Otterberg
-Palmengarten
-Paradies
-Pastorei
-Pastorenberg
-Pfaffenstein
-Ratsgrund
-Rheingrafenberg
-Römerberg
-Römerhelde
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Rosenberg
-Rosenteich
-Rothenberg
-Saukopf
-Schlossberg
-Sonnenberg
-Sonnenweg
-Sonnnenlauf
-St. Antoniusweg
-(d) Gemeinden oder Ortsteile:
-Alsenz
-Altenbamberg
-Auen
-Bad Kreuznach
-Bad Münster-Ebernburg
-Bayerfeld-Steckweiler
-Bingerbrück
-Bockenau
-Boos
-Bosenheim
-Braunweiler
-Bretzenheim
-Burg Layen
-Burgsponheim
-Cölln
-Dalberg
-Desloch
-Dorsheim
-Duchroth
-Ebernburg
-Eckenroth
-Feilbingert
-Gaugrehweiler
-Genheim
-Guldental
-Gutenberg
-Hargesheim
-Heddesheim
-Hergenfeld
-Hochstätten
-Hüffelsheim
-Ippesheim
-Kalkofen
-Kirschroth
-Langenlonsheim
-Laubenheim
-Lauschied
-
-0.916.026.81
-
-St. Martin
-Steinchen
-Steyerberg
-Straussberg
-Teufelsküche
-Tilgesbrunnen
-Vogelsang
-Wildgrafenberg
-
-Lettweiler
-Mandel
-Mannweiler-Cölln
-Martinstein
-Meddersheim
-Meisenheim
-Merxheim
-Monzingen
-Münster
-Münster-Sarmsheim
-Münsterappel
-Niederhausen
-Niedermoschel
-Norheim
-Nussbaum
-Oberhausen
-Obermoschel
-Oberndorf
-Oberstreit
-Odernheim
-Planig
-Raumbach
-Rehborn
-Roxheim
-Rüdesheim
-Rümmelsheim
-Schlossböckelheim
-Schöneberg
-Sobernheim
-Sommerloch
-Spabrücken
-Sponheim
-St. Katharinen
-Staudernheim
-Steckweiler
-Steinhardt
-Schweppenhausen
-103
-
-0.916.026.81
-Traisen
-Unkenbach
-Wald Erbach
-Waldalgesheim
-Waldböckelheim
-Waldhilbersheim
-Waldlaubersheim
-1.2.6
-
-Landwirtschaft
-
-Wallhausen
-Weiler
-Weinsheim
-Windesheim
-Winterborn
-Winzenheim
-
-Bestimmtes Anbaugebiet Rheingau
-
-(a) Bereich:
-Bereich Johannisberg
-(b) Grosslagen:
-Burgweg
-Daubhaus
-Deutelsberg
-Erntebringer
-Gottesthal
-
-Heiligenstock
-Honigberg
-Mehrhölzchen
-Steil
-Steinmacher
-
-(c) Einzellagen:
-Dachsberg
-Doosberg
-Edelmann
-Fuschsberg
-Gutenberg
-Hasensprung
-Hendelberg
-Herrnberg
-Höllenberg
-Jungfer
-Kapellenberg
-Kilzberg
-Klaus
-Kläuserweg
-Klosterberg
-Königin
-
-Langenstück
-Lenchen
-Magdalenenkreuz
-Marcobrunn
-Michelmark
-Mönchspfad
-Nussbrunnen
-Rosengarten
-Sandgrub
-Schönhell
-Schützenhaus
-Selingmacher
-Sonnenberg
-St. Nikolaus
-Taubenberg
-Viktoriaberg
-
-(d) Gemeinden oder Ortsteile:
-Assmannshausen
-Aulhausen
-Böddiger
-Eltville
-Erbach
-Flörsheim
-Frankfurt
-Geisenheim
-Hallgarten
-Hattenheim
-Hochheim
-
-Johannisberg
-Kiedrich
-Lorch
-Lorchhausen
-Mainz-Kostheim
-Martinsthal
-Massenheim
-Mittelheim
-Niederwalluf
-Oberwalluf
-Oestrich
-
-104
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Rauenthal
-Reichartshausen
-Rüdesheim
-Steinberg
-Vollrads
-Wicker
-1.2.7
-
-0.916.026.81
-
-Wiesbaden
-Wiesbaden-Dotzheim
-Wiesbaden-Frauenstein
-Wiesbaden-Schierstein
-Winkel
-
-Bestimmtes Anbaugebiet Rheinhessen
-
-(a) Bereiche:
-Bereich Bingen
-Bereich Nierstein
-Bereich Wonnegau
-(b) Grosslagen:
-Abtey
-Adelberg
-Auflangen
-Bergkloster
-Burg Rodenstein
-Domblick
-Domherr
-Gotteshilfe
-Güldenmorgen
-Gutes Domtal
-Kaiserpfalz
-Krötenbrunnen
-
-Kurfürstenstück
-Liebfrauenmorgen
-Petersberg
-Pilgerpfad
-Rehbach
-Rheinblick
-Rheingrafenstein
-Sankt Alban
-Sankt Rochuskapelle
-Spiegelberg
-Sybillinenstein
-Vögelsgärten
-
-(c) Einzellagen:
-Adelpfad
-Äffchen
-Alte Römerstrasse
-Altenberg
-Aulenberg
-Aulerde
-Bildstock
-Binger Berg
-Blücherpfad
-Blume
-Bockshaut
-Bockstein
-Bornpfad
-Bubenstück
-Bürgel
-Daubhaus
-Doktor
-Ebersberg
-Edle Weingärten
-Eiserne Hand
-
-Engelsberg
-Fels
-Felsen
-Feuerberg
-Findling
-Frauenberg
-Fraugarten
-Frühmesse
-Fuchsloch
-Galgenberg
-Geiersberg
-Geisterberg
-Gewürzgärtchen
-Geyersberg
-Goldberg
-Goldenes Horn
-Goldgrube
-Goldpfad
-Goldstückchen
-Gottesgarten
-105
-
-0.916.026.81
-Götzenborn
-Hähnchen
-Hasenbiss
-Hasensprung
-Haubenberg
-Heil
-Heiligenhaus
-Heiligenpfad
-Heilighäuschen
-Heiligkreuz
-Herrengarten
-Herrgottspfad
-Himmelsacker
-Himmelthal
-Hipping
-Hoch
-Hochberg
-Hockenmühle
-Hohberg
-Hölle
-Höllenbrand
-Homberg
-Honigberg
-Horn
-Hornberg
-Hundskopf
-Johannisberg
-Kachelberg
-Kaisergarten
-Kallenberg
-Kapellenberg
-Katzebuckel
-Kehr
-Kieselberg
-Kirchberg
-Kirchenstück
-Kirchgärtchen
-Kirchplatte
-Klausenberg
-Kloppenberg
-Klosterberg
-Klosterbruder
-Klostergarten
-Klosterweg
-Knopf
-Königsstuhl
-Kranzberg
-106
-
-Landwirtschaft
-
-Kreuz
-Kreuzberg
-Kreuzblick
-Kreuzkapelle
-Kreuzweg
-Leckerberg
-Leidhecke
-Lenchen
-Liebenberg
-Liebfrau
-Liebfrauenberg
-Liebfrauenthal
-Mandelbaum
-Mandelberg
-Mandelbrunnen
-Michelsberg
-Mönchbäumchen
-Mönchspfad
-Moosberg
-Morstein
-Nonnengarten
-Nonnenwingert
-Ölberg
-Osterberg
-Paterberg
-Paterhof
-Pfaffenberg
-Pfaffenhalde
-Pfaffenkappe
-Pilgerstein
-Rheinberg
-Rheingrafenberg
-Rheinhöhe
-Ritterberg
-Römerberg
-Römersteg
-Rosenberg
-Rosengarten
-Rotenfels
-Rotenpfad
-Rotenstein
-Rotes Kreuz
-Rothenberg
-Sand
-Sankt Georgen
-Saukopf
-Sauloch
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Schelmen
-Schildberg
-Schloss
-Schloss Hammerstein
-Schlossberg
-Schlossberg-Schwätzerchen
-Schlosshölle
-Schneckenberg
-Schönberg
-Schützenhütte
-Schwarzenberg
-Seilgarten
-Silberberg
-Siliusbrunnen
-Sioner Klosterberg
-Sommerwende
-Sonnenberg
-Sonnenhang
-Sonnenweg
-Sonnheil
-(d) Gemeinden oder Ortsteile:
-Abenheim
-Albig
-Alsheim
-Alzey
-Appenheim
-Armsheim
-Aspisheim
-Badenheim
-Bechenheim
-Bechtheim
-Bechtolsheim
-Bermersheim
-Bermersheim vor der Höhe
-Biebelnheim
-Biebelsheim
-Bingen
-Bodenheim
-Bornheim
-Bretzenheim
-Bubenheim
-Budenheim
-Büdesheim
-Dalheim
-Dalsheim
-Dautenheim
-Dexheim
-
-0.916.026.81
-
-Spitzberg
-St. Annaberg
-St. Julianenbrunnen
-St. Georgenberg
-St. Jakobsberg
-Steig
-Steig-Terassen
-Stein
-Steinberg
-Steingrube
-Tafelstein
-Teufelspfad
-Vogelsang
-Wartberg
-Wingertstor
-Wissberg
-Zechberg
-Zellerweg am schwarzen
-Herrgott
-
-Dienheim
-Dietersheim
-Dintesheim
-Dittelsheim-Hessloch
-Dolgesheim
-Dorn-Dürkheim
-Drais
-Dromersheim
-Ebersheim
-Eckelsheim
-Eich
-Eimsheim
-Elsheim
-Engelstadt
-Ensheim
-Eppelsheim
-Erbes-Büdesheim
-Esselborn
-Essenheim
-Finthen
-Flomborn
-Flonheim
-Flörsheim-Dalsheim
-Framersheim
-Freilaubersheim
-Freimersheim
-107
-
-0.916.026.81
-Frettenheim
-Friesenheim
-Fürfeld
-Gabsheim
-Gau-Algesheim
-Gau-Bickelheim
-Gau-Bischofshei
-Gau-Heppenheim
-Gau-Köngernheim
-Gau-Odernheim
-Gau-Weinheim
-Gaulsheim
-Gensingen
-Gimbsheim
-Grolsheim
-Gross-Winternheim
-Gumbsheim
-Gundersheim
-Gundheim
-Guntersblum
-Hackenheim
-Hahnheim
-Hangen-Weisheim
-Harxheim
-Hechtsheim
-Heidesheim
-Heimersheim
-Heppenheim
-Herrnsheim
-Hessloch
-Hillesheim
-Hohen-Sülzen
-Horchheim
-Horrweiler
-Ingelheim
-Jugenheim
-Kempten
-Kettenheim
-Klein-Winterheim
-Köngernheim
-Kriegsheim
-Laubenheim
-Leiselheim
-Lonsheim
-Lörzweiler
-Ludwigshöhe
-Mainz
-108
-
-Landwirtschaft
-
-Mauchenheim
-Mettenheim
-Mölsheim
-Mommenheim
-Monsheim
-Monzernheim
-Mörstadt
-Nack
-Nackenheim
-Neu-Bamberg
-Nieder-Flörsheim
-Nieder-Hilbersheim
-Nieder-Olm
-Nieder-Saulheim
-Nieder-Wiesen
-Nierstein
-Ober-Flörsheim
-Ober-Hilbersheim
-Ober-Olm
-Ockenheim
-Offenheim
-Offstein
-Oppenheim
-Osthofen
-Partenheim
-Pfaffen-Schwabenheim
-Spiesheim
-Sponsheim
-Sprendlingen
-Stadecken-Elsheim
-Stein-Bockenheim
-Sulzheim
-Tiefenthal
-Udenheim
-Uelversheim
-Uffhofen
-Undenheim
-Vendersheim
-Volxheim
-Wachenheim
-Wackernheim
-Wahlheim
-Wallertheim
-Weinheim
-Weinolsheim
-Weinsheim
-Weisenau
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Welgesheim
-Wendelsheim
-Westhofen
-Wies-Oppenheim
-Wintersheim
-Wolfsheim
-1.2.8
-
-0.916.026.81
-
-Wöllstein
-Wonsheim
-Worms
-Wörrstadt
-Zornheim
-Zotzenheim
-
-Bestimmtes Anbaugebiet Rheinpfalz
-
-(a) Bereiche:
-Bereich Mittelhaardt Deutsche Weinstrasse
-Bereich Südliche Weinstrasse
-(b) Grosslagen:
-Bischofskreuz
-Feuerberg
-Grafenstück
-Guttenberg
-Herrlich
-Hochmess
-Hofstück
-Höllenpfad
-Honigsäckel
-Kloster
-Liebfrauenberg
-Kobnert
-Königsgarten
-
-Mandelhöhe
-Mariengarten
-Meerspinne
-Ordensgut
-Pfaffengrund
-Rebstöckel
-Schloss Ludwigshöhe
-Schnepfenpflug vom Zellertal
-Schnepfenpflug an der Weintrasse
-Schwarzerde
-Trappenberg
-
-(c) Einzellagen:
-Abtsberg
-Altenberg
-Altes Löhl
-Baron
-Benn
-Berg
-Bergel
-Bettelhaus
-Biengarten
-Bildberg
-Bischofsgarten
-Bischofsweg
-Bubeneck
-Burgweg
-Doktor
-Eselsbuckel
-Eselshaut
-Forst
-Frauenländchen
-Frohnwingert
-
-Fronhof
-Frühmess
-Fuchsloch
-Gässel
-Geisskopf
-Gerümpel
-Goldberg
-Gottesacker
-Gräfenberg
-Hahnen
-Halde
-Hasen
-Hasenzeile
-Heidegarten
-Heilig Kreuz
-Heiligenberg
-Held
-Herrenberg
-Herrenmorgen
-Herrenpfad
-109
-
-0.916.026.81
-Herrgottsacker
-Hochbenn
-Hochgericht
-Höhe
-Hohenrain
-Hölle
-Honigsack
-Im Sonnenschein
-Johanniskirchel
-Kaiserberg
-Kalkgrube
-Kalkofen
-Kapelle
-Kapellenberg
-Kastanienbusch
-Kastaniengarten
-Kirchberg
-Kirchenstück
-Kirchlöh
-Kirschgarten
-Klostergarten
-Klosterpfad
-Klosterstück
-Königswingert
-Kreuz
-Kreuzberg
-Martinshöhe
-Michelsberg
-Münzberg
-Musikantenbuckel
-Mütterle
-Narrenberg
-Neuberg
-Nonnengarten
-Nonnenstück
-Nussbien
-Nussriegel
-(d) Gemeinden oder Ortsteile:
-Albersweiler
-Albisheim
-Albsheim
-Alsterweiler
-Altdorf
-Appenhofen
-Asselheim
-Arzheim
-Bad Dürkheim
-110
-
-Landwirtschaft
-
-Oberschloss
-Ölgassel
-Oschelskopf
-Osterberg
-Paradies
-Pfaffenberg
-Reiterpfad
-Rittersberg
-Römerbrunnen
-Römerstrasse
-Römerweg
-Rossberg
-Rosenberg
-Rosengarten
-Rosenkranz
-Rosenkränzel
-Roter Berg
-Sauschwänzel
-Schäfergarten
-Schlossberg
-Schlossgarten
-Schwarzes Kreuz
-Seligmacher
-Silberberg
-Sonnenberg
-St. Stephan
-Steinacker
-Steingebiss
-Steinkopf
-Stift
-Venusbuckel
-Vogelsang
-Vogelsprung
-Wolfsberg
-Wonneberg
-Zchpeter
-
-Bad Bergzabern
-Barbelroth
-Battenberg
-Bellheim
-Berghausen
-Biedesheim
-Billigheim
-Billigheim-Ingenheim
-Birkweiler
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Bischheim
-Bissersheim
-Bobenheim am Berg
-Böbingen
-Böchingen
-Bockenheim
-Bolanden
-Bornheim
-Bubenheim
-Burrweiler
-Colgenstein-Heidesheim
-Dackenheim
-Dammheim
-Deidesheim
-Diedesfeld
-Dierbach
-Dirmstein
-Dörrenbach
-Drusweiler
-Duttweiler
-Edenkoben
-Edesheim
-Einselthum
-Ellerstadt
-Erpolzheim
-Eschbach
-Essingen
-Flemlingen
-Forst
-Frankenthal
-Frankweiler
-Freckenfeld
-Freimersheim
-Freinsheim
-Freisbach
-Friedelsheim
-Gauersheim
-Geinsheim
-Gerolsheim
-Gimmeldingen
-Gleisweiler
-Gleiszellen-Gleishorbach
-Göcklingen
-Godramstein
-Gommersheim
-Gönnheim
-Gräfenhausen
-
-0.916.026.81
-
-Gronau
-Grossfischlingen
-Grosskarlbach
-Grossniedesheim
-Grünstadt
-Haardt
-Hainfeld
-Hambach
-Harxheim
-Hassloch
-Heidesheim
-Heiligenstein
-Hergersweiler
-Herxheim am Berg
-Herxheim bei Landau
-Herxheimweyher
-Hessheim
-Heuchelheim
-Heuchelheim bei Frankental
-Heuchelheim-Klingen
-Hochdorf-Assenheim
-Hochstadt
-Ilbesheim
-Immesheim
-Impflingen
-Ingenheim
-Insheim
-Kallstadt
-Kandel
-Kapellen
-Kapellen-Drusweiler
-Kapsweyer
-Kindenheim
-Kirchheim an der
-Weinstrasse
-Kirchheimbolanden
-Kirrweiler
-Kleinfischlingen
-Kleinkarlbach
-Kleinniedesheim
-Klingen
-Klingenmünster
-Knittelsheim
-Knöringen
-Königsbach an der
-Weinstrasse
-Lachen/Speyerdorf
-111
-
-0.916.026.81
-Lachen
-Landau in der Pfalz
-Laumersheim
-Lautersheim
-Leinsweiler
-Leistadt
-Lustadt
-Maikammer
-Marnheim
-Mechtersheim
-Meckenheim
-Mertesheim
-Minfeld
-Mörlheim
-Morschheim
-Mörzheim
-Mühlheim
-Mühlhofen
-Mussbach an der Weinstrasse
-Neuleiningen
-Neustadt an der Weinstrasse
-Niederhorbach
-Niederkirchen
-Niederotterbach
-Niefernheim
-Nussdorf
-Oberhausen
-Oberhofen
-Oberotterbach
-Obersülzen
-Obrigheim
-Offenbach
-Ottersheim/Zellerthal
-Ottersheim
-Pleisweiler
-Pleisweiler-Oberhofen
-1.2.9
-
-Landwirtschaft
-
-Queichheim
-Ranschbach
-Rechtenbach
-Rhodt
-Rittersheim
-Rödersheim-Gronau
-Rohrbach
-Römerberg
-Roschbach
-Ruppertsberg
-Rüssingen
-Sausenheim
-Schwegenheim
-Schweigen
-Schweigen-Rechtenbach
-Schweighofen
-Siebeldingen
-Speyerdorf
-St. Johann
-St. Martin
-Steinfeld
-Steinweiler
-Stetten
-Ungstein
-Venningen
-Vollmersweiler
-Wachenheim
-Walsheim
-Weingarten
-Weisenheim am Berg
-Weyher in der Pfalz
-Winden
-Zeiskam
-Zell
-Zellertal
-
-Bestimmtes Anbaugebiet Franken
-
-(a) Bereiche:
-Bereich Bayerischer Bodensee
-Bereich Maindreieck
-Bereich Mainviereck
-Bereich Steigerwald
-(b) Grosslagen:
-Burgweg
-Ewig Leben
-Heiligenthal
-112
-
-Herrenberg
-Hofrat
-Honigberg
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Kapellenberg
-Kirchberg
-Markgraf Babenberg
-Ölspiel
-Ravensburg
-Renschberg
-(c) Einzellagen:
-Abtsberg
-Abtsleite
-Altenberg
-Benediktusberg
-Berg
-Berg-Rondell
-Bischofsberg
-Burg Hoheneck
-Centgrafenberg
-Cyriakusberg
-Dabug
-Dachs
-Domherr
-Eselsberg
-Falkenberg
-Feuerstein
-First
-Fischer
-Fürstenberg
-Glatzen
-Harstell
-Heiligenberg
-Heroldsberg
-Herrgottsweg
-Herrrenberg
-Herrschaftsberg
-Himmelberg
-Hofstück
-Hohenbühl
-Höll
-Homburg
-Johannisberg
-Julius-Echter-Berg
-Kaiser Karl
-Kalb
-Kalbenstein
-Kallmuth
-Kapellenberg
-Karthäuser
-Katzenkopf
-
-0.916.026.81
-
-Rosstal
-Schild
-Schlossserg
-Schlossstück
-Teufelstor
-
-Kelter
-Kiliansberg
-Kirchberg
-Königin
-Krähenschnabel
-Kreuzberg
-Kronsberg
-Küchenmeister
-Lämmerberg
-Landsknecht
-Langenberg
-Lump
-Mainleite
-Marsberg
-Maustal
-Paradies
-Pfaffenberg
-Ratsherr
-Reifenstein
-Rosenberg
-Scharlachberg
-Schlossberg
-Schwanleite
-Sommertal
-Sonnenberg
-Sonnenleite
-Sonnenschein
-Sonnenstuhl
-St. Klausen
-Stein
-Stein/Harfe
-Steinbach
-Stollberg
-Storchenbrünnle
-Tannenberg
-Teufel
-Teufelskeller
-Trautlestal
-Vögelein
-Vogelsang
-113
-
-0.916.026.81
-Wachhügel
-Weinsteig
-(d) Gemeinden oder Ortsteile:
-Abtswind
-Adelsberg
-Adelshofen
-Albertheim
-Albertshofen
-Altmannsdorf
-Alzenau
-Arnstein
-Aschaffenburg
-Aschfeld
-Astheim
-Aub
-Aura an der Saale
-Bad Windsheim
-Bamberg
-Bergrheinfeld
-Bergtheim
-Bibergau
-Bieberehren
-Bischwind
-Böttigheim
-Breitbach
-Brück
-Buchbrunn
-Bullenheim
-Bürgstadt
-Castell
-Dampfach
-Dettelbach
-Dietersheim
-Dingolshausen
-Donnersdorf
-Dorfprozelten
-Dottenheim
-Düttingsfeld
-Ebelsbach
-Eherieder Mühle
-Eibelstadt
-Eichenbühl
-Eisenheim
-Elfershausen
-Elsenfeld
-Eltmann
-Engelsberg
-114
-
-Landwirtschaft
-
-Wölflein
-Zehntgaf
-Engental
-Ergersheim
-Erlabrunn
-Erlasee
-Erlenbach bei Marktheidenfeld
-Erlenbach am Main
-Eschau
-Escherndorf
-Euerdorf
-Eussenheim
-Fahr
-Falkenstein
-Feuerthal
-Frankenberg
-Frankenwinheim
-Frickenhausen
-Fuchstadt
-Gädheim
-Gaibach
-Gambach
-Gerbrunn
-Germünden
-Gerolzhofen
-Gnötzheim
-Gössenheim
-Grettstadt
-Greussenheim
-Greuth
-Grossheubach
-Grosslangheim
-Grossostheim
-Grosswallstadt
-Güntersleben
-Haidt
-Hallburg
-Hammelburg
-Handthal
-Hassfurt
-Hassloch
-Heidingsfeld
-Helmstadt
-Hergolshausen
-Herlheim
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Herrnsheim
-Hesslar
-Himmelstadt
-Höchberg
-Hoheim
-Hohenfeld
-Höllrich
-Holzkirchen
-Holzkirchhausen
-Homburg am Main
-Hösbach
-Humprechtsau
-Hundelshausen
-Hüttenheim
-Ickelheim
-Iffigheim
-Ingolstadt
-Iphofen
-Ippesheim
-Ipsheim
-Kammerforst
-Karlburg
-Karlstadt
-Karsbach
-Kaubenheim
-Kemmern
-Kirchschönbach
-Kitzingen
-Kleinheubach
-Kleinlangheim
-Kleinochsenfurt
-Klingenberg
-Knetzgau
-Köhler
-Kolitzheim
-Königsberg in Bayern
-Krassolzheim
-Krautheim
-Kreuzwertheim
-Krum
-Külsheim
-Laudenbach
-Leinach
-Lengfeld
-Lengfurt
-Lenkersheim
-Lindac
-
-0.916.026.81
-
-Lindelbach
-Lülsfeld
-Machtilshausen
-Mailheim
-Mainberg
-Mainbernheim
-Mainstockheim
-Margetshöchheim
-Markt Nordheim
-Markt Einersheim
-Markt Erlbach
-Marktbreit
-Marktheidenfeld
-Marktsteft
-Martinsheim
-Michelau
-Michelbach
-Michelfeld
-Miltenberg
-Mönchstockheim
-Mühlbach
-Mutzenroth
-Neubrunn
-Neundorf
-Neuses am Berg
-Neusetz
-Nordheim am Main
-Obereisenheim
-Oberhaid
-Oberleinach
-Obernau
-Obernbreit
-Oberntief
-Oberschleichach
-Oberschwappach
-Oberschwarzach
-Obervolkach
-Ochsenfurt
-Ottendorf
-Pflaumheim
-Possenheim
-Prappach
-Prichsenstadt
-Prosselsheim
-Ramsthal
-Randersacker
-Remlingen
-115
-
-0.916.026.81
-Repperndorf
-Retzbach
-Retzstadt
-Reusch
-Riedenheim
-Rimbach
-Rimpar
-Rödelsee
-Rossbrunn
-Rothenburg ob der Tauber
-Rottenberg
-Rottendorf
-Röttingen
-Rück
-Rüdenhausen
-Rüdisbronn
-Rügshofen
-Saaleck
-Sand am Main
-Schallfeld
-Scheinfeld
-Schmachtenberg
-Schnepfenbach
-Schonungen
-Schwanfeld
-Schwarzach
-Schwarzenau
-Schweinfurt
-Segnitz
-Seinsheim
-Sickershausen
-Sommerach
-Sommerau
-Sommerhausen
-Staffelbach
-Stammheim
-Steigerwald
-Steinbach
-Stetten
-Sugenheim
-Sulzfeld
-Sulzheim
-Sulzthal
-Tauberrettersheim
-Tauberzell
-Theilheim
-Thüngen
-116
-
-Landwirtschaft
-
-Thüngersheim
-Tiefenstockheim
-Tiefenthal
-Traustadt
-Triefenstein
-Trimberg
-Uettingen
-Uffenheim
-Ullstadt
-Unfinden
-Unterdürrbach
-Untereisenheim
-Unterhaid
-Unterleinach
-Veitshöchheim
-Viereth
-Vogelsburg
-Vögnitz
-Volkach
-Waigolshausen
-Waigolsheim
-Walddachsbach
-Wasserlos
-Wässerndorf
-Weigenheim
-Weiher
-Weilbach
-Weimersheim
-Wenigumstadt
-Werneck
-Westheim
-Wiebelsberg
-Wiesenbronn
-Wiesenfeld
-Wiesentheid
-Willanzheim
-Winterhausen
-Wipfeld
-Wirmsthal
-Wonfurt
-Wörth am Main
-Würzburg
-Wüstenfelden
-Wüstenzell
-Zeil am Main
-Zeilitzheim
-Zell am Ebersberg
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Zell am Main
-Zellingen
-
-0.916.026.81
-
-Ziegelanger
-
-1.2.10 Bestimmtes Anbaugebiet Württemberg
-(a) Bereiche:
-Bereich Württembergischer Bodensee
-Bereich Kocher-Jagst-Tauber
-Bereich Oberer Neckar
-Bereich Remstal-Stuttgart
-Bereich Württembergisch Unterland
-(b) Grosslagen:
-Heuchelberg
-Hohenneuffen
-Kirchenweinberg
-Kocherberg
-Kopf
-Lindauer Seegarten
-Lindelberg
-Salzberg
-Schalkstein
-(c) Einzellagen:
-Altenberg
-Berg
-Burgberg
-Burghalde
-Dachsberg
-Dachsteiger
-Dezberg
-Dieblesberg
-Eberfürst
-Felsengarten
-Flatterberg
-Forstberg
-Goldberg
-Grafenberg
-Halde
-Harzberg
-Heiligenberg
-Herrlesberg
-Himmelreich
-Hofberg
-Hohenberg
-Hoher Berg
-Hundsberg
-Jupiterberg
-Kaiserberg
-
-Schozachtal
-Sonnenbühl
-Stautenberg
-Stromberg
-Tauberberg
-Wartbühl
-Weinsteige
-Wunnenstein
-
-Katzenbeisser
-Katzenöhrle
-Kayberg
-Kirchberg
-Klosterberg
-König
-Kriegsberg
-Kupferhalde
-Lämmler
-Lichtenberg
-Liebenberg
-Margarete
-Michaelsberg
-Mönchberg
-Mönchsberg
-Mühlbächer
-Neckarhälde
-Paradies
-Propstberg
-Ranzenberg
-Rappen
-Reichshalde
-Rozenberg
-Sankt Johännser
-Schafsteige
-117
-
-0.916.026.81
-Schanzreiter
-Schelmenklinge
-Schenkenberg
-Scheuerberg
-Schlossberg
-Schlosssteige
-Schmecker
-Schneckenhof
-Sommerberg
-Sommerhalde
-Sonnenberg
-(d) Gemeinden oder Ortsteile:
-Abstatt
-Adolzfurt
-Affalterbach
-Affaltrach
-Aichelberg
-Aichwald
-Allmersbach
-Aspach
-Asperg
-Auenstein
-Baach
-Bad Mergentheim
-Bad Friedrichshall
-Bad Cannstatt
-Beihingen
-Beilstein
-Beinstein
-Belsenberg
-Bensingen
-Besigheim
-Beuren
-Beutelsbach
-Bieringen
-Bietigheim
-Bietigheim-Bisssingen
-Bissingen
-Bodolz
-Bönnigheim
-Botenheim
-Brackenheim
-Brettach
-Bretzfeld
-Breuningsweiler
-Bürg
-Burgbronn
-118
-
-Landwirtschaft
-
-Sonntagsberg
-Steinacker
-Steingrube
-Stiftsberg
-Wachtkopf
-Wanne
-Wardtberg
-Wildenberg
-Wohlfahrtsberg
-Wurmberg
-Zweifelsberg
-Cleebronn
-Cleversulzbach
-Creglingen
-Criesbach
-Degerloch
-Diefenbach
-Dimbach
-Dörzbach
-Dürrenzimmern
-Duttenberg
-Eberstadt
-Eibensbach
-Eichelberg
-Ellhofen
-Elpersheim
-Endersbach
-Ensingen
-Enzweihingen
-Eppingen
-Erdmannhausen
-Erlenbach
-Erligheim
-Ernsbach
-Eschelbach
-Eschenau
-Esslingen
-Fellbach
-Feuerbach
-Flein
-Forchtenberg
-Frauenzimmern
-Freiberg am Neckar
-Freudenstein
-Freudenthal
-Frickenhausen
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Gaisburg
-Geddelsbach
-Gellmersbach
-Gemmrigheim
-Geradstetten
-Gerlingen
-Grantschen
-Gronau
-Grossbottwar
-Grossgartach
-Grossheppach
-Grossingersheim
-Grunbach
-Güglingen
-Gündelbach
-Gundelsheim
-Haagen
-Haberschlacht
-Häfnerhaslach
-Hanweiler
-Harsberg
-Hausen an der Zaber
-Hebsack
-Hedelfingen
-Heilbronn
-Hertmannsweiler
-Hessigheim
-Heuholz
-Hirschau
-Hof und Lembach
-Hofen
-Hoheneck
-Hohenhaslach
-Hohenstein
-Höpfigheim
-Horkheim
-Horrheim
-Hösslinsülz
-Illingen
-Ilsfeld
-Ingelfingen
-Ingersheim
-Kappishäusern
-Kernen
-Kesselfeld
-Kirchberg
-Kirchheim
-
-0.916.026.81
-
-Kleinaspach
-Kleinbottwar
-Kleingartach
-Kleinheppach
-Kleiningersheim
-Kleinsachsenheim
-Klingenberg
-Knittlingen
-Kohlberg
-Korb
-Kressbronn/Bodensee
-Künzelsau
-Langenbeutingen
-Laudenbach
-Lauffen
-Lehrensteinsfeld
-Leingarten
-Leonbronn
-Lienzingen
-Lindau
-Linsenhofen
-Löchgau
-Löwenstein
-Ludwigsburg
-Maienfels
-Marbach/Neckar
-Markelsheim
-Markgröningen
-Massenbachhausen
-Maulbronn
-Meimsheim
-Metzingen
-Michelbach am Wald
-Möckmühl
-Mühlacker
-Mühlhausen an der Enz
-Mülhausen
-Mundelsheim
-Münster
-Murr
-Neckarsulm
-Neckarweihingen
-Neckarwestheim
-Neipperg
-Neudenau
-Neuenstadt am Kocher
-Neuenstein
-119
-
-0.916.026.81
-Neuffen
-Neuhausen
-Neustadt
-Niederhofen
-Niedernhall
-Niederstetten
-Nonnenhorn
-Nordhausen
-Nordheim
-Oberderdingen
-Oberohrn
-Obersöllbach
-Oberstenfeld
-Oberstetten
-Obersulm
-Obertürkheim
-Ochsenbach
-Ochsenburg
-Oedheim
-Offenau
-Öhringen
-Ötisheim
-Pfaffenhofen
-Pfedelbach
-Poppenweiler
-Ravensburg
-Reinsbronn
-Remshalden
-Reutlingen
-Rielingshausen
-Riet
-Rietenau
-Rohracker
-Rommelshausen
-Rosswag
-Rotenberg
-Rottenburg
-Sachsenheim
-Schluchtern
-Schnait
-Schöntal
-Schorndorf
-Schozach
-Schützingen
-Schwabbach
-Schwaigern
-Siebeneich
-120
-
-Landwirtschaft
-
-Siglingen
-Spielberg
-Steinheim
-Sternenfels
-Stetten im Remstal
-Stetten am Heuchelberg
-Stockheim
-Strümpfelbach
-Stuttgart
-Sülzbach
-Taldorf
-Talheim
-Tübingen
-Uhlbach
-Untereisesheim
-Untergruppenbach
-Unterheimbach
-Unterheinriet
-Unterjesingen
-Untersteinbach
-Untertürkheim
-Vaihingen
-Verrenberg
-Vorbachzimmern
-Waiblingen
-Waldbach
-Walheim
-Wangen
-Wasserburg
-Weikersheim
-Weiler bei Weinsberg
-Weiler an der Zaber
-Weilheim
-Weinsberg
-Weinstadt
-Weissbach
-Wendelsheim
-Wermutshausen
-Widdern
-Willsbach
-Wimmental
-Windischenbach
-Winnenden
-Winterbach
-Winzerhausen
-Wurmlingen
-Wüstenrot
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Zaberfeld
-
-0.916.026.81
-
-Zuffenhausen
-
-1.2.11 Bestimmtes Anbaugebiet Baden
-(a) Bereiche:
-Bereich Badische Bergstrasse Kraichgau
-Bereich Badisches Frankenland
-Bereich Bodensee
-Bereich Breisgau
-Bereich Kaiserstuhl
-Bereich Tuniberg
-Bereich Markgräflerland
-Bereich Ortenau
-(b) Grosslagen:
-Attilafelsen
-Burg Lichteneck
-Burg Neuenfels
-Burg Zähringen
-Fürsteneck
-Hohenberg
-Lorettoberg
-Mannaberg
-Rittersberg
-Schloss Rodeck
-(c) Einzellagen:
-Abtsberg
-Alte Burg
-Altenberg
-Alter Gott
-Bassgeige
-Batzenberg
-Betschgräbler
-Bienenberg
-Bühl
-Burggraf
-Burgstall
-Burgwingert
-Castellberg
-Eckberg
-Eichberg
-Engelsberg
-Engelsfelsen
-Enselberg
-Feuerberg
-Fohrenberg
-Gänsberg
-Gestühl
-
-Schutterlindenberg
-Stiftsberg
-Stiftsberg
-Tauberklinge
-Tauberklinge
-Vogtei Rötteln
-Vogtei Rötteln
-Vulkanfelsen
-Vulkanfelsen
-
-Haselstaude
-Hasenberg
-Henkenberg
-Herrenberg
-Herrenbuck
-Herrenstück
-Hex von Dasenstein
-Himmelreich
-Hochberg
-Hummelberg
-Kaiserberg
-Kapellenberg
-Käsleberg
-Katzenberg
-Kinzigtäler
-Kirchberg
-Klepberg
-Kochberg
-Kreuzhalde
-Kronenbühl
-Kuhberg
-121
-
-0.916.026.81
-Lasenberg
-Lerchenberg
-Lotberg
-Maltesergarten
-Mandelberg
-Mühlberg
-Oberdürrenberg
-Oelberg
-Ölbaum
-Ölberg
-Pfarrberg
-Plauelrain
-Pulverbuck
-Rebtal
-Renchtäler
-Rosenberg
-Roter Berg
-Rotgrund
-Schäf
-Scheibenbuck
-Schlossberg
-Schlossgarten
-(d) Gemeinden oder Ortsteile:
-Achern
-Achkarren
-Altdorf
-Altschweier
-Amoltern
-Auggen
-Bad Bellingen
-Bad Rappenau
-Bad Krozingen
-Bad Mingolsheim
-Bad Mergentheim
-Baden-Baden
-Badenweiler
-Bahlingen
-Bahnbrücken
-Ballrechten-Dottingen
-Bamlach
-Bauerbach
-Beckstein
-Berghaupten
-Berghausen
-Bermatingen
-Bermersbach
-Berwangen
-122
-
-Landwirtschaft
-
-Silberberg
-Sommerberg
-Sonnenberg
-Sonnenstück
-Sonnhalde
-Sonnhohle
-Sonnhole
-Spiegelberg
-St. Michaelsberg
-Steinfelsen
-Steingässle
-Steingrube
-Steinhalde
-Steinmauer
-Sternenberg
-Teufelsburg
-Ulrichsberg
-Weingarten
-Weinhecke
-Winklerberg
-Wolfhag
-
-Bickensohl
-Biengen
-Bilfingen
-Binau
-Binzen
-Bischoffingen
-Blankenhornsberg
-Blansingen
-Bleichheim
-Bodmann
-Bollschweil
-Bombach
-Bottenau
-Bötzingen
-Breisach
-Britzingen
-Broggingen
-Bruchsal
-Buchholz
-Buggingen
-Bühl
-Bühlertal
-Burkheim
-Dainbach
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Dattingen
-Denzlingen
-Dertingen
-Diedesheim
-Dielheim
-Diersburg
-Diestelhausen
-Dietlingen
-Dittigheim
-Dossenheim
-Durbach
-Dürrn
-Eberbach
-Ebringen
-Efringen-Kirchen
-Egringen
-Ehrenstetten
-Eichelberg
-Eichstetten
-Eichtersheim
-Eimeldingen
-Eisental
-Eisingen
-Ellmendingen
-Elsenz
-Emmendingen
-Endingen
-Eppingen
-Erlach
-Ersingen
-Erzingen
-Eschbach
-Eschelbach
-Ettenheim
-Feldberg
-Fessenbach
-Feuerbach
-Fischingen
-Flehingen
-Freiburg
-Friesenheim
-Gailingen
-Gemmingen
-Gengenbach
-Gerlachsheim
-Gissigheim
-Glottertal
-
-0.916.026.81
-
-Gochsheim
-Gottenheim
-Grenzach
-Grossrinderfeld
-Grosssachsen
-Grötzingen
-Grunern
-Hagnau
-Haltingen
-Haslach
-Hassmersheim
-Hecklingen
-Heidelberg
-Heidelsheim
-Heiligenzell
-Heimbach
-Heinsheim
-Heitersheim
-Helmsheim
-Hemsbach
-Herbolzheim
-Herten
-Hertingen
-Heuweiler
-Hilsbach
-Hilzingen
-Hochburg
-Hofweier
-Höhefeld
-Hohensachsen
-Hohenwettersbach
-Holzen
-Horrenberg
-Hügelheim
-Hugsweier
-Huttingen
-Ihringen
-Immenstaad
-Impfingen
-Istein
-Jechtingen
-Jöhlingen
-Kappelrodeck
-Karlsruhe-Durlach
-Kembach
-Kenzingen
-Kiechlinsbergen
-123
-
-0.916.026.81
-Kippenhausen
-Kippenheim
-Kirchardt
-Kirchberg
-Kirchhofen
-Kleinkems
-Klepsau
-Klettgau
-Köndringen
-Königheim
-Königschaffhausen
-Königshofen
-Konstanz
-Kraichtal
-Krautheim
-Külsheim
-Kürnbach
-Lahr
-Landshausen
-Langenbrücken
-Lauda
-Laudenbach
-Lauf
-Laufen
-Lautenbach
-Lehen
-Leimen
-Leiselheim
-Leutershausen
-Liel
-Lindelbach
-Lipburg
-Lörrach
-Lottstetten
-Lützelsachsen
-Mahlberg
-Malsch
-Mauchen
-Meersburg
-Mengen
-Menzingen
-Merdingen
-Merzhausen
-Michelfeld
-Mietersheim
-Mösbach
-Mühlbach
-124
-
-Landwirtschaft
-
-Mühlhausen
-Müllheim
-Münchweier
-Mundingen
-Münzesheim
-Munzingen
-Nack
-Neckarmühlbach
-Neckarzimmern
-Nesselried
-Neudenau
-Neuenbürg
-Neuershausen
-Neusatz
-Neuweier
-Niedereggenen
-Niederrimsingen
-Niederschopfheim
-Niederweiler
-Nimburg
-Nordweil
-Norsingen
-Nussbach
-Nussloch
-Oberachern
-Oberacker
-Oberbergen
-Obereggenen
-Obergrombach
-Oberkirch
-Oberlauda
-Oberöwisheim
-Oberrimsingen
-Oberrotweil
-Obersasbach
-Oberschopfheim
-Oberschüpf
-Obertsrot
-Oberuhldingen
-Oberweier
-Odenheim
-Ödsbach
-Offenburg
-Ohlsbach
-Opfingen
-Ortenberg
-Östringen
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Ötlingen
-Ottersweier
-Paffenweiler
-Rammersweier
-Rauenberg
-Rechberg
-Rechberg
-Reichenau
-Reichenbach
-Reichholzheim
-Renchen
-Rettigheim
-Rheinweiler
-Riedlingen
-Riegel
-Ringelbach
-Ringsheim
-Rohrbach am Gisshübel
-Rotenberg
-Rümmingen
-Sachsenflur
-Salem
-Sasbach
-Sasbachwalden
-Schallbach
-Schallstadt
-Schelingen
-Scherzingen
-Schlatt
-Schliengen
-Schmieheim
-Schriesheim
-Seefelden
-Sexau
-Singen
-Sinsheim
-Sinzheim
-Söllingen
-Stadelhofen
-Staufen
-Steinbach
-Steinenstadt
-Steinsfurt
-Stetten
-Stettfeld
-Sulz
-Sulzbach
-
-0.916.026.81
-
-Sulzburg
-Sulzfeld
-Tairnbach
-Tannenkirch
-Tauberbischofsheim
-Tiefenbach
-Tiengen
-Tiergarten
-Tunsel
-Tutschfelden
-Überlingen
-Ubstadt
-Ubstadt-Weiler
-Uissigheim
-Ulm
-Untergrombach
-Unteröwisheim
-Unterschüpf
-Varnhalt
-Wagenstadt
-Waldangelloch
-Waldulm
-Wallburg
-Waltershofen
-Walzbachtal
-Wasenweiler
-Weiher
-Weil
-Weiler
-Weingarten
-Weinheim
-Weisenbach
-Weisloch
-Welmlingen
-Werbach
-Wertheim
-Wettelbrunn
-Wildtal
-Wintersweiler
-Wittnau
-Wolfenweiler
-Wollbach
-Wöschbach
-Zaisenhausen
-Zell-Weierbach
-Zeutern
-Zungweier
-125
-
-0.916.026.81
-
-Landwirtschaft
-
-Zunzingen
-(e) Andere Namen:
-Affental/Affentaler
-Badisch Rotgold
-Ehrentrudis
-1.2.12 Bestimmtes Anbaugebiet Saale-Unstrut
-(a) Bereiche:
-Bereich Schloss Neuenburg
-Bereich Thüringen
-(b) Grosslagen:
-Blütengrund
-Göttersitz
-Kelterberg
-Schweigenberg
-(c) Einzellagen:
-Hahnenberg
-Mühlberg
-Rappental
-(d) Gemeinden oder Ortsteile:
-Bad Sulza
-Bad Kösen
-Burgscheidungen
-Domburg
-Dorndorf
-Eulau
-Freyburg
-Gleina
-Goseck
-Grossheringen
-Grossjena
-Gröst
-Höhnstedt
-Jena
-Kaatschen
-Kalzendorf
-Karsdorf
-Kirchscheidungen
-Klosterhäseler
-Langenbogen
-1.2.13 Bestimmtes Anbaugebiet Sachsen
-(a) Bereiche:
-Bereich Dresden
-Bereich Elstertal
-126
-
-Laucha
-Löbaschütz
-Müncheroda
-Naumburg
-Nebra
-Neugönna
-Reinsdorf
-Rollsdorf
-Rossbach
-Schleberoda
-Schulpforte
-Seeburg
-Spielberg
-Steigra
-Vitzenburg
-Weischütz
-Weissenfels
-Werder/Havel
-Zeuchfeld
-Zscheiplitz
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-(b) Grosslagen:
-Elbhänge
-Lössnitz
-Schlossweinberg
-Spaargebirge
-(c) Einzellagen:
-Kapitelberg
-Heinrichsburg
-(d) Gemeinden oder Ortsteile:
-Belgern
-Jessen
-Kleindröben
-Meissen
-Merbitz
-Ostritz
-Pesterwitz
-2
-
-Pillnitz
-Proschwitz
-Radebeul
-Schlieben
-Seusslitz
-Weinböhla
-
-Tafelweine mit geographischer Angabe
-
-Ahrtaler Landwein
-Altrheingauer Landwein
-Bayerischer Bodensee-Landwein
-Fränkischer Landwein
-Landwein der Ruwer
-Landwein der Saar
-Landwein der Mosel
-Mitteldeutscher Landwein
-Nahegauer Landwein
-Pfälzer Landwein
-Regensburger Landwein
-Rheinburgen-Landwein
-Rheinischer Landwein
-Saarländischer Landwein der Mosel
-Sächsischer Landwein
-Schwäbischer Landwein
-Starkenburger Landwein
-Südbadischer Landwein
-Taubertäler Landwein
-Unterbadischer Landwein
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Qualitätswein
-Qualitätswein garantierten Ursprungs/
-Q.g.U.
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Deutsch
-Deutsch
-
-127
-
-0.916.026.81
-
-Landwirtschaft
-
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Qualitätswein mit Prädikat/
-Q.b.A.m.Pr./Prädikatswein
-Qualitätsschaumwein garantierten
-Ursprungs/Q.g.U.
-Auslese
-Beerenauslese
-Eiswein
-Kabinett
-Spätlese
-Trockenbeerenauslese
-Landwein
-Affentaler
-Badisch Rotgold
-Ehrentrudis
-Hock
-
-Qualitätswein b.A.
-
-Deutsch
-
-Qualitätsschaumwein b.A.
-
-Deutsch
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätsschaumwein b.A.
-
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-
-Klassik/Classic
-Liebfrau(en)milch
-Moseltaler
-Riesling-Hochgewächs
-Schillerwein
-Weissherbst
-Winzersekt
-
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-
-II. Weine mit Ursprung in der Französischen Republik
-A. Geographische Angaben
-1
-
-Qualitätsweine bestimmter Anbaugebiete («Vins de qualité produits
-dans des régions déterminées»)
-
-1.1
-
-Namen der bestimmten Anbaugebiete
-
-1.1.1
-
-Elsass / Ostfrankreich
-
-1.1.1.1 Appellations d’origine contrôlées
-Alsace
-Alsace, ergänzt durch den
-Lagenamen:
-– Altenberg de Bergbieten
-– Altenberg de Bergheim
-– Altenberg de Wolxheim
-– Brand
-– Bruderthal
-– Eichberg
-128
-
-– Engelberg
-– Florimont
-– Frankstein
-– Froehn
-– Fuerstentum
-– Geisberg
-– Gloeckelberg
-– Goldert
-– Hatschbourg
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-– Hengst
-– Kanzlerberg
-– Kastelberg
-– Kessler
-– Kirchberg de Barr
-– Kirchberg de Ribeauvillé
-– Kitterlé
-– Mambourg
-– Mandelberg
-– Marckrain
-– Moenchberg
-– Muenchberg
-– Ollwiller
-– Osterberg
-– Pfersigberg
-– Pfingstberg
-– Praelatenberg
-– Rangen
-
-0.916.026.81
-
-– Rosacker
-– Saering
-– Schlossberg
-– Schoenenbourg
-– Sommerberg
-– Sonnenglanz
-– Spiegel
-– Sporen
-– Steingrubler
-– Steinert
-– Steinklotz
-– Vorbourg
-– Wiebelsberg
-– Wineck-Schlossberg
-– Winzenberg
-– Zinnkoepflé
-– Zotzenberg
-
-1.1.1.2 Vins délimités de qualité supérieure
-Côtes de Toul
-Moselle
-1.1.2
-
-Champagne
-
-1.1.2.1 Appellations d’origine contrôlées
-Champagne
-Coteaux Champenois
-Riceys
-1.1.3
-
-Bourgogne
-
-1.1.3.1 Appellations d’origine contrôlées
-Aloxe-Corton
-Auxey-Duresses
-Auxey-Duresses Côte de Beaune
-Bâtard-Montrachet
-Beaujolais
-Beaujolais, ergänzt durch den
-Gemeindenamen:
-– Arbuisonnas
-– Beaujeu
-– Blacé
-– Cercié
-– Chânes
-– Charentay
-– Chenas
-
-– Chiroubles
-– Denicé
-– Durette
-– Emeringes
-– Fleurie
-– Juliénas
-– Jullié
-– La Chapelle-de-Guinchay
-– Lancié
-– Lantignié
-– Le Perréon
-– Les Ardillats
-– Leynes
-– Marchampt
-129
-
-0.916.026.81
-– Montmelas
-– Odenas
-– Pruzilly
-– Quincié
-– Regnié
-– Rivolet
-– Romanèche
-– Saint-Amour-Bellevue
-– Saint-Etienne-des-Ouillères
-– Saint-Etienne-la-Varenne
-– Saint-Julien
-– Saint-Lager
-– Saint-Symphorien-d’Ancelles
-– Saint-Vérand
-– Salles
-– Vaux
-– Vauxrenard
-– Villié Morgon
-Beaujolais-Villages
-Beaune
-Bienvenues Bâtard-Montrachet
-Blagny
-Blagny Côte de Beaune
-Bonnes Mares
-Bourgogne
-Bourgogne Aligoté
-Bourgogne oder Bourgogne Clairet,
-auch ergänzt durch den Bereichsnamen:
-– Côte Chalonnaise
-– Côtes d’Auxerre
-– Hautes-Côtes de Beaune
-– Hautes-Côtes de Nuits
-– Vézélay
-Bourgogne oder Bourgogne Clairet,
-auch ergänzt durch den Gemeindenamen:
-– Chitry
-– Coulanges-la-Vineuse
-– Epineuil
-– Irancy
-Bourgogne oder Bourgogne Clairet,
-auch ergänzt durch:
-– Côte Saint-Jacques
-– En Montre-Cul
-– La Chapelle Notre-Dame
-– Le Chapitre
-130
-
-Landwirtschaft
-
-– Montrecul
-– Montre-cul
-Bouzeron
-Brouilly
-Chablis
-Chablis, auch ergänzt durch den
-Lagenamen («Climat d’origine»):
-– Blanchot
-– Bougros
-– Les Clos
-– Grenouilles
-– Preuses
-– Valmur
-– Vaudésir
-Chablis, auch ergänzt durch den
-Lagenamen («Climat d’origine»)
-oder eine der folgenden Angaben:
-– Mont de Milieu
-– Montée de Tonnerre
-– Chapelot
-– Pied d’Aloup
-– Côte de Bréchain
-– Fourchaume
-– Côte de Fontenay
-– L’Homme mort
-– Vaulorent
-– Vaillons
-– Chatains
-– Séchers
-– Beugnons
-– Les Lys
-– Mélinots
-– Roncières
-– Les Epinottes
-– Montmains
-– Forêts
-– Butteaux
-– Côte de Léchet
-– Beauroy
-– Troesmes
-– Côte de Savant
-– Vau Ligneau
-– Vau de Vey
-– Vaux Ragons
-– Vaucoupin
-– Vosgros
-– Vaugiraut
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-– Les Fourneaux
-– Morein
-– Côte des Près-Girots
-– Côte de Vaubarousse
-– Berdiot
-– Chaume de Talvat
-– Côte de Jouan
-– Les Beauregards
-– Côte de Cuissy
-Chambertin
-Chambertin Clos de Bèze
-Chambolle-Musigny
-Chapelle-Chambertin
-Charlemagne
-Charmes-Chambertin
-Chassagne-Montrachet
-Chassagne-Montrachet
-Côte de Beaune
-Chenas
-Chevalier-Montrachet
-Chiroubles
-Chorey-lès-Beaune
-Chorey-lès-Beaune Côte de Beaune
-Clos de la Roche
-Clos des Lambrays
-Clos de Tart
-Clos de Vougeot
-Clos Saint-Denis
-Corton
-Corton-Charlemagne
-Côte de Beaune
-Côte de Beaune-Villages
-Côte de Brouilly
-Côte de Nuits-Villages
-Côte Roannaise
-Criots Bâtard-Montrachet
-Echezeaux
-Fixin
-Fleurie
-Gevrey-Chambertin
-Givry
-Grands Echezeaux
-Griotte-Chambertin
-Juliénas
-La Grande Rue
-Ladoix
-Ladoix Côte de Beaune
-
-0.916.026.81
-
-Latricières-Chambertin
-Mâcon
-Mâcon-Villages
-Mâcon, ergänzt durch den Gemeindenamen:
-– Azé
-– Berzé-la-Ville
-– Berzé-le-Chatel
-– Bissy-la-Mâconnaise
-– Burgy
-– Bussières
-– Chaintres
-– Chânes
-– Chardonnay
-– Charnay-lès-Mâcon
-– Chasselas
-– Chevagny-lès-Chevrières
-– Clessé
-– Crèches-sur-Saône
-– Cruzilles
-– Davayé
-– Fuissé
-– Grévilly
-– Hurigny
-– Igé
-– La Chapelle-de-Guinchay
-– La Roche Vineuse
-– Leynes
-– Loché
-– Lugny
-– Milly-Lamartine
-– Montbellet
-– Peronne
-– Pierreclos
-– Prissé
-– Pruzilly
-– Romanèche-Thorins
-– Saint-Amour-Bellevue
-– Saint-Gengoux-de-Scissé
-– Saint-Symphorien-d’Ancelles
-– Saint-Vérand
-– Sologny
-– Solutré-Pouilly
-– Uchizy
-– Vergisson
-– Verzé
-– Vinzelles
-131
-
-0.916.026.81
-– Viré
-Maranges, auch ergänzt durch
-«climat d’origine» oder einen der
-folgenden Namen:
-– Clos de la Boutière
-– La Croix Moines
-– La Fussière
-– Le Clos des Loyères
-– Le Clos des Rois
-– Les Clos Roussots
-Maranges Côte de Beaune
-Marsannay
-Mazis-Chambertin
-Mazoyères-Chambertin
-Mercurey
-Meursault
-Meursault Côte de Beaune
-Montagny
-Monthélie
-Monthélie Côte de Beaune
-Montrachet
-Morey-Saint-Denis
-Morgon
-Moulin-à-Vent
-Musigny
-Nuits
-Nuits-Saint-Georges
-Pernand-Vergelesses
-Pernand-Vergelesses Côte de Beaune
-Petit Chablis, auch ergänzt durch den
-Gemeindenamen:
-– Beine
-– Béru
-– Chablis
-– La Chapelle-Vaupelteigne
-– Chemilly-sur-Serein
-– Chichée
-– Collan
-– Courgis
-– Fleys
-1.1.3.2 Vins délimités de qualité supérieure
-Côtes du Forez
-Saint Bris
-
-132
-
-Landwirtschaft
-
-– Fontenay
-– Lignorelles
-– Ligny-le-Châtel
-– Maligny
-– Poilly-sur-Serein
-– Préhy
-– Saint-Cyr-les-Colons
-– Villy
-– Viviers
-Pommard
-Pouilly-Fuissé
-Pouilly-Loché
-Pouilly-Vinzelles
-Puligny-Montrachet
-Puligny-Montrachet Côte de Beaune
-Régnié
-Richebourg
-Romanée (La)
-Romanée Conti
-Romanée Saint-Vivant
-Ruchottes-Chambertin
-Rully
-Saint-Amour
-Saint-Aubin
-Saint-Aubin Côte de Beaune
-Saint-Romain
-Saint-Romain Côte de Beaune
-Saint-Véran
-Santenay
-Santenay Côte de Beaune
-Savigny
-Savigny Côte de Beaune
-Savigny-lès-Beaune
-Savigny-lès-Beaune Côte de Beaune
-Tâche (La)
-Vin Fin de la Côte de Nuits
-Volnay
-Volnay Santenots
-Vosne-Romanée
-Vougeot
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-1.1.4
-
-0.916.026.81
-
-Jura und Savoyen
-
-1.1.4.1 Appellations d’origine contrôlées
-Arbois
-Arbois Pupillin
-Château Châlon
-Côtes du Jura
-Coteaux du Lyonnais
-Crépy
-Jura
-L’Etoile
-Macvin du Jura
-Savoie, ergänzt durch die Angabe:
-– Abymes
-– Apremont
-– Arbin
-– Ayze
-– Chautagne
-
-– Chignin
-– Chignin Bergeron
-– Cruet
-– Frangy
-– Jongieux
-– Marignan
-– Marestel
-– Marin
-– Monterminod
-– Monthoux
-– Montmélian
-– Ripaille
-– Saint-Jean de la Porte
-– Saint-Jeoire Prieuré
-Seyssel
-
-1.1.4.2 Vins délimités de qualité supérieure
-Bugey
-Bugey, ergänzt durch den Namen des
-Gewächses:
-– Anglefort
-– Arbignieu
-– Cerdon
-1.1.5
-
-– Chanay
-– Lagnieu
-– Machuraz
-– Manicle
-– Montagnieu
-– Virieu-le-Grand
-
-Côtes du Rhône
-
-1.1.5.1 Appellations d’origine contrôlées
-Beaumes-de-Venise
-Château Grillet
-Châteauneuf-du-Pape
-Châtillon-en-Diois
-Condrieu
-Cornas
-Côte Rôtie
-Coteaux de Die
-Coteaux de Pierrevert
-Coteaux du Tricastin
-Côtes du Lubéron
-Côtes du Rhône
-Côtes du Rhône Villages
-Côtes du Rhône Villages, ergänzt
-durch den Gemeindenamen:
-– Beaumes de Venise
-– Cairanne
-
-– Chusclan
-– Laudun
-– Rasteau
-– Roaix
-– Rochegude
-– Rousset-les-Vignes
-– Sablet
-– Saint-Gervais
-– Saint-Maurice sur Eygues
-– Saint-Pantaléon-les-Vignes
-– Séguret
-– Valréas
-– Vinsobres
-– Visan
-Côtes du Ventoux
-Crozes-Hermitage
-Crozes Ermitage
-133
-
-0.916.026.81
-Die
-Ermitage
-Gigondas
-Hermitage
-Lirac
-
-Landwirtschaft
-
-Rasteau
-Saint-Joseph
-Saint-Péray
-Tavel
-Vacqueyras
-
-1.1.5.2 Vins délimités de qualité supérieure
-Côtes du Vivarais
-Côtes du Vivarais, ergänzt durch den Namen des Gewächses:
-– Orgnac-l’Aven
-– Saint-Montant
-– Saint-Remèze
-1.1.6
-
-Provence und Korsika
-
-1.1.6.1 Appellations d’origine contrôlées
-Ajaccio
-Bandol
-Bellet
-Cap Corse
-Cassis
-Corse, auch ergänztdurch:
-– Calvi
-– Coteaux du Cap-Corse
-– Figari
-1.1.7
-
-– Sartène
-– Porto Vecchio
-Coteaux d’Aix-en-Provence
-Les-Baux-de-Provence
-Coteaux Varois
-Côtes de Provence
-Palette
-Patrimonio
-Provence
-
-Languedoc-Roussillon
-
-1.1.7.1 Appellations d’origine contrôlées
-Banyuls
-Bellegarde
-Collioure
-Corbières
-Costières de Nîmes
-Coteaux du Languedoc
-Coteaux du Languedoc Picpoul de
-Pinet
-Coteaux du Languedoc, auch ergänzt
-durch den Namen:
-– Cabrières
-– Coteaux de La Méjanelle
-– Coteaux de Saint-Christol
-– Coteaux de Vérargues
-– La Clape
-– La Méjanelle
-– Montpeyroux
-– Pic-Saint-Loup
-– Quatourze
-134
-
-– Saint-Christol
-– Saint-Drézéry
-– Saint-Georges-d’Orques
-– Saint-Saturnin
-– Vérargues
-Côtes du Roussillon
-Côtes du Roussillon Villages
-Côtes du Roussillon Villages
-Caramany
-Côtes du Roussillon Villages
-Latour de France
-Côtes du Roussillon Villages
-Lesquerde
-Côtes du Roussillon Villages Tautavel
-Faugères
-Fitou
-Frontignan
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Languedoc, auch ergänzt durch den
-Gemeindenamen:
-– Adissan
-– Aspiran
-– Le Bosc
-– Cabrières
-– Ceyras
-– Fontès
-– Lieuran-Cabrières
-– Nizas
-– Paulhan
-
-0.916.026.81
-
-– Péret
-– Saint-André-de-Sangonis
-Limoux
-Lunel
-Maury
-Minervois
-Mireval
-Saint-Jean-de-Minervois
-Rivesaltes
-Roussillon
-Saint-Chinian
-
-1.1.7.2 Vins délimités de qualité supérieure
-Cabardès
-Côtes du Cabardès et de l’Orbiel
-Côtes de la Malepère
-Côtes de Millau
-1.1.8
-
-Südwestfrankreich
-
-1.1.8.1 Appellations d’origine contrôlées
-Béarn
-Béarn-Bellocq
-Bergerac
-Buzet
-Cahors
-Côtes de Bergerac
-Côtes de Duras
-Côtes du Frontonnais
-Côtes du Frontonnais Fronton
-Côtes du FrontonnaisVillaudric
-Côtes du Marmandais
-Côtes de Montravel
-Floc de Gascogne
-
-Gaillac
-Gaillac Premières Côtes
-Haut-Montravel
-Irouléguy
-Jurançon
-Madiran
-Marcillac
-Monbazillac
-Montravel
-Pacherenc du Vic-Bilh
-Pécharmant
-Rosette
-Saussignac
-
-1.1.8.2 Vins délimités de qualité supérieure
-Côtes de Brulhois
-Côtes de Saint-Mont
-Tursan
-Entraygues
-1.1.9
-
-Estaing
-Fel
-Lavilledieu
-
-Bordeaux
-
-1.1.9.1 Appellations d’origine contrôlées
-Barsac
-Blaye
-Bordeaux
-
-Bordeaux Clairet
-Bordeaux Côtes de Francs
-Bordeaux Haut-Benauge
-135
-
-0.916.026.81
-Bourg
-Bourgeais
-Côtes de Bourg
-Cadillac
-Cérons
-Côtes Canon-Fronsac
-Canon-Fronsac
-Côtes de Blaye
-Côtes de Bordeaux Saint-Macaire
-Côtes de Castillon
-Entre-Deux-Mers
-Entre-Deux-Mers Haut-Benauge
-Fronsac
-Graves
-Graves de Vayres
-Haut-Médoc
-Lalande de Pomerol
-Listrac-Médoc
-Loupiac
-Lussac Saint-Emilion
-Margaux
-Médoc
-Montagne Saint-Emilion
-Moulis
-Moulis-en-Médoc
-Néac
-Pauillac
-Pessac-Léognan
-Pomerol
-Premières Côtes de Blaye
-Premières Côtes de Bordeaux
-Premières Côtes de Bordeaux,
-ergänzt durch den Gemeindenamen:
-– Bassens
-– Baurech
-– Béguey
-– Bouliac
-– Cadillac
-– Cambes
-1.1.10
-
-Landwirtschaft
-
-– Camblanes
-– Capian
-– Carbon blanc
-– Cardan
-– Carignan
-– Cenac
-– Cenon
-– Donzac
-– Floirac
-– Gabarnac
-– Haux
-– Latresne
-– Langoiran
-– Laroque
-– Le Tourne
-– Lestiac
-– Lormont
-– Monprimblanc
-– Omet
-– Paillet
-– Quinsac
-– Rions
-– Saint-Caprais-de-Bordeaux
-– Saint-Eulalie
-– Saint-Germain-de-Graves
-– Saint-Maixant
-– Semens
-– Tabanac
-– Verdelais
-– Villenave de Rions
-– Yvrac
-Puisseguin Saint-Emilion
-Sainte-Croix-du-Mont
-Saint-Emilion
-Saint-Estèphe
-Sainte-Foy Bordeaux
-Saint-Georges Saint-Emilion
-Saint-Julien
-Sauternes
-
-Val de Loire
-
-1.1.10.1 Appellations d’origine contrôlées
-Anjou
-Anjou Coteaux de la Loire
-Anjou-Villages
-Anjou-Villages Brissac
-136
-
-Blanc Fumé de Pouilly
-Bourgueil
-Bonnezeaux
-Cheverny
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Chinon,
-Coteaux de l’Aubance
-Coteaux du Giennois
-Coteaux du Layon
-Coteaux du Layon, ergänzt durch
-den Gemeindenamen:
-– Beaulieu-sur Layon
-– Faye-d’Anjou
-– Rablay-sur-Layon
-– Rochefort-sur-Loire
-– Saint-Aubin-de-Luigné
-– Saint-Lambert-du-Lattay
-Coteaux du Layon Chaume
-Coteaux du Loir
-Coteaux de Saumur
-Cour-Cheverny
-Jasnières
-Loire
-Ménétou Salon, auch ergänzt durch
-den Gemeindenamen:
-– Aubinges
-– Menetou-Salon
-– Morogues
-– Parassy
-– Pigny
-– Quantilly
-– Saint-Céols
-
-0.916.026.81
-
-– Soulangis
-– Vignoux-sous-les-Aix
-– Humbligny
-Montlouis
-Muscadet
-Muscadet Coteaux de la Loire
-Muscadet Sèvre-et-Maine
-Muscadet Côtes de Grandlieu
-Pouilly-sur-Loire
-Pouilly Fumé
-Quarts-de-Chaume
-Quincy
-Reuilly
-Sancerre
-Saint-Nicolas-de-Bourgueil
-Saumur
-Saumur Champigny
-Savennières
-Savennières-Coulée-de-Serrant
-Savennières-Roche-aux-Moines
-Touraine
-Touraine Azay-le-Rideau
-Touraine Amboise
-Touraine Mesland
-Val de Loire
-Vouvray
-
-1.1.10.2 Vins délimités de qualité supérieure:
-Châteaumeillant
-Côteaux d’Ancenis
-Coteaux du Vendômois
-Côtes d’Auvergne, auch ergänzt
-durch den Gemeindenamen:
-– Boudes
-– Chanturgue
-– Châteaugay
-– Corent
-– Madargues
-Fiefs-Vendéens, obligatorisch
-ergänzt durch den Namen:
-1.1.11
-
-– Brem
-– Mareuil
-– Pissotte
-– Vix
-Gros Plant du Pays Nantais
-Haut Poitou
-Orléanais
-Saint-Pourçain
-Thouarsais
-Valençay
-
-Cognac
-
-1.1.11.1 Appellation d’origine contrôlée
-Charentes
-
-137
-
-0.916.026.81
-
-2
-
-Tafelweine mit geographischer Angabe
-
-Vin de pays de l’Agenais
-Vin de pays d’Aigues
-Vin de pays de l’Ain
-Vin de pays de l’Allier
-Vin de pays d’Allobrogie
-Vin de pays des Alpes de HauteProvence
-Vin de pays des Alpes Maritimes
-Vin de pays de l’Ardailhou
-Vin de pays de l’Ardèche
-Vin de pays d’Argens
-Vin de pays de l’Ariège
-Vin de pays de l’Aude
-Vin de pays de l’Aveyron
-Vin de pays des Balmes
-dauphinoises
-Vin de pays de la Bénovie
-Vin de pays du Bérange
-Vin de pays de Bessan
-Vin de pays de Bigorre
-Vin de pays des Bouches du Rhône
-Vin de pays du Bourbonnais
-Vin de pays de Cassan
-Vin de pays Catalans
-Vin de pays de Caux
-Vin de pays de Cessenon
-Vin de pays des Cévennes
-Vin de pays des Cévennes
-«Mont Bouquet»
-Vin de pays Charentais
-Vin de pays Charentais «Ile de Ré»
-Vin de pays Charentais «SaintSornin»
-Vin de pays de la Charente
-Vin de pays des CharentesMaritimes
-Vin de pays du Cher
-Vin de pays de la cité de
-Carcassonne
-Vin de pays des collines de la Moure
-Vin de pays des collines
-rhodaniennes
-Vin de pays du comté de Grignan
-Vin de pays du comté tolosan
-Vin de pays des comtés rhodaniens
-138
-
-Landwirtschaft
-
-Vin de pays de Corrèze
-Vin de pays de la Côte Vermeille
-Vin de pays des coteaux charitois
-Vin de pays des coteaux d’Enserune
-Vin de pays des coteaux de Besilles
-Vin de pays des coteaux de Cèze
-Vin de pays des coteaux de Coiffy
-Vin de pays des coteaux de
-Foncaude
-Vin de pays des coteaux de Glanes
-Vin de pays des coteaux de
-l’Ardèche
-Vin de pays des coteaux de l’Auxois
-Vin de pays des coteaux de la
-Cabrerisse
-Vin de pays des coteaux de Laurens
-Vin de pays des coteaux de
-Miramont
-Vin de pays des coteaux de Murviel
-Vin de pays des coteaux de
-Narbonne
-Vin de pays des coteaux de Peyriac
-Vin de pays des coteaux des
-Baronnies
-Vin de pays des coteaux des
-Fenouillèdes
-Vin de pays des coteaux du Cher et
-de l’Arnon
-Vin de pays des coteaux du
-Grésivaudan
-Vin de pays des coteaux du Libron
-Vin de pays des coteaux du Littoral
-audois
-Vin de pays des coteaux du Pont du
-Gard
-Vin de pays des coteaux du Quercy
-Vin de pays des coteaux du Salagou
-Vin de pays des coteaux du Verdon
-Vin de pays des coteaux et terrasses
-de Montauban
-Vin de pays des côtes catalanes
-Vin de pays des côtes de Gascogne
-Vin de pays des côtes de Lastours
-Vin de pays des côtes de Montestruc
-Vin de pays des côtes de Pérignan
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Vin de pays des côtes de Prouilhe
-Vin de pays des côtes de Thau
-Vin de pays des côtes de Thongue
-Vin de pays des côtes du Brian
-Vin de pays des côtes de Ceressou
-Vin de pays des côtes du Condomois
-Vin de pays des côtes du Tarn
-Vin de pays des côtes du Vidourle
-Vin de pays de la Creuse
-Vin de pays de Cucugnan
-Vin de pays des Deux-Sèvres
-Vin de pays de la Dordogne
-Vin de pays du Doubs
-Vin de pays de la Drôme
-Vin de pays du Duché d’Uzès
-Vin de pays de Franche Comté
-Vin de pays de Franche Comté
-«Coteaux de Champlitte»
-Vin de pays du Gard
-Vin de pays du Gers
-Vin de pays des gorges de l’Hérault
-Vin de pays des Hautes-Alpes
-Vin de pays de la Haute-Garonne
-Vin de pays de la Haute-Marne
-Vin de pays des Hautes-Pyrénées
-Vin de pays d’Hauterive
-Vin de pays d’Hauterive
-«Val d’Orbieu»
-Vin de pays d’Hauterive «Coteaux
-du Termenès»
-Vin de pays d’Hauterive «Côtes de
-Lézignan»
-Vin de pays de la Haute-Saône
-Vin de pays de la Haute-Vienne
-Vin de pays de la haute vallée de
-l’Aude
-Vin de pays de la haute vallée de
-l’Orb
-Vin de pays des hauts de Badens
-Vin de pays de l’Hérault
-Vin de pays de l’île de Beauté
-Vin de pays de l’Indre et Loire
-Vin de pays de l’Indre
-Vin de pays de l’Isère
-Vin de pays du jardin de la France
-Vin de pays du jardin de la France
-«Marches de Bretagne»
-
-0.916.026.81
-
-Vin de pays du jardin de la France
-«Pays de Retz»
-Vin de pays des Landes
-Vin de pays de Loire-Atlantique
-Vin de pays du Loir et Cher
-Vin de pays du Loiret
-Vin de pays du Lot
-Vin de pays du Lot et Garonne
-Vin de pays des Maures
-Vin de pays de Maine et Loire
-Vin de pays de la Meuse
-Vin de pays du Mont Baudile
-Vin de pays du Mont Caumes
-Vin de pays des Monts de la Grage
-Vin de pays de la Nièvre
-Vin de pays d’Oc
-Vin de pays du Périgord
-Vin de pays de la Petite Crau
-Vin de pays de Pézenas
-Vin de pays de la principauté
-d’Orange
-Vin de pays du Puy de Dôme
-Vin de pays des PyrénéesAtlantiques
-Vin de pays des Pyrénées-Orientales
-Vin de pays des Sables du golfe du
-Lion
-Vin de pays de Saint-Sardos
-Vin de pays de Sainte Marie la
-Blanche
-Vin de pays de Saône et Loire
-Vin de pays de la Sarthe
-Vin de pays de Seine et Marne
-Vin de pays du Tarn
-Vin de pays du Tarn et Garonne
-Vin de pays des Terroirs landais
-Vin de pays des Terroirs landais
-«Coteaux de Chalosse»
-Vin de pays des Terroirs landais
-«Côtes de l’Adour»
-Vin de pays des Terroirs landais
-«sables fauves»
-Vin de pays des Terroirs landais
-«sables de l’océan»
-Vin de pays de Thézac-Perricard
-Vin de pays du Torgan
-Vin de pays d’Urfé
-139
-
-0.916.026.81
-Vin de pays du Val de Cesse
-Vin de pays du Val de Dagne
-Vin de pays du Val de Montferrand
-Vin de pays de la vallée du Paradis
-Vin de pays des vals d’Agly
-Vin de pays du Var
-Vin de pays du Vaucluse
-
-Landwirtschaft
-
-Vin de pays de la Vaunage
-Vin de pays de la Vendée
-Vin de pays de la Vicomté
-d’Aumelas
-Vin de pays de la Vienne
-Vin de pays de la Vistrenque
-Vin de pays de l’Yonne
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Appellation d’origine contrôlée
-
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.
-
-Französisch
-
-Appellation contrôlée
-
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Französisch
-
-Appellation d’origine vin délimité
-de qualité supérieure
-Vin doux naturel
-Vin de pays
-Ambré
-Château
-Cinquième cru classé
-Clairet
-Claret
-Clos
-Cru artisan
-Cru bourgeois
-Cru classé
-Deuxième cru classé
-Edelzwicker
-Grand cru
-Grand cru classé
-Hors d’âge
-Passe-tout-grains
-Premier cru
-
-140
-
-Französisch
-
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-Deutsch
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Premier cru classé
-Premier grand cru classé
-Primeur
-
-Französisch
-Französisch
-Französisch
-
-Troisième cru classé
-Tuilé
-Vendange tardive
-Villages
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Französisch
-Französisch
-Französisch
-Französisch
-
-Vin de paille
-Vin jaune
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Französisch
-Französisch
-
-Quatrième cru classé
-Rancio
-Schillerwein
-Sélection de grains nobles
-Sur lie
-
-Französisch
-Französisch
-Deutsch
-Französisch
-Französisch
-
-III. Weine mit Ursprung im Königreich Spanien
-A. Geographische Angaben
-1
-
-Qualitätsweine bestimmter Anbaugebiete:
-
-1.1
-
-Qualitätswein b.A.:
-Abona
-
-1.2
-
-Qualitätswein b. A.:
-Alella
-
-1.3.1
-
-Qualitätswein b. A.:
-Alicante
-
-1.3.2
-
-Namen der Bereiche:
-Marina Alta
-
-1.4
-
-Qualitätswein b. A.:
-Almansa
-
-1.5
-
-Qualitätswein b. A.:
-Ampurdán-Costa Brava
-
-1.6
-
-Qualitätswein b. A.:
-Arabako Txakolina-Txakolí de Alava oder Chacolí de Álava
-
-1.7
-
-Qualitätswein b. A.:
-Arlanza
-141
-
-0.916.026.81
-1.8
-
-Qualitätswein b. A.:
-Arribes
-
-1.9
-
-Qualitätswein b. A.:
-Bierzo
-
-1.10
-
-Qualitätswein b. A.:
-Binissalem-Mallorca
-
-1.11
-
-Qualitätswein b. A.:
-Bullas
-
-1.12
-
-Qualitätswein b. A.:
-Calatayud
-
-1.13
-
-Qualitätswein b. A.:
-Campo de Borja
-
-1.14
-
-Qualitätswein b. A.:
-Cariñena
-
-1.15
-
-Qualitätswein b. A.:
-Cataluña
-
-1.16
-
-Qualitätswein b. A.:
-Cava
-
-1.17
-
-Qualitätswein b. A.:
-Chacolí de Bizkaia-Bizkaiko Txakolina
-
-1.18
-
-Qualitätswein b. A.:
-Chacolí de Getaria-Getariako Txakolina
-
-1.19
-
-Qualitätswein b. A.:
-Cigales
-
-1.20
-
-Qualitätswein b. A.:
-Conca de Barberá
-
-1.21
-
-Qualitätswein b. A.:
-Condado de Huelva
-
-1.22.1 Qualitätswein b. A.:
-Costers del Segre
-1.22.2 Namen der Bereiche:
-Raimat
-Artesa
-Valls de Riu Corb
-Les Garrigues
-1.23
-
-142
-
-Qualitätswein b. A.:
-Dehesa del Carrizal
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-1.24
-
-Qualitätswein b. A.:
-Dominio de Valdepusa
-
-1.25
-
-Qualitätswein b. A.:
-El Hierro
-
-1.26
-
-Qualitätswein b. A.:
-Finca Élez
-
-1.27
-
-Qualitätswein b. A.:
-Guijoso
-
-1.28
-
-Qualitätswein b. A.:
-Jerez-Xérès-Sherry, Jerez, Xérès oder Sherry
-
-1.29
-
-Qualitätswein b. A.:
-Jumilla
-
-1.30
-
-Qualitätswein b. A.:
-La Mancha
-
-0.916.026.81
-
-1.31.1 Qualitätswein b. A.:
-La Palma
-1.31.2 Namen der Bereiche:
-Hoyo de Mazo
-Fuencaliente
-Norte de la Palma
-1.32
-
-Qualitätswein b. A.:
-Lanzarote
-
-1.33
-
-Qualitätswein b. A.:
-Málaga
-
-1.34
-
-Qualitätswein b. A.:
-Manchuela
-
-1.35
-
-Qualitätswein b. A.:
-Manzanilla
-
-1.36
-
-Qualitätswein b. A.:
-Manzanilla-Sanlúcar de Barrameda
-
-1.37
-
-Qualitätswein b. A.:
-Méntrida
-
-1.38
-
-Qualitätswein b. A.:
-Mondéjar
-
-1.39.1 Qualitätswein b. A.:
-Monterrei
-
-143
-
-0.916.026.81
-1.39.2 Namen der Bereiche:
-Ladera de Monterrei
-Val de Monterrei
-1.40
-
-Qualitätswein b. A.:
-Montilla-Moriles
-
-1.41
-
-Qualitätswein b. A.:
-Montsant
-
-1.42.1 Qualitätswein b. A.:
-Navarra
-1.42.2 Namen der Bereiche:
-Baja Montaña
-Ribera Alta
-Ribera Baja
-Tierra Estella
-Valdizarbe
-1.43
-
-Qualitätswein b. A.:
-Penedés
-
-1.44
-
-Qualitätswein b. A.:
-Pla de Bages
-
-1.45
-
-Qualitätswein b. A.:
-Pla i Llevant
-
-1.46
-
-Qualitätswein b. A.:
-Priorato
-
-1.47.1 Qualitätswein b. A.:
-Rías Baixas
-1.47.2 Namen der Bereiche:
-Condado do Tea
-O Rosal
-Ribeira do Ulla
-Soutomaior
-Val do Salnés
-1.48.1 Qualitätswein b. A.:
-Ribeira Sacra
-1.48.2 Namen der Bereiche:
-Amandi
-Chantada
-Quiroga-Bibei
-
-144
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Ribeiras do Miño
-Ribeiras do Sil
-1.49
-
-Qualitätswein b. A.:
-Ribeiro
-
-1.50
-
-Qualitätswein b. A.:
-Ribera del Duero
-
-1.51.1 Qualitätswein b. A.:
-Ribera del Guadiana
-1.51.2 Namen der Bereiche:
-Cañamero
-Matanegra
-Montánchez
-Ribera Alta
-Ribera Baja
-Tierra de Barros
-1.52
-
-Qualitätswein b. A.:
-Ribera del Júcar
-
-1.53.1 Qualitätswein b. A.:
-Rioja
-1.53.2 Namen der Bereiche:
-Rioja Alavesa
-Rioja Alta
-Rioja Baja
-1.54
-
-Qualitätswein b. A.:
-Rueda
-
-1.55.1 Qualitätswein b. A.:
-Sierras de Málaga
-1.55.2 Namen der Bereiche:
-Serranía de Ronda
-1.56
-
-Qualitätswein b. A.:
-Somontano
-
-1.57.1 Qualitätswein b. A.:
-Tacoronte-Acentejo
-1.57.2 Namen der Bereiche:
-Anaga
-1.58
-
-Qualitätswein b. A.:
-Tarragona
-145
-
-0.916.026.81
-1.59
-
-Qualitätswein b. A.:
-Terra Alta
-
-1.60
-
-Qualitätswein b. A.:
-Tierra de León
-
-1.61
-
-Qualitätswein b. A.:
-Tierra del Vino de Zamora
-
-1.62
-
-Qualitätswein b. A.:
-Toro
-
-1.63
-
-Qualitätswein b. A.:
-Uclés
-
-1.64
-
-Qualitätswein b. A.:
-Utiel-Requena
-
-1.65
-
-Qualitätswein b. A.:
-Valdeorras
-
-1.66
-
-Qualitätswein b. A.:
-Valdepeñas
-
-1.67.1 Qualitätswein b. A.:
-Valencia
-1.67.2 Namen der Bereiche:
-Alto Turia
-Clariano
-Moscatel de Valencia
-Valentino
-1.68
-
-Qualitätswein b. A.:
-Valle de Güímar
-
-1.69
-
-Qualitätswein b. A.:
-Valle de la Orotava
-
-1.70
-
-Qualitätswein b. A.:
-Valles de Benavente
-
-1.71
-
-Qualitätswein b. A.:
-Valtiendas
-
-1.72.1 Qualitätswein b. A.:
-Vinos de Madrid
-1.72.2 Namen der Bereiche:
-Arganda
-Navalcarnero
-San Martín de Valdeiglesias
-146
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-1.73
-
-Qualitätswein b. A.:
-Ycoden-Daute-Isora
-
-1.74
-
-Qualitätswein b. A.:
-Yecla
-
-2
-
-Tafelweine mit geografischer Angabe:
-Vino de la Tierra de Abanilla
-Vino de la Tierra de Bailén
-Vino de la Tierra de Bajo Aragón
-Vino de la Tierra de Barbanza e Iria
-Vino de la Tierra de Betanzos
-Vino de la Tierra de Cádiz
-Vino de la Tierra de Campo de Cartagena
-Vino de la Tierra de Cangas
-Vino de la Terra de Castelló
-Vino de la Tierra de Castilla
-Vino de la Tierra de Castilla y León
-Vino de la Tierra de Contraviesa-Alpujarra
-Vino de la Tierra de Córdoba
-Vino de la Tierra de Costa de Cantabria
-Vino de la Tierra de Desierto de Almería
-Vino de la Tierra de El Terrerazo
-Vino de la Tierra de Extremadura
-Vino de la Tierra Formentera
-Vino de la Tierra de Gálvez
-Vino de la Tierra de Granada Sur-Oeste
-Vino de la Tierra de Ibiza
-Vino de la Tierra de Illes Balears
-Vino de la Tierra de Isla de Menorca
-Vino de la Tierra de Laujar-Alpujarra
-Vino de la Tierra de Liébana
-Vino de la Tierra de Los Palacios
-Vino de la Tierra de Norte de Granada
-Vino de la Tierra de Pozohondo
-Vino de la Tierra de Ribera del Andarax
-Vino de la Tierra de Ribera del Gállego-Cinco Villas
-Vino de la Tierra de Ribera del Jiloca
-Vino de la Tierra de Ribera del Queiles
-Vino de la Tierra de Serra de Tramuntana-Costa Nord
-Vino de la Tierra de Sierra de Alcaraz
-
-0.916.026.81
-
-147
-
-0.916.026.81
-
-Landwirtschaft
-
-Vino de la Tierra Sierra Norte de Sevilla
-Vino de la Tierra Sierra Sur de Jaén
-Vino de la Tierra de Torreperogil
-Vino de la Tierra de Valdejalón
-Vino de la Tierra de Valle del Cinca
-Vino de la Tierra del Valle del Miño-Ourense
-Vino de la Tierra de Villaviciosa de Córdoba
-Vino de la Tierra Valles de Sadacia
-Vino de la Tierra Viñedos de España
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Denominación de origen (DO)
-
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätsschaumwein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.
-
-Spanisch
-
-Denominacion de origen calificada
-(DOCa)
-Vino dulce natural
-Vino generoso
-Vino generoso de licor
-Vino de la Tierra
-Aloque
-Amontillado
-Añejo
-Chacoli/Txakolina
-Clásico
-Cream
-Criadera
-Criaderas y Soleras
-Crianza
-Dorado
-Fino
-Fondillon
-Gran Reserva
-Lágrima
-Noble
-Oloroso
-
-148
-
-Spanisch
-
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Englisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Pajarete
-Pálido
-Palo Cortado
-Primero de cosecha
-Rancio
-
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-
-Raya
-Reserva
-Sobremadre
-Solera
-Superior
-Trasañejo
-Vino Maestro
-Vendimia inicial
-Viejo
-Vino de tea
-
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-Spanisch
-
-IV. Weine mit Ursprung in der Griechischen Republik
-A. Geographische Angaben
-1. Qualitätsweine bestimmter Anbaugebiete:
-Σάμος
-Μοσχάτος Πατρών
-Μοσχάτος Ρίου – Πατρών
-Μοσχάτος Κεφαλληνίας
-Μοσχάτος Λήμνου
-Μοσχάτος Ρόδου
-Μαυροδάφνη Πατρών
-Μαυροδάφνη Κεφαλληνίας
-Σητεία
-Νεμέα
-Σαντορίνη
-Δαφνές
-Ρόδος
-Νάουσα
-Ρομπόλα Κεφαλληνίας
-Ραψάνη
-Μαντινεία
-Μεσενικόλα
-
-Samos
-Patras Muscatel
-Rio Patron Muscatel
-Kephallonia Muscatel
-Lemnos Muscatel
-Rhodos Muscatel
-Patras Mavrodaphne
-Kephallonia Mavrodaphne
-Sitia
-Nemea
-Santorini
-Dafnes
-Rhodos
-Naoussa
-Kephallonia Robola
-Rapsani
-Mantinia
-Messenikola
-
-149
-
-0.916.026.81
-
-Πεζά
-Αρχάνες
-Πάτρα
-Ζίτσα
-Αμύνταιο
-Γουμένισσα
-Πάρος
-Λήμνος
-Αγχίαλος
-Πλαγιές Μελίτωνα
-
-Landwirtschaft
-
-Peza
-Archanes
-Patra
-Zitsa
-Amynteo
-Goumenissa
-Paros
-Lemnos
-Anchialos
-Melitona
-
-2. Tafelweine mit geografischer Angabe:
-Ρετσίνα Μεσογείων, auch mit dem Zusatz
-Αττικής
-Ρετσίνα Κρωπίας oder Ρετσίνα Κορωπίου,
-auch mit dem Zusatz Αττικής
-Ρετσίνα Μαρκοπούλου, auch mit dem
-Zusatz Αττικής
-Ρετσίνα Μεγάρων, auch mit dem Zusatz
-Αττικής
-Ρετσίνα Παιανίας oder Ρετσίνα Λιοπεσίου,
-auch mit dem Zusatz Αττικής
-Ρετσίνα Παλλήνης, auch mit dem Zusatz
-Αττικής
-Ρετσίνα Πικερμίου, auch mit dem Zusatz
-Αττικής
-Ρετσίνα Σπάτων, auch mit dem Zusatz
-Αττικής
-Ρετσίνα Θηβών, auch mit dem Zusatz
-Βοιωτίας
-Ρετσίνα Γιάλτρων, auch mit dem Zusatz
-Ευβοίας
-Ρετσίνα Καρύστου, auch mit dem Zusatz
-Ευβοίας
-Ρετσίνα Χαλκίδας, auch mit dem Zusatz
-Ευβοίας
-Βερντεα Ζακύνθου
-Αγιορείτικος Τοπικός Οίνος
-Τοπικός Οίνος Αναβύσσου
-Αττικός Τοπικός Οίνος
-Τοπικός Οίνος Βίλιτσας
-Τοπικός Οίνος Γρεβενών
-Τοπικός Οίνος Δράμας
-Δωδεκανησιακός Τοπικός Οίνος
-Τοπικός Οίνος Επανομής
-Ηρακλειώτικος Τοπικός Οίνος
-
-150
-
-Retsina von Mesogia, auch mit dem Zusatz
-Attika
-Retsina von Kropia oder Retsina von Koropi,
-auch mit dem Zusatz Attika
-Retsina von Markopoulou, auch mit dem
-Zusatz Attika
-Retsina von Megara, auch mit dem Zusatz
-Attika
-Retsina von Peania oder Retsina von Liopesi,
-auch mit dem Zusatz Attika
-Retsina von Pallini, auch mit dem Zusatz
-Attika
-Retsina von Pikermi, auch mit dem Zusatz
-Attika
-Retsina von Spata, auch mit dem Zusatz
-Attika
-Retsina von Theben, auch mit dem Zusatz
-Böotien
-Retsina von Gialtra, auch mit dem Zusatz
-Euböa
-Retsina von Karystos, auch mit dem Zusatz
-Euböa
-Retsina von Halkida, auch mit dem Zusatz
-Euböa
-Verntea Zakynthou
-Landwein vom Berg Athos – Agioritikos
-Landwein von Anavyssos
-Landwein von Attika – Attikos
-Landwein von Vilitsa
-Landwein von Grevena
-Landwein von Drama
-Landwein vom Dodekanes – Dodekanissiakos
-Landwein von Epanomi
-Landwein von Heraklion – Herakliotikos
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Θεσσαλικός Τοπικός Οίνος
-Θηβαϊκός Τοπικός Οίνος
-Τοπικός Οίνος Κισσάμου
-Τοπικός Οίνος Κρανιάς
-Κρητικός Τοπικός Οίνος
-Λασιθιώτικος Τοπικός Οίνος
-Μακεδονικός Τοπικός Οίνος
-Τοπικός Οίνος Νέας Μεσήμβριας
-Μεσσηνιακός Τοπικός Οίνος
-Παιανίτικος Τοπικός Οίνος
-Παλληνιώτικος Τοπικός Οίνος
-Πελοποννησιακός Τοπικός Οίνος
-Τοπικός Οίνος Πλαγιές Αμπέλου
-Τοπικός Οίνος Πλαγιές Βερτίσκου
-Τοπικός Οίνος Πλαγιών Κιθαιρώνα
-Κορινθιακός Τοπικός Οίνος
-Τοπικός Οίνος Πλαγιών Πάρνηθας
-Τοπικός Οίνος Πυλίας
-Τοπικός Οίνος Τριφυλίας
-Τοπικός Οίνος Τυρνάβου
-ΤοπικόςΟίνος Σιάτιστας
-Τοπικός Οίνος Ριτσώνας Αυλίδας
-Τοπικός Οίνος Λετρίνων
-Τοπικός Οίνος Σπάτων
-Toπικός Οίνος Πλαγιών Πεντελικού
-Αιγαιοπελαγίτικος Τοπικός Οίνος
-Τοπικός Οίνος Ληλάντιου πεδίου
-Τοπικός Οίνος Μαρκόπουλου
-Τοπικός Οίνος Τεγέας
-Τοπικός Οίνος Αδριανής
-Τοπικός Οίνος Χαλικούνας
-Τοπικός Οίνος Χαλκιδικής
-Καρυστινός Τοπικός Οίνος
-Τοπικός Οίνος Πέλλας
-Τοπικός Οίνος Σερρών
-Συριανός Τοπικός Οίνος
-Τοπικός Οίνος Πλαγιών Πετρωτού
-Τοπικός Οίνος Γερανείων
-Τοπικός Οίνος Οπούντιας Λοκρίδος
-
-0.916.026.81
-
-Landwein von Thessalien – Thessalikos
-Landwein von Theben – Thivaikos
-Landwein von Kissamos
-Landwein von Krania
-Landwein von Kreta – Kritikos
-Landwein von Lasithi – Lasithiotikos
-Landwein von Makedonien – Macedonikos
-Landwein von Nea Messimvria
-Landwein von Messenien – Messiniakos
-Landwein von Peanea
-Landwein von Pallini – Palliniotikos
-Landwein vom Peloponnes – Peloponnisiakos
-Landwein von den Hängen des Ampelos
-(Regional wine of Slopes of Ambelos)
-Landwein von den Hängen des Vertiskos
-(Regional wine of Slopes of Vertiskos)
-Landwein von den Hängen des Kitherona
-(Regional wine of Slopes of Kitherona)
-Landwein von Korinth – Korinthiakos
-Landwein von den Hängen des Parnitha
-(Regional wine of Slopes of Parnitha)
-Landwein von Pylia
-Landwein von Trifilia
-Landwein von Tyrnavos
-Landwein von Siatista
-Landwein von Ritsona Avlidas
-Landwein von Letrines
-Landwein von Spata
-Landwein von den Hängen des Pendeliko
-(Regional wine of Slopes of Pendeliko)
-Landwein von den Ägäischen Inseln
-Landwein von Lilantio Pedio
-Landwein von Markopoulo
-Landwein von Tegea
-Landwein von Adriani
-Landwein von Halikouna
-Landwein von Halkidiki
-Landwein von Karystos – Karystinos
-Landwein von Pella
-Landwein von Serres
-Landwein von Syros – Syrianos
-Landwein von den Hängen des Petroto
-(Regional wine of Slopes of Petroto)
-Landwein von Gerania
-Landwein von Opountia Lokridos
-
-151
-
-0.916.026.81
-
-Landwirtschaft
-
-Landwein von Sterea Ellada
-Landwein von Agora
-Landwein vom Atalanti-Tal
-Landwein von Arkadien
-Landwein von Pangeon
-Landwein von Metaxata
-Landwein von Imathia
-Landwein von Klimenti
-Landwein von Korfu
-Landwein von Sithonia
-Landwein von Mantzavinata
-Landwein von Ismaros – Ismarikos
-Landwein von Avdira
-Landwein von Ioannina
-Landwein von den Hängen des Egialia
-(Regional wine of Slopes of Egialia)
-Landwein von den Hängen des Enos (Regional
-Toπικός Οίνος Πλαγίες Αίνου
-wine of Slopes of Enos)
-Θρακικός Τοπικός Οίνος oder Τοπικός Οίνος Landwein von Thrakien – Thrakikos oder
-Thrakis
-Θράκης
-Landwein von Ilion
-Τοπικός Οίνος Ιλίου
-Landwein von Metsovo - Metsovitikos
-Μετσοβίτικος Τοπικός Οίνος
-Landwein von Koropi
-Τοπικός Οίνος Κορωπίου
-Landwein von Florina
-Τοπικός Οίνος Φλώρινας
-Landwein von Thapsana
-Τοπικός Οίνος Θαψανών
-Landwein von den Hängen des Knimida
-Τοπικός Οίνος Πλαγιών Κνημίδος
-(Regional wine of Slopes of Knimida)
-Landwein von Epirus - Epirotikos
-Ηπειρωτικός Τοπικός Οίνος
-Landwein von Pisatis
-Τοπικός Οίνος Πισάτιδος
-Landwein von Lefkada
-Τοπικός Οίνος Λευκάδας
-Landwein von Monemvasia - Monemvasios
-Μονεμβάσιος Τοπικός Οίνος
-Landwein von Velvendos
-Τοπικός Οίνος Βελβεντού
-Landwein von Lakonien – Lakonikos
-Λακωνικός Τοπικός Οίνος
-Landwein von Martino
-Tοπικός Οίνος Μαρτίνου
-Landwein von Achaia
-Aχαϊκός Tοπικός Οίνος
-Landwein von Ilia
-Τοπικός Οίνος Ηλιείας
-Landwein von Thessaloniki
-Τοπικός Οίνος Θεσσαλονίκης
-Landwein von Krannona
-Τοπικός Οίνος Κραννώνος
-Landwein von Parnassos
-Τοπικός Οίνος Παρνασσού
-Landwein von Meteora
-Τοπικός Οίνος Μετεώρων
-Landwein von Ikaria
-Τοπικός Οίνος Ικαρίας
-Landwein von Kastoria
-Τοπικός Οίνος Καστοριάς
-Tοπικός Οίνος Στερεάς Ελλάδας
-Τοπικός Οίνος Αγοράς
-Τοπικός Οίνος Κοιλάδος Αταλάντης
-Τοπικός Οίνος Αρκαδίας
-Τοπικός Οίνος Παγγαίου
-Τοπικός Οίνος Μεταξάτων
-Τοπικός Οίνος Ημαθίας
-Τοπικός Οίνος Κλημέντι
-Τοπικός Οίνος Κέρκυρας
-Τοπικός Οίνος Σιθωνίας
-Τοπικός Οίνος Μαντζαβινάτων
-Ισμαρικός Τοπικός Οίνος
-Τοπικός Οίνος Αβδήρων
-Τοπικός Οίνος Ιωαννίνων
-Τοπικός Οίνος Πλαγιές Αιγιαλείας
-
-152
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Ονομασια Προελεύσεως Ελεγχόμενη
-(ΟΠΕ) (kontrollierte Ursprungsbezeichnung)
-Ονομασια Προελεύσεως Ανωτέρας
-Ποιότητος (ΟΠΑΠ) (Ursprungsbezeichnung von höherer Qualität)
-Οίνος γλυκός φυσικός (natürlicher
-Süsswein)
-Οίνος φυσικώς γλυκός
-(natursüsser Wein)
-Ονομασία κατά παράδοση
-(Onomasia kata paradosi)
-Τοπικός Οίνος (Landwein)
-Αγρέπαυλη (Agrepavlis)
-
-Qualitätswein b.A.
-
-Griechisch
-
-Qualitätswein b.A.
-
-Griechisch
-
-Qualitätslikörwein b.A.
-
-Griechisch
-
-Qualitätswein b.A.
-
-Griechisch
-
-Tafelwein mit g.A.
-
-Griechisch
-
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.
-
-Griechisch
-Griechisch
-
-Qualitätswein b.A.,
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-
-Griechisch
-
-Αμπέλι (Ampeli)
-Αμπελώνας (ες) (Ampelonas/es)
-Aρχοντικό (Archontiko)
-Κάβα59 (Cava)
-Από διαλεκτούς αμπελώνες
-(Grand Cru)
-Ειδικά Επιλεγμένος (Grand réserve)
-Κάστρο (Kastro)
-Κτήμα (Ktima)
-Λιαστός (Liastos)
-Μετόχι (Metochi)
-Μοναστήρι (Monastiri)
-Νάμα (Nama)
-Νυχτέρι (Nychteri)
-Ορεινό κτήμα (Orino Ktima)
-Ορεινός αμπελώνας
-(Orinos Ampelonas)
-59
-
-Griechisch
-Griechisch
-Griechisch
-Griechisch
-Griechisch
-
-Griechisch
-Griechisch
-Griechisch
-Griechisch
-Griechisch
-Griechisch
-Griechisch
-Griechisch
-Griechisch
-
-Der in dieser Verordnung vorgesehene Schutz des Begriffs «Cava» gilt unbeschadet des
-Schutzes der geografischen Angabe für Qualitätsschaumwein b. A. «Cava».
-
-153
-
-0.916.026.81
-
-Landwirtschaft
-
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Πύργος (Pyrgos)
-
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-
-Griechisch
-
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.,
-Qualitätswein b.A.
-
-Griechisch
-Griechisch60
-
-Επιλογή ή Επιλεγμένος (Réserve)
-Παλαιωθείς επιλεγμένος
-(Vieille réserve)
-Βερντέα (Verntea)
-Vinsanto
-
-60
-
-154
-
-Der Begriff «Vinsanto» ist in lateinischen Schriftzeichen geschützt.
-
-Griechisch
-Griechisch
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-V. Weine mit Ursprung in der Italienischen Republik
-A. Geographische Angaben
-1
-
-Qualitätsweine bestimmter Anbaugebiete («Vino di qualità prodotto in
-una regione determinata»)
-Cortese di Gavi
-Albana di Romagna
-Franciacorta
-Asti
-Gattinara
-Barbaresco
-Gavi
-Barolo
-Ghemme
-Brachetto d’Acqui
-Montefalco Sagrantino
-Brunello di Montalcino
-Montepulciano
-Carmignano
-Recioto di Soave
-Chianti/Chianti Classico, auch
-Taurasi
-ergänzt durch die geographische
-Torgiano
-Angabe:
-Valtellina
-– Montalbano
-Valtellina Grumello
-– Rufina
-Valtellina Inferno
-– Colli fiorentini
-Valtellina Sassella
-– Colli senesi
-Valtellina Valgella
-– Colli aretini
-– Colline pisane
-– Montespertoli
-
-Vernaccia di San Gimignano
-Vermentino di Gallura
-
-1.2
-
-«Denominazione di origine controllata»
-
-1.2.1
-
-Piemont
-
-Alba
-Albugnano
-Alto Monferrato
-Acqui
-Asti
-Boca
-Bramaterra
-Caluso
-Canavese
-Cantavenna
-Carema
-Casalese
-Casorzo d’Asti
-Castagnole Monferrato
-Castelnuovo Don Bosco
-Chieri
-Colli tortonesi
-Colline novaresi
-Colline saluzzesi
-Coste della Sesia
-
-Diano d’Alba
-Dogliani
-Fara
-Gabiano
-Langhe monregalesi
-Langhe
-Lessona
-Loazzolo
-Monferrato
-Monferrato Casalese
-Ovada
-Piemonte
-Pinorelese
-Roero
-Sizzano
-Valsusa
-Verduno
-
-155
-
-0.916.026.81
-
-1.2.2
-
-Aosta-Tal
-
-Arnad-Montjovet
-Chambave
-Nus
-Donnas
-La Salle
-.2.3
-
-Meranese di collina
-Santa Maddalena
-Sorni
-St. Magdalener
-Südtirol
-Südtiroler
-Terlaner
-Terlano
-Teroldego Rotaliano
-Trentino
-Trento
-Val Venosta
-Valdadige
-Valle Isarco
-Vinschgau
-
-Venetien
-
-Bagnoli di Sopra
-Bagnoli
-Bardolino
-Breganze
-Breganze Torcolato
-Colli Asolani
-Colli Berici
-Colli Berici Barbarano
-Colli di Conegliano
-Colli di Conegliano Fregona
-Colli di Conegliano Refrontolo
-156
-
-Oltrepò Pavese
-Riviera del Garda Bresciano
-San Colombano al Lambro
-San Martino Della Battaglia
-Terre di Franciacorta
-Valcalepio
-
-Trentino – Alto Adige (Trient – Südtirol)
-
-Alto Adige
-Bozner Leiten
-Bressanone
-Brixner
-Buggrafler
-Burgraviato
-Caldaro
-Casteller
-Colli di Bolzano
-Eisacktaler
-Etschtaler
-Gries
-Kalterer
-Kalterersee
-Lago di Caldaro
-Meraner Hügel
-1.2.5
-
-Enfer d’Arvier
-Morgex
-Torrette
-Valle d’Aosta
-Vallée d’Aoste
-
-Lombardei
-
-Botticino
-Capriano del Colle
-Cellatica
-Garda
-Garda Colli Mantovani
-Lugana
-Mantovano
-1.2.4
-
-Landwirtschaft
-
-Colli Euganei
-Conegliano
-Conegliano Valdobbiadene
-Conegliano Valdobbiadene Cartizze
-Custoza
-Etschtaler
-Gambellara
-Garda
-Lessini Durello
-Lison Pramaggiore
-Lugana
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Montello
-Piave
-San Martino della Battaglia
-Soave
-1.2.6
-
-Finale
-Finalese
-Golfo del Tigullio
-Riviera Ligure di Ponente
-Riviera dei fiori
-
-Emilia-Romagna
-
-Bosco Eliceo
-Castelvetro
-Colli Bolognesi
-Colli Bolognesi Classico
-Colli Bolognesi Colline di Riosto
-Colli Bolognesi Colline Marconiane
-Colli Bolognesi Colline Oliveto
-Colli Bolognesi Monte San Pietro
-Colli Bolognesi Serravalle
-Colli Bolognesi Terre di Montebudello
-Colli Bolognesi Zola Predosa
-Colli d’Imola
-Colli di Faenza
-1.2.9
-
-Friuli Annia
-Friuli Aquileia
-Friuli Grave
-Friuli Isonzo
-Friuli Latisana
-Isonzo del Friuli
-Lison Pramaggiore
-
-Ligurien
-
-Albenga
-Albenganese
-Cinque Terre
-Colli di Luni
-Colline di Levanto
-Dolceacqua
-1.2.8
-
-Valdadige
-Valdobbiadene
-Valpantena
-Valpolicella
-
-Friaul – Julisch Venetien
-
-Carso
-Colli Orientali del Friuli
-Colli Orientali del Friuli Cialla
-Colli Orientali del Friuli Ramandolo
-Colli Orientali del Friuli Rosazzo
-Collio
-Collio Goriziano
-1.2.7
-
-0.916.026.81
-
-Colli di Parma
-Colli di Rimini
-Colli di Scandiano e Canossa
-Colli Piacentini
-Colli Piacentini Monterosso
-Colli Piacentini Val d’Arda
-Colli Piacentini Val Nure
-Colli Piacentini Val Trebbia
-Reggiano
-Reno
-Romagna
-Santa Croce
-Sorbara
-
-Toskana
-
-Barco Reale di Carmignano
-Bolgheri
-Bolgheri Sassicaia
-Candia dei Colli Apuani
-Carmignano
-Chianti
-Chianti classico
-Colli Apuani
-
-Colli dell’Etruria Centrale
-Colli di Luni
-Colline Lucchesi
-Costa dell’«Argentario»
-Elba
-Empolese
-Montalcino
-Montecarlo
-157
-
-0.916.026.81
-Montecucco
-Montepulciano
-Montereggio di Massa Marittima
-Montescudaio
-Parrina
-Pisano di San Torpè
-Pitigliano
-Pomino
-San Gimignano
-San Torpè
-
-Landwirtschaft
-
-Sant’Antimo
-Scansano
-Val d’Arbia
-Val di Cornia
-Val di Cornia Campiglia Marittima
-Val di Cornia Piombino
-Val di Cornia San Vincenzo
-Val di Cornia Suvereto
-Valdichiana
-Valdinievole
-
-1.2.10 Umbrien
-Assisi
-Colli Martani
-Colli Perugini
-Colli Amerini
-Colli Altotiberini
-Colli del Trasimeno
-
-Lago di Corbara
-Montefalco
-Orvieto
-Orvietano
-Todi
-Torgiano
-
-1.2.11 Marken
-Castelli di Jesi
-Colli pesaresi
-Colli Ascolani
-Colli maceratesi
-Conero
-Esino
-Focara
-
-Matelica
-Metauro
-Morro d’Alba
-Piceno
-Roncaglia
-Serrapetrona
-
-1.2.12 Latium
-Affile
-Aprilia
-Capena
-Castelli Romani
-Cerveteri
-Circeo
-Colli albani
-Colli della Sabina
-Colli lanuvini
-Colli etruschi viterbesi
-Cori
-Frascati
-
-158
-
-Genazzano
-Gradoli
-Marino
-Montecompatri Colonna
-Montefiascone
-Olevano romano
-Orvieto
-Piglio
-Tarquinia
-Velletri
-Vignanello
-Zagarolo
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-1.2.13 Abruzzen
-Abruzzo
-Abruzzo Colline teramane
-Controguerra
-Molise
-1.2.14 Molise
-Biferno
-Pentro d’Isernia
-1.2.15 Kampanien
-Avellino
-Aversa
-Campi Flegrei
-Capri
-Castel San Lorenzo
-Cilento
-Costa d’Amalfi Furore
-Costa d’Amalfi Ravello
-Costa d’Amalfi Tramonti
-Costa d’Amalfi
-Falerno del Massico
-Galluccio
-Guardiolo
-
-Guardia Sanframondi
-Ischia
-Massico
-Penisola Sorrentina
-Penisola Sorrentina-Gragnano
-Penisola Sorrentina-Lettere
-Penisola Sorrentina-Sorrento
-Sannio
-Sant’Agata de’ Goti
-Solopaca
-Taburno
-Tufo
-Vesuvio
-
-1.2.16 Apulien
-Alezio
-Barletta
-Brindisi
-Canosa
-Castel del Monte
-Cerignola
-Copertino
-Galatina
-Gioia del Colle
-Gravina
-Leverano
-Lizzano
-Locorotondo
-
-Lucera
-Manduria
-Martinafranca
-Matino
-Nardò
-Ortanova
-Ostuni
-Puglia
-Salice salentino
-San Severo
-Squinzano
-Trani
-
-1.2.17 Basilikata
-Vulture
-
-159
-
-0.916.026.81
-
-Landwirtschaft
-
-1.2.18 Kalabrien
-Bianco
-Bidegi
-Cirò
-Donnici
-Lamezia
-Melissa
-
-Pollino
-San Vito di Luzzi
-Sant’Anna di Isola Capo Rizzuto
-Savuto
-Scavigna
-Verbicaro
-
-1.2.19 Sizilien
-Alcamo
-Contea di Sclafani
-Contessa Entellina
-Delia Nivolalli
-Eloro
-Etna
-Faro
-Lipari
-Marsala
-
-Menfi
-Noto
-Pantelleria
-Sambuca di Sicilia
-Santa Margherita di Belice
-Sciacca
-Siracusa
-Vittoria
-
-1.2.20 Sardinien
-Alghero
-Arborea
-Bosa
-Cagliari
-Campidano di Terralba
-Mandrolisai
-Oristano
-Sardegna
-Sardegna-Capo Ferrato
-
-Sardegna-Jerzu
-Sardegna-Mogoro
-Sardegna-Nepente di Oliena
-Sardegna-Oliena
-Sardegna-Semidano
-Sardegna-Tempio Pausania
-Sorso Sennori
-Sulcis
-Terralba
-
-2
-
-Tafelweine mit geographischer Angabe
-
-2.1
-
-Abruzzen
-
-Alto tirino
-Colline Teatine
-Colli Aprutini
-Colli del sangro
-Colline Pescaresi
-2.2
-
-Basilikata
-
-Basilicata
-2.3
-
-Autonome Provinz Bozen (Bolzano)
-
-Dolomiti
-Dolomiten
-160
-
-Colline Frentane
-Histonium
-Terre di Chieti
-Valle Peligna
-Vastese
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Mitterberg
-Mitterberg tra Cauria e Tel
-Mitterberg zwischen Gfrill und Toll
-2.4
-
-Kalabrien
-
-Arghilla
-Calabria
-Condoleo
-Costa Viola
-Esaro
-Lipuda
-Locride
-2.5
-
-Kampanien
-
-Colli di Salerno
-Dugenta
-Epomeo
-Irpinia
-2.6
-
-Paestum
-Pompeiano
-Roccamonfina
-Terre del Volturno
-
-Emilia-Romagna
-
-Castelfranco Emilia
-Bianco dei Sillaro
-Emilia
-Fortana del Taro
-Forli
-Modena
-2.7
-
-Palizzi
-Pellaro
-Scilla
-Val di Neto
-Valdamato
-Valle dei Crati
-
-Ravenna
-Rubicone
-Sillaro
-Terre die Veleja
-Val Tidone
-
-Friaul – Julisch Venetien
-
-Alto Livenza
-Venezia Giulia
-Venezie
-2.8
-
-Latium
-
-Civitella d’Agliano
-Colli Cimini
-Frusinate
-2.9
-
-Dei Frusinate
-Lazio
-Nettuno
-
-Ligurien
-
-Colline Sadeesi
-Val Polcevera
-2.10
-
-Lombardei
-
-Alto Mincio
-Benaco bresciano
-Bergamasca
-
-Collina del Milanese
-Montenetto di Brescia
-Mantova
-161
-
-0.916.026.81
-Pavia
-Quistello
-Ronchi di Brescia
-2.11
-
-Landwirtschaft
-
-Sabbioneta
-Sebino
-Terrazze Retiche di Sondrio
-
-Marken
-
-Marche
-2.12
-
-Molise
-
-Osco
-Rotae
-Terre degli Osci
-2.13
-
-Apulien
-
-Daunia
-Murgia
-Puglia
-2.14
-
-Salento
-Tarantino
-Valle d’Itria
-Sardinien
-
-Barbagia
-Colli del Limbara
-Isola dei Nuraghi
-Marmila
-Nuoro
-Nurra
-Ogliastro
-Parteolla
-2.15
-
-Sizilien
-
-Camarro
-Colli Ericini
-Fontanarossa di Cerda
-Salemi
-2.16
-
-Autonome Provinz Trient
-
-Dolomiten
-Dolomiti
-Atesino
-Venezie
-Vallagarina
-162
-
-Salina
-Sicilia
-Valle Belice
-
-Toskana
-
-Alta Valle della Greve
-Colli della Toscano centrale
-Maremma toscana
-Orcia
-2.17
-
-Planargia
-Romangia
-Sibiola
-Tharros
-Trexenta
-Valle dei Tirso
-Valli di Porto Pino
-
-Toscana
-Toscano
-Val di Magra
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-2.18
-
-Umbrien
-
-Allerona
-Bettona
-Cannara
-2.19
-
-0.916.026.81
-
-Narni
-Spello
-Umbria
-
-Venetien
-
-Alto Livenza
-Colli Trevigiani
-Conselvano
-Dolomiten
-Dolomiti
-Venezie
-
-Marca Trevigiana
-Vallagarina
-Veneto
-Veneto orientale
-Verona
-Veronese
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Denominazione di origine controllata
-
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.,
-teilweise gegorener Traubenmost
-mit g.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.,
-teilweise gegorener Traubenmost
-mit g.A.
-Qualitätswein b.A.,
-Qualitätslikörwein b.A.
-Tafelwein, Landwein,
-Wein aus überreifen Trauben,
-teilweise gegorener Traubenmost
-mit g.A.
-Tafelwein, Landwein,
-Wein aus überreifen Trauben,
-teilweise gegorener Traubenmost
-mit g.A.
-Tafelwein, Landwein,
-Wein aus überreifen Trauben,
-teilweise gegorener Traubenmost
-mit g.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-
-Italienisch
-
-Denominazione di origine controllata e
-garantita
-
-Vino dolce naturale
-Indicazione geografica tipica (IGT)
-
-Landwein
-
-Vin de pays
-
-Alberata oder vigneti ad alberata
-Amarone
-Ambra
-
-Italienisch
-
-Italienisch
-Italienisch
-
-Deutsch
-
-Französisch
-
-Italienisch
-Italienisch
-Italienisch
-
-163
-
-0.916.026.81
-
-Landwirtschaft
-
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Ambrato
-
-Qualitätswein b.A.,
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Qualitätsperlwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Qualitätslikörwein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.
-Qualitätswein b.A.,
-Qualitätslikörwein b.A.,
-Qualitätsperlwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Qualitätsperlwein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-
-Italienisch
-
-Annoso
-Apianum
-Auslese
-Barco Reale
-Brunello
-Buttafuoco
-Cacc’e mitte
-Cagnina
-Cannellino
-Cerasuolo
-Chiaretto
-
-Ciaret
-Château
-
-Classico
-Dunkel
-Est! Est!! Est!!!
-Falerno
-Fine
-Fior d’Arancio
-Falerio
-Flétri
-Garibaldi Dolce (GD)
-Governo all’uso toscano
-Gutturnio
-Italia Particolare (IP)
-Klassisch oder Klassisches
-Ursprungsgebiet
-Kretzer
-Lacrima
-
-164
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Italienisch
-Lateinisch
-Deutsch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-
-Italienisch
-Französisch
-
-Italienisch
-Deutsch
-Lateinisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Deutsch
-Deutsch
-Italienisch
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Lacryma Christi
-
-Qualitätswein b.A.,
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Qualitätsperlwein b.A.
-Qualitätslikörwein b.A.,
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätsschaumwein b.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Qualitätsperlwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Qualitätsperlwein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-
-Italienisch
-
-Lambiccato
-London Particolar (LP) oder Inghilterra
-Morellino
-Occhio di Pernice
-Oro
-Pagadebit
-Passito
-Ramie
-Rebola
-Recioto
-Riserva
-
-Rubino
-Sangue di Giuda
-Scelto
-Sciacchetrà (oder Sciac-trà)
-Sforzato, Sfurzat
-Spätlese
-Soleras
-Stravecchio
-Strohwein
-Superiore
-
-Superiore Old Marsala (SOM)
-Torchiato
-Torcolato
-Vecchio
-Vendemmia Tardiva
-Verdolino
-
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Deutsch
-Italienisch
-Italienisch
-Deutsch
-Italienisch
-
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-
-165
-
-0.916.026.81
-
-Landwirtschaft
-
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Vergine
-
-Qualitätswein b.A.,
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Qualitätsperlwein b.A.,
-Tafelwein mit g.A.
-
-Italienisch
-
-Vermiglio
-Vino Fiore
-Vino Nobile
-Vino Novello oder Novello
-Vin santo/Vino Santo/Vinsanto
-Vivace
-
-VI. Weine mit Ursprung im Grossherzogtum Luxemburg
-A. Geographische Angaben
-1
-
-Qualitätswein bestimmter Anbaugebiete
-
-1.1
-
-Namen der bestimmten Anbaugebiete
-
-Ahn
-Assel
-Bech-Kleinmacher
-Born
-Bous
-Burmerange
-Canach
-Ehnen
-Ellange
-Elvange
-Erpeldange
-Gostingen
-Greiveldange
-Grevenmacher
-Lenningen,
-Machtum
-Mertert
-2
-–
-
-166
-
-Moersdorf
-Mondorf
-Niederdonven
-Oberdonven
-Oberwormeldange
-Remerschen
-Remich
-Rolling
-Rosport
-Schengen
-Schwebsange
-Stadtbredimus
-Trintange
-Wasserbillig
-Wellenstein
-Wintringen
-Wormeldange
-
-Tafelweine mit geographischer Angabe
-
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-Italienisch
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Marque nationale
-
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.
-
-Französisch
-
-Appellation contrôlée
-Appellation d’origine contrôlée
-Vin de pays
-Grand premier cru
-Premier cru
-Vin classé
-Château
-
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-Französisch
-
-VII. Weine mit Ursprung in der Portugiesischen Republik
-A. Geographische Angaben
-1
-
-Qualitätsweine bestimmter Anbaugebiete («Vinho de qualidade
-produzido em região determinada»)
-
-1.1
-
-Namen der bestimmten Anbaugebiete
-
-1
-
-Qualitätsweine bestimmter Anbaugebiete:
-
-1.1
-
-Qualitätswein b. A.:
-Alenquer
-
-1.2.1
-
-Qualitätswein b. A.:
-Alentejo
-
-1.2.2
-
-Namen der Bereiche:
-Borba
-Évora
-Granja-Amareleja
-Moura
-Portalegre
-Redondo
-Reguengos
-Vidigueira
-
-1.3
-
-Qualitätswein b. A.:
-Arruda
-
-1.4
-
-Qualitätswein b. A.:
-167
-
-0.916.026.81
-Bairrada
-1.5.1
-
-Qualitätswein b. A.:
-Beira Interior
-
-1.5.2
-
-Namen der Bereiche:
-Castelo Rodrigo
-Cova da Beira
-Pinhel
-
-1.6
-
-Qualitätswein b. A.:
-Biscoitos
-
-1.7
-
-Qualitätswein b. A.:
-Bucelas
-
-1.8
-
-Qualitätswein b. A.:
-Carcavelos
-
-1.9
-
-Qualitätswein b. A.:
-Colares
-
-1.10.1 Qualitätswein b. A.:
-Dão
-1.10.2 Namen der Bereiche:
-Alva
-Besteiros
-Castendo
-Serra da Estrela
-Silgueiros
-Terras de Azurara
-Terras de Senhorim
-1.11.1 Qualitätswein b. A.:
-Douro
-1.11.2 Namen der Bereiche:
-Baixo Corgo
-Cima Corgo
-Douro Superior
-1.12.1 Qualitätswein b. A.:
-Encostas d’Aire
-1.12.2 Namen der Bereiche:
-Alcobaça
-Ourém
-1.13
-
-168
-
-Qualitätswein b. A.:
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Graciosa
-1.14
-
-Qualitätswein b. A.:
-Lafões
-
-1.15
-
-Qualitätswein b. A.:
-Lagoa
-
-1.16
-
-Qualitätswein b. A.:
-Lagos
-
-1.17
-
-Qualitätswein b. A.:
-Lourinhã
-
-1.18
-
-Qualitätswein b. A.:
-Madeira, Madère, Madera, Vinho da Madeira, Madeira-Wein, Madeira
-Wine, Vin de Madère, Vino di Madera oder Madeira Wijn
-
-1.19
-
-Qualitätswein b. A.:
-Madeirense
-
-1.20
-
-Qualitätswein b. A.:
-Óbidos
-
-1.21
-
-Qualitätswein b. A.:
-Palmela
-
-1.22
-
-Qualitätswein b. A.:
-Pico
-
-1.23
-
-Qualitätswein b. A.:
-Portimão
-
-1.24
-
-Qualitätswein b. A.:
-Port, Porto, Oporto, Portwein, Portvin, Portwijn, Vin de Porto, Port Wine
-oder Vinho do Porto
-
-1.25.1 Qualitätswein b. A.:
-Ribatejo
-1.25.2 Namen der Bereiche:
-Almeirim
-Cartaxo
-Chamusca
-Coruche
-Santarém
-Tomar
-1.26
-
-Qualitätswein b. A.:
-Setúbal
-
-1.27
-
-Qualitätswein b. A.:
-
-169
-
-0.916.026.81
-Tavira
-1.28
-
-Qualitätswein b. A.:
-Távora-Varosa
-
-1.29
-
-Qualitätswein b. A.:
-Torres Vedras
-
-1.30.1 Qualitätswein b. A.:
-Trás-os-Montes
-1.30.2 Namen der Bereiche:
-Chaves
-Planalto Mirandês
-Valpaços
-1.33.1 Qualitätswein b. A.:
-Vinho Verde
-1.33.2 Namen der Bereiche:
-Amarante
-Ave
-Baião
-Basto
-Cávado
-Lima
-Monção
-Paiva
-Sousa
-2
-
-Tafelweine mit geografischer Angabe:
-
-2.1
-
-Gebiet:
-Azores
-
-2.2
-
-Gebiet:
-Alentejano
-
-2.3
-
-Gebiet:
-Algarve
-
-2.4.1
-
-Gebiet:
-Beiras
-
-2.4.2
-
-Bereiche:
-Beira Alta
-Beira Litoral
-Terras de Sicó
-
-2.5
-
-Gebiet:
-
-170
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Duriense
-2.6.1
-
-Gebiet:
-Estremadura
-
-2.6.2
-
-Bereich:
-Alta Estremadura
-
-2.7
-
-Gebiet:
-Minho
-
-2.8
-
-Gebiet:
-Ribatejano
-
-2.9
-
-Gebiet:
-Terras Madeirenses
-
-2.10
-
-Gebiet:
-Terras do Sado
-
-2.11
-
-Gebiet:
-Transmontano
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Denominação de origem (DO)
-
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-
-Portugiesisch
-
-Denominação de origem controlada
-(DOC)
-Indicação de proveniencia regulamentada
-(IPR)
-Vinho doce natural
-Vinho generoso
-Vinho regional
-Canteiro
-Colheita Seleccionada
-Crusted/Crusting
-Escolha
-Escuro
-Fino
-
-Portugiesisch
-
-Portugiesisch
-
-Portugiesisch
-Portugiesisch
-Portugiesisch
-Portugiesisch
-Portugiesisch
-Englisch
-Portugiesisch
-Portugiesisch
-Portugiesisch
-
-171
-
-0.916.026.81
-
-Landwirtschaft
-
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Frasqueira
-Garrafeira
-
-Qualitätslikörwein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.
-Qualitätswein b.A.
-
-Portugiesisch
-Portugiesisch
-
-Qualitätswein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätslikörwein b.A.,
-Tafelwein mit g.A.
-Qualitätsschaumwein b.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-Qualitätsschaumwein b.A.
-Qualitätswein b.A.,
-Qualitätslikörwein b.A.,
-Tafelwein mit g.A.
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-
-Portugiesisch
-
-Lágrima
-Leve
-Nobre
-
-Reserva
-
-Reserva velha (oder grande reserva)
-Ruby
-Solera
-Super reserva
-Superior
-Tawny
-Vintage, ggf. mit dem Zusatz
-Late Bottled (LBV) oder Character
-
-Portugiesisch
-Portugiesisch
-Portugiesisch
-
-Portugiesisch
-Englisch
-Portugiesisch
-Portugiesisch
-Portugiesisch
-Englisch
-Englisch
-
-VIII. Weine mit Ursprung im Vereinigten Königreich
-A. Geographische Angaben
-1
-
-Qualitätsweine bestimmter Anbaugebiete
-
-English Vineyards
-Welsh Vineyards
-2
-
-Tafelweine mit geographischer Angabe
-
-English Counties
-Welsh Counties
-
-B. Traditionelle Angaben
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Regional wine
-
-Tafelwein mit g.A.
-
-Englisch
-
-172
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-IX. Weine mit Ursprung in der Republik Österreich
-A. Geographische Angaben
-1
-
-Qualitätsweine bestimmter Anbaugebiete
-
-1.1
-
-Namen der Weinbaugebiete
-
-Burgenland
-Niederösterreich
-Steiermark
-Tirol
-Vorarlberg
-Wien
-1.2
-
-Namen der bestimmten Anbaugebiete
-
-1.2.1
-
-Burgenland
-
-Neusiedlersee
-Neusiedlersee-Hügelland
-Mittelburgenland
-Südburgenland
-1.2.2
-
-Niederösterreich
-
-Carnuntum
-Donauland
-Kamptal
-Kremstal
-1.2.3
-
-Thermenregion
-Traisental
-Wachau
-Weinviertel
-
-Steiermark
-
-Süd-Oststeiermark
-Südsteiermark
-Weststeiermark
-1.2.4
-
-Wien
-
-Wien
-1.3
-
-Namen der Gemeinden, Ortsteile, Grosslagen, Riede, Flure,
-Einzellagen
-
-1.3.1
-
-Bestimmtes Anbaugebiet Neusiedlersee
-
-(a) Grosslage:
-Kaisergarten
-(b) Rieden, Fluren, Einzellagen:
-Altenberg
-Bauernaussatz
-Bergäcker
-Edelgründe
-
-Gabarinza
-Goldberg
-Hansagweg
-Heideboden
-173
-
-0.916.026.81
-
-Landwirtschaft
-
-Henneberg
-Herrnjoch
-Herrnsee
-Hintenaussere Weingärten
-Jungerberg
-Kaiserberg
-Kellern
-Kirchäcker
-Kirchberg
-Kleinackerl
-Königswiese
-Kreuzjoch
-Kurzbürg
-Ladisberg
-Lange Salzberg
-Langer Acker
-
-Lehendorf
-Neuberg
-Pohnpühl
-Prädium
-Rappbühl-Weingärten
-Römerstein
-Rustenäcker
-Sandflur
-Sandriegel
-Satz
-Seeweingärten
-Ungerberg
-Vierhölzer
-Weidener Zeiselberg
-Weidener Ungerberg
-Weidener Rosenberg
-
-(c) Gemeinden oder Ortsteile:
-Andau
-Apetlon
-Bruckneudorf
-Deutsch Jahrndorf
-Edelstal
-Frauenkirchen
-Gattendorf
-Gattendorf-Neudorf
-Gols
-Halbturn
-Illmitz
-Jois
-Kittsee
-Mönchhof
-
-Neudorf bei Parndorf
-Neusiedl am See
-Nickelsdorf
-Pamhagen
-Parndorf
-Podersdorf
-Potzneusiedl
-St. Andrä am Zicksee
-Tadten
-Wallern im Burgenland
-Weiden am See
-Winden am See
-Zurndorf
-
-1.3.2
-
-Bestimmtes Anbaugebiet Neusiedlersee-Hügelland
-
-(a) Grosslagen:
-Rosaliakapelle
-Sonnenberg
-Vogelsang
-(b) Rieden, Fluren, Einzellagen:
-Adler/Hrvatski vrh
-Altenberg
-Bergweinärten
-Edelgraben
-Fölligberg
-Gaisrücken
-Goldberg
-Grossgebirge/Veliki vrh
-174
-
-Hasenriegel
-Haussatz
-Hochkramer
-Hölzlstein
-Isl
-Johanneshöh
-Katerstein
-Kirchberg
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Kleingebirge/Mali vrh
-Kleinhöfleiner Hügel
-Klosterkeller Siegendorf
-Kogel
-Kogl/Gritsch
-Krci
-Kreuzweingärten
-Langäcker/Dolnj sirick
-Leithaberg
-Lichtenbergweingärten
-Marienthal
-Mitterberg
-Mönchsberg/Lesicak
-
-Purbacher Bugstall
-Reisbühel
-Ripisce
-Römerfeld
-Römersteig
-Rosenberg
-Rübäcker/Ripisce
-Schmaläcker
-St. Vitusberg
-Steinhut
-Wetterkreuz
-Wolfsbach
-Zbornje
-
-(c) Gemeinden oder Ortsteile:
-Antau
-Baumgarten
-Breitenbrunn
-Donnerskirchen
-Drassburg
-Drassburg-Baumgarten
-Eisenstadt
-Forchtenstein
-Forchtenau
-Grosshöflein
-Hirm
-Hirm-Antau
-Hornstein
-Kleinhöflein
-Klingenbach
-Krensdorf
-Leithaprodersdorf
-Loipersbach
-Loretto
-Marz
-Mattersburg
-Mörbisch/See
-Müllendorf
-Neudörfl
-Neustift an der Rosalia
-
-Oggau
-Oslip
-Pöttelsdorf
-Pöttsching
-Purbach/See
-Rohrbach
-Rust
-St. Georgen
-St. Margarethen
-Schattendorf
-Schützengebirge
-Siegendorf
-Sigless
-Steinbrunn
-Steinbrunn-Zillingtal
-Stöttera
-Stotzing
-Trausdorf/Wulka
-Walbersdorf
-Wiesen
-Wimpassing/Leitha
-Wulkaprodersdorf
-Zagersdorf
-Zemendorf
-
-1.3.3
-
-Bestimmtes Anbaugebiet Mittelburgenland
-
-(a) Grosslage:
-Goldbachtal
-(b) Rieden, Fluren, Einzellagen:
-Altes Weingebirge
-Deideckwald
-
-Dürrau
-Gfanger
-175
-
-0.916.026.81
-Goldberg
-Himmelsthron
-Hochäcker
-Hochberg
-Hochplateau
-Hölzl
-Im Weingebirge
-Kart
-Kirchholz
-(c) Gemeinden oder Ortsteile:
-Deutschkreutz
-Frankenau
-FrankenauUnterderpullendorf
-Girm
-Grossmutschen
-Grosswarasdorf
-Haschendorf
-Horitschon
-Kleinmutschen
-Kleinwarasdorf
-Klostermarienberg
-Kobersdorf
-Kroatisch Gerersdorf
-Kroatisch Minihof
-Lackenbach
-1.3.4
-
-Landwirtschaft
-
-Pakitsch
-Raga
-Sandhoffeld
-Sinter
-Sonnensteig
-Spiegelberg
-Weingfanger
-Weislkreuz
-
-Lackendorf
-Lutzmannsburg
-Mannersdorf
-Markt St. Martin
-Nebersdorf
-Neckenmarkt
-Nikitsch
-Raiding
-Raiding-Unterfrauenhaid
-Ritzing
-Stoob
-Strebersdorf
-Unterfrauenheid
-Unterpetersdorf
-Unterpullendorf
-
-Bestimmtes Anbaugebiet Südburgenland
-
-(a) Grosslagen:
-Pinkatal
-Rechnitzer Geschriebenstein
-(b) Rieden, Fluren, Einzellagen:
-Gotscher
-Rosengarten
-Schiller
-Tiefer Weg
-Wohlauf
-(c) Gemeinden oder Ortsteile:
-Bonisdorf
-Burg
-Burgauberg
-Burgauberg-Neudauberg
-Deutsch Tschantschendorf
-Deutschschützen-Eisenberg
-Deutsch Bieling
-Deutsch Ehrensdorf
-176
-
-Deutsch Kaltenbrunn
-Deutsch-Schützen
-Eberau
-Edlitz
-Eisenberg an der Pinka
-Eltendorf
-Gaas
-Gamischdorf
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Neumarkt im Tauchental
-Neusiedl
-Neustift
-Oberbildein
-Ollersdorf
-Poppendorf
-Punitz
-Rax
-Rechnitz
-Rehgraben
-Reinersdorf
-Rohr
-Rohrbrunn
-Schallendorf
-St. Michael
-St. Nikolaus
-St. Kathrein
-Stadtschlaining
-Steinfurt
-Strem
-Sulz
-Sumetendorf
-Tobau
-Tschanigraben
-Tudersdorf
-Unterbildein
-Urbersdorf
-Weichselbaum
-Weiden bei Rechnitz
-Welgersdorf
-Windisch Minihof
-Winten
-Woppendorf
-Zuberbach
-
-Gerersdorf-Sulz
-Glasing
-Grossmürbisch
-Güssing
-Güttenbach
-Hackerberg
-Hagensdorf
-Hannersdorf
-Harmisch
-Hasendorf
-Heiligenbrunn
-Hoell
-Inzenhof
-Kalch
-Kirchfidisch
-Kleinmürbisch
-Kohfidisch
-Königsdorf
-Kotezicken
-Kroatisch Tschantschendorf
-Kroatisch Ehrensdorf
-Krobotek
-Krottendorf bei Güssing
-Krottendorf bei Neuhaus am
-Klausenbach
-Kukmirn
-Kulmhohe Gfang
-Limbach
-Luising
-Markt-Neuhodis
-Minihof-Liebau
-Mischendorf
-Moschendorf
-Mühlgraben
-Neudauberg
-1.3.5
-
-0.916.026.81
-
-Bestimmtes Anbaugebiet Thermenregion
-
-(a) Grosslagen:
-Badener Berg
-Vöslauer Hauerberg
-Weisser Stein
-(b) Rieden, Fluren, Einzellagen:
-Am Hochgericht
-Badener Berg
-Brunner Berg
-Dornfeld
-
-Tattendorfer Steinhölle
-(Stahölln)
-Schatzberg
-Kappellenweg
-Goldeck
-Gradenthal
-Grossriede Les’hanl
-Hochleiten
-177
-
-0.916.026.81
-Holzspur
-In Brunnerberg
-Jenibergen
-Kapellenweg
-Kirchenfeld
-Kramer
-Lange Bamhartstäler
-Mandl-Höh
-Mitterfeld
-(c) Gemeinden oder Ortsteile:
-Bad Fischau-Brunn
-Bad Vöslau
-Bad Fischau
-Baden
-Berndorf
-Blumau
-Blumau-Neurisshof
-Braiten
-Brunn am Gebirge
-Brunn/Schneebergbahn
-Brunnenthal
-Deutsch-Brodersdorf
-Dornau
-Dreitstetten
-Ebreichsdorf
-Eggendorf
-Einöde
-Enzesfeld
-Frohsdorf
-Gainfarn
-Gamingerhof
-Giesshübl
-Grossau
-Gumpoldskirchen
-Günselsdsorf
-Guntramsdorf
-Hirtenberg
-Josefsthal
-Katzelsdorf
-Kottingbrunn
-Landegg
-Lanzenkirchen
-Leesodrf
-Leobersdorf
-Lichtenwörth
-Lindabrunn
-Maria Enzersdorf
-178
-
-Landwirtschaft
-
-Oberkirchen
-Pfaffstättner Kogel
-Prezessbühel
-Rasslerin
-Römerberg
-Satzing
-Steinfeld
-Weisser Stein
-
-Markt Piesting
-Matzendorf
-Matzendorf-Hölles
-Mitterberg
-Mödling
-Möllersdorf
-Münchendorf
-Obereggendorf
-Oberwaltersdorf
-Oyenhausen
-Perchtoldsdorf
-Pfaffstätten
-Pottendorf
-Rauhenstein
-Reisenberg
-Schönau/Triesting
-Seibersdorf
-Siebenhaus
-Siegersdorf
-Sollenau
-Sooss
-St. Veit
-Steinabrückl
-Steinfelden
-Tattendorf
-Teesdorf
-Theresienfeld
-Traiskirchen
-Tribuswinkel
-Trumau
-Vösendorf
-Wagram
-Wampersdorf
-Weigelsdorf
-Weikersdorf/Steinfeld
-Wiener Neustadt
-Wiener Neudorf
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Wienersdorf
-Winzendorf
-Winzendorf-Muthmannsdorf
-1.3.6
-
-0.916.026.81
-
-Wöllersdorf
-Wöllersdorf-Steinabrückl
-Zillingdorf
-
-Bestimmtes Anbaugebiet Kremstal
-
-(a) Grosslagen:
-Göttweiger Berg
-Kaiser Stiege
-(b) Rieden, Fluren, Einzellagen:
-Ebritzstein
-Ehrenfelser
-Emmerlingtal
-Frauengrund
-Gartl
-Gärtling
-Gedersdorfer Kaiserstiege
-Goldberg
-Grosser Berg
-Hausberg
-Herrentrost
-Hochäcker
-Im Berg
-Kirchbühel
-Kogl
-Kremsleithen
-Pellingen
-(c) Gemeinden oder Ortsteile:
-Aigen
-Angern
-Brunn im Felde
-Dross
-Egelsee
-Eggendorf
-Furth
-Gedersdorf
-Gneixendorf
-Göttweig
-Höbenbach
-Hollenburg
-Hörfarth
-Imbach
-Krems
-Krems an der Donau
-Krustetten
-Landersdorf
-Meidling
-
-Pfaffenberg
-Pfennigberg
-Pulverturm
-Rammeln
-Reisenthal
-Rohrendorfer Gebling
-Sandgrube
-Scheibelberg
-Schrattenpoint
-Sommerleiten
-Sonnageln
-Spiegel
-Steingraben
-Tümelstein
-Weinzierlberg
-Zehetnerin
-
-Neustift bei Schönberg
-Oberfucha
-Oberrohrendorf
-Palt
-Paudorf
-Priel
-Rehberg
-Rohrendorf bei Krems
-Scheibenhof
-Senftenberg
-Stein an der Donau
-Steinaweg-Kleinwien
-Stift Göttweig
-Stratzing
-Stratzing-Dross
-Thallern
-Tiefenfucha
-Unterrohrendorf
-Walkersdorf am Kamp
-179
-
-0.916.026.81
-
-Landwirtschaft
-
-Weinzierl bei Krems
-1.3.7
-
-Bestimmtes Anbaugebiet Kamptal
-
-(a) Grosslage:
-–
-(b) Rieden, Fluren, Einzellagen:
-Anger
-Auf der Setz
-Friesenrock
-Gaisberg
-Gallenberg
-Gobelsberg
-Heiligenstein
-Hiesberg
-Hofstadt
-Kalvarienberg
-Kremstal
-
-Loiser Berg
-Obritzberg
-Pfeiffenberg
-Sachsenberg
-Sandgrube
-Spiegel
-Stein
-Steinhaus
-Weinträgerin
-Wohra
-
-(c) Gemeinden oder Ortsteile:
-Altenhof
-Diendorf am Walde
-Diendorf/Kamp
-Elsarn im Strassertale
-Engabrunn
-Etsdorf am Kamp
-Etsdorf-Haitzendorf
-Fernitz
-Gobelsburg
-Grunddorf
-Hadersdorf am Kamp
-Hadersdorf-Kammern
-Haindorf
-Kammern am Kamp
-Kamp
-Langenlois
-Lengenfeld
-Mittelberg
-
-Mollands
-Obernholz
-Oberreith
-Plank/Kamp
-Peith
-Rothgraben
-Schiltern
-Schönberg am Kamp
-Schönbergneustift
-Sittendorf
-Stiefern
-Strass im Strassertale
-Thürneustift
-Unterreith
-Walkersdorf
-Wiedendorf
-Zöbing
-
-1.3.8
-
-Bestimmtes Anbaugebiet Donauland
-
-(a) Grosslagen:
-Klosterneuburger Weinberge
-Tulbinger Kogel
-Wagram-Donauland
-(b) Rieden, Fluren, Einzellagen:
-Altenberg
-Bromberg
-Erdpress
-180
-
-Franzhauser
-Fuchsberg
-Gänsacker
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Georgenberg
-Glockengiesser
-Gmirk
-Goldberg
-Halterberg
-Hengsberg
-Hengstberg
-Himmelreich
-Hirschberg
-Hochrain
-Kreitschental
-Kühgraben
-Leben
-Ortsried
-(c) Gemeinden oder Ortsteile:
-Ahrenberg
-Abstetten
-Altenberg
-Ameisthal
-Anzenberg
-Atzelsdorf
-Atzenbrugg
-Baumgarten/Reidling
-Baumgarten/Wagram
-Baumgarten/Tullnerfeld
-Chorherrn
-Dietersdorf
-Ebersdorf
-Egelsee
-Einsiedl
-Elsbach
-Engelmannsbrunn
-Fels
-Fels/Wagram
-Feuersbrunn
-Freundorf
-Gerasdorf b.Wien
-Gollarn
-Gösing
-Grafenwörth
-Gross-Rust
-Grossriedenthal
-Grossweikersdorf
-Grosswiesendorf
-Gugging
-Hasendorf
-Henzing
-
-0.916.026.81
-
-Purgstall
-Satzen
-Schillingsberg
-Schlossberg
-Sonnenried
-Steinagrund
-Traxelgraben
-Vorberg
-Wadenthal
-Wagram
-Weinlacke
-Wendelstatt
-Wora
-
-Hintersdorf
-Hippersdorf
-Höflein an der Donau
-Holzleiten
-Hütteldorf
-Judenau-Baumgarten
-Katzelsdorf im Dorf
-Katzelsdorf/Zeil
-Kierling
-Kirchberg/Wagram
-Kleinwiesendorf
-Klosterneuburg
-Königsbrunn
-Königsbrunn/Wagram
-Königstetten
-Kritzendorf
-Landersdorf
-Michelhausen
-Michelndorf
-Mitterstockstall
-Mossbierbaum
-Neudegg
-Oberstockstall
-Ottenthal
-Pixendorf
-Plankenberg
-Pöding
-Reidling
-Röhrenbach
-Ruppersthal
-Saladorf
-Sieghartskirchen
-181
-
-0.916.026.81
-Sitzenberg-Reidling
-Spital
-St. Andrä-Wördern
-Staasdorf
-Stettenhof
-Tautendorf
-Thürnthal
-Tiefenthal
-Trasdorf
-Tulbing
-Tulln
-1.3.9
-
-Landwirtschaft
-
-Unterstockstall
-Wagram am Wagram
-Waltendorf
-Weinzierl bei Ollern
-Wipfing
-Wolfpassing
-Wördern
-Würmla
-Zaussenberg
-Zeisselmauer
-
-Bestimmtes Anbaugebiet Traisental
-
-(a) Grosslage:
-Traismaurer Weinberge
-(b) Rieden, Fluren, Einzellagen:
-Am Nasenberg
-Antingen
-Brunberg
-Eichberg
-Fuchsenrand
-Gerichtsberg
-Grillenbühel
-Halterberg
-Händlgraben
-Hausberg
-In der Wiegn’n
-In der Leithen
-Kellerberg
-
-Kölbing
-Kreit
-Kufferner Steinried
-Leithen
-Schullerberg
-Sonnleiten
-Spiegelberg
-Tiegeln
-Valterl
-Weinberg
-Wiegen
-Zachling
-Zwirch
-
-(c) Gemeinden oder Ortsteile:
-Absdorf
-Adletzberg
-Ambach
-Angern
-Diendorf
-Dörfl
-Edering
-Eggendorf
-Einöd
-Etzersdorf
-Franzhausen
-Frauendorf
-Fugging
-Gemeinlebarn
-Getzersdorf
-Grossrust
-
-Grünz
-Gutenbrunn
-Haselbach
-Herzogenburg
-Hilpersdorf
-Inzersdorf ob der Traisen
-Inzersdorf-Geztersdorf
-Kappeln
-Katzenberg
-Killing
-Kleinrust
-Kuffern
-Langmannersdorf
-Mitterndorf
-Neusiedl
-Neustift
-
-182
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Nussdorf ob derTraisen
-Oberndorf am Gebirge
-Oberndorf in der Ebene
-Oberwinden
-Oberwölbing
-Obritzberg-Rust
-Ossarn
-Pfaffing
-Rassing
-Ratzersdorf
-Reichersdorf
-Ried
-Rottersdorf
-Schweinern
-St. Andrä/Traisen
-St. Pölten
-
-0.916.026.81
-
-Statzendorf
-Stollhofen
-Thallern
-Theyern
-Traismauer
-Unterradlberg
-Unterwölbing
-Wagram an der Traisen
-Waldletzberg
-Walpersdorf
-Weidling
-Weissenkrichen/Perschling
-Wetzmannsthal
-Wielandsthal
-Wölbing
-
-1.3.10 Bestimmtes Anbaugebiet Carnuntum
-(a) Grosslage:
-–
-(b) Rieden, Fluren, Einzellagen:
-Aubühel
-Braunsberg
-Dorfbrunnenäcker
-Füllenbeutel
-Gabler
-Golden
-Haidäcker
-Hausweinäcker
-Hausweingärten
-Hexenberg
-Kirchbergen
-
-Lange Letten
-Lange Weingärten
-Mitterberg
-Mühlbachacker
-Mühlweg
-Rosenberg
-Spitzerberg
-Steinriegl
-Tilhofen
-Ungerberg
-Unterschilling
-
-(c) Gemeinden oder Ortsteile:
-Arbesthal
-Au am Leithagebirge
-Bad Deutsch-Altenburg
-Berg
-Bruck an der Leitha
-Deutsch-Haslau
-Ebergassing
-Enzersdorf/Fischa
-Fischamend
-Gallbrunn
-Gerhaus
-Göttlesbrunn
-Göttlesbrunn-Arbesthal
-
-Gramatneusiedl
-Hainburg/Donau
-Haslau/Donau
-Haslau-Maria Ellend
-Himberg
-Hof/Leithaberge
-Höflein
-Hollern
-Hundsheim
-Mannersdorf/Leithagebirge
-Margarethen am Moos
-Maria Ellend
-Moosbrunn
-183
-
-0.916.026.81
-Pachfurth
-Petronell
-Petronell-Carnuntum
-Prellenkirchen
-Regelsbrunn
-Rohrau
-Sarasdorf
-Scharndorf
-Schloss Prugg
-Schönabrunn
-
-Landwirtschaft
-
-Schwadorf
-Sommerein
-Stixneusiedl
-Trautmannsdorf/Leitha
-Velm
-Wienerherberg
-Wildungsmauer
-Wilfleinsdorf
-Wolfsthal-Berg
-Zwölfaxing
-
-1.3.11 Bestimmtes Anbaugebiet Wachau
-(a) Grosslage:
-Frauenweingärten
-(b) Rieden, Fluren, Einzellagen:
-Burgberg
-Frauengrund
-Goldbügeln
-Gottschelle
-Höhlgraben
-Im Weingebirge
-Katzengraben
-Kellerweingärten
-Kiernberg
-Klein Gebirg
-Mitterweg
-
-Neubergen
-Niederpoigen
-Schlucht
-Setzberg
-Silberbühel
-Singerriedel
-Spickenberg
-Steiger
-Stellenleiten
-Tranthal
-
-(c) Gemeinden oder Ortsteile:
-Aggsbach
-Aggsbach-Markt
-Baumgarten
-Bergern/Dunkelsteinerwald
-Dürnstein
-Eggendorf
-Elsarn am Jauerling
-Furth
-Groisbach
-Gut am Steg
-Höbenbach
-Joching
-Köfering
-Krustetten
-Loiben
-Mautern
-Mauternbach
-Mitterarnsdorf
-Mühldorf
-
-Oberarnsdorf
-Oberbergern
-Oberloiben
-Rossatz-Rührsdorf
-Schwallenbach
-Spitz
-St. Lorenz
-St. Johann
-St. Michael
-Tiefenfucha
-Unterbergern
-Unterloiben
-Viessling
-Weissenkirchen/Wachau
-Weissenkirchen
-Willendorf
-Willendorf in der Wachau
-Wösendorf/Wachau
-
-184
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-1.3.12 Bestimmtes Anbaugebiet Weinviertel
-(a) Grosslagen:
-Bisamberg-Kreuzenstein
-Falkensteiner Hügelland
-Matzner Hügel
-Retzer Weinberge
-Wolkersdorfer Hochleithen
-(b) Rieden, Fluren, Einzellagen:
-Adamsbergen
-Altenberg
-Altenbergen
-Alter Kirchenried
-Altes Gebirge
-Altes Weingebirge
-Am Berghundsleithen
-Am Lehmim
-Am Wagram
-Antlasbergen
-Antonibergen
-Aschinger
-Auberg
-Auflangen
-Bergen
-Bergfeld
-Birthaler
-Bogenrain
-Bruch
-Bürsting
-Detzenberg
-Die alte Haider
-Ekartsberg
-Feigelbergen
-Fochleiten
-Freiberg
-Freybergen
-Fuchsenberg
-Fürstenbergen
-Gaisberg
-Galgenberg
-Gerichtsberg
-Geringen
-Goldberg
-Goldbergen
-Gollitschen
-Grossbergen
-Grundern
-
-Haad
-Haidberg
-Haiden
-Haspelberg
-Hausberg
-Hauseingärten
-Hausrucker
-Heiligengeister
-Hermannschachern
-Herrnberg
-Hinter der Kirchen
-Hirschberg
-Hochfeld
-Hochfeld
-Hochstrass
-Holzpoint
-Hundsbergen
-Im Inneren Rain
-Im Potschallen
-In Aichleiten
-In den Hausweingärten
-In Hamert
-In Rothenpüllen
-In Sechsern
-In Trenken
-Johannesbergen
-Jungbirgen
-Junge Frauenberge
-Jungherrn
-Kalvarienberg
-Kapellenfeld
-Kirchbergen
-Kirchenberg
-Kirchluss
-Kirchweinbergen
-Kogelberg
-Köhlberg
-Königsbergen
-185
-
-0.916.026.81
-Kreuten
-Lamstetten
-Lange Ried
-Lange Vierteln
-Lange Weingärten
-Leben
-Lehmfeld
-Leitenberge
-Leithen
-Lichtenberg
-Liessen
-Lindau
-Lissen
-Martal
-Maxendorf
-Merkvierteln
-Mitterberge
-Mühlweingärten
-Neubergergen
-Neusatzen
-Nussberg
-Ölberg
-Ölbergen
-Platten
-Pöllitzern
-Preussenberg
-Purgstall
-Raschern
-Reinthal
-Reishübel
-Retzer Winberge
-Rieden um den Heldenberg
-Rösel
-Rosenberg
-Roseneck
-Saazen
-Sandbergen
-Sandriegl
-Satzen
-Sätzweingärten
-Sauenberg
-(c) Gemeinden oder Ortsteile:
-Alberndorf im Pulkautal
-Alt Höflein
-Alt Ruppersdorf
-Altenmarkt im Thale
-Altenmarkt
-186
-
-Landwirtschaft
-
-Sauhaut
-Saurüsseln
-Schachern
-Schanz
-Schatz
-Schatzberg
-Schilling
-Schmallissen
-Schmidatal
-Schwarzerder
-Sechterbergen
-Silberberg
-Sommerleiten
-Sonnberg
-Sonnen
-Sonnleiten
-Steinberg
-Steinbergen
-Steinhübel
-Steinperz
-Stöckeln
-Stolleiten
-Strassfeld
-Stuffeln
-Tallusfeld
-Veigelberg
-Vogelsinger
-Vordere Bergen
-Warthberg
-Weinried
-Weintalried
-Weisser Berg
-Zeiseln
-Zuckermandln
-Zuckermantel
-Zuckerschleh
-Züngel
-Zutrinken
-Zwickeln
-Zwiebelhab
-Zwiefänger
-Altlichtenwarth
-Altmanns
-Ameis
-Amelsdorf
-Angern an der March
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Aschendorf
-Asparn an der Zaya
-Aspersdorf
-Atzelsdorf
-Au
-Auersthal
-Auggenthal
-Bad Pirawarth
-Baierdorf
-Bergau
-Bernhardsthal
-Bisamberg
-Blumenthal
-Bockfliess
-Bogenneusiedl
-Bösendürnbach
-Braunsdorf
-Breiteneich
-Breitenwaida
-Bruderndorf
-Bullendorf
-Burgschleinitz
-Burgschleinitz-Kühnring
-Deinzendorf
-Diepolz
-Dietersdorf
-Dietmannsdorf
-Dippersdorf
-Dobermannsdorf
-Drasenhofen
-Drösing
-Dürnkrut
-Dürnleis
-Ebendorf
-Ebenthal
-Ebersbrunn
-Ebersdorf an der Zaya
-Eggenburg
-Eggendorf am Walde
-Eggendorf
-Eibesbrunn
-Eibesthal
-Eichenbrunn
-Eichhorn
-Eitzersthal
-Engelhartstetten
-Engelsdorf
-
-0.916.026.81
-
-Enzersdorf bei Staatz
-Enzersdorf im Thale
-Enzersfeld
-Erdberg
-Erdpress
-Ernstbrunn
-Etzmannsdorf
-Fahndorf
-Falkenstein
-Fallbach
-Föllim
-Frättingsdorf
-Frauendorf/Schmida
-Friebritz
-Füllersdorf
-Furth
-Gaindorf
-Gaisberg
-Gaiselberg
-Gaisruck
-Garmanns
-Gars am Kamp
-Gartenbrunn
-Gaubitsch
-Gauderndorf
-Gaweinstal
-Gebmanns
-Geitzendorf
-Gettsdorf
-Ginzersdorf
-Glaubendorf
-Gnadendorf
-Goggendorf
-Goldgeben
-Göllersdorf
-Gösting
-Götzendorf
-Grabern
-Grafenberg
-Grafensulz
-Groissenbrunn
-Gross Ebersdorf
-Gross-Engersdorf
-Gross-Inzersdorf
-Gross-Schweinbarth
-Grossharras
-Grosskadolz
-187
-
-0.916.026.81
-Grosskrut
-Grossmeiseldorf
-Grossmugl
-Grossnondorf
-Grossreipersdorf
-Grossrussbach
-Grossstelzendorf
-Grosswetzdorf
-Grub an der March
-Grübern
-Grund
-Gumping
-Guntersdorf
-Guttenbrunn
-Hadres
-Hagenberg
-Hagenbrunn
-Hagendorf
-Hanfthal
-Hardegg
-Harmannsdorf
-Harrersdorf
-Hart
-Haselbach
-Haslach
-Haugsdorf
-Hausbrunn
-Hauskirchen
-Hausleiten
-Hautzendorf
-Heldenberg
-Herrnbaumgarten
-Herrnleis
-Herzogbirbaum
-Hetzmannsdorf
-Hipples
-Höbersbrunn
-Hobersdorf
-Höbertsgrub
-Hochleithen
-Hofern
-Hohenau an der March
-Hohenruppersdorf
-Hohenwarth
-Hohenwarth-Mühlbach
-Hollabrunn
-Hollenstein
-188
-
-Landwirtschaft
-
-Hörersdorf
-Horn
-Hornsburg
-Hüttendorf
-Immendorf
-Inkersdorf
-Jedenspeigen
-Jetzelsdorf
-Kalladorf
-Kammersdorf
-Karnabrunn
-Kattau
-Katzelsdorf
-Kettlasbrunn
-Ketzelsdorf
-Kiblitz
-Kirchstetten
-Kleedorf
-Klein Hadersdorf
-Klein Riedenthal
-Klein Haugsdorf
-Klein-Harras
-Klein-Meiseldorf
-Klein-Reinprechtsdorf
-Klein-Schweinbarth
-Kleinbaumgarten
-Kleinebersdorf
-Kleinengersdorf
-Kleinhöflein
-Kleinkadolz
-Kleinkirchberg
-Kleinrötz
-Kleinsierndorf
-Kleinstelzendorf
-Kleinstetteldorf
-Kleinweikersdorf
-Kleinwetzdorf
-Kleinwilfersdorf
-Klement
-Kollnbrunn
-Königsbrunn
-Kottingneusiedl
-Kotzendorf
-Kreuttal
-Kreuzstetten
-Kronberg
-Kühnring
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Laa an der Thaya
-Ladendorf
-Langenzersdorf
-Lanzendorf
-Leitzersdorf
-Leobendorf
-Leodagger
-Limberg
-Loidesthal
-Loosdorf
-Magersdorf
-Maigen
-Mailberg
-Maisbirbaum
-Maissau
-Mallersbach
-Manhartsbrunn
-Mannersdorf
-Marchegg
-Maria Roggendorf
-Mariathal
-Martinsdorf
-Matzelsdorf
-Matzen
-Matzen-Raggendorf
-Maustrenk
-Meiseldorf
-Merkersdorf
-Michelstetten
-Minichhofen
-Missingdorf
-Mistelbach
-Mittergrabern
-Mitterretzbach
-Mödring
-Mollmannsdorf
-Mörtersdorf
-Mühlbach a. M.
-Münichsthal
-Naglern
-Nappersdorf-Kammersdorf
-Neubau
-Neudorf bei Staatz
-Neuruppersdorf
-Neusiedl/Zaya
-Nexingin
-Niederabsdorf
-
-0.916.026.81
-
-Niederfellabrunn
-Niederhollabrunn
-Niederkreuzstetten
-Niederleis
-Niederrussbach
-Niederschleinz
-Niedersulz
-Nursch
-Oberdürnbach
-Oberfellabrunn
-Obergänserndorf
-Obergrabern
-Obergrub
-Oberhautzental
-Oberkreuzstetten
-Obermallebarn
-Obermarkersdorf
-Obernalb
-Oberolberndorf
-Oberparschenbrunn
-Oberravelsbach
-Oberretzbach
-Oberrohrbach
-Oberrussbach
-Oberschoderlee
-Obersdorf
-Obersteinabrunn
-Oberstinkenbrunn
-Obersulz
-Oberthern
-Oberzögersdorf
-Obritz
-Olbersdorf
-Olgersdorf
-Ollersdorf
-Ottendorf
-Ottenthal
-Paasdorf
-Palterndorf
-Palterndorf/Dobermannsdorf
-Paltersdorf
-Passauerhof
-Passendorf
-Patzenthal
-Patzmannsdorf
-Peigarten
-Pellendorf
-189
-
-0.916.026.81
-Pernersdorf
-Pernhofen
-Pettendorf
-Pfaffendorf
-Pfaffstetten
-Pfösing
-Pillersdorf
-Pillichsdorf
-Pirawarth
-Platt
-Pleissling
-Porrau
-Pottenhofen
-Poysbrunn
-Poysdorf
-Pranhartsberg
-Prinzendorf/Zaya
-Prottes
-Puch
-Pulkau
-Pürstendorf
-Putzing
-Pyhra
-Rabensburg
-Radlbrunn
-Raffelhof
-Rafing
-Ragelsdorf
-Raggendorf
-Rannersdorf
-Raschala
-Ravelsbach
-Reikersdorf
-Reinthal
-Retz
-Retz-Altstadt
-Retz-Stadt
-Retzbach
-Reyersdorf
-Riedenthal
-Ringelsdorf
-Ringelsdorf-Niederabsdorf
-Ringendorf
-Rodingersdorf
-Roggendorf
-Rohrbach
-Rohrendorf/Pulkau
-190
-
-Landwirtschaft
-
-Ronthal
-Röschitz
-Röschitzklein
-Roseldorf
-Rückersdorf
-Russbach
-Schalladorf
-Schleinbach
-Schletz
-Schönborn
-Schöngrabern
-Schönkirchen
-Schönkirchen-Reyersdorf
-Schrattenberg
-Schrattenthal
-Schrick
-Seebarn
-Seefeld
-Seefeld-Kadolz
-Seitzerdorf-Wolfpassing
-Senning
-Siebenhirten
-Sierndorf
-Sierndorf/March
-Sigmundsherberg
-Simonsfeld
-Sitzendorf an der Schmida
-Sitzenhart
-Sonnberg
-Sonndorf
-Spannberg
-St.Bernhard-Frauenhofen
-St.Ulrich
-Staatz
-Staatz-Kautzendorf
-Starnwörth
-Steinabrunn
-Steinbrunn
-Steinebrunn
-Stetteldorf/Wagram
-Stetten
-Stillfried
-Stockerau
-Stockern
-Stoitzendorf
-Straning
-Stranzendorf
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Streifing
-Streitdorf
-Stronsdorf
-Stützenhofen
-Sulz im Weinviertel
-Suttenbrunn
-Tallesbrunn
-Traunfeld
-Tresdorf
-Ulrichskirchen
-Ulrichskirchen-Schleinbach
-Ungerndorf
-Unterdürnbach
-Untergrub
-Unterhautzental
-Untermallebarn
-Untermarkersdorf
-Unternalb
-Unterolberndorf
-Unterparschenbrunn
-Unterretzbach
-Unterrohrbach
-Unterstinkenbrunn
-Unterthern
-Velm
-Velm-Götzendorf
-Viendorf
-Waidendorf
-Waitzendorf
-Waltersdorf
-Waltersdorf/March
-Walterskirchen
-Wartberg
-
-0.916.026.81
-
-Waschbach
-Watzelsdorf
-Weikendorf
-Wetzelsdorf
-Wetzleinsdorf
-Weyerburg
-Wieselsfeld
-Wiesern
-Wildendürnbach
-Wilfersdorf
-Wilhelmsdorf
-Windisch-Baumgarten
-Windpassing
-Wischathal
-Wolfpassing an der Hochleithen
-Wolfpassing
-Wolfsbrunn
-Wolkersdorf/Weinviertel
-Wollmannsberg
-Wullersdorf
-Wultendorf
-Wulzeshofen
-Würnitz
-Zellerndorf
-Zemling
-Ziersdorf
-Zissersdorf
-Zistersdorf
-Zlabern
-Zogelsdorf
-Zwentendorf
-Zwingendorf
-
-1.3.13 Bestimmtes Anbaugebiet Südsteiermark
-(a) Grosslagen:
-Sausal
-Südsteirisches Rebenland
-(b) Rieden, Fluren, Einzellagen:
-Altenberg
-Brudersegg
-Burgstall
-Czamillonberg/Kaltenegg
-Eckberg
-Eichberg
-Einöd
-Gauitsch
-
-Grassnitzberg
-Harrachegg
-Hochgrassnitzberg
-Karnerberg
-Kittenberg
-Königsberg
-Kranachberg
-Lubekogel
-191
-
-0.916.026.81
-Mitteregg
-Nussberg
-Obegg
-Pässnitzerberger Römerstein
-Pfarrweingarten
-Schlossberg
-Sernauberg
-Speisenberg
-Steinriegl
-(c) Gemeinden oder Ortsteile:
-Aflenz an der Sulm
-Altenbach
-Altenberg
-Arnfels
-Berghausen
-Brudersegg
-Burgstall
-Eckberg
-Ehrenhausen
-Eichberg-Arnfels
-Eichberg-Trautenburg
-Einöd
-Empersdorf
-Ewitsch
-Flamberg
-Fötschach
-Gamlitz
-Gauitsch
-Glanz
-Gleinstätten
-Goldes
-Göttling
-Grassnitzberg
-Greith
-Grossklein
-Grosswalz
-Grottenhof
-Grubtal
-Hainsdorf/Schwarzautal
-Hasendorf an der Mur
-Heimschuh
-Höch
-Kaindorf an der Sulm
-Kittenberg
-Kitzeck im Sausal
-Kogelberg
-Kranach
-192
-
-Landwirtschaft
-
-Stermitzberg
-Urlkogel
-Wielitsch
-Wilhelmshöhe
-Witscheinberg
-Witscheiner Herrenberg
-Zieregg
-Zoppelberg
-
-Kranachberg
-Labitschberg
-Lang
-Langaberg
-Langegg
-Lebring-St. Margarethen
-Leibnitz
-Leutschach
-Lieschen
-Maltschach
-Mattelsberg
-Mitteregg
-Muggenau
-Nestelbach
-Nestelberg/Heimschuh
-Nestelberg/Grossklein
-Neurath
-Obegg
-Oberfahrenbach
-Obergreith
-Oberhaag
-Oberlupitscheni
-Obervogau
-Ottenberg
-Paratheregg
-Petzles
-Pistorf
-Pössnitz
-Prarath
-Ratsch an der Weinstrasse
-Remschnigg
-Rettenbach
-Rettenberg
-Retznei
-Sausal
-Sausal-Kerschegg
-Schirka
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Schlossberg
-Schönberg
-Schönegg
-Seggauberg
-Sernau
-Spielfeld
-St. Andrä i.S.
-St. Andrä-Höch
-St. Johann im Saggautal
-St. Nikolai im Sausal
-St. Nikolai/Drassling
-St. Ulrich/Waasen
-Steinbach
-Steingrub
-Steinriegel
-
-0.916.026.81
-
-Sulz
-Sulztal an der Weinstrasse
-Tillmitsch
-Unterfahrenbach
-Untergreith
-Unterhaus
-Unterlupitscheni
-Vogau
-Wagna
-Waldschach
-Weitendorf
-Wielitsch
-Wildon
-Wolfsberg/Schw.
-Zieregg
-
-1.3.14 Bestimmtes Anbaugebiet Weststeiermark
-(a) Grosslagen:
-–
-(b) Rieden, Fluren, Einzellagen:
-Burgegg
-Dittenberg
-Guntschenberg
-Hochgrail
-St. Ulrich i. Gr.
-(c) Gemeinden oder Ortsteile:
-Aibl
-Bad Gams
-Deutschlandsberg
-Frauental an der Lassnitz
-Graz
-Greisdorf
-Gross St. Florian
-Grossradl
-Gundersdorf
-Hitzendorf
-Hollenegg
-Krottendorf
-Lannach
-Ligist
-Limberg
-Marhof
-Mooskirchen
-Pitschgau
-
-Preding
-Schwanberg
-Seiersberg
-St. Bartholomä
-St. Martin i.S.
-St. Stefan ob Stainz
-St. Johann ob Hohenburg
-St. Peter i.S.
-Stainz
-Stallhofen
-Strassgang
-Sulmeck-Greith
-Unterbergla
-Unterfresen
-Weibling
-Wernersdorf
-Wies
-
-193
-
-0.916.026.81
-
-Landwirtschaft
-
-1.3.15 Bestimmtes Anbaugebiet Südoststeiermark
-(a) Grosslagen:
-Oststeirisches Hügelland
-Vulkanland
-(b) Rieden, Fluren, Einzellagen:
-Annaberg
-Buchberg
-Burgfeld
-Hofberg
-Hoferberg
-Hohenberg
-Hürtherberg
-Kirchleiten
-Klöchberg
-Königsberg
-Prebensdorfberg
-Rathenberg
-
-Reiting
-Ringkogel
-Rosenberg
-Saziani
-Schattauberg
-Schemming
-Schlosskogel
-Seindl
-Steintal
-Stradenberg
-Sulzberg
-Weinberg
-
-(c) Gemeinden oder Ortsteile:
-Aigen
-Albersdorf-Prebuch
-Allerheiligen bei Wildon
-Altenmarkt bei Fürstenfeld
-Altenmarkt bei Riegersburg
-Aschau
-Aschbach bei Fürstenfeld
-Auersbach
-Aug-Radisch
-Axbach
-Bad Waltersdorf
-Bad Radkersburg
-Bad Gleichenberg
-Bairisch Kölldorf
-Baumgarten bei Gnas
-Bierbaum am Auersbach
-Bierbaum
-Breitenfeld/Rittschein
-Buch-Geiseldorf
-Burgfeld
-Dambach
-Deutsch Goritz
-Deutsch Haseldorf
-Dienersdorf
-Dietersdorf am Gnasbach
-Dietersdorf
-Dirnbach
-
-Dörfl
-Ebersdorf
-Edelsbach bei Feldbach
-Edla
-Eichberg bei Hartmannsdorf
-Eichfeld
-Entschendorf am Ottersbach
-Entschendorf
-Etzersdorf-Rollsdorf
-Fehring
-Feldbach
-Fischa
-Fladnitz im Raabtal
-Flattendorf
-Floing
-Frannach
-Frösaugraben
-Frössauberg
-Frutten
-Frutten-Geisselsdorf
-Fünfing bei Gleisdorf
-Fürstenfeld
-Gabersdorf
-Gamling
-Gersdorf an der Freistritz
-Giesselsdorf
-Gleichenberg-Dorf
-
-194
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Gleisdorf
-Glojach
-Gnaning
-Gnas
-Gniebing
-Goritz
-Gosdorf
-Gossendorf
-Grabersdorf
-Grasdorf
-Greinbach
-Grosshartmannsdorf
-Grössing
-Grosssteinbach
-Grosswilfersdorf
-Grub
-Gruisla
-Gschmaier
-Gutenberg an der Raabklamm
-Gutendorf
-Habegg
-Hainersdorf
-Haket
-Halbenrain
-Hart bei Graz
-Hartberg
-Hartberg-Umgebung
-Hartl
-Hartmannsdorf
-Haselbach
-Hatzendorf
-Herrnberg
-Hinteregg
-Hirnsdorf
-Hochenegg
-Hochstraden
-Hof bei Straden
-Hofkirchen bei Hardegg
-Höflach
-Hofstätten
-Hofstätten bei Deutsch
-Hohenbrugg
-Hohenkogl
-Hopfau
-Ilz
-Ilztal
-
-0.916.026.81
-
-Jagerberg
-Jahrbach
-Jamm
-Johnsdorf-Brunn
-Jörgen
-Kaag
-Kaibing
-Kainbach
-Lalch
-Kapfenstein
-Karbach
-Kirchberg an der Raab
-Klapping
-Kleegraben
-Kleinschlag
-Klöch
-Klöchberg
-Kohlgraben
-Kölldorf
-Kornberg bei Riegersburg
-Krennach
-Krobathen
-Kronnersdorf
-Krottendorf
-Krusdorf
-Kulm bei Weiz
-Laasen
-Labuch
-Landscha bei Weiz
-Lassnitzhöhe
-Leitersdorf im Raabtal
-Lembach bei Riegersburg
-Lödersdorf
-Löffelbach
-Loipersdorf bei Fürstenfeld
-Lugitsch
-Maggau
-Magland
-Mahrensdorf
-Maierdorf
-Maierhofen
-Markt Hartmannsdorf
-Marktl
-Merkendorf
-Mettersdorf am Sassbach
-Mitterdorf an der Raab
-Mitterlabill
-195
-
-0.916.026.81
-Mortantsch
-Muggendorf
-Mühldorf bei Feldbach
-Mureck
-Murfeld
-Nägelsdorf
-Nestelbach im Ilztal
-Neudau
-Neudorf
-Neusetz
-Neustift
-Nitscha
-Oberdorf am Hochegg
-Obergnas
-Oberkarla
-Oberklamm
-Oberspitz
-Obertiefenbach
-Öd
-Ödgraben
-Ödt
-Ottendorf an der Rittschein
-Penzendorf
-Perbersdorf bei St. Peter
-Persdorf
-Pertlstein
-Petersdorf
-Petzelsdorf
-Pichla bei Radkersburg
-Pichla
-Pirsching am Traubenberg
-Pischelsdorf in der Steiermark
-Plesch
-Pöllau
-Pöllauberg
-Pölten
-Poppendorf
-Prebensdorf
-Pressguts
-Pridahof
-Puch bei Weiz
-Raabau
-Rabenwald
-Radersdorf
-Radkersburg Umgebung
-Radochen
-196
-
-Landwirtschaft
-
-Ragnitz
-Raning
-Ratschendorf
-Reichendorf
-Reigersberg
-Reith bei Hartmannsdorf
-Rettenbach
-Riegersburg
-Ring
-Risola
-Rittschein
-Rohr an der Raab
-Rohr bei Hartberg
-Rohrbach am Rosenberg
-Rohrbach bei Waltersdorf
-Romatschachen
-Ruppersdorf
-Saaz
-Schachen am Römerbach
-Schölbing
-Schönau
-Schönegg bei Pöllau
-Schrötten bei Deutsch-Goritz
-Schwabau
-Schwarzau im Schwarzautal
-Schweinz
-Sebersdorf
-Siebing
-Siegersdorf bei Herberstein
-Sinabelkirchen
-Söchau
-Speltenbach
-St. Peter am Ottersbach
-St. Johann bei Herberstein
-St. Veit am Vogau
-St. Kind
-St. Anna am Aigen
-St. Georgen an der Stiefing
-St. Johann in der Haide
-St. Margarethen an der Raab
-St. Nikolai ob Drassling
-St. Marein bei Graz
-St. Magdalena am Lemberg
-St. Stefan im Rosental
-St. Lorenzen am Wechsel
-Stadtbergen
-Stainz bei Straden
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Stang bei Hatzendorf
-Staudach
-Stein
-Stocking
-Straden
-Strass
-Stubenberg
-Sulz bei Gleisdorf
-Sulzbach
-Takern
-Tatzen
-Tautendorf
-Tiefenbach bei Kaindorf
-Tieschen
-Trautmannsdorf/Oststeiermark
-Trössing
-Übersbach
-Ungerdorf
-Unterauersbach
-Unterbuch
-Unterfladnitz
-Unterkarla
-Unterlamm
-Unterlassnitz
-
-0.916.026.81
-
-Unterzirknitz
-Vockenberg
-Wagerberg
-Waldsberg
-Walkersdorf
-Waltersdorf in der Oststeiermark
-Waltra
-Wassen am Berg
-Weinberg an der Raab
-Weinberg
-Weinburg am Sassbach
-Weissenbach
-Weiz
-Wetzelsdorf bei Jagerberg
-Wieden
-Wiersdorf
-Wilhelmsdorf
-Wittmannsdorf
-Wolfgruben bei Gleisdorf
-Zehensdorf
-Zelting
-Zerlach
-Ziegenberg
-
-1.3.16 Bestimmtes Anbaugebiet Wien
-(a) Grosslagen:
-Bisamberg-Wien
-Georgenberg
-Kahlenberg
-Nussberg
-(b) Rieden, Fluren, Einzellagen:
-Altweingarten
-Auckenthal
-Bellevue
-Breiten
-Burgstall
-Falkenberg
-Gabrissen
-Gallein
-Gebhardin
-Gernen
-Herrenholz
-Hochfeld
-Jungenberg
-
-Jungherrn
-Kuchelviertel
-Langteufel
-Magdalenenhof
-Mauer
-Mitterberg
-Oberlaa
-Preussen
-Reisenberg
-Rosengartl
-Schenkenberg
-Steinberg
-Wiesthalen
-
-197
-
-0.916.026.81
-
-(c) Gemeinden oder Ortsteile:
-Dornbach
-Grinzing
-Gross Jedlersdorf
-Heiligenstadt
-Innere Stadt
-Josefsdorf
-Kahlenbergerdorf
-Kalksburg
-Liesing
-Mauer
-1.3.17 Bestimmtes Anbaugebiet Vorarlberg
-(a) Grosslagen:
-–
-(b) Rieden, Fluren, Einzellagen:
-–
-(c) Gemeinden:
-Bregenz
-Röthis
-1.3.18 Bestimmtes Anbaugebiet Tirol
-(a) Grosslagen:
-–
-(b) Rieden, Fluren, Einzellagen:
-–
-(c) Gemeinde:
-Zirl
-2
-
-Tafelweine mit geographischer Angabe
-
-Burgenland
-Niederösterreich
-Steiermark
-Tirol
-Vorarlberg
-Wien
-
-198
-
-Landwirtschaft
-
-Neustift
-Nussdorf
-Ober Sievering
-Oberlaa-Stadt
-Ottakring
-Pötzleinsdorf
-Rodaun
-Stammersdorf
-Strebersdorf
-Unter Sievering
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Qualitätswein
-Qualitätswein besonderer Reife und
-Leseart oder Prädikatswein
-Qualitätswein mit staatlicher Prüfnummer
-Ausbruch oder Ausbruchwein
-Auslese oder Auslesewein
-Beerenauslese(wein)
-Eiswein
-Kabinett oder Kabinettwein
-Schilfwein
-Spätlese oder Spätlesewein
-Strohwein
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Deutsch
-Deutsch
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-
-Trockenbeerenauslese
-Landwein
-Ausstich
-
-Qualitätswein b.A.
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Teilweise gegorener
-Traubenmost mit g.A.
-
-Deutsch
-Deutsch
-Deutsch
-
-Auswahl
-Bergwein
-Klassik oder Classic
-Erste Wahl
-Hausmarke
-Heuriger
-Jubiläumswein
-Reserve
-Schilcher
-Sturm
-
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-Deutsch
-
-X. Weine mit Ursprung in der Tschechischen Republik
-A. Geographische Angaben
-1.1
-
-Qualitätswein bestimmter Anbaugebiete:
-Morava
-199
-
-0.916.026.81
-
-Landwirtschaft
-
-1.1.1
-
-Namen der Bereiche:
-Mikulovská, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-Slovácká, auch ergänzt durch den Namen einer Weinbaugemeinde und/oder
-einer Einzellage
-Velkopavlovická, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-Znojemská, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-
-1.2
-
-Qualitätswein b. A.:
-Čechy
-
-1.2.1
-
-Namen der Bereiche:
-Mělnická, auch ergänzt durch den Namen einer Weinbaugemeinde und/oder
-einer Einzellage Litoměřická, auch ergänzt durch den Namen einer Weinbaugemeinde und/oder einer Einzellage
-
-2.1
-
-Tafelweine mit geografischer Angabe:
-české zemské víno
-moravské zemské víno
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-pozdní sběr
-archivní víno
-panenské víno
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Tschechisch
-Tschechisch
-Tschechisch
-
-XI. Weine mit Ursprung in Zypern
-A. Geographische Angaben
-1.1
-
-Qualitätsweine bestimmter Anbaugebiete:
-Κουμανδαρία (Commandaria)
-Λαόνα Ακάμα (Laona Akama)
-Βουνί Παναγιάς – Αμπελίτης (Vouni Panayia – Ampelitis)
-Πιτσιλιά (Pitsilia)
-Κρασοχώρια Λεμεσού (Krasohoria Lemesou), auch ergänzt durch den
-Namen des Bereichs Αφάμης (Afames)
-Λαόνα (Laona)
-
-2.1
-
-Tafelweine mit geografischer Angabe:
-Λεμεσός (Lemesos)
-
-200
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Πάφος (Pafos)
-Λευκωσία (Lefkosia)
-Λάρνακα (Larnaka)
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Οίνος Ελεγχόμενης Ονομασίας
-Προέλευσης (ΟΕΟΠ)
-Τοπικός Οίνος (Landwein)
-Μοναστήρι (Monastiri)
-
-Qualitätswein b.A.
-
-Griechisch
-
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-
-Griechisch
-Griechisch
-
-Κτήμα (Ktima)
-Αμπελώνας(-ες),
-(Ampelonas(-es))
-Μονή (Moni)
-
-Griechisch
-Griechisch
-Griechisch
-
-XII. Weine mit Ursprung in Ungarn
-A. Geographische Angaben
-1.1
-
-Qualitätswein bestimmter Anbaugebiete:
-Csongrád(i)
-
-1.1.1
-
-Namen der Bereiche:
-Kistelek(i)
-Pusztamérges(i)
-Mórahalom (Mórahalmi)
-
-1.2
-
-Qualitätswein b. A.:
-Hajós-Baja(i)
-
-1.3
-
-Qualitätswein b. A.:
-Kunság(i)
-
-1.3.1
-
-Namen der Bereiche:
-Bácska(i)
-Cegléd(i)
-Jászság(i)
-Monor(i)
-Duna mente (Duna menti)
-Kecskemét-Kiskunfélegyháza (Kecskemét-Kiskunfélegyházi)
-Kiskőrös(i)
-201
-
-0.916.026.81
-Kiskunhalas-Kiskunmajsa(i)
-Tisza mente (Tisza menti)
-Izsák(i)
-1.4
-
-Qualitätswein b. A.:
-Ászár-Neszmély(i)
-
-1.4.1
-
-Namen der Bereiche:
-Ászár(i)
-Neszmély(i)
-
-1.5
-
-Qualitätswein b. A.:
-Badacsony(i)
-
-1.6
-
-Qualitätswein b. A.:
-Balatonfüred-Csopak(i)
-
-1.6.1
-
-Namen der Bereiche:
-Zánka(i)
-
-1.6.1.1 Namen der Gemeinden:
-Tihany(i)
-1.7
-
-Qualitätswein b. A.:
-Balatonfelvidék(i)
-
-1.7.1
-
-Namen der Bereiche:
-Kál(i)
-Balatonederics-Lesence(i)
-Cserszeg(i)
-
-1.8
-
-Qualitätswein b. A.:
-Etyek-Buda(i)
-
-1.8.1
-
-Namen der Bereiche:
-Etyek(i)
-Buda(i)
-Velence(i)
-
-1.9
-
-Qualitätswein b. A.:
-Mór(i)
-
-1.10
-
-Qualitätswein b. A.:
-Pannonhalma (Pannonhalmi)
-
-1.11
-
-Qualitätswein b. A.:
-Somló(i)
-
-1.11.1 Namen der Bereiche:
-Kissomlyó-Sághegyi
-1.12
-202
-
-Qualitätswein b. A.:
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Sopron(i)
-1.12.1 Namen der Bereiche:
-Kőszegi
-1.13
-
-Qualitätswein b. A.:
-Balatonboglár(i)
-
-1.13.1 Namen der Bereiche:
-Balatonlelle(i)
-Marcali
-1.14
-
-Qualitätswein b. A.:
-Pécs(i)
-
-1.14.1 Namen der Bereiche:
-Versend(i)
-Szigetvár(i)
-Kapos(i)
-1.15
-
-Qualitätswein b. A.:
-Villány(i)
-
-1.15.1 Namen der Bereiche:
-Siklós(i)
-1.15.1.1 Namen der Gemeinden:
-Kisharsány(i), Nagyharsány(i), Palkonya(i), Villánykövesd(i), Bisse(i),
-Csarnóta(i), Diósviszló(i), Harkány(i), Hegyszentmárton(i), Kistótfalu(i),
-Márfa(i), Nagytótfalu(i), Szava(i), Túrony(i), Vokány(i)
-1.16
-
-Qualitätswein b. A.:
-Bükkalja(i)
-
-1.17
-
-Qualitätswein b. A.:
-Eger (Egri)
-
-1.17.1 Namen der Bereiche:
-Debrő(i)
-1.17.1.1 Namen der Gemeinden:
-Andornaktálya(i), Demjén(i), Egerbakta(i), Egerszalók(i), Egerszólát(i),
-Felsőtárkány(i), Kerecsend(i), Maklár(i), Nagytálya(i), Noszvaj(i), Novaj(i), Ostoros(i), Szomolya(i), Aldebrő(i), Feldebrő(i), Tófalu(i), Verpelét(i), Kompolt(i), Tarnaszentmária(i)
-1.18
-
-Qualitätswein b. A.:
-Mátra(i)
-
-1.18.1 Namen der Bereiche:
-Síkvidéki
-203
-
-0.916.026.81
-1.19
-
-Landwirtschaft
-
-Qualitätswein b. A.:
-Tokaj(i)
-
-1.19.1 Namen der Gemeinden:
-Abaújszántó(i), Bekecs(i), Bodrogkeresztúr(i), Bodrogkisfalud(i), Bodrogolaszi, Erdőbénye(i), Erdőhorváti, Golop(i), Hercegkút(i), Legyesbénye(i),
-Makkoshotyka(i), Mád(i), Mezőzombor(i), Monok(i), Olaszliszka(i),
-Rátka(i), Sárazsadány(i), Sárospatak(i), Sátoraljaújhely(i), Szegi, Szegilong(i), Szerencs(i), Tarcal(i), Tállya(i), Tolcsva(i), Vámosújfalu(i)
-1.20
-
-Qualitätswein b. A.:
-Balatonmelléke (Balatonmelléki)
-
-1.20.1 Namen der Bereiche:
-Muravidéki
-1.21
-
-Qualitätswein b. A.:
-Tolna(i)
-
-1.21.1 Namen der Bereiche:
-Völgység(i)
-Tamási
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-minőségi bor
-különleges minőségű bor
-fordítás
-máslás
-szamorodni
-aszú … puttonyos, ergänzt durch die
-Zahlen 3–6
-aszúeszencia
-eszencia
-tájbor
-bikavér
-késői szüretelésű bor
-válogatott szüretelésű bor
-muzeális bor
-siller
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Ungarisch
-Ungarisch
-Ungarisch
-Ungarisch
-Ungarisch
-Ungarisch
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.,
-Tafelwein mit g.A.
-
-Ungarisch
-Ungarisch
-Ungarisch
-Ungarisch
-Ungarisch
-Ungarisch
-Ungarisch
-Ungarisch
-
-204
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-XIII. Weine mit Ursprung in Malta
-A. Geographische Angaben
-1.1
-
-Qualitätswein bestimmter Anbaugebiete:
-Malta
-
-1.1.1
-
-Namen der Bereiche:
-Rabat
-Mdina (Medina)
-Marsaxlokk
-Marnisi
-Mgarr
-Ta’Qali
-Siggiewi
-
-1.2
-
-Qualitätswein b. A.:
-Gozo
-
-1.2.1
-
-Namen der Bereiche:
-Ramla
-Marsalforn
-Nadur
-Victoria Heights
-
-2.1
-
-Tafelweine mit geografischer Angabe:
-Maltese Islands – Gzejjer Maltin
-
-XIV. Weine mit Ursprung in der Slowakei
-A. Geographische Angaben
-1.1
-
-Qualitätswein bestimmter Anbaugebiete, ergänzt durch den Begriff «vinohradnícka oblast»:
-Malokarpatská
-
-1.1.1
-
-Namen der Bereiche, ergänzt durch den Begriff «vinohradnícky rajón»:
-Skalický
-Záhorský
-Stupavský
-Bratislavský
-Pezinský
-Modranský
-Doľanský
-Orešanský
-Senecký
-205
-
-0.916.026.81
-
-Landwirtschaft
-
-Trnavský
-Hlohovecký
-Vrbovský
-1.2
-
-Qualitätswein b. A., ergänzt durch den Begriff «vinohradnícka oblast»:
-Južnoslovenská
-
-1.2.1
-
-Namen der Bereiche, ergänzt durch den Begriff «vinohradnícky rajón»:
-Šamorínsky
-Dunajskostredský
-Galantský
-Palárikovský
-Komárňanský
-Hrubanovský
-Strekovský
-Štúrovský
-
-1.3
-
-Qualitätswein b. A., ergänzt durch den Begriff «vinohradnícka oblast»:
-Stredoslovenská
-
-1.3.1
-
-Namen der Bereiche, ergänzt durch den Begriff «vinohradnícky rajón»:
-Ipeľský
-Hontiansky
-Vinický
-Modrokamenský
-Fiľakovský
-Gemerský
-Tornaľský
-
-1.4
-
-Qualitätswein b. A., ergänzt durch den Begriff «vinohradnícka oblast»:
-Nitrianska
-
-1.4.1
-
-Namen der Bereiche, ergänzt durch den Begriff «vinohradnícky rajón»:
-Šintavský
-Nitriansky
-Radošinský
-Zlatomoravský
-Vrábeľský
-Žitavský
-Želiezovský
-Tekovský
-Pukanecký
-
-1.5
-
-Qualitätswein b. A., ergänzt durch den Begriff «vinohradnícka oblast»:
-Východoslovenská
-
-206
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-1.5.1
-
-Namen der Bereiche, ergänzt durch den Begriff «vinohradnícky rajón»:
-Moldavský
-Sobranský
-Michalovský
-Kráľovskochlmecký
-
-1.6
-
-Qualitätswein b. A., ergänzt durch den Begriff «vinohradnícka oblast»:
-Tokaj/-ská/-ský/-ské
-
-1.6.1
-
-Namen der Bereiche, ergänzt durch den Begriff «vinohradnícky rajón»:
-Malá Tŕňa
-Veľká Tŕňa
-Čerhov
-Slovenské Nové Mesto
-Viničky
-Veľká Bara
-Černochov
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-forditáš
-mášláš
-samorodné
-výber … putňový, ergänzt durch die
-Zahlen 3–6
-výberová esencia
-esencia
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Slowakisch
-Slowakisch
-Slowakisch
-Slowakisch
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Slowakisch
-Slowakisch
-
-XV. Weine mit Ursprung in Slowenien
-A. Geographische Angaben
-1.1
-
-Qualitätsweine bestimmter Anbaugebiete:
-Bela krajina, auch ergänzt durch den Namen einer Weinbaugemeinde und/
-oder einer Einzellage
-Belokranjec, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-Bizeljsko-Sremič, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-Namensäquivalent: Sremič-Bizeljsko
-
-207
-
-0.916.026.81
-
-Landwirtschaft
-
-Dolenjska, auch ergänzt durch den Namen einer Weinbaugemeinde und/oder
-einer Einzellage
-Cviček, Dolenjska, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-Goriška Brda, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-Namensäquivalent: Brda
-Kras, auch ergänzt durch den Namen einer Weinbaugemeinde und/oder
-einer Einzellage
-Teran, Kras, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-Metliška črnina, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-Prekmurje, auch ergänzt durch den Namen einer Weinbaugemeinde und/
-oder einer Einzellage
-Namensäquivalent: Prekmurčan
-Slovenska Istra, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-Štajerska Slovenija, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-Vipavska dolina, auch ergänzt durch den Namen einer Weinbaugemeinde
-und/oder einer Einzellage
-Namensäquivalent: Vipavec, Vipavčan
-1.2
-
-Tafelweine mit geografischer Angabe
-Podravje*
-Posavje*
-Primorska*
-(* die Namen können auch als Adjektiv benutzt werden)
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-kakovostno peneče vino
-kakovostno peneče vino z zaščitenim
-geografskim poreklom
-kakovostno peneče vino ZGP
-kakovostno vino z zaščitenim
-geografskim poreklom kann gefolgt
-werden von dem Begriff «mlado vino»
-kakovostno vino ZGP kann gefolgt
-werden von dem Begriff «mlado vino»
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Slowenisch
-Slowenisch
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Slowenisch
-Slowenisch
-
-Qualitätswein b.A.
-
-Slowenisch
-
-208
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-penina
-priznano tradicionalno poimenovanje
-renome
-vino PTP
-vrhunsko peneče vino z zaščitenim
-geografskim poreklom
-vrhunsko peneče vino ZGP
-vrhunsko vino ZGP
-vrhunsko vino z zaščitenim geografskim
-poreklom
-eminentno
-vrhunsko vino ZGP arhiva
-vrhunsko vino ZGP arhivsko vino
-vrhunsko vino ZGP izbor
-vrhunsko vino ZGP jagodni izbor
-vrhunsko vino ZGP ledeno vino
-vrhunsko vino ZGP slamno vino
-vrhunsko vino ZGP vino iz sušenega
-grozdja
-vrhunsko vino ZGP suhi jagodni izbor
-vrhunsko vino ZGP pozna trgatev
-deželno vino s priznano geografsko
-oznako kann gefolgt werden von dem
-Begriff «mlado vino»
-deželno vino PGO kann gefolgt werden
-von dem Begriff «mlado vino»
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Slowenisch
-Slowenisch
-Slowenisch
-Slowenisch
-Slowenisch
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Slowenisch
-Slowenisch
-Slowenisch
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Slowenisch
-Slowenisch
-Slowenisch
-Slowenisch
-Slowenisch
-Slowenisch
-Slowenisch
-Slowenisch
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Tafelwein mit g.A.
-
-Slowenisch
-Slowenisch
-Slowenisch
-
-Tafelwein mit g.A.
-
-Slowenisch
-
-XVI. Weine mit Ursprung in Belgien
-A. Geographische Angaben
-1.1
-
-Qualitätsweine bestimmter Anbaugebiete:
-Côtes de Sambre et Meuse
-Hagelandse Wijn
-Haspengouwse Wijn
-Heuvellandse wijn
-Vlaamse mousserende kwaliteitswijn
-
-1.2
-
-Tafelweine mit geografischer Angabe:
-Vin de pays des jardins de Wallonie
-Vlaamse landwijn
-
-209
-
-0.916.026.81
-
-XVII. Weine mit Ursprung in Bulgarien
-A. Geographische Angaben
-1.1
-
-Qualitätswein bestimmter Anbaugebiete:
-Асеновград (Asenovgrad)
-
-1.2
-
-Qualitätswein b. A.:
-Черноморски район (Schwarzmeergebiet)
-
-1.3
-
-Qualitätswein b. A.:
-Брестник (Brestnik)
-
-1.4
-
-Qualitätswein b. A.:
-Драгоево (Dragoevo)
-
-1.5
-
-Qualitätswein b. A.:
-Евксиноград (Evksinograd)
-
-1.6
-
-Qualitätswein b. A.:
-Хан Крум (Han Krum)
-
-1.7
-
-Qualitätswein b. A.:
-Хърсово (Harsovo)
-
-1.8
-
-Qualitätswein b. A.:
-Хасково (Haskovo)
-
-1.9
-
-Qualitätswein b. A.:
-Хисаря (Hisarya)
-
-1.10
-
-Qualitätswein b. A.:
-Ивайловград (Ivaylovgrad)
-
-1.11
-
-Qualitätswein b. A.:
-Карлово (Karlovo)
-
-1.12
-
-Qualitätswein b. A.:
-Карнобат (Karnobat)
-
-1.13
-
-Qualitätswein b. A.:
-Ловеч (Lovech)
-
-1.14
-
-Qualitätswein b. A.:
-Лозица (Lozitsa)
-
-1.15
-
-Qualitätswein b. A.:
-Лом (Lom)
-
-1.16
-
-Qualitätswein b. A.:
-Любимец (Lyubimets)
-
-1.17
-
-Qualitätswein b. A.:
-Лясковец (Lyaskovets)
-
-210
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-1.18
-
-Qualitätswein b. A.:
-Мелник (Melnik)
-
-1.19
-
-Qualitätswein b. A.:
-Монтана (Montana)
-
-1.20
-
-Qualitätswein b. A.:
-Нова Загора (Nova Zagora)
-
-1.21
-
-Qualitätswein b. A.:
-Нови Пазар (Novi Pazar)
-
-1.22
-
-Qualitätswein b. A.:
-Ново село (Novo Selo)
-
-1.23
-
-Qualitätswein b. A.:
-Оряховица (Oryahovitsa)
-
-1.24
-
-Qualitätswein b. A.:
-Павликени (Pavlikeni)
-
-1.25
-
-Qualitätswein b. A.:
-Пазарджик (Pazardjik)
-
-1.26
-
-Qualitätswein b. A.:
-Перущица (Perushtitsa)
-
-1.27
-
-Qualitätswein b. A.:
-Плевен (Pleven)
-
-1.28
-
-Qualitätswein b. A.:
-Пловдив (Plovdiv)
-
-1.29
-
-Qualitätswein b. A.:
-Поморие (Pomorie)
-
-1.30
-
-Qualitätswein b. A.:
-Русе (Ruse)
-
-1.31
-
-Qualitätswein b. A.:
-Сакар (Sakar)
-
-1.32
-
-Qualitätswein b. A.:
-Сандански (Sandanski)
-
-1.33
-
-Qualitätswein b. A.:
-Септември (Septemvri)
-
-1.34
-
-Qualitätswein b. A.:
-Шивачево (Shivachevo)
-
-1.35
-
-Qualitätswein b. A.:
-Шумен (Shumen)
-
-1.36
-
-Qualitätswein b. A.:
-
-0.916.026.81
-
-211
-
-0.916.026.81
-Славянци (Slavyantsi)
-1.37
-
-Qualitätswein b. A.:
-Сливен (Sliven)
-
-1.38
-
-Qualitätswein b. A.:
-Южно Черноморие (südliche Schwarzmeerküste)
-
-1.39
-
-Qualitätswein b. A.:
-Стамболово (Stambolovo)
-
-1.40
-
-Qualitätswein b. A.:
-Стара Загора (Stara Zagora)
-
-1.41
-
-Qualitätswein b. A.:
-Сухиндол (Suhindol)
-
-1.42
-
-Qualitätswein b. A.:
-Сунгурларе (Sungurlare)
-
-1.43
-
-Qualitätswein b. A.:
-Свищов (Svishtov)
-
-1.44
-
-Qualitätswein b. A.:
-Долината на Струма (Struma-Tal)
-
-1.45
-
-Qualitätswein b. A.:
-Търговище (Targovishte)
-
-1.46
-
-Qualitätswein b. A.:
-Върбица (Varbitsa)
-
-1.47
-
-Qualitätswein b. A.:
-Варна (Varna)
-
-1.48
-
-Qualitätswein b. A.:
-Велики Преслав (Veliki Preslav)
-
-1.49
-
-Qualitätswein b. A.:
-Видин (Vidin)
-
-1.50
-
-Qualitätswein b. A.:
-Враца (Vratsa)
-
-1.51
-
-Qualitätswein b. A.:
-Ямбол (Yambol)
-
-2
-
-Tafelweine mit geografischer Angabe:
-Дунавска равнина (Donauebene)
-Тракийска низина (Thrakische Ebene)
-
-212
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Гарантирано наименование за
-произход (ГНП)
-(garantierte Ursprungsbezeichnung)
-
-Qualitätswein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätslikörwein b.A.
-
-Bulgarisch
-
-Гарантирано и контролирано
-наименование за произход (ГКНП)
-(garantierte und kontrollierte
-Ursprungsbezeichnung)
-Благородно сладко вино (БСВ)
-(Edelsüsswein)
-регионално вино (Landwein)
-Ново (Jungwein)
-
-Qualitätswein b.A.,
-Qualitätsperlwein b.A.,
-Qualitätsschaumwein b.A.,
-Qualitätslikörwein b.A.
-Qualitätslikörwein b.A.
-
-Bulgarisch
-
-Премиум (Premium)
-Резерва (Reserve)
-Премиум резерва
-(Premium Reserve)
-Специална резерва
-(Special Reserve)
-Специална селекция (Special Selection)
-Колекционно (Collection)
-Премиум оук, или първо зареждане в
-бъчва (Premium Oak)
-Беритба на презряло грозде
-(Jahrgang mit überreifen Trauben)
-Розенталер (Rosenthaler)
-
-Bulgarisch
-
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Tafelwein mit g.A.
-Tafelwein mit g.A.
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Tafelwein mit g.A.
-
-Bulgarisch
-Bulgarisch
-
-Bulgarisch
-
-Qualitätswein b.A.
-
-Bulgarisch
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Bulgarisch
-Bulgarisch
-Bulgarisch
-
-Qualitätswein b.A.
-
-Bulgarisch
-
-Qualitätswein b.A.
-
-Bulgarisch
-
-Bulgarisch
-Bulgarisch
-
-XVIII. Weine mit Ursprung in Rumänien
-A. Geographische Angaben
-1
-
-Qualitätsweine bestimmter Anbaugebiete:
-
-1.1
-
-Qualitätswein b. A.:
-Aiud
-
-1.2
-
-Qualitätswein b. A.:
-Alba Iulia
-
-1.3
-
-Qualitätswein b. A.:
-Babadag
-
-1.4.1
-
-Qualitätswein b. A.:
-Banat
-213
-
-0.916.026.81
-1.4.2
-
-Namen der Bereiche:
-Dealurile Tirolului
-Moldova Nouă
-Silagiu
-
-1.5
-
-Qualitätswein b. A.:
-Banu Mărăcine
-
-1.6
-
-Qualitätswein b. A.:
-Bohotin
-
-1.7
-
-Qualitätswein b. A.:
-Cernăteşti - Podgoria
-
-1.8
-
-Qualitätswein b. A.:
-Coteşti
-
-1.9
-
-Qualitätswein b. A.:
-Cotnari
-
-1.10.1 Qualitätswein b. A.:
-Crişana
-1.10.2 Namen der Bereiche:
-Biharia
-Diosig
-Şimleu Silvaniei
-1.11
-
-Qualitätswein b. A.:
-Dealu Bujorului
-1.12.1 Qualitätswein b. A.:
-Dealu Mare
-1.12.2 Namen der Bereiche:
-Boldeşti
-Breaza
-Ceptura
-Merei
-Tohani
-Urlaţi
-Valea Călugărească
-Zoreşti
-1.13
-
-Qualitätswein b. A.:
-Drăgăşani
-
-1.14.1 Qualitätswein b. A.:
-Huşi
-1.14.2 Namen der Bereiche:
-214
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Vutcani
-1.15.
-
-Qualitätswein b. A.:
-Iana
-
-1.16.1. Qualitätswein b. A.:
-Iaşi
-1.16.2. Namen der Bereiche:
-Bucium
-Copou
-Uricani
-1.17.
-
-Qualitätswein b. A.:
-Lechinţa
-
-1.18.1. Qualitätswein b. A.:
-Mehedinţi
-1.18.2. Namen der Bereiche:
-Corcova
-Golul Drâncei
-Oreviţa
-Severin
-Vânju Mare
-1.19
-
-Qualitätswein b. A.:
-Miniş
-
-1.20.2 Namen der Bereiche:
-Cernavodă
-Medgidia
-1.21
-
-Qualitätswein b. A.:
-Nicoreşti
-
-1.22
-
-Qualitätswein b. A.:
-Odobeşti
-
-1.23
-
-Qualitätswein b. A.:
-Oltina
-
-1.24
-
-Qualitätswein b. A.:
-Panciu
-
-1.25
-
-Qualitätswein b. A.:
-Pietroasa
-
-1.26
-
-Qualitätswein b. A.:
-Recaş
-
-1.27
-
-Qualitätswein b. A.:
-215
-
-0.916.026.81
-
-Landwirtschaft
-
-Sâmbureşti
-1.28.1 Qualitätswein b. A.:
-Sarica Niculiţel
-1.28.2 Namen der Bereiche:
-Tulcea
-1.29
-
-Qualitätswein b. A.:
-Sebeş – Apold
-
-1.30
-
-Qualitätswein b. A.:
-Segarcea
-
-1.31.1 Qualitätswein b. A.:
-Ştefăneşti
-1.31.2 Namen der Bereiche:
-Costeşti
-1.32.1 Qualitätswein b. A.:
-Târnave
-1.32.2 Namen der Bereiche:
-Blaj
-Jidvei
-Mediaş
-2
-
-216
-
-Tafelweine mit geografischer Angabe:
-Colinele Dobrogei
-Dealurile Crişanei
-Dealurile Moldovei, Dealurile Covurluiului, Dealurile Hârlăului, Dealurile
-Huşilor, Dealurile laşilor, Dealurile Tutovei oder Terasele Siretului
-Dealurile Munteniei
-Dealurile Olteniei
-Dealurile Sătmarului
-Dealurile Transilvaniei
-Dealurile Vrancei
-Dealurile Zarandului
-Terasele Dunării
-Viile Caraşului
-Viile Timişului
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-B. Traditionelle Begriffe
-Traditioneller Begriff
-
-Erzeugniskategorie(n)
-
-Sprache
-
-Vin cu denumire de origine controlată
-(D.O.C.)
-Cules la maturitate deplină (C.M.D.)
-Cules târziu (C.T.)
-Cules la înnobilarea boabelor (C.I.B.)
-Vin cu indicaţie geografică
-Rezervă
-Vin de vinotecă
-
-Qualitätswein b.A.
-
-Rumänisch
-
-Qualitätswein b.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-Tafelwein mit g.A.
-Qualitätswein b.A.
-Qualitätswein b.A.
-
-Rumänisch
-Rumänisch
-Rumänisch
-Rumänisch
-Rumänisch
-Rumänisch
-
-B. Geschützte Namen von Weinbauerzeugnissen mit Ursprung
-in der Schweiz
-I. Geographische Angaben
-Kantone
-Zürich
-Bern/Berne
-Luzern
-Uri
-Schwyz
-Nidwalden
-Glarus
-Fribourg/Freiburg
-Basel-Landschaft
-Basel-Stadt
-Solothurn
-Schaffhausen
-Appenzell Innerrhoden
-Appenzell Ausserrhoden
-St. Gallen
-Graubünden
-Aargau
-Thurgau
-Ticino
-Vaud
-Valais/Wallis
-Neuchâtel
-Genève
-Jura
-
-217
-
-0.916.026.81
-
-1
-
-Zürich
-
-1.1
-
-Zürichsee
-
-Erlenbach
-– Mariahalde
-– Turmgut
-Herrliberg
-– Schipfgut
-Hombrechtikon
-– Feldbach
-– Rosenberg
-– Trüllisberg
-Küsnacht
-Kilchberg
-Männedorf
-1.2
-
-Niederhasli
-Niederwenigen
-Nürensdorf
-Oberembrach
-Otelfingen
-Rafz
-Regensberg
-Regensdorf
-Steinmaur
-Wasterkingen
-Weiach
-Wil
-Winkel
-
-Weinland
-
-Adlikon
-Andelfingen
-– Heiligberg
-Benken
-Berg am Irchel
-Buch am Irchel
-Dachsen
-Dättlikon
-Dinhard
-Dorf
-218
-
-Oetwil an der Limmat
-Weiningen
-
-Züricher Unterland
-
-Bachenbülach
-Boppelsen
-Buchs
-Bülach
-Dielsdorf
-Eglisau
-Freienstein
-– Teufen
-– Schloss Teufen
-Glattfelden
-Hüntwangen
-Kloten
-Lufingen
-1.4
-
-Meilen
-– Appenhalde
-– Chorherren
-Richterswil
-Stäfa
-– Lattenberg
-– Sternenhalde
-– Uerikon
-Thalwil
-Uetikon am See
-Wädenswil
-Zollikon
-
-Limmattal
-
-Höngg
-Oberengstringen
-1.3
-
-Landwirtschaft
-
-– Goldenberg
-– Schloss Goldenberg
-– Schwerzenberg
-Elgg
-Ellikon
-Elsau
-Flaach
-– Worrenberg
-Flurlingen
-Henggart
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Hettlingen
-Humlikon
-– Klosterberg
-Kleinandelfingen
-– Schiterberg
-Marthalen
-Neftenbach
-– Wartberg
-Ossingen
-Pfungen
-Rheinau
-Rickenbach
-Seuzach
-2
-
-Flüelen
-
-Schwyz
-
-Altendorf
-Küssnacht am Rigi
-Leutschen
-6
-
-Hitzkirch
-Hohenrain
-Horw
-Meggen
-Weggis
-
-Uri
-
-Bürglen
-5
-
-Sigriswil
-Spiez
-Tschugg
-Tüscherz/Daucher
-– Alfermée
-Twann/Douane
-– St. Petersinsel/Ile St-Pierre
-Vignelz/Vigneule
-
-Luzern
-
-Aesch
-Altwis
-Dagmersellen
-Ermensee
-Gelfingen
-Heidegg
-4
-
-Stammheim
-Trüllikon
-– Rudolfingen
-– Wildensbuch
-Truttikon
-Uhwiesen (Laufen-Uhwiesen)
-Volken
-Waltalingen
-– Schloss Schwandegg
-– Schloss Giersberg
-Wiesendangen
-Wildensbuch
-Winterthur-Wülflingen
-
-Bern/Berne
-
-Biel/Bienne
-Erlach/Cerlier
-Gampelen/Champion
-Ins/Anet
-Neuenstadt/La Neuveville
-– Schafis/Chavannes
-Ligerz/Gléresse
-– Schernelz
-Oberhofen
-3
-
-0.916.026.81
-
-Wangen
-Wollerau
-
-Nidwalden
-
-Stans
-7
-
-Glarus
-
-Niederurnen
-
-Glarus
-219
-
-0.916.026.81
-Handel
-mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-8
-
-Fribourg/Freiburg
-
-Vully
-– Nant
-– Praz
-– Sugiez
-9
-
-Basel-Landschaft
-
-Aesch
-– Tschäpperli
-Arisdorf
-Arlesheim
-Balstahl
-– Klus
-Biel-Benken
-Binningen
-Bottmingen
-Buus
-Ettingen
-Itingen
-Liestal
-10
-
-– Môtier
-– Mur
-Cheyres
-Font
-Maisprach
-Muttenz
-Oberdorf
-Pfeffingen
-Pratteln
-Reinach
-Sissach
-Tenniken
-Therwil
-Wintersingen
-Ziefen
-Zwingen
-
-Basel-Stadt
-
-Riehen
-11
-
-Solothurn
-
-Buchegg
-Dornach
-Erlinsbach
-Flüh
-12
-
-Hofstetten
-Rodersdorf
-Witterswil
-
-Schaffhausen
-
-Altdorf
-Beringen
-Buchberg
-Buchegg
-Dörflingen
-– Heerenberg
-Gächlingen
-Hallau
-Löhningen
-Oberhallau
-Osterfingen
-Rüdlingen
-Schaffhausen
-
-– Heerenberg
-– Munot
-– Rheinhalde
-Schleitheim
-Siblingen
-– Eisenhalde
-Stein am Rhein
-– Blaurock
-– Chäferstei
-Thayngen
-Trasadingen
-Wilchingen
-
-220
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-13
-
-0.916.026.81
-
-Appenzell Innerrhoden
-
-Oberegg
-14
-
-Appenzell Ausserrhoden
-
-Lutzenberg
-15
-
-St. Gallen
-
-Altstätten
-– Forst
-Amden
-Au
-– Monstein
-Ragaz
-– Freudenberg
-Balgach
-Berneck
-– Pfauenhalde
-– Rosenberg
-Bronchhofen
-Eischberg
-Flums
-Frümsen
-Grabs
-– Werdenberg
-Heerbrugg
-Jona
-Marbach
-16
-
-Graubünden
-
-Bonaduz
-Cama
-Chur
-Domat/Ems
-Felsberg
-Fläsch
-Grono
-Igis
-Jenins
-Leggia
-17
-
-Mels
-Oberriet
-Pfäfers
-Quinten
-Rapperswil
-Rebstein
-Rheineck
-Rorschacherberg
-Sargans
-Sax
-Sevelen
-St. Margrethen
-Thal
-– Buchberg
-Tscherlach
-Walenstadt
-Wartau
-Weesen
-Werdenberg
-Wil
-Maienfeld
-– St. Luzisteig
-Malans
-Mesolcina
-Monticello
-Roveredo
-San Vittore
-Verdabbio
-Zizers
-
-Aargau
-
-Auenstein
-Baden
-Bergdietikon
-– Herrenberg
-
-Biberstein
-Birmenstorf
-Böttstein
-Bözen
-221
-
-0.916.026.81
-Bremgarten
-– Stadtreben
-Döttingen
-Effingen
-Egliswil
-Elfingen
-Endingen
-Ennetbaden
-– Goldwand
-Erlinsbach
-Frick
-Gansingen
-Gebensdorf
-Gipf-Oberfrick
-Habsburg
-Herznach
-Hornussen
-– Stiftshalde
-Hottwil
-Kaisten
-Kirchdorf
-Klingnau
-Küttigen
-Lengnau
-Lenzburg
-– Goffersberg
-– Burghalden
-Magden
-Manndach
-Meisterschwanden
-Mettau
-Möriken
-Muri
-Niederrohrdorf
-Oberflachs
-Oberhof
-18
-
-Thurgau
-
-18.1
-
-Produktionszone I
-
-Diessenhofen
-– St. Katharinental
-Frauenfeld
-– Guggenhürli
-– Holderberg
-Herdern
-– Kalchrain
-– Schloss Herdern
-222
-
-Landwirtschaft
-
-Oberhofen
-Obermumpf
-Oberrohrdorf
-Oeschgen
-Remigen
-Rüfnach
-– Bödeler
-– Rütiberg
-Schafisheim
-Schinznach
-Schneisingen
-Seengen
-– Berstenberg
-– Wessenberg
-Steinbruck
-Spreitenbach
-Sulz
-Tegerfelden
-Thalheim
-Ueken
-Unterlunkhofen
-Untersiggenthal
-Villigen
-– Schlossberg
-– Steinbrüchler
-Villnachern
-Wallenbach
-Wettingen
-Wil
-Wildegg
-Wittnau
-Würenlingen
-Würenlos
-Zeiningen
-Zufikon
-
-Hüttwilen
-– Guggenhüsli
-– Stadtschryber
-Niederneuenforn
-– Trottenhalde
-– Landvogt
-– Chrachenfels
-Nussbaumen
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-– St. Anna-Oelenberg
-– Chindsruet-Chardüsler
-Oberneuenforn
-– Farhof
-– Burghof
-Schlattingen
-– Herrenberg
-18.2
-
-19
-
-Ticino
-
-19.1
-
-Bellinzona
-
-Arbedo-Castione
-Bellinzona
-Cadenazzo
-Camorino
-Giubiasco
-Gnosca
-Gorduno
-Gudo
-Lumino
-
-Mammern
-Mannenbach
-Salenstein
-– Arenenberg
-Steckborn
-
-Medeglia
-Moleno
-Monte Carasso
-Pianezzo
-Preonzo
-Robasacco
-Sanantonino
-Sementina
-
-Blenio
-
-Corzoneso
-Dongio
-Malvaglia
-19.3
-
-Sulgen
-– Schützenhalde
-Weinfelden
-– Bachtobel
-– Scherbengut
-– Schloss Bachtobel
-– Schmälzler
-– Straussberg
-– Sunnehalde
-– Thurgut
-
-Produktionszone III
-
-Berlingen
-Ermatingen
-Eschenz
-– Freudenfels
-Fruthwilen
-
-19.2
-
-Stettfurt
-– Schloss Sonnenberg
-– Sonnenberg
-Uesslingen
-– Steigässli
-Warth
-– Karthause Ittingen
-
-Produktionszone II
-
-Amlikon
-Amriswil
-Buchackern
-Götighofen
-– Buchenhalde
-– Hohenfels
-Griesenberg
-Hessenreuti
-Märstetten
-– Ottenberg
-18.3
-
-0.916.026.81
-
-Ponte-Valentino
-Semione
-
-Leventina
-
-Anzonico
-
-Bodio
-223
-
-0.916.026.81
-Giornico
-Personico
-
-Landwirtschaft
-
-Pollegio
-
-1.19.4 Locarno
-Ascona
-Auressio
-Berzona
-Borgnone
-Brione s/Minusio
-Brissago
-Caviano
-Cavigliano
-Contone
-Corippo
-Cugnasco
-Gerra Gambarogno
-Gerra Verzasca
-Gordola
-Intragna
-Lavertezzo
-Locarno
-19.5
-
-Lugano
-
-Agno
-Agra
-Aranno
-Arogno
-Astano
-Barbengo
-Bedano
-Bedigliora
-Bioggio
-Bironico
-Bissone
-Busco Luganese
-Breganzona
-Brusion Arsizio
-Cademario
-Cadempino
-Cadro
-Cagiallo
-Camignolo
-Canobbio
-Carabbia
-Carabietta
-Carona
-Caslano
-224
-
-Loco
-Losone
-Magadino
-Mergoscia
-Minusio
-Mosogno
-Muralto
-Orselina
-Piazzogna
-Ronco s/Ascona
-San Nazzaro
-S. Abbondio
-Tegna
-Tenero-Contra
-Verscio
-Vira Gambarogno
-Vogorno
-Cimo
-Comano
-Croglio
-Cureggia
-Cureglia
-Curio
-Davesco Soragno
-Gentilino
-Grancia
-Gravesano
-Iseo
-Lamone
-Lopagno
-Lugaggia
-Lugano
-Magliaso
-Manno
-Maroggia
-Massagno
-Melano
-Melide
-Mezzovico-Vira
-Miglieglia
-Montagnola
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Monteggio
-Morcote
-Muzzano
-Neggio
-Novaggio
-Origlio
-Pambio-Noranco
-Paradiso
-Pazallo
-Ponte Capriasca
-Porza
-Pregassona
-Pura
-Rivera
-Roveredo
-19.6
-
-Iragna
-Lodrino
-Osogna
-
-Valle Maggia
-
-Aurigeno
-Avegno
-Cavergno
-Cevio
-Giumaglio
-19.9
-
-Mendrisio
-Meride
-Monte
-Morbio Inferiore
-Morbio Superiore
-Novazzano
-Rancate
-Riva San Vitale
-Salorino
-Stabio
-Tremona
-Vacallo
-
-Riviera
-
-Biasca
-Claro
-Cresciano
-19.8
-
-Rovio
-Sala Capriasca
-Savosa
-Sessa
-Sorengo
-Sigirino
-Sonvico
-Tesserete
-Torricella-Taverne
-Vaglio
-Vernate
-Vezia
-Vico Morcote
-Viganello
-Villa Luganese
-
-Mendrisio
-
-Arzo
-Balerna
-Besazio
-Bruzella
-Caneggio
-Capolago
-Casima
-Castel San Pietro
-Chiasso
-Chiasso-Pedrinate
-Coldrerio
-Genestrerio
-Ligornetto
-19.7
-
-0.916.026.81
-
-Gordevio
-Lodano
-Maggia
-Moghegno
-Someo
-
-Andere geografische Angaben
-
-Nostrano
-
-225
-
-0.916.026.81
-Handel
-mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-20
-
-Vaud
-
-20.1
-
-Région du Chablais
-
-Aigle
-Bex
-Chablais
-Corbeyrier
-Lavey-Morcles
-20.2
-
-Région de Lavaux
-
-Belmont- sur-Lausanne
-Blonay
-Calamin
-Chardonne
-– Cure d’Attalens
-Chexbres
-Corseaux
-Corsier-sur-Vevey
-Cully
-Dezaley
-Dezaley-Marsens
-Epesses
-Grandvaux
-Jongny
-Lavaux
-La Tour-de-Peilz
-Lutry
-20.3
-
-Ollon
-Roche
-Villeneuve
-Yvorne
-
-– Savuit
-Montreux
-Paudex
-Puidoux
-Pully
-Riex
-Rivaz
-St-Légier-La Chiésaz
-St-Saphorin
-– Burignon
-– Faverges
-Treytorrens
-Vevey
-Veytaux
-Villette
-Châtelard
-
-Région de La Côte
-
-Aclens
-Allaman
-Arnex-sur-Nyon
-Arzier
-Aubonne
-Begnins
-Bogis-Bossey
-Borex
-Bougy-Villars
-Bremblens
-Buchillon
-Bursinel
-Bursins
-Bussigny-près-Lausanne
-Bussy-Chardonney
-Chigny
-Clarmont
-
-Coinsins
-Colombier
-Commugny
-Coppet
-Coteau de Vincy
-Crans-près-Céligny
-Crassier
-Crissier
-Denens
-Denges
-Duillier
-Dully
-Echandens
-Echichens
-Ecublens
-Essertines-sur-Rolle
-Etoy
-226
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Eysins
-Féchy
-Founex
-Genolier
-Gilly
-Givrins
-Gollion
-Gland
-Grens
-La Côte
-Lavigny
-Lonay
-Luins
-– Château de Luins
-Lully
-Lussy-sur-Morges
-Mex
-Mies
-Monnaz
-Mont-sur-Rolle
-Morges oder La Côte-Morges
-Nyon oder La Côte-Nyon
-Perroy
-Prangins
-20.4
-
-Préverenges
-Prilly
-Reverolle
-Rolle
-Romanel-sur-Morges
-Saint-Livres
-Saint-Prex
-Saint-Sulpice
-Signy-Avenex
-St-Saphorin-sur-Morges
-Tannay
-Tartegnin
-Tolochenaz
-Trélex
-Vaux-sur-Morges
-Vich
-Villars-Sainte-Croix
-Villars-sous-Yens
-Vinzel
-Vufflens-la-Ville
-Vufflens-le-Château
-Vullierens
-Yens
-
-Côtes-de-l’Orbe
-
-Agiez
-Arnex-sur-Orbe
-Baulmes
-Bavois
-Belmont-sur-Yverdon
-Chamblon
-Champvent
-Chavornay
-Corcelles-sur-Chavornay
-Côtes-de-l’Orbe
-Eclépens
-Essert-sous-Champvent
-20.5
-
-0.916.026.81
-
-La Sarraz
-Mathod
-Montcherand
-Orbe
-Orny
-Pompaples
-Rances
-Suscévaz
-Treycovagnes
-Valeyres-sous-Rances
-Villars-sous-Champvent
-Yvonand
-
-Région de Bonvillars
-
-Bonvillars
-Concise
-Corcelles-près-Concise
-Fiez
-Fontaines-sur-Grandson
-
-Grandson
-Montagny-près-Yverdon
-Novalles
-Onnens
-Valeyres-sous-Montagny
-
-227
-
-0.916.026.81
-
-20.6
-
-Région du Vully
-
-Bellerive
-Chabrey
-Champmartin
-Constantine
-Montmagny
-20.7
-
-Mur
-Vallamand
-Villars-le-Grand
-Vully
-
-Andere geografische Angaben
-
-Dorin
-
-Salvagnin
-
-21
-
-Valais/Wallis
-
-21.1
-
-Valais/Wallis
-
-Agarn
-Ardon
-Ausserberg
-Ayent
-– Signèse
-Baltschieder
-Bovernier
-Bratsch
-Brig/Brigue
-Chablais
-Chalais
-Chamoson
-– Ravanay
-– Saint-Pierre-de-Clage
-– Trémazières
-Charrat
-Chermignon
-– Ollon
-Chippis
-Collombey-Muraz
-Collonges
-Conthey
-Dorénaz
-Eggerberg
-Embd
-Ergisch
-Evionnaz
-Fully
-– Beudon
-– Branson
-– Châtaignier
-Gampel
-Grimisuat
-228
-
-Landwirtschaft
-
-– Champlan
-– Molignon
-– Le Mont
-– Saint Raphaël
-Grône
-Hohtenn
-Lalden
-Lens
-– Flanthey
-– Saint-Clément
-– Vaas
-Leytron
-– Grand-Brûlé
-– Montagnon
-– Montibeux
-– Ravanay
-Leuk/Loèche
-– Lichten
-Martigny
-– Coquempey
-Martigny-Combe
-– Plan Cerisier
-Miège
-Montana
-– Corin
-Monthey
-Nax
-Nendaz
-Niedergesteln
-Port-Valais
-– Les Evouettes
-Randogne
-– Loc
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Raron/Rarogne
-Riddes
-Saillon
-Saint-Léonard
-Saint-Maurice
-Salgesch/Salquenen
-Salins
-Saxon
-Savièse
-– Diolly
-Sierre
-– Champsabé
-– Crétaplan
-– Géronde
-– Goubing
-– Granges
-– La Millière
-– Muraz
-– Noës
-Sion
-– Batassé
-– Bramois
-– Châteauneuf
-– Châtroz
-– Clavoz
-– Corbassière
-– La Folie
-– Lentine
-– Maragnenaz
-– Molignon
-21.2
-
-0.916.026.81
-
-– Le Mont
-– Mont d’Or
-– Montorge
-– Pagane
-– Uvrier
-Stalden
-Staldenried
-Steg
-Troistorrents
-Turtmann/Tourtemagne
-Varen/Varone
-Venthône
-– Anchette
-– Darnonaz
-Vernamiège
-Vétroz
-– Balavaud
-– Magnot
-Vex
-Veyras
-– Bernune
-– Muzot
-– Ravyre
-Vernayaz
-Vionnaz
-Visp/Viège
-Visperterminen
-Vollèges
-Vouvry
-Zeneggen
-
-Andere geografische Angaben
-
-Dôle
-Dôle blanche
-Fendant
-22
-
-Neuchâtel
-
-22.1
-
-Neuchâtel
-
-Auvernier
-Bevaix
-Bôle
-Boudry
-Chez-le-Bart
-Colombier
-Corcelles
-Cormondrèche
-Cornaux
-
-Goron
-Rosé du Valais
-
-Cortaillod
-Cressier
-Entre-deux-Lacs
-Fresens
-Gorgier
-Hauterive
-La Béroche
-Le Landeron
-Neuchâtel
-229
-
-0.916.026.81
-– Champréveyres
-– La Coudre
-– Ville de Neuchâtel
-Peseux
-22.2
-
-Landwirtschaft
-
-Saint-Aubin
-Saint-Aubin-Sauges
-Saint-Blaise
-Vaumarcus
-
-Andere geografische Angaben
-
-Perdrix blanche
-23
-
-Genève
-
-23.1
-
-Genève
-
-Aire-la-Ville
-Anières
-Avully
-Avusy
-Bardonnex
-– Charrot
-– Landecy
-Bellevue
-Bernex
-– Lully
-Cartigny
-Céligny oder Côte Céligny
-Chancy
-Choulex
-Collex-Bossy
-Collonge-Bellerive
-Cologny
-Confignon
-Corsier
-Dardagny
-– Essertines
-Genthod
-23.2
-
-Gy
-Hermance
-Jussy
-Laconnex
-Meinier
-– Le Carre
-Meyrin
-Perly-Certoux
-Plans-les-Ouates
-Presinge
-Puplinges
-Russin
-Satigny
-– Bourdigny
-– Choully
-– Peissy
-Soral
-Troinex
-Vandoeuvres
-Vernier
-Veyri
-
-Andere geografische Angaben
-
-Perlan
-24
-
-Jura
-
-Buix
-
-Soyhières
-
-II. Schweizerische traditionelle Begriffe
-Auslese/Sélection/Selezione
-Appellation d’origine
-Appellation d’origine contrôlée
-Attestierter Winzerwy
-230
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
-Beerenauslese/Sélection de grains nobles
-Beerli/Beerliwein
-Château/Schloss/Castello61
-Cru
-Denominazione di origine
-Denominazione di origine controllata
-Eiswein/vin de glace
-Federweiss/Weissherbst62
-Flétri/Flétri sur souche
-Gletscherwein/Vin des Glaciers
-Grand Cru
-Kontrollierte Ursprungsbezeichnung
-La Gerle
-Landwein
-Œil-de-Perdrix63
-Passerillé/Strohwein/Sforzato64
-Premier Cru
-Pressé doux/Süssdruck
-Primeur/Vin nouveau/Novello
-Riserva
-Schiller
-Spätlese/Vendange tardive/Vendemmia tardiva65
-Sur lie(s)/auf der Hefe ausgebaut
-Terravin
-Trockenbeerenauslese
-Ursprungsbezeichnung
-Village(s)
-Vin de pays
-Vin doux naturel66
-Vinatura
-VITI
-Winzerwy
-
-61
-62
-
-63
-64
-65
-66
-
-Diese Begriffe sind nur geschützt für die Kantone, in denen sie genau definiert sind, d.h.
-Vaud, Valais und Genève.
-Der Schutz dieser Begriffe gilt unbeschadet der Verwendung des traditionellen deutschen
-Begriffs «Federweisser» für zum Verzehr bestimmten teilweise gegorenen Traubenmost
-gemäss Paragraph 34c der deutschen Weinverordnung sowie Art. 12 Abs. 1 Bst. b und
-Art. 14 Abs. 1 der V (EG) Nr. 753/2002 (geänderte Fassung).
-Dieser Begriff ist geschützt unbeschadet der Artikel 17 und 19 der Verordnung (EG)
-Nr. 753/2002 (geänderte Fassung).
-Für Ausfuhren in die Gemeinschaft: Gesamtalkoholgehalt (vorhandener und potenzieller)
-16 % vol.
-Für Ausfuhren in die Gemeinschaft muss der natürliche Zuckergehalt um mindestens 1 %
-über dem Jahresdurchschnitt anderer Weine liegen.
-Für Ausfuhren in die Gemeinschaft gilt dieser Begriff für einen Likörwein mit strikteren
-Merkmalen hinsichtlich des Zuckerertrags und -gehalts (ursprünglicher natürlicher
-Zuckergehalt 252 g/l).
-
-231
-
-0.916.026.81
-
-Landwirtschaft
-
-Anlage 367
-
-Anhang betreffend Artikel 6 und 25
-I. Der Schutz der in Artikel 6 dieses Anhangs genannten Namen steht der Verwendung der Namen der folgenden Rebsorten für Weine mit Ursprung in der Schweiz
-nicht entgegen, sofern dies den schweizerischen Rechtsvorschriften entspricht und
-die Namen gemeinsam mit einer geografischen Angabe angeführt werden, aus der
-die Herkunft des Weins klar hervorgeht:
-–
-
-Ermitage/Hermitage;
-
-–
-
-Johannisberg.
-
-II. Gemäss Artikel 25 Buchstabe b und vorbehaltlich besonderer Bestimmungen, die
-auf die Regelung über die Begleitpapiere für die Beförderung anwendbar sind, gilt
-dieser Anhang nicht für Weinbauerzeugnisse:
-a)
-
-die Reisende im Gepäck für ihren Privatverbrauch mitführen;
-
-b)
-
-die zwischen Privatpersonen für ihren Privatverbrauch versandt werden;
-
-c)
-
-die zum Umzugsgut oder zum Erbe von Privatpersonen gehören;
-
-d)
-
-die bis zu einer Menge von höchstens 1 hl für wissenschaftliche oder technische Versuchszwecke eingeführt werden;
-
-e)
-
-die als Teil der Freimengen für diplomatische, konsularische oder ähnliche
-Einrichtungen eingeführt werden;
-
-f)
-
-die sich im Bordvorrat internationaler Transportmittel befinden.
-
-67
-
-232
-
-Fassung gemäss Art. 1 Ziff. 14 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-Anlage 468
-
-Anhang betreffend Artikel 2
-Verzeichnis der Rechtsakte über Weinbauerzeugnisse gemäss Artikel 2
-Für die Gemeinschaft:
-Verordnung (EG) Nr. 1493/1999 des Rates vom 17. Mai 1999 über die gemeinsame
-Marktorganisation für Wein (ABl. 179 vom 14.7.1999, S. 1), zuletzt geändert durch
-die Verordnung (EG) Nr. 1234/2007 vom 22. Oktober 2007 (ABl. L 299 vom
-16.11.2007, S. 1), für Erzeugnisse der KN Codes 2009 61, 2009 69 und 2204.
-Für die Schweiz:
-Kapitel 2 der Verordnung des Eidgenössischen Departements des Innern (EDI) vom
-23. November 2005 über alkoholische Getränke, zuletzt geändert am 15. November
-2006 (AS 2006 4967), für Erzeugnisse der schweizerischen Zolltarifnummern
-2009.60 und 2204.
-
-68
-
-Fassung gemäss Art. 1 Ziff. 15 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
-
-233
-
-0.916.026.81
-
-Landwirtschaft
-
-Anlage 569
-
-In Artikel 3 Buchstaben a und b genannte besondere Bestimmungen
+In Artikel 3 Buchstaben a und b genannte besondere
+Bestimmungen
 Kontrollierte Ursprungsbezeichnung «Genève» (AOC Genève)
 1. Geografisches Gebiet
 Das geografische Gebiet der AOC Genève umfasst:
 –
 
-das gesamte Gebiet des Kantons Genf;
+das gesamte Gebiet des Kantons Genf,
 
 –
 
-das gesamte Gebiet der französischen Gemeinden:
+das gesamte Gebiet der französischen Gemeinden
 – Challex,
 – Ferney-Voltaire;
 
 –
 
-die Teilgebiete der französischen Gemeinden:
+die Teilgebiete der französischen Gemeinden
 – Ornex,
 – Chens-sur-Léman,
 – Veigy-Foncenex,
 – Saint-Julien-en-Genevois,
-– Viry;
+– Viry,
 
 die in den Vorschriften für die AOC Genève beschrieben sind.
 2. Gebiet der Traubenerzeugung
-Das Gebiet, in dem die Trauben erzeugt werden, umfasst
+Das Gebiet, in dem die Trauben erzeugt werden, umfasst:
 a.
 
-im Gebiet des Kantons Genf: die Flächen, die Teil des Rebbaukatasters im
-Sinne von Artikel 61 des Bundesgesetzes über die Landwirtschaft
+im Gebiet des Kantons Genf: die Flächen, die Teil des Rebbaukatasters
+im Sinne von Artikel 61 des Bundesgesetzes über die Landwirtschaft
 (SR 910.1) sind und deren Erzeugung für die Weinbereitung bestimmt ist;
 
 b.
 
-im französischen Staatsgebiet: die Flächen der in Ziffer 1 genannten Gemeinden oder Teile von Gemeinden, die mit Reben bepflanzt sind oder für
+im französischen Staatsgebiet: die Flächen der in Nummer 1 genannten Gemeinden oder Teile von Gemeinden, die mit Reben bepflanzt sind oder für
 die Wiederbepflanzungsrechte geltend gemacht werden können, mit einer
 Gesamtfläche von höchstens 140 ha.
 
@@ -18370,15 +5391,10 @@ Das Gebiet der Weinbereitung ist auf das Gebiet in der Schweiz beschränkt.
 4. Herabstufung
 Die Verwendung der AOC Genève steht der Verwendung der Bezeichnungen
 «Landwein» oder «schweizerischer Tafelwein» nicht im Wege, mit denen Weine
-bezeichnet werden, die aus Trauben in dem in Ziffer 2 Buchstabe b definierten
+bezeichnet werden, die aus Trauben in dem in Nummer 2 Buchstabe b definierten
 Erzeugungsgebiet bereitet und herabgestuft wurden.
 
-69
-
-234
-
-Eingefügt durch Art. 1 Ziff. 2 des Beschlusses Nr. 1/2009 des Gemischten Ausschusses
-für Landwirtschaft vom 9. Dez. 2009, in Kraft seit 1. Aug. 2010 (AS 2010 793).
+90
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -18390,12 +5406,5751 @@ die Genfer Behörden zuständig.
 Mit den direkten Kontrollen im französischen Staatsgebiet hat die zuständige
 schweizerische Behörde eine von den französischen Behörden zugelassene französische Kontrolleinrichtung beauftragt.
 6. Übergangsbestimmungen
-Die Erzeuger, deren Rebflächen nicht in dem in Ziffer 2 Buchstabe b definierten
+Die Erzeuger, deren Rebflächen nicht in dem in Nummer 2 Buchstabe b definierten
 Traubenerzeugungsgebiet liegen, die aber bislang rechtmässig die AOC Genève
-verwendet haben, können diese bis zum Jahrgang 2013 weiter in Anspruch nehmen
-und die betreffenden Erzeugnisse können so lange vermarktet werden, bis die Lagerbestände aufgebraucht sind.
+verwendet haben, dürfen diese bis zum Jahrgang 2013 weiter in Anspruch nehmen
+und die betreffenden Erzeugnisse dürfen bis zur Ausschöpfung der Bestände vermarktet werden.
 
-235
+91
+
+0.916.026.81
+
+Landwirtschaft
+
+Anlage 3
+
+Verzeichnisse der Rechtsakte und technischen Vorschriften
+für Weinbauerzeugnisse gemäss Artikel 4
+A. Rechtsakte betreffend die Einfuhr in die Schweiz und
+die Vermarktung von Weinbauerzeugnissen mit Ursprung
+in der Europäischen Union
+Rechtsakte, auf die Bezug genommen wird, und besondere Bestimmungen:
+
+92
+
+1.
+
+Richtlinie 2007/45/EG des Europäischen Parlaments und des Rates vom
+5. September 2007 zur Festlegung von Nennfüllmengen für Erzeugnisse
+in Fertigpackungen, zur Aufhebung der Richtlinien 75/106/EWG und
+80/232/EWG des Rates und zur Änderung der Richtlinie 76/211/EWG des
+Rates (ABl. L 247 vom 21.9.2007, S. 17).
+
+2.
+
+Richtlinie 2008/95/EG des Europäischen Parlaments und des Rates vom
+22. Oktober 2008 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Marken (kodifizierte Fassung) (ABl. L 299 vom 8.11.2008,
+S. 25).
+
+3.
+
+Richtlinie 89/396/EWG des Rates vom 14. Juni 1989 über Angaben oder
+Marken, mit denen sich das Los, zu dem ein Lebensmittel gehört, feststellen
+lässt (ABl. L 186 vom 30.6.1989, S. 21), zuletzt geändert durch die Richtlinie 92/11/EWG des Rates vom 11. März 1992 (ABl. L 65 vom 11.3.1992,
+S. 32).
+
+4.
+
+Richtlinie 94/36/EG des Europäischen Parlaments und des Rates vom
+30. Juni 1994 über Farbstoffe, die in Lebensmitteln verwendet werden dürfen (ABl. L 237 vom 10.9.1994, S. 13); berichtigt im ABl. L 259 vom
+7.10.1994, S. 33, im ABl. L 252 vom 4.10.1996, S. 23, und im ABl. L 124
+vom 25.5.2000, S. 66 (Die Berichtigungen betreffen nicht die deutsche Fassung).
+
+5.
+
+Richtlinie 95/2/EG des Europäischen Parlaments und des Rates vom
+20. Februar 1995 über andere Lebensmittelzusatzstoffe als Farbstoffe und
+Süssungsmittel (ABl. L 61 vom 18.3.1995, S. 1), berichtigt im ABl. L 248
+vom 14.10.1995, S. 60, zuletzt geändert durch die Richtlinie 2010/69/EU der
+Kommission vom 22. Oktober 2010 (ABl. L 279 vom 23.10.2010, S. 22).
+
+6.
+
+Richtlinie 2000/13/EG des Europäischen Parlaments und des Rates vom
+20. März 2000 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten
+über die Etikettierung und Aufmachung von Lebensmitteln sowie die Werbung hierfür (ABl. L 109 vom 6.5.2000, S. 29), zuletzt geändert durch die
+Verordnung (EG) Nr. 596/2009 des Europäischen Parlaments und des Rates
+vom 18. Juni 2009 zur Anpassung einiger Rechtsakte, für die das Verfahren
+des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des Rates
+in Bezug auf das Regelungsverfahren mit Kontrolle – Anpassung an das Re-
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+gelungsverfahren mit Kontrolle – Vierter Teil (ABl. L 188 vom 18.7.2009,
+S. 14).
+7.
+
+Richtlinie 2002/63/EG der Kommission vom 11. Juli 2002 zur Festlegung
+gemeinschaftlicher Probenahmemethoden zur amtlichen Kontrolle von Pestizidrückständen in und auf Erzeugnissen pflanzlichen und tierischen Ursprungs und zur Aufhebung der Richtlinie 79/700/EWG (ABl. L 187 vom
+16.7.2002, S. 30).
+
+8.
+
+Verordnung (EG) Nr. 1935/2004 des Europäischen Parlaments und des Rates vom 27. Oktober 2004 über Materialien und Gegenstände, die dazu bestimmt sind, mit Lebensmitteln in Berührung zu kommen, und zur Aufhebung der Richtlinien 80/590/EWG und 89/109/EWG (ABl. L 338 vom
+13.11.2004, S. 4), zuletzt geändert durch die Verordnung (EG) Nr. 596/2009
+des Europäischen Parlaments und des Rates vom 18. Juni 2009 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags
+gilt, an den Beschluss 1999/468/EG des Rates in Bezug auf das Regelungsverfahren mit Kontrolle – Anpassung an das Regelungsverfahren mit Kontrolle – Vierter Teil (ABl. L 188 vom 18.7.2009, S. 14).
+
+9.
+
+Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates
+vom 23. Februar 2005 über Höchstgehalte an Pestizidrückständen in oder
+auf Lebens- und Futtermitteln pflanzlichen und tierischen Ursprungs und zur
+Änderung der Richtlinie 91/414/EWG des Rates (ABl. L 70 vom 16.3.2005,
+S. 1), zuletzt geändert durch die Verordnung (EU) Nr. 813/2011 der Kommission vom 11. August 2011 (ABl. L 208 vom 13.8.2011, S. 23).
+
+10. Verordnung (EWG) Nr. 315/93 des Rates vom 8. Februar 1993 zur Festlegung von gemeinschaftlichen Verfahren zur Kontrolle von Kontaminanten
+in Lebensmitteln (ABl. L 37 vom 13.2.1993, S. 1), zuletzt geändert durch
+die Verordnung (EG) Nr. 596/2009 des Europäischen Parlaments und des
+Rates vom 18. Juni 2009 zur Anpassung einiger Rechtsakte, für die das Verfahren des Artikels 251 des Vertrags gilt, an den Beschluss 1999/468/EG des
+Rates in Bezug auf das Regelungsverfahren mit Kontrolle – Anpassung an
+das Regelungsverfahren mit Kontrolle – Vierter Teil (ABl. L 188 vom
+18.7.2009, S. 14).
+11. Verordnung (EG) Nr. 1234/2007 des Rates vom 22. Oktober 2007 über eine
+gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für
+bestimmte landwirtschaftliche Erzeugnisse (Verordnung über die einheitliche GMO) (ABl. L 299 vom 16.11.2007, S. 1), zuletzt geändert durch die
+Verordnung (EU) Nr. 1234/2010 des Europäischen Parlaments und des Rates vom 15. Dezember 2010 (ABl. L 346 vom 30.12.2010, S. 11).
+12. Verordnung (EG) Nr. 555/2008 der Kommission vom 27. Juni 2008 mit
+Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates
+über die gemeinsame Marktorganisation für Wein hinsichtlich der Stützungsprogramme, des Handels mit Drittländern, des Produktionspotenzials
+und der Kontrollen im Weinsektor (ABl. L 170 vom 30.6.2008, S. 1), zuletzt
+geändert durch die Verordnung (EU) Nr. 772/2010 der Kommission vom
+1. September 2010 (ABl. L 232 vom 2.9.2010, S. 1).
+93
+
+0.916.026.81
+
+Landwirtschaft
+
+13. Verordnung (EG) Nr. 436/2009 der Kommission vom 26. Mai 2009 mit
+Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates
+hinsichtlich der Weinbaukartei, der obligatorischen Meldungen und der
+Sammlung von Informationen zur Überwachung des Marktes, der Begleitdokumente für die Beförderung von Weinbauerzeugnissen und der Ein- und
+Ausgangsbücher im Weinsektor (ABl. L 128 vom 27.5.2009, S. 15), zuletzt
+geändert durch die Verordnung (EU) Nr. 173/2011 der Kommission vom
+23. Februar 2011 (ABl. L 49 vom 24.2.2011, S. 16).
+Unbeschadet der Bestimmungen des Artikels 24 Absatz 1 Buchstabe b der
+Verordnung (EG) Nr. 436/2009 ist für alle Einfuhren von Weinbauerzeugnissen mit Ursprung in der Europäischen Union in die Schweiz das Begleitpapier gemäss Artikel 24 Absatz 1 Buchstabe a der genannten Verordnung
+vorzulegen.
+14. Verordnung (EG) Nr. 606/2009 der Kommission vom 10. Juli 2009 mit
+Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates
+hinsichtlich der Weinbauerzeugniskategorien, der önologischen Verfahren
+und der diesbezüglichen Einschränkungen (ABl. L 193 vom 24.7.2009,
+S. 1), zuletzt geändert durch die Verordnung (EU) Nr. 53/2011 der Kommission vom 21. Januar 2011 (ABl. L 19 vom 22.1.2011, S. 1).
+15. Verordnung (EG) Nr. 607/2009 der Kommission vom 14. Juli 2009 mit
+Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates
+hinsichtlich der geschützten Ursprungsbezeichnungen und geografischen
+Angaben, der traditionellen Begriffe sowie der Kennzeichnung und Aufmachung bestimmter Weinbauerzeugnisse (ABl. L 193 vom 24.7.2009, S. 60),
+zuletzt geändert durch die Verordnung (EU) Nr. 670/2011 der Kommission
+vom 12. Juli 2011 (ABl. L 183 vom 13.7.2011, S. 6).
+
+B. Rechtsakte betreffend die Einfuhr in die Europäische Union und
+die dortige Vermarktung von Weinbauerzeugnissen mit Ursprung
+in der Schweiz
+Rechtsakte, auf die Bezug genommen wird:
+1. Bundesgesetz vom 29. April 1998 über die Landwirtschaft, zuletzt geändert am
+18. Juni 2010 (AS [Amtliche Sammlung] 2010 5851).
+2. Verordnung vom 14. November 2007 über den Rebbau und die Einfuhr von
+Wein (Weinverordnung), zuletzt geändert am 4. November 2009 (AS 2010 733).
+3. Verordnung des BLW (Bundesamt für Landwirtschaft) vom 17. Januar 2007 über
+die Liste von Rebsorten zur Anerkennung und zur Produktion von Standardmaterial
+und das Rebsortenverzeichnis, zuletzt geändert am 6. Mai 2011 (AS 2011 2169).
+4. Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG), zuletzt geändert am 5. Oktober 2008 (AS 2008
+785).
+
+94
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+5. Lebensmittel- und Gebrauchsgegenständeverordnung (LGV) vom 23. November
+2005, zuletzt geändert am 13. Oktober 2010 (AS 2010 4611).
+6. Verordnung des EDI vom 23. November 2005 über alkoholische Getränke,
+zuletzt geändert am 15. Dezember 2010 (AS 2010 6391).
+Abweichend von Artikel 10 der Verordnung gelten für die Bezeichnung und Aufmachung die in den folgenden Verordnungen genannten Regeln für Erzeugnisse aus
+Drittländern:
+1)
+
+Verordnung (EG) Nr. 1234/2007 des Rates vom 22. Oktober 2007 über eine
+gemeinsame Organisation der Agrarmärkte und mit Sondervorschriften für
+bestimmte landwirtschaftliche Erzeugnisse (Verordnung über die einheitliche GMO) (ABl. L 299 vom 16.11.2007, S. 1), zuletzt geändert durch die
+Verordnung (EU) Nr. 1234/2010 des Europäischen Parlaments und des Rates vom 15. Dezember 2010 (ABl. L 346 vom 30.12.2010, S. 11).
+Die Verordnung gilt für die Zwecke dieses Anhangs mit folgenden Anpassungen:
+a) Abweichend von Artikel 118y Absatz 1 Buchstabe a werden die Bezeichnungen der Kategorie durch die Sachbezeichnungen gemäss Artikel 9 der Verordnung des EDI über alkoholische Getränke ersetzt;
+b) abweichend von Artikel 118y Absatz 1 Buchstabe b Ziffer i werden die
+Begriffe «geschützte Ursprungsbezeichnung» und «geschützte geografische Angabe» durch die Begriffe «kontrollierte Ursprungsbezeichnung» bzw. «Landwein» ersetzt;
+c) abweichend von Artikel 118y Absatz 1 Buchstabe f kann die Angabe
+des Einführers durch jene des Erzeugers, der Weinkellerei, des Händlers oder des Abfüllers in der Schweiz ersetzt werden.
+
+2)
+
+Verordnung (EG) Nr. 607/2009 der Kommission vom 14. Juli 2009 mit
+Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates
+hinsichtlich der geschützten Ursprungsbezeichnungen und geografischen
+Angaben, der traditionellen Begriffe sowie der Kennzeichnung und Aufmachung bestimmter Weinbauerzeugnisse (ABl. L 193 vom 24.7.2009, S. 60),
+zuletzt geändert durch die Verordnung (EU) Nr. 670/2011 der Kommission
+vom 12. Juli 2011 (ABl. L 183 vom 13.7.2011, S. 6).
+Die Verordnung gilt für die Zwecke dieses Anhangs mit folgenden Anpassungen:
+a) Abweichend von Artikel 54 Absatz 1 der Verordnung kann der Alkoholgehalt in Volumenprozenten durch Zehnteleinheiten angegeben
+werden;
+b) abweichend von Artikel 64 und Anhang XIV Teil B können die Begriffe «halbtrocken» und «lieblich» durch «leicht süss» bzw. «halbsüss» ersetzt werden;
+c) abweichend von Artikel 62 der Verordnung ist die Angabe einer oder
+mehrerer Rebsorten zulässig, wenn der schweizerische Wein zu mindestens 85 % aus den angegebenen Sorten gewonnen wurde.
+
+95
+
+0.916.026.81
+
+Landwirtschaft
+
+7. Verordnung des EDI vom 23. November 2005 über die Kennzeichnung und
+Anpreisung von Lebensmitteln (LKV), zuletzt geändert am 13. Oktober 2010
+(AS 2010 4649).
+8. Verordnung des EDI vom 22. Juni 2007 über die in Lebensmitteln zulässigen
+Zusatzstoffe (Zusatzstoffverordnung, ZuV), zuletzt geändert am 11. Mai 2009
+(AS 2009 2047).
+9. Verordnung des EDI vom 26. Juni 1995 über Fremd- und Inhaltsstoffe in Lebensmitteln (Fremd- und Inhaltsstoffverordnung, FIV), zuletzt geändert am 16. Mai
+2011 (AS 2011 1985).
+10. Richtlinie 2007/45/EG des Europäischen Parlaments und des Rates vom
+5. September 2007 zur Festlegung von Nennfüllmengen für Erzeugnisse in Fertigpackungen, zur Aufhebung der Richtlinien 75/106/EWG und 80/232/EWG des Rates
+und zur Änderung der Richtlinie 76/211/EWG des Rates (ABl. L 2471 vom
+21.9.2007, S. 17).
+11. Verordnung (EG) Nr. 555/2008 der Kommission vom 27. Juni 2008 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates über die
+gemeinsame Marktorganisation für Wein hinsichtlich der Stützungsprogramme, des
+Handels mit Drittländern, des Produktionspotenzials und der Kontrollen im Weinsektor (ABl. L 170 vom 30.6.2008, S. 1), zuletzt geändert durch die Verordnung
+(EU) Nr. 772/2010 der Kommission vom 1. September 2010 (ABl. L 232 vom
+2.9.2010, S. 1).
+Die Verordnung gilt für die Zwecke dieses Anhangs mit folgenden Anpassungen:
+
+96
+
+a)
+
+Bei allen Einfuhren von Weinbauerzeugnissen mit Ursprung in der Schweiz
+in die Europäische Union ist ein Begleitpapier entsprechend dem Beschluss
+der Kommission vom 29. Dezember 2004 (ABl. L 4 vom 6.1.2005, S. 12)
+vorzulegen;
+
+b)
+
+dieses Begleitpapier ersetzt das Dokument VI1 gemäss der Verordnung (EG)
+Nr. 555/2008 der Kommission vom 27. Juni 2008 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates über die gemeinsame Marktorganisation für Wein hinsichtlich der Stützungsprogramme, des
+Handels mit Drittländern, des Produktionspotenzials und der Kontrollen im
+Weinsektor (ABl. L 170 vom 30.6.2008, S. 1), zuletzt geändert durch die
+Verordnung (EU) Nr. 772/2010 der Kommission vom 1. September 2010
+(ABl. L 232 vom 2.9.2010, S. 1);
+
+c)
+
+die in der Verordnung genannten Begriffe «Mitgliedstaat(en)» und «gemeinschaftliche und (oder) einzelstaatliche Vorschriften (Bestimmungen)» gelten
+ebenfalls für die Schweiz bzw. die schweizerischen Rechtsvorschriften;
+
+d)
+
+Weine mit Ursprung in der Schweiz, die Weinen mit geografischer Angabe
+gleichgestellt werden können und deren Gesamtsäuregehalt, ausgedrückt in
+Weinsäure, weniger als 3,5 g/l, aber mindestens 3 g/l beträgt, können eingeführt werden, wenn sie mit einer geografischen Angabe bezeichnet sind und
+zu mindestens 85 % aus Trauben einer oder mehrerer der nachstehenden
+Rebsorten gewonnen worden sind: Chasselas, Mueller-Thurgau, Sylvaner,
+Pinot noir oder Merlot.
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Begleitpapier(1) für die Beförderung von Weinbauerzeugnissen mit Ursprung in der
+Schweiz(2)
+1. Versender (Name und Anschrift)
+
+2. Bezugsnummer
+4. Zuständige schweizerische Behörde des Versandortes (Bezeichnung und Anschrift)
+
+3. Empfänger (Name und Anschrift)
+
+6. Versanddatum
+5. Beförderer und andere Angaben zur Beförderung
+
+7. Lieferort
+
+8. Bezeichnung des Erzeugnisses
+
+9. Menge
+
+10. Zusätzliche Angaben
+
+11. Los (Nummer)
+
+12. Bescheinigung (für bestimmte Weine)
+13. Angaben bei Ausfuhren von Offenwein
+
+Vorhandener Alkoholgehalt:
+
+Behandlungen:
+
+14. Kontrollvermerk der zuständigen EU-Behörde
+
+15. Firma des Unterzeichners (mit Telefonnummer)
+
+16. Name des Unterzeichners
+
+17. Ort, Datum
+
+18. Unterschrift
+
+(1)
+
+(2)
+
+Gemäss Anhang 7 Anlage 1 Buchstabe B Nummer 9 des Abkommens vom 21. Juni 1999
+zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft
+über den Handel mit landwirtschaftlichen Erzeugnissen.
+Für die Ausstellung dieses Dokuments gilt als Weinbauzone das gesamte Hoheitsgebiet
+der Schweizerischen Eidgenossenschaft.
+
+97
+
+0.916.026.81
+
+Landwirtschaft
+
+Anlage 4
+
+Geschützte Namen gemäss Artikel 5
+Teil A: Geschützte Namen von Weinbauerzeugnissen mit Ursprung
+in der Europäischen Union
+Belgien
+Weine mit geschützter Ursprungsbezeichnung
+Côtes de Sambre et Meuse
+Crémant de Wallonie
+Hagelandse wijn
+Haspengouwse Wijn
+Heuvellandse Wijn
+Vin mousseux de qualité de Wallonie
+Vlaamse mousserende kwaliteitswijn
+Weine mit geschützter geografischer Angabe
+Vin de pays des Jardins de Wallonie
+Vlaamse landwijn
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+appellation d’origine contrôlée
+
+g.U.
+
+Französisch
+
+gecontroleerde oorsprongsbenaming
+
+g.U.
+
+Niederländisch
+
+Vin de pays
+
+g.g.A
+
+Französisch
+
+Landwijn
+
+g.g.A
+
+Niederländisch
+
+Bulgarien
+Weine mit geschützter Ursprungsbezeichnung
+Асеновград, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Asenovgrad
+Болярово, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Bolyarovo
+
+98
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Брестник, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Brestnik
+Варна, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Varna
+Велики Преслав, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren
+geografischen Einheit
+Gleichwertige Angabe: Veliki Preslav
+Видин, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Vidin
+Враца, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Vratsa
+Върбица, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Varbitsa
+Долината на Струма, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Struma valley
+Драгоево, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Dragoevo
+Евксиноград, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren
+geografischen Einheit
+Gleichwertige Angabe: Evksinograd
+Ивайловград, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren
+geografischen Einheit
+Gleichwertige Angabe: Ivaylovgrad
+Карлово, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Karlovo
+Карнобат, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Karnobat
+Ловеч, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Lovech
+Лозицa, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Lozitsa
+99
+
+0.916.026.81
+
+Landwirtschaft
+
+Лом, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen
+Einheit
+Gleichwertige Angabe: Lom
+Любимец, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Lyubimets
+Лясковец, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Lyaskovets
+Мелник, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Melnik
+Монтана, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Montana
+Нова Загора, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Nova Zagora
+Нови Пазар, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Novi Pazar
+Ново село, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Novo Selo
+Оряховица, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Oryahovitsa
+Павликени, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Pavlikeni
+Пазарджик, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Pazardjik
+Перущица, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Perushtitsa
+Плевен, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Pleven
+Пловдив, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Plovdiv
+100
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Поморие, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Pomorie
+Русе, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen
+Einheit
+Gleichwertige Angabe: Ruse
+Сакар, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Sakar
+Сандански, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Sandanski
+Свищов, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Svishtov
+Септември, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Septemvri
+Славянци, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Slavyantsi
+Сливен, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Sliven
+Стамболово, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Stambolovo
+Стара Загора, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren
+geografischen Einheit
+Gleichwertige Angabe: Stara Zagora
+Сунгурларе, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Sungurlare
+Сухиндол, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Suhindol
+Търговище, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Targovishte
+Хан Крум, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Han Krum
+101
+
+0.916.026.81
+
+Landwirtschaft
+
+Хасково, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Haskovo
+Хисаря, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Hisarya
+Хърсово, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Harsovo
+Черноморски район, gegebenenfalls gefolgt von Южно Черноморие
+Gleichwertige Angabe: Southern Black Sea Coast
+Черноморски район – Северен, gegebenenfalls gefolgt von einer Teilregion
+und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Northen Black Sea Region
+Шивачево, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Shivachevo
+Шумен, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Shumen
+Ямбол, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Gleichwertige Angabe: Yambol
+Weine mit geschützter geografischer Angabe
+Дунавска равнина
+Gleichwertige Angabe: Danube Plain
+Тракийска низина
+Gleichwertige Angabe: Thracian Lowlands
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Благородно сладко вино (БСВ)
+
+g.U.
+
+Bulgarisch
+
+Гарантирано и контролирано
+наименование за произход (ГКНП)
+
+g.U.
+
+Bulgarisch
+
+Гарантирано наименование за
+произход (ГНП)
+
+g.U.
+
+Bulgarisch
+
+Pегионално вино
+
+g.g.A
+
+Bulgarisch
+
+(Regional wine)
+
+102
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Колекционно
+
+g.U.
+
+Bulgarisch
+
+g.U./g.g.A
+
+Bulgarisch
+
+g.g.A
+
+Bulgarisch
+
+g.U.
+
+Bulgarisch
+
+g.g.A
+
+Bulgarisch
+
+g.U./g.g.A
+
+Bulgarisch
+
+g.U.
+
+Bulgarisch
+
+g.U.
+
+Bulgarisch
+
+g.U.
+
+Bulgarisch
+
+(collection)
+Ново
+(young)
+Премиум
+(premium)
+Премиум оук, или първо зареждане в
+бъчва
+(premium oak)
+Премиум резерва
+(premium reserve)
+Резерва
+(reserve)
+Розенталер
+(Rosenthaler)
+Специална селекция
+(special selection)
+Специална резерва
+(special reserve)
+Tschechische Republik
+Weine mit geschützter Ursprungsbezeichnung
+Čechy, gegebenenfalls gefolgt von Litoměřická
+Čechy, gegebenenfalls gefolgt von Mělnická
+Morava, gegebenenfalls gefolgt von Mikulovská
+Morava, gegebenenfalls gefolgt von Slovácká
+Morava, gegebenenfalls gefolgt von Velkopavlovická
+Morava, gegebenenfalls gefolgt von Znojemská
+Weine mit geschützter geografischer Angabe
+České
+Moravské
+
+103
+
+0.916.026.81
+
+Landwirtschaft
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+aromatické jakostní šumivé víno
+stanovené oblasti
+
+g.U.
+
+Tschechisch
+
+aromatický sekt s.o.
+
+g.U.
+
+Tschechisch
+
+jakostní likérové víno
+
+g.U.
+
+Tschechisch
+
+jakostní perlivé víno
+
+g.U.
+
+Tschechisch
+
+jakostní šumivé víno stanovené oblasti
+
+g.U.
+
+Tschechisch
+
+jakostní víno
+
+g.U.
+
+Tschechisch
+
+jakostní víno odrůdové
+
+g.U.
+
+Tschechisch
+
+jakostní víno s přívlastkem
+
+g.U.
+
+Tschechisch
+
+jakostní víno známkové
+
+g.U.
+
+Tschechisch
+
+V.O.C
+
+g.U.
+
+Tschechisch
+
+víno originální certifikace
+
+g.U.
+
+Tschechisch
+
+víno s přívlastkem kabinetní víno
+
+g.U.
+
+Tschechisch
+
+víno s přívlastkem ledové víno
+
+g.U.
+
+Tschechisch
+
+víno s přívlastkem pozdní sběr
+
+g.U.
+
+Tschechisch
+
+víno s přívlastkem slámové víno
+
+g.U.
+
+Tschechisch
+
+víno s přívlastkem výběr z bobulí
+
+g.U.
+
+Tschechisch
+
+víno s přívlastkem výběr z cibéb
+
+g.U.
+
+Tschechisch
+
+víno s přívlastkem výběr z hroznů
+
+g.U.
+
+Tschechisch
+
+Víno origininální certifikace (VOC
+oder V.O.C.)
+
+g.g.A
+
+Tschechisch
+
+zemské víno
+
+g.g.A
+
+Tschechisch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Archivní víno
+
+g.U.
+
+Tschechisch
+
+Burčák
+
+g.U.
+
+Tschechisch
+
+Klaret
+
+g.U.
+
+Tschechisch
+
+Košer, Košer víno
+
+g.U.
+
+Tschechisch
+
+Labín
+
+g.U.
+
+Tschechisch
+
+Mladé víno
+
+g.U.
+
+Tschechisch
+
+Mešní víno
+
+g.U.
+
+Tschechisch
+
+Panenské víno, Panenská sklizeň
+
+g.U.
+
+Tschechisch
+
+104
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Pěstitelský sekt (*)
+
+g.U.
+
+Tschechisch
+
+Pozdní sběr
+
+g.U.
+
+Tschechisch
+
+Premium
+
+g.U.
+
+Tschechisch
+
+Rezerva
+
+g.U.
+
+Tschechisch
+
+Růžák, Ryšák
+
+g.U.
+
+Tschechisch
+
+Zrálo na kvasnicích, Krášleno na
+kvasnicích, Školeno na kvasnicích
+
+g.U.
+
+Tschechisch
+
+Deutschland
+Weine mit geschützter Ursprungsbezeichnung
+Ahr, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Baden, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Franken, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Hessische Bergstrasse, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Mittelrhein, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Mosel, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Nahe, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Pfalz, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Rheingau, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Rheinhessen, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Saale-Unstrut, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Sachsen, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Württemberg, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Weine mit geschützter geografischer Angabe
+Ahrtaler
+Badischer
+Bayerischer Bodensee
+Brandenburger
+Mosel
+Ruwer
+105
+
+0.916.026.81
+
+Landwirtschaft
+
+Saar
+Main
+Mecklenburger
+Mitteldeutscher
+Nahegauer
+Neckar
+Oberrhein
+Pfälzer
+Regensburger
+Rhein
+Rhein-Necker
+Rheinburgen
+Rheingauer
+Rheinischer
+Saarländischer
+Sächsischer
+Schleswig-Holsteinischer
+Schwäbischer
+Starkenburger
+Taubertäler
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Prädikatswein (Qualitätswein mit
+Prädikat(*)), gefolgt von
+
+g.U.
+
+Deutsch
+
+g.U.
+
+Deutsch
+
+– Kabinett
+– Spätlese
+– Auslese
+– Beerenauslese
+– Trockenbeerenauslese
+– Eiswein
+Qualitätswein, gegebenenfalls gefolgt
+von b.A.
+(Qualitätswein bestimmter
+Anbaugebiete)
+
+106
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Qualitätslikörwein, gegebenenfalls
+gefolgt von b.A. (Qualitätslikörwein
+bestimmter Anbaugebiete)
+
+g.U.
+
+Deutsch
+
+Qualitätsperlwein, gegebenenfalls
+gefolgt von b.A. (Qualitätsperlwein
+bestimmter Anbaugebiete)
+
+g.U.
+
+Deutsch
+
+Sekt b.A. (Sekt bestimmter
+Anbaugebiete)
+
+g.U.
+
+Deutsch
+
+Landwein
+
+g.g.A
+
+Deutsch
+
+Winzersekt
+
+g.U.
+
+Deutsch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Affentaler
+
+g.U.
+
+Deutsch
+
+Badisch Rotgold
+
+g.U.
+
+Deutsch
+
+Ehrentrudis
+
+g.U.
+
+Deutsch
+
+Hock
+
+g.U.
+
+Deutsch
+
+Klassik/Classic
+
+g.U.
+
+Deutsch
+
+Liebfrau(en)milch
+
+g.U.
+
+Deutsch
+
+Riesling-Hochgewächs
+
+g.U.
+
+Deutsch
+
+Schillerwein
+
+g.U.
+
+Deutsch
+
+Weissherbst
+
+g.U.
+
+Deutsch
+
+Griechenland
+Weine mit geschützter Ursprungsbezeichnung
+Αγχίαλος
+Gleichwertige Angabe: Anchialos
+Αμύνταιο
+Gleichwertige Angabe: Amynteo
+Αρχάνες
+Gleichwertige Angabe: Archanes
+Γουμένισσα
+Gleichwertige Angabe: Goumenissa
+Δαφνές
+Gleichwertige Angabe: Dafnes
+Ζίτσα
+Gleichwertige Angabe: Zitsa
+
+107
+
+0.916.026.81
+
+Λήμνος
+Gleichwertige Angabe: Lemnos
+Μαντινεία
+Gleichwertige Angabe: Mantinia
+Μαυροδάφνη Κεφαλληνίας
+Gleichwertige Angabe: Mavrodafne of Cephalonia
+Μαυροδάφνη Πατρών
+Gleichwertige Angabe: Mavrodaphne of Patras
+Μεσενικόλα
+Gleichwertige Angabe: Messenikola
+Μοσχάτος Κεφαλληνίας
+Gleichwertige Angabe: Cephalonia Muscatel
+Μοσχάτος Λήμνου
+Gleichwertige Angabe: Lemnos Muscatel
+Μοσχάτος Πατρών
+Gleichwertige Angabe: Patras Muscatel
+Μοσχάτος Ρίου Πατρών
+Gleichwertige Angabe: Rio Patron Muscatel
+Μοσχάτος Ρόδου
+Gleichwertige Angabe: Rhodes Muscatel
+Νάουσα
+Gleichwertige Angabe: Naoussa
+Νεμέα
+Gleichwertige Angabe: Nemea
+Πάρος
+Gleichwertige Angabe: Paros
+Πάτρα
+Gleichwertige Angabe: Patras
+Πεζά
+Gleichwertige Angabe: Peza
+Πλαγιές Μελίτωνα
+Gleichwertige Angabe: Cotes de Meliton
+Ραψάνη
+Gleichwertige Angabe: Rapsani
+Ρόδος
+Gleichwertige Angabe: Rhodes
+Ρομπόλα Κεφαλληνίας
+Gleichwertige Angabe: Robola of Cephalonia
+
+108
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Σάμος
+Gleichwertige Angabe: Samos
+Σαντορίνη
+Gleichwertige Angabe: Santorini
+Σητεία
+Gleichwertige Angabe: Sitia
+Weine mit geschützter geografischer Angabe
+Toπικός Οίνος Κω
+Gleichwertige Angabe: Regional wine of Κοs
+Toπικός Οίνος Μαγνησίας
+Gleichwertige Angabe: Regional wine of Magnissia
+Αιγαιοπελαγίτικος Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Aegean Sea
+Αττικός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Attiki-Attikos
+Αχαϊκός Tοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Αchaia
+Βερντέα Ονομασία κατά παράδοση Ζακύνθου
+Gleichwertige Angabe: Verdea Onomasia kata paradosi Zakinthou
+Ηπειρωτικός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Epirus-Epirotikos
+Ηρακλειώτικος Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Heraklion-Herakliotikos
+Θεσσαλικός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Thessalia-Thessalikos
+Θηβαϊκός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Thebes-Thivaikos
+Θρακικός Τοπικός Οίνος oder Τοπικός Οίνος Θράκης
+Gleichwertige Angabe: Regional wine of Thrace-Thrakikos oder Regional wine of
+Thrakis
+Ισμαρικός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Ismaros-Ismarikos
+Κορινθιακός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Korinthos-Korinthiakos
+Κρητικός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Crete-Kritikos
+Λακωνικός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Lakonia-Lakonikos
+
+109
+
+0.916.026.81
+
+Landwirtschaft
+
+Μακεδονικός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Macedonia-Macedonikos
+Μεσημβριώτικος Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Nea Messimvria
+Μεσσηνιακός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Messinia-Messiniakos
+Μετσοβίτικος Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Metsovo-Metsovitikos
+Μονεμβάσιος Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Monemvasia-Monemvasios
+Παιανίτικος Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Peanea
+Παλληνιώτικος Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Pallini-Palliniotikos
+Πελοποννησιακός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Peloponnese-Peloponnesiakos
+Ρετσίνα Αττικής, auch ergänzt durch den Namen einer kleineren geografischen
+Einheit
+Gleichwertige Angabe: Retsina of Attiki
+Ρετσίνα Βοιωτίας, auch ergänzt durch den Namen einer kleineren geografischen
+Einheit
+Gleichwertige Angabe: Retsina of Viotia
+Ρετσίνα Γιάλτρων, auch ergänzt durch Evvia
+Gleichwertige Angabe: Retsina of Gialtra
+Ρετσίνα Ευβοίας, auch ergänzt durch den Namen einer kleineren geografischen
+Einheit
+Gleichwertige Angabe: Retsina of Evvia
+Ρετσίνα Θηβών, auch ergänzt durch Viotia
+Gleichwertige Angabe: Retsina of Thebes
+Ρετσίνα Καρύστου, auch ergänzt durch Evvia
+Gleichwertige Angabe: Retsina of Karystos
+Ρετσίνα Κρωπίας oder Ρετσίνα Κορωπίου, auch ergänzt durch Attika
+Gleichwertige Angabe: Retsina of Kropia oder Retsina of Koropi
+Ρετσίνα Μαρκοπούλου, auch ergänzt durch Attika
+Gleichwertige Angabe: Retsina of Markopoulo
+Ρετσίνα Μεγάρων, auch ergänzt durch Attika
+Gleichwertige Angabe: Retsina of Megara
+Ρετσίνα Μεσογείων, auch ergänzt durch Attika
+Gleichwertige Angabe: Retsina of Mesogia
+
+110
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Ρετσίνα Παιανίας oder Ρετσίνα Λιοπεσίου, auch ergänzt durch Attika
+Gleichwertige Angabe: Retsina of Peania oder Retsina of Liopesi
+Ρετσίνα Παλλήνης, auch ergänzt durch Attika
+Gleichwertige Angabe: Retsina of Pallini
+Ρετσίνα Πικερμίου, auch ergänzt durch Attika
+Gleichwertige Angabe: Retsina of Pikermi
+Ρετσίνα Σπάτων, auch ergänzt durch Attika
+Gleichwertige Angabe: Retsina of Spata
+Ρετσίνα Χαλκίδας, auch ergänzt durch Evvia
+Gleichwertige Angabe: Retsina of Halkida
+Συριανός Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Syros-Syrianos
+Τοπικός Οίνος Αβδήρων
+Gleichwertige Angabe: Regional wine of Avdira
+Τοπικός Οίνος Αγίου Όρους, Αγιορείτικος Τοπικός Οίνος
+Gleichwertige Angabe: Regional wine of Mount Athos - Regional wine of Holly
+Mountain
+Τοπικός Οίνος Αγοράς
+Gleichwertige Angabe: Regional wine of Agora
+Τοπικός Οίνος Αδριανής
+Gleichwertige Angabe: Regional wine of Adriani
+Τοπικός Οίνος Αναβύσσου
+Gleichwertige Angabe: Regional wine of Anavyssos
+Τοπικός Οίνος Αργολίδας
+Gleichwertige Angabe: Regional wine of Argolida
+Τοπικός Οίνος Αρκαδίας
+Gleichwertige Angabe: Regional wine of Arkadia
+Τοπικός Οίνος Βελβεντού
+Gleichwertige Angabe: Regional wine of Velventos
+Τοπικός Οίνος Βίλιτσας
+Gleichwertige Angabe: Regional wine of Vilitsa
+Τοπικός Οίνος Γερανείων
+Gleichwertige Angabe: Regional wine of Gerania
+Τοπικός Οίνος Γρεβενών
+Gleichwertige Angabe: Regional wine of Grevena
+Τοπικός Οίνος Δράμας
+Gleichwertige Angabe: Regional wine of Drama
+Τοπικός Οίνος Δωδεκανήσου
+Gleichwertige Angabe: Regional wine of Dodekanese
+
+111
+
+0.916.026.81
+
+Τοπικός Οίνος Επανομής
+Gleichwertige Angabe: Regional wine of Epanomi
+Τοπικός Οίνος Εύβοιας
+Gleichwertige Angabe: Regional wine of Evvia
+Τοπικός Οίνος Ηλιείας
+Gleichwertige Angabe: Regional wine of Ilia
+Τοπικός Οίνος Ημαθίας
+Gleichwertige Angabe: Regional wine of Imathia
+Τοπικός Οίνος Θαψανών
+Gleichwertige Angabe: Regional wine of Thapsana
+Τοπικός Οίνος Θεσσαλονίκης
+Gleichwertige Angabe: Regional wine of Thessaloniki
+Τοπικός Οίνος Ικαρίας
+Gleichwertige Angabe: Regional wine of Ikaria
+Τοπικός Οίνος Ιλίου
+Gleichwertige Angabe: Regional wine of Ilion
+Τοπικός Οίνος Ιωαννίνων
+Gleichwertige Angabe: Regional wine of Ioannina
+Τοπικός Οίνος Καρδίτσας
+Gleichwertige Angabe: Regional wine of Karditsa
+Τοπικός Οίνος Καρύστου
+Gleichwertige Angabe: Regional wine of Karystos
+Τοπικός Οίνος Καστοριάς
+Gleichwertige Angabe: Regional wine of Kastoria
+Τοπικός Οίνος Κέρκυρας
+Gleichwertige Angabe: Regional wine of Corfu
+Τοπικός Οίνος Κισάμου
+Gleichwertige Angabe: Regional wine of Kissamos
+Τοπικός Οίνος Κλημέντι
+Gleichwertige Angabe: Regional wine of Klimenti
+Τοπικός Οίνος Κοζάνης
+Gleichwertige Angabe: Regional wine of Kozani
+Τοπικός Οίνος Κοιλάδας Αταλάντης
+Gleichwertige Angabe: Regional wine of Valley of Atalanti
+Τοπικός Οίνος Κορωπίου
+Gleichwertige Angabe: Regional wine of Koropi
+Τοπικός Οίνος Κρανιάς
+Gleichwertige Angabe: Regional wine of Krania
+
+112
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Τοπικός Οίνος Κραννώνος
+Gleichwertige Angabe: Regional wine of Krannona
+Τοπικός Οίνος Κυκλάδων
+Gleichwertige Angabe: Regional wine of Cyclades
+Τοπικός Οίνος Λασιθίου
+Gleichwertige Angabe: Regional wine of Lasithi
+Τοπικός Οίνος Λετρίνων
+Gleichwertige Angabe: Regional wine of Letrines
+Τοπικός Οίνος Λευκάδας
+Gleichwertige Angabe: Regional wine of Lefkada
+Τοπικός Οίνος Ληλάντιου Πεδίου
+Gleichwertige Angabe: Regional wine of Lilantio Pedio
+Τοπικός Οίνος Μαντζαβινάτων
+Gleichwertige Angabe: Regional wine of Mantzavinata
+Τοπικός Οίνος Μαρκόπουλου
+Gleichwertige Angabe: Regional wine of Markopoulo
+Τοπικός Οίνος Μαρτίνου
+Gleichwertige Angabe: Regional wine of Μartino
+Τοπικός Οίνος Μεταξάτων
+Gleichwertige Angabe: Regional wine of Metaxata
+Τοπικός Οίνος Μετεώρων
+Gleichwertige Angabe: Regional wine of Meteora
+Τοπικός Οίνος Οπούντια Λοκρίδος
+Gleichwertige Angabe: Regional wine of Opountia Lokridos
+Τοπικός Οίνος Παγγαίου
+Gleichwertige Angabe: Regional wine of Pangeon
+Τοπικός Οίνος Παρνασσού
+Gleichwertige Angabe: Regional wine of Parnasos
+Τοπικός Οίνος Πέλλας
+Gleichwertige Angabe: Regional wine of Pella
+Τοπικός Οίνος Πιερίας
+Gleichwertige Angabe: Regional wine of Pieria
+Τοπικός Οίνος Πισάτιδος
+Gleichwertige Angabe: Regional wine of Pisatis
+Τοπικός Οίνος Πλαγιές Αιγιαλείας
+Gleichwertige Angabe: Regional wine of Slopes of Egialia
+Τοπικός Οίνος Πλαγιές Αμπέλου
+Gleichwertige Angabe: Regional wine of Slopes of Ambelos
+
+113
+
+0.916.026.81
+
+Τοπικός Οίνος Πλαγιές Βερτίσκου
+Gleichwertige Angabe: Regional wine of Slopes of Vertiskos
+Τοπικός Οίνος Πλαγίες Πάικου
+Gleichwertige Angabe: Regional wine of Slopes of Paiko
+Τοπικός Οίνος Πλαγιές του Αίνου
+Gleichwertige Angabe: Regional wine of Slopes of Enos
+Τοπικός Οίνος Πλαγιών Κιθαιρώνα
+Gleichwertige Angabe: Regional wine of Slopes of Kitherona
+Τοπικός Οίνος Πλαγιών Κνημίδος
+Gleichwertige Angabe: Regional wine of Slopes of Knimida
+Τοπικός Οίνος Πλαγιών Πάρνηθας
+Gleichwertige Angabe: Regional wine of Slopes of Parnitha
+Τοπικός Οίνος Πλαγιών Πεντελικού
+Gleichwertige Angabe: Regional wine of Slopes of Pendeliko
+Τοπικός Οίνος Πλαγιών Πετρωτού
+Gleichwertige Angabe: Regional wine of Slopes of Petroto
+Τοπικός Οίνος Πυλίας
+Gleichwertige Angabe: Regional wine of Pylia
+Τοπικός Οίνος Ριτσώνας
+Gleichwertige Angabe: Regional wine of Ritsona
+Τοπικός Οίνος Σερρών
+Gleichwertige Angabe: Regional wine of Serres
+Τοπικός Οίνος Σιάτιστας
+Gleichwertige Angabe: Regional wine of Siatista
+Τοπικός Οίνος Σιθωνίας
+Gleichwertige Angabe: Regional wine of Sithonia
+Τοπικός Οίνος Σπάτων
+Gleichwertige Angabe: Regional wine of Spata
+Τοπικός Οίνος Στερεάς Ελλάδας
+Gleichwertige Angabe: Regional wine of Sterea Ellada
+Τοπικός Οίνος Τεγέας
+Gleichwertige Angabe: Regional wine of Tegea
+Τοπικός Οίνος Τριφυλίας
+Gleichwertige Angabe: Regional wine of Trifilia
+Τοπικός Οίνος Τυρνάβου
+Gleichwertige Angabe: Regional wine of Tyrnavos
+Τοπικός Οίνος Φλώρινας
+Gleichwertige Angabe: Regional wine of Florina
+
+114
+
+Landwirtschaft
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Τοπικός Οίνος Χαλικούνας
+Gleichwertige Angabe: Regional wine of Halikouna
+Τοπικός Οίνος Χαλκιδικής
+Gleichwertige Angabe: Regional wine of Halkidiki
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Ονομασία Προέλευσης Ανωτέρας
+Ποιότητας (ΟΠΑΠ)
+(appellation d’origine de qualité
+supérieure)
+
+g.U.
+
+Griechisch
+
+Ονομασία Προέλευσης Ελεγχόμενη
+(ΟΠΕ)
+(appellation d’origine contrôlée)
+
+g.U.
+
+Griechisch
+
+Οίνος γλυκός φυσικός
+(vin doux naturel)
+
+g.U.
+
+Griechisch
+
+Οίνος φυσικώς γλυκύς
+(vin naturellement doux)
+
+g.U.
+
+Griechisch
+
+ονομασία κατά παράδοση (appellation
+traditionnelle)
+
+g.g.A
+
+Griechisch
+
+τοπικός οίνος
+(vin de pays)
+
+g.g.A
+
+Griechisch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Αγρέπαυλη
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+g.g.A
+
+Griechisch
+
+g.U.
+
+Griechisch
+
+g.U.
+
+Griechisch
+
+(Agrepavlis)
+Αμπέλι
+(Ampeli)
+Αμπελώνας(ες)
+(Ampelonas (-ès))
+Αρχοντικό
+(Archontiko)
+Κάβα
+(Cava)
+Από διαλεκτούς αμπελώνες
+(Grand Cru)
+Ειδικά Επιλεγμένος
+(Grande réserve)
+115
+
+0.916.026.81
+
+Κάστρο
+
+Landwirtschaft
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+g.U.
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+g.U.
+
+Griechisch
+
+g.U.
+
+Griechisch
+
+g.g.A
+
+Griechisch
+
+g.U.
+
+Lateinisch
+
+(Kastro)
+Κτήμα
+(Ktima)
+Λιαστός
+(Liastos)
+Μετόχι
+(Metochi)
+Μοναστήρι
+(Monastiri)
+Νάμα
+(Nama)
+Νυχτέρι
+(Nychteri)
+Ορεινό κτήμα
+(Orino Ktima)
+Ορεινός αμπελώνας
+(Orinos Ampelonas)
+Πύργος
+(Pyrgos)
+Επιλογή ή Επιλεγμένος
+(Réserve)
+Παλαιωθείς επιλεγμένος
+(Vieille réserve)
+Βερντέα
+(Verntea)
+Vinsanto
+Spanien
+Weine mit geschützter Ursprungsbezeichnung
+Abona
+Alella
+Alicante, gegebenenfalls gefolgt von Marina Alta
+Almansa
+116
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Arabako Txakolina
+Gleichwertige Angabe: Txakolí de Álava
+Arlanza
+Arribes
+Bierzo
+Binissalem
+Bizkaiko Txakolina
+Gleichwertige Angabe: Chacolí de Bizkaia
+Bullas
+Calatayud
+Campo de Borja
+Campo de la Guardia
+Cangas
+Cariñena
+Cataluña
+Cava
+Chacolí de Bizkaia
+Gleichwertige Angabe: Bizkaiko Txakolina
+Chacolí de Getaria
+Gleichwertige Angabe: Getariako Txakolina
+Cigales
+Conca de Barberá
+Condado de Huelva
+Costers del Segre, gegebenenfalls gefolgt von Artesa
+Costers del Segre, gegebenenfalls gefolgt von Les Garrigues
+Costers del Segre, gegebenenfalls gefolgt von Raimat
+Costers del Segre, gegebenenfalls gefolgt von Valls de Riu Corb
+Dehesa del Carrizal
+Dominio de Valdepusa
+El Hierro
+Empordà
+Finca Élez
+Getariako Txakolina
+Gleichwertige Angabe: Chacolí de Getaria
+Gran Canaria
+117
+
+0.916.026.81
+
+Granada
+Guijoso
+Jerez-Xérès-Sherry
+Jumilla
+La Gomera
+La Mancha
+La Palma, gegebenenfalls gefolgt von Fuencaliente
+La Palma, gegebenenfalls gefolgt von Hoyo de Mazo
+La Palma, gegebenenfalls gefolgt von Norte de la Palma
+Lanzarote
+Lebrija
+Málaga
+Manchuela
+Manzanilla Sanlúcar de Barrameda
+Gleichwertige Angabe: Manzanilla
+Méntrida
+Mondéjar
+Monterrei, gegebenenfalls gefolgt von Ladera de Monterrei
+Monterrei, gegebenenfalls gefolgt von Val de Monterrei
+Montilla-Moriles
+Montsant
+Navarra, gegebenenfalls gefolgt von Baja Montaña
+Navarra, gegebenenfalls gefolgt von Ribera Alta
+Navarra, gegebenenfalls gefolgt von Ribera Baja
+Navarra, gegebenenfalls gefolgt von Tierra Estella
+Navarra, gegebenenfalls gefolgt von Valdizarbe
+Pago de Arínzano
+Gleichwertige Angabe: Vino de pago de Arinzano
+Pago de Otazu
+Pago Florentino
+Penedés
+Pla de Bages
+Pla i Llevant
+Prado de Irache
+
+118
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Priorat
+Rías Baixas, gegebenenfalls gefolgt von Condado do Tea
+Rías Baixas, gegebenenfalls gefolgt von O Rosal
+Rías Baixas, gegebenenfalls gefolgt von Ribeira do Ulla
+Rías Baixas, gegebenenfalls gefolgt von Soutomaior
+Rías Baixas, gegebenenfalls gefolgt von Val do Salnés
+Ribeira Sacra, gegebenenfalls gefolgt von Amandi
+Ribeira Sacra, gegebenenfalls gefolgt von Chantada
+Ribeira Sacra, gegebenenfalls gefolgt von Quiroga-Bibei
+Ribeira Sacra, gegebenenfalls gefolgt von Ribeiras do Miño
+Ribeira Sacra, gegebenenfalls gefolgt von Ribeiras do Sil
+Ribeiro
+Ribera del Duero
+Ribera del Guadiana, gegebenenfalls gefolgt von Cañamero
+Ribera del Guadiana, gegebenenfalls gefolgt von Matanegra
+Ribera del Guadiana, gegebenenfalls gefolgt von Montánchez
+Ribera del Guadiana, gegebenenfalls gefolgt von Ribera Alta
+Ribera del Guadiana, gegebenenfalls gefolgt von Ribera Baja
+Ribera del Guadiana, gegebenenfalls gefolgt von Tierra de Barros
+Ribera del Júcar
+Rioja, gegebenenfalls gefolgt von Rioja Alavesa
+Rioja, gegebenenfalls gefolgt von Rioja Alta
+Rioja, gegebenenfalls gefolgt von Rioja Baja
+Rueda
+Sierras de Málaga, gegebenenfalls gefolgt von Serranía de Ronda
+Somontano
+Tacoronte-Acentejo
+Tarragona
+Terra Alta
+Tierra de León
+Tierra del Vino de Zamora
+Toro
+Txakolí de Álava
+Gleichwertige Angabe: Arabako Txakolina
+119
+
+0.916.026.81
+
+Landwirtschaft
+
+Uclés
+Utiel-Requena
+Valdeorras
+Valdepeñas
+Valencia, gegebenenfalls gefolgt von Alto Turia
+Valencia, gegebenenfalls gefolgt von Clariano
+Valencia, gegebenenfalls gefolgt von Moscatel de Valencia
+Valencia, gegebenenfalls gefolgt von Valentino
+Valle de Güímar
+Valle de la Orotava
+Valles de Benavente
+Valtiendas
+Vinos de Madrid, gegebenenfalls gefolgt von Arganda
+Vinos de Madrid, gegebenenfalls gefolgt von Navalcarnero
+Vinos de Madrid, gegebenenfalls gefolgt von San Martín de Valdeiglesias
+Ycoden-Daute-Isora
+Yecla
+Weine mit geschützter geografischer Angabe
+3 Riberas
+Abanilla
+Altiplano de Sierra Nevada
+Bailén
+Bajo Aragón
+Barbanza e Iria
+Betanzos
+Cádiz
+Campo de Cartagena
+Castelló
+Castilla
+Castilla y León
+Contraviesa-Alpujarra
+Córdoba
+Costa de Cantabria
+
+120
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Cumbres del Guadalfeo
+Desierto de Almería
+El Terrerazo
+Extremadura
+Formentera
+Ibiza
+Illes Balears
+Isla de Menorca
+Laujar-Alpujarra
+Lederas del Genil
+Liébana
+Los Palacios
+Mallorca
+Murcia
+Norte de Almería
+Ribera del Andarax
+Ribera del Gállego-Cinco Villas
+Ribera del Jiloca
+Ribera del Queiles
+Serra de Tramuntana-Costa Nord
+Sierra Norte de Sevilla
+Sierra Sur de Jaén
+Sierras de Las Estancias y Los Filabres
+Torreperogil
+Valdejalón
+Valle del Cinca
+Valle del Miño-Ourense
+Valles de Sadacia
+Villaviciosa de Córdoba
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+D.O
+
+g.U.
+
+Spanisch
+
+D.O.Ca
+
+g.U.
+
+Spanisch
+
+Denominacion de origen
+
+g.U.
+
+Spanisch
+121
+
+0.916.026.81
+
+Landwirtschaft
+
+Denominacion de origen calificada
+
+g.U.
+
+Spanisch
+
+vino de calidad con indicación
+geográfica
+
+g.U.
+
+Spanisch
+
+vino de pago
+
+g.U.
+
+Spanisch
+
+vino de pago calificado
+
+g.U.
+
+Spanisch
+
+Vino dulce natural
+
+g.U.
+
+Spanisch
+
+Vino generoso
+
+g.U.
+
+Spanisch
+
+Vino generoso de licor
+
+g.U.
+
+Spanisch
+
+Vino de la Tierra
+
+g.g.A
+
+Spanisch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Amontillado
+
+g.U.
+
+Spanisch
+
+Añejo
+
+g.U./g.g.A
+
+Spanisch
+
+Chacolí-Txakolina
+
+g.U.
+
+Spanisch
+
+Clásico
+
+g.U.
+
+Spanisch
+
+Cream
+
+g.U.
+
+Spanisch
+
+Criadera
+
+g.U.
+
+Spanisch
+
+Criaderas y Soleras
+
+g.U.
+
+Spanisch
+
+Crianza
+
+g.U.
+
+Spanisch
+
+Dorado
+
+g.U.
+
+Spanisch
+
+Fino
+
+g.U.
+
+Spanisch
+
+Fondillón
+
+g.U.
+
+Spanisch
+
+Gran reserva
+
+g.U.
+
+Spanisch
+
+Lágrima
+
+g.U.
+
+Spanisch
+
+Noble
+
+g.U./g.g.A
+
+Spanisch
+
+Oloroso
+
+g.U.
+
+Spanisch
+
+Pajarete
+
+g.U.
+
+Spanisch
+
+Pálido
+
+g.U.
+
+Spanisch
+
+Palo Cortado
+
+g.U.
+
+Spanisch
+
+Primero de Cosecha
+
+g.U.
+
+Spanisch
+
+Rancio
+
+g.U.
+
+Spanisch
+
+Raya
+
+g.U.
+
+Spanisch
+
+Reserva
+
+g.U.
+
+Spanisch
+
+Sobremadre
+
+g.U.
+
+Spanisch
+
+122
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Solera
+
+g.U.
+
+Spanisch
+
+Superior
+
+g.U.
+
+Spanisch
+
+Trasañejo
+
+g.U.
+
+Spanisch
+
+Vino Maestro
+
+g.U.
+
+Spanisch
+
+Vendimia Inicial
+
+g.U.
+
+Spanisch
+
+Viejo
+
+g.U./g.g.A
+
+Spanisch
+
+Vino de Tea
+
+g.U.
+
+Spanisch
+
+Frankreich
+Weine mit geschützter Ursprungsbezeichnung
+Ajaccio
+Aloxe-Corton
+Alsace, gegebenenfalls gefolgt vom Namen einer Rebsorte und/oder vom Namen
+einer kleineren geografischen Einheit
+Gleichwertige Angabe: Vin d’Alsace
+Alsace Grand Cru, unter Voranstellung von Rosacker
+Alsace Grand Cru, gefolgt von Altenberg de Bergbieten
+Alsace Grand Cru, gefolgt von Altenberg de Bergheim
+Alsace Grand Cru, gefolgt von Altenberg de Wolxheim
+Alsace Grand Cru, gefolgt von Brand
+Alsace Grand Cru, gefolgt von Bruderthal
+Alsace Grand Cru, gefolgt von Eichberg
+Alsace Grand Cru, gefolgt von Engelberg
+Alsace Grand Cru, gefolgt von Florimont
+Alsace Grand Cru, gefolgt von Frankstein
+Alsace Grand Cru, gefolgt von Froehn
+Alsace Grand Cru, gefolgt von Furstentum
+Alsace Grand Cru, gefolgt von Geisberg
+Alsace Grand Cru, gefolgt von Gloeckelberg
+Alsace Grand Cru, gefolgt von Goldert
+Alsace Grand Cru, gefolgt von Hatschbourg
+Alsace Grand Cru, gefolgt von Hengst
+Alsace Grand Cru, gefolgt von Kanzlerberg
+Alsace Grand Cru, gefolgt von Kastelberg
+123
+
+0.916.026.81
+
+Alsace Grand Cru, gefolgt von Kessler
+Alsace Grand Cru, gefolgt von Kirchberg de Barr
+Alsace Grand Cru, gefolgt von Kirchberg de Ribeauvillé
+Alsace Grand Cru, gefolgt von Kitterlé
+Alsace Grand Cru, gefolgt von Mambourg
+Alsace Grand Cru, gefolgt von Mandelberg
+Alsace Grand Cru, gefolgt von Marckrain
+Alsace Grand Cru, gefolgt von Moenchberg
+Alsace Grand Cru, gefolgt von Muenchberg
+Alsace Grand Cru, gefolgt von Ollwiller
+Alsace Grand Cru, gefolgt von Osterberg
+Alsace Grand Cru, gefolgt von Pfersigberg
+Alsace Grand Cru, gefolgt von Pfingstberg
+Alsace Grand Cru, gefolgt von Praelatenberg
+Alsace Grand Cru, gefolgt von Rangen
+Alsace Grand Cru, gefolgt von Saering
+Alsace Grand Cru, gefolgt von Schlossberg
+Alsace Grand Cru, gefolgt von Schoenenbourg
+Alsace Grand Cru, gefolgt von Sommerberg
+Alsace Grand Cru, gefolgt von Sonnenglanz
+Alsace Grand Cru, gefolgt von Spiegel
+Alsace Grand Cru, gefolgt von Sporen
+Alsace Grand Cru, gefolgt von Steinen
+Alsace Grand Cru, gefolgt von Steingrubler
+Alsace Grand Cru, gefolgt von Steinklotz
+Alsace Grand Cru, gefolgt von Vorbourg
+Alsace Grand Cru, gefolgt von Wiebelsberg
+Alsace Grand Cru, gefolgt von Wineck-Schlossberg
+Alsace Grand Cru, gefolgt von Winzenberg
+Alsace Grand Cru, gefolgt von Zinnkoepflé
+Alsace Grand Cru, gefolgt von Zotzenberg
+Anjou, gegebenenfalls gefolgt von Val de Loire
+Anjou Coteaux de la Loire, gegebenenfalls gefolgt von Val de Loire
+Anjou-Villages Brissac, gegebenenfalls gefolgt von Val de Loire
+124
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Arbois, gegebenenfalls gefolgt von Pupillin, gegebenenfalls gefolgt von «mousseux»
+Auxey-Duresses, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de
+Beaune-Villages»
+Bandol
+Gleichwertige Angabe: Vin de Bandol
+Banyuls, gegebenenfalls gefolgt von «Grand Cru» und/oder «Rancio»
+Barsac
+Bâtard-Montrachet
+Béarn, gegebenenfalls gefolgt von Bellocq
+Beaujolais, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit, gegebenenfalls gefolgt von «Villages», gegebenenfalls gefolgt von «Supérieur»
+Beaune
+Bellet
+Gleichwertige Angabe: Vin de Bellet
+Bergerac, gegebenenfalls gefolgt von «sec»
+Bienvenues-Bâtard-Montrachet
+Blagny, gegebenenfalls gefolgt von Côte de Beaune/Côte de Beaune-Villages
+Blanquette de Limoux
+Blanquette méthode ancestrale
+Blaye
+Bonnes-mares
+Bonnezeaux, gegebenenfalls gefolgt von Val de Loire
+Bordeaux, gegebenenfalls gefolgt von «Clairet», «Rosé», «Mousseux» oder
+«supérieur»
+Bordeaux Côtes de Francs
+Bordeaux Haut-Benauge
+Bourg
+Gleichwertige Angabe: Côtes de Bourg/Bourgeais
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Chitry
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Côte Chalonnaise
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Côte Saint-Jacques
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Côtes d’Auxerre
+
+125
+
+0.916.026.81
+
+Landwirtschaft
+
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Côtes du Couchois
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Coulanges-la-Vineuse
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Épineuil
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Hautes Côtes de Beaune
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Hautes Côtes de Nuits
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit La Chapelle Notre-Dame
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Le Chapitre
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Montrecul/Montre-cul/En Montre-Cul
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé» oder dem Namen der
+kleineren geografischen Einheit Vézelay
+Bourgogne, gegebenenfalls gefolgt von «Clairet», «Rosé», «ordinaire» oder «grand
+ordinaire»
+Bourgogne aligoté
+Bourgogne passe-tout-grains
+Bourgueil
+Bouzeron
+Brouilly
+Bugey, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit,
+gegebenenfalls unter Voranstellung von «Vins du», «Mousseux du», «Pétillant»
+oder «Roussette du», oder gegebenenfalls gefolgt von «Mousseux» oder «Pétillant»,
+gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Buzet
+Cabardès
+Cabernet d’Anjou, gegebenenfalls gefolgt von Val de Loire
+Cabernet de Saumur, gegebenenfalls gefolgt von Val de Loire
+Cadillac
+Cahors
+Cassis
+Cérons
+
+126
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Chablis, gegebenenfalls gefolgt von Beauroy, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Berdiot, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Beugnons
+Chablis, gegebenenfalls gefolgt von Butteaux, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Chapelot, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Chatains, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Chaume de Talvat, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Côte de Bréchain, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Côte de Cuissy
+Chablis, gegebenenfalls gefolgt von Côte de Fontenay, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Côte de Jouan, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Côte de Léchet, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Côte de Savant, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Côte de Vaubarousse, gegebenenfalls gefolgt
+von «premier cru»
+Chablis, gegebenenfalls gefolgt von Côte des Prés Girots, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Forêts, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Fourchaume, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von L’Homme mort, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Les Beauregards, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Les Épinottes, gegebenenfalls gefolgt von
+«premier cru»
+
+127
+
+0.916.026.81
+
+Landwirtschaft
+
+Chablis, gegebenenfalls gefolgt von Les Fourneaux, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Les Lys, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Mélinots, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Mont de Milieu, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Montée de Tonnerre
+Chablis, gegebenenfalls gefolgt von Montmains, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Morein, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Pied d’Aloup, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Roncières, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Sécher, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Troesmes, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Vaillons, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Vau de Vey, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Vau Ligneau, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Vaucoupin, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Vaugiraut, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Vaulorent, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Vaupulent, gegebenenfalls gefolgt von «premier
+cru»
+Chablis, gegebenenfalls gefolgt von Vaux-Ragons, gegebenenfalls gefolgt von
+«premier cru»
+Chablis, gegebenenfalls gefolgt von Vosgros, gegebenenfalls gefolgt von «premier
+cru»
+128
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Chablis
+Chablis grand cru, gegebenenfalls gefolgt von Blanchot
+Chablis grand cru, gegebenenfalls gefolgt von Bougros
+Chablis grand cru, gegebenenfalls gefolgt von Grenouilles
+Chablis grand cru, gegebenenfalls gefolgt von Les Clos
+Chablis grand cru, gegebenenfalls gefolgt von Preuses
+Chablis grand cru, gegebenenfalls gefolgt von Valmur
+Chablis grand cru, gegebenenfalls gefolgt von Vaudésir
+Chambertin
+Chambertin-Clos-de-Bèze
+Chambolle-Musigny
+Champagne
+Chapelle-Chambertin
+Charlemagne
+Charmes-Chambertin
+Chassagne-Montrachet, gegebenenfalls gefolgt von Côte de Beaune/Côtes de
+Beaune-Villages
+Château Grillet
+Château-Chalon
+Châteaumeillant
+Châteauneuf-du-Pape
+Châtillon-en-Diois
+Chaume – Premier Cru des coteaux du Layon
+Chenas
+Chevalier-Montrachet
+Cheverny
+Chinon
+Chiroubles
+Chorey-les-Beaune, gegebenenfalls gefolgt von Côte de Beaune/Côte de BeauneVillages
+Clairette de Bellegarde
+Clairette de Die
+Clairette de Languedoc, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Clos de la Roche
+129
+
+0.916.026.81
+
+Landwirtschaft
+
+Clos de Tart
+Clos de Vougeot
+Clos des Lambrays
+Clos Saint-Denis
+Collioure
+Condrieu
+Corbières
+Cornas
+Corse, gegebenenfalls unter Voranstellung von «Vin de»
+Corse, gegebenenfalls gefolgt von Calvi, gegebenenfalls unter Voranstellung von
+«Vin de»
+Corse, gegebenenfalls gefolgt von Coteaux du Cap Corse, gegebenenfalls unter
+Voranstellung von «Vin de»
+Corse, gegebenenfalls gefolgt von Figari, gegebenenfalls unter Voranstellung von
+«Vin de»
+Corse, gegebenenfalls gefolgt von Porto-Vecchio, gegebenenfalls unter Voranstellung von «Vin de»
+Corse, gegebenenfalls gefolgt von Sartène, gegebenenfalls unter Voranstellung von
+«Vin de»
+Corton
+Corton-Charlemagne
+Costières de Nîmes
+Côte de Beaune unter Voranstellung des Namens einer kleineren geografischen
+Einheit
+Côte de Beaune-Villages
+Côte de Brouilly
+Côte de Nuits-villages
+Côte roannaise
+Côte Rôtie
+Coteaux champenois, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Coteaux d’Aix-en-Provence
+Coteaux d’Ancenis, gefolgt vom Namen der Rebsorte
+Coteaux de Die
+Coteaux de l’Aubance, gegebenenfalls gefolgt von Val de Loire
+Coteaux de Pierrevert
+130
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Coteaux de Saumur, gegebenenfalls gefolgt von Val de Loire
+Coteaux du Giennois
+Coteaux du Languedoc, gegebenenfalls gefolgt von Cabrières
+Coteaux du Languedoc, gegebenenfalls gefolgt von Coteaux de la Méjanelle/
+La Méjanelle
+Coteaux du Languedoc, gegebenenfalls gefolgt von Coteaux de Saint-Christol/
+Saint-Christol
+Coteaux du Languedoc, gegebenenfalls gefolgt von Coteaux de Vérargues/Vérargues
+Coteaux du Languedoc, gegebenenfalls gefolgt von Montpeyroux
+Coteaux du Languedoc, gegebenenfalls gefolgt von Quatourze
+Coteaux du Languedoc, gegebenenfalls gefolgt von Saint-Drézéry
+Coteaux du Languedoc, gegebenenfalls gefolgt von Saint-Georges-d’Orques
+Coteaux du Languedoc, gegebenenfalls gefolgt von Saint-Saturnin
+Coteaux du Languedoc, gegebenenfalls gefolgt von Pic-Saint-Loup
+Coteaux du Layon, gegebenenfalls gefolgt von Val de Loire, gegebenenfalls gefolgt
+vom Namen einer kleineren geografischen Einheit
+Coteaux du Layon Chaume, gegebenenfalls gefolgt von Val de Loire
+Coteaux du Loir, gegebenenfalls gefolgt von Val de Loire
+Coteaux du Lyonnais
+Coteaux du Quercy
+Coteaux du Tricastin
+Coteaux du Vendômois, gegebenenfalls gefolgt von Val de Loire
+Coteaux Varois en Provence
+Côtes Canon Fronsac
+Gleichwertige Angabe: Canon Fronsac
+Côtes d’Auvergne, gegebenenfalls gefolgt von Boudes
+Côtes d’Auvergne, gegebenenfalls gefolgt von Chanturgue
+Côtes d’Auvergne, gegebenenfalls gefolgt von Châteaugay
+Côtes d’Auvergne, gegebenenfalls gefolgt von Corent
+Côtes d’Auvergne, gegebenenfalls gefolgt von Madargue
+Côtes de Bergerac
+Côtes de Blaye
+Côtes de Bordeaux Saint-Macaire
+Côtes de Castillon
+Côtes de Duras
+131
+
+0.916.026.81
+
+Landwirtschaft
+
+Côtes de Millau
+Côtes de Montravel
+Côtes de Provence
+Côtes de Toul
+Côtes du Brulhois
+Côtes du Forez
+Côtes du Frontonnais, gegebenenfalls gefolgt von Fronton
+Côtes du Frontonnais, gegebenenfalls gefolgt von Villaudric
+Côtes du Jura, gegebenenfalls gefolgt von «mousseux»
+Côtes du Lubéron
+Côtes du Marmandais
+Côtes du Rhône
+Côtes du Roussillon, gegebenenfalls gefolgt von Les Aspres
+Côtes du Roussillon Villages, gegebenenfalls gefolgt vom Namen einer kleineren
+geografischen Einheit
+Côtes du Ventoux
+Côtes du Vivarais
+Cour-Cheverny, gegebenenfalls gefolgt von Val de Loire
+Crémant d’Alsace
+Crémant de Bordeaux
+Crémant de Bourgogne
+Crémant de Die
+Crémant de Limoux
+Crémant de Loire
+Crémant du Jura
+Crépy
+Criots-Bâtard-Montrachet
+Crozes-Hermitage
+Gleichwertige Angabe: Crozes-Ermitage
+Échezeaux
+Entre-Deux-Mers
+Entre-Deux-Mers-Haut-Benauge
+Faugères
+Fiefs Vendéens, gegebenenfalls gefolgt von Brem
+
+132
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Fiefs Vendéens, gegebenenfalls gefolgt von Mareuil
+Fiefs Vendéens, gegebenenfalls gefolgt von Pissotte
+Fiefs Vendéens, gegebenenfalls gefolgt von Vix
+Fitou
+Fixin
+Fleurie
+Floc de Gascogne
+Fronsac
+Frontignan, gegebenenfalls unter Voranstellung von «Muscat de»
+Fronton
+Gaillac, gegebenenfalls gefolgt von «mousseux»
+Gaillac premières côtes
+Gevrey-Chambertin
+Gigondas
+Givry
+Grand Roussillon, gegebenenfalls gefolgt von «Rancio»
+Grand-Échezeaux
+Graves, gegebenenfalls gefolgt von «supérieures»
+Graves de Vayres
+Griotte-Chambertin
+Gros plant du Pays nantais
+Haut-Médoc
+Haut-Montravel
+Haut-Poitou
+Hermitage
+Gleichwertige Angabe: l’Hermitage/Ermitage/l’Ermitage
+Irancy
+Irouléguy
+Jasnières, gegebenenfalls gefolgt von Val de Loire
+Juliénas
+Jurançon, gegebenenfalls gefolgt von «sec»
+L’Étoile, gegebenenfalls gefolgt von «mousseux»
+La Grande Rue
+Ladoix, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de Beaune133
+
+0.916.026.81
+
+Landwirtschaft
+
+Villages»
+Lalande de Pomerol
+Languedoc, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Languedoc Grès de Montpellier
+Languedoc La Clape
+Languedoc Picpoul-de-Pinet
+Languedoc Terrasses du Larzac
+Languedoc-Pézénas
+Latricières-Chambertin
+Lavilledieu
+Les Baux de Provence
+Limoux
+Lirac
+Listrac-Médoc
+Loupiac
+Lussac-Saint-Émilion
+Mâcon, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit,
+gegebenenfalls gefolgt von «Supérieur» oder «Villages»
+Gleichwertige Angabe: Pinot-Chardonnay-Mâcon
+Macvin du Jura
+Madiran
+Malepère
+Maranges, gegebenenfalls gefolgt von Clos de la Boutière
+Maranges, gegebenenfalls gefolgt von La Croix Moines
+Maranges, gegebenenfalls gefolgt von La Fussière
+Maranges, gegebenenfalls gefolgt von Le Clos des Loyères
+Maranges, gegebenenfalls gefolgt von Le Clos des Rois
+Maranges, gegebenenfalls gefolgt von Les Clos Roussots
+Maranges, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de Beaune-Villages»
+Marcillac
+Margaux
+Marsannay, gegebenenfalls gefolgt von «rosé»
+Maury, gegebenenfalls gefolgt von «Rancio»
+134
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Mazis-Chambertin
+Mazoyères-Chambertin
+Médoc
+Menetou-Salon, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit, gegebenenfalls gefolgt von Val de Loire
+Mercurey
+Meursault, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de BeauneVillages»
+Minervois
+Minervois-La-Livinière
+Monbazillac
+Montagne Saint-Émilion
+Montagny
+Monthélie, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de BeauneVillages»
+Montlouis-sur-Loire, gegebenenfalls gefolgt von Val de Loire, gegebenenfalls
+gefolgt von «mousseux» oder «pétillant»
+Montrachet
+Montravel
+Morey-Saint-Denis
+Morgon
+Moselle
+Moulin-à-Vent
+Moulis
+Gleichwertige Angabe: Moulis-en-Médoc
+Muscadet, gegebenenfalls gefolgt von Val de Loire
+Muscadet-Coteaux de la Loire, gegebenenfalls gefolgt von Val de Loire
+Muscadet-Côtes de Grandlieu, gegebenenfalls gefolgt von Val de Loire
+Muscadet-Sèvre et Maine, gegebenenfalls gefolgt von Val de Loire
+Muscat de Beaumes-de-Venise
+Muscat de Lunel
+Muscat de Mireval
+Muscat de Saint-Jean-de-Minvervois
+Muscat du Cap Corse
+Musigny
+135
+
+0.916.026.81
+
+Landwirtschaft
+
+Néac
+Nuits
+Gleichwertige Angabe: Nuits-Saint-Georges
+Orléans, gegebenenfalls gefolgt von Cléry
+Pacherenc du Vic-Bilh, gegebenenfalls gefolgt von «sec»
+Palette
+Patrimonio
+Pauillac
+Pécharmant
+Pernand-Vergelesses, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de
+Beaune-Villages»
+Pessac-Léognan
+Petit Chablis, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Pineau des Charentes
+Gleichwertige Angabe: Pineau Charentais
+Pomerol
+Pommard
+Pouilly-Fuissé
+Pouilly-Loché
+Pouilly-sur-Loire, gegebenenfalls gefolgt von Val de Loire
+Gleichwertige Angabe: Blanc Fumé de Pouilly/Pouilly-Fumé
+Pouilly-Vinzelles
+Premières Côtes de Blaye
+Premières Côtes de Bordeaux, gegebenenfalls gefolgt vom Namen einer kleineren
+geografischen Einheit
+Puisseguin-Saint-Emilion
+Puligny-Montrachet, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de
+Beaune-Villages»
+Quarts de Chaume, gegebenenfalls gefolgt von Val de Loire
+Quincy, gegebenenfalls gefolgt von Val de Loire
+Rasteau, gegebenenfalls gefolgt von «Rancio»
+Régnié
+Reuilly, gegebenenfalls gefolgt von Val de Loire
+Richebourg
+Rivesaltes, gegebenenfalls gefolgt von «Rancio», gegebenenfalls unter Voranstel136
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+lung von «Muscat»
+Romanée (La)
+Romanée Contie
+Romanée Saint-Vivant
+Rosé d’Anjou
+Rosé de Loire, gegebenenfalls gefolgt von Val de Loire
+Rosé des Riceys
+Rosette
+Roussette de Savoie, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Ruchottes-Chambertin
+Rully
+Saint Sardos
+Saint-Amour
+Saint-Aubin, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de BeauneVillages»
+Saint-Bris
+Saint-Chinian
+Saint-Émilion
+Saint-Émilion Grand Cru
+Saint-Estèphe
+Saint-Georges-Saint-Émilion
+Saint-Joseph
+Saint-Julien
+Saint-Mont
+Saint-Nicolas-de-Bourgueil, gegebenenfalls gefolgt von Val de Loire
+Saint-Péray, gegebenenfalls gefolgt von «mousseux»
+Saint-Pourçain
+Saint-Romain, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de BeauneVillages»
+Saint-Véran
+Sainte-Croix du Mont
+Sainte-Foy Bordeaux
+Sancerre
+Santenay, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de Beaune137
+
+0.916.026.81
+
+Landwirtschaft
+
+Villages»
+Saumur, gegebenenfalls gefolgt von Val de Loire, gegebenenfalls gefolgt von
+«mousseux» oder «pétillant»
+Saumur-Champigny, gegebenenfalls gefolgt von Val de Loire
+Saussignac
+Sauternes
+Savennières, gegebenenfalls gefolgt von Val de Loire
+Savennières-Coulée de Serrant, gegebenenfalls gefolgt von Val de Loire
+Savennières-Roche-aux-Moines, gegebenenfalls gefolgt von Val de Loire
+Savigny-les-Beaune, gegebenenfalls gefolgt von «Côte de Beaune» oder «Côte de
+Beaune-Villages»
+Gleichwertige Angabe: Savigny
+Seyssel, gegebenenfalls gefolgt von «mousseux»
+Tâche (La)
+Tavel
+Touraine, gegebenenfalls gefolgt von Val de Loire, gegebenenfalls gefolgt von
+«mousseux» oder «pétillant»
+Touraine Amboise, gegebenenfalls gefolgt von Val de Loire
+Touraine Azay-le-Rideau, gegebenenfalls gefolgt von Val de Loire
+Touraine Mestand, gegebenenfalls gefolgt von Val de Loire
+Touraine Noble Joué, gegebenenfalls gefolgt von Val de Loire
+Tursan
+Vacqueyras
+Valençay
+Vin d’Entraygues et du Fel
+Vin d’Estaing
+Vin de Savoie, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit, gegebenenfalls gefolgt von «mousseux» oder «pétillant»
+Vins du Thouarsais
+Vins Fins de la Côte de Nuits
+Viré-Clessé
+Volnay
+Volnay Santenots
+Vosnes Romanée
+
+138
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Vougeot
+Vouvray, gegebenenfalls gefolgt von Val de Loire, gegebenenfalls gefolgt von
+«mousseux» oder «pétillant»
+Weine mit geschützter geografischer Angabe
+Agenais
+Aigues
+Ain
+Allier
+Allobrogie
+Alpes de Haute Provence
+Alpes Maritimes
+Alpilles
+Ardèche
+Argens
+Ariège
+Aude
+Aveyron
+Balmes Dauphinoises
+Bénovie
+Bérange
+Bessan
+Bigorre
+Bouches du Rhône
+Bourbonnais
+Calvados
+Cassan
+Cathare
+Caux
+Cessenon
+Cévennes, gegebenenfalls gefolgt von Mont Bouquet
+Charentais, gegebenenfalls gefolgt von Ile d’Oléron
+Charentais, gegebenenfalls gefolgt von Ile de Ré
+Charentais, gegebenenfalls gefolgt von Saint Sornin
+Charente
+139
+
+0.916.026.81
+
+Charentes Maritimes
+Cher
+Cité de Carcassonne
+Collines de la Moure
+Collines Rhodaniennes
+Comté de Grignan
+Comté Tolosan
+Comtés Rhodaniens
+Corrèze
+Côte Vermeille
+Coteaux Charitois
+Coteaux de Bessilles
+Coteaux de Cèze
+Coteaux de Coiffy
+Coteaux de Fontcaude
+Coteaux de Glanes
+Coteaux de l’Ardèche
+Coteaux de la Cabrerisse
+Coteaux de Laurens
+Coteaux de l’Auxois
+Coteaux de Miramont
+Coteaux de Montélimar
+Coteaux de Murviel
+Coteaux de Narbonne
+Coteaux de Peyriac
+Coteaux de Tannay
+Coteaux des Baronnies
+Coteaux du Cher et de l’Arnon
+Coteaux du Grésivaudan
+Coteaux du Libron
+Coteaux du Littoral Audois
+Coteaux du Pont du Gard
+Coteaux du Salagou
+Coteaux du Verdon
+140
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Coteaux d’Enserune
+Coteaux et Terrasses de Montauban
+Coteaux Flaviens
+Côtes Catalanes
+Côtes de Ceressou
+Côtes de Gascogne
+Côtes de Lastours
+Côtes de Meuse
+Côtes de Montestruc
+Côtes de Pérignan
+Côtes de Prouilhe
+Côtes de Thau
+Côtes de Thongue
+Côtes du Brian
+Côtes du Condomois
+Côtes du Tarn
+Côtes du Vidourle
+Creuse
+Cucugnan
+Deux-Sèvres
+Dordogne
+Doubs
+Drôme
+Duché d’Uzès
+Franche-Comté, gegebenenfalls gefolgt von Coteaux de Champlitte
+Gard
+Gers
+Haute Vallée de l’Orb
+Haute Vallée de l’Aude
+Haute-Garonne
+Haute-Marne
+Haute-Saône
+Haute-Vienne
+Hauterive, gegebenenfalls gefolgt von Coteaux du Termenès
+141
+
+0.916.026.81
+
+Hauterive, gegebenenfalls gefolgt von Côtes de Lézignan
+Hauterive, gegebenenfalls gefolgt von Val d’Orbieu
+Hautes-Alpes
+Hautes-Pyrénées
+Hauts de Badens
+Hérault
+Île de Beauté
+Indre
+Indre et Loire
+Isère
+Jardin de la France, gegebenenfalls gefolgt von Marches de Bretagne
+Jardin de la France, gegebenenfalls gefolgt von Pays de Retz
+Landes
+Loir et Cher
+Loire-Atlantique
+Loiret
+Lot
+Lot et Garonne
+Maine et Loire
+Maures
+Méditerranée
+Meuse
+Mont Baudile
+Mont-Caume
+Monts de la Grage
+Nièvre
+Oc
+Périgord, gegebenenfalls gefolgt von Vin de Domme
+Petite Crau
+Principauté d’Orange
+Puy de Dôme
+Pyrénées Orientales
+Pyrénées-Atlantiques
+Sables du Golfe du Lion
+142
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Saint-Guilhem-le-Désert
+Saint-Sardos
+Sainte Baume
+Sainte Marie la Blanche
+Saône et Loire
+Sarthe
+Seine et Marne
+Tarn
+Tarn et Garonne
+Terroirs Landais, gegebenenfalls gefolgt von Coteaux de Chalosse
+Terroirs Landais, gegebenenfalls gefolgt von Côtes de L’Adour
+Terroirs Landais, gegebenenfalls gefolgt von Sables de l’Océan
+Terroirs Landais, gegebenenfalls gefolgt von Sables Fauves
+Thézac-Perricard
+Torgan
+Urfé
+Val de Cesse
+Val de Dagne
+Val de Loire
+Val de Montferrand
+Vallée du Paradis
+Var
+Vaucluse
+Vaunage
+Vendée
+Vicomté d’Aumelas
+Vienne
+Vistrenque
+Yonne
+
+143
+
+0.916.026.81
+
+Landwirtschaft
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Appellation contrôlée
+
+g.U.
+
+Französisch
+
+Appellation d’origine contrôlée
+
+g.U.
+
+Französisch
+
+Appellation d’origine Vin Délimité de
+qualité supérieure
+
+g.U.
+
+Französisch
+
+Vin doux naturel
+
+g.U.
+
+Französisch
+
+Vin de pays
+
+g.g.A
+
+Französisch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Ambré
+
+g.U.
+
+Französisch
+
+Clairet
+
+g.U.
+
+Französisch
+
+Claret
+
+g.U.
+
+Französisch
+
+Tuilé
+
+g.U.
+
+Französisch
+
+Vin jaune
+
+g.U.
+
+Französisch
+
+Château
+
+g.U.
+
+Französisch
+
+Clos
+
+g.U.
+
+Französisch
+
+Cru artisan
+
+g.U.
+
+Französisch
+
+Cru bourgeois
+
+g.U.
+
+Französisch
+
+Cru classé, gegebenenfalls gefolgt von
+Grand, Premier Grand, Deuxième,
+Troisième, Quatrième, Cinquième
+
+g.U.
+
+Französisch
+
+Edelzwicker
+
+g.U.
+
+Französisch
+
+Grand cru
+
+g.U.
+
+Französisch
+
+Hors d’âge
+
+g.U.
+
+Französisch
+
+Passe-tout-grains
+
+g.U.
+
+Französisch
+
+Premier Cru
+
+g.U.
+
+Französisch
+
+Primeur
+
+g.U./g.g.A
+
+Französisch
+
+Rancio
+
+g.U.
+
+Französisch
+
+Sélection de grains nobles
+
+g.U.
+
+Französisch
+
+Sur lie
+
+g.U./g.g.A
+
+Französisch
+
+Vendanges tardives
+
+g.U.
+
+Französisch
+
+Villages
+
+g.U.
+
+Französisch
+
+Vin de paille
+
+g.U.
+
+Französisch
+
+144
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Italien
+Weine mit geschützter Ursprungsbezeichnung
+Aglianico del Taburno
+Gleichwertige Angabe: Taburno
+Aglianico del Vulture
+Albana di Romagna
+Albugnano
+Alcamo
+Aleatico di Gradoli
+Aleatico di Puglia
+Alezio
+Alghero
+Alta Langa
+Alto Adige, gefolgt von Colli di Bolzano
+Gleichwertige Angabe: Südtiroler Bozner Leiten
+Alto Adige, gefolgt von Meranese di collina
+Gleichwertige Angabe: Alto Adige Meranese/Südtirol Meraner Hügel/Südtirol
+Meraner
+Alto Adige, gefolgt von Santa Maddalena
+Gleichwertige Angabe: Südtiroler St. Magdalener
+Alto Adige, gefolgt von Terlano
+Gleichwertige Angabe: Südtirol Terlaner
+Alto Adige, gefolgt von Valle Isarco
+Gleichwertige Angabe: Südtiroler Eisacktal/Eisacktaler
+Alto Adige, gefolgt von Valle Venosta
+Gleichwertige Angabe: Südtirol Vinschgau
+Alto Adige
+Gleichwertige Angabe: dell’Alto Adige/Südtirol/Südtiroler
+Alto Adige oder dell’Alto Adige, gefolgt von Bressanone
+Gleichwertige Angabe: dell’Alto Adige Südtirol/Südtiroler Brixner
+Alto Adige/dell’Alto Adige, gefolgt von Burgraviato
+Gleichwertige Angabe: dell’Alto Adige Südtirol/Südtiroler Buggrafler
+Ansonica Costa dell’Argentario
+Aprilia
+Arborea
+Arcole
+Assisi
+145
+
+0.916.026.81
+
+Landwirtschaft
+
+Asti, gegebenenfalls gefolgt von «spumante» oder unter Voranstellung von
+«Moscato d’»
+Atina
+Aversa
+Bagnoli di Sopra
+Gleichwertige Angabe: Bagnoli
+Barbaresco
+Barbera d’Alba
+Barbera d’Asti, gegebenenfalls gefolgt von Colli Astiani o Astiano
+Barbera d’Asti, gegebenenfalls gefolgt von Nizza
+Barbera d’Asti, gegebenenfalls gefolgt von Tinella
+Barbera del Monferrato
+Barbera del Monferrato Superiore
+Barco Reale di Carmignano
+Gleichwertige Angabe: Rosato di Carmignano/Vin santo di Carmignano/Vin Santo
+di Carmignano occhio di pernice
+Bardolino
+Bardolino Superiore
+Barolo
+Bianchello del Metauro
+Bianco Capena
+Bianco dell’Empolese
+Bianco della Valdinievole
+Bianco di Custoza
+Gleichwertige Angabe: Custoza
+Bianco di Pitigliano
+Bianco Pisano di San Torpè
+Biferno
+Bivongi
+Boca
+Bolgheri, gegebenenfalls gefolgt von Sassicaia
+Bosco Eliceo
+Botticino
+Brachetto d’Acqui
+Gleichwertige Angabe: Acqui
+
+146
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Bramaterra
+Breganze
+Brindisi
+Brunello di Montalcino
+Cacc’e’ mmitte di Lucera
+Cagnina di Romagna
+Campi Flegrei
+Campidano di Terralba
+Gleichwertige Angabe: Terralba
+Canavese
+Candia dei Colli Apuani
+Cannonau di Sardegna, gegebenenfalls gefolgt von Capo Ferrato
+Cannonau di Sardegna, gegebenenfalls gefolgt von Jerzu
+Cannonau di Sardegna, gegebenenfalls gefolgt von Oliena/Nepente di Oliena
+Capalbio
+Capri
+Capriano del Colle
+Carema
+Carignano del Sulcis
+Carmignano
+Carso
+Castel del Monte
+Castel San Lorenzo
+Casteller
+Castelli Romani
+Cellatica
+Cerasuolo di Vittoria
+Cerveteri
+Cesanese del Piglio
+Gleichwertige Angabe: Piglio
+Cesanese di Affile
+Gleichwertige Angabe: Affile
+Cesanese di Olevano Romano
+Gleichwertige Angabe: Olevano Romano
+Chianti, gegebenenfalls gefolgt von Colli Aretini
+147
+
+0.916.026.81
+
+Landwirtschaft
+
+Chianti, gegebenenfalls gefolgt von Colli Fiorentini
+Chianti, gegebenenfalls gefolgt von Colli Senesi
+Chianti, gegebenenfalls gefolgt von Colline Pisane
+Chianti, gegebenenfalls gefolgt von Montalbano
+Chianti, gegebenenfalls gefolgt von Montespertoli
+Chianti, gegebenenfalls gefolgt von Rufina
+Chianti Classico
+Cilento
+Cinque Terre, gegebenenfalls gefolgt von Costa da Posa
+Gleichwertige Angabe: Cinque Terre Sciacchetrà
+Cinque Terre, gegebenenfalls gefolgt von Costa de Campu
+Gleichwertige Angabe: Cinque Terre Sciacchetrà
+Cinque Terre, gegebenenfalls gefolgt von Costa de Sera
+Gleichwertige Angabe: Cinque Terre Sciacchetrà
+Circeo
+Cirò
+Cisterna d’Asti
+Colli Albani
+Colli Altotiberini
+Colli Amerini
+Colli Asolani - Prosecco
+Gleichwertige Angabe: Asolo – Prosecco
+Colli Berici
+Colli Bolognesi, gegebenenfalls gefolgt von Colline di Oliveto
+Colli Bolognesi, gegebenenfalls gefolgt von Colline di Riosto
+Colli Bolognesi, gegebenenfalls gefolgt von Colline Marconiane
+Colli Bolognesi, gegebenenfalls gefolgt von Monte San Pietro
+Colli Bolognesi, gegebenenfalls gefolgt von Serravalle
+Colli Bolognesi, gegebenenfalls gefolgt von Terre di Montebudello
+Colli Bolognesi, gegebenenfalls gefolgt von Zola Predosa
+Colli Bolognesi, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Colli Bolognesi Classico - Pignoletto
+Colli d’Imola
+
+148
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Colli del Trasimeno
+Gleichwertige Angabe: Trasimeno
+Colli dell’Etruria Centrale
+Colli della Sabina
+Colli di Conegliano, gegebenenfalls gefolgt von Fregona
+Colli di Conegliano, gegebenenfalls gefolgt von Refrontolo
+Colli di Faenza
+Colli di Luni
+Colli di Parma
+Colli di Rimini
+Colli di Scandiano e di Canossa
+Colli Etruschi Viterbesi
+Colli Euganei
+Colli Lanuvini
+Colli Maceratesi
+Colli Martani
+Colli Orientali del Friuli, gegebenenfalls gefolgt von Cialla
+Colli Orientali del Friuli, gegebenenfalls gefolgt von Rosazzo
+Colli Orientali del Friuli, gegebenenfalls gefolgt von Schiopettino di Prepotto
+Colli Orientali del Friuli Picolit, gegebenenfalls gefolgt von Cialla
+Colli Perugini
+Colli Pesaresi, gegebenenfalls gefolgt von Focara
+Colli Pesaresi, gegebenenfalls gefolgt von Roncaglia
+Colli Piacentini, gegebenenfalls gefolgt von Gutturnio
+Colli Piacentini, gegebenenfalls gefolgt von Monterosso Val d’Arda
+Colli Piacentini, gegebenenfalls gefolgt von Val Trebbia
+Colli Piacentini, gegebenenfalls gefolgt von Valnure
+Colli Piacentini, gegebenenfalls gefolgt von Vigoleno
+Colli Romagna centrale
+Colli Tortonesi
+Collina Torinese
+Colline di Levanto
+Colline Joniche Taratine
+Colline Lucchesi
+149
+
+0.916.026.81
+
+Colline Novaresi
+Colline Saluzzesi
+Collio Goriziano
+Gleichwertige Angabe: Collio
+Conegliano – Valdobbiadene – Prosecco
+Cònero
+Contea di Sclafani
+Contessa Entellina
+Controguerra
+Copertino
+Cori
+Cortese dell’Alto Monferrato
+Corti Benedettine del Padovano
+Cortona
+Costa d’Amalfi, gegebenenfalls gefolgt von Furore
+Costa d’Amalfi, gegebenenfalls gefolgt von Ravello
+Costa d’Amalfi, gegebenenfalls gefolgt von Tramonti
+Coste della Sesia
+Curtefranca
+Delia Nivolelli
+Dolcetto d’Acqui
+Dolcetto d’Alba
+Dolcetto d’Asti
+Dolcetto delle Langhe Monregalesi
+Dolcetto di Diano d’Alba
+Gleichwertige Angabe: Diano d’Alba
+Dolcetto di Dogliani
+Dolcetto di Dogliani Superiore
+Gleichwertige Angabe: Dogliani
+Dolcetto di Ovada
+Gleichwertige Angabe: Dolcetto d’Ovada
+Dolcetto di Ovada Superiore o Ovada
+Donnici
+Elba
+Eloro, gegebenenfalls gefolgt von Pachino
+150
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Erbaluce di Caluso
+Gleichwertige Angabe: Caluso
+Erice
+Esino
+Est!Est!!Est!!! di Montefiascone
+Etna
+Falerio dei Colli Ascolani
+Gleichwertige Angabe: Falerio
+Falerno del Massico
+Fara
+Faro
+Fiano di Avellino
+Franciacorta
+Frascati
+Freisa d’Asti
+Freisa di Chieri
+Friuli Annia
+Friuli Aquileia
+Friuli Grave
+Friuli Isonzo
+Gleichwertige Angabe: Isonzo del Friuli
+Friuli Latisana
+Gabiano
+Galatina
+Galluccio
+Gambellara
+Garda
+Garda Colli Mantovani
+Gattinara
+Gavi
+Gleichwertige Angabe: Cortese di Gavi
+Genazzano
+Ghemme
+Gioia del Colle
+Girò di Cagliari
+151
+
+0.916.026.81
+
+Landwirtschaft
+
+Golfo del Tigullio
+Gravina
+Greco di Bianco
+Greco di Tufo
+Grignolino d’Asti
+Grignolino del Monferrato Casalese
+Guardia Sanframondi
+Gleichwertige Angabe: Guardiolo
+I Terreni di San Severino
+Irpinia, gegebenenfalls gefolgt von Campi Taurasini
+Ischia
+Lacrima di Morro
+Gleichwertige Angabe: Lacrima di Morro d’Alba
+Lago di Caldaro
+Gleichwertige Angabe: Caldaro/Kalterer/Kalterersee
+Lago di Corbara
+Lambrusco di Sorbara
+Lambrusco Grasparossa di Castelvetro
+Lambrusco Mantovano, gegebenenfalls gefolgt von Oltre Po Mantovano
+Lambrusco Mantovano, gegebenenfalls gefolgt von Viadanese-Sabbionetano
+Lambrusco Salamino di Santa Croce
+Lamezia
+Langhe
+Lessona
+Leverano
+Lison-Pramaggiore
+Lizzano
+Loazzolo
+Locorotondo
+Lugana
+Malvasia delle Lipari
+Malvasia di Bosa
+Malvasia di Cagliari
+Malvasia di Casorzo d’Asti
+Gleichwertige Angabe: Cosorzo/Malvasia di Cosorzo
+152
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Malvasia di Castelnuovo Don Bosco
+Mamertino di Milazzo
+Gleichwertige Angabe: Mamertino
+Mandrolisai
+Marino
+Marsala
+Martina
+Gleichwertige Angabe: Martina Franca
+Matino
+Melissa
+Menfi, gegebenenfalls gefolgt von Bonera
+Menfi, gegebenenfalls gefolgt von Feudo dei Fiori
+Merlara
+Molise
+Gleichwertige Angabe: del Molise
+Monferrato, gegebenenfalls gefolgt von Casalese
+Monica di Cagliari
+Monica di Sardegna
+Monreale
+Montecarlo
+Montecompatri-Colonna
+Gleichwertige Angabe: Montecompatri/Colonna
+Montecucco
+Montefalco
+Montefalco Sagrantino
+Montello e Colli Asolani
+Montepulciano d’Abruzzo, auch ergänzt durch Casauria/Terre di Casauria
+Montepulciano d’Abruzzo, auch ergänzt durch Terre dei Vestini
+Montepulciano d’Abruzzo, gegebenenfalls gefolgt von Colline Teramane
+Monteregio di Massa Marittima
+Montescudaio
+Monti Lessini
+Gleichwertige Angabe: Lessini
+Morellino di Scansano
+Moscadello di Montalcino
+153
+
+0.916.026.81
+
+Moscato di Cagliari
+Moscato di Pantelleria
+Gleichwertige Angabe: Passito di Pantelleria/Pantelleria
+Moscato di Sardegna, gegebenenfalls gefolgt von Gallura
+Moscato di Sardegna, gegebenenfalls gefolgt von Tempio Pausania
+Moscato di Sardegna, gegebenenfalls gefolgt von Tempo
+Moscato di Siracusa
+Moscato di Sorso-Sennori
+Gleichwertige Angabe: Moscato di Sorso/Moscato di Sennori
+Moscato di Trani
+Nardò
+Nasco di Cagliari
+Nebbiolo d’Alba
+Nettuno
+Noto
+Nuragus di Cagliari
+Offida
+Oltrepò Pavese
+Orcia
+Orta Nova
+Orvieto
+Ostuni
+Pagadebit di Romagna, gegebenenfalls gefolgt von Bertinoro
+Parrina
+Penisola Sorrentina, gegebenenfalls gefolgt von Gragnano
+Penisola Sorrentina, gegebenenfalls gefolgt von Lettere
+Penisola Sorrentina, gegebenenfalls gefolgt von Sorrento
+Pentro di Isernia
+Gleichwertige Angabe: Pentro
+Pergola
+Piemonte
+Pietraviva
+Pinerolese
+Pollino
+Pomino
+154
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Pornassio
+Gleichwertige Angabe: Ormeasco di Pornassio
+Primitivo di Manduria
+Prosecco
+Ramandolo
+Recioto di Gambellara
+Recioto di Soave
+Reggiano
+Reno
+Riesi
+Riviera del Brenta
+Riviera del Garda Bresciano
+Gleichwertige Angabe: Garda Bresciano
+Riviera ligure di ponente, gegebenenfalls gefolgt von Albenga/Albengalese
+Riviera ligure di ponente, gegebenenfalls gefolgt von Finale/Finalese
+Riviera ligure di ponente, gegebenenfalls gefolgt von Riviera dei Fiori
+Roero
+Romagna Albana spumante
+Rossese di Dolceacqua
+Gleichwertige Angabe: Dolceacqua
+Rosso Barletta
+Rosso Canosa, gegebenenfalls gefolgt von Canusium
+Rosso Conero
+Rosso di Cerignola
+Rosso di Montalcino
+Rosso di Montepulciano
+Rosso Orvietano
+Gleichwertige Angabe: Orvietano Rosso
+Rosso Piceno
+Rubino di Cantavenna
+Ruchè di Castagnole Monferrato
+Salaparuta
+Salice Salentino
+Sambuca di Sicilia
+San Colombano al Lambro
+155
+
+0.916.026.81
+
+Landwirtschaft
+
+Gleichwertige Angabe: San Colombano
+San Gimignano
+San Ginesio
+San Martino della Battaglia
+San Severo
+San Vito di Luzzi
+Sangiovese di Romagna
+Sannio
+Sant’Agata de’ Goti
+Gleichwertige Angabe: Sant’Agata dei Goti
+Sant’Anna di Isola Capo Rizzuto
+Sant’Antimo
+Santa Margherita di Belice
+Sardegna Semidano, gegebenenfalls gefolgt von Mogoro
+Savuto
+Scanzo
+Gleichwertige Angabe: Moscato di Scanzo
+Scavigna
+Sciacca
+Serrapetrona
+Sforzato di Valtellina
+Gleichwertige Angabe: Sfursat di Valtellina
+Sizzano
+Soave, gegebenenfalls gefolgt von Colli Scaligeri
+Soave Superiore
+Solopaca
+Sovana
+Squinzano
+Strevi
+Tarquinia
+Taurasi
+Teroldego Rotaliano
+Terracina
+Gleichwertige Angabe: Moscato di Terracina
+Terratico di Bibbona, gegebenenfalls gefolgt vom Namen einer kleineren geografi156
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+schen Einheit
+Terre dell’Alta Val d’Agri
+Terre di Casole
+Terre Tollesi
+Gleichwertige Angabe: Tullum
+Torgiano
+Torgiano rosso riserva
+Trebbiano d’Abruzzo
+Trebbiano di Romagna
+Trentino, gegebenenfalls gefolgt von Isera/d’Isera
+Trentino, gegebenenfalls gefolgt von Sorni
+Trentino, gegebenenfalls gefolgt von Ziresi/dei Ziresi
+Trento
+Val d’Arbia
+Val di Cornia, gegebenenfalls gefolgt von Suvereto
+Val Polcèvera, gegebenenfalls gefolgt von Coronata
+Valcalepio
+Valdadige, gegebenenfalls gefolgt von Terra dei Forti
+Gleichwertige Angabe: Etschtaler
+Valdadige Terradeiforti
+Gleichwertige Angabe: Terradeiforti Valdadige
+Valdichiana
+Valle d’Aosta, gegebenenfalls gefolgt von Arnad-Montjovet
+Gleichwertige Angabe: Vallée d’Aoste
+Valle d’Aosta, gegebenenfalls gefolgt von Blanc de Morgex et de la Salle
+Gleichwertige Angabe: Vallée d’Aoste
+Valle d’Aosta, gegebenenfalls gefolgt von Chambave
+Gleichwertige Angabe: Vallée d’Aoste
+Valle d’Aosta, gegebenenfalls gefolgt von Donnas
+Gleichwertige Angabe: Vallée d’Aoste
+Valle d’Aosta, gegebenenfalls gefolgt von Enfer d’Arvier
+Gleichwertige Angabe: Vallée d’Aoste
+Valle d’Aosta, gegebenenfalls gefolgt von Nus
+Gleichwertige Angabe: Vallée d’Aoste
+Valle d’Aosta, gegebenenfalls gefolgt von Torrette
+Gleichwertige Angabe: Vallée d’Aoste
+Valpolicella, auch ergänzt durch Valpantena
+157
+
+0.916.026.81
+
+Valsusa
+Valtellina Superiore, gegebenenfalls gefolgt von Grumello
+Valtellina Superiore, gegebenenfalls gefolgt von Inferno
+Valtellina Superiore, gegebenenfalls gefolgt von Maroggia
+Valtellina Superiore, gegebenenfalls gefolgt von Sassella
+Valtellina Superiore, gegebenenfalls gefolgt von Valgella
+Velletri
+Verbicaro
+Verdicchio dei Castelli di Jesi
+Verdicchio di Matelica
+Verduno Pelaverga
+Gleichwertige Angabe: Verduno
+Vermentino di Gallura
+Vermentino di Sardegna
+Vernaccia di Oristano
+Vernaccia di San Gimignano
+Vernaccia di Serrapetrona
+Vesuvio
+Vicenza
+Vignanello
+Vin Santo del Chianti
+Vin Santo del Chianti Classico
+Vin Santo di Montepulciano
+Vini del Piave
+Gleichwertige Angabe: Piave
+Vino Nobile di Montepulciano
+Vittoria
+Zagarolo
+Weine mit geschützter geografischer Angabe
+Allerona
+Alta Valle della Greve
+Alto Livenza
+Alto Mincio
+Alto Tirino
+158
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Arghillà
+Barbagia
+Basilicata
+Benaco bresciano
+Beneventano
+Bergamasca
+Bettona
+Bianco del Sillaro
+Gleichwertige Angabe: Sillaro
+Bianco di Castelfranco Emilia
+Calabria
+Camarro
+Campania
+Cannara
+Civitella d’Agliano
+Colli Aprutini
+Colli Cimini
+Colli del Limbara
+Colli del Sangro
+Colli della Toscana centrale
+Colli di Salerno
+Colli Trevigiani
+Collina del Milanese
+Colline di Genovesato
+Colline Frentane
+Colline Pescaresi
+Colline Savonesi
+Colline Teatine
+Condoleo
+Conselvano
+Costa Viola
+Daunia
+Del Vastese
+Gleichwertige Angabe: Histonium
+
+159
+
+0.916.026.81
+
+Delle Venezie
+Dugenta
+Emilia
+Gleichwertige Angabe: Dell’Emilia
+Epomeo
+Esaro
+Fontanarossa di Cerda
+Forlì
+Fortana del Taro
+Frusinate
+Gleichwertige Angabe: del Frusinate
+Golfo dei Poeti La Spezia
+Gleichwertige Angabe: Golfo dei Poeti
+Grottino di Roccanova
+Isola dei Nuraghi
+Lazio
+Lipuda
+Locride
+Marca Trevigiana
+Marche
+Maremma Toscana
+Marmilla
+Mitterberg tra Cauria e Tel
+Gleichwertige Angabe: Mitterberg/Mitterberg zwischen Gfrill und Toll
+Modena
+Gleichwertige Angabe: Provincia di Modena/di Modena
+Montecastelli
+Montenetto di Brescia
+Murgia
+Narni
+Nurra
+Ogliastra
+Osco
+Gleichwertige Angabe: Terre degli Osci
+Paestum
+
+160
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Palizzi
+Parteolla
+Pellaro
+Planargia
+Pompeiano
+Provincia di Mantova
+Provincia di Nuoro
+Provincia di Pavia
+Provincia di Verona
+Gleichwertige Angabe: Veronese
+Puglia
+Quistello
+Ravenna
+Roccamonfina
+Romangia
+Ronchi di Brescia
+Ronchi Varesini
+Rotae
+Rubicone
+Sabbioneta
+Salemi
+Salento
+Salina
+Scilla
+Sebino
+Sibiola
+Sicilia
+Spello
+Tarantino
+Terrazze Retiche di Sondrio
+Terre Aquilane
+Gleichwertige Angabe: Terre dell’Aquila
+Terre del Volturno
+Terre di Chieti
+
+161
+
+0.916.026.81
+
+Landwirtschaft
+
+Terre di Veleja
+Terre Lariane
+Tharros
+Toscano
+Gleichwertige Angabe: Toscana
+Trexenta
+Umbria
+Val di Magra
+Val di Neto
+Val Tidone
+Valcamonica
+Valdamato
+Vallagarina
+Valle Belice
+Valle d’Itria
+Valle del Crati
+Valle del Tirso
+Valle Peligna
+Valli di Porto Pino
+Veneto
+Veneto Orientale
+Venezia Giulia
+Vigneti delle Dolomiti
+Gleichwertige Angabe: Weinberg Dolomiten
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+D.O.C
+
+g.U.
+
+Italienisch
+
+D.O.C.G.
+
+g.U.
+
+Italienisch
+
+Denominazione di Origine Controllata
+e Garantita
+
+g.U.
+
+Italienisch
+
+Denominazione di Origine Controllata
+
+g.U.
+
+Italienisch
+
+Kontrollierte und garantierte
+Ursprungsbezeichnung
+
+g.U.
+
+Deutsch
+
+Kontrollierte Ursprungsbezeichnung
+
+g.U.
+
+Deutsch
+
+162
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Vino Dolce Naturale
+
+g.U.
+
+Italienisch
+
+Inticazione geografica tipica (IGT)
+
+g.g.A
+
+Italienisch
+
+Landwein
+
+g.g.A
+
+Deutsch
+
+Vin de pays
+
+g.g.A
+
+Französisch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Alberata oder vigneti ad alberata
+
+g.U.
+
+Italienisch
+
+Amarone
+
+g.U.
+
+Italienisch
+
+Ambra
+
+g.U.
+
+Italienisch
+
+Ambrato
+
+g.U.
+
+Italienisch
+
+Annoso
+
+g.U.
+
+Italienisch
+
+Apianum
+
+g.U.
+
+Italienisch
+
+Auslese
+
+g.U.
+
+Italienisch
+
+Buttafuoco
+
+g.U.
+
+Italienisch
+
+Cannellino
+
+g.U.
+
+Italienisch
+
+Cerasuolo
+
+g.U.
+
+Italienisch
+
+Chiaretto
+
+g.U./g.g.A
+
+Italienisch
+
+Ciaret
+
+g.U.
+
+Italienisch
+
+Château
+
+g.U.
+
+Französisch
+
+Classico
+
+g.U.
+
+Italienisch
+
+Dunkel
+
+g.U.
+
+Deutsch
+
+Fine
+
+g.U.
+
+Italienisch
+
+Fior d’Arancio
+
+g.U.
+
+Italienisch
+
+Flétri
+
+g.U.
+
+Französisch
+
+Garibaldi Dolce (oder GD)
+
+g.U.
+
+Italienisch
+
+Governo all’uso toscano
+
+g.U./g.g.A
+
+Italienisch
+
+Gutturnio
+
+g.U.
+
+Italienisch
+
+Italia Particolare (oder IP)
+
+g.U.
+
+Italienisch
+
+Klassisch/Klassisches Ursprungsgebiet
+
+g.U.
+
+Deutsch
+
+Kretzer
+
+g.U.
+
+Deutsch
+
+Lacrima
+
+g.U.
+
+Italienisch
+
+Lacryma Christi
+
+g.U.
+
+Italienisch
+
+Lambiccato
+
+g.U.
+
+Italienisch
+
+163
+
+0.916.026.81
+
+London Particolar (oder LP oder
+Inghilterra)
+
+Landwirtschaft
+
+g.U.
+
+Italienisch
+
+Occhio di Pernice
+
+g.U.
+
+Italienisch
+
+Oro
+
+g.U.
+
+Italienisch
+
+Passito oder Vino passito oder
+Vino Passito Liquoroso
+
+g.U./g.g.A
+
+Italienisch
+
+Ramie
+
+g.U.
+
+Italienisch
+
+Rebola
+
+g.U.
+
+Italienisch
+
+Recioto
+
+g.U.
+
+Italienisch
+
+Riserva
+
+g.U.
+
+Italienisch
+
+Rubino
+
+g.U.
+
+Italienisch
+
+Sangue di Giuda
+
+g.U.
+
+Italienisch
+
+Scelto
+
+g.U.
+
+Italienisch
+
+Sciacchetrà
+
+g.U.
+
+Italienisch
+
+Sciac-trà
+
+g.U.
+
+Italienisch
+
+Spätlese
+
+g.U./g.g.A
+
+Deutsch
+
+Soleras
+
+g.U.
+
+Italienisch
+
+Stravecchio
+
+g.U.
+
+Italienisch
+
+Strohwein
+
+g.U./g.g.A
+
+Deutsch
+
+Superiore
+
+g.U.
+
+Italienisch
+
+Superiore Old Marsala
+
+g.U.
+
+Italienisch
+
+Torchiato
+
+g.U.
+
+Italienisch
+
+Torcolato
+
+g.U.
+
+Italienisch
+
+Vecchio
+
+g.U.
+
+Italienisch
+
+Vendemmia Tardiva
+
+g.U./g.g.A
+
+Italienisch
+
+Verdolino
+
+g.U.
+
+Italienisch
+
+Vergine
+
+g.U.
+
+Italienisch
+
+Vermiglio
+
+g.U.
+
+Italienisch
+
+Vino Fiore
+
+g.U.
+
+Italienisch
+
+Vino Novello oder Novello
+
+g.U./g.g.A
+
+Italienisch
+
+Vin Santo oder Vino Santo oder
+Vinsanto
+
+g.U.
+
+Italienisch
+
+Vivace
+
+g.U./g.g.A
+
+Italienisch
+
+164
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Zypern
+Weine mit geschützter Ursprungsbezeichnung
+Βουνί Παναγιάς – Αμπελίτη
+Gleichwertige Angabe: Vouni Panayias – Ampelitis
+Κουμανδαρία
+Gleichwertige Angabe: Commandaria
+Κρασοχώρια Λεμεσού, gegebenenfalls gefolgt von Αφάμης
+Gleichwertige Angabe: Krasohoria Lemesou – Afames
+Κρασοχώρια Λεμεσού, gegebenenfalls gefolgt von Λαόνα
+Gleichwertige Angabe: Krasohoria Lemesou – Laona
+Λαόνα Ακάμα
+Gleichwertige Angabe: Laona Akama
+Πιτσιλιά
+Gleichwertige Angabe: Pitsilia
+Weine mit geschützter geografischer Angabe
+Λάρνακα
+Gleichwertige Angabe: Larnaka
+Λεμεσός
+Gleichwertige Angabe: Lemesos
+Λευκωσία
+Gleichwertige Angabe: Lefkosia
+Πάφος
+Gleichwertige Angabe: Pafos
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Οίνος γλυκύς φυσικός
+
+g.U.
+
+Griechisch
+
+Οίνος Ελεγχόμενης Ονομασίας
+Προέλευσης (ΟΕΟΠ)
+
+g.U.
+
+Griechisch
+
+Τοπικός Οίνος
+
+g.g.A
+
+Griechisch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Αμπελώνας (-ες)
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+(Ampelonas (-es))
+(Vineyard(-s))
+Κτήμα
+(Ktima)
+(Domain)
+165
+
+0.916.026.81
+
+Μοναστήρι
+
+Landwirtschaft
+
+g.U./g.g.A
+
+Griechisch
+
+g.U./g.g.A
+
+Griechisch
+
+(Monastiri)
+(Monastery)
+Μονή
+(Moni)
+(Monastery)
+Luxemburg
+Weine mit geschützter Ursprungsbezeichnung
+Crémant de Luxembourg
+Moselle Luxembourgeoise, gefolgt von Ahn/Assel/Bech-Kleinmacher/Born/Bous/
+Bumerange/Canach/Ehnen/Ellingen/Elvange/Erpeldingen/Gostingen/Greveldingen/
+Grevenmacher, gefolgt von Appellation contrôlée
+Moselle Luxembourgeoise, gefolgt von Lenningen/Machtum/Mechtert/Moersdorf/
+Mondorf/Niederdonven/Oberdonven/Oberwormelding/Remich/Rolling/Rosport/
+Stadtbredimus, gefolgt von Appellation contrôlée
+Moselle Luxembourgeoise, gefolgt von Remerschen/Remich/Schengen/Schwebsingen/Stadtbredimus/Trintingen/Wasserbilig/Wellenstein/Wintringen or Wormeldingen, gefolgt von Appellation contrôlée
+Moselle Luxembourgeoise, gefolgt vom Namen der Rebsorte, gefolgt von Appellation contrôlée
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Crémant de Luxembourg
+
+g.U.
+
+Französisch
+
+Marque nationale, gefolgt von:
+
+g.U.
+
+Französisch
+
+– appellation contrôlée
+– appellation d’origine contrôlée
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Château
+
+g.U.
+
+Französisch
+
+Grand premier cru
+
+g.U.
+
+Französisch
+
+Premier cru
+Vin classé
+Vendanges tardives
+
+g.U.
+
+Französisch
+
+Vin de glace
+
+g.U.
+
+Französisch
+
+Vin de paille
+
+g.U.
+
+Französisch
+
+166
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Ungarn
+Weine mit geschützter Ursprungsbezeichnung
+Badacsony, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder
+des Weinguts
+Balaton
+Balaton-felvidék, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde
+oder des Weinguts
+Balatonboglár, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde
+oder des Weinguts
+Balatonfüred-Csopak, gegebenenfalls gefolgt vom Namen der Teilregion, der
+Gemeinde oder des Weinguts
+Balatoni
+Bükk, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des
+Weinguts
+Csongrád, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder
+des Weinguts
+Debrői Hárslevelű
+Duna
+Eger, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des
+Weinguts
+Egerszóláti Olaszrizling
+Egri Bikavér
+Egri Bikavér Superior
+Etyek-Buda, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder
+des Weinguts
+Hajós-Baja, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder
+des Weinguts
+Izsáki Arany Sárfehér
+Káli
+Kunság, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des
+Weinguts
+Mátra, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des
+Weinguts
+Mór, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des
+Weinguts
+Nagy-Somló, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder
+des Weinguts
+167
+
+0.916.026.81
+
+Landwirtschaft
+
+Neszmély, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder
+des Weinguts
+Pannon
+Pannonhalma, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde
+oder des Weinguts
+Pécs, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des
+Weinguts
+Somlói
+Somlói Arany
+Somlói Nászéjszakák bora
+Sopron, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des
+Weinguts
+Szekszárd, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder
+des Weinguts
+Tihany
+Tokaj, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des
+Weinguts
+Tolna, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des
+Weinguts
+Villány, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des
+Weinguts
+Villányi védett eredetű classicus
+Zala, gegebenenfalls gefolgt vom Namen der Teilregion, der Gemeinde oder des
+Weinguts
+Weine mit geschützter geografischer Angabe
+Alföldi, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Balatonmelléki, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Dél-alföldi
+Dél-dunántúli
+Duna melléki
+Duna-Tisza-közi
+Dunántúli
+Észak-dunántúli
+Felső-magyarországi
+Nyugat-dunántúli
+
+168
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Tisza melléki
+Tisza völgyi
+Zempléni
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+minőségi bor
+
+g.U.
+
+Ungarisch
+
+védett eredetű bor
+
+g.U.
+
+Ungarisch
+
+Tájbor
+
+g.g.A
+
+Ungarisch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Aszú (3)(4)(5)(6) puttonyos
+
+g.U.
+
+Ungarisch
+
+Aszúeszencia
+
+g.U.
+
+Ungarisch
+
+Bikavér
+
+g.U.
+
+Ungarisch
+
+Eszencia
+
+g.U.
+
+Ungarisch
+
+Fordítás
+
+g.U.
+
+Ungarisch
+
+Máslás
+
+g.U.
+
+Ungarisch
+
+Késői szüretelésű bor
+
+g.U./g.g.A
+
+Ungarisch
+
+Válogatott szüretelésű bor
+
+g.U./g.g.A
+
+Ungarisch
+
+Muzeális bor
+
+g.U./g.g.A
+
+Ungarisch
+
+Siller
+
+g.U./g.g.A
+
+Ungarisch
+
+Szamorodni
+
+g.U.
+
+Ungarisch
+
+Malta
+Weine mit geschützter Ursprungsbezeichnung
+Gozo
+Malta
+Weine mit geschützter geografischer Angabe
+Maltese Islands
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung (EG) Nr.
+1234/2007 des Rates)
+Denominazzjoni ta’ Oriġini Kontrollata
+(D.O.K.)
+
+g.U.
+
+Maltesisch
+
+Indikazzjoni Ġeografika Tipika (I.Ġ.T.)
+
+g.g.A
+
+Maltesisch
+
+169
+
+0.916.026.81
+
+Landwirtschaft
+
+Niederlande
+Weine mit geschützter geografischer Angabe
+Drenthe
+Flevoland
+Friesland
+Gelderland
+Groningen
+Limburg
+Noord Brabant
+Noord Holland
+Overijssel
+Utrecht
+Zeeland
+Zuid Holland
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Landwijn
+
+g.g.A
+
+Niederländisch
+
+Österreich
+Weine mit geschützter Ursprungsbezeichnung
+Burgenland, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Carnuntum, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Kamptal, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Kärnten, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Kremstal, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Leithaberg, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Mittelburgenland, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Neusiedlersee, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Neusiedlersee-Hügelland, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+
+170
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Niederösterreich, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Oberösterreich, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Salzburg, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Steirermark, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Süd-Oststeiermark, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Südburgenland, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Südsteiermark, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Thermenregion, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Tirol, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Traisental, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Vorarlberg, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Wachau, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Wagram, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Weinviertel, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Weststeiermark, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit
+Wien, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+Weine mit geschützter geografischer Angabe
+Bergland
+Steierland
+Weinland
+Wien
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Prädikatswein oder Qualitätswein
+besonderer Reife und Leseart,
+gegebenenfalls gefolgt von:
+
+g.U.
+
+Deutsch
+
+– Ausbruch/Ausbruchwein
+171
+
+0.916.026.81
+
+Landwirtschaft
+
+– Auslese/Auslesewein
+– Beerenauslese/Beerenauslesewein
+– Kabinett/Kabinettwein
+– Schilfwein
+– Spätlese/Spätlesewein
+– Strohwein
+– Trockenbeerenauslese
+– Eiswein
+DAC
+
+g.U.
+
+Lateinisch
+
+Districtus Austriae Controllatus
+
+g.U.
+
+Lateinisch
+
+Qualitätswein oder Qualitätswein mit
+staatlicher Prüfnummer
+
+g.U.
+
+Deutsch
+
+Landwein
+
+g.g.A
+
+Deutsch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Ausstich
+
+g.U./g.g.A
+
+Deutsch
+
+Auswahl
+
+g.U./g.g.A
+
+Deutsch
+
+Bergwein
+
+g.U./g.g.A
+
+Deutsch
+
+Klassik/Classic
+
+g.U.
+
+Deutsch
+
+Heuriger
+
+g.U./g.g.A
+
+Deutsch
+
+Gemischter Satz
+
+g.U./g.g.A
+
+Deutsch
+
+Jubiläumswein
+
+g.U./g.g.A
+
+Deutsch
+
+Reserve
+
+g.U.
+
+Deutsch
+
+Schilcher
+
+g.U./g.g.A
+
+Deutsch
+
+Sturm
+
+g.g.A
+
+Deutsch
+
+Portugal
+Weine mit geschützter Ursprungsbezeichnung
+Alenquer
+Alentejo, gegebenenfalls gefolgt von Borba
+Alentejo, gegebenenfalls gefolgt von Évora
+Alentejo, gegebenenfalls gefolgt von Granja-Amareleja
+Alentejo, gegebenenfalls gefolgt von Moura
+Alentejo, gegebenenfalls gefolgt von Portalegre
+172
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Alentejo, gegebenenfalls gefolgt von Redondo
+Alentejo, gegebenenfalls gefolgt von Reguengos
+Alentejo, gegebenenfalls gefolgt von Vidigueira
+Arruda
+Bairrada
+Beira Interior, gegebenenfalls gefolgt von Castelo Rodrigo
+Beira Interior, gegebenenfalls gefolgt von Cova da Beira
+Beira Interior, gegebenenfalls gefolgt von Pinhel
+Biscoitos
+Bucelas
+Carcavelos
+Colares
+Dão, gegebenenfalls gefolgt von Alva
+Dão, gegebenenfalls gefolgt von Besteiros
+Dão, gegebenenfalls gefolgt von Castendo
+Dão, gegebenenfalls gefolgt von Serra da Estrela
+Dão, gegebenenfalls gefolgt von Silgueiros
+Dão, gegebenenfalls gefolgt von Terras de Azurara
+Dão, gegebenenfalls gefolgt von Terras de Senhorim
+Dão Nobre
+Douro, gegebenenfalls gefolgt von Baixo Corgo
+Gleichwertige Angabe: Vinho do Douro
+Douro, gegebenenfalls gefolgt von Cima Corgo
+Gleichwertige Angabe: Vinho do Douro
+Douro, gegebenenfalls gefolgt von Douro Superior
+Gleichwertige Angabe: Vinho do Douro
+Encostas d’Aire, gegebenenfalls gefolgt von Alcobaça
+Encostas d’Aire, gegebenenfalls gefolgt von Ourém
+Graciosa
+Lafões
+Lagoa
+Lagos
+Madeira
+Gleichwertige Angabe: Madera/Vinho da Madeira/Madeira Weine/Madeira Wine/
+Vin de Madère/Vino di Madera/Madeira Wijn
+173
+
+0.916.026.81
+
+Landwirtschaft
+
+Madeirense
+Moscatel de Setúbal
+Moscatel do Douro
+Óbidos
+Palmela
+Pico
+Portimão
+Porto
+Gleichwertige Angabe: Oporto/Vinho do Porto/Vin de Porto/Port/Port Wine/
+Portwein/Portvin/Portwijn
+Ribatejo, gegebenenfalls gefolgt von Almeirim
+Ribatejo, gegebenenfalls gefolgt von Cartaxo
+Ribatejo, gegebenenfalls gefolgt von Chamusca
+Ribatejo, gegebenenfalls gefolgt von Coruche
+Ribatejo, gegebenenfalls gefolgt von Santarém
+Ribatejo, gegebenenfalls gefolgt von Tomar
+Setúbal
+Setúbal Roxo
+Tavira
+Távora-Varosa
+Torres Vedras
+Trás-os-Montes, gegebenenfalls gefolgt von Chaves
+Trás-os-Montes, gegebenenfalls gefolgt von Planalto Mirandês
+Trás-os-Montes, gegebenenfalls gefolgt von Valpaços
+Vinho do Douro, gegebenenfalls gefolgt von Baixo Corgo
+Gleichwertige Angabe: Douro
+Vinho do Douro, gegebenenfalls gefolgt von Cima Corgo
+Gleichwertige Angabe: Douro
+Vinho do Douro, gegebenenfalls gefolgt von Douro Superior
+Gleichwertige Angabe: Douro
+Vinho Verde, gegebenenfalls gefolgt von Amarante
+Vinho Verde, gegebenenfalls gefolgt von Ave
+Vinho Verde, gegebenenfalls gefolgt von Baião
+Vinho Verde, gegebenenfalls gefolgt von Basto
+Vinho Verde, gegebenenfalls gefolgt von Cávado
+174
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Vinho Verde, gegebenenfalls gefolgt von Lima
+Vinho Verde, gegebenenfalls gefolgt von Monção e Melgaço
+Vinho Verde, gegebenenfalls gefolgt von Paiva
+Vinho Verde, gegebenenfalls gefolgt von Sousa
+Vinho Verde Alvarinho
+Vinho Verde Alvarinho Espumante
+Weine mit geschützter geografischer Angabe
+Lisboa, gegebenenfalls gefolgt von Alta Estremadura
+Lisboa, gegebenenfalls gefolgt von Estremadura
+Península de Setúbal
+Tejo
+Vinho Espumante Beiras, gegebenenfalls gefolgt von Beira Alta
+Vinho Espumante Beiras, gegebenenfalls gefolgt von Beira Litoral
+Vinho Espumante Beiras, gegebenenfalls gefolgt von Terras de Sicó
+Vinho Licoroso Algarve
+Vinho Regional Açores
+Vinho Regional Alentejano
+Vinho Regional Algarve
+Vinho Regional Beiras, gegebenenfalls gefolgt von Beira Alta
+Vinho Regional Beiras, gegebenenfalls gefolgt von Beira Litoral
+Vinho Regional Beiras, gegebenenfalls gefolgt von Terras de Sicó
+Vinho Regional Duriense
+Vinho Regional Minho
+Vinho Regional Terras Madeirenses
+Vinho Regional Transmontano
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Denominação de origem
+
+g.U.
+
+Portugiesisch
+
+Denominação de origem controlada
+
+g.U.
+
+Portugiesisch
+
+DO
+
+g.U.
+
+Portugiesisch
+
+DOC
+
+g.U.
+
+Portugiesisch
+
+Indicação de proveniência regulamentada
+
+g.g.A
+
+Portugiesisch
+
+IPR
+
+g.g.A
+
+Portugiesisch
+
+175
+
+0.916.026.81
+
+Landwirtschaft
+
+Vinho doce natural
+
+g.U.
+
+Portugiesisch
+
+Vinho generoso
+
+g.U.
+
+Portugiesisch
+
+Vinho regional
+
+g.g.A
+
+Portugiesisch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Canteiro
+
+g.U.
+
+Portugiesisch
+
+Colheita Seleccionada
+
+g.U.
+
+Portugiesisch
+
+Crusted/Crusting
+
+g.U.
+
+Englisch
+
+Escolha
+
+g.U.
+
+Portugiesisch
+
+Escuro
+
+g.U.
+
+Portugiesisch
+
+Fino
+
+g.U.
+
+Portugiesisch
+
+Frasqueira
+
+g.U.
+
+Portugiesisch
+
+Garrafeira
+
+g.U./g.g.A
+
+Portugiesisch
+
+Lágrima
+
+g.U.
+
+Portugiesisch
+
+Leve
+
+g.U.
+
+Portugiesisch
+
+Nobre
+
+g.U.
+
+Portugiesisch
+
+Reserva
+
+g.U.
+
+Portugiesisch
+
+Velha reserva (oder grande reserva)
+
+g.U.
+
+Portugiesisch
+
+Ruby
+
+g.U.
+
+Englisch
+
+Solera
+
+g.U.
+
+Portugiesisch
+
+Super reserva
+
+g.U.
+
+Portugiesisch
+
+Superior
+
+g.U.
+
+Portugiesisch
+
+Tawny
+
+g.U.
+
+Englisch
+
+Vintage, gegebenenfalls gefolgt von Late
+Bottle (LBV) oder Character
+
+g.U.
+
+Englisch
+
+Vintage
+
+g.U.
+
+Englisch
+
+Rumänien
+Weine mit geschützter Ursprungsbezeichnung
+Aiud, gegebenenfalls gefolgt vom Namen der Teilregion
+Alba Iulia, gegebenenfalls gefolgt vom Namen der Teilregion
+Babadag, gegebenenfalls gefolgt vom Namen der Teilregion
+Banat, gegebenenfalls gefolgt von Dealurile Tirolului
+Banat, gegebenenfalls gefolgt von Moldova Nouă
+176
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Banat, gegebenenfalls gefolgt von Silagiu
+Banu Mărăcine, gegebenenfalls gefolgt vom Namen der Teilregion
+Bohotin, gegebenenfalls gefolgt vom Namen der Teilregion
+Cernăteşti – Podgoria, gegebenenfalls gefolgt vom Namen der Teilregion
+Coteşti, gegebenenfalls gefolgt vom Namen der Teilregion
+Cotnari
+Crişana, gegebenenfalls gefolgt von Biharia
+Crişana, gegebenenfalls gefolgt von Diosig
+Crişana, gegebenenfalls gefolgt von Şimleu Silvaniei
+Dealu Bujorului, gegebenenfalls gefolgt vom Namen der Teilregion
+Dealu Mare, gegebenenfalls gefolgt von Boldeşti
+Dealu Mare, gegebenenfalls gefolgt von Breaza
+Dealu Mare, gegebenenfalls gefolgt von Ceptura
+Dealu Mare, gegebenenfalls gefolgt von Merei
+Dealu Mare, gegebenenfalls gefolgt von Tohani
+Dealu Mare, gegebenenfalls gefolgt von Urlaţi
+Dealu Mare, gegebenenfalls gefolgt von Valea Călugărească
+Dealu Mare, gegebenenfalls gefolgt von Zoreşti
+Drăgăşani, gegebenenfalls gefolgt vom Namen der Teilregion
+Huşi, gegebenenfalls gefolgt von Vutcani
+Iana, gegebenenfalls gefolgt vom Namen der Teilregion
+Iaşi, gegebenenfalls gefolgt von Bucium
+Iaşi, gegebenenfalls gefolgt von Copou
+Iaşi, gegebenenfalls gefolgt von Uricani
+Lechinţa, gegebenenfalls gefolgt vom Namen der Teilregion
+Mehedinţi, gegebenenfalls gefolgt von Corcova
+Mehedinţi, gegebenenfalls gefolgt von Golul Drâncei
+Mehedinţi, gegebenenfalls gefolgt von Oreviţa
+Mehedinţi, gegebenenfalls gefolgt von Severin
+Mehedinţi, gegebenenfalls gefolgt von Vânju Mare
+Miniş, gegebenenfalls gefolgt vom Namen der Teilregion
+Murfatlar, gegebenenfalls gefolgt von Cernavodă
+Murfatlar, gegebenenfalls gefolgt von Medgidia
+Nicoreşti, gegebenenfalls gefolgt vom Namen der Teilregion
+177
+
+0.916.026.81
+
+Odobeşti, gegebenenfalls gefolgt vom Namen der Teilregion
+Oltina, gegebenenfalls gefolgt vom Namen der Teilregion
+Panciu, gegebenenfalls gefolgt vom Namen der Teilregion
+Pietroasa, gegebenenfalls gefolgt vom Namen der Teilregion
+Recaş, gegebenenfalls gefolgt vom Namen der Teilregion
+Sâmbureşti, gegebenenfalls gefolgt vom Namen der Teilregion
+Sarica Niculiţel, gegebenenfalls gefolgt von Tulcea
+Sebeş - Apold, gegebenenfalls gefolgt vom Namen der Teilregion
+Segarcea, gegebenenfalls gefolgt vom Namen der Teilregion
+Ştefăneşti, gegebenenfalls gefolgt von Costeşti
+Târnave, gegebenenfalls gefolgt von Blaj
+Târnave, gegebenenfalls gefolgt von Jidvei
+Târnave, gegebenenfalls gefolgt von Mediaş
+Weine mit geschützter geografischer Angabe
+Colinele Dobrogei, gegebenenfalls gefolgt vom Namen der Teilregion
+Dealurile Crişanei, gegebenenfalls gefolgt vom Namen der Teilregion
+Dealurile Moldovei oder gegebenenfalls Dealurile Covurluiului
+Dealurile Moldovei oder gegebenenfalls Dealurile Hârlăului
+Dealurile Moldovei oder gegebenenfalls Dealurile Huşilor
+Dealurile Moldovei oder gegebenenfalls Dealurile Iaşilor
+Dealurile Moldovei oder gegebenenfalls Dealurile Tutovei
+Dealurile Moldovei oder gegebenenfalls Terasele Siretului
+Dealurile Moldovei
+Dealurile Munteniei
+Dealurile Olteniei
+Dealurile Sătmarului
+Dealurile Transilvaniei
+Dealurile Vrancei
+Dealurile Zarandului
+Terasele Dunării
+Viile Caraşului
+Viile Timişului
+
+178
+
+Landwirtschaft
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Vin cu denumire de origine controlată
+(D.O.C.), gefolgt von:
+
+g.U.
+
+Rumänisch
+
+Vin spumant cu denumire de origine
+controlată – D.O.C.
+
+g.U.
+
+Rumänisch
+
+Vin cu indicaţie geografică
+
+g.g.A
+
+Rumänisch
+
+– Cules la maturitate deplină – C.M.D.
+– Cules târziu – C.T.
+– Cules la înnobilarea boabelor – C.I.B.
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Rezervă
+
+g.U./g.g.A
+
+Rumänisch
+
+Vin de vinotecă
+
+g.U.
+
+Rumänisch
+
+Slowenien
+Weine mit geschützter Ursprungsbezeichnung
+Bela krajina, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit und/oder einer Einzellage
+Belokranjec, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit und/oder einer Einzellage
+Bizeljčan, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+und/oder einer Einzellage
+Bizeljsko-Sremič, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit und/oder einer Einzellage
+Gleichwertige Angabe: Sremič-Bizeljsko
+Cviček, Dolenjska, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage
+Dolenjska, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+und/oder einer Einzellage
+Goriška Brda, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit und/oder einer Einzellage
+Gleichwertige Angabe: Brda
+Kras, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+und/oder einer Einzellage
+Metliška črnina, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit und/oder einer Einzellage
+
+179
+
+0.916.026.81
+
+Landwirtschaft
+
+Prekmurje, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit
+und/oder einer Einzellage
+Gleichwertige Angabe: Prekmurčan
+Slovenska Istra, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit und/oder einer Einzellage
+Štajerska Slovenija, gegebenenfalls gefolgt vom Namen einer kleineren geografischen Einheit und/oder einer Einzellage
+Teran, Kras, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit und/oder einer Einzellage
+Vipavska dolina, gegebenenfalls gefolgt vom Namen einer kleineren geografischen
+Einheit und/oder einer Einzellage
+Gleichwertige Angabe: Vipava, Vipavec, Vipavčan
+Weine mit geografischer Angabe
+Podravje, auch gefolgt von dem Begriff «mlado vino»; die Namen können auch in
+Adjektivform verwendet werden
+Posavje, auch gefolgt von dem Begriff «mlado vino»; die Namen können auch in
+Adjektivform verwendet werden
+Primorska, auch gefolgt von dem Begriff «mlado vino»; die Namen können auch in
+Adjektivform verwendet werden
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Kakovostno vino z zaščitenim
+geografskim poreklom (kakovostno vino
+ZGP), gegebenenfalls gefolgt von
+Mlado vino
+
+g.U.
+
+Slowenisch
+
+Kakovostno peneče vino z zaščitenim
+geografskim poreklom (Kakovostno vino
+ZGP)
+
+g.U.
+
+Slowenisch
+
+Penina
+
+g.U.
+
+Slowenisch
+
+Vino s priznanim tradicionalnim
+poimenovanjem (vino PTP)
+
+g.U.
+
+Slowenisch
+
+Renome
+
+g.U.
+
+Slowenisch
+
+Vrhunsko vino z zaščitenim geografskim
+poreklom (vrhunsko vino ZGP),
+gegebenenfalls gefolgt von:
+
+g.U.
+
+Slowenisch
+
+– Pozna trgatev
+– Izbor
+– Jagodni izbor
+– Suhi jagodni izbor
+180
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+– Ledeno vino
+– Arhivsko vino (Arhiva)
+– Slamnovino (vino iz sušenega grozdja)
+Vrhunsko peneče vino z zaščitenim
+geografskim poreklom (Vrhunsko
+peneče vino ZGP)
+
+g.g.A
+
+Slowenisch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Mlado vino
+
+g.U./g.g.A
+
+Slowenisch
+
+Slowakei
+Weine mit geschützter Ursprungsbezeichnung
+Južnoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von einer Teilregion
+und/oder kleineren geografischen Einheit
+Južnoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Dunajskostredský
+vinohradnícky rajón
+Južnoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Galantský
+vinohradnícky rajón
+Južnoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Hurbanovský
+vinohradnícky rajón
+Južnoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Komárňanský
+vinohradnícky rajón
+Južnoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Palárikovský
+vinohradnícky rajón
+Južnoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Šamorínsky
+vinohradnícky rajón
+Južnoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Strekovský vinohradnícky rajón
+Južnoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Štúrovský vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von einer Teilregion
+und/oder kleineren geografischen Einheit
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Bratislavský
+vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Doľanský vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Hlohovecký vinohradnícky rajón
+181
+
+0.916.026.81
+
+Landwirtschaft
+
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Modranský vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Orešanský vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Pezinský vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Senecký vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Skalický vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Stupavský vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Trnavský vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Vrbovský vinohradnícky rajón
+Malokarpatská vinohradnícka oblasť, gegebenenfalls gefolgt von Záhorský vinohradnícky rajón
+Nitrianska vinohradnícka oblasť, gegebenenfalls gefolgt von einer Teilregion
+und/oder kleineren geografischen Einheit
+Nitrianska vinohradnícka oblasť, gegebenenfalls gefolgt von Nitriansky vinohradnícky rajón
+Nitrianska vinohradnícka oblasť, gegebenenfalls gefolgt von Pukanecký vinohradnícky rajón
+Nitrianska vinohradnícka oblasť, gegebenenfalls gefolgt von Radošinský vinohradnícky rajón
+Nitrianska vinohradnícka oblasť, gegebenenfalls gefolgt von Šintavský vinohradnícky rajón
+Nitrianska vinohradnícka oblasť, gegebenenfalls gefolgt von Tekovský vinohradnícky rajón
+Nitrianska vinohradnícka oblasť, gegebenenfalls gefolgt von Vrábeľský vinohradnícky rajón
+Nitrianska vinohradnícka oblasť, gegebenenfalls gefolgt von Želiezovský vinohradnícky rajón
+Nitrianska vinohradnícka oblasť, gegebenenfalls gefolgt von Žitavský vinohradnícky rajón
+Nitrianska vinohradnícka oblasť, gegebenenfalls gefolgt von Zlatomoravecký vinohradnícky rajón
+
+182
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Stredoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von einer Teilregion
+und/oder kleineren geografischen Einheit
+Stredoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Fil’akovský
+vinohradnícky rajón
+Stredoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Gemerský vinohradnícky rajón
+Stredoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Hontiansky
+vinohradnícky rajón
+Stredoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Ipeľský vinohradnícky rajón
+Stredoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Modrokamencký
+vinohradnícky rajón
+Stredoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Tornaľský vinohradnícky rajón
+Stredoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Vinický vinohradnícky rajón
+Vinohradnícka oblasť Tokaj, gegebenenfalls gefolgt vom Namen einer der folgenden kleineren geografischen Einheiten: Bara/Čerhov/Černochov/Malá Tŕňa/ Slovenské Nové Mesto/Veľká Tŕňa/Viničky
+Východoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von einer Teilregion und/oder kleineren geografischen Einheit
+Východoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von
+Kráľovskochlmecký vinohradnícky rajón
+Východoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Michalovský
+vinohradnícky rajón
+Východoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Moldavský
+vinohradnícky rajón
+Východoslovenská vinohradnícka oblasť, gegebenenfalls gefolgt von Sobranecký
+vinohradnícky rajón
+Weine mit geschützter geografischer Angabe
+Južnoslovenská vinohradnícka oblasť, auch ergänzt durch den Begriff «oblastné
+vino»
+Malokarpatská vinohradnícka oblasť, auch ergänzt durch den Begriff «oblastné
+vino»
+Nitrianska vinohradnícka oblasť, auch ergänzt durch den Begriff «oblastné vino»
+Stredoslovenská vinohradnícka oblasť, auch ergänzt durch den Begriff «oblastné
+vino»
+Východoslovenská vinohradnícka oblasť, auch ergänzt durch den Begriff «oblastné
+vino»
+183
+
+0.916.026.81
+
+Landwirtschaft
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Akostné víno
+
+g.U.
+
+Slowakisch
+
+Akostné víno s prívlastkom, ergänzt durch: g.U.
+
+Slowakisch
+
+– Kabinetné
+– Neskorý zber
+– Výber z hrozna
+– Bobuľovývýber
+– Hrozienkový výber
+– Cibébový výber
+– L’adový zber
+– Slamové víno
+Esencia
+
+g.U.
+
+Slowakisch
+
+Forditáš
+
+g.U.
+
+Slowakisch
+
+Mášláš
+
+g.U.
+
+Slowakisch
+
+Pestovateľský sekt
+
+g.U.
+
+Slowakisch
+
+Samorodné
+
+g.U.
+
+Slowakisch
+
+Sekt vinohradníckej oblasti
+
+g.U.
+
+Slowakisch
+
+Výber (3)(4)(5)(6) putňový
+
+g.U.
+
+Slowakisch
+
+Výberová esencia
+
+g.U.
+
+Slowakisch
+
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. b der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+Mladé víno
+
+g.U.
+
+Slowakisch
+
+Archívne víno
+
+g.U.
+
+Slowakisch
+
+Panenská úroda
+
+g.U.
+
+Slowakisch
+
+Vereinigtes Königreich
+Weine mit geschützter Ursprungsbezeichnung
+English Vineyards
+Welsh Vineyards
+Weine mit geschützter geografischer Angabe
+England, auch ersetzt durch Berkshire
+England, auch ersetzt durch Buckinghamshire
+England, auch ersetzt durch Cheshire
+184
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+England, auch ersetzt durch Cornwall
+England, auch ersetzt durch Derbyshire
+England, auch ersetzt durch Devon
+England, auch ersetzt durch Dorset
+England, auch ersetzt durch East Anglia
+England, auch ersetzt durch Gloucestershire
+England, auch ersetzt durch Hampshire
+England, auch ersetzt durch Herefordshire
+England, auch ersetzt durch Isle of Wight
+England, auch ersetzt durch Isles of Scilly
+England, auch ersetzt durch Kent
+England, auch ersetzt durch Lancashire
+England, auch ersetzt durch Leicestershire
+England, auch ersetzt durch Lincolnshire
+England, auch ersetzt durch Northamptonshire
+England, auch ersetzt durch Nottinghamshire
+England, auch ersetzt durch Oxfordshire
+England, auch ersetzt durch Rutland
+England, auch ersetzt durch Shropshire
+England, auch ersetzt durch Somerset
+England, auch ersetzt durch Staffordshire
+England, auch ersetzt durch Surrey
+England, auch ersetzt durch Sussex
+England, auch ersetzt durch Warwickshire
+England, auch ersetzt durch West Midlands
+England, auch ersetzt durch Wiltshire
+England, auch ersetzt durch Worcestershire
+England, auch ersetzt durch Yorkshire
+Wales, auch ersetzt durch Cardiff
+Wales, auch ersetzt durch Cardiganshire
+Wales, auch ersetzt durch Carmarthenshire
+Wales, auch ersetzt durch Denbighshire
+Wales, auch ersetzt durch Gwynedd
+Wales, auch ersetzt durch Monmouthshire
+185
+
+0.916.026.81
+
+Landwirtschaft
+
+Wales, auch ersetzt durch Newport
+Wales, auch ersetzt durch Pembrokeshire
+Wales, auch ersetzt durch Rhondda Cynon Taf
+Wales, auch ersetzt durch Swansea
+Wales, auch ersetzt durch The Vale of Glamorgan
+Wales, auch ersetzt durch Wrexham
+Traditionelle Begriffe (Art. 118u Abs. 1 Bst. a der Verordnung
+(EG) Nr. 1234/2007 des Rates)
+quality (sparkling) wine
+
+g.U.
+
+Englisch
+
+Regional wine
+
+g.g.A
+
+Englisch
+
+NB: Die kursiv geschriebenen Begriffe dienen lediglich zur Information und/oder Erläuterung
+und unterliegen somit nicht den Schutzbestimmungen gemäss diesem Anhang.
+
+186
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Teil B: Geschützte Namen von Weinbauerzeugnissen mit Ursprung in
+der Schweiz
+Weine mit kontrollierter Ursprungsbezeichnung
+Auvernier
+Basel-Landschaft
+Basel-Stadt
+Bern/Berne
+Bevaix
+Bielersee/Lac de Bienne
+Bôle
+Bonvillars
+Boudry
+Chablais
+Champréveyres
+Château de Choully
+Château de Collex
+Château du Crest
+Cheyres
+Chez-le-Bart
+Colombier
+Corcelles-Cormondrèche
+Cornaux
+Cortaillod
+Coteau de Bossy
+Coteau de Bourdigny
+Coteau de Chevrens
+Coteau de Choulex
+Coteau de Choully
+Coteau de Genthod
+Coteau de la vigne blanche
+Coteau de Lully
+Coteau de Peissy
+Coteau des Baillets
+Coteaux de Dardagny
+187
+
+0.916.026.81
+
+Coteaux de Peney
+Côtes de Landecy
+Côtes de Russin
+Côtes-de-l’Orbe
+Cressier
+Domaine de l’Abbaye
+Entre-deux-Lacs
+Fresens
+Genève
+Glarus
+Gorgier
+Grand Carraz
+Graubünden/Grigioni
+Hauterive
+La Béroche
+La Côte
+La Coudre
+La Feuillée
+Lavaux
+Le Landeron
+Luzern
+Mandement de Jussy
+Neuchâtel
+Nidwalden
+Obwalden
+Peseux
+Rougemont
+Saint-Aubin-Sauges
+Saint-Blaise
+Schaffhausen
+Schwyz
+Solothurn
+St. Gallen
+Thunersee
+188
+
+Landwirtschaft
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Thurgau
+Ticino gegebenenfalls unter Voranstellung von «Rosso del», «Bianco del» oder
+«Rosato del»
+Uri
+Valais/Wallis
+Vaud
+Vaumarcus
+Ville de Neuchâtel
+Vully
+Zürich
+Zürichsee
+Zug
+Traditionelle Begriffe
+Auslese/Sélection/Selezione
+Appellation d’origine
+Appellation d’origine contrôlée (AOC)
+Attestierter Winzerwy
+Beerenauslese/Sélection de grains nobles
+Beerli/Beerliwein
+Château/Schloss/Castello51
+Cru
+Denominazione di origine
+Denominazione di origine controllata (DOC)
+Eiswein/vin de glace
+Federweiss/Weissherbst52
+Flétri/Flétri sur souche
+Gletscherwein/Vin des Glaciers
+Grand Cru
+Indicazione geografica tipica (IGT)
+
+51
+52
+
+Diese Begriffe sind nur geschützt für die Kantone, in denen sie genau definiert sind, d.h.
+Vaud, Valais und Genève.
+Der Schutz dieser Begriffe gilt unbeschadet der Verwendung des traditionellen deutschen
+Begriffs «Federweisser» für zum Verzehr bestimmten teilweise gegorenen Traubenmost
+gemäss Artikel 34c der deutschen Weinverordnung und Artikel 40 der Verordnung (EG)
+Nr. 607/2009 der Kommission.
+
+189
+
+0.916.026.81
+
+Landwirtschaft
+
+Kontrollierte Ursprungsbezeichnung (KUB/AOC)
+La Gerle
+Landwein
+Œil-de-Perdrix53
+Passerillé/Strohwein/Sforzato54
+Premier Cru
+Pressé doux/Süssdruck
+Primeur/Vin nouveau/Novello
+Riserva
+Schiller
+Spätlese/Vendange tardive/Vendemmia tardiva55
+Sur lie(s)/auf der Hefe ausgebaut
+Tafelwein
+Terravin
+Trockenbeerenauslese
+Ursprungsbezeichnung
+Village(s)
+Vin de pays
+Vin de table
+Vin doux naturel56
+Vinatura
+Vino da tavola
+VITI
+Winzerwy
+Traditionelle Namen
+Dôle
+Dorin
+
+53
+54
+55
+56
+
+190
+
+Dieser Begriff ist geschützt unbeschadet des Artikels 40 der Verordnung (EG)
+Nr. 607/2009 der Kommission.
+Für Ausfuhren in die Union: Gesamtalkoholgehalt (vorhandener und potenzieller)
+16 % vol.
+Für Ausfuhren in die Union muss der natürliche Zuckergehalt um mindestens 1 % über
+dem Jahresdurchschnitt anderer Weine liegen.
+Für Ausfuhren in die Union gilt dieser Begriff für einen Likörwein mit strikteren Merkmalen hinsichtlich des Zuckerertrags und -gehalts (ursprünglicher natürlicher Zuckergehalt 252 g/l).
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Ermitage du Valais oder Hermitage du Valais
+Fendant
+Goron
+Johannisberg du Valais
+Malvoisie du Valais
+Nostrano
+Salvagnin
+Païen oder Heida
+
+191
+
+0.916.026.81
+
+Landwirtschaft
+
+Anlage 5
+
+Bedingungen und Verfahren gemäss Artikel 8 Absatz 9
+und Artikel 25 Absatz 1 Buchstabe b
+I.
+
+Der Schutz der in Artikel 8 dieses Anhangs genannten Namen steht der
+Verwendung der Namen der folgenden Rebsorten für Weine mit Ursprung in
+der Schweiz nicht entgegen, sofern dies den schweizerischen Rechtsvorschriften entspricht und die Namen gemeinsam mit einer geografischen Angabe angeführt werden, aus der die Herkunft des Weins klar hervorgeht:
+– Ermitage/Hermitage;
+– Johannisberg.
+
+II.
+
+Gemäss Artikel 25 Buchstabe b und vorbehaltlich besonderer Bestimmungen, die auf die Regelung über die Begleitpapiere für die Beförderung anwendbar sind, gilt dieser Anhang nicht für Weinbauerzeugnisse:
+a) die Reisende im Gepäck für ihren Privatverbrauch mitführen;
+b) die zwischen Privatpersonen für ihren Privatverbrauch versandt werden;
+c) die zum Umzugsgut oder zum Erbe von Privatpersonen gehören;
+d) die bis zu einer Menge von höchstens 1 hl für wissenschaftliche oder
+technische Versuchszwecke eingeführt werden;
+e) die als Teil der Freimengen für diplomatische, konsularische oder ähnliche Einrichtungen eingeführt werden;
+f) die sich im Bordvorrat internationaler Transportmittel befinden.
+
+192
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
+Erklärung der Kommission zu Artikel 7
+Die Europäische Union erklärt, dass sie keine Einwände gegen die Verwendung
+der Begriffe «geschützte Ursprungsbezeichnung» und «geschützte geografische
+Bezeichnung», einschliesslich ihrer Abkürzungen «g.U.» und «g.g.A.», gemäss
+Artikel 7 Absatz 1 von Anhang 7 des Abkommens zwischen der Europäischen
+Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Handel mit
+landwirtschaftlichen Erzeugnissen durch die Schweiz erheben wird, sofern die
+schweizerischen Rechtsvorschriften über geografische Angaben für Agrar- und Weinbauerzeugnisse mit den Rechtsvorschriften der Europäischen Union in Einklang stehen.
+
+193
 
 0.916.026.81
 
@@ -18408,7 +11163,7 @@ der Bezeichnungen im Sektor Spirituosen und aromatisierte
 weinhaltige Getränke
 Art. 1
 Die Parteien kommen überein, den Handel mit Spirituosen und aromatisierten weinhaltigen Getränken auf der Grundlage der Nichtdiskriminierung und der Gegenseitigkeit zu erleichtern und zu fördern.
-Art. 270
+Art. 257
 Dieser Anhang gilt für Spirituosen und aromatisierte Getränke (aromatisierte Weine,
 aromatisierte weinhaltige Getränke und aromatisierte weinhaltige Cocktails), die in
 den Rechtsvorschriften gemäss Anlage 5 definiert sind.
@@ -18439,11 +11194,12 @@ e)
 «Aufmachung»: die Bezeichnungen, die auf den Behältnissen, einschliesslich Verschluss, auf der Etikettierung und auf der Verpackung verwendet
 werden;
 
-70
+57
 
-236
+194
 
-Fassung gemäss Art. 1 Ziff. 16 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
+Fassung gemäss Art. 1 Ziff. 16 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des
+Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -18471,7 +11227,7 @@ d)
 
 bei aromatisierten Getränken mit Ursprung in der Schweiz die Bezeichnungen gemäss Anlage 4.
 
-2.71 Gemäss der in Anlage 5 Buchstabe a erster Gedankenstrich genannten Verordnung kann die Bezeichnung «Tresterbrand» oder «Trester» für die in den italienischsprachigen Gebieten der Schweiz aus dort geernteten Trauben hergestellten Spirituosen, die in Anlage 2 aufgeführt sind, durch die Bezeichnung «Grappa» ersetzt
+2.58 Gemäss der in Anlage 5 Buchstabe a erster Gedankenstrich genannten Verordnung kann die Bezeichnung «Tresterbrand» oder «Trester» für die in den italienischsprachigen Gebieten der Schweiz aus dort geernteten Trauben hergestellten Spirituosen, die in Anlage 2 aufgeführt sind, durch die Bezeichnung «Grappa» ersetzt
 werden.
 Art. 5
 1. In der Schweiz gilt für die geschützten Bezeichnungen der Gemeinschaft folgendes:
@@ -18484,16 +11240,16 @@ Sie dürfen nur gemäss den Rechts- und Verwaltungsvorschriften der Schweiz verw
 sie sind ausschliesslich den Spirituosen und aromatisierten Getränken mit Ursprung
 in der Schweiz vorbehalten, auf welche sie sich beziehen.
 3. Unbeschadet der Artikel 22 und 23 des Abkommens über handelsbezogene
-Aspekte der Rechte des geistigen Eigentums, die in Anhang 1C des Übereinkommens zur Errichtung der Welthandelsorganisation72 (im folgenden TRIPS genannt)
+Aspekte der Rechte des geistigen Eigentums, die in Anhang 1C des Übereinkommens zur Errichtung der Welthandelsorganisation59 (im folgenden TRIPS genannt)
 aufgeführt sind, treffen die Parteien gemäss diesem Anhang alle erforderlichen
-71
+58
 
-72
+59
 
 Fassung gemäss Art. 1 Ziff. 17 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
 SR 0.632.20
 
-237
+195
 
 0.916.026.81
 
@@ -18505,13 +11261,16 @@ Gebiet der Parteien verwendet werden. Jede Partei stellt den Beteiligten die Rec
 eines aromatisierten Getränks zu verhindern, die bzw. das nicht den Ursprung hat,
 der in der betreffenden Bezeichnung genannt wird oder in dem diese Bezeichnung
 traditionell verwendet wird.
-4.73 Die Parteien verzichten darauf, die Bestimmungen von Artikel 24 Absätze 4, 6
+4.60 Die Parteien verzichten darauf, die Bestimmungen von Artikel 24 Absätze 4, 6
 und 7 des TRIPS-Übereinkommens in Anspruch zu nehmen, um den Schutz eines
 Namens der anderen Partei abzulehnen.
-Art. 6
+Art. 661
 Der Schutz gemäss Artikel 5 gilt auch dann, wenn der tatsächliche Ursprung der
-Spirituose oder des aromatisierten Getränks angegeben ist oder wenn die Bezeichnung in einer Übersetzung oder in Verbindung mit Begriffen wie «Art», «Typ»,
-«Stil», «Fasson», «Nachahmung», «Verfahren» oder ähnlichen Angaben, einschliesslich graphischer Zeichen, verwendet wird, die zur Irreführung geeignet sind.
+Spirituose oder des aromatisierten Getränks angegeben ist oder wenn die betreffende
+Bezeichnung in Übersetzung, Transkription oder Transliteration oder in Verbindung
+mit Begriffen wie «Art», «Typ», «Stil», «Fasson», «Nachahmung», «Verfahren»
+oder ähnlichen Ausdrücken, einschliesslich graphischer Zeichen, die zur Irreführung
+geeignet sind, verwendet wird.
 Art. 7
 Werden für Spirituosen oder aromatisierte Getränke gleichlautende Bezeichnungen
 verwendet, so wird jede Bezeichnung geschützt. Die Parteien legen die praktischen
@@ -18526,20 +11285,25 @@ Art. 9
 Dieser Anhang verpflichtet keine der Parteien, eine Bezeichnung der anderen Partei
 zu schützen, die in ihrem Ursprungsland nicht oder nicht mehr geschützt ist oder
 dort ungebräuchlich geworden ist.
-Art. 10
-Werden Spirituosen oder aromatisierte Getränke mit Ursprung in den Gebieten der
-Parteien ausgeführt und ausserhalb dieser Gebiete vermarktet, so ergreifen die
-Parteien alle erforderlichen Massnahmen, um zu gewährleisten, dass die gemäss
-73
 
-238
+60
+
+61
+
+196
 
 Fassung gemäss Art. 1 Ziff. 18 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
+Fassung gemäss Art. 1 Ziff. 1 des Beschlusses Nr. 2/2012 des Gemischten Ausschusses
+für Landwirtschaft vom 3. Mai 2012, in Kraft seit 4. Mai 2012 (AS 2012 3385).
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
+Art. 10
+Werden Spirituosen oder aromatisierte Getränke mit Ursprung in den Gebieten der
+Parteien ausgeführt und ausserhalb dieser Gebiete vermarktet, so ergreifen die
+Parteien alle erforderlichen Massnahmen, um zu gewährleisten, dass die gemäss
 diesem Anhang geschützten Bezeichnungen einer Partei nicht verwendet werden,
 um eine Spirituose oder ein aromatisiertes Getränk mit Ursprung in der anderen
 Partei zu bezeichnen.
@@ -18570,19 +11334,18 @@ höchstens 1 hl eingeführt;
 ee) sie sind für diplomatische, konsularische oder vergleichbare Einrichtungen bestimmt und werden als Teil der ihnen eingeräumten Freimengen eingeführt;
 ff) sie befinden sich im Bordvorrat internationaler Verkehrsmittel.
 
+197
+
+0.916.026.81
+
+Landwirtschaft
+
 Art. 14
 1. Jede Partei benennt die Stellen, die für die Überwachung der Einhaltung dieses
 Anhangs zuständig sind.
 2. Die Parteien teilen einander spätestens zwei Monate nach Inkrafttreten dieses
 Anhangs Namen und Anschriften der betreffenden Stellen mit. Zwischen diesen
 Stellen findet eine enge und direkte Zusammenarbeit statt.
-
-239
-
-0.916.026.81
-
-Landwirtschaft
-
 Art. 15
 1. Hat eine der Stellen gemäss Artikel 14 den begründeten Verdacht, dass
 a)
@@ -18626,17 +11389,16 @@ Angaben, die für die eingehende Prüfung des betreffenden Falls erforderlich si
 oder die Wirksamkeit der Massnahmen zur Betrugsbekämpfung beeinträchtigt, so
 können ohne vorherige Konsultationen geeignete vorläufige Schutzmassnahmen
 getroffen werden, sofern unmittelbar nach Ergreifen der Massnahmen Konsultationen stattfinden.
-4. Haben die Parteien nach Abschluss der Konsultationen gemäss Absatz 1 keine
-Einigung erzielt, so kann die Partei, die die Konsultationen beantragt oder die in
-Absatz 3 genannten Massnahmen getroffen hat, geeignete Schutzmassnahmen
-ergreifen, um die Anwendung dieses Anhangs zu ermöglichen.
-
-240
+198
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
+4. Haben die Parteien nach Abschluss der Konsultationen gemäss Absatz 1 keine
+Einigung erzielt, so kann die Partei, die die Konsultationen beantragt oder die in
+Absatz 3 genannten Massnahmen getroffen hat, geeignete Schutzmassnahmen
+ergreifen, um die Anwendung dieses Anhangs zu ermöglichen.
 Art. 17
 1. Die gemäss Artikel 6 Absatz 7 des Abkommens eingesetzte Arbeitsgruppe «Spirituosen», im Folgenden Arbeitsgruppe genannt, tagt auf Antrag einer der Parteien
 und entsprechend den Erfordernissen der Anwendung des Abkommens abwechselnd
@@ -18660,354 +11422,1776 @@ bezeichnet oder aufgemacht sind, deren Bezeichnung oder Aufmachung jedoch nach
 einer Änderung dieses Abkommens dessen Bestimmungen nicht mehr entspricht, bis
 zur Erschöpfung der Bestände in den Verkehr gebracht werden.
 
-241
+199
 
 0.916.026.81
 
 Landwirtschaft
 
-Anlage 174
+Anlage 162
 
-Geschützte Bezeichnungen für Spirituosen mit Ursprung
-in der Gemeinschaft
-(gemäss Art. 5 Abs. 3 der V [EWG] Nr. 1576/89)
+Geografische Angaben für Spirituosen mit Ursprung
+in der Europäischen Union
+Produktkategorie
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
 1. Rum
-Rhum de la Martinique/Rhum de la Martinique traditionnel
-Rhum de la Guadeloupe/Rhum de la Guadeloupe traditionnel
-Rhum de la Réunion/Rhum de la Réunion traditionnel
-Rhum de la Guyane/Rhum de la Guyane traditionnel
+Rhum de la Martinique
+
+Frankreich
+
+Rhum de la Guadeloupe
+
+Frankreich
+
+Rhum de la Réunion
+
+Frankreich
+
+Rhum de la Guyane
+
+Frankreich
+
+Rhum de sucrerie de la Baie du Galion
+
+Frankreich
+
+Rhum des Antilles françaises
+
+Frankreich
+
+Rhum des départements français
+d’outre-mer
+
+Frankreich
+
 Ron de Málaga
+
+Spanien
+
 Ron de Granada
+
+Spanien
+
 Rum da Madeira
-2. (a) Whisky
+
+Portugal
+
+2. Whisky/Whiskey
 Scotch Whisky
-Irish Whisky
+
+Vereinigtes
+Königreich
+(Schottland)
+
+Irish Whiskey/Uisce Beatha Eireannach/
+Irish Whisky63
+
+Irland
+
 Whisky español
-(Diese Bezeichnungen können durch die Angaben «malt» oder «grain» ergänzt
-werden)
-(b) Whiskey
-Irish Whiskey
-Uisce Beatha Eireannach/Irish Whiskey
-(Diese Bezeichnungen können durch die Angabe «Pot Still» ergänzt werden)
+
+Spanien
+
+Whisky breton/Whisky de Bretagne
+
+Frankreich
+
+Whisky alsacien/Whisky d’Alsace
+
+Frankreich
+
 3. Getreidespirituosen
-Eau de vie de seigle de marque nationale luxembourgeoise
-Korn
-Kornbrand
-4. Weinbrand
-Eau de vie de Cognac
-Eau de vie des Charentes
-Cognac
-(Die Bezeichnung «Cognac» kann durch eine der folgenden Angaben ergänzt werden:
-– Fine
-– Grande Fine Champagne
-– Grande Champagne
-– Petite Fine Champagne
-– Fine Champagne
-74
+Eau-de-vie de seigle de marque nationale
+luxembourgeoise
 
-242
+62
+63
 
-Fassung gemäss Art. 1 Ziff. 19 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
+200
+
+Luxemburg
+
+Fassung gemäss Art. 1 Ziff. 2 des Beschlusses Nr. 2/2012 des Gemischten Ausschusses
+für Landwirtschaft vom 3. Mai 2012, in Kraft seit 4. Mai 2012 (AS 2012 3385).
+Die geografische Angabe «Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky» umfasst in Irland und Nordirland hergestellten Whisky/Whiskey.
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
+Produktkategorie
+
 0.916.026.81
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Korn/Kornbrand
+
+Deutschland,
+Österreich,
+Belgien
+(deutschsprachige
+Gemeinschaft)
+
+Münsterländer Korn/Kornbrand
+
+Deutschland
+
+Sendenhorster Korn/Kornbrand
+
+Deutschland
+
+Bergischer Korn/Kornbrand
+
+Deutschland
+
+Emsländer Korn/Kornbrand
+
+Deutschland
+
+Haselünner Korn/Kornbrand
+
+Deutschland
+
+Hasetaler Korn/Kornbrand
+
+Deutschland
+
+Samanė
+
+Litauen
+
+Eau-de-vie de Cognac
+
+Frankreich
+
+Eau-de-vie des Charentes
+
+Frankreich
+
+Eau-de-vie de Jura
+
+Frankreich
+
+Cognac
+
+Frankreich
+
+4. Branntwein
+
+(Die Bezeichnung «Cognac» kann durch
+eine der folgenden Angaben ergänzt werden:
+– Fine
+
+Frankreich
+
+– Grande Fine Champagne
+
+Frankreich
+
+– Grande Champagne
+
+Frankreich
+
+– Petite Fine Champagne
+
+Frankreich
+
+– Petite Champagne
+
+Frankreich
+
+– Fine Champagne
+
+Frankreich
 
 – Borderies
+
+Frankreich
+
 – Fins Bois
+
+Frankreich
+
 – Bons Bois)
+
+Frankreich
+
 Fine Bordeaux
+
+Frankreich
+
+Fine de Bourgogne
+
+Frankreich
+
 Armagnac
-Bas Armagnac
-Haut Armagnac
-Ténarèse
-Eau de vie de vin de la Marne
-Eau de vie de vin originaire d’Aquitaine
-Eau de vie de vin de Bourgogne
-Eau de vie de vin originaire du Centre Est
-Eau de vie de vin originaire de Franche Comté
-Eau de vie de vin originaire du Bugey
-Eau de vie de vin de Savoie
-Eau de vie de vin originaire des Coteaux de la Loire
-Eau de vie de vin des Côtes du Rhône
-Eau de vie de vin originaire de Provence
-Eau de vie de Faugères/Faugères
-Eau de vie de vin originaire du Languedoc
-Aguardente do Minho
-Aguardente do Douro
-Aguardente da Beira Interior
-Aguardente da Bairrada
-Aguardente do Oeste
-Aguardente do Ribatejo
-Aguardente do Alentejo
-Aguardente do Algarve
-«Vinars Târnave», «Vinars Vaslui», «Vinars Murfatlar», «Vinars Vrancea», «Vinars
-Segarcea»
-5. Brandy
-Brandy de Jerez
-Brandy del Penedés
-Brandy italiano
-Brandy Αττικής/Brandy aus Attika
-Brandy Πελοποννήσου/Brandy vom Peloponnes
-Brandy Κεντρικής Ελλάδας/Brandy aus Mittelgriechenland
-Deutscher Weinbrand
-Wachauer Weinbrand
-Weinbrand Dürnstein
-Karpatské brandy špeciál
-6. Tresterbrand
-Eau de vie de marc de Champagne
-Marc de Champagne
-Eau de vie de marc originaire d’Aquitaine
-243
+
+Frankreich
+
+Bas-Armagnac
+
+Frankreich
+201
 
 0.916.026.81
 
+Produktkategorie
+
 Landwirtschaft
 
-Eau de vie de marc de Bourgogne
-Eau de vie de marc originaire du Centre Est
-Eau de vie de marc originaire de Franche Comté
-Eau de vie de marc originaire de Bugey
-Eau de vie de marc originaire de Savoie
-Marc de Bourgogne
-Marc de Savoie
-Marc d’Auvergne
-Eau de vie de marc originaire des Coteaux de la Loire
-Eau de vie de marc des Côtes du Rhône
-Eau de vie de marc originaire de Provence
-Eau de vie de marc originaire du Languedoc
-Marc d’Alsace Gewürztraminer
-Marc de Lorraine
-Bagaceira do Minho
-Bagaceira do Douro
-Bagaceira da Beira Interior
-Bagaceira da Bairrada
-Bagaceira do Oeste
-Bagaceira do Ribatejo
-Bagaceiro do Alentejo
-Bagaceira do Algarve
-Orujo gallego
-Grappa
-Grappa di Barolo
-Grappa piemontese/Grappa del Piemonte
-Grappa lombarda/Grappa di Lombardia
-Grappa trentina/Grappa del Trentino
-Grappa friulana/Grappa del Friuli
-Grappa veneta/Grappa del Veneto
-Südtiroler Grappa/Grappa dell’Alto Adige
-Τσικουδια Κρητης/Tsikoudia aus Kreta
-Τσιπουρο Μακεδονιας/Tsipouro aus Makedonien
-Τσιπουρο Θεσσαλιας/Tsipouro aus Thessalien
-Τσιπουρο Τυρναβου/Tsipouro aus Tyrnavos
-Eau de vie de marc de marque nationale luxembourgeoise
-Zivania
-Сунгурларска гроздова ракия или гроздова ракия от Сунгурларе/Sungurlarska
-grozdova rakya oder Grozdova rakya aus Sungurlare
-Сливенска гроздова ракия или Гроздова ракия от Сливен (Сливенска перла)/
-Slivenska grozdova rakya oder Grozdova rakya aus Sliven (Slivenska perla)
-Стралджанска гроздова ракия или Гроздова ракия от Стралджа (Стралджанска
-мускатова ракия) /Straldjanska grozdova rakya oder Grozdova rakya aus Straldja
-(Straldjanska Muscatova rakya)
-Поморийска гроздова или гроздова ракия от Поморие/Pomoderiyska grozdova
-rakya oder Grozdova rakya aus Pomoderie
+Geografische Angabe
 
-244
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Haut-Armagnac
+
+Frankreich
+
+Armagnac-Ténarèze
+
+Frankreich
+
+Blanche Armagnac
+
+Frankreich
+
+Eau-de-vie de vin de la Marne
+
+Frankreich
+
+Eau-de-vie de vin originaire d’Aquitaine
+
+Frankreich
+
+Eau-de-vie de vin de Bourgogne
+
+Frankreich
+
+Eau-de-vie de vin originaire du Centre-Est
+
+Frankreich
+
+Eau-de-vie de vin originaire de FrancheComté
+
+Frankreich
+
+Eau-de-vie de vin originaire du Bugey
+
+Frankreich
+
+Eau-de-vie de vin de Savoie
+
+Frankreich
+
+Eau-de-vie de vin originaire des Coteaux
+de la Loire
+
+Frankreich
+
+Eau-de-vie de vin des Côtes-du-Rhône
+
+Frankreich
+
+Eau-de-vie de vin originaire de Provence
+
+Frankreich
+
+Eau-de-vie de Faugères/Faugères
+
+Frankreich
+
+Eau-de-vie de vin originaire du Languedoc
+
+Frankreich
+
+Aguardente de Vinho Douro
+
+Portugal
+
+Aguardente de Vinho Ribatejo
+
+Portugal
+
+Aguardente de Vinho Alentejo
+
+Portugal
+
+Aguardente de Vinho da Região dos Vinhos
+Verdes
+
+Portugal
+
+Aguardente de Vinho da Região dos Vinhos
+Verdes de Alvarinho
+
+Portugal
+
+Aguardente de Vinho Lourinhã
+
+Portugal
+
+Bulgarien
+Сунгурларска гроздова ракия/Гроздова
+ракия от Сунгурларе/Sungurlarska grozdova rakiya/Grozdova rakiya
+aus Sungurlare
+Сливенска перла (Сливенска гроздова
+ракия/Гроздова ракия от Сливен)/
+Slivenska perla (Slivenska grozdova
+rakiya/Grozdova rakiya aus Sliven)
+
+202
+
+Bulgarien
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-0.916.026.81
-
-Русенска гроздова ракия или Гроздова ракия от Русе (Русенска бисерна
-гроздова ракия)/Rusenska grozdova rakya oder Grozdova rakya aus Ruse (Russenska biserna grozdova rakya)
-Бургаска гроздова ракия или гроздова ракия от Бургас (Бургаска мускатова
-ракия)/Burgaska grozdova rakya oder Grozdova rakya aus Burgas (Bourgaska
-Muscatova rakya)
-Добруджанска гроздова ракия или Гроздова ракия от Добруджа
-(Добруджанска мускатова ракия)/Dobrudjanska grozdova rakya oder Grozdova
-rakya aus Dobrudja (Dobrudjanska muscatova rakya)
-Сухиндолска гроздова ракия или Гроздова ракия от Сухиндол/Suhindolska
-grozdova rakya oder Grozdova rakya aus Suhindol
-Карловска гроздова ракия или Гроздова ракия от Карлово/Karlovska grozdova
-rakya oder Grozdova rakya aus Karlovo
-7. Obstbrand
-Schwarzwälder Kirschwasser
-Schwarzwälder Himbeergeist
-Schwarzwälder Mirabellenwasser
-Schwarzwälder Williamsbirne
-Schwarzwälder Zwetschgenwasser
-Fränkisches Zwetschgenwasser
-Fränkisches Kirschwasser
-Fränkischer Obstler
-Mirabelle de Lorraine
-Kirsch d’Alsace
-Quetsch d’Alsace
-Framboise d’Alsace
-Mirabelle d’Alsace
-Kirsch de Fougerolles
-Südtiroler Williams/Williams dell’Alto Adige
-Südtiroler Aprikot/Aprikot dell’Alto Adige/Südtiroler
-Südtiroler Marille/Marille dell’Alto Adige/Marille
-Südtiroler Kirsch/Kirsch dell’Alto Adige
-Südtiroler Zwetschgeler/Zwetschgeler dell’Alto Adige
-Südtiroler Obstler/Obstler dell’Alto Adige
-Südtiroler Gravensteiner/Gravensteiner dell’Alto Adige
-Südtiroler Golden Delicious/Golden Delicious dell’Alto Adige
-Williams friulano/Williams del Friuli
-Sliwovitz del Veneto
-Sliwovitz del Friuli Venezia Giulia
-Sliwovitz del Trentino Alto Adige
-Distillato di mele trentino/Distillato di mele del Trentino
-Williams trentino/Williams del Trentino
-Sliwovitz trentino/Sliwovitz del Trentino
-Aprikot trentino/Aprikot del Trentino
-Medronheira do Algarve
-Medronheira do Buçaco
-245
+Produktkategorie
 
 0.916.026.81
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Стралджанска Мускатова
+ракия/Мускатова ракия от
+Стралджа/Straldjanska Muscatova
+rakiya/Muscatova rakiya aus Straldja
+
+Bulgarien
+
+Поморийска гроздова ракия/Гроздова
+ракия от Поморие/Pomoriyska grozdova
+rakiya/Grozdova rakiya aus Pomorie
+
+Bulgarien
+
+Русенска бисерна гроздова ракия/Бисерна Bulgarien
+гроздова ракия от Русе/Russenska biserna
+grozdova rakiya/Biserna grozdova rakiya
+aus Ruse
+Бургаска Мускатова ракия/Мускатова
+ракия от Бургас/Bourgaska Muscatova
+rakiya/Muscatova rakiya aus Burgas
+
+Bulgarien
+
+Добруджанска мускатова
+Bulgarien
+ракия/Мускатова ракия от Добруджа/
+Dobrudjanska muscatova rakiya/Muscatova
+rakiya aus der Dobrudja
+Сухиндолска гроздова ракия/Гроздова
+ракия от Сухиндол/Suhindolska grozdova
+rakiya/Grozdova rakiya aus Suhindol
+
+Bulgarien
+
+Карловска гроздова ракия/Гроздова
+Ракия от Карлово/Karlovska grozdova
+rakiya/Grozdova Rakiya aus Karlovo
+
+Bulgarien
+
+Vinars Târnave
+
+Rumänien
+
+Vinars Vaslui
+
+Rumänien
+
+Vinars Murfatlar
+
+Rumänien
+
+Vinars Vrancea
+
+Rumänien
+
+Vinars Segarcea
+
+Rumänien
+
+5. Brandy/Weinbrand
+Brandy de Jerez
+
+Spanien
+
+Brandy del Penedés
+
+Spanien
+
+Brandy italiano
+
+Italien
+
+Brandy Αττικής/Brandy aus Attika
+
+Griechenland
+
+203
+
+0.916.026.81
+
+Produktkategorie
 
 Landwirtschaft
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Brandy Πελοποννήσου/Brandy aus dem
+Peloponnes
+
+Griechenland
+
+Brandy Κεντρικής Ελλάδας/Brandy aus
+Zentralgriechenland
+
+Griechenland
+
+Deutscher Weinbrand
+
+Deutschland
+
+Wachauer Weinbrand
+
+Österreich
+
+Weinbrand Dürnstein
+
+Österreich
+
+Pfälzer Weinbrand
+
+Deutschland
+
+Karpatské brandy špeciál
+
+Slowakei
+
+Brandy français/Brandy de France
+
+Frankreich
+
+Marc de Champagne/Eau-de-vie de marc
+de Champagne
+
+Frankreich
+
+Marc d’Aquitaine/Eau-de-vie de marc
+originaire d’Aquitaine
+
+Frankreich
+
+Marc de Bourgogne/Eau-de-vie de marc de
+Bourgogne
+
+Frankreich
+
+Marc du Centre-Est/Eau-de-vie de marc
+originaire du Centre-Est
+
+Frankreich
+
+Marc de Franche-Comté/Eau-de-vie de
+marc originaire de Franche-Comté
+
+Frankreich
+
+Marc du Bugey/Eau-de-vie de marc
+originaire de Bugey
+
+Frankreich
+
+Marc de Savoie/Eau-de-vie de marc
+originaire de Savoie
+
+Frankreich
+
+Marc des Côteaux de la Loire/Eau-de-vie
+de marc originaire des Coteaux de la Loire
+
+Frankreich
+
+Marc des Côtes-du-Rhône/Eau-de-vie de
+marc des Côtes du Rhône
+
+Frankreich
+
+Marc de Provence/Eau-de-vie de marc
+originaire de Provence
+
+Frankreich
+
+Marc du Languedoc/Eau-de-vie de marc
+originaire du Languedoc
+
+Frankreich
+
+Marc d’Alsace Gewürztraminer
+
+Frankreich
+
+6. Tresterbrand
+
+204
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Produktkategorie
+
+Geografische Angabe
+
+0.916.026.81
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Marc de Lorraine
+
+Frankreich
+
+Marc d’Auvergne
+
+Frankreich
+
+Marc du Jura
+
+Frankreich
+
+Aguardente Bagaceira Bairrada
+
+Portugal
+
+Aguardente Bagaceira Alentejo
+
+Portugal
+
+Aguardente Bagaceira da Região dos
+Vinhos Verdes
+
+Portugal
+
+Aguardente Bagaceira da Região dos
+Vinhos Verdes de Alvarinho
+
+Portugal
+
+Orujo de Galicia
+
+Spanien
+
+Grappa
+
+Italien
+
+Grappa di Barolo
+
+Italien
+
+Grappa piemontese/Grappa del Piemonte
+
+Italien
+
+Grappa lombarda/Grappa di Lombardia
+
+Italien
+
+Grappa trentina/Grappa del Trentino
+
+Italien
+
+Grappa friulana/Grappa del Friuli
+
+Italien
+
+Grappa veneta/Grappa del Veneto
+
+Italien
+
+Südtiroler Grappa/Grappa dell’Alto Adige
+
+Italien
+
+Grappa siciliana/Grappa di Sicilia
+
+Italien
+
+Grappa di Marsala
+
+Italien
+
+Τσικουδιά/Tsikoudia
+
+Griechenland
+
+Τσικουδιά Κρήτης/Tsikoudia aus Kreta
+
+Griechenland
+
+Τσίπουρο/Tsipouro
+
+Griechenland
+
+Τσίπουρο Μακεδονίας/Tsipouro
+aus Makedonien
+
+Griechenland
+
+Τσίπουρο Θεσσαλίας/Tsipouro
+aus Thessalien
+
+Griechenland
+
+Τσίπουρο Τυρνάβου/Tsipouro
+aus Tyrnavos
+
+Griechenland
+
+Eau-de-vie de marc de marque nationale
+luxembourgeoise
+
+Luxemburg
+
+205
+
+0.916.026.81
+
+Produktkategorie
+
+Landwirtschaft
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Ζιβανία/Τζιβανία/Ζιβάνα/Zivania
+
+Zypern
+
+Törkölypálinka
+
+Ungarn
+
+Schwarzwälder Kirschwasser
+
+Deutschland
+
+Schwarzwälder Mirabellenwasser
+
+Deutschland
+
+Schwarzwälder Williamsbirne
+
+Deutschland
+
+9. Obstbrand
+
+206
+
+Schwarzwälder Zwetschgenwasser
+
+Deutschland
+
+Fränkisches Zwetschgenwasser
+
+Deutschland
+
+Fränkisches Kirschwasser
+
+Deutschland
+
+Fränkischer Obstler
+
+Deutschland
+
+Mirabelle de Lorraine
+
+Frankreich
+
+Kirsch d’Alsace
+
+Frankreich
+
+Quetsch d’Alsace
+
+Frankreich
+
+Framboise d’Alsace
+
+Frankreich
+
+Mirabelle d’Alsace
+
+Frankreich
+
+Kirsch de Fougerolles
+
+Frankreich
+
+Williams d’Orléans
+
+Frankreich
+
+Südtiroler Williams/Williams dell’Alto
+Adige
+
+Italien
+
+Südtiroler Aprikot/Aprikot dell’Alto Adige
+
+Italien
+
+Südtiroler Marille/Marille dell’Alto Adige
+
+Italien
+
+Südtiroler Kirsch/Kirsch dell’Alto Adige
+
+Italien
+
+Südtiroler Zwetschgeler/Zwetschgeler
+dell’Alto Adige
+
+Italien
+
+Südtiroler Obstler/Obstler dell’Alto Adige
+
+Italien
+
+Südtiroler Gravensteiner/Gravensteiner
+dell’Alto Adige
+
+Italien
+
+Südtiroler Golden Delicious/Golden
+Delicious dell’Alto Adige
+
+Italien
+
+Williams friulano/Williams del Friuli
+
+Italien
+
+Sliwovitz del Veneto
+
+Italien
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Produktkategorie
+
+Geografische Angabe
+
+0.916.026.81
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Sliwovitz del Friuli-Venezia Giulia
+
+Italien
+
+Sliwovitz del Trentino-Alto Adige
+
+Italien
+
+Distillato di mele trentino/Distillato di
+mele del Trentino
+
+Italien
+
+Williams trentino/Williams del Trentino
+
+Italien
+
+Sliwovitz trentino/Sliwovitz del Trentino
+
+Italien
+
+Aprikot trentino/Aprikot del Trentino
+
+Italien
+
+Medronho do Algarve
+
+Portugal
+
+Medronho do Buçaco
+
+Portugal
 
 Kirsch Friulano/Kirschwasser Friulano
+
+Italien
+
 Kirsch Trentino/Kirschwasser Trentino
+
+Italien
+
 Kirsch Veneto/Kirschwasser Veneto
-Aguardente de pèra da Lousa
-Eau de vie de pommes de marque nationale luxembourgeoise
-Eau de vie de poires de marque nationale luxembourgeoise
-Eau de vie de kirsch de marque nationale luxembourgeoise
-Eau de vie de quetsch de marque nationale luxembourgeoise
-Eau de vie de mirabelle de marque nationale luxembourgeoise
-Eau de vie de prunelles de marque nationale luxembourgeoise
+
+Italien
+
+Aguardente de pêra da Lousã
+
+Portugal
+
+Eau-de-vie de pommes de marque nationale Luxemburg
+luxembourgeoise
+Eau-de-vie de poires de marque nationale
+luxembourgeoise
+
+Luxemburg
+
+Eau-de-vie de kirsch de marque nationale
+luxembourgeoise
+
+Luxembourg
+
+Eau-de-vie de quetsch de marque nationale
+luxembourgeoise
+
+Luxemburg
+
+Eau-de-vie de mirabelle de marque
+nationale luxembourgeoise
+
+Luxemburg
+
+Eau-de-vie de prunelles de marque
+nationale luxembourgeoise
+
+Luxemburg
+
 Wachauer Marillenbrand
-Bošácka Slivovica
+
+Österreich
+
 Szatmári Szilvapálinka
+
+Ungarn
+
 Kecskeméti Barackpálinka
+
+Ungarn
+
 Békési Szilvapálinka
+
+Ungarn
+
 Szabolcsi Almapálinka
-Троянска сливова ракия или Сливова ракия от Троян/Troyanska slivova rakya
-oder Slivova rakya aus Troyan
-Силистренска кайсиева ракия или кайсиева ракия от Силистра/Silistrenska
-kaysieva rakya oder Kaysieva rakya aus Silistra
-Тервелска кайсиева ракия или Кайсиева ракия от Тервел/Tervelska kaysieva
-rakya oder Kaysieva rakya aus Tervel
-Ловешка сливова ракия или Сливова ракия от Ловеч/Loveshka slivova rakya
-oder Slivova rakya aus Lovech
-«Țuică Zetea de Medieșu Aurit», «Țuică de Valea Milcovului», «Țuică de Buzău»,
-Țuică de Argeș», «Țuică de Zalău», «Țuică ardelenească de Bistrița», «Horincă de
-Maramureș», «Horincă de Cămârzan», «Horincă de Seini», «Horincă de Chioar»,
-«Horincă de Lăpuș», «Turț de Oaș», «Turț de Maramureș»
-8. Brand aus Apfel- oder Birnenwein
-Calvados
-Calvados du Pays d’Auge
-Eau de vie de cidre de Bretagne
-Eau de vie de poiré de Bretagne
-Eau de vie de cidre de Normandie
-Eau de vie de poiré de Normandie
-Eau de vie de cidre du Maine
-Aguardiente de sidra de Asturias
-Eau de vie de poiré du Maine
-9. Enzian
-Bayerischer Gebirgsenzian
-Südtiroler Enzian/Genzians dell’Alto Adige
-Genziana trentina/Genziana del Trentino
 
-246
+Ungarn
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+Gönci Barackpálinka
+
+Ungarn
+
+207
 
 0.916.026.81
 
-10. Obstspirituosen
-Pacharán
-Pacharán navarro
-11. Spirituosen mit Wacholder
-Ostfriesischer Korngenever
-Genièvre Flandres Artois
-Hasseltse jenever
+Produktkategorie
+
+Landwirtschaft
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Pálinka
+
+Ungarn,
+Österreich
+(nur für die in den
+Bundesländern
+Niederösterreich,
+Burgenland,
+Steiermark
+und Wien
+hergestellten
+Spirituosen aus
+Marillen/
+Aprikosen)
+
+Bošácka Slivovica
+
+Slowakei
+
+Brinjevec
+
+Slowenien
+
+Dolenjski sadjevec
+
+Slowenien
+
+Троянска сливова ракия/Сливова ракия
+Bulgarien
+от Троян/Troyanska slivova rakiya/Slivova
+rakiya aus Troyan
+
+208
+
+Силистренска кайсиева ракия/Кайсиева
+ракия от Силистра/Silistrenska kayssieva
+rakiya/Kayssieva rakiya aus Silistra
+
+Bulgarien
+
+Тервелска кайсиева ракия/Кайсиева
+ракия от Тервел/Tervelska kayssieva
+rakiya/Kayssieva rakiya aus Tervel
+
+Bulgarien
+
+Ловешка сливова ракия/Сливова ракия
+от Ловеч/Loveshka slivova rakiya/Slivova
+rakiya aus Lovech
+
+Bulgarien
+
+Pălincă
+
+Rumänien
+
+Țuică Zetea de Medieșu Aurit
+
+Rumänien
+
+Țuică de Valea Milcovului
+
+Rumänien
+
+Țuică de Buzău
+
+Rumänien
+
+Ţuică de Argeş
+
+Rumänien
+
+Ţuică de Zalău
+
+Rumänien
+
+Țuică Ardelenească de Bistrița
+
+Rumänien
+
+Horincă de Maramureș
+
+Rumänien
+
+Horincă de Cămârzana
+
+Rumänien
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Produktkategorie
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Horincă de Seini
+
+Rumänien
+
+Horincă de Chioar
+
+Rumänien
+
+Horincă de Lăpuș
+
+Rumänien
+
+Turţ de Oaş
+
+Rumänien
+
+Turţ de Maramureş
+
+Rumänien
+
+10. Brand aus Apfelwein und Brand aus Birnenwein
+Calvados
+
+Frankreich
+
+Calvados Pays d’Auge
+
+Frankreich
+
+Calvados Domfrontais
+
+Frankreich
+
+Eau-de-vie de cidre de Bretagne
+
+Frankreich
+
+Eau-de-vie de poiré de Bretagne
+
+Frankreich
+
+Eau-de-vie de cidre de Normandie
+
+Frankreich
+
+Eau-de-vie de poiré de Normandie
+
+Frankreich
+
+Eau-de-vie de cidre du Maine
+
+Frankreich
+
+Aguardiente de sidra de Asturias
+
+Spanien
+
+Eau-de-vie de poiré du Maine
+
+Frankreich
+
+Svensk Vodka/Swedish Vodka
+
+Schweden
+
+Suomalainen Vodka/Finsk Vodka/Vodka
+of Finland
+
+Finnland
+
+15. Wodka
+
+Polska Wódka/Polish Vodka
+
+Polen
+
+Laugarício Vodka
+
+Slowakei
+
+Originali Lietuviška degtinė/Original
+Lithuanian vodka
+
+Litauen
+
+Mit einem Büffelgrashalmextrakt
+aromatisierter Kräuterwodka aus dem nordpodlachischen Tiefland/Wódka ziołowa z
+Niziny Północnopodlaskiej aromatyzowana
+ekstraktem z trawy żubrowej
+
+Polen
+
+Latvijas Dzidrais
+
+Lettland
+
+Rīgas Degvīns
+
+Lettland
+
+Estonian vodka
+
+Estland
+209
+
+0.916.026.81
+
+Produktkategorie
+
+Landwirtschaft
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Schwarzwälder Himbeergeist
+
+Deutschland
+
+Bayerischer Gebirgsenzian
+
+Deutschland
+
+Südtiroler Enzian/Genziana dell’Alto Adige
+
+Italien
+
+Genziana trentina/Genziana del Trentino
+
+Italien
+
+17. Geist
+18. Enzian
+
+19. Spirituosen mit Wacholder
+
+64
+
+210
+
+Genièvre/Jenever/Genever64
+
+Belgien,
+Niederlande,
+Frankreich
+(Departements
+Nord (59) und
+Pas-de-Calais
+(62)),
+Deutschland
+(Bundesländer
+NordrheinWestfalen und
+Niedersachsen)
+
+Genièvre de grains, Graanjenever,
+Graangenever
+
+Belgien,
+Niederlande,
+Frankreich
+(Departements
+Nord (59) und
+Pas-de-Calais
+(62))
+
+Jonge jenever, jonge genever
+
+Belgien,
+Niederlande
+
+Oude jenever, oude genever
+
+Belgien,
+Niederlande
+
+Angesichts des Schutzes, den die geografische Angabe «Genièvre» in der Europäischen
+Union geniesst, und der von der Schweiz geäusserten Absicht, den Namen «Genièvre» in
+ihrem Hoheitsgebiet als geografische Angabe zu schützen, haben die Europäische Union
+und die Schweiz vereinbart, den Namen «Genièvre» in die Anlagen 1 und 2 von Anhang 8 aufzunehmen.
+Die Parteien verpflichten sich, unter Brücksichtigung der Entwicklung des Schutzes des
+Namens «Genièvre» als geografische Angabe in der Schweiz die Situation in Bezug auf
+diesen Namen im Jahre 2015 erneut zu überprüfen.
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Produktkategorie
+
+0.916.026.81
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Hasseltse jenever/Hasselt
+
+Belgien
+(Hasselt,
+Zonhoven,
+Diepenbeek)
+
 Balegemse jenever
-Péket de Wallonie
+
+Belgien
+(Balegem)
+
+O´ de Flander-Oost-Vlaamse Graanjenever
+
+Belgien
+(Ostflandern)
+
+Peket-Pekêt/Peket-Pékêt de Wallonie
+
+Belgien
+(Wallonische
+Region)
+
+Genièvre Flandres Artois
+
+Frankreich
+(Departements
+Nord (59) und
+Pas-de-Calais
+(62))
+
+Ostfriesischer Korngenever
+
+Deutschland
+
 Steinhäger
+
+Deutschland
+
 Plymouth Gin
+
+Vereinigtes
+Königreich
+
 Gin de Mahón
-Vilniaus Džinas
+
+Spanien
+
+Vilniaus Džinas/Vilnius Gin
+
+Litauen
+
 Spišská Borovička
+
+Slowakei
+
 Slovenská Borovička Juniperus
+
+Slowakei
+
 Slovenská Borovička
+
+Slowakei
+
 Inovecká Borovička
+
+Slowakei
+
 Liptovská Borovička
-12. Spirituosen mit Kümmel
+
+Slowakei
+
+24. Akvavit/Aquavit
 Dansk Akvavit/Dansk Aquavit
-Svensk Aquavit/Svensk Akvavit/Swedish Aquavit
-13. Spirituosen mit Anis
+
+Dänemark
+
+Svensk Aquavit/Svensk Akvavit/Swedish
+Aquavit
+
+Schweden
+
+25. Spirituosen mit Anis
 Anis español
-Évoca anisada
+
+Spanien
+
+Anís Paloma Monforte del Cid
+
+Spanien
+211
+
+0.916.026.81
+
+Produktkategorie
+
+Landwirtschaft
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Hierbas de Mallorca
+
+Spanien
+
+Hierbas Ibicencas
+
+Spanien
+
+Évora anisada
+
+Portugal
+
 Cazalla
+
+Spanien
+
 Chinchón
+
+Spanien
+
 Ojén
+
+Spanien
+
 Rute
-Ouzo/Oύςο
-14. Likör
+
+Spanien
+
+Janeževec
+
+Slowenien
+
+29. Destillierter Anis
+Ouzo/Oύζο
+
+Zypern,
+Griechenland
+
+Ούζο Μυτιλήνης/Ouzo aus Mitilene
+
+Griechenland
+
+Ούζο Πλωμαρίου/Ouzo aus Plomari
+
+Griechenland
+
+Ούζο Καλαμάτας/Ouzo aus Kalamata
+
+Griechenland
+
+Ούζο Θράκης/Ouzo aus Thrakien
+
+Griechenland
+
+Ούζο Μακεδονίας/Ouzo aus Makedonien
+
+Griechenland
+
+30. Spirituosen mit bitterem Geschmack/Bitter
+Demänovka bylinná horká
+
+Slowakei
+
+Rheinberger Kräuter
+
+Deutschland
+
+Trejos devynerios
+
+Litauen
+
+Slovenska travarica
+
+Slowenien
+
+32. Likör
+
+212
+
 Berliner Kümmel
+
+Deutschland
+
 Hamburger Kümmel
+
+Deutschland
+
 Münchener Kümmel
+
+Deutschland
+
 Chiemseer Klosterlikör
+
+Deutschland
+
 Bayerischer Kräuterlikör
-Cassis de Dijon
-Cassis de Beaufort
+
+Deutschland
+
 Irish Cream
+
+Irland
+
 Palo de Mallorca
+
+Spanien
+
 Ginjinha portuguesa
+
+Portugal
+
+0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Produktkategorie
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
 Licor de Singeverga
+
+Portugal
+
+Mirto di Sardegna
+
+Italien
+
+Liquore di limone di Sorrento
+
+Italien
+
+Liquore di limone della Costa d’Amalfi
+
+Italien
+
+Genepì del Piemonte
+
+Italien
+
+Genepì della Valle d’Aosta
+
+Italien
+
 Benediktbeurer Klosterlikör
-247
+
+Deutschland
+
+Ettaler Klosterlikör
+
+Deutschland
+
+Ratafia de Champagne
+
+Frankreich
+
+Ratafia catalana
+
+Spanien
+
+Anis português
+
+Portugal
+
+Suomalainen Marjalikööri/Suomalainen
+Hedelmälikööri/Finsk Bärlikör/Finsk
+Fruktlikör/Finnish berry liqueur/Finnish
+fruit liqueur
+
+Finnland
+
+Grossglockner Alpenbitter
+
+Österreich
+
+Mariazeller Magenlikör
+
+Österreich
+
+Mariazeller Jagasaftl
+
+Österreich
+
+Puchheimer Bitter
+
+Österreich
+
+Steinfelder Magenbitter
+
+Österreich
+
+Wachauer Marillenlikör
+
+Österreich
+
+Jägertee/Jagertee/Jagatee
+
+Österreich
+
+Hüttentee
+
+Deutschland
+
+Allažu Ķimelis
+
+Lettland
+
+Čepkelių
+
+Litauen
+
+Demänovka Bylinný Likér
+
+Slowakei
+
+Polish Cherry
+
+Polen
+
+Karlovarská Hořká
+
+Tschechische
+Republik
+
+Pelinkovec
+
+Slowenien
+
+Blutwurz
+
+Deutschland
+
+Cantueso Alicantino
+
+Spanien
+213
+
+0.916.026.81
+
+Produktkategorie
+
+Landwirtschaft
+
+Geografische Angabe
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Licor café de Galicia
+
+Spanien
+
+Licor de hierbas de Galicia
+
+Spanien
+
+Génépi des Alpes/Genepì degli Alpi
+
+Frankreich,
+Italien
+
+Μαστίχα Χίου/Masticha aus Chios
+
+Griechenland
+
+Κίτρο Νάξου/Kitro aus Naxos
+
+Griechenland
+
+Κουμκουάτ Κέρκυρας/Koum Kouat
+aus Korfu
+
+Griechenland
+
+Τεντούρα/Tentoura
+
+Griechenland
+
+Poncha da Madeira
+
+Portugal
+
+34. Crème de cassis
+Cassis de Bourgogne
+
+Frankreich
+
+Cassis de Dijon
+
+Frankreich
+
+Cassis de Saintonge
+
+Frankreich
+
+Cassis du Dauphiné
+
+Frankreich
+
+Cassis de Beaufort
+
+Luxemburg
+
+Nocino di Modena
+
+Italien
+
+Orehovec
+
+Slowenien
+
+40. Nocino
+
+Sonstige Spirituosen
+
+214
+
+Pommeau de Bretagne
+
+Frankreich
+
+Pommeau du Maine
+
+Frankreich
+
+Pommeau de Normandie
+
+Frankreich
+
+Svensk Punsch/Swedish Punch
+
+Schweden
+
+Pacharán navarro
+
+Spanien
+
+Pacharán
+
+Spanien
+
+Inländerrum
+
+Österreich
+
+Bärwurz
+
+Deutschland
+
+Aguardiente de hierbas de Galicia
+
+Spanien
+
+Aperitivo Café de Alcoy
+
+Spanien
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Produktkategorie
+
+Geografische Angabe
+
+0.916.026.81
+
+Ursprungsland
+(genaue Angaben zum
+geografischen Ursprung
+finden sich in der
+technischen Unterlage)
+
+Herbero de la Sierra de Mariola
+
+Spanien
+
+Königsberger Bärenfang
+
+Deutschland
+
+Ostpreussischer Bärenfang
+
+Deutschland
+
+Ronmiel
+
+Spanien
+
+Ronmiel de Canarias
+
+Spanien
+
+Genièvre aux fruits/Vruchtenjenever/
+Jenever met vruchten/Fruchtgenever
+
+Belgien,
+Niederlande,
+Frankreich
+(Departements
+Nord (59) und
+Pas-de-Calais
+(62)),
+Deutschland
+(Bundesländer
+NordrheinWestfalen und
+Niedersachsen)
+
+Domači rum
+
+Slowenien
+
+Irish Poteen/Irish Poitín
+
+Irland
+
+Trauktinė
+
+Litauen
+
+Trauktinė Palanga
+
+Litauen
+
+Trauktinė Dainava
+
+Litauen
+
+215
 
 0.916.026.81
 
 Landwirtschaft
 
-Ettaler Klosterlikör
-Ratafia de Champagne
-Ratafia catalana
-Anis português
-Finnish berry/Finnish fruit liqueur
-Grossglockner Alpenbitter
-Mariazeller Magenlikör
-Mariazeller Jagasaftl
-Puchheimer Bitter
-Puchheimer Schlossgeist
-Steinfelder Magenbitter
-Wachauer Marillenlikör
-Jägertee/Jagertee/Jagatee
-Allažu Kimelis
-Čepkeliu
-Demänovka Bylinný Likér
-Polish Cherry
-Karlovarská Hořká
-15. Gemischte Spirituosen
-Pommeau de Bretagne
-Pommeau du Maine
-Pommeau de Normandie
-Svensk Punsch/Swedish Punch
-16. Wodka
-Svensk Vodka/Swedish Vodka
-Suomalainen Vodka/Finsk Vodka/Vodka of Finland
-Polska Wódka/Polish Vodka
-Laugarício Vodka
-Originali Lietuviška degtiné
-Wódka ziołowa z Niziny Północnopodlaskiej aromatyzowana ekstraktem z trawy
-żubrowej/Herbal vodka from the North Podlasie Lowland aromatised with an extract
-of bison grass
-Latvijas Dzidrais
-Rīgas Degvīns
-17. Spirituosen mit bitterem Geschmack
-Demänovka bylinná horká
-
-248
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-Anlage 275
+Anlage 265
 
 Geschützte Bezeichnungen für Spirituosen mit Ursprung
 in der Schweiz
@@ -19025,8 +13209,7 @@ Marc d’Auvernier
 Marc de Dôle du Valais
 Obstbrand
 Aargauer Bure Kirsch
-Abricot du Valais
-Abricotine oder Eau-de-vie d’abricot du Valais (AOC)
+Abricotine/Eau-de-vie d’abricot du Valais
 Baselbieterkirsch
 Baselbieter Mirabelle
 Baselbieter Pflümli
@@ -19034,32 +13217,35 @@ Baselbieter Zwetschgenwasser
 Bernbieter Kirsch
 Bernbieter Mirabellen
 Bernbieter Zwetschgenwasser
-Bérudges de Cornaux
+Bérudge de Cornaux
 Canada du Valais
 Coing d’Ajoie
 Coing du Valais
-Damassine d’Ajoie
-Damassine de la Baroche
-Eau-de-vie de poire du Valais (AOC)
+Damassine
+Eau-de-vie de poire du Valais
 Emmentaler Kirsch
 Framboise du Valais
 Freiämter Zwetschgenwasser
 Fricktaler Kirsch
 Golden du Valais
 Gravenstein du Valais
-75
-
-Fassung gemäss Art. 1 Ziff. 20 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
-
-249
-
-0.916.026.81
 Kirsch d’Ajoie
 Kirsch de la Béroche
+65
+
+216
+
+Fassung gemäss Art. 1 Ziff. 2 des Beschlusses Nr. 2/2012 des Gemischten Ausschusses
+für Landwirtschaft vom 3. Mai 2012, in Kraft seit 4. Mai 2012 (AS 2012 3385).
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+
 Kirsch du Valais
 Kirsch suisse
 Lauerzer Kirsch
-Luzerner Kernobstbarnd
+Luzerner Kernobstbrand
 Luzerner Kirsch
 Luzerner Pflümli
 Luzerner Williams
@@ -19079,7 +13265,6 @@ Schwarzbuben Kirsch
 Seeländer Kirsch
 Seeländer Pflümliwasser
 Urschwyzerkirsch
-Williams du Valais
 Zuger Kirsch
 Brand aus Apfel- oder Birnenwein
 Bernbieter Birnenbrand
@@ -19089,22 +13274,28 @@ Luzerner Theilerbirnenbrand
 Enzian
 Gentiane du Jura
 Spirituosen mit Wacholder
+Genièvre66
 Genièvre du Jura
+
+66
+
+Angesichts des Schutzes, den die geografische Angabe «Genièvre» in der Europäischen
+Union geniesst, und der von der Schweiz geäusserten Absicht, den Namen «Genièvre» in
+ihrem Hoheitsgebiet als geografische Angabe zu schützen, haben die Europäische Union
+und die Schweiz vereinbart, den Namen «Genièvre» in die Anlagen 1 und 2 von Anhang 8 aufzunehmen.
+Die Parteien verpflichten sich, unter Berücksichtigung der Entwicklung des Schutzes des
+Namens «Genièvre» als geografische Angabe in der Schweiz die Situation in Bezug auf
+diesen Namen im Jahre 2015 erneut zu überprüfen.
+
+217
+
+0.916.026.81
 Likör
 Basler Eierkirsch
 Bernbieter Cherry Brandy Liqueur
 Bernbieter Griottes Liqueur
 Bernbieter Kirschen Liqueur
 Liqueur de poires Williams du Valais
-
-250
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-
 Liqueur d’abricot du Valais
 Liqueur de framboise du Valais
 Kräuterbrand
@@ -19120,14 +13311,15 @@ Walliser Chrüter (Kräuterbrand)
 Sonstige Spirituosen
 Lie du Mandement
 Lie de Dôle du Valais
-Lie du Valais.
+Lie du Valais
 
-251
-
-0.916.026.81
+218
 
 Landwirtschaft
 
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
 Anlage 3
 
 Geschützte Bezeichnungen für aromatisierte Getränke
@@ -19139,59 +13331,69 @@ Thüringer Glühwein
 Vermouth de Chambéry
 Vermouth di Torino
 
-252
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+219
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 4
 
 Geschützte Bezeichnungen für aromatisierte Getränke
 mit Ursprung in der Schweiz
 Keine
 
-253
+220
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
+Anlage 567
+
+Verzeichnis der Rechtsakte gemäss Artikel 2 betreffend Spirituosen, aromatisierte
+Weine und aromatisierte Getränke
+a)
+
+Spirituosen der Position 2208 des Internationalen Übereinkommens über das
+Harmonisierte System zur Bezeichnung und Codierung der Waren68.
+Für die Europäische Union:
+Verordnung (EG) Nr. 110/2008 des Europäischen Parlaments und des Rates
+vom 15. Januar 2008 zur Begriffsbestimmung, Bezeichnung, Aufmachung
+und Etikettierung von Spirituosen sowie zum Schutz geografischer Angaben
+für Spirituosen und zur Aufhebung der Verordnung (EWG) Nr. 1576/89
+(ABl. L 39 vom 13.2.2008, S. 16), zuletzt geändert durch die Verordnung
+(EG) Nr. 1334/2008 (ABl. L 354 vom 31.12.2008, S. 34).
+Für die Schweiz:
+5. Kapitel der Verordnung des EDI vom 23. November 2005 über alkoholische Getränke, zuletzt geändert am 15. Dezember 2010 (AS 2010 6391).
+
+b)
+
+Aromatisierte Getränke der Positionen 2205 und ex 2206 des Internationalen
+Übereinkommens über das Harmonisierte System zur Bezeichnung und Codierung der Waren.
+Für die Europäische Union:
+Verordnung (EWG) Nr. 1601/91 des Rates vom 10. Juni 1991 (ABl. L 149
+vom 14.6.1991, S. 1), zuletzt geändert durch die Verordnung (EG)
+Nr. 1882/2003 (ABl. L 284 vom 31.10.2003, S. 1).
+Für die Schweiz:
+2. Kapitel, 3. Abschnitt der Verordnung des EDI vom 23. November 2005
+über alkoholische Getränke, zuletzt geändert am 15. Dezember 2010
+(AS 2010 6391).
+
+67
+
+68
+
+Eingefügt durch Art. 1 Ziff. 21 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens (AS 2009 4925). Fassung gemäss Art. 1 Ziff. 2 des Beschlusses Nr. 2/2012 des
+Gemischten Ausschusses für Landwirtschaft vom 3. Mai 2012, in Kraft seit 4. Mai 2012
+(AS 2012 3385).
+SR 0.632.11
+
+221
 
 0.916.026.81
 
 Landwirtschaft
 
-Anlage 576
-
-Anhang betreffend Artikel 2
-Verzeichnis der Rechtsakte über Spirituosen, aromatisierte Weine und aromatisierte
-Getränke gemäss Artikel 2
-a)
-
-Spirituosen der Position 2208 des Internationalen Übereinkommens über das
-Harmonisierte System zur Bezeichnung und Codierung der Waren
-Für die Gemeinschaft:
-– Verordnung (EWG) Nr. 1576/89 des Rates vom 29. Mai 1989 (ABl.
-L 160 vom 12.6.1989, S. 1), zuletzt geändert durch die Verordnung
-(EG) Nr. 1882/2003 (ABl. L 284 vom 31.10.2003, S. 1);
-für die Schweiz:
-– Kapitel 5 der Verordnung des Eidgenössischen Departements des Innern (EDI) vom 23. November 2005 über alkoholische Getränke, zuletzt geändert am 15. November 2006 (AS 2006 4967).
-
-b)
-
-Aromatisierte Getränke der Positionen 2205 und ex 2206 des Internationalen
-Übereinkommens über das Harmonisierte System zur Bezeichnung und Codierung der Waren
-Für die Gemeinschaft:
-– Verordnung (EWG) Nr. 1601/91 des Rates vom 10. Juni 1991 (ABl.
-L 149 vom 14.6.1991, S. 1), zuletzt geändert durch die Verordnung
-(EG) Nr. 1882/2003 (ABl. L 284 vom 31.10.2003, S. 1);
-für die Schweiz:
-– Kapitel 2 Abschnitt 3 der Verordnung des Eidgenössischen Departements des Innern (EDI) vom 23. November 2005 über alkoholische Getränke, zuletzt geändert am 15. November 2006 (AS 2006 4967).
-
-76
-
-254
-
-Fassung gemäss Art. 1 Ziff. 21 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
 Anhang 9
 
 Landwirtschaftliche Erzeugnisse und Lebensmittel
@@ -19207,10 +13409,10 @@ Art. 2
 
 Geltungsbereich
 
-1. Die Bestimmungen dieses Anhangs gelten für landwirtschaftliche77 Erzeugnisse
+1. Die Bestimmungen dieses Anhangs gelten für landwirtschaftliche69 Erzeugnisse
 und Lebensmittel, die nach ökologischen Landbaumethoden erzeugt worden sind
 und die den Rechts- und Verwaltungsvorschriften gemäss Anlage 1 entsprechen.
-2. …78
+2. …70
 Art. 3
 
 Grundsatz der Gleichwertigkeit
@@ -19219,7 +13421,7 @@ Grundsatz der Gleichwertigkeit
 Anlage 1 dieses Anhangs gleichwertig sind. Die Parteien können vereinbaren, bestimmte Aspekte oder Erzeugnisse von der Gleichwertigkeitsregelung auszuschliessen. Sie legen dies in Anlage 1 fest.
 2. Die Parteien tragen dafür Sorge, dass bei der Entwicklung der Rechts- und Verwaltungsvorschriften, die speziell die Erzeugnisse gemäss Artikel 2 betreffen,
 Gleichwertigkeit gewährleistet ist.
-3.79 Bei der Einfuhr zwischen den Parteien von ökologischen Erzeugnissen, die im
+3.71 Bei der Einfuhr zwischen den Parteien von ökologischen Erzeugnissen, die im
 Gebiet einer der Parteien ihren Ursprung haben oder zum freien Verkehr abgefertigt
 wurden und unter die Gleichwertigkeitsregelung nach Absatz 1 fallen, muss keine
 Kontrollbescheinigung vorgelegt werden.
@@ -19229,20 +13431,20 @@ Freier Verkehr mit ökologischen Erzeugnissen
 
 Die Parteien treffen nach ihren einschlägigen internen Verfahren die erforderlichen
 Massnahmen, damit die Erzeugnisse gemäss Artikel 2, sofern sie den in Anlage 1
-77
-78
-79
+69
+70
+71
+
+222
 
 Wort gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses für Landwirtschaft vom 25. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 6535).
 Aufgehoben gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses für
 Landwirtschaft vom 25. Nov. 2011, mit Wirkung seit 1. Dez. 2011 (AS 2011 6535).
 Eingefügt durch Art. 1 Ziff. 22 des Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit 1. Juni 2009 (AS 2009 4925).
 
-255
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 genannten Rechts- und Verwaltungsvorschriften der jeweils anderen Partei entsprechen, eingeführt und in den Verkehr gebracht werden können.
 Art. 5
@@ -19262,7 +13464,7 @@ auf den Etiketten der als gleichwertig anerkannten Erzeugnisse dieselben obligat
 2. Die Parteien können vorschreiben, dass die aus dem Gebiet der jeweils anderen
 Partei eingeführten Erzeugnisse die in den Rechts- und Verwaltungsvorschriften
 gemäss Anlage 1 festgelegten Etikettierungsanforderungen erfüllen müssen.
-Art. 680
+Art. 672
 
 Drittländer und Kontrollstellen in Drittländern
 
@@ -19271,11 +13473,15 @@ Drittländer und Kontrollstellen in Drittländern
 gleichwertigen Kriterien anerkannt werden, arbeiten die Parteien zusammen, um ihre
 Erfahrungen zu nutzen, und konsultieren sich gegenseitig, bevor ein Drittland oder
 eine Kontrollstelle anerkannt und in die in ihren jeweiligen Rechts- und Verwaltungsvorschriften zu diesem Zweck aufgestellten Verzeichnisse aufgenommen wird.
-Art. 781
+Art. 773
 
 Informationsaustausch
 
 1. Gemäss Artikel 8 des Abkommens übermitteln die Parteien und die Mitgliedstaaten einander insbesondere folgende Informationen und Unterlagen:
+
+72
+73
+
 –
 
 das Verzeichnis der zuständigen Behörden, der Kontrollstellen und ihrer
@@ -19293,19 +13499,16 @@ Rechts- und Verwaltungsvorschriften, die den ökologischen Charakter eines
 Erzeugnisses beeinträchtigen. Die Ebene, auf der die Mitteilung erfolgt, ist
 von der Schwere und dem Umfang der Unregelmässigkeit bzw. des Verstosses gemäss der Anlage abhängig.
 
-80
-81
-
-256
-
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses für
 Landwirtschaft vom 25. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 6535).
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses für
 Landwirtschaft vom 25. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 6535).
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+223
 
 0.916.026.81
+
+Landwirtschaft
 
 2. Die Parteien tragen dafür Sorge, dass die Informationen gemäss Absatz 1 dritter
 Gedankenstrich vertraulich behandelt werden.
@@ -19347,13 +13550,12 @@ kann die Partei, die um die Konsultation ersucht oder die Massnahmen gemäss
 Absatz 1 erlassen hat, geeignete vorläufige Massnahmen treffen, um die Anwendung
 dieses Anhangs zu gewährleisten.
 
-257
+224
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
-Anlage 182
+Anlage 174
 
 Für landwirtschaftliche Erzeugnisse und Lebensmittel aus
 ökologischem Landbau geltende Rechts- und Verwaltungsvorschriften
@@ -19385,9 +13587,26 @@ schweizerische Erzeugnisse, deren Bestandteile im Zuge der Umstellung auf den
 ökologischen Landbau gewonnen wurden
 Erzeugnisse aus der schweizerischen Ziegenhaltung, wenn die Tiere unter die Ausnahmeregelung gemäss Artikel 39d der Verordnung über die biologische Landwirtschaft und die Kennzeichnung biologisch produzierter Erzeugnisse und Lebensmittel (SR 910.18) fallen.
 
-82
+74
 
-258
+Fassung gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses für
+Landwirtschaft vom 25. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 6535).
+
+225
+
+0.916.026.81
+
+Landwirtschaft
+
+Anlage 275
+
+Durchführungsvorschriften
+Die nach den Rechtsvorschriften der einführenden Partei geltenden Etikettierungsvorschriften für ökologische Futtermittel finden auf die Einfuhren der anderen Partei
+Anwendung.
+
+75
+
+226
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses für
 Landwirtschaft vom 25. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 6535).
@@ -19395,23 +13614,6 @@ Landwirtschaft vom 25. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 6535).
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-Anlage 283
-
-Durchführungsvorschriften
-Die nach den Rechtsvorschriften der einführenden Partei geltenden Etikettierungsvorschriften für ökologische Futtermittel finden auf die Einfuhren der anderen Partei
-Anwendung.
-
-83
-
-Fassung gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses für
-Landwirtschaft vom 25. Nov. 2011, in Kraft seit 1. Dez. 2011 (AS 2011 6535).
-
-259
-
-0.916.026.81
-
-Landwirtschaft
-
 Anhang 10
 
 Anerkennung der Kontrolle der Konformität
@@ -19461,14 +13663,14 @@ Kontrollbescheinigung
 (1) «Kontrollbescheinigung» im Sinne dieses Anhangs ist
 –
 
-260
-
 die vorgesehene Bescheinigung in Anhang I der Verordnung (EWG)
 Nr. 2251/92;
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+227
 
 0.916.026.81
+
+Landwirtschaft
 
 –
 
@@ -19514,11 +13716,11 @@ Partei alle für eine eingehende Prüfung des betreffenden Falles erforderlichen
 Schweiz oder – im Falle einer Wiederausfuhr aus der Schweiz in die Gemeinschaft –
 mit Ursprung in der Gemeinschaft festgestellt, dass sie den geltenden Normen nicht
 entsprechen, und im Falle einer Verzögerung die Betrugsbekämpfungsmassnahmen
-261
+228
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 unwirksam werden oder Wettbewerbsverzerrungen entstehen könnten, so können
 ohne vorherige Konsultationen vorläufige Schutzmassnahmen ergriffen werden,
@@ -19538,19 +13740,22 @@ Verwaltungsvorschriften der Parteien in den unter diesen Anhang fallenden Bereic
 (2) Insbesondere unterbreitet sie Vorschläge zur Anpassung und Überarbeitung der
 Anlage zu diesem Anhang und legt sie dem Unterausschuss vor.
 
-262
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+229
 
 0.916.026.81
-Anlage84
+
+Landwirtschaft
+
+Anlage76
 
 Schweizerische Kontrollstellen, die zur Ausstellung
 der in Anhang 10 Artikel 3 vorgesehenen Kontrollbescheinigung
 zugelassen sind
 1.
 
-84
+76
+
+230
 
 Qualiservice
 Kapellenstrasse 5
@@ -19559,12 +13764,9 @@ CH-3011 Bern
 Fassung gemäss Art. 1 des Beschlusses Nr. 2/2004 des Ausschusses vom 18. März 2004
 (AS 2004 5235).
 
-263
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anhang 11
 
 Veterinärhygienische und tierzüchterische Massnahmen
@@ -19579,29 +13781,27 @@ die Bekämpfung bestimmter Tierseuchen und die Seuchenmeldung;
 
 den Handel mit lebenden Tieren, ihrem Sperma, ihren Eizellen und Embryonen sowie die Einfuhr dieser Tiere und Erzeugnisse aus Drittländern;
 
-85 über die Verbringung von Heimtieren zu anderen als Handelszwecken.
+77 über die Verbringung von Heimtieren zu anderen als Handelszwecken.
 2. Titel II dieses Anhangs regelt den Handel mit tierischen Erzeugnissen.
 
 Titel I
 Handel mit lebenden Tieren, ihrem Sperma, ihren Eizellen und
 Embryonen sowie Verbringung von Heimtieren zu anderen als
-Handelszwecken86
+Handelszwecken78
 Art. 2
 1. Die Parteien stellen fest, dass ihre jeweiligen Rechtsvorschriften für die Bekämpfung von Tierseuchen und für die Seuchenmeldung im Wesentlichen übereinstimmen und zu denselben Ergebnissen führen.
 2. Die Rechtsvorschriften gemäss Absatz 1 dieses Artikels sowie die besonderen
 Durchführungsbestimmungen zu diesen Vorschriften sind in Anlage 1 aufgeführt.
-Art. 387
+Art. 379
 Die Vertragsparteien kommen überein, dass der Handel mit lebenden Tieren, ihrem
 Sperma, ihren Eizellen und Embryonen sowie die Verbringung von Heimtieren zu
 anderen als Handelszwecken den Rechtsvorschriften gemäss Anlage 2 unterliegt.
 Die Anwendung dieser Rechtsvorschriften ist an die in derselben Anlage vorgesehenen Sonderbestimmungen und -verfahren gebunden.
-85
+77
 
-86
+78
 
-87
-
-264
+79
 
 Eingefügt durch Art. 1 Ziff. 1 des Abk. zwischen der Schweizerischen Eidgenossenschaft
 und der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11
@@ -19616,9 +13816,11 @@ und der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 1
 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 4919, 2010 65).
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+231
 
 0.916.026.81
+
+Landwirtschaft
 
 Art. 4
 1. Die Parteien stellen fest, dass ihre jeweiligen Rechtsvorschriften für die Einfuhr
@@ -19649,7 +13851,7 @@ Art. 8
 Multilaterale Verpflichtungen
 
 Die Bestimmungen dieses Titels berühren nicht die Rechte und Pflichten, die sich
-für die Parteien aus dem WTO-Übereinkommen und seinen Anhängen und insbesondere dem SPS-Übereinkommen88 ergeben.
+für die Parteien aus dem WTO-Übereinkommen und seinen Anhängen und insbesondere dem SPS-Übereinkommen80 ergeben.
 Art. 9
 
 Geltungsbereich
@@ -19657,15 +13859,15 @@ Geltungsbereich
 1. Die Bestimmungen dieses Titels gelten zunächst für die veterinärhygienischen
 Massnahmen, die die beiden Parteien auf die tierischen Erzeugnisse gemäss Anlage 6 anwenden.
 
-88
+80
+
+232
 
 SR 0.632.20 Anhang 1 A.4
 
-265
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 2. Soweit in den Anlagen zu diesem Titel nicht anderweitig vereinbart und unbeschadet des Artikels 20 dieses Anhangs, gelten die Bestimmungen dieses Titels nicht
 für die veterinärhygienischen Massnahmen in Bezug auf Lebensmittelzusatzstoffe
@@ -19722,13 +13924,12 @@ Einfuhrlandes gewährleistet und kontrolliert wird;
 Organisation (schriftlich dokumentiert) der zuständigen Behörde(n), ihrer
 Befugnisse, ihres hierarchischen Aufbaus, ihrer Arbeitsweise und Ressourcen;
 
-266
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-–
+233
 
 0.916.026.81
+–
+
+Landwirtschaft
 
 Leistungsfähigkeit der zuständigen Behörde hinsichtlich der Durchführung
 des Kontrollprogramms und des erreichten Garantieniveaus.
@@ -19780,12 +13981,13 @@ gemäss Anlage 6. Die Anwendung dieser Rechtsvorschriften ist an die in Anlage 6
 vorgesehenen Sonderbedingungen gebunden.
 2. In Anlage 6 sind auch die Bereiche bzw. Teilbereiche angegeben, für die die
 Parteien unterschiedliche veterinärhygienische Massnahmen anwenden.
-267
+234
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+Art. 1581
 
 0.916.026.81
-Art. 1589
-
-Landwirtschaft
 
 Tierische Erzeugnisse: Grenzkontrollen und Kontrollgebühren
 
@@ -19833,6 +14035,9 @@ Notifizierung
 
 1. Es gelten die Bestimmungen dieses Artikels, soweit sie nicht unter die einschlägigen Bestimmungen der Artikel 2 und 20 dieses Anhangs fallen.
 2. Die Parteien unterrichten einander
+
+81
+
 –
 
 innerhalb von 24 Stunden: über wesentliche Änderungen ihres Gesundheitsstatus;
@@ -19842,20 +14047,17 @@ innerhalb von 24 Stunden: über wesentliche Änderungen ihres Gesundheitsstatus;
 so schnell wie möglich: über die epidemiologische Entwicklung nicht unter
 Absatz 1 fallender Krankheiten oder neuer Krankheiten;
 
-89
-
-268
-
 Fassung gemäss Art. 1 Ziff. 4 des Abk. zwischen der Schweizerischen Eidgenossenschaft
 und der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11
 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 4919, 2010 65).
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-–
+235
 
 0.916.026.81
+–
+
+Landwirtschaft
 
 über alle zusätzlichen Massnahmen, die über die grundlegenden Massnahmen, die zur Bekämpfung oder Tilgung einer Tierseuche oder zum Schutz
 der Verbrauchergesundheit getroffen wurden, hinausgehen, sowie über jede
@@ -19900,11 +14102,11 @@ Daten, mit denen sie ihre Auffassung bzw. ihre Ansprüche begründen, den zustä
 4. Die Verbindungsstellen für diesen Informationsaustausch sind in Anlage 11
 angegeben.
 
-269
+236
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Titel III
 Allgemeine Bestimmungen
@@ -19944,11 +14146,11 @@ entsprechend unterrichtet.
 Behörden. Nach Prüfung der Lage übernimmt die Schweiz die beschlossenen
 Schutzmassnahmen, es sei denn, sie hält die Massnahmen für ungerechtfertigt. In
 
-270
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+237
 
 0.916.026.81
+
+Landwirtschaft
 
 diesem Falle finden die Bestimmungen gemäss Absatz 1 dieses Artikels Anwendung.
 4. Beschliesst die Schweiz, hinsichtlich eines Drittlands Schutzmassnahmen zu
@@ -19957,13 +14159,12 @@ unverzüglich in Kraft zu setzen, treten die zuständigen Dienststellen der Komm
 finden. Gegebenenfalls kann auf Antrag einer der Parteien der Gemischte Ausschuss
 befasst werden.
 
-271
+238
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
-Anlage 190
+Anlage 182
 
 Seuchenbekämpfung/Seuchenmeldung
 I. Maul- und Klauenseuche
@@ -19995,9 +14196,7 @@ Tierseuchenbekämpfung) und 57
 technischer Art, internationale
 Zusammenarbeit)
 
-90
-
-272
+82
 
 2. Tierseuchenverordnung vom
 27. Juni 1995 (TSV), zuletzt
@@ -20016,9 +14215,11 @@ vom 1. Dez. 2006 (AS 2007 4221). Bereinigt gemäss Art. 1 des Beschlusses Nr. 1/
 des Gemischten Veterniärausschusses vom 1. Dez. 2010, in Kraft seit 1. Dez. 2010
 (AS 2011 235).
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+239
 
 0.916.026.81
+
+Landwirtschaft
 
 3. Organisationsverordnung vom
 14. Juni 1999 für das Eidgenössische
@@ -20061,9 +14262,9 @@ Artikel 1, 1a, 9a (Massnahme zur
 Bekämpfung hochansteckender
 Seuchen, Ziele der Tierseuchenbekämpfung) und 57 (Ausführungsvorschriften technischer Art, internationale Zusammenarbeit)
 
-273
+240
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Europäische Gemeinschaft
 
@@ -20077,7 +14278,7 @@ Veterinär- und Pflanzenschutzrecht – I.
 Veterinärrecht (ABl. L 236 vom
 23.9.2003, S. 381)
 
-Landwirtschaft
+0.916.026.81
 
 Schweiz
 
@@ -20116,11 +14317,11 @@ einen Plan zur Tilgung der Klassischen Schweinepest bei frei lebenden Wildschwei
 Rahmen des Gemischten Veterinärausschusses finden umgehend entsprechende
 Beratungen statt.
 
-274
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+241
 
 0.916.026.81
+
+Landwirtschaft
 
 4. Gemäss Artikel 97 der Tierseuchenverordnung verfügt die Schweiz über eine
 Notfalldokumentation zur Bekämpfung der einzelnen Seuchen, die auf der Website
@@ -20168,6 +14369,9 @@ B. Veterinär- und Pflanzenschutz-
 Artikel 1, 1a, 9a (Massnahme zur
 Bekämpfung hochansteckender
 Seuchen, Ziele der Tierseuchenbekämpfung) und 57 (Ausführungsvorschriften technischer Art, internationale Zusammenarbeit)
+
+242
+
 2. Tierseuchenverordnung (TSV) vom
 27. Juni 1995, zuletzt geändert am
 23. November 2005 (SR 916.401),
@@ -20176,13 +14380,13 @@ insbesondere die Artikel 2 (hochansteckende Seuchen), 40–47
 Abfällen), 49 (Umgang mit tierpathogenen Mikroorganismen), 73
 und 74 (Reinigung und Desinfektion), 77–98 (gemeinsame Bestimmungen betreffend hochansteckende
 Seuchen), 116–121 (Feststellung der
-275
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
 recht – I. Veterinärrecht (ABl. L 236
 vom 23.9.2003, S. 381)
 
-Landwirtschaft
+0.916.026.81
 
 Schweinepest bei der Schlachtung,
 besondere Massnahmen zur Bekämpfung der Schweinepest)
@@ -20213,11 +14417,11 @@ Diagnose der afrikanischen Schweinepest im Einklang mit der Entscheidung
 4. Die Kontrollen vor Ort insbesondere gemäss Artikel 20 der Richtlinie
 2002/60/EG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-276
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+243
 
 0.916.026.81
+
+Landwirtschaft
 
 IV. Pferdepest
 A. Rechtsvorschriften
@@ -20273,11 +14477,11 @@ Referenzlaboratorium für Pferdepest ernannt. Die Schweiz trägt die Kosten, die
 im Rahmen der sich aus dieser Benennung ergebenden Vorgänge zuzurechnen sind.
 Funktionen und Aufgaben dieses Laboratoriums sind in Anhang III der Richtlinie
 92/35/EWG festgelegt.
-277
+244
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 3. Die Kontrollen vor Ort insbesondere gemäss Artikel 16 der Richtlinie
 92/35/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
@@ -20317,11 +14521,11 @@ zur Bekämpfung der Geflügelpest)
 Eidgenössische Volkswirtschaftsdepartement vom 14. Juni 1999
 (OV-EVD) (SR 172.216.1), insbesondere Artikel 8 (Referenzlaboratorium)
 
-278
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+245
 
 0.916.026.81
+
+Landwirtschaft
 
 B. Besondere Durchführungsbestimmungen
 1. Das Central Veterinary Laboratory, New Haw, Weybridge, Surrey KT15 3NB,
@@ -20370,13 +14574,13 @@ Seuchen), 122–125 (besondere
 Massnahmen zur Bekämpfung der
 Newcastle-Krankheit)
 
-279
+246
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Europäische Gemeinschaft
 
-Landwirtschaft
+0.916.026.81
 
 Schweiz
 
@@ -20410,11 +14614,11 @@ den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 4. Die Kontrollen vor Ort insbesondere gemäss Artikel 22 der Richtlinie
 92/66/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-280
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+247
 
 0.916.026.81
+
+Landwirtschaft
 
 VII. Fisch- und Weichtierkrankheiten
 A. Rechtsvorschriften*
@@ -20459,11 +14663,11 @@ privaten Eigentümer, der Pächter von Fischereirechten und der Organe der Fisch
 Massnahmen zur Bekämpfung von Fischseuchen, Untersuchungsstelle) sowie 291
 (zu überwachende Seuchen).
 
-281
+248
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 3. Das Centre for Environment, Fisheries & Aquaculture Science (CEFAS), Weymouth Laboratory, Vereinigtes Königreich, wird zum Referenzlaboratorium der
 Europäischen Union für Krustentierkrankheiten benannt. Das National Veterinary
@@ -20517,13 +14721,13 @@ und 40 (Lebensmittelkontrolle)
 (SR 817.022.108), insbesondere
 Artikel 4 und 7 (ungeeignete Tierkörperteile)
 
-282
+249
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+0.916.026.81
 
 Europäische Gemeinschaft
 
-0.916.026.81
+Landwirtschaft
 
 Schweiz
 
@@ -20558,11 +14762,11 @@ Surrey KT15 3NB, Vereinigtes Königreich, wird zum gemeinschaftlichen Referenzla
 Schweiz trägt die Kosten, die ihr im Rahmen der sich aus dieser Benennung ergebenden Vorgänge zuzurechnen sind. Funktionen und Aufgaben dieses Laboratoriums sind in Anhang X Kapitel B der Verordnung (EG) Nr. 999/2001 festgelegt.
 2. Gemäss Artikel 57 des Tierseuchengesetzes verfügt die Schweiz über eine Notfalldokumentation zur Durchführung von TSE-Bekämpfungsmassnahmen.
 
-283
+250
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 3. Gemäss Artikel 12 der Verordnung (EG) Nr. 999/2001 werden in den Mitgliedstaaten der Gemeinschaft alle TSE-verdächtigen Tiere bis zum Vorliegen der Ergebnisse einer von der zuständigen Behörde durchgeführten klinischen und epidemiologischen Untersuchung unter eine amtliche Verbringungssperre gestellt oder zum
 Zwecke der Laboruntersuchung unter amtlicher Überwachung getötet.
@@ -20603,11 +14807,11 @@ anzuwenden.
 5. Gemäss Artikel 7 der Verordnung (EG) Nr. 999/2001 untersagen die Mitgliedstaaten der Gemeinschaft die Verfütterung von verarbeiteten tierischen Proteinen an
 Nutztiere, die zur Nahrungsmittelproduktion gehalten, gemästet oder gezüchtet
 
-284
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+251
 
 0.916.026.81
+
+Landwirtschaft
 
 werden. In den Mitgliedstaaten der Gemeinschaft gilt ein absolutes Verbot der
 Verfütterung von tierischen Proteinen an Wiederkäuer.
@@ -20641,11 +14845,11 @@ erneut geprüft.
 9. Die Kontrollen vor Ort insbesondere gemäss Artikel 21 der Verordnung (EG)
 Nr. 999/2001 und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-285
+252
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 C. Zusätzliche Informationen
 1. Gemäss der Verordnung vom 20. November 2002 über die Ausrichtung von
@@ -20679,11 +14883,11 @@ Rates wurden die in den Mitgliedstaaten der Gemeinschaft geltenden Hygienevorsch
 festgelegt.
 Gemäss Artikel 13 der Verordnung über die Entsorgung von tierischen Nebenprodukten werden in der Schweiz tierische Nebenprodukte der Kategorie 1, einschliesslich spezifizierten Risikomaterials und im Betrieb verendeter Tiere, verbrannt.
 
-286
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+253
 
 0.916.026.81
+
+Landwirtschaft
 
 IX. Blauzungenkrankheit
 A. Rechtsvorschriften
@@ -20727,11 +14931,11 @@ II, Kapitel B der Richtlinie 2000/75/EG festgelegt.
 Notfalldokumentation, die auf der Website des Bundesamtes für Veterinärwesen
 veröffentlicht wird.
 
-287
+254
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 3. Die Kontrollen vor Ort insbesondere gemäss Artikel 17 der Richtlinie
 2000/75/EG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
@@ -20780,11 +14984,11 @@ am 21. März 2001 (SR 818.101)
 Krankheiten des Menschen (MeldeVerordnung), zuletzt geändert am
 15. Dezember 2003 (SR 818.141.1)
 
-288
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+255
 
 0.916.026.81
+
+Landwirtschaft
 
 B. Besondere Durchführungsbestimmungen
 1. Gemeinschaftliche Referenzlaboratorien:
@@ -20843,12 +15047,13 @@ Statens Veterinärmedicinska Anstalt (SVA)
 S-751 89 Uppsala
 Schweden
 
-289
+256
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
 –
 
-Landwirtschaft
+0.916.026.81
 
 Gemeinschaftliches Referenzlabor für Parasiten (insbesondere Trichinen,
 Echinococcus und Anisakis):
@@ -20900,14 +15105,12 @@ Ausübung von deren Durchführungs-
 Artikel 1, 1a, 9a (Massnahme zur
 Bekämpfung hochansteckender Seuchen, Ziele der Tierseuchenbekämpfung) und 57 (Ausführungsvorschriften technischer Art,
 internationale Zusammenarbeit)
-
-290
-
 2. Tierseuchenverordnung (TSV) vom
 27. Juni 1995, zuletzt geändert am
 23. November 2005 (SR 916.401),
+257
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+0.916.026.81
 
 Europäische Gemeinschaft
 
@@ -20917,7 +15120,7 @@ vorgesehen sind, an den Beschluss
 1999/468/EG (ABl. L 122 vom
 16.5.2003, S. 1)
 
-0.916.026.81
+Landwirtschaft
 
 Schweiz
 
@@ -20947,11 +15150,11 @@ Notfalldokumentation. Diese Dokumentation ist Gegenstand der technischen Ausfüh
 4. Die Kontrollen vor Ort insbesondere gemäss Artikel 22 der Richtlinie
 92/119/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des GemischtenVeterinärausschusses.
 
-291
+258
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 XII. Seuchenmeldung
 A. Rechtsvorschriften
@@ -20986,12 +15189,13 @@ Amtshilfe)
 B. Besondere Durchführungsbestimmungen
 In Zusammenarbeit mit dem Bundesamt für Veterinärwesen beteiligt die Kommission die Schweiz nach Massgabe der Richtlinie 82/894/EWG am Tierseuchenmeldesystem.
 
-292
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+259
 
 0.916.026.81
-Anlage 291
+
+Landwirtschaft
+
+Anlage 283
 
 Tiergesundheit: Handel und Vermarktung
 I. Rinder und Schweine
@@ -21030,7 +15234,9 @@ B. Besondere Durchführungsbestimmungen
 1. Nach Artikel 297 Absatz 1 der Tierseuchenverordnung erkennt das Bundesamt
 für Veterinärwesen Sammelstellen im Sinne des Artikels 2 der Richtlinie
 64/432/EWG an. Für die Zwecke dieses Anhangs erstellt die Schweiz gemäss den
-91
+83
+
+260
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 1/2006 des Gemischten Veterniärausschusses
 vom 1. Dez. 2006 (AS 2007 4221). Bereinigt gemäss Art. 1 des Beschlusses Nr. 1/2008
@@ -21038,11 +15244,9 @@ des Gemischten Veterniärausschusses vom 23. Dez. 2008 (AS 2009 4875, 2010 65) u
 Art. 1 des Beschlusses Nr. 1/2010 des Gemischten Veterniärausschusses vom
 1. Dez. 2010, in Kraft seit 1. Dez. 2010 (AS 2011 235).
 
-293
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Bestimmungen der Artikel 11, 12 und 13 der Richtlinie 64/432/EWG ein Verzeichnis ihrer zugelassenen Sammelstellen, Transporteure und Händler.
 2. Die Informationen gemäss Artikel 11 Absatz 3 der Richtlinie 64/432/EWG
@@ -21095,11 +15299,11 @@ der Status der amtlich anerkannten Tuberkulosefreiheit der Herkunfts- und
 Transitbestände tuberkuloseverdächtiger Rinder wird so lange ausgesetzt,
 bis durch die klinischen Untersuchungen oder Laboruntersuchungen oder
 
-294
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+261
 
 0.916.026.81
+
+Landwirtschaft
 
 Tuberkulinproben nachgewiesen wird, dass keine Rindertuberkulose vorliegt;
 f)
@@ -21149,11 +15353,11 @@ die Bestandssperre wird aufgehoben, wenn die verbleibenden Tiere nach
 Entfernung der infizierten Tiere und ggf. ihrer Kälber im Abstand von mindestens 90 Tagen mit Negativbefund zwei serologischen Untersuchungen
 unterzogen wurden.
 
-295
+262
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Wird bei 0,2 % des nationalen Bestands enzootische Rinderleukose festgestellt, so
 unterrichtet das Bundesamt für Veterinärwesen unverzüglich die Kommission. Der
@@ -21207,13 +15411,12 @@ c)
 bei Verdacht auf oder bei Bestätigung der Aujeszkysche(n) Krankheit wird
 der Status der amtlich anerkannten Seuchenfreiheit des betreffenden Bestands ausgesetzt, bis die Bestandssperre aufgehoben ist;
 
-296
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-d)
+263
 
 0.916.026.81
+d)
+
+Landwirtschaft
 
 die Bestandssperre wird aufgehoben, wenn alle Zuchttiere und eine repräsentative Anzahl Masttiere nach Eliminierung der infizierten Tiere mit Negativbefund im Abstand von mindestens 21 Tagen mit Negativbefund serologisch untersucht wurden.
 
@@ -21256,11 +15459,11 @@ gemäss der Entscheidung 2008/185/EG der Kommission, welche sinngemäss anzuwend
 12. Für die Zwecke des vorliegenden Anhangs müssen die Rinder im Handel zwischen den Mitgliedstaaten der Gemeinschaft und der Schweiz von einer zusätzlichen
 Veterinärbescheinigung begleitet sein, die folgende Erklärung enthält:
 
-297
+264
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 «– Es handelt sich um Rinder, die
 – mit Hilfe eines dauerhaften Kennzeichnungssystems identifiziert
@@ -21308,11 +15511,11 @@ B. Besondere Durchführungsbestimmungen
 91/68/EWG werden dem Gemischten Veterinärausschuss mitgeteilt.
 2. Die Kontrollen vor Ort insbesondere gemäss Artikel 11 der Richtlinie
 91/68/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
-298
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+265
 
 0.916.026.81
+
+Landwirtschaft
 
 3. Für die Zwecke dieses Anhangs wird anerkannt, dass die Schweiz amtlich anerkannt frei von Schaf- und Ziegenbrucellose ist. Zur Aufrechterhaltung dieses Status
 verpflichtet sich die Schweiz, die in Anhang A Kapitel I Ziffer II Nummer 2 der
@@ -21363,11 +15566,11 @@ Gemischten Veterinärausschuss mitgeteilt.
 3. Die Kontrollen vor Ort insbesondere gemäss Artikel 10 der Richtlinie
 90/426/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-299
+266
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 4. Die Bestimmungen der Anhänge B und C der Richtlinie 90/426/EWG gelten
 sinngemäss für die Schweiz.
@@ -21415,11 +15618,11 @@ Nr. 617/2008 der Kommission vom 27. Juni 2008 mit Durchführungsbestimmungen
 zur Verordnung (EG) Nr. 1234/2007 des Rates hinsichtlich der Vermarktungsnormen für Bruteier und Küken von Hausgeflügel (ABl. L 168 vom 28.6.2008, S. 5)
 einzuhalten.
 
-300
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+267
 
 0.916.026.81
+
+Landwirtschaft
 
 5. Die Haltungsbedingung gemäss Artikel 9 Buchstabe a der Richtlinie 90/539/
 EWG gilt sinngemäss für die Schweiz.
@@ -21463,11 +15666,11 @@ Tierhaltungen mit Fischen), 61 (Verpflichtungen der Pächter von Fischereirechte
 Bekämpfungsmassnahmen), 275–
 290 (besondere Massnahmen zur Bekämpfung von Fischseuchen, Untersuchungsstelle)
 
-301
+268
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 2. Verordnung vom 18. April 2007 über
 die Ein-, Durch- und Ausfuhr von
@@ -21511,9 +15714,9 @@ Drittländern (ABl. L 302 vom
 insbesondere die Artikel 56–58
 (Embryotransfer)
 
-302
+269
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+0.916.026.81
 
 Europäische Gemeinschaft
 
@@ -21524,7 +15727,7 @@ zur Änderung von Anhang C der Richtlinie 89/556/EWG hinsichtlich des
 Musters der Tiergesundheitsbescheinigung für den innergemeinschaftlichen
 Handel mit Embryonen von Hausrindern (ABl. L 31 vom 3.2.2006, S. 24)
 
-0.916.026.81
+Landwirtschaft
 
 Schweiz
 
@@ -21564,11 +15767,11 @@ Anhang B der Richtlinie 88/407/EWG
 des Rates und von Anhang II der Entscheidung 2004/639/EG über die Einfuhrbedingungen für Rindersperma
 (ABl. L 11 vom 17.1.2006, S. 21)
 
-303
+270
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 B. Besondere Durchführungsbestimmungen
 1. Für die Zwecke der Anwendung des Artikels 4 Absatz 2 der Richtlinie
@@ -21616,11 +15819,11 @@ an den Beschluss 1999/468/EG
 
 B. Besondere Durchführungsbestimmungen
 1. Die Informationengemäss Artikel 5 Absatz 2 der Richtlinie 90/429/EWG werdendem Gemischten Veterinärausschuss mitgeteilt.
-304
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+271
 
 0.916.026.81
+
+Landwirtschaft
 
 2. Die Kontrollen vor Ort insbesondere gemäss Artikel 16 der Richtlinie
 90/429/EWG und Artikel 57 des Tierseuchengesetzes fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
@@ -21672,13 +15875,13 @@ des Rates (ABl. L 146 vom
 13.6.2003, S. 1), zuletzt geändert
 durch die Verordnung (EG)
 Nr. 590/2006 der Kommission vom
-305
+272
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Europäische Gemeinschaft
 
-Landwirtschaft
+0.916.026.81
 
 Schweiz
 
@@ -21721,11 +15924,11 @@ der Europäischen Gemeinschaft, ausgenommen das Vereinigte Königreich,
 Irland, Malta und Schweden, unterliegen den Bestimmungen des Artikels 10
 Absatz 2 der Richtlinie 92/65/EWG.
 
-306
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+273
 
 0.916.026.81
+
+Landwirtschaft
 
 c)
 
@@ -21765,11 +15968,11 @@ Teil 3 der Richtlinie 92/65/EWG mitführen.
 13. Die Informationen gemäss Artikel 24 Absatz 2 der Richtlinie 92/65/EWG
 werden dem Gemischten Veterinärausschuss mitgeteilt.
 
-307
+274
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 X. Verbringung von Heimtieren zu anderen als Handelszwecken
 A. Rechtsvorschriften*
@@ -21794,27 +15997,28 @@ B. Besondere Durchführungsbestimmungen
 1. Für die Kennzeichnung gilt die Verordnung (EG) Nr. 998/2003.
 2. Die Gültigkeit der Tollwutimpfung bzw. gegebenenfalls der Auffrischungsimpfung wird nach den Empfehlungen des Herstellungslabors anerkannt, wie dies in
 Artikel 5 der Verordnung (EG) Nr. 998/2003 und der Entscheidung 2005/91/EG der
-Kommission vom 2. Februar 200592 zur Festlegung des Zeitraums, nach dem die
+Kommission vom 2. Februar 200584 zur Festlegung des Zeitraums, nach dem die
 Tollwutimpfung als gültig betrachtet wird, vorgesehen ist.
 3. Es ist der in der Entscheidung 2003/803/EG der Kommission vom 26. November
-200393 zur Festlegung eines Musterausweises für die Verbringung von Hunden,
+200385 zur Festlegung eines Musterausweises für die Verbringung von Hunden,
 Katzen und Frettchen zwischen Mitgliedstaaten vorgesehene Ausweis zu verwenden.
 4. Für die Verbringung von Heimtieren zu anderen als Handelszwecken zwischen
 den Mitgliedstaaten der Gemeinschaft und der Schweiz im Sinne dieser Anlage gilt
 Kapitel II (Bedingungen für Verbringungen zwischen Mitgliedstaaten) der Verordnung (EG) Nr. 998/2003 entsprechend.
 
-92
-93
-
-308
+84
+85
 
 ABl. L 31 vom 4.2.2005, S. 61.
 ABl. L 312 vom 27.11.2003, S. 1.
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+275
 
 0.916.026.81
-Anlage 394
+
+Landwirtschaft
+
+Anlage 386
 
 Einfuhr lebender Tiere und deren Sperma, Eier und Embryonen
 aus Drittländern
@@ -21845,17 +16049,17 @@ Hygienevorschriften für Tiere in Aquakultur und Aquakulturerzeugnisse und zur
 Verhütung und Bekämpfung bestimmter Wassertierkrankheiten (ABl. L 328 vom
 24.11.2006, S. 14)
 
-94
+86
+
+276
 
 Fassung gemäss Art. 2 des Beschlusses Nr. 1/2008 des Gemischten Veterniärausschusses
 vom 23. Dez. 2008, provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 4875, 2010 65).
 
-309
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 E. Rinderembryonen
 Richtlinie 89/556/EWG des Rates vom 25. September 1989 über viehseuchenrechtliche Fragen beim innergemeinschaftlichen Handel mit Embryonen von Hausrindern
@@ -21889,11 +16093,11 @@ Erzeugnissen und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG
 und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. L 125 vom
 23.5.1996, S. 10)
 
-310
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+277
 
 0.916.026.81
+
+Landwirtschaft
 
 II. Schweiz – Rechtsvorschriften*
 *
@@ -21931,13 +16135,12 @@ mit.
 Für die Zwecke dieses Anhangs wird der Zoo Zürich für die Schweiz als zugelassenes Zentrum gemäss den Bestimmungen des Anhangs C der Richtlinie 92/65/EWG
 anerkannt.
 
-311
+278
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
-Anlage 495
+Anlage 487
 
 Tierzucht, einschliesslich Einfuhr von Zuchtmaterial aus
 Drittländern
@@ -21981,19 +16184,19 @@ Richtlinie 90/118/EWG des Rates
 vom 5. März 1990 über die Zulassung
 reinrassiger Zuchtschweine zur Zucht
 (ABl. L 71 vom 17.3.1990, S. 34)
-95
-
-312
+87
 
 Fassung gemäss Art. 2 des Beschlusses Nr. 1/2008 des Gemischten Veterniärausschusses
 vom 23. Dez. 2008, provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 4875, 2010 65).
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+279
+
+0.916.026.81
 
 Gemeinschaft
 
-0.916.026.81
+Landwirtschaft
 
 Schweiz
 
@@ -22034,22 +16237,23 @@ den Mitgliedstaaten der Gemeinschaft und der Schweiz gehandelt werden, unter
 denselben Bedingungen wie Erzeugnisse, die zwischen den Mitgliedstaaten der
 Gemeinschaft gehandelt werden.
 
-313
+280
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Unbeschadet der in den Anlagen 5 und 6 aufgeführten Vorschriften für Tierzuchtkontrollen verpflichten sich die schweizerischen Behörden, zu gewährleisten, dass
 die Schweiz bei ihren Einfuhren dieselben Bestimmungen einhält wie die der Richtlinie 94/28/EG des Rates.
 Bei Schwierigkeiten wird auf Antrag einer der beiden Parteien der Gemischte Veterinärausschuss befasst.
 
-314
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+281
 
 0.916.026.81
-Anlage 596
+
+Landwirtschaft
+
+Anlage 588
 
 Lebende Tiere und deren Sperma, Eier und Embryonen:
 Grenzkontrollen und Kontrollgebühren
@@ -22092,18 +16296,18 @@ Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)
 die Einfuhr von Heimtieren (EHtV)
 (SR 916.443.14)
 
-96
+88
+
+282
 
 Fassung gemäss Art. 2 des Beschlusses Nr. 1/2008 des Gemischten Veterinärausschusses
 vom 23. Dez. 2008 (AS 2009 4875, 2010 65). Bereinigt gemäss Art. 1 des Beschlusses
 Nr. 1/2010 des Gemischten Veterniärausschusses vom 1. Dez. 2010, in Kraft seit
 1. Dez. 2010 (AS 2011 235).
 
-315
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 B. Durchführungsbestimmungen
 In Zusammenarbeit mit dem Bundesamt für Veterinärwesen bezieht die Kommission
@@ -22160,11 +16364,11 @@ vom 18.8.1990, S. 29)
 für Veterinärwesen (GebV-BVET)
 (SR 916.472)
 
-316
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+283
 
 0.916.026.81
+
+Landwirtschaft
 
 B. Allgemeine Durchführungsbestimmungen
 In den in Artikel 8 der Richtlinie 90/425/EWG vorgesehenen Fällen setzen sich die
@@ -22207,11 +16411,12 @@ Kanton Schwyz
 Kanton Obwalden
 Kanton Nidwalden
 Kanton Glarus
-317
+
+284
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Kanton Zug
 Kanton Freiburg
@@ -22255,14 +16460,14 @@ er stellt nach dem Muster gemäss Nummer 9 eine Bescheinigung aus.
 5. Der Tierhalter muss:
 a)
 
-318
-
 schriftlich erklären, dass er ebenso wie jeder andere Tierhalter in einem Mitgliedstaat oder der Schweiz allen Massnahmen, die in Anwendung der Vorschriften dieses Anhangs getroffen werden, sowie allen anderen auf lokaler
 Ebene eingeführten Massnahmen nachkommt;
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+285
 
 0.916.026.81
+
+Landwirtschaft
 
 b)
 
@@ -22329,11 +16534,11 @@ das Ende der Weidezeit zu unterrichten.
 
 9. Muster der Gesundheitsbescheinigung für den Grenzweidegang oder den Tagesweidegang von Rindern und für ihre Rückkehr vom Grenzweidegang:
 
-319
+286
 
 0.916.026.81
 
-Landwirtschaft
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Muster der Gesundheitsbescheinigung für den Grenzweidegang oder den
 Tagesweidegang von Rindern und für ihre Rückkehr vom Grenzweidegang
@@ -22376,6 +16581,8 @@ I.10. Bestimmungsland
 
 Zulassungsnummer
 ISO-Code I.11. Bestimmungsregion
+
+Code
 
 I.13. Bestimmungsort
 
@@ -22453,30 +16660,27 @@ I.29. Geschätzte Transportdauer
 I.30. Transportplan
 Ja
 
+ISO-Code
+ISO-Code
+ISO-Code
+
 Nein
 
 I.31. Identifizierung der Tiere/Erzeugnisse
 
 Kennnummer
 
-320
+287
 
-ISO-Code
-ISO-Code
-ISO-Code
+0.916.026.81
 
-Code
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+Landwirtschaft
 
 Europäische Gemeinschaft
 II. Gesundheitsinformation
 
-II.a. Bez.-Nr. der Bescheinigung
+Teil II: Bescheinigung
 
-0.916.026.81
-
-2005/22 Sömmerung
 II.b. Örtl. Bez.-Nummer
 
 Gesundheitsbescheinigung für den Grenzweidegang3 bzw. den
@@ -22523,20 +16727,21 @@ II.2.1. Die vorstehend bezeichneten Tiere [Liste der Tiere bei verfrühter Rück
 oder Liste der in der entsprechenden Originalbescheinigung angegebenen
 Tiere3 7 8] wurden am … (Tag des Verladens der Tiere bzw. 48 Stunden vor
 ihrem Abtransport) untersucht und für frei von Anzeichen einer Infektionskrankheit befunden.
-
-Teil II: Bescheinigung
-
 II.1.
 
-321
+288
 
-0.916.026.81
+II.a. Bez.-Nr. der Bescheinigung
+
+2005/22 Sömmerung
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 II. Gesundheitsinformation
 
-Landwirtschaft
-
 II.a. Bez.-Nr. der Bescheinigung
+
+0.916.026.81
 
 II.b. Örtl. Bez.-Nummer
 
@@ -22547,7 +16752,6 @@ Teil I:
 * Die Nummer der für den Auftrieb erforderlichen Gesundheitsbescheinigung ist
 unter Nummer I.6 dieser Bescheinigung angegeben.
 Teil II:
-1
 Die obligatorischen Angaben in dieser Bescheinigung sind am Tag der Ausstellung
 der Bescheinigung, spätestens jedoch innerhalb von 24 Stunden vor dem Tag der
 voraussichtlichen Ankunft der Tiere im informatisierten System zum Verbund der
@@ -22574,6 +16778,8 @@ Nummer II.1 betrifft den Hinweg zum Grenzweidegang oder Tagesweidegang,
 Nummer II.2 die Rückkehr vom Grenzweidegang.
 Die Farbe des Siegels und der Unterschrift muss sich von den anderen Angaben der
 Bescheinigung unterscheiden.
+1
+
 Amtlicher Tierarzt oder Inspektor
 Name (in Grossbuchstaben):
 
@@ -22586,13 +16792,13 @@ Nr. des örtlichen Veterinäramts:
 Datum:
 Stempel:
 
-322
-
 Unterschrift:
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+289
 
 0.916.026.81
+
+Landwirtschaft
 
 Kapitel III
 Bedingungen für den Handel zwischen der Gemeinschaft und der
@@ -22652,9 +16858,9 @@ Durchfuhr von Tieren und Tierpro30.4.2004, S. 1)
 dukten (EDAV-Kontrollverordnung)
 (SR 916.443.106)
 
-323
+290
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 3. Richtlinie 91/496/EWG des Rates
 vom 15. Juli 1991 zur Festlegung
@@ -22672,7 +16878,7 @@ tierischen Erzeugung und zur Aufhebung der Richtlinien 81/602/EWG,
 88/146/EWG und 88/299/EWG
 (ABl. L 125 vom 23.5.1996, S. 3).
 
-Landwirtschaft
+0.916.026.81
 
 5. Verordnung vom 18. April 2007 über
 die Einfuhr von Heimtieren (EHtV)
@@ -22705,11 +16911,11 @@ B. Durchführungsbestimmungen
 die für Veterinärkontrollen von aus Drittländern eingeführten Tieren und tierischen
 Erzeugnissen zugelassenen und im Anhang der Entscheidung 2001/881/EG der
 Kommission vom 7. Dezember 2001 zur Festlegung eines Verzeichnisses der für die
-Veterinärkontrollen von aus Drittländern eingeführten Tieren und tierischen Erzeug324
+Veterinärkontrollen von aus Drittländern eingeführten Tieren und tierischen Erzeug291
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+Landwirtschaft
 
 nissen zugelassenen Grenzkontrollstellen und zur Aktualisierung der Bestimmungen
 für die von den Sachverständigen der Kommission durchzuführenden Kontrollen
@@ -22771,11 +16977,11 @@ Bestimmungen in Kapitel IV Abschnitt A der vorliegenden Anlage durch.
 Drittländern nach den Bestimmungen in Kapitel IV Abschnitt A der vorliegenden
 Anlage durch.
 
-325
+292
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Kapitel V
 Besondere Vorschriften
@@ -22827,11 +17033,11 @@ Nr. 1760/2000 und des Artikels 57 des Tierseuchengesetzes sowie des Artikel 1 de
 Inspektionen auf Landwirtschaftsbetrieben (VKIL) (SR 910.15) fallen die
 Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-326
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+293
 
 0.916.026.81
+
+Landwirtschaft
 
 B. Tierschutz
 1. Rechtsvorschriften*
@@ -22880,12 +17086,13 @@ Insbesondere auf der Grundlage des Artikels 28 der Verordnung (EG)
 Nr. 1/2005 und des Artikels 208 der Tierschutzverordnung vom 23. April
 2008 (TSchV) (SR 455.1) fallen die Kontrollen vor Ort in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-327
+294
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
 e)
 
-Landwirtschaft
+0.916.026.81
 
 Gemäss Artikel 175 der Tierschutzverordnung vom 23. April 2008 (TSchV)
 (SR 455.1) kann die Durchfuhr von Rindern, Schafen, Ziegen und Schweinen durch die Schweiz ausschliesslich per Schiene oder Luftverkehr erfolgen. Diese Frage wird vom Gemischten Veterinärausschuss geprüft.
@@ -22897,12 +17104,13 @@ Mitgliedstaaten der Gemeinschaft und der Schweiz werden keine Gebühren erhoben.
 Parlaments und des Rates vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. L 165 vom 30.4.2004, S. 1)
 vorgesehenen Gebühren zu erheben.
 
-328
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+295
 
 0.916.026.81
-Anlage 697
+
+Landwirtschaft
+
+Anlage 689
 
 Tierische Erzeugnisse
 Kapitel I
@@ -22934,17 +17142,17 @@ ja1
 
 Verordnung (EG) Nr. 999/20011
 
-97
+89
 
-329
+296
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 1/2006 des Gemischten Veterniärausschusses vom 1. Dez. 2006 (AS 2007 4221). Bereinigt gemäss Art. 2 des
 Beschlusses Nr. 1/2008 des Gemischten Veterniärausschusses vom 23. Dez. 2008 (AS 2009 4875, 2010 65) und Art. 1 des Beschlusses Nr. 1/2010 des
 Gemischten Veterniärausschusses vom 1. Dez. 2010, in Kraft seit 1. Dez. 2010 (AS 2011 235).
 
-Landwirtschaft
-
 0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
 Handelsbedingungen
@@ -22997,7 +17205,7 @@ Jagdfederwild
 4. Geflügelfrischfleisch, Fleischzubereitungen, Fleischerzeugnisse, Fette und ausgelassene Fette
 Geflügel
 
-330
+297
 
 Richtlinie 92/118/EWG
 
@@ -23009,9 +17217,9 @@ Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)
 
 ja
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 0.916.026.81
+
+Landwirtschaft
 
 Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
 Handelsbedingungen
@@ -23041,8 +17249,6 @@ ja1
 
 Verordnung (EG) Nr. 999/20011
 6. Knochen und Knochenerzeugnisse
-Haus-Huftiere
-
 Richtlinie 64/432/EWG
 
 Tierseuchengesetz vom 1. Juli 1966 (TSG) (SR 916.40)
@@ -23060,18 +17266,20 @@ Landsäugetiere
 
 Richtlinie 2002/99/EG
 
+Haus-Huftiere
+
 Geflügel, Laufvögel
 und Wildgeflügel
 
-331
+298
 
 Verordnung (EG) Nr. 999/20011
 
 ja1
 
-Landwirtschaft
-
 0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
 Handelsbedingungen
@@ -23119,7 +17327,7 @@ ja1
 
 9. Milch und Milcherzeugnisse
 
-332
+299
 
 Richtlinie 64/432/EWG
 
@@ -23131,9 +17339,9 @@ Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)
 
 ja
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 0.916.026.81
+
+Landwirtschaft
 
 Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
 Handelsbedingungen
@@ -23168,7 +17376,7 @@ Richtlinie 95/70/EG
 Richtlinie 2002/99/EG
 12. Honig
 
-333
+300
 
 Richtlinie 92/118/EWG
 
@@ -23180,9 +17388,9 @@ Tierseuchenverordnung vom 27. Juni 1995 (TSV) (SR 916.401)
 
 ja
 
-Landwirtschaft
-
 0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
 Handelsbedingungen
@@ -23195,7 +17403,7 @@ Schweizer Normen
 
 1
 
-334
+301
 
 Richtlinie 92/118/EWG
 
@@ -23209,9 +17417,9 @@ ja
 
 Die Anerkennung der Übereinstimmung der Rechtsvorschriften im Bereich der TSE-Überwachung bei Schafen und Ziegen wird vom Gemeinsamen Veterinärausschuss erneut geprüft.
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 0.916.026.81
+
+Landwirtschaft
 
 Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
 Handelsbedingungen
@@ -23245,7 +17453,7 @@ Verordnung (EG) Nr. 853/2004 des Europäischen Parlaments
 und des Rates vom 29. April 2004 mit spezifischen Hygienevorschriften für Lebensmittel tierischen Ursprungs (ABl. L 139
 vom 30.4.2004, S. 55)
 Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments
-und des Rates vom 29. April 2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum mensch335
+und des Rates vom 29. April 2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum mensch302
 
 Tierschutzverordnung vom 27. Mai 1981 (TSchV), zuletzt
 geändert am 12. April 2006 [AS 1981 572]
@@ -23264,9 +17472,9 @@ der Lebensmittelgesetzgebung (SR 817.025.21)
 Ja, mit
 Sonderbedingungen
 
-Landwirtschaft
-
 0.916.026.81
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
 Handelsbedingungen
@@ -23305,14 +17513,14 @@ Nr. 852/2004 des Europäischen Parlaments und des Rates und
 zur Änderung der Verordnungen (EG) Nr. 853/2004 und (EG)
 Nr. 854/2004 (ABl. L 338 vom 22.12.2005, S. 27)
 
-336
+303
 
 Verordnung des EVD vom 23. November 2005 über die Hygiene
 beim Schlachten (VHyS) (SR 817.190.1)
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 0.916.026.81
+
+Landwirtschaft
 
 Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
 Handelsbedingungen
@@ -23322,14 +17530,14 @@ Verordnung (EG) Nr. 2075/2005 der Kommission vom
 5. Dezember 2005 mit spezifischen Vorschriften für die amtlichen Fleischuntersuchungen auf Trichinen (ABl. L 338 vom
 22.12.2005, S. 60)
 
-337
+304
 
 Gleichwertigkeit
 Schweizer Normen
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+0.916.026.81
 
 Sonderbedingungen
 (1) Für den menschlichen Verzehr bestimmte tierische Erzeugnisse, die zwischen
@@ -23365,11 +17573,11 @@ Fleischerzeugnisse mit dem besonderen Genusstauglichkeitskennzeichen zu versehen
 23. November 2005 über die Hygiene beim Schlachten entspricht. Diese Produkte
 dürfen gemäss Artikel 9a der Verordnung des EDI vom 23. November 2005 über
 
-338
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+305
 
 0.916.026.81
+
+Landwirtschaft
 
 Lebensmittel tierischer Herkunft nicht in den Handel zwischen den Mitgliedstaaten
 der Europäischen Union und der Schweiz gelangen.
@@ -23416,13 +17624,14 @@ Die zuständigen Schweizer Behörden verpflichten sich, der Kommission
 diese Änderungen spätestens zwölf Monate nach der Gewährung der Ausnahmen einzeln oder gesammelt schriftlich zu melden. Jede Meldung umfasst:
 – eine Kurzbeschreibung der geänderten Vorschriften;
 
-339
+306
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+–
+–
 
 0.916.026.81
-–
-–
-
-Landwirtschaft
 
 eine Beschreibung der betreffenden Lebensmittel und Unternehmen
 und
@@ -23475,11 +17684,11 @@ und tierischen Erzeugnissen und zur Aufhebung der Richtlinien
 Richtlinie 1999/2/EG des Europäischen Parlaments und des Rates vom
 22. Februar 1999 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über mit ionisierenden Strahlen behandelte Lebensmittel und Lebensmittelbestandteile (ABl. L 66 vom 13.3.1999, S. 16)
 
-340
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+307
 
 0.916.026.81
+
+Landwirtschaft
 
 7.
 
@@ -23523,11 +17732,11 @@ und Lebensmittelzutaten verwendet werden (ABl. L 141 vom 6.6.2009, S. 3)
 spezifischer Kriterien für Süssungsmittel, die in Lebensmitteln verwendet
 werden dürfen (ABl. L 158 vom 18.6.2008, S. 17)
 
-341
+308
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 18. Richtlinie 2008/84/EG der Kommission vom 27. August 2008 zur Festlegung spezifischer Reinheitskriterien für andere Lebensmittelzusatzstoffe als
 Farbstoffe und Süssungsmittel (ABl. L 253 vom 20.9.2008, S. 1)
@@ -23538,11 +17747,11 @@ Stoffe in Lebensmitteln tierischen Ursprungs, zur Aufhebung der Verordnung (EWG)
 2001/82/EG des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates (ABl.
 L 152 vom 16.6.2009, S. 11)
 
-342
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+309
 
 0.916.026.81
+
+Landwirtschaft
 
 Nicht zum Verzehr bestimmte tierische Nebenprodukte
 Gemeinschaftsausfuhren in die Schweiz und Schweizer Ausfuhren in die Europäische Gemeinschaft
@@ -23580,14 +17789,14 @@ Verordnung vom 23. Juni 2004 über die Entsorgung von tierischen Nebenprodukten 
 
 *
 
-343
+310
 
 Jeder Verweis auf einen Rechtsakt ist – sofern nichts anderes angegeben ist – als Verweis auf die vor dem 30. Juni 2008 zuletzt geänderte Fassung des
 betreffenden Rechtsakts zu verstehen.
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+0.916.026.81
 
 Sonderbedingungen
 Die Schweiz wendet bei ihren Einfuhren gemäss Artikel 29 der Verordnung (EG)
@@ -23619,11 +17828,11 @@ entsprechenden Bescheinigungsmuster werden im Gemischten Veterinärausschuss
 geprüft.
 Bis zur Festlegung dieser Mustergelten die derzeit vorgeschriebenen Bescheinigungen.
 
-344
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+311
 
 0.916.026.81
+
+Landwirtschaft
 
 Kapitel III
 Übergang eines Sektors von Kapitel II zu Kapitel I
@@ -23632,12 +17841,11 @@ Gemeinschaftsvorschriftengleichwertig sind, wird diese Frage vom Gemischten
 Veterinärausschuss geprüft. Kapitel I dieser Anlage wird umgehend geändert, um
 den Ergebnissen dieser Prüfung Rechnung zu tragen.
 
-345
+312
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage 7
 
 Zuständige Behörden
@@ -23674,22 +17882,22 @@ der Einhaltung der Produktionsbedingungen und insbesondere für die gesetzlich v
 die Europäische Kommission ist zuständig für die allgemeine Koordinierung, die Kontrollen/Prüfungen, die Überwachungssysteme und die gesetzlichen Regelungen, die erforderlich sind, um die einheitliche Anwendung
 der Normen und Vorschriften im Europäischen Binnenmarkt zu gewährleisten.
 
-346
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-0.916.026.81
-Anlage 8
-
-Anpassung an regionale Bedingungen
-Keine
-
-347
+313
 
 0.916.026.81
 
 Landwirtschaft
 
+Anlage 8
+
+Anpassung an regionale Bedingungen
+Keine
+
+314
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
 Anlage 9
 
 Leitlinien für die Prüfverfahren
@@ -23759,13 +17967,13 @@ sollen, muss nicht im Voraus festgelegt werden;
 vorbehaltlich der Bestimmungen über die Informationsfreiheit unterliegt der
 Prüfer der Geheimhaltungspflicht; Interessenskonflikte sind zu vermeiden;
 
-348
+315
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+0.916.026.81
 
 2.7
 
-0.916.026.81
+Landwirtschaft
 
 Einhaltung der Vorschriften für Hygiene und Sicherheit am Arbeitsplatz
 sowie Wahrung der Rechte des Unternehmers.
@@ -23815,11 +18023,11 @@ Rechnung zu tragen ist, die für die betreffenden Tiere oder Erzeugnisse von
 Belang sind. Diese Massnahme kann auch eine Prüfung der einschlägigen
 Kontroll- und Bescheinigungsregister und -unterlagen beinhalten.
 
-349
+316
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 4.3
 
@@ -23870,27 +18078,25 @@ sollten möglichst klar und präzise formuliert sein, um Missverständisse zu
 vermeiden.
 Die geprüfte Stelle erstellt einen Aktionsplan, einschliesslich Zeitplan, zur
 Behebung der beanstandeten Mängel.
+317
 
-350
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+0.916.026.81
 
 7
 
-0.916.026.81
+Landwirtschaft
 
 Bericht
 Ein Entwurf des Prüfungsberichts wird der geprüften Stelle so bald wie
 möglich übermittelt. Diese wird gebeten, innerhalb eines Monats zu dem
 Entwurf Stellung zu nehmen; die Stellungnahmen werden in den Schlussbericht aufgenommen.
 
-351
+318
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
-Anlage 1098
+Anlage 1090
 
 Tierische Erzeugnisse: Grenzkontrollen und Kontrollgebühren
 Kapitel I
@@ -23938,18 +18144,18 @@ Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)
 für Veterinärwesen (GebV-BVET)
 (SR 916.472)
 
-98
-
-352
+90
 
 Fassung gemäss Art. 2 des Beschlusses Nr. 1/2008 des Gemischten Veterniärausschusses
 vom 23. Dez. 2008 (AS 2009 4875, 2010 65). Bereinigt gemäss Art. 1 des Beschlusses
 Nr. 1/2010 des Gemischten Veterniärausschusses vom 1. Dez. 2010, in Kraft seit
 1. Dez. 2010 (AS 2011 235).
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+319
 
 0.916.026.81
+
+Landwirtschaft
 
 B. Durchführungsbestimmungen
 1. In Zusammenarbeit mit dem Bundesamt für Veterinärwesen bezieht die Kommission die Schweiz gemäss der Entscheidung 2004/292/EG der Kommission in das
@@ -23992,14 +18198,15 @@ um die ordnungsgemässe Anwendung der tierärztlichen und tierzucht-
 1. Tierseuchengesetz vom 1. Juli 1966
 (TSG) (SR 916.40), insbesondere
 Artikel 57
+
+320
+
 2. Verordnung vom 18. April 2007 über
 die Ein-, Durch- und Ausfuhr von
 Tieren und Tierprodukten (EDAV),
 (SR 916.443.10)
 
-353
-
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Gemeinschaft
 
@@ -24017,7 +18224,7 @@ Einfuhr von Lebensmitteln tierischen
 Ursprungs (ABl. L 18 vom
 23.1.2003, S. 11)
 
-Landwirtschaft
+0.916.026.81
 
 Schweiz
 
@@ -24045,11 +18252,11 @@ Die Anwendung der Artikel 10, 11 und 16 der Richtlinie 89/608/EWG sowie der
 Artikel 9 und 16 der Richtlinie 89/662/EWG fällt in den Zuständigkeitsbereich des
 Gemischten Veterinärausschusses.
 
-354
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+321
 
 0.916.026.81
+
+Landwirtschaft
 
 Kapitel III
 Veterinärkontrollen bei Einfuhren aus Drittländern
@@ -24057,7 +18264,7 @@ A. Rechtsvorschriften*
 *
 
 Jeder Verweis auf einen Rechtsakt ist – sofern nichts anderes angegeben ist – als Verweis
-auf die zuletzt geänderte Fassung des betreffenden Rechtsakts zu verstehen.99
+auf die zuletzt geänderte Fassung des betreffenden Rechtsakts zu verstehen.91
 
 Die Kontrollen bei Einfuhren aus Drittländern werden nach den Bestimmungen der
 folgenden Rechtsakte durchgeführt:
@@ -24118,17 +18325,17 @@ Tierschutz (ABl. L 165 vom
 (SR 817.0)
 30.4.2004, S. 1)
 
-99
+91
+
+322
 
 AS 2010 511
 
-355
-
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Gemeinschaft
 
-Landwirtschaft
+0.916.026.81
 
 Schweiz
 
@@ -24176,11 +18383,11 @@ des Rates betreffend die Durchführung
 von Analysemethoden und die Auswertung von Ergebnissen (ABl. L 221
 vom 17.8.2002, S. 8)
 
-356
+323
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+Landwirtschaft
 
 Gemeinschaft
 
@@ -24251,11 +18458,11 @@ Zulassungsarten gemäss der Entscheidung 2001/881/EG der Kommission.
 Spätere Änderungen der Liste der Grenzkontrollstellen, ihrer Kontrollzentren und
 der Zulassungsarten fallen in den Zuständigkeitsbereich des Gemischten Veterinärausschusses.
 
-357
+324
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Insbesondere auf der Grundlage des Artikels 45 der Verordnung (EG) Nr. 882/2004
 und des Artikels 57 des Tierseuchengesetzes fallen die Kontrollen vor Ort in den
@@ -24297,11 +18504,11 @@ S. 61)
 eines Gemeinschaftsverfahrens für die Festsetzung von Höchstmengen für Tierarznei mittelrückstände in Nahrungsmitteln tierischen Ursprungs (ABl. L 224 vom
 18.8.1990, S. 1)
 
-358
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+325
 
 0.916.026.81
+
+Landwirtschaft
 
 5. Verordnung (EWG) Nr. 315/93 des Rates vom 8. Februar 1993 zur Festlegung
 von gemeinschaftlichen Verfahren zur Kontrolle von Kontaminanten in Lebensmitteln (ABl. L 37 vom 13.2.1993, S. 1)
@@ -24336,11 +18543,11 @@ vom 22. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmt
 S. 1).
 19. Entscheidung 2002/840/EG der Kommission vom 23. Oktober 2002 zur Festlegung der Liste der in Drittländern für die Bestrahlung von Lebensmitteln zugelassenen Anlagen (ABl. L 287 vom 25.10.2002, S. 40)
 
-359
+326
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 20. Verordnung (EG) Nr. 2160/2003 des Europäischen Parlaments und des Rates
 vom 17. November 2003 zur Bekämpfung von Salmonellen und bestimmten anderen
@@ -24374,11 +18581,11 @@ des Gehalts an Blei, Cadmium, Quecksilber, anorganischem Zinn, 3-MCPD und
 Benzo(a)pyren in Lebensmitteln (ABl. L 88 vom 29.3.2007, S. 29)
 30. Verordnung (EG) Nr. 884/2007 der Kommission vom 26. Juli 2007 über Dringlichkeitsmassnahmen zur Aussetzung der Verwendung von E 128 Rot 2G als Lebensmittelfarbstoff (ABl. L 195 vom 27.7.2007, S. 8)
 
-360
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+327
 
 0.916.026.81
+
+Landwirtschaft
 
 31. Richtlinie 2008/60/EG der Kommission vom 17. Juni 2008 zur Festlegung
 spezifischer Kriterien für Süssungsmittel, die in Lebensmitteln verwendet werden
@@ -24408,11 +18615,11 @@ Hygienevorschriften für Tiere in Aquakultur und Aquakulturerzeugnisse und zur
 Verhütung und Bekämpfung bestimmter Wassertierkrankheiten (ABl. L 328 vom
 24.11.2006, S. 14)
 
-361
+328
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 C. Andere spezifische Massnahmen*
 *
@@ -24452,11 +18659,11 @@ eines Protokolls über Fragen des Veterinärwesens zur Ergänzung des Abkommens
 zwischen der Europäischen Gemeinschaft einerseits und der Regierung von Dänemark und der Landesregierung der Färöer Inseln andererseits (ABl. L 305 vom
 30.11.1999, S. 25)
 
-362
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+329
 
 0.916.026.81
+
+Landwirtschaft
 
 9. Protokoll 1999/1130/EG über Fragen des Veterinärwesens zur Ergänzung des
 Abkommens zwischen der Europäischen Gemeinschaft einerseits und der Regierung
@@ -24505,12 +18712,13 @@ C.
 Die in Kapitel III Nummer B.2 der vorliegenden Anlage genannten Grenzkontrollstellen der Mitgliedstaaten führen Kontrollen von für die Mitgliedstaaten bestimmten Einfuhren aus Drittländern nach Kapitel III Abschnitt A
 der vorliegenden Anlage durch.
 
-363
+330
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
 D.
 
-Landwirtschaft
+0.916.026.81
 
 Gemäss Verordnung vom 18. April 2007 über die Ein- und Durchfuhr von
 Tierprodukten aus Drittstaaten im Luftverkehr (EDTpV) [AS 2007 2755]
@@ -24536,12 +18744,13 @@ Gemeinschaft und der Schweiz werden keine Gebühren erhoben.
 Parlaments und des Rates vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. L 165 vom 30.4.2004, S. 1)
 vorgesehenen Gebühren zu erheben.
 
-364
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+331
 
 0.916.026.81
-Anlage 11100
+
+Landwirtschaft
+
+Anlage 1192
 
 Kontaktstellen
 I. Für die Europäische Union:
@@ -24560,18 +18769,17 @@ Bundesamt für Gesundheit
 Abteilung Lebensmittelsicherheit
 CH-3003 Bern
 
-100
+92
+
+332
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 1/2010 des Gemischten Veterniärausschusses
 vom 1. Dez. 2010 (AS 2011 235).
 
-365
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
-Anhang 12101
+Anhang 1293
 
 Zum Schutz von Ursprungsbezeichnungen und geografischen
 Angaben für Agrarerzeugnisse und Lebensmittel
@@ -24589,6 +18797,9 @@ Rechtsvorschriften der Parteien
 Gebieten ermöglichen ein einheitliches Schutzverfahren, das den gemeinsamen
 Zielen der Parteien entspricht.
 (2) Mit diesen Rechtsvorschriften wird insbesondere Folgendes eingeführt:
+
+93
+
 –
 
 ein Verwaltungsverfahren zur Überprüfung, dass die g.A. tatsächlich den aus
@@ -24597,8 +18808,7 @@ Qualität, das Ansehen oder eine andere Eigenschaft aus diesem geografischen Urs
 
 –
 
-die Verpflichtung, dass die geschützten g.A. spezifischen Erzeugnissen entsprechen, die bestimmte in einer Spezifikation aufgezählte Bedingungen
-erfüllen, und dass diese Bedingungen nur im Rahmen des besagten Verwaltungsverfahrens geändert werden können;
+die Verpflichtung, dass die geschützten g.A. spezifischen Erzeugnissen entsprechen, die bestimmte in einer Spezifikation aufgezählte Bedingungen erfüllen, und dass diese Bedingungen nur im Rahmen des besagten Verwaltungsverfahrens geändert werden können;
 
 –
 
@@ -24617,19 +18827,16 @@ durch Einlegen eines Einspruchs geltend zu machen, vor allem wenn diese
 Inhaber einer angesehenen, notorisch bekannten oder berühmten Marke sind,
 die es seit langem gibt.
 
-101
-
-366
-
 Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011 zwischen der Schweizerischen
 Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel, in Kraft seit 1. Dez. 2011
 (AS 2011 5149).
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Art. 3
+333
 
 0.916.026.81
+Art. 3
+
+Landwirtschaft
 
 Dem Schutz im Rahmen des Abkommens vorausgehende Verfahren
 
@@ -24688,18 +18895,17 @@ die betreffende Bezeichnung in Übersetzung, Transliteration oder Transkription 
 die Bezeichnung zusammen mit Ausdrücken wie «Art», «Typ», «Fasson»,
 «Nachahmung», «Verfahren» oder dergleichen verwendet wird.
 
-367
+334
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 (4) Die g.A. sind unter anderem auch geschützt vor:
 –
 
 allen falschen oder irreführenden Angaben, die sich auf den tatsächlichen
-Ursprung, die Herkunft, das Produktionsverfahren, die Natur oder die
-wesentlichen Eigenschaften des Erzeugnisses beziehen und die auf der Aufmachung, der Verpackung, in der Werbung oder in Unterlagen zum betreffenden Erzeugnis erscheinen;
+Ursprung, die Herkunft, das Produktionsverfahren, die Natur oder die wesentlichen Eigenschaften des Erzeugnisses beziehen und die auf der Aufmachung, der Verpackung, in der Werbung oder in Unterlagen zum betreffenden Erzeugnis erscheinen;
 
 –
 
@@ -24708,8 +18914,7 @@ einen falschen Eindruck hinsichtlich des Ursprungs zu erwecken;
 
 –
 
-jedem Rückgriff auf die Form des Erzeugnisses, sofern es sich um eine
-besondere Form handelt;
+jedem Rückgriff auf die Form des Erzeugnisses, sofern es sich um eine besondere Form handelt;
 
 –
 
@@ -24756,13 +18961,13 @@ bestimmter vergleichbarer Erzeugnisse mit Ursprung ausserhalb der Union im
 Gebiet der Schweiz während einer Übergangszeit von fünf Jahren nach Inkrafttreten
 dieses Anhangs nicht entgegen:
 a)
-368
 
 Munster;
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+335
 
 0.916.026.81
+
+Landwirtschaft
 
 b)
 
@@ -24805,9 +19010,7 @@ denen alle erforderlichen Massnahmen getroffen wurden, um ihre Wiederausfuhr zu
 verhindern, während einer Übergangszeit von sechs Jahren nach Inkrafttreten dieses
 Anhangs und ohne Anspruch auf Benutzung der Zeichen und Angaben der Union
 für diese g.A. auf Schweizer Gebiet erfolgen darf.
-(7) Die g.A. «Gruyère» einerseits und die g.A. «Γραβιέρα Κρήτης (Graviera
-Kritis)», «Γραβιέρα Αγράφων (Graviera Agrafon)», «Κεφαλογραβιέρα (Kefalograviera)» und «Γραβιέρα Νάξου (Graviera Naxou)» andererseits bezeichnen zwei
-Käsesorten, die sich insbesondere durch ihren geografischen Ursprung, ihre Produktionsverfahren und ihre organoleptischen Eigenschaften deutlich voneinander
+(7) Die g.A. «Gruyère» einerseits und die g.A. «Γραβιέρα Κρήτης (Graviera Kritis)», «Γραβιέρα Αγράφων (Graviera Agrafon)», «Κεφαλογραβιέρα (Kefalograviera)» und «Γραβιέρα Νάξου (Graviera Naxou)» andererseits bezeichnen zwei Käsesorten, die sich insbesondere durch ihren geografischen Ursprung, ihre Produktionsverfahren und ihre organoleptischen Eigenschaften deutlich voneinander
 unterscheiden. Vor diesem Hintergrund verpflichten sich die Parteien, alle erforderlichen Massnahmen zu treffen, um jegliche missbräuchliche Verwendung dieser
 g.A. oder Verwendung, die zwischen der g.A. «Gruyère» und dem Begriff
 «Γραβιέρα/Graviera» Verwirrung stiften könnte, unter Einhaltung der Artikel 13
@@ -24824,11 +19027,11 @@ einer Marke, auf die einer der in Artikel 7 aufgeführten Tatbestände zutrifft,
 in Anlage 1 genannten g.A. von Amts wegen oder auf Antrag der betroffenen Partei
 nach den Rechtsvorschriften jeder Partei abgelehnt oder für ungültig erklärt. Diese
 allgemeine Verpflichtung zielt insbesondere darauf ab, dass der Antrag auf Eintragung einer Marke, auf den der in Artikel 7 Absatz 2 Buchstabe a beschriebene
-369
+336
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Tatbestand zutrifft, nach den Rechtsvorschriften jeder Partei abgelehnt wird. Marken, die entgegen den vorstehenden Bestimmungen eingetragen werden, werden für
 ungültig erklärt.
@@ -24841,7 +19044,7 @@ Art. 10
 Beziehung zu internationalen Abkommen
 
 Dieser Anhang gilt unbeschadet der Rechte und Pflichten der Parteien nach dem
-Abkommen zur Errichtung der Welthandelsorganisation102 und allen anderen multilateralen Abkommen zum Recht des geistigen Eigentums, bei dem die Schweiz und
+Abkommen zur Errichtung der Welthandelsorganisation94 und allen anderen multilateralen Abkommen zum Recht des geistigen Eigentums, bei dem die Schweiz und
 die Union Vertragsparteien sind.
 Art. 11
 
@@ -24871,15 +19074,15 @@ Massnahmen an der Grenze
 Die Parteien treffen alle erforderlichen Massnahmen, damit ihre jeweiligen Zollbehörden jegliche Erzeugnisse, auf denen der Verdacht haftet, dass sie widerrechtlich
 mit einer durch diesen Anhang geschützten g.A. gekennzeichnet wurden, und die für
 die Einfuhr in das Zollgebiet einer Partei, für die Ausfuhr aus dem Zollgebiet einer
-102
-
-370
+94
 
 SR 0.632.20
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+337
 
 0.916.026.81
+
+Landwirtschaft
 
 Partei, für die Wiedereinfuhr, für die Überführung in eine Freizone oder in ein
 Freilager oder für die Überführung in eines der folgenden Zollverfahren vorgesehen
@@ -24923,12 +19126,13 @@ zwischen den Parteien statt.
 (5) Nicht in diesem Anhang vorgesehene Anwendungsbestimmungen werden
 gegebenenfalls vom Ausschuss beschlossen.
 
-371
+338
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
 Art. 17
 
-Landwirtschaft
+0.916.026.81
 
 Übergangsbestimmungen
 
@@ -24939,15 +19143,15 @@ und aufgemacht sind, die nach dem Abkommen nicht zulässig ist, bis zur Erschöp
 (2) Die vorstehenden Übergangsvorschriften gelten entsprechend auch für g.A., die
 zu einem späteren Zeitpunkt gemäss Artikel 16 in Anlage 1 aufgenommen werden.
 (3) Unbeschadet etwaiger vom Ausschuss erlassener anderslautender Vorschriften
-dürfen Erzeugnisse, die gemäss den Vorschriften dieses Anhangs hergestellt,
-bezeichnet und aufgemacht sind, deren Herstellung, Bezeichnung und Aufmachung
+dürfen Erzeugnisse, die gemäss den Vorschriften dieses Anhangs hergestellt, bezeichnet und aufgemacht sind, deren Herstellung, Bezeichnung und Aufmachung
 jedoch nach einer Änderung des Anhangs diesen Bestimmungen nicht mehr entspricht, bis zur Erschöpfung der Bestände vermarktet werden.
 
-372
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+339
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 1
 
 Listen der jeweiligen g.A., die von der anderen Partei geschützt sind
@@ -25064,13 +19268,13 @@ GUB
 
 1
 
-Gemäss dem geltenden schweizerischen Recht nach Anlage 2.
+340
 
-373
+Gemäss dem geltenden schweizerischen Recht nach Anlage 2.
 
 0.916.026.81
 
-Landwirtschaft
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 2. Liste der g.A. der Union
 Die Klassifizierung der Erzeugnisse ist in Anhang II der Verordnung (EG)
@@ -25213,6 +19417,8 @@ g.g.A.
 Brněnské pivo/Starobrněnské
 pivo
 
+Loukoumi Geroskipou
+
 g.g.A.
 
 21
@@ -25253,15 +19459,13 @@ g.U.
 
 18
 
-374
-
-Loukoumi Geroskipou
+341
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Name
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -25444,13 +19648,14 @@ Holsteiner Karpfen
 g.g.A.
 
 17
-375
+
+342
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -25649,21 +19854,16 @@ Aktinidio Sperchiou
 g.U.
 
 16
-
-376
+343
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+Landwirtschaft
 
 Name
 
 Transkription in
 lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Ανεβατό
 
@@ -25884,11 +20084,15 @@ g.g.A.
 
 15
 
-377
+344
+
+Schutz
+
+Erzeugnisart
 
 0.916.026.81
 
-Landwirtschaft
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
@@ -25896,8 +20100,6 @@ Transkription in
 lateinischen Buchstaben
 
 Schutz
-
-Erzeugnisart
 
 Κολυμβάρι Χανίων Κρήτης
 
@@ -25982,8 +20184,6 @@ g.U.
 
 15
 
-g.U.
-
 Κρητικό παξιμάδι
 
 Kritiko paximadi
@@ -26015,6 +20215,10 @@ Ladotyri Mytilinis
 g.U.
 
 13
+
+g.U.
+
+Erzeugnisart
 
 Λακωνία
 
@@ -26138,12 +20342,11 @@ Olympia
 g.g.A.
 
 15
-
-378
+345
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+Landwirtschaft
 
 Name
 
@@ -26356,20 +20559,16 @@ g.U.
 
 13
 
-379
+346
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
-
-Schutz
-
-Erzeugnisart
 
 Φυστίκι Αίγινας
 
@@ -26392,6 +20591,10 @@ g.U.
 Chania Kritis
 
 Aceite de La Alcarria
+
+Schutz
+
+Erzeugnisart
 
 g.g.A.
 
@@ -26545,14 +20748,13 @@ Calçot de Valls
 g.g.A.
 
 16
-
-380
+347
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Name
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -26729,13 +20931,14 @@ Jamón de Teruel
 g.U.
 
 12
-381
+
+348
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -26918,13 +21121,13 @@ g.g.A.
 
 16
 
-382
+349
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Name
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -27110,13 +21313,14 @@ Sidra de Asturias; Sidra d’Asturies
 g.U.
 
 18
-383
+
+350
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -27307,14 +21511,13 @@ Ail rose de Lautrec
 g.g.A.
 
 16
-
-384
+351
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Name
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -27496,13 +21699,14 @@ Chevrotin
 g.U.
 
 13
-385
+
+352
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -27679,13 +21883,13 @@ g.g.A.
 
 12
 
-386
+353
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Name
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -27871,13 +22075,13 @@ g.U.
 
 16
 
-387
+354
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -28062,14 +22266,13 @@ Taureau de Camargue
 g.U.
 
 11
-
-388
+355
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Name
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -28269,13 +22472,14 @@ Volailles du Gers
 g.g.A.
 
 11
-389
+
+356
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -28452,16 +22656,16 @@ g.U.
 
 16
 
-390
+357
 
 0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Name
 
 Bergamotto di Reggio Calabria –
 Olio essenziale
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -28654,13 +22858,13 @@ g.U.
 
 15
 
-391
+358
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -28846,14 +23050,13 @@ Limone Costa d’Amalfi
 g.g.A.
 
 16
-
-392
+359
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Name
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -29049,13 +23252,14 @@ Parmigiano Reggiano
 g.U.
 
 13
-393
+
+360
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -29240,14 +23444,13 @@ Ricotta Romana
 g.U.
 
 13
-
-394
+361
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Name
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -29438,13 +23641,14 @@ Tuscia
 g.U.
 
 15
-395
+
+362
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -29617,14 +23821,13 @@ Opperdoezer Ronde
 g.U.
 
 16
-
-396
+363
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Name
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -29806,13 +24009,14 @@ Borrego do Nordeste Alentejano
 g.g.A.
 
 11
-397
+
+364
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -29994,13 +24198,13 @@ g.U.
 
 16
 
-398
+365
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Name
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -30161,13 +24365,14 @@ Maracujá dos Açores/S. Miguel
 g.U.
 
 16
-399
+
+366
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -30340,13 +24545,13 @@ g.U.
 
 12
 
-400
+367
 
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
 Name
+
+Landwirtschaft
 
 Transkription in
 lateinischen Buchstaben
@@ -30528,13 +24733,13 @@ g.U.
 
 13
 
-401
+368
 
 0.916.026.81
 
-Name
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Landwirtschaft
+Name
 
 Transkription in
 lateinischen Buchstaben
@@ -30712,13 +24917,14 @@ g.g.A.
 
 2
 
-402
-
 Gemäss den geltenden Rechtsvorschriften der Union nach Anlage 2.
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+369
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage 2
 
 Rechtsvorschriften der Parteien
@@ -30735,11 +24941,11 @@ Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und
 geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse, zuletzt geändert auf 1. Januar 2008 (SR 910.12; AS
 2007 6109).
 
-403
+370
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Schlussakte
 
@@ -30774,11 +24980,11 @@ Erklärung der Schweiz zu Grappa,
 Erklärung der Schweiz zur Bezeichnung von Geflügel in Bezug auf die Haltungsform,
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 
-404
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+371
 
 0.916.026.81
+
+Landwirtschaft
 
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 
@@ -30794,11 +25000,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-405
+372
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Gemeinsame Erklärung
 zu den Bilateralen Abkommen zwischen den Mitgliedstaaten
@@ -30833,11 +25039,11 @@ Gemeinsame Erklärung zur Verwaltung der Zollkontingente
 für den Fleischsektor durch die Schweiz
 Die Europäische Gemeinschaft und die Schweiz erklären ihre Absicht, insbesondere
 unter Berücksichtigung der WTO-Bestimmungen gemeinsam das Verfahren der
-406
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+373
 
 0.916.026.81
+
+Landwirtschaft
 
 Schweiz zur Verwaltung ihrer Zollkontingente für den Fleischsektor zu überprüfen,
 um ein Verfahren zu erzielen, das weniger Handelshemmnisse mit sich bringt.
@@ -30872,12 +25078,11 @@ angewandt wird.
 Um die Ausarbeitung von Rechtsvorschriften voranzubringen, die einen gleichwertigen Schutz gegen die Einschleppung und Verschleppung von Schaderregern der
 Pflanzen und Pflanzenerzeugnisse bewirken, verpflichten sich die Parteien, technische Beratungen zu führen.
 
-407
+374
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage A
 
 Pflanzen, Pflanzenerzeugnisse und andere Gegenstände,
@@ -30896,7 +25101,7 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L103
+Prunus L95
 1.2
 
 Teile von Pflanzen, ausgenommen Früchte und Samen, jedoch
@@ -30924,15 +25129,15 @@ Pflanzen, ausgenommen Früchte und Samen
 
 Vitis L.
 
-103
-
-408
+95
 
 Vorbehaltlich der erwogenen Sonderbestimmungen zum Schutz vor dem Sharkavirus
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+375
 
 0.916.026.81
+
+Landwirtschaft
 
 2
 
@@ -30983,12 +25188,13 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 
 Solanaceae, ausgenommen Pflanzen der Nummer 1.3
 
-409
+376
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
 2.3
 
-Landwirtschaft
+0.916.026.81
 
 Pflanzen, bewurzelt oder mit anhaftendem oder beigefügtem
 Kultursubstrat
@@ -31047,12 +25253,11 @@ Citrus L.
 Clausena Burm. f.
 Fortunella Swingle
 Murraya König ex L.
-
-410
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+377
 
 0.916.026.81
+
+Landwirtschaft
 
 Palma
 Poncirus Raf.
@@ -31110,12 +25315,13 @@ Populus L.
 Prunus L. (mit Ursprung in aussereuropäischen Ländern)
 Quercus L.
 
-411
+378
 
-0.916.026.81
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
 7
 
-Landwirtschaft
+0.916.026.81
 
 Früchte (mit Ursprung in aussereuropäischen Ländern)
 
@@ -31178,11 +25384,11 @@ ex 4401 21
 4401 30
 ex 4430 20
 
-412
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+379
 
 0.916.026.81
+
+Landwirtschaft
 
 KN-Kode
 
@@ -31258,12 +25464,11 @@ teilweise bestehend aus den in Buchstabe a genannten Stoffen, oder ganz
 oder teilweise bestehend aus Torf oder einem festen anorganischen Stoff zur
 Erhaltung der Lebensfähigkeit der Pflanzen.
 
-413
+380
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
-
 Anlage B
 
 Rechtsvorschriften
@@ -31326,11 +25531,11 @@ Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe
 Entscheidung 93/359/EWG der Kommission vom 28. Mai 1993 zur Ermächtigung der Mitgliedstaaten, für Holz von Thuja L. mit Ursprung in den Vereinigten Staaten von Amerika Ausnahmen von bestimmten Vorschriften der
 Richtlinie 77/93/EWG des Rates vorzusehen
 
-414
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+381
 
 0.916.026.81
+
+Landwirtschaft
 
 –
 
@@ -31386,11 +25591,11 @@ vom 29. November 1996
 Richtlinie 93/85/EWG des Rates vom 4. Oktober 1993 zur Bekämpfung der
 bakteriellen Ringfäule der Kartoffel
 
-415
+382
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 –
 
@@ -31432,11 +25637,12 @@ Richtlinie 98/22/EG der Kommission vom 15. April 1998 mit Mindestanforderungen f
 Drittländern eingeführten Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen in der Gemeinschaft an anderen Kontrollstellen als denen des
 Bestimmungsorts.
 
-416
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+383
 
 0.916.026.81
+
+Landwirtschaft
+
 Anlage C
 
 Für die Ausstellung des Pflanzenpasses zuständige
@@ -31482,9 +25688,12 @@ FIN-00501 Helsinki
 Tel.: +358-0-134-211
 Fax: +358-0-13421499
 
-417
+384
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
+
 Ministère de l’Agriculture, de la Pêche et de l’Alimentation
 Direction générale de l’Alimentation
 Sous-direction de la Protection des végétaux
@@ -31527,14 +25736,9 @@ L-1019 Luxembourg
 Tel.: +352-457172-218
 Fax: +352-457172-340
 
-418
-
-Landwirtschaft
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+385
 
 0.916.026.81
-
 Department of Agriculture, Food and Forestry
 Plant Protection Service
 Agriculture House (7 West), Kildare Street
@@ -31549,12 +25753,13 @@ UK-York YO1 2PX
 Tel.: +44-1904-455161
 Fax: +44-1904-455163
 
-419
-
-0.916.026.81
+386
 
 Landwirtschaft
 
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+0.916.026.81
 Anlage D
 
 Gebiete gemäss Artikel 4 und für sie geltende besondere
@@ -31606,11 +25811,11 @@ Schutzgebieten mit besonderen pflanzengesundheitlichen Risiken
 
 Richtlinie 95/66/EG der Kommission vom 14. Dezember 1995 zur Änderung bestimmter Anhänge der Richtlinie 77/93/EWG des Rates über Massnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse
 
-420
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+387
 
 0.916.026.81
+
+Landwirtschaft
 
 –
 
@@ -31660,11 +25865,11 @@ zu diesem Zweck die technischen Hemmnisse im Handel mit diesen Getränken zu
 beseitigen, kommen die Parteien wie folgt überein:
 Die Schweiz verpflichtet sich, ihre einschlägigen Rechtsvorschriften an die entsprechenden Rechtsvorschriften der Gemeinschaft anzugleichen und umgehend die hierfür vorgesehenen Verfahren einzuleiten, um spätestens drei Jahre nach Inkrafttreten
 des Abkommens die Rechtsvorschriften der Schweiz über die Begriffsbestimmung,
-421
+388
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 die Bezeichnung und die Aufmachung von Spirituosen und aromatisierten weinhaltigen Getränken entsprechend anzupassen.
 Sobald die Schweiz Rechtsvorschriften erlassen hat, die von beiden Parteien als den
@@ -31699,11 +25904,11 @@ mit lebenden Tieren und tierischen Erzeugnissen
 Um eine geeignete Lösung zu finden, verfolgt die Kommission in Zusammenarbeit
 mit den betreffenden Mitgliedstaaten die Entwicklung der Rinderseuche BSE und
 die Massnahmen genau, welche die Schweiz zu ihrer Bekämpfung erlassen hat. In
-diesem Zusammenhang verpflichtet sich die Schweiz, im Rahmen der Welthandels422
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+diesem Zusammenhang verpflichtet sich die Schweiz, im Rahmen der Welthandels389
 
 0.916.026.81
+
+Landwirtschaft
 
 organisation keine Verfahren gegen die Gemeinschaft oder ihre Mitgliedstaaten
 einzuleiten.
@@ -31741,11 +25946,11 @@ Bezug auf den Schutz der Konsumenten vor Täuschung, den Tierschutz, den Schutz
 von Marken sowie den Schutz vor unlauterem Wettbewerb verfügt.
 Die Schweiz erklärt, dass die bestehenden Rechtsvorschriften in einer Weise angewandt werden, die eine angemessene und objektive Information des Konsumenten
 sicherstellt, um zu gewährleisten, dass Geflügel mit Ursprung in der Schweiz und
-423
+390
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 solches mit Ursprung in der Gemeinschaft in lauterem Wettbewerb miteinander
 stehen. Die Schweiz trägt insbesondere dafür Sorge, dass die Verwendung von
@@ -31775,19 +25980,19 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des
-Artikels 100 des EWR-Abkommens104 konsultieren.
+Artikels 100 des EWR-Abkommens96 konsultieren.
 
-104
-
-424
+96
 
 BBl 1992 IV 668
 
+391
+
 0.916.026.81
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+Landwirtschaft
 
-Schlussakte zur Änderung vom 23. Dezember 2008105
+Schlussakte zur Änderung vom 23. Dezember 200897
 
 Die Bevollmächtigten
 der Europäischen Gemeinschaft
@@ -31817,18 +26022,18 @@ Hans Wyss
 
 Paul Van Geldorp
 
-105
+97
+
+392
 
 Eingefügt durch das Abk. zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11
 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 4919, 2010 65).
 
-425
-
 0.916.026.81
 
-Landwirtschaft
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 Erklärung der Schweiz
 zur Einfuhr von Fleisch von Tieren, bei denen Hormone zur
@@ -31839,13 +26044,7 @@ verbieten, gebührend Rechnung tragen wird und dass sie daher ihre Vorschriften
 über die Einfuhr von Fleisch aus Ländern, in denen die Verwendung von Hormonen
 zur Leistungsförderung bei Tieren nicht verboten ist, erneut prüfen und sich gegebenenfalls den Gemeinschaftsregeln in diesem Bereich anschliessen wird.
 
-426
-
-0.916.026.81
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
-
-Schlussakte zur Änderung vom 14. Mai 2009106
+Schlussakte zur Änderung vom 14. Mai 200998
 
 Die Bevollmächtigten
 der Schweizerischen Eidgenossenschaft
@@ -31870,25 +26069,32 @@ Erklärung der Gemeinschaft zu den Verfahren der Schweiz zur Verwaltung
 ihrer Zollkontingente.
 
 Für die
-Schweizerische Eidgenossenschaft:
+98
 
 Für die
+
+Eingefügt durch das Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit
+1. Juni 2009 (AS 2009 4925).
+
+393
+
+0.916.026.81
+
+Landwirtschaft
+
+Schweizerische Eidgenossenschaft:
+
 Europäische Gemeinschaft:
 
 Jacques de Watteville
 
 Milena Vicenová
 
-106
+394
 
-Eingefügt durch das Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit
-1. Juni 2009 (AS 2009 4925).
-
-427
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-
-Landwirtschaft
 
 Gemeinsame Erklärung
 zur Aktualisierung der Anhänge 7 und 8 des Abkommens zwischen
@@ -31908,11 +26114,11 @@ sowie zum Schutz geografischer Angaben für Spirituosen (ABl. L 39 vom
 13.2.2008, S. 16) durch das Europäische Parlament und den Rat der Europäischen
 Union Rechnung getragen werden.
 
-428
-
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+395
 
 0.916.026.81
+
+Landwirtschaft
 
 Erklärung der Gemeinschaft
 zu den Verfahren der Schweiz zur Verwaltung ihrer Zollkontingente
@@ -31935,13 +26141,13 @@ letztendlich zu einer Lösung dieser Frage führen. Angesichts der voraussichtli
 Dauer dieser Verhandlungen und der für die Umsetzung der Ergebnisse erforderlichen Zeit beantragt die Gemeinschaft jedoch, dass die Verfahren zur Verwaltung
 der Zollkontingente der Schweiz einstweilen angepasst werden, um Handelshemmnisse zu begrenzen.
 
-429
+396
 
 0.916.026.81
 
-Landwirtschaft
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Schlussakte zur Änderung vom 17. Mai 2011107
+Schlussakte zur Änderung vom 17. Mai 201199
 
 Die Bevollmächtigten
 der Schweizerischen Eidgenossenschaft
@@ -31967,35 +26173,27 @@ Johann N. Schneider-Ammann
 Sánder Fazekas
 Dacian Ciolos
 
-107
-
-430
+99
 
 Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011 zwischen der Schweizerischen
 Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel, in Kraft seit 1. Dez. 2011
 (AS 2011 5149).
 
-Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+397
 
 0.916.026.81
+
+Landwirtschaft
 
 Gemeinsame Erklärung
 über gleich lautende Bezeichnungen
 Die Parteien erkennen an, dass die Verfahren im Zusammenhang mit den Anträgen
 auf die Eintragung von g.A., die vor der Unterzeichnung der Absichtserklärung vom
 11. Dezember 2009 eingegangen sind, aufgrund der jeweiligen Rechtsvorschriften
-der Parteien ungeachtet der Bestimmungen dieses Abkommens, insbesondere
-Anhang 12 Artikel 7, weitergeführt werden können.
-Die Parteien kommen überein, dass bei der Eintragung dieser g.A. Artikel 3
-Absatz 3 der Verordnung (EG) Nr. 510/2006 und Artikel 4a der GUB/GGAVerordnung (SR 910.12) über gleich lautende Bezeichnungen gelten. In solchen
+der Parteien ungeachtet der Bestimmungen dieses Abkommens, insbesondere Anhang 12 Artikel 7, weitergeführt werden können.
+Die Parteien kommen überein, dass bei der Eintragung dieser g.A. Artikel 3 Absatz 3 der Verordnung (EG) Nr. 510/2006 und Artikel 4a der GUB/GGAVerordnung (SR 910.12) über gleich lautende Bezeichnungen gelten. In solchen
 Fällen informieren die Parteien einander im Voraus.
 Erforderlichenfalls kann der Ausschuss nach den Verfahren des Anhangs 12 Artikel 16 eine Änderung des Artikels 8 zur Klärung der Sonderbestimmungen über
 gleich lautende Bezeichnungen in Erwägung ziehen.
 
-431
-
-0.916.026.81
-
-432
-
-Landwirtschaft
+398
