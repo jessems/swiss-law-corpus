@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "331.2"
 title: "Verordnung über den strafrechtlichen Justizvollzug gegenüber Erwachsenen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/331.2/versions/922/show_as_json"
+version: "2012-05-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/331.2/versions/1086/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20469"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den strafrechtlichen Justizvollzug gegenüber Erwachsenen
 
-Vom 7. Dezember 2010 (Stand 1. Januar 2011)
+Vom 7. Dezember 2010 (Stand 5. Mai 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 <sup>2</sup> Der Vollzugs- und Bewährungsdienst plant, führt und steuert den Straf- und Massnahmenvollzug, führt die Bewährungshilfe durch, erteilt und kontrolliert die Weisungen und stellt die freiwillige soziale Betreuung sicher.
 
-<sup>3</sup> Die Leitung des Vollzugs- und Bewährungsdienstes meldet den ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat)[^6].
+<sup>3</sup> Die Leitung des Vollzugs- und Bewährungsdienstes meldet den ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat)[^6]. \*
 
 # 2. Arbeitsinstrumente
 
@@ -69,6 +69,14 @@ beschliesst:
 
 <sup>2</sup> Der Aufschub oder Unterbruch eines Vollzugs sowie Urlaubsbewilligungen können mit Auflagen und Weisungen verbunden werden.
 
+###### § 6a \* Hungerstreik
+
+<sup>1</sup> Erfolgt im Rahmen des Straf- oder Massnahmevollzugs ein Hungerstreik, ordnen die Vollzugsbehörden keine Zwangsernährung an. Die Anordnung von medizinischen und pflegerischen Zwangsmassnahmen richtet sich nach § 39 ff. Gesundheitsgesetz[^7].
+
+<sup>2</sup> Die Vollzugsbehörden stellen sicher, dass die inhaftierte Person von einer Arztperson über die gesundheitlichen Konsequenzen ihres Hungerstreiks aufgeklärt wird. Der im Hungerstreik stehenden Person wird täglich Nahrung angeboten.
+
+<sup>3</sup> Sofern die im Hungerstreik stehende Person in einer Patientenverfügung schriftlich bestätigt, dass sie auch bei Verlust des Bewusstseins eine künstliche Ernährung ablehnt, wird diese Willensäusserung von Seiten der Vollzugsbehörden respektiert.
+
 ###### § 7 Abschlussmeldung
 
 <sup>1</sup> Der Vollzugs- und Bewährungsdienst teilt den zuständigen Gerichten und auftraggebenden Behörden den Abschluss der einzelnen Fälle mit, die sie betreffen.
@@ -91,14 +99,14 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung findet auf alle im Zeitpunkt ihres Inkrafttretens hängigen Fälle Anwendung.
 
-###### § 11 Änderung bisherigen Rechts[^7]
+###### § 11 Änderung bisherigen Rechts[^8]
 
 ###### § 12 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Mit Inkrafttreten dieser Verordnung werden aufgehoben:
 
-- 1. die Verordnung über den Straf- und Massnahmenvollzug und die Schutzaufsicht vom 2. September 1980[^8] einschliesslich die Anhänge I, II und III;
-- 2. die Verordnung über den Betrieb des automatisierten Strafregisters vom 3. Dezember 2002[^9].
+- 1. die Verordnung über den Straf- und Massnahmenvollzug und die Schutzaufsicht vom 2. September 1980[^9] einschliesslich die Anhänge I, II und III;
+- 2. die Verordnung über den Betrieb des automatisierten Strafregisters vom 3. Dezember 2002[^10].
 
 ###### § 13 Inkrafttreten
 
@@ -111,19 +119,24 @@ GS 30, 795
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 07.12.2010 | 01.01.2011 | Erlass | Erstfassung | GS 30, 795 |
+| 01.05.2012 | 05.05.2012 | § 2 Abs. 3 | geändert | GS 31, 483 |
+| 01.05.2012 | 05.05.2012 | § 6a | eingefügt | GS 31, 483 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.12.2010 | 01.01.2011 | Erstfassung | GS 30, 795 |
+| § 2 Abs. 3 | 01.05.2012 | 05.05.2012 | geändert | GS 31, 483 |
+| § 6a | 01.05.2012 | 05.05.2012 | eingefügt | GS 31, 483 |
 
 [^1]: SR 311
 [^2]: SR 312
 [^3]: SR 322.1
 [^4]: BGS 161.1
 [^5]: BGS 332.33
-[^6]: BGS 511.11
-[^7]: Die Änderung ist im entsprechenden Erlass publiziert.
-[^8]: GS 21, 487
-[^9]: GS 27, 581
+[^6]: BGS 511.2
+[^7]: BGS 821.1
+[^8]: Die Änderung ist im entsprechenden Erlass publiziert.
+[^9]: GS 21, 487
+[^10]: GS 27, 581
