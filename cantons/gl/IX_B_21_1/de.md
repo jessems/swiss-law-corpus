@@ -3,160 +3,230 @@ jurisdiction: "GL"
 number: "IX B/21/1"
 title: "Gesetz über die öffentlichen Ruhetage"
 lang: "de"
-version: "2006-05-07"
-source: "https://www.lexfind.ch/tolv/33310/de"
+version: "2012-05-06"
+source: "https://www.lexfind.ch/tolv/33312/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6801"
 format: "pdf"
 ---
 
-Kanton Glarus
-2000
-
 IX B/21/1
-
 Gesetz über die öffentlichen Ruhetage
 (Ruhetagsgesetz)
-(Erlassen von der Landsgemeinde am 6. Mai 1973)
+Vom 6. Mai 2012 (Stand 6. Mai 2012)
 
-I. Ruhetage
-Art. 1*
-Ruhetage
+(Erlassen von der Landsgemeinde am 6. Mai 2012)
 
-1 Öffentliche Ruhetage sind:
+1. Öffentliche Ruhetage
+Art. 1
 
-a. die Sonntage;
-b. Neujahr, Fahrtsfest, Karfreitag, Ostermontag, Auffahrt,
-Pfingstmontag, 1. November (Allerheiligen/Totengedenktag),
-Weihnachten und der 26. Dezember (Stephanstag).1)
-2 Die in Absatz 1 Buchstabe b genannten öffentlichen Ruhetage
-sind mit Ausnahme des Pfingstmontages im Sinne des eidgenössischen Arbeitsgesetzes den Sonntagen gleichgestellt.
-3
-Die bundesrechtlichen Bestimmungen über die Ausnahmen
-vom Verbot der Sonntagsarbeit werden für den Pfingstmontag
-sinngemäss als kantonales Recht angewendet (Art. 19 und 20
-des BG vom 13. März 1964 über die Arbeiten in Industrie,
-Gewerbe und Handel).
+Zweck
+
+1
+
+Die öffentlichen Ruhetage dienen der Ruhe und Erholung und ermöglichen
+gemeinsame religiöse, soziale, kulturelle und sportliche Aktivitäten und Begegnungen in Familien und Gesellschaft.
 Art. 2
+
+Begriffe und Geltungsbereich
+
+1
+
+Öffentliche Ruhetage sind:
+a.
+die Sonntage;
+b.
+die allgemeinen Feiertage: Neujahr, Fahrtsfest, Ostermontag, Auffahrt,
+Pfingstmontag, 1. August, Allerheiligen und Stephanstag;
+c.
+die hohen Feiertage: Karfreitag, Ostersonntag, Pfingstsonntag, Eidgenössischer Dank-, Buss- und Bettag und Weihnachten.
+2
+Verkaufsgeschäfte sind insbesondere Laden- und Etagengeschäfte, Warenhäuser, Kioske, fahrende Läden und Geschäftsstellen jeder Art, die materielle Güter für Konsumentinnen und Konsumenten anbieten.
+3
+Waren des täglichen Bedarfs sind namentlich Lebensmittel, nicht alkoholische Getränke, Wein und Bier, Wasch- und Putzmittel, Körperpflege- und
+Toilettenartikel sowie Blumen. Sie werden insbesondere von Lebensmittelgeschäften, Bäckereien, Konditoreien, Metzgereien, Käsereien, Milchzentralen, Kiosken, Blumengeschäften und Tankstellenshops angeboten.
+4
+Dienstleistungsbetriebe sind insbesondere Coiffeurgeschäfte, Banken, Versicherungen, Reisebüros und Fitnesszentren, die mit Hilfe von Arbeitsleis tungen materielle oder immaterielle Güter für Konsumentinnen und Konsumenten anbieten.
+5
+Öffentliche Ruhetage gemäss Absatz 1, welche nicht auf einen Sonntag fallen, werden im Sinne des Bundesgesetzes vom 13. März 1964 über die Arbeit in Industrie, Gewerbe und Handel (Arbeitsgesetz) den Sonntagen
+gleichgestellt.
+
+SBE XII/4 254
+
+1
+
+IX B/21/1
+2. Sicherung der öffentlichen Ruhe
+2.1. Verbotene Tätigkeiten und Veranstaltungen
+Art. 3
+
+Öffentliche Ruhetage
+
+1
+
+An öffentlichen Ruhetagen sind alle Tätigkeiten untersagt, welche die dem
+Tag angemessene Ruhe und Würde stören können, insbesondere:
+a.
+jede Störung des Gottesdienstes;
+b.
+jede kommerzielle Betätigung, die Lärm oder Störung im Übermass
+verursacht;
+c.
+werktägliche Arbeiten überhaupt;
+d.
+Übungen und Inspektionen der Feuerwehr;
+e.
+das unaufgeforderte gewerbsmässige Anbieten von Waren oder
+Dienstleistungen an private Haushalte.
+2
+Verkaufgeschäfte und Dienstleistungsbetriebe sind geschlossen zu halten.
+Ausgenommen sind die gemäss Arbeitsgesetz bewilligten Ausnahmen für
+Sonntagsarbeit.
+Art. 4
+
 Hohe Feiertage
 
-Als hohe Feiertage gelten: Karfreitag, Ostern, Pfingsten, Eidgenössischer Bettag und Weihnachten.
-
-II. Ruhetagspolizei
-Art. 3 *
-Verbotene
-Tätigkeiten
-a. an öffentlichen
-Ruhetagen
-
-1 Unter
-
-Vorbehalt abweichender eidgenössischer Vorschriften
-sind an den öffentlichen Ruhetagen verboten:
-a. Tätigkeiten, welche die Sonn- und Feiertagsruhe stören;
-b. Störungen des öffentlichen Gottesdienstes, namentlich
-durch geräuschvolle Veranstaltungen in der Nähe der
-Kirchen;
-c. die Beschäftigung von Arbeitnehmern und die werktägliche
-Arbeit überhaupt;
-d. Übungen und Inspektionen der Feuerwehr;
-e. Hausierer- und Handelsreisendentätigkeit;
-1) Der 1. August ist ebenfalls den Sonntagen gleichgestellt; s. Art. 20a
-
-eidg. Arbeitsgesetz
-
-7. 5. 2006 – 30/31
-
 1
+
+An hohen Feiertagen sind neben den in Artikel 3 Absatz 1 aufgeführten Tätigkeiten folgende weitere Tätigkeiten und Veranstaltungen untersagt:
+a.
+öffentliche Versammlungen, Veranstaltungen und Umzüge nicht religiöser Art;
+b.
+Veranstaltungen des Unterhaltungsgewerbes, wie insbesondere
+Schaustellungen, Zirkusaufführungen, Tanz- und Musikveranstaltungen sowie Kino- und Theatervorstellungen im Freien;
+c.
+Sportveranstaltungen sowie zugehörige Festlichkeiten;
+d.
+Schiessübungen;
+e.
+das Offenhalten von Ausstellungen mit kommerziellem Charakter;
+f.
+der Betrieb von Autowaschanlagen.
+2
+Verkaufgeschäfte und Dienstleistungsbetriebe sind geschlossen zu halten.
+Ausgenommen sind die in Artikel 5 erwähnten Betriebe.
+
+2.2. Gestattete Tätigkeiten und Veranstaltungen
+Art. 5
+1
+
+Hohe Feiertage
+
+Alle Verrichtungen und Tätigkeiten, welche die Grundversorgung sicherstellen und deren Unterlassung unvermeidlich zu unzumutbaren Schäden
+führen würde, sind gestattet. Insbesondere gestattet sind:
+a.
+die Versorgung der Bevölkerung mit Wasser und Energie;
+b.
+Tätigkeiten von Blaulichtorganisationen.
+
+2
 
 IX B/21/1
-
-Öffentliche Ruhetage – G
-
-f. Vorführungen und Veranstaltungen, die geschäftlichen
-Zwecken dienen;
-g. unnötiges Verursachen von Lärm.
 2
-Der Landrat regelt, welche Ausnahmen neben Artikel 5 im Allgemeinen bestehen oder fallweise bewilligt werden können.
-Art. 4
-b. an hohen
-Feiertagen
 
-An hohen Feiertagen sind zudem verboten:
-a. Schiessübungen und sportliche Veranstaltungen sowie zugehörige Festlichkeiten;
-b. öffentliche Veranstaltungen und Umzüge nicht kirchlicher
-Natur;
-c. Schaustellungen, Variétévorstellungen und Tanzveranstaltungen;
-d. Theater-, Kinovorstellungen und Konzerte, ausgenommen
-die Aufführungen von Werken ernsten Charakters;
-e. Ausstellungen mit kommerziellem Charakter.
-
-Gestattete
-Tätigkeiten an
-öffentlichen
-Ruhetagen
-
-1
-
-Art. 5 *
-An öffentlichen Ruhetagen sind die Verkaufsgeschäfte und
-Dienstleistungsbetriebe geschlossen zu halten. Die Verkaufsgeschäfte des täglichen Bedarfs, insbesondere Lebensmittelgeschäfte, Bäckereien und Konditoreien, Metzgereien, Blumengeschäfte, Kioske sowie Tankstellenshops dürfen mit Ausnahme der hohen Feiertage offengehalten werden.
-2
-An höchstens vier öffentlichen Ruhetagen im Jahr, hohe Feiertage ausgenommen, dürfen alle Verkaufsgeschäfte und Dienstleistungsbetriebe geöffnet werden. Die beanspruchten Ausnahmen sind spätestens eine Woche vorher dem Gemeinderat
-zu melden.
+Zusätzlich gestattet sind namentlich:
+a.
+Tätigkeiten von Institutionen und Personen, welche Gottesdienste abhalten oder Religionsunterricht erteilen;
+b.
+gastgewerbliche Tätigkeiten gemäss den Regelungen im Gastgewerbegesetz;
+c.
+der Betrieb von Anstalten und Anlagen, welche der Gesundheit- und
+Körperpflege und dem Sport dienen, wie Schwimmbäder, Tennisplätze, Fitnesszentren usw.;
+d.
+der Betrieb von Warenautomaten und Bankomaten;
+e.
+Betriebe die gemäss Arbeitsgesetz eine Bewilligung für dauernde, regelmässig wiederkehrende oder vorübergehende Sonntagsarbeit besitzen.
 3
-Das Offenhalten von Verkaufsgeschäften ist zudem am
-Fahrtsfest in Näfels, an der Landsgemeinde in Glarus und an
-der örtlichen Kirchweih gestattet.
-4 In Tourismusorten kann das zuständige Departement auch
-anderen Verkaufsgeschäften und Dienstleistungsbetrieben das
-Offenhalten bewilligen, ausgenommen an hohen Feiertagen.
-5
-Die Vorschriften des Arbeitsgesetzes sowie weitere Bestimmungen über die Ruhe und Ordnung an öffentlichen Ruhetagen
-bleiben vorbehalten.
+Bäckereien/Konditoreien mit integrierten oder angeschlossenen gastgewerblichen Tätigkeiten gemäss den Regelungen im Gastgewerbegesetz
+werden Gastwirtschaftsbetrieben gleichgestellt.
+Art. 6
 
-III. Strafbestimmung
-Art. 6 *
-Wer den Vorschriften dieses Gesetzes oder den Ausführungsbestimmungen zuwiderhandelt, wird vom zuständigen Richter
+Übrige öffentliche Ruhetage
+
+1
+
+Ausser den in Artikel 5 bezeichneten Tätigkeiten sind an den übrigen öffentlichen Ruhetagen auch alle unaufschiebbaren Verrichtungen zur Vermeidung von unzumutbaren Schäden und dringende Arbeiten erlaubt, wobei sie
+unter Vermeidung unnötigen Lärms vorzunehmen sind.
 2
+Vom Arbeitsverbot nach Artikel 3 sind insbesondere ausgenommen:
+a.
+Betriebe die gemäss Arbeitsgesetz vom Verbot der Sonntagsarbeit
+ausgenommen sind;
+b.
+die Ausübung von Jagd und Fischerei im Rahmen der bundesrechtlichen und kantonalen Vorschriften;
+c.
+die täglichen Arbeiten in Haus, Hof und Garten, sofern sie nicht Lärm
+oder Störung im Übermass verursachen;
+d.
+Veranstaltungen und Ausstellungen nach Artikel 25a des Gesetzes
+über die Handelspolizei;
+e.
+Nothilfearbeiten.
+3
+Verkaufsgeschäfte, welche hauptsächlich Waren des täglichen Bedarfs anbieten, dürfen offen gehalten werden.
+Art. 7
 
-Öffentliche Ruhetage – G
+Ausnahmen
+
+1
+
+Das Offenhalten von Verkaufsgeschäften ist am Fahrtsfest in Näfels, an der
+Landsgemeinde in Glarus und an der örtlichen Kirchweih gestattet.
+2
+Der Regierungsrat kann in besonderen Fällen Ausnahmen von diesem Gesetz gestatten.
+3
+Der Regierungsrat kann für Orte mit erheblicher touristischer Bedeutung 1)
+das Offenhalten von Verkaufsgeschäften und Dienstleistungsbetrieben an
+öffentlichen Ruhetagen bewilligen.
+1)
+
+Braunwald, Elm, Filzbach (Beschluss Regierungsrat, 11.12.2012)
+
+3
 
 IX B/21/1
+4
 
-mit einer Busse von 20 – 500 Franken, im Rückfall bis 1000
-Franken bestraft.
+Die Gemeinden bestimmen höchstens vier Sonntage im Jahr, an denen
+Verkaufsgeschäfte offen gehalten werden dürfen.
 
-IV. Schluss- und Übergangsbestimmungen
-Art. 7 *
-Inkrafttreten
-
-1 Dieses Gesetz tritt am 1. Januar 1974 in Kraft.
+3. Weitere Regelungen
+Art. 8
 
 Vollzug
 
-2 Der Regierungsrat wird mit dem Vollzug beauftragt.
+1
 
-Art. 8 *
-Aufhebung
-bisherigen
-Rechtes
+Der Regierungsrat bezeichnet die für den Vollzug zuständige kantonale
+Verwaltungsbehörde.
+Art. 9
 
-Die Bestimmungen über die öffentlichen Ruhetage des Gesetzes vom 11. Mai 1919 über die öffentlichen Ruhetage und den
-Ladenschluss1) mit seitherigen Aenderungen werden mit der
-Inkraftsetzung dieses Gesetzes aufgehoben.
-Änderungen des Gesetzes:
-LG 7. Mai 2000
-(SBE 7. Bd. Heft 5 S. 187)
-Art. (5 [n]), (Art. 5 –7 zu 6 – 8) in Kraft ab sofort
-LG 7. Mai 2006
-(SBE 10. Bd. Heft 1 S. 80)
-Art. 1 Abs. 2, 3 Abs. 2, 5 Abs. 4, 6 in Kraft ab sofort
-(RVO)
+Vorbehalt anderer Bestimmungen
 
-1)
+1
 
-LB 2 50
+Die Vorschriften des Arbeitsgesetzes sowie weitere Bestimmungen über
+die Ruhe und Ordnung an öffentlichen Ruhetagen bleiben vorbehalten.
+Art. 10
 
-7. 5. 2006 – 30/31
+Strafbestimmung
 
-3
+1
+
+Wer die Vorschriften dieses Gesetzes oder die Ausführungsbestimmungen
+verletzt, wird mit Busse bestraft.
+Art. 11
+2
+
+Rechtsschutz
+
+Der Rechtsschutz richtet sich nach dem Verwaltungsrechtspflegegesetz.
+
+4. Schluss- und Übergangsbestimmung
+Art. 12
+1
+
+Das Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
+Mit Inkrafttreten dieses Gesetzes werden alle entgegenstehenden Bestimmungen aufgehoben, insbesondere das Gesetz vom 6. Mai 1973 über die öffentlichen Ruhetage.
+2
+
+4
