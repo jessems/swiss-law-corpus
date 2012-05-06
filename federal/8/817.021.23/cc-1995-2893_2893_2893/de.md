@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893"
 title: "Verordnung des EDI vom 26. Juni 1995 über Fremd- und Inhaltsstoffe in Lebensmitteln (Fremd- und Inhaltsstoffverordnung, FIV)"
 short: "FIV"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20110601-de-pdf-a.pdf"
+version: "2012-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2893_2893_2893/20120507/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2893_2893_2893-20120507-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI
 817.021.23
 
 (Fremd- und Inhaltsstoffverordnung, FIV)
-vom 26. Juni 1995 (Stand am 1. Juni 2011)
+vom 26. Juni 1995 (Stand am 7. Mai 2012)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 14, 16 Absatz 2 und 48 Absatz 1 Buchstabe e der
@@ -170,29 +170,30 @@ nicht entsprechen, dürfen noch bis zum 31. März 2009 nach bisherigem Recht her
 tinnen und Konsumenten abgegeben werden.
 
 Übergangsbestimmung zur Änderung vom 26. November 200810
-Lebensmittel, die den Bestimmungen gemäss der Änderung vom 26. November
-2008 dieser Verordnung nicht entsprechen, dürfen noch bis zum 31. Dezember 2009
-nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie
-dürfen noch bis zur Erschöpfung der Bestände nach bisherigem Recht an Konsumentinnen und Konsumenten abgegeben werden.
-
 Übergangsbestimmung zur Änderung vom 15. September 200911
 Lebensmittel, die mit der Änderung vom 15. September 2009 dieser Verordnung in
 Liste 2 ergänzt worden sind, dürfen noch bis zum 1. Oktober 2010 nach bisherigem
 Recht eingeführt, hergestellt und gekennzeichnet werden. Sie dürfen noch bis zur
 Erschöpfung der Bestände an Konsumentinnen und Konsument abgegeben werden.
 
+Übergangsbestimmung zur Änderung vom 16. Mai 201112
+Muskatnuss, die den Änderungen vom 16. Mai 2011 dieser Verordnung nicht entspricht, darf noch bis zum 31. Mai 2013 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie darf noch bis zur Erschöpfung der Bestände
+an Konsumentinnen und Konsumenten abgegeben werden.
+
 7
 8
 9
 10
 11
+12
 
 [AS 1986 647, 1987 1288, 1988 1235 1342, 1989 1197, 1990 1094, 1991 1878,
 1994 2051 Art. 2]
 [AS 1981 969]
 AS 2008 793 4475
-AS 2008 6027
+[AS 2008 6027]
 AS 2009 4741
+AS 2011 1985
 
 3
 
@@ -200,20 +201,21 @@ AS 2009 4741
 
 Lebensmittel und Gebrauchsgegenstände
 
-Übergangsbestimmung zur Änderung vom 16. Mai 201112
-Muskatnuss, die den Änderungen vom 16. Mai 2011 dieser Verordnung nicht entspricht, darf noch bis zum 31. Mai 2013 nach bisherigem Recht eingeführt, hergestellt und gekennzeichnet werden. Sie darf noch bis zur Erschöpfung der Bestände
-an Konsumentinnen und Konsumenten abgegeben werden.
+Übergangsbestimmung zur Änderung vom 20. April 201213
+Lebensmittel, die der Änderung vom 20. April 2012 der Liste 1 dieser Verordnung
+nicht entsprechen, dürfen noch bis zur Erschöpfung der Bestände nach bisherigem
+Recht an Konsumentinnen und Konsumenten abgegeben werden.
 
-12
+13
 
 4
 
-AS 2011 1985
+AS 2012 2147
 
 Fremd- und Inhaltsstoffverordnung
 
 817.021.23
-Anhang13
+Anhang14
 (Art. 2 Abs. 6)
 
 1
@@ -232,7 +234,7 @@ Sie beziehen sich bei getrockneten Lebensmitteln, die nicht ausdrücklich als
 solche in der Liste aufgeführt sind, auf den rekonstituierten Zustand. Die
 Gruppierung und Klassifizierung der Lebensmittel sowie die Beschreibung
 der Teile der Produkte, auf die sich die Höchstkonzentrationen beziehen,
-stützen sich auf Anhang I der Verordnung (EG) Nr. 396/200514. Die Kodierung nach dem System der EU ist in Spalte 2 der Liste erkennbar.
+stützen sich auf Anhang I der Verordnung (EG) Nr. 396/200515. Die Kodierung nach dem System der EU ist in Spalte 2 der Liste erkennbar.
 
 1.2
 
@@ -244,45 +246,45 @@ der Rohprodukte anteilsmässig zu berücksichtigen.
 
 Für Säuglingsanfangs- und Folgenahrung sowie für Getreidebeikost und
 andere Beikost für Säuglinge und Kleinkinder ist, falls keine besondere
-Höchstkonzentration angegeben wird, ein Toleranzwert von 0.01 mg/kg, bezogen auf die essfertige Zubereitung, anzuwenden. Diese Bestimmung gilt
+Höchstkonzentration angegeben wird, ein Toleranzwert von 0.01 mg/kg,
+bezogen auf die essfertige Zubereitung, anzuwenden. Diese Bestimmung gilt
 nicht für Stoffe, die auch natürlicherweise in den Rohstoffen vorkommen
-können (wie z. B. Bromid-Ionen, Kupfer, Schwefel).
+können (wie z.B. Bromid-Ionen, Kupfer, Schwefel).
 
 1.4
 
 Wenn in den Spalten 4 oder 5 keine Höchstkonzentrationen aufgeführt sind,
 gelten für diese Wirkstoff-Lebensmittel-Kombinationen die Höchstmengen
-der in Spalte 6 aufgeführten EU-Erlasse als Toleranzwerte. In dieser Spalte
-sind die Änderungsverordnungen der Verordnung (EG) Nr. 396/2005 aufgeführt, in denen die anzuwendenden Höchstwerte für den Wirkstoff aufgeführt sind15. In diesen Fällen gelten die Rückstandsdefinitionen, die in den
-jeweiligen Verordnungen angegeben sind.
-
-13
+der Verordnung (EG) Nr. 396/2005 als Toleranzwerte. Als Hilfestellung sind
+in Spalte 6 der betreffenden Wirkstoff-Lebensmittel-Kombination die massgeblichen Änderungsverordnungen der Verordnung (EG) Nr. 396/2005 aufgeführt, mit denen die anzuwendenden Höchstkonzentrationen für den Wirk-
 
 14
 
 15
 
-Fassung gemäss Ziff. I der V des BAG vom 7. März 2008 (AS 2008 793). Bereinigt gemäss Ziff. II der V der EDI vom 26. Nov. 2008 (AS 2008 6027), Ziff. I der V des BAG
-vom 15. Sept. 2009 (AS 2009 4741) und vom 16. Mai 2011, in Kraft seit 1. Juni 2011
-(AS 2011 1985). Siehe auch die UeB hiervor.
+Fassung gemäss Ziff. I der V des BAG vom 7. März 2008 (AS 2008 793). Bereinigt
+gemäss Ziff. I der V des BAG vom 15. Sept. 2009 (AS 2009 4741), vom 16. Mai 2011
+(AS 2011 1985) und vom 20. April 2012, in Kraft seit 7. Mai 2012 (AS 2012 2147).
+Siehe auch die UeB hiervor.
 Verordnung (EG) Nr. 396/2005 des Europäischen Parlaments und des Rates vom
 23. Febr. 2005 über Höchstgehalte an Pestizidrückständen in oder auf Lebens- und
 Futtermitteln pflanzlichen und tierischen Ursprungs und zur Änderung der
 Richtlinie 91/414/EWG des Rates, ABl. L 70 vom 16.3.2005, S. 1; zuletzt geändert durch
-Verordnung (EU) Nr. 893/2010, ABl. L 266 vom 9.10.2010, S. 10.
-Die Änderungsverordnungen zur Verordnung (EG) Nr. 396/2005 (siehe Fussn. zu
-Ziff. 1.1) haben folgende Fundstellen:
-– Verordnung (EG) Nr. 149/2008, ABl. L 58 vom 1.3.2008, S. 1
-– Verordnung (EG) Nr. 839/2008, ABl. L 234 vom 30.8.2008, S. 1
-– Verordnung (EG) Nr. 822/2009, ABl. L 239 vom 10.9.2009, S. 5
-– Verordnung (EG) Nr. 1050/2009, ABl. L 290 vom 6.11.2009, S. 7
+Verordnung (EU) Nr. 978/2011, ABl. L 258 vom 4.10.2011, S. 12.
 
 5
 
 817.021.23
-1.5
 
 Lebensmittel und Gebrauchsgegenstände
+
+stoff eingeführt wurden16. In diesen Fällen gelten auch die Rückstandsdefinitionen, die in den jeweiligen Verordnungen angegeben sind. Wenn die
+Änderungserlasse durch eine Berichtigung materielle Änderungen erfahren
+haben, wird diese in Spalte 6 angegeben (vgl. die entsprechenden Fundstellenhinweise in Fn. 3). Wenn die Anhänge II, IIIA oder IIIB der Verordnung
+(EG) Nr. 396/2005 in verschiedenen Änderungserlassen geändert worden
+sind, wird in Klammern angegeben, welcher Anhang betroffen oder welche
+spezifische Änderung erfolgt ist.
+1.5
 
 Die in den Spalten 4 oder 5 der Liste aufgeführten Höchstkonzentrationen
 für «nicht näher bezeichnete Lebensmittel» (siehe Spalte 3) beziehen sich
@@ -308,6 +310,15 @@ wert
 mg/kg
 mg/kg
 
+1,1-Dichlor-2,2bis(4-ethylphenyl)ethan
+(Ethylan, Perthan)
+Abamectin
+"
+
+16
+
+6
+
 5
 
 6
@@ -325,60 +336,38 @@ Nr. 149/2008
 
 Obst
 
-"
-
 0210000
 
-"
-"
-"
-"
-
-0220000
-0230000
-0240000
-0251000
-
-"
-
-0252000
-
 Wurzel- und Knollengemüse
-Zwiebelgemüse
-Fruchtgemüse
-Kohlgemüse
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Spinat und
-verwandte Arten
 
 Anhang der
-Verordnung (EG)
-Nr. 149/2008
+Verordnung (EU)
+Nr. 508/2011
 "
 
-1,1-Dichlor-2,2bis(4-ethylphenyl)
-ethan (Ethylan,
-Perthan)
-Abamectin
-
+Die Änderungsverordnungen zur Verordnung (EG) Nr. 396/2005 (siehe Fussn. zu
+Ziff. 1.1) haben folgende Fundstellen:
+– Verordnung (EG) Nr. 149/2008, ABl. L 58 vom 1.3.2008, S. 1, berichtigt
+in ABl. L 179 vom 8.7.2008, S.17 und in ABl. L 240 vom 9.9.2008, S. 9
+– Verordnung (EG) Nr. 839/2008, ABl. L 234 vom 30.8.2008, S. 1
+– Verordnung (EG) Nr. 822/2009, ABl. L 239 vom 10.9.2009, S. 5, berichtigt
+in ABl. L 60 vom 10.3.2010, S. 26
+– Verordnung (EG) Nr. 1050/2009, ABl. L 290 vom 6.11.2009, S. 7 berichtigt
+in ABl. L 338 vom 19.12.2009, S.105
 – Verordnung (EG) Nr. 1097/2009, ABl. L 301 vom 17.11.2009, S. 6
 – Verordnung (EG) Nr. 304/2010, ABl. L 94 vom 15.4.2010, S. 1
 – Verordnung (EU) Nr. 459/2010, ABl. L 129 vom 28.5.2010, S. 3
 – Verordnung (EU) Nr. 750/2010, ABl. L 220 vom 21.8.2010, S. 1
 – Verordnung (EU) Nr. 765/2010, ABl. L 226 vom 28.8.2010, S. 1
 – Verordnung (EU) Nr. 893/2010, ABl. L 266 vom 9.10.2010, S. 10
-
-6
-
-"
-"
-"
-"
-
-"
+– Verordnung (EU) Nr. 310/2011, ABl. L 86 vom 1.4.2011, S. 1
+– Verordnung (EU) Nr. 508/2011, ABl. L 137 vom 25.5.2011, S. 3
+– Verordnung (EU) Nr. 520/2011, ABl. L 140 vom 27.5.2011, S. 2
+– Verordnung (EU) Nr. 524/2011, ABl. L 142 vom 28.5.2011, S. 1
+– Verordnung (EU) Nr. 559/2011, ABl. L 152 vom 11.6.2011, S. 1
+– Verordnung (EU) Nr. 812/2011, ABl. L 208 vom 13.8.2011, S. 1
+– Verordnung (EU) Nr. 813/2011, ABl. L 208 vom 13.8.2011, S. 23
+– Verordnung (EU) Nr. 978/2011, ABl. L 258 vom 4.10.2011, S. 12
 
 817.021.23
 
@@ -403,7 +392,23 @@ wert
 mg/kg
 mg/kg
 
-Abamectin
+5
+
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0251000
+
+"
+
+0252000
+
+"
 "
 "
 
@@ -411,9 +416,17 @@ Abamectin
 0254000
 0255000
 
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Spinat und verwandte Arten
 Weinblätter
 Brunnenkresse
-Treibzichorien
+Chicorée
 
 "
 
@@ -450,7 +463,9 @@ Stangensellerie
 Speisepilze
 
 "
+"
 
+0290000
 0300000
 
 "
@@ -465,14 +480,11 @@ Speisepilze
 
 "
 "
-"
-Acephat
 
 0700000
 0800000
-0900000
-0110000
 
+Seetang
 Hülsenfrüchte
 getrocknet
 Ölsaaten und Ölfrüchte
@@ -480,30 +492,18 @@ Getreide
 Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
-Zuckerpflanzen
-Zitrusfrüchte
-
-"
-"
-"
-"
-
-0120000
-0130000
-0140000
-0151000
-
-Hartschalenobst
-Kernobst
-Steinobst
-Tafel- und Keltertrauben
-
-0.1
-
-5
 
 6
 Bemerkungen
+
+"
+"
+"
+"
+
+"
+
+0.1
 
 "
 "
@@ -511,8 +511,8 @@ Summe aus Avermectin B1a, Avermectin B1b und
 Delta-8,9-Isomer
 von Avermectin B1a
 Anhang der
-Verordnung (EG)
-Nr. 149/2008
+Verordnung (EU)
+Nr. 508/2011
 "
 ausgenommen
 Stangensellerie;
@@ -523,8 +523,8 @@ Summe aus Avermectin B1a, Avermectin B1b und
 Delta-8,9-Isomer
 von Avermectin B1a
 Anhang der
-Verordnung (EG)
-Nr. 149/2008
+Verordnung (EU)
+Nr. 508/2011
 "
 "
 "
@@ -532,14 +532,6 @@ Nr. 149/2008
 "
 "
 "
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-"
-"
-"
-
-0.5
 
 7
 
@@ -566,92 +558,29 @@ wert
 mg/kg
 mg/kg
 
+"
 Acephat
 
-0152000
-
-Erdbeeren
-
-"
-
-0153000
-
-"
-
-0154000
-
-"
-"
-
-0160000
-0210000
-
-"
-"
-"
-"
-
-0220000
-0230000
-0240000
-0250000
-
-"
-
-0260000
-
-"
-"
-
-0270000
-0280000
-
-Strauchbeeren
-(Rubus-Arten)
-Andere Beeren und
-Kleinobst
-Sonstige Früchte
-Wurzel- und Knollengemüse
-Zwiebelgemüse
-Fruchtgemüse
-Kohlgemüse
-Blattgemüse und
-Frische Kräuter
-Hülsengemüse
-(frisch)
-Stängelgemüse
-Speisepilze
-
-"
-"
-
-0290000
-0300000
-
-"
-
-0400000
-
-"
-"
-
-0500000
-0600000
-
-"
-"
-"
-Acequinocyl
-
-0700000
-0800000
 0900000
 
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+
+Acequinocyl
 Acetamiprid
+
+8
 
 0100000
 
-8
+"
+"
 
 0211000
 0212000
@@ -663,68 +592,129 @@ Tropisches Wurzelund Knollengemüse
 
 0213000
 
+"
+"
+"
+"
+
+0220000
+0220020
+0220030
+0230000
+
 Sonstiges Wurzelund Knollengemüse
 ausser Zuckerrüben
+Zwiebelgemüse
+Zwiebeln
+Schalotten
+Fruchtgemüse
+
+"
+"
+
+0240000
+0251000
+
+"
+
+0252000
+
+"
+"
+"
+"
+
+0253000
+0254000
+0255000
+0256000
+
+Weinblätter
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+
+"
+
+0260000
+
+"
+
+0260010
+
+"
+
+0260030
+
+"
+
+0260040
+
+Hülsengemüse
+(frisch)
+Bohnen frisch,
+mit Hülsen
+Erbsen frisch,
+mit Hülsen
+Erbsen frisch,
+ohne Hülsen
+
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Spinat und
+verwandte Arten
+
+5
 
 6
 Bemerkungen
 
+"
 Anhang der
 Verordnung (EG)
 Nr. 839/2008
-"
-"
-"
-"
-0.5
-0.5
-0.5
-0.5
-0.5
-0.5
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-"
-"
-
-Seetang
-Hülsenfrüchte
-getrocknet
-Ölsaaten und
-Ölfrüchte
-Getreide
-Tee, Kaffee, Kräutertees und Kakao
-Hopfen
-Gewürze
-Zuckerpflanzen
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-
-"
-"
-
-5
-
-"
-"
-"
-"
-"
-"
 Anhang der
 Verordnung (EU)
-Nr. 893/2010
+Nr. 813/2011
 Anhang der
 Verordnung (EU)
-Nr. 750/2010
+Nr. 978/2011
 0.05
 Anhang der
 Verordnung (EU)
-Nr. 750/2010
+Nr. 978/2011
 "
+0.01
+0.05
+0.05
+
+übriges
+
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+5
+
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+"
+5
+
+0.01
+0.06
+0.1
+0.1
+
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+übriges
 
 817.021.23
 
@@ -749,97 +739,32 @@ wert
 mg/kg
 mg/kg
 
-5
-
-6
 Bemerkungen
 
-Acetamiprid
-"
-"
-"
-
-0220000
-0220020
-0220030
-0230000
-
-Zwiebelgemüse
-Zwiebeln
-Schalotten
-Fruchtgemüse
-
-0.01
-0.05
-0.05
-
-übriges
-
-"
-"
-
-0240000
-0251000
-
-"
-
-0252000
-
-Kohlgemüse
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Spinat und
-verwandte Arten
-
 "
 "
 "
 "
-
-0253000
-0254000
-0255000
-0256000
-
-Weinblätter
-Brunnenkresse
-Treibzichorien
-Küchenkräuter frisch
-
-"
-
-0260000
-
-"
-
-0260030
-
-"
-
-0260040
-
 "
 
 0270000
-
-Hülsengemüse
-(frisch)
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Stängelgemüse
-
-"
-"
-
+0270030
+0270050
 0270060
 0280000
 
+Stängelgemüse
+Stangensellerie
+Artischocken
 Lauch
 Speisepilze
+
+0.01
+1
+0.6
+0.1
+
+übriges
 
 "
 "
@@ -857,14 +782,6 @@ Speisepilze
 0500000
 0600000
 
-"
-"
-"
-
-0700000
-0800000
-0900000
-
 Seetang
 Hülsenfrüchte
 getrocknet
@@ -875,84 +792,40 @@ Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
 Zuckerpflanzen
-
-Anhang der
-Verordnung (EU)
-Nr. 750/2010
-"
-5
-
-Anhang der
-Verordnung (EU)
-Nr. 750/2010
-"
-"
-5
-
-0.01
-
-Anhang der
-Verordnung (EU)
-Nr. 750/2010
-übriges
-
-0.1
-0.1
-0.01
-
-ausgenommen
-Lauch
-
-0.1
-Anhang der
-Verordnung (EU)
-Nr. 750/2010
-"
-"
-"
-"
-"
-"
-"
-"
-
-9
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-0100000
-
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
 Obst
 
+"
+"
+"
 Acetochlor
+
+0700000
+0800000
+0900000
+
 Acibenzolar-Smethyl
+
+0100000
+
 "
 
 0210000
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Nüsslisalat
+Kresse
+Spinat und
+verwandte Arten
 
 "
 "
@@ -983,83 +856,28 @@ Weinblätter
 
 "
 "
-"
 
 0254000
 0255000
-0256000
 
 Brunnenkresse
-Treibzichorien
-Küchenkräuter frisch
-
-"
-
-0260000
-
-"
-"
-"
-"
-
-0270000
-0280000
-0290000
-0300000
-
-"
-
-0400000
-
-"
-"
-
-0500000
-0600000
-
-"
-"
-"
-
-0700000
-0800000
-0900000
-
-Hülsengemüse
-(frisch)
-Stängelgemüse
-Speisepilze
-Seetang
-Hülsenfrüchte
-getrocknet
-Ölsaaten und
-Ölfrüchte
-Getreide
-Tee, Kaffee, Kräutertees und Kakao
-Hopfen
-Gewürze
-Zuckerpflanzen
-
-10
-
-Wurzel- und Knollengemüse
-Zwiebelgemüse
-Fruchtgemüse
-Kohlgemüse
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Nüsslisalat
-Kresse
-Spinat und
-verwandte Arten
+Chicorée
 
 5
 
 6
-Bemerkungen
 
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+"
+"
+"
+"
+"
+"
+"
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
@@ -1094,198 +912,8 @@ Verordnung (EU)
 Nr. 750/2010
 "
 inkl. freie Säure
-Anhang der
-Verordnung (EU)
-Nr. 750/2010
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Aclonifen
-Acrinathrin
-"
-Alachlor
-"
-"
-"
-Alanycarb
-
-0700000
-0800000
-0240000
-0500030
-0700000
-0800000
-0151000
-
-Aldicarb
-
-0100000
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Hopfen
-Gewürze
-Kohlgemüse
-Mais
-Hopfen
-Gewürze
-Tafel- und Keltertrauben
-Obst
-
-"
-
-0200000
-
-Gemüse
-
-0.02
-
-"
-
-0220000
-
-Zwiebelgemüse
-
-0.05
-
-"
-
-0300000
-
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-Zuckerrüben
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-
-0.02
-
-"
-"
-"
-"
-"
-"
-Amidosulfuron
-
-0401000
-0500000
-0610000
-0700000
-0800000
-0900010
-
-Aminopyralid
-Amisulbrom
-Amitraz
-
-0100000
-
-5
-
-6
-Bemerkungen
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.05
-0.05
-0.02
-0.02
-0.05
-0.05
-s. Methomyl
-0.02
-
-0.05
-0.05
-0.05
-0.05
-0.05
-0.02
-
-0.05
-
-inkl. Sulfoxid und
-Sulfon
-ausgenommen
-Zwiebelgemüse;
-inkl. Sulfoxid und
-Sulfon
-inkl. Sulfoxid und
-Sulfon
-"
-"
-"
-"
-"
-"
-"
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-Anhang der
-Verordnung (EU)
-Nr. 750/2010
-ausgenommen
-Kernobst; Summe
-von Amitraz und
-allen Metaboliten,
-die die 2,4Dimethylanilingruppe enthalten,
-berechnet als
-Amitraz
-
-11
+9
 
 817.021.23
 
@@ -1310,7 +938,183 @@ wert
 mg/kg
 mg/kg
 
+"
+
+0256000
+
+Küchenkräuter frisch
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Hopfen
+Gewürze
+Kohlgemüse
+Mais
+Hopfen
+Gewürze
+Tafel- und Keltertrauben
+Zuckerrüben
+
+"
+"
+"
+Aclonifen
+
+0700000
+0800000
+0900000
+
+Acrinathrin
+"
+Alachlor
+"
+"
+"
+Alanycarb
+
+0700000
+0800000
+0240000
+0500030
+0700000
+0800000
+0151000
+
+Aldicarb
+
+0900010
+
+Amidosulfuron
+Aminopyralid
+Amisulbrom
+
+10
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EU)
+Nr. 750/2010
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+0.05
+0.05
+0.02
+0.02
+0.05
+0.05
+s. Methomyl
+0.02
+
+inkl. Sulfoxid und
+Sulfon
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+Anhang der
+Verordnung (EU)
+Nr. 750/2010
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
 Amitraz
+
+0100000
+
+Obst
+
+0.05
+
+"
 
 0130000
 
@@ -1333,6 +1137,18 @@ Gemüse
 Hülsenfrüchte
 getrocknet
 Ölsaaten
+
+ausgenommen
+Kernobst; Summe
+von Amitraz und
+allen Metaboliten,
+die die 2,4-Dimethylanilingruppe
+enthalten, berechnet
+als Amitraz
+Summe von Amitraz
+und allen Metaboliten, die die 2,4Dimethylanilingruppe enthalten, berechnet als Amitraz
+"
+"
 
 "
 
@@ -1386,8 +1202,6 @@ von Spalte 6
 
 Asulam
 
-12
-
 5
 
 0.5
@@ -1395,24 +1209,13 @@ Asulam
 0.05
 
 6
-Bemerkungen
 
-Summe von Amitraz
-und allen Metaboliten, die die 2,4Dimethylanilingruppe enthalten,
-berechnet als
-Amitraz
-"
-"
 ausgenommen
 Baumwollsamen;
 Summe von Amitraz
-und allen Metaboliten, die die 2,4Dimethylanilingruppe enthalten,
-berechnet als
-Amitraz
+und allen Metaboliten, die die 2,4Dimethylanilingruppe enthalten, berechnet als Amitraz
 Summe von Amitraz
-und allen Metaboliten, die die 2,4Dimethylanilingruppe enthalten,
-berechnet als
-Amitraz
+und allen Metaboliten, die die 2,4Dimethylanilingruppe enthalten, berechnet als Amitraz
 "
 "
 "
@@ -1431,9 +1234,11 @@ Anhang der
 Verordnung (EG)
 Nr. 149/2008
 
+11
+
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -1535,6 +1340,8 @@ Tee
 Hopfen
 Gewürze
 
+12
+
 0.05
 0.05
 0.05
@@ -1574,7 +1381,8 @@ Nr. 839/2008
 Anhang IIIB)
 übriges; allein oder
 zusammen mit
-Cyhexatin, berechnet als Cyhexatin
+Cyhexatin, berechnet
+als Cyhexatin
 allein oder zusammen mit Cyhexatin,
 berechnet als Cyhexatin
 "
@@ -1588,11 +1396,9 @@ berechnet als Cyhexatin
 "
 "
 
-13
-
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
@@ -1636,60 +1442,30 @@ Benalaxyl
 
 Benfluralin
 
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-Benfuracarb
 Benomyl
-Bensultap
-
-0100000
-
-Obst
-
-0.02
-
-"
-"
-"
 Bentazon
-
-0200000
-0401060
-0500000
-
-0.02
-0.02
-0.02
-
 Benthiavalicarb
 
 0100000
 
-Gemüse
-Rapssamen
-Getreide
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-
 "
 "
-
-14
 
 0211000
 0212000
 
+"
+
+0213000
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
 Kartoffeln
 Tropisches Wurzelund Knollengemüse
-
-5
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
 
 6
 Bemerkungen
@@ -1709,8 +1485,8 @@ Anhang der
 Verordnung (EG)
 Nr. 839/2008
 Anhang der
-Verordnung (EG)
-Nr. 839/2008 (Änderung von Anhang II)
+Verordnung (EU)
+Nr. 520/2011 (Änderung von Anhang II)
 und Anhang der
 Verordnung (EG)
 Nr. 149/2008
@@ -1723,11 +1499,6 @@ Anhang der
 Verordnung (EG)
 Nr. 149/2008
 s. Carbendazim
-als Nereistoxin
-bestimmt
-"
-"
-"
 Anhang der
 Verordnung (EU)
 Nr. 893/2010
@@ -1737,9 +1508,32 @@ Nr. 149/2008
 "
 "
 
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+Benfuracarb
+
+5
+
+0.01
+
+ausgenommen
+Karotten; Benthiavalicarb-isopropyl
+(KIF-230 R-L) und
+sein Enantiomer
+(KIF-230 S-D) sowie
+seine Diastereomeren (KIF-230 R-L
+und KIF-230 S-D)
+
+13
+
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -1761,15 +1555,6 @@ mg/kg
 mg/kg
 
 Bemerkungen
-
-Benthiavalicarb
-
-0213000
-
-Sonstiges Wurzelund Knollengemüse
-ausser Zuckerrüben
-
-0.01
 
 "
 
@@ -1822,32 +1607,36 @@ Brassicaceen
 
 0252000
 
-Spinat und
-verwandte Arten
+Spinat und verwandte Arten
 
-ausgenommen
-Karotten; Benthiavalicarb-isopropyl
+"
+"
+"
+
+0253000
+0254000
+0255000
+
+Weinblätter
+Brunnenkresse
+Chicorée
+
+Benthiavalicarbisopropyl
 (KIF-230 R-L) und
 sein Enantiomer
-(KIF-230 S-D)
-sowie seine Diastereomeren (KIF-230
-R-L und KIF-230
-S-D)
-Benthiavalicarbisopropyl (KIF-230
-R-L) und sein
-Enantiomer (KIF230 S-D) sowie
+(KIF-230 S-D) sowie
 seine Diastereomeren (KIF-230 R-L
 und KIF-230 S-D)
 übriges; Benthiavalicarb-isopropyl
 (KIF-230 R-L) und
 sein Enantiomer
-(KIF-230 S-D)
-sowie seine Diastereomeren (KIF-230
-R-L und KIF-230
-S-D)
-Benthiavalicarbisopropyl (KIF-230
-R-L) und sein
-Enantiomer (KIF230 S-D) sowie
+(KIF-230 S-D) sowie
+seine Diastereomeren (KIF-230 R-L
+und KIF-230 S-D)
+Benthiavalicarbisopropyl
+(KIF-230 R-L) und
+sein Enantiomer
+(KIF-230 S-D) sowie
 seine Diastereomeren (KIF-230 R-L
 und KIF-230 S-D)
 "
@@ -1855,14 +1644,27 @@ Anhang der
 Verordnung (EG)
 Nr. 149/2008
 "
-Benthiavalicarbisopropyl (KIF-230
-R-L) und sein
-Enantiomer (KIF230 S-D) sowie
+Benthiavalicarbisopropyl
+(KIF-230 R-L) und
+sein Enantiomer
+(KIF-230 S-D) sowie
 seine Diastereomeren (KIF-230 R-L
 und KIF-230 S-D)
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
+"
+"
+Benthiavalicarbisopropyl
+(KIF-230 R-L) und
+sein Enantiomer
+(KIF-230 S-D) sowie
+seine Diastereomeren (KIF-230 R-L
+und KIF-230 S-D)
+
+14
+
+0.2
 
 0.2
 
@@ -1870,11 +1672,9 @@ Nr. 149/2008
 
 6
 
-15
-
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
@@ -1894,18 +1694,6 @@ Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
-
-Benthiavalicarb
-"
-"
-
-0253000
-0254000
-0255000
-
-Weinblätter
-Brunnenkresse
-Treibzichorien
 
 "
 
@@ -1955,29 +1743,16 @@ Zuckerpflanzen
 "
 "
 Benthiavalicarbisopropyl
-Benzoximat
-"
-"
-Benzthiazuron
 Benzyladenin, 6Bifenazat
-Bifenox
-
-16
 
 0700000
 0800000
 0900000
 
-0130000
-0140000
-0150000
-0200000
 0130010
 
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Gemüse
+0110000
+
 Äpfel
 alle Lebensmittel
 gemäss EU-Erlass
@@ -1985,21 +1760,28 @@ von Spalte 6
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
+Zitrusfrüchte
 
-0.2
+0120000
+0130000
+0140000
+
+Hartschalenobst
+Kernobst
+Steinobst
+
+Bifenox
+Bifenthrin
+
+"
+"
+"
 
 5
 
 6
 Bemerkungen
 
-"
-"
-Benthiavalicarbisopropyl (KIF-230
-R-L) und sein
-Enantiomer (KIF230 S-D) sowie
-seine Diastereomeren (KIF-230 R-L
-und KIF-230 S-D)
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
@@ -2015,11 +1797,6 @@ Nr. 149/2008
 "
 "
 s. Benthiavalicarb
-
-0.5
-0.5
-0.5
-0.05
 0.01
 Anhang der
 Verordnung (EG)
@@ -2027,10 +1804,28 @@ Nr. 149/2008
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+0.3
+Anhang der Verordnung (EG) Nr.
+839/2008 (Änderung
+von Anhang II) und
+Anhang der Verordnung (EG) Nr.
+149/2008 (Änderung
+von Anhang IIIB)
+
+15
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -2050,28 +1845,6 @@ Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
-
-5
-
-Bifenthrin
-
-0110000
-
-Zitrusfrüchte
-
-"
-"
-"
-
-0120000
-0130000
-0140000
-
-Hartschalenobst
-Kernobst
-Steinobst
-
-0.3
 
 "
 "
@@ -2124,26 +1897,56 @@ Johannisbeeren (rot,
 schwarz und weiss)
 Sonstige Früchte
 
+"
+
+0210000
+
+0.1
+
+"
+"
+"
+
+0211000
+0220000
+0231000
+
+Wurzel- und Knollengemüse
+Kartoffeln
+Zwiebelgemüse
+Solanaceae
+
+0.05
+0.1
+
+"
+
+0232000
+
+"
+
+0233000
+
+0.1
+
+"
+
+0234000
+
+Kürbisgewächse mit
+geniessbarer Schale
+Kürbisgewächse mit
+ungeniessbarer
+Schale
+Zuckermais
+
+16
+
+5
+
 6
 Bemerkungen
 
-Anhang der
-Verordnung (EG)
-Nr. 839/2008 (Änderung von Anhang II)
-und Anhang der
-Verordnung (EG)
-Nr. 149/2008
-(Änderung von
-Anhang IIIB)
-"
-Anhang der
-Verordnung (EG)
-Nr. 839/2008 (Änderung von Anhang II)
-und Anhang der
-Verordnung (EG)
-Nr. 149/2008
-(Änderung von
-Anhang IIIB)
 0.2
 Anhang der
 Verordnung (EG)
@@ -2154,8 +1957,7 @@ Nr. 149/2008
 (Änderung von
 Anhang IIIB)
 ausgenommen
-Brombeeren,
-Himbeeren
+Brombeeren, Himbeeren
 
 ausgenommen
 Johannisbeeren
@@ -2169,12 +1971,24 @@ Verordnung (EG)
 Nr. 149/2008
 (Änderung von
 Anhang IIIB)
+ausgenommen
+Kartoffeln
 
-17
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+
+0.1
 
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
@@ -2195,47 +2009,18 @@ wert
 mg/kg
 mg/kg
 
-Bemerkungen
+"
 
-Bifenthrin
-
-0210000
-
-Wurzel- und Knollengemüse
-Kartoffeln
-Zwiebelgemüse
-Solanaceae
+0239000
 
 0.1
-
-ausgenommen
-Kartoffeln
-
-"
-"
-"
-
-0211000
-0220000
-0231000
-
-"
-
-0232000
-
-"
-
-0233000
-
-"
-"
-
-0234000
-0239000
 
 "
 
 0241000
+
+sonstiges Fruchtgemüse
+Blumenkohle
 
 "
 "
@@ -2263,16 +2048,31 @@ Kartoffeln
 0256000
 0260000
 
-18
+"
 
-Kürbisgewächse mit
-geniessbarer Schale
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Zuckermais
-Sonstiges Fruchtgemüse
-Blumenkohle
+0260010
+
+"
+"
+"
+
+0270000
+0280000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+
+0700000
 
 Kopfkohle
 Blattkohle
@@ -2285,29 +2085,28 @@ Spinat und
 verwandte Arten
 Weinblätter
 Brunnenkresse
-Treibzichorien
+Chicorée
 Küchenkräuter frisch
 Hülsengemüse
 (frisch)
+Bohnen frisch,
+mit Hülsen
+Stängelgemüse
+Speisepilze
+Hülsenfrüchte
+getrocknet
+
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
 
 5
 
 6
+Bemerkungen
 
-0.05
-0.1
-Anhang der
-Verordnung (EG)
-Nr. 839/2008 (Änderung von Anhang II)
-und Anhang der
-Verordnung (EG)
-Nr. 149/2008
-(Änderung von
-Anhang IIIB)
-"
-0.1
-0.1
-0.1
 Anhang der
 Verordnung (EG)
 Nr. 839/2008 (Änderung von Anhang II)
@@ -2332,6 +2131,214 @@ ausgenommen
 Bohnen frisch,
 mit Hülsen
 
+0.5
+0.1
+0.1
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+
+17
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+Binapacryl
+
+0800000
+0900000
+
+Biphenyl
+"
+Bitertanol
+"
+"
+"
+"
+"
+"
+"
+"
+
+0810090
+0870010
+0100000
+0120000
+0130000
+0140010
+0140020
+0140030
+0140040
+0163020
+0200000
+
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Muskatnuss
+Muskatblüte
+Obst
+Hartschalenobst
+Kernobst
+Aprikosen
+Kirschen
+Pfirsiche
+Pflaumen
+Bananen
+Gemüse
+
+"
+"
+"
+"
+"
+
+0231010
+0232010
+0232020
+0232030
+0300000
+
+0100000
+0110000
+
+Tomaten
+Gurken
+Einlegegurken
+Zucchini
+Hülsenfrüchte
+getrocknet
+Ölsaaten
+Getreide
+Tee
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+Zitrusfrüchte
+
+"
+"
+"
+"
+"
+Bixafen
+
+0401000
+0500000
+0610000
+0700000
+0800000
+
+0120000
+0152000
+
+Hartschalenobst
+Erdbeeren
+
+Boscalid
+Bromid-Ion
+"
+"
+"
+
+18
+
+5
+
+6
+Bemerkungen
+
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+1
+1
+0.05
+0.1
+
+übriges
+2
+
+1
+1
+1
+2
+3
+0.05
+
+ausgenommen
+Einlegegurken,
+Gurken, Tomaten,
+Zucchini
+3
+
+0.5
+0.5
+0.5
+0.05
+0.1
+0.05
+0.1
+0.1
+0.1
+
+10
+
+20
+
+Anhang der
+Verordnung (EU)
+Nr. 750/2010
+Anhang der
+Verordnung (EU)
+Nr. 520/2011
+übriges, frisch
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+
 817.021.23
 
 Fremd- und Inhaltsstoffverordnung
@@ -2355,25 +2362,85 @@ wert
 mg/kg
 mg/kg
 
-Bifenthrin
+"
+"
 
-0260010
+Trockenobst
+Gemüse
 
-Bohnen frisch, mit
-Hülsen
-Stängelgemüse
-Speisepilze
+50
+
+0200000
+
+Trockengemüse
+
+100
+
+"
+"
+
+0300000
+
 Hülsenfrüchte
 getrocknet
 
-0.5
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
 
 "
 "
 "
+Bromophos-ethyl
 
-0270000
-0280000
+0700000
+0800000
+0900000
+
+Bromoxynil
+Brompropylat
+
+0110000
+
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0150000
+
+"
+
+0160000
+
+"
+"
+
+0200000
 0300000
 
 "
@@ -2388,128 +2455,69 @@ getrocknet
 
 "
 "
-"
-Binapacryl
 
 0700000
 0800000
-0900000
 
-Bitertanol
-"
-"
-"
-"
-"
-"
-"
-"
-
-0100000
-0120000
-0130000
-0140010
-0140020
-0140030
-0140040
-0163020
-0200000
-
-"
-"
-"
-"
-"
-
-0231010
-0232010
-0232020
-0232030
-0300000
-
-"
-"
-
-0401000
-0500000
-
+Hartschalenobst
+Kernobst
+Steinobst
+Beeren und Kleinobst
+Sonstige Früchte
+Gemüse
+Hülsenfrüchte
+getrocknet
 Ölsaaten und
 Ölfrüchte
 Getreide
 Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
-Zuckerpflanzen
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-Hartschalenobst
-Kernobst
-Aprikosen
-Kirschen
-Pfirsiche
-Pflaumen
-Bananen
-Gemüse
-
-Tomaten
-Gurken
-Einlegegurken
-Zucchini
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
 
 5
 
 6
 Bemerkungen
 
-0.1
-0.1
 Anhang der
 Verordnung (EG)
-Nr. 839/2008 (Änderung von Anhang II)
-und Anhang der
-Verordnung (EG)
-Nr. 149/2008
-(Änderung von
-Anhang IIIB)
-"
-"
-"
-"
-"
-"
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-übriges
-
-0.05
-0.1
-2
-1
-1
-1
-2
-3
-0.05
-
+Nr. 839/2008
 ausgenommen
-Einlegegurken,
-Gurken, Tomaten,
-Zucchini
-3
+getrocknete
+Steinpilze
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 310/2011
+"
 
-0.5
-0.5
-0.5
-0.05
-0.1
-0.05
+2
+2
+2
+Anhang der
+Verordnung (EU)
+Nr. 310/2011
+"
+"
+"
+"
+"
+"
+"
 
 19
 
@@ -2536,174 +2544,165 @@ wert
 mg/kg
 mg/kg
 
-Bitertanol
 "
-"
-Bixafen
-"
-"
-"
-Boscalid
+Bromuconazol
 
-0610000
-0700000
-0800000
-0500010
-0500050
-0500070
-0500090
+0900000
 
-0.1
-0.1
-0.1
-0.5
-0.5
-0.05
-0.05
+Bupirimat
 
-Bromid-Ion
-"
-"
-"
-"
-"
-"
-
-0100000
 0110000
-0120000
-0152000
 
-Tee
-Hopfen
-Gewürze
-Gerste
-Hafer
-Roggen
-Weizen
+Zuckerpflanzen
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-Obst
 Zitrusfrüchte
+
+"
+"
+
+0120000
+0130000
+
 Hartschalenobst
-Erdbeeren
-Trockenobst
+Kernobst
+
+0.05
+
+"
+
+0130010
+
+Äpfel
+
+1
+
+"
+"
+
+0130020
+0140000
+
+Birnen
+Steinobst
+
+0.2
+
+"
+
+0150000
+
+"
+"
+"
+
+0160000
+0200000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Beeren und Kleinobst
+Sonstige Früchte
 Gemüse
-Trockengemüse
-Wurzel- und Knollengemüse
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Treibzichorien
-Küchenkräuter frisch
-Steinpilze
 Hülsenfrüchte
 getrocknet
-Ölsaaten
+Ölsaaten und
+Ölfrüchte
 Getreide
-Tee
-Kaffeebohnen
-Kräutertee
-Kakaobohnen
-(fermentiert oder
-getrocknet)
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
-Eipulver
-
-50
-
-0200000
-
-"
-
-0210000
-
-"
-
-0251000
+Zuckerpflanzen
+Zitrusfrüchte
 
 "
 "
 "
-"
-
-0255000
-0256000
-
-"
-"
-"
-"
-"
-"
-
-0401000
-0500000
-0610000
-0620000
-0630000
-0640000
-
-"
-"
-"
+Buprofezin
 
 0700000
 0800000
+0900000
+0110000
+
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151000
+
+"
+"
+
+0152000
 
 20
 
-0300000
+Hartschalenobst
+Kernobst
+Steinobst
+Tafel- und Keltertrauben
+Wein
+Erdbeeren
 
 5
 
-übriges, frisch
-ausgenommen
-getrocknete Steinpilze
-
-100
-
-200
-
-100
-50
-400
-50
-
-200
-
-20
-400
-50
-
+6
 Bemerkungen
 
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+übriges; inkl. Ethirimol, berechnet als
+Bupirimat
+inkl. Ethirimol,
+berechnet als
+Bupirimat
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Anhang der
 Verordnung (EU)
-Nr. 459/2010
-übriges, frisch
+Nr. 520/2011
+"
+"
+"
+"
 
-10
-30
-50
-20
-50
-30
-100
-
-50
-50
-50
-50
-100
-50
-
-6
-
-getrocknet
+0.05
+Anhang der
+Verordnung (EU)
+Nr. 520/2011
 
 817.021.23
 
@@ -2728,168 +2727,146 @@ wert
 mg/kg
 mg/kg
 
-Bromophos-ethyl
-Bromoxynil
-Brompropylat
+Bemerkungen
+
 "
+
+0153000
+
+0.05
+
+übrige
+
 "
 "
 "
 
-0100000
-0110000
-0130000
-0140000
-0150000
+0153010
+0153030
+0154000
+
+Strauchbeeren
+(Rubus-Arten)
+Brombeeren
+Himbeeren
+Andere Beeren und
+Kleinobst
 
 "
+"
+"
 
+0160000
 0200000
-
-"
-"
-
-0231010
-0260010
-
-"
-
 0300000
 
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-Zitrusfrüchte
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Gemüse
+"
+
+0400000
 
 "
 "
-"
-"
-"
-Bromuconazol
 
-0401000
 0500000
-0610000
+0600000
+
+"
+"
+"
+Butralin
+"
+Butylat
+"
+Cadusafos
+
+0700000
+0800000
+0900000
+0700000
+0800000
 0700000
 0800000
 
-Bupirimat
+"
 
-0130010
+Camphechlor
+"
+"
+"
 
-Tomaten
-Bohnen frisch,
-mit Hülsen
+0500000
+0700000
+0800000
+1010000
+
+Sonstige Früchte
+Gemüse
 Hülsenfrüchte
 getrocknet
-Ölsaaten
+Ölsaaten und
+Ölfrüchte
 Getreide
-Tee
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Äpfel
-
-"
-"
-"
-"
-Buprofezin
-
-0152000
-0154040
-0700000
-0800000
-0110000
-
-Erdbeeren
-Stachelbeeren
+Zuckerpflanzen
 Hopfen
 Gewürze
-Zitrusfrüchte
-
-0120000
-0130000
-0140000
-0151000
-
-Hartschalenobst
-Kernobst
-Steinobst
-Tafel- und Keltertrauben
-
-"
-"
-"
-"
-
-0.05
-2
-2
-2
-2
-0.05
+Hopfen
+Gewürze
+Säuglingsanfangsund Folgenahrung
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+Getreide
+Hopfen
+Gewürze
+Fleisch, Fleischzubereitungen, Innereien,
+Blut, tierische Fette
 
 5
 
 6
-Bemerkungen
 
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-übriges
-
-ausgenommen
-Bohnen mit Hülsen,
-Tomaten
-
-1
-1
-0.05
-0.1
-0.05
 0.1
 0.1
-0.1
-
-1
-0.5
-2
-10
-0.05
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-inkl. Ethirimol,
-berechnet als
-Bupirimat
-"
-"
-"
-"
 Anhang der
 Verordnung (EU)
-Nr. 459/2010
+Nr. 520/2011
 "
 "
 "
 "
+"
+"
+"
+"
+"
+0.02
+0.02
+0.05
+0.05
+0.006
+0.006
+
+bezogen auf essfertige Zubereitung
+"
+
+0.1
+
+chloriertes Camphen
+mit einem Chloranteil von 67 bis 69 %
+
+0.05
+
+ausgenommen
+Fleisch von Geflügel; auf Fett bezogen; Summe der drei
+Indikatorverbindungen Parlar Nr. 26, 50
+und 62
+
+0.1
+0.1
 
 21
 
@@ -2916,168 +2893,172 @@ wert
 mg/kg
 mg/kg
 
-Buprofezin
 "
 
-Wein
-Erdbeeren
+1020000
 
-0.05
+Milch, Rahm, Butter
+und Käse
+
+Captafol
+"
+Captan
+
+0700000
+0800000
+0110000
+
+Hopfen
+Gewürze
+Zitrusfrüchte
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+0120000
+0130000
+0140010
+0140020
+0140030
+0140040
+0140990
+0151000
+
+"
 
 0152000
 
-Strauchbeeren
-(Rubus-Arten)
-Brombeeren
-Himbeeren
-Andere Beeren und
-Kleinobst
-
-0.05
+Hartschalenobst
+Kernobst
+Aprikosen
+Kirschen
+Pfirsiche
+Pflaumen
+übrige «Steinobst»
+Tafel- und Keltertrauben
+Erdbeeren
 
 "
 
 0153000
 
 "
-"
-"
 
-0153010
-0153030
 0154000
 
 "
 "
-"
 
 0160000
-0200000
-0300000
-
-"
-
-0400000
-
-"
-"
-
-0500000
-0600000
+0210000
 
 "
 "
 "
-Butafenacil
-"
-"
 
-0700000
-0800000
-0900000
-0130000
-0140000
-0151000
-
-Butralin
-
-0260010
-
-"
-
-0260020
+0220000
+0231000
+0231010
 
 "
 "
-Butylat
+
+0231030
+0232000
+
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+
 "
-Cadusafos
 
-0700000
-0800000
-0700000
-0800000
+0233000
+
+"
+"
+
+0234000
+0239000
 
 "
 
-Camphechlor
+0240000
+
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
 
 22
 
-0500000
-
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
 Sonstige Früchte
-Gemüse
-Hülsenfrüchte
-getrocknet
-Ölsaaten und
-Ölfrüchte
-Getreide
-Tee, Kaffee, Kräutertees und Kakao
-Hopfen
-Gewürze
-Zuckerpflanzen
-Kernobst
-Steinobst
-Tafel- und Keltertrauben
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Hopfen
-Gewürze
-Hopfen
-Gewürze
-Säuglingsanfangsund Folgenahrung
-Getreidebeikost und
-andere Beikost für
-Säuglinge und
-Kleinkinder
-Getreide
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Solanaceae
+Tomaten
 
 5
+
+0.01
 
 6
 Bemerkungen
 
+auf Fett bezogen;
+Summe der drei
+Indikatorverbindungen Parlar Nr. 26, 50
+und 62
+
+0.1
+0.1
 Anhang der
 Verordnung (EU)
-Nr. 459/2010
+Nr. 978/2011
+"
+"
+4
+5
+4
+7
+1
+3
+
+allein oder zusammen mit Folpet
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+"
+"
+"
+
+0.02
+2
+2
+
+"
 übrige
-
-0.1
-0.1
+allein oder zusammen mit Folpet
+"
 Anhang der
 Verordnung (EU)
-Nr. 459/2010
+Nr. 978/2011
 "
 "
 "
 "
-"
-"
-"
-"
-"
-0.02
-0.02
-0.02
-0.02
-0.02
-0.02
-0.02
-0.05
-0.05
-0.006
-0.006
-
-0.1
-
-bezogen auf essfertige Zubereitung
-"
-
-chloriertes Camphen
-mit einem Chloranteil von 67 bis 69 %
 
 817.021.23
 
@@ -3102,214 +3083,62 @@ wert
 mg/kg
 mg/kg
 
-Camphechlor
-"
 "
 
-0700000
-0800000
-1010000
-
-Hopfen
-Gewürze
-Fleisch, Fleischzubereitungen, Innereien,
-Blut, tierische Fette
-
-0.1
-0.1
+0250000
 
 "
 
-1020000
-
-Milch, Rahm, Butter
-und Käse
-
-Captafol
-"
-Captan
-"
-"
-
-0700000
-0800000
-0100000
-0120010
-0130000
-
-Hopfen
-Gewürze
-Obst
-Mandeln
-Kernobst
-
-0.1
-0.1
-0.02
-0.3
-3
-
-"
-
-0140000
-
-Steinobst
-
-1
-
-"
-"
-"
-
-0140010
-0140020
-0150000
-
-3
-5
-3
+0260000
 
 "
 "
 "
 "
 
-0163030
-0200000
-0211000
-0231010
-
-Aprikosen
-Kirschen
-Beeren und Kleinobst
-Mangos
-Gemüse
-Kartoffeln
-Tomaten
-
-"
-"
-"
-
-0231030
-0251030
-0260010
-
-"
-
-0260020
-
-"
-"
-
-0270060
+0270000
+0280000
+0290000
 0300000
 
 "
-"
+
+0400000
+
 "
 "
 
-0401000
 0500000
-0610000
-0700000
+0600000
 
-Auberginen
-Endivien
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Lauch
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-
-5
-
-0.05
-
-0.01
-
-2
-0.1
-0.05
-2
-2
-2
-2
-2
-
-6
-Bemerkungen
-
-ausgenommen
-Fleisch von Geflügel; auf Fett bezogen; Summe der drei
-Indikatorverbindungen Parlar
-Nr. 26, 50 und 62
-auf Fett bezogen;
-Summe der drei
-Indikatorverbindungen Parlar
-Nr. 26, 50 und 62
-
-übriges
-allein oder zusammen mit Folpet
-ausgenommen
-Aprikosen, Kirschen
-
-allein oder zusammen mit Folpet
-übriges
-allein oder zusammen mit Folpet
 "
-allein oder zusammen mit Folpet
 "
-
-2
-0.02
-0.02
-0.02
-0.05
-0.05
-
-23
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Captan
+"
 Carbaryl
 
+0700000
 0800000
+0900000
 0100000
 
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
 Gewürze
+Zuckerpflanzen
 Obst
 
-0.05
 0.05
 
 "
@@ -3345,16 +3174,104 @@ Gemüse
 "
 
 1020000
+
+"
+Carbendazim
+
+"
+
 1030000
 0100000
 
-"
+Tomaten
+Hülsenfrüchte
+getrocknet
+Ölsaaten
+Getreide
+Tee
+Hopfen
+Gewürze
+Fleisch, Fleischzubereitungen, Innereien,
+Blut, tierische Fette
+Milch, Rahm, Butter
+und Käse
+Vogeleier
+Obst
 
 0110000
 
 Zitrusfrüchte
 
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+ausgenommen
+Oliven
+5
+ausgenommen
+Tomaten
+
 0.5
+0.05
+0.05
+0.5
+0.1
+0.1
+0.1
+0.05
+0.05
+0.05
+0.1
+
+0.5
+
+auf Fett bezogen
+"
+
+übriges; Summe von
+Benomyl und Carbendazim, berechnet
+als Carbendazim
+Summe von Benomyl und Carbendazim, berechnet als
+Carbendazim
+
+23
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
 
 "
 "
@@ -3395,104 +3312,11 @@ Erdbeeren
 Papayas
 Gemüse
 
-24
-
-6
-Bemerkungen
-
-ausgenommen
-Oliven
-5
-
-Tomaten
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-Fleisch, Fleischzubereitungen, Innereien,
-Blut, tierische Fette
-Milch, Rahm, Butter
-und Käse
-Vogeleier
-Obst
-
-"
-Carbendazim
-
-5
-
-ausgenommen
-Tomaten
-
-0.5
-0.05
-0.05
-0.5
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-0.1
-
 0.5
 0.2
 0.1
 
-auf Fett bezogen
 "
-
-übriges; Summe
-von Benomyl und
-Carbendazim,
-berechnet als
-Carbendazim
-Summe von Benomyl und Carbendazim, berechnet als
-Carbendazim
-"
-"
-"
-"
-"
-"
-"
-"
-übriges; Summe
-von Benomyl und
-Carbendazim,
-berechnet als
-Carbendazim
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Carbendazim
 
 0231010
 
@@ -3529,6 +3353,10 @@ Tomaten
 "
 
 0280010
+0300000
+
+"
+
 0401000
 
 Auberginen
@@ -3539,18 +3367,15 @@ Kopfsalat und
 andere Salatarten
 einschliesslich
 Brassicaceen
-Treibzichorien
+Chicorée
 Bohnen frisch,
 mit Hülsen
 Erbsen frisch,
 mit Hülsen
 Zuchtpilze
+Hülsenfrüchte
+getrocknet
 Ölsaaten
-
-Summe von Benomyl und Carbendazim, berechnet als
-Carbendazim
-"
-"
 
 "
 
@@ -3560,62 +3385,40 @@ Sojabohnen
 
 0.2
 
+"
+"
+
 0500010
 0500050
-0500070
-0500090
-0700000
-0800000
-0255000
-0260030
 
 Gerste
 Hafer
-Roggen
-Weizen
-Hopfen
-Gewürze
-Treibzichorien
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Rapssamen
-Hopfen
-Gewürze
 
 2
 2
-0.1
-0.1
-0.1
-0.1
-0.02
-0.05
 
-"
-"
-"
-"
-"
-"
-Carbetamid
-"
-"
-
-0260040
-
-"
-"
-"
-
-0401060
-0700000
-0800000
+24
 
 5
 
 6
+Bemerkungen
+
+"
+"
+"
+"
+"
+"
+"
+"
+übriges; Summe von
+Benomyl und Carbendazim, berechnet
+als Carbendazim
+Summe von Benomyl und Carbendazim, berechnet als
+Carbendazim
+"
+"
 
 0.5
 1
@@ -3637,6 +3440,10 @@ Carbetamid
 0.1
 
 "
+"
+
+0.1
+
 ausgenommen
 Sojabohnen; Summe
 von Benomyl und
@@ -3647,21 +3454,10 @@ Summe von Benomyl und Carbendazim, berechnet als
 Carbendazim
 "
 "
-"
-"
-"
-"
-
-0.05
-0.05
-0.05
-0.05
-
-25
 
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
@@ -3684,13 +3480,34 @@ mg/kg
 
 Bemerkungen
 
+"
+"
+"
+"
+Carbetamid
+
+0500070
+0500090
+0700000
+0800000
+
+0.1
+0.1
+0.1
+0.1
+
 Carbofuran
 
 0100000
 
+Roggen
+Weizen
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 Obst
-
-0.02
 
 "
 
@@ -3724,6 +3541,9 @@ Kartoffeln
 
 0.1
 0.1
+
+0300000
+
 0.02
 
 "
@@ -3740,12 +3560,20 @@ getrocknet
 Ölsaaten
 Getreide
 
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 ausgenommen
-Zitrusfrüchte; inkl.
-3-Hydroxycarbofuran, berechnet als Carbofuran
+Zitrusfrüchte;
+inkl. 3-Hydroxycarbofuran, berechnet als Carbofuran
 inkl. 3-Hydroxycarbofuran, berechnet als Carbofuran
 übriges; inkl. 3Hydroxycarbofuran,
-berechnet als Carbofuran
+berechnet als
+Carbofuran
 inkl. 3-Hydroxycarbofuran, berechnet als Carbofuran
 "
 "
@@ -3760,17 +3588,6 @@ Mais
 
 0.05
 
-"
-"
-"
-"
-Carbosulfan
-"
-"
-"
-"
-"
-
 0610000
 0700000
 0800000
@@ -3778,25 +3595,6 @@ Carbosulfan
 0213020
 0213060
 0610000
-0700000
-0800000
-
-0.05
-0.05
-0.05
-0.05
-0.1
-0.1
-0.1
-1
-0.1
-0.05
-
-Carboxin
-"
-"
-
-0500000
 0700000
 0800000
 
@@ -3809,16 +3607,30 @@ Pastinaken
 Tee
 Hopfen
 Gewürze
-pflanzliche Lebensmittel
-Getreide
-Hopfen
-Gewürze
 
-26
+0.05
+0.05
+0.05
+0.05
+0.1
+0.1
+0.1
+1
+0.1
 
-0300000
+"
+"
+"
+"
+Carbosulfan
+"
+"
+"
+"
 
 5
+
+0.02
 
 0.3
 
@@ -3826,10 +3638,6 @@ Gewürze
 
 0.1
 0.02
-
-0.2
-0.05
-0.05
 
 6
 
@@ -3842,11 +3650,11 @@ inkl. 3-Hydroxycarbofuran, berechnet als Carbofuran
 "
 "
 
-übrige
+25
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -3867,7 +3675,13 @@ wert
 mg/kg
 mg/kg
 
-Carfentrazon-ethyl
+Bemerkungen
+
+0.05
+
+übrige
+
+"
 
 5
 
@@ -3886,6 +3700,10 @@ Chlorfenvinphos
 
 0100000
 
+pflanzliche Lebensmittel
+Getreide
+Hopfen
+Gewürze
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
@@ -3951,21 +3769,13 @@ Zwiebelgemüse
 0.5
 0.5
 
+Carboxin
+0500000
 "
-
-0220010
-
-Knoblauch
-
+0700000
 "
-"
-
-0220030
-0232030
-
-Schalotten
-Zucchini
-
+0800000
+Carfentrazon-ethyl
 Cartap
 Carvon, dChlorantraniliprol
 
@@ -3975,9 +3785,13 @@ Chlorbensid
 Chlorbufam
 Chlordan
 
-6
-Bemerkungen
+26
 
+6
+
+0.2
+0.05
+0.05
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
@@ -3987,7 +3801,7 @@ Nr. 149/2008
 5
 Anhang der
 Verordnung (EU)
-Nr. 459/2010
+Nr. 978/2011
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
@@ -4005,10 +3819,6 @@ Nr. 149/2008
 0.02
 0.02
 
-0.1
-
-0.5
-0.5
 0.1
 
 Anhang der
@@ -4027,16 +3837,10 @@ Z-Isomere
 ausgenommen
 Knoblauch, Schalotten; Summe der
 E- und Z-Isomere
-Summe der E- und
-Z-Isomere
-"
-"
-
-27
 
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
@@ -4057,15 +3861,25 @@ wert
 mg/kg
 mg/kg
 
-Bemerkungen
+5
 
-Chlorfenvinphos
+"
 
+0220010
+
+Knoblauch
+
+"
+"
+"
+
+0220030
+0232030
 0240000
 
+Schalotten
+Zucchini
 Kohlgemüse
-
-0.1
 
 "
 
@@ -4095,6 +3909,30 @@ Kopfkohl
 0280010
 0300000
 
+0.5
+0.5
+0.1
+0.1
+
+0.5
+
+"
+"
+"
+"
+"
+Chloridazon
+
+0401000
+0500000
+0610000
+0700000
+0800000
+
+Chlormequat
+
+0110000
+
 Kohlrabi
 Nüsslisalat
 Kresse
@@ -4114,90 +3952,29 @@ Gewürze
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-Obst
+Zitrusfrüchte
 
-ausgenommen
-Kohlrabi, Kohlrüben, Kopfkohl;
-Summe der E- und
-Z-Isomere
-Summe der E- und
-Z-Isomere
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+0.3
 
 "
 "
-"
-"
-"
-Chloridazon
-
-0401000
-0500000
-0610000
-0700000
-0800000
-
-Chlormequat
-
-0100000
-
-"
-"
-"
-"
-
-0200000
-
-"
-"
-
-0280010
-0300000
-
-"
-"
-
-0401000
-0500000
-
-Zuchtpilze
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-
-"
-"
-
-0500010
-0500050
-
-Gerste
-Hafer
-
-28
 
 0120000
-0130020
+0130000
 
 Hartschalenobst
+Kernobst
+
+0.05
+
+"
+
+0130020
+
 Birnen
-Oliven
-Gemüse
 
-5
+0.2
 
-0.5
-0.3
 0.1
 0.1
 0.1
@@ -4214,7 +3991,28 @@ Gemüse
 0.05
 
 6
+Bemerkungen
 
+Summe der E- und
+Z-Isomere
+"
+"
+ausgenommen
+Kohlrabi, Kopfkohl;
+Summe der E- und
+Z-Isomere
+Summe der E- und
+Z-Isomere
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 "
 "
 "
@@ -4223,21 +4021,174 @@ Gemüse
 Anhang der
 Verordnung (EG)
 Nr. 839/2008
+Anhang der
+Verordnung (EG)
+Nr. 822/2009,
+Berichtigung vom
+10.03.2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
 ausgenommen
-Birnen, Hartschalenobst, Oliven
+Birnen
 
-0.05
-0.1
-0.2
-0.1
-0.05
+27
 
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0140000
+
+Steinobst
+
+"
+
+0150000
+
+"
+"
+
+0160000
+0210000
+
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+
+0270000
+0280000
+
+Beeren und Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+
+"
+"
+
+0280010
+0300000
+
+Zuchtpilze
+Hülsenfrüchte
+getrocknet
+
+"
+
+0400000
+
+"
+
+0500000
+
+Ölsaaten und
+Ölfrüchte
+Getreide
+
+"
+"
+"
+"
+
+0500010
+0500050
+0500070
+0500090
+
+Gerste
+Hafer
+Roggen
+Weizen
+
+28
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EG)
+Nr. 822/2009,
+Berichtigung vom
+10.03.2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+"
+"
+"
+"
+"
 ausgenommen
 Zuchtpilze
-10
 
 0.05
-0.1
+10
+
+Anhang der
+Verordnung (EG)
+Nr. 822/2009,
+Berichtigung vom
+10.03.2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
 0.05
 
 ausgenommen
@@ -4246,6 +4197,8 @@ Roggen, Weizen
 
 2
 5
+2
+2
 
 817.021.23
 
@@ -4270,172 +4223,112 @@ wert
 mg/kg
 mg/kg
 
-Chlormequat
 "
+
+0600000
+
+Tee, Kaffee, Kräutertees und Kakao
+
 "
 "
 "
 "
 
-0500070
-0500090
-0610000
 0700000
 0800000
-1010000
+0900000
+1000000
 
-Roggen
-Weizen
-Tee
 Hopfen
 Gewürze
-Fleisch, Fleischzubereitungen, Innereien,
-Blut, tierische Fette
-Leber vom Rind
-Nieren vom Rind
-Milch, Rahm, Butter
-und Käse
-Vogeleier
+Zuckerpflanzen
+Erzeugnisse tierischen Ursprungs –
+Landtiere
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
 Obst
-Kernobst
-Aprikosen
-Pfirsiche
-Tafeltrauben
-Keltertrauben
-Erdbeeren
-Cranbeeren (Vaccinium oxycoccus)
-Johannisbeeren (rot,
-schwarz und weiss)
-Stachelbeeren
-Bananen
-Papayas
-Gemüse
-Kartoffeln
-Karotten
-Knollensellerie
-Knoblauch
-Zwiebeln
-Schalotten
-Frühlingszwiebeln
-Tomaten
-Gemüsepaprika
-(Peperoni)
 
-2
-2
-0.1
-0.1
-0.1
-0.05
-
-"
-"
-"
-
-1012030
-1012040
-1020000
-
-"
 Chlorobenzilate
-
-1030000
-
 Chlorothalonil
-"
-"
-"
-"
-"
-"
-"
 
 0100000
-0130000
-0140010
-0140030
-0151010
-0151020
-0152000
-0154020
-
-"
-
-0154030
 
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
-0154040
-0163020
-0163040
-0200000
 0211000
-0213020
-0213030
-0220010
-0220020
-0220030
-0220040
-0231010
-0231020
+0212000
+
+Kartoffeln
+Tropisches Wurzelund Knollengemüse
+
+"
+
+0213000
+
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0250000
+
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
 
 5
 
 6
 Bemerkungen
 
-ausgenommen Leber
-vom Rind, Niere
-vom Rind
-
-0.1
-0.2
-0.05
-0.05
+Anhang der
+Verordnung (EG)
+Nr. 822/2009,
+Berichtigung vom
+10.03.2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-übriges
-
-0.01
-1
-1
-1
-1
-3
-3
-2
-10
-10
-0.2
-20
-0.01
+Anhang der
+Verordnung (EU)
+Nr. 765/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
 0.05
-1
-1
-0.5
-0.5
-0.5
-5
-2
-2
-
-übriges
+Anhang der
+Verordnung (EU)
+Nr. 765/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+"
 
 29
 
@@ -4462,119 +4355,56 @@ wert
 mg/kg
 mg/kg
 
-Chlorothalonil
-"
-"
 "
 
-0231030
-0232010
-0232020
-0233000
-
-Auberginen
-Gurken
-Einlegegurken
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Brokkoli
-Blumenkohl
-Kopfkohle
-Küchenkräuter frisch
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Stangensellerie
-Lauch
-Zuchtpilze
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-
-2
-1
-5
-1
-
-"
-"
-"
-"
-"
-
-0241010
-0241020
-0242000
-0256000
-0260010
+0260000
 
 "
 
-0260020
+0270000
 
-"
+Hülsengemüse
+(frisch)
+Stängelgemüse
 
-0260030
-
-"
-
-0260040
-
-"
 "
 "
 "
 
 0270030
 0270060
-0280010
+0280000
+
+Stangensellerie
+Lauch
+Speisepilze
+
+"
+
 0300000
 
 "
 
-0401000
+0400000
 
 "
 "
-"
-"
-"
-"
-"
-Chlorotoluron
 
-0401020
 0500000
-0500030
-0610000
-0700000
-0800000
-0900010
-
-Chloroxuron
-Chlorpikrin
-"
-Chlorpropham
-
-30
+0600000
 
 0700000
 0800000
 0100000
 
-Erdnüsse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und Ölfrüchte
 Getreide
-Mais
-Tee
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
-Zuckerrüben
+Zuckerpflanzen
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
@@ -4585,46 +4415,90 @@ Hopfen
 Gewürze
 Obst
 
+0.02
+0.02
+0.05
+
+"
+
+0200000
+
+Gemüse
+
+0.05
+
+"
+"
+
+0211000
+0300000
+
+Kartoffeln
+Hülsenfrüchte
+getrocknet
+
+10
+0.05
+
+"
+"
+"
+Chlorotoluron
+
+0700000
+0800000
+0900000
+
+Chloroxuron
+Chlorpikrin
+"
+Chlorpropham
+
+30
+
 5
 
 6
 Bemerkungen
 
-3
-3
-3
-5
-5
-2
-2
-0.3
-10
-10
-2
+"
 0.01
-0.01
-0.05
-0.1
-0.05
-0.1
-50
-0.1
-0.05
 
 ausgenommen
-Erdnüsse
-ausgenommen Mais
-
+Lauch, Stangensellerie
+10
+10
+Anhang der
+Verordnung (EU)
+Nr. 765/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+"
+"
+"
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-0.02
-0.02
-0.05
 
+inkl. 3-Chloranilin,
+ausgedrückt als
+Chlorpropham
+ausgenommen
+Kartoffeln; inkl.
+3-Chloranilin,
+ausgedrückt als
+Chlorpropham
+30
 inkl. 3-Chloranilin,
 ausgedrückt als
 Chlorpropham
@@ -4654,36 +4528,18 @@ mg/kg
 
 Bemerkungen
 
-Chlorpropham
-
-0200000
-
-Gemüse
-
-0.05
-
-ausgenommen
-Kartoffeln; inkl.
-3-Chloranilin,
-ausgedrückt als
-Chlorpropham
-
-0211000
-0300000
-
-Kartoffeln
-Hülsenfrüchte
-getrocknet
-
-10
-0.05
+"
+"
+"
+"
+"
+Chlorpyrifos
 
 0401000
 0500000
 0610000
 0700000
 0800000
-0100000
 0110000
 
 Ölsaaten
@@ -4691,7 +4547,6 @@ Getreide
 Tee
 Hopfen
 Gewürze
-Obst
 Zitrusfrüchte
 
 0.1
@@ -4699,136 +4554,149 @@ Zitrusfrüchte
 0.1
 0.1
 0.1
-0.05
-0.3
 
 "
 "
 "
-"
 
-0110030
-0110050
+0120000
 0130000
 0140000
 
-Zitronen
-Mandarinen
+Hartschalenobst
 Kernobst
 Steinobst
 
-0.2
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+ausgenommen
+Kirschen
 
 "
 "
 
 0140020
-0151000
-
-"
-"
-"
-"
-
-0152000
-0153010
-0153030
-0154030
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0154040
-0162010
-0163020
-0200000
-0213020
-0213080
-0220020
-0220030
-0231010
-0231020
+0150000
 
 Kirschen
-Tafel- und Keltertrauben
-Erdbeeren
-Brombeeren
-Himbeeren
-Johannisbeeren (rot,
-schwarz und weiss)
-Stachelbeeren
-Kiwi
-Bananen
-Gemüse
-Karotten
-Rettich
-Zwiebeln
-Schalotten
-Tomaten
-Gemüsepaprika
-(Peperoni)
+Beeren und Kleinobst
+
+"
+"
+
+0160000
+0210000
 
 "
 "
 "
 "
+
+0220000
+0220020
+0220030
+0230000
+
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Zwiebeln
+Schalotten
+Fruchtgemüse
+
 "
 "
 "
-Chlorpyrifos
+
+0241000
+0242000
+0243000
+
+Blumenkohle
+Kopfkohle
+Blattkohle
+
 "
+"
+
+0244000
+0250000
+
+"
+
+0260000
+
+"
+"
+"
+
+0270000
+0280000
+0300000
+
+"
+
+0400000
+
+"
+
+0500000
+
+Kohlrabi
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+
+0.2
 
 5
 
 6
 
-30
-inkl. 3-Chloranilin,
-ausgedrückt als
-Chlorpropham
-"
-"
-"
-"
-"
-übriges
-ausgenommen
-Mandarinen,
-Zitronen
-2
-
-0.5
-0.2
-
-ausgenommen
-Kirschen
-
 0.3
-0.5
-0.2
-0.5
-0.5
-1
-1
-2
-3
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
 0.05
-0.1
 0.2
 0.2
-0.2
-0.5
-0.5
 
 übriges
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+1
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+"
+"
+"
+"
 
 31
 
@@ -4855,89 +4723,29 @@ wert
 mg/kg
 mg/kg
 
-Chlorpyrifos
 "
-"
-"
-"
+
+0600000
+
 "
 "
 "
 "
 
-0231030
-0242000
-0243010
-0270050
-0500010
-0610000
 0700000
-0810000
-0820000
+0800000
+0900000
+1000000
 
-Auberginen
-Kopfkohle
-Chinakohl
-Artischocken
-Gerste
-Tee
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
-Samen «Gewürze»
-Früchte und Beeren
-«Gewürze»
-Rinde «Gewürze»
-Wurzeln oder
-Rhizome «Gewürze»
-Knospen «Gewürze»
-Blütennarbe
-«Gewürze»
-Samenmantel
-«Gewürze»
-Fleisch von Geflügel
-Milch, Rahm, Butter
-und Käse
-Vogeleier
-nicht näher bezeichnete Lebensmittel
+Gewürze
+Zuckerpflanzen
+Erzeugnisse tierischen Ursprungs –
+Landtiere
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-
-0.5
-1
-0.5
-1
-0.2
-0.1
-0.1
-5
-1
-
-"
-"
-
-0830000
-0840000
-
-"
-"
-
-0850000
-0860000
-
-"
-
-0870000
-
-"
-"
-
-1016000
-1020000
-
-"
-"
-
-1030000
 
 Chlorpyrifos-methyl
 
@@ -4947,10 +4755,25 @@ Chlorthiamid
 "
 Chlozolinate
 
-32
-
 0700000
 0800000
+
+Cinidon-ethyl
+Clethodim
+
+0100000
+
+"
+"
+
+0200000
+0300000
+
+"
+
+"
+
+32
 
 alle Lebensmittel
 gemäss EU-Erlass
@@ -4963,25 +4786,21 @@ Gewürze
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
 
 5
 
 6
 Bemerkungen
 
-0.1
-1
-0.1
-0.1
-0.1
-0.05
-0.01
-
-auf Fett bezogen
 "
-
-0.01
-0.05
+"
+"
+"
+"
 Anhang der
 Verordnung (EG)
 Nr. 149/2008 (Änderung von Anhang II)
@@ -5001,6 +4820,36 @@ Nr. 839/2008
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+
+0401000
+
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten
+
+0.1
+
+0401010
+
+Leinsamen
+
+0.2
+
+übrige; Summe aus
+Sethoxydim und
+Clethodim einschliesslich der
+Abbauprodukte,
+ausgedrückt als
+Sethoxydim
 
 817.021.23
 
@@ -5025,165 +4874,138 @@ wert
 mg/kg
 mg/kg
 
-0130000
-0151000
+Bemerkungen
 
+"
+
+0401020
+
+Erdnüsse
+
+5
+
+"
+"
+"
+"
+"
+
+0401050
+0401060
+0401070
+0401090
+0402000
+
+Sonnenblumenkerne
+Rapssamen
+Sojabohnen
+Baumwollsamen
+Ölfrüchte
+
+0.5
+1
+10
+0.5
+
+"
+"
+
+0500000
+0600000
+
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-Kernobst
-Tafel- und Keltertrauben
-Erdbeeren
-Gemüse
+Zitrusfrüchte
 
-Cinidon-ethyl
-Clethodim
+Summe aus Sethoxydim und Clethodim einschliesslich
+der Abbauprodukte,
+ausgedrückt als
+Sethoxydim
 "
 "
 "
-
-0152000
-0200000
-
 "
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
 "
-
-0242000
-0260030
-
 "
 
-0260040
-
-"
-"
-"
-"
 "
 "
 "
 Clodinafop
 
-0401010
-0401050
-0401060
-0401070
 0700000
 0800000
-0900010
+0900000
 
 Clofentezin
+
+0110000
+
 "
 "
 "
 "
 
-0100000
-0110000
+0120000
 0130000
 0140000
-0150000
-
-"
-
 0151000
 
-"
-"
+Hartschalenobst
+Kernobst
+Steinobst
+Tafel- und Keltertrauben
+
 "
 "
 
 0152000
-0153010
-0153030
-0154030
+0153000
 
-"
-
-0200000
-
-Kopfkohle
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Leinsamen
-Sonnenblumenkerne
-Rapssamen
-Sojabohnen
-Hopfen
-Gewürze
-Zuckerrüben
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-Zitrusfrüchte
-Kernobst
-Steinobst
-Beeren und
-Kleinobst
-Tafel- und Keltertrauben
 Erdbeeren
-Brombeeren
-Himbeeren
-Johannisbeeren (rot,
-schwarz und weiss)
-Gemüse
+Strauchbeeren
+(Rubus-Arten)
 
 5
 
 6
-Bemerkungen
 
+"
+"
+"
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-0.05
-0.05
-0.5
-0.1
-
-ausgenommen
-Erbsen frisch, mit
-Hülsen, Erbsen
-frisch, ohne Hülsen,
-Kopfkohle
-
-0.5
-0.5
-0.5
-0.2
-0.2
-0.1
-0.5
-0.1
-0.1
-0.05
-
-0.02
-0.5
-0.5
-0.2
-0.3
-
 Anhang der
 Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
 Nr. 149/2008
-übriges
-
-übriges
-
-0.1
-2
-3
-3
-0.5
-0.02
-
-ausgenommen
-Gurken, Melonen,
-Tomaten
+(Änderung von
+Anhang IIIB)
+"
+"
+0.2
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
 
 33
 
@@ -5210,36 +5032,190 @@ wert
 mg/kg
 mg/kg
 
-Clofentezin
+Bemerkungen
+
+"
+
+0154000
+
+0.3
+
+übriges
+
+"
+
+0154030
+
+"
+
+0160000
+
+Andere Beeren und
+Kleinobst
+Johannisbeeren (rot,
+schwarz und weiss)
+Sonstige Früchte
+
+"
+
+0210000
+
 "
 "
+"
+
+0220000
+0231000
+0232000
+
+"
+"
+
+0232010
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+"
+
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+"
+
+0270000
+0280000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+34
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Solanaceae
+Kürbisgewächse mit
+geniessbarer Schale
+Gurken
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+
+5
+
+6
+
+0.5
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+
+0.02
+
+"
+"
+ausgenommen
+Gurken
+
+0.3
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
 "
 "
 "
 Clomazon
 
-0231010
-0232010
-0233010
-0500000
 0700000
 0800000
-
-0.3
-0.3
-0.1
-0.02
-0.05
-0.05
+0900000
 
 0110000
 
-Tomaten
-Gurken
-Melonen
-Getreide
 Hopfen
 Gewürze
+Zuckerpflanzen
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
@@ -5322,17 +5298,28 @@ Gewürze
 Zuckerpflanzen
 Erzeugnisse tierischen Ursprungs –
 Landtiere
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Erbsen frisch,
+mit Hülsen
 
 Clopyralid
 Clothianidin
 
-34
+Cyanamid (H2NCN)
+Cyanazin
+
+0260030
 
 5
 
 6
 Bemerkungen
 
+"
+"
+"
 Anhang der
 Verordnung (EG)
 Nr. 1050/2009
@@ -5362,189 +5349,10 @@ Nr. 765/2010
 "
 "
 "
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Cyanamid (H2NCN)
-Cyanazin
-
-0260030
-
-"
-
-0260040
-
-"
-Cyazofamid
-"
-
-0401070
-0100000
-0151000
-
-"
-"
-"
-"
-
-0200000
-0231010
-0231030
-0232000
-
-"
-
-0233000
-
-"
-
-0300000
-
-"
-"
-"
-"
-"
-Cyclanilid
-
-0401000
-0500000
-0610000
-0700000
-0800000
-
-Cyclopropen,
-1-MethylCycloxydim
-"
-"
-
-0130000
-0140000
-0150000
-
-"
-"
-
-0200000
-0251000
-
-"
-"
-"
-
-0255000
-0401060
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Sojabohnen
-Obst
-Tafel- und Keltertrauben
-Gemüse
-Tomaten
-Auberginen
-Kürbisgewächse mit
-geniessbarer Schale
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Gemüse
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Treibzichorien
-Ackerbohnen
-Rapssamen
-
-5
-
-6
-Bemerkungen
-
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
 0.02
-0.02
-0.02
-0.01
-0.5
-0.01
-0.2
-0.2
-0.1
-
-übriges
-
-übriges
-
-0.1
-0.01
-0.02
-0.02
-0.02
-0.02
-0.02
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.05
-0.05
-0.05
-0.1
-0.2
-
-übriges
-
-0.2
-5
-0.5
 
 35
 
@@ -5571,152 +5379,166 @@ wert
 mg/kg
 mg/kg
 
-Cycloxydim
-"
-"
-"
-"
-Cycluron
-"
-Cyflufenamid
 "
 
-0401070
-0500030
-0700000
-0800000
-0900010
-0200000
-0500000
-0130000
-0151000
+0260040
 
-0.3
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.02
-0.2
-
-"
-"
-"
-"
-"
-Cyfluthrin
-
-0500010
-0500070
-0500090
-0700000
-0800000
-0100000
-
+Erbsen frisch,
+ohne Hülsen
 Sojabohnen
-Mais
-Hopfen
-Gewürze
-Zuckerrüben
-Gemüse
-Getreide
-Kernobst
-Tafel- und Keltertrauben
-Gerste
-Roggen
-Weizen
-Hopfen
-Gewürze
 Obst
 
-"
-
-0130000
-
-Kernobst
-
-0.2
+0.02
 
 "
-"
-"
-"
-"
+Cyazofamid
 
-0140010
-0140020
-0140030
-0140040
-0151000
-
-0.3
-0.2
-0.3
-0.2
-0.3
+0401070
+0100000
 
 "
 
-0200000
-
-Aprikosen
-Kirschen
-Pfirsiche
-Pflaumen
-Tafel- und Keltertrauben
-Gemüse
+0210000
 
 "
+"
+"
+"
+"
 
+0220000
+0231000
 0231010
+0231030
+0232000
 
-Tomaten
+"
 
-0.05
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+"
+
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+"
+
+0270000
+0280000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Cyclanilid
+Cyclopropen, 1Methyl-
 
 36
 
-0.1
-0.05
-0.05
-0.05
-0.05
-0.02
+0700000
+0800000
+0900000
 
-0.02
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Solanaceae
+Tomaten
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+Kürbisgewächse mit
+ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 
 5
 
 6
 Bemerkungen
 
-übriges; Cyfluthrin
-einschliesslich
-anderer Gemische
-seiner Isomerbestandteile (Summe
-aller Isomeren)
-Cyfluthrin einschliesslich anderer
-Gemische seiner
-Isomerbestandteile
-(Summe aller
-Isomeren)
+0.02
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+
+0.01
+0.2
+0.2
+
+"
+übrige
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 "
 "
 "
 "
 "
-übriges; Cyfluthrin
-einschliesslich
-anderer Gemische
-seiner Isomerbestandteile (Summe
-aller Isomeren)
-Cyfluthrin einschliesslich anderer
-Gemische seiner
-Isomerbestandteile
-(Summe aller
-Isomeren)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 
 817.021.23
 
@@ -5741,179 +5563,135 @@ wert
 mg/kg
 mg/kg
 
-Cyfluthrin
-
-0231020
-
-0.3
-
+Cycloxydim
+Cycluron
 "
+Cyflufenamid
 
-0.1
-0.05
-0.05
-0.2
-0.3
-0.5
-
-"
-"
-"
-"
-"
-"
-
-0.5
-0.05
-
-"
-"
-
-0.05
-
-"
-
-0.05
-
-"
-
-0.05
-
-"
-
-0.02
-
-"
-
-"
-"
-"
-"
-"
-"
-
-0232010
-0241010
-0241020
-0242000
-0243000
-0251000
-
-"
-"
-
-0255000
-0260010
-
-"
-
-0260020
-
-"
-
-0260030
-
-"
-
-0260040
-
-"
-
-0300000
-
-"
-"
-
-0401060
+0200000
 0500000
 
-Gemüsepaprika
-(Peperoni)
-Gurken
-Brokkoli
-Blumenkohl
-Kopfkohle
-Blattkohle
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Treibzichorien
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Hülsenfrüchte
-getrocknet
-Rapssamen
+Cyfluthrin
+
+0110000
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Gemüse
 Getreide
-
-"
-
-0500030
-
-Mais
-
-0.05
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
 
 "
 "
+
+0120000
+0130000
+
+Hartschalenobst
+Kernobst
+
+"
 "
 "
 "
+"
 
-0610000
-0700000
-0800000
-0900010
-1010000
-
-0.1
-20
-0.1
-0.02
-0.05
+0140010
+0140020
+0140030
+0140040
+0151000
 
 "
 
-1020000
+0152000
 
-Tee
-Hopfen
-Gewürze
-Zuckerrüben
-Fleisch, Fleischzubereitungen, Innereien,
-Blut, tierische Fette
-Milch, Rahm, Butter
-und Käse
+Aprikosen
+Kirschen
+Pfirsiche
+Pflaumen
+Tafel- und Keltertrauben
+Erdbeeren
 
-0.05
-0.02
+"
 
-0.02
+0153000
+
+"
+
+0154000
+
+"
+"
+
+0160000
+0210000
+
+"
+
+0220000
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
 
 5
 
 6
 Bemerkungen
 
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+0.05
+0.05
+
+0.2
+
+0.3
+0.2
+0.3
+0.2
+0.3
+
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+Anhang der
+Verordnung (EU)
+Nr. 893/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 839/2008
+(Änderung von
+Anhang IIIB)
 "
-ausgenommen Mais;
 Cyfluthrin einschliesslich anderer
 Gemische seiner
 Isomerbestandteile
 (Summe aller
 Isomeren)
-Cyfluthrin einschliesslich anderer
-Gemische seiner
-Isomerbestandteile
-(Summe aller
-Isomeren)
 "
+"
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 893/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 839/2008
+(Änderung von
+Anhang IIIB)
 "
 "
 "
@@ -5945,172 +5723,120 @@ wert
 mg/kg
 mg/kg
 
-Cyfluthrin
+Bemerkungen
+
 "
 
-1030000
+0231000
 
-Vogeleier
-nicht näher bezeichnete Lebensmittel
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
+Solanaceae
 
 0.02
-0.05
 
-Cyhalofop-butyl
-Cyhexatin
-Cymoxanil
-Cypermethrin
-"
-"
-"
-"
-"
-"
 "
 
-0100000
-0110000
-0130000
-0140010
-0140020
-0140030
-0140040
-0150000
+0231010
 
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-Zitrusfrüchte
-Kernobst
-Aprikosen
-Kirschen
-Pfirsiche
-Pflaumen
-Beeren und Kleinobst
+Tomaten
 
 0.05
-2
-1
-2
-1
-2
-1
-0.5
-
-"
-"
-"
-"
-"
-"
-
-0200000
-0220010
-0220020
-0220030
-0220040
-0230000
-
-Gemüse
-Knoblauch
-Zwiebeln
-Schalotten
-Frühlingszwiebeln
-Fruchtgemüse
-
-0.05
-0.1
-0.1
-0.1
-0.05
-0.5
 
 "
 
+0231020
+
+"
+"
+
+0231030
 0232000
 
-0.2
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+
+übrige; Cyfluthrin
+einschliesslich
+anderer Gemische
+seiner Isomerbestandteile (Summe
+aller Isomeren)
+Cyfluthrin einschliesslich anderer
+Gemische seiner
+Isomerbestandteile
+(Summe aller
+Isomeren)
+"
 
 "
 
 0233000
 
 "
+"
 
-0240000
+0234000
+0239000
 
-Kürbisgewächse mit
-geniessbarer Schale
+"
+"
+
+0241000
+0242000
+
 Kürbisgewächse
 mit ungeniessbarer
 Schale
-Kohlgemüse
+Zuckermais
+sonstiges Fruchtgemüse
+Blumenkohle
+Kopfkohle
 
 "
-"
-"
 
-0243000
-0244000
-0251000
+0242020
 
-1
-0.2
-2
-
-"
-"
-
-0252010
-0252030
-
-Blattkohle
-Kohlrabi
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Spinat
-Mangold
+Kopfkohl
 
 38
 
 5
 
+0.3
+0.1
+
 6
-Bemerkungen
 
 "
-"
 Anhang der
-Verordnung (EG)
-Nr. 149/2008
-s. Azocyclotin
-Anhang der
+Verordnung (EU)
+Nr. 893/2010 (Änderung von Anhang II)
+und Anhang der
 Verordnung (EG)
 Nr. 839/2008
-übriges
-
-ausgenommen
-Erdbeeren, Heidelbeeren, Johannisbeeren, Preiselbeeren,
-Stachelbeeren
-übriges
-
-ausgenommen
-Kürbisgewächse
+(Änderung von
+Anhang IIIB)
+"
+"
+"
 
 0.2
-0.5
 
-0.5
-0.5
+0.3
 
+"
 ausgenommen
-Blattkohle, Kohlrabi
+Kopfkohl; Cyfluthrin
+einschliesslich
+anderer Gemische
+seiner Isomerbestandteile (Summe
+aller Isomeren)
+Cyfluthrin einschliesslich anderer
+Gemische seiner
+Isomerbestandteile
+(Summe aller
+Isomeren)
 
 817.021.23
 
@@ -6135,173 +5861,127 @@ wert
 mg/kg
 mg/kg
 
-Cypermethrin
+Bemerkungen
+
+"
+
+0243000
+
+Blattkohle
+
+0.3
+
+"
+
+0243010
+
+Chinakohl
+
+0.3
+
 "
 "
 
+0243020
+0244000
+
+Grünkohl
+Kohlrabi
+
+0.3
+
+"
+
+0251000
+
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+
+"
+
+0252000
+
+Spinat und verwandte Arten
+
+"
+"
+"
+"
+"
+
+0253000
+0254000
 0255000
 0256000
-0260010
-
-2
-2
-0.5
-
-"
-
-0260030
+0260000
 
 "
 "
 "
-"
 
-0270010
-0270050
-0270060
-0280020
-
-"
-
+0270000
+0280000
 0300000
 
-"
-
-0401000
-
-Treibzichorien
+Weinblätter
+Brunnenkresse
+Chicorée
 Küchenkräuter frisch
-Bohnen frisch,
-mit Hülsen
-Erbsen frisch,
-mit Hülsen
-Spargel
-Artischocken
-Lauch
-Speisepilze wildwachsend
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
 Hülsenfrüchte
 getrocknet
-Ölsaaten
 
+übrige; Cyfluthrin
+einschliesslich
+anderer Gemische
+seiner Isomerbestandteile (Summe
+aller Isomeren)
+Cyfluthrin einschliesslich anderer
+Gemische seiner
+Isomerbestandteile
+(Summe aller
+Isomeren)
+"
+Anhang der
+Verordnung (EU)
+Nr. 893/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 839/2008
+(Änderung von
+Anhang IIIB)
+Cyfluthrin einschliesslich anderer
+Gemische seiner
+Isomerbestandteile
+(Summe aller Isomeren)
+Anhang der
+Verordnung (EU)
+Nr. 893/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 839/2008
+(Änderung von
+Anhang IIIB)
+"
 "
 "
 "
 "
 
-0401020
-0401070
-0401080
-0500000
-
-Erdnüsse
-Sojabohnen
-Senfkörner
-Getreide
-
-0.05
-0.05
-0.05
-0.05
-
-"
-"
-"
-"
-"
-"
-
-0500010
-0500050
-0610000
-0700000
-0810000
-0820000
-
-0.2
-0.2
 0.5
-30
-0.1
-0.1
-
-"
-"
-
-0830000
-0840000
-
-"
-"
-
-0850000
-0860000
-
-"
-
-0870000
-
-Gerste
-Hafer
-Tee
-Hopfen
-Samen «Gewürze»
-Früchte und Beeren
-«Gewürze»
-Rinde «Gewürze»
-Wurzeln oder
-Rhizome «Gewürze»
-Knospen «Gewürze»
-Blütennarbe
-«Gewürze»
-Samenmantel
-«Gewürze»
-Zuckerrüben
-Kernobst
-Steinobst
-Tafel- und Keltertrauben
-Randen
-
-"
-Cyproconazol
-"
-"
-"
-
-0900010
-0130000
-0140000
-0151000
-0213010
 
 5
 
 6
-Bemerkungen
 
-0.5
-0.1
-2
-0.5
-1
-0.05
-0.2
-
-ausgenommen
-Erdnüsse, Senfkörner, Sojabohnen
-
-ausgenommen
-Gerste, Hafer
-
-0.1
-0.2
-0.1
-0.1
-0.1
-1
-0.1
-0.1
-0.02
-0.05
+"
+"
+"
 
 39
 
@@ -6328,171 +6008,144 @@ wert
 mg/kg
 mg/kg
 
-Cyproconazol
 "
-"
-"
-"
-"
-"
-"
-"
-"
-Cyprodinil
 
-0231010
-0255000
-0270060
-0401050
-0401060
+0400000
+
+"
+"
+
 0500000
-0620000
+0600000
+
+"
+"
+"
+
 0700000
 0800000
 0900010
 
-0.05
-0.05
-0.5
-0.05
-0.05
-0.1
-0.1
-0.05
-0.05
-0.1
-
-Cyprosulfamid
-Cyromazin
-"
-"
-"
-"
-"
-
-0500030
-0100000
-0200000
-0211000
-0213020
-0231010
-0231020
-
-Tomaten
-Treibzichorien
-Lauch
-Sonnenblumenkerne
-Rapssamen
+Ölsaaten und
+Ölfrüchte
 Getreide
-Kaffeebohnen
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
 Zuckerrüben
+
+"
+
+1000000
+
+Cyhalofop-butyl
+
+Cypermethrin
+
+0100000
+
+"
+
+0210000
+
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0251000
+
+"
+
+0252000
+
+"
+"
+"
+
+0253000
+0254000
+0255000
+
+40
+
+"
+"
+
+0.02
+
+Erzeugnisse tierischen Ursprungs –
+Landtiere
+
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-Mais
 Obst
-Gemüse
-Kartoffeln
-Karotten
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Gurken
-Einlegegurken
-Zucchini
-Melonen
-Wassermelonen
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
 Kopfsalat und
 andere Salatarten
 einschliesslich
 Brassicaceen
-Spinat
-Mangold
-Treibzichorien
-Küchenkräuter frisch
-Bohnen frisch,
-mit Hülsen
-Erbsen frisch,
-mit Hülsen
-Stangensellerie
-Artischocken
-
-"
-"
-"
-"
-"
-"
-"
-
-0231030
-0232010
-0232020
-0232030
-0233010
-0233030
-0251000
-
-"
-"
-"
-"
-"
-
-0252010
-0252030
-0255000
-0256000
-0260010
-
-"
-
-0260030
-
-"
-"
-
-0270030
-0270050
-
-40
-
-5
+Spinat und
+verwandte Arten
+Weinblätter
+Brunnenkresse
+Chicorée
 
 6
 Bemerkungen
 
+"
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+Cyhexatin
+Cymoxanil
+
+5
+
+"
+"
+Cyfluthrin einschliesslich anderer
+Gemische seiner
+Isomerbestandteile
+(Summe aller
+Isomeren)
 Anhang der
 Verordnung (EU)
-Nr. 459/2010
-0.01
-0.05
-0.05
-1
-1
-1
-1
+Nr. 893/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 839/2008
+(Änderung von
+Anhang IIIB)
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+s. Azocyclotin
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+Anhang der
+Verordnung (EU)
+Nr. 520/2011
+"
+"
+"
+"
+"
 
-übriges
-
-1
-1
-1
-1
-0.3
-0.3
-15
-
-5
-5
-15
-15
-5
-5
-2
+"
+"
+"
 2
 
 817.021.23
@@ -6518,145 +6171,160 @@ wert
 mg/kg
 mg/kg
 
-Cyromazin
+"
+
+0256000
+
+Küchenkräuter frisch
+
+"
+
+0260000
+
 "
 "
 "
 "
 
-0280010
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
 0500000
-0700000
-0800000
-1010000
+0600000
 
-Zuchtpilze
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
 Getreide
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
-Fleisch, Fleischzubereitungen, Innereien,
-Blut, tierische Fette
-Milch, Rahm, Butter
-und Käse
-Vogeleier
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Fische
-
-5
-0.05
-0.05
-0.05
-0.05
+Zuckerpflanzen
+Zitrusfrüchte
 
 "
-
-1020000
-
 "
-D, 2,4-
-
-1030000
-
-Dalapon
 "
-Daminozid
+Cyproconazol
 
 0700000
 0800000
+0900000
+0110000
 
-Dazomet
-DB, 2,4DDT
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151000
+
+"
+
+0152000
+
+"
+
+0153000
+
+"
+
+0154000
+
+"
+"
+
+0160000
+0210000
+
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0251000
+
+Hartschalenobst
+Kernobst
+Steinobst
+Tafel- und Keltertrauben
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
 
 5
 
 6
 Bemerkungen
 
+Anhang der
+Verordnung (EU)
+Nr. 520/2011
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+0.1
 0.02
-0.2
 Anhang der
 Verordnung (EG)
-Nr. 149/2008
-0.1
-0.1
-
-4
-
+Nr. 839/2008
 "
-
-Fischrogen
-
-4
-
-"
-
-Krebstiere
-
-4
-
 "
 "
 "
 
-Stachelhäuter
-Weichtiere
-Fischleber
-
-4
-4
-4
+0.05
 
 "
-
-Säuglingsanfangsund Folgenahrung
-
-"
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-0.005
-
-0.01
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-bezogen auf den
-essbaren Anteil;
-Summe aller Isomere und DDE + TDE
-Summe aller Isomere und DDE + TDE
-bezogen auf den
-essbaren Anteil;
-Summe aller Isomere und DDE + TDE
 "
 "
-Summe aller Isomere und DDE + TDE
-bezogen auf essfertige Zubereitung;
-Summe aller Isomere und DDE + TDE
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
+ausgenommen
+Nüsslisalat
 
 41
 
@@ -6683,173 +6351,148 @@ wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
-Deltamethrin
-"
-"
 "
 
-0100000
-0130000
-0130010
-0140000
+0252000
 
-Obst
-Kernobst
-Äpfel
-Steinobst
-
-0.05
-0.1
-0.2
-0.1
-
-übriges
-ausgenommen Äpfel
-
-"
-"
-
-0140020
-0151000
-
-0.2
-0.2
-
-"
-"
-"
-"
-
-0152000
-0153010
-0153030
-0154030
+Spinat und
+verwandte Arten
 
 "
 "
 "
 "
 "
-"
 
-0154040
-0162010
-0200000
-0220000
-0230000
-
-Kirschen
-Tafel- und Keltertrauben
-Erdbeeren
-Brombeeren
-Himbeeren
-Johannisbeeren (rot,
-schwarz und weiss)
-Stachelbeeren
-Oliven
-Kiwi
-Gemüse
-Zwiebelgemüse
-Fruchtgemüse
-
-"
-"
-"
-
-0231010
-0231030
-0231040
-
-"
-"
-"
-"
-"
-"
-
-0241010
-0241020
-0242010
-0242020
-0243000
-0251000
-
-"
-"
-"
-"
-
-0252010
+0253000
+0254000
 0255000
 0256000
-0260010
+0260000
+
+"
+"
+"
+"
+"
+"
+
+0270000
+0270010
+0270030
+0270050
+0270060
+0280000
+
+Weinblätter
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Spargel
+Stangensellerie
+Artischocken
+Lauch
+Speisepilze
 
 "
 
-0260020
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Cyprodinil
+
+0700000
+0800000
+0900000
+
+Cyprosulfamid
+Cyromazin
+
+0500030
+0100000
+
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Mais
+Obst
+
+0211000
+
+Kartoffeln
+
+"
 
 42
-
-Tomaten
-Auberginen
-Okra, Griechische
-Hörnchen
-Brokkoli
-Blumenkohl
-Rosenkohl
-Kopfkohl
-Blattkohle
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Spinat
-Treibzichorien
-Küchenkräuter frisch
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
 
 5
 
 6
+Bemerkungen
 
-ausgenommen
-Kirschen
-
-0.2
-0.5
-0.5
-0.5
-0.2
-1
-0.2
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+"
 0.05
 0.1
 0.2
-0.3
-0.3
-0.3
-0.1
-0.1
-0.1
 0.1
 0.5
-0.5
-
-0.5
-0.5
-0.5
-0.2
-0.2
 
 übriges
-ausgenommen
-Auberginen, Okra,
-Tomaten
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 508/2011
+0.01
+Anhang der
+Verordnung (EU)
+Nr. 559/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+1
 
 817.021.23
 
@@ -6874,64 +6517,720 @@ wert
 mg/kg
 mg/kg
 
-Deltamethrin
+"
 
-0260030
+0212000
 
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Artischocken
-Lauch
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-
-0.2
+Tropisches Wurzelund Knollengemüse
 
 "
 
-0260040
+0213000
+
+"
+"
+
+0213020
+0220000
+
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
+Karotten
+Zwiebelgemüse
+
+"
+"
+
+0231000
+0232000
+
+"
+"
+
+0232030
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+"
+
+0240000
+0251000
+
+"
+
+0252000
+
+"
+"
+
+0252010
+0252030
+
+Solanaceae
+Kürbisgewächse mit
+geniessbarer Schale
+Zucchini
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Spinat und
+verwandte Arten
+Spinat
+Mangold
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EU)
+Nr. 559/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+ausgenommen
+Karotten
+
+0.05
+1
+
+Anhang der
+Verordnung (EU)
+Nr. 559/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+ausgenommen
+Zucchini
+
+1
+1
+
+Anhang der
+Verordnung (EU)
+Nr. 559/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+15
+
+0.05
+
+übriges
+
+5
+5
+
+43
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0254000
+
+Brunnenkresse
+
+"
+"
+
+0255000
+0256000
+
+Chicorée
+Küchenkräuter frisch
+
+"
+
+0260000
 
 "
 "
 "
+"
 
+0270000
+0270030
 0270050
-0270060
+0280000
+
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Stangensellerie
+Artischocken
+Speisepilze
+
+"
+
 0300000
 
 "
 
-0401000
+0400000
 
 "
 "
-"
-"
-"
-"
-"
 
-0401060
-0401080
 0500000
-0610000
+0600000
+
+"
+"
+"
+"
+
 0700000
 0800000
-1010000
+0900000
+1000000
+
+44
+
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Erzeugnisse tierischen Ursprungs –
+Landtiere
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EU)
+Nr. 559/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+15
+Anhang der
+Verordnung (EU)
+Nr. 559/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+0.05
+
+übriges
+2
+2
+Anhang der
+Verordnung (EU)
+Nr. 559/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+"
+"
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+D, 2,4Dalapon
+"
+Daminozid
+
+0700000
+0800000
+
+Dazomet
+DB, 2,4DDT
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Fische
+
+5
+
+Bemerkungen
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+0.1
+0.1
+
+4
+
+"
+
+Fischleber
+
+4
 
 "
 "
 
-1016000
-1020000
+Fischrogen
+Krebstiere
+
+4
+4
 
 "
-Desmedipham
+"
+"
 
-1030000
+Stachelhäuter
+Weichtiere
+Säuglingsanfangsund Folgenahrung
+
+4
+4
+0.01
+
+"
+0110000
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
+
+"
+"
+"
+"
+
+0120000
+0130000
+0130010
+0140000
+
+Hartschalenobst
+Kernobst
+Äpfel
+Steinobst
+
+"
+"
+
+0152000
+0153000
+
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
+
+Deltamethrin
+
+6
+
+0.005
+
+0.1
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+bezogen auf den
+essbaren Anteil;
+Summe aller Isomere
+und DDE + TDE
+Summe aller Isomere
+und DDE + TDE
+"
+bezogen auf den
+essbaren Anteil;
+Summe aller Isomere
+und DDE + TDE
+"
+"
+bezogen auf essfertige Zubereitung;
+Summe aller Isomere
+und DDE + TDE
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
+"
+ausgenommen Äpfel
+
+0.2
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
+"
+"
+
+45
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0154000
+
+"
+"
+
+0160000
+0210000
+
+"
+"
+"
+"
+
+0220000
+0230000
+0231010
+0231020
+
+"
+"
+
+0231030
+0231040
+
+"
+"
+"
+
+0232010
+0232030
+0241000
+
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Okra, Griechische
+Hörnchen
+Gurken
+Zucchini
+Blumenkohle
+
+"
+"
+"
+"
+"
+
+0242000
+0243000
+0243010
+0243020
+0244000
+
+Kopfkohle
+Blattkohle
+Chinakohl
+Grünkohl
+Kohlrabi
+
+"
+
+0251000
+
+"
+
+0251020
+
+"
+"
+
+0251030
+0252000
+
+"
+"
+
+0252010
+0254000
+
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Salat, Lactuca
+sativa L.
+Endivien
+Spinat und
+verwandte Arten
+Spinat
+Brunnenkresse
+
+"
+"
+
+0255000
+0256000
+
+Chicorée
+Küchenkräuter frisch
+
+"
+
+0260000
+
+Hülsengemüse
+(frisch)
+
+46
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+übriges
+
+0.2
+0.3
+0.2
+0.3
+0.3
+0.2
+0.2
+
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
+"
+übrige
+
+0.5
+0.5
+0.5
+
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
+übrige
+
+0.5
+
+0.5
+0.5
+0.05
+
+ausgenommen Spinat
+
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+"
+"
+"
+"
+
+0270000
+0270050
+0270060
+0280000
+
+Stängelgemüse
+Artischocken
+Lauch
+Speisepilze
+
+0.05
+0.1
+
+übriges
+
+"
+"
+
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+
+"
+"
+"
+
+0700000
+0800000
+1000000
 
 Diafenthiuron
 "
@@ -6960,18 +7259,10 @@ Diazinon
 0130020
 0140000
 
-Rapssamen
-Senfkörner
-Getreide
-Tee
 Hopfen
 Gewürze
-Fleisch, Fleischzubereitungen, Innereien,
-Blut, tierische Fette
-Fleisch von Geflügel
-Milch, Rahm, Butter
-und Käse
-Vogeleier
+Erzeugnisse tierischen Ursprungs –
+Landtiere
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
@@ -6991,41 +7282,40 @@ Birnen
 Steinobst
 
 "
+"
+"
+"
 
 0140020
+0152000
+0153010
+0153030
 
 Kirschen
+Erdbeeren
+Brombeeren
+Himbeeren
+
+Desmedipham
 
 5
 
 6
-Bemerkungen
 
 0.2
-0.1
-0.2
-1
-0.05
-
-ausgenommen
-Rapssamen, Senfkörner
-
-0.1
-0.1
-2
-5
-5
-0.05
-0.5
-0.1
-0.05
-
-ausgenommen
-Fleisch von Geflügel; auf Fett bezogen
-auf Fett bezogen
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
 "
-
-0.05
+"
+"
+2
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
+"
+"
+"
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
@@ -7050,8 +7340,11 @@ ausgenommen
 Kirschen
 
 0.3
+0.1
+0.1
+0.2
 
-43
+47
 
 817.021.23
 
@@ -7076,19 +7369,10 @@ wert
 mg/kg
 mg/kg
 
-Diazinon
-"
-"
 "
 
-0152000
-0153010
-0153030
 0154010
 
-0.1
-0.1
-0.2
 0.2
 
 "
@@ -7129,9 +7413,6 @@ Diazinon
 
 0240000
 
-Erdbeeren
-Brombeeren
-Himbeeren
 Heidelbeeren (Vaccinium vaccinium)
 Cranbeeren (Vaccinium oxycoccus)
 Johannisbeeren (rot,
@@ -7160,11 +7441,6 @@ Kohlgemüse
 0244000
 0251000
 
-0.01
-0.01
-0.2
-0.5
-
 "
 "
 "
@@ -7185,6 +7461,18 @@ Kohlgemüse
 
 0260030
 
+"
+
+0260040
+
+"
+"
+
+0270010
+0270030
+
+48
+
 Blumenkohle
 Grünkohl
 Kohlrabi
@@ -7194,7 +7482,7 @@ einschliesslich
 Brassicaceen
 Endivien
 Spinat
-Treibzichorien
+Chicorée
 Küchenkräuter frisch
 Bohnen frisch,
 mit Hülsen
@@ -7202,8 +7490,10 @@ Bohnen frisch,
 ohne Hülsen
 Erbsen frisch,
 mit Hülsen
-
-44
+Erbsen frisch,
+ohne Hülsen
+Spargel
+Stangensellerie
 
 5
 
@@ -7227,6 +7517,10 @@ Bemerkungen
 0.5
 0.1
 0.5
+0.01
+0.01
+0.2
+0.5
 
 0.01
 0.5
@@ -7234,6 +7528,9 @@ Bemerkungen
 0.5
 0.2
 0.2
+0.2
+0.2
+0.1
 0.2
 
 ausgenommen
@@ -7266,23 +7563,17 @@ wert
 mg/kg
 mg/kg
 
-Diazinon
-
-0260040
-
-0.2
-
-"
-"
 "
 "
 "
 
-0270010
-0270030
 0270040
 0270060
 0300000
+
+0.2
+0.2
+0.05
 
 "
 "
@@ -7322,10 +7613,6 @@ Diazinon
 
 1020010
 
-Erbsen frisch,
-ohne Hülsen
-Spargel
-Stangensellerie
 Fenchel
 Lauch
 Hülsenfrüchte
@@ -7354,37 +7641,44 @@ von Spalte 6
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-Obst
+Zitrusfrüchte
 
 Dibromethan, 1,2Dicamba
 Dichlobenil
 
-0100000
+0110000
 
 "
+"
+"
+"
 
+0120000
+0130000
+0140000
 0151000
 
 "
+
+0152000
+
 "
 
-0700000
-0800000
+0153000
 
+Hartschalenobst
+Kernobst
+Steinobst
 Tafel- und Keltertrauben
-Hopfen
-Gewürze
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
 
 5
 
 6
 Bemerkungen
 
-0.1
-0.2
-0.2
-0.2
-0.05
 0.05
 0.3
 0.02
@@ -7400,11 +7694,7 @@ Bemerkungen
 0.01
 0.02
 
-0.5
-
 1.5
-0.05
-0.05
 
 Anhang der
 Verordnung (EG)
@@ -7412,13 +7702,19 @@ Nr. 149/2008
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-ausgenommen Tafelund Keltertrauben;
-inkl. Dichlorbenzamid
-inkl. Dichlorbenzamid
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 "
+"
+"
+inkl. Dichlorbenzamid
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 "
 
-45
+49
 
 817.021.23
 
@@ -7445,97 +7741,64 @@ mg/kg
 
 Bemerkungen
 
-Dichlofluanid
-
-0100000
-
-Obst
-
-5
-
-0150000
-
-Beeren und Kleinobst
-
-10
-
-Traubensaft
-Wein
-Gemüse
-
-1
-1
-5
-
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Treibzichorien
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-Gemüse
-Getreideprodukte
-Getreide
-Kakaobohnen
-(fermentiert oder
-getrocknet)
-Hopfen
-Gewürze
-Milch
-nicht näher bezeichnete Lebensmittel
-Hopfen
-Gewürze
-
-10
-
-ausgenommen
-Beeren und Kleinobst; inkl. Dimethylaminosulfanilid,
-berechnet als Dichlofluanid
-inkl. Dimethylaminosulfanilid,
-berechnet als Dichlofluanid
 "
-"
-übriges; inkl.
-Dimethylaminosulfanilid, berechnet
-als Dichlofluanid
-inkl. Dimethylaminosulfanilid,
-berechnet als Dichlofluanid
-"
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
+
+0154000
+
+Andere Beeren und
+Kleinobst
+
+0.1
 
 "
 
+0154030
+
+0.5
+
 "
+
+0160000
+
+Johannisbeeren (rot,
+schwarz und weiss)
+Sonstige Früchte
+
 "
 "
 
 0200000
+0300000
+
+ausgenommen
+Johannisbeeren (rot,
+schwarz und weiss);
+inkl. Dichlorbenzamid
+inkl. Dichlorbenzamid
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
 
 "
 
-0251000
+0400000
 
+"
+"
+
+0500000
+0600000
+
+"
+"
 "
 Dichlorethan, 1,2-
 
-0255000
+0700000
+0800000
+0900000
 
 Dichlorprop
 Dichlorpropen, 1,3Dichlorvos
@@ -7564,10 +7827,60 @@ Diclofop
 0700000
 0800000
 
-46
+50
 
-10
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+Gemüse
+Getreideprodukte
+Getreide
+Kakaobohnen
+(fermentiert oder
+getrocknet)
+Hopfen
+Gewürze
+Milch
+nicht näher bezeichnete Lebensmittel
+Hopfen
+Gewürze
 
+5
+
+6
+
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 0.1
 0.1
 0.3
@@ -7579,10 +7892,6 @@ Diclofop
 0.1
 0.05
 0.05
-
-5
-
-6
 
 817.021.23
 
@@ -7775,7 +8084,7 @@ auf Fett bezogen
 
 auf Fett bezogen
 
-47
+51
 
 817.021.23
 
@@ -7800,7 +8109,7 @@ wert
 mg/kg
 mg/kg
 
-Dicofol
+"
 "
 
 1013030
@@ -7900,6 +8209,12 @@ Dieldrin berechnet)
 
 1030000
 
+"
+"
+"
+
+52
+
 Kürbiskerne
 Kürbiskernöl
 Getreide
@@ -7915,9 +8230,13 @@ Milch, Rahm, Butter
 und Käse
 Vogeleier
 Fische
+Fischleber
+Fischrogen
+Krebstiere
 
 5
 
+6
 Bemerkungen
 
 1
@@ -7950,31 +8269,15 @@ auf Fett bezogen
 
 0.02
 0.05
-
-"
-"
-
-Fischrogen
-Krebstiere
-
+0.2
 0.2
 0.05
 
-"
-
-Stachelhäuter
-
-0.05
-
-48
-
-6
+bezogen auf den
+essbaren Anteil
 
 bezogen auf den
 essbaren Anteil
-bezogen auf den
-essbaren Anteil
-"
 
 817.021.23
 
@@ -7999,232 +8302,45 @@ wert
 mg/kg
 mg/kg
 
+0100000
+
+Stachelhäuter
 Weichtiere
-
-0.05
-
-Fischleber
 Säuglingsanfangsund Folgenahrung
 Getreidebeikost und
 andere Beikost für
 Säuglinge und
 Kleinkinder
-Tafel- und Keltertrauben
-Erdbeeren
-Zwiebeln
-Schalotten
-Tomaten
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Treibzichorien
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Hopfen
-Gewürze
-Zitrusfrüchte
+Obst
 
-0.2
-0.003
-
-Dieldrin (Summe
-Aldrin/Dieldrin, als
-Dieldrin berechnet)
+"
 "
 "
 "
 
 Diethofencarb
-
-0151000
-
-"
-"
-"
-"
 "
 
-0152000
-0220020
-0220030
-0231010
-0251000
-
-"
-"
-
-0255000
-0260010
-
-"
-
-0260020
-
-"
-"
-Difenoconazol
-
-0700000
-0800000
-0110000
-
-"
-"
-"
-"
-
-0120000
-0130000
-0140000
-0151000
-
-"
-"
-
-0152000
-0153000
-
-"
-
-0154000
-
-"
-"
-
-0160000
 0210000
 
-Hartschalenobst
-Kernobst
-Steinobst
-Tafel- und Keltertrauben
-Erdbeeren
-Strauchbeeren
-(Rubus-Arten)
-Andere Beeren und
-Kleinobst
-Sonstige Früchte
-Wurzel- und Knollengemüse
-
-5
-
-0.003
-
-6
-Bemerkungen
-
 "
-
-bezogen auf essfertige Zubereitung
-"
-
-0.5
-0.2
-0.1
-0.1
-0.5
-0.1
-
-0.1
-0.1
-0.1
-0.05
-0.05
-Anhang der
-Verordnung (EU)
-Nr. 765/2010
-"
-"
-"
-"
-0.2
-Anhang der
-Verordnung (EU)
-Nr. 765/2010
-"
-"
-"
-
-49
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Difenoconazol
 "
 "
 "
 
 0220000
-0231000
-0231010
-0231020
-
-Zwiebelgemüse
-Solanaceae
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Kürbisgewächse mit
-geniessbarer Schale
-
-0.1
-0.05
+0220020
+0220030
+0230000
 
 "
-"
-
-0231030
-0232000
-
-"
-
-0233000
-
-"
-"
-
-0234000
-0239000
-
 "
 
 0240000
-
-"
-"
-
-0243000
 0251000
 
 "
-"
 
-0251060
 0252000
 
 "
@@ -8237,11 +8353,6 @@ geniessbarer Schale
 0255000
 0256000
 
-Weinblätter
-Brunnenkresse
-Treibzichorien
-Küchenkräuter frisch
-
 "
 
 0260000
@@ -8250,133 +8361,9 @@ Küchenkräuter frisch
 "
 "
 "
-"
-"
-"
-"
 
-0270010
-0270020
-0270030
-0270050
-0270060
-0270070
-0270080
-0270090
-
-Hülsengemüse
-(frisch)
-Spargel
-Kardonen
-Stangensellerie
-Artischocken
-Lauch
-Rhabarber
-Bambussprossen
-Palmherzen
-
-50
-
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Zuckermais
-Sonstiges Fruchtgemüse
-Kohlgemüse
-Blattkohle
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Rauke
-Spinat und
-verwandte Arten
-
-5
-
-6
-Bemerkungen
-
-übrige
-2
-
-0.5
-0.4
-Anhang der
-Verordnung (EU)
-Nr. 765/2010
-"
-"
-"
-0.5
-
-ausgenommen
-Blattkohle
-2
-
-1
-
-übrige
-
-2
-Anhang der
-Verordnung (EU)
-Nr. 765/2010
-"
-"
-1
-Anhang der
-Verordnung (EU)
-Nr. 765/2010
-"
-0.05
-0.3
-0.5
-0.05
-0.5
-0.3
-0.05
-0.05
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Difenoconazol
-
-0270990
-
-übrige «Stängelgemüse»
-Speisepilze
-
-0.05
-
-"
-
+0270000
 0280000
-
-"
-"
-
 0290000
 0300000
 
@@ -8390,510 +8377,80 @@ Speisepilze
 0500000
 0600000
 
-"
-"
-"
-Diflubenzuron
-
-0700000
-0800000
-0900000
-0130000
-
-"
-"
-"
-"
-"
-"
-"
-"
-Diflufenican
-
-0140000
-0153030
-0240000
-
-Dimefuron
-"
-"
-Dimethachlor
-Dimethenamid-P
-Dimethipin
-
-0500000
-0700000
-0800000
-1020010
-
-0260030
-0260040
-0401060
-
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Zwiebeln
+Schalotten
+Fruchtgemüse
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Spinat und
+verwandte Arten
+Weinblätter
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
 Seetang
 Hülsenfrüchte
 getrocknet
-Ölsaaten und Ölfrüchte
+Ölsaaten und
+Ölfrüchte
 Getreide
 Tee, Kaffee, Kräutertees und Kakao
-Hopfen
-Gewürze
-Zuckerpflanzen
-Kernobst
-Steinobst
-Himbeeren
-Kohlgemüse
-Champignons
-Getreide
-Hopfen
-Gewürze
-Milch
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Rapssamen
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
 
 5
+
+0.05
+0.05
+0.003
+0.003
 
 6
 Bemerkungen
 
-Anhang der
-Verordnung (EU)
-Nr. 765/2010
 "
 "
-"
-"
+bezogen auf essfertige Zubereitung
 "
 
-1
-1
-1
-0.5
-1
-0.05
-0.05
-0.2
-0.05
-
-"
-"
-"
-inkl. 4-Chlorphenylharnstoff und 2,6Difluorobenzoesäure
-"
-"
-"
-"
-"
-"
-"
-"
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-
+"
 0.05
-0.05
-0.05
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-
-51
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Dimethoat
-
-0100000
-
-Obst
-
-0.02
-
-"
-
-0120000
-
-Hartschalenobst
-
-0.05
-
-"
-"
-
-0140020
-0150000
-
-Kirschen
-Beeren und Kleinobst
-
-0.5
-
-"
-
-0161030
-
-Tafeloliven
-
-"
-
-0200000
-
-Gemüse
-
-0.02
-
-"
-
-0213030
-
-Knollensellerie
-
 0.1
-
-"
-"
-
-0220040
-0300000
-
-"
-"
-
-0401000
-0402000
-
-Frühlingszwiebeln
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Ölfrüchte
-
-übriges; Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-"
-ausgenommen Tafelund Keltertrauben;
-Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-übriges; Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-"
-"
-
-"
-
-0402010
-
-Oliven für die
-Gewinnung von Öl
-
-"
-
-0500000
-
-Getreide
-
-0.02
-
-"
-
-0500070
-
-Roggen
-
-0.05
-
-"
-
-0500090
-
-Weizen
-
-0.05
-
-52
-
-5
-
 0.2
 
-2
+übriges
 
-2
-0.02
-0.05
-0.05
-
-2
-
-6
-
-"
-übrige; Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-übriges; Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-"
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-5
-
-6
-Bemerkungen
-
-Dimethoat
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 "
 "
 
-0610000
-0620000
-0631000
-
-Tee
-Kaffeebohnen
-Blüten «Kräutertee»
-
-0.05
-0.05
+"
+"
+"
 0.1
-
-"
-
-0631010
-
-Kamillenblüten
-
-1
-
-"
-
-0632000
-
-Blätter «Kräutertee»
-
-0.1
-
-"
-
-0632990
-
-übrige «Kräutertee/
-Blätter»
-
-1
-
-"
-
-0633000
-
-0.1
-
-"
-"
-
-0639000
-0640000
-
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 "
 "
 "
 "
-
-0650000
-0700000
-0810000
-0820000
-
-"
-"
-
-0830000
-0840000
-
-"
-"
-
-0850000
-0860000
-
-"
-
-0870000
-
-"
-
-0900000
-
-Wurzeln «Kräutertee»
-Sonstige Kräutertees
-Kakaobohnen
-(fermentiert oder
-getrocknet)
-Johannisbrot
-Hopfen
-Samen «Gewürze»
-Früchte und Beeren
-«Gewürze»
-Rinde «Gewürze»
-Wurzeln oder
-Rhizome «Gewürze»
-Knospen «Gewürze»
-Blütennarbe
-«Gewürze»
-Samenmantel
-«Gewürze»
-Zuckerpflanzen
-
-"
-"
-übrige; Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-übrige; Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-"
-
-"
-
-0900010
-
-Zuckerrüben
-
-0.05
-0.05
-
-"
-"
-
-0.05
-0.05
-5
-0.5
-
 "
 "
 "
 "
-
-0.05
-0.1
-
-"
-"
-
-0.05
-0.05
-
-"
-"
-
-0.05
-
-"
-
-0.02
-
-1
-
-übrige; Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
-Summe aus
-Dimethoat und
-Omethoat, ausgedrückt als Dimethoat
 
 53
 
@@ -8920,11 +8477,799 @@ wert
 mg/kg
 mg/kg
 
-Dimethomorph
+"
+"
+"
+Difenoconazol
+
+0700000
+0800000
+0900000
+0100000
+
+Hopfen
+Gewürze
+Zuckerpflanzen
+Obst
+
+"
+
+0210000
+
+"
+"
+"
+"
+
+0220000
+0231000
+0231010
+0231020
+
+"
+"
+
+0231030
+0232000
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Solanaceae
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+
+"
+
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+
+0240000
+
+"
+"
+"
+
+0241010
+0243000
+0251000
+
+"
+
+0251020
+
+"
+"
+
+0251060
+0252000
+
+"
+"
+"
+"
+
+0253000
+0254000
+0255000
+0256000
+
+54
+
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+Brokkoli
+Blattkohle
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Salat, Lactuca
+sativa L.
+Rauke
+Spinat und
+verwandte Arten
+Weinblätter
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+0.1
+0.05
+
+übrige
+2
+
+0.5
+0.4
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+"
+"
+0.5
+
+ausgenommen
+Blattkohle, Brokkoli
+
+1
+2
+1
+
+übrige
+
+3
+2
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+"
+1
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0260000
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0270010
+0270020
+0270030
+0270050
+0270060
+0270070
+0270080
+0270090
+0270990
+
+"
+
+0280000
+
+Hülsengemüse
+(frisch)
+Spargel
+Kardonen
+Stangensellerie
+Artischocken
+Lauch
+Rhabarber
+Bambussprossen
+Palmherzen
+übrige «Stängelgemüse»
+Speisepilze
+
+"
+"
+
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+0700000
+0800000
+0900000
+0110000
+
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Zitrusfrüchte
+
+"
+"
+"
+
+0120000
+0130000
+0140000
+
+Hartschalenobst
+Kernobst
+Steinobst
+
+"
+
+0150000
+
+Beeren und Kleinobst
+
+"
+"
+"
+
+0160000
+0200000
+0300000
+
+"
+
+0400000
+
+Sonstige Früchte
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+
+"
+"
+"
+Diflubenzuron
+
+5
+
+6
+Bemerkungen
+
+"
+0.05
+4
+0.5
+0.15
+0.5
+0.3
+0.05
+0.05
+0.05
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+"
+"
+"
+"
+
+1
+
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+inkl. 4-Chlorphenylharnstoff und 2,6Difluorobenzoesäure
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+
+55
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+1000000
 
 0110000
 
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Erzeugnisse tierischen Ursprungs –
+Landtiere
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Erbsen frisch,
+mit Hülsen
+Erbsen frisch,
+ohne Hülsen
+Rapssamen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 Zitrusfrüchte
+
+"
+"
+"
+
+0120000
+0130000
+0140000
+
+Hartschalenobst
+Kernobst
+Steinobst
+
+"
+
+0140020
+
+Kirschen
+
+Diflufenican
+Dimefuron
+"
+"
+Dimethachlor
+
+0260030
+0260040
+0401060
+
+Dimethenamid-P
+Dimethipin
+Dimethoat
+
+56
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+0.05
+0.05
+0.05
+
+0.02
+
+0.2
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 1097/2009
+(Änderung von
+Anhang II) und
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+übriges; Summe aus
+Dimethoat und
+Omethoat, ausgedrückt als Dimethoat
+Summe aus Dimethoat und
+Omethoat, ausgedrückt als Dimethoat
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+5
+
+Bemerkungen
+
+"
+
+0150000
+
+Beeren und Kleinobst
+
+0.5
+
+"
+
+0151000
+
+Tafel- und Keltertrauben
+
+"
+
+0160000
+
+Sonstige Früchte
+
+"
+
+0161030
+
+Tafeloliven
+
+"
+
+0210000
+
+Wurzel- und Knollengemüse
+
+"
+
+0220000
+
+Zwiebelgemüse
+
+"
+
+0220040
+
+Frühlingszwiebeln
+
+ausgenommen Tafelund Keltertrauben;
+Summe aus
+Dimethoat und
+Omethoat, ausgedrückt als Dimethoat
+Anhang der
+Verordnung (EG)
+Nr. 1097/2009
+(Änderung von
+Anhang II) und
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+(Änderung von
+Anhang IIIB)
+ausgenommen
+Tafeloliven; Summe
+aus Dimethoat und
+Omethoat, ausgedrückt als Dimethoat
+Summe aus
+Dimethoat und
+Omethoat, ausgedrückt als Dimethoat
+Anhang der
+Verordnung (EG)
+Nr. 1097/2009
+(Änderung von
+Anhang II) und
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+(Änderung von
+Anhang IIIB)
+ausgenommen
+Frühlingszwiebeln;
+Summe aus
+Dimethoat und
+Omethoat, ausgedrückt als Dimethoat
+Summe aus
+Dimethoat und
+Omethoat, ausgedrückt als Dimethoat
+
+0.02
+
+2
+
+0.02
+
+2
+
+6
+
+57
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0230000
+
+Fruchtgemüse
+
+"
+"
+
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+"
+
+0401000
+0402000
+
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten
+Ölfrüchte
+
+"
+
+0402010
+
+Oliven für die
+Gewinnung von Öl
+
+"
+
+0500000
+
+Getreide
+
+"
+
+0600000
+
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Zitrusfrüchte
+
+"
+"
+"
+Dimethomorph
+
+58
+
+0700000
+0800000
+0900000
+0110000
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EG)
+Nr. 1097/2009
+(Änderung von
+Anhang II) und
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+"
+"
+"
+
+0.05
+
+2
+
+"
+übrige; Summe aus
+Dimethoat und
+Omethoat, ausgedrückt als Dimethoat
+Summe aus
+Dimethoat und
+Omethoat, ausgedrückt als Dimethoat
+Anhang der
+Verordnung (EG)
+Nr. 1097/2009
+(Änderung von
+Anhang II) und
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
 
 "
 "
@@ -8996,11 +9341,32 @@ Erdbeeren
 
 "
 "
+"
 
 0252010
 0252020
+0253000
 
-54
+Fruchtgemüse
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Spinat und
+verwandte Arten
+Spinat
+Portulak
+Weinblätter
+
+"
+"
+
+0254000
+0255000
+
+Brunnenkresse
+Chicorée
 
 Strauchbeeren
 (Rubus-Arten)
@@ -9017,24 +9383,12 @@ Rettich
 Kohlrüben
 Weisse Rüben
 Zwiebelgemüse
-Fruchtgemüse
-Kohlgemüse
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Spinat und verwandte Arten
-Spinat
-Portulak
 
 5
 
 6
 Bemerkungen
 
-Anhang der
-Verordnung (EU)
-Nr. 750/2010
 "
 "
 "
@@ -9045,14 +9399,14 @@ Nr. 750/2010
 
 Anhang der
 Verordnung (EU)
-Nr. 750/2010
+Nr. 978/2011
 ausgenommen
 Brombeeren
 
 0.2
 Anhang der
 Verordnung (EU)
-Nr. 750/2010
+Nr. 978/2011
 "
 "
 "
@@ -9066,188 +9420,24 @@ Nr. 750/2010
 0.2
 Anhang der
 Verordnung (EU)
-Nr. 750/2010
+Nr. 978/2011
 "
 "
 "
 
 0.05
-0.2
-1
 
 übriges
 
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
+0.2
 1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Dimethomorph
-
-0253000
-
-Weinblätter
-
-"
-"
-"
-"
-
-0254000
-0255000
-0256000
-0260000
-
-"
-"
-"
-"
-
-0270000
-0280000
-0290000
-0300000
-
-"
-
-0400000
-
-"
-"
-
-0500000
-0600000
-
-Brunnenkresse
-Treibzichorien
-Küchenkräuter frisch
-Hülsengemüse
-(frisch)
-Stängelgemüse
-Speisepilze
-Seetang
-Hülsenfrüchte
-getrocknet
-Ölsaaten und
-Ölfrüchte
-Getreide
-Tee, Kaffee, Kräutertees und Kakao
-Hopfen
-Gewürze
-Zuckerpflanzen
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Hopfen
-Gewürze
-Obst
-Gurken
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-"
-"
-"
-Dimoxystrobin
-
-0700000
-0800000
-0900000
-
-Diniconazol
-"
-Dinocap
-"
-"
-"
-Dinoseb
-
-0700000
-0800000
-0100000
-0232010
-0700000
-0800000
-
-Dinoterb
-Dioxathion
-Diphenylamin
-
-5
-
-6
-Bemerkungen
-
 Anhang der
 Verordnung (EU)
-Nr. 750/2010
+Nr. 978/2011
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-0.05
-0.05
-0.05
-0.05
-0.1
-0.1
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
 
-55
+59
 
 817.021.23
 
@@ -9272,15 +9462,89 @@ wert
 mg/kg
 mg/kg
 
-Bemerkungen
+"
+"
 
+0256000
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Küchenkräuter frisch
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Hopfen
+Gewürze
+Obst
+Keltertrauben
+
+"
+"
+"
+Dimoxystrobin
+
+0700000
+0800000
+0900000
+
+Diniconazol
+"
+Dinocap
+"
+
+0700000
+0800000
+0100000
+0151020
+
+"
+"
+"
+Dinoseb
+
+0232010
+0700000
+0800000
+
+Dinoterb
+Dioxathion
+Diphenylamin
 Diquat
 
 0100000
-
-Obst
-
-0.05
 
 "
 "
@@ -9288,22 +9552,112 @@ Obst
 0200000
 0300000
 
+60
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+0.05
+0.05
+0.05
+s. auch Meptyldinocap
+
+Gurken
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+
+0.05
+0.1
+0.1
+
+Gemüse
+Hülsenfrüchte
+getrocknet
+
 0.05
 0.2
+
+0.05
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+als Diquat-Kation
+angegeben
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
 
 "
 
 0401000
 
-Gemüse
-Hülsenfrüchte
-getrocknet
 Ölsaaten
 
-als Diquat-Kation
-angegeben
-"
-"
+0.1
 
 "
 
@@ -9357,67 +9711,6 @@ pflanzliche Lebensmittel
 0.05
 0.02
 
-"
-"
-"
-"
-"
-"
-"
-Disulfoton
-
-"
-"
-"
-"
-"
-"
-
-5
-
-0.1
-5
-
-0.2
-
-"
-
-Säuglingsanfangsund Folgenahrung
-
-0.003
-
-"
-
-Getreidebeikost und
-andere Beikost für
-Säuglinge und
-Kleinkinder
-Kernobst
-Kirschen
-Pflaumen
-Tafel- und Keltertrauben
-
-0.003
-
-Dithianon
-"
-"
-"
-
-56
-
-0130000
-0140020
-0140040
-0151000
-
-0.6
-3
-3
-1.5
-
-6
-
 übrige; als DiquatKation angegeben
 als Diquat-Kation
 angegeben
@@ -9439,15 +9732,93 @@ berechnet als Disulfoton
 übrige; inkl.
 O-Analog, Sulfoxid
 und Sulfon, berechnet als Disulfoton
-bezogen auf essfertige Zubereitung;
-inkl. O-Analog,
-Sulfoxid und Sulfon,
-berechnet als Disulfoton
+bezogen auf essfertige Zubereitung; inkl.
+O-Analog, Sulfoxid
+und Sulfon, berechnet als Disulfoton
 "
+
+"
+"
+"
+"
+"
+"
+"
+Disulfoton
+
+"
+"
+"
+"
+"
+"
+
+5
+
+5
+
+0.2
+
+"
+
+Säuglingsanfangsund Folgenahrung
+
+0.003
+
+"
+
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+Hartschalenobst
+
+0.003
+
+Dithianon
+"
+"
+"
+"
+"
+"
+"
+
+0120000
+0130000
+0140010
+0140020
+0140030
+0140040
+0140990
+0151000
+
+Kernobst
+Aprikosen
+Kirschen
+Pfirsiche
+Pflaumen
+übrige «Steinobst»
+Tafel- und Keltertrauben
+
+6
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+0.6
+0.5
+3
+0.5
+3
+2
+1.5
+
+61
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -9468,25 +9839,63 @@ wert
 mg/kg
 mg/kg
 
-Dithianon
+"
 
-0154030
+0152000
 
-Johannisbeeren (rot,
-schwarz und weiss)
-Stachelbeeren
-Hopfen
-Gewürze
-Obst
+Erdbeeren
 
 "
-0154040
+
+0153000
+
+"
+
+0154000
+
+"
+"
+"
+
+0160000
+0200000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Obst
+
 "
 0700000
 "
 0800000
-Dithiocarbamate
+"
+0900000
 0100000
+Dithiocarbamate
 (Dimethyl-, Ethylenbis-, Propylen-bis-)
 "
 0110000
@@ -9515,17 +9924,11 @@ Dithiocarbamate
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
 0154040
+
+62
+
 0163020
 0163030
 0163040
@@ -9535,21 +9938,6 @@ Dithiocarbamate
 0213020
 0213030
 0213040
-0213060
-0213070
-0213080
-0213090
-0220010
-0220020
-0220030
-0231010
-0231020
-
-"
-"
-
-0231030
-0231040
 
 Zitrusfrüchte
 Walnüsse
@@ -9570,32 +9958,29 @@ Randen
 Karotten
 Knollensellerie
 Meerrettich
-Pastinaken
-Petersilienwurzel
-Rettich
-Schwarzwurzeln
-Knoblauch
-Zwiebeln
-Schalotten
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Okra, Griechische
-Hörnchen
 
 5
 
 6
 Bemerkungen
 
-3
-3
-100
-0.01
-0.05
-
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 übriges; als CS2
+
+0.05
 5
 
 5
@@ -9627,17 +10012,6 @@ als CS2
 0.2
 0.3
 0.2
-0.2
-0.2
-2
-0.2
-0.5
-1
-1
-3
-5
-3
-0.5
 
 "
 "
@@ -9650,23 +10024,10 @@ als CS2
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-57
 
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
@@ -9687,41 +10048,48 @@ wert
 mg/kg
 mg/kg
 
-Kürbisgewächse mit
-geniessbarer Schale
-
-2
-
+"
+"
+"
+"
+"
+"
+"
+"
 "
 
-Kürbisgewächse mit
-ungeniessbarer
-Schale
-Kohlgemüse
-Brokkoli
-Blumenkohl
-Rosenkohl
-Kopfkohl
-Blattkohle
+0213060
+0213070
+0213080
+0213090
+0220010
+0220020
+0220030
+0231010
+0231020
 
-1
-
-"
-
+0.2
+0.2
 2
-1
-
-0.1
-0.1
-0.1
+0.2
 0.5
-0.05
+1
+1
 
-Dithiocarbamate
-0232000
-(Dimethyl-, Ethylenbis-, Propylen-bis-)
 "
+"
+
+0231030
+0231040
+
+"
+
+0232000
+
+"
+
 0233000
+
 "
 "
 "
@@ -9735,6 +10103,31 @@ Dithiocarbamate
 0242010
 0242020
 0243000
+
+Pastinaken
+Petersilienwurzel
+Rettich
+Schwarzwurzeln
+Knoblauch
+Zwiebeln
+Schalotten
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Okra, Griechische
+Hörnchen
+Kürbisgewächse mit
+geniessbarer Schale
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Kohlgemüse
+Brokkoli
+Blumenkohl
+Rosenkohl
+Kopfkohl
+Blattkohle
 
 "
 "
@@ -9768,26 +10161,6 @@ Dithiocarbamate
 
 0260040
 
-"
-"
-"
-"
-"
-
-0270010
-0270030
-0270060
-0270070
-0300000
-
-"
-"
-"
-
-0300010
-0300030
-0401000
-
 Grünkohl
 Kohlrabi
 Kopfsalat und
@@ -9796,7 +10169,7 @@ einschliesslich
 Brassicaceen
 Spinat
 Brunnenkresse
-Treibzichorien
+Chicorée
 Küchenkräuter frisch
 Bohnen frisch,
 mit Hülsen
@@ -9806,28 +10179,38 @@ Erbsen frisch,
 mit Hülsen
 Erbsen frisch,
 ohne Hülsen
-Spargel
-Stangensellerie
-Lauch
-Rhabarber
-Hülsenfrüchte
-getrocknet
-Bohnen getrocknet
-Erbsen getrocknet
-Ölsaaten
-
-"
-"
-
-0401060
-0500000
-
-Rapssamen
-Getreide
-
-58
 
 5
+
+3
+5
+3
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0.5
+
+"
+"
+
+2
+
+"
+
+1
+
+"
 
 1
 1
@@ -9835,15 +10218,13 @@ Getreide
 2
 3
 0.5
-
+2
+1
 5
 
 2
 0.3
 0.5
-
-6
-Bemerkungen
 
 übrige; als CS2
 als CS2
@@ -9878,878 +10259,6 @@ als CS2
 
 5
 
-0.5
-0.5
-3
-0.5
-0.05
-
-"
-"
-"
-"
-übrige; als CS2
-als CS2
-"
-ausgenommen
-Rapssamen; als CS2
-als CS2
-übriges; als CS2
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Gerste
-
-2
-
-als CS2
-
-2
-1
-1
-0.1
-25
-25
-0.05
-0.05
-0.05
-
-"
-"
-"
-"
-"
-"
-
-Dodecadienol,
-0130010
-(E,E)-8,10Dodecadienylacetat, 0151000
-E-7,Z-9Dodecenylacetat,
-0151000
-Z-9Dodin
-0100000
-
-Hafer
-Roggen
-Weizen
-Tee
-Hopfen
-Gewürze
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Spargel
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Äpfel
-Tafel- und Keltertrauben
-Tafel- und Keltertrauben
-Obst
-
-0.01
-
-0.2
-
-"
-"
-"
-"
-"
-Emamectinbenzoat
-
-0130000
-0140000
-0200000
-0700000
-0800000
-0130000
-
-Kernobst
-Steinobst
-Gemüse
-Hopfen
-Gewürze
-Kernobst
-
-1
-1
-0.2
-0.2
-0.2
-0.02
-
-Endosulfan
-
-0100000
-
-Obst
-
-0.05
-
-Dithiocarbamate
-0500010
-(Dimethyl-, Ethylenbis-, Propylen-bis-)
-"
-0500050
-"
-0500070
-"
-0500090
-"
-0610000
-"
-0700000
-"
-0800000
-Diuron
-0130000
-"
-0140000
-"
-0150000
-"
-"
-"
-DNOC
-
-0270010
-0700000
-0800000
-
-5
-
-6
-
-1
-0.5
-0.1
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.05
-
-0.01
-ausgenommen
-Kernobst, Steinobst
-
-Emamectinbenzoat
-B1a, ausgedrückt als
-Emamectin
-übriges; Summe aus
-Alpha- und BetaIsomeren und
-Endosulfansulfat,
-ausgedrückt als
-Endosulfan
-
-59
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Endosulfan
-
-0120000
-
-Hartschalenobst
-
-0.1
-
-"
-
-0130000
-
-Kernobst
-
-0.1
-
-"
-
-0130020
-
-Birnen
-
-0.3
-
-"
-"
-
-0140000
-0150000
-
-Steinobst
-Beeren und Kleinobst
-
-0.1
-0.1
-
-"
-
-0151000
-
-Tafel- und Keltertrauben
-
-0.5
-
-"
-
-0200000
-
-Gemüse
-
-0.05
-
-"
-
-0231010
-
-Tomaten
-
-0.5
-
-"
-
-0231020
-
-1
-
-"
-
-0300000
-
-Gemüsepaprika
-(Peperoni)
-Hülsenfrüchte
-getrocknet
-
-Summe aus Alphaund Beta-Isomeren
-und Endosulfansulfat, ausgedrückt als
-Endosulfan
-ausgenommen
-Birnen; Summe aus
-Alpha- und BetaIsomeren und
-Endosulfansulfat,
-ausgedrückt als
-Endosulfan
-Summe aus Alphaund Beta-Isomeren
-und Endosulfansulfat, ausgedrückt als
-Endosulfan
-"
-ausgenommen Tafelund Keltertrauben;
-Summe aus Alphaund Beta-Isomeren
-und Endosulfansulfat, ausgedrückt als
-Endosulfan
-Summe aus Alphaund Beta-Isomeren
-und Endosulfansulfat, ausgedrückt als
-Endosulfan
-ausgenommen
-Gemüsepaprika,
-Tomaten; Summe
-aus Alpha- und
-Beta-Isomeren und
-Endosulfansulfat,
-ausgedrückt als
-Endosulfan
-Summe aus Alphaund Beta-Isomeren
-und Endosulfansulfat, ausgedrückt als
-Endosulfan
-"
-
-60
-
-0.05
-
-5
-
-6
-
-"
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Endosulfan
-
-0401000
-
-Ölsaaten
-
-0.1
-
-"
-
-0401070
-
-Sojabohnen
-
-0.5
-
-"
-"
-"
-"
-"
-"
-
-0401090
-0500000
-0610000
-0700000
-0810000
-0820000
-
-"
-"
-
-0830000
-0840000
-
-"
-"
-
-0850000
-0860000
-
-"
-
-0870000
-
-Baumwollsamen
-Getreide
-Tee
-Hopfen
-Samen «Gewürze»
-Früchte und Beeren
-«Gewürze»
-Rinde «Gewürze»
-Wurzeln oder
-Rhizome «Gewürze»
-Knospen «Gewürze»
-Blütennarbe
-«Gewürze»
-Samenmantel
-«Gewürze»
-Säuglingsanfangsund Folgenahrung
-Getreidebeikost und
-andere Beikost für
-Säuglinge und
-Kleinkinder
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Randen
-Getreide
-Gerste
-Hafer
-Roggen
-Weizen
-Hopfen
-Gewürze
-
-ausgenommen
-Baumwollsamen,
-Sojabohnen; Summe
-aus Alpha- und
-Beta-Isomeren und
-Endosulfansulfat,
-ausgedrückt als
-Endosulfan
-Summe aus Alphaund Beta-Isomeren
-und Endosulfansulfat, ausgedrückt als
-Endosulfan
-"
-"
-"
-"
-"
-"
-
-Endrin
-"
-
-"
-Epoxiconazol
-"
-"
-"
-"
-"
-"
-"
-
-0213010
-0500000
-0500010
-0500050
-0500070
-0500090
-0700000
-0800000
-
-5
-
-5
-0.05
-30
-0.1
-1
-5
-
-6
-
-0.1
-0.5
-
-"
-"
-
-0.1
-0.1
-
-"
-"
-
-0.1
-
-"
-0.003
-0.003
-
-bezogen auf essfertige Zubereitung
-"
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.05
-0.1
-1
-1
-0.2
-0.2
-0.1
-0.1
-
-übriges
-
-61
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Epoxiconazol
-EPTC (Eptam)
-"
-Ethalfluralin
-"
-Ethephon
-"
-"
-"
-"
-"
-"
-
-0900010
-0700000
-0800000
-0700000
-0800000
-0100000
-0120000
-0130010
-0140020
-0151010
-0151020
-0154030
-
-Zuckerrüben
-Hopfen
-Gewürze
-Hopfen
-Gewürze
-Obst
-Hartschalenobst
-Äpfel
-Kirschen
-Tafeltrauben
-Keltertrauben
-Johannisbeeren (rot,
-schwarz und weiss)
-Ananas
-Gemüse
-
-0.05
-0.05
-0.05
-0.02
-0.02
-0.05
-0.1
-0.5
-3
-0.05
-1
-0.05
-
-1
-0.05
-
-"
-"
-
-0163080
-0200000
-
-"
-"
-
-0231010
-0231020
-
-"
-
-0300000
-
-"
-
-0401000
-
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-
-"
-"
-
-0401090
-0500000
-
-Baumwollsamen
-Getreide
-
-2
-0.05
-
-"
-"
-"
-"
-"
-"
-Ethion
-"
-
-0500010
-0500070
-0500090
-0610000
-0700000
-0800000
-0100000
-0200000
-
-Gerste
-Roggen
-Weizen
-Tee
-Hopfen
-Gewürze
-Obst
-Gemüse
-
-0.5
-0.5
-0.2
-0.1
-0.1
-0.1
-0.01
-0.01
-
-"
-"
-"
-
-0256040
-0270030
-0300000
-
-Petersilie
-Stangensellerie
-Hülsenfrüchte
-getrocknet
-
-0.1
-0.01
-
-62
-
-5
-
-6
-Bemerkungen
-
-übriges
-
-0.5
-0.05
-
-ausgenommen
-Gemüsepaprika,
-Tomaten
-
-0.05
-0.1
-
-ausgenommen
-Baumwollsamen
-ausgenommen
-Gerste, Roggen,
-Weizen
-
-ausgenommen
-Petersilie, Stangensellerie
-2
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Ethion
-"
-"
-"
-"
-"
-
-0401000
-0500000
-0610000
-0700000
-0810000
-0820000
-
-0.02
-0.01
-
-"
-"
-
-0830000
-0840000
-
-"
-"
-
-0850000
-0860000
-
-"
-
-0870000
-
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Samen «Gewürze»
-Früchte und Beeren
-«Gewürze»
-Rinde «Gewürze»
-Wurzeln oder
-Rhizome «Gewürze»
-Knospen «Gewürze»
-Blütennarbe
-«Gewürze»
-Samenmantel
-«Gewürze»
-
-Ethirimol
-Ethofumesat
-
-5
-
-6
-Bemerkungen
-
-3
-0.02
-3
-5
-0.02
-0.3
-0.02
-0.02
-0.02
-
-0100000
-
-Obst
-
-0.05
-
-"
-
-0200000
-
-Gemüse
-
-0.05
-
-"
-
-0213010
-
-Randen
-
-0.1
-
-"
-"
-"
-
-0252010
-0256000
-0300000
-
-Spinat
-Küchenkräuter frisch
-Hülsenfrüchte
-getrocknet
-
-0.1
-1
-0.05
-
-s. Bupirimat
-Summe von Ethofumesat und 2,3dihydro-3,3dimethyl-2-oxobenzofuran-5-ylMethan-sulphonat,
-ausgedrückt als
-Ethofumesat
-ausgenommen
-Küchenkräuter,
-Randen, Spinat;
-Summe von Ethofumesat und 2,3dihydro-3,3dimethyl-2-oxobenzofuran-5-ylMethan-sulphonat,
-ausgedrückt als
-Ethofumesat
-Summe von Ethofumesat und 2,3dihydro-3,3dimethyl-2-oxobenzofuran-5-ylMethan-sulphonat,
-ausgedrückt als
-Ethofumesat
-"
-"
-"
-
 63
 
 817.021.23
@@ -10777,27 +10286,586 @@ mg/kg
 
 Bemerkungen
 
-Ethofumesat
 "
 "
 "
 "
 "
-Ethoprophos
 
+0270010
+0270030
+0270060
+0270070
+0300000
+
+0.5
+0.5
+
+"
+"
+"
+"
+übrige; als CS2
+
+"
+"
+"
+
+0300010
+0300030
 0401000
+
+Spargel
+Stangensellerie
+Lauch
+Rhabarber
+Hülsenfrüchte
+getrocknet
+Bohnen getrocknet
+Erbsen getrocknet
+Ölsaaten
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Diuron
+
+0401060
 0500000
+0500010
+0500050
+0500070
+0500090
 0610000
 0700000
 0800000
-0900010
+0100000
 
-Ölsaaten
+Rapssamen
 Getreide
+Gerste
+Hafer
+Roggen
+Weizen
 Tee
 Hopfen
 Gewürze
-Zuckerrüben
+Obst
+
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+
+0270010
+0280000
+
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Spargel
+Speisepilze
+
+"
+"
+
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+
+0700000
+
+64
+
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+
+5
+
+3
+0.5
+0.05
+0.1
+0.1
+0.1
+0.5
+0.05
+2
+2
+1
+1
+0.1
+25
+25
+
+6
+
+als CS2
+"
+ausgenommen
+Rapssamen; als CS2
+als CS2
+übriges; als CS2
+als CS2
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+
+1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+5
+
+"
+"
+DNOC
+
+0800000
+0900000
+
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Äpfel
+
+6
+Bemerkungen
+
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+
+0130010
+Dodecadienol,
+(E,E)-8,10Dodecadienylacetat, 0151000
+E-7,Z-9Dodecenylacetat,
+0151000
+Z-9Dodin
+0100000
+
+0.05
+
+Tafel- und Keltertrauben
+Tafel- und Keltertrauben
+Obst
+
+0.2
+
+"
+"
+"
+"
+"
+Emamectinbenzoat
+
+0130000
+0140000
+0200000
+0700000
+0800000
+0130000
+
+Kernobst
+Steinobst
+Gemüse
+Hopfen
+Gewürze
+Kernobst
+
+1
+1
+0.2
+0.2
+0.2
+0.02
+
+Endosulfan
+
+0100000
+
+Obst
+
+0.05
+
+"
+
+0120000
+
+Hartschalenobst
+
+0.1
+
+"
+
+0130000
+
+Kernobst
+
+0.1
+
+"
+
+0130020
+
+Birnen
+
+0.3
+
+"
+
+0140000
+
+Steinobst
+
+0.1
+
+0.01
+0.01
+ausgenommen
+Kernobst, Steinobst
+
+Emamectinbenzoat
+B1a, ausgedrückt als
+Emamectin
+übriges; Summe aus
+Alpha- und BetaIsomeren und
+Endosulfansulfat,
+ausgedrückt als
+Endosulfan
+Summe aus Alphaund Beta-Isomeren
+und Endosulfansulfat, ausgedrückt als
+Endosulfan
+ausgenommen
+Birnen; Summe aus
+Alpha- und BetaIsomeren und
+Endosulfansulfat,
+ausgedrückt als
+Endosulfan
+Summe aus Alphaund Beta-Isomeren
+und Endosulfansulfat, ausgedrückt als
+Endosulfan
+"
+
+65
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+"
+
+0150000
+
+Beeren und Kleinobst
+
+0.1
+
+"
+
+0151000
+
+Tafel- und Keltertrauben
+
+0.5
+
+"
+
+0200000
+
+Gemüse
+
+0.05
+
+"
+
+0231010
+
+Tomaten
+
+0.5
+
+"
+
+0231020
+
+1
+
+"
+
+0300000
+
+0.05
+
+"
+
+0401000
+
+Gemüsepaprika
+(Peperoni)
+Hülsenfrüchte
+getrocknet
+Ölsaaten
+
+ausgenommen Tafelund Keltertrauben;
+Summe aus Alphaund Beta-Isomeren
+und Endosulfansulfat, ausgedrückt als
+Endosulfan
+Summe aus Alphaund Beta-Isomeren
+und Endosulfansulfat, ausgedrückt als
+Endosulfan
+ausgenommen
+Gemüsepaprika,
+Tomaten; Summe
+aus Alpha- und
+Beta-Isomeren und
+Endosulfansulfat,
+ausgedrückt als
+Endosulfan
+Summe aus Alphaund Beta-Isomeren
+und Endosulfansulfat, ausgedrückt als
+Endosulfan
+"
+
+"
+
+0401070
+
+Sojabohnen
+
+0.5
+
+"
+"
+"
+"
+"
+"
+
+0401090
+0500000
+0610000
+0700000
+0810000
+0820000
+
+Baumwollsamen
+Getreide
+Tee
+Hopfen
+Samen «Gewürze»
+Früchte und Beeren
+«Gewürze»
+
+66
+
+5
+
+"
+
+0.1
+
+5
+0.05
+30
+0.1
+1
+5
+
+6
+
+ausgenommen
+Baumwollsamen,
+Sojabohnen; Summe
+aus Alpha- und
+Beta-Isomeren und
+Endosulfansulfat,
+ausgedrückt als
+Endosulfan
+Summe aus Alphaund Beta-Isomeren
+und Endosulfansulfat, ausgedrückt als
+Endosulfan
+"
+"
+"
+"
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+
+0830000
+0840000
+
+0.1
+0.5
+
+"
+"
+
+"
+"
+
+0850000
+0860000
+
+0.1
+0.1
+
+"
+"
+
+"
+
+0870000
+
+0.1
+
+"
+
+0700000
+0800000
+0700000
+0800000
+0110000
+
+Rinde «Gewürze»
+Wurzeln oder
+Rhizome «Gewürze»
+Knospen «Gewürze»
+Blütennarbe
+«Gewürze»
+Samenmantel
+«Gewürze»
 Säuglingsanfangsund Folgenahrung
 Getreidebeikost und
 andere Beikost für
@@ -10809,28 +10877,481 @@ von Spalte 6
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
+Hopfen
+Gewürze
+Hopfen
+Gewürze
+Zitrusfrüchte
+
+"
+"
+"
+"
+
+0120000
+0130000
+0130010
+0140000
+
+Hartschalenobst
+Kernobst
+Äpfel
+Steinobst
+
+"
+"
+"
+"
+
+0140020
+0151010
+0151020
+0152000
+
+Kirschen
+Tafeltrauben
+Keltertrauben
+Erdbeeren
+
+"
+
+0153000
+
+"
+
+0154000
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+
+Endrin
+"
+
+"
+Epoxiconazol
+EPTC (Eptam)
+"
+Ethalfluralin
+"
+Ethephon
+
+5
+
+0.003
+0.003
+
+6
+Bemerkungen
+
+bezogen auf essfertige Zubereitung
+"
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+0.05
+0.05
+0.02
+0.02
+Anhang der
+Verordnung (EU)
+Nr. 559/2011
+"
+ausgenommen Äpfel
+
+0.05
+0.6
+0.05
+
+ausgenommen
+Kirschen
+3
+
+0.05
+1
+Anhang der
+Verordnung (EU)
+Nr. 559/2011
+"
+0.05
+
+ausgenommen
+Heidelbeeren
+(Vaccinium
+vaccinium)
+
+67
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0160000
+
+Sonstige Früchte
+
+"
+
+0210000
+
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+1000000
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Erzeugnisse tierischen Ursprungs –
+Landtiere
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
+
+Ethion
+Ethirimol
+Ethofumesat
+
+0100000
+
 Obst
 
-0.1
-0.05
-0.1
-0.1
-0.5
-0.1
+"
+
+0210000
 
 "
 "
 "
+"
+
+0220000
+0230000
+0240000
+0251000
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+
+68
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EU)
+Nr. 559/2011
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 310/2011
+s. Bupirimat
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
+"
+"
+"
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+"
+
+0252000
+
+Spinat und
+verwandte Arten
+
+0.05
+
+"
+
+0252010
+
+Spinat
+
+0.1
+
+"
+"
+
+0252020
+0253000
+
+Portulak
+Weinblätter
+
+1
+
+"
+"
+"
+"
+
+0254000
+0255000
+0256000
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Säuglingsanfangsund Folgenahrung
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+
+übriges; Summe von
+Ethofumesat und
+2,3-dihydro-3,3dimethyl-2-oxobenzofuran-5-ylMethan-sulphonat,
+ausgedrückt als
+Ethofumesat
+Summe von Ethofumesat und 2,3dihydro-3,3dimethyl-2-oxobenzofuran-5-ylMethan-sulphonat,
+ausgedrückt als
+Ethofumesat
+"
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
+"
+"
+"
+"
+
+"
+"
+"
+Ethoprophos
+"
+
+0700000
+0800000
+0900000
+
+5
+
+6
+
+"
+"
+"
+"
+"
+"
+"
+
+0.008
+0.008
+
 "
 "
 "
 bezogen auf essfertige Zubereitung
 "
 
-"
+69
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+0100000
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
 
 "
 Ethoxyquin
@@ -10846,23 +11367,10 @@ Ethylenoxid
 "
 Etofenprox
 
-0100000
-
 0200000
 0300000
-0401000
-0500000
-0610000
-0700000
-0800000
 
-Etoxazol
-Etridiazol
-Famoxadon
-
-64
-
-0100000
+0110000
 
 Gemüse
 Hülsenfrüchte
@@ -10881,13 +11389,40 @@ von Spalte 6
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-Obst
+Zitrusfrüchte
+
+0120000
+0130000
+0140000
+0151010
+0151020
+
+Hartschalenobst
+Kernobst
+Steinobst
+Tafeltrauben
+Keltertrauben
+
+0401000
+0500000
+0610000
+0700000
+0800000
+
+Etoxazol
+Etridiazol
+Famoxadon
+
+"
+"
+"
+"
+"
+
+70
 
 5
 
-0.008
-0.008
-
 0.1
 
 0.1
@@ -10898,9 +11433,11 @@ Obst
 0.2
 0.2
 
-0.02
+2
+2
 
 6
+Bemerkungen
 
 Anhang der
 Verordnung (EG)
@@ -10929,7 +11466,19 @@ Nr. 149/2008
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-ausgenommen Tafelund Keltertrauben
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 1050/2009,
+Berichtigung vom
+19.12.2009
+(Änderung von
+Anhang IIIB)
+"
+"
+"
 
 817.021.23
 
@@ -10954,146 +11503,142 @@ wert
 mg/kg
 mg/kg
 
-Famoxadon
-
-0151000
-
-2
-
-0200000
-0231010
-0231030
-0232010
-0232020
-0232030
-0233010
-0401000
-0500000
-
-Tafel- und Keltertrauben
-Gemüse
-Tomaten
-Auberginen
-Gurken
-Einlegegurken
-Zucchini
-Melonen
-Ölsaaten
-Getreide
-
-0500010
-0500030
-0500060
-0610000
-0700000
-0800000
-0100000
-
-Gerste
-Mais
-Reis
-Tee
-Hopfen
-Gewürze
-Obst
-
-0.2
-0.02
-0.02
-0.05
-0.05
-0.05
-
-Wein
-
-0.5
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Fenamidon
+5
 
 "
 
-0.02
-1
-0.2
-0.2
-0.2
-0.2
-0.3
-0.05
-0.1
+0152000
+
+Erdbeeren
 
 "
 
+0153000
+
+"
+
+0154000
+
+"
+"
+
+0160000
 0210000
 
-Wurzel- und Knollengemüse
-
+"
+"
+"
 "
 
 0220000
+0230000
+0240000
+0250000
 
+"
+
+0260000
+
+"
+"
+"
+
+0270000
+0270060
+0280000
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
 Zwiebelgemüse
-
-0.1
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Lauch
+Speisepilze
 
 "
 "
 
-0220040
-0231010
+0290000
+0300000
 
-Frühlingszwiebeln
-Tomaten
+"
 
-0.5
-0.5
+0400000
 
-5
+"
+"
 
 6
 Bemerkungen
 
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 1050/2009,
+Berichtigung vom
+19.12.2009
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+0.05
+
 übriges
-
-ausgenommen
-Gerste, Mais, Reis
-
+2
 Anhang der
-Verordnung (EU)
-Nr. 893/2010 (Änderung von Anhang II)
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
 und Anhang der
 Verordnung (EG)
-Nr. 149/2008
+Nr. 1050/2009,
+Berichtigung vom
+19.12.2009
 (Änderung von
 Anhang IIIB)
-inkl. 5-Methyl-5phenyl-3-phenylaminoimidazolidin2,4-dion
-Anhang der
-Verordnung (EU)
-Nr. 893/2010 (Änderung von Anhang II)
-und Anhang der
-Verordnung (EG)
-Nr. 149/2008
-(Änderung von
-Anhang IIIB)
-ausgenommen
-Frühlingszwiebeln
+"
+"
 
-65
+0500000
+
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+
+0.02
+
+0500010
+
+Gerste
+
+0.2
+
+"
+ausgenommen
+Gerste, Roggen,
+Weizen
+
+71
 
 817.021.23
 
@@ -11118,19 +11663,66 @@ wert
 mg/kg
 mg/kg
 
+"
+"
+"
+
+0500070
+0500090
+0600000
+
+Roggen
+Weizen
+Tee, Kaffee, Kräutertees und Kakao
+
+0.1
+0.1
+
+0700000
+0800000
+0900000
+0100000
+
+Hopfen
+Gewürze
+Zuckerpflanzen
+Obst
+
+"
+"
+"
 Fenamidon
 
+"
+
+Wein
+
+0.5
+
+"
+
+0210000
+
+Wurzel- und Knollengemüse
+
+"
+
+0220000
+
+Zwiebelgemüse
+
+0.1
+
+"
+"
+"
+
+0220040
+0231010
 0231020
 
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Okra, Griechische
-Hörnchen
-übrige «Solanaceae»
-Kürbisgewächse mit
-geniessbarer Schale
-
+0.5
+0.5
 0.02
 
 "
@@ -11140,10 +11732,91 @@ geniessbarer Schale
 0231040
 
 "
-"
 
 0231990
+
+Frühlingszwiebeln
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Okra, Griechische
+Hörnchen
+übrige «Solanaceae»
+
+72
+
+0.5
+0.02
+0.02
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 1050/2009,
+Berichtigung vom
+19.12.2009
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 893/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+inkl. 5-Methyl-5phenyl-3-phenylaminoimidazolidin2,4-dion
+Anhang der
+Verordnung (EU)
+Nr. 893/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+ausgenommen
+Frühlingszwiebeln
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
 0232000
+
+Kürbisgewächse mit
+geniessbarer Schale
 
 "
 
@@ -11173,6 +11846,19 @@ geniessbarer Schale
 0242990
 0243000
 
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Brokkoli
+Blumenkohl
+übrige «Blumenkohle»
+Rosenkohl
+Kopfkohl
+übrige «Kopfkohle»
+Blattkohle
+
 "
 "
 
@@ -11185,30 +11871,26 @@ geniessbarer Schale
 
 "
 "
+"
 
-66
+0270000
+0270060
+0280000
 
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Zuckermais
-Sonstiges Fruchtgemüse
-Brokkoli
-Blumenkohl
-übrige «Blumenkohle»
-Rosenkohl
-Kopfkohl
-übrige «Kopfkohle»
-Blattkohle
+Kohlrabi
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Lauch
+Speisepilze
 
 5
 
 6
 Bemerkungen
 
-0.5
-0.02
-0.02
 Anhang der
 Verordnung (EU)
 Nr. 893/2010 (Änderung von Anhang II)
@@ -11236,145 +11918,11 @@ Nr. 149/2008
 Anhang IIIB)
 "
 "
-
-0270000
-
-Kohlrabi
-Blattgemüse und
-Frische Kräuter
-Hülsengemüse
-(frisch)
-Stängelgemüse
-
+"
 0.02
-
-0270060
-
-Lauch
-
 0.2
 
-"
-ausgenommen
-Lauch
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Fenamidon
-
-0280000
-
-Speisepilze
-
-"
-
-0300000
-
-"
-
-0400000
-
-"
-"
-
-0500000
-0600000
-0700000
-0800000
-0900000
-0100000
-
-Hülsenfrüchte
-getrocknet
-Ölsaaten und
-Ölfrüchte
-Getreide
-Tee, Kaffee, Kräutertees und Kakao
-Hopfen
-Gewürze
-Zuckerpflanzen
-Obst
-
-0.02
-
-"
-
-0163020
-
-Bananen
-
-0.05
-
-"
-
-0200000
-
-Gemüse
-
-0.02
-
-"
-
-0231010
-
-Tomaten
-
-0.05
-
-"
-
-0231020
-
-0.05
-
-"
-"
-"
-"
-
-0231030
-0232030
-0233030
-0242010
-
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Zucchini
-Wassermelonen
-Rosenkohl
-
-"
-"
-"
-Fenamiphos
-
-5
-
-6
-Bemerkungen
-
+ausgenommen Lauch
 Anhang der
 Verordnung (EU)
 Nr. 893/2010 (Änderung von Anhang II)
@@ -11383,45 +11931,8 @@ Verordnung (EG)
 Nr. 149/2008
 (Änderung von
 Anhang IIIB)
-"
-"
-"
-"
 
-0.05
-0.05
-0.05
-0.05
-
-"
-"
-"
-ausgenommen
-Bananen; Summe
-aus Fenamiphos und
-seinem Sulfoxid und
-Sulfon, ausgedrückt
-als Fenamiphos
-Summe aus Fenamiphos und seinem
-Sulfoxid und Sulfon,
-ausgedrückt als
-Fenamiphos
-übriges; Summe aus
-Fenamiphos und
-seinem Sulfoxid und
-Sulfon, ausgedrückt
-als Fenamiphos
-Summe aus Fenamiphos und seinem
-Sulfoxid und Sulfon,
-ausgedrückt als
-Fenamiphos
-"
-"
-"
-"
-"
-
-67
+73
 
 817.021.23
 
@@ -11446,85 +11957,9 @@ wert
 mg/kg
 mg/kg
 
-Fenamiphos
+"
 
 0300000
-
-0.02
-
-"
-
-0.05
-
-"
-
-0.02
-0.05
-
-"
-"
-
-0.05
-0.05
-0.02
-0.3
-0.5
-1
-0.5
-0.3
-
-"
-"
-übriges
-
-0401000
-0500000
-0610000
-0700000
-0800000
-0110000
-
-Hülsenfrüchte
-getrocknet
-Ölsaaten und
-Ölfrüchte
-Getreide
-Tee, Kaffee, Kräutertees und Kakao
-Hopfen
-Gewürze
-Obst
-Kernobst
-Aprikosen
-Kirschen
-Pfirsiche
-Tafel- und Keltertrauben
-Erdbeeren
-Himbeeren
-Johannisbeeren (rot,
-schwarz und weiss)
-Stachelbeeren
-Bananen
-Gemüse
-Gurken
-Einlegegurken
-Zucchini
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-Zitrusfrüchte
-
-0120000
-0130000
-
-Hartschalenobst
-Kernobst
 
 "
 
@@ -11535,122 +11970,35 @@ Kernobst
 
 0500000
 0600000
-
-"
-"
-Fenarimol
-"
-"
-"
-"
-"
-
 0700000
 0800000
-0100000
+0900000
+0110000
+
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Zitrusfrüchte
+
+"
+"
+"
+
+0120000
 0130000
-0140010
-0140020
-0140030
-0151000
-
-"
-"
-"
-
-0152000
-0153030
-0154030
-
-"
-"
-"
-"
-"
-"
-"
-
-0154040
-0163020
-0200000
-0232010
-0232020
-0232030
-0233000
-
-"
-
-0300000
-
-"
-"
-"
-"
-"
-Fenazaquin
-"
-"
-
-68
-
-5
-
-6
-Bemerkungen
-
-0.3
-0.1
-1
-1
-0.2
-0.02
-0.2
-0.2
-0.2
-0.05
-
-übriges
-
-0.02
-0.02
-0.02
-0.05
-5
-0.05
-Anhang der
-Verordnung (EU)
-Nr. 893/2010
-"
-0.2
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Fenazaquin
-
 0140000
 
+Hartschalenobst
+Kernobst
 Steinobst
+
+0.2
 
 "
 
@@ -11661,6 +12009,8 @@ Steinobst
 
 0152000
 0153000
+
+0.2
 
 "
 
@@ -11697,28 +12047,21 @@ Sonstige Früchte
 "
 "
 "
+Fenazaquin
+
+"
+"
+"
 Fenbuconazol
 "
-Fenbutatinoxid
+
+74
 
 0700000
 0800000
 0900000
 0700000
 0800000
-
-Fenchlorphos
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-Fenhexamid
-
-Fenitrothion
 
 Gemüse
 Hülsenfrüchte
@@ -11732,64 +12075,47 @@ Gewürze
 Zuckerpflanzen
 Hopfen
 Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-0110000
-
-Zitrusfrüchte
 
 5
 
 6
 Bemerkungen
 
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 893/2010
+"
 Anhang der
 Verordnung (EU)
 Nr. 893/2010
 "
 "
-0.2
-0.2
-Anhang der
-Verordnung (EU)
-Nr. 893/2010
-"
-"
-"
-"
-"
-"
-"
-"
-0.05
-0.05
-Anhang der
-Verordnung (EG)
-Nr. 1050/2009,
-Berichtigung vom
-19.12.2009
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EU)
-Nr. 765/2010 (Änderung von Anhang II)
-und Anhang der
-Verordnung (EG)
-Nr. 149/2008
-(Änderung von
-Anhang IIIB)
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
 
-69
+0.2
+Anhang der
+Verordnung (EU)
+Nr. 893/2010
+"
+"
+"
+"
+"
+"
+"
+"
+0.05
+0.05
 
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
@@ -11810,7 +12136,28 @@ wert
 mg/kg
 mg/kg
 
+Fenbutatinoxid
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+Fenchlorphos
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
+
+Fenhexamid
 Fenitrothion
+
+0110000
+
+"
 "
 "
 "
@@ -11820,51 +12167,9 @@ Fenitrothion
 0140000
 0150000
 
-Hartschalenobst
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Hagebutten
-Maulbeeren
-(Morus spp.)
-Azarole (Mittelmeermispel)
-Holunderbeeren
-Karambolen
-Jambolan
-(Java-Pflaume)
-Stachelfeige
-(Kaktusfeige)
-Sternapfel
-Amerikanische
-Persimone
-(Virginia-Kaki)
-Cherimoya
-Brotfrucht
-Durianfrucht
-Saure Annone
-(Guanabana)
-Gemüse
-
-0.1
-0.1
-0.1
-0.1
-
 "
 "
 
-0154050
-0154060
-
-"
-
-0154070
-
-"
-"
-"
-
-0154080
 0161050
 0161070
 
@@ -11908,25 +12213,61 @@ Gemüse
 
 "
 "
-Fenoxaprop-ethyl
-"
-"
-"
-"
 
-70
+0700000
+0800000
+
+Hartschalenobst
+Kernobst
+Steinobst
+Beeren und Kleinobst
+Karambolen
+Jambolan
+(Java-Pflaume)
+Stachelfeige
+(Kaktusfeige)
+Sternapfel
+amerikanische
+Persimone
+(Virginia-Kaki)
+Cherimoya
+Brotfrucht
+Durianfrucht
+saure Annone
+(Guanabana)
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
 
 5
 
 6
 Bemerkungen
 
-übriges
-
-0.5
-0.5
-0.5
-0.5
+Anhang der
+Verordnung (EG)
+Nr. 1050/2009,
+Berichtigung vom
+19.12.2009
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 508/2011
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+"
+"
+"
 0.5
 0.5
 0.5
@@ -11940,49 +12281,17 @@ Anhang der
 Verordnung (EU)
 Nr. 459/2010
 "
-
-0700000
-0800000
-0200000
-
-Hülsenfrüchte
-getrocknet
-Ölsaaten und
-Ölfrüchte
-Getreide
-Tee, Kaffee, Kräutertees und Kakao
-Hopfen
-Gewürze
-Gemüse
-
-0.01
-
-0211000
-0401060
-0500000
-0900010
-
-Kartoffeln
-Rapssamen
-Getreide
-Zuckerrüben
-
-0.05
-0.02
-0.02
-0.01
-
 "
 "
 "
 "
 "
-ausgenommen
-Kartoffeln
+
+75
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -12003,8 +12312,34 @@ wert
 mg/kg
 mg/kg
 
-0120000
+Bemerkungen
 
+Fenoxaprop-ethyl
+
+0200000
+
+Gemüse
+
+0.01
+
+ausgenommen
+Kartoffeln
+
+"
+"
+"
+"
+Fenoxaprop-P
+
+0211000
+0401060
+0500000
+0900010
+
+Kartoffeln
+Rapssamen
+Getreide
+Zuckerrüben
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
@@ -12013,9 +12348,16 @@ gemäss EU-Erlass
 von Spalte 6
 Hartschalenobst
 
-Fenoxaprop-P
+0.05
+0.02
+0.02
+0.01
+
 Fenoxycarb
 Fenpropathrin
+
+0120000
+
 "
 "
 "
@@ -12070,19 +12412,7 @@ Fenpropathrin
 0290000
 0300000
 
-"
-
-0400000
-
-"
-"
-
-0500000
-0600000
-
-"
-
-0700000
+76
 
 Kernobst
 Steinobst
@@ -12097,10 +12427,10 @@ Kürbisgewächse
 mit ungeniessbarer
 Schale
 Zuckermais
-Sonstiges Fruchtgemüse
+sonstiges Fruchtgemüse
 Kohlgemüse
 Blattgemüse und
-Frische Kräuter
+frische Kräuter
 Hülsengemüse
 (frisch)
 Stängelgemüse
@@ -12108,16 +12438,10 @@ Speisepilze
 Seetang
 Hülsenfrüchte
 getrocknet
-Ölsaaten und
-Ölfrüchte
-Getreide
-Tee, Kaffee, Kräutertees und Kakao
-Hopfen
 
 5
 
 6
-Bemerkungen
 
 Anhang der
 Verordnung (EG)
@@ -12151,205 +12475,6 @@ Nr. 839/2008
 "
 "
 "
-"
-"
-"
-"
-
-71
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Fenpropathrin
-"
-Fenpropidin
-
-0800000
-0900000
-0151000
-
-"
-"
-"
-"
-"
-"
-Fenpropimorph
-"
-
-0500010
-0500070
-0500090
-0700000
-0800000
-0100000
-0150000
-
-Gewürze
-Zuckerpflanzen
-Tafel- und Keltertrauben
-Wein
-Gerste
-Roggen
-Weizen
-Hopfen
-Gewürze
-Obst
-Beeren und Kleinobst
-Bananen
-Gemüse
-
-"
-"
-
-0163020
-0200000
-
-"
-"
-"
-
-0242010
-0270060
-0300000
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Fenpyroximate
-"
-"
-
-0401000
-0500000
-0500010
-0500050
-0500070
-0500090
-0610000
-0700000
-0800000
-0900010
-0130000
-0140000
-0150000
-
-"
-"
-
-0231010
-0231020
-
-"
-"
-"
-
-0231030
-0232010
-0260010
-
-72
-
-Rosenkohl
-Lauch
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Gerste
-Hafer
-Roggen
-Weizen
-Tee
-Hopfen
-Gewürze
-Zuckerrüben
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Gurken
-Bohnen frisch,
-mit Hülsen
-
-5
-
-6
-Bemerkungen
-
-"
-"
-1
-0.1
-0.5
-0.2
-0.2
-0.05
-0.05
-0.05
-1
-2
-0.05
-
-übriges
-ausgenommen Tafelund Keltertrauben
-ausgenommen
-Lauch, Rosenkohl
-
-0.5
-1
-0.05
-0.05
-0.05
-0.5
-0.5
-0.5
-0.5
-0.1
-10
-0.1
-0.05
-0.2
-0.2
-0.2
-0.2
-0.2
-0.2
-0.1
-0.2
-
-übriges
 
 817.021.23
 
@@ -12374,76 +12499,36 @@ wert
 mg/kg
 mg/kg
 
-Fenpyroximate
+"
 
-0260020
-
-0.2
+0400000
 
 "
 "
-Fensulfothion
+
+0500000
+0600000
+
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Zitrusfrüchte
+
+"
+"
+"
+Fenpropidin
 
 0700000
 0800000
-
-Bohnen frisch,
-ohne Hülsen
-Hopfen
-Gewürze
-Säuglingsanfangsund Folgenahrung
-
-"
-
-5
-
-0.003
-
-0.003
-
-Fenthion
-
-0100000
-
-"
-
+0900000
 0110000
 
-Zitrusfrüchte
-
-3
-
 "
-"
-"
-"
-
-0140020
-
-Kirschen
-Oliven
-Gemüse
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Olivenöl, nativ
-Tee
-Hopfen
-Samen «Gewürze»
-Früchte und Beeren
-«Gewürze»
-Rinde «Gewürze»
-Wurzeln oder
-Rhizome «Gewürze»
-Knospen «Gewürze»
-Blütennarbe
-«Gewürze»
-Samenmantel
-«Gewürze»
-
-2
-1
-
 "
 "
 "
@@ -12451,100 +12536,128 @@ Samenmantel
 "
 "
 
-0401000
-0610000
-0700000
-0810000
-0820000
-
-"
-"
-
-0830000
-0840000
-
-"
-"
-
-0850000
-0860000
+0152000
 
 "
 
-0870000
+0153000
 
-Bemerkungen
+"
 
-10
-0.1
+0154000
 
-Getreidebeikost
-und andere Beikost
-für Säuglinge und
-Kleinkinder
-Obst
+"
+"
+"
 
+0160000
 0200000
 0300000
 
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Fenpropimorph
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151010
+0151020
+
+Hartschalenobst
+Kernobst
+Steinobst
+Tafeltrauben
+Keltertrauben
+Wein
+Erdbeeren
+
+0700000
+0800000
+0900000
+0110000
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Zitrusfrüchte
+
+0120000
+0130000
+0140000
+
+Hartschalenobst
+Kernobst
+Steinobst
+
+5
+
 6
+Bemerkungen
 
-0.01
-
-0.01
-0.01
-
-bezogen auf essfertige Zubereitung;
-inkl. O-Analog,
-Sulfoxid und Sulfon,
-berechnet als Fensulfothion
-"
-
-ausgenommen
-Kirschen, Oliven,
-Zitrusfrüchte; inkl.
-O-Analog, Sulfoxide
-und Sulfone, ausgedrückt als Fenthion
-inkl. O-Analog,
-Sulfoxide und
-Sulfone, ausgedrückt
-als Fenthion
 "
 "
 "
 "
-
-0.02
-0.3
-0.1
-0.1
-7
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+0.05
 1
-
-"
-"
-"
-"
-"
-"
-
-0.02
 0.1
-
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 "
 "
-
-0.02
-0.02
-
 "
 "
-
-0.02
-
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
 "
 
-73
+77
 
 817.021.23
 
@@ -12569,8 +12682,442 @@ wert
 mg/kg
 mg/kg
 
-Fentinacetat
+"
 
+0150000
+
+"
+
+0161000
+
+"
+
+0162000
+
+"
+
+0163000
+
+"
+
+0210000
+
+Beeren und Kleinobst
+Essbare Schale
+«Sonstige Früchte»
+Nicht essbare
+Schale, klein
+«Sonstige Früchte»
+Nicht essbare
+Schale, gross
+«Sonstige Früchte»
+Wurzel- und Knollengemüse
+
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+
+0270000
+0280000
+
+"
+
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Fenpyrazamin
+"
+"
+"
+"
+Fenpyroximate
+
+78
+
+0700000
+0800000
+0900000
+0151020
+0231010
+0231020
+0231030
+0232000
+0110000
+
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Keltertrauben
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+Zitrusfrüchte
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+0.05
+
+ausgenommen
+Bananen
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+
+0.05
+
+ausgenommen Lauch
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+"
+"
+
+3
+3
+3
+3
+0.7
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0120000
+0130000
+0130010
+0130020
+0140010
+0140020
+0140030
+0140040
+0140990
+0151010
+0151020
+0152000
+0153000
+
+Hartschalenobst
+Kernobst
+Äpfel
+Birnen
+Aprikosen
+Kirschen
+Pfirsiche
+Pflaumen
+übrige «Steinobst»
+Tafeltrauben
+Keltertrauben
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
+
+"
+
+0154000
+
+"
+"
+
+0160000
+0210000
+
+"
+"
+"
+"
+
+0220000
+0231000
+0231010
+0231020
+
+"
+"
+
+0231030
+0232000
+
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Solanaceae
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+
+"
+
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+"
+
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+
+0270000
+0280000
+
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+
+5
+
+6
+Bemerkungen
+
+"
+übriges
+
+0.5
+0.2
+0.2
+0.2
+0.5
+0.3
+0.3
+0.1
+0.2
+0.2
+1
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+
+0.05
+0.2
+0.1
+
+"
+übrige
+
+0.2
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+"
+"
+"
+"
+
+79
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+
+0290000
+0300000
+
+"
+
+0400000
+
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und Ölfrüchte
+Getreide
+Hopfen
+Gewürze
+Zuckerpflanzen
+Säuglingsanfangsund Folgenahrung
+
+"
+"
+"
+"
+Fensulfothion
+
+"
+
+Fenthion
+Fentinacetat
+Fentinhydroxid
+FentinVerbindungen
+"
+
+Fenvalerat und
+Esfenvalerat (Summe der RR- und SSIsomeren)
+
+Fenvalerat und
+Esfenvalerat (Summe der RS- und SRIsomeren)
+
+80
+
+0500000
+0700000
+0800000
+0900000
+
+5
+
+"
+"
+"
+
+0.003
+
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
@@ -12579,50 +13126,39 @@ gemäss EU-Erlass
 von Spalte 6
 Säuglingsanfangsund Folgenahrung
 
-Fentinhydroxid
-FentinVerbindungen
-"
-
-Fenvalerat und
-Esfenvalerat
-(Summe der RS- und
-SR-Isomeren)
-0500000
-Fipronil
-"
-0700000
-
-"
-"
-
-"
-
-Flazasulfuron
-
-74
-
 0.003
 
-Getreidebeikost
-und andere Beikost
-für Säuglinge und
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
 Kleinkinder
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
 
-Fenvalerat und
-Esfenvalerat
-(Summe der RRund SS-Isomeren)
+0.003
 
-0800000
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 
-5
+6
+Bemerkungen
 
 0.003
 
-Bemerkungen
+"
+"
+"
+"
+bezogen auf essfertige Zubereitung; inkl.
+O-Analog, Sulfoxid
+und Sulfon, berechnet als Fensulfothion
+"
 
+Anhang der
+Verordnung (EU)
+Nr. 310/2011
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
@@ -12646,48 +13182,6 @@ Anhang der
 Verordnung (EG)
 Nr. 149/2008
 
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Getreide
-Hopfen
-
-0.002
-0.01
-
-Gewürze
-Säuglingsanfangsund Folgenahrung
-
-0.005
-
-Getreidebeikost und
-andere Beikost für
-Säuglinge und
-Kleinkinder
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-6
-
-0.004
-
-0.004
-
-ausgenommen Mais
-Summe aus Fipronil
-und seinem Sulfonmetaboliten
-(MB46136), ausgedrückt als Fipronil
-"
-bezogen auf essfertige Zubereitung;
-Summe von Fipronil
-und Fipronildesulfinyl, ausgedrückt als Fipronil
-"
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-
 817.021.23
 
 Fremd- und Inhaltsstoffverordnung
@@ -12711,73 +13205,176 @@ wert
 mg/kg
 mg/kg
 
-Bemerkungen
+5
 
-Flonicamid
+Fipronil
 
-0130000
+Säuglingsanfangsund Folgenahrung
 
-Kernobst
+0.004
 
-0.2
+"
 
-0211000
-0232000
-
-Kartoffeln
-Kürbisgewächse mit
-geniessbarer Schale
-Hopfen
-Gewürze
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-Kernobst
-Beeren und Kleinobst
-Erdbeeren
-Kartoffeln
-Randen
-Karotten
-Knollensellerie
-Schwarzwurzeln
-Zwiebeln
-Schalotten
-Tomaten
-Spinat
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Fenchel
-Lauch
-Rapssamen
-Hopfen
-Anis
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
 
-0.05
-0.5
+0.004
 
-Summe von Flonicamid und seiner
-Metaboliten 4trifluoromethylNicotinoylglycin
-und 4trifluoromethylNicotinsäure, als
+"
+Flazasulfuron
 Flonicamid
-bestimmt
+
+0100000
+
+"
+
+0210000
+
 "
 "
+"
+
+0220000
+0231000
+0232000
+
+"
+"
+
+0234000
+0239000
+
+"
+"
+
+0240000
+0250000
+
+"
+
+0260000
 
 "
 "
 "
 "
-Florasulam
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+
+0600000
+
+"
+"
+"
 
 0700000
 0800000
+0900000
 
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Solanaceae
+Kürbisgewächse mit
+geniessbarer Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+
+6
+Bemerkungen
+
+bezogen auf essfertige Zubereitung;
+Summe von Fipronil
+und Fipronildesulfinyl, ausgedrückt als Fipronil
+"
+
+Anhang der
+Verordnung (EU)
+Nr. 750/2010
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 893/2010
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+81
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Florasulam
 Fluazifop-butyl
 "
 
@@ -12825,84 +13422,19 @@ Fluazifop-butyl
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
 
 0270040
 0270060
 0401060
 0700000
 0810010
-
-2
-0.05
-
-0.02
-0.02
-
-5
-
-6
-
-"
-"
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-ausgenommen
-Erdbeeren
-
-0.2
-0.3
-0.2
-0.3
-0.3
-0.3
-0.1
-0.1
-0.1
-0.5
-0.1
-0.1
-0.3
-0.3
-0.1
-0.1
-1
-0.1
-1
-
-75
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Fluazifop-butyl
-"
-"
-"
-"
-"
-"
-
 0810020
 0810030
 0810040
@@ -12911,16 +13443,46 @@ Fluazifop-butyl
 0810070
 0810080
 
-0.1
-0.1
-1
-1
-0.1
-1
-0.1
+"
+"
 
-0110000
+0810090
+0810990
 
+"
+
+0820000
+
+82
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Kernobst
+Beeren und Kleinobst
+Erdbeeren
+Kartoffeln
+Randen
+Karotten
+Knollensellerie
+Schwarzwurzeln
+Zwiebeln
+Schalotten
+Tomaten
+Spinat
+Bohnen frisch,
+mit Hülsen
+Bohnen frisch,
+ohne Hülsen
+Erbsen frisch,
+mit Hülsen
+Erbsen frisch,
+ohne Hülsen
+Fenchel
+Lauch
+Rapssamen
+Hopfen
+Anis
 Schwarzkümmel
 Selleriesamen
 Korianderkörner
@@ -12933,126 +13495,49 @@ Muskatnuss
 Samen»
 Früchte und Beeren
 «Gewürze»
-Rinde «Gewürze»
-Wurzeln oder
-Rhizome «Gewürze»
-Knospen «Gewürze»
-Blütennarbe
-«Gewürze»
-Samenmantel
-«Gewürze»
-Zuckerrüben
-Kernobst
-Tafel- und Keltertrauben
-Kartoffeln
-Zwiebeln
-Schalotten
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Zitrusfrüchte
-
-0120000
-0130000
-0140000
-
-Hartschalenobst
-Kernobst
-Steinobst
-
-"
-"
-
-0810090
-0810990
-
-"
-
-0820000
-
-"
-"
-
-0830000
-0840000
-
-"
-"
-
-0850000
-0860000
-
-"
-
-0870000
-
-"
-Fluazinam
-"
-
-0900010
-0130000
-0151000
-
-"
-"
-"
-"
-"
-Flucycloxuron
-
-0211000
-0220020
-0220030
-0700000
-0800000
-
-Flucythrinat
-Fludioxonil
-"
-"
-"
-
-76
 
 5
 
 6
 Bemerkungen
 
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+0.02
+0.02
 0.2
+0.3
 0.2
+0.3
+0.3
+0.3
+0.1
+0.1
+0.1
 0.5
-0.01
-0.01
-0.01
-0.05
-0.05
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-"
-"
-"
+0.1
+0.1
+0.3
+0.3
+0.1
+0.1
+1
+0.1
+1
+0.1
+0.1
+1
+1
+0.1
+1
+0.1
+0.1
+0.1
+0.1
+
+ausgenommen
+Erdbeeren
 
 817.021.23
 
@@ -13077,20 +13562,60 @@ wert
 mg/kg
 mg/kg
 
-Fludioxonil
+"
+"
+
+0830000
+0840000
+
+0.1
+0.1
+
+"
+"
+
+0850000
+0860000
+
+"
+
+0870000
+0900010
+0110000
+
+Rinde «Gewürze»
+Wurzeln oder
+Rhizome «Gewürze»
+Knospen «Gewürze»
+Blütennarbe
+«Gewürze»
+Samenmantel
+«Gewürze»
+Zuckerrüben
+Zitrusfrüchte
+
+"
+"
+"
+
+0120000
+0130000
+0140000
+
+Hartschalenobst
+Kernobst
+Steinobst
+
+"
 
 0151000
 
-Tafel- und Keltertrauben
-Wein
-Erdbeeren
-
-3
-
-"
 "
 
 0152000
+
+Tafel- und Keltertrauben
+Erdbeeren
 
 "
 
@@ -13102,46 +13627,10 @@ Erdbeeren
 
 "
 "
+"
 
 0160000
-0210000
-
-"
-"
-"
-"
-
-0220000
-0230000
-0240000
-0251000
-
-"
-
-0252000
-
-"
-"
-"
-"
-
-0253000
-0254000
-0255000
-0256000
-
-"
-
-0260000
-
-"
-"
-"
-"
-
-0270000
-0280000
-0290000
+0200000
 0300000
 
 "
@@ -13155,8 +13644,13 @@ Erdbeeren
 0600000
 
 "
+Fluazinam
+
 "
 "
+"
+Flucycloxuron
+Flucythrinat
 
 0700000
 0800000
@@ -13167,25 +13661,7 @@ Strauchbeeren
 Andere Beeren und
 Kleinobst
 Sonstige Früchte
-Wurzel- und Knollengemüse
-Zwiebelgemüse
-Fruchtgemüse
-Kohlgemüse
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Spinat und
-verwandte Arten
-Weinblätter
-Brunnenkresse
-Treibzichorien
-Küchenkräuter frisch
-Hülsengemüse
-(frisch)
-Stängelgemüse
-Speisepilze
-Seetang
+Gemüse
 Hülsenfrüchte
 getrocknet
 Ölsaaten und
@@ -13195,1140 +13671,48 @@ Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
 Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 
 5
 
 6
 Bemerkungen
 
-0.5
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-"
-"
-"
-"
-"
-"
-"
-"
-
-"
-"
-"
-3
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-77
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Flufenacet
-"
-
-0100000
-0200000
-
-Obst
-Gemüse
-
-0.05
-0.05
-
-0211000
-0300000
-
 0.1
-0.05
-
-0130000
-0500000
-
-Kartoffeln
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Keltertrauben
-Kartoffeln
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Getreide
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kernobst
-Getreide
-
-0.2
-0.05
-
-0500010
-0500070
-
-Gerste
-Roggen
-
-0.1
-0.1
-
-"
-"
-"
-"
-"
-"
-Flufenoxuron
-
-0401000
-0500000
-0700000
-0800000
-
-Flufenzin
-"
-Flumioxazin
-
-0700000
-0800000
-
-Fluometuron
-Fluopicolid
-"
-"
-"
-Fluorid
-
-0151020
-0211000
-0700000
-0800000
-
-Fluoroglycofen
-"
-"
-Fluoxastrobin
-
-0500000
-0700000
-0800000
-
-Flupyrsulfuronmethyl
-Fluquinconazole
-"
-"
-"
-
-78
-
-5
-
-6
-Bemerkungen
-
-ausgenommen
-Kartoffeln
-
-0.05
-0.05
-0.05
-0.05
-Anhang der
-Verordnung (EG)
-Nr. 1050/2009
-0.05
-0.05
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-2
-0.02
-0.02
-0.02
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-0.005
-0.02
-0.02
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-ausgenommen
-Gerste, Roggen,
-Weizen
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Fluquinconazole
-"
-"
-Flurenol
-Flurochloridon
-"
-"
-"
-Fluroxypyr
-
-0500090
-0700000
-0800000
-0500000
-0211000
-0401050
-0700000
-0800000
-
-Weizen
-Hopfen
-Gewürze
-Getreide
-Kartoffeln
-Sonnenblumenkerne
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-0.1
-0.1
-
-Flurprimidol
-
-6
-Bemerkungen
-
-Anhang der
-Verordnung (EG)
-Nr. 822/2009,
-Berichtigung vom
-10.03.2010
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-
-Flusilazol
-"
-
-0130000
-0151000
-
-"
-"
-"
-"
-"
-Flutolanil
-
-0163020
-0401060
-0500000
-0700000
-0800000
-
-Flutriafol
-"
-"
-"
-Fluvalinat, tau-
-
-0500000
-0700000
-0800000
-0900010
-
-Folpet
-"
-
-0100000
-0130000
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kernobst
-Tafel- und Keltertrauben
-Bananen
-Rapssamen
-Getreide
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Getreide
-Hopfen
-Gewürze
-Zuckerrüben
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-Kernobst
-
-"
-
-0140000
-
-Steinobst
-
-1
-
-"
-
-0140020
-
-Kirschen
-
-2
-
-Flurtamon
-
-5
-
-0.1
-0.1
-0.05
-0.05
-0.05
-0.05
-0.05
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.1
-0.05
-0.05
-0.02
-
-0.02
-3
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-übriges
-allein oder zusammen mit Captan
-ausgenommen
-Kirschen
-
-79
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Folpet
-
-0150000
-
-3
-
-"
-"
-"
-"
-"
-"
-
-0200000
-0211000
-0213030
-0220020
-0220030
-0231010
-
-Beeren und Kleinobst
-Gemüse
-Kartoffeln
-Knollensellerie
-Zwiebeln
-Schalotten
-Tomaten
-
-allein oder zusammen mit Captan
-übriges
-
-"
-"
-
-0231030
-0233000
-
-"
-"
-
-0244000
-0251020
-
-"
-"
-
-0252010
-0260010
-
-"
-
-0260020
-
-"
-"
-
-0270030
-0300000
-
-"
-"
-
-0401000
-0500000
-
-"
-"
-"
-"
-"
-Fomesafen
-"
-Foramsulfuron
-Forchlorfenuron
-Formetanat
-
-80
-
-0500010
-0500090
-0610000
-0700000
-0800000
-0700000
-0800000
-
-0.02
-0.1
-0.1
-0.1
-0.1
-2
-
-Auberginen
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Kohlrabi
-Salat, Lactuca sativa
-L.
-Spinat
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Stangensellerie
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-
-2
-1
-
-Gerste
-Weizen
-Tee
-Hopfen
-Gewürze
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-2
-2
-0.05
-150
-0.05
-0.02
-0.02
-
-5
-
-6
-
-allein oder zusammen mit Captan
-"
-
-0.05
-2
-10
-2
-2
-
-allein oder zusammen mit Captan
-"
-
-1
-0.02
-0.02
-0.02
-
-ausgenommen
-Gerste, Weizen
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-0100000
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-
-Formothion
-Fosetyl-Al
-Fosthiazat
-"
-"
-"
-
-0163020
-0200000
-0300000
-
-0100000
-
-Bananen
-Gemüse
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Brokkoli
-Blumenkohl
-Tee
-Hopfen
-Gewürze
-pflanzliche Lebensmittel
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-
-0200000
-
-Gemüse
-
-"
-"
-"
-"
-"
-Fuberidazol
-
-0401000
-0500000
-0610000
-0700000
-0800000
-
-Furathiocarb
-"
-"
-"
-"
-"
-
-0241010
-0241020
-0610000
-0700000
-0800000
-
-Gibberellinsäure
-Glufosinat
-
-"
-
-0.02
-
-5
-
-6
-Bemerkungen
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-ausgenommen
-Bananen
-
-0.05
-0.02
-0.02
-0.05
-0.02
-0.05
-0.05
-0.05
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.1
-0.1
-0.1
-5
-0.1
-0.05
-
-0.05
-
-0.05
-
-übrige
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Summe aus Glufosinat, seinen Salzen,
-MPP und NAG,
-ausgedrückt als
-Glufosinatäquivalente
-ausgenommen
-Kartoffeln; Summe
-aus Glufosinat,
-seinen Salzen, MPP
-und NAG, ausgedrückt als Glufosinatäquivalente
-
-81
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Glufosinat
-
-0211000
-
-Kartoffeln
-
-0.5
-
-"
-"
-"
-"
-Glyphosat
-"
-"
-"
-
-0500030
-0700000
-0800000
-0900010
-0100000
-0110020
-0110050
-0151000
-
-Mais
-Hopfen
-Gewürze
-Zuckerrüben
-Obst
-Orangen
-Mandarinen
-Tafel- und Keltertrauben
-Oliven
-Gemüse
-
-0.05
-0.1
-0.1
-0.05
-0.1
-0.5
-0.5
-0.5
-
-Summe aus Glufosinat, seinen Salzen,
-MPP und NAG,
-ausgedrückt als
-Glufosinatäquivalente
-"
-"
-"
-"
-übriges
-
-Kartoffeln
-Speisepilze wildwachsend
-Hülsenfrüchte
-getrocknet
-
-0.5
-50
-
-"
-"
-
-0200000
-
-"
-"
-
-0211000
-0280020
-
-"
-
-0300000
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0300010
-0300030
-0300040
-0401000
-0401010
-0401050
-0401060
-0401070
-0401080
-0401090
-0500000
-0500010
-0500030
-0500050
-0500070
-0500080
-
-82
-
-Bohnen getrocknet
-Erbsen getrocknet
-Lupinen
-Ölsaaten
-Leinsamen
-Sonnenblumenkerne
-Rapssamen
-Sojabohnen
-Senfkörner
-Baumwollsamen
-Getreide
-Gerste
-Mais
-Hafer
-Roggen
-Sorghum
-
-1
-0.1
-
-0.1
-
-2
-10
-10
-0.1
-10
-20
-10
-20
-10
-10
-0.1
-20
-1
-20
-10
-20
-
-5
-
-6
-
-ausgenommen
-Kartoffeln, Speisepilze wildwachsend
-
-ausgenommen
-Bohnen getrocknet,
-Erbsen getrocknet,
-Lupinen
-
-getrocknet
-übrige
-
-übriges
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Glyphosat
-"
-"
-"
-Guazatine
-"
-"
-Haloxyfop
-"
-"
-
-0500090
-0610000
-0700000
-0800000
-0500000
-0700000
-0800000
-0130000
-0140000
-0150000
-
-Weizen
-Tee
-Hopfen
-Gewürze
-Getreide
-Hopfen
-Gewürze
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Gemüse
-Rapssamen
-Rapsöl
-Hopfen
-Gewürze
-Zuckerrüben
-Säuglingsanfangsund Folgenahrung
-Getreidebeikost und
-andere Beikost für
-Säuglinge und
-Kleinkinder
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Fische
-
-10
-2
-0.1
-0.1
-0.05
-0.1
-0.1
-0.02
-0.02
-0.02
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-HCH (nur gammaIsomer, Lindan)
-HCH (Summe aller
-Isomere)
-"
-"
-"
-"
-"
-"
-"
-
-HCH (Summe der
-Isomere ausser
-gamma-Isomer)
-
-0200000
-0401060
-0700000
-0800000
-0900010
-
-5
-
-6
-Bemerkungen
-
 0.1
 0.1
 0.2
-0.05
-0.05
-0.2
-0.003
-0.003
-
-0.1
-
-Fischrogen
-Krebstiere
-
-0.5
-0.1
-
-Stachelhäuter
-Weichtiere
-Fischleber
-Säuglingsanfangsund Folgenahrung
-Getreidebeikost und
-andere Beikost für
-Säuglinge und
-Kleinkinder
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-0.1
-0.1
-0.5
-0.005
-0.01
-
-bezogen auf essfertige Zubereitung
-"
-
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-bezogen auf den
-essbaren Anteil
-bezogen auf den
-essbaren Anteil
+"
+0.2
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+0.5
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 "
 "
-bezogen auf essfertige Zubereitung
 "
-
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
@@ -14358,6 +13742,1856 @@ wert
 mg/kg
 mg/kg
 
+Fludioxonil
+
+0100000
+
+Obst
+
+"
+
+0210000
+
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0251000
+
+"
+
+0252000
+
+"
+"
+"
+"
+
+0253000
+0254000
+0255000
+0256000
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Spinat und
+verwandte Arten
+Weinblätter
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Flufenacet
+
+0700000
+0800000
+0900000
+
+Flufenoxuron
+Flufenzin
+"
+
+84
+
+0700000
+0800000
+
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Hopfen
+Gewürze
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EU)
+Nr. 813/2011
+"
+"
+"
+"
+"
+
+"
+"
+"
+3
+Anhang der
+Verordnung (EU)
+Nr. 813/2011
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 1050/2009
+0.05
+0.05
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+0110000
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
+
+"
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151020
+0152000
+
+Hartschalenobst
+Kernobst
+Steinobst
+Keltertrauben
+Erdbeeren
+
+"
+
+0153000
+
+"
+
+0154000
+
+"
+"
+
+0160000
+0210000
+
+"
+"
+"
+
+0220000
+0230000
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Fluorid
+
+0700000
+0800000
+0900000
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+Flumioxazin
+Fluometuron
+Fluopicolid
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Anhang der
+Verordnung (EU)
+Nr. 812/2011
+"
+"
+"
+2
+Anhang der
+Verordnung (EU)
+Nr. 812/2011
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+
+85
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Fluoroglycofen
+"
+"
+Fluoxastrobin
+
+0500000
+0700000
+0800000
+
+0.005
+0.02
+0.02
+
+0110000
+
+Getreide
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
+
+"
+"
+"
+
+0120000
+0130000
+0140000
+
+Hartschalenobst
+Kernobst
+Steinobst
+
+"
+
+0150000
+
+"
+"
+"
+
+0160000
+0200000
+0300000
+
+"
+
+0400000
+
+"
+
+0500000
+
+Beeren und Kleinobst
+Sonstige Früchte
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+
+"
+"
+"
+"
+
+0500010
+0500070
+0500090
+0600000
+
+Gerste
+Roggen
+Weizen
+Tee, Kaffee, Kräutertees und Kakao
+
+0700000
+0800000
+0500000
+
+Hopfen
+Gewürze
+Getreide
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+Flupyrsulfuronmethyl
+Fluquinconazole
+
+"
+"
+Flurenol
+Flurochloridon
+Fluroxypyr
+
+86
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+0.2
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+0.05
+
+ausgenommen
+Gerste, Roggen,
+Weizen
+
+0.1
+0.1
+0.1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+0.05
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 822/2009,
+Berichtigung vom
+10.03.2010
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+0120000
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Hartschalenobst
+
+Flurprimidol
+Flurtamon
+Flusilazol
+"
+"
+
+0130000
+0151000
+
+"
+
+0152000
+
+"
+
+0153000
+
+"
+
+0154000
+
+"
+"
+"
+
+0160000
+0200000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Flutolanil
+
+0700000
+0800000
+0900000
+
+Flutriafol
+
+0100000
+
+"
+
+0210000
+
+"
+"
+"
+"
+
+0220000
+0231010
+0231030
+0232000
+
+Kernobst
+Tafel- und Keltertrauben
+Erdbeeren
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+0.1
+0.1
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Tomaten
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+
+5
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+"
+0.3
+0.3
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+
+87
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+"
+
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+0700000
+0800000
+0900000
+
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+
+Folpet
+
+0110000
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
+
+"
+"
+
+0120000
+0130000
+
+Hartschalenobst
+Kernobst
+
+"
+
+0140000
+
+Steinobst
+
+1
+
+"
+"
+
+0140020
+0151010
+
+Kirschen
+Tafeltrauben
+
+2
+
+"
+"
+
+0151020
+0152000
+
+Keltertrauben
+Erdbeeren
+
+5
+
+"
+"
+"
+Fluvalinat
+Fluvalinat, tau-
+
+88
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+3
+
+3
+
+"
+"
+"
+Es gelten die Werte
+unter Tau-Fluvalinat
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+allein oder zusammen mit Captan
+ausgenommen
+Kirschen
+allein oder zusammen mit Captan
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+5
+
+"
+
+0153000
+
+"
+
+0154000
+
+"
+"
+"
+
+0160000
+0211000
+0212000
+
+"
+
+0213000
+
+"
+"
+
+0213030
+0220000
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Kartoffeln
+Tropisches Wurzelund Knollengemüse
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
+Knollensellerie
+Zwiebelgemüse
+
+"
+"
+
+0231000
+0231010
+
+Solanaceae
+Tomaten
+
+0.02
+2
+
+"
+"
+
+0231030
+0232000
+
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+
+2
+
+"
+
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+"
+
+0240000
+0250000
+
+"
+
+0260000
+
+"
+
+0270000
+
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+
+"
+"
+
+0270030
+0280000
+
+Stangensellerie
+Speisepilze
+
+"
+
+0300000
+
+"
+
+0400000
+
+"
+
+0500000
+
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+0.02
+
+ausgenommen
+Knollensellerie
+
+0.1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+übrige
+allein oder zusammen mit Captan
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+"
+0.02
+
+ausgenommen
+Stangensellerie
+
+1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+
+89
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0600000
+
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Brokkoli
+Blumenkohl
+Tee
+Hopfen
+Gewürze
+pflanzliche Lebensmittel
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+
+"
+"
+"
+Foramsulfuron
+
+0700000
+0800000
+0900000
+
+Forchlorfenuron
+Formetanat
+Formothion
+Fosetyl-Al
+Fosthiazat
+Fuberidazol
+Furathiocarb
+"
+"
+"
+"
+"
+
+0241010
+0241020
+0610000
+0700000
+0800000
+
+Gibberellinsäure
+Glufosinat
+
+90
+
+0100000
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+0.1
+0.1
+0.1
+5
+0.1
+0.05
+
+0.05
+
+übrige
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Summe aus Glufosinat, seinen Salzen,
+MPP und NAG,
+ausgedrückt als
+Glufosinatäquivalente
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+"
+
+0200000
+
+Gemüse
+
+0.05
+
+"
+
+0211000
+
+Kartoffeln
+
+0.5
+
+0500030
+0700000
+0800000
+0900010
+0110000
+
+Mais
+Hopfen
+Gewürze
+Zuckerrüben
+Zitrusfrüchte
+
+0.05
+0.1
+0.1
+0.05
+
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151000
+
+"
+
+0152000
+
+Hartschalenobst
+Kernobst
+Steinobst
+Tafel- und Keltertrauben
+Erdbeeren
+
+ausgenommen
+Kartoffeln; Summe
+aus Glufosinat,
+seinen Salzen, MPP
+und NAG, ausgedrückt als Glufosinatäquivalente
+Summe aus Glufosinat, seinen Salzen,
+MPP und NAG,
+ausgedrückt als
+Glufosinatäquivalente
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+
+"
+
+0153000
+
+"
+
+0154000
+
+"
+"
+"
+
+0160000
+0200000
+0300000
+
+"
+"
+"
+"
+Glyphosat
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Gemüse
+Hülsenfrüchte
+getrocknet
+
+5
+
+6
+
+0.5
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+
+0.1
+
+"
+"
+übrige
+
+91
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+"
+"
+"
+
+0300010
+0300020
+0300030
+0300040
+0400000
+
+Bohnen getrocknet
+Linsen
+Erbsen getrocknet
+Lupinen
+Ölsaaten und
+Ölfrüchte
+
+2
+10
+10
+10
+
+"
+"
+
+0500000
+0600000
+
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Getreide
+Hopfen
+Gewürze
+Obst
+
+"
+"
+"
+Guazatine
+"
+"
+Haloxyfop
+
+0700000
+0800000
+0900000
+0500000
+0700000
+0800000
+0100000
+
+"
+"
+
+0211000
+0212000
+
+"
+
+0213000
+
+"
+
+0220000
+
+92
+
+Kartoffeln
+Tropisches Wurzelund Knollengemüse
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
+
+Zwiebelgemüse
+
+5
+
+6
+Bemerkungen
+
+getrocknet
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+"
+
+0.05
+0.1
+0.1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+0.1
+
+0.1
+
+Summe aus Haloxyfop, Haloxyfop-Rmethylester,
+Haloxyfop-R und
+die Konjugate von
+Haloxyfop-R,
+ausgedrückt als
+Haloxyfop-R
+übriges; Summe aus
+Haloxyfop,
+Haloxyfop-Rmethylester,
+Haloxyfop-R und
+die Konjugate von
+Haloxyfop-R,
+ausgedrückt als
+Haloxyfop-R
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+5
+
+6
+Bemerkungen
+
+"
+
+0220020
+
+Zwiebeln
+
+0.2
+
+"
+"
+
+0220040
+0231000
+
+Frühlingszwiebeln
+Solanaceae
+
+0.2
+0.05
+
+"
+
+0231010
+
+Tomaten
+
+0.1
+
+"
+
+0232000
+
+Kürbisgewächse mit
+geniessbarer Schale
+
+"
+
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+
+0240000
+
+Kürbisgewächse mit
+ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+
+Summe aus Haloxyfop, Haloxyfop-Rmethylester, Haloxyfop-R und die
+Konjugate von
+Haloxyfop-R,
+ausgedrückt als
+Haloxyfop-R
+"
+ausgenommen
+Tomaten; Summe
+aus Haloxyfop,
+Haloxyfop-Rmethylester,
+Haloxyfop-R und
+die Konjugate von
+Haloxyfop-R,
+ausgedrückt als
+Haloxyfop-R
+Summe aus Haloxyfop, Haloxyfop-Rmethylester,
+Haloxyfop-R und
+die Konjugate von
+Haloxyfop-R,
+ausgedrückt als
+Haloxyfop-R
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+
+"
+
+0250000
+
+Blattgemüse und
+frische Kräuter
+
+"
+
+0260000
+
+Hülsengemüse
+(frisch)
+
+"
+"
+0.1
+
+Summe aus Haloxyfop, Haloxyfop-Rmethylester,
+Haloxyfop-R und
+die Konjugate von
+Haloxyfop-R,
+ausgedrückt als
+Haloxyfop-R
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+
+93
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+"
+
+0270000
+
+Stängelgemüse
+
+0.1
+
+"
+
+0280000
+
+Speisepilze
+
+"
+"
+
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Säuglingsanfangsund Folgenahrung
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Fische
+
+Summe aus Haloxyfop, Haloxyfop-Rmethylester,
+Haloxyfop-R und
+die Konjugate von
+Haloxyfop-R,
+ausgedrückt als
+Haloxyfop-R
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+
+0.1
+
+Fischleber
+Fischrogen
+Krebstiere
+
+0.5
+0.5
+0.1
+
+Stachelhäuter
+Weichtiere
+Säuglingsanfangsund Folgenahrung
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+
+0.1
+0.1
+0.005
+
+"
+
+HCH (nur gammaIsomer, Lindan)
+HCH (Summe aller
+Isomere)
+"
+"
+"
+"
+"
+"
+"
+
+94
+
+5
+
+6
+
+"
+"
+"
+
+0.003
+0.003
+
+0.01
+
+"
+"
+"
+bezogen auf essfertige Zubereitung
+"
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+bezogen auf den
+essbaren Anteil
+
+bezogen auf den
+essbaren Anteil
+"
+"
+bezogen auf essfertige Zubereitung
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
 0100000
 
 alle Lebensmittel
@@ -14366,8 +15600,14 @@ von Spalte 6
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 Obst
 
+HCH (Summe der
+Isomere ausser
+gamma-Isomer)
 HCH, alphaHCH, betaHeptachlor/Heptachlorepoxid
 "
 "
@@ -14413,8 +15653,12 @@ Vogeleier
 
 5
 
+6
 Bemerkungen
 
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
@@ -14449,14 +15693,17 @@ Fische
 
 "
 
-Fischrogen
+Fischleber
 
 0.2
 
 "
+"
 
+Fischrogen
 Krebstiere
 
+0.2
 0.05
 
 "
@@ -14465,30 +15712,11 @@ Krebstiere
 
 Stachelhäuter
 Weichtiere
-Fischleber
-
-0.05
-0.05
-0.2
-
-"
-
 Säuglingsanfangsund Folgenahrung
 
+0.05
+0.05
 0.003
-
-"
-
-Getreidebeikost
-und andere Beikost
-für Säuglinge und
-Kleinkinder
-
-0.003
-
-84
-
-6
 
 "
 "
@@ -14504,208 +15732,18 @@ berechnet als
 Heptachlor
 berechnet als
 Heptachlor
+"
 bezogen auf den
 essbaren Anteil;
 berechnet als
 Heptachlor
 "
 "
-berechnet als
-Heptachlor
 bezogen auf essfertige Zubereitung;
 berechnet als
 Heptachlor
-"
 
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-5
-
-Heptenophos
-"
-"
-
-0130000
-0140000
-0150000
-
-0.05
-0.05
-0.05
-
-"
-"
-"
-"
-Hexachlorbenzol
-
-0200000
-0401060
-0500000
-0900010
-
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Gemüse
-Rapssamen
-Getreide
-Zuckerrüben
-Fische
-
-0.1
-
-Fischrogen
-Krebstiere
-
-0.5
-0.1
-
-"
-"
-"
-"
-
-Stachelhäuter
-Weichtiere
-Fischleber
-Säuglingsanfangsund Folgenahrung
-Getreidebeikost und
-andere Beikost für
-Säuglinge und
-Kleinkinder
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-Hartschalenobst
-Äpfel
-Birnen
-Tafel- und Keltertrauben
-Erdbeeren
-Bananen
-Gemüse
-
-0.1
-0.1
-0.5
-0.003
-
-"
-Hexaconazole
-"
-"
-"
-"
-
-0100000
-0120000
-0130010
-0130020
-0151000
-
-"
-"
-"
-
-0152000
-0163020
-0200000
-
-"
-"
-"
-
-0220000
-0231010
-0300000
-
-"
-"
-
-0401000
-0500000
-
-Zwiebelgemüse
-Tomaten
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-
-Bemerkungen
-
-0.05
-0.05
-0.05
-0.05
-
-"
-"
-
-"
-
-6
-
-0.003
-
-0.02
-0.05
-0.1
-0.1
-0.1
-0.2
-0.1
-0.02
-
-bezogen auf den
-essbaren Anteil
-bezogen auf den
-essbaren Anteil
-"
-"
-bezogen auf essfertige Zubereitung
-"
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-übriges
-
-ausgenommen
-Tomaten, Zwiebelgemüse
-
-0.1
-0.1
-0.02
-0.05
-0.02
-
-ausgenommen
-Gerste, Weizen
-
-85
+95
 
 817.021.23
 
@@ -14730,173 +15768,163 @@ wert
 mg/kg
 mg/kg
 
+"
+
+Heptenophos
+"
+"
+
+0130000
+0140000
+0150000
+
+"
+"
+"
+"
+Hexachlorbenzol
+
+0200000
+0401060
+0500000
+0900010
+
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+Kernobst
+Steinobst
+Beeren und Kleinobst
+Gemüse
+Rapssamen
+Getreide
+Zuckerrüben
+Fische
+
+5
+
+0.003
+
+0.05
+0.05
+0.05
+0.05
+0.1
+
+Fischleber
+Fischrogen
+Krebstiere
+
+0.5
+0.5
+0.1
+
+"
+"
+"
+
+0.1
+0.1
+0.003
+
+0.2
+0.1
+0.02
+0.1
+0.1
+
+"
+"
+"
+
+0152000
+0163020
+0200000
+
+"
+"
+
+0220000
+0231010
+
+Zwiebelgemüse
+Tomaten
+
+"
+
+"
 Hexaconazole
 "
 "
 "
 "
-Hexaflumuron
-"
-Hexythiazox
-"
+
+96
+
+0100000
+0120000
+0130010
+0130020
+0151000
+
 "
 
-0500010
-0500090
-0610000
-0700000
-0800000
-0130000
-0211000
-0130000
-0140000
-0150000
-
-0.1
-0.1
-0.05
-0.05
-0.05
-0.5
-0.02
 0.05
 0.05
 0.05
 
 "
 "
-Hydrogencyanid
-"
-Hymexazol
-"
-Imazalil
-"
-"
-"
-"
-"
-"
 "
 
-0700000
-0800000
-
-Gerste
-Weizen
-Tee
-Hopfen
-Gewürze
-Kernobst
-Kartoffeln
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Hopfen
-Gewürze
-Getreidemehl
-Getreide
-Hopfen
-Gewürze
-Obst
-Zitrusfrüchte
-Kernobst
-Bananen
-Gemüse
-Kartoffeln
-Tomaten
-Kürbisgewächse mit
-geniessbarer Schale
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Melonen
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
+Stachelhäuter
+Weichtiere
+Säuglingsanfangsund Folgenahrung
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-
-0500000
-0700000
-0800000
-0100000
-0110000
-0130000
-0163020
-0200000
-0211000
-0231010
-0232000
-
-"
-
-0233000
-
-"
-"
-
-0233010
-0300000
-
-"
-"
-"
-"
-"
-Imazamox
-
-86
-
-0401000
-0500000
-0610000
-0700000
-0800000
-
-5
+Obst
+Hartschalenobst
+Äpfel
+Birnen
+Tafel- und Keltertrauben
+Erdbeeren
+Bananen
+Gemüse
 
 6
 Bemerkungen
 
-20
+0.003
+
+0.02
 0.05
-6
-15
-0.05
-0.05
-0.02
-5
-5
-2
-0.02
-0.02
-0.5
-0.2
-0.2
-
-übriges
-
-übriges
-5
-
-ausgenommen
-Melonen
-
-2
-0.02
-0.02
-0.02
 0.1
 0.1
 0.1
+
+bezogen auf den
+essbaren Anteil
+
+bezogen auf den
+essbaren Anteil
+"
+"
+bezogen auf essfertige Zubereitung
+"
+
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
+übriges
+
+ausgenommen
+Tomaten, Zwiebelgemüse
 
 817.021.23
 
@@ -14921,8 +15949,235 @@ wert
 mg/kg
 mg/kg
 
+"
+
+0300000
+
+0.02
+
+"
+"
+
+0401000
+0500000
+
+Hülsenfrüchte
+getrocknet
+Ölsaaten
+Getreide
+
+0.1
+0.1
+0.05
+0.05
+0.05
+0.5
+0.02
+
+"
+"
+"
+"
+"
+Hexaflumuron
+"
+Hexythiazox
+
+0500010
+0500090
+0610000
+0700000
+0800000
+0130000
+0211000
+
+Hydrogencyanid
+"
+Hymexazol
+
+0500000
+
+Imazalil
+
 0110000
 
+Gerste
+Weizen
+Tee
+Hopfen
+Gewürze
+Kernobst
+Kartoffeln
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Getreidemehl
+Getreide
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
+
+"
+"
+"
+
+0120000
+0130000
+0140000
+
+Hartschalenobst
+Kernobst
+Steinobst
+
+"
+
+0150000
+
+"
+"
+"
+
+0160000
+0211000
+0212000
+
+Beeren und Kleinobst
+Sonstige Früchte
+Kartoffeln
+Tropisches Wurzelund Knollengemüse
+
+"
+
+0213000
+
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0250000
+
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+
+5
+
+0.05
+0.02
+
+6
+Bemerkungen
+
+ausgenommen
+Gerste, Weizen
+
+Anhang der
+Verordnung (EU)
+Nr. 520/2011
+6
+15
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 750/2010
+"
+5
+Anhang der
+Verordnung (EU)
+Nr. 750/2010
+"
+"
+0.02
+
+5
+Anhang der
+Verordnung (EU)
+Nr. 750/2010
+"
+"
+"
+"
+"
+
+97
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+0110000
+
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
@@ -14966,14 +16221,109 @@ Erdbeeren
 "
 "
 "
-"
-"
 
 0220000
 0231000
 0232010
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Solanaceae
+Gurken
+
+"
+"
+"
+Imazamox
+
+0700000
+0800000
+0900000
+
+Imazaquin
+Imazosulfuron
+Imidacloprid
+
+98
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 893/2010
+"
+"
+"
+1
+Anhang der
+Verordnung (EU)
+Nr. 893/2010
+"
+"
+"
+"
+"
+"
+1
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+
 0232020
 0233000
+
+0.5
 
 "
 "
@@ -14997,138 +16347,34 @@ Erdbeeren
 0251030
 0252000
 
-Strauchbeeren
-(Rubus-Arten)
-Andere Beeren und
-Kleinobst
-Sonstige Früchte
-Wurzel- und Knollengemüse
-Zwiebelgemüse
-Solanaceae
-Gurken
 Einlegegurken
 Kürbisgewächse
 mit ungeniessbarer
 Schale
 Zuckermais
-Sonstiges Fruchtgemüse
+sonstiges Fruchtgemüse
 Kohlgemüse
 Kopfsalat und
 andere Salatarten
 einschliesslich
 Brassicaceen
-Salat, Lactuca sativa
-L.
+Salat, Lactuca
+sativa L.
 Endivien
 Spinat und
 verwandte Arten
 
 "
+"
+"
+"
+"
 
 0253000
-
-Imazaquin
-Imazosulfuron
-Imidacloprid
-
-Weinblätter
-
-5
-
-6
-Bemerkungen
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EU)
-Nr. 893/2010
-"
-"
-"
-1
-Anhang der
-Verordnung (EU)
-Nr. 893/2010
-"
-"
-"
-"
-"
-"
-1
-0.5
-Anhang der
-Verordnung (EU)
-Nr. 893/2010
-"
-"
-"
-übrige
-
-2
-
-2
-1
-Anhang der
-Verordnung (EU)
-Nr. 893/2010
-"
-
-87
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Imidacloprid
-"
-"
-"
-
 0254000
 0255000
 0256000
 0260000
-
-Brunnenkresse
-Treibzichorien
-Küchenkräuter frisch
-Hülsengemüse
-(frisch)
-Spargel
-Kardonen
-Fenchel
-Artischocken
-Lauch
-Rhabarber
-Bambussprossen
-Palmherzen
-übrige «Stängelgemüse»
-Speisepilze
 
 "
 "
@@ -15165,69 +16411,53 @@ Speisepilze
 0400000
 
 "
-"
 
 0500000
-0600000
-0700000
-0800000
-0900000
-0110000
 
+Weinblätter
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+Hülsengemüse
+(frisch)
+Spargel
+Kardonen
+Fenchel
+Artischocken
+Lauch
+Rhabarber
+Bambussprossen
+Palmherzen
+übrige «Stängelgemüse»
+Speisepilze
 Seetang
 Hülsenfrüchte
 getrocknet
 Ölsaaten und
 Ölfrüchte
 Getreide
-Tee, Kaffee, Kräutertees und Kakao
-Hopfen
-Gewürze
-Zuckerpflanzen
-Zitrusfrüchte
-
-"
-"
-"
-
-0120000
-0130000
-0140000
-
-Hartschalenobst
-Kernobst
-Steinobst
-
-"
-
-0151000
-
-"
-
-0152000
-
-Tafel- und Keltertrauben
-Erdbeeren
-
-"
-
-0153000
-
-"
-"
-"
-Indoxacarb
-
-88
-
-Strauchbeeren
-(Rubus-Arten)
 
 5
 
 6
 Bemerkungen
 
+Anhang der
+Verordnung (EU)
+Nr. 893/2010
+"
+"
+"
+übrige
+
+2
+
+2
+1
+Anhang der
+Verordnung (EU)
+Nr. 893/2010
+"
 "
 "
 "
@@ -15248,29 +16478,12 @@ Nr. 893/2010
 "
 "
 "
-"
 
-1
-2
-
-"
-"
-"
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-"
-"
-Summe der Isomeren S und R
-"
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-"
+99
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -15291,7 +16504,45 @@ wert
 mg/kg
 mg/kg
 
+"
+
+0600000
+
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Zitrusfrüchte
+
+"
+"
+"
 Indoxacarb
+
+0700000
+0800000
+0900000
+0110000
+
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151000
+
+"
+
+0152000
+
+"
+
+0153000
+
+"
 
 0154000
 
@@ -15311,6 +16562,8 @@ Indoxacarb
 0241000
 0242010
 
+Strauchbeeren
+(Rubus-Arten)
 Andere Beeren und
 Kleinobst
 Sonstige Früchte
@@ -15348,7 +16601,7 @@ Blattkohle
 
 Kohlrabi
 Blattgemüse und
-Frische Kräuter
+frische Kräuter
 Hülsengemüse
 (frisch)
 Stängelgemüse
@@ -15360,12 +16613,102 @@ Stängelgemüse
 Stangensellerie
 
 "
-"
 
 0270050
-0280000
 
 Artischocken
+
+100
+
+5
+
+6
+Bemerkungen
+
+"
+
+Hartschalenobst
+Kernobst
+Steinobst
+Tafel- und Keltertrauben
+Erdbeeren
+
+2
+
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 520/2011
+"
+"
+"
+Summe der Isomeren
+S und R
+Anhang der
+Verordnung (EU)
+Nr. 520/2011
+"
+"
+"
+"
+
+0.1
+3
+0.02
+
+"
+"
+"
+Summe der Isomeren
+S und R
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 520/2011
+"
+"
+"
+
+0.02
+2
+0.1
+
+übriges; Summe der
+Isomeren S und R
+Summe der Isomeren
+S und R
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0280000
+
 Speisepilze
 
 "
@@ -15410,2365 +16753,89 @@ Ioxynil
 
 0100000
 
-5
-
-6
-Bemerkungen
-
-"
-"
-"
-
-0.1
-3
-0.02
-
-"
-"
-"
-Summe der Isomeren S und R
-"
-"
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-"
-"
-"
-
-0.02
-2
-0.1
-
-übrige; Summe der
-Isomeren S und R
-Summe der Isomeren S und R
-"
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-"
-"
-"
-"
-"
-"
-"
-"
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-
-0.05
-
-89
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Ioxynil
-"
-"
-"
-"
-"
-"
-"
-
-0200000
-0213020
-0213060
-0220010
-0220020
-0220030
-0220040
-0300000
-
-0.05
-0.2
-0.2
-0.2
-0.2
-0.2
-3
-0.05
-
-übriges
-
-"
-"
-"
-"
-"
-Iprodion
-"
-"
-"
-"
-"
-"
-
-0401000
-0500000
-0610000
-0700000
-0800000
-0100000
-0110030
-0110050
-0120060
-0130000
-0140000
-0150000
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0152000
-0162010
-0200000
-0213020
-0213030
-0213040
-0213060
-0213070
-0213080
-0220010
-0220020
-0220030
-0220040
-0231010
-0231020
-
-"
-
-0231030
-
-Gemüse
-Karotten
-Pastinaken
-Knoblauch
-Zwiebeln
-Schalotten
-Frühlingszwiebeln
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-Obst
-Zitronen
-Mandarinen
-Haselnüsse
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Wein
-Erdbeeren
-Kiwi
-Gemüse
-Karotten
-Knollensellerie
-Meerrettich
-Pastinaken
-Petersilienwurzel
-Rettich
-Knoblauch
-Zwiebeln
-Schalotten
-Frühlingszwiebeln
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-
-90
-
-5
-
-0.1
-0.05
-0.1
-0.1
-0.1
-0.02
-5
-1
-0.2
-5
-3
-
-6
-
-übriges
-
-10
-
-ausgenommen
-Erdbeeren
-
-2
-15
-5
-0.02
-0.5
-0.3
-0.5
-0.5
-0.5
-0.3
-0.2
-0.2
-0.2
-3
-5
-5
-5
-
-übriges
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-5
-
-Iprodion
-
-0232000
-
-2
-
-"
-
-0233000
-
-"
-"
-"
-
-0241010
-0241020
-0242000
-
-Kürbisgewächse mit
-geniessbarer Schale
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Brokkoli
-Blumenkohl
-Kopfkohle
-
-"
-"
-"
-"
-
-0242010
-0243010
-0244000
-0251000
-
-"
-"
-"
-
-0255000
-0256000
-0260010
-
-"
-
-0260030
-
-"
-
-0260040
-
-"
-"
-
-0270070
-0300000
-
-"
-
-6
-Bemerkungen
-
-1
-0.1
-0.1
-5
-0.5
-5
-0.1
-
-0401000
-
-Rosenkohl
-Chinakohl
-Kohlrabi
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Treibzichorien
-Küchenkräuter frisch
-Bohnen frisch,
-mit Hülsen
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Rhabarber
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-
-"
-"
-"
-"
-
-0401010
-0401050
-0401060
-0500000
-
-Leinsamen
-Sonnenblumenkerne
-Rapssamen
-Getreide
-
-0.5
-0.5
-0.5
-0.02
-
-"
-"
-"
-"
-"
-"
-
-0500010
-0500050
-0500060
-0500090
-0610000
-0700000
-
-Gerste
-Hafer
-Reis
-Weizen
-Tee
-Hopfen
-
-0.5
-0.5
-3
-0.5
-0.1
-0.1
-
-ausgenommen
-Rosenkohl
-
-10
-
-2
-10
-5
-2
-0.3
-0.2
-0.2
-0.02
-
-ausgenommen
-Leinsamen, Rapssamen, Sonnenblumenkerne
-
-ausgenommen
-Gerste, Hafer, Reis,
-Weizen
-
-91
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Iprodion
-"
-"
-
-0810000
-0820010
-0820020
-
-0.1
-0.1
-0.1
-
-"
-"
-"
-"
-
-0820030
-0820040
-0820050
-0820060
-
-"
-"
-"
-
-0820070
-0820080
-0820990
-
-"
-"
-
-0830000
-0840000
-
-"
-"
-
-0850000
-0860000
-
-"
-
-0870000
-
-Samen «Gewürze»
-Piment
-Anispfeffer
-(Chinapfeffer)
-Kümmel
-Kardamom
-Wacholderbeeren
-Pfeffer, schwarz
-und weiss
-Vanilleschoten
-Tamarinden
-übrige «Gewürze/
-Früchte und Beeren»
-Rinde «Gewürze»
-Wurzeln oder
-Rhizome «Gewürze»
-Knospen «Gewürze»
-Blütennarbe
-«Gewürze»
-Samenmantel
-«Gewürze»
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Gerste
-Hafer
-Roggen
-Weizen
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-
-Iprovalicarb
-Isoproturon
-Isopyrazam
-"
-"
-"
-Isoxaben
-
-0500010
-0500050
-0500070
-0500090
-
-Isoxaflutol
-
-0100000
-
-"
-"
-
-0200000
-0300000
-
-"
-"
-
-0401000
-0500000
-
-92
-
-Gemüse
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-
-5
-
-6
-Bemerkungen
-
-2
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.6
-0.6
-0.2
-0.2
-
-0.05
-
-0.05
-0.05
-0.1
-0.05
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Summe von
-Isoxaflutol, RPA
-202248 und RPA
-203328, ausgedrückt
-als Isoxaflutol
-"
-"
-"
-"
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Isoxaflutol
-"
-"
-Kresoxim-methyl
-"
-
-0610000
-0700000
-0800000
-0130000
-0150000
-
-Tee
-Hopfen
-Gewürze
-Kernobst
-Beeren und Kleinobst
-Oliven
-Randen
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Kürbisgewächse mit
-geniessbarer Schale
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Spargel
-Lauch
-Getreide
-Hopfen
-Gewürze
-Zuckerrüben
-Kernobst
-
-0.1
-0.1
-0.1
-0.2
-1
-
-0.05
-5
-0.05
-0.1
-0.1
-0.05
-15
-
-als Cu
-
-15
-15
-
-"
-"
-
-0200000
-0700000
-0800000
-0900010
-0700000
-0800000
-0110000
-
-Steinobst
-Beeren und Kleinobst
-Gemüse
-Hopfen
-Gewürze
-Zuckerrüben
-Hopfen
-Gewürze
-Zitrusfrüchte
-
-15
-1000
-40
-15
-0.02
-0.02
-0.2
-
-"
-"
-"
-"
-
-0110010
-0110020
-0120000
-0130000
-
-Grapefruits
-Orangen
-Hartschalenobst
-Kernobst
-
-0.1
-0.1
-0.05
-0.1
-
-"
-"
-"
-"
-
-0213010
-0231010
-0231020
-
-"
-"
-
-0231030
-0232000
-
-"
-
-0233000
-
-"
-0270010
-"
-0270060
-"
-0500000
-"
-0700000
-"
-0800000
-"
-0900010
-Kupferverbindungen 0130000
-(Kupfer)
-"
-0140000
-"
-0150000
-"
-"
-"
-"
-Lactofen
-"
-LambdaCyhalothrin
-"
-"
-"
-"
-
-5
-
-6
-Bemerkungen
-
-"
-"
-"
-
-0.2
-0.05
-0.5
-1
-0.5
-0.5
-0.2
-
-ausgenommen
-Grapefruits, Orangen
-
-93
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-LambdaCyhalothrin
-"
-"
-"
-
-0140000
-
-Steinobst
-
-0.1
-
-ausgenommen
-Aprikosen, Pfirsiche
-
-0140010
-0140030
-0150000
-
-Aprikosen
-Pfirsiche
-Beeren und Kleinobst
-
-0.2
-0.2
-0.1
-
-"
-
-0151000
-
-0.2
-
-"
-"
-"
-"
 "
 
-0152000
-0153030
-0163030
 0210000
 
-Tafel- und Keltertrauben
-Erdbeeren
-Himbeeren
-Oliven
-Mangos
-Wurzel- und Knollengemüse
-
+"
 "
 "
 "
 
-0213030
-0213080
 0220000
-
-Knollensellerie
-Rettich
-Zwiebelgemüse
-
-0.1
-0.1
-0.02
-
-"
-"
-
-0220040
 0230000
-
-Frühlingszwiebeln
-Fruchtgemüse
-
-0.05
-0.1
-
-"
-"
-
-0231030
-0233000
-
-0.5
-0.05
-
-"
-"
-
-0234000
 0240000
-
-Auberginen
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Zuckermais
-Kohlgemüse
-
-"
-"
-"
-
-0242020
-0243000
 0250000
 
-Kopfkohl
-Blattkohle
-Blattgemüse und
-Frische Kräuter
-
-0.2
-1
-0.1
-
-94
-
-0.5
-0.2
-0.5
-0.1
-0.02
-
-0.05
-0.1
-
-5
-
-6
-
-ausgenommen
-Erdbeeren, Himbeeren, Tafel- und
-Keltertrauben
-
-ausgenommen
-Knollensellerie,
-Rettich
-
-ausgenommen
-Frühlingszwiebeln
-ausgenommen
-Auberginen, Kürbisgewächse mit
-ungeniessbarer
-Schale, Zuckermais
-
-ausgenommen
-Blattkohle, Kopfkohl
-
-ausgenommen
-Kopfsalat und
-andere Salatarten
-einschl. Brassicaceen, Küchenkräuter
-frisch, Spinat
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-LambdaCyhalothrin
-
-0251000
-
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Salat, Lactuca sativa
-L.
-Spinat
-Mangold
-Küchenkräuter frisch
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Stängelgemüse
-
-1
-
-ausgenommen
-Lactuca sativa L.
-
 "
 
-0251020
+0260000
 
 "
-"
-"
-"
-
-0252010
-0252030
-0256000
-0260010
-
-"
-
-0260020
-
-"
-
-0260030
-
-"
-
-0260040
-
 "
 
 0270000
-
-"
-"
-"
-"
-"
-
-0270030
-0270040
-0270060
-0280010
-0280020
-
-"
-
-0300000
-
-"
-"
-
-0401000
-0500000
-
-"
-"
-"
-"
-"
-Lenacil
-
-0500010
-0610000
-0700000
-0800000
-0900010
-
-Linuron
-"
-"
-"
-
-0100000
-0200000
-0213020
-0213030
-
-5
-
-6
-
-0.5
-0.5
-0.5
-1
-0.2
-0.02
-0.2
-0.2
-0.1
-
-Stangensellerie
-Fenchel
-Lauch
-Zuchtpilze
-Speisepilze wildwachsend
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-
-0.3
-0.3
-0.3
-0.02
-0.5
-
-Gerste
-Tee
-Hopfen
-Gewürze
-Zuckerrüben
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-Gemüse
-Karotten
-Knollensellerie
-
-0.05
-1
-10
-0.05
-0.02
-
-ausgenommen
-Fenchel, Lauch,
-Stangensellerie
-
-0.02
-0.05
-0.02
-
-ausgenommen
-Gerste
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.05
-0.05
-0.2
-0.5
-
-übriges
-
-95
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Linuron
-"
-"
-"
-
-0213060
-0213070
-0256000
-0260010
-
-0.2
-0.2
-1
-0.1
-
-"
-
-0260020
-
-"
-
-0260030
-
-"
-
-0260040
-
-"
-"
-"
-
-0270030
-0270040
-0300000
-
-Pastinaken
-Petersilienwurzel
-Küchenkräuter frisch
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Stangensellerie
-Fenchel
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-"
-"
-"
-"
-"
-Lufenuron
-
-0401000
-0500000
-0610000
-0700000
-0800000
-
-Malathion
-
-Maleinsäurehydrazid
-Mancozeb
-Mandipropamid
-"
-"
-"
-"
-
-96
-
-0211000
-0220020
-0220030
-0251000
-
-Tafel- und Keltertrauben
-Kartoffeln
-Zwiebeln
-Schalotten
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-
-6
-Bemerkungen
-
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.1
-0.05
-0.1
-0.1
-0.1
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008 (Änderung von Anhang II)
-und Anhang der
-Verordnung (EG)
-Nr. 839/2008
-(Änderung von
-Anhang IIIA)
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-s. Dithiocarbamate
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-0151000
-
-5
-
-2
-0.01
-0.2
-0.2
-7
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Mandipropamid
-"
-"
-Maneb
-MCPA
-
-0255000
-0700000
-0800000
-
-Treibzichorien
-Hopfen
-Gewürze
-
-7
-0.02
-0.02
-
-MCPB
-Mecarbam
-"
-"
-"
-Mecoprop
-Mepanipyrim
-"
-"
-
-0100000
-0130000
-0151000
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0152000
-0153010
-0153030
-0200000
-0220010
-0220020
-0220030
-0231010
-0255000
-0260010
-
-"
-
-0260020
-
-"
-
-0300000
-
-"
-"
-"
-"
-"
-
-0401000
-0500000
-0610000
-0700000
-0800000
-
-Tee
-Hopfen
-Gewürze
-pflanzliche Lebensmittel
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-Kernobst
-Tafel- und Keltertrauben
-Erdbeeren
-Brombeeren
-Himbeeren
-Gemüse
-Knoblauch
-Zwiebeln
-Schalotten
-Tomaten
-Treibzichorien
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-
-6
-Bemerkungen
-
-s. Dithiocarbamate
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-s. MCPA
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-0610000
-0700000
-0800000
-
-5
-
-0.1
-0.1
-0.1
-0.05
-
-0.01
-0.5
-3
-2
-0.5
-0.5
-0.01
-0.1
-0.1
-0.1
-1
-0.5
-0.2
-
-übrige
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-übriges
-
-übriges
-
-0.2
-0.01
-0.02
-0.01
-0.02
-0.02
-0.02
-
-97
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Mepiquat
-
-0100000
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kartoffeln
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-
-"
-
-0110000
-
-Zitrusfrüchte
-
-0.5
-
-"
-"
-
-0130000
-0150000
-
-Kernobst
-Beeren und Kleinobst
-
-1
-0.5
-
-"
-
-0151000
-
-2
-
-"
-"
-
-0200000
-
-Tafel- und Keltertrauben
-Wein
-Gemüse
-
-"
-
-0213020
-
-Karotten
-
-0.1
-
-"
-"
-"
-"
-
-0213040
-0213060
-0213080
-0220000
-
-Meerrettich
-Pastinaken
-Rettich
-Zwiebelgemüse
-
-0.1
-0.1
-0.1
-0.5
-
-"
-
-0220040
-
-Frühlingszwiebeln
-
-0.2
-
-"
-"
-
-0231010
-0231020
-
-0.2
-0.5
-
-"
-"
-"
-"
-
-0231030
-0232010
-0233010
-0233030
-
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Gurken
-Melonen
-Wassermelonen
-
-Mepronil
-"
-"
-Mesosulfuronmethyl
-
-0211000
-0700000
-0800000
-
-Mesotrion
-Metalaxyl
-
-98
-
-5
-
-6
-Bemerkungen
-
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-0.05
-0.1
-0.1
-
-0.05
-
-0.6
-0.05
-
-0.2
-0.5
-0.2
-0.2
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-übriges; Summe
-aller Isomere
-Summe aller
-Isomere
-"
-ausgenommen Tafelund Keltertrauben;
-Summe aller
-Isomere
-Summe aller
-Isomere
-"
-übriges; Summe
-aller Isomere
-Summe aller
-Isomere
-"
-"
-"
-ausgenommen
-Frühlingszwiebeln;
-Summe aller
-Isomere
-Summe aller
-Isomere
-"
-"
-"
-"
-"
-"
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
-
-Metalaxyl
-"
-"
-"
-"
-
-0241010
-0241020
-0242020
-0243020
-0251000
-
-Brokkoli
-Blumenkohl
-Kopfkohl
-Grünkohl
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Endivien
-
-0.2
-0.2
-1
-0.2
-2
-
-"
-"
-"
-"
-ausgenommen
-Endivien; Summe
-aller Isomere
-
-1
-
-Spinat
-Treibzichorien
-Küchenkräuter frisch
-Lauch
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Ackerbohnen
-Getreide
-
-0.3
-0.3
-2
-0.2
-0.05
-
-Summe aller
-Isomere
-"
-"
-"
-"
-"
-
-"
-
-0251030
-
-"
-"
-"
-"
-"
-
-0252010
-0255000
-0256000
-0270060
-0300000
-
-"
-"
-"
-"
-"
-Metaldehyd
-
-0401000
-0500000
-0610000
-0700000
-0800000
-
-Metamitron
-Metazachlor
-Metconazol
-Methabenzthiazuron 0130000
-"
-0140000
-"
-0150000
-"
-
-0260030
-
-"
-
-0260040
-
-"
-"
-
-0500000
-
-0.1
-0.05
-0.1
-10
-0.1
-
-5
-
-6
-
-"
-"
-"
-"
-"
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-Anhang der
-Verordnung (EU)
-Nr. 893/2010
-
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-
-99
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-0.1
-0.1
-
-0100000
-
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-
-"
-"
-
-0140030
-0200000
-
-Pfirsiche
-Gemüse
-
-0.05
-0.01
-
-"
-
-0260030
-
-"
-
-0300000
-
-0.01
-
-"
-
-0401000
-
-Erbsen frisch,
-mit Hülsen
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-
-0401070
-0401090
-0610000
-0700000
-0800000
-0100000
-
-Sojabohnen
-Baumwollsamen
-Tee
-Hopfen
-Gewürze
-Obst
-
-0.2
-0.2
-0.02
-0.02
-0.1
-0.1
-
-"
-"
-"
-"
-"
-
-0110000
-0120000
-0140040
-
-Zitrusfrüchte
-Hartschalenobst
-Pflaumen
-Oliven
-Gemüse
-
-"
-"
-
-0211000
-0300000
-
-"
-
-0401000
-
-"
-"
-"
-"
-"
-
-0401060
-
-Methabenzthiazuron 0700000
-"
-0800000
-Methacrifos
-Methamidophos
-
-"
-"
-"
-"
-"
-Methidathion
-
-100
-
-0200000
-
-0500000
-0610000
-0630000
-
-5
-
-6
-Bemerkungen
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-ausgenommen
-Pfirsiche
-
-0.01
-
-ausgenommen
-Erbsen frisch,
-mit Hülsen
-0.5
-
-0.01
-
-ausgenommen
-Baumwollsamen,
-Sojabohnen
-
-ausgenommen
-Hartschalenobst,
-Oliven, Pflaumen,
-Zitrusfrüchte
-2
-
-0.05
-0.2
-1
-0.05
-
-Kartoffeln
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-
-0.02
-0.02
-
-Rapssamen
-Olivenöl, nativ
-Getreide
-Tee
-Kräutertee
-
-0.05
-
-ausgenommen
-Kartoffeln
-
-0.02
-
-ausgenommen
-Rapssamen
-0.5
-
-0.02
-0.1
-0.5
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Methidathion
-"
-"
-Methiocarb
-
-0700000
-0800000
-0900010
-0700000
-
-Hopfen
-Gewürze
-Zuckerrüben
-Hopfen
-
-5
-0.1
-0.05
-0.1
-
-0800000
-
-Gewürze
-pflanzliche Lebensmittel
-
-0.1
-0.05
-
-0100000
-
-Obst
-
-0.2
-
-"
-
-0110000
-
-Zitrusfrüchte
-
-0.02
-
-"
-"
-"
-"
-"
-
-0120000
-0130010
-0130020
-0130030
-0140000
-
-Hartschalenobst
-Äpfel
-Birnen
-Quitten
-Steinobst
-
-0.05
-0.02
-0.02
-0.02
-0.02
-
-"
-
-0140020
-
-Kirschen
-
-0.1
-
-"
-"
-"
-"
-"
-"
-
-0151010
-0151020
-0163020
-0163030
-0163080
-0200000
-
-Tafeltrauben
-Keltertrauben
-Bananen
-Mangos
-Ananas
-Gemüse
-
-0.5
-0.02
-0.02
-0.02
-0.2
-
-"
-
-0210000
+0280000
 
 Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
 
 "
-"
 
-Methomyl
+0290000
+
+Seetang
 
 5
-
-0.02
-
-0.05
 
 6
 Bemerkungen
 
-inkl. Sulfoxid und
-Sulfon, berechnet als
-Methiocarb
-"
-ausgenommen
-Gewürze, Hopfen;
-inkl. Sulfoxid und
-Sulfon, berechnet als
-Methiocarb
-übriges; Summe von
-Methomyl und
-Thiodicarb, berechnet als Methomyl
-Summe von Methomyl und Thiodicarb,
-berechnet als
-Methomyl
-"
-"
-"
-"
-ausgenommen
-Kirschen; Summe
-von Methomyl und
-Thiodicarb, berechnet als Methomyl
-Summe von Methomyl und Thiodicarb,
-berechnet als
-Methomyl
+Anhang der
+Verordnung (EU)
+Nr. 520/2011
 "
 "
 "
 "
 "
-übriges; Summe von
-Methomyl und
-Thiodicarb, berechnet als Methomyl
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 893/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+"
+"
+0.05
+Anhang der
+Verordnung (EU)
+Nr. 893/2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
 "
 
 101
@@ -17796,15 +16863,50 @@ wert
 mg/kg
 mg/kg
 
-Bemerkungen
+"
 
-Methomyl
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Iprodion
+
+0700000
+0800000
+0900000
+0100000
+
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Obst
+
+"
+"
 
 0211000
+0212000
 
-Kartoffeln
+"
 
-0.02
+0213000
 
 "
 "
@@ -17816,154 +16918,116 @@ Kartoffeln
 
 0213020
 0213030
+0213040
+0213060
+0213070
 0213080
-0213100
-0231000
-0232010
-0233000
+0220000
 
-0.02
-
-"
-"
-
-0234000
-0240000
-
+Kartoffeln
+Tropisches Wurzelund Knollengemüse
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
 Karotten
 Knollensellerie
+Meerrettich
+Pastinaken
+Petersilienwurzel
 Rettich
-Kohlrüben
-Solanaceae
-Gurken
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Zuckermais
-Kohlgemüse
-
-Summe von Methomyl und Thiodicarb,
-berechnet als
-Methomyl
-"
-"
-"
-"
-"
-"
-"
-
-"
-
-0251020
-
-Salat, Lactuca sativa
-L.
+Zwiebelgemüse
 
 "
 "
 "
 "
 
-0251030
-0256000
-0270060
-0300000
+0230000
+0241010
+0241020
+0242000
 
-0.02
-0.3
-0.02
-0.05
-
-"
-
-0401000
-
-Endivien
-Küchenkräuter frisch
-Lauch
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-
-"
-
-0401020
-
-Erdnüsse
-
-0.1
+Fruchtgemüse
+Brokkoli
+Blumenkohl
+Kopfkohle
 
 "
 "
 "
 "
+
+0242010
+0243010
+0244000
+0250000
+
+Rosenkohl
+Chinakohl
+Kohlrabi
+Blattgemüse und
+frische Kräuter
+
+"
+
+0260000
+
 "
 "
 
-0401070
-0401090
-0500000
-0610000
-0700000
-0800000
+0270000
+0290000
 
-Sojabohnen
-Baumwollsamen
-Getreide
-Tee
-Hopfen
-Gewürze
-
-0.1
-0.1
-0.05
-0.1
-10
-0.1
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Seetang
 
 102
 
 5
 
-0.02
-0.02
-0.02
-0.02
-0.02
-0.02
-0.02
-0.02
-
-0.1
-
-0.05
-
 6
+Bemerkungen
 
 "
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+0.02
+
+übriges
+
+0.5
+0.3
+0.5
+0.5
+0.5
+0.3
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+0.1
+0.1
+5
+
 ausgenommen
-Rosenkohl; Summe
-von Methomyl und
-Thiodicarb, berechnet als Methomyl
-Summe von Methomyl und Thiodicarb,
-berechnet als
-Methomyl
-"
-"
-"
-"
-ausgenommen
-Baumwollsamen,
-Erdnüsse, Sojabohnen; Summe von
-Methomyl und
-Thiodicarb, berechnet als Methomyl
-Summe von Methomyl und Thiodicarb,
-berechnet als
-Methomyl
-"
-"
-"
+Rosenkohl
+
+0.5
+5
+0.1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 "
 "
 "
@@ -17991,26 +17055,66 @@ wert
 mg/kg
 mg/kg
 
-Bemerkungen
+"
 
-Methomyl
-Methopren
+0300000
 
-0900010
+"
 
-0.05
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+"
+"
+"
+Iprovalicarb
+
+0700000
+0800000
+0900000
+
+Isoproturon
+Isopyrazam
+Isoxaben
+Isoxaflutol
+
+Kresoxim-methyl
 
 0110000
 
-Zuckerrüben
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
 Zitrusfrüchte
 
+"
 "
 "
 "
@@ -18018,102 +17122,76 @@ Zitrusfrüchte
 0120000
 0130000
 0140000
-
-Hartschalenobst
-Kernobst
-Steinobst
+0151000
 
 "
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 839/2008 (Änderung von Anhang II)
-und Anhang der
-Verordnung (EG)
-Nr. 149/2008
-(Änderung von
-Anhang IIIB)
 "
+
+0152000
+0153000
 
 "
 
-0150000
+0154000
 
-"
 "
 
 0160000
 
-Beeren und Kleinobst
-Wein
+Hartschalenobst
+Kernobst
+Steinobst
+Tafel- und Keltertrauben
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
 Sonstige Früchte
-
-"
-
-0210000
-
-"
-"
-"
-"
-
-0220000
-0230000
-0240000
-0250000
-
-"
-
-0260000
-
-Methoxychlor
-Methoxyfenozid
-
-Wurzel- und Knollengemüse
-Zwiebelgemüse
-Fruchtgemüse
-Kohlgemüse
-Blattgemüse und
-Frische Kräuter
-Hülsengemüse
-(frisch)
 
 5
 
 6
+Bemerkungen
 
-2
+"
+"
+"
+"
+"
+"
+"
 Anhang der
 Verordnung (EG)
-Nr. 839/2008 (Änderung von Anhang II)
-und Anhang der
-Verordnung (EG)
 Nr. 149/2008
-(Änderung von
-Anhang IIIB)
-"
-0.5
 Anhang der
 Verordnung (EG)
-Nr. 839/2008 (Änderung von Anhang II)
-und Anhang der
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+Anhang der
 Verordnung (EG)
 Nr. 149/2008
-(Änderung von
-Anhang IIIB)
+Anhang der
+Verordnung (EG)
+Nr. 149/2008 und
+Anhang der
+Verordnung (EU)
+Nr. 459/2010 (Änderung der Rückstandsdefinition)
+Anhang der
+Verordnung (EU)
+Nr. 813/2011
 "
 "
 "
 "
 "
-0.02
-
-übriges
+"
+1
+Anhang der
+Verordnung (EU)
+Nr. 813/2011
 
 103
 
@@ -18140,36 +17218,44 @@ wert
 mg/kg
 mg/kg
 
-Methoxyfenozid
+"
 
-0260010
+0210000
 
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Erbsen frisch,
-ohne Hülsen
-Stängelgemüse
+"
+"
+"
 
-2
+0220000
+0231000
+0232000
 
 "
 
-0260020
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+"
+
+0240000
+0250000
 
 "
 
-0260040
+0260000
 
+"
+"
+"
 "
 
 0270000
-
-"
-"
-"
-
 0280000
 0290000
 0300000
@@ -18184,57 +17270,22 @@ Stängelgemüse
 0500000
 0600000
 
-"
-"
-"
-Methylbromid
-"
-"
-"
-"
-
-0700000
-0800000
-0900000
-0120000
-
-0500000
-
-"
-"
-"
-"
-
-0610000
-0620000
-0630000
-0640000
-
-"
-"
-Metiram
-
-0800000
-
-104
-
-6
-Bemerkungen
-
-0.3
-0.3
-Anhang der
-Verordnung (EG)
-Nr. 839/2008 (Änderung von Anhang II)
-und Anhang der
-Verordnung (EG)
-Nr. 149/2008
-(Änderung von
-Anhang IIIB)
-"
-"
-"
-
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Solanaceae
+Kürbisgewächse mit
+geniessbarer Schale
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
 Speisepilze
 Seetang
 Hülsenfrüchte
@@ -18246,45 +17297,55 @@ Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
 Zuckerpflanzen
+Zitrusfrüchte
+
+"
+0700000
+"
+0800000
+"
+0900000
+Kupferverbindungen 0110000
+(Kupfer)
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151000
+
 Hartschalenobst
-Trockenobst
-Trockengemüse
-Getreide
-zum Rohgenuss
-bestimmte Getreideprodukte
-Tee
-Kaffeebohnen
-Kräutertee
-Kakaobohnen
-(fermentiert oder
-getrocknet)
-Gewürze
-Eipulver
+Kernobst
+Steinobst
+Tafel- und Keltertrauben
+
+"
+"
+
+0152000
+0153000
+
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
+
+104
 
 5
 
-"
-"
-"
-
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
-0.01
+6
+Bemerkungen
 
 "
 "
 "
-zum Zeitpunkt
-der Abgabe an den
-Konsumenten
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 813/2011
 "
 "
 "
@@ -18295,7 +17356,29 @@ Konsumenten
 "
 "
 "
-s. Dithiocarbamate
+"
+"
+
+15
+15
+
+15
+15
+
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+als Cu
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+als Cu
+"
 
 817.021.23
 
@@ -18320,153 +17403,182 @@ wert
 mg/kg
 mg/kg
 
-Metobromuron
-Metolachlor
+"
 
-0200000
+0154000
 
-Gemüse
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Tafel- und Keltertrauben
-Karotten
-Getreide
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kartoffeln
-Karotten
-Tomaten
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Spargel
-Ackerbohnen
-Sojabohnen
-Getreide
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Hopfen
-Gewürze
-
-0.1
-
-Metosulam
-Metoxuron
-
-0151000
+15
 
 "
+
+0160000
+
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+
 "
-Metrafenon
 
-0213020
-0500000
+0210000
 
-Metribuzin
+15
+
 "
 "
 "
 
-0211000
-0213020
-0231010
-0260030
+0220000
+0230000
+0240000
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
 
 "
 
-0260040
+0250000
 
 "
+
+0260000
+
+"
+
+0270000
+
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+
+"
+"
+
 0270010
+0280000
+
+Spargel
+Speisepilze
+
 "
-"
-0401070
-"
-0500000
-"
-0700000
-"
-0800000
-Metsulfuron-methyl
-Mevinphos
-Milbemectin
-Molinat
-Monolinuron
-Monuron
 "
 
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
 0700000
 0800000
+0900010
+0700000
+0800000
+0110000
+
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerrüben
+Hopfen
+Gewürze
+Zitrusfrüchte
+
+0120000
+0130000
+0140000
+0140010
+0140020
+
+Hartschalenobst
+Kernobst
+Steinobst
+Aprikosen
+Kirschen
+
+"
+"
+"
+Lactofen
+"
+LambdaCyhalothrin
+"
+"
+"
+"
+"
 
 5
 
 6
 Bemerkungen
 
+"
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.05
-0.05
-0.05
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.1
-0.1
-0.1
-0.02
-0.02
-0.1
-0.02
-0.02
-0.05
-0.1
-0.1
+als Cu
 
-ausgenommen Mais
+15
+15
+
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+
+20
+
+ausgenommen
+Spargel; als Cu
+als Cu
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+
+15
+
+"
+"
+"
+"
+"
+als Cu
+
+15
+0.02
+0.02
 
 Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
+Verordnung (EU)
+Nr. 459/2010
+"
+"
+übriges
+
 0.1
-0.05
+0.2
+0.3
 
 105
 
@@ -18493,11 +17605,6 @@ wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
-Myclobutanil
-"
-"
 "
 "
 "
@@ -18505,155 +17612,547 @@ Myclobutanil
 "
 "
 
-0100000
-0110000
-0120000
-0130000
-0140010
-0140020
 0140030
 0140040
-0150000
+0151010
+0151020
+0152000
+0153000
 
-Obst
-Zitrusfrüchte
-Hartschalenobst
-Kernobst
-Aprikosen
-Kirschen
 Pfirsiche
 Pflaumen
-Beeren und Kleinobst
-Bananen
-Gemüse
-Karotten
-Meerrettich
-Pastinaken
-Petersilienwurzel
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Gurken
-Einlegegurken
-Zucchini
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Nüsslisalat
-Bohnen frisch,
-mit Hülsen
-Artischocken
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-0.02
-3
-0.05
-0.5
-0.3
-1
-0.5
-0.5
-1
-
-übriges
+Tafeltrauben
+Keltertrauben
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
 
 "
+
+0154000
+
 "
+
+0161000
+
+Andere Beeren und
+Kleinobst
+Essbare Schale
+«Sonstige Früchte»
+
 "
+
+0162000
+
 "
-"
+
+0163000
+
 "
 "
 "
 
 0163020
-0200000
-0213020
-0213040
-0213060
-0213070
+0163030
+0210000
+
+"
+
+0220000
+
+Zwiebelgemüse
+
+"
+"
+"
+
+0220020
 0231010
 0231020
 
 "
 "
+
+0231030
+0231040
+
+"
+"
+
+0231990
+0232000
+
 "
 "
 "
 
-0231030
 0232010
-0232020
 0232030
 0233000
 
 "
 "
 
-0251010
-0260010
+0234000
+0239000
 
-"
-"
-
-0270050
-0300000
-
-"
-"
-"
-"
-"
-Naphthylacetamid,
-1-
+Zwiebeln
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Okra, Griechische
+Hörnchen
+übrige «Solanaceae»
+Kürbisgewächse mit
+geniessbarer Schale
+Gurken
+Zucchini
+Kürbisgewächse mit
+ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
 
 106
 
-0401000
-0500000
-0610000
-0700000
-0800000
-
-2
-0.02
-0.2
-0.2
-0.2
-0.2
-0.3
-0.5
+Nicht essbare
+Schale, klein
+«Sonstige Früchte»
+Nicht essbare
+Schale, gross
+«Sonstige Früchte»
+Bananen
+Mangos
+Wurzel- und Knollengemüse
 
 5
 
 6
+Bemerkungen
+
+0.2
+0.2
+0.2
+0.2
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+0.2
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+0.02
+
+ausgenommen
+Bananen, Mangos
+
+0.1
+0.1
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+ausgenommen
+Zwiebeln
+
+0.2
+0.2
+0.1
+0.1
+0.5
+0.3
+0.3
+0.1
+
+ausgenommen
+Gurken, Zucchini
+0.1
+0.1
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+"
+
+0241010
+0241020
+0241990
+
+"
+
+0242000
+
+Brokkoli
+Blumenkohl
+übrige «Blumenkohle»
+Kopfkohle
+
+"
+"
+"
+"
+
+0242020
+0243000
+0244000
+0251000
+
+"
+
+0251020
+
+"
+
+0252000
+
+"
+"
+"
+
+0252010
+0252030
+0253000
+
+Kopfkohl
+Blattkohle
+Kohlrabi
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Salat, Lactuca
+sativa L.
+Spinat und
+verwandte Arten
+Spinat
+Mangold
+Weinblätter
+
+"
+"
+"
+
+0254000
+0255000
+0256000
+
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+
+"
+
+0260000
+
+"
+
+0270000
+
+Hülsengemüse
+(frisch)
+Stängelgemüse
+
+"
+"
+"
+"
+
+0270030
+0270040
+0270060
+0280000
+
+Stangensellerie
+Fenchel
+Lauch
+Speisepilze
+
+"
+
+0280020
+
+"
+
+0290000
+
+Speisepilze wildwachsend
+Seetang
+
+"
+
+0300000
+
+Hülsenfrüchte
+getrocknet
+
+5
+
+6
+Bemerkungen
+
+0.1
+0.1
+0.5
+0.1
+
+ausgenommen
+Kopfkohl
+0.2
+1
+
+0.1
+1
+
+ausgenommen
+Lactuca sativa L.
+
+0.5
+0.1
+
+ausgenommen
+Mangold, Spinat
+
+0.5
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+0.1
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+0.1
+
+ausgenommen
+Fenchel, Lauch,
+Stangensellerie
+0.3
+0.3
+0.3
+
+0.02
+
+ausgenommen
+Speisepilze wildwachsend
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+
+107
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Lenacil
+
+0700000
+0800000
+0900000
+
+Linuron
+
+0100000
+
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+
+"
+"
+
+0211000
+0212000
+
+"
+
+0213000
+
+"
+"
+"
+"
+"
+
+0213020
+0213030
+0213060
+0213070
+0220000
+
+"
+"
+"
+
+0230000
+0240000
+0250000
+
+"
+
+0260000
+
+"
+
+0260010
+
+"
+
+0260020
+
+"
+
+0260030
+
+"
+
+0260040
+
+"
+
+0270000
+
+108
+
+Kartoffeln
+Tropisches Wurzelund Knollengemüse
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
+Karotten
+Knollensellerie
+Pastinaken
+Petersilienwurzel
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Bohnen frisch,
+mit Hülsen
+Bohnen frisch,
+ohne Hülsen
+Erbsen frisch,
+mit Hülsen
+Erbsen frisch,
+ohne Hülsen
+Stängelgemüse
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+0.05
 
 übriges
 
-0.3
-0.1
-0.1
-0.1
 0.2
-5
-0.3
 0.5
-0.02
+0.2
+0.2
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
 0.05
-0.02
-0.05
-2
-0.05
+
+übriges
+
+0.1
+0.1
+0.1
+0.1
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
@@ -18681,153 +18180,151 @@ wert
 mg/kg
 mg/kg
 
-Naphthylessigsäure,
-1-
-
 "
 "
-"
-Nicosulfuron
-
-0401060
-0700000
-0800000
-
-Nikotin
 
 0280000
+0300000
 
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Erdbeeren
-Kohlgemüse
-Bohnen frisch, mit
-Hülsen
-Bohnen frisch, ohne
-Hülsen
-Rapssamen
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Speisepilze
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
+Zuckerpflanzen
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-Speisepilze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 
-0130000
-0130000
-0211000
-0241010
-0241020
-0242000
+"
+"
+"
+Lufenuron
+
 0700000
 0800000
+0900000
 
-Säuglingsanfangsund Folgenahrung
-Getreidebeikost und
-andere Beikost für
-Säuglinge und
-Kleinkinder
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kernobst
-Kernobst
-Kartoffeln
-Brokkoli
-Blumenkohl
-Kopfkohle
-Hopfen
-Gewürze
+Malathion
 
-Napropamid
+Maleinsäurehydrazid
+Mancozeb
+Mandipropamid
+
+Obst
+
+"
+
+0210000
+
+"
+"
 "
 "
 "
 
-0152000
+0220000
+0220020
+0220030
+0220040
+0230000
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Zwiebeln
+Schalotten
+Frühlingszwiebeln
+Fruchtgemüse
+
+"
+"
+
 0240000
-0260010
-0260020
-
-Nitrofen
-"
+0251000
 
 "
-Nitrothal-isopropyl
-Novaluron
-"
-"
-"
-"
-"
-"
-Omethoat
-"
-"
 
-o-Phenylphenol
+0252000
 
-Säuglingsanfangsund Folgenahrung
-Getreidebeikost und
-andere Beikost für
-Säuglinge und
-Kleinkinder
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-5
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Spinat und
+verwandte Arten
 
 6
 Bemerkungen
 
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 839/2008
+(Änderung von
+Anhang IIIA)
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-
-0.003
-0.003
-
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
+s. Dithiocarbamate
 Anhang der
 Verordnung (EU)
-Nr. 765/2010
-bezogen auf essfertige Zubereitung
+Nr. 812/2011
 "
 
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.3
-0.3
-0.01
-0.5
-0.5
-0.5
-0.01
-0.01
-0.003
-0.003
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+0100000
 
-s. Dimethoat
-bezogen auf essfertige Zubereitung
+5
+
+0.01
+0.2
+0.2
+7
+
+übriges
+
+Anhang der
+Verordnung (EU)
+Nr. 812/2011
+"
 "
 
-Anhang der
-Verordnung (EG)
-Nr. 304/2010
+"
 
-107
+109
 
 817.021.23
 
@@ -18852,6 +18349,2377 @@ wert
 mg/kg
 mg/kg
 
+"
+"
+"
+"
+
+0253000
+0254000
+0255000
+0256000
+
+Weinblätter
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Maneb
+MCPA
+
+0700000
+0800000
+0900000
+
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+MCPB
+Mecarbam
+
+0110000
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
+
+0120000
+
+Hartschalenobst
+
+Mecoprop
+Mepanipyrim
+
+"
+
+110
+
+5
+
+6
+Bemerkungen
+
+"
+"
+7
+Anhang der
+Verordnung (EU)
+Nr. 812/2011
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+s. Dithiocarbamate
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+s. MCPA
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 1050/2009
+(Änderung von
+Anhang II) und
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+5
+
+Bemerkungen
+
+"
+
+0130000
+
+Kernobst
+
+0.5
+
+"
+
+0140000
+
+Steinobst
+
+"
+
+0151010
+
+Tafeltrauben
+
+"
+"
+
+0151020
+0152000
+
+Keltertrauben
+Erdbeeren
+
+3
+
+"
+
+0153000
+
+Strauchbeeren
+(Rubus-Arten)
+
+0.01
+
+"
+
+0153010
+
+Brombeeren
+
+0.5
+
+Summe aus Mepanipyrim und seinem
+Metaboliten
+(2-Anilino-4-(2hydroxypropyl)-6methylpyrimidin),
+ausgedrückt als
+Mepanipyrim
+Anhang der
+Verordnung (EG)
+Nr. 1050/2009
+(Änderung von
+Anhang II) und
+Anhang der Verordnung (EG) Nr.
+149/2008 (Änderung
+von Anhang IIIB)
+Summe aus Mepanipyrim und seinem
+Metaboliten (2Anilino-4-(2hydroxypropyl)-6methylpyrimidin),
+ausgedrückt als
+Mepanipyrim
+"
+Anhang der
+Verordnung (EG)
+Nr. 1050/2009
+(Änderung von
+Anhang II) und
+Anhang der Verordnung (EG) Nr.
+149/2008 (Änderung
+von Anhang IIIB)
+übrige; Summe aus
+Mepanipyrim und
+seinem Metaboliten
+(2-Anilino-4-(2hydroxypropyl)-6methylpyrimidin),
+ausgedrückt als
+Mepanipyrim
+Summe aus Mepanipyrim und seinem
+Metaboliten (2Anilino-4-(2hydroxypropyl)-6methylpyrimidin),
+ausgedrückt als
+Mepanipyrim
+
+3
+
+6
+
+111
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+"
+"
+
+0153030
+0154000
+
+Himbeeren
+Andere Beeren und
+Kleinobst
+
+0.5
+
+"
+"
+
+0160000
+0210000
+
+"
+
+0220000
+
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+
+"
+Anhang der
+Verordnung (EG)
+Nr. 1050/2009
+(Änderung von
+Anhang II) und
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+
+0.01
+
+"
+
+0220010
+
+Knoblauch
+
+0.1
+
+"
+"
+"
+
+0220020
+0220030
+0230000
+
+Zwiebeln
+Schalotten
+Fruchtgemüse
+
+0.1
+0.1
+
+"
+"
+
+0240000
+0250000
+
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+
+übriges; Summe aus
+Mepanipyrim und
+seinem Metaboliten
+(2-Anilino-4-(2hydroxypropyl)-6methylpyrimidin),
+ausgedrückt als
+Mepanipyrim
+Summe aus Mepanipyrim und seinem
+Metaboliten
+(2-Anilino-4-(2hydroxypropyl)-6methylpyrimidin),
+ausgedrückt als
+Mepanipyrim
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 1050/2009
+(Änderung von
+Anhang II) und
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+
+112
+
+5
+
+6
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+"
+
+0260000
+
+Hülsengemüse
+(frisch)
+
+0.01
+
+"
+
+0260010
+
+Bohnen frisch,
+mit Hülsen
+
+0.2
+
+"
+
+0270000
+
+Stängelgemüse
+
+"
+"
+"
+
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Kartoffeln
+Hopfen
+Gewürze
+Keltertrauben
+
+übriges; Summe aus
+Mepanipyrim und
+seinem Metaboliten
+(2-Anilino-4-(2hydroxypropyl)-6methylpyrimidin),
+ausgedrückt als
+Mepanipyrim
+Summe aus Mepanipyrim und seinem
+Metaboliten
+(2-Anilino-4-(2hydroxypropyl)-6methylpyrimidin),
+ausgedrückt als
+Mepanipyrim
+Anhang der
+Verordnung (EG)
+Nr. 1050/2009
+(Änderung von
+Anhang II) und
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+
+"
+"
+"
+Mepiquat
+
+0700000
+0800000
+0900000
+
+Mepronil
+"
+"
+Meptyldinocap
+
+0211000
+0700000
+0800000
+0151020
+
+5
+
+6
+
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+0.05
+0.1
+0.1
+1
+
+Summe von Meptyldinocap und 2,4DNOP, ausgedrückt
+als Meptyldinocap
+
+113
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+0110000
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
+
+Mesosulfuronmethyl
+Mesotrion
+Metalaxyl
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151000
+
+"
+"
+
+0152000
+
+"
+
+0153000
+
+"
+
+0154000
+
+"
+
+0160000
+
+"
+
+0210000
+
+"
+"
+
+0220000
+0231000
+
+"
+"
+
+0231010
+0231020
+
+"
+"
+
+0231030
+0232000
+
+"
+
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+
+0240000
+
+114
+
+Hartschalenobst
+Kernobst
+Steinobst
+Tafel- und Keltertrauben
+Wein
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Solanaceae
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+0.6
+
+0.5
+0.5
+
+Summe aller Isomere
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Summe aller Isomere
+"
+Anhang der Verordnung (EG) Nr.
+839/2008
+"
+
+0.05
+0.2
+0.5
+0.2
+
+"
+übrige; Summe aller
+Isomere
+Summe aller Isomere
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+"
+
+0251000
+
+2
+
+ausgenommen
+Endivien; Summe
+aller Isomere
+
+"
+"
+
+0251030
+0252000
+
+1
+0.05
+
+"
+"
+"
+
+0252010
+0252020
+0253000
+
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Endivien
+Spinat und
+verwandte Arten
+Spinat
+Portulak
+Weinblätter
+
+"
+"
+"
+"
+
+0254000
+0255000
+0256000
+0260000
+
+Summe aller Isomere
+übriges; Summe aller
+Isomere
+Summe aller Isomere
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Metaldehyd
+
+0700000
+0800000
+0900000
+
+Metamitron
+Metazachlor
+Metconazol
+Methabenzthiazuron 0130000
+"
+0140000
+
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Kernobst
+Steinobst
+
+0.3
+1
+
+5
+
+6
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+Anhang der
+Verordnung (EU)
+Nr. 893/2010
+0.05
+0.05
+
+115
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0150000
+
+0.05
+
+"
+
+0260030
+
+"
+
+0260040
+
+"
+"
+"
+"
+Methacrifos
+
+0500000
+0700000
+0800000
+
+Methamidophos
+
+0100000
+
+Beeren und Kleinobst
+Erbsen frisch,
+mit Hülsen
+Erbsen frisch,
+ohne Hülsen
+Ackerbohnen
+Getreide
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+
+"
+"
+
+0140030
+0200000
+
+Pfirsiche
+Gemüse
+
+"
+
+0260030
+
+"
+
+0300000
+
+"
+
+0401000
+
+Erbsen frisch,
+mit Hülsen
+Hülsenfrüchte
+getrocknet
+Ölsaaten
+
+0401070
+0401090
+0610000
+0700000
+0800000
+0110000
+
+Sojabohnen
+Baumwollsamen
+Tee
+Hopfen
+Gewürze
+Zitrusfrüchte
+
+"
+"
+"
+
+0120000
+0130000
+0140000
+
+Hartschalenobst
+Kernobst
+Steinobst
+
+"
+"
+
+0140040
+0150000
+
+"
+
+0160000
+
+Pflaumen
+Beeren und Kleinobst
+Sonstige Früchte
+
+"
+"
+"
+"
+"
+Methidathion
+
+"
+
+116
+
+Oliven
+
+5
+
+6
+Bemerkungen
+
+0.05
+0.05
+0.05
+0.05
+0.1
+0.1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+ausgenommen
+Pfirsiche
+
+0.01
+0.05
+0.01
+
+ausgenommen
+Erbsen frisch,
+mit Hülsen
+0.5
+
+0.01
+0.01
+
+ausgenommen
+Baumwollsamen,
+Sojabohnen
+
+0.2
+0.2
+0.02
+0.02
+0.1
+Anhang der
+Verordnung (EU)
+Nr. 310/2011
+"
+0.1
+0.1
+
+ausgenommen
+Pflaumen
+
+0.2
+0.1
+0.02
+
+ausgenommen
+Tafeloliven
+1
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+"
+
+0200000
+
+Gemüse
+
+0.05
+
+ausgenommen
+Kartoffeln
+
+"
+"
+
+0211000
+0300000
+
+Kartoffeln
+Hülsenfrüchte
+getrocknet
+
+0.02
+
+"
+"
+"
+
+0401000
+0500000
+
+Ölsaaten
+Olivenöl, nativ
+Getreide
+
+"
+"
+"
+
+0610000
+0630000
+0700000
+
+Tee
+Kräutertee
+Hopfen
+
+0800000
+0900010
+0700000
+
+Gewürze
+Zuckerrüben
+Hopfen
+
+0800000
+
+Gewürze
+pflanzliche Lebensmittel
+
+0110000
+
+Zitrusfrüchte
+
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151010
+
+Hartschalenobst
+Kernobst
+Steinobst
+Tafeltrauben
+
+"
+"
+
+0151020
+0152000
+
+Keltertrauben
+Erdbeeren
+
+"
+
+0153000
+
+"
+
+0154000
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+
+"
+"
+Methiocarb
+"
+"
+
+Methomyl
+
+5
+
+6
+
+Anhang der
+Verordnung (EU)
+Nr. 310/2011
+"
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 310/2011
+0.1
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 310/2011
+"
+0.05
+0.1
+0.1
+0.05
+
+0.02
+
+0.5
+
+inkl. Sulfoxid und
+Sulfon, berechnet als
+Methiocarb
+"
+ausgenommen
+Gewürze, Hopfen;
+inkl. Sulfoxid und
+Sulfon, berechnet als
+Methiocarb
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+"
+"
+Summe von Methomyl und Thiodicarb,
+berechnet als
+Methomyl
+"
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+"
+
+117
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+"
+
+0160000
+0211000
+0212000
+
+"
+
+0213000
+
+Sonstige Früchte
+Kartoffeln
+Tropisches Wurzelund Knollengemüse
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
+
+"
+
+0213020
+
+Karotten
+
+"
+"
+"
+"
+"
+
+0213030
+0213080
+0213100
+0220000
+0231000
+
+Knollensellerie
+Rettich
+Kohlrüben
+Zwiebelgemüse
+Solanaceae
+
+"
+
+0232000
+
+Kürbisgewächse mit
+geniessbarer Schale
+
+0.2
+
+"
+
+0232010
+
+Gurken
+
+0.02
+
+"
+
+0233000
+
+0.02
+
+"
+
+0234000
+
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Zuckermais
+
+"
+
+0239000
+
+"
+
+0240000
+
+"
+
+0251000
+
+118
+
+6
+Bemerkungen
+
+"
+"
+"
+0.05
+
+0.02
+
+0.02
+0.02
+0.02
+0.2
+
+übriges; Summe von
+Methomyl und
+Thiodicarb, berechnet als Methomyl
+Summe von Methomyl und Thiodicarb,
+berechnet als
+Methomyl
+"
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+übrige; Summe von
+Methomyl und
+Thiodicarb, berechnet als Methomyl
+Summe von Methomyl und Thiodicarb,
+berechnet als
+Methomyl
+"
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+
+sonstiges Fruchtgemüse
+Kohlgemüse
+
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+
+5
+
+0.02
+
+0.2
+
+ausgenommen
+Rosenkohl; Summe
+von Methomyl und
+Thiodicarb, berechnet als Methomyl
+übrige; Summe von
+Methomyl und
+Thiodicarb, berechnet als Methomyl
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+5
+
+"
+
+0251020
+
+Salat, Lactuca
+sativa L.
+
+"
+"
+
+0251030
+0252000
+
+"
+
+0253000
+
+Endivien
+Spinat und
+verwandte Arten
+Weinblätter
+
+"
+"
+
+0254000
+0255000
+
+Brunnenkresse
+Chicorée
+
+"
+
+0256000
+
+Küchenkräuter frisch
+
+"
+
+0260000
+
+Hülsengemüse
+(frisch)
+
+0.2
+
+"
+
+0270000
+
+Stängelgemüse
+
+0.2
+
+"
+
+0270060
+
+Lauch
+
+0.02
+
+"
+
+0280000
+
+Speisepilze
+
+"
+"
+
+0290000
+0300000
+
+Seetang
+Hülsenfrüchte
+getrocknet
+
+"
+
+0400000
+
+Ölsaaten und
+Ölfrüchte
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+
+0700000
+0800000
+
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+
+0.1
+
+0.02
+0.2
+
+0.2
+
+0.05
+
+6
+Bemerkungen
+
+Summe von Methomyl und Thiodicarb,
+berechnet als Methomyl
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+Summe von Methomyl und Thiodicarb,
+berechnet als
+Methomyl
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+Summe von Methomyl und Thiodicarb,
+berechnet als
+Methomyl
+ausgenommen
+Lauch; Summe von
+Methomyl und
+Thiodicarb, berechnet als Methomyl
+Summe von Methomyl und Thiodicarb,
+berechnet als
+Methomyl
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+Summe von Methomyl und Thiodicarb,
+berechnet als Methomyl
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+"
+"
+"
+
+119
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+Methopren
+
+0900000
+
+0110000
+
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
+
+"
+"
+"
+
+0120000
+0130000
+0140000
+
+Hartschalenobst
+Kernobst
+Steinobst
+
+"
+
+0150000
+
+"
+"
+
+0160000
+
+Beeren und Kleinobst
+Wein
+Sonstige Früchte
+
+"
+"
+
+0200000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+1000000
+
+Methoxychlor
+Methoxyfenozid
+
+Methylbromid
+"
+"
+"
+"
+"
+
+120
+
+0120000
+
+0500000
+
+0610000
+
+6
+Bemerkungen
+
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 813/2011
+"
+2
+Anhang der
+Verordnung (EU)
+Nr. 813/2011
+"
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 813/2011
+"
+"
+
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Erzeugnisse tierischen Ursprungs –
+Landtiere
+Hartschalenobst
+Trockenobst
+Trockengemüse
+Getreide
+zum Rohgenuss
+bestimmte Getreideprodukte
+Tee
+
+5
+
+"
+"
+"
+"
+"
+"
+"
+0.01
+0.01
+0.01
+0.01
+0.01
+0.01
+
+zum Zeitpunkt der
+Abgabe an den
+Konsumenten
+"
+"
+"
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+"
+
+0620000
+0630000
+0640000
+
+Kaffeebohnen
+Kräutertee
+Kakaobohnen
+(fermentiert oder
+getrocknet)
+Gewürze
+Eipulver
+
+0.01
+0.01
+0.01
+
+"
+"
+Metiram
+Metolachlor
+
+0800000
+
+Metosulam
+Metoxuron
+
+0151000
+
+"
+"
+Metrafenon
+
+0213020
+0500000
+
+Metribuzin
+Metsulfuron-methyl
+Mevinphos
+Milbemectin
+Molinat
+Monolinuron
+Monuron
+"
+Myclobutanil
+
+0700000
+0800000
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Tafel- und Keltertrauben
+Karotten
+Getreide
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+0.01
+0.01
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+s. Dithiocarbamate
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+
+0.05
+0.05
+0.05
+Anhang der
+Verordnung (EU)
+Nr. 812/2011
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der Verordnung (EG) Nr.
+149/2008
+0.1
+0.05
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+
+121
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+0100000
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+
+Naphthylacetamid,
+1Naphthylessigsäure,
+1Napropamid
+"
+"
+"
+"
+
+0220000
+0230000
+0240000
+0250000
+
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Speisepilze
+
+"
+"
+"
+Nicosulfuron
+
+0700000
+0800000
+0900000
+
+Nikotin
+
+0280000
+
+Nitrofen
+"
+
+"
+
+122
+
+Säuglingsanfangsund Folgenahrung
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+0.1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+"
+"
+"
+
+0.003
+0.003
+
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 765/2010
+bezogen auf essfertige Zubereitung
+"
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Novaluron
+
+0110000
+
+Zitrusfrüchte
+
+"
+"
+"
+"
+"
+
+0120000
+0130000
+0130010
+0130020
+0140000
+
+Hartschalenobst
+Kernobst
+Äpfel
+Birnen
+Steinobst
+
+"
+
+0150000
+
+"
+"
+
+0160000
+0210000
+
+"
+"
+"
+"
+"
+"
+
+0220000
+0230000
+0241010
+0241020
+0242000
+0243000
+
+Beeren und Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Brokkoli
+Blumenkohl
+Kopfkohle
+Blattkohle
+
+"
+"
+
+0244000
+0250000
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+
+0700000
+0800000
+0900000
+
+Kohlrabi
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+
+0.3
+2
+3
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EU)
+Nr. 813/2011
+"
+übriges
+
+Anhang der
+Verordnung (EU)
+Nr. 813/2011
+"
+"
+"
+"
+"
+0.5
+0.5
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 813/2011
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+123
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Omethoat
+"
+"
+
+o-Phenylphenol
 Orbencarb
 "
 "
@@ -18860,6 +20728,57 @@ Orbencarb
 0213020
 0260030
 
+"
+
+0260040
+
+"
+"
+"
+Oryzalin
+
+0401070
+0500000
+
+Oxadiargyl
+Oxadiazon
+Oxadixyl
+Oxamyl
+
+0100000
+
+"
+"
+"
+"
+
+0110050
+0200000
+0231010
+0231020
+
+"
+"
+"
+"
+"
+
+0231030
+0232010
+0232020
+0232030
+0300000
+
+124
+
+Säuglingsanfangsund Folgenahrung
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 Kartoffeln
 Karotten
 Erbsen frisch,
@@ -18878,90 +20797,10 @@ von Spalte 6
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-Tafel- und Keltertrauben
-Wein
-Himbeeren
-Kartoffeln
-Zwiebeln
-Schalotten
-Tomaten
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Spinat
-Treibzichorien
-Hopfen
-Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 Obst
-
-0.01
-0.01
-0.01
-
-"
-
-0260040
-
-"
-"
-"
-Oryzalin
-
-0401070
-0500000
-
-Oxadiargyl
-Oxadiazon
-Oxadixyl
-
-0151000
-
-"
-"
-"
-"
-"
-"
-"
-
-0153030
-0211000
-0220020
-0220030
-0231010
-0251000
-
-"
-"
-"
-"
-Oxamyl
-
-0252010
-0255000
-0700000
-0800000
-0100000
-
-"
-"
-"
-"
-
-0110050
-0200000
-0231010
-0231020
-
-"
-"
-
-0231030
-0232010
-
-108
-
 Mandarinen
 Gemüse
 Tomaten
@@ -18969,16 +20808,45 @@ Gemüsepaprika
 (Peperoni)
 Auberginen
 Gurken
+Einlegegurken
+Zucchini
+Hülsenfrüchte
+getrocknet
 
 5
+
+0.003
+0.003
 
 6
 Bemerkungen
 
+s. Dimethoat
+bezogen auf essfertige Zubereitung
+"
+
+Anhang der
+Verordnung (EG)
+Nr. 304/2010
+0.01
+0.01
+0.01
 0.01
 0.01
 0.01
 0.05
+
+0.01
+0.02
+0.01
+0.02
+0.02
+0.02
+0.02
+0.02
+0.03
+0.01
+
 Anhang der
 Verordnung (EG)
 Nr. 839/2008
@@ -18988,27 +20856,9 @@ Nr. 149/2008
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-1
-0.75
-0.05
-0.05
-0.1
-0.1
-0.1
-0.5
-
-0.1
-0.5
-0.02
-0.02
-0.01
-0.02
-0.01
-0.02
-0.02
-0.02
-0.02
-
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
 ausgenommen
 Mandarinen
 übriges
@@ -19036,18 +20886,6 @@ wert
 mg/kg
 mg/kg
 
-Oxamyl
-"
-"
-
-0232020
-0232030
-0300000
-
-0.02
-0.03
-0.01
-
 "
 "
 "
@@ -19061,10 +20899,6 @@ Oxasulfuron
 0700000
 0800000
 
-Einlegegurken
-Zucchini
-Hülsenfrüchte
-getrocknet
 Ölsaaten
 Getreide
 Tee
@@ -19077,48 +20911,25 @@ Hopfen
 Gewürze
 Säuglingsanfangsund Folgenahrung
 
-0700000
+0.02
+0.01
+0.02
+0.02
+0.02
+
 Oxycarboxin
+0700000
 "
 0800000
 Oxydemeton-methyl
 
 "
 
+"
+
 Oxyfluorfen
 Paclobutrazol
-"
-"
 Paraquat
-
-0130010
-0700000
-0800000
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Äpfel
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-6
-Bemerkungen
-
-0.02
-0.01
-0.02
-0.02
-0.02
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.05
-0.05
-0.006
 
 Getreidebeikost und
 andere Beikost für
@@ -19128,9 +20939,27 @@ alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
 
-"
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 
 5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+0.05
+0.05
+0.006
 
 0.006
 
@@ -19155,14 +20984,19 @@ Anhang IIIB)
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-0.3
-0.02
-0.02
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 520/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
 
-109
+125
 
 817.021.23
 
@@ -19208,7 +21042,7 @@ Hopfen
 Samen «Gewürze»
 Früchte und Beeren
 «Gewürze»
-Rinde »Gewürze»
+Rinde «Gewürze»
 Wurzeln oder
 Rhizome «Gewürze»
 Knospen «Gewürze»
@@ -19227,52 +21061,6 @@ von Spalte 6
 inkl. Paraoxon
 "
 "
-
-0130000
-0140000
-0150000
-
-Kernobst
-Steinobst
-Beeren und Kleinobst
-
-0.2
-0.1
-0.1
-
-"
-
-0151000
-
-0.2
-
-"
-"
-
-0152000
-0154030
-
-"
-"
-"
-
-0200000
-0231010
-0231020
-
-"
-
-0231030
-
-Tafel- und Keltertrauben
-Erdbeeren
-Johannisbeeren (rot,
-schwarz und weiss)
-Gemüse
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
 
 "
 "
@@ -19307,10 +21095,50 @@ Auberginen
 Parathion-methyl
 
 Penconazol
+
+0110000
+
+Zitrusfrüchte
+
+"
+"
 "
 "
 
-110
+0120000
+0130000
+0140000
+0151000
+
+Hartschalenobst
+Kernobst
+Steinobst
+Tafel- und Keltertrauben
+
+"
+"
+
+0152000
+0153000
+
+"
+
+0154000
+
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+
+"
+
+0154030
+
+126
+
+Johannisbeeren (rot,
+schwarz und weiss)
 
 5
 
@@ -19353,18 +21181,24 @@ Verordnung (EG)
 Nr. 839/2008
 (Änderung von
 Anhang IIIB)
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+
+0.1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+0.1
+0.5
 
 ausgenommen
-Erdbeeren, Johannisbeeren, Tafelund Keltertrauben
-
-0.5
-0.5
-0.05
-0.1
-0.2
-0.1
-
-übriges
+Johannisbeeren (rot,
+schwarz und weiss)
 
 817.021.23
 
@@ -19389,170 +21223,139 @@ wert
 mg/kg
 mg/kg
 
-Penconazol
+"
 
-0232000
+0160000
 
-Kürbisgewächse mit
-geniessbarer Schale
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Artischocken
+Sonstige Früchte
+
+"
+"
+
+0200000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
 Getreide
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
+Zuckerpflanzen
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
 Obst
-Gemüse
-Wurzel- und Knollengemüse
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Zitrusfrüchte
-Kernobst
-Steinobst
-Tafel- und Keltertrauben
-Erdbeeren
-Kiwi
-Kartoffeln
-Tomaten
 
-0.1
-
-"
-
-0233000
-
-"
 "
 "
 "
 Pencycuron
 
-0270050
-0500000
 0700000
 0800000
+0900000
 
 Pendimethalin
-"
-"
 
 0100000
-0200000
-0210000
-
-"
-
-0260010
-
-"
-
-0260020
-
-"
-
-0260030
-
-"
-
-0260040
-
-"
-
-0300000
 
 "
 "
-"
-"
-Penoxsulam
 
-0401000
-0500000
-0700000
-0800000
-
-Permethrin
-"
-"
-"
-
-0110000
-0130000
-0140000
-0151000
-
-"
-"
-"
-"
-
-0152000
-0162010
 0211000
-0231010
+0212000
+
+"
+
+0213000
+
+"
+
+0220000
+
+"
+"
+"
+
+0230000
+0240000
+0250000
+
+"
+
+0260000
+
+Kartoffeln
+Tropisches Wurzelund Knollengemüse
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
+Zwiebelgemüse
+
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
 
 5
 
 6
 Bemerkungen
 
-0.1
-0.2
-0.05
-0.5
-0.1
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-0.05
-0.05
-0.2
-
-übriges
-ausgenommen
-Kartoffeln
-
-0.2
-0.2
-0.2
-0.2
-0.05
-0.05
-0.05
-0.1
-0.1
+"
+"
+"
+"
+"
+"
+"
+"
 Anhang der
 Verordnung (EG)
-Nr. 839/2008
-0.5
-1
-1
-1
-1
-1
-0.05
-0.5
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+0.2
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
+Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
 
-111
+127
 
 817.021.23
 
@@ -19577,145 +21380,144 @@ wert
 mg/kg
 mg/kg
 
-Permethrin
+"
+"
+"
 
-0231020
+0270000
+0280000
+0300000
 
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Kürbisgewächse mit
-geniessbarer Schale
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Kohlgemüse
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Spinat
-Treibzichorien
-Küchenkräuter frisch
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Spargel
-Stangensellerie
-Lauch
-Rhabarber
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Stängelgemüse
+Speisepilze
+Hülsenfrüchte
+getrocknet
+Ölsaaten und Ölfrüchte
 Getreide
-Mais
-Tee
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
-Milch
-Vogeleier
-nicht näher bezeichnete Lebensmittel
+Zuckerpflanzen
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-0.5
-
-"
-"
-
-0231030
-0232000
-
-"
-
-0233000
-
-"
-"
-
-0240000
-0251000
+Obst
 
 "
 "
 "
-"
+Penoxsulam
 
-0252010
-0255000
-0256000
-0260010
-
-"
-
-0260020
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0270010
-0270030
-0270060
-0270070
-0500000
-0500030
-0610000
 0700000
 0800000
-1020010
-1030000
+0900000
 
+Permethrin
+
+0100000
+
+"
+"
+
+0200000
+0300000
+
+Phorat
+
+0401020
+
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Erdnüsse
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+
+0610000
+
+Tee
+
+"
+"
 Pethoxamid
+
+0700000
+0800000
+
 Phenmedipham
 Phenothrin
+Phenthoat
 
-112
+128
 
 5
 
 6
 Bemerkungen
 
-0.5
-0.5
-0.5
-1
-2
-
-1
-2
-2
-0.5
-0.5
-1
-2
-0.5
-2
-2
-0.2
-2
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Anhang der
+Verordnung (EG)
+Nr. 839/2008 (Änderung von Anhang II)
+"
+"
+"
+"
 0.1
 0.1
-0.05
-0.05
-0.5
+0.1
 
-ausgenommen Mais
+0.1
+0.1
 
 Anhang der
 Verordnung (EG)
@@ -19726,6 +21528,13 @@ Nr. 149/2008
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+inkl. O-Analog,
+Sulfoxid und Sulfon,
+berechnet als Phorat
+"
 
 817.021.23
 
@@ -19750,28 +21559,22 @@ wert
 mg/kg
 mg/kg
 
-Phorat
-
-0401020
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Erdnüsse
+Bemerkungen
 
 "
 "
 "
-"
 
-0610000
 0700000
 0800000
 
-Tee
 Hopfen
 Gewürze
 pflanzliche Lebensmittel
+
+0.1
+0.5
+0.05
 
 Phosalon
 
@@ -19780,6 +21583,15 @@ Phosalon
 Obst
 
 1
+
+"
+"
+übrige; inkl.
+O-Analog, Sulfoxid
+und Sulfon, berechnet als Phorat
+ausgenommen
+Kernobst, Oliven,
+Pfirsiche
 
 "
 "
@@ -19841,7 +21653,19 @@ Phosmet
 1020010
 0110000
 
-Phenthoat
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151000
+
+"
+
+0152000
 
 Wurzel- und Knollengemüse
 Kartoffeln
@@ -19862,33 +21686,15 @@ Samenmantel
 «Gewürze»
 Milch
 Zitrusfrüchte
+Hartschalenobst
+Kernobst
+Steinobst
+Tafel- und Keltertrauben
+Erdbeeren
 
 5
 
-0.1
-0.1
-0.1
-0.5
-0.05
-
 6
-Bemerkungen
-
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-inkl. O-Analog,
-Sulfoxid und Sulfon,
-berechnet als Phorat
-"
-"
-"
-übrige; inkl.
-O-Analog, Sulfoxid
-und Sulfon, berechnet als Phorat
-ausgenommen
-Kernobst, Oliven,
-Pfirsiche
 
 0.1
 1
@@ -19915,8 +21721,13 @@ Kartoffeln
 Anhang der
 Verordnung (EG)
 Nr. 839/2008
+"
+"
+"
+"
+"
 
-113
+129
 
 817.021.23
 
@@ -19941,20 +21752,8 @@ wert
 mg/kg
 mg/kg
 
-Phosmet
-"
-"
 "
 
-0120000
-0130000
-0140000
-0151000
-
-"
-"
-
-0152000
 0153000
 
 "
@@ -19973,11 +21772,6 @@ Phosmet
 0500000
 0600000
 
-Hartschalenobst
-Kernobst
-Steinobst
-Tafel- und Keltertrauben
-Erdbeeren
 Strauchbeeren
 (Rubus-Arten)
 Gemüse
@@ -20001,6 +21795,10 @@ Phosphamidon
 Phosphit
 Phosphonsäure
 "
+"
+Phosphorwasserstoff
+"
+"
 
 0700000
 0800000
@@ -20008,36 +21806,6 @@ Phosphonsäure
 
 0151000
 
-"
-Phosphorwasserstoff 0120000
-"
-"
-"
-
-0280000
-
-"
-"
-"
-"
-
-114
-
-0500000
-0620000
-0640000
-
-5
-
-6
-Bemerkungen
-
-"
-"
-"
-"
-"
-"
 "
 "
 "
@@ -20051,53 +21819,82 @@ Verordnung (EG)
 Nr. 149/2008
 s. Phosphonsäure
 s. auch Fosetyl-Al
-
-Tafel- und Keltertrauben
-Wein
-Hartschalenobst
-
 50
 
+0100000
+
+0200000
+
 Trockenobst
+Gemüse
+
+0.01
+0.05
+
 Trockengemüse
-Speisepilze
 
-0.01
-0.01
-0.01
-
-Getreideprodukte
-
-0.01
-
-Getreide
-Kaffeebohnen
-Kakaobohnen
-(fermentiert oder
-getrocknet)
-
-0.1
-0.01
 0.01
 
 100
-0.01
+0.05
 
-zum Zeitpunkt
-der Abgabe an den
+"
+"
+
+0211000
+0300000
+
+Kartoffeln
+Hülsenfrüchte
+getrocknet
+
+0.01
+0.05
+
+"
+
+0300030
+
+Erbsen getrocknet
+
+0.1
+
+130
+
+6
+Bemerkungen
+
+"
+
+Tafel- und Keltertrauben
+Wein
+Obst
+
+"
+
+5
+
+zum Zeitpunkt der
+Abgabe an den
 Konsumenten
 "
-"
-getrocknet; zum
+ausgenommen
+Kartoffeln; zum
 Zeitpunkt der
 Abgabe an den
 Konsumenten
-zum Zeitpunkt
-der Abgabe an den
+zum Zeitpunkt der
+Abgabe an den
 Konsumenten
 "
-"
-"
+ausgenommen
+Erbsen getrocknet;
+zum Zeitpunkt der
+Abgabe an den
+Konsumenten
+zum Zeitpunkt der
+Abgabe an den
+Konsumenten
 
 817.021.23
 
@@ -20124,28 +21921,36 @@ mg/kg
 
 Bemerkungen
 
-0.02
+"
+
+0400000
+
+Ölsaaten und
+Ölfrüchte
+
 0.05
 
 "
+
+0401060
+
+Rapssamen
+
+0.1
+
 "
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
+"
+"
 
-0110000
+0500000
+0600000
 
+Getreideprodukte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
+Zuckerpflanzen
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
@@ -20172,35 +21977,32 @@ Tee
 Kräutertee
 Milch
 nicht näher bezeichnete Lebensmittel
-Zitrusfrüchte
 
+0.01
+0.1
+0.05
+
+ausgenommen
+Rapssamen; zum
+Zeitpunkt der
+Abgabe an den
+Konsumenten
+zum Zeitpunkt der
+Abgabe an den
+Konsumenten
 "
 "
 "
 
-0120000
-0130000
-0140000
-
-Hartschalenobst
-Kernobst
-Steinobst
-
-1
-1
-
 "
-
-0140010
-
-Aprikosen
-
-2
-
-Phosphorwasserstoff 0700000
 "
-0800000
+"
 Phoxim
+
+0700000
+0800000
+0900000
+
 Picolinafen
 Picoxystrobin
 Pinoxaden
@@ -20218,7 +22020,6 @@ Piperonylbutoxid
 "
 "
 "
-Pirimicarb
 
 0120000
 0130000
@@ -20232,9 +22033,29 @@ Pirimicarb
 0630000
 1020010
 
+0.02
+0.05
+0.01
+
 5
 
 6
+
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
 
 8
 0.5
@@ -20250,16 +22071,8 @@ Pirimicarb
 3
 0.02
 0.5
-Anhang der
-Verordnung (EU)
-Nr. 750/2010
-"
-übriges; Summe
-aus Pirimicarb und
-Desmethylpirimicarb, ausgedrückt als Pirimicarb
-Summe aus Pirimicarb und Desmethylpirimicarb, ausgedrückt als Pirimicarb
 
-115
+131
 
 817.021.23
 
@@ -20285,21 +22098,47 @@ mg/kg
 mg/kg
 
 Pirimicarb
+
+0110000
+
+Zitrusfrüchte
+
+"
+"
+"
+
+0120000
+0130000
+0140000
+
+Hartschalenobst
+Kernobst
+Steinobst
+
+1
+1
+
+"
+
+0140010
+
+Aprikosen
+
+2
+
+"
 "
 
 0140020
 0151000
 
-Kirschen
-Tafel- und Keltertrauben
-Erdbeeren
-
-5
-1
-
 "
 
 0152000
+
+Kirschen
+Tafel- und Keltertrauben
+Erdbeeren
 
 "
 
@@ -20353,40 +22192,7 @@ Brassicaceen
 1
 5
 
-"
-
-0251020
-
-Salat, Lactuca sativa
-L.
-
-1
-
-"
-"
-
-0251030
-0252000
-
-1
-2
-
-"
-
-0254000
-
-Endivien
-Spinat und
-verwandte Arten
-Brunnenkresse
-
-"
-
-0255000
-
-Treibzichorien
-
-116
+132
 
 Strauchbeeren
 (Rubus-Arten)
@@ -20400,6 +22206,18 @@ Kartoffeln
 6
 Bemerkungen
 
+Anhang der
+Verordnung (EU)
+Nr. 750/2010
+"
+
+5
+1
+
+übriges; Summe aus
+Pirimicarb und
+Desmethylpirimicarb, ausgedrückt als Pirimicarb
+Summe aus Pirimicarb und Desmethylpirimicarb, ausgedrückt als Pirimicarb
 "
 "
 Anhang der
@@ -20407,11 +22225,13 @@ Verordnung (EU)
 Nr. 750/2010
 "
 "
+
+1
+
 "
 Summe aus Pirimicarb und Desmethylpirimicarb, ausgedrückt als Pirimicarb
-Anhang der
-Verordnung (EU)
-Nr. 750/2010
+Anhang der Verordnung (EU) Nr.
+750/2010
 Summe aus Pirimicarb und Desmethylpirimicarb, ausgedrückt als Pirimicarb
 "
 "
@@ -20419,18 +22239,6 @@ Summe aus Pirimicarb und Desmethylpirimicarb, ausgedrückt als Pirimicarb
 ausgenommen
 Endivien, Salat,
 Lactuca sativa L.;
-Summe aus Pirimicarb und Desmethylpirimicarb, ausgedrückt als Pirimicarb
-Summe aus Pirimicarb und Desmethylpirimicarb, ausgedrückt als Pirimicarb
-"
-"
-
-1
-
-2
-
-Anhang der
-Verordnung (EU)
-Nr. 750/2010
 Summe aus Pirimicarb und Desmethylpirimicarb, ausgedrückt als Pirimicarb
 
 817.021.23
@@ -20456,7 +22264,46 @@ wert
 mg/kg
 mg/kg
 
-Pirimicarb
+Bemerkungen
+
+"
+
+0251020
+
+Salat, Lactuca
+sativa L.
+
+1
+
+"
+"
+
+0251030
+0252000
+
+1
+2
+
+"
+
+0254000
+
+Endivien
+Spinat und
+verwandte Arten
+Brunnenkresse
+
+Summe aus Pirimicarb und Desmethylpirimicarb, ausgedrückt als Pirimicarb
+"
+"
+
+"
+
+0255000
+
+Chicorée
+
+"
 
 0256000
 
@@ -20495,11 +22342,17 @@ Speisepilze
 
 0500000
 0600000
+0700000
+0800000
+0900000
+0100000
+0110000
 
 Seetang
 Hülsenfrüchte
 getrocknet
-Ölsaaten und Ölfrüchte
+Ölsaaten und
+Ölfrüchte
 Getreide
 Tee, Kaffee, Kräutertees und Kakao
 Hopfen
@@ -20508,103 +22361,61 @@ Zuckerpflanzen
 Obst
 Zitrusfrüchte
 
-"
-"
-"
-Pirimiphos-methyl
-"
-
-0700000
-0800000
-0900000
-0100000
-0110000
-
-"
-"
-"
-"
-"
-"
-"
+0.05
+1
 
 0110050
 0151020
 0162010
 0200000
 0213020
-0231010
-0231020
-
-"
-"
-"
-"
-"
-"
-"
-
-0232010
-0233010
-0241010
-0241020
-0242010
-0280010
-0300000
-
-"
-
-0401000
 
 Mandarinen
 Keltertrauben
 Kiwi
 Gemüse
 Karotten
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Gurken
-Melonen
-Brokkoli
-Blumenkohl
-Rosenkohl
-Zuchtpilze
-Hülsenfrüchte
-getrocknet
-Ölsaaten
+
+2
+2
+2
+0.05
+1
+
+"
+"
+"
+Pirimiphos-methyl
+"
+"
+"
+"
+"
+"
 
 5
 
+2
+
+1
+
 6
-Bemerkungen
 
 Anhang der
 Verordnung (EU)
 Nr. 750/2010
-"
-1
-
 Summe aus Pirimicarb und Desmethylpirimicarb, ausgedrückt als Pirimicarb
-Anhang der
-Verordnung (EU)
-Nr. 750/2010
+Anhang der Verordnung (EU) Nr.
+750/2010
+"
+Summe aus Pirimicarb und Desmethylpirimicarb, ausgedrückt als Pirimicarb
+Anhang der Verordnung (EU) Nr.
+750/2010
 "
 "
 "
 "
 "
-
-0.05
-1
-2
-2
-2
-0.05
-1
-1
-1
-
 "
 "
 "
@@ -20614,16 +22425,7 @@ Mandarinen
 
 übriges
 
-0.1
-1
-1
-1
-2
-2
-0.05
-0.05
-
-117
+133
 
 817.021.23
 
@@ -20648,6 +22450,64 @@ wert
 mg/kg
 mg/kg
 
+"
+"
+
+0231010
+0231020
+
+1
+1
+
+"
+"
+"
+"
+"
+"
+"
+
+0232010
+0233010
+0241010
+0241020
+0242010
+0280010
+0300000
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+0401000
+
+0500000
+0610000
+0700000
+0800000
+1010000
+
+"
+
+1020000
+
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Gurken
+Melonen
+Brokkoli
+Blumenkohl
+Rosenkohl
+Zuchtpilze
+Hülsenfrüchte
+getrocknet
+Ölsaaten
 Weizenkeimöl
 Getreideprodukte
 Getreide
@@ -20674,37 +22534,9 @@ Kopfsalat und
 andere Salatarten
 einschliesslich
 Brassicaceen
-Treibzichorien
+Chicorée
 Küchenkräuter frisch
-Zuchtpilze
-Leinsamen
-Sonnenblumenkerne
-Rapssamen
-Getreide
-Gerste
-Hafer
-Reis
-Roggen
-Weizen
-Hopfen
-Gewürze
 
-4
-0.5
-5
-0.05
-0.05
-5
-0.05
-
-Pirimiphos-methyl
-"
-"
-"
-"
-"
-"
-"
 Prochloraz
 "
 "
@@ -20721,27 +22553,9 @@ Prochloraz
 
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
-118
+134
 
-0500000
-0610000
-0700000
-0800000
-1010000
-1020000
 0100000
 0110000
 0120000
@@ -20758,23 +22572,27 @@ Prochloraz
 
 0255000
 0256000
-0280010
-0401010
-0401050
-0401060
-0500000
-0500010
-0500050
-0500060
-0500070
-0500090
-0700000
-0800000
 
 5
 
 6
 Bemerkungen
+
+0.1
+1
+1
+1
+2
+2
+0.05
+0.05
+4
+0.5
+5
+0.05
+0.05
+5
+0.05
 
 auf Fett bezogen
 
@@ -20803,20 +22621,6 @@ auf Fett bezogen
 
 5
 5
-2
-0.5
-0.5
-0.5
-0.05
-1
-1
-1
-0.5
-0.5
-0.1
-0.2
-
-übriges
 
 817.021.23
 
@@ -20841,118 +22645,130 @@ wert
 mg/kg
 mg/kg
 
+5
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Procymidon
 
+0280010
+0401010
+0401050
+0401060
+0500000
+0500010
+0500050
+0500060
+0500070
+0500090
+0700000
+0800000
+
+Zuchtpilze
+Leinsamen
+Sonnenblumenkerne
+Rapssamen
+Getreide
+Gerste
+Hafer
+Reis
+Roggen
+Weizen
+Hopfen
+Gewürze
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
 
+2
+0.5
+0.5
+0.5
+0.05
+1
+1
+1
+0.5
+0.5
+0.1
+0.2
+
+Profenofos
+"
+Prohexadion
+
 0700000
 0800000
-0130000
+0100000
 
 Hopfen
 Gewürze
-Kernobst
+Obst
 
 0.1
 0.1
-0.05
 
 "
 "
+
+0200000
+0300000
+
 "
-Propachlor
-"
-"
-Propamocarb
-"
-"
-"
-"
+
+0400000
+
 "
 
 0500000
-0700000
-0800000
-0200000
-0700000
-0800000
-0200000
-0213080
-0220040
-0231010
-0231030
-0232000
 
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
 Getreide
-Hopfen
-Gewürze
-Gemüse
-Hopfen
-Gewürze
-Gemüse
-Rettich
-Frühlingszwiebeln
-Tomaten
-Auberginen
-Kürbisgewächse mit
-geniessbarer Schale
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Brokkoli
-Blumenkohl
-Kopfkohl
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Spinat
-Treibzichorien
-Küchenkräuter frisch
-Lauch
-Hopfen
+
+0.05
+
+"
+
+0500010
+
+Gerste
 
 0.2
-0.1
-0.1
-0.05
-0.05
-0.05
+
+"
+"
+"
+
+0500050
+0500070
+0500090
+
+Hafer
+Roggen
+Weizen
+
 0.2
-10
-5
-2
-10
-1.5
-
-0233000
-
-"
-"
-"
-"
-
-0241010
-0241020
-0242020
-0251000
-
-"
-"
-"
-"
-"
-
-0252010
-0255000
-0256000
-0270060
-0700000
+0.2
+0.2
 
 6
 Bemerkungen
+
+übriges
 
 Anhang der
 Verordnung (EG)
@@ -20965,35 +22781,23 @@ Nr. 149/2008
 (Änderung von
 Anhang IIIB)
 
-Profenofos
+Anhang der
+Verordnung (EU)
+Nr. 750/2010
 "
+"
+"
+übriges; Prohexadion
+und seine Salze,
+ausgedrückt als
 Prohexadion
-
-"
-
-5
-
 Prohexadion und
 seine Salze, ausgedrückt als Prohexadion
 "
 "
 "
 
-übriges
-
-2
-2
-2
-2
-15
-
-30
-15
-30
-5
-0.2
-
-119
+135
 
 817.021.23
 
@@ -21018,18 +22822,464 @@ wert
 mg/kg
 mg/kg
 
+"
+
+0600000
+
+Tee, Kaffee, Kräutertees und Kakao
+
+0700000
+0800000
+0900000
+0200000
+0700000
+0800000
+0110000
+
+Hopfen
+Gewürze
+Zuckerpflanzen
+Gemüse
+Hopfen
+Gewürze
+Zitrusfrüchte
+
+"
+"
+
+0120000
+0130000
+
+Hartschalenobst
+Kernobst
+
+"
+
+0130010
+
+Äpfel
+
+10
+
+"
+"
+
+0130020
+0140000
+
+Birnen
+Steinobst
+
+10
+
+"
+
+0150000
+
+"
+"
+"
+
+0160000
+0211000
+0212000
+
+"
+
+0213000
+
+Beeren und Kleinobst
+Sonstige Früchte
+Kartoffeln
+Tropisches Wurzelund Knollengemüse
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
+
+"
+
+0213020
+
+Karotten
+
+"
+"
+"
+"
+
+0213040
+0213070
+0213080
+0213110
+
+Meerrettich
+Petersilienwurzel
+Rettich
+Weisse Rüben
+
+"
+"
+"
+Propachlor
+"
+"
 Propamocarb
+
+136
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EU)
+Nr. 750/2010
+"
+"
+"
+0.05
+0.05
+0.05
+
+0.1
+
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+übriges; Summe aus
+Propamocarb und
+seinen Salzen,
+ausgedrückt als
+Propamocarb
+Summe aus Propamocarb und seinen
+Salzen, ausgedrückt
+als Propamocarb
+"
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+"
+"
+"
+
+0.2
+
+10
+
+0.5
+0.5
+10
+10
+
+übriges; Summe aus
+Propamocarb und
+seinen Salzen,
+ausgedrückt als
+Propamocarb
+Summe aus Propamocarb und seinen
+Salzen, ausgedrückt
+als Propamocarb
+"
+"
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+"
+"
+"
+
+0220010
+0220020
+0220030
+0220040
+0220990
+
+10
+10
+2
+5
+0.2
+
+"
+
+0230000
+
+Knoblauch
+Zwiebeln
+Schalotten
+Frühlingszwiebeln
+übrige «Zwiebelgemüse»
+Fruchtgemüse
+
+"
+"
+
+0240000
+0251000
+
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+
+"
+
+0251010
+
+Nüsslisalat
+
+30
+
+"
+
+0251020
+
+15
+
+"
+"
+"
+
+0251030
+0251040
+0252000
+
+Salat, Lactuca
+sativa L.
+Endivien
+Kresse
+Spinat und
+verwandte Arten
+
+"
+"
+"
+
+0253000
+0254000
+0255000
+
+Weinblätter
+Brunnenkresse
+Chicorée
+
+"
+
+0256000
+
+Küchenkräuter frisch
+
+"
+
+0260000
+
+Hülsengemüse
+(frisch)
+
+0.2
+
+"
+
+0270000
+
+Stängelgemüse
+
+0.2
+
+20
+
+15
+30
+
+15
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+übrige; Summe aus
+Propamocarb und
+seinen Salzen,
+ausgedrückt als
+Propamocarb
+Summe aus Propamocarb und seinen
+Salzen, ausgedrückt
+als Propamocarb
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+"
+Summe aus Propamocarb und seinen
+Salzen, ausgedrückt
+als Propamocarb
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+Summe aus Propamocarb und seinen
+Salzen, ausgedrückt
+als Propamocarb
+übriges; Summe aus
+Propamocarb und
+seinen Salzen,
+ausgedrückt als
+Propamocarb
+
+137
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
+
+"
+
+0270030
+
+Stangensellerie
+
+10
+
+"
+"
+"
+
+0270060
+0280000
+0290000
+
+Lauch
+Speisepilze
+Seetang
+
+0.2
+
+"
+
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Kernobst
+Steinobst
+Beeren und Kleinobst
+Tafel- und Keltertrauben
+Gemüse
+Tee
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+Summe aus Propamocarb und seinen
+Salzen, ausgedrückt
+als Propamocarb
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+
+"
+"
+"
 Propanil
 "
 Propaquizafop
 
-0800000
 0700000
 0800000
-
-0.2
-0.1
-0.1
+0900000
+0700000
+0800000
 
 Propargit
 "
@@ -21054,32 +23304,26 @@ Propham
 0700000
 0800000
 
-Gewürze
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Tafel- und Keltertrauben
-Gemüse
-Tee
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
 Propiconazol
 
-6
-Bemerkungen
+10
 
+138
+
+0100000
+
+Obst
+
+6
+
+"
+"
+"
+"
+"
+"
+0.1
+0.1
 Anhang der
 Verordnung (EG)
 Nr. 839/2008
@@ -21098,11 +23342,44 @@ ausgenommen Tafelund Keltertrauben
 Propineb
 "
 
-0100000
-
-Obst
+5
 
 0.05
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
+s. auch Dithiocarbamate
+übriges; ausgedrückt
+als Propilendiamin
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+Bemerkungen
 
 "
 
@@ -21131,6 +23408,11 @@ Tafel- und Keltertrauben
 Oliven
 Gemüse
 
+ausgedrückt als
+Propilendiamin
+"
+"
+
 "
 
 0211000
@@ -21154,85 +23436,12 @@ Kartoffeln
 "
 "
 "
+"
 
 0232010
 0233010
 0233030
-
-Knollensellerie
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Gurken
-Melonen
-Wassermelonen
-
-120
-
-5
-
-0.3
-0.05
-
-2
-1
-1
-
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-s. auch Dithiocarbamate
-übriges; ausgedrückt
-als Propilendiamin
-ausgedrückt als
-Propilendiamin
-"
-"
-"
-übriges; ausgedrückt
-als Propilendiamin
-ausgedrückt als
-Propilendiamin
-"
-"
-"
-"
-"
-"
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Propineb
-
 0300000
-
-0.05
-
-"
 
 "
 "
@@ -21248,31 +23457,11 @@ Propineb
 0810000
 0820000
 
-0.1
-0.05
-0.1
-25
-0.1
-0.1
-
-"
-"
-"
-"
-"
-"
-
 "
 "
 
 0830000
 0840000
-
-0.1
-0.1
-
-"
-"
 
 "
 "
@@ -21282,26 +23471,21 @@ Propineb
 0850020
 0850990
 
-0.1
-25
-0.1
-
-"
-"
-"
-
 "
 
 0860000
-
-0.1
-
-"
 
 "
 
 0870000
 
+Knollensellerie
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Gurken
+Melonen
+Wassermelonen
 Hülsenfrüchte
 getrocknet
 Ölsaaten
@@ -21318,84 +23502,81 @@ Gewürznelken
 Kapern
 übrige «Gewürze/
 Knospen»
-Blütennarbe «Gewürze»
+Blütennarbe
+«Gewürze»
 Samenmantel
 «Gewürze»
 Säuglingsanfangsund Folgenahrung
+
+"
+
+5
+
+0.3
+0.05
+
+6
+
+"
+übriges; ausgedrückt
+als Propilendiamin
+ausgedrückt als
+Propilendiamin
+"
+"
+"
+
+2
+1
+1
+0.05
+
+"
+"
+"
+"
+
+0.1
+0.05
+0.1
+25
+0.1
+0.1
+
+"
+"
+"
+"
+"
+"
+
+0.1
+0.1
+
+"
+"
+
+0.1
+25
+0.1
+
+"
+"
+"
 
 0.1
 
 "
 
-"
+0.1
 
 "
-
-Propisochlor
-Propoxur
-
-0100000
-
-"
-"
-"
-"
-
-0110030
-0110040
-0110050
-0154030
-
-"
-
-0154040
-
-Getreidebeikost und
-andere Beikost für
-Säuglinge und
-Kleinkinder
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-
-Zitronen
-Limetten
-Mandarinen
-Johannisbeeren (rot,
-schwarz und weiss)
-Stachelbeeren
-
-5
-
 0.006
-
-0.006
-
-0.05
-
-6
-Bemerkungen
 
 bezogen auf essfertige Zubereitung;
 Summe von Propineb und Propylenthioharnstoff
-"
 
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-ausgenommen
-Johannisbeeren,
-Limonen, Mandarinen, Stachelbeeren,
-Zitronen
-
-0.3
-0.3
-0.3
-0.2
-0.2
-
-121
+139
 
 817.021.23
 
@@ -21420,19 +23601,34 @@ wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
 Propoxur
 
+0100000
+
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+
+"
+"
+"
+"
+
+0110030
+0110040
+0110050
+0154030
+
+"
+"
+
+0154040
 0200000
-
-Gemüse
-
-0.05
-
-ausgenommen
-Blumenkohl, Brokkoli, Kopfkohle,
-Lauch
 
 "
 "
@@ -21453,6 +23649,46 @@ Lauch
 0800000
 1020010
 
+"
+
+Propisochlor
+
+Propoxycarbazon
+Propyzamid
+
+0100000
+
+"
+
+0210000
+
+"
+"
+"
+
+0220000
+0230000
+0240000
+
+140
+
+0.006
+
+0.05
+
+Zitronen
+Limetten
+Mandarinen
+Johannisbeeren (rot,
+schwarz und weiss)
+Stachelbeeren
+Gemüse
+
+0.3
+0.3
+0.3
+0.2
+
 Brokkoli
 Blumenkohl
 Kopfkohle
@@ -21466,30 +23702,6 @@ alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
 Obst
-Gemüse
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Treibzichorien
-Küchenkräuter frisch
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kartoffeln
-Zwiebelgemüse
-Getreide
-Hopfen
-Anis
-Schwarzkümmel
-Selleriesamen
 
 0.5
 0.5
@@ -21501,85 +23713,44 @@ Selleriesamen
 0.005
 0.05
 
-Propoxycarbazon
-Propyzamid
-"
-"
-
-"
-"
-"
-
-0100000
-0200000
-0251000
-
-0255000
-0256000
-0300000
-
-"
-"
-"
-"
-"
-Proquinazid
-
-0401000
-0500000
-0610000
-0700000
-0800000
-
-Prosulfocarb
-"
-"
-"
-"
-"
-"
-
-0211000
-0220000
-0500000
-0700000
-0810010
-0810020
-0810030
-
-122
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
 
 5
 
+0.2
+0.05
+
 6
+Bemerkungen
+
+"
 
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-0.02
-0.02
-1
+ausgenommen
+Johannisbeeren,
+Limonen, Mandarinen, Stachelbeeren,
+Zitronen
 
-übriges
+ausgenommen
+Blumenkohl,
+Brokkoli, Kopfkohle,
+Lauch
 
-1
-1
-0.02
-0.05
-0.02
-0.05
-0.05
-0.05
 Anhang der
 Verordnung (EG)
-Nr. 839/2008
-0.05
-0.05
-0.05
-0.05
-0.05
-0.2
-0.05
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
 
 817.021.23
 
@@ -21604,71 +23775,197 @@ wert
 mg/kg
 mg/kg
 
-Prosulfocarb
+"
+
+0251000
+
+"
+
+0252000
+
 "
 "
 "
 "
 
+0253000
+0254000
+0255000
+0256000
+
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Spinat und
+verwandte Arten
+Weinblätter
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+
+"
+
+0260000
+
+"
+"
+"
+
+0270000
+0280000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+Proquinazid
+
+0700000
+0800000
+0900000
+
+Prosulfocarb
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0211000
+0220000
+0500000
+0700000
+0810010
+0810020
+0810030
 0810040
 0810050
 0810060
 0810070
 0810080
 
+"
+
+0810090
+
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Kartoffeln
+Zwiebelgemüse
+Getreide
+Hopfen
+Anis
+Schwarzkümmel
+Selleriesamen
 Korianderkörner
 Kreuzkümmelsamen
 Dillsamen
 Fenchelsamen
 Bockshornkleesamen
 Muskatnuss
-übrige «Gewürze/
-Samen»
-Piment
-Anispfeffer
-(Chinapfeffer)
-Kümmel
-Kardamom
-Wacholderbeeren
-Pfeffer, schwarz und
-weiss
-Vanilleschoten
-Tamarinden
-übrige «Gewürze/
-Früchte und Beeren»
-Rinde «Gewürze»
-Wurzeln oder
-Rhizome «Gewürze»
-Knospen «Gewürze»
-Blütennarbe
-«Gewürze»
-Samenmantel
-«Gewürze»
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-Zitrusfrüchte
-Aprikosen
-Pfirsiche
-Erdbeeren
-Brombeeren
-Himbeeren
 
+5
+
+6
+Bemerkungen
+
+"
+
+"
+"
+"
+1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 508/2011
+0.05
+0.05
+0.05
+0.05
+0.05
+0.2
+0.05
 0.2
 0.05
 0.05
 0.05
 0.05
+0.05
+
+141
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
 
 "
-"
 
-0810090
 0810990
+
+0.05
 
 "
 "
@@ -21710,9 +24007,46 @@ Himbeeren
 
 0870000
 
+übrige «Gewürze/
+Samen»
+Piment
+Anispfeffer
+(Chinapfeffer)
+Kümmel
+Kardamom
+Wacholderbeeren
+Pfeffer, schwarz und
+weiss
+Vanilleschoten
+Tamarinden
+übrige «Gewürze/
+Früchte und Beeren»
+Rinde «Gewürze»
+Wurzeln oder
+Rhizome «Gewürze»
+Knospen «Gewürze»
+Blütennarbe
+«Gewürze»
+Samenmantel
+«Gewürze»
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Zitrusfrüchte
+
 Prosulfuron
 Prothioconazol
 Pymetrozin
+Pyraclostrobin
+
+0110000
+
 "
 "
 "
@@ -21720,13 +24054,26 @@ Pymetrozin
 "
 "
 
-0100000
-0110000
+0120000
+0130000
 0140010
 0140030
+0140040
+0151000
+
+"
+
 0152000
-0153010
-0153030
+
+142
+
+Hartschalenobst
+Kernobst
+Aprikosen
+Pfirsiche
+Pflaumen
+Tafel- und Keltertrauben
+Erdbeeren
 
 5
 
@@ -21735,8 +24082,6 @@ Bemerkungen
 
 0.05
 0.05
-0.05
-0.05
 0.5
 0.05
 0.05
@@ -21749,222 +24094,27 @@ Bemerkungen
 0.05
 0.05
 0.05
-
-0.02
-0.3
-0.05
-0.05
-0.5
-3
-3
-
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
 Anhang der
 Verordnung (EU)
-Nr. 893/2010
-übriges
-
-123
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Pymetrozin
-
-0154030
-
-0.1
-
+Nr. 520/2011
+Anhang der
+Verordnung (EU)
+Nr. 524/2011
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
 "
 "
-"
-
-0200000
-0231010
-0231020
-
-"
-"
-
-0231030
-0232000
-
-"
-
-0233000
-
-"
-"
-"
-
-0242020
-0243000
-0251000
-
-"
-"
-"
-
-0255000
-0256000
-0260010
-
-"
-
-0260020
-
-"
-
-0260030
-
-"
-
-0260040
-
-"
-
-0300000
-
-"
-
-0401000
-
-Johannisbeeren (rot,
-schwarz und weiss)
-Gemüse
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Kürbisgewächse mit
-geniessbarer Schale
-Kürbisgewächse
-mit ungeniessbarer
-Schale
-Kopfkohl
-Blattkohle
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Treibzichorien
-Küchenkräuter frisch
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-
-0401090
-0610000
-0700000
-0800000
-0100000
-0110000
-0120100
-0130000
-0140010
-0140020
-0140030
-
-Baumwollsamen
-Tee
-Hopfen
-Gewürze
-Obst
-Zitrusfrüchte
-Pistazien
-Kernobst
-Aprikosen
-Kirschen
-Pfirsiche
-
-"
-"
-"
-"
-Pyraclostrobin
-"
-"
-"
-"
-"
-"
-
-124
-
-5
-
-0.02
+0.2
+0.2
 0.5
-1
-
-6
-Bemerkungen
-
-übriges
-
-0.5
-0.5
-0.2
-0.05
-0.2
 2
-
-2
-1
-1
-1
-1
-1
-0.02
-0.02
-
-ausgenommen
-Baumwollsamen
-
-0.05
-0.1
-15
-0.1
-0.02
-
-übriges
-1
-
-1
-0.3
-0.2
-0.2
-0.2
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
 
 817.021.23
 
@@ -21989,369 +24139,346 @@ wert
 mg/kg
 mg/kg
 
-Pyraclostrobin
 "
 
-0140040
-0151000
+0153000
 
-Pflaumen
-Tafel- und Keltertrauben
-Erdbeeren
-Himbeeren
-Johannisbeeren (rot,
-schwarz und weiss)
-Gemüse
-Karotten
-Meerrettich
-Pastinaken
-Knoblauch
-Zwiebeln
-Schalotten
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Brokkoli
-Blumenkohl
-Rosenkohl
-Kopfkohl
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Treibzichorien
-Küchenkräuter frisch
-Artischocken
-Lauch
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Gerste
-Hafer
-Roggen
-Weizen
-Hopfen
-Gewürze
-Zuckerrüben
+"
 
-0.1
+0154000
+
+"
+
+0160000
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+
+"
+
+0210000
 
 "
 "
 "
 
-0152000
-0153030
-0154030
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0200000
-0213020
-0213040
-0213060
-0220010
-0220020
-0220030
+0220000
 0231010
 0231020
 
 "
 "
-"
-"
-"
-"
 
 0231030
-0241010
-0241020
-0242010
-0242020
+0240000
+
+"
+
 0251000
 
 "
 "
+
+0252010
+0253000
+
+"
 "
 "
 "
 
+0254000
 0255000
 0256000
+0260000
+
+"
+"
+"
+"
+
+0270000
 0270050
 0270060
+0280000
+
+"
+"
+
+0290000
 0300000
 
 "
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Kohlgemüse
+Kopfsalat und
+andere Salatarten
+einschliesslich
+Brassicaceen
+Spinat
+Weinblätter
+Brunnenkresse
+Chicorée
+Küchenkräuter frisch
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Artischocken
+Lauch
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+
+5
+
+6
+Bemerkungen
+
+"
+3
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+"
+"
+0.3
+0.5
+0.3
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
+2
+
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
 "
 "
 "
+"
+0.02
+1
+
+übriges
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 978/2011
 "
 "
 "
 "
 "
 
-0401000
-0500000
-0500010
-0500050
-0500070
-0500090
+143
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+"
+Pyraflufen-ethyl
+
 0700000
 0800000
 0900010
 
-5
+Pyrasulfotol
+"
+Pyrethrine
 
-6
-Bemerkungen
-
-2
-0.5
-1
-2
-0.02
-0.1
-0.3
-0.3
-0.2
-0.2
-0.2
-0.2
-0.5
-
-übriges
-
-0.2
-0.1
-0.1
-0.2
-0.2
-2
-
-0.2
-2
-1
-0.5
-0.3
-0.02
-0.02
-0.3
-0.3
-0.1
-0.1
-10
-0.05
-0.05
-
-übriges
-
-125
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-0700000
-0800000
-0130010
-0232010
-0500000
 0700000
 0800000
 0100000
-0200000
 
+Hopfen
+Gewürze
+Zuckerrüben
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
 Hopfen
 Gewürze
-Äpfel
-Gurken
-Getreide
-Hopfen
-Gewürze
 Obst
-Gemüse
 
-Pyraflufen-ethyl
-Pyrasulfotol
-"
-Pyrazophos
-"
-"
-"
-"
-Pyrethrine
-"
-"
-"
-"
-"
-"
-"
-"
-"
 "
 "
 
-0.02
-0.02
-0.1
-0.1
-0.1
-0.1
-0.1
-1
-1
-0.1
-1
-0.3
-3
-3
-3
-0.5
-0.5
-0.02
-0.5
-
-0700000
-0800000
-0100000
 0200000
-
-"
-
-0240000
-
-Kohlgemüse
-
-0.1
-
-"
-"
-"
-
-0243020
-0270060
 0300000
 
-0.2
-1
-0.05
+0110000
 
-"
-"
-"
-"
-"
-
-0401000
-0500000
-0610000
-0700000
-0800000
-
-Grünkohl
-Lauch
+Gemüse
 Hülsenfrüchte
 getrocknet
-Ölsaaten
+Ölsaaten und
+Ölfrüchte
 Getreide
 Tee
+Kaffeebohnen
+Kräutertee
+Kakaobohnen
+(fermentiert oder
+getrocknet)
+Johannisbrot
 Hopfen
 Gewürze
+Zuckerpflanzen
+Erzeugnisse tierischen Ursprungs –
+Landtiere
+Zitrusfrüchte
 
-126
+"
+
+0400000
+
+"
+"
+"
+"
+"
 
 0500000
 0610000
+0620000
 0630000
+0640000
+
+"
+"
+"
+"
+"
+
+0650000
 0700000
 0800000
-1020010
+0900000
+1000000
+
+"
+"
+"
+
+0120000
+0130000
+0140000
+
+Hartschalenobst
+Kernobst
+Steinobst
+
+"
+"
+
+0140020
+0152000
+
+Kirschen
+Erdbeeren
+
+"
+
+0153000
+
+Strauchbeeren
+(Rubus-Arten)
+
+Pyridaben
+
+144
+
+5
 
 6
 Bemerkungen
 
+"
+"
+0.05
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-
-Speisepilze
-Ölsaaten
-Getreideprodukte
-Getreide
-Tee
-Kräutertee
-Hopfen
-Gewürze
-Milch
-nicht näher bezeichnete Lebensmittel
-Hopfen
-Gewürze
-Obst
-Gemüse
-
-Pyridaben
+0.02
+0.02
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 "
-Pyridate
 "
-
-0280000
-0401000
-
-5
-
-10
-0.05
-0.05
-0.05
-
-0.05
-0.05
-0.1
-0.1
-0.1
-
+"
+"
+"
+"
+3
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
 ausgenommen
-Speisepilze
+Kirschen
 
-ausgenommen
-Kohlgemüse, Lauch
-ausgenommen
-Grünkohl
+0.5
+2.5
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
 
 817.021.23
 
@@ -22376,173 +24503,163 @@ wert
 mg/kg
 mg/kg
 
-Pyrifenox
-"
 "
 
-0130000
-0140000
-0150000
-
-Kernobst
-Steinobst
-Beeren und
-Kleinobst
-Tafel- und Keltertrauben
-Obst
-Zitrusfrüchte
-Mandeln
-Pistazien
-Kernobst
-Aprikosen
-Pfirsiche
-Pflaumen
-Beeren und Kleinobst
-Tafel- und Keltertrauben
-Wein
-Brombeeren
-Himbeeren
-Heidelbeeren (Vaccinium vaccinium)
-Cranbeeren (Vaccinium oxycoccus)
-Johannisbeeren (rot,
-schwarz und weiss)
-Stachelbeeren
-Bananen
-Gemüse
-Karotten
-Zwiebeln
-Schalotten
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Kürbisgewächse mit
-geniessbarer Schale
-Gurken
-
-0.2
-0.2
-0.2
-
-"
-Pyrimethanil
-"
-"
-"
-"
-"
-"
-"
-"
-
-0151000
-0100000
-0110000
-0120010
-0120100
-0130000
-0140010
-0140030
-0140040
-0150000
-
-"
-
-0151000
+0154000
 
 "
 "
 "
-"
 
-0153010
-0153030
-0154010
-
-"
-
-0154020
-
-"
-
-0154030
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-0154040
-0163020
+0160000
 0200000
-0213020
-0220020
-0220030
-0231010
-0231020
+0300000
+
+"
+
+0400000
 
 "
 "
 
-0231030
-0232000
+0500000
+0600000
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+1000000
+
+Pyridate
+
+0100000
+
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Erzeugnisse tierischen Ursprungs –
+Landtiere
+Obst
 
 "
 
-0232010
+0210000
+
+"
+"
+"
+"
+"
+"
+"
+
+0220000
+0230000
+0241000
+0242000
+0243000
+0244000
+0250000
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Blumenkohle
+Kopfkohle
+Blattkohle
+Kohlrabi
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
 
 5
 
 6
 Bemerkungen
 
-ausgenommen Tafelund Keltertrauben
-
-0.05
-0.05
-10
-0.2
-0.2
-5
-3
-10
-3
-3
-
-übriges
-
-übriges
-
-5
-1
-10
-10
-5
-5
-5
-5
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+"
 0.1
-0.05
-1
-0.1
-0.1
-2
-2
-2
-1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+"
+"
+"
 
-übriges
-
-ausgenommen
-Gurken
-
-2
-
-127
+145
 
 817.021.23
 
@@ -22567,28 +24684,245 @@ wert
 mg/kg
 mg/kg
 
+"
+"
+"
 Pyrimethanil
 
+0700000
+0800000
+0900000
+0100000
+
+Hopfen
+Gewürze
+Zuckerpflanzen
+Obst
+
+"
+
+0210000
+
+"
+"
+"
+"
+"
+"
+
+0220000
+0220020
+0220030
+0231000
+0231010
+0231020
+
+"
+"
+
+0231030
+0232000
+
+"
+"
+
+0232010
+0233000
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Zwiebeln
+Schalotten
+Solanaceae
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+Gurken
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+
+"
+"
+
+0234000
+0239000
+
+"
+"
+
+0240000
 0251000
 
+"
+"
+
+0251010
+0251020
+
+"
+
+0251030
+
+146
+
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
 Kopfsalat und
 andere Salatarten
 einschliesslich
 Brassicaceen
-Treibzichorien
+Nüsslisalat
+Salat, Lactuca
+sativa L.
+Endivien
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+Anhang der
+Verordnung (EU)
+Nr. 978/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 524/2011
+(Änderung von
+Anhang IIIB)
+"
+0.05
+0.1
+0.1
+0.05
+2
+2
+2
+1
+
+übriges
+
+übrige
+
+ausgenommen
+Gurken
+
+2
+Anhang der
+Verordnung (EU)
+Nr. 978/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 524/2011
+(Änderung von
+Anhang IIIB)
+"
+"
+
+10
+
+0.05
+20
+20
+
+"
+übrige
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+
+0251040
+0252000
+
+Kresse
+Spinat und
+verwandte Arten
+
+0.05
+
+"
+"
+"
+"
+
+0253000
+0254000
+0255000
+0256000
+
+Weinblätter
+Brunnenkresse
+Chicorée
 Küchenkräuter frisch
-Bohnen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Lauch
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
 Hülsenfrüchte
 getrocknet
-Ölsaaten
+Ölsaaten und
+Ölfrüchte
 Getreide
-Tee
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
+Zuckerpflanzen
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
@@ -22598,89 +24932,60 @@ von Spalte 6
 Kernobst
 Pflaumen
 Gemüse
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
 
-10
-
-"
-"
-"
-
-0255000
-0256000
-0260010
-
-"
-
-0260040
-
-"
-"
-
-0270060
-0300000
-
-"
-"
 "
 "
 "
 Pyriproxyfen
 
-0401000
-0500000
-0610000
 0700000
 0800000
+0900000
 
 Pyroxsulam
 Quassin
+"
+"
+
 0130000
-"
 0140040
-"
 0200000
-Quecksilberverbindungen
-Quinalphos
-Quinclorac
-"
-Quinmerac
-Quinoxyfen
-
-128
-
-0700000
-0800000
 
 5
 
 6
 Bemerkungen
 
+Anhang der
+Verordnung (EU)
+Nr. 978/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 524/2011
+(Änderung von
+Anhang IIIB)
+"
+"
 10
-3
-2
-0.2
-1
-0.5
-0.1
-0.05
-0.1
-0.1
-0.1
+Anhang der
+Verordnung (EU)
+Nr. 978/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 524/2011
+(Änderung von
+Anhang IIIB)
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Anhang der
 Verordnung (EG)
 Nr. 839/2008
@@ -22690,24 +24995,12 @@ Nr. 839/2008
 0.02
 0.02
 0.05
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-0.1
-0.1
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
+
+147
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -22728,54 +25021,20 @@ wert
 mg/kg
 mg/kg
 
+Quecksilberverbindungen
+Quinalphos
+Quinclorac
+"
+Quinmerac
+
+0700000
+0800000
+
+Quinoxyfen
 Quintozen
 
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
 Quizalofop
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Erdbeeren
-Gemüse
-Leinsamen
-Sonnenblumenkerne
-Rapssamen
-Zuckerrüben
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Gemüse
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-Quizalofop-ethyl
-"
-"
-"
-"
-"
 Resmethrin
-
-0152000
-0200000
-0401010
-0401050
-0401060
-0900010
-
 Rimsulfuron
 Rotenon
 "
@@ -22795,34 +25054,68 @@ Schwefel
 0800000
 
 Silthiofam
-Simazin
-"
 
-0130000
-0150000
-
-"
-"
-"
-
-0270010
-0270070
-0500000
+148
 
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 Kernobst
+Steinobst
 Beeren und Kleinobst
-Spargel
-Rhabarber
-Getreide
+Gemüse
+Hopfen
+Gewürze
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 
 5
 
 6
 Bemerkungen
 
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+0.1
+0.1
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
 Anhang der
 Verordnung (EG)
 Nr. 149/2008 (Änderung von Anhang II)
@@ -22834,12 +25127,6 @@ Anhang IIIB)
 Anhang der
 Verordnung (EG)
 Nr. 839/2008
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
@@ -22860,222 +25147,6 @@ Berichtigung vom
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-0.05
-0.05
-0.1
-0.05
-0.1
-
-129
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Simazin
-"
-Spinosad
-
-0700000
-0800000
-
-0.1
-0.05
-
-Spirodiclofen
-"
-
-0130000
-0151000
-
-"
-"
-"
-Spiromesifen
-
-0152000
-0700000
-0800000
-
-Spirotetramat
-
-0130000
-
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kernobst
-Tafel- und Keltertrauben
-Erdbeeren
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kernobst
-
-"
-"
-"
-"
-"
-
-0140020
-0140040
-0220000
-0231010
-0231020
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0231030
-0232010
-0232030
-0233010
-0241000
-0242010
-0242020
-0243000
-0244000
-0251020
-
-"
-"
-"
-Spiroxamine
-"
-
-130
-
-0255000
-0700000
-0800000
-0151000
-0500000
-
-Kirschen
-Pflaumen
-Zwiebelgemüse
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Gurken
-Zucchini
-Melonen
-Blumenkohle
-Rosenkohl
-Kopfkohl
-Blattkohle
-Kohlrabi
-Salat, Lactuca sativa
-L.
-Treibzichorien
-Hopfen
-Gewürze
-Tafel- und Keltertrauben
-Getreide
-
-5
-
-6
-Bemerkungen
-
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-0.1
-0.1
-0.3
-30
-0.05
-
-0.5
-
-1
-1
-0.2
-1
-1
-
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-Summe aus Spirotetramat und
-BYI08330-enol,
-ausgedrückt als
-Spirotetramat
-"
-"
-"
-"
-"
-
-1
-0.1
-0.1
-0.1
-0.5
-0.3
-0.5
-1
-0.5
-5
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0.05
-10
-0.1
-1
-
-"
-"
-"
-
-0.05
-
-ausgenommen
-Gerste, Hafer
 
 817.021.23
 
@@ -23100,156 +25171,157 @@ wert
 mg/kg
 mg/kg
 
-5
+Simazin
 
-Spiroxamine
-"
-"
-"
-Streptomycin
-"
-"
-Sulcotrion
+0110000
 
-0500010
-0500050
+Zitrusfrüchte
+
+"
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151020
+0152000
+
+Hartschalenobst
+Kernobst
+Steinobst
+Keltertrauben
+Erdbeeren
+
+"
+
+0153000
+
+"
+
+0154000
+
+"
+"
+"
+
+0160000
+0200000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+"
+
 0700000
 0800000
-0130010
-0130020
-1040000
+0900000
+1000000
 
-Gerste
-Hafer
+Spinosad
+
+0110000
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
-Äpfel
-Birnen
-Honig
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
+Zuckerpflanzen
+Erzeugnisse tierischen Ursprungs –
+Landtiere
+Zitrusfrüchte
 
-0.3
-0.3
-0.1
-0.1
-0.01
-0.01
-0.01
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Trockenobst
-
-Sulfurylfluorid
 "
-T, 2,4,5Tebuconazol
 "
 "
 "
 
-0140010
-0140020
-0140030
+0120000
+0130000
+0140000
 0151000
 
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
 
-0153010
-0153030
-0213020
-0220010
-0220020
-0220030
-0231010
-0231020
+0152000
+0153000
 
-"
-"
-
-0231030
-0232010
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Aprikosen
-Kirschen
-Pfirsiche
+Hartschalenobst
+Kernobst
+Steinobst
 Tafel- und Keltertrauben
-Traubensaft
-Wein
-Brombeeren
-Himbeeren
-Karotten
-Knoblauch
-Zwiebeln
-Schalotten
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Auberginen
-Gurken
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
 
+5
+
+6
 Bemerkungen
 
 Anhang der
-Verordnung (EG)
-Nr. 149/2008
-s. Trimethylsulfonium-Kation und
-Glyphosat
+Verordnung (EU)
+Nr. 310/2011
+"
+"
+"
+0.01
 Anhang der
-Verordnung (EG)
-Nr. 149/2008
-zum Zeitpunkt
-der Abgabe an den
-Konsumenten
+Verordnung (EU)
+Nr. 310/2011
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Anhang der
 Verordnung (EG)
 Nr. 839/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-
-Sulfosate (Glyphosate-trimesium)
-Sulfosulfuron
-
-6
+"
+"
+"
+"
 
 0.05
 
-0.3
-0.5
-0.3
-1
-0.3
-0.3
-0.05
-0.05
-0.5
-0.1
-0.05
-0.05
-0.5
-0.5
-0.5
-0.5
+"
+übrige; Summe aus
+Spinosyn A und D,
+ausgedrückt als
+Spinosad
 
-131
+149
 
 817.021.23
 
@@ -23274,20 +25346,443 @@ wert
 mg/kg
 mg/kg
 
-Tebuconazol
+Bemerkungen
+
 "
 
-0232030
-0233000
+0153010
 
+Brombeeren
+
+0.5
+
+"
+"
+
+0153030
+0154000
+
+Himbeeren
+Andere Beeren und
+Kleinobst
+
+0.5
+
+"
+"
+"
+
+0160000
+0200000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
+"
+
+0700000
+0800000
+0900000
+1000000
+
+Sonstige Früchte
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Erzeugnisse tierischen Ursprungs –
+Landtiere
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Kernobst
+
+Summe aus Spinosyn A und D, ausgedrückt als Spinosad
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+
+Spirodiclofen
+Spiromesifen
+Spirotetramat
+
+0130000
+
+"
+"
+"
+"
+
+0140000
+0220000
+0231010
+0231020
+
+"
+"
+"
+"
+"
+"
+
+0231030
+0232010
+0232030
+0233010
+0241000
+0242010
+
+150
+
+Steinobst
+Zwiebelgemüse
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Gurken
 Zucchini
-Kürbisgewächse
-mit ungeniessbarer
+Melonen
+Blumenkohle
+Rosenkohl
+
+5
+
+6
+
+"
+"
+"
+"
+"
+"
+"
+
+0.5
+
+1
+0.2
+1
+1
+1
+0.1
+0.1
+0.1
+0.5
+0.3
+
+Anhang der
+Verordnung (EU)
+Nr. 520/2011
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Summe aus
+Spirotetramat und
+BYI08330-enol,
+ausgedrückt als
+Spirotetramat
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+"
+"
+
+0242020
+0243000
+0244000
+0251020
+
+Kopfkohl
+Blattkohle
+Kohlrabi
+Salat, Lactuca
+sativa L.
+Chicorée
+Hopfen
+Gewürze
+Tafel- und Keltertrauben
+Getreide
+
+0.5
+1
+0.5
+5
+
+"
+"
+"
+"
+
+0.05
+10
+0.1
+1
+
+"
+"
+"
+
+Gerste
+Hafer
+Hopfen
+Gewürze
+Äpfel
+Birnen
+Honig
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Honig
+
+0.3
+0.3
+0.1
+0.1
+0.01
+0.01
+0.01
+
+"
+"
+"
+Spiroxamin
+"
+
+0255000
+0700000
+0800000
+0151000
+0500000
+
+"
+"
+"
+"
+Streptomycin
+"
+"
+Sulcotrion
+
+0500010
+0500050
+0700000
+0800000
+0130010
+0130020
+1040000
+
+Sulfanilamid
+
+1040000
+
+5
+
+0.05
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Trockenobst
+
+Sulfurylfluorid
+"
+T, 2,4,5Tebuconazol
+"
+"
+
+0140010
+0140020
+0140030
+
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Aprikosen
+Kirschen
+Pfirsiche
+
+Bemerkungen
+
+ausgenommen
+Gerste, Hafer
+
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+aus der Anwendung
+von Asulam
+s. Trimethylsulfonium-Kation und
+Glyphosat
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+zum Zeitpunkt der
+Abgabe an den
+Konsumenten
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+
+0.05
+
+Sulfosate (Glyphosate-trimesium)
+Sulfosulfuron
+
+6
+
+0.05
+
+0.3
+0.5
+0.3
+
+151
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0151000
+
+Tafel- und Keltertrauben
+Traubensaft
+Wein
+Brombeeren
+Himbeeren
+Karotten
+Knoblauch
+Zwiebeln
+Schalotten
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Gurken
+Zucchini
+Kürbisgewächse mit
+ungeniessbarer
 Schale
 Melonen
 Kürbisse
 Wassermelonen
 Kohlgemüse
+
+1
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0153010
+0153030
+0213020
+0220010
+0220020
+0220030
+0231010
+0231020
+
+"
+"
+"
+"
+
+0231030
+0232010
+0232030
+0233000
 
 "
 "
@@ -23331,81 +25826,50 @@ Kohlgemüse
 0401060
 0500000
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0500010
-0700000
-0810010
-0810020
-0810030
-0810040
-0810050
-0810060
-0810070
-0810080
-
-"
-"
-
-0810090
-0810990
-
-"
-
-0820000
-
-"
-
-0830000
-
-132
-
 Blattkohle
-Treibzichorien
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
+Chicorée
+Bohnen frisch, mit
+Hülsen
+Bohnen frisch, ohne
+Hülsen
+Erbsen frisch, mit
+Hülsen
+Erbsen frisch, ohne
+Hülsen
 Spargel
 Lauch
 Leinsamen
 Rapssamen
 Getreide
+
+"
+"
+
+0500010
+0700000
+
 Gerste
 Hopfen
-Anis
-Schwarzkümmel
-Selleriesamen
-Korianderkörner
-Kreuzkümmelsamen
-Dillsamen
-Fenchelsamen
-Bockshornkleesamen
-Muskatnuss
-übrige «Gewürze/
-Samen»
-Früchte und Beeren
-«Gewürze»
-Rinde «Gewürze»
+
+152
 
 5
 
 6
 Bemerkungen
 
+0.3
+0.3
+0.05
+0.05
+0.5
+0.1
+0.05
+0.05
+0.5
+0.5
+0.5
+0.5
 0.2
 0.05
 
@@ -23428,22 +25892,10 @@ Blattkohle
 0.05
 1
 0.05
-0.05
+0.5
 0.05
 2
 30
-2
-2
-1
-2
-1
-1
-2
-1
-1
-1
-1
-1
 
 ausgenommen
 Gerste
@@ -23471,34 +25923,48 @@ wert
 mg/kg
 mg/kg
 
-Tebuconazol
+"
+"
+"
+"
+"
+"
+"
+"
 
-0840000
+0810010
+0810020
+0810030
+0810040
+0810050
+0810060
+0810070
+0810080
 
-Wurzeln oder
-Rhizome «Gewürze»
-Knospen «Gewürze»
-Blütennarbe
-«Gewürze»
-Samenmantel
-«Gewürze»
-Kernobst
-Tafel- und Keltertrauben
-Wein
-Kohlgemüse
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Spinat
-Treibzichorien
-Hopfen
-Gewürze
-Kernobst
-Steinobst
-Beeren und Kleinobst
-
+2
+2
 1
+2
+1
+1
+2
+1
+
+"
+"
+
+0810090
+0810990
+
+"
+
+0820000
+
+"
+"
+
+0830000
+0840000
 
 "
 "
@@ -23510,76 +25976,78 @@ Beeren und Kleinobst
 
 0870000
 
-Tebufenozid
-"
-"
-"
-"
-
-"
-"
-"
-"
-Tebufenpyrad
-"
-"
-"
-"
-"
-"
-Tecnazen
-Tecoram
-Teflubenzuron
-"
-"
-"
-"
-"
-"
-"
-
-0130000
-0151000
-
-0240000
-0251000
-
-0252010
-0255000
-0700000
-0800000
-0130000
-0140000
-0150000
-0151000
-0152000
-0700000
-0800000
-
-0130000
-0140000
-0151000
-0211000
-0231010
-0231030
-0232010
-0240000
-
-Tafel- und Keltertrauben
-Erdbeeren
-Hopfen
-Gewürze
+Anis
+Schwarzkümmel
+Selleriesamen
+Korianderkörner
+Kreuzkümmelsamen
+Dillsamen
+Fenchelsamen
+Bockshornkleesamen
+Muskatnuss
+übrige «Gewürze/
+Samen»
+Früchte und Beeren
+«Gewürze»
+Rinde «Gewürze»
+Wurzeln oder
+Rhizome «Gewürze»
+Knospen «Gewürze»
+Blütennarbe
+«Gewürze»
+Samenmantel
+«Gewürze»
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
+Hartschalenobst
+
+Tebufenozid
+Tebufenpyrad
+
+0120000
+
+"
+"
+"
+
+0130000
+0140000
+0151000
+
+"
+
+0152000
+
+"
+
+0153000
+
+"
+
+0154000
+
+"
+"
+
+0160000
+0210000
+
+"
+
+0220000
+
 Kernobst
 Steinobst
 Tafel- und Keltertrauben
-Kartoffeln
-Tomaten
-Auberginen
-Gurken
-Kohlgemüse
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
 
 5
 
@@ -23589,41 +26057,32 @@ Bemerkungen
 1
 1
 1
-0.3
-0.3
-0.1
-0.5
-1
-
 1
 1
-0.1
 1
+1
+1
+Anhang der
+Verordnung (EU)
+Nr. 893/2010
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
 0.2
 0.2
-0.1
-
-ausgenommen
-Erdbeeren, Tafelund Keltertrauben
-
-0.2
-0.2
-0.5
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
 0.1
 Anhang der
 Verordnung (EG)
-Nr. 149/2008
-s. Dithiocarbamate
-0.3
-0.3
-0.3
-0.05
-1
-1
-0.3
-0.05
+Nr. 839/2008
+"
+"
+"
 
-133
+153
 
 817.021.23
 
@@ -23648,171 +26107,169 @@ wert
 mg/kg
 mg/kg
 
-Teflubenzuron
 "
 "
-Tefluthrin
+
+0240000
+0250000
+
+"
+
+0260000
+
 "
 "
-Tembotrion
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
 
 0500000
-0700000
-0800000
-0700000
-0800000
-0900010
+0600000
 
-Getreide
-Hopfen
-Gewürze
-Hopfen
-Gewürze
-Zuckerrüben
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kartoffeln
-Karotten
-Knollensellerie
-Topinambur
-Pastinaken
-Schwarzwurzeln
-Zwiebelgemüse
 Kohlgemüse
-
-0.05
-0.05
-0.05
-0.05
-0.05
-0.05
-
-TEPP
-Tepraloxydim
-"
-"
-"
-"
-"
-"
-"
-
-0211000
-0213020
-0213030
-0213050
-0213060
-0213090
-0220000
-0240000
-
-"
-"
-
-0243000
-0260010
-
-"
-
-0260020
-
-"
-
-0260030
-
-"
-
-0260040
-
-"
-"
-"
-"
-"
-"
-"
-"
-Terbacil
-"
-"
-
-0270010
-0270030
-0270060
-0401060
-0401070
-0700000
-0800000
-0900010
-0130000
-0140000
-0150000
-
-134
-
-Blattkohle
-Bohnen frisch,
-mit Hülsen
-Bohnen frisch,
-ohne Hülsen
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Spargel
-Stangensellerie
-Lauch
-Rapssamen
-Sojabohnen
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
-Zuckerrüben
-Kernobst
-Steinobst
-Beeren und Kleinobst
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+
+"
+"
+"
+Tecnazen
+
+0700000
+0800000
+0900000
+
+Teflubenzuron
+
+0100000
+
+"
+
+0210000
+
+"
+"
+"
+"
+"
+
+0220000
+0231000
+0231010
+0231030
+0232000
+
+"
+
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+"
+
+0240000
+0250000
+
+"
+
+0260000
+
+154
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Solanaceae
+Tomaten
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
 
 5
 
 6
 Bemerkungen
 
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-0.5
-0.5
-0.2
-0.5
-0.5
-0.5
-0.2
-0.5
-1
-0.5
-0.5
-0.5
-0.1
-0.1
-0.2
-0.2
-1
-3
-0.1
-0.1
-0.1
-0.02
-0.02
-0.02
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
 
-ausgenommen
-Blattkohle
+0.5
+1
+1
+
+"
+übrige
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+"
+"
 
 817.021.23
 
@@ -23837,17 +26294,412 @@ wert
 mg/kg
 mg/kg
 
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Zitrusfrüchte
+
+"
+"
+"
+Tefluthrin
+
+0700000
+0800000
+0900000
+0110000
+
+"
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0152000
+0153000
+
+"
+
+0154000
+
+"
+"
+"
+"
+"
+
+0160000
+0220000
+0230000
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
+
+Hartschalenobst
+Kernobst
+Steinobst
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Zwiebelgemüse
+Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+155
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+"
+Tembotrion
+
+0700000
+0800000
+0900000
+
+Hopfen
+Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Obst
+
+TEPP
+Tepraloxydim
+
+0100000
+
+"
+
+0210000
+
+"
+"
+"
+"
+"
+
+0220000
+0230000
+0241000
+0242000
+0243000
+
+"
+"
+
+0244000
+0250000
+
+"
+
+0260000
+
+"
+
+0260010
+
+"
+
+0260020
+
+"
+
+0260030
+
+"
+
+0260040
+
+"
+"
+"
+"
+
+0270000
+0270030
+0270060
+0280000
+
+"
+
+0300000
+
+"
+
+0400000
+
+156
+
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+Fruchtgemüse
+Blumenkohle
+Kopfkohle
+Blattkohle
+Kohlrabi
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Bohnen frisch,
+mit Hülsen
+Bohnen frisch,
+ohne Hülsen
+Erbsen frisch,
+mit Hülsen
+Erbsen frisch,
+ohne Hülsen
+Stängelgemüse
+Stangensellerie
+Lauch
+Speisepilze
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+
+5
+
+6
+Bemerkungen
+
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+"
+"
+0.5
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+0.1
+
+übriges
+
+0.5
+0.5
+0.5
+0.1
+0.1
+0.2
+0.3
+
+übriges
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+"
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+"
+
+0500000
+0600000
+
+"
+"
+"
 Terbacil
+"
+"
+
+0700000
+0800000
+0900000
+0130000
+0140000
+0150000
+
+"
 Terbufos
 
 0270010
 0500030
 
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Kernobst
+Steinobst
+Beeren und Kleinobst
 Spargel
 Mais
-
-0.02
-0.05
 
 "
 "
@@ -23858,22 +26710,18 @@ Mais
 0800000
 0900010
 
+"
+
 Hopfen
 Gewürze
 Zuckerrüben
 Säuglingsanfangsund Folgenahrung
 
-0.01
-0.01
-0.05
-
-"
-
 0120000
 
-Getreidebeikost
-und andere Beikost
-für Säuglinge und
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
 Kleinkinder
 Hartschalenobst
 
@@ -23907,23 +26755,9 @@ Erdbeeren
 
 "
 "
-"
 
 0160000
 0211000
-0212000
-
-"
-
-0213000
-
-"
-"
-"
-
-0220000
-0240000
-0250000
 
 Terbuthylazin
 
@@ -23933,33 +26767,40 @@ Andere Beeren und
 Kleinobst
 Sonstige Früchte
 Kartoffeln
-Tropisches Wurzelund Knollengemüse
-Sonstiges Wurzelund Knollengemüse
-ausser Zuckerrüben
-Zwiebelgemüse
-Kohlgemüse
-Blattgemüse und
-Frische Kräuter
 
 5
-
-0.003
-
-0.003
 
 6
 Bemerkungen
 
+"
+"
+"
+"
+"
+0.02
+0.02
+0.02
+0.02
+0.05
+
+0.01
+0.01
+0.05
+0.003
+
+0.003
+
 inkl. O-Analog,
 Sulfoxid und Sulfon,
-berechnet als Terbufos
+berechnet als
+Terbufos
 "
 "
 "
-bezogen auf essfertige Zubereitung;
-inkl. O-Analog,
-Sulfoxid und Sulfon,
-berechnet als Terbufos
+bezogen auf essfertige Zubereitung; inkl.
+O-Analog, Sulfoxid
+und Sulfon, berechnet als Terbufos
 "
 
 Anhang der
@@ -23977,15 +26818,8 @@ Nr. 149/2008
 "
 "
 0.1
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-"
-"
-"
-"
 
-135
+157
 
 817.021.23
 
@@ -24010,47 +26844,27 @@ wert
 mg/kg
 mg/kg
 
-Terbuthylazin
+"
+
+0212000
+
+Tropisches Wurzelund Knollengemüse
+
+"
+
+0213000
+
+"
+"
+"
+
+0220000
+0240000
+0250000
+
+"
 
 0260000
-
-Hülsengemüse
-(frisch)
-Stängelgemüse
-Speisepilze
-Seetang
-Hülsenfrüchte
-getrocknet
-Ölsaaten und
-Ölfrüchte
-Getreide
-Tee, Kaffee, Kräutertees und Kakao
-Hopfen
-Gewürze
-Zuckerpflanzen
-Kartoffeln
-Ackerbohnen
-Getreide
-Kernobst
-Steinobst
-Beeren und Kleinobst
-Tafel- und Keltertrauben
-Kohlgemüse
-Milch
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Milch
-nicht näher bezeichnete Lebensmittel
-Zitrusfrüchte
-Hartschalenobst
-Äpfel
-Birnen
-Steinobst
-Beeren und Kleinobst
-Avocados
 
 "
 "
@@ -24072,105 +26886,115 @@ Avocados
 0500000
 0600000
 
+0500000
+0110000
+
+Sonstiges Wurzelund Knollengemüse
+ausser Zuckerrüben
+Zwiebelgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
+Hopfen
+Gewürze
+Zuckerpflanzen
+Kartoffeln
+Ackerbohnen
+Getreide
+Zitrusfrüchte
+
+"
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151020
+0152000
+
+Hartschalenobst
+Kernobst
+Steinobst
+Keltertrauben
+Erdbeeren
+
+"
+
+0153000
+
+Strauchbeeren
+(Rubus-Arten)
+
 "
 "
 "
 Terbutryn
 "
 "
-Tetrachlorvinphos
-"
-"
-"
+Tetraconazol
+
+158
 
 0700000
 0800000
 0900000
 0211000
-0500000
-0130000
-0140000
-0150000
-0151000
-
-"
-"
-Tetraconazol
-"
-Tetradifon
-
-0240000
-1020010
-0700000
-0800000
-
-Tetramethrin
-"
-
-1020010
-
-Thiabendazol
-"
-"
-"
-"
-"
-
-0110000
-0120000
-0130010
-0130020
-0140000
-0150000
-
-"
-
-136
-
-0163010
 
 5
 
 6
 Bemerkungen
 
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-0.05
-0.05
-0.05
-1
-1
-1
-
-ausgenommen Tafelund Keltertrauben
-
-0.5
-0.05
-0.03
-0.02
-0.02
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-0.02
-0.2
-5
-0.1
-5
-5
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 0.05
 0.05
-15
+0.05
+Anhang der
+Verordnung (EG)
+Nr. 822/2009,
+Berichtigung vom
+10.03.2010
+"
+"
+"
+0.5
+Anhang der
+Verordnung (EG)
+Nr. 822/2009,
+Berichtigung vom
+10.03.2010
+"
 
 817.021.23
 
@@ -24195,65 +27019,49 @@ wert
 mg/kg
 mg/kg
 
-Thiabendazol
 "
+
+0154000
+
 "
 "
 "
 
-0163020
-0163030
-0163040
+0160000
 0200000
-0211000
-
-Bananen
-Mangos
-Papayas
-Gemüse
-Kartoffeln
-
-5
-5
-10
-0.05
-
-0212010
-0212020
-0212030
-0241010
-0255000
-0280010
 0300000
 
-15
-15
-15
-5
-1
-10
-0.05
+"
 
-0401000
+0400000
+
+"
+"
+
 0500000
-0610000
-0700000
-0800000
+0600000
+
 0110000
 
-Kassava (Maniok)
-Süsskartoffeln
-Yamswurzel
-Brokkoli
-Treibzichorien
-Zuchtpilze
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Gemüse
 Hülsenfrüchte
 getrocknet
-Ölsaaten
+Ölsaaten und
+Ölfrüchte
 Getreide
-Tee
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 Zitrusfrüchte
 
 "
@@ -24290,39 +27098,42 @@ Strauchbeeren
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
+Tetradifon
+
+0700000
+0800000
+0900000
+
+Thiabendazol
 Thiacloprid
 
 5
 
-15
-
 6
 Bemerkungen
 
-übriges
-ausgenommen
-Frühkartoffeln
-
-0.05
-0.05
-0.1
-0.1
-0.1
+"
+"
+"
+"
+"
+"
+"
 
 0.3
 
+"
+"
+"
 Anhang der
 Verordnung (EU)
-Nr. 765/2010 (Änderung von Anhang II)
+Nr. 310/2011
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 813/2011 (Änderung von Anhang II)
 und Anhang der
 Verordnung (EU)
 Nr. 750/2010
@@ -24339,7 +27150,7 @@ Pflaumen
 
 Anhang der
 Verordnung (EU)
-Nr. 765/2010 (Änderung von Anhang II)
+Nr. 813/2011 (Änderung von Anhang II)
 und Anhang der
 Verordnung (EU)
 Nr. 750/2010
@@ -24348,7 +27159,7 @@ Anhang IIIB)
 "
 übrige
 
-137
+159
 
 817.021.23
 
@@ -24373,7 +27184,7 @@ wert
 mg/kg
 mg/kg
 
-Thiacloprid
+"
 "
 "
 
@@ -24439,13 +27250,13 @@ geniessbarer Schale
 0243000
 0244000
 
-138
+160
 
 Kürbisgewächse
 mit ungeniessbarer
 Schale
 Zuckermais
-Sonstiges Fruchtgemüse
+sonstiges Fruchtgemüse
 Blumenkohle
 Kopfkohle
 Blattkohle
@@ -24460,7 +27271,7 @@ Bemerkungen
 3
 Anhang der
 Verordnung (EU)
-Nr. 765/2010 (Änderung von Anhang II)
+Nr. 813/2011 (Änderung von Anhang II)
 und Anhang der
 Verordnung (EU)
 Nr. 750/2010
@@ -24478,7 +27289,7 @@ Anhang IIIB)
 
 Anhang der
 Verordnung (EU)
-Nr. 765/2010 (Änderung von Anhang II)
+Nr. 813/2011 (Änderung von Anhang II)
 und Anhang der
 Verordnung (EU)
 Nr. 750/2010
@@ -24492,7 +27303,7 @@ Anhang IIIB)
 0.5
 Anhang der
 Verordnung (EU)
-Nr. 765/2010 (Änderung von Anhang II)
+Nr. 813/2011 (Änderung von Anhang II)
 und Anhang der
 Verordnung (EU)
 Nr. 750/2010
@@ -24522,9 +27333,13 @@ wert
 mg/kg
 mg/kg
 
-Thiacloprid
+"
 
 0251000
+
+"
+
+0252000
 
 Kopfsalat und
 andere Salatarten
@@ -24532,10 +27347,6 @@ einschliesslich
 Brassicaceen
 Spinat und
 verwandte Arten
-
-"
-
-0252000
 
 "
 "
@@ -24549,7 +27360,7 @@ verwandte Arten
 
 Weinblätter
 Brunnenkresse
-Treibzichorien
+Chicorée
 Küchenkräuter frisch
 
 "
@@ -24609,7 +27420,7 @@ Bemerkungen
 
 Anhang der
 Verordnung (EU)
-Nr. 765/2010 (Änderung von Anhang II)
+Nr. 813/2011 (Änderung von Anhang II)
 und Anhang der
 Verordnung (EU)
 Nr. 750/2010
@@ -24620,7 +27431,7 @@ Anhang IIIB)
 2
 Anhang der
 Verordnung (EU)
-Nr. 765/2010 (Änderung von Anhang II)
+Nr. 813/2011 (Änderung von Anhang II)
 und Anhang der
 Verordnung (EU)
 Nr. 750/2010
@@ -24636,7 +27447,7 @@ Anhang IIIB)
 0.1
 Anhang der
 Verordnung (EU)
-Nr. 765/2010 (Änderung von Anhang II)
+Nr. 813/2011 (Änderung von Anhang II)
 und Anhang der
 Verordnung (EU)
 Nr. 750/2010
@@ -24648,7 +27459,7 @@ Anhang IIIB)
 "
 "
 
-139
+161
 
 817.021.23
 
@@ -24673,7 +27484,7 @@ wert
 mg/kg
 mg/kg
 
-Thiacloprid
+"
 "
 "
 Thiamethoxam
@@ -24727,11 +27538,15 @@ Thiocyclamhydrogenoxalat
 
 "
 
-"
-"
-Thiodicarb
+0270060
 
-140
+"
+0401060
+"
+0500000
+Thiophanat-methyl
+
+162
 
 5
 
@@ -24743,7 +27558,7 @@ Bemerkungen
 "
 Anhang der
 Verordnung (EU)
-Nr. 765/2010
+Nr. 508/2011
 0.01
 
 0.02
@@ -24755,22 +27570,20 @@ Tomaten
 Gurken
 Kohlgemüse
 Blattgemüse und
-Frische Kräuter
+frische Kräuter
 
 0.02
 0.02
-
-0270060
 
 Lauch
 
 0.3
 
-0401060
-0500000
-
 Rapssamen
 Getreide
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 
 0.02
 0.02
@@ -24787,7 +27600,9 @@ Nr. 149/2008
 Anhang der
 Verordnung (EG)
 Nr. 149/2008
-Summe von Thiocyclamhydrogenoxalat und Nereistoxin
+Summe von
+Thiocyclamhydrogenoxalat und
+Nereistoxin
 "
 "
 "
@@ -24796,150 +27611,14 @@ Summe von Thiocyclamhydrogenoxalat und Nereistoxin
 "
 ausgenommen
 Küchenkräuter
-frisch; Summe
-von Thiocyclamhydrogenoxalat
-und Nereistoxin
-Summe von Thiocyclamhydrogenoxalat und
+frisch; Summe von
+Thiocyclamhydrogenoxalat und
+Nereistoxin
+Summe von
+Thiocyclamhydrogenoxalat und
 Nereistoxin
 "
 "
-s. Methomyl
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Thiophanat-methyl
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-Thiram
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-0100000
-0130010
-0130020
-0140010
-0140020
-0140030
-0140040
-0151020
-0152000
-0200000
-0251020
-
-"
-"
-
-0251030
-0300000
-
-"
-"
-"
-"
-"
-Tolclofos-methyl
-
-0401000
-0500000
-0610000
-0700000
-0800000
-
-Tolylfluanid
-"
-"
-
-0130000
-0140020
-0150000
-
-"
-"
-"
-
-0152000
-0231010
-
-Obst
-Äpfel
-Birnen
-Aprikosen
-Kirschen
-Pfirsiche
-Pflaumen
-Keltertrauben
-Erdbeeren
-Gemüse
-Salat, Lactuca sativa
-L.
-Endivien
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Kernobst
-Kirschen
-Beeren und Kleinobst
-Wein
-Erdbeeren
-Tomaten
-
-0.1
-5
-5
-3
-3
-3
-2
-3
-10
-0.1
-2
-
-5
-
-6
-Bemerkungen
-
 Anhang der
 Verordnung (EU)
 Nr. 893/2010 (Änderung von Anhang II)
@@ -24948,229 +27627,6 @@ Verordnung (EG)
 Nr. 149/2008
 (Änderung von
 Anhang IIIB)
-s. auch Dithiocarbamate
-übriges
-
-übriges
-
-2
-0.1
-0.1
-0.1
-0.2
-0.2
-0.2
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-2
-2
-5
-1
-
-ausgenommen
-Erdbeeren
-inkl. N,N-DimethylN'-p-tolylsulfamid
-(DMST)
-
-3
-2
-
-141
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Tolylfluanid
-"
-
-0232010
-0251000
-
-Gurken
-Kopfsalat und
-andere Salatarten
-einschliesslich
-Brassicaceen
-Treibzichorien
-Hopfen
-
-2
-1
-
-"
-"
-"
-Topramezon
-"
-"
-Tralkoxydim
-
-0255000
-0700000
-
-Gewürze
-Mais
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-0.1
-0.01
-0.02
-0.02
-
-0100000
-
-Obst
-
-0.1
-
-"
-
-0120000
-
-Hartschalenobst
-
-0.2
-
-"
-"
-
-0130010
-0151000
-
-0.2
-2
-
-"
-"
-"
-
-0152000
-0154010
-
-"
-
-0154020
-
-"
-
-0154030
-
-"
-"
-"
-"
-
-0154040
-0163020
-0163080
-0200000
-
-Äpfel
-Tafel- und Keltertrauben
-Wein
-Erdbeeren
-Heidelbeeren (Vaccinium vaccinium)
-Cranbeeren (Vaccinium oxycoccus)
-Johannisbeeren (rot,
-schwarz und weiss)
-Stachelbeeren
-Bananen
-Ananas
-Gemüse
-
-1
-0.2
-3
-0.1
-
-"
-
-0220020
-
-Zwiebeln
-
-0.5
-
-Triadimefon
-Triadimenol
-
-142
-
-0800000
-0500030
-0700000
-0800000
-
-1
-50
-
-5
-
-6
-Bemerkungen
-
-inkl. N,N-DimethylN'-p-tolylsulfamid
-(DMST)
-"
-
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-s. Triadimenol
-übriges; Summe
-von Triadimefon
-und Triadimenol
-Summe von Triadimefon und Triadimenol
-"
-"
-
-0.5
-0.5
-1
-
-"
-"
-"
-
-1
-
-"
-
-1
-
-"
-"
-"
-"
-übriges; Summe von
-Triadimefon und
-Triadimenol
-Summe von Triadimefon und Triadimenol
 
 817.021.23
 
@@ -25195,200 +27651,138 @@ wert
 mg/kg
 mg/kg
 
+5
+
+Thiram
+"
+
+Topramezon
+"
+"
+Tralkoxydim
+Triadimefon
 Triadimenol
-"
-"
-"
 
-0220030
-0220040
-0231010
-0231020
-
-0.5
-1
-0.3
-0.5
-
-"
-"
-"
-"
-
-1
-0.1
-
-"
-"
-
-"
-"
-
-0270050
-0300000
-
-"
-"
-
-0401000
-0500000
-
-Schalotten
-Frühlingszwiebeln
-Tomaten
-Gemüsepaprika
-(Peperoni)
-Artischocken
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-
-"
-
-0500010
-
-Gerste
-
-0.2
-
-"
-"
-"
-"
-"
-"
-Triallat
-
-0500050
-0500070
-0500090
-0610000
+0500030
 0700000
 0800000
 
-0.2
-0.2
-0.2
-0.2
-10
-0.2
-
-Triasulfuron
-"
-"
-
-0100000
-0200000
-0300000
-
-"
-"
-"
-"
-"
-Triazamate
-"
-"
-
-0401000
-0500000
-0610000
-0700000
-0800000
-0130000
-0242000
-0260030
-
-Hafer
-Roggen
-Weizen
-Tee
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Mais
 Hopfen
 Gewürze
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
-Obst
-Gemüse
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-Getreide
-Tee
-Hopfen
-Gewürze
+
+0110000
+
+Zitrusfrüchte
+
+"
+"
+"
+"
+
+0120000
+0130000
+0140000
+0151000
+
+Hartschalenobst
 Kernobst
-Kopfkohle
-Erbsen frisch,
-mit Hülsen
-Erbsen frisch,
-ohne Hülsen
-Sonnenblumenkerne
-Zuckerrüben
-Obst
+Steinobst
+Tafel- und Keltertrauben
 
 "
 "
+
+0152000
+
 "
-Triazophos
 
-0260040
-0401050
-0900010
-0100000
+0153000
 
-0.2
-0.1
+"
 
-5
+0154000
 
-6
+"
+"
+
+0160000
+0210000
+
+"
+
+0220000
+
+Wein
+Erdbeeren
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Sonstige Früchte
+Wurzel- und Knollengemüse
+Zwiebelgemüse
+
 Bemerkungen
 
-"
-übriges; Summe von
-Triadimefon und
-Triadimenol
-Summe von Triadimefon und Triadimenol
-"
-"
-"
-"
-"
-"
+s. auch Dithiocarbamate
 Anhang der
 Verordnung (EG)
+Nr. 822/2009,
+Berichtigung vom
+10.03.2010 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EG)
 Nr. 149/2008
+(Änderung von
+Anhang IIIB)
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
 
-0.05
-0.05
-0.05
-0.05
-0.05
-0.1
-0.1
-0.1
-0.05
-0.5
-0.1
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 
-inkl. freie Säure
-"
-"
+Tolclofos-methyl
 
-0.1
+6
 
-"
-
-0.05
-0.05
 0.01
+0.02
+0.02
 
+2
+0.5
+
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+s. Triadimenol
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
 "
 "
+"
+Summe von Triadimefon und Triadimenol
+"
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+"
+"
+"
+"
 
-143
+163
 
 817.021.23
 
@@ -25413,50 +27807,242 @@ wert
 mg/kg
 mg/kg
 
-Triazophos
+Bemerkungen
+
 "
 
-0200000
+0231000
+
+Solanaceae
+
+1
+
+"
+
+0231010
+
+Tomaten
+
+0.3
+
+"
+
+0231020
+
+0.5
+
+"
+"
+
+0231030
+0232000
+
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+
+übrige; Summe von
+Triadimefon und
+Triadimenol
+Summe von
+Triadimefon und
+Triadimenol
+"
+
+"
+
+0233000
+
+"
+"
+
+0234000
+0239000
+
+"
+"
+
+0240000
+0250000
+
+"
+
+0260000
+
+"
+"
+"
+"
+
+0270000
+0280000
+0290000
 0300000
 
-0.01
-0.01
+"
+
+0400000
 
 "
 "
-"
-"
-"
-Triazoxid
-Tribenuron-methyl
 
-0401000
 0500000
-0610000
+0600000
+
+"
+"
+"
+Triallat
+
 0700000
 0800000
-0500000
+0900000
 
-Trichlorfon
+Triasulfuron
+Triazamate
 "
 
-0100000
-0200000
+164
 
-Gemüse
+0130000
+0242000
+
+Kürbisgewächse
+mit ungeniessbarer
+Schale
+Zuckermais
+sonstiges Fruchtgemüse
+Kohlgemüse
+Blattgemüse und
+frische Kräuter
+Hülsengemüse
+(frisch)
+Stängelgemüse
+Speisepilze
+Seetang
 Hülsenfrüchte
 getrocknet
-Ölsaaten
+Ölsaaten und
+Ölfrüchte
 Getreide
-Tee
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+Kernobst
+Kopfkohle
+
+0.1
+
+5
+
+6
+
+"
+Anhang der
+Verordnung (EU)
+Nr. 459/2010
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+0.05
+0.5
+
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EU)
+Nr. 559/2011
+inkl. freie Säure
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+0260030
+
+0.1
+
+"
+
+"
+
+0260040
+
+Erbsen frisch,
+mit Hülsen
+Erbsen frisch,
+ohne Hülsen
+Sonnenblumenkerne
+Zuckerrüben
 Getreide
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
 Obst
 Gemüse
+
+0.1
+
+"
+
+"
+0401050
+"
+0900010
+Triazoxid
+0500000
+Tribenuron-methyl
+Trichlorfon
+"
+
+0100000
+0200000
 
 "
 "
@@ -25482,21 +28068,26 @@ Tridemorph
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-Trifloxystrobin
-"
-
-144
 
 0120000
 0200000
 0300000
+
+"
+"
+"
+"
+"
+"
+"
+
+0401000
+0500000
+0500010
+0500050
+0610000
+0700000
+0800000
 
 Getreide
 Hopfen
@@ -25509,16 +28100,6 @@ von Spalte 6
 Hopfen
 Gewürze
 Obst
-
-0401000
-0500000
-0500010
-0500050
-0610000
-0700000
-0800000
-0110000
-
 Hartschalenobst
 Gemüse
 Hülsenfrüchte
@@ -25530,24 +28111,18 @@ Hafer
 Tee
 Hopfen
 Gewürze
-Zitrusfrüchte
-
-0120000
-
-Hartschalenobst
 
 5
 
-0.01
-0.02
-0.02
-0.02
-0.02
+0.05
+0.05
 0.02
 
 6
 Bemerkungen
 
+"
+"
 ausgenommen Mais
 Anhang der
 Verordnung (EG)
@@ -25587,14 +28162,12 @@ Hartschalenobst
 20
 0.1
 0.1
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-"
+
+165
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -25616,6 +28189,13 @@ mg/kg
 mg/kg
 
 Trifloxystrobin
+
+0110000
+
+Zitrusfrüchte
+
+"
+"
 "
 "
 "
@@ -25623,6 +28203,7 @@ Trifloxystrobin
 "
 "
 
+0120000
 0130000
 0140000
 0140010
@@ -25631,6 +28212,7 @@ Trifloxystrobin
 0140040
 0151000
 
+Hartschalenobst
 Kernobst
 Steinobst
 Aprikosen
@@ -25657,10 +28239,101 @@ Tafel- und Keltertrauben
 0154030
 
 "
-"
 
 0154040
+
+166
+
+0.5
+1
+1
+1
+0.2
+
+5
+
+6
+Bemerkungen
+
+Anhang der
+Verordnung (EU)
+Nr. 813/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 508/2011
+(Änderung von
+Anhang IIIB)
+"
+"
+übriges
+
+Anhang der
+Verordnung (EU)
+Nr. 813/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 508/2011
+(Änderung von
+Anhang IIIB)
+
+Wein
+Erdbeeren
+
+0.3
+
+Strauchbeeren
+(Rubus-Arten)
+Andere Beeren und
+Kleinobst
+Johannisbeeren (rot,
+schwarz und weiss)
+Stachelbeeren
+
+2
+
+Anhang der
+Verordnung (EU)
+Nr. 813/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 508/2011
+(Änderung von
+Anhang IIIB)
+
+2
+1
+1
+
+übriges
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Wirkstoff
+
+EU-Code
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
 0160000
+
+Sonstige Früchte
 
 "
 "
@@ -25690,51 +28363,6 @@ Tafel- und Keltertrauben
 0213110
 0220000
 
-"
-"
-"
-
-0231000
-0231010
-0231020
-
-0.5
-1
-1
-1
-0.2
-
-0.3
-
-Strauchbeeren
-(Rubus-Arten)
-Andere Beeren und
-Kleinobst
-Johannisbeeren (rot,
-schwarz und weiss)
-Stachelbeeren
-Sonstige Früchte
-
-2
-
-Solanaceae
-Tomaten
-Gemüsepaprika
-(Peperoni)
-
-6
-Bemerkungen
-
-"
-übriges
-
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
-
-Wein
-Erdbeeren
-
 Kartoffeln
 Tropisches Wurzelund Knollengemüse
 Sonstiges Wurzelund Knollengemüse
@@ -25748,21 +28376,41 @@ Kohlrüben
 Weisse Rüben
 Zwiebelgemüse
 
+"
+"
+"
+
+0231000
+0231010
+0231020
+
+"
+"
+
+0231030
+0232000
+
+Solanaceae
+Tomaten
+Gemüsepaprika
+(Peperoni)
+Auberginen
+Kürbisgewächse mit
+geniessbarer Schale
+
 5
 
+6
+Bemerkungen
+
 Anhang der
 Verordnung (EU)
-Nr. 459/2010
-
-2
-
-übriges
-
-1
-1
-Anhang der
+Nr. 813/2011 (Änderung von Anhang II)
+und Anhang der
 Verordnung (EU)
-Nr. 459/2010
+Nr. 508/2011
+(Änderung von
+Anhang IIIB)
 "
 "
 0.02
@@ -25783,10 +28431,25 @@ Nr. 459/2010
 
 Anhang der
 Verordnung (EU)
-Nr. 459/2010
+Nr. 813/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 508/2011
+(Änderung von
+Anhang IIIB)
 übrige
 
-145
+0.5
+Anhang der
+Verordnung (EU)
+Nr. 813/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 508/2011
+(Änderung von
+Anhang IIIB)
+
+167
 
 817.021.23
 
@@ -25811,18 +28474,6 @@ wert
 mg/kg
 mg/kg
 
-Trifloxystrobin
-"
-
-0231030
-0232000
-
-Auberginen
-Kürbisgewächse mit
-geniessbarer Schale
-
-0.5
-
 "
 
 0233000
@@ -25841,7 +28492,7 @@ Kürbisgewächse
 mit ungeniessbarer
 Schale
 Zuckermais
-Sonstiges Fruchtgemüse
+sonstiges Fruchtgemüse
 Kohlgemüse
 
 "
@@ -25852,12 +28503,6 @@ Kohlgemüse
 
 "
 
-0251020
-
-"
-"
-
-0251030
 0252000
 
 "
@@ -25872,7 +28517,7 @@ Kohlgemüse
 
 Weinblätter
 Brunnenkresse
-Treibzichorien
+Chicorée
 Küchenkräuter frisch
 
 "
@@ -25896,73 +28541,51 @@ Stangensellerie
 Lauch
 Speisepilze
 
-"
-"
-
-0290000
-0300000
-
-"
-
-0400000
-
-"
-"
-
-0500000
-0600000
-
-146
+168
 
 Blattkohle
 Kopfsalat und
 andere Salatarten
 einschliesslich
 Brassicaceen
-Salat, Lactuca sativa
-L.
-Endivien
 Spinat und
 verwandte Arten
-
-Seetang
-Hülsenfrüchte
-getrocknet
-Ölsaaten und
-Ölfrüchte
-Getreide
-Tee, Kaffee, Kräutertees und Kakao
 
 5
 
 6
 Bemerkungen
 
-Anhang der
-Verordnung (EU)
-Nr. 459/2010
 "
 "
 "
 0.5
-3
-2
 
 ausgenommen
 Blattkohle
-übrige
 
+3
 10
-10
+
 Anhang der
 Verordnung (EU)
-Nr. 459/2010
+Nr. 813/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 508/2011
+(Änderung von
+Anhang IIIB)
 "
 "
 0.1
 Anhang der
 Verordnung (EU)
-Nr. 459/2010
+Nr. 813/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 508/2011
+(Änderung von
+Anhang IIIB)
 "
 0.02
 1
@@ -25972,12 +28595,12 @@ Nr. 459/2010
 
 Anhang der
 Verordnung (EU)
-Nr. 459/2010
-"
-"
-"
-"
-"
+Nr. 813/2011 (Änderung von Anhang II)
+und Anhang der
+Verordnung (EU)
+Nr. 508/2011
+(Änderung von
+Anhang IIIB)
 
 817.021.23
 
@@ -26002,16 +28625,33 @@ wert
 mg/kg
 mg/kg
 
-Trifloxystrobin
 "
 "
-Triflumizol
 
+0290000
+0300000
+
+"
+
+0400000
+
+"
+"
+
+0500000
+0600000
 0700000
 0800000
 0900000
 0110000
 
+Seetang
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
+Getreide
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
 Zuckerpflanzen
@@ -26067,6 +28707,12 @@ Erdbeeren
 0500000
 0600000
 
+"
+"
+
+0700000
+0800000
+
 Strauchbeeren
 (Rubus-Arten)
 Andere Beeren und
@@ -26081,32 +28727,26 @@ Getreide
 Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
-Zuckerpflanzen
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
 
 "
 "
 "
-Triflumuron
-Trifluralin
-
-0700000
-0800000
-0900000
-
-0.1
-
-3
+Triflumizol
 
 5
 
 6
 Bemerkungen
+
+"
+"
+"
+"
+"
+
+0.1
+
+3
 
 "
 "
@@ -26136,15 +28776,8 @@ Nr. 839/2008
 "
 "
 "
-"
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
 
-147
+169
 
 817.021.23
 
@@ -26169,53 +28802,41 @@ wert
 mg/kg
 mg/kg
 
-Triforin
+"
+Triflumuron
 
-0100000
+0900000
 
+Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
 Obst
 
-0.01
-
+Trifluralin
+Triflusulfuron
+Triforin
+Trimethylsulfonium,
+Kation
 "
 "
 
-0120000
+0100000
 0200000
-
-Hartschalenobst
-Gemüse
-
-0.02
-0.01
-
-"
-"
-
-0220000
 0300000
-
-0.02
-0.01
 
 "
 
 0400000
-
-Zwiebelgemüse
-Hülsenfrüchte
-getrocknet
-Ölsaaten und
-Ölfrüchte
-
-"
-
-0402010
-
-0.01
 
 "
 "
@@ -26223,124 +28844,119 @@ getrocknet
 0500000
 0600000
 
-Oliven für die
-Gewinnung von Öl
+"
+"
+"
+Trinexapac
+
+0700000
+0800000
+0900000
+
+Trinexapac-ethyl
+Triticonazol
+
+Vamidothion
+
+0100000
+
+"
+"
+Vinclozolin
+"
+"
+
+0130000
+0200000
+0100000
+0130030
+0130040
+
+Kernobst
+Gemüse
+Obst
+Quitten
+Mispel
+
+Tritosulfuron
+
+170
+
+6
+Bemerkungen
+
+"
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+Anhang der
+Verordnung (EG)
+Nr. 839/2008
+Anhang der
+Verordnung (EU)
+Nr. 310/2011
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+"
+"
+
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten und
+Ölfrüchte
 Getreide
 Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
 Zuckerpflanzen
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
+alle Lebensmittel
+gemäss EU-Erlass
+von Spalte 6
 Obst
 
-0.05
-0.05
-0.01
-0.05
-
-Triflusulfuron
+5
 
 "
-0700000
 "
-0800000
 "
-0900000
-Trimethylsulfonium, 0100000
-Kation
 
-0.02
+0.05
+0.5
+0.05
+0.05
+1
+1
 
-6
-Bemerkungen
-
+"
+"
+"
+Anhang der
+Verordnung (EG)
+Nr. 149/2008
+s. Trinexapac
+Anhang der
+Verordnung (EU)
+Nr. 559/2011
 Anhang der
 Verordnung (EG)
 Nr. 839/2008
 ausgenommen
-Hartschalenobst
-ausgenommen
-Zwiebelgemüse
-
-ausgenommen
-Oliven für die
-Gewinnung von Öl
-
-0.01
-0.05
-
+Kernobst;
+inkl. Sulfoxid
+inkl. Sulfoxid
 "
-
-0110020
-
-Orangen
-
-0.5
-
-"
-"
-
-0110050
-0200000
-
-Mandarinen
-Gemüse
-
-0.5
-0.05
-
-"
-
-0280020
-
-20
-
-"
-
-0300000
-
-0.05
-
-"
-
-0401000
-
-Speisepilze wildwachsend
-Hülsenfrüchte
-getrocknet
-Ölsaaten
-
-"
-
-0401070
-
-Sojabohnen
-
-10
-
-148
-
-5
-
-0.05
-
-ausgenommen
-Mandarinen, Orangen; aus der Anwendung von Glyphosat
-aus der Anwendung
-von Glyphosat
-"
-ausgenommen
-Speisepilze wildwachsend; aus der
-Anwendung von
-Glyphosat
-aus der Anwendung
-von Glyphosat
-"
-ausgenommen
-Sojabohnen; aus der
-Anwendung von
-Glyphosat
-aus der Anwendung
-von Glyphosat
+übriges
 
 817.021.23
 
@@ -26365,95 +28981,13 @@ wert
 mg/kg
 mg/kg
 
-Bemerkungen
-
-Getreide
-
-0.05
-
-0500010
-
-Gerste
-
-10
-
-0500050
-0500070
-0500090
-0700000
-0800000
-
-Hafer
-Roggen
-Weizen
-Hopfen
-Gewürze
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-
-10
 5
-5
-0.05
-0.05
-
-übriges; aus der
-Anwendung von
-Glyphosat
-aus der Anwendung
-von Glyphosat
-"
-"
-"
-"
-"
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-s. Trinexapac
-Anhang der
-Verordnung (EG)
-Nr. 149/2008
-Anhang der
-Verordnung (EG)
-Nr. 839/2008
-ausgenommen
-Kernobst; inkl.
-Sulfoxid
-inkl. Sulfoxid
-"
-übriges
-
-Trimethylsulfonium, 0500000
-Kation
-"
-"
-"
-"
-"
-"
-Trinexapac
-Trinexapac-ethyl
-Triticonazol
-Tritosulfuron
-Vamidothion
-
-0100000
 
 "
-"
-Vinclozolin
-"
-"
-"
 
-0130000
-0200000
-0100000
-0130030
-0130040
 0130050
+
+1
 
 "
 "
@@ -26476,121 +29010,15 @@ Vinclozolin
 
 "
 "
+"
+"
+"
 
 0162010
 0200000
-
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-alle Lebensmittel
-gemäss EU-Erlass
-von Spalte 6
-Obst
-Kernobst
-Gemüse
-Obst
-Quitten
-Mispel
-Japanische Wollmispel
-Kirschen
-Wein
-Brombeeren
-Kratzbeeren
-Himbeeren
-Hagebutten
-Maulbeeren
-(Morus spp.)
-Azarole (Mittelmeermispel)
-Kiwi
-Gemüse
-
-5
-
-0.05
-0.5
-0.05
-0.05
-1
-1
-1
-
-6
-
-0.5
-1
-5
-5
-5
-5
-5
-5
-10
-0.05
-
-übriges
-
-149
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Wirkstoff
-
-EU-Code
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Vinclozolin
-"
-"
-
 0220010
 0220020
 0232000
-
-Knoblauch
-Zwiebeln
-Kürbisgewächse mit
-geniessbarer Schale
-Barbarakraut
-Roter Senf
-Bohnen frisch,
-ohne Hülsen
-Hülsenfrüchte
-getrocknet
-Bohnen getrocknet
-Ölsaaten und
-Ölfrüchte
-Rapssamen
-Getreide
-Tee, Kaffee, Kräutertees und Kakao
-Hopfen
-Gewürze
-Zuckerpflanzen
-Fleisch, Fleischzubereitungen, Innereien,
-Blut, tierische Fette
-Milch, Rahm, Butter
-und Käse
-Vogeleier
-
-1
-1
-1
 
 "
 "
@@ -26633,56 +29061,65 @@ Vogeleier
 1020000
 
 "
-Zineb
-Ziram
 
 1030000
 
-"
-"
-"
-"
-"
-"
-
-0100000
-0130020
-0140020
-0140040
-0200000
-0300000
-
-"
-"
-"
-"
-"
-
-0401000
-0500000
-0610000
-0700000
-0800000
-
-150
-
-Obst
-Birnen
+japanische
+Wollmispel
 Kirschen
-Pflaumen
+Wein
+Brombeeren
+Kratzbeeren
+Himbeeren
+Hagebutten
+Maulbeeren
+(Morus spp.)
+Azarole (Mittelmeermispel)
+Kiwi
 Gemüse
+Knoblauch
+Zwiebeln
+Kürbisgewächse mit
+geniessbarer Schale
+Barbarakraut
+roter Senf
+Bohnen frisch,
+ohne Hülsen
 Hülsenfrüchte
 getrocknet
-Ölsaaten
+Bohnen getrocknet
+Ölsaaten und
+Ölfrüchte
+Rapssamen
 Getreide
-Tee
+Tee, Kaffee, Kräutertees und Kakao
 Hopfen
 Gewürze
-
-5
+Zuckerpflanzen
+Fleisch, Fleischzubereitungen, Innereien,
+Blut, tierische Fette
+Milch, Rahm, Butter
+und Käse
+Vogeleier
 
 6
 Bemerkungen
+
+0.5
+1
+5
+5
+5
+5
+5
+5
+10
+0.05
+1
+1
+1
+
+übriges
 
 5
 5
@@ -26706,27 +29143,11 @@ Rapssamen
 0.05
 0.05
 
-0.1
-1
-5
-2
-0.1
-0.1
-0.1
-0.1
-0.2
-0.2
-0.2
-
-s. Dithiocarbamate
-s. auch Dithiocarbamate
-übriges
-
-übriges
+171
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -26747,28 +29168,82 @@ wert
 mg/kg
 mg/kg
 
+Ziram
+"
+"
+"
+"
+"
+"
+
+0100000
+0130020
+0140020
+0140040
+0200000
+0300000
+
+"
+"
+"
+"
+"
 Zoxamid
 
+0401000
+0500000
+0610000
+0700000
+0800000
+
+2
+
+Obst
+Birnen
+Kirschen
+Pflaumen
+Gemüse
+Hülsenfrüchte
+getrocknet
+Ölsaaten
+Getreide
+Tee
+Hopfen
+Gewürze
 alle Lebensmittel
 gemäss EU-Erlass
 von Spalte 6
+
+0.1
+1
+5
+2
+0.1
+0.1
 
 5
 
 6
 Bemerkungen
 
+s. auch Dithiocarbamate
+übriges
+
+übriges
+
+0.1
+0.1
+0.2
+0.2
+0.2
 Anhang der
+Verordnung (EU)
+Nr. 520/2011 (Änderung von Anhang II)
+und Anhang der
 Verordnung (EG)
 Nr. 149/2008
-
-151
-
-817.021.23
-
-2
-
-Lebensmittel und Gebrauchsgegenstände
+(Änderung von
+Anhang IIIB)
 
 Liste der zugelassenen Höchstkonzentrationen
 (Toleranz- und Grenzwerte) für Metalle und Metalloide
@@ -26790,6 +29265,12 @@ usw.) sind, wenn in der Liste nicht anders angegeben, die Höchstkonzentrationen
 
 Unter den Begriff «Obst» fallen die im Artikel 2 der Verordnung des EDI
 vom 23. November 2005 über Obst, Gemüse, Konfitüre und Konfitüreähnliche Produkte umschriebenen Arten von unverarbeiteten Pflanzenerzeugnissen.
+
+172
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
 
 2.4
 
@@ -26819,9 +29300,14 @@ Antimon
 Arsen
 
 Laugengebäck
+15
+2
 Bier
 Bier, alkoholfrei
+2
 Trinkwasser
+0.2
+0.005
 Trinkwasser
 Braunalge Sargassum
 fusiforme (Hizikia
@@ -26836,69 +29322,6 @@ Wein
 Wermut und Bitter,
 alkoholfrei
 alkoholfreie Getränke
-
-15
-2
-2
-0.2
-0.005
-
-"
-"
-"
-"
-
-"
-"
-"
-"
-
-152
-
-4
-
-35
-
-5
-Bemerkungen
-
-bezogen auf Trockenmasse
-
-1
-1
-1
-0.2
-
-0.2
-0.2
-0.2
-0.1
-
-übrige
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-Stoff
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Arsen
-"
-"
-
 Margarine
 Minarine
 Speisefette und Speiseöle
@@ -26906,21 +29329,19 @@ Trinkwasser
 Judasohr, Mu-Err
 
 "
+"
+"
+"
+
+"
+"
+"
+"
+Arsen
+"
+"
+"
 Blei
-"
-"
-"
-
-4
-
-Bemerkungen
-
-0.1
-0.1
-0.1
-0.05
-10
-
 "
 "
 "
@@ -26940,16 +29361,83 @@ Trehalose
 Weichtiere
 Fleisch vom Rind
 Fleisch vom Schaf
-Fleisch vom Schwein
-Fleisch von Geflügel
-Gemüse
 
+4
+
+35
+
+5
+Bemerkungen
+
+bezogen auf Trockenmasse
+
+1
+1
+1
+0.2
+
+0.2
+0.2
+0.2
+0.1
+0.1
+0.1
+0.1
+0.05
+10
+5
+5
+3
 2
 1.5
 1
 1
 0.5
 0.5
+
+übrige
+
+aus offener Zucht; bezogen
+auf Trockenmasse
+
+bezogen auf die im Handel
+erhältlichen Produkte
+
+übrige
+übriges
+"
+
+173
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+Stoff
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+4
+
+"
+"
+"
+
+Fleisch vom Schwein
+Fleisch von Geflügel
+Gemüse
+
 0.5
 0.5
 0.5
@@ -26985,26 +29473,46 @@ Essigsäure zu Speisezwecken
 Getreide
 Hülsenfrüchte
 Obstwein, alkoholfrei
+Wein
 
 "
 "
 "
+Blei
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+174
+
+Wermut und Bitter,
+alkoholfrei
+Gemüse
+Kartoffeln
+Margarine
+Minarine
+Muskelfleisch vom
+Rind
+Muskelfleisch vom
+Schaf
+Muskelfleisch vom
+Schwein
+Muskelfleisch von
+Geflügel
+Obst
+Speisefette und Speiseöle
 
 5
+Bemerkungen
 
-5
-5
-3
-
-aus offener Zucht; bezogen
-auf Trockenmasse
-
-bezogen auf die im Handel
-erhältlichen Produkte
-
-übrige
-übriges
-"
 "
 "
 Konserven in Dosen, die
@@ -27025,6 +29533,7 @@ braunes Krabbenfleisch
 0.2
 0.2
 0.2
+0.2
 
 Konserven in Dosen, die
 Blei abgeben; bezogen auf
@@ -27036,82 +29545,10 @@ abgetropfte Ware
 
 Körner
 
-153
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-Stoff
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Blei
-
-Wein
+0.3 mg/kg (Grenzwert) für
+Ernten bis 1997
 
 0.2
-
-Wermut und Bitter,
-alkoholfrei
-Gemüse
-Kartoffeln
-Margarine
-Minarine
-Muskelfleisch vom
-Rind
-Muskelfleisch vom
-Schaf
-Muskelfleisch vom
-Schwein
-Muskelfleisch von
-Geflügel
-Obst
-Speisefette und Speiseöle
-alkoholfreie Getränke
-Milch
-Säuglingsanfangs- und
-Folgenahrung
-Trinkwasser
-
-0.2
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-Bor
-Cadmium
-"
-"
-
-Wein
-Zuchtpilze
-
-4
-
 0.1
 0.1
 0.1
@@ -27125,78 +29562,9 @@ geschält
 0.1
 0.1
 0.1
-
-übriges
-
-0.05
-0.02
-0.02
-
-übrige
-
-0.01
-80
-5
-3
-3
-
-"
-
-Nahrungsergänzungsmittel
-
-1
-
-"
-"
-"
-
-Niere vom Rind
-Niere vom Schaf
-Niere vom Schwein
-
-1
-1
-1
-
-154
-
-0.3 mg/kg (Grenzwert) für
-Ernten bis 1997
-
 0.1
 
-Gemüsealgen
-Nahrungsergänzungsmittel, die ausschliesslich oder vorwiegend
-aus getrocknetem
-Seetang oder daraus
-gewonnenen Produkten
-bestehen
-Ölsaaten
-
-"
-
-5
-Bemerkungen
-
-1.5
-
-bezogen auf essfertige
-Zubereitung
-ab Wasserhahnen, nach
-5 Minuten laufen lassen
-als Borsäure
-übrige; bezogen auf
-Trockenmasse
-bezogen auf Trockenmasse
-bezogen auf die im Handel
-erhältlichen Produkte
-
-übrige, ausgenommen
-Ölsaaten zur Gewinnung
-von Speiseölen
-übrige; bezogen auf die
-im Handel erhältlichen
-Produkte
+übriges
 
 817.021.23
 
@@ -27217,18 +29585,57 @@ wert
 mg/kg
 mg/kg
 
+"
+"
+"
+"
+Bor
 Cadmium
-"
-"
-"
-"
 
+alkoholfreie Getränke
+Milch
+Säuglingsanfangs- und
+Folgenahrung
+Trinkwasser
+Wein
+Zuchtpilze
+
+4
+
+0.05
+0.02
+0.02
+0.01
+80
+5
+
+Gemüsealgen
+Nahrungsergänzungsmittel, die ausschliesslich oder vorwiegend
+aus getrocknetem
+Seetang oder daraus
+gewonnenen Produkten
+bestehen
+Ölsaaten
+
+3
+3
+
+Nahrungsergänzungsmittel
+
+1
+
+Niere vom Rind
+Niere vom Schaf
+Niere vom Schwein
 Niere von Geflügel
 Weichtiere
 Gelatine
 Kollagen
 Krebstiere
 
+1
+1
+1
 1
 1
 0.5
@@ -27255,6 +29662,83 @@ Mikroalgen
 
 "
 "
+
+Speisesalz
+Zuchtchampignons
+
+0.5
+0.5
+
+"
+"
+
+"
+"
+"
+"
+"
+Cadmium
+"
+"
+"
+"
+
+1.5
+
+5
+Bemerkungen
+
+übrige
+bezogen auf essfertige
+Zubereitung
+ab Wasserhahnen, nach
+5 Minuten laufen lassen
+als Borsäure
+übrige; bezogen auf
+Trockenmasse
+bezogen auf Trockenmasse
+bezogen auf die im Handel
+erhältlichen Produkte
+
+übrige, ausgenommen
+Ölsaaten zur Gewinnung
+von Speiseölen
+übrige; bezogen auf die
+im Handel erhältlichen
+Produkte
+
+ausgenommen Nephropidae, Palinuridae und
+braunes Krabbenfleisch
+
+bei Nahrungsergänzungsmitteln ist der Wert für
+Nahrungsergänzungsmittel
+anzuwenden; bezogen auf
+Trockenmasse
+bezogen auf Trockenmasse
+
+175
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+Stoff
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+4
+
 "
 "
 "
@@ -27262,8 +29746,6 @@ Mikroalgen
 "
 "
 
-Speisesalz
-Zuchtchampignons
 Weizenkeime
 Weizenkleie
 Fische: Engraulis spp.
@@ -27271,8 +29753,6 @@ Fische: Xiphias gladius
 Blattgemüse
 Erdnüsse
 
-0.5
-0.5
 0.4
 0.4
 0.3
@@ -27302,6 +29782,21 @@ anguilla
 Fische: Chelon labrosus (Mugil labrosus)
 Fische: Dicologoglossa
 cuneata
+Fische: Diplodus
+vulgaris
+Fische: Euthynnus spp.
+Fische: Katsuwonus
+pelamis
+Fische: Luvarus imperialis
+Fische: Sarda sarda
+Fische: Sardina pilchardus
+Fische: Sardinops spp.
+Fische: Scomber spp.
+Fische: Thunnus spp.
+Fische: Trachurus spp.
+Getreide
+Kartoffeln
+Knollen- und Wurzelgemüse
 
 0.2
 0.2
@@ -27316,8 +29811,21 @@ cuneata
 "
 "
 "
+Cadmium
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
 
-4
+176
 
 0.2
 0.2
@@ -27326,15 +29834,6 @@ cuneata
 
 5
 Bemerkungen
-
-ausgenommen Nephropidae, Palinuridae und
-braunes Krabbenfleisch
-
-bei Nahrungsergänzungsmitteln ist der Wert für
-Nahrungsergänzungsmittel
-anzuwenden; bezogen auf
-Trockenmasse
-bezogen auf Trockenmasse
 
 ausgenommen Erdnüsse zur
 Gewinnung von Speiseölen;
@@ -27347,12 +29846,27 @@ Körner
 
 0.1
 0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
+0.1
 
-155
+übriges; Körner
+geschält
+übriges
 
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
@@ -27369,23 +29883,19 @@ wert
 mg/kg
 mg/kg
 
-Cadmium
+"
+"
+"
+"
 
-Fische: Diplodus
-vulgaris
-Fische: Euthynnus spp.
-Fische: Katsuwonus
-pelamis
-Fische: Luvarus imperialis
-Fische: Sarda sarda
-Fische: Sardina pilchardus
-Fische: Sardinops spp.
-Fische: Scomber spp.
-Fische: Thunnus spp.
-Fische: Trachurus spp.
-Getreide
-Kartoffeln
-Knollen- und Wurzelgemüse
+"
+"
+"
+Chrom
+"
+Chrom (VI)
+Eisen
+
 Stängelgemüse
 Fische
 Gemüse
@@ -27409,64 +29919,49 @@ Essigsäure zu Speisezwecken
 alkoholfreie Getränke
 Wein
 Trinkwasser
+Gelatine
+Kollagen
+Trinkwasser
+Spirituosen
+25
+
+"
+Kobalt
+"
+Kupfer
+"
+"
+
+Trinkwasser
+Bier
+Bier, alkoholfrei
+Gelatine
+Kollagen
+Spirituosen
 
 "
 "
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
+
 "
 "
 "
 
 "
-"
-"
-"
-"
-"
 
-156
+"
 
 4
 
+0.1
+0.05
+0.05
+0.05
+
 5
 Bemerkungen
-
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.1
-0.05
-0.05
-0.05
-
-übriges; Körner
-geschält
-übriges
 
 übrige
 übriges
@@ -27485,156 +29980,31 @@ ausgenommen Pinienkerne
 0.01
 0.01
 0.005
+10
+10
+0.02
 
 übrige
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-Stoff
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Chrom
-"
-Chrom (VI)
-Eisen
-
-Gelatine
-Kollagen
-Trinkwasser
-Spirituosen
-
-"
-Kobalt
-"
-Kupfer
-"
-"
-
-Trinkwasser
-Bier
-Bier, alkoholfrei
-Gelatine
-Kollagen
-Spirituosen
-
-25
-
-0.2
-0.2
-30
-30
-25
-
-Nickel
-"
-"
-"
-"
-
-Margarine
-Minarine
-Speisefett
-Bier
-Bier, alkoholfrei
-
-"
-"
-"
-"
-"
-"
-"
-"
-"
-
-Bemerkungen
 
 bezogen auf reinen Alkohol; Summe von Eisen,
 Kupfer, Zink in mg/l
 total
 
 0.3
-
-Mangan
-Natrium
-
-"
-"
-"
-
-5
-
-10
-10
-0.02
-
-Fruchtsäfte, verdünnte 5
-Fruchtsäfte, Fruchtnektare und Fruchtsirupe
-Obstwein, alkoholfrei 5
-Sauser
-5
-Wermut und Bitter,
-5
-alkoholfrei
-alkoholfreie Getränke 2
-Speisesalz
-2
-1.5
-Trinkwasser
-Wein
-1
-Bier
-0.2
-Bier, alkoholfrei
-0.2
-Margarine
-0.1
-Minarine
-0.1
-Speisefette und Speise- 0.1
-öle
-Trinkwasser
-0.05
-Wein
-60
-
-"
-
-4
-
 0.2
 0.2
-0.2
-0.1
-0.1
+30
+30
+25
 
 bezogen auf reinen Alkohol; Summe von Eisen,
 Kupfer, Zink in mg/l
 
-übrige
+Fruchtsäfte, verdünnte 5
+Fruchtsäfte, Fruchtnektare und Fruchtsirupe
+Obstwein, alkoholfrei 5
 
-gilt nicht für Mineralwasser
-überschüssiges, nicht an
-Chlorid gebundenes
-Hydrierkatalysator
-"
-"
-
-157
+177
 
 817.021.23
 
@@ -27654,6 +30024,51 @@ Toleranz- Grenzwert
 wert
 mg/kg
 mg/kg
+
+"
+"
+
+Mangan
+Natrium
+
+Sauser
+5
+Wermut und Bitter,
+5
+alkoholfrei
+alkoholfreie Getränke 2
+Speisesalz
+2
+Trinkwasser
+1.5
+Wein
+1
+Bier
+0.2
+Bier, alkoholfrei
+0.2
+Margarine
+0.1
+Minarine
+0.1
+Speisefette und Speise- 0.1
+öle
+Trinkwasser
+0.05
+Wein
+60
+
+Nickel
+"
+"
+"
+"
+
+Margarine
+Minarine
+Speisefett
+Bier
+Bier, alkoholfrei
 
 Quecksilber
 "
@@ -27676,6 +30091,86 @@ Fische: Genypterus
 blacodes
 Fische: Genypterus
 capensis
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+"
+"
+"
+"
+"
+"
+"
+"
+"
+
+178
+
+4
+
+5
+Bemerkungen
+
+übrige
+
+gilt nicht für Mineralwasser
+überschüssiges, nicht an
+Chlorid gebundenes
+Hydrierkatalysator
+"
+"
+
+0.2
+0.2
+0.2
+0.1
+0.1
+
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+Stoff
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+"
+"
+"
+
 Fische: Haie (alle
 Arten)
 Fische: Hippoglossus
@@ -27701,6 +30196,27 @@ Fische: Pagellus spp.
 Fische: Raja spp.
 Fische: Ruvettus
 pretiosus
+Fische: Sarda sarda
+Fische: Sebastes
+marinus
+Fische: Sebastes
+mentella
+Fische: Sebastes
+viviparus
+Fische: Thunnus spp.
+Fische: Trisopterus
+minutus
+Fische: Xiphias gladius
+Fische
+Krebstiere
+
+"
+"
+"
+
+Weichtiere
+Zuchtpilze
+Gelatine
 
 "
 "
@@ -27715,54 +30231,59 @@ pretiosus
 "
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 
-158
+Quecksilber
+"
+"
+"
+"
+"
 
 4
-
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
-1
 
 5
 Bemerkungen
 
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+0.5
+0.5
+
+übrige
+ausgenommen Nephropidae, Palinuridae und
+braunes Krabbenfleisch
+
+0.5
+0.5
+
+bezogen auf Trockenmasse
+0.15
+
+179
+
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -27779,18 +30300,6 @@ wert
 mg/kg
 mg/kg
 
-Quecksilber
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
-"
 "
 "
 "
@@ -27809,23 +30318,8 @@ Thallium
 Zink
 "
 "
+Zink
 
-Fische: Sarda sarda
-Fische: Sebastes
-marinus
-Fische: Sebastes
-mentella
-Fische: Sebastes
-viviparus
-Fische: Thunnus spp.
-Fische: Trisopterus
-minutus
-Fische: Xiphias gladius
-Fische
-Krebstiere
-Weichtiere
-Zuchtpilze
-Gelatine
 Kollagen
 Nahrungsergänzungsmittel
 Speisesalz
@@ -27848,36 +30342,8 @@ Spirituosen
 
 4
 
-5
-Bemerkungen
-
-1
-1
-1
-1
-1
-1
-1
-0.5
-0.5
-
-übrige
-ausgenommen Nephropidae, Palinuridae und
-braunes Krabbenfleisch
-
-0.5
-0.5
-
-bezogen auf Trockenmasse
-0.15
 0.15
 0.1
-
-bezogen auf die im Handel
-erhältlichen Produkte
-
-0.1
-0.01
 
 0.01
 0.01
@@ -27892,49 +30358,7 @@ erhältlichen Produkte
 50
 50
 25
-
-übrige
-
-bezogen auf reinen Alkohol; Summe von Eisen,
-Kupfer, Zink in mg/l
-
-159
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-Stoff
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Zink
-
 5
-
-"
-Zinn
-
-Fruchtsäfte, verdünnte
-Fruchtsäfte, Fruchtnektare und Fruchtsirupe
-Obstwein, alkoholfrei
-Trinkwasser
-Wein
-Wermut und Bitter,
-alkoholfrei
-alkoholfreie Getränke
-Gemüse
 
 "
 "
@@ -27952,6 +30376,101 @@ alkoholfreie Getränke
 
 alkoholhaltige Getränke
 Bier, alkoholfrei
+
+100
+
+180
+
+übrige
+
+bezogen auf reinen Alkohol; Summe von Eisen,
+Kupfer, Zink in mg/l
+
+"
+Zinn
+
+"
+
+bezogen auf die im Handel
+erhältlichen Produkte
+
+0.1
+0.01
+
+Fruchtsäfte, verdünnte
+Fruchtsäfte, Fruchtnektare und Fruchtsirupe
+Obstwein, alkoholfrei
+Trinkwasser
+Wein
+Wermut und Bitter,
+alkoholfrei
+alkoholfreie Getränke
+Gemüse
+
+"
+"
+"
+"
+
+5
+Bemerkungen
+
+5
+5
+5
+5
+2
+200
+
+100
+
+übrige
+Konserven in Dosen, die
+Zinn abgeben
+"
+"
+übrige; Konserven in
+Dosen, die Zinn abgeben
+Konserven in Dosen, die
+Zinn abgeben
+"
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+Stoff
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+"
+
+"
+"
+"
+"
+
+"
+
+"
+"
+"
+"
+"
+
+3a
+
 Fruchtsäfte, verdünnte
 Fruchtsäfte, Fruchtnektare und Fruchtsirupe
 Obstwein, alkoholfrei
@@ -27966,69 +30485,25 @@ Säuglinge und Kleinkinder
 Obstwein, alkoholfrei 50
 Säuglingsanfangs- und
 Folgenahrung
-
-100
-
-"
-"
-"
-"
-
-"
-"
-
-"
-"
-"
-"
-
-"
-
-"
-"
-"
-"
-"
-
-160
-
 Wermut und Bitter,
 alkoholfrei
 Bier
 Bier, alkoholfrei
 
+50
+0.1
+0.1
+
 4
+
+100
+
+100
+100
 
 5
 Bemerkungen
 
-5
-5
-5
-5
-2
-200
-
-50
-0.1
-0.1
-
-100
-100
-
-100
-100
-
-übrige
-Konserven in Dosen, die
-Zinn abgeben
-"
-"
-übrige; Konserven in
-Dosen, die Zinn abgeben
-Konserven in Dosen, die
-Zinn abgeben
-"
 Konserven in Dosen, die
 Zinn abgeben
 "
@@ -28050,24 +30525,31 @@ essfertige Zubereitung
 übrige
 "
 "
-
-Fremd- und Inhaltsstoffverordnung
-
-3a
-
-817.021.23
 
 Liste der zugelassenen Höchstkonzentrationen
 für Rückstände (Grenzwerte) pharmakologisch
 wirksamer Stoffe
 
 Die zulässigen Höchstkonzentrationen von Rückständen pharmakologisch wirksamer Stoffe richten sich nach Tabelle 1 des Anhangs der Verordnung (EU)
-Nr. 37/201016.
+Nr. 37/201017.
 Erläuterungen zur Tabelle 1 im Anhang der Verordnung (EU) Nr. 37/2010
 1
 
 Die Rückstandshöchstmenge ist die in Lebensmitteln tierischen Ursprungs
 zulässige Höchstkonzentration des Rückstands eines pharmakologisch wirksamen Stoffes.
+
+17
+
+Verordnung (EU) Nr. 37/2010 der Kommission vom 22. Dez. 2009 über pharmakologisch
+wirksame Stoffe und ihre Einstufung hinsichtlich der Rückstandshöchstmengen in
+Lebensmitteln tierischen Ursprungs, ABl. L 15 vom 20.1.2010, S.1; zuletzt geändert
+durch Durchführungsverordnung (EU) Nr. 222/2012, ABl. L 75 vom 15.3.2012, S. 10.
+
+181
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
 
 2
 
@@ -28090,44 +30572,19 @@ in Lebensmitteln tierischer Herkunft
 Erläuterungen zur Liste
 1
 
-Die Höchstmenge von Rückständen ist die Höchstkonzentration von Rückständen aus der Verwendung von Futtermittelzusatzstoffen nach Artikel 2
-Absatz 1 Buchstabe d Ziffer 7 der Futtermittel-Verordnung vom 26. Mai
-199917, ausgedrückt in mg/kg oder µg/kg bezogen auf das Frischgewicht im
-Lebensmittel tierischer Herkunft.
+Die Höchstmenge von Rückständen ist die Höchstkonzentration von Rückständen aus der Verwendung von Futtermittelzusatzstoffen nach Artikel 3
+Absatz 2 Buchstabe h und Artikel 25 Absatz 1 Buchstabe e der FuttermittelVerordnung vom 26. Oktober 201118, ausgedrückt in mg/kg oder µg/kg
+bezogen auf das Frischgewicht im Lebensmittel tierischer Herkunft.
 
 2
 
 Anwendungszweck:
-K = Kokzidiostatika nach Artikel 2 Absatz 1 Buchstabe m der FuttermittelVerordnung vom 26. Mai 1999 in Verbindung mit Anhang 2 Ziffer 4.d.1. der
-Futtermittelbuch-Verordnung vom 10. Juni 199918.
+K = Kokzidiostatika nach Artikel 25 Absatz 1 Buchstabe e der FuttermittelVerordnung vom 26. Oktober 2011 in Verbindung mit der Liste der Zulassungen, die als Anhang 2 «5. Kategorie: Kokzidiostatika und Histomonostatika» nach Artikel 22 Absatz 7 der Futtermittelbuch-Verordnung vom
+26. Oktober 201119 veröffentlicht ist.
 
 1
 
-16
-
-17
-18
-
 2
-
-3
-
-3
-
-Verordnung (EU) Nr. 37/2010 der Kommission vom 22. Dez. 2009 über pharmakologisch
-wirksame Stoffe und ihre Einstufung hinsichtlich der Rückstandshöchstmengen in
-Lebensmitteln tierischen Ursprungs, ABl. L 15 vom 20.1.2010, S.1; zuletzt geändert
-durch Verordnung (EU) Nr. 363/2011, ABl. L 100 vom 14.4.2011, S. 28.
-SR 916.307
-SR 916.307.1. Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Er kann unter
-folgender Internetadresse eingesehen werden:
-http://www.agroscope.admin.ch/futtermittelkontrolle/00710/index.html?lang=de
-
-161
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
 
 Wirkstoff
 
@@ -28147,24 +30604,6 @@ Leber
 
 1500
 
-"
-"
-"
-"
-"
-"
-"
-Lasalocid
-
-"
-"
-"
-"
-"
-"
-"
-K
-
 Niere
 Muskel
 Haut/Fett
@@ -28172,8 +30611,6 @@ Leber
 Niere
 Muskel
 Fett
-siehe Liste
-gemäss Ziffer 3a
 
 1000
 500
@@ -28182,27 +30619,29 @@ gemäss Ziffer 3a
 1000
 150
 300
-siehe Liste
-gemäss
-Ziffer 3a
-150
 
-Maduramicin- K
-Ammonium
 "
 "
 "
 "
 "
 "
-MonensinK
-Natrium
+"
+
+18
+19
+
+182
+
 "
 "
-Narasin
-K
-Nicarbazin
-K
+"
+"
+"
+"
+"
+
+3
 
 Masthühner, Masttruten,
 Perlhühner
@@ -28213,10 +30652,52 @@ Kaninchen
 "
 "
 "
+
+3
+
+SR 916.307
+SR 916.307.1. Der Text dieses Anhangs wird in der AS nicht veröffentlicht. Er kann unter
+folgender Internetadresse eingesehen werden:
+www.agroscope.admin.ch/futtermittelkontrolle/05632/index.html?lang=de
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+Wirkstoff
+
+Anwedungszweck
+
+Tierart
+
+Lebensmittel
+
+Rückstandshöchstmenge
+µg/kg
+
+Lasalocid
+
+K
+
 Geflügel
+
+siehe Liste
+gemäss Ziffer 3a
+
 Masthühner
 
 Leber
+
+siehe Liste
+gemäss
+Ziffer 3a
+150
 
 "
 "
@@ -28253,6 +30734,12 @@ Haut/Fett
 Dinitrocarbanilid
 (DNC)
 Leber
+200
+Niere
+200
+100
+Sonstiges Gewebe
+Leber
 800
 Niere
 350
@@ -28268,6 +30755,31 @@ Muskel
 200
 Haut/Fett
 400
+in allen feuchten Geweben
+5
+
+Maduramicin- K
+Ammonium
+"
+"
+"
+"
+"
+"
+MonensinK
+Natrium
+"
+"
+Narasin
+K
+Nicarbazin
+K
+
+3
+
+"
+
+"
 
 "
 
@@ -28283,19 +30795,7 @@ Haut/Fett
 
 Nicarbazin
 
-"
-
-"
-
 Robenidin
-"
-"
-"
-"
-"
-"
-"
-
 K
 "
 "
@@ -28304,9 +30804,25 @@ K
 "
 "
 "
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Salinomycin- K
+Natrium
 
-162
-
+Kaninchen
+"
+"
 Masthühner
 "
 "
@@ -28315,44 +30831,20 @@ Truten
 "
 "
 "
+Masthühner
 
 100
 150
 30
 25
 
+183
+
 817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-Wirkstoff
-
-Anwedungszweck
-
-Tierart
-
-Lebensmittel
-
-Masthühner
-
-in allen feuchten Geweben
-
-Salinomycin- K
-Natrium
 
 3c
 
-3
-Rückstandshöchstmenge
-µg/kg
-
-5
+Lebensmittel und Gebrauchsgegenstände
 
 Liste der Höchstkonzentrationen
 für Rückstände (Grenzwerte) von
@@ -28361,23 +30853,11 @@ tierischer Herkunft aufgrund von Verschleppung in
 Futtermittel für Nichtzieltierarten
 
 Die zulässigen Höchstkonzentrationen von aus Verschleppung stammenden Rückständen von Kokzidiostatika und Histomonostatika in Lebensmitteln tierischer
-Herkunft richten sich nach Artikel 1 Absätze 1 und 2 sowie dem Anhang der Verordnung (EG) Nr. 124/200919.
+Herkunft richten sich nach Artikel 1 Absätze 1 und 2 sowie dem Anhang der Verordnung (EG) Nr. 124/200920.
 Erläuterung zur Verordnung (EG) Nr. 124/2009
 Der Begriff «Höchstgehalt» nach der Verordnung (EG) Nr. 124/2009 ist gleichbedeutend mit dem Begriff «Höchstkonzentration» nach Artikel 2 Absatz 1.
 
-19
-
-Verordnung (EG) Nr. 124/2009 der Kommission vom 10. Febr. 2009 zur Festlegung von
-Höchstgehalten an Kokzidiostatika und Histomonostatika, die in Lebensmitteln aufgrund
-unvermeidbarer Verschleppung in Futtermittel für Nichtzieltierarten vorhanden sind, Fassung gemäss ABl. L 40 vom 11.2.2009, S. 7
-
-163
-
-817.021.23
-
 4
-
-Lebensmittel und Gebrauchsgegenstände
 
 Liste der Höchstkonzentrationen
 (Toleranz- und Grenzwerte)
@@ -28404,17 +30884,31 @@ vom 23. November 2005 über Obst, Gemüse, Konfitüre und Konfitüreähnliche Pr
 4.4
 
 Unter den Begriff «Gemüse» fallen die in Artikel 5 der Verordnung des EDI
-vom 23. November 2005 über Obst, Gemüse und daraus hergestellte
-Erzeugnisse umschriebenen Pflanzen oder Pflanzenteile.
+vom 23. November 2005 über Obst, Gemüse, Konfitüre und Konfitüreähnliche Produkte umschriebenen Pflanzen oder Pflanzenteile.
 
 4.5
 
 Wird in der Bemerkungsspalte auf diese Ziffer der Erläuterungen verwiesen,
 so gelten für den Stoff im verzehrsfertigen Lebensmittel folgende Einschränkungen:
-– Aus der Verwendung von Aromen und sonstigen Lebensmittelzutaten mit
-Aromaeigenschaften stammend.
+– Aus der Verwendung von Aromen und sonstigen Lebensmittelzutaten
+mit Aromaeigenschaften stammend.
 – Darf Lebensmitteln und Aromen nicht als solches zugesetzt werden.
-– Darf in Lebensmitteln entweder natürlich oder infolge des Zusatzes von
+
+20
+
+184
+
+Verordnung (EG) Nr. 124/2009 der Kommission vom 10. Febr. 2009 zur Festlegung von
+Höchstgehalten an Kokzidiostatika und Histomonostatika, die in Lebensmitteln aufgrund
+unvermeidbarer Verschleppung in Futtermittel für Nichtzieltierarten vorhanden sind, Fassung gemäss ABl. L 40 vom 11.2.2009, S. 7
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+–
+
+Darf in Lebensmitteln entweder natürlich oder infolge des Zusatzes von
 Aromen vorkommen, die aus natürlichen Ausgangsstoffen gewonnen
 wurden.
 
@@ -28435,155 +30929,22 @@ mg/kg
 
 Agarizinsäure
 
-alkoholhaltige Getränke
+alkoholhaltige
+Getränke
 
 100
+
+Lebensmittel, die
+Pilze enthalten
+Lebensmittel
+allgemein
+
 100
 
+"
 Agarizinsäure
 
-Lebensmittel, die Pilze
-enthalten
-Lebensmittel allgemein
-
-Alkohole, höhere
-
-Spirituosen
-
-"
-
-164
-
 4
-
-20
-5000
-
-5
-Bemerkungen
-
-aus Aromen gemäss den
-Erläuterungen unter
-Ziffer 4.5
-"
-übrige; aus Aromen gemäss
-den Erläuterungen unter
-Ziffer 4.5
-Summe ohne Propanol in
-mg/l, bezogen auf reinen
-Alkohol
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-Stoff
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Aloin
-
-alkoholhaltige Getränke
-
-50
-
-"
-
-Lebensmittel allgemein
-
-0.1
-
-Ammonium
-"
-Asaron, beta"
-"
-Benzo[a]pyren
-
-Trinkwasser
-"
-
-0.5
-0.1
-
-alkoholhaltige Getränke
-
-1
-
-Würzen für «Snacks»
-Lebensmittel allgemein
-
-1
-0.1
-
-Tee
-
-0.15
-
-"
-"
-
-Kräutertee
-Speisepilze
-
-0.05
-0.05
-
-"
-
-Tee
-
-0.05
-
-"
-"
-"
-"
-"
-
-Trockenhefe
-0.05
-Fischerzeugnisse
-0.005
-Margarine
-0.002
-Minarine
-0.002
-Speisefette und Speise- 0.002
-öle
-Diätetische Lebensmittel für besondere
-medizinische Zwecke
-für Säuglinge und
-Kleinkinder
-Getreidebeikost und
-andere Beikost für
-Säuglinge und Kleinkinder
-Säuglingsanfangs- und
-Folgenahrung
-Beerenobst
-0.001
-
-"
-
-"
-
-"
-"
-
-4
-
-5
-Bemerkungen
 
 aus Aromen gemäss den
 Erläuterungen unter
@@ -28612,16 +30973,101 @@ ausgenommen Tee geräuchert; bezogen auf Trockenmasse
 bezogen auf Trockenmasse
 geräuchert
 
-ausgenommen Kakaobutter
-0.001
+Aloin
 
-0.001
+alkoholhaltige
+Getränke
 
-0.001
-aus Umweltkontamination
-stammend
+50
 
-165
+"
+
+Lebensmittel
+allgemein
+
+0.1
+
+"
+Asaron, beta"
+"
+Benzo[a]pyren
+
+"
+
+5000
+
+0.5
+0.1
+
+alkoholhaltige
+Getränke
+
+1
+
+Würzen für «Snacks»
+Lebensmittel
+allgemein
+
+1
+0.1
+
+Tee
+
+0.15
+
+"
+"
+
+Kräutertee
+Speisepilze
+
+0.05
+0.05
+
+"
+
+Tee
+
+0.05
+
+"
+"
+"
+
+Trockenhefe
+Fischerzeugnisse
+Margarine
+
+0.05
+0.005
+0.002
+
+aus Aromen gemäss den
+Erläuterungen unter
+Ziffer 4.5
+"
+übrige; aus Aromen gemäss
+den Erläuterungen unter
+Ziffer 4.5
+Summe ohne Propanol in
+mg/l, bezogen auf reinen
+Alkohol
+
+Spirituosen
+
+Trinkwasser
+
+Bemerkungen
+
+20
+
+Alkohole, höhere
+
+Ammonium
+
+5
+
+185
 
 817.021.23
 
@@ -28642,21 +31088,40 @@ wert
 mg/kg
 mg/kg
 
-Bemerkungen
+"
+"
+"
 
+"
+
+"
+"
 Benzo[a]pyren
 
+Minarine
+0.002
+Speisefette und
+0.002
+Speiseöle
+Diätetische Lebensmittel für besondere
+medizinische Zwecke
+für Säuglinge und
+Kleinkinder
+Getreidebeikost und
+andere Beikost für
+Säuglinge und
+Kleinkinder
+Säuglingsanfangs- und
+Folgenahrung
+Beerenobst
 0.001
-
-geräuchert
+0.001
 
 "
 
 Fleischzubereitungen
 und -erzeugnisse
 Gemüse
-
-0.001
 
 "
 "
@@ -28684,7 +31149,58 @@ Steinobst
 
 "
 
-Lebensmittel allgemein 0.00003
+Lebensmittel
+allgemein
+
+0.00003
+
+Benzol
+Berberin
+
+Trinkwasser
+alkoholhaltige
+Getränke
+
+0.001
+
+"
+
+Lebensmittel
+allgemein
+
+Bromat
+
+Trinkwasser
+
+0.01
+
+Bromdichlormethan
+Butan-1-ol
+
+Trinkwasser
+Lebensmittel
+allgemein
+
+1
+
+186
+
+4
+
+5
+Bemerkungen
+
+ausgenommen Kakaobutter
+0.001
+
+0.001
+
+0.001
+aus Umweltkontamination
+stammend
+geräuchert
+
+0.001
 
 aus Umweltkontamination
 stammend
@@ -28700,41 +31216,58 @@ zum direkten Verzehr
 bestimmte Lebensmittel;
 aus der Verwendung von
 Aromen stammend
-
-Benzol
-Berberin
-
-Trinkwasser
-0.001
-alkoholhaltige Getränke
-
 10
-
-Lebensmittel allgemein
-
 0.1
 
-"
-Bromat
+aus Aromen gemäss den
+Erläuterungen unter
+Ziffer 4.5
+übrige; aus Aromen gemäss
+den Erläuterungen unter
+Ziffer 4.5
+aus Trinkwasseraufbereitung stammend
 
-Trinkwasser
+0.015
+ausgenommen Spirituosen;
+aus der Herstellung von
+Aromen aus natürlichen
+Aromaträgern
 
-Bromdichlormethan
-Butan-1-ol
+817.021.23
 
-Trinkwasser
-Lebensmittel allgemein 1
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+Stoff
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
 
 Butan-2-ol
+
+1
+
 Chlor, freies
 Chlor-1,2-propandiol,
 3Chlorat
 
-Lebensmittel allgemein 1
+Lebensmittel
+allgemein
 Trinkwasser
-0.1
 Würzen, flüssig
+
+0.1
 0.2
+
 Trinkwasser
 
 0.2
@@ -28756,119 +31289,42 @@ Cumarin
 Kaugummi
 alkoholhaltige Getränke
 Karamel-Zuckerwaren
-Lebensmittel allgemein
-
-166
-
-4
-
-0.01
-
-5
-
-aus Aromen gemäss den
-Erläuterungen unter
-Ziffer 4.5
-übrige; aus Aromen gemäss
-den Erläuterungen unter
-Ziffer 4.5
-aus Trinkwasseraufbereitung stammend
-
-0.015
-ausgenommen Spirituosen;
-aus der Herstellung von
-Aromen aus natürlichen
-Aromaträgern
-"
-
-aus Trinkwasseraufbereitung stammend
+Lebensmittel
+allgemein
+Lebensmittel
+1
+allgemein
 
 50
 10
 10
 2
 
+Trinkwasser
+Würzen, flüssig
+
+0.1
+
+Cyclohexan
+Dibromchlormethan
+Dichlor-2-propanol,
+1,3Dichlorbenzol, 1,4Dichlorethan, 1,2Dichlorethen, 1,1Dichlorethen, 1,2Dichlormethan
+
+5
+Bemerkungen
+
+"
+
+aus Trinkwasseraufbereitung stammend
 aus Trinkwasseraufbereitung stammend
 aus Aromen stammend
 "
 "
 übrige; aus Aromen
 stammend
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-Stoff
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Cyclohexan
-
-Lebensmittel allgemein 1
-
-Dibromchlormethan
-Dichlor-2-propanol,
-1,3Dichlorbenzol, 1,4Dichlorethan, 1,2Dichlorethen, 1,1Dichlorethen, 1,2Dichlormethan
-
-Trinkwasser
-Würzen, flüssig
-
-"
-
-Kaffee
-
-2
-
-"
-
-Lebensmittel allgemein 0.02
-
-5
-
-Trinkwasser
-Lebensmittel allgemein 2
-
-Erukasäure
-
-Margarine
-
-"
-
 aus der Herstellung von
 Aromen aus natürlichen
 Aromaträgern
-
-0.003
-0.03
-0.05
-
-"
-Diethylether
-
-Ethylendiaminotetraessigsäure (EDTA)
-Ethylmethylketon
-
-Bemerkungen
-
-0.1
-
-0.01
-
-Ethylcarbamat
-
-5
 
 0.05
 
@@ -28878,10 +31334,48 @@ Trinkwasser
 Trinkwasser
 Tee
 
+0.01
+
 "
+
+Kaffee
+
+2
+
+"
+
+Lebensmittel
+allgemein
+
+0.02
+
+"
+Diethylether
+
+Trinkwasser
+Lebensmittel
+allgemein
+
+2
+
+Erukasäure
+
+Margarine
+
+50000
+
+Minarine
+
+50000
+
 "
 
 4
+
+0.003
+0.03
+0.05
+5
 
 roh oder als Extrakt; bezogen auf Trockenmasse; aus
 der Extraktion von Coffein,
@@ -28899,47 +31393,8 @@ Aromen aus natürlichen
 Aromaträgern
 bezogen auf den Gesamtgehalt an Fettsäuren
 "
-"
 
-50000
-
-Minarine
-50000
-Speisefette und Speise- 50000
-öle
-Spirituosen
-
-1
-
-Trinkwasser
-
-0.005
-
-0.2
-
-Kaffee
-
-20
-
-Tee
-
-20
-
-in mg/l; gilt nicht für
-Spirituosen die vor 2003
-erzeugt wurden (Datum der
-Destillation)
-
-roh, geröstet oder als
-Extrakt; bezogen auf
-Trockenmasse; aus der
-Extraktion von Coffein,
-Reiz- und Bitterstoffen
-roh oder als Extrakt; bezogen auf Trockenmasse; aus
-der Extraktion von Coffein,
-Reiz- und Bitterstoffen
-
-167
+187
 
 817.021.23
 
@@ -28960,18 +31415,63 @@ wert
 mg/kg
 mg/kg
 
+Speisefette und
+Speiseöle
+Spirituosen
+
+50000
+
+Trinkwasser
+
+0.005
+
+Kaffee
+
+20
+
+Tee
+
+20
+
+Margarine
+Minarine
+Speisefette und
+Speiseöle
+Lebensmittel
+allgemein
+
+5
+5
+5
+
+Trinkwasser
+Wein
+Trinkwasser
+
+1.5
+1
+0.1
+
+Lebensmittel
+allgemein
+
+0.05
+
+Trinkwasser
+
+0.02
+
+"
+Ethylcarbamat
+
+Ethylendiaminotetraessigsäure (EDTA)
+Ethylmethylketon
+
+"
+
 Ethylmethylketon
 "
 "
-
-Margarine
-5
-Minarine
-5
-Speisefette und Speise- 5
-öle
-Lebensmittel allgemein 1
-
 "
 Fluorid
 "
@@ -28981,14 +31481,59 @@ Halogenkohlenwasserstoffe, flüchtige
 "
 "
 
-Trinkwasser
-Wein
-Trinkwasser
+"
 
-insgesamt
+1
+
+0.008
+
+Produkte auf der Basis 30
+von Soja
 
 "
 
+Lebensmittel, welche 10
+Proteinerzeugnisse oder
+entfettetes Mehl enthalten
+Getreidekeime,
+5
+entfettet
+
+188
+
+5
+Bemerkungen
+
+"
+1
+
+Hexan
+
+"
+
+4
+
+in mg/l; gilt nicht für
+Spirituosen die vor 2003
+erzeugt wurden (Datum der
+Destillation)
+
+0.2
+roh, geröstet oder als
+Extrakt; bezogen auf
+Trockenmasse; aus der
+Extraktion von Coffein,
+Reiz- und Bitterstoffen
+roh oder als Extrakt; bezogen auf Trockenmasse; aus
+der Extraktion von Coffein,
+Reiz- und Bitterstoffen
+Fettfraktionierung
+"
+"
+übrige; aus der Herstellung
+von Aromen aus natürlichen Aromaträgern
+
+insgesamt
 ausgenommen Trinkwasser;
 Summe ohne Dichlormethan; aus Umweltkontamination stammend
 Summe, berechnet als
@@ -29000,85 +31545,8 @@ entfettet; bezogen auf
 Angebotsform; Extraktionslösungsmittel
 bezogen auf Angebotsform;
 Extraktionslösungsmittel
-
-0.02
-0.008
-
-Produkte auf der Basis 30
-von Soja
-
-"
-
-"
-
-Lebensmittel, welche 10
-Proteinerzeugnisse oder
-entfettetes Mehl enthalten
-Getreidekeime, entfettet 5
-
-"
-"
-
-Kakaobutter
-1
-Lebensmittel allgemein 1
-
-"
-
-Margarine
-
-"
-"
-
-Minarine
-1
-Speisefette und Speise- 1
-öle
-Fischsauce
-
-168
-
-übrige; aus der Herstellung
-von Aromen aus natürlichen Aromaträgern
-
-Lebensmittel allgemein 0.05
-
-Trinkwasser
-
-5
-Bemerkungen
-
-Fettfraktionierung
-"
-"
-
-1.5
-1
-0.1
-
-Hexan
-
-Histamin
-
-4
-
-1
-
-500
-
 Extraktionslösungsmittel,
 Fettfraktionierung
-"
-übrige; aus der Herstellung
-von Aromen aus natürlichen Aromaträgern
-Extraktionslösungsmittel,
-Fettfraktionierung
-"
-Extraktionslösungsmittel,
-Fettfraktionierung
-fermentiert; bezogen auf
-einen Stickstoffgehalt von
-20 g/L
 
 817.021.23
 
@@ -29099,6 +31567,49 @@ wert
 mg/kg
 mg/kg
 
+Bemerkungen
+
+"
+"
+
+Kakaobutter
+Lebensmittel
+allgemein
+
+1
+1
+
+"
+
+Margarine
+
+1
+
+"
+"
+
+Minarine
+Speisefette und
+Speiseöle
+Fischsauce
+
+1
+1
+
+"
+übrige; aus der Herstellung
+von Aromen aus natürlichen Aromaträgern
+Extraktionslösungsmittel,
+Fettfraktionierung
+"
+Extraktionslösungsmittel,
+Fettfraktionierung
+fermentiert; bezogen auf
+einen Stickstoffgehalt von
+20 g/L
+
+Histamin
+
 Histamin
 
 Fischereierzeugnisse,
@@ -29112,9 +31623,51 @@ Familien: Scombridae,
 Clupeidae, Engraulidae,
 Coryfenidae, Pomatomidae und Scombraesosidae.
 
+4
+
+500
+
 200
 
+5
+
+In Verkehr gebrachte
+Erzeugnisse während der
+Haltbarkeitsdauer. Probenahmeplan: die Stichprobe
+umfasst 9 Probeneinheiten.
+Anforderungen: Der gemessene Durchschnittswert ist
+≤ 200 mg/kg und kein
+gemessener Wert überschreitet 400 mg/kg und
+maximal 2 von 9 Werten
+liegen zwischen 200 und
+400 mg/kg. Bestimmung
+gemäss Referenzmethode
+des SLMB.
+
+189
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+Stoff
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
 "
+
+4
 
 Fischereierzeugnisse
 von Fischarten, bei
@@ -29143,13 +31696,41 @@ Steinobstbrände
 
 Marzipan, Marzipanersatz oder ähnliche
 Erzeugnisse
+Nougat
+Steinobst
 
 50
 
 Hydrazin
 Hydrogencyanid
 
-4
+Hydrogencyanid
+"
+
+50
+5
+
+"
+
+alkoholhaltige
+Getränke
+
+1
+
+"
+
+Lebensmittel
+allgemein
+
+1
+
+"
+
+Trinkwasser
+
+0.05
+
+190
 
 5
 Bemerkungen
@@ -29159,26 +31740,13 @@ Erzeugnisse während der
 Haltbarkeitsdauer. Probenahmeplan: die Stichprobe
 umfasst 9 Probeneinheiten.
 Anforderungen: Der gemessene Durchschnittswert ist
-≤ 200 mg/kg und kein
-gemessener Wert überschreitet 400 mg/kg und
-maximal 2 von 9 Werten
-liegen zwischen 200 und
-400 mg/kg. Bestimmung
-gemäss Referenzmethode
-des SLMB.
-In Verkehr gebrachte
-Erzeugnisse während der
-Haltbarkeitsdauer. Probenahmeplan: die Stichprobe
-umfasst 9 Probeneinheiten.
-Anforderungen: Der gemessene Durchschnittswert ist
 ≤ 100 mg/kg und kein
 gemessener Wert überschreitet 200 mg/kg und
-maximal 2 von
-9 Werten liegen zwischen
-100 und 200 mg/kg.
-Bestimmung gemäss
-Referenzmethode des
-SLMB. Auf Einzelhandelsebene können einzelne
+maximal 2 von 9 Werten
+liegen zwischen 100 und
+200 mg/kg. Bestimmung
+gemäss Referenzmethode
+des SLMB. Auf Einzelhandelsebene können einzelne
 Proben entnommen werden.
 In diesem Fall gilt die
 Annahme gemäss Artikel
@@ -29198,12 +31766,21 @@ in mg/l
 aus Aromen gemäss den
 Erläuterungen unter
 Ziffer 4.5
-
-169
+"
+Konserven; aus Aromen
+gemäss den Erläuterungen
+unter Ziffer 4.5
+1 mg/kg je Volumenprozent
+an Alkohol, aus Aromen
+gemäss den Erläuterungen
+unter Ziffer 4.5
+übrige; aus Aromen gemäss
+den Erläuterungen unter
+Ziffer 4.5
 
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
@@ -29220,75 +31797,30 @@ wert
 mg/kg
 mg/kg
 
-Hydrogencyanid
-"
+Hypericin
 
-Nougat
-Steinobst
+alkoholhaltige
+Getränke
 
-50
-5
-
-"
-
-alkoholhaltige Getränke
-
-1
-
-"
-
-Lebensmittel allgemein
-
-1
-
-Trinkwasser
-alkoholhaltige Getränke
-
-0.05
 10
 
 Süsswaren
-Lebensmittel allgemein
+Lebensmittel
+allgemein
 
 1
 0.1
 
 "
-Hypericin
 "
-"
-
-4
-
-5
-Bemerkungen
-
-"
-Konserven; aus Aromen
-gemäss den Erläuterungen
-unter Ziffer 4.5
-1 mg/kg je Volumenprozent
-an Alkohol, aus Aromen
-gemäss den Erläuterungen
-unter Ziffer 4.5
-übrige; aus Aromen gemäss
-den Erläuterungen unter
-Ziffer 4.5
-aus Aromen gemäss den
-Erläuterungen unter
-Ziffer 4.5
-"
-übrige; aus Aromen gemäss
-den Erläuterungen unter
-Ziffer 4.5
-aus dem Verpackungsmaterial (Jutesäcke) stammend
-
 Kohlenwasserstoffe,
 aliphatische und
 aromatische
 Kohlenwasserstoffe,
 polycyclische
 aromatische
+
+4
 
 Hartschalenobst
 
@@ -29297,12 +31829,6 @@ Hartschalenobst
 Trinkwasser
 
 0.0002
-
-Kohlenwasserstoffe,
-schwerlösliche
-Kohlenwasserstoffe,
-wasserlösliche
-Methanol
 
 Trinkwasser
 
@@ -29327,6 +31853,7 @@ Wacholderbeerbrand
 Williamsbirnenbrand
 Apfelbrand
 Aprikosenbrand
+Birnenbrand
 
 13500
 13500
@@ -29339,39 +31866,88 @@ Aprikosenbrand
 13500
 
 20000
-
-"
 
 13500
 13500
 13500
 12000
 12000
+12000
 
 20000
 20000
 20000
 20000
 20000
+20000
+
+"
+
+Brombeerbrand
+
+12000
+
+20000
 
 "
 "
 "
 "
 "
-
-"
-"
-"
-"
-"
-"
-"
 "
 "
 
-170
+Himbeerbrand
+Mirabellenbrand
+Pfirsichbrand
+Pflaumenbrand
+Zwetschgenbrand
+Brand aus Apfelwein
+Brand aus Birnenwein
 
+12000
+12000
+12000
+12000
+12000
+10000
+10000
+
+20000
+20000
+20000
+20000
+20000
+20000
+20000
+
+Kohlenwasserstoffe,
+schwerlösliche
+Kohlenwasserstoffe,
+wasserlösliche
+Methanol
+"
+"
+"
+"
+"
+"
+"
+"
+"
+Methanol
+
+5
+Bemerkungen
+
+aus Aromen gemäss den
+Erläuterungen unter
+Ziffer 4.5
+"
+übrige; aus Aromen gemäss
+den Erläuterungen unter
+Ziffer 4.5
+aus dem Verpackungsmaterial (Jutesäcke) stammend
 Summe von Benzo[a]pyren,
 Fluoranthen,
 Benzo[b]fluoranthen,
@@ -29384,10 +31960,29 @@ Alkohol; mg/l
 "
 "
 "
+"
+"
+"
+"
+"
+"
+übriger; bezogen auf reinen
+Alkohol; mg/l
+bezogen auf reinen
+Alkohol; mg/l
+"
+"
+"
+"
+"
+"
+"
+
+191
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -29406,56 +32001,12 @@ mg/kg
 
 Bemerkungen
 
-Methanol
-
-Birnenbrand
-
-12000
-
-20000
-
 "
 
-Brombeerbrand
-
-12000
-
-20000
-
-"
-"
-"
-"
-"
-"
-"
-"
-
-Himbeerbrand
-Mirabellenbrand
-Pfirsichbrand
-Pflaumenbrand
-Zwetschgenbrand
-Brand aus Apfelwein
-Brand aus Birnenwein
 Obstbrand
 
-12000
-12000
-12000
-12000
-12000
-10000
-10000
 10000
 
-20000
-20000
-20000
-20000
-20000
-20000
-20000
 20000
 
 "
@@ -29487,17 +32038,6 @@ bezogen auf reinen
 Alkohol; mg/l
 "
 "
-"
-"
-"
-"
-"
-übriger; bezogen auf reinen
-Alkohol; mg/l
-bezogen auf reinen
-Alkohol; mg/l
-"
-"
 übrige; bezogen auf reinen
 Alkohol; mg/l
 
@@ -29515,30 +32055,16 @@ Tee
 
 20
 
-"
-"
-"
-Methylacetat
+1
 
-"
-
-"
-Morphin
-Nitrat
 "
 
 Melasse
-1
 Mohnsamen
 Nüsslisalat
-4500
-Salat, Lactuca sativa L. 4500
-
-"
-
+Salat, Lactuca
+sativa L.
 Randen
-
-3000
 
 "
 
@@ -29551,53 +32077,6 @@ Spinat
 Chinakohl
 
 2500
-
-4
-
-30
-
-5
-
-roh, geröstet oder als
-Extrakt; bezogen auf
-Trockenmasse; aus der
-Extraktion von Coffein,
-Reiz- und Bitterstoffen
-roh oder als Extrakt; bezogen auf Trockenmasse; aus
-der Extraktion von Coffein,
-Reiz- und Bitterstoffen
-Zucker aus Melasse
-berechnet als Base
-verkaufsfertige Ware
-übriger; verkaufsfertige
-Ware
-roh oder gekocht, verkaufsfertige Ware
-frisch, roh, verkaufsfertige
-Ware
-Brassica pekinensis, verkaufsfertige Ware
-
-171
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-Stoff
-
-Lebensmittel
-
-Toleranz- Grenzwert
-wert
-mg/kg
-mg/kg
-
-Bemerkungen
 
 Nitrat
 
@@ -29620,118 +32099,68 @@ Kohlarten
 2000
 1500
 
-ohne Umblatt, Zolltarifnummer 0705 1111; verkaufsfertige Ware
-verkaufsfertige Ware
-
 "
 
 Getreidebeikost und
 andere Beikost für
 Säuglinge und Kleinkinder
-"
 Kräuterkäse
+
 "
-Trinkwasser
 "
-Käse
-Nitrilotriessigsäure
-Trinkwasser
-Nitrit
-Trinkwasser
-Nitrosamine, flüchtige Bier
-Ozon
-Trinkwasser
-Pestizide
-Trinkwasser
+"
+Methylacetat
 
 "
 
 "
+Morphin
+Nitrat
+"
 
-Phenole
-Trinkwasser
-Phenole, wasserdampf- Trinkwasser
-flüchtige
-Phosphate
-Trinkwasser
+"
+
+192
 
 4
+
+30
+4500
+4500
+3000
+
+roh, geröstet oder als
+Extrakt; bezogen auf
+Trockenmasse; aus der
+Extraktion von Coffein,
+Reiz- und Bitterstoffen
+roh oder als Extrakt; bezogen auf Trockenmasse; aus
+der Extraktion von Coffein,
+Reiz- und Bitterstoffen
+Zucker aus Melasse
+berechnet als Base
+verkaufsfertige Ware
+übriger; verkaufsfertige
+Ware
+roh oder gekocht, verkaufsfertige Ware
+frisch, roh, verkaufsfertige
+Ware
+Brassica pekinensis,
+verkaufsfertige Ware
+ohne Umblatt, Zolltarifnummer 0705 1111; verkaufsfertige Ware
+verkaufsfertige Ware
 
 200
 
 40
-40
-10
-0.003
-0.1
+
+5
 
 Konserven oder tiefgekühlt
 ausgenommen Kohlrabi;
 verkaufsfertige Ware
 bezogen auf essfertige
 Zubereitung
-
-ausgenommen Kräuterkäse
-0.2
-0.0005 Summe
-
-0.05
-0.0005
-
-Summe aller organischen
-Pestizide und deren relevanten Metaboliten, Abbauund Reaktionsprodukte
-gilt je Substanz für organische Pestizide, deren relevante Metabolite, Abbauund Reaktionsprodukte
-je Substanz
-berechnet als Phenol
-
-0.0001
-
-0.005
-0.01
-1
-
-nur in warmem Trinkwasser; berechnet als
-Phosphor
-Bestimmung gemäss
-Referenzmethode des
-SLMB
-
-Polarer Anteil
-
-Speisefette und Speise- 270000
-öle, zum Frittieren
-
-Polychlorierte Biphenyle
-"
-"
-"
-"
-"
-"
-
-Fischleber
-
-3
-
-Fischrogen
-Fleisch
-Fische
-Krebstiere
-Stachelhäuter
-Weichtiere
-
-3
-2.5
-1
-1
-1
-1
-
-172
-
-5
-
-auf Fett bezogen
 
 817.021.23
 
@@ -29752,22 +32181,70 @@ wert
 mg/kg
 mg/kg
 
-Polychlorierte Biphenyle
 "
 "
+Nitrilotriessigsäure
+Nitrit
+Nitrosamine, flüchtige
+Ozon
+Pestizide
+
+Trinkwasser
+Käse
+Trinkwasser
+Trinkwasser
+Bier
+Trinkwasser
+Trinkwasser
+
+40
+10
+0.003
+0.1
+
 "
+
+"
+
+Phenole
+Trinkwasser
+Phenole, wasserdampf- Trinkwasser
+flüchtige
+Phosphate
+Trinkwasser
+
+4
+
+Bemerkungen
+
+ausgenommen Kräuterkäse
+0.2
+0.0005 Summe
+
+0.05
+0.0005
+
+Summe aller organischen
+Pestizide und deren relevanten Metaboliten, Abbauund Reaktionsprodukte
+gilt je Substanz für organische Pestizide, deren relevante Metabolite, Abbauund Reaktionsprodukte
+je Substanz
+berechnet als Phenol
+
+0.0001
+
+0.005
+0.01
+1
+
+Polarer Anteil
+
+Speisefette und Speise- 270000
+öle, zum Frittieren
 
 Propan-1-ol
 
-Milch und Milchprodukte
-Eier
-pflanzliche Lebensmittel
-Getreidebeikost und
-andere Beikost für
-Säuglinge und Kleinkinder
-Säuglingsanfangs- und
-Folgenahrung
-Lebensmittel allgemein 1
+Lebensmittel
+allgemein
 
 Propan-2-ol
 Pulegon
@@ -29801,62 +32278,21 @@ alkoholhaltige Getränke
 25
 50
 
-"
-
 Süsswaren
 
 10
 
 "
 
-Lebensmittel allgemein
-
 5
 
-Lebensmittel, die
-Muskatblüte oder
-Muskatnuss enthalten
-alkoholhaltige Getränke
-mit einem Alkoholgehalt von über
-25 Vol %
-alkoholhaltige Getränke
-mit einem Alkoholgehalt von bis zu
-25 Vol %
+1
 
-15
-
-"
-
-Safrol und Isosafrol
-"
-
-"
-
-4
-
-5
-Bemerkungen
-
-0.5
-
-auf Fett bezogen
-
-0.2
-0.1
-0.03
-
-ganz
-
-0.01
-
-5
-
-2
-
-bezogen auf essfertige
-Zubereitung
-bezogen auf essfertige
-Zubereitung
+nur in warmem Trinkwasser; berechnet als
+Phosphor
+Bestimmung gemäss
+Referenzmethode des
+SLMB
 ausgenommen Spirituosen;
 aus der Herstellung von
 Aromen aus natürlichen
@@ -29878,17 +32314,8 @@ in Pastillenform; aus
 Aromen gemäss den
 Erläuterungen unter
 Ziffer 4.5
-übrige; aus Aromen gemäss
-den Erläuterungen unter
-Ziffer 4.5
-aus Aromen gemäss den
-Erläuterungen unter
-Ziffer 4.5
-"
 
-"
-
-173
+193
 
 817.021.23
 
@@ -29909,13 +32336,37 @@ wert
 mg/kg
 mg/kg
 
+"
 Safrol und Isosafrol
+"
+
+"
+
+Safrol und Isosafrol
+Santonin
+"
+Schwebstoffe
+(Trübung)
+Silikate
+
+"
 
 Lebensmittel allgemein
 
-1
+5
 
-Santonin
+Lebensmittel, die
+Muskatblüte oder
+Muskatnuss enthalten
+alkoholhaltige Getränke
+mit einem Alkoholgehalt von über
+25 Vol %
+alkoholhaltige Getränke
+mit einem Alkoholgehalt von bis zu
+25 Vol %
+Lebensmittel allgemein
+
+15
 
 alkoholhaltige Getränke
 mit einem Alkoholgehalt von über 25 Vol %
@@ -29923,12 +32374,11 @@ Lebensmittel allgemein
 
 1
 
-"
-Schwebstoffe
-(Trübung)
-Silikate
+5
 
-"
+2
+
+1
 
 0.1
 
@@ -29965,27 +32415,29 @@ Tetrachlorethen
 "
 "
 Tetrachlormethan
-Tetrafluorethan,
-1,1,1,2-
 
-Fleisch vom Schwein 0.2
+Fleisch vom Schwein
 Hausgeflügel
-0.2
 Tierische Fette
-0.2
 Trinkwasser
 Trinkwasser
-Lebensmittel allgemein 0.02
 
-Tetrahydrocannabinol, Hanfsamenöl
-Delta 9"
-Hanfsamen
-"
-Back- und Dauerbackwaren
-"
-Spirituosen
+194
 
 4
+
+5
+Bemerkungen
+
+übrige; aus Aromen gemäss
+den Erläuterungen unter
+Ziffer 4.5
+aus Aromen gemäss den
+Erläuterungen unter
+Ziffer 4.5
+"
+
+"
 
 übrige; aus Aromen gemäss
 den Erläuterungen unter
@@ -30009,47 +32461,11 @@ organoleptisch nicht nachweisbar
 auf Fett bezogen
 "
 
+0.2
+0.2
+0.2
 0.04
 0.002
-aus der Herstellung von
-Aromen aus natürlichen
-Aromaträgern
-50
-20
-5
-
-bezogen auf Trockenmasse
-"
-
-5
-
-bezogen auf reinen
-Alkohol; mg/l
-bezogen auf Trockenmasse
-übrige; bezogen auf
-Trockenmasse
-bezogen auf trinkfertige
-Zubereitung
-
-"
-"
-
-Teigwaren
-pflanzliche Lebensmittel
-
-5
-2
-
-"
-
-alkoholfreie Getränke
-
-0.2
-
-174
-
-5
-Bemerkungen
 
 817.021.23
 
@@ -30070,34 +32486,80 @@ wert
 mg/kg
 mg/kg
 
-Tetrahydrocannabinol, alkoholhaltige Getränke
+Bemerkungen
+
+Tetrafluorethan,
+1,1,1,2-
+
+Lebensmittel
+allgemein
+
+0.02
+
+aus der Herstellung von
+Aromen aus natürlichen
+Aromaträgern
+
+Tetrahydrocannabinol, Hanfsamenöl
 Delta 9"
-Kräuter- und Früchtetee
+Hanfsamen
+"
+Back- und Dauerbackwaren
+"
+Spirituosen
+"
+"
+
+Teigwaren
+pflanzliche
+Lebensmittel
+"
+alkoholfreie
+Getränke
+Tetrahydrocannabinol, alkoholhaltige
+Delta 9Getränke
+"
+Kräuter- und
+Früchtetee
 
 Thujon (alpha und
 beta)
 "
 "
+
 Thujon (alpha und
 beta)
 "
-
 "
 Tribrommethan
 Trichlorethan, 1,1,1Trichlorethen
-Trichlormethan
-TVB-N (flüchtige
-Basenstickstoffe)
 
 4
 
 5
-Bemerkungen
 
-0.2
+50
+20
+5
 
+bezogen auf Trockenmasse
+"
+
+5
+
+bezogen auf reinen
+Alkohol; mg/l
+bezogen auf Trockenmasse
+übrige; bezogen auf
+Trockenmasse
+bezogen auf trinkfertige
+Zubereitung
 ausgenommen Spirituosen
 
+5
+2
+0.2
+0.2
 0.2
 
 bezogen auf trinkfertige
@@ -30117,34 +32579,16 @@ Bitter (Spirituosen)
 Lebensmittel, die
 Salbeizubereitungen
 enthalten
-alkoholhaltige Getränke
-mit einem Alkoholgehalt von über
-25 Vol %
-alkoholhaltige Getränke
-mit einem Alkoholgehalt von bis zu
-25 Vol %
-Lebensmittel allgemein
 
 25
 
-Trinkwasser
-Trinkwasser
-Trinkwasser
-Trinkwasser
-Fischereierzeugnisse
-von Arten der Familie
-der Gadidae
-
-0.1
-2
-0.07
-0.04
-350
-
-aus Aromen gemäss den
-Erläuterungen unter
-Ziffer 4.5
-"
+alkoholhaltige Getränke
+mit einem Alkoholgehalt von über 25 Vol %
+alkoholhaltige Getränke
+mit einem Alkoholgehalt
+von bis zu 25 Vol %
+Lebensmittel
+allgemein
 
 10
 
@@ -30154,28 +32598,26 @@ Ziffer 4.5
 
 "
 
+Trinkwasser
+Trinkwasser
+Trinkwasser
+
+0.1
+2
+0.07
+
 0.5
+
+aus Aromen gemäss den
+Erläuterungen unter
+Ziffer 4.5
+"
 
 übrige; aus Aromen gemäss
 den Erläuterungen unter
 Ziffer 4.5
 
-Unverarbeitete Fischereierzeugnisse der aufgeführten Artenkategorien gelten
-als untauglich zum Genuss
-für Menschen, wenn die
-organoleptische Prüfung
-Zweifel an der Frische des
-Erzeugnisses aufkommen
-lässt und chemische
-Kontrollen ergeben, dass
-der Grenzwert für TVB-N
-überschritten wurde.
-Berechnet als Stickstoff pro
-kg Fleisch. Bestimmung
-gemäss Referenzmethode
-des SLMB.
-
-175
+195
 
 817.021.23
 
@@ -30196,6 +32638,18 @@ wert
 mg/kg
 mg/kg
 
+Trichlormethan
+TVB-N (flüchtige
+Basenstickstoffe)
+
+Trinkwasser
+Fischereierzeugnisse
+von Arten der
+Familie der Gadidae
+
+0.04
+350
+
 TVB-N (flüchtige
 Basenstickstoffe)
 
@@ -30208,20 +32662,69 @@ Fischereierzeugnisse
 von Arten der Familie
 der Pleuronectidae
 
+350
+
 "
 "
+
+196
 
 4
 
 350
-
-"
-
-350
-
-"
-
 300
+
+5
+Bemerkungen
+
+Unverarbeitete Fischereierzeugnisse der aufgeführten Artenkategorien gelten
+als untauglich zum Genuss
+für Menschen, wenn die
+organoleptische Prüfung
+Zweifel an der Frische des
+Erzeugnisses aufkommen
+lässt und chemische
+Kontrollen ergeben, dass
+der Grenzwert für TVB-N
+überschritten wurde.
+Berechnet als Stickstoff pro
+kg Fleisch. Bestimmung
+gemäss Referenzmethode
+des SLMB.
+"
+"
+Ausgenommen Hippoglossus spp. Unverarbeitete
+Fischereierzeugnisse der
+aufgeführten Artenkategorien gelten als untauglich zum
+Genuss für Menschen, wenn
+die organoleptische Prüfung
+Zweifel an der Frische des
+Erzeugnisses aufkommen
+lässt und chemische Kontrollen ergeben, dass der
+Grenzwert für TVB-N überschritten wurde. Berechnet
+als Stickstoff pro kg Fleisch.
+Bestimmung gemäss Referenzmethode des SLMB.
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+Stoff
+
+Lebensmittel
+
+Toleranz- Grenzwert
+wert
+mg/kg
+mg/kg
+
+4
 
 "
 
@@ -30254,27 +32757,13 @@ Unkrautsamen
 Wassestoffperoxid
 "
 
-176
+5
+
+250
 
 5
 Bemerkungen
 
-250
-
-Ausgenommen Hippoglossus spp. Unverarbeitete
-Fischereierzeugnisse der
-aufgeführten Artenkategorien gelten als untauglich
-zum Genuss für Menschen,
-wenn die organoleptische
-Prüfung Zweifel an der
-Frische des Erzeugnisses
-aufkommen lässt und
-chemische Kontrollen
-ergeben, dass der Grenzwert für TVB-N überschritten wurde. Berechnet
-als Stickstoff pro kg
-Fleisch. Bestimmung
-gemäss Referenzmethode
-des SLMB.
 Unverarbeitete Fischereierzeugnisse der aufgeführten Artenkategorien gelten
 als untauglich zum Genuss
 für Menschen, wenn die
@@ -30296,12 +32785,6 @@ Methode Europäisches
 Arzneibuch, Gelatine
 "
 
-Fremd- und Inhaltsstoffverordnung
-
-5
-
-817.021.23
-
 Liste der Höchstkonzentrationen
 (Toleranz- und Grenzwerte) für mikrobielle Toxine
 
@@ -30321,10 +32804,15 @@ Zerkleinerungen usw.) sind, wenn in der Liste nicht anders angegeben, die
 Höchstkonzentrationen der Rohprodukte anteilsmässig zu berücksichtigen.
 Falls verlässliche Daten zu Konzentrations- oder Verdünnungsfaktoren vorliegen, sind diese anzuwenden. Andernfalls leitet die Vollzugsbehörde diese
 Faktoren aus den vorhandenen Informationen nach bestem Ermessen selber
+197
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
 ab, wobei im Zweifelsfalle die strengstmögliche Variante zur Anwendung
 gelangen soll. Sind für Unterkategorien oder weiterverarbeitete Lebensmittel
 spezifische Höchstkonzentrationen festgelegt, so sind diese vorrangig anzuwenden.
-
 5.3
 
 Der Begriff Getreide umfasst auch stärkehaltige Körnerfrüchte wie Buchweizen, Amaranth und Quinoa. Wenn in der Liste nicht anders angegeben,
@@ -30346,12 +32834,7 @@ Anwendung.
 Wenn Erdnüsse und Hartschalenobst (ausgenommen Paranüsse) mit der
 Schale analysiert werden, wird bei der Berechnung des Aflatoxingehalts angenommen, dass die gesamte Kontamination den essbaren Anteil betrifft.
 
-177
-
-817.021.23
 5.6
-
-Lebensmittel und Gebrauchsgegenstände
 
 Die in den Spalten 2, 5 und 6 der Liste aufgeführten Abkürzungen bedeuten:
 BT:
@@ -30384,8 +32867,6 @@ Toleranz-Grenzwert
 wert
 mg/kg mg/kg
 
-5
-
 Aflatoxin B1
 "
 
@@ -30398,6 +32879,57 @@ Sortierung oder einer
 anderen physikalischen
 Behandlung unterzogen
 werden soll
+
+198
+
+5
+
+0.002
+0.005
+
+6
+Bemerkungen
+
+im Zweifelsfall gilt
+der strengere Wert
+für Getreide
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
+
+1
+
+2
+
+3
+
+4
+
+Stoff
+
+Art
+
+Lebensmittel
+
+Toleranz-Grenzwert
+wert
+mg/kg mg/kg
+
+"
+
+MY
+
+0.005
+
+"
+"
+"
+
+MY
+MY
+MY
+
 Reis, der vor Verwendung oder Verzehr einer
 Sortierung oder einer
 anderen physikalischen
@@ -30406,23 +32938,6 @@ werden soll
 Getreidekeime
 Kleie
 Ölsaaten
-
-0.002
-0.005
-
-0.005
-
-"
-
-MY
-
-"
-"
-"
-
-MY
-MY
-MY
 
 "
 
@@ -30452,26 +32967,51 @@ sollen
 0.002
 0.008
 
+MY
+MY
+
+Hartschalenobst
+Hartschalenobst, übriges, das vor Verwendung oder Verzehr einer
+Sortierung oder einer
+anderen physikalischen
+Behandlung unterzogen
+werden soll
+Aprikosenkerne
+Aprikosenkerne, die vor
+Verwendung einer
+Sortierung oder einer
+anderen physikalischen
+Behandlung unterzogen
+werden sollen
+Haselnüsse
+
+0.002
+0.005
+
+"
+Aflatoxin B1
+
+"
+"
+
+MY
+MY
+
 "
 
 MY
 
-Hartschalenobst
-
-0.002
-
-178
+5
 
 0.002
 0.002
 0.002
+
+0.008
+0.012
 
 6
 Bemerkungen
-
-im Zweifelsfall gilt
-der strengere Wert
-für Getreide
 
 im Zweifelsfall gilt
 der strengere Wert
@@ -30494,10 +33034,21 @@ dieser Wert oder
 gar der strengere
 Wert für Erdnüsse
 übriges
+im Zweifelsfall gilt
+der strengere Wert
+für Hartschalenobst
+
+im Zweifelsfall gilt
+der strengere Wert
+für Aprikosenkerne
+
+0.005
+
+199
 
 817.021.23
 
-Fremd- und Inhaltsstoffverordnung
+Lebensmittel und Gebrauchsgegenstände
 
 1
 
@@ -30517,23 +33068,28 @@ Toleranz-Grenzwert
 wert
 mg/kg mg/kg
 
-Aflatoxin B1
+"
 
 MY
 
-Hartschalenobst, übriges, das vor Verwendung oder Verzehr einer
-Sortierung oder einer
-anderen physikalischen
-Behandlung unterzogen
-werden soll
-Aprikosenkerne
-Aprikosenkerne, die vor
-Verwendung einer
-Sortierung oder einer
-anderen physikalischen
-Behandlung unterzogen
-werden sollen
-Haselnüsse
+"
+"
+
+MY
+MY
+
+"
+"
+
+MY
+MY
+
+"
+"
+
+MY
+MY
+
 Haselnüsse, die vor Verwendung oder Verzehr
 einer Sortierung oder
 einer anderen physikalischen Behandlung
@@ -30558,27 +33114,21 @@ einer anderen physikalischen Behandlung
 unterzogen werden
 sollen
 Trockenobst
+Trockenobst, das vor
+Verwendung oder Verzehr einer Sortierung
+oder einer anderen
+physikalischen Behandlung unterzogen werden
+soll
+Gewürze
+Diätetische Lebensmittel für besondere
+medizinische Zwecke
+für Säuglinge
+Getreidebeikost und
+andere Beikost für
+Säuglinge und Kleinkinder
 
 "
-"
-
-MY
-MY
-
-"
-"
-
-MY
-MY
-
-"
-"
-
-MY
-MY
-
-"
-"
+Aflatoxin B1
 
 MY
 MY
@@ -30592,15 +33142,11 @@ MY
 "
 
 MY
+
+200
 
 5
 
-0.005
-
-0.008
-0.012
-
-0.005
 0.008
 
 0.008
@@ -30611,17 +33157,17 @@ MY
 
 0.008
 0.012
+
+0.002
+0.005
+
+0.005
+0.0001
+
+0.0001
 
 6
 Bemerkungen
-
-im Zweifelsfall gilt
-der strengere Wert
-für Hartschalenobst
-
-im Zweifelsfall gilt
-der strengere Wert
-für Aprikosenkerne
 
 im Zweifelsfall gilt
 der strengere Wert
@@ -30639,124 +33185,6 @@ im Zweifelsfall gilt
 der strengere Wert
 für Pistazien
 
-0.002
-
-179
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Stoff
-
-Art
-
-Lebensmittel
-
-Toleranz-Grenzwert
-wert
-mg/kg mg/kg
-
-Aflatoxin B1
-
-MY
-
-Trockenobst, das vor
-Verwendung oder Verzehr einer Sortierung
-oder einer anderen
-physikalischen Behandlung unterzogen werden
-soll
-Gewürze
-Diätetische Lebensmittel für besondere
-medizinische Zwecke
-für Säuglinge
-Getreidebeikost und
-andere Beikost für
-Säuglinge und Kleinkinder
-Milch
-Käse
-Diätetische Lebensmittel für besondere
-medizinische Zwecke
-für Säuglinge
-Säuglingsanfangs- und
-Folgenahrung
-Getreide
-
-"
-"
-
-MY
-MY
-
-"
-
-MY
-
-Aflatoxin M1
-"
-"
-
-"
-Aflatoxine (Summe
-von B1+B2+G1+G2)
-"
-
-MY
-MY
-MY
-
-MY
-MY
-MY
-
-"
-
-MY
-
-"
-"
-"
-
-MY
-MY
-MY
-
-180
-
-Reis, der vor Verwendung oder Verzehr einer
-Sortierung oder einer
-anderen physikalischen
-Behandlung unterzogen
-werden soll
-Mais, der vor Verwendung oder Verzehr einer
-Sortierung oder einer
-anderen physikalischen
-Behandlung unterzogen
-werden soll
-Getreidekeime
-Kleie
-Ölsaaten
-
-5
-
-0.005
-
-0.005
-0.0001
-
-0.0001
-
-6
-Bemerkungen
-
 im Zweifelsfall gilt
 der strengere Wert
 für Trockenobst
@@ -30764,31 +33192,6 @@ für Trockenobst
 bezogen auf
 Trockenmasse
 "
-
-0.00005
-0.00025
-0.000025 bezogen auf essfertige Zubereitung
-0.000025
-
-"
-
-0.004
-0.01
-
-0.01
-
-0.004
-0.004
-0.004
-
-im Zweifelsfall gilt
-der strengere Wert
-für Getreide
-
-"
-
-Melonenkerne
-gelten als Ölsaat
 
 817.021.23
 
@@ -30812,10 +33215,35 @@ Toleranz-Grenzwert
 wert
 mg/kg mg/kg
 
-5
+Aflatoxin M1
+"
+"
 
+MY
+MY
+MY
+
+Milch
+Käse
+Diätetische Lebensmittel für besondere
+medizinische Zwecke
+für Säuglinge
+Säuglingsanfangs- und
+Folgenahrung
+Getreide
+
+"
 Aflatoxine (Summe
 von B1+B2+G1+G2)
+"
+
+MY
+MY
+MY
+
+5
+
+0.000025
 
 MY
 
@@ -30844,14 +33272,113 @@ sollen
 0.015
 
 "
+
+MY
+
+Hartschalenobst
+
+0.004
+
+"
+"
 "
 
 MY
 MY
+MY
+
+Aflatoxine (Summe
+von B1+B2+G1+G2)
+
+"
 
 0.004
 0.01
 
+MY
+
+Bemerkungen
+
+0.00005
+0.00025
+0.000025 bezogen auf essfertige Zubereitung
+
+Reis, der vor Verwendung oder Verzehr einer
+Sortierung oder einer
+anderen physikalischen
+Behandlung unterzogen
+werden soll
+Mais, der vor Verwendung oder Verzehr einer
+Sortierung oder einer
+anderen physikalischen
+Behandlung unterzogen
+werden soll
+Getreidekeime
+Kleie
+Ölsaaten
+
+"
+
+6
+
+0.01
+
+0.004
+0.004
+0.004
+
+im Zweifelsfall gilt
+der strengere Wert
+für Getreide
+
+"
+
+Melonenkerne
+gelten als Ölsaat
+Melonenkerne
+gelten als Ölsaat;
+gilt nicht für Ölsaaten zur Erzeugung
+von raffiniertem
+Pflanzenöl; im
+Zweifelsfall gilt
+dieser Wert oder
+gar der strengere
+Wert für Ölsaaten
+gilt nicht für Erdnüsse zur Erzeugung von raffiniertem Pflanzenöl; im
+Zweifelsfall gilt
+dieser Wert oder
+gar der strengere
+Wert für Erdnüsse
+übriges
+
+201
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Stoff
+
+Art
+
+Lebensmittel
+
+Toleranz-Grenzwert
+wert
+mg/kg mg/kg
+
+"
+
+MY
+
 "
 "
 
@@ -30870,7 +33397,6 @@ MY
 MY
 MY
 
-Hartschalenobst
 Hartschalenobst, übriges, das vor Verwendung oder Verzehr einer
 Sortierung oder einer
 anderen physikalischen
@@ -30895,6 +33421,43 @@ einer Sortierung oder
 einer anderen physikalischen Behandlung
 unterzogen werden
 sollen
+Paranüsse
+
+Aflatoxine (Summe
+von B1+B2+G1+G2)
+"
+
+MY
+MY
+
+"
+"
+
+MY
+MY
+
+"
+
+MY
+
+202
+
+Paranüsse, die vor Verwendung oder Verzehr
+einer Sortierung oder
+einer anderen physikalischen Behandlung
+unterzogen werden
+sollen
+Pistazien
+Pistazien, die vor Verwendung oder Verzehr
+einer Sortierung oder
+einer anderen physikalischen Behandlung
+unterzogen werden
+sollen
+Trockenobst
+
+5
+
+0.01
 
 0.01
 0.015
@@ -30908,21 +33471,6 @@ sollen
 6
 Bemerkungen
 
-Melonenkerne
-gelten als Ölsaat;
-gilt nicht für Ölsaaten zur Erzeugung
-von raffiniertem
-Pflanzenöl; im
-Zweifelsfall gilt
-dieser Wert oder
-gar der strengere
-Wert für Ölsaaten
-gilt nicht für Erdnüsse zur Erzeugung von raffiniertem Pflanzenöl; im
-Zweifelsfall gilt
-dieser Wert oder
-gar der strengere
-Wert für Erdnüsse
-übriges
 im Zweifelsfall gilt
 der strengere Wert
 für Hartschalenobst
@@ -30939,11 +33487,25 @@ im Zweifelsfall gilt
 der strengere Wert
 für Mandeln
 
-181
+0.01
+0.015
+
+0.01
+0.015
+
+0.004
+
+im Zweifelsfall gilt
+der strengere Wert
+für Paranüsse
+
+im Zweifelsfall gilt
+der strengere Wert
+für Pistazien
 
 817.021.23
 
-Lebensmittel und Gebrauchsgegenstände
+Fremd- und Inhaltsstoffverordnung
 
 1
 
@@ -30963,30 +33525,10 @@ Toleranz-Grenzwert
 wert
 mg/kg mg/kg
 
-Aflatoxine (Summe
-von B1+B2+G1+G2)
 "
 
 MY
 
-Paranüsse
-
-0.01
-
-MY
-
-Paranüsse, die vor Verwendung oder Verzehr
-einer Sortierung oder
-einer anderen physikalischen Behandlung
-unterzogen werden
-sollen
-Pistazien
-Pistazien, die vor Verwendung oder Verzehr
-einer Sortierung oder
-einer anderen physikalischen Behandlung
-unterzogen werden
-sollen
-Trockenobst
 Trockenobst, das vor
 Verwendung oder
 Verzehr einer Sortierung oder einer anderen
@@ -30995,19 +33537,11 @@ soll
 Gewürze
 Muschelarten
 
-0.015
+0.01
 
-"
-"
+Muschelarten
 
-MY
-MY
-
-"
-"
-
-MY
-MY
+0.16
 
 "
 MY
@@ -31020,25 +33554,11 @@ MB
 
 5
 
-0.01
-0.015
-
-0.004
-0.01
-
-im Zweifelsfall gilt
-der strengere Wert
-für Pistazien
-
 im Zweifelsfall gilt
 der strengere Wert
 für Trockenobst
 
 siehe Domoinsäure
-
-Muschelarten
-
-0.16
 
 BT
 
@@ -31063,67 +33583,7 @@ Hafer, unverarbeitet
 Hartweizen, unverarbeitet
 Mais, unverarbeitet
 
-MY
-
-Getreide, unverarbeitet
-
-1.25
-
-182
-
-im Zweifelsfall gilt
-der strengere Wert
-für Paranüsse
-
-0.01
-
-Botulinum-Toxin
-
 "
-
-6
-Bemerkungen
-
-1.75
-
-als AzaspirosäurenÄquivalente;
-Bestimmung
-gemäss Referenzmethode des SLMB
-empfindlichste
-Methode
-
-ausser unverarbeiteter Mais, der
-ausschliesslich zur
-Verarbeitung durch
-Nassmahlen
-(Stärkegewinnung)
-bestimmt ist
-übriges
-
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-1
-
-2
-
-3
-
-4
-
-Stoff
-
-Art
-
-Lebensmittel
-
-Toleranz-Grenzwert
-wert
-mg/kg mg/kg
-
-5
-
 Deoxynivalenol
 "
 "
@@ -31133,12 +33593,15 @@ MY
 MY
 MY
 MY
+MY
 
+Getreide, unverarbeitet
 Getreide
 Getreidekeime
 Kleie
 Teigwaren
 
+1.25
 0.75
 0.75
 0.75
@@ -31158,21 +33621,85 @@ MY
 
 MY
 
-0.2
-
-Dinophysistoxine
-Domoinsäure
-
-MB
-MB
-
 Brot, Fein- und Dauerbackwaren
 Frühstücksgetreideprodukte
 Getreidebeikost und
 andere Beikost für
 Säuglinge und Kleinkinder
 Muschelarten
+
+MB
+
+Bemerkungen
+
+0.01
+
+Botulinum-Toxin
+
+Dinophysistoxine
+
+6
+
+1.75
+
+als AzaspirosäurenÄquivalente;
+Bestimmung
+gemäss Referenzmethode des SLMB
+empfindlichste
+Methode
+
+ausser unverarbeiteter Mais, der
+ausschliesslich zur
+Verarbeitung durch
+Nassmahlen
+(Stärkegewinnung)
+bestimmt ist
+übriges
+"
+
+bezogen auf einen
+Wassergehalt von
+12%
+inklusive GetreideSnacks
+
+0.5
+0.2
+
+bezogen auf
+Trockenmasse
+siehe Okadainsäure
+
+203
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
+
+1
+
+2
+
+3
+
+4
+
+Stoff
+
+Art
+
+Lebensmittel
+
+Toleranz-Grenzwert
+wert
+mg/kg mg/kg
+
+Domoinsäure
+
+MB
+
 Muschelarten
+
+20
 
 Fumonisine (Summe
 von B1+B2)
@@ -31206,9 +33733,6 @@ andere Beikost für
 Säuglinge und Kleinkinder
 Muschelarten
 
-0.8
-0.2
-
 Getreide
 
 500
@@ -31225,74 +33749,16 @@ Mutterkorn
 SK
 "
 
+Ochratoxin A
+
 SK
 
-6
-Bemerkungen
-
-"
-
-bezogen auf einen
-Wassergehalt von
-12%
-inklusive GetreideSnacks
-
-0.5
-
-20
+5
 
 0.8
+0.2
 
-bezogen auf
-Trockenmasse
-siehe Okadainsäure
-Bestimmung
-gemäss Referenzmethode des SLMB
-ausser unverarbeiteter Mais, der
-ausschliesslich zur
-Verarbeitung durch
-Nassmahlen
-(Stärkegewinnung)
-bestimmt ist
-übriger
-
-bezogen auf
-Trockenmasse
-Summe; Bestimmung gemäss
-Referenzmethode
-des SLMB
-bei Verarbeitung zu
-Mehl; Probenahme
-1 kg
-Körner; bei Abgabe
-an den Konsumenten; Probenahme
-1 kg
-
-183
-
-817.021.23
-
-Lebensmittel und Gebrauchsgegenstände
-
-1
-
-2
-
-3
-
-4
-
-Stoff
-
-Art
-
-Lebensmittel
-
-Toleranz-Grenzwert
-wert
-mg/kg mg/kg
-
-Ochratoxin A
+0.8
 
 MY
 
@@ -31330,74 +33796,42 @@ Trauben
 
 "
 "
-"
-"
-"
-"
-"
-"
-"
-"
 
-MY
-MY
-MY
-MY
-MY
-MY
-MY
-MY
 MY
 MY
 
 Getreide, unverarbeitet
 Kakao
-Röstkaffee
-Getreide
-Getreidekeime
-Kleie
-Fruchtwein
-Traubenmost
-Traubensaft
-Wein
 
 0.005
 0.005
-0.005
-0.003
-0.003
-0.003
-0.002
-0.002
-0.002
-0.002
 
-"
-
-MY
-
-Diätetische Lebensmittel für besondere
-medizinische Zwecke
-für Säuglinge
-Getreidebeikost und
-andere Beikost für
-Säuglinge und Kleinkinder
-
-0.0005
-
-Ochratoxin A
-
-184
-
-MY
-
-5
-
-0.0005
+204
 
 6
 Bemerkungen
 
+Bestimmung
+gemäss Referenzmethode des SLMB
+ausser unverarbeiteter Mais, der
+ausschliesslich zur
+Verarbeitung durch
+Nassmahlen
+(Stärkegewinnung)
+bestimmt ist
+übriger
+
+bezogen auf
+Trockenmasse
+Summe; Bestimmung gemäss
+Referenzmethode
+des SLMB
+bei Verarbeitung zu
+Mehl; Probenahme
+1 kg
+Körner; bei Abgabe
+an den Konsumenten; Probenahme
+1 kg
 bezogen auf den
 unverdünnten
 Extrakt, der nach
@@ -31413,16 +33847,6 @@ löslicher Kaffee
 getrocknet:
 Korinthen, Rosinen,
 Sultaninen
-
-ausgenommen
-Likörwein und
-Wein mit einem
-Alkoholgehalt von
-mindestens
-15 Volumenprozent
-bezogen auf
-Trockenmasse
-"
 
 817.021.23
 
@@ -31446,10 +33870,64 @@ Toleranz-Grenzwert
 wert
 mg/kg mg/kg
 
+5
+
+"
+"
+"
+"
+"
+"
+"
+"
+
+MY
+MY
+MY
+MY
+MY
+MY
+MY
+MY
+
+Röstkaffee
+Getreide
+Getreidekeime
+Kleie
+Fruchtwein
+Traubenmost
+Traubensaft
+Wein
+
+0.005
+0.003
+0.003
+0.003
+0.002
+0.002
+0.002
+0.002
+
+"
+
+MY
+
+0.0005
+
+Ochratoxin A
+
+MY
+
 Okadainsäure
 
 MB
 
+Diätetische Lebensmittel für besondere
+medizinische Zwecke
+für Säuglinge
+Getreidebeikost und
+andere Beikost für
+Säuglinge und Kleinkinder
 Muschelarten
 
 Patulin
@@ -31487,19 +33965,16 @@ andere Beikost für
 Säuglinge und Kleinkinder
 Spirituosen
 Muschelarten
-Muschelarten
 
 0.01
 
 "
 Pectenotoxine
-Saxitoxin
 
 MY
 MB
-MB
 
-5
+0.0005
 
 0.16
 
@@ -31507,6 +33982,16 @@ MB
 
 6
 Bemerkungen
+
+ausgenommen
+Likörwein und
+Wein mit einem
+Alkoholgehalt von
+mindestens
+15 Volumenprozent
+bezogen auf
+Trockenmasse
+"
 
 Okadainsäure,
 Dinophysistoxine
@@ -31526,11 +34011,8 @@ bezogen auf essfertige Zubereitung
 
 0.05
 siehe Okadainsäure
-siehe Lähmungen
-hervorrufende
-Algentoxine
 
-185
+205
 
 817.021.23
 
@@ -31554,6 +34036,12 @@ Toleranz-Grenzwert
 wert
 mg/kg mg/kg
 
+Saxitoxin
+
+MB
+
+Muschelarten
+
 Staphylokokkenentero- BT
 toxine
 
@@ -31565,7 +34053,7 @@ BT
 
 BT
 
-186
+206
 
 5
 
@@ -31591,6 +34079,9 @@ nd
 6
 Bemerkungen
 
+siehe Lähmungen
+hervorrufende
+Algentoxine
 Ausgenommen
 Käse, bei denen der
 Hersteller zur
@@ -31708,7 +34199,7 @@ sein: nd in 25 g
 gemäss Referenzmethode des
 SLMB.
 
-187
+207
 
 817.021.23
 
@@ -31787,13 +34278,11 @@ Brot, Fein- und Dauerbackwaren
 
 MY
 
+6
+
 Getreidebeikost und
 andere Beikost für
 Säuglinge und Kleinkinder
-
-0.02
-
-188
 
 5
 
@@ -31804,6 +34293,7 @@ Säuglinge und Kleinkinder
 0.075
 0.075
 0.05
+0.02
 
 6
 Bemerkungen
@@ -31827,17 +34317,13 @@ Mais-Snacks
 bezogen auf
 Trockenmasse
 
-817.021.23
-
-Fremd- und Inhaltsstoffverordnung
-
-6
-
 Liste der Höchstkonzentrationen
 (Toleranz- und Grenzwerte) für Radionuklide
 
 Erläuterungen zur Liste
 6.1
+
+208
 
 Die Toleranz- und Grenzwerte beziehen sich, wenn in der Liste nicht anders
 angegeben, auf die gut gewaschenen oder gereinigten (Staub, Erde) verzehrbaren Anteile des Lebensmittels. Bei getrockneten Lebensmitteln, wenn
@@ -31845,6 +34331,10 @@ diese nicht ausdrücklich als solche in der Liste aufgeführt sind, beziehen sie
 sich auf den rekonstituierten Zustand. Bei verarbeiteten Lebensmitteln
 (Mischungen, Extrakte, Konzentrate usw.) sind, wenn in der Liste nicht
 anders angegeben, die Höchstkonzentrationen der Rohprodukte anteilsmässig zu berücksichtigen.
+
+817.021.23
+
+Fremd- und Inhaltsstoffverordnung
 
 6.2
 
@@ -31892,20 +34382,20 @@ Cäsiumisotope
 
 Lebensmittel von geringer Bedeu- 10
 tung
-600
 Speisepilze wildwachsend
+600
 Wildfleisch
 600
 Wildbeeren
 100
 Lebensmittel allgemein
 10
-flüssige Lebensmittel
 10
+flüssige Lebensmittel
 Säuglingsanfangs- und Folgenah- 10
 rung
-Lebensmittel von geringer
 10
+Lebensmittel von geringer
 Bedeutung
 Lebensmittel allgemein
 10
@@ -31918,6 +34408,11 @@ Lebensmittel allgemein
 "
 Iodisotope
 "
+Iodisotope
+"
+Kohlenstoff 14
+"
+"
 
 12500
 1250
@@ -31929,13 +34424,44 @@ Iodisotope
 20000
 2000
 
+flüssige Lebensmittel
+
+10
+
+500
+
+Säuglingsanfangs- und Folgenahrung
+Lebensmittel von geringer
+Bedeutung
+Lebensmittel allgemein
+Säuglingsanfangs- und Folgenahrung
+
+10
+
+150
+
+200
+
+100000
+
+200
+200
+
+10000
+1000
+
 übrige
 
 insbesondere
 I-131
 übrige; insbesondere I-131
+insbesondere
+I-131
+"
 
-189
+übrige
+
+209
 
 817.021.23
 
@@ -31964,34 +34490,6 @@ Bq/kg
 
 Bemerkungen
 
-Iodisotope
-
-flüssige Lebensmittel
-
-10
-
-500
-
-10
-
-150
-
-insbesondere
-I-131
-"
-
-200
-
-100000
-
-200
-200
-
-10000
-1000
-
-übrige
-
 0.1
 
 800
@@ -32013,18 +34511,8 @@ Pu-239 und
 Am-241
 "
 
-"
-
-Säuglingsanfangs- und Folgenahrung
-Kohlenstoff 14
-Lebensmittel von geringer
-Bedeutung
-"
-Lebensmittel allgemein
-"
-Säuglingsanfangs- und Folgenahrung
-Lebensmittel von geringer
 Plutoniumisotope
+Lebensmittel von geringer
 und Transplutonium- Bedeutung
 elemente
 "
@@ -32050,8 +34538,8 @@ flüssige Lebensmittel
 "
 
 Säuglingsanfangs- und Folgenahrung
-Radionuklide der
 Lebensmittel von geringer
+Radionuklide der
 Uran- und Thorium- Bedeutung
 reihe
 Gruppe I
@@ -32064,8 +34552,29 @@ Lebensmittel allgemein
 flüssige Lebensmittel
 "
 Säuglingsanfangs- und Folgenahrung
+Radionuklide der
+Meerestiere
+Uran- und Thoriumreihe
+Gruppe II
+Pb-210, Po-210,
+Ra-226, Ra-228,
+Th-230, Th-232,
+Pa-231
+"
+Lebensmittel von geringer
+Bedeutung
+"
+"
+"
+Strontiumisotope
 
-190
+210
+
+Lebensmittel allgemein
+flüssige Lebensmittel
+Säuglingsanfangs- und Folgenahrung
+Lebensmittel von geringer
+Bedeutung
 
 500
 
@@ -32074,6 +34583,26 @@ Säuglingsanfangs- und Folgenahrung
 10
 
 übrige
+
+150
+
+50
+
+5
+1
+1
+1
+
+7500
+
+Ra-226 und
+Ra-228 gelten
+nicht für
+Paranüsse
+übrige
+
+insbesondere
+Sr-90
 
 817.021.23
 
@@ -32102,37 +34631,13 @@ Bq/kg
 
 Bemerkungen
 
-Radionuklide der
-Meerestiere
-Uran- und Thoriumreihe
-Gruppe II
-Pb-210, Po-210,
-Ra-226, Ra-228,
-Th-230, Th-232,
-Pa-231
-"
-Lebensmittel von geringer
-Bedeutung
-"
-"
-"
-
-150
-
-50
-
-5
-1
-1
-
 "
 
 Lebensmittel allgemein
-flüssige Lebensmittel
-Säuglingsanfangs- und Folgenahrung
-Lebensmittel von geringer
-Bedeutung
-Lebensmittel allgemein
+
+1
+
+750
 
 "
 
@@ -32159,6 +34664,11 @@ Säuglingsanfangs- und Folgenahrung
 
 75
 
+übrige; insbesondere Sr-90
+insbesondere
+Sr-90
+"
+
 1000
 
 100000
@@ -32181,8 +34691,6 @@ Säuglingsanfangs- und Folgenahrung
 1000
 400
 
-Strontiumisotope
-
 Tritium
 "
 "
@@ -32192,56 +34700,42 @@ Radionuklide
 "
 "
 
-1
-
-7500
-
-1
-
-750
-
-Ra-226 und
-Ra-228 gelten
-nicht für
-Paranüsse
-übrige
-
-insbesondere
-Sr-90
-übrige; insbesondere Sr-90
-insbesondere
-Sr-90
-"
-
-übrige
-
-übrige
-
-191
-
-817.021.23
-
 7
 
-Lebensmittel und Gebrauchsgegenstände
+übrige
+
+übrige
 
 Liste der Höchstkonzentrationen (Toleranzwerte)
-für Dioxine und dioxinähnliche Verbindungen
+für Dioxine und PCB in Lebensmitteln
 
-Für Dioxine und dioxinähnliche PCB gelten die Höchstgehalte, die in den Spalten
-«Summe aus Dioxinen (WHO-PCDD/F-TEQ)» und «Summe aus Dioxinen und
-dioxinähnlichen PCB (WHO-PCDD/F-PCB-TEQ)» des Anhangs der Verordnung
-(EG) Nr. 1881/2006 der Kommission vom 19. Dezember 200620 zur Festsetzung der
-Höchstgehalte für bestimmte Kontaminanten in Lebensmitteln aufgeführt sind, als
-Toleranzwerte.
+Für Dioxine, dioxinähnliche PCB und nicht dioxinähnliche PCB gelten die Höchstgehalte, die in den Spalten «Summe aus Dioxinen (WHO-PCDD/F-TEQ)», «Summe
+aus Dioxinen und dioxinähnlichen PCB (WHO-PCDD/F-PCB-TEQ)» und «Summe
+aus PCB28, PCB52, PCB101, PCB138, PCB153 und PCB180» des Anhangs der
+Verordnung (EG) Nr. 1881/2006 der Kommission vom 19. Dezember 200621 zur
+Festsetzung der Höchstgehalte für bestimmte Kontaminanten in Lebensmitteln
+aufgeführt sind, als Toleranzwerte.
 Werden Lebensmittel zur amtlichen Kontrolle des Gehalts an Dioxinen (polychlorierte Dibenzo-p-dioxine [PCDD] und polychlorierte Dibenzofurane [PCDF]) und
 dioxinähnliche PCB untersucht, gelten die Anforderungen gemäss Anhang II der
-Verordnung (EG) Nr. 1883/2006 der Kommission vom 19. Dezember 2006.
+Verordnung (EG) Nr. 1883/2006 der Kommission vom 19. Dezember 200622.
 Erläuterungen zur Liste
 1
 
+21
+22
+
 «Dioxine» bezeichnet die Gruppe der polychlorierten Dibenzo-p-dioxine
 (PCDD) und der polychlorierten Dibenzofurane (PCDF).
+
+ABl. L 364 vom 20.12.2006, S. 5; zuletzt geändert durch die Verordnung (EU)
+Nr. 1259/2011, ABl. L 320 vom 03.12.2011, S. 18
+ABl. L 364 vom 20.12.2006, S. 32
+
+211
+
+817.021.23
+
+Lebensmittel und Gebrauchsgegenstände
 
 2
 
@@ -32259,9 +34753,4 @@ der Rohprodukte anteilsmässig zu berücksichtigen.
 Lebensmittel, welche die Höchstkonzentrationen überschreiten, dürfen nicht
 mit anderen Lebensmitteln gemischt oder zur Herstellung anderer Lebensmittel verwendet werden.
 
-20
-
-192
-
-ABl. L 364 vom 20.12.2006, S. 5; zuletzt geändert durch die Verordnung (EG)
-Nr. 565/2008, ABl. L 160 vom 18.06.2008 S. 20.
+212
