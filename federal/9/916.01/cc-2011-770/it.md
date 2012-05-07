@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120501-it-pdf-a.pdf"
+version: "2012-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120508-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° maggio 2012)
+del 26 ottobre 2011 (Stato 8 maggio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -9287,7 +9287,7 @@ sono contrassegnate con «*».
 
 O sulle importazioni agricole
 
-Allegato 3
+Allegato 319
 (art. 10)
 
 Contingenti doganali interi e parziali
@@ -9355,6 +9355,17 @@ Volume del contingente doganale (capi)
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale
 
+19
+
+Aggiornato dal n. I dell'O dell'UFAG del 23 apr. 2012, in vigore dall'8 mag. 2012
+(RU 2012 2337).
+
+63
+
+916.01
+
+Agricoltura
+
 3. Disciplinamento del mercato: animali da macello, carni di animali
 delle specie bovina, equina, ovina, caprina e suina nonché pollame
 Contingente
@@ -9374,39 +9385,6 @@ Carne secca essiccata all’aria
 Compreso nel contingente doganale preferenziale n. 102
 di 200 t nette secondo l’ordinanza del 18 giugno 2008 sul
 libero scambio 1 (RS 632.421.0)
-
-05.1
-
-Volume del
-contingente doganale
-(tonnellate)
-[1]
-
-22 500
-187
-
-63
-
-916.01
-
-Agricoltura
-
-Contingente
-doganale n.
-
-Prodotto
-
-[1]
-
-[1]
-
-05.2
-05.3
-05.4
-05.5
-05.6
-05.7
-
 Conserve di carni bovine
 Carne koscher di animali della specie bovina
 Carne koscher di animali della specie ovina
@@ -9440,16 +9418,15 @@ Compreso nel contingente doganale preferenziale n. 101
 di 1000 t nette secondo l’ordinanza del 18 giugno 2008
 sul libero scambio 1
 Prosciutto in scatola e cotto
-Insaccati compresi coppa, prosciutto in vesciche
-e noce di prosciutto
-Compreso nel contingente doganale preferenziale n. 301
-di 3715 t nette secondo l’ordinanza del 18 giugno 2008 sul
-libero scambio 1
-Altra carne prodotta prevalentemente sulla base
-di foraggio concentrato:
-di pollame, comprese le conserve di pollame
-e le frattaglie di pollame
 
+05.1
+
+05.2
+05.3
+05.4
+05.5
+05.6
+05.7
 05.71
 
 05.711
@@ -9464,9 +9441,6 @@ e le frattaglie di pollame
 06.1
 
 06.2
-06.3
-
-06.4
 
 64
 
@@ -9474,6 +9448,9 @@ Volume del
 contingente doganale
 (tonnellate)
 [1]
+
+22 500
+187
 
 770
 295
@@ -9496,11 +9473,6 @@ contingente doganale
 583
 
 71
-3148
-
-50 698
-42 200
-[2]
 
 916.01
 
@@ -9515,10 +9487,30 @@ Prodotto
 
 [1]
 
+06.3
+
+Insaccati compresi coppa, prosciutto in vesciche
+e noce di prosciutto
+Compreso nel contingente doganale preferenziale n. 301
+di 3715 t nette secondo l’ordinanza del 18 giugno 2008 sul
+libero scambio 1
+Altra carne prodotta prevalentemente sulla base
+di foraggio concentrato:
+di pollame, comprese le conserve di pollame
+e le frattaglie di pollame
+
+06.4
+
 Volume del
 contingente doganale
 (tonnellate)
 [1]
+
+3148
+
+50 698
+42 200
+[2]
 
 di maiale, compresi pâté e granulato di carne
 per la fabbricazione di minestre nonché suini
@@ -9574,10 +9566,8 @@ Burro e altre materie grasse del latte
 «Contingente Fontal»
 
 07.6
-08
 
 Altri latticini
-Caseina
 
 300
 200
@@ -9585,6 +9575,30 @@ Caseina
 2624
 [4]
 [5]
+
+65
+
+916.01
+
+Agricoltura
+
+Contingente
+doganale n.
+
+Prodotto
+
+[1]
+
+[1]
+
+08
+
+Caseina
+
+Volume del contingente doganale
+(tonnellate)
+[1]
+
 697
 [5]
 
@@ -9596,12 +9610,6 @@ RS 632.111.72), 0403.1099, 0403.9049, 0403.9059, 0403.9099, 0404.9089, 0405.1019
 [3] In equivalenti latte: 23 360 tonnellate all’anno
 [4] In equivalenti latte: 26 240 tonnellate
 [5] È possibile superare la quantità prevista dal contingente doganale
-
-65
-
-916.01
-
-Agricoltura
 
 5. Disciplinamento del mercato: uova e prodotti di uova
 Contingente
@@ -9658,15 +9666,21 @@ Prodotto
 
 Fiori recisi
 
+[1] È possibile superare la quantità prevista dal contingente doganale
+
+66
+
 Volume del contingente doganale
 (tonnellate)
 
 4590
 [1]
 
-[1] È possibile superare la quantità prevista dal contingente doganale
+O sulle importazioni agricole
 
-7. Disciplinamento del mercato: patate, patate da semina comprese
+916.01
+
+7. Disciplinamento del mercato: patate, patate da semina comprese,
 e prodotti a base di patate
 Contingente
 doganale n.
@@ -9679,12 +9693,15 @@ Prodotto
 
 14
 
-Patate, patate da semina comprese e prodotti a base
+Patate, patate da semina comprese, e prodotti a base
 di patate, di cui:
 Patate, comprese patate da semina
+Aumento temporaneo del contingente doganale per
+il 201220
 Prodotti a base di patate
 
 14.1
+14.1.1
 14.2
 
 Volume del contingente doganale
@@ -9693,17 +9710,12 @@ Volume del contingente doganale
 
 22 250
 18 250
-4000
+3 000
+4 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle
 zone franche secondo il regolamento del 22 dicembre 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono
 computate sul contingente da ripartire.
-
-66
-
-O sulle importazioni agricole
-
-916.01
 
 8. Disciplinamento del mercato: ortaggi o legumi freschi
 Contingente
@@ -9737,10 +9749,20 @@ Prodotto
 
 Ortaggi o legumi congelati
 
+20
+
 Volume del contingente doganale
 (tonnellate)
 
 4500
+
+con effetto dall’8 mag. 2012
+
+67
+
+916.01
+
+Agricoltura
 
 10. Disciplinamento del mercato: frutta fresca
 Contingente
@@ -9777,12 +9799,6 @@ zone franche secondo il regolamento del 22 dicembre 1933 concernente le importaz
 computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale
 [3] Esclusi i prodotti destinati alla trasformazione industriale
-
-67
-
-916.01
-
-Agricoltura
 
 11. Disciplinamento del mercato: frutta da sidro e prodotti di frutta
 Contingente
@@ -9828,16 +9844,31 @@ doganale n.
 
 Prodotto
 
-Volume del contingente doganale
-(tonnellate)
-[1]
-
 26
 
 Grano duro, per l’alimentazione umana
 
+68
+
+Volume del contingente doganale
+(tonnellate)
+[1]
+
 110 000
 [2]
+
+916.01
+
+O sulle importazioni agricole
+
+Contingente
+doganale n.
+
+Prodotto
+
+Volume del contingente doganale
+(tonnellate)
+[1]
 
 27
 
@@ -9857,12 +9888,6 @@ Cereali grezzi per l’alimentazione umana
 zone franche secondo il regolamento del 22 dicembre 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non vengono
 computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale
-
-68
-
-916.01
-
-O sulle importazioni agricole
 
 13. Disciplinamento del mercato: vino, succo d’uva e mosto
 Contingente
@@ -10073,9 +10098,9 @@ Allegato 7
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…19
+…21
 
-19
+21
 
 Le mod. possono essere consultate alla RU 2011 5325.
 
