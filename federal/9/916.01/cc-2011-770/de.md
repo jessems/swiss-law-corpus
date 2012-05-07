@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120501-de-pdf-a.pdf"
+version: "2012-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120508-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Mai 2012)
+vom 26. Oktober 2011 (Stand am 8. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -9113,7 +9113,7 @@ mit einem «*» gekennzeichnet.
 
 Agrareinfuhrverordnung
 
-Anhang 3
+Anhang 319
 (Art. 10)
 
 Zoll- und Teilzollkontingente
@@ -9179,6 +9179,11 @@ Umfang des Zollkontingents (Stück)
 [1]
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt
+
+19
+
+Bereinigt gemäss Ziff. I der V des BLW vom 23. April 2012, in Kraft seit 8. Mai 2012
+(AS 2012 2337).
 
 61
 
@@ -9499,9 +9504,12 @@ Erzeugnis
 Kartoffeln, inklusive Saatkartoffeln,
 sowie Kartoffelprodukte, davon:
 Kartoffeln, inklusive Saatkartoffeln
+Vorübergehende Erhöhung des Zollkontingents
+für 201220
 Kartoffelprodukte
 
 14.1
+14.1.1
 14.2
 
 [1]
@@ -9511,7 +9519,8 @@ Umfang des Zollkontingents (Tonnen)
 
 22 250
 18 250
-4000
+3 000
+4 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
 Freizonen nach dem Reglement vom 22. Dezember 1933 über die Einfuhr der
@@ -9550,9 +9559,19 @@ Erzeugnis
 
 Tiefkühlgemüse
 
+20
+
 Umfang des Zollkontingents (Tonnen)
 
 4500
+
+gültig ab 8. Mai 2012
+
+65
+
+916.01
+
+Landwirtschaft
 
 10. Marktordnung Frisches Obst
 Nummer des
@@ -9563,23 +9582,6 @@ Erzeugnis
 17
 
 Äpfel, Birnen und Quitten, frisch
-
-Umfang des Zollkontingents (Tonnen)
-[1]
-
-15 800
-[2]
-
-65
-
-916.01
-
-Landwirtschaft
-
-Nummer des
-Zollkontingents
-
-Erzeugnis
 
 18
 
@@ -9593,6 +9595,8 @@ Andere Früchte, frisch
 Umfang des Zollkontingents (Tonnen)
 [1]
 
+15 800
+[2]
 16 340
 [2]
 13 360
@@ -9889,9 +9893,9 @@ Anhang 7
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…19
+…21
 
-19
+21
 
 Die Änderungen können unter AS 2011 5325 konsultiert werden.
 
