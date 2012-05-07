@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2012-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120501-fr-pdf-a.pdf"
+version: "2012-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20120508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20120508-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er mai 2012)
+du 26 octobre 2011 (Etat le 8 mai 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7392,11 +7392,6 @@ Informations complémentaires
 
 Numéro tarifaire
 
-Agriculture
-
-Droit de douane par 100 kg brut
-[1] (CHF)
-
 1502.9091
 1502.9099
 1503.0091
@@ -7409,20 +7404,6 @@ Droit de douane par 100 kg brut
 1504.3099
 1506.0091
 1506.0099
-
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-145.50
-156.95
-141.50
-156.95
-
 1507.1090
 1507.9018
 1507.9019
@@ -7466,7 +7447,27 @@ Droit de douane par 100 kg brut
 1514.1991
 1514.1999
 1514.9190
+1514.9991
 
+54
+
+Agriculture
+
+Droit de douane par 100 kg brut
+[1] (CHF)
+
+145.50
+156.95
+145.50
+156.95
+145.50
+156.95
+145.50
+156.95
+145.50
+156.95
+141.50
+156.95
 134.05
 164.50
 175.95
@@ -7510,8 +7511,7 @@ Droit de douane par 100 kg brut
 145.50
 156.95
 134.05
-
-54
+145.50
 
 Informations complémentaires
 
@@ -7524,7 +7524,6 @@ Numéro tarifaire
 Droit de douane par 100 kg brut
 [1] (CHF)
 
-1514.9991
 1514.9999
 1515.1190
 1515.1991
@@ -7570,7 +7569,6 @@ Droit de douane par 100 kg brut
 1517.9091
 1517.9099
 
-145.50
 156.95
 134.05
 145.50
@@ -7627,6 +7625,7 @@ non soumis au régime du PGI
 L’importation des produits mentionnés ci-après ne requiert pas de PGI. Les dérogations sont signalées dans la colonne 3.
 Les dispositions spécifiques au marché sont réglées dans l’ordonnance du
 7 décembre 1998 sur le matériel de multiplication (RS 916.151).
+
 55
 
 916.01
@@ -9128,7 +9127,7 @@ sont signalés par un astérisque («*»).
 
 Agriculture
 
-Annexe 3
+Annexe 319
 (art. 10)
 
 Contingents tarifaires et contingents tarifaires partiels
@@ -9206,20 +9205,20 @@ contingent tarifaire
 
 05
 05.1
+19
 
 62
+
+Contingent tarifaire
+(en tonnes)
+[1]
 
 Animaux de boucherie, viande des espèces
 bovine, chevaline, ovine et caprine, nourris principalement à
 base de fourrages grossiers:
 Viande séchée à l’air
-Compris dans le contingent préférentiel 102 de 200 t net selon
-l’ordonnance du 18 juin 2008 sur le libre échange 1
-(RS 632.421.0)
-
-Contingent tarifaire
-(en tonnes)
-[1]
+Mise à jour selon le ch. I de l’O de l’OFAG du 23 avril 2012, en vigueur depuis le
+8 mai 2012 (RO 2012 2337).
 
 22 500
 187
@@ -9254,6 +9253,11 @@ contingent tarifaire
 06.2
 06.3
 
+06.4
+
+Compris dans le contingent préférentiel 102 de 200 t net selon
+l’ordonnance du 18 juin 2008 sur le libre échange 1
+(RS 632.421.0)
 Viande de bœuf en conserve
 Viande kascher de l’espèce bovine
 Viande kasher de l’espèce ovine
@@ -9292,6 +9296,8 @@ Produits de charcuterie, y compris coppa, jambon en vessie
 et jambon saumoné
 Compris dans le contingent préférentiel 301 de 3715 t net selon
 l’ordonnance du 18 juin 2008 sur le libre échange 1
+Autre viande d’animaux, nourris principalement
+à base d’aliments concentrés:
 
 916.01
 
@@ -9323,6 +9329,8 @@ Contingent tarifaire
 71
 3148
 
+50 698
+
 63
 
 916.01
@@ -9335,10 +9343,6 @@ contingent tarifaire
 [1]
 [1]
 
-06.4
-
-Autre viande d’animaux, nourris principalement
-à base d’aliments concentrés:
 de volaille, y compris volaille en conserves
 et abats de volaille
 de porc, y compris pâté, granulés pour la fabrication
@@ -9348,7 +9352,6 @@ Contingent tarifaire
 (en tonnes)
 [1]
 
-50 698
 42 200
 [2]
 8498
@@ -9364,14 +9367,21 @@ franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à 
 Numéro du contingent tarifaire
 [1]
 
+07
+
 Désignation de la marchandise
 [1]
-
-07
 
 Lait et produits laitiers des sous-chapitres 0401 à 0406 du
 tarif général [2], en équivalents lait
 dont:
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+527 000
+(litres par jour)
 
 07.1
 
@@ -9392,13 +9402,6 @@ Beurre et autres matières grasses du lait
 
 Autres produits laitiers
 Caséine
-
-Contingent tarifaire
-(en tonnes)
-[1]
-
-527 000
-(litres par jour)
 
 62 128
 [3]
@@ -9501,10 +9504,15 @@ Désignation de la marchandise
 Pommes de terre, y compris pommes de terre de
 semence et produits à base de pommes de terre, dont:
 Pommes de terre, plants inclus
+Augmentation temporaire du contingent tarifaire
+pour 201220
 Produits à base de pommes de terre
 
 14.1
+14.1.1
 14.2
+
+20
 
 [1]
 
@@ -9514,18 +9522,31 @@ Contingent tarifaire
 
 22 250
 18 250
-4000
+3 000
+4 000
 
-[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
-L’importation à partir de zones franches conformément au règlement du
-22 décembre 1933 concernant les importations en Suisse des produits des zones
-franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
+Avec effet depuis le 8 mai 2012.
 
 65
 
 916.01
 
+Numéro du contingent tarifaire
+[1]
+
 Agriculture
+
+Désignation de la marchandise
+[1]
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+[1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
+L’importation à partir de zones franches conformément au règlement du
+22 décembre 1933 concernant les importations en Suisse des produits des zones
+franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 
 8. Marché des légumes frais
 Numéro du contingent tarifaire
@@ -9597,13 +9618,22 @@ L’importation à partir de zones franches conformément au règlement du
 22 décembre 1933 concernant les importations en Suisse des produits des zones
 franches (RS 0.631.256.934.953) n’est pas imputée au contingent tarifaire à attribuer.
 [2] Le contingent tarifaire peut être dépassé.
-[3] Sans les produits destinés à une transformation industrielle
 
 66
 
 Ordonnance sur les importations agricoles
 
+Numéro du contingent tarifaire
+
+Désignation de la marchandise
+
 916.01
+
+Contingent tarifaire
+(en tonnes)
+[1]
+
+[3] Sans les produits destinés à une transformation industrielle
 
 11. Marché des fruits à cidre et des produits de fruits
 Numéro du contingent tarifaire
@@ -9895,10 +9925,9 @@ Annexe 7
 (art. 53)
 
 Modification du droit en vigueur
-Les ordonnances mentionnées ci-après sont modifiées comme suit:
-…19
+...21
 
-19
+21
 
 72
 
