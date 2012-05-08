@@ -4,14 +4,15 @@ sr: "0.820.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/915_891_861"
 title: "Verfassung vom 28. Juni 1919 der Internationalen Arbeitsorganisation"
 lang: "de"
-version: "2001-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/915_891_861/20011203/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-915_891_861-20011203-de-pdf-a.pdf"
+version: "2012-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/915_891_861/20120509/de/pdf-a/fedlex-data-admin-ch-eli-cc-1948-915_891_861-20120509-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Übersetzung1
 
 0.820.1
+
 Verfassung
 der Internationalen Arbeitsorganisation vom 28. Juni 1919
 (in der Fassung der Urkunde über die Abänderung der Verfassung der
@@ -20,13 +21,15 @@ Unterzeichnet in Montreal am 9. Oktober 1946
 Von der Bundesversammlung genehmigt am 26. März 19472
 Datum des Inkrafttretens: 20. April 1948
 
-(Stand am 2. April 2002)
+(Stand am 9. Mai 2012)
 
 Präambel
 Der Weltfriede kann auf die Dauer nur auf sozialer Gerechtigkeit aufgebaut werden.
 Nun bestehen aber Arbeitsbedingungen, die für eine grosse Anzahl von Menschen
-mit so viel Ungerechtigkeit, Elend und Entbehrungen verbunden sind, dass eine Unzufriedenheit entsteht, die den Weltfrieden und die Welteintracht gefährdet. Eine
-Verbesserung dieser Bedingungen ist dringend erforderlich, zum Beispiel durch folgende Massnahmen: Regelung der Arbeitszeit, einschliesslich Festsetzung einer
+mit so viel Ungerechtigkeit, Elend und Entbehrungen verbunden sind, dass eine
+Unzufriedenheit entsteht, die den Weltfrieden und die Welteintracht gefährdet. Eine
+Verbesserung dieser Bedingungen ist dringend erforderlich, zum Beispiel durch
+folgende Massnahmen: Regelung der Arbeitszeit, einschliesslich Festsetzung einer
 Höchstdauer des Arbeitstages und der Arbeitswoche, Regelung des Arbeitsmarktes,
 Verhütung der Arbeitslosigkeit, Gewährleistung eines zur Bestreitung des Lebensunterhaltes angemessenen Lohnes, Schutz der Arbeitnehmer gegen allgemeine und
 Berufskrankheiten sowie gegen Betriebsunfälle, Schutz der Kinder, Jugendlichen
@@ -56,24 +59,30 @@ Kapitel I
 Organisation
 Art. 1
 1. Es wird eine ständige Organisation geschaffen, die berufen ist, an der Verwirklichung des in der Präambel zu dieser Verfassung sowie in der am 10. Mai 1944 in
-Philadelphia angenommenen und als Beilage dieser Verfassung beigegebenen Erklärung über die Ziele und Aufgaben der Internationalen Arbeitsorganisation dargelegten Planes zu arbeiten.
+Philadelphia angenommenen und als Beilage dieser Verfassung beigegebenen
+Erklärung über die Ziele und Aufgaben der Internationalen Arbeitsorganisation
+dargelegten Planes zu arbeiten.
 2. Mitglieder der Internationalen Arbeitsorganisation sind die Staaten, die am
 1. November 1945 Mitglieder der Organisation waren, und alle anderen Staaten, die
 nach den Bestimmungen der Absätze 3 und 4 dieses Artikels Mitglieder werden.
 3. Alle ursprünglichen Mitglieder der Vereinigten Nationen und alle von der Generalversammlung nach den Bestimmungen der Charte als Mitglied zugelassenen
 Staaten können Mitglieder der Internationalen Arbeitsorganisation werden, indem
 sie in einer Mitteilung an den Generaldirektor des Internationalen Arbeitsamtes in
-aller Form die sich aus der Verfassung der Internationalen Arbeitsorganisation ergebenden Verpflichtungen anerkennen.
+aller Form die sich aus der Verfassung der Internationalen Arbeitsorganisation
+ergebenden Verpflichtungen anerkennen.
 4. Die Allgemeine Konferenz der Internationalen Arbeitsorganisation kann auch
 durch Beschluss einer Mehrheit von zwei Dritteln der an der Tagung anwesenden
-Delegierten, einschliesslich von zwei Dritteln der anwesenden und an der Abstimmung teilnehmenden Regierungsvertreter, Mitglieder in die Organisation aufnehmen. Diese Aufnahme wird rechtswirksam, sobald die Regierung des neuen Mitgliedes in einer Mitteilung an den Generaldirektor des Internationalen Arbeitsamtes in
-aller Form die sich aus der Verfassung der Internationalen Arbeitsorganisation ergebenden Verpflichtungen anerkennt.
+Delegierten, einschliesslich von zwei Dritteln der anwesenden und an der Abstimmung teilnehmenden Regierungsvertreter, Mitglieder in die Organisation aufnehmen. Diese Aufnahme wird rechtswirksam, sobald die Regierung des neuen Mitgliedes in einer Mitteilung an den Generaldirektor des Internationalen Arbeitsamtes
+in aller Form die sich aus der Verfassung der Internationalen Arbeitsorganisation
+ergebenden Verpflichtungen anerkennt.
 5. Kein Mitglied der Internationalen Arbeitsorganisation kann aus dieser austreten,
-ohne zuvor seine Absicht dem Generaldirektor des Internationalen Arbeitsamtes bekanntgegeben zu haben. Eine solche Erklärung wird rechtswirksam zwei Jahre nach
-dem Tag, an dem sie dem Generaldirektor zugegangen ist, vorausgesetzt, dass das
-Mitglied in diesem Zeitpunkt alle sich aus seiner Mitgliedschaft ergebenden finanziellen Verpflichtungen erfüllt hat. Wenn ein Mitglied ein internationales Arbeitsübereinkommen ratifiziert hat, so werden während der in dem Übereinkommen
-vorgesehenen Zeitspanne die sich aus dem Übereinkommen ergebenden oder darauf
-bezüglichen Verpflichtungen durch diesen Austritt nicht berührt.
+ohne zuvor seine Absicht dem Generaldirektor des Internationalen Arbeitsamtes
+bekanntgegeben zu haben. Eine solche Erklärung wird rechtswirksam zwei Jahre
+nach dem Tag, an dem sie dem Generaldirektor zugegangen ist, vorausgesetzt, dass
+das Mitglied in diesem Zeitpunkt alle sich aus seiner Mitgliedschaft ergebenden
+finanziellen Verpflichtungen erfüllt hat. Wenn ein Mitglied ein internationales
+Arbeitsübereinkommen ratifiziert hat, so werden während der in dem Übereinkommen vorgesehenen Zeitspanne die sich aus dem Übereinkommen ergebenden oder
+darauf bezüglichen Verpflichtungen durch diesen Austritt nicht berührt.
 6. Hat ein Staat aufgehört, Mitglied der Organisation zu sein, so gelten für seine
 Wiederaufnahme als Mitglied die Bestimmungen der Absätze 3 und 4 dieses Artikels.
 Art. 2
@@ -95,22 +104,24 @@ c.
 
 0.820.1
 
-ein Internationales Arbeitsamt unter der richtunggebenden Aufsicht des
-Verwaltungsrates.
+ein Internationales Arbeitsamt unter der richtunggebenden Aufsicht des Verwaltungsrates.
 
 Art. 3
 1. Die Allgemeine Konferenz von Delegierten der Mitglieder hält je nach Bedarf,
-aber mindestens einmal jährlich, ihre Tagungen ab. Sie setzt sich aus je vier Delegierten eines jeden Mitgliedes zusammen. Von diesen sind zwei Regierungsvertreter; von den zwei anderen vertritt je einer die Arbeitgeber und die Arbeitnehmer eines jeden Mitgliedes.
+aber mindestens einmal jährlich, ihre Tagungen ab. Sie setzt sich aus je vier Delegierten eines jeden Mitgliedes zusammen. Von diesen sind zwei Regierungsvertreter; von den zwei anderen vertritt je einer die Arbeitgeber und die Arbeitnehmer
+eines jeden Mitgliedes.
 2. Jedem Delegierten können technische Berater beigegeben werden. Ihre Zahl darf
 höchstens zwei für jeden einzelnen Gegenstand betragen, der auf der Tagesordnung
 der Konferenz steht. Sind Fragen, die besonders Frauen angehen, auf der Konferenz
-zu erörtern, so soll wenigstens eine der als technische Berater bezeichneten Personen weiblichen Geschlechtes sein.
+zu erörtern, so soll wenigstens eine der als technische Berater bezeichneten Personen
+weiblichen Geschlechtes sein.
 3. Jedes Mitglied, das für die internationalen Beziehungen ausserhalb des Mutterlandes gelegener Gebiete verantwortlich ist, kann als zusätzliche technische Berater
 jedem seiner Delegierten beigeben:
 a.
 
 Personen, die es als Wortführer eines solchen Gebietes für gewisse in den
-Zuständigkeitsbereich der Behörden dieses Gebietes fallende Fragen bezeichnet;
+Zuständigkeitsbereich der Behörden dieses Gebietes fallende Fragen
+bezeichnet;
 
 b.
 
@@ -120,16 +131,19 @@ Gebiete ohne Selbstregierung betreffen.
 4. Handelt es sich um ein der gemeinsamen Hoheit von zwei oder mehr Mitgliedern
 unterstehendes Gebiet, so können den Delegierten dieser Mitglieder Berater beigegeben werden.
 5. Die Mitglieder verpflichten sich, diejenigen Delegierten und technischen Berater,
-die nicht Regierungsvertreter sind, im Einverständnis mit den massgebenden Berufsverbänden der Arbeitgeber und der Arbeitnehmer des betreffenden Landes zu
+die nicht Regierungsvertreter sind, im Einverständnis mit den massgebenden
+Berufsverbänden der Arbeitgeber und der Arbeitnehmer des betreffenden Landes zu
 bezeichnen, vorausgesetzt, dass solche Verbände bestehen.
 6. Die technischen Berater dürfen nur auf Antrag des Delegierten, dem sie beigeordnet sind, und mit besonderer Genehmigung des Präsidenten der Konferenz das
 Wort ergreifen. An den Abstimmungen nehmen sie nicht teil.
 7. Ein Delegierter kann durch eine an den Präsidenten gerichtete schriftliche Mitteilung einen seiner technischen Berater als seinen Stellvertreter bezeichnen; der
-Stellvertreter kann in dieser Eigenschaft an den Beratungen und Abstimmungen teilnehmen.
+Stellvertreter kann in dieser Eigenschaft an den Beratungen und Abstimmungen
+teilnehmen.
 8. Die Namen der Delegierten und ihrer technischen Berater werden dem Internationalen Arbeitsamt durch die Regierung eines jeden Mitgliedes mitgeteilt.
 9. Die Vollmachten der Delegierten und ihrer technischen Berater werden von der
-Konferenz geprüft; diese kann mit einer Mehrheit von zwei Dritteln der von den anwesenden Delegierten abgegebenen Stimmen die Zulassung eines jeden Delegierten
-oder technischen Beraters ablehnen, der nach ihrer Auffassung nicht gemäss den Bestimmungen dieses Artikels ernannt worden ist.
+Konferenz geprüft; diese kann mit einer Mehrheit von zwei Dritteln der von den
+anwesenden Delegierten abgegebenen Stimmen die Zulassung eines jeden Delegierten oder technischen Beraters ablehnen, der nach ihrer Auffassung nicht gemäss den
+Bestimmungen dieses Artikels ernannt worden ist.
 3
 
 0.820.1
@@ -141,19 +155,25 @@ Art. 4
 2. Sollte ein Mitglied die ihm zustehende Ernennung eines Delegierten unterlassen,
 der nicht Regierungsvertreter ist, so hat der andere Delegierte, der nicht Regierungsvertreter ist, zwar das Recht, an den Beratungen der Konferenz teilzunehmen, jedoch
 hat er kein Stimmrecht.
-8. Lehnt die Konferenz kraft der ihr durch Artikel 3 übertragenen Befugnis die Zulassung eines Delegierten eines der Mitglieder ab, so sind die Bestimmungen dieses
-Artikels so anzuwenden, als ob der betreffende Delegierte nicht ernannt worden wäre.
+3. Lehnt die Konferenz kraft der ihr durch Artikel 3 übertragenen Befugnis die
+Zulassung eines Delegierten eines der Mitglieder ab, so sind die Bestimmungen
+dieses Artikels so anzuwenden, als ob der betreffende Delegierte nicht ernannt
+worden wäre.
 Art. 5
-Die Tagungen der Konferenz finden, sofern die Konferenz nicht schon selbst auf einer früheren Tagung eine Entscheidung getroffen hat, an dem vom Verwaltungsrate
-bestimmten Orte statt.
+Die Tagungen der Konferenz finden, sofern die Konferenz nicht schon selbst auf
+einer früheren Tagung eine Entscheidung getroffen hat, an dem vom Verwaltungsrate bestimmten Orte statt.
 Art. 6
-Zu jeder Verlegung des Sitzes des Internationalen Arbeitsamtes bedarf es eines Beschlusses der Konferenz, der mit einer Mehrheit von zwei Dritteln der von den anwesenden Delegierten abgegebenen Stimmen gefasst werden muss.
+Zu jeder Verlegung des Sitzes des Internationalen Arbeitsamtes bedarf es eines
+Beschlusses der Konferenz, der mit einer Mehrheit von zwei Dritteln der von den
+anwesenden Delegierten abgegebenen Stimmen gefasst werden muss.
 Art. 7
 1. Der Verwaltungsrat setzt sich zusammen aus sechsundfünfzig3 Personen, und
 zwar:
 achtundzwanzig4 Personen als Vertreter der Regierungen,
 vierzehn5 Personen als Vertreter der Arbeitgeber,
 vierzehn6 Personen als Vertreter der Arbeitnehmer.
+2. Von den achtundzwanzig7 die Regierungen vertretenden Personen werden zehn8
+durch die Mitglieder ernannt, denen wirtschaftlich die grösste Bedeutung zukommt,
 
 3
 
@@ -165,31 +185,36 @@ vierzehn6 Personen als Vertreter der Arbeitnehmer.
 
 4
 
-Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
+Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen
+Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
 (AS 1976 661).
-Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
+Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen
+Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
 (AS 1976 661).
-Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
+Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen
+Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
 (AS 1976 661).
-Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
+Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen
+Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
 (AS 1976 661).
 
 Verfassung
 
 0.820.1
 
-2. Von den achtundzwanzig7 die Regierungen vertretenden Personen werden zehn8
-durch die Mitglieder ernannt, denen wirtschaftlich die grösste Bedeutung zukommt,
 und achtzehn9 durch die Mitglieder, die zu diesem Zwecke von den zur Konferenz
 abgeordneten Regierungsvertretern unter Ausschluss der Vertreter der erwähnten
-zehn10 Mitglieder bezeichnet worden sind. … 11
-3. Der Verwaltungsrat stellt, sooft sich ein Bedürfnis ergibt, fest, welchen Mitgliedern wirtschaftlich die grösste Bedeutung zukommt, und stellt Regeln auf, nach denen ein unparteiischer Ausschuss alle Fragen bezüglich der Bezeichnung der Mitglieder, denen wirtschaftlich die grösste Bedeutung zukommt, zu prüfen hat, bevor
-der Verwaltungsrat darüber entscheidet. Über jeden Einspruch eines Mitgliedes gegen die Feststellung des Verwaltungsrates, welchen Mitgliedern wirtschaftlich die
-grösste Bedeutung zukommt, entscheidet die Konferenz; doch hat ein an die Konferenz gerichteter Einspruch keine aufschiebende Wirkung auf den Beschluss, solange
-die Konferenz keine Entscheidung getroffen hat.
+zehn10 Mitglieder bezeichnet worden sind. …11
+3. Der Verwaltungsrat stellt, sooft sich ein Bedürfnis ergibt, fest, welchen Mitgliedern wirtschaftlich die grösste Bedeutung zukommt, und stellt Regeln auf, nach
+denen ein unparteiischer Ausschuss alle Fragen bezüglich der Bezeichnung der
+Mitglieder, denen wirtschaftlich die grösste Bedeutung zukommt, zu prüfen hat,
+bevor der Verwaltungsrat darüber entscheidet. Über jeden Einspruch eines Mitgliedes gegen die Feststellung des Verwaltungsrates, welchen Mitgliedern wirtschaftlich
+die grösste Bedeutung zukommt, entscheidet die Konferenz; doch hat ein an die
+Konferenz gerichteter Einspruch keine aufschiebende Wirkung auf den Beschluss,
+solange die Konferenz keine Entscheidung getroffen hat.
 4. Die Personen, welche die Arbeitgeber vertreten, und die Personen, welche die
 Arbeitnehmer vertreten, werden von den Arbeitgebervertretern, beziehungsweise
-von den Arbeitnehmervertretern auf der Konferenz gewählt. ... 12
+von den Arbeitnehmervertretern auf der Konferenz gewählt. …12
 5. Die Amtsdauer der Mitglieder des Verwaltungsrates beträgt drei Jahre. Finden
 aus irgendeinem Grunde nach Ablauf dieser Zeitspanne keine Neuwahlen statt, so
 bleibt der Verwaltungsrat im Amt, bis Neuwahlen stattfinden.
@@ -212,17 +237,20 @@ seines Zusammentritts. Eine besondere Tagung ist jedesmal abzuhalten, wenn min-
 
 12
 
-Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
+Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen
+Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
 (AS 1976 661).
-Zahlen gemäss Art. 1 der Urkunde über die Abänderung der Verfassung der Internationalen Arbeitsorganisation vom 25. Juni 1953, in Kraft getreten für die Schweiz am
-25. Mai 1954 (AS 1954 569 567; BBl 1953 III 132).
-Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
+Zahlen gemäss Art. 1 der Urkunde über die Abänderung der Verfassung der Internationalen Arbeitsorganisation vom 25. Juni 1953, in Kraft getreten für die Schweiz am 25.
+Mai 1954 (AS 1954 569 567; BBl 1953 III 132).
+Zahlen gemäss Art. 1 der Urkunde zur Änderung der Verfassung der Internationalen
+Arbeitsorganisation vom 22. Juni 1972, in Kraft getreten für die Schweiz am 1. Nov. 1972
 (AS 1976 661).
-Zahlen gemäss Art. 1 der Urkunde über die Abänderung der Verfassung der Internationalen Arbeitsorganisation vom 25. Juni 1953, in Kraft getreten für die Schweiz am
-25. Mai 1954 (AS 1954 569 567; BBl 1953 III 132).
+Zahlen gemäss Art. 1 der Urkunde über die Abänderung der Verfassung der
+Internationalen Arbeitsorganisation vom 25. Juni 1953, in Kraft getreten für die Schweiz
+am 25. Mai 1954 (AS 1954 569 567; BBl 1953 III 132).
 Letzter Satz aufgehoben durch Art. 2 der Urkunde über die Abänderung der Verfassung
-der Internationalen Arbeitsorganisation vom 25. Juni 1953 (AS 1954 569 567; BBl 1953
-III 132).
+der Internationalen Arbeitsorganisation vom 25. Juni 1953 (AS 1954 569 567;
+BBl 1953 III 132).
 Letzter Satz aufgehoben durch Art. 1 der Urkunde zur Abänderung der Verfassung der
 Internationalen Arbeitsorganisation vom 22. Juni 1962 (AS 1963 856 855; BBl 1963 I
 507).
@@ -241,8 +269,9 @@ ihm gegenüber sowohl für den Geschäftsgang als auch für die Erfüllung aller
 2. Der Generaldirektor oder sein Vertreter wohnen allen Sitzungen des Verwaltungsrates bei.
 Art. 9
 1. Das Personal des Internationalen Arbeitsamtes wird nach den vom Verwaltungsrat gebilligten Regeln vom Generaldirektor angestellt.
-2. Soweit es mit der gebotenen Rücksicht auf die Erzielung möglichst guter Arbeitsleistungen vereinbar ist, hat sich die vom Generaldirektor zu treffende Wahl auf
-Personen verschiedener Staatsangehörigkeit zu erstrecken.
+2. Soweit es mit der gebotenen Rücksicht auf die Erzielung möglichst guter
+Arbeitsleistungen vereinbar ist, hat sich die vom Generaldirektor zu treffende Wahl
+auf Personen verschiedener Staatsangehörigkeit zu erstrecken.
 3. Eine Anzahl dieser Personen muss weiblichen Geschlechts sein.
 4. Die Amtsobliegenheiten des Generaldirektors und des Personals sind ausschliesslich internationaler Art. Bei der Erfüllung ihrer Amtspflichten darf weder der
 Generaldirektor noch das Personal Weisungen von einer Regierung oder einer anderen Behörde ausserhalb der Organisation einholen oder entgegennehmen. Sie haben
@@ -250,10 +279,11 @@ sich jeder Handlung zu enthalten, die mit der Stellung ausschliesslich der Organ
 5. Jedes Mitglied der Organisation verpflichtet sich, den ausschliesslich internationalen Charakter der Amtsobliegenheiten des Generaldirektors und des Personals zu
 achten und sich jedes Versuches, sie bei der Erfüllung ihrer Aufgabe zu beeinflussen, zu enthalten.
 Art. 10
-1. Die Tätigkeit des Internationalen Arbeitsamtes umfasst die Sammlung und Weiterleitung aller Mitteilungen über alle Fragen, die für die internationale Regelung
-der Lebens- und Arbeitsverhältnisse der Arbeitnehmer Bedeutung haben, sowie namentlich die Bearbeitung der Fragen, die der Konferenz zum Zwecke des Abschlusses internationaler Abmachungen unterbreitet werden sollen, und die Durchführung
+1. Die Tätigkeit des Internationalen Arbeitsamtes umfasst die Sammlung und Weiterleitung aller Mitteilungen über alle Fragen, die für die internationale Regelung der
+Lebens- und Arbeitsverhältnisse der Arbeitnehmer Bedeutung haben, sowie namentlich die Bearbeitung der Fragen, die der Konferenz zum Zwecke des Abschlusses internationaler Abmachungen unterbreitet werden sollen, und die Durchführung
 aller von der Konferenz oder vom Verwaltungsrate etwa besonders angeordneten
 Untersuchungen.
+2. Vorbehältlich der vom Verwaltungsrate aufgestellten Richtlinien hat das Amt:
 
 13
 
@@ -267,7 +297,6 @@ Verfassung
 
 0.820.1
 
-2. Vorbehältlich der vom Verwaltungsrate aufgestellten Richtlinien hat das Amt:
 a.
 
 die Unterlagen zu den verschiedenen Gegenständen der Tagesordnung der
@@ -280,8 +309,7 @@ Grund der Beschlüsse der Konferenz und zur Vervollkommnung der Verwaltungspraxi
 
 c.
 
-die Obliegenheiten zu erfüllen, die ihm nach den Bestimmungen dieser
-Verfassung bezüglich der wirksamen Einhaltung der Übereinkommen zufallen;
+die Obliegenheiten zu erfüllen, die ihm nach den Bestimmungen dieser Verfassung bezüglich der wirksamen Einhaltung der Übereinkommen zufallen;
 
 d.
 
@@ -293,28 +321,29 @@ Art. 11
 Die Ministerien der Mitglieder, in deren Zuständigkeit die Arbeitsfragen fallen,
 können mit dem Generaldirektor durch Vermittlung des Vertreters ihrer Regierung
 im Verwaltungsrate des internationalen Arbeitsamtes oder in Ermangelung eines
-solchen Vertreters durch Vermittlung eines andern dazu geeigneten, von der beteiligten Regierung damit beauftragten Beamten unmittelbaren Geschäftsverkehr unterhalten.
+solchen Vertreters durch Vermittlung eines andern dazu geeigneten, von der beteiligten Regierung damit beauftragten Beamten unmittelbaren Geschäftsverkehr
+unterhalten.
 Art. 12
 1. Die Internationale Arbeitsorganisation wird in den durch diese Verfassung gezogenen Grenzen mit jeder allgemeinen internationalen Organisation zusammenarbeiten, die betraut ist, die Tätigkeit internationaler Organisationen des öffentlichen
 Rechtes, die Sonderaufgaben zu erfüllen haben, in Einklang zu bringen, sowie mit
 den internationalen Organisationen des öffentlichen Rechtes, die auf verwandten
 Gebieten Sonderaufgaben zu erfüllen haben.
 2. Die Internationale Arbeitsorganisation kann in geeigneter Weise den Delegierten
-der internationalen Organisationen des öffentlichen Rechtes Gelegenheit geben, ohne Stimmrecht an ihren Beratungen teilzunehmen.
+der internationalen Organisationen des öffentlichen Rechtes Gelegenheit geben,
+ohne Stimmrecht an ihren Beratungen teilzunehmen.
 3. Die Internationale Arbeitsorganisation kann alle zweckdienlichen Massnahmen
 treffen, um nach Ermessen anerkannte nichtstaatliche Organisationen, einschliesslich der internationalen Vereinigungen der Arbeitgeber, der Arbeitnehmer, der
 Landwirte und der Genossenschafter, zu Rate zu ziehen.
 Art. 13
 1. Die Internationale Arbeitsorganisation kann mit den Vereinigten Nationen über
 Finanz- und Budgetfragen die zweckmässig erscheinenden Vereinbarungen treffen.
-
+2. Bis zum Abschlusse solcher Vereinbarungen, oder falls in irgendeinem Zeitpunkte keine solchen Vereinbarungen in Kraft sind, gilt folgendes:
 7
 
 0.820.1
 
 Internationale Organisation
 
-2. Bis zum Abschlusse solcher Vereinbarungen, oder falls in irgendeinem Zeitpunkte keine solchen Vereinbarungen in Kraft sind, gilt folgendes:
 a.
 
 Jedes Mitglied trägt die Reise- und Aufenthaltskosten seiner Delegierten und
@@ -334,13 +363,13 @@ Arbeitsorganisation sowie über die Festsetzung und die Einziehung der Beiträge
 Dritteln der von den anwesenden Delegierten abgegebenen Stimmen aufgestellt. Darin ist vorzusehen, dass das Budget und die Regelung für die Aufteilung der Kosten auf die Mitglieder durch einen Ausschuss von Regierungsvertretern zu genehmigen sind.
 
 3. Die Kosten der Internationalen Arbeitsorganisation gehen zu Lasten der Mitglieder nach den auf Grund des Absatzes 1 oder des Absatzes 2, c, dieses Artikels geltenden Vereinbarungen.
-4. Ein Mitglied der Organisation, das mit der Zahlung seines Beitrages zu den Kosten der Organisation im Rückstand ist, kann an den Abstimmungen der Konferenz,
-des Verwaltungsrates oder eines Ausschusses sowie an den Wahlen zum Verwaltungsrate nicht teilnehmen, wenn die rückständigen Zahlungen den von ihm für die
-letzten beiden vollen Jahre geschuldeten Beitrag erreichen oder übersteigen. Die
+4. Ein Mitglied der Organisation, das mit der Zahlung seines Beitrages zu den
+Kosten der Organisation im Rückstand ist, kann an den Abstimmungen der Konferenz, des Verwaltungsrates oder eines Ausschusses sowie an den Wahlen zum Verwaltungsrate nicht teilnehmen, wenn die rückständigen Zahlungen den von ihm für
+die letzten beiden vollen Jahre geschuldeten Beitrag erreichen oder übersteigen. Die
 Konferenz kann jedoch mit einer Mehrheit von zwei Dritteln der von den anwesenden Delegierten abgegebenen Stimmen ein solches Mitglied ermächtigen, an der
 Abstimmung teilzunehmen, wenn sie feststellt, dass das Versäumnis auf Umstände
 zurückzuführen ist, die vom Willen des Mitgliedes unabhängig sind.
-5. Der Generaldirektor des Internastionalen Arbeitsamtes ist dem Verwaltungsrate
+5. Der Generaldirektor des Internationalen Arbeitsamtes ist dem Verwaltungsrate
 für die Verwendung der Mittel der Internationalen Arbeitsorganisation verantwortlich.
 
 Kapitel II
@@ -351,39 +380,44 @@ dabei prüft er alle Vorschläge die von der Regierung eines Mitgliedes, von ein
 der in Artikel 3 bezeichneten massgebenden Verbände oder von einer internationalen Organisation des öffentlichen Rechtes hierzu gemacht werden.
 2. Der Verwaltungsrat stellt Regeln auf, die eine gründliche technische Vorbereitung und eine angemessene Zurateziehung der hauptsächlich beteiligten Mitglieder
 durch eine vorbereitende technische Konferenz oder auf andere zweckdienliche
+Weise vor der Annahme eines Übereinkommens oder einer Empfehlung durch die
+Konferenz sicherstellen.
 8
 
 Verfassung
 
 0.820.1
 
-Weise vor der Annahme eines Übereinkommens oder einer Empfehlung durch die
-Konferenz sicherstellen.
 Art. 15
 1. Der Generaldirektor versieht das Amt des Generalsekretärs der Konferenz; er hat
 die Tagesordnung jeder Tagung vier Monate vor deren Eröffnung allen Mitgliedern
-und durch ihre Vermittlung den Delegierten, die nicht Regierungsvertreter sind,
-nach ihrer Ernennung zugehen zu lassen.
+und durch ihre Vermittlung den Delegierten, die nicht Regierungsvertreter sind, nach
+ihrer Ernennung zugehen zu lassen.
 2. Die Berichte über die einzelnen Gegenstände der Tagesordnung sind den Mitgliedern so zeitig zuzustellen, dass diese sie vor der Konferenz ausreichend prüfen
 können. Der Verwaltungsrat stellt für diesen Zweck Regeln auf.
 Art. 16
 1. Die Regierung eines jeden Mitglieds hat das Recht, gegen die Aufnahme eines
 oder mehrerer der vorgesehenen Gegenstände in die Tagesordnung der Konferenz
 Einspruch zu erheben. Der Einspruch ist in einer Denkschrift zu begründen, die an
-den Generaldirektor zu richten und von ihm den Mitgleidern der Organisation mitzuteilen ist.
+den Generaldirektor zu richten und von ihm den Mitgliedern der Organisation mitzuteilen ist.
 2. Die beanstandeten Gegenstände bleiben trotzdem auf der Tagesordnung, wenn
 die Konferenz mit einer Mehrheit von zwei Dritteln der von den anwesenden Delegierten abgegebenen Stimmen so beschliesst.
-3. Jede Frage, deren Prüfung die Konferenz ausserhalb des im vorigen Absatz vorgesehenen Verfahrens ebenfalls mit Zweidrittelsmehrheit beschliesst, ist auf die Tagesordnung der folgenden Tagung zu setzen.
+3. Jede Frage, deren Prüfung die Konferenz ausserhalb des im vorigen Absatz
+vorgesehenen Verfahrens ebenfalls mit Zweidrittelsmehrheit beschliesst, ist auf die
+Tagesordnung der folgenden Tagung zu setzen.
 Art. 17
-1. Die Konferenz wählt einen Präsidenten und drei Vizepräsidenten. Zu Vizepräsidenten ist je ein Regierungsvertreter, ein Vertreter der Arbeitgeber und ein Vertreter
-der Arbeitnehmer zu wählen. Die Konferenz stellt ihre Geschäftsordnung auf; sie
+1. Die Konferenz wählt einen Präsidenten und drei Vizepräsidenten. Zu Vizepräsidenten sind je ein Regierungsvertreter, ein Vertreter der Arbeitgeber und ein Vertreter der Arbeitnehmer zu wählen. Die Konferenz stellt ihre Geschäftsordnung auf; sie
 kann Ausschüsse einsetzen, die über alle von ihr als prüfungsbedürftig erachteten
 Fragen zu berichten haben.
-2. Die einfache Mehrheit der von den anwesenden Mitgliedern der Konferenz abgegebenen Stimmen ist entscheidend, es sei denn, dass eine grössere Mehrheit ausdrücklich durch andere Artikel dieser Verfassung oder durch ein Übereinkommen
-oder andere Rechtsnormen, die der Konferenz Befugnisse übertragen, oder durch die
-auf Grund des Artikels 13 angenommenen Vereinbarungen über Finanz- und Budgetfragen vorgesehen ist.
+2. Die einfache Mehrheit der von den anwesenden Mitgliedern der Konferenz
+abgegebenen Stimmen ist entscheidend, es sei denn, dass eine grössere Mehrheit
+ausdrücklich durch andere Artikel dieser Verfassung oder durch ein Übereinkommen oder andere Rechtsnormen, die der Konferenz Befugnisse übertragen, oder
+durch die auf Grund des Artikels 13 angenommenen Vereinbarungen über Finanzund Budgetfragen vorgesehen ist.
 3. Die Abstimmung ist ungültig, wenn die Zahl der abgegebenen Stimmen geringer
 ist als die Hälfte der an der Tagung der Konferenz teilnehmenden Delegierten.
+Art. 18
+Die Konferenz kann den von ihr eingesetzten Ausschüssen Sachverständige mit
+beratender, aber nicht beschliessender Stimme beigeben.
 
 9
 
@@ -391,19 +425,19 @@ ist als die Hälfte der an der Tagung der Konferenz teilnehmenden Delegierten.
 
 Internationale Organisation
 
-Art. 18
-Die Konferenz kann den von ihr eingesetzten Ausschüssen Sachverständige mit beratender, aber nicht beschliessender Stimme beigeben.
 Art. 19
 1. Erklärt sich die Konferenz für die Annahme von Anträgen, die einen Gegenstand
-der Tagesordnung betreffen, so hat sie zu bestimmen, ob diese Anträge die Form erhalten sollen a. eines internationalen Übereinkommens oder b. einer Empfehlung,
+der Tagesordnung betreffen, so hat sie zu bestimmen, ob diese Anträge die Form
+erhalten sollen a. eines internationalen Übereinkommens oder b. einer Empfehlung,
 wenn sich der behandelte Gegenstand nicht, oder unter einem bestimmten Gesichtspunkte nicht, für die sofortige Annahme eines Übereinkommens eignet.
 2. In beiden Fällen, zur Annahme sowohl eines Übereinkommens als auch einer
 Empfehlung, bedarf es in der Endabstimmung der Konferenz einer Mehrheit von
 zwei Dritteln der Stimmen der anwesenden Delegierten.
 3. Bei Aufstellung eines Übereinkommens oder einer Empfehlung von allgemeiner
-Geltung hat die Konferenz auf diejenigen Länder Rücksicht zu nehmen, in denen
-das Klima, die unvollkommene Entwicklung der wirtschaftlichen Organisation oder
-andere Sonderumstände die Verhältnisse der Wirtschaft wesentlich abweichend gestalten. Sie hat in solchen Fällen die Abänderungen vorzuschlagen, die sie angesichts der besonderen Verhältnisse dieser Länder für notwendig erachtet.
+Geltung hat die Konferenz auf diejenigen Länder Rücksicht zu nehmen, in denen das
+Klima, die unvollkommene Entwicklung der wirtschaftlichen Organisation oder
+andere Sonderumstände die Verhältnisse der Wirtschaft wesentlich abweichend
+gestalten. Sie hat in solchen Fällen die Abänderungen vorzuschlagen, die sie angesichts der besonderen Verhältnisse dieser Länder für notwendig erachtet.
 4. Zwei Ausfertigungen des Übereinkommens oder der Empfehlung werden vom
 Präsidenten der Konferenz und vom Generaldirektor unterzeichnet. Eine Ausfertigung wird im Archiv des Internationalen Arbeitsamtes hinterlegt, die andere dem
 Generalsekretär der Vereinigten Nationen eingehändigt. Der Generaldirektor übermittelt jedem Mitglied eine beglaubigte Abschrift des Übereinkommens oder der
@@ -419,9 +453,9 @@ Das Übereinkommen wird allen Mitgliedern im Hinblick auf seine Ratifikation mit
 b.
 
 Jedes Mitglied verpflichtet, sich, spätestens ein Jahr nach Schluss der Tagung der Konferenz (oder, wenn dies infolge aussergewöhnlicher Umstände
-innerhalb eines Jahres unmöglich sein sollte, sobald es angängig ist, aber
-unter keinen Umständen später als achtzehn Monate nach Schluss der Tagung der Konferenz) das Übereinkommen der zur Entscheidung berufenen
-Stelle oder den zur Entscheidung berufenen Stellen zum Zwecke der Verwirklichung durch die Gesetzgebung oder zwecks sonstiger Massnahmen zu
+innerhalb eines Jahres unmöglich sein sollte, sobald es angängig ist, aber unter keinen Umständen später als achtzehn Monate nach Schluss der Tagung
+der Konferenz) das Übereinkommen der zur Entscheidung berufenen Stelle
+oder den zur Entscheidung berufenen Stellen zum Zwecke der Verwirklichung durch die Gesetzgebung oder zwecks sonstiger Massnahmen zu
 unterbreiten.
 
 c.
@@ -433,23 +467,22 @@ den zur Entscheidung berufenen Stellen zu unterbreiten; dabei erteilen sie
 ihm alle Auskünfte über die Stelle oder die Stellen, die als zur Entscheidung
 berufen erachtet sind, und über deren Entscheidungen.
 
-Verfassung
-
-0.820.1
-
 d.
 
 Das Mitglied, das die Zustimmung der zur Entscheidung berufenen Stelle
-oder der zur Entscheidung berufenen Stellen erlangt hat, setzt den Generaldirektor von seiner förmlichen Ratifikation des Übereinkommens in Kenntnis und trifft die zur Durchführung der Bestimmungen des Übereinkommens
-erforderlichen Massnahmen.
+oder der zur Entscheidung berufenen Stellen erlangt hat, setzt den Generaldirektor von seiner förmlichen Ratifikation des Übereinkommens in Kenntnis
+und trifft die zur Durchführung der Bestimmungen des Übereinkommens erforderlichen Massnahmen.
+
+Verfassung
 
 e.
 
-Findet ein Übereinkommen nicht die Zustimmung der zur Entscheidung berufenen Stelle oder der zur Entscheidung berufenen Stellen, so hat das Mitglied keine weitere Verpflichtung; nur muss es in angemessenen Zeitabständen, wie der Verwaltungsrat entscheidet, dem Generaldirektor des Internationalen Arbeitsamtes Bericht erstatten über den Stand seiner Gesetzgebung
-und seine Praxis in der Frage, die den Gegenstand des Übereinkommens bildet, wobei anzugeben ist, in welchem Umfange den einzelnen Bestimmungen des Übereinkommens durch die Gesetzgebung, durch Verwaltungsanordnungen, durch Tarifverträge oder auf andere Weise Rechnung getragen
-worden ist oder Rechnung getragen werden soll, und die Schwierigkeiten
-darzulegen sind, welche die Ratifikation des Übereinkommens verhindern
-oder verzögern.
+0.820.1
+
+Findet ein Übereinkommen nicht die Zustimmung der zur Entscheidung berufenen Stelle oder der zur Entscheidung berufenen Stellen, so hat das Mitglied keine weitere Verpflichtung; nur muss es in angemessenen Zeitabständen, wie der Verwaltungsrat entscheidet, dem Generaldirektor des Internationalen Arbeitsamtes Bericht erstatten über den Stand seiner
+Gesetzgebung und seine Praxis in der Frage, die den Gegenstand des Übereinkommens bildet, wobei anzugeben ist, in welchem Umfange den einzelnen Bestimmungen des Übereinkommens durch die Gesetzgebung, durch
+Verwaltungsanordnungen, durch Tarifverträge oder auf andere Weise Rechnung getragen worden ist oder Rechnung getragen werden soll, und die
+Schwierigkeiten darzulegen sind, welche die Ratifikation des Übereinkommens verhindern oder verzögern.
 
 6. Für eine Empfehlung gelten die folgenden Bestimmungen:
 a.
@@ -460,11 +493,11 @@ Verwirklichung durch die Landesgesetzgebung oder auf andere Weise mitgeteilt.
 b.
 
 Jedes Mitglied verpflichtet sich, spätestens ein Jahr nach Schluss der Tagung
-der Konferenz (oder, wenn dies infolge aussergewöhnlicher Umstände innerhalb eines Jahres unmöglich sein sollte, sobald es angängig ist, aber unter
-keinen Umständen später als achtzehn Monate nach Schluss der Tagung der
-Konferenz) die Empfehlung der zur Entscheidung berufenen Stelle oder der
-zur Entscheidung berufenen Stellen zum Zwecke der Verwirklichung durch
-die Gesetzgebung oder zwecks sonstiger Massnahmen zu unterbreiten.
+der Konferenz (oder, wenn dies infolge aussergewöhnlicher Umstände
+innerhalb eines Jahres unmöglich sein sollte, sobald es angängig ist, aber unter keinen Umständen später als achtzehn Monate nach Schluss der Tagung
+der Konferenz) die Empfehlung der zur Entscheidung berufenen Stelle oder
+der zur Entscheidung berufenen Stellen zum Zwecke der Verwirklichung
+durch die Gesetzgebung oder zwecks sonstiger Massnahmen zu unterbreiten.
 
 c.
 
@@ -481,7 +514,16 @@ Stelle oder den zur Entscheidung berufenen Stellen zu unterbreiten, haben
 die Mitglieder keine weitere Verpflichtung; nur müssen sie in angemessenen
 Zeitabständen, wie der Verwaltungsrat entscheidet, dem Generaldirektor des
 Internationalen Arbeitsamtes Bericht erstatten über den Stand ihrer Gesetzgebung und ihre Praxis in der Frage, die den Gegenstand der Empfehlung
-bildet, wobei anzugeben ist, in welchem Umfange den einzelnen Bestimmungen der Empfehlung Rechnung getragen worden ist oder Rechnung getragen werden soll, und die Abänderungen dieser Bestimmungen zu bezeichnen sind, die sich als notwendig erwiesen haben oder als notwendig
+bildet, wobei anzugeben ist, in welchem Umfange den einzelnen Bestimmungen der Empfehlung Rechnung getragen worden ist oder Rechnung
+getragen werden soll, und die Abänderungen dieser Bestimmungen zu
+bezeichnen sind, die sich als notwendig erwiesen haben oder als notwendig
+erweisen können, um die Annahme oder Anwendung der Empfehlung zu
+ermöglichen.
+
+7. Handelt es sich um einen Bundesstaat, so gelten die folgenden Bestimmungen:
+a.
+
+Im Falle von Übereinkommen und Empfehlungen, für welche die Bundesregierung nach ihrem Verfassungssystem eine Bundesmassnahme für ange-
 
 11
 
@@ -489,21 +531,15 @@ bildet, wobei anzugeben ist, in welchem Umfange den einzelnen Bestimmungen der E
 
 Internationale Organisation
 
-erweisen können, um die Annahme oder Anwendung der Empfehlung zu
-ermöglichen.
-7. Handelt es sich um einen Bundesstaat, so gelten die folgenden Bestimmungen:
+bracht erachtet, sind die Verpflichtungen des Bundesstaates dieselben wie
+die Verpflichtungen der Mitglieder, die nicht Bundesstaaten sind.
+b.
 
 12
 
-a.
-
-Im Falle von Übereinkommen und Empfehlungen, für welche die Bundesregierung nach ihrem Verfassungssystem eine Bundesmassnahme für angebracht erachtet, sind die Verpflichtungen des Bundesstaates dieselben wie
-die Verpflichtungen der Mitglieder, die nicht Bundesstaaten sind.
-
-b.
-
-Im Falle von Übereinkommen und Empfehlungen, für welche die Bundesregierung nach dem geltenden Verfassungssystem eine Massnahme der Gliedstaaten, der Provinzen oder der Kantone für eher angebracht erachtet, hat
-diese Regierung:
+Im Falle von Übereinkommen und Empfehlungen, für welche die Bundesregierung nach dem geltenden Verfassungssystem eine Massnahme der
+Gliedstaaten, der Provinzen oder der Kantone für eher angebracht erachtet,
+hat diese Regierung:
 I. im Einklang mit ihrer Verfassung und den Verfassungen der von der
 Frage berührten Gliedstaaten, Provinzen oder Kantone wirksame Vereinbarungen zu treffen, damit diese Übereinkommen oder Empfehlungen spätestens achtzehn Monate nach Schluss der Tagung der Konferenz den berufenen Stellen des Bundes, der Gliedstaaten, der Provinzen
 oder der Kantone unterbreitet werden im Hinblick auf den Erlass von
@@ -517,21 +553,23 @@ unterbreiten, wobei sie ihm alle Auskünfte erteilt über die als zuständig
 erachteten Stellen und über deren Entscheidungen;
 IV. im Fall eines jeden dieser Übereinkommen, das sie nicht ratifiziert hat,
 in angemessenen Zeitabständen, wie der Verwaltungsrat entscheidet,
-dem Generaldirektor des Internationalen Arbeitsamtes Bericht zu erstatten über den Stand der Gesetzgebung und die Praxis des Bundes
-und seiner Gliedstaaten, der Provinzen oder Kantone in der Frage, die
-den Gegenstand des Übereinkommens bildet, wobei anzugeben ist, in
-welchem Umfange den einzelnen Bestimmungen des Übereinkommens
+dem Generaldirektor des Internationalen Arbeitsamtes Bericht zu erstatten über den Stand der Gesetzgebung und die Praxis des Bundes und
+seiner Gliedstaaten, der Provinzen oder Kantone in der Frage, die den
+Gegenstand des Übereinkommens bildet, wobei anzugeben ist, in welchem Umfange den einzelnen Bestimmungen des Übereinkommens
 durch die Gesetzgebung, durch Verwaltungsanordnungen, durch Tarifverträge oder auf andere Weise Rechnung getragen worden ist oder
 Rechnung getragen werden soll;
-V. im Falle einer jeden dieser Empfehlungen in angemessenen Zeitabständen, wie der Verwaltungsrat entscheidet, dem Generaldirektor des Internationalen Arbeitsamtes Bericht zu erstatten über den Stand der Gesetzgebung und die Praxis des Bundes und seiner Gliedstaaten, der
+V. im Falle einer jeden dieser Empfehlungen in angemessenen Zeitabständen, wie der Verwaltungsrat entscheidet, dem Generaldirektor des
+Internationalen Arbeitsamtes Bericht zu erstatten über den Stand der
+Gesetzgebung und die Praxis des Bundes und seiner Gliedstaaten, der
+Provinzen oder Kantone in der Frage, die den Gegenstand der Empfehlung bildet, wobei anzugeben ist, in welchem Umfange den einzelnen
+Bestimmungen der Empfehlung Rechnung getragen worden ist oder
+Rechnung getragen werden soll, und die Abänderungen dieser Bestimmungen zu bezeichnen sind, die sich als notwendig erwiesen haben
 
 Verfassung
 
 0.820.1
-
-Provinzen oder Kantone in der Frage, die den Gegenstand der Empfehlung bildet, wobei anzugeben ist, in welchem Umfange den einzelnen Bestimmungen der Empfehlung Rechnung getragen worden ist
-oder Rechnung getragen werden soll, und die Abänderungen dieser Bestimmungen zu bezeichnen sind, die sich als notwendig erwiesen haben
 oder als notwendig erweisen können, um die Annahme oder Anwendung der Empfehlung zu ermöglichen.
+
 8. In keinem Fall ist die Annahme eines Übereinkommens oder einer Empfehlung
 durch die Konferenz oder die Ratifikation eines Übereinkommens durch ein Mitglied so auszulegen, als würde dadurch ein Gesetz, ein Rechtsspruch, ein Brauch
 oder ein Abkommen berührt, die den beteiligten Arbeitnehmern günstigere als die in
@@ -542,31 +580,35 @@ Arbeitsamtes dem Generalsekretär der Vereinigten Nationen zu Eintragung nach de
 Bestimmungen des Artikels 102 der Charte der Vereinigten Nationen mitgeteilt,
 bindet aber nur die Mitglieder, die es ratifiziert haben.
 Art. 21
-1. Vereinigt ein Entwurf eines Übereinkommens in der endgültigen Gesamtabstimmung nicht die Mehrheit von zwei Dritteln der von den anwesenden Delegierten abgegebenen Stimmen auf sich, so steht es den Mitgliedern der ständigen Organisation, die dies wünschen, frei, ein Sonderübereinkommen mit dem gleichen Inhalte abzuschliessen.
+1. Vereinigt ein Entwurf eines Übereinkommens in der endgültigen Gesamtabstimmung nicht die Mehrheit von zwei Dritteln der von den anwesenden Delegierten
+abgegebenen Stimmen auf sich, so steht es den Mitgliedern der ständigen Organisation, die dies wünschen, frei, ein Sonderübereinkommen mit dem gleichen Inhalte
+abzuschliessen.
 2. Jedes so abgeschlossene Übereinkommen ist durch die beteiligten Regierungen
 dem Generaldirektor des Internationalen Arbeitsamtes und dem Generalsekretär der
 Vereinigten Nationen zur Eintragung nach Artikel 102 der Charte der Vereinigten
 Nationen mitzuteilen.
 Art. 22
-Jedes Mitglied verpflichtet sich, dem Internationalen Arbeitsamt jährlich einen Bericht über seine Massnahmen zur Durchführung der Übereinkommen, denen es beigetreten ist, vorzulegen. Die Form dieser Berichte bestimmt der Verwaltungsrat; sie
-müssen die von ihm geforderten Einzelheiten enthalten.
+Jedes Mitglied verpflichtet sich, dem Internationalen Arbeitsamt jährlich einen
+Bericht über seine Massnahmen zur Durchführung der Übereinkommen, denen es
+beigetreten ist, vorzulegen. Die Form dieser Berichte bestimmt der Verwaltungsrat;
+sie müssen die von ihm geforderten Einzelheiten enthalten.
 Art. 23
-1. Der Generaldirektor legt der nächstfolgenden Tagung der Konferenz einen zusammenfassenden Auszug aus den ihm von den Mitgliedern auf Grund der Artikel
-19 und 22 übermittelten Auskünfte und Berichte vor.
+1. Der Generaldirektor legt der nächstfolgenden Tagung der Konferenz einen
+zusammenfassenden Auszug aus den ihm von den Mitgliedern auf Grund der Artikel 19 und 22 übermittelten Auskünfte und Berichte vor.
 2. Jedes Mitglied stellt den für die Zwecke des Artikels 3 als massgebend anerkannten Verbänden eine Abschrift der dem Generaldirektor auf Grund der Artikel 19
 und 22 übermittelten Auskünfte und Berichte zu.
+Art. 24
+Richtet ein Berufsverband von Arbeitnehmern oder Arbeitgebern an das Internationale Arbeitsamt eine Beschwerde, dass ein Mitglied die Durchführung eines von ihm
 13
 
 0.820.1
 
 Internationale Organisation
 
-Art. 24
-Richtet ein Berufsverband von Arbeitnehmern oder Arbeitgebern an das Internationale Arbeitsamt eine Beschwerde, dass ein Mitglied die Durchführung eines von
-ihm angenommenen Übereinkommens nicht in befriedigender Weise sichergestellt
-habe, so kann der Verwaltungsrat sie der betreffenden Regierung übermitteln und
-diese Regierung einladen, sich in einer ihr geeignet erscheinenden Weise zur Sache
-zu äussern.
+angenommenen Übereinkommens nicht in befriedigender Weise sichergestellt habe,
+so kann der Verwaltungsrat sie der betreffenden Regierung übermitteln und diese
+Regierung einladen, sich in einer ihr geeignet erscheinenden Weise zur Sache zu
+äussern.
 Art. 25
 Geht von der betreffenden Regierung innerhalb angemessener Frist keine Erklärung
 ein, oder hält der Verwaltungsrat die erhaltene Erklärung nicht für befriedigend, so
@@ -574,11 +616,13 @@ hat er das Recht, die Beschwerde und gegebenenfalls die Antwort zu veröffentlic
 Art. 26
 1. Jedes Mitglied kann beim Internationalen Arbeitsamt Klage gegen ein anderes
 Mitglied einreichen, das nach seiner Ansicht die Durchführung eines von beiden
-Teilen gemäss den vorstehenden Artikeln ratifizierten Übereinkommens nicht in befriedigender Weise sicherstellt.
+Teilen gemäss den vorstehenden Artikeln ratifizierten Übereinkommens nicht in
+befriedigender Weise sicherstellt.
 2. Der Verwaltungsrat kann, wenn er es für angebracht hält, sich mit der Regierung,
 gegen die sich die Klage richtet, auf die in Artikel 23 bezeichnete Weise in Verbindung setzen, bevor er einen Untersuchungsausschuss nach dem weiter unten angegebenen Verfahren mit der Angelegenheit betraut.
 3. Hält es der Verwaltungsrat nicht für nötig, der betreffenden Regierung die Klage
-mitzuteilen, oder geht auf seine Mitteilung nicht binnen angemessener Frist eine befriedigende Antwort ein, so kann er einen Untersuchungsausschuss einsetzen, der
+mitzuteilen, oder geht auf seine Mitteilung nicht binnen angemessener Frist eine
+befriedigende Antwort ein, so kann er einen Untersuchungsausschuss einsetzen, der
 die strittige Frage zu prüfen und darüber zu berichten hat.
 4. Das gleiche Verfahren kann vom Verwaltungsrat entweder von Amts wegen oder
 auf Grund der Klage eines zur Konferenz abgeordneten Delegierten eingeschlagen
@@ -587,34 +631,35 @@ werden.
 vor den Verwaltungsrat, so hat die betreffende Regierung, falls sie nicht schon im
 Verwaltungsrate vertreten ist, das Recht, einen Beauftragten zur Teilnahme an den
 Beratungen des Verwaltungsrates in dieser Angelegenheit zu ernennen. Der für die
-Verhandlungen bestimmte Zeitpunkt ist der betreffenden Regierung rechtzeitig mitzuteilen.
+Verhandlungen bestimmte Zeitpunkt ist der betreffenden Regierung rechtzeitig
+mitzuteilen.
 Art. 27
 Wird nach Artikel 26 eine Klage vor einen Untersuchungsausschuss verwiesen, so
 ist jedes Mitglied verpflichtet, mag es unmittelbar an der Klage beteiligt sein oder
 nicht, dem Ausschuss zum Klagegegenstand alle Aufschlüsse zu geben, über die es
 verfügt.
-
+Art. 28
+Nach eingehender Prüfung der Klage verfasst der Untersuchungsausschuss einen
+Bericht, worin er seinen Befund über sämtliche Tatfragen niederlegt, die für den
 14
 
 Verfassung
 
 0.820.1
 
-Art. 28
-Nach eingehender Prüfung der Klage verfasst der Untersuchungsausschuss einen
-Bericht, worin er seinen Befund über sämtliche Tatfragen niederlegt, die für den
 Streitfall von Bedeutung sind. Auch soll er darin Massnahmen vorschlagen, deren
 Durchführung der Klage Rechnung tragen soll, unter Angabe einer Frist für diese
 Durchführung.
 Art. 29
-1. Der Generaldirektor des Internationalen Arbeitsamtes teilt den Bericht des Untersuchungsausschusses dem Verwaltungsrat und jeder an dem Streitfall beteiligten
-Regierung mit und veranlasst seine Veröffentlichung.
-2. Jede dieser Regierungen hat dem Generaldirektor des Internationalen Arbeitsamtes binnen drei Monaten mitzuteilen, ob sie die im Berichte des Ausschusses enthaltenen Vorschläge annimmt oder nicht, und falls sie diese nicht annimmt, ob sie
+1. Der Generaldirektor des Internationalen Arbeitsamtes teilt den Bericht des
+Untersuchungsausschusses dem Verwaltungsrat und jeder an dem Streitfall beteiligten Regierung mit und veranlasst seine Veröffentlichung.
+2. Jede dieser Regierungen hat dem Generaldirektor des Internationalen Arbeitsamtes binnen drei Monaten mitzuteilen, ob sie die im Berichte des Ausschusses
+enthaltenen Vorschläge annimmt oder nicht, und falls sie diese nicht annimmt, ob sie
 den Streitfall dem Internationalen Gerichtshof zu unterbreiten wünscht.
 Art. 30
-Ergreift ein Mitglied bezüglich eines Übereinkommens oder einer Empfehlung die
-in Artikel 19, Absatz 5 b, 6 b oder 7 b I, vorgesehenen Massnahmen nicht, so hat jedes andere Mitglied das Recht, den Verwaltungsrat anzurufen. Findet der Verwaltungsrat, dass das Mitglied die vorgesehenen Massnahmen nicht getroffen hat, so
-berichtet er darüber an die Konferenz.
+Ergreift ein Mitglied bezüglich eines Übereinkommens oder einer Empfehlung die in
+Artikel 19, Absatz 5 b, 6 b oder 7 b I, vorgesehenen Massnahmen nicht, so hat jedes
+andere Mitglied das Recht, den Verwaltungsrat anzurufen. Findet der Verwaltungsrat, dass das Mitglied die vorgesehenen Massnahmen nicht getroffen hat, so berichtet er darüber an die Konferenz.
 Art. 31
 Die Entscheidung des Internationalen Gerichtshofes über eine Klage oder eine ihm
 nach Artikel 29 unterbreitete Streitfrage ist endgültig.
@@ -622,39 +667,44 @@ Art. 32
 Der Befund und die etwaigen Vorschläge des Untersuchungsausschusses können
 vom Internationalen Gerichtshof bestätigt, abgeändert oder aufgehoben werden.
 Art. 33
-Befolgt ein Mitglied innerhalb der vorgeschriebenen Frist die im Berichte des Untersuchungsausschusses oder in der Entscheidung des Internationalen Gerichtshofes
-etwa enthaltenen Vorschläge nicht, so kann der Verwaltungsrat der Konferenz die
-ihm zur Sicherstellung der Ausführung dieser Vorschläge zweckmässig erscheinenden Massnahmen empfehlen.
+Befolgt ein Mitglied innerhalb der vorgeschriebenen Frist die im Berichte des
+Untersuchungsausschusses oder in der Entscheidung des Internationalen Gerichtshofes etwa enthaltenen Vorschläge nicht, so kann der Verwaltungsrat der Konferenz
+die ihm zur Sicherstellung der Ausführung dieser Vorschläge zweckmässig erscheinenden Massnahmen empfehlen.
 Art. 34
 Die schuldig befundene Regierung kann jederzeit den Verwaltungsrat davon in
 Kenntnis setzen, dass sie die nötigen Massnahmen getroffen hat, um entweder den
 Vorschlägen des Untersuchungsausschusses oder denen, die in der Entscheidung des
-15
+Internationalen Gerichtshofes niedergelegt sind, Folge zu leisten, und sie kann den
+Verwaltungsrat ersuchen, einen Untersuchungsausschuss zur Nachprüfung ihrer
+Angaben einsetzen zu lassen. In diesem Falle finden die Bestimmungen der Arti15
 
 0.820.1
 
 Internationale Organisation
 
-Internationalen Gerichtshofes niedergelegt sind, Folge zu leisten, und sie kann den
-Verwaltungsrat ersuchen, einen Untersuchungsausschuss zur Nachprüfung ihrer Angaben einsetzen zu lassen. In diesem Falle finden die Bestimmungen der Artikel 26,
-27, 28, 29, 30 und 31 Anwendung. Fällt der Bericht des Untersuchungsausschusses
-oder die Entscheidung des Internationalen Gerichtshofes zugunsten der schuldig
-befundenen Regierung aus, so hat der Verwaltungsrat unverzüglich die Einstellung
-der auf Grund des Artikels 33 getroffenen Massnahmen zu empfehlen.
+kel 26, 27, 28, 29, 30 und 31 Anwendung. Fällt der Bericht des Untersuchungsausschusses oder die Entscheidung des Internationalen Gerichtshofes zugunsten der
+schuldig befundenen Regierung aus, so hat der Verwaltungsrat unverzüglich die
+Einstellung der auf Grund des Artikels 33 getroffenen Massnahmen zu empfehlen.
 
 Kapitel III
 Allgemeine Vorschriften
 Art. 35
 1. Die Mitglieder verpflichten sich, die von ihnen ratifizierten Übereinkommen,
-entsprechend den Bestimmungen dieser Verfassung, auf die ausserhalb des Mutterlandes gelegenen Gebiete, deren internationale Beziehungen sie wahrnehmen, anzuwenden, einschliesslich aller Gebiete unter Treuhänderschaft, deren Verwaltung ihnen übertragen ist, es sei denn, dass die in dem Übereinkommen behandelten Fragen
-in den Zuständigkeitsbereich der Behörden des Gebietes fallen oder dass das Übereinkommen auf die örtlichen Verhältnisse unanwendbar ist, sowie vorbehältlich der
-für die Anpassung der Übereinkommen an die örtlichen Verhältnisse etwa notwendigen Abänderungen.
+entsprechend den Bestimmungen dieser Verfassung, auf die ausserhalb des Mutterlandes gelegenen Gebiete, deren internationale Beziehungen sie wahrnehmen,
+anzuwenden, einschliesslich aller Gebiete unter Treuhänderschaft, deren Verwaltung
+ihnen übertragen ist, es sei denn, dass die in dem Übereinkommen behandelten
+Fragen in den Zuständigkeitsbereich der Behörden des Gebietes fallen oder dass das
+Übereinkommen auf die örtlichen Verhältnisse unanwendbar ist, sowie vorbehältlich
+der für die Anpassung der Übereinkommen an die örtlichen Verhältnisse etwa notwendigen Abänderungen.
 2. Jedes Mitglied, das ein Übereinkommen ratifiziert, hat sobald wie möglich nach
 der Ratifikation dem Generaldirektor des Internationalen Arbeitsamtes eine Erklärung zu übermitteln, die angibt, wie weit es sich für die anderen als die nachstehend
 in den Absätzen 4 und 5 behandelten Gebiete verpflichtet, die Bestimmungen des
 Übereinkommens anzuwenden, und die alle in dem Übereinkommen vorgeschriebenen Angaben enthält.
-3. Jedes Mitglied, das auf Grund des vorausgehenden Absatzes eine Erklärung abgegeben hat, kann in gewissen Zeitabständen, entsprechend den Bestimmungen des
-Übereinkommens, eine neue Erklärung abgeben, die den Inhalt jeder früheren Erklärung abändert und Aufschluss über die Lage der im vorausgehenden Absatz bezeichneten Gebiete gibt.
+3. Jedes Mitglied, das auf Grund des vorausgehenden Absatzes eine Erklärung
+abgegeben hat, kann in gewissen Zeitabständen, entsprechend den Bestimmungen
+des Übereinkommens, eine neue Erklärung abgeben, die den Inhalt jeder früheren
+Erklärung abändert und Aufschluss über die Lage der im vorausgehenden Absatz
+bezeichneten Gebiete gibt.
 4. Fallen die in dem Übereinkommen behandelten Fragen in den Zuständigkeitsbereich der Behörden eines ausserhalb des Mutterlandes gelegenen Gebietes, so hat
 das für die internationalen Beziehungen dieses Gebietes verantwortliche Mitglied
 das Übereinkommen sobald wie möglich der Regierung dieses Gebietes mitzuteilen,
@@ -663,34 +713,39 @@ Mitglied im Einvernehmen mit der Regierung dieses Gebietes dem Generaldirektor
 des Internationalen Arbeitsamtes eine Erklärung abgeben, durch die es die Verpflichtungen aus dem Übereinkommen im Namen dieses Gebietes übernimmt.
 5. Eine Erklärung, die Verpflichtungen aus einem Übereinkommen zu übernehmen,
 kann dem Generaldirektor des Internationalen Arbeitsamtes abgegeben werden:
-a.
 
 16
+
+a.
 
 von zwei oder mehr Mitgliedern der Organisation für ein ihrer gemeinsamen
 Hoheit unterstelltes Gebiet;
 
-Verfassung
-
 b.
+
+von jeder internationalen Behörde, die auf Grund der Bestimmungen der
+Charte der Vereinigten Nationen oder einer anderen für ein bestimmtes Ge-
+
+Verfassung
 
 0.820.1
 
-von jeder internationalen Behörde, die auf Grund der Bestimmungen der
-Charte der Vereinigten Nationen oder einer anderen für ein bestimmtes Gebiet geltenden Bestimmung für die Verwaltung dieses Gebietes verantwortlich ist.
-
+biet geltenden Bestimmung für die Verwaltung dieses Gebietes verantwortlich ist.
 6. Mit der Übernahme der Verpflichtungen aus einem Übereinkommen nach den
-Absätzen 4 und 5 sind die sich aus den Bestimmungen des Übereinkommens ergebenden Verpflichtungen sowie die nach den Bestimmungen der Verfassung der Organisation für die ratifizierten Übereinkommen geltenden Verpflichtungen im Namen des in Betracht stehenden Gebietes zu übernehmen. Jede Erklärung, eine solche
-Verpflichtung einzugehen, kann die Abänderungen bezeichnen, die notwendig sind,
-um das Übereinkommen den örtlichen Verhältnissen anzupassen.
+Absätzen 4 und 5 sind die sich aus den Bestimmungen des Übereinkommens ergebenden Verpflichtungen sowie die nach den Bestimmungen der Verfassung der
+Organisation für die ratifizierten Übereinkommen geltenden Verpflichtungen im
+Namen des in Betracht stehenden Gebietes zu übernehmen. Jede Erklärung, eine
+solche Verpflichtung einzugehen, kann die Abänderungen bezeichnen, die notwendig sind, um das Übereinkommen den örtlichen Verhältnissen anzupassen.
 7. Jedes Mitglied und jede internationale Behörde, die eine Erklärung auf Grund der
 Absätze 4 und 5 dieses Artikels abgegeben haben, können in gewissen Zeitabständen, entsprechend den Bestimmungen des Übereinkommens, eine neue Erklärung
 abgeben, die den Inhalt jeder früheren Erklärung abändert oder die Übernahme der
-Verpflichtungen aus dem Übereinkommen im Namen des in Betracht stehenden Gebietes kündigt.
+Verpflichtungen aus dem Übereinkommen im Namen des in Betracht stehenden
+Gebietes kündigt.
 8. Werden die Verpflichtungen aus einem Übereinkommen nicht im Namen eines
 unter Absatz 4 oder Absatz 5 dieses Artikels fallenden Gebietes übernommen, so ist
 von dem Mitglied, den Mitgliedern oder der internationalen Behörde dem Generaldirektor des Internationalen Arbeitsamtes Bericht zu erstatten über die Gesetzgebung
-und die Praxis dieses Gebietes in den im Übereinkommen behandelten Fragen, wobei anzugeben ist, in welchem Umfang durch die Gesetzgebung, durch Verwaltungsordnungen, durch Tarifverträge oder auf andere Weise den einzelnen Bestimmungen des Übereinkommens Rechnung getragen worden ist oder Rechnung getragen werden soll, und die Schwierigkeiten darzulegen sind, welche die Ratifikation
+und die Praxis dieses Gebietes in den im Übereinkommen behandelten Fragen,
+wobei anzugeben ist, in welchem Umfang durch die Gesetzgebung, durch Verwaltungsordnungen, durch Tarifverträge oder auf andere Weise den einzelnen Bestimmungen des Übereinkommens Rechnung getragen worden ist oder Rechnung getragen werden soll, und die Schwierigkeiten darzulegen sind, welche die Ratifikation
 des Übereinkommens verhindern oder verzögern.
 Art. 36
 Abänderungen an dieser Verfassung, die von der Konferenz mit einer Mehrheit von
@@ -702,6 +757,7 @@ Art. 37
 1. Alle Streitfragen und Schwierigkeiten in der Auslegung dieser Verfassung und
 der späteren von den Mitgliedern auf Grund dieser Verfassung abgeschlossenen
 Übereinkommen unterliegen der Entscheidung des Internationalen Gerichtshofes.
+2. Ungeachtet der Bestimmungen des Absatzes 1 dieses Artikels kann der Verwaltungsrat Regeln aufstellen und der Konferenz zur Genehmigung vorlegen für die
 14
 
 Zahl gemäss Art. 1 der Urkunde über die Abänderung der Verfassung der Internationalen
@@ -714,10 +770,11 @@ Arbeitsorganisation vom 25. Juni 1953, in Kraft getreten für die Schweiz am 25.
 
 Internationale Organisation
 
-2. Ungeachtet der Bestimmungen des Absatzes 1 dieses Artikels kann der Verwaltungsrat Regeln aufstellen und der Konferenz zur Genehmigung vorlegen für die
 Schaffung eines Gerichtes zur raschen Erledigung jeder sich bei der Auslegung eines
-Übereinkommens ergebenden Frage oder Schwierigkeit, die dem Gericht vom Verwaltungsrat oder nach den Bestimmungen dieses Übereinkommens unterbreitet werden kann. Jedes auf Grund dieses Artikels geschaffene Gericht ist an alle rechtswirksamen Urteile und Rechtsgutachten des Internationalen Gerichtshofes gebunden. Jeder von einem solchen Gericht gefällte Spruch ist den Mitgliedern der Organisation
-bekanntzugeben und jede Stellungnahme der Mitglieder zu dem Spruch der Konferenz vorzulegen.
+Übereinkommens ergebenden Frage oder Schwierigkeit, die dem Gericht vom
+Verwaltungsrat oder nach den Bestimmungen dieses Übereinkommens unterbreitet
+werden kann. Jedes auf Grund dieses Artikels geschaffene Gericht ist an alle rechtswirksamen Urteile und Rechtsgutachten des Internationalen Gerichtshofes gebunden. Jeder von einem solchen Gericht gefällte Spruch ist den Mitgliedern der Organisation bekanntzugeben und jede Stellungnahme der Mitglieder zu dem Spruch der
+Konferenz vorzulegen.
 Art. 38
 1. Die Internationale Arbeitsorganisation kann die regionalen Konferenzen einberufen und die regionalen Ämter schaffen, die ihr für die Verwirklichung ihrer Ziele
 und Zwecke nützlich erscheinen.
@@ -745,15 +802,17 @@ Art. 40
 1. Die Internationale Arbeitsorganisation geniesst auf dem Gebiet eines jeden ihrer
 Mitglieder die Vorrechte und Immunitäten, die zur Erreichung ihrer Ziele notwendig
 sind.
-2. Die zur Konferenz abgeordneten Delegierten, die Mitglieder des Verwaltungsrates sowie der Generaldirektor und die Beamten des Internationalen Arbeitsamtes geniessen ebenfalls die Vorrechte und Immunitäten, deren sie zu einer völlig unabhängigen Ausübung ihrer Amtsobliegenheiten in Verbindung mit der Organisation bedürfen.
+2. Die zur Konferenz abgeordneten Delegierten, die Mitglieder des Verwaltungsrates sowie der Generaldirektor und die Beamten des Internationalen Arbeitsamtes
+geniessen ebenfalls die Vorrechte und Immunitäten, deren sie zu einer völlig unabhängigen Ausübung ihrer Amtsobliegenheiten in Verbindung mit der Organisation
+bedürfen.
 3. Die nähere Regelung dieser Vorrechte und dieser Immunitäten wird den Gegenstand eines Sonderabkommens bilden, das von der Organisation im Hinblick auf
 dessen Annahme durch die Mitgliedstaaten vorzubereiten ist.
+
 18
 
 Verfassung
 
 0.820.1
-
 Beilage
 
 Erklärung über die Ziele und Zwecke
@@ -762,7 +821,7 @@ Die Allgemeine Konferenz der Internationalen Arbeitsorganisation, die in Philade
 vorliegende Erklärung an über die Ziele und Zwecke der Internationalen Arbeitsorganisation und über die Grundsätze, von denen sich die Politik ihrer Mitglieder
 sollte leiten lassen.
 I
-Die Konferenz bekennt sich aufs neue zu den hauptsächlichen Grundsätzen, auf die
+Die Konferenz bekennt sich aufs Neue zu den hauptsächlichen Grundsätzen, auf die
 sich die Organisation stützt. Sie lauten:
 a.
 
@@ -782,16 +841,19 @@ d.
 Der Kampf gegen die Not ist unermüdlich und mit dem Einsatz aller Kräfte
 zu führen, sowohl innerhalb jeder einzelnen Nation als auch international
 durch ständige gemeinschaftliche Bemühungen, wobei die Vertreter der Arbeitnehmer und der Arbeitgeber in gleichberechtigter Zusammenarbeit mit
-den Vertretern der Regierungen an freien Aussprachen und demokratisch
-gefassten Beschlüssen zur Förderung des allgemeinen Wohls teilnehmen.
+den Vertretern der Regierungen an freien Aussprachen und demokratisch gefassten Beschlüssen zur Förderung des allgemeinen Wohls teilnehmen.
 
 II
 Die Konferenz ist davon überzeugt, dass die Erfahrung die Richtigkeit der in der
-Verfassung der Internationalen Arbeitsorganisation enthaltenen Erklärung voll erwiesen hat, wonach ein dauerhafter Friede nur auf der Grundlage der sozialen Gerechtigkeit errichtet werden kann, und bestätigt deshalb:
+Verfassung der Internationalen Arbeitsorganisation enthaltenen Erklärung voll
+erwiesen hat, wonach ein dauerhafter Friede nur auf der Grundlage der sozialen
+Gerechtigkeit errichtet werden kann, und bestätigt deshalb:
 a.
 
-Alle Menschen, ohne Ansehen ihrer Rasse, ihres Glaubens oder ihres Geschlechtes, haben das Recht, an ihrem materiellen Fortschritt und ihrer geistigen Entwicklung in Freiheit und Würde, wirtschaftlich gesichert und unter
-gleichen Erfolgsmöglichkeiten zu arbeiten.
+Alle Menschen, ohne Ansehen ihrer Rasse, ihres Glaubens oder ihres
+Geschlechtes, haben das Recht, an ihrem materiellen Fortschritt und ihrer
+geistigen Entwicklung in Freiheit und Würde, wirtschaftlich gesichert und
+unter gleichen Erfolgsmöglichkeiten zu arbeiten.
 
 b.
 
@@ -801,8 +863,9 @@ aller nationalen und internationalen Politik sein.
 c.
 
 Alle nationalen und internationalen Aktionsprogramme und Massnahmen,
-hauptsächlich auf wirtschaftlichem und finanziellem Gebiet, sind unter diesem Gesichtspunkte zu beurteilen und nur so weit gutzuheissen, wie sie geeignet erscheinen, die Erreichung dieses hauptsächlichen Zweckes zu begünstigen, nicht aber zu hemmen.
-
+hauptsächlich auf wirtschaftlichem und finanziellem Gebiet, sind unter diesem Gesichtspunkte zu beurteilen und nur so weit gutzuheissen, wie sie
+geeignet erscheinen, die Erreichung dieses hauptsächlichen Zweckes zu
+begünstigen, nicht aber zu hemmen.
 19
 
 0.820.1
@@ -817,7 +880,8 @@ im Lichte dieses hauptsächlichen Zweckes zu prüfen und zu erwägen.
 
 e.
 
-Bei Erfüllung der ihr anvertrauten Aufgaben kann die Internationale Arbeitsorganisation, nachdem sie alle massgebenden wirtschaftlichen und finanziellen Umstände berücksichtigt hat, in ihre Beschlüsse und Empfehlungen alle ihr angemessen erscheinenden Bestimmungen aufnehmen.
+Bei Erfüllung der ihr anvertrauten Aufgaben kann die Internationale
+Arbeitsorganisation, nachdem sie alle massgebenden wirtschaftlichen und finanziellen Umstände berücksichtigt hat, in ihre Beschlüsse und Empfehlungen alle ihr angemessen erscheinenden Bestimmungen aufnehmen.
 
 III
 Die Konferenz anerkennt die feierliche Verpflichtung der Internationalen Arbeitsorganisation, bei den verschiedenen Nationen der Erde die Verwirklichung von Programmen mit folgenden Zwecksetzungen zu unterstützen:
@@ -830,8 +894,7 @@ Vollbeschäftigung und Verbesserung der Lebenshaltung;
 
 b.
 
-Beschäftigung der Arbeitnehmer mit einer Tätigkeit, die ihnen die Genugtuung bietet, ihre Fähigkeiten und Kenntnisse in vollem Umfang anzuwenden
-und am besten zum allgemeinen Wohl beitragen zu können;
+Beschäftigung der Arbeitnehmer mit einer Tätigkeit, die ihnen die Genugtuung bietet, ihre Fähigkeiten und Kenntnisse in vollem Umfang anzuwenden und am besten zum allgemeinen Wohl beitragen zu können;
 
 c.
 
@@ -844,12 +907,12 @@ d.
 
 eine Regelung der Löhne und des Arbeitsverdienstes, der Arbeitszeit und der
 übrigen Arbeitsbedingungen, die jedermann einen gerechten Anteil an den
-Früchten des Fortschrittes und allen Arbeitnehmern, die eines solchen
-Schutzes bedürfen, den lebensnotwendigen Mindestlohn sichert;
+Früchten des Fortschrittes und allen Arbeitnehmern, die eines solchen Schutzes bedürfen, den lebensnotwendigen Mindestlohn sichert;
 
 e.
 
-wirksame Anerkennung des Rechts zu Kollektivverhandlungen, Zusammenarbeit zwischen Arbeitgebern und Arbeitnehmern zum Zwecke fortwährender Verbesserung der Organisation der Gütererzeugung und Zusammenwirken von Arbeitnehmern und Arbeitgebern bei der Vorbereitung und Durchführung der Sozial- und Wirtschaftspolitik;
+wirksame Anerkennung des Rechts zu Kollektivverhandlungen, Zusammenarbeit zwischen Arbeitgebern und Arbeitnehmern zum Zwecke fortwährender Verbesserung der Organisation der Gütererzeugung und Zusammenwirken von Arbeitnehmern und Arbeitgebern bei der Vorbereitung
+und Durchführung der Sozial- und Wirtschaftspolitik;
 
 f.
 
@@ -885,13 +948,17 @@ ernstliche Wirtschaftsschwankungen zu verhüten, die wirtschaftliche und soziale
 Entwicklung der noch wenig erschlossenen Gebiete herbeizuführen, eine Festigung
 der Weltpreise von Rohstoffen und Waren zu gewährleisten und einen ständigen,
 ausgedehnten Welthandel zu fördern. Die Konferenz sichert deshalb die vollständige
-Mitarbeit der Internationalen Arbeitsorganisation allen internationalen Einrichtungen zu, denen ein Teil der Verantwortung bei dieser gossen Aufgabe wie auch bei
-der Hebung des Gesundheits- und Bildungsstandes sowie der Wohlfahrt aller Völker
+Mitarbeit der Internationalen Arbeitsorganisation allen internationalen Einrichtungen
+zu, denen ein Teil der Verantwortung bei dieser gossen Aufgabe wie auch bei der
+Hebung des Gesundheits- und Bildungsstandes sowie der Wohlfahrt aller Völker
 anvertraut wird.
 V
 Die Konferenz bestätigt, dass die in dieser Erklärung verkündeten Grundsätze auf
 alle Völker der Erde voll anwendbar sind und dass, wenn auch in der Art, wie dies
-geschieht, das Mass der sozialen und wirtschaftlichen Entwicklung jedes Volk gebührend berücksichtigt werden muss, ihre fortschreitende Anwendung auf die Völker, die noch abhängig sind, ebenso wie auf diejenigen, die den Zustand der Selbstverwaltung erreicht haben, für die gesamte Kulturwelt von Bedeutung ist.
+geschieht, das Mass der sozialen und wirtschaftlichen Entwicklung jedes Volk
+gebührend berücksichtigt werden muss, ihre fortschreitende Anwendung auf die
+Völker, die noch abhängig sind, ebenso wie auf diejenigen, die den Zustand der
+Selbstverwaltung erreicht haben, für die gesamte Kulturwelt von Bedeutung ist.
 Der vorausgehende Text bildet die authentische Fassung der Urkunde von 1946 über
 die Abänderung der Verfassung der Internationalen Arbeitsorganisation, welche die
 Allgemeine Konferenz der Internationalen Arbeitsorganisation am 9. Oktober 1946
@@ -913,7 +980,7 @@ Edward Phelan
 
 Internationale Organisation
 
-Liste der Mitglieder der Organisation am 3. Dezember 2001
+Liste der Mitglieder der Organisation am 9. Mai 201215
 Mitglied seit
 
 Afghanistan
@@ -956,11 +1023,8 @@ Dominikanische Republik
 Ekuador
 El Salvador
 Eritrea
-Estland
-Fidschi
-Finnland
-Frankreich
-Gabun
+15
+
 22
 
 1934
@@ -1003,11 +1067,10 @@ Gabun
 1934
 1920 bis 1939 und seit 1948
 1993
-1992
-1974
-1920
-1919
-1960
+
+AS 1973 1623, 1976 1526, 1981 1240, 1985 280, 2002 474 und 2012 3049.
+Eine aktualisierte Fassung der Mitgliederliste findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 0.820.1
 
@@ -1015,6 +1078,11 @@ Verfassung
 
 Mitglied seit
 
+Estland
+Fidschi
+Finnland
+Frankreich
+Gabun
 Gambia
 Georgien
 Ghana
@@ -1038,7 +1106,6 @@ Jamaika
 Japan
 Jemen
 Jordanien
-Jugoslawien
 Kambodscha
 Kamerun
 Kanada
@@ -1057,11 +1124,12 @@ Kroatien
 Kuba
 Kuwait
 Laos
-Lesotho
-Lettland
-Libanon
-Liberia
 
+1992
+1974
+1920
+1919
+1960
 1995
 1993
 1957
@@ -1085,7 +1153,6 @@ Liberia
 1919 bis 1940 und seit 1951
 1965
 1956
-1919 bis 1949 und seit 1951
 1969
 1960
 1919
@@ -1104,10 +1171,6 @@ Liberia
 1919
 1961
 1964
-1966 bis 1971 und seit 1980
-1991
-1948
-1919
 23
 
 0.820.1
@@ -1116,21 +1179,28 @@ Internationale Organisation
 
 Mitglied seit
 
+Lesotho
+Lettland
+Libanon
+Liberia
 Libyen
 Litauen
 Luxemburg
 Madagaskar
 Malawi
 Malaysia
+Malediven
 Mali
 Malta
 Marokko
+Marshallinseln
 Mauretanien
 Mauritius
 Mazedonien
 Mexiko
-Moldova
+Moldau
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -1155,30 +1225,30 @@ Ruanda
 Rumänien
 Russland
 Salomon-Inseln
-Sambia
-San Marino
-Sao Tomé und Principe
-Saudi-Arabien
-Schweden
-Schweiz
-Senegal
 24
 
+1966 bis 1971 und seit 1980
+1991
+1948
+1919
 1952
 1991
 1920
 1960
 1965
 1957
+15. Mai 2009
 1960
 1965
 1956
+3. Juli 2007
 1961
 1969
 1993
 1931
 1992
 1968
+14. Juli 2006
 1976
 1948
 1978
@@ -1203,13 +1273,6 @@ Senegal
 1919 bis 1942 und seit 1956
 1934 bis 1940 und seit 1954
 1984
-1964
-1982
-1982
-1976
-1919
-1920
-1960
 
 0.820.1
 
@@ -1217,6 +1280,15 @@ Verfassung
 
 Mitglied seit
 
+Sambia
+Samoa
+San Marino
+Sao Tomé und Principe
+Saudi-Arabien
+Schweden
+Schweiz
+Senegal
+Serbien
 Seychellen
 Sierra Leone
 Simbabwe
@@ -1237,6 +1309,7 @@ Syrien
 Tadschikistan
 Tansania
 Thailand
+Timor-Leste
 Togo
 Trinidad und Tobago
 Tschad
@@ -1244,19 +1317,25 @@ Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
+Tuvalu
 Uganda
 Ukraine
 Ungarn
 Uruguay
 Usbekistan
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich
-Vietnam
-Zentralafrikanische Republik
-Zypern
 
+1964
+11. März 2005
+1982
+1982
+1976
+1919
+1920
+1960
+1919 bis 1949 und seit 1951
 1977
 1961
 1980
@@ -1277,6 +1356,7 @@ Zypern
 1993
 1962
 1919
+19. August 2003
 1960
 1963
 1960
@@ -1284,23 +1364,33 @@ Zypern
 1956
 1932
 1993
+27. Mai 2008
 1963
 1954
 1922
 1919
 1992
+22. Mai 2003
 1920 bis 1957 und seit 1958
 1972
+25
+
+0.820.1
+
+Internationale Organisation
+
+Mitglied seit
+
+Vereinigte Staaten
+Vereinigtes Königreich
+Vietnam
+Zentralafrikanische Republik
+Zypern
+
+26
+
 1934 bis 1977 und seit 1980
 1919
 1950 bis 1985 und seit 1992
 1960
 1960
-
-25
-
-0.820.1
-
-26
-
-Internationale Organisation

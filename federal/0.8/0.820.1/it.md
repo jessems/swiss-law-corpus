@@ -4,25 +4,24 @@ sr: "0.820.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1948/915_891_861"
 title: "Costituzione dell'Organizzazione internazionale del Lavoro del 28 giugno 1919"
 lang: "it"
-version: "2001-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/915_891_861/20011203/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-915_891_861-20011203-it-pdf-a.pdf"
+version: "2012-05-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1948/915_891_861/20120509/it/pdf-a/fedlex-data-admin-ch-eli-cc-1948-915_891_861-20120509-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Traduzione1
 
-Costituzione
-dell’Organizzazione internazionale del lavoro
-
 0.820.1
 
+Costituzione
+dell’Organizzazione internazionale del lavoro
 (Nuovo testo giusta l’Istrumento per l’emendamento della Costituzione
 dell’Organizzazione Internazionale del Lavoro del 9 ottobre 1946)
 Firmato a Montréal il 9 ottobre 1946
 Approvato dall’Assemblea federale il 26 marzo 19472
 Entrata in vigore il 20 aprile 1948
 
-(Stato 2 aprile 2002)
+(Stato 9 maggio 2012)
 
 Preambolo
 Considerando che una pace universale e durevole può essere fondata soltanto sulla
@@ -45,9 +44,10 @@ Le Alte Parti Contraenti, mosse da sentimenti di giustizia e di umanità, e dal 
 enunciati nel preambolo, approvano la presente Costituzione dell’Organizzazione
 internazionale del Lavoro:
 
-RU 1948 861; FF 1947 I 665 ediz. ted. 1947 I661 ediz. franc.
+RU 1948 861; FF 1947 I 665 ediz. ted. 1947 I 661 ediz. franc.
 1
-Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
+Raccolta.
 2
 RU 1948 859
 
@@ -55,18 +55,21 @@ RU 1948 859
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
 Capo I
 Organizzazione
 Art. 1
-1. È istituita un’organizzazione permanente per promuovere l’attuazione del programma esposto nel preambolo della presente Costituzione e nella Dichiarazione sugli scopi dell’Organizzazione internazionale del Lavoro, adottata a Filadelfia il
+1. È istituita un’organizzazione permanente per promuovere l’attuazione del programma esposto nel preambolo della presente Costituzione e nella Dichiarazione
+sugli scopi dell’Organizzazione internazionale del Lavoro, adottata a Filadelfia il
 10 maggio 1944, il testo della quale si trova allegato alla presente Costituzione.
 2. Membri dell’Organizzazione internazionale del Lavoro sono gli Stati che erano
 Membri dell’Organizzazione il 1o novembre 1945 e tutti gli altri Stati che lo diventeranno conformemente alle disposizioni dei paragrafi 3 e 4 del presente articolo.
 3. Qualsiasi Membro originario delle Nazioni Unite e qualsiasi Stato ammesso in
-qualità di membro delle Nazioni Unite con decisione dell’Assemblea generale, conformemente alle disposizioni della Carta può diventare Membro dell’Organizzazione
-internazionale del Lavoro comunicando al Direttore generale dell’Ufficio Internazionale del Lavoro la sua accettazione formale degli obblighi derivanti dalla Costituzione dell’Organizzazione internazionale del Lavoro.
+qualità di membro delle Nazioni Unite con decisione dell’Assemblea generale,
+conformemente alle disposizioni della Carta può diventare Membro dell’Organizzazione internazionale del Lavoro comunicando al Direttore generale dell’Ufficio
+Internazionale del Lavoro la sua accettazione formale degli obblighi derivanti dalla
+Costituzione dell’Organizzazione internazionale del Lavoro.
 4. La Conferenza generale dell’Organizzazione internazionale del Lavoro può parimente ammettere dei Membri nell’Organizzazione a maggioranza dei due terzi dei
 delegati presenti alla sessione, compresi i due terzi dei delegati governativi presenti
 e volanti. Questa ammissione diventerà effettiva quando il governo del nuovo Membro avrà comunicato al Direttore dell’Ufficio internazionale del Lavoro la sua accettazione formale degli obblighi derivanti dalla Costituzione dell’Organizzazione.
@@ -103,8 +106,9 @@ Tutela dei lavoratori
 
 Art. 3
 1. La Conferenza generale si riunisce ogni volta che sia necessario e almeno una
-volta l’anno. È composta di quattro rappresentanti per ciascuno dei Membri; due saranno delegati del governo e gli altri due rappresenteranno, rispettivamente, i datori
-di lavoro e i lavoratori che appartengono a ciascuno dei Membri.
+volta l’anno. È composta di quattro rappresentanti per ciascuno dei Membri; due
+saranno delegati del governo e gli altri due rappresenteranno, rispettivamente, i
+datori di lavoro e i lavoratori che appartengono a ciascuno dei Membri.
 2. Ogni delegato può essere accompagnato da consiglieri tecnici, in numero non
 maggiore di due per ogni argomento iscritto all’ordine del giorno della sessione.
 Quando devono essere esaminate questioni che interessano specialmente le donne,
@@ -117,8 +121,7 @@ persone da esso nominate rappresentanti di siffatto territorio per certe questio
 
 b)
 
-persone da esso designate per assistere i suoi delegati quando si tratta di
-questioni che concernono territori che non si governano da sè.
+persone da esso designate per assistere i suoi delegati quando si tratta di questioni che concernono territori che non si governano da sè.
 
 4. Se il territorio si trova sotto l’autorità congiunta di due o più Membri, potranno
 essere designate persone per assistere i delegati di questi Membri.
@@ -127,8 +130,8 @@ sia dei datori di lavoro, sia dei lavoratori del rispettivo paese.
 6. I consiglieri tecnici possono prendere la parola soltanto a richiesta del delegato al
 quale sono aggiunti e con la speciale autorizzazione del Presidente della Conferenza;
 non possono prendere parte alle votazioni.
-7. Un delegato, rivolgendosi per iscritto al Presidente, può designare come suo supplente uno dei suoi consiglieri tecnici e questi potrà prendere parte, in tale qualità,
-alle discussioni ed alle votazioni.
+7. Un delegato, rivolgendosi per iscritto al Presidente, può designare come suo
+supplente uno dei suoi consiglieri tecnici e questi potrà prendere parte, in tale qualità, alle discussioni ed alle votazioni.
 8. I nomi dei delegati e dei loro consiglieri tecnici saranno comunicati all’Ufficio
 internazionale del Lavoro a cura del governo di ciascuno dei Membri.
 9. Le credenziali dei delegati e dei loro consiglieri tecnici sono soggette a verifica
@@ -139,16 +142,18 @@ Art. 4
 1. Ogni delegato ha diritto di votare individualmente su tutte le questioni sottoposte
 alle deliberazioni della Conferenza.
 2. Qualora uno dei Membri non avesse designato uno dei delegati non governativi
-cui ha diritto, l’altro delegato non governativo avrà facoltà di prendere parte alle discussioni della Conferenza, ma non di votare.
+cui ha diritto, l’altro delegato non governativo avrà facoltà di prendere parte alle
+discussioni della Conferenza, ma non di votare.
 
 3
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
 3. Qualora la Conferenza, in virtù dei poteri ad essa attribuiti dall’art. 3, rifiutasse di
-ammettere un delegato di uno dei Membri, si applicheranno le disposizioni del presente articolo come se quel delegato non fosse stato designato.
+ammettere un delegato di uno dei Membri, si applicheranno le disposizioni del
+presente articolo come se quel delegato non fosse stato designato.
 Art. 5
 Le sessioni della Conferenza sono tenute, con riserva di qualsiasi decisione che la
 Conferenza stessa potesse prendere durante una sessione precedente, al luogo stabilito dal Consiglio d’Amministrazione.
@@ -161,9 +166,8 @@ Ventotto4 rappresentano i Governi, quattordici5 rappresentano i datori di lavoro
 quattordici6 rappresentano i lavoratori.
 2. Delle ventotto7 persone rappresentanti i Governi, dieci8 sono nominate dai Membri che hanno maggiore importanza industriale e diciotto dai Membri designati a
 questo fine dai delegati governativi alla Conferenza, esclusi i delegati degli dieci9
-Membri menzionati. ...10
-3. Il Consiglio d’amministrazione stabilisce, ogni volta che occorre, quali sono i
-Membri che hanno maggiore importanza industriale e fissa la procedura per l’esame,
+Membri menzionati. …10
+
 3
 
 4
@@ -182,89 +186,109 @@ Membri che hanno maggiore importanza industriale e fissa la procedura per l’es
 
 4
 
-Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione dell’Organizzazione Internazionale del Lavoro del 22 giugno 1972, in vigore per la Svizzera
-dal 1o nov. 1974 (RU 1976 661).
-Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione dell’Organizzazione Internazionale del Lavoro del 22 giugno 1972, in vigore per la Svizzera
-dal 1o nov. 1974 (RU 1976 661).
-Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione dell’Organizzazione Internazionale del Lavoro del 22 giugno 1972, in vigore per la Svizzera
-dal 1o nov. 1974 (RU 1976 661).
-Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione dell’Organizzazione internazionale del Lavoro del 22 giugno 1972, in vigore per la Svizzera
-dal 1o nov. 1974 (RU 1976 661).
-Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione dell’Organizzazione Internazionale del Lavoro del 22 giugno 1972, in vigore per la Svizzera
-dal 1o nov. 1974 (RU 1976 661).
-Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione dell’Organizzazione Internazionale del Lavoroo del 25 giugno 1953, in vigore per la
-Svizzera dal 25 maggio 1954 (RU 1954 465, 463; FF 1953 1060).
-Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione dell’Organizzazione Internazionale del Lavoro del 25 giugno 1953, in vigore per la Svizzera
-dal 25 maggio 1954 (RU 1954 465, 463; FF 1953 1060).
-Abrogati dall’art. 2 dell’Istrumento per l’emendamento della Costituzione dell’Organizzazione Internazionale del Lavoro del 25 giugno 1953 (RU 1954 465, 463; FF 1953
-1060).
+Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione
+dell’Organizzazione Internazionale del Lavoro del 22 giugno 1972, in vigore per la
+Svizzera dal 1o nov. 1974 (RU 1976 661).
+Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione
+dell’Organizzazione Internazionale del Lavoro del 22 giugno 1972, in vigore per la
+Svizzera dal 1o nov. 1974 (RU 1976 661).
+Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione
+dell’Organizzazione Internazionale del Lavoro del 22 giugno 1972, in vigore per la
+Svizzera dal 1o nov. 1974 (RU 1976 661).
+Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione
+dell’Organizzazione internazionale del Lavoro del 22 giugno 1972, in vigore per la
+Svizzera dal 1o nov. 1974 (RU 1976 661).
+Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione
+dell’Organizzazione Internazionale del Lavoro del 22 giugno 1972, in vigore per la
+Svizzera dal 1o nov. 1974 (RU 1976 661).
+Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione
+dell’Organizzazione Internazionale del Lavoroo del 25 giugno 1953, in vigore per la
+Svizzera dal 25 maggio 1954 (RU 1954 465 463; FF 1953 1060).
+Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione
+dell’Organizzazione Internazionale del Lavoro del 25 giugno 1953, in vigore per la
+Svizzera dal 25 maggio 1954 (RU 1954 465 463; FF 1953 1060).
+Abrogati dall’art. 2 dell’Istrumento per l’emendamento della Costituzione
+dell’Organizzazione Internazionale del Lavoro del 25 giugno 1953 (RU 1954 465 463; FF
+1953 1060).
 
 Tutela dei lavoratori
 
 0.820.1
 
+3. Il Consiglio d’amministrazione stabilisce, ogni volta che occorre, quali sono i
+Membri che hanno maggiore importanza industriale e fissa la procedura per l’esame,
 da parte di un comitato imparziale, di tutte le questioni concernenti la designazione
 dei Membri che hanno maggiore importanza industriale, prima che il Consiglio di
 amministrazione decida in merito. I ricorsi di un Membro contro la designazione, da
 parte del Consiglio d’amministrazione, dei Membri che hanno maggiore importanza
 sono decisi dalla Conferenza, ma un ricorso rivolto alla Conferenza non sospende
 l’applicazione della dichiarazione fino a quando la Conferenza non si è pronunciata.
-4. I rappresentanti dei datori di lavoro e dei lavoratori sono eletti rispettivamente
-dai delegati dei datori di lavoro e dai delegati dei lavoratori alla Conferenza. ...11
+4. I rappresentanti dei datori di lavoro e dei lavoratori sono eletti rispettivamente dai
+delegati dei datori di lavoro e dai delegati dei lavoratori alla Conferenza. …11
 5. Il Consiglio è rinnovato ogni tre anni. Se per una ragione o per l’altra le elezioni
 al Consiglio di amministrazione non hanno luogo allo spirare di questo periodo, il
 Consiglio d’amministrazione resta in funzione fino ad elezioni avvenute.
 6. Il modo di provvedere ai seggi vacanti, la designazione dei supplenti e le altre
 questioni dello stesso genere possono essere regolati dal Consiglio con riserva dell’approvazione della Conferenza.
-7. Il Consiglio d’amministrazione elegge tra i propri membri un presidente e due vicepresidenti. Di queste tre persone una rappresenterà un governo e le altre due rappresenteranno rispettivamente i datori di lavoro ed i lavoratori.
-8. Il Consiglio d’amministrazione stabilisce il suo regolamento e si riunisce alle
-date che esso fissa. Una sessione speciale deve essere tenuta ogni qualvolta sedici12
-persone che fanno parte del Consiglio presentano una domanda scritta in questo senso.
+7. Il Consiglio d’amministrazione elegge tra i propri membri un presidente e due
+vicepresidenti. Di queste tre persone una rappresenterà un governo e le altre due
+rappresenteranno rispettivamente i datori di lavoro ed i lavoratori.
+8. Il Consiglio d’amministrazione stabilisce il suo regolamento e si riunisce alle date
+che esso fissa. Una sessione speciale deve essere tenuta ogni qualvolta sedici12
+persone che fanno parte del Consiglio presentano una domanda scritta in questo
+senso.
 Art. 8
-1. A capo dell’Ufficio internazionale del Lavoro è posto un Direttore generale, designato dal Consiglio d’amministrazione, dal quale riceve le istruzioni e di fronte al
-quale è responsabile del buon andamento dell’Ufficio e della esecuzione di tutti gli
-altri compiti che possono essergli affidati.
+1. A capo dell’Ufficio internazionale del Lavoro è posto un Direttore generale,
+designato dal Consiglio d’amministrazione, dal quale riceve le istruzioni e di fronte
+al quale è responsabile del buon andamento dell’Ufficio e della esecuzione di tutti
+gli altri compiti che possono essergli affidati.
 2. Il Direttore generale o il suo supplente assistono a tutte le sedute del Consiglio
 d’amministrazione.
 Art. 9
-1. Il personale dell’Ufficio internazionale del Lavoro è nominato dal Direttore generale, conformemente alle norme approvate dal Consiglio d’amministrazione.
+1. Il personale dell’Ufficio internazionale del Lavoro è nominato dal Direttore
+generale, conformemente alle norme approvate dal Consiglio d’amministrazione.
 2. Per quanto lo consente il migliore rendimento del lavoro d’ufficio, il Direttore
 generale deve scegliere persone di cittadinanza diversa.
-3. Un certo numero di queste persone deve essere di sesso femminile.
-
 11
+
 12
 
-Abrogati dall’art. 1 dell’Istrumento per l’emendamento della Costituzione dell’Organizzazione Internazionale del Lavoro del 22 giugno 1962 (RU 1963 881, 879; FF 1963 328).
-Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione dell’Organizzazione Internazionale del Lavoro del 25 giugno 1953, in vigore per la Svizzera
-dal 25 maggio 1954 (RU 1954 465, 463; FF 1953 1060).
+Abrogati dall’art. 1 dell’Istrumento per l’emendamento della Costituzione
+dell’Organizzazione Internazionale del Lavoro del 22 giugno 1962 (RU 1963 881 879; FF
+1963 328).
+Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione
+dell’Organizzazione Internazionale del Lavoro del 25 giugno 1953, in vigore per la
+Svizzera dal 25 maggio 1954 (RU 1954 465 463; FF 1953 1060).
 
 5
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
+3. Un certo numero di queste persone deve essere di sesso femminile.
 4. Le funzioni del Direttore generale e del personale hanno un carattere esclusivamente internazionale. Nell’esercizio delle loro funzione, il Direttore generale ed il
-personale non devono domandare nè ricevere istruzioni da nessun governo od autorità straniera alla Organizzazione. Essi devono astenersi da qualsiasi azione incompatibile con la loro qualità di funzionari internazionali, responsabili soltanto di
-fronte all’Organizzazione.
+personale non devono domandare nè ricevere istruzioni da nessun governo od autorità straniera alla Organizzazione. Essi devono astenersi da qualsiasi azione incompatibile con la loro qualità di funzionari internazionali, responsabili soltanto di fronte
+all’Organizzazione.
 5. Ogni Membro dell’Organizzazione si impegna a rispettare il carattere esclusivamente internazionale del Direttore generale e del personale, e rinuncia ad esercitare
 qualsiasi influenza sugli stessi.
 Art. 10
-1. I compiti dell’Ufficio internazionale del Lavoro comprendono la raccolta e la distribuzione di ogni informazione concernente la disciplina internazionale delle condizioni dei lavoratori e del regime del lavoro, in particolare lo studio delle questioni
-da sottoporre alla Conferenza per la conclusione di convenzioni internazionali e
-l’esecuzione di inchieste speciali ordinate dalla Conferenza o dal Consiglio di amministrazione.
+1. I compiti dell’Ufficio internazionale del Lavoro comprendono la raccolta e la
+distribuzione di ogni informazione concernente la disciplina internazionale delle
+condizioni dei lavoratori e del regime del lavoro, in particolare lo studio delle questioni da sottoporre alla Conferenza per la conclusione di convenzioni internazionali
+e l’esecuzione di inchieste speciali ordinate dalla Conferenza o dal Consiglio di
+amministrazione.
 2. Con riserva delle direttive che potrebbero essergli impartite dal Consiglio d’amministrazione, l’Ufficio:
 a)
 
-prepara la documentazione concernente i diversi oggetti all’ordine del giorno delle sessioni della Conferenza;
+prepara la documentazione concernente i diversi oggetti all’ordine del giorno
+delle sessioni della Conferenza;
 
 b)
 
 fornisce ai governi, se richiesto e nel limite dei mezzi a sua disposizione, un
-adeguato aiuto per l’elaborazione delle leggi in base alle decisioni della
-Conferenza, come pure per il miglioramento della pratica amministrativa e
-dei sistemi d’ispezione;
+adeguato aiuto per l’elaborazione delle leggi in base alle decisioni della Conferenza, come pure per il miglioramento della pratica amministrativa e dei
+sistemi d’ispezione;
 
 c)
 
@@ -273,13 +297,16 @@ che gli incombono per quanto concerne l’osservanza effettiva delle convenzioni
 
 d)
 
-redige e pubblica nelle lingue che il Consiglio d’amministrazione reputa opportuno scritti concernenti questioni d’interesse internazionale relative
+redige e pubblica nelle lingue che il Consiglio d’amministrazione reputa
+opportuno scritti concernenti questioni d’interesse internazionale relative
 all’industria ed al lavoro.
 
 3. In generale esercita tutti gli altri poteri e funzioni che la Conferenza od il Consiglio d’amministrazione stima opportuno di assegnarli.
 Art. 11
-I dicasteri di ciascun Membro, competenti per le questioni operaie, possono comunicare con il Direttore generale per mezzo del rappresentante del proprio governo
-nel Consiglio di amministrazione dell’Ufficio internazionale del Lavoro, o, in mancanza di questo rappresentante, per mezzo di un altro funzionario competente, designato a questo fine dal governo.
+I dicasteri di ciascun Membro, competenti per le questioni operaie, possono comunicare con il Direttore generale per mezzo del rappresentante del proprio governo nel
+Consiglio di amministrazione dell’Ufficio internazionale del Lavoro, o, in mancanza
+di questo rappresentante, per mezzo di un altro funzionario competente, designato a
+questo fine dal governo.
 
 6
 
@@ -292,10 +319,11 @@ Art. 12
 Costituzione, con ogni organizzazione internazionale generale incaricata di coordinare le attività d’organizzazione di diritto internazionale pubblico che assolvono
 compiti speciali e con le organizzazioni di diritto internazionale pubblico che hanno
 un compito speciale in campi affini.
-2. L’Organizzazione internazionale del Lavoro può prendere i provvedimenti adeguati concernenti la partecipazione, senza diritto di voto, dei rappresentanti delle organizzazioni di diritto internazionale pubblico alle sue deliberazioni.
+2. L’Organizzazione internazionale del Lavoro può prendere i provvedimenti adeguati concernenti la partecipazione, senza diritto di voto, dei rappresentanti delle
+organizzazioni di diritto internazionale pubblico alle sue deliberazioni.
 3. L’Organizzazione internazionale del Lavoro può prendere qualsiasi misura utile
-per la consultazione, secondo il suo libero apprezzamento, di organizzazioni internazionali non governative riconosciute, comprese le organizzazioni di datori di lavoro,
-di lavoratori, di agricoltori e di cooperatori.
+per la consultazione, secondo il suo libero apprezzamento, di organizzazioni internazionali non governative riconosciute, comprese le organizzazioni di datori di
+lavoro, di lavoratori, di agricoltori e di cooperatori.
 Art. 13
 1. L’Organizzazione internazionale del Lavoro può concludere con le Nazioni Unite
 quegli accordi finanziari e di bilancio che meglio sembrano appropriati.
@@ -304,14 +332,15 @@ accordo è in vigore:
 a)
 
 ciascun Membro pagherà le spese di viaggio e di soggiorno dei suoi delegati
-e dei loro consiglieri tecnici, come pure dei suoi rappresentanti che prendono parte alle sessioni della Conferenza e del Consiglio d’amministrazione,
+e dei loro consiglieri tecnici, come pure dei suoi rappresentanti che prendono
+parte alle sessioni della Conferenza e del Consiglio d’amministrazione,
 secondo i casi:
 
 b)
 
 tutte le altre spese dell’Ufficio internazionale del Lavoro, delle sessioni della
-Conferenza o quelle del Consiglio d’amministrazione saranno pagate dal Direttore generale dell’Ufficio internazionale del Lavoro che le mette a carico
-del bilancio generale dell’Organizzazione internazionale del Lavoro;
+Conferenza o quelle del Consiglio d’amministrazione saranno pagate dal
+Direttore generale dell’Ufficio internazionale del Lavoro che le mette a carico del bilancio generale dell’Organizzazione internazionale del Lavoro;
 
 c)
 
@@ -330,19 +359,23 @@ contributo da esso dovuto per gl’interi due anni trascorsi. La Conferenza può
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
-presenti, autorizzare questo Membro a particolare al voto, qualora accerti che il ritardo è dovuto a circostanze indipendenti dalla sua volontà.
+presenti, autorizzare questo Membro a particolare al voto, qualora accerti che il
+ritardo è dovuto a circostanze indipendenti dalla sua volontà.
 5. Il Direttore generale dell’Ufficio internazionale del Lavoro risponde al Consiglio
-d’amministrazione circa l’uso dei fondi dell’Organizzazione internazionale del Lavoro.
+d’amministrazione circa l’uso dei fondi dell’Organizzazione internazionale del
+Lavoro.
 
 Capo II
 Funzionamento
 Art. 14
 1. Il Consiglio d’amministrazione stabilisce l’ordine del giorno delle sessioni della
-Conferenza dopo avere esaminato tutte le proposte concernenti gli oggetti che devono essere iscritti all’ordine del giorno, fatte dal governo di uno dei Membri e da
+Conferenza dopo avere esaminato tutte le proposte concernenti gli oggetti che
+devono essere iscritti all’ordine del giorno, fatte dal governo di uno dei Membri e da
 una delle organizzazioni rappresentative indicate nell’articolo 3, o da qualsiasi organizzazione di diritto internazionale pubblico.
-2. Il Consiglio d’amministrazione fissa la procedura necessaria per garantire una seria preparazione tecnica ed una conveniente consultazione dei Membri che sono
+2. Il Consiglio d’amministrazione fissa la procedura necessaria per garantire una
+seria preparazione tecnica ed una conveniente consultazione dei Membri che sono
 maggiormente interessati da parte di una conferenza tecnica preparatoria o in altro
 modo, prima che la Conferenza accetti una convenzione od una raccomandazione.
 Art. 15
@@ -364,7 +397,8 @@ all’ordine del giorno, se la Conferenza decide in tal senso a maggioranza di d
 dei voti espressi dai delegati presenti.
 3. Se la Conferenza decide, salvo quanto è prescritto nel capoverso precedente, a
 maggioranza di due terzi dei voti espressi dai delegati presenti, che una questione
-debba essere esaminata, detta questione sarà inclusa nell’ordine del giorno della sessione seguente.
+debba essere esaminata, detta questione sarà inclusa nell’ordine del giorno della
+sessione seguente.
 8
 
 Tutela dei lavoratori
@@ -377,7 +411,9 @@ devono essere rispettivamente un delegato governativo, un delegato dei datori di
 lavoro ed un delegato dei lavoratori. La Conferenza determina la propria procedura e
 può nominare commissioni incaricate di studiare e riferire su qualsiasi soggetto.
 2. La semplice maggioranza dei voti espressi dai Membri presenti decide in tutti i
-casi in cui non sia disposto altrimenti in modo esplicito dalle disposizioni della presente Costituzione o da altro istrumento che conferisce poteri alla Conferenza, oppure dagli accordi finanziari o di bilancio approvati in virtù dell’articolo 13.
+casi in cui non sia disposto altrimenti in modo esplicito dalle disposizioni della
+presente Costituzione o da altro istrumento che conferisce poteri alla Conferenza,
+oppure dagli accordi finanziari o di bilancio approvati in virtù dell’articolo 13.
 3. Nessuna votazione è valida se il numero dei voti espressi è inferiore alla metà del
 numero dei delegati presenti alla sessione.
 Art. 18
@@ -395,7 +431,10 @@ paesi dal clima, dall’incompleto sviluppo dell’organizzazione industriale e 
 circostanze particolari, e suggerire tutte quelle modificazioni che possono essere
 ritenute necessarie per rispondere alle condizioni proprie di tali paesi.
 4. Due copie della convenzione o della raccomandazione devono essere firmate dal
-presidente della Conferenza e dal Direttore generale. Una di queste due copie è depositata negli archivi dell’Ufficio internazionale del Lavoro e l’altra presso il Segretario generale delle Nazioni Unite. Il Direttore generale trasmette una copia autentica della convenzione o della raccomandazione a ciascun Membro.
+presidente della Conferenza e dal Direttore generale. Una di queste due copie è
+depositata negli archivi dell’Ufficio internazionale del Lavoro e l’altra presso il
+Segretario generale delle Nazioni Unite. Il Direttore generale trasmette una copia
+autentica della convenzione o della raccomandazione a ciascun Membro.
 5. Se si tratta di una convenzione:
 a)
 
@@ -407,14 +446,12 @@ ciascun Membro si impegna a sottoporre, entro un anno dalla chiusura della
 sessione della Conferenza (o appena sarà possibile, ma non oltre 18 mesi
 dalla chiusura della sessione della Conferenza, se per circostanze eccezionali
 fosse impossibile di provvedere entro un anno), la convenzione all’autorità
-od alle autorità competenti, perchè sia convertita in legge o perchè siano
-presi provvedimenti di altro genere.
-
+od alle autorità competenti, perchè sia convertita in legge o perchè siano presi provvedimenti di altro genere.
 9
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
 c)
 
@@ -437,11 +474,10 @@ competenti, il Membro è unicamente tenuto a fare rapporto al Direttore
 generale dell’Ufficio internazionale del Lavoro, a intervalli adeguati, conformemente a quanto decide il Consiglio d’amministrazione, sullo stato della
 sua legislazione e sulla sua prassi per quanto concerne la questione che è
 oggetto della convenzione; deve essere precisato in che misura è stato dato
-seguito o si intende dare seguito alle disposizioni della convenzione tanto
-nel campo legislativo, quanto in quello amministrativo, oppure mediante
-l’introduzione di contratti collettivi od in qualsiasi altro modo, e devono
-essere specificate le difficoltà che impediscono o ritardano la ratificazione di
-una siffatta convenzione.
+seguito o si intende dare seguito alle disposizioni della convenzione tanto nel
+campo legislativo, quanto in quello amministrativo, oppure mediante l’introduzione di contratti collettivi od in qualsiasi altro modo, e devono essere
+specificate le difficoltà che impediscono o ritardano la ratificazione di una
+siffatta convenzione.
 
 6. Se si tratta di una raccomandazione:
 
@@ -463,20 +499,22 @@ siano presi provvedimenti d’altro genere;
 
 c)
 
-i Membri informano il Direttore generale dell’Ufficio internazionale del Lavoro delle misure prese, in virtù del presente articolo, per sottoporre la raccomandazione all’autorità od alle autorità competenti, e gli comunicano ogni
-schiarimento concernente l’autorità o le autorità considerate competenti e le
-decisioni di quest’ultime;
+i Membri informano il Direttore generale dell’Ufficio internazionale del
+Lavoro delle misure prese, in virtù del presente articolo, per sottoporre la
+raccomandazione all’autorità od alle autorità competenti, e gli comunicano
+ogni schiarimento concernente l’autorità o le autorità considerate competenti
+e le decisioni di quest’ultime;
 
 d)
 
-eccettuato l’obbligo di sottoporre la raccomandazione all’autorità o alle
-autorità competenti, i Membri sono unicamente tenuti a fare rapporto al
-Direttore generale dell’Ufficio internazionale del Lavoro, a intervalli adeguati, conformemente a quanto decide il Consiglio d’amministrazione, sullo
-stato della loro legislazione e sulla loro prassi per quanto concerne la
-questione che è oggetto della raccomandazione; deve essere precisato in che
-misura è stato dato seguito o si intende dare seguito alle disposizioni della
-raccomandazione tanto nel campo legislativo quanto in quello amministrativo, oppure mediante l’introduzione di contratti collettivi o in qualsiasi
-altro modo, e deve essere indicato quali modificazioni di siffatte disposizioni
+eccettuato l’obbligo di sottoporre la raccomandazione all’autorità o alle autorità competenti, i Membri sono unicamente tenuti a fare rapporto al Direttore
+generale dell’Ufficio internazionale del Lavoro, a intervalli adeguati,
+conformemente a quanto decide il Consiglio d’amministrazione, sullo stato
+della loro legislazione e sulla loro prassi per quanto concerne la questione
+che è oggetto della raccomandazione; deve essere precisato in che misura è
+stato dato seguito o si intende dare seguito alle disposizioni della raccomandazione tanto nel campo legislativo quanto in quello amministrativo,
+oppure mediante l’introduzione di contratti collettivi o in qualsiasi altro
+modo, e deve essere indicato quali modificazioni di siffatte disposizioni
 
 Tutela dei lavoratori
 
@@ -524,20 +562,17 @@ contratti collettivi od in qualsiasi altro modo.
 V) per quanto concerne le singole raccomandazioni, presentare al Direttore
 generale dell’Ufficio internazionale del Lavoro, a intervalli adeguati,
 conformemente alle decisioni del Consiglio d’amministrazione, un rapporto sullo stato della legislazione e della prassi della federazione e
-
 11
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
 degli Stati federati, delle sue province o dei suoi cantoni per quanto
 concerne la questione che è oggetto della raccomandazione; deve essere
 precisato in che misura è stato attribuito o si intende attribuire efficacia
 alle disposizioni della raccomandazione e deve essere indicato quali
-modificazioni di siffatte disposizioni paiono o potranno parere
-necessarie per l’accettazione o per l’applicazione delle disposizioni
-stesse.
+modificazioni di siffatte disposizioni paiono o potranno parere necessarie per l’accettazione o per l’applicazione delle disposizioni stesse.
 8. In nessun caso l’accettazione di una convenzione o di una raccomandazione da
 parte della conferenza, o la ratificazione di una convenzione da parte di un Membro
 devono essere interpretate nel senso che esse siano di pregiudizio a leggi, sentenze,
@@ -545,18 +580,20 @@ usanze o accordi che garantiscono ai lavoratori condizioni più favorevoli di qu
 previste nella convenzione o nella raccomandazione.
 Art. 20
 Ogni convenzione così ratificata è comunicata dal Direttore generale dell’Ufficio
-internazionale del Lavoro al Segretario generale delle Nazioni Unite per essere registrata conformemente alle disposizioni dell’articolo 102 della Carta delle Nazioni
-Unite, ma impegna soltanto gli Stati che l’hanno ratificata.
+internazionale del Lavoro al Segretario generale delle Nazioni Unite per essere
+registrata conformemente alle disposizioni dell’articolo 102 della Carta delle Nazioni Unite, ma impegna soltanto gli Stati che l’hanno ratificata.
 Art. 21
 1. Ogni disegno che nello scrutinio finale sul suo complesso non raccoglie la maggioranza dei due terzi dei voti espressi dai Membri presenti, può formare oggetto di
 una speciale convenzione tra i Membri dell’Organizzazione che lo desiderino.
-2. Qualsiasi convenzione così conclusa è comunicata dai governi interessati al Direttore generale dell’Ufficio internazionale del Lavoro ed al Segretario generale
+2. Qualsiasi convenzione così conclusa è comunicata dai governi interessati al
+Direttore generale dell’Ufficio internazionale del Lavoro ed al Segretario generale
 delle Nazioni Unite per essere registrata conformemente alle disposizioni dell’articolo 102 della Carta delle Nazioni Unite.
 Art. 22
 Ciascun Membro s’impegna a presentare all’Ufficio internazionale del Lavoro un
-rapporto annuale sui provvedimenti da esso presi allo scopo di porre in esecuzione
-le convenzione alle quali ha aderito. Questi rapporti saranno stesi nella forma indicata dal Consiglio d’amministrazione e dovranno contenere gli schiarimenti chiesti
-da quest’ultimo.
+rapporto annuale sui provvedimenti da esso presi allo scopo di porre in esecuzione le
+convenzione alle quali ha aderito. Questi rapporti saranno stesi nella forma indicata
+dal Consiglio d’amministrazione e dovranno contenere gli schiarimenti chiesti da
+quest’ultimo.
 Art. 23
 1. Il Direttore generale presenta, alla prima sessione seguente, un riassunto delle
 informazioni e dei rapporti che gli sono stati comunicati dai Membri conformemente
@@ -575,25 +612,28 @@ Ogni reclamo diretto all’Ufficio internazionale del Lavoro da una organizzazio
 professionale di lavoratori o di datori di lavoro contro uno dei Membri, perchè non
 avrebbe provveduto in modo soddisfacente all’esecuzione di una convenzione cui ha
 aderito, può essere trasmesso dal Consiglio di amministrazione al governo posto in
-causa, il quale potrà essere invitato a fare le dichiarazioni che riterrà opportune al riguardo.
+causa, il quale potrà essere invitato a fare le dichiarazioni che riterrà opportune al
+riguardo.
 Art. 25
-Se, entro un conveniente termine, il governo posto in causa non presenta alcuna dichiarazione, o se la dichiarazione non sembra soddisfacente al Consiglio di amministrazione, quest’ultimo avrà il diritto di rendere pubblico il reclamo ricevuto e, se
+Se, entro un conveniente termine, il governo posto in causa non presenta alcuna
+dichiarazione, o se la dichiarazione non sembra soddisfacente al Consiglio di amministrazione, quest’ultimo avrà il diritto di rendere pubblico il reclamo ricevuto e, se
 occorre, la risposta inviata.
 Art. 26
 1. Ciascun Membro può presentare un reclamo all’Ufficio internazionale del Lavoro
 contro un altro Membro che, a parer suo, non provveda in modo soddisfacente
-all’esecuzione di una convenzione da entrambi ratificata a norma degli articoli precedenti.
+all’esecuzione di una convenzione da entrambi ratificata a norma degli articoli
+precedenti.
 2. Il Consiglio d’amministrazione, se lo stima opportuno, prima di deferire la questione a una Commissione di inchiesta secondo la procedura seguente, può mettersi
 in rapporto con il governo interessato, nel modo indicato all’articolo 24.
 3. Se il Consiglio d’amministrazione non ritiene necessario comunicare il reclamo
-al governo posto in causa, o se, dopo la comunicazione, non è pervenuta una risposta soddisfacente entro un termine adeguato, il Consiglio può nominare una
-Commissione d’inchiesta, per esaminare la questione e riferire in merito.
+al governo posto in causa, o se, dopo la comunicazione, non è pervenuta una risposta
+soddisfacente entro un termine adeguato, il Consiglio può nominare una Commissione d’inchiesta, per esaminare la questione e riferire in merito.
 4. La stessa procedura può essere iniziata dal Consiglio, sia d’ufficio, sia in seguito
 al reclamo di uno dei delegati alla Conferenza.
 5. Quando una vertenza sorta in applicazione dell’articolo 25 o 26 è portata davanti
-al Consiglio, il governo chiamato in causa, se non ha già un rappresentante in seno
-al Consiglio, ha il diritto di designare un delegato per prendere parte alle sue deliberazioni concernenti detta vertenza. La data in cui le discussioni devono aver luogo
-sarà notificata in tempo utile al governo messo in causa.
+al Consiglio, il governo chiamato in causa, se non ha già un rappresentante in seno al
+Consiglio, ha il diritto di designare un delegato per prendere parte alle sue deliberazioni concernenti detta vertenza. La data in cui le discussioni devono aver luogo sarà
+notificata in tempo utile al governo messo in causa.
 Art. 27
 Qualora un reclamo fosse rinviato, in virtù dell’articolo 25, davanti ad una Commissione d’inchiesta, ciascuno dei Membri, sia o non sia direttamente interessato nel
 medesimo, s’impegna a mettere a disposizione della Commissione tutte le informazioni in suo possesso circa l’oggetto del reclamo.
@@ -602,7 +642,7 @@ medesimo, s’impegna a mettere a disposizione della Commissione tutte le inform
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
 Art. 28
 La Commissione d’inchiesta, dopo un esame completo del reclamo, redige un rapporto contenente le sue costatazioni su tutte le circostanze di fatto che permettono di
@@ -627,10 +667,11 @@ che le sono sottoposti conformemente all’articolo 29.
 Art. 32
 Le conclusioni o le raccomandazioni eventuali della Commissione d’inchiesta possono essere confermate, modificate o annullate dalla Corte internazionale di giustizia.
 Art. 33
-Se un Membro non si conforma, entro il termine prescritto, alle raccomandazioni
-che possono essere contenute sia nel rapporto della Commissione d’inchiesta, sia
-nella decisione della Corte internazionale di giustizia, il Consiglio di amministrazione può proporre alla Conferenza le misure che reputa opportune per garantire
-l’esecuzione di dette raccomandazioni.
+Se un Membro non si conforma, entro il termine prescritto, alle raccomandazioni che
+possono essere contenute sia nel rapporto della Commissione d’inchiesta, sia nella
+decisione della Corte internazionale di giustizia, il Consiglio di amministrazione può
+proporre alla Conferenza le misure che reputa opportune per garantire l’esecuzione
+di dette raccomandazioni.
 
 14
 
@@ -651,10 +692,13 @@ Art. 35
 1. I Membri s’impegnano ad applicare le convenzioni che hanno ratificato, conformemente alle disposizioni della presente Costituzione, ai territori non metropolitani
 che rappresentano nelle relazioni internazionali, compresi i territori sotto tutela che
 sono incaricati di amministrare, a meno che le questioni trattate nella convenzione
-siano di competenza propria delle autorità del territorio, o che la convenzione sia resa inapplicabile dalle condizioni locali; restano riservate le modificazioni che fossero necessarie per adattare le convenzioni alle condizioni locali.
-2. Ogni Membro che ratifica una convenzione deve, entro il più breve termine possibile dopo la ratificazione, presentare al Direttore generale dell’Ufficio internazionale del Lavoro una dichiarazione che specifichi, per quanto concerne territori che
-non siano quelli previsti nei paragrafi 4 e 5 del presente articolo, in che misura esso
-s’impegna a fare applicare le disposizioni della convenzione e contenga tutti gli
+siano di competenza propria delle autorità del territorio, o che la convenzione sia
+resa inapplicabile dalle condizioni locali; restano riservate le modificazioni che
+fossero necessarie per adattare le convenzioni alle condizioni locali.
+2. Ogni Membro che ratifica una convenzione deve, entro il più breve termine
+possibile dopo la ratificazione, presentare al Direttore generale dell’Ufficio internazionale del Lavoro una dichiarazione che specifichi, per quanto concerne territori
+che non siano quelli previsti nei paragrafi 4 e 5 del presente articolo, in che misura
+esso s’impegna a fare applicare le disposizioni della convenzione e contenga tutti gli
 schiarimenti prescritti da siffatta convenzione.
 3. I Membri che hanno presentato una dichiarazione in virtù del capoverso precedente possono comunicare periodicamente, in conformità della convenzione, nuove
 dichiarazioni che modifichino dichiarazioni anteriori e precisino la situazione dei
@@ -667,19 +711,19 @@ in merito o prendere altre misure. In seguito il Membro, d’intesa con il gover
 territorio, può presentare al Direttore generale dell’Ufficio internazionale del Lavoro
 una dichiarazione con la quale accetta gli obblighi della convenzione in nome del
 territorio di cui si tratta.
-5. Una dichiarazione di accettazione degli obblighi di una convenzione può essere
-comunicata al Direttore generale dell’Ufficio internazionale del Lavoro:
 
 15
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
+5. Una dichiarazione di accettazione degli obblighi di una convenzione può essere
+comunicata al Direttore generale dell’Ufficio internazionale del Lavoro:
 a)
 
-da due o più Membri dell’Organizzazione per un territorio posto sotto la
-loro autorità congiunta;
+da due o più Membri dell’Organizzazione per un territorio posto sotto la loro
+autorità congiunta;
 
 b)
 
@@ -712,20 +756,21 @@ amministrazione come membri più influenti per importanza industriale, conformem
 Art. 37
 1. Tutte le questioni o controversie concernenti l’interpretazione della presente
 Costituzione e delle successive convenzioni concluse dai Membri in virtù di detta
-Costituzione devono essere sottoposte all’esame della Corte internazionale di
-giustizia.
 
 13
 
 16
 
-Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione dell’Organizzazione Internazionale del Lavoro del 25 giugno 1953, in vigore per la Svizzera
-dal 25 maggio 1954 (RU 1954 465, 463; FF 1953 1060).
+Nuovo numero giusta l’art. 1 dell’Istrumento per l’emendamento della Costituzione
+dell’Organizzazione Internazionale del Lavoro del 25 giugno 1953, in vigore per la
+Svizzera dal 25 maggio 1954 (RU 1954 465 463; FF 1953 1060).
 
 Tutela dei lavoratori
 
 0.820.1
 
+Costituzione devono essere sottoposte all’esame della Corte internazionale di
+giustizia.
 2. Il Consiglio d’amministrazione può, nonostante le disposizioni del primo capoverso del presente articolo, stabilire e sottoporre alla Conferenza, per approvazione,
 norme per l’istituzione di un tribunale, incaricato di decidere ogni questione o
 controversia concernente l’interpretazione di una convenzione, che potesse essere
@@ -738,7 +783,8 @@ Art. 38
 1. L’Organizzazione internazionale del Lavoro può convocare le conferenze regionali e fondare le istituzioni regionali che le sembrassero utili per il raggiungimento
 degli scopi dell’Organizzazione.
 2. I poteri, le funzioni e la procedura delle conferenze regionali sono soggetti alle
-norme stabilite dal Consiglio d’amministrazione e da esso presentate alla Conferenza generale per conferma.
+norme stabilite dal Consiglio d’amministrazione e da esso presentate alla Conferenza
+generale per conferma.
 
 Capo IV
 Misure diverse
@@ -762,22 +808,23 @@ Membri, dei privilegi e delle immunità che le sono necessari per raggiungere i 
 scopi.
 2. I delegati alla Conferenza, i Membri del Consiglio d’amministrazione come pure
 il Direttore generale ed i funzionari dell’Ufficio godono parimente dei privilegi e
-delle immunità necessari per il libero esercizio delle loro funzioni riferentesi all’Organizzazione.
+delle immunità necessari per il libero esercizio delle loro funzioni riferentesi
+all’Organizzazione.
 3. Questi privilegi ed immunità saranno determinati mediante un accordo speciale,
 che sarà preparato dall’Organizzazione e proposto all’accettazione degli Stati Membri.
-
 17
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
 Allegato
 
 Dichiarazione sugli scopi dell’Organizzazione internazionale
 del lavoro
 La Conferenza generale dell’Organizzazione internazionale del Lavoro, riunita a
-Filadelfia nella sua ventiseiesima sessione, adotta in questo decimo giorno di maggio 1944 la presente dichiarazione sugli scopi e le mete dell’Organizzazione internazionale del Lavoro e sui principî che devono guidare la politica dei suoi Membri.
+Filadelfia nella sua ventiseiesima sessione, adotta in questo decimo giorno di maggio
+1944 la presente dichiarazione sugli scopi e le mete dell’Organizzazione internazionale del Lavoro e sui principî che devono guidare la politica dei suoi Membri.
 I.
 La Conferenza riafferma i principî fondamentali sui quali si fonda l’Organizzazione,
 cioè in particolare:
@@ -797,8 +844,8 @@ d)
 
 la lotta contro il bisogno deve essere condotta con energia instancabile non
 solo nelle singole nazioni, ma anche in campo internazionale mediante una
-collaborazione continua; a questa lotta devono partecipare con eguali diritti
-e doveri i rappresentanti dei lavoratori e dei datori di lavoro da una parte e i
+collaborazione continua; a questa lotta devono partecipare con eguali diritti e
+doveri i rappresentanti dei lavoratori e dei datori di lavoro da una parte e i
 rappresentanti dei governi dall’altra; di comune intesa essi procederanno a
 libere discussioni e prenderanno decisioni di carattere democratico intese a
 favorire il bene della comunità.
@@ -818,7 +865,8 @@ eguali possibilità per tutti;
 
 b)
 
-l’attuazione delle condizioni che permetteranno di giungere a questo risultato deve costituire il fine essenziale di ogni politica nazionale ed internazionale;
+l’attuazione delle condizioni che permetteranno di giungere a questo risultato
+deve costituire il fine essenziale di ogni politica nazionale ed internazionale;
 
 c)
 
@@ -834,13 +882,14 @@ Tutela dei lavoratori
 d)
 
 spetta all’Organizzazione internazionale del Lavoro esaminare mirando a
-questo fine fondamentale tutti i programmi d’azione e tutte le misure di carattere economico o finanziario d’importanza internazionale;
+questo fine fondamentale tutti i programmi d’azione e tutte le misure di
+carattere economico o finanziario d’importanza internazionale;
 
 e)
 
-nel compimento dei compiti che le sono affidati l’Organizzazione internazionale del Lavoro può, dopo avere tenuto conto di tutti i fattori economici e
-finanziari determinati, includere nelle sue decisioni e raccomandazioni ogni
-altra disposizione che reputi opportuna.
+nel compimento dei compiti che le sono affidati l’Organizzazione internazionale del Lavoro può, dopo avere tenuto conto di tutti i fattori economici
+e finanziari determinati, includere nelle sue decisioni e raccomandazioni
+ogni altra disposizione che reputi opportuna.
 
 III.
 La Conferenza riconosce l’obbligo solenne per l’Organizzazione internazionale del
@@ -859,7 +908,8 @@ c)
 
 l’attuazione di questo scopo, creando, mediante garanzie adeguate per tutti
 gli interessati, possibilità di formazione ed istituendo mezzi atti a facilitare il
-trasferimento di lavoratori, comprese le migrazioni di mano d’opera e di coloni;
+trasferimento di lavoratori, comprese le migrazioni di mano d’opera e di
+coloni;
 
 d)
 
@@ -901,10 +951,11 @@ la garanzia di possibilità eguali nel campo dell’educazione e della formazion
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
 IV.
-La Conferenza è convinta che un’utilizzazione più completa e più estesa delle risorse produttive della terra, necessaria per l’attuazione degli scopi enumerati nella
+La Conferenza è convinta che un’utilizzazione più completa e più estesa delle risorse
+produttive della terra, necessaria per l’attuazione degli scopi enumerati nella
 presente Dichiarazione, può essere garantita mediante un’azione efficace nel campo
 nazionale ed internazionale, in particolare con misure intese a promuovere l’espansione della produzione e del consumo, a evitare gravi fluttuazioni economiche, a
 conseguire il progresso economico e sociale delle regioni meno progredite, a garantire una maggiore stabilità dei prezzi delle materie prime e delle derrate sul mercato
@@ -918,8 +969,8 @@ integralmente applicabili a tutti i popoli del mondo e che, se nella loro applic
 si deve tenere debito conto dello sviluppo sociale ed economico di ogni popolo, la
 loro applicazione progressiva ai popoli che sono ancora dipendenti da altri, come
 pure a tutti i popoli che si governano da sè, interessa il mondo civile nel suo complesso.
-Il testo che precede è il testo autentico dello strumento d’emendamento della Costituzione dell’Organizzazione internazionale del Lavoro, del 1946, debitamente ratificata dalla Conferenza generale dell’Organizzazione internazionale del Lavoro il nove ottobre mille novecento quarantasei, nel corso della sua ventinovesima sessione,
-riunitasi a Montréal.
+Il testo che precede è il testo autentico dello strumento d’emendamento della Costituzione dell’Organizzazione internazionale del Lavoro, del 1946, debitamente ratificata dalla Conferenza generale dell’Organizzazione internazionale del Lavoro il
+nove ottobre mille novecento quarantasei, nel corso della sua ventinovesima sessione, riunitasi a Montréal.
 I testi francese ed inglese del presente istrumento d’emendamento fanno parimente
 fede.
 In fede di che hanno apposto le loro firme, in questo primo giorno di novembre
@@ -928,8 +979,8 @@ In fede di che hanno apposto le loro firme, in questo primo giorno di novembre
 Il Presidente della Conferenza:
 Humphrey Mitchell
 
-Il Direttore generale dell’Ufficio
-internazionale del Lavoro:
+Il Direttore generale
+dell’Ufficio internazionale del Lavoro:
 Edward Phelan
 
 20
@@ -938,7 +989,7 @@ Edward Phelan
 
 Tutela dei lavoratori
 
-Elenco dei membri, il 3 dicembre 2001
+Elenco dei membri, il 9 maggio 201214
 Membro dal
 
 Afganistan
@@ -981,10 +1032,7 @@ Comores
 Congo (Kinshasa)
 Congo (Rep. di Brazzaville)
 Corea (Sud)
-Costa d’Avorio
-Costarica
-Croazia
-Cuba
+14
 
 1934
 1920 al 1967 e dal 1991
@@ -1026,18 +1074,23 @@ Cuba
 1960
 1960
 1991
-1960
-1920 al 1927 e dal 1944
-1992
-1919
+
+RU 1973 1623, 1976 1526, 1981 1240, 1985 280, 2002 474 e 2012 3049.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 21
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
 Membro dal
 
+Costa d’Avorio
+Costarica
+Croazia
+Cuba
 Danimarca
 Dominica
 Ecuador
@@ -1063,8 +1116,8 @@ Grenada
 Guaiana
 Guatemala
 Guinea
-Guinea-Bissau
 Guinea Equatoriale
+Guinea-Bissau
 Haiti
 Honduras
 India
@@ -1076,16 +1129,16 @@ Islanda
 Isole Salmon
 Israele
 Italia
-Jugoslavia
 Kasakstan
 Kenya
 Kirghizistan
 Kiribati
-Kuwait
-Laos
-Lesotho
 22
 
+1960
+1920 al 1927 e dal 1944
+1992
+1919
 1920
 1982
 1934
@@ -1111,8 +1164,8 @@ Lesotho
 1966
 1919 al 1938 e dal 1945
 1959
-1977
 1981
+1977
 1919
 1919 al 1938 e dal 1955
 1919
@@ -1124,14 +1177,10 @@ Lesotho
 1984
 1949
 1919 al 1939 e dal 1945
-1919 al 1949 e dal 1951
 1993
 1964
 1992
 2000
-1961
-1964
-1966 al 1971 e dal 1980
 
 0.820.1
 
@@ -1139,6 +1188,9 @@ Tutela dei lavoratori
 
 Membro dal
 
+Kuwait
+Laos
+Lesotho
 Lettonia
 Libano
 Liberia
@@ -1149,14 +1201,17 @@ Macedonia
 Madagascar
 Malawi
 Malaysia
+Maldive
 Mali
 Malta
 Marocco
+Marshall, Isole
 Mauritania
 Mauritius
 Messico
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -1177,15 +1232,12 @@ Polonia
 Portogallo
 Qatar
 Regno Unito
-Repubblica ceca
 Rep. Centro Africana
 Rep. dello Zaire
-Rep. Dominicana
-Romania
-Russia
-Rwanda
-Saint-Kitts e Nevis
 
+1961
+1964
+1966 al 1971 e dal 1980
 1991
 1948
 1919
@@ -1196,14 +1248,17 @@ Saint-Kitts e Nevis
 1960
 1965
 1957
+15 maggio 2009
 1960
 1965
 1956
+3 luglio 2007
 1961
 1969
 1931
 1992
 1968
+14 luglio 2006
 1976
 1948
 1978
@@ -1224,28 +1279,30 @@ Saint-Kitts e Nevis
 1919
 1972
 1919
-1993
 1960
 1960
-1924
-1919 al 1942 e dal 1956
-1934 al 1940 e dal 1954
-1962
-1996
 23
 
 0.820.1
 
-Organizzazione internazionale del Lavoro - Costituzione
+Organizzazione internazionale del Lavoro. Cost.
 
 Membro dal
 
+Rep. Dominicana
+Repubblica ceca
+Romania
+Russia
+Rwanda
+Saint-Kitts e Nevis
 Salvador
-Santa Lucia
+Samoa
 San Marino
 San Vincenzo e Grenadine
+Santa Lucia
 Sao Tomé e Principe
 Senegal
+Serbia
 Seychelles
 Sierra Leone
 Singapore
@@ -1265,30 +1322,35 @@ Swaziland
 Tagikistan
 Tanzania
 Thailandia
+Timor Est
 Togo
 Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
+Tuvalu
 Ucraina
 Uganda
 Ungheria
 Uruguay
 Uzbekistan
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
-
+Vanuatu
 24
 
+1924
+1993
+1919 al 1942 e dal 1956
+1934 al 1940 e dal 1954
+1962
+1996
 1920 al 1939 e dal 1948
-1980
+11 marzo 2005
 1982
 1995
+1980
 1982
 1960
+1919 al 1949 e dal 1951
 1977
 1961
 1965
@@ -1308,18 +1370,42 @@ Zimbabwe
 1993
 1962
 1919
+19 agosto 2003
 1960
 1963
 1956
 1932
 1993
+27 maggio 2008
 1954
 1963
 1922
 1919
 1992
+22 maggio 2003
+
+0.820.1
+
+Tutela dei lavoratori
+
+Membro dal
+
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
 1920 al 1957 e dal 1958
 1950 al 1985 e dal 1992
 1965
 1964
 1980
+
+25
+
+0.820.1
+
+26
+
+Organizzazione internazionale del Lavoro. Cost.
