@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170307/fr"
+version: "2012-05-09"
+source: "https://www.lexfind.ch/tolv/170308/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -24,9 +24,11 @@ arrête :
 
 Chapitre I(9) Dispositions générales
 Art. 1 (13) Compétence
-Le département de la sécurité, de la police et de l’environnement (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
+1 Le département de la sécurité, de la police et de l’environnement (ci-après : département) est l’autorité compétente pour appliquer la loi et le présent règlement.
+2 Le département tient à jour les données relatives aux notaires du canton figurant dans le registre suisse des personnes habilitées à dresser des actes authentiques, conformément à
+l'ordonnance fédérale sur l'acte authentique électronique, du 23 septembre 2011.(15)
 
-Chapitre IA(9) Actes notariés, minutes et répertoires
+Chapitre IA(15) Actes notariés, minutes, expéditions, copies certifiées, sceau et répertoires
 Art. 1A (9) Modalités de l’instrumentation
 1 Les actes doivent être écrits ou imprimés par tous les moyens techniques propres à en assurer la conservation, sur bon papier en un seul et même contexte, lisiblement, sans blanc,
 lacune ou intervalle, sous réserve de l’indication des titres, des chapitres et des paragraphes. Ils doivent énoncer, en toutes lettres, les sommes et les dates convenues entre les
@@ -34,12 +36,31 @@ parties. Dans les inventaires, partages et autres actes comportant des listes d�
 2 Il ne doit y avoir ni surcharge, ni interligne, ni addition dans le corps de l’acte. Les mots surchargés, interlignés ou ajoutés sont nuls. Les mots qui doivent être rayés le sont de
 manière que leur nombre puisse en être constaté à la marge de leur page correspondante ou à la fin de l’acte et que leur suppression soit approuvée par tous les signataires au moyen
 de leur paraphe ou de leur signature. Les renvois sont écrits à la marge de leur page correspondante ou à la fin de l’acte et approuvés, de même, par tous les signataires.
+3 Lorsque le notaire dresse le procès-verbal d’une assemblée générale ou d’une séance de conseil d’administration se tenant simultanément en plusieurs lieux, il fait mention dans
+l'acte de la vérification effectuée par le président, depuis le site principal, du bon fonctionnement des moyens techniques mis à disposition des divers participants, notaire y compris.
+Ces moyens doivent permettre aux participants d'interagir de manière effective tout au long des débats. (15)
 Art. 2 Paraphe
 Chacune des parties et le notaire, appelés à signer l’acte, apposent leur paraphe en marge de chaque feuillet ou feuille de l’acte.
-Art. 3 Sceau
+Art. 2A (15) Modalités de délivrance des expéditions
+L'expédition peut être délivrée sous forme matérialisée (papier) ou électronique. Dans ce dernier cas, le notaire doit recourir à une signature électronique qualifiée au sens de la loi
+fédérale sur les services de certification dans le domaine de la signature électronique, du 19 décembre 2003.
+Art. 3 (15) Sceau
 1 Le notaire dispose d’un sceau portant ses nom et qualité, ainsi que les armes de la République et canton de Genève.
-2 Les expéditions de ses actes et les actes qu’il délivre en brevet doivent en porter la marque ou l’empreinte. Si ces expéditeurs ou brevets se composent de plusieurs feuilles ou
-feuillets, ceux-ci sont paraphés ou reliés.
+2 Le sceau peut également revêtir une forme électronique. Il consiste alors en une signature électronique qualifiée (au sens de la loi fédérale sur les services de certification dans le
+domaine de la signature électronique, du 19 décembre 2003) assortie d'une représentation graphique portant les mêmes indications que celles figurant à l'alinéa 1.
+3 Les expéditions des actes et les actes que le notaire délivre en brevet doivent porter la marque ou l'empreinte du sceau et, pour ceux délivrés sous forme électronique, la
+représentation graphique précitée. Sous réserve de leur forme matérialisée ou non, la marque, l'empreinte ou le graphisme sont identiques.
+4 Si ces expéditions ou brevets se composent de plusieurs feuilles ou feuillets, ceux-ci sont paraphés ou reliés.
+Art. 3A (15) Modalités de la légalisation électronique
+1 La légalisation peut porter sur une signature manuscrite, une marque ou une signature électronique (quel que soit son type) au sens de la loi fédérale sur les services de certification
+dans le domaine de la signature électronique, du 19 décembre 2003, ou d'une législation étrangère.
+2 Dans ces derniers cas, le notaire vérifie et certifie que la signature électronique provient de son ayant droit légitime (attestation de non‑usurpation de la signature électronique).
+Art. 3B (15) Modalités de la copie certifiée électronique
+La certification de conformité d'une copie à un document original peut être apposée sur la copie papier (photocopie) ou électronique (scan) du document en question. Dans le dernier
+cas, le notaire intègre sa certification de conformité à sa signature électronique qualifiée au sens de la loi fédérale sur les services de certification dans le domaine de la signature
+électronique, du 19 décembre 2003.
+Art. 3C (15) Modalités de la conservation des minutes
+Le notaire conserve avec ordre et soin les minutes de ses actes.
 Art. 4 Remplacement d’un notaire
 Dans le cas prévu à l’article 29 de la loi, il est dressé en 2 exemplaires un état sommaire des pièces transmises. Le notaire en prend charge par une déclaration mise au pied de cet
 état, dont il garde un des exemplaires et dont l’autre est déposé à la chancellerie d’Etat.
@@ -69,6 +90,7 @@ Art. 7 Admission
 3 Un émolument de 800 F doit être versé au département, préalablement à l’examen. (4)
 Art. 8 (11) Commission d’examens
 La commission d'examens se réunit à huis clos.
+
 Art. 9 (7) Nature de l’examen
 1 L'examen comprend une épreuve de droit notarial, ainsi que des épreuves orales et écrites portant sur les connaissances théoriques et pratiques des candidats. L'examen se déroule
 à huis clos.(11)
@@ -78,7 +100,8 @@ Art. 10 Epreuve de droit notarial (7)
 2 Elle est passée devant une sous-commission formée de 2 notaires au moins.
 3 Le maximum est 6. L’épreuve est réussie si la note obtenue est au moins de 4.
 4 En cas de note égale ou supérieure à 5, l’épreuve est définitivement acquise.
-5 Le candidat peut demander à passer l’épreuve dès qu’il a accompli 2 ans de stage.
+5 Le candidat peut demander à passer l'épreuve dès qu'il a accompli 3 ans de stage et après remise de l'attestation relative à l'aptitude à se présenter à l'examen de droit notarial,
+délivrée par son maître de stage.(15)
 6 Si le candidat échoue à 3 reprises, il ne peut se présenter à nouveau.
 7 En cas d’échec, le candidat peut recourir contre le résultat de l’épreuve auprès de la chambre administrative de la Cour de justice (14). Cette dernière ne peut contrôler que la légalité
 du résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.(5)
@@ -90,7 +113,6 @@ b) droit immobilier et droit des obligations;
 c) droit de l'entreprise et droit fiscal;
 d) droit genevois dans les matières concernant le notariat. (7)
 Art. 12(4) Epreuves écrites
-
 1 Les épreuves écrites sont au nombre de 4, dont 3 consistent dans la rédaction d’un acte notarié, à laquelle peuvent s’ajouter des questions ponctuelles.
 2 Elles portent sur les branches suivantes :
 a) droit civil (sauf droits réels);
@@ -150,6 +172,7 @@ de compensation, ni de nantissement.(2)
 5 Le notaire doit être en tout temps en mesure de remettre aux ayants droit tous les papiers-valeurs, titres et fonds qui lui ont été confiés. (2)
 
 Chapitre VII Dispositions finales et transitoires
+
 Art. 17 Clause abrogatoire
 Le règlement d’exécution de la loi sur le notariat, du 5 février 1943, est abrogé.
 Art. 18 Dispositions transitoires
@@ -207,12 +230,14 @@ Entrée en vigueur
 18.05.2010
 03.11.2010
 01.01.2011
+02.05.2012
 
 01.08.2009
 01.06.2010
 18.05.2010
 11.11.2010
 01.01.2011
+09.05.2012
 
 Modifications :
 1. n.t. : dénomination du département (5)
@@ -236,3 +261,5 @@ n.t. : 14
 12. n.t. : rectification selon 7C/1, B 2 05 (1, 5)
 13. n.t. : 1
 14. n.t. : rectification selon 7C/1, B 2 05 (10/7, 13A)
+15. n. : 1/2, 1A/3, 2A, 3A, 3B, 3C;
+n.t. : chap. IA, 3, 10/5
