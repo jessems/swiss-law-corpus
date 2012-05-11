@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 08"
 title: "Loi sur la formation continue des adultes"
 lang: "fr"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/172086/fr"
+version: "2012-05-12"
+source: "https://www.lexfind.ch/tolv/172087/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31105"
 format: "pdf"
 ---
@@ -31,23 +31,22 @@ développer leur culture générale ou leurs qualifications professionnelles.
 2 Elle tient compte de la volonté de mieux développer les activités économiques, sociales, culturelles et environnementales de la cité, dans le cadre du développement durable.
 Art. 3 Moyens
 1 L’Etat encourage la formation continue :
-a) par l’aide aux personnes sous forme d’exonération de taxes, d’allocations, de prêts, de remboursement de frais et subsides;
+a) (10)
 b) par des chèques annuels de formation continue;
 c) par des subventions à des actions de formation dispensée dans le cadre d’institutions de formation à but non lucratif;
 d) par des actions de promotion et l’encouragement à tout établissement d’enseignement public à ouvrir ces formations aux adultes actifs professionnellement ou à la recherche
 d’un emploi;
 e) par un encouragement aux partenaires sociaux à convenir de congés payés, permettant aux salariés de participer à la formation continue pendant les jours ouvrables;
 f) par le développement de formation pour formateurs d’adultes.
-2 Les montants ainsi que les conditions et modalités d’octroi des aides financières individuelles mentionnées à la lettre a de l’alinéa 1 sont fixés par la loi sur l’orientation, la formation
-professionnelle et le travail des jeunes gens, du 21 juin 1985 (ci-après : loi sur la formation professionnelle), ainsi que par la loi sur l’encouragement aux études, du 4 octobre 1989 (ciaprès : la loi sur l’encouragement).
+2 (10)
 3 Les conditions et modalités d’octroi de la subvention prévue à la lettre c de l’alinéa 1 sont précisées dans la loi sur la formation professionnelle ainsi que dans les autres lois et
 règlements applicables en la matière.
 Art. 4 Etablissements et institutions de formation
 1 Dans la règle, la formation continue au sens de l’article 2 de la présente loi est dispensée par :
 a) les établissements de l’enseignement public postobligatoire;
 b) les collectivités publiques qui dépendent de l’Etat et les établissements de droit public;
-c) les établissements subventionnés ou privés reconnus au sens de l’article 6, alinéa 2, de la loi sur l’encouragement;
-d) les institutions réputées d’utilité publique, définies dans le règlement d’application de la loi sur la formation ,du 1 er juillet 1987;
+c) (10)
+d) les institutions réputées d’utilité publique, définies dans le règlement d’application de la loi sur la formation professionnelle, du 17 mars 2008; (10)
 e) les associations professionnelles représentatives de professions et/ou formations réglementées au plan fédéral, intercantonal ou cantonal;
 f) d’autres institutions pour les formations agréées par la commission de réinsertion professionnelle instituée par la loi sur le service de l’emploi et la location de services, du 18
 septembre 1992, article 16, alinéa 2, lettre d.
@@ -75,11 +74,17 @@ Lorsque le taux de chômage atteint 4%, l'Etat accentue fortement son effort de 
 professionnelle et continue un montant extraordinaire équivalent à la somme que la fondation(5) a allouée l'année précédente à la formation des adultes.
 
 Chapitre II Chèques annuels de formation
-Art. 9 Nature et montant du chèque annuel de formation
-1 Le chèque annuel de formation correspond au coût de 40 heures de cours de formation continue dispensées à Genève dans tous les domaines d’activités.
+Art. 9 Buts, nature et montant du chèque annuel de formation (10)
+1 Le chèque annuel de formation vise les buts suivants :
+a) faciliter l’accès des cours aux personnes les plus faiblement qualifiées;
+b) favoriser la fréquentation des cours permettant d’obtenir une qualification professionnelle;
+c) encourager les adultes à se former tout au long de leur vie;
+d) offrir des formations adaptées aux besoins des publics concernés;
+e) assurer un dispositif de qualité. (10)
 2 Il est octroyé en vue de l’acquisition de connaissances de base, y compris la culture générale, et de connaissances professionnelles qualifiées, le développement des possibilités de
 perfectionnement et de recyclage professionnels, ainsi que l’acquisition de nouvelles formations.
-3 Le montant du chèque annuel de formation ne peut être supérieur à 750 F.
+3 Le chèque annuel de formation correspond au coût de 40 heures de cours de formation continue dispensées à Genève dans tous les domaines d’activité. Des exceptions à ce
+principe peuvent être prévues par voie réglementaire. Le montant du chèque annuel de formation ne peut être supérieur à 750 F.(10)
 4 Afin d'encourager durablement la formation continue des adultes, il est possible, en dérogation à l'alinéa 3 du présent article, de financer une formation jusqu'à concurrence de 2 250 F
 par période de 3 ans (soit 3 fois 750 F) dans les 2 cas suivants :
 a) le cours proposé fait partie intégrante d'une formation qualifiante conduisant à l'obtention d'un titre reconnu officiellement;
@@ -90,32 +95,34 @@ Art. 10 Bénéficiaires
 1 Le service des allocations d'études et d'apprentissage (ci-après : service) délivre un chèque annuel de formation :
 a) aux personnes majeures domiciliées et contribuables dans le canton depuis 1 an au moins au moment de la demande;
 b) aux personnes majeures qui sont au bénéfice d'un permis de travailleur frontalier depuis 1 an au moins au moment de la demande;
+
 c) aux Confédérés majeurs domiciliés en zone frontalière et qui travaillent dans le canton depuis 1 an au moins au moment de la demande. (1)
 2 Le chèque annuel de formation est en principe cumulable d’un an à l’autre pendant 3 ans au maximum. A chaque nouvelle demande, il est examiné si les conditions d’octroi
 demeurent remplies.
-Art. 11 Limite de revenu et autres conditions et modalités d’octroi
-
-1 Pour l’octroi du chèque annuel de formation, la limite du revenu brut annuel, au sens de l’alinéa 3, s’élève à :
+Art. 11(10) Limite de revenu et autres conditions et modalités d’octroi
+1 Pour l’octroi du chèque annuel de formation, la limite du revenu brut annuel, au sens de l’alinéa 2, s’élève à :
 a) 88 340 F pour la personne célibataire;
-b) 103 260 F pour la personne mariée ou liée par un partenariat enregistré. (4)
-2 La limite du revenu selon l’alinéa 1 est augmentée d’un montant de 7 460 F pour chaque enfant à charge, selon la législation cantonale en matière fiscale.
-3 Le revenu annuel pris en considération, à concurrence des limites fixées à l’alinéa 1, se compose ainsi :
-a) revenu annuel brut déclaré à l’administration fiscale cantonale par la personne qui sollicite le chèque de formation, y compris celui de son conjoint ou partenaire enregistré, à
-l’exclusion toutefois des éventuelles allocations familiales comprises dans ce revenu brut;(4)
-b) fortune nette déclarée à l’administration fiscale cantonale, après déduction d’une franchise de 30 000 F. Une franchise supplémentaire de 30 000 F par enfant à charge est en
-outre déduite de la fortune du groupe familial.
-4 Le règlement précise les modalités d’octroi.
+b) 132 510 F pour la personne mariée ou liée par un partenariat enregistré.
+2 Entrent dans la composition du revenu annuel brut au sens de l’alinéa 1 :
+a) le revenu annuel brut déclaré à l’administration fiscale cantonale par la personne qui sollicite le chèque de formation, y compris celui de son conjoint ou partenaire enregistré, à
+l’exclusion toutefois des éventuelles allocations familiales comprises dans ce revenu brut;
+b) la fortune nette déclarée à l’administration fiscale cantonale, après déduction d’une franchise de 30 000 F. Une franchise supplémentaire de 30 000 F par enfant à charge, au
+sens de la législation cantonale en matière fiscale, est en outre déduite de la fortune du groupe familial.
+3 Un montant de 7 460 F pour chaque enfant à charge est ajouté à la limite du revenu admissible.
+4 La personne intéressée doit remettre, avant le début du cours, sauf cas de force majeure, la formule de demande d’un chèque annuel de formation, dûment remplie, à l’office pour
+l’orientation, la formation professionnelle et continue, à l’un de ses centres ou au service. A défaut, sa demande ne sera pas prise en compte.
+5 Le règlement précise les modalités d’octroi.
 Art. 12 Analyse et évaluation
-1 L’application des dispositions du présent chapitre doit faire l’objet d’une évaluation portant sur les rapports coût/fiabilité des prestations individuelles d’une part, dépenses
-consenties/effets généraux escomptés d’autre part au terme de quatre années d’application. L’évaluation porte notamment sur l’évolution du nombre de personnes en formation, sur la
-nature de la demande, sur l’effet de la loi sur l’employabilité, sur l’insertion professionnelle, en particulier des personnes peu qualifiées.
+1 L’application des dispositions du présent chapitre doit être évaluée tous les 4 ans, en regard de l’ensemble des interventions de l’Etat en matière de formation continue. (10)
 2 L’analyse de l’utilisation de chèques de formation fait l’objet d’un rapport annuel des institutions de formation au Grand Conseil par l’intermédiaire de l'office pour l’orientation, la
 formation professionnelle et continue.
-3 Le Conseil d’Etat mandate la commission externe d’évaluation des politiques publiques pour établir un rapport d’évaluation tous les quatre ans. Il le transmet au Grand Conseil.
+3 Le Conseil d’Etat mandate la commission externe d’évaluation des politiques publiques pour établir un rapport d’évaluation tous les 4 ans. Il le transmet au Grand Conseil.
+4 L’office pour l’orientation, la formation professionnelle et continue, en collaboration avec les services des départements compétents, évalue annuellement les objectifs définis à l’article
+9, alinéa 1. Il établit en particulier le suivi statistique des demandes.(10)
 Art. 13 Indexation
-1 Les montants en francs mentionnés aux articles 9, alinéa 3, et 11, alinéas 1 et 2, de la présente loi sont indexés sur l’indice genevois des prix à la consommation calculé au 1 er mai,
-pour autant que l’indice ait varié de plus de 1,5% depuis la précédente indexation. L’indexation déploie ses effets au 1er septembre. Les montants sont arrondis à la dizaine inférieure ou
-supérieure la plus proche.
+1 Les montants en francs mentionnés aux articles 9, alinéa 3, et 11, alinéas 1 et 3, sont indexés sur l’indice genevois des prix à la consommation calculé au 1 er mai, pour autant que
+l’indice ait varié de plus de 1,5% depuis la précédente indexation. L’indexation déploie ses effets au 1 er septembre. Les montants sont arrondis à la dizaine inférieure ou supérieure la
+plus proche.(10)
 2 Le Conseil d’Etat assure l’indexation prévue à l’alinéa 1. Toutefois, il peut y renoncer en tout ou en partie et pour une ou plusieurs périodes annuelles lorsque des motifs impérieux
 d’ordre budgétaire le commandent. En cas de reprise de l’indexation, le montant de celle-ci est déterminé en fonction d’une variation de l’indice de plus de 1,5%, calculé depuis le 1er
 mai de l’année précédant celle où intervient la nouvelle décision d’indexation.
@@ -163,6 +170,7 @@ Entrée en vigueur
 17.12.2009
 18.05.2010
 01.01.2011
+16.03.2012
 
 27.07.2002
 27.01.2007
@@ -173,6 +181,7 @@ Entrée en vigueur
 01.11.2011
 18.05.2010
 01.01.2011
+12.05.2012
 
 Modifications :
 1. n.t. : 4/2, 10/1
@@ -184,3 +193,6 @@ Modifications :
 7. n. : 9/4
 8. n.t. : rectification selon 7C/1, B 2 05 (15/2)
 9. n.t. : rectification selon 7C/1, B 2 05 (17/2)
+10. n. : 12/4;
+n.t. : 4/1d, 9(note), 9/1, 9/3, 11, 12/1, 13/1;
+a. : 3/1a, 3/2, 4/1c
