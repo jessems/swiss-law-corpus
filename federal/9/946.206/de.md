@@ -4,8 +4,8 @@ sr: "946.206"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316"
 title: "Verordnung vom 7. August 1990 über Wirtschaftsmassnahmen gegenüber der Republik Irak"
 lang: "de"
-version: "2006-06-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20060619/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20060619-de-pdf-a.pdf"
+version: "2012-05-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1316_1316_1316/20120514/de/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1316_1316_1316-20120514-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ der Republik Irak1
 
 946.206
 
-vom 7. August 1990 (Stand am 27. Juni 2006)
+vom 7. August 1990 (Stand am 14. Mai 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Bundesgesetzes vom 22. März 20022 über
@@ -43,40 +43,40 @@ Republik Irak ausgeführt wurden.
 2 Die rechtswidrige Ausfuhr eines Kulturguts wird vermutet, wenn dieses sich nach
 
 dem 2. August 1990 nachweislich in der Republik Irak befunden hat.
-Art. 29
-
-Sperrung von Geldern und wirtschaftlichen Ressourcen10
-
-1 Gesperrt sind Gelder und wirtschaftliche Ressourcen:
 
 AS 1990 1316
 1
-Fassung gemäss Ziff. I der V vom 11. März 1991 (AS 1991 784).
+Fassung gemäss Ziff. I der V vom 11. März 1991, in Kraft seit 12. März 1991
+(AS 1991 784).
 2
 SR 946.231
 3
 Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3959).
 4
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003
+(AS 2003 1887).
 5
-Fassung gemäss Ziff. I der V vom 3. Nov. 2004 (AS 2004 4553).
+Fassung gemäss Ziff. I der V vom 3. Nov. 2004, in Kraft seit 10. Nov. 2004
+(AS 2004 4553).
 6
 SR 514.51
 7
 SR 946.202
 8
-Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-9
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-10
-Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
+Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003
+(AS 2003 1887).
 
 1
 
 946.206
+Art. 29
 
 Aussenhandel
+
+Sperrung von Geldern und wirtschaftlichen Ressourcen10
+
+1 Gesperrt sind Gelder und wirtschaftliche Ressourcen:
 
 a.
 
@@ -102,51 +102,50 @@ deren Weisungen handeln.11
 nehmen und Körperschaften werden im Anhang aufgeführt. Das Eidgenössische
 Volkswirtschaftsdepartement führt den Anhang nach den Vorgaben der Vereinten
 Nationen nach.12
-3 Das Staatssekretariat für Wirtschaft (seco) kann nach Rücksprache mit den zustän-
+3 Das
 
-digen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten
-und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten Konten,
-Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen zum Schutze schweizerischer Interessen oder zur Vermeidung von
-Härtefällen ausnahmsweise bewilligen.13
+Staatssekretariat für Wirtschaft (SECO) kann nach Rücksprache mit den
+zuständigen Stellen des Eidgenössischen Departements für auswärtige Angelegenheiten und des Eidgenössischen Finanzdepartements Zahlungen aus gesperrten
+Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter
+wirtschaftlicher Ressourcen zum Schutze schweizerischer Interessen oder zur Vermeidung von Härtefällen ausnahmsweise bewilligen.13
+
+9
+10
+11
+12
+13
+
+2
+
+Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003
+(AS 2003 1887).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2581).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2581).
+Fassung gemäss Ziff. I der V vom 12. Mai 2004, in Kraft seit 13. Mai 2004
+(AS 2004 2455).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2581).
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
 Art. 2a14
+
+946.206
 
 Meldepflichten15
 
 1 Personen und Institutionen, die Gelder halten oder verwalten, von denen anzuneh-
 
 men ist, dass sie unter die Sperrung nach Artikel 2 Absatz 1 fallen, müssen diese
-dem seco unverzüglich melden.16
+dem SECO unverzüglich melden.16
 1bis Personen und Institutionen, die Kenntnisse über wirtschaftliche Ressourcen
 haben, von denen anzunehmen ist, dass sie unter die Sperrung nach Artikel 2 Absatz
-1 fallen, müssen diese dem seco unverzüglich melden.17
+1 fallen, müssen diese dem SECO unverzüglich melden.17
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.18
-
-11
-12
-13
-14
-15
-16
-17
-18
-
-2
-
-Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
-Fassung gemäss Ziff. I der V vom 12. Mai 2004 (AS 2004 2455).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 864).
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
-Fassung gemäss Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 3 Personen und Institutionen, die im Besitz von Kulturgütern nach Artikel 1a sind,
 müssen diese dem Bundesamt für Kultur unverzüglich melden.19
 
@@ -171,7 +170,41 @@ b.
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht; ausgenommen sind normale Verwaltungshandlungen von Finanzinstituten;
 
 c.21 wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
-ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
+ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbe-
+
+14
+15
+16
+17
+18
+19
+20
+21
+
+Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 10. April 2003
+(AS 2003 864).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003
+(AS 2003 1887).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003
+(AS 2003 1887).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2581).
+Fassung gemäss Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2581).
+Eingefügt durch Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003
+(AS 2003 1887).
+Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 10. April 2003
+(AS 2003 864).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2581).
+
+3
+
+946.206
+
+Aussenhandel
+
+sondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
 Buchstabe a;
 d.22 Sperrung wirtschaftlicher Ressourcen: die Verhinderung ihrer Verwendung
 zum Erwerb von Geldern, Waren oder Dienstleistungen, einschliesslich des
@@ -180,7 +213,7 @@ Art. 2c23
 
 Vollzug der Sperrung wirtschaftlicher Ressourcen
 
-Die zuständigen Behörden ergreifen auf Anweisung des seco die für die Sperrung
+Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sperrung
 wirtschaftlicher Ressourcen notwendigen Massnahmen, z.B. die Anmerkung einer
 Verfügungssperre im Grundbuch oder die Pfändung oder Versiegelung von Luxusgütern.
 Art. 324
@@ -190,27 +223,6 @@ Garantieleistungen
 Es ist verboten, Garantieleistungen gegenüber folgenden Personen zu erbringen,
 wenn diese Garantieleistungen auf einen Vertrag oder ein Geschäft zurückzuführen
 sind, dessen Durchführung direkt oder indirekt durch Massnahmen beeinträchtigt
-
-19
-20
-21
-22
-23
-24
-
-Eingefügt durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 864).
-Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
-Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
-Eingefügt durch Ziff. I der V vom 18. Mai 2004 (AS 2004 2581).
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-
-3
-
-946.206
-
-Aussenhandel
-
 wurde, die vom Sicherheitsrat der Vereinten Nationen im Rahmen der Resolution
 661 (1990) und damit in Verbindung stehender Resolutionen beschlossen wurden:
 a.
@@ -224,7 +236,8 @@ natürliche oder juristische Personen in der Republik Irak;
 c.
 
 natürliche oder juristische Personen, die direkt oder indirekt im Auftrag oder
-zu Gunsten einer der unter den Buchstaben a und b erwähnten Personen handeln.
+zu Gunsten einer der unter den Buchstaben a und b erwähnten Personen
+handeln.
 
 Art. 425
 Art. 4a26
@@ -232,6 +245,15 @@ Art. 4a26
 Immunität
 
 Nicht mit Arrest belegt oder gepfändet werden können:
+
+22
+23
+24
+25
+26
+
+4
+
 a.
 
 Erdöl und Erdölprodukte, die aus dem Irak ausgeführt werden, solange sie in
@@ -244,13 +266,27 @@ Konnossemente und andere Dokumente sowie Zahlungen im Zusammenhang mit Ausfuhren
 c.
 
 der Erlös aus dem Verkauf von Erdöl und Erdölprodukten nach Buchstabe a.
+Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2581).
+Eingefügt durch Ziff. I der V vom 18. Mai 2004, in Kraft seit 20. Mai 2004
+(AS 2004 2581).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003
+(AS 2003 1887).
+Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 25. Juni 2003
+(AS 2003 1887).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Fassung gemäss Ziff. I
+der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003 (AS 2003 1887).
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
 
 Art. 4b27
 Art. 4c28
 
 Kontrolle
 
-1 Das seco führt die Kontrollen durch.
+1 Das SECO führt die Kontrollen durch.
 2 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 3 Die Kontrolle der Massnahmen im Bereich der Kulturgüter obliegt dem Bundesamt
 
@@ -264,36 +300,10 @@ Strafbestimmungen
 gegen Artikel 1, 1a, 2 oder 3 dieser Verordnung verstösst, wird nach
 Artikel 9 des Embargogesetzes bestraft.31
 
-25
-26
-27
-28
-29
-30
-31
-
-4
-
-Aufgehoben durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Fassung gemäss Ziff. I
-der V vom 28. Mai 2003 (AS 2003 1887).
-Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Aufgehoben durch
-Ziff. I der V vom 30. Okt. 2002 (AS 2002 3959).
-Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3959).
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3959).
-Fassung gemäss Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 1bis Wer gegen Artikel 2a dieser Verordnung verstösst, wird nach Artikel 10 des
 
 Embargogesetzes bestraft.32
-2 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom seco
+2 Verstösse nach den Artikeln 9 und 10 des Embargogesetzes werden vom SECO
 
 verfolgt und beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 3 Vorbehalten bleiben die Artikel 11 und 14 Absatz 2 des Embargogesetzes.
@@ -308,15 +318,31 @@ Art. 7
 
 ihres Inkrafttretens nicht durch beidseitige Erfüllung beendet wurden.
 2 Diese Verordnung tritt am 7. August 1990, 11.00 Uhr, in Kraft.
-
+27
+28
+29
+30
+31
 32
 33
 34
 
-Eingefügt durch Ziff. I der V vom 9. April 2003 (AS 2003 864).
 Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Aufgehoben durch
-Ziff. I der V vom 30. Okt. 2002 (AS 2002 3959).
-Aufgehoben durch Ziff. I der V vom 28. Mai 2003 (AS 2003 1887).
+Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3959).
+Eingefügt durch Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3959).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003
+(AS 2003 1887).
+Fassung gemäss Ziff. I der V vom 30. Okt. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3959).
+Fassung gemäss Ziff. I der V vom 28. Mai 2003, in Kraft seit 25. Juni 2003
+(AS 2003 1887).
+Eingefügt durch Ziff. I der V vom 9. April 2003, in Kraft seit 10. April 2003
+(AS 2003 864).
+Eingefügt durch Ziff. I der V vom 26. Juni 1996 (AS 1996 1995). Aufgehoben durch
+Ziff. I der V vom 30. Okt. 2002, mit Wirkung seit 1. Jan. 2003 (AS 2002 3959).
+Aufgehoben durch Ziff. I der V vom 28. Mai 2003, mit Wirkung seit 25. Juni 2003
+(AS 2003 1887).
 
 5
 
@@ -354,7 +380,7 @@ NAME:
 
 Saddam Hussein Al-Tikriti
 
-‫ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﺻﺪﺍﻡ ﺣﺴﲔ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 ALIAS:
 
@@ -378,7 +404,7 @@ DPOB:
 
 1965 or 1966, Baghdad
 
-‫ﻗﺼﻲ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﻗﺼﻲ ﺻﺪﺍﻡ ﺣﺴﲔ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -391,9 +417,10 @@ Saddam’s second son; Oversaw Special Republican Guard,
 Special Security Organization, and Republican Guard
 
 Eingefügt durch Ziff. II der V vom 28. Mai 2003 (AS 2003 1887). Fassung gemäss
-Ziff. I der V des EVD vom 15. Juni 2006 (AS 2006 2545).
+Ziff. I der V des EVD vom 15. Juni 2006 (AS 2006 2545). Bereinigt gemäss Ziff. I der V
+des EVD vom 27. April 2012, in Kraft seit 14. Mai 2012 (AS 2012 2423).
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+Wirtschaftsmassnahmen gegenüber der Republik Irak
 
 946.206
 
@@ -406,7 +433,7 @@ DPOB:
 
 1964 or 1967, Baghdad
 
-‫ﻋﺪي ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﻋﺪﻱ ﺻﺪﺍﻡ ﺣﺴﲔ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -429,7 +456,7 @@ DPOB:
 
 Circa 1957, al-Awja, near Tikrit
 
-‫ﻋﺎﺑﺪ ﺣﺎﻣﺪ ﻣﺤﻤﻮد اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﻋﺎﺑﺪ ﺣﺎﻣﺪ ﳏﻤﻮﺩ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -449,7 +476,7 @@ DPOB:
 
 1943, al-Awja, Near Tikrit, Iraq
 
-‫ﻋﻠﻲ ﺣﺴﻦ اﻟﻤﺠﻴﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﻋﻠﻲ ﺣﺴﻦ ﺍﺠﻤﻟﻴﺪ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -471,7 +498,7 @@ DPOB:
 
 1942, al-Dur
 
-‫ﻋﺰت اﺑﺮاهﻴﻢ اﻟﺪوري‬
+‫ﻋﺰﺕ ﺍﺑﺮﺍﻫﻴﻢ ﺍﻟﺪﻭﺭﻱ‬
 
 NATIONALITY: Iraq
 
@@ -487,14 +514,13 @@ Deputy Commander-in-Chief of Iraqi Military, Deputy Secretary, Ba’th Party Reg
 
 (7)
 NAME:
+DPOB:
 
 Hani Abd-Al-Latif Tilfah Al-Tikriti
 
-DPOB:
+‫ﻫﺎﱐ ﻋﺒﺪ ﺍﻟﻠﻄﻴﻒ ﻃﻠﻔﺎﺡ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 c. 1962, al-Awja, near Tikrit
-
-‫هﺎﻧﻲ ﻋﺒﺪ اﻟﻠﻄﻴﻒ ﻃﻠﻔﺎح اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -510,7 +536,7 @@ DPOB:
 
 1941 or 1945, An Nasiriyah
 
-‫ﻋﺰﻳﺰ ﺻﺎﻟﺢ اﻟﻨﻮﻣﺎن‬
+‫ﻋﺰﻳﺰ ﺻﺎﱀ ﺍﻟﻨﻮﻣﺎﻥ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -521,14 +547,13 @@ Agrarian Reform (1986–1987)
 
 (9)
 NAME:
+DPOB:
 
 Muhammad Hamza Zubaidi
 
-DPOB:
+‫ﳏﻤﺪ ﲪﺰﺓ ﺯﺑﻴﺪﻱ‬
 
 1938, Babylon, Babil
-
-‫ﻣﺤﻤﺪ ﺣﻤﺰة زﺑﻴﺪي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -548,7 +573,7 @@ DPOB:
 
 1952 or 4 May 1955, Tikrit
 
-‫آﻤﺎل ﻣﺼﻄﻔﻰ ﻋﺒﺪ اﷲ‬
+‫ﻛﻤﺎﻝ ﻣﺼﻄﻔﻰ ﻋﺒﺪ ﺍﷲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -558,7 +583,7 @@ NATIONALITY: Iraq
 Republican Guard Secretary; Led Special Republican Guards
 and commanded both Republican Guard Corps
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+Wirtschaftsmassnahmen gegenüber der Republik Irak
 
 946.206
 
@@ -575,7 +600,7 @@ DPOB:
 
 1960, Salah al-Din
 
-‫ﺑﺮزان ﻋﺒﺪ اﻟﻐﻔﻮر ﺳﻠﻴﻤﺎن ﻣﺠﻴﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﺑﺮﺯﺍﻥ ﻋﺒﺪ ﺍﻟﻐﻔﻮﺭ ﺳﻠﻴﻤﺎﻥ ﳎﻴﺪ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -591,7 +616,7 @@ DPOB:
 
 c. 1946 or 1949 or 1960, Salah al-Din or al-Awja near Tikrit
 
-‫ﻣﺰاﺣﻢ ﺻﻌﺐ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﻣﺰﺍﺣﻢ ﺻﻌﺐ ﺣﺴﻦ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -608,7 +633,7 @@ DPOB:
 
 1950, Mosul
 
-‫إﺑﺮاهﻴﻢ أﺣﻤﺪ ﻋﺒﺪ اﻟﺴﺘﺎر ﻣﺤﻤﺪ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﺇﺑﺮﺍﻫﻴﻢ ﺃﲪﺪ ﻋﺒﺪ ﺍﻟﺴﺘﺎﺭ ﳏﻤﺪ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -620,8 +645,6 @@ NAME:
 
 Saif-al-Din Fulayyih Hassan Taha Al-Rawi
 
-‫ﺳﻴﻒ اﻟﺪﻳﻦ ﻓﻠﻴﺢ ﺣﺴﻦ ﻃﻪ اﻟﺮاوي‬
-
 ALIAS:
 
 Ayad Futayyih Al-Rawi
@@ -629,6 +652,8 @@ Ayad Futayyih Al-Rawi
 DPOB:
 
 1953, Ramadi
+
+‫ﺳﻴﻒ ﺍﻟﺪﻳﻦ ﻓﻠﻴﺢ ﺣﺴﻦ ﻃﻪ ﺍﻟﺮﺍﻭﻱ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -650,7 +675,7 @@ DPOB:
 
 c. 1954, Tikrit
 
-‫راﻓﻲ ﻋﺒﺪ اﻟﻠﻄﻴﻒ ﻃﻠﻔﺎح اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﺭﺍﰲ ﻋﺒﺪ ﺍﻟﻠﻄﻴﻒ ﻃﻠﻔﺎﺡ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -659,14 +684,13 @@ Director Of Directorate Of General Security
 
 (16)
 NAME:
+DPOB:
 
 Tahir Jalil Habbush Al-Tikriti
 
-DPOB:
+‫ﻃﺎﻫﺮ ﺟﻠﻴﻞ ﺣﺒﻮﺵ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 1950, Tikrit
-
-‫ﻃﺎهﺮ ﺟﻠﻴﻞ ﺣﺒﻮش اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -679,6 +703,8 @@ NAME:
 
 Hamid Raja Shalah Al-Tikriti
 
+‫ﺣﺎﻣﺪ ﺭﺟﺎ ﺻﻼﺡ ﺍﻟﺘﻜﺮﻳﱵ‬
+
 ALIAS:
 
 Hassan Al-Tikriti; Hamid Raja-Shalah Hassum Al-Tikriti;
@@ -686,8 +712,6 @@ Hassan Al-Tikriti; Hamid Raja-Shalah Hassum Al-Tikriti;
 DPOB:
 
 1950, Bayji, Salah al-Din Governorate
-
-‫ﺣﺎﻣﺪ رﺟﺎ ﺻﻼح اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -703,7 +727,7 @@ DPOB:
 
 c. 1941, ar-Rashidiyah, suburb of Baghdad
 
-‫ﻟﻄﻴﻒ ﻧﺼﻴﻒ ﺟﺎﺳﻢ اﻟﺪﻟﻴﻤﻲ‬
+‫ﻟﻄﻴﻒ ﻧﺼﻴﻒ ﺟﺎﺳﻢ ﺍﻟﺪﻟﻴﻤﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -713,7 +737,7 @@ NATIONALITY: Iraq
 Ba,th Party Military Bureau Deputy Chairman; Labor and Social
 Affairs Minister (1993–96)
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+Wirtschaftsmassnahmen gegenüber der Republik Irak
 
 946.206
 
@@ -726,7 +750,7 @@ DPOB:
 
 c. 1957 or 14 March 1942, either Mosul or Baghdad
 
-‫ﻋﺒﺪ اﻟﺘﻮاب ﻣﻼ ﺣﻮﻳﺶ‬
+‫ﻋﺒﺪ ﺍﻟﺘﻮﺍﺏ ﻣﻼ ﺣﻮﻳﺶ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -743,7 +767,7 @@ DPOB:
 
 c. 1938, Mosul
 
-‫ﻃﻪ ﻳﺎﺳﻴﻦ رﻣﻀﺎن اﻟﺠﺰراوي‬
+‫ﻃﻪ ﻳﺎﺳﲔ ﺭﻣﻀﺎﻥ ﺍﳉﺰﺭﺍﻭﻱ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -755,6 +779,8 @@ NAME:
 
 Rukan Razuki Abd-al-Ghafur Sulaiman Al-Tikriti
 
+‫ﺭﻭﻛﺎﻥ ﺭﺯﻭﻗﻲ ﻋﺒﺪ ﺍﻟﻐﻔﺎﺭ ﺳﻠﻴﻤﺎﻥ ﺍﻟﺘﻜﺮﻳﱵ‬
+
 ALIAS:
 
 Rukan Abdal-Ghaffur Sulayman al-Majid;
@@ -764,8 +790,6 @@ Rukan Abd al-Ghaffur al-Majid Al-Tikriti Abu Walid;
 DPOB:
 
 1956, Tikrit
-
-‫روآﺎن رزوﻗﻲ ﻋﺒﺪ اﻟﻐﻔﺎر ﺳﻠﻴﻤﺎن اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -781,7 +805,7 @@ DPOB:
 
 4 May 1955, al-Samnah, near Tikrit
 
-‫ﺟﻤﺎل ﻣﺼﻄﻔﻰ ﻋﺒﺪ اﷲ ﺳﻠﻄﺎن اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﲨﺎﻝ ﻣﺼﻄﻔﻰ ﻋﺒﺪ ﺍﷲ ﺳﻠﻄﺎﻥ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -796,14 +820,13 @@ Aussenhandel
 
 (23)
 NAME:
+DPOB:
 
 Mizban Khadr Hadi
 
-DPOB:
+‫ﻣﺰﺑﺎﻥ ﺧﻀﺮ ﻫﺎﺩﻱ‬
 
 1938, Mandali District, Diyala
-
-‫ﻣﺰﺑﺎن ﺧﻀﺮ هﺎدي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -813,14 +836,13 @@ Command Council since 1991
 
 (24)
 NAME:
+DPOB:
 
 Taha Muhyi-al-Din Ma’ruf
 
-DPOB:
+‫ﻃﻪ ﳏﻲ ﺍﻟﺪﻳﻦ ﻣﻌﺮﻭﻑ‬
 
 1924, Sulaymaniyah
-
-‫ﻃﻪ ﻣﺤﻲ اﻟﺪﻳﻦ ﻣﻌﺮوف‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -832,7 +854,7 @@ NAME:
 
 Tariq Aziz
 
-‫ﻃﺎرق ﻋﺰﻳﺰ‬
+‫ﻃﺎﺭﻕ ﻋﺰﻳﺰ‬
 
 ALIAS:
 
@@ -856,6 +878,8 @@ NAME:
 
 Walid Hamid Tawfiq Al-Tikriti
 
+‫ﻭﻟﻴﺪ ﺣﺎﻣﺪ ﺗﻮﻓﻴﻖ ﺍﻟﺘﻜﺮﻳﱵ‬
+
 ALIAS:
 
 Walid Hamid Tawfiq al-Nasiri
@@ -864,8 +888,6 @@ DPOB:
 
 1954, Tikrit
 
-‫وﻟﻴﺪ ﺣﺎﻣﺪ ﺗﻮﻓﻴﻖ اﻟﺘﻜﺮﻳﺘﻲ‬
-
 NATIONALITY: Iraq
 1483 BASIS:
 
@@ -873,7 +895,7 @@ NATIONALITY: Iraq
 
 Governor of Basrah
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+Wirtschaftsmassnahmen gegenüber der Republik Irak
 
 946.206
 
@@ -886,7 +908,7 @@ DPOB:
 
 1944, Mosul
 
-‫ﺳﻠﻄﺎن هﺎﺷﻢ أﺣﻤﺪ اﻟﻄﺎﺋﻲ‬
+‫ﺳﻠﻄﺎﻥ ﻫﺎﺷﻢ ﺃﲪﺪ ﺍﻟﻄﺎﺋﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -895,14 +917,13 @@ Minister of Defense
 
 (28)
 NAME:
+DPOB:
 
 Hikmat Mizban Ibrahim al-Azzawi
 
-DPOB:
+‫ﺣﻜﻤﺖ ﻣﺰﺑﺎﻥ ﺇﺑﺮﺍﻫﻴﻢ ﺍﻟﻌﺰﺍﻭﻱ‬
 
 1934, Diyala
-
-‫ﺣﻜﻤﺖ ﻣﺰﺑﺎن إﺑﺮاهﻴﻢ اﻟﻌﺰاوي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -911,14 +932,13 @@ Deputy Prime Minister and Finance Minister
 
 (29)
 NAME:
+DPOB:
 
 Mahmud Dhiyab Al-Ahmed
 
-DPOB:
+‫ﳏﻤﻮﺩ ﺫﻳﺎﺏ ﺍﻷﲪﺪ‬
 
 1953, Baghdad or Mosul
-
-‫ﻣﺤﻤﻮد ذﻳﺎب اﻷﺣﻤﺪ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -934,7 +954,7 @@ DPOB:
 
 c. 1942, Rawah
 
-‫ﻋﻴﺎد ﻓﺘﻴﺢ ﺧﻠﻴﻔﺔ اﻟﺮاوي‬
+‫ﻋﻴﺎﺩ ﻓﺘﻴﺢ ﺧﻠﻴﻔﺔ ﺍﻟﺮﺍﻭﻱ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -951,7 +971,7 @@ DPOB:
 
 c. 1948
 
-‫زهﻴﺮ ﻃﺎﻟﺐ ﻋﺒﺪ اﻟﺴﺘﺎر اﻟﻨﻘﻴﺐ‬
+‫ﺯﻫﲑ ﻃﺎﻟﺐ ﻋﺒﺪ ﺍﻟﺴﺘﺎﺭ ﺍﻟﻨﻘﻴﺐ‬
 
 NATIONALITY: Iraq
 
@@ -967,14 +987,13 @@ Director, Military Intelligence
 
 (32)
 NAME:
+DPOB:
 
 Amir Hamudi Hassan Al-Sa’di
 
-DPOB:
+‫ﻋﺎﻣﺮ ﲪﻮﺩﻱ ﺣﺴﻦ ﺍﻟﺴﻌﺪﻱ‬
 
 5 April 1938, Baghdad
-
-‫ﻋﺎﻣﺮ ﺣﻤﻮدي ﺣﺴﻦ اﻟﺴﻌﺪي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1015,14 +1034,13 @@ Unknown
 
 (33)
 NAME:
+DPOB:
 
 Amir Rashid Muhammad Al-Ubaidi
 
-DPOB:
+‫ﻋﺎﻣﺮ ﺭﺍﺷﺪ ﳏﻤﺪ ﺍﻟﻌﺒﻴﺪﻱ‬
 
 1939, Baghdad
-
-‫ﻋﺎﻣﺮ راﺷﺪ ﻣﺤﻤﺪ اﻟﻌﺒﻴﺪي‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1032,14 +1050,13 @@ Industrialization, early 1990s.
 
 (34)
 NAME:
+DPOB:
 
 Husam Muhammad Amin Al-Yassin
 
-DPOB:
+‫ﺣﺴﺎﻡ ﳏﻤﺪ ﺃﻣﲔ ﺍﻟﻴﺎﺳﲔ‬
 
 1953 or 1958, Tikrit
-
-‫ﺣﺴﺎم ﻣﺤﻤﺪ أﻣﻴﻦ اﻟﻴﺎﺳﻴﻦ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1048,7 +1065,7 @@ NATIONALITY: Iraq
 
 Head, National Monitoring Directorate
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+Wirtschaftsmassnahmen gegenüber der Republik Irak
 
 946.206
 
@@ -1061,7 +1078,7 @@ DPOB:
 
 1947 or 1949, al-Anbar Governate
 
-‫ﻣﺤﻤﺪ ﻣﻬﺪي اﻟﺼﺎﻟﺢ‬
+‫ﳏﻤﺪ ﻣﻬﺪﻱ ﺍﻟﺼﺎﱀ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1077,7 +1094,7 @@ DPOB:
 
 1947, Tikrit
 
-‫ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﺳﺒﻌﺎﻭﻱ ﺇﺑﺮﺍﻫﻴﻢ ﺣﺴﻦ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1091,7 +1108,7 @@ NAME:
 
 Watban Ibrahim Hassan Al-Tikriti
 
-‫وﻃﺒﺎن إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﻭﻃﺒﺎﻥ ﺇﺑﺮﺍﻫﻴﻢ ﺣﺴﻦ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 ALIAS:
 
@@ -1108,14 +1125,13 @@ Presidential Advisor; Minister Of Interior, Early 1990s; HalfBrother of Saddam H
 
 (38)
 NAME:
+DPOB:
 
 Barzan Ibrahim Hassan Al-Tikriti
 
-DPOB:
+‫ﺑﺮﺯﺍﻥ ﺇﺑﺮﺍﻫﻴﻢ ﺣﺴﻦ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 1951, Tikrit
-
-‫ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1131,14 +1147,13 @@ Aussenhandel
 
 (39)
 NAME:
+DPOB:
 
 Huda Salih Mahdi Ammash
 
-DPOB:
+‫ﻫﺪﻯ ﺻﺎﱀ ﻣﻬﺪﻱ ﻋﻤﺎﺵ‬
 
 1953, Baghdad
-
-‫هﺪى ﺻﺎﻟﺢ ﻣﻬﺪي ﻋﻤﺎش‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1157,7 +1172,7 @@ DPOB:
 
 1947
 
-‫ﻋﺒﺪ اﻟﺒﺎﻗﻲ ﻋﺒﺪ اﻟﻜﺮﻳﻢ ﻋﺒﺪ اﷲ اﻟﺴﻌﺪون‬
+‫ﻋﺒﺪ ﺍﻟﺒﺎﻗﻲ ﻋﺒﺪ ﺍﻟﻜﺮﱘ ﻋﺒﺪ ﺍﷲ ﺍﻟﺴﻌﺪﻭﻥ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1175,7 +1190,7 @@ DPOB:
 
 1942, Suq Ash-Shuyukh District, Dhi-Qar
 
-‫ﻣﺤﻤﺪ زﻣﺎم ﻋﺒﺪ اﻟﺮزاق اﻟﺴﻌﺪون‬
+‫ﳏﻤﺪ ﺯﻣﺎﻡ ﻋﺒﺪ ﺍﻟﺮﺯﺍﻕ ﺍﻟﺴﻌﺪﻭﻥ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1185,14 +1200,13 @@ Of Interior, 1995–2001
 
 (42)
 NAME:
+DPOB:
 
 Samir Abd al-Aziz Al-Najim
 
-DPOB:
+‫ﲰﲑ ﻋﺒﺪ ﺍﻟﻌﺰﻳﺰ ﺍﻟﻨﺠﻢ‬
 
 1937 or 1938, Baghdad
-
-‫ﺳﻤﻴﺮ ﻋﺒﺪ اﻟﻌﺰﻳﺰ اﻟﻨﺠﻢ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1201,7 +1215,7 @@ NATIONALITY: Iraq
 
 Ba’th Party Regional Command Chairman, East Baghdad;
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+Wirtschaftsmassnahmen gegenüber der Republik Irak
 
 946.206
 
@@ -1209,6 +1223,8 @@ Wirtschaftsmassnahmen gegenüber der Republik Irak – V
 NAME:
 
 Humam Abd-al-Khaliq Abd-al-Ghafur
+
+‫ﳘﺎﻡ ﻋﺒﺪ ﺍﳋﺎﻟﻖ ﻋﺒﺪ ﺍﻟﻐﻔﻮﺭ‬
 
 ALIAS:
 
@@ -1218,8 +1234,6 @@ Humam ’Abd-al-Khaliq Rashid
 DPOB:
 
 1945, Ar-Ramadi
-
-‫هﻤﺎم ﻋﺒﺪ اﻟﺨﺎﻟﻖ ﻋﺒﺪ اﻟﻐﻔﻮر‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1237,7 +1251,7 @@ NAME:
 
 Yahia Abdallah Al-Ubaidi
 
-‫ﻳﺤﻴﻰ ﻋﺒﺪ اﷲ اﻟﻌﺒﻴﺪي‬
+‫ﳛﲕ ﻋﺒﺪ ﺍﷲ ﺍﻟﻌﺒﻴﺪﻱ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1249,7 +1263,7 @@ NAME:
 
 Nayif Shindakh Thamir Ghalib
 
-‫ﻧﺎﻳﻒ ﺷﻨﺪاخ ﺛﺎﻣﺮ ﻏﺎﻟﺐ‬
+‫ﻧﺎﻳﻒ ﺷﻨﺪﺍﺥ ﺛﺎﻣﺮ ﻏﺎﻟﺐ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1263,14 +1277,13 @@ Died in 2003
 
 (46)
 NAME:
+DPOB:
 
 Saif-al-Din Al-Mashhadani
 
-DPOB:
+‫ﺳﻴﻒ ﺍﻟﺪﻳﻦ ﺍﳌﺸﻬﺪﺍﱐ‬
 
 1956, Baghdad
-
-‫ﺳﻴﻒ اﻟﺪﻳﻦ اﻟﻤﺸﻬﺪاﻧﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1296,7 +1309,7 @@ DPOB:
 
 1944, Dujail
 
-‫ﻓﺎﺿﻞ ﻣﺤﻤﻮد ﻏﺮﻳﺐ‬
+‫ﻓﺎﺿﻞ ﳏﻤﻮﺩ ﻏﺮﻳﺐ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1309,7 +1322,7 @@ NAME:
 
 Muhsin Khadr Al-Khafaji
 
-‫ﻣﺤﺴﻦ ﺧﻀﺮ اﻟﺨﻔﺎﺟﻲ‬
+‫ﳏﺴﻦ ﺧﻀﺮ ﺍﳋﻔﺎﺟﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1321,7 +1334,7 @@ NAME:
 
 Rashid Taan Kathim
 
-‫رﺷﻴﺪ ﻃﻌﺎن آﺎﻇﻢ‬
+‫ﺭﺷﻴﺪ ﻃﻌﺎﻥ ﻛﺎﻇﻢ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1333,6 +1346,8 @@ NAME:
 
 Ugla Abid Sakr Al-Zubaisi
 
+‫ﻋﻜﻠﺔ ﻋﺒﺪ ﺻﻜﺮ ﺍﻟﻘﺒﻴﺴﻲ‬
+
 ALIAS:
 
 Saqr al-Kabisi Abd Aqala
@@ -1340,8 +1355,6 @@ Saqr al-Kabisi Abd Aqala
 DPOB:
 
 1944, Kubaisi, al-Anbar
-
-‫ﻋﻜﻠﺔ ﻋﺒﺪ ﺻﻜﺮ اﻟﻘﺒﻴﺴﻲ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1357,7 +1370,7 @@ DPOB:
 
 1944, Baghdad
 
-‫ﻏﺎزي ﺣﻤﻮد اﻟﻌﺒﻴﺪي‬
+‫ﻏﺎﺯﻱ ﲪﻮﺩ ﺍﻟﻌﺒﻴﺪﻱ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1366,7 +1379,7 @@ NATIONALITY: Iraq
 
 Ba’th Party Regional Command Chairman, Wasit
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+Wirtschaftsmassnahmen gegenüber der Republik Irak
 
 946.206
 
@@ -1379,7 +1392,7 @@ DPOB:
 
 1945, al-Dur
 
-‫ﻋﺎدل ﻋﺒﺪ اﷲ ﻣﻬﺪي‬
+‫ﻋﺎﺩﻝ ﻋﺒﺪ ﺍﷲ ﻣﻬﺪﻱ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1392,7 +1405,7 @@ NAME:
 
 Qaid Hussein Al-Awadi
 
-‫ﻗﺎﺋﺪ ﺣﺴﻴﻦ اﻟﻌﻮادي‬
+‫ﻗﺎﺋﺪ ﺣﺴﲔ ﺍﻟﻌﻮﺍﺩﻱ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1402,14 +1415,13 @@ Governor of An-Najaf, c. 1998–2002
 
 (54)
 NAME:
+ALIAS:
 
 Khamis Sirhan Al-Muhammad
 
-ALIAS:
+‫ﲬﻴﺲ ﺳﺮﺣﺎﻥ ﺍﶈﻤﺪ‬
 
 Dr. Fnu Mnu Khamis
-
-‫ﺧﻤﻴﺲ ﺳﺮﺣﺎن اﻟﻤﺤﻤﺪ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1425,7 +1437,7 @@ DPOB:
 
 1944, Tikrit
 
-‫ﺳﻌﺪ ﻋﺒﺪ اﻟﻤﺠﻴﺪ اﻟﻔﻴﺼﻞ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﺳﻌﺪ ﻋﺒﺪ ﺍﺠﻤﻟﻴﺪ ﺍﻟﻔﻴﺼﻞ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1448,7 +1460,7 @@ DPOB:
 
 1937, Al-Awja, near Tikrit, Iraq
 
-‫ﺳﺎﺟﺪة ﺧﻴﺮ اﷲ ﻃﻠﻔﺎح‬
+‫ﺳﺎﺟﺪﺓ ﺧﲑ ﺍﷲ ﻃﻠﻔﺎﺡ‬
 
 NATIONALITY: Iraq
 1483 BASIS:
@@ -1463,14 +1475,13 @@ Hussein currently has at least two wives).
 
 (57)
 NAME:
+DPOB:
 
 Raghad Saddam Hussein Al-Tikriti
 
-DPOB:
+‫ﺭﻏﺪ ﺻﺪﺍﻡ ﺣﺴﲔ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 1967, Iraq
-
-‫رﻏﺪ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1484,14 +1495,13 @@ Amman, Jordan
 
 (58)
 NAME:
+DPOB:
 
 Rana Saddam Hussein Al-Tikriti
 
-DPOB:
+‫ﺭﻧﺎ ﺻﺪﺍﻡ ﺣﺴﲔ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 1969, Iraq
-
-‫رﻧﺎ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1505,14 +1515,13 @@ Amman, Jordan
 
 (59)
 NAME:
+DPOB:
 
 Hala Saddam Hussein Al-Tikriti
 
-DPOB:
+‫ﺣﻼ ﺻﺪﺍﻡ ﺣﺴﲔ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 1972, Iraq
-
-‫ﺣﻼ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1522,7 +1531,7 @@ NATIONALITY: Iraqi
 Daughter of Sajida Khayrallah Tilfah and Saddam Hussein
 (listed above)
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+Wirtschaftsmassnahmen gegenüber der Republik Irak
 
 946.206
 
@@ -1537,9 +1546,9 @@ Chadian
 
 DPOB:
 
-1946, Baghdad, Iraq
+‫ﲰﲑﺓ ﺍﻟﺸﺎﻫﺒﻨﺪﺭ‬
 
-‫ﺳﻤﻴﺮة اﻟﺸﺎهﺒﻨﺪر‬
+1946, Baghdad, Iraq
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1555,8 +1564,6 @@ NAME:
 
 Ali Saddam Hussein Al-Tikriti
 
-‫ﻋﻠﻲ ﺻﺪام ﺣﺴﻴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
-
 ALIAS:
 
 Hassan
@@ -1565,6 +1572,8 @@ DPOB:
 
 1980 or 1983, Iraq
 
+‫ﻋﻠﻲ ﺻﺪﺍﻡ ﺣﺴﲔ ﺍﻟﺘﻜﺮﻳﱵ‬
+
 NATIONALITY: Iraqi
 1483 BASIS:
 
@@ -1572,14 +1581,13 @@ Son of Samira Shahbandar and Saddam Hussein (listed above)
 
 (62)
 NAME:
+DPOB:
 
 Mohammad Barzan Ibrahim Hasan Al-Tikriti
 
-DPOB:
+‫ﳏﻤﺪ ﺑﺮﺯﺍﻥ ﺇﺑﺮﺍﻫﻴﻢ ﺣﺴﻦ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 2 November 1972
-
-‫ﻣﺤﻤﺪ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1601,14 +1609,13 @@ Aussenhandel
 
 (63)
 NAME:
+DPOB:
 
 Saja Barzan Ibrahim Hasan Al-Tikriti
 
-DPOB:
+‫ﺳﺠﺎ ﺑﺮﺯﺍﻥ ﺇﺑﺮﺍﻫﻴﻢ ﺣﺴﻦ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 1 January 1978
-
-‫ﺳﺠﺎ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1631,7 +1638,7 @@ DPOB:
 
 18 April 1981
 
-‫ﻋﻠﻲ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﻋﻠﻲ ﺑﺮﺯﺍﻥ ﺇﺑﺮﺍﻫﻴﻢ ﺣﺴﻦ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1654,7 +1661,7 @@ DPOB:
 
 2 November 1983
 
-‫ﻧﻮر ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫ﻧﻮﺭ ﺑﺮﺯﺍﻥ ﺇﺑﺮﺍﻫﻴﻢ ﺣﺴﻦ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1670,20 +1677,19 @@ Geneva, Switzerland
 
 22
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+Wirtschaftsmassnahmen gegenüber der Republik Irak
 
 946.206
 
 (66)
 NAME:
+DPOB:
 
 Khawla Barzan Ibrahim Hasan Al-Tikriti
 
-DPOB:
+‫ﺧﻮﻟﺔ ﺑﺮﺯﺍﻥ ﺇﺑﺮﺍﻫﻴﻢ ﺣﺴﻦ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 3 December 1986
-
-‫ﺧﻮﻟﺔ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1699,14 +1705,13 @@ Geneva, Switzerland
 
 (67)
 NAME:
+DPOB:
 
 Thoraya Barzan Ibrahim Hasan Al-Tikriti
 
-DPOB:
+‫ﺛﺮﻳﺎ ﺑﺮﺯﺍﻥ ﺇﺑﺮﺍﻫﻴﻢ ﺣﺴﻦ ﺍﻟﺘﻜﺮﻳﱵ‬
 
 19 December 1980, or 19 January 1980
-
-‫ﺛﺮﻳﺎ ﺑﺮزان إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1729,7 +1734,7 @@ DPOB:
 
 Circa 1942, Al-Dur, Iraq
 
-‫ﺟﻮهﺮ ﻣﺠﻴﺪ اﻟﺪوري‬
+‫ﺟﻮﻫﺮ ﳎﻴﺪ ﺍﻟﺪﻭﺭﻱ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1751,14 +1756,13 @@ Aussenhandel
 
 (69)
 NAME:
+DPOB:
 
 Sundus Abd Al-Ghafur
 
-DPOB:
+‫ﺳﻨﺪﺱ ﻋﺒﺪ ﺍﻟﻐﻔﻮﺭ‬
 
 Circa 1967, Kirkuk, Iraq
-
-‫ﺳﻨﺪس ﻋﺒﺪ اﻟﻐﻔﻮر‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1782,7 +1786,7 @@ DPOB:
 
 Circa 1965, Al-Dur, Iraq
 
-‫ﻧﻀﺎل اﻟﺮﺑﻴﻌﻲ‬
+‫ﻧﻀﺎﻝ ﺍﻟﺮﺑﻴﻌﻲ‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1799,14 +1803,13 @@ Iraq
 
 (71)
 NAME:
+DPOB:
 
 Intissar Al-Ubaydi
 
-DPOB:
+‫ﺍﻧﺘﺼﺎﺭ ﺍﻟﻌﺒﻴﺪﻱ‬
 
 Circa 1974
-
-‫اﻧﺘﺼﺎر اﻟﻌﺒﻴﺪي‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1823,52 +1826,14 @@ Iraq
 
 24
 
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+(72) und (73)
 
 946.206
 
-(72)
-NAME:
-
-Hikmat Jarjes Bahnam
-
-ALIAS:
-
-Hikmat Gargees
-
-PASSPORT:
-
-No. 035667 (Iraqi)
-
-ADDRESS:
-
-Baghdad, Iraq
-
-1483 BASIS:
-
-Government Official [see also entity no. 197 under the list of
-entities]
-
-(73)
-NAME:
-
-Tarik Nasser S. Al Obaidi
-
-ALIAS:
-
-Tarik al-’Ubaydi, Tariq al-’Ubaydi
-
-PASSPORT:
-
-No. 212331 (Iraqi)
-
-ADDRESS:
-
-Baghdad, Iraq
-
-1483 BASIS:
-
-[See entity no. 197 under the list of entities]
+Entries removed by the Security Council Committee established
+pursuant to resolution 1518 (2003) on 3 June 2011.
 
 (74)
 NAME:
@@ -1923,14 +1888,7 @@ ADDRESS:
 Syria
 
 NATIONALITY: Iraqi
-
-25
-
-946.206
-
 1483 BASIS:
-
-Aussenhandel
 
 [See entity no. 204 under the list of entities]
 
@@ -1947,7 +1905,7 @@ DPOB:
 
 6 June 1964, Iraq
 
-‫أﺻﻴﻞ ﺳﺎﻣـﻲ ﻣﺤﻤﺪ ﻣﺎﺿـﻲ ﻃﺒـﺮﻩ‬
+‫أصيل سامـي محمد ماضـي طبـره‬
 
 NATIONALITY: Iraqi
 1483 BASIS:
@@ -1957,22 +1915,28 @@ Olympic Committee and was responsible for handling many of
 Uday Saddam Hussein’s domestic and international financial
 transactions
 
+25
+
+946.206
+
+Aussenhandel
+
 (78)
 NAME:
 
 Adib Shaban Al-Ani
 
+‫أديب شعبـان العانــي‬
+
 ALIAS:
 
 Dr. Adib Sha’ban
-
-‫أدﻳﺐ ﺷﻌﺒـﺎن اﻟﻌﺎﻧــﻲ‬
-Adib Shaban
 
 DPOB:
 
 1952
 
+Adib Shaban
 NATIONALITY: Iraqi
 1483 BASIS:
 
@@ -1988,10 +1952,10 @@ ALIAS:
 
 Dr. Sahir Barhan
 
-‫اﻟﺪآﺘﻮر ﺳﺎهــﺮ ﺑﺮهــﺎن‬
+‫الدكتور ساھــر برھــان‬
+
 Saher Burhan Al-Deen
 Sahir Burhan
-
 DPOB:
 
 1967
@@ -2006,22 +1970,14 @@ Baghdad, Iraq; United Arab Emirates (possibly)
 Board member on three Iraqi companies controlled by Uday
 Saddam Hussein and was a member of the Iraqi Olympic Committee’s executive office.
 
-26
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 (80)
 NAME:
+ALIAS:
 
 Maki Mustafa Hamudat
 
-ALIAS:
-
+‫مكــي مصطفــى حمـودة‬
 Maki Hamudat
-
-‫ﻣﻜــﻲ ﻣﺼﻄﻔــﻰ ﺣﻤـﻮدة‬
 Mackie Hmodat
 General Maki Al-Hamadat
 Macki Hamoudat Mustafa
@@ -2033,9 +1989,15 @@ Circa 1934
 NATIONALITY: Iraqi
 ADDRESS:
 
+26
+
 Mosul, Iraq
 
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
 1483 BASIS:
+
+946.206
 
 Served as a deputy to Uday Saddam Hussein on the Iraqi Olympic Committee and was the general finance officer in charge of
 the budget of the Fedayeen Saddam, a paramilitary organization
@@ -2050,7 +2012,7 @@ ALIAS:
 
 Rudi Slaiwah
 
-‫رودي ﺳﻠﻴــﻮة‬
+‫رودي سليــوة‬
 Rudi Untaywan Slaywah
 Rudi Saliwa
 
@@ -2064,52 +2026,24 @@ alcohol vendors were required to make extortion payments to
 Slewa in order to conduct business. Slewa paid Uday Saddam
 Hussein approximately $1.5 million per month from the proceeds of this racketeering scheme.
 
-27
-
-946.206
-
-Aussenhandel
-
 (82)
-NAME:
 
-Nabil Victor Karam
-
-DPOB:
-
-1954
-
-‫ﻧﺒﻴــﻞ ﻓﻴﻜﺘــﻮر آــﺮم‬
-
-NATIONALITY: Lebanese
-ADDRESS:
-
-– C/o Trading and Transport Services, Al-Razi Medical
-Complex, abal Al-Hussein, Amman, Jordan
-– C/o Alfa Company Limited for International Trading and
-Marketing, P.O. Box 910606, Amman 11191, Jordan
-
-1483 BASIS:
-
-Nabil Karam played a key role in Uday Saddam Hussein’s
-cigarette smuggling and racketeering activities, in addition to
-serving as the director of Trading and Transport Services, Ltd.,
-and Alpha Company Ltd. for International Trading and Marketing, two companies that managed many of Uday Saddam Hussein’s illegal enterprises.
+Entry removed by the Security Council Committee established
+pursuant to resolution 1518 (2003) on 6 December 2011.
 
 (83)
 NAME:
+ALIAS:
 
 Muhammad Yunis Ahmad
 
-ALIAS:
+‫محمد يونس أحمد‬
 
 Muhammad Yunis Al-Ahmed;
-
-‫ﻣﺤﻤﺪ ﻳﻮﻧﺲ أﺣﻤﺪ‬
-
 Muhammad Yunis Ahmed;
 Muhammad Yunis Ahmad Al-Badrani;
 Muhammad Yunis Ahmed Al-Moali
+
 DPOB:
 
 1949, Al-Mowall, Mosul, Iraq
@@ -2121,12 +2055,16 @@ ADDRESSES:
 – Damascus, Syria;
 – Mosul, Iraq;
 – Wadi Al-Hawi, Iraq;
+
+27
+
+946.206
+
+Aussenhandel
+
 – Dubai, United Arab Emirates;
 – Al-Hasaka, Syria
-
 1483 BASIS:
-
-28
 
 According to information available to the Governments of Iraq
 and the United States, Muhammad Yunis Ahmad served as the
@@ -2135,11 +2073,6 @@ War. After the Gulf War, he was promoted to become a senior
 Ba’ath Party official in Northern Iraq. Mr. Ahmad is a former
 Ba’ath Party regional command member and was responsible for
 party activities in the Salah Ad Din, the Al-Ta’mim and the
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 Al-Sulaymaniyah Governorates. He held this position until the
 fall of the Saddam regime in 2003.
 Mr. Ahmad is also reported to have a close working relationship
@@ -2155,19 +2088,20 @@ and United States Government information also indicates that
 Mr. Al-Duri headed the military wing of an anti-Coalition group
 formed after the fall of the Saddam regime, while Mr. Ahmad
 ran the political wing of the group.
+
 (84)
 NAME:
 
 Yasir Sabawi Ibrahim Hasan Al-Tikriti
 
-‫ﻳﺎﺳﺮ ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 ALIAS:
 
 Yassir Sabawi Ibrahim Hasan Al-Tikriti;
+
+‫ياسر سبعاوي إبراھيم حسن التكريتي‬
 Yasser Sabawi Ibrahim Hasan Al-Tikriti;
 Yasir Sab’awi Ibrahim Hasan Al-Tikriti;
 Yasir Sabawi Ibrahim Hassan Al-Tikriti
-
 DPOB:
 
 15 May 1968, Al-Owja, Iraq
@@ -2178,7 +2112,7 @@ ADDRESSES:
 – Mosul, Iraq;
 – Az Zabadani, Syria
 
-1483 BASIS:
+28
 
 ALIAS:
 
@@ -2188,7 +2122,12 @@ DPOB:
 
 1970, Baghdad, Iraq
 
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
 PASSPORT:
+1483 BASIS:
+
+946.206
 
 No. 284158, expires 21 August 2005 (Iraq)
 
@@ -2198,13 +2137,6 @@ Freedom, Yasir Sabawi Ibrahim Hasan Al-Tikriti provided
 support to elements of the former regime and to groups carrying
 out attacks against Iraqi and Coalition forces, as well as against
 Iraqi civilians.
-
-29
-
-946.206
-
-Aussenhandel
-
 B. Support to Members of the Former Iraqi Regime
 Information indicates that Yasir Sabawi Ibrahim Hasan
 Al-Tikriti acted as a financier and bodyguard for Saddam Hussein prior to Saddam Hussein’s capture by U.S. forces. Additionally, after Operation Iraqi Freedom, Yasir Sabawi Ibrahim
@@ -2227,31 +2159,32 @@ Official
 Yasir Sabawi Ibrahim Hasan Al-Tikriti falls under the requirements of Security Council resolution 1483 (2003) by virtue of
 him being an «immediate family member» of a senior former
 Iraqi regime official. His father, Sabawi Ibrahim Hasan AlTikriti, was former Presidential Advisor to Saddam Hussein.
+
 (85)
 NAME:
 
 Omar Sabawi Ibrahim Hasan Al-Tikriti
 
-‫ﻋﻤﺮ ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
 ALIAS:
 
 Umar Sabawi Ibrahim Hasan Al-Tikriti;
+
+‫عمر سبعاوي إبراھيم حسن التكريتي‬
 Omar Sab’awi Ibrahim Hasan Al-Tikriti;
 Omar Sabawi Ibrahim Hassan Al-Tikriti
 
+29
+
+946.206
+
 DOB:
+
+Aussenhandel
 
 Circa 1970
 
 NATIONALITY: Iraqi
-
-30
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
 ADDRESSES:
-
-946.206
 
 – Damascus, Syria;
 – Al-Shahid Street, Al-Mahata Neighborhood, Az Zabadani,
@@ -2295,26 +2228,26 @@ Omar Sabawi Ibrahim Hasan Al-Tikriti falls under the requirements of Security Co
 him being an «immediate family member» of a senior former
 Iraqi regime official. His father, Sabawi Ibrahim Hasan AlTikriti, was former Presidential Advisor to Saddam Hussein.
 
-31
-
-946.206
-
-Aussenhandel
-
 (86)
 NAME:
 
+30
+
 Ayman Sabawi Ibrahim Hasan Al-Tikriti
+
+‫أيمن سبعاوي إبراھيم حسن التكريتي‬
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
 
 ALIAS:
 
+946.206
+
 Aiman Sabawi Ibrahim Hasan Al-Tikriti;
-
-‫أﻳﻤﻦ ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
-
 Ayman Sab’awi Ibrahim Hasan Al-Tikriti;
 Ayman Sabawi Ibrahim Hassan Al-Tikriti;
 Qais Muhammad Salman
+
 DPOB:
 
 21 October 1971, Baghdad, Iraq, Al-Owja, Iraq
@@ -2323,12 +2256,11 @@ NATIONALITY: Iraqi
 ADDRESSES:
 
 – Bludan, Syria;
+– Mutanabi Area, Al Monsur, Baghdad, Iraq
 
 1483 BASIS:
 
 A. Ties to Senior Members of the Former Iraqi Regime
-
-– Mutanabi Area, Al Monsur, Baghdad, Iraq
 Information available also indicates that after Operation Iraqi
 Freedom, Ayman Sabawi Ibrahim Hasan Al-Tikriti provided
 support to elements of the former regime and to groups carrying
@@ -2339,20 +2271,14 @@ Forces, and Iraqi Civilians
 Ayman Sabawi Ibrahim Hasan Al-Tikriti was suspected of
 financing anti-Coalition attacks in central Iraq by the Fedayeen
 Saddam, an Iraqi paramilitary organization formerly headed by
-Saddam Hussein’s son Uday Saddam Hussein. Ayman Sabawi
-Ibrahim Hasan Al-Tikriti also reportedly urged Ba’athist loyalists to attack Iraq’s infrastructures, notably oil pipelines, water
+Saddam Hussein’s son Uday Saddam Hussein. Ayman SabawiIbrahim Hasan Al-Tikriti also reportedly urged Ba’athist loya
+lists to attack Iraq’s infrastructures, notably oil pipelines, water
 and power facilities.
 C. Immediate Family Member of Senior Former Iraqi Regime
 Official
 Ayman Sabawi Ibrahim Hasan Al-Tikriti falls under the requirements of Security Council resolution 1483 (2003) by virtue of
 him being an «immediate family member» of a senior former
 Iraqi regime official. His father, Sabawi Ibrahim Hasan AlTikriti, was former Presidential Advisor to Saddam Hussein.
-
-32
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 (87)
 NAME:
@@ -2363,11 +2289,17 @@ ALIAS:
 
 Ibrahim Sab’awi Ibrahim Hasan Al-Tikriti;
 
-‫إﺑﺮاهﻴﻢ ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
-
+‫إبراھيم سبعاوي إبراھيم حسن التكريتي‬
 Ibrahim Sabawi Ibrahim Hassan Al-Tikriti;
 Ibrahim Sabawi Ibrahim Al-Hassan Al-Tikriti
+
+31
+
+946.206
+
 DPOB:
+
+Aussenhandel
 
 25 October 1983, Baghdad, Iraq
 
@@ -2400,26 +2332,18 @@ him being an «immediate family member» of a senior former
 Iraqi regime official. His father, Sabawi Ibrahim Hasan
 Al-Tikriti, was former Presidential Advisor to Saddam Hussein.
 
-33
-
-946.206
-
-Aussenhandel
-
 (88)
 NAME:
+ALIAS:
 
 Bashar Sabawi Ibrahim Hasan Al-Tikriti
 
-ALIAS:
-
+‫بشار سبعاوي إبراھيم حسن التكريتي‬
 Bashar Sab’awi Ibrahim Hasan Al-Tikriti;
-
-‫ﺑﺸﺎر ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
-
 Bashir Sab’awi Ibrahim Al-Hasan Al-Tikriti;
 Bashir Sabawi Ibrahim Al-Hassan Al-Tikriti;
 Bashar Sabawi Ibrahim Hasan Al-Bayjat
+
 DPOB:
 
 17 July 1970
@@ -2443,6 +2367,13 @@ A. Ties to Senior Members of the Former Iraqi Regime
 Information available also indicates that after Operation Iraqi
 Freedom, Bashar Sabawi Ibrahim Hasan Al-Tikriti provided
 support to elements of the former regime and to groups carrying
+
+32
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
 out attacks against Iraqi and Coalition forces, as well as against
 Iraqi civilians.
 B. Activities against the New Iraqi Government, Coalition
@@ -2456,13 +2387,6 @@ Official
 Bashar Sabawi Ibrahim Hasan Al-Tikriti falls under the requirements of Security Council resolution 1483 (2003) by virtue of
 him being an «immediate family member» of a senior former
 Iraqi regime official. His father, Sabawi Ibrahim Hasan AlTikriti, was former Presidential Advisor to Saddam Hussein.
-
-34
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 (89)
 NAME:
 
@@ -2476,7 +2400,7 @@ DOB:
 
 19 September 1988
 
-‫ﺳﻌﺪ ﺳﺒﻌﺎوي إﺑﺮاهﻴﻢ ﺣﺴﻦ اﻟﺘﻜﺮﻳﺘﻲ‬
+‫سعد سبعاوي إبراھيم حسن التكريتي‬
 Sa’d Sab’awi Hasan Al-Tikriti
 NATIONALITY: Iraqi
 ADDRESSES:
@@ -2492,6 +2416,12 @@ Official
 Sa’d Sabawi Ibrahim Hasan Al-Tikriti falls under the requirements of Security Council resolution 1483 (2003) by virtue of
 him being an «immediate family member» of a senior former
 Iraqi regime official. His father, Sabawi Ibrahim Hasan AlTikriti, was former Presidential Advisor to Saddam Hussein.
+
+33
+
+946.206
+
+Aussenhandel
 
 Unternehmen und Körperschaften
 1
@@ -2536,12 +2466,6 @@ General purpose bank
 ADDRESS:
 
 Rashid Street, Baghdad, Iraq
-
-35
-
-946.206
-
-Aussenhandel
 
 4
 NAME:
@@ -2593,6 +2517,13 @@ I.A.C.
 OTHER
 State-owned airline
 INFORMATION:
+
+34
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
 6
 NAME:
 
@@ -2629,12 +2560,6 @@ AL-HILAL INDUSTRIAL COMPANY
 ADDRESS:
 
 P.O. Box 2147, Alwiya, Al-Za’Faraniya, Baghdad, Iraq
-
-36
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 10
 NAME:
@@ -2674,6 +2599,12 @@ ADDRESS:
 
 P.O. Box 293, Ninevah, Ninevah, Iraq
 
+35
+
+946.206
+
+Aussenhandel
+
 14
 NAME:
 
@@ -2710,12 +2641,6 @@ BAGHDAD MUNICIPALITY
 ADDRESS:
 
 Khulafa Street, Khulafa Square, Baghdad, Iraq
-
-37
-
-946.206
-
-Aussenhandel
 
 18
 NAME:
@@ -2757,6 +2682,12 @@ ADDRESS:
 P.O. Box 24042, Al-Jumhuriya Street, Building 66, Baghdad,
 Iraq
 
+36
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
 22
 NAME:
 
@@ -2786,12 +2717,6 @@ AND MINERAL INVESTIGATION
 ADDRESS:
 
 P.O. Box 986, Alwiya, Al Sadoon Park Area, Baghdad, Iraq
-
-38
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 25
 NAME:
@@ -2839,6 +2764,12 @@ ADDRESS:
 
 P.O. Box 421, Basrah Khor Al-Zubair, Basrah, Iraq
 
+37
+
+946.206
+
+Aussenhandel
+
 29
 NAME:
 
@@ -2870,12 +2801,6 @@ ELECTRONIC INDUSTRIAL COMPANY
 ADDRESS:
 
 P.O. Box 11359, Za’afaraniya, Baghdad, Iraq
-
-39
-
-946.206
-
-Aussenhandel
 
 32
 NAME:
@@ -2925,6 +2850,12 @@ ADDRESS:
 P.O. Box 21035, General Ramadi Street, entrance of Agaruf
 Street, Baghdad, Iraq
 
+38
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
 37
 NAME:
 
@@ -2952,13 +2883,6 @@ Iraq
 Milla, Iraq
 Basrah, Iraq
 Kerbala, Iraq
-
-40
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 Diwaniya, Iraq
 Najaf, Iraq
 Mosul, Iraq
@@ -2970,6 +2894,7 @@ Baquba, Iraq
 Amara, Iraq
 Sulaimaniya, Iraq
 Dohuk, Iraq
+
 39
 NAME:
 
@@ -2979,6 +2904,12 @@ RESEARCH
 ADDRESS:
 
 P.O. Box 6061, Aamiriya, 7 Nisan, Aamiriya, Iraq
+
+39
+
+946.206
+
+Aussenhandel
 
 40
 NAME:
@@ -3012,12 +2943,6 @@ ADDRESSES:
 P.O. Box 329, Bab Al Mouadham-Midan, Baghdad, Iraq
 P.O. Box 2261, Allque, Irkheta, Karada Al-Shakira, Baghdad,
 Iraq
-
-41
-
-946.206
-
-Aussenhandel
 
 42
 NAME:
@@ -3063,6 +2988,12 @@ A H Al Baghdadi Building, Jumhouriya St., near Khullani
 Square, P.O. Box 5745, Baghdad, Iraq
 P.O. Box 5745, Al Jumhurya, Building no. 33, Baghdad, Iraq
 
+40
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
 46
 NAME:
 
@@ -3096,12 +3027,6 @@ PRODUCE TRADING
 ADDRESS:
 
 P.O. Box 1033, Al-Tahreer Square, South Gate, Baghdad, Iraq
-
-42
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 49
 NAME:
@@ -3150,6 +3075,12 @@ ADDRESS:
 
 P.O. Box 1176 Al-Mahmoudya, Al-Mamoudya, Baghdad, Iraq
 
+41
+
+946.206
+
+Aussenhandel
+
 54
 NAME:
 
@@ -3178,12 +3109,6 @@ IRAQI COMPANY FOR CARTON MANUFACTURIES
 ADDRESS:
 
 P.O. Box 29029, Za’Faraniya, Baghdad, Iraq
-
-43
-
-946.206
-
-Aussenhandel
 
 57
 NAME:
@@ -3215,8 +3140,9 @@ OR
 ASSOCIATED
 COMPANIES
 
-CENTRAL PETROLEUM ESTABLISHMENT
 NORTHERN PETROLEUM ORGANIZATION
+
+CENTRAL PETROLEUM ESTABLISHMENT
 SOUTHERN PETROLEUM ORGANIZATION
 STATE ESTABLISHMENT FOR EXPLORATION OF OIL
 AND GAS
@@ -3227,6 +3153,12 @@ ADDRESSES:
 Jumhuriya Street, Khullani Square, P.O. Box, 476, Baghdad, Iraq
 P.O. Box 1, Kirkuk, Iraq
 P.O. Box 240, Basrah, Iraq
+
+42
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
 
 60
 NAME:
@@ -3259,12 +3191,6 @@ ADDRESS:
 
 P.O. Box 2339, Alwiyah, Za’Faraniya, Industrial Area, Baghdad,
 Iraq
-
-44
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 63
 NAME:
@@ -3317,6 +3243,12 @@ Karrada Al Sharkiya, Nadhimiya, P.O. Box 10026, Baghdad, Iraq
 P.O. Box 10026, Jumhuriya Street, Khallani Square, Baghdad,
 Iraq
 
+43
+
+946.206
+
+Aussenhandel
+
 67
 NAME:
 
@@ -3347,12 +3279,6 @@ ADDRESSES:
 
 P.O. Box 25, Kut, Iraq; Kut Opp, Al-Zahra Town, Iraq
 P.O. Box 5613, South Gate, Kut, Iraq
-
-45
-
-946.206
-
-Aussenhandel
 
 69
 NAME:
@@ -3401,6 +3327,12 @@ ADDRESS:
 P.O. Box 19055, Palestine Street, near Al-Shaab Stadium,
 Baghdad, Iraq
 
+44
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
 74
 NAME:
 ADDRESSES:
@@ -3426,12 +3358,6 @@ MODERN PAINT INDUSTRIES COMPANY
 ADDRESS:
 
 P.O. Box 2436, Alwiya, Baghdad, Iraq
-
-46
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 77
 NAME:
@@ -3482,6 +3408,12 @@ ADDRESS:
 
 P.O. Box 31, Nassiriyah, Iraq
 
+45
+
+946.206
+
+Aussenhandel
+
 82
 NAME:
 
@@ -3509,12 +3441,6 @@ NATIONAL COMPANY FOR FOOD INDUSTRIES
 ADDRESS:
 
 P.O. Box 3210 Baghdad, Za’faraniya, Baghdad, Iraq
-
-47
-
-946.206
-
-Aussenhandel
 
 85
 NAME:
@@ -3547,9 +3473,11 @@ Al Jamhuria Street, Baghdad, Iraq
 
 88
 NAME:
-ADDRESSES:
 
 NATIONAL INSURANCE COMPANY [IRAQ]
+
+ADDRESSES:
+
 Khullani Street, P.O. Box 248, Baghdad, Iraq
 Aman Building, Khullani Square, Baghdad, Iraq
 
@@ -3561,6 +3489,12 @@ NATIONAL STATE COMPANY FOR TEXTILE
 ADDRESS:
 
 P.O. Box 5664, Kadhumia, Baghdad, Iraq
+
+46
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
 
 90
 NAME:
@@ -3593,12 +3527,6 @@ COMPANY
 ADDRESS:
 
 P.O. Box 5603 Baghdad, Tahreer Square, Baghdad, Iraq
-
-48
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 93
 NAME:
@@ -3641,6 +3569,12 @@ ADDRESSES:
 Saddoun St., Baghdad, Iraq
 P.O. Box 5982, Al-Masbah, Baghdad, Iraq
 
+47
+
+946.206
+
+Aussenhandel
+
 97
 NAME:
 
@@ -3674,12 +3608,6 @@ ADDRESS:
 
 P.O. Box 5769, Baghdad, Masbah – Arasat Al-Hindiya,
 Baghdad, Iraq
-
-49
-
-946.206
-
-Aussenhandel
 
 100
 NAME:
@@ -3732,6 +3660,12 @@ ADDRESS:
 
 Dujail – Salah Eldin, Iraq
 
+48
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
 105
 NAME:
 
@@ -3764,12 +3698,6 @@ TIKRIT
 ADDRESS:
 
 P.O. Box 12, Muhafadha Salah Aldin, Tikrit, Iraq
-
-50
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 108
 NAME:
@@ -3811,6 +3739,12 @@ P.O. Box 1118, Waziria, Baghdad, Iraq
 P.O. Box 9145, Al-Kadhmiyah, Al-Taji, Baghdad, Iraq
 4/356 Al Masbah Building, P.O. Box 1098, Baghdad, Iraq
 
+49
+
+946.206
+
+Aussenhandel
+
 110
 NAME:
 
@@ -3851,12 +3785,6 @@ Ministry of Oil Complex, Port Said St., P.O. Box 198, Baghdad,
 Iraq
 P.O. Box 198, Sadoon St., Baghdad, Iraq
 
-51
-
-946.206
-
-Aussenhandel
-
 113
 NAME:
 
@@ -3895,6 +3823,12 @@ ADDRESS:
 
 P.O. Box 22072, Al-Nahtha, near Sharki Baghdad Station,
 Baghdad, Iraq
+
+50
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
 
 116
 NAME:
@@ -3937,12 +3871,6 @@ ADDRESS:
 
 Nidhal St., P.O. Box 5614, Baghdad, Iraq
 
-52
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 118
 NAME:
 
@@ -3979,13 +3907,17 @@ ADDRESS:
 
 P.O. Box 138, Iskandariya-Babylon, Iraq
 
+51
+
+946.206
+
+Aussenhandel
+
 121
 NAME:
-
-STATE ENTERPRISE FOR BRICKS INDUSTRIES
-
 ADDRESSES:
 
+STATE ENTERPRISE FOR BRICKS INDUSTRIES
 Khalid Bin Walid Street, Baghdad, Iraq
 P.O. Box 3007, St. 52, The Unity Square, Baghdad, Iraq
 
@@ -4019,12 +3951,6 @@ STATE ENTERPRISE FOR DAIRY PRODUCTS
 ADDRESS:
 
 P.O. Box 11183, Baghdad, Iraq
-
-53
-
-946.206
-
-Aussenhandel
 
 125
 NAME:
@@ -4062,6 +3988,12 @@ STATE ENTERPRISE FOR FERTILIZER INDUSTRIES
 ADDRESS:
 
 P.O. Box 74, Basrah, Iraq
+
+52
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
 
 128
 NAME:
@@ -4106,12 +4038,6 @@ ADDRESSES:
 Khor Al Zubair, P.O. Box 309, Basrah, Iraq
 P.O. Box 438, Khur Al-Zubair, Basrah, Iraq
 
-54
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 132
 NAME:
 
@@ -4145,6 +4071,12 @@ ADDRESS:
 
 P.O. Box 416, Bashrah, Kerbala, Iraq
 
+53
+
+946.206
+
+Aussenhandel
+
 135
 NAME:
 
@@ -4157,9 +4089,11 @@ Daura, P.O. Box 12014, Baghdad, Iraq
 
 136
 NAME:
-ADDRESSES:
 
 STATE ENTERPRISE FOR MECHANICAL INDUSTRIES
+
+ADDRESSES:
+
 P.O. Box 5763, Iskandariya, Iraq
 P.O. Box 367, Iskandariyah-Babylon Governate, Iraq
 
@@ -4174,11 +4108,9 @@ Khor Al Zubair, P.O. Box 933, Basrah, Iraq
 
 138
 NAME:
-
-STATE ENTERPRISE FOR PHOSPHATES
-
 ADDRESSES:
 
+STATE ENTERPRISE FOR PHOSPHATES
 P.O. Box 5954, East Gate, Sadoon St., Baghdad, Iraq
 P.O. Box 5954, South Gate, Al-Kaim, Anbar, Baghdad, Iraq
 
@@ -4187,13 +4119,7 @@ NAME:
 
 STATE ENTERPRISE FOR PULP AND PAPER INDUSTRIES
 
-55
-
-946.206
-
 ADDRESS:
-
-Aussenhandel
 
 P.O. Box 248, Hartha District, Basrah, Iraq
 
@@ -4224,6 +4150,12 @@ STATE ENTERPRISE FOR SALTS
 ADDRESS:
 
 P.O. 2330 Aiwiya, Unknown Soldier, Baghdad, Iraq
+
+54
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
 
 143
 NAME:
@@ -4262,17 +4194,13 @@ P.O. Box 2379, Muaskar Al Rashid Road, Baghdad, Iraq
 
 146
 NAME:
-ADDRESSES:
 
 STATE ENTERPRISE FOR WOOD INDUSTRIES
+
+ADDRESSES:
+
 Abu Sukhair, P.O. Box 20, Najaf, Iraq
 Manadhira, Al-Najaf, Iraq
-
-56
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 147
 NAME:
@@ -4303,6 +4231,12 @@ MARKETING
 ADDRESS:
 
 Eastern Karrda, Baghdad, Iraq
+
+55
+
+946.206
+
+Aussenhandel
 
 150
 NAME:
@@ -4348,13 +4282,7 @@ NAME:
 STATE ESTABLISHMENT FOR PREFABRICATED
 BUILDINGS
 
-57
-
-946.206
-
 ADDRESS:
-
-Aussenhandel
 
 P.O. Box 9129, Taji/Kadimiya, Baghdad, Iraq
 
@@ -4387,10 +4315,15 @@ ADDRESS:
 
 158
 NAME:
+56
 
 STATE ESTABLISHMENT OF HOUSING
-IMPLEMENTATION
 
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
+IMPLEMENTATION
 ADDRESS:
 
 P.O. Box 7021, Karadt Mariam, Baghdad, Iraq
@@ -4434,12 +4367,6 @@ ADDRESS:
 
 Sinak, Baghdad, Iraq
 
-58
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 163
 NAME:
 
@@ -4474,7 +4401,13 @@ A.K.A.:
 STATE ESTABLISHMENT FOR AGRICULTURAL
 SUPPLIES
 
+57
+
+946.206
+
 ADDRESSES:
+
+Aussenhandel
 
 P.O. Box 26028, Waziriya, opp Al Bakr University, Baghdad,
 Iraq
@@ -4521,13 +4454,7 @@ A.K.A.:
 GENERAL ESTABLISHMENT OF BUILDINGS FOR
 SOUTHERN REGION
 
-59
-
-946.206
-
 ADDRESSES:
-
-Aussenhandel
 
 Museum Square, Karkh, Baghdad, Iraq
 Mosul, left side, near Al Hurya Bridge, P.O. Box 368, Baghdad,
@@ -4553,6 +4480,12 @@ INDUSTRIES
 ADDRESS:
 
 P.O. Box 2101, Masbeh Square, Baghdad, Iraq
+
+58
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
 
 169
 NAME:
@@ -4587,12 +4520,6 @@ ADDRESSES:
 Ministry of Industry Building, Al Nidal St., P.O. Box 5614,
 Baghdad, Iraq
 P.O. Box 3093, Tayaran Square, Baghdad, Iraq
-
-60
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 171
 NAME:
@@ -4638,9 +4565,15 @@ GENERAL ESTABLISHMENT FOR IRRIGATION PROJECTS
 ADDRESSES:
 
 Northgate, Karanteena, P.O. Box 148, Baghdad, Iraq
+
+59
+
+946.206
+
+Aussenhandel
+
 Al-Muadham, near Engineering College, P.O. Box 14186,
 Baghdad, Iraq
-
 174
 NAME:
 
@@ -4672,12 +4605,6 @@ Amiriya, Abu Gharib, P.O. Box 6161, Baghdad, Iraq
 P.O. Box 6061, Aamrlya 7, Nisan, Iraq
 P.O. Box 609, Al-Sadoon St., Baghdad, Iraq
 P.O. Box 27, Wasit Province, Kut, Iraq
-
-61
-
-946.206
-
-Aussenhandel
 
 175
 NAME:
@@ -4729,11 +4656,17 @@ STATE ESTABLISHMENT OF EXPRESSWAY ROADS
 ADDRESSES:
 
 Karradat Mariam, Karkh, P.O. Box 917, Baghdad, Iraq
+
+60
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
 Nassiryah, Iraq
 Kirkuk, Iraq
 Hilla, Iraq
 Yousufia, Iraq
-
 177
 NAME:
 
@@ -4753,12 +4686,6 @@ ADDRESSES:
 P.O. Box 2387, Alwiyah, Saadoon St., Karrada Al Basra,
 Baghdad, Iraq
 Al-Masbah, near Al Fatih Square, Baghdad, Iraq
-
-62
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 179
 NAME:
@@ -4806,6 +4733,12 @@ ADDRESS:
 
 P.O. Box 14007, Waziriya, Baghdad, Iraq
 
+61
+
+946.206
+
+Aussenhandel
+
 184
 NAME:
 
@@ -4828,19 +4761,11 @@ Box 5948, Baghdad, Iraq
 
 186
 NAME:
-
-STATE TRADE ORGANIZATION FOR CONSUMER GOODS
-
 ADDRESSES:
 
+STATE TRADE ORGANIZATION FOR CONSUMER GOODS
 Al Masbah Area, Aqaba Ibn Nafaa Square, Baghdad, Iraq
 P.O. Box 322, Al-Masbah, Baghdad, Iraq
-
-63
-
-946.206
-
-Aussenhandel
 
 187
 NAME:
@@ -4887,6 +4812,12 @@ ADDRESS:
 
 Saadoun St., P.O. Box 3164, Baghdad, Iraq
 
+62
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
 191
 NAME:
 
@@ -4913,12 +4844,6 @@ SULAIMANIYA SUGAR STATE ENTERPRISE
 ADDRESS:
 
 P.O. Box 5, Sulaimaniyah, Iraq
-
-64
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
 
 193
 NAME:
@@ -4975,7 +4900,13 @@ NAME:
 
 AL WASEL AND BABEL GENERAL TRADING LLC
 
+63
+
+946.206
+
 ADDRESSES:
+
+Aussenhandel
 
 Ibrahim Saeed Lootah Building, Al Ramool Street, P.O. Box
 10631 & 638, Rashidiya, Dubai, United Arab Emirates
@@ -5003,12 +4934,6 @@ AL-HODA FOR RELIGIOUS TOURISM COMPANY
 ADDRESS:
 
 Iraq
-
-65
-
-946.206
-
-Aussenhandel
 
 199
 NAME:
@@ -5064,9 +4989,15 @@ Al-ARABI TRADING COMPANY
 ADDRESSES:
 
 Hai Babil, Lane 11, District 929, Baghdad, Iraq
+
+64
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
 Hai Al-Wahda, Lane 15, Area 902, Office 10, Baghdad, Iraq
 P.O. Box 2337, Alwiyah, Baghdad, Iraq
-
 204
 NAME:
 
@@ -5096,17 +5027,13 @@ ADDRESS:
 
 Sadoon St, Al-Ani Building, first floor, Baghdad, Iraq
 
-66
-
-Wirtschaftsmassnahmen gegenüber der Republik Irak – V
-
-946.206
-
 205
 NAME:
-ADDRESSES:
 
 TRADING AND TRANSPORT SERVICES COMPANY, LTD.
+
+ADDRESSES:
+
 Al-Razi Medical Complex, Jabal Al-Hussein, Amman, Jordan
 P.O. Box 212953, Amman 11121, Jordan
 P.O. Box 910606, Amman 11191, Jordan
@@ -5150,6 +5077,12 @@ ADDRESS:
 London WC2A 1QU
 United Kingdom
 
+65
+
+946.206
+
+Aussenhandel
+
 OTHER
 Registered company number: 02150590
 INFORMATION: Last known directors: Hana Paul JON
@@ -5158,13 +5091,6 @@ Dr. Safa Hadi Jawad AL-HABOBI
 Last known shareholders: 99 ordinary shares: Al-Arabi Trading
 Co. Ltd.
 1 ordinary share: Dr. Al-Habobi
-
-67
-
-946.206
-
-Aussenhandel
-
 TDG Ltd is a UK registered company incorporated in 1987,
 owned by Al-Arabi Trading Co., a company incorporated in Iraq.
 The most recent Annual Return held at the UK’s Companies
@@ -5179,7 +5105,7 @@ Ltd. It therefore appears that T.M.G. Engineering Ltd is
 effectively a subsidiary of Al-Arabi Trading Co. Through its
 subsidiary T.M.G. Engineering Ltd., TDG Ltd. had a large stake
 in the Matrix Churchill group of companies, known to have
-played a key role in Iraq's military industrialization procurement
+played a key role in Iraq’s military industrialization procurement
 efforts in the 1980s. T.M.G. Shareholders Echosabre Ltd. and
 Admincheck Ltd. were part of the Matrix Churchill group.
 208
@@ -5210,9 +5136,21 @@ wholly owned by TDG Ltd. [an entity listed above under
 number 207]. It therefore appears that T.M.G. Engineering Ltd. is
 effectively a subsidiary of Al-Arabi Trading Co. [an entity listed
 above under number 203]. Through its subsidiary T.M.G.
+66
+
+Wirtschaftsmassnahmen gegenüber der Republik Irak
+
+946.206
+
 Engineering Ltd., TDG Ltd. had a large stake in the Matrix Churchill group of companies, known to have played a key role in
-Iraq's military industrialization procurement efforts in the 1980s.
+Iraq’s military industrialization procurement efforts in the 1980s.
 T.M.G. Shareholders Echosabre Ltd. and Admincheck Ltd. were
 part of the Matrix Churchill group.
 
+67
+
+946.206
+
 68
+
+Aussenhandel
