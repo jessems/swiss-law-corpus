@@ -1,22 +1,22 @@
 ---
 jurisdiction: "NE"
 number: "416.101.010"
-title: "Règlement sur les pouvoirs de représentation et de signature de l'Université de Neuchâtel"
+title: "Règlement concernant les pouvoirs de représentation de l’Université de Neuchâtel"
 lang: "fr"
-version: "2006-09-11"
-source: "https://www.lexfind.ch/tolv/63092/fr"
+version: "2012-05-14"
+source: "https://www.lexfind.ch/tolv/225923/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12002"
 format: "pdf"
 ---
 
 416.101.010
-11
-septembre
-2006
+14
+mai
+2012
 
 Règlement
-sur les pouvoirs de représentation et de signature
-de l'Université de Neuchâtel
+concernant les pouvoirs de représentation de l’Université
+de Neuchâtel (règlement sur les signatures)
 
 Le rectorat,
 vu la loi sur l’Université (LU), du 5 novembre 20021);
@@ -24,683 +24,583 @@ vu le règlement général d’organisation de l’Université (RGOU), du 11 oct
 20052);
 arrête:
 
-TITRE PREMIER
-Champ d’application et objet
+CHAPITRE PREMIER
+Dispositions générales
 Objet
 
-Article premier 1Le présent règlement a pour objectif de déterminer les
-pouvoirs de représentation des différents collaborateurs dans le cadre de la
-conclusion et de l’exécution des engagements liant l’Université de Neuchâtel.
-2
-
-Il détermine, sous réserve de dispositions particulières, les pouvoirs de
-représentation dans toutes les affaires qui engagent l’Université vis-à-vis de
-tiers.
-3
-
-L’Université se fait inscrire au registre du commerce de Neuchâtel.
+Article premier Le présent règlement vise à définir les pouvoirs de
+représentation des collaborateurs de l’Université lorsque, dans le cadre de
+leurs fonctions, ils passent une commande, concluent un contrat ou un accord
+au nom et pour le compte de l’institution.
 
 Champ
 d’application
-matériel
 
-Art. 2 1Les présentes dispositions régissent les engagements pris sur les
-fonds se rapportant à la comptabilité générale et relevant du budget de l’Etat.
+Art. 2 1Les présentes dispositions s’appliquent aux engagements pris en
+relation avec le budget de l’Etat et en particulier:
+a) pour l’acquisition de biens et services (y compris commandes);
+b) pour divers types de contrats (conventions-cadre de coordination, contrats
+de bail à loyer, mises à disposition de locaux, représentation en justice,
+transactions judiciaires);
+c) pour les engagements de personnel.
 2
 
-Sont visés au sens de l’alinéa précédent, tous les actes nécessaires à
-l’accomplissement des missions et de la politique générales, pour autant qu’ils
-relèvent du budget de l’Etat et, notamment, tous les engagements pris par
-l’Université relatifs:
-–
-–
-–
-–
-–
-–
-–
-–
+En dehors des engagements susmentionnés, chaque collaborateur peut
+représenter l’institution par sa signature individuelle dans le cadre de l’exercice
+de sa fonction pour les activités de gestion courante prévues par son cahier
+des charges.
+Exclusions
 
-à l’organisation, aux ressources et au développement;
-à l’achat et à la vente de biens, de services et de marchandises;
-aux frais divers en relation avec l’activité de l’Université;
-à l’engagement de personnel;
-à la recherche;
-au transfert de technologies;
-à la confidentialité;
-aux collaborations interuniversitaires.
+Art. 3 1Le présent règlement ne s’applique pas aux contrats conclus en son
+nom, pour son propre compte et sous sa propre responsabilité par un membre
+du corps enseignant dans le cadre d’activités annexes.
+Le présent règlement ne s’applique pas aux décisions prises par des organes
+universitaires agissant dans le cadre de la puissance publique (ex. décision du
+rectorat sur recours, décision d’un doyen ou décanat prononçant une
+élimination, signature d’un diplôme).
+2
 
+Le présent règlement ne s’applique pas aux engagements pris en relation
+avec les fonds de tiers, y compris leur obtention, ou la fortune de l’Université.
 3
 
-Les présentes dispositions ne concernent pas les compétences qui ressortent
-de la gestion courante et pour lesquelles le pouvoir est donné par le cahier des
-charges des collaborateurs concernés.
-
-FO 2007 No 6
-1)
-RSN 416.10
-2)
-RSN 416.101.01
+FO 2012 No 22
+1) RSN 416.10
+2) RSN 416.101.01
 
 1
 
 416.101.010
-4
-
-Sont exclues toutes les transactions relatives notamment à la création et à
-l’utilisation de fonds de tiers, lesquelles sont régies par des dispositions
-particulières.
-5
-
-Le présent règlement ne s’applique pas aux transactions conclues sous la
-seule responsabilité d’un collaborateur de l’Université, dans le cadre d’activités
-annexes. Sont considérées comme activités annexes, les activités accomplies
-à titre privé, en son nom propre et pour son propre compte, par un
-collaborateur de l’Université et qui n’engagent pas celle-ci.
-Champ
-d’application
-personnel
-
-Art. 3 1Le présent règlement s’applique à tous les collaborateurs de
-l’Université de Neuchâtel, quelle que soit la source de leur salaire et leur statut.
-2
-
-Sont considérés comme collaborateurs au sens du présent règlement les
-membres du corps enseignant, du personnel administratif, technique et
-bibliothécaire.
-Distinctions
-
-Art. 4 1Les engagements conclus pour l’Université peuvent être: financiers,
-lesquels impliquent des prestations et/ou des contre-prestations en espèce ou
-autres que financiers, lesquels n’impliquent alors ni prestation ni contreprestation en espèce.
-2
-
-Deux phases successives se distinguent dans la représentation:
-
-a) la phase de l’engagement: qui détermine les catégories de collaborateurs
-compétents pour engager l’Université par leur signature, individuelle ou
-collective;
-b) la phase d’exécution: qui détermine les catégories de collaborateurs
-compétents pour exécuter, par leur signature individuelle ou collective, les
-engagements pris au nom et pour le compte de l’Université par les
-collaborateurs visés sous lettre a.
-Facultés et
-services
-particuliers
-
-Art. 5 1Dans le cadre de leurs compétences, les facultés demeurent libres de
-conclure les engagements pris dans le cadre de l’enveloppe budgétaire qui
-leur est allouée annuellement.
-2
-
-Elles édictent pour elles-mêmes et les sous-unités qui les composent, un
-règlement, soumis à la ratification du rectorat, qui détermine le pouvoir interne
-de représentation.
-3
-
-L’exécution des engagements demeure de la seule compétence du bureau de
-la comptabilité générale au sens du Titre III du présent règlement.
-4
-
-Les responsables des services dont les fonds sont gérés de manière séparée
-(notamment service des sports, service social, Université du 3e âge, jardin
-botanique, cours d’été), peuvent, sans délégation possible, engager
-l’Université dans les limites de leur budget et de leur cahier des charges. Le
-recteur peut déterminer dans quelle mesure des engagements ponctuels,
-selon leur ampleur et leur nature, doivent être soumis, sur la base d’un budget
-ad hoc, à son approbation. L’exécution des engagements financiers demeure
-de la seule compétence du bureau de la comptabilité générale.
-
-2
-
-416.101.010
-TITRE II
-Pouvoir d’engagement
-CHAPITRE PREMIER
-Acquisition, perte et étendue
-Principe général
-
-Art. 6 1Le recteur dispose du pouvoir général de représenter et d’engager
-l’Université sous sa signature dans toutes les transactions dans les limites
-prévues par le présent règlement et les autres dispositions en vigueur.
-2
-
-Le rectorat engage l’Université sous la signature du recteur et d’un vicerecteur.
-A. Autorisation
-réglementaire
-En général
-
-Art. 7 1En général, le recteur, les vice-recteurs bénéficient d’office et de par
-leur fonction du pouvoir d’engager l’Université dans des transactions, dans les
-limites posées par le présent règlement et les autres dispositions applicables.
-2
-
-Ils sont inscrits au registre du commerce.
-
-Autres
-collaborateurs
-inscrits au registre
-du commerce
-
-Art. 8 Dans la mesure où cela s’avère nécessaire pour le bon fonctionnement
-de l’Université, le recteur peut requérir l’inscription au registre du commerce
-d’autres collaborateurs. Cela peut notamment concerner les directeurs de
-domaine, les responsables de service et les collaborateurs personnels du
-recteur. Leur pouvoir d’engagement est limité au sens de l’article 9 du présent
-règlement.
-
+L’article 10 du règlement des fonds de tiers de l’Université, du 17 octobre
+20113), est applicable à cet égard.
 Pouvoir
 d’engagement
+général du recteur
+ou de la rectrice
 
-Art. 9 1La limite du pouvoir d’engagement des collaborateurs inscrits au
-registre du commerce est déterminée comme suit:
+Art. 4 1En tant que responsable de la gestion de l'Université de par la loi, le
+recteur ou la rectrice dispose du pouvoir général de conclure tout contrat ou
+tout accord avec un tiers au nom et pour le compte de l’Université.
+Le recteur ou la rectrice a la compétence générale d’engager l’institution par
+sa signature individuelle, sous réserve des dispositions contraires prévues par
+le présent règlement. Cette compétence peut être déléguée de par la loi à un
+vice-recteur ou une vice-rectrice.
+2
 
-Fonction
+3
 
-jusqu’à
-CHF
-10.000.–
-
-jusqu’à
-CHF
-50.000.–
-
-jusqu’à
-CHF
-100.000.–
-
-jusqu’à
-CHF
-400.000.–
-
-dès CHF
-400.000.–
-
-Rectorat
-
-D
-
-D
-
-D
-
-D
-
-D
-
-Recteur
-
-D
-
-D
-
-D
-
-D
-
+Sont réservées les compétences qui doivent être exercées collégialement par
+le rectorat conformément à l’article 9, alinéa 2, lettre a RGOU.
 Signature
-collective à
-2 avec un
-vice-recteur
+collective à deux
 
-Vice-recteurs
+Art. 5 1Par le présent règlement, les collaborateurs et collaboratrices suivants
+sont compétents pour engager l’institution par une signature collective à deux,
+dans le cadre strict de la fonction qu’ils exercent:
+Signataire
 
-D
+Cosignataire
 
-D
+Vice-recteur ou vice-rectrice
 
-Signature
-collective à 2
-avec un autre
-collaborateur
-autorisé
+Autre vice-recteur ou vice-rectrice
 
-Signature
-collective à
-2 avec un
-autre vicerecteur ou le
-recteur
+Doyen ou doyenne
 
-Signature
-collective à
-2 avec le
-recteur
+Vice-recteur ou vice-rectrice
 
-Signature
-collective à 2
-avec vicerecteur
+Directeur ou directrice d’institut
 
-\
+Doyen ou doyenne
 
-\
+Membre du corps professoral
 
-Autres
-catégories de
-collaborateurs
-inscrits au RC
+Directeur ou directrice d’institut
 
-D
+Secrétaire général ou secrétaire
+générale
 
-Signature
-collective à 2
-avec un autre
-collaborateur
-autorisé
+Vice-recteur ou vice-rectrice
 
-D Signature autorisée/avec pouvoir individuel d’engagement
-\ Signature non autorisée
+Directeur de département du
+domaine central
+
+Secrétaire général ou secrétaire
+générale ou vice-recteur ou vicerectrice
+
+Chef de service du domaine central
+
+Directeur ou directrice de
+département, secrétaire général ou
+secrétaire générale ou vice-recteur
+ou vice-rectrice
+
+Responsable de secteur du
+département services et
+infrastructures
+
+Directeur ou directrice du
+département services et
+infrastructures
+
+Responsable de centre de coût
+
+Une des fonctions énumérées dans
+ce tableau (y c. membre du corps
+professoral)
+
 2
 
-Que la signature requise soit individuelle ou collective, le collaborateur à
-l’initiative de l’engagement ne peut agir que dans le cadre strict de son
-domaine de compétences.
-
+Le ou la cosignataire est en principe le supérieur ou la supérieure
+hiérarchique.
+Un ou une responsable de centre de coût qui n’exerce pas l’une des fonctions
+susmentionnées ne peut pas être un ou une cosignataire.
 3
-
-416.101.010
-Réserves
-
-Art. 10 Sont réservés les cas particuliers visés aux articles 19 à 23 du
-présent règlement ainsi que les principes fixés par la délégation générale de
-compétences.
-
-Montant
-déterminant
-
-Art. 11 1Est pris en considération le montant total de la transaction, même si
-celle-ci est conclue par plusieurs contrats successifs.
-2
-
-Si, après la conclusion du contrat, l’engagement doit être modifié, c’est le
-montant cumulé des opérations successives qui doit être pris en compte pour
-fixer la compétence du pouvoir de représentation.
-3
-
-S’il apparaît que le montant global dépasse cette compétence, le
-collaborateur concerné doit d’office s’adresser à un membre de la
-communauté bénéficiant des pouvoirs nécessaires au sens de l’article 9 cidevant.
-4
-
-Lorsque le montant de l’engagement financier ne peut pas être chiffré avec
-précision, seuls le recteur ou le rectorat peuvent valablement décider de
-l’engagement.
-Justes motifs:
-radiation au
-registre du
-commerce
-
-Art. 12 1En cas de justes motifs, dans l’urgence, le rectorat peut ordonner la
-radiation à titre provisoire au registre du commerce de l’un ou l’autre des
-collaborateurs mentionnés à l’article 7.
-2
-
-Dans les quinze jours qui suivent cette radiation provisoire, s’il entend la
-confirmer, le rectorat doit rendre une décision susceptible de recours.
-3
-
-En cas de justes motifs, dans l’urgence, le recteur peut ordonner la radiation à
-titre provisoire au registre du commerce de l’un ou l’autre des collaborateurs
-mentionnés à l’article 8.
-4
-
-Dans les quinze jours qui suivent, la décision de radiation provisoire doit être
-soumise au rectorat, lequel doit rendre une décision formelle susceptible de
-recours, confirmant ou levant la mesure.
-B. Autorisation par Art. 13 1Dans le cadre de leurs compétences respectives, le recteur ou le
-délégation de
-rectorat peuvent autoriser d’autres collaborateurs à représenter l’Université
-compétences
-
-dans des engagements déterminés.
-
-2
-
-Cette autorisation est donnée de manière permanente par délégation
-générale de compétences.
-3
-
-Dans ce cadre, le pouvoir d’engagement peut être subordonné à une
-signature collective.
-Contenu
-
-Art. 14 1La délégation générale de compétences doit au minimum contenir
-les indications suivantes:
-a) catégories de collaborateurs concernés;
-b) étendue du pouvoir d’engagement et, si nécessaire, le montant maximum
-de l’engagement possible;
-c) nécessité d’une signature collective et, le cas échéant, à partir de quel
-montant et avec quelle-s autre-s catégorie-s de collaborateurs autorisés;
-d) possibilité d’accorder une sous-délégation.
-
-4
-
-416.101.010
-2
-
-Elle mentionnera également, à titre indicatif, les principaux domaines
-décisionnels qui demeurent de la seule compétence du Conseil d’Etat, du
-Conseil de l’Université, du rectorat, respectivement de chaque membre du
-rectorat, recteur et vice-recteurs, sans délégation possible.
-C. Autorisation par Art. 15
-procuration
-
-1
-
-Dans le cadre de leurs compétences respectives, le recteur ou le
-rectorat peut aussi accorder par procuration un pouvoir d’engagement à un
-collaborateur ou éventuellement à un tiers. Il fixe alors précisément et par écrit,
-dans la procuration, le cadre, la durée et l’étendue du pouvoir ainsi conféré.
-
-2
-
-La procuration est toujours nominative.
-
-3
-
-Celui qui est au bénéfice d’une procuration doit, en tout temps, être à même
-de la présenter.
-D. .Sousdélégation
-
-Art. 16 1Un collaborateur qui bénéficie d’un pouvoir d’engagement institué par
-délégation générale de compétences ne peut déléguer son pouvoir que si cela
-est expressément prévu par ladite délégation ou autorisé par écrit par le
-recteur.
-2
-
-Dans le cadre d’une procuration, le pouvoir ainsi conféré ne peut en aucun
-cas être délégué.
-Lien de
-subordination
-
-Art. 17 1Le collaborateur, auquel une sous-délégation est donnée, ne peut
-être qu’un subordonné hiérarchique du détenteur initial du pouvoir
-d’engagement.
-2
-
-Le collaborateur qui bénéficie d’un pouvoir primaire d’engagement et qui
-sous-délègue son pouvoir demeure co-responsable vis-à-vis de l’Université
-pour les engagements pris par son subordonné.
-
-CHAPITRE 2
-Cas particuliers
-Représentation
-dans d’autres
-entités
-
-Art. 18 1Ne sont en principe pas soumises à autorisation les collaborations au
-sein d’entités à but non lucratif, purement scientifique, ainsi que celles qui
-s’inscrivent dans les missions du collaborateur concerné (commissions,
-comités, associations, conférences…) qu'elles soient de nature privée ou
-publique.
-2
-
-Le collaborateur ne peut conclure des engagements pour l’Université sans
-procuration du recteur ou du rectorat.
-3
-
-A défaut d’autorisation ou de ratification, le collaborateur est réputé agir en
-son nom propre et n’engage pas l’Université.
-Mandat
-
-Art. 19 1Seul le recteur est autorisé à représenter l’Université dans un contrat
-de mandat avec une personne ne faisant pas partie de la communauté
-universitaire.
-2
-
-Le recteur peut déléguer ce pouvoir à un vice-recteur ou à un autre
-collaborateur.
-3
-
-Lorsqu’un mandat est confié, à titre onéreux, à un collaborateur de
-l’Université, cette dernière est représentée dans tous les cas par le recteur.
-
-5
-
-416.101.010
-Représentation en
-justice
-
-Art. 20 1Le recteur est seul autorisé à représenter l’Université en justice et à
-conclure et signer des transactions judiciaires ou extrajudiciaires, quelle que
-soit la valeur litigieuse.
-2
-
-Ce pouvoir peut être délégué, mais uniquement par procuration, valable pour
-une seule affaire.
-1
-
-Compte bancaire
-et postal
-
-Art. 21
-
-PI et transfert de
-matière
-
-Art. 22 1Pour tout ce qui concerne les droits de propriété intellectuelle et le
-transfert de matière, le recteur est seul habilité à engager l’Université.
-
-Seul le recteur est autorisé à ouvrir un compte bancaire ou postal.
-
-2
-
-Il peut déléguer sa compétence à un vice-recteur ou à un autre collaborateur.
-
-2
-
-Ces pouvoirs peuvent être délégués.
-
-3
-
-Demeurent réservées les dispositions figurant dans les règlements relatifs aux
-biens immatériels et aux fonds de tiers.
-4
-
-Le contrat est, dans tous les cas, contresigné par le ou les auteur(s) du projet.
-
-Engagement de
-personnel
-
-Art. 23 1Sous réserve des collaborateurs occasionnels, qui bénéficient d'un
-contrat de moins de trois mois, le principe de l’engagement d’un nouveau
-collaborateur doit être dans tous les cas agréé par le recteur.
-2
-
-Dans tous les cas, la procédure peut, quant à elle, être déléguée à un autre
-collaborateur, notamment des ressources humaines, en respectant les formes
-énoncées précédemment.
-Transaction
-immobilière
-
-Art. 24 1Pour toute transaction immobilière (achat ou vente) et quel que soit
-le montant de l’opération, l’Université doit être représentée, sans délégation
-possible, par le recteur au moins.
-2
-
-Demeure réservé l’article 79, alinéa 4, LU.
-
-CHAPITRE 3
-Procédure, responsabilité et sanctions
-Tenue à jour des
-informations
-
-Art. 25 Le bureau des ressources humaines est compétent pour la tenue à
-jour des inscriptions au registre du commerce.
-
-Consultation
-
-Art. 26 1Lorsque le pouvoir de signature est collectif, quelle qu’en soit la
-source, le collaborateur ayant participé de manière prépondérante à la mise en
-place de la transaction doit fournir au contresignataire toutes les informations
-utiles pour lui permettre de mesurer les enjeux et lui accorder suffisamment de
-temps et d’explications pour que celui-ci se détermine en pleine connaissance
-de cause.
-2
-
-Des informations doivent aussi être fournies à la demande du bureau de la
-comptabilité générale.
-Rendu de comptes Art. 27
-
-1
-
-Le collaborateur au bénéfice d’un pouvoir d’engagement doit être à
-même, à tout moment, de produire tout document utile et de donner toute
-indication nécessaire au recteur ou au rectorat s’agissant d’une transaction
-conclue par lui.
-
-6
-
-416.101.010
-2
-
-Le collaborateur mentionné à l’alinéa 1 est également responsable de la
-bonne classification et du bon archivage des documents originaux signés par
-lui.
-Signature
-collective et liens
-hiérarchiques
-
-Art. 28 1Lorsqu’un collaborateur bénéficie d’un pouvoir d’engagement, que
-celui-ci émane de la loi, du présent règlement, de la délégation de
-compétences ou d’une procuration, et qu’une signature collective est
-nécessaire, seul un autre collaborateur, sans lien hiérarchique avec lui, peut
-cosigner un engagement.
-2
-
-Demeurent réservés les principes relatifs aux signatures collectives tels que
-mentionnés à l’article 9 du présent règlement.
-Conformité du
-contrat avec le
-droit en vigueur
-
-Art. 29 1Tout collaborateur qui engage l’Université par sa signature, au sens
-des dispositions du présent règlement, doit s’assurer que celui-ci est conforme
-au droit en vigueur et est responsable de ce chef.
-2
-
-Par principe et lorsqu’il a un doute, il soumettra le document au service
-juridique de l’Université qui vérifiera l’adéquation du contrat avec le droit en
-vigueur.
-Fin du pouvoir de
-représentation:
-devoirs
-
-Art. 30 Le collaborateur nanti d’un titre attestant de ses pouvoirs est tenu,
-lorsqu’ils prennent fin, de le restituer d’office et sans délai à l’autorité ou
-collaborateur qui le lui a décerné.
-
-Responsabilité de
-l’Université
-
-Art. 31 L’Université ne saurait être obligée par un engagement qui n’aurait
-pas été conclu par un ou des collaborateurs autorisés conformément aux
-dispositions du présent règlement, sauf ratification.
-
-Sanctions
-
-Art. 32 Tout collaborateur qui outrepasse le pouvoir de représentation qui lui
-est conféré, quel qu’en soit le mode, s’expose aux sanctions prévues par les
-dispositions générales régissant son statut. La responsabilité du collaborateur
-selon la législation cantonale demeure réservée.
-
-TITRE III
-Pouvoir d’exécuter les engagements
-Principe général
-
-Art. 33 1L’exécution de tout engagement, à caractère financier, pris au nom
-de l’Université, est effectuée par le bureau de la comptabilité générale.
-2
-
-Il nécessite, dans tous les cas et quel que soit le montant, la signature d’un
-représentant de chaque groupe au sens des dispositions qui suivent.
-Procédure
-
-Art. 34 1Trois collaborateurs du bureau de la comptabilité générale, dont le
-responsable, sont désignés par le recteur. Ils forment la catégorie de signature
-«A», respectivement A1, A2 et A3.
-2
-
-Trois autres membres du domaine central sont désignés par le recteur. Ils
-forment la catégorie «B», respectivement B1, B2 et B3.
-3
-
-Ils demeurent dans cette fonction tant et aussi longtemps qu’ils n’ont pas été
-démis ou manifesté leur volonté d’y mettre un terme.
-4
-
-Le spécimen de leur signature est déposé sur les comptes bancaires ou
-postaux pour lesquels ils sont appelés à agir.
-7
-
-416.101.010
-Restriction
-
-Art. 35 En aucun cas le collaborateur qui a participé comme initiateur
-principal ou cosignataire à un engagement financier dans le cadre de son
-pouvoir de représentation, n’est autorisé à participer à la phase de l’exécution.
-
-Contrôle
-
-Art. 36 Il incombe à tout collaborateur invité à exécuter un engagement pour
-l’Université de s’assurer que les procédures d’engagement ci-devant ont été
-respectées et que seuls des collaborateurs compétents et/ou dûment autorisés
-au sens de ce qui précède ont contracté l’engagement.
-
-Exécution fidèle
-
-Art. 37 1Le collaborateur qui exécute un engagement décidé par un membre
-compétent de l’institution n’a ni le pouvoir ni le droit d’en modifier les modalités
-ou les termes. S’il le fait malgré tout, l’auteur initial de l’engagement est libéré
-de toute responsabilité.
-2
-
-En cas d’erreur flagrante ou si l’engagement apparaît à l’évidence comme
-contraire aux dispositions légales ou aux usages en vigueur, les collaborateurs
-chargés de l’exécution refusent de l’exécuter et en avertissent l’auteur ou, en
-cas de besoin, leur supérieur hiérarchique.
-Registre des
-signatures
-
-Art. 38 Le bureau de la comptabilité générale est compétent pour la tenue à
-jour des spécimens de signature de référence des différents collaborateurs
-autorisés à engager l’Université.
-
-TITRE IV
-Dispositions finales et transitoires
-Dispositions
-transitoires
-
-Art. 39 1Les engagements qui déploient encore des effets mais qui ont été
-conclus avant l’entrée en vigueur du présent règlement, demeurent valables.
-Leur exécution est cependant subordonnée aux présentes dispositions.
-2
-
-Les engagements en cours de négociation mais qui n’ont pas encore été
-formellement conclus sont soumis aux présentes dispositions.
-3
-
-Les collaborateurs concernés disposent d’un délai de 6 mois pour requérir
-une autorisation au sens de l’article 18 du présent règlement.
-4
-
-Les facultés disposent d’un délai de 6 mois pour élaborer et soumettre au
-rectorat un règlement concernant le pouvoir interne de représentation et au
-sein de leurs sous-unités. Passé ce délai, tant et aussi longtemps que le
-règlement n’est pas ratifié par le rectorat, seul le doyen est autorisé à engager
-la faculté.
-Abrogation
-
-Art. 40 Tout texte antérieur en rapport avec le pouvoir de représentation et de
-signature de l’Université est abrogé, notamment le règlement concernant le
-pouvoir de décision des responsables des services universitaires, du 22 mai
-20013).
-
-Entrée en vigueur
-
-Art. 41 Le présent règlement entre en vigueur avec effet immédiat.
 
 3)
 
+2
+
+RSN 416.101.013
+
+416.101.010
+Délégation de la
+signature
+collective
+
+Art. 6 1Chaque collaborateur ou collaboratrice au bénéfice d’une signature
+collective à deux peut désigner un autre membre du personnel autorisé à
+signer à sa place, en qualité de signataire ou cosignataire, notamment en cas
+d’absence d’une certaine durée (vacances, déplacement professionnel,
+maladie, etc.).
+Une telle délégation se fait par écrit et une sous-délégation n’est pas
+autorisée.
+2
+
+La personne qui a délégué son pouvoir d’engagement ne peut figurer comme
+cosignataire de l’engagement délégué.
+3
+
+Procuration
+
+Art. 7 1Le recteur ou la rectrice peut déléguer un pouvoir d’engagement
+spécifique par procuration écrite à un collaborateur ou une collaboratrice, avec
+signature individuelle ou collective à deux.
+Par procuration écrite en faveur d’un collaborateur ou d’une collaboratrice, le
+recteur ou la rectrice peut déroger aux limites du présent règlement,
+notamment à celles fixées à l’article 9 ci-dessous, en précisant le domaine
+concerné.
+2
+
+Cette procuration peut se limiter à la signature d’un acte particulier ou
+s’étendre à des engagements de même nature sur une période déterminée.
+Une sous-délégation n’est pas possible.
+3
+
+Interdiction des
+conflits d’intérêts
+
+Art. 8 Les catégories de personnes susmentionnées ne peuvent, en tant que
+signataires ou cosignataires, engager l’institution ou ordonner des paiements
+en leur faveur ou en faveur de personnes avec lesquelles elles ont un lien
+familial de premier ou deuxième degré ou de tiers dont elles partagent les
+intérêts, en particulier si elles détiennent une participation financière dans
+l’entreprise tierce.
+
+Limites de
+compétences
+financières
+
+Art. 9 1Les personnes au bénéfice d’une signature collective à deux (art. 5)
+peuvent engager l’institution ou ordonner des paiements avec signature
+individuelle jusqu’à 10.000 francs tant pour l’acquisition de bien que de
+services.
+2
+
+Au-delà de 10.000 francs, une deuxième signature par le supérieur ou la
+supérieure hiérarchique est nécessaire.
+3
+
+Au-delà de 75.000 francs, le cosignataire est un vice-recteur ou une vicerectrice ou le secrétaire général ou la secrétaire générale.
+4
+
+Au-delà de 150.000 francs, la signature du recteur ou de la rectrice est
+nécessaire.
+5
+
+Au-delà de 400.000 francs, le recteur ou la rectrice ne peut engager
+l’institution que moyennant une décision prise collégialement par le rectorat.
+Devoirs du
+signataire et du
+cosignataire
+
+Art. 10 1Avant la signature de tout acte générant des droits et obligations
+pour le compte de l’Université, le signataire doit s’assurer que:
+a) l’engagement répond à un besoin de l’Université et s’inscrit dans les
+missions d’enseignement, de recherche et de service de l’Université;
+b) pour des transactions supérieures à 10.000 francs, le prix prévu n’est pas
+supérieur à celui du marché. Des dérogations sont possibles, moyennant
+motivation;
+
+3
+
+416.101.010
+c) l’engagement s’inscrit dans le cadre des budgets alloués;
+d) les clauses de l’acte à signer correspondent à l’état actuel des négociations;
+e) les clauses décrivent clairement les droits et obligations de chacune des
+parties;
+f) les clauses respectent les lois (notamment la loi cantonale sur les marchés
+publics) et les règlements ainsi que les directives de l’Université;
+g) les clauses permettent une évaluation pertinente des risques associés à
+l’engagement contractuel de l’Université.
+2
+
+Pour toute nouvelle transaction supérieure à 10.000 francs, le signataire
+établit, au moment de l’engagement, un bordereau à l’intention du service de
+comptabilité générale confirmant qu’il a veillé au respect des points ci-dessus
+tout en précisant, le cas échéant, l’échéance prévue pour le ou les paiements.
+Aucun bordereau n’est nécessaire si le signataire reporte l’engagement dans
+le système informatique SAP.
+3
+
+Le cosignataire procède à sa propre évaluation des points a), b), c) et e) cidessus et cosigne l’engagement.
+Avant d’être signé, tout contrat peut être soumis aux conseillers juridiques du
+rectorat.
+4
+
+Retrait du pouvoir
+d’engagement
+
+Art. 11 Par notification écrite, le recteur ou la rectrice peut restreindre ou
+retirer l’exercice du pouvoir d’engagement conféré par le présent règlement ou
+par une procuration.
+
+CHAPITRE 2
+Dispositions particulières concernant les acquisitions de biens et
+services
+Définition
+
+1
+Art. 12
+Par acquisitions de biens et services, on entend tous les
+engagements (y compris les commandes) de nature financière relatifs à
+l’acquisition de fournitures et de services.
+
+Il s’agit notamment des commandes de matériel, des contrats d’achats, des
+contrats de mandat, des contrats de maintenance, des contrats de leasing
+mobilier, des contrats d’assurance.
+2
+
+Principe pour les
+engagements
+d’acquisitions de
+biens et services
+
+Art. 13 Les personnes au bénéfice d’un pouvoir de signature collective à
+deux selon l’article 5 peuvent engager l’institution individuellement dans les
+limites fixées aux articles 9 et 14.
+
+Limites à raison du Art. 14 1Les commandes et acquisitions de biens et services dans le domaine
+domaine concerné de l’informatique sont du ressort du secteur concerné au sein du département
+
+services et infrastructure.
+2
+
+Les commandes, acquisitions et abonnements institutionnels dans le domaine
+des ressources électroniques (périodiques, revues électroniques, etc.), sont
+du ressort du responsable ou de la responsable du secteur information
+scientifique et bibliothèques au sein du département services et infrastructure.
+Les commandes et acquisitions d’ouvrages (destinés aux bibliothèques)
+incombent aux facultés, voire à leurs sous-unités, selon l’organisation prévue
+au sein des facultés.
+3
+
+4
+
+416.101.010
+4
+
+Les engagements dans le domaine des bâtiments universitaires, en matière
+de construction, de transformation, d’équipements ou d’entretien sont du
+ressort du secteur concerné du département services et infrastructures.
+Engagements
+sans signature
+
+Art. 15 1Les personnes au bénéfice d’une signature collective à deux peuvent
+engager l’institution en passant des commandes sans signature (par ex.
+commandes orales, commandes par internet, etc.).
+Il est de leur devoir de veiller à l’application du règlement dans telles
+situations et de requérir l’approbation écrite de leur cosignataire si nécessaire.
+2
+
+Calcul du montant
+déterminant
+
+Art. 16 1Lors d’engagements générant des paiements répétitifs (paiements
+pluriannuels, par ex. dans le cadre de contrats de maintenance ou d’achats
+échelonnés), on tient compte du montant total de l’engagement maximal pris
+pour fixer la limite de compétences.
+Si l’engagement pris n’est pas limité dans le temps, on tient compte du
+montant annualisé pour fixer la limite de compétences.
+2
+
+Non-respect
+
+Art. 17 1En cas de non-respect des règles sur l’acquisition de biens et de
+services, le paiement est bloqué.
+2
+
+Les dispositions du dernier chapitre sur la responsabilité sont réservées.
+
+CHAPITRE 3
+Dispositions particulières concernant certains types d’engagement
+(contrats et conventions sans flux financier, contrats de bail à
+loyer, mises à disposition de locaux, représentation en justice,
+transactions judiciaires)
+Généralités
+
+Art. 18 Sauf disposition contraire prévue dans le présent chapitre, les
+dispositions des chapitres 1 et 2 du présent règlement sont applicables par
+analogie aux engagements prévus dans le présent chapitre.
+
+Contrats,
+conventions ou
+accords sans flux
+financier
+
+Art. 19 1Les contrats, conventions ou accords au nom de l’Université,
+négociés éventuellement par l’une de ses sous-unités, n’impliquant aucun flux
+financier, sont cosignés par un vice-recteur ou une vice-rectrice, voire par le
+recteur ou la rectrice.
+Les conventions de coordination au sens de l’article 17, alinéa 5 LU, soit des
+conventions portant adhésion à des organisations interuniversitaires, des
+accords portant sur la mobilité des enseignants et enseignantes ou des
+étudiants et étudiantes, des accords sur la création de filières de formation
+communes ou sur la délivrance de titres conjoints, sont des engagements
+visés par l’alinéa 1 du présent article.
+2
+
+3
+
+Par procuration écrite, le recteur ou la rectrice peut déléguer la compétence
+d’engager l’Université à un collaborateur ou une collaboratrice, dans un
+domaine déterminé.
+Contrat de bail à
+loyer
+
+Art. 20 1L’Université est engagée dans un contrat de bail à loyer immobilier
+par la signature collective à deux du directeur ou de la directrice du
+département des infrastructures avec cosignature du secrétaire général, quel
+que soit le montant du loyer.
+5
+
+416.101.010
+2
+
+Les compétences du recteur ou de la rectrice sont réservées au sens des
+articles 4 et 9, alinéa 5.
+Mise à disposition
+de locaux
+
+Art. 21 1La mise à disposition de locaux dans les bâtiments universitaires, à
+titre onéreux ou non, est du ressort du secteur concerné au sein du
+département services et infrastructures.
+Les tarifs appliqués font l’objet d’une directive du rectorat.
+
+2
+
+Représentation en
+justice et
+transactions
+judiciaires
+
+Art. 22 Seul le recteur ou seule la rectrice peut représenter l’Université en
+justice et conclure et signer des transactions judiciaires ou extrajudiciaires,
+quelle que soit la valeur litigieuse.
+
+Plainte pénale
+
+Art. 23 Le droit de porter plainte au nom et pour le compte de l’Université, de
+même que de se porter partie civile, n’appartient qu’au recteur ou à la rectrice.
+
+Procédure de
+poursuite
+
+Art. 24 1Le pouvoir de requérir une poursuite n’appartient qu’au recteur ou à
+la rectrice.
+2
+
+Le pouvoir de faire opposition à un commandement de payer adressé à
+l’institution appartient au chef ou à la cheffe de service de la comptabilité
+générale, sous réserve d’une cosignature au sens de l’article 5.
+Comptes
+bancaires et
+postaux
+
+Art. 25 Seul le recteur ou seule la rectrice peut autoriser l’ouverture d’un
+compte bancaire et postal au nom de l’institution.
+
+Transactions
+immobilières et
+financières
+
+Art. 26 Sous réserve de l’article 79 LU, seul le recteur ou seule la rectrice
+peut engager l’Université dans le cadre de transactions immobilières ou
+financières, peu importe le montant en jeu.
+
+CHAPITRE 4
+Dispositions particulières concernant
+personnel sur le budget de l’Etat
+Engagement
+provisoire du
+personnel
+
+les
+
+engagements
+
+de
+
+Art. 27 1Le chef ou la cheffe du service des ressources humaines de
+l’Université a le pouvoir, par signature individuelle, de procéder à l’engagement
+provisoire au sens de la loi sur le statut de la fonction publique (LSt), du 28 juin
+19954) de même qu’à l’engagement par contrat de droit privé du personnel
+administratif, technique et bibliothécaire ainsi que des apprentis.
+Il ou elle veille à ce qu’un cahier des charges soit établi.
+
+2
+
+Evaluation de
+fonction et salaire
+initial
+
+Art. 28 1Le traitement initial est proposé au supérieur hiérarchique de la
+personne à engager par le service des ressources humaines sur la base du
+dossier de candidature et des renseignements obtenus lors de l'entretien
+d'embauche.
+2
+
+Il ne peut être fixé dans le dernier quart de la rémunération prévue qu'avec
+l'accord du recteur ou de la rectrice, du secrétaire général ou de la secrétaire
+générale.
+4)
+
+6
+
+RSN 152.510
+
+416.101.010
+Les conventions fixant les conditions de l’aide éventuelle accordée à
+un collaborateur ou une collaboratrice désirant parfaire sa formation (cf. art. 20
+du règlement des fonctionnaires (RDF), du 9 mars 20055)) sont signées par le
+chef ou la cheffe de service des ressources humaines, après préavis du
+supérieur hiérarchique concerné, sous réserve d’une cosignature au sens de
+l’article 5.
+
+Encouragement du Art. 29
+perfectionnement
+
+1
+
+CHAPITRE 5
+Dispositions finales
+Exécution des
+paiements
+
+Art. 30 1L’exécution de tout engagement à caractère financier pris au nom de
+l’Université est effectuée par le service de la comptabilité générale.
+2
+
+Quel que soit le montant à payer, les ordres de paiement sont munis de la
+signature d’un collaborateur ou d’une collaboratrice du service de la
+comptabilité générale et de la cosignature d’un autre membre du domaine
+central.
+3
+
+Les personnes habilitées à signer et cosigner les paiements à exécuter sont
+désignées par le recteur ou la rectrice. Le spécimen de leur signature est
+déposé sur les comptes bancaires ou postaux utiles.
+Une personne ayant participé comme signataire ou cosignataire d’un
+engagement à caractère financier ne peut, en principe, être ni signataire ni
+cosignataire de l’exécution du paiement.
+4
+
+Devoirs des
+personnes
+habilitées à signer
+l’exécution des
+paiements
+
+Art. 31 1Les personnes habilitées à exécuter les paiements selon l’article 30
+doivent s’assurer que les engagements à caractère financier ont été pris
+conformément aux chapitres 1 à 4 du présent règlement.
+
+Non-respect du
+règlement
+
+Art. 32 1L’Université n’est en aucun cas engagée par un contrat ou un accord
+qui n’aurait pas été signé conformément aux dispositions du présent
+règlement.
+
+Sanctions
+
+Art. 33 1Toute personne agissant en violation du présent règlement s’expose
+à des sanctions disciplinaires et à une demande en dommages et intérêts en
+réparation du préjudice éventuel subi par l’Université.
+
+2
+
+Elles peuvent exiger tous les documents nécessaires à ce contrôle et refuser,
+le cas échéant, le paiement.
+
+2
+
+Après avoir entendu la personne concernée, le recteur ou la rectrice peut en
+outre restreindre ou retirer l’exercice du pouvoir d’engagement au sens de
+l’article 11.
+Registre des
+signatures
+
+Art. 34 1Le service de la comptabilité générale est compétent pour la tenue à
+jour des spécimens de signature des différents collaborateurs habilités à
+engager l’Université au sens du présent règlement.
+2
+
+Le service de la comptabilité générale est autorisé à renseigner des tiers sur
+les pouvoirs d’engagement d’une personne déterminée.
+
+5)
+
+RSN 152.512
+
+7
+
+416.101.010
+Dispositions
+transitoires
+
+Art. 35 Les engagements pris avant l’entrée en vigueur du présent règlement
+demeurent valables. Leur exécution est cependant subordonnée aux
+présentes dispositions.
+
+Entrée en vigueur,
+abrogation
+
+Art. 36 1Le présent règlement entre en vigueur immédiatement et abroge le
+règlement sur les pouvoirs de représentation et de signature de l’Université de
+Neuchâtel, du 11 septembre 20066) ainsi que le tableau de délégation de
+compétences, du 11 septembre 2006.
+Conformément à l’article 24 RGOU, le Conseil de l’Université s’est prononcé
+favorablement sur le présent règlement lors de sa séance du 3 mai 2012.
+2
+
+3
+
+Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
+de la législation neuchâteloise.
+
+6)
+
 8
 
-Non publié
+FO 2007 N° 6
