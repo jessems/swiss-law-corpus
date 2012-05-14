@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 05.01"
 title: "Règlement d’exécution de la loi sur les eaux"
 lang: "fr"
-version: "2010-09-23"
-source: "https://www.lexfind.ch/tolv/175005/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/175006/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31377"
 format: "pdf"
 ---
@@ -174,7 +174,7 @@ nappes ne puissent être modifiés que dans des proportions minimes. (4)
 naturelle.
 Art. 18 Utilité publique
 L’établissement d’installations nécessaires à la protection des eaux ainsi que la création des zones de protection, selon la carte approuvée par le Conseil d’Etat, sont déclarés d’utilité
-publique au sens de l’article 3, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933.
+publique au sens de l’article 3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933 (5).
 
 Chapitre IV Systèmes d’assainissement
 Section 1 Installations publiques
@@ -415,6 +415,10 @@ R d’exécution de la loi sur les eaux
 01.06.2010
 23.09.2010
 
+15.05.2012
+
+15.05.2012
+
 Modifications :
 1. n.t. : 7/6
 2. n.t. : 27/4
@@ -422,3 +426,4 @@ Modifications :
 4. n. : (d. : 1/2 >> 1/3) 1/2;
 n.t. : 1/1, 2, 3, 4, 8/2, 8/3, 9/3, 10, 12/2, 12/3, 13/1, 13/2, 14, 15/1, 15/3, 15/5, 17/2, 19/1, 19/2, 20/3, 21/2, 22/2, 23/1, 23/3, 24/1, 24/2, 25/3, 25/4, 26/1, 26/3, 27/1, 27/3,
 27/4, 28, 30/2, 31/1, 33, 37, 38, 40, 41/1, 41/2f, 44/2
+5. n.t. : rectification selon 7C/1, B 2 05 (18)
