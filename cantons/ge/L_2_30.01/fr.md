@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 2 30.01"
 title: "Règlement d’application de la loi sur l’énergie"
 lang: "fr"
-version: "2010-12-16"
-source: "https://www.lexfind.ch/tolv/178030/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/178031/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31667"
 format: "pdf"
 ---
@@ -228,8 +228,8 @@ dispensés de ces exigences les locaux bénéficiant prioritairement d'un chauff
 6 Dans les bâtiments neufs, les installations productrices de chaleur alimentées en combustibles fossiles utilisent la chaleur de condensation lorsque leur température de sécurité est
 inférieure à 110°C.
 7 Lors du renouvellement d'installations productrices de chaleur alimentées en combustibles fossiles, l'alinéa 6 est applicable dans le respect du principe de la proportionnalité.
-8 Sont réservées les dispositions du règlement sur la protection de l'air, du 19 juin 2002, et celles du règlement d'application de la loi sur le ramonage et les contrôles spécifiques des
-émanations de fumée, du 24 mars 1982.
+8 Sont réservées les dispositions du règlement sur la protection de l'air, du 22 février 2012 (21), et celles du règlement d'application de la loi sur le ramonage et les contrôles
+spécifiques des émanations de fumée, du 24 mars 1982.
 Art. 12J (19) Prescriptions en matière de climatisation
 1 En matière de climatisation, les normes SIA 380/4, SIA 382/1 et SIA 382/2 sont respectées.
 2 Les installations frigorifiques à compression de vapeur ou à sorption d'une puissance frigorifique supérieure à 20 kW sont équipées d'un dispositif de comptage de l'énergie électrique
@@ -252,9 +252,9 @@ permettre une valorisation maximale des rejets de chaleur et à limiter au maxim
 9 Les rejets de chaleur des installations de climatisation sont valorisés. Des dérogations sont possibles sur la base d'un justificatif de disproportion économique et/ou de non faisabilité
 technique. En cas de dérogation, les installations sont néanmoins équipées d'un dispositif permettant la valorisation ultérieure des rejets de chaleur sur place ou par des preneurs de
 chaleur de l'environnement bâti à proximité desdites installations, sous réserve de l'application du principe de proportionnalité.
-10 Sont réservées notamment les dispositions de l'ordonnance sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux, du
-18 mai 2005, celles du règlement sur la protection contre le bruit et les vibrations, du 12 février 2003, celles du règlement sur la protection de l'air, du 19 juin 2002, et celles du
-règlement sur la protection de l'environnement des entreprises, du 7 décembre 2010. (20)
+10 Sont réservées notamment les dispositions de l'ordonnance fédérale sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement
+dangereux, du 18 mai 2005, celles du règlement sur la protection contre le bruit et les vibrations, du 12 février 2003, celles du règlement sur la protection de l'air, du 22 février
+2012(21), et celles du règlement sur la protection de l'environnement des entreprises, du 7 décembre 2010. (20)
 11 Le propriétaire d'une installation de climatisation non soumise à autorisation remet au département au minimum 30 jours avant le début des travaux une déclaration telle que prévue
 par l'article 22B, alinéa 5, de la loi.
 Art. 12K(19) Prescriptions en matière de contrôle des consommations d'énergie
@@ -509,8 +509,8 @@ Art. 13F(19) Installations productrices d'électricité
 sur préavis du service de protection de l'air :
 a) dès une puissance électrique de 300 kW;
 b) dès une puissance électrique de 30 kW pour les combustibles d'origine renouvelable visés par le Plan de mesures OPair.
-2 Sont réservées les dispositions d'autres règlements, notamment du règlement sur la protection de l'air, du 19 juin 2002, et du règlement d'application de la loi sur le ramonage et les
-contrôles spécifiques des émanations de fumée, du 24 mars 1982.
+2 Sont réservées les dispositions d'autres règlements, notamment du règlement sur la protection de l'air, du 22 février 2012 (21), et du règlement d'application de la loi sur le ramonage
+et les contrôles spécifiques des émanations de fumée, du 24 mars 1982.
 Art. 13G(10) Chauffage d’endroits ouverts
 L’installation, la modification ou le renouvellement d’installations de chauffage d’endroits ouverts tels que terrasses, rampes, passages et autres emplacements analogues, ainsi que les
 piscines et rideaux d’air chaud à l’entrée des immeubles, sont sujets à autorisation du département conformément à l’article 22A de la loi.
@@ -555,8 +555,8 @@ disproportionné.
 s'intègre dans une vision globale du ou des bâtiments qu'elle alimente et tient compte de l'évolution de l'ensemble des besoins thermiques de l'environnement bâti de manière à limiter
 au maximum les besoins en énergie, notamment en évitant la multiplication des installations.
 
-7 Sont réservées les dispositions d'autres règlements, notamment du règlement sur la protection de l'air, du 19 juin 2002, et du règlement d'application de la loi sur le ramonage et les
-contrôles spécifiques des émanations de fumée, du 24 mars 1982.
+7 Sont réservées les dispositions d'autres règlements, notamment du règlement sur la protection de l'air, du 22 février 2012 (21), et du règlement d'application de la loi sur le ramonage
+et les contrôles spécifiques des émanations de fumée, du 24 mars 1982.
 Art. 13J (19) Installations productrices de chaleur alimentées en combustibles d'origine renouvelable
 1 La mise en place, le renouvellement ou la transformation d'installations productrices de chaleur alimentées en combustibles d'origine renouvelable est soumise à autorisation délivrée
 par le département, sur préavis du service de protection de l'air :
@@ -571,8 +571,8 @@ disproportionné.
 5 Lorsqu'une installation productrice de chaleur alimentée en combustibles d'origine renouvelable est soumise à autorisation, le requérant remet au département un justificatif selon
 lequel l'installation s'intègre dans une vision globale du ou des bâtiments qu'elle alimente et tient compte de l'évolution de l'ensemble des besoins thermiques de l'environnement bâti de
 manière à limiter au maximum les besoins en énergie, notamment en évitant la multiplication des installations.
-6 Sont réservées les dispositions d'autres règlements, notamment du règlement sur la protection de l'air, du 19 juin 2002, et du règlement d'application de la loi sur le ramonage et les
-contrôles spécifiques des émanations de fumée, du 24 mars 1982.
+6 Sont réservées les dispositions d'autres règlements, notamment du règlement sur la protection de l'air, du 22 février 2012 (21), et du règlement d'application de la loi sur le ramonage
+et les contrôles spécifiques des émanations de fumée, du 24 mars 1982.
 
 Section 3(19) Répercussion du coût des travaux sur les loyers et bonus conjoncturel
 Art. 13K(19) Répercussion du coût des travaux sur les loyers
@@ -1091,6 +1091,7 @@ section 4 du chap. IV) section 3 du chap. IV, 13K, 13L, (d. : 14A-14F >> 14B-14G
 n.t. : 1/1, section 2 du chap. III, 10 (note), 11 (note), 12 (note), section 1 du chap. IV, 13, 13A/1, 13B, 13E, 13F, 13H, section 4 du chap. IV, 14, 14B/2, 16A/2, 18;
 a. : section 3 du chap. III, 13D/3, 14B/9, section 4 du chap. IV, sous-section 1 de la section 4 du chap. IV, 14G, section 5 du chap. IV, 26A
 20. n.t. : 12J/10
+21. n.t. : rectification selon 7C/1, B 2 05 (12I/8, 12J/10, 13F/2, 13I/7, 13J/6)
 
 06.09.1989 16.09.1989
 09.10.1990 20.10.1990
@@ -1114,3 +1115,4 @@ a. : section 3 du chap. III, 13D/3, 14B/9, section 4 du chap. IV, sous-section 1
 28.07.2010 05.08.2010
 
 07.12.2010 16.12.2010
+15.05.2012 15.05.2012
