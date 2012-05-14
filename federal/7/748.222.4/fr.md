@@ -5,142 +5,82 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/194"
 title: "Ordonnance du DETEC du 30 avril 2003 sur sur la certification des simulateurs de vol qui ne sont pas régis par le règlement (UE) n<sup>o</sup> 1178/2011 (OJAR-FSTD)"
 short: "OJAR-FSTD"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/194/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-194-20090501-fr-pdf-a.pdf"
-format: "pdf"
+version: "2012-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/194/20120515/fr/xml/fedlex-data-admin-ch-eli-cc-2003-194-20120515-fr-xml-5.xml"
+format: "akn"
 ---
 
-Ordonnance du DETEC
-sur la certification des simulateurs de vol
-
 748.222.4
 
-(OJAR-FSTD)1
-du 30 avril 2003 (Etat le 1er mai 2009)
+Ordonnance du DETEC <br>sur la certification des simulateurs de vol qui ne sont pas régis par le règlement (UE) n<sup>o</sup> 1178/2011<sup>[^1]</sup>
 
-Le Département fédéral de l’environnement, des transports, de l’énergie et
-de la communication,
-vu l’art. 138a de l’ordonnance du 14 novembre 1973 sur l’aviation (OSAv)2,
+(OJAR-FSTD)[^2]
+
+du 30 avril 2003 (État le 15 mai 2012)
+
+Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC),
+
+vu l’art. 138*a* de l’ordonnance du 14 novembre 1973 sur l’aviation (OSAv)[^3],
+
 arrête:
-Art. 13
 
-Objet
+###### Art. 1[^4] Objet
 
-1 La présente ordonnance rend obligatoire l’application des règlements JAR ci-après
+<sup>1</sup>
 
-édictés par les Autorités conjointes de l’aviation (JAA: Joint Aviation Authorities)4
-sur la certification des simulateurs de vol (JAR-FSTD):
-a.
+La présente ordonnance rend obligatoire l’application des règlements JAR ci-après édictés par les Autorités conjointes de l’aviation (JAA: *Joint Aviation Authorities*)[^5] sur la certification des simulateurs de vol (JAR-FSTD):
 
-JAR-FSTD (A) – Aeroplane Flight Simulation Training Devices;
+- a. JAR-FSTD (A) – Aeroplane Flight Simulation Training Devices;
+- b. JAR-FSTD (H) – Helicopter Flight Simulation Training Devices.
 
-b.
+<sup>1bis</sup> La présente ordonnance s’applique uniquement aux licences qui n’entrent pas dans le champ d’application du règlement (UE) n<sup>o</sup> 1178/2011[^6].[^7]
 
-JAR-FSTD (H) – Helicopter Flight Simulation Training Devices.
+<sup>2</sup> Dans la mesure où ils relèvent du champ d’application de la présente ordonnance, les droits et obligations des exploitants de simulateurs de vol sont régis par les règlements JAR‑FSTD.[^8]
 
-2 Les règlements JAR-FSTD régissent les droits et obligations des exploitants simu-
+###### Art. 2 Version officielle
 
-lateurs de vol.
-Art. 2
+<sup>1</sup> Les versions officielles des règlements publiées par les JAA ont force obligatoire. Elles ne sont pas traduites.
 
-Version officielle
+<sup>2</sup> Les règlements ne sont pas publiés au Recueil officiel des lois fédérales. Ils peuvent être consultés à l’Office fédéral de l’aviation civile (OFAC[^9])[^10] ou obtenus contre paiement auprès du service compétent des JAA[^11].
 
-1 Les versions officielles des règlements publiées par les JAA ont force obligatoire.
+###### Art. 3 Octroi des certificats JAR-FSTD[^12]
 
-Elles ne sont pas traduites.
-2 Les règlements ne sont pas publiés au Recueil officiel des lois fédérales. Ils peu-
+L’OFAC établit les certificats conformément aux règlements JAR-FSTD (JAR-FSTD-Certificate).
 
-vent être consultés à l’Office fédéral de l’aviation civile (OFAC5)6 ou obtenus contre
-paiement auprès du service compétent des JAA7.
+###### Art. 4 Directives
 
-RO 2003 1139
-1
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 mars 2009, en vigueur depuis le
-1er mai 2009 (RO 2009 1565).
-2
-RS 748.01
-3
-Nouvelle teneur selon le ch. I de l’O du DETEC du 30 mars 2009, en vigueur depuis le
-1er mai 2009 (RO 2009 1565).
-4
-Adresse: Joint Aviation Authorities, Saturnusstraat 8-10, P.O. Box 3000,
-NL-2130 KA Hoofddorp, Pays-Bas (www.jaa.nl).
-5
-Nouvelle expression selon le ch. I de l’O du DETEC du 30 mars 2009, en vigueur depuis
-le 1er mai 2009 (RO 2009 1565). Il a été tenu compte de cette modification dans tout le
-présent texte.
-6
-Adresse: Office fédéral de l’aviation civile, 3003 Berne (voir RO 2009 1565).
-7
-Adresse: IHS Aviation Information, 15 Iverness Way Est, Englewood, CO 80112, USA
-(www.ihsaviation.com); Diffusion en Suisse: SNV Schweizerische Normen-Vereinigung,
-Bürglistrasse 29, CH-8400 Winterthur (www.snv.ch) (voir RO 2009 1565).
+<sup>1</sup> L’OFAC peut édicter des directives qui complètent les dispositions des règlements JAR-FSTD, afin de tenir compte notamment de particularités techniques et de l’évolution de la technique.
 
-1
+<sup>2</sup> Ces directives peuvent être consultées ou obtenues à l’OFAC.
 
-748.222.4
-Art. 3
+###### Art. 5 Refus et retrait d’un certificat JAR-FSTD ou limitation de son champ d’application
 
-Aviation
+En vertu de l’art. 92 de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)[^13], l’OFAC peut refuser de délivrer un certificat JAR‑FSTD, prononcer son retrait temporaire ou définitif, y compris les droits y afférents, ou limiter son champ d’application, notamment lorsque son titulaire ou le requérant:
 
-Octroi des certificats JAR-FSTD8
+- a. ne remplit pas ou ne remplit plus les exigences fixées dans les règlements JAR-FSTD ou dans la législation nationale;
+- b. a violé gravement ou de manière réitérée les règlements JAR-FSTD ou la législation nationale;
+- c. n’acquitte pas les taxes imposées.
 
-L’OFAC établit les certificats conformément aux règlements JAR-FSTD (JARFSTD-Certificate).
-Art. 4
+###### Art. 6 Dérogations
 
-Directives
+<sup>1</sup> Dans des cas dûment motivés, l’OFAC peut autoriser des dérogations aux dispositions de la présente ordonnance, notamment pour prévenir les cas de rigueur ou tenir compte de l’évolution de la technique.
 
-1 L’OFAC peut édicter des directives qui complètent les dispositions des règlements
+<sup>2</sup> Il peut limiter la durée des dérogations et les assortir de conditions et de charges.
 
-JAR-FSTD, afin de tenir compte notamment de particularités techniques et de l’évolution de la technique.
-2 Ces directives peuvent être consultées ou obtenues à l’OFAC.
-
-Art. 5
-
-Refus et retrait d’un certificat JAR-FSTD ou limitation
-de son champ d’application
-
-En vertu de l’art. 92 de la loi fédérale du 21 décembre 1948 sur l’aviation (LA)9,
-l’OFAC peut refuser de délivrer un certificat JAR-FSTD, prononcer son retrait
-temporaire ou définitif, y compris les droits y afférents, ou limiter son champ
-d’application, notamment lorsque son titulaire ou le requérant:
-a.
-
-ne remplit pas ou ne remplit plus les exigences fixées dans les règlements
-JAR-FSTD ou dans la législation nationale;
-
-b.
-
-a violé gravement ou de manière réitérée les règlements JAR-FSTD ou la
-législation nationale;
-
-c.
-
-n’acquitte pas les taxes imposées.
-
-Art. 6
-
-Dérogations
-
-1 Dans des cas dûment motivés, l’OFAC peut autoriser des dérogations aux disposi-
-
-tions de la présente ordonnance, notamment pour prévenir les cas de rigueur ou tenir
-compte de l’évolution de la technique.
-2 Il peut limiter la durée des dérogations et les assortir de conditions et de charges.
-
-Art. 7
-
-Entrée en vigueur
+###### Art. 7 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 15 mai 2003.
 
-8
-
-9
-
-2
-
-Nouvelle expression selon le ch. I de l’O du DETEC du 30 mars 2009, en vigueur depuis
-le 1er mai 2009 (RO 2009 1565). Il a été tenu compte de cette modification dans tout le
-présent texte.
-RS 748.0
+[^1]: Nouvelle teneur selon le ch. 3 de l’annexe à l’O du DETEC du 27 avr. 2012 sur les licences du personnel navigant de l’aéronautique conformes au règlement (UE) no 1178/2011, en vigueur depuis le 15 mai 2012 (RO 2012 2397).
+[^2]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 mars 2009, en vigueur depuis le 1er mai 2009 (RO 2009 1565).
+[^3]: RS 748.01
+[^4]: Nouvelle teneur selon le ch. I de l’O du DETEC du 30 mars 2009, en vigueur depuis le 1er mai 2009 (RO 2009 1565).
+[^5]: Adresse: Joint Aviation Authorities, Saturnusstraat 8-10, P.O. Box 3000, NL‑2130 KA Hoofddorp, Pays-Bas (www.jaa.nl).
+[^6]: R (UE) no 1178/2011 de la Commission du 3 nov. 2011 déterminant les exigences techniques et les procédures administratives applicables au personnel navigant de l’aviation civile conformément au R (CE) no 216/2008 du Parlement européen et du Conseil, dans sa version qui lie la Suisse en vertu du ch. 3 de l’annexe de l’ac. du 21 juin 1999 entre la Confédération suisse et la Communauté européenne sur le transport aérien (RS 0.748.127.192.68).
+[^7]: Introduit par le ch. 3 de l’annexe à l’O du DETEC du 27 avr. 2012 sur les licences du personnel navigant de l’aéronautique conformes au règlement (UE) no 1178/2011, en vigueur depuis le 15 mai 2012 (RO 2012 2397).
+[^8]: Nouvelle teneur selon le ch. 3 de l’annexe à l’O du DETEC du 27 avr. 2012 sur les licences du personnel navigant de l’aéronautique conformes au règlement (UE) no 1178/2011, en vigueur depuis le 15 mai 2012 (RO 2012 2397).
+[^9]: Nouvelle expression selon le ch. I de l’O du DETEC du 30 mars 2009, en vigueur depuis le 1er mai 2009 (RO 2009 1565). Il a été tenu compte de cette mod. dans tout le texte.
+[^10]: Adresse: Office fédéral de l’aviation civile, 3003 Berne.
+[^11]: Adresse: IHS Aviation Information, 15 Iverness Way Est, Englewood, CO 80112, USA; www.ihs.com. Diffusion en Suisse: Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^12]: Nouvelle expression selon le ch. I de l’O du DETEC du 30 mars 2009, en vigueur depuis le 1er mai 2009 (RO 2009 1565). Il a été tenu compte de cette mod. dans tout le texte.
+[^13]: RS 748.0
