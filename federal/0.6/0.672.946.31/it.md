@@ -4,8 +4,8 @@ sr: "0.672.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1720_1725_1725"
 title: "Convenzione del 19 gennaio 1971 tra la Confederazione Svizzera e il Giappone intesa a evitare la doppia imposizione nel campo delle imposte sul reddito (con Scambio di note e Scambi di lettere)"
 lang: "it"
-version: "2011-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1720_1725_1725/20111230/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1720_1725_1725-20111230-it-pdf-a.pdf"
+version: "2012-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1720_1725_1725/20120515/it/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1720_1725_1725-20120515-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 20 settembre 19712
 Istrumeni di ratificazione scambiati il 26 novembre 1971
 Entrata in vigore il 26 dicembre 1971
 
-(Stato 30 dicembre 2011)
+(Stato 15 maggio 2012)
 
 Il Consiglio federale svizzero
 e
@@ -1501,17 +1501,19 @@ b.
 Resta inteso che lo scambio di informazioni previsto in questo articolo non
 comprende alcun provvedimento finalizzato alla ricerca generalizzata e indiscriminata di informazioni («fishing expedition»).
 
+c.
+
+Resta inteso che nella richiesta di assistenza amministrativa ai sensi di questo articolo la competente autorità dello Stato richiedente fornisce le seguenti
+informazioni alla competente autorità dello Stato richiesto:
 RU 2011 6381 6379; FF 2010 5187
 
 Imposte sul reddito. Conv. con il Giappone
 
 0.672.946.31
 
-c.
+(i)
 
-Resta inteso che nella richiesta di assistenza amministrativa ai sensi di questo articolo la competente autorità dello Stato richiedente fornisce le seguenti
-informazioni alla competente autorità dello Stato richiesto:
-(i) i dati necessari per l’identificazione della persona oggetto del controllo
+i dati necessari per l’identificazione della persona oggetto del controllo
 (nome e, per quanto conosciuto, indirizzo, numero di conto o altre
 informazioni simili che permettono l’identificazione),
 (ii) il periodo oggetto della domanda,
@@ -1521,7 +1523,6 @@ Stato richiesto,
 (iv) lo scopo fiscale per cui le informazioni sono state richieste, e
 (v) il nome e, se disponibile, l’indirizzo della persona per cui vi è motivo di
 ritenere che sia in possesso delle informazioni richieste.
-
 d.
 
 Sebbene l’articolo 25A della Convenzione non limiti le procedure relative
@@ -1559,15 +1560,14 @@ Governo del Giappone:
 Hans-Rudolf Merz
 
 Ichiro Komatsu
+
 29
 
 0.672.946.31
 
 Imposte
 
-Allegato37
-
-Scambio di lettere
+Scambio di lettere del 21 maggio 201037
 tra il Consiglio federale svizzero e il Governo del Giappone
 concernente la Convenzione intesa ad evitare la doppia imposizione nel
 campo delle imposte sul reddito firmata a Tokio il 19 gennaio 1971,
@@ -1602,7 +1602,9 @@ National Pension Law (Law No. 141 of 1959),
 (iii) The Law Concerning Mutual Aid Association for National Public
 Officials (Law No. 128 of 1958),
 (iv) The Law Concerning Mutual Aid Association for Local Public Officials and Personnel of Similar Status (Law No. 152 of 1962),
-
+(v) The Law Concerning Mutual Aid for Private School Personnel (Law
+No. 245 of 1953),
+(vi) Coal-Mining Pension Fund Law (Law No. 135 of 1967),
 RU 2011 6381 6379; FF 2010 5187
 Dal testo originale inglese.
 
@@ -1610,11 +1612,6 @@ Imposte sul reddito. Conv. con il Giappone
 
 0.672.946.31
 
-(v)
-
-The Law Concerning Mutual Aid for Private School Personnel (Law
-No. 245 of 1953),
-(vi) Coal-Mining Pension Fund Law (Law No. 135 of 1967),
 (vii) Defined-Benefit Corporate Pension Law (Law No. 50 of 2001),
 (viii) Defined-Contribution Pension Law (Law No. 88 of 2001),
 (ix) Farmers’ Pension Fund Law (Law No. 127 of 2002),
@@ -1650,6 +1647,9 @@ finanziati indirettamente da questa Banca centrale.
 3. Per quanto concerne l’articolo 22A paragrafo 5 lettera b numero (i) della
 Convenzione:
 Resta inteso che se un residente di uno Stato contraente esercita una parte sostanziale del controllo e della gestione di un gruppo di società parte di un gruppo più
+grande di società, o fornisce il finanziamento per tale gruppo, questo residente
+adempie alle condizioni descritte in questo numero in relazione a questo gruppo di
+società.
 39
 40
 41
@@ -1666,9 +1666,6 @@ RS 831.40
 
 Imposte
 
-grande di società, o fornisce il finanziamento per tale gruppo, questo residente
-adempie alle condizioni descritte in questo numero in relazione a questo gruppo di
-società.
 4. Il presente scambio di lettere sostituisce lo scambio di note del 19 gennaio 1971.
 Nella misura in cui le suddette proposte sono approvate dal Consiglio federale
 svizzera, ho inoltre l’onore di proporre che la presente lettera e la risposta che Sua
@@ -1685,3 +1682,72 @@ Capo del Dipartimento federale delle finanze
 della Confederazione Svizzera
 
 32
+
+0.672.946.31
+
+Imposte sul reddito. Conv. con il Giappone
+
+Scambio di lettere del 15 maggio 201243
+tra il Consiglio federale svizzero e il Governo del Giappone
+concernente la Convenzione tra la Confederazione Svizzera e
+il Giappone intesa a evitare la doppia imposizione
+nel campo delle imposte sul reddito firmata a Tokyo il 19 gennaio 1971,
+nel tenore modificato dal Protocollo firmato a Berna il 21 maggio 2010
+Entrato in vigore il 15 maggio 2012
+
+Traduzione44
+Kazuyoshi Umemoto
+Ambasciatore del Giappone
+in Svizzera
+
+Berna, 15 maggio 2012
+
+Berna
+
+Onorevole Presidente della Confederazione
+signora Eveline Widmer-Schlumpf
+Presidente della Confederazione
+Capo del Dipartimento federale
+delle finanze
+
+Onorevole Presidente della Confederazione,
+ho l’onore di confermare la sua lettera del 15 maggio 2012 del seguente tenore:
+«In riferimento alla Convenzione tra la Confederazione Svizzera e il Giappone
+intesa a evitare la doppia imposizione nel campo delle imposte sul reddito firmata a
+Tokyo il 19 gennaio 1971, nel tenore modificato dal Protocollo firmato a Berna il 21
+maggio 201045 (di seguito «la Convenzione») nonché al Protocollo parte integrante
+della Convenzione firmato a Berna il 21 maggio 2010 (di seguito «il Protocollo»),
+ho l’onore di confermare, in nome del Consiglio federale svizzero, l’Accordo
+seguente tra il Consiglio federale svizzero e il Governo del Giappone:
+In riferimento alle richieste di assistenza amministrativa secondo l’articolo 25a della
+Convenzione resta inteso che:
+(1) il riferimento alle informazioni verosimilmente rilevanti di cui al paragrafo 1
+del presente articolo ha lo scopo di garantire uno scambio di informazioni in
+ambito fiscale il più ampio possibile, senza tuttavia consentire agli Stati contraenti di domandare informazioni la cui rilevanza in merito agli affari fiscali
+di un determinato contribuente non è verosimile;
+43
+44
+45
+
+RU 2012 4475
+Dal testo originale inglese.
+RU 2011 6381
+
+33
+
+0.672.946.31
+
+Imposte
+
+(2) sebbene la lettera c) del numero 5 del Protocollo contenga importanti requisiti procedurali volti a impedire le «fishing expedition», questa lettera deve
+essere interpretata in modo da non impedire uno scambio effettivo di informazioni.
+Ho l’onore di chiederle di confermare in nome del suo Governo l’Accordo di cui
+sopra.»
+Ho l’onore di confermare l’Accordo contenuto nella Sua lettera in nome del
+Governo del Giappone.
+Voglia gradire, onorevole Presidente della Confederazione, l’espressione della mia
+alta stima.
+
+Kazuyoshi Umemoto
+
+34

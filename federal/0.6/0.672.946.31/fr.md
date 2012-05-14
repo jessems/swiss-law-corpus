@@ -4,8 +4,8 @@ sr: "0.672.946.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1720_1725_1725"
 title: "Convention du 19 janvier 1971 entre la Suisse et le Japon en vue d'éviter les doubles impositions en matière d'impôts sur le revenu (avec échange de notes et échanges de lettres)"
 lang: "fr"
-version: "2011-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1720_1725_1725/20111230/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1720_1725_1725-20111230-fr-pdf-a.pdf"
+version: "2012-05-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1720_1725_1725/20120515/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1720_1725_1725-20120515-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclue le 19 janvier 1971
 Approuvée par l’Assemblée fédérale le 20 septembre 19712
 Instruments de ratification échangés le 26 novembre 1971
 Entrée en vigueur le 26 décembre 1971
-(Etat le 30 décembre 2011)
+(Etat le 15 mai 2012)
 
 Le Conseil fédéral suisse
 et
@@ -1600,9 +1600,7 @@ Ichiro Komatsu
 
 Impôts
 
-Annexe37
-
-Echange de lettres
+Echange de lettres du 21 mai 201037
 entre le Conseil fédéral suisse et le Gouvernement du Japon concernant
 la Convention en vue d’éviter les doubles impositions en matière
 d’impôts sur le revenu signée à Tokio le 19 janvier 1971 modifiées
@@ -1640,6 +1638,7 @@ retraite en vertu des lois japonaises ci-après:
 i. National Pension Law (Law No. 141 of 1959),
 ii. Employees’ Pension Insurance Law (Law No. 115 of 1954),
 iii. The Law Concerning Mutual Aid Association for National Public Officials (Law No. 128 of 1958),
+
 RO 2011 6381 6379; FF 2010 5377
 Traduction du texte original anglais.
 
@@ -1722,3 +1721,69 @@ Chef du Département fédéral des finances
 de la Confédération suisse
 
 34
+
+0.672.946.31
+
+Impôts sur le revenu. Conv. avec le Japon
+
+Echange de lettres du 15 mai 201243
+entre le Conseil fédéral suisse et le Gouvernement du Japon
+concernant la Convention entre la Suisse et le Japon en vue d’éviter
+les doubles impositions en matière d’impôts sur le revenu,
+signée à Tokyo le 19 janvier 1971, dans sa version conforme
+au protocole signé à Berne le 21 mai 2010
+Entré en vigueur le 15 mai 2012
+
+Traduction44
+Kazuyoshi Umemoto
+Ambassadeur du Japon
+en Suisse
+
+Berne, le 15 mai 2012
+
+Berne
+
+Son Excellence
+Madame Eveline Widmer-Schlumpf
+Présidente de la Confédération
+Cheffe du Département fédéral des finances
+
+Madame la Présidente,
+J’ai l’honneur d’accuser réception de votre lettre de ce jour dont la teneur est la
+suivante:
+«Me référant à la Convention entre la Suisse et le Japon en vue d’éviter les doubles
+impositions en matière d’impôts sur le revenu, signée à Tokyo le 19 janvier 1971,
+dans sa version conforme au protocole45 signé à Berne le 21 mai 2010 (désignée ciaprès par «convention»), ainsi qu’au protocole signé à Berne le 21 mai 2010, qui fait
+partie intégrante de la convention (désigné ci-après par «protocole»), j’ai l’honneur
+de vous confirmer, au nom du Conseil fédéral suisse, l’accord suivant entre le
+Conseil fédéral suisse et le Gouvernement du Japon:
+En ce qui concerne les demandes d’assistance administrative conformément à
+l’art. 25a de la convention, il est entendu que:
+(1) la référence, au paragraphe 1 de cet article, aux renseignements vraisemblablement pertinents vise à garantir un échange de renseignements en matière
+fiscale aussi étendu que possible, sans permettre aux Etats contractants de
+demander des renseignements dont la pertinence concernant les affaires fiscales d’un contribuable précis est douteuse;
+43
+44
+45
+
+RO 2012 4475
+Traduction du texte original anglais.
+RO 2011 6381
+
+35
+
+0.672.946.31
+
+Impôts
+
+(2) la let. c du par. 5 du protocole contient certes des conditions d’ordre procédural importantes pour empêcher la «pêche aux renseignements», mais elles
+ne doivent pas être interprétées de manière à faire obstacle à un échange effectif de renseignements.
+J’ai également l’honneur de vous prier de bien vouloir confirmer l’accord qui précède au nom de votre Gouvernement.»
+J’ai l’honneur de confirmer, au nom du Gouvernement du Japon, l’accord contenu
+dans votre lettre.
+Je saisis cette occasion pour vous renouveler, Madame la Présidente, l’assurance de
+ma haute considération.
+
+Kazuyoshi Umemoto
+
+36
