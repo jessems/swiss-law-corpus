@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2011-08-30"
-source: "https://www.lexfind.ch/tolv/173512/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/173513/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ b) les conduites d’eau et d’énergie ainsi que les systèmes d’assainissem
 pouvant résulter d’autres instruments. Sont également prévus, le cas échéant, les secteurs contraignants de gestion des eaux pluviales, conformément au plan général
 d’évacuation des eaux de la commune.
 3 Les plans localisés de quartier mentionnent expressément le contenu de l’alinéa 5 ci-après. Ils indiquent, le cas échéant :
-a) les bâtiments déclarés maintenus en raison de leur intérêt, l’article 90, alinéa 1, de la loi sur les construction et installations diverses, du 14 avril 1988, étant applicable par
+a) les bâtiments déclarés maintenus en raison de leur intérêt, l’article 90, alinéa 1, de la loi sur les constructions et les installations diverses, du 14 avril 1988, étant applicable par
 analogie aux travaux exécutés dans ces immeubles, sous réserve de cas d’intérêts public;
 b) les remaniements parcellaires nécessaires à la réalisation du plan;
 c) les bâtiments dont la démolition est prévue et les arbres à abattre. (32)
@@ -77,8 +77,8 @@ application du plan.(34)
 Déclaration d’utilité publique
 
 6 L’aliénation des droits et immeubles nécessaires à la réalisation des éléments de base du programme d’équipement visés à l’alinéa 2 est déclarée d’utilité publique au sens de l’article
-3, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933. Les propriétaires peuvent, si nécessaire, demander au Conseil d’Etat de décréter l’expropriation à
-leur profit, selon les modalités prévues par les articles 30 et suivants de cette loi.(32)
+3, alinéa 1, lettre b, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933 (39). Les propriétaires peuvent, si nécessaire, demander au Conseil d’Etat de décréter
+l’expropriation à leur profit, selon les modalités prévues par les articles 30 et suivants de cette loi. (32)
 Délais pour équiper
 
 7 Dans un délai de deux ans à compter du dépôt d’une demande définitive d’autorisation de construire fondée sur un plan localisé de quartier entré définitivement en force, la commune
@@ -105,8 +105,9 @@ pour la construction de logements d'utilité publique, du 24 mai 2007.
 3 A l'échelle de l'ensemble du périmètre, la moitié des logements réalisés sur des parcelles propriété d'une collectivité publique sont soumis au régime de l'article 16 de la loi générale
 sur le logement et la protection des locataires, du 4 décembre 1977, étant précisé que 22% de l'ensemble des logements réalisés sur des parcelles propriété d'une collectivité publique
 sont des logements de la catégorie HBM (article 16, alinéa 1, lettre a).
-4 Afin de réaliser un aménagement du territoire équilibré et de qualité, les échanges entre, d'une part, des parcelles propriété d'une collectivité publique dans le périmètre « PrailleAcacias-Vernets » et, d'autre part, des parcelles privées hors du périmètre « Praille-Acacias-Vernets » sont admis. Les terrains acquis hors du périmètre « Praille-Acacias-Vernets » par
+4 Afin de réaliser un aménagement du territoire équilibré et de qualité, les échanges entre, d'une part, des parcelles propriété d'une collectivité publique dans le périmètre « Praille-
 
+Acacias-Vernets » et, d'autre part, des parcelles privées hors du périmètre « Praille-Acacias-Vernets » sont admis. Les terrains acquis hors du périmètre « Praille-Acacias-Vernets » par
 ce biais doivent être affectés à des logements d'utilité publique ou à des équipements publics.
 Art. 5 (24) Procédure d’adoption
 Enquête publique
@@ -170,17 +171,17 @@ Art. 8 (15)
 Chapitre II Plans d’extension
 Art. 9 (23)
 La réalisation des voies de communication et des équipements publics prévue au plan localisé de quartier peut être déclarée d’utilité publique par le Grand Conseil, conformément à
-l’article 3, lettre a, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933 (ci-après : la loi sur l’expropriation). Sous réserve des dispositions particulières de la
-présente loi, la procédure suivie pour ladite réalisation est celle prévue par la loi sur l’expropriation.
+l’article 3, alinéa 1, lettre a, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(39) (ci-après : la loi sur l’expropriation). Sous réserve des dispositions particulières
+de la présente loi, la procédure suivie pour ladite réalisation est celle prévue par la loi sur l’expropriation.
 Art. 10(23)
 1 Le plan localisé de quartier, en vertu duquel la réalisation des voies de communication et des équipements publics est déclarée d’utilité publique conformément à l’article 9, est
 annexé à la loi de déclaration d’utilité publique; ce plan est qualifié de plan d’extension.
 2 Lorsqu’un plan localisé de quartier qui a qualité de plan d’extension est modifié, le Conseil d’Etat adopte le nouveau plan selon la procédure prévue à l’article 5.
 3 Toutefois lorsque le plan comporte la création ou la suppression de voies de communication ou d’équipements publics, le Conseil d’Etat subordonne son entrée en vigueur à
 l’adoption, par le Grand Conseil, des modifications dudit plan d’extension. A cet effet il propose au Grand Conseil, dans un délai de 6 mois, d’abroger tout ou partie, ou d’adopter le plan
-d’extension en suivant la procédure prévue à l’article 16, alinéas 4 in fine, 5 et 6, de la loi d’application de la loi fédérale sur l’aménagement du territoire.
+d’extension en suivant la procédure prévue à l’article 16, alinéas 4 in fine, 5 et 6, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987.
 Art. 11
-En cas d’expropriation, il ne peut être opposé à l’Etat aucun bail de plus de cinq ans portant sur tout ou partie d’immeuble grevé de l’interdiction de bâtir et postérieur à l’adoption par le
+En cas d’expropriation, il ne peut être opposé à l’Etat aucun bail de plus de 5 ans portant sur tout ou partie d’immeuble grevé de l’interdiction de bâtir et postérieur à l’adoption par le
 Grand Conseil d’un plan d’extension.
 Art. 12
 1 A partir de l’approbation par le Grand Conseil d’un plan d’extension, il ne peut être construit ou reconstruit aucun bâtiment qui nuirait d’une manière quelconque à l’exécution du plan.
@@ -200,8 +201,8 @@ Art. 14
 Lorsqu’un plan d’extension est modifié ou supprimé, le propriétaire qui a subi un préjudice du fait de l’interdiction de bâtir peut en demander la réparation.
 Art. 15
 Toute demande de réparation du préjudice causé du fait de changement apporté à un plan d’extension doit être adressée par écrit, et à peine de forclusion, au Conseil d’Etat, dans un
-délai de 6 mois, dès la signification aux propriétaires intéressés, par le département, de la décision concernant la suppression ou la modification du plan. Pour l’estimation du
 
+délai de 6 mois, dès la signification aux propriétaires intéressés, par le département, de la décision concernant la suppression ou la modification du plan. Pour l’estimation du
 dommage, il est procédé de la même façon qu’en cas d’expropriation pour la fixation de l’indemnité.
 
 Chapitre IIA(14) Plans d’utilisation du sol et règlements d’application(15)
@@ -280,8 +281,8 @@ Les contributions prévues à l’article 19 sont recouvrées auprès des intér
 conformément aux articles 145, 146 et 149 de la loi sur les constructions et les installations diverses, du 14 avril 1988. Lorsque le bordereau est définitif, son recouvrement est poursuivi
 comme en matière d’impôts.
 Art. 24
-1 Elles produisent intérêt à 4% l’an dès l’approbation par l’autorité compétente du compte de construction de la voie exécutée ou, si le sectionnement en a été décidé, de la section de
 
+1 Elles produisent intérêt à 4% l’an dès l’approbation par l’autorité compétente du compte de construction de la voie exécutée ou, si le sectionnement en a été décidé, de la section de
 voie exécutée. Elle sont exigibles, en capital et intérêts, comme suit :
 a) pour les immeubles bâtis, sitôt après cette approbation de compte;
 b) pour les immeubles non bâtis :
@@ -305,7 +306,7 @@ les parties peuvent exiger qu’elle soit étendue à l’immeuble tout entier.
 Art. 28
 Le Conseil d’Etat a le droit de renoncer à une expropriation par lui poursuivie, dans un délai de 6 mois à dater du jour où l’évacuation de l’immeuble exproprié est connue.
 Art. 29
-Les expropriations poursuivies en vertu de la présente loi ont lieu de la manière, dans les formes et les délais prévus par la loi sur l’expropriation pour cause d’utilité publique.
+Les expropriations poursuivies en vertu de la présente loi ont lieu de la manière, dans les formes et les délais prévus par la loi sur l’expropriation.
 
 Chapitre V(1) Chemins privés
 Art. 30(8)
@@ -434,6 +435,7 @@ Entrée en vigueur
 28.11.2010
 01.01.2011
 23.06.2011
+15.05.2012
 
 30.05.2006
 05.08.2010
@@ -441,6 +443,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 30.08.2011
+15.05.2012
 
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
@@ -487,3 +490,4 @@ n.t. : 3/3, 3/11-12
 36. n.t. : 21/2
 37. n.t. : rectification selon 7C/1, B 2 05 (15F/1)
 38. n. : 2, 4
+39. n.t. : (3/6, 9)
