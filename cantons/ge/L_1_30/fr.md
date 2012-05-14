@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2011-09-27"
-source: "https://www.lexfind.ch/tolv/172427/fr"
+version: "2012-05-15"
+source: "https://www.lexfind.ch/tolv/172428/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -458,8 +458,8 @@ e) localisation compatible avec la sauvegarde des intérêts prépondérants de 
 
 Section 6(38) Dérogations
 Art. 26(36) Dérogations en zone à bâtir
-1 Lorsque les circonstances le justifient et s’il n’en résulte pas d’inconvénients graves pour le voisinage, le département (43) peut déroger aux dispositions des articles 18 et 19 quant à
-la nature des constructions.
+1 Lorsque les circonstances le justifient et s’il n’en résulte pas d’inconvénients graves pour le voisinage, le département peut déroger aux dispositions des articles 18 et 19 quant à la
+nature des constructions. En zone industrielle et artisanale, des activités culturelles ou festives peuvent être autorisées à ces conditions.(57)
 Constructions en limite de zones
 
 2 Lorsque l’implantation d’une construction est prévue à proximité immédiate ou lorsqu’elle chevauche une limite de zones sur un terrain situé dans une zone à bâtir, limitrophe d’une
@@ -553,7 +553,8 @@ Délai
 a) soit la décision de renoncer à l’exercice du droit de préemption, celui de la collectivité publique qui en bénéficie à titre subsidiaire étant réservé;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par lui, ou à défaut d’acceptation de cette offre;
-d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique.
+d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
+1933.
 Si l’avis et la copie de l’acte visés à l’alinéa 1 parviennent au Conseil d’Etat et à la commune intéressée postérieurement à la date du dépôt de l’acte au registre foncier, le délai
 de 60 jours ne commence à courir qu’après réception de cet avis et de la copie de l’acte.
 5 Dans le cas prévu à l’alinéa 4, lettre a, le préempteur avise la collectivité publique intéressée à titre subsidiaire en même temps que les intéressés. Celle-ci, dans un délai de 30 jours
@@ -561,7 +562,8 @@ suivant cette notification, notifie à son tour aux parties liées par l’acte 
 a) soit sa décision de renoncer à l’exercice du droit de préemption;
 b) soit sa décision d’acquérir le bien-fonds aux prix et conditions fixés dans l’acte;
 c) soit son offre d’acquérir le bien-fonds aux prix et conditions fixés par elle ou, à défaut, d’acceptation de cette offre;
-d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique.
+d) sa décision de recourir, si les conditions légales sont réunies, à la procédure d’expropriation, conformément à la loi sur l’expropriation pour cause d’utilité publique, du 10 juin
+1933.
 Remboursement des frais
 
 6 Les droits d’enregistrement de l’acte, les émoluments du registre foncier, les honoraires de notaire relatifs à l’acte et les intérêts courus qui ont été payés par l’acquéreur évincé, par
@@ -577,8 +579,8 @@ Voie de recours
 Titre IIIA(51) Compensation des plus-values et indemnisation
 Art. 30C(51) Principe
 Les avantages et les inconvénients décrits aux articles 30E et 30F résultant de mesures d’aménagement du territoire font l’objet d’une compensation, selon les articles 30D à 30O.
-Art. 30D(51) Fonds de compensation
 
+Art. 30D(51) Fonds de compensation
 1 Un fonds de compensation recueille le produit des taxes perçues en vertu des articles 30E et suivants. Il finance, dans la mesure de ses disponibilités :
 a) les équipements communaux, à l'exception des équipements visés à l’article 19 de la loi fédérale, en fonction de la capacité financière de la commune concernée;
 b) le fonds de compensation agricole prévu par la loi sur la promotion de l’agriculture, du 21 octobre 2004;
@@ -653,8 +655,8 @@ département(43) prises en vertu des articles 13B, ainsi que 18 à 29 de la pré
 2 Les décisions prises en application de l’article 30J peuvent faire l’objet d’un recours au Tribunal administratif de première instance (55), dans sa composition prévue par l’article 44 de
 la loi de procédure fiscale, du 4 octobre 2001.(51)
 Art. 35(24) Recours contre les plans d’affectation du sol
-1 Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat adopte les plans d’affectation du sol visés aux articles 12 et 13, alinéa 1, lettres a à f et i, de la
 
+1 Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat adopte les plans d’affectation du sol visés aux articles 12 et 13, alinéa 1, lettres a à f et i, de la
 présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice(53).(28)
 2 Le délai de recours est de 30 jours dès la publication de la décision dans la Feuille d’avis officielle pour les plans visés à l’article 13 ou dès la publication de l’arrêté de promulgation
 de la loi pour les plans visés à l’article 12.
@@ -666,8 +668,8 @@ l’aménagement du territoire, à la protection de l’environnement ou à la p
 quartiers ou localités, du 9 mars 1929.
 Art. 35A(56) Demandes d'indemnité
 Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées au Tribunal administratif de première instance, siégeant dans la composition
-prévue par l’article 36, alinéa 1, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure
-d'aménagement considérée. Une transaction judiciaire peut intervenir pendant la procédure à tous les stades de celle-ci.
+prévue par l’article 36 de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933(58), dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement
+considérée. Une transaction judiciaire peut intervenir pendant la procédure à tous les stades de celle-ci.
 Art. 36(35) Dispositions transitoires
 Modification du 29 novembre 2002
 
@@ -864,6 +866,8 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 54. n. : 10/11, 13/1m
 55. n.t. : rectification selon 7C/1, B 2 05 (34/2)
 56. n.t. : rectification selon 216A/3a, B 1 01 (35A)
+57. n.t. : 26/1
+58. n.t. : rectification selon 7C/1, B 2 05 (35A)
 
 03.04.2009
 
@@ -877,6 +881,8 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 23.06.2011
 06.09.2011
 22.09.2011
+16.03.2012
+15.05.2012
 
 24.11.2009
 18.05.2010
@@ -886,5 +892,7 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 30.08.2011
 06.09.2011
 27.09.2011
+12.05.2012
+15.05.2012
 
 Modifications et commentaire :
